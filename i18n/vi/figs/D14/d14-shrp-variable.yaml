@@ -1,0 +1,6 @@
+# The labels of figs/D14/d14-shrp-variable.py in Vietnamese.
+'all arcs': 'tất cả các cung'
+'true': 'đúng'
+'false': 'sai'
+alt:
+  d14-shrp-variable: "Ba hình vẽ của cùng một đồ thị có bốn đỉnh. Đỉnh đáy là một chấm đen ở giữa, và các đỉnh khác là các vòng tròn. Bên trái đỉnh đáy là một chu trình có ba mũi tên đi qua hai vòng tròn, với nhãn p = 3. Bên phải là một chu trình có hai mũi tên đi qua một vòng tròn, với nhãn q = 2. Mỗi vòng tròn có một khuyên. Hình thứ nhất có tất cả các mũi tên màu đen. Hình thứ hai dùng màu và nét đậm cho ba mũi tên của chu trình đúng và khuyên của vòng tròn bên phải, hình thứ ba cho hai mũi tên của chu trình sai và các khuyên của hai vòng tròn bên trái. Ở hai hình này, các mũi tên mà phủ không dùng có màu xám nhạt. Bên dưới các hình có các chữ “tất cả các cung”, “đúng” và “sai”."

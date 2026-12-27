@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A7-commutative-algebra/11-regular-local-rings/exercises.md
-source_hash: "b59acc99"
+source_hash: "0afb82c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -136,4 +136,7 @@ example (R : Type*) [CommRing R] [IsLocalRing R] [IsNoetherianRing R] :
     Module.finrank (ResidueField R) (CotangentSpace R) = 0 ↔ IsField R := by
   sorry
 ```
+:::
+
+::: lean exr:rlr-lean
 :::

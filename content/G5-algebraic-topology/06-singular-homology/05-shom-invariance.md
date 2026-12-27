@@ -46,12 +46,18 @@ By @prop:shom-prism the chain maps $f_\sharp$ and $g_\sharp$ are chain homotopic
 Let $g \colon Y \to X$ be a homotopy inverse of $f$ (@def:htpy-equivalence). Then $g \circ f \simeq \mathrm{id}_X$ and $f \circ g \simeq \mathrm{id}_Y$. By the first part and @lem:shom-functor, $g_* f_* = (g \circ f)_* = \mathrm{id}$ and $f_* g_* = \mathrm{id}$. So $f_*$ is an isomorphism with the inverse $g_*$. The maps on reduced homology are functorial as well, since $(g \circ f)_\sharp = g_\sharp f_\sharp$ on the augmented complexes. So the same argument, with the first part for reduced homology, gives the isomorphism on $\tilde{H}_n$.
 :::
 
+::: lean thm:shom-homotopy-invariance
+:::
+
 ::: corollary cor:shom-contractible (Contractible spaces)
 If $X$ is contractible, then $\tilde{H}_n(X) = 0$ for all $n$. So $H_0(X) \cong \mathbb{Z}$ and $H_n(X) = 0$ for $n \ge 1$.
 :::
 
 ::: proof
 A contractible space is homotopy equivalent to a point $P$ (@def:htpy-contractible). By @thm:shom-homotopy-invariance its reduced homology is that of $P$, which is $0$ by @thm:shom-point.
+:::
+
+::: lean cor:shom-contractible
 :::
 
 ## Examples

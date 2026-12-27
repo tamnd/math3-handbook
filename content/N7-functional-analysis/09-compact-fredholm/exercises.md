@@ -114,6 +114,9 @@ Use @alg:fred-nystrom with the trapezoid rule for $f - \lambda A f = 1$, with $\
 In Lean with Mathlib, let `X` be a complex Banach space, let `T : X →L[ℂ] X` be compact, and let `c ≠ 0`. Prove that `c` is an eigenvalue of `T` or lies in the resolvent set, as in @thm:fred-spectrum. Use `hT.hasEigenvalue_or_mem_resolventSet hc`.
 :::
 
+::: lean exr:fred-lean
+:::
+
 ::: exercise exr:fred-completely-continuous {level=3}
 An operator $T \in B(X, Y)$ is completely continuous if $x_n \rightharpoonup x$ gives $T x_n \to T x$ in norm.
 

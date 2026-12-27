@@ -1,7 +1,7 @@
 ---
 title: Phức CW
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/02-cw-complexes.md
-source_hash: "03a2d20f"
+source_hash: "dbce8c18"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,12 +20,18 @@ Một **phức CW** là một không gian $X$ cùng một dãy các không gian 
 Không gian $X^n$ là **khung $n$ chiều** của $X$. Nếu $X = X^n$ với một $n$ nào đó, thì $n$ nhỏ nhất như vậy là *số chiều* của $X$. Phức là *hữu hạn* nếu tổng cộng nó có hữu hạn ô.
 :::
 
+::: lean def:cw-complex
+:::
+
 Tôpô của điều kiện 3 là *tôpô yếu* của các khung. Nếu $X = X^n$, thì điều kiện 3 tự động đúng, vì $F \cap X^n = F$. Vậy điều kiện này chỉ có ý nghĩa khi $X$ có ô ở mọi chiều.
 
 Để dựng một phức CW, ta chọn các tập $J_n$ và các ánh xạ $\varphi_\alpha$ lần lượt từng chiều một, rồi cho hợp của chúng tôpô yếu. Mặt xuyến của @sec:cw-examples có $J_0$, $J_1$ và $J_2$ với $1$, $2$ và $1$ phần tử. Mặt cầu $S^n$ có hai cấu trúc: một ô $0$ chiều và một ô $n$ chiều, hoặc hai ô ở mỗi chiều cho đến $n$. Một đồ thị tôpô (@def:svk-graph) là một phức CW có số chiều nhiều nhất là $1$.
 
 ::: definition def:cw-characteristic-map (Ánh xạ đặc trưng và ánh xạ dán)
 Cho $X$ là một phức CW, và cho $\alpha \in J_n$. **Ánh xạ đặc trưng** $\Phi_\alpha \colon D^n \to X$ của ô $\alpha$ là ánh xạ $D^n_\alpha \to X^n$ của phép dán, tiếp theo là phép bao hàm $X^n$ vào $X$. Thu hẹp của nó lên $S^{n-1}$ là ánh xạ $\varphi_\alpha \colon S^{n-1} \to X^{n-1}$, tức **ánh xạ dán** của ô. Ảnh $e_\alpha = \Phi_\alpha(\operatorname{int} D^n)$ là *ô mở*, còn $\Phi_\alpha(D^n)$ là *ô đóng*. Với một ô $0$ chiều $x \in X^0$, ô mở, ô đóng và ảnh của $\Phi_x \colon D^0 \to X$ đều là điểm $x$.
+:::
+
+::: lean def:cw-characteristic-map
 :::
 
 Theo @lem:cw-attach, ánh xạ $\Phi_\alpha$ gửi $\operatorname{int} D^n$ đồng phôi lên $e_\alpha$, và $e_\alpha$ mở trong $X^n$. Nhưng $e_\alpha$ không nhất thiết mở trong $X$, vì các ô có số chiều cao hơn được dán vào nó. Chẳng hạn, ô $1$ chiều $a$ của mặt xuyến không mở trong $T^2$, vì mỗi đĩa quanh một điểm của $a$ đều gặp ô $2$ chiều. Ô đóng là ảnh của một tập compact, nên nó compact (@thm:tcpt-image). Theo tính liên tục, nó nằm trong bao đóng của $e_\alpha$.
@@ -60,6 +66,9 @@ Một cấu trúc mịn hơn trên mặt xuyến, tích của hai đường trò
 Một **phức con** của một phức CW $X$ là một tập con đóng $A \subseteq X$ là hợp của các ô mở của $X$. Khi đó cặp $(X, A)$ là một *cặp CW*.
 :::
 
+::: lean def:cw-subcomplex
+:::
+
 Mỗi khung $X^n$ là một phức con, theo @lem:cw-topology. Trong cấu trúc trên $S^n$ với hai ô ở mỗi chiều, mỗi $S^k$ với $k \le n$ là một phức con. Một đỉnh cùng với một cạnh mở của một đồ thị không phải là một phức con, vì nó không đóng: đầu mút kia của cạnh nằm trong bao đóng của nó.
 
 Cho $A$ là một phức con và cho $e_\alpha \subseteq A$ là một ô $n$ chiều mở. Ô đóng $\Phi_\alpha(D^n)$ nằm trong bao đóng của $e_\alpha$, mà bao đóng này nằm trong $A$ vì $A$ đóng. Đặc biệt, ánh xạ dán $\varphi_\alpha$ nhận giá trị trong $A^{n-1} = A \cap X^{n-1}$. Vậy các ô của $A$ được dán vào các ô của $A$. Kết quả tiếp theo nói rằng bản thân $A$ là một phức CW.
@@ -72,6 +81,9 @@ Cho $A$ là một phức con của một phức CW $X$, và đặt $A^n = A \cap
 Tập $A^0$ rời rạc vì là một tập con của $X^0$. Cho $n \ge 1$, và cho $J'_n \subseteq J_n$ là tập các ô $n$ chiều nằm trong $A$. Ánh xạ thương $q \colon X^{n-1} \sqcup \bigsqcup_{J_n} D^n_\alpha \to X^n$ gửi $A^{n-1} \sqcup \bigsqcup_{J'_n} D^n_\alpha$ lên $A^n$, theo đoạn văn trước. Trên tập con này, nó dán đúng những điểm mà phép dán các ô $J'_n$ vào $A^{n-1}$ dán. Còn lại là so sánh các tôpô. Cho $F \subseteq A^n$ gặp $A^{n-1}$ và mỗi $D^n_\alpha$ với $\alpha \in J'_n$ theo các tập đóng. Bằng quy nạp theo $n$, tập $A^{n-1}$ mang tôpô con và đóng trong $X^{n-1}$, nên $F \cap A^{n-1}$ đóng trong $X^{n-1}$. Với $\beta \in J_n \setminus J'_n$, ô mở $e_\beta$ không gặp $A$. Vậy nghịch ảnh của $F$ trong $D^n_\beta$ nằm trong $S^{n-1}$, nơi nó là $\varphi_\beta^{-1}(F \cap A^{n-1})$, một tập đóng. Theo phần 3 của @lem:cw-attach, $F$ đóng trong $X^n$. Do đó $A^n$ là không gian dán, với tôpô con, và nó đóng trong $X^n$.
 
 Với tôpô yếu, cho $F \subseteq A$ gặp mỗi $A^n$ theo một tập đóng của $A^n$. Vì $A^n$ đóng trong $X^n$, tập $F \cap X^n = F \cap A^n$ đóng trong $X^n$. Vậy $F$ đóng trong $X$.
+:::
+
+::: lean prop:cw-subcomplex-complex
 :::
 
 ## Các không gian xạ ảnh

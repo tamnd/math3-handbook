@@ -27,8 +27,8 @@ for z in C:
 
 ALT = ("Two panels. (a) A draft in short notes: 'want: z in C is hit'; an arrow 'g onto' to 'y in B, g(y) = z'; an "
        "arrow 'f onto' to 'x in A, f(x) = y'; then 'g(f(x)) = z' and the word done. (b) The final proof in five "
-       "lines: Let z in C. Since g is surjective, there is y in B with g(y) = z. Since f is surjective, there is x "
-       "in A with f(x) = y. Then (g after f)(x) = g(f(x)) = g(y) = z. So g after f is surjective.")
+       "sentences: Let z in C. Since g is surjective, there is y in B with g(y) = z. Since f is surjective, there is "
+       "x in A with f(x) = y. Then (g after f)(x) = g(f(x)) = g(y) = z. So g after f is surjective.")
 
 DRAFT = [r"want: $z \in C$ is hit", r"$y \in B$, $g(y) = z$", r"$x \in A$, $f(x) = y$", r"$g(f(x)) = z$, done"]
 WHY = [r"$g$ onto", r"$f$ onto", "plug in"]

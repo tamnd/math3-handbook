@@ -10,7 +10,7 @@ For an invertible matrix $A$ and an operator norm, the **distance to singularity
 $$ \operatorname{dist}(A) = \min \{ \lVert \Delta A \rVert : A + \Delta A \text{ is singular} \} , $$ {#eq:cond-distance}
 and $\operatorname{dist}(A)/\lVert A \rVert$ is the relative distance. The minimum exists, since the singular matrices form a closed set and the matrices with $\lVert \Delta A \rVert \le \lVert A \rVert$ form a closed and bounded set, which contains $\Delta A = -A$.
 
-::: theorem thm:cond-gastinel-kahan (Gastinel and Kahan)
+::: theorem thm:cond-gastinel-kahan (Gastinel and Kahan) {lean="none: Mathlib has no distance to the singular matrices, and the proof builds a nearest singular matrix from dual vectors in every operator norm"}
 Let $A$ be invertible. In every operator norm
 $$ \operatorname{dist}(A) = \frac{1}{\lVert A^{-1} \rVert} , \qquad \frac{\operatorname{dist}(A)}{\lVert A \rVert} = \frac{1}{\kappa(A)} . $$ {#eq:cond-gastinel-kahan}
 A nearest singular matrix is $A + \Delta A$ with $\Delta A = -w y^* / \lVert A^{-1} \rVert$, where $\lVert w \rVert = 1$, $\lVert A^{-1} w \rVert = \lVert A^{-1} \rVert$, and $y$ is a dual vector of $A^{-1} w$.

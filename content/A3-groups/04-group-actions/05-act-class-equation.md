@@ -43,6 +43,9 @@ Let $G$ be a finite group.
 Apply @thm:act-orbit-stabilizer to $G$ acting by conjugation, on $G$ for part 1 and on the set of subgroups for part 2.
 :::
 
+::: lean prop:act-class-size
+:::
+
 ::: example ex:act-classes (Conjugacy classes)
 1. In $D_4$, with $r$ the quarter turn: the classes are $\{e\}$, $\{r^2\}$, $\{r, r^3\}$, $\{s, r^2 s\}$ and $\{rs, r^3 s\}$, of sizes $1, 1, 2, 2, 2$. For instance $C_{D_4}(r) = \langle r \rangle$ has index 2, and $rsr^{-1} = r^2 s$ (@sec:hom-automorphisms).
 2. In $D_n$ with $n$ odd: $\{e\}$, the $(n - 1)/2$ pairs $\{r^k, r^{-k}\}$, and one class of all $n$ reflections. For $D_5$: $10 = 1 + 2 + 2 + 5$.

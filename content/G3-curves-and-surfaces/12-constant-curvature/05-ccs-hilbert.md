@@ -103,7 +103,7 @@ Left: the two families of asymptotic curves on the pseudosphere, with one quadri
 
 ## The area of a quadrilateral
 
-::: proposition prop:ccs-net-area (Quadrilaterals of the net)
+::: proposition prop:ccs-net-area (Quadrilaterals of the net) {lean="none: Lean shows only that the area element is the sine of the angle and that the four angles give a sum less than 2 pi, not the area formula of the quadrilateral"}
 Let $\mathbf{x}$ be a chart as in @thm:ccs-chebyshev, and let $R = [u_1, u_2] \times [v_1, v_2]$ lie in its domain. Then the area of $\mathbf{x}(R)$ is
 $$ A = \theta(u_2, v_2) - \theta(u_1, v_2) - \theta(u_2, v_1) + \theta(u_1, v_1) , $$
 and $A < 2\pi$.
@@ -113,9 +113,6 @@ and $A < 2\pi$.
 The area element is $\sqrt{EG - F^2} = \sin\theta = \theta_{uv}$, by @eq:ccs-sine-gordon. So
 $$ A = \int_{v_1}^{v_2} \int_{u_1}^{u_2} \theta_{uv}\,du\,dv = \int_{v_1}^{v_2} \big( \theta_v(u_2, v) - \theta_v(u_1, v) \big)\,dv , $$
 which is the given sum. Each value of $\theta$ lies in $(0, \pi)$, so $\theta(u_2, v_2) + \theta(u_1, v_1) < 2\pi$ and $\theta(u_1, v_2) + \theta(u_2, v_1) > 0$. So $A < 2\pi$.
-:::
-
-::: lean prop:ccs-net-area
 :::
 
 The bound does not depend on the size of $R$. A large square of the net has an area less than $2\pi$, while a disc of radius $r$ in the hyperbolic plane has the area $2\pi(\cosh r - 1)$, by @eq:ccs-polar-metric. @fig:ccs-net-area compares the two. Hilbert's proof turns this into a contradiction.

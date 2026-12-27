@@ -1,3 +1,5 @@
 # The labels of figs/P7/p7-unbi-hcr.py in Vietnamese.
 '(a)~uniform laws': '(a)~các phân phối đều'
 '(b)~Poisson counts': '(b)~các số đếm Poisson'
+alt:
+  p7-unbi-hcr: "(a) Một đường cong theo khoảng cách u từ 0 đến 0.6, tăng nhanh từ 0 đến 0.00559 tại u = 0.131 rồi giảm chậm đến gần 0. Một đường nằm ngang nét đứt ở 0.00833 nằm trên nó. (b) Một đường cong theo khoảng cách từ 0 đến 1.3, bắt đầu ở 2.69, chạm một đường nằm ngang nét đứt ở 3.24 tại khoảng cách 0.36, rồi giảm đến 0.5."

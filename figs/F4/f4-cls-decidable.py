@@ -55,10 +55,10 @@ for s in ["Nat.decidablePrime 97", "Decidable.decide : Bool", "Decidable.reflect
 assert all(97 % d for d in range(2, 97))
 VALUE = "true"
 
-ALT = ("Top row: the proposition Nat.Prime 97, an arrow marked instance search to the instance Nat.decidablePrime 97, "
-       "an arrow marked decide to the Boolean true. From true, an arrow marked if goes to the then branch, and an "
-       "arrow marked of_decide_eq_true goes down to a proof of Nat.Prime 97. Bottom row: the proposition "
-       "∀ x : ℝ, x = x, with a dashed arrow marked instance search to a dashed box: no instance.")
+ALT = ("Top row: the proposition Nat.Prime 97, an arrow marked search to the instance Nat.decidablePrime 97, an "
+       "arrow marked decide to the Boolean true. From true, an arrow marked if goes to the then branch, and an arrow "
+       "marked of_decide_eq_true goes down to a proof of Nat.Prime 97. Bottom row: the proposition ∀ x : ℝ, x = x, "
+       "with a dashed arrow marked search to a dashed box: no instance.")
 
 
 @figure("f4-cls-decidable", size=(FULL, 1.9), alt=ALT)

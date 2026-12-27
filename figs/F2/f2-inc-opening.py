@@ -19,8 +19,8 @@ assert len(str(VALUE)) == 45
 
 ALT = ("Two rows of three boxes joined by arrows. Top row: the formula not S(x) = 0; the sequence of symbol numbers "
        "2, 9, 13, 17, 12; the number 2 to the 3 times 3 to the 10 times 5 to the 14 times 7 to the 18 times 11 to "
-       "the 13, with 45 digits. Bottom row: a derivation D with premises D1 and D2 and conclusion phi; the sequence "
-       "of rule number j, label n, the number of phi and the codes of D1 and D2; one number.")
+       "the 13. Bottom row: a derivation D with premises D1 and D2 and conclusion phi; the sequence of rule number "
+       "j, label n, the number of phi and the codes of D1 and D2; one number.")
 
 H_IN = 1.45
 XS = [1.9, 6.0, 10.6]

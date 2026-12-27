@@ -1,0 +1,12 @@
+key: gallant2001
+type: inproceedings
+authors: [Robert P. Gallant, Robert J. Lambert, Scott A. Vanstone]
+title: "Faster point multiplication on elliptic curves with efficient endomorphisms"
+booktitle: Advances in Cryptology, CRYPTO 2001
+series: Lecture Notes in Computer Science
+publisher: Springer
+year: 2001
+pages: 190-200
+doi: 10.1007/3-540-44647-8_11
+open: false
+note: Splits a scalar k into two halves k_1 + k_2 lambda of about half the length when an endomorphism acts on the group as multiplication by lambda, and finds the short basis with the extended Euclidean algorithm.

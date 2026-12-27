@@ -6,7 +6,7 @@ So far $A$ had full column rank. In data the columns are often nearly dependent,
 
 ## Column pivoting
 
-::: definition def:qrl-column-pivoting (Column pivoting)
+::: definition def:qrl-column-pivoting (Column pivoting) {lean="none: a definition of an algorithm in pseudocode, and Mathlib has no Householder QR to add the pivoting to"}
 QR with **column pivoting** computes $A \Pi = Q R$ with a permutation matrix $\Pi$. At step $k$ it moves the column with the largest norm in the rows $k$ to $m$ to position $k$, and then applies the reflection of step $k$ of @alg:qrl-householder-qr.
 :::
 
@@ -35,7 +35,7 @@ Let $0 < \theta < \pi/2$, $s = \sin \theta$ and $c = \cos \theta$. The **Kahan m
 $$ K_n(\theta) = \operatorname{diag}(1, s, \dots, s^{n - 1}) \begin{bmatrix} 1 & -c & -c & \cdots & -c \\ & 1 & -c & \cdots & -c \\ & & \ddots & \ddots & \vdots \\ & & & 1 & -c \\ & & & & 1 \end{bmatrix} . $$ {#eq:qrl-kahan}
 :::
 
-::: proposition prop:qrl-kahan (Column pivoting on the Kahan matrix)
+::: proposition prop:qrl-kahan (Column pivoting on the Kahan matrix) {lean="none: the second part is about the run of QR with column pivoting, and Mathlib has no Householder QR"}
 Let $K = K_n(\theta)$ with $n \ge 2$.
 1. Every column of $K$ has norm 1.
 2. In exact arithmetic, if ties are broken in favor of the first column, column pivoting makes no exchange, and $\lvert r_{ii} \rvert = s^{i - 1}$. In particular $\lvert r_{nn} \rvert = s^{n - 1}$.

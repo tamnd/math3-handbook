@@ -1,7 +1,7 @@
 ---
 title: Phép tách, đa thức và nghịch đảo xấp xỉ
 source: content/C3-numerical-linear-algebra/13-preconditioning/05-pcd-splitting.md
-source_hash: "097ad1fb"
+source_hash: "96bda91a"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Cho $J$ là một tập các vị trí. **Nghịch đảo xấp xỉ thưa** c�
 
 Chuẩn Frobenius làm cho bài toán tách rời thành các cột, và đây là điều làm cho SPAI song song được [@grote1997].
 
-::: proposition prop:pcd-spai-columns (Một bài toán bình phương tối thiểu cho mỗi cột)
+::: proposition prop:pcd-spai-columns (Một bài toán bình phương tối thiểu cho mỗi cột) {lean="none: việc quy về n bài toán bình phương tối thiểu nhỏ cần phép hạn chế A lên các hàng I_j và các cột J_j, một việc theo dõi dài các tập chỉ số chưa được làm ở đây"}
 Cho $J_j = \{ i : (i, j) \in J \}$ là các hàng được phép của cột $j$ của $M$, và $I_j$ là các hàng mà trong đó có một cột $a_t$ nào đó của $A$ với $t \in J_j$ khác không. Khi đó cột $m_j$ của nghiệm cực tiểu có $m_j(J_j) = \hat{m}_j$, trong đó $\hat{m}_j$ cực tiểu hóa $\lVert A(I_j, J_j) \hat{m} - e_j(I_j) \rVert_2$. $n$ bài toán này độc lập với nhau, và mỗi bài toán có cỡ $\lvert I_j \rvert \times \lvert J_j \rvert$.
 :::
 

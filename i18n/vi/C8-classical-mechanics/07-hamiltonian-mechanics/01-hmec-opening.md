@@ -1,7 +1,7 @@
 ---
 title: "Từ vận tốc đến động lượng"
 source: content/C8-classical-mechanics/07-hamiltonian-mechanics/01-hmec-opening.md
-source_hash: "4e61fadb"
+source_hash: "631c03a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Các phương trình Lagrange có dạng $\frac{d}{dt}(\partial L/\partial v^i) 
 
 Cho $L$ là một [[lagrangian-function|Lagrangian]] trên một đa tạp $Q$ có số chiều $n$ (@def:lagm-lagrangian). Trên không gian tiếp xúc $T_qQ$, hàm $v \mapsto L(q, v)$ là một hàm trơn trên một không gian vectơ. Đạo hàm của nó tại $v$ là một ánh xạ tuyến tính $T_qQ \to \mathbb{R}$, tức là một phần tử của [[cotangent-bundle|không gian đối tiếp xúc]] $T_q^*Q$ của @def:tgt-cotangent-space.
 
-::: definition def:hmec-legendre-map (Ánh xạ Legendre)
+::: definition def:hmec-legendre-map (Ánh xạ Legendre) {lean="none: math3-lean có định nghĩa này cho không gian cấu hình là một tập mở của một không gian vectơ, chưa cho mọi đa tạp"}
 Với một Lagrangian $L$ trên $Q$, **ánh xạ Legendre** là ánh xạ $\mathbb{F}L \colon TQ \to T^*Q$ với
 $$ \mathbb{F}L(q, v)(w) = \frac{d}{ds}L(q, v + sw)\Big|_{s = 0} , \qquad v, w \in T_qQ . $$ {#eq:hmec-legendre-map}
 Đối vectơ $p = \mathbb{F}L(q, v)$ là **động lượng liên hợp** tại $(q, v)$. Trong một bản đồ tự nhiên các thành phần của nó là
@@ -31,7 +31,7 @@ Với một điểm tự do có khối lượng $m$ trong mặt phẳng, $L = \f
 Để dùng $(q, p)$ thay cho $(q, v)$, ta phải quay trở lại được. Trong một bản đồ tự nhiên, cho $W = (\partial^2L/\partial v^i\partial v^j)$ là ma trận của @prop:lagm-second-order-field. Đạo hàm của $\mathbb{F}L$ trong các tọa độ $(q, v)$ và $(q, p)$ là
 $$ \begin{pmatrix} I & 0 \\ * & W \end{pmatrix} , \qquad \text{với định thức} \quad \det W . $$ {#eq:hmec-fl-derivative}
 
-::: definition def:hmec-hyperregular (Lagrangian chính quy và siêu chính quy)
+::: definition def:hmec-hyperregular (Lagrangian chính quy và siêu chính quy) {lean="none: math3-lean có định nghĩa này cho không gian cấu hình là một tập mở của một không gian vectơ, chưa cho mọi đa tạp"}
 Một Lagrangian $L$ trên $Q$ được gọi là chính quy nếu $W$ khả nghịch tại mọi điểm của $TQ$. Nó là một **Lagrangian siêu chính quy** nếu $\mathbb{F}L \colon TQ \to T^*Q$ là một vi phôi. Nếu $L$ phụ thuộc $t$, điều này phải đúng tại mỗi thời điểm.
 :::
 
@@ -45,7 +45,7 @@ Theo @eq:hmec-fl-derivative và định lý hàm ngược (@thm:inverse-function
 
 Với một hệ cơ học, động năng là một [[riemannian-metric|mêtric Riemann]], và mọi thứ đều tốt đẹp.
 
-::: proposition prop:hmec-natural-legendre (Ánh xạ Legendre của một hệ tự nhiên)
+::: proposition prop:hmec-natural-legendre (Ánh xạ Legendre của một hệ tự nhiên) {lean="none: math3-lean chứng minh điều này cho không gian cấu hình là một tập mở của một không gian vectơ, chưa cho mọi đa tạp"}
 Cho $L = \frac12\langle v, v\rangle_q - U(q)$ là Lagrangian của một [[natural-mechanical-system|hệ cơ học tự nhiên]]. Khi đó $L$ là siêu chính quy, và
 $$ \mathbb{F}L(q, v) = \langle v, \cdot\,\rangle_q . $$
 Trong một bản đồ tự nhiên $p = W(q)v$, trong đó $W(q) = (g_{ij}(q))$ là ma trận của mêtric. Vậy trên mỗi không gian tiếp xúc $\mathbb{F}L$ là đẳng cấu tuyến tính $T_qQ \to T_q^*Q$ mà mêtric cho.

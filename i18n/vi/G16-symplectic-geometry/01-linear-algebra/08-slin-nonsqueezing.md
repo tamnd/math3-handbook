@@ -8,12 +8,12 @@ reviewed_by: ""
 
 Ta quay lại câu hỏi của @sec:slin-opening. Một ánh xạ tuyến tính giữ nguyên $\omega_0$ có thể đặt hình cầu đơn vị vào trong một hình trụ $Z(R)$ với $R < 1$ hay không? Câu trả lời là không, và nó cho một cách đo độ lớn của các tập, là một diện tích.
 
-Một ánh xạ symplectic affine là một ánh xạ $z \mapsto Pz + b$ với $P \in \operatorname{Sp}(2n)$ và $b \in \mathbb{R}^{2n}$.
+Một ánh xạ symplectic afin là một ánh xạ $z \mapsto Pz + b$ với $P \in \operatorname{Sp}(2n)$ và $b \in \mathbb{R}^{2n}$.
 
 ## Hai hàng của một ma trận symplectic
 
 ::: theorem thm:slin-nonsqueezing (Định lý không nén được (non-squeezing), dạng tuyến tính) {lean="none: planned for the Lean file of this chapter"}
-Nếu một ánh xạ symplectic affine của $\mathbb{R}^{2n}$ đưa hình cầu $B^{2n}(r)$ vào trong hình trụ $Z(R)$, thì $r \le R$.
+Nếu một ánh xạ symplectic afin của $\mathbb{R}^{2n}$ đưa hình cầu $B^{2n}(r)$ vào trong hình trụ $Z(R)$, thì $r \le R$.
 :::
 
 ::: proof
@@ -48,15 +48,15 @@ Mệnh đề này sai với các mặt phẳng khác. Ánh xạ $\operatorname{d
 
 ## Bề rộng tuyến tính
 
-Hình cầu lớn đến đâu thì nằm vừa trong một tập, nếu ta được phép dời nó bằng các ánh xạ symplectic affine?
+Hình cầu lớn đến đâu thì nằm vừa trong một tập, nếu ta được phép dời nó bằng các ánh xạ symplectic afin?
 
 ::: definition def:slin-linear-width (Bề rộng symplectic tuyến tính)
 **Bề rộng symplectic tuyến tính** của một tập $A \subseteq \mathbb{R}^{2n}$ là
-$$ w_L(A) = \sup\{ \pi r^2 : \text{có một ánh xạ symplectic affine đưa } B^{2n}(r) \text{ vào trong } A \} . $$ {#eq:slin-width}
+$$ w_L(A) = \sup\{ \pi r^2 : \text{có một ánh xạ symplectic afin đưa } B^{2n}(r) \text{ vào trong } A \} . $$ {#eq:slin-width}
 Nó là $0$ nếu không hình cầu nào nằm vừa, và nó có thể là $\infty$.
 :::
 
-Định nghĩa cho ngay ba quy tắc. Nếu $A \subseteq A'$, thì $w_L(A) \le w_L(A')$. Một ánh xạ symplectic affine $\Phi$ cho $w_L(\Phi(A)) = w_L(A)$. Nếu $c > 0$, thì $w_L(cA) = c^2w_L(A)$, vì $z \mapsto cP(z/c) + cb$ cũng là symplectic affine. Theo @thm:slin-nonsqueezing
+Định nghĩa cho ngay ba quy tắc. Nếu $A \subseteq A'$, thì $w_L(A) \le w_L(A')$. Một ánh xạ symplectic afin $\Phi$ cho $w_L(\Phi(A)) = w_L(A)$. Nếu $c > 0$, thì $w_L(cA) = c^2w_L(A)$, vì $z \mapsto cP(z/c) + cb$ cũng là symplectic afin. Theo @thm:slin-nonsqueezing
 $$ w_L(B^{2n}(r)) = \pi r^2 = w_L(Z(r)) , $$ {#eq:slin-width-ball}
 vì một hình cầu nằm trong $B^{2n}(r)$ cũng nằm trong $Z(r)$. Hình trụ có thể tích vô hạn nhưng có bề rộng hữu hạn. Tập $\{ |q_1| < 1 \}$ có bề rộng $\infty$: ánh xạ $q_1 \mapsto q_1/r$, $p_1 \mapsto rp_1$ đặt $B^{2n}(r)$ vào trong nó với mỗi $r$.
 
@@ -72,6 +72,6 @@ Các ellipsoid của @ex:slin-half-axes với các bán trục $1, 2, 3, 4$ có 
 
 ::: check chk:slin-nonsqueezing
 1. Tìm diện tích hình chiếu của hình cầu đơn vị qua $q' = q + 3p$, $p' = p$ trong $\mathbb{R}^2$, và giải thích kết quả.
-2. Hình cầu lớn nhất đặt vừa vào $E(3\pi, 5\pi, 5\pi)$ bằng một ánh xạ symplectic affine có bán kính bao nhiêu?
+2. Hình cầu lớn nhất đặt vừa vào $E(3\pi, 5\pi, 5\pi)$ bằng một ánh xạ symplectic afin có bán kính bao nhiêu?
 3. Tìm $w_L$ của tập $\{ q_1^2 + q_2^2 < 1 \}$ trong $\mathbb{R}^4$.
 :::

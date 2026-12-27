@@ -25,7 +25,7 @@ For a unit eigenvector $x$ with $A x = \lambda x$ we get $x^{*} A x = \lambda$, 
 
 For a $2 \times 2$ matrix $W(A)$ has an exact description.
 
-::: proposition prop:ept-elliptical-range (Elliptical range theorem)
+::: proposition prop:ept-elliptical-range (Elliptical range theorem) {lean="none: the description of the field of values of a 2 by 2 matrix as an elliptical disc needs a long computation in the plane, and Mathlib has no elliptical discs"}
 Let $A$ be $2 \times 2$ with the eigenvalues $\lambda_1$ and $\lambda_2$. Then $W(A)$ is the closed elliptical disc with foci $\lambda_1$ and $\lambda_2$ and minor axis of length $\operatorname{dep}(A)$. If $\operatorname{dep}(A) = 0$, it is the segment from $\lambda_1$ to $\lambda_2$.
 :::
 
@@ -41,7 +41,7 @@ $W(A) \subseteq \mathcal{E}$: by the Cauchy-Schwarz inequality, $u^{2} = (a \cos
 $\mathcal{E} \subseteq W(A)$: for fixed $s$ the points @eq:ept-2x2-field form the circle with centre $a \cos s$ and radius $B \sin s$. A point $(u, v)$ lies on it when $h = u^{2} + v^{2} - B^{2} - 2 a u \gamma + R^{2} \gamma^{2}$ vanishes, with $\gamma = \cos s$. At $\gamma = \pm 1$, $h = (u \mp a)^{2} + v^{2} \ge 0$. At $\gamma = a u / R^{2}$, $h = B^{2} (u^{2} / R^{2} + v^{2} / B^{2} - 1) \le 0$ on $\mathcal{E}$. So $h$ has a zero. If $b = 0$ the points fill the segment $[-a, a]$.
 :::
 
-::: theorem thm:ept-toeplitz-hausdorff (Toeplitz and Hausdorff)
+::: theorem thm:ept-toeplitz-hausdorff (Toeplitz and Hausdorff) {lean="none: the proof reduces to the elliptical range theorem for compressions of order 2, prop:ept-elliptical-range, which is also not stated"}
 The field of values of every square matrix is convex.
 :::
 
@@ -81,7 +81,7 @@ For powers, $\lVert A^k \rVert \to 0$ when the [[spectral-radius|spectral radius
 $$ K(A) = \sup_{\lvert z \rvert > 1} (\lvert z \rvert - 1) \, \lVert (z I - A)^{-1} \rVert . $$ {#eq:ept-kreiss}
 In terms of pseudospectra, $K(A) > \eta / \varepsilon$ when $\Lambda_\varepsilon(A)$ contains a point with $\lvert z \rvert > 1 + \eta$.
 
-::: theorem thm:ept-kreiss (The Kreiss matrix theorem)
+::: theorem thm:ept-kreiss (The Kreiss matrix theorem) {lean="none: the upper bound needs a contour integral of the resolvent and a bound on the arc length of rational curves, and Mathlib has no such estimate"}
 For every $n \times n$ matrix $A$,
 $$ K(A) \le \sup_{k \ge 0} \lVert A^k \rVert \le e \, n \, K(A) . $$
 :::

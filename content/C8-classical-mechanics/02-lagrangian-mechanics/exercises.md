@@ -97,3 +97,6 @@ example (U U' x v : ℝ → ℝ) (hU : ∀ q, HasDerivAt U (U' q) q)
   sorry
 ```
 :::
+
+::: lean exr:lagm-lean
+:::

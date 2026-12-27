@@ -4,7 +4,7 @@ title: The digamma function at rational points
 
 ## Gauss's theorem
 
-At $z = \frac12$ the series of the digamma function has the value $-\gamma - 2 \ln 2$ (@ex:gmfn-digamma-values). Gauss showed that $\psi$ has a finite formula at every rational number. By $\psi(z + 1) = \psi(z) + \frac1z$ it is enough to know $\psi(\frac pq)$ for $0 < p < q$.
+At $z = \frac12$ the series of the digamma function has the value $-\gamma - 2 \ln 2$ (@ex:gmfn-digamma-values). Gauss showed that $\psi$ has a finite formula at every rational number that is not a pole. By $\psi(z + 1) = \psi(z) + \frac1z$ it is enough to know $\psi(\frac pq)$ for $0 < p < q$.
 
 ::: theorem thm:gmfn-gauss-digamma (Gauss) {lean="none: Mathlib does not have this theorem"}
 Let $p$ and $q$ be integers with $0 < p < q$. Then

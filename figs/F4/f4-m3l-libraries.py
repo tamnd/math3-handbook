@@ -18,8 +18,8 @@ W, H = 0.9, 0.42
 ALT = ("A graph of boxes. At the bottom a wide box Lean and Mathlib, above it a wide box Core. Above Core, the "
        "first-year volumes F1 and A1, then N1 and D1, which require F1, then P1, A2 and N2. Arrows show the "
        "requirements: A2 to A1 and N1, N2 to N1 and A1, P1 to N1 and D1. A dashed box F4 requires F1 and A1. To the "
-       "right, the school volumes S1, S11 and S23 stand alone. At the top, a box Exercises points down to the "
-       "volumes, and a box Solutions points to Exercises.")
+       "right, the school volumes S1, S11 and S23 require only Core. At the top right, a box Exercises points to the "
+       "left to the volumes, and a box Solutions above it points down to Exercises.")
 
 
 def box(c, p, name, dashed=False, color="series1"):

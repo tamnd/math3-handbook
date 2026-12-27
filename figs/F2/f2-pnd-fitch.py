@@ -46,10 +46,11 @@ for a, b in BOXES:
 ALT = ("Left: a derivation tree. The assumption p or q, labelled 1, and two cases: from p, labelled 2, or "
        "introduction gives q or p; from q, labelled 3, or introduction gives q or p. Or elimination with labels 2 "
        "and 3 gives q or p, and implication introduction with label 1 gives (p or q) implies (q or p). Right: the "
-       "same proof as seven numbered lines. Line 1, p or q, opens a box that runs to line 6. Line 2, p, opens a box "
-       "with line 3, q or p by or introduction from 2. Line 4, q, opens a box with line 5, q or p from 4. Line 6 is "
-       "q or p by or elimination from 1 and the boxes from 2 to 3 and from 4 to 5. Line 7, outside all boxes, is the "
-       "conclusion by implication introduction from the box from 1 to 6.")
+       "same proof as seven numbered lines. Each box of the proof is drawn as a vertical line at its left side. Line "
+       "1, p or q, opens a box that runs to line 6. Line 2, p, opens a box with line 3, q or p by or introduction "
+       "from 2. Line 4, q, opens a box with line 5, q or p from 4. Line 6 is q or p by or elimination from 1 and the "
+       "boxes from 2 to 3 and from 4 to 5. Line 7, outside all boxes, is the conclusion by implication introduction "
+       "from the box from 1 to 6.")
 
 
 @figure("f2-pnd-fitch", size=(FULL, 2.5), alt=ALT)

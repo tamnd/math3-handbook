@@ -6,7 +6,7 @@ C1 defined a preconditioner for a symmetric positive definite $A$ and proved tha
 
 ## PCG as CG in another inner product
 
-::: proposition prop:pcd-pcg (What PCG minimizes)
+::: proposition prop:pcd-pcg (What PCG minimizes) {lean="none: the statement is about the iterates of the PCG recurrence, and the CG iteration is not modelled in Lean"}
 Let $A$ and $M$ be symmetric positive definite, and let $x_k$, $r_k$, $\alpha_k$ and $\beta_k$ come from the PCG recurrence @eq:itm-pcg with $x_0 = 0$.
 
 1. $x_k$ minimizes $\lVert x^{*} - x \rVert_A$ over $x \in \mathcal{K}_k(M^{-1} A, M^{-1} b)$.
@@ -74,7 +74,7 @@ Let $A$ and $M = M_1 M_2$ be invertible. **Left preconditioning** applies a Kryl
 
 Left and right are the cases $M_2 = I$ and $M_1 = I$ of the split form. PCG is the split form with $M_1 = C$ and $M_2 = C^{\mathsf T}$. That is the form that keeps a symmetric $A$ symmetric (@exr:pcd-split-symmetric). All three matrices $M^{-1} A$, $A M^{-1}$ and $M_1^{-1} A M_2^{-1}$ are similar, so they share eigenvalues. GMRES on them is still not the same method.
 
-::: proposition prop:pcd-left-right-norms (What GMRES minimizes)
+::: proposition prop:pcd-left-right-norms (What GMRES minimizes) {lean="none: the statement compares the iterates of GMRES on the three systems mapped back to x, a change of variables in the Krylov spaces that is not done here"}
 Run GMRES from $u_0 = 0$ on each form of @def:pcd-split, and let $x_k$ be the $k$th iterate mapped back to $x$. In all three forms $x_k$ lies in $\mathcal{K}_k(M^{-1} A, M^{-1} b)$. Left preconditioning minimizes $\lVert M^{-1} (b - A x) \rVert_2$ over this space. Right preconditioning minimizes $\lVert b - A x \rVert_2$. Split preconditioning minimizes $\lVert M_1^{-1} (b - A x) \rVert_2$.
 :::
 
@@ -90,7 +90,7 @@ So the three forms search the same space and differ only in the norm. Right prec
 
 Right preconditioning has a further use. In GMRES with right preconditioning the Arnoldi process runs on $A M^{-1}$, and the iterate is $x_k = M^{-1} V_k y_k$. Saad noticed that one may store $z_j = M^{-1} v_j$ instead and let the preconditioner change with $j$ [@saad1993].
 
-::: definition def:pcd-flexible-gmres (Flexible GMRES)
+::: definition def:pcd-flexible-gmres (Flexible GMRES) {lean="none: a definition of an algorithm by a change of the Arnoldi process, and Mathlib has no Arnoldi process"}
 Let $M_1, M_2, \dots$ be invertible. **Flexible GMRES** computes $z_j = M_j^{-1} v_j$ and orthogonalizes $A z_j$ against $v_1, \dots, v_j$ as in Arnoldi. This gives $A Z_k = V_{k + 1} \tilde{H}_k$ with $Z_k = [z_1, \dots, z_k]$. It takes $x_k = Z_k y_k$, where $y_k$ minimizes $\lVert \beta e_1 - \tilde{H}_k y \rVert_2$ and $\beta = \lVert b \rVert_2$.
 :::
 

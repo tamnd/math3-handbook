@@ -26,7 +26,7 @@ So $Q_1 Q_2$ times $R_2 R_1$ is a QR factorization of $M$, which is invertible. 
 
 Forming $M$ costs of order $n^{3}$ flops. The implicit Q theorem avoids it: only $Q e_1$, a multiple of $M e_1$, is needed.
 
-::: definition def:qra-francis-step (Francis double shift step)
+::: definition def:qra-francis-step (Francis double shift step) {lean="none: a definition of an algorithm by reflections in pseudocode, and Mathlib has no Householder reflections in given coordinates"}
 Let $H$ be real unreduced upper Hessenberg, and $s$ and $t$ real. A **Francis double shift step** finds a reflection $P_1$ in the coordinates $1, 2, 3$ that maps $M e_1$ of @eq:qra-first-column to a multiple of $e_1$, and forms $P_1 H P_1$. It then applies reflections $P_2, \dots, P_{n - 2}$, with $P_k$ in the coordinates $k, k + 1, k + 2$, and a reflection $P_{n - 1}$ in the coordinates $n - 1, n$. Each $P_k$ zeroes the entries of column $k - 1$ below the subdiagonal. The result is $H'' = Z^{\mathsf T} H Z$ with $Z = P_1 \cdots P_{n - 1}$.
 :::
 
@@ -46,7 +46,7 @@ One Francis step on a $6 \times 6$ Hessenberg matrix. After each reflection $P_1
 
 As the iteration runs, subdiagonal entries become negligible, first at the bottom. We set them to zero and split the matrix.
 
-::: proposition prop:qra-deflation (Deflation)
+::: proposition prop:qra-deflation (Deflation) {lean="none: the bound needs the 2-norm of a matrix with one nonzero entry and the bound of each entry by the 2-norm, and Mathlib has the matrix 2-norm only as a scoped instance without these facts"}
 Let $H$ be upper Hessenberg with
 $$ \lvert h_{k + 1, k} \rvert \le u \bigl( \lvert h_{kk} \rvert + \lvert h_{k + 1, k + 1} \rvert \bigr) . $$ {#eq:qra-deflation-test}
 Let $\hat H$ be $H$ with $h_{k + 1, k}$ replaced by zero. Then $\hat H = H + E$ with $\lVert E \rVert_2 \le 2 u \lVert H \rVert_2$, and the eigenvalues of $\hat H$ are those of its diagonal blocks of orders $k$ and $n - k$.

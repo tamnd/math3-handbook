@@ -7,7 +7,7 @@ A friend shows you a coin and tosses it 20 times. It shows heads 16 times. Is th
 ## How surprising is a result
 
 Suppose that the coin is fair. Then the number $X$ of heads in 20 tosses has the distribution $\operatorname{Bin}(20, \frac{1}{2})$, with the mean 10 and the standard deviation $\sqrt{5} \approx 2.24$. The result 16 is 6 above the mean. We do not ask for the probability of exactly 16 heads, because each single value is unlikely. We ask for the probability of a result at least as far from the mean as 16:
-$$ P(X \ge 16) = \frac{\binom{20}{16} + \binom{20}{17} + \binom{20}{18} + \binom{20}{19} + \binom{20}{20}}{2^{20}} = \frac{4845 + 1140 + 190 + 20 + 1}{1\,048\,576} = \frac{6196}{1\,048\,576} \approx 0.0059. $$
+$$ \begin{aligned} P(X \ge 16) &= \frac{\binom{20}{16} + \binom{20}{17} + \binom{20}{18} + \binom{20}{19} + \binom{20}{20}}{2^{20}} \\ &= \frac{4845 + 1140 + 190 + 20 + 1}{1\,048\,576} = \frac{6196}{1\,048\,576} \approx 0.0059. \end{aligned} $$
 A coin that favours tails is as suspect as a coin that favours heads. By the symmetry of @sec:bdi-shape, $P(X \le 4)$ is also about 0.0059. So a fair coin gives a result at least as far from 10 as 16 with the probability of about 0.012, about once in 85 series of 20 tosses. @fig:bdi-tail shows these results.
 
 ::: figure fig:bdi-tail {fig=s21-bdi-tail width=0.85}

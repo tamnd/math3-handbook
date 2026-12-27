@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.14pt" height="112.44pt" viewBox="0 0 369.14 112.44">
 <!-- figure f6-abc-snake from figs/F6/f6-abc-snake.py, function snake; fig:abc-snake -->
-<metadata id="m3-figure">{"name": "f6-abc-snake", "source": "figs/F6/f6-abc-snake.py", "function": "snake", "labels": ["fig:abc-snake"], "sha256": "ac290ab118b2e9e3ace14fb2eca230134bc2d59650615110a62ac5666e01f108", "alt": "Left: a grid with the kernels of a, b, c on top, the rows A, B, C, 0 and 0, A', B', C' in the middle, and the cokernels of a, b, c at the bottom, with a long curved arrow delta from ker c around the right side and the bottom to coker a. Right: the same grid for the rows 0, Z/2, Z/4, Z/2, 0 and the vertical maps 0, 2, 0, with every kernel and cokernel a group of order 2 and delta an isomorphism."}</metadata>
+<metadata id="m3-figure">{"name": "f6-abc-snake", "source": "figs/F6/f6-abc-snake.py", "function": "snake", "labels": ["fig:abc-snake"], "sha256": "42d05d1fbac56bd518ac3014f11563f23c0fe189e878a5b40fea136d44795b8d", "alt": "Left: a grid with the kernels of a, b, c on top, the rows A, B, C, 0 and 0, A', B', C' in the middle, and the cokernels of a, b, c at the bottom, with a long arrow delta that bends in straight pieces from ker c around the right side and the bottom to coker a. Right: the same grid for the rows 0, Z/2, Z/4, Z/2, 0 and the vertical maps 0, 2, 0, with every kernel and cokernel a group of order 2 and delta an isomorphism."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

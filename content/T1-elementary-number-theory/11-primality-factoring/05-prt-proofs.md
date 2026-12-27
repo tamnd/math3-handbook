@@ -39,6 +39,9 @@ Let $n \geq 1$. Then $F_n$ is prime if and only if $3^{(F_n - 1)/2} \equiv -1 \p
 @sec:rcp-applications proved the congruence for a prime $F_n$. Conversely, if it holds, then $3^{F_n - 1} \equiv 1$. The only prime factor of $F_n - 1 = 2^{2^n}$ is 2, and $3^{(F_n - 1)/2} \equiv -1 \not\equiv 1$. So $F_n$ is prime by @thm:prt-lucas.
 :::
 
+::: lean prop:prt-pepin
+:::
+
 Pépin gave the test in 1877 [@pepin1877]. It takes $2^n - 1$ squarings modulo $F_n$. The **Fermat numbers** $F_0, \dots, F_4$ are prime, and no other Fermat prime is known.
 
 ## Mersenne numbers

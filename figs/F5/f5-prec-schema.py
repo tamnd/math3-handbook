@@ -13,9 +13,9 @@ from mhb.figlib import FULL, figure
 CHAIN = [p_eval(P_MULT, 3, y) for y in range(5)]
 assert CHAIN == [0, 3, 6, 9, 12]
 
-ALT = ("A chain of five boxes from left to right: f(x) gives h(x, 0) = 0, then arrows labelled g(x, 0, .), g(x, 1, .), "
-       "g(x, 2, .), g(x, 3, .) lead to h(x, 1) = 3, h(x, 2) = 6, h(x, 3) = 9 and h(x, 4) = 12, for x = 3 and "
-       "h = mult.")
+ALT = ("A chain of six boxes from left to right: from the box x = 3 an arrow labelled f leads to h(x, 0) = 0, then "
+       "arrows labelled g(x, 0, .), g(x, 1, .), g(x, 2, .), g(x, 3, .) lead to h(x, 1) = 3, h(x, 2) = 6, h(x, 3) = 9 "
+       "and h(x, 4) = 12, for x = 3 and h = mult.")
 
 
 @figure("f5-prec-schema", size=(FULL, 1.5), alt=ALT)

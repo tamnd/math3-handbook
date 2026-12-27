@@ -17,7 +17,7 @@ Let $U \subseteq \mathbb{C}$ be open. A function $f \colon U \to \mathbb{C}$ is 
 
 The angle in the definition has a sign. A map that keeps the size of each angle and reverses its sign, such as $z \mapsto \bar z$, is not conformal in this sense. Some books call such maps anticonformal.
 
-::: theorem thm:conf-holomorphic-conformal (Holomorphic maps are conformal)
+::: theorem thm:conf-holomorphic-conformal (Holomorphic maps are conformal) {lean="none: the statement uses conformal maps that keep the oriented angles, which this library has not defined yet"}
 Let $U$ be open, let $f \colon U \to \mathbb{C}$ be differentiable at $a \in U$ as a map of $\mathbb{R}^2$, and let $Df(a)$ be invertible. Then $f$ is conformal at $a$ exactly when $f$ is complex differentiable at $a$. In that case $f'(a) \ne 0$, and $Df(a)$ is the multiplication by $f'(a)$, a rotation by $\arg f'(a)$ followed by a scaling by $|f'(a)|$.
 :::
 
@@ -25,9 +25,6 @@ Let $U$ be open, let $f \colon U \to \mathbb{C}$ be differentiable at $a \in U$ 
 Write $L = Df(a)$. If $f$ is complex differentiable at $a$, then $L v = f'(a) v$ for all $v$ (@thm:hol-cauchy-riemann), and $f'(a) \ne 0$ since $L$ is invertible. Then $\frac{L v_2}{L v_1} = \frac{v_2}{v_1}$, so the angles are kept.
 
 Conversely, let $L$ keep angles, and put $w = L(1) \ne 0$. The angle from $1$ to $i$ is $\frac{\pi}{2}$, so $\frac{L(i)}{w}$ has the argument $\frac{\pi}{2}$, and $L(i) = t i w$ for some $t > 0$. The angle from $1$ to $1 + i$ is $\frac{\pi}{4}$. Since $L(1 + i) = w (1 + ti)$, the number $1 + ti$ has the argument $\frac{\pi}{4}$, so $t = 1$. Then $L(x + iy) = x w + y i w = w (x + iy)$ for real $x$ and $y$. So $L$ is the multiplication by $w$, and $f$ is complex differentiable at $a$ with $f'(a) = w$ (@def:hol-complex-differentiable).
-:::
-
-::: lean thm:conf-holomorphic-conformal
 :::
 
 So a [[holomorphic-function]] is conformal at each point where its derivative is not $0$. @fig:conf-angles shows the map $z \mapsto z^2$ near $a = 1 + 0.5i$. The two lines through $a$ go to two parabolas through $a^2$, and the parabolas meet at the same angle as the lines.

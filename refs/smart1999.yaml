@@ -1,0 +1,12 @@
+key: smart1999
+type: article
+authors: [Nigel P. Smart]
+title: "The discrete logarithm problem on elliptic curves of trace one"
+journal: Journal of Cryptology
+volume: 12
+number: 3
+year: 1999
+pages: 193-196
+doi: 10.1007/s001459900052
+open: false
+note: Solves the discrete logarithm on a curve over F_p with p points by a lift to the p-adic numbers.

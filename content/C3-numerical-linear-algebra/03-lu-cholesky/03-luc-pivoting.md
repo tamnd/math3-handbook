@@ -24,7 +24,7 @@ For rook pivoting the worst case lies between the two others. The bound $\rho_n 
 
 ## Growth in practice
 
-::: proposition prop:luc-growth-order (Growth of the three strategies)
+::: proposition prop:luc-growth-order (Growth of the three strategies) {lean="none: the bounds for complete and rook pivoting rest on analyses that the text quotes without proof, and Mathlib has no elimination with pivoting"}
 For every matrix and every $k$, the multipliers of all three strategies satisfy $\lvert l_{ik} \rvert \le 1$, so the active block at most doubles its largest entry at each step and $\rho_n \le 2^{n - 1}$. Complete pivoting satisfies @eq:luc-complete-bound, and rook pivoting satisfies $\rho_n \le 1.5 \, n^{\frac{3}{4} \ln n}$.
 :::
 

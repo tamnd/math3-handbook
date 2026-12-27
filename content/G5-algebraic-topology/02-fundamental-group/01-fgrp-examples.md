@@ -12,6 +12,9 @@ As in Chapter 1, a map is a continuous function, and $I = [0, 1]$. A *path* in a
 Let $x_0 \in X$. A **loop at a point** $x_0$ is a path $f \colon I \to X$ with $f(0) = f(1) = x_0$. The point $x_0$ is the basepoint of the loop. The constant loop $c_{x_0}$ has the value $x_0$ at each $s \in I$.
 :::
 
+::: lean def:fgrp-loop
+:::
+
 A loop at $x_0$ is the same as a map from the circle. The quotient map $\omega_1 \colon I \to S^1$, $\omega_1(s) = (\cos 2\pi s, \sin 2\pi s)$, glues $0$ to $1$ and induces a homeomorphism $I/\{0 \sim 1\} \cong S^1$ (@prop:spq-circle). A loop $f$ has $f(0) = f(1)$, so by @thm:spq-quotient-universal there is exactly one map $\hat{f} \colon S^1 \to X$ with $\hat{f} \circ \omega_1 = f$, and $\hat{f}(1, 0) = x_0$. Conversely, each map $g \colon S^1 \to X$ with $g(1, 0) = x_0$ gives the loop $g \circ \omega_1$.
 
 ::: example ex:fgrp-circle-loops (Loops in the circle)

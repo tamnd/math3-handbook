@@ -38,7 +38,7 @@ Vậy $p^k$ có một căn nguyên thủy với mọi $k \geq 1$.
 2. Theo định lý nhị thức, $(g + p)^{p-1} \equiv g^{p-1} + (p - 1) g^{p-2} p \equiv 1 - p g^{p-2} \pmod{p^2}$, và $p g^{p-2} \not\equiv 0 \pmod{p^2}$, vì $p \nmid g$. Lớp của $g + p$ modulo $p$ là lớp của $g$, nên nó là một căn nguyên thủy modulo $p$.
 :::
 
-::: pitfall pit:ord-lift-fails (Một căn nguyên thủy modulo p có thể không còn là căn nguyên thủy modulo p bình phương)
+::: pitfall pit:ord-lift-fails (Căn nguyên thủy modulo p có thể không nâng lên modulo p bình phương)
 Trường hợp của phần 2 có xảy ra, nhưng hiếm. Số 10 là một căn nguyên thủy modulo 487, và đồng thời $10^{486} \equiv 1 \pmod{487^2}$. Vậy 10 có cấp 486 modulo $487^2$, không phải $\varphi(487^2) = 486 \cdot 487$, và $10 + 487 = 497$ là một căn nguyên thủy modulo mọi lũy thừa của 487. Với cơ số 2, các số nguyên tố duy nhất nhỏ hơn $10^{15}$ với $2^{p-1} \equiv 1 \pmod{p^2}$ là 1093 và 3511.
 :::
 

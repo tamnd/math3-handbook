@@ -1,0 +1,12 @@
+key: shannon1956
+type: article
+authors: [Claude E. Shannon]
+title: The zero error capacity of a noisy channel
+journal: IRE Transactions on Information Theory
+volume: 2
+number: 3
+year: 1956
+pages: 8-19
+doi: 10.1109/TIT.1956.1056798
+open: false
+note: Defines the capacity of a channel if no error is allowed, and gives the code of five words of length 2 for the pentagon.

@@ -1,7 +1,7 @@
 ---
 title: "Cắt bỏ"
 source: content/G5-algebraic-topology/07-exact-sequences-excision/03-exc-excision.md
-source_hash: "ccb59689"
+source_hash: "743a4bd1"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,6 +81,9 @@ vì cả hai nhóm đều tự do trên các đơn hình nằm trong $B$ nhưng 
 
 ::: definition def:exc-good-pair (Cặp tốt)
 Một cặp $(X, A)$ là một **cặp tốt** nếu $A$ là một không gian con đóng khác rỗng của $X$ và là một co rút biến dạng của một tập đóng $V$ có phần trong chứa $A$.
+:::
+
+::: lean def:exc-good-pair
 :::
 
 Chẳng hạn, $(D^n, S^{n-1})$ là một cặp tốt, với $V = \{ x : \frac{1}{2} \le |x| \le 1 \}$. Một điểm $x$ có một lân cận đóng đồng phôi với một đĩa đóng cho một cặp tốt $(X, \{ x \})$.
