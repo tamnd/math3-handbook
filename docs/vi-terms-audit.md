@@ -5147,7 +5147,7 @@ Words that need a choice:
 | martingale problem | bài toán martingale |
 | change of measure; density process; Novikov's criterion | phép đổi độ đo; quá trình mật độ; tiêu chuẩn Novikov |
 | Cameron-Martin space; inverse Gaussian distribution | không gian Cameron-Martin; phân phối Gauss nghịch đảo |
-| Brownian filtration; martingale representation theorem | bộ lọc Brown; định lý biểu diễn martingale |
+| Brownian filtration; martingale representation theorem; Itô representation theorem | bộ lọc Brown; định lý biểu diễn martingale; định lý biểu diễn Itô |
 | multiple Wiener-Itô integral; Wiener chaos expansion | tích phân Wiener-Itô bội; khai triển hỗn loạn Wiener. Hỗn loạn is also the chaos of dynamical systems in Section 5.1, and the word Wiener stays next to it |
 | Malliavin derivative; Clark-Ocone formula | đạo hàm Malliavin; công thức Clark-Ocone |
 | local time; occupation times formula | thời gian địa phương; công thức thời gian lưu trú |
