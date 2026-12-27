@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.78pt" height="182.31pt" viewBox="0 0 343.78 182.31">
 <!-- figure p7-dlth-wilks-geometry from figs/P7/p7-dlth-wilks-geometry.py, function geometry; fig:dlth-wilks-geometry -->
-<metadata id="m3-figure">{"name": "p7-dlth-wilks-geometry", "source": "figs/P7/p7-dlth-wilks-geometry.py", "function": "geometry", "labels": ["fig:dlth-wilks-geometry"], "sha256": "3b6abff64ae672008fb5cf1506cb7c62f22cfa9b1116618e1e5cbdc465d6f8c2", "alt": "(a) Two ellipses around a point above. The larger one touches a line through 0 at a second point. (b) Two circles around a point, and a line through 0 that touches the larger one. A dashed segment joins the center and the point of contact at a right angle."}</metadata>
+<metadata id="m3-figure">{"name": "p7-dlth-wilks-geometry", "source": "figs/P7/p7-dlth-wilks-geometry.py", "function": "geometry", "labels": ["fig:dlth-wilks-geometry"], "sha256": "f23f0eb83cbfd36eb7a0d74fec992134151ccc5433547b720441f224999ae8b2", "alt": "(a) Two ellipses around a point above. The larger one touches a line through 0 at a second point. (b) Two circles around a point, and a line through 0 that touches the larger one. A dashed segment joins the center and the point of contact at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -112,9 +112,6 @@
 <use xlink:href="#glyph-1-1" x="21.652" y="11.589"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="13.878" y="151.897"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="65.67" y="65.189"/>
 </g>
 <g fill="#1f2328">
@@ -128,6 +125,9 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="102.988" y="127.055"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-0" x="25.012" y="152.32"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="35.365" y="174.51"/>
@@ -191,9 +191,6 @@
 <use xlink:href="#glyph-1-1" x="220.795" y="11.589"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="212.574" y="151.897"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="283.455" y="59.734"/>
 </g>
 <g fill="#1f2328">
@@ -205,6 +202,9 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="319.869" y="109.482"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-0" x="223.708" y="152.32"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="231.501" y="174.51"/>
