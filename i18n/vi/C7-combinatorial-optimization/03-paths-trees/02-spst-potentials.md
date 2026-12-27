@@ -1,7 +1,7 @@
 ---
 title: "Thế"
 source: content/C7-combinatorial-optimization/03-paths-trees/02-spst-potentials.md
-source_hash: "6fdcd3d3"
+source_hash: "9e42de6e"
 translator: agent
 reviewed_by: ""
 ---
