@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="227.78pt" height="165.09pt" viewBox="0 0 227.78 165.09">
 <!-- figure n12-ubd-multiplication from figs/N12/n12-ubd-multiplication.py, function multiplication; fig:ubd-multiplication -->
-<metadata id="m3-figure">{"name": "n12-ubd-multiplication", "source": "figs/N12/n12-ubd-multiplication.py", "function": "multiplication", "labels": ["fig:ubd-multiplication"], "sha256": "ae11b16f00b3997fe749474d36a3ca3a13de5052681dadca04995369ae60aaee", "alt": "Axes from 0 to 2 across and 0 to 2.3 up. The graph of g rises along the diagonal from (0, 0) to (1, 1), jumps, and runs flat at height 2 from 1 to 2. On the vertical axis a thick bar covers [0, 1], the approximate eigenvalues, and a large dot at 2 marks the eigenvalue 2."}</metadata>
+<metadata id="m3-figure">{"name": "n12-ubd-multiplication", "source": "figs/N12/n12-ubd-multiplication.py", "function": "multiplication", "labels": ["fig:ubd-multiplication"], "sha256": "ae11b16f00b3997fe749474d36a3ca3a13de5052681dadca04995369ae60aaee", "alt": "Hệ trục từ 0 đến 2 theo chiều ngang và từ 0 đến 2.3 theo chiều đứng. Đồ thị của g đi lên theo đường chéo từ (0, 0) đến (1, 1), nhảy lên, rồi nằm ngang ở độ cao 2 từ 1 đến 2. Trên trục đứng, một thanh đậm phủ [0, 1], các trị riêng xấp xỉ, và một chấm lớn tại 2 đánh dấu trị riêng 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.04pt" height="70.82pt" viewBox="0 0 370.04 70.82">
-<!-- figure s11-for-distance from figs/S11/s11-for-distance.py; fig:for-distance -->
-<metadata id="m3-figure">{"name": "s11-for-distance", "source": "figs/S11/s11-for-distance.py", "function": "", "labels": ["fig:for-distance"], "sha256": "0eb611963c8a7a9f10b6610345cd20c3c56e967d620b146918fdd5920616a9f9"}</metadata>
+<!-- figure s11-for-distance from figs/S11/s11-for-distance.py, function tikz; fig:for-distance -->
+<metadata id="m3-figure">{"name": "s11-for-distance", "source": "figs/S11/s11-for-distance.py", "function": "tikz", "labels": ["fig:for-distance"], "sha256": "71533d59e677dbb5832fcf18c647d0f0eaf4748e8fa55a5d8d4dbc87f83f3465", "alt": "A number line of the distance d in kilometres. Dots at 0, 60, 120, 180 and 240 carry the labels t equal to 0, 1, 2, 3 and 4. A curved arrow marked plus 60 goes from each dot to the next."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

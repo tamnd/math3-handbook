@@ -5091,6 +5091,123 @@
     vi: []
   home: P5/10-gaussian-channel/08-gchn-epi
   prerequisites: [differential-entropy]
+- id: distortion-function
+  term:
+    en: distortion function
+    vi: hàm độ méo
+  forms:
+    en: []
+    vi: []
+  home: P5/11-rate-distortion/02-ratd-function
+  prerequisites: [random-variable]
+- id: rate-distortion-function
+  term:
+    en: rate distortion function
+    vi: hàm tốc độ theo độ méo
+  forms:
+    en: []
+    vi: []
+  home: P5/11-rate-distortion/02-ratd-function
+  prerequisites: [distortion-function, mutual-information]
+- id: test-channel
+  term:
+    en: test channel
+    vi: kênh thử
+  forms:
+    en: [test channels]
+    vi: []
+  home: P5/11-rate-distortion/02-ratd-function
+  prerequisites: [distortion-function, mutual-information]
+- id: distortion-typical-pair
+  term:
+    en: distortion typical pair
+    vi: cặp điển hình theo độ méo
+  forms:
+    en: []
+    vi: []
+  home: P5/11-rate-distortion/05-ratd-coding
+  prerequisites: [test-channel, jointly-typical-sequences]
+- id: scalar-quantizer
+  term:
+    en: scalar quantizer
+    vi: bộ lượng tử hóa vô hướng
+  forms:
+    en: [scalar quantizers]
+    vi: []
+  home: P5/11-rate-distortion/08-ratd-quantizers
+  prerequisites: [rate-distortion-function]
+- id: multiple-access-channel
+  term:
+    en: multiple access channel
+    vi: kênh đa truy nhập
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/02-mbch-mac
+  prerequisites: [channel-code]
+- id: capacity-region
+  term:
+    en: capacity region
+    vi: miền dung lượng
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/02-mbch-mac
+  prerequisites: [multiple-access-channel, channel-capacity]
+- id: time-sharing
+  term:
+    en: time sharing
+    vi: chia sẻ thời gian
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/02-mbch-mac
+  prerequisites: [capacity-region]
+- id: successive-decoding
+  term:
+    en: successive decoding
+    vi: giải mã lần lượt
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/05-mbch-gaussian-mac
+  prerequisites: [multiple-access-channel, gaussian-channel]
+- id: broadcast-channel
+  term:
+    en: broadcast channel
+    vi: kênh quảng bá
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/06-mbch-broadcast
+  prerequisites: [channel-code, capacity-region]
+- id: degraded-broadcast-channel
+  term:
+    en: degraded broadcast channel
+    vi: kênh quảng bá suy giảm
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/06-mbch-broadcast
+  prerequisites: [broadcast-channel]
+- id: superposition-code
+  term:
+    en: superposition code
+    vi: mã chồng chất
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/07-mbch-superposition
+  prerequisites: [degraded-broadcast-channel, random-coding]
+- id: mrs-gerber-lemma
+  term:
+    en: "Mrs. Gerber's lemma"
+    vi: bổ đề bà Gerber
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/08-mbch-degraded-converse
+  prerequisites: [shannon-entropy]
 
 # P6 Stochastic Calculus, Chapter 1
 - id: finite-variation-process
@@ -5812,6 +5929,58 @@
     vi: []
   home: P7/04-optimal-tests/09-umpt-hellinger
   prerequisites: [hellinger-affinity, total-variation-distance]
+# P6 Stochastic Calculus, Chapter 7
+- id: density-process
+  term:
+    en: density process
+    vi: quá trình mật độ
+  forms:
+    en: [density processes]
+    vi: []
+  home: P6/07-girsanov/02-girs-density
+  prerequisites: [radon-nikodym-derivative, conditional-expectation, uniformly-integrable-martingale]
+- id: girsanov-theorem
+  term:
+    en: Girsanov's theorem
+    vi: định lý Girsanov
+  home: P6/07-girsanov/03-girs-girsanov
+  prerequisites: [density-process, stochastic-exponential, local-martingale, quadratic-covariation]
+- id: novikov-criterion
+  term:
+    en: Novikov's criterion
+    vi: tiêu chuẩn Novikov
+  home: P6/07-girsanov/04-girs-novikov
+  prerequisites: [stochastic-exponential, quadratic-variation-process]
+- id: kazamaki-criterion
+  term:
+    en: Kazamaki's criterion
+    vi: tiêu chuẩn Kazamaki
+  home: P6/07-girsanov/04-girs-novikov
+  prerequisites: [novikov-criterion]
+- id: cameron-martin-space
+  term:
+    en: Cameron-Martin space
+    vi: không gian Cameron-Martin
+  forms:
+    en: [Cameron-Martin spaces]
+    vi: []
+  home: P6/07-girsanov/05-girs-cameron-martin
+  prerequisites: [wiener-measure]
+- id: cameron-martin-theorem
+  term:
+    en: Cameron-Martin theorem
+    vi: định lý Cameron-Martin
+  home: P6/07-girsanov/05-girs-cameron-martin
+  prerequisites: [cameron-martin-space, wiener-integral, girsanov-theorem]
+- id: inverse-gaussian-distribution
+  term:
+    en: inverse Gaussian distribution
+    vi: phân phối Gauss nghịch đảo
+  forms:
+    en: [inverse Gaussian distributions]
+    vi: []
+  home: P6/07-girsanov/07-girs-first-passage
+  prerequisites: [hitting-time, girsanov-theorem]
 # P6 Stochastic Calculus, Chapter 6
 - id: weak-solution-sde
   term:
@@ -5958,3 +6127,103 @@
     vi: []
   home: P7/05-m-estimators/10-mzes-heavy-tails
   prerequisites: [m-estimator]
+# P7 Mathematical Statistics, Chapter 6
+- id: multivariate-delta-method
+  term:
+    en: multivariate delta method
+    vi: phương pháp delta nhiều biến
+  forms:
+    en: []
+    vi: []
+  home: P7/06-delta-method/02-dlth-delta
+  prerequisites: [convergence-in-distribution, delta-method]
+- id: second-order-delta-method
+  term:
+    en: second-order delta method
+    vi: phương pháp delta bậc hai
+  forms:
+    en: []
+    vi: []
+  home: P7/06-delta-method/02-dlth-delta
+  prerequisites: [multivariate-delta-method]
+- id: asymptotically-linear-estimator
+  term:
+    en: asymptotically linear estimator
+    vi: ước lượng tuyến tính tiệm cận
+  forms:
+    en: [asymptotically linear estimators, asymptotically linear]
+    vi: []
+  home: P7/06-delta-method/02-dlth-delta
+  prerequisites: [multivariate-delta-method]
+- id: bahadur-representation
+  term:
+    en: Bahadur representation
+    vi: biểu diễn Bahadur
+  forms:
+    en: []
+    vi: []
+  home: P7/06-delta-method/03-dlth-quantiles
+  prerequisites: [asymptotically-linear-estimator]
+- id: hajek-projection
+  term:
+    en: Hájek projection
+    vi: phép chiếu Hájek
+  forms:
+    en: [Hájek projections]
+    vi: []
+  home: P7/06-delta-method/04-dlth-projections
+  prerequisites: [conditional-expectation]
+- id: linear-rank-statistic
+  term:
+    en: linear rank statistic
+    vi: thống kê hạng tuyến tính
+  forms:
+    en: [linear rank statistics]
+    vi: []
+  home: P7/06-delta-method/05-dlth-rank
+  prerequisites: [rank-sum-test]
+- id: wald-test
+  term:
+    en: Wald test
+    vi: kiểm định Wald
+  forms:
+    en: [Wald tests]
+    vi: []
+  home: P7/06-delta-method/06-dlth-wilks
+  prerequisites: [likelihood-ratio-test]
+- id: score-test
+  term:
+    en: score test
+    vi: kiểm định theo hàm điểm
+  forms:
+    en: [score tests]
+    vi: []
+  home: P7/06-delta-method/06-dlth-wilks
+  prerequisites: [likelihood-ratio-test]
+- id: chi-bar-squared-distribution
+  term:
+    en: chi-bar-squared distribution
+    vi: phân phối khi bình phương trộn
+  forms:
+    en: [chi-bar-squared distributions]
+    vi: []
+  home: P7/06-delta-method/08-dlth-boundary
+  prerequisites: [likelihood-ratio-test]
+- id: bootstrap-consistency
+  term:
+    en: consistency of the bootstrap
+    vi: tính vững của bootstrap
+  forms:
+    en: []
+    vi: []
+  home: P7/06-delta-method/10-dlth-bootstrap
+  prerequisites: [bootstrap]
+- id: edgeworth-expansion
+  term:
+    en: Edgeworth expansion
+    vi: khai triển Edgeworth
+  forms:
+    en: [Edgeworth expansions]
+    vi: []
+  home: P7/06-delta-method/10-dlth-bootstrap
+  prerequisites: [convergence-in-distribution, bootstrap]

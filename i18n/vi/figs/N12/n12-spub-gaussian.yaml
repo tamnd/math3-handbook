@@ -1,2 +1,4 @@
 # The labels of figs/N12/n12-spub-gaussian.py in Vietnamese.
 '(a)~density and histogram': '(a)~mật độ và biểu đồ tần suất'
+alt:
+  n12-spub-gaussian: 'Hai phần. Bên trái: một đường cong giảm dốc từ đỉnh nhọn tại 0 rồi giảm chậm về 0 cho tới 10, với một biểu đồ tần suất gồm chín cột, cột đầu hẹp và các cột khác rộng dần sang phải, có đỉnh bám sát đường cong. Bên phải: một đường cong tăng nhanh từ 0 rồi ổn định ở 1 chia căn 2, khoảng 0.71, được đánh dấu bằng một đường nét đứt.'

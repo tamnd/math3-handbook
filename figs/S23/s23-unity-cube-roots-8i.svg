@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="204.3pt" height="156.29pt" viewBox="0 0 204.3 156.29">
-<!-- figure s23-unity-cube-roots-8i from figs/S23/s23-unity-cube-roots-8i.py; fig:unity-cube-roots-8i -->
-<metadata id="m3-figure">{"name": "s23-unity-cube-roots-8i", "source": "figs/S23/s23-unity-cube-roots-8i.py", "function": "", "labels": ["fig:unity-cube-roots-8i"], "sha256": "ed8a2ed2bb4693140053200b21d94564d5fa4883b84d2f7c4051e721f72c419a"}</metadata>
+<!-- figure s23-unity-cube-roots-8i from figs/S23/s23-unity-cube-roots-8i.py, function tikz; fig:unity-cube-roots-8i -->
+<metadata id="m3-figure">{"name": "s23-unity-cube-roots-8i", "source": "figs/S23/s23-unity-cube-roots-8i.py", "function": "tikz", "labels": ["fig:unity-cube-roots-8i"], "sha256": "0b71228b8e949405d0a666aa2255bdee11aa22bb55df94356a6beae7521e53f6", "alt": "An equilateral triangle on a circle of radius 2 about 0. Its corners are z0 equals the square root of 3 plus i, at the angle pi over 6, z1 equals minus the square root of 3 plus i, and z2 equals minus 2i at the bottom. The angle between the arrows to z2 and z0 is marked 2 pi over 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

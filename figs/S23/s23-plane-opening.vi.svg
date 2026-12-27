@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="257.46pt" height="85.47pt" viewBox="0 0 257.46 85.47">
-<!-- figure s23-plane-opening from figs/S23/s23-plane-opening.py; fig:plane-opening -->
-<metadata id="m3-figure">{"name": "s23-plane-opening", "source": "figs/S23/s23-plane-opening.py", "function": "", "labels": ["fig:plane-opening"], "sha256": "80f8f40b652dcdbb4f3b0df1e4e53c3361c7439feb4281b8a9ee652fc5a807c4"}</metadata>
+<!-- figure s23-plane-opening from figs/S23/s23-plane-opening.py, function tikz; fig:plane-opening -->
+<metadata id="m3-figure">{"name": "s23-plane-opening", "source": "figs/S23/s23-plane-opening.py", "function": "tikz", "labels": ["fig:plane-opening"], "sha256": "694cf00634d8bd7b8f33dafcebe90ba800308d19b394e6b1b06dba0a0d462cfd", "alt": "Bên trái, (a), nửa vòng: phía trên trục số, một mũi tên cong ghi nhân âm 1 đi từ 2 đến âm 2. Bên phải, (b), hai phần tư vòng: có thêm một trục thứ hai hướng lên trên, một mũi tên cong ghi nhân i đi từ 2 đến 2i, và một mũi tên nữa ghi nhân i đi từ 2i đến âm 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

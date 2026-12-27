@@ -388,7 +388,7 @@ volumes:
     slug: monoidal-categories
     shelf: F
     level: graduate
-    budget: 464
+    budget: 469
     prerequisites: [F6, A8]
     msc: ["18M", "18D", "16T"]
     status: writing
@@ -1019,7 +1019,7 @@ volumes:
     slug: integral-equations
     shelf: N
     level: graduate
-    budget: 487
+    budget: 488
     prerequisites: [N8]
     msc: ["45B", "45D", "45E", "47B", "47A", "30E"]
     status: writing
@@ -2374,7 +2374,7 @@ volumes:
     budget: 518
     prerequisites: [T4, P1]
     msc: ["94A", "11T", "68P"]
-    status: writing
+    status: released
   - code: C10
     title: Numerical PDE
     slug: numerical-pde

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.1pt" height="147.63pt" viewBox="0 0 376.1 147.63">
 <!-- figure n12-schr-degeneracy from figs/N12/n12-schr-degeneracy.py, function degeneracy; fig:schr-degeneracy -->
-<metadata id="m3-figure">{"name": "n12-schr-degeneracy", "source": "figs/N12/n12-schr-degeneracy.py", "function": "degeneracy", "labels": ["fig:schr-degeneracy"], "sha256": "d64e670f3bce97e857b5c13a41dfb431e429ba10ba9d3ee0b22a466dcb618e4c", "alt": "Two panels. Left: four horizontal levels at heights 3, 5, 7, 9, carrying 1, 3, 6 and 10 dots, with these numbers written at the right. Right: a triangle of 10 dots at the points (k_1, k_2) with k_1 + k_2 &lt;= 3, each marked with k_3 = 3 - k_1 - k_2, and the line k_1 + k_2 = 3 dashed."}</metadata>
+<metadata id="m3-figure">{"name": "n12-schr-degeneracy", "source": "figs/N12/n12-schr-degeneracy.py", "function": "degeneracy", "labels": ["fig:schr-degeneracy"], "sha256": "d64e670f3bce97e857b5c13a41dfb431e429ba10ba9d3ee0b22a466dcb618e4c", "alt": "Hai phần. Bên trái: bốn mức nằm ngang ở các độ cao 3, 5, 7, 9, mang 1, 3, 6 và 10 chấm, với các số này ghi ở bên phải. Bên phải: một tam giác gồm 10 chấm tại các điểm (k_1, k_2) với k_1 + k_2 &lt;= 3, mỗi chấm ghi k_3 = 3 - k_1 - k_2, và đường thẳng k_1 + k_2 = 3 vẽ nét đứt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

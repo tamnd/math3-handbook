@@ -5,6 +5,8 @@ Method: components add; the script checks the end of the head-to-tail path again
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -110,7 +112,13 @@ U = (4, 1)
 V = (1, 3)
 
 
-def tikz() -> str:
+ALT = ("On a grid the arrow u goes from O 4 right and 1 up, and the arrow v goes on from its end 1 right and 3 up. "
+       "The coloured arrow u plus v goes from O to the end of v. Dashed lines show its steps, 4 plus 1 to the "
+       "right and 1 plus 3 up.")
+
+
+@figure("s23-coord-sum", alt=ALT)
+def tikz(_canvas) -> str:
     O = (0, 0)
     A = add(O, U)
     B = add(A, V)

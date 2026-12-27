@@ -1,3 +1,5 @@
 # The labels of figs/S23/s23-line-same-line.py in Vietnamese.
 '(a) through $A$, along $\mathbf{d}$': '(a) qua $A$, theo $\mathbf{d}$'
 '(b) through $B$, along $\mathbf{e} = -2\mathbf{d}$': '(b) qua $B$, theo $\mathbf{e} = -2\mathbf{d}$'
+alt:
+  s23-line-same-line: 'Cùng một đường thẳng đi lên, vẽ hai lần. Bên trái, (a), qua A, theo d: các điểm t bằng âm 1, 0, 1, 2 và 3 cách đều nhau, t bằng 0 tại A, và mũi tên d chỉ lên về bên phải. Bên phải, (b), qua B, theo e bằng âm 2d: các điểm s bằng 1, 1 phần 2, 0 và âm 1 phần 2, s bằng 0 tại B, và mũi tên e dài gấp đôi d và chỉ xuống về bên trái.'

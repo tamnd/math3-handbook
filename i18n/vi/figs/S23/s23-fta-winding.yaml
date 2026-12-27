@@ -2,3 +2,5 @@
 '(a) $r = 0.5$, winds 0 times': '(a) $r = 0.5$, quấn 0 lần'
 '(b) $r = 1$, winds 2 times': '(b) $r = 1$, quấn 2 lần'
 '(c) $r = 2$, winds 3 times': '(c) $r = 2$, quấn 3 lần'
+alt:
+  s23-fta-winding: 'Ba đường cong khép kín trong mặt phẳng phức, mỗi đường có một chấm tại 0, một chấm ở chỗ đường cong bắt đầu và một đầu mũi tên. (a), r bằng 0.5, quấn 0 lần: cả đường cong nằm bên phải 0. (b), r bằng 1, quấn 2 lần: một vòng lớn và một vòng nhỏ đi quanh 0. (c), r bằng 2, quấn 3 lần: đường cong đi ba vòng quanh 0.'

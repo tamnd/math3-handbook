@@ -2,3 +2,5 @@
 terms up to $\sin t$: số hạng đến $\sin t$
 terms up to $\sin 3t$: số hạng đến $\sin 3t$
 terms up to $\sin 7t$: số hạng đến $\sin 7t$
+alt:
+  a1-fourier-square-wave: 'Ba phần với cùng 32 chấm của một sóng vuông: ở mức 1 trong nửa chu kỳ đầu và ở mức -1 trong nửa chu kỳ sau. Một đường cong trơn qua mỗi phần là một tổng Fourier riêng: một sóng sin ở bên trái, hai sóng sin ở giữa, bốn sóng sin ở bên phải, theo sát các bước nhảy ngày càng tốt hơn.'

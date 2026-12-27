@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.06pt" height="173.45pt" viewBox="0 0 344.06 173.45">
 <!-- figure g17-catz-cn from figs/G17/g17-catz-cn.py, function cn; fig:catz-cn -->
-<metadata id="m3-figure">{"name": "g17-catz-cn", "source": "figs/G17/g17-catz-cn.py", "function": "cn", "labels": ["fig:catz-cn"], "sha256": "36c6d02671f24154a1f3502ad6119d869eb24b4eb75fc4614f42d1096b069f6d", "alt": "Left: a triangle with the corners p, x and y in a disc, with sides that bend toward the inside, and a coloured line of the length 2.65 from p to the midpoint m of the lower side. Right: the triangle in the plane with the same sides. There the coloured line has the length 3.68."}</metadata>
+<metadata id="m3-figure">{"name": "g17-catz-cn", "source": "figs/G17/g17-catz-cn.py", "function": "cn", "labels": ["fig:catz-cn"], "sha256": "36c6d02671f24154a1f3502ad6119d869eb24b4eb75fc4614f42d1096b069f6d", "alt": "Bên trái: một tam giác với các góc p, x và y trong một đĩa, có các cạnh cong vào phía trong, và một đường tô màu có độ dài 2.65 từ p đến trung điểm m của cạnh dưới. Bên phải: tam giác trong mặt phẳng có cùng các cạnh đó. Ở đó đường tô màu có độ dài 3.68."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

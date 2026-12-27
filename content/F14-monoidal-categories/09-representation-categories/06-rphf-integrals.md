@@ -18,7 +18,7 @@ The name comes from the dual algebra. A left integral of $H^*$ is a linear form 
 $$ \sum h_1 \lambda(h_2) = \lambda(h) 1 \qquad (h \in H) . $$ {#eq:rphf-haar}
 For $H = K^G$ write $(L_a h)(b) = h(ab)$. Then @eq:rphf-haar says $\lambda(L_a h) = \lambda(h)$ for all $a \in G$. So $\lambda$ is a multiple of $h \mapsto \sum_{g} h(g)$, an integral over $G$ that is invariant under translation.
 
-Is there always an integral, and is it unique up to a factor? For $\dim H = n$ the definition gives $n^2$ linear equations for $n$ unknown numbers, so a count of equations does not help. We use a structure theorem.
+Is there always a nonzero integral, and is it unique up to a factor? For $\dim H = n$ the definition gives $n^2$ linear equations for $n$ unknown numbers, so a count of equations does not help. We use a structure theorem.
 
 ## Hopf modules
 
@@ -28,7 +28,7 @@ $$ \rho(mh) = \sum m_0 h_1 \otimes m_1 h_2 . $$ {#eq:rphf-hopf-module}
 The space of *coinvariants* is $M^{\mathrm{co}} = \{ m \in M : \rho(m) = m \otimes 1 \}$.
 :::
 
-The algebra $H$ itself is one, with its product and $\rho = \Delta$. More generally for a vector space $U$ the space $U \otimes H$ is one with $(u \otimes h) h' = u \otimes hh'$ and $\rho = 1 \otimes \Delta$. These are all, for each Hopf algebra $H$ over a field, of finite dimension or not.
+The algebra $H$ itself is one, with its product and $\rho = \Delta$. More generally for a vector space $U$ the space $U \otimes H$ is one with $(u \otimes h) h' = u \otimes hh'$ and $\rho = 1 \otimes \Delta$. Up to isomorphism these are all the Hopf modules, for each Hopf algebra $H$ over a field, of finite dimension or not.
 
 ::: theorem thm:rphf-hopf-modules (Structure of Hopf modules)
 Let $H$ be a Hopf algebra and $M$ a right Hopf module over $H$. Then the map

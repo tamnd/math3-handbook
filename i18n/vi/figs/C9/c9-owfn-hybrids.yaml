@@ -2,3 +2,5 @@
 'uniform bits': 'các bit ngẫu nhiên đều'
 'the output of G': 'đầu ra của G'
 'differ in bit 3 only': 'chỉ khác nhau ở bit 3'
+alt:
+  c9-owfn-hybrids: "Sáu hàng H0 đến H5, mỗi hàng năm ô. Ở hàng số i, i ô đầu được tô màu và chứa các bit z của bộ sinh, các ô còn lại để trắng và chứa các bit cân đối u. Một khung đậm đánh dấu ô thứ ba ở các hàng H2 và H3, chỗ duy nhất mà hai hàng này khác nhau. Bên trái khung là tiền tố mà bộ dự đoán nhìn thấy."

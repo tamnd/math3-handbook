@@ -32,7 +32,7 @@ assert all(abs(exact(k / 50) - uniform(k / 50)) <= math.sqrt(math.pi) / 4 * X**-
 assert abs(simple(0.05) * math.exp(-0.05) - 0.45297) < 1e-5
 
 ALT = ("Three falling curves on the interval from 0 to 1. A solid curve begins at about 0.177 and falls to about 0.012. A "
-       "dashed curve is close to it, a little lower. A dotted curve comes from far above at the left edge and meets them only "
+       "dashed curve is close to it, a little lower. A dotted curve comes from far above on the left side and meets them only "
        "near a = 0.6.")
 
 

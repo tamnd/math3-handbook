@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.55pt" height="86.27pt" viewBox="0 0 302.55 86.27">
-<!-- figure s23-cx-conj-grid from figs/S23/s23-cx-conj-grid.py; fig:cx-conj-grid -->
-<metadata id="m3-figure">{"name": "s23-cx-conj-grid", "source": "figs/S23/s23-cx-conj-grid.py", "function": "", "labels": ["fig:cx-conj-grid"], "sha256": "54dbd8670532a5e012d27fc0a8a3bc8f840a3f342f79ac61c296660dbe435b5d"}</metadata>
+<!-- figure s23-cx-conj-grid from figs/S23/s23-cx-conj-grid.py, function tikz; fig:cx-conj-grid -->
+<metadata id="m3-figure">{"name": "s23-cx-conj-grid", "source": "figs/S23/s23-cx-conj-grid.py", "function": "tikz", "labels": ["fig:cx-conj-grid"], "sha256": "7a83605208499f92db3d85522aead574f66190b081e4a44845882d05dd9f5cc8", "alt": "Two tables with 2 rows and 2 columns. Left, (a), rows a and bi, columns a and minus bi: a squared, minus abi, abi, and minus b squared i squared equals b squared; the product is a squared plus b squared. Right, (b), rows 3 and 4i, columns 3 and minus 4i: 9, minus 12i, 12i, and minus 16 i squared equals 16; the product is 25. In both tables the two cells with i are grey and the other two are tinted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

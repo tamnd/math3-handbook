@@ -2,3 +2,5 @@
 'out': 'ra'
 '(a)~the register': '(a)~thanh ghi'
 '(b)~four equations from eight bits': '(b)~bốn phương trình từ tám bit'
+alt:
+  c9-owfn-lfsr: "Bên trái: bốn ô trên một hàng, chứa các bit từ z k đến z k cộng 3. Dây từ hai ô đầu gặp nhau ở một dấu cộng, và tổng đi vào hàng ở đầu bên phải. Bên phải: tám bit đầu ra đầu tiên 0 0 0 1 0 0 1 1, xếp thành bốn hàng, mỗi hàng năm bit, mỗi hàng dịch đi một chỗ. Bốn bit đầu của một hàng là các hệ số của một phương trình, và bit thứ năm, được tô màu, là vế phải của phương trình đó. Nghiệm là c = 1, 1, 0, 0."

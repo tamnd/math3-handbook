@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-centring.py in Vietnamese.
 '(a)~the data': '(a)~dữ liệu'
 '(b)~the centred data': '(b)~dữ liệu đã quy tâm'
+alt:
+  a1-centring: 'Hai phần với cùng một đám 150 điểm. Ở phần bên trái, các trục bắt đầu tại 0 và đám điểm nằm xa gốc tọa độ, với trung bình của nó được đánh dấu bằng một chấm rỗng gần (3.8, 5.8). Ở phần bên phải, đám điểm có cùng hình dạng, nhưng trung bình của nó nằm tại gốc tọa độ.'

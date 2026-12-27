@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="215.52pt" height="127.35pt" viewBox="0 0 215.52 127.35">
-<!-- figure s23-unity-sum-zero from figs/S23/s23-unity-sum-zero.py; fig:unity-sum-zero -->
-<metadata id="m3-figure">{"name": "s23-unity-sum-zero", "source": "figs/S23/s23-unity-sum-zero.py", "function": "", "labels": ["fig:unity-sum-zero"], "sha256": "1033dc3529de77f9e56860a34d3e5e3a8602f3d2ea0a41ffc5de092e500b711c"}</metadata>
+<!-- figure s23-unity-sum-zero from figs/S23/s23-unity-sum-zero.py, function tikz; fig:unity-sum-zero -->
+<metadata id="m3-figure">{"name": "s23-unity-sum-zero", "source": "figs/S23/s23-unity-sum-zero.py", "function": "tikz", "labels": ["fig:unity-sum-zero"], "sha256": "0e434df8c7d7ebb23e5c38e7dc580013eae79d3fd8cb97a524018b4aa0678e8c", "alt": "Bên trái, (a), từ 0: năm mũi tên 1, omega và các lũy thừa bậc 2, 3 và 4 của nó đi từ 0 đến các điểm cách đều nhau trên đường tròn đơn vị. Bên phải, (b), nối đuôi nhau: cũng năm mũi tên đó, mỗi mũi tên vẽ từ điểm cuối của mũi tên trước, tạo thành một ngũ giác đều bắt đầu và kết thúc tại 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

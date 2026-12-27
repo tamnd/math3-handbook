@@ -6,11 +6,19 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from _s11_lik import small_neg
 
+from mhb.figlib import figure  # noqa: E402
+
 POS_X, NEG_X, POS_U, NEG_U = 3, 1, 2, 5
 G = 0.12
 
 
-def tikz() -> str:
+ALT = ("(a), 3x plus 2 minus x minus 5: 3 long tiles x, 1 dashed tile minus x, 2 unit tiles and 5 dashed tiles "
+       "minus 1. (b), zero pairs: one loop around a tile x and the tile minus x, and two loops, each around a unit "
+       "tile and a tile minus 1. (c), 2x minus 3: 2 long tiles x and 3 dashed tiles minus 1.")
+
+
+@figure("s11-lik-zero-pairs", alt=ALT)
+def tikz(_canvas) -> str:
     nx, nu = POS_X - NEG_X, POS_U - NEG_U
     assert (nx, nu) == (2, -3)
     a1, w1, _ = tiles(0, 0, ["x"] * POS_X + ["-x"] * NEG_X + ["1"] * POS_U)      # the -1 tiles get their own columns

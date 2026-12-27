@@ -1,0 +1,3 @@
+# The words of figs/N12/n12-schr-computing.py in Vietnamese.
+alt:
+  n12-schr-computing: 'Một hình vẽ sai số theo bước h từ 0.0125 đến 0.2 trên hai thang lôgarit. Ba hàng, mỗi hàng năm chấm, với n = 1, 2 và 3, mỗi hàng nằm trên một đường thẳng có hệ số góc 2, hàng n = 1 cao nhất, gần 6e-4 tại h = 0.2, và hàng n = 3 thấp nhất, gần 3e-8 tại h = 0.0125. Một đường chấm h^2/(64 n^4) đi qua mỗi hàng.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="390.29pt" height="95.75pt" viewBox="0 0 390.29 95.75">
 <!-- figure a1-eigen-gallery from figs/A1/a1-eigen-gallery.py, function gallery; fig:eigen-gallery -->
-<metadata id="m3-figure">{"name": "a1-eigen-gallery", "source": "figs/A1/a1-eigen-gallery.py", "function": "gallery", "labels": ["fig:eigen-gallery"], "sha256": "14ad49dba584c44287d6880096c1eb7fd078e2c951301e2e42fe49a5084392a2", "alt": "Four small panels: a projection onto a line, a reflection across it, a shear and a quarter turn. The arrows that keep their line are coloured; the rotation has none."}</metadata>
+<metadata id="m3-figure">{"name": "a1-eigen-gallery", "source": "figs/A1/a1-eigen-gallery.py", "function": "gallery", "labels": ["fig:eigen-gallery"], "sha256": "14ad49dba584c44287d6880096c1eb7fd078e2c951301e2e42fe49a5084392a2", "alt": "Bốn phần nhỏ: một phép chiếu lên một đường thẳng, một phép đối xứng qua đường thẳng đó, một phép trượt và một phép quay một phần tư vòng. Các mũi tên giữ nguyên đường thẳng của mình được tô màu; phép quay không có mũi tên nào như vậy."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

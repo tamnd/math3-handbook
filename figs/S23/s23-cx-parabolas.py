@@ -6,6 +6,8 @@ checks that 1 + 2i and 1 - 2i solve the third equation. The vertex (1, c - 1) is
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -143,7 +145,13 @@ S = 0.55
 SHIFT = 7.6
 
 
-def tikz() -> str:
+ALT = ("Three parabolas that open upwards. (a), D equals 16: the vertex is (1, minus 4), and the curve crosses the "
+       "x axis at minus 1 and at 3. (b), D equals 0: the vertex (1, 0) lies on the x axis. (c), D equals minus 16: "
+       "the vertex is (1, 4), and the whole curve lies above the x axis.")
+
+
+@figure("s23-cx-parabolas", alt=ALT)
+def tikz(_canvas) -> str:
     cs = [-3, 1, 5]
     D = [4 - 4 * c for c in cs]
     assert D == [16, 0, -16]

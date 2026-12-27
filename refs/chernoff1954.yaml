@@ -1,0 +1,12 @@
+key: chernoff1954
+type: article
+authors: [Herman Chernoff]
+title: On the Distribution of the Likelihood Ratio
+journal: The Annals of Mathematical Statistics
+volume: 25
+number: 3
+year: 1954
+pages: 573-578
+doi: 10.1214/aoms/1177728725
+open: true
+note: The limit law of the likelihood ratio when the true parameter lies on the surface between the hypothesis and the alternative.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="217.08pt" height="61.46pt" viewBox="0 0 217.08 61.46">
-<!-- figure s11-for-taxi from figs/S11/s11-for-taxi.py; fig:for-taxi -->
-<metadata id="m3-figure">{"name": "s11-for-taxi", "source": "figs/S11/s11-for-taxi.py", "function": "", "labels": ["fig:for-taxi"], "sha256": "c339edff9551f8b5fb63a470357f10d1eef984abf83c14024f074135ae4e4a86"}</metadata>
+<!-- figure s11-for-taxi from figs/S11/s11-for-taxi.py, function tikz; fig:for-taxi -->
+<metadata id="m3-figure">{"name": "s11-for-taxi", "source": "figs/S11/s11-for-taxi.py", "function": "tikz", "labels": ["fig:for-taxi"], "sha256": "a6d276426188bda392bab48abed0cd8df15bea3e0af5aeffd1b0c1c841596764", "alt": "Một thanh gồm một phần 3 màu xám, có nhãn bắt đầu, và sáu phần 2 bằng nhau, có nhãn k bằng 6 km. Số đo dưới cả thanh ghi C bằng 3 cộng 2 nhân 6 bằng 15."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

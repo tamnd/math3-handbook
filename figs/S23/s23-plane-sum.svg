@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="270.27pt" height="109.49pt" viewBox="0 0 270.27 109.49">
-<!-- figure s23-plane-sum from figs/S23/s23-plane-sum.py; fig:plane-sum -->
-<metadata id="m3-figure">{"name": "s23-plane-sum", "source": "figs/S23/s23-plane-sum.py", "function": "", "labels": ["fig:plane-sum"], "sha256": "eb992ee942ac4fe22c76d86cbf2b080f857eb1b576e14453e03c1c5a2d3f35d9"}</metadata>
+<!-- figure s23-plane-sum from figs/S23/s23-plane-sum.py, function tikz; fig:plane-sum -->
+<metadata id="m3-figure">{"name": "s23-plane-sum", "source": "figs/S23/s23-plane-sum.py", "function": "tikz", "labels": ["fig:plane-sum"], "sha256": "2fd729414c1d167486697189cf1d533535ef5aa09b6abc168a1b5895f40804ee", "alt": "Left, (a), the sum: arrows go from 0 to z and to w, dashed sides complete the parallelogram, and the coloured diagonal ends at z plus w. Right, (b), the difference: a coloured arrow marked w minus z goes from z to w, and the same arrow, dashed, goes from 0 to the point w minus z."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

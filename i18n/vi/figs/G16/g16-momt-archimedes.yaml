@@ -1,0 +1,6 @@
+# The labels of figs/G16/g16-momt-archimedes.py in Vietnamese.
+'(a)~the zone': '(a)~đới cầu'
+'(b)~the band': '(b)~dải'
+'(c)~the values of $H = 2\pi h$': '(c)~các giá trị của $H = 2\pi h$'
+alt:
+  g16-momt-archimedes: "Ba khung. Khung thứ nhất cho thấy một mặt cầu với một đới cầu tô nền nằm giữa hai đường tròn nằm ngang ở phía trên xích đạo. Khung thứ hai cho thấy một hình trụ thẳng đứng có cùng bề rộng và chiều cao, với một dải tô nền nằm giữa cùng hai độ cao đó. Khung thứ ba cho thấy một đoạn thẳng đứng từ trừ 2 pi đến 2 pi, với một phần đậm ở phía trên điểm giữa, nằm giữa các giá trị 2 pi h 1 và 2 pi h 2."

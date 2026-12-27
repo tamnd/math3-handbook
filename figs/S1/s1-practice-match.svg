@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="154.98pt" height="134.61pt" viewBox="0 0 154.98 134.61">
-<!-- figure s1-practice-match from figs/S1/s1-practice-match.py; fig:practice-match -->
-<metadata id="m3-figure">{"name": "s1-practice-match", "source": "figs/S1/s1-practice-match.py", "function": "", "labels": ["fig:practice-match"], "sha256": "f61eaadfa439ebed6970bb6321c98f095f3ea928164953ffbd2ae4a0df816530"}</metadata>
+<!-- figure s1-practice-match from figs/S1/s1-practice-match.py, function tikz; fig:practice-match -->
+<metadata id="m3-figure">{"name": "s1-practice-match", "source": "figs/S1/s1-practice-match.py", "function": "tikz", "labels": ["fig:practice-match"], "sha256": "54acbe40569014d9e00dd409bb1f3d7559f32f40814744d21fd6363c90696a68", "alt": "Three pairs of rows, dark counters above and white counters below. (a) 6 dark and 4 white, the white ones far apart, so that both rows are as long as each other. (b) 5 dark and 5 white, the white row longer. (c) 3 dark and 7 white, the dark ones far apart, so that both rows are as long as each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

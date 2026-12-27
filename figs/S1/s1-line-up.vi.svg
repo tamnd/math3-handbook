@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.89pt" height="106.11pt" viewBox="0 0 331.89 106.11">
-<!-- figure s1-line-up from figs/S1/s1-line-up.py; fig:line-up -->
-<metadata id="m3-figure">{"name": "s1-line-up", "source": "figs/S1/s1-line-up.py", "function": "", "labels": ["fig:line-up"], "sha256": "8fbeab9fed0a52fedbd599b5b8b354948b72d9c6e6b09fcd89efee696e05e6d2"}</metadata>
+<!-- figure s1-line-up from figs/S1/s1-line-up.py, function tikz; fig:line-up -->
+<metadata id="m3-figure">{"name": "s1-line-up", "source": "figs/S1/s1-line-up.py", "function": "tikz", "labels": ["fig:line-up"], "sha256": "e20c0b64e9a28c85e0b20f28b3e96d66bd5e8d6d3eaee0e1fa64548b4ab5cee1", "alt": "Năm bạn nhỏ xếp hàng trước một cánh cửa. Dưới các bạn, tính từ cửa, là các từ thứ nhất, thứ hai, thứ ba, thứ tư và thứ năm. Bạn thứ ba mặc áo sẫm màu hơn và có tên là Ben."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

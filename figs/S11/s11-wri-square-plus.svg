@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="182.68pt" height="68.21pt" viewBox="0 0 182.68 68.21">
-<!-- figure s11-wri-square-plus from figs/S11/s11-wri-square-plus.py; fig:wri-square-plus -->
-<metadata id="m3-figure">{"name": "s11-wri-square-plus", "source": "figs/S11/s11-wri-square-plus.py", "function": "", "labels": ["fig:wri-square-plus"], "sha256": "6c3486a9fc480f1f18914629b824aaf06b7d5b3bd2c391b089a54582ef657ae2"}</metadata>
+<!-- figure s11-wri-square-plus from figs/S11/s11-wri-square-plus.py, function tikz; fig:wri-square-plus -->
+<metadata id="m3-figure">{"name": "s11-wri-square-plus", "source": "figs/S11/s11-wri-square-plus.py", "function": "tikz", "labels": ["fig:wri-square-plus"], "sha256": "0d261e54dd3ec5064f32510b4525d9d00902a40d6ad394cca9ed670d644d4b3b", "alt": "Left: a square of 4 rows of 4 small squares, marked n plus 1, squared, equals 4 squared equals 16. Right: a square of 3 rows of 3 small squares and one more grey square beside it, marked n squared plus 1 equals 3 squared plus 1 equals 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

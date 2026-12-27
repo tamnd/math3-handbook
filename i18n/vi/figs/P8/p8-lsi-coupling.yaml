@@ -1,3 +1,5 @@
 # The labels of figs/P8/p8-lsi-coupling.py in Vietnamese.
 '(a)~the masses of $\nu$ and $\mu$': '(a)~các khối lượng của $\nu$ và $\mu$'
 '(b)~a coupling': '(b)~một ghép cặp'
+alt:
+  p8-lsi-coupling: 'Hai phần. (a) Các cặp cột tại các điểm từ 1 đến 5. Các cột bên trái, nu, giảm từ 0.35 xuống 0.1. Các cột bên phải, mu, là 0.1, rồi ba lần 0.25, rồi 0.15. (b) Một lưới với x và y từ 1 đến 5. Các hình tròn nằm trên đường chéo mảnh hoặc ở phía trên nó cho thấy khối lượng đi từ x đến y.'

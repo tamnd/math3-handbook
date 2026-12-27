@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-girs-density-process.py in Vietnamese.
+alt:
+  p6-girs-density-process: "Hai khung. Khung thứ nhất vẽ hai mươi đường đi ngẫu nhiên trên khoảng thời gian từ 0 đến 4 theo thang lôgarit với các mốc 0.01, 0.1, 1 và 10, tất cả bắt đầu ở 1. Chúng tỏa ra, một đường vượt lên trên 10 và nhiều đường rơi xuống dưới 0.1, và một đường thẳng nét đứt đi xuống qua giữa chúng. Khung thứ hai vẽ một đường cong nét liền dao động gần một đường nét đứt ở độ cao 1, kết thúc hơi thấp hơn ở khoảng 0.88, và một đường cong nét chấm bắt đầu gần 0.5 ngay sau thời điểm 0 và đi lên chậm đến khoảng 0.84 tại thời điểm 4."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.01pt" height="194.36pt" viewBox="0 0 277.01 194.36">
 <!-- figure a1-trace-det-plane from figs/A1/a1-trace-det-plane.py, function trace_det; fig:trace-det-plane -->
-<metadata id="m3-figure">{"name": "a1-trace-det-plane", "source": "figs/A1/a1-trace-det-plane.py", "function": "trace_det", "labels": ["fig:trace-det-plane"], "sha256": "8d388e2b24775da0f0c7c6dd8590a5eb92ef2b4b28ed344fc741e26cd7114f2e", "alt": "A parabola opening upward through the origin in the plane of trace and determinant. The inside of the parabola is tinted and marked complex; below it is marked real. Five matrices are marked as points."}</metadata>
+<metadata id="m3-figure">{"name": "a1-trace-det-plane", "source": "figs/A1/a1-trace-det-plane.py", "function": "trace_det", "labels": ["fig:trace-det-plane"], "sha256": "8d388e2b24775da0f0c7c6dd8590a5eb92ef2b4b28ed344fc741e26cd7114f2e", "alt": "Một parabol có bề lõm hướng lên, đi qua gốc tọa độ, trong mặt phẳng của vết và định thức. Phần bên trong parabol được tô màu và ghi phức; phần dưới nó ghi thực. Năm ma trận được đánh dấu bằng các điểm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

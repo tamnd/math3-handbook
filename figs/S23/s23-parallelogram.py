@@ -6,6 +6,8 @@ the same midpoint, the test of prop:equal-arrows-midpoint.
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -23,7 +25,13 @@ def side_label(p, q, text, d=0.3, side=1, col="ink"):
     return rf"\node[{col}] at ({mx - side * d * dy / n:.2f},{my + side * d * dx / n:.2f}) {{{text}}};"
 
 
-def tikz() -> str:
+ALT = ("A tinted parallelogram with the corners O, A, C and B. The arrows u from O to A and v from O to B are "
+       "solid. Dashed arrows repeat v from A to C and u from B to C. The coloured diagonal arrow from O to C is "
+       "marked u plus v.")
+
+
+@figure("s23-parallelogram", alt=ALT)
+def tikz(_canvas) -> str:
     O = (0.0, 0.0)
     A, B = U, V
     C = (U[0] + V[0], U[1] + V[1])

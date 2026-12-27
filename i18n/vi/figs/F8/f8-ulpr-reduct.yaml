@@ -1,0 +1,5 @@
+# The labels of figs/F8/f8-ulpr-reduct.py in Vietnamese.
+'ultraproduct': 'siêu tích'
+'forget symbols': 'quên ký hiệu'
+alt:
+  f8-ulpr-reduct: "Một hình vuông gồm bốn góc. Bên trên: họ các L'-cấu trúc M'_i, và ở bên phải là siêu tích của các M'_i. Bên dưới: họ các L-cấu trúc M_i, và ở bên phải là siêu tích của các M_i. Hai mũi tên nằm ngang mang chữ “siêu tích”, và hai mũi tên thẳng đứng mang chữ “quên ký hiệu”."

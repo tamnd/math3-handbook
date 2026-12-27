@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 
 APPLES = 7
 
@@ -15,7 +17,11 @@ APPLES = 7
 SCALE = 1.5  # drawn at print size: see the width in the text
 
 
-def tikz() -> str:
+ALT = ("A bowl with a heap of 7 apples, 3 above and 4 below. Lan, on the left, says 8. Ben, on the right, says 6.")
+
+
+@figure("s1-apples-opening", alt=ALT)
+def tikz(_canvas) -> str:
     o = bowl(4.0, 1.25, 4.2, 1.1)
     places = [(2.65 + k * 0.9, 1.55) for k in range(4)] + [(3.1 + k * 0.9, 2.2) for k in range(3)]
     check_count("apples", len(places), APPLES)

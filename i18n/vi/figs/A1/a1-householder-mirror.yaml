@@ -1,2 +1,4 @@
 # The labels of figs/A1/a1-householder-mirror.py in Vietnamese.
 '$\text{mirror}$': '$\text{gương}$'
+alt:
+  a1-householder-mirror: 'Hai phần với mũi tên x = (3, 4). Bên trái, một đường gương nét đứt qua gốc tọa độ, vuông góc với v = (-2, 4), phản xạ x thành (5, 0). Bên phải, một tấm gương khác, vuông góc với v = (8, 4), phản xạ x thành (-5, 0). Trong mỗi phần, một cung tròn bán kính 5 nối x với ảnh của nó.'

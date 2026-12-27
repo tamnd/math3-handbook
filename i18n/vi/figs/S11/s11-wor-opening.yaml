@@ -3,3 +3,5 @@
 'Ben': 'Ben'
 'Cleo': 'Cleo'
 '$52 \text{ euros}$': '$52 \text{ euro}$'
+alt:
+  s11-wor-opening: 'Một mô hình thanh của ba phần tiền. Thanh của Ana là một phần a. Thanh của Ben là một phần a và một phần 4 màu xám. Thanh của Cleo là hai phần a. Ba thanh gộp lại ghi 52 euro.'

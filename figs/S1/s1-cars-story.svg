@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="269.02pt" height="129.11pt" viewBox="0 0 269.02 129.11">
-<!-- figure s1-cars-story from figs/S1/s1-cars-story.py; fig:cars-story -->
-<metadata id="m3-figure">{"name": "s1-cars-story", "source": "figs/S1/s1-cars-story.py", "function": "", "labels": ["fig:cars-story"], "sha256": "77e57a48bc66ddd8d980c3a27e0c772c9c34d83931a1dc83ea0ea48a7e9a9dea"}</metadata>
+<!-- figure s1-cars-story from figs/S1/s1-cars-story.py, function tikz; fig:cars-story -->
+<metadata id="m3-figure">{"name": "s1-cars-story", "source": "figs/S1/s1-cars-story.py", "function": "tikz", "labels": ["fig:cars-story"], "sha256": "aeb80d3bb4575ed6da54572c36860a6c4cac21e4e4a12b7f04b61743103632aa", "alt": "A car park with ten places in two rows of five. Three cars stand in the first three places of the top row. Four more cars wait on the road below, and an arrow points from the road into the car park."}</metadata>
 <path fill="#f6eef7" d="M 10.86 72.76 L 10.86 2.38 L 257.2 2.38 L 257.2 72.76 Z M 10.86 72.76 "/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 0 0 L 0 70.87 " transform="matrix(0.993, 0, 0, -0.993, 10.859, 72.758)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 49.61 0 L 49.61 70.87 " transform="matrix(0.993, 0, 0, -0.993, 10.859, 72.758)"/>
