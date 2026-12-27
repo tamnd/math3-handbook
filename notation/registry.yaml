@@ -3514,6 +3514,8 @@ symbols:
         concept: lempel-ziv-parsing
       - scope: C7
         meaning: 'the sum of the costs c(e) of the elements e of a set F, as c(F)'
+      - scope: C7/04-flows-cuts
+        meaning: 'the cost of a flow f, the sum of the costs c(a) f(a), as c(f)'
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -5419,6 +5421,8 @@ symbols:
         meaning: the rate function of a nonhomogeneous Poisson process
       - scope: T8
         meaning: 'the exponent of the approximation of the numbers alpha_1, ..., alpha_n with one common denominator, as lambda(alpha)'
+      - scope: C7/04-flows-cuts
+        meaning: 'the capacity of a smallest cut between x and y, as \lambda(x, y); the capacity of a global minimum cut of G, as \lambda(G)'
   - latex: '\Lambda(.)'
     meaning: the von Mangoldt function, log p when n is a power of a prime p and 0 otherwise
     concept: von-mangoldt-function
@@ -6117,6 +6121,8 @@ symbols:
         meaning: 'the direction (1, z, ..., z^{k-1}) in F_p^k, as \gamma(z)'
       - scope: N23/01-gamma-and-beta
         meaning: 'the lower incomplete gamma function, the integral of e^{-t} t^{a-1} over (0, x), as \gamma(a, x)'
+      - scope: C7/04-flows-cuts
+        meaning: 'the smallest cost of a flow of value k, as \gamma(k)'
   - latex: 'H(.)'
     meaning: the Heawood number of the genus g, the floor of (7 + sqrt(1 + 48g))/2, as H(g)
     concept: heawood-number
@@ -6349,6 +6355,8 @@ symbols:
         meaning: the entropy, to the base 2, of a variable with two values and the probabilities x and 1 - x
       - scope: P5/01-entropy-chain-rule
         meaning: 'the binary entropy function, the entropy in bits of a law with the two chances p and 1 - p, as h(p)'
+      - scope: C7/04-flows-cuts
+        meaning: 'the height of a vertex v in the push-relabel algorithm, as h(v)'
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -10509,6 +10517,9 @@ symbols:
   - latex: '\bar a'
     meaning: the mean of the numbers a_1, ..., a_n of the mean example
     volume: C4
+    local:
+      - scope: C7/04-flows-cuts
+        meaning: 'the reverse arc of the arc a in the residual network'
   - latex: 'i_k'
     meaning: the random index of SGD at step k
     concept: stochastic-gradient-descent
@@ -11232,6 +11243,8 @@ symbols:
         meaning: 'the set of the restricted roots of a real semisimple Lie algebra'
       - scope: P6
         meaning: 'the standard normal distribution function'
+      - scope: C7/04-flows-cuts
+        meaning: 'the sum of the heights of the active vertices'
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -15664,6 +15677,9 @@ symbols:
   - latex: 'D_f'
     meaning: the domain of the integral of a Borel function f against a projection-valued measure
     volume: N12
+    local:
+      - scope: C7/04-flows-cuts
+        meaning: 'the residual network of the flow f'
   - latex: 'A_D^{+}'
     meaning: the Dirichlet operator -d^2/dx^2 on the half-line, with u(0) = 0
     volume: N12
@@ -15923,6 +15939,8 @@ symbols:
         meaning: 'the cocycle of an affine isometric action, the image of 0 under \alpha(g), as b(g)'
       - scope: P6
         meaning: 'the drift of a stochastic differential equation, written b(x) when it does not depend on t'
+      - scope: C7/04-flows-cuts
+        meaning: 'the supply of a vertex v of a network, as b(v)'
   # T3 Chapter 11 The Bombieri-Vinogradov theorem
   - latex: 'E^*(. , .)'
     meaning: 'the largest error |E(y; q, a)| over the real y from 1 to x and the classes a prime to q, as E^*(x, q)'
@@ -16122,6 +16140,8 @@ symbols:
     local:
       - scope: A9/12-weyl-character-formula
         meaning: the sign of an element w of the Weyl group, its determinant on E, as \varepsilon(w)
+      - scope: C7/04-flows-cuts
+        meaning: 'the smallest \varepsilon with reduced costs of at least -\varepsilon in D_f, for a flow f, as \varepsilon(f)'
   # T5 Chapter 12
   - latex: '\varepsilon_{.}(.)'
     meaning: 'the Hasse invariant of a quadratic form over the rational numbers at the place v, as \varepsilon_v(Q)'
@@ -16624,6 +16644,8 @@ symbols:
         meaning: 'the solution of a parabolic or elliptic equation, as u(t, x) or u(x)'
       - scope: C9/07-elliptic-curves
         meaning: 'the first coordinate of a point P \ne O of a Montgomery curve'
+      - scope: C7/04-flows-cuts
+        meaning: 'the capacity of an arc or edge a, as u(a)'
   - latex: 'A^s'
     meaning: 'the Steiner symmetrization of a set A in a fixed direction'
     concept: steiner-symmetrization
@@ -18241,6 +18263,13 @@ symbols:
   - latex: '\operatorname{ACF}_{.}'
     meaning: 'the theory of the algebraically closed fields of characteristic p, with p a prime or 0'
     volume: F8
+  # C7 Combinatorial Optimization, Chapter 4
+  - latex: '\operatorname{ex}_f(.)'
+    meaning: 'the excess of a vertex v, what the flow f brings in minus what it takes out, as \operatorname{ex}_f(v)'
+    volume: C7
+  - latex: 'U_\theta'
+    meaning: 'the set of the vertices below the height \theta'
+    volume: C7
   # P7 Mathematical Statistics, Chapter 5
   - latex: 'P_n f'
     meaning: 'the mean of f over the data X_1, ..., X_n, the integral with respect to the empirical law P_n'

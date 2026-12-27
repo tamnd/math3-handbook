@@ -1,0 +1,12 @@
+key: goldbergtarjan1989
+type: article
+authors: [Andrew V. Goldberg, Robert E. Tarjan]
+title: Finding minimum-cost circulations by canceling negative cycles
+journal: Journal of the ACM
+volume: 36
+number: 4
+year: 1989
+pages: 873-886
+doi: 10.1145/76359.76368
+open: false
+note: Shows that the canceling of residual cycles of negative cost needs a polynomial number of rounds when the cycles are chosen well, for example with the smallest mean cost.
