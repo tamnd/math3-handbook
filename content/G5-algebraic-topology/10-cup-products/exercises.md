@@ -95,6 +95,9 @@ example {M : Type*} [AddCommGroup M] [Module ℤ M] (x y : M) :
 ```
 :::
 
+::: lean exr:cup-lean-square
+:::
+
 ::: exercise exr:cup-commutative-proof {level=3}
 This exercise completes @thm:cup-commutative.
 

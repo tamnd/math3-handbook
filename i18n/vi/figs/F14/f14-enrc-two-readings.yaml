@@ -1,0 +1,6 @@
+# The labels of figs/F14/f14-enrc-two-readings.py in Vietnamese.
+'$\text{6 pairs}$': '$\text{6 cặp}$'
+'(a)~composition': '(a)~phép hợp thành'
+'(b)~triangle inequality': '(b)~bất đẳng thức tam giác'
+alt:
+  f14-enrc-two-readings: "Hai tam giác có các đỉnh x ở bên trái, y ở trên và z ở bên phải. Trong tam giác bên trái, hai mũi tên đi từ x đến y và ba mũi tên đi từ y đến z, và một mũi tên ở dưới từ x đến z có nhãn 6 cặp. Trong tam giác bên phải, mũi tên từ x đến y có nhãn 2, mũi tên từ y đến z có nhãn 3, và mũi tên ở dưới từ x đến z có nhãn nhiều nhất là 5."

@@ -125,3 +125,6 @@ Use the package of @alg:hilb-best and @alg:hilb-gram-schmidt, or your own exact 
 ::: exercise exr:hilb-lean {level=1 lean=true}
 In Lean with Mathlib, let `E` be a real inner product space. Prove the parallelogram law `‖x + y‖ ^ 2 + ‖x - y‖ ^ 2 = 2 * (‖x‖ ^ 2 + ‖y‖ ^ 2)` for `x y : E`.
 :::
+
+::: lean exr:hilb-lean
+:::

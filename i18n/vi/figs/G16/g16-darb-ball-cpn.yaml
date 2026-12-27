@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-darb-ball-cpn.py in Vietnamese.
+'radius $1$, area $\pi$': 'bán kính $1$, diện tích $\pi$'
+'radius $\frac12$, area $\pi$': 'bán kính $\frac12$, diện tích $\pi$'
+alt:
+  g16-darb-ball-cpn: "Hai khung với một mũi tên từ khung bên trái đến khung bên phải. Bên trái là một đĩa với ba đường tròn bên trong, và phần trong được tô nền cho đến đường tròn thứ hai. Bên phải là một mặt cầu nhỏ hơn với ba đường tròn nằm ngang. Nửa dưới của nó được tô nền, và một điểm ở trên cùng có nhãn x vô cực."

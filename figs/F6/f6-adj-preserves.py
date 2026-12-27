@@ -41,8 +41,8 @@ for n in range(3):
         k = {x: tuple(h[x][y] for y in Y) for x in X}                        # the composite of the chain
         assert k in cones_G
 
-ALT = ("Four boxes in a row, joined by three arrows marked with isomorphism signs. The boxes hold the morphisms from X "
-       "to G(lim D), the morphisms from F(X) to lim D, the cones from F(X) over D, and the cones from X over G D. The "
+ALT = ("Four sets in a row, joined by three arrows marked with isomorphism signs. They are the morphisms from X to "
+       "G(lim D), the morphisms from F(X) to lim D, the cones from F(X) over D, and the cones from X over G D. The "
        "arrows are labelled adjunction, limit and adjunction.")
 
 

@@ -5049,6 +5049,94 @@
     en: [Feistel networks]
   home: C9/02-pseudorandomness/07-owfn-permutations
   prerequisites: [pseudorandom-permutation]
+- id: digital-signature
+  term:
+    en: digital signature
+    vi: chữ ký số
+  forms:
+    en: [digital signatures, signature scheme, signature schemes]
+  home: C9/08-digital-signatures/01-dsig-opening
+  prerequisites: [security-game, hash-function]
+- id: lamport-signature
+  term:
+    en: Lamport signature
+    vi: chữ ký Lamport
+  forms:
+    en: [Lamport signatures, one-time signature, one-time signatures]
+  home: C9/08-digital-signatures/02-dsig-one-time
+  prerequisites: [digital-signature, hash-function]
+- id: winternitz-signature
+  term:
+    en: Winternitz signature
+    vi: chữ ký Winternitz
+  forms:
+    en: [Winternitz signatures]
+  home: C9/08-digital-signatures/02-dsig-one-time
+  prerequisites: [lamport-signature]
+- id: full-domain-hash
+  term:
+    en: full-domain hash
+    vi: băm toàn miền
+  home: C9/08-digital-signatures/03-dsig-fdh
+  prerequisites: [digital-signature, rsa, hash-function]
+- id: identification-scheme
+  term:
+    en: identification scheme
+    vi: lược đồ định danh
+  forms:
+    en: [identification schemes]
+  home: C9/08-digital-signatures/04-dsig-schnorr
+  prerequisites: [security-game, discrete-logarithm]
+- id: schnorr-signature
+  term:
+    en: Schnorr signature
+    vi: chữ ký Schnorr
+  forms:
+    en: [Schnorr signatures]
+  home: C9/08-digital-signatures/05-dsig-forking
+  prerequisites: [identification-scheme, digital-signature, hash-function]
+- id: forking-lemma
+  term:
+    en: forking lemma
+    vi: bổ đề rẽ nhánh
+  home: C9/08-digital-signatures/05-dsig-forking
+  prerequisites: [schnorr-signature]
+- id: eddsa
+  term:
+    en: EdDSA
+    vi: chữ ký EdDSA
+  home: C9/08-digital-signatures/06-dsig-dsa
+  prerequisites: [schnorr-signature, elliptic-curve, hash-function]
+- id: bls-signature
+  term:
+    en: BLS signature
+    vi: chữ ký BLS
+  forms:
+    en: [BLS signatures]
+  home: C9/08-digital-signatures/07-dsig-bls
+  prerequisites: [digital-signature, weil-pairing, diffie-hellman]
+- id: aggregate-signature
+  term:
+    en: aggregate signature
+    vi: chữ ký gộp
+  forms:
+    en: [aggregate signatures]
+  home: C9/08-digital-signatures/07-dsig-bls
+  prerequisites: [bls-signature]
+- id: public-key-certificate
+  term:
+    en: public-key certificate
+    vi: chứng chỉ khóa công khai
+  forms:
+    en: [public-key certificates]
+  home: C9/08-digital-signatures/08-dsig-certificates
+  prerequisites: [digital-signature]
+- id: forward-secrecy
+  term:
+    en: forward secrecy
+    vi: bí mật chuyển tiếp
+  home: C9/08-digital-signatures/08-dsig-certificates
+  prerequisites: [diffie-hellman, public-key-certificate, security-game]
 - id: stream-cipher
   term:
     en: stream cipher
@@ -5567,6 +5655,103 @@
     en: [supersingular isogeny graphs, isogeny graph]
   home: C9/07-elliptic-curves/08-eccp-isogenies
   prerequisites: [supersingular-curve, isogeny, isogeny-degree, j-invariant-weierstrass]
+# Chapter 9
+- id: interactive-proof
+  term:
+    en: interactive proof
+    vi: chứng minh tương tác
+  forms:
+    en: [interactive proofs]
+  home: C9/09-zero-knowledge/01-zkpf-opening
+  prerequisites: [graph-isomorphism, efficient-adversary]
+- id: soundness-error
+  term:
+    en: soundness error
+    vi: sai số đúng đắn
+  forms:
+    en: [soundness errors]
+  home: C9/09-zero-knowledge/01-zkpf-opening
+  prerequisites: [interactive-proof]
+- id: zero-knowledge-proof
+  term:
+    en: zero-knowledge proof
+    vi: chứng minh không tiết lộ tri thức
+  forms:
+    en: [zero-knowledge proofs, zero-knowledge, zero knowledge]
+  home: C9/09-zero-knowledge/02-zkpf-simulator
+  prerequisites: [interactive-proof, total-variation-distance, negligible-function]
+- id: simulator
+  term:
+    en: simulator
+    vi: bộ mô phỏng
+  forms:
+    en: [simulators]
+  home: C9/09-zero-knowledge/02-zkpf-simulator
+  prerequisites: [zero-knowledge-proof]
+- id: commitment-scheme
+  term:
+    en: commitment scheme
+    vi: lược đồ cam kết
+  forms:
+    en: [commitment schemes, commitment, commitments]
+  home: C9/09-zero-knowledge/03-zkpf-commitments
+  prerequisites: [security-game, adversary-advantage]
+- id: pedersen-commitment
+  term:
+    en: Pedersen commitment
+    vi: cam kết Pedersen
+  forms:
+    en: [Pedersen commitments, Pedersen's commitment]
+  home: C9/09-zero-knowledge/03-zkpf-commitments
+  prerequisites: [commitment-scheme, group, discrete-logarithm-field]
+- id: sigma-protocol
+  term:
+    en: Sigma protocol
+    vi: giao thức Sigma
+  forms:
+    en: [Sigma protocols]
+  home: C9/09-zero-knowledge/05-zkpf-sigma
+  prerequisites: [interactive-proof, simulator]
+- id: proof-of-knowledge
+  term:
+    en: proof of knowledge
+    vi: chứng minh tri thức
+  forms:
+    en: [proofs of knowledge]
+  home: C9/09-zero-knowledge/05-zkpf-sigma
+  prerequisites: [interactive-proof, soundness-error]
+- id: knowledge-extractor
+  term:
+    en: knowledge extractor
+    vi: bộ trích xuất tri thức
+  forms:
+    en: [knowledge extractors, extractor]
+  home: C9/09-zero-knowledge/05-zkpf-sigma
+  prerequisites: [proof-of-knowledge]
+- id: fiat-shamir-transform
+  term:
+    en: Fiat-Shamir transform
+    vi: phép biến đổi Fiat-Shamir
+  forms:
+    en: [Fiat-Shamir heuristic]
+  home: C9/09-zero-knowledge/06-zkpf-fiat-shamir
+  prerequisites: [sigma-protocol, hash-function]
+- id: inner-product-argument
+  term:
+    en: inner-product argument
+    vi: lập luận tích trong
+  forms:
+    en: [inner-product arguments]
+  home: C9/09-zero-knowledge/07-zkpf-short
+  prerequisites: [pedersen-commitment, proof-of-knowledge]
+- id: polynomial-commitment
+  term:
+    en: polynomial commitment
+    vi: cam kết đa thức
+  forms:
+    en: [polynomial commitments]
+  home: C9/09-zero-knowledge/08-zkpf-kzg
+  prerequisites: [commitment-scheme, polynomial-ring]
 - id: averaging-principle
   term:
     en: averaging principle

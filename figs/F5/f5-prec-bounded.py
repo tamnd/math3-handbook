@@ -20,14 +20,14 @@ HIT = next(y for y in range(BOUND + 1) if y > 7 and prime(y))
 assert HIT == 11 and BOUND == 5041
 assert any(prime(p) and BOUND % p == 0 and p > 7 for p in range(2, BOUND + 1))
 
-ALT = ("A row of cells for y = 0 to 13, then dots and a last cell 5041. Cells 2, 3, 5 and 7 are marked prime but fail "
-       "y > 7; cells 8, 9 and 10 fail; cell 11 is filled as the first hit, and the scan stops there. An arrow points "
-       "from the bound 5041 to the words: the scan stops by here at the latest.")
+ALT = ("A row of cells for y = 0 to 13, then dots and a last cell 5041. The cells of the primes 2, 3, 5, 7 and 13 "
+       "are shaded. A cross under each of the cells 0 to 10 marks that the test y > 7 and y prime fails there. Cell "
+       "11 is filled more strongly, and an arrow points down to it from the words: first y > 7 that is prime.")
 
 
 @figure("f5-prec-bounded", size=(FULL, 1.6), alt=ALT)
 def bounded(c):
-    c.view(-0.9, 6.4, -0.95, 0.75)
+    c.view(-0.9, 6.6, -0.95, 0.75)
     cw = 0.38
     for y in range(14):
         x = y * cw

@@ -1,7 +1,7 @@
 ---
 title: Các loại điểm gián đoạn
 source: content/N1-calculus/05-continuity/05-cont-discontinuities.md
-source_hash: "58fbf3d4"
+source_hash: "a46a7720"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ Một hàm đơn điệu trên một khoảng mở $I$ có nhiều nhất đếm
 Cho $f$ tăng; với $f$ giảm, dùng $-f$. Theo @prop:cont-monotone-one-sided, mỗi điểm gián đoạn $a$ là một bước nhảy, nên khoảng mở $J_a = (f(a^-), f(a^+))$ khác rỗng. Theo @thm:reals-rationals-dense, ta chọn được một số hữu tỉ $r(a)$ trong $J_a$. Với hai điểm gián đoạn $a < b$, lấy một điểm $c$ với $a < c < b$; khi đó
 $$ f(a^+) \le f(c) \le f(b^-) , $$
 nên mọi điểm của $J_a$ đều nhỏ hơn mọi điểm của $J_b$. Các khoảng này rời nhau, và do đó $r(a) \ne r(b)$. Ánh xạ $a \mapsto r(a)$ là một đơn ánh từ tập các điểm gián đoạn vào $\mathbb{Q}$. Tập các số hữu tỉ đếm được (Chương 10 của F1), và do đó tập các điểm gián đoạn đếm được.
+:::
+
+::: lean prop:monotone-discontinuities-countable
 :::
 
 Chứng minh không liệt kê các điểm gián đoạn, mà chỉ cho một đơn ánh vào $\mathbb{Q}$. @exr:cont-monotone-jumps cho một chứng minh thứ hai bằng cách đếm các bước nhảy lớn.

@@ -18,7 +18,8 @@ assert all(q for p, q in TT if imp(p, q) and p)                # modus ponens
 assert all(not p for p, q in TT if imp(p, q) and not q)        # modus tollens
 
 ALT = ("Two panels, each with a box p, an arrow to a box q. (a) The box p is marked given, and the box q is marked "
-       "so. (b) The box q is crossed out and marked given false, and the box p is crossed out and marked so false.")
+       "so. (b) A box not p, with an arrow to a box not q. The box not q is marked given, and the box not p is "
+       "marked so.")
 
 
 def boxes(c, given, concl, neg):

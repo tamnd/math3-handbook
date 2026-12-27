@@ -10,6 +10,9 @@ A homeomorphism has an inverse. A homotopy equivalence has an inverse up to homo
 A map $f \colon X \to Y$ is a **homotopy equivalence** when there is a map $g \colon Y \to X$ with $g f \simeq \mathrm{id}_X$ and $f g \simeq \mathrm{id}_Y$. Then $g$ is a homotopy inverse of $f$. Two spaces have the same **homotopy type**, or are homotopy equivalent, when there is a homotopy equivalence from one to the other. We write $X \simeq Y$.
 :::
 
+::: lean def:htpy-equivalence
+:::
+
 A homeomorphism is a homotopy equivalence, with its inverse as homotopy inverse. The relation $X \simeq Y$ is an equivalence relation on spaces. It is reflexive and symmetric by the definition. For transitivity, let $f \colon X \to Y$ and $f' \colon Y \to Z$ have homotopy inverses $g$ and $g'$. Then by @prop:htpy-composition
 $$ (g g')(f' f) = g (g' f') f \simeq g \, \mathrm{id}_Y \, f = g f \simeq \mathrm{id}_X , $$
 and in the same way $(f' f)(g g') \simeq \mathrm{id}_Z$.
@@ -18,6 +21,9 @@ If $X \simeq X'$ and $Y \simeq Y'$, then composition with the homotopy equivalen
 
 ::: definition def:htpy-contractible (Contractible space)
 A space $X$ is a **contractible space** when it has the homotopy type of a point.
+:::
+
+::: lean def:htpy-contractible
 :::
 
 Let $X \simeq \{ * \}$ by maps $f \colon X \to \{ * \}$ and $g \colon \{ * \} \to X$, and let $x_0 = g(*)$. Then $f g = \mathrm{id}$, and $g f$ is the constant map $x_0$. So $X$ is contractible exactly when $X$ is not empty and its identity map is nullhomotopic (@exr:htpy-contractible-id). By @prop:htpy-convex a convex set in $\mathbb{R}^n$ that is not empty is contractible, and so is a set that is star-shaped about one of its points, by the homotopy $H(x, t) = (1 - t) x + t c$. In particular $\mathbb{R}^n$ and the disc $D^n$ are contractible. Each map into a contractible space is nullhomotopic, and any two maps into a contractible space are homotopic (@exr:htpy-into-contractible).
@@ -32,6 +38,9 @@ For $n \ge 1$ the space $\mathbb{R}^n \setminus \{ 0 \}$ has the homotopy type o
 Let $i \colon S^{n-1} \to \mathbb{R}^n \setminus \{ 0 \}$ be the inclusion, and let $r(x) = x / |x|$. Then $r i = \mathrm{id}$. The homotopy
 $$ H(x, t) = (1 - t) x + t \frac{x}{|x|} = \Bigl( 1 - t + \frac{t}{|x|} \Bigr) x $$
 goes from the identity to $i r$. It is continuous, and it never takes the value $0$, since $H(x, t)$ is a positive multiple of $x$. So $i r \simeq \mathrm{id}$.
+:::
+
+::: lean prop:htpy-punctured-space
 :::
 
 Each point moves along its ray from the origin to the unit sphere, as in @fig:htpy-punctured-plane. The points of the sphere do not move at all. @sec:htpy-retraction calls such a homotopy a deformation retraction.

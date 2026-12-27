@@ -1,0 +1,11 @@
+key: bellareneven2006
+type: inproceedings
+authors: [Mihir Bellare, Gregory Neven]
+title: Multi-signatures in the plain public-key model and a general forking lemma
+booktitle: Proceedings of the 13th ACM Conference on Computer and Communications Security (CCS '06)
+publisher: ACM
+year: 2006
+pages: 390-399
+doi: 10.1145/1180405.1180453
+open: false
+note: States the forking lemma for any algorithm that gets a list of random values, with the bound acc(acc/q - 1/h), and proves it with Jensen's inequality.

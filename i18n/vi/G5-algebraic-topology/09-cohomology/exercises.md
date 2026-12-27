@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G5-algebraic-topology/09-cohomology/exercises.md
-source_hash: "79797865"
+source_hash: "c449ab23"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ import Mathlib.Tactic
 example (f : ZMod 2 →+ ℤ) : f = 0 := by
   sorry
 ```
+:::
+
+::: lean exr:coh-lean-hom
 :::
 
 ::: exercise exr:coh-sphere-wedge {level=1}

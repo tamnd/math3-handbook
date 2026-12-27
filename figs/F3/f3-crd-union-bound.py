@@ -10,9 +10,9 @@ from mhb.figlib import FULL, figure, tint
 ROWS, COLS = 5, 6
 assert ROWS < COLS
 
-ALT = ("A grid of dots with five rows labelled A_0 to A_4 and six columns. The dot in row n and column k is f_n(k), the "
-       "k-th element of A_n in the chosen enumeration f_n. At the left end of each row a ring in the "
-       "accent colour marks the choice of the enumeration f_n. Dots and dashes to the right and upward show that the "
+ALT = ("A grid of dots with five rows labelled A_0 to A_4 and six columns. The dot in row n and column k is f_n(k), "
+       "the k-th element of A_n in the chosen enumeration f_n. At the left end of each row a ring in the accent "
+       "colour marks the start of the chosen enumeration f_n. Dots and dashes to the right and upward show that the "
        "grid goes on.")
 
 

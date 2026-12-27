@@ -82,7 +82,7 @@ A norm on $F^n$ is **absolute** if $\lVert\, |x| \,\rVert = \lVert x \rVert$ for
 
 The $p$-norms are both, and Bauer, Stoer and Witzgall proved that the two properties are the same [@bauerstoerwitzgall1961]. A third form of the property, about diagonal matrices, is the one that later chapters use.
 
-::: proposition prop:cond-absolute-monotone (Absolute norms are monotone)
+::: proposition prop:cond-absolute-monotone (Absolute norms are monotone) {lean="none: the step from absolute to monotone needs a convexity argument in each coordinate, and Mathlib has no absolute or monotone norms on F^n"}
 For a norm on $F^n$ the following are equivalent.
 
 1. The norm is monotone.

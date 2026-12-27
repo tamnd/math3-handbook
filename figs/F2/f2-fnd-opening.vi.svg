@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure f2-fnd-opening from figs/F2/f2-fnd-opening.py, function opening; fig:fnd-opening -->
-<metadata id="m3-figure">{"name": "f2-fnd-opening", "source": "figs/F2/f2-fnd-opening.py", "function": "opening", "labels": ["fig:fnd-opening"], "sha256": "649af3552b4aae484efdb954011ebc369fd91b9047113d72cfd69b6971095404", "alt": "Left: a derivation tree. At the top is the discharged assumption for all x, P of x and Q of x, labelled 1. Universal elimination gives P of x and Q of x, conjunction elimination gives P of x, and universal introduction, drawn in colour, gives for all x, P of x. Implication introduction with label 1 gives the conclusion. Right: the same proof as six sentences, each with the name of its rule; the sentence 'since x was arbitrary' is marked as universal introduction, in colour."}</metadata>
+<metadata id="m3-figure">{"name": "f2-fnd-opening", "source": "figs/F2/f2-fnd-opening.py", "function": "opening", "labels": ["fig:fnd-opening"], "sha256": "b8433f2b1aa628b1ce436db4ecba6e206d8150d75065af0d7a44652242e5524e", "alt": "Left: a derivation tree. At the top is the discharged assumption for all x, P of x and Q of x, labelled 1. Universal elimination gives P of x and Q of x, conjunction elimination gives P of x, and universal introduction, drawn in colour, gives for all x, P of x. Implication introduction with label 1 gives the conclusion. Right: the same proof as six numbered lines, the last four with the names of their rules; the sentence 'since x was arbitrary' is marked as universal introduction, in colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

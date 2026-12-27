@@ -51,9 +51,9 @@ for I, J, K in product(range(len(ENDS)), repeat=3):
         checked += 1
 assert checked == 2412
 
-ALT = ("Three dots C, D and E in a row. From C to D three curved arrows F, G and H, from top to bottom, with double "
-       "arrows alpha between F and G and beta between G and H. From D to E three curved arrows I, J and K with "
-       "double arrows gamma and delta between them.")
+ALT = ("Three dots C, D and E in a row. From C to D three arrows F, G and H, from top to bottom, with F and H curved "
+       "and G straight, and double arrows alpha between F and G and beta between G and H. From D to E three arrows "
+       "I, J and K of the same shapes, with double arrows gamma and delta between them.")
 
 
 @figure("f6-fnt-interchange", size=(FULL, 1.7), alt=ALT)

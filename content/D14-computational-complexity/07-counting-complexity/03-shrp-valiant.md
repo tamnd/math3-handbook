@@ -16,8 +16,8 @@ By @prop:shrp-covers we need a directed graph whose cycle covers have the total 
 
 1. The graph of a variable has exactly two cycle covers, "true" and "false".
 2. The graph of a clause has three special arcs, one for each literal. It has a cycle cover for each choice of the special arcs, except for all three.
-3. A junction joins a special arc of a clause to an arc of a variable. It permits only covers that use exactly one of the two arcs, and it multiplies their weight by $4$.
-4. So a cover of weight not $0$ is an assignment, and the special arcs that it uses belong to the false literals. No clause may have three false literals.
+3. A junction joins a special arc of a clause to an arc of a variable. In the total weight, only covers that use exactly one of the two arcs count, and the junction multiplies their weight by $4$.
+4. So a cover that counts is an assignment, and the special arcs that it uses belong to the false literals. No clause may have three false literals.
 
 ## Variables and clauses
 

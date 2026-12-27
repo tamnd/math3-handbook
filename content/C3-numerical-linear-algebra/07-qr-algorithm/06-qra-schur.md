@@ -12,7 +12,7 @@ A **real Schur form** of a real $n \times n$ matrix $A$ is a factorization $A = 
 
 The complex [[schur-form|Schur form]] of A2 (@thm:spec-schur) makes $T$ triangular, but with complex entries. The [[real-schur-form|real Schur form]] keeps all arithmetic real. Each complex pair costs a $2 \times 2$ block.
 
-::: theorem thm:qra-real-schur (Real Schur form)
+::: theorem thm:qra-real-schur (Real Schur form) {lean="none: the proof needs a real invariant subspace of dimension 1 or 2 for every real matrix and an induction on the order, and Mathlib has no real Schur form"}
 Every real square matrix has a real Schur form.
 :::
 

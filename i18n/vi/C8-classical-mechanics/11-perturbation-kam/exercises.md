@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C8-classical-mechanics/11-perturbation-kam/exercises.md
-source_hash: "3253b8e3"
+source_hash: "3ae0faa6"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,4 +86,7 @@ example (x : ℝ) (N : ℕ) (hN : 0 < N) :
     ∃ a b : ℤ, 0 < b ∧ b ≤ N ∧ |a + b * x| ≤ 1 / (N + 1) := by
   sorry
 ```
+:::
+
+::: lean exr:kam-lean
 :::

@@ -1,7 +1,7 @@
 ---
 title: Tính chất mở rộng đồng luân
 source: content/G5-algebraic-topology/01-homotopy/06-htpy-extension.md
-source_hash: "1b5e0a78"
+source_hash: "378bd2a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mục này chứng minh rằng phép co một cạnh của một đồ thị là
 
 ::: definition def:htpy-hep (Tính chất mở rộng đồng luân)
 Cho $A \subseteq X$. Cặp $(X, A)$ có **tính chất mở rộng đồng luân** khi với mỗi ánh xạ $f \colon X \to Y$ và mỗi đồng luân $H \colon A \times I \to Y$ với $H_0 = f$ trên $A$, có một đồng luân $F \colon X \times I \to Y$ với $F_0 = f$ và $F = H$ trên $A \times I$.
+:::
+
+::: lean def:htpy-hep
 :::
 
 Vậy một đồng luân của phần $A$ mở rộng được thành một đồng luân của toàn bộ, nếu điểm xuất phát của nó đã mở rộng được. Khi $A$ đóng, các tập $X \times \{ 0 \}$ và $A \times I$ đóng trong $X \times I$, và $f$ cùng $H$ tạo thành một ánh xạ $h$ trên hợp của chúng, theo bổ đề dán. Khi đó tính chất đòi hỏi một mở rộng của $h$ lên $X \times I$.

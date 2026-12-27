@@ -1,7 +1,7 @@
 ---
 title: Các lớp đồng luân
 source: content/G5-algebraic-topology/01-homotopy/02-htpy-classes.md
-source_hash: "891c6170"
+source_hash: "09b1e513"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ H(x, t) = \begin{cases} F(x, 2t) & 0 \le t \le \tfrac12 , \\ G(x, 2t - 1) & \
 Các tập $X \times [0, \tfrac12]$ và $X \times [\tfrac12, 1]$ là đóng và phủ $X \times I$, và tại $t = \tfrac12$ cả hai công thức đều cho $g(x)$. Vậy $H$ liên tục theo bổ đề dán (@thm:tmap-pasting), và nó đi từ $f$ đến $h$.
 :::
 
+::: lean thm:htpy-equivalence-relation
+:::
+
 Chứng minh chiếu cuộn phim của $F$ với tốc độ gấp đôi rồi đến cuộn phim của $G$. Nó không cần điều kiện nào trên $X$, khác với chứng minh bằng các đường đi trong $C(X, Y)$ của G1.
 
 ::: proposition prop:htpy-composition (Phép hợp thành tôn trọng đồng luân)
@@ -30,10 +33,16 @@ Cho $f_0 \simeq f_1 \colon X \to Y$ và $g_0 \simeq g_1 \colon Y \to Z$. Khi đ�
 Cho $F$ đi từ $f_0$ đến $f_1$ và $G$ đi từ $g_0$ đến $g_1$. Khi đó $K(x, t) = G(F(x, t), t)$ là hợp của ánh xạ $(x, t) \mapsto (F(x, t), t)$ từ $X \times I$ vào $Y \times I$ với $G$, nên nó liên tục. Nó đi từ $g_0 f_0$ đến $g_1 f_1$.
 :::
 
+::: lean prop:htpy-composition
+:::
+
 Thường thì một đồng luân phải giữ cố định một số điểm, chẳng hạn các điểm đầu mút của một đường đi ở Chương 2.
 
 ::: definition def:htpy-rel (Đồng luân tương đối với một không gian con)
 Cho $A \subseteq X$ và cho $f, g \colon X \to Y$ trùng nhau trên $A$. Một **đồng luân tương đối với một không gian con** $A$ từ $f$ đến $g$ là một đồng luân $H$ với $H(a, t) = f(a)$ với mọi $a \in A$ và $t \in I$. Khi đó ta viết $f \simeq g \ \mathrm{rel}\ A$.
+:::
+
+::: lean def:htpy-rel
 :::
 
 Ba đồng luân trong chứng minh của @thm:htpy-equivalence-relation giữ $A$ cố định nếu $F$ và $G$ giữ nó cố định. Vậy đồng luân tương đối với $A$ cũng là một quan hệ tương đương.
@@ -56,6 +65,9 @@ $$ H(x, t) = (1 - t) f(x) + t g(x) . $$
 $H$ liên tục như một ánh xạ vào $\mathbb{R}^n$, vì phép cộng và phép nhân với vô hướng liên tục. Với mỗi $x$ và $t$, $H(x, t)$ nằm trên đoạn thẳng từ $f(x)$ đến $g(x)$, đoạn này nằm trong $C$ vì $C$ lồi. Vậy $H$ là một ánh xạ vào $C$. Ta có $H_0 = f$ và $H_1 = g$, và với $x \in A$ ta có $H(x, t) = (1 - t) f(x) + t f(x) = f(x)$ với mọi $t$.
 :::
 
+::: lean prop:htpy-convex
+:::
+
 Chẳng hạn, hai ánh xạ của @exr:fsp-homotopy-plane đồng luân với nhau qua đường thẳng. @fig:htpy-straight-line cho thấy hai ánh xạ từ đường tròn vào đĩa $D^2$, một tập lồi, và đồng luân đường thẳng giữa chúng.
 
 ::: figure fig:htpy-straight-line {fig=g5-htpy-straight-line width=0.8}
@@ -68,6 +80,9 @@ Chứng minh cần ít hơn tính lồi. Một tập $C$ là hình sao đối v�
 
 ::: definition def:htpy-nullhomotopic (Ánh xạ đồng luân không)
 Một ánh xạ $f \colon X \to Y$ là một **ánh xạ đồng luân không** khi nó đồng luân với một ánh xạ hằng.
+:::
+
+::: lean def:htpy-nullhomotopic
 :::
 
 Mọi ánh xạ vào một tập lồi hoặc hình sao đều đồng luân không. Mỗi ánh xạ $f \colon X \to S^n$ không toàn ánh cũng đồng luân không. Nếu $f$ bỏ qua điểm $p$, thì $f$ ánh xạ vào $S^n \setminus \{ p \}$. Tập này đồng phôi với $\mathbb{R}^n$ qua phép chiếu nổi trong chứng minh của @prop:tcpt-sphere, sau một phép quay, và trong $\mathbb{R}^n$ đường thẳng cho đồng luân. Với các ánh xạ đi ra từ một mặt cầu, có một phép thử bằng mở rộng.

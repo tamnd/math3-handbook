@@ -1,7 +1,7 @@
 ---
 title: Tọa độ cực
 source: content/N2-multivariable-calculus/11-change-of-variables/03-cov-polar.md
-source_hash: "3ac67c06"
+source_hash: "8933e8c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Hình tròn, hình vành khăn, hình quạt và những miền khác có biên 
 
 ## Tích phân trong tọa độ cực
 
-::: theorem thm:polar-integral (Tích phân trong tọa độ cực)
+::: theorem thm:polar-integral (Tích phân trong tọa độ cực) {lean="none: Mathlib có tích phân trong tọa độ cực trên toàn bộ mặt phẳng, nhưng không có tích phân trên một miền giới hạn bởi hai đồ thị trong tọa độ cực"}
 Cho $\alpha < \beta \le \alpha + 2\pi$, cho $g, h \colon [\alpha, \beta] \to \mathbb{R}$ liên tục với $0 \le g \le h$, và cho
 $$ E = \{ (r\cos\theta, \, r\sin\theta) : \alpha \le \theta \le \beta, \ g(\theta) \le r \le h(\theta) \} . $$
 Khi đó với mỗi hàm $f$ liên tục trên $E$,
@@ -20,9 +20,6 @@ $$ \iint_E f \, dA = \int_\alpha^\beta \Big( \int_{g(\theta)}^{h(\theta)} f(r\co
 ::: proof
 Cho $D = \{ (r, \theta) : \alpha \le \theta \le \beta, \ g(\theta) \le r \le h(\theta) \}$, một miền loại hai của Chương 10 với $\theta$ đóng vai trò của $y$. Nó compact và đo được Jordan, và ánh xạ tọa độ cực $\mathbf{P}$, được định nghĩa bởi cùng công thức trên toàn bộ $\mathbb{R}^2$, biến nó lên $E$. Một điểm của phần trong của $D$ có $\alpha < \theta < \beta$ và $r > g(\theta) \ge 0$. Tại những điểm như vậy định thức Jacobi $r$ khác 0, và $\mathbf{P}$ là đơn ánh ở đó. Giả sử $\mathbf{P}(r, \theta) = \mathbf{P}(r', \theta')$ với $r, r' > 0$. Khi đó $r = r'$ là khoảng cách tới gốc tọa độ. Ngoài ra $\theta - \theta'$ là một bội của $2\pi$ có giá trị tuyệt đối nhỏ hơn $2\pi$, nên $\theta = \theta'$. Theo @cor:cov-boundary và định lý Fubini trên $D$ (@thm:fubini-region),
 $$ \iint_E f \, dA = \iint_D f(r\cos\theta, \, r\sin\theta) \, r \, dr \, d\theta = \int_\alpha^\beta \int_{g(\theta)}^{h(\theta)} f(r\cos\theta, \, r\sin\theta) \, r \, dr \, d\theta . $$
-:::
-
-::: lean thm:polar-integral
 :::
 
 Nói gọn: $dA = r \, dr \, d\theta$. @fig:cov-polar-area-element ở đầu chương này cho thấy thừa số đó đến từ đâu. Các đường $r = \text{const}$ và $\theta = \text{const}$ cắt mặt phẳng thành các hình chữ nhật cực nhỏ. Một hình như vậy có cạnh $\Delta r$ theo hướng bán kính và $r \, \Delta\theta$ dọc theo đường tròn, nên diện tích của nó xấp xỉ $r \, \Delta r \, \Delta\theta$. Diện tích chính xác là $\frac12 \big( (r + \Delta r)^2 - r^2 \big) \Delta\theta = (r + \frac12 \Delta r) \, \Delta r \, \Delta\theta$.

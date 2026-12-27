@@ -13,9 +13,10 @@ assert all(v < a for a, v in F.items())
 COUNT = {v: list(F.values()).count(v) for v in F.values()}
 assert max(COUNT, key=COUNT.get) == GAMMA and COUNT[GAMMA] == 6
 
-ALT = ("A plot with alpha from 1 to 14 on the horizontal axis and the diagonal line f(alpha) = alpha dashed. From each "
-       "point of the diagonal an arrow goes down to the value f(alpha), which is below the diagonal. Six of the values "
-       "equal gamma = 2; these points and the dashed level line at height 2 are in colour.")
+ALT = ("A plot with alpha from 1 to 14 on the horizontal axis and the diagonal line f(alpha) = alpha dashed. Over "
+       "each alpha an arrow goes down from the diagonal, or for the last five from the top edge of the plot, to the "
+       "value f(alpha), which is below the diagonal. Six of the values equal gamma = 2; these points and the dashed "
+       "level line at height 2 are in colour.")
 
 
 @figure("f3-club-opening", size=(FULL * 0.9, 2.6), alt=ALT)

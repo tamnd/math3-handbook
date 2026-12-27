@@ -18,7 +18,7 @@ Two vectors $p$ and $q$ are **A-conjugate** when $p^{\mathsf T} A q = 0$, that i
 
 Conjugate directions are linearly independent, as any orthogonal set is. They make minimization in the energy norm a sum of one-dimensional problems.
 
-::: proposition prop:cgm-conjugate-directions (Minimization along conjugate directions)
+::: proposition prop:cgm-conjugate-directions (Minimization along conjugate directions) {lean="none: the minimization over x_0 plus the span of the directions needs a projection argument in the A-inner product and the residuals of the recurrence, a long proof that is not done here"}
 Let $p_0, \dots, p_{k - 1}$ be conjugate directions, $x_0$ a vector, and
 $$ x_{j + 1} = x_j + \alpha_j p_j , \qquad \alpha_j = \frac{p_j^{\mathsf T} r_j}{p_j^{\mathsf T} A p_j} , \qquad r_j = b - A x_j . $$
 Then $x_k$ minimizes $\lVert x^{*} - x \rVert_A$ over $x_0 + \operatorname{span} \{ p_0, \dots, p_{k - 1} \}$.
@@ -48,7 +48,7 @@ The minimum of $\lVert x^{*} - x \rVert_A$ over $x \in \mathcal{K}_k$ is taken a
 
 Solving $J_k y_k = \lVert b \rVert e_1$ again at each step would need all of $V_k$. The factorization of $J_k$ avoids this.
 
-::: theorem thm:cgm-lanczos-cg (CG from Lanczos)
+::: theorem thm:cgm-lanczos-cg (CG from Lanczos) {lean="none: the statement compares the Galerkin vectors of the Lanczos process with the iterates of the algorithm of Hestenes and Stiefel, which is pseudocode, and Mathlib has neither process"}
 Let $A$ be symmetric positive definite, $b \ne 0$, and let the Lanczos process from $b / \lVert b \rVert$ run $k$ steps without stopping. Let $x_j$ be the Galerkin vectors of @eq:cgm-galerkin for $j \le k$, and $x_0 = 0$.
 
 1. The $x_j$ and $r_j = b - A x_j$ are those of @alg:cgm-cg, the method of Hestenes and Stiefel, and $r_j = (-1)^j \lVert r_j \rVert v_{j + 1}$.

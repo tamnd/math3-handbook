@@ -1,7 +1,7 @@
 ---
 title: Không gian hữu hạn
 source: content/G5-algebraic-topology/01-homotopy/07-htpy-finite.md
-source_hash: "84ca4d48"
+source_hash: "3778221d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một không gian có hữu hạn điểm có vẻ quá nhỏ cho lý thuyết �
 
 ::: definition def:htpy-finite-space (Không gian hữu hạn)
 Một **không gian tôpô hữu hạn** là một không gian tôpô có một tập điểm hữu hạn. Với một điểm $x$ của một không gian hữu hạn $X$, cho $U_x$ là giao của mọi tập mở chứa $x$. Viết $x \le y$ khi $x \in U_y$.
+:::
+
+::: lean def:htpy-finite-space
 :::
 
 Có hữu hạn tập mở, nên $U_x$ mở, và nó là tập mở nhỏ nhất chứa $x$. Quan hệ $\le$ phản xạ, vì $x \in U_x$. Nó bắc cầu: nếu $x \in U_y$ và $y \in U_z$, thì $U_y \subseteq U_z$, vì $U_z$ là một tập mở chứa $y$, nên $x \in U_z$. Một quan hệ phản xạ và bắc cầu là một *tiền thứ tự*. Vậy $x \le y$ khi và chỉ khi $U_x \subseteq U_y$.
@@ -26,6 +29,9 @@ Một ánh xạ $f \colon X \to Y$ giữa các không gian hữu hạn là liên
 
 ::: proof
 Cho $f$ liên tục, và cho $x \le y$. Tập $f^{-1}(U_{f(y)})$ mở và chứa $y$, nên nó chứa $U_y$ và $x$. Như vậy $f(x) \in U_{f(y)}$, tức là $f(x) \le f(y)$. Ngược lại, cho $f$ giữ thứ tự, và cho $V$ là một tập mở của $Y$. Nếu $y \in f^{-1}(V)$ và $x \le y$, thì $f(x) \le f(y)$ và $f(x) \in V$, vì $V$ là một tập đóng xuống. Vậy $f^{-1}(V)$ là một tập đóng xuống, và nó mở.
+:::
+
+::: lean prop:htpy-finite-continuous
 :::
 
 Với các ánh xạ $f, g \colon X \to Y$ vào một không gian hữu hạn, viết $f \le g$ khi $f(x) \le g(x)$ với mỗi $x$.
@@ -56,6 +62,9 @@ Từ đây trở đi mọi không gian hữu hạn đều là $T_0$, nên chúng
 Một điểm $x$ của một không gian $T_0$ hữu hạn là một **điểm đập dưới** khi $\hat{U}_x$ có một [[greatest-element|phần tử lớn nhất]], và là một **điểm đập trên** khi $\hat{F}_x$ có một phần tử nhỏ nhất. Một **điểm đập** là một điểm đập dưới hoặc một điểm đập trên.
 :::
 
+::: lean def:htpy-beat-point
+:::
+
 Trong biểu đồ Hasse, $x$ là một điểm đập dưới khi đúng một cạnh đi xuống từ $x$, và là một điểm đập trên khi đúng một cạnh đi lên từ $x$.
 
 ::: proposition prop:htpy-beat-point-removal (Bỏ một điểm đập) {lean="none: chứng minh cần sự kiện các ánh xạ so sánh được vào một không gian hữu hạn thì đồng luân, mà thư viện này chưa phát biểu"}
@@ -68,6 +77,9 @@ Cho $x$ là một điểm đập dưới, và cho $y$ là phần tử lớn nh�
 
 ::: definition def:htpy-minimal-space (Không gian hữu hạn cực tiểu)
 Một **không gian hữu hạn cực tiểu** là một không gian $T_0$ hữu hạn không có điểm đập nào. Một *lõi* của một không gian $T_0$ hữu hạn $X$ là một không gian hữu hạn cực tiểu mà ta thu được từ $X$ bằng cách bỏ các điểm đập, mỗi lần một điểm.
+:::
+
+::: lean def:htpy-minimal-space
 :::
 
 Mỗi không gian $T_0$ hữu hạn có một lõi: bỏ các điểm đập chừng nào còn một điểm như vậy. Quá trình dừng lại, vì mỗi bước bỏ đi một điểm. Theo @prop:htpy-beat-point-removal và @lem:htpy-deformation-equivalence, $X$ có kiểu đồng luân của mỗi lõi của nó.
