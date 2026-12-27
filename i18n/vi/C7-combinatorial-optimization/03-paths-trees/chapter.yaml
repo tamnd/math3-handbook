@@ -1,0 +1,9 @@
+title: "Đường đi ngắn nhất và cây khung"
+budget: 37
+concepts: [feasible-potential, a-star-search, minimum-mean-cycle, spanning-tree-polytope, cut-relaxation, minimum-cost-arborescence]
+figures: [c7-spst-opening, c7-spst-potential, c7-spst-astar, c7-spst-cuts, c7-spst-karp, c7-spst-tree-dual, c7-spst-cut-gap, c7-spst-contraction, c7-spst-disjoint]
+sources: [schrijver2003, schrijver2005, kortevygen2018, minty1957, dijkstra1959, hart1968, karp1978, kruskal1956, edmonds1971, edmonds1967a, chuliu1965, bock1971, fulkerson1974, edmonds1973, lovasz1976, frank1979, mathlib2026]
+source: content/C7-combinatorial-optimization/03-paths-trees/chapter.yaml
+source_hash: "0987fcf4"
+translator: agent
+reviewed_by: ""

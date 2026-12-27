@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S20-sequences-and-series/10-infinite-sums/notes.md
-source_hash: "a27f68a8"
+source_hash: "6b9a4e33"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,4 +24,4 @@ Abbott bắt đầu cuốn sách về giải tích của ông bằng các câu h
 
 ## Kiến thức này dẫn tới đâu
 
-Chương 11 tìm tổng của mọi chuỗi cấp số nhân $a + ar + ar^2 + \dots$ có tổng, và dùng nó cho các số thập phân vô hạn tuần hoàn và cho các khoản thanh toán kéo dài mãi mãi. N1 Giải tích định nghĩa giới hạn của một dãy số bằng sai số cho phép của @def:inf-sum, chứng minh tính đầy đủ của tập số thực mà @thm:inf-bounded dùng, và đưa ra thêm các phép thử cho chuỗi. N3 Giải tích thực cho thấy rằng các số hạng của một số chuỗi có thể được sắp xếp theo một thứ tự mới để cho bất kỳ tổng nào, một sự kiện lạ mà @pit:inf-brackets đã gợi ý.
+Chương 11 tìm tổng của mọi chuỗi cấp số nhân $a + ar + ar^2 + \dots$ có tổng, và dùng nó cho các số thập phân vô hạn tuần hoàn và cho các khoản thanh toán kéo dài mãi mãi. N1 Giải tích định nghĩa giới hạn của một dãy số bằng sai số cho phép của @def:inf-sum, lấy làm tiên đề tính đầy đủ của tập số thực, điều mà @thm:inf-bounded dùng, và đưa ra thêm các phép thử cho chuỗi. Nó cũng cho thấy rằng các số hạng của một số chuỗi có thể được sắp xếp theo một thứ tự mới để cho bất kỳ tổng nào, một sự kiện lạ mà @pit:inf-brackets đã gợi ý.

@@ -20,4 +20,4 @@ Abbott starts his book on analysis with the questions of this chapter, and he de
 
 ## Where it goes
 
-Chapter 11 finds the sum of every geometric series $a + ar + ar^2 + \dots$ that has one, and uses it for repeating decimals and for payments that go on forever. N1 Calculus defines the limit of a sequence with the tolerance of @def:inf-sum, proves the completeness of the real numbers that @thm:inf-bounded uses, and gives more tests for series. N3 Real Analysis shows that the terms of some series can be put in a new order to give any sum, a strange fact that @pit:inf-brackets hints at.
+Chapter 11 finds the sum of every geometric series $a + ar + ar^2 + \dots$ that has one, and uses it for repeating decimals and for payments that go on forever. N1 Calculus defines the limit of a sequence with the tolerance of @def:inf-sum, takes as an axiom the completeness of the real numbers that @thm:inf-bounded uses, and gives more tests for series. It also shows that the terms of some series can be put in a new order to give any sum, a strange fact that @pit:inf-brackets hints at.
