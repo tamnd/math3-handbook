@@ -1,0 +1,6 @@
+# The labels of figs/P5/p5-cnvs-feedback.py in Vietnamese.
+'encoder': 'bộ mã hóa'
+'channel': 'kênh'
+'decoder': 'bộ giải mã'
+alt:
+  p5-cnvs-feedback: "Ba ô nằm trên một hàng, là bộ mã hóa, kênh và bộ giải mã, nối với nhau bằng các mũi tên cho chữ cái đầu vào x i và chữ cái đầu ra y i. Thông điệp m đi vào bộ mã hóa, và phép đoán m mũ nhọn đi ra khỏi bộ giải mã. Từ mũi tên của y i, một đường chạy ngược lại phía dưới kênh và kết thúc bằng một mũi tên tại bộ mã hóa. Đường này có nhãn y mũ i trừ 1, là từ gồm các đầu ra trước đó."

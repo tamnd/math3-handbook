@@ -441,6 +441,8 @@ symbols:
     concept: null-space
     volume: A1
     local:
+      - scope: D14/10-interactive-proofs
+        meaning: 'the number of coin words that the best prover wins after a history h, as N(h)'
       - scope: P5/03-entropy-inequalities
         meaning: 'the set of the neighbours of a vertex v, as N(v)'
       - scope: T3/12-riemann-hypothesis
@@ -3617,6 +3619,9 @@ symbols:
         meaning: 'the map (q, p) -> (q, p + \alpha_q) of a cotangent bundle for a 1-form \alpha, as T_\alpha'
       - scope: F8/01-structures-theories
         meaning: 'one of the four theories of the section on spectra, as T_K for vector spaces over K, T_\infty for infinite sets and T_P for a predicate P'
+      - scope: F8
+        meaning: 'the set of the sentences of one form that follow from a theory T: the universal sentences, as T_\forall, or the \forall\exists-sentences, as T_{\forall\exists}'
+        concept: universal-theory
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -17396,6 +17401,30 @@ symbols:
     meaning: the class \mathrm{BQP} for circuits with questions to A
     concept: quantum-query
     volume: D14
+  # D14 Computational Complexity, Chapter 10
+  - latex: '\mathrm{IP}'
+    meaning: the sets with interactive proofs
+    concept: complexity-class-ip
+    volume: D14
+  - latex: '\mathrm{GI}'
+    meaning: the pairs of isomorphic graphs
+    concept: graph-non-isomorphism-problem
+    volume: D14
+  - latex: '\mathrm{GNI}'
+    meaning: the pairs of graphs that are not isomorphic
+    concept: graph-non-isomorphism-problem
+    volume: D14
+  - latex: '\mathrm{AM}'
+    meaning: the sets with a protocol in which Arthur sends coins and Merlin answers
+    concept: arthur-merlin-class
+    volume: D14
+  - latex: '\tilde{A}'
+    meaning: an extension of the set A by polynomials of low degree
+    volume: D14
+  - latex: '\mathrm{MIP}'
+    meaning: the sets with interactive proofs with several provers
+    concept: multi-prover-interactive-proof
+    volume: D14
   # D7 Extremal Combinatorics, Chapter 12
   - latex: 'd_{\mathcal{H}}(.)'
     meaning: 'the number of edges of a hypergraph \mathcal{H} that contain a set T of vertices, as d_{\mathcal{H}}(T)'
@@ -17583,6 +17612,9 @@ symbols:
     meaning: 'Martin''s axiom for all \kappa below the continuum'
     concept: martins-axiom
     volume: F9
+    local:
+      - scope: D14/10-interactive-proofs
+        meaning: 'the sets with a protocol in which Merlin writes and Arthur tests with coins'
   - latex: '\dot{\mathbb{Q}}'
     meaning: 'a name for a forcing poset'
     concept: two-step-iteration
@@ -18245,6 +18277,43 @@ symbols:
   - latex: 'w_-'
     meaning: 'the solution of w'''' = qw that decays like e^{-x} x^\rho at infinity, or the one that oscillates like e^{-ix} x^\rho'
     volume: N23
+  # F13 Proof Theory, Chapter 1
+  - latex: '\mathsf{PRA}'
+    meaning: 'primitive recursive arithmetic'
+    concept: primitive-recursive-arithmetic
+    volume: F13
+  - latex: 'A^{\circ}'
+    meaning: 'the translation of a formula A of primitive recursive arithmetic into the language of a theory'
+    concept: primitive-recursive-arithmetic
+    volume: F13
+  - latex: '\ulcorner A(\dot{x}) \urcorner'
+    meaning: 'the code of A with the numeral of x in place of the variable x, as a function of x'
+    concept: provability-predicate
+    volume: F13
+  - latex: '\operatorname{num}'
+    meaning: 'the function that takes n to the code of the numeral of n'
+    concept: godel-numbering
+    volume: F13
+  - latex: '\Box_T'
+    meaning: 'the sentence that says that the theory T proves the translation of A'
+    concept: provability-predicate
+    volume: F13
+  - latex: '\mathrm{Prov}^{R}'
+    meaning: 'the provability formula of Rosser, a proof of A with no smaller or equal proof of not A'
+    concept: provability-predicate
+    volume: F13
+  - latex: '2_k'
+    meaning: 'the towers 2_0 = 1 and 2_{k+1} = 2^{2_k}'
+    concept: proof-speed-up
+    volume: F13
+  - latex: '\mathrm{Prf}_T'
+    meaning: 'the function of primitive recursive arithmetic that checks proofs in the theory T'
+    concept: provability-predicate
+    volume: F13
+  - latex: 'A^{\iota}'
+    meaning: 'the translation of a formula A by an interpretation of theories'
+    concept: first-order-interpretation
+    volume: F13
   # G16 Symplectic Geometry, Chapter 4
   - latex: 'N^*K'
     meaning: 'the conormal bundle of a submanifold K of Q, the covectors at the points of K that are zero on the tangent space of K'
@@ -18310,3 +18379,8 @@ symbols:
     meaning: 'the influence function of a map T from laws to numbers at a law P, as \operatorname{IF}(x)'
     concept: influence-function
     volume: P7
+  # F8 Model Theory, Chapter 2
+  - latex: '[X]^k'
+    meaning: 'the set of the subsets of a set X with exactly k elements'
+    concept: infinite-ramsey-theorem
+    volume: F8

@@ -16,7 +16,7 @@ The twelve chapters of this book, with short titles, in frames for the four part
 
 ## Why read it
 
-An algorithm shows what can be done. A theorem of this book often shows what a whole kind of machine cannot do, or that two kinds of machines can do the same. Many of these theorems are surprises. A machine that guesses does not need much more memory when it has to stop guessing. A computation of $t$ steps needs only about $\sqrt{t}$ cells of memory. If the coins can be removed from one famous test, then some function needs large circuits.
+An algorithm shows what can be done. A theorem of this book often shows what a whole class of machines cannot do, or that two kinds of machines can do the same. Many of these theorems are surprises. A machine that guesses does not need much more memory when it has to stop guessing. A computation of $t$ steps needs only about $\sqrt{t}$ cells of memory. If the coins can be removed from one famous test, then some function needs large circuits.
 
 The theorems also save work. If you know that a problem is complete for a class, you know which algorithms not to look for. If you know that a proof method cannot separate P from NP, you know that a new idea is necessary, and you know what the idea must do.
 
