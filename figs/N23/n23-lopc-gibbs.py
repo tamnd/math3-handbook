@@ -28,7 +28,8 @@ TOP = {cut: max(p[1] for p in g) for cut, g in GRAPHS.items()}
 assert abs(integral(80, 0) - math.atan(80) / math.pi) < 1e-6
 assert TOP[10] < TOP[20] < 1 < TOP[80] < 1.0895 and TOP[80] > 1.04
 
-ALT = ("Three waves that rise from about 0 near t = 0, go above a falling grey curve and then follow it. The wave for the "
+ALT = ("Three waves that swing around 0 for t < 0, rise through about one half at t = 0, go above a falling grey curve "
+       "and then follow it. The wave for the "
        "largest T has the shortest wavelength and the steepest rise. Its first top is the highest and lies closest to the "
        "jump, a little below a dashed line above the height 1. The tops of the other two are lower than 1.")
 

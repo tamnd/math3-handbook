@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-jhol-parabola.py in Vietnamese.
+'(a)~the complex curve': '(a)~đường cong phức'
+'(b)~another surface': '(b)~một mặt khác'
+alt:
+  g16-jhol-parabola: "Hai khung, mỗi khung có một mặt trên một đĩa, được vẽ như một lưới các ô xanh lam. Cả hai mặt có cùng một đường cong biên màu cam, đường này đi lên hai lần và đi xuống hai lần. Bên trái, mặt là một mặt yên ngựa. Bên phải, phần giữa được đẩy lên."

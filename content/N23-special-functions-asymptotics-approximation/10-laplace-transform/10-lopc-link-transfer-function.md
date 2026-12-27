@@ -8,7 +8,7 @@ N4 writes the solution of a linear equation with constant coefficients as a conv
 
 Let $p$ be a polynomial of degree $m \ge 1$ with the leading coefficient 1 and the simple zeros $\alpha_1, \dots, \alpha_m$. We look at the equation $p(D) y = x$ with $D = \frac{d}{dt}$, for a system that is at rest at $t = 0$, so $y$ and its derivatives up to the order $m - 1$ are 0 there. Let $x$ be continuous with a transform that converges absolutely somewhere. By the rule for derivatives $p(s) Y(s) = X(s)$. With
 $$ H(s) = \frac{1}{p(s)} , \qquad h(t) = \sum_{k=1}^m \frac{e^{\alpha_k t}}{p'(\alpha_k)} \quad (t \ge 0) $$ {#eq:lopc-response}
-@prop:lopc-heaviside and @thm:lopc-convolution give $y = h * x$. If $x$ is an impulse, that is, a function with the integral 1 on a short interval $[0, \varepsilon]$, then $y$ is close to $h$ for small $\varepsilon$. So $h$ is the response to an impulse, and $H$ is its transform (@eq:lsys-transfer).
+@prop:lopc-heaviside and @thm:lopc-convolution give $y = h * x$. If $x$ is an impulse, that is, a function $\ge 0$ that is 0 outside a short interval $[0, \varepsilon]$ and has the integral 1, then $y$ is close to $h$ for small $\varepsilon$. So $h$ is the response to an impulse, and $H$ is its transform (@eq:lsys-transfer).
 
 In C6 time is discrete. A system that is linear and time-invariant has an [[impulse-response]] $h[n]$, and the output is the sum $\sum_k x[k] \, h[n - k]$ (@thm:ltis-convolution). Its [[transfer-function]] is the [[z-transform]] $\sum_n h[n] z^{-n}$ (@def:ztrf-transfer-function). So $z^{-n}$ takes the place of $e^{-st}$. If the time step is $\tau$, then $z = e^{s\tau}$.
 

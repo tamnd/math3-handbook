@@ -1,0 +1,12 @@
+key: chudakshmoys2003
+type: article
+authors: [Fabián A. Chudak, David B. Shmoys]
+title: "Improved approximation algorithms for the uncapacitated facility location problem"
+journal: SIAM Journal on Computing
+volume: 33
+number: 1
+year: 2003
+pages: 1-25
+doi: 10.1137/S0097539703405754
+open: false
+note: "Randomized rounding with clusters for facility location, with ratio 1 + 2/e."

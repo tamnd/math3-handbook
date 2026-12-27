@@ -11,7 +11,7 @@ A **completely monotone function** is a function $F : (0, \infty) \to \mathbb{R}
 $$ (-1)^n F^{(n)}(s) \ge 0 \qquad \text{for all } s > 0 \text{ and } n = 0, 1, 2, \dots $$ {#eq:lopc-completely-monotone}
 :::
 
-So $F$ is nonnegative, decreasing and convex, the function $-F'$ has these properties too, and so on. Examples are $\frac1s$, $e^{-s}$ and every constant $\ge 0$. @fig:lopc-monotone shows $\frac{1}{s + 1}$. The function $\frac1s$ is the transform of the constant function 1. The function $e^{-s}$ and the positive constants are not transforms of functions, as the uniqueness below shows, but they are integrals of $e^{-st}$ for a measure. For the point mass at $t = 1$ the integral is $e^{-s}$, and for the point mass at $t = 0$ it is 1.
+So $F$ is nonnegative, decreasing and convex, the function $-F'$ has these properties too, and so on. Examples are $\frac1s$, $e^{-s}$ and every constant $\ge 0$. @fig:lopc-monotone shows $\frac{1}{s + 1}$. The function $\frac1s$ is the transform of the constant function 1. The function $e^{-s}$ and the positive constants are not transforms of functions $f \ge 0$, as the uniqueness below shows, but they are integrals of $e^{-st}$ for a measure. For the point mass at $t = 1$ the integral is $e^{-s}$, and for the point mass at $t = 0$ it is 1.
 
 ::: figure fig:lopc-monotone {fig=n23-lopc-monotone width=0.8}
 The completely monotone function $F(s) = \frac{1}{s + 1}$ and its first three derivatives $F'(s) = -\frac{1}{(s+1)^2}$, $F''(s) = \frac{2}{(s+1)^3}$ and $F'''(s) = -\frac{6}{(s+1)^4}$ for $0 \le s \le 3$. The signs alternate, and each of the curves tends to 0 without a change of direction.

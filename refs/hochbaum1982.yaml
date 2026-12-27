@@ -1,0 +1,12 @@
+key: hochbaum1982
+type: article
+authors: [Dorit S. Hochbaum]
+title: "Approximation algorithms for the set covering and vertex cover problems"
+journal: SIAM Journal on Computing
+volume: 11
+number: 3
+year: 1982
+pages: 555-556
+doi: 10.1137/0211045
+open: false
+note: "Uses linear programming for approximate solutions of set cover and vertex cover with weights."

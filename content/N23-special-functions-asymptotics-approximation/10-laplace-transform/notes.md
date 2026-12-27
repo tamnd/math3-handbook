@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Abel asked in 1826 for the curve that belongs to a given time of descent. He allowed any power between 0 and 1 in the kernel, so his paper has the equation @eq:lopc-abel in full [@abel1826c].
+Abel asked in 1823 for the curve that belongs to a given time of descent [@oconnor1998ab], and a short paper in German followed in 1826. It allows any power between 0 and 1 in the kernel, so it has the equation @eq:lopc-abel in full [@abel1826c].
 
 Oliver Heaviside calculated with $p = \frac{d}{dt}$ as with a number. In 1893 he published a paper on such operators in physics, with powers $p^m$ for every $m$ and with divergent series [@heaviside1893]. The review of the time says that the right of such a calculation can come only afterward, from the correctness of the result. Thomas John I'Anson Bromwich gave a reason in 1917. He solved linear systems with given initial data by integrals in the complex plane, and he called his method equivalent to the operators of Heaviside. He added that Cauchy had proposed such solutions long before [@bromwich1917]. The modern form of the transform is younger than one may think. It became the usual tool of engineers after the calculus of Heaviside, and the papers of Deakin tell how [@deakin1982; @deakin1992].
 
@@ -22,10 +22,10 @@ Chapter 11 studies the Mellin transform, which is the Laplace transform on both 
 
 The theorem of Karamata in Chapter 4 is the converse direction that @prop:lopc-limits does not give: from $F(s)$ near 0 to $f(t)$ for large $t$, under a condition on the sign.
 
-In probability $F(s)$ with a probability measure in place of $f(t) \, dt$ is the mean of $e^{-sX}$ for a random variable $X \ge 0$. Bernstein's theorem says which functions are such means. The function $e^{-s^a}$ of @exr:lopc-stable belongs to a stable law. In the theory of evolution equations $\frac{1}{s - A}$ is the transform of $e^{tA}$ for an operator $A$, and the formula of Post and Widder becomes $e^{tA} = \lim_{n \to \infty} \big( 1 - \frac tn A \big)^{-n}$.
+In probability $F(s)$ with a probability measure in place of $f(t) \, dt$ is the mean of $e^{-sX}$ for a random variable $X \ge 0$. Bernstein's theorem says which functions are such means. The function $e^{-s^a}$ of @exr:lopc-stable belongs to a stable law. In the theory of evolution equations $\frac{1}{s - A}$ is the transform of $e^{tA}$ for an operator $A$, and the formula of Post and Widder becomes $e^{tA} = \lim_{n \to \infty} \big( 1 - \frac tn A \big)^{-n-1}$.
 
 ## Other books
 
-The book of Widder [@widder1941] is the classical account. Chapter 2 there has the convergence and Lerch's theorem, Chapter 4 the completely monotone functions, and Chapter 7 the inversion with derivatives. It works with $\int e^{-st} \, d\alpha(t)$ for a function $\alpha$ of bounded variation, which contains the functions and the measures of this chapter. The papers [@post1930] and [@widder1932] are open. For the computation the survey [@trefethenweideman2014] on the trapezoidal rule is the best start.
+The book of Widder [@widder1941] is the classical account. Chapter 2 there has the convergence and Lerch's theorem, Chapter 4 the completely monotone functions, and Chapter 7 the inversion with derivatives. It works with $\int e^{-st} \, d\alpha(t)$ for a function $\alpha$ of bounded variation on each finite interval, which contains the functions and the measures of this chapter. The papers [@post1930] and [@widder1932] are open. For the computation the survey [@trefethenweideman2014] on the trapezoidal rule is the best start.
 
 Mathlib [@mathlib2026] has the Mellin transform (`mellin`) with an inversion theorem (`mellinInv_mellin_eq`), and convolutions (`MeasureTheory.convolution`). It has functions whose derivatives are all nonnegative (`AbsolutelyMonotoneOn`), but not Bernstein's theorem on measures. There is no Laplace transform as a limit over $[0, T]$, no theorem of Lerch, and no integral of order $\alpha$.

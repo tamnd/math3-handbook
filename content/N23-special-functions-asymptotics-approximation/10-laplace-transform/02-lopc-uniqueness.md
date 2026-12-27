@@ -58,7 +58,7 @@ This is the transform of $\frac\pi2 e^{-t}$, for all $s > 1$. Both functions are
 
 ## What the theorem excludes
 
-The theorem says that some functions of $s$ are not transforms. The function $\sin \pi s$ is 0 at $1, 2, 3, \dots$, so no product $G(s) \sin \pi s$ with $G \ne 0$ is a transform. The function $e^{-s^2}$ has no zeros, but it is not a transform either, for a different reason. By @eq:lopc-by-parts a transform is $O(|s|)$ on each line $\operatorname{Re} s = c$ inside its half-plane. The modulus of $e^{-s^2}$ at $s = c + iy$ is $e^{y^2 - c^2}$, and it grows much faster.
+The theorem says that some functions of $s$ are not transforms. The function $\sin \pi s$ is 0 at $1, 2, 3, \dots$, so no product $G(s) \sin \pi s$ is a transform, if $G$ is holomorphic in a half-plane $\operatorname{Re} s > a$ and not 0 everywhere. The function $e^{-s^2}$ has no zeros, but it is not a transform either, for a different reason. By @eq:lopc-by-parts a transform is $O(|s|)$ on each line $\operatorname{Re} s = c$ inside its half-plane. The modulus of $e^{-s^2}$ at $s = c + iy$ is $e^{y^2 - c^2}$, and it grows much faster.
 
 ::: pitfall pit:lopc-vertical-zeros (The direction of the step matters)
 The function $f = 1$ on $[0, 1]$ and $f = 0$ on $(1, \infty)$ has the transform $F(s) = \frac{1 - e^{-s}}{s}$. It vanishes at $2\pi i n$ for $n = 1, 2, 3, \dots$, and $f \ne 0$. This is no contradiction, because the step $2\pi i$ is not a positive number. For an imaginary step the substitution $x = e^{-\ell t}$ winds the half-line around a circle.

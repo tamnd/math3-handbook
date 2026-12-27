@@ -31,4 +31,4 @@ title: Summary
 | $\operatorname{erfc}$ | the complementary error function | @sec:lopc-heat |
 | $H_{r,\eta}$ | the loop around the negative axis | @sec:lopc-heat |
 | $N$ | the number of nodes of Talbot's rule | @sec:lopc-talbot |
-| $s_k$ | the nodes of Talbot's rule | @sec:lopc-talbot |
+| $s(\theta_k)$ | the nodes of Talbot's rule on the contour | @sec:lopc-talbot |

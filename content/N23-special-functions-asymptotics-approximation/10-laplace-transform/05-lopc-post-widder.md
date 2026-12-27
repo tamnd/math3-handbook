@@ -34,7 +34,7 @@ $$ f(t) = \lim_{n \to \infty} \frac{(-1)^n}{n!} \Big( \frac nt \Big)^{n+1} F^{(n
 The hypothesis of the second part holds if $f$ has two derivatives at $t$. The proof is the method of Laplace for the density $k_n$. Only the part far to the right needs care, because there the integral may converge only conditionally.
 
 ::: proof
-Let $K$ be a compact subset of $(0, \infty)$, and take a real $s_0 \ge 0$ at which the transform converges. Let $0 < \eta < 1$, and let $q = \max(\varphi(1 - \eta), \varphi(1 + \eta)) < 1$.
+Let $K$ be a compact subset of $(0, \infty)$, and take a real $s_0 > 0$ at which the transform converges. Let $0 < \eta < 1$, and let $q = \max(\varphi(1 - \eta), \varphi(1 + \eta)) < 1$.
 
 *The left part.* For $0 \le v \le 1 - \eta$ we have $k_n(v) \le n q^n$ by @eq:lopc-widder-bound. So for $t \in K$
 $$ \int_0^{1 - \eta} k_n(v) \, |f(tv)| \, dv \le n q^n \, \frac1t \int_0^t |f(u)| \, du , $$
@@ -83,5 +83,5 @@ The number $L_n f(t)$ uses $F$ near the point $\frac nt$. If $\frac nt$ is not l
 ::: check chk:lopc-post-widder
 1. Find $L_n f(t)$ for $f(t) = t$. Compare the error with @eq:lopc-widder-error.
 2. Let $f = 0$ on $[0, 1)$ and $f = 1$ on $[1, \infty)$. What does @thm:lopc-post-widder say about $L_n f(t)$ for $t < 1$ and for $t > 1$?
-3. Show with @thm:lopc-post-widder: if $f$ is continuous and bounded by $M$, then $|F^{(n)}(s)| \le \frac{M \, n!}{s^{n+1}}$. Does the direct estimate of @eq:lopc-derivative give the same bound?
+3. Show with @eq:lopc-widder-kernel: if $f$ is continuous and bounded by $M$, then $|F^{(n)}(s)| \le \frac{M \, n!}{s^{n+1}}$. Does the direct estimate of @eq:lopc-derivative give the same bound?
 :::

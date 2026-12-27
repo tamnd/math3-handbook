@@ -53,8 +53,8 @@ title: Solutions
 :::
 
 ::: answer chk:lopc-talbot
-1. The poles are $\pm 2i$, and $z = st$ gives $\pm 6i$. We need $0.3268 \, N > 6$, so $N \ge 19$.
-2. The contour crosses the real axis at $0.1708 \, \frac Nt$. For $t = 1$ we need $0.1708 \, N > 2$, so $N \ge 12$. For the pole at 50 we would need $N \ge 293$, and the rounding errors would be huge. It is better to compute the inverse of $F(s + 50)$, which is $e^{-50t} f(t)$, and to multiply the result by $e^{50t}$.
+1. The poles are $\pm 2i$, and $z = st$ gives $\pm 6i$. We need $0.3268 \, N > 6$, so $N \ge 20$, because $N$ is even.
+2. The contour crosses the real axis at $0.1708 \, \frac Nt$. For $t = 1$ we need $0.1708 \, N > 2$, so $N \ge 12$. For the pole at 50 we would need $N \ge 294$, and the rounding errors would be huge. It is better to compute the inverse of $F(s + 50)$, which is $e^{-50t} f(t)$, and to multiply the result by $e^{50t}$.
 3. On the left $|e^{-s}|$ grows. For $t < 1$ the product $e^{st} \frac{e^{-s}}{s}$ grows like $e^{(1 - t) |\operatorname{Re} s|}$ to the left, and the integral over a contour with ends on the left has no relation to $f(t)$. The function $F$ is not bounded in the left half-plane, and the deformation of the line needs a bound.
 :::
 
