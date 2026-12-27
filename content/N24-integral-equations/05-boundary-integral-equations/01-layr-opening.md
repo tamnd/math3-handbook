@@ -32,7 +32,7 @@ The same rule in @eq:layr-opening-u gives $u(x)$. The table has the errors $|u_N
 
 At $(.5, .3)$, where $u = 1.5751$, 32 equations give an error of $3.8 \cdot 10^{-6}$. There is no grid inside the ellipse. The solution at one point costs one sum with $N$ terms.
 
-The second column is honest and bad. The point $(1.9, 0)$ has the distance $.1$ from $\Gamma$, and the kernel of @eq:layr-opening-u has a high and narrow peak there. The numbers $\varphi_j$ are good, but the last sum does not see the peak. Section 12.7 repairs this.
+The second column is much worse. The point $(1.9, 0)$ has the distance $.1$ from $\Gamma$, and the kernel of @eq:layr-opening-u has a high and narrow peak there. The numbers $\varphi_j$ are good, but the last sum does not see the peak. Section 12.7 repairs this.
 
 ::: example ex:layr-opening (The kernel on an ellipse)
 Let $\gamma(t) = (a \cos t, b \sin t)$ with $a \ge b > 0$. The outer normal times $|\gamma'(\tau)|$ is $(b \cos \tau, a \sin \tau)$. Put $\delta = \frac{t - \tau}{2}$ and $\sigma = \frac{t + \tau}{2}$. The formulas for a difference of two cosines and of two sines give
