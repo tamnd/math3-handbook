@@ -16,7 +16,7 @@ TITLES = {1: "Gamma", 2: "Euler-Maclaurin", 3: "Summability", 4: "Tauberian", 5:
 PARTS = {"I": [1, 2, 3, 4], "II": [5, 6], "III": [7, 8, 9], "IV": [10, 11], "V": [12, 13]}
 MILESTONE = {4}   # the chapters with sections on the shortest path to the milestone
 # The chapters that each chapter uses, from docs/plan/81_n23.md, Section 4.
-USES = {3: [2], 5: [1], 6: [1, 2, 5], 7: [1, 2, 5], 8: [1, 2, 6, 7], 9: [1], 10: [1, 2, 5, 8], 11: [1, 2, 8, 9],
+USES = {3: [2], 5: [1], 6: [1, 2, 5], 7: [1, 2, 5], 8: [1, 2, 6, 7], 9: [1], 10: [1, 2, 5, 8], 11: [1, 2, 8, 9, 10],
         13: [12]}
 assert all(u < c for c, us in USES.items() for u in us)   # no cycle: every use goes back
 
@@ -32,8 +32,8 @@ def reach(edges):
 USED = {(u, c) for c, us in USES.items() for u in us}
 FULL_REACH = reach(USED)
 ARROWS = sorted((a, b) for a, b in USED if not any((a, m) in FULL_REACH and (m, b) in FULL_REACH for m in TITLES))
-assert ARROWS == [(1, 5), (1, 9), (2, 3), (2, 6), (2, 7), (5, 6), (5, 7), (6, 8), (7, 8), (8, 10), (8, 11),
-                  (9, 11), (12, 13)]
+assert ARROWS == [(1, 5), (1, 9), (2, 3), (2, 6), (2, 7), (5, 6), (5, 7), (6, 8), (7, 8), (8, 10), (9, 11),
+                  (10, 11), (12, 13)]
 assert USED <= reach(ARROWS)   # every use is an arrow or a chain of arrows
 
 # The sections of each chapter, and the sections that the definitions and proofs of a section use, from the plan
@@ -68,8 +68,9 @@ SEC_USES = {
     (10, 6): [(8, 5), (10, 1), (10, 2)], (10, 7): [(10, 1), (10, 3)],
     (10, 8): [(1, 8), (5, 6), (10, 1), (10, 3), (10, 4)],
     (10, 9): [(2, 7), (10, 8)], (10, 10): [],
-    (11, 1): [], (11, 2): [(1, 3)], (11, 3): [(11, 2)], (11, 4): [(11, 2), (11, 3)],
-    (11, 5): [(2, 4), (2, 5), (11, 4)], (11, 6): [(11, 3)], (11, 7): [(8, 6), (8, 7), (9, 3)], (11, 8): [(9, 3)],
+    (11, 1): [], (11, 2): [(1, 3)], (11, 3): [(2, 5), (11, 2)], (11, 4): [(11, 2), (11, 3)],
+    (11, 5): [(2, 2), (2, 4), (2, 5), (11, 1), (11, 2), (11, 3), (11, 4)],
+    (11, 6): [(1, 3), (2, 5), (11, 2), (11, 3)], (11, 7): [(8, 6), (8, 7), (9, 3)], (11, 8): [(9, 3), (10, 3)],
     (11, 9): [(2, 7), (11, 2), (11, 7)], (11, 10): [],
     (12, 1): [], (12, 2): [], (12, 3): [(12, 2)], (12, 4): [(12, 3)], (12, 5): [(12, 3), (12, 4)],
     (12, 6): [(12, 3)], (12, 7): [(12, 2), (12, 3)], (12, 8): [], (12, 9): [(12, 5)], (12, 10): [],
@@ -79,7 +80,8 @@ SEC_USES = {
 # The sections that name another section only to compare with it. A reading path need not hold the section that it
 # names.
 NAMED = {(1, 9): [(2, 7)], (3, 5): [(5, 1)], (5, 1): [(3, 5)], (5, 5): [(2, 5)], (7, 7): [(5, 5), (5, 8)],
-         (9, 3): [(6, 7)], (9, 4): [(5, 8)], (9, 6): [(5, 8), (6, 7)], (9, 9): [(6, 7)]}
+         (9, 3): [(6, 7)], (9, 4): [(5, 8)], (9, 6): [(5, 8), (6, 7)], (9, 9): [(6, 7)],
+         (11, 3): [(10, 4)], (11, 4): [(7, 8)], (11, 5): [(3, 9), (5, 2)]}
 LINKS = {(c, 10) for c in TITLES}
 assert set(SEC_USES) == {(c, s) for c in SECTIONS for s in range(1, SECTIONS[c] + 1)}
 assert not any(x in LINKS for us in SEC_USES.values() for x in us)   # no section names a Link section
@@ -105,7 +107,8 @@ def sections(*ranges):
 
 
 # The reading paths of the front matter contain every section that their sections use. Section 10.1 has a
-# definition that later sections use, and Section 5.1 has the series that Section 5.8 studies. A path does not hold
+# definition that later sections use, Section 5.1 has the series that Section 5.8 studies, and Section 11.1 has the
+# residues of Section 11.5. A path does not hold
 # Section 4.1, whose formula only Section 4.6 uses.
 PATHS = {
     "milestone": sections((4, 2, 2), (4, 4, 5), (4, 7, 7)),
@@ -115,7 +118,7 @@ PATHS = {
     "special functions": sections((1, 2, 4), (1, 7, 7), (2, 2, 3), (2, 5, 5), (5, 2, 3), (5, 5, 6), (6, 2, 3),
                                   (6, 5, 5), (7, 2, 9), (8, 2, 9), (9, 2, 9)),
     "transforms": sections((1, 2, 4), (1, 7, 8), (2, 2, 5), (2, 7, 7), (5, 2, 2), (5, 5, 6), (7, 2, 2), (8, 2, 2),
-                           (8, 6, 7), (9, 2, 3), (10, 1, 5), (10, 8, 9), (11, 2, 8)),
+                           (8, 6, 7), (9, 2, 3), (10, 1, 5), (10, 8, 9), (11, 1, 8)),
     "approximation": sections((12, 2, 9), (13, 2, 9)),
     "N25": sections((1, 2, 4), (1, 7, 7), (2, 2, 3), (2, 5, 5), (5, 1, 8), (6, 2, 2), (6, 5, 6), (7, 2, 5),
                     (7, 7, 7), (9, 2, 4)),
@@ -127,7 +130,7 @@ PATHS = {
 for name, path in PATHS.items():
     missing = set().union(*(SEC_USES[x] for x in path)) - path
     assert not missing, (name, missing)
-    assert not path & LINKS and all(s > 1 or (c, s) in {(5, 1), (10, 1)} for c, s in path), name
+    assert not path & LINKS and all(s > 1 or (c, s) in {(5, 1), (10, 1), (11, 1)} for c, s in path), name
 assert {c for c, _ in PATHS["milestone"]} == MILESTONE
 
 # The layout, in the units of the canvas: (x, y) is the center of a chapter box. There are five columns and three rows.
@@ -151,7 +154,7 @@ for p, chs in PARTS.items():   # each part frame holds the boxes of its chapters
 
 # The path of each arrow, from the edge of one box to the edge of the other, a gap g away.
 g = 0.08
-G1, G2, G3, G4 = 4.725, 9.675, 14.625, 19.575   # the free columns between the five columns of boxes
+G1, G2, G3 = 4.725, 9.675, 14.625   # the free columns between the first four columns of boxes
 UP, DOWN, TOP = 4.35, 2.375, 6.03   # the free heights between the two upper rows, below Parts I and II, and above 6
 ROUTE = {(2, 6): [(BOX[2][2] + g, YS[1] + 0.25), (G1, YS[1] + 0.25), (G1, UP), (G2 + 0.04, UP), (G2 + 0.04, YS[2]),
                   (BOX[6][0] - g, YS[2])],
@@ -161,9 +164,7 @@ ROUTE = {(2, 6): [(BOX[2][2] + g, YS[1] + 0.25), (G1, YS[1] + 0.25), (G1, UP), (
                   (BOX[7][0] - g, YS[0] + 0.25)],
          (6, 8): [(BOX[6][2] + g, YS[2]), (G3, YS[2]), (G3, YS[1] + 0.25), (BOX[8][0] - g, YS[1] + 0.25)],
          (1, 9): [(BOX[1][2] + g, YS[1] + 0.25), (G2 - 0.12, YS[1] + 0.25), (G2 - 0.12, TOP), (G3, TOP),
-                  (G3, YS[2] + 0.25), (BOX[9][0] - g, YS[2] + 0.25)],
-         (8, 11): [(BOX[8][2] + g, YS[1] + 0.25), (G4, YS[1] + 0.25), (G4, YS[2] - 0.25),
-                   (BOX[11][0] - g, YS[2] - 0.25)]}
+                  (G3, YS[2] + 0.25), (BOX[9][0] - g, YS[2] + 0.25)]}
 for a, b in ARROWS:
     if (a, b) in ROUTE:
         continue
@@ -202,11 +203,11 @@ ALT = ("Thirteen small boxes, one for each chapter of the book, with its number 
        "milestone, is shaded. Part I, at the top left, has two columns: Chapter 3 above Chapter 2, and Chapter 4 above "
        "Chapter 1. Part V, below it, is a row with Chapters 12 and 13. Part II, in the middle, has Chapter 6 above "
        "Chapter 5. Part III, to its right, is a column with Chapters 9, 8 and 7 from top to bottom. Part IV, on the "
-       "right, has Chapter 11 above Chapter 10. Arrows go up from 2 to 3, from 5 to 6, and from 7 to 8. Arrows "
-       "go right from 1 to 5, from 8 to 10, from 9 to 11 and from 12 to 13. Two arrows leave 2. One runs above "
+       "right, has Chapter 11 above Chapter 10. Arrows go up from 2 to 3, from 5 to 6, from 7 to 8 and from 10 to "
+       "11. Arrows go right from 1 to 5, from 8 to 10, from 9 to 11 and from 12 to 13. Two arrows leave 2. One runs above "
        "Chapter 1 to 6, and one runs below Parts I and II to 7. An arrow from 5 runs down to 7, and one from 6 runs "
-       "down to 8. An arrow from 1 runs above Chapter 6 to 9, and crosses the arrow from 2 to 6. An arrow from 8 runs "
-       "up to 11. No arrow touches Chapter 4.")
+       "down to 8. An arrow from 1 runs above Chapter 6 to 9, and crosses the arrow from 2 to 6. No "
+       "arrow touches Chapter 4.")
 
 
 @figure("n23-front-chapter-graph", size=(FULL, 2.1), alt=ALT)
