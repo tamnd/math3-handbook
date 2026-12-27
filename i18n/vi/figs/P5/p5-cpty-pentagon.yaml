@@ -1,0 +1,5 @@
+# The labels of figs/P5/p5-cpty-pentagon.py in Vietnamese.
+'(a)~keys that can be confused': '(a)~các phím có thể nhầm lẫn với nhau'
+'(b)~words of length 2': '(b)~các từ có độ dài 2'
+alt:
+  p5-cpty-pentagon: "Hình bên trái: một ngũ giác đều với các đỉnh từ 0 đến 4 xếp trên một vòng tròn. Hình bên phải: một lưới gồm 25 từ, với cả hai chữ cái từ 0 đến 4. Các từ (0, 0), (1, 2), (2, 4), (3, 1) và (4, 3) có các chấm lớn, còn 20 từ khác có các vòng tròn nhỏ. Một hình vuông tô màu chứa bốn từ có chữ cái đầu là 1 hoặc 2 và chữ cái thứ hai là 2 hoặc 3."

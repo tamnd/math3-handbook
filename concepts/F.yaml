@@ -7424,3 +7424,72 @@
     vi: [các phạm trù đầy đủ Cauchy]
   home: F14/07-enriched-categories/08-enrc-cauchy
   prerequisites: [lawvere-metric-space, completion]
+- id: comodule
+  term:
+    en: comodule
+    vi: đối môđun
+  forms:
+    en: [comodules]
+    vi: [các đối môđun]
+  home: F14/09-representation-categories/03-rphf-comodules
+  prerequisites: [coalgebra]
+- id: subcoalgebra
+  term:
+    en: subcoalgebra
+    vi: đối đại số con
+  forms:
+    en: [subcoalgebras]
+    vi: [các đối đại số con]
+  home: F14/09-representation-categories/03-rphf-comodules
+  prerequisites: [coalgebra]
+- id: fundamental-theorem-of-coalgebras
+  term:
+    en: fundamental theorem of coalgebras
+    vi: định lý cơ bản về đối đại số
+  home: F14/09-representation-categories/03-rphf-comodules
+  prerequisites: [comodule, subcoalgebra]
+- id: representation-ring
+  term:
+    en: representation ring
+    vi: vành biểu diễn
+  forms:
+    en: [representation rings]
+    vi: [các vành biểu diễn]
+  home: F14/09-representation-categories/04-rphf-fusion
+  prerequisites: [irreducible-representation, tensor-product-representations]
+- id: hopf-module
+  term:
+    en: Hopf module
+    vi: môđun Hopf
+  forms:
+    en: [Hopf modules]
+    vi: [các môđun Hopf]
+  home: F14/09-representation-categories/06-rphf-integrals
+  prerequisites: [hopf-algebra, comodule]
+- id: integral-in-a-hopf-algebra
+  term:
+    en: integral in a Hopf algebra
+    vi: tích phân trong đại số Hopf
+  forms:
+    en: [integrals in a Hopf algebra]
+    vi: [các tích phân trong đại số Hopf]
+  home: F14/09-representation-categories/06-rphf-integrals
+  prerequisites: [hopf-algebra]
+- id: quasitriangular-hopf-algebra
+  term:
+    en: quasitriangular Hopf algebra
+    vi: đại số Hopf tựa tam giác
+  forms:
+    en: [quasitriangular Hopf algebras]
+    vi: [các đại số Hopf tựa tam giác]
+  home: F14/09-representation-categories/07-rphf-r-matrices
+  prerequisites: [hopf-algebra, universal-r-matrix]
+- id: universal-r-matrix
+  term:
+    en: universal R-matrix
+    vi: R-ma trận phổ dụng
+  forms:
+    en: [universal R-matrices]
+    vi: [các R-ma trận phổ dụng]
+  home: F14/09-representation-categories/07-rphf-r-matrices
+  prerequisites: [bialgebra, braided-monoidal-category]
