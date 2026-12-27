@@ -16,7 +16,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathsf{HA}$, $\mathsf{PA}$ | Heyting arithmetic, and the same system with RAA | @sec:dial-heyting |
+| $\mathsf{HA}$, $\mathsf{PA}$ | Heyting arithmetic, Peano arithmetic | @sec:dial-heyting |
 | $A^N$ | the negative translation of $A$ | @sec:dial-heyting |
 | $E$ | the sentence "each number is even or odd" | @sec:dial-heyting |
 | $\varphi_e(x)$, $\langle a, b \rangle$, $(c)_0$ | value of program number $e$, code of a pair, its first part | @sec:dial-realizability |
@@ -31,4 +31,3 @@ title: Summary
 | $A^D$, $A_D(u, x)$ | the Dialectica interpretation and its part without quantifiers | @sec:dial-interpretation |
 | $\mathsf{T}$ | the equations of System T with induction | @sec:dial-soundness |
 | $C_\sigma(a)$ | the term $a$ of type $\sigma$ is computable | @sec:dial-system-t |
-| $h^k(0)$ | $h$ applied $k$ times to 0, here with $h(n) = n + g(n)$ | @sec:dial-computing |

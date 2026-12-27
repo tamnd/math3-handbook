@@ -2,9 +2,9 @@
 title: The Dialectica interpretation and realizability
 ---
 
-A teacher proves in class that some number with a certain property exists. A student raises a hand: "Which number?" Sometimes the teacher can point to a line of the proof. Sometimes the proof is by contradiction, and there is no such line. Has the proof then nothing to say about the number?
+A teacher proves in class that some number with a certain property exists. A student raises a hand: "Which number?" Sometimes the teacher can point to a line of the proof. Sometimes the proof is by contradiction, and there is no such line. Does the proof then say nothing about the number?
 
-It has. In the years from 1941 to 1978 logicians found several ways to read a proof as a program. They work for each proof in Peano arithmetic, also for proofs by contradiction. If the theorem says "for all $x$ there is a $y$" and a computer can check the pair, then the proof contains a program that computes $y$ from $x$. This chapter shows how to take it out.
+It says a lot. In the years from 1941 to 1978 logicians found several ways to read a proof as a program. They work for each proof in Peano arithmetic, also for proofs by contradiction. If the theorem says "for all $x$ there is a $y$" and a computer can check the pair, then the proof contains a program that computes $y$ from $x$. This chapter shows how to take it out.
 
 The first example is small. For each function $f$ on the numbers there is a place $i$ with $f(i) \le f(i + 1)$. One proof takes a place where $f$ has its smallest value. Another proof walks from the left until it meets such a place. @fig:dial-opening shows how different the two answers can be. At the end of the chapter a program turns the first proof into the second.
 

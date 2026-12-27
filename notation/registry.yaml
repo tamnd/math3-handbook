@@ -19508,8 +19508,11 @@ symbols:
     concept: system-t
     volume: F13
   - latex: '\chi_P'
-    meaning: 'the characteristic term of a formula P without quantifiers, 1 if P holds and 0 if not'
-    volume: F13
+    meaning: 'the indicator function of a predicate P, 1 where P holds and 0 elsewhere'
+    volume: F5
+    local:
+      - scope: F13/07-dialectica
+        meaning: 'the characteristic term of a formula P without quantifiers, 1 if P holds and 0 if not'
   - latex: '. \mathrel{\mathbf{mr}} .'
     meaning: 'the terms t modified realize the formula A, as t \mathrel{\mathbf{mr}} A'
     concept: modified-realizability

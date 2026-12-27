@@ -16,9 +16,9 @@ We could not open the original papers of Kleene, Kreisel, Spector, Friedman and 
 
 ## Other conventions
 
-Many books define $\mathsf{HA}^\omega$ with combinators in the place of $\lambda$, and they add equations between terms of higher types as formulas. A theory that decides such equations is *intensional*, and one with a weak rule of extensionality is *weakly extensional*. We have equations between numbers only and identify convertible terms. This is enough for the theorems here.
+Many books define $\mathsf{HA}^\omega$ with combinators in the place of $\lambda$, and they add equations between terms of higher types as formulas. A theory that decides such equations is *intensional*, and one with a weak rule of extensionality is *weakly extensional*. We have equations between numbers only and identify convertible terms.
 
-The negative translation has several forms. The one of Kuroda puts one double negation in front of the formula and one behind each $\forall$. The one of J. R. Shoenfield combines the translation with the interpretation of Gödel into one step, with only two lists of quantifiers for each formula. The letters for witnesses and challenges change from book to book.
+The negative translation has several forms. The one of Kuroda puts one double negation in front of the formula and one behind each $\forall$. The one of J. R. Shoenfield combines the translation with the interpretation of Gödel into one step, with only two lists of quantifiers for each formula.
 
 If two challenges are to be joined, one can also keep both and bound the challenge by a finite set. This is the variant of J. Diller and W. Nahm. It needs no decision about $A_D$. The *monotone* interpretation of Kohlenbach asks only for a bound of the witness and is the main tool of proof mining.
 
