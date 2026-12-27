@@ -1,0 +1,12 @@
+key: schrijver2000
+type: article
+authors: [Alexander Schrijver]
+title: A combinatorial algorithm minimizing submodular functions in strongly polynomial time
+journal: Journal of Combinatorial Theory, Series B
+volume: 80
+number: 2
+year: 2000
+pages: 346-355
+doi: 10.1006/jctb.2000.1989
+open: false
+note: A strongly polynomial algorithm for a smallest set of a submodular function that does not use the ellipsoid method.
