@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:otex-siu
 1. The number is $\frac2m \lfloor \frac m2 \rfloor$. This gives $0, 1, \frac23, 1$.
 2. $E_0(\varphi) = \Omega$, since $\nu \ge 0$. The set $\{ \nu(\varphi, x) > 0 \}$ need not be analytic: in @ex:otex-dense it contains all $a_j$, but it is not $\Delta$.
-3. In @eq:otex-siu-sets. The loss in the Lelong numbers is $\frac{2n}{m}$, and it must tend to 0. The constants in @eq:otex-demailly alone do not change a Lelong number, but the radius $r$ of the ball enters with the factor $\frac{2n}{m}$.
+3. In @eq:otex-siu-sets. The loss in the Lelong numbers is $\frac{2n}{m}$, and it must tend to 0. The constants in @eq:otex-demailly do not change a Lelong number, but the radius $r$ of the ball enters with the factor $\frac{2n}{m}$.
 :::
 
 ::: answer chk:otex-multiplier
