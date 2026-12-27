@@ -34,7 +34,7 @@ assert abs(mid_rule(4000) / mid_rule(1000) - 0.5) < 0.02 and MID[-1] > 0.1
 
 ALT = ("Left: a curve over u from minus 8 to 3 that rises slowly from 0, has its top of about 0.43 near u = minus 0.7 and "
        "falls fast to 0 before u = 2. Dots lie on it at a distance of one half. Right: the logarithm of the error against the "
-       "number of nodes up to 137. The dots go down from about 0 to about minus 8. The squares stay between 0 and minus 1.")
+       "number of nodes up to 137. The dots go down from about 0 to about minus 8. The squares go down slowly from slightly above 0 to about minus 0.4.")
 
 
 @figure("n23-melh-grid", size=(FULL, 2.4), panels=2, share=False, aspect="auto", alt=ALT)

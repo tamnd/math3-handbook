@@ -49,7 +49,7 @@ Vành $\mathcal{O}_n$ là một [[regular-local-ring|vành địa phương chín
 ::: proof
 Cho $0 \le j \le n$. Ánh xạ $f \mapsto f(0, \dots, 0, z_{j + 1}, \dots, z_n)$ từ $\mathcal{O}_n$ lên vành các mầm theo $n - j$ biến cuối có hạt nhân $(z_1, \dots, z_j)$. Thật vậy, mỗi số hạng của một chuỗi thuộc hạt nhân chứa một trong $j$ biến đầu tiên, và ta gom các số hạng như trong chứng minh của @prop:wprp-ring. Vậy $(z_1, \dots, z_j)$ là một iđêan nguyên tố, và
 $$ 0 \subset (z_1) \subset (z_1, z_2) \subset \dots \subset (z_1, \dots, z_n) = \mathfrak{m}_n $$
-là một dây chuyền gồm $n + 1$ iđêan nguyên tố khác nhau. Vậy $\dim \mathcal{O}_n \ge n$. Iđêan $\mathfrak{m}_n$ có $n$ phần tử sinh, nên $\dim \mathcal{O}_n \le n$ theo @thm:kpit-height. Đây là điều kiện trong @def:rlr-regular-local và @def:rlr-regular-parameters. Một miền phân tích duy nhất là đóng nguyên theo @prop:intx-ufd-normal.
+là một xích gồm $n + 1$ iđêan nguyên tố khác nhau. Vậy $\dim \mathcal{O}_n \ge n$. Iđêan $\mathfrak{m}_n$ có $n$ phần tử sinh, nên $\dim \mathcal{O}_n \le n$ theo @thm:kpit-height. Đây là điều kiện trong @def:rlr-regular-local và @def:rlr-regular-parameters. Một miền phân tích duy nhất là đóng nguyên theo @prop:intx-ufd-normal.
 :::
 
 ## Đa thức bất khả quy và mầm bất khả quy

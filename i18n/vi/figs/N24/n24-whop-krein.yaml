@@ -1,0 +1,6 @@
+# The labels of figs/N24/n24-whop-krein.py in Vietnamese.
+'null space': 'hạt nhân'
+'bijective': 'song ánh'
+'conditions': 'điều kiện'
+alt:
+  n24-whop-krein: "Năm hình nhỏ ứng với kappa = âm 2, âm 1, 0, 1, 2. Hình thứ nhất có các đường cong e mũ trừ x và x nhân e mũ trừ x với chữ “hạt nhân”, hình thứ hai có e mũ trừ x với cùng chữ ấy. Hình ứng với 0 có chữ “song ánh” và không có đường cong nào. Hình thứ tư có e mũ trừ x với chữ “điều kiện”, và hình thứ năm có cả hai đường cong với cùng chữ ấy."

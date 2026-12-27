@@ -1013,7 +1013,7 @@ volumes:
     budget: 685
     prerequisites: [N4, N8]
     msc: ["33B", "33C", "40E", "40G", "41A", "44A", "42C"]
-    status: writing
+    status: released
   - code: N24
     title: Integral Equations
     slug: integral-equations
@@ -2187,7 +2187,7 @@ volumes:
     budget: 452
     prerequisites: [P2, P8]
     msc: ["62F", "62C", "62G", "62E"]
-    status: writing
+    status: released
   - code: P8
     title: High-Dimensional Probability
     slug: high-dimensional-probability
@@ -2354,7 +2354,7 @@ volumes:
     budget: 450
     prerequisites: [C4, D3, D12]
     msc: ["90C", "05C", "52B"]
-    status: writing
+    status: released
   - code: C8
     title: Classical Mechanics
     slug: classical-mechanics

@@ -1,0 +1,5 @@
+# The labels of figs/N24/n24-whop-flux.py in Vietnamese.
+'(a)~the flux': '(a)~thông lượng'
+'(b)~the boundary value': '(b)~giá trị biên'
+alt:
+  n24-whop-flux: "Hai hình theo x từ âm 3 đến 3. Bên trái: thông lượng bằng 0 khi x âm, rất lớn ở ngay bên phải điểm 0, và giảm về 0. Bên phải: giá trị biên tăng từ khoảng 0.01 tại x = âm 3, ngày càng dốc hơn, đến giá trị 1 tại x = 0, nơi nó có một điểm góc, rồi giảm đến 0.05 tại x = 3."
