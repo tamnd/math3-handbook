@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.23pt" height="139.7pt" viewBox="0 0 254.23 139.7">
-<!-- figure s1-number-war from figs/S1/s1-number-war.py; fig:number-war -->
-<metadata id="m3-figure">{"name": "s1-number-war", "source": "figs/S1/s1-number-war.py", "function": "", "labels": ["fig:number-war"], "sha256": "e70356d83c33a70f8130f1abc066a83fe270eee1fe2fa81eefc581034c42f904"}</metadata>
+<!-- figure s1-number-war from figs/S1/s1-number-war.py, function tikz; fig:number-war -->
+<metadata id="m3-figure">{"name": "s1-number-war", "source": "figs/S1/s1-number-war.py", "function": "tikz", "labels": ["fig:number-war"], "sha256": "48ec1106ce34b84b8cd2a4a984ba8b03ad97c639cc09c5f47337c2ac8c3f0c87", "alt": "Hai tấm thẻ. Thẻ của Lan có số 7 và một khung mười ô có 7 đồ đếm. Thẻ của Ben có số 5 và một khung mười ô có 5 đồ đếm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

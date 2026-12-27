@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.12pt" height="129.53pt" viewBox="0 0 290.12 129.53">
-<!-- figure s23-plane-modulus from figs/S23/s23-plane-modulus.py; fig:plane-modulus -->
-<metadata id="m3-figure">{"name": "s23-plane-modulus", "source": "figs/S23/s23-plane-modulus.py", "function": "", "labels": ["fig:plane-modulus"], "sha256": "64203475f0649c956f85c647630c5d01de036ecda97fc36b7efc2694fc2251ca"}</metadata>
+<!-- figure s23-plane-modulus from figs/S23/s23-plane-modulus.py, function tikz; fig:plane-modulus -->
+<metadata id="m3-figure">{"name": "s23-plane-modulus", "source": "figs/S23/s23-plane-modulus.py", "function": "tikz", "labels": ["fig:plane-modulus"], "sha256": "84de7d7f9d8963f8ce5a402706ea59afa7a5d1c2f9f165562c3db3357e8bc0d5", "alt": "Two right triangles on grids. Left, (a), the modulus of 3 plus 4i equals 5: the sides are 3 and 4, and the arrow from 0 to z equals 3 plus 4i has the length 5. Right, (b), the distance: the points z equals 1 plus 4i and w equals 5 plus i are joined by a segment of length 5, and the dashed sides are 4 and 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

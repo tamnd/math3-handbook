@@ -8,12 +8,19 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 L = 8.0
 
 
-def tikz() -> str:
+ALT = ("The same ribbon drawn twice. Top, (a): 8 paper clips fit under it, end to end. Bottom, (b): 4 straws fit "
+       "under it, end to end.")
+
+
+@figure("s1-different-units", alt=ALT)
+def tikz(_canvas) -> str:
     o = ribbon(0, 1.0, L, 0.32)
     n = 0
     while (n + 1) * 1.0 <= L + 1e-9:

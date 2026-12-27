@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.15pt" height="85.8pt" viewBox="0 0 303.15 85.8">
-<!-- figure s23-cx-product-grid from figs/S23/s23-cx-product-grid.py; fig:cx-product-grid -->
-<metadata id="m3-figure">{"name": "s23-cx-product-grid", "source": "figs/S23/s23-cx-product-grid.py", "function": "", "labels": ["fig:cx-product-grid"], "sha256": "9c25357b2a66190a8a5e04b3c8c3f3e68f9464ecd072cd7265e441233f4bc6e3"}</metadata>
+<!-- figure s23-cx-product-grid from figs/S23/s23-cx-product-grid.py, function tikz; fig:cx-product-grid -->
+<metadata id="m3-figure">{"name": "s23-cx-product-grid", "source": "figs/S23/s23-cx-product-grid.py", "function": "tikz", "labels": ["fig:cx-product-grid"], "sha256": "9473b4b32342fbc4239f6193b02717a01dbf358f18515c6c56572871186dce56", "alt": "Two tables with 2 rows and 2 columns. Left, (a), rows a and bi, columns c and di: ac, adi, bci, and bd i squared equals minus bd. Right, (b), rows 2 and 3i, columns 4 and minus i: 8, minus 2i, 12i, and minus 3 i squared equals 3; the product is 11 plus 10i. The cell with i squared is tinted in both tables."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

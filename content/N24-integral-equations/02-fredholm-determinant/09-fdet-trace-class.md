@@ -4,7 +4,7 @@ title: Products of two Hilbert-Schmidt operators
 
 The regularized determinant exists for many operators, but its rule for products has an extra factor (@eq:fdet-det2-product). For a smaller class of operators we can put the trace back. In this book such an operator always comes as a product $T = AB$ of two Hilbert-Schmidt operators, for example of two Hankel operators in Chapter 10.
 
-All Hilbert spaces are separable and complex, and $\lVert \cdot \rVert_{\mathrm{HS}}$ is the Hilbert-Schmidt norm. The operators $A : H_2 \to H_1$ and $B : H_1 \to H_2$ may act between two different spaces. The rules of @sec:fdet-regularized for $\lVert ST \rVert_{\mathrm{HS}}$ and for limits also hold in this case.
+All Hilbert spaces are separable and complex, and $\lVert \cdot \rVert_{\mathrm{HS}}$ is the Hilbert-Schmidt norm. The operators $A : H_2 \to H_1$ and $B : H_1 \to H_2$ may act between two different spaces. If $S$ is bounded and $T$ is a Hilbert-Schmidt operator, then $|STe_n| \le \lVert S \rVert \, |Te_n|$ for an orthonormal basis $(e_n)$, so $\lVert ST \rVert_{\mathrm{HS}} \le \lVert S \rVert \, \lVert T \rVert_{\mathrm{HS}}$ by @def:cst-hilbert-schmidt. The adjoint operator has the same Hilbert-Schmidt norm, so also $\lVert TS \rVert_{\mathrm{HS}} \le \lVert S \rVert \, \lVert T \rVert_{\mathrm{HS}}$.
 
 ::: proposition prop:fdet-trace (The trace of a product) {lean="none: the library has the trace only for operators of finite rank"}
 Let $A : H_2 \to H_1$ and $B : H_1 \to H_2$ be Hilbert-Schmidt operators and $T = AB$. For each orthonormal basis $(e_n)$ of $H_1$ the series

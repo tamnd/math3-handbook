@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180.79pt" height="124.18pt" viewBox="0 0 180.79 124.18">
-<!-- figure s11-und-zero from figs/S11/s11-und-zero.py; fig:und-zero -->
-<metadata id="m3-figure">{"name": "s11-und-zero", "source": "figs/S11/s11-und-zero.py", "function": "", "labels": ["fig:und-zero"], "sha256": "a3d688adc1595bbd483a3cc296c4c76964906adc3558d593068d5d863eee6d89"}</metadata>
+<!-- figure s11-und-zero from figs/S11/s11-und-zero.py, function tikz; fig:und-zero -->
+<metadata id="m3-figure">{"name": "s11-und-zero", "source": "figs/S11/s11-und-zero.py", "function": "tikz", "labels": ["fig:und-zero"], "sha256": "9311968bc89d12cdc9109039ad747cad8bdcad1617152a04819c29293e842408", "alt": "Four circles with the numbers 1, 2, 3 and 4 on the left. Under the words times 0 an arrow goes from each of them to one circle 0 on the right. Beside the circle 0 stands divided by 0 with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

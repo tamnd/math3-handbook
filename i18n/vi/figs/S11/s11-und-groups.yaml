@@ -1,2 +1,4 @@
 # The labels of figs/S11/s11-und-groups.py in Vietnamese.
 '$3x + 6 = 12$, \quad each group: $x + 2 = 4$': '$3x + 6 = 12$, \quad mỗi nhóm: $x + 2 = 4$'
+alt:
+  s11-und-groups: 'Ba vòng khoanh, dấu bằng rồi ba vòng khoanh nữa. Mỗi vòng khoanh bên trái chứa một thẻ dài x và 2 thẻ đơn vị, mỗi vòng khoanh bên phải chứa 4 thẻ đơn vị. Phía dưới ghi 3x cộng 6 bằng 12, mỗi nhóm: x cộng 2 bằng 4.'

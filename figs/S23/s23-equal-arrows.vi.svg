@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="261.59pt" height="126.31pt" viewBox="0 0 261.59 126.31">
-<!-- figure s23-equal-arrows from figs/S23/s23-equal-arrows.py; fig:equal-arrows -->
-<metadata id="m3-figure">{"name": "s23-equal-arrows", "source": "figs/S23/s23-equal-arrows.py", "function": "", "labels": ["fig:equal-arrows"], "sha256": "264f7e8e3b04b4b5f5d382652fa6ee6fc215658aac9fd3d5d8056798aa7db6ae"}</metadata>
+<!-- figure s23-equal-arrows from figs/S23/s23-equal-arrows.py, function tikz; fig:equal-arrows -->
+<metadata id="m3-figure">{"name": "s23-equal-arrows", "source": "figs/S23/s23-equal-arrows.py", "function": "tikz", "labels": ["fig:equal-arrows"], "sha256": "025d9f0645af1c78292e0f3de9815878c7b8b5257e80b16ee148c11fa003e329", "alt": "Bên trái, (a), không thẳng hàng: hai mũi tên song song cùng độ dài đi từ A đến B và từ C đến D. Hình bình hành tô màu có các đỉnh A, B, D và C có hai đường chéo AD và BC cắt nhau tại M. Bên phải, (b), thẳng hàng: các điểm A, C, B và D cách đều nhau trên một đường thẳng, có vạch M ở chính giữa; một mũi tên đi từ A đến B, một mũi tên khác đi từ C đến D."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -3,3 +3,5 @@
 'coefficient $5$': 'hệ số $5$'
 'coefficient $-3$': 'hệ số $-3$'
 'constant term': 'hạng tử tự do'
+alt:
+  s11-lik-terms: 'Biểu thức 5x bình phương, trừ 3x, cộng 7, có dấu móc dưới mỗi phần trong ba phần, và mỗi phần được gọi là hạng tử. Hạng tử thứ nhất có hệ số 5, hạng tử thứ hai có hệ số âm 3, và hạng tử thứ ba là hạng tử tự do.'

@@ -6,6 +6,8 @@ cell is the product of its row and its column; the cell with i^2 becomes a real 
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -160,7 +162,13 @@ def table(rows, cols, cells, dx, hot):
     return out
 
 
-def tikz() -> str:
+ALT = ("Two tables with 2 rows and 2 columns. Left, (a), rows a and bi, columns c and di: ac, adi, bci, and bd i "
+       "squared equals minus bd. Right, (b), rows 2 and 3i, columns 4 and minus i: 8, minus 2i, 12i, and minus 3 i "
+       "squared equals 3; the product is 11 plus 10i. The cell with i squared is tinted in both tables.")
+
+
+@figure("s23-cx-product-grid", alt=ALT)
+def tikz(_canvas) -> str:
     z, w = 2 + 3j, 4 - 1j
     cells = [[2 * 4, 2 * -1j], [3j * 4, 3j * -1j]]
     assert z * w == 11 + 10j and sum(sum(r) for r in cells) == 11 + 10j and cells[1][1] == 3

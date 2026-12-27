@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.84pt" height="86.47pt" viewBox="0 0 320.84 86.47">
-<!-- figure n23-taub-two-ways from figs/N23/n23-taub-two-ways.py, function two_ways; no label -->
-<metadata id="m3-figure">{"name": "n23-taub-two-ways", "source": "figs/N23/n23-taub-two-ways.py", "function": "two_ways", "labels": [], "sha256": "b883eed163a74be05fe3194d822308310a462cb48b1c5aad3d3b64e4989330d4", "alt": "Ba khung trên một hàng: hội tụ, trung bình cộng, trung bình Abel. Từ mỗi khung có một mũi tên nét liền đi sang khung kế tiếp ở bên phải. Từ mỗi khung có một mũi tên nét đứt đi ngược về khung ở bên trái, và dưới mũi tên này là điều kiện “n nhân a_n ít nhất là -C”."}</metadata>
+<!-- figure n23-taub-two-ways from figs/N23/n23-taub-two-ways.py, function two_ways; fig:taub-two-ways -->
+<metadata id="m3-figure">{"name": "n23-taub-two-ways", "source": "figs/N23/n23-taub-two-ways.py", "function": "two_ways", "labels": ["fig:taub-two-ways"], "sha256": "b883eed163a74be05fe3194d822308310a462cb48b1c5aad3d3b64e4989330d4", "alt": "Ba khung trên một hàng: hội tụ, trung bình cộng, trung bình Abel. Từ mỗi khung có một mũi tên nét liền đi sang khung kế tiếp ở bên phải. Từ mỗi khung có một mũi tên nét đứt đi ngược về khung ở bên trái, và dưới mũi tên này là điều kiện “n nhân a_n ít nhất là -C”."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.81pt" height="92.28pt" viewBox="0 0 341.81 92.28">
-<!-- figure s1-plates-opening from figs/S1/s1-plates-opening.py; fig:plates-opening -->
-<metadata id="m3-figure">{"name": "s1-plates-opening", "source": "figs/S1/s1-plates-opening.py", "function": "", "labels": ["fig:plates-opening"], "sha256": "5d6698946b2d99afe5509e6a14dd16081e433ab4453966d9ba3627d7d7d1eb2a"}</metadata>
+<!-- figure s1-plates-opening from figs/S1/s1-plates-opening.py, function tikz; fig:plates-opening -->
+<metadata id="m3-figure">{"name": "s1-plates-opening", "source": "figs/S1/s1-plates-opening.py", "function": "tikz", "labels": ["fig:plates-opening"], "sha256": "eb941d0d8ddf8fae486f9170e41673c2ac9bc23bd309435423f258f84cb6a926", "alt": "Lan stands beside a plate with 4 apples, and Ben stands beside a plate with 3 apples."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

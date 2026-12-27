@@ -2,3 +2,5 @@
 'true?': 'đúng?'
 'false': 'sai'
 'true': 'đúng'
+alt:
+  s11-bal-true-table: 'Một bảng với x từ 0 đến 5. Hàng của 2x cộng 1 là 1, 3, 5, 7, 9, 11, còn hàng của vế phải có số 7 ở mọi cột. Hàng cuối ghi sai ở mọi cột, trừ cột x bằng 3 được tô màu và ghi đúng.'

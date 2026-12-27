@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 
 BUTTONS = 9
 
@@ -15,7 +17,11 @@ BUTTONS = 9
 SCALE = 1.15  # drawn at print size: see the width in the text
 
 
-def tikz() -> str:
+ALT = ("Nine loose buttons, and beside them a score card: 3 tally marks for Lan and 4 tally marks for Ben.")
+
+
+@figure("s1-grab-and-guess", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     places = scatter(BUTTONS, 0.4, 0.4, 3.6, 2.2, 0.95, seed=3)
     check_count("buttons", len(places), BUTTONS)

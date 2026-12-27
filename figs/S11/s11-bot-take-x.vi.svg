@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="398.6pt" height="138.6pt" viewBox="0 0 398.6 138.6">
-<!-- figure s11-bot-take-x from figs/S11/s11-bot-take-x.py; fig:bot-take-x -->
-<metadata id="m3-figure">{"name": "s11-bot-take-x", "source": "figs/S11/s11-bot-take-x.py", "function": "", "labels": ["fig:bot-take-x"], "sha256": "72a4aa6c620a38350e9a2c3f7634dc8fa013dce2ed2a207c1f21a15737099a59"}</metadata>
+<!-- figure s11-bot-take-x from figs/S11/s11-bot-take-x.py, function tikz; fig:bot-take-x -->
+<metadata id="m3-figure">{"name": "s11-bot-take-x", "source": "figs/S11/s11-bot-take-x.py", "function": "tikz", "labels": ["fig:bot-take-x"], "sha256": "a18873b767b7383d09988affffc66f343371182611b3ff35357c45d57b8139d2", "alt": "Bên trái, (a), trước: một chiếc cân thăng bằng có 3 hộp x và 4 ô vuông trên đĩa bên trái, 1 hộp x và 10 ô vuông trên đĩa bên phải; mỗi đĩa có một hộp bị gạch chéo. Một mũi tên ghi trừ x chỉ sang phải. Bên phải, (b), sau: một chiếc cân thăng bằng có 2 hộp x và 4 ô vuông với 10 ô vuông."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

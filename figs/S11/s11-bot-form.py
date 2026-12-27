@@ -4,12 +4,20 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11_bot import *
 
+from mhb.figlib import figure  # noqa: E402
+
 PARTS = [("5", "a = 5", True), ("x", "", False), ("-\\,3", "b = -3", True), ("=", "", False), ("2", "c = 2", True),
          ("x", "", False), ("+\\,9", "d = 9", True)]
 W = {"5": 0.5, "x": 0.45, "-\\,3": 0.95, "=": 0.8, "2": 0.5, "+\\,9": 0.95}
 
 
-def tikz() -> str:
+ALT = ("The form a x plus b equals c x plus d, and under it the equation 5x minus 3 equals 2x plus 9. Four parts "
+       "of the equation stand in boxes, each with a label below: a equals 5, b equals minus 3, c equals 2, d "
+       "equals 9.")
+
+
+@figure("s11-bot-form", alt=ALT)
+def tikz(_canvas) -> str:
     assert lin(5, -3) == "5x - 3" and lin(2, 9) == "2x + 9"
     out, x = "", 0.0
     for tex, lab, boxed in PARTS:

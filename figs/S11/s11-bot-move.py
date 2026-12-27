@@ -4,6 +4,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11_bot import *
 
+from mhb.figlib import figure  # noqa: E402
+
 DY = 0.95
 
 
@@ -16,7 +18,13 @@ def row(y, left, right, note=""):
     return out
 
 
-def tikz() -> str:
+ALT = ("Three equations under each other. First 5x minus 3 equals 2x plus 9, with an arrow marked plus 3 going "
+       "down on each side. Then 5x minus 3 plus 3 equals 2x plus 9 plus 3. Then 5x equals 2x plus 12, with the "
+       "note minus 3 plus 3 equals 0 and 9 plus 3 equals 12.")
+
+
+@figure("s11-bot-move", alt=ALT)
+def tikz(_canvas) -> str:
     # the solution is the same on every line: x = 4
     x = 4
     assert 5 * x - 3 == 2 * x + 9 and 5 * x - 3 + 3 == 2 * x + 9 + 3 and 5 * x == 2 * x + 12

@@ -6,13 +6,22 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from _s11_lik import small_neg
 
+from mhb.figlib import figure  # noqa: E402
+
 # the heap: (kind, x, y) placed by hand, in no order, with no overlaps
 HEAP = [("x", 0.0, 0.3), ("1", 0.7, 1.4), ("-x", 1.2, 0.0), ("1", 0.6, 0.2), ("x", 2.0, 0.6), ("-1", 1.35, 1.75),
         ("1", 2.5, 0.1), ("x", 3.0, 0.5), ("-1", 0.1, 2.0), ("1", 2.65, 1.9)]
 G = 0.12
 
 
-def tikz() -> str:
+ALT = ("(a), a heap: 3 long tiles x, 1 dashed long tile minus x, 4 unit tiles and 2 dashed tiles minus 1 lie "
+       "mixed. (b), sorted: the long tiles stand in one row and the small tiles in another; a loop holds one x and "
+       "the minus x, and a second loop holds two unit tiles and the two tiles minus 1. (c): 2 long tiles x and 2 "
+       "unit tiles are left, 2x plus 2.")
+
+
+@figure("s11-lik-opening", alt=ALT)
+def tikz(_canvas) -> str:
     kinds = [k for k, _, _ in HEAP]
     nx = kinds.count("x") - kinds.count("-x")
     nu = kinds.count("1") - kinds.count("-1")

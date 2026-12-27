@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.07pt" height="149.51pt" viewBox="0 0 183.07 149.51">
-<!-- figure s11-und-fraction-bar from figs/S11/s11-und-fraction-bar.py; fig:und-fraction-bar -->
-<metadata id="m3-figure">{"name": "s11-und-fraction-bar", "source": "figs/S11/s11-und-fraction-bar.py", "function": "", "labels": ["fig:und-fraction-bar"], "sha256": "1bea3d24f1d43d69e4a53af33a225454f282a1e21de2ab287fda7297aca7f645"}</metadata>
+<!-- figure s11-und-fraction-bar from figs/S11/s11-und-fraction-bar.py, function tikz; fig:und-fraction-bar -->
+<metadata id="m3-figure">{"name": "s11-und-fraction-bar", "source": "figs/S11/s11-und-fraction-bar.py", "function": "tikz", "labels": ["fig:und-fraction-bar"], "sha256": "7186ef3f1e4dc1fcdd600e0460b58822d745c61d1e45ef2dd23a43612bda097e", "alt": "(a), 4x plus 1 equals 7: a bar of length 7 made of four parts x, together 6, and a grey part 1. (b), x equals 6 divided by 4 equals 3 halves: a grey bar of 6 units with three thick marks that cut it into 4 equal parts; the first part is marked x equals 3 halves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
