@@ -1,0 +1,5 @@
+title: "Fredholm index: the theorems of Noether and Gohberg-Krein"
+budget: 41
+concepts: [atkinson-theorem, calkin-algebra, toeplitz-algebra, gohberg-krein-index-theorem, coburn-lemma, index-trace-formula, noether-index-theorem, matrix-symbol]
+figures: [n24-gkrn-regions, n24-gkrn-quotient, n24-gkrn-corner, n24-gkrn-homotopy, n24-gkrn-spectrum, n24-gkrn-trace, n24-gkrn-cayley, n24-gkrn-column, n24-gkrn-jump]
+sources: [bottchersilbermann2006, douglas1998, kress2014, noether1920f, atkinson1951, calkin1941, gohbergkrein1960, gohbergkrein1960a, coburn1966, gohbergkrupnik2010, widom1960, karlovychshargorodsky2026, heltonhowe1975, atiyahsinger1963, arici2020, rochsilbermann2012, camara2018, krein1962, mathlib2026]

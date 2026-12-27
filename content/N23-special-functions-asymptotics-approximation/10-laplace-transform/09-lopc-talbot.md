@@ -74,7 +74,7 @@ The contour depends on $t$. In the variable $z = st$ it is fixed, and it crosses
 | 10 | 0.021314 | -0.544021 |
 | 30 | -0.000000 | -0.988032 |
 
-The last result is small and looks like a decay, but it is wrong. At $t = 30$ one needs $N > 92$ for the poles to be on the left side, and then rounding takes the digits. For such an $F$ use the residues at the poles, or a shift of the contour.
+The last result is small and looks like a decay, but it is wrong. At $t = 30$ one needs $N \ge 92$ for the poles to be on the left side, and then rounding takes the digits. For such an $F$ use the residues at the poles, or a shift of the contour.
 :::
 
 A second value of $N$ is a good test, since the contour changes with $N$. For $t = 10$ the values with 24 and 32 nodes are $0.0213$ and $-0.2236$, so the result cannot be trusted. For $t = 30$ this test does not help: both results are close to 0. So one has to know where $F$ is singular.

@@ -1,0 +1,4 @@
+# The labels of figs/N24/n24-rhpr-dominant.py in Vietnamese.
+'difference': 'hiệu'
+alt:
+  n24-rhpr-dominant: "Bốn ô. Ở phía trên bên trái là phương trình a phi + b S phi = f. Một mũi tên mang nhãn Phi = C phi đi xuống bài toán bước nhảy (a + b) Phi cộng - (a - b) Phi trừ = f. Một mũi tên mang nhãn X đi sang phải đến hàm Phi có giá trị 0 ở vô cực. Một mũi tên mang nhãn “hiệu” đi lên ô phi = Phi cộng - Phi trừ."
