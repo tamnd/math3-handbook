@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="132.49pt" viewBox="0 0 377.57 132.49">
-<!-- figure c7-spst-karp from figs/C7/c7-spst-karp.py, function karp; no label -->
-<metadata id="m3-figure">{"name": "c7-spst-karp", "source": "figs/C7/c7-spst-karp.py", "function": "karp", "labels": [], "sha256": "d8ff9cbc21c97251b0ff1340b552300fbd24a284dd9134335f7d435795beced7", "alt": "Left: a digraph with the vertices s, a, b, c, d and the arcs s to a with cost 1, s to c 4, a to b 2, b to c 1, c to a 2, c to d 1 and d to c 2. The two arcs between c and d are thick. Right: a table with the columns s, a, b, c, d and the rows k = 0 to 5. Row 0: 0, then infinity four times. Row 1: infinity, 1, infinity, 4, infinity. Row 2: infinity, 6, 3, infinity, 5. Row 3: infinity, infinity, 8, 4, infinity. Row 4: infinity, 6, infinity, 9, 5. Row 5: infinity, 11, 8, 7, 10. A last row, max, has a dash, 5, 5/3, 3/2 and 5, and 3/2 is shaded."}</metadata>
+<!-- figure c7-spst-karp from figs/C7/c7-spst-karp.py, function karp; fig:spst-karp -->
+<metadata id="m3-figure">{"name": "c7-spst-karp", "source": "figs/C7/c7-spst-karp.py", "function": "karp", "labels": ["fig:spst-karp"], "sha256": "8e386ad28980d8a964f77f86b9ca8847b6f433c2c7da28f6af695f63fd0ed3f4", "alt": "Left: a digraph with the vertices s, a, b, c, d and the arcs s to a with cost 1, s to c 4, a to b 2, b to c 1, c to a 2, c to d 1 and d to c 2. The two arcs between c and d are thick. Right: a table with the columns s, a, b, c, d and the rows k = 0 to 5. Row 0: 0, then infinity four times. Row 1: infinity, 1, infinity, 4, infinity. Row 2: infinity, 6, 3, infinity, 5. Row 3: infinity, infinity, 8, 4, infinity. Row 4: infinity, 6, infinity, 9, 5. Row 5: infinity, 11, 8, 7, 10. A last row, max, has a dash, 5, 5/3, 3/2 and 5, and 3/2 is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

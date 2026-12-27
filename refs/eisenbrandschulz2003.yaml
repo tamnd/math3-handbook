@@ -1,0 +1,12 @@
+key: eisenbrandschulz2003
+type: article
+authors: [Friedrich Eisenbrand, Andreas S. Schulz]
+title: Bounds on the Chvátal rank of polytopes in the 0/1-cube
+journal: Combinatorica
+volume: 23
+number: 2
+year: 2003
+pages: 245-261
+doi: 10.1007/s00493-003-0020-5
+open: false
+note: Bounds the number of rounds of rounding for polytopes in the unit cube by a polynomial in the dimension.

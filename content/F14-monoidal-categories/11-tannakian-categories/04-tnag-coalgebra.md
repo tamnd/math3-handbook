@@ -79,7 +79,7 @@ $$ \rho(v) = \sum_i N^i v \otimes d_i . $$ {#eq:tnag-nilpotent-coaction}
 :::
 
 ::: figure fig:tnag-coalgebra {fig=f14-tnag-coalgebra width=0.95}
-The pieces of the category of nilpotent maps. Left: $\langle X_1 \rangle \subset \langle X_2 \rangle \subset \langle X_3 \rangle$, with $N$ drawn as arrows between basis vectors. Middle: the algebras get larger and the restrictions are surjective. Right: the dual coalgebras are contained in each other.
+The pieces of the category of nilpotent maps. Left: $\langle X_1 \rangle \subset \langle X_2 \rangle \subset \langle X_3 \rangle$, with $N$ drawn as arrows between basis vectors. Middle: the algebras get larger and the restrictions are surjective. Right: each dual coalgebra is contained in the next one.
 :::
 
 ::: check chk:tnag-coalgebra

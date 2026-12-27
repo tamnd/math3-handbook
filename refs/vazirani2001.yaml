@@ -1,0 +1,10 @@
+key: vazirani2001
+type: book
+authors: [Vijay V. Vazirani]
+title: "Approximation Algorithms"
+publisher: Springer
+year: 2003
+isbn: 978-3-642-08469-0
+doi: 10.1007/978-3-662-04565-7
+open: false
+note: "A textbook on approximation algorithms, first published in 2001, with a chapter on the hardness of approximation."

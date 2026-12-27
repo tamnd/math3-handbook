@@ -17,7 +17,7 @@ For a smooth function $f$, identify $T_{f(p)}\mathbb{R}$ with $\mathbb{R}$ by $c
 $$ df_p(v) = v(f) , \qquad v \in T_pM . $$ {#eq:tgt-df}
 Indeed $df_p(v)$ is the derivation $g \mapsto v(g \circ f)$, and its coefficient of $d/dt$ is its value $v(f)$ on the coordinate function $t$ of $\mathbb{R}$. So $df_p$ records the derivatives of $f$ along all tangent vectors at $p$. In $\mathbb{R}^n$, $df_{\mathbf{a}}(\mathbf{v}) = \nabla f(\mathbf{a}) \cdot \mathbf{v}$: the covector is the row of partial derivatives that acts on column vectors.
 
-::: proposition prop:tgt-dual-basis (The dual basis of a chart) {lean="none: this library has not stated it yet"}
+::: proposition prop:tgt-dual-basis (The dual basis of a chart)
 Let $(x^i)$ be the coordinates of a smooth chart at $p$. The covectors $dx^1|_p, \dots, dx^n|_p$ form the [[dual-basis|dual basis]] of the basis $\partial/\partial x^1|_p, \dots, \partial/\partial x^n|_p$ (@def:dual-basis). For a smooth $f$ near $p$, and for each covector $\omega \in T_p^*M$,
 $$ df_p = \sum_{i=1}^n \frac{\partial f}{\partial x^i}(p) \, dx^i|_p , \qquad \omega = \sum_{i=1}^n \omega\Big( \frac{\partial}{\partial x^i}\Big|_p \Big) \, dx^i|_p . $$ {#eq:tgt-df-coordinates}
 If $(\tilde{x}^j)$ are the coordinates of a second chart, then
@@ -27,6 +27,9 @@ where $\omega_i$ and $\tilde{\omega}_j$ are the components of $\omega$ in the tw
 
 ::: proof
 By @eq:tgt-df, $dx^i|_p(\partial/\partial x^j|_p) = \partial x^i/\partial x^j = \delta^i_j$. So the $dx^i|_p$ form the dual basis. A linear functional is determined by its values on a basis, which gives the second formula of @eq:tgt-df-coordinates. The first is the case $\omega = df_p$, since $df_p(\partial/\partial x^i|_p) = \partial f/\partial x^i(p)$ by @eq:tgt-coordinate-vector. The first formula of @eq:tgt-covector-change is @eq:tgt-df-coordinates for $f = \tilde{x}^j$. For the second, $\omega_i = \omega(\partial/\partial x^i|_p)$, and we expand $\partial/\partial x^i|_p$ by @eq:tgt-change-basis.
+:::
+
+::: lean prop:tgt-dual-basis
 :::
 
 Compare the two rules. The components of a tangent vector change by @eq:tgt-change-components: the new components are the Jacobian matrix times the old ones. The components of a covector change the other way: the old components are the transposed Jacobian matrix times the new ones. Physics calls tangent vectors contravariant and covectors covariant for this reason.

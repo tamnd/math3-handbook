@@ -1,0 +1,12 @@
+key: khotkindlermosselodonnell2007
+type: article
+authors: [Subhash Khot, Guy Kindler, Elchanan Mossel, Ryan O’Donnell]
+title: "Optimal Inapproximability Results for MAX-CUT and Other 2-Variable CSPs?"
+journal: SIAM Journal on Computing
+volume: 37
+number: 1
+year: 2007
+pages: 319-357
+doi: 10.1137/S0097539705447372
+open: false
+note: "A reduction from unique games to the approximation of MAX-CUT within each factor larger than the ratio of the algorithm of Goemans and Williamson."

@@ -1,0 +1,6 @@
+# The labels of figs/F13/f13-focl-interpolation.py in Vietnamese.
+'language of $A$: $P$ and $\leq$': 'ngôn ngữ của $A$: $P$ và $\leq$'
+'language of $B$: $Q$ and $\leq$': 'ngôn ngữ của $B$: $Q$ và $\leq$'
+'common: $\leq$': 'chung: $\leq$'
+alt:
+  f13-focl-interpolation: "Hai khung chồng lên nhau một phần. Khung bên trái là ngôn ngữ của A với ký hiệu P, khung bên phải là ngôn ngữ của B với ký hiệu Q, và phần chung chỉ có ký hiệu thứ tự. Trong khung bên trái là câu A: có một x có tính chất P sao cho x nhỏ hơn hoặc bằng mọi y. Trong phần chung có hai câu: câu ở trên nói rằng có một x nhỏ hơn hoặc bằng mọi y, và câu ở dưới nói rằng với mọi y có một x nhỏ hơn hoặc bằng y. Trong khung bên phải là câu B: với mọi y có một x sao cho x nhỏ hơn hoặc bằng y, hoặc Q(y) đúng. Các mũi tên dẫn từ A đến công thức nội suy thứ nhất, từ đó đi xuống công thức thứ hai, và từ công thức thứ hai đến B."

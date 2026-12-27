@@ -1,0 +1,5 @@
+title: "The Cauchy integral and the Sokhotski-Plemelj formulas"
+budget: 39
+concepts: [cauchy-type-integral, sokhotski-plemelj-formulas, singular-cauchy-operator, privalov-theorem, poincare-bertrand-formula, hilbert-kernel-circle]
+figures: [n24-plem-cut, n24-plem-sides, n24-plem-principal, n24-plem-approach, n24-plem-split, n24-plem-triangle, n24-plem-cot, n24-plem-line, n24-plem-ends]
+sources: [plemelj1908, bertrand1923, riesz1928, muskhelishvili1977, calderon1977, coifman1982, oconnor2007so, oconnor2010pr, kress2014, mathlib2026]

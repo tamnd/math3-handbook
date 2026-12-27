@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G13-schemes/00-front/01-g13-how-to-use.md
-source_hash: "1b5b7122"
+source_hash: "0586c7ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn trước mà chương dùng.
 4. Các mục. Một ý tưởng mới được thấy lần đầu trong một ví dụ với các con số. Sau đó là các định nghĩa, các định lý với chứng minh đầy đủ, và thêm ví dụ. Một định nghĩa về một tính chất của cấu xạ đi cùng một phép thử trên các mảnh afin, một ví dụ, và một cấu xạ không có tính chất đó. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Mỗi chương đưa ra các thuật toán với chương trình trong ngôn ngữ Go. Ví dụ là các thớ của một phương trình trên các số nguyên tố, các rút gọn của một điểm hữu tỉ, iđêan của một giới hạn phẳng và các điểm của một đa tạp Grassmann trên một trường hữu hạn. Các chương trình nằm trong thư mục `examples/G13` của mã nguồn cuốn sách, với các phép kiểm thử đối chiếu các con số của chúng.
-6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có lược đồ, tích thớ, các tiêu chuẩn định giá, bó tựa mạch lạc và cấu xạ phẳng. Mỗi chương nối các định lý của nó với Mathlib khi chúng có ở đó, và nói định lý nào không có. Mỗi chương có một bài tập bằng Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có lược đồ, tích thớ, các tiêu chuẩn định giá, bó tựa mạch lạc và cấu xạ phẳng. Mỗi chương nối các định lý của nó với Mathlib khi chúng có ở đó, và nói định lý nào không có. Mỗi chương có một bài tập bằng Lean. Một khung mang tên “Trong Lean” cho biết tên trong Lean của phát biểu ở phía trên nó và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua khung này. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, với đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, chúng đi đến đâu trong toán học sau này, và các sách khác.
 9. Một bản tóm tắt.

@@ -94,7 +94,7 @@ Rules for the box:
 
 - At most one box for each section in school and undergraduate volumes, so that the text stays a text for humans. The other ties are not printed.
 - The box is optional for the reader: the text never depends on it.
-- The front page "How to use this book" says in one sentence what a Lean box is, and that the reader can skip it. It names F1, Chapter 12, which teaches how to read Lean. It gives no number of boxes or proofs, because such a number changes with each new tie.
+- The front page "How to use this book" says in one sentence what a Lean box is, and that the reader can skip it. It names F1, which teaches how to read Lean from Section 1.6 on. Name F1, Chapter 12 only for proofs in Lean, tactics and the search for lemmas. It gives no number of boxes or proofs, because such a number changes with each new tie.
 
 ## 7. Notation
 
