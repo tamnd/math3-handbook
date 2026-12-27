@@ -20,7 +20,7 @@ $$ P_n m_{\hat\theta_n} \ge \sup_{\theta \in \Theta} P_n m_\theta - o_P(1) . $$ 
 2. For each $\theta \in \Theta$ let $\psi_\theta \colon \mathcal{X} \to \mathbb{R}^k$ be measurable. The $\hat\theta_n$ are **Z-estimators** for $\psi_\theta$ if they solve the **estimating equation** $P_n \psi_{\hat\theta_n} = 0$ exactly, or up to a small error that each theorem states.
 :::
 
-The letters stand for "maximum" and "zero". The supremum in @eq:mzes-near-max need not be measurable. Then it must exceed the left side by at most a measurable variable that is $o_P(1)$. At a largest value in the interior the gradient of a smooth criterion is $0$. So with $\psi_\theta = \nabla_\theta m_\theta$ an M-estimator is a Z-estimator. The converse is false: a zero can be a lowest point.
+The supremum in @eq:mzes-near-max need not be measurable. Then it must exceed the left side by at most a measurable variable that is $o_P(1)$. At a largest value in the interior the gradient of a smooth criterion is $0$. So with $\psi_\theta = \nabla_\theta m_\theta$ an M-estimator is a Z-estimator. The converse is false: a zero can be a lowest point.
 
 ## A list of examples
 
@@ -38,7 +38,7 @@ If a loss $\rho_\theta$ must be small, then $m_\theta = -\rho_\theta$.
 
 The loss of the quantile, for $0 < \tau < 1$, is called the check function because of its graph. The mean of this loss is least at the $\tau$-quantiles, as in @prop:desc-median-minimizes for the median. Huber's loss is quadratic in the middle and linear outside,
 $$ \rho(r) = \begin{cases} \frac12 r^2, & \lvert r \rvert \le k , \\ k \lvert r \rvert - \frac12 k^2, & \lvert r \rvert > k , \end{cases} \qquad r = x - \theta . $$ {#eq:mzes-huber-loss}
-Its derivative is $r$ clipped at $-k$ and $k$, so a value far away pulls with the force $k$ and not more.
+Its derivative is $r$ clipped at $-k$ and $k$, so a value far away pulls with the force $k$ and not more (@fig:mzes-criteria).
 
 ::: example ex:mzes-newcomb-huber (Huber's estimate for Newcomb's data)
 The cut must fit the spread of the data. The median of the distances $\lvert x_i - 27 \rvert$, the MAD (@def:desc-mad), is $3$. For a normal law the standard deviation is $1.4826$ times the MAD, so we take the scale $4.448$. With $k = 1.345$ scale units the cut is $5.982$. The sum of the clipped distances is $0$ at $27.38$, between the median and the mean without the two values.

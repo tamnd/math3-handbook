@@ -21,7 +21,7 @@ So $\psi_k$ has the least largest price $\sup_F v(\psi, F)$ among all odd $\psi$
 $$ f_0(y) = \begin{cases} (1 - \varepsilon) \varphi_0(y) , & \lvert y \rvert \le k , \\ (1 - \varepsilon) \varphi_0(k) \, e^{-k (\lvert y \rvert - k)} , & \lvert y \rvert > k . \end{cases} $$ {#eq:mzes-least-favorable}
 :::
 
-This is **Huber's minimax theorem**. The proof has four steps:
+This is **Huber's minimax theorem**, and @fig:mzes-least-favorable shows $f_0$. The proof has four steps:
 
 1. The equation for $k$ makes $f_0$ a density, and $F_0$ lies in the neighbourhood.
 2. The score of $F_0$ is $\psi_k$, with the second moment $I_0$.

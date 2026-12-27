@@ -21,7 +21,7 @@ We multiply by $\sqrt n$. The first term is $o_P(1) \cdot O_P(1) = o_P(1)$. The 
 In @eq:mzes-one-step-error the error of the start has a factor that goes to $0$. The same proof allows any other matrix $\tilde V_n$ that converges to $V$ in probability, for example the information $I(\tilde\theta_n)$ in a right model. A further step changes the estimator only by $o_P(1/\sqrt n)$.
 
 ::: example ex:mzes-cauchy-step (From the median to full efficiency)
-For the Cauchy law the limit law of the median has the variance $\frac{\pi^2}{4} = 2.467$ (@ex:mzes-quantiles). The likelihood gives the variance $2$ (@ex:mzes-cauchy-law), so the efficiency of the median is $\frac{8}{\pi^2} = 0.811$. With the information $\frac12$ in place of $\tilde V_n$ the step from the median $\tilde\theta$ adds $2 P_n s_{\tilde\theta}$. After the step the efficiency is $1$. For the six values of @pit:mzes-several-zeros the median is $0.55$, and the step leads to $0.515$. The middle zero is $0.509$.
+For the Cauchy law the limit law of the median has the variance $\frac{\pi^2}{4} = 2.467$ (@ex:mzes-quantiles). The likelihood gives the variance $2$ (@ex:mzes-cauchy-law), so the efficiency of the median is $\frac{8}{\pi^2} = 0.811$. With the information $\frac12$ in place of $\tilde V_n$ the step from the median $\tilde\theta$ adds $2 P_n s_{\tilde\theta}$. After the step the efficiency is $1$ (@fig:mzes-one-step). For the six values of @pit:mzes-several-zeros the median is $0.55$, and the step leads to $0.515$. The middle zero is $0.509$.
 :::
 
 ::: figure fig:mzes-one-step {fig=p7-mzes-one-step width=0.8}

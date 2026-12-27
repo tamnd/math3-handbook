@@ -2,7 +2,7 @@
 title: Consistency
 ---
 
-The criterion converges at each point by the law of large numbers. For its highest point we need more.
+The criterion converges at each point by the law of large numbers. For its highest point we need more (@fig:mzes-argmax).
 
 ## Uniform convergence
 

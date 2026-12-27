@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:mzes-definition
 1. Take $\psi_\theta(x) = \big( x - \mu, \, (x - \mu)^2 - v \big)$. The zero of the mean over the data is the pair $\big( \bar X, \, \frac1n \sum_i (x_i - \bar X)^2 \big)$.
-2. At $\theta = 27$ the six values $27$ have the sign $0$, and the sum of the signs is $32 - 28 = 4$. Just below $27$ it is $38 - 28 = 10$, and just above $27$ it is $32 - 34 = -2$. So the sum changes its sign at $27$ and is never $0$ near $27$.
+2. At $\theta = 27$ the six values $27$ have the sign $0$, and the sum of the signs is $32 - 28 = 4$. For $\theta$ a little below $27$ it is $38 - 28 = 10$, and a little above $27$ it is $32 - 34 = -2$. So the sum changes its sign at $27$ and is never $0$ near $27$.
 3. The target is the only zero of $\tau - F(\theta)$, the $\tau$-quantile $F^{-1}(\tau)$ of $P$.
 :::
 
@@ -128,7 +128,7 @@ In the normal model the information about $(\mu, v)$ is the diagonal matrix with
 $$ P m_\theta = \begin{cases} -\ln \theta, & \theta \ge \theta_0 , \\ -\infty, & \theta < \theta_0 , \end{cases} $$
 since $X > \theta$ has a positive chance if $\theta < \theta_0$. So $\theta_0$ is the only maximum point, and @thm:mzes-wald gives the consistency. The estimator is $\hat\theta_n = \max(a, X_{(n)})$ with the largest value $X_{(n)}$.
 
-*Part 2.* For $x < \theta$ the score is $-\frac1\theta$. Its mean at $\theta_0$ is $-\frac{1}{\theta_0} \ne 0$, so condition 1 fails. Condition 2 fails too: for $x$ just below $\theta_0$ the density as a function of $\theta$ jumps at $\theta = x$, so the score has no value there.
+*Part 2.* For $x < \theta$ the score is $-\frac1\theta$. Its mean at $\theta_0$ is $-\frac{1}{\theta_0} \ne 0$, so condition 1 fails. Condition 2 fails too: for $x < \theta_0$ near $\theta_0$ the density as a function of $\theta$ jumps at $\theta = x$, so the score has no value there.
 
 For $t \ge 0$ and $n$ large
 $$ P \big( n (\theta_0 - X_{(n)}) > t \big) = \Big( 1 - \frac{t}{n \theta_0} \Big)^n \to e^{-t/\theta_0} . $$
@@ -271,7 +271,7 @@ example {Ω Θ : Type*} [MeasurableSpace Ω] [PseudoMetricSpace Θ] {μ : Measur
   intro ε hε
   obtain ⟨η, hη, h⟩ := hsep ε hε
   refine tendsto_of_tendsto_of_tendsto_of_le_of_le tendsto_const_nhds
-    (hlim (η / 2) (half_pos hη)) (fun _ => zero_le _) (fun n => measure_mono ?_)
+    (hlim (η / 2) (half_pos hη)) (fun _ => zero_le) (fun n => measure_mono ?_)
   intro ω hω
   have h1 := h _ hω
   have h2 := abs_le.mp (hΔ n ω (est n ω))

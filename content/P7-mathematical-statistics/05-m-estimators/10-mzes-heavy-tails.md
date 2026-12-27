@@ -2,7 +2,7 @@
 title: A mean without tails
 ---
 
-Sometimes the mean $\mu$ of the law is itself the question, for example the mean loss of an insurer. Suppose that we know only that the variance $\sigma^2$ is finite. By Chebyshev's inequality the error of $\bar X$ is at most $\sigma / \sqrt{n \delta}$ with a chance of at least $1 - \delta$. In this class of laws the order of this bound cannot be improved (@exr:mzes-mean-tail). For $\delta = 0.001$ the factor $1/\sqrt \delta$ is $32$. For normal data it would be about $3.3$. A better estimator exists.
+Sometimes the mean $\mu$ of the law is itself the question, for example the mean loss of an insurer. Suppose that we know only that the variance $\sigma^2$ is finite. By Chebyshev's inequality the error of $\bar X$ is at most $\sigma / \sqrt{n \delta}$ with a chance of at least $1 - \delta$. In this class of laws the order of this bound cannot be improved (@exr:mzes-mean-tail). For $\delta = 0.001$ the factor $1/\sqrt \delta$ is $32$. For normal data it would be about $3.3$.
 
 ## The median of means
 
@@ -19,7 +19,7 @@ Each block mean has the variance $\sigma^2 K / n$. Call a block bad if its mean 
 For a given $\delta$ take $K$ near $8 \ln \frac1\delta$. The bound is then about $5.7 \, \sigma \sqrt{\ln(1/\delta)/n}$, with a root of a logarithm as for normal data. But we must choose $\delta$ before we compute the estimate.
 
 ::: example ex:mzes-mom (A chance of 0.999)
-Let $n = 1008$ and $K = 56$, with $18$ values in a block. Then $e^{-7} < 0.001$, and the error is at most $2 \sigma \sqrt{56/1008} = 0.471 \sigma$ with a chance of at least $0.999$. For the sample mean Chebyshev's inequality gives $0.996 \sigma$ for the same chance. For normal data it would be $0.104 \sigma$.
+Let $n = 1008$ and $K = 56$, with $18$ values in a block. Then $e^{-7} < 0.001$, and the error is at most $2 \sigma \sqrt{56/1008} = 0.471 \sigma$ with a chance of at least $0.999$. For the sample mean Chebyshev's inequality gives $0.996 \sigma$ for the same chance. For normal data it would be $0.104 \sigma$. @fig:mzes-median-of-means shows a simulation.
 :::
 
 ::: figure fig:mzes-median-of-means {fig=p7-mzes-median-of-means width=0.8}

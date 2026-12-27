@@ -2,7 +2,7 @@
 title: Asymptotic normality
 ---
 
-Near the target a smooth equation is almost linear, so the central limit theorem gives the law of the error.
+Near the target a smooth equation is almost linear (@fig:mzes-linearization), so the central limit theorem gives the law of the error.
 
 ## The classical conditions
 
@@ -62,7 +62,7 @@ So $h^{\mathsf T} V h = h^{\mathsf T} I(\theta_0) h$ for every $h$. The matrix $
 For $k = 1$ this is @thm:mle-asymptotic-normal with weaker conditions: a bound for a third derivative gives a bound for $\dot s_\theta$ near $\theta_0$.
 
 ::: example ex:mzes-cauchy-law (The limit law for the Cauchy center)
-The score is $s_\theta(x) = \frac{2u}{1 + u^2}$ with $u = x - \theta$. Its derivative is bounded by $2$, and $I = \frac12$. So the maximum likelihood estimator, which is consistent by @ex:mzes-cauchy-consistent, has $\sqrt n \, (\hat\theta_n - \theta_0) \Rightarrow N(0, 2)$. The sample mean of these data does not converge at all.
+The score is $s_\theta(x) = \frac{2u}{1 + u^2}$ with $u = x - \theta$. Its derivative is bounded by $2$, and $I = \frac12$. So the maximum likelihood estimator, which is consistent by @ex:mzes-cauchy-consistent, has $\sqrt n \, (\hat\theta_n - \theta_0) \Rightarrow N(0, 2)$.
 :::
 
 ::: pitfall pit:mzes-support (The two matrices can differ)

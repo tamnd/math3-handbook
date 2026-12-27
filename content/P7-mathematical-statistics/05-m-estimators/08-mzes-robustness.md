@@ -13,7 +13,7 @@ where it exists, and $\delta_x$ is the law with all mass at $x$. Its largest siz
 Let $T(P)$ be a zero $\theta_0$ of $P \psi_\theta$. We look for the zero $\theta(t)$ of $(1 - t) P \psi_\theta + t \psi_\theta(x)$. If $P \psi_\theta$ and $\psi_\theta(x)$ are continuously differentiable in $\theta$ near $\theta_0$, and $V \ne 0$, then the implicit function theorem (@thm:implicit-function) gives a differentiable $\theta(t)$ with $-V \theta'(0) + \psi_{\theta_0}(x) = 0$. So $\operatorname{IF}(x) = V^{-1} \psi_{\theta_0}(x)$. This is the function in @eq:mzes-linear. So for the estimators of Sections 5.4 and 5.7 the variance of the limit law is $P \operatorname{IF}^2$. For a general map $T$ the influence function does not prove a limit law.
 
 ::: example ex:mzes-influence (Five influence functions at the standard normal law)
-Let $z = 0.6745$ be the upper quartile of $N(0, 1)$.
+Let $z = 0.6745$ be the upper quartile of $N(0, 1)$. @fig:mzes-influence shows the five functions.
 
 | Estimator | $\operatorname{IF}(x)$ | Sensitivity |
 | --- | --- | --- |
