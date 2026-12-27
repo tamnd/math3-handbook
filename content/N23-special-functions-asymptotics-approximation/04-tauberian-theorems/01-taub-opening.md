@@ -12,7 +12,7 @@ Each step in this chain is a theorem, with the same value $s$:
 $$ \sum_{n=0}^\infty a_n = s \quad \Longrightarrow \quad \text{(C, 1) summable to } s \quad \Longrightarrow \quad \text{Abel summable to } s . $$
 The second step is @prop:fejr-cesaro-abel. The two steps together are Abel's theorem (@thm:abel). None of the steps has a converse. For $a_n = (-1)^n$ the partial sums are $1, 0, 1, 0, \dots$, the means $\sigma_n$ tend to $\frac12$, and $f(x) = \frac{1}{1 + x} \to \frac12$. For $a_n = (-1)^n n$ the Abel means tend to $-\frac14$, and the numbers $\sigma_n$ do not converge (@exr:fejr-abel-not-cesaro).
 
-But a series that oscillates for this reason has large terms. @fig:taub-two-ways shows what we shall prove. If the terms are not too negative, in the sense that $n a_n \ge -C$ with a constant $C$, then every arrow can be reversed. So a limit of Abel means, which depends on all the terms at once, says that each single partial sum is close to $s$.
+But a series that oscillates for this reason has large terms. @fig:taub-two-ways shows what we shall prove. If the terms are not too negative, in the sense that $n a_n \ge -C$ with a constant $C$, then every arrow can be reversed. So a limit of Abel means, which depends on all the terms at once, says that each single partial sum with a large index is close to $s$.
 
 ::: figure fig:taub-two-ways {fig=n23-taub-two-ways width=0.85}
 Convergence, summability by arithmetic means and Abel summability. The arrows to the right hold for each series. The dashed arrows to the left need a condition. Here the $a_n$ are real, and $n a_n \ge -C$ is assumed for all $n \ge 1$, with one constant $C$.

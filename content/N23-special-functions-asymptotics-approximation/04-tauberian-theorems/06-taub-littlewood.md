@@ -48,7 +48,7 @@ What do we gain, when we already know the theorem? Karamata's proof depends on t
 | --- | --- | --- | --- |
 | arithmetic means | $\frac1t \int_0^t s(y) \, dy$ | $e^{-v}$ for $v \ge 0$, and 0 for $v < 0$ | $\frac{1}{1 + 2\pi i \xi}$ |
 | Abel | $\frac1t \int_0^\infty s(y) e^{-y/t} \, dy$ | $e^{-v} \exp(-e^{-v})$ | $\Gamma(1 + 2\pi i \xi)$ |
-| Lambert | @exr:taub-lambert | see there | $2\pi i \xi \, \Gamma(1 + 2\pi i \xi) \, \zeta(1 + 2\pi i \xi)$ |
+| Lambert | @exr:taub-lambert | see there | $2\pi i \xi \, \Gamma(1 + 2\pi i \xi) \, \zeta(1 + 2\pi i \xi)$ for $\xi \ne 0$, and 1 for $\xi = 0$ |
 
 The last row is a surprise: the zeta function appears, on the line where it has no zeros. The theorem for [[lambert-summability|Lambert's method]] is therefore as strong as the prime number theorem (@exr:taub-mobius-sum). General methods with a kernel are the subject of @sec:smby-kernel.
 

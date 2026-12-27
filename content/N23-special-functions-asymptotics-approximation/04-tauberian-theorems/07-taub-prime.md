@@ -141,7 +141,7 @@ $$ \psi(x) \ge \sum_{x^\alpha < p \le x} \ln p \ge \alpha \ln x \, \big( \pi(x) 
 The upper limit of the left side is at most $\frac1\alpha$ for each $\alpha < 1$, so it is at most 1.
 :::
 
-N5 has another proof (@thm:gz-prime-number), with Newman's contour integral. Both proofs use the same information about $\zeta$: it is holomorphic near the line $\operatorname{Re} s = 1$ except for the simple pole at 1, and it has no zero on this line. In our proof the first fact enters in the formula for $\hat K$, and the second one says that we may divide by $\hat K$. No bound for the size of $\zeta$ was needed. The step from the mean to $\psi$ is @thm:taub-wiener, and its proof is complete in this chapter.
+N5 states this theorem without a proof (@thm:gz-prime-number). T3 proves it with Newman's contour integral, and the Link section of this chapter compares the two proofs. Both use the same information about $\zeta$: it is holomorphic near the line $\operatorname{Re} s = 1$ except for the simple pole at 1, and it has no zero on this line. In our proof the first fact enters in the formula for $\hat K$, and the second one says that we may divide by $\hat K$. No bound for the size of $\zeta$ was needed. The step from the mean to $\psi$ is @thm:taub-wiener, and its proof is complete in this chapter.
 
 ::: example ex:taub-prime-table (The numbers)
 A sieve computes $\pi(n)$ and $\psi(n)$ for all $n \le 10^6$.
