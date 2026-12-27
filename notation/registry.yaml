@@ -401,6 +401,9 @@ symbols:
       - scope: N23/13-jackson-and-bernstein
         meaning: 'the distance from f to the polynomials of degree at most n on [-1, 1], as E_n(f), or on a circle to the trigonometric polynomials, as E_n^*(f)'
         concept: best-uniform-approximation
+      - scope: N15/12-ohsawa-takegoshi
+        meaning: 'the set of the points where the Lelong number of \varphi is at least c, as E_c(\varphi)'
+        concept: lelong-number
   - latex: '.^{\mathsf T}'
     meaning: the transpose of a matrix
     concept: transpose
@@ -3016,6 +3019,8 @@ symbols:
         meaning: 'the character of a representation V of a compact group, as chi_V'
       - scope: G12/09-weyl-formulas
         meaning: 'the character of a representation V as \chi_V, and the character of V(\lambda) as \chi_\lambda'
+      - scope: N15/12-ohsawa-takegoshi
+        meaning: 'the cut-off function that is 0 up to T and 1 behind a short interval, as \chi_T'
   - latex: '\deg(.)'
     meaning: the degree of a vertex, the number of edges that contain it
     volume: D1
@@ -3068,6 +3073,9 @@ symbols:
         meaning: 'the Frobenius-Schur indicator \nu(\chi) of a character'
       - scope: N15/09-coherent-sheaves
         meaning: 'the number of the fiber over y, with multiplicities, as \nu(y)'
+      - scope: N15/12-ohsawa-takegoshi
+        meaning: 'the Lelong number of a plurisubharmonic function \varphi at x, as \nu(\varphi, x)'
+        concept: lelong-number
   - latex: '\beta(.)'
     meaning: the smallest size of a vertex cover of G
     concept: vertex-cover
@@ -3562,6 +3570,8 @@ symbols:
         meaning: 'the Kullback-Leibler neighbourhood of the true parameter with the radius \varepsilon, as K_\varepsilon'
       - scope: N15/10-stein-manifolds
         meaning: 'the compact polyhedra K_\nu that exhaust a Stein manifold'
+      - scope: N15/12-ohsawa-takegoshi
+        meaning: 'the Bergman kernel of the slice \Omega_t, as K_t'
       - scope: N15/11-bergman-kernel
         meaning: 'the function K_\Omega(z, w) of z for a fixed point w, as K_w'
   - latex: 'Q_{.}'
@@ -4576,6 +4586,9 @@ symbols:
         meaning: 'a disc of a continuous family of discs, as \varphi_t'
       - scope: N15/05-l2-estimates
         meaning: 'one of the three weights of the spaces for functions, (0, 1)-forms and (0, 2)-forms, as \varphi_1'
+      - scope: N15/12-ohsawa-takegoshi
+        meaning: 'the approximation of a plurisubharmonic function \varphi by 1/m times the logarithm of the Bergman kernel for the weight m \varphi, as \varphi_m'
+        concept: demailly-approximation
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -5354,6 +5367,9 @@ symbols:
         meaning: 'the gradient mapping G_{1/L}(x) = L (x - prox_{g/L}(x - grad f(x)/L)) of the proximal gradient method'
       - scope: N11/09-de-giorgi-nash-moser
         meaning: the Green's function of the operator -div(A grad u), as G_A(x, y)
+      - scope: N15/12-ohsawa-takegoshi
+        meaning: 'Green''s function of a plane domain D with the pole a, negative on D, as G_D(z, a)'
+        concept: greens-function
   - latex: 'J_{.}(.)'
     meaning: the Jordan block of size k with eigenvalue λ
     concept: jordan-block
@@ -6389,6 +6405,9 @@ symbols:
         meaning: the n-th Fourier coefficient c_n(T) of a periodic distribution T
       - scope: P5/11-rate-distortion
         meaning: 'the factor of the answer \hat x in one step of the iteration for the rate distortion function, as c_r(\hat x)'
+      - scope: N15/12-ohsawa-takegoshi
+        meaning: 'the logarithmic capacity of a plane domain D with respect to the point a, as c_D(a)'
+        concept: logarithmic-capacity-point
   # D2 Combinatorics, Chapter 7
   - latex: '\operatorname{SEQ}(.)'
     meaning: the class SEQ(B) of the finite sequences of objects of a class B
@@ -11144,6 +11163,8 @@ symbols:
         meaning: 'the module of Kähler differentials \Omega_{B/A} of an algebra, or the sheaf of differentials \Omega_{X/S} of a morphism of schemes'
       - scope: N15/05-l2-estimates
         meaning: 'the sublevel set of the points where an exhaustion function p is less than a, as \Omega_a'
+      - scope: N15/12-ohsawa-takegoshi
+        meaning: 'the slice of an open set over the parameter t, as \Omega_t'
   # F5 Computability, Chapter 13
   - latex: 'x_{.}(.)'
     meaning: the Pell sequence x_n(a), with x_n(a) + y_n(a) sqrt(a^2 - 1) = (a + sqrt(a^2 - 1))^n
@@ -12419,6 +12440,8 @@ symbols:
     local:
       - scope: G16/11-capacities-hofer
         meaning: 'the support function of the pentagon T, h_T(d) the largest value of the scalar product with d on T'
+      - scope: N15/12-ohsawa-takegoshi
+        meaning: 'the changed function h, constant for large t'
   # P3 Probability Theory, Chapter 8, symbol tables
   - latex: 'D_\Lambda'
     meaning: the set of \theta with \Lambda(\theta) < \infty
@@ -17912,6 +17935,9 @@ symbols:
     local:
       - scope: N15/08-analytic-sets
         meaning: 'the ideal of the germs at x that vanish on an analytic set A near x, as \mathcal{I}(A_x)'
+      - scope: N15/12-ohsawa-takegoshi
+        meaning: 'the multiplier ideal sheaf of a plurisubharmonic function \varphi, as \mathcal{I}(\varphi)'
+        concept: multiplier-ideal-sheaf
   # D7 Extremal Combinatorics, Chapter 3
   - latex: '\mathbb{F}_p[\sqrt d]'
     meaning: 'the field with p^2 elements x + y \sqrt d, for an odd prime p and a number d that is not a square modulo p'
@@ -20845,6 +20871,13 @@ symbols:
   # N15 Several Complex Variables, Chapter 6
   - latex: 'g_{ij}'
     meaning: 'the holomorphic function on the overlap of two sets of a cover, the difference m_i - m_j or the quotient f_i / f_j of local data'
+    volume: N15
+  # N15 Several Complex Variables, Chapter 12
+  - latex: '\Omega'''
+    meaning: 'the slice of an open set \Omega in C^n where the last coordinate is 0'
+    volume: N15
+  - latex: 'g_T'
+    meaning: 'the changed function g, constant for t at least T'
     volume: N15
   # N15 Several Complex Variables, Chapter 11
   - latex: 'A^2(.)'
