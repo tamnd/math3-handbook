@@ -2,7 +2,7 @@
 title: Choice
 ---
 
-To prove that a set is not empty is one thing, and to name a point of it is another. In an ordered group one can name a point of a set by a fixed recipe, for example the midpoint of an interval. O-minimality makes this possible for all definable sets at the same time.
+In an ordered group one can name a point of a set by a fixed recipe, for example the midpoint of an interval. O-minimality makes this possible for all definable sets at the same time.
 
 For $Z \subseteq M^{m+n}$ and $x \in M^m$ we write $Z_x = \{y \in M^n : (x, y) \in Z\}$ for the *fiber* of $Z$ over $x$. The sets $Z_x$ form a *definable family* if $Z$ is definable.
 

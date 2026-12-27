@@ -2,7 +2,7 @@
 title: What the cells give
 ---
 
-Once a set is a finite union of cells, many questions about it become finite. This section has three of them: the number of its pieces, a common bound for a whole family, and the passage to other structures.
+This section counts the pieces of a definable set, finds a common bound for a whole family, and passes to other structures.
 
 ## Components
 

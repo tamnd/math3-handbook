@@ -50,9 +50,6 @@ The program is in `examples/F8/cad`, on top of the Sturm chains of Chapter 6. Th
 // left to right. On each cell the sign of each polynomial in ps is constant.
 func Decompose(ps []Poly2) []Column {
     cut, p := Cuts(ps)
-    if cut.Deg() < 1 {
-        return []Column{column(Rational(new(big.Rat)), 1, ps, p)}
-    }
     iv := rcf.Isolate(cut)
     if len(iv) == 0 {
         return []Column{column(Rational(new(big.Rat)), 1, ps, p)}
@@ -69,9 +66,9 @@ func Decompose(ps []Poly2) []Column {
 ## Two curves
 
 ::: example ex:omin-circle-cubic (The circle and the cubic)
-For the circle, $P = y^2 + x^2 - 1$ and $P' = 2y$. The resultant is $4(x^2 - 1)$. The cuts are $-1$ and $1$, and the columns have $1, 3, 5, 3, 1$ cells. This is the picture of Section 13.1 with $13$ cells.
+For the circle, $P = y^2 + x^2 - 1$ and $P' = 2y$. The resultant is $4(x^2 - 1)$. The cuts are $-1$ and $1$, and the columns have $1, 3, 5, 3, 1$ cells. These are the $13$ cells of Section 13.1.
 
-For the curve $y^2 = x^3 - x$ we have $P = y^2 - x^3 + x$ and $\rho = -4(x^3 - x)$. The cuts are $-1$, $0$ and $1$. The curve has points over $x$ if and only if $x^3 - x \geq 0$, and by the opening of this chapter this holds on $[-1, 0]$ and $[1, \infty)$. The columns have $1, 3, 5, 3, 1, 3, 5$ cells, $21$ in all.
+For the curve $y^2 = x^3 - x$ we have $P = y^2 - x^3 + x$ and $\rho = -4(x^3 - x)$. The cuts are $-1$, $0$ and $1$. The curve has points over $x$ if and only if $x^3 - x \geq 0$, and this holds on $[-1, 0]$ and $[1, \infty)$. The columns have $1, 3, 5, 3, 1, 3, 5$ cells, $21$ in all.
 :::
 
 ::: figure fig:omin-cubic {fig=f8-omin-cubic width=0.8}

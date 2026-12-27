@@ -2,7 +2,7 @@
 title: More functions
 ---
 
-In all examples so far elimination of quantifiers describes the definable sets, and o-minimality can be read off. The value of the theory lies in structures where this is not so easy. This section states four theorems about the real numbers. Their proofs use analysis and geometry that this book does not develop. No proof in this volume rests on them.
+In all examples so far elimination of quantifiers describes the definable sets, and o-minimality can be read off. This section states four theorems about the real numbers. Their proofs use analysis and geometry that this book does not develop. No proof in this volume rests on them.
 
 ## Analytic functions on a box
 

@@ -46,7 +46,7 @@ The three statements are proved by one induction on $n$. For $n = 0$ all are tru
 - $\mathrm{I}_{n+1}$ follows from $\mathrm{I}_n$, $\mathrm{II}_n$ and $\mathrm{III}_n$;
 - $\mathrm{II}_{n+1}$ follows from $\mathrm{I}_{n+1}$ and $\mathrm{II}_d$ for all $d \leq n$.
 
-The proof takes place inside the one structure $\mathfrak{M}$. We first collect four lemmas.
+We first collect four lemmas.
 
 ## Four lemmas
 
