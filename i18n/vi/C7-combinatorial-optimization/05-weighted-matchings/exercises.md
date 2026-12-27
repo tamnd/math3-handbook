@@ -19,7 +19,7 @@ Các con phố của một khu phố nhỏ tạo thành một lưới gồm $2 \
 :::
 
 ::: exercise exr:wmat-no-join {level=1}
-Cho $G$ có các đỉnh $a, b, c, d$ và hai cạnh $ab$ và $cd$. Chứng minh rằng không có $T$-nối nào với $T = \{a, c\}$, mặc dù $\lvert T \rvert$ chẵn. Với những tập $T$ nào thì có, và có bao nhiêu?
+Cho $G$ có các đỉnh $a, b, c, d$ và hai cạnh $ab$ và $cd$. Chứng minh rằng không có $T$-nối nào với $T = \{a, c\}$, mặc dù $\lvert T \rvert$ chẵn. Với những tập $T$ nào thì có, và khi đó có bao nhiêu?
 :::
 
 ::: exercise exr:wmat-price-change {level=2}
@@ -28,7 +28,7 @@ Cho $G$ có các đỉnh $a, b, c, d$ và hai cạnh $ab$ và $cd$. Chứng minh
 :::
 
 ::: exercise exr:wmat-bottleneck {level=2}
-Người $i$ làm việc $j$ với chất lượng $s_{ij}$. Ta tìm một phép phân công có chất lượng *nhỏ nhất* càng lớn càng tốt. Hãy tìm một phép như thế bằng $O(\log n)$ lần tìm cặp ghép lớn nhất trong một đồ thị hai phía.
+Người $i$ làm việc $j$ với chất lượng $s_{ij}$. Ta tìm một phép phân công trong đó chất lượng *nhỏ nhất* càng lớn càng tốt. Hãy tìm một phép như thế bằng $O(\log n)$ lần tìm cặp ghép lớn nhất trong một đồ thị hai phía.
 :::
 
 ::: exercise exr:wmat-greedy-half {level=2}
@@ -57,7 +57,7 @@ Dùng @prop:wmat-edge-cover để tìm một phủ cạnh rẻ nhất của bả
 
 ::: exercise exr:wmat-laminar {level=3}
 1. Cho $G$ là đồ thị đầy đủ trên $1, \dots, 6$. Chi phí của một cạnh là số tập trong hai tập $\{1,2,3\}$ và $\{3,4,5\}$ chứa đúng một đầu mút của nó. Hãy tìm một nghiệm đối ngẫu tối ưu trong đó hai tập này có các biến dương.
-2. Cho $G$ là một đồ thị bất kỳ có một cặp ghép hoàn hảo. Chứng minh rằng có một nghiệm đối ngẫu tối ưu với tính chất sau: trong hai tập có $y_S > 0$, tập này chứa tập kia hoặc chúng không có đỉnh chung. Đừng dùng thuật toán. Hãy chọn các tập đều không chứa một đỉnh cố định, rồi làm cho $\sum_S y_S \lvert S \rvert \lvert V \setminus S \rvert$ nhỏ nhất có thể.
+2. Cho $G$ là một đồ thị bất kỳ có một cặp ghép hoàn hảo. Chứng minh rằng có một nghiệm đối ngẫu tối ưu với tính chất sau: với hai tập bất kỳ có $y_S > 0$, tập này chứa tập kia hoặc chúng không có đỉnh chung. Đừng dùng thuật toán. Hãy cố định một đỉnh và chỉ dùng các tập không chứa đỉnh ấy, rồi làm cho $\sum_S y_S \lvert S \rvert \lvert V \setminus S \rvert$ nhỏ nhất có thể.
 :::
 
 ::: exercise exr:wmat-negative-join {level=3}

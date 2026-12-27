@@ -10,7 +10,7 @@ Một cặp ghép không nhất thiết phải phủ mọi đỉnh. Giả sử m
 
 ## Trọng số lớn nhất
 
-Lấy một tam giác có trọng số 2 trên mỗi cạnh. Một cặp ghép có nhiều nhất một cạnh, nên trọng số lớn nhất là 2. Để có một cận trên bằng các số ở các đỉnh, ta cần $Y_u + Y_v \ge 2$ với mỗi cạnh. Lựa chọn tốt nhất là $Y_v = 1$ với tổng 3. Một cặp ghép có nhiều nhất một cạnh trong tam giác, và nhiều nhất $(\lvert S \rvert - 1)/2$ cạnh trong một tập lẻ $S$. Vậy ta cho $S$ một số $z_S \ge 0$ giúp cho mỗi cạnh nằm *bên trong* $S$ và được trả $(\lvert S \rvert - 1)/2$ lần. Trong tam giác, $z_S = 2$ và $Y_v = 0$ chứng minh cận 2.
+Lấy một tam giác có trọng số 2 trên mỗi cạnh. Một cặp ghép có nhiều nhất một cạnh, nên trọng số lớn nhất là 2. Để có một cận trên bằng các số ở các đỉnh, ta cần $Y_u + Y_v \ge 2$ với mỗi cạnh. Lựa chọn tốt nhất là $Y_v = 1$ với tổng 3. Một cặp ghép có nhiều nhất một cạnh trong tam giác, và nhiều nhất $(\lvert S \rvert - 1)/2$ cạnh trong một tập lẻ $S$. Vậy ta cho $S$ một số $z_S \ge 0$. Số này được cộng vào vế trái của điều kiện cho mỗi cạnh nằm *bên trong* $S$, và được tính $(\lvert S \rvert - 1)/2$ lần trong tổng. Trong tam giác, $z_S = 2$ và $Y_v = 0$ chứng minh cận 2.
 
 ::: corollary cor:wmat-max-weight (Cặp ghép có trọng số lớn nhất) {lean="none: Mathlib không có cặp ghép với trọng số"}
 Cho $G = (V, E)$ là một đồ thị không có khuyên, với các trọng số thực $w$, và cho $\mathcal{O}$ là họ các tập lẻ như trong @def:wmat-dual. Khi đó
@@ -25,7 +25,7 @@ Nếu mọi trọng số đều nguyên thì có một nghiệm tối ưu trong 
 
 *Lần chạy.* Các cạnh có $w_e \le 0$ thỏa @eq:wmat-weight-dual với mọi $Y, z \ge 0$, và một cặp ghép không cần đến chúng. Ta xóa chúng đi. Nếu không còn cạnh nào, lấy $M = \emptyset$, $Y = 0$ và $z = 0$. Ngược lại, gọi $W > 0$ là trọng số lớn nhất. Chạy @alg:wmat-weighted-blossom với các chi phí $c_e = -w_e$. Mọi $y_v$ bắt đầu từ $-W/2$.
 
-Gọi $q$ là $-W/2$ cộng với tổng mọi thay đổi $\varepsilon$ cho đến lúc này. Như trong chứng minh của @prop:wmat-half-integral, gọi $p(v)$ là tổng của $y_v$ và mọi $y_S$ với $v \in S$. Trong mỗi vòng, $p(v)$ thay đổi $\varepsilon$, $-\varepsilon$ hoặc 0. Vậy $p(v) \le q$ với mỗi $v$, và đẳng thức đúng với các đỉnh luôn tự do. Ta thêm giới hạn thứ tư $\varepsilon \le -q$, và ta dừng khi $q = 0$. Vậy ta dừng khi $q = 0$ hoặc khi không còn nút nào tự do. Trường hợp không có giới hạn bây giờ không xảy ra. Theo @thm:wmat-edmonds-weighted, số vòng là hữu hạn, với cùng một cận.
+Gọi $q$ là $-W/2$ cộng với tổng mọi thay đổi $\varepsilon$ cho đến lúc này. Như trong chứng minh của @prop:wmat-half-integral, gọi $p(v)$ là tổng của $y_v$ và mọi $y_S$ với $v \in S$. Trong mỗi vòng, $p(v)$ thay đổi $\varepsilon$, $-\varepsilon$ hoặc 0. Vậy $p(v) \le q$ với mỗi $v$, và đẳng thức đúng với các đỉnh luôn tự do. Ta thêm giới hạn thứ tư $\varepsilon \le -q$, và ta dừng khi $q = 0$. Vậy ta dừng khi $q = 0$ hoặc khi không còn nút nào tự do. Trường hợp không có giới hạn bây giờ không xảy ra. Theo @thm:wmat-edmonds-weighted, số vòng là hữu hạn, và cận vẫn như trước.
 
 *Câu trả lời.* Ta mở mọi bông hoa. Trong một bông hoa tự do, ta dùng @lem:wmat-open với một đỉnh $v$ luôn tự do, nên $v$ này không được phủ. Như vậy ta được một cặp ghép $M$. Đặt
 $$ Y_v = -p(v), \qquad z_S = 2 y_S . $$
@@ -33,7 +33,7 @@ Vì $p(v) \le q \le 0$, không có $Y_v$ nào âm. Ràng buộc của một cạ
 $$ p(u) + p(v) - 2 \sum_{S : u, v \in S} y_S \le -w_{uv} , $$
 vì $p(u) + p(v)$ tính hai lần một tập chứa cả hai đầu mút, mà một tập như thế không được tính cho cạnh này. Đó là @eq:wmat-weight-dual, và nó là một đẳng thức với mỗi cạnh của $M$.
 
-Bây giờ hãy cộng các đẳng thức này trên $M$. Một đỉnh được phủ cho $Y_v$. Một đỉnh không được phủ là một đỉnh luôn tự do, và khi đó lần chạy đã dừng với $q = 0$, nên $Y_v = -q = 0$. Cho $z_S > 0$. Khi đó $S$ là tập đỉnh của một bông hoa, và theo @lem:wmat-open, cặp ghép phủ mọi đỉnh của $S$ trừ một đỉnh bằng các cạnh nằm trong $S$. Vậy nó có $(\lvert S \rvert - 1)/2$ cạnh trong $S$. Tổng cộng, $w(M)$ bằng vế phải của @eq:wmat-max-weight.
+Bây giờ hãy cộng các đẳng thức này trên $M$. Mỗi đỉnh được phủ đóng góp $Y_v$. Một đỉnh không được phủ là một đỉnh luôn tự do, và khi đó lần chạy đã dừng với $q = 0$, nên $Y_v = -q = 0$. Cho $z_S > 0$. Khi đó $S$ là tập đỉnh của một bông hoa, và theo @lem:wmat-open, cặp ghép phủ mọi đỉnh của $S$ trừ một đỉnh bằng các cạnh nằm trong $S$. Vậy nó có $(\lvert S \rvert - 1)/2$ cạnh trong $S$. Tổng cộng, $w(M)$ bằng vế phải của @eq:wmat-max-weight.
 
 Với các trọng số nguyên, mọi $y_v$, $y_S$ và $q$ luôn là bội của $\frac12$, theo chứng minh của @prop:wmat-half-integral. Vậy $Y_v$ là một bội của $\frac12$ và $z_S$ là một số nguyên.
 :::
@@ -69,7 +69,7 @@ Tổng của mọi $m_v$ là 30. Khoản tiết kiệm là $4 + 4 - 4 = 4$ cho n
 *Chi phí âm.* Chứng minh đã dùng $c \ge 0$ khi nó bỏ đi các cạnh của $F$. Nếu có chi phí âm, hãy lấy *mọi* cạnh có chi phí âm. Điều này chỉ có lợi, vì thêm cạnh không bao giờ làm hỏng một phủ cạnh. Rồi thay mỗi chi phí âm bằng 0 và giải bài toán với các chi phí mới $c^+$. Nếu $E^-$ là tập các cạnh có chi phí âm thì phủ cạnh rẻ nhất đối với $c$ có chi phí bằng $c(E^-)$ cộng với chi phí của một phủ cạnh rẻ nhất đối với $c^+$. Để thấy điều này, cho $F$ là một phủ cạnh bất kỳ. Khi đó $F \cup E^-$ là một phủ cạnh không đắt hơn, và $c(F \cup E^-) = c(E^-) + c^+(F \cup E^-)$.
 
 ::: pitfall pit:wmat-cover (Một phủ cạnh không phải là một cặp ghép có thêm vài cạnh)
-Một phủ cạnh có thể rẻ hơn mọi cặp ghép hoàn hảo. Cho các cạnh từ D tới A, B và C có chi phí 1 mỗi cạnh, và cho các cạnh giữa A, B và C có chi phí 10 mỗi cạnh. Ba cạnh ở D là một phủ cạnh có chi phí 3. Một cặp ghép hoàn hảo cần một cạnh giữa A, B và C, nên nó có chi phí 11. Nhiều cạnh hơn có thể rẻ hơn ít cạnh hơn.
+Một phủ cạnh có thể rẻ hơn mọi cặp ghép hoàn hảo. Cho các cạnh từ D tới A, B và C có chi phí 1 mỗi cạnh, và cho các cạnh giữa A, B và C có chi phí 10 mỗi cạnh. Ba cạnh ở D là một phủ cạnh có chi phí 3. Một cặp ghép hoàn hảo cần một cạnh giữa A, B và C, nên nó có chi phí 11. Nhiều cạnh có thể rẻ hơn ít cạnh.
 :::
 
 ::: check chk:wmat-variants

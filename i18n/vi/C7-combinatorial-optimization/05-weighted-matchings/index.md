@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Tám người bạn sống ở tám thị trấn trên bản đồ của chúng ta. Mỗi người được ghép với một bạn cặp, và hai người trong một cặp muốn gặp nhau. Tổng quãng đường mà tất cả các cặp phải lái xe cần ngắn nhất có thể. @fig:wmat-opening cho thấy bốn cặp với tổng cộng 18 km. Có cách chọn nào tốt hơn không? Một danh sách mọi cách ghép cặp sẽ trả lời câu hỏi này, và nó có 105 hàng. Các hình màu xám trong hình vẽ cũng trả lời được, và bạn có thể kiểm tra chúng trong một phút.
+Tám người bạn sống ở tám thị trấn trên bản đồ của chúng ta. Mỗi người được ghép với một bạn cặp, và hai người trong một cặp muốn gặp nhau. Tổng quãng đường lái xe của tất cả các cặp phải càng ngắn càng tốt. @fig:wmat-opening cho thấy bốn cặp với tổng cộng 18 km. Có cách chọn nào tốt hơn không? Một danh sách mọi cách ghép cặp sẽ trả lời câu hỏi này, và nó có 105 hàng. Các hình màu xám trong hình vẽ cũng trả lời được, và bạn có thể kiểm tra chúng trong một phút.
 
 ::: figure fig:wmat-opening {fig=c7-wmat-opening width=0.8}
 Bản đồ với bốn cặp được vẽ đậm, và một hình tròn quanh mỗi thị trấn. Khoảng cách trên bản đồ được đo dọc theo hai trục, nên một hình tròn là một hình vuông đứng trên một góc. Các hình tròn quanh A và F có bán kính 3, sáu hình tròn còn lại có bán kính 2. Không có hai hình tròn nào chồng lên nhau, và tổng các bán kính là 18.

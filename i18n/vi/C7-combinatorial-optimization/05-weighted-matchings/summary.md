@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Các số ở các đỉnh với $y_u + y_v \le c_{uv}$ cho một cận dưới của mỗi cặp ghép hoàn hảo. Trong đồ thị hai phía, cận tốt nhất loại này là chính xác (@thm:wmat-egervary).
+- Các số ở các đỉnh với $y_u + y_v \le c_{uv}$ cho một cận dưới của chi phí của mỗi cặp ghép hoàn hảo. Trong đồ thị hai phía, cận tốt nhất loại này là chính xác (@thm:wmat-egervary).
 - Phương pháp Hungary giữ các giá và một cặp ghép gồm các cặp chặt, và tìm được một phép phân công rẻ nhất trong $O(n^3)$ bước (@alg:wmat-hungarian).
 - Với một bảng các đế và các cây cầu, thuật toán bông hoa tìm được một cặp ghép lớn nhất trong $O(n^3)$ bước (@prop:wmat-cardinality-time).
 - Trong các đồ thị khác, các tập có số đỉnh lẻ cũng cần một biến. Một cặp ghép hoàn hảo phải vượt qua mỗi lát cắt lẻ (@def:wmat-dual, @prop:wmat-weak-duality).

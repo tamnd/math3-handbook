@@ -1,7 +1,7 @@
 ---
 title: "Bốn con đường cho tám thị trấn"
 source: content/C7-combinatorial-optimization/05-weighted-matchings/01-wmat-opening.md
-source_hash: "59840212"
+source_hash: "37a116c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Hãy nhìn bản đồ một lần nữa. Các con đường là BE, BH, DE, DG 
 
 Trước khi đọc tiếp, hãy tìm một cách ghép cặp tốt, và một lý do vì sao không thể có cách nào tốt hơn nhiều.
 
-Có $7 \cdot 5 \cdot 3 \cdot 1 = 105$ cách ghép cặp. Thị trấn A có thể ghép với 7 thị trấn, thị trấn đầu tiên còn lại có thể ghép với 5 thị trấn, và cứ thế. Đây là một lập luận ngắn giúp ta khỏi phải viết danh sách. Bạn cặp của A sống cách đó ít nhất 5 km, và bạn cặp của F cũng vậy. Nếu A và F là một cặp thì họ đi 11 km. Nếu không, có hai cặp mà mỗi cặp đi ít nhất 5 km. Các cặp khác đi ít nhất 4 km mỗi cặp, vì không có con đường nào ngắn hơn. Tổng nhỏ nhất là $5 + 5 + 4 + 4 = 18$, hoặc $11 + 3 \cdot 4 = 23$ nếu A và F là một cặp. Các cặp AB, CF, DG và EH đạt được 18.
+Có $7 \cdot 5 \cdot 3 \cdot 1 = 105$ cách ghép cặp. Thị trấn A có thể ghép với 7 thị trấn, thị trấn đầu tiên còn lại có thể ghép với 5 thị trấn, và cứ thế. Sau đây là một lập luận ngắn giúp ta khỏi phải viết danh sách. Bạn cặp của A sống cách đó ít nhất 5 km, và bạn cặp của F cũng vậy. Nếu A và F là một cặp thì họ đi 11 km. Nếu không, có hai cặp mà mỗi cặp đi ít nhất 5 km. Các cặp khác đi ít nhất 4 km mỗi cặp, vì không có con đường nào ngắn hơn. Tổng nhỏ nhất là $5 + 5 + 4 + 4 = 18$, hoặc $11 + 3 \cdot 4 = 23$ nếu A và F là một cặp. Các cặp AB, CF, DG và EH đạt được 18.
 
 ## Các hình tròn
 
@@ -33,7 +33,7 @@ Hai thị trấn không có con đường nối thẳng thì được nối bằ
 Tổng các bán kính là $2 \cdot 3 + 6 \cdot 2 = 18$. Vậy 18 km là độ dài nhỏ nhất.
 :::
 
-Chính các hình tròn này còn cho biết nhiều hơn. Một cách ghép cặp chỉ có độ dài 18 khi quy tắc là một đẳng thức cho mỗi cặp của nó. Ta gọi một cặp như thế là *chặt*. Các cặp chặt là tám con đường ở hai hàng đầu của bảng. Thị trấn F chỉ có một cặp chặt, nên F đi với C. Khi đó còn lại D cho G. Thị trấn A đi với B hoặc với H, rồi E đi với thị trấn kia. Vậy có đúng hai cách ghép cặp dài 18 km: AB, CF, DG, EH và AH, BE, CF, DG. Một bộ hình tròn chứng minh cho cả hai, và nó chứng minh rằng không có cách thứ ba.
+Chính các hình tròn này còn cho biết nhiều hơn. Một cách ghép cặp chỉ có độ dài 18 khi quy tắc là một đẳng thức cho mỗi cặp của nó. Ta gọi một cặp như thế là *chặt*. Các cặp chặt là tám con đường ở hai hàng đầu của bảng. Thị trấn F chỉ có một cặp chặt, nên F đi với C. Khi đó D còn lại cho G. Thị trấn A đi với B hoặc với H, rồi E đi với thị trấn kia. Vậy có đúng hai cách ghép cặp dài 18 km: AB, CF, DG, EH và AH, BE, CF, DG. Một bộ hình tròn chứng minh cho cả hai, và nó chứng minh rằng không có cách thứ ba.
 
 ## Bài toán
 
@@ -53,7 +53,7 @@ Có phải lúc nào cũng có một chứng minh bằng các hình tròn không
 
 ::: check chk:wmat-opening
 1. Cho A bán kính 4 và mọi thị trấn khác bán kính 2, trừ F có bán kính 3. Quy tắc sai ở những cặp nào?
-2. Giả sử con đường AB dài thêm 1 km. Các hình tròn ấy có còn chứng minh được điều gì không? Bây giờ những cách ghép cặp nào dài 18 km?
+2. Giả sử con đường AB dài thêm 1 km. Các hình tròn trong ví dụ có còn chứng minh được điều gì không? Bây giờ những cách ghép cặp nào dài 18 km?
 3. Mười thị trấn có bao nhiêu cách ghép cặp?
 4. Vì sao một bán kính có thể âm trong lập luận cộng quy tắc trên các cặp của một cách ghép cặp? Ví dụ đã dùng ở đâu điều kiện rằng không có bán kính nào âm?
 :::
