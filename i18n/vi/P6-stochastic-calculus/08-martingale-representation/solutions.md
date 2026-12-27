@@ -135,7 +135,7 @@ Cột cuối là phần của trung bình bình phương $\sum_{k > n} 1/k!$ đ�
 :::
 
 ::: solution exr:mrep-hermite-lean
-Mathlib định nghĩa `hermite (n + 1) = X * hermite n - derivative (hermite n)`. Vì $\mathrm{He}_n' = n \mathrm{He}_{n-1}$, tức là $\partial_x H_n = n H_{n-1}$ tại $t = 1$, đây là @eq:mrep-hermite-recurrence. Bộ rút gọn khai triển ba bước của phép đệ quy và tính các đạo hàm, còn `ring` gom các số hạng.
+Mathlib định nghĩa `hermite (n + 1) = X * hermite n - derivative (hermite n)`. Vì $\mathrm{He}_n' = n \mathrm{He}_{n-1}$, tức là $\partial_x H_n = n H_{n-1}$ tại $t = 1$, đây là @eq:mrep-hermite-recurrence. Tactic `simp` khai triển ba bước của phép đệ quy và tính các đạo hàm, còn `ring` gom các số hạng.
 
 ```lean
 import Mathlib
