@@ -17,18 +17,18 @@ title: Summary
 | Symbol | Meaning | Section |
 |---|---|---|
 | $c$ | a symplectic capacity | @sec:hofr-capacities |
-| $w_G$ | the Gromov width, the supremum of $\pi r^2$ over balls that embed | @sec:hofr-capacities |
-| $c_Z$ | the cylindrical capacity | @sec:hofr-capacities |
+| $w_G(A)$ | the Gromov width, the supremum of $\pi r^2$ over balls that embed | @sec:hofr-capacities |
+| $c_Z(A)$ | the cylindrical capacity | @sec:hofr-capacities |
 | $P(a)$ | the polydisc $\{ \pi\lvert z_j\rvert^2 < a_j \}$ | @sec:hofr-capacities |
 | $m(H)$ | the largest value of $H$ | @sec:hofr-hofer-zehnder |
-| $c_{HZ}$ | the Hofer-Zehnder capacity | @sec:hofr-hofer-zehnder |
+| $c_{HZ}(U)$ | the Hofer-Zehnder capacity | @sec:hofr-hofer-zehnder |
 | $\operatorname{osc} f$ | the oscillation $\max f - \min f$ | @sec:hofr-norm |
 | $L(H)$ | the Hofer length $\int_0^1 \operatorname{osc} H_t \, dt$ | @sec:hofr-norm |
 | $\lVert \varphi \rVert$ | the Hofer norm of a Hamiltonian map | @sec:hofr-norm |
 | $d(\varphi, \psi)$ | the Hofer distance $\lVert \varphi^{-1}\psi \rVert$ | @sec:hofr-norm |
 | $e(A)$ | the displacement energy of a set | @sec:hofr-energy |
-| $s(a)$ | the least capacity of a ball that contains an image of $E(1, a)$ | @sec:hofr-staircase |
+| $s(a)$ | the infimum of the $\mu$ such that $E(1, a)$ embeds symplectically into the ball $E(\mu, \mu)$ | @sec:hofr-staircase |
 | $N(a, b)$ | the numbers $ia + jb$ in increasing order | @sec:hofr-staircase |
-| $c_{EHZ}$ | the Ekeland-Hofer-Zehnder capacity of a convex domain | @sec:hofr-viterbo |
+| $c_{EHZ}(K)$ | the Ekeland-Hofer-Zehnder capacity of a convex domain | @sec:hofr-viterbo |
 | $h_T$ | the support function of $T$ | @sec:hofr-viterbo |
 | $K^\circ$ | the polar body of $K$ | @sec:hofr-viterbo |

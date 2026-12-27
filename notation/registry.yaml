@@ -7848,6 +7848,8 @@ symbols:
         meaning: the mean m(t) of a process at the time t
       - scope: G17/05-ends-of-groups
         meaning: the number of the narrow cuts that cross a narrow cut A, as m(A)
+      - scope: G16/11-capacities-hofer
+        meaning: 'the largest value of a function H, as m(H)'
       - scope: T8/02-continued-fractions-revisited
         meaning: 'the greatest lower bound of |f| at the integer points other than 0, for a quadratic form f, as m(f)'
       - scope: D7/11-graph-limits
@@ -19246,14 +19248,11 @@ symbols:
     meaning: 'the cylindrical capacity of a set A, the infimum of \pi R^2 over the cylinders Z(R) into which A embeds symplectically, as c_Z(A)'
     concept: symplectic-capacity
     volume: G16
-  - latex: 'm(.)'
-    meaning: 'the largest value of a function H, as m(H)'
-    volume: G16
   - latex: 'c_{HZ}(.)'
     meaning: 'the Hofer-Zehnder capacity of a set, the supremum of m(H) over the admissible functions H, as c_{HZ}(U)'
     concept: hofer-zehnder-capacity
     volume: G16
-  - latex: '\operatorname{osc}'
+  - latex: '\operatorname{osc} .'
     meaning: 'the oscillation of a function, \operatorname{osc} f = \max f - \min f'
     volume: G16
   - latex: 'c_{EHZ}(.)'

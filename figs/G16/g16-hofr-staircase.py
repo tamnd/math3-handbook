@@ -72,8 +72,7 @@ ALT = ("Two panels. In the first, a dashed concave curve, the square root, from 
        "at tau^4.")
 
 
-@figure("g16-hofr-staircase", size=(5.2, 2.5), panels=2, share=False, aspect="auto", ratios=(1, 1.35),
-         alt=ALT)
+@figure("g16-hofr-staircase", size=(5.2, 2.5), panels=2, share=False, aspect="auto", ratios=(1, 1.35), alt=ALT)
 def draw(a, b):
     x = np.linspace(1, 9, 801)
     a.axes(0, 9.2, 0, 3.2, xlabel="a", ylabel="s(a)", xticks=(1, 3, 5, 7, 9), yticks=(1, 2, 3), zero="0",
