@@ -59,8 +59,8 @@ Let $g$ be a function on $\mathbb{R} \times \mathbb{R}$ for which $\int |p|^m |g
 $$ \int_{-\infty}^\infty p^m \, g(\varphi, p) \, dp = P_m(\cos \varphi, \sin \varphi) \qquad \text{for all } \varphi . $$ {#eq:abeq-moment-conditions}
 :::
 
-::: example ex:abeq-moments-disc (The two first tests)
-For the disc of @ex:abeq-off-center the mass is $0.09 \pi = 0.2827$, and the center of mass is $(0.5, 0)$. So for every angle $\int Rf(\varphi, p) \, dp = 0.2827$ and $\int p \, Rf(\varphi, p) \, dp = 0.1414 \cos \varphi$. If the object moves during the measurement, the first test still holds, but the second fails.
+::: example ex:abeq-moments-disc (The first two tests)
+For the disc of @ex:abeq-off-center the mass is $0.09 \pi = 0.2827$, and the center of mass is $(0.5, 0)$. So for every angle $\int Rf(\varphi, p) \, dp = 0.2827$ and $\int p \, Rf(\varphi, p) \, dp = 0.1414 \cos \varphi$. If the object moves during the measurement, the first test still holds, but in general the second one fails.
 :::
 
 For smooth functions the two tests describe the range completely. The theorem was found by Helgason and by Donald Ludwig [@helgason1965; @ludwig1966]. Let $g$ be infinitely often differentiable with the period $2\pi$ in $\varphi$. Let each of its derivatives decrease faster than every power of $\frac{1}{|p|}$, uniformly in $\varphi$. Then $g = Rf$ with a Schwartz function $f$ if and only if $g(\varphi + \pi, -p) = g(\varphi, p)$ and $g$ satisfies the moment conditions. We have proved that the conditions are necessary. That they are sufficient is proved in [@natterer2001, Chapter 2], and we do not use it.

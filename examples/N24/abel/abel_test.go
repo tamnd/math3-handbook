@@ -267,17 +267,16 @@ func TestPhantom(t *testing.T) {
 			}
 		}
 		v := Rings(F, 1)
-		const fine = 64
-		e, e1, big := 0.0, 0.0, 0.0
+		e, big, at := 0.0, 0.0, 0.0 // each ring is compared with f at its middle
 		for j := range v {
-			for k := 0; k < fine; k++ {
-				d := math.Abs(v[j] - f((float64(j)+(float64(k)+0.5)/fine)/float64(n)))
-				e += d * d / float64(n*fine)
-				e1 += d / float64(n*fine)
-				big = math.Max(big, d)
+			r := (float64(j) + 0.5) / float64(n)
+			d := math.Abs(v[j] - f(r))
+			e += d * d / float64(n)
+			if d > big {
+				big, at = d, r
 			}
 		}
-		t.Logf("n = %3d: root mean square %.4f, mean %.5f, largest %.4f, center %.5f, r = 0.6: %.5f, 0.95: %.5f", n, math.Sqrt(e), e1, big,
-			v[0], v[int(0.6*float64(n))], v[int(0.95*float64(n))])
+		t.Logf("n = %3d: root mean square error %.4f, largest %.4f at r = %.4f, center %.4f, r = 0.6: %.4f", n,
+			math.Sqrt(e), big, at, v[0], v[int(0.6*float64(n))])
 	}
 }
