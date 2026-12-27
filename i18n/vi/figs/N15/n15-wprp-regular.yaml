@@ -1,0 +1,7 @@
+# The labels of figs/N15/n15-wprp-regular.py in Vietnamese.
+'(a)~both axes are in the zero set': '(a)~cả hai trục nằm trong tập không điểm'
+'order 1': 'cấp 1'
+'order 2': 'cấp 2'
+'(b)~two directions at 0': '(b)~hai phương tại 0'
+alt:
+  n15-wprp-regular: "Hai hình có một trục z nằm ngang và một trục w thẳng đứng. Bên trái: cả hai trục được vẽ bằng nét đậm, vì chúng là tập không điểm của zw, và một mũi tên v đi từ 0 lên phía trên bên phải, giữa hai trục. Bên phải: một parabol nét đậm mở về bên phải. Mũi tên v bắt đầu trên parabol tại 0 và đi vào phía trong parabol, với chữ “cấp 1”, và mũi tên thẳng đứng nằm trên tiếp tuyến của parabol tại 0, với chữ “cấp 2”."

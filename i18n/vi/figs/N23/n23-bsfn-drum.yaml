@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-bsfn-drum.py in Vietnamese.
+alt:
+  n23-bsfn-drum: "Sáu đĩa trong hai hàng, mỗi đĩa có các đường nút nét đứt và hai sắc độ cho hai dấu. Dạng dao động (0, 1) không có đường nào, (1, 1) có một đường kính, (2, 1) có hai đường kính, (0, 2) có một đường tròn, (3, 1) có ba đường kính, và (1, 2) có một đường kính và một đường tròn. Các số ở dưới là 1, 1.593, 2.136, 2.295, 2.653 và 2.917."

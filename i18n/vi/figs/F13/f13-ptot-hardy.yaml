@@ -1,0 +1,4 @@
+# The labels of figs/F13/f13-ptot-hardy.py in Vietnamese.
+'limit': 'giới hạn'
+alt:
+  f13-ptot-hardy: "Mười hộp xếp thành một hàng, được nối bằng các mũi tên. Mỗi hộp có một mã ở trên và một số ở dưới. Các mã là omega bình phương, omega nhân 2, omega + 2, omega + 1, omega, 4, 3, 2, 1, 0. Các số là 1, 1, 1, 2, 3, 3, 4, 5, 6, 7. Các hộp có mã giới hạn, tức là hộp thứ nhất, thứ hai và thứ năm, được tô đậm, và các mũi tên đi ra từ những hộp ấy mang chữ giới hạn."

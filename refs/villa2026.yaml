@@ -1,0 +1,12 @@
+key: villa2026
+type: inproceedings
+authors: [Tullio Villa, Eleonora Vercesi, Janos Barta, Monaldo Mastrolilli]
+title: "The Integrality Gap of the Traveling Salesman Problem is 4/3 if the LP Solution Has at Most n + 6 Non-Zero Components"
+venue: "Integer Programming and Combinatorial Optimization (IPCO 2026)"
+publisher: Springer
+year: 2026
+pages: "128-143"
+doi: 10.1007/978-3-032-28691-8_9
+arxiv: "2507.07003"
+open: true
+note: "The conjecture 4/3 for solutions of the relaxation with at most n + 6 entries that are not 0."
