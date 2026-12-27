@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="269.2pt" height="168.64pt" viewBox="0 0 269.2 168.64">
-<!-- figure n24-plem-approach from figs/N24/n24-plem-approach.py, function approach; no label -->
-<metadata id="m3-figure">{"name": "n24-plem-approach", "source": "figs/N24/n24-plem-approach.py", "function": "approach", "labels": [], "sha256": "455f817c6d4e896508ab9e3405923d54cd0556e6f8a82246db5cc559ad7c94a2", "alt": "Two graphs over the position rho on a normal, from the outside on the left to the inside on the right. The real part rises slowly to minus 0.36, jumps to 0.72 at rho = 0 and falls slowly. The imaginary part goes through 0.56 without a jump, with a corner there. A hollow circle at 0.18 marks the mean of both limits of the real part."}</metadata>
+<!-- figure n24-plem-approach from figs/N24/n24-plem-approach.py, function approach; fig:plem-approach -->
+<metadata id="m3-figure">{"name": "n24-plem-approach", "source": "figs/N24/n24-plem-approach.py", "function": "approach", "labels": ["fig:plem-approach"], "sha256": "f7d31e5dd9f8c0bea7a720c73b03394ba229410c9c6954a9b4c31e6bcf0a9322", "alt": "Two graphs over the position rho on a normal, from the outside on the left to the inside on the right. The real part falls slowly to minus 0.36, jumps to 0.72 at rho = 0 and falls slowly. The imaginary part goes through 0.56 without a jump, with a corner there. A hollow circle at 0.18 marks the mean of both limits of the real part."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
