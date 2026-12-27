@@ -12,11 +12,13 @@ Let the target be an absolute error of about $10^{-14}$, in arithmetic with 53 b
 2. *Hankel's expansion.* By @prop:bsfn-hankel-bound the error after $\ell$ terms is at most $\sqrt{2/(\pi x)} \, |a_\ell(n)| \, x^{-\ell}$ if $\ell \ge n - \frac12$ and $\ell \ge 1$. The expansion is good if this is at most $10^{-14}$ for some $\ell$, and if $2^{-53}$ times each term before it is at most $10^{-14}$ too.
 3. *Recurrence downward.* We use it if neither of the two is good.
 
+The choice of the rule is in @fig:bsfn-regions.
+
 ::: figure fig:bsfn-regions {fig=n23-bsfn-regions width=0.85}
 The three methods for $J_n(x)$ with the target $10^{-14}$, computed by the rule of the text for $0 \le n \le 40$ and $0 < x \le 60$. Below the dashed line $n = x$ the recurrence upward would also do, if $J_0(x)$ and $J_1(x)$ are known.
 :::
 
-@fig:bsfn-regions shows the result. For $n = 0$ the series is good up to $x = 7.69$, and Hankel's expansion from $x = 14.40$ on. The second number grows about like $n^2$ for large $n$, because the terms with $k < n$ first become large and then cancel. In the program the test for Hankel's expansion runs together with the sum. Here `a` is $a_k(\nu) x^{-k}$, `c` is $\sqrt{2/(\pi x)}$, and `h` is the sum for $H_\nu^{(1)}$.
+For $n = 0$ the series is good up to $x = 7.69$, and Hankel's expansion from $x = 14.40$ on. The second number grows about like $n^2$ for large $n$, because the terms with $k < n$ first become large and then cancel. In the program the test for Hankel's expansion runs together with the sum. Here `a` is $a_k(\nu) x^{-k}$, `c` is $\sqrt{2/(\pi x)}$, and `h` is the sum for $H_\nu^{(1)}$.
 
 ```go file=examples/N23/bessel/bessel.go region=hankel
 a, h, big := 1.0, complex(1, 0), 1.0

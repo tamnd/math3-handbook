@@ -21,13 +21,13 @@ $$ W(I_\nu, K_\nu)(z) = - \frac1z , $$ {#eq:bsfn-modified-wronskian}
 and the two functions give all solutions. The recurrences are
 $$ I_{\nu-1} - I_{\nu+1} = \frac{2\nu}{z} I_\nu , \qquad I_{\nu-1} + I_{\nu+1} = 2 I_\nu' , $$
 $$ K_{\nu-1} - K_{\nu+1} = - \frac{2\nu}{z} K_\nu , \qquad K_{\nu-1} + K_{\nu+1} = - 2 K_\nu' . $$ {#eq:bsfn-modified-recurrence}
-The first line follows from the series. The second one follows from @eq:bsfn-k-definition, because $\sin (\nu \pm 1)\pi = -\sin \nu\pi$.
+The first line follows from the series. The second one follows from @eq:bsfn-k-definition, because $\sin (\nu \pm 1)\pi = -\sin \nu\pi$. @fig:bsfn-modified shows the functions for the orders 0 and 1.
 
 ::: figure fig:bsfn-modified {fig=n23-bsfn-modified width=0.8}
 The functions $I_0$, $I_1$ (solid) and $K_0$, $K_1$ (dashed) on $0 < x < 4$, cut off at the height 4. The first two grow like $e^x/\sqrt{2\pi x}$. The other two decrease from $\infty$ to 0 like $\sqrt{\pi/(2x)} \, e^{-x}$.
 :::
 
-@fig:bsfn-modified shows the functions for the orders 0 and 1. To use the results of @sec:bsfn-hankel we need the relation with $J_\nu$ and $H_\nu^{(1)}$. The product $iz$ has the argument $\operatorname{Arg} z + \frac\pi2$ if this is less than $\pi$. So for $-\pi < \operatorname{Arg} z < \frac\pi2$ we have $(iz/2)^{\pm\nu} = e^{\pm i\nu\pi/2} (z/2)^{\pm\nu}$, and by @eq:bsfn-hankel-quotient
+To use the results of @sec:bsfn-hankel we need the relation with $J_\nu$ and $H_\nu^{(1)}$. The product $iz$ has the argument $\operatorname{Arg} z + \frac\pi2$ if this is less than $\pi$. So for $-\pi < \operatorname{Arg} z < \frac\pi2$ we have $(iz/2)^{\pm\nu} = e^{\pm i\nu\pi/2} (z/2)^{\pm\nu}$, and by @eq:bsfn-hankel-quotient
 $$ I_\nu(z) = e^{-i\nu\pi/2} J_\nu(iz) , \qquad K_\nu(z) = \frac{\pi i}{2} \, e^{i\nu\pi/2} H_\nu^{(1)}(iz) \qquad \big( {-\pi} < \operatorname{Arg} z < \tfrac\pi2 \big) . $$ {#eq:bsfn-modified-turn}
 For the other $z$ use $\overline{K_\nu(z)} = K_{\bar\nu}(\bar z)$ and the same for $I_\nu$.
 
