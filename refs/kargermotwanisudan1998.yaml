@@ -1,0 +1,12 @@
+key: kargermotwanisudan1998
+type: article
+authors: [David Karger, Rajeev Motwani, Madhu Sudan]
+title: "Approximate graph coloring by semidefinite programming"
+journal: Journal of the ACM
+volume: 45
+number: 2
+year: 1998
+pages: 246-265
+doi: 10.1145/274787.274791
+open: false
+note: "Defines vector colorings and colors 3-colorable graphs with few colors by random hyperplanes and random projections."

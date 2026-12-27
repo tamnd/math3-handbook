@@ -1,0 +1,5 @@
+title: O-minimal structures and cell decomposition
+budget: 39
+concepts: [o-minimal-structure, definable-choice, monotonicity-theorem, o-minimal-cell, cell-decomposition, definably-connected-set, o-minimal-dimension, euler-characteristic-of-definable-set]
+figures: [f8-omin-opening, f8-omin-definition, f8-omin-choice, f8-omin-monotonicity, f8-omin-cells, f8-omin-circle, f8-omin-cubic, f8-omin-fibers, f8-omin-euler]
+sources: [vandendries1984, vandendries1986, pillaysteinhorn1986, knightpillaysteinhorn1986, vandendries1998, vandendries1998b, coste2026, marker2002, gabrielov1968, vandendriesmacintyremarker1994, wilkie1996, miller1994, pilawilkie2006, bhardwajvandendries2022, pila2011, laskowski1992, collins1975, basupollackroy2006, bochnakcosteroy1998, macintyrewilkie1996, openai2026j, sutherland2026schanuel, hieronymiwalsberg2026, dembner2026, chernikovkaplanpadgett2026]

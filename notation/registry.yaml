@@ -554,6 +554,8 @@ symbols:
         meaning: 'the null space of an integral operator K, as N(K)'
       - scope: F13
         meaning: 'the norm of a code alpha, the number of its signs omega, as N(\alpha)'
+      - scope: F8/13-o-minimality
+        meaning: 'the number of the rational points of X with height at most T, as N(X, T)'
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -902,6 +904,8 @@ symbols:
         concept: symm-equation
       - scope: C7/10-lp-rounding
         meaning: 'the value of the linear program that belongs to a problem'
+      - scope: C7/11-semidefinite
+        meaning: 'the weighted Laplacian of a graph'
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -2879,6 +2883,9 @@ symbols:
         meaning: 'the functions on G in the theorem of Borel and Weil, with f(gt) = e^{-\lambda}(t)f(g) and Zf = 0 for the root vectors Z of the negative roots, as \Gamma(\lambda)'
       - scope: N23/01-gamma-and-beta
         meaning: 'the upper incomplete gamma function, the integral of e^{-t} t^{a-1} over (x, \infty), as \Gamma(a, x)'
+      - scope: F8/13-o-minimality
+        meaning: 'the graph of the function f, as \Gamma(f)'
+        concept: graph-of-function
   # D1 Discrete Mathematics, Chapter 1
   - latex: '[n]'
     meaning: the set {1, 2, ..., n} of the first n positive integers
@@ -3577,6 +3584,9 @@ symbols:
       - scope: G16/09-holomorphic-curves
         meaning: 'the energy of a map u of a Riemann surface, half the integral of |du|^2, as E(u)'
         concept: pseudoholomorphic-curve
+      - scope: F8/13-o-minimality
+        meaning: 'the Euler characteristic of the definable set X, as E(X)'
+        concept: euler-characteristic-of-definable-set
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -7418,6 +7428,8 @@ symbols:
         meaning: the degree of vertex i of a weighted graph, the sum of the weights at i
       - scope: A10
         meaning: 'the differential C_i -> C_(i-1) of a chain complex'
+      - scope: C7/11-semidefinite
+        meaning: 'the weighted degree of the vertex i'
   - latex: 'f_i'
     meaning: the superdiagonal entry b_(i,i+1) of an upper bidiagonal matrix B
     concept: bidiagonal-matrix
@@ -12125,6 +12137,8 @@ symbols:
       - scope: N15/07-weierstrass-preparation
         meaning: 'a Weierstrass polynomial in the last variable z_n'
         concept: weierstrass-polynomial
+      - scope: C7/11-semidefinite
+        meaning: 'the sum of all weights of a graph'
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -13599,6 +13613,8 @@ symbols:
       - scope: N24/08-riemann-hilbert
         meaning: 'the right side of a Riemann-Hilbert problem \Phi^+ = G\Phi^- + g'
         concept: riemann-hilbert-problem
+      - scope: C7/11-semidefinite
+        meaning: 'a vector with independent standard normal entries'
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx
@@ -19272,6 +19288,9 @@ symbols:
     meaning: 'the atomic diagram of a structure'
     concept: atomic-diagram
     volume: F8
+    local:
+      - scope: C7/11-semidefinite
+        meaning: 'the matrix with the entries of a vector on the diagonal and zeros outside, as \operatorname{Diag}(y)'
   - latex: '\operatorname{Diag}_{\mathrm{el}}(.)'
     meaning: 'the elementary diagram of a structure'
     concept: elementary-diagram
@@ -19877,6 +19896,8 @@ symbols:
     local:
       - scope: A9/08-weyl-group
         meaning: 'the simple reflection of the simple root \alpha_i'
+      - scope: C7/11-semidefinite
+        meaning: 'the weighted sum of the vectors of the neighbors of the vertex i'
   - latex: 'M_\Delta'
     meaning: 'the symplectic toric manifold that Delzant constructs from the polytope \Delta'
     concept: symplectic-toric-manifold
@@ -20103,3 +20124,30 @@ symbols:
     meaning: 'the connected component of a definable group G, the least definable subgroup of finite index'
     concept: connected-component-of-definable-group
     volume: F8
+  # F8 Model Theory, Chapter 13
+  - latex: '\mathbb{R}_{\mathrm{an}}'
+    meaning: 'the field \mathbb{R} with all restricted analytic functions'
+    volume: F8
+  - latex: '\mathbb{R}_{\mathrm{exp}}'
+    meaning: 'the field \mathbb{R} with the exponential function'
+    volume: F8
+  - latex: 'X^{\mathrm{alg}}'
+    meaning: 'the algebraic part of X, the union of all infinite connected semialgebraic subsets of X'
+    volume: F8
+  # C7 Combinatorial Optimization, Chapter 11
+  - latex: '\alpha_{\mathrm{GW}}'
+    meaning: 'the constant of Goemans and Williamson, the smallest quotient of the probability that a random plane separates an edge and the number that the program counts'
+    concept: random-hyperplane-rounding
+    volume: C7
+  - latex: '\operatorname{sdp}(.)'
+    meaning: 'the value of the vector program for the largest cut of a graph with weights, as \operatorname{sdp}(G, w)'
+    concept: vector-program
+    volume: C7
+  - latex: 'w_{ij}'
+    meaning: 'the weight of the edge ij of a graph'
+    concept: vector-program
+    volume: C7
+  - latex: '\theta^*'
+    meaning: 'the angle at which the quotient of Goemans and Williamson is smallest, about 133.56 degrees'
+    concept: random-hyperplane-rounding
+    volume: C7
