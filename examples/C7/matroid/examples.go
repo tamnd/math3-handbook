@@ -70,7 +70,7 @@ func Random(n, m int, rng *rand.Rand) (Graphic, []int) {
 type Cost struct {
 	N, M, Graphs          int
 	Size, Rounds, Longest int // sizes of the solutions, searches, and the largest number of elements of a path
-	Asked, Bound          int // questions to both matroids, and the bound 2 (r+1)^2 |E|
+	Asked                 int // questions to both matroids; the theorem allows (r+1)(r+2)|E| for each graph
 }
 
 // Measure runs the algorithm on random graphs.
@@ -84,7 +84,6 @@ func Measure(n, m, graphs int, seed uint64) Cost {
 		c.Size += len(I)
 		c.Rounds += len(rounds)
 		c.Asked += m1.Asked + m2.Asked
-		c.Bound += 2 * (len(I) + 1) * (len(I) + 1) * m
 		for _, r := range rounds {
 			c.Longest = max(c.Longest, len(r.Path))
 		}
