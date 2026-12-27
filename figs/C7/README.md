@@ -50,6 +50,15 @@ Written by `mhb figs --index --volume C7`; do not edit. Each picture is drawn fr
 | <img src="c7-spst-opening.svg" width="220" alt="c7-spst-opening"><br>c7-spst-opening | [c7-spst-opening.py `opening`](c7-spst-opening.py#L61) | fig:spst-opening | [C7-combinatorial-optimization/03-paths-trees/index.md:7](../../content/C7-combinatorial-optimization/03-paths-trees/index.md#L7) |
 | <img src="c7-spst-potential.svg" width="220" alt="c7-spst-potential"><br>c7-spst-potential | [c7-spst-potential.py `potential`](c7-spst-potential.py#L31) | fig:spst-potential | [C7-combinatorial-optimization/03-paths-trees/02-spst-potentials.md:63](../../content/C7-combinatorial-optimization/03-paths-trees/02-spst-potentials.md#L63) |
 | <img src="c7-spst-tree-dual.svg" width="220" alt="c7-spst-tree-dual"><br>c7-spst-tree-dual | [c7-spst-tree-dual.py `tree_dual`](c7-spst-tree-dual.py#L56) | fig:spst-tree-dual | [C7-combinatorial-optimization/03-paths-trees/05-spst-tree-polytope.md:58](../../content/C7-combinatorial-optimization/03-paths-trees/05-spst-tree-polytope.md#L58) |
+| <img src="c7-tuni-cover.svg" width="220" alt="c7-tuni-cover"><br>c7-tuni-cover | [c7-tuni-cover.py `cover`](c7-tuni-cover.py#L48) |  |  |
+| <img src="c7-tuni-hull.svg" width="220" alt="c7-tuni-hull"><br>c7-tuni-hull | [c7-tuni-hull.py `hull`](c7-tuni-hull.py#L37) |  |  |
+| <img src="c7-tuni-lagrange.svg" width="220" alt="c7-tuni-lagrange"><br>c7-tuni-lagrange | [c7-tuni-lagrange.py `lagrange`](c7-tuni-lagrange.py#L50) |  |  |
+| <img src="c7-tuni-minors.svg" width="220" alt="c7-tuni-minors"><br>c7-tuni-minors | [c7-tuni-minors.py `minors`](c7-tuni-minors.py#L29) |  |  |
+| <img src="c7-tuni-network.svg" width="220" alt="c7-tuni-network"><br>c7-tuni-network | [c7-tuni-network.py `network`](c7-tuni-network.py#L33) |  |  |
+| <img src="c7-tuni-opening.svg" width="220" alt="c7-tuni-opening"><br>c7-tuni-opening | [c7-tuni-opening.py `opening`](c7-tuni-opening.py#L34) |  |  |
+| <img src="c7-tuni-rounding.svg" width="220" alt="c7-tuni-rounding"><br>c7-tuni-rounding | [c7-tuni-rounding.py `rounding`](c7-tuni-rounding.py#L26) |  |  |
+| <img src="c7-tuni-tree.svg" width="220" alt="c7-tuni-tree"><br>c7-tuni-tree | [c7-tuni-tree.py `tree`](c7-tuni-tree.py#L95) |  |  |
+| <img src="c7-tuni-two-colors.svg" width="220" alt="c7-tuni-two-colors"><br>c7-tuni-two-colors | [c7-tuni-two-colors.py `two_colors`](c7-tuni-two-colors.py#L18) |  |  |
 | <img src="c7-wmat-dual-change.svg" width="220" alt="c7-wmat-dual-change"><br>c7-wmat-dual-change | [c7-wmat-dual-change.py `change`](c7-wmat-dual-change.py#L29) | fig:wmat-dual-change | [C7-combinatorial-optimization/05-weighted-matchings/05-wmat-blossom.md:27](../../content/C7-combinatorial-optimization/05-weighted-matchings/05-wmat-blossom.md#L27) |
 | <img src="c7-wmat-expand.svg" width="220" alt="c7-wmat-expand"><br>c7-wmat-expand | [c7-wmat-expand.py `expand`](c7-wmat-expand.py#L37) | fig:wmat-expand | [C7-combinatorial-optimization/05-weighted-matchings/05-wmat-blossom.md:57](../../content/C7-combinatorial-optimization/05-weighted-matchings/05-wmat-blossom.md#L57) |
 | <img src="c7-wmat-hungarian.svg" width="220" alt="c7-wmat-hungarian"><br>c7-wmat-hungarian | [c7-wmat-hungarian.py `phase`](c7-wmat-hungarian.py#L61) | fig:wmat-hungarian | [C7-combinatorial-optimization/05-weighted-matchings/02-wmat-hungarian.md:36](../../content/C7-combinatorial-optimization/05-weighted-matchings/02-wmat-hungarian.md#L36) |
@@ -62,4 +71,12 @@ Written by `mhb figs --index --volume C7`; do not edit. Each picture is drawn fr
 
 ## Figures no text uses
 
-None.
+- c7-tuni-cover
+- c7-tuni-hull
+- c7-tuni-lagrange
+- c7-tuni-minors
+- c7-tuni-network
+- c7-tuni-opening
+- c7-tuni-rounding
+- c7-tuni-tree
+- c7-tuni-two-colors
