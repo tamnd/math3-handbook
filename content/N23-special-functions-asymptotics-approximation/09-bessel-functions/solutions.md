@@ -68,7 +68,7 @@ title: Solutions
 ::: solution exr:bsfn-three-halves
 1. The second formula of @eq:bsfn-derivative with $\nu = \frac12$ is $J_{3/2} = \frac{1}{2z} J_{1/2} - J_{1/2}'$. By @rem:bsfn-second it holds for $Y$ too. With @eq:bsfn-half
 $$ J_{3/2}(z) = \sqrt{\frac{2}{\pi z}} \, \Big( \frac{\sin z}{z} - \cos z \Big) , \qquad Y_{3/2}(z) = - \sqrt{\frac{2}{\pi z}} \, \Big( \frac{\cos z}{z} + \sin z \Big) . $$
-For the check write $J_{3/2} = f p$ and $Y_{3/2} = f q$ with $f = \sqrt{2/(\pi z)}$. Then $W = f^2 (p q' - p' q)$. Here $p' = \frac{\cos z}{z} - \frac{\sin z}{z^2} + \sin z$ and $q' = \frac{\sin z}{z} + \frac{\cos z}{z^2} - \cos z$. All terms with $\frac1z$ and $\frac{1}{z^2}$ cancel in $p q' - p' q$, and 1 remains. So $W = \frac{2}{\pi z}$.
+For the check write $J_{3/2} = f p$ and $Y_{3/2} = f q$ with $f = \sqrt{2/(\pi z)}$. Then $W = f^2 (p q' - p' q)$. Here $p' = \frac{\cos z}{z} - \frac{\sin z}{z^2} + \sin z$ and $q' = \frac{\sin z}{z} + \frac{\cos z}{z^2} - \cos z$. All terms with $\frac1z$, $\frac{1}{z^2}$ and $\frac{1}{z^3}$ cancel in $p q' - p' q$, and 1 remains. So $W = \frac{2}{\pi z}$.
 2. For $\nu = \frac32$ we have $\beta = (k + \frac12) \pi$ and $\frac{4\nu^2 - 1}{8} = 1$. So the two terms are $\beta - \frac1\beta$. For $k = 1$ this is $4.712389 - 0.212207 = 4.500182$, with the error $6.8 \cdot 10^{-3}$. For $k = 2$ it is $7.853982 - 0.127324 = 7.726658$, with the error $1.4 \cdot 10^{-3}$. The errors are the approximation minus the zero.
 :::
 

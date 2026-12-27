@@ -34,7 +34,7 @@ XS = [j / 200 for j in range(201)]
 assert [round(max(abs(part(n, r) - 1 + r * r) for r in XS), 3) for n in (1, 2, 3)] == [0.108, 0.032, 0.014]
 
 ALT = ("Left: a thick parabola from the height 1 at r = 0 to 0 at r = 1. The dashed curve starts higher, at 1.11, and lies "
-       "below the parabola for r above 0.4. The dotted curve is close to the parabola. Right: three waves that get lower from "
+       "below the parabola for r above 0.48. The dotted curve is close to the parabola. Right: three waves that get lower from "
        "one term to three terms. They start at 0.108, minus 0.032 and 0.014, and all of them end at 0.")
 
 

@@ -23,8 +23,8 @@ for _x in (0.5, 1.0, 3.0):
     assert abs(i(0, _x) * k(1, _x) + i(1, _x) * k(0, _x) - 1 / _x) < 1e-10
 assert abs(k(0, 2) - 0.1138938727) < 1e-9 and abs(i(0, 1) - 1.2660658778) < 1e-9
 
-ALT = ("Two solid curves rise to the right: I_0 starts at 1 and I_1 at 0, and both leave the picture at the top near 2.7 and "
-       "2.9. Two dashed curves come from the top near the left edge and fall towards the axis: K_1 is above K_0.")
+ALT = ("Two solid curves rise to the right: I_0 starts at 1 and I_1 at 0, and both leave the picture at the top near 2.75 "
+       "and 3.0. Two dashed curves come from the top near the left edge and fall towards the axis: K_1 is above K_0.")
 
 
 @figure("n23-bsfn-modified", size=(FULL * 0.75, 2.6), aspect="auto", alt=ALT)

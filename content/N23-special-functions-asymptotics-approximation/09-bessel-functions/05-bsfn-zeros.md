@@ -52,7 +52,7 @@ $$ x = \beta_{\nu,k} = \Big( k + \frac\nu2 - \frac14 \Big) \pi . $$ {#eq:bsfn-be
 So there is a zero of $J_\nu$ near $\beta_{\nu,k}$ for large $k$. But is it number $k$? The asymptotic formula sees only large $x$, and it does not know how many zeros there are before. We need a count, and we get it by a deformation: we move $\nu$ to the value $\frac12$, where all zeros are known. @fig:bsfn-zeros shows the zeros as functions of $\nu$.
 
 ::: figure fig:bsfn-zeros {fig=n23-bsfn-zeros width=0.85}
-The first four zeros $j_{\nu,k}$ as functions of $\nu$ on $-1 < \nu \le 5$. All of them increase. As $\nu \to -1$ the first one goes to 0, and the others go to $j_{1,1}, j_{1,2}, j_{1,3}$. The dots are the zeros at $\nu = -\frac12$, which are $(k - \frac12)\pi$, and at $\nu = \frac12$, which are $k\pi$.
+The first four zeros $j_{\nu,k}$ as functions of $\nu$ on $-1 < \nu \le 5$. All of them increase. For $\nu > 0$ this is @prop:bsfn-zero-derivative, and for the rest see [@watson1922, Section 15.6]. As $\nu \to -1$ the first one goes to 0, and the others go to $j_{1,1}, j_{1,2}, j_{1,3}$. The dots are the zeros at $\nu = -\frac12$, which are $(k - \frac12)\pi$, and at $\nu = \frac12$, which are $k\pi$.
 :::
 
 ::: theorem thm:bsfn-mcmahon (McMahon's expansion) {lean="none: Mathlib has no theorem on the zeros of Complex.besselJ"}
@@ -87,7 +87,7 @@ For $\nu = 0$ we have $\beta = (k - \frac14)\pi$, and the first two terms are $\
 | 1 | 2.4048256 | 2.4092461 | $4.4 \cdot 10^{-3}$ |
 | 2 | 5.5200781 | 5.5205236 | $4.5 \cdot 10^{-4}$ |
 | 3 | 8.6537279 | 8.6538484 | $1.2 \cdot 10^{-4}$ |
-| 1000 | 3140.8072952251 | 3140.8072952251 | $2.5 \cdot 10^{-12}$ |
+| 1000 | 3140.8072952251 | 3140.8072952251 | $2.6 \cdot 10^{-12}$ |
 
 The error is the approximation minus the zero. This answers the question of @sec:bsfn-opening: for $j_{0,1000}$ no list of zeros is needed, and two terms give 14 correct digits.
 :::

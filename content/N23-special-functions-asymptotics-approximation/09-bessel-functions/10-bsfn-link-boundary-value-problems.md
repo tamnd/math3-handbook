@@ -8,7 +8,7 @@ In @sec:bsfn-opening we took the modes of the drum from N4. Here is the way from
 
 A membrane over the unit disc $B$ moves by $u_{tt} = \Delta u$ with $u = 0$ on the rim, in units where the speed is 1. [[separation-of-variables-pde|Separation of variables]] looks for solutions $u = R(r) \, \Theta(\theta) \, T(t)$. The three factors then have equations of their own:
 $$ T'' = -\lambda T , \qquad \Theta'' = -n^2 \, \Theta , \qquad r^2 R'' + r R' + (\lambda r^2 - n^2) R = 0 . $$
-The period $2\pi$ makes $n$ an integer. A solution $R$ that is bounded at 0 is a multiple of $J_n(\sqrt\lambda \, r)$, and the rim gives $\sqrt\lambda = j_{n,k}$ (@sec:psv-disc). @thm:psv-disc proves that the modes are complete with the spectral theorem for a compact operator. Our @thm:bsfn-complete gives the same result by complex analysis, and it holds for all orders $\nu > -1$. The ball in space needs orders that are not integers.
+The period $2\pi$ makes $n$ an integer. Only $\lambda > 0$ is possible, as the proof of @thm:psv-disc shows. A solution $R$ that is bounded at 0 is a multiple of $J_n(\sqrt\lambda \, r)$, and the rim gives $\sqrt\lambda = j_{n,k}$ (@sec:psv-disc). @thm:psv-disc proves that the modes are complete with the spectral theorem for a compact operator. Our @thm:bsfn-complete gives the same result by complex analysis, and it holds for all orders $\nu > -1$. The ball in space needs orders that are not integers.
 
 Let now $B$ be the unit ball in $\mathbb{R}^3$ and $S$ its boundary. In place of $\cos n\theta$ and $\sin n\theta$ we take a [[spherical-harmonic|spherical harmonic]] $Y$ of degree $l$. As a function that is constant on rays it satisfies $-\Delta Y = \frac{l(l+1)}{r^2} Y$ (@prop:psv-dimension). So for $u = R(r) \, Y$ the equation $-\Delta u = \lambda u$ becomes
 $$ r^2 R'' + 2r R' + \big( \lambda r^2 - l(l + 1) \big) R = 0 . $$
@@ -29,7 +29,7 @@ So the tones of a ball with $u = 0$ on the boundary are the zeros of the functio
 | 2 | $j_{5/2,1} = 5.76346$ | 5 | $1.83457$ |
 | 0 | $j_{1/2,2} = 2\pi = 6.28319$ | 1 | $2$ |
 
-The tones with $l = 0$ are in the ratio $1 : 2 : 3 : \cdots$, as for a string. The reason is that $r u$ solves the equation of the string if $u$ depends only on $r$ and $t$. For the drum no such change of the function exists, and @ex:psv-drum shows what follows for the ear.
+The tones with $l = 0$ are in the ratio $1 : 2 : 3 : \cdots$, as for a string. The reason is that $r u$ solves the equation of the string if $u$ depends only on $r$ and $t$. For the drum the tones are not in such a ratio, and @ex:psv-drum shows what follows for the ear.
 
 Nothing later depends on this section.
 

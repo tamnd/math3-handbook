@@ -79,7 +79,7 @@ The second part of @eq:bsfn-i-two-parts is invisible for $x > 0$. But if $x$ tur
 ::: remark rem:bsfn-k-bound (A bound for $K_\nu$)
 For $\operatorname{Re} \nu > -\frac12$ and $x > 0$, @eq:bsfn-hankel-integral at $ix$ is
 $$ K_\nu(x) = \sqrt{\frac{\pi}{2x}} \, \frac{e^{-x}}{\Gamma(\nu + \frac12)} \int_0^\infty e^{-u} u^{\nu - 1/2} \Big( 1 + \frac{u}{2x} \Big)^{\nu - 1/2} du . $$
-Now the proof of @prop:bsfn-hankel-bound applies word for word. For real $\nu$ and $\ell \ge \max(1, |\nu| - \frac12)$ the error in the bracket of @eq:bsfn-k-expansion at $x$ is at most $|a_\ell(\nu)| x^{-\ell}$. For example, $K_0(2) = 0.113894$. The first term is $0.119938$, and two terms give $0.112441$. The error of the bracket is then $0.0121$, and the bound is $\frac{9}{512} = 0.0176$.
+Now the proof of @prop:bsfn-hankel-bound applies word for word. For real $\nu$ and $\ell \ge \max(1, |\nu| - \frac12)$ the error in the bracket of @eq:bsfn-k-expansion at $x$ is at most $|a_\ell(\nu)| x^{-\ell}$. For example, $K_0(2) = 0.113894$. The first term is $0.119938$, and two terms give $0.112442$. The error of the bracket is then $0.0121$, and the bound is $\frac{9}{512} = 0.0176$.
 :::
 
 ## The Airy function

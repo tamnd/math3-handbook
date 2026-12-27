@@ -33,7 +33,7 @@ assert abs(10 ** lg(5.13562230184) - 0.0174978628) < 1e-9 and abs(10 ** lg(8.417
 
 ALT = ("A curve that starts at the height 1 for x = 0 and goes down in arches. Between the arches it goes down to the bottom "
        "of the picture at six dashed vertical lines, near 3.83, 7.02, 10.17, 13.32, 16.47 and 19.62. The tops of the arches "
-       "are lower and lower, from 0.0175 to about 0.0002.")
+       "are lower and lower, from 0.0175 to about 0.0004.")
 
 
 @figure("n23-bsfn-star", size=(FULL * 0.9, 2.6), aspect="auto", alt=ALT)

@@ -26,7 +26,7 @@ assert all(abs(two(3 + 0.05 * j) - j0(3 + 0.05 * j)) < 0.003 for j in range(141)
 
 ALT = ("Three curves for x from 0 to 7. The solid one starts at the height 1, crosses the axis near 2.4 and 5.5 and gets "
        "smaller. The dashed one comes from above the picture at the left edge, crosses the solid one and lies a little below it "
-       "up to about 3. The dotted one comes from below the picture at the left edge and lies on the solid one from about 3 on.")
+       "up to about 4. The dotted one comes up steeply at the left edge and lies on the solid one from about 3 on.")
 
 
 @figure("n23-bsfn-hankel", size=(FULL * 0.85, 2.8), aspect="auto", alt=ALT)

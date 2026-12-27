@@ -88,7 +88,7 @@ Left: $J_0$ (thick) and $J_1$ on $0 \le x \le 15$. Right: $Y_0$ (thick) and $Y_1
 1. $Y_\nu$ satisfies @eq:bsfn-derivative and @eq:bsfn-three-term, with $Y$ in place of $J$ everywhere. For the proof take $\nu$ that is no integer. Then $\sin (\nu \pm 1)\pi = -\sin \nu\pi$ and $\cos (\nu \pm 1)\pi = -\cos \nu\pi$. The definition gives
 $$ Y_{\nu \pm 1} = \frac{J_{\nu \pm 1} \cos \nu\pi + J_{-\nu \mp 1}}{\sin \nu\pi} . $$
 Now @eq:bsfn-three-term for $J_\nu$ and for $J_{-\nu}$ gives both relations for $Y_\nu$. The sum and the difference of the two relations give @eq:bsfn-derivative. For an integer take the limit.
-2. For $\nu > 0$ we have $Y_\nu(x) \sim -\frac{\Gamma(\nu)}{\pi} \big( \frac2x \big)^\nu$ as $x \to 0+$. If $\nu$ is no integer, this comes from the term $-J_{-\nu}/\sin \nu\pi$ of @eq:bsfn-second and the reflection formula. For $\nu = 1$ it comes from $Y_1 = -Y_0'$ and @eq:bsfn-y0. For $\nu = n + 1$ it follows by induction from $Y_{n+1} = \frac{2n}{x} Y_n - Y_{n-1}$, because the first term on the right is larger by a factor of the order $x^{-2}$.
+2. For $\nu > 0$ we have $Y_\nu(x) \sim -\frac{\Gamma(\nu)}{\pi} \big( \frac2x \big)^\nu$ as $x \to 0+$. If $\nu$ is no integer, this comes from the term $-J_{-\nu}/\sin \nu\pi$ of @eq:bsfn-second and the reflection formula. For $\nu = 1$ it comes from $Y_1 = -Y_0'$ and @eq:bsfn-y0. For $\nu = n + 1$ it follows by induction from $Y_{n+1} = \frac{2n}{x} Y_n - Y_{n-1}$, because $Y_{n-1}$ is small compared with the first term on the right as $x \to 0+$.
 3. For $\nu = \frac12$ the cosine in @eq:bsfn-second is 0, so $Y_{1/2} = -J_{-1/2}$. With @prop:frob-bessel-half
 $$ J_{1/2}(z) = \sqrt{\frac{2}{\pi z}} \, \sin z , \qquad Y_{1/2}(z) = - \sqrt{\frac{2}{\pi z}} \, \cos z . $$ {#eq:bsfn-half}
 :::
