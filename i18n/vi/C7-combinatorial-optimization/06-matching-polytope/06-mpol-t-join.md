@@ -52,7 +52,7 @@ Với khẳng định cuối cùng, $cx \ge cp$ vì $c \ge 0$, và $cp$ là mộ
 Cho $G = K_4$, $T = V$, và cho mỗi cạnh có chi phí 1. Điểm có $x_e = \frac13$ nằm trong tập đa diện này: các $T$-lát cắt chỉ là bốn hình sao, với giá trị 1. Nó có chi phí 2. Vậy có một $T$-nối có nhiều nhất hai cạnh, và một cặp ghép hoàn hảo là một tập như thế. Để có một cận dưới, hãy cho mỗi hình sao trong bốn hình sao trọng số $\frac12$. Mỗi cạnh nằm trong hai hình sao, nên nó nhận tổng trọng số 1. Mỗi $T$-nối gặp mỗi hình sao, nên nó có ít nhất $4 \cdot \frac12 = 2$ cạnh.
 :::
 
-Câu cuối cùng của định lý là dạng mà Chương 12 dùng. Ở đó, một nửa của một điểm $x$ từ một bài toán nới lỏng của bài toán người bán hàng thỏa hệ này. Vậy có một $T$-nối có chi phí nhiều nhất là $\frac12 cx$, và không ai phải viết ra tổ hợp lồi.
+Câu cuối cùng của định lý là dạng mà Chương 12 dùng. Ở đó, một nửa của một điểm $x$ từ một bài toán nới lỏng của bài toán người du lịch thỏa hệ này. Vậy có một $T$-nối có chi phí nhiều nhất là $\frac12 cx$, và không ai phải viết ra tổ hợp lồi.
 
 ::: pitfall pit:mpol-join-hull (Hai tập đa diện)
 Tập đa diện $T$-nối không phải là bao lồi của các $T$-nối. Nó còn chứa mọi điểm lớn hơn. Với $c \ge 0$, giá trị nhỏ nhất là như nhau. Nếu có một $c_e$ âm và tập đa diện này khác rỗng, thì trên tập này $cx$ không có cận dưới, nhưng một $T$-nối rẻ nhất vẫn tồn tại. Mục 5.8 cho biết trước hết phải làm thế nào để bỏ các chi phí âm.

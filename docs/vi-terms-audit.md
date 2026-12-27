@@ -6357,7 +6357,33 @@ Words from the pages of Chapter 11, for the later chapters:
 | triangle inequalities; postulate of Bertrand | bất đẳng thức tam giác; định đề Bertrand |
 | Petersen, Grötzsch, Clebsch graph | đồ thị Petersen, Grötzsch, Clebsch |
 
-Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt; 5 Cặp ghép và thuật toán Edmonds; 6 Đa diện cặp ghép; 7 Tính unimodular hoàn toàn và các bài toán quy hoạch nguyên; 8 Tối ưu hóa trên matroid và giao của hai matroid; 9 Hàm dưới môđun; 10 Làm tròn nghiệm quy hoạch tuyến tính và phương pháp gốc-đối ngẫu; 11 Quy hoạch nửa xác định và thuật toán Goemans-Williamson.
+Words from the pages of Chapter 12:
+
+| English | Vietnamese |
+|---|---|
+| round trip; trip; tour; closed walk; walk | chuyến đi vòng; chuyến đi; lộ trình; hành trình khép kín; hành trình |
+| Euler circuit; Euler walk from s to t | chu trình Euler (always with "Euler"); đường đi Euler từ s đến t |
+| shortcut; doubled tree; star with a rim | lối tắt; cây được nhân đôi; hình sao có vành |
+| nearest neighbor rule; nearest insertion | quy tắc láng giềng gần nhất; quy tắc chèn gần nhất |
+| disk; ring; moat | hình tròn; vành; hào, cái hào |
+| subtour polytope; degree equations; cut inequality | đa diện lộ trình con; các phương trình bậc; bất đẳng thức lát cắt |
+| prism; (a graph) stretched; zigzag path; strip (of trees) | hình lăng trụ; kéo dài; đường đi zíc zắc; dải các cây |
+| special town, special vertex; popular; price of a town | thị trấn đặc biệt, đỉnh đặc biệt; được chuộng; giá của thị trấn |
+| ascent (with one-trees); to climb; step length | phép leo; leo lên; độ dài bước |
+| 4/3 conjecture; bridge | Giả thuyết 4/3; cây cầu |
+| wrong (town, parity); to repair | sai, có tính chẵn lẻ sai; sửa |
+| costs with a direction; one-way road | chi phí có chiều; đường một chiều |
+| cycle cover; round (of the method) | phủ chu trình; vòng |
+| gain (below 3/2) | phần lợi |
+| claim (in a preprint); preprint; refereed; without a referee | tuyên bố; bản thảo; đã qua bình duyệt; chưa qua người phản biện |
+| node; to close a node; best tour so far | nút; đóng một nút; lộ trình đang có |
+| changes of two pairs | các thay đổi hai cặp |
+| comb; handle; tooth | cái lược; cán; răng |
+| depth-first search; back edge; upper end | phép tìm kiếm theo chiều sâu; cạnh ngược; đầu trên |
+| crossing (of two segments); piece of a line; double piece | chỗ cắt nhau; đoạn; đoạn kép |
+| pseudometric space; sublist | không gian giả mêtric; danh sách con |
+
+Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt; 5 Cặp ghép và thuật toán Edmonds; 6 Đa diện cặp ghép; 7 Tính unimodular hoàn toàn và các bài toán quy hoạch nguyên; 8 Tối ưu hóa trên matroid và giao của hai matroid; 9 Hàm dưới môđun; 10 Làm tròn nghiệm quy hoạch tuyến tính và phương pháp gốc-đối ngẫu; 11 Quy hoạch nửa xác định và thuật toán Goemans-Williamson; 12 Bài toán người du lịch.
 
 Terms that the plan homes, by chapter:
 
