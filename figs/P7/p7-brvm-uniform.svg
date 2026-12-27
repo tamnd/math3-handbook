@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.15pt" height="133.23pt" viewBox="0 0 372.15 133.23">
-<!-- figure p7-brvm-uniform from figs/P7/p7-brvm-uniform.py, function uniform; no label -->
-<metadata id="m3-figure">{"name": "p7-brvm-uniform", "source": "figs/P7/p7-brvm-uniform.py", "function": "uniform", "labels": [], "sha256": "b1f10ae5be46f9eabe04fa48192facaa94f037924225dadb331ec570af91c3ea", "alt": "Two panels with three falling curves on the range from 0 to 5. The solid and the dashed curve start at 1.11 and nearly agree. The dotted curve of the gamma prior starts lower. (a) For n = 10 it is nearly flat at first and much higher on the right. (b) For n = 100 it is near the others."}</metadata>
+<!-- figure p7-brvm-uniform from figs/P7/p7-brvm-uniform.py, function uniform; fig:brvm-uniform -->
+<metadata id="m3-figure">{"name": "p7-brvm-uniform", "source": "figs/P7/p7-brvm-uniform.py", "function": "uniform", "labels": ["fig:brvm-uniform"], "sha256": "76134550246fcc98ad2c96bb5f75cd10ce91ed5db78d40b5fc8198500cb650ae", "alt": "Two panels with three falling curves on the range from 0 to 5. The solid and the dashed curve start at 1.11 and nearly agree. The dotted curve of the gamma prior starts lower. (a) For n = 10 it is nearly flat at first and much higher on the right. (b) For n = 100 it is near the others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
