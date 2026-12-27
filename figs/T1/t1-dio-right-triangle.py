@@ -29,4 +29,4 @@ def plot(c):
         c.label((x + a / 2, 0), la, pos="below", size="scriptsize")
         c.label((x, b / 2), lb, pos="left", size="scriptsize")
         c.label((x + a / 2, b / 2), lc, pos="above right", size="scriptsize")
-        c.label((x + a / 4, b / 4), f"{n}", pos="center", size="scriptsize", color="accent")
+        c.label((x + a / 4, b / 4), f"{n}", pos="center", size="scriptsize", color="ink")

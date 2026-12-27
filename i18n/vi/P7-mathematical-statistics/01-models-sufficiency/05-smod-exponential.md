@@ -1,7 +1,7 @@
 ---
 title: "Họ mũ"
 source: content/P7-mathematical-statistics/01-models-sufficiency/05-smod-exponential.md
-source_hash: "7216bc3d"
+source_hash: "b9416835"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: definition def:smod-exponential (Họ mũ ở dạng tự nhiên)
 Cho $\mu$ là một độ đo σ-hữu hạn trên $\mathcal{X}$, cho $T \colon \mathcal{X} \to \mathbb{R}^k$ và $h \colon \mathcal{X} \to [0, \infty)$ đo được, và cho $\int h \, d\mu > 0$. **Không gian tham số tự nhiên** là
-$$ \Xi = \Big\{ \eta \in \mathbb{R}^k : \int e^{\langle \eta, T \rangle} h \, d\mu < \infty \Big\} , \qquad A(\eta) = \ln \int e^{\langle \eta, T \rangle} h \, d\mu . $$ {#eq:smod-natural}
+$$ \begin{aligned} \Xi &= \Big\{ \eta \in \mathbb{R}^k : \int e^{\langle \eta, T \rangle} h \, d\mu < \infty \Big\} , \\ A(\eta) &= \ln \int e^{\langle \eta, T \rangle} h \, d\mu . \end{aligned} $$ {#eq:smod-natural}
 Với $\eta \in \Xi$, gọi $P_\eta$ là phân phối có mật độ $p_\eta(x) = \exp(\langle \eta, T(x) \rangle - A(\eta)) \, h(x)$. Một họ mũ là một mô hình $\{P_\eta : \eta \in \Xi_0\}$ với $\emptyset \ne \Xi_0 \subseteq \Xi$.
 
 1. Nó là một **họ mũ đủ hạng** nếu $\Xi_0$ có một điểm trong và không có $\langle a, T \rangle$ nào với $a \ne 0$ là hằng hầu chắc chắn.
@@ -39,7 +39,7 @@ Tập $\Xi$ và hàm $A$ trên nó là lồi. Cho $\eta \ne \eta'$ thuộc $\Xi$
 
 ::: proof
 Đặt $u = e^{\langle \eta, T \rangle} h$ và $v = e^{\langle \eta', T \rangle} h$. Bất đẳng thức Hölder (@thm:lsp-holder) với các số mũ $\frac1s$ và $\frac{1}{1 - s}$ cho
-$$ \int e^{\langle s\eta + (1 - s)\eta', T \rangle} h \, d\mu = \int u^s v^{1 - s} \, d\mu \le \Big( \int u \, d\mu \Big)^s \Big( \int v \, d\mu \Big)^{1 - s} < \infty . $$ {#eq:smod-holder}
+$$ \begin{aligned} \int e^{\langle s\eta + (1 - s)\eta', T \rangle} h \, d\mu &= \int u^s v^{1 - s} \, d\mu \\ &\le \Big( \int u \, d\mu \Big)^s \Big( \int v \, d\mu \Big)^{1 - s} < \infty . \end{aligned} $$ {#eq:smod-holder}
 Lấy lôgarit. Dấu bằng xảy ra khi và chỉ khi $u = c v$ hầu khắp nơi với một hằng số $c > 0$. Ở nơi $h > 0$, điều này nói rằng $\langle \eta - \eta', T \rangle = \ln c$, và nó cũng nói rằng các mật độ chuẩn hóa $p_\eta$ và $p_{\eta'}$ trùng nhau.
 :::
 
@@ -75,12 +75,12 @@ và ánh xạ trung bình là đơn ánh. Đạo hàm của nó là $\operatorna
 
 ::: example ex:smod-gamma (Họ gamma)
 Từ bảng, $A(\eta) = \ln \Gamma(\eta_1) - \eta_1 \ln(-\eta_2)$. Vậy
-$$ E X = \partial_2 A = -\frac{\eta_1}{\eta_2} = \frac{a}{b} , \quad \operatorname{Var} X = \partial_2^2 A = \frac{\eta_1}{\eta_2^2} = \frac{a}{b^2} , \quad \operatorname{Cov}(\ln X, X) = \partial_1 \partial_2 A = -\frac{1}{\eta_2} = \frac1b . $$
+$$ \begin{aligned} E X &= \partial_2 A = -\frac{\eta_1}{\eta_2} = \frac{a}{b} , \\ \operatorname{Var} X &= \partial_2^2 A = \frac{\eta_1}{\eta_2^2} = \frac{a}{b^2} , \\ \operatorname{Cov}(\ln X, X) &= \partial_1 \partial_2 A = -\frac{1}{\eta_2} = \frac1b . \end{aligned} $$
 :::
 
 ::: example ex:smod-truncated (Poisson không có giá trị 0)
 Một máy dò chỉ ghi lại những giây có ít nhất một hạt sẽ cho các số đếm có $P(x) = \frac{1}{e^\lambda - 1} \frac{\lambda^x}{x!}$ với $x \ge 1$. Với $\eta = \ln \lambda$, đây là một họ mũ với $T(x) = x$, $\Xi = \mathbb{R}$ và
-$$ A(\eta) = \ln\big( e^{e^\eta} - 1 \big) , \qquad A'(\eta) = \frac{\lambda}{1 - e^{-\lambda}} , \qquad A''(\eta) = A'(\eta) \, \big( 1 + \lambda - A'(\eta) \big) . $$ {#eq:smod-truncated}
+$$ \begin{aligned} A(\eta) &= \ln\big( e^{e^\eta} - 1 \big) , \\ A'(\eta) &= \frac{\lambda}{1 - e^{-\lambda}} , \\ A''(\eta) &= A'(\eta) \, \big( 1 + \lambda - A'(\eta) \big) . \end{aligned} $$ {#eq:smod-truncated}
 @fig:smod-mean-map cho thấy $A$ và ánh xạ trung bình. Ảnh của ánh xạ trung bình là $(1, \infty)$.
 :::
 

@@ -5169,6 +5169,16 @@ Words that need a choice:
 | invariant law | phân phối bất biến, which is độ đo bất biến of P4 Chapter 2 when it has mass one |
 | Langevin diffusion; time reversal of a diffusion | khuếch tán Langevin; phép đảo thời gian của một quá trình khuếch tán, as đảo thời gian của xích in P4 Chapter 6 |
 | score in x; score-based diffusion model | hàm điểm theo x, with the word hàm điểm of `score-function` in P2; the P6 score is ∇_x log p_t, the gradient in the state, not the P2 score in the parameter, and the text never links it to that concept; mô hình khuếch tán dựa trên hàm điểm |
+| well posed, well-posedness (of a martingale problem) | đặt chỉnh, tính đặt chỉnh, as in N9 |
+| tight family, tightness; uniformly elliptic, ellipticity | họ chặt, tính chặt, as in P3; eliptic đều, tính eliptic, as in N11 |
+| path space; coordinate process; Wiener measure | không gian quỹ đạo; quá trình tọa độ; độ đo Wiener, as in P3 |
+| regular conditional law; kernel; transition function | phân phối có điều kiện chính quy; hạch; hàm chuyển |
+| gluing (of two solutions, or of a law and a kernel) | dán lại |
+| backward equation; heat kernel; test function; cut-off | phương trình lùi; hạch nhiệt; hàm thử; hàm cắt |
+| cylinder set; diagonal argument; limit point; point mass | tập trụ; lập luận đường chéo; điểm giới hạn; khối lượng điểm |
+| filtered space; continuation (of a path after a stopping time) | không gian có bộ lọc; phần nối tiếp |
+| reflection, mirror image (of a path); long-run average | phép phản xạ, ảnh phản xạ, ảnh gương; trung bình dài hạn |
+| no solution is adapted to the completed filtration of B | không nghiệm nào thích nghi với bộ lọc đầy đủ hóa của B. Tanaka's equation is never said to have "no strong solution", in either language |
 
 Terms that the plan homes, by chapter:
 
@@ -5770,6 +5780,13 @@ Words that need a choice:
 | source, target (of a fast sum); near list, far list; tree of squares | điểm nguồn, điểm đích; danh sách gần, danh sách xa; cây các hình vuông |
 | bound (noun); lower bound, upper bound; to bound | cận; cận dưới, cận trên; chặn. Bound is never giới hạn, and chặn is only the verb |
 | stated without proof; conjecture; open | được phát biểu mà không chứng minh; giả thuyết; mở |
+| rate of failure, rate of an exponential law; rate of replacements | cường độ, as in P1; tốc độ thay thế |
+| comparison test; argument principle; pairing | tiêu chuẩn so sánh; nguyên lý acgumen, as in N5; phép ghép cặp |
+| slide (of Abel's problem); flux | máng trượt; thông lượng |
+| normed ring; trace ideal; sine kernel | vành định chuẩn; iđêan vết; nhân sin |
+| random walk; waveguide; photonic crystal; conductivity | bước đi ngẫu nhiên; ống dẫn sóng; tinh thể quang tử; độ dẫn điện |
+| trapezoid rule; Gauss rule | công thức hình thang; công thức Gauss, as in C1 |
+| short name of Chapter 9 in the chapter graph (Half-line) | Nửa trục, only in that box; nửa đường thẳng in the text |
 
 Terms that the plan homes, by chapter:
 
@@ -5915,6 +5932,11 @@ Words that the chapters added:
 | 3 | Weinstein's splitting theorem; flux conjecture; Alexander trick | định lý tách Weinstein; giả thuyết thông lượng; thủ thuật Alexander |
 | 3 | regular level; swept area; last map (of a flow); proper map | mức chính quy; diện tích quét được; ánh xạ cuối; ánh xạ riêng |
 | 3 | Dehn twist; implicit midpoint rule; ring | phép xoắn Dehn; công thức trung điểm ẩn; hình vành khăn |
+| 4 | push-off; self-intersection number; antidiagonal | phép đẩy lệch; số tự giao; phản đường chéo |
+| 4 | lobe (of a figure eight); sector; immersed curve | thùy; hình quạt; đường cong dìm |
+| 4 | section (of a surface by a plane); section (of a bundle) | mặt cắt; lát cắt |
+| 4 | area class; rotation number; slogan | lớp diện tích; chỉ số quay; khẩu hiệu |
+| 4 | nearby Lagrangian conjecture | giả thuyết về các đa tạp con Lagrange ở gần |
 
 Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
 
@@ -6195,6 +6217,15 @@ Words that need a choice:
 | knowledge error; rewinding access | sai số tri thức; quyền truy cập tua lại |
 | argument; succinct argument; range proof | lập luận; lập luận cô đọng; chứng minh khoảng |
 | algebraic group model | mô hình nhóm đại số |
+| negacyclic convolution; centered representative; transformed domain | tích phản vòng; đại diện căn giữa; miền đã biến đổi |
+| module lattice; width (of a normal law) | dàn môđun; độ rộng |
+| instance (of a problem) | đầu vào của bài toán, never trường hợp |
+| encapsulation key; decapsulation key; implicit rejection | khóa đóng gói; khóa mở gói; bác bỏ ngầm |
+| rejection (of a try of the signer); rejection sampling; hint | phép loại bỏ; lấy mẫu loại bỏ; gợi ý |
+| randomizer; context string | giá trị ngẫu nhiên hóa; chuỗi ngữ cảnh |
+| hypertree; layer (of a hypertree) | siêu cây; tầng |
+| security category (of NIST); round (of the NIST process) | hạng, hạng an toàn; vòng |
+| certificate chain; learning parity with noise | chuỗi chứng chỉ; học chẵn lẻ có nhiễu |
 
 Terms that the plan homes, by chapter:
 
@@ -6233,6 +6264,9 @@ Terms that the plan homes, by chapter:
 | 9 | zero-knowledge proof; proof of knowledge; knowledge extractor | chứng minh không tiết lộ tri thức; chứng minh tri thức; bộ trích xuất tri thức |
 | 9 | commitment scheme; Pedersen commitment; polynomial commitment | lược đồ cam kết; cam kết Pedersen; cam kết đa thức |
 | 9 | Sigma protocol; Fiat-Shamir transform; inner-product argument | giao thức Sigma; phép biến đổi Fiat-Shamir; lập luận tích trong |
+| 11 | post-quantum cryptography; module learning with errors | mật mã hậu lượng tử; học với lỗi trên môđun |
+| 11 | number-theoretic transform; Fujisaki-Okamoto transform | biến đổi lý thuyết số; phép biến đổi Fujisaki-Okamoto |
+| 11 | Fiat-Shamir with aborts; few-time signature; hybrid key exchange | Fiat-Shamir có hủy; chữ ký dùng vài lần; trao đổi khóa lai |
 
 ### 5.49 Proof Theory (F13)
 

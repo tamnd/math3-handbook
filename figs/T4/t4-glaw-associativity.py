@@ -68,8 +68,8 @@ def through(c, *pts, pad=0.35):
     c.line(a, b, color="ink", width=0.6)
 
 
-ALT = ("Two panels with the same curve, one piece that opens to the right. In each panel two chords and one dashed "
-       "vertical segment lead from three points P, Q and R to a final point, drawn larger. On the left the chords "
+ALT = ("Two panels with the same curve, one piece that opens to the right. In each panel two chords and two dashed "
+       "vertical segments lead from three points P, Q and R to a final point, drawn larger. On the left the chords "
        "pass through P and Q, and then through P + Q and R. On the right they pass through Q and R, and then through "
        "P and Q + R. The final point is at the same place in both panels.")
 

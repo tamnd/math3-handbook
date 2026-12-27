@@ -1,0 +1,10 @@
+key: avigad2022
+type: book
+authors: [Jeremy Avigad]
+title: Mathematical Logic and Computation
+publisher: Cambridge University Press
+year: 2022
+isbn: 978-1-108-47875-5
+doi: 10.1017/9781108778756
+open: false
+note: A graduate textbook of logic from the side of proofs and computation. It treats cut elimination, the theorem of Herbrand, Skolemization and interpolation for first-order logic.

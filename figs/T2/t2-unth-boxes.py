@@ -20,8 +20,9 @@ M, N = 7.0, 3.2
 PTS = [(a + b * R2, a - b * R2) for a in range(-9, 10) for b in range(-9, 10)]
 PTS = [p for p in PTS if abs(p[0]) <= M and abs(p[1]) <= N]
 COL = ("muted", "ink", "accent")
-ALT = ("A slanted pattern of dots around the origin and three rectangles with the same center and the same area. The first is "
-       "nearly a square, the second is longer and lower, and the third is long and thin. Each rectangle contains a marked dot.")
+ALT = ("A slanted pattern of dots around the origin and three rectangles with the same center and the same area. The "
+       "first is higher than wide, the second is wider and lower, and the third is long and thin. Each rectangle "
+       "contains a marked dot.")
 
 
 @figure("t2-unth-boxes", size=(WIDE * 0.94, 2.7), alt=ALT)

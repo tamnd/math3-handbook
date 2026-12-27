@@ -17,7 +17,8 @@ assert len({(a, b) for a, b, c in TRIPLES} | {(b, a) for a, b, c in TRIPLES}) ==
 
 ALT = ("The first quarter of the plane, both axes from 0 to 300. Ninety-four dots, the points (a, b) and (b, a) for "
        "the 47 primitive Pythagorean triples with hypotenuse at most 300. Dashed quarter circles of radius 100, 200 "
-       "and 300. The dots are symmetric in the diagonal, and none lies close to the axes or to the diagonal.")
+       "and 300. The dots are symmetric in the diagonal. Two labelled pairs lie almost on it: (20, 21) and (119, "
+       "120) with their mirror images.")
 
 
 @figure("t1-dio-opening", size=(WIDE, 3.6), aspect="equal", alt=ALT)
