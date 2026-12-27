@@ -39,7 +39,7 @@ In the example $y$ is the rise of the height, and the value is $5.1$. Now cut th
 | $0.4 < \theta \le 0.7$ | $\{s, a\}$ | $sb$, $ab$, $at$ | 5 |
 | $0.7 < \theta \le 1$ | $\{s, a, b\}$ | $at$, $bt$ | 4 |
 
-If $\theta$ is a random height, uniform between 0 and 1, then the expected capacity is $0.4 \cdot 6 + 0.3 \cdot 5 + 0.3 \cdot 4 = 5.1$. This is the value of the fractional cut. One of the three cuts must be at most as expensive as the mean, and here it is the last one with 4. @fig:fcut-threshold shows the heights.
+If $\theta$ is a random height, uniform between 0 and 1, then the expected capacity is $0.4 \cdot 6 + 0.3 \cdot 5 + 0.3 \cdot 4 = 5.1$. This is the value of the fractional cut. At least one of the three cuts must be at most as expensive as the mean. Here two of them are, with 5 and with 4. @fig:fcut-threshold shows the heights.
 
 ::: figure fig:fcut-threshold {fig=c7-fcut-threshold width=0.75}
 The fractional cut of the example. The vertical position of a vertex is its height $\pi(v)$, and the number at an arc is its capacity. The dashed line at the height $0.55$ separates $s$ and $a$ from $b$ and $t$. The three thick arcs cross it upward, and their capacities add up to 5.
@@ -76,10 +76,10 @@ In this proof an arc with $f(a) > 0$ is called a flow arc. *First take out the c
 
 Take such a path $P$, let $x$ be the smallest $f(a)$ on it, note it, and subtract. Again a flow arc becomes empty, and no new one appears. Repeat this until $f = 0$. All paths have the same direction. If they went from $t$ to $s$, the value $k$ would be minus the sum of the amounts, which is negative. So all paths go from $s$ to $t$, and their amounts add up to $k$.
 
-Each step empties at least one of the $m'$ flow arcs, so there are at most $m'$ parts. All amounts are values of $f$ or differences of them, so they are integers if $f$ is integral. If all excesses are 0, then $k = 0$, and after the cycles nothing is left.
+Each step empties at least one of the $m'$ flow arcs, so there are at most $m'$ parts. The amounts come from $f$ by subtractions, so they are integers if $f$ is integral. If all excesses are 0, then $k = 0$, and after the cycles nothing is left.
 :::
 
-This list of paths and cycles is a **flow decomposition** of $f$. Each vertex remembers the first of its outgoing arcs that still has flow. Then finding a cycle or a path takes $O(n)$ steps, apart from the steps over empty arcs. An empty arc never gets flow back, so these are $O(m)$ in total. Together this is $O(nm)$.
+This list of paths and cycles is a **flow decomposition** of $f$. To find the parts fast, walk along flow arcs, first from $s$ and later, when nothing leaves $s$, from any other vertex. If a vertex comes twice, take out this cycle. If the walk is at $t$ and no flow arc leaves $t$, take out this path. Each vertex remembers the first of its outgoing arcs that still has flow. Then finding a cycle or a path takes $O(n)$ steps, apart from the steps over empty arcs. An empty arc never gets flow back, so these are $O(m)$ in total. Together this is $O(nm)$.
 
 ::: example ex:fcut-decomposition (Four parts for nine arcs)
 A flow of value 4 has the amounts $sa$ 3, $sb$ 1, $ac$ 2, $ad$ 1, $bc$ 2, $cd$ 1, $db$ 1, $ct$ 3 and $dt$ 1. The arcs $c \to d$, $d \to b$ and $b \to c$ form a cycle. Take it out with the amount 1. The rest is the path $s, a, c, t$ with the amount 2, the path $s, a, d, t$ with 1 and the path $s, b, c, t$ with 1. The amounts of the paths add up to 4. @fig:fcut-decomposition shows the parts. The decomposition is not unique. The same flow is the sum of the paths $s, a, d, b, c, t$ and $s, a, c, d, t$ and $s, a, c, t$ and $s, b, c, t$ with the amount 1 each, without any cycle.

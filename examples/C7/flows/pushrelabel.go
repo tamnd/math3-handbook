@@ -79,7 +79,8 @@ func PushRelabel(d Network, s, t int, rule Rule) Run {
 }
 
 // relabeled notes a relabel of v. With rule.Gaps it looks if v was the last vertex at its old height below N. Then no
-// vertex above this height reaches t any more, and all those below the height N go up to N+1.
+// vertex above this height reaches t any more, and all those below the height N go up to N+1. They keep their place in
+// the search for an arc, so their next relabel can leave the height as it is.
 func (r *Run) relabeled(v, old int, rule Rule) {
 	n := r.Net.N
 	r.Seen += len(r.Out[v])

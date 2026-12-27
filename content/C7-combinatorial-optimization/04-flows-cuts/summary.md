@@ -26,5 +26,5 @@ title: Summary
 | $c(f)$ | the cost of a flow $f$, the sum of the costs $c(a) f(a)$ | @sec:fcut-costs |
 | $\gamma(k)$ | the smallest cost of a flow of value $k$ | @sec:fcut-successive |
 | $\varepsilon(f)$ | the smallest $\varepsilon$ with reduced costs of at least $-\varepsilon$ in $D_f$ | @sec:fcut-mean-cycle |
-| $\lambda(x, y)$ | the capacity of a smallest cut between $x$ and $y$ | @sec:fcut-gomory-hu |
+| $\lambda(x, y)$ | the capacity of a smallest cut between $x$ and $y$ | @sec:fcut-opening |
 | $\lambda(G)$ | the capacity of a global minimum cut of $G$ | @sec:fcut-global |

@@ -10,7 +10,7 @@ A flow of value 3 and a cut of capacity 3 prove each other. The package `example
 | cheapest flow of value $k$ | prices | $O(k(n^2 + m))$, integral data |
 | cheapest flow, smallest means | prices | $O(n^2 m^3 \log n)$ |
 | Gomory-Hu tree | $n - 1$ flows | $n - 1$ flows |
-| global minimum cut | none that is short | $O(n^3)$ |
+| global minimum cut | $n - 1$ flows from one vertex, but this algorithm does not make them | $O(n^3)$ |
 
 For the last row the tests compare with a list of all cuts of small random graphs.
 
@@ -35,7 +35,7 @@ On 100 random graphs with up to nine vertices the tests compare each pair and ea
 
 For the contraction we made 100000 runs on the map. The best cut around D, F, G came out 27518 times, that is in $27.5$ percent of the runs. The bound of @thm:fcut-karger is $1/28$, or $3.6$ percent. On the cycle with eight vertices the bound is exact by @ex:fcut-cycle-cuts. There one fixed cut came out 3519 times, and $100000/28$ is about 3571.
 
-## Nearly linear time
+## Almost linear time
 
 All bounds of this chapter are products such as $n^2 m$, far above the size of the input. In 2022 Chen, Kyng, Liu, Peng, Probst Gutenberg and Sachdeva gave an algorithm that finds an exact largest flow, and also an exact minimum cost flow, in $m^{1 + o(1)}$ steps [@chen2022; @chen2025]. The demands, costs and capacities must be integers that are bounded by a polynomial in the size of the network, and the algorithm uses random choices. A version without random choices followed in 2023 [@vandenbrand2023]. We state this and use it nowhere. As in @sec:fcut-mean-cycle, the flow is built from many good cycles, and a data structure finds each of them in $m^{o(1)}$ steps on average.
 

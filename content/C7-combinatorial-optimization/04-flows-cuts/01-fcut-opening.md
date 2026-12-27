@@ -12,7 +12,7 @@ Take the map of @sec:gopt-opening. Forget the lengths. Each road now has a *capa
 
 Can you send three trucks per minute from A to F? Try it before you read on. One solution uses the ways A, C, F and A, C, D, G, F and A, H, E, D, G, F, with one truck on each. The road AC then carries two trucks, and so do DG and FG. All other roads carry at most one.
 
-Four trucks are impossible. Look at the towns D, F and G in @fig:fcut-opening. Each truck to F must enter this group, and only the roads CD, CF and DE lead into it. Together they carry 3. *A group of towns that contains F and not A is a proof that no more trucks can arrive*. Such a group is an [[s-t-cut|s-t cut]] of D12, with A as the source and F as the sink.
+Four trucks are impossible. Look at the towns D, F and G in @fig:fcut-opening. Each truck to F must enter this group, and only the roads CD, CF and DE lead into it. Together they carry 3. *A group of towns that contains F and not A is a proof that no more trucks can arrive*. Such a group is the side of the sink in an [[s-t-cut|s-t cut]] of D12, with A as the source and F as the sink.
 
 For two towns $x$ and $y$ let $\lambda(x, y)$ be the smallest capacity of a group that contains exactly one of them. The capacity of a group is the sum over the roads that leave it. A road can be used in both directions, so the group and its complement have the same capacity, and $\lambda(x, y) = \lambda(y, x)$. Replace each road by two arcs, one in each direction. By @thm:flw-max-flow-min-cut the number $\lambda(x, y)$ is also the largest number of trucks per minute from $x$ to $y$. If trucks meet head-on on a road, turn both around: the flow stays the same, and the road has less traffic.
 

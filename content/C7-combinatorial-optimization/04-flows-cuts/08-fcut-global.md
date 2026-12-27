@@ -21,13 +21,13 @@ In an order of largest adjacency with $n \ge 2$, the set $\{v_n\}$ is a smallest
 :::
 
 ::: proof
-Let $U$ be any cut between $v_{n-1}$ and $v_n$. We show $u(\delta(U)) \ge u(A_{n-1}, v_n)$, the capacity of $\{v_n\}$. Call $v_i$ with $i \ge 2$ *critical* if exactly one of $v_{i-1}$ and $v_i$ is in $U$. Let $U_i$ be the capacity of all edges in $\delta(U)$ with both ends in $A_i$. We claim that
-$$ u(A_{i-1}, v_i) \le U_i \quad \text{for each critical } v_i . $$ {#eq:fcut-critical}
-Since $v_n$ is critical and $U_n = u(\delta(U))$, this is enough.
+Let $U$ be any cut between $v_{n-1}$ and $v_n$. We show $u(\delta(U)) \ge u(A_{n-1}, v_n)$, the capacity of $\{v_n\}$. Call $v_i$ with $i \ge 2$ *critical* if exactly one of $v_{i-1}$ and $v_i$ is in $U$. Let $q_i$ be the capacity of all edges in $\delta(U)$ with both ends in $A_i$. We claim that
+$$ u(A_{i-1}, v_i) \le q_i \quad \text{for each critical } v_i . $$ {#eq:fcut-critical}
+Since $v_n$ is critical and $q_n = u(\delta(U))$, this is enough.
 
 For the first critical vertex $v_i$, all of $A_{i-1}$ is on the other side. So all edges between $A_{i-1}$ and $v_i$ are in $\delta(U)$, and both sides of @eq:fcut-critical are equal. Now let the claim be true for the critical vertex $v_i$, and let $v_j$ be the next critical vertex. Then
 $$ u(A_{j-1}, v_j) = u(A_{i-1}, v_j) + u(A_{j-1} \setminus A_{i-1}, v_j) . $$
-When $v_i$ was chosen, $v_j$ was not in the set. So $u(A_{i-1}, v_j) \le u(A_{i-1}, v_i) \le U_i$. The vertices $v_i, \dots, v_{j-1}$ are all on the same side, and $v_j$ is on the other side. So all edges between $A_{j-1} \setminus A_{i-1}$ and $v_j$ are in $\delta(U)$. They are not counted in $U_i$, because $v_j \notin A_i$. Hence the sum is at most $U_j$.
+When $v_i$ was chosen, $v_j$ was not in the set. So $u(A_{i-1}, v_j) \le u(A_{i-1}, v_i) \le q_i$. The vertices $v_i, \dots, v_{j-1}$ are all on the same side, and $v_j$ is on the other side. So all edges between $A_{j-1} \setminus A_{i-1}$ and $v_j$ are in $\delta(U)$. They are not counted in $q_i$, because $v_j \notin A_i$. Hence the sum is at most $q_j$.
 :::
 
 ::: theorem thm:fcut-stoer-wagner (Stoer and Wagner) {lean="none: Mathlib has no cuts with capacities; checked by the Go tests"}
@@ -114,7 +114,7 @@ Take the cycle with $n \ge 3$ vertices and all capacities 1. A cut contains an e
 
 Repeat the run with new random choices, and keep the best cut. After $r$ runs the probability that all have missed a fixed global minimum cut is at most
 $$ \Bigl(1 - \frac{2}{n(n-1)}\Bigr)^r \le e^{-2r/(n(n-1))} . $$
-So $r \ge \frac{n(n-1)}{2} \ln \frac1\delta$ runs make it at most $\delta$. On the map $n(n-1)/2 = 28$, and 194 runs give an error of at most $0.001$.
+So $r \ge \frac{n(n-1)}{2} \ln \frac1\eta$ runs make it at most a given number $\eta > 0$. On the map $n(n-1)/2 = 28$, and 194 runs give an error of at most $0.001$.
 
 In the program one run takes $O(nm)$ steps, so all runs together are slower than Stoer and Wagner. But the danger comes near the end of a run, and Karger and Stein repeat only the end. They find a global minimum cut with high probability in $O(n^2 \log^3 n)$ steps [@kargerstein1996]. We state this without a proof.
 

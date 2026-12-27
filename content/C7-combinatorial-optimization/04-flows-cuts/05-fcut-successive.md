@@ -17,7 +17,7 @@ You want to send 4 units from $s$ to $t$, as cheaply as possible. The first unit
 
 *Round 3.* The only way is $s, b, a, t$. It goes backward along $ab$, and costs $3 - 1 + 4 = 6$. It takes 1 unit away from $ab$ and sends it along $at$.
 
-The total is $2 \cdot 3 + 1 \cdot 4 + 1 \cdot 6 = 16$. @fig:fcut-successive shows the rounds. The costs of the paths grow: 3, 4, 6. The reverse arc from $b$ to $a$ has the cost $-1$. So the algorithm of Dijkstra cannot run on $D_f$ as it is. The potentials of Chapter 3 repair this.
+The total is $2 \cdot 3 + 1 \cdot 4 + 1 \cdot 6 = 16$. @fig:fcut-successive shows the rounds. The costs of the paths grow: 3, 4, 6. The reverse arc from $b$ to $a$ has the cost $-1$. So the algorithm of Dijkstra cannot run on $D_f$ as it is. Potentials (@def:spst-potential) repair this.
 
 ::: figure fig:fcut-successive {fig=c7-fcut-successive width=0.95}
 The three rounds. The number at a vertex is its potential after the round, and the thick arcs are the path of the round. An arc with two numbers shows its flow after the round and its cost. Arcs without flow are dashed. In the third round the path goes backward along the arc $ab$. The potential of $t$ is the cost of the path: 3, 4 and 6.
@@ -43,7 +43,7 @@ After each round of @alg:fcut-successive the flow $f$ has the smallest cost amon
 :::
 
 ::: proof
-At the start $\pi$ is a feasible potential for $D_f = D_0$, which has only the arcs with $u(a) > 0$. Let $\pi$ be feasible for $D_f$ before a round. So $c_\pi \ge 0$, and Dijkstra's algorithm is correct. Let $d'(v) = \min(d(v), d(t))$ and $\pi' = \pi + d'$. The computation after @eq:spst-cut-off shows $d'(w) - d'(v) \le c_\pi(e)$ for each residual arc $e = (v, w)$. So $c_{\pi'}(e) = c_\pi(e) + d'(v) - d'(w) \ge 0$, and $\pi'$ is feasible for $D_f$ too.
+At the start $\pi$ is a feasible potential for $D_f = D_0$, which has only the arcs with $u(a) > 0$. Let $\pi$ be feasible for $D_f$ before a round. So $c_\pi \ge 0$, and Dijkstra's algorithm is correct (@thm:dijkstra-correct, which holds for digraphs too). Let $d'(v) = \min(d(v), d(t))$ and $\pi' = \pi + d'$. The computation after @eq:spst-cut-off shows $d'(w) - d'(v) \le c_\pi(e)$ for each residual arc $e = (v, w)$. So $c_{\pi'}(e) = c_\pi(e) + d'(v) - d'(w) \ge 0$, and $\pi'$ is feasible for $D_f$ too.
 
 On the shortest path $P$ all distances are at most $d(t)$, since $c_\pi \ge 0$. So $d' = d$ on $P$. Each arc $e = (v, w)$ of $P$ has $d(w) = d(v) + c_\pi(e)$, and hence $c_{\pi'}(e) = 0$. When we send flow along $P$, the only new residual arcs are the reverse arcs of the arcs of $P$. Their reduced cost is $-0 = 0$. So $\pi'$ is feasible for the new residual network. By @thm:fcut-optimality the new flow is cheapest for its value.
 
@@ -93,7 +93,7 @@ If you always take the smallest number that is left, you get $1 + 4 + 6 = 11$. I
 Build a network in which all capacities are 1. The arc from the worker $i$ to the job $j$ has the cost $c_{ij}$. The arcs from $s$ to each worker and from each job to $t$ have the cost 0. The integral flows of value $n$ are exactly the assignments. By @thm:fcut-successive the algorithm finds a cheapest flow of value $n$, and it is integral. So it is a cheapest assignment. Each round adds exactly 1 to the value. *The assignment problem needs $n$ shortest paths*, and with the simple form of @alg:dijkstra this is $O(n^3)$ steps in total. The costs can be negative. We start with $\pi = 0$ at $s$ and the workers, with $\pi(j) = \min_i c_{ij}$ at the job $j$, and with $\pi(t) = \min_j \pi(j)$. All arcs have nonnegative reduced costs then.
 
 ::: example ex:fcut-assignment (Three workers)
-The first round uses the cheapest entry, worker 1 for job 2, with the cost 1. In the second round worker 3 takes job 1, with the cost 4. In the third round worker 2 takes job 2, and worker 1 moves from job 2 to job 3. This path costs $2 - 1 + 4 = 5$. The sum is $1 + 4 + 5 = 10$: worker 1 does job 3, worker 2 does job 2 and worker 3 does job 1. The entries are $4 + 2 + 4$.
+The first round uses the cheapest entry, worker 1 for job 2, with the cost 1. In the second round worker 3 takes job 1, with the cost 4 (another path has the same cost). In the third round worker 2 takes job 2, and worker 1 moves from job 2 to job 3. This path costs $2 - 1 + 4 = 5$. The sum is $1 + 4 + 5 = 10$: worker 1 does job 3, worker 2 does job 2 and worker 3 does job 1. The entries are $4 + 2 + 4$.
 
 The final potentials prove that 10 is best. They are 1, 0, 0 for the workers and 4, 2, 5 for the jobs. For each entry $\pi(j) - \pi(i) \le c_{ij}$. An assignment uses each row and each column once, so its sum is at least $(4 + 2 + 5) - (1 + 0 + 0) = 10$.
 :::

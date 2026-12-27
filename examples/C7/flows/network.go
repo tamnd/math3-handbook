@@ -1,6 +1,6 @@
 // Package flows has the programs of Chapter 4 of C7: the algorithm of push and relabel and, for comparison, the
 // algorithm of Dinitz; two algorithms for flows of minimum cost; the tree of Gomory and Hu; and two algorithms for the
-// smallest cut of a graph. The functions of check.go verify the answers and share no code with the algorithms.
+// smallest cut of a graph. The functions of check.go verify the answers. They share only CutValue with the algorithms.
 package flows
 
 import "slices"

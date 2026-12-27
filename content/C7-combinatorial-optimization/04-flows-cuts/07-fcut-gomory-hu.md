@@ -78,7 +78,7 @@ Input: a graph $G$ with $n \ge 2$ vertices and finite capacities $u \ge 0$.
 :::
 
 ::: theorem thm:fcut-gomory-hu (Gomory and Hu) {lean="none: Mathlib has no network flows; checked by the Go tests"}
-Each graph $G$ with $n \ge 2$ vertices and capacities $u \ge 0$ has a Gomory-Hu tree. @alg:fcut-gomory-hu finds one with $n - 1$ computations of a largest flow.
+Each graph $G$ with $n \ge 2$ vertices and finite capacities $u \ge 0$ has a Gomory-Hu tree. @alg:fcut-gomory-hu finds one with $n - 1$ computations of a largest flow.
 :::
 
 ::: proof

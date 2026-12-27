@@ -153,7 +153,7 @@ At most nine labels are possible. With more edges, larger groups have many edges
 :::
 
 ::: solution exr:fcut-lean-cut
-Both sides are sums over all ordered pairs $(v, x)$. So it is enough to compare the terms of one pair. There are 16 cases, for the question which of $v$ and $x$ are in $U$ and in $W$. In each case the claim is one of $0 \le 0$, $w \le w$, $2w \le 2w$ and $0 \le 2w$.
+Both sides are sums over all ordered pairs $(v, x)$. So it is enough to compare the terms of one pair. There are 16 cases, for the question which of $v$ and $x$ are in $U$ and in $W$. In each case the claim is one of $0 \le 0$, $w \le w$, $2w \le 2w$ and $0 \le w$.
 
 ```lean
 import Mathlib
