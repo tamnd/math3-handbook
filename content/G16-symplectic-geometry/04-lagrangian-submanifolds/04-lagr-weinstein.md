@@ -64,7 +64,7 @@ This is a strong condition on the embedding. The normal bundle of a general subm
 
 ## Isotropic submanifolds
 
-There is a version for a compact isotropic submanifold $L$ of dimension $k < n$. Then $TL \subset (TL)^\omega$, and the quotients $(T_xL)^\omega/T_xL$ are symplectic vector spaces of dimension $2n - 2k$. They form the *symplectic normal bundle* of $L$, and this is the new datum. We only state the result, which is also due to Weinstein [@cannasdasilva2001, Section 9.3]. Let $L$ and $L'$ be compact isotropic submanifolds of symplectic manifolds of equal dimension. Let $h \colon L \to L'$ be a diffeomorphism that lifts to an isomorphism of the symplectic normal bundles. Then $h$ extends to a symplectomorphism between neighborhoods of $L$ and $L'$. For $k = 0$ this is Darboux's theorem, and for $k = n$ the bundle is zero and we have @thm:lagr-weinstein.
+There is a version for a compact isotropic submanifold $L$ of dimension $k < n$. Then $TL \subset (TL)^\omega$, and the quotients $(T_xL)^\omega/T_xL$ are symplectic vector spaces of dimension $2n - 2k$. They form the *symplectic normal bundle* of $L$, and this is the new datum. We only state the result, which is also due to Weinstein [@cannasdasilva2001, Section 9.2]. Let $L$ and $L'$ be compact isotropic submanifolds of symplectic manifolds of equal dimension. Let $h \colon L \to L'$ be a diffeomorphism that lifts to an isomorphism of the symplectic normal bundles. Then $h$ extends to a symplectomorphism between neighborhoods of $L$ and $L'$. For $k = 0$ this is Darboux's theorem, and for $k = n$ the bundle is zero and we have @thm:lagr-weinstein.
 
 ::: check chk:lagr-weinstein
 1. In which step does the proof use that $\omega$ is zero on $TL$? Name all places.
