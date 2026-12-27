@@ -28,7 +28,7 @@ The first integral is the Mellin transform of a locally integrable function that
 If $f$ has an expansion of this kind for each $M$, then $f^*$ is meromorphic for $\operatorname{Re} s < b$. The next line is the dictionary:
 $$ c \, x^\lambda (\ln x)^k \text{ at } 0 \quad \longleftrightarrow \quad c \, \frac{(-1)^k \, k!}{(s + \lambda)^{k+1}} \text{ near } s = -\lambda . $$ {#eq:melh-dictionary}
 
-*The other end.* Let $f(x)$ be a finite sum of terms $c \, x^\lambda (\ln x)^k$ plus $O(x^{-M})$ as $x \to \infty$, with $M < \infty$ and all $\lambda > -M$. Then $f^*$ continues to the right, to $a < \operatorname{Re} s < M$, and the term gives the singular part
+*The other end.* Let $f(x)$ be a finite sum of terms $c \, x^\lambda (\ln x)^k$ plus $O(x^{-M})$ as $x \to \infty$, with a real $M > b$ and all $\lambda > -M$. Then $f^*$ continues to the right, to $a < \operatorname{Re} s < M$, and the term gives the singular part
 $$ - c \, \frac{(-1)^k \, k!}{(s + \lambda)^{k+1}} . $$ {#eq:melh-dictionary-infinity}
 We apply the theorem to $f(\frac1x)$, whose transform is $f^*(-s)$. The term becomes $c \, (-1)^k x^{-\lambda} (\ln x)^k$ at 0, with the singular part $c \, k! \, (s - \lambda)^{-k-1}$, and $s \mapsto -s$ gives @eq:melh-dictionary-infinity. So an expansion at 0 belongs to the poles on the left of the fundamental strip, and an expansion at $\infty$ to the poles on the right, with a minus sign. @fig:melh-dictionary shows this.
 
@@ -47,7 +47,7 @@ So we know all poles of the transform without computing it: the residue is $(-1)
 Now we go back. We know $f^*$ and look for the behavior of $f$ at 0. We move the line of integration in @eq:melh-inversion to the left, and each pole that the line passes gives a residue (@fig:melh-shift).
 
 ::: figure fig:melh-shift {fig=n23-melh-shift width=0.8}
-The path in the proof of @thm:melh-converse. The line $\operatorname{Re} s = c$ in the fundamental strip (shaded) moves to $\operatorname{Re} s = -M$. The horizontal sides at $\operatorname{Im} s = \pm T$ tend to 0. The crosses are poles between the two lines.
+The path in the proof of @thm:melh-converse. The line $\operatorname{Re} s = c$ in the fundamental strip (shaded) moves to $\operatorname{Re} s = -M$. The integrals over the horizontal sides at $\operatorname{Im} s = \pm T$ tend to 0. The crosses are poles between the two lines.
 :::
 
 ::: theorem thm:melh-converse (An expansion from poles) {lean="none: Mathlib has the inversion of mellin but no theorem that moves the line over poles"}
@@ -74,7 +74,7 @@ For $A = c \, (-1)^k k!$ this is $c \, x^\lambda (\ln x)^k$. So @thm:melh-conver
 
 *The other end.* For an expansion at $\infty$ the line moves to the right, to $\operatorname{Re} s = M$. The rectangle now lies on the right of the line $\operatorname{Re} s = c$, so $f(x)$ is minus the sum of the residues, plus $O(x^{-M})$ as $x \to \infty$. The minus sign cancels the one in @eq:melh-dictionary-infinity.
 
-The size of $f^*$ on vertical lines is a condition that cannot be left out. It is also the harder part in practice. The direct theorem gives poles but no bound. A bound comes from outside: from Stirling's formula for a factor $\Gamma$, or from the smoothness of $f$. If $f$ has two continuous derivatives and the transforms of $f$, $x f'$ and $x(xf')'$ converge absolutely in a strip, then the transform of $x (x f')'$ is $s^2 f^*(s)$. It is bounded on closed strips inside, and so $f^*(s) = O(|s|^{-2})$ there.
+The size of $f^*$ on vertical lines is a condition that cannot be left out. It is also the harder part in practice. The direct theorem gives poles but no bound. A bound comes from outside: from Stirling's formula for a factor $\Gamma$, or from the smoothness of $f$. If $f$ has two continuous derivatives and the transforms of $f$, $x f'$ and $x(xf')'$ converge absolutely in a strip, then the transform of $x (x f')'$ is $s^2 f^*(s)$. It is bounded on closed strips inside, and so $f^*(s) = O(|s|^{-2})$ there. To the left of the strip one needs more, for example an expansion of $f$ at 0 that may be differentiated two times.
 
 The integral of Barnes in @sec:hygf-barnes has the same mechanism. The line there separates two families of poles. A move to one side gives the power series of $F(a, b; c; z)$ at 0, and a move to the other side gives its expansion at $\infty$.
 
