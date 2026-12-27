@@ -1,7 +1,7 @@
 ---
 title: "Mẫu lớn và hệ số Bayes"
 source: content/P2-statistics/07-bayesian-inference/09-conj-large-samples.md
-source_hash: "71474125"
+source_hash: "d6572597"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Hậu nghiệm không chỉ tập trung, nó còn trở nên chuẩn. Với tiê
 Hậu nghiệm của $p$ từ tiên nghiệm đều (nét liền) và phân phối chuẩn $\operatorname{N}(\hat p, \frac{\hat p(1-\hat p)}{n})$ (nét đứt). (a) 6 lần thành công trong 20 phép thử: hậu nghiệm $\operatorname{Beta}(7, 15)$ lệch phải. (b) 60 lần thành công trong 200 phép thử: hai đường cong gần như trùng nhau.
 :::
 
-Định lý Bernstein-von Mises làm cho điều này chính xác. Với một mô hình trơn có tham số hữu hạn chiều và một tiên nghiệm có mật độ liên tục và dương tại giá trị thật, hậu nghiệm và $\operatorname{N}(\hat\theta_n, \frac{1}{n I(\theta_0)})$ gần nhau theo biến phân toàn phần, với xác suất dần về 1. P7 chứng minh định lý này. Một hệ quả là khi mẫu lớn, một khoảng tin cậy Bayes gần với khoảng Wald của Chương 5, và vì thế có độ phủ gần với mức đã nêu.
+Định lý Bernstein-von Mises làm cho điều này chính xác. Xét một mô hình trơn có tham số hữu hạn chiều và một tiên nghiệm có mật độ liên tục và dương tại giá trị thật $\theta_0$. Giả sử thêm rằng dữ liệu phân biệt được $\theta_0$ với các giá trị ở xa nó. Nghĩa là, với mỗi $\varepsilon > 0$ có các kiểm định $\theta_0$ đối với mọi $\theta$ thỏa mãn $|\theta - \theta_0| \ge \varepsilon$ mà hai xác suất sai lầm đều dần về 0 khi $n \to \infty$. Xác suất thứ hai phải dần về 0 đều theo $\theta$. Với các phép thử Bernoulli, kiểm định bác bỏ khi $|\hat p - p_0| \ge \frac{\varepsilon}{2}$ làm được điều này. Với các điều kiện này, hậu nghiệm và $\operatorname{N}(\hat\theta_n, \frac{1}{n I(\theta_0)})$ gần nhau theo biến phân toàn phần, với xác suất dần về 1. P7 chứng minh định lý này. Một hệ quả là khi mẫu lớn, một khoảng tin cậy Bayes gần với khoảng Wald của Chương 5, và vì thế có độ phủ gần với mức đã nêu.
 
 ## Hệ số Bayes
 

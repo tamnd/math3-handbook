@@ -1,0 +1,5 @@
+# The labels of figs/F13/f13-indp-opening.py in Vietnamese.
+'base': 'cơ số'
+'ordinals': 'số thứ tự'
+alt:
+  f13-indp-opening: "Hai hình đặt cạnh nhau. Bên trái có chín cột cao dần từ trái sang phải. Dưới các cột là các cơ số từ 2 đến 10, và trên các cột là các số 4, 26, 41, 60, 83, 109, 139, 173, 211. Bên phải là một cầu thang chín bậc đi xuống từ trái sang phải. Trên bậc cao nhất là omega lũy thừa omega. Trên các bậc tiếp theo là số thứ tự của các số hạng trong các cơ số từ 3 đến 10, từ omega bình phương nhân 2 + omega nhân 2 + 2 xuống đến omega bình phương nhân 2 + omega + 1."

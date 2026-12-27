@@ -1,0 +1,5 @@
+# The labels of figs/C7/c7-trsp-history.py in Vietnamese.
+'only the ratio $\frac32$': 'chỉ có tỉ số $\frac32$'
+'gain $\frac16$, the ratio $\frac43$': 'phần lợi $\frac16$, tỉ số $\frac43$'
+alt:
+  c7-trsp-history: 'Một biểu đồ với các năm từ 1976 đến 2026 trên trục ngang và phần lợi trên trục dọc theo thang lôgarit với các mốc 10^-36, 10^-24, 10^-12 và 1. Một đường nét đứt ở dưới cùng, có ghi 3/2, đi từ năm 1976 đến năm 2021. Hai hình vuông đặc ở 10^-36 năm 2021 và ở 2.18 nhân 10^-34 năm 2024. Một hình tròn rỗng ở 2.78 nhân 10^-18 năm 2026. Một đường chấm nằm ngang ở trên cùng ở mức 1/6.'

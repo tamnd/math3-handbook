@@ -35,7 +35,7 @@ We use the product formula $|HK| = |H|\,|K|/|H \cap K|$, see @eq:cos-product-for
 
 1. The order of $H \cap K$ divides $|H|$ and $|K|$, so it is 1.
 2. The index $|G : H \cap K|$ is a multiple of $|G : H|$ and of $|G : K|$, and hence of their product. So $|H \cap K| \le |H|\,|K|/|G|$. The product formula gives $|HK| \ge |G|$. So $HK = G$, and equality holds everywhere.
-3. Let $|U|$ divide $|N|$. The image of $U$ in $G/N$ has an order that divides $|N|$ and $|G : N|$. So the image is trivial, and $U \le N$. If $H$ is a complement, then $H \cong G/N$ has the order $|G : N|$. Conversely, if $|H| = |G : N|$, then $N \cap H = 1$ and $|NH| = |G|$ by part 1.
+3. Let $U \le G$, and let $|U|$ divide $|N|$. The image of $U$ in $G/N$ has an order that divides $|N|$ and $|G : N|$. So the image is trivial, and $U \le N$. If $H$ is a complement, then $H \cong G/N$ has the order $|G : N|$. Conversely, if $|H| = |G : N|$, then $N \cap H = 1$ and $|NH| = |G|$ by part 1.
 :::
 
 Part 3 says that a complement of such an $N$ is a subgroup of the right order, no more. It does not say that there is one.

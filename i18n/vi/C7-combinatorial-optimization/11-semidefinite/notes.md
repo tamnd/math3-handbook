@@ -18,7 +18,7 @@ Các đồ thị mà với chúng cận này xấu đến mức tối đa là c�
 
 ## Đi tiếp từ đây
 
-Chương 12 trở lại với các bài toán quy hoạch tuyến tính, cho bài toán người bán hàng.
+Chương 12 trở lại với các bài toán quy hoạch tuyến tính, cho bài toán người du lịch.
 
 Ba bài viết của OpenAI vào tháng 9 năm 2026 thuộc chủ đề này. Chúng tôi xem lại chúng vào ngày 27 tháng 12 năm 2026. Cả ba đều là các tuyên bố chưa qua bình duyệt, và không định lý nào của chương này dùng đến chúng. Một bài ngày 23 tháng 9 tuyên bố có một chứng minh cho giả thuyết trò chơi duy nhất [@openai2026av]. Một bài thứ hai cùng ngày tuyên bố rằng không thuật toán đa thức nào cho lát cắt lớn nhất có hằng số tốt hơn $\alpha_{\mathrm{GW}}$ nếu P $\neq$ NP, không cần giả thuyết đó [@openai2026ay]. Một bài ngày 24 tháng 9 tuyên bố rằng việc tô màu một đồ thị có một cách tô ba màu là NP-khó, với mỗi số màu cho phép cố định [@openai2026ax]. Điều này sẽ không mâu thuẫn với @thm:sdpr-coloring, vì số màu trong định lý đó tăng theo đồ thị.
 

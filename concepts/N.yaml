@@ -16615,3 +16615,292 @@
   home: N15/08-analytic-sets/08-aset-chow
   prerequisites: [finite-holomorphic-map, dimension-analytic-set, complex-projective-space]
   mathlib: none
+- id: domain-of-holomorphy
+  term:
+    en: domain of holomorphy
+    vi: miền chỉnh hình
+  forms:
+    en: [domains of holomorphy]
+    vi: []
+  home: N15/03-domains-of-holomorphy/02-dhol-definitions
+  prerequisites: [holomorphic-function-several, hartogs-figure]
+  mathlib: none
+- id: domain-of-existence
+  term:
+    en: domain of existence
+    vi: miền tồn tại
+  forms:
+    en: []
+    vi: []
+  home: N15/03-domains-of-holomorphy/02-dhol-definitions
+  prerequisites: [domain-of-holomorphy, natural-boundary]
+  mathlib: none
+- id: holomorphically-convex-hull
+  term:
+    en: holomorphically convex hull
+    vi: bao lồi chỉnh hình
+  forms:
+    en: []
+    vi: []
+  home: N15/03-domains-of-holomorphy/03-dhol-hull
+  prerequisites: [holomorphic-function-several]
+  mathlib: none
+- id: holomorphically-convex-domain
+  term:
+    en: holomorphically convex domain
+    vi: miền lồi chỉnh hình
+  forms:
+    en: []
+    vi: []
+  home: N15/03-domains-of-holomorphy/03-dhol-hull
+  prerequisites: [holomorphically-convex-hull]
+  mathlib: none
+- id: cartan-thullen-theorem
+  term:
+    en: Cartan-Thullen theorem
+    vi: định lý Cartan-Thullen
+  forms:
+    en: []
+    vi: []
+  home: N15/03-domains-of-holomorphy/05-dhol-theorem
+  prerequisites: [domain-of-holomorphy, domain-of-existence, holomorphically-convex-domain, polydisc]
+  mathlib: none
+- id: analytic-polyhedron
+  term:
+    en: analytic polyhedron
+    vi: khối đa diện giải tích
+  forms:
+    en: [analytic polyhedra]
+    vi: []
+  home: N15/03-domains-of-holomorphy/06-dhol-examples
+  prerequisites: [holomorphically-convex-domain, polydisc]
+  mathlib: none
+- id: hartogs-triangle
+  term:
+    en: Hartogs triangle
+    vi: tam giác Hartogs
+  forms:
+    en: []
+    vi: []
+  home: N15/03-domains-of-holomorphy/06-dhol-examples
+  prerequisites: [domain-of-holomorphy, reinhardt-domain]
+  mathlib: none
+- id: polynomially-convex-set
+  term:
+    en: polynomially convex set
+    vi: tập lồi đa thức
+  forms:
+    en: []
+    vi: []
+  home: N15/03-domains-of-holomorphy/08-dhol-polynomial
+  prerequisites: [holomorphically-convex-hull]
+  mathlib: none
+- id: plurisubharmonic-function
+  term:
+    en: plurisubharmonic function
+    vi: hàm đa điều hòa dưới
+  forms:
+    en: []
+    vi: []
+  home: N15/04-pseudoconvexity/04-plsh-functions
+  prerequisites: [subharmonic-function, holomorphic-function-several]
+  mathlib: none
+- id: levi-form
+  term:
+    en: Levi form
+    vi: dạng Levi
+  forms:
+    en: []
+    vi: []
+  home: N15/04-pseudoconvexity/04-plsh-functions
+  prerequisites: [plurisubharmonic-function, wirtinger-derivatives]
+  mathlib: none
+- id: hartogs-separate-analyticity
+  term:
+    en: Hartogs' theorem on separate analyticity
+    vi: định lý Hartogs về tính giải tích theo từng biến
+  forms:
+    en: []
+    vi: []
+  home: N15/04-pseudoconvexity/03-plsh-separate
+  prerequisites: [holomorphic-function-several, subharmonic-function]
+  mathlib: none
+- id: pseudoconvex-domain
+  term:
+    en: pseudoconvex domain
+    vi: miền giả lồi
+  forms:
+    en: []
+    vi: []
+  home: N15/04-pseudoconvexity/05-plsh-pseudoconvex
+  prerequisites: [plurisubharmonic-function, exhaustion-function]
+  mathlib: none
+- id: plurisubharmonic-hull
+  term:
+    en: plurisubharmonic hull
+    vi: bao đa điều hòa dưới
+  forms:
+    en: []
+    vi: []
+  home: N15/04-pseudoconvexity/05-plsh-pseudoconvex
+  prerequisites: [plurisubharmonic-function]
+  mathlib: none
+- id: continuity-principle-discs
+  term:
+    en: continuity principle for discs
+    vi: nguyên lý liên tục cho các đĩa
+  forms:
+    en: []
+    vi: []
+  home: N15/04-pseudoconvexity/05-plsh-pseudoconvex
+  prerequisites: [pseudoconvex-domain]
+  mathlib: none
+- id: defining-function-boundary
+  term:
+    en: defining function of a boundary
+    vi: hàm xác định của biên
+  forms:
+    en: [defining function of the boundary]
+    vi: []
+  home: N15/04-pseudoconvexity/07-plsh-levi
+  prerequisites: [boundary]
+  mathlib: none
+- id: strongly-pseudoconvex-domain
+  term:
+    en: strongly pseudoconvex domain
+    vi: miền giả lồi mạnh
+  forms:
+    en: []
+    vi: []
+  home: N15/04-pseudoconvexity/07-plsh-levi
+  prerequisites: [levi-form, defining-function-boundary]
+  mathlib: none
+- id: tube-domain
+  term:
+    en: tube domain
+    vi: miền ống
+  forms:
+    en: []
+    vi: []
+  home: N15/04-pseudoconvexity/08-plsh-tubes
+  prerequisites: [pseudoconvex-domain, convex-set]
+  mathlib: none
+- id: hartogs-domain-radius
+  term:
+    en: Hartogs domain of a function
+    vi: miền Hartogs của một hàm
+  forms:
+    en: [Hartogs domain of the function]
+    vi: []
+  home: N15/04-pseudoconvexity/08-plsh-tubes
+  prerequisites: [pseudoconvex-domain, reinhardt-domain]
+  mathlib: none
+- id: weighted-l2-form
+  term:
+    en: 'weighted $L^2$ space of forms'
+    vi: 'không gian $L^2$ có trọng của các dạng'
+  forms:
+    en: ['weighted $L^2$ spaces of forms']
+    vi: []
+  home: N15/05-l2-estimates/04-dbar-weights
+  prerequisites: [form-of-type-pq, closed-operator]
+  mathlib: none
+- id: minimal-solution-dbar
+  term:
+    en: 'minimal solution of the $\bar\partial$-equation'
+    vi: 'nghiệm có chuẩn nhỏ nhất của phương trình $\bar\partial$'
+  forms:
+    en: []
+    vi: []
+  home: N15/05-l2-estimates/04-dbar-weights
+  prerequisites: [weighted-l2-form, dbar-equation]
+  mathlib: none
+- id: friedrichs-commutator-lemma
+  term:
+    en: Friedrichs' lemma on commutators
+    vi: bổ đề Friedrichs về hoán tử
+  forms:
+    en: []
+    vi: []
+  home: N15/05-l2-estimates/05-dbar-density
+  prerequisites: [mollifier, weighted-l2-form]
+  mathlib: none
+- id: bochner-kodaira-identity-flat
+  term:
+    en: 'basic identity for the $\bar\partial$-complex'
+    vi: 'đồng nhất thức cơ bản cho phức $\bar\partial$'
+  forms:
+    en: []
+    vi: []
+  home: N15/05-l2-estimates/06-dbar-identity
+  prerequisites: [levi-form, weighted-l2-form]
+  mathlib: none
+- id: hormander-l2-theorem
+  term:
+    en: 'Hörmander''s $L^2$ theorem'
+    vi: 'định lý $L^2$ của Hörmander'
+  forms:
+    en: []
+    vi: []
+  home: N15/05-l2-estimates/07-dbar-theorem
+  prerequisites: [bochner-kodaira-identity-flat, friedrichs-commutator-lemma, pseudoconvex-domain, hilbert-adjoint, riesz-frechet-theorem]
+- id: sheaf-of-relations
+  term:
+    en: sheaf of relations
+    vi: bó các quan hệ
+  forms:
+    en: []
+    vi: []
+  home: N15/09-coherent-sheaves/02-ochr-coherent
+  prerequisites: [sheaf, stalk]
+  mathlib: none
+- id: coherent-analytic-sheaf
+  term:
+    en: coherent analytic sheaf
+    vi: bó giải tích mạch lạc
+  forms:
+    en: []
+    vi: []
+  home: N15/09-coherent-sheaves/02-ochr-coherent
+  prerequisites: [sheaf-of-relations, holomorphic-function-several]
+  mathlib: none
+- id: oka-coherence-theorem
+  term:
+    en: Oka's coherence theorem
+    vi: định lý mạch lạc Oka
+  forms:
+    en: []
+    vi: []
+  home: N15/09-coherent-sheaves/03-ochr-oka
+  prerequisites: [coherent-analytic-sheaf, weierstrass-division-analytic, weierstrass-preparation-theorem]
+  mathlib: none
+- id: ideal-sheaf-analytic-set
+  term:
+    en: ideal sheaf of an analytic set
+    vi: bó iđêan của tập giải tích
+  forms:
+    en: []
+    vi: []
+  home: N15/09-coherent-sheaves/05-ochr-cartan
+  prerequisites: [complex-analytic-set, sheaf]
+  mathlib: none
+- id: cartan-coherence-theorem
+  term:
+    en: Cartan's coherence theorem
+    vi: định lý mạch lạc Cartan
+  forms:
+    en: []
+    vi: []
+  home: N15/09-coherent-sheaves/05-ochr-cartan
+  prerequisites: [ideal-sheaf-analytic-set, oka-coherence-theorem, local-parametrization-theorem]
+  mathlib: none
+- id: complex-space
+  term:
+    en: complex space
+    vi: không gian phức
+  forms:
+    en: []
+    vi: []
+  home: N15/09-coherent-sheaves/06-ochr-spaces
+  prerequisites: [ideal-sheaf-analytic-set, coherent-analytic-sheaf]
+  mathlib: none

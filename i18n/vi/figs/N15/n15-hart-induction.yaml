@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-hart-induction.py in Vietnamese.
+'holomorphic in': 'chỉnh hình theo'
+'no condition': 'không có điều kiện'
+alt:
+  n15-hart-induction: "Một bảng có bốn hàng. Hàng thứ nhất là f và có ba ô được tô màu, mỗi ô ứng với một trong ba vi phân. Ở mỗi hàng tiếp theo, ô cuối cùng được tô màu trở thành ô trống, nên hàng cuối có ba ô trống. Ở bên trái, một hình vuông biểu diễn tập mở nhỏ dần từ hàng này sang hàng sau, nhưng một hình vuông nhỏ tối màu, là đa đĩa đóng, luôn nằm bên trong. Ở bên phải là các biến mà các hệ số chỉnh hình theo đó: không có biến nào, biến thứ ba, hai biến cuối, tất cả các biến."

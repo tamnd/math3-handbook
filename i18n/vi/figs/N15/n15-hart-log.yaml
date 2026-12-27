@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-hart-log.py in Vietnamese.
+'(a)~absolute values': '(a)~giá trị tuyệt đối'
+'(b)~logarithms': '(b)~lôgarit'
+alt:
+  n15-hart-log: "Hai hình. Bên trái: các trục |z| và |w| từ 0 đến 2. Một vùng hình chữ L, là hợp của hai hình chữ nhật, được tô màu. Thêm vào đó là một vùng tối hơn nằm giữa đỉnh lõm (1, 1) và một đường cong từ (1, 2) đến (2, 1). Bên phải: chính các tập đó trong mặt phẳng lôgarit. Hợp của hai góc phần tư được tô màu, và phần tối hơn là một tam giác nằm dưới một đường thẳng."

@@ -1,0 +1,9 @@
+title: "Hiện tượng thác triển Hartogs"
+budget: 36
+concepts: [hartogs-figure, reinhardt-domain, logarithmically-convex-domain, cauchy-pompeiu-formula, cauchy-transform-plane, hartogs-extension-theorem, dolbeault-grothendieck-lemma]
+figures: [n15-hart-poles, n15-hart-figure, n15-hart-shell, n15-hart-log, n15-hart-transform, n15-hart-support, n15-hart-cutoff, n15-hart-riemann, n15-hart-induction]
+sources: [hormander1990, range1986, krantz2001, demailly2012, hartogs1906, bochner1943, ehrenpreis1961, dolbeault1953, merkerporten2006, maneelon2015, mathlib2026]
+source: content/N15-several-complex-variables/02-hartogs-extension/chapter.yaml
+source_hash: "1a0ab766"
+translator: agent
+reviewed_by: ""

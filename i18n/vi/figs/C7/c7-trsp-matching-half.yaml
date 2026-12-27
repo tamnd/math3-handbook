@@ -1,0 +1,3 @@
+# The words of figs/C7/c7-trsp-matching-half.py in Vietnamese. The figure has only math labels.
+alt:
+  c7-trsp-matching-half: 'Một đường tròn với tám thị trấn theo thứ tự A, B, C, F, G, D, E, H. Các thị trấn A, F, G, H là các hình vuông, các thị trấn khác là các chấm. Bên trong đường tròn, các đoạn nét liền nối A với F, 11 km, và G với H, 12 km. Các đường cong nét đứt nối F với G, 6 km, và H với A, 5 km.'

@@ -1,0 +1,3 @@
+# The figure a15-schz-induction has no words: only the Vietnamese alt text is needed.
+alt:
+  a15-schz-induction: 'Hai sơ đồ, mỗi sơ đồ gồm sáu nhóm con, với các đường nối một nhóm con với một nhóm con lớn hơn. Bên trái: G ở trên cùng, dưới nó là N và M, dưới cả hai là giao của N và M, rồi H ở dưới M, và 1 ở dưới cùng. Bên phải: cũng như vậy, với K thay cho M và Z thay cho giao. Trong cả hai sơ đồ, ba đường được vẽ đậm và có chỉ số m: từ N đến G, từ nhóm ở giữa phía dưới lên M hoặc K, và từ 1 đến H.'

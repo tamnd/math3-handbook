@@ -123,5 +123,5 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - Fixed points: Sections 1.2 to 1.4, 2.2, 2.4, 2.5, 2.7, 3.2 to 3.4 and 4.2 to 4.5. Then read Sections 12.2 to 12.8.
 - Capacities: Sections 1.2 to 1.4, 1.7 to 1.9, 2.2, 2.4, 2.5, 2.8, 3.2, 3.3 and 3.6. Then read Sections 6.2, 8.2, 8.3, 10.2, 10.4 to 10.8 and 11.2 to 11.9.
 - A course of one semester: Sections 1.2 to 1.4, 1.7, 1.8, 2.2 to 2.8 and 3.2 to 3.7. Then read Sections 4.2 to 4.4, 5.2 to 5.5, 5.8, 6.2, 6.4 and 6.5. Last come Sections 7.2 to 7.5, 8.2 to 8.5, 10.2, 10.4 to 10.8 and 11.2.
-- The path to Floer theory: Sections 1.2 to 1.8, 2.2, 2.4, 2.5, 2.8, 3.2 to 3.4 and 3.6. Then read Sections 4.2, 4.3, 4.7, 4.8, 6.2, 8.2, 8.3, 9.2, 9.4 and 9.6 to 9.8. Last come Sections 10.2, 10.4 to 10.8, 11.2, 11.6, 11.7, 12.2 to 12.5, 12.7 and 12.8.
+- The path to Floer theory: Sections 1.2 to 1.8, 2.2, 2.4, 2.5, 2.7, 2.8, 3.2 to 3.4 and 3.6. Then read Sections 4.2 to 4.5, 4.7, 4.8, 6.2, 8.2, 8.3, 9.2, 9.4 and 9.6 to 9.8. Last come Sections 10.2, 10.4 to 10.8, 11.2, 11.6, 11.7, 12.2 to 12.5, 12.7 and 12.8.
 - The path to complex geometry: Sections 1.2 to 1.5, 2.2 to 2.5, 2.7, 3.2, 3.3, 3.5 and 3.7. Then read Sections 4.2, 4.3, 5.2 to 5.5, 5.8, 6.2, 6.4, 6.5 and 6.8. Last come Sections 7.2 to 7.4, 7.6 to 7.8, 9.2 to 9.4 and 9.6.
