@@ -1,0 +1,6 @@
+# The labels of figs/N15/n15-hsev-polydisc.py in Vietnamese.
+'torus': 'hình xuyến'
+'(a)~bidisc': '(a)~song đĩa'
+'(b)~unit ball': '(b)~hình cầu đơn vị'
+alt:
+  n15-hsev-polydisc: "Hai hình với các trục |z| và |w|, chỉ gồm các giá trị không âm. Bên trái: một hình chữ nhật được tô màu có một đỉnh tại điểm (r1, r2). Cạnh bên phải và cạnh trên của hình chữ nhật được vẽ bằng nét đậm, và đỉnh này là một chấm có nhãn “hình xuyến”. Bên phải: một phần tư của một đĩa bán kính 1 được tô màu, có biên là một cung nét đậm."

@@ -16,7 +16,7 @@ assert np.allclose([sum(m for (p, q), m in COUNT.items() if p + q == k) for k in
 
 ALT = ("A square of nine boxes. The box in column p and row q, both from 0 to 2, has the type (p, q) and below it the "
        "number of basis forms: 1, 2, 1 in the lowest row, 2, 4, 2 in the middle row and 1, 2, 1 in the upper row. "
-       "Arrows to the right have the label d, arrows up have the label d bar.")
+       "Arrows to the right have the label del, arrows up have the label del bar.")
 
 
 @figure("n15-hsev-types", size=(WIDE * 0.8, 2.9), alt=ALT)
