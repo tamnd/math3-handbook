@@ -16,7 +16,7 @@ S. Cook defined NP-completeness in 1971 [@cook1971], and L. Levin found the same
 
 ## Where it goes
 
-C2 Algorithms continues this chapter. It treats more sorting methods, heaps and other data structures, graph algorithms such as minimum spanning trees and flows, dynamic programming, and the classes P and NP with reductions between problems. N1 Calculus defines limits in general, the symbols $o$ and $O$ near a point, and proves Stirling's formula.
+D12 Algorithms continues this chapter. It treats more sorting methods, heaps and other data structures, graph algorithms such as minimum spanning trees and flows, dynamic programming, and the classes P and NP with reductions between problems. N1 Calculus defines limits in general, the symbols $o$ and $O$ near a point, and proves Stirling's formula.
 
 ## Other books
 
