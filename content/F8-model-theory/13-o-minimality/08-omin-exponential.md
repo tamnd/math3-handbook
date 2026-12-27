@@ -12,7 +12,7 @@ A *restricted analytic function* is a function $f \colon \mathbb{R}^p \to \mathb
 The structure $\mathbb{R}_{\mathrm{an}}$ is o-minimal.
 :::
 
-The theorem goes back to work of Gabrielov on projections of sets that analytic functions define [@gabrielov1968], and van den Dries put it into the language of this chapter [@vandendries1986]. A statement with references is in [@bhardwajvandendries2022, Appendix].
+References for the proof are [@gabrielov1968] and [@vandendries1986], and a short account is in [@bhardwajvandendries2022, Appendix].
 
 The function $\sin(\pi x)$ on $[-1, 1]$ is a restricted analytic function. By scaling, the sine is definable in $\mathbb{R}_{\mathrm{an}}$ on each bounded interval. On all of $\mathbb{R}$ it is not, because of its zeros. The box must be closed: the function $\sin(1/x)$ is analytic on $(0, 1]$, but not on an open set that contains $[0, 1]$, and @ex:omin-oscillation shows that no o-minimal structure contains it.
 
@@ -24,7 +24,7 @@ Let $\mathbb{R}_{\mathrm{exp}}$ be the ordered field $\mathbb{R}$ with the funct
 The structure $\mathbb{R}_{\mathrm{exp}}$ is o-minimal. The ordered field $\mathbb{R}$ with the exponential function and all restricted analytic functions together is o-minimal too.
 :::
 
-The first statement is due to Wilkie [@wilkie1996]. He also described the definable sets: each one is a projection of the zero set of a polynomial in $x_1, \dots, x_n, e^{x_1}, \dots, e^{x_n}$. For the second statement see [@vandendriesmacintyremarker1994].
+The first statement is due to Wilkie [@wilkie1996]. His theorem also describes the definable sets: each one is a projection of the zero set of a polynomial in $x_1, \dots, x_n, e^{x_1}, \dots, e^{x_n}$ [@bhardwajvandendries2022, Appendix]. For the second statement see [@vandendriesmacintyremarker1994].
 
 With @cor:omin-elementary and the results of Sections 13.4 to 13.7 the theorem has many consequences. Here is one. For fixed $k$ look at all functions
 $$ x \mapsto c_1 x^{a_1} + \dots + c_k x^{a_k} \qquad (x > 0) $$
@@ -49,7 +49,7 @@ The last theorem connects definable sets with number theory. The *height* of a r
 Let $X \subseteq \mathbb{R}^n$ with $n \geq 1$ be definable in an o-minimal expansion of the ordered field $\mathbb{R}$. For each $\varepsilon > 0$ there is a constant $c$ such that $N(X \setminus X^{\mathrm{alg}}, T) \leq c \, T^{\varepsilon}$ for all $T \geq 1$.
 :::
 
-This is the theorem of Pila and Wilkie [@pilawilkie2006]. A proof that is written for readers of this chapter is in [@bhardwajvandendries2022].
+This is the theorem of Pila and Wilkie [@pilawilkie2006]. A proof with an appendix on o-minimal structures is in [@bhardwajvandendries2022].
 
 ::: example ex:omin-power-surface (An algebraic part)
 Let $X = \{(a, b, c) \in \mathbb{R}^3 : 1 < a, b < 2, \; c = a^b\}$, a definable set in $\mathbb{R}_{\mathrm{exp}}$. For each rational $q \in (1, 2)$ the curve of the points $(a, q, a^q)$ is semialgebraic and lies in $X^{\mathrm{alg}}$. By [@bhardwajvandendries2022, Introduction] these curves are all of $X^{\mathrm{alg}}$. So here $X \setminus X^{\mathrm{alg}}$ has no rational point at all, since $b$ is irrational on it.
