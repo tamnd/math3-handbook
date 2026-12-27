@@ -114,6 +114,6 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - The milestone: Sections 1.2 to 1.7, 2.2 to 2.5, 3.2 to 3.4, 5.2, 5.3 and 12.2 to 12.4.
 - A course of one semester: Chapters 1, 2 and 3, and Sections 4.1 to 4.5 and 5.1 to 5.6. Then Sections 7.1 to 7.4, 8.1 to 8.3 and 12.1 to 12.4.
 - The path to the planned volume C22 Mathematical Finance: Sections 1.1 to 1.7, Chapters 2 and 3, and Sections 4.1, 4.2, 4.5 and 5.1 to 5.6. Then Sections 7.1 to 7.4, 7.7, 8.1 to 8.3 and 10.1 to 10.7, and Chapter 11.
-- Diffusions and equations, for the planned volume P11 Stochastic PDE and for readers of N9: Sections 1.2 to 1.7 and 2.2 to 2.5, and Chapter 3. Then Sections 4.2, 4.5, 5.1 to 5.5 and 5.9, and Chapters 6 and 12.
-- The path to the planned volume P12 Schramm-Loewner Evolution and Liouville Quantum Gravity: Sections 1.2 to 1.7, 2.2 to 2.5 and 3.2 to 3.6. Then Sections 4.1 to 4.5, 5.2, 6.2, 6.3 and 6.8, and Chapter 9.
+- Diffusions and equations, for the planned volume P11 Stochastic PDE and for readers of N9: Sections 1.2 to 1.7 and 2.2 to 2.6, and Chapter 3. Then Sections 4.2, 4.5, 5.1 to 5.6, 5.8 and 5.9, and Chapters 6 and 12.
+- The path to the planned volume P12 Schramm-Loewner Evolution and Liouville Quantum Gravity: Sections 1.2 to 1.7, 2.2 to 2.5 and 3.2 to 3.6. Then Sections 4.1 to 4.5, 5.2, 6.1 to 6.3 and 6.8, and Chapter 9.
 - The path to the planned volume N35 Mean Field Games: Sections 1.2 to 1.7, 2.2 to 2.6 and 3.2 to 3.5. Then Sections 5.1 to 5.3 and 5.6, Chapter 10, and Sections 12.2 to 12.4.
