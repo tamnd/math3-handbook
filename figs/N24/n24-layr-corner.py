@@ -21,15 +21,15 @@ for _u, _a in zip(U, (0.189, 0.219, 0.234)):
 
 ALT = ("Left: a square with the corner 0 at the lower left. A dot x is on the lower side near the corner. Two segments go "
        "from x to the two ends of the left side, and the angle between them is marked. A dot y is on the left side. "
-       "Right: three falling curves over v from 0 to 1. For u = 0.4 the curve starts at 0.4 and is flat. For u = 0.2 it "
-       "starts at 0.8. For u = 0.1 it starts at 1.6 and falls fast.")
+       "Right: three falling curves over v from 0 to 1. For u = 0.4 the curve starts at 0.4 and falls slowly. For u = 0.2 "
+       "it starts at 0.8. For u = 0.1 it starts at 1.6 and falls fast.")
 
 
 @figure("n24-layr-corner", size=(FULL * 0.98, 2.4), panels=2, share=False, ratios=(1, 1.7), aspect="auto", alt=ALT)
 def corner(a, b):
     a.aspect = "equal"
     a.polygon([(0, 0), (1, 0), (1, 1), (0, 1)], color="ink", width=1.3)
-    a.segment((0, 0), (0, 1), color="accent", width=2.2)
+    a.segment((0, 0), (0, 1), color="series1", width=2.2)
     x = (0.2, 0)
     a.segment(x, (0, 1), color="muted", width=0.8)
     a.angle(x, (0, 1), (0, 0), r=11)

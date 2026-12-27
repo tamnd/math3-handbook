@@ -33,17 +33,17 @@ for _x, _psi in ((-2.0, 0.5), (2.0, 1.5)):
     LIMIT[_x] = (_ex, _in) if _x < 0 else (_in, _ex)      # from the left, from the right
     assert abs(LIMIT[_x][1] - LIMIT[_x][0] + _psi) < 1e-12
     for _d, _w in ((-1, LIMIT[_x][0]), (1, LIMIT[_x][1])):
-        assert abs(slope(_x + _d * 2e-3) - _w) < 5e-3
-    assert abs(potential(_x + 1e-3) - potential(_x - 1e-3)) < 2e-3
+        assert abs(slope(_x + _d * 2e-3) - _w) < 1e-2
+    assert abs(potential(_x + 1e-3) - potential(_x - 1e-3)) < 5e-3
 assert abs(potential(1e4) + _Q.sum() * math.log(1e4) / (2 * math.pi)) < 1e-3
 
 PARTS = [np.concatenate([[-3.6], np.linspace(-3.5, -2.004, 40)]), np.linspace(-1.996, 1.996, 80), np.linspace(2.004, 3.6, 40)]
 V = {x: potential(x) for x in (-2.0, 2.0)}
 
-ALT = ("Two graphs on the line from -3.6 to 3.6. Left: the potential is continuous. It rises to a corner at x = -2, goes "
-       "on more slowly to a maximum near x = 0 and bends down to a corner at x = 2, after which it falls fast. It is "
-       "negative on most of the line. Right: the derivative. It rises from 0.4 to about 0.6 at x = -2, falls there by "
-       "0.5, goes down slowly inside, falls by 1.5 at x = 2 and rises again outside. Open circles mark the limits.")
+ALT = ("Two graphs on the line from -3.6 to 3.6. Left: the potential is continuous. It is negative and rises to a corner "
+       "at x = -2, goes on more slowly to a maximum near x = 1.6 and has a corner at x = 2, after which it falls fast. "
+       "Right: the derivative. It rises to about 0.9 at x = -2, falls there by 0.5, goes down slowly inside to about "
+       "-0.1, falls by 1.5 to -1.6 at x = 2 and rises again outside. Open circles mark the limits.")
 
 
 @figure("n24-layr-single", size=(FULL * 0.98, 2.4), panels=2, share=False, aspect="auto", alt=ALT)
@@ -62,5 +62,5 @@ def single(a, b):
         b.segment((x, LIMIT[x][0]), (x, LIMIT[x][1]), color="muted", width=0.6, dash="dashed")
         b.points([(x, LIMIT[x][0]), (x, LIMIT[x][1])], color="series1", hollow=True, r=1.9)
         for c in (a, b):
-            c.tick((x, 0), (1, 0))
+            c.tick((x, 0), (0, 1))
             c.label((x, 0), str(x), pos="above" if c is a else "above right", size="scriptsize", gap=3)

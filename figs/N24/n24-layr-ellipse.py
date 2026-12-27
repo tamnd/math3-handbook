@@ -21,19 +21,20 @@ assert abs(abs(_u - math.exp(0.5) * math.cos(0.3)) / 3.79e-6 - 1) < 0.01
 LEVELS = (0.2, 0.35, 0.6, 1.0, 1.7, 2.8, 4.5)
 PATHS = {}
 for _c in LEVELS:
-    _pts = [(math.log(_c / math.cos(y)), y) for y in np.linspace(-1, 1, 801)]
-    PATHS[_c] = [p for p in _pts if (p[0] / 2) ** 2 + p[1] ** 2 < 1][::8]
+    _pts = [(math.log(_c / math.cos(y)), y) for y in np.linspace(-1, 1, 4001)]
+    _pts = [p for p in _pts if (p[0] / 2) ** 2 + p[1] ** 2 < 1]
+    PATHS[_c] = _pts[::40] + _pts[-1:]
     assert all(abs(math.exp(x) * math.cos(y) - _c) < 1e-12 for x, y in PATHS[_c]) and len(PATHS[_c]) > 20
 
 ALT = ("An ellipse with the half axes 2 and 1. On it are 32 dots, closer together near the ends of the long axis. Inside "
        "are seven level lines, which go from the lower to the upper part of the ellipse and bend to the right at both "
-       "ends. Their values rise from 0.2 on the left to 4.5 on the right.")
+       "ends. Their values rise from .2 on the left to 4.5 on the right.")
 
 
 @figure("n24-layr-ellipse", size=(FULL * 0.8, 2.5), alt=ALT)
 def ellipse(c):
     for v, pts in PATHS.items():
         c.curve(pts, color="series1", width=0.8)
-        c.label((math.log(v), 0), f"{v:g}", pos="center", size="scriptsize", color="series1", halo=True)
+        c.label((math.log(v), 0), f"{v:g}".removeprefix("0"), pos="center", size="scriptsize", color="series1", halo=True)
     c.curve([(2 * math.cos(s), math.sin(s)) for s in np.linspace(0, 2 * math.pi, 181)], color="ink", width=1.2)
     c.points([(2 * math.cos(t), math.sin(t)) for t in T], color="ink", r=1.8)

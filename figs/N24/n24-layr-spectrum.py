@@ -26,20 +26,21 @@ B = np.linspace(0, 1, 101)
 
 ALT = ("Curves over the half axis b from 0 to 1. A horizontal line is at -1/2. Eight curves start at 1/2 for b = 0 and "
        "fall to 0 at b = 1, each lower than the one before. Eight curves below the axis are their mirror images and start "
-       "at -1/2. Six dots at b = 1/2 are at 1/6, 1/18, 1/54 and at the same negative numbers.")
+       "at -1/2. A dashed vertical line is at b = 1/2. The six dots on it are at 1/6, 1/18, 1/54 and at the same negative numbers.")
 
 
 @figure("n24-layr-spectrum", size=(FULL * 0.8, 2.8), aspect="auto", alt=ALT)
 def spectrum(c):
-    c.axes(0, 1, -0.5, 0.5, xlabel="b", ylabel=r"\lambda", xticks=[0.5, 1], yticks=[-0.5, 0.5],
-           xticklabels=[r"\frac12", "1"], yticklabels=[r"-\frac12", r"\frac12"], over=0.05, zero="")
+    c.axes(0, 1, -0.5, 0.5, xlabel="b", ylabel=r"\lambda", xticks=[1], yticks=[-0.5, 0.5],
+           xticklabels=["1"], yticklabels=[r"-\frac12", r"\frac12"], over=0.05, zero="")
     for n in range(1, M + 1):
         for s, col in ((1, "series1"), (-1, "series2")):
             c.curve([(b, s * q(b) ** n / 2) for b in B], color=col, width=1.2 if n < 4 else 0.6)
     c.segment((0, -0.5), (1, -0.5), color="ink", width=1.6)
+    c.segment((0.5, -0.5), (0.5, 0.25), color="muted", width=0.6, dash="dashed")
+    c.label((0.5, -0.5), r"b = \tfrac12", pos="below", size="footnotesize", gap=4)
     for n in (1, 2, 3):
         c.points([(0.5, s * q(0.5) ** n / 2) for s in (1, -1)], color="ink", r=1.6)
-    for n, x in ((1, 0.3), (2, 0.2)):
-        for s, col in ((1, "series1"), (-1, "series2")):
-            c.label((x, s * q(x) ** n / 2), f"n = {n}", pos="above right" if s > 0 else "below right",
-                    size="scriptsize", color=col, gap=2) if n == 1 else None
+    for s, col in ((1, "series1"), (-1, "series2")):
+        c.label((0.3, s * q(0.3) / 2), "n = 1", pos="above right" if s > 0 else "below right", size="scriptsize",
+                color=col, gap=2)

@@ -30,7 +30,7 @@ CROSS = [t for t in np.linspace(0.05, 1.5, 4000) if abs(at(t, -0.8)[1]) < 3e-4]
 assert CROSS and 1 < at(CROSS[0], -0.8)[0] < 1.5   # a second point of the axis y = 0, so also the point for -t
 
 ALT = ("An ellipse as a thick curve. One curve runs outside it at a constant distance. One runs inside it and is flatter "
-       "at the ends. A third curve deep inside has four sharp points. It crosses itself on the long axis at two places, "
+       "at the ends. A third curve, in the middle, has four sharp points. It crosses itself on the long axis at two places, "
        "near the left and the right end. Sixteen short segments cross the outer curve, the ellipse and the first inner "
        "curve at right angles and end on the third curve.")
 
