@@ -634,7 +634,7 @@ volumes:
     budget: 400
     prerequisites: [A8]
     msc: ["20D", "20E", "20B"]
-    status: planned
+    status: writing
   - code: A16
     title: Cohen-Macaulay Rings
     slug: cohen-macaulay-rings
@@ -1019,7 +1019,7 @@ volumes:
     slug: integral-equations
     shelf: N
     level: graduate
-    budget: 498
+    budget: 502
     prerequisites: [N8]
     msc: ["45B", "45D", "45E", "47B", "47A", "30E"]
     status: writing

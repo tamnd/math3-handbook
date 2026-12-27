@@ -7,11 +7,12 @@ A = r"\exists x \, (P(x) \wedge \forall y \; x \leq y)"
 B = r"\forall y \, \exists x \, (x \leq y \vee Q(y))"
 C1, C2 = r"\exists x \, \forall y \; x \leq y", r"\forall y \, \exists x \; x \leq y"
 
-ALT = ("Two boxes that overlap. The left box is the language of A with the symbol P, the right box is the language of B "
-       "with the symbol Q, and the common part has the order symbol only. In the left box is the sentence A: some x with "
-       "P(x) is below all y. In the common part are two sentences: there is a least element, and below it each y has some "
-       "x below it or equal to it. In the right box is B: for each y there is x with x below y, or Q(y). Arrows lead from A "
-       "to the first interpolant, from there down to the second one, and from the second one to B.")
+ALT = ("Two boxes that overlap. The left box is the language of A with the symbol P, the right box is the language of "
+       "B with the symbol Q, and the common part has the order symbol only. In the left box is the sentence A: some x "
+       "with P(x) is below or equal to all y. In the common part are two sentences: the upper one says that there is a "
+       "least element, the lower one says that each y has some x below or equal to it. In the right box is B: for each "
+       "y there is x with x below or equal to y, or Q(y). Arrows lead from A to the first interpolant, from there down "
+       "to the second one, and from the second one to B.")
 
 
 @figure("f13-focl-interpolation", size=(FULL, 1.75), alt=ALT)
