@@ -16073,7 +16073,7 @@
   forms:
     en: [Haar spaces]
     vi: [các không gian Haar]
-  home: N23/12-best-approximation/02-chba-haar
+  home: N23/12-best-uniform-approximation/02-chba-haar
   prerequisites: [best-uniform-approximation]
   mathlib: none
 - id: kolmogorov-criterion
@@ -16083,7 +16083,7 @@
   forms:
     en: ["Kolmogorov's criterion", criterion of Kolmogorov]
     vi: []
-  home: N23/12-best-approximation/03-chba-alternation
+  home: N23/12-best-uniform-approximation/03-chba-alternation
   prerequisites: [best-uniform-approximation]
   mathlib: none
 - id: haar-alternation-theorem
@@ -16093,7 +16093,7 @@
   forms:
     en: []
     vi: []
-  home: N23/12-best-approximation/03-chba-alternation
+  home: N23/12-best-uniform-approximation/03-chba-alternation
   prerequisites: [haar-space, equioscillation]
   mathlib: none
 - id: strong-uniqueness
@@ -16103,7 +16103,7 @@
   forms:
     en: [theorem on strong uniqueness]
     vi: []
-  home: N23/12-best-approximation/04-chba-strong
+  home: N23/12-best-uniform-approximation/04-chba-strong
   prerequisites: [haar-space, kolmogorov-criterion]
   mathlib: none
 - id: exchange-method
@@ -16113,7 +16113,7 @@
   forms:
     en: [exchange methods]
     vi: []
-  home: N23/12-best-approximation/05-chba-exchange
+  home: N23/12-best-uniform-approximation/05-chba-exchange
   prerequisites: [haar-alternation-theorem]
   mathlib: none
 - id: rational-function-type
@@ -16123,7 +16123,7 @@
   forms:
     en: []
     vi: []
-  home: N23/12-best-approximation/08-chba-rational
+  home: N23/12-best-uniform-approximation/08-chba-rational
   prerequisites: []
   mathlib: none
 - id: newman-rational-theorem
@@ -16133,7 +16133,7 @@
   forms:
     en: []
     vi: []
-  home: N23/12-best-approximation/08-chba-rational
+  home: N23/12-best-uniform-approximation/08-chba-rational
   prerequisites: [rational-function-type]
   mathlib: none
 - id: double-layer-potential
