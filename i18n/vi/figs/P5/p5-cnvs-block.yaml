@@ -1,0 +1,6 @@
+# The labels of figs/P5/p5-cnvs-block.py in Vietnamese.
+'encoder': 'bộ mã hóa'
+'channel': 'kênh'
+'decoder': 'bộ giải mã'
+alt:
+  p5-cnvs-block: "Ba ô nằm trên một hàng, nối với nhau bằng các mũi tên từ trái sang phải. Thông điệp m đi vào bộ mã hóa. Từ x mũ n đi từ bộ mã hóa đến kênh, và từ y mũ n đi từ kênh đến bộ giải mã. Phép đoán m mũ nhọn đi ra khỏi bộ giải mã."
