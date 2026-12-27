@@ -73,7 +73,6 @@ $$ 1 - \rho_n^n \le d_n \le \sqrt{1 - \rho_n^{2n}} . $$ {#eq:cgla-product-bounds
 So $d_n \to 0$ if and only if $\rho_n^n \to 1$, and $d_n \to 1$ if and only if $\rho_n^n \to 0$. From $1 - u \le e^{-u}$ we get $\rho_n^n \le \exp(-\frac12 n H_n^2)$. If $H_n^2 \le 1$, then $1 - u \ge e^{-2u}$ for $u = \frac12 H_n^2 \le \frac12$ gives $\rho_n^n \ge \exp(-n H_n^2)$. If $H_n^2 > 1$, then $n H_n^2 > n$ and $\rho_n^n \le 2^{-n}$. Together these bounds give part 1.
 
 *Part 2.* Part 1 holds along every subsequence. The numbers $d_n$ come near $0$ or $1$ along a subsequence if and only if $n H_n^2$ goes to $0$ or to $\infty$ along a subsequence.
-
 :::
 
 If $H(P_\theta, P_{\theta_0})$ lies between two positive multiples of $\lvert \theta - \theta_0 \rvert$ near $\theta_0$, then $d_n$ stays away from $0$ and $1$ for parameters whose distance has the order $1/\sqrt n$. This is so in smooth models (@sec:cgla-dqm). For $N(0, 1)$ and $N(h/\sqrt n, 1)$ the affinity is $e^{-h^2/(8n)}$, so $n H_n^2 \to \frac{h^2}{4}$. For the uniform laws on $(0, 1)$ and $(0, 1 + t)$, $t > 0$, the affinity is $(1 + t)^{-1/2}$. So $H^2 \approx t$, and the order is $\frac1n$.
