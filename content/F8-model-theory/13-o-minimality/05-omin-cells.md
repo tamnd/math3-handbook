@@ -15,7 +15,7 @@ is a cell of dimension $d + 1$.
 A **cell in an o-minimal structure** is a set that arises in this way.
 :::
 
-The cells in $M$ are the points and the intervals. A cell in $M^n$ is open if and only if its dimension is $n$. @fig:omin-cells shows cells in the plane.
+The cells in $M$ are the points and the intervals. A band over an open cell is open, since $f$ and $g$ are continuous. A graph contains no box, and projections of open sets are open. So by induction a cell in $M^n$ is open if and only if its dimension is $n$. @fig:omin-cells shows cells in the plane.
 
 ::: figure fig:omin-cells {fig=f8-omin-cells width=0.72}
 Cells in the plane: a point, a vertical segment without its ends, the graph of a function on an interval, and a band. Their dimensions are $0$, $1$, $1$ and $2$. The picture leaves out bands that go on to $\infty$ or $-\infty$.
@@ -70,7 +70,9 @@ Let $C \subseteq M^n$ be a cell of dimension $d$.
 :::
 
 ::: proof
-1. Use induction on $n$. Let $B = B' \times J$. The box $B'$ contains a box $B''$ in an open cell $C$ of the decomposition of $M^{n-1}$. Let $f_1 < \dots < f_k$ be the functions on $C$. Take $x \in B''$ and an interval $(u, v) \subseteq J$ whose closure contains no $f_i(x)$. By continuity no $f_i$ takes a value in $(u, v)$ on some smaller box around $x$. The product of this box with $(u, v)$ lies in one band. 2. Take a decomposition compatible with all $A_i$. By 1 the given box contains a box in one cell, and this cell lies in some $A_i$.
+1. Use induction on $n$. Let $B = B' \times J$. The box $B'$ contains a box $B''$ in an open cell $C$ of the decomposition of $M^{n-1}$. Let $f_1 < \dots < f_k$ be the functions on $C$. Take $x \in B''$ and an interval $(u, v) \subseteq J$ whose closure contains no $f_i(x)$. By continuity no $f_i$ takes a value in $(u, v)$ on some smaller box around $x$. The product of this box with $(u, v)$ lies in one band.
+
+2. Take a decomposition compatible with all $A_i$. By 1 the given box contains a box in one cell, and this cell lies in some $A_i$.
 :::
 
 ::: lemma lem:omin-joint (Joint continuity)
@@ -97,7 +99,7 @@ Fix $t_0 \in I$. Choose an interval $J$ around $\beta(t_0)$ such that $\beta_-(t
 
 2. Let $t_0 \in I$ and $A_{t_0} = \{r_1 < \dots < r_k\}$. The pairs $(t_0, r_i)$ are normal. By continuity we can take disjoint intervals $J_i$ and the same interval $V$ around $t_0$ for all $i$. So over $V$ there are continuous functions $h_1 < \dots < h_k$ with graphs in $A$ and $h_i(t_0) = r_i$. We claim that $\lvert A_t \rvert = k$ for all $t$ near $t_0$.
 
-Suppose that this is false, for example on the right. By @lem:omin-germs we have $\lvert A_t \rvert \geq k + 1$ on some interval $(t_0, q)$. Let $g_1(t) < \dots < g_{k+1}(t)$ be the first $k + 1$ elements of $A_t$. By @cor:omin-limits each $g_j(t)$ has a limit $s_j \in M_\infty$ for $t \to t_0$. The pair $(t_0, s_j)$ is normal, and each $V' \times J'$ around it contains points of $A$. So near it $A$ is the graph of a continuous function $h$, and $g_j(t) = h(t)$ for $t$ near $t_0$. Hence $s_j = h(t_0) \in A_{t_0}$. The set $A_{t_0}$ has $k$ elements, so two neighboring limits are equal, $s_j = s_{j+1}$. Then $g_j(t) = h(t) = g_{j+1}(t)$ near $t_0$, a contradiction.
+Suppose that this is false, for example on the right. By @lem:omin-germs we have $\lvert A_t \rvert \geq k + 1$ on some interval $(t_0, q)$. Let $g_1(t) < \dots < g_{k+1}(t)$ be the first $k + 1$ elements of $A_t$. By @cor:omin-limits each $g_j(t)$ has a limit $s_j \in M_\infty$ for $t \to t_0$. The pair $(t_0, s_j)$ is normal, and each $V' \times J'$ around it contains points of $A$. So near it $A$ is the graph of a continuous function $h$, and $g_j(t) = h(t)$ for $t$ near $t_0$. Hence $s_j = h(t_0) \in A_{t_0}$. For $k = 0$ this is already a contradiction. For $k \geq 1$ the set $A_{t_0}$ has $k$ elements, so two neighboring limits are equal, $s_j = s_{j+1}$. Then $g_j(t) = h(t) = g_{j+1}(t)$ near $t_0$, a contradiction.
 
 So the number $\lvert A_t \rvert$ is constant near each point, and since $I$ is definably connected it is a constant $k$. Let $f_i(t)$ be the $i$-th element of $A_t$. Near $t_0$ we have $f_i = h_i$, so $f_i$ is continuous.
 :::

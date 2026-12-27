@@ -100,7 +100,7 @@ The closed unit disc in two decompositions. Left: $2$ points, $2$ arcs and $1$ o
 :::
 
 ::: pitfall
-For the surfaces of topology the Euler characteristic of an open interval is often taken to be $1$, the same as for a point, since the interval can be shrunk to a point. The number $E$ is a different one: it gives $-1$ to an open interval. It is additive, and continuous deformation does not keep it.
+In topology the Euler characteristic of an open interval is often taken to be $1$, the same as for a point, since the interval can be shrunk to a point. The number $E$ is a different one: it gives $-1$ to an open interval. It is additive, and continuous deformation does not keep it.
 :::
 
 There is a converse. If the structure expands a real closed field, two definable sets of dimension $1$ with the same Euler characteristic have a definable bijection between them (@exr:omin-same-numbers).

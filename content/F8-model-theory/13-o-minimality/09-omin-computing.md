@@ -10,7 +10,7 @@ Over a point $a$ of the first axis the cells are given by the real roots of the 
 
 Write $p_i = c_i(x) \, q_i(x, y)$, where $c_i \in \mathbb{Q}[x]$ is the greatest common divisor of the coefficients of $p_i$ as a polynomial in $y$. So $q_i$ is primitive (@def:pring-primitive). Let $P$ be the product of the different irreducible factors of $q_1 \cdots q_m$ in $\mathbb{Q}[x, y]$, and $P = 1$ if there are none. Then $P$ is primitive in $\mathbb{Q}[x][y]$ and has no multiple factor. By Gauss's lemma (@thm:pring-gauss-lemma) it has no multiple factor in $\mathbb{Q}(x)[y]$ either. The program finds $P$ without factoring, by greatest common divisors.
 
-Let $\ell \in \mathbb{Q}[x]$ be the leading coefficient of $P$ as a polynomial in $y$, and let $P'$ be its derivative with respect to $y$. If $P$ has degree at least $2$ in $y$, let $\rho = \operatorname{Res}(P, P') \in \mathbb{Q}[x]$, computed as a determinant (@exr:splf-sylvester). Otherwise let $\rho = 1$. The polynomials $P$ and $P'$ have no common root in an extension of $\mathbb{Q}(x)$, so $\rho \neq 0$.
+Let $\ell \in \mathbb{Q}[x]$ be the leading coefficient of $P$ as a polynomial in $y$, and let $P'$ be its derivative with respect to $y$. If $P$ has degree at least $2$ in $y$, let $\rho = \operatorname{Res}(P, P') \in \mathbb{Q}[x]$, computed as a determinant (@exr:splf-sylvester). The exercise treats monic polynomials. If $f$ of degree $m$ is multiplied by $a$ and $g$ of degree $n$ by $b$, the resultant and the determinant are both multiplied by $a^n b^m$. So they agree in general. If the degree of $P$ in $y$ is at most $1$, let $\rho = 1$. The polynomials $P$ and $P'$ have no common root in an extension of $\mathbb{Q}(x)$, so $\rho \neq 0$.
 
 ::: algorithm alg:omin-plane-cells (Cells of the plane)
 Input: polynomials $p_1, \dots, p_m \neq 0$ in $\mathbb{Q}[x, y]$. Output: a decomposition of $\mathbb{R}^2$ into cells, with the sign of each $p_i$ on each cell.
@@ -26,7 +26,7 @@ Let $I$ be one of the intervals between the cuts. The number $k$ of the real roo
 :::
 
 ::: proof
-We use @lem:omin-fiber-count in the ordered field $\mathbb{R}$ for the set $A$ of all $(t, y)$ with $t \in I$ and $P(t, y) = 0$. Let $t_0 \in I$. Since $\ell(t_0) \neq 0$, the determinant for $\rho$ at $t_0$ is the resultant of $P(t_0, y)$ and its derivative. It is not $0$. So all roots of $P(t_0, y)$ are simple. We show that $t_0$ is good.
+We use @lem:omin-fiber-count in the ordered field $\mathbb{R}$ for the set $A$ of all $(t, y)$ with $t \in I$ and $P(t, y) = 0$. Let $t_0 \in I$. Then $\ell(t_0) \neq 0$. If $P$ has degree at least $2$ in $y$, the determinant for $\rho$ at $t_0$ is the resultant of $P(t_0, y)$ and its derivative. It is not $0$, so all roots of $P(t_0, y)$ are simple. In degree $1$ the only root is simple. We show that $t_0$ is good.
 
 By @lem:rcfm-root-bound for $P(t, y) / \ell(t)$ there is a continuous function on $I$ that bounds the absolute values of all roots. So $(t_0, \pm\infty)$ is normal. If $P(t_0, r) \neq 0$, then $P \neq 0$ in a box around $(t_0, r)$, and $(t_0, r)$ is normal.
 

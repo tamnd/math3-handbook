@@ -13,7 +13,7 @@ The structure $\mathfrak{M}$ has **definable choice** if for each definable $Z \
 An *expansion of an ordered group* is a structure $\mathfrak{M}$ with a definable operation that makes $(M, <)$ an ordered group. In the o-minimal case the group is abelian and divisible by @thm:omin-groups-fields. We write it as a sum. Fix one element $1 > 0$. In an ordered field we take the unit.
 
 ::: theorem thm:omin-choice (Definable choice)
-Let $\mathfrak{M}$ be an o-minimal expansion of an ordered group. Then $\mathfrak{M}$ has definable choice. The function $f$ for $Z$ has a definition with the parameters of $Z$ and the element $1$. In particular each definable [[equivalence-relation|equivalence relation]] on a definable set $X \subseteq M^n$ has a definable set of representatives.
+Let $\mathfrak{M}$ be an o-minimal expansion of an ordered group. Then $\mathfrak{M}$ has definable choice. The function $f$ for $Z$ has a definition with the parameters of $Z$, the parameters of the group operation and the element $1$. In particular each definable [[equivalence-relation|equivalence relation]] on a definable set $X \subseteq M^n$ has a definable set of representatives.
 :::
 
 ::: proof
@@ -23,7 +23,7 @@ For each nonempty definable $D \subseteq M$ we choose a point $e(D) \in D$ in th
 2. Otherwise let $a \in M \cup \{-\infty\}$ be the infimum of $D$, where $a = -\infty$ if $D$ has no lower bound. By @lem:omin-germs some interval $(a, q)$ lies in $D$ or misses $D$, and it cannot miss $D$. Let $b \in M_\infty$ be the supremum of all $q > a$ with $(a, q) \subseteq D$. Then $(a, b) \subseteq D$. Put
 $$ e(D) = \begin{cases} \frac{a + b}{2} & \text{if } a, b \in M , \\ a + 1 & \text{if } a \in M \text{ and } b = \infty , \\ b - 1 & \text{if } a = -\infty \text{ and } b \in M , \\ 0 & \text{if } a = -\infty \text{ and } b = \infty . \end{cases} $$
 
-The point $e(D)$ depends on the set $D$ only. For $n = 1$ let $f(x) = e(Z_x)$. The cases and the elements $a$ and $b$ are described by formulas in $x$, so $f$ is definable, and no parameter except $1$ is new.
+The point $e(D)$ depends on the set $D$ only. For $n = 1$ let $f(x) = e(Z_x)$. The cases and the elements $a$ and $b$ are described by formulas in $x$, so $f$ is definable, and no parameter is new except $1$ and those of the group operation.
 
 For $n > 1$ we use induction. Let $D \subseteq M^n$ be definable and nonempty. Let $D' \subseteq M^{n-1}$ be its projection to the first $n - 1$ coordinates, and let $c = e(D')$ be the point that the induction gives. The set $D_c = \{y \in M : (c, y) \in D\}$ is not empty. Put $e(D) = (c, e(D_c))$. Again $f(x) = e(Z_x)$ is definable.
 

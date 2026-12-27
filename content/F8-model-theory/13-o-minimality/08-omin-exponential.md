@@ -12,7 +12,7 @@ A *restricted analytic function* is a function $f \colon \mathbb{R}^p \to \mathb
 The structure $\mathbb{R}_{\mathrm{an}}$ is o-minimal.
 :::
 
-References for the proof are [@gabrielov1968] and [@vandendries1986], and a short account is in [@bhardwajvandendries2022, Appendix].
+References for the proof are [@gabrielov1968] and [@vandendries1986]. The appendix of [@bhardwajvandendries2022] describes the definable sets, without a proof.
 
 The function $\sin(\pi x)$ on $[-1, 1]$ is a restricted analytic function. By scaling, the sine is definable in $\mathbb{R}_{\mathrm{an}}$ on each bounded interval. On all of $\mathbb{R}$ it is not, because of its zeros. The box must be closed: the function $\sin(1/x)$ is analytic on $(0, 1]$, but not on an open set that contains $[0, 1]$, and @ex:omin-oscillation shows that no o-minimal structure contains it.
 
