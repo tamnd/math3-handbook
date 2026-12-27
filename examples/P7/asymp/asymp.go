@@ -63,7 +63,6 @@ func Delta(rows [][]float64, phi func([]float64) float64) (est, se float64) {
 // function q falls from lo to est, is at most c at est, and rises from est to
 // hi.
 func Ends(q func(float64) float64, est, lo, hi, c float64) (a, b float64) {
-	// region ends
 	search := func(in, out float64) float64 {
 		for range 100 {
 			mid := (in + out) / 2
@@ -76,7 +75,6 @@ func Ends(q func(float64) float64, est, lo, hi, c float64) (a, b float64) {
 		return in
 	}
 	return search(est, lo), search(est, hi)
-	// endregion
 }
 
 // BootstrapT returns the bootstrap-t interval with the level 1 - alpha for phi

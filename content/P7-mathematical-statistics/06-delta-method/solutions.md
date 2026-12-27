@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:dlth-projections
 1. $\mu_2 X_1 + \mu_1 X_2 - \mu_1 \mu_2$.
 2. For a fixed $x$ we have $E \max(x, X_2) = x \cdot x + \int_x^1 u \, du = x^2 + \frac12 (1 - x^2) = \frac12 (1 + x^2)$.
-3. No. It contains $\theta$ and the function $h_1$, which depend on the unknown law. It is a tool for proofs.
+3. The number $\theta$ and the function $h_1$. Both depend on the unknown law, so $\hat U_n$ is a tool for proofs and not an estimate.
 :::
 
 ::: answer chk:dlth-rank

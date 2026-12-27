@@ -54,9 +54,7 @@ Let $\gamma$ be a twice continuously differentiable map from a neighbourhood of 
 :::
 
 ::: exercise exr:dlth-boot-square {level=3}
-Let the data have the mean $0$ and the variance $\sigma^2 > 0$, and let $W_n = \sqrt n \, \bar X$. Show that
-$$ P^* \big( \bar X^{*2} < \bar X^2 \big) = \Phi \big( 2 \lvert W_n \rvert / \sigma \big) - \tfrac12 + o_P(1) . $$
-Conclude that the bootstrap is not consistent for $\varphi(x) = x^2$. Which random variable has a bootstrap law that is right in the limit for $n \bar X^2$?
+Let the data have the mean $0$ and the variance $\sigma^2 > 0$, and let $W_n = \sqrt n \, \bar X$. Show that $P^*(\bar X^{*2} < \bar X^2) = \Phi(2 \lvert W_n \rvert / \sigma) - \frac12 + o_P(1)$. Conclude that the bootstrap is not consistent for $\varphi(x) = x^2$. Which random variable has a bootstrap law that is right in the limit for $n \bar X^2$?
 :::
 
 ::: exercise exr:dlth-degenerate {level=4}

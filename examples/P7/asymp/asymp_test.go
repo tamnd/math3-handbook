@@ -43,6 +43,13 @@ func TestTable(t *testing.T) {
 		f += 2 * choose(20, k) * choose(20, 17-k) / choose(40, 17)
 	}
 	near(t, "Fisher", f, 0.0536, 5e-5)
+	near(t, "second table", Table{{10, 10}, {5, 15}}.Likelihood(), 2.706, 5e-4)
+	b, se := math.Log(12.0*15/(8*5)), math.Sqrt(1/12.0+1/8.0+1/5.0+1/15.0)
+	near(t, "log odds ratio", b, 1.504, 5e-4)
+	near(t, "log odds lower", b-1.959964*se, 0.153, 5e-4)
+	near(t, "log odds upper", b+1.959964*se, 2.855, 5e-4)
+	near(t, "odds lower", math.Exp(b-1.959964*se), 1.17, 5e-3)
+	near(t, "odds upper", math.Exp(b+1.959964*se), 17.4, 5e-2)
 }
 
 func TestConstants(t *testing.T) {
@@ -56,6 +63,11 @@ func TestConstants(t *testing.T) {
 	near(t, "efficiency", 0.5/v, 0.368, 5e-4)
 	near(t, "coverage", 2*Phi(1.959964/math.Sqrt(3))-1, 0.742, 5e-4)
 	near(t, "two variances", 2*Phi(-1.959964*math.Sqrt(0.4)), 0.215, 5e-4)
+	near(t, "quarter plane", Tail1(4.231)/2+math.Exp(-4.231/2)/4, 0.05, 5e-6)
+	near(t, "p of 3.1", Tail1(3.1), 0.078, 5e-4)
+	near(t, "bootstrap of a square", 2*Phi(-Quantile(0.75)/2), 0.736, 5e-4)
+	tail3 := Tail1(0.324) + 2*math.Sqrt(0.324)*Density(math.Sqrt(0.324))
+	near(t, "three degrees of freedom", tail3, 0.955, 5e-4)
 	near(t, "digamma", Digamma(1), -0.5772156649, 1e-9)
 	near(t, "trigamma", Trigamma(1), math.Pi*math.Pi/6, 1e-9)
 }
@@ -248,4 +260,9 @@ func TestPoissonSizes(t *testing.T) {
 	near(t, "likelihood ratio", lr, 2.314, 5e-4)
 	near(t, "Wald", w, 2, 1e-12)
 	near(t, "score", s, 2.5, 1e-12)
+	se := math.Sqrt(1.25 / 40)
+	near(t, "Wald lower", 1.25-1.959964*se, 0.904, 5e-4)
+	near(t, "Wald upper", 1.25+1.959964*se, 1.596, 5e-4)
+	near(t, "Wald lower, logarithm", 1.25*math.Exp(-1.959964*se/1.25), 0.947, 5e-4)
+	near(t, "Wald upper, logarithm", 1.25*math.Exp(1.959964*se/1.25), 1.649, 5e-4)
 }
