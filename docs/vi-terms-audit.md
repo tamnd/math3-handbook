@@ -5765,6 +5765,13 @@ Words that need a choice:
 | source, target (of a fast sum); near list, far list; tree of squares | điểm nguồn, điểm đích; danh sách gần, danh sách xa; cây các hình vuông |
 | bound (noun); lower bound, upper bound; to bound | cận; cận dưới, cận trên; chặn. Bound is never giới hạn, and chặn is only the verb |
 | stated without proof; conjecture; open | được phát biểu mà không chứng minh; giả thuyết; mở |
+| rate of failure, rate of an exponential law; rate of replacements | cường độ, as in P1; tốc độ thay thế |
+| comparison test; argument principle; pairing | tiêu chuẩn so sánh; nguyên lý acgumen, as in N5; phép ghép cặp |
+| slide (of Abel's problem); flux | máng trượt; thông lượng |
+| normed ring; trace ideal; sine kernel | vành định chuẩn; iđêan vết; nhân sin |
+| random walk; waveguide; photonic crystal; conductivity | bước đi ngẫu nhiên; ống dẫn sóng; tinh thể quang tử; độ dẫn điện |
+| trapezoid rule; Gauss rule | công thức hình thang; công thức Gauss, as in C1 |
+| short name of Chapter 9 in the chapter graph (Half-line) | Nửa trục, only in that box; nửa đường thẳng in the text |
 
 Terms that the plan homes, by chapter:
 

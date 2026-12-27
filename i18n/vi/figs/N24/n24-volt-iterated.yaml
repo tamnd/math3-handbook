@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-volt-iterated.py in Vietnamese.
+alt:
+  n24-volt-iterated: "Bốn đồ thị theo hiệu t trừ s từ 0 đến 1.6. Nhân thứ nhất là đường nằm ngang ở độ cao 1. Nhân thứ hai là đường thẳng qua gốc tọa độ với hệ số góc 1. Nhân thứ ba là một nửa của bình phương. Đồ thị của nhân thứ ba nằm dưới đồ thị của nhân thứ hai, và cắt đồ thị của nhân thứ nhất tại khoảng 1.41. Tổng của mọi nhân, vẽ bằng nét đứt, bắt đầu ở 1 và tăng đến khoảng 4.95."

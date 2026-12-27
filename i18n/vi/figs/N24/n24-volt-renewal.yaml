@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-volt-renewal.py in Vietnamese.
+alt:
+  n24-volt-renewal: "Ba đồ thị với thời gian từ 0 đến 12. Với n = 1, đồ thị là đường nét đứt nằm ngang ở độ cao một phần hai. Với n = 2, đồ thị tăng từ 0 đến một phần hai mà không dao động. Với n = 12, đồ thị lúc đầu gần như bằng 0, có một đỉnh khoảng 0.7 ở gần thời điểm 2, rồi dao động quanh đường một phần hai với các dao động nhỏ dần."
