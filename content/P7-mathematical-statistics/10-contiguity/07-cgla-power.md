@@ -2,7 +2,7 @@
 title: The power near the hypothesis
 ---
 
-Now we can compare tests by their power near the hypothesis. This also proves two formulas that P2 gave without a proof.
+This section compares tests by their power near the hypothesis. It also proves two formulas that P2 gave without a proof.
 
 Parameters of the form $\theta_0 + h/\sqrt n$ are called **local alternatives**. If the power of the tests $\phi_n$ at $\theta_0 + h/\sqrt n$ goes to $\pi(h)$ for every $h$, then $\pi$ is their **asymptotic power function**.
 
@@ -19,7 +19,7 @@ By part 2 of @cor:cgla-linear the left side of @eq:cgla-influence converges unde
 
 The vector $c$ is the *slope* of the test. The number $k_n$ may contain an estimate, $k_n = \hat\tau_n z_\alpha$ with $\hat\tau_n \to \tau$. If the $k_n$ are numbers and the size goes to $\alpha$, then $k_n \to \tau z_\alpha$, because the limit law has a positive density.
 
-By the Cauchy-Schwarz inequality $c^{\mathsf T} h \le (h^{\mathsf T} I h)^{1/2}$. For a real parameter no slope is larger than $\sqrt I$, and the statistic $\Delta_n$ has this slope.
+By the Cauchy-Schwarz inequality $c^{\mathsf T} h \le (h^{\mathsf T} I h)^{1/2}$. For a real parameter no slope is larger than $\sqrt I$, and for $I > 0$ the statistic $\Delta_n$ has this slope.
 
 ::: example ex:cgla-sign-slope (Mean and signs)
 For $N(\theta, 1)$ at $\theta_0 = 0$ the mean has $\psi(x) = x$ and the slope $1 = \sqrt I$. The share of positive values has $\psi = \mathbf{1}\{x > 0\} - \frac12$, $\tau = \frac12$ and the slope $2 \varphi_0(0) = 0.7979$, as in @ex:cgla-sign. For the same power the sign test needs $1/0.7979^2 = 1.57$ times as many data, since $h = \sqrt n \, \theta$.
@@ -30,8 +30,8 @@ For $N(\theta, 1)$ at $\theta_0 = 0$ the mean has $\psi(x) = x$ and the slope $1
 The efficiency of @def:perm-are is a limit of least sample sizes. The next lemma finds it without a likelihood ratio.
 
 For each $\theta$ in $[0, \bar\theta)$ and each $n \ge n_0$ let the sample of size $n$ have a law $P_{n, \theta}$. Let $\mu$ and $\tau$ be real functions of $\theta$, and let $T_n$ and $\hat\tau_n > 0$ be statistics. The test rejects the hypothesis $\theta = 0$ if
-$$ S_n = \sqrt n \, \frac{T_n - \mu(0)}{\hat\tau_n} > c_n , $$ {#eq:cgla-studentized}
-where $c_n$ is the least number for which the size is at most $\alpha$. It exists, since $P_{n, 0}(S_n > c)$ is continuous from the right in $c$.
+$$ S_n = \sqrt n \, \frac{T_n - \mu(0)}{\hat\tau_n} > k_n , $$ {#eq:cgla-studentized}
+where $k_n$ is the least number for which the size is at most $\alpha$. It exists, since $P_{n, 0}(S_n > x)$ is continuous from the right in $x$.
 
 ::: lemma lem:cgla-sample-sizes (Least sample sizes) {lean="none: Mathlib has no tests and no power functions"}
 Let $0 < \alpha < \beta < 1$. Suppose:
@@ -46,7 +46,7 @@ $$ \theta^2 \, n(\theta) \to \big( z_\alpha + \Phi^{-1}(\beta) \big)^2 \, \frac{
 :::
 
 ::: proof
-*The critical values.* For $\theta_n = 0$ condition 2 gives $S_n \Rightarrow N(0, 1)$. For $\delta > 0$ the critical value $z_\alpha + \delta$ gives a size with a limit below $\alpha$, and $z_\alpha - \delta$ one above $\alpha$. Hence $c_n \to z_\alpha$.
+*The critical values.* For $\theta_n = 0$ condition 2 gives $S_n \Rightarrow N(0, 1)$. For $\delta > 0$ the critical value $z_\alpha + \delta$ gives a size with a limit below $\alpha$, and $z_\alpha - \delta$ one above $\alpha$. Hence $k_n \to z_\alpha$.
 
 *The power along a sequence.* Let $\theta_n \ge 0$, $\theta_n \to 0$, and let $\sqrt n \, \theta_n \to b \in [0, \infty]$ along a subsequence. We write
 $$ S_n = \frac{\tau(\theta_n)}{\hat\tau_n} \cdot \sqrt n \, \frac{T_n - \mu(\theta_n)}{\tau(\theta_n)} + \frac{\sqrt n \, ( \mu(\theta_n) - \mu(0) )}{\hat\tau_n} . $$
@@ -63,7 +63,7 @@ Let $b^* = (z_\alpha + \Phi^{-1}(\beta)) \, \tau(0)/\mu'(0)$. Since $\beta > \al
 
 So two such tests with the functions $\mu_1, \tau_1$ and $\mu_2, \tau_2$ have an efficiency in the sense of @def:perm-are, if each test takes the least critical value that keeps the level. The efficiency of test 2 with respect to test 1 is
 $$ \lim_{\theta \downarrow 0} \frac{n_1(\theta)}{n_2(\theta)} = \frac{\mu_2'(0)^2 / \tau_2(0)^2}{\mu_1'(0)^2 / \tau_1(0)^2} , $$ {#eq:cgla-efficiency}
-for all $\alpha < \beta$ and along every sequence $\theta \downarrow 0$. If @thm:cgla-slope holds for the same statistic with $\tau = \tau(0)$, both results describe the same limit law of $\sqrt n \, (T_n - \mu(0))$ under $h/\sqrt n$. So then the slope is $c = \mu'(0)/\tau(0)$.
+for all $\alpha < \beta$ and along every sequence $\theta \downarrow 0$. If @thm:cgla-slope holds for the same statistic with $\tau = \tau(0)$, the two limit laws under $h/\sqrt n$ agree. So the slope is $c = \mu'(0)/\tau(0)$.
 
 ## Three tests for a shift
 
@@ -72,7 +72,7 @@ Let $f$ be a density on $\mathbb{R}$ with a finite variance $\sigma^2 > 0$. The 
 
 1. For the sign test: $4 \sigma^2 f(0)^2$, if $f$ is symmetric about $0$ and continuous at $0$ with $f(0) > 0$.
 2. For Wilcoxon's signed-rank test: $12 \sigma^2 \big( \int f^2 \big)^2$, if $f$ is symmetric about $0$ and $\int f^2 < \infty$.
-3. For the rank-sum test against the t test for two samples: the same number as in part 2, if $\int f^2 < \infty$. Here $m$ values have the density $f(x)$ and $n$ have the density $f(x - \theta)$, with $N = m + n \to \infty$ and $m/N \to \lambda \in (0, 1)$. No symmetry is needed.
+3. For the rank-sum test against the t test for two samples: the same number as in part 2, if $\int f^2 < \infty$. Here $m$ values have the density $f(x)$ and $n$ have the density $f(x - \theta)$, with $N = m + n \to \infty$ and $m/N \to \nu \in (0, 1)$. No symmetry is needed.
 :::
 
 Part 1 proves @prop:perm-are-sign, and part 2 proves @eq:perm-are-wilcoxon. The model need not have local asymptotic normality, since $f$ may be uniform.
@@ -94,9 +94,9 @@ with $E R_n = 0$. Let $\zeta_1(\theta) = \operatorname{Var} F(e_1 + 2 \theta)$, 
 $$ E R_n^2 = \frac{4 (n - 2) \zeta_1 + 2 \zeta_2}{n (n - 1)} - \frac{4 \zeta_1}{n} = \frac{2 \zeta_2 - 4 \zeta_1}{n (n - 1)} \le \frac{1}{2 n (n - 1)} . $$ {#eq:cgla-rest-bound}
 This bound holds for all $\theta$ at once, so $\sqrt n \, R_n \to 0$ in probability under $\theta_n$. The variables $F(e_i + 2 \theta_n)$ are independent and bounded, and their variance goes to $\operatorname{Var} F(e_1) = \frac1{12}$ by dominated convergence. So @thm:lind-lindeberg-feller gives condition 2 with the constants $\tau(\theta) = \hat\tau_n = 1/\sqrt 3$. The quotient is $\mu'(0)^2/\tau(0)^2 = 4 (\int f^2)^2 \cdot 3$.
 
-*Two samples.* The sample size is $N$. Condition 1 holds as before. For the t test let $T_N = \bar Y - \bar X$, $\mu(\theta) = \theta$, $\tau^2 = \sigma^2/(\lambda (1 - \lambda))$ and $\hat\tau_N^2 = S_p^2 N^2/(mn)$ with the pooled variance $S_p^2$. Again the errors keep their joint law under a shift. For the rank-sum test let $T_N = \hat\theta$ be the share of the pairs with $X_i < Y_j$. The projection @eq:dlth-wilcoxon is true for any two laws. Here it reads
+*Two samples.* The sample size is $N$. Condition 1 holds as before. For the t test let $T_N = \bar Y - \bar X$, $\mu(\theta) = \theta$, $\tau^2 = \sigma^2/(\nu (1 - \nu))$ and $\hat\tau_N^2 = S_p^2 N^2/(mn)$ with the pooled variance $S_p^2$. Again the errors keep their joint law under a shift. For the rank-sum test let $T_N = \hat\theta$ be the share of the pairs with $X_i < Y_j$. The projection @eq:dlth-wilcoxon is true for any two laws. Here it reads
 $$ \hat\theta - \mu(\theta) = \frac1n \sum_{j=1}^n \big( F(e'_j + \theta) - \mu(\theta) \big) - \frac1m \sum_{i=1}^m \big( F(e_i - \theta) - 1 + \mu(\theta) \big) + \rho_{mn} , $$
-where $e_i$ and $e'_j$ are the errors and $E \rho_{mn}^2 \le \frac{1}{4mn}$ for every $\theta$. As before, all variances go to $\frac1{12}$ under $\theta_N \to 0$. So we can take the constants $\tau(\theta)^2 = \hat\tau_N^2 = 1/(12 \lambda (1 - \lambda))$. The difference $e'_1 - e_1$ has the density $\int f(x + u) f(x) \, dx$ at $u$. It is symmetric, continuous, and $\int f^2$ at $u = 0$. So $\mu(\theta) = P_\theta(X_1 < Y_1)$ has the derivative $\int f^2$. The quotient of $(\int f^2)^2 \cdot 12 \lambda (1 - \lambda)$ and $\lambda (1 - \lambda)/\sigma^2$ is $12 \sigma^2 (\int f^2)^2$.
+where $e_i$ and $e'_j$ are the errors and $E \rho_{mn}^2 \le \frac{1}{4mn}$ for every $\theta$. As before, all variances go to $\frac1{12}$ under $\theta_N \to 0$. So we can take the constants $\tau(\theta)^2 = \hat\tau_N^2 = 1/(12 \nu (1 - \nu))$. The difference $e'_1 - e_1$ has the density $\int f(x + u) f(x) \, dx$ at $u$. It is symmetric, continuous, and $\int f^2$ at $u = 0$. So $\mu(\theta) = P_\theta(X_1 < Y_1)$ has the derivative $\int f^2$. The quotient of $(\int f^2)^2 \cdot 12 \nu (1 - \nu)$ and $\nu (1 - \nu)/\sigma^2$ is $12 \sigma^2 (\int f^2)^2$.
 :::
 
 The efficiency of Wilcoxon's test is at least $0.864$ for every $f$ (@thm:perm-hodges-lehmann-bound). Four laws give the values below, and @fig:cgla-slopes shows two of them:
@@ -106,10 +106,10 @@ The efficiency of Wilcoxon's test is at least $0.864$ for every $f$ (@thm:perm-h
 | normal | $\frac2\pi = 0.637$ | $\frac3\pi = 0.955$ |
 | logistic | $\frac{\pi^2}{12} = 0.822$ | $\frac{\pi^2}{9} = 1.097$ |
 | Laplace | $2$ | $1.5$ |
-| uniform | $\frac13$ | $1$ |
+| uniform on $(-a, a)$ | $\frac13$ | $1$ |
 
 ::: figure fig:cgla-slopes {fig=p7-cgla-slopes width=0.98 panels=2}
-Asymptotic power functions $\Phi(c h - z_\alpha)$ at the level $5$ percent of the t test (solid), Wilcoxon's signed-rank test (dashed) and the sign test (dotted), for a shift $h \sigma/\sqrt n$. (a) Normal data. (b) Laplace data: the order of the three tests is reversed.
+Asymptotic power functions $\Phi(c h - z_\alpha)$ at the level $5$ percent of the t test (solid), Wilcoxon's signed-rank test (dashed) and the sign test (dotted), for a shift $h \sigma/\sqrt n$. Here $c$ is $\sigma$ times the slope. (a) Normal data. (b) Laplace data: the order of the three tests is reversed.
 :::
 
 ## Chi-squared statistics
@@ -129,7 +129,7 @@ By contiguity the rest is $o_P(1)$ under $\theta_0 + h_n/\sqrt n$ too. There $\D
 
 *One condition.* For $r = 1$ a chi-squared statistic does not see the sign of $\gamma$. A one-sided test of $\gamma(\theta) \le 0$ uses the signed root of Wald's statistic. It rejects if $\sqrt n \, \gamma(\hat\theta) > z_\alpha \hat v^{1/2}$, where $\hat v = \dot\gamma I^{-1} \dot\gamma^{\mathsf T}$ at $\hat\theta$. The proof of @thm:dlth-wilks shows that $\sqrt n \, \gamma(\hat\theta) = \dot\gamma I^{-1} \Delta_n + o_P(1)$ under $\theta_0$. So by @thm:cgla-slope its power at $\theta_0 + h/\sqrt n$ goes to
 $$ \Phi \Big( \frac{\dot\gamma h}{\sqrt{\dot\gamma I^{-1} \dot\gamma^{\mathsf T}}} - z_\alpha \Big) . $$ {#eq:cgla-one-sided}
-Section 10.9 shows that no test does better.
+Section 10.9 shows that no test that keeps the level near $\theta_0$ does better.
 
 ::: check chk:cgla-power
 1. Two tests have the slopes $1$ and $\frac12$. How many times more data does the second one need for the same power?

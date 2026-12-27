@@ -13,7 +13,7 @@ and for all vectors $h_n \to h$ in $\mathbb{R}^k$
 $$ \ln \frac{dP^n_{\theta_0 + h_n/\sqrt n}}{dP^n_{\theta_0}} = h^{\mathsf T} \Delta_n - \tfrac12 h^{\mathsf T} I h + o_P(1) . $$ {#eq:cgla-lan}
 :::
 
-A sequence of experiments with the properties @eq:cgla-delta and @eq:cgla-lan has **local asymptotic normality** at $\theta_0$. The matrix $I$ may be singular here.
+The model has **local asymptotic normality** at an inner point $\theta_0$ if @eq:cgla-delta and @eq:cgla-lan hold for a function $s$ with $E_{\theta_0} s = 0$ and $E_{\theta_0} s s^{\mathsf T} = I$. The matrix $I$ may be singular. For a given $h$ the laws at $\theta_0 + h/\sqrt n$ exist for all large $n$. Other sequences of experiments have it with an expansion of this form (@exr:cgla-regression).
 
 *Plan of the proof.* There may be no derivative of $\ln p_\theta(x)$ at a given $x$. So we expand in $\sqrt{p_\theta}$. The first order gives $h^{\mathsf T} \Delta_n$ and a first $-\frac14 h^{\mathsf T} I h$, and the squares give a second one.
 

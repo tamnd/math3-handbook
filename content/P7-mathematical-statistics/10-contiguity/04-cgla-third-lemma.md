@@ -43,7 +43,7 @@ By @cor:cgla-log-normal the sequences are mutually contiguous. Let $(X, W)$ have
 
 If $\sigma = 0$, then $W = 0$ and $\tau = 0$, and $R$ is the law of $X$. Let $\sigma > 0$. Then
 $$ X = \mu + \frac{\tau}{\sigma^2} \big( W + \tfrac12 \sigma^2 \big) + Y , \qquad Y \sim N \Big( 0, \, \Sigma - \frac{\tau \tau^{\mathsf T}}{\sigma^2} \Big) , $$
-where $Y$ is independent of $W$, because $Y$ and $W$ are jointly normal with the covariance $0$. The weight $e^W$ has the mean $1$ and depends only on $W$. So it does not change the law of $Y$, and $Y$ and $W$ stay independent. Since $w - (w + \frac12 \sigma^2)^2/(2 \sigma^2) = - (w - \frac12 \sigma^2)^2/(2 \sigma^2)$, it changes the law of $W$ to $N(\frac12 \sigma^2, \sigma^2)$. So under $R$ the first part of the sum has the mean $\mu + \tau$ and the covariance matrix $\tau \tau^{\mathsf T}/\sigma^2$. Together with $Y$ this is $N(\mu + \tau, \Sigma)$.
+where $Y$ is independent of $W$, because $Y$ and $W$ are jointly normal with the covariance $0$. The weight $e^W$ has the mean $1$ and depends only on $W$. So it does not change the law of $Y$, and $Y$ and $W$ stay independent. Since $w - (w + \frac12 \sigma^2)^2/(2 \sigma^2) = - (w - \frac12 \sigma^2)^2/(2 \sigma^2)$, it changes the law of $W$ to $N(\frac12 \sigma^2, \sigma^2)$. So with the weight $e^W$ the first part of the sum has the mean $\mu + \tau$ and the covariance matrix $\tau \tau^{\mathsf T}/\sigma^2$. Together with $Y$ this is $N(\mu + \tau, \Sigma)$.
 :::
 
 Only the mean moves. The shift $\tau$ is the covariance of the statistic with the logarithm of the ratio. If $\tau = 0$, the statistic has the same limit law under both sequences. For the statistic $\ln \frac{dQ_n}{dP_n}$ itself the shift is $\sigma^2$, so under $Q_n$ it converges to $N(+\frac12 \sigma^2, \sigma^2)$.
@@ -61,7 +61,7 @@ So under $Q_n$ we have $\sqrt n \, (\hat p - \frac12) \Rightarrow N(0.3989 \, h,
 :::
 
 ::: figure fig:cgla-third-lemma {fig=p7-cgla-third-lemma width=0.98 panels=2}
-The pairs of @ex:cgla-sign for $300$ samples of $100$ values from $N(0, 1)$, with $h = 1$. The horizontal axis is $\sqrt n \, (\hat p - \frac12)$, the vertical one $\ln (dQ_n/dP_n)$. (a) Each sample has the same weight. (b) The area of each point is proportional to the likelihood ratio. The cross marks the mean of the points in (a) and the weighted mean in (b). It moves from near $0$ to near the shift $\tau = 0.399$.
+The pairs of @ex:cgla-sign for $300$ samples of $100$ values from $N(0, 1)$, with $h = 1$. The horizontal axis is $\sqrt n \, (\hat p - \frac12)$, the vertical one $\ln (dQ_n/dP_n)$. (a) Each sample has the same weight. (b) The area of each point is proportional to the likelihood ratio. The cross marks the mean of the points in (a) and the weighted mean in (b). Its horizontal coordinate moves from near $0$ to near the shift $\tau = 0.399$.
 :::
 
 ::: check chk:cgla-third-lemma

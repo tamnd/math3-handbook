@@ -79,9 +79,9 @@ The converse is false. The constant sequences $P_n = N(0, 1)$ and $Q_n = N(1, 1)
 :::
 
 ::: solution exr:cgla-mean-limit
-Let $L_n = dQ_n/dP_n$. The function $\min(x, K)$ is bounded and continuous on $[0, \infty)$. By @eq:cgla-mean-ratio $E \min(V, K) = \lim_n E_{P_n} \min(L_n, K) \le 1$. For $K \to \infty$ monotone convergence gives $E V \le 1$.
-
 Let $P_n = N(0, 1)$, and let $Q_n$ have the density $(1 - c) \varphi_0(x) + c \, \varphi_0(x - n)$. The ratio is $1 - c + c \, e^{nx - n^2/2}$. It goes to $1 - c$ for every $x$, so $V = 1 - c$.
+
+Let $L_n = dQ_n/dP_n$. By @eq:cgla-split the $Q_n$-chance of $p_n > 0$ and $L_n \le K$ is $E_{P_n}[L_n \, \mathbf{1} \{L_n \le K\}]$. The function $x \, \mathbf{1} \{x \le K\}$ is bounded on $[0, \infty)$ and continuous except at $K$. So by @thm:wconv-mapping this mean goes to $E[V \, \mathbf{1} \{V \le K\}]$.
 :::
 
 ::: solution exr:cgla-poisson-zeros
@@ -183,19 +183,19 @@ The derivative $f' = g' f$ is integrable, so $f(x)$ has a limit for $x \to \inft
 ::: solution exr:cgla-best-scores
 Let $F$ be the distribution function of $f$, and $\varphi_f(u) = - \frac{f'}{f} (F^{-1}(u))$. For $h = 0$ all $F(X_i)$ and $F(Y_j)$ are uniform. The score of the location model is $s(y) = \varphi_f(F(y))$, so $\int_0^1 \varphi_f = 0$ and $\int_0^1 \varphi_f^2 = I$.
 
-*The ratio.* Only the $n$ data $Y_j$ change, and $\frac{h}{\sqrt N} = \frac{h_n}{\sqrt n}$ with $h_n \to h \sqrt{1 - \lambda}$. By @exr:cgla-location and @thm:cgla-lan the logarithm of the ratio is
-$$ \frac{h}{\sqrt N} \sum_{j=1}^n \varphi_f(F(Y_j)) - \tfrac12 h^2 (1 - \lambda) I + o_P(1) . $$
+*The ratio.* Only the $n$ data $Y_j$ change, and $\frac{h}{\sqrt N} = \frac{h_n}{\sqrt n}$ with $h_n \to h \sqrt{1 - \nu}$. By @exr:cgla-location and @thm:cgla-lan the logarithm of the ratio is
+$$ \frac{h}{\sqrt N} \sum_{j=1}^n \varphi_f(F(Y_j)) - \tfrac12 h^2 (1 - \nu) I + o_P(1) . $$
 
 *The statistic.* Let $T_N$ be the sum of the scores. In @thm:dlth-rank the constants $c$ are $1$ for the second sample and $0$ for the first one, and $C_N^2 = \frac{mn}{N}$. The theorem gives for $h = 0$
 $$ \frac{T_N - E T_N}{C_N} = \frac{1}{C_N} \Big( \frac mN \sum_{j=1}^n \varphi(F(Y_j)) - \frac nN \sum_{i=1}^m \varphi(F(X_i)) \Big) + o_P(1) . $$
 By @thm:lind-multivariate for each sample the two expressions have a joint normal limit law. Its covariance comes from the $Y_j$ only:
-$$ \tau = \lim \frac{1}{C_N} \cdot \frac mN \cdot \frac{h}{\sqrt N} \cdot n \int_0^1 \varphi \varphi_f \, du = h \sqrt{\lambda (1 - \lambda)} \int_0^1 \varphi \varphi_f \, du . $$
+$$ \tau = \lim \frac{1}{C_N} \cdot \frac mN \cdot \frac{h}{\sqrt N} \cdot n \int_0^1 \varphi \varphi_f \, du = h \sqrt{\nu (1 - \nu)} \int_0^1 \varphi \varphi_f \, du . $$
 
 *The power.* By @cor:cgla-shift $(T_N - E T_N)/C_N \Rightarrow N(\tau, \sigma_\varphi^2)$ under the alternatives. The critical values divided in the same way go to $\sigma_\varphi z_\alpha$. So the power goes to
-$$ \Phi \Big( h \sqrt{\lambda (1 - \lambda)} \; \frac{1}{\sigma_\varphi} \int_0^1 \varphi \varphi_f \, du - z_\alpha \Big) . $$
+$$ \Phi \Big( h \sqrt{\nu (1 - \nu)} \; \frac{1}{\sigma_\varphi} \int_0^1 \varphi \varphi_f \, du - z_\alpha \Big) . $$
 Since $\int \varphi_f = 0$, we can replace $\varphi$ by $\varphi - \bar\varphi$. By the Cauchy-Schwarz inequality the quotient is at most $\sqrt I$, with equality if and only if $\varphi = c_0 + c_1 \varphi_f$ almost everywhere with $c_1 > 0$. So $\varphi_f$ gives the largest limit power for $h > 0$ among these tests.
 
-*Three laws.* For the normal law $-f'/f = x$ and $\varphi_f(u) = \Phi^{-1}(u)$. For the logistic law $-f'/f = 2F - 1$ and $\varphi_f(u) = 2u - 1$: this is Wilcoxon's test. For the Laplace law $\varphi_f(u) = \operatorname{sgn}(u - \frac12)$: this test counts how many of the $Y_j$ lie above the median of all data.
+*Three laws.* For the normal law $-f'/f = x$ and $\varphi_f(u) = \Phi^{-1}(u)$. For the logistic law $-f'/f = 2F - 1$ and $\varphi_f(u) = 2u - 1$: this is Wilcoxon's test. For the Laplace law $\varphi_f(u) = \operatorname{sgn}(u - \frac12)$. With the scores $\varphi_f \big( \frac{i}{N + 1} \big)$ this test counts how many of the $Y_j$ lie above the median of all data. The limit is the same (@thm:dlth-rank). For odd $N$ a $Y_j$ that is the median counts one half.
 :::
 
 ::: solution exr:cgla-exponential-kernel
@@ -214,7 +214,7 @@ For $x \notin \mathcal{N}$ let $\kappa(x, \cdot)$ be this law, and for $x \in \m
 :::
 
 ::: solution exr:cgla-weights
-The exact law of the statistic under the hypothesis comes from $\prod_{i=1}^n \frac12 (1 + x^i)$. The weight of a sample is $e^{h Z_n - h^2/2}$ with $Z_n = \sqrt n \, \bar X$. The functions `SignedRankCritical` and `Weighted` in `examples/P7/local/` give, with a fixed seed:
+The exact law of the statistic under the hypothesis comes from $\prod_{i=1}^n \frac12 (1 + x^i)$. The weight of a sample is $e^{h Z_n - h^2/2}$ with $Z_n = \sqrt n \, \bar X$. The functions `SignedRankCritical` and `Weighted` in `examples/P7/local/` give, with a fixed seed, the following values. The number after $\pm$ is one estimated standard error.
 
 | $n$ | rejects from | size | power for $h = 1$ | power for $h = 2$ |
 | --- | --- | --- | --- | --- |
@@ -223,7 +223,7 @@ The exact law of the statistic under the hypothesis comes from $\prod_{i=1}^n \f
 | $40$ | $534$ | $0.0486$ | $0.243 \pm 0.004$ | $0.593 \pm 0.020$ |
 | limit | | $0.05$ | $0.2522$ | $0.6216$ |
 
-The number after $\pm$ is one standard error. The limit is $\Phi(h \sqrt{3/\pi} - z_{0.05})$. For $n = 10$ the smaller size explains a part of the difference to the limit. For $h = 2$ the weights have the variance $e^4 - 1 = 53.6$, and the standard errors are $4$ to $8$ times larger than for $h = 1$. There a simulation under the alternative itself is better.
+The limit is $\Phi(h \sqrt{3/\pi} - z_{0.05})$. For $n = 10$ the smaller size explains a part of the difference to the limit. For $h = 2$ the likelihood ratio has the variance $e^4 - 1 = 53.6$. The mean of the squares of weight times test is $e^{h^2}$ times the power at $2h$. This gives true standard errors of about $0.023$ for $h = 2$. They are about $6$ times larger than for $h = 1$, and the estimates of them vary much. There a simulation under the alternative itself is better.
 :::
 
 ::: solution exr:cgla-lean

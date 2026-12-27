@@ -62,10 +62,8 @@ jointly for finitely many $h$. The limit is the likelihood ratio of the laws of 
 
 So for $h \ge 0$ the ratios have the limits of one observation from an exponential law with an unknown starting point $h$. The rate is $n$ and not $\sqrt n$, and there is no local asymptotic normality.
 
-For $\theta_0 = 1$, $h = 1$ and $n = 100$ the distance is $1 - 0.99^{100} = 0.6340$, and the limit is $1 - e^{-1} = 0.6321$.
-
 ::: check chk:cgla-test-bounds
-1. Let $k = 2$, let $I$ have the diagonal $1, 1$ and the other entries $\rho$, and let $\psi(\theta) = \theta_1$. Find the bound. What does the unknown $\theta_2$ cost?
+1. Let $k = 2$, let $I$ have the diagonal $1, 1$ and the other entries $\rho$ with $\lvert \rho \rvert < 1$, and let $\psi(\theta) = \theta_1$. Find the bound. What does the unknown $\theta_2$ cost?
 2. In that model a test keeps the level only at $\theta_0$ itself. What is the largest limit power at $h = (1, 1)$?
 3. For the uniform law, find the limit of the total variation distance between the samples for $\theta_0$ and for $\theta_0 - h/\sqrt n$ with $h > 0$.
 :::

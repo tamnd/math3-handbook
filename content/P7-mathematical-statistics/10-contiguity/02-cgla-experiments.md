@@ -75,7 +75,7 @@ So $d_n \to 0$ if and only if $\rho_n^n \to 1$, and $d_n \to 1$ if and only if $
 *Part 2.* Part 1 holds along every subsequence. The numbers $d_n$ come near $0$ or $1$ along a subsequence if and only if $n H_n^2$ goes to $0$ or to $\infty$ along a subsequence.
 :::
 
-If $H(P_\theta, P_{\theta_0})$ lies between two positive multiples of $\lvert \theta - \theta_0 \rvert$ near $\theta_0$, then $d_n$ stays away from $0$ and $1$ for parameters whose distance has the order $1/\sqrt n$. This is so in smooth models (@sec:cgla-dqm). For $N(0, 1)$ and $N(h/\sqrt n, 1)$ the affinity is $e^{-h^2/(8n)}$, so $n H_n^2 \to \frac{h^2}{4}$. For the uniform laws on $(0, 1)$ and $(0, 1 + t)$, $t > 0$, the affinity is $(1 + t)^{-1/2}$. So $H^2 \approx t$, and the order is $\frac1n$.
+If $H(P_\theta, P_{\theta_0})$ lies between two positive multiples of $\lvert \theta - \theta_0 \rvert$ near $\theta_0$, then $d_n$ stays away from $0$ and $1$ for parameters whose distance has the order $1/\sqrt n$. This is so in smooth models with an invertible information matrix (@sec:cgla-dqm). For $N(0, 1)$ and $N(h/\sqrt n, 1)$ the affinity is $e^{-h^2/(8n)}$, so $n H_n^2 \to \frac{h^2}{4}$. For the uniform laws on $(0, 1)$ and $(0, 1 + t)$, $t > 0$, the affinity is $(1 + t)^{-1/2}$. So $H^2 \approx t$, and the order is $\frac1n$.
 
 The distance does not decide about contiguity. In the second pair of @ex:cgla-not-contiguous $n H_n^2 \to h$ is bounded, but $Q_n^n$ is not contiguous to $P_n^n$.
 

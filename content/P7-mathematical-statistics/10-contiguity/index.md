@@ -16,7 +16,7 @@ After this chapter you can:
 - find the limit law of a statistic under a near alternative from a limit law under the hypothesis;
 - show and use that a model has local asymptotic normality;
 - compare tests by their slopes, and find sample sizes from them;
-- say which power near the hypothesis no test can pass.
+- say which limit power no test can pass if it keeps the level near $\theta_0$.
 
 ## Prerequisites
 

@@ -11,7 +11,7 @@ Let $d_{TV}(P_n, Q_n) \to 0$. Show that the sequences are mutually contiguous. I
 :::
 
 ::: exercise exr:cgla-mean-limit {level=1}
-Let $dQ_n/dP_n \Rightarrow V$ under $P_n$. Show that $E V \le 1$. For each $c \in [0, 1]$ give two sequences with $E V = 1 - c$.
+Let $dQ_n/dP_n \Rightarrow V$ under $P_n$. For each $c \in [0, 1]$ give sequences with $E V = 1 - c$. Show also that $Q_n(dQ_n/dP_n > K) \to 1 - E[V \, \mathbf{1}\{V \le K\}]$ for every $K > 0$ with $P(V = K) = 0$. Where $p_n = 0$, the ratio counts as larger than $K$.
 :::
 
 ::: exercise exr:cgla-poisson-zeros {level=1}
@@ -55,7 +55,7 @@ Let $f(x) = 0$ for $x < 0$ and $f(x) = e^{g(x)}$ for $x \ge 0$, where $g$ has a 
 :::
 
 ::: exercise exr:cgla-best-scores {level=3}
-Of $N$ data, $m$ have the density $f(x)$ and $n$ have the density $f(x - h/\sqrt N)$, with $\frac mN \to \lambda \in (0, 1)$. Let $f$ satisfy the conditions of @exr:cgla-location. A test rejects for large values of the sum of the scores $a(R)$ over the second sample, with $a(i) = E \varphi(U_{(i)})$ as in @thm:dlth-rank. Find the limit of its power. For which $\varphi$ is it largest? Name these scores for normal, logistic and Laplace data.
+Of $N$ data, $m$ have the density $f(x)$ and $n$ have the density $f(x - h/\sqrt N)$, with $\frac mN \to \nu \in (0, 1)$. Let $f$ satisfy the conditions of @exr:cgla-location. A test rejects for large values of the sum of the scores $a(R)$ over the second sample, with $a(i) = E \varphi(U_{(i)})$ as in @thm:dlth-rank. Find the limit of its power. For which $\varphi$ is it largest? Name these scores for normal, logistic and Laplace data.
 :::
 
 ::: exercise exr:cgla-exponential-kernel {level=4}
@@ -66,7 +66,7 @@ In @prop:cgla-uniform let $T_n$ be real statistics with $T_n \Rightarrow L_h$ un
 :::
 
 ::: exercise exr:cgla-weights {level=2 compute=true}
-Find the power of Wilcoxon's signed-rank test for $n = 10$, $20$, $40$ values from $N(h/\sqrt n, 1)$ with $h = 1$ and $h = 2$. Take the least critical value with a size of at most $5$ percent. Use $100{,}000$ samples from $N(0, 1)$ with weights, and give standard errors. Compare with the limit.
+Find the power of Wilcoxon's signed-rank test for $n = 10$, $20$, $40$ values from $N(h/\sqrt n, 1)$ with $h = 1$ and $h = 2$. Take the least critical value with a size of at most $5$ percent. Use $100{,}000$ samples from $N(0, 1)$ with weights, and give estimated standard errors. Compare with the limit.
 :::
 
 ::: exercise exr:cgla-lean {level=2 lean=true}
