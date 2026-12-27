@@ -22,13 +22,13 @@ Write $\varphi^0$ for $\varphi$ and $\varphi^1$ for $\neg \varphi$. We use the t
 $$ \theta(x) \wedge \bigwedge_{i < h} \varphi^{t_i}(x, b_{t_0 \cdots t_{i-1}}) $$
 has a solution in $\mathfrak{M}$. So each $b_s$ is a question. At the string $s$ we ask if $\varphi(x, b_s)$ is true, and go to $s0$ for "yes" and to $s1$ for "no". Each of the $2^h$ ways to answer must be possible.
 
-The rank $R_\varphi(\theta)$ is the largest $h$ such that $\theta$ has a φ-tree of height $h$. It is $\infty$ if there is one for each $h$, and $-\infty$ if $\theta$ has no solution. A tree of height $h + 1$ for $\theta$ is a tuple $b$ for the root and two trees of height $h$, one for $\theta \wedge \varphi(x, b)$ and one for $\theta \wedge \neg \varphi(x, b)$. For a fixed $h$ the condition "$\theta(x, c)$ has a φ-tree of height $h$" is a first-order formula in $c$, since it speaks about finitely many tuples. So $R_\varphi(x = x)$ is the same in all models of $T$.
+The rank $R_\varphi(\theta)$ is the largest $h$ such that $\theta$ has a φ-tree of height $h$. It is $\infty$ if there is one for each $h$, and $-\infty$ if $\theta$ has no solution. A tree of height $h + 1$ for $\theta$ is a tuple $b$ for the root and two trees of height $h$, one for $\theta \wedge \varphi(x, b)$ and one for $\theta \wedge \neg \varphi(x, b)$. For a fixed $h$ the condition "$\theta(x, c)$ has a φ-tree of height $h$" is a first-order formula in $c$, since it speaks about finitely many tuples. So $R_\varphi(x = x)$ is the same in all models of $T$. @fig:stbl-tree shows a tree.
 
 ::: figure fig:stbl-tree {fig=f8-stbl-tree width=0.9}
 A φ-tree of height $3$ for the formula $x < y$ in $(\mathbb{Z}, <)$. Below each question the left edge means "yes" and the right edge means "no". The last row shows one solution for each path. The marked path belongs to $x = 6$. The picture shows one tree. There are others, with other questions.
 :::
 
-@fig:stbl-tree shows how to look for a number between $1$ and $8$ by halving. The same method works for each staircase. Let $a_1, \dots, a_n$ and $b_1, \dots, b_n$ be a staircase of length $n = 2^h$. Ask first about $b_{n/2 + 1}$. The answer is "yes" for the first half of the $a_i$ and "no" for the second half. Go on in the halves. So a formula with the order property has rank $\infty$. The other direction is part of the next theorem.
+The figure looks for a number between $1$ and $8$ by halving. The same method works for each staircase. Let $a_1, \dots, a_n$ and $b_1, \dots, b_n$ be a staircase of length $n = 2^h$. Ask first about $b_{n/2 + 1}$. The answer is "yes" for the first half of the $a_i$ and "no" for the second half. Go on in the halves. So a formula with the order property has rank $\infty$. The other direction is part of the next theorem.
 
 ::: example ex:stbl-local-ranks (Small ranks)
 Let $\varphi$ be $x = y$ in an infinite set. One question can have both answers, so $R_\varphi(x = x) \geq 1$. After the answer $x = b$ no further question has two possible answers. So the rank is $1$. The same argument gives the rank $1$ for an equivalence relation with at least two classes: after $x \mathrel{E} b$ the class of $x$ is known.

@@ -2,7 +2,7 @@
 title: Dividing and forking
 ---
 
-An heir adds nothing new to a type over a model. We now look for a condition that a single formula can fail, and that makes sense over each set $A$. The idea is a count of copies. A formula $\varphi(x, b)$ says a lot about $x$ over $A$ if there are infinitely many copies of $b$ over $A$ whose sets have no common point.
+An heir adds nothing new to a type over a model. We now look for a condition that a single formula can fail, and that makes sense over each set $A$. The idea is a count of copies. A formula $\varphi(x, b)$ says much about $x$ over $A$ if there are infinitely many copies of $b$ over $A$ whose sets have no common point.
 
 Work in the big model $\mathbb{U}$ of $T$. Tuples and small sets lie in $\mathbb{U}$.
 
