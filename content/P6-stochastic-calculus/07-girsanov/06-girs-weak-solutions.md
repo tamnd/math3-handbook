@@ -2,7 +2,7 @@
 title: "Weak solutions by a change of measure"
 ---
 
-@thm:wsol-existence of Chapter 6 needs a continuous drift. A change of measure needs none. Start with a Brownian motion and change the measure so that it gets the drift $b(X)$: the path stays the same, and under the new measure it solves the equation.
+@thm:wsol-existence needs a continuous drift. A change of measure needs none. Start with a Brownian motion and change the measure so that it gets the drift $b(X)$: the path stays the same, and under the new measure it solves the equation.
 
 ::: theorem thm:girs-weak-existence (Weak solutions for a bounded drift)
 Let $b \colon \mathbb{R}^d \to \mathbb{R}^d$ be Borel with $\lvert b(y) \rvert \le K$ for all $y$, and let $x \in \mathbb{R}^d$. Then the equation
