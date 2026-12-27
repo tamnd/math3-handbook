@@ -1,0 +1,3 @@
+# The alt text of figs/F8/f8-cpct-ramsey.py in Vietnamese.
+alt:
+  f8-cpct-ramsey: "Bốn hàng số. Hàng thứ nhất có mọi số từ 2 đến 31, với một vòng tròn quanh số 2. Hàng thứ hai có các số lẻ từ 3 trở đi, với một vòng tròn quanh số 3. Hàng thứ ba có các số không chia hết cho 2 và cũng không chia hết cho 3, với một vòng tròn quanh số 5. Hàng thứ tư có 7, 11, 13, 17, 19, 23, 29, 31, với một vòng tròn quanh số 7. Các chấm nhỏ đánh dấu chỗ của các số đã bị bỏ đi."
