@@ -1,7 +1,7 @@
 ---
 title: "Định nghĩa và ví dụ"
 source: content/G16-symplectic-geometry/04-lagrangian-submanifolds/02-lagr-definition.md
-source_hash: "00000000"
+source_hash: "d22f20eb"
 translator: agent
 reviewed_by: ""
 ---

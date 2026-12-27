@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G16-symplectic-geometry/04-lagrangian-submanifolds/solutions.md
-source_hash: "00000000"
+source_hash: "d4183706"
 translator: agent
 reviewed_by: ""
 ---

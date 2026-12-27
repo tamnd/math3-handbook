@@ -1,7 +1,7 @@
 ---
 title: "Trong một phân thớ đối tiếp xúc"
 source: content/G16-symplectic-geometry/04-lagrangian-submanifolds/03-lagr-cotangent.md
-source_hash: "00000000"
+source_hash: "b1bd3b59"
 translator: agent
 reviewed_by: ""
 ---

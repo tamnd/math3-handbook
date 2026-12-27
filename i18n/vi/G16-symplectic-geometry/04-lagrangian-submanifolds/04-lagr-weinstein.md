@@ -1,7 +1,7 @@
 ---
 title: "Định lý lân cận của Weinstein"
 source: content/G16-symplectic-geometry/04-lagrangian-submanifolds/04-lagr-weinstein.md
-source_hash: "00000000"
+source_hash: "2bec319a"
 translator: agent
 reviewed_by: ""
 ---

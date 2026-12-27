@@ -1,7 +1,7 @@
 ---
 title: "Đa tạp con Lagrange và định lý lân cận của Weinstein"
 source: content/G16-symplectic-geometry/04-lagrangian-submanifolds/index.md
-source_hash: "00000000"
+source_hash: "71de3d0e"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Các mặt Lagrange trong số chiều bốn"
 source: content/G16-symplectic-geometry/04-lagrangian-submanifolds/06-lagr-self-intersection.md
-source_hash: "00000000"
+source_hash: "63d7c9ea"
 translator: agent
 reviewed_by: ""
 ---

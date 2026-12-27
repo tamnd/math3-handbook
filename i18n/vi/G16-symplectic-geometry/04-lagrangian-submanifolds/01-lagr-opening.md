@@ -1,7 +1,7 @@
 ---
 title: "Mọi thứ đều là đa tạp con Lagrange"
 source: content/G16-symplectic-geometry/04-lagrangian-submanifolds/01-lagr-opening.md
-source_hash: "00000000"
+source_hash: "f56886b5"
 translator: agent
 reviewed_by: ""
 ---

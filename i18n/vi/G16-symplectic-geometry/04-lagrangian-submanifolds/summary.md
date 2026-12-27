@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G16-symplectic-geometry/04-lagrangian-submanifolds/summary.md
-source_hash: "00000000"
+source_hash: "71a3de0b"
 translator: agent
 reviewed_by: ""
 ---

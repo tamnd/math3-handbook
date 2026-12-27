@@ -1,7 +1,7 @@
 ---
 title: "Các ánh xạ ở gần ánh xạ đồng nhất"
 source: content/G16-symplectic-geometry/04-lagrangian-submanifolds/05-lagr-near-identity.md
-source_hash: "00000000"
+source_hash: "aacc2456"
 translator: agent
 reviewed_by: ""
 ---

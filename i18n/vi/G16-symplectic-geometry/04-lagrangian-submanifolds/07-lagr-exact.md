@@ -1,7 +1,7 @@
 ---
 title: "Các đa tạp con Lagrange khớp"
 source: content/G16-symplectic-geometry/04-lagrangian-submanifolds/07-lagr-exact.md
-source_hash: "00000000"
+source_hash: "226bf09f"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Do đó $w^*\lambda$ khớp, và $w^*\omega_0 = -d(w^*\lambda) = 0$.
 Với $n = 1$ ta đặt $x = \cos t$ và $y = \sin t$, và ta được hình số tám. @fig:lagr-whitney cho thấy nó, cùng với trường hợp $n = 2$. Với $n \ge 2$ mỗi $1$-dạng đóng trên $S^n$ là khớp, nên ở đó tính khớp không cần phép tính nào. Whitney dùng các phép dìm loại này, với một điểm kép, trong công trình của ông về các phép nhúng [@whitney1944].
 
 ::: figure fig:lagr-whitney {fig=g16-lagr-whitney width=0.95}
-Mặt cầu Whitney. (a) Với $n = 1$ nó là một hình số tám trong mặt phẳng. Hai thùy có diện tích $\frac23$ mỗi thùy, và đường cong chạy quanh chúng theo hai chiều ngược nhau. (b) Với $n = 2$ mặt này nằm trong $\mathbb{R}^4$. Các đường cong là các lát cắt của nó với $q_2 = 0$, $q_2 = 0.5$ và $q_2 = 0.8$ trong các tọa độ $(q_1, p_1)$. Tất cả chúng đi qua điểm giữa hai lần. Hai lần đi qua là cùng một điểm của mặt chỉ với $q_2 = 0$. Với $q_2 = c \ne 0$ chúng có $p_2 = \pm c\sqrt{1 - c^2}$.
+Mặt cầu Whitney. (a) Với $n = 1$ nó là một hình số tám trong mặt phẳng. Hai thùy có diện tích $\frac23$ mỗi thùy, và đường cong chạy quanh chúng theo hai chiều ngược nhau. (b) Với $n = 2$ mặt này nằm trong $\mathbb{R}^4$. Các đường cong là các mặt cắt của nó với $q_2 = 0$, $q_2 = 0.5$ và $q_2 = 0.8$ trong các tọa độ $(q_1, p_1)$. Tất cả chúng đi qua điểm giữa hai lần. Hai lần đi qua là cùng một điểm của mặt chỉ với $q_2 = 0$. Với $q_2 = c \ne 0$ chúng có $p_2 = \pm c\sqrt{1 - c^2}$.
 :::
 
 ## Định lý Gromov và một câu hỏi mở

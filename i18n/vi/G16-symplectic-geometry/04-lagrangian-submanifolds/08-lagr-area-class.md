@@ -1,7 +1,7 @@
 ---
 title: "Diện tích của các đĩa"
 source: content/G16-symplectic-geometry/04-lagrangian-submanifolds/08-lagr-area-class.md
-source_hash: "00000000"
+source_hash: "7fd4c602"
 translator: agent
 reviewed_by: ""
 ---
