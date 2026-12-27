@@ -42,7 +42,7 @@ The verifier turns into a statement about formulas if we write down what it does
 ::: definition def:pcpg-csp (Constraint satisfaction, gap problem) {lean="none: only used for a problem on words"}
 Let $q \geq 1$. An instance $I$ of a [[constraint-satisfaction-problem|**constraint satisfaction problem**]] with $q$ bits in each constraint has $v \geq 1$ variables with values in $\{0, 1\}$ and a list of $m \geq 1$ *constraints*. A constraint is a list of $q$ variables, which may repeat, and a set of accepted words in $\{0, 1\}^q$, written as a table with $2^q$ bits. The number $\mathrm{val}(I)$ is the largest part of the constraints that one assignment satisfies.
 
-A *promise problem* is a pair of disjoint sets $(Y, N)$ of words. It is $\mathrm{NP}$-hard if for each $A \in \mathrm{NP}$ there is a function $f$, computed in polynomial time, with $f(x) \in Y$ for $x \in A$ and $f(x) \in N$ for $x \notin A$. For $0 < \varepsilon < 1$ the [[gap-problem|**gap problem**]] with $q$ bits and the gap $\varepsilon$ is the promise problem with
+A [[promise-problem|promise problem]] is a pair $(Y, N)$ of disjoint sets of words. It is $\mathrm{NP}$-hard if for each $A \in \mathrm{NP}$ there is a function $f$, computed in polynomial time, with $f(x) \in Y$ for $x \in A$ and $f(x) \in N$ for $x \notin A$. For $0 < \varepsilon < 1$ the [[gap-problem|**gap problem**]] with $q$ bits and the gap $\varepsilon$ is the promise problem with
 $$ Y = \{ I : \mathrm{val}(I) = 1 \} , \qquad N = \{ I : \mathrm{val}(I) \leq 1 - \varepsilon \} . $$ {#eq:pcpg-gap}
 :::
 

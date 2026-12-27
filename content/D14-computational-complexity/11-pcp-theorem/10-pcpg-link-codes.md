@@ -16,7 +16,7 @@ Say that a code $C$ of length $M$ has a *local test* with $q$ letters and the st
 A tester in the sense of @def:pcpg-tester gives such codes, too, up to a small error.
 
 ::: proposition prop:pcpg-tester-code (A code from a tester) {lean="none: assignment testers are not in Mathlib"}
-Let $C_0 \subseteq \{0, 1\}^k$ be a code, and let an assignment tester with $q \geq 2$ bits and the strength $\rho \leq 1$ be given. For each $\tau > 0$ there are a number $M$ and a code $C$ with one word $(a, a, \dots, a, \pi_a)$ for each $a \in C_0$, with $M$ copies of $a$, such that the following holds. The added part $\pi_a$ is at most the part $\tau$ of the word. A random test with $q$ letters accepts all words of $C$, and it rejects a word at the relative distance $\eta$ from $C$ with probability at least $\frac{\rho}{2} (\eta - \tau)$.
+Let $C_0 \subseteq \{0, 1\}^k$ be a code with at least one word, and let an assignment tester with $q \geq 2$ bits and the strength $\rho \leq 1$ be given. For each $\tau > 0$ there are a number $M$ and a code $C$ with one word $(a, a, \dots, a, \pi_a)$ for each $a \in C_0$, with $M$ copies of $a$, such that the following holds. The added part $\pi_a$ is at most the part $\tau$ of the word. A random test with $q$ letters accepts all words of $C$, and it rejects a word at the relative distance $\eta$ from $C$ with probability at least $\frac{\rho}{2} (\eta - \tau)$.
 :::
 
 ::: proof
@@ -25,7 +25,7 @@ Take the tester for a circuit that accepts exactly $C_0$. For $a \in C_0$ let $\
 Let $\alpha$ be the mean relative distance between $b_i$ and $b_1$, and let $\alpha'$ be the relative distance from $b_1$ to a nearest word $a \in C_0$. The test rejects with probability at least $\frac12 (\alpha + \rho \alpha') \geq \frac{\rho}{2} (\alpha + \alpha')$. Replace all $b_i$ by $a$ and $\pi$ by $\pi_a$. This changes at most the part $\alpha + \alpha'$ of the letters in the copies, and the last part is at most the part $\tau$ of all letters. So $\eta \leq \alpha + \alpha' + \tau$.
 :::
 
-So a constant number of questions can test a code whose words begin with long repetitions of the words of *any* code $C_0$. The relative distance of $C$ is at least $1 - \tau$ times the one of $C_0$. With our tester from @lem:pcpg-tester the part $\pi_a$ is exponentially long, and $M$ is large. A tester with short added proofs gives a short code with a local test. E. Ben-Sasson and M. Sudan built short proofs of this kind from codes [@bensassonsudan2008].
+So a constant number of questions can test a code whose words begin with long repetitions of the words of *any* code $C_0$. The relative distance of $C$ is at least $1 - \tau$ times the one of $C_0$. With our tester from @lem:pcpg-tester the part $\pi_a$ is exponentially long, and $M$ is large. A tester with short added proofs gives a short code with a local test. In 2008, E. Ben-Sasson and M. Sudan gave codes that map $n$ bits to $n \cdot \mathrm{polylog}(n)$ bits and have a test with $\mathrm{polylog}(n)$ questions [@bensassonsudan2008].
 
 ::: check chk:pcpg-link-codes
 1. How many letters has a word of the Hadamard code for a message of $30$ bits?
