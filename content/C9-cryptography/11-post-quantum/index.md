@@ -16,12 +16,15 @@ After this chapter you can:
 
 - say why keys change before a large quantum computer exists, and name the three standards with their dates;
 - compute in the ring $\mathbb{Z}_q[X]/(X^n + 1)$, with the sign on the wrap;
-- multiply in this ring with the number-theoretic transform, and prove that $X^{256} + 1$ splits modulo 3329 into 128 factors of degree 2;
+- state module-LWE, and write it as an instance of LWE with a pattern;
+- multiply in the ring with the number-theoretic transform, and prove that $X^{256} + 1$ splits modulo 3329 into 128 factors of degree 2;
+- state the scheme inside ML-KEM, prove that it decrypts correctly and that it is secure under chosen plaintexts, and count the bytes of its keys and ciphertexts;
 - prove the security of the Fujisaki-Okamoto transform in the random oracle model, with its exact loss, and show the attack on a scheme without the second encryption;
 - prove that rejection makes the law of a signature answer independent of the key;
+- derive the mean number of tries of ML-DSA and the sizes of its keys and signatures from the parameters;
 - compute the size of every SLH-DSA signature from its parameters;
 - read the state of a standard from NIST, with the date.
 
 ## Prerequisites
 
-From A4 you need the [[quotient-ring|quotient ring]] (@def:rquo-quotient-ring). From A5 you need the cyclotomic polynomials: they are irreducible over $\mathbb{Q}$ (@thm:cycl-irreducible), and modulo a prime they split by the order of the prime (@thm:cycl-mod-q). From A2 you need the Fourier basis (@prop:cip-dft-unitary), and from P1 rejection sampling (@thm:rejection-correct). From this volume you need the game-hopping of Chapter 1 (@lem:secd-difference) and security under chosen plaintexts and chosen ciphertexts (@def:symc-cpa, @def:symc-cca). You need the random oracle model (@def:hmsg-random-oracle), public-key encryption and key encapsulation (@def:rsac-public-key-encryption, @def:rsac-kem), and ElGamal encryption (@def:dlgc-elgamal). From Chapter 8 you need the keys of Lamport and Winternitz, Merkle trees and Schnorr identification (@def:dsig-lamport, @alg:dsig-winternitz, @thm:dsig-merkle-many, @def:dsig-schnorr).
+From A4 you need the [[quotient-ring|quotient ring]] (@def:rquo-quotient-ring). From A5 you need the cyclotomic polynomials: they are irreducible over $\mathbb{Q}$ (@thm:cycl-irreducible), and modulo a prime they split by the order of the prime (@thm:cycl-mod-q). From A2 you need the Fourier basis (@prop:cip-dft-unitary), and from P1 rejection sampling (@thm:rejection-correct). From Chapter 10 you need learning with errors, the SIS problem and the scheme of Regev with its proof of security (@def:latw-lwe, @def:latw-sis, @def:latw-regev, @thm:latw-regev-secure). From this volume you also need the game-hopping of Chapter 1 (@lem:secd-difference) and security under chosen plaintexts and chosen ciphertexts (@def:symc-cpa, @def:symc-cca). You need the random oracle model (@def:hmsg-random-oracle), public-key encryption and key encapsulation (@def:rsac-public-key-encryption, @def:rsac-kem), and ElGamal encryption (@def:dlgc-elgamal). From Chapter 8 you need the keys of Lamport and Winternitz, Merkle trees and Schnorr identification (@def:dsig-lamport, @alg:dsig-winternitz, @thm:dsig-merkle-many, @def:dsig-schnorr).
