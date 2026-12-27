@@ -62,7 +62,7 @@ Let $\Omega$ be the hull of @ex:hart-bidiscs, given by $\lvert z \rvert, \lvert 
 ## Four pictures
 
 ::: figure fig:dhol-reinhardt {fig=n15-dhol-reinhardt width=0.95 panels=4}
-The sets $\log \lvert \Omega \rvert$ of four complete Reinhardt domains, with $s = \log \lvert z \rvert$ and $t = \log \lvert w \rvert$. From left to right: the ball, the ellipsoid $\lvert z \rvert^2 + \lvert w \rvert^4 < 1$, the domain with $\lvert zw \rvert < 2$, and the region $\lvert z \rvert < 1$ or $\lvert w \rvert < 1$. The first three sets are convex. The last one is not.
+The sets $\log \lvert \Omega \rvert$ of four complete Reinhardt domains, with $s = \log \lvert z \rvert$ and $t = \log \lvert w \rvert$. From left to right: the ball, the ellipsoid $\lvert z \rvert^2 + \lvert w \rvert^4 < 1$, the part $\lvert zw \rvert < 2$ of the bidisc of radius 2, and the region $\lvert z \rvert < 1$ or $\lvert w \rvert < 1$. The first three sets are convex. The last one is not.
 :::
 
 ::: example ex:dhol-ellipsoid (Ellipsoids)

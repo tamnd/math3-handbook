@@ -4,10 +4,10 @@ title: Domains of holomorphy and holomorphic convexity
 
 In the plane a power series can stop at every point of a circle. For
 $$ h(z) = \sum_{k \ge 0} z^{2^k} , \qquad \lvert z \rvert < 1 , $$ {#eq:dhol-gap}
-@prop:gz-lacunary shows that no point of the unit circle has a neighborhood into which $h$ extends. In @fig:dhol-gap the modulus grows without bound on the way to each of the marked points. These points are dense in the circle.
+@prop:gz-lacunary shows that no point of the unit circle has a neighborhood into which $h$ extends. For the angles $\pi \cdot \frac{j}{2^m}$ all terms with $k > m$ are positive on the radius, so the modulus grows without bound there (@fig:dhol-gap). These angles are dense in the circle.
 
 ::: figure fig:dhol-gap {fig=n15-dhol-gap width=0.95 panels=2}
-The sum of the first 13 terms of $\sum z^{2^k}$. Left: the modulus on the circles of radius 0.9 and 0.99, over the angle. It has peaks at the angles $\pi \cdot \frac{j}{2^m}$. Right: the modulus on three radii, against the number $m$ in $\lvert z \rvert = 1 - 2^{-m}$. It grows by about 1 in each step.
+The sum of the first 13 terms of $\sum z^{2^k}$. Left: the modulus on the circles of radius 0.9 and 0.99, over the angle. It has peaks at the angles $\pi \cdot \frac{j}{2^m}$. Right: the modulus on the radii at the angles 0, $\frac{\pi}2$ and $\frac{3\pi}4$, against the number $m$ in $\lvert z \rvert = 1 - 2^{-m}$. For large $m$ it grows by about 1 in each step.
 :::
 
 So the disc is the exact place where $h$ lives. The same is true for each open set of the plane: some function on it cannot go further. For two variables it is false. By @thm:hart-figure each holomorphic function on a Hartogs figure extends to the bidisc, so the Hartogs figure is the exact place of no function at all.
