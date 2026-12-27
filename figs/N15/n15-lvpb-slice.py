@@ -1,7 +1,7 @@
 """N15, Chapter 6, fig:lvpb-slice. The slice of a Hartogs figure, and a line near a boundary point.
 
 The program checks the set on the left with random points, and on the right that the segment from v to p leaves the
-set at b.
+set at q.
 """
 
 import numpy as np
@@ -34,7 +34,7 @@ assert np.hypot(P - V, line(P) - line(V)) < R
 ALT = ("Two pictures. Left: axes |z| and |w|. An L-shaped region H is filled: the part left of a and the part above b. "
        "A thick segment on the horizontal axis goes from 0 to a hollow dot at a. Right: a filled region Omega under a "
        "curve that has a dent. A dashed circle B has its center at the point p on the curve. A thin line goes "
-       "through a point v in Omega and through p. It leaves Omega at b, before p.")
+       "through a point v in Omega and through p. It leaves Omega at q, before p.")
 
 
 @figure("n15-lvpb-slice", size=(WIDE * 1.1, 2.4), panels=2, alt=ALT)
@@ -62,7 +62,7 @@ def slices(a, b):
     b.point((P, line(P)), r=2)
     b.label((P, line(P)), "p", pos="above", size="footnotesize", gap=5)
     b.point((BB, line(BB)), hollow=True, r=2.2)
-    b.label((BB, line(BB)), "b", pos="above right", size="footnotesize", gap=4)
+    b.label((BB, line(BB)), "q", pos="above right", size="footnotesize", gap=4)
     b.label((0.9, -1.45), r"\Omega", pos="center", color="accent")
     u = np.radians(58)
     b.label((P + R * np.cos(u), line(P) + R * np.sin(u)), "B", pos="above right", size="footnotesize", gap=2)

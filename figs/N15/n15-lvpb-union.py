@@ -31,9 +31,9 @@ assert all(np.all(D[k] <= D[l] + 1e-9) for k, l in zip(KS, KS[1:]))
 
 ALT = ("Two charts. Left: the axes |z| and |w|. Three curves start on the vertical axis at the heights 1, 2 and 4 and "
        "fall to the right. A fourth curve lies above them and has the vertical axis as an asymptote. The region under "
-       "it is shaded. A thick horizontal segment starts at the height 0.8 on the vertical axis. Right: four curves "
-       "over the points of the segment, one below the other. The first goes up without bound at 0.75. The other three "
-       "go up to the right.")
+       "it is shaded. A thick horizontal segment starts at the height 0.8 on the vertical axis. Right: four curves of "
+       "the function -log d over the points of the segment, one below the other. The first goes up without bound at "
+       "0.75. The other three go up to the right.")
 
 
 @figure("n15-lvpb-union", size=(WIDE * 1.1, 2.5), panels=2, aspect="auto", share=False, alt=ALT)

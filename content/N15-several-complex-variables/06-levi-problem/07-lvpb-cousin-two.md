@@ -7,12 +7,11 @@ Now we prescribe zeros. In one variable a list of points with multiplicities is 
 ::: definition def:lvpb-cousin-two (Second Cousin problem) {lean="none: not in Mathlib"}
 Let $(U_i)$ be an open cover of the open set $\Omega \subseteq \mathbb{C}^n$. Let $f_i \in \mathcal{O}(U_i)$ be functions that are not 0 on any component of $U_i$, and let
 $$ f_i = g_{ij} f_j \quad \text{on } U_i \cap U_j , $$ {#eq:lvpb-two-data}
-where $g_{ij} \in \mathcal{O}(U_i \cap U_j)$ has no zeros. The **second Cousin problem** for these data asks for $f \in \mathcal{O}(\Omega)$ such that $f = f_i e_i$ on each $U_i$, with $e_i \in \mathcal{O}(U_i)$ without zeros.
+where $g_{ij} \in \mathcal{O}(U_i \cap U_j)$ has no zeros. The **second Cousin problem** for these data asks for $f \in \mathcal{O}(\Omega)$ such that $f = f_i e_i$ on each $U_i$, with $e_i \in \mathcal{O}(U_i)$ without zeros. The problem is *solvable with continuous functions* if there are continuous $c_i \colon U_i \to \mathbb{C} \setminus \{0\}$ with
+$$ c_i = g_{ij} \, c_j \quad \text{on } U_i \cap U_j \text{ for all } i, j . $$ {#eq:lvpb-two}
 :::
 
-By @thm:hsev-identity the zeros of $f_j$ contain no nonempty open set. So @eq:lvpb-two-data determines $g_{ij}$, and $g_{ij} \, g_{jk} = g_{ik}$ on $U_i \cap U_j \cap U_k$. If $f$ is a solution, the functions $c_i = 1/e_i$ have no zeros and satisfy
-$$ c_i = g_{ij} \, c_j \quad \text{on } U_i \cap U_j . $$ {#eq:lvpb-two}
-Conversely, if holomorphic $c_i$ without zeros satisfy @eq:lvpb-two, the functions $f_i / c_i$ agree on the overlaps, and together they are a solution. We say that the problem is *solvable with continuous functions* if there are continuous $c_i \colon U_i \to \mathbb{C} \setminus \{0\}$ with @eq:lvpb-two.
+By @thm:hsev-identity the zeros of $f_j$ contain no nonempty open set. So @eq:lvpb-two-data determines $g_{ij}$, and $g_{ij} \, g_{jk} = g_{ik}$ on $U_i \cap U_j \cap U_k$. If $f$ is a solution, the functions $c_i = 1/e_i$ have no zeros and satisfy @eq:lvpb-two. Conversely, if holomorphic $c_i$ without zeros satisfy @eq:lvpb-two, the functions $f_i / c_i$ agree on the overlaps, and together they are a solution.
 
 The logarithm changes @eq:lvpb-two into a first Cousin problem.
 
@@ -78,5 +77,5 @@ The first Cousin problem has a solution for all data on this $\Omega$. The secon
 ::: check chk:lvpb-cousin-two
 1. In the proof of @thm:lvpb-cousin-two, why is it not sufficient to apply $\bar\partial$ to $\beta_i$?
 2. In @ex:lvpb-oka, take both pieces $Z_+$ and $Z_-$ together. Why is there no contradiction now?
-3. Let $\Omega = \{ (z, w) : 1 < \lvert z \rvert < 2 \}$ and let $f_1$ and $f_2$ be data for the zero set $z = \frac32$. Give a solution.
+3. Let $\Omega = \{ (z, w) : 1 < \lvert z \rvert < 2 \}$ with the cover $U_1 = \{ (z, w) \in \Omega : \lvert z - \frac32 \rvert < \frac14 \}$ and $U_2 = \{ (z, w) \in \Omega : z \ne \frac32 \}$. Let $f_1 = z - \frac32$ and $f_2 = 1$. Give a solution.
 :::

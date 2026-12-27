@@ -47,7 +47,7 @@ Let $K_1, K_2 \subset \mathbb{C}^n$ be disjoint compact convex sets, for example
 ::: exercise exr:lvpb-cousin-ball {level=2}
 Let $\Omega \subseteq \mathbb{C}^n$ be pseudoconvex and homeomorphic to $\mathbb{R}^{2n}$, for example a ball. Show that each second Cousin problem on $\Omega$ has a solution.
 
-1. Work on $\mathbb{R}^{2n}$ with an open cover and continuous $g_{ij}$ without zeros. Show that @eq:lvpb-two has continuous solutions on a closed box that lies in one $U_k$.
+1. Work on $\mathbb{R}^{2n}$ with an open cover $(U_i)$ and continuous $g_{ij}$ without zeros, and let $g_{ij} \, g_{jk} = g_{ik}$ on $U_i \cap U_j \cap U_k$. Show that @eq:lvpb-two has continuous solutions on a closed box that lies in one $U_k$.
 2. Let a box be cut into two boxes by a hyperplane, and let there be solutions on both parts. Change one of them so that they agree on the common face. Conclude that there is a solution on each cube $[-m, m]^{2n}$.
 3. Go from the cubes to $\mathbb{R}^{2n}$.
 :::

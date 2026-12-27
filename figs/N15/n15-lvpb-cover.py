@@ -64,7 +64,7 @@ def cover(a, b):
     b.path(np.column_stack([x[two], h2[two]]), color="ink", width=1.5)
     b.label((OVER, 1), "h_1", pos="above", size="footnotesize", color="accent")
     b.label((0.72, -0.3), "h_2", pos="below", size="footnotesize")
-    b.label((-1.5, 1), r"\varphi_1", pos="above", size="footnotesize", color="muted")
+    b.label((-1.5, 1), r"\phi_1", pos="above", size="footnotesize", color="muted")
     b.arrow((0, -0.46), (0, 0.46), color="ink", width=0.7, both=True)
     b.label((-0.02, -0.2), "1", pos="left", size="footnotesize", gap=3)
     a.caption, b.caption = "three sets", "two intervals"

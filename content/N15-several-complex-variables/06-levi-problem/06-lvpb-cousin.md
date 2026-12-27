@@ -2,14 +2,20 @@
 title: Values on a hyperplane, poles, and values at points
 ---
 
-For the first three results of this section we need no bounds. An open set $\Omega \subseteq \mathbb{C}^n$ satisfies *condition (D)* if each $(0, 1)$-form $f$ on $\Omega$ with smooth coefficients and $\bar\partial f = 0$ is $\bar\partial u$ for some $u \in C^\infty(\Omega)$. By part 2 of @thm:dbar-smooth each pseudoconvex $\Omega$ satisfies (D). A biholomorphic map carries (D) from one set to the other, since by part 3 of @prop:hsev-dbar pullback commutes with $\bar\partial$.
+For the first three results of this section we need no bounds. We need only that the equation has a solution.
+
+::: definition def:lvpb-condition-d (Condition (D)) {lean="none: not in Mathlib"}
+An open set $\Omega \subseteq \mathbb{C}^n$ satisfies *condition (D)* if each $(0, 1)$-form $f$ on $\Omega$ with smooth coefficients and $\bar\partial f = 0$ is $\bar\partial u$ for some $u \in C^\infty(\Omega)$.
+:::
+
+By part 2 of @thm:dbar-smooth each pseudoconvex $\Omega$ satisfies (D). A biholomorphic map carries (D) from one set to the other, since by part 3 of @prop:hsev-dbar pullback commutes with $\bar\partial$.
 
 ## Extension from a hyperplane
 
 Write $z = (z', z_n)$ with $z' \in \mathbb{C}^{n-1}$. The *slice* of $\Omega$ is the open set $\omega = \{ z' \in \mathbb{C}^{n-1} : (z', 0) \in \Omega \}$. It can be empty, and it need not be connected if $\Omega$ is.
 
 ::: theorem thm:lvpb-hyperplane (Extension from a hyperplane) {lean="none: not in Mathlib"}
-Let $n \ge 2$, let $\Omega \subseteq \mathbb{C}^n$ be an open set that satisfies (D), for example a pseudoconvex one, and let $\omega$ be its slice. Then for each $f \in \mathcal{O}(\omega)$ there is $F \in \mathcal{O}(\Omega)$ with $F(z', 0) = f(z')$ for all $z' \in \omega$.
+Let $n \ge 2$, let $\Omega \subseteq \mathbb{C}^n$ be an open set that satisfies (D), for example a pseudoconvex one, and let $\omega = \{ z' \in \mathbb{C}^{n-1} : (z', 0) \in \Omega \}$. Then for each $f \in \mathcal{O}(\omega)$ there is $F \in \mathcal{O}(\Omega)$ with $F(z', 0) = f(z')$ for all $z' \in \omega$.
 :::
 
 The function $f(z')$, which does not depend on $z_n$, is an extension already, but only at the points above and below the slice. We cut it off and correct it with a term that has the factor $z_n$.
@@ -33,7 +39,7 @@ Let $H$ be the Hartogs figure @eq:dhol-figure, the set of all $(z, w) \in \Delta
 :::
 
 ::: figure fig:lvpb-slice {fig=n15-lvpb-slice width=0.95 panels=2}
-Left: the Hartogs figure with $a = 0.4$ and $b = 0.6$ in the plane of $\lvert z \rvert$ and $\lvert w \rvert$. The slice $w = 0$ is the thick segment, and it ends at a point $(a, 0)$ that is not in $H$. Right: the proof of @prop:lvpb-converse. The segment from $v$ to $p$ leaves $\Omega$ at $b$. The function on the line through $v$ and $b$ has its pole at $b$.
+Left: the Hartogs figure with $a = 0.4$ and $b = 0.6$ in the plane of $\lvert z \rvert$ and $\lvert w \rvert$. The slice $w = 0$ is the thick segment, and it ends at a point $(a, 0)$ that is not in $H$. Right: the proof of @prop:lvpb-converse. The segment from $v$ to $p$ leaves $\Omega$ at $q$. The function on the line through $v$ and $q$ has its pole at $q$.
 :::
 
 The argument of the example works for each open set that is not a domain of holomorphy. This is the converse that we named in Section 6.4.
@@ -45,9 +51,9 @@ Let $\Omega \subseteq \mathbb{C}^2$ be open and satisfy (D). Then $\Omega$ is a 
 ::: proof
 Suppose that $\Omega$ is not a domain of holomorphy. Then there are $V$ and $W$ as in @def:dhol-domain such that for each $f \in \mathcal{O}(\Omega)$ there is $g \in \mathcal{O}(V)$ with $g = f$ on $W$. Let $C$ be a component of $V \cap \Omega$ that meets $W$. By @lem:dhol-boundary $g = f$ on $C$, and there is a point $p \in V \cap \partial C$ with $p \notin \Omega$.
 
-*A line with a pole.* Let $B \subseteq V$ be a ball with center $p$, and choose $v \in B \cap C$. On the segment from $v$ to $p$ let $b$ be the first point that is not in $\Omega$. It exists, since the complement of $\Omega$ is closed and contains $p$, and $b \ne v$. The segment from $v$ to $b$ without $b$ lies in $B \cap \Omega \subseteq V \cap \Omega$. It is connected and contains $v \in C$, so it lies in $C$.
+*A line with a pole.* Let $B \subseteq V$ be a ball with center $p$, and choose $v \in B \cap C$. On the segment from $v$ to $p$ let $q$ be the first point that is not in $\Omega$. It exists, since the complement of $\Omega$ is closed and contains $p$, and $q \ne v$. The segment from $v$ to $q$ without $q$ lies in $B \cap \Omega \subseteq V \cap \Omega$. It is connected and contains $v \in C$, so it lies in $C$.
 
-*The function.* After an affine change of coordinates we have $b = (0, 0)$, and the complex line through $v$ and $b$ is $\{ w = 0 \}$. Condition (D) is still true. The slice $\omega$ does not contain 0. So $\frac1z$ is holomorphic on $\omega$, and by @thm:lvpb-hyperplane there is $F \in \mathcal{O}(\Omega)$ with $F(z, 0) = \frac1z$. Let $g \in \mathcal{O}(V)$ be the function with $g = F$ on $W$, and so on $C$. Since $b \in V$, the function $g$ is bounded near $b$. But on the segment, which lies in $C$, we have $g = F = \frac1z$, and this goes to $\infty$ at $b$. This is a contradiction.
+*The function.* After an affine change of coordinates we have $q = (0, 0)$, and the complex line through $v$ and $q$ is $\{ w = 0 \}$. Condition (D) is still true. The slice $\omega$ does not contain 0. So $\frac1z$ is holomorphic on $\omega$, and by @thm:lvpb-hyperplane there is $F \in \mathcal{O}(\Omega)$ with $F(z, 0) = \frac1z$. Let $g \in \mathcal{O}(V)$ be the function with $g = F$ on $W$, and so on $C$. Since $q \in V$, the function $g$ is bounded near $q$. But on the segment, which lies in $C$, we have $g = F = \frac1z$, and this goes to $\infty$ at $q$. This is a contradiction.
 :::
 
 So for open sets in $\mathbb{C}^2$ condition (D) is equivalent to pseudoconvexity. For $n \ge 3$ this is false. @exr:lvpb-three shows it for $\mathbb{C}^3 \setminus \{ (0, 0, 0) \}$, and @exr:lvpb-converse-n has a condition for each $n$ that is sufficient.
@@ -58,7 +64,9 @@ In one variable we can prescribe the poles of a function together with its princ
 
 A *meromorphic function* on an open set $U \subseteq \mathbb{C}^n$ is given near each point as a quotient $g/h$ of holomorphic functions, where $h$ is 0 on no nonempty open set. Two quotients $g/h$ and $g_1/h_1$ are the same if $g h_1 = g_1 h$.
 
-In the **first Cousin problem** we have an open cover $(U_i)$ of $\Omega$ and meromorphic functions $m_i$ on $U_i$, and $m_i - m_j$ is holomorphic on $U_i \cap U_j$ for all $i, j$. We look for a meromorphic function $m$ on $\Omega$ such that $m - m_i$ is holomorphic on $U_i$ for all $i$.
+::: definition def:lvpb-cousin-one (First Cousin problem) {lean="none: not in Mathlib"}
+Let $(U_i)$ be an open cover of the open set $\Omega \subseteq \mathbb{C}^n$. Let $m_i$ be meromorphic functions on $U_i$ such that $m_i - m_j$ is holomorphic on $U_i \cap U_j$ for all $i, j$. The **first Cousin problem** for these data asks for a meromorphic function $m$ on $\Omega$ such that $m - m_i$ is holomorphic on $U_i$ for all $i$.
+:::
 
 ::: theorem thm:lvpb-cousin-one (First Cousin problem) {lean="none: not in Mathlib"}
 Let $\Omega \subseteq \mathbb{C}^n$ be an open set that satisfies (D), for example a pseudoconvex one. Then each first Cousin problem on $\Omega$ has a solution.

@@ -10,7 +10,7 @@ $$ 2\pi = \Bigl\lvert \int_{\lvert z \rvert = 1} \Bigl( \frac1z - P(z) \Bigr) \,
 So the distance from $\frac1z$ to the polynomials on $K$ is at least 1. It is exactly 1, since $P = 0$ gives this value.
 :::
 
-The circle $\lvert z \rvert = \frac32$ gives the same bound for the annulus $1 < \lvert z \rvert < 2$. At the end of @sec:hart-dolbeault this annulus showed that approximation can fail.
+In the same way the circle $\lvert z \rvert = \frac32$ gives the bound $\frac23$ for the annulus $1 < \lvert z \rvert < 2$. At the end of @sec:hart-dolbeault this annulus showed that approximation can fail.
 
 The hull of the circle is the closed disc, and $f$ is not holomorphic near the hull. This is the only obstacle, also for $n > 1$.
 
@@ -98,13 +98,13 @@ Let $\Omega_1 \subseteq \Omega_2$ be pseudoconvex subsets of $\mathbb{C}^n$. The
 ::: proof
 Let $K \ne \emptyset$. Functions on $\Omega_2$ restrict to $\Omega_1$, so $\hat K_{\Omega_1} \subseteq \hat K_{\Omega_2} \cap \Omega_1$. By @thm:lvpb-levi all hulls in $\Omega_1$ and in $\Omega_2$ are compact.
 
-**(1) implies (2).** Let $a \in \Omega_1 \setminus \hat K_{\Omega_1}$. There is $f \in \mathcal{O}(\Omega_1)$ with $\lvert f(a) \rvert > \max_K \lvert f \rvert$. We approximate $f$ on the compact set $K \cup \{ a \}$ by a function $F \in \mathcal{O}(\Omega_2)$ so well that the inequality holds for $F$ too. So $a \notin \hat K_{\Omega_2}$. Hence $\hat K_{\Omega_2} \cap \Omega_1 = \hat K_{\Omega_1}$, which is compact.
+*(1) implies (2).* Let $a \in \Omega_1 \setminus \hat K_{\Omega_1}$. There is $f \in \mathcal{O}(\Omega_1)$ with $\lvert f(a) \rvert > \max_K \lvert f \rvert$. We approximate $f$ on the compact set $K \cup \{ a \}$ by a function $F \in \mathcal{O}(\Omega_2)$ so well that the inequality holds for $F$ too. So $a \notin \hat K_{\Omega_2}$. Hence $\hat K_{\Omega_2} \cap \Omega_1 = \hat K_{\Omega_1}$, which is compact.
 
-**(2) implies (3).** The set $L = \hat K_{\Omega_2}$ is its own hull in $\Omega_2$. It is the union of the compact set $L_1 = L \cap \Omega_1$ and the compact set $L_2 = L \setminus \Omega_1$. They are disjoint, so there is a function that is 0 near $L_1$ and 1 near $L_2$, and it is holomorphic near $L$. By @thm:lvpb-runge there is $F \in \mathcal{O}(\Omega_2)$ with $\lvert F \rvert \le \frac13$ on $L_1$ and $\lvert F - 1 \rvert \le \frac13$ on $L_2$. Since $K \subseteq L_1$, a point of $L_2$ would not be in the hull of $K$. So $L_2 = \emptyset$ and $L \subset \Omega_1$.
+*(2) implies (3).* The set $L = \hat K_{\Omega_2}$ is its own hull in $\Omega_2$. It is the union of the compact set $L_1 = L \cap \Omega_1$ and the compact set $L_2 = L \setminus \Omega_1$. They are disjoint, so there is a function that is 0 near $L_1$ and 1 near $L_2$, and it is holomorphic near $L$. By @thm:lvpb-runge there is $F \in \mathcal{O}(\Omega_2)$ with $\lvert F \rvert \le \frac13$ on $L_1$ and $\lvert F - 1 \rvert \le \frac13$ on $L_2$. Since $K \subseteq L_1$, a point of $L_2$ would not be in the hull of $K$. So $L_2 = \emptyset$ and $L \subset \Omega_1$.
 
 Now let $a \in L$ and $f \in \mathcal{O}(\Omega_1)$. The function $f$ is holomorphic near $L$, so by @thm:lvpb-runge it is a uniform limit on $L$ of functions $F \in \mathcal{O}(\Omega_2)$. From $\lvert F(a) \rvert \le \max_K \lvert F \rvert$ we get $\lvert f(a) \rvert \le \max_K \lvert f \rvert$ in the limit. So $a \in \hat K_{\Omega_1}$.
 
-**(3) implies (1).** Let $f \in \mathcal{O}(\Omega_1)$ and let $K \subset \Omega_1$ be compact. The set $L = \hat K_{\Omega_2} = \hat K_{\Omega_1}$ is a compact subset of $\Omega_1$, and it is its own hull in $\Omega_2$. The function $f$ is holomorphic near $L$. Use @thm:lvpb-runge.
+*(3) implies (1).* Let $f \in \mathcal{O}(\Omega_1)$ and let $K \subset \Omega_1$ be compact. The set $L = \hat K_{\Omega_2} = \hat K_{\Omega_1}$ is a compact subset of $\Omega_1$, and it is its own hull in $\Omega_2$. The function $f$ is holomorphic near $L$. Use @thm:lvpb-runge.
 :::
 
 In the plane the disc $\Delta$ and $\mathbb{C}$ form a Runge pair, and $\Delta \setminus \{ 0 \}$ and $\mathbb{C}$ do not. More generally let $\Omega$ be pseudoconvex and $v$ continuous and plurisubharmonic on $\Omega$. Then $\{ v < c \}$ and $\Omega$ form a Runge pair: for a compact $K$ in the smaller set the hull $\hat K_\Omega$ lies in $\{ v \le \max_K v \}$ by @cor:lvpb-hulls, and so it is a compact subset of $\{ v < c \}$.

@@ -6,7 +6,7 @@ title: What the theorem does not say
 
 ## Functions that are smooth up to the boundary
 
-The functions of @thm:lvpb-levi can be unbounded, as for $\frac1h$ in Section 6.1. Is there also a function without extension whose derivatives are all continuous up to the boundary? For the unit disc $\sum_k 2^{-k^2} z^{2^k}$ is an example. For domains with a smooth boundary the answer is yes [@catlin1980].
+The functions of @thm:lvpb-levi can be unbounded, as $\frac1q$ in @ex:lvpb-lucky. Is there also a function without extension whose derivatives are all continuous up to the boundary? For the unit disc $\sum_k 2^{-k^2} z^{2^k}$ is an example. For domains with a smooth boundary the answer is yes [@catlin1980].
 
 - Let $\Omega \subset \mathbb{C}^n$ be a bounded pseudoconvex domain with $C^\infty$ boundary. Then there is $f \in \mathcal{O}(\Omega)$ such that all derivatives of $f$ extend continuously to $\overline\Omega$, and $f$ has no holomorphic extension to a neighborhood of any boundary point.
 
