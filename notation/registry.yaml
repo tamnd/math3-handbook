@@ -4035,6 +4035,8 @@ symbols:
         meaning: 'the perimeter of a set E in R^n, as P(E), or in an open set U, as P(E; U)'
       - scope: F14/04-hopf-algebras
         meaning: 'the space of the primitive elements of a bialgebra'
+      - scope: C7/09-submodular-functions
+        meaning: 'the vectors x with x(S) at most f(S) for all S, as P(f)'
   - latex: 'P^n(.)'
     meaning: the n-step transition probability P^n(i, j), the probability to be at j after n steps from i
     concept: transition-matrix
@@ -4238,6 +4240,8 @@ symbols:
         meaning: 'the ball of radius n about 1 in a group, as B(n)'
       - scope: G17/09-cat-zero-spaces
         meaning: 'the closed ball of radius r around a point x of a metric space, as B(x, r)'
+      - scope: C7/09-submodular-functions
+        meaning: 'the base polytope of f, as B(f)'
   - latex: '\overline{B}(\mathbf{a}, r)'
     meaning: the closed ball of radius r around a point a of R^n
     concept: closed-ball
@@ -7759,6 +7763,8 @@ symbols:
         meaning: the finite Fourier transform of a function g of period q, the sum of g(n) e(hn/q), as \hat g(h)
       - scope: N24/01-volterra-equations
         meaning: 'the Laplace transform of f, as \hat f(z) for complex z'
+      - scope: C7/09-submodular-functions
+        meaning: 'the Lovász extension of f'
   - latex: '\mathbf{P}(.)'
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
     concept: projective-space
@@ -9204,6 +9210,8 @@ symbols:
         meaning: the soundness error
       - scope: C7/05-weighted-matchings
         meaning: 'the change of the dual solution in one round'
+      - scope: C7/09-submodular-functions
+        meaning: 'the duality gap of a point of the base polytope of f'
   - latex: 'G^{\mathrm{ab}}'
     meaning: the abelianization of a group G, its quotient by the commutator subgroup
     concept: abelianization
@@ -14005,6 +14013,9 @@ symbols:
     meaning: the mirror image of the point x of R^n in the plane where the last coordinate is 0
     concept: method-of-images
     volume: N9
+    local:
+      - scope: C7/09-submodular-functions
+        meaning: 'the minimum norm point of the base polytope of f'
   - latex: '\mathcal{K} .'
     meaning: the Kelvin transform of a function
     concept: kelvin-transform
@@ -17984,6 +17995,9 @@ symbols:
     meaning: 'the optimal value of an instance of an optimization problem'
     concept: combinatorial-optimization-problem
     volume: C7
+    local:
+      - scope: C7/09-submodular-functions
+        meaning: 'the largest f(S) for the sets S with at most k elements'
   # C7 Combinatorial Optimization, Chapter 2
   - latex: 'x(.)'
     meaning: 'the sum of the coordinates x_e of a vector x over the elements e of a set F, as x(F)'
@@ -18522,4 +18536,9 @@ symbols:
   - latex: 'M / S'
     meaning: 'the contraction of a set S of elements of the matroid M'
     concept: matroid-minor
+    volume: C7
+
+  # C7 Combinatorial Optimization, Chapter 9
+  - latex: 'x^-(S)'
+    meaning: 'the sum of the negative entries x_e with e in S'
     volume: C7
