@@ -10,16 +10,16 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | middle | 6 | 1,640 |
 | high | 11 | 3,610 |
 | undergraduate | 54 | 22,964 |
-| graduate | 86 | 37,687 |
+| graduate | 86 | 37,809 |
 | research | 137 | 55,600 |
-| total | 302 | 123,047 |
+| total | 302 | 123,169 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
 | S School | 24 | 6,446 |
 | F Foundations | 25 | 10,299 |
 | A Algebra | 33 | 13,710 |
-| N Analysis | 52 | 22,269 |
+| N Analysis | 52 | 22,391 |
 | G Geometry and topology | 44 | 18,789 |
 | T Number theory | 22 | 9,350 |
 | D Discrete mathematics | 26 | 10,270 |
@@ -152,7 +152,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [N12](N-analysis.md#n12-spectral-theory) | Spectral Theory | N8 | 413 |
 | [N13](N-analysis.md#n13-harmonic-analysis) | Harmonic Analysis | N8 | 475 |
 | [N14](N-analysis.md#n14-operator-algebras) | Operator Algebras | N12 | 450 |
-| [N15](N-analysis.md#n15-several-complex-variables) | Several Complex Variables | N5, N7, G4 | 400 |
+| [N15](N-analysis.md#n15-several-complex-variables) | Several Complex Variables | N5, N7, G4, A7, A10 | 522 |
 | [N16](N-analysis.md#n16-ergodic-theory) | Ergodic Theory | N10, N7, P3 | 400 |
 | [N17](N-analysis.md#n17-calculus-of-variations) | Calculus of Variations | N11, C8 | 400 |
 | [N19](N-analysis.md#n19-microlocal-analysis) | Microlocal Analysis | N11, N13, G4 | 400 |

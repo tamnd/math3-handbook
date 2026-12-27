@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="68.47pt" viewBox="0 0 378.1 68.47">
 <!-- figure f13-onot-line from figs/F13/f13-onot-line.py, function line; fig:onot-line -->
-<metadata id="m3-figure">{"name": "f13-onot-line", "source": "figs/F13/f13-onot-line.py", "function": "line", "labels": ["fig:onot-line"], "sha256": "c15eb0a102649779618494467efa4d9c4422dd8a325ffd5d58ef87b4fd6e44bd", "alt": "A line that begins at 0 and ends at a hollow point, epsilon 0. Long marks stand at the towers e0 = omega, e1 = omega to the omega and e2 = omega to the omega to the omega. Before each tower smaller marks come closer and closer to it. Some of them have names: 1 and 2, then omega times 2, omega squared and omega cubed, then two times omega to the omega, and omega to the omega squared. After e2 there are dots up to epsilon 0."}</metadata>
+<metadata id="m3-figure">{"name": "f13-onot-line", "source": "figs/F13/f13-onot-line.py", "function": "line", "labels": ["fig:onot-line"], "sha256": "5db5b0a13c1ef80c7cb91b82dcee5a1f8b08d0282e19c14ae472152186e89431", "alt": "A line that begins at 0 and ends at a hollow point, epsilon 0. Long marks stand at the towers e0 = omega, e1 = omega to the omega and e2 = omega to the omega to the omega. Before each tower smaller marks come closer and closer to it. Some of them have names: 1 and 2, then omega times 2, omega squared and omega cubed, then (omega to the omega) times 2, and omega to the power (omega squared). After e2 there are dots up to epsilon 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
