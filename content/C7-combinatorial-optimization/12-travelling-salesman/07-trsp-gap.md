@@ -6,7 +6,7 @@ We have two numbers near each other, $\operatorname{sub} \le \operatorname{opt}$
 
 ## Three long paths
 
-Take the prism of @ex:trsp-prism and stretch it. Two triangles are joined by three paths with $k$ edges each. All edges have the length 1. For $k = 1$ this is the prism with 6 vertices, and for $k = 3$ there are 12 vertices. Try to walk through all vertices of the second one and come back. You will need more than 12 steps.
+Take the prism of @ex:trsp-prism and stretch it. Two triangles are joined by three paths with $k$ edges each. All edges have the length 1. For $k = 1$ this is the prism with 6 vertices, and for $k = 3$ there are 12 vertices, as in @fig:trsp-gap. Try to walk through all vertices of the second one and come back. You will need more than 12 steps.
 
 ::: proposition prop:trsp-gap-example (The gap is almost 4/3) {lean="none: Mathlib has no linear programs over graphs; checked by the Go tests for k = 1, 2, 3"}
 Let $k \ge 1$. Let $G_k$ be the graph of two triangles $a_1 a_2 a_3$ and $b_1 b_2 b_3$ and three paths $P_i$ from $a_i$ to $b_i$ with $k$ edges each, without other common vertices. Let $c(uv)$ be the smallest number of edges on a path from $u$ to $v$ in $G_k$. Then the $n = 3k + 3$ vertices have
@@ -23,7 +23,7 @@ Suppose that $\delta(U)$ contains exactly one edge of a path, say of $P_1$. Then
 
 Suppose that $\delta(U)$ contains no edge of a path. Then each path lies on one side. Both sides are nonempty, so in each triangle two edges are in the cut. The sum is $1 + 1 = 2$. So $x$ is a solution of @eq:trsp-subtour.
 
-*A tour with $4k + 2$.* Remove one edge $f$ of $P_3$, so that it falls into a piece at $a_3$ and a piece at $b_3$. Walk from $a_1$ along $P_1$ to $b_1$ and to $b_3$, along the piece at $b_3$ and back, to $b_2$, along $P_2$ to $a_2$ and to $a_3$, along the piece at $a_3$ and back, and to $a_1$. This uses $2k + 2(k - 1) + 4 = 4k + 2$ steps and visits all vertices. By @prop:gopt-metric-closure there is a tour of at most this cost.
+*A tour with $4k + 2$.* Remove one edge $f$ of $P_3$, so that it falls into a piece at $a_3$ and a piece at $b_3$. Walk from $a_1$ along $P_1$ to $b_1$ and to $b_3$. Go along the piece at $b_3$ and back, to $b_2$, and along $P_2$ to $a_2$ and to $a_3$. Go along the piece at $a_3$ and back, and then to $a_1$. This uses $2k + 2(k - 1) + 4 = 4k + 2$ steps and visits all vertices. By @prop:gopt-metric-closure there is a tour of at most this cost.
 
 *No tour is shorter.* By the same proposition a best tour gives a closed walk $W$ in $G_k$ through all vertices with $\operatorname{opt}$ steps. Let $m_e$ be the number of times that $W$ uses the edge $e$, and take $m_e$ copies of each edge. This multigraph $H$ is connected, contains all vertices, and has even degrees. If some $m_e \ge 3$, take two copies away. Then $H$ is still connected and even, and it became smaller. So we may assume that all $m_e$ are 0, 1 or 2. We show that $H$ has at least $4k + 2$ edges.
 

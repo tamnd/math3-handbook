@@ -27,7 +27,7 @@ The algorithm on the eight towns. (a) The cheapest spanning tree. The squares ar
 
 ## Half of a tour
 
-The cost of the matching is the only new thing in the analysis. It is at most half of a best tour. Do you see why? Take a best tour and look only at the towns of $S$.
+The cost of the matching is the only new thing in the analysis. It is at most half of a best tour. Do you see why? Take a best tour and look only at the towns of $S$, as in @fig:trsp-matching-half.
 
 ::: theorem thm:trsp-christofides (Christofides 1976, Serdyukov 1978) {lean="none: Mathlib has no minimum spanning trees or matchings with costs; checked by the Go tests"}
 @alg:trsp-christofides returns a tour of cost at most

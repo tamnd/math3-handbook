@@ -65,7 +65,7 @@ This is the milestone of the volume. Look at what the proof uses. The spanning t
 
 ## A number for each run
 
-The theorem gives $\operatorname{opt} / \operatorname{sub} \le \frac32 - \frac1n$ for each instance. The largest possible quotient is the [[integrality-gap|integrality gap]] of the relaxation, so this gap is at most $\frac32$. There is a second use that is more practical. After one run you have a tour $C$ and the number $\operatorname{sub}$, and $c(C) / \operatorname{sub}$ is a ratio for this one instance. On the map it is $\frac{42}{38} \approx 1.105$, and the theorem promises $\frac{11}{8} = 1.375$. For the 40 random towns of Section 12.9 the program finds $5469 : 5075.5 \approx 1.078$.
+The theorem gives $\operatorname{opt} / \operatorname{sub} \le \frac32 - \frac1n$ for each instance. The largest possible quotient is the *integrality gap* of the relaxation, so this gap is at most $\frac32$. There is a second use that is more practical. After one run you have a tour $C$ and the number $\operatorname{sub}$, and $c(C) / \operatorname{sub}$ is a ratio for this one instance. On the map it is $\frac{42}{38} \approx 1.105$, and the theorem promises $\frac{11}{8} = 1.375$. For the 40 random towns of Section 12.9 the program finds $5469 : 5075.5 \approx 1.078$.
 
 ::: check chk:trsp-milestone
 1. For a tour $x$ of five vertices, write $\frac45 x$ as a mixture of spanning trees.

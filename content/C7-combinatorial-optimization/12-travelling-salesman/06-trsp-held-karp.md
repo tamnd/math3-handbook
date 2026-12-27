@@ -23,7 +23,7 @@ $$ L(p) = \min_{B} \Bigl( c(B) + \sum_{v} p_v \bigl( \deg_B(v) - 2 \bigr) \Bigr)
 Here $B$ runs over all one-trees with the special vertex $s$. The inequality holds because each tour is one of the $B$, and all brackets $\deg_B(v) - 2$ are 0 for it.
 
 ::: example ex:trsp-six-towns (Three rounds for six towns)
-Take only the towns C, D, E, F, G, H, with their distances from Section 12.1, and the special town G.
+Take only the towns C, D, E, F, G, H, with their distances from Section 12.1, and the special town G. The first and the last round are in @fig:trsp-one-tree.
 
 *Round 1.* All prices are 0. The cheapest tree on C, D, E, F, H has the edges DE, EH, CD, CF with $4 + 4 + 5 + 5 = 18$. The cheapest edges at G are GD and GF with $4 + 6 = 10$. The bound is 28. The degrees of C to H are 2, 3, 2, 2, 2, 1.
 

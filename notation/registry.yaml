@@ -19891,3 +19891,6 @@ symbols:
     meaning: 'the value of the subtour relaxation'
     concept: subtour-relaxation
     volume: C7
+  - latex: 'G_k'
+    meaning: 'two triangles that are joined by three paths with k edges each'
+    volume: C7

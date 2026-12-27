@@ -4,7 +4,7 @@ title: Below 3/2, and computing
 
 ## A tiny step
 
-From 1976 to 2020 nobody had an algorithm for all metric instances with a ratio below $\frac32$. Then Karlin, Klein and Oveis Gharan wrote this sentence: "For some $\varepsilon > 10^{-36}$ we give a randomized $3/2 - \varepsilon$ approximation algorithm for metric TSP" [@karlinkleinoveisgharan2021]. TSP is the short name of our problem. The step is far too small to see in any tour. But it proves that $\frac32$ is not the limit.
+From 1976 to 2020 nobody had an algorithm for all metric instances with a ratio below $\frac32$. Then Karlin, Klein and Oveis Gharan wrote this sentence: "For some $\varepsilon > 10^{-36}$ we give a randomized $3/2 - \varepsilon$ approximation algorithm for metric TSP" [@karlinkleinoveisgharan2021]. TSP is the short name of our problem. The step is far too small to see in any tour. But it proves that $\frac32$ is not the limit. @fig:trsp-history shows its size.
 
 The algorithm changes only one thing in @alg:trsp-christofides: the tree. We saw in Section 12.5 that $\frac{n-1}{n} x$ is a mixture of spanning trees. So take the mixture as a rule of chance, and choose a tree at random with these weights. Its expected cost is at most $\operatorname{sub}$, about as good as before. Now remember the generous step in the proof. The point $\frac12 x$ has the value 1 on each cut with $x(\delta(U)) = 2$, but a join needs this only if the cut has an odd number of odd vertices on each side. For a random tree, many of these cuts are even with some probability. Then one can lower $\frac12 x$ a little there. The hard part is to do this for all cuts at the same time, and the mixture must be chosen with care. The bound is for the expected cost of the tour.
 

@@ -43,7 +43,7 @@ title: Solutions
 1. The cheapest tree on the other seven towns has the edges BE, BH, DE, AB, BC, CF with 27 km. The two cheapest edges at G are GD and GF. The sum is $27 + 4 + 6 = 37$.
 2. Not at all. Each one-tree has $n$ edges, so its new cost grows by $20 n$, and we subtract $20 n$ again.
 3. With the price 3 at D and $-3$ at H, the edges CD and CH cost 8 and 6. The cheapest one-tree is EH, CF, CH, DE, GF, GD with $1 + 5 + 6 + 7 + 6 + 7 = 32$. The prices have the sum 0, so the bound is 32. It is better than 28, and we have a best tour after two rounds.
-4. Yes. Let $n \ge 4$, and give a very high price $P$ to one town $v \neq s$ and the price 0 to all others. Then $v$ has the degree 1 in each cheapest one-tree. So $L(p) = c(B) - P$ for this one-tree $B$, and this is as negative as we like.
+4. Yes. Let $n \ge 4$, and give a high price $P$ to one town $v \neq s$ and the price 0 to all others. Then $v$ has the degree 1 in each cheapest one-tree. So $L(p) = c(B) - P$ for this one-tree $B$, and this is as negative as we like.
 :::
 
 ::: answer chk:trsp-gap
