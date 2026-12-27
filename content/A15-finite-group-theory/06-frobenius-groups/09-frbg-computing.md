@@ -13,7 +13,7 @@ The complement is the stabilizer of a point. By @prop:frbg-descriptions we must 
 
 **Output.** The kernel $N$ and the complement $H$, or the answer that only one element fixes a point, or that some element other than 1 fixes two points.
 
-1. Choose a point $x_0$. Compute its stabilizer $H$ with the algorithm of Schreier and Sims.
+1. Choose a point $x_0$. Compute its stabilizer $H$ with the algorithm of Schreier and Sims (@alg:alt-schreier-sims).
 2. If $H = 1$, stop. If some orbit of $H$ on $X \setminus \{x_0\}$ does not have $|H|$ points, then an element other than 1 fixes two points. Stop.
 3. For each $y \in X$ find a product $u_y$ of generators with $u_yx_0 = y$.
 4. Start with $K = 1$. While the orbit $Kx_0$ is not $X$, choose a point $y$ outside this orbit. Find the element $m$ without a fixed point in the coset $u_yH$, and add it to the generators of $K$.

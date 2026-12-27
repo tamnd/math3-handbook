@@ -231,7 +231,7 @@ $$
 $$
 with $\delta = \pm 1$ and an irreducible character $\Psi$ different from $1_G$, $\Theta_1$ and $\Theta_2$. The value at 1 is 0. In the first case $1 + f + \delta\Psi(1) = 0$, so $\delta = -1$ and $\Psi(1) = f + 1$. In the second case $\delta\Psi(1) = f - 1 > 0$, so $\delta = 1$ and $\Psi(1) = f - 1$.
 
-*Part 2.* Let $\Phi$ be an irreducible character of $G$, and let $m_1, m_2, k$ be the multiplicities of $\chi_1$, $\chi_2$ and the sum of the multiplicities of $1_L$ and $\lambda$ in its restriction to $L$. By reciprocity
+*Part 2.* Let $\Phi$ be an irreducible character of $G$, and consider its restriction to $L$. Let $m_1$ and $m_2$ be the multiplicities of $\chi_1$ and $\chi_2$, and let $k$ be the sum of the multiplicities of $1_L$ and $\lambda$. By reciprocity
 $$
 \langle \Phi, \operatorname{Ind}\alpha \rangle = m_1 - m_2, \qquad \langle \Phi, \operatorname{Ind}\beta \rangle = k - m_1 .
 $$

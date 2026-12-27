@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- A Frobenius group is a group with a trivial intersection subgroup $H = N_G(H)$, a transitive group in which only 1 fixes two points, or a semidirect product with an action without fixed points (@prop:frbg-descriptions).
+- A Frobenius group has three descriptions (@prop:frbg-descriptions). It has a trivial intersection subgroup $H = N_G(H)$. It is a transitive group in which only 1 fixes two points. It is a semidirect product with an action without fixed points.
 - If the conjugates of $H$ meet $H$ only inside a normal subgroup $M$ of $H$, then $G$ has a normal subgroup $N$ with $G = NH$ and $N \cap H = M$ (@thm:frbg-frobenius-wielandt).
 - The Sylow subgroups of a complement are cyclic or generalized quaternion groups. If $|H|$ is even, the element of order 2 inverts $N$, and $N$ is abelian (@thm:frbg-complement-sylow, @prop:frbg-even).
 - If $\alpha$ is a fixed-point-free automorphism of a finite group, then $x \mapsto x^{-1}\alpha(x)$ is bijective, and $\alpha$ maps exactly one Sylow $p$-subgroup to itself (@prop:frbg-automorphism).

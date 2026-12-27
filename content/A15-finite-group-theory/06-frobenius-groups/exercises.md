@@ -85,7 +85,7 @@ Let $H_1$ and $H_2$ be two Frobenius complements in the same finite group $G$. T
 :::
 
 ::: exercise exr:frbg-partitions {level=3}
-A *partition* of a group $U$ is a set of at least two subgroups other than 1 whose union is $U$, such that any two of them meet only in 1.
+A *partition* of a group $U$ is a set of at least two subgroups other than 1. Their union is $U$, and any two of them meet only in 1.
 
 1. Show that each Frobenius group has a partition.
 2. Find a partition of $S_4$. Which orders do its subgroups have?
