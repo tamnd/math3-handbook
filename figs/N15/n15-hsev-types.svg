@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="241.3pt" height="186.79pt" viewBox="0 0 241.3 186.79">
 <!-- figure n15-hsev-types from figs/N15/n15-hsev-types.py, function types; fig:hsev-types -->
-<metadata id="m3-figure">{"name": "n15-hsev-types", "source": "figs/N15/n15-hsev-types.py", "function": "types", "labels": ["fig:hsev-types"], "sha256": "08de43c7f71386e2fcba42eb661f90ed55b7235db8df29a08fb05c6e6999af54", "alt": "A square of nine boxes. The box in column p and row q, both from 0 to 2, has the type (p, q) and below it the number of basis forms: 1, 2, 1 in the lowest row, 2, 4, 2 in the middle row and 1, 2, 1 in the upper row. Arrows to the right have the label d, arrows up have the label d bar."}</metadata>
+<metadata id="m3-figure">{"name": "n15-hsev-types", "source": "figs/N15/n15-hsev-types.py", "function": "types", "labels": ["fig:hsev-types"], "sha256": "1981716485e9f20d2ac41deec92e5f8b63f18b4af0b5f5542d6ffa5bafbcc66c", "alt": "A square of nine boxes. The box in column p and row q, both from 0 to 2, has the type (p, q) and below it the number of basis forms: 1, 2, 1 in the lowest row, 2, 4, 2 in the middle row and 1, 2, 1 in the upper row. Arrows to the right have the label del, arrows up have the label del bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

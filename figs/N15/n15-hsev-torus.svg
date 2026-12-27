@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.52pt" height="165.95pt" viewBox="0 0 354.52 165.95">
 <!-- figure n15-hsev-torus from figs/N15/n15-hsev-torus.py, function torus; fig:hsev-torus -->
-<metadata id="m3-figure">{"name": "n15-hsev-torus", "source": "figs/N15/n15-hsev-torus.py", "function": "torus", "labels": ["fig:hsev-torus"], "sha256": "93217dad564c8a3ce049856450b55b0b37b7f40bd4171c527e076ac6f2a9d86a", "alt": "Left: a square whose sides are the angles theta1 and theta2 from 0 to 2 pi. An 8 by 8 grid of dots starts at the lower left corner. Arrows on opposite sides show that they are glued. Right: a chart with N from 4 to 32 across and the error from 1 to 10 to the minus 10 upward on a logarithmic scale. Fifteen dots go down close to a straight line, which is 2 to the minus N."}</metadata>
+<metadata id="m3-figure">{"name": "n15-hsev-torus", "source": "figs/N15/n15-hsev-torus.py", "function": "torus", "labels": ["fig:hsev-torus"], "sha256": "175ebf440ca6b6b13c56159dfc5869a127e901d6320d3cd423befc36bc2994ee", "alt": "Left: a square whose sides are the angles theta1 and theta2 from 0 to 2 pi. An 8 by 8 grid of dots starts at the lower left corner. Arrows on opposite sides show that they are glued. Right: a chart with N from 4 to 32 across and the error from 10 to the minus 10 to 1 upward on a logarithmic scale. Fifteen dots go down close to a straight line, which is 2 to the minus N."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

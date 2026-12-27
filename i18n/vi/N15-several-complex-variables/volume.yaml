@@ -1,0 +1,25 @@
+code: N15
+title: Hàm nhiều biến phức
+slug: several-complex-variables
+level: graduate
+year: 5
+budget: 522
+prerequisites: [N5, N7, G4, A7, A10]
+lean_lib: N15
+chapters:
+  - 01-holomorphic-functions
+  - 02-hartogs-extension
+  - 03-domains-of-holomorphy
+  - 04-pseudoconvexity
+  - 05-l2-estimates
+  - 06-levi-problem
+  - 07-weierstrass-preparation
+  - 08-analytic-sets
+  - 09-coherent-sheaves
+  - 10-stein-manifolds
+  - 11-bergman-kernel
+  - 12-ohsawa-takegoshi
+source: content/N15-several-complex-variables/volume.yaml
+source_hash: "59df4f9d"
+translator: agent
+reviewed_by: ""
