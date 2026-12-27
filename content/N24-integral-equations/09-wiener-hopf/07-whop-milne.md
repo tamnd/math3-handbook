@@ -93,6 +93,9 @@ The value of $q$ in the literature is 0.7104460896 [@deon2019].
 
 ## The numbers
 
+We compute $q$ in two ways. One uses the formula of the theorem, and the other solves the equation numerically. For the second way put $J(x) = x + v(x)$. Then $v$ is bounded, and
+$$ v(x) = \tfrac12 E_3(x) + \tfrac12 \int_0^\infty E_1(|x - y|) \, v(y) \, dy , \qquad E_n(x) = \int_1^\infty e^{-xs} \, \frac{ds}{s^n} . $$ {#eq:whop-milne-bounded}
+
 ::: algorithm alg:whop-hopf (Hopf's constant in two ways)
 *First way: the integral.* Input: nothing. Output: $q$. The integrand of the second formula in @eq:whop-hopf-constant is smooth on $[0, \frac\pi2]$, with the value $\frac15$ at 0. Near 0 the program uses the power series $1 - x \cot x = \frac{x^2}{3} + \frac{x^4}{45} + \frac{2x^6}{945} + \cdots$, because a difference of large numbers loses digits. Then the rule of Gauss with 40 points on each of 4 pieces gives 0.710446089599.
 
@@ -108,9 +111,7 @@ f := func(x float64) float64 {
 return 6/(math.Pi*math.Pi) + integrate(f, 0, math.Pi/2, 4)/math.Pi
 ```
 
-*Second way: the equation itself.* Put $J(x) = x + v(x)$. Then $v$ is bounded, and
-$$ v(x) = \tfrac12 E_3(x) + \tfrac12 \int_0^\infty E_1(|x - y|) \, v(y) \, dy , \qquad E_n(x) = \int_1^\infty e^{-xs} \, \frac{ds}{s^n} . $$ {#eq:whop-milne-bounded}
-Input: the right side $f = \frac12 E_3$, a length $L$ and a number $n$. Output: values of $v$ at the nodes $x_i = L (i/n)^2$. Take $v$ linear between the nodes and constant for $x > x_n = L$. The integrals of $E_1$ and of $s E_1$ over an interval are exact, and `moments` gives them. This makes a linear system for the $n + 1$ values.
+*Second way: the equation itself.* The program solves @eq:whop-milne-bounded for $v$. Input: the right side $f = \frac12 E_3$, a length $L$ and a number $n$. Output: values of $v$ at the nodes $x_i = L (i/n)^2$. Take $v$ linear between the nodes and constant for $x > x_n = L$. The integrals of $E_1$ and of $s E_1$ over an interval are exact, and `moments` gives them. This makes a linear system for the $n + 1$ values.
 
 ```go file=examples/N24/wienerhopf/milne.go region=bounded
 x = make([]float64, n+1)

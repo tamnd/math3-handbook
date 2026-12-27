@@ -28,7 +28,7 @@ Let $k \in L^1(\mathbb{R})$ and $1 \le p \le \infty$. The **Wiener-Hopf operator
 $$ W_\sigma u(x) = u(x) - \int_0^\infty k(x - y) \, u(y) \, dy , \qquad x > 0 . $$ {#eq:whop-operator}
 The function
 $$ \sigma(\omega) = 1 - \hat k(\omega) = 1 - \int_{-\infty}^\infty k(x) \, e^{i\omega x} \, dx $$ {#eq:whop-symbol}
-is the **symbol** of the operator. The equation $W_\sigma u = g$ is a *Wiener-Hopf equation*.
+is called the **symbol of a Wiener-Hopf operator**, here of $W_\sigma$. The equation $W_\sigma u = g$ is a *Wiener-Hopf equation*.
 :::
 
 The integral converges for almost every $x$, and $\lVert W_\sigma u \rVert_p \le (1 + \lVert k \rVert_1) \lVert u \rVert_p$ by Young's inequality (@prop:lsp-young-convolution). The symbol is continuous, and $\sigma(\omega) \to 1$ as $\omega \to \pm\infty$. We put $\sigma(\pm\infty) = 1$. By @cor:ftr-injective the symbol determines $k$, so the notation $W_\sigma$ is not ambiguous.

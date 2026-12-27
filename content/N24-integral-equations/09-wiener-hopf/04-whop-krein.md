@@ -91,6 +91,8 @@ By Hölder's inequality $g \mapsto \int g w_j \, dx$ is a bounded functional on 
 The index of $W_\sigma$ is *minus* the winding number of $\sigma$. The operator $S$ shows why: $t$ has the winding number 1, and $S$ is injective with one condition. The Toeplitz operator with the symbol $z$ in Section 10.3 has these properties too, and Chapter 11 finds the same sign for all Toeplitz operators. In Section 8.5 the index of $aI + bS$ is *plus* the index of the coefficient $\frac{a - b}{a + b}$. The reason is the choice of this quotient. With $\frac{a + b}{a - b}$ the sign would be minus there too.
 :::
 
+The basis functions and the functions $w_j$ are simple for $\sigma = t^\kappa$, since both factors are 1. @fig:whop-krein shows them.
+
 ::: figure fig:whop-krein {fig=n24-whop-krein width=0.95}
 What @thm:whop-krein says for $\sigma = t^\kappa$. Left of the middle: the functions in a basis of the null space, for $\kappa = -2$ and $\kappa = -1$. In the middle, for $\kappa = 0$, the operator is bijective. Right of the middle: the functions $w_j$ of the conditions $\int g w_j \, dx = 0$, for $\kappa = 1$ and $\kappa = 2$.
 :::

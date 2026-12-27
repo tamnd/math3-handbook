@@ -103,6 +103,8 @@ $$ u_T - u = (C_T^{-1} - C^{-1}) b_\infty + C_T^{-1} (b_T - b_\infty) , \qquad C
 The first term tends to 0 in $L^\infty$ by Step 3. The last term does so by the second fact. The function $b_T - b_\infty$ tends to 0 locally. So $u_T \to u$ locally.
 :::
 
+The left side of @fig:whop-cut shows the convergence for our first kernel. The right side shows a symbol with $\kappa = -1$, which the theorem does not allow.
+
 ::: figure fig:whop-cut {fig=n24-whop-cut width=0.95}
 Solutions of cut equations for $T = 2, 4, 8$ (thin lines). Left: the kernel $\frac38 e^{-|x|}$ with $g = 1$ and $\kappa = 0$. The solutions tend to $4 - 2e^{-x/2}$ (thick line) on each fixed interval. Right: the symbol $\frac{\omega + i}{\omega - i}$ with $g = e^{-x}$ and $\kappa = -1$. The solutions grow with $T$ and have no limit.
 :::

@@ -2,7 +2,7 @@
 title: The technique of Wiener and Hopf
 ---
 
-The split into two half-planes works for more than integral equations. It solves boundary value problems where the condition changes its type at one point. Here is a problem of this kind. Find $u(x, y)$ for $y > 0$ with
+The split into two half-planes works for more than integral equations. It solves boundary value problems where the condition changes its type at one point. Here is a problem of this kind (@fig:whop-mixed). Find $u(x, y)$ for $y > 0$ with
 $$ \Delta u = u , \qquad u(x, 0) = e^{-x} \ \text{ for } x > 0 , \qquad \partial_y u(x, 0) = 0 \ \text{ for } x < 0 . $$ {#eq:whop-mixed}
 For example, $u$ can be the steady temperature of a thin plate that loses heat through its faces. Its edge is held at the temperature $e^{-x}$ for $x > 0$, and it is insulated for $x < 0$. How much heat goes through the edge near the point 0?
 
@@ -110,6 +110,8 @@ The square of this is integrable over the half-plane, since $\frac1r$ is integra
 $$ \partial_y s = \sqrt2 \operatorname{Im} \frac{i}{2\sqrt z} = \frac{\cos(\theta/2)}{\sqrt{2r}} \to \frac{1}{\sqrt{2x}} , \qquad \partial_y u = e^{-x} F'(s) \, \partial_y s \to -\frac{2}{\sqrt\pi} \cdot \frac{e^{-x}}{\sqrt{2x}} . $$
 This is @eq:whop-flux.
 :::
+
+@fig:whop-flux shows the two boundary functions of the solution, the flux and the value.
 
 ::: figure fig:whop-flux {fig=n24-whop-flux width=0.85}
 Left: the flux $\sqrt{2/(\pi x)} \, e^{-x}$ through the edge for $x > 0$. For $x < 0$ the flux is 0. Right: the boundary value of $u$, which is $e^{-x}$ for $x > 0$ and $e^{|x|} \operatorname{erfc} \sqrt{2|x|}$ for $x < 0$. It is continuous at 0 with the value 1, but its slope on the left is infinite.

@@ -20,7 +20,7 @@ $$ \sigma(\omega) = \sigma_-(\omega) \, \sigma_+(\omega) \qquad (\omega \in \mat
 with $\sigma_+, \frac{1}{\sigma_+} \in \mathcal{W}_+$ and $\sigma_-, \frac{1}{\sigma_-} \in \mathcal{W}_-$, where $\sigma_+$ and $\sigma_-$ have the limit 1 at $\infty$.
 :::
 
-So $\sigma_+$ has no zero with $\operatorname{Im} \omega \ge 0$, and $\sigma_-$ has none with $\operatorname{Im} \omega \le 0$. If the two factors are rational, the zeros and the poles of $\sigma_+$ are in the *lower* half-plane, and those of $\sigma_-$ are in the *upper* one.
+So $\sigma_+$ has no zero with $\operatorname{Im} \omega \ge 0$, and $\sigma_-$ has none with $\operatorname{Im} \omega \le 0$. If the two factors are rational, the zeros and the poles of $\sigma_+$ are in the *lower* half-plane, and those of $\sigma_-$ are in the *upper* one (@fig:whop-planes).
 
 For $\lambda = \frac38$ we read the factors from the symbol:
 $$ \sigma(\omega) = \frac{\omega^2 + \frac14}{\omega^2 + 1} = \frac{\omega - \frac i2}{\omega - i} \cdot \frac{\omega + \frac i2}{\omega + i} = \sigma_-(\omega) \, \sigma_+(\omega) . $$ {#eq:whop-opening-factors}
