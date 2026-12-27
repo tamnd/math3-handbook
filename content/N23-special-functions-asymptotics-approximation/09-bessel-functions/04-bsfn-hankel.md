@@ -115,12 +115,14 @@ The brackets for $J_\nu$ and $Y_\nu$ are half the sum and half the difference of
 If $\nu = \pm \frac12, \pm \frac32, \dots$, then $a_\ell(\nu) = 0$ for $\ell \ge |\nu| + \frac12$. The bound is 0, and the finite sum is exact. For $\nu = \frac12$ this is @eq:bsfn-half. For $\nu = \frac32$ we have $a_1 = 1$ and $a_2 = 0$, so
 $$ J_{3/2}(x) = \sqrt{\frac{2}{\pi x}} \, \Big( \cos (x - \pi) - \frac1x \sin(x - \pi) \Big) = \sqrt{\frac{2}{\pi x}} \, \Big( \frac{\sin x}{x} - \cos x \Big) . $$
 
+@fig:bsfn-hankel compares $J_0$ with the first one and with the first two terms.
+
 ::: figure fig:bsfn-hankel {fig=n23-bsfn-hankel width=0.85}
 The function $J_0$ (solid) on $0 < x \le 10$, its leading term $\sqrt{2/(\pi x)} \cos(x - \frac\pi4)$ (dashed), and the form with one more term, $\sqrt{2/(\pi x)} \big( \cos(x - \frac\pi4) + \frac{1}{8x} \sin(x - \frac\pi4) \big)$ (dotted). Near 0 both forms fail. For $x \ge 3$ the dotted curve lies on the solid one.
 :::
 
 ::: example ex:bsfn-hankel ($J_0$ at 1, 5 and 10)
-The leading term is good already for small $x$, as @fig:bsfn-hankel shows.
+The leading term is good already for small $x$.
 
 | $x$ | $J_0(x)$ | leading term | difference |
 |---|---|---|---|
