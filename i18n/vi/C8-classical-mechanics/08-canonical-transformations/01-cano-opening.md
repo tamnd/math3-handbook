@@ -1,7 +1,7 @@
 ---
 title: "Đổi tọa độ trong không gian pha"
 source: content/C8-classical-mechanics/08-canonical-transformations/01-cano-opening.md
-source_hash: "b74b3aac"
+source_hash: "28cd0c67"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cho $q = (q^1, \dots, q^n)$ và $p = (p_1, \dots, p_n)$ là các tọa độ t�
 
 ## Các ánh xạ giữ nguyên dạng
 
-::: definition def:cano-canonical-transformation (Phép biến đổi chính tắc)
+::: definition def:cano-canonical-transformation (Phép biến đổi chính tắc) {lean="none: math3-lean có định nghĩa này cho các đa tạp symplectic là tập mở của không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Cho $(N, \omega)$ và $(\bar{N}, \bar\omega)$ là các đa tạp symplectic (@def:dfm-symplectic-form) có cùng số chiều $2n$. Một ánh xạ trơn $\Phi \colon N \to \bar{N}$ là một **phép biến đổi chính tắc**, hay một ánh xạ chính tắc, nếu
 $$ \Phi^*\bar\omega = \omega . $$ {#eq:cano-canonical}
 :::
@@ -19,7 +19,7 @@ $$ \Phi^*\bar\omega = \omega . $$ {#eq:cano-canonical}
 
 Một ánh xạ chính tắc là một [[local-diffeomorphism|vi phôi địa phương]]. Thật vậy, nếu $d\Phi_z(v) = 0$, thì $\omega_z(v, w) = \bar\omega(d\Phi_z v, d\Phi_z w) = 0$ với mọi $w$, và do đó $v = 0$. Nhưng nó không nhất thiết đơn ánh, như @ex:cano-polar sẽ cho thấy. Hợp của các ánh xạ chính tắc là chính tắc, và nghịch đảo của một vi phôi chính tắc cũng vậy, vì $(\Psi \circ \Phi)^* = \Phi^*\Psi^*$.
 
-::: definition def:cano-canonical-coordinates (Tọa độ chính tắc)
+::: definition def:cano-canonical-coordinates (Tọa độ chính tắc) {lean="none: math3-lean có định nghĩa này cho không gian pha là một tập mở của một không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Các **tọa độ chính tắc** trên một tập mở $U$ của một đa tạp symplectic có số chiều $2n$ là một bản đồ $(q^1, \dots, q^n, p_1, \dots, p_n)$ trên $U$ với $\omega = \sum_i dq^i \wedge dp_i$ trên $U$.
 :::
 
@@ -62,7 +62,7 @@ Hình vuông đơn vị (nét đứt) và ảnh của nó qua ba ánh xạ chín
 
 ## Các trường đi theo
 
-::: proposition prop:cano-fields (Ánh xạ chính tắc và trường Hamilton)
+::: proposition prop:cano-fields (Ánh xạ chính tắc và trường Hamilton) {lean="none: math3-lean chứng minh điều này cho các đa tạp symplectic là tập mở của không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Cho $\Phi \colon N \to \bar{N}$ là một ánh xạ trơn giữa các đa tạp symplectic có cùng số chiều. Khi đó $\Phi$ là chính tắc khi và chỉ khi với mọi hàm trơn $H$ trên $\bar{N}$, trường $X_{H \circ \Phi}$ trên $N$ liên hệ $\Phi$ với $X_H$:
 $$ d\Phi_z\bigl( X_{H \circ \Phi}(z) \bigr) = X_H(\Phi(z)) , \qquad z \in N . $$ {#eq:cano-fields}
 :::

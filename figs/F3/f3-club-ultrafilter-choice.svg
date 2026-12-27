@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="266.93pt" height="147.59pt" viewBox="0 0 266.93 147.59">
 <!-- figure f3-club-ultrafilter-choice from figs/F3/f3-club-ultrafilter-choice.py, function ultrafilter_choice; fig:club-ultrafilter-choice -->
-<metadata id="m3-figure">{"name": "f3-club-ultrafilter-choice", "source": "figs/F3/f3-club-ultrafilter-choice.py", "function": "ultrafilter_choice", "labels": ["fig:club-ultrafilter-choice"], "sha256": "d1feed1898d636d0998d0b63730b497987424bad46ba4b14a087086e9a019eb9", "alt": "A rectangle S cut by a wavy vertical line into a left part A and a right part S minus A. The left part is shaded and labelled A in U; the right part is labelled S minus A not in U. A horizontal dashed line cuts A into an upper part A_1, shaded more deeply and labelled in U, and a lower part A_2, labelled not in U."}</metadata>
+<metadata id="m3-figure">{"name": "f3-club-ultrafilter-choice", "source": "figs/F3/f3-club-ultrafilter-choice.py", "function": "ultrafilter_choice", "labels": ["fig:club-ultrafilter-choice"], "sha256": "3ed274fc565a267abcda47321649cb9ce2cc1d7bb97ef6a9ef7b74d3ba4018fd", "alt": "A rectangle S cut by a bent line from top to bottom into a left part A and a right part S minus A. The left part is shaded and labelled A in U; the right part is labelled S minus A not in U. A horizontal dashed line cuts A into an upper part A_1, shaded more deeply and labelled in U, and a lower part A_2, labelled not in U."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

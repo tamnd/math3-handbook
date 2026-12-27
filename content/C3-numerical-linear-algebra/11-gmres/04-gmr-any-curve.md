@@ -4,7 +4,7 @@ title: Any curve is possible
 
 @prop:gmr-finite says that the residuals of GMRES do not increase. The next theorem [@greenbaum1996] says that this is the only rule that holds for every matrix: the eigenvalues put no further limit on the curve.
 
-::: theorem thm:gmr-any-curve (Greenbaum, Pták and Strakoš)
+::: theorem thm:gmr-any-curve (Greenbaum, Pták and Strakoš) {lean="none: the proof builds A and b from a companion matrix and a basis chosen for the given residual norms, a long construction that is not done here"}
 Let $f_0 \ge f_1 \ge \dots \ge f_{n - 1} > 0$, and let $\lambda_1, \dots, \lambda_n$ be nonzero real numbers. There are a matrix $A$ with the eigenvalues $\lambda_1, \dots, \lambda_n$ and a vector $b$ such that GMRES on $A x = b$ from $x_0 = 0$ has $\lVert r_k \rVert = f_k$ for $k = 0, \dots, n - 1$.
 :::
 

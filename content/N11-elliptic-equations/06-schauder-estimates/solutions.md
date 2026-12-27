@@ -92,7 +92,7 @@ For $n \ge 2$ take $H = x_1 x_2$ and $g = (-\log r)^{1/2}$ with $r = |x|$. By th
 :::
 
 ::: solution exr:esc-no-solution
-Let $v$ be such a function, with $\rho \le \frac14$. Then $\int v \, \Delta \varphi \, dx = -\int f \varphi \, dx$ for all $\varphi \in C_c^\infty(B_\rho)$. By @prop:esc-counterexample the same holds for $u$. So $\int (u - v) \, \Delta \varphi \, dx = 0$, and by Weyl's lemma @thm:plp-weyl $u - v$ is harmonic in $B_\rho$. Then $\partial_{12} u = \partial_{12} v + \partial_{12}(u - v)$ is bounded near $0$. This is false.
+Let $v$ be such a function, with $\rho \le \frac14$. Then $\int v \, \Delta \varphi \, dx = -\int f \varphi \, dx$ for all $\varphi \in C_c^\infty(B_\rho)$. By @prop:esc-counterexample the same holds for $u$. So $\int (u - v) \, \Delta \varphi \, dx = 0$, and by Weyl's lemma (@thm:plp-weyl), $u - v$ is harmonic in $B_\rho$. Then $\partial_{12} u = \partial_{12} v + \partial_{12}(u - v)$ is bounded near $0$. This is false.
 :::
 
 ::: solution exr:esc-interpolation-line

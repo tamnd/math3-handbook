@@ -1,7 +1,7 @@
 ---
 title: Độc lập tuyến tính
 source: content/A1-linear-algebra/05-dimension/01-independence.md
-source_hash: "a03bf9e7"
+source_hash: "edde4418"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ Các cột của một ma trận $A$ cỡ $m \times k$ độc lập tuyến tín
 
 ::: proof
 Phần đầu chính là nhận xét trước mệnh đề. Theo @thm:rank-nullity, $A\mathbf{c} = \mathbf{0}$ có $k - \operatorname{rank} A$ nghiệm đặc biệt, và mỗi nghiệm là một tổ hợp của chúng. Vậy $N(A) = \{\mathbf{0}\}$ khi và chỉ khi không có nghiệm đặc biệt nào, nghĩa là khi $\operatorname{rank} A = k$.
+:::
+
+::: lean prop:independence-test
 :::
 
 Ta suy ra ngay hai hệ quả. Hơn $m$ vectơ của $\mathbb{R}^m$ luôn phụ thuộc, vì khi đó $A$ có nhiều cột hơn hàng, và @cor:more-unknowns cho một nghiệm khác không. Và $n$ vectơ của $\mathbb{R}^n$ độc lập khi và chỉ khi ma trận vuông $A$ khả nghịch, theo @thm:invertible-elementary.

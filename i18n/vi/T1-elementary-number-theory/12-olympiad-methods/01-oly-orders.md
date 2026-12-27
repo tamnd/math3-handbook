@@ -1,7 +1,7 @@
 ---
 title: Cấp như một công cụ
 source: content/T1-elementary-number-theory/12-olympiad-methods/01-oly-orders.md
-source_hash: "b7055091"
+source_hash: "c90bf1c0"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $p$ là một số nguyên tố và $a$ là một số nguyên.
 
 ::: proof
 Ở đây $p \nmid a$. Cho $d$ là cấp của $a$ modulo $p$. Trong phần 1, $d$ chia hết $m$ và $n$, nên nó chia hết $\gcd(m, n)$, và $a^{\gcd(m, n)} \equiv 1$. Trong phần 2, $d$ chia hết $n$ và $p - 1$. Khi đó mỗi ước nguyên tố của $d$ nhỏ hơn $p$ và chia hết $n$, mà không có số nguyên tố nào như thế. Vậy $d = 1$.
+:::
+
+::: lean prop:oly-order-divides
 :::
 
 Phần 2 với $p$ là ước nguyên tố nhỏ nhất của $n$ là dạng mà các bài toán dùng nhiều nhất. Sau đây là ví dụ đầu tiên.

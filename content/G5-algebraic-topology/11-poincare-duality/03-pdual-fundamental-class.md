@@ -20,7 +20,7 @@ The induction runs over unions of closed sets. It needs a Mayer-Vietoris sequenc
 Let $A$ and $B$ be closed subsets of a space $X$. There is a long exact sequence
 $$ \begin{gathered} \cdots \to H_{k+1}(X \mid A \cap B) \to H_k(X \mid A \cup B) \xrightarrow{\Phi} H_k(X \mid A) \oplus H_k(X \mid B) \\ \xrightarrow{\Psi} H_k(X \mid A \cap B) \to H_{k-1}(X \mid A \cup B) \to \cdots \end{gathered} $$ {#eq:pdual-relative-mv}
 with $\Phi(\alpha) = (\alpha|_A, \alpha|_B)$ and $\Psi(\beta, \gamma) = \beta|_{A \cap B} - \gamma|_{A \cap B}$, the maps being restrictions. The same holds with coefficients in $R$. In cohomology there is a long exact sequence
-$$ \cdots \to H^k(X \mid A \cap B; R) \to H^k(X \mid A; R) \oplus H^k(X \mid B; R) \to H^k(X \mid A \cup B; R) \xrightarrow{\delta} H^{k+1}(X \mid A \cap B; R) \to \cdots $$
+$$ \begin{gathered} \cdots \to H^k(X \mid A \cap B; R) \to H^k(X \mid A; R) \oplus H^k(X \mid B; R) \to H^k(X \mid A \cup B; R) \\ \xrightarrow{\delta} H^{k+1}(X \mid A \cap B; R) \to \cdots \end{gathered} $$
 with the maps $\varphi \mapsto (\varphi, \varphi)$ and $(\varphi, \psi) \mapsto \varphi - \psi$ on cochains, where $H^k(X \mid A; R) = H^k(X, X \setminus A; R)$.
 :::
 

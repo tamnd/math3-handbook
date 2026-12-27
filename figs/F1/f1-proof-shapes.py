@@ -14,10 +14,10 @@ SHAPES = {
 }
 assert all(len(v) == 3 for v in SHAPES.values())
 
-ALT = ("Four small diagrams from top to bottom. (a) Direct: a box P, an arrow to dots, an arrow to a box Q. (b) "
-       "Contrapositive: a box not Q, an arrow to dots, an arrow to a box not P. (c) Contradiction: a box P and not Q, "
-       "an arrow to dots, an arrow to a box false. (d) Cases: a box P with two arrows, to case 1 and to case 2, and an "
-       "arrow from each case to one box Q.")
+ALT = ("Four small diagrams side by side, each read from top to bottom. (a) Direct: a box P, an arrow to dots, an "
+       "arrow to a box Q. (b) Contrapositive: a box not Q, an arrow to dots, an arrow to a box not P. (c) "
+       "Contradiction: a box P and not Q, an arrow to dots, an arrow to a box false. (d) Cases: a box P with two "
+       "arrows, to case 1 and to case 2, and an arrow from each case to one box Q.")
 
 W, H = 0.8, 0.34
 

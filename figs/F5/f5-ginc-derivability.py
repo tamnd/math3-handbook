@@ -19,7 +19,7 @@ assert [p[3] for p in PANELS] == [True, False, False]
 
 ALT = ("Three panels side by side. D1: from T proves phi, an arrow to T proves Box phi, marked a theorem about T. "
        "D2: from Box of phi implies psi and Box phi, an arrow to Box psi, marked modus ponens inside T. D3: from Box "
-       "phi, an arrow to Box Box phi, marked D1 inside T, since Box phi is Sigma_1 in PA.")
+       "phi, an arrow to Box Box phi, marked Box phi is Sigma_1 in PA.")
 
 NOTES = [r"\text{a theorem about } T", r"\text{modus ponens in } T", r"\mdlgwhtsquare \varphi \text{ is } \Sigma_1 \text{ in } \mathsf{PA}"]
 

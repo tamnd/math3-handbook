@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.95pt" height="205.97pt" viewBox="0 0 380.95 205.97">
 <!-- figure f4-blue-opening from figs/F4/f4-blue-opening.py, function opening; fig:blue-opening -->
-<metadata id="m3-figure">{"name": "f4-blue-opening", "source": "figs/F4/f4-blue-opening.py", "function": "opening", "labels": ["fig:blue-opening"], "sha256": "89e42f71a0219ee5ccc5b2833c589054d5bcb4b555b933575e7ac3c2bdbcddf5", "alt": "A layered graph of 94 dots in 17 columns, with thin grey lines from each dot to the dots of later columns that use it. The first columns hold 13 and 14 dots, the last columns one or two. Most dots of the first eight columns are filled teal, proved; open teal dots, stated, are spread through the middle; 13 blue dots, ready, sit at the edge of the proved part; a few grey dots, waiting, are at the right end."}</metadata>
+<metadata id="m3-figure">{"name": "f4-blue-opening", "source": "figs/F4/f4-blue-opening.py", "function": "opening", "labels": ["fig:blue-opening"], "sha256": "792dd79679d3f66a40b78b57b03951c86ee61da8e27d576306a0502a00a34c01", "alt": "A layered graph of 94 dots in 17 columns, with thin grey lines from each dot to the dots of later columns that use it. The first columns hold 13 and 14 dots, the last columns one or two. Most dots of the first eight columns are filled teal, proved; open teal dots, stated, are spread through the middle; 13 blue dots, ready, sit at the edge of the proved part; nine grey dots, waiting, are spread over the graph, two of them at the right end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

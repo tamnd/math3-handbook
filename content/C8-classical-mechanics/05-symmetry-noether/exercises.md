@@ -59,6 +59,9 @@ example (a b c : Fin 3 → ℝ) :
 ```
 :::
 
+::: lean exr:symn-lean
+:::
+
 ::: exercise exr:symn-three-bodies {level=2 compute=true}
 Compute the motion of @ex:symn-three-bodies for $0 \le t \le 5$ with the Runge-Kutta method and the steps $h = 0.02$, $0.01$, $0.005$. Record the largest errors of $\mathbf{P}$, $\mathbf{K}$, $\mathbf{M}$ and $E$. Which of them fall like $h^4$?
 :::

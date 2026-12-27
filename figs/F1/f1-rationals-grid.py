@@ -25,9 +25,9 @@ want = ["1", "1/2", "2", "3", "1/3", "1/4", "2/3", "3/2", "4", "5", "1/5"]
 assert [str(v) for v in values[:len(want)]] == want
 assert all(Fraction(a, b) in values for a, b in path)       # each skipped fraction is an earlier value
 
-ALT = ("A six by six grid of fractions a over b, with a from 1 to 6 across the top and b from 1 to 6 down the side. "
-       "A path zigzags along the diagonals from 1/1: to 1/2, 2/1, then 3/1, 2/2, 1/3, and so on. The fractions not in "
-       "lowest terms, such as 2/2, 4/2 and 2/4, are grey.")
+ALT = ("The upper left half of a six by six grid of fractions a over b, with a from 1 to 6 across the top and b from "
+       "1 to 6 down the side. A path zigzags along the diagonals from 1/1: to 1/2, 2/1, then 3/1, 2/2, 1/3, and so "
+       "on. The fractions not in lowest terms, such as 2/2, 4/2 and 2/4, are grey.")
 
 S = 0.5
 

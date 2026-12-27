@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N7-functional-analysis/09-compact-fredholm/exercises.md
-source_hash: "3ff8eaa7"
+source_hash: "0b4bfc09"
 translator: agent
 reviewed_by: ""
 ---
@@ -116,6 +116,9 @@ Dùng @alg:fred-nystrom với công thức hình thang cho $f - \lambda A f = 1$
 
 ::: exercise exr:fred-lean {level=2 lean=true}
 Trong Lean với Mathlib, cho `X` là một không gian Banach phức, cho `T : X →L[ℂ] X` compact, và cho `c ≠ 0`. Chứng minh rằng `c` là một trị riêng của `T` hoặc nằm trong tập giải, như trong @thm:fred-spectrum. Dùng `hT.hasEigenvalue_or_mem_resolventSet hc`.
+:::
+
+::: lean exr:fred-lean
 :::
 
 ::: exercise exr:fred-completely-continuous {level=3}

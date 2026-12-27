@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.65pt" height="100.76pt" viewBox="0 0 377.65 100.76">
 <!-- figure f2-inc-opening from figs/F2/f2-inc-opening.py, function opening; fig:inc-opening -->
-<metadata id="m3-figure">{"name": "f2-inc-opening", "source": "figs/F2/f2-inc-opening.py", "function": "opening", "labels": ["fig:inc-opening"], "sha256": "82fa0b969cc92161a33e09f8a8b407ecc0d136c5768a89fdd56222bf7649d935", "alt": "Two rows of three boxes joined by arrows. Top row: the formula not S(x) = 0; the sequence of symbol numbers 2, 9, 13, 17, 12; the number 2 to the 3 times 3 to the 10 times 5 to the 14 times 7 to the 18 times 11 to the 13, with 45 digits. Bottom row: a derivation D with premises D1 and D2 and conclusion phi; the sequence of rule number j, label n, the number of phi and the codes of D1 and D2; one number."}</metadata>
+<metadata id="m3-figure">{"name": "f2-inc-opening", "source": "figs/F2/f2-inc-opening.py", "function": "opening", "labels": ["fig:inc-opening"], "sha256": "72b5d6ce7b6d78505a66c145d78edb5e3fe51204b0cda4af9a124ee754a86a4e", "alt": "Two rows of three boxes joined by arrows. Top row: the formula not S(x) = 0; the sequence of symbol numbers 2, 9, 13, 17, 12; the number 2 to the 3 times 3 to the 10 times 5 to the 14 times 7 to the 18 times 11 to the 13. Bottom row: a derivation D with premises D1 and D2 and conclusion phi; the sequence of rule number j, label n, the number of phi and the codes of D1 and D2; one number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -19,6 +19,6 @@ chapters:
   - 10-learning-with-errors
   - 11-post-quantum
 source: content/C9-cryptography/volume.yaml
-source_hash: "5fc202b1"
+source_hash: "956fb9a1"
 translator: agent
 reviewed_by: ""

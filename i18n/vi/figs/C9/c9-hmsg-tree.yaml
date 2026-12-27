@@ -1,0 +1,3 @@
+# The alt text of figs/C9/c9-hmsg-tree.py in Vietnamese.
+alt:
+  c9-hmsg-tree: "Một cây nhị phân có tám lá ở dưới cùng, trên các dữ liệu từ a đến h, rồi bốn nút, hai nút và gốc ở trên cùng. Mỗi nút ghi bốn chữ số thập lục phân đầu tiên của giá trị của nút đó; gốc ghi a5da. Đường đi từ lá f lên gốc được vẽ bằng màu. Ba nút được tô nền là bằng chứng cho f: lá e với 2824, nút nằm phía trên g và h với 49da, và nút bên trái trong hai nút ngay dưới gốc với 3337."

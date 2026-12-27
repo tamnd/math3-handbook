@@ -43,8 +43,8 @@ NAMES = {"const": r"\mathrm{const}", "app": r"\mathrm{app}", "λ": r"\lambda", "
 ALT = ("A derivation tree, read from the top down. At the top, two constants: Eq.refl, with the type Pi alpha, Pi x, "
        "Eq alpha x x, and Nat, of type Type. A bar labelled app gives Eq.refl Nat, a second bar labelled app gives "
        "Eq.refl Nat n of type Eq Nat n n, and a bar labelled lambda gives the lambda-term of type Pi n, Eq Nat n n. "
-       "The last bar, labelled conv, gives the same term the type Pi n, Eq Nat of Nat.add n 0 and n, with the "
-       "steps delta Nat.add, beta, beta and iota Nat.rec written beside it.")
+       "The last bar, labelled conv, gives the same term the type Pi n, Eq Nat of Nat.add n 0 and n, with the steps "
+       "delta Nat.add, beta, beta and iota Nat.rec written below it.")
 
 
 def judg(line):

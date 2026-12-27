@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
 <!-- figure f7-indt-negative from figs/F7/f7-indt-negative.py, function negative; fig:indt-negative -->
-<metadata id="m3-figure">{"name": "f7-indt-negative", "source": "figs/F7/f7-indt-negative.py", "function": "negative", "labels": ["fig:indt-negative"], "sha256": "83727436320493c07aadc1e18e354b7dcf53bb36f2c4fa4381f7828bb84e99e0", "alt": "Four terms on a cycle, joined by arrows: D.rec F delta delta goes by an iota step to F omega H delta, then by a beta step to (lambda h. omega) H delta, then by a beta step to omega delta, then by a beta step back to D.rec F delta delta. Below, the definitions: F is lambda f. lambda h. f, omega is lambda x. D.rec F x x, delta is lam omega, and H is lambda y. D.rec F (omega y)."}</metadata>
+<metadata id="m3-figure">{"name": "f7-indt-negative", "source": "figs/F7/f7-indt-negative.py", "function": "negative", "labels": ["fig:indt-negative"], "sha256": "6878f6af74d17c4a7c83da123e819c765ba9afad05f500cc618fa45b67f810b8", "alt": "Four terms on a cycle, joined by arrows: D.rec F delta delta goes by an iota step to F omega H delta, then by a beta step to (lambda h. omega) H delta, then by a beta step to omega delta, then by a beta step back to D.rec F delta delta. On the right, the definitions: F is lambda f. lambda h. f, omega is lambda x. D.rec F x x, delta is lam omega, and H is lambda y. D.rec F (omega y)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

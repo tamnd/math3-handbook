@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.94pt" height="129.67pt" viewBox="0 0 361.94 129.67">
 <!-- figure f7-dept-nbe from figs/F7/f7-dept-nbe.py, function nbe; fig:dept-nbe -->
-<metadata id="m3-figure">{"name": "f7-dept-nbe", "source": "figs/F7/f7-dept-nbe.py", "function": "nbe", "labels": ["fig:dept-nbe"], "sha256": "bf24af34ff8bf4365367eee69e381039bf42f34e78b6cc192de24955ee29cc11", "alt": "Four boxes in a row joined by arrows. The term (lambda f x dot f (f x)) (lambda y dot succ y); an arrow eval to the value, a closure x maps to and so on; an arrow apply to fresh x to the neutral value succ (succ x); an arrow quote to the normal form lambda x dot succ (succ x)."}</metadata>
+<metadata id="m3-figure">{"name": "f7-dept-nbe", "source": "figs/F7/f7-dept-nbe.py", "function": "nbe", "labels": ["fig:dept-nbe"], "sha256": "624454789402396ccb2e0262218e8f9400fca548bca5559c5a10f80a34c4b4b4", "alt": "Four boxes in two rows, joined by arrows that go round clockwise from the top left. The term (lambda f x dot f (f x)) (lambda y dot succ y); an arrow eval to the value, a closure x maps to and so on; an arrow apply to fresh x to the neutral value succ (succ x); an arrow quote to the normal form lambda x dot succ (succ x)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

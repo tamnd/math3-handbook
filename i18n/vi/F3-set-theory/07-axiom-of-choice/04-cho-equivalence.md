@@ -1,7 +1,7 @@
 ---
 title: Sự tương đương
 source: content/F3-set-theory/07-axiom-of-choice/04-cho-equivalence.md
-source_hash: "bc5b6ddd"
+source_hash: "3f58613f"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Cho $A$ là một tập, và cho $h(A)$ là số Hartogs của nó, từ @thm:cr
 
 Chứng minh dùng định lý Hartogs, định lý này không cần tiên đề chọn. Hartogs làm việc trong các tiên đề của Zermelo không có tiên đề chọn, và bài báo của ông đưa ra chứng minh này [@hartogs1915].
 
-::: theorem thm:cho-equivalence (Tiên đề chọn, sắp thứ tự tốt, bổ đề Zorn và tính so sánh được)
+::: theorem thm:cho-equivalence (Tiên đề chọn, sắp thứ tự tốt, bổ đề Zorn và tính so sánh được) {lean="none: Lean luôn có tiên đề chọn, nên một sự tương đương trên ZF không có dạng trong Lean, và mỗi mệnh đề là một định lý của Lean"}
 Trên ZF, các mệnh đề sau tương đương.
 
 1. Tiên đề chọn.
@@ -42,9 +42,6 @@ Trên ZF, các mệnh đề sau tương đương.
 4 kéo theo 2 là @prop:cho-comparability.
 
 Vậy 1, 2 và 4 tương đương, và 3 tương đương với 1. Điều này chứng minh mọi mũi tên của @fig:cho-opening.
-:::
-
-::: lean thm:cho-equivalence
 :::
 
 Trong chứng minh 3 kéo theo 1, bước “chọn một $x \in X$” là một lần chọn từ một tập, và không cần tiên đề nào (Mục 7.1). Bổ đề Zorn thực hiện vô hạn lần chọn cùng một lúc.

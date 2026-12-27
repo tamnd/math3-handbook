@@ -1,7 +1,7 @@
 ---
 title: "Phép biến đổi phủ và tác động nhóm"
 source: content/G5-algebraic-topology/04-covering-spaces/04-covr-deck.md
-source_hash: "5beb9aa2"
+source_hash: "5d26814e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Trong mục này $p \colon \tilde{X} \to X$ là một ánh xạ phủ, $X$ liên
 Một **phép biến đổi phủ** của $p$ là một phép đồng phôi $\varphi \colon \tilde{X} \to \tilde{X}$ với $p \circ \varphi = p$. Các phép biến đổi phủ tạo thành một nhóm với phép hợp thành, nhóm biến đổi phủ $\operatorname{Deck}(\tilde{X})$.
 :::
 
+::: lean def:covr-deck
+:::
+
 Một phép biến đổi phủ là một phép nâng của $p$ qua $p$. Vậy theo @prop:covr-unique-lift, một phép biến đổi phủ được xác định bởi ảnh của một điểm, và chỉ có ánh xạ đồng nhất là có điểm bất động. Nếu $\tilde{f}$ nâng $f$, thì $\varphi \circ \tilde{f}$ cũng vậy, nên theo ngôn ngữ của tác động @eq:covr-fiber-action,
 $$ \varphi(\tilde{x} \cdot [f]) = \varphi(\tilde{x}) \cdot [f] \quad \text{for } \tilde{x} \in p^{-1}(x_0), \ [f] \in \pi_1(X, x_0) . $$ {#eq:covr-deck-commutes}
 
@@ -27,6 +30,9 @@ Trong mỗi ví dụ này, nhóm biến đổi phủ tác động bắc cầu l�
 
 ::: definition def:covr-normal (Không gian phủ chuẩn tắc)
 Không gian phủ $\tilde{X}$ là một **không gian phủ chuẩn tắc** của $X$ khi $\operatorname{Deck}(\tilde{X})$ tác động bắc cầu lên mỗi thớ của $p$.
+:::
+
+::: lean def:covr-normal
 :::
 
 Một số sách gọi là phủ chính quy. Vì các phép biến đổi phủ ánh xạ các phép nâng của đường thành các phép nâng của đường, chỉ cần nhóm biến đổi phủ tác động bắc cầu lên một thớ. Nhắc lại từ A3 chuẩn hóa tử $N(H) = \{ g : g H g^{-1} = H \}$ của một nhóm con $H$ (@def:act-centralizer). Đó là nhóm con lớn nhất của $\pi_1(X, x_0)$ trong đó $H$ chuẩn tắc.
@@ -59,6 +65,9 @@ Bây giờ ta bắt đầu từ một nhóm $G$ tác động lên một không g
 
 ::: definition def:covr-action (Tác động phủ)
 Cho một nhóm $G$ tác động lên một không gian $Y$ bằng các phép đồng phôi. Tác động là một **tác động phủ** khi mỗi điểm $y \in Y$ có một lân cận mở $V$ sao cho các tập $g V$, $g \in G$, đôi một rời nhau.
+:::
+
+::: lean def:covr-action
 :::
 
 Vì $g V \cap h V = g (V \cap g^{-1} h V)$, chỉ cần $V \cap g V$ rỗng với mỗi $g \ne 1$. Một tác động phủ là tự do: $g y = y$ buộc $g = 1$. Một số sách gọi là tác động gián đoạn chặt chẽ, nhưng tên này còn có những nghĩa khác.

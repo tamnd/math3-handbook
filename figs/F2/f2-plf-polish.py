@@ -74,11 +74,11 @@ def polish(t):
 assert official(PHI) == "((p → q) → (¬p ∨ r))"
 assert polish(PHI) == "→→pq∨¬pr"
 
-ALT = ("The formation tree of ((p implies q) implies (not p or r)), with the implication at the root. Each node carries "
-       "a small number, the order in which a walk that visits each node before its children reaches it: 1 at the root, "
-       "2 at the left implication, 3 and 4 at p and q, 5 at the disjunction, 6 at the negation, 7 at p and 8 at r. "
-       "Below the tree, the infix string with all parentheses, and the Polish string implies implies p q or not p r, "
-       "which lists the node symbols in the order of the numbers.")
+ALT = ("The formation tree of ((p implies q) implies (not p or r)), with the implication at the root. Each node "
+       "carries a small number, the order in which a walk that visits each node before its children reaches it: 1 at "
+       "the root, 2 at the left implication, 3 and 4 at p and q, 5 at the disjunction, 6 at the negation, 7 at p and "
+       "8 at r. To the right of the tree, the infix string with all parentheses, and the Polish string implies "
+       "implies p q or not p r, which lists the node symbols in the order of the numbers.")
 
 
 @figure("f2-plf-polish", size=(FULL, 2.0), alt=ALT)

@@ -10,7 +10,7 @@ The function $f(x) = 4/x$ on $[1, 5]$. Left: the rectangle over $[k - 1, k]$ has
 
 The formula of Euler and Maclaurin continues this list of corrections as far as we like. Each correction needs one more odd derivative at the two ends, and its coefficient comes from a Bernoulli number. The formula has an exact remainder, so every approximation in this chapter comes with an error bound.
 
-With the formula we compute Euler's constant and the zeta function to many digits from ten terms. We prove Stirling's formula for the gamma function in the whole plane without the negative axis. Its series of corrections diverges, and still it gives $\Gamma(10)$ with a relative error below $3 \cdot 10^{-29}$ if we stop at the right term. For some sums all corrections are 0. Then the trapezoidal rule is much better than any power of the step, and the residue theorem says how good it is. The same contours give a formula of Abel and Plana, which replaces the corrections by one integral.
+With the formula we compute Euler's constant and the zeta function to many digits from ten terms. We prove Stirling's formula for the gamma function in the whole plane without the negative axis. Its series of corrections diverges, and still it gives $\Gamma(10)$ with a relative error below $3 \cdot 10^{-29}$ if we stop at the right term. For some sums all corrections are 0. Then the error of the trapezoidal rule is much smaller than any power of the step, and the residue theorem says how good the rule is. The same contours give a formula of Abel and Plana, which replaces the corrections by one integral.
 
 ## Goals
 

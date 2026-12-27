@@ -1,0 +1,6 @@
+# The labels of figs/G16/g16-darb-heisenberg.py in Vietnamese.
+'(a)~the cube': '(a)~khối lập phương'
+'(b)~the face $x = 0$': '(b)~mặt $x = 0$'
+'(c)~the face $x = 1$': '(c)~mặt $x = 1$'
+alt:
+  g16-darb-heisenberg: "Ba khung. Khung thứ nhất là một khối lập phương với các trục x, y và z, một đường nằm ngang trên mặt bên trái và hai mảnh nghiêng của một đường trên mặt bên phải. Khung thứ hai là mặt bên trái vẽ như một hình vuông, với một đường nằm ngang ở một phần tư chiều cao. Khung thứ ba là mặt bên phải, với một đường đi lên có hệ số góc 1 từ một phần tư chiều cao đến cạnh trên rồi đi tiếp từ cạnh dưới."

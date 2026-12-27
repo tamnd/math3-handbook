@@ -8,6 +8,9 @@ A map between CW complexes may cut across the cells in any way. A space-filling 
 Let $X$ and $Y$ be CW complexes. A map $f \colon X \to Y$ is a **cellular map** if $f(X^n) \subseteq Y^n$ for each $n \ge 0$.
 :::
 
+::: lean def:cell-cellular-map
+:::
+
 The inclusion $\mathbb{R}P^k \to \mathbb{R}P^n$ is cellular, and so is the pinch map $M_g \to M_h$ of @sec:cell-computations. A constant map with its value at a vertex is cellular. The rotation of $S^1$ by an angle that is not $0$ is not cellular for the structure with one vertex, since it moves the vertex into the open $1$-cell.
 
 A cellular map $f$ sends each pair $(X^n, X^{n-1})$ into $(Y^n, Y^{n-1})$. So it induces homomorphisms $f_n \colon C^{\mathrm{CW}}_n(X) \to C^{\mathrm{CW}}_n(Y)$. They commute with the cellular boundaries, since $\partial_n$ and $j_{n-1}$ are natural for maps of pairs. So $(f_n)$ is a chain map, and it induces maps $H^{\mathrm{CW}}_n(X) \to H^{\mathrm{CW}}_n(Y)$. Each isomorphism in the proof of @thm:cell-cellular-singular comes from a map of pairs or from a boundary map. So these maps correspond to $f_* \colon H_n(X) \to H_n(Y)$.
