@@ -1,0 +1,12 @@
+key: sims1965
+type: article
+authors: [Charles C. Sims]
+title: Enumerating p-groups
+journal: Proceedings of the London Mathematical Society
+volume: s3-15
+number: 1
+year: 1965
+pages: 151-166
+doi: 10.1112/plms/s3-15.1.151
+open: false
+note: An upper bound for the number of groups of order p^n with the same leading term as the lower bound of Higman.
