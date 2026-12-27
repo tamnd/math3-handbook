@@ -5746,8 +5746,8 @@ Terms that the plan homes, by chapter:
 | 2 | characteristic value of a kernel; Hadamard's inequality for determinants | giá trị đặc trưng của một nhân; bất đẳng thức Hadamard cho định thức |
 | 2 | Fredholm determinant; Fredholm's first minor; regularized determinant | định thức Fredholm; định thức con thứ nhất của Fredholm; định thức chính quy hóa |
 | 2 | determinant of the identity plus a trace class operator | định thức của toán tử đồng nhất cộng một toán tử lớp vết |
-| 3 | singular value expansion of a kernel; best degenerate approximation; approximation number of an operator | khai triển của một nhân theo giá trị kỳ dị; xấp xỉ suy biến tốt nhất; số xấp xỉ của một toán tử |
-| 3 | Weyl's inequality between eigenvalues and singular values; integral equation of the first kind | bất đẳng thức Weyl giữa trị riêng và giá trị kỳ dị; phương trình tích phân loại một |
+| 3 | singular value expansion of a kernel; best degenerate approximation; approximation number (of an operator) | khai triển của một nhân theo giá trị kỳ dị; xấp xỉ suy biến tốt nhất; số xấp xỉ (của một toán tử) |
+| 3 | Weyl's multiplicative inequality (between eigenvalues and singular values); integral equation of the first kind | bất đẳng thức Weyl dạng tích (giữa trị riêng và giá trị kỳ dị); phương trình tích phân loại một |
 | 3 | Picard's criterion; source condition; Jentzsch's theorem | tiêu chuẩn Picard; điều kiện nguồn; định lý Jentzsch |
 | 4 | Abel's equation with a general kernel; tautochrone; line transform of a radial function | phương trình Abel với nhân tổng quát; đường đẳng thời; biến đổi theo đường thẳng của hàm xuyên tâm |
 | 4 | Radon's inversion formula; Cormack's formula | công thức nghịch đảo Radon; công thức Cormack |
