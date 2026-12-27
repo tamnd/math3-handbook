@@ -2,6 +2,7 @@ package goodstein
 
 import (
 	"fmt"
+	"math"
 	"math/big"
 	"strings"
 	"testing"
@@ -164,4 +165,65 @@ func TestLastBase(t *testing.T) {
 		h, _, _ := fastgrowing.Hardy(Ordinal(2, num(m)), 2, 100)
 		want(t, h, s)
 	}
+}
+
+// The table of exr:indp-small-ordinals, the starts t(0) = 6 and t(1) = 20, and the terms that Section 6.1 asks for.
+func TestExercises(t *testing.T) {
+	var codes []Code
+	for m := 5; m <= 10; m++ {
+		codes = append(codes, Ordinal(2, num(m)))
+	}
+	want(t, codes, "[w^w+1 w^w+w w^w+w+1 w^(w+1) w^(w+1)+1 w^(w+1)+w]")
+	want(t, []Code{Ordinal(2, num(6)), Ordinal(2, num(20))}, "[w^w+w w^(w^w)+w^w]")
+	ts, _ := Sequence(2, num(4), 10, 100)
+	want(t, show(ts[9:]), "11: 253 w^2*2+w; 12: 299 w^2*2+11")
+	ts, err := Sequence(3, num(4), 10, 100)
+	want(t, show(ts), "3: 4 w+1; 4: 4 w; 5: 4 4; 6: 3 3; 7: 2 2; 8: 1 1; 9: 0 0")
+	ts2, err2 := Sequence(10, num(99), 20000, 64)
+	if err != nil || err2 != nil {
+		t.Fatal(err, err2)
+	}
+	want(t, ts2[len(ts2)-1].Base, "10239")
+	// exr:indp-last-phase: the last base is 2b + 1 for the last base b in which the term is at least b, and there it is b.
+	for m := 2; m < 60; m++ {
+		ts, err := Sequence(2, num(m), 300, 64)
+		if err != nil {
+			continue
+		}
+		last := 0
+		for i, x := range ts {
+			if x.Value.Cmp(num(x.Base)) >= 0 {
+				last = i
+			}
+		}
+		if x := ts[last]; x.Value.Cmp(num(x.Base)) != 0 || ts[len(ts)-1].Base != 2*x.Base+1 {
+			t.Errorf("start %d", m)
+		}
+	}
+}
+
+// exr:indp-other-bases: the steps from 3 with the bases 2, 2, 2, ... and with 2, 4, 8, ..., and the number of digits of the
+// last base from 4.
+func TestOtherBases(t *testing.T) {
+	steps := func(base func(int) int) int {
+		m := num(3)
+		for i := 0; ; i++ {
+			if m.Sign() == 0 || i > 100 {
+				return i
+			}
+			v, err := Value(base(i+1), Ordinal(base(i), m), 1000)
+			if err != nil {
+				t.Fatal(err)
+			}
+			m = v.Sub(v, num(1))
+		}
+	}
+	want(t, steps(func(int) int { return 2 }), "3")
+	want(t, steps(func(i int) int { return 2 << i }), "9")
+	for b := 4; b <= 20; b++ { // b_2 = b gives b + 1 steps
+		if got := steps(func(i int) int { return []int{2, 3, b}[min(i, 2)] }); got != b+1 {
+			t.Errorf("%d steps for b_2 = %d", got, b)
+		}
+	}
+	want(t, int(math.Log10(3)+402653211*math.Log10(2))+1, "121210695")
 }

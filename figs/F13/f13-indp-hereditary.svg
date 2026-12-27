@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure f13-indp-hereditary from figs/F13/f13-indp-hereditary.py, function hereditary; fig:indp-hereditary -->
-<metadata id="m3-figure">{"name": "f13-indp-hereditary", "source": "figs/F13/f13-indp-hereditary.py", "function": "hereditary", "labels": ["fig:indp-hereditary"], "sha256": "1476dadd330941c881b6f68dc000389f6050798440f6497ca052ac8aa3f54c97", "alt": "The same tree twice, with the root at the bottom. The root has three children. The first child has two children: over the first of them stand two more nodes in a line, over the second one node. The second child has two children, one with two more nodes in a line and one leaf. The third child has one child with one leaf. In the tree on the left the root has the number 100, its children have the numbers 6, 5 and 2, and all leaves have 0. In the tree on the right the numbers are replaced by ordinals: the children of the root have omega to the omega + omega, omega to the omega + 1, and omega."}</metadata>
+<metadata id="m3-figure">{"name": "f13-indp-hereditary", "source": "figs/F13/f13-indp-hereditary.py", "function": "hereditary", "labels": ["fig:indp-hereditary"], "sha256": "947a41c8809977674f5f6737a9997d59d2bfe3bad430c99033145347aee0fd7b", "alt": "The same tree twice, with the root at the bottom. The root has three children. The first child has two children: over the first of them stand two more nodes in a line, over the second one node. The second child has two children, one with two more nodes in a line and one leaf. The third child has one child with one leaf. In the tree on the left the root has the number 100, its children have the numbers 6, 5 and 2, and all leaves have 0. In the tree on the right the numbers are replaced by ordinals: the children of the root have omega to the omega + omega, omega to the omega + 1, and omega."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -125,7 +125,7 @@
 <use xlink:href="#glyph-0-1" x="57.002" y="81.804"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="42.91" y="110.529"/>
+<use xlink:href="#glyph-0-3" x="31.347" y="117.857"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="85.187" y="24.282"/>
@@ -172,16 +172,16 @@
 <use xlink:href="#glyph-0-1" x="237.246" y="81.804"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="218.503" y="110.883"/>
+<use xlink:href="#glyph-0-5" x="187.786" y="118.211"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="223.479" y="107.911"/>
+<use xlink:href="#glyph-2-0" x="192.763" y="115.239"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="229.468" y="110.883"/>
+<use xlink:href="#glyph-0-6" x="198.752" y="118.211"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="236.363" y="110.883"/>
+<use xlink:href="#glyph-0-5" x="205.647" y="118.211"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="274.732" y="24.282"/>

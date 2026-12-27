@@ -110,7 +110,7 @@ With the smallest member 1 all sets count: 16. With 2 there must be at least one
 
 1. Let $\alpha = o_{b_i}(m_i)$, where $m_i > 0$ is the term. Its coefficients are at most $b_i - 1 \le b_{i + 1} - 1$. So by @eq:indp-back the number $v_{b_{i + 1}}(\alpha)$ has the ordinal $\alpha$ in base $b_{i + 1}$. The next term is smaller by 1, and since $o_{b_{i + 1}}$ is strictly increasing, its ordinal is smaller than $\alpha$. So the ordinals fall until the term is 0.
 2. With the constant base 2 each step only subtracts 1, and there are 3 steps. For $b_i = 2^{i + 1}$ the terms are $3 = 2 + 1$ in base 2, then $4$ in base 4, then $8 - 1 = 7$ in base 8. From there each step subtracts 1. So there are $2 + 7 = 9$ steps.
-3. No. After one step the term is $b_1$ in base $b_1$, and after two steps it is $b_2 - 1$. This is a digit, so there are $b_2 + 1$ steps, and the opponent can choose $b_2$ as large as he likes. Each single battle of this kind is finite, and there is no common bound.
+3. No. After one step the term is $b_1$ in base $b_1$, and after two steps it is $b_2 - 1$. This is a digit, so there are $b_2 + 1$ steps, and the opponent can choose $b_2$ as large as he likes. Each single sequence of this kind is finite, and there is no common bound.
 :::
 
 ::: solution exr:indp-hardy-omega-one
@@ -185,12 +185,12 @@ There are $4 \cdot 3 = 12$ choices for $(a, b)$ and 2 choices for the names of t
 :::
 
 ::: solution exr:indp-lean-values
-The file below was checked with Lean 4 and Mathlib. It has no `sorry` and uses only the standard axioms of Lean. The recursion for the bump goes into the digits and into the exponents. We give it a limit for the depth, so that Lean sees at once that it ends.
+The file below was checked with Lean 4 and Mathlib. It has no `sorry` and uses only the standard axioms of Lean. The recursion for the bump goes into the digits and into the exponents. We give it a limit for the depth, so that Lean sees at once that it ends. The limit $2n$ is large enough for each base from 2 on. If $n$ has a digit other than 0 at the exponent $i$, then $n \ge 2^i$. The recursion needs $i + 1$ calls to come to this digit and to its exponent, and at most $2i$ more for the bump of $i$. And $3i + 1 \le 2 \cdot 2^i \le 2n$.
 
 ```lean
-import Mathlib
+import Mathlib.Data.Nat.Notation
 
-/-- The first argument is a limit for the depth of the recursion. The digits of `n` in base `b`
+/-- The second argument is a limit for the depth of the recursion. The digits of `n` in base `b`
 stand at the exponents `i`, `i + 1`, and so on. -/
 def bumpFrom (b : ℕ) : ℕ → ℕ → ℕ → ℕ
   | 0, _, _ => 0
@@ -198,7 +198,7 @@ def bumpFrom (b : ℕ) : ℕ → ℕ → ℕ → ℕ
     if n = 0 then 0
     else n % b * (b + 1) ^ bumpFrom b d i 0 + bumpFrom b d (n / b) (i + 1)
 
-def bump (b n : ℕ) : ℕ := bumpFrom b (n + 1) n 0
+def bump (b n : ℕ) : ℕ := bumpFrom b (2 * n) n 0
 
 /-- The first `k` terms of the sequence from `m` in base `b`. -/
 def goodstein : ℕ → ℕ → ℕ → List ℕ
@@ -216,9 +216,10 @@ theorem bumpFrom_zero (b d i : ℕ) : bumpFrom b d 0 i = 0 := by
 
 theorem bump_of_lt {b n : ℕ} (h : n < b) : bump b n = n := by
   cases n with
-  | zero => simp [bump, bumpFrom_zero]
+  | zero => exact bumpFrom_zero b _ 0
   | succ n =>
-    simp [bump, bumpFrom, bumpFrom_zero, Nat.mod_eq_of_lt h, Nat.div_eq_of_lt h]
+    have e : 2 * (n + 1) = 2 * n + 1 + 1 := by omega
+    simp [bump, e, bumpFrom, Nat.mod_eq_of_lt h, Nat.div_eq_of_lt h]
 ```
 :::
 

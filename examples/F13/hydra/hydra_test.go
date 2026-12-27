@@ -136,3 +136,61 @@ func TestExtremes(t *testing.T) {
 		want(t, fmt.Sprint(least, most), x.want)
 	}
 }
+
+// end is B_a(n) of eq:indp-battle.
+func end(t *testing.T, a Code, n int) int {
+	t.Helper()
+	e, err := Battle(FromCode(a), n, 3000)
+	if err != nil {
+		t.Fatal(err)
+	}
+	return e
+}
+
+// all returns the lengths of all battles with a hydra from a stage on.
+func all(a Code, stage int, seen map[string][]int) []int {
+	if len(a) == 0 {
+		return []int{0}
+	}
+	key := fmt.Sprint(a, stage)
+	if out, ok := seen[key]; ok {
+		return out
+	}
+	var out []int
+	h := FromCode(a)
+	for _, p := range h.Heads() {
+		for _, k := range all(h.Cut(p, stage).Ordinal(), stage+1, seen) {
+			if !slices.Contains(out, k+1) {
+				out = append(out, k+1)
+			}
+		}
+	}
+	slices.Sort(out)
+	seen[key] = out
+	return out
+}
+
+// The numbers of the exercises on hydras, and the second row of the table in ex:indp-battle-lengths.
+func TestExercises(t *testing.T) {
+	w := ordinals.Omega
+	square := ordinals.Pow(ordinals.Nat(2))
+	want(t, end(t, ordinals.Add(ordinals.Mul(w, ordinals.Nat(2)), ordinals.One), 1), "14")
+	var row []int
+	for n := 1; n <= 5; n++ {
+		h, _, err := fastgrowing.Hardy(square, n, 5000)
+		if err != nil {
+			t.Fatal(err)
+		}
+		row = append(row, h-n)
+	}
+	want(t, row, "[6 21 60 155 378]")
+	want(t, all(square, 1, map[string][]int{}), "[10 11 12 13]")
+	two := all(square, 2, map[string][]int{})
+	want(t, fmt.Sprint(two[0], two[len(two)-1]), "19 36")
+	for c := 1; c <= 3; c++ { // the star hydras from stage 1
+		ls := all(ordinals.Mul(w, ordinals.Nat(c)), 1, map[string][]int{})
+		if ls[0] != c*(c+5)/2 || ls[len(ls)-1] != 3<<c-3 {
+			t.Errorf("c = %d: %v", c, ls)
+		}
+	}
+}

@@ -13,7 +13,7 @@ The pattern also says where the method does *not* work. Take a sentence of the f
 And the pattern tells us how to get beyond $\mathsf{PA}$. For the first two statements we needed only that there is no endless descent below $\varepsilon_0$. A theory that proves this induction up to $\varepsilon_0$ proves them. For the principle of Paris and Harrington we needed the theorem of Ramsey for all $k$ at once. The theory $\mathsf{ATR}_0$ of Chapter 10 has both. @fig:indp-map puts the statements into their places.
 
 ::: figure fig:indp-map {fig=f13-indp-map width=0.95}
-Three regions for true statements about finite objects. In the first region are statements that $\mathsf{PA}$ proves: the finite theorem of Ramsey and the end of each single Goodstein sequence. In the second region are the three sentences of this chapter, which need more than $\mathsf{PA}$ and which $\mathsf{ATR}_0$ proves. In the third region is the theorem on trees, which $\mathsf{ATR}_0$ does not prove.
+Three regions for true statements about finite objects. In the first region are statements that $\mathsf{PA}$ proves: the finite theorem of Ramsey, and the end of each single Goodstein sequence and of the battles with each single hydra. In the second region are the three sentences of this chapter, which need more than $\mathsf{PA}$ and which $\mathsf{ATR}_0$ proves. In the third region is the theorem on trees, which $\mathsf{ATR}_0$ does not prove.
 :::
 
 ## Trees that fit into each other
