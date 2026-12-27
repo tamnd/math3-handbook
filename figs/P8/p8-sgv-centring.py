@@ -35,7 +35,7 @@ TOPA, TOPB = 5.0, 2.0
 
 ALT = ("Two panels. (a) Three curves with the value 1 at 0: the solid curve of a random sign is the lowest, a dashed "
        "bound is close above it, and a dotted bound rises much faster. (b) The solid curve of the shifted variable "
-       "has a positive slope at 0 and is above the dotted bound up to a marked point.")
+       "has a positive slope at 0 and is above the dotted bound between 0 and a marked point.")
 
 
 @figure("p8-sgv-centring", size=(FULL, 2.3), panels=2, share=False, aspect="auto", alt=ALT)

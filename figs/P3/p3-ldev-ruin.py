@@ -53,9 +53,9 @@ def exact(u):
 
 assert all(abs(s - exact(u)) < 4 * math.sqrt(exact(u) * (1 - exact(u)) / WALKS) for u, s in zip(US, SIM))
 
-ALT = ("Two panels. (a) Ten saw-tooth paths start at 5, rise with the slope 1.2 and drop at the claims; some reach "
-       "a negative value and stop, the others end between about 0 and 25 at t = 40. (b) On a log scale, dots fall "
-       "on a straight solid line from about 0.83 at u = 0 to about 0.013 at u = 25, and a dashed parallel line lies "
+ALT = ("Two panels. (a) Ten saw-tooth paths start at 5, rise with the slope 1.2 and drop at the claims; some reach a "
+       "negative value and stop, the others end between about 12 and 20 at t = 40. (b) On a log scale, dots fall on "
+       "a straight solid line from about 0.83 at u = 0 to about 0.013 at u = 25, and a dashed parallel line lies "
        "above them.")
 
 

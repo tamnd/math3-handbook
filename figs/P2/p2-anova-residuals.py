@@ -17,8 +17,9 @@ FIT = {k: v.mean(axis=1) for k, v in DATA.items()}
 RES = {k: v - FIT[k][:, None] for k, v in DATA.items()}
 SDL, SDR = RES["left"].std(axis=1, ddof=1), RES["right"].std(axis=1, ddof=1)
 assert SDL.max() / SDL.min() < 2 and SDR[3] / SDR[0] > 3
-ALT = ("Two panels of residuals against fitted values near 2, 4, 6 and 8, with a line at 0. Left: four vertical bands "
-       "of the same height, about 4. Right: the bands widen from about 2 to about 8, like a funnel.")
+ALT = ("Two panels of residuals against fitted values near 2, 4, 6 and 8, with a line at 0. Left: four vertical "
+       "bands of nearly the same height, about 3 to 4. Right: the bands widen from about 1.5 to about 9, like a "
+       "funnel.")
 
 
 @figure("p2-anova-residuals", size=(FULL, 2.0), panels=2, share=False, aspect="auto", alt=ALT)

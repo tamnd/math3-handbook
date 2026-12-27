@@ -1,0 +1,12 @@
+key: busenbergfishermartelli1986
+type: article
+authors: [Stavros N. Busenberg, David C. Fisher, Mario Martelli]
+title: Better bounds for periodic solutions of differential equations in Banach spaces
+journal: Proceedings of the American Mathematical Society
+volume: 98
+number: 2
+year: 1986
+pages: 376-378
+doi: 10.2307/2045716
+open: false
+note: The period of a closed orbit of a field with the Lipschitz constant L is at least 6/L, and at least 2 pi/L in a Hilbert space. The authors give a short proof of the second bound.

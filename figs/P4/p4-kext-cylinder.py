@@ -36,8 +36,8 @@ assert abs(IN.mean() - EXACT) < 0.03
 assert PATHS.shape == (400, 81)
 
 ALT = ("Two panels. (a) Thirty random paths on the times 0 to 4, most in grey; the few that pass through a bar at "
-       "time 1 and a bar at time 3 are in colour. (b) A cloud of 400 points with a shaded square from 0 to 1 "
-       "across and 1 to 2 up; the points in the square are in colour.")
+       "time 1 and a bar at time 3 are in colour. (b) A cloud of 400 points with a shaded rectangle from 0 to 1 "
+       "across and 1 to 2 up; the points in the rectangle are in colour.")
 
 
 @figure("p4-kext-cylinder", size=(FULL, 2.3), panels=2, share=False, aspect="auto", alt=ALT)

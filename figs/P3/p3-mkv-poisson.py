@@ -24,8 +24,8 @@ PATHS = [arrivals(20) for _ in range(3)]
 COUNTS = np.array([len(arrivals(10)) for _ in range(10000)])
 K = np.arange(0, 23)
 FREQ = np.array([(COUNTS == k).mean() for k in K])
-PMF = np.array([math.exp(-10) * 10 ** k / math.factorial(k) for k in K])
-assert np.abs(FREQ - PMF).max() < 0.01
+PMF = np.array([math.exp(-10) * 10.0 ** k / math.factorial(k) for k in K])
+assert PMF.min() > 0 and np.abs(FREQ - PMF).max() < 0.01
 
 ALT = ("Two panels. (a) Three staircases that rise by one at random times, close to the diagonal line t up to "
        "t = 20. (b) A histogram of the number of arrivals by time 10, a hump centred at 10, with dots at the "

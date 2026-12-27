@@ -91,6 +91,8 @@ symbols:
         meaning: the tabloid of a filling t, the filling up to the order inside each row, as {t}
       - scope: C8/08-canonical-transformations
         meaning: 'the Poisson bracket \{f, g\} = omega(X_f, X_g) of two functions on a phase space'
+      - scope: G16/03-hamiltonian-flows
+        meaning: 'the bracket \{f, g\} of two functions on a symplectic manifold, \omega(X_f, X_g), or on a Poisson manifold'
   - latex: \le
     macro: \le
     meaning: is less than or equal to
@@ -3083,6 +3085,9 @@ symbols:
         meaning: 'the fraction of the wealth in the stock'
       - scope: F14/05-braided-categories
         meaning: 'the map from the braid group to the symmetric group, the permutation of a braid'
+      - scope: C7
+        meaning: 'a feasible potential, a function on the vertices of a digraph with \pi(w) - \pi(v) \le c(a) for each arc a = (v, w)'
+        concept: feasible-potential
   - latex: '\tan .'
     meaning: the tangent, sin x / cos x
     concept: tangent-function
@@ -3314,6 +3319,8 @@ symbols:
         meaning: 'the Dehn function of a finite presentation'
       - scope: C7
         meaning: 'the set of the edges with exactly one end in a set U of vertices, as \delta(U)'
+      - scope: C7/03-paths-trees
+        meaning: 'the distance from the vertex s to the vertex v, as \delta(s, v); the set of the edges between different classes of a partition, as \delta(\mathcal{P}); the set of the edges with exactly one end in U, as \delta(U)'
   - latex: '\Delta(.)'
     meaning: the largest degree of a vertex of a graph G
     concept: vertex-degree
@@ -8325,6 +8332,8 @@ symbols:
     local:
       - meaning: the n-torsion subgroup E[n] of an elliptic curve, the points P with nP = O
         scope: T4
+      - scope: C7
+        meaning: 'the set of the edges of a graph with both ends in a set U of vertices, as E[U]'
   - latex: '\top'
     meaning: the true formula, written as an abbreviation of bot -> bot in intuitionistic logic
     concept: craig-interpolation
@@ -8711,6 +8720,9 @@ symbols:
   - latex: 'd_k(.)'
     meaning: the k-th binary digit of a number x in [0, 1)
     volume: N6
+    local:
+      - scope: C7/03-paths-trees
+        meaning: 'the smallest cost of a walk with exactly k arcs from s to v, as d_k(v)'
   # N6 Measure, Chapter 12
   - latex: 'C_c(.)'
     meaning: the space of the continuous functions with compact support on a space X
@@ -9411,6 +9423,10 @@ symbols:
     meaning: the vector space of the smooth vector fields on a manifold M
     concept: vector-field-on-manifold
     volume: G4
+    local:
+      - scope: G16/03-hamiltonian-flows
+        meaning: 'the space of the symplectic fields of a symplectic manifold (M, \omega), as \mathfrak{X}(M, \omega)'
+        concept: symplectic-vector-field
   - latex: '\theta_t'
     meaning: the flow of a vector field at the time t, a map from M_t to M_{-t}
     concept: flow-of-vector-field
@@ -12785,6 +12801,10 @@ symbols:
     meaning: the Hamming code of redundancy r over the field with q elements
     concept: hamming-code
     volume: D5
+    local:
+      - scope: G16
+        meaning: 'the group of the Hamiltonian diffeomorphisms of a symplectic manifold M, as \operatorname{Ham}(M)'
+        concept: hamiltonian-diffeomorphism-group
   - latex: '\widehat{C}'
     meaning: the extended code of a linear code C, with one more letter that makes the sum of the letters 0
     concept: extended-code
@@ -13148,6 +13168,8 @@ symbols:
         meaning: 'a number of the form \alpha_0\alpha_1^{b_1} \cdots \alpha_r^{b_r} - 1, a small quotient minus 1'
       - scope: F14/05-braided-categories
         meaning: 'the group with the generators and the relations of the symmetric group'
+      - scope: G16/03-hamiltonian-flows
+        meaning: 'the group of the fluxes of the closed paths of symplectomorphisms, a subgroup of H^1(M)'
   - latex: 'T^n'
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus
@@ -17263,6 +17285,9 @@ symbols:
   - latex: 'D_t F'
     meaning: 'the Malliavin derivative at the time t of a functional F of a Brownian path'
     volume: P6
+  - latex: 'M^*_t'
+    meaning: 'the running maximum \sup_{s \le t} |M_s| of a continuous local martingale M'
+    volume: P6
   # T8 Diophantine Approximation, Chapter 10
   - latex: 'M_S'
     meaning: 'the infinite places of a number field together with the places of the primes in the finite set S'
@@ -17579,9 +17604,6 @@ symbols:
     meaning: 'the linear symplectic width of a set A, as w_L(A), the supremum of \pi r^2 over the balls of radius r that an affine symplectic map puts into A'
     concept: linear-symplectic-width
     volume: G16
-  - latex: 'M^*_t'
-    meaning: 'the running maximum \sup_{s \le t} |M_s| of a continuous local martingale M'
-    volume: P6
   # P7 Mathematical Statistics, Chapter 3
   - latex: 'I_T'
     meaning: 'the information matrix of the law of a statistic T'
@@ -17828,6 +17850,36 @@ symbols:
   - latex: 'X^h_t'
     meaning: 'the scheme of Euler and Maruyama with the step h at the time t'
     volume: P6
+  # C7 Combinatorial Optimization, Chapter 3
+  - latex: 'c_\pi(.)'
+    meaning: 'the reduced cost c(a) + \pi(v) - \pi(w) of an arc a = (v, w) for a potential \pi'
+    concept: feasible-potential
+    volume: C7
+  - latex: '\delta^+(.)'
+    meaning: 'the set of the arcs of a digraph that leave a set U of vertices, as \delta^+(U)'
+    volume: C7
+  - latex: '\delta^-(.)'
+    meaning: 'the set of the arcs of a digraph that enter a set U of vertices, as \delta^-(U)'
+    volume: C7
+  - latex: '\mu^*'
+    meaning: 'the smallest mean cost of a cycle of a digraph'
+    concept: minimum-mean-cycle
+    volume: C7
+  # G16 Symplectic Geometry, Chapter 3
+  - latex: '\varphi_H'
+    meaning: 'the map \varphi_H^1 at the time 1 of a Hamiltonian flow'
+    concept: hamiltonian-diffeomorphism
+    volume: G16
+  - latex: '\operatorname{Symp}_0(.)'
+    meaning: 'the group of the last maps of the isotopies of M through symplectomorphisms, as \operatorname{Symp}_0(M)'
+    volume: G16
+  - latex: '\operatorname{Flux}(.)'
+    meaning: 'the flux of an isotopy \varphi_t through symplectomorphisms, a class in H^1(M)'
+    concept: flux-homomorphism
+    volume: G16
+  - latex: '\sigma_S'
+    meaning: 'the invariant volume form of a regular level S of a function H, the restriction to S of a form \sigma with \omega^n = dH \wedge \sigma'
+    volume: G16
   # C9 Cryptography, Chapter 11
   - latex: 'R_q'
     meaning: the ring Z_q[X]/(X^n + 1), with n a power of 2 and q an integer at least 2
