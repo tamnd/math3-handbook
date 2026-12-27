@@ -4,7 +4,7 @@ title: The Bergman metric
 
 By @thm:berg-transform a biholomorphic map $F \colon \Omega \to \Omega'$ changes the function $k_\Omega(z) = K_\Omega(z, z)$ only by a factor:
 $$ \log k_\Omega = \log k_{\Omega'} \circ F + \log \lvert \det F' \rvert^2 . $$ {#eq:berg-log}
-The last term is locally the real part of a holomorphic function. So all its derivatives $\partial^2 / \partial z_j \partial \bar z_k$ are 0, and the mixed second derivatives of $\log k_\Omega$ change under $F$ by the chain rule alone, like a metric.
+The last term is locally the real part of a holomorphic function. So all its derivatives $\partial^2 / \partial z_j \partial \bar z_k$ are 0, and the mixed second derivatives of $\log k_\Omega$ change under $F$ only by the chain rule, like a metric.
 
 ::: definition def:berg-metric (Bergman metric) {lean="none: not in Mathlib"}
 Let $\Omega \subset \mathbb{C}^n$ be a nonempty bounded open set. The **Bergman metric** of $\Omega$ is given by the matrix and the length
@@ -46,7 +46,7 @@ On $B_n$ we have $\log k = \text{const} - (n+1) \log(1 - \lvert z \rvert^2)$, an
 $$ \lvert v \rvert_z^2 = (n+1) \Bigl( \frac{\lvert v \rvert^2}{1 - \lvert z \rvert^2} + \frac{\lvert \langle v, z \rangle \rvert^2}{(1 - \lvert z \rvert^2)^2} \Bigr) . $$ {#eq:berg-metric-ball}
 The ball with this metric, up to a constant factor, is called complex hyperbolic space. On $\Delta^n$ we get $\lvert v \rvert_z^2 = \sum_j \frac{2 \lvert v_j \rvert^2}{(1 - \lvert z_j \rvert^2)^2}$.
 
-In @eq:berg-metric-ball one eigenvalue of the matrix is $(n+1) (1 - \lvert z \rvert^2)^{-2}$, for $v$ in the direction of $z$, and the other $n - 1$ are $(n+1) (1 - \lvert z \rvert^2)^{-1}$. So the determinant is $(n+1)^n (1 - \lvert z \rvert^2)^{-n-1}$. This has the same power of $1 - \lvert z \rvert^2$ as $k$, and $G_{B_n}$ is a constant. In the same way $G_{\Delta^n}$ is a constant:
+For $z \ne 0$ one eigenvalue of the matrix in @eq:berg-metric-ball is $(n+1) (1 - \lvert z \rvert^2)^{-2}$, for $v$ in the direction of $z$, and the other $n - 1$ are $(n+1) (1 - \lvert z \rvert^2)^{-1}$. So the determinant is $(n+1)^n (1 - \lvert z \rvert^2)^{-n-1}$, also for $z = 0$. This has the same power of $1 - \lvert z \rvert^2$ as $k$, and $G_{B_n}$ is a constant. In the same way $G_{\Delta^n}$ is a constant:
 $$ G_{B_n} = \frac{(n+1)^n \, \pi^n}{n!} , \qquad G_{\Delta^n} = 2^n \pi^n . $$ {#eq:berg-invariant}
 For $n = 2$ they are $\frac92 \pi^2 = 44.4$ and $4 \pi^2 = 39.5$.
 :::
@@ -74,7 +74,7 @@ Let $\gamma$ be a $C^1$ curve in $\Omega$ from $z$ to $w$, and $y(t) = K_{\gamma
 $$ (y(t), f) = f(\gamma(t)) , \qquad (D_{\gamma'(t)}, f) = \sum_j \gamma_j'(t) \frac{\partial f}{\partial z_j}(\gamma(t)) = \frac{d}{dt} f(\gamma(t)) . $$
 By @prop:hsev-estimates and @eq:berg-compact the first and second derivatives of all these $f$ have a common bound near the curve. So $\frac{d}{dt} f(\gamma(t))$ is continuous in $t$, uniformly in $f$. Hence $y$ is a $C^1$ curve in $A^2(\Omega)$ with $y'(t) = D_{\gamma'(t)}$.
 
-Let $e(t) = y(t) / \lVert y(t) \rVert$. The derivative of $\lVert e \rVert^2 = 1$ gives $(e, e') = i \kappa(t)$ with a real continuous function $\kappa$. Put $x(t) = \exp\bigl( -i \int_0^t \kappa \bigr) e(t)$. Then $x'$ is, up to a factor of modulus 1, the vector $e' - i \kappa e$. This is the part of $e'$ orthogonal to $e$, so it is $D_{\gamma'}^\perp / \lVert y \rVert$. By @eq:berg-perp $\lVert x'(t) \rVert = \lvert \gamma'(t) \rvert_{\gamma(t)}$. So $\lVert x(1) - x(0) \rVert$ is at most the length of $\gamma$. For a piecewise $C^1$ curve join the parts of $x$, each with a constant factor of modulus 1. Here $x(0) = e_z$, and $x(1)$ is $e_w$ times a number of modulus 1. So the distance of $e_z$ from the compact set $\{ c \, e_w : \lvert c \rvert = 1 \}$ is at most the length of each curve, hence at most $d_\Omega(z, w)$. Some $c$ attains it.
+Let $e(t) = y(t) / \lVert y(t) \rVert$. The derivative of $\lVert e \rVert^2 = 1$ gives $(e, e') = i \kappa(t)$ with a real continuous function $\kappa$. Put $x(t) = \exp\bigl( -i \int_0^t \kappa \bigr) e(t)$. Then $x'$ is, up to a factor of modulus 1, the vector $e' - i \kappa e$. This is the part of $e'$ orthogonal to $e$, so it is $D_{\gamma'}^\perp / \lVert y \rVert$. By @eq:berg-perp $\lVert x'(t) \rVert = \lvert \gamma'(t) \rvert_{\gamma(t)}$. So $\lVert x(1) - x(0) \rVert$ is at most the length of $\gamma$. For a piecewise $C^1$ curve join the parts of $x$, each with a constant factor of modulus 1. Here $x(0) = e_z$, and $x(1) = c' e_w$ with $\lvert c' \rvert = 1$. So the distance of $e_z$ from the compact set $\{ c \, e_w : \lvert c \rvert = 1 \}$ is at most the length of each curve, hence at most $d_\Omega(z, w)$. Some $c$ attains it.
 :::
 
 ::: proposition prop:berg-complete (A criterion for completeness) {lean="none: not in Mathlib"}

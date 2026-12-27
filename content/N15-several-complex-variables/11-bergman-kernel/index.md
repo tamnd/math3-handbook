@@ -34,7 +34,7 @@ From Chapter 1 we use:
 - limits and uniqueness: @thm:hsev-weierstrass, @thm:hsev-montel, @thm:hsev-identity, @thm:hsev-maximum, @prop:hsev-osgood;
 - maps: @prop:hsev-jacobian, @thm:hsev-inverse, @prop:hsev-automorphisms, @thm:hsev-cartan, @thm:hsev-poincare.
 
-From Chapter 2 we use @thm:hart-laurent, @prop:hart-transform, @eq:hart-pompeiu-compact, @thm:hart-compact and @thm:hart-extension. From Chapter 4 we use:
+From Chapter 2 we use @thm:hart-laurent, @prop:hart-transform, @eq:hart-pompeiu-compact and @thm:hart-compact. From Chapter 4 we use:
 
 - the Levi form, @prop:plsh-levi-form, with @eq:plsh-levi-map, @lem:plsh-change and the example @eq:plsh-ball;
 - @prop:plsh-calculus, strongly pseudoconvex points, @def:plsh-strong, with @lem:plsh-strong and @eq:plsh-second-order.
