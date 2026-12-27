@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.86pt" height="205.85pt" viewBox="0 0 365.86 205.85">
 <!-- figure c7-pldy-tdi from figs/C7/c7-pldy-tdi.py, function tdi; fig:pldy-tdi -->
-<metadata id="m3-figure">{"name": "c7-pldy-tdi", "source": "figs/C7/c7-pldy-tdi.py", "function": "tdi", "labels": ["fig:pldy-tdi"], "sha256": "47726a0aae5d65932ad6f2ce61358745ecc970a4af36b7011f84bd2a8026816f", "alt": "Hai hình có cùng một nón giữa các hướng (1, 0) và (1, 2) và các vectơ nguyên của nó. (a) Các vectơ có tọa độ thứ hai chẵn là chấm đặc, và các vectơ có tọa độ thứ hai lẻ là ô vuông rỗng. Hai mũi tên nét liền là các hàng (1, 0) và (1, 2). (b) Có thêm mũi tên nét đứt (1, 1), và mọi vectơ đều là chấm đặc."}</metadata>
+<metadata id="m3-figure">{"name": "c7-pldy-tdi", "source": "figs/C7/c7-pldy-tdi.py", "function": "tdi", "labels": ["fig:pldy-tdi"], "sha256": "47726a0aae5d65932ad6f2ce61358745ecc970a4af36b7011f84bd2a8026816f", "alt": "Hai hình có cùng một nón giữa các hướng (1, 0) và (1, 2) và các vectơ nguyên của nó. (a) Các vectơ có tọa độ thứ hai chẵn là chấm đặc, và các vectơ có tọa độ thứ hai lẻ là hình vuông rỗng. Hai mũi tên nét liền là các hàng (1, 0) và (1, 2). (b) Có thêm mũi tên nét đứt (1, 1), và mọi vectơ đều là chấm đặc."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
