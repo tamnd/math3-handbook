@@ -77,13 +77,14 @@ Here $q = \frac13$, and the eigenvalues are $-\frac12$, $\pm\frac16$, $\pm\frac{
 The eigenvalues $\pm\frac12 q^n$ for $n = 1, \dots, 8$ and the eigenvalue $-\frac12$ for the ellipses with $a = 1$, as functions of $b$. At $b = 1$ all others are 0. The dots are at $b = \frac12$, where they are $\pm\frac16$, $\pm\frac1{18}$ and $\pm\frac1{54}$.
 :::
 
-For other curves the program computes the eigenvalues. It uses the symmetrization in the form of matrices. If $c(\Gamma) < 1$, then the matrix $M$ of $S_0$ is positive definite, so $M = LL^{\mathsf T}$ with a triangular matrix $L$. The matrix $L^{-1}(MK')L^{-\mathsf T}$ is symmetric, and it has the eigenvalues of $K'$. The condition on the capacity costs nothing, since $K$ does not change when the curve is made smaller.
+For other curves the program computes the eigenvalues. It uses the symmetrization in the form of matrices. If $c(\Gamma) < 1$, then the operator $S_0$ is positive (@exr:layr-positive). So for large $N$ its matrix $M$ is positive definite, and $M = LL^{\mathsf T}$ with a triangular matrix $L$. The matrix $L^{-1}(MK')L^{-\mathsf T}$ has the eigenvalues of the matrix $K'$. It is symmetric up to the error of the rule, and the program takes its symmetric part. The condition on the capacity costs nothing, since $K$ does not change when the curve is made smaller.
 
 ```go file=examples/N24/layers/spectrum.go region=spectrum
 // Spectrum returns the eigenvalues of the discretized Neumann-Poincare
 // operator, in rising order. The capacity of the curve must be less than 1.
-// Then the matrix m of S_0 is positive definite, m = l l^T, and the matrix
-// l^{-1} (S_0 K') l^{-T} is symmetric and has the eigenvalues of K'.
+// Then for many nodes the matrix m of S_0 is positive definite, m = l l^T. The
+// matrix l^{-1} (S_0 K') l^{-T} has the eigenvalues of K'. It is symmetric up
+// to the error of the rule, and jacobi takes its symmetric part.
 func (q Nodes) Spectrum() []float64 {
     m := q.LogMatrix()
     n := len(m)
@@ -104,7 +105,7 @@ func (q Nodes) Spectrum() []float64 {
 }
 ```
 
-For the star with $r = 1 + .3 \cos 5\theta$ the program finds $-\frac12$, two double eigenvalues $\pm .2863$ and two double eigenvalues $\pm .2433$, and then $\pm .0749$ and $\pm .0693$. The numbers come in pairs $\pm\lambda$, as for the ellipse.
+For the star with $r = 1 + .3 \cos 5\theta$ the program finds $-\frac12$, two double eigenvalues $\pm .2863$ and two double eigenvalues $\pm .2433$, then the double eigenvalues $\pm .0749$, the simple ones $\pm .0693$ and the double ones $\pm .0644$. The numbers come in pairs $\pm\lambda$, as for the ellipse.
 
 ## Neumann's series
 

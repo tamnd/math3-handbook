@@ -60,7 +60,7 @@ $$ \frac{\partial \Phi(x - y)}{\partial n(y)} = - \nabla \Phi(x - y) \cdot n(y) 
 This is the kernel of @eq:layr-opening-kernel. It is the potential of two opposite charges that are close to each other in the direction of $n(y)$.
 
 ::: remark rem:layr-signs (Signs)
-With this sign $\Phi$ is large and positive near its charge, and the flux of $\nabla \Phi$ out of a circle around 0 is $-1$. The normal $n$ points out of $\Omega$, also when we work outside. Some books have the opposite sign of $\Phi$ or of $n$. Then the terms $\pm \frac12 \varphi$ of the next sections change their signs.
+With this sign $\Phi$ is large and positive near its charge, and the flux of $\nabla \Phi$ out of a circle around 0 is $-1$. The normal $n$ points out of $\Omega$, also when we work outside. Some books have the opposite sign of $\Phi$ or of $n$. Then the terms $\pm \frac12 \varphi$ of the next sections change their signs. N8 and N9 use the sign of this chapter, with $-\Delta\Phi = \delta$. N7 has the fundamental solution of $\Delta$, which is $-\Phi$.
 :::
 
 ## The representation

@@ -2,7 +2,7 @@
 title: The equilibrium density
 ---
 
-Put a unit charge on a metal ring with the form of $\Gamma$. The charges move until no force along the ring acts on them. Then the potential is constant on $\Gamma$, and so it is constant in $\Omega$. The density of this charge is the function $\psi_0$ of @thm:layr-neumann. It decided for which $g$ the Neumann problem has a solution, and it gave the value at infinity in the outer Dirichlet problem.
+Take a long metal cylinder with the cross-section $\Gamma$, and put a unit charge on each unit of its length. The charges move until no force along the metal acts on them. Then the potential is constant on $\Gamma$, and so it is constant in $\Omega$. The density of this charge is the function $\psi_0$ of @thm:layr-neumann. It decided for which $g$ the Neumann problem has a solution, and it gave the value at infinity in the outer Dirichlet problem.
 
 ::: theorem thm:layr-equilibrium (The equilibrium density) {lean="none: the library has no layer potentials and no logarithmic capacity"}
 1. There is exactly one $\psi_0 \in C(\Gamma)$ with $K'\psi_0 = - \frac12 \psi_0$ and $\int_\Gamma \psi_0 \, ds = 1$.
@@ -16,7 +16,7 @@ Put a unit charge on a metal ring with the form of $\Gamma$. The charges move un
 
 *Part 2.* Let $v = S_0\psi_0$. Then $\partial_n^{\mathrm{in}} v = K'\psi_0 + \frac12 \psi_0 = 0$, so $v$ is constant in $\Omega$ by @lem:layr-parallel, and on $\Gamma$ by continuity. Now let $S_0\psi$ be constant on $\Gamma$. By @cor:harm-uniqueness it is constant in $\Omega$, so $K'\psi + \frac12 \psi = \partial_n^{\mathrm{in}} S_0\psi = 0$. By part 1 of @thm:layr-neumann $\psi$ is a multiple of $\psi_0$.
 
-*Part 3.* The kernel of $K'$ is real, so the complex conjugate of $\psi_0$ has the same two properties as $\psi_0$. Hence $\psi_0$ is real. We compare $v$ with the constant $V$ outside. By @eq:layr-single-infinity $v(x) \to -\infty$ as $|x| \to \infty$, and $v = V$ on $\Gamma$. By @thm:harm-maximum $v \le V$ in $\Omega'$. If $v$ had the value $V$ at a point of $\Omega'$, then $v$ would have a maximum there, and it would be constant in the connected set $\Omega'$. So $v < V$ in $\Omega'$.
+*Part 3.* The kernel of $K'$ is real, so the complex conjugate of $\psi_0$ has the same two properties as $\psi_0$. Hence $\psi_0$ is real. We compare $v$ with the constant $V$ outside. By @eq:layr-single-infinity $v(x) \to -\infty$ as $|x| \to \infty$, and $v = V$ on $\Gamma$. So $v \le V$ on each large circle, and by @thm:harm-maximum also in the part of $\Omega'$ inside it. Hence $v \le V$ in $\Omega'$. If $v$ had the value $V$ at a point of $\Omega'$, then $v$ would have a maximum there, and it would be constant in the connected set $\Omega'$. So $v < V$ in $\Omega'$.
 
 Let $y \in \Gamma$, let $0 < \varepsilon < \varepsilon_0$, and let $z = y + \varepsilon \, n(y)$. By part 4 of @lem:layr-tube the closed disc of radius $\varepsilon$ around $z$ meets $\Gamma$ only at $y$, and the rest of it is in $\Omega'$. On the circle $|x - z| = \frac\varepsilon2$ the continuous function $V - v$ has a positive minimum $\eta$. The function
 $$ h(x) = V - \frac{\eta}{\log 2} \, \log \frac{\varepsilon}{|x - z|} $$
@@ -57,7 +57,7 @@ The equilibrium density as the width of a band around the curve. Left: the ellip
 The charges repel each other, so they collect where the curve is far from the rest of the charge. On the rounded square $\psi_0$ is twice as large at the corners as in the middle of the sides. @exr:layr-dilation shows how the capacity changes with the scale.
 
 ::: pitfall pit:layr-capacity-one (The capacity 1)
-One can also solve the Dirichlet problem with a single layer, $S_0\psi = f$ on $\Gamma$. By part 4 of @thm:layr-equilibrium this equation has at most one solution if $c(\Gamma) \ne 1$. If $c(\Gamma) = 1$, then $S_0\psi_0 = 0$ on $\Gamma$, and the equation fails: with $\psi$ also $\psi + a\psi_0$ is a solution, and for $f = 1$ there is none. The unit circle is such a curve, and so is the ellipse with the half axes 1.5 and .5. A program that works for a curve in meters can then fail for the same curve in another unit. For $c(\Gamma) \ne 1$ and smooth $f$ a solution exists. This is an equation of the first kind, and its theory is in Section 7.6.
+One can also solve the Dirichlet problem with a single layer, $S_0\psi = f$ on $\Gamma$. By part 4 of @thm:layr-equilibrium this equation has at most one solution if $c(\Gamma) \ne 1$. If $c(\Gamma) = 1$, then $S_0\psi_0 = 0$ on $\Gamma$, and the equation fails: with $\psi$ also $\psi + a\psi_0$ is a solution, and for $f = 1$ there is none. The unit circle is such a curve, and so are the ellipse with the half axes 1.5 and .5 and the rounded square in @fig:layr-equilibrium. A program that works for a curve in meters can then fail for the same curve in another unit. For $c(\Gamma) \ne 1$ and smooth $f$ a solution exists. This is an equation of the first kind, and its theory is in Section 7.6.
 :::
 
 In this box the claim for $f = 1$ and $V = 0$ is short to prove. If $S_0\psi = 1$ on $\Gamma$, then $\psi = a\psi_0$ by part 2 of the theorem, and $S_0\psi = aV = 0$.

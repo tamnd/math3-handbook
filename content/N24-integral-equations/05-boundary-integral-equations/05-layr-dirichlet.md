@@ -36,7 +36,7 @@ By @thm:layr-double-jump the function $u$ is continuous on $\Omega \cup \Gamma$,
 The theorem is an existence theorem for a large class of regions, and also a method of computation. No derivative of $f$ is needed. The proof uses the outside, although the problem is inside: the connected set $\Omega'$ with the condition at infinity gives step 2. If $\Omega$ has a hole, then the complement is not connected, the proof stops there, and $K - \frac12$ indeed has a null space (@exr:layr-hole).
 
 ::: algorithm alg:layr-dirichlet (The Dirichlet problem with $N$ nodes)
-**Input:** a curve $\gamma$ with $\gamma'$ and $\gamma''$, a function $f$ on $\Gamma$, an integer $N \ge 1$ and a point $x \in \Omega$.
+**Input:** a curve $\gamma$ with $\gamma'$ and $\gamma''$, a function $f$ on $\Gamma$, a point $x \in \Omega$ and an integer $N$ that is large enough (Chapter 12).
 
 **Output:** an approximation of $u(x)$.
 
@@ -94,7 +94,7 @@ Let $\Gamma$ be the circle of radius $r$ around 0. By @ex:layr-disc-kernel the e
 $$ D\varphi(x) = - 2 \int_\Gamma \frac{x \cdot y - r^2}{2\pi r \, |x - y|^2} \, f(y) \, ds(y) - \bar f = \int_\Gamma \frac{2r^2 - 2 x \cdot y - |x - y|^2}{2\pi r \, |x - y|^2} \, f(y) \, ds(y) . $$
 Since $|x - y|^2 = |x|^2 - 2x \cdot y + r^2$, this is
 $$ u(x) = \int_\Gamma \frac{r^2 - |x|^2}{2\pi r \, |x - y|^2} \, f(y) \, ds(y) , $$ {#eq:layr-poisson}
-which is Poisson's formula (@thm:harm-poisson-formula).
+which is Poisson's formula (@thm:harm-poisson-formula, after a scaling to the radius 1).
 :::
 
 ::: example ex:layr-ellipse-density (The density of the opening example)

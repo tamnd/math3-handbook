@@ -69,8 +69,9 @@ func (q Nodes) Capacity() float64 {
 
 // Spectrum returns the eigenvalues of the discretized Neumann-Poincare
 // operator, in rising order. The capacity of the curve must be less than 1.
-// Then the matrix m of S_0 is positive definite, m = l l^T, and the matrix
-// l^{-1} (S_0 K') l^{-T} is symmetric and has the eigenvalues of K'.
+// Then for many nodes the matrix m of S_0 is positive definite, m = l l^T. The
+// matrix l^{-1} (S_0 K') l^{-T} has the eigenvalues of K'. It is symmetric up
+// to the error of the rule, and jacobi takes its symmetric part.
 func (q Nodes) Spectrum() []float64 {
 	m := q.LogMatrix()
 	n := len(m)

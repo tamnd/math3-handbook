@@ -85,12 +85,12 @@ If $S_0\psi = 0$ on $\Gamma$, then $S_0\psi = 0$ in $\Omega$ and in $\Omega'$ by
 
 *Part 4.* Let $K'\psi = \frac12\psi$ and $v = S_0\psi$. By part 3 $v$ satisfies the bounds at infinity for each $\psi$. So the step with the total charge is not needed. As in the proof of @thm:layr-dirichlet, $\partial_n^{\mathrm{ex}} v = 0$, so $v$ is constant in the connected set $\Omega'$ and tends to 0. Hence $v = 0$ on $\Gamma$ and in $\Omega$, and $\psi = 0$. The alternative gives the solution of $(K - \frac12)\varphi = f$. The proof of @thm:layr-neumann holds as it is, with @eq:layr-pairing and $K1 = -\frac12$. It uses that $\Omega$ is connected.
 
-*Part 5.* The first equation has exactly one solution, since $K' - \frac12$ has only the null function 0. Now let $\varphi$ solve @eq:layr-surface-exterior with $f = 0$, and let $u$ be the function in the theorem. By the jump relation $u = 0$ on $\Gamma$, and $u$ tends to 0, so $u = 0$ in $\Omega'$. We multiply the equation by $\psi_0$ and integrate. The first term gives 0, and the second one gives $S_0\psi_0(z) \int_\Gamma \varphi \, d\sigma$. The function $S_0\psi_0$ is constant in $\Omega$ and on $\Gamma$, since its inner normal derivative is 0. The constant is not 0 by part 3. So $\int_\Gamma \varphi \, d\sigma = 0$ and $(K + \frac12)\varphi = 0$. Then $\varphi$ is constant, and it is 0. The kernel of @eq:layr-surface-exterior has a weak singularity, so the alternative gives exactly one solution for each $f$. The function $u$ is the only one by the maximum principle.
+*Part 5.* The first equation has exactly one solution, since $K' - \frac12$ has only the null function 0. Now let $\varphi$ solve @eq:layr-surface-exterior with $f = 0$. We multiply the equation by $\psi_0$ and integrate. The first term gives 0, and the second one gives $S_0\psi_0(z) \int_\Gamma \varphi \, d\sigma$. The function $S_0\psi_0$ is constant in $\Omega$ and on $\Gamma$, since its inner normal derivative is 0. The constant is not 0 by part 3. So $\int_\Gamma \varphi \, d\sigma = 0$ and $(K + \frac12)\varphi = 0$. Then $\varphi$ is constant, and it is 0. The kernel of @eq:layr-surface-exterior has a weak singularity, so the alternative gives exactly one solution for each $f$. The function $u$ is the only one by the maximum principle.
 
 It remains to show that the outer Neumann problem has only one solution that tends to 0. Let $w$ be the difference of two solutions. It is the solution of the Dirichlet problem outside for its own boundary values. So $w$ has the form of $u$, and it satisfies the bounds of part 3. By Green's identity $\int_{\Omega'} |\nabla w|^2 \, dx = 0$, so $w$ is constant in $\Omega'$, and it is 0.
 :::
 
-The table compares the two cases. All differences come from the size of $\Phi$ at infinity.
+The table compares the two cases. The kernel of $K$ differs because of the dimension. All other differences come from the size of $\Phi$ at infinity.
 
 | | curve in the plane | surface in space |
 | --- | --- | --- |
@@ -106,14 +106,14 @@ Let $\Gamma$ be the sphere of radius $r$ around 0. For $x, y \in \Gamma$ we have
 $$ K = K' = - \frac{1}{2r} \, S_0 . $$ {#eq:layr-ball}
 The potential of the density 1 is $r$ on the sphere, by $K1 = -\frac12$. So $\psi_0 = \frac{1}{4\pi r^2}$, and a unit charge on the ball has the potential $\frac{1}{4\pi r}$.
 
-Now put the ball without charge into the uniform field $E e_3$ with the potential $-E x_3$. The charges in the ball move until the whole potential $-E x_3 + u$ is constant on $\Gamma$. We take the constant 0. So $u$ solves the outer Dirichlet problem with $f = E x_3$, and $u \to 0$ at infinity. The function $\frac{x_3}{|x|^3} = - \partial_3 \frac{1}{|x|}$ is harmonic, so
+Now put the ball without charge into the uniform field $E e_3$ with the potential $-E x_3$. The charges in the ball move until the whole potential $-E x_3 + u$ is constant on $\Gamma$. We take the constant 0. This is right for a ball without charge, since the density below has the integral 0. So $u$ solves the outer Dirichlet problem with $f = E x_3$, and $u \to 0$ at infinity. The function $\frac{x_3}{|x|^3} = - \partial_3 \frac{1}{|x|}$ is harmonic, so
 $$ u(x) = E \, r^3 \, \frac{x_3}{|x|^3} . $$
-Inside, $u = E x_3$ cancels the field. So $u = S_0\psi$, where $\psi$ is the jump of the normal derivative. With $x_3 = |x| \cos\theta$ the inner derivative is $E \cos\theta$ and the outer one is $-2E \cos\theta$. Hence
+Inside, $u = E x_3$ cancels the field. With $x_3 = |x| \cos\theta$ the inner normal derivative is $E \cos\theta$ and the outer one is $-2E \cos\theta$. Let $\psi$ be the difference $3E \cos\theta$. Then $w = u - S_0\psi$ is continuous and tends to 0, and its two normal derivatives are equal. By @eq:layr-energy-inside and @eq:layr-energy-outside the energy of $w$ in $\Omega$ and $\Omega'$ together is 0. So $w = 0$ and $u = S_0\psi$. Hence
 $$ \psi = 3E \cos\theta , \qquad K'\psi = - \tfrac12 E \cos\theta = - \tfrac16 \psi . $$
 At the poles the field outside is $3E$, three times the field without the ball, and it does not depend on the size of the ball. As in @eq:layr-two-energies the part $\lambda + \frac12 = \frac13$ of the energy of $u$ is inside.
 :::
 
-On a circle the eigenvalue of $\cos\theta$ is 0. On a sphere it is $-\frac16$. By @eq:layr-ball and part 3 of the theorem 0 is not an eigenvalue of $K$ on the sphere. A compact operator with this property has no finite rank, and $K$ is self-adjoint here, so it has infinitely many eigenvalues that are not 0.
+On a circle the eigenvalue of $\cos\theta$ is 0. On a sphere it is $-\frac16$. By @eq:layr-ball and part 3 of the theorem 0 is not an eigenvalue of $K$ on the sphere. A compact operator with this property has no finite rank, and $K$ is self-adjoint here, so it has infinitely many eigenvalues that are not 0. The harmonic polynomials of degree $l$ give the eigenvalue $-\frac{1}{2(2l + 1)}$. All these numbers are negative, so the pairs $\pm\lambda$ belong to the plane.
 
 ## A corner
 
@@ -127,13 +127,19 @@ As $u \to 0$ the kernel gets higher and narrower, and its integral stays the sam
 A corner of the unit square. Left: from $x = (u, 0)$ the side on the vertical axis is seen under an angle that tends to $\frac\pi2$ as $u \to 0$. Right: the function $-k(x, y)$ of $y = (0, v)$ for $u = .4$, $.2$ and $.1$. The areas under the three curves for $0 \le v \le 1$ are .189, .219 and .234, and they tend to $\frac14$.
 :::
 
-**The jump relations.** The proof of @lem:layr-gauss with $a(\rho) \to \alpha_P$ gives at a corner the value $-\frac{\alpha_P}{2\pi}$ in place of $-\frac12$. So $K1$ is not continuous. We repair the operator at the corners:
+**The jump relations.** We apply @prop:green-flux-form to the polygon itself, with the field $G_r$ from the proof of @lem:layr-gauss, which is smooth near $x$. The rest of that proof stays the same. For $x = P$ a small circle around $P$ has the angle $\alpha_P$ inside $\Omega$, so $a(\rho) = \alpha_P$ for small $\rho$. Hence the value at a corner is $-\frac{\alpha_P}{2\pi}$ in place of $-\frac12$, and $K1$ is not continuous. We repair the operator at the corners:
 $$ (\widetilde K\varphi)(x) = (K\varphi)(x) \; \text{ if } x \text{ is no corner} , \qquad (\widetilde K\varphi)(P) = (K\varphi)(P) + \Big( \frac{\alpha_P}{2\pi} - \frac12 \Big) \varphi(P) . $$ {#eq:layr-corner-operator}
-Then $\widetilde K1 = -\frac12$ everywhere. The integral of $|k(x, y)|$ over one side is $\frac{1}{2\pi}$ times the angle under which the side is seen from $x$, and this is at most $\frac12$. So a polygon with $m$ sides has the bound $M = \frac m2$ in @eq:layr-kernel-integral, for all $x \in \mathbb{R}^2$. Steps 2 and 3 in the proof of @thm:layr-double-jump hold on each side, and they give
-$$ (D\varphi)^{\mathrm{in}} = \widetilde K\varphi - \tfrac12\varphi , \qquad (D\varphi)^{\mathrm{ex}} = \widetilde K\varphi + \tfrac12\varphi . $$
-So $\widetilde K\varphi$ is continuous for $\varphi \in C(\Gamma)$. In terms of $K$ itself the two limits at a corner are $K\varphi - (1 - \frac{\alpha_P}{2\pi})\varphi$ and $K\varphi + \frac{\alpha_P}{2\pi}\varphi$. The jump is again $\varphi$, but its two parts are no longer equal.
+Then $\widetilde K1 = -\frac12$ everywhere. The integral of $|k(x, y)|$ over one side is $\frac{1}{2\pi}$ times the angle under which the side is seen from $x$, and this is at most $\frac12$. So a polygon with $m$ sides has the bound $M = \frac m2$ in @eq:layr-kernel-integral, for all $x \in \mathbb{R}^2$.
 
-**The operator is not compact.** Let $\alpha_P = \frac\pi2$, and take the coordinates above. For small $\varepsilon > 0$ let $\varphi_\varepsilon$ be a continuous function with values in $[0, 1]$. It is 1 at the points $(0, v)$ with $\varepsilon^{3/2} \le v \le \varepsilon^{1/2}$. It is 0 at $P$, on the first side and at all points with $v \ge 2\varepsilon^{1/2}$. Then $(\widetilde K\varphi_\varepsilon)(P) = 0$. At $x = (\varepsilon, 0)$
+We show that $\widetilde K\varphi$ is continuous for $\varphi \in C(\Gamma)$. At a point that is no corner this is true, because the kernel is 0 on the side of the point and continuous on each other side. Let $P$ be a corner, and for $x \in \Gamma$ let
+$$ W(x) = \int_\Gamma k(x, y) \, \big( \varphi(y) - \varphi(P) \big) \, ds(y) . $$
+From $\widetilde K1 = -\frac12$ we get $W(x) = (\widetilde K\varphi)(x) + \frac12 \varphi(P)$, also for $x = P$, where the extra term for $\varphi - \varphi(P)$ is 0. Let $\varepsilon > 0$, and let $\eta > 0$ be such that $|\varphi(y) - \varphi(P)| \le \varepsilon$ for $|y - P| < \eta$. These $y$ give at most $M\varepsilon$ to $W(x)$ and to $W(P)$. For $|y - P| \ge \eta$ the kernel $k(x, y)$ tends to $k(P, y)$ uniformly in $y$ as $x \to P$ on $\Gamma$. So $|W(x) - W(P)| \le 3M\varepsilon$ if $x$ is close to $P$. Hence $\widetilde K\varphi$ is continuous at $P$.
+
+Now we take steps 2 and 3 in the proof of @thm:layr-double-jump, where $x_0$ is a nearest point of $\Gamma$ and may be a corner. They use only the bound $M$, the continuity of the kernel for $x \ne y$ on each side, Gauss's lemma and the continuity of $\widetilde K\varphi$. They give
+$$ (D\varphi)^{\mathrm{in}} = \widetilde K\varphi - \tfrac12\varphi , \qquad (D\varphi)^{\mathrm{ex}} = \widetilde K\varphi + \tfrac12\varphi . $$
+In terms of $K$ itself the two limits at a corner are $K\varphi - (1 - \frac{\alpha_P}{2\pi})\varphi$ and $K\varphi + \frac{\alpha_P}{2\pi}\varphi$. The jump is again $\varphi$, but its two parts are no longer equal.
+
+**The operator is not compact.** Let $\alpha_P = \frac\pi2$, and take the coordinates above. For small $\varepsilon > 0$ let $\varphi_\varepsilon$ be a continuous function with values in $[0, 1]$. It is 1 at the points $(0, v)$ with $\varepsilon^{3/2} \le v \le \varepsilon^{1/2}$. It is 0 at $P$, on the first side, at the points $(0, v)$ with $v \ge 2\varepsilon^{1/2}$ and on all other sides. Then $(\widetilde K\varphi_\varepsilon)(P) = 0$. At $x = (\varepsilon, 0)$
 $$ (\widetilde K\varphi_\varepsilon)(x) \le - \frac{1}{2\pi} \Big( \arctan \varepsilon^{-1/2} - \arctan \varepsilon^{1/2} \Big) \to - \frac14 . $$
 So the functions $\widetilde K\varphi_\varepsilon$ are not equicontinuous, although $\lVert \varphi_\varepsilon \rVert = 1$. By @thm:asc-arzela-ascoli $\widetilde K$ is not compact. The other angles give the same result with $\frac{|\pi - \alpha|}{2\pi}$ in place of $\frac14$.
 

@@ -20,7 +20,7 @@ Let $\Gamma$ be the unit circle and $\varphi = \cos\theta$.
 ::: exercise exr:layr-circle-kernel {level=1}
 Let $\Gamma$ be a circle of radius $r$.
 
-1. From each point of a circle an arc of length $\ell$ is seen under the same angle, one half of the angle at the center. Find $k(x, y)$ from this fact and @eq:layr-angle without another computation.
+1. From each point of a circle that is not on the arc, an arc of length $\ell$ is seen under the same angle, one half of the angle at the center. Find $k(x, y)$ from this fact and @eq:layr-angle without another computation.
 2. Write down the matrix of @alg:layr-dirichlet with $N$ nodes for this circle, and solve the system for all data $f_0, \dots, f_{N-1}$.
 :::
 

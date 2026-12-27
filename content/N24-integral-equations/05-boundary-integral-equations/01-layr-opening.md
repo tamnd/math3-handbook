@@ -30,7 +30,7 @@ The same rule in @eq:layr-opening-u gives $u(x)$. The table has the errors $|u_N
 | 64 | $1.6 \cdot 10^{-11}$ | $8.5 \cdot 10^{-3}$ |
 | 128 | less than $10^{-14}$ | $6.4 \cdot 10^{-6}$ |
 
-At $(.5, .3)$, where $u = 1.5751$, 32 equations give an error of $3.8 \cdot 10^{-6}$. There is no grid inside the ellipse. The solution at one point costs one sum with $N$ terms.
+At $(.5, .3)$, where $u = 1.5751$, 32 equations give an error of $3.8 \cdot 10^{-6}$. There is no grid inside the ellipse. The solution at one point costs one sum with $N$ terms. The small error for $N = 8$ is chance: for $N = 8, 10, 12, 14, 16$ the errors with their signs are $-.0027$, $-.013$, $.012$, $-.0067$ and $.0027$.
 
 The second column is much worse. The point $(1.9, 0)$ has the distance $.1$ from $\Gamma$, and the kernel of @eq:layr-opening-u has a high and narrow peak there. The numbers $\varphi_j$ are good, but the last sum does not see the peak. Section 12.7 repairs this.
 

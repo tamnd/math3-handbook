@@ -251,7 +251,7 @@ Let $\beta \ne 0$. The equation is $\big| x - y - \frac{n}{2\beta} \big|^2 = \fr
 :::
 
 ::: solution exr:layr-star
-**Part 1.** With the package `examples/N24/layers` the curve is `Star(.3, 5)`. The program `TestStar` makes the table. The exact values are 1.5751 and 3.3201 at the two points, and 1 at $(0, 0)$.
+**Part 1.** With the package `examples/N24/layers` the curve is `Star(.3, 5)`. The test `TestStar` checks the values of the table. The exact values are 1.5751 and 3.3201 at the two points, and 1 at $(0, 0)$.
 
 | $N$ | error at $(.5, .3)$ | error at $(1.2, 0)$ | error at $(0, 0)$ |
 | --- | --- | --- | --- |
