@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/C6-signal-processing/00-front/01-c6-how-to-use.md
-source_hash: "64792b95"
+source_hash: "6ee7e194"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Mỗi chương có cùng các phần.
 
 Một vài định lý được phát biểu mà không có chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Định lý Landau về mật độ của các mẫu trong Chương 2, định lý Hudson về phân bố Wigner trong Chương 6 và kết quả về các hàng ngẫu nhiên của ma trận Fourier trong Chương 10 nằm trong số đó. Cuốn sách đánh dấu mỗi định lý như vậy và nói có thể tìm chứng minh của nó ở đâu.
 
-Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh, và F1, Chương 12 dạy cách đọc nó. Thư viện Mathlib của Lean có biến đổi Fourier rời rạc, chuỗi Fourier trong $L^2$, định lý Plancherel trên đường thẳng, công thức tổng Poisson và các độ đo Gauss. Chúng tôi đã tìm trong thư viện vào cuối năm 2026 và không thấy định lý lấy mẫu, sóng con hay tính đẳng cự hạn chế. Vì vậy các bài tập Lean của cuốn sách này làm việc với các tổng, các bất đẳng thức và phần đại số tuyến tính bên trong các chứng minh.
+Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh, và F1 dạy cách đọc nó, bắt đầu từ Mục 1.6. Một khung mang tên “Trong Lean” cho biết tên trong Lean của phát biểu ở phía trên nó và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua khung này. Thư viện Mathlib của Lean có biến đổi Fourier rời rạc, chuỗi Fourier trong $L^2$, định lý Plancherel trên đường thẳng, công thức tổng Poisson và các độ đo Gauss. Chúng tôi đã tìm trong thư viện vào cuối năm 2026 và không thấy định lý lấy mẫu, sóng con hay tính đẳng cự hạn chế. Vì vậy các bài tập Lean của cuốn sách này làm việc với các tổng, các bất đẳng thức và phần đại số tuyến tính bên trong các chứng minh.
 
 ## Cách đọc
 

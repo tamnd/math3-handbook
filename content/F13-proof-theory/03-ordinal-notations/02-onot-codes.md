@@ -91,7 +91,7 @@ The proof used that the exponents of a code do not go up. This condition is need
 ::: pitfall pit:onot-falling (All expressions)
 The order of @def:onot-code compares all expressions, also those that are no codes. On all expressions it is still a linear order, but it is no well-order:
 $$ \omega > 1 + \omega > 1 + 1 + \omega > 1 + 1 + 1 + \omega > \dots $$
-Compare the first two. The first exponent of $\omega$ is $1$, and the first exponent of $1 + \omega$ is $0$. The next ones agree at the first place and differ in the same way at the second. The values of all these expressions are $\omega$. So a program that works with codes must check that its input is a code.
+Compare the first two. The first exponent of $\omega$ is $1$, and the first exponent of $1 + \omega$ is $0$. The second and the third agree at the first place and differ in the same way at the second. The values of all these expressions are $\omega$. So a program that works with codes must check that its input is a code.
 :::
 
 ## Two readings of one name

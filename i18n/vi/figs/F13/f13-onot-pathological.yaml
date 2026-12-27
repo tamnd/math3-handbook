@@ -1,0 +1,7 @@
+# The labels of figs/F13/f13-onot-pathological.py in Vietnamese.
+'$\mathsf{PA}$ is consistent: all numbers are good': '$\mathsf{PA}$ phi mâu thuẫn: mọi số đều tốt'
+'4 is the smallest proof of a contradiction': '4 là chứng minh nhỏ nhất của một mâu thuẫn'
+'bad, no first member': 'xấu, không có phần tử đầu tiên'
+'good': 'tốt'
+alt:
+  f13-onot-pathological: "Hai hàng số trong các vòng tròn, giữa chúng có ký hiệu của thứ tự kỳ lạ. Hàng trên: 0, 1, 2 và cứ thế đến 8 rồi tiếp tục sang bên phải, tất cả đều tốt. Hàng dưới: hàng này đi tới từ bên trái mà không có phần tử đầu tiên, với các số xấu 8, 7, 6, 5, 4 trong các vòng tròn tô màu, rồi đến các số tốt 0, 1, 2, 3 trong các vòng tròn trắng, và kết thúc ở đó."

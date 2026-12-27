@@ -1,7 +1,7 @@
 ---
 title: Độ đo không và định lý Sard
 source: content/G4-manifolds/04-partitions-whitney/04-pou-sard.md
-source_hash: "64f7cfa9"
+source_hash: "3c80a759"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Mỗi mảnh là ảnh của một tập có độ đo không qua một ánh x�
 
 ## Ảnh của một đa tạp có số chiều nhỏ hơn
 
-::: proposition prop:pou-mini-sard (Ảnh của đa tạp có số chiều nhỏ hơn) {lean="none: thư viện này có các tập có độ đo không, nhưng không có kết quả này"}
+::: proposition prop:pou-mini-sard (Ảnh của đa tạp có số chiều nhỏ hơn)
 Cho $M$ là một đa tạp trơn $m$ chiều và $N$ là một đa tạp trơn $n$ chiều với $m < n$, và cho $F \colon M \to N$ là ánh xạ trơn. Khi đó $F(M)$ có độ đo không trong $N$.
 :::
 
@@ -56,6 +56,9 @@ Cho $M$ là một đa tạp trơn $m$ chiều và $N$ là một đa tạp trơn 
 Trước hết cho $M = U$ là tập mở trong $\mathbb{R}^m$ và $N = \mathbb{R}^n$. Định nghĩa $G \colon U \times \mathbb{R}^{n - m} \to \mathbb{R}^n$ bởi $G(\mathbf{x}, \mathbf{y}) = F(\mathbf{x})$. Ánh xạ này trơn trên một tập mở của $\mathbb{R}^n$, và $F(U) = G(U \times \{ \mathbf{0} \})$. Tập $U \times \{ \mathbf{0} \}$ nằm trong một siêu phẳng, nên nó có độ đo không, và @prop:pou-measure-zero-invariant cho thấy $F(U)$ có độ đo không.
 
 Trong trường hợp tổng quát, phủ $M$ bởi đếm được các bản đồ $(U_i, \varphi_i)$ sao cho $F(U_i)$ nằm trong miền xác định của một bản đồ $(V_i, \psi_i)$ của $N$. Khi đó $\psi_i(F(U_i))$ là ảnh của $\varphi_i(U_i)$ qua biểu diễn địa phương $\psi_i \circ F \circ \varphi_i^{-1}$, nên nó có độ đo không theo trường hợp thứ nhất. Vì chỉ cần một tập bản đồ, $F(M)$ là hợp đếm được của các tập có độ đo không trong $N$.
+:::
+
+::: lean prop:pou-mini-sard
 :::
 
 Một đường cong trơn trong mặt phẳng là một tập có độ đo không, và một mặt trơn trong $\mathbb{R}^3$ cũng vậy. @fig:pou-mini-sard cho thấy các phủ trong chứng minh cho trường hợp một đường cong. Chứng minh cần một ánh xạ khả vi. Một đường cong liên tục có thể lấp đầy một hình vuông, như đường cong Peano, và ảnh của nó không có độ đo không.

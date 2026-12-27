@@ -1,0 +1,12 @@
+key: papadimitriouyannakakis1991
+type: article
+authors: [Christos H. Papadimitriou, Mihalis Yannakakis]
+title: "Optimization, approximation, and complexity classes"
+journal: Journal of Computer and System Sciences
+volume: 43
+number: 3
+year: 1991
+pages: 425-440
+doi: 10.1016/0022-0000(91)90023-X
+open: false
+note: "Defines classes of optimization problems by their logical form and compares problems by reductions that keep the quality of approximate solutions."

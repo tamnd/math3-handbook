@@ -1,7 +1,7 @@
 ---
 title: Số nguyên Gauss
 source: content/T1-elementary-number-theory/06-sums-of-squares/04-sqs-gaussian.md
-source_hash: "1c316880"
+source_hash: "6fcf6144"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Kết quả $\gamma$ là một ước chung lớn nhất của $\alpha$ và $\be
 
 ## Các số nguyên tố Gauss
 
-::: theorem thm:sqs-gaussian-primes (Các số nguyên tố Gauss) {lean="none: thư viện này có các số nguyên tố hữu tỉ vẫn là số nguyên tố trong các số nguyên Gauss, nhưng không có danh sách tất cả các số nguyên tố Gauss sai khác một đơn vị"}
+::: theorem thm:sqs-gaussian-primes (Các số nguyên tố Gauss)
 Không kể các đơn vị, các số nguyên tố Gauss là:
 
 - $1 + i$, có chuẩn 2;
@@ -85,6 +85,9 @@ Cho $\pi$ là một số nguyên tố Gauss. Nó chia hết $\pi \bar\pi = N(\pi
 Nếu $N(\pi) = p$, thì $\pi = a + bi$ với $a^2 + b^2 = p$, nên hoặc $p = 2$ và $\pi$ là một liên kết của $1 + i$, hoặc $p \equiv 1 \pmod 4$. Nếu $N(\pi) = p^2$, thì $p = \kappa \pi$ với $N(\kappa) = 1$, nên bản thân $p$ là một số nguyên tố Gauss. Điều này không xảy ra với $p = 2$ và với $p \equiv 1 \pmod 4$, vì $p = (a + bi)(a - bi)$ với các thừa số có chuẩn $p$. Vậy $p \equiv 3 \pmod 4$.
 
 Ngược lại, mỗi số đã liệt kê có chuẩn nguyên tố là một số nguyên tố Gauss. Một số nguyên tố $q \equiv 3 \pmod 4$ cũng vậy: một thừa số $\beta$ không là đơn vị cũng không là liên kết có $N(\beta) = q$, nhưng $q$ không là tổng của hai bình phương. Cuối cùng, nếu $a - bi = \varepsilon (a + bi)$ với một đơn vị $\varepsilon$, thì kiểm tra bốn đơn vị cho $a = 0$, $b = 0$ hoặc $a = \pm b$, điều này không thể xảy ra với một số nguyên tố lẻ $a^2 + b^2$.
+:::
+
+::: lean thm:sqs-gaussian-primes
 :::
 
 @fig:sqs-gaussian-plane cho thấy các số nguyên tố Gauss có chuẩn dưới 400. Hình có các đối xứng của hình vuông, vì các đơn vị và phép liên hợp biến số nguyên tố thành số nguyên tố.

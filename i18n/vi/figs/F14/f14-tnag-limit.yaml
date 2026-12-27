@@ -1,0 +1,3 @@
+# The alt text of figs/F14/f14-tnag-limit.py in Vietnamese.
+alt:
+  f14-tnag-limit: "Bốn đường tròn xếp thành một hàng với các điểm của mu_1, mu_2, mu_4 và mu_8: 1, 2, 4 và 8 điểm cách đều nhau. Các mũi tên mang tên t đến t bình phương đi từ mỗi đường tròn đến đường tròn ở bên trái nó, và các dấu chấm ở bên phải thay cho các đường tròn tiếp theo. Trên mỗi đường tròn có một điểm được đánh dấu: 1, rồi -1, rồi i, rồi căn của đơn vị zeta với góc 45 độ."

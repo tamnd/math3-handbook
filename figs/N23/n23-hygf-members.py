@@ -40,9 +40,10 @@ for _par, _f in LEFT + RIGHT:
         assert abs(series(*_par, _x) - _f(_x)) < 1e-11
 assert abs(arcsin(1) - math.pi / 2) < 1e-15
 
-ALT = ("Two panels over the interval from -1 to 1. All curves pass through the point (0, 1). Left: three increasing curves "
-       "that leave the picture at the top near x = 1. The curve of (1, b; b) is the steepest. Right: a slowly increasing "
-       "curve ends at 1.57, a decreasing curve ends at 0, and a parabola goes below 0 in the middle and ends at 1.")
+ALT = ("Two panels over the interval from -1 to 1. All curves pass through the point (0, 1). Left: three increasing "
+       "curves. The curve of (1, b; b) is the steepest and leaves the picture at the top near x = 0.7. The second one "
+       "leaves it near x = 1, and the third one goes up to about 3.25 close to x = 1. Right: a slowly increasing curve "
+       "ends at 1.57, a decreasing curve ends at 0, and a parabola goes below 0 in the middle and ends at 1.")
 
 
 @figure("n23-hygf-members", size=(FULL, 2.6), aspect="auto", alt=ALT, panels=2, share=False)

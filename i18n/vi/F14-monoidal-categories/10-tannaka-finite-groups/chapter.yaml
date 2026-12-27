@@ -1,0 +1,9 @@
+title: "Phép dựng lại Tannaka cho nhóm hữu hạn"
+budget: 25
+concepts: [tannaka-reconstruction, tensor-automorphism, fibre-functor]
+figures: [f14-tnfg-family, f14-tnfg-evaluate, f14-tnfg-s3, f14-tnfg-functors, f14-tnfg-recognition, f14-tnfg-twist]
+sources: [joyalstreet1991b, etingof2015, delignemilne1982, etingofgelaki2001, tannaka1939, cartier1962, ulbrich1990, mathlib2026]
+source: content/F14-monoidal-categories/10-tannaka-finite-groups/chapter.yaml
+source_hash: "7faf9c83"
+translator: agent
+reviewed_by: ""

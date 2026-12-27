@@ -1,0 +1,11 @@
+key: openai2026az
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "The Factor-Two Hardness Threshold for Vertex Cover"
+series: "Preprint of September 23, 2026"
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/The-Factor-Two-Hardness-Threshold-for-Vertex-Cover-September-23-2026/paper.pdf
+open: true
+note: "Claims NP-hardness of approximating vertex cover within each fixed ratio below 2. Not refereed."

@@ -6,7 +6,7 @@ In the plane the Lagrangian subspaces are the lines through $0$. A line that tur
 
 ## Lagrangian subspaces and unitary matrices
 
-::: definition def:slin-lagrangian-grassmannian (Lagrangian Grassmannian)
+::: definition def:slin-lagrangian-grassmannian (Lagrangian Grassmannian) {lean="none: Mathlib has no Lagrangian subspaces"}
 The **Lagrangian Grassmannian** $\Lambda(n)$ is the set of all Lagrangian subspaces of $(\mathbb{R}^{2n}, \omega_0)$.
 :::
 

@@ -67,7 +67,7 @@ The result $\gamma$ is a gcd of $\alpha$ and $\beta$: it divides both, and each 
 
 ## The Gaussian primes
 
-::: theorem thm:sqs-gaussian-primes (The Gaussian primes) {lean="none: this library has the rational primes that stay prime in the Gaussian integers, but not the list of all Gaussian primes up to units"}
+::: theorem thm:sqs-gaussian-primes (The Gaussian primes)
 Up to units, the Gaussian primes are:
 
 - $1 + i$, of norm 2;
@@ -81,6 +81,9 @@ Let $\pi$ be a Gaussian prime. It divides $\pi \bar\pi = N(\pi)$, a product of p
 If $N(\pi) = p$, then $\pi = a + bi$ with $a^2 + b^2 = p$, so $p = 2$ and $\pi$ is an associate of $1 + i$, or $p \equiv 1 \pmod 4$. If $N(\pi) = p^2$, then $p = \kappa \pi$ with $N(\kappa) = 1$, so $p$ itself is a Gaussian prime. This fails for $p = 2$ and for $p \equiv 1 \pmod 4$, since $p = (a + bi)(a - bi)$ with factors of norm $p$. So $p \equiv 3 \pmod 4$.
 
 Conversely, each listed number of prime norm is a Gaussian prime. A prime $q \equiv 3 \pmod 4$ is one too: a factor $\beta$ that is neither a unit nor an associate has $N(\beta) = q$, but $q$ is not a sum of two squares. Last, if $a - bi = \varepsilon (a + bi)$ for a unit $\varepsilon$, then a check of the four units gives $a = 0$, $b = 0$ or $a = \pm b$, which is impossible for an odd prime $a^2 + b^2$.
+:::
+
+::: lean thm:sqs-gaussian-primes
 :::
 
 @fig:sqs-gaussian-plane shows the Gaussian primes of norm below 400. The picture has the symmetries of the square, since units and conjugation map primes to primes.

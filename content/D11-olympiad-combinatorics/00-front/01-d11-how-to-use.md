@@ -42,7 +42,7 @@ Each chapter has the same parts.
 3. Prerequisites: the chapters of this book and of F1 and D1 that the chapter uses.
 4. The sections. A section starts with a worked problem. Then it names the method, states it as a theorem where it can, and gives more problems in rising order. The solution of a worked problem first shows the search: what we tried, why it failed, and where the idea came from. Then it gives the proof, complete and written as you would write it in a competition.
 5. Algorithms. Some sections give a program in the language Go, which computes small cases, checks a guess, or plays a game. The programs are in the folder `examples/D11` of the source of the book, with tests that check them.
-6. Boxes with the name "In Lean". Some theorems of the book are also proved in Lean, a computer program that checks every step of a proof. You can skip these boxes. F1, Chapter 12 teaches how to read them.
+6. Boxes with the name "In Lean". Some theorems of the book are also proved in Lean, a computer program that checks every step of a proof. You can skip these boxes. F1 teaches how to read them, from Section 1.6 on.
 7. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 8. Notes: the history of the ideas and of the problems, and where the methods go in later mathematics.
 9. A summary.
