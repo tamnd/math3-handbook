@@ -82,7 +82,7 @@ What is known for the polytopes of this book?
 
 - *Spanning trees.* The system of @thm:spst-tree-polytope has an inequality for each set of vertices. Kipp Martin found an extended formulation with $O(n^3)$ inequalities [@martin1991]. It is @exr:mpol-tree-extension.
 - *Perfect matchings.* Thomas Rothvoss proved that $\operatorname{xc}(\operatorname{PM}(K_n)) = 2^{\Omega(n)}$ for even $n$ [@rothvoss2017]. So no small linear program has the perfect matchings as its shadow.
-- *Tours and cuts.* Fiorini, Massar, Pokutta, Tiwary and de Wolf proved that the hull of all cuts of $K_n$ has the extension complexity $2^{\Omega(n)}$, and that the hull of all tours through $n$ cities has at least $2^{\Omega(\sqrt n)}$ [@fiorini2015]. The work of Rothvoss gives $2^{\Omega(n)}$ for the tours too.
+- *Tours and cuts.* Fiorini, Massar, Pokutta, Tiwary and de Wolf proved two bounds [@fiorini2015]. The hull of all cuts of $K_n$ has the extension complexity $2^{\Omega(n)}$, and the hull of all tours through $n$ cities has at least $2^{\Omega(\sqrt n)}$. The work of Rothvoss gives $2^{\Omega(n)}$ for the tours too.
 
 We state these three lower bounds without proof and use them nowhere. For matchings there is a fast algorithm, and there is a fast search for violated inequalities. So a lower bound for $\operatorname{xc}$ says nothing about the time that a problem needs. It only excludes one method: one linear program of polynomial size with $\operatorname{PM}(K_n)$ as its shadow.
 

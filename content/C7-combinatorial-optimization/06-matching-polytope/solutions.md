@@ -125,7 +125,7 @@ If a vertex of the component has only one edge $uv$ in $G^+$, then $x_{uv} = 1$.
 :::
 
 ::: solution exr:mpol-rank-side
-If $S = TW$ with $r$ columns in $T$, the rank of $S$ is at most $r$. This gives the first inequality. For the second one write $S = S \cdot I_q$ and $S = I_p \cdot S$ with identity matrices. All factors are nonnegative. In @thm:mpol-yannakakis the rows belong to the inequalities and the columns to the points. If we take one row for each facet and one column for each corner, we get that $\operatorname{xc}(P)$ is at most the number of the facets and at most the number of the corners. (For a polytope with positive dimension each facet inequality is tight somewhere, as the theorem asks. An equation gives two rows with the entries 0.)
+If $S = TW$ with $r$ columns in $T$, the rank of $S$ is at most $r$. This gives the first inequality. For the second one write $S = S \cdot I_q$ and $S = I_p \cdot S$ with identity matrices. All factors are nonnegative. In @thm:mpol-yannakakis the rows belong to the inequalities and the columns to the points. Take one row for each facet and one column for each corner. Then $\operatorname{xc}(P)$ is at most the number of the facets and at most the number of the corners. (For a polytope with positive dimension each facet inequality is tight somewhere, as the theorem asks. An equation gives two rows with the entries 0.)
 :::
 
 ::: solution exr:mpol-isolation

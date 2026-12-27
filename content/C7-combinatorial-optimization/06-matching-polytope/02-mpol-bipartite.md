@@ -6,8 +6,7 @@ Three cooks share three jobs on one day. Row $i$ of the matrix says which part o
 $$ A = \frac16 \begin{pmatrix} 3 & 2 & 1 \\ 0 & 4 & 2 \\ 3 & 0 & 3 \end{pmatrix} . $$ {#eq:mpol-cooks}
 Each row has the sum 1, so each cook works all day. Each column has the sum 1, so each job is worked on all day. Is there a plan in which, at each moment, each cook has one job and each job has one cook? Try to find it with sixths of a day before you read on.
 
-At each moment the plan is a permutation: it gives cook $i$ the job $\pi(i)$. Cook 2 never does job 1, and cook 3 never does job 2. So only three permutations are possible, and their permutation matrices have the ones at the places
-$$ P_1: \ 11, 22, 33, \qquad P_2: \ 12, 23, 31, \qquad P_3: \ 13, 22, 31 . $$
+At each moment the plan is a permutation: it gives cook $i$ the job $\pi(i)$. Cook 2 never does job 1, and cook 3 never does job 2. So only three permutations are possible. The matrix $P_1$ has the ones at the places 11, 22, 33, the matrix $P_2$ at 12, 23, 31, and $P_3$ at 13, 22, 31.
 The entry $\frac36$ at the place 11 occurs only in $P_1$, the entry $\frac26$ at 12 only in $P_2$, and the entry $\frac16$ at 13 only in $P_3$. So the only candidate is $A = \frac12 P_1 + \frac13 P_2 + \frac16 P_3$, and it is right in all nine places. The cooks follow $P_1$ for half of the day, $P_2$ for a third and $P_3$ for a sixth. @fig:mpol-birkhoff shows the sum.
 
 ::: figure fig:mpol-birkhoff {fig=c7-mpol-birkhoff width=0.95}
@@ -31,7 +30,7 @@ The set $D_n$ is a polyhedron in $\mathbb{R}^{n \times n}$. It lies in the cube 
 
 Let $n \ge 2$, and let $A$ be a corner. By @prop:cvxs-extreme-active there are $n^2$ linearly independent constraints that are tight at $A$. The $2n$ equations of the rows and columns have the rank at most $2n - 1$, because the sum of the row equations is equal to the sum of the column equations. So at least $n^2 - 2n + 1$ of the tight constraints are of the form $a_{ij} = 0$. Hence $A$ has at most $2n - 1$ positive entries.
 
-Each of the $n$ rows has a positive entry. If each row had two, there would be at least $2n$ of them. So some row $i$ has only one positive entry $a_{ij}$, and it is 1. The rest of the column $j$ is 0. Delete the row $i$ and the column $j$. This leaves a doubly stochastic matrix $A'$. It is a corner of $D_{n-1}$: if $A'$ were the midpoint of two other matrices of $D_{n-1}$, we could put the row and the column back into both and see that $A$ is no corner. By induction $A'$ is an integer matrix, and so is $A$.
+Each of the $n$ rows has a positive entry. If each row had two, there would be at least $2n$ of them. So some row $i$ has only one positive entry $a_{ij}$, and it is 1. The rest of the column $j$ is 0. Delete the row $i$ and the column $j$. This leaves a doubly stochastic matrix $A'$. It is a corner of $D_{n-1}$. For if $A'$ were the midpoint of two other matrices there, we could put the row and the column back into both, and $A$ would be no corner. By induction $A'$ is an integer matrix, and so is $A$.
 :::
 
 This is the **Birkhoff-von Neumann theorem**. It also gives an algorithm. The program finds a permutation $\pi$ whose places all have positive entries. It subtracts the permutation matrix with the smallest of these entries as the weight, and repeats this with what is left.
