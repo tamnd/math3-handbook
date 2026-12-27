@@ -1,0 +1,11 @@
+key: stieltjes1889
+type: article
+authors: [Thomas Joannes Stieltjes]
+title: "Sur le développement de log Γ(a)"
+journal: Journal de Mathématiques Pures et Appliquées
+volume: 5
+year: 1889
+pages: 425-444
+url: https://www.numdam.org/item/JMPA_1889_4_5__425_0/
+open: true
+note: In French, fourth series of the journal. Stieltjes derives Stirling's series for complex a, also with negative real part, and bounds the remainder with the cosine of half of the argument of a.

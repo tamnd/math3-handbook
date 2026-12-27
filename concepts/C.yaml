@@ -448,8 +448,8 @@
     en: Bernoulli numbers
     vi: số Bernoulli
   forms:
-    en: [Bernoulli number, Bernoulli polynomials]
-    vi: [các số Bernoulli, đa thức Bernoulli, các đa thức Bernoulli]
+    en: [Bernoulli number]
+    vi: [các số Bernoulli]
   home: C1/06-quadrature/04-qdr-euler-maclaurin
   prerequisites: [taylor-polynomial]
 - id: euler-maclaurin-formula

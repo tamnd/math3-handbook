@@ -1,0 +1,11 @@
+key: williamson1936
+type: article
+authors: [John Williamson]
+title: On the algebraic problem concerning the normal forms of linear dynamical systems
+journal: American Journal of Mathematics
+volume: 58
+year: 1936
+pages: 141-163
+doi: 10.2307/2371062
+open: false
+note: Finds the normal forms of quadratic Hamiltonians under linear symplectic maps. The definite case is the normal form of an ellipsoid.
