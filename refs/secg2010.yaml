@@ -1,6 +1,7 @@
 key: secg2010
 type: report
 authors: [Certicom Research]
+last_names: [Certicom Research]
 title: "SEC 2: Recommended Elliptic Curve Domain Parameters, Version 2.0"
 series: Standards for Efficient Cryptography
 publisher: Certicom Corp.
