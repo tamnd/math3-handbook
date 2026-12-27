@@ -1,7 +1,7 @@
 ---
 title: Ký hiệu Jacobi
 source: content/T1-elementary-number-theory/04-reciprocity/06-rcp-jacobi.md
-source_hash: "a6ad969e"
+source_hash: "b6ecd50e"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Cho $m$ và $n$ là các số nguyên dương lẻ, và $a$, $b$ là các số n
 
 ::: proof
 Phần 1 và 2 suy ra từ các quy tắc tương ứng cho mỗi ký hiệu Legendre và từ định nghĩa. Với phần 3, $\left(\frac{-1}{n}\right) = \prod_i (-1)^{(p_i-1)/2} = (-1)^{\sum_i (p_i - 1)/2} = (-1)^{(n-1)/2}$, theo @thm:qres-supplements và sự kiện thứ nhất. Sự kiện thứ hai cho công thức với 2 theo cùng cách.
+:::
+
+::: lean prop:rcp-jacobi-rules
 :::
 
 ::: theorem thm:rcp-jacobi-reciprocity (Luật thuận nghịch cho ký hiệu Jacobi)

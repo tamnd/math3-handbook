@@ -1,7 +1,7 @@
 ---
 title: Cấp của một phần tử khả nghịch
 source: content/T1-elementary-number-theory/02-primitive-roots/01-ord-order.md
-source_hash: "f0f8162d"
+source_hash: "e9b9fea2"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Cho $\gcd(a, n) = 1$ và $d = \operatorname{ord}_n(a)$. Khi đó $a^m \equiv 1 \
 
 ::: proof
 Chia $m$ cho $d$: $m = qd + r$ với $0 \leq r < d$. Khi đó $a^m = (a^d)^q a^r \equiv a^r$. Nếu $a^m \equiv 1$, thì $a^r \equiv 1$, và $r = 0$, vì $d$ là số mũ dương nhỏ nhất cho 1. Vậy $d \mid m$. Ngược lại, nếu $m = qd$, thì $a^m = (a^d)^q \equiv 1$. Với khẳng định thứ hai, cho $i \geq j$ và nhân $a^i \equiv a^j$ với nghịch đảo của $a^j$: điều này xảy ra khi và chỉ khi $a^{i-j} \equiv 1$, tức là khi và chỉ khi $d \mid i - j$. Định lý Euler và khẳng định thứ nhất cho $d \mid \varphi(n)$.
+:::
+
+::: lean prop:ord-divides
 :::
 
 Vậy các lũy thừa $1, a, a^2, \dots, a^{d-1}$ là $d$ phần tử khả nghịch khác nhau, và sau chúng danh sách lặp lại với chu kỳ $d$. Trên một mặt đồng hồ của các phần tử khả nghịch, các lũy thừa của $a$ tạo thành một chu trình khép kín có độ dài $d$, như trong @fig:ord-opening. Mệnh đề cũng làm cho các lũy thừa lớn trở nên dễ. Modulo 11, $3^{1000} \equiv 1$, vì $5 \mid 1000$.

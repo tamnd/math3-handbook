@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G5-algebraic-topology/03-van-kampen/exercises.md
-source_hash: "12ba13f5"
+source_hash: "78bbee47"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ open FreeGroup
 example : (of 0 * of 1 * (of 0)⁻¹ * (of 1)⁻¹ : FreeGroup (Fin 2)) ≠ 1 := by
   sorry
 ```
+:::
+
+::: lean exr:svk-lean-commutator
 :::
 
 ::: exercise exr:svk-pseudo-projective {level=2}

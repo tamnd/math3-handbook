@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N7-functional-analysis/08-spectrum/exercises.md
-source_hash: "1786a62a"
+source_hash: "63a7f4e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -146,4 +146,7 @@ Trong Mathlib, `spectrum ℂ a` là phổ của một phần tử $a$ của mộ
 
 1. Phát biểu trong Lean rằng với mỗi $a$ có một $z \in \mathbb{C}$ với `¬ IsUnit (algebraMap ℂ A z - a)`, và chứng minh điều đó bằng `spectrum.nonempty a`.
 2. Giả thiết nào của `spectrum.nonempty` ứng với điều kiện $X \ne \{0\}$ của @thm:sptr-nonempty, và giả thiết nào ứng với tính đầy đủ của $X$? Áp dụng kết quả cho $A = B(X)$.
+:::
+
+::: lean exr:sptr-lean
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A7-commutative-algebra/06-nullstellensatz/exercises.md
-source_hash: "74948962"
+source_hash: "20d65d30"
 translator: agent
 reviewed_by: ""
 ---
@@ -135,4 +135,7 @@ example {k : Type*} [Field k] [IsAlgClosed k] {n : ℕ}
     (hf : ∀ a ∈ zeroLocus k J, aeval a f = 0) : ∃ m : ℕ, f ^ m ∈ J := by
   sorry
 ```
+:::
+
+::: lean exr:nlst-lean
 :::

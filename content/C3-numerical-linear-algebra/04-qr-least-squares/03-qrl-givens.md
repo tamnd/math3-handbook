@@ -29,7 +29,7 @@ The formula @eq:qrl-givens-cs squares $a$ and $b$. In double precision $a^{2}$ o
 5. | $t \leftarrow b/a$, $\tau \leftarrow \operatorname{sign}(a) \sqrt{1 + t^{2}}$, $c \leftarrow 1/\tau$, $s \leftarrow t/\tau$, $r \leftarrow a \tau$
 :::
 
-::: proposition prop:qrl-givens-safe (The rotation is safe)
+::: proposition prop:qrl-givens-safe (The rotation is safe) {lean="none: the claim is about the intermediate quantities of an algorithm in pseudocode and about overflow in floating point, which Mathlib does not model"}
 In exact arithmetic @alg:qrl-givens returns $c$, $s$ and $r$ with $c^{2} + s^{2} = 1$ and $\begin{pmatrix} c & s \\ -s & c \end{pmatrix} \begin{pmatrix} a \\ b \end{pmatrix} = \begin{pmatrix} r \\ 0 \end{pmatrix}$, and $\lvert r \rvert = \sqrt{a^{2} + b^{2}}$. Every intermediate quantity is bounded in absolute value by 2 or by $\lvert r \rvert$. So in floating point no intermediate result overflows unless $r$ does.
 :::
 

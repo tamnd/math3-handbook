@@ -12,7 +12,7 @@ A vector $x$ that solves the constraint with a minimal correction is a total lea
 
 Write $C = [A, \; b]$, of size $m \times (n + 1)$, and $\Delta C = [\Delta A, \; \Delta b]$. The constraint says $(C + \Delta C) z = 0$ for $z = (x, -1)$. So we look for the nearest matrix to $C$ with a null vector whose last entry is not 0. By @thm:eckart-young the nearest matrix of rank $n$ comes from the last singular triple of $C$.
 
-::: theorem thm:svdc-tls (Solution of total least squares)
+::: theorem thm:svdc-tls (Solution of total least squares) {lean="none: the proof needs the Eckart-Young theorem for the matrix [A, b] and the interlacing of the singular values of A and of [A, b], and Mathlib has neither"}
 Let $C = [A, \; b]$ have the singular values $\sigma_1(C) \ge \dots \ge \sigma_{n + 1}(C)$, and let $v$ be a unit right singular vector of $C$ for $\sigma_{n + 1}(C)$, with the components $v_1, \dots, v_{n + 1}$. If
 $$ \sigma_n(A) > \sigma_{n + 1}(C) , $$ {#eq:svdc-tls-cond}
 then $v_{n + 1} \ne 0$, and the problem @eq:svdc-tls has the unique solution

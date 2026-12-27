@@ -1,0 +1,15 @@
+key: shoup2001
+type: inproceedings
+authors: [Victor Shoup]
+title: "OAEP reconsidered"
+booktitle: "Advances in Cryptology: CRYPTO 2001"
+series: Lecture Notes in Computer Science
+volume: 2139
+publisher: Springer
+year: 2001
+pages: 239-259
+doi: 10.1007/3-540-44647-8_15
+url: https://shoup.net/papers/oaep.pdf
+accessed: 2026-12-27
+open: true
+note: The full version of 18 September 2001 shows a gap in the proof of chosen-ciphertext security of OAEP. Theorems 1 and 2 give an oracle relative to which OAEP with a one-way trapdoor permutation is insecure. Theorem 3 proves the variant OAEP+ secure, and Section 7.2 sketches a proof for RSA-OAEP with exponent 3 by Coppersmith's algorithm.

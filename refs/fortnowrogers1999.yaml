@@ -1,0 +1,12 @@
+key: fortnowrogers1999
+type: article
+authors: [Lance Fortnow, John Rogers]
+title: "Complexity limitations on quantum computation"
+journal: Journal of Computer and System Sciences
+volume: 59
+number: 2
+year: 1999
+pages: 240-252
+doi: 10.1006/jcss.1999.1651
+open: false
+note: BQP is low for PP, and there is an oracle relative to which P = BQP and the polynomial hierarchy is infinite.

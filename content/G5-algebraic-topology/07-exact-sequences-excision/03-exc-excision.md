@@ -79,6 +79,9 @@ since both groups are free on the simplices that lie in $B$ but not in $A$. So $
 A pair $(X, A)$ is a **good pair** if $A$ is a nonempty closed subspace of $X$ and a deformation retract of a closed set $V$ whose interior contains $A$.
 :::
 
+::: lean def:exc-good-pair
+:::
+
 For example, $(D^n, S^{n-1})$ is a good pair, with $V = \{ x : \frac{1}{2} \le |x| \le 1 \}$. A point $x$ with a closed neighbourhood homeomorphic to a closed disc gives a good pair $(X, \{ x \})$.
 
 ::: proposition prop:exc-good-pair-quotient (Good pairs and quotients) {lean="none: the statement uses relative homology, which Mathlib does not have"}

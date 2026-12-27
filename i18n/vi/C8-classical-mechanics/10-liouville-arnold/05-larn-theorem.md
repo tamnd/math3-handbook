@@ -1,7 +1,7 @@
 ---
 title: "Định lý của Liouville và Arnold"
 source: content/C8-classical-mechanics/10-liouville-arnold/05-larn-theorem.md
-source_hash: "8edd2f12"
+source_hash: "93a3e903"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bây giờ ta ghép các phần lại với nhau. Kết quả là **định lý 
 
 ## Định lý
 
-::: theorem thm:larn-liouville-arnold (Định lý Liouville-Arnold)
+::: theorem thm:larn-liouville-arnold (Định lý Liouville-Arnold) {lean="none: math3-lean chứng minh điều này cho không gian pha là một tập mở của một không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Cho $(N, \omega)$ là một đa tạp symplectic có số chiều $2n$, cho $F_1, \dots, F_n$ là các tích phân đầu giao hoán Poisson của $H$, và cho $\mathcal{T}$ là một thành phần chính quy compact của một tập mức $M_f$.
 
 1. $\mathcal{T}$ là một đa tạp con nhúng, nó bất biến dưới dòng của $H$, và nó vi phôi với xuyến $T^n$.

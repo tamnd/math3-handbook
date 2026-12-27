@@ -1,7 +1,7 @@
 ---
 title: "Mặt sóng và tia"
 source: content/C8-classical-mechanics/09-hamilton-jacobi/07-hjac-fronts.md
-source_hash: "00c85aa7"
+source_hash: "70717faf"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Quang học mô tả ánh sáng bằng các tia hoặc bằng các mặt sóng. 
 
 Cho $H = \frac12\lvert p \rvert^2 + U(q)$ là hàm Hamilton của một hệ tự nhiên. Ở đây $\langle v, w \rangle$ là [[riemannian-metric|mêtric Riemann]] mà với nó $\frac12\langle v, v \rangle$ là động năng, được gọi là $g$ trong Chương 3, và $\lvert p \rvert$ là độ dài của một đối vectơ trong mêtric đó. Cho $\operatorname{grad}$ là gradient của nó (@def:tlie-gradient). Khi đó vận tốc ứng với $p = dS$ là $\operatorname{grad}S$.
 
-::: proposition prop:hjac-fronts (Mặt sóng và tia)
+::: proposition prop:hjac-fronts (Mặt sóng và tia) {lean="none: math3-lean chứng minh điều này cho một tập mở của một không gian vectơ, chưa cho tập mở của mọi đa tạp"}
 Cho $S$ là một nghiệm trơn của $\frac12\lvert dS \rvert^2 + U = E$ trên một tập mở $V$ với $U < E$.
 
 1. Mỗi nghiệm của $q' = \operatorname{grad}S(q)$ là một chuyển động có năng lượng $E$, và động lượng của nó là $dS$. Ta gọi các chuyển động này là các tia của $S$.

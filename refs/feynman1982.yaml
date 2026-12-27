@@ -1,0 +1,12 @@
+key: feynman1982
+type: article
+authors: [Richard P. Feynman]
+title: "Simulating physics with computers"
+journal: International Journal of Theoretical Physics
+volume: 21
+number: 6-7
+year: 1982
+pages: 467-488
+doi: 10.1007/BF02650179
+open: false
+note: A talk on the question if a computer can simulate quantum physics.

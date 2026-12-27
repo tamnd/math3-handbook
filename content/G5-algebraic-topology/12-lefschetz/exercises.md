@@ -159,3 +159,6 @@ example : Matrix.det ((1 : Matrix (Fin 2) (Fin 2) ℤ) - !![2, 1; 1, 1]) = -1 :=
   sorry
 ```
 :::
+
+::: lean exr:lef-lean-cat
+:::

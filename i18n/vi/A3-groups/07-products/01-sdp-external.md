@@ -1,7 +1,7 @@
 ---
 title: Tích trực tiếp
 source: content/A3-groups/07-products/01-sdp-external.md
-source_hash: "b5613ba5"
+source_hash: "a3581867"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,6 +68,9 @@ là một đẳng cấu.
 Cho $d = 1$. Ánh xạ $f(k) = (k \bmod m, k \bmod n)$ được định nghĩa tốt trên $\mathbb{Z}/mn$, vì $m$ và $n$ chia hết $mn$. Nó là một đồng cấu, vì phép rút gọn bảo toàn tổng. Hạt nhân của nó là tập các $k$ chia hết cho $m$ và cho $n$, do đó chia hết cho $mn$, vì $\gcd(m, n) = 1$. Vậy hạt nhân là $\{0\}$, và $f$ là đơn ánh. Cả hai nhóm đều có $mn$ phần tử, nên $f$ là song ánh. Khi đó $\mathbb{Z}/m \times \mathbb{Z}/n$ là cyclic, sinh bởi $f(1) = (1, 1)$.
 :::
 
+::: lean thm:sdp-crt
+:::
+
 Tính toàn ánh của $f$ là phần tồn tại của định lý phần dư Trung Hoa: với mỗi $a$ và $b$ có một $k$ với $k \equiv a \pmod m$ và $k \equiv b \pmod n$. Chứng minh ở trên có được điều này bằng cách đếm, từ tính đơn ánh. Bằng quy nạp, nếu $n_1, \dots, n_k$ đôi một nguyên tố cùng nhau, thì
 $$ \mathbb{Z}/n_1 n_2 \cdots n_k \cong \mathbb{Z}/n_1 \times \mathbb{Z}/n_2 \times \dots \times \mathbb{Z}/n_k . $$
 Ví dụ, $\mathbb{Z}/60 \cong \mathbb{Z}/4 \times \mathbb{Z}/3 \times \mathbb{Z}/5$, từ $60 = 2^2 \cdot 3 \cdot 5$. Chương 8 chứng minh rằng mọi nhóm abel hữu hạn là một tích trực tiếp của các nhóm cyclic. Định lý này cho thấy có thể lấy các thừa số có cấp là lũy thừa của số nguyên tố.
@@ -82,6 +85,9 @@ Cho $m, n \geq 2$ với $\gcd(m, n) = 1$. Khi đó $U(mn) \cong U(m) \times U(n)
 
 ::: proof
 Ánh xạ $f$ của @thm:sdp-crt là một song ánh từ $\mathbb{Z}/mn$ tới $\mathbb{Z}/m \times \mathbb{Z}/n$, và $f(kl) = f(k) f(l)$, với tích lấy ở từng vị trí. Một số nguyên $k$ nguyên tố cùng nhau với $mn$ khi và chỉ khi nó nguyên tố cùng nhau với $m$ và với $n$. Vậy $f$ ánh xạ $U(mn)$ lên $U(m) \times U(n)$, và nó là một đẳng cấu nhóm. Đếm số phần tử cho công thức của hàm phi Euler (@def:euler-phi).
+:::
+
+::: lean cor:sdp-units-crt
 :::
 
 ::: example ex:sdp-units (Các nhóm phần tử khả nghịch)

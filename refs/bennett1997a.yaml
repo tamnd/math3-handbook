@@ -1,0 +1,12 @@
+key: bennett1997a
+type: article
+authors: [Charles H. Bennett, Ethan Bernstein, Gilles Brassard, Umesh Vazirani]
+title: "Strengths and weaknesses of quantum computing"
+journal: SIAM Journal on Computing
+volume: 26
+number: 5
+year: 1997
+pages: 1510-1523
+doi: 10.1137/S0097539796300933
+open: false
+note: Relative to a random oracle NP is not solved by quantum machines in time of smaller order than 2^(n/2). The paper also shows that a machine for BQP can be a subroutine.

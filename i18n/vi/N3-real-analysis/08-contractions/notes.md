@@ -1,14 +1,14 @@
 ---
 title: Ghi chú
 source: content/N3-real-analysis/08-contractions/notes.md
-source_hash: "de0d4a2e"
+source_hash: "c258d46c"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Phương pháp của chương này có trước định lý của nó. Carl Gustav Jacob Jacobi đã giải các phương trình chuẩn của phương pháp bình phương tối thiểu bằng phép lặp vào năm 1845. Trước hết ông làm cho đường chéo lớn bằng một phép quay, rồi lần lượt giải mỗi phương trình theo ẩn trên đường chéo của nó [@jacobi1845]. Đây là phép lặp của @sec:cmap-linear. Émile Picard dùng các xấp xỉ liên tiếp vào năm 1890 để chứng minh sự tồn tại nghiệm của phương trình vi phân [@picard1890]. Ernst Lindelöf chỉ ra vào năm 1894 rằng các bước lặp hội tụ trên một đoạn dài hơn đoạn mà Picard đã tìm ra [@lindelof1894]. Ivar Fredholm giải các phương trình tích phân loại hai vào năm 1903, bằng giới hạn của các định thức của các hệ tuyến tính hữu hạn [@fredholm1903].
+Phương pháp của chương này có trước định lý của nó. Carl Gustav Jacob Jacobi đã giải các phương trình chuẩn của phương pháp bình phương tối thiểu bằng phép lặp vào năm 1845. Trước hết ông làm cho đường chéo lớn bằng một phép quay, rồi lần lượt giải mỗi phương trình theo ẩn trên đường chéo của nó [@jacobi1845]. Đây là phép lặp của @sec:cmap-linear. Émile Picard dùng các xấp xỉ liên tiếp vào năm 1890 để chứng minh sự tồn tại nghiệm của phương trình vi phân [@picard1890]. Ernst Lindelöf chỉ ra vào năm 1894 rằng các bước lặp hội tụ trên một đoạn dài hơn đoạn mà Picard đã tìm ra [@lindelof1894]. Ivar Fredholm giải các phương trình tích phân loại hai vào năm 1903, bằng các chuỗi định thức [@fredholm1903].
 
 Stefan Banach phát biểu nguyên lý ánh xạ co trong luận án năm 1922 của ông, như Định lý 6, cho các không gian định chuẩn đầy đủ, và áp dụng nó cho các phương trình tích phân [@banach1922]. Chứng minh chỉ cần mêtric, và vào năm 1930 Renato Caccioppoli đã tìm ra dạng cho các không gian mêtric đầy đủ, độc lập với Banach [@caccioppoli1930]. Nhiều tác giả gọi kết quả này là định lý Banach-Caccioppoli. Jacek Jachymski, Izabela Jóźwik và Małgorzata Terepeta kể lại câu chuyện này trong bài tổng quan của họ nhân dịp một trăm năm của định lý [@jachymski2024]. Adam Bielecki đưa ra chuẩn có trọng của @def:cmap-weighted-norm vào năm 1956. Chuẩn đó làm cho toán tử Picard thành một ánh xạ co trên toàn bộ đoạn [@bielecki1956]. Thomas Grönwall chứng minh bất đẳng thức của ông trong @sec:cmap-parameters vào năm 1919 [@gronwall1919].
 

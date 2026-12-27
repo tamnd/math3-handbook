@@ -1,3 +1,5 @@
 # The labels of figs/P7/p7-unbi-silent-second.py in Vietnamese.
 '(a)~share of silent seconds': '(a)~tỉ lệ các giây im lặng'
 '(b)~two functions of the sum': '(b)~hai hàm của tổng'
+alt:
+  p7-unbi-silent-second: "(a) Các cột thẳng đứng tại các tỉ lệ 0, 0.1 và 0.2. Cột tại 0 có độ cao 0.758, cột tại 0.1 có độ cao 0.21, và cột tại 0.2 rất ngắn. Một đường thẳng đứng nét đứt ở 0.0273. (b) Hai dãy chấm, mỗi dãy có một đỉnh và một đuôi dài về bên phải. Các chấm đen của 0.9 lũy thừa S có đỉnh ở 0.0225, bên trái đường nét đứt ở 0.0273. Các chấm rỗng màu xám có đỉnh trên đường này và nằm xa hơn về bên phải."

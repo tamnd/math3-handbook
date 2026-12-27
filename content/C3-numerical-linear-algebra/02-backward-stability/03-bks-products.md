@@ -8,7 +8,7 @@ Every algorithm of this volume is built from inner products. Elimination updates
 
 A2 proved the bound for an inner product summed from left to right (@prop:nla-dot). The order of the sum matters for the constants, and the proof below follows each term.
 
-::: proposition prop:bks-dot-order (Inner products in any order)
+::: proposition prop:bks-dot-order (Inner products in any order) {lean="none: the order of the additions is a binary tree that the text leaves informal, and the rounding model is an assumption about the hardware, as in A2"}
 Let $x, y \in \mathbb{R}^n$ hold numbers of $F$ with $nu < 1$, and let $\hat{s}$ be $s = x^{\mathsf T} y$ computed under the standard model with the products added in any order. Then
 $$ \hat{s} = \sum_{i = 1}^{n} x_i y_i (1 + \theta^{(i)}) , \qquad \lvert \theta^{(i)} \rvert \le \gamma_{1 + a_i} , $$ {#eq:bks-dot-order}
 where $a_i$ is the number of additions that the term $x_i y_i$ passes through. So $\lvert \hat{s} - s \rvert \le \gamma_n \lvert x \rvert^{\mathsf T} \lvert y \rvert$ in every order, and $\lvert \hat{s} - s \rvert \le \gamma_{\lceil \log_2 n \rceil + 1} \lvert x \rvert^{\mathsf T} \lvert y \rvert$ when the sum goes by pairs.

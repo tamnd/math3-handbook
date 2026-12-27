@@ -97,3 +97,6 @@ example (F : Type*) [Field F] [CharZero F] (p : Polynomial F) (d : ℕ) :
   sorry
 ```
 :::
+
+::: lean exr:hsam-lean
+:::

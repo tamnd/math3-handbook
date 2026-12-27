@@ -39,6 +39,9 @@ Three more consequences follow at once. First, two Delta complexes with homeomor
 Let $X$ be a space whose homology groups are finitely generated. The **Betti number of a space** $X$ in degree $n$ is the rank $b_n(X)$ of $H_n(X)$ (@def:fab-rank). The invariant factors of the torsion subgroup of $H_n(X)$ are its torsion coefficients.
 :::
 
+::: lean def:shom-betti
+:::
+
 By @thm:fab-structure, $H_n(X) \cong \mathbb{Z}^{b_n(X)} \oplus \mathbb{Z}/d_1 \oplus \cdots \oplus \mathbb{Z}/d_k$, with the torsion coefficients $d_1 \mid d_2 \mid \cdots \mid d_k$ larger than $1$. These numbers determine the group. The Betti number $b_n$ is also the dimension of the vector space $H_n(X) \otimes \mathbb{Q}$, and @thm:shom-snf-homology gives $b_n = c_n - r_n - r_{n+1}$ for a finite complex.
 
 ::: proposition prop:shom-euler (The Euler characteristic) {lean="none: this library has not stated it yet"}

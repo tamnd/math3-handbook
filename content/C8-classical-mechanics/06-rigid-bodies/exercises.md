@@ -69,6 +69,9 @@ example (R A : Matrix (Fin 3) (Fin 3) ℝ)
 ```
 :::
 
+::: lean exr:rigb-lean
+:::
+
 ::: exercise exr:rigb-torque {level=3}
 Let forces $\mathbf{F}_i$ act on a rigid body with a fixed point and ideal constraints. Prove @eq:rigb-torque from @thm:lagm-dalembert. Derive Euler's equations of the free body again from the result.
 :::
