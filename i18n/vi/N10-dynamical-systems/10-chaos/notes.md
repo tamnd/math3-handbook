@@ -16,7 +16,7 @@ Oseledets [@oseledets1968] chứng minh định lý ergodic nhân tính, định
 
 ## Đi tiếp đến đâu
 
-Chương 9 dựng móng ngựa và các tập hyperbolic, trên đó tính bám đuổi và entropy dương được chứng minh trong trường hợp tổng quát. Chương 11 biến các trung bình của @eq:chao-mean-log thành các trung bình Birkhoff và hỏi khi nào chúng hội tụ. Chương 13 gặp lại hỗn loạn trên các tập Julia của các đa thức. N16, Chương 8 định nghĩa entropy của một độ đo và chứng minh nguyên lý biến phân, nguyên lý liên hệ nó với @def:chao-entropy. Định lý Oseledets thuộc về quyển dự kiến N42 Lý thuyết ergodic trơn và tính cứng.
+Chương 9 dựng móng ngựa và các tập hyperbolic, trên đó tính bám đuổi và entropy dương được chứng minh trong trường hợp tổng quát. Chương 11 biến các trung bình của @eq:chao-mean-log thành các trung bình Birkhoff và hỏi khi nào chúng hội tụ. Chương 13 gặp lại hỗn loạn trên các tập Julia của các đa thức. N16, Chương 8 định nghĩa entropy của một độ đo và chứng minh nguyên lý biến phân, liên hệ entropy này với @def:chao-entropy. Định lý Oseledets thuộc về quyển dự kiến N42 Lý thuyết ergodic trơn và tính cứng.
 
 ## Sách khác
 
