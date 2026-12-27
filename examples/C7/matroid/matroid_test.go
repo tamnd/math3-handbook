@@ -67,7 +67,7 @@ func TestOpening(t *testing.T) {
 		}
 		return s
 	}
-	t.Log(name(first), name(second), word(starts), word(ends))
+	t.Error(name(first), name(second), word(starts), word(ends))
 
 	g, color = Repainted()
 	c = Colors(color)
@@ -76,14 +76,14 @@ func TestOpening(t *testing.T) {
 	same(t, "S", word(S), "abceh")
 	same(t, "ranks", []int{Rank(g, S), Rank(c, Without(9, S)), g.Components(S)}, "[3 1 3]")
 	same(t, "largest", largest(9, both(g, c)), 4)
-	t.Log(rounds)
+	t.Error(rounds)
 }
 
 func TestShortcut(t *testing.T) {
 	g, color := Shortcut()
 	c := Colors(color)
 	first, second, starts, ends := ExchangeGraph(g, c, []int{1, 3})
-	t.Log(first, second, starts, ends)
+	t.Error(first, second, starts, ends)
 	same(t, "starts", starts, "[0]")
 	same(t, "ends", ends, "[4]")
 	same(t, "long path", both(g, c)([]int{0, 2, 4}), false)
@@ -98,7 +98,7 @@ func TestShortcut(t *testing.T) {
 func TestSmall(t *testing.T) {
 	g := graph(3, [2]int{1, 2}, [2]int{1, 2}, [2]int{2, 3}, [2]int{1, 3})
 	for S := range bruteforce.Subsets(4, func([]int) bool { return true }) {
-		t.Log(word(S), Rank(g, S))
+		t.Error(word(S), Rank(g, S))
 	}
 	same(t, "circuits", words(Circuits(g)), "[ab acd bcd]")
 	ring := graph(5, [2]int{1, 2}, [2]int{2, 3}, [2]int{3, 4}, [2]int{4, 5}, [2]int{5, 1})
@@ -173,7 +173,7 @@ func TestIntersection(t *testing.T) {
 
 func TestUnion(t *testing.T) {
 	trees, _ := Trees(Complete(4), 2)
-	t.Log("K4", trees)
+	t.Error("K4", trees)
 	same(t, "K4 has two trees", len(trees), 2)
 	none, classes := Trees(Complete(4), 3)
 	same(t, "K4 has no three trees", len(none), 0)
@@ -184,7 +184,7 @@ func TestUnion(t *testing.T) {
 	same(t, "Petersen, edges and classes", []int{Between(p, classes), len(classes)}, "[15 10]")
 	forests := Forests(p)
 	same(t, "Petersen has two forests", len(forests), 2)
-	t.Log("Petersen", p.Edges, forests)
+	t.Error("Petersen", p.Edges, forests)
 	same(t, "K7", len(Forests(Complete(7))), 4)
 	for n := 2; n < 8; n++ {
 		same(t, "complete graph", len(Forests(Complete(n))), (n+1)/2)
@@ -269,7 +269,7 @@ func TestWeights(t *testing.T) {
 		same(t, "heaviest base", fmt.Sprint(best, " ", sets), x.want)
 	}
 	for _, s := range Heaviest(g, c, w) {
-		t.Log(word(s.I), Weight(w, s.I), s.W1, s.W2)
+		t.Error(word(s.I), Weight(w, s.I), s.W1, s.W2)
 	}
 	rng := rand.New(rand.NewPCG(8, 4))
 	for range 150 {
@@ -295,9 +295,9 @@ func TestWeights(t *testing.T) {
 
 func TestTables(t *testing.T) {
 	for _, x := range [][2]int{{10, 20}, {20, 40}, {40, 80}, {20, 80}, {20, 160}} {
-		t.Logf("%+v", Measure(x[0], x[1], 20, 5))
+		t.Errorf("%+v", Measure(x[0], x[1], 20, 5))
 	}
 	for _, m := range []int{15, 20, 25, 30, 40} {
-		t.Logf("%+v", Try(10, m, 1000, 6))
+		t.Errorf("%+v", Try(10, m, 1000, 6))
 	}
 }
