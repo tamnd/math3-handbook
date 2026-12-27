@@ -7,7 +7,7 @@ How do we show that $\mathsf{RCA}_0$ does *not* prove some theorem? We give a mo
 ## Families of sets
 
 ::: definition def:soar-omega-model (ω-models) {lean="none: planned for the Lean module of this chapter, and not yet done"}
-An **ω-model** is a nonempty family $\mathcal{S}$ of subsets of $\mathbb{N}$. A sentence of $\mathcal{L}_2$ is true in $\mathcal{S}$ if it is true in the structure $(\mathbb{N}, \mathcal{S})$: the number variables run through $\mathbb{N}$ with the usual $S$, $+$, $\cdot$ and $<$, and the set variables run through $\mathcal{S}$.
+An **ω-model** is a nonempty family $\mathcal{S}$ of subsets of $\mathbb{N}$. A sentence of $\mathcal{L}_2$ is true in $\mathcal{S}$ if it is true in the structure $(\mathbb{N}, \mathcal{S})$. There the number variables run through $\mathbb{N}$ with the usual $S$, $+$, $\cdot$ and $<$, and the set variables run through $\mathcal{S}$.
 :::
 
 The letter ω is the old name for the set of the natural numbers. "Model" is said for each family here, and not only if a theory is true in it. We say "an ω-model *of* $T$" if all axioms of $T$ are true.
@@ -41,7 +41,7 @@ A Turing ideal among all sets. A set stands above another one if it can compute 
 
 ## Comprehension is computation
 
-The next lemma translates between formulas and programs. We say that a set $Y \subseteq \mathbb{N}$ is *$\Delta^0_1$ in $X$* if there are a $\Sigma^0_1$ formula $A(n)$ and a $\Pi^0_1$ formula $B(n)$, with numbers and the set $X$ as parameters, that both define $Y$ in $\mathbb{N}$.
+The next lemma translates between formulas and programs. We say that a set $Y \subseteq \mathbb{N}$ is *$\Delta^0_1$ in $X$* if a $\Sigma^0_1$ formula and a $\Pi^0_1$ formula both define $Y$ in $\mathbb{N}$. They may have numbers and the set $X$ as parameters. We call them $A(n)$ and $B(n)$.
 
 ::: lemma lem:soar-delta-computable (Two descriptions of one class) {lean="none: Mathlib does not link the runs of oracle machines with formulas"}
 $Y$ is $\Delta^0_1$ in $X$ if and only if $Y \le_T X$.

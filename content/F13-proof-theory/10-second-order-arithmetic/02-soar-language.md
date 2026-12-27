@@ -59,7 +59,7 @@ The formulas without set variables in the axioms 1 and 2 are the axioms of $\mat
 
 ## The tools of Chapter 8, with sets
 
-In @sec:frag-isigma-one we did a lot of work inside $\mathsf{I}\Sigma_1$: codes of finite sequences, primitive recursive functions, the principle of the least number. *All of it holds in $\mathsf{RCA}_0$ for formulas with set parameters.* The proofs there use three things: the axioms of $\mathsf{Q}$, induction for formulas $\exists \vec{y} \, \theta$, and the rules that move quantifiers. None of them looks inside an atomic formula. So the proofs stay correct, word for word, if $t \in X$ is one more atomic formula. We cite the lemmas of Sections 8.2 and 8.3 in this sense.
+In @sec:frag-isigma-one we did much work inside $\mathsf{I}\Sigma_1$: codes of finite sequences, primitive recursive functions, the principle of the least number. *All of it holds in $\mathsf{RCA}_0$ for formulas with set parameters.* The proofs there use three things: the axioms of $\mathsf{Q}$, induction for formulas $\exists \vec{y} \, \theta$, and the rules that move quantifiers. None of them looks inside an atomic formula. So the proofs stay correct, word for word, if $t \in X$ is one more atomic formula. We cite the lemmas of Sections 8.2 and 8.3 in this sense.
 
 A *function* $f$ is a set of codes of pairs that contains for each $n$ exactly one pair $(n, m)$. We write $f(n) = m$. This formula is bounded, up to the code of the pair. If $B(m)$ is $\Delta^0_1$, then so is "$f(n)$ satisfies $B$", as in @lem:frag-delta-one. Two lemmas save us work later.
 

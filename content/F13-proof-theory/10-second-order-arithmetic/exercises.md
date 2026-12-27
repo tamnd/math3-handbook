@@ -32,7 +32,7 @@ Prove in $\mathsf{RCA}_0$: if $f$ and $g$ are functions, then there is a functio
 :::
 
 ::: exercise exr:soar-intermediate-value {level=2}
-In this exercise and in @exr:soar-maximum a *continuous function* $F$ on $[0, 1]$ is given by a real number $F(a)$ for each rational $a$ in $[0, 1]$, as one function of two arguments, and by a function $\mu$ with
+In this exercise and in @exr:soar-maximum a *continuous function* $F$ on $[0, 1]$ is given by two things. The first is a real number $F(a)$ for each rational $a$ in $[0, 1]$, all together as one function of two arguments. The second is a function $\mu$ with
 
 $$ |a - b| \le 2^{-\mu(k)} \; \rightarrow \; |F(a) - F(b)| \le 2^{-k} . $$ {#eq:soar-modulus}
 
@@ -81,7 +81,7 @@ Prove weak König's lemma from the theorem of Heine and Borel by another cover. 
 Let $F$ be a continuous function on $[0, 1]$, given as in @exr:soar-intermediate-value. We show in $\mathsf{WKL}_0$ that there is an $x$ with $F(y) \le F(x)$ for all $y$.
 
 1. In $\mathsf{RCA}_0$, let $m_k$ be the largest $F(a)$ with $a = i \cdot 2^{-\mu(k)}$. Show that the $m_k$ have a limit $M$ with $|M - m_k| \le 2^{-k}$, and that $F(y) \le M$ for all $y$.
-2. For a real number $z$ let $z_j$ be its fraction number $j$. Let $T$ be the set of all $\sigma$ such that for all $j \le |\sigma|$ with $\mu(j) \le |\sigma|$ the following holds: if $a$ is the left end of $I_\rho$, where $\rho$ consists of the first $\mu(j)$ digits of $\sigma$, then $F(a)_j \ge M_j - 4 \cdot 2^{-j}$. Show that $T$ is an infinite tree.
+2. For a real number $z$ let $z_j$ be its fraction number $j$. Let $a_j$ be the left end of $I_\rho$, where $\rho$ consists of the first $\mu(j)$ digits of $\sigma$. Let $T$ be the set of all $\sigma$ with $F(a_j)_j \ge M_j - 4 \cdot 2^{-j}$ for all $j \le |\sigma|$ with $\mu(j) \le |\sigma|$. Show that $T$ is an infinite tree.
 3. Take a path, and show that its real number $x$ has $F(x) = M$.
 4. Now show, over $\mathsf{RCA}_0$, that the theorem on the maximum implies weak König's lemma. *Hint.* Let $T$ have no path, and let $(a_i, b_i)$ be the cover from the proof of @thm:soar-heine-borel. The function $\sum_i 2^{-i} \max(0, \min(x - a_i, b_i - x))$ is positive everywhere. If $T$ is infinite, it has no smallest value.
 :::

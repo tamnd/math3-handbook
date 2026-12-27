@@ -38,14 +38,14 @@ Take the tree $T$ of @ex:soar-level-five, and suppose that no program after numb
 Now let $e$ start at the digit number 4. Then the levels 0 to 10 of the smaller tree have 1, 2, 4, 2, 4, 4, 4, 2, 2, 2 and 2 nodes, and it goes on with 2. It is infinite. We go on with this smaller tree. On each of its paths the program never halts, and this answers question 3 again.
 :::
 
-Question 2 is the important one. "The tree is finite" is a $\Sigma^0_1$ statement: some level is empty. So the oracle $X'$ answers it.
+Question 2 is the important one. "The tree is finite" is a $\Sigma^0_1$ statement: some level is empty. So the oracle $X'$ answers it. @fig:soar-low-basis shows both answers.
 
 ::: figure fig:soar-low-basis {fig=f13-soar-low-basis width=0.95}
 Two steps of the proof. For the first program the nodes on which it does not halt (dark) end at a finite level. We keep the whole tree. For the second program they go on for ever, and we go on with them only.
 :::
 
 ::: proof {of=thm:soar-low-basis}
-We argue about $\mathbb{N}$, outside the theories. @fig:soar-low-basis shows the plan, which has four steps. For a string $\sigma$ of zeros and ones let $X \oplus \sigma$ be the oracle that answers questions about $2i$ by $X$ and questions about $2i + 1$ by the digit $\sigma(i)$. If a run asks for a digit beyond the end of $\sigma$, we say that it has not halted.
+We argue about $\mathbb{N}$, outside the theories, in four steps. For a string $\sigma$ of zeros and ones let $X \oplus \sigma$ be the oracle that answers questions about $2i$ by $X$ and questions about $2i + 1$ by the digit $\sigma(i)$. If a run asks for a digit beyond the end of $\sigma$, we say that it has not halted.
 
 *Step 1: the trees.* For each oracle program $e$ let
 $$ U_e = \{ \sigma : \text{program } e \text{ with the oracle } X \oplus \sigma \text{ does not halt on } e \text{ within } |\sigma| \text{ steps} \} . $$
