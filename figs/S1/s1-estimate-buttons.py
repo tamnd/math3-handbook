@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 N = 47
@@ -41,7 +43,11 @@ def places():
     return rng.sample(inner, GROUP), rng.sample(outer, N - GROUP)
 
 
-def tikz() -> str:
+ALT = ("A tray with many loose buttons. A dashed ring near the left end holds 10 of them.")
+
+
+@figure("s1-estimate-buttons", alt=ALT)
+def tikz(_canvas) -> str:
     near, far = places()
     pts = near + far
     assert all(norm(p, 0) < 1 for p in near) and all(norm(p, 0) > 1 for p in far)

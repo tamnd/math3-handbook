@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216.48pt" height="94.34pt" viewBox="0 0 216.48 94.34">
-<!-- figure s1-bundle-steps from figs/S1/s1-bundle-steps.py; fig:bundle-steps -->
-<metadata id="m3-figure">{"name": "s1-bundle-steps", "source": "figs/S1/s1-bundle-steps.py", "function": "", "labels": ["fig:bundle-steps"], "sha256": "bc4a655dff63c69acd6036e0b81e0db041b1f985482124696a9d753005fdd153"}</metadata>
+<!-- figure s1-bundle-steps from figs/S1/s1-bundle-steps.py, function tikz; fig:bundle-steps -->
+<metadata id="m3-figure">{"name": "s1-bundle-steps", "source": "figs/S1/s1-bundle-steps.py", "function": "tikz", "labels": ["fig:bundle-steps"], "sha256": "88ccf095448cd083dc057f4e7b7fffb596ada126db3b2a4f5c629841493e9e52", "alt": "Left, (a): ten loose sticks side by side, with the words 10 ones. An arrow leads to the right, (b): the same ten sticks held together by a dark band, with the words 1 ten."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

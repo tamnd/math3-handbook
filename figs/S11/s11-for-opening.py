@@ -5,6 +5,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 K = 0.03            # cm for each degree Celsius
 XC, XF = 0.0, 2.6   # the two scales
 
@@ -17,7 +19,14 @@ def c_of(f):
     return (f - 32) / 1.8
 
 
-def tikz() -> str:
+ALT = ("Two upright scales side by side, C on the left from below 0 to 200, and F on the right from 0 to above "
+       "350. Dashed lines join 0 on the left to 32, ice, on the right, and 100 on the left to 212, boiling water, "
+       "on the right. A third dashed line joins 350, oven, on the right to an open dot with a question mark on the "
+       "left scale.")
+
+
+@figure("s11-for-opening", alt=ALT)
+def tikz(_canvas) -> str:
     out = ""
     lo, hi = -20, 200
     for x in (XC, XF):

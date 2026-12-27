@@ -1,0 +1,9 @@
+title: "Phương pháp Laplace, pha dừng và đường dốc nhất"
+budget: 49
+concepts: [laplace-method, stationary-phase-expansion, complex-saddle-point, steepest-descent-path, steepest-descent-method, uniform-asymptotic-expansion]
+figures: [n23-sdpt-peak, n23-sdpt-laplace, n23-sdpt-fresnel, n23-sdpt-landscape, n23-sdpt-airy-paths, n23-sdpt-airy, n23-sdpt-debye, n23-sdpt-uniform, n23-sdpt-nodes]
+sources: [laplace1774, stokes1883, thomson1887, debye1909, siegel1932, chesterfriedmanursell1957, olver1974, wong2001, debruijn1958, watson1922, olver2026, mathlib2026]
+source: content/N23-special-functions-asymptotics-approximation/06-steepest-descent/chapter.yaml
+source_hash: "100dc153"
+translator: agent
+reviewed_by: ""

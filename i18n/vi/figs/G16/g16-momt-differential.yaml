@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-momt-differential.py in Vietnamese.
+'(a)~in $M$': '(a)~trong $M$'
+'(b)~in $\mathfrak{g}^*$': '(b)~trong $\mathfrak{g}^*$'
+alt:
+  g16-momt-differential: "Hai khung. Bên trái là một mặt trụ thẳng đứng được tô nền. Một đường tròn màu xanh lam có mũi tên chạy quanh nó ở nửa chiều cao, qua một chấm x ở mặt trước của nó, và một mũi tên màu cam v chỉ từ x ra ngoài mặt trụ. Bên phải là một đường thẳng đứng có các dấu 0 và mu(x), và một mũi tên màu cam đi lên từ mu(x), có nhãn d mu x (v)."

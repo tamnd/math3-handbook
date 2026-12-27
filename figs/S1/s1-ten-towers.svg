@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.66pt" height="155.21pt" viewBox="0 0 288.66 155.21">
-<!-- figure s1-ten-towers from figs/S1/s1-ten-towers.py; fig:ten-towers -->
-<metadata id="m3-figure">{"name": "s1-ten-towers", "source": "figs/S1/s1-ten-towers.py", "function": "", "labels": ["fig:ten-towers"], "sha256": "5eec77196cd94eed65fa229d102caa76012c22f16b789551a21305df0a2461ca"}</metadata>
+<!-- figure s1-ten-towers from figs/S1/s1-ten-towers.py, function tikz; fig:ten-towers -->
+<metadata id="m3-figure">{"name": "s1-ten-towers", "source": "figs/S1/s1-ten-towers.py", "function": "tikz", "labels": ["fig:ten-towers"], "sha256": "acf83f7ea9a2c3d0fb82eaac9e17c16d4205b64d8588c0f9030085126fd3cdb6", "alt": "Eleven towers of 10 cubes each, dark cubes below and light cubes above. From left to right the number of dark cubes, written under the tower, goes down from 10 to 0, and the number of light cubes, written above it, goes up from 0 to 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

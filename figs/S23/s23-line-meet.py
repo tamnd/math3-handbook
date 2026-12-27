@@ -5,6 +5,8 @@ script solves the two equations 1 + 2t = 7 - s and 1 + t = 1 + s by Cramer's rul
 on both lines.
 """
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -44,7 +46,13 @@ B, E = (7.0, 1.0), (-1.0, 1.0)
 S = 0.72
 
 
-def tikz() -> str:
+ALT = ("Axes with two lines that cross at the marked point (5, 3). The rising line l1 has the points t equals 0 at "
+       "(1, 1) and t equals 1 at (3, 2). The falling line l2 has the points s equals 0 at (7, 1) and s equals 1 at "
+       "(6, 2).")
+
+
+@figure("s23-line-meet", alt=ALT)
+def tikz(_canvas) -> str:
     # a + t d = b + s e  <=>  t d - s e = b - a
     r = (B[0] - A[0], B[1] - A[1])
     det = D[0] * (-E[1]) - D[1] * (-E[0])

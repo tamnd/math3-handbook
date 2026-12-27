@@ -9,6 +9,8 @@ and that the graph changes sign exactly once on the sampled interval.
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -144,7 +146,14 @@ SHIFT = 5.6
 YS = 0.5  # vertical scale of the graph in (a)
 
 
-def tikz() -> str:
+ALT = ("Left, (a), one real root: the graph of y equals x cubed minus x plus 1 crosses the x axis once, at minus "
+       "1.32, and stays above the axis after that. Right, (b), three complex roots: minus 1.32 on the real axis, "
+       "and 0.66 plus 0.56 i and 0.66 minus 0.56 i, one above and one below the axis, with a dashed circle about "
+       "the origin.")
+
+
+@figure("s23-fta-opening", alt=ALT)
+def tikz(_canvas) -> str:
     cs = [1, 0, -1, 1]
     rs = sorted(proots(cs), key=lambda z: (z.real, z.imag))
     real = [z for z in rs if abs(z.imag) < 1e-9]

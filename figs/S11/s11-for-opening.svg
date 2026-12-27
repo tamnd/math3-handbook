@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208.35pt" height="213.92pt" viewBox="0 0 208.35 213.92">
-<!-- figure s11-for-opening from figs/S11/s11-for-opening.py; fig:for-opening -->
-<metadata id="m3-figure">{"name": "s11-for-opening", "source": "figs/S11/s11-for-opening.py", "function": "", "labels": ["fig:for-opening"], "sha256": "e11f2d70bf60df8a021e74a06a94aadbb470b586686242c54978e05e3654f74c"}</metadata>
+<!-- figure s11-for-opening from figs/S11/s11-for-opening.py, function tikz; fig:for-opening -->
+<metadata id="m3-figure">{"name": "s11-for-opening", "source": "figs/S11/s11-for-opening.py", "function": "tikz", "labels": ["fig:for-opening"], "sha256": "993da39e6c84412b2307d5b407544dbee655f21961e5cd48f59256365a774e22", "alt": "Two upright scales side by side, C on the left from below 0 to 200, and F on the right from 0 to above 350. Dashed lines join 0 on the left to 32, ice, on the right, and 100 on the left to 212, boiling water, on the right. A third dashed line joins 350, oven, on the right to an open dot with a question mark on the left scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

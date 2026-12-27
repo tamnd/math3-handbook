@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="259.9pt" height="64.47pt" viewBox="0 0 259.9 64.47">
-<!-- figure s1-domino-turn from figs/S1/s1-domino-turn.py; fig:domino-turn -->
-<metadata id="m3-figure">{"name": "s1-domino-turn", "source": "figs/S1/s1-domino-turn.py", "function": "", "labels": ["fig:domino-turn"], "sha256": "8d36cd7cad260a0e3712f3d171559da0d8c5708d218a9f6668ca3e87d77cfc3d"}</metadata>
+<!-- figure s1-domino-turn from figs/S1/s1-domino-turn.py, function tikz; fig:domino-turn -->
+<metadata id="m3-figure">{"name": "s1-domino-turn", "source": "figs/S1/s1-domino-turn.py", "function": "tikz", "labels": ["fig:domino-turn"], "sha256": "658bcde052013234ff8735086dbffc2f99de7e6d810e6a462267680fd9388f81", "alt": "A domino with 2 pips on the left half and 5 on the right half, and under it 2 plus 5 equals 7. An arrow leads to the domino turned round, with 5 pips on the left and 2 on the right, and under it 5 plus 2 equals 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

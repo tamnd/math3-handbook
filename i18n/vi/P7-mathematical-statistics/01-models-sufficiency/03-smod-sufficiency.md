@@ -1,7 +1,7 @@
 ---
 title: "Thống kê đủ"
 source: content/P7-mathematical-statistics/01-models-sufficiency/03-smod-sufficiency.md
-source_hash: "2859b9d8"
+source_hash: "717cf667"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ $$ P_\theta(B) = \int \kappa(t, B) \, g_\theta(t) \, P^{*T}(dt) = \int_B g_\thet
 với mọi tập đo được $B$. Đó là @eq:smod-star.
 
 Ngược lại, cho @eq:smod-star đúng. Theo @lem:smod-regular-vector, $X$ có một phân phối có điều kiện chính quy $\kappa$ khi biết $T$ dưới $P^*$. Đây là chỗ duy nhất mà chứng minh cần một tập con Borel của $\mathbb{R}^m$. Với tập đo được $C \subseteq \mathcal{T}$, @eq:smod-star cho $P_\theta(T \in C) = \int_C g_\theta \, dP^{*T}$, nên $g_\theta$ là một mật độ của $P_\theta^T$ đối với $P^{*T}$. Lại theo @thm:cexp-disintegration
-$$ P_\theta(X \in B, \, T \in C) = \int \mathbf{1}_B(X) \mathbf{1}_C(T) \, g_\theta(T) \, dP^* = \int_C \kappa(t, B) \, g_\theta(t) \, P^{*T}(dt) = \int_C \kappa(t, B) \, P_\theta^T(dt) . $$
+$$ \begin{aligned} P_\theta(X \in B, \, T \in C) &= \int \mathbf{1}_B(X) \mathbf{1}_C(T) \, g_\theta(T) \, dP^* \\ &= \int_C \kappa(t, B) \, g_\theta(t) \, P^{*T}(dt) = \int_C \kappa(t, B) \, P_\theta^T(dt) . \end{aligned} $$
 Hạch $\kappa$ đã được chọn dưới $P^*$ trước khi có $\theta$ nào, nên nó dùng được cho mọi $\theta$.
 :::
 

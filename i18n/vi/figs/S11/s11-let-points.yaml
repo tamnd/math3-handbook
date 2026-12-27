@@ -1,0 +1,3 @@
+# The words of figs/S11/s11-let-points.py in Vietnamese.
+alt:
+  s11-let-points: 'Bảy chấm trên lưới ô vuông có n theo chiều sang phải và 3n cộng 1 theo chiều đi lên. Chúng nằm phía trên n từ 0 đến 6 ở các độ cao 1, 4, 7, 10, 13, 16 và 19, trên cùng một đường thẳng nét đứt. Một bậc nhỏ giữa các chấm của 4 và 5 ghi 1 sang phải và 3 đi lên.'

@@ -1,0 +1,12 @@
+key: athreya1987
+type: article
+authors: [K. B. Athreya]
+title: Bootstrap of the Mean in the Infinite Variance Case
+journal: The Annals of Statistics
+volume: 15
+number: 2
+year: 1987
+pages: 724-731
+doi: 10.1214/aos/1176350371
+open: true
+note: The bootstrap of a mean without a finite variance.

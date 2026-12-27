@@ -1,2 +1,4 @@
 # The labels of figs/S1/s1-eggs-opening.py in Vietnamese.
 'Ben': 'Ben'
+alt:
+  s1-eggs-opening: 'Một hộp trứng có hai hàng, mỗi hàng năm chỗ. Cả 5 chỗ của hàng trên và chỗ đầu tiên của hàng dưới đều có trứng. Ben đứng bên cạnh hộp với một dấu hỏi.'

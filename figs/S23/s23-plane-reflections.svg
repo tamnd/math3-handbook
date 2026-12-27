@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="221.39pt" height="146.12pt" viewBox="0 0 221.39 146.12">
-<!-- figure s23-plane-reflections from figs/S23/s23-plane-reflections.py; fig:plane-reflections -->
-<metadata id="m3-figure">{"name": "s23-plane-reflections", "source": "figs/S23/s23-plane-reflections.py", "function": "", "labels": ["fig:plane-reflections"], "sha256": "c89a44ca29907b08a809e19dd948743189cd614ab2cddd20c946ea3f38c802e2"}</metadata>
+<!-- figure s23-plane-reflections from figs/S23/s23-plane-reflections.py, function tikz; fig:plane-reflections -->
+<metadata id="m3-figure">{"name": "s23-plane-reflections", "source": "figs/S23/s23-plane-reflections.py", "function": "tikz", "labels": ["fig:plane-reflections"], "sha256": "9b7efe3bb2e159dd895c5a568172dc7955580b455bec22ce7d1433292194eace", "alt": "Four arrows from 0 to the corners of a dashed rectangle in the complex plane: z equals 3 plus 2i at the upper right, z bar equals 3 minus 2i at the lower right, minus z bar equals minus 3 plus 2i at the upper left, and minus z equals minus 3 minus 2i at the lower left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -8,13 +8,21 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 A, B = 2, 5
 S = 1.4
 
 
-def tikz() -> str:
+ALT = ("A domino with 2 pips on the left half and 5 on the right half, and under it 2 plus 5 equals 7. An arrow "
+       "leads to the domino turned round, with 5 pips on the left and 2 on the right, and under it 5 plus 2 equals "
+       "7.")
+
+
+@figure("s1-domino-turn", alt=ALT)
+def tikz(_canvas) -> str:
     assert A + B == B + A
     o = domino(1.4, 0.0, A, B, S) + domino(7.6, 0.0, B, A, S)
     o += arrow(3.3, 0.3, 5.7, 0.3, "accent", "1.2pt", 30)

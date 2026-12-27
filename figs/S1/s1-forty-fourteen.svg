@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256.93pt" height="93.46pt" viewBox="0 0 256.93 93.46">
-<!-- figure s1-forty-fourteen from figs/S1/s1-forty-fourteen.py; fig:forty-fourteen -->
-<metadata id="m3-figure">{"name": "s1-forty-fourteen", "source": "figs/S1/s1-forty-fourteen.py", "function": "", "labels": ["fig:forty-fourteen"], "sha256": "f29c640ee2a79d17fb16facd495c48343c2f9723eb877160d54451bc24711542"}</metadata>
+<!-- figure s1-forty-fourteen from figs/S1/s1-forty-fourteen.py, function tikz; fig:forty-fourteen -->
+<metadata id="m3-figure">{"name": "s1-forty-fourteen", "source": "figs/S1/s1-forty-fourteen.py", "function": "tikz", "labels": ["fig:forty-fourteen"], "sha256": "ce641f70ecdf4ab1f895ccdd69893d2d6f8c4c7dd2acd6db428aa2d866c95732", "alt": "Left, (a): one bundle of ten sticks and 4 loose sticks, with the number 14. Right, (b): four bundles of ten sticks and no loose sticks, with the number 40."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.49pt" height="183.14pt" viewBox="0 0 342.49 183.14">
-<!-- figure s23-cx-cubic-line from figs/S23/s23-cx-cubic-line.py; fig:cx-cubic-line -->
-<metadata id="m3-figure">{"name": "s23-cx-cubic-line", "source": "figs/S23/s23-cx-cubic-line.py", "function": "", "labels": ["fig:cx-cubic-line"], "sha256": "c4e5641b31f751d55851e2b5c4afaf9090106176280da9cc6a2491aa4c803d60"}</metadata>
+<!-- figure s23-cx-cubic-line from figs/S23/s23-cx-cubic-line.py, function tikz; fig:cx-cubic-line -->
+<metadata id="m3-figure">{"name": "s23-cx-cubic-line", "source": "figs/S23/s23-cx-cubic-line.py", "function": "tikz", "labels": ["fig:cx-cubic-line"], "sha256": "5af021781ffc9cd62d477febaa82b418521b663a5db16a0d35e3545c64fe0a9d", "alt": "Two graphs with the curve y equals x cubed and a line. Left, (a), x cubed equals 6x plus 9: the line y equals 6x plus 9 meets the curve at one point, at x equal to 3. Right, (b), x cubed equals 15x plus 4: the line y equals 15x plus 4 meets the curve at three points, one of them at x equal to 4, the other two at negative x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

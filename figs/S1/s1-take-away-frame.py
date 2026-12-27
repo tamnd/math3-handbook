@@ -8,13 +8,20 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 N, K = 7, 2
 CELL = 1.25
 
 
-def tikz() -> str:
+ALT = ("A ten frame with 5 counters in the top row and 2 crossed out counters in the bottom row. Under it stands 7 "
+       "minus 2 equals 5.")
+
+
+@figure("s1-take-away-frame", alt=ALT)
+def tikz(_canvas) -> str:
     o = take_away_frame(0.0, 0.0, N, K, CELL)
     o += text(2.5 * CELL, -0.6, f"${N} - {K} = {N - K}$", "\\Large")
     return scaled(o, SCALE)

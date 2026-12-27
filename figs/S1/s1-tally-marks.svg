@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352pt" height="106.85pt" viewBox="0 0 352 106.85">
-<!-- figure s1-tally-marks from figs/S1/s1-tally-marks.py; fig:tally-marks -->
-<metadata id="m3-figure">{"name": "s1-tally-marks", "source": "figs/S1/s1-tally-marks.py", "function": "", "labels": ["fig:tally-marks"], "sha256": "8a0ab801b48539bc6547dc22bb6ba1e784f462ce15a9b12b6b61f47f7bf71231"}</metadata>
+<!-- figure s1-tally-marks from figs/S1/s1-tally-marks.py, function tikz; fig:tally-marks -->
+<metadata id="m3-figure">{"name": "s1-tally-marks", "source": "figs/S1/s1-tally-marks.py", "function": "tikz", "labels": ["fig:tally-marks"], "sha256": "fbb6c19bb0063220bbbcb93d64f0f2ee3fc3fdf2b9c304af71ada3af9fd7c5cb", "alt": "Tally marks for the numbers from 1 to 10. For 1 to 4 there are 1 to 4 upright marks. For 5 a slanted mark goes across four upright marks. For 6 to 9 there are 1 to 4 more upright marks beside such a group, and for 10 there are two groups."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

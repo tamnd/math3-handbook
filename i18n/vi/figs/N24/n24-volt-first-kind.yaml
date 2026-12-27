@@ -1,0 +1,6 @@
+# The labels of figs/N24/n24-volt-first-kind.py in Vietnamese.
+'(a)~the data $f$': '(a)~dữ kiện $f$'
+'(b)~$u = f''$ for $k = 1$': '(b)~$u = f''$ với $k = 1$'
+'(c)~$u = f''''$ for $k = t - s$': '(c)~$u = f''''$ với $k = t - s$'
+alt:
+  n24-volt-first-kind: "Ba hình với thời gian từ 0 đến 1. Bên trái: dữ kiện f, một parabol từ 0 đến một phần hai với một gợn sóng khó nhìn thấy. Ở giữa: nghiệm ứng với nhân 1, một đường thẳng từ 0 đến 1 với một gợn sóng nhỏ có độ cao 0.1. Bên phải: nghiệm ứng với nhân t trừ s, một sóng cosin giữa âm 1 và 3 với khoảng ba chu kỳ."

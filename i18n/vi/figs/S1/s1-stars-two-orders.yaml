@@ -1,3 +1,5 @@
 # The labels of figs/S1/s1-stars-two-orders.py in Vietnamese.
 '(a) first count': '(a) lần đếm thứ nhất'
 '(b) second count': '(b) lần đếm thứ hai'
+alt:
+  s1-stars-two-orders: 'Cùng 6 ngôi sao được vẽ hai lần, bên cạnh có các số từ 1 đến 6 và một đường nét đứt đi từ mỗi số đến số tiếp theo. Bên trái, (a), lần đếm thứ nhất: đường đi bắt đầu ở ngôi sao bên trái ở giữa và kết thúc ở ngôi sao trên cùng bên trái. Bên phải, (b), lần đếm thứ hai: đường đi bắt đầu ở ngôi sao trên cùng bên phải, và một ngôi sao khác được số 6.'

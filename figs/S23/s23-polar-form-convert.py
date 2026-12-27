@@ -7,6 +7,8 @@ Method: r = hypot(a, b); the script checks the polar form against z and the refe
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -96,7 +98,14 @@ def polar(r, t):
 S = 1.0
 
 
-def tikz() -> str:
+ALT = ("An arrow of length r equals 2 from 0 to z equals minus the square root of 3 plus i, on a dashed half "
+       "circle of radius 2. The angle from the positive real axis to the arrow is 5 pi over 6. Between the arrow "
+       "and the negative real axis lies a tinted right triangle with the sides square root of 3 and 1 and the "
+       "angle pi over 6 at 0.")
+
+
+@figure("s23-polar-form-convert", alt=ALT)
+def tikz(_canvas) -> str:
     a, b = -math.sqrt(3), 1.0
     z = complex(a, b)
     r, t = abs(z), cmath.phase(z)
