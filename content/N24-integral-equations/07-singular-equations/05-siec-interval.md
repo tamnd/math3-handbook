@@ -115,6 +115,8 @@ $$ \int_{-1}^1 \bigg( \sqrt{\frac{1 - t}{1 + t}} + \sqrt{\frac{1 + t}{1 - t}} \b
 If it is 0, put $v = \frac{f}{\sqrt{1 - t^2}} \in \mathcal{L}$. From $\frac{1 + t}{t - x} = \frac{1 + x}{t - x} + 1$ and $\int v = 0$ we get $Tu = T((1 + t)v) = (1 + x) \, Tv$, and @eq:siec-bounded-right becomes the formula in part 4.
 :::
 
+Some right sides have a jump, as for a wing with a flap (@exr:siec-flap). For the end 1 the proof needs the Hölder condition only near this end. Let $f \in \mathcal{L}$ satisfy a Hölder condition on $[1 - \varepsilon, 1]$. Write $f = f_1 + f_2$, where $f_1$ is Hölder on $[-1, 1]$ and $f_2 = 0$ near 1. For $f_2$ the function $u$ is 0 near 1. So $Tu$ is bounded near 1, and the first term in @eq:siec-split-end tends to 0. Hence exactly one solution is bounded near 1, and its integral is again $-\int_{-1}^1 \sqrt{\frac{1 + t}{1 - t}} \, f(t) \, dt$.
+
 The four kinds of behavior at the ends can be seen in @fig:siec-ends.
 
 ::: figure fig:siec-ends {fig=n24-siec-ends width=0.95}
@@ -168,7 +170,7 @@ There is no linear system to solve. For a polynomial $f$ of degree less than $n$
 | 8 | $3.5 \cdot 10^{-7}$ | $2.5 \cdot 10^{-7}$ |
 | 10 | $9.4 \cdot 10^{-10}$ | $1.8 \cdot 10^{-10}$ |
 
-Two more coefficients give two more digits or more. The singular factor $\frac{1}{\sqrt{1 - x^2}}$ is a part of the formula, and the polynomials approximate only the smooth numerator.
+Two more coefficients give about two more digits. The singular factor $\frac{1}{\sqrt{1 - x^2}}$ is a part of the formula, and the polynomials approximate only the smooth numerator.
 
 ::: check chk:siec-interval
 1. Find all solutions of $T\varphi = U_3$ in $\mathcal{L}$.

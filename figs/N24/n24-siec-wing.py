@@ -102,4 +102,4 @@ def wing(left, right):
                    color="series2", width=1.0, arrow="->")
     right.label((x + r * math.cos(0.9), r * math.sin(0.9)), r"\gamma", pos="right", color="series2", gap=3)
     right.label((-1, 0), "-1", pos="below", size="footnotesize", gap=12)
-    right.label((1, 0), "1", pos="below", size="footnotesize", gap=5)
+    right.label((1, 0), "1", pos="below", size="footnotesize", gap=12)

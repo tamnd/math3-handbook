@@ -48,7 +48,7 @@ The formula @eq:siec-constant-solution gives the same: $\frac13 \big( 2\tau^2 + 
 :::
 
 ::: example ex:siec-two-signs (Real and imaginary coefficients)
-For $a = 1$ and $b = i$ we have $a^2 - b^2 = 2$, so $\varphi + iS\varphi = f$ has the solution $\varphi = \frac12 (f - iSf)$. If $a$ is real and $b \ne 0$ is purely imaginary, then $a^2 - b^2 = a^2 + |b|^2 > 0$, and the equation is always uniquely solvable. This is the case for the equation $a\varphi(x) + \frac{c}{\pi} \operatorname{PV} \int \frac{\varphi(t)}{t - x} \, dt = f(x)$ with real $a$ and $c \neq 0$, since $\frac1\pi = \frac{i}{\pi i}$.
+For $a = 1$ and $b = i$ we have $a^2 - b^2 = 2$, so $\varphi + iS\varphi = f$ has the solution $\varphi = \frac12 (f - iSf)$. If $a$ is real and $b \ne 0$ is purely imaginary, then $a^2 - b^2 = a^2 + |b|^2 > 0$, and the equation is always uniquely solvable. On the real line also $S^2 = I$ (@prop:plem-line), and the same formula holds. There this is the case for the equation $a\varphi(x) + \frac{c}{\pi} \operatorname{PV} \int_{\mathbb{R}} \frac{\varphi(t)}{t - x} \, dt = f(x)$ with real $a$ and $c \neq 0$, since $\frac1\pi = \frac{i}{\pi i}$. On an interval $S^2$ is not $I$, and Section 7.5 needs another method.
 :::
 
 ## The Hilbert kernel

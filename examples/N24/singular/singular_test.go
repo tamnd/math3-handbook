@@ -211,11 +211,15 @@ func TestCircle(t *testing.T) {
 	same("Hilbert kernel", minus.S().Mul(c(1i)), Laurent{2: -0.5i, -2: 0.5i})
 }
 
-// Exercise: the plate with a flap. The slope is -delta for x > c.
+// Exercise: the plate with a flap. The slope is -delta for x > c, and the mean
+// of both values at x = c. For n + 1 = 3m the point c is a node.
 func TestFlap(t *testing.T) {
 	c := 0.5
 	f := func(x float64) float64 {
-		if x > c {
+		switch {
+		case math.Abs(x-c) < 1e-12:
+			return -1
+		case x > c:
 			return -2
 		}
 		return 0

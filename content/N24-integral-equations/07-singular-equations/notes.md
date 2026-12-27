@@ -20,7 +20,7 @@ Chapter 9 treats equations on the half-line, which has one end. There too the be
 
 Chapter 12 solves Symm's equation on closed curves by a program with the splitting of the logarithm that the proof of @thm:siec-symm-curve uses.
 
-In mechanics the same operators appear for the contact of two elastic bodies and for thin screens that scatter sound. The finite Hilbert transform appears in X-ray tomography, when the scanner sees only a part of the body.
+In mechanics the same operators appear for the contact of two elastic bodies [@johnson1985]. The logarithmic and the hypersingular equation also describe waves that meet a thin screen [@stephanwendland1984]. The finite Hilbert transform appears in X-ray tomography, when the scanner sees only a part of the body [@noo2004].
 
 ## Other books
 

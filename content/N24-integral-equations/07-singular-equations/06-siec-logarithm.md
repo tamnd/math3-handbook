@@ -68,7 +68,7 @@ $$ a_0 \log \frac2h + \sum_{n=1}^\infty \frac{a_n}{n} \, T_n(u) , $$ {#eq:siec-s
 where the sum converges uniformly, since $L$ is bounded from $\mathcal{L}$ to $C[-1, 1]$. With $u = \cos\theta$ this is a Fourier series, so the function determines the coefficients. Hence $\varphi$ is a solution if and only if $f$ has an expansion with $f_0 = a_0 \log \frac2h$ and $f_n = \frac{a_n}{n}$ for $n \ge 1$. We have $\sum |a_n|^2 < \infty$ exactly when $\sum n^2|f_n|^2 < \infty$, and $\log\frac2h = \log\frac4\ell$ is 0 only for $\ell = 4$. This gives all three parts. The condition $f_0 = 0$ is @eq:siec-symm-condition by the formula $f_0 = \frac1\pi \int_0^\pi f(c + h\cos\theta) \, d\theta$.
 :::
 
-Why 4? The density $\frac{1}{\pi\sqrt{h^2 - (t - c)^2}}$ has the total charge 1. By @eq:siec-symm-diagonal with $a_0 = \frac1\pi$ its potential on $J$ in the sense of Chapter 5, with the factor $\frac{1}{2\pi}$, is $\frac{1}{2\pi} \log\frac2h$. This is a constant. By the formula @eq:layr-capacity for the capacity,
+Why 4? The density $\frac{1}{\pi\sqrt{h^2 - (t - c)^2}}$ has the total charge 1. By @eq:siec-symm-diagonal with $a_0 = \frac1\pi$ its potential on $J$ in the sense of Chapter 5, with the factor $\frac{1}{2\pi}$, is $\frac{1}{2\pi} \log\frac2h$. This is a constant. Chapter 5 defines the capacity only for closed curves. We define the capacity of an interval in the same way, by @eq:layr-capacity. Then
 $$ c(J) = \frac h2 = \frac\ell4 . $$ {#eq:siec-interval-capacity}
 So the exceptional interval is the one with the capacity 1, as for closed curves in @thm:layr-equilibrium. @exr:siec-capacity finds the same number from ellipses.
 
@@ -81,7 +81,7 @@ So the exceptional interval is the one with the capacity 1, as for closed curves
 :::
 
 ::: algorithm alg:siec-symm (Symm's equation by Chebyshev polynomials)
-Input: the function `f`, the half length `h` of the interval $[-h, h]$, and the number of coefficients `n`. The function `Cosines` computes the coefficients of $f(hu)$ from the values at the zeros of $T_n$. Output: the coefficients $d_k$ with $\varphi(t) = \frac{1}{\sqrt{h^2 - t^2}} \sum_k d_k T_k(\frac th)$. This is the function `Symm` of the package `examples/N24/singular`.
+Input: the function `f`, the half length `h` of the interval $[-h, h]$, and the number of coefficients `n`. The function `Cosines` computes the coefficients of $f(hu)$ from the values at the zeros of $T_n$. With $\theta_j = \frac{\pi(2j - 1)}{2n}$ they are $\frac2n \sum_{j=1}^n f(h\cos\theta_j) \cos k\theta_j$ for $k \ge 1$, and half of this for $k = 0$. Output: the coefficients $d_k$ with $\varphi(t) = \frac{1}{\sqrt{h^2 - t^2}} \sum_k d_k T_k(\frac th)$. This is the function `Symm` of the package `examples/N24/singular`.
 
 ```go file=examples/N24/singular/singular.go region=symm
 d := Density(Cosines(func(u float64) float64 { return f(h * u) }, n))

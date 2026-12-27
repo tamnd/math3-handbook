@@ -112,7 +112,7 @@ $$ \varphi_1(x) = -\sqrt{\frac{1 - x}{1 + x}} \, \Big( x^2 + x + \frac12 \Big) .
 ::: solution exr:siec-lift
 1. In @eq:siec-wing-lift put $t = \cos\theta$. Then $\sqrt{\frac{1 + t}{1 - t}} \, dt$ becomes $(1 + \cos\theta) \, d\theta$ on $(0, \pi)$, and
 $$ C_L = 2\int_0^\pi (1 + \cos\theta) \Big( \alpha - \sum_{n \ge 0} c_n \cos n\theta \Big) d\theta = 2\pi \Big( \alpha - c_0 - \frac{c_1}{2} \Big) . $$
-2. $w'(x) = \beta(1 - 3x^2) = \beta \big( {-\frac12} - \frac32 T_2(x) \big)$. So $c_0 = -\frac\beta2$, $c_1 = 0$, and $C_L = 2\pi \big( \alpha + \frac\beta2 \big)$. The solution is bounded at both edges if @eq:siec-both-ends holds for $f = -2U(\alpha - w')$. This is $\alpha - c_0 = 0$, so $\alpha = -\frac\beta2$. For this angle the lift is 0. The front part of the wing pushes up, and the rear part pushes down.
+2. $w'(x) = \beta(1 - 3x^2) = \beta \big( {-\frac12} - \frac32 T_2(x) \big)$. So $c_0 = -\frac\beta2$, $c_1 = 0$, and $C_L = 2\pi \big( \alpha + \frac\beta2 \big)$. The solution is bounded at both edges if @eq:siec-both-ends holds for $f = -2U(\alpha - w')$. This is $\alpha - c_0 = 0$, so $\alpha = -\frac\beta2$. For this angle the lift is 0. The right side of @eq:siec-wing is then $-3\beta U \, T_2$, so $\gamma(x) = 6\beta U x \sqrt{1 - x^2}$. For $\beta > 0$ the rear half of the wing pushes up, and the front half pushes down.
 3. For $\gamma_1 = 2\alpha U \frac{1 - x}{\sqrt{1 - x^2}}$ we have $\int x\gamma_1 \, dx = 2\alpha U \int_0^\pi (\cos\theta - \cos^2\theta) \, d\theta = -\pi\alpha U$. The circulation is $2\pi\alpha U$. So $x_* = -\frac12$.
 4. The solution of @eq:siec-wing with the condition at the rear edge is linear in the right side. So $\gamma = \gamma_1 + \gamma_w$, where $\gamma_1$ is the solution for the flat plate with the angle $\alpha$, and $\gamma_w$ belongs to $\alpha = 0$ and does not depend on $\alpha$. By part 3 $\int \big( x + \frac12 \big) \gamma_1 \, dx = 0$, and only $\int \big( x + \frac12 \big) \gamma_w \, dx$ is left.
 :::
@@ -206,7 +206,7 @@ $$ \lVert Sv_n - v_n \rVert^2 = 4 \cdot 2\pi \sum_{k < -n} |\eta_k|^2 \to 0 \qqu
 Now $Av_n = (a + b)v_n + b(Sv_n - v_n)$. The first term has at most the norm $\varepsilon\lVert v_n \rVert = \varepsilon$, and the second one tends to 0. Also $v_n \rightharpoonup 0$, because $\langle v_n, w \rangle$ is a Fourier coefficient of the integrable function $\eta\bar w$, up to a factor, and these tend to 0.
 2. Let $M$ be the null space of $A$. The operator $A$ is one to one from $M^\perp$ onto the range. The range is closed, so it is a Banach space, and the inverse is bounded by @thm:omap-bounded-inverse. This gives $\lVert Au \rVert \ge c\lVert u \rVert$ for $u \in M^\perp$ with some $c > 0$. Take $v_n$ for $\varepsilon = \frac c2$. Let $Q$ be the orthogonal projection onto $M$. Since $M$ has finite dimension, $v_n \rightharpoonup 0$ gives $Qv_n \to 0$. So $u_n = v_n - Qv_n \in M^\perp$ has $\lVert u_n \rVert \to 1$, and $Au_n = Av_n$. Hence $c \le \limsup \lVert Av_n \rVert \le \frac c2$, a contradiction. So if the range is closed, $M$ has infinite dimension.
 3. Now $\eta$ is 0 where $|a - b| \ge \varepsilon$. Let $v_n = t^{-n}\eta$. Then $Sv_n + v_n$ is twice the part of $v_n$ with the powers $n \ge 0$, and it tends to 0. From $Av_n = (a - b)v_n + b(Sv_n + v_n)$ we get the same bound, and the rest does not change.
-4. On the unit circle $S$ has the real factors $\pm 1$ in an orthogonal basis, so $S^* = S$. Hence $A^* = \bar a I + S\bar b = \bar a I + \bar b S - [\bar b, S]$, and the last operator is compact by @lem:siec-commutator. The function $\bar a + \bar b$ or $\bar a - \bar b$ is 0 at $t_0$. A compact operator $K$ maps $v_n \rightharpoonup 0$ to $Kv_n \to 0$. So parts 1 and 3 also hold for $A^*$: $\limsup \lVert A^*v_n \rVert \le \varepsilon$.
+4. On the unit circle $S$ has the real factors $\pm 1$ in an orthogonal basis, so $S^* = S$. Hence $A^* = \bar a I + S\bar b = \bar a I + \bar b S - [\bar b, S]$, and the last operator is compact by @lem:siec-commutator. The function $\bar a + \bar b$ or $\bar a - \bar b$ is 0 at $t_0$. A compact operator $K$ maps $v_n \rightharpoonup 0$ to $Kv_n \to 0$ (@prop:fred-weak-to-norm). So parts 1 and 3 also hold for $A^*$: $\limsup \lVert A^*v_n \rVert \le \varepsilon$.
 
 *The end of the proof.* Let the range $R$ of $A$ be closed. By parts 2 and 3 $\ker A$ has infinite dimension. Suppose that $R^\perp = \ker A^*$ has finite dimension. For $g \in R$ choose $u \in M^\perp$ with $Au = g$. Then $\lVert u \rVert \le \frac1c \lVert g \rVert$ and
 $$ \lVert g \rVert^2 = \langle Au, g \rangle = \langle u, A^*g \rangle \le \frac1c \, \lVert g \rVert \, \lVert A^*g \rVert . $$
@@ -214,21 +214,21 @@ So $\lVert A^*g \rVert \ge c\lVert g \rVert$ for all $g \in R = (\ker A^*)^\perp
 :::
 
 ::: solution exr:siec-flap
-1. In @eq:siec-wing-lift the angle $\alpha$ gives $2\pi\alpha$. The flap gives
+1. The slope has a jump at $c$ and is constant near the rear edge. So @eq:siec-wing-lift holds, as we saw after the proof of @thm:siec-finite-hilbert. The angle $\alpha$ gives $2\pi\alpha$. The flap gives
 $$ 2\delta \int_c^1 \sqrt{\frac{1 + t}{1 - t}} \, dt = 2\delta \int_0^{\theta_c} (1 + \cos\theta) \, d\theta = 2\delta(\theta_c + \sin\theta_c) . $$
 2. The width is 2, so $c = 1 - 0.4 = 0.6$ and $\theta_c = 0.9273$. The ratio of the two lifts is $\frac{\theta_c + \sin\theta_c}{\pi} = 0.5498$. The flap takes 20 percent of the width, and it gives 55 percent of the lift.
-3. The right side is $f(x) = 0$ for $x < c$ and $f(x) = -2$ for $x > c$. The exact value is $2 \big( \frac\pi3 + \frac{\sqrt3}{2} \big) = 3.826446$. The program gives
+3. The right side is $f(x) = 0$ for $x < c$ and $f(x) = -2$ for $x > c$, with $f(c) = -1$. The exact value is $2 \big( \frac\pi3 + \frac{\sqrt3}{2} \big) = 3.826446$. The program gives
 
 | $n$ | lift | error |
 |---|---|---|
-| 8 | 4.802717 | $9.8 \cdot 10^{-1}$ |
+| 8 | 3.755519 | $-7.1 \cdot 10^{-2}$ |
 | 16 | 4.018152 | $1.9 \cdot 10^{-1}$ |
-| 32 | 4.106810 | $2.8 \cdot 10^{-1}$ |
+| 32 | 3.821210 | $-5.2 \cdot 10^{-3}$ |
 | 64 | 3.875233 | $4.9 \cdot 10^{-2}$ |
-| 128 | 3.899164 | $7.3 \cdot 10^{-2}$ |
+| 128 | 3.826103 | $-3.4 \cdot 10^{-4}$ |
 | 256 | 3.838699 | $1.2 \cdot 10^{-2}$ |
 
-For $f(x) = e^x$ ten coefficients give an error of $10^{-9}$. Here 256 coefficients give two digits. The function $f$ has a jump at $c$, so its coefficients $b_k$ fall only like $\frac1k$. The sums in the program are also a quadrature rule for a function with a jump. The error is about as large as the distance of two nodes, and it depends on how the nodes lie near $c$. It is better to compute the integrals for $b_k$ exactly, or to use the formula of part 1.
+For $f(x) = e^x$ ten coefficients give an error of $10^{-9}$. Here 256 coefficients give two digits. The function $f$ has a jump at $c$, so its coefficients $b_k$ fall only like $\frac1k$. The sums in the program are also a quadrature rule for a function with a jump. For $n = 16$, 64 and 256 the point $c$ lies between two nodes, and the error falls like $\frac1n$. For $n = 8$, 32 and 128 the number $n + 1$ is a multiple of 3, and $c = \cos\frac\pi3$ is a node. There the mean value makes the error much smaller, and it falls like $\frac{1}{n^2}$. So the error depends on how the nodes lie near $c$. With $f(c) = 0$ in place of $-1$ the program gives 4.802717 for $n = 8$. A rounding error in $\cos\frac\pi3$ decides on which side of $c$ this node lies, so a program must treat it with care. It is better to compute the integrals for $b_k$ exactly, or to use the formula of part 1.
 :::
 
 ::: solution exr:siec-algebra-lean

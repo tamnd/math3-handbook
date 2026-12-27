@@ -91,7 +91,7 @@ The singularity can also be at an end of the interval. For $\varphi$ with a Höl
 $$ \operatorname{FP} \int_0^1 \frac{\varphi(t)}{t^2} \, dt = \lim_{\varepsilon \to 0} \bigg( \int_\varepsilon^1 \frac{\varphi(t)}{t^2} \, dt - \frac{\varphi(0)}{\varepsilon} + \varphi'(0) \log\varepsilon \bigg) . $$ {#eq:siec-finite-end}
 
 1. Show that the limit exists, and compute it for $\varphi = 1$ and for $\varphi(t) = 1 + t$.
-2. Put $t = 2u$. For $\varphi = 1$ compare the finite part of the new integral over $[0, \frac12]$ with the old value. Do the same for $\varphi(t) = t$.
+2. Put $t = 2u$. For $\varphi = 1$ compare the finite part of the new integral over $[0, \frac12]$ with the old value. It is defined as in @eq:siec-finite-end, with the same two terms and the upper limit $\frac12$. Do the same for $\varphi(t) = t$.
 3. Let $\varphi$ be as in @def:siec-finite-part with $x = 0$. Show that the finite part over $(-1, 1)$ is the sum of the finite parts over $(-1, 0)$ and $(0, 1)$. Here the first one is the integral of $\varphi(-t)$ over $(0, 1)$.
 :::
 
@@ -146,8 +146,8 @@ Let $\Gamma$ be the unit circle, let $a$ and $b$ be continuous, and let $t_0 \in
 A flat plate has a flap at the rear edge: the slope is $w'(x) = 0$ for $x < c$ and $w'(x) = -\delta$ for $c < x < 1$, with a small angle $\delta$.
 
 1. Let $\theta_c = \arccos c$. Show that $C_L = 2\pi\alpha + 2\delta(\theta_c + \sin\theta_c)$.
-2. The flap takes 20 percent of the width. Which part of the lift do we get if the whole plate turns by the angle $\delta$, and which part with the flap?
-3. Compute the lift with @alg:siec-airfoil for $c = \frac12$, $\alpha = 0$, $\delta = 1$ and $n = 8, 16, \ldots, 256$. Compare the errors with the table after the algorithm, and explain the difference.
+2. The flap takes 20 percent of the width. Divide the lift from the flap by the lift that we get if the whole plate turns by the angle $\delta$.
+3. Compute the lift with @alg:siec-airfoil for $c = \frac12$, $\alpha = 0$, $\delta = 1$ and $n = 8, 16, \ldots, 256$. At the jump use the mean $w'(c) = -\frac\delta2$ of the two values. Compare the errors with the table after the algorithm, and explain the difference.
 :::
 
 ::: exercise exr:siec-algebra-lean {level=2 lean=true}

@@ -60,7 +60,7 @@ In contrast to the logarithm there is no exceptional length here, and in contras
 
 ## Three operators
 
-The three kernels of the last sections belong together (@fig:siec-map). Write $N\varphi$ for the left side of @eq:siec-hypersingular-equation. For functions in $\mathcal{D}$ we have
+The three kernels of the last sections belong together (@fig:siec-map). This part uses Section 7.6. A reader who skipped it can go on to the next part, which does not use $L$. Write $N\varphi$ for the left side of @eq:siec-hypersingular-equation. For functions in $\mathcal{D}$ we have
 $$ \frac{d}{dx} L = T , \qquad \frac{d}{dx} T = N , \qquad T = L \, \frac{d}{dx} , \qquad N = T \, \frac{d}{dx} . $$ {#eq:siec-three}
 The first equation is part 2 of @prop:siec-log-chebyshev, and the second and the fourth are part 1 above. For the third one integrate $\frac{\varphi(t)}{t - x}$ by parts, with the antiderivative $\log|t - x|$.
 
@@ -70,7 +70,7 @@ The first equation is part 2 of @prop:siec-log-chebyshev, and the second and the
 | $T$ | $\frac{1}{\pi(t - x)}$ | $\frac{T_n}{\sqrt{1 - t^2}}$ | $U_{n-1}$ | a line |
 | $N$ | $\frac{1}{\pi(t - x)^2}$ | $\sqrt{1 - t^2} \, U_n$ | $-(n + 1)U_n$ | $\{0\}$ |
 
-The operator $L$ makes functions smoother by one derivative, $T$ keeps the order, and $N$ costs one derivative. This is why the first equation is of the first kind with a compact operator, and the last one behaves like a differential equation of the first order with a condition at each end.
+The operator $L$ makes functions smoother by one derivative, $T$ keeps the order, and $N$ costs one derivative, as a differential operator of the first order does. This is why the equation with $L$ is of the first kind with a compact operator. For the equation with $N$ the condition $\varphi(\pm 1) = 0$ belongs to the problem.
 
 ::: figure fig:siec-map {fig=n24-siec-map width=0.72}
 The operators $L$, $T$ and $N$. The derivative $\frac{d}{dx}$ joins them on the side of the values and on the side of the densities. The factors show what happens to the $n$-th Chebyshev polynomial.
