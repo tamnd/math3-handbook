@@ -75,7 +75,7 @@ Let $r = 4\rho$ and $\eta = 1/r^2$. By @cor:inap-label-cover there are alphabets
 
 The set system needs $2^{|\Sigma_V|}$ points. So the proof works only for alphabets of constant size, and this is why it gives constant factors. With smaller set systems and a better label cover problem the factor grows with $n$. For each $\varepsilon > 0$ it is $\mathrm{NP}$-hard to approximate set cover on $n$ points within the factor $(1 - \varepsilon) \ln n$. Feige proved this under a stronger assumption than $\mathrm{P} \neq \mathrm{NP}$ [@feige1998], and Dinur and Steurer proved it in this form [@dinursteurer2014]. We state it without proof.
 
-The greedy rule has the ratio $H_n \leq 1 + \ln n$, and $(1 + \ln n)/\ln n \to 1$. So the upper and the lower bound have the same leading term. If $\mathrm{P} \neq \mathrm{NP}$, then no approximation algorithm beats the greedy rule by a constant factor on all inputs. The greedy rule itself needs about $0.72 \ln n$ times the optimum on some inputs (@exr:inap-greedy-cover).
+The greedy rule has the ratio $H_n \leq 1 + \ln n$, and $(1 + \ln n)/\ln n \to 1$. So the upper and the lower bound have the same leading term. If $\mathrm{P} \neq \mathrm{NP}$, then no approximation algorithm has a ratio of $(1 - \varepsilon) \ln n$ for a constant $\varepsilon > 0$. The greedy rule itself needs about $0.72 \ln n$ times the optimum on some inputs (@exr:inap-greedy-cover).
 
 ::: check chk:inap-set-cover
 1. For $k = 3$, how many sets of the system can we take without covering $B$? How many points does such a largest family miss?
