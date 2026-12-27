@@ -1,7 +1,7 @@
 ---
 title: Nhóm con sinh bởi một tập và nhóm cyclic
 source: content/A3-groups/02-subgroups-cosets/02-cos-cyclic.md
-source_hash: "bd9ba86e"
+source_hash: "75e400ea"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bắt đầu từ một phần tử $g$ của một nhóm, rồi nhân nó với
 Cho $S$ là một tập con của một nhóm $G$. **Nhóm con sinh bởi** $S$, ký hiệu $\langle S \rangle$, là giao của mọi nhóm con của $G$ chứa $S$. Khi $\langle S \rangle = G$, ta nói $S$ sinh ra $G$, và các phần tử của $S$ là các [phần tử sinh]{.idx} của $G$. Với $S = \{g_1, \dots, g_k\}$ ta viết $\langle g_1, \dots, g_k \rangle$.
 :::
 
+::: lean def:cos-generated
+:::
+
 Theo @prop:cos-intersection, $\langle S \rangle$ là một nhóm con. Nó chứa $S$, và nó nằm trong mọi nhóm con chứa $S$, nên nó là nhóm con nhỏ nhất như vậy. Mô tả này ngắn, nhưng nó không cho biết các phần tử là gì. Mệnh đề tiếp theo cho biết điều đó.
 
 ::: proposition prop:cos-words (Các từ theo các phần tử sinh)
@@ -22,6 +25,9 @@ Nhóm con $\langle S \rangle$ là tập mọi tích $s_1^{\epsilon_1} s_2^{\epsi
 
 ::: proof
 Gọi $W$ là tập các tích này, các [từ]{.idx} theo $S$. Mọi nhóm con chứa $S$ đều chứa nghịch đảo của các phần tử của $S$ và mọi tích của chúng, nên nó chứa $W$. Do đó $W \subseteq \langle S \rangle$. Ngược lại, $W$ là một nhóm con: nó chứa $e$, tích của hai từ là một từ, và nghịch đảo của một từ là từ $s_k^{-\epsilon_k} \cdots s_1^{-\epsilon_1}$. Nó chứa $S$, nên $\langle S \rangle \subseteq W$.
+:::
+
+::: lean prop:cos-words
 :::
 
 Trong một nhóm hữu hạn không cần đến các nghịch đảo, vì $s^{-1}$ là một lũy thừa của $s$. Khi đó $\langle S \rangle$ là tập các tích của các phần tử của $S$, đó chính là thứ mà phép tính bao đóng của Chương 1 tính ra. Theo @thm:grp-dihedral-elements, $D_n = \langle r, s \rangle$. Chương 1 cũng đã dựng $S_4$ dưới dạng $\langle (1\ 2\ 3\ 4), (1\ 2) \rangle$.
@@ -34,12 +40,18 @@ Với một phần tử duy nhất, các từ là các lũy thừa: $\langle g \
 Nhóm con $\langle g \rangle$ là **nhóm con cyclic** sinh bởi $g$. Một nhóm $G$ là một **nhóm cyclic** khi $G = \langle g \rangle$ với một $g$ nào đó thuộc $G$, gọi là một phần tử sinh của $G$.
 :::
 
+::: lean def:cos-cyclic
+:::
+
 ::: proposition prop:cos-cyclic-order (Cấp của một nhóm con cyclic)
 Nếu $g$ có cấp $n$ thì $\langle g \rangle = \{e, g, \dots, g^{n-1}\}$ có đúng $n$ phần tử. Nếu $g$ có cấp vô hạn thì các lũy thừa $g^k$ đôi một khác nhau và $\langle g \rangle$ vô hạn.
 :::
 
 ::: proof
 Với cấp hữu hạn, đây là @prop:grp-order-divides: các lũy thừa $e, g, \dots, g^{n-1}$ đôi một khác nhau, và mọi lũy thừa của $g$ là một trong số chúng. Nếu $g^a = g^b$ với $a < b$ thì $g^{b-a} = e$ và $g$ có cấp hữu hạn. Vậy với $g$ có cấp vô hạn, các lũy thừa đôi một khác nhau.
+:::
+
+::: lean prop:cos-cyclic-order
 :::
 
 Vậy hai cách dùng từ cấp là khớp nhau: cấp của $g$ là cấp của nhóm $\langle g \rangle$. Một nhóm cyclic là nhóm abel, vì $g^a g^b = g^{a+b} = g^b g^a$.
@@ -64,6 +76,9 @@ Mọi nhóm con $H$ của $\mathbb{Z}$ đều là $n\mathbb{Z}$ với đúng m�
 Nếu $H = \{0\}$ thì $H = 0\mathbb{Z}$. Nếu không, $H$ chứa một số nguyên khác không và số đối của nó, nên nó chứa một số nguyên dương. Gọi $n$ là số nguyên dương nhỏ nhất trong $H$, số này tồn tại theo nguyên lý sắp thứ tự tốt của F1. Mọi bội của $n$ nằm trong $H$, nên $n\mathbb{Z} \subseteq H$. Cho $a \in H$. Thuật toán chia (@thm:division-algorithm) cho $a = qn + r$ với $0 \le r < n$. Khi đó $r = a - qn$ nằm trong $H$, và $r < n$, nên $r = 0$ theo cách chọn $n$. Vậy $a \in n\mathbb{Z}$, và $H = n\mathbb{Z}$. Số nguyên $n$ là duy nhất, vì nó là phần tử dương nhỏ nhất của $n\mathbb{Z}$ khi $n \ge 1$.
 :::
 
+::: lean thm:cos-subgroups-of-z
+:::
+
 Định lý này cho lại đẳng thức Bézout của F1. Tập $a\mathbb{Z} + b\mathbb{Z}$ gồm mọi tổng $ax + by$ là một nhóm con của $\mathbb{Z}$, nên nó là $d\mathbb{Z}$ với một $d \ge 0$ nào đó. Một ước chung của $a$ và $b$ chia hết mỗi $ax + by$, nên nó chia hết $d$, và $d$ chia hết $a$ và $b$ vì chúng nằm trong $d\mathbb{Z}$. Vậy $d = \gcd(a, b)$, và $d = ax + by$ với một $x$, $y$ nào đó.
 
 ::: theorem thm:cos-cyclic-subgroups (Các nhóm con của một nhóm cyclic)
@@ -74,6 +89,9 @@ Cho $G = \langle g \rangle$ là nhóm cyclic cấp $n$. Mọi nhóm con của $G
 Cho $H \le G$, và đặt $I = \{k \in \mathbb{Z} : g^k \in H\}$. Theo các quy tắc lũy thừa, $I$ là một nhóm con của $\mathbb{Z}$, và nó chứa $n$, vì $g^n = e$. Theo @thm:cos-subgroups-of-z, $I = m\mathbb{Z}$ với một $m \ge 1$ nào đó, và $m$ chia hết $n$. Mỗi phần tử của $H$ là $g^k$ với $k$ thuộc $m\mathbb{Z}$, nên $H = \langle g^m \rangle$ là nhóm cyclic. Theo @prop:grp-order-of-power, $g^m$ có cấp $n/\gcd(n, m) = n/m$, nên $|H| = n/m$ chia hết $n$.
 
 Giờ cho $d$ chia hết $n$. Nhóm con $\langle g^{n/d} \rangle$ có cấp $n/(n/d) = d$. Nếu $H$ là một nhóm con bất kỳ cấp $d$ thì phần đầu cho $H = \langle g^m \rangle$ với $n/m = d$, nên $m = n/d$, và $H$ chính là nhóm con đó.
+:::
+
+::: lean thm:cos-cyclic-subgroups
 :::
 
 Vậy các nhóm con của $\mathbb{Z}/12$ tương ứng với các ước 1, 2, 3, 4, 6, 12 của 12, và một nhóm con nằm trong một nhóm con khác khi và chỉ khi cấp của nhóm thứ nhất chia hết cấp của nhóm thứ hai. @fig:cos-lattice-z12 vẽ hai thứ tự này cạnh nhau. Các căn bậc mười hai của đơn vị, tức các đỉnh của một 12-giác đều trên đường tròn đơn vị, tạo thành một nhóm cyclic cấp 12 khác. Các nhóm con của nó là các căn của đơn vị có cấp 1, 2, 3, 4, 6 và 12, mà @fig:cos-roots-subgroups vẽ thành các đa giác đều.
@@ -96,6 +114,9 @@ Cho $G = \langle g \rangle$ có cấp $n$. Khi đó $g^k$ sinh ra $G$ khi và ch
 Phần tử $g^k$ sinh ra $G$ khi và chỉ khi cấp của nó là $n$. Theo @prop:grp-order-of-power cấp của nó là $n/\gcd(n, k)$, bằng $n$ khi và chỉ khi $\gcd(n, k) = 1$. Trong các số $k = 0, \dots, n-1$, số các $k$ như vậy là $\varphi(n)$.
 :::
 
+::: lean cor:cos-generators
+:::
+
 Các phần tử sinh của $\mathbb{Z}/12$ là $1$, $5$, $7$ và $11$, và $\varphi(12) = 4$. Đếm các phần tử của $\mathbb{Z}/n$ theo nhóm con mà mỗi phần tử sinh ra cho một công thức cho $\varphi$.
 
 ::: proposition prop:cos-phi-sum (Tổng của hàm phi Euler trên các ước)
@@ -104,6 +125,9 @@ Với mọi $n \ge 1$, tổng của $\varphi(d)$ trên các ước $d$ của $n$
 
 ::: proof
 Mỗi phần tử $x$ của $\mathbb{Z}/n$ sinh ra một nhóm con cyclic $\langle x \rangle$, có cấp $d$ nào đó chia hết $n$. Theo @thm:cos-cyclic-subgroups, nhóm con đó là nhóm con duy nhất $C_d$ cấp $d$. Vậy các phần tử của $\mathbb{Z}/n$ chia thành các lớp, mỗi lớp ứng với một $d$, và lớp của $d$ là tập các phần tử sinh của $C_d$. Theo @cor:cos-generators lớp đó có $\varphi(d)$ phần tử. Cộng các lớp lại ta được $n$.
+:::
+
+::: lean prop:cos-phi-sum
 :::
 
 Với $n = 12$: $\varphi(1) + \varphi(2) + \varphi(3) + \varphi(4) + \varphi(6) + \varphi(12) = 1 + 1 + 2 + 2 + 2 + 4 = 12$.

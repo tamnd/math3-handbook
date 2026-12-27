@@ -23,6 +23,9 @@ $$ \sum_{k=0}^{N-1} \cos(m t_k) = 0 \qquad\text{and}\qquad \sum_{k=0}^{N-1} \sin
 Let $\mathbf{z}_k = (\cos m t_k, \sin m t_k)$, a point of the unit circle at the angle $m t_k = 2\pi mk/N$, and let $\mathbf{S} = \mathbf{z}_0 + \dots + \mathbf{z}_{N-1}$. The rotation $R$ by the angle $\theta = 2\pi m/N$ maps $\mathbf{z}_k$ to $\mathbf{z}_{k+1}$, and it maps $\mathbf{z}_{N-1}$ to the point at the angle $2\pi m$, which is $\mathbf{z}_0$. So $R$ permutes the points, and $R\mathbf{S} = \mathbf{S}$, that is $(R - I)\mathbf{S} = \mathbf{0}$. The matrix $R - I$ has the determinant $(\cos\theta - 1)^2 + \sin^2\theta = 2 - 2\cos\theta$. This is not 0, since $0 < \theta < 2\pi$. So $R - I$ is invertible, and $\mathbf{S} = \mathbf{0}$. The two entries of $\mathbf{S}$ are the two sums.
 :::
 
+::: lean lem:lsq-sum-zero
+:::
+
 The sine sum is 0 for $m = 0$ too, and for $-N < m < 0$, since $\sin(-x) = -\sin x$ and $\cos(-x) = \cos x$, the cosine sum is 0 as well.
 
 ::: proposition prop:discrete-fourier (Sampled sines and cosines are orthogonal)
@@ -36,11 +39,17 @@ $$ \begin{aligned} \mathbf{c}_j \cdot \mathbf{c}_l &= \tfrac12 \sum_k \bigl(\cos
 Since $j$ and $l$ are below $N/2$, the numbers $j + l$ and $j - l$ lie strictly between $-N$ and $N$. By @lem:lsq-sum-zero and the remark after it, each sine sum is 0, so $\mathbf{s}_j \cdot \mathbf{c}_l = 0$. Each cosine sum is 0 unless its multiple of $t_k$ is 0, and then it is $N$. For $j \neq l$ neither $j - l$ nor $j + l$ is 0, so $\mathbf{c}_j \cdot \mathbf{c}_l = \mathbf{s}_j \cdot \mathbf{s}_l = 0$. For $j = l \ge 1$ only $j - l$ is 0, which gives $N/2$. For $j = l = 0$ both are 0, and $\mathbf{c}_0 \cdot \mathbf{c}_0 = N$.
 :::
 
+::: lean prop:discrete-fourier
+:::
+
 ## Fourier coefficients
 
 ::: definition def:fourier-coefficient (Fourier coefficient)
 Let $\mathbf{f}$ be the vector of the samples of $f$ at the $N$ times $t_k$. Its discrete **Fourier coefficients** are
 $$ a_0 = \frac{1}{N}\,\mathbf{f} \cdot \mathbf{c}_0, \qquad a_j = \frac{2}{N}\,\mathbf{f} \cdot \mathbf{c}_j, \qquad b_j = \frac{2}{N}\,\mathbf{f} \cdot \mathbf{s}_j \qquad (1 \le j < N/2) . $$
+:::
+
+::: lean def:fourier-coefficient
 :::
 
 So $a_0$ is the mean of the samples. Each coefficient is the coefficient $(\mathbf{f} \cdot \mathbf{v})/(\mathbf{v} \cdot \mathbf{v})$ of the projection of $\mathbf{f}$ on the line through one of the orthogonal vectors $\mathbf{v}$.

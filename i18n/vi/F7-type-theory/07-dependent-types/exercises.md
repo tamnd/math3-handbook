@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F7-type-theory/07-dependent-types/exercises.md
-source_hash: "9f5c06c9"
+source_hash: "e82ae243"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,11 @@ Hãy đặt Hệ F, $F\omega$ (Hệ F với các toán tử kiểu) và khung lo
 :::
 
 ::: exercise exr:dept-conversion {level=2}
-Hãy chứng minh bằng các quy tắc của @eq:dept-infer và @eq:dept-check rằng $\mathrm{cons}\,(\mathrm{succ}\,\mathrm{zero})\,\mathrm{zero}\,(\mathrm{cons}\,\mathrm{zero}\,\mathrm{zero}\,\mathrm{nil})$ kiểm tra được theo $\mathrm{Vec}\,((\lambda m.\,\mathrm{succ}\,m : \mathrm{Nat} \to \mathrm{Nat})\,(\mathrm{succ}\,\mathrm{zero}))$. Ở phép đổi chế độ nào thì hai kiểu khác nhau khi viết ra?
+Hãy chứng minh bằng các quy tắc của @eq:dept-infer và @eq:dept-check rằng
+
+$$ \mathrm{cons}\,(\mathrm{succ}\,\mathrm{zero})\,\mathrm{zero}\,(\mathrm{cons}\,\mathrm{zero}\,\mathrm{zero}\,\mathrm{nil}) $$
+
+kiểm tra được theo $\mathrm{Vec}\,((\lambda m.\,\mathrm{succ}\,m : \mathrm{Nat} \to \mathrm{Nat})\,(\mathrm{succ}\,\mathrm{zero}))$. Ở phép đổi chế độ nào thì hai kiểu khác nhau khi viết ra?
 :::
 
 ::: exercise exr:dept-exists-snd {level=2}

@@ -12,6 +12,9 @@ $$ (g_1, h_1)(g_2, h_2) = (g_1 g_2, h_1 h_2) . $$ {#eq:sdp-direct-product}
 More generally, the direct product $G_1 \times \dots \times G_k$ is the set of the $k$-tuples with the product taken in each place.
 :::
 
+::: lean def:sdp-direct-product
+:::
+
 The axioms hold place by place. The product is associative because it is associative in each place. The identity is $(e, e)$, and the inverse of $(g, h)$ is $(g^{-1}, h^{-1})$. If $G$ and $H$ are finite, then $|G \times H| = |G| \cdot |H|$. The group $G \times H$ is abelian exactly when $G$ and $H$ are abelian. When the groups are written additively, as $\mathbb{Z}/3$ and $\mathbb{Z}/4$, the product of pairs is a sum: $(a_1, b_1) + (a_2, b_2) = (a_1 + a_2, b_1 + b_2)$.
 
 The left panel of @fig:sdp-torus-grid draws $\mathbb{Z}/3 \times \mathbb{Z}/4$ as a grid with 3 columns and 4 rows. Adding $(1, 0)$ moves one step to the right, and adding $(0, 1)$ moves one step up. A step off the right edge comes back on the left, and a step off the top comes back at the bottom. So the grid is wrapped into a torus, the surface of a ring.
@@ -34,6 +37,9 @@ Let $g \in G$ have order $m$ and $h \in H$ have order $n$. Then $(g, h)$ has ord
 
 ::: proof
 By @prop:grp-order-divides, $g^k = e$ exactly when $m \mid k$, and $h^k = e$ exactly when $n \mid k$. So $(g, h)^k = (e, e)$ exactly when $k$ is a common multiple of $m$ and $n$. The least such $k \geq 1$ is $\operatorname{lcm}(m, n)$.
+:::
+
+::: lean prop:sdp-order-lcm
 :::
 
 In $\mathbb{Z}/3 \times \mathbb{Z}/4$ the element $(1, 1)$ has order $\operatorname{lcm}(3, 4) = 12$, the order of the group. So $(1, 1)$ generates the group, and $\mathbb{Z}/3 \times \mathbb{Z}/4$ is cyclic. The right panel of @fig:sdp-torus-grid writes the multiple $k \cdot (1, 1) = (k \bmod 3, k \bmod 4)$ in its cell. In $\mathbb{Z}/2 \times \mathbb{Z}/4$ every element has order 1, 2 or 4, since the lcm of two divisors of 4 divides 4. So this group of order 8 is not cyclic. @fig:sdp-crt-diagonal shows the two cases side by side.

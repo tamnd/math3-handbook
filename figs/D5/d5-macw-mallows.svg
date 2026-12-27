@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.86pt" height="169.31pt" viewBox="0 0 337.86 169.31">
 <!-- figure d5-macw-mallows from figs/D5/d5-macw-mallows.py, function mallows; fig:macw-mallows -->
-<metadata id="m3-figure">{"name": "d5-macw-mallows", "source": "figs/D5/d5-macw-mallows.py", "function": "mallows", "labels": ["fig:macw-mallows"], "sha256": "b7c747583f812589fa1eae08a9c40aa091509b0277c02f2493752aeb069c18d7", "alt": "A step line over the lengths 8 to 72: height 4 up to 16, height 8 from 24 to 40, height 12 from 48 to 64, and height 16 at 72. A filled point stands on the line for each length from 8 to 64. For 72 the filled point is at 12 and a hollow point with a question mark is at 16."}</metadata>
+<metadata id="m3-figure">{"name": "d5-macw-mallows", "source": "figs/D5/d5-macw-mallows.py", "function": "mallows", "labels": ["fig:macw-mallows"], "sha256": "a7000cb3decd9dd24e52ca272c9b556fd6b16486f73d5e029cd6f8959b1e4969", "alt": "A step line over the lengths 8 to 72: height 4 up to 16, height 8 from 24 to 40, height 12 from 48 to 64, and height 16 at 72. A filled point stands on the line for each length from 8 to 64. For 72 the filled point is at 12 and a hollow point with the word open is at 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Phép chiếu trực giao
 source: content/A1-linear-algebra/10-orthogonality/04-projections.md
-source_hash: "18121a82"
+source_hash: "9c48ea48"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ Hình chiếu của $\mathbf{b} = (1, 3)$ lên đường thẳng đi qua $\mathb
 Cho $W$ là một không gian con của không gian tích trong $V$, và cho $\mathbf{b}$ thuộc $V$. Một vectơ $\mathbf{p}$ là ảnh của $\mathbf{b}$ qua **phép chiếu trực giao** lên $W$ khi $\mathbf{p}$ thuộc $W$ và $\mathbf{b} - \mathbf{p}$ thuộc $W^{\perp}$.
 :::
 
+::: lean def:orthogonal-projection
+:::
+
 Có nhiều nhất một vectơ $\mathbf{p}$ như vậy. Nếu cả $\mathbf{p}$ và $\mathbf{p}'$ đều thỏa mãn thì $\mathbf{p} - \mathbf{p}' = (\mathbf{b} - \mathbf{p}') - (\mathbf{b} - \mathbf{p})$ thuộc cả $W$ lẫn $W^{\perp}$, nên nó bằng $\mathbf{0}$ theo @prop:orth-complement-subspace. Khi $W$ có một cơ sở trực chuẩn, hình chiếu tồn tại và được cho bởi một công thức.
 
 ::: proposition prop:orth-projection-formula (Hình chiếu qua một cơ sở trực chuẩn)
@@ -42,6 +45,9 @@ $$ \mathbf{p} = \langle \mathbf{b}, \mathbf{q}_1 \rangle \mathbf{q}_1 + \dots + 
 Vectơ $\mathbf{p}$ là một tổ hợp của các $\mathbf{q}_i$, nên nó thuộc $W$. Với mỗi $j$,
 $$ \langle \mathbf{b} - \mathbf{p}, \mathbf{q}_j \rangle = \langle \mathbf{b}, \mathbf{q}_j \rangle - \sum_{i=1}^{k} \langle \mathbf{b}, \mathbf{q}_i \rangle \langle \mathbf{q}_i, \mathbf{q}_j \rangle = \langle \mathbf{b}, \mathbf{q}_j \rangle - \langle \mathbf{b}, \mathbf{q}_j \rangle = 0 , $$
 vì chỉ còn lại số hạng với $i = j$. Vậy $\mathbf{b} - \mathbf{p}$ trực giao với mọi $\mathbf{q}_j$, và theo phần 2 của @prop:orth-complement-subspace, nó thuộc $W^{\perp}$.
+:::
+
+::: lean prop:orth-projection-formula
 :::
 
 Mỗi số hạng của @eq:orth-projection là hình chiếu của $\mathbf{b}$ lên đường thẳng của một $\mathbf{q}_i$. Với một cơ sở trực chuẩn, tổng các hình chiếu lên các đường thẳng bằng hình chiếu lên không gian con. Nếu $\mathbf{b}$ thuộc $W$ thì $\mathbf{p} = \mathbf{b}$, và @eq:orth-projection lại là @eq:orth-coordinates. @sec:gram-schmidt chứng minh rằng mọi không gian con hữu hạn chiều đều có một cơ sở trực chuẩn, nên hình chiếu lên đó luôn tồn tại.
@@ -63,6 +69,9 @@ $$ 0 = \mathbf{x}^{\mathsf T}A^{\mathsf T}A\mathbf{x} = (A\mathbf{x})^{\mathsf T
 nên $A\mathbf{x} = \mathbf{0}$. Nếu các cột của $A$ độc lập tuyến tính thì $N(A) = \{\mathbf{0}\}$ theo @prop:independence-test, nên ma trận vuông $A^{\mathsf T}A$ chỉ có nghiệm không và do đó khả nghịch. Khi đó $\hat{\mathbf{x}} = (A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf{b}$ là nghiệm của @eq:orth-normal-equations, và $A\hat{\mathbf{x}}$ thuộc $C(A)$ với $\mathbf{b} - A\hat{\mathbf{x}}$ thuộc $C(A)^{\perp}$.
 :::
 
+::: lean prop:orth-gram-invertible
+:::
+
 Ma trận $P = A(A^{\mathsf T}A)^{-1}A^{\mathsf T}$ là **ma trận chiếu** lên $C(A)$. Với một cột $\mathbf{a}$, nó là @eq:orth-line-matrix. Nếu các cột của $A = Q$ trực chuẩn thì $Q^{\mathsf T}Q = I$ và công thức trở thành $P = QQ^{\mathsf T}$, chính là @eq:orth-projection dưới dạng ma trận: $QQ^{\mathsf T}\mathbf{b} = \sum \mathbf{q}_i(\mathbf{q}_i^{\mathsf T}\mathbf{b})$.
 
 ::: proposition prop:orth-projection-matrix (Các ma trận chiếu)
@@ -71,6 +80,9 @@ Cho $P$ là ma trận chiếu lên một không gian con $W = C(A)$ của $\math
 
 ::: proof
 Với $G = A^{\mathsf T}A$ là ma trận đối xứng, $P^2 = AG^{-1}(A^{\mathsf T}A)G^{-1}A^{\mathsf T} = AG^{-1}A^{\mathsf T} = P$. Theo @prop:transpose-product, $P^{\mathsf T} = (A^{\mathsf T})^{\mathsf T}(G^{-1})^{\mathsf T}A^{\mathsf T} = AG^{-1}A^{\mathsf T}$, vì nghịch đảo của một ma trận đối xứng là ma trận đối xứng. Với các khẳng định cuối, $(I - P)\mathbf{b} = \mathbf{b} - P\mathbf{b}$ thuộc $W^{\perp}$, và $\mathbf{b} - (I - P)\mathbf{b} = P\mathbf{b}$ thuộc $W \subseteq (W^{\perp})^{\perp}$. Vậy $(I - P)\mathbf{b}$ là hình chiếu của $\mathbf{b}$ lên $W^{\perp}$.
+:::
+
+::: lean prop:orth-projection-matrix
 :::
 
 Đẳng thức $P^2 = P$ nói rằng chiếu lần thứ hai không thay đổi gì, vì $P\mathbf{b}$ đã nằm trong $W$.

@@ -43,6 +43,9 @@ $$ h(a) = f(b) g(a) - f(a) g(b) = h(b) . $$
 By @thm:rolle there is a $c \in (a, b)$ with $h'(c) = 0$, which is the first claim. If $g' \ne 0$ on $(a, b)$, then $g(b) \ne g(a)$, since otherwise @thm:rolle for $g$ would give a root of $g'$. So we can divide by $g'(c)$ and by $g(b) - g(a)$, and get @eq:mvt-cauchy.
 :::
 
+::: lean thm:cauchy-mean-value
+:::
+
 ::: figure fig:mvt-cauchy-mvt {fig=n1-cauchy-mvt width=0.75}
 The curve $t \mapsto \big(g(t), f(t)\big) = (3t - t^2, t)$ for $0 \le t \le 2.5$, from $(0, 0)$ to $(1.25, 2.5)$, and its chord. At the time $t = 1.25$ the velocity $\big(g'(t), f'(t)\big) = (0.5, 1)$ is parallel to the chord, and the tangent line there is drawn in colour. The curve turns back at $t = 1.5$, so it is not the graph of a function of $g$.
 :::

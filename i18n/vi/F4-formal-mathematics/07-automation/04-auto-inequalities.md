@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức
 source: content/F4-formal-mathematics/07-automation/04-auto-inequalities.md
-source_hash: "7e71b0bc"
+source_hash: "4c5a3dd2"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Vì sao một chứng chỉ luôn tồn tại khi hệ không có nghiệm? Vớ
 
 ::: theorem thm:auto-farkas (Farkas)
 Cho $K$ là một trường sắp thứ tự, và cho $a_i \cdot x \le b_i$ với $i \in I$ và $a_i \cdot x < b_i$ với $i \in J$ là một hệ hữu hạn các bất đẳng thức tuyến tính theo $x \in K^n$. Hệ không có nghiệm khi và chỉ khi có các $\lambda_i \ge 0$ với $i \in I \cup J$ sao cho $\sum_i \lambda_i a_i = 0$ và hoặc $\sum_i \lambda_i b_i < 0$, hoặc $\sum_i \lambda_i b_i = 0$ và $\lambda_i > 0$ với một $i \in J$ nào đó.
+:::
+
+::: lean thm:auto-farkas
 :::
 
 Các hệ số $\lambda_i$ là chứng chỉ: tổ hợp có dạng $0 \le c$ với $c < 0$, hoặc $0 < 0$. Tên của **bổ đề Farkas** đến từ Julius Farkas, người đã chứng minh một dạng của nó năm 1902 [@farkas1902]. Chứng minh dưới đây dùng phép khử từng biến một, phép khử mà Fourier đã mô tả năm 1826 [@fourier1826] và Motzkin nghiên cứu lại năm 1936 [@motzkin1936].

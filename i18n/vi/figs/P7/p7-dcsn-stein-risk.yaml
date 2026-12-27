@@ -1,0 +1,3 @@
+# The alt text of figs/P7/p7-dcsn-stein-risk.py in Vietnamese.
+alt:
+  p7-dcsn-stein-risk: "Hai đồ thị theo bình phương độ dài của trung bình. Trong mỗi đồ thị, một đường nằm ngang ở độ cao d, và hai đường cong đi lên từ một giá trị nhỏ tại 0 về phía đường này và luôn nằm dưới nó. Đường cong nét đứt bắt đầu thấp hơn đường nét liền rồi nhập vào nó. (a) d = 3, với các giá trị ban đầu 2 và 1.6. (b) d = 10, với các giá trị ban đầu 2 và 1.26."

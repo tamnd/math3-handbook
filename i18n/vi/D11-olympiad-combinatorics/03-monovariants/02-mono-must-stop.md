@@ -1,7 +1,7 @@
 ---
 title: "Những quá trình phải dừng"
 source: content/D11-olympiad-combinatorics/03-monovariants/02-mono-must-stop.md
-source_hash: "9ea349ab"
+source_hash: "b6797d0b"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,6 +69,9 @@ Gọi các số quanh ngũ giác là $v, x, y, z, w$, sao cho bước tác độ
 Số hạng tại $y$ không thay đổi. Bốn số hạng còn lại thay đổi một lượng
 $$ 2y(x - w) + y^2 , \quad 4yv , \quad 4yw , \quad -2y(v - z) + y^2 , $$
 và các lượng này cộng lại bằng $2y^2 + 2y(x + v + w + z) = 2y(v + x + y + z + w) = 2yS$. Vì $y \le -1$ và $S \ge 1$, lượng thay đổi $2yS$ không quá $-2$. Theo @thm:mono-stops áp dụng cho $f/2$, quá trình dừng sau nhiều nhất $f/2$ bước.
+:::
+
+::: lean prop:mono-pentagon
 :::
 
 Chứng minh không quan tâm ta chọn số âm nào ở mỗi bước. Mọi lựa chọn đều làm giảm $f$, nên mọi lần chạy đều dừng. Thật ra cận là $f/(2S)$, vì mỗi bước làm giảm $f$ một lượng $2 \lvert y \rvert S \ge 2S$. Trong @fig:mono-opening, $S = 3$ và $f$ giảm từ 42 một lượng $2 \cdot 3 \cdot 3 = 18$ ở bước đầu tiên và 6 ở mỗi bước trong ba bước còn lại.

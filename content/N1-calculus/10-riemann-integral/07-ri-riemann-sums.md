@@ -9,6 +9,9 @@ Let $P = \{x_0, \dots, x_n\}$ be a partition of $[a, b]$. A choice of points $t_
 $$ S(f, P, t) = \sum_{k=1}^{n} f(t_k) \, \Delta x_k . $$
 :::
 
+::: lean def:riemann-sum
+:::
+
 Since $m_k \le f(t_k) \le M_k$ for each $k$, each Riemann sum lies between the lower and the upper sum:
 $$ L(f, P) \le S(f, P, t) \le U(f, P) . $$ {#eq:ri-riemann-between}
 For an increasing function, the left ends as tags give the lower sum and the right ends give the upper sum. In general the lower sum need not be a Riemann sum, since the infimum need not be a value. @fig:ri-riemann-sum-tags shows four Riemann sums for one partition.
@@ -26,6 +29,9 @@ To say that Riemann sums "tend to the integral as the pieces get small", we need
 ::: definition def:mesh (Mesh)
 The **mesh** of a partition $P$ is the width of its widest piece:
 $$ \operatorname{mesh}(P) = \max \{ \Delta x_k : k = 1, \dots, n \} . $$
+:::
+
+::: lean def:mesh
 :::
 
 A refinement has a mesh that is no larger. The partition into $n$ equal pieces has the mesh $(b - a)/n$. A small mesh is a stronger demand than a small gap for one partition: it asks that all pieces are short, wherever they lie.
@@ -63,6 +69,9 @@ $$ \lim_{n \to \infty} \frac{b - a}{n} \sum_{k=1}^{n} f\Big( a + k \, \frac{b - 
 
 ::: proof
 Let $\varepsilon > 0$ and take $\delta$ from @thm:riemann-sums-converge. Since $\operatorname{mesh}(P_n) \to 0$, there is an $N$ with $\operatorname{mesh}(P_n) < \delta$ for $n \ge N$, and then $|S(f, P_n, t^{(n)}) - \int f| < \varepsilon$.
+:::
+
+::: lean cor:ri-riemann-sequence
 :::
 
 The corollary turns some limits of sums into integrals. The trick is to see the sum as a Riemann sum.

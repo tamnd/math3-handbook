@@ -15,6 +15,9 @@ The last column shows the opposite case: $p \wedge \neg p$, "it rains and it doe
 A formula is a **tautology** when it is true in every row of its truth table. A formula is a **contradiction** when it is false in every row of its truth table.
 :::
 
+::: lean def:tautology
+:::
+
 So $p \vee \neg p$ is a tautology, and $p \wedge \neg p$ is a contradiction. Most formulas are neither: $p \Rightarrow q$ is true in three rows and false in one. A formula is a tautology exactly when its negation is a contradiction, because $\neg$ changes each T in the last column to F.
 
 Tautologies and equivalences are two views of one idea. By the definition of $\Leftrightarrow$, the formula $A \Leftrightarrow B$ is true in a row exactly when $A$ and $B$ have the same value in that row. So $A \equiv B$ holds exactly when $A \Leftrightarrow B$ is a tautology. The Go program of @sec:not-and-or tests an equivalence in this way.
@@ -35,6 +38,9 @@ We trust this argument without knowing $n$. Its form is "$p \Rightarrow q$, and 
 
 ::: definition def:stmt-valid-argument (Valid argument)
 An argument with premises $A_1, \dots, A_n$ and conclusion $B$ is a **valid argument** when $B$ is true in each row of the truth table where all of $A_1, \dots, A_n$ are true. In other words, the formula $(A_1 \wedge \dots \wedge A_n) \Rightarrow B$ is a tautology.
+:::
+
+::: lean def:stmt-valid-argument
 :::
 
 A valid argument does not promise a true conclusion. It promises a true conclusion only when the premises are true. "If 7 is even, then 49 is even; 7 is even; so 49 is even" is valid, and its conclusion is false, because its second premise is false. This split is the frame of every proof: the logic must be valid, and the facts we start from must be true.

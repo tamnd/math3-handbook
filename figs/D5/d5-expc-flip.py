@@ -19,7 +19,7 @@ assert TRACE[25][0] == 87 and TRACE[25][-1] == 0 and len(TRACE[25]) - 1 == 51
 assert TRACE[50][0] == 180 and TRACE[50][-1] == 50
 assert all(a > b for t in TRACE.values() for a, b in zip(t, t[1:]))
 
-ALT = ("Two falling chains of points over the number of flips. The lower one starts at 87 and ends at 0 after 51 flips. The "
+ALT = ("Two falling lines over the number of flips. The lower one starts at 87 and ends at 0 after 51 flips. The "
        "upper one starts at 180 and ends at 50 after 86 flips.")
 assert len(TRACE[50]) - 1 == 86
 

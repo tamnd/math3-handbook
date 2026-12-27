@@ -22,12 +22,18 @@ A puzzle or a game with one player has positions and rules for going from one po
 A process is a set $S$ of states together with a set of moves: each move takes a state $s$ to a state $t$. The **state graph** of the process is the directed graph with vertex set $S$ and an edge from $s$ to $t$ for each move from $s$ to $t$. A state $t$ is reachable from $s$ if a finite sequence of moves, possibly empty, takes $s$ to $t$, that is, if the state graph has a directed [[walk|walk]] from $s$ to $t$.
 :::
 
+::: lean def:ivt-state-graph
+:::
+
 In the board game the states are the lists of numbers that can stand on the board, in any order, and a move is one erasure. In the fifteen puzzle the states are the arrangements of the tiles and the empty cell.
 
 Often each move can be undone by another move. In the fifteen puzzle we slide the tile back. Then every edge of the state graph has a reverse edge, and we may read the graph as an undirected graph. The states reachable from $s$ are then the [[connected-component|connected component]] of $s$, and being reachable is an [[equivalence-relation|equivalence relation]]. The board game cannot be undone, since each move makes the board shorter.
 
 ::: definition def:ivt-invariant (Invariant of a process)
 A function $f$ on the set of states of a process is an **invariant of a process** if $f(t) = f(s)$ for every move from a state $s$ to a state $t$.
+:::
+
+::: lean def:ivt-invariant
 :::
 
 The values of $f$ can be numbers, residues, pairs of residues or anything else. The definition asks for one thing only: no single move changes $f$.

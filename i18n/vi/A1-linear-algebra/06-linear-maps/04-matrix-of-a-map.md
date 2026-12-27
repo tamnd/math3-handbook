@@ -1,7 +1,7 @@
 ---
 title: Ma trận của ánh xạ tuyến tính
 source: content/A1-linear-algebra/06-linear-maps/04-matrix-of-a-map.md
-source_hash: "dbb5c8b6"
+source_hash: "00d75b77"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Một ánh xạ tuyến tính từ $\mathcal{P}_3$ vào $\mathcal{P}_2$ không t
 Cho $T \colon V \to W$ là ánh xạ tuyến tính. **Ma trận của ánh xạ tuyến tính** $T$ theo các cơ sở $\mathcal{B}$ và $\mathcal{C}$ là ma trận $[T]_{\mathcal{C}\mathcal{B}}$ cỡ $m \times n$ có cột $j$ là vectơ tọa độ $[T\mathbf{v}_j]_{\mathcal{C}}$ của ảnh của $\mathbf{v}_j$.
 :::
 
+::: lean def:matrix-of-map
+:::
+
 Như vậy phần tử $(i, j)$ của $[T]_{\mathcal{C}\mathcal{B}}$ là hệ số $a_{ij}$ trong $T\mathbf{v}_j = a_{1j}\mathbf{w}_1 + \dots + a_{mj}\mathbf{w}_m$. Cơ sở của tập đích được viết trước, cơ sở của tập nguồn viết sau, để hai chữ $\mathcal{B}$ đứng cạnh nhau trong công thức tiếp theo. Với một toán tử trên $V$, ta dùng cùng một cơ sở hai lần và viết $[T]_{\mathcal{B}}$ thay cho $[T]_{\mathcal{B}\mathcal{B}}$. Với một ánh xạ từ $\mathbb{R}^n$ vào $\mathbb{R}^m$ theo các cơ sở chính tắc, tọa độ của một vectơ chính là các thành phần của nó, và $[T]_{\mathcal{C}\mathcal{B}}$ là ma trận chính tắc của @thm:matrix-of-map.
 
 ::: proposition prop:matrix-coordinates (Ma trận tác động lên tọa độ)
@@ -50,6 +53,9 @@ $$ [T\mathbf{v}]_{\mathcal{C}} = [T]_{\mathcal{C}\mathcal{B}}\,[\mathbf{v}]_{\ma
 
 ::: proof
 Đặt $[\mathbf{v}]_{\mathcal{B}} = (c_1, \dots, c_n)$, tức là $\mathbf{v} = \sum c_j\mathbf{v}_j$. Theo @eq:linear-combination-map, $T\mathbf{v} = \sum c_j\,T\mathbf{v}_j$. Theo @prop:coordinates-linear, tọa độ bảo toàn tổng và bội, nên $[T\mathbf{v}]_{\mathcal{C}} = \sum c_j\,[T\mathbf{v}_j]_{\mathcal{C}}$. Đây là tổ hợp các cột của $[T]_{\mathcal{C}\mathcal{B}}$ với các hệ số $c_j$, tức là $[T]_{\mathcal{C}\mathcal{B}}\,[\mathbf{v}]_{\mathcal{B}}$.
+:::
+
+::: lean prop:matrix-coordinates
 :::
 
 Giờ đây, để tác động $T$, ta có thể lấy tọa độ, nhân với ma trận, rồi đọc kết quả theo cơ sở $\mathcal{C}$. Ma trận lưu toàn bộ ánh xạ trong $mn$ số.
@@ -77,6 +83,9 @@ $$ [S \circ T]_{\mathcal{D}\mathcal{B}} = [S]_{\mathcal{D}\mathcal{C}}\,[T]_{\ma
 
 ::: proof
 Cột $j$ của vế trái là $[S(T\mathbf{v}_j)]_{\mathcal{D}}$. Theo @eq:matrix-coordinates, áp dụng cho $S$ rồi cho $T$, nó bằng $[S]_{\mathcal{D}\mathcal{C}}\,[T\mathbf{v}_j]_{\mathcal{C}} = [S]_{\mathcal{D}\mathcal{C}}\,[T]_{\mathcal{C}\mathcal{B}}\,[\mathbf{v}_j]_{\mathcal{B}}$. Vì $[\mathbf{v}_j]_{\mathcal{B}} = \mathbf{e}_j$, đây là cột $j$ của tích ở vế phải.
+:::
+
+::: lean thm:composition-matrix
 :::
 
 Các cơ sở ở giữa khớp nhau: $\mathcal{C}$ là cơ sở của tập đích của $T$ và là cơ sở của tập nguồn của $S$. Trong @eq:composition-matrix, hai chữ $\mathcal{C}$ gặp nhau ở giữa, giống như hai cỡ $n$ ở giữa gặp nhau trong tích của ma trận cỡ $m \times n$ với ma trận cỡ $n \times p$.

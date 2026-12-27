@@ -10,6 +10,9 @@ The alternating series test does not apply, and the comparison tests need terms 
 The series $\sum a_n$ is **absolutely convergent**, or converges absolutely, when the series $\sum |a_n|$ converges.
 :::
 
+::: lean def:absolute-convergence
+:::
+
 ::: proposition prop:absolute-implies-convergent (Absolute convergence implies convergence)
 If $\sum a_n$ converges absolutely, then it converges, and $\bigl|\sum_{n=1}^\infty a_n\bigr| \le \sum_{n=1}^\infty |a_n|$.
 :::
@@ -36,6 +39,9 @@ With this proposition every test of the last two sections becomes a test for ser
 A series that converges but does not converge absolutely is **conditionally convergent**.
 :::
 
+::: lean def:conditional-convergence
+:::
+
 The alternating harmonic series $1 - \frac12 + \frac13 - \cdots$ is the standard example: it converges by @thm:alternating-series-test, and the series of its sizes is the harmonic series, which diverges. The same holds for $\sum (-1)^{n+1}/\sqrt n$. The non-example in the other direction is $\sum (-1)^n$: its sizes do not tend to 0, so it is neither absolutely nor conditionally convergent; it diverges.
 
 ## Changing the order of the terms
@@ -48,6 +54,9 @@ This is half of the alternating harmonic series. Precisely, the partial sum afte
 
 ::: definition def:rearrangement (Rearrangement)
 Let $\sigma : \{1, 2, 3, \dots\} \to \{1, 2, 3, \dots\}$ be a bijection. The series $\sum_{n=1}^\infty a_{\sigma(n)}$ is a **rearrangement** of the series $\sum_{n=1}^\infty a_n$.
+:::
+
+::: lean def:rearrangement
 :::
 
 The bijection says that each term $a_k$ appears exactly once in the new series, at the place $n = \sigma^{-1}(k)$. For the series above, $\sigma$ lists the indices $1, 2, 4, 3, 6, 8, 5, 10, 12, \dots$.
@@ -64,6 +73,9 @@ $$ |t_m - s_N| \le \sum_{k > N} |a_k| < \varepsilon , \qquad |t_m - L| \le |t_m 
 So $t_m \to L$. The same argument for the terms $|a_{\sigma(n)}|$ shows that $\sum |a_{\sigma(n)}|$ converges.
 :::
 
+::: lean prop:ser-rearrange-absolute
+:::
+
 ## Riemann's theorem
 
 For conditionally convergent series the opposite holds, in the strongest form. @fig:ser-rearrangement shows a rearrangement of $1 - \frac12 + \frac13 - \cdots$ whose sum is 2. The rule is greedy: take positive terms in their order until the sum passes 2, then negative terms until it falls to 2 or below, and repeat.
@@ -74,6 +86,9 @@ A rearrangement of $1 - \tfrac12 + \tfrac13 - \cdots$ with the sum 2, for 240 te
 
 ::: theorem thm:riemann-rearrangement (Riemann's rearrangement theorem)
 Let $\sum a_n$ be conditionally convergent, and let $c$ be a real number. Then there is a rearrangement of $\sum a_n$ that converges to $c$.
+:::
+
+::: lean thm:riemann-rearrangement
 :::
 
 The proof is longer than the others in this chapter. On a first reading, the figure and the greedy rule are the main points.

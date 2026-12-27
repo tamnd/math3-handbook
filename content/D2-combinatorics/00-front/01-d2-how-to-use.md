@@ -50,7 +50,7 @@ Each chapter has the same parts.
 
 Some sections have the mark of another book, as "Link: N1". These Link sections use calculus from N1 Calculus or probability from P1 Probability, which this book does not need. They show where a result goes when the series are functions of a complex or real variable. Chapter 11 has three of them, for the radius of convergence, the saddle point and singularities, and Chapter 12 has one on random trees. You can skip a Link section, and no section without the mark depends on it.
 
-This book has no boxes with Lean code. Many of its theorems are also proved in Lean, a computer program that checks every step of a proof, in the Lean library of the series. F1, Chapter 12 teaches how to read Lean.
+Boxes with the name "In Lean" stand after many statements of this book. Such a box gives the name of the statement in Lean and the statement as Lean reads it, and you can skip it. Many theorems of the book are also proved in Lean, a computer program that checks every step of a proof, in the Lean library of the series. F1, Chapter 12 teaches how to read Lean.
 
 ## How to read
 

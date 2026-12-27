@@ -1,7 +1,7 @@
 ---
 title: Các tiên đề Peano và định lý đệ quy
 source: content/F1-proofs/11-n-to-q/01-peano-axioms.md
-source_hash: "cd7017b0"
+source_hash: "01e797e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Một **hệ Peano** là một tập $P$ cùng với một phần tử $z \in P$
 3. nếu một tập $S \subseteq P$ chứa $z$, và chứa $s(n)$ mỗi khi nó chứa $n$, thì $S = P$.
 
 Ta gọi $z$ là phần tử đầu và $s$ là hàm liền sau của hệ. Tính chất 3 là tiên đề quy nạp.
+:::
+
+::: lean def:peano-system
 :::
 
 Tập $\mathbb{N}$ với phần tử đầu 0 và hàm $n \mapsto n + 1$ là một hệ Peano: ba tính chất chính là các tính chất 3, 2 và 4 của @def:natural-numbers. Những tập khác với những tên gọi khác cũng là hệ Peano. Các số chẵn $\{0, 2, 4, \dots\}$ với phần tử đầu 0 và bước $n \mapsto n + 2$ tạo thành một hệ Peano, và các số $\{1, 2, 3, \dots\}$ với phần tử đầu 1 và bước $n \mapsto n + 1$ cũng vậy. Trong mỗi trường hợp, hình ảnh là chuỗi ở hàng (a) của @fig:peano-chain: một chấm đầu tiên, một mũi tên tới chấm tiếp theo, và cứ thế không bao giờ dừng.
@@ -56,6 +59,9 @@ Chương 7 đã định nghĩa các dãy bằng đệ quy và chứng minh rằn
 ::: theorem thm:recursion-theorem (Định lý đệ quy)
 Cho $(\mathbb{N}, 0, s)$ là một hệ Peano. Cho $X$ là một tập, cho $a \in X$, và cho $g \colon X \to X$ là một hàm. Khi đó có đúng một hàm $f \colon \mathbb{N} \to X$ sao cho
 $$ f(0) = a \quad \text{và} \quad f(s(n)) = g(f(n)) \text{ với mỗi } n \in \mathbb{N} . $$ {#eq:nq-recursion}
+:::
+
+::: lean thm:recursion-theorem
 :::
 
 Ý tưởng của chứng minh là mô tả đồ thị của $f$ bằng hai quy tắc mà nó phải tuân theo, và lấy tập nhỏ nhất tuân theo chúng. Ta gọi một tập $R \subseteq \mathbb{N} \times X$ là đóng nếu

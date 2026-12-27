@@ -56,7 +56,7 @@ Each chapter has the same parts.
 8. A summary.
 9. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, some of them from classic papers and books. Every exercise has a solution or a hint at the end of its chapter.
 
-Chapters 1 to 12 have no boxes with Lean code. Many of their theorems are also proved in the Lean library Mathlib. Lean is a computer program that checks every step of a proof, and each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean, and Chapter 13 of this book teaches how Mathlib writes categories, functors, limits and adjunctions. A few theorems of the book are stated and not proved, and the chapter says so each time. They are Mac Lane's coherence theorem, the Freyd-Mitchell embedding theorem, and the theorem of Gaifman and Hales on free complete Boolean algebras.
+Boxes with the name "In Lean" stand after many statements of this book. Such a box gives the name of the statement in Lean and the statement as Lean reads it, and you can skip it. Many theorems of Chapters 1 to 12 are also proved in the Lean library Mathlib. Lean is a computer program that checks every step of a proof, and each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean, and Chapter 13 of this book teaches how Mathlib writes categories, functors, limits and adjunctions. A few theorems of the book are stated and not proved, and the chapter says so each time. They are Mac Lane's coherence theorem, the Freyd-Mitchell embedding theorem, and the theorem of Gaifman and Hales on free complete Boolean algebras.
 
 ## How to read
 

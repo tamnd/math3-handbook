@@ -1,7 +1,7 @@
 ---
 title: Tìm căn bậc hai modulo p
 source: content/T1-elementary-number-theory/03-quadratic-residues/04-qres-roots.md
-source_hash: "e160a210"
+source_hash: "b325d94a"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $p \equiv 3 \pmod 4$ là một số nguyên tố và $a$ là một thặng d
 
 ::: proof
 Số mũ $(p + 1)/4$ là một số nguyên. Theo tiêu chuẩn Euler, $x^2 = a^{(p+1)/2} = a \cdot a^{(p-1)/2} \equiv a \cdot 1$.
+:::
+
+::: lean prop:qres-root-3-mod-4
 :::
 
 Modulo 23, $2$ là một thặng dư, vì $23 \equiv 7 \pmod 8$. Khi đó $x = 2^6 = 64 \equiv 18$, và $18^2 = 324 = 14 \cdot 23 + 2$. Căn còn lại là $-18 \equiv 5$.

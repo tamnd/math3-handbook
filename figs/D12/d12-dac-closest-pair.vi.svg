@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.24pt" height="186.1pt" viewBox="0 0 226.24 186.1">
 <!-- figure d12-dac-closest-pair from figs/D12/d12-dac-closest-pair.py, function closest; fig:dac-closest-pair -->
-<metadata id="m3-figure">{"name": "d12-dac-closest-pair", "source": "figs/D12/d12-dac-closest-pair.py", "function": "closest", "labels": ["fig:dac-closest-pair"], "sha256": "f030d68d538d852086cb32387b523982f082360e92b47a5f4a30db22511ba3d9", "alt": "Twenty-four dots in a box, cut by a vertical line into a left and a right half of twelve dots each. In each half a short segment joins its closest pair. A shaded band of width 2 delta runs along the line. Over the lower point of the closest pair, a rectangle of width 2 delta and height delta is cut into eight small squares; the closest pair of all points crosses the line inside this rectangle."}</metadata>
+<metadata id="m3-figure">{"name": "d12-dac-closest-pair", "source": "figs/D12/d12-dac-closest-pair.py", "function": "closest", "labels": ["fig:dac-closest-pair"], "sha256": "de36d5b4723ad27fa4f2c8c9b1d2f447f1cb76f249e25d1713170eccc07946c8", "alt": "Twenty-four dots, cut by a dashed vertical line into a left and a right half of twelve dots each. In each half a short segment joins its closest pair. A shaded band of width 2 delta runs along the line. Over the lower point of the closest pair, a rectangle of width 2 delta and height delta is cut into eight small squares; the closest pair of all points crosses the line inside this rectangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Số e
 source: content/N1-calculus/03-completeness/02-cpl-number-e.md
-source_hash: "53e36f4e"
+source_hash: "b5b40465"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Vậy $e_1 < e_2 < \dots$ và $f_1 > f_2 > \dots$. Ngoài ra $e_n < e_n (1 + 1/n
 ::: definition def:euler-number (Số Euler)
 **Số Euler** là giới hạn
 $$ e = \lim_{n \to \infty} \Bigl( 1 + \frac{1}{n} \Bigr)^n . $$
+:::
+
+::: lean def:euler-number
 :::
 
 Vậy số tiền trong tài khoản dừng lại ở một mức: không có số lần cộng lãi nào cho nhiều hơn $e \approx 2.71828$. @fig:cpl-e-sequence cho thấy hai dãy kẹp dần lấy $e$ từ hai phía.

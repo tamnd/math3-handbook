@@ -1,7 +1,7 @@
 ---
 title: Quy tắc tích
 source: content/A1-linear-algebra/07-determinants/06-product-rule.md
-source_hash: "3d7193d8"
+source_hash: "bd14086b"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Ma trận vuông $A$ khả nghịch khi và chỉ khi $\det A \neq 0$.
 
 ::: proof
 Phép khử Gauss-Jordan đưa $A$ về dạng bậc thang rút gọn $R$ của nó, và theo @thm:det-elimination, $\det A$ bằng một số khác không nhân với $\det R$. Nếu $A$ khả nghịch thì $R = I$ theo @thm:invertible-elementary, và $\det A \neq 0$. Nếu $A$ không khả nghịch thì $R \neq I$, nên $R$ có một hàng bằng không và $\det R = 0$, do đó $\det A = 0$.
+:::
+
+::: lean thm:det-invertible
 :::
 
 Điều này bổ sung một khẳng định thứ tám vào danh sách của @thm:invertible-matrix: $A$ khả nghịch khi và chỉ khi $\det A \neq 0$. Ma trận có $\det A = 0$ được gọi là [suy biến]{.idx}.

@@ -1,7 +1,7 @@
 ---
 title: "Từ dự đoán tới chứng minh"
 source: content/D11-olympiad-combinatorics/01-attack/03-atk-guess-to-proof.md
-source_hash: "fc98a006"
+source_hash: "90feba6d"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ với $J(1) = 1$.
 
 ::: proof
 Theo hai đoạn ở trên, một vòng quanh vòng tròn biến trò chơi với $2n$ người thành trò chơi với $n$ người dưới phép đặt lại tên $k \mapsto 2k - 1$. Nó biến trò chơi với $2n + 1$ người thành trò chơi với $n$ người dưới phép đặt lại tên $k \mapsto 2k + 1$. Người sống sót của trò chơi nhỏ là $J(n)$, nên người sống sót của trò chơi lớn là $2J(n) - 1$ hoặc $2J(n) + 1$. Với một người, người đó sống sót.
+:::
+
+::: lean lem:atk-josephus-rec
 :::
 
 ::: proposition prop:atk-josephus (Người sống sót)

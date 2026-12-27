@@ -1,7 +1,7 @@
 ---
 title: "Thứ tự từ điển"
 source: content/D11-olympiad-combinatorics/03-monovariants/04-mono-lex.md
-source_hash: "a8f4d33c"
+source_hash: "f97e7826"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Số quả bóng không phải là một đơn biến, vì một quả bóng nh�
 
 ::: definition def:mono-lex (Thứ tự từ điển)
 Cho $a = (a_1, \dots, a_k)$ và $b = (b_1, \dots, b_k)$ là các danh sách gồm $k$ số tự nhiên, và cho $a \ne b$. Cho $i$ là vị trí đầu tiên mà chúng khác nhau. Khi đó $a < b$ theo thứ tự từ điển nếu $a_i < b_i$.
+:::
+
+::: lean def:mono-lex
 :::
 
 Đây là thứ tự của một cuốn từ điển, với các từ có cùng độ dài: chữ cái đầu tiên quyết định, và các chữ cái sau chỉ có ý nghĩa khi các chữ cái trước trùng nhau. Vậy $(2, 9, 9) < (3, 0, 0)$ và $(3, 0, 5) < (3, 1, 0)$. Hai danh sách khác nhau bất kỳ đều so sánh được, và thứ tự này là một [[total-order|thứ tự toàn phần]] trên $\mathbb{N}^k$.

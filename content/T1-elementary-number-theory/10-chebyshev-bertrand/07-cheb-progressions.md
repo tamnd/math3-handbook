@@ -16,6 +16,9 @@ $$
 where $\zeta$ runs over the primitive $n$th roots of unity.
 :::
 
+::: lean def:cheb-cyclotomic
+:::
+
 So $\Phi_1(x) = x - 1$, $\Phi_2(x) = x + 1$ and $\Phi_4(x) = x^2 + 1$. For a prime $p$, $\Phi_p(x) = 1 + x + \cdots + x^{p - 1}$, the polynomial of @sec:rcp-gauss-sums. Each $n$th root of unity is a primitive $d$th root of unity for exactly one divisor $d$ of $n$, its order. Grouping the $n$ roots of $x^n - 1$ by their order gives
 $$
 x^n - 1 = \prod_{d \mid n} \Phi_d(x) ,
@@ -75,6 +78,9 @@ for a polynomial $g$. Take derivatives: $n x^{n - 1} \equiv (x - a)\bigl(2g(x) +
 So $d = n$. By Fermat's little theorem $a^{q - 1} \equiv 1$, so $n \mid q - 1$.
 :::
 
+::: lean prop:cheb-cyclotomic-divisors
+:::
+
 For example $\Phi_{12}(2) = 13$ and $\Phi_{12}(10) = 9901$, and both are prime and $\equiv 1 \pmod{12}$.
 
 ::: theorem thm:cheb-primes-one-mod-n (Primes congruent to 1)
@@ -85,6 +91,9 @@ For every $n \geq 1$ there are infinitely many primes $p \equiv 1 \pmod n$.
 Let $p_1, \dots, p_r$ be any finite list of primes $\equiv 1 \pmod n$, possibly empty. We find one more. Let $P = n p_1 \cdots p_r$. For every integer $k$, $\Phi_n(kP) \equiv \Phi_n(0) = \pm 1 \pmod P$. Since $\Phi_n$ has leading coefficient 1 and degree $\varphi(n) \geq 1$, $|\Phi_n(kP)| > 1$ for some $k$. Let $q$ be a prime factor of $\Phi_n(kP)$. Then $q \nmid P$, so $q \nmid n$ and $q$ is not on the list. By @prop:cheb-cyclotomic-divisors, $q \equiv 1 \pmod n$.
 :::
 
+::: lean thm:cheb-primes-one-mod-n
+:::
+
 With $n = 8 q_1 \cdots q_r$ this supplies the primes that @sec:qres-sums needed.
 
 ## Dirichlet's theorem
@@ -93,6 +102,9 @@ For other classes the elementary methods give only special cases. The general th
 
 ::: theorem thm:cheb-dirichlet (Dirichlet's theorem)
 Let $n \geq 1$ and $a$ be integers with $\gcd(a, n) = 1$. Then there are infinitely many primes $p \equiv a \pmod n$.
+:::
+
+::: lean thm:cheb-dirichlet
 :::
 
 This is **Dirichlet's theorem** on primes in progressions, proved in 1837 with the characters of the group $(\mathbb{Z}/n\mathbb{Z})^\times$ and the series $\sum \chi(m) m^{-s}$ [@dirichlet1837]. We do not prove it here. T3 proves it. De la Vallée Poussin proved in 1896 the stronger statement that the $\varphi(n)$ classes share the primes equally: the number of primes $p \leq x$ with $p \equiv a \pmod n$, divided by $\pi(x)$, tends to $1/\varphi(n)$ [@vallee1896]. @fig:cheb-progressions shows the four classes modulo 10 below 1000.

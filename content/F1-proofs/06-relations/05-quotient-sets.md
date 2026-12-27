@@ -12,6 +12,9 @@ $$ A/{\sim} = \{[a] : a \in A\} . $$
 The quotient map is the function $q \colon A \to A/{\sim}$ with $q(a) = [a]$.
 :::
 
+::: lean def:quotient-set
+:::
+
 The elements of $A/{\sim}$ are sets, the classes, but we think of each class as one object. The quotient map is surjective, since each class $[a]$ is the value $q(a)$. Two elements have the same value exactly when they are equivalent, by @prop:class-equal-or-disjoint.
 
 ::: example ex:rel-integers-mod-n (The integers modulo n)
@@ -65,6 +68,9 @@ Suppose that you know the natural numbers $\mathbb{N} = \{0, 1, 2, \dots\}$ with
 On $\mathbb{N} \times \mathbb{N}$ let $(a, b) \sim (c, d)$ mean $a + d = b + c$. The integers are the elements of the quotient set $(\mathbb{N} \times \mathbb{N})/{\sim}$.
 :::
 
+::: lean def:int-pair
+:::
+
 We must check that $\sim$ is an equivalence relation. It is reflexive, since $a + b = b + a$, and symmetric, since $a + d = b + c$ gives $c + b = d + a$. For transitivity, let $a + d = b + c$ and $c + f = d + e$. Adding the two equations gives
 $$ a + d + c + f = b + c + d + e . $$
 Now cancel $c + d$ on both sides, which is allowed in $\mathbb{N}$, and get $a + f = b + e$, that is, $(a, b) \sim (e, f)$. @fig:int-from-pairs shows the classes: each class is a diagonal line of the grid $\mathbb{N} \times \mathbb{N}$.
@@ -87,6 +93,9 @@ Let $\sim$ be the relation of @def:int-pair.
 2. Let $(a, b) \sim (a', b')$ and $(c, d) \sim (c', d')$, so $a + b' = b + a'$ and $c + d' = d + c'$. Adding gives $(a + c) + (b' + d') = (b + d) + (a' + c')$, which says $(a + c, b + d) \sim (a' + c', b' + d')$.
 
 3. If $[(m, 0)] = [(k, 0)]$, then $m + 0 = 0 + k$, so $m = k$. The sum is $[(m + k, 0 + 0)] = [(m + k, 0)]$ by the rule of part 2.
+:::
+
+::: lean prop:int-from-pairs
 :::
 
 So the class $[(m, 0)]$ can serve as the natural number $m$, and we write $-m$ for the class $[(0, m)]$. Part 1 says that each integer is $m$ or $-m$ for a natural number $m$, as you expect. Chapter 11 completes this construction: it defines multiplication and the order, proves the rules of arithmetic, and builds the rational numbers from the integers in the same way.

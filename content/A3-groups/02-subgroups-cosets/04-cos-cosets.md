@@ -14,6 +14,9 @@ The left cosets of $\langle s \rangle$ and of $\langle r^2 \rangle$ on the Cayle
 Let $H$ be a subgroup of a group $G$ and $g$ an element of $G$. The **left coset** of $H$ by $g$ is the set $gH = \{gh : h \in H\}$, and the **right coset** is $Hg = \{hg : h \in H\}$. In a group written with $+$, the cosets are $a + H = \{a + h : h \in H\}$.
 :::
 
+::: lean def:cos-left-coset
+:::
+
 In an abelian group $gH = Hg$, and we speak of cosets. The coset $eH$ is $H$ itself. In the Cayley graph, $gH$ is the set of ends of the walks from $g$ that use only arrows labelled by elements of $H$. So the left cosets of $\langle s \rangle$ in $D_4$ are the pairs $\{r^k, r^k s\}$ joined by the lines for $s$.
 
 ::: example ex:cos-coset-examples (Cosets in familiar groups)
@@ -39,12 +42,18 @@ The relation is reflexive, since $a^{-1}a = e \in H$. It is symmetric: if $a^{-1
 The classes of an equivalence relation partition the set (@thm:equivalence-partition), so every element lies in exactly one class, and two classes are equal or disjoint (@prop:class-equal-or-disjoint). Two classes are equal exactly when their elements are related, which is the third claim.
 :::
 
+::: lean prop:cos-cosets-partition
+:::
+
 ::: proposition prop:cos-coset-size (All cosets have the size of the subgroup)
 For each $g$ in $G$, the map $h \mapsto gh$ is a bijection from $H$ to $gH$. So every left coset of a finite subgroup $H$ has $|H|$ elements.
 :::
 
 ::: proof
 The map is onto $gH$ by the definition of $gH$. It is one to one by cancellation: $gh = gh'$ gives $h = h'$.
+:::
+
+::: lean prop:cos-coset-size
 :::
 
 The same proofs work for right cosets, with the relation $ab^{-1} \in H$. To list the left cosets of $H$, take an element $g_1$ and write out $g_1 H$, then take an element $g_2$ not yet listed and write out $g_2 H$, and so on. The elements $g_1, g_2, \dots$ are [coset representatives]{.idx}, one for each coset.
@@ -64,6 +73,9 @@ The two partitions still have the same number of parts, here three. The inverse 
 
 ::: definition def:cos-index (Index)
 The **index** of a subgroup $H$ in $G$, written $[G : H]$, is the number of left cosets of $H$ in $G$. It may be infinite.
+:::
+
+::: lean def:cos-index
 :::
 
 By the argument above, $[G : H]$ is also the number of right cosets. For example $[\mathbb{Z} : 4\mathbb{Z}] = 4$, $[D_n : \langle r \rangle] = 2$, $[S_3 : \langle (1\ 2) \rangle] = 3$ and $[G : \{e\}] = |G|$. A line $L$ through the origin has infinite index in $\mathbb{R}^2$, and so does $\mathbb{Z}$ in $\mathbb{R}$.

@@ -27,6 +27,9 @@ $$ (1 + x)^{p^k m} \equiv (1 + x^{p^k})^m \pmod p . $$
 Compare the coefficients of $x^{p^k}$. On the left it is $\binom{p^k m}{p^k}$. On the right, $x^{p^k}$ appears only in the term $m \, x^{p^k}$, so the coefficient is $m$.
 :::
 
+::: lean lem:syl-binomial-mod-p
+:::
+
 When $p \nmid m$, the lemma says that $p$ does not divide $\binom{p^k m}{p^k}$. This is the only fact about numbers that the existence proof needs.
 
 ## The first theorem
@@ -43,6 +46,9 @@ By @lem:syl-binomial-mod-p, $|X| = \binom{p^k m}{p^k} \equiv m \not\equiv 0 \pmo
 By the orbit-stabilizer theorem (@thm:act-orbit-stabilizer), $|G| = |G \cdot A| \cdot |H|$. Here $p^k$ divides $|G|$ and $p$ does not divide $|G \cdot A|$, so by Euclid's lemma $p^k$ divides $|H|$. In particular $|H| \geq p^k$.
 
 On the other side, pick $a \in A$. For $h \in H$ we have $ha \in hA = A$, and $h \mapsto ha$ is one to one. So $|H| \leq |A| = p^k$. Hence $|H| = p^k$.
+:::
+
+::: lean thm:syl-first
 :::
 
 ::: example ex:syl-first-s3 (The proof for S3 and p = 2)

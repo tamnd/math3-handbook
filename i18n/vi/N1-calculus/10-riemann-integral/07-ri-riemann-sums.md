@@ -1,7 +1,7 @@
 ---
 title: Tổng Riemann
 source: content/N1-calculus/10-riemann-integral/07-ri-riemann-sums.md
-source_hash: "244cc423"
+source_hash: "ad3473a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Tổng dưới và tổng trên cần cận dưới đúng và cận trên đún
 ::: definition def:riemann-sum (Tổng Riemann)
 Cho $P = \{x_0, \dots, x_n\}$ là một phân hoạch của $[a, b]$. Một cách chọn các điểm $t_k \in [x_{k-1}, x_k]$, mỗi đoạn con một điểm, là một bộ điểm đánh dấu, và $P$ cùng với các điểm đánh dấu $t = (t_1, \dots, t_n)$ là một **phân hoạch có đánh dấu**. **Tổng Riemann** của $f$ ứng với phân hoạch có đánh dấu này là
 $$ S(f, P, t) = \sum_{k=1}^{n} f(t_k) \, \Delta x_k . $$
+:::
+
+::: lean def:riemann-sum
 :::
 
 Vì $m_k \le f(t_k) \le M_k$ với mọi $k$, mỗi tổng Riemann nằm giữa tổng dưới và tổng trên:
@@ -30,6 +33,9 @@ và các bài kiểm thử của chương trình Go kiểm tra điều này vớ
 ::: definition def:mesh (Đường kính của phân hoạch)
 Ta gọi **đường kính** của một phân hoạch $P$ là độ rộng của đoạn con rộng nhất của nó:
 $$ \operatorname{mesh}(P) = \max \{ \Delta x_k : k = 1, \dots, n \} . $$
+:::
+
+::: lean def:mesh
 :::
 
 Một phân hoạch mịn hơn có đường kính không lớn hơn. Phân hoạch chia thành $n$ đoạn con bằng nhau có đường kính $(b - a)/n$. Đòi hỏi đường kính nhỏ mạnh hơn đòi hỏi độ chênh nhỏ cho một phân hoạch: nó yêu cầu mọi đoạn con đều ngắn, dù chúng nằm ở đâu.
@@ -67,6 +73,9 @@ $$ \lim_{n \to \infty} \frac{b - a}{n} \sum_{k=1}^{n} f\Big( a + k \, \frac{b - 
 
 ::: proof
 Cho $\varepsilon > 0$ và lấy $\delta$ từ @thm:riemann-sums-converge. Vì $\operatorname{mesh}(P_n) \to 0$, có một $N$ với $\operatorname{mesh}(P_n) < \delta$ khi $n \ge N$, và khi đó $|S(f, P_n, t^{(n)}) - \int f| < \varepsilon$.
+:::
+
+::: lean cor:ri-riemann-sequence
 :::
 
 Hệ quả này biến một số giới hạn của tổng thành tích phân. Mẹo là nhìn ra tổng đó là một tổng Riemann.

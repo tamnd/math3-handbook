@@ -1,7 +1,7 @@
 ---
 title: Hệ phương trình vi phân
 source: content/A1-linear-algebra/09-markov-graphs-odes/04-linear-odes.md
-source_hash: "a1376d17"
+source_hash: "e2a280da"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Nếu $A\mathbf{v} = \lambda\mathbf{v}$ thì $\mathbf{x}(t) = e^{\lambda t}\math
 Mỗi thành phần của $\mathbf{x}$ là $v_ie^{\lambda t}$, có đạo hàm $\lambda v_ie^{\lambda t}$. Vậy $\mathbf{x}'(t) = \lambda e^{\lambda t}\mathbf{v} = e^{\lambda t}A\mathbf{v} = A\mathbf{x}(t)$.
 :::
 
+::: lean prop:dyn-eigen-solution
+:::
+
 Nghiệm $e^{\lambda t}\mathbf{v}$ nằm trên đường thẳng chứa $\mathbf{v}$, và đi ra xa khi $\lambda > 0$ hoặc đi vào khi $\lambda < 0$. Đây là nghiệm thẳng trong @fig:dynamics-opening. Với một cơ sở gồm các vectơ riêng, ta có thể tổ hợp các nghiệm như vậy để khớp với mọi giá trị ban đầu.
 
 ::: proposition prop:dyn-diagonalizable (Giải $\mathbf{x}' = A\mathbf{x}$ bằng vectơ riêng)
@@ -57,6 +60,9 @@ $$ \mathbf{x}(t) = c_1e^{\lambda_1 t}\mathbf{v}_1 + c_2e^{\lambda_2 t}\mathbf{v}
 
 ::: proof
 Theo @prop:dyn-eigen-solution và tính tuyến tính, @eq:dyn-solution là một nghiệm, và tại $t = 0$ nó bằng $\sum c_i\mathbf{v}_i = \mathbf{x}_0$. Để chứng minh tính duy nhất, đặt $P = [\mathbf{v}_1 \cdots \mathbf{v}_n]$ và $D = \operatorname{diag}(\lambda_1, \dots, \lambda_n)$, khi đó $A = PDP^{-1}$. Cho $\mathbf{x}$ là một nghiệm bất kỳ và đặt $\mathbf{y} = P^{-1}\mathbf{x}$. Khi đó $\mathbf{y}' = P^{-1}\mathbf{x}' = P^{-1}PDP^{-1}\mathbf{x} = D\mathbf{y}$. Hệ này nói rằng $y_i' = \lambda_iy_i$ với từng $i$ riêng rẽ, và $y_i(0) = c_i$, vì $\mathbf{y}(0) = P^{-1}\mathbf{x}_0 = (c_1, \dots, c_n)$. Theo @prop:dyn-scalar, $y_i(t) = c_ie^{\lambda_i t}$. Vậy $\mathbf{x} = P\mathbf{y}$ chính là @eq:dyn-solution.
+:::
+
+::: lean prop:dyn-diagonalizable
 :::
 
 Phép đổi biến $\mathbf{y} = P^{-1}\mathbf{x}$ một lần nữa là ý tưởng của @sec:diagonalization: trong cơ sở gồm các vectơ riêng, hệ tách thành $n$ phương trình riêng rẽ, mỗi phương trình cho một tọa độ. Hãy so sánh @eq:dyn-solution với @eq:eig-recurrence: các lũy thừa $\lambda^k$ của một phép lặp trở thành các hàm mũ $e^{\lambda t}$ của một dòng liên tục.
@@ -83,6 +89,9 @@ là nghiệm của $\mathbf{y}' = C\mathbf{y}$ với $\mathbf{y}(0) = \mathbf{y}
 
 ::: proof
 Ký hiệu $R(t)$ là ma trận quay, và đặt $J = \begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$, khi đó $C = aI + bJ$. Đạo hàm của $R(t)$, lấy theo từng phần tử, là $b\begin{bmatrix} -\sin bt & -\cos bt \\ \cos bt & -\sin bt \end{bmatrix} = bJR(t)$. Theo quy tắc đạo hàm của tích, $\mathbf{y}' = ae^{at}R(t)\mathbf{y}_0 + e^{at}bJR(t)\mathbf{y}_0 = (aI + bJ)\mathbf{y}$.
+:::
+
+::: lean prop:dyn-rotation
 :::
 
 Nghiệm quay với tốc độ góc $b$ và độ dài của nó thay đổi theo hệ số $e^{at}$. @sec:matrix-exponential chỉ ra rằng đây là nghiệm duy nhất. Trong tọa độ $\mathbf{x} = P\mathbf{y}$, các đường tròn của $\mathbf{y}$ trở thành elip, và các đường cong của $\mathbf{x}$ là elip hoặc đường xoắn ốc.

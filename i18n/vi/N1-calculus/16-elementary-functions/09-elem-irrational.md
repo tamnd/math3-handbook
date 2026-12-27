@@ -1,7 +1,7 @@
 ---
 title: Các cận của e và pi, và tính vô tỉ của chúng
 source: content/N1-calculus/16-elementary-functions/09-elem-irrational.md
-source_hash: "da4e4161"
+source_hash: "fd27b8d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ Với $0 < x < \pi/2$, $\sin x < x < \tan x$.
 
 ::: proof
 Đặt $g(x) = x - \sin x$ và $h(x) = \tan x - x$. Khi đó $g(0) = h(0) = 0$, $g'(x) = 1 - \cos x > 0$ và $h'(x) = \tan^2 x > 0$ trên $(0, \pi/2)$, theo @eq:elem-tan-derivative. Hàm côsin giảm ngặt trên $[0, \pi]$, nên ở đó $\cos x < 1$, và $\tan x > 0$. Theo @prop:derivative-sign-monotone, $g$ và $h$ tăng ngặt trên $[0, \pi/2)$, nên chúng dương trên $(0, \pi/2)$.
+:::
+
+::: lean prop:elem-sin-x-tan
 :::
 
 Đặt $x = \pi/n$ với $n \ge 3$ và nhân với $n$:
@@ -79,6 +82,9 @@ Ta chứng minh bốn sự kiện.
 4. *$0 < \int_0^\pi f(x) \sin x \, dx < 1$ khi $n$ lớn.* Trên $(0, \pi)$, $x > 0$ và $a - bx = b(\pi - x) > 0$, nên hàm dưới dấu tích phân liên tục và dương, và tích phân dương. Ngoài ra $x(a - bx) = b\,x(\pi - x) \le b\pi^2/4 = a\pi/4$, nên $0 \le f(x)\sin x \le (a\pi/4)^n / n!$, và theo @thm:integral-properties, tích phân không vượt quá $\pi (a\pi/4)^n / n!$. Số này dần tới 0 khi $n \to \infty$, vì $c^n/n! \to 0$ với mỗi $c$, như trong @ex:ser-ratio.
 
 Lấy $n$ đủ lớn để cận trong phần 4 nhỏ hơn 1. Theo phần 1 và phần 3, tích phân là một số nguyên, và theo phần 4, nó nằm ngặt giữa 0 và 1. Đây là một mâu thuẫn.
+:::
+
+::: lean thm:pi-irrational
 :::
 
 @fig:elem-niven-integrand cho thấy hàm dưới dấu tích phân của phần 4, với $a = \pi$ và $b = 1$ (không tồn tại các số nguyên $a$ và $b$ như vậy, nhưng hình dạng thì như nhau). Điểm cao nhất nằm tại $\pi/2$, với độ cao $(\pi^2/4)^n/n!$: 2.467, 3.044, 1.544 và 0.313 với $n = 1, 2, 4, 6$. Cuối cùng giai thừa thắng, như trong @prop:exp-dominates-polynomials.

@@ -12,6 +12,9 @@ Three functions without a largest value. (a) $1/x$ on $(0, 1]$ is continuous and
 Let $f : D \to \mathbb{R}$ and $c \in D$. The function $f$ has a **maximum** at $c$ when $f(x) \le f(c)$ for all $x \in D$, and a **minimum** at $c$ when $f(x) \ge f(c)$ for all $x \in D$. The number $f(c)$ is then the maximum value, or the minimum value, of $f$ on $D$.
 :::
 
+::: lean def:int-extremum
+:::
+
 The maximum value is the supremum of the set of values, when this supremum is a value. The theorem below says that a continuous function on a closed bounded interval avoids all three failures. The proof has two steps. The first excludes the failure of panel (a).
 
 ::: lemma lem:int-bounded (Continuous functions on closed intervals are bounded)
@@ -37,6 +40,9 @@ $$ M - \frac1n < f(x_n) \le M . $$
 By @thm:bolzano-weierstrass a subsequence $(x_{n_k})$ has a limit $c$, and $c \in [a, b]$ as in the proof of the lemma. By @cor:cont-sequential, $f(x_{n_k}) \to f(c)$. The inequalities $M - 1/n_k < f(x_{n_k}) \le M$ and @prop:limit-preserves-le give $M \le f(c) \le M$. So $f(c) = M$, and $f$ has a maximum at $c$. For the minimum, apply this to $-f$.
 :::
 
+::: lean thm:extreme-value
+:::
+
 @fig:int-evt shows the two points of the theorem for a cubic polynomial. The theorem promises the points, and it does not say where they lie.
 
 ::: figure fig:int-evt {fig=n1-evt width=0.8}
@@ -57,6 +63,9 @@ Let $f$ be continuous on $[a, b]$, with minimum value $m$ and maximum value $M$.
 
 ::: proof
 The values lie in $[m, M]$ by the definition of $m$ and $M$. Both $m$ and $M$ are values, and by @thm:intermediate-value on the interval between the points $d$ and $c$, so is each number in between.
+:::
+
+::: lean cor:int-image-closed
 :::
 
 Each hypothesis of @thm:extreme-value is needed, and @fig:int-evt-failures shows what goes wrong without it. An unbounded interval also fails: $x$ on $[0, \infty)$ has no maximum, and $1/(1 + x^2)$ on $[0, \infty)$ has the maximum 1 at 0 but no minimum, since its values approach 0 and never reach it.

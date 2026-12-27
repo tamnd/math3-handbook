@@ -45,6 +45,9 @@ Both terms on the right are at least 0, so each is less than $\varepsilon$, and 
 4. For all $x$ and $y$, $\big| |f(x)| - |f(y)| \big| \le |f(x) - f(y)|$, by the triangle inequality (@thm:reals-triangle). By @lem:ri-oscillation and the remark after it, $U(|f|, P) - L(|f|, P) \le U(f, P) - L(f, P)$ for each $P$. A partition with a small gap for $f$ has a small gap for $|f|$, and @thm:riemann-criterion applies.
 :::
 
+::: lean thm:integral-properties
+:::
+
 Products of integrable functions are integrable too. The proof uses @lem:ri-oscillation in the same way, and it is @exr:ri-product. With part 4 and part 3 you prove $\big| \int_a^b f \big| \le \int_a^b |f|$ in @exr:ri-abs-integral. @fig:ri-integral-additivity shows part 2.
 
 ::: figure fig:ri-integral-additivity {fig=n1-integral-additivity width=0.8}

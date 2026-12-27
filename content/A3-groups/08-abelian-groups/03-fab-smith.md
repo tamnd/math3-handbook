@@ -23,6 +23,9 @@ An $m \times n$ matrix $D$ of integers is in **Smith form** when $d_{ij} = 0$ fo
 $$ d_1 \mid d_2 \mid \dots \mid d_r . $$
 :::
 
+::: lean def:fab-smith-form
+:::
+
 Since every integer divides $0$ and $0$ divides only $0$, the zero entries of the diagonal come last. For example, $\operatorname{diag}(1, 2, 6, 0)$ is in Smith form, and $\operatorname{diag}(2, 3)$ is not, since $2$ does not divide $3$.
 
 ::: theorem thm:fab-smith (Smith form)

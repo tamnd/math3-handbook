@@ -1,7 +1,7 @@
 ---
 title: Nguyên lý sắp thứ tự tốt
 source: content/F1-proofs/07-induction/04-well-ordering.md
-source_hash: "6fc6ca26"
+source_hash: "011a934b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Hãy lấy một tập số tự nhiên bất kỳ có ít nhất một phần t
 
 ::: definition def:least-element
 Cho $S$ là một tập con của $\mathbb{N}$. Một phần tử $m \in S$ là một **phần tử nhỏ nhất** của $S$ nếu $m \leq s$ với mỗi $s \in S$.
+:::
+
+::: lean def:least-element
 :::
 
 Một tập có nhiều nhất một phần tử nhỏ nhất: nếu $m$ và $m'$ đều là phần tử nhỏ nhất thì $m \leq m'$ và $m' \leq m$, nên $m = m'$. Ta viết $\min S$ cho phần tử nhỏ nhất khi nó tồn tại.
@@ -60,6 +63,9 @@ Giả sử mỗi tập con khác rỗng của $\mathbb{N}$ đều có một ph�
 
 ::: proof
 Đặt $C = \{n \in \mathbb{N} : P(n) \text{ sai}\}$, tập các phản ví dụ. Giả sử $C$ khác rỗng. Khi đó $C$ có một phần tử nhỏ nhất $m$. Vì $P(0)$ đúng nên $m \neq 0$, do đó $m = k + 1$ với một $k \in \mathbb{N}$ nào đó. Vì $k < m$ và $m$ là phản ví dụ nhỏ nhất nên $k \notin C$, do đó $P(k)$ đúng. Khi đó $P(k + 1) = P(m)$ đúng, nên $m \notin C$. Đây là một mâu thuẫn, nên $C$ là tập rỗng.
+:::
+
+::: lean prop:well-ordering-gives-induction
 :::
 
 ## Phản ví dụ nhỏ nhất

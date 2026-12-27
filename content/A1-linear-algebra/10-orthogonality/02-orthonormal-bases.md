@@ -10,10 +10,16 @@ Write $\mathbf{v} = (1, 2, 3)$ in the basis $\mathbf{u}_1 = (1, 1, 1)$, $\mathbf
 A list $\mathbf{u}_1, \dots, \mathbf{u}_k$ of vectors of an inner product space is an **orthogonal set** when $\langle \mathbf{u}_i, \mathbf{u}_j \rangle = 0$ for all $i \neq j$.
 :::
 
+::: lean def:orthogonal-set
+:::
+
 ::: definition def:orthonormal (Orthonormal list and orthonormal basis)
 A list $\mathbf{q}_1, \dots, \mathbf{q}_k$ is **orthonormal** when it is an orthogonal set of unit vectors:
 $$ \langle \mathbf{q}_i, \mathbf{q}_j \rangle = \begin{cases} 1 & \text{if } i = j, \\ 0 & \text{if } i \neq j. \end{cases} $$ {#eq:orth-orthonormal}
 An **orthonormal basis** of an inner product space $V$ is an orthonormal list that is a [[basis]] of $V$.
+:::
+
+::: lean def:orthonormal
 :::
 
 We use the letter $\mathbf{q}$ for the vectors of an orthonormal list. An orthogonal set can hold the zero vector, but an orthonormal list cannot, since each of its vectors has length 1. If $\mathbf{u}_1, \dots, \mathbf{u}_k$ is an orthogonal set of nonzero vectors, then $\mathbf{u}_1 / \lVert \mathbf{u}_1 \rVert, \dots, \mathbf{u}_k / \lVert \mathbf{u}_k \rVert$ is orthonormal: dividing by a positive number keeps the inner products 0 and makes the lengths 1.
@@ -38,6 +44,9 @@ $$ c_1 \langle \mathbf{u}_1, \mathbf{u}_j \rangle + \dots + c_k \langle \mathbf{
 Each term with $i \neq j$ is 0, so $c_j \langle \mathbf{u}_j, \mathbf{u}_j \rangle = 0$. Since $\mathbf{u}_j \neq \mathbf{0}$, positivity gives $\langle \mathbf{u}_j, \mathbf{u}_j \rangle > 0$, and so $c_j = 0$. This holds for each $j$. The last part follows from @cor:n-vectors-basis: $n$ independent vectors in a space of dimension $n$ form a basis.
 :::
 
+::: lean thm:orthogonal-independent
+:::
+
 The theorem tells you, for example, that the functions $1, \cos x, \sin x, \dots, \cos nx, \sin nx$ are independent, a fact that is not easy to see from their graphs.
 
 ## Coordinates by inner products
@@ -53,6 +62,9 @@ $$ \mathbf{v} = \langle \mathbf{v}, \mathbf{q}_1 \rangle \mathbf{q}_1 + \dots + 
 
 ::: proof
 Since the $\mathbf{u}_i$ form a basis, $\mathbf{v} = c_1\mathbf{u}_1 + \dots + c_n\mathbf{u}_n$ for some numbers $c_i$. The inner product with $\mathbf{u}_j$ gives $\langle \mathbf{v}, \mathbf{u}_j \rangle = c_j \langle \mathbf{u}_j, \mathbf{u}_j \rangle$, as in the proof of @thm:orthogonal-independent. Divide by $\langle \mathbf{u}_j, \mathbf{u}_j \rangle > 0$. For an orthonormal basis each $\langle \mathbf{q}_j, \mathbf{q}_j \rangle$ is 1.
+:::
+
+::: lean prop:orth-coordinates
 :::
 
 So the $j$-th [[coordinate-vector|coordinate]] of $\mathbf{v}$ in an orthonormal basis is $\langle \mathbf{v}, \mathbf{q}_j \rangle$, the length of the shadow of $\mathbf{v}$ on the line of $\mathbf{q}_j$, with a sign. @fig:orthonormal-coordinates shows this in the plane.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208.94pt" height="161.78pt" viewBox="0 0 208.94 161.78">
 <!-- figure d2-ptid-pentagonal-numbers from figs/D2/d2-ptid-pentagonal-numbers.py, function pentagons; fig:ptid-pentagonal-numbers -->
-<metadata id="m3-figure">{"name": "d2-ptid-pentagonal-numbers", "source": "figs/D2/d2-ptid-pentagonal-numbers.py", "function": "pentagons", "labels": ["fig:ptid-pentagonal-numbers"], "sha256": "6627aafa373f634adb2854ba8d85b32ef20fd0cfbda6056f2b66747366576a0a", "alt": "Four nested regular pentagons that share their bottom left corner. The dots on their sides are coloured by pentagon: 1 dot, then 4 more, then 7 more, then 10 more, for totals of 1, 5, 12 and 22."}</metadata>
+<metadata id="m3-figure">{"name": "d2-ptid-pentagonal-numbers", "source": "figs/D2/d2-ptid-pentagonal-numbers.py", "function": "pentagons", "labels": ["fig:ptid-pentagonal-numbers"], "sha256": "f5cd6789487373c77ecbfb50b9eaa14e0aab356b75b1970d9cd236908d4089ed", "alt": "Four nested regular pentagons that share their left corner. The dots on their sides are coloured by pentagon: 1 dot, then 4 more, then 7 more, then 10 more, for totals of 1, 5, 12 and 22."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

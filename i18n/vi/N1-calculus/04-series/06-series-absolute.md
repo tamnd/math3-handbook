@@ -1,7 +1,7 @@
 ---
 title: Hội tụ tuyệt đối và bán hội tụ
 source: content/N1-calculus/04-series/06-series-absolute.md
-source_hash: "1e311f0a"
+source_hash: "b7bbfdb5"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Tiêu chuẩn Leibniz không áp dụng được, và các tiêu chuẩn so sán
 
 ::: definition def:absolute-convergence (Hội tụ tuyệt đối)
 Chuỗi $\sum a_n$ **hội tụ tuyệt đối** khi chuỗi $\sum |a_n|$ hội tụ.
+:::
+
+::: lean def:absolute-convergence
 :::
 
 ::: proposition prop:absolute-implies-convergent (Hội tụ tuyệt đối kéo theo hội tụ)
@@ -40,6 +43,9 @@ Nhờ mệnh đề này, mỗi tiêu chuẩn của hai mục trước trở thà
 Một chuỗi hội tụ nhưng không hội tụ tuyệt đối được gọi là **bán hội tụ**.
 :::
 
+::: lean def:conditional-convergence
+:::
+
 Chuỗi điều hòa đan dấu $1 - \frac12 + \frac13 - \cdots$ là ví dụ tiêu biểu: nó hội tụ theo @thm:alternating-series-test, và chuỗi các độ lớn của nó là chuỗi điều hòa, một chuỗi phân kỳ. Điều tương tự đúng với $\sum (-1)^{n+1}/\sqrt n$. Phản ví dụ theo chiều ngược lại là $\sum (-1)^n$: độ lớn các số hạng của nó không dần tới 0, nên nó không hội tụ tuyệt đối mà cũng không bán hội tụ; nó phân kỳ.
 
 ## Đổi thứ tự các số hạng
@@ -52,6 +58,9 @@ $$ \Bigl(1 - \frac12\Bigr) - \frac14 + \Bigl(\frac13 - \frac16\Bigr) - \frac18 +
 
 ::: definition def:rearrangement (Chuỗi sắp xếp lại)
 Cho $\sigma : \{1, 2, 3, \dots\} \to \{1, 2, 3, \dots\}$ là một song ánh. Chuỗi $\sum_{n=1}^\infty a_{\sigma(n)}$ là một **chuỗi sắp xếp lại** của chuỗi $\sum_{n=1}^\infty a_n$.
+:::
+
+::: lean def:rearrangement
 :::
 
 Song ánh nói rằng mỗi số hạng $a_k$ xuất hiện đúng một lần trong chuỗi mới, tại vị trí $n = \sigma^{-1}(k)$. Với chuỗi ở trên, $\sigma$ liệt kê các chỉ số $1, 2, 4, 3, 6, 8, 5, 10, 12, \dots$.
@@ -68,6 +77,9 @@ $$ |t_m - s_N| \le \sum_{k > N} |a_k| < \varepsilon , \qquad |t_m - L| \le |t_m 
 Vậy $t_m \to L$. Cùng lập luận đó áp dụng cho các số hạng $|a_{\sigma(n)}|$ cho thấy $\sum |a_{\sigma(n)}|$ hội tụ.
 :::
 
+::: lean prop:ser-rearrange-absolute
+:::
+
 ## Định lý Riemann
 
 Với các chuỗi bán hội tụ, điều ngược lại xảy ra, và ở dạng mạnh nhất. @fig:ser-rearrangement cho thấy một chuỗi sắp xếp lại của $1 - \frac12 + \frac13 - \cdots$ có tổng bằng 2. Quy tắc là tham lam: lấy các số hạng dương theo thứ tự của chúng cho tới khi tổng vượt 2, rồi lấy các số hạng âm cho tới khi tổng giảm xuống 2 hoặc thấp hơn, và lặp lại.
@@ -78,6 +90,9 @@ Một chuỗi sắp xếp lại của $1 - \tfrac12 + \tfrac13 - \cdots$ có t�
 
 ::: theorem thm:riemann-rearrangement (Định lý sắp xếp lại của Riemann)
 Cho $\sum a_n$ là một chuỗi bán hội tụ, và $c$ là một số thực. Khi đó có một chuỗi sắp xếp lại của $\sum a_n$ hội tụ về $c$.
+:::
+
+::: lean thm:riemann-rearrangement
 :::
 
 Chứng minh này dài hơn các chứng minh khác trong chương. Khi đọc lần đầu, hình vẽ và quy tắc tham lam là những điểm chính.

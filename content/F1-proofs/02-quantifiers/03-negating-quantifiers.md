@@ -25,6 +25,9 @@ Let $P(x)$ be a predicate on a domain $D$. Then $\neg \, \exists x \, P(x)$ and 
 The statement $\exists x \, P(x)$ is false exactly when there is no object $a$ of $D$ with $P(a)$ true. That is the case exactly when $P(a)$ is false for each $a$, that is, when $\neg P(a)$ is true for each $a$. This is the meaning of $\forall x \, \neg P(x)$.
 :::
 
+::: lean prop:negate-exists
+:::
+
 On the domain 1, 2, 3 the two propositions are De Morgan's laws of @prop:de-morgan-logic:
 $$ \neg \bigl( P(1) \wedge P(2) \wedge P(3) \bigr) \equiv \neg P(1) \vee \neg P(2) \vee \neg P(3) , $$
 and the same with "and" and "or" exchanged. So the swap rule is De Morgan's law for a long "and" and a long "or". @fig:quant-negation-swap draws it as a move of the sign $\neg$ from left to right, past each quantifier. At each step the quantifier changes.

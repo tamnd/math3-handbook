@@ -9,6 +9,9 @@ Let $U$ and $W$ be subspaces of a vector space $V$. The **sum of two subspaces**
 $$ U + W = \{\, \mathbf{u} + \mathbf{w} : \mathbf{u} \in U, \ \mathbf{w} \in W \,\}. $$
 :::
 
+::: lean def:subspace-sum
+:::
+
 The intersection $U \cap W$ is the set of the vectors that lie in both $U$ and $W$.
 
 ::: proposition prop:sum-intersection (Sum and intersection)
@@ -21,6 +24,9 @@ $$ (\mathbf{u}_1 + \mathbf{w}_1) + (\mathbf{u}_2 + \mathbf{w}_2) = (\mathbf{u}_1
 by rules 1, 2 and 7, and $\mathbf{u}_1 + \mathbf{u}_2$ and $c\mathbf{u}_1$ are in $U$, while $\mathbf{w}_1 + \mathbf{w}_2$ and $c\mathbf{w}_1$ are in $W$. So $U + W$ is a subspace. It contains each $\mathbf{u} = \mathbf{u} + \mathbf{0}$ of $U$ and each $\mathbf{w} = \mathbf{0} + \mathbf{w}$ of $W$. A subspace $X$ that contains $U$ and $W$ contains each sum $\mathbf{u} + \mathbf{w}$, by condition 2 of the test, so $U + W \subseteq X$.
 
 The intersection contains $\mathbf{0}$, which lies in both. If $\mathbf{v}_1$ and $\mathbf{v}_2$ lie in $U$ and in $W$, then $\mathbf{v}_1 + \mathbf{v}_2$ and $c\mathbf{v}_1$ lie in $U$, since $U$ is a subspace, and in $W$ for the same reason. So $U \cap W$ is a subspace. A subspace inside both $U$ and $W$ lies inside $U \cap W$ by the definition of the intersection.
+:::
+
+::: lean prop:sum-intersection
 :::
 
 For spans the sum is easy to describe. A vector of $\operatorname{span}(\mathbf{u}_1, \dots, \mathbf{u}_k) + \operatorname{span}(\mathbf{w}_1, \dots, \mathbf{w}_l)$ is a combination of the $\mathbf{u}_i$ plus a combination of the $\mathbf{w}_j$, which is a combination of the joined list. So
@@ -51,6 +57,9 @@ Each vector of $U + W$ is a sum $\mathbf{u} + \mathbf{w}$, but the two parts nee
 
 ::: definition def:direct-sum-two (Direct sum of two subspaces)
 Let $U$ and $W$ be subspaces of a vector space $V$. The sum $U + W$ is direct when each vector of $U + W$ is $\mathbf{u} + \mathbf{w}$ with $\mathbf{u}$ in $U$ and $\mathbf{w}$ in $W$ in only one way. We then write $U \oplus W$ for the sum. If the sum is direct and $U + W = V$, we say that $V$ is the **direct sum** of $U$ and $W$, and we write $V = U \oplus W$.
+:::
+
+::: lean def:direct-sum-two
 :::
 
 The next theorem turns the uniqueness of every splitting into a test on one subspace.

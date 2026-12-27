@@ -1,7 +1,7 @@
 ---
 title: Số pi
 source: content/N1-calculus/16-elementary-functions/06-elem-pi.md
-source_hash: "e5b27dbe"
+source_hash: "e33ab05a"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Về các cận, $\cos \sqrt 2 \ge 1 - \tfrac22 = 0$, và thực ra $\cos \sqrt 
 **Số pi** là $\pi = 2z$, trong đó $z$ là không điểm của côsin trong $[0, 2]$ ở @thm:pi-well-defined. Vậy $\cos(\pi/2) = 0$, và $2.828 < \pi < 3.185$.
 :::
 
+::: lean def:pi
+:::
+
 @fig:elem-first-zero-cos minh họa chứng minh: hai tổng riêng của chuỗi côsin kẹp không điểm của nó. Thêm hai số hạng của chuỗi, theo cùng cách đó ta được $1.56990 < \pi/2 < 1.57083$, nên $3.1398 < \pi < 3.1417$. Giá trị đúng là $\pi = 3.14159265\dots$.
 
 ::: figure fig:elem-first-zero-cos {fig=n1-first-zero-cos width=0.8}
@@ -50,6 +53,9 @@ $$ \sin(x + \pi) = -\sin x , \quad \cos(x + \pi) = -\cos x , \quad \sin(x + 2\pi
 Phần 3 suy ra từ @eq:elem-quarter-turn với $x = \pi/2$ và $x = \pi$. Với phần 2: hàm côsin là hàm chẵn và dương trên $[0, \pi/2)$, nên nó dương trên $(-\pi/2, \pi/2)$. Vì $\sin x = \cos(x - \pi/2)$ theo @eq:elem-quarter-turn, hàm sin dương trên $(0, \pi)$. Từ $\sin(x + \pi) = -\sin x$, nó âm trên $(\pi, 2\pi)$. Vậy trong $[0, 2\pi)$, hàm sin chỉ bằng 0 tại 0 và $\pi$, và theo tính tuần hoàn, các không điểm của nó là các $k\pi$. Từ đó suy ra các không điểm của $\cos x = \sin(x + \pi/2)$. Với phần 1, chu kỳ $2\pi$ có trong @eq:elem-periodic. Nếu $p > 0$ là một chu kỳ của $\sin$, thì $\sin p = \sin 0 = 0$, nên $p = k\pi$ với $k \ge 1$. Với $p = \pi$, $\sin(x + \pi) = -\sin x$ khác $\sin x$ tại $x = \pi/2$; vậy $p \ge 2\pi$. Với côsin cũng vậy.
 :::
 
+::: lean prop:elem-periodic
+:::
+
 @fig:elem-sin-cos cho thấy hai hàm trên hai chu kỳ. Đồ thị của $\cos$ là đồ thị của $\sin$ dịch sang trái $\pi/2$, đó chính là @eq:elem-quarter-turn.
 
 ::: figure fig:elem-sin-cos {fig=n1-sin-cos width=1}
@@ -68,6 +74,9 @@ Với mỗi điểm $(a, b)$ có $a^2 + b^2 = 1$, có đúng một $t \in [0, 2\
 Trên $[0, \pi]$, hàm côsin liên tục và giảm ngặt từ $\cos 0 = 1$ đến $\cos \pi = -1$, vì $\cos' = -\sin < 0$ trên $(0, \pi)$. Vậy có đúng một $s \in [0, \pi]$ với $\cos s = a$, và $\sin s = \sqrt{1 - a^2} = |b|$, vì $\sin s \ge 0$. Nếu $b \ge 0$, lấy $t = s$. Nếu $b < 0$, thì $s \ne 0, \pi$; lấy $t = 2\pi - s \in (\pi, 2\pi)$, khi đó $\cos t = \cos s = a$ và $\sin t = -\sin s = b$. Về tính duy nhất: một $t \in [0, \pi]$ có $\sin t \ge 0$ và được xác định bởi $\cos t = a$; một $t \in (\pi, 2\pi)$ có $\sin t < 0$, và $2\pi - t \in (0, \pi)$ được xác định bởi $\cos(2\pi - t) = a$.
 :::
 
+::: lean prop:elem-circle
+:::
+
 @fig:elem-unit-circle cho thấy điểm ứng với $t = 1$, tại $(\cos 1, \sin 1) = (0.5403, 0.8415)$. Trong N2, ta tính độ dài của cung tròn từ $(1, 0)$ đến $(\cos t, \sin t)$ và thấy rằng nó bằng $t$. Khi đó $t$ là số đo góc tính bằng radian, chu vi của đường tròn đơn vị là $2\pi$, và định nghĩa $\pi$ ở phổ thông trùng với định nghĩa của ta. Cho đến lúc đó, góc là số $t$ của @prop:elem-circle.
 
 ::: figure fig:elem-unit-circle {fig=n1-unit-circle width=0.5}
@@ -83,6 +92,9 @@ Phương pháp của @alg:exp-series cũng dùng được cho hàm sin, với ch
 2. đặt $k$ = số nguyên gần $x/(\pi/2)$ nhất, và $r = x - k\pi/2$, sao cho $|r| \le \pi/4$
 3. tính $\sin r$ và $\cos r$ từ 12 số hạng của chuỗi của chúng, cộng từ số hạng nhỏ nhất đến số hạng lớn nhất
 4. tùy theo số dư của $k$ khi chia cho 4, trả về $\sin r$, $\cos r$, $-\sin r$ hoặc $-\cos r$
+:::
+
+::: lean alg:sin-series
 :::
 
 Với $|r| \le \pi/4$, số hạng đầu tiên bị bỏ đi không vượt quá $(\pi/4)^{24}/24! = 4.9 \times 10^{-27}$. Hàm Go `Sin` lưu $\pi/2$ thành tổng của ba số `float64`, vì lý do đã nêu với $\ln 2$.

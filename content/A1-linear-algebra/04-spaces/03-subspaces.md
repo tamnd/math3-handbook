@@ -8,6 +8,9 @@ The sequences that obey the Fibonacci rule live inside the space of all sequence
 Let $V$ be a [[vector-space|vector space]]. A **subspace** of $V$ is a subset $S$ of $V$ that is a vector space with the addition and the scalar multiplication of $V$.
 :::
 
+::: lean def:subspace
+:::
+
 To check the definition as it stands, we would check that sums and multiples of vectors of $S$ stay in $S$, find a zero and negatives in $S$, and then check the eight rules. Most of this work is already done, because the rules hold for all vectors of $V$ and the vectors of $S$ are among them. The next theorem keeps the part that is left.
 
 ::: theorem thm:subspace-test (The subspace test)

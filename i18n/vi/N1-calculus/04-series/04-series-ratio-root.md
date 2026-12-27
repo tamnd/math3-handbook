@@ -1,7 +1,7 @@
 ---
 title: Tiêu chuẩn tỉ số và tiêu chuẩn căn
 source: content/N1-calculus/04-series/04-series-ratio-root.md
-source_hash: "930614ce"
+source_hash: "9c7ad17a"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ Cho $a_n \ge 0$ với mọi $n$, và $\sqrt[n]{a_n} \to q$. Nếu $q < 1$, chu�
 
 ::: proof
 Nếu $q < 1$, chọn $r$ với $q < r < 1$. Với $n \ge N$ ta có $\sqrt[n]{a_n} < r$, nên $a_n < r^n$, và chuỗi hội tụ nhờ so sánh với chuỗi hình học. Nếu $q > 1$ thì $\sqrt[n]{a_n} > 1$, do đó $a_n > 1$ với $n \ge N$, và các số hạng không dần tới 0. Với $q = 1$, các chuỗi $p$ một lần nữa cho cả hai câu trả lời: $\sqrt[n]{n} \to 1$ (@exr:ser-nth-root-n), nên căn của $1/n$ và của $1/n^2$ đều dần tới 1.
+:::
+
+::: lean prop:ser-root-test
 :::
 
 ::: example ex:ser-root (Lũy thừa bậc $n$)

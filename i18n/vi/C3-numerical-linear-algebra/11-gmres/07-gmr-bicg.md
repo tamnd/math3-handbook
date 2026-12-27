@@ -1,7 +1,7 @@
 ---
 title: Các phương pháp dùng hai không gian Krylov
 source: content/C3-numerical-linear-algebra/11-gmres/07-gmr-bicg.md
-source_hash: "4037b0ba"
+source_hash: "607ba6ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ BiCG cần $A^{\mathsf T}$, mà có thể không có sẵn. Phần dư của nó
 6. | $\beta \leftarrow (\hat{r}^{\mathsf T} r_{k + 1} / \hat{r}^{\mathsf T} r_k)(\alpha / \omega)$, $\ p_{k + 1} \leftarrow r_{k + 1} + \beta (p_k - \omega v)$
 :::
 
-@fig:gmr-bicg so sánh bốn phương pháp trên một bài toán. Để giảm phần dư đi một thừa số $10^{-6}$, GMRES cần 46 phép nhân, BiCGSTAB 76, QMR 104 và BiCG 106. Phần dư BiCG tăng lên trên $300 \lVert b \rVert$ trước khi giảm, và QMR theo cùng xu hướng đó một cách trơn tru. GMRES dùng ít phép nhân nhất, nhưng bộ nhớ và khối lượng công việc của nó tăng theo $k$.
+@fig:gmr-bicg so sánh bốn phương pháp trên một bài toán. Để giảm phần dư đi một thừa số $10^{-6}$, GMRES cần 46 phép nhân và BiCGSTAB cần 76. QMR và BiCG mỗi phương pháp cần từ 100 đến 110; con số chính xác phụ thuộc vào cách làm tròn của máy. Phần dư BiCG tăng lên trên $300 \lVert b \rVert$ trước khi giảm, và QMR theo cùng xu hướng đó với những bước nhảy nhỏ hơn nhiều. GMRES dùng ít phép nhân nhất, nhưng bộ nhớ và khối lượng công việc của nó tăng theo $k$.
 
 ::: figure fig:gmr-bicg {fig=c3-gmr-bicg width=0.85}
 BiCG, QMR, BiCGSTAB và GMRES đầy đủ trên ma trận đối lưu-khuếch tán của lưới $20 \times 20$ với $w = 20$, theo số phép nhân với $A$ hoặc $A^{\mathsf T}$. Với QMR, đường cong là phần dư thật.

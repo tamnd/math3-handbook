@@ -50,7 +50,7 @@ assert f"{S[5]:.2f}" == "-1.99" and f"{S[8]:.2f}" == "-1.05" and S[11] == S[12] 
 assert f"{H[11]:.2f}" == "-4.67" and f"{H[12]:.3f}" == "-0.036" and H[10] < -22
 assert all(mu_delta(k)[1] >= mu_delta(k)[0] for k in range(5, 11))
 
-ALT = ("Two falling chains of dots joined by lines against k from 5 to 12, for log base 10 of an upper bound on the "
+ALT = ("Two rising chains of dots joined by lines against k from 5 to 12, for log base 10 of an upper bound on the "
        f"probability that G(200, 1/2) has no clique of size k. Janson's bound falls from {J[12]:.3f} at k = 12 to "
        f"{J[5]:.2f} at k = 5, and the second moment bound only to {S[5]:.2f}. A dashed line marks k = 8 = k_0 - 3. Two "
        f"open dots give Harris's lower bound, {H[11]:.2f} at k = 11 and {H[12]:.3f} at k = 12.")

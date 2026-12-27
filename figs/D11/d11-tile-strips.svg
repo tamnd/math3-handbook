@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.56pt" height="176.83pt" viewBox="0 0 334.56 176.83">
 <!-- figure d11-tile-strips from figs/D11/d11-tile-strips.py, function strips; fig:tile-strips -->
-<metadata id="m3-figure">{"name": "d11-tile-strips", "source": "figs/D11/d11-tile-strips.py", "function": "strips", "labels": ["fig:tile-strips"], "sha256": "cb6f52bc365d5c218263808bd576ad130fd351db2786e88c59d88b2fb6b619e5", "alt": "Two six by six boards with the colour 0, 1, 2 or 3 written in each square, by x plus y modulo 4. Left: two bars of four squares, one in a row and one in a column; each covers the colours 0, 1, 2, 3 once. Under the board: 9, 10, 9 and 8 squares of the colours 0 to 3. Right: the board split into a four by six strip, a two by four strip and a two by two corner in the upper right; the strips hold each colour equally often, and the corner holds colours 1, 0, 0, 3."}</metadata>
+<metadata id="m3-figure">{"name": "d11-tile-strips", "source": "figs/D11/d11-tile-strips.py", "function": "strips", "labels": ["fig:tile-strips"], "sha256": "a47ceb184877b2287ae30ceac80f6edbae092436adfd66db1678cad7da57c981", "alt": "Two six by six boards with the colour 0, 1, 2 or 3 written in each square, by x plus y modulo 4. Left: two bars of four squares, one in a row and one in a column; each covers the colours 0, 1, 2, 3 once. Under the board: 9, 10, 9 and 8 squares of the colours 0 to 3. Right: the board split into a four by six strip, a two by four strip and a two by two corner in the upper right; the strips hold each colour equally often, and the corner holds the colours 1 and 2 above 0 and 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

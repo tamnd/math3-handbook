@@ -1,7 +1,7 @@
 ---
 title: Rút gọn hàng
 source: content/A1-linear-algebra/02-systems/03-row-reduction.md
-source_hash: "87c27dc6"
+source_hash: "7bb4fa99"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,8 +28,14 @@ Phần tử khác không đầu tiên của một hàng khác không, tính từ
 Một ma trận có **dạng bậc thang** nếu thỏa mãn hai điều. Mọi hàng không nằm dưới mọi hàng khác không. Phần tử dẫn đầu của mỗi hàng khác không nằm bên phải phần tử dẫn đầu của hàng ngay trên nó.
 :::
 
+::: lean def:echelon-form
+:::
+
 ::: definition def:pivot (Phần tử trụ)
 Một **phần tử trụ** của một ma trận có dạng bậc thang là phần tử dẫn đầu của một trong các hàng khác không của nó. Một cột chứa phần tử trụ là một cột trụ.
+:::
+
+::: lean def:pivot
 :::
 
 Các phần tử dẫn đầu đi xuống mỗi lần một hàng và sang phải một cột hoặc nhiều hơn, như trong @fig:echelon-staircase. Bên dưới bậc thang, mọi phần tử đều bằng không. Ma trận cuối cùng của phép tính ở trên có dạng bậc thang, với các phần tử trụ 1 và 1 ở cột 1 và cột 3. Ma trận tam giác của @ex:elimination-three cũng có dạng bậc thang, với các phần tử trụ 1, $-1$ và 7 trên đường chéo.
@@ -42,6 +48,9 @@ Dạng bậc thang đã đủ cho thế ngược. Nếu ta làm tiếp và dọn
 
 ::: definition def:reduced-echelon-form (Dạng bậc thang rút gọn)
 Một ma trận có **dạng bậc thang rút gọn** nếu nó có dạng bậc thang, mỗi phần tử trụ bằng 1, và mỗi phần tử trụ là phần tử khác không duy nhất trong cột của nó.
+:::
+
+::: lean def:reduced-echelon-form
 :::
 
 Trong ba ma trận
@@ -128,6 +137,9 @@ Cho $A$ là ma trận cỡ $m \times n$ và chạy @alg:gauss-jordan trên nó. 
 Giả sử khẳng định đúng sau cột $k$, và xét vòng ứng với cột $k + 1$. Nếu các hàng từ $r$ trở xuống đều bằng không ở cột $k + 1$ thì không có gì thay đổi. Khi đó các hàng từ $r$ đến $m$ bằng không trên các cột từ $1$ đến $k + 1$, và cột $k + 1$ không chứa phần tử dẫn đầu nào, nên $k + 1$ cột đầu vẫn có dạng bậc thang rút gọn. Trong trường hợp ngược lại, vòng lặp đổi chỗ hai hàng ở vị trí $r$ hoặc bên dưới, chia hàng $r$ cho một số, và trừ các bội của hàng $r$ khỏi các hàng khác. Các hàng từ $r$ đến $m$ bằng không trên các cột từ $1$ đến $k$, nên không bước nào trong số này làm thay đổi $k$ cột đầu. Sau đó hàng $r$ có phần tử dẫn đầu 1 ở cột $k + 1$, nằm bên phải mọi phần tử trụ trước đó. Cột $k + 1$ bằng không ngoại trừ số 1 này, và các hàng từ $r + 1$ đến $m$ bằng không trên các cột từ $1$ đến $k + 1$. Vậy khẳng định đúng sau cột $k + 1$, với $r + 1$ thay cho $r$. Sau vòng ứng với cột $n$, khẳng định nói rằng cả ma trận có dạng bậc thang rút gọn.
 :::
 
+::: lean thm:rref-exists
+:::
+
 ## Mỗi ma trận có một dạng rút gọn
 
 Thứ tự các phép biến đổi hàng do ta chọn, và các thứ tự khác nhau đi qua những ma trận trung gian khác nhau. Ngay cả dạng bậc thang cũng phụ thuộc vào thứ tự: các ma trận $\left[\begin{smallmatrix} 1 & 1 \\ 0 & 1 \end{smallmatrix}\right]$ và $\left[\begin{smallmatrix} 1 & 2 \\ 0 & 1 \end{smallmatrix}\right]$ đều có dạng bậc thang, và $R_1 \to R_1 + R_2$ biến ma trận thứ nhất thành ma trận thứ hai. Dạng rút gọn thì khác. Dù đi theo con đường nào, ta cũng đến cùng một ma trận. Chứng minh dưới đây là chứng minh khó nhất của chương; khi đọc lần đầu, bạn có thể tạm công nhận định lý, đọc tiếp, rồi quay lại chứng minh sau @sec:homogeneous.
@@ -150,6 +162,9 @@ Bây giờ giả sử cột $n$ của $B$ không có phần tử trụ. Giả s�
 Gọi $s$ là số hàng khác không của $B' = C'$. Trong $B$, phần tử trụ của cột $n$ là phần tử dẫn đầu của một hàng bằng không trong $B'$, và nó nằm ngay dưới các phần tử trụ của $B'$, nên nó ở hàng $s + 1$. Là phần tử trụ của một dạng bậc thang rút gọn, nó bằng 1 và phần còn lại của cột $n$ bằng không. Điều tương tự đúng với $C$. Vậy cột cuối của $B$ và của $C$ đều là cột có số 1 ở hàng $s + 1$ và các số không ở những chỗ khác, nên $B = C$, trái với giả thiết.
 :::
 
+::: lean thm:rref-unique
+:::
+
 Ma trận có dạng bậc thang rút gọn tương đương hàng với $A$ gọi là dạng bậc thang rút gọn của $A$, ký hiệu $\operatorname{rref}(A)$. Các phần tử trụ và các cột trụ của $A$ là các phần tử trụ và các cột trụ của $\operatorname{rref}(A)$. Một dạng bậc thang của $A$ có các phần tử trụ ở cùng các vị trí, vì lượt đi lên biến nó thành $\operatorname{rref}(A)$ chỉ chia hàng và khử các phần tử mà không dịch chuyển phần tử dẫn đầu nào.
 
 ## Biến trụ và biến tự do
@@ -162,6 +177,9 @@ Mỗi ẩn trụ, $x_1$ hay $x_3$, xuất hiện trong đúng một phương tr�
 
 ::: definition def:free-variable (Biến trụ và biến tự do)
 Cho $A\mathbf{x} = \mathbf{b}$ là một hệ phương trình tuyến tính với $n$ ẩn. Ẩn $x_j$ là một **biến trụ** nếu cột $j$ của $A$ là một cột trụ, và là một **biến tự do** nếu ngược lại.
+:::
+
+::: lean def:free-variable
 :::
 
 Trong @eq:free-example, các biến trụ là $x_1$ và $x_3$, còn các biến tự do là $x_2$ và $x_4$. Các phần tử trụ ở đây là của $A$, không phải của $[A \mid \mathbf{b}]$; @sec:general-solution cho thấy một phần tử trụ ở cột cuối của $[A \mid \mathbf{b}]$ có nghĩa là gì.
@@ -212,6 +230,9 @@ Theo @thm:rref-unique, số phần tử trụ chỉ phụ thuộc vào $A$, khô
 
 ::: definition def:rank (Hạng)
 **Hạng** của một ma trận $A$ là số phần tử trụ của dạng bậc thang rút gọn của nó.
+:::
+
+::: lean def:rank
 :::
 
 Ta ký hiệu nó là $\operatorname{rank} A$. Ma trận của @eq:free-example có hạng 2, ma trận của ví dụ xuyên suốt có hạng 3, và ma trận không có hạng 0. Một ma trận cỡ $m \times n$ có nhiều nhất một phần tử trụ trên mỗi hàng và nhiều nhất một phần tử trụ trên mỗi cột, nên hạng của nó không vượt quá $m$ và không vượt quá $n$. Hạng đếm số biến trụ, và $n$ trừ đi hạng là số biến tự do. Định lý tiếp theo nói rằng các biến tự do, thông qua các nghiệm đặc biệt của chúng, mô tả mọi nghiệm của hệ thuần nhất.

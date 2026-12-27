@@ -14,6 +14,9 @@ Let $N$ be a normal subgroup of $G$, and let $\varphi : G \to H$ be a homomorphi
 If $aN = bN$, then $a^{-1}b \in N \subseteq \ker \varphi$, so $\varphi(a) = \varphi(b)$ by @prop:hom-injective-kernel. By @prop:well-defined-quotient-map there is exactly one function $\bar\varphi$ with $\bar\varphi(aN) = \varphi(a)$. It is a homomorphism: $\bar\varphi((aN)(bN)) = \bar\varphi(abN) = \varphi(ab) = \varphi(a)\varphi(b)$. Its values are the values of $\varphi$, and $\bar\varphi(aN) = e$ exactly when $a \in \ker \varphi$.
 :::
 
+::: lean prop:hom-universal
+:::
+
 ## The theorem
 
 ::: theorem thm:hom-first-isomorphism (First isomorphism theorem)
@@ -24,6 +27,9 @@ by the isomorphism $\bar\varphi(a \ker \varphi) = \varphi(a)$.
 
 ::: proof
 Take $N = \ker \varphi$, which is normal by @prop:hom-kernel-normal, in @prop:hom-universal. The map $\bar\varphi$ is a homomorphism onto $\operatorname{im} \varphi$. Its kernel is $\{aN : a \in N\} = \{N\}$, which holds only the identity of $G/N$, so $\bar\varphi$ is one to one by @prop:hom-injective-kernel.
+:::
+
+::: lean thm:hom-first-isomorphism
 :::
 
 @fig:hom-first-isomorphism draws the theorem as a triangle. The map $\varphi$ is the quotient map $\pi$, which glues each coset of the kernel to a point, followed by the isomorphism $\bar\varphi$. For finite $G$ the theorem contains @eq:hom-count, since $|G|/|\ker \varphi| = |\operatorname{im} \varphi|$.

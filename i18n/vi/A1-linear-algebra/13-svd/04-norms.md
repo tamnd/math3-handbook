@@ -1,7 +1,7 @@
 ---
 title: Chuẩn và số điều kiện
 source: content/A1-linear-algebra/13-svd/04-norms.md
-source_hash: "4a5a0442"
+source_hash: "117684af"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,9 +13,15 @@ Một ma trận lớn đến mức nào? Với một vectơ, câu trả lời l�
 $$ \lVert A \rVert = \max_{\mathbf{x} \neq \mathbf{0}} \frac{\lVert A\mathbf{x} \rVert}{\lVert \mathbf{x} \rVert} = \max_{\lVert \mathbf{x} \rVert = 1} \lVert A\mathbf{x} \rVert . $$
 :::
 
+::: lean def:spectral-norm
+:::
+
 ::: definition def:frobenius-norm (Chuẩn Frobenius)
 **Chuẩn Frobenius** của $A$ là độ dài của $A$ khi xem nó như một danh sách gồm $mn$ số,
 $$ \lVert A \rVert_F = \Big( \sum_{i=1}^{m} \sum_{j=1}^{n} a_{ij}^2 \Big)^{1/2} = \sqrt{\operatorname{tr}(A^{\mathsf T}A)} . $$
+:::
+
+::: lean def:frobenius-norm
 :::
 
 Hai công thức của $\lVert A \rVert_F$ trùng nhau vì phần tử thứ $j$ trên đường chéo của $A^{\mathsf T}A$ là bình phương độ dài của cột $j$ của $A$. Cả hai chuẩn đều có ba tính chất của độ dài: $\lVert A \rVert \ge 0$, dấu bằng chỉ xảy ra khi $A = 0$, $\lVert cA \rVert = |c|\,\lVert A \rVert$, và bất đẳng thức tam giác $\lVert A + B \rVert \le \lVert A \rVert + \lVert B \rVert$. Với chuẩn Frobenius, đây là bất đẳng thức tam giác trong $\mathbb{R}^{mn}$. Với chuẩn phổ, nó suy ra từ $\lVert (A + B)\mathbf{x} \rVert \le \lVert A\mathbf{x} \rVert + \lVert B\mathbf{x} \rVert$. Chuẩn phổ còn thỏa mãn $\lVert A\mathbf{x} \rVert \le \lVert A \rVert\,\lVert \mathbf{x} \rVert$ và $\lVert AB \rVert \le \lVert A \rVert\,\lVert B \rVert$.
@@ -50,6 +56,9 @@ $$ \frac{\lVert \delta\mathbf{x} \rVert}{\lVert \mathbf{x} \rVert} \le \frac{\si
 **Số điều kiện** của một ma trận khả nghịch $A$ cấp $n$ là
 $$ \kappa(A) = \lVert A \rVert\,\lVert A^{-1} \rVert = \frac{\sigma_1}{\sigma_n} . $$
 Với một ma trận vuông suy biến, ta đặt $\kappa(A) = \infty$.
+:::
+
+::: lean def:condition-number
 :::
 
 Bất đẳng thức @eq:condition-bound nói rằng một sai số tương đối ở $\mathbf{b}$ có thể tăng lên gấp $\kappa(A)$ lần ở nghiệm, và không hơn. Đánh giá này là chặt: dấu bằng xảy ra khi $\mathbf{b}$ hướng theo $\mathbf{u}_1$ và $\delta\mathbf{b}$ hướng theo $\mathbf{u}_n$. Khi đó $\mathbf{x}$ nằm dọc trục dài $\mathbf{v}_1$ và $\delta\mathbf{x}$ nằm dọc trục ngắn $\mathbf{v}_n$, phương mà $A$ co lại nhiều nhất. @fig:condition-ellipse cho thấy hai trường hợp: một ma trận có ảnh của đường tròn gần tròn, và một ma trận có ảnh dài và mảnh.

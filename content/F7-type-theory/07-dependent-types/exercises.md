@@ -36,7 +36,11 @@ Place System F, $F\omega$ (System F with type operators) and the logical framewo
 :::
 
 ::: exercise exr:dept-conversion {level=2}
-Show with the rules of @eq:dept-infer and @eq:dept-check that $\mathrm{cons}\,(\mathrm{succ}\,\mathrm{zero})\,\mathrm{zero}\,(\mathrm{cons}\,\mathrm{zero}\,\mathrm{zero}\,\mathrm{nil})$ checks against $\mathrm{Vec}\,((\lambda m.\,\mathrm{succ}\,m : \mathrm{Nat} \to \mathrm{Nat})\,(\mathrm{succ}\,\mathrm{zero}))$. At which change of mode do the two types differ as written?
+Show with the rules of @eq:dept-infer and @eq:dept-check that
+
+$$ \mathrm{cons}\,(\mathrm{succ}\,\mathrm{zero})\,\mathrm{zero}\,(\mathrm{cons}\,\mathrm{zero}\,\mathrm{zero}\,\mathrm{nil}) $$
+
+checks against $\mathrm{Vec}\,((\lambda m.\,\mathrm{succ}\,m : \mathrm{Nat} \to \mathrm{Nat})\,(\mathrm{succ}\,\mathrm{zero}))$. At which change of mode do the two types differ as written?
 :::
 
 ::: exercise exr:dept-exists-snd {level=2}

@@ -43,7 +43,7 @@ Each chapter has the same parts.
 1. A figure and a problem that the chapter solves.
 2. Goals: what you can do after the chapter.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
-4. The sections. Each section gives definitions, examples in Lean and, where there are statements about mathematics, proofs. A box with the name "Pitfall" names an error that is easy to make.
+4. The sections. Each section gives definitions, examples in Lean and, where there are statements about mathematics, proofs. A box with the name "Pitfall" names an error that is easy to make. A box with the name "In Lean", in a few sections, gives the name of a statement in the Lean library of the series and the statement as Lean reads it.
 5. Programs in the language Go, in a few chapters. Each one shows how a part of Lean works, in a small form: a type checker, a search for instances, a normal form for polynomials. The programs are in the folder `examples/F4` of the source of the book, with tests that check them.
 6. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 7. Notes: the history of the ideas, where they go, and other books.

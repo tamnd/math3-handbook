@@ -200,7 +200,7 @@ end BModel
 :::
 
 ::: answer chk:fpax-ctm
-1. $\neg$CH speaks about $\omega_2$. The proof needs that $\aleph_1$ and $\aleph_2$ exist in $M$ and in $M[G]$, and that $M$ can count unions of countable sets. All this uses order types.
+1. $\neg$CH speaks about $\omega_2$. The proof needs that $\aleph_1$ and $\aleph_2$ exist in $M$ and in $M[G]$, and that in $M$ a countable union of countable sets is countable. All this uses order types.
 2. The Boolean values are computed over the full type of sets. It satisfies replacement for all functions, so the program never asks for a single instance.
 3. In the lower road. In the upper road there is $\omega_2$, which is that of $\mathbf{V}$, and its name $\check{\omega}_2$. The sentence "$\check{\omega}_2$ is the second uncountable cardinal" has the value $1$.
 :::

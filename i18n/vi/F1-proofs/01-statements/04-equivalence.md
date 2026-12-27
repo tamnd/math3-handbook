@@ -1,7 +1,7 @@
 ---
 title: Tương đương logic
 source: content/F1-proofs/01-statements/04-equivalence.md
-source_hash: "cd726c7a"
+source_hash: "957252f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Cột thứ tư và cột cuối trùng nhau ở mọi hàng. Vậy dù $p$ và 
 
 ::: definition def:logical-equivalence (Tương đương logic)
 Hai công thức $A$ và $B$ là **tương đương logic** khi chúng có cùng giá trị chân lý ở mỗi hàng của bảng chân trị theo mọi chữ có mặt trong chúng. Khi đó ta viết $A \equiv B$.
+:::
+
+::: lean def:logical-equivalence
 :::
 
 Dấu $\equiv$ không phải là một phép nối. $A \Leftrightarrow B$ là một công thức, có thể đúng ở một số hàng và sai ở các hàng khác; còn $A \equiv B$ là một khẳng định về hai công thức, nói rằng $A \Leftrightarrow B$ đúng ở mọi hàng. Một tương đương logic là phiên bản logic của một hằng đẳng thức trong đại số như $(a + b)^2 = a^2 + 2ab + b^2$, đúng với mọi số $a$ và $b$.
@@ -82,6 +85,9 @@ Với luật phân phối (phần 4), luật thứ nhất có bảng sau, gồm 
 Cột thứ năm và cột cuối trùng nhau. Luật thứ hai có một bảng cùng cỡ, và @exr:stmt-second-distributive yêu cầu bạn viết bảng đó.
 :::
 
+::: lean prop:stmt-laws
+:::
+
 Luật phân phối trông giống luật $a(b + c) = ab + ac$ của các số, với $\wedge$ đóng vai phép nhân và $\vee$ đóng vai phép cộng. Nhưng logic có hai luật phân phối, còn các số chỉ có một: $a + bc = (a + b)(a + c)$ sai với hầu hết các số.
 
 Hai quy tắc cho phép ta dùng các luật bên trong những công thức lớn hơn. Cả hai đều đúng vì một luật đúng ở mọi hàng, dù giá trị chân lý của các chữ của nó là gì.
@@ -111,6 +117,9 @@ Cho $p$ và $q$ là các mệnh đề. Khi đó $p \Rightarrow q \equiv \neg p \
 Cột thứ ba và cột cuối trùng nhau ở mọi hàng.
 :::
 
+::: lean prop:implication-as-or
+:::
+
 Mệnh đề này nói đúng điều mà lời hứa ở @sec:if-then khẳng định: “trời không mưa, hoặc mình mang ô”. Từ nó và các luật, ta có phủ định của một phép kéo theo. Ta viết các bước thành một chuỗi, với lý do của mỗi bước ở bên phải. Bước đầu dùng @prop:implication-as-or.
 
 ::: example ex:stmt-negate-implication (Phủ định của một phép kéo theo)
@@ -128,6 +137,9 @@ Cho $p$ và $q$ là các mệnh đề. Khi đó $p \Rightarrow q \equiv \neg q \
 Ta chứng minh bằng một chuỗi các luật, được vẽ ở @fig:stmt-equivalence-chain. Ở đây “kéo theo thành tuyển” là tên của @prop:implication-as-or:
 $$ \begin{aligned} p \Rightarrow q &\equiv \neg p \vee q && \text{kéo theo thành tuyển} \\ &\equiv q \vee \neg p && \text{luật giao hoán} \\ &\equiv \neg\neg q \vee \neg p && \text{phủ định kép} \\ &\equiv \neg q \Rightarrow \neg p && \text{kéo theo thành tuyển.} \end{aligned} $$
 Bước cuối dùng @prop:implication-as-or theo chiều từ phải sang trái, với $\neg q$ thay cho $p$ và $\neg p$ thay cho $q$ (@rem:stmt-substitution).
+:::
+
+::: lean prop:contrapositive
 :::
 
 ::: figure fig:stmt-equivalence-chain {fig=f1-equivalence-chain width=1}
@@ -149,6 +161,9 @@ Cho $p$ và $q$ là các mệnh đề. Khi đó $p \Leftrightarrow q \equiv (p \
 | F | F | T | T | T | T |
 
 Hai cột cuối trùng nhau ở mọi hàng.
+:::
+
+::: lean prop:stmt-iff-two-implications
 :::
 
 Đây là cách ta chứng minh một mệnh đề “$p$ khi và chỉ khi $q$” ở Chương 3: ta chứng minh $p \Rightarrow q$, rồi chứng minh $q \Rightarrow p$.

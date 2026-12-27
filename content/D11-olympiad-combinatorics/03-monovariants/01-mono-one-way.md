@@ -39,6 +39,9 @@ The total $T$ was not an invariant, since every move changed it. But it changed 
 Let $f$ be a function from the states of a process to the real numbers. Then $f$ is a **monovariant** if every move changes $f$ in the same direction: either $f(t) \le f(s)$ for every move from a state $s$ to a state $t$, or $f(t) \ge f(s)$ for every move. It is strict if the inequality is strict for every move.
 :::
 
+::: lean def:mono-monovariant
+:::
+
 In the language of @def:ivt-state-graph, a strict monovariant falls, or rises, along every edge of the [[state-graph|state graph]]. If it falls, replace $f$ by $-f$ to make it rise, so it does not matter which direction we choose. We say that $f$ falls when $f(t) \le f(s)$ for every move, and falls strictly when $f(t) < f(s)$.
 
 An [[process-invariant|invariant]] is a monovariant of both kinds at once. In the table, $A$ was an invariant and $T$ a strict monovariant, and the proof needed both: $T$ rises at each move, and $A$ stops it from rising for ever. This pattern returns again and again. A monovariant moves in one direction, and something else gives it a floor or a ceiling.

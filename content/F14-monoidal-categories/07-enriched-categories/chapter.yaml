@@ -1,0 +1,5 @@
+title: Enriched categories
+budget: 31
+concepts: [enriched-category, enriched-functor, enriched-natural-transformation, change-of-enrichment, lawvere-metric-space, tensored-category, cotensored-category, weighted-limit, cauchy-complete-category]
+figures: [f14-enrc-two-readings, f14-enrc-composition, f14-enrc-town, f14-enrc-base, f14-enrc-yoneda, f14-enrc-weights, f14-enrc-cauchy]
+sources: [kelly1982, lawvere1973, riehl2016, eilenbergkelly1966, kuratowski1935, mathlib2026]

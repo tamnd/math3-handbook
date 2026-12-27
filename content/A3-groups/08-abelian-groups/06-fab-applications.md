@@ -12,6 +12,9 @@ So $U(7)$ is cyclic of order 6. Modulo 8 every unit $u$ has $u^2 = 1$, since $1^
 The **exponent** of a finite group $G$ is the least integer $m \geq 1$ such that $g^m = e$ for every $g \in G$. In additive notation the condition is $mg = 0$.
 :::
 
+::: lean def:fab-exponent
+:::
+
 The exponent is the least common multiple of the orders of the elements, since $g^m = e$ exactly when the order of $g$ divides $m$ (@prop:grp-order-divides). By Lagrange's theorem (@thm:cos-lagrange) every order divides $|G|$, so the exponent divides $|G|$. The exponent of $S_3$ is $\operatorname{lcm}(1, 2, 3) = 6 = |S_3|$, but $S_3$ has no element of order 6. For abelian groups this cannot happen.
 
 ::: proposition prop:fab-exponent-element (The exponent is an order)
@@ -34,6 +37,9 @@ Let $F$ be a field, and let $H$ be a finite subgroup of the group $F^\times$ of 
 
 ::: proof
 The group $H$ is abelian. Let $e$ be its exponent. Every $h \in H$ satisfies $h^e = 1$, so it is a root of $x^e - 1$. This polynomial has at most $e$ roots, so $|H| \leq e$. Since $e$ divides $|H|$, we get $e = |H|$, and $H$ is cyclic by @prop:fab-exponent-element.
+:::
+
+::: lean prop:fab-field-cyclic
 :::
 
 A generator of $U(p)$ is called a *primitive root* modulo $p$. The proof shows that a primitive root exists, but it does not find one. In practice we try $2, 3, \dots$ in turn: $a$ is a primitive root exactly when $a^{(p-1)/q} \neq 1$ for every prime $q$ that divides $p - 1$. For $p = 7$ the primes are $2$ and $3$, and $3^3 = 6$ and $3^2 = 2$, so $3$ is a primitive root, as at the start. The number $2$ is not, since $2^3 = 1$.
@@ -63,6 +69,9 @@ $$ (1 + p^{j+1} u)^p = 1 + p \cdot p^{j+1} u + \binom{p}{2} p^{2j+2} u^2 + \dots
 Since $p$ is odd, $p$ divides $\binom{p}{2} = p(p-1)/2$, so the third term is divisible by $p^{2j+3}$. The later terms are divisible by $p^{3j+3}$. Both exponents are at least $j + 3$. So the power is $1 + p^{j+2} u$ modulo $p^{j+3}$, and $p^{j+2} u \equiv p^{j+2}$ modulo $p^{j+3}$, since $u \equiv 1 \pmod p$.
 :::
 
+::: lean lem:fab-one-plus-p
+:::
+
 ::: proof
 Proof of @prop:fab-units-structure. Part 1. If $k = 1$, this is @prop:fab-field-cyclic. Let $k \geq 2$. By @lem:fab-one-plus-p with $j = k - 1$, $(1 + p)^{p^{k-1}} \equiv 1 \pmod{p^k}$, and with $j = k - 2$, $(1 + p)^{p^{k-2}} \equiv 1 + p^{k-1} \not\equiv 1 \pmod{p^k}$. So the order of $1 + p$ in $U(p^k)$ divides $p^{k-1}$ and does not divide $p^{k-2}$. It is $p^{k-1}$.
 
@@ -77,6 +86,9 @@ The group $U(n)$ is cyclic exactly when $n$ is $1$, $2$, $4$, $p^k$ or $2p^k$ fo
 
 ::: proof
 For these $n$ the group is cyclic by @prop:fab-units-structure, since $U(2p^k) \cong U(2) \times U(p^k) \cong U(p^k)$. A cyclic group has at most one element of order 2. If $n$ is not on the list, then either $8$ divides $n$, or $n = m_1 m_2$ with coprime $m_1, m_2 \geq 3$. In the first case $U(2^a)$ with $a \geq 3$ is a factor, and it has three elements of order 2. In the second case $U(n) \cong U(m_1) \times U(m_2)$, and $-1$ is an element of order 2 in each factor, since $m_i \geq 3$. If $x$ and $y$ have order 2, then $(x, 1)$, $(1, y)$ and $(x, y)$ are three elements of order 2 in the product. In both cases $U(n)$ is not cyclic.
+:::
+
+::: lean cor:fab-units-cyclic
 :::
 
 @fig:fab-units shades the numbers $n \leq 60$ for which $U(n)$ is cyclic. They thin out as $n$ grows, since most large $n$ are products of two coprime factors at least 3.
