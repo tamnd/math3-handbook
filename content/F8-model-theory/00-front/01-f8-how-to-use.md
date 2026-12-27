@@ -112,7 +112,7 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 
 - The shortest path to the milestone: Sections 1.1 to 1.8, 2.1, 2.2, 2.8, 2.9, 4.1 to 4.3 and 5.1 to 5.3. Then come Sections 7.1 to 7.3, 7.5, 7.6, 8.1 to 8.4, 10.1 to 10.6 and 11.1 to 11.8.
 - Fields and algebra: Sections 1.1 to 1.4, 1.6 to 1.9, 3.1, 3.2, 3.7 and 4.1 to 4.3. Then come Chapters 5 and 6.
-- Graphs and combinatorics: Sections 1.1 to 1.7, 3.1, 3.2, 3.7, 4.1 to 4.3, 5.1 to 5.3, 7.1 to 7.6, 7.9 and 8.1 to 8.6. Then come Chapter 9 and Sections 12.1 to 12.3 and 12.9.
+- Graphs and combinatorics: Sections 1.1 to 1.7, 3.1, 3.2, 3.7, 4.1 to 4.3 and 5.1 to 5.3. Then come Sections 7.1 to 7.6, 7.9 and 8.1 to 8.6. Last come Chapter 9 and Sections 12.1 to 12.3 and 12.9.
 - The path to F18 O-Minimality and Diophantine Geometry: Sections 1.1 to 1.4, 1.6 to 1.9, 4.1 to 4.3 and 4.5. Then come Sections 5.1 to 5.3, 5.8, 5.9, 6.1 to 6.6 and 6.9, and Chapter 13.
 - The path to F19 Stability and Neostability: Chapter 1, and Sections 2.1, 2.2, 2.8, 2.9, 4.1 to 4.3. Then come Sections 5.1 to 5.3, 5.5, 7.1 to 7.7, 7.9, 8.1 to 8.6, 8.8 and 9.1 to 9.6. Last come Sections 10.1 to 10.7 and 11.1 to 11.8, and Chapter 12.
 - A course of one semester: the shortest path to the milestone. Add Sections 3.1, 3.2, 3.7, 4.6, 5.8 and 5.9.

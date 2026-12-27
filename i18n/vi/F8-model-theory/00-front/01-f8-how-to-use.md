@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/F8-model-theory/00-front/01-f8-how-to-use.md
-source_hash: "d682c33d"
+source_hash: "f2a03d07"
 translator: agent
 reviewed_by: ""
 ---
@@ -116,7 +116,7 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 
 - Lộ trình ngắn nhất tới cột mốc: Mục 1.1 đến 1.8, 2.1, 2.2, 2.8, 2.9, 4.1 đến 4.3 và 5.1 đến 5.3. Tiếp theo là Mục 7.1 đến 7.3, 7.5, 7.6, 8.1 đến 8.4, 10.1 đến 10.6 và 11.1 đến 11.8.
 - Trường và đại số: Mục 1.1 đến 1.4, 1.6 đến 1.9, 3.1, 3.2, 3.7 và 4.1 đến 4.3. Tiếp theo là Chương 5 và 6.
-- Đồ thị và tổ hợp: Mục 1.1 đến 1.7, 3.1, 3.2, 3.7, 4.1 đến 4.3, 5.1 đến 5.3, 7.1 đến 7.6, 7.9 và 8.1 đến 8.6. Tiếp theo là Chương 9 và Mục 12.1 đến 12.3 và 12.9.
+- Đồ thị và tổ hợp: Mục 1.1 đến 1.7, 3.1, 3.2, 3.7, 4.1 đến 4.3 và 5.1 đến 5.3. Tiếp theo là Mục 7.1 đến 7.6, 7.9 và 8.1 đến 8.6. Cuối cùng là Chương 9 và Mục 12.1 đến 12.3 và 12.9.
 - Lộ trình tới F18 Tính o-cực tiểu và hình học Diophantus: Mục 1.1 đến 1.4, 1.6 đến 1.9, 4.1 đến 4.3 và 4.5. Tiếp theo là Mục 5.1 đến 5.3, 5.8, 5.9, 6.1 đến 6.6 và 6.9, và Chương 13.
 - Lộ trình tới F19 Tính ổn định và tân ổn định: Chương 1, và Mục 2.1, 2.2, 2.8, 2.9, 4.1 đến 4.3. Tiếp theo là Mục 5.1 đến 5.3, 5.5, 7.1 đến 7.7, 7.9, 8.1 đến 8.6, 8.8 và 9.1 đến 9.6. Cuối cùng là Mục 10.1 đến 10.7 và 11.1 đến 11.8, và Chương 12.
 - Một khóa học một học kỳ: lộ trình ngắn nhất tới cột mốc. Hãy thêm Mục 3.1, 3.2, 3.7, 4.6, 5.8 và 5.9.
