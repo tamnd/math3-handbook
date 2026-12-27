@@ -21,7 +21,7 @@ title: Summary
 | $f^*$ | the mate of $f$ | @sec:rgpv-duals |
 | $a_X$ | the component $X \to X^{**}$ of a pivotal structure | @sec:rgpv-trace |
 | $\widetilde{\operatorname{ev}}_X$, $\widetilde{\operatorname{coev}}_X$ | the turns in the other direction | @sec:rgpv-trace |
-| $\operatorname{tr}_r$, $\operatorname{tr}_l$, $\operatorname{tr}$ | right trace, left trace, trace | @sec:rgpv-trace |
-| $\dim_r$, $\dim_l$, $\dim$ | the dimensions of an object | @sec:rgpv-trace |
+| $\operatorname{tr}_r$, $\operatorname{tr}_l$, $\operatorname{tr} f$ | right trace, left trace, trace | @sec:rgpv-trace |
+| $\dim_r$, $\dim_l$, $\dim X$ | the dimensions of an object | @sec:rgpv-trace |
 | $\mathsf{TL}(\delta)$, $\mathrm{TL}_n(\delta)$ | the Temperley-Lieb category and algebra | @sec:rgpv-temperley-lieb |
-| $e_i$ | the matching with arcs at $i$ and $i + 1$ | @sec:rgpv-temperley-lieb |
+| $e_i$, $b_j$ | the matching with arcs at $i$ and $i + 1$, the product $e_{n-1} e_{n-2} \cdots e_j$ | @sec:rgpv-temperley-lieb |

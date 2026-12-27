@@ -77,8 +77,6 @@ func (m Matching) Planar() bool {
 	return true
 }
 
-// region mul
-
 // Mul returns the matching a∘b, with b above a, and the number of closed
 // circles. The lower points of b are glued to the upper points of a.
 func Mul(a, b Matching) (Matching, int) {
@@ -87,6 +85,7 @@ func Mul(a, b Matching) (Matching, int) {
 	}
 	mid := b.Down
 	seen := make([]bool, mid)
+	// region mul
 	// follow starts at an outer point and returns the other end of its strand.
 	follow := func(p int, above bool) int {
 		for {
@@ -106,6 +105,7 @@ func Mul(a, b Matching) (Matching, int) {
 			}
 		}
 	}
+	// endregion
 	c := Matching{b.Up, a.Down, make([]int, b.Up+a.Down)}
 	for p := range c.Pair {
 		if p < b.Up {
@@ -128,8 +128,6 @@ func Mul(a, b Matching) (Matching, int) {
 	}
 	return c, circles
 }
-
-// endregion
 
 // Word is a word in e_1, …, e_{n-1}. The last letter is applied first.
 type Word []int

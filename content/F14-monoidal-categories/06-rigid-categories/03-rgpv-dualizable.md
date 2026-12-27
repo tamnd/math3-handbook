@@ -61,7 +61,7 @@ Take the functor $F = A \times -$ on $\mathsf{Set}$. It has the right adjoint $\
 
 ## Transformations are invertible
 
-Let $F$ and $G$ be monoidal functors. A natural transformation $\theta \colon F \Rightarrow G$ has no inverse in general. Duals make one, because a morphism $F(X^*) \to G(X^*)$ has a mate that goes back from $G(X)$ to $F(X)$.
+Let $F$ and $G$ be monoidal functors. A natural transformation $\theta \colon F \Rightarrow G$ has no inverse in general. Duals make one, because a morphism $F(X^*) \to G(X^*)$ has a mate that goes back from $G(X)$ to $F(X)$, as in @fig:rgpv-transformation.
 
 ::: theorem thm:rgpv-transformation-iso (Duals invert a transformation)
 Let $F, G \colon \mathcal{C} \to \mathcal{D}$ be strong monoidal functors and $\theta \colon F \Rightarrow G$ a monoidal natural transformation. If $X$ has a left dual in $\mathcal{C}$, then $\theta_X$ is an isomorphism with the inverse

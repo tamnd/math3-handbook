@@ -7,11 +7,11 @@ We turn the two maps of the opening into a definition. In a category without a b
 ## Left and right duals
 
 ::: definition def:rgpv-dual (Dual object)
-Let $X$ be an object of a monoidal category. A **left dual** of $X$ is an object $X^*$ with morphisms
+Let $X$ be an object of a monoidal category. A *left dual* of $X$ is an object $X^*$ with morphisms
 $$ \operatorname{ev}_X \colon X^* \otimes X \to I , \qquad \operatorname{coev}_X \colon I \to X \otimes X^* , $$
 the *evaluation* and the *coevaluation*, such that
 $$ (1_X \otimes \operatorname{ev}_X) \circ (\operatorname{coev}_X \otimes 1_X) = 1_X , \qquad (\operatorname{ev}_X \otimes 1_{X^*}) \circ (1_{X^*} \otimes \operatorname{coev}_X) = 1_{X^*} . $$ {#eq:rgpv-zigzag}
-A **right dual** of $X$ is an object ${}^*X$ of which $X$ is a left dual. So it has morphisms $X \otimes {}^*X \to I$ and $I \to {}^*X \otimes X$. A **dual object** is a left or a right dual, and an object that has one is *dualizable*.
+A *right dual* of $X$ is an object ${}^*X$ of which $X$ is a left dual. So it has morphisms $X \otimes {}^*X \to I$ and $I \to {}^*X \otimes X$. A **dual object** is a left or a right dual, and an object that has one is *dualizable*.
 :::
 
 @fig:rgpv-zigzag shows @eq:rgpv-zigzag. A turn at the bottom reads the dual first, and a turn at the top reads the object first. The unit $I$ is its own left and right dual, with identities.

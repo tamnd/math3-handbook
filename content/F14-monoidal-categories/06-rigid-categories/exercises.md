@@ -56,7 +56,7 @@ Let $\mathcal{C}$ be a rigid abelian category with $\otimes$ additive in each va
 :::
 
 ::: exercise exr:rgpv-normal-form {level=3}
-Let $d \neq 1$ be a planar matching from $n$ to $n$. Let $t$ be the greatest number for which the upper point $t$ is not joined to the lower point $t$, and let $j$ be the greatest number for which the upper points $j$ and $j + 1$ are joined.
+Let $d \neq 1$ be a planar matching from $n$ to $n$. Let $t$ be the greatest number for which the upper point $t$ is not joined to the lower point $t$. Let $j$ be the greatest number for which the upper points $j$ and $j + 1$ are joined.
 
 1. Show that a normal word with the last letter $e_q$ joins the upper points $q$ and $q + 1$, and joins no upper points $k$ and $k + 1$ with $k > q$.
 2. Show that the last block of the normal word of $d$ is $e_{t-1} e_{t-2} \cdots e_j$. How do you get the other blocks from the picture?

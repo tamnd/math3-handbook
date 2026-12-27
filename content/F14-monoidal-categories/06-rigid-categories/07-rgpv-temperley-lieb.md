@@ -17,7 +17,7 @@ Composition is associative, because both bracketings are the same stack of three
 For $1 \leq i \leq n - 1$ let $e_i$ be the matching that joins the upper points $i$ and $i + 1$, joins the lower points $i$ and $i + 1$, and sends each other point straight down. In the product $a b = a \circ b$ the picture of $b$ is above.
 
 ::: example ex:rgpv-tl-products (Two products)
-In $\mathrm{TL}_4(\delta)$ the strand in $e_1 e_2 e_1$ from the upper to the lower arc of $e_1$ is a zigzag. We pull it straight and get $e_1 e_2 e_1 = e_1$. In $e_1 e_3$ the arcs are at different places, so $e_1 e_3 = e_3 e_1$, with two arcs above and two below. In $e_1 e_1$ the lower arc of one factor and the upper arc of the other one form a circle, so $e_1^2 = \delta e_1$.
+In $\mathrm{TL}_4(\delta)$ the strand in $e_1 e_2 e_1$ from the upper to the lower arc of $e_1$ is a zigzag. We pull it straight and get $e_1 e_2 e_1 = e_1$. In $e_1 e_3$ the arcs are at different places, so $e_1 e_3 = e_3 e_1$, with two arcs above and two below. In $e_1 e_1$ the lower arc of one factor and the upper arc of the other one form a circle, so $e_1^2 = \delta e_1$. @fig:rgpv-matchings shows all matchings from $4$ to $4$.
 :::
 
 ::: figure fig:rgpv-matchings {fig=f14-rgpv-matchings width=0.95}
@@ -41,7 +41,7 @@ The plan: we count the matchings, we show that the map is surjective, and we sho
 
 *The map is surjective.* We show by induction on $n$ that each matching $d$ from $n$ to $n$ is a product of the $e_i$. If no two upper points are joined, then all strands go down. They do not cross, so $d = 1$. If not, take two joined upper points with the smallest distance. The points between them are joined among themselves, so there are none, and the two points are $j$ and $j + 1$. Put
 $$ b_j = e_{n-1} e_{n-2} \cdots e_j . $$
-This matching joins the upper points $j$, $j + 1$ and the lower points $n - 1$, $n$. The other upper points go in order to the lower points $1, \dots, n - 2$.
+This matching joins the upper points $j$, $j + 1$ and the lower points $n - 1$, $n$. The other upper points go to the lower points $1, \dots, n - 2$ and keep their order.
 
 Remove the arc of $j$ and $j + 1$ from $d$, and bend the strand at the lower point $n$ up on the right side. This gives a matching $d_0$ from $n - 1$ to $n - 1$, whose last upper point is the old lower point $n$. Then $d = (d_0 \otimes 1) \circ b_j$, because the lower arc of $b_j$ bends this strand down again. No circle appears. By induction $d_0$ is a product of $e_1, \dots, e_{n-2}$.
 
@@ -91,10 +91,31 @@ $$ s_1^2 = A^2 + (2 + A^{-2} \delta) \, e_1 = A^2 + (1 - A^{-4}) \, e_1 . $$
 This is a multiple of $1$ only for $A^4 = 1$. So for other $A$ the full twist on two strands is not a scalar. For $A = 1.3$ and $\delta = 2$ the factor in @eq:rgpv-braid-defect is not $0$, and the braid relation fails.
 :::
 
-A program stores a matching as the list of partners of its points. The product follows the strands through the middle points and counts the circles.
+A program stores a matching as the list of partners of its points. For the product of $a$ and $b$, with $b$ above, it glues the lower points of $b$ to the upper points of $a$. This inner function follows a strand from an outer point to its other end. It marks the middle points that it meets.
 
 ```go file=examples/F14/matchings/matchings.go region=mul
+// follow starts at an outer point and returns the other end of its strand.
+follow := func(p int, above bool) int {
+    for {
+        if above {
+            if p = b.Pair[p]; p < b.Up {
+                return p
+            }
+            p -= b.Up // now a middle point
+        } else {
+            if p = a.Pair[p]; p >= mid {
+                return b.Up + p - mid
+            }
+        }
+        seen[p] = true
+        if above = !above; above {
+            p += b.Up
+        }
+    }
+}
 ```
+
+Each circle uses only middle points without a mark, so the program finds the circles from those points.
 
 ::: check chk:rgpv-temperley-lieb
 1. Compute $e_2 e_1 e_3 e_2 e_2$ in $\mathrm{TL}_4(\delta)$. Is $e_2 e_1 e_3 e_2$ a normal word, and what are its blocks?

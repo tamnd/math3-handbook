@@ -27,4 +27,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-You need string diagrams (@thm:strd-value), monoidal functors and their transformations (@def:mnct-monoidal-transformation), and the braidings of Chapter 5 (@eq:brcr-hexagons). From F6 we use [[adjunction|adjunctions]] (@thm:adj-unit-counit), [[closed-monoidal-category|closed monoidal categories]] (@def:mcc-closed) and [[abelian-category|abelian categories]] (@def:abc-abelian). From A6 we use [[projective-module|projective modules]] (@thm:proj-equivalent). The last section counts with [[catalan-number|Catalan numbers]] (@def:catalan-number).
+You need string diagrams (@thm:strd-value), monoidal functors and their transformations (@def:mnct-monoidal-transformation), and the braidings of Chapter 5 (@eq:brcr-hexagons). From F6 we use [[adjunction|adjunctions]] (@thm:adj-unit-counit), [[closed-monoidal-category|closed monoidal categories]] (@def:mcc-closed) and [[abelian-category|abelian categories]] (@def:abc-abelian). From A6 we use [[projective-module|projective modules]] (@thm:proj-equivalent). The last section counts with the Catalan numbers (@def:catalan-number).

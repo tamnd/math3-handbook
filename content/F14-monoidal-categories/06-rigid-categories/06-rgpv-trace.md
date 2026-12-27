@@ -69,7 +69,7 @@ $$ \operatorname{tr} f = \operatorname{Tr}(f_0) - \operatorname{Tr}(f_1) , \qqua
 For $p = q = 1$, $f_0 = 5$ and $f_1 = 3$ we get $\operatorname{tr} f = 2$ and $\dim V = 0$, although $V \neq 0$.
 :::
 
-The dimension is a scalar and not a number of vectors. In characteristic $p$ the space $K^p$ has the dimension $0$ too.
+The dimension is a scalar. It does not count vectors. In characteristic $p$ the space $K^p$ has the dimension $0$ too.
 
 ## Rules for traces
 
