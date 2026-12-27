@@ -5,7 +5,7 @@ title: Fraïssé limits and the random graph
 Take the positive integers as vertices. For each pair of them, throw a coin, and draw an edge if it shows heads. A friend does the same with her own coin. @fig:frai-opening shows the first ten vertices of two such graphs.
 
 ::: figure fig:frai-opening {fig=f8-frai-opening width=0.9}
-The first ten vertices of two graphs made with coins. In each graph the two filled vertices on the left are the set $U$, the two vertices with a ring are the set $V$, and the square vertex is joined to both vertices of $U$ and to none of $V$. The picture leaves out the infinitely many other vertices and their edges.
+The first ten vertices of two graphs made with coins. In each graph the two filled vertices form the set $U$, and the two vertices with a ring form the set $V$. The square vertex is joined to both vertices of $U$ and to none of $V$. The picture leaves out the infinitely many other vertices and their edges.
 :::
 
 The two pictures are different, and they stay different on each finite part. But the two infinite graphs are isomorphic, for all practical purposes with certainty. The reason is one property. For two disjoint finite sets $U$ and $V$ of vertices, some vertex is joined to each vertex of $U$ and to no vertex of $V$. A coin graph has this property, and two countable graphs with it are isomorphic by a back and forth. So there is one such graph, the random graph.
