@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.92pt" height="162.35pt" viewBox="0 0 377.92 162.35">
 <!-- figure p4-ppp-thinning from figs/P4/p4-ppp-thinning.py, function thinning; fig:ppp-thinning -->
-<metadata id="m3-figure">{"name": "p4-ppp-thinning", "source": "figs/P4/p4-ppp-thinning.py", "function": "thinning", "labels": ["fig:ppp-thinning"], "sha256": "f7673f9ef1cb3177b1339c78b6415fd1db41f26b993b997b8073da6ff343093f", "alt": "Two panels. (a) 176 points in the unit square. The 93 kept points are filled and lie mostly on the right. The others are open circles, mostly on the left. (b) Bars for the kept points in ten vertical strips, which grow from left to right and follow the means on the line 20x."}</metadata>
+<metadata id="m3-figure">{"name": "p4-ppp-thinning", "source": "figs/P4/p4-ppp-thinning.py", "function": "thinning", "labels": ["fig:ppp-thinning"], "sha256": "5198d392dbaf6738549d35ee201339ad93ebe72e69c18bbb8d44afeeed148ef7", "alt": "Two panels. (a) 176 points in the unit square. The 93 kept points are filled and lie mostly on the right. The others are open circles, mostly on the left. (b) Bars for the kept points in ten vertical strips, which on the whole grow from left to right, and dots for the means on the line 20x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

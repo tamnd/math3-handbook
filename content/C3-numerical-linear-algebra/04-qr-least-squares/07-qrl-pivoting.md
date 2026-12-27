@@ -35,6 +35,9 @@ Let $0 < \theta < \pi/2$, $s = \sin \theta$ and $c = \cos \theta$. The **Kahan m
 $$ K_n(\theta) = \operatorname{diag}(1, s, \dots, s^{n - 1}) \begin{bmatrix} 1 & -c & -c & \cdots & -c \\ & 1 & -c & \cdots & -c \\ & & \ddots & \ddots & \vdots \\ & & & 1 & -c \\ & & & & 1 \end{bmatrix} . $$ {#eq:qrl-kahan}
 :::
 
+::: lean def:qrl-kahan-matrix
+:::
+
 ::: proposition prop:qrl-kahan (Column pivoting on the Kahan matrix) {lean="none: the second part is about the run of QR with column pivoting, and Mathlib has no Householder QR"}
 Let $K = K_n(\theta)$ with $n \ge 2$.
 1. Every column of $K$ has norm 1.

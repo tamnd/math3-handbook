@@ -1,0 +1,4 @@
+# The labels of figs/C7/c7-pldy-opening.py in Vietnamese.
+'(a)~a triangle graph': '(a)~đồ thị tam giác'
+alt:
+  c7-pldy-opening: 'Ba hình. (a) Một đồ thị có ba đỉnh 1, 2, 3 và cả ba cạnh. (b) Một đa diện lồi trong không gian có các góc là 0 và ba vectơ đơn vị, và một góc thứ năm được đánh dấu, có mọi tọa độ bằng một nửa và nhô ra bên trái. (c) Tứ diện có các góc là 0 và ba vectơ đơn vị.'

@@ -1,7 +1,7 @@
 ---
 title: Bài toán ba đường chéo đối xứng
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/07-qra-symmetric.md
-source_hash: "c7e8af13"
+source_hash: "6596dcc1"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ $$ f(\lambda) = 1 + \rho \sum_{i = 1}^{n} \frac{z_i^{2}}{d_i - \lambda} , $$ {#e
 và $f(\lambda) = 0$ là **phương trình thế kỷ**.
 :::
 
+::: lean def:qra-secular
+:::
+
 Tên gọi của [[secular-equation|phương trình thế kỷ]] đến từ cơ học thiên thể, nơi các phương trình như vậy cho những thay đổi chậm (thế kỷ) của quỹ đạo các hành tinh. @fig:qra-secular vẽ hàm thế kỷ với $n = 4$.
 
 ::: theorem thm:qra-secular (Trị riêng của một thay đổi hạng một)
@@ -56,6 +59,9 @@ Không $d_j$ nào là trị riêng. Nếu $(D + \rho z z^{\mathsf T}) x = d_j x$
 Cho $\lambda$ là một trị riêng với vectơ riêng $x$. Khi đó $(D - \lambda I) x = -\rho (z^{\mathsf T} x) z$, và $z^{\mathsf T} x \ne 0$ vì $D - \lambda I$ khả nghịch. Do đó $x$ là một bội của $(D - \lambda I)^{-1} z$. Nhân $x = -\rho (z^{\mathsf T} x) (D - \lambda I)^{-1} z$ với $z^{\mathsf T}$ rồi chia cho $z^{\mathsf T} x$ cho $f(\lambda) = 0$. Ngược lại, nếu $f(\lambda) = 0$ thì
 $$ (D + \rho z z^{\mathsf T}) (D - \lambda I)^{-1} z = \lambda (D - \lambda I)^{-1} z + f(\lambda) z = \lambda (D - \lambda I)^{-1} z . $$
 Bây giờ $f'(\lambda) = \rho \sum z_i^{2} / (d_i - \lambda)^{2} > 0$, nên $f$ tăng giữa các cực điểm của nó. Gần $d_i$, nó dần tới $+\infty$ từ bên trái và tới $-\infty$ từ bên phải. Vậy $f$ có một nghiệm trong mỗi khoảng $(d_i, d_{i + 1})$ và một nghiệm ở bên phải $d_n$, nơi nó tăng dần về 1. Nó không có nghiệm nào ở bên trái $d_1$, nơi nó nằm trên 1. Tại $\lambda = d_n + \rho \lVert z \rVert^{2}$, mọi $\lvert d_i - \lambda \rvert \ge \rho \lVert z \rVert^{2}$, với bất đẳng thức ngặt khi $i < n$, nên $f(\lambda) > 0$. Đây là $n$ nghiệm, nên chúng là toàn bộ các trị riêng.
+:::
+
+::: lean thm:qra-secular
 :::
 
 ::: figure fig:qra-secular {fig=c3-qra-secular width=0.9}

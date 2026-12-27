@@ -1,7 +1,7 @@
 ---
 title: Hạng số và xấp xỉ hạng thấp
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/05-svdc-rank.md
-source_hash: "08d0ba11"
+source_hash: "6bdad851"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Mục mở đầu đã tìm ra ba hạng hợp lý cho cùng một ma trận. SV
 
 ::: definition def:svdc-numerical-rank (Hạng số)
 Cho $A$ là một ma trận thực cỡ $m \times n$ với các giá trị kỳ dị $\sigma_1 \ge \sigma_2 \ge \dots$, và cho $\tau \ge 0$. **Hạng số** của $A$ ứng với dung sai $\tau$ là số $\operatorname{rank}_\tau(A)$ các giá trị kỳ dị thỏa $\sigma_i > \tau$.
+:::
+
+::: lean def:svdc-numerical-rank
 :::
 
 Với $\tau = 0$ đây chính là hạng. Theo định lý Eckart và Young (@thm:eckart-young), ma trận gần nhất có hạng không quá $k$ theo chuẩn 2 nằm ở khoảng cách $\sigma_{k + 1}$. Vậy $\operatorname{rank}_\tau(A)$ là hạng nhỏ nhất của một ma trận $B$ thỏa $\lVert A - B \rVert_2 \le \tau$. @exr:svdc-distance chứng minh trường hợp $k = n - 1$.

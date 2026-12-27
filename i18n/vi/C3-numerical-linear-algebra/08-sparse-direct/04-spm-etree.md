@@ -1,7 +1,7 @@
 ---
 title: Cây khử
 source: content/C3-numerical-linear-algebra/08-sparse-direct/04-spm-etree.md
-source_hash: "8b801bd4"
+source_hash: "7b2a51a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $A = LL^{\mathsf T}$. Với mỗi cột $j$ có một phần tử khác khô
 $$\operatorname{parent}(j) = \min \{ i > j : l_{ij} \ne 0 \}.$$
 
 Một cột không có phần tử khác không nào bên dưới đường chéo là một gốc. **Cây khử** của $A$ là đồ thị trên các đỉnh $1, \dots, n$ với một cạnh từ mỗi $j$ tới cha của nó.
+:::
+
+::: lean def:spm-elimination-tree
 :::
 
 Vì $\operatorname{parent}(j) > j$, cây khử là một rừng. Nếu $G(A)$ liên thông, lấy một đường đi từ $j < n$ tới $n$. Đỉnh đầu tiên $i > j$ của nó cho một đường đi lấp đầy từ $j$ tới $i$, nên $j$ có cha, và cây có gốc $n$. Các đỉnh trên đường đi từ $j$ lên tới gốc, kể cả $j$, là các tổ tiên của $j$.

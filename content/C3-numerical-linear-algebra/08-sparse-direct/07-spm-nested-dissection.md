@@ -10,6 +10,9 @@ Nested dissection cuts the graph into two pieces by a small set of vertices, num
 Let $G$ be a graph with the vertex set $V$. A **vertex separator** of $G$ is a set $S \subseteq V$ such that $V \setminus S$ is the union of two disjoint sets $V_1$ and $V_2$ with no edge between $V_1$ and $V_2$.
 :::
 
+::: lean def:spm-separator
+:::
+
 The middle column of the $k \times k$ grid is a separator of $k$ vertices with two parts of almost $k^{2}/2$ vertices.
 
 Number $V_1$ first, then $V_2$, then $S$. The matrix and its factor then have the block forms
@@ -20,6 +23,9 @@ For $i \in V_2$ and $j \in V_1$, every path from $i$ to $j$ passes through $S$, 
 
 ::: definition def:spm-nested-dissection (Nested dissection)
 **Nested dissection** orders a graph as follows. Find a separator $S$ with the parts $V_1$ and $V_2$. Order $V_1$ and then $V_2$ by nested dissection, and give the vertices of $S$ the last numbers. A graph with no edge is ordered in any way.
+:::
+
+::: lean def:spm-nested-dissection
 :::
 
 A. George introduced the method in 1973 [@george1973]. Our rule cuts a rectangle of the grid by its middle column when it is at least as wide as it is high, and by its middle row otherwise.

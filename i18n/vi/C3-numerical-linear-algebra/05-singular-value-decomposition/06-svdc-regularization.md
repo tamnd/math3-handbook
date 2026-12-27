@@ -1,7 +1,7 @@
 ---
 title: Bài toán đặt không chỉnh và chỉnh hóa
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/06-svdc-regularization.md
-source_hash: "eb9888b0"
+source_hash: "4b2846ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ $$ \lVert A x - b \rVert_2^{2} + \lambda^{2} \lVert x \rVert_2^{2} . $$ {#eq:svd
 Số $\lambda$ là tham số chỉnh hóa.
 :::
 
+::: lean def:svdc-tikhonov
+:::
+
 Tikhonov đề xuất phương pháp này năm 1963 cho các phương trình tích phân [@tikhonov1963]. Trong thống kê, cùng phương pháp này là hồi quy ridge [@hoerl1970].
 
 ::: proposition prop:svdc-tikhonov-stacked (Tikhonov dưới dạng bình phương tối thiểu)
@@ -48,6 +51,9 @@ và nó là nghiệm của $(A^{\mathsf T} A + \lambda^{2} I) x = A^{\mathsf T} 
 
 ::: proof
 Bình phương của chuẩn trong @eq:svdc-stacked là $\lVert A x - b \rVert^{2} + \lVert \lambda x \rVert^{2}$, tức là @eq:svdc-tikhonov. Ma trận xếp chồng có các cột độc lập của $\lambda I$, nên nghiệm bình phương tối thiểu là duy nhất và là nghiệm của hệ phương trình chuẩn (@thm:normal-equations). Ma trận Gram của nó là $A^{\mathsf T} A + \lambda^{2} I$, và tích của nó với $(b, 0)$ là $A^{\mathsf T} b$.
+:::
+
+::: lean prop:svdc-tikhonov-stacked
 :::
 
 Vậy QR Householder của ma trận xếp chồng cỡ $(m + n) \times n$ tính được $x_\lambda$ mà không cần lập ra $A^{\mathsf T} A$ (@exr:svdc-stacked).

@@ -1,7 +1,7 @@
 ---
 title: Tương đương phổ và chia tỉ lệ đường chéo
 source: content/C3-numerical-linear-algebra/13-preconditioning/03-pcd-equivalence.md
-source_hash: "60d4f06b"
+source_hash: "bb3e6237"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $A$ và $M$ đối xứng xác định dương cấp $n$. Chúng **tương �
 $$ c_1 \, x^{\mathsf T} M x \le x^{\mathsf T} A x \le c_2 \, x^{\mathsf T} M x \quad \text{for all } x \in \mathbb{R}^{n} . $$ {#eq:pcd-equivalence}
 :::
 
+::: lean def:pcd-spectral-equivalence
+:::
+
 Với một cặp đơn lẻ, luôn tồn tại một số hằng số như vậy. Định nghĩa có ý nghĩa thật sự với một họ $A_h$, $M_h$ đánh chỉ số theo bước lưới, khi $c_1$ và $c_2$ không phụ thuộc vào $h$.
 
 ::: theorem thm:pcd-equivalence (Tương đương chặn số điều kiện)
@@ -25,6 +28,9 @@ Nếu $A$ và $M$ thỏa mãn @eq:pcd-equivalence thì mọi trị riêng của 
 Phân tích $M = C C^{\mathsf T}$ và đặt $\hat{A} = C^{-1} A C^{-\mathsf T}$, ma trận này đồng dạng với $M^{-1} A$. Với $x \ne 0$, cho $y = C^{\mathsf T} x$. Khi đó
 $$ \frac{x^{\mathsf T} A x}{x^{\mathsf T} M x} = \frac{y^{\mathsf T} \hat{A} y}{y^{\mathsf T} y} , $$
 và $y$ chạy qua mọi vectơ khác không khi $x$ chạy qua mọi vectơ khác không. Thương Rayleigh của ma trận đối xứng $\hat{A}$ đạt giá trị nhỏ nhất $\lambda_{\min}(\hat{A})$ và giá trị lớn nhất $\lambda_{\max}(\hat{A})$ tại các vectơ riêng. Vậy @eq:pcd-equivalence đúng khi và chỉ khi $c_1 \le \lambda_{\min}(\hat{A})$ và $\lambda_{\max}(\hat{A}) \le c_2$.
+:::
+
+::: lean thm:pcd-equivalence
 :::
 
 Ví dụ: cho $A$ là $h^{2}$ nhân với ma trận 5 điểm của $-\nabla \cdot (a \nabla u)$ với $a_{\min} \le a(x, y) \le a_{\max}$, trong đó $a$ được lấy tại trung điểm của mỗi cạnh. Khi đó $x^{\mathsf T} A x$ là tổng của các số hạng $a_e (x_i - x_j)^{2}$ theo các cạnh $e$, cộng với các số hạng biên $a_e x_i^{2}$. Với $M$ là ma trận ứng với $a = 1$, mọi số hạng so sánh được với nhau, và $\kappa(M^{-1} A) \le a_{\max} / a_{\min}$ với mọi $h$. Khi đó một bộ giải nhanh cho toán tử Laplace là một bộ tiền điều kiện cho mọi $A$ như vậy.

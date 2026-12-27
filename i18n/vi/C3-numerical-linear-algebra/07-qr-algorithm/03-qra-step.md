@@ -1,7 +1,7 @@
 ---
 title: Bước QR trên một ma trận Hessenberg
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/03-qra-step.md
-source_hash: "a94780a4"
+source_hash: "275a188b"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Một bước QR trên một ma trận Hessenberg $6 \times 6$. Các phép quay 
 
 ::: definition def:qra-unreduced (Ma trận Hessenberg không rút gọn)
 Một ma trận Hessenberg trên $H$ là một **ma trận Hessenberg không rút gọn** nếu $h_{j + 1, j} \ne 0$ với $j = 1, \dots, n - 1$.
+:::
+
+::: lean def:qra-unreduced
 :::
 
 Ma trận Hessenberg không rút gọn là trường hợp quan trọng. Nếu $h_{k + 1, k} = 0$ thì $H$ là tam giác trên theo khối, và các trị riêng của nó là các trị riêng của hai khối đường chéo. Bài toán tách ra, và ta xử lý các khối riêng rẽ.

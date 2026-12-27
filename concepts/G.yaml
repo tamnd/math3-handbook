@@ -12919,3 +12919,66 @@
     vi: [các bản đồ Darboux, tọa độ Darboux]
   home: G16/02-darboux-moser/05-darb-darboux
   prerequisites: [darboux-theorem-symplectic, canonical-coordinates]
+- id: symplectic-vector-field
+  term:
+    en: symplectic vector field
+    vi: trường vectơ symplectic
+  forms:
+    en: [symplectic vector fields, symplectic field, symplectic fields]
+    vi: [các trường vectơ symplectic, trường symplectic]
+  home: G16/03-hamiltonian-flows/02-hflw-fields
+  prerequisites: [symplectic-form, hamiltonian-vector-field]
+- id: hamiltonian-diffeomorphism
+  term:
+    en: Hamiltonian diffeomorphism
+    vi: vi phôi Hamilton
+  forms:
+    en: [Hamiltonian diffeomorphisms]
+    vi: [các vi phôi Hamilton]
+  home: G16/03-hamiltonian-flows/03-hflw-time
+  prerequisites: [hamiltonian-vector-field, symplectomorphism]
+- id: hamiltonian-diffeomorphism-group
+  term:
+    en: group of Hamiltonian diffeomorphisms
+    vi: nhóm các vi phôi Hamilton
+  forms:
+    en: [groups of Hamiltonian diffeomorphisms]
+    vi: [nhóm vi phôi Hamilton]
+  home: G16/03-hamiltonian-flows/03-hflw-time
+  prerequisites: [hamiltonian-diffeomorphism, normal-subgroup]
+- id: flux-homomorphism
+  term:
+    en: flux homomorphism
+    vi: đồng cấu thông lượng
+  forms:
+    en: [flux homomorphisms]
+    vi: [các đồng cấu thông lượng]
+  home: G16/03-hamiltonian-flows/04-hflw-flux
+  prerequisites: [symplectic-vector-field, de-rham-cohomology, group-homomorphism]
+- id: characteristic-foliation-hypersurface
+  term:
+    en: characteristic foliation of a hypersurface
+    vi: phân lá đặc trưng của siêu mặt
+  forms:
+    en: [characteristic foliations of hypersurfaces]
+    vi: [các phân lá đặc trưng của siêu mặt]
+  home: G16/03-hamiltonian-flows/06-hflw-levels
+  prerequisites: [symplectic-form, symplectic-complement]
+- id: poisson-manifold
+  term:
+    en: Poisson manifold
+    vi: đa tạp Poisson
+  forms:
+    en: [Poisson manifolds]
+    vi: [các đa tạp Poisson]
+  home: G16/03-hamiltonian-flows/07-hflw-poisson
+  prerequisites: [poisson-bracket]
+- id: lie-poisson-bracket
+  term:
+    en: Lie-Poisson bracket
+    vi: móc Lie-Poisson
+  forms:
+    en: [Lie-Poisson brackets]
+    vi: [các móc Lie-Poisson]
+  home: G16/03-hamiltonian-flows/07-hflw-poisson
+  prerequisites: [poisson-manifold, lie-algebra]

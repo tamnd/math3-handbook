@@ -14,9 +14,9 @@ K = int(np.argmax(B >= 1))
 R = np.where(np.arange(N + 1) <= K, B, 2 - B)
 assert B[K] >= 1 and abs(K / N - 0.422) < 1e-3 and B[-1] < 1 and abs(B[-1] + R[-1] - 2) < 1e-12
 
-ALT = ("A ragged path starts at 0, reaches the height 1 at a marked time before the middle, and ends near the height 0. "
-       "From the marked time on a second path is the mirror image of the first one in the horizontal line at the "
-       "height 1. It ends near the height 2.")
+ALT = ("A ragged path starts at 0, reaches the height a at a marked time T_a before the middle, and ends at a point "
+       "x near the height 0. From the marked time on a second path is the mirror image of the first one in the "
+       "horizontal line at the height a. It ends at the height 2a - x.")
 
 
 @figure("p4-ctm-reflection", size=(FULL, 2.3), aspect="auto", alt=ALT)

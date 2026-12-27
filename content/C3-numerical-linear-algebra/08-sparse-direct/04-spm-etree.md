@@ -12,6 +12,9 @@ $$\operatorname{parent}(j) = \min \{ i > j : l_{ij} \ne 0 \}.$$
 A column with no nonzero below the diagonal is a root. The **elimination tree** of $A$ is the graph on the vertices $1, \dots, n$ with an edge from each $j$ to its parent.
 :::
 
+::: lean def:spm-elimination-tree
+:::
+
 Since $\operatorname{parent}(j) > j$, the elimination tree is a forest. If $G(A)$ is connected, take a path from $j < n$ to $n$. Its first vertex $i > j$ gives a fill path from $j$ to $i$, so $j$ has a parent, and the tree has the root $n$. The vertices on the way from $j$ up to the root, $j$ included, are the ancestors of $j$.
 
 Example: @fig:spm-etree shows the trees of the $3 \times 3$ grid in two orders. In (b) the parents of $1, \dots, 8$ are $3, 3, 7, 6, 6, 7, 8, 9$.

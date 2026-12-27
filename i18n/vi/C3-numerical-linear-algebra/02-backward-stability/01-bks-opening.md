@@ -1,7 +1,7 @@
 ---
 title: Hai cách tính một phương sai
 source: content/C3-numerical-linear-algebra/02-backward-stability/01-bks-opening.md
-source_hash: "59972fca"
+source_hash: "175a2b6c"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ m_k = m_{k - 1} + \frac{d_k}{k} , \qquad S_k = S_{k - 1} + d_k (x_k - m_k) = 
 
 ::: proof
 Công thức cho $m_k$ suy ra từ $k m_k = (k - 1) m_{k - 1} + x_k$. Khi đó $x_k - m_k = d_k - d_k/k = \frac{k - 1}{k} d_k$, điều này cho dạng thứ hai của $S_k$. Với mọi số $a$ và mọi $k$ số có trung bình $m_k$, ta có $\sum_{i \le k} (x_i - a)^2 = S_k + k (m_k - a)^2$, vì số hạng chéo $2 (m_k - a) \sum_{i \le k} (x_i - m_k)$ bằng 0. Lấy $a = m_{k - 1}$. Vế trái là $S_{k - 1} + d_k^2$, vì $k - 1$ số hạng đầu có trung bình $m_{k - 1}$. Vậy $S_k = S_{k - 1} + d_k^2 - k (d_k/k)^2 = S_{k - 1} + \frac{k - 1}{k} d_k^2$.
+:::
+
+::: lean prop:bks-welford
 :::
 
 Phép cập nhật làm việc với các độ lệch $d_k$, chúng nhỏ khi dữ liệu gần trung bình của nó. Nó không bao giờ tạo ra các số lớn $x_i^2$. Ba thuật toán nằm trong gói `fpa`, và phép thử `TestVariance` của gói tái tạo các số ở trên: 30, $29.333\ldots$ và $-170.67$ cho một lượt, 30 cho hai lượt và cho phép cập nhật Welford.

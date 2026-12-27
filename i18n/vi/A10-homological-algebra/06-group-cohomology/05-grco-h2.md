@@ -1,7 +1,7 @@
 ---
 title: "Nhóm thứ hai và các mở rộng"
 source: content/A10-homological-algebra/06-group-cohomology/05-grco-h2.md
-source_hash: "66f84c08"
+source_hash: "24d69fef"
 translator: agent
 reviewed_by: ""
 ---
@@ -127,7 +127,7 @@ Cho $G = E/A$. Nó tác động lên $A$ bằng phép liên hợp, và $\lvert G
 ::: lean thm:grco-schur-zassenhaus
 :::
 
-A3 chứng minh rằng có một phần bù ngay cả khi hạt nhân không abel (@thm:sdp-schur-zassenhaus). Phần mới là các phần bù liên hợp với nhau, và cả hai phần đến từ cùng một giá trị trung bình. @exr:grco-coprime đi từ trường hợp abel đến mọi hạt nhân cho phần bù, và đến các hạt nhân giải được cho tính liên hợp.
+A3 phát biểu, không kèm chứng minh, rằng có một phần bù với mọi hạt nhân, abel hay không (@thm:sdp-schur-zassenhaus). Với hạt nhân abel, giờ ta đã có một chứng minh, và ta còn biết các phần bù liên hợp với nhau. Cả hai phần đến từ cùng một giá trị trung bình. @exr:grco-coprime đi từ trường hợp abel đến mọi hạt nhân cho phần bù, và đến các hạt nhân giải được cho tính liên hợp.
 
 ::: check chk:grco-h2
 1. Tìm $H^2(C_2, \mathbb{Z}/2)$ và các mở rộng của nó.
