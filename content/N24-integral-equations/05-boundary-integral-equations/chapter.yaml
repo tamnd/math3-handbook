@@ -1,0 +1,5 @@
+title: "Boundary integral equations for Laplace's equation"
+budget: 49
+concepts: [double-layer-potential, single-layer-potential, jump-relations, boundary-integral-equation, equilibrium-density, logarithmic-capacity, neumann-poincare-operator, plemelj-symmetrization]
+figures: [n24-layr-ellipse, n24-layr-parallel, n24-layr-angle, n24-layr-double, n24-layr-single, n24-layr-diagram, n24-layr-equilibrium, n24-layr-spectrum, n24-layr-corner]
+sources: [kress2014, kellogg1929, gauss1840, archibald1996, poincare1897, fredholm1903, plemelj1911, ando2020, radon1919, kral1980, ahlfors1952, khavinson2007, verchota1984, chandlerwildespence2021, brakhagewerner1965, mathlib2026]
