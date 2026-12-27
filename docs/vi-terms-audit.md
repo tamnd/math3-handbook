@@ -6038,6 +6038,10 @@ Words that the chapters added:
 | 9 | regular structure; expected dimension; evaluation map | cấu trúc chính quy; số chiều kỳ vọng; ánh xạ lấy giá trị |
 | 9 | monotonicity; positivity of intersections; least area | tính đơn điệu; tính dương của các giao điểm; diện tích nhỏ nhất |
 | 9 | symplectic area; antilinear; vector product | diện tích symplectic; tuyến tính liên hợp; tích có hướng |
+| 10 | linked with; half ball; approximate orbit | móc nối với; nửa hình cầu; quỹ đạo xấp xỉ |
+| 10 | resonance; gradient flow; mountain pass theorem | cộng hưởng; dòng gradient; định lý qua núi |
+| 10 | symplectic camel; uncertainty relation | con lạc đà symplectic; hệ thức bất định |
+| 10 | fraction (of a packing); full packing; spherical cap | tỉ lệ; phép xếp đầy; chỏm cầu |
 
 Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
 

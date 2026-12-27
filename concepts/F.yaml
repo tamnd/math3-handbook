@@ -8459,3 +8459,75 @@
     vi: [luật 0-1]
   home: F8/09-fraisse-limits/07-frai-zero-one
   prerequisites: [first-order-sentence, countable-random-graph, complete-theory]
+- id: morley-rank
+  term:
+    en: Morley rank
+    vi: hạng Morley
+  forms:
+    en: [Morley ranks]
+    vi: [các hạng Morley]
+  home: F8/10-morley-rank/02-morr-rank
+  prerequisites: [definable-set, saturated-model, ordinal]
+- id: morley-degree
+  term:
+    en: Morley degree
+    vi: bậc Morley
+  forms:
+    en: [Morley degrees]
+    vi: [các bậc Morley]
+  home: F8/10-morley-rank/03-morr-degree
+  prerequisites: [morley-rank]
+- id: omega-stable-theory
+  term:
+    en: ω-stable theory
+    vi: lý thuyết ω-ổn định
+  forms:
+    en: [ω-stable theories, ω-stable]
+    vi: [các lý thuyết ω-ổn định, ω-ổn định]
+  home: F8/10-morley-rank/04-morr-omega-stable
+  prerequisites: [complete-theory, complete-type]
+- id: totally-transcendental-theory
+  term:
+    en: totally transcendental theory
+    vi: lý thuyết siêu việt hoàn toàn
+  forms:
+    en: [totally transcendental theories, totally transcendental]
+    vi: [các lý thuyết siêu việt hoàn toàn, siêu việt hoàn toàn]
+  home: F8/10-morley-rank/04-morr-omega-stable
+  prerequisites: [morley-rank, complete-theory]
+- id: minimal-definable-set
+  term:
+    en: minimal definable set
+    vi: tập định nghĩa được cực tiểu
+  forms:
+    en: [minimal definable sets]
+    vi: [các tập định nghĩa được cực tiểu]
+  home: F8/10-morley-rank/05-morr-strongly-minimal
+  prerequisites: [definable-set]
+- id: strongly-minimal-set
+  term:
+    en: strongly minimal set
+    vi: tập cực tiểu mạnh
+  forms:
+    en: [strongly minimal sets, strongly minimal, strongly minimal theory]
+    vi: [các tập cực tiểu mạnh, cực tiểu mạnh]
+  home: F8/10-morley-rank/05-morr-strongly-minimal
+  prerequisites: [minimal-definable-set, elementary-substructure]
+- id: pregeometry
+  term:
+    en: pregeometry
+    vi: tiền hình học
+  forms:
+    en: [pregeometries]
+    vi: [các tiền hình học]
+  home: F8/10-morley-rank/06-morr-pregeometry
+  prerequisites: [model-theoretic-algebraic-closure]
+- id: connected-component-of-definable-group
+  term:
+    en: connected component of a definable group
+    vi: thành phần liên thông của một nhóm định nghĩa được
+  forms:
+    en: [connected components of definable groups]
+    vi: [các thành phần liên thông của các nhóm định nghĩa được]
+  home: F8/10-morley-rank/08-morr-groups
+  prerequisites: [definable-set, omega-stable-theory]
