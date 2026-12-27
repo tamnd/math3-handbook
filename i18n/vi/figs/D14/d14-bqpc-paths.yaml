@@ -1,0 +1,8 @@
+# The labels of figs/D14/d14-bqpc-paths.py in Vietnamese.
+fair coin: đồng xu cân đối
+quantum coin: đồng xu lượng tử
+'$\text{probability } \tfrac12$': '$\text{xác suất } \tfrac12$'
+'$\text{amplitude } 1$': '$\text{biên độ } 1$'
+'$\text{amplitude } 0$': '$\text{biên độ } 0$'
+alt:
+  d14-bqpc-paths: "Hai cây có các mũi tên từ trái sang phải, với các tiêu đề đồng xu cân đối và đồng xu lượng tử. Mỗi cây có gốc 0, các vị trí ở giữa 0 và 1, và bốn điểm cuối theo thứ tự 0, 0, 1, 1. Từ mỗi vị trí ở giữa, một mũi tên đi tới một điểm cuối 0 và một mũi tên đi tới một điểm cuối 1. Trong cây bên trái, số 1/4 đứng ở mỗi điểm cuối. Các dấu ngoặc nhọn cho các tổng, xác suất 1/2 cho điểm cuối 0 và 1/2 cho điểm cuối 1. Trong cây bên phải, các số là 1/2, 1/2, 1/2 và trừ 1/2. Các mũi tên của đường đi từ 0 đến 1 đến 1 được vẽ đậm và có màu, và số của nó cũng vậy. Các dấu ngoặc nhọn cho biên độ 1 cho điểm cuối 0 và 0 cho điểm cuối 1."

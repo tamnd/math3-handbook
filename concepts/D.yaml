@@ -6857,10 +6857,10 @@
 - id: entangled-state
   term:
     en: entangled state
-    vi: trạng thái rối
+    vi: trạng thái vướng víu
   forms:
     en: [entangled states]
-    vi: [các trạng thái rối]
+    vi: [các trạng thái vướng víu]
   home: D14/08-quantum/02-bqpc-qubits
   prerequisites: [quantum-state]
 - id: no-cloning-theorem
@@ -6896,10 +6896,10 @@
 - id: quantum-query
   term:
     en: quantum query
-    vi: truy vấn lượng tử
+    vi: câu hỏi lượng tử
   forms:
     en: [quantum queries]
-    vi: [các truy vấn lượng tử]
+    vi: [các câu hỏi lượng tử]
   home: D14/08-quantum/06-bqpc-simon
   prerequisites: [quantum-circuit, oracle-complexity-class]
 - id: simon-problem
@@ -6917,6 +6917,6 @@
 - id: forrelation
   term:
     en: forrelation
-    vi: forrelation
+    vi: tương quan Fourier
   home: D14/08-quantum/08-bqpc-beyond
   prerequisites: [quantum-query]
