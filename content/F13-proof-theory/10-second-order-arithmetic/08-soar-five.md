@@ -42,7 +42,7 @@ Over $\mathsf{RCA}_0$ the following hold.
 
 Parts 1 and 2 are @thm:soar-heine-borel and @thm:soar-aca. We do not prove parts 3 and 4 here. They are Theorems I.11.5 and I.9.4 of Simpson's book, with proofs in Chapters V and VI. An abelian group is *divisible* if each equation $n x = a$ with $n \ge 1$ has a solution $x$. The group $\mathbb{Q}$ is divisible.
 
-Now we can complete the table of @sec:soar-opening. The ordinal measures the strength, as in Chapter 4.
+Now we can complete the table of @sec:soar-opening, and @fig:soar-five shows the systems as steps. The ordinal measures the strength, as in Chapter 4.
 
 ::: figure fig:soar-five {fig=f13-soar-five width=0.95}
 The five systems as steps. Each step names a theorem that is equivalent to the new axiom, and the ordinal of the theory. The first two theories have the same ordinal.

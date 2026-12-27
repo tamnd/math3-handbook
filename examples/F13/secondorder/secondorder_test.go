@@ -39,6 +39,13 @@ func TestSums(t *testing.T) {
 		sums = append(sums, Sum(eight, s).RatString())
 	}
 	want(t, "table", sums, "[0 0 1/8 5/8 5/8 41/64 41/64 45/64 45/64]")
+	// The table of the first exercise.
+	five := Table{{4, 0}, {1, 0}, {Never, 0}, {2, 0}, {2, 0}}
+	sums = nil
+	for s := range 5 {
+		sums = append(sums, Sum(five, s).RatString())
+	}
+	want(t, "exercise", sums, "[0 1/4 1/4 5/16 27/32]")
 	for _, l := range []Language{eight, Registers{}} {
 		last, one := new(big.Rat), big.NewRat(1, 1)
 		for s := range 200 {

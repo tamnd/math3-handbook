@@ -1,0 +1,5 @@
+title: Subsystems of second-order arithmetic
+budget: 38
+concepts: [second-order-arithmetic, recursive-comprehension, omega-model, turing-ideal, arithmetical-comprehension, weak-konig-lemma, low-set, low-basis-theorem, reverse-mathematics]
+figures: [f13-soar-opening, f13-soar-sorts, f13-soar-ideals, f13-soar-aca, f13-soar-kleene-tree, f13-soar-heine-borel, f13-soar-low-basis, f13-soar-conservation, f13-soar-five]
+sources: [simpson2009, rathjensieg2024, eastaugh2024]
