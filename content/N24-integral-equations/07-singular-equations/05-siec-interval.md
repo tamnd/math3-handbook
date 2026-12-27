@@ -122,7 +122,7 @@ Left: three solutions of $T\varphi = 1$. One is bounded at the right end, one at
 So the operator $T$ on $\mathcal{L}$ is a Fredholm operator with the index 1. If we admit only solutions that are bounded at one given end, there is exactly one for each Hölder function $f$, and this is an index of 0. If we ask for a bounded solution at both ends, there is one condition on $f$, as for the index $-1$. The behavior at the ends is a part of the problem and not a detail.
 
 ::: pitfall pit:siec-same-equation (Solutions for one end only)
-The three formulas in the theorem are not three ways to write one function. A program that uses @eq:siec-bounded-left for the wing gives a correct solution of the integral equation, and a wrong lift: for the flat plate $-2\pi\alpha$ in place of $2\pi\alpha$. The integral equation alone cannot show the error.
+The three formulas in the theorem are not three ways to write one function. A program that uses @eq:siec-bounded-left for the wing gives a correct solution of the integral equation, and a wrong lift: for the flat plate $-2\pi\alpha$ in place of $2\pi\alpha$. A test that puts the result into the integral equation cannot show the error.
 :::
 
 ## A curved wing

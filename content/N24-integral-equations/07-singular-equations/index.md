@@ -10,7 +10,7 @@ The integral is a principal value. The right side is a constant, and still the e
 Two solutions of the equation of the plate, divided by $\alpha U$: $2\sqrt{\frac{1 - x}{1 + x}}$, which tends to 0 at the rear edge $x = 1$, and $-\frac{2x}{\sqrt{1 - x^2}}$, which is not bounded at either edge.
 :::
 
-The equations of Chapters 1, 2 and 5 have compact operators, and Fredholm's alternative says that existence and uniqueness go together. Here both can fail, and each in its own way. The operator with the kernel $\frac{1}{t - x}$ is not compact. For equations of this kind David Hilbert and Henri Poincaré found the first methods, and in 1920 Fritz Noether showed that the number of solutions and the number of conditions can be different [@noether1920f].
+The equations of Chapters 1, 2 and 5 have compact operators, and Fredholm's alternative says that existence and uniqueness go together. Here both can fail, and each in its own way. The operator with the kernel $\frac{1}{t - x}$ is not compact. The study of equations of this kind began with David Hilbert and Henri Poincaré, and in 1920 Fritz Noether showed that the number of solutions and the number of conditions can be different [@noether1920f].
 
 The first half of the chapter treats closed curves. There $S^2 = I$ solves the equation $a\varphi + bS\varphi = f$ with constant coefficients at once. If $a$ and $b$ are functions, the same formula gives the solution up to a compact operator, and this is enough to answer when there is a solution. The second half treats the interval, where the ends change the answers. Chebyshev polynomials turn three equations into diagonal ones: the equation of the wing, an equation with a logarithm, and the equation of a crack.
 
