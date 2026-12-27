@@ -1,8 +1,8 @@
 """G16, Chapter 5, fig:momt-differential. A level set of mu = pi |z_1|^2 on C^2, in the space p_2 = 0.
 
 The circle acts by t . (z_1, z_2) = (e^{-2 pi i t} z_1, z_2). With the coordinates (q_1, p_1, q_2) the level set
-mu = pi is the cylinder over the unit circle. The program asserts that the kernel of d mu at x is the complement of the field of the
-action, and that d mu(v) = pi for v of the length 1/2 across the cylinder.
+mu = pi is the cylinder over the unit circle. The program asserts that the kernel of d mu at x is the
+complement of the field of the action, and that d mu(v) = pi for v of the length 1/2 across the cylinder.
 """
 
 import math
