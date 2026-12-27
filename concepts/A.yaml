@@ -1090,6 +1090,7 @@
 - id: pagerank
   term:
     en: PageRank
+    vi: PageRank
   home: A1/09-markov-graphs-odes/02-pagerank
   prerequisites: [steady-state, adjacency-matrix]
 - id: incidence-matrix
@@ -8988,3 +8989,66 @@
     vi: [các nhóm siêu giải được]
   home: A15/03-schur-zassenhaus-hall/08-schz-supersolvable
   prerequisites: [chief-series, solvable-group]
+- id: transfer-homomorphism
+  term:
+    en: transfer homomorphism
+    vi: đồng cấu chuyển
+  forms:
+    en: [transfer homomorphisms]
+    vi: [các đồng cấu chuyển]
+  home: A15/04-transfer/02-tnsf-transfer
+  prerequisites: [coset, commutator-subgroup, abelianization]
+- id: normal-p-complement
+  term:
+    en: normal p-complement
+    vi: p-phần bù chuẩn tắc
+  forms:
+    en: [normal p-complements]
+    vi: [các p-phần bù chuẩn tắc]
+  home: A15/04-transfer/04-tnsf-burnside
+  prerequisites: [sylow-subgroup, normal-subgroup]
+- id: metacyclic-group
+  term:
+    en: metacyclic group
+    vi: nhóm metacyclic
+  forms:
+    en: [metacyclic groups]
+    vi: [các nhóm metacyclic]
+  home: A15/04-transfer/05-tnsf-cyclic-sylow
+  prerequisites: [cyclic-group, normal-subgroup]
+- id: central-extension-of-group
+  term:
+    en: central extension
+    vi: mở rộng tâm
+  forms:
+    en: [central extensions]
+    vi: [các mở rộng tâm]
+  home: A15/04-transfer/08-tnsf-multiplier
+  prerequisites: [group-extension, center-of-group]
+- id: perfect-group
+  term:
+    en: perfect group
+    vi: nhóm hoàn hảo
+  forms:
+    en: [perfect groups]
+    vi: [các nhóm hoàn hảo]
+  home: A15/04-transfer/08-tnsf-multiplier
+  prerequisites: [commutator-subgroup]
+- id: universal-central-extension
+  term:
+    en: universal central extension
+    vi: mở rộng tâm phổ dụng
+  forms:
+    en: [universal central extensions]
+    vi: [các mở rộng tâm phổ dụng]
+  home: A15/04-transfer/08-tnsf-multiplier
+  prerequisites: [central-extension-of-group, perfect-group]
+- id: schur-multiplier
+  term:
+    en: Schur multiplier
+    vi: nhân tử Schur
+  forms:
+    en: [Schur multipliers]
+    vi: [các nhân tử Schur]
+  home: A15/04-transfer/08-tnsf-multiplier
+  prerequisites: [universal-central-extension]
