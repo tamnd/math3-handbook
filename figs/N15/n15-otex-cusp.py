@@ -20,7 +20,7 @@ def ratio(c, k):
 
 
 ROWS = {c: np.array([ratio(c, k) for k in K]) for c in (1, 5 / 3, 1.8)}
-assert np.allclose(ROWS[5 / 3], K) and ROWS[1].max() < 1 / (1 - 2 ** -4) and np.isclose(ROWS[1.8][3], 11.03, atol=0.02)
+assert np.allclose(ROWS[5 / 3], K) and ROWS[1].max() < 1 / (1 - 2 ** -4) and np.isclose(ROWS[1.8][3], 11.05, atol=0.01)
 
 ALT = ("A chart with the number k of shells from 1 to 6 across and the ratio from 0 to 12 upward. All three rows of points "
        "start at 1. The points for c = 1 stay just above 1. The points for c = 5/3 lie on a straight line with the "

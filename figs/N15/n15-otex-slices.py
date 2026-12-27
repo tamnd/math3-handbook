@@ -33,17 +33,19 @@ ALT = ("Two charts over |t|. Left: the region under the curve |z| = exp(-|t|^2/2
 
 @figure("n15-otex-slices", size=(5.05, 2.25), panels=2, aspect="auto", share=False, alt=ALT)
 def draw(a, b):
-    a.view(-0.25, 2.25, -0.22, 1.4)
-    a.region(np.vstack([[(0, 0)], np.column_stack([t, np.exp(-t ** 2 / 2)]), [(1.6, 0)]]), k=0.85)
-    a.axes(0, 1.7, 0, 1.1, xlabel="", ylabel="", xticks=(0.7, 1.4), yticks=(1,), zero="", over=0.1)
-    a.label((1.8, 0), r"\lvert t \rvert", pos="right", gap=2)
+    a.view(-0.35, 3.2, -0.22, 1.4)
+    far = np.linspace(0, 2.4, 121)
+    a.region(np.vstack([[(0, 0)], np.column_stack([far, np.exp(-far ** 2 / 2)]), [(2.4, 0)]]), k=0.85)
+    a.axes(0, 2.45, 0, 1.1, xlabel="", ylabel="", xticks=(0.7, 1.4), yticks=(1,), zero="", over=0.1)
+    a.label((2.55, 0), r"\lvert t \rvert", pos="right", gap=2)
     a.label((0, 1.2), r"\lvert z \rvert", pos="above", gap=2)
-    a.path(np.column_stack([t, np.exp(-t ** 2 / 2)]), color="ink", width=1.0)
+    a.path(np.column_stack([far, np.exp(-far ** 2 / 2)]), color="ink", width=1.0)
     for v in (0, 0.7, 1.4):
         a.path([(v, 0), (v, np.exp(-v ** 2 / 2))], color="accent", width=2.0)
-    b.view(-0.3, 2.25, -1.75, 2.5)
-    b.axes(0, 1.7, -1.4, 1.7, xlabel="", ylabel="", xticks=(1,), yticks=(-1, 1), zero="", over=0.1)
-    b.label((1.8, 0), r"\lvert t \rvert", pos="right", gap=2)
+    b.view(-0.3, 2.25, -2.1, 2.3)
+    b.axes(0, 1.7, -1.6, 1.7, xlabel="", ylabel="", xticks=(1,), yticks=(-1, 0, 1), zero="", over=0.12,
+           origin=(0, -1.6))
+    b.label((1.82, -1.6), r"\lvert t \rvert", pos="right", gap=2)
     b.path(np.column_stack([t, SOLID]), color="accent", width=1.3)
     keep = BALL < 1.6
     b.path(np.column_stack([u[keep], BALL[keep]]), color="ink", width=1.0, dash="dashed")

@@ -53,7 +53,7 @@ $$ G_\Delta(z, a) = \log \Bigl\lvert \frac{z - a}{1 - \bar a z} \Bigr\rvert , \q
 In @fig:otex-green we see level lines of $G$ on an annulus. Near the pole they are almost circles, and far away they follow the boundary.
 
 ::: figure fig:otex-green {fig=n15-otex-green width=0.6}
-Level lines of Green's function on the annulus with the radii 0.1 and 1, with the pole on the positive real axis at the distance 0.316 from the center.
+Level lines of Green's function on the annulus with the radii 0.1 and 1, with the pole on the positive real axis at the distance 0.316 from the center. The values are $-2, -1, -0.5, -0.2, -0.1$ (solid) and $-0.03$ (dashed).
 :::
 
 The values of $G$ need not tend to 0 at each boundary point. If we take the point $\frac12$ out of $\Delta$, then $G_D(z, 0)$ is still $\log \lvert z \rvert$, as the check below asks. We shall not use boundary values.

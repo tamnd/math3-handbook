@@ -33,10 +33,11 @@ ALT = ("A chart with log r across from -4.5 to 1.2. Two graphs are one straight 
 
 @figure("n15-otex-lelong", size=(WIDE, 2.7), aspect="auto", alt=ALT)
 def draw(a):
-    a.view(-5.0, 3.2, -9.6, 5.9)
-    a.axes(-4.5, 1.4, -9, 4.6, xlabel="", ylabel="", xticks=(-4, -3, -2, -1, 1), yticks=(-8, -6, -4, -2, 2, 4), over=0.25,
-           halo=("y-2",))
-    a.label((1.65, 0), r"\log r", pos="right", gap=2)
+    a.view(-5.2, 3.1, -10.6, 5.9)
+    a.axes(-4.7, 1.4, -9.4, 4.8, xlabel="", ylabel="", xticks=(-4, -3, -2, -1, 0, 1), yticks=(-8, -6, -4, -2, 0, 2, 4),
+           over=0.3, origin=(-4.7, -9.4), zero="")
+    a.label((1.7, -9.4), r"\log r", pos="right", gap=2)
+    a.path([(-4.7, 0), (0, 0), (0, -9.4)], color="muted", width=0.4, dash="dotted")
     a.path(np.column_stack([X, ONE]), color="accent", width=1.5)
     a.path(np.column_stack([X, TWO]), color="ink", width=1.0, dash="dashed")
     a.path(np.column_stack([X, THREE]), color="ink", width=1.0)

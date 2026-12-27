@@ -73,3 +73,4 @@ def draw(a, c):
     c.path([(0.62, 0.42), (0.2, 0.135)], color="ink", width=0.6, arrow="->")
     c.label((0.62, 0.42), r"\alpha", pos="above right", gap=1.5)
     c.label((0.75, -0.72), r"\Delta", pos="below right", gap=3)
+    a.caption, c.caption = r"the function $\chi_T$", "the plane of $z_n$"

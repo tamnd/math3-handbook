@@ -71,17 +71,18 @@ ALT = ("Two charts. Left: two falling curves for t from 0.5 to 8, h above g, whi
 
 @figure("n15-otex-functions", size=(5.05, 2.4), panels=2, aspect="auto", share=False, alt=ALT)
 def draw(a, c):
-    a.view(-0.9, 9.6, -2.7, 3.0)
-    a.axes(0, 8.2, -2.2, 2.3, xlabel="", ylabel="", xticks=(2, 4, 6, 8), yticks=(-2, -1, 1, 2), over=0.35)
-    a.label((8.55, 0), "t", pos="right", gap=2)
+    a.view(-0.9, 9.8, -3.1, 3.0)
+    a.axes(0, 8.2, -2.4, 2.3, xlabel="", ylabel="", xticks=(2, 4, 6, 8), yticks=(-2, -1, 0, 1, 2), over=0.45,
+           origin=(0, -2.4), zero="")
+    a.label((8.65, -2.4), "t", pos="right", gap=2)
     a.path(np.column_stack([t, h(t)]), color="accent", width=1.3)
     a.path(np.column_stack([t, g(t)]), color="ink", width=1.0)
     a.label((0.85, h(0.85)), "h", pos="above right", color="accent", gap=3)
     a.label((0.78, g(0.78)), "g", pos="below left", gap=2)
     c.view(1.55, 5.75, -1.62, 0.12)
-    c.axes(1.9, 5, -1.45, 0, xlabel="", ylabel="", xticks=(2, 3, 4, 5), yticks=(-0.5, -1), zero="", over=0.12,
+    c.axes(1.9, 5, -1.45, 0, xlabel="", ylabel="", xticks=(2, 3, 4, 5), yticks=(-0.5, -1), zero="", over=0.2,
            origin=(1.9, -1.45))
-    c.label((5.12, -1.45), "t", pos="right", gap=2)
+    c.label((5.2, -1.45), "t", pos="right", gap=2)
     x = np.linspace(2, T, 60)
     y = np.linspace(T, 5, 80)
     c.path(np.column_stack([y, h(y)]), color="accent", width=0.7, dash="dashed")
@@ -92,4 +93,4 @@ def draw(a, c):
     c.path([(T, -1.45), (T, h(T))], color="muted", width=0.4, dash="dotted")
     c.label((4.4, g(T)), "g_T", pos="above", gap=3)
     c.label((5, END), "h_T", pos="below right", color="accent", gap=2)
-    a.caption, c.caption = "h and g", "the change behind 3"
+    a.caption, c.caption = "$h$ and $g$", "the change behind $T = 3$"

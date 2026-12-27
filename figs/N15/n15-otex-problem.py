@@ -56,4 +56,4 @@ def problem(a):
     a.point((RIGHT, 0), hollow=True, r=2.2, color="accent")
     a.label((0.1, 0), r"f \text{ on } \Omega'", pos="below", color="accent", gap=4)
     a.label((0.1, 0.62), r"F = \, ?", pos="center")
-    a.label((2.3, 0.95), r"\Omega", pos="center")
+    a.label((1.75, 0.62), r"\Omega", pos="center")
