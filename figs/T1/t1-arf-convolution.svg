@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177.11pt" height="174.14pt" viewBox="0 0 177.11 174.14">
 <!-- figure t1-arf-convolution from figs/T1/t1-arf-convolution.py, function hyp; fig:arf-convolution -->
-<metadata id="m3-figure">{"name": "t1-arf-convolution", "source": "figs/T1/t1-arf-convolution.py", "function": "hyp", "labels": ["fig:arf-convolution"], "sha256": "4301aa593a8f582645e9aa441cd1377bdafcc60acfc743604f9e4f0e12e8781e", "alt": "The hyperbola xy = 12 in the first quadrant for x and y from about 0.9 to 13, with six lattice points on it marked and labelled: (1, 12), (2, 6), (3, 4), (4, 3), (6, 2) and (12, 1)."}</metadata>
+<metadata id="m3-figure">{"name": "t1-arf-convolution", "source": "figs/T1/t1-arf-convolution.py", "function": "hyp", "labels": ["fig:arf-convolution"], "sha256": "e077501eea8be95ff88049dd7a9e0786f4598a52857e4ef2f8c40846d970ca18", "alt": "The hyperbola de = 12 in the first quadrant for d and e from about 0.9 to 13, with six lattice points on it marked and labelled: (1, 12), (2, 6), (3, 4), (4, 3), (6, 2) and (12, 1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

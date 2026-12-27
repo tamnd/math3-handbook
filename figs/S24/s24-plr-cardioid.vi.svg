@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="272.78pt" height="162.3pt" viewBox="0 0 272.78 162.3">
 <!-- figure s24-plr-cardioid from figs/S24/s24-plr-cardioid.py, function cardioid; fig:plr-cardioid -->
-<metadata id="m3-figure">{"name": "s24-plr-cardioid", "source": "figs/S24/s24-plr-cardioid.py", "function": "cardioid", "labels": ["fig:plr-cardioid"], "sha256": "a6a63c4c9befb16dbfb5310dcfc46129bc76698ca020aa4f41c81303e1422925", "alt": "Two panels. Panel a: axes with a heart-shaped curve that has its sharp point at the pole and its widest point at (2, 0), with eight marked points. Panel b: a fixed circle about the origin and a second circle of the same size touching it on the upper left. A point P on the second circle lies on a heart-shaped curve with its sharp point at Q = (1, 0). A segment joins Q to P, and the angle t at Q is marked."}</metadata>
+<metadata id="m3-figure">{"name": "s24-plr-cardioid", "source": "figs/S24/s24-plr-cardioid.py", "function": "cardioid", "labels": ["fig:plr-cardioid"], "sha256": "3a8195cf5c79b22ed1f4dd31f4b725e2943207e1a0bd659d9e4e95bc2340312f", "alt": "Two panels. Panel a: axes with a heart-shaped curve that has its sharp point at the pole and reaches out to (2, 0), with eight marked points. Panel b: a fixed circle about the origin and a second circle of the same size touching it on the upper left. A point P on the second circle lies on a heart-shaped curve with its sharp point at Q = (1, 0). A segment joins Q to P, and the angle t at Q is marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

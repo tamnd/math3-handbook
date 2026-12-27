@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="190.14pt" height="104.61pt" viewBox="0 0 190.14 104.61">
 <!-- figure s16-ara-opening from figs/S16/s16-ara-basics.py, function opening; fig:ara-opening -->
-<metadata id="m3-figure">{"name": "s16-ara-opening", "source": "figs/S16/s16-ara-basics.py", "function": "opening", "labels": ["fig:ara-opening"], "sha256": "02b9227f5cbe555417e830e48a9b99dabfda2b5e5b31c6e2ea76bba63b89e1dd", "alt": "(a) Một hình chữ L gồm ba hình vuông đơn vị tô màu, hai hình nằm cạnh nhau và một hình đặt trên hình bên trái, giữa các hình có nét đứt; một cạnh đáy ghi 1. (b) Một hình vuông lớn hơn tô màu, bên trong có dấu chấm hỏi, cạnh ghi căn bậc hai của 3."}</metadata>
+<metadata id="m3-figure">{"name": "s16-ara-opening", "source": "figs/S16/s16-ara-basics.py", "function": "opening", "labels": ["fig:ara-opening"], "sha256": "6678ca79e2f1e9d9fce2e6cc346e56b3c1b2b799ba9d89544e4ca1c11a3423c8", "alt": "(a) Một hình chữ L gồm ba hình vuông đơn vị tô màu, hai hình nằm cạnh nhau và một hình đặt trên hình bên trái, giữa các hình có nét đứt; một cạnh đáy ghi 1. (b) Một hình vuông lớn hơn tô màu, bên trong có dấu chấm hỏi, cạnh ghi căn bậc hai của 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -61,7 +61,7 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 54 -67.49 L 54 -33.76 " transform="matrix(0.995, 0, 0, -0.995, -17.796, 2.417)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 20.27 -33.76 L 54 -33.76 " transform="matrix(0.995, 0, 0, -0.995, -17.796, 2.417)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="33.886" y="78.893"/>
+<use xlink:href="#glyph-0-0" x="17.096" y="78.893"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="11.08" y="97.036"/>

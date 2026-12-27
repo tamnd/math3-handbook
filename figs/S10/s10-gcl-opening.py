@@ -9,7 +9,7 @@ from s10kit_gcl import grid, tiles
 W, H, U = 18, 12, 0.16
 
 
-@figure("s10-gcl-opening", size=(FULL, 2.4), alt="Two rectangles of 18 by 12 small squares. The left one is covered with 6 square tiles of side 6, in 3 columns and 2 rows. The right one tries tiles of side 4: they fit the side 12 but not the side 18, and a strip of width 2 is left over.")
+@figure("s10-gcl-opening", size=(FULL, 2.4), alt="Two rectangles, 18 wide and 12 high. The left one is covered with 6 square tiles of side 6, in 3 columns and 2 rows. The right one tries tiles of side 4: they fit the side 12 but not the side 18, and a strip of width 2 is left over.")
 def opening(c):
     s = gcd(W, H)
     assert s == 6

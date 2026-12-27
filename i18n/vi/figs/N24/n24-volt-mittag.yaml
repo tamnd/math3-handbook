@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-volt-mittag.py in Vietnamese.
+alt:
+  n24-volt-mittag: "Ba đường cong giảm, bắt đầu ở độ cao 1 tại thời điểm 0, được vẽ với thời gian từ 0 đến 6. Đường cong ứng với một phần hai bắt đầu với một tiếp tuyến thẳng đứng. Lúc đầu đó là đường thấp nhất, và cuối cùng đó là đường cao nhất, ở độ cao 0.21. Đường cong ứng với 1 là hàm mũ, và kết thúc ở gần 0. Đường cong ứng với ba phần tư kết thúc ở 0.09."

@@ -11,7 +11,7 @@ JARS = [("jar A", 250, 30), ("jar B", 400, 44)]
 U = 0.011        # canvas cm for 1 g
 
 
-@figure("s9-urt-per-100g", size=(FULL, 1.3), alt="Two bars of 250 g and 400 g cut into pieces of 100 g. The pieces of jar A are labelled 12 and the pieces of jar B are labelled 11.")
+@figure("s9-urt-per-100g", size=(FULL, 1.3), alt="Two bars of 250 g and 400 g cut into pieces of 100 g. The pieces of jar A are labelled 12, 12 and 6, because the last piece is 50 g; the four pieces of jar B are labelled 11.")
 def per100(c):
     for r, (name, g, price) in enumerate(JARS):
         y = -r * 1.0

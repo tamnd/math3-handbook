@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.31pt" height="108.24pt" viewBox="0 0 354.31 108.24">
 <!-- figure s19-law-area from figs/S19/s19-law-figs.py, function area; fig:law-area -->
-<metadata id="m3-figure">{"name": "s19-law-area", "source": "figs/S19/s19-law-figs.py", "function": "area", "labels": ["fig:law-area"], "sha256": "c0ce4230a3dd2707f3c506697fdf9f82ee4fbe02a3229ff18352788a362aa1e8", "alt": "Two panels, each with a triangle ABC, the side a = CB on a horizontal line and the side b = CA. The dashed height h goes from A down to the foot H on the line CB. In the first panel the angle C is acute, and H lies between C and B. In the second panel the angle C is obtuse, and H lies on the extension of BC beyond C. There the angle between CH and CA is 180 degrees minus C."}</metadata>
+<metadata id="m3-figure">{"name": "s19-law-area", "source": "figs/S19/s19-law-figs.py", "function": "area", "labels": ["fig:law-area"], "sha256": "feb282695900a0f4c741efc802e167dda06951e5253fa798680d6f2471577e8b", "alt": "Two panels, each with a triangle ABC, the side a = CB on a horizontal line and the side b = CA. The dashed height h goes from A down to the foot H on the line CB. In the first panel the angle C is acute, and H lies between C and B. In the second panel the angle C is obtuse, and H lies on the extension of BC beyond C. There the angle between CH and CA is 180 degrees minus C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

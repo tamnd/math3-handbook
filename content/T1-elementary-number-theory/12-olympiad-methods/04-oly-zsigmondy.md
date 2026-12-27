@@ -20,7 +20,7 @@ Let $a > b \geq 1$ be coprime integers and $n \geq 2$. Then $a^n - b^n$ has a pr
 Bang proved the case $b = 1$ in 1886 [@bang1886], and Zsigmondy the general case in 1892 [@zsigmondy1892]. The result is often called **Zsigmondy's theorem**. The case $n = 2$ is an exception because $a^2 - b^2 = (a - b)(a + b)$, and when $a + b$ is a power of 2 every prime factor already divides $a - b$. For example $3^2 - 1 = 8$. The case $2^6 - 1$ is the one in the list above. @fig:oly-zsigmondy shows the primitive prime divisors of $2^n - 1$ for $n \leq 24$.
 
 ::: figure fig:oly-zsigmondy {fig=t1-oly-zsigmondy width=0.85}
-The primitive prime divisors $p$ of $2^n - 1$ for $2 \leq n \leq 24$, plotted as $\log_{10} p$. Every $n$ has at least one except $n = 6$. All lie above the dashed line $p = n + 1$, since $p \equiv 1 \pmod n$. For $n = 11$ they are 23 and 89, and for $n = 23$ they are 47 and 178481.
+The primitive prime divisors $p$ of $2^n - 1$ for $2 \leq n \leq 24$, plotted as $\log_{10} p$. Every $n$ has at least one except $n = 6$. None lies below the dashed line $p = n + 1$, since $p \equiv 1 \pmod n$. For $n = 11$ they are 23 and 89, and for $n = 23$ they are 47 and 178481.
 :::
 
 ## A proof for $a \geq 3$

@@ -1,0 +1,12 @@
+key: gabow2018
+type: article
+authors: [Harold N. Gabow]
+title: Data structures for weighted matching and extensions to b-matching and f-factors
+journal: ACM Transactions on Algorithms
+volume: 14
+number: 3
+year: 2018
+pages: 1-80
+doi: 10.1145/3183369
+open: false
+note: Solves the weighted matching problem in time O(n(m + n log n)) with a data structure for the creation of blossoms.

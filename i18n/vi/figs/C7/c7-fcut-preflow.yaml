@@ -1,0 +1,5 @@
+# The labels of figs/C7/c7-fcut-preflow.py in Vietnamese.
+'(a)~before step 4': '(a)~trước bước 4'
+'(b)~after step 4': '(b)~sau bước 4'
+alt:
+  c7-fcut-preflow: 'Hai hình vẽ cùng các cung thặng dư, với độ cao theo chiều dọc từ 0 đến 5. Đỉnh s ở độ cao 4 với lượng dư trừ 6, b và t ở độ cao 0 với các lượng dư 4 và 1, và a có lượng dư 1. Các cung thặng dư với phần còn trống của chúng là a đến s 4, b đến s 2, b đến a 2, t đến a 1 và b đến t 3. Bên trái, trước bước 4: a ở độ cao 1, và cung từ a đến s đi lên. Bên phải, sau bước 4: a ở độ cao 5, và cung nét đậm từ a đến s đi xuống một bậc.'

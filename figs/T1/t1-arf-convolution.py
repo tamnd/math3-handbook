@@ -10,7 +10,7 @@ from mhb.figlib import figure
 PAIRS = [(d, 12 // d) for d in range(1, 13) if 12 % d == 0]
 assert len(PAIRS) == 6 and all(d * e == 12 for d, e in PAIRS)
 
-ALT = ("The hyperbola xy = 12 in the first quadrant for x and y from about 0.9 to 13, with six lattice points on it "
+ALT = ("The hyperbola de = 12 in the first quadrant for d and e from about 0.9 to 13, with six lattice points on it "
        "marked and labelled: (1, 12), (2, 6), (3, 4), (4, 3), (6, 2) and (12, 1).")
 
 

@@ -8,7 +8,7 @@ TOTAL, GROUPS = 12, 3
 S, R = 0.45, 0.17
 
 
-@figure("s10-idv-share", size=(FULL, 1.6), alt="Three dashed boxes side by side, each with 4 negative counters in two rows of 2. A brace over the three boxes is marked 12 negative counters shared in 3 groups.")
+@figure("s10-idv-share", size=(FULL, 1.6), alt="Three dashed boxes side by side, each with 4 negative counters in two rows of 2. A brace over the three boxes is marked 12 negative counters in 3 equal groups.")
 def share(c):
     each = TOTAL // GROUPS
     assert each * GROUPS == TOTAL

@@ -36,8 +36,9 @@ assert len(EDGES) == 34 and sum(gcd(q, r) > 1 for q, r in EDGES) == 28
 assert sorted(PLACE) == sorted({x for e in EDGES for x in e})
 assert not any(q in PRIMES and r in PRIMES for q, r in EDGES) and not any(p in PLACE for p in (7, 11, 13, 17, 19, 23, 29))
 
-ALT = ("A graph with 28 points, each with a number from 2 to 60, and 34 edges. The numbers 4, 6, 8, 12, 15 and 60 have many edges. "
-       "28 edges are solid, and 6 edges, for example between 4 and 15, are dashed: their numbers have no common divisor.")
+ALT = ("A graph with 28 points, each with a number from 2 to 60, and 34 edges. The numbers 2, 4, 6, 12, 15 and 60 "
+       "have four or five edges each. 28 edges are solid, and 6 edges, for example between 4 and 15, are dashed: "
+       "their numbers have no common divisor.")
 
 
 @figure("t8-dmet-gcd-graph", size=(4.0, 2.7), alt=ALT)

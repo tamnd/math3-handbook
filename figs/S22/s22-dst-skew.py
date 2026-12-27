@@ -16,7 +16,7 @@ MEAN = sum(OZONE) / len(OZONE)
 assert MED == 31.5 and round(MEAN, 1) == 42.1
 
 
-@figure("s22-dst-skew", size=(FULL, 2.2), aspect="auto", alt="A histogram of 116 ozone readings from 0 to 170 ppb. Most bars are between 0 and 50, and a long thin tail runs out to the right up to 170. Dashed lines mark the median at 31.5 and the mean at 42.1, to the right of the median.")
+@figure("s22-dst-skew", size=(FULL, 2.2), aspect="auto", alt="A histogram of 116 ozone readings from 0 to 170 ppb. The tallest bars are between 0 and 50, and a long thin tail runs out to the right up to 170. Dashed lines mark the median at 31.5 and the mean at 42.1, to the right of the median.")
 def skew(c):
     c.axes(0, 175, 0, 2.6, xlabel="", ylabel="", xticks=list(range(0, 171, 20)),
            yticks=[0.5, 1.0, 1.5, 2.0], zero="")

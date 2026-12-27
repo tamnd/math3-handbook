@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.32pt" height="205.59pt" viewBox="0 0 368.32 205.59">
 <!-- figure t4-glaw-associativity from figs/T4/t4-glaw-associativity.py, function assoc; fig:glaw-associativity -->
-<metadata id="m3-figure">{"name": "t4-glaw-associativity", "source": "figs/T4/t4-glaw-associativity.py", "function": "assoc", "labels": ["fig:glaw-associativity"], "sha256": "9128f16a686c84b510dfd83eed5b033d9e89d43b81a8b11d6b3678a604ed0695", "alt": "Two panels with the same curve, one piece that opens to the right. In each panel two chords and one dashed vertical segment lead from three points P, Q and R to a final point, drawn larger. On the left the chords pass through P and Q, and then through P + Q and R. On the right they pass through Q and R, and then through P and Q + R. The final point is at the same place in both panels."}</metadata>
+<metadata id="m3-figure">{"name": "t4-glaw-associativity", "source": "figs/T4/t4-glaw-associativity.py", "function": "assoc", "labels": ["fig:glaw-associativity"], "sha256": "f7f8a0376493fd970096124fccc2fc418d9ac55fc86af6acdc831757dd03a07c", "alt": "Two panels with the same curve, one piece that opens to the right. In each panel two chords and two dashed vertical segments lead from three points P, Q and R to a final point, drawn larger. On the left the chords pass through P and Q, and then through P + Q and R. On the right they pass through Q and R, and then through P and Q + R. The final point is at the same place in both panels."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

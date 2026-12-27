@@ -44,8 +44,8 @@ assert all(abs(st(j, complex(0, 1e6))) < 1e-5 for j in range(-5, 6))
 
 ALT = ("The upper half-plane from Re tau = -0.6 to 0.6. A darker tall piece, the region above the unit circle "
        "between Re tau = -1/2 and 1/2, is cut at the top and labelled F. Below it, inside the unit circle, eleven "
-       "lighter curved pieces fill the strip down to the real axis; they all meet at the point 0, getting "
-       "smaller near it. The piece just below F is labelled SF.")
+       "lighter curved pieces lie around a white disc that touches the real axis at 0; they get smaller toward 0. "
+       "The largest piece, just below F, is labelled SF.")
 
 
 @figure("t4-bsdm-upper-half-plane", size=(WIDE, 3.3), aspect="equal", alt=ALT)
