@@ -26,7 +26,7 @@ A *sequent* is a finite set $\Gamma$ of closed formulas of $\mathcal{L}_A(X)$ in
 5. *Exists.* From $\Gamma, A(n)$ for one number $n$ infer $\Gamma, \exists x \, A(x)$.
 6. *Cut.* From $\Gamma, C$ and $\Gamma, \neg C$ infer $\Gamma$.
 
-For an ordinal $\alpha$ and a number $\rho$ we define $\vdash^{\alpha}_{\rho} \Gamma$ by recursion on $\alpha$. It holds if $\Gamma$ is an axiom, or if $\Gamma$ is the conclusion of one of the rules 2 to 6 such that for each premise $\Gamma_i$ there is an ordinal $\alpha_i < \alpha$ with $\vdash^{\alpha_i}_{\rho} \Gamma_i$, and such that a cut formula has a rank less than $\rho$.
+For an ordinal $\alpha$ and a number $\rho$ we define $\vdash^{\alpha}_{\rho} \Gamma$ by recursion on $\alpha$. It holds if $\Gamma$ is an axiom. It also holds if $\Gamma$ is the conclusion of one of the rules 2 to 6 and each premise $\Gamma_i$ has an ordinal $\alpha_i < \alpha$ with $\vdash^{\alpha_i}_{\rho} \Gamma_i$. If this rule is a cut, the cut formula must have a rank less than $\rho$.
 :::
 
 We read $\vdash^{\alpha}_{\rho} \Gamma$ as "$\Gamma$ has a derivation of height at most $\alpha$ with a cut rank of at most $\rho$". Main formulas, minor formulas and cut formulas are named as in @def:focl-calculus. @fig:gent-omega-rule shows a step by the ω-rule.

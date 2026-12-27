@@ -21,7 +21,7 @@ In the other cases the lemma is symmetric in $C$ and $\neg C$, because $\alpha \
 
 *Case 1: $\Gamma, \neg C$ is an axiom.* If $\neg C$ is not needed for this, then $\Gamma$ is an axiom. If it is needed, then $\neg C = \neg X(n)$, and $X(n)$ is in $\Gamma$. This is the formula $C$. So $\Gamma, C$ is the sequent $\Gamma$, and it has the height $\alpha \le \alpha \oplus \beta$.
 
-*Case 2: the main formula of the last rule is not $\neg C$, or the last rule is a cut.* By weakening we can write its premises as $\Gamma, \Delta_i, \neg C$, where $\Delta_i$ has the minor formula or the cut formula. They have the heights $\beta_i < \beta$. By weakening of the other derivation $\vdash^{\alpha}_{\rho} \Gamma, \Delta_i, C$. The hypothesis gives $\vdash^{\alpha \oplus \beta_i}_{\rho} \Gamma, \Delta_i$. Now use the same rule. The conclusion is $\Gamma$. The height is $\alpha \oplus \beta$, because $\alpha \oplus \beta_i < \alpha \oplus \beta$ for each $i$ (part 2 of @prop:onot-natural-sum). If the rule is the ω-rule, there are infinitely many premises, and this argument works for each of them.
+*Case 2: the main formula of the last rule is not $\neg C$, or the last rule is a cut.* By weakening we can write its premises as $\Gamma, \Delta_i, \neg C$. Here $\Delta_i$ has the minor formula or the cut formula. The premises have the heights $\beta_i < \beta$. By weakening of the other derivation $\vdash^{\alpha}_{\rho} \Gamma, \Delta_i, C$. The hypothesis gives $\vdash^{\alpha \oplus \beta_i}_{\rho} \Gamma, \Delta_i$. Now use the same rule. The conclusion is $\Gamma$. The height is $\alpha \oplus \beta$, because $\alpha \oplus \beta_i < \alpha \oplus \beta$ for each $i$ (part 2 of @prop:onot-natural-sum). If the rule is the ω-rule, there are infinitely many premises, and this argument works for each of them.
 
 *Case 3: the main formula is $\neg C$.* Let $\neg C = \exists x \, \neg B(x)$, so $C = \forall x \, B(x)$. By weakening the premise is $\Gamma, \neg C, \neg B(n)$ for some $n$, with a height $\beta' < \beta$. The hypothesis gives
 $$ \vdash^{\alpha \oplus \beta'}_{\rho} \Gamma, \neg B(n) . $$
@@ -52,11 +52,11 @@ Let $\alpha < \varepsilon_0$ and let $\rho$ be a natural number.
 :::
 
 ::: proof
-
-1. We use induction on $\alpha$. An axiom stays as it is. Suppose first that the last rule is not a cut on a formula of the rank $\rho$. By the hypothesis its premises have derivations of the heights $2^{\alpha_i}$ with the cut rank $\rho$. The same rule gives $\Gamma$, and $2^{\alpha_i} < 2^\alpha$ (@prop:oar-exp-laws). Now let the last rule be a cut on $C$ with $\operatorname{rk}(C) = \rho$, and let $\gamma < \alpha$ be the larger one of the two heights above it. The hypothesis and weakening give $\vdash^{2^\gamma}_{\rho} \Gamma, C$ and $\vdash^{2^\gamma}_{\rho} \Gamma, \neg C$. By @lem:gent-reduction $\Gamma$ has a derivation of the height
+*Part 1.* We use induction on $\alpha$. An axiom stays as it is. Suppose first that the last rule is not a cut on a formula of the rank $\rho$. By the hypothesis its premises have derivations of the heights $2^{\alpha_i}$ with the cut rank $\rho$. The same rule gives $\Gamma$, and $2^{\alpha_i} < 2^\alpha$ (@prop:oar-exp-laws). Now let the last rule be a cut on $C$ with $\operatorname{rk}(C) = \rho$, and let $\gamma < \alpha$ be the larger one of the two heights above it. The hypothesis and weakening give $\vdash^{2^\gamma}_{\rho} \Gamma, C$ and $\vdash^{2^\gamma}_{\rho} \Gamma, \neg C$. By @lem:gent-reduction $\Gamma$ has a derivation of the height
 $$ 2^\gamma \oplus 2^\gamma = 2^{\gamma + 1} \le 2^\alpha . $$ {#eq:gent-double}
 The equation is part 2 of @exr:onot-two-power: the code $2^\gamma$ is $\omega^{\gamma'} \cdot 2^n$ for some $\gamma'$ and $n$, and the natural sum of two copies has $2^{n + 1}$ terms $\omega^{\gamma'}$.
-2. Use part 1 for the cut ranks $\rho, \rho - 1, \dots, 1$ in turn.
+
+*Part 2.* Use part 1 for the cut ranks $\rho, \rho - 1, \dots, 1$ in turn.
 :::
 
 ::: example ex:gent-heights (Two steps from $\omega + 5$)

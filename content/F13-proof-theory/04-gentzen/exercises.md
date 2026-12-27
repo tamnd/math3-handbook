@@ -29,7 +29,7 @@ Take the calculus of @def:focl-calculus for the language $\mathcal{L}_A(X)$, and
 
 1. Derive $J$ with the rule of induction @eq:gent-induction-rule and without cuts.
 2. Suppose that $J$ may be used as a premise. Show that the rule of induction can then be replaced by a derivation with one cut.
-3. Conclude: if we add the rule of induction for all formulas to the calculus, then a sentence $A$ is a theorem of $\mathsf{PA}(X)$ if and only if $\neg B_1, \dots, \neg B_k, A$ is derivable for some axioms $B_i$ of $\mathsf{Q}$.
+3. Add the rule of induction for all formulas to the calculus. Conclude that a sentence $A$ is a theorem of $\mathsf{PA}(X)$ if and only if $\neg B_1, \dots, \neg B_k, A$ is derivable for some axioms $B_i$ of $\mathsf{Q}$.
 :::
 
 ::: exercise exr:gent-ti-height {level=2}

@@ -160,8 +160,7 @@ For lists of $k$ numbers one needs $k$ inductions, one inside the other. This pr
 ::: solution exr:gent-other-bases
 
 1. Let $C = \forall x \, X(x)$ and $h = \mathsf{K}_C(\mathsf{Id}(C), \mathsf{Id}(C))$. The parts have the ordinal 2, and $o(h) = 3$. The part of $\mathsf{E} h$ is $\mathsf{R}_C(\mathsf{E} \, \mathsf{Id}(C), \mathsf{E} \, \mathsf{Id}(C))$. With powers of 2 it would have the ordinal $2^2 \oplus 2^2 = 8$, and $\mathsf{E} h$ would have $2^3 = 8$. The ordinal would not fall.
-2. We have $3^\omega = \sup_n 3^n = \omega$. So $3^{\omega \cdot \beta + n} = (3^\omega)^\beta \cdot 3^n = \omega^\beta \cdot 3^n$ by @prop:oar-exp-laws. Let $\alpha \le \beta < \gamma$ and $3^\beta = \omega^\delta \cdot 3^n$. Then
-$$ 3^\alpha \oplus 3^\beta \le 3^\beta \oplus 3^\beta = \omega^\delta \cdot (2 \cdot 3^n) < \omega^\delta \cdot 3^{n + 1} = 3^{\beta + 1} \le 3^\gamma . $$
+2. We have $3^\omega = \sup_n 3^n = \omega$. So $3^{\omega \cdot \beta + n} = (3^\omega)^\beta \cdot 3^n = \omega^\beta \cdot 3^n$ by @prop:oar-exp-laws. Let $\alpha \le \beta < \gamma$ and $3^\beta = \omega^\delta \cdot 3^n$. Then $3^\alpha \oplus 3^\beta \le 3^\beta \oplus 3^\beta = \omega^\delta \cdot (2 \cdot 3^n)$. This is less than $\omega^\delta \cdot 3^{n + 1} = 3^{\beta + 1} \le 3^\gamma$.
 3. The proof of @thm:gent-names uses two facts about the power in $o(\mathsf{E} h)$: it is strictly monotone, and the natural sum of two smaller powers is below the larger power. Part 2 gives both, and $\mathsf{PRA}$ can prove them from the laws of the codes. For the name in @eq:gent-small-name $o(h) = \omega + 1$. So $\mathsf{E} h$ has the ordinal $3^{\omega + 1} = \omega \cdot 3$, and $\mathsf{E}\mathsf{E} h$ has $3^{\omega \cdot 3} = \omega^3$.
 :::
 

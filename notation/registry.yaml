@@ -3631,6 +3631,8 @@ symbols:
         meaning: 'the error \{\mu_\xi, \mu_\zeta\} - \mu_{[\xi, \zeta]} of a moment map \mu, as c(\xi, \zeta)'
       - scope: N24/05-boundary-integral-equations
         meaning: 'the logarithmic capacity of a closed curve \Gamma, as c(\Gamma)'
+      - scope: F13/04-gentzen
+        meaning: 'a bound for the cut rank of the derivation with the name h, as c(h)'
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -3781,6 +3783,8 @@ symbols:
         meaning: the class of (u^2 - 1)/8 modulo 2 for a unit u of Z_2, as o(u)
       - scope: F13
         meaning: 'the ordinal that is the value of the expression a, as o(a)'
+      - scope: F13/04-gentzen
+        meaning: 'the ordinal of the derivation with the name h, a code, as o(h)'
   - latex: 'O(.)'
     meaning: a function that is at most a constant times g near a point, as f(x) = O(g(x)) for x \to a
     concept: little-o-at-point
@@ -18844,11 +18848,12 @@ symbols:
     volume: F13
   - latex: '\mathrm{Prog}_{.}(X)'
     meaning: 'the formula that says that X contains each number whose predecessors in a relation \sqsubset it contains, as \mathrm{Prog}_\sqsubset(X)'
-    concept: transfinite-induction-schema
     volume: F13
   - latex: '\mathrm{TI}_{.}(X)'
     meaning: 'transfinite induction for the set X along a relation \sqsubset on the numbers, as \mathrm{TI}_\sqsubset(X)'
-    concept: transfinite-induction-schema
+    volume: F13
+  - latex: '\prec_{.}'
+    meaning: 'the order of the codes below the code \alpha, a relation on all numbers, as \prec_\alpha'
     volume: F13
   - latex: 'A''(\xi)'
     meaning: 'the Gentzen jump of a formula A: if A holds below \eta, then it holds below \eta + \omega^\xi, for all codes \eta'

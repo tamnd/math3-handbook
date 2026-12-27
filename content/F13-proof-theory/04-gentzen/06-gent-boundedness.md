@@ -8,7 +8,7 @@ Suppose that $\mathsf{PA}(X)$ proves that an order is a well-order. Then a deriv
 
 Let $y \sqsubset x$ be a formula without $X$ whose relation on $\mathbb{N}$ is well-founded. The *place* of a number is the ordinal
 $$ |n| = \sup \, \{ |m| + 1 : m \sqsubset n \} . $$ {#eq:gent-place}
-This is a recursion along $\sqsubset$. A number without predecessors has the place 0. The *type* of $\sqsubset$ is the least ordinal that is larger than all places. If $\sqsubset$ is a well-order of a nonempty set $D$ of numbers, and all other numbers have no relations, then $|n|$ is the order type of the predecessors of $n \in D$, and the type of $\sqsubset$ is the order type of $D$ (@def:wo-order-type). For the relation $\prec_{\varepsilon_0}$ of @sec:gent-pax the place of a code is its value, and the type is $\varepsilon_0$, by @thm:onot-order-type.
+This is a recursion along $\sqsubset$. A number without predecessors has the place 0. The *type* of $\sqsubset$ is the least ordinal that is larger than all places. Let $\sqsubset$ be a well-order of a nonempty set $D$ of numbers, and let all other numbers have no relations. Then $|n|$ is the order type of the predecessors of $n \in D$, and the type of $\sqsubset$ is the order type of $D$ (@def:wo-order-type). For the relation $\prec_{\varepsilon_0}$ of @sec:gent-pax the place of a code is its value, and the type is $\varepsilon_0$, by @thm:onot-order-type.
 
 For an ordinal $\gamma$ let
 $$ M_\gamma = \{ n \in \mathbb{N} : |n| < \gamma \} . $$ {#eq:gent-reach}

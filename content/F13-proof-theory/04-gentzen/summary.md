@@ -21,10 +21,14 @@ title: Summary
 | $\mathrm{Prog}_\sqsubset(X)$, $\mathrm{TI}_\sqsubset(X)$ | $X$ is progressive for $\sqsubset$, and transfinite induction along $\sqsubset$ | @sec:gent-pax |
 | $\prec_\alpha$ | the order of the codes below $\alpha$ | @sec:gent-pax |
 | $\vdash^{\alpha}_{\rho} \Gamma$ | $\Gamma$ has a derivation of height at most $\alpha$ and cut rank at most $\rho$ | @sec:gent-omega-rule |
-| $2_k(\alpha)$ | $k$ powers of 2 with $\alpha$ at the top | @sec:gent-elimination |
+| $2_k$ | the tower of $k$ twos; $2_k(\alpha)$ has $\alpha$ on top | @sec:gent-elimination |
 | $\lvert n \rvert$ | the place of $n$ in an order | @sec:gent-boundedness |
 | $M_\gamma$ | the set of the numbers with a place below $\gamma$ | @sec:gent-boundedness |
-| $A'$ | the Gentzen jump of $A$ | @sec:gent-jump |
+| $A'(\xi)$ | the Gentzen jump of $A$ | @sec:gent-jump |
 | $h[n]$ | the part number $n$ of the name $h$ | @sec:gent-names |
-| $\operatorname{End}(h)$, $o(h)$, $c(h)$ | the last sequent, the ordinal and the cut rank of the name $h$ | @sec:gent-names |
-| $\mathsf{I}_C^k$, $\mathsf{R}_C$, $\mathsf{E}$ | the signs for inversion, reduction and elimination | @sec:gent-names |
+| $\operatorname{End}(h)$ | the last sequent of the name $h$ | @sec:gent-names |
+| $o(h)$ | the ordinal of the name $h$ | @sec:gent-names |
+| $c(h)$ | a bound for the cut rank of the name $h$ | @sec:gent-names |
+| $\mathsf{I}_C^k(h)$ | the name after inversion for the part $k$ of $C$ | @sec:gent-names |
+| $\mathsf{R}_C(h_0, h_1)$ | the name after the reduction of a cut on $C$ | @sec:gent-names |
+| $\mathsf{E} h$ | the name after one elimination of cuts | @sec:gent-names |
