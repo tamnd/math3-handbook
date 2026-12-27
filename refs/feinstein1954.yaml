@@ -1,0 +1,12 @@
+key: feinstein1954
+type: article
+authors: [A. Feinstein]
+title: A new basic theorem of information theory
+journal: Transactions of the IRE Professional Group on Information Theory
+volume: 4
+number: 4
+year: 1954
+pages: 2-22
+doi: 10.1109/tit.1954.1057459
+open: false
+note: The source of the greedy choice of codewords, one after the other, with a small error for each word.
