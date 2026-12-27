@@ -100,7 +100,7 @@ So $\pi r^2 \le I + \Delta < 2\Delta = 2\lVert \varphi \rVert + 4\delta$.
 (a) The region $V$ between the graphs of $a$ and $\Delta + b$ for $-T < t < 1 + T$, with dashed vertical lines at $t = 0$ and $t = 1$. Outside $[0, 1]$ the region is the strip $0 < s < \Delta$. (b) Its image under the wrap $\Theta$. The band $s = 0$ goes to the outer circle, and the two ends of the region overlap in the gray sector.
 :::
 
-The proof is due to Lalonde and McDuff, who used it on all symplectic manifolds [@lalondemcduff1995]. Our version uses Gromov's theorem in $\mathbb{R}^{2n+2}$, so it works only in $\mathbb{R}^{2n}$. The idea is that a displacing map, run as a flow, turns a disc of the extra plane into a larger disc. The energy is the cost of the turn.
+The proof is due to Lalonde and McDuff, who used it on all symplectic manifolds [@lalondemcduff1995]. Our version uses Gromov's theorem in $\mathbb{R}^{2n+2}$, so it works only in $\mathbb{R}^{2n}$. The idea is that a displacing map, run as a flow, turns a disc of the extra plane into a larger disc. The energy is the cost of the turn. A construction that puts two parts of a fibered set over one part of the base, with disjoint fibers, is called **symplectic folding**.
 
 ## The Hofer metric is a metric
 
