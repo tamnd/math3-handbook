@@ -1,7 +1,7 @@
 ---
 title: Kéo lùi
 source: content/G4-manifolds/08-forms-on-manifolds/03-dfm-pullback.md
-source_hash: "fbb3c5b5"
+source_hash: "e9b27bc7"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,13 +50,16 @@ Thu hẹp của một dạng lên một đa tạp con là một phép kéo lùi.
 
 Trong ví dụ tọa độ cực, thừa số $r$ là định thức Jacobi của $F$. Điều này đúng với mọi dạng bậc cao nhất.
 
-::: proposition prop:dfm-top-pullback (Kéo lùi của một dạng bậc cao nhất) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:dfm-top-pullback (Kéo lùi của một dạng bậc cao nhất)
 Cho $F \colon M \to N$ là một ánh xạ trơn giữa các đa tạp $n$ chiều, với các bản đồ $(x^j)$ trên $M$ và $(y^i)$ trên $N$. Khi đó
 $$ F^*\big( g \, dy^1 \wedge \dots \wedge dy^n \big) = (g \circ F) \, \det\Big( \frac{\partial F^i}{\partial x^j} \Big) \, dx^1 \wedge \dots \wedge dx^n . $$ {#eq:dfm-top-pullback}
 :::
 
 ::: proof
 Theo quy tắc 1, chỉ cần xét $g = 1$. Theo @prop:dfm-wedge-basis, dạng bậc cao nhất $F^*(dy^1 \wedge \dots \wedge dy^n)$ bằng $h \, dx^1 \wedge \dots \wedge dx^n$, trong đó $h$ là giá trị của nó trên $(\partial_1, \dots, \partial_n)$. Theo @eq:dfm-pullback và @eq:dfm-wedge-det, giá trị này là $\det\big( dy^i(dF(\partial_j)) \big) = \det\big( \partial F^i / \partial x^j \big)$.
+:::
+
+::: lean prop:dfm-top-pullback
 :::
 
 Đây là @eq:df-pullback-det của N2, giờ là giữa các bản đồ của đa tạp. Với $F$ là ánh xạ đồng nhất của $M$ và hai bản đồ, nó cho phép đổi dạng cơ sở bậc cao nhất,

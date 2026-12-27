@@ -70,7 +70,7 @@ $$ \frac{2m + 1}{2m} \Bigl( \frac{2D^2}{m + 1} + \frac{2m D^2}{(m + 1)(2m + 1)} 
 
 For $m = 72 n F^2$ the smallest gap of the range is at most $144 F^2/(m + 1) < 2/n$.
 
-*Part 2.* By @prop:subm-rounding some set of the rising order of this $x_k$ has the smallest value. The round $k + 1 \le 2m$ asks for it. Now take the range from $2m$ to $4m - 1$. It contains an $x_k$ with a gap below $2/n$ as well. By the same proposition $\min f - x_k^-(E) < 1$. In the round $k$ the set $S$ is already a smallest one, so the test in line 6 succeeds. This is at most the round $4m - 1 < 288 n F^2$.
+*Part 2.* By @prop:subm-rounding some set of the rising order of this $x_k$ has the smallest value. The round $k + 1 \le 2m$ asks for it. Now take the range from $2m$ to $4m - 1$. It contains an $x_k$ with a gap below $2/n$ as well. By the same proposition $\min f - x_k^-(E) < 1$. In round $k$ the set $S$ is already a smallest one, so the test in line 6 succeeds. This is at most the round $4m - 1 < 288 n F^2$.
 :::
 
 The bound grows with $F^2$ and not with the number of digits of $F$. So the method is not a polynomial algorithm, unlike the one of @prop:subm-polynomial. If $F$ is at most a power of $n$, the bound is polynomial in $n$. In many cases far fewer rounds are enough. For the workshop the bound is $288 \cdot 3 \cdot 36 = 31104$ rounds, and the method needs 4. Here is the routine.

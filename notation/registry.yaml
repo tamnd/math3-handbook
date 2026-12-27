@@ -888,6 +888,8 @@ symbols:
       - scope: N24/07-singular-equations
         meaning: 'the logarithmic operator, -1/\pi times the integral of \log|x - t| \varphi(t) over (-1, 1)'
         concept: symm-equation
+      - scope: C7/10-lp-rounding
+        meaning: 'the value of the linear program that belongs to a problem'
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -13365,6 +13367,8 @@ symbols:
       - scope: N24/07-singular-equations
         meaning: 'a kernel with a weak singularity on a closed curve, as k(t, \tau)'
         concept: weakly-singular-kernel
+      - scope: C7/10-lp-rounding
+        meaning: 'the largest size of a set, and in Section 10.6 the number of different ends'
   - latex: 'n'
     meaning: the mean motion 2 pi/T of an elliptic orbit with the period T
     concept: kepler-equation
@@ -13574,6 +13578,8 @@ symbols:
         meaning: the flux of a conservation law, a function of the value u
       - scope: N24/01-volterra-equations
         meaning: 'the density of a life, or the right side of an equation of the first kind'
+      - scope: C7/10-lp-rounding
+        meaning: 'the largest number of sets with a common element'
   # A9 Lie Algebras, Chapter 4
   - latex: '\beta_V'
     meaning: the trace form of a module V of a Lie algebra, tr(x_V y_V)
@@ -16027,6 +16033,9 @@ symbols:
   - latex: '\beta_{ij}'
     meaning: 'the graded Betti number of a graded module M, the number of generators of degree j in term i of the minimal graded free resolution'
     volume: A10
+    local:
+      - scope: C7/10-lp-rounding
+        meaning: 'the share that a client j pays for a place i'
   # A10 Homological Algebra, Chapter 7
   - latex: '\mathfrak{b}'
     meaning: 'the Lie algebra with the basis x, y and the bracket [x, y] = y'
@@ -19879,6 +19888,18 @@ symbols:
   - latex: '\mathcal{H}h'
     meaning: 'the operator with the Hilbert kernel 1/(2\pi) \cot((\sigma - s)/2), applied to a periodic function h'
     volume: N24
+  # C7 Combinatorial Optimization, Chapter 10
+  - latex: '\mathbb{E}(.)'
+    meaning: 'the expected weight of the true clauses for the probabilities p of the variables, as \mathbb{E}(p)'
+    concept: maximum-satisfiability
+    volume: C7
+  - latex: 'y_U'
+    meaning: 'the dual variable of the cut \delta(U), the width of a moat'
+    concept: primal-dual-method
+    volume: C7
+  - latex: 'T^*'
+    meaning: 'the smallest integer for which the program for jobs on machines has a solution'
+    volume: C7
   # N23 Special Functions, Asymptotics and Approximation, Chapter 10
   - latex: 'I^\alpha f'
     meaning: 'the fractional integral of order \alpha > 0 of f, the integral of (t - u)^{\alpha - 1} f(u)/\Gamma(\alpha) over (0, t)'
