@@ -1,0 +1,11 @@
+key: chakrabartygraur2022
+type: chapter
+authors: [Deeparnab Chakrabarty, Andrei Graur, Haotian Jiang, Aaron Sidford]
+title: Improved lower bounds for submodular function minimization
+booktitle: 2022 IEEE 63rd Annual Symposium on Foundations of Computer Science (FOCS)
+publisher: IEEE
+year: 2022
+pages: 245-254
+doi: 10.1109/FOCS54457.2022.00030
+open: false
+note: Each deterministic algorithm needs at least a constant times n log n questions in the worst case.
