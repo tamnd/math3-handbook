@@ -84,9 +84,9 @@ func LowerBound(m, K int) (num, den, arg int) {
 
 // region staircase
 
-// Staircase returns c(a) for 1 <= a <= 7 by the theorem of McDuff and
-// Schlenk: c = a g_n/g_(n+1) on [a_n, b_n], c = g_(n+2)/g_(n+1) on
-// [b_n, a_(n+1)], and c = (a + 1)/3 on [tau^4, 7].
+// Staircase returns s(a) for 1 <= a <= 7 by the theorem of McDuff and
+// Schlenk: s = a g_n/g_(n+1) on [a_n, b_n], s = g_(n+2)/g_(n+1) on
+// [b_n, a_(n+1)], and s = (a + 1)/3 on [tau^4, 7].
 func Staircase(a float64) float64 {
 	tau := (1 + math.Sqrt(5)) / 2
 	if a >= tau*tau*tau*tau {

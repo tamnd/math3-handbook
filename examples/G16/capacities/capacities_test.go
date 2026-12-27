@@ -92,3 +92,28 @@ func TestPentagon(t *testing.T) {
 	near(t, "quotient", q, (3+math.Sqrt(5))/5, 1e-12)
 	near(t, "quotient value", q, 1.047214, 5e-7)
 }
+
+func TestGrid(t *testing.T) {
+	var equal, below []int
+	for m := 100; m <= 900; m++ {
+		num, den, _ := LowerBound(m, 4000)
+		switch d := 100*num*num - m*den*den; {
+		case d == 0:
+			equal = append(equal, m)
+		case d < 0:
+			below = append(below, m)
+		}
+	}
+	want := []int{100, 400, 625, 676, 900}
+	if len(equal) != len(want) {
+		t.Fatalf("equal to sqrt(a) at %v", equal)
+	}
+	for i := range want {
+		if equal[i] != want[i] {
+			t.Errorf("equal to sqrt(a) at %v", equal)
+		}
+	}
+	if len(below) != 151 || below[0] != 712 || below[150] != 899 {
+		t.Errorf("below sqrt(a): %d values from %v", len(below), below[:1])
+	}
+}
