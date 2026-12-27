@@ -115,6 +115,7 @@ Chạy các bước cuối của @alg:rsac-quadratic-sieve trên $N = 1607329$ v
 2. Năm trong số các hệ thức với $x = 1268, \ldots, 1327$ là
 $$ Q(1268) = 495, \quad Q(1273) = 13200, \quad Q(1279) = 28512, \quad Q(1313) = 116640, \quad Q(1327) = 153600 . $$
 Phân tích các giá trị này trên cơ sở nhân tử và viết các vectơ theo môđun 2 của chúng.
+
 3. Tìm mọi tập khác rỗng $S$ gồm các hệ thức trong năm hệ thức này có tổng các vectơ bằng không, bằng phép khử Gauss trên $\mathbb{F}_2$.
 4. Với mỗi tập, tính $X$ và $Y$ như trong bước 8 và tính $\gcd(X - Y, N)$. Những tập nào cho một nhân tử của $N$?
 5. Trong cùng khoảng đó, $Q(1295) = 69696 = 264^2$. Riêng hệ thức này cho gì, và vì sao?

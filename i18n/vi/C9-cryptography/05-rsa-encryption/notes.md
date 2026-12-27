@@ -16,7 +16,7 @@ Sàng bậc hai là của Pomerance [@shoup2008, Mục 15.5], và bài báo năm
 
 ## Đi tiếp từ đây
 
-Chương 6 trả lời câu hỏi mở đầu theo một cách khác: với phương pháp của Diffie và Hellman, hai người thỏa thuận một khóa, và bài toán khó là bài toán logarit rời rạc. Trên một máy tính lượng tử, thuật toán của Shor cũng sẽ giải được bài toán đó [@shor1997]. Chương 7 đưa logarit rời rạc vào nhóm các điểm của một đường cong elliptic. Chương 8 dùng hoán vị cửa sập của chương này theo chiều ngược lại: người giữ $d$ ký, và mọi người kiểm tra bằng $e$.
+Chương 6 trả lời câu hỏi mở đầu theo một cách khác: với phương pháp của Diffie và Hellman, hai người thỏa thuận một khóa, và bài toán khó là bài toán lôgarit rời rạc. Trên một máy tính lượng tử, thuật toán của Shor cũng sẽ giải được bài toán đó [@shor1997]. Chương 7 đưa lôgarit rời rạc vào nhóm các điểm của một đường cong eliptic. Chương 8 dùng hoán vị cửa sập của chương này theo chiều ngược lại: người giữ $d$ ký, và mọi người kiểm tra bằng $e$.
 
 Chứng minh của @prop:rsac-coppersmith dùng phép rút gọn dàn, một chủ đề mà chương này không trình bày. Bài tổng quan của Boneh cho một phác thảo của chứng minh đó [@boneh1999]. Chương 11 xây dựng các cơ chế đóng gói khóa theo nghĩa của @def:rsac-kem có độ an toàn không dựa trên việc phân tích ra thừa số. Tiêu chuẩn ML-KEM của tháng 8 năm 2024 là một cơ chế như vậy, và độ an toàn của tiêu chuẩn này dựa trên các bài toán về dàn [@fips203]. Máy tính lượng tử của @sec:rsac-factoring được trình bày trong một tập sau của sổ tay này.
 
