@@ -8671,8 +8671,8 @@
     en: dividing
     vi: sự chia
   forms:
-    en: [divides]
-    vi: [chia]
+    en: [divides over]
+    vi: [chia trên]
   home: F8/12-stability-forking/06-stbl-forking
   prerequisites: [indiscernible-sequence, big-model]
 - id: forking
@@ -8680,8 +8680,8 @@
     en: forking
     vi: sự rẽ nhánh
   forms:
-    en: [forks]
-    vi: [rẽ nhánh]
+    en: [forks over]
+    vi: [rẽ nhánh trên]
   home: F8/12-stability-forking/06-stbl-forking
   prerequisites: [dividing-formula]
 - id: nonforking-independence

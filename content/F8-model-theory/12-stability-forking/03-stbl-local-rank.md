@@ -28,7 +28,7 @@ The rank $R_\varphi(\theta)$ is the largest $h$ such that $\theta$ has a φ-tree
 A φ-tree of height $3$ for the formula $x < y$ in $(\mathbb{Z}, <)$. Below each question the left edge means "yes" and the right edge means "no". The last row shows one solution for each path. The marked path belongs to $x = 6$. The picture shows one tree. There are others, with other questions.
 :::
 
-The figure looks for a number between $1$ and $8$ by halving. The same method works for each staircase. Let $a_1, \dots, a_n$ and $b_1, \dots, b_n$ be a staircase of length $n = 2^h$. Ask first about $b_{n/2 + 1}$. The answer is "yes" for the first half of the $a_i$ and "no" for the second half. Go on in the halves. So a formula with the order property has rank $\infty$. The other direction is part of the next theorem.
+The tree in the figure looks for a number between $1$ and $8$ by halving. The same method works for each staircase. Let $a_1, \dots, a_n$ and $b_1, \dots, b_n$ be a staircase of length $n = 2^h$. Ask first about $b_{n/2 + 1}$. The answer is "yes" for the first half of the $a_i$ and "no" for the second half. Go on in the halves. So a formula with the order property has rank $\infty$. The other direction is part of the next theorem.
 
 ::: example ex:stbl-local-ranks (Small ranks)
 Let $\varphi$ be $x = y$ in an infinite set. One question can have both answers, so $R_\varphi(x = x) \geq 1$. After the answer $x = b$ no further question has two possible answers. So the rank is $1$. The same argument gives the rank $1$ for an equivalence relation with at least two classes: after $x \mathrel{E} b$ the class of $x$ is known.
