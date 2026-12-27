@@ -193,7 +193,10 @@ func TestRuns(t *testing.T) {
 	e2 := Exists([]UPoly{NewUPoly(y.Neg(), Int(0), Int(1))}, X())
 	for _, m := range []int64{0, 2, 3, 7} {
 		for b := int64(-3); b <= 3; b++ {
-			want := mod(b, max(m, 1000)) != 0
+			want := b != 0
+			if m > 1 {
+				want = mod(b, m) != 0
+			}
 			if e1.Holds([]int64{b}, m) != want || e2.Holds([]int64{b}, m) != want {
 				t.Errorf("m = %d, y = %d: got %v, %v; want %v", m, b, e1.Holds([]int64{b}, m), e2.Holds([]int64{b}, m), want)
 			}

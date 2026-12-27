@@ -132,7 +132,7 @@ A constant map is not one to one, so $f$ is not constant. Suppose that $\deg f$ 
 ::: solution exr:acfm-five
 The function `IsBijection` of the package `acf` computes the table of values of a polynomial on $\mathbb{F}_p$.
 
-```go
+```go file=examples/F8/acf/acfm_example_test.go region=five
 for p := int64(2); p < 50; p++ {
     if big.NewInt(p).ProbablyPrime(0) && acf.IsBijection([]int64{0, 1, 0, 0, 0, 1}, p) {
         fmt.Println(p)
