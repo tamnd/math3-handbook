@@ -76,7 +76,7 @@ Trong $D_4$, cả ba nhóm con cấp 4 đều là abel, nên $J(D_4) = D_4$. Tro
 
 Một 2-nhóm con Sylow của $S_4 \times S_4$ là $P = D_4 \times D_4$. Cho $A \le P$ là abel. Các hình chiếu $A_1$ và $A_2$ của nó lên hai nhân tử là abel, nên chúng có nhiều nhất 4 phần tử, và $A \le A_1 \times A_2$. Vậy cấp lớn nhất là 16, và $\mathcal{A}(P)$ gồm chín tích $A_1 \times A_2$ với $|A_1| = |A_2| = 4$. Chúng sinh ra $J(P) = P$.
 
-Bây giờ hãy thêm phép đổi chỗ hai nhân tử. Nhóm $W = D_4 \wr S_2$ cấp 128 là một 2-nhóm con Sylow của $S_8$, như ta chứng minh trong @sec:pgrp-symmetric. Chương trình của chúng ta tìm ra rằng các nhóm con abel của nó có nhiều nhất 16 phần tử, và đúng chín nhóm con trong số đó có 16 phần tử. Vậy $J(W) = D_4 \times D_4$, một nhóm con chỉ số 2. Một định nghĩa không có sự lựa chọn nào đã tìm ra nhóm cơ sở.
+Bây giờ hãy thêm phép đổi chỗ hai nhân tử. Nhóm $W = D_4 \wr S_2$ cấp 128 là một 2-nhóm con Sylow của $S_8$, như ta chứng minh trong @sec:pgrp-symmetric. Chương trình của ta tìm ra rằng các nhóm con abel của nó có nhiều nhất 16 phần tử, và đúng chín nhóm con trong số đó có 16 phần tử. Vậy $J(W) = D_4 \times D_4$, một nhóm con chỉ số 2. Một định nghĩa không có sự lựa chọn nào đã tìm ra nhóm cơ sở.
 :::
 
 ## Một nhóm con đặc trưng nhìn thấy các tự đẳng cấu
