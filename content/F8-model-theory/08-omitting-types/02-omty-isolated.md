@@ -75,6 +75,6 @@ Each proper elementary extension of $\mathfrak{Z}$ realizes $p_\infty$. Indeed a
 ::: check chk:omty-isolated
 
 1. In $(\mathbb{Q}, <)$, which types over $A = \{0\}$ are isolated?
-2. Let $T$ be complete and let $p \in S_n(T)$ be realized in every model of $T$. Does it follow that $p$ is isolated? Say what Section 8.3 adds to your answer.
+2. Let $T$ be complete and let $\Sigma$ be a partial type of $T$ that each model of $T$ realizes. Does it follow that $\Sigma$ is isolated? Say what Section 8.3 adds to your answer.
 3. Show that $\{x \neq \bar{n} : n \in \mathbb{N}\}$ is not isolated over true arithmetic.
 :::
