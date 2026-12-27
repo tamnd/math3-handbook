@@ -26,7 +26,7 @@ F9 is the book on what set theory cannot prove. The method of Chapter 6 found tr
 
 ## F16 Large Cardinals and Inner Models
 
-The table of Section 12.8 orders theories by their ordinals, and it stops far below set theory. Above set theory the order comes from axioms on very large infinite cardinals. The planned volume F16 Large Cardinals and Inner Models climbs this scale. Its milestone is the theorem of Martin and Steel on the games that these axioms decide. It needs F9.
+The table of Section 12.8 orders theories by their ordinals, and it stops far below set theory. Above set theory the order comes from axioms on large infinite cardinals. The planned volume F16 Large Cardinals and Inner Models climbs this scale. Its milestone is the theorem of Martin and Steel on the games that these axioms decide. It needs F9.
 
 ## D17 Ramsey Theory
 

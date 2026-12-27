@@ -12,7 +12,7 @@ it checks the drawing: no arrow runs through a box, and no two arrows cross.
 from mhb.figlib import FULL, figure, tint
 
 TITLES = {1: "Hilbert's program", 2: "Cut elimination", 3: "Ordinal notations", 4: "Gentzen's proof",
-          5: "Provable totality", 6: "Independence", 7: "Dialectica", 8: "Fragments", 9: "Bounded arithmetic",
+          5: "Provable totality", 6: "Independence", 7: "Dialectica", 8: "Fragments", 9: "Polynomial time",
           10: "Second order", 11: "Predicativity", 12: "Impredicativity"}
 PARTS = {"I": [1, 2], "II": [3, 4, 5, 6], "III": [7, 8, 9], "IV": [10, 11, 12]}
 MILESTONE = {4, 5}  # the chapters that have the milestone
