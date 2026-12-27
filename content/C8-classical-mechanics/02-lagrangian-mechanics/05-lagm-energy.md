@@ -6,7 +6,7 @@ Chapter 1 proved that $T + U$ is constant when the forces have a potential. A La
 
 ## The energy function
 
-::: definition def:lagm-energy-function (Energy function)
+::: definition def:lagm-energy-function (Energy function) {lean="none: math3-lean has this definition for a configuration space that is an open set of a vector space, not yet for every manifold"}
 The energy function of a Lagrangian $L$ is the function $E$ on $TQ$ (or on $TQ \times J$) with
 $$ E(q, v, t) = \sum_{i=1}^n v^i\frac{\partial L}{\partial v^i}(q, v, t) - L(q, v, t) $$ {#eq:lagm-energy}
 in each natural chart.
@@ -14,7 +14,7 @@ in each natural chart.
 
 The sum is the derivative of $s \mapsto L(p, sv, t)$ at $s = 1$. This has no coordinates in it, so $E$ is the same function in every chart.
 
-::: theorem thm:lagm-energy (Conservation of energy)
+::: theorem thm:lagm-energy (Conservation of energy) {lean="none: math3-lean proves this for a configuration space that is an open set of a vector space, not yet for every manifold"}
 Along each motion of $(Q, L)$,
 $$ \frac{d}{dt}E(q, q', t) = -\frac{\partial L}{\partial t}(q, q', t) . $$ {#eq:lagm-energy-rate}
 So if $L$ does not depend on $t$, then $E$ is constant along each motion. If also the matrix $W$ is invertible on $TQ$, then $E$ is a [[first-integral|first integral]] of the field $Z$ of @prop:lagm-second-order-field.

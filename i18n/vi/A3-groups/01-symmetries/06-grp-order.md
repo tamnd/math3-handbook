@@ -1,7 +1,7 @@
 ---
 title: Lũy thừa và cấp
 source: content/A3-groups/01-symmetries/06-grp-order.md
-source_hash: "abbdf115"
+source_hash: "7ecc420b"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,6 +82,9 @@ Nói riêng, $g^k$ có cấp $n$ khi và chỉ khi $\gcd(n, k) = 1$.
 
 ::: proof
 Đặt $d = \gcd(n, k)$, và viết $n = d n'$ và $k = d k'$. Khi đó $\gcd(n', k') = 1$. Theo @prop:grp-order-divides, $(g^k)^m = g^{km} = e$ khi và chỉ khi $n \mid km$, tức là khi $d n' \mid d k' m$, tức là khi $n' \mid k' m$. Vì $n'$ và $k'$ nguyên tố cùng nhau nên điều này đúng khi và chỉ khi $n' \mid m$ (@lem:div-coprime-divides). Vậy số $m \geq 1$ nhỏ nhất với $(g^k)^m = e$ là $n' = n/d$.
+:::
+
+::: lean prop:grp-order-of-power
 :::
 
 Trong $\mathbb{Z}/12$, phần tử $1$ có cấp $12$. Vậy phần tử $k$, bằng $k$ lần $1$, có cấp $12/\gcd(12, k)$:

@@ -16,7 +16,7 @@ The proof multiplies out (@exr:svdc-jordan-wielandt). The proposition turns ques
 
 ## Singular values are well conditioned
 
-::: theorem thm:svdc-perturbation (Perturbation of singular values)
+::: theorem thm:svdc-perturbation (Perturbation of singular values) {lean="none: Mathlib has no singular values of a rectangular matrix in decreasing order, and the proof uses the minimax characterization, which Mathlib does not have"}
 Let $A$ and $E$ be real $m \times n$ matrices. For $i = 1, \dots, \min(m, n)$,
 $$ \lvert \sigma_i(A + E) - \sigma_i(A) \rvert \le \lVert E \rVert_2 . $$ {#eq:svdc-weyl}
 :::
@@ -35,7 +35,7 @@ The singular values of an $8 \times 6$ matrix $A$ with $\sigma(A) = (4, 3.2, 3, 
 
 For many purposes a bound on all the changes together is better. Recall that a norm is [[unitarily-invariant-norm|unitarily invariant]] when $\lVert Q A Z \rVert = \lVert A \rVert$ for all orthogonal $Q$ and $Z$.
 
-::: theorem thm:svdc-mirsky (Mirsky)
+::: theorem thm:svdc-mirsky (Mirsky) {lean="none: the statement is for every unitarily invariant norm and rests on symmetric gauge functions, and Mathlib has neither these nor ordered singular values"}
 Let $\Sigma(A)$ be the $m \times n$ matrix with $\sigma_1(A), \dots, \sigma_p(A)$ on the diagonal, $p = \min(m, n)$. For every unitarily invariant norm, $\lVert \Sigma(A + E) - \Sigma(A) \rVert \le \lVert E \rVert$. In the Frobenius norm,
 $$ \sum_{i = 1}^{p} \bigl( \sigma_i(A + E) - \sigma_i(A) \bigr)^{2} \le \lVert E \rVert_F^{2} . $$ {#eq:svdc-mirsky}
 :::

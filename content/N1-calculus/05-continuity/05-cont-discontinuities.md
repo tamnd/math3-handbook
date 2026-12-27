@@ -56,6 +56,9 @@ $$ f(a^+) \le f(c) \le f(b^-) , $$
 so every point of $J_a$ is less than every point of $J_b$. The intervals are disjoint, and so $r(a) \ne r(b)$. The map $a \mapsto r(a)$ is an injection from the set of discontinuities into $\mathbb{Q}$. The rationals are countable (F1, Chapter 10), and so the set of discontinuities is countable.
 :::
 
+::: lean prop:monotone-discontinuities-countable
+:::
+
 The proof gives no list of the discontinuities, only an injection into $\mathbb{Q}$. @exr:cont-monotone-jumps gives a second proof that counts the large jumps.
 
 ::: pitfall pit:cont-jump-needs-both-limits

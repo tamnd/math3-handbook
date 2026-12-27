@@ -18,7 +18,7 @@ The eigenvalues 1, 2.2, 3, 4.5, 6 and 7 of a symmetric $A$ (top), and those of $
 
 The moves cannot all be as large as $\lVert E \rVert$ unless $E$ is large in the Frobenius norm.
 
-::: theorem thm:ept-hoffman-wielandt (Hoffman and Wielandt)
+::: theorem thm:ept-hoffman-wielandt (Hoffman and Wielandt) {lean="none: the proof pairs the eigenvalues in decreasing order through doubly stochastic matrices, and Mathlib has no such bound for the eigenvalues of Hermitian matrices"}
 Let $A$ and $A + E$ be Hermitian. Then
 $$ \sum_{k = 1}^{n} \bigl( \lambda_k(A + E) - \lambda_k(A) \bigr)^{2} \le \lVert E \rVert_F^{2} . $$ {#eq:ept-hw}
 :::
@@ -41,7 +41,7 @@ It also gives the Frobenius case of Mirsky's theorem (@thm:svdc-mirsky). The mat
 
 In practice we know an approximate eigenpair $(\theta, x)$, with $\lVert x \rVert = 1$, and its residual $r = A x - \theta x$. The best $\theta$ for a given $x$ is the [[rayleigh-quotient|Rayleigh quotient]] $\theta = x^{*} A x$, which makes $r$ orthogonal to $x$.
 
-::: proposition prop:ept-residual (Residual bound)
+::: proposition prop:ept-residual (Residual bound) {lean="none: the proof expands x in a unitary eigenbasis of a normal matrix and uses the 2-norm of the resolvent, and Mathlib has no such residual bound"}
 Let $A$ be normal, $\lVert x \rVert = 1$, $\theta \in \mathbb{C}$ and $r = A x - \theta x$. Then $A$ has an eigenvalue $\lambda$ with $\lvert \lambda - \theta \rvert \le \lVert r \rVert$.
 :::
 
@@ -51,7 +51,7 @@ $E = -r x^{*}$ has norm $\lVert r \rVert$ and $(A + E) x = \theta x$. Apply the 
 
 For a nonnormal matrix the nearby matrix still exists, but its eigenvalue may be far from those of $A$ (@exr:ept-nonnormal). For a Hermitian matrix the bound improves to $\lVert r \rVert^{2}$ over a gap.
 
-::: proposition prop:ept-kato-temple (Kato and Temple)
+::: proposition prop:ept-kato-temple (Kato and Temple) {lean="none: the bound needs the expansion of x in an eigenbasis of A together with the only eigenvalue in an interval, and Mathlib has no such residual bound for Hermitian matrices"}
 Let $A$ be Hermitian, $\lVert x \rVert = 1$, $\theta = x^{*} A x$ and $r = A x - \theta x$. Let $\alpha < \theta < \beta$, and let $\lambda$ be the only eigenvalue of $A$ in the interval $(\alpha, \beta)$. Then
 $$ \theta - \frac{\lVert r \rVert^{2}}{\beta - \theta} \le \lambda \le \theta + \frac{\lVert r \rVert^{2}}{\theta - \alpha} . $$ {#eq:ept-kato-temple}
 :::

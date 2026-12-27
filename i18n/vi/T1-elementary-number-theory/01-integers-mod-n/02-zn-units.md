@@ -1,7 +1,7 @@
 ---
 title: Các phần tử khả nghịch
 source: content/T1-elementary-number-theory/01-integers-mod-n/02-zn-units.md
-source_hash: "0ebeb65b"
+source_hash: "8ebc926d"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Cho $n \geq 2$. Một lớp $a$ là khả nghịch modulo $n$ khi và chỉ khi 
 
 ::: proof
 Khẳng định thứ nhất là @prop:inverse-mod-n. Khẳng định thứ hai suy ra từ nó và @prop:zn-zero-divisor-gcd, vì $\gcd(a, n)$ hoặc bằng 1, hoặc lớn hơn 1. Các lớp nguyên tố cùng nhau với $n$ là các lớp của $\varphi(n)$ số được đếm trong @def:euler-phi.
+:::
+
+::: lean prop:zn-unit-iff-coprime
 :::
 
 Vậy $\mathbb{Z}/p\mathbb{Z}$ với $p$ nguyên tố có $p - 1$ phần tử khả nghịch $1, \dots, p - 1$, và ta có thể chia cho mọi lớp khác không. Modulo 20 có $\varphi(20) = 8$ phần tử khả nghịch. @fig:zn-units-clock nối mỗi phần tử với nghịch đảo của nó.

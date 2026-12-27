@@ -12,6 +12,9 @@ $$ H(s, 0) = f(s) , \quad H(s, 1) = g(s) , \quad H(0, t) = x_0 , \quad H(1, t) =
 for all $s, t \in I$. When there is one, $f$ and $g$ are path homotopic, and we write $f \simeq_p g$.
 :::
 
+::: lean def:fgrp-path-homotopy
+:::
+
 A path homotopy is a homotopy relative to $\{ 0, 1 \}$ in the sense of @def:htpy-rel. So $\simeq_p$ is an equivalence relation on the paths from $x_0$ to $x_1$, by the remark after that definition. The class of $f$ is its path class $[f]$. @fig:fgrp-path-homotopy draws $H$ as a square: the bottom side is $f$, the top side is $g$, and $H$ maps the left side to $x_0$ and the right side to $x_1$. Each horizontal line $t = \text{const}$ is a path from $x_0$ to $x_1$.
 
 ::: figure fig:fgrp-path-homotopy {fig=g5-fgrp-path-homotopy width=0.9}
@@ -34,6 +37,9 @@ If $f \simeq_p f'$ and $g \simeq_p g'$, and $f(1) = g(0)$, then $f \cdot g \sime
 Let $F$ be a path homotopy from $f$ to $f'$ and $G$ one from $g$ to $g'$. Put $H(s, t) = F(2s, t)$ for $s \le \tfrac12$ and $H(s, t) = G(2s - 1, t)$ for $s \ge \tfrac12$. At $s = \tfrac12$ both give $f(1) = g(0)$, since $F$ and $G$ fix the ends. So $H$ is continuous by the pasting lemma, and it is a path homotopy from $f \cdot g$ to $f' \cdot g'$. The map $(s, t) \mapsto F(1 - s, t)$ is a path homotopy from $\bar{f}$ to $\bar{f'}$.
 :::
 
+::: lean lem:fgrp-product-classes
+:::
+
 So the product $[f] [g] = [f \cdot g]$ and the reverse $[f]^{-1} = [\bar{f}]$ of path classes are well defined.
 
 ## The laws by reparametrization
@@ -46,6 +52,9 @@ Let $f$ be a path and let $\varphi \colon I \to I$ be a map with $\varphi(0) = 0
 
 ::: proof
 The interval $I$ is convex, and $\varphi$ agrees with $\mathrm{id}_I$ at $0$ and $1$. By @prop:htpy-convex the map $(s, t) \mapsto (1 - t) \varphi(s) + t s$ is a homotopy from $\varphi$ to $\mathrm{id}_I$ relative to $\{ 0, 1 \}$. Composed with $f$, it is a path homotopy from $f \circ \varphi$ to $f$.
+:::
+
+::: lean lem:fgrp-reparametrize
 :::
 
 ::: proposition prop:fgrp-path-laws (The laws for paths)
@@ -62,6 +71,9 @@ Let $f$ be a path from $x$ to $y$, $g$ a path from $y$ to $z$, and $h$ a path fr
 3. Put
 $$ H(s, t) = \begin{cases} f(2s(1 - t)) & 0 \le s \le \tfrac12 , \\ f((2 - 2s)(1 - t)) & \tfrac12 \le s \le 1 . \end{cases} $$
 At $s = \tfrac12$ both give $f(1 - t)$, so $H$ is continuous. We have $H(s, 0) = (f \cdot \bar{f})(s)$, $H(s, 1) = x$, and $H(0, t) = H(1, t) = x$. So $H$ is a path homotopy from $f \cdot \bar{f}$ to $c_x$. At time $t$ the path goes along $f$ up to $f(1 - t)$ and comes back. The second claim is the first one for $\bar{f}$, since the reverse of $\bar{f}$ is $f$.
+:::
+
+::: lean prop:fgrp-path-laws
 :::
 
 @fig:fgrp-associativity draws the homotopy of part 1 in the square. The bottom side is divided at $\tfrac14$ and $\tfrac12$ and the top side at $\tfrac12$ and $\tfrac34$. On the segments that join the points of division, the homotopy runs through the same point of $f$, $g$ or $h$, so the square falls into three pieces, one for each path.

@@ -37,12 +37,18 @@ The map $p = q \times \mathrm{id}$ is continuous and onto. Let $W$ be the set $Y
 The map $p \colon X \times I \to W$ is continuous. By part 1 of @thm:fsp-exponential-law, with $I$ as the second factor, the map $\hat{p} \colon X \to C(I, W)$, $\hat{p}(x)(t) = (q(x), t)$, is continuous. It takes the same value at $x$ and $x'$ when $q(x) = q(x')$. So by @thm:spq-quotient-universal there is a continuous map $h \colon Y \to C(I, W)$ with $h(y)(t) = (y, t)$. The interval $I$ is a locally compact Hausdorff space, so part 2 of @thm:fsp-exponential-law makes $(y, t) \mapsto h(y)(t) = (y, t)$ continuous from $Y \times I$ to $W$. This map is $j$.
 :::
 
+::: lean lem:htpy-quotient-product
+:::
+
 ::: corollary cor:htpy-quotient-homotopy (Homotopies on a quotient)
 Let $q \colon X \to Y$ be a quotient map and let $J \colon X \times I \to Z$ be a map with $J(x, t) = J(x', t)$ whenever $q(x) = q(x')$. Then $H(q(x), t) = J(x, t)$ defines a map $H \colon Y \times I \to Z$.
 :::
 
 ::: proof
 $J$ is constant on each set $(q \times \mathrm{id})^{-1}(y, t)$, so @thm:spq-quotient-universal and @lem:htpy-quotient-product give the continuous map $H$.
+:::
+
+::: lean cor:htpy-quotient-homotopy
 :::
 
 So to deform the torus we deform the square, with a formula that agrees on the points that the word glues. This is how all homotopies of the six spaces are built.
