@@ -7982,3 +7982,84 @@
     vi: [các bạn mô hình]
   home: F8/04-quantifier-elimination/08-qelm-companions
   prerequisites: [model-complete-theory, existentially-closed-structure, inductive-theory]
+- id: isolated-type
+  term:
+    en: isolated type
+    vi: kiểu cô lập
+  forms:
+    en: [isolated types]
+    vi: [các kiểu cô lập]
+  home: F8/08-omitting-types/02-omty-isolated
+  prerequisites: [model-of-theory, complete-theory, isolated-point]
+- id: omitted-type
+  term:
+    en: omitted type
+    vi: kiểu bị bỏ qua
+  forms:
+    en: [omitted types]
+    vi: [các kiểu bị bỏ qua]
+  home: F8/08-omitting-types/02-omty-isolated
+  prerequisites: [first-order-structure, model-of-theory]
+- id: omitting-types-theorem
+  term:
+    en: omitting types theorem
+    vi: định lý bỏ qua kiểu
+  forms:
+    en: [omitting types]
+    vi: [bỏ qua kiểu]
+  home: F8/08-omitting-types/03-omty-theorem
+  prerequisites: [isolated-type, omitted-type, compactness-theorem]
+- id: prime-model
+  term:
+    en: prime model
+    vi: mô hình nguyên tố
+  forms:
+    en: [prime models]
+    vi: [các mô hình nguyên tố]
+  home: F8/08-omitting-types/04-omty-prime
+  prerequisites: [complete-theory, elementary-embedding]
+- id: atomic-model
+  term:
+    en: atomic model
+    vi: mô hình nguyên tử
+  forms:
+    en: [atomic models]
+    vi: [các mô hình nguyên tử]
+  home: F8/08-omitting-types/04-omty-prime
+  prerequisites: [isolated-type, prime-model]
+- id: small-theory
+  term:
+    en: small theory
+    vi: lý thuyết nhỏ
+  forms:
+    en: [small theories]
+    vi: [các lý thuyết nhỏ]
+  home: F8/08-omitting-types/05-omty-small
+  prerequisites: [complete-theory, countable-set]
+- id: ryll-nardzewski-theorem
+  term:
+    en: Ryll-Nardzewski theorem
+    vi: định lý Ryll-Nardzewski
+  forms:
+    en: [theorem of Ryll-Nardzewski]
+    vi: [định lý của Ryll-Nardzewski]
+  home: F8/08-omitting-types/06-omty-ryll-nardzewski
+  prerequisites: [categorical-theory, isolated-type, automorphism]
+- id: vaught-conjecture
+  term:
+    en: Vaught's conjecture
+    vi: giả thuyết Vaught
+  forms:
+    en: [conjecture of Vaught]
+    vi: [giả thuyết của Vaught]
+  home: F8/08-omitting-types/08-omty-vaught
+  prerequisites: [complete-theory, structure-isomorphism, countable-set]
+- id: end-extension
+  term:
+    en: end extension
+    vi: mở rộng cuối
+  forms:
+    en: [end extensions]
+    vi: [các mở rộng cuối]
+  home: F8/08-omitting-types/09-omty-arithmetic
+  prerequisites: [elementary-substructure, peano-arithmetic, nonstandard-model]

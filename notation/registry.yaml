@@ -19082,3 +19082,12 @@ symbols:
     local:
       - scope: P4/01-kolmogorov-extension
         meaning: 'a covariance function, with K_J its matrix on J'
+  # F8 Model Theory, Chapter 8
+  - latex: '\mathfrak{M}_{\mathrm{pr}}'
+    meaning: 'the prime model of a complete theory, unique up to isomorphism'
+    concept: prime-model
+    volume: F8
+  - latex: '\mathfrak{M}_{\mathrm{sat}}'
+    meaning: 'the countable saturated model of a small complete theory, unique up to isomorphism'
+    concept: small-theory
+    volume: F8
