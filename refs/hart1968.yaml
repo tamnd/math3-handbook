@@ -1,0 +1,12 @@
+key: hart1968
+type: article
+authors: [Peter E. Hart, Nils J. Nilsson, Bertram Raphael]
+title: A Formal Basis for the Heuristic Determination of Minimum Cost Paths
+journal: IEEE Transactions on Systems Science and Cybernetics
+volume: 4
+number: 2
+year: 1968
+pages: 100-107
+doi: 10.1109/TSSC.1968.300136
+open: false
+note: The paper that introduced the A* search. A correction of the same authors appeared in the SIGART Bulletin 37 (1972), pages 28-29.

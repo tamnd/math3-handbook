@@ -30,7 +30,7 @@ assert all(abs(s - e) < 0.03 for s, e in zip(SIM["sqrt"], exact_sqrt_pow2))
 assert all(abs(s - 1) < 0.03 for s in SIM["spike"])
 assert abs(sqrt_spike(4) - 1 / math.sqrt(17)) < 1e-12
 
-ALT = ("Three curves against K from 0 to 16. A flat line at height 1 for the spikes n 1{U < 1/n}. A curve that "
+ALT = ("Three curves against K from 0 to 16. A flat line at height 1 for the spikes n 1{U < 1/n}. A staircase that "
        "falls like 1/K for the spikes sqrt(n) 1{U < 1/n}. A curve that falls fast to 0 for one exponential variable. "
        "Dots from a simulation sit on the first two curves at K = 1, 4 and 16.")
 

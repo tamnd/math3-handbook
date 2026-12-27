@@ -21,7 +21,7 @@ assert (Q1, Q3) == (1.0, 1.8) and abs(LO + 0.2) < 1e-9 and abs(HI - 3.0) < 1e-9
 assert (min(INSIDE), max(INSIDE)) == (0.0, 2.4)
 
 ALT = ("Ten dots on a line from 0 to 5 hours: nine between 0 and 2.4, two of them stacked at 1.3, and one far out at "
-       "4.6. Under the line, marks at the median 1.3 and the mean 1.58. Below, a box plot with the box from 1.0 to "
+       "4.6. Above the dots, marks at the median 1.3 and the mean 1.58. Below, a box plot with the box from 1.0 to "
        "1.8, whiskers to 0 and 2.4, a dashed fence at 3.0 and the point 4.6 beyond it.")
 
 

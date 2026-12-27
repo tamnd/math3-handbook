@@ -1,0 +1,6 @@
+# The labels of figs/C7/c7-gopt-squaring.py in Vietnamese.
+'not reduced': 'không rút gọn'
+'squaring': 'bình phương'
+'lowest terms': 'dạng tối giản'
+alt:
+  c7-gopt-squaring: 'Một đồ thị của số bit trên thang lôgarit theo số bước k từ 0 đến 8. Đường nét đứt có hình vuông, bình phương lặp lại: 2, 3, 5, 9, 17, 33, 65, 129, 257. Đường chấm có hình tam giác, phép khử không rút gọn: 5, 11, 32, 113, 437, 1741, 6955, 27809, 27809. Đường liền có chấm, phép khử ở dạng tối giản: 5, 10, 12, 17, 23, 29, 34, 37, 37.'

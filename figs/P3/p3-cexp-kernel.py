@@ -33,7 +33,7 @@ for j, h in enumerate(HEIGHT):
     assert abs(h * W - mass) < 4 * math.sqrt(mass / M) + 1e-4, (j, h * W, mass)
 
 ALT = ("Two panels. (a) Four decreasing exponential densities that start at heights 0.5, 1, 2 and 4 on the vertical "
-       "axis; the higher the start, the faster the fall. (b) A histogram that falls from about 2 near 0, with a "
+       "axis; the higher the start, the faster the fall. (b) A histogram that falls from about 1.5 near 0, with a "
        "smooth curve that follows the tops of the bars.")
 
 YS = [(0.5, "series1", r"y = \tfrac12"), (1, "series2", "y = 1"), (2, "series3", "y = 2"), (4, "series4", "y = 4")]
