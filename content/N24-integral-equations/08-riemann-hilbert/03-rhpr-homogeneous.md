@@ -101,5 +101,5 @@ If $G$ is holomorphic and without zeros near the circle, the coefficients $c_k$ 
 ::: check chk:rhpr-homogeneous
 1. Let $\Gamma$ be the unit circle and $G = 5$. Find $X$ and all solutions that are bounded at $\infty$.
 2. Find $X$ for $G(t) = \frac{t - 3}{2t + 1}$ on the unit circle.
-3. For which $\kappa$ is there a nonzero solution without zeros off $\Gamma$ that has a finite limit different from 0 at $\infty$?
+3. For which $\kappa$ is there a solution with a finite limit different from 0 at $\infty$ that has no zeros off $\Gamma$, and whose limits on $\Gamma$ have no zeros?
 :::
