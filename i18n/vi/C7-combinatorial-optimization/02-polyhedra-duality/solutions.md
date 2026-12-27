@@ -114,7 +114,7 @@ Mỗi đường thẳng chứa một điểm nguyên, nên $P$ là nguyên.
 ::: solution exr:pldy-sum
 1. Cho $P = \operatorname{conv} S$ và $Q = \operatorname{conv} T$ với các tập hữu hạn $S$ và $T$. Tập $P + Q$ lồi và chứa $S + T$. Ngược lại, cho $p = \sum_s \lambda_s s$ và $q = \sum_t \mu_t t$ là các tổ hợp lồi. Khi đó $p + q = \sum_{s, t} \lambda_s \mu_t (s + t)$ là một tổ hợp lồi của các điểm của $S + T$. Vậy $P + Q = \operatorname{conv}(S + T)$ là một đa diện lồi.
 
-   Cho $v = p + q$ là một góc. Nếu $p$ là trung điểm của $p_1, p_2 \in P$, thì $v$ là trung điểm của $p_1 + q$ và $p_2 + q$. Vậy $p_1 + q = p_2 + q$ và $p_1 = p_2$. Do đó $p$ là một góc của $P$, và tương tự, $q$ là một góc của $Q$. Cho thêm $v = p' + q'$. Khi đó $v$ là trung điểm của $p + q'$ và $p' + q$, và hai điểm này nằm trong $P + Q$. Vậy $p + q' = v = p + q$, và $q' = q$, $p' = p$.
+   Cho $v = p + q$ là một góc. Nếu $p$ là trung điểm của $p_1, p_2 \in P$, thì $v$ là trung điểm của $p_1 + q$ và $p_2 + q$. Vậy $p_1 + q = p_2 + q$ và $p_1 = p_2$. Do đó $p$ là một góc của $P$, và tương tự, $q$ là một góc của $Q$. Giả sử ta cũng có $v = p' + q'$. Khi đó $v$ là trung điểm của $p + q'$ và $p' + q$, và hai điểm này nằm trong $P + Q$. Vậy $p + q' = v = p + q$, và $q' = q$, $p' = p$.
 2. Tổng là $\{x : 0 \le x_1 \le 2, \ 0 \le x_2 \le 2, \ x_1 + x_2 \le 3\}$. Các góc của nó là $(0, 0)$, $(2, 0)$, $(2, 1)$, $(1, 2)$ và $(0, 2)$. Tổng của hai góc $(1, 1) = (1, 1) + (0, 0)$ không phải là một góc.
 :::
 
@@ -152,7 +152,7 @@ Biểu thức này âm khi $t < 1/(n+1)$ và dương khi $t > 1/(n+1)$. Vậy th
 ::: solution exr:pldy-hermite
 Thuật toán dùng ba loại bước trên các cột: đổi chỗ hai cột, đổi dấu một cột, lấy một cột trừ đi một bội nguyên của một cột khác. Mỗi bước nhân ma trận từ bên phải với một ma trận nguyên có nghịch đảo nguyên. Tích $U$ của các ma trận này cũng có nghịch đảo nguyên.
 
-Hãy làm lần lượt với các hàng $i = 1, \dots, m$, và với hàng $i$ chỉ dùng các cột $i, \dots, n$ cho đến bước cuối của hàng đó. Các hàng trước có phần tử 0 trong các cột này, nên chúng không thay đổi.
+Hãy làm lần lượt với các hàng $i = 1, \dots, m$, và chỉ dùng các cột $i, \dots, n$ cho hàng $i$ cho đến bước cuối của hàng đó. Các hàng trước có phần tử 0 trong các cột này, nên chúng không thay đổi.
 
 - Chừng nào hàng $i$ còn hai phần tử khác 0 trong các cột này, hãy lấy cột có giá trị tuyệt đối lớn hơn trừ đi một bội của cột kia, như trong thuật toán Euclid. Tổng các giá trị tuyệt đối giảm dần, nên việc này dừng lại.
 - Khi đó còn một phần tử khác 0 trong các cột này. Nếu không, hàng $i$ là một tổ hợp của các hàng trước, vì các hàng này tạo thành một ma trận tam giác khả nghịch trong $i - 1$ cột đầu. Điều này không thể xảy ra, vì các hàng của $A$ độc lập.

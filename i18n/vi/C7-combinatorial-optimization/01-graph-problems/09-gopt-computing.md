@@ -28,7 +28,7 @@ for F := range family {
 }
 ```
 
-Năm câu hỏi chỉ khác nhau ở bộ lặp. Với đường đi và mạng đường, bộ lặp chạy qua cả $2^{12} = 4096$ tập con của tập con đường và kiểm tra từng tập. Các cách ghép cặp, các lộ trình và các cách chia nhóm được liệt kê trực tiếp. Bảng sau cho kết quả với tám thị trấn.
+Năm câu hỏi chỉ khác nhau ở bộ lặp. Với đường đi và mạng đường, bộ lặp chạy qua cả $2^{12} = 4096$ tập con của tập các con đường và kiểm tra từng tập. Các cách ghép cặp, các lộ trình và các cách chia nhóm được liệt kê trực tiếp. Bảng sau cho kết quả với tám thị trấn.
 
 | Câu hỏi | Số tập chấp nhận được | Giá trị tối ưu | Số tập tối ưu |
 | --- | --- | --- | --- |
@@ -62,7 +62,7 @@ Từ 10 lên 11 thị trấn, việc tìm lộ trình tăng 11 lần, và thị 
 Chương 12 giải các thể hiện lớn hơn của câu hỏi về lộ trình. Nó không liệt kê các lộ trình. Nó dùng các bài toán nới lỏng như trong @sec:gopt-ratio, và cắt bỏ những phần lớn của họ cùng một lúc, vì cận dưới của chúng đã quá cao.
 
 ::: check chk:gopt-computing
-1. Tìm kiếm vét cạn trên 4096 tập con của tập con đường tìm ra mạng đường rẻ nhất. Với 30 con đường thì có bao nhiêu tập con?
+1. Tìm kiếm vét cạn trên 4096 tập con của tập các con đường tìm ra mạng đường rẻ nhất. Với 30 con đường thì có bao nhiêu tập con?
 2. Hai chương trình trả về hai cách ghép cặp khác nhau với cùng các chi phí. Có phải một trong hai sai không?
 3. Trong bảng, hãy tính thừa số giữa hàng 8 và hàng 9 cho các lộ trình và cho Held-Karp.
 :::

@@ -5868,6 +5868,27 @@ Words that need a choice:
 | approximation algorithm; ratio; hardness of approximation | thuật toán xấp xỉ; tỉ số; độ khó của việc xấp xỉ |
 | postman; assignment; doubling | người đưa thư; phép phân công; nhân đôi |
 
+Words from the pages of Chapters 1 and 2, for the later chapters:
+
+| English | Vietnamese |
+|---|---|
+| route; network of roads; pairing; to split (into groups) | đường đi; mạng đường; cách ghép cặp; chia nhóm |
+| instance; ground set; routine; complete search | thể hiện; tập nền; thủ tục; tìm kiếm vét cạn |
+| multiplier (of a row); pivot step; pivot (element); nonbasic unknown | hệ số nhân; phép đổi cơ sở; phần tử trụ; ẩn không cơ sở |
+| strict; free (unknown); superfluous (row); dual feasible | nghiêm ngặt; tự do; thừa; chấp nhận được đối ngẫu |
+| main form (of duality); complementary slackness | dạng chính; điều kiện bù, as in C4 |
+| minimal face; proper face; full dimension | mặt cực tiểu; mặt thực sự; số chiều đầy đủ |
+| violated inequality; cutting loop; exchange argument | bất đẳng thức bị vi phạm; vòng lặp cắt; lập luận trao đổi |
+| nested sets (a chain) | dãy tập lồng nhau. Họ lồng nhau is a laminar family |
+| TDI | TDI stays, as the short form of nguyên đối ngẫu hoàn toàn |
+| unit ball; unit disk; half axis; affine map | quả cầu đơn vị; hình tròn đơn vị; bán trục; ánh xạ afin |
+| exposed point; convex body | điểm lộ, with the English word in brackets; vật thể lồi |
+| subdeterminant; elimination | định thức con; phép khử |
+| largest flow, smallest cut | luồng lớn nhất, lát cắt nhỏ nhất, in everyday text. Cực đại and cực tiểu stay in the names of the problems |
+| preprint; refereed; claim | bản thảo; đã qua bình duyệt; tuyên bố |
+
+Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính.
+
 Terms that the plan homes, by chapter:
 
 | Chapter | English | Vietnamese |

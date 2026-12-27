@@ -27,7 +27,7 @@ Một câu hỏi với hai câu trả lời “có” và “không” có một
 
 Nói theo D12, câu hỏi này thuộc NP và cũng thuộc coNP (@def:npc-class-np, @def:npc-class-conp). Định nghĩa nói rằng có các chứng chỉ ngắn. Nó không nói cách tìm ra chúng.
 
-Mỗi câu hỏi thuộc P đều có đặc trưng tốt: bộ kiểm tra bỏ qua chứng chỉ và tự giải thể hiện. Chiều ngược lại là một câu hỏi còn mở. Chưa ai chứng minh được rằng mỗi câu hỏi có đặc trưng tốt đều có một thuật toán đa thức, và cũng chưa ai chứng minh được điều trái lại. Với nhiều bài toán của tập sách này, một đặc trưng tốt có trước thuật toán đa thức, hoặc xuất hiện cùng lúc với nó. Nhưng đó chỉ là một gợi ý. Câu hỏi một số nguyên có ước số nào nằm giữa 2 và $t$ hay không có một đặc trưng tốt, mà chưa có thuật toán đa thức nào được biết cho nó.
+Mỗi câu hỏi thuộc P đều có đặc trưng tốt: bộ kiểm tra bỏ qua chứng chỉ và tự giải thể hiện. Chiều ngược lại là một câu hỏi còn mở. Chưa ai chứng minh được rằng mỗi câu hỏi có đặc trưng tốt đều có một thuật toán đa thức, và cũng chưa ai chứng minh được điều trái lại. Với nhiều bài toán của tập sách này, một đặc trưng tốt có trước thuật toán đa thức, hoặc xuất hiện cùng lúc với nó. Nhưng đó chỉ là một gợi ý. Câu hỏi “Một số nguyên có ước số nào nằm giữa 2 và $t$ không?” có một đặc trưng tốt, mà chưa có thuật toán đa thức nào được biết cho nó.
 
 ## Giá trị
 

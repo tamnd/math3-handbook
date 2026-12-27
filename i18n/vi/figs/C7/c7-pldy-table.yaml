@@ -1,8 +1,8 @@
 # The labels of figs/C7/c7-pldy-table.py in Vietnamese.
 'primal (max)': 'gốc (max)'
 'dual (min)': 'đối ngẫu (min)'
-'y_i \text{ free}': 'y_i \text{ tự do}'
-'x_j \text{ free}': 'x_j \text{ tự do}'
+'$y_i \text{ free}$': '$y_i \text{ tự do}$'
+'$x_j \text{ free}$': '$x_j \text{ tự do}$'
 '(a)~rows of the primal': '(a)~các hàng của bài toán gốc'
 '(b)~unknowns of the primal': '(b)~các ẩn của bài toán gốc'
 alt:

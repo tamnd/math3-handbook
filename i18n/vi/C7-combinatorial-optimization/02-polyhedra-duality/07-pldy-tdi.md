@@ -62,7 +62,7 @@ Hãy thêm hàng $x_1 + x_2 \le 0$. Nó là một nửa tổng của hai hàng k
 Nón của các hàng $(1, 0)$ và $(1, 2)$ cùng các vectơ nguyên của nó. Bên trái: các chấm đặc là các tổng của hai hàng với hệ số nhân nguyên không âm. Các ô vuông rỗng, có tọa độ thứ hai lẻ, thì không phải. Bên phải: có thêm hàng thứ ba $(1, 1)$, mũi tên nét đứt, thì mọi vectơ nguyên đều là tổng như thế.
 :::
 
-Trong tam giác ở đầu mục này, các hàng $(1, 1)$ và $(1, -1)$ tại góc $(1, 0)$ có cùng khiếm khuyết đó, với $(1, 0)$ ở chính giữa chúng. Hàng mới $x_1 \le 1$ sửa khiếm khuyết này. Tại hai góc còn lại, các hàng tạo thành một ma trận có định thức $\pm 1$, nên mọi hệ số nhân ở đó đều nguyên. Do đó tam giác với bốn hàng là TDI.
+Trong tam giác ở đầu mục này, các hàng $(1, 1)$ và $(1, -1)$ tại góc $(1, 0)$ cũng thiếu như thế, với $(1, 0)$ ở chính giữa chúng. Hàng mới $x_1 \le 1$ sửa được chỗ thiếu này. Tại hai góc còn lại, các hàng tạo thành một ma trận có định thức $\pm 1$, nên mọi hệ số nhân ở đó đều nguyên. Do đó tam giác với bốn hàng là TDI.
 
 Luôn có thể sửa như thế: mỗi tập đa diện hữu tỉ có một hệ TDI với một ma trận nguyên (@exr:pldy-tdi-system). Với một tập đa diện khác rỗng, hệ của bài tập đó có vế phải nguyên khi và chỉ khi tập đa diện là nguyên. Một hệ TDI có thể cần các hàng thừa, nên nó có thể dài hơn danh sách các mặt tối đa rất nhiều.
 

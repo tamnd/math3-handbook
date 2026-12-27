@@ -20,7 +20,7 @@ Hãy lấy bản đồ của @fig:gopt-opening. Mười hai con đường của 
 Đây là năm câu hỏi của một người lập kế hoạch. Hãy thử ba câu đầu bằng bút chì trước khi đọc tiếp.
 
 1. *Đường đi.* Đường đi ngắn nhất từ A đến G là đường nào?
-2. *Mạng đường.* Các con đường cần một lớp mặt mới, và mỗi kilômét tốn một đơn vị chi phí. Tập con đường nào nối tất cả các thị trấn với chi phí nhỏ nhất?
+2. *Mạng đường.* Các con đường cần một lớp mặt mới, và mỗi kilômét tốn một đơn vị chi phí. Tập các con đường nào nối tất cả các thị trấn với chi phí nhỏ nhất?
 3. *Ghép cặp.* Các thị trấn chia thành bốn cặp, và trường học của hai thị trấn trong một cặp sang thăm nhau. Cách ghép cặp nào có tổng khoảng cách nhỏ nhất?
 4. *Lộ trình.* Một chiếc xe tải nhỏ xuất phát từ một thị trấn, ghé mỗi thị trấn khác đúng một lần rồi về nhà. Lộ trình nào ngắn nhất?
 5. *Chia nhóm.* Các thị trấn chia thành hai nhóm, và một công ty thứ hai chăm sóc các con đường nối hai nhóm. Tổng độ dài của các con đường này có thể lớn đến đâu?
@@ -55,7 +55,7 @@ Với lộ trình và cách chia nhóm, ở đây ta không có chứng minh ng�
 
 ## Nhiều ứng viên
 
-Mỗi câu hỏi có bao nhiêu ứng viên? Chương trình đếm được 18 đường đi từ A đến G không ghé thị trấn nào hai lần, và 814 tập con đường nối tất cả các thị trấn. Với cách ghép cặp, A có thể đi với một trong 7 thị trấn. Thị trấn đầu tiên còn lại có 5 lựa chọn, thị trấn tiếp theo có 3, và hai thị trấn cuối cùng tạo thành một cặp. Vậy có $7 \cdot 5 \cdot 3 = 105$ cách ghép cặp. Với cách chia nhóm, A ở lại nhóm thứ nhất, và mỗi thị trấn khác có hai lựa chọn, nên có $2^7 = 128$ cách chia.
+Mỗi câu hỏi có bao nhiêu ứng viên? Chương trình đếm được 18 đường đi từ A đến G không ghé thị trấn nào hai lần, và 814 tập các con đường nối tất cả các thị trấn. Với cách ghép cặp, A có thể đi với một trong 7 thị trấn. Thị trấn đầu tiên còn lại có 5 lựa chọn, thị trấn tiếp theo có 3, và hai thị trấn cuối cùng tạo thành một cặp. Vậy có $7 \cdot 5 \cdot 3 = 105$ cách ghép cặp. Với cách chia nhóm, A ở lại nhóm thứ nhất, và mỗi thị trấn khác có hai lựa chọn, nên có $2^7 = 128$ cách chia.
 
 Một lộ trình xuất phát từ A ghé bảy thị trấn còn lại theo một trong $7! = 5040$ thứ tự. Một thứ tự và thứ tự ngược lại cho cùng một lộ trình, nên có $5040 / 2 = 2520$ lộ trình. Với $n \ge 3$ thị trấn, có $(n-1)!/2$ lộ trình. Với ba mươi thị trấn, số này là
 $$

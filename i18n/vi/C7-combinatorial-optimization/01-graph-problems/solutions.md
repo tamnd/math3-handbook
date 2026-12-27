@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:gopt-opening
 1. Chi phí là 33. Còn lại bốn con đường 4 km, và ba trong số đó tạo thành tam giác BEH, nên nhiều nhất ba con đường nằm trong mạng. Thị trấn G bây giờ chỉ còn con đường FG dài 6 km. Mỗi con đường trong ba con đường còn lại có chi phí ít nhất 5. Vậy chi phí ít nhất bằng $3 \cdot 4 + 6 + 3 \cdot 5 = 33$. Các con đường BE, BH, DE, FG, AB, BC và CF đạt chi phí này.
 2. Mỗi cặp có hai thị trấn, nên một cách ghép cặp phủ một số chẵn thị trấn.
-3. Với năm thị trấn có $4!/2 = 12$ lộ trình. $3!/2 = 3$ lộ trình của bốn thị trấn là A, B, C, D và A, B, D, C và A, C, B, D.
+3. Với năm thị trấn có $4!/2 = 12$ lộ trình. Với bốn thị trấn có $3!/2 = 3$ lộ trình: A, B, C, D và A, B, D, C và A, C, B, D.
 :::
 
 ::: answer chk:gopt-instance
@@ -194,7 +194,7 @@ Với tập độc lập lớn nhất, mọi chi phí bằng 1, và $\operatorna
 
 ::: solution exr:gopt-three-families
 1. Với $\mathcal{F}_1$ và $\mathcal{F}_2$, hãy đếm các cung đi ra khỏi mỗi đỉnh hoặc đi vào nó. Với $\mathcal{F}_3$, hãy tìm một chu trình trong đồ thị đã bỏ hướng, trong đó hai cung giữa cùng hai đỉnh là một chu trình. Nếu bạn xóa bớt cung, thì không số đếm nào tăng và không chu trình nào xuất hiện. Vậy mọi tập con của một phần tử của họ cũng thuộc họ.
-2. Với $\mathcal{F}_1$, hãy đi qua các cung và lấy một cung nếu đỉnh đầu của nó chưa có cung nào. Kết quả có một cung cho mỗi đỉnh có cung đi ra, và không phần tử nào của họ có nhiều hơn. Với $\mathcal{F}_3$, thuật toán tham lam tìm một rừng lớn nhất, như trong thuật toán Kruskal với các chi phí bằng nhau.
+2. Với $\mathcal{F}_1$, hãy đi qua các cung và lấy một cung nếu đỉnh mà nó đi ra chưa có cung đi ra nào. Kết quả có một cung cho mỗi đỉnh có cung đi ra, và không phần tử nào của họ có nhiều hơn. Với $\mathcal{F}_3$, thuật toán tham lam tìm một rừng lớn nhất, như trong thuật toán Kruskal với các chi phí bằng nhau.
 3. Khi bỏ hướng, một phần tử của $\mathcal{F}_3$ là một rừng. Trong $\mathcal{F}_1 \cap \mathcal{F}_2$, một đỉnh có nhiều nhất hai cung, một cung đi vào và một cung đi ra. Một cây mà mỗi đỉnh có nhiều nhất hai cạnh là một đường đi. Tại mỗi đỉnh bên trong, một cung đi vào và cung kia đi ra, nên đường đi này có hướng. Một rừng có $n$ đỉnh và $r$ cây thì có $n - r$ cạnh. Vậy tập này có $n - 1$ cung đúng khi nó là một đường đi có hướng qua mọi đỉnh.
 4. Cho $D$ có $n \ge 2$ đỉnh, và xóa mọi cung đi từ một đỉnh đến chính nó. Chọn một đỉnh $s$. Thay nó bằng hai đỉnh: $s'$ nhận mọi cung đi ra khỏi $s$, và $s''$ nhận mọi cung đi vào $s$. Đồ thị mới $D'$ có $n + 1$ đỉnh. Một chu trình Hamilton của $D$ trở thành một đường đi có hướng từ $s'$ đến $s''$ qua mọi đỉnh của $D'$. Ngược lại, cho $P$ là một đường đi có hướng qua mọi đỉnh của $D'$. Không cung nào đi vào $s'$, nên $P$ bắt đầu ở đó, và không cung nào đi ra khỏi $s''$, nên $P$ kết thúc ở đó. Hãy nhập $s'$ và $s''$ lại làm một, và $P$ trở thành một chu trình Hamilton của $D$. Theo ý 3, một đường đi như vậy là một phần tử chung với $(n + 1) - 1$ cung.
 5. Một thuật toán đa thức tìm phần tử chung lớn nhất sẽ trả lời câu hỏi của ý 4, và do đó sẽ quyết định được $D$ có chu trình Hamilton hay không. Bài toán này là NP-khó. Mỗi họ trong ba họ là một matroid (@def:grd-matroid). Chương 8 cho thấy hai matroid thì khác: có một thuật toán đa thức tìm phần tử chung lớn nhất của hai matroid.
