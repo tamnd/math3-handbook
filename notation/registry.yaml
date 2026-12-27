@@ -17834,6 +17834,7 @@ symbols:
   - latex: 'L^a_t'
     meaning: 'the local time at the level a up to the time t of a continuous semimartingale'
     volume: P6
+    concept: local-time
   - latex: 'D_t F'
     meaning: 'the Malliavin derivative at the time t of a functional F of a Brownian path'
     volume: P6

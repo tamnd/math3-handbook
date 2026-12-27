@@ -1,0 +1,12 @@
+key: knight1963
+type: article
+authors: [F. B. Knight]
+title: Random walks and a sojourn density process of Brownian motion
+journal: Transactions of the American Mathematical Society
+volume: 109
+number: 1
+year: 1963
+pages: 56-86
+doi: 10.1090/S0002-9947-1963-0154337-6
+open: true
+note: Builds the local time of Brownian motion from random walks and shows that, as a process in the level up to a passage time, it is a squared Bessel process.
