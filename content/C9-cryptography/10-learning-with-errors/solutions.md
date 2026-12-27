@@ -242,7 +242,7 @@ It remains to show that the new vectors $w$ are not $0$ and that $n$ of them are
 :::
 
 ::: solution exr:latw-nonce-compute
-We ran the Go package on server2: `NonceRate(1021, m, runs, K)` on the curve of @ex:latw-nonce.
+We ran the Go package: `NonceRate(1021, m, runs, K)` on the curve of @ex:latw-nonce.
 
 1. For $K = 256$ the rates with 1000 trials are the table of @ex:latw-nonce: $340, 698, 909, 973, 991, 999, 1000$ for $m = 4, \ldots, 10$. The rate passes $95$ percent at $m = 7$.
 

@@ -15,7 +15,7 @@ TITLES = {1: "Volterra", 2: "Fredholm", 3: "Singular values", 4: "Abel, Radon", 
 PARTS = {"I": [1, 2, 3], "II": [4, 5], "III": [6, 7, 8], "IV": [9, 10, 11], "V": [12]}
 MILESTONE = {8, 10, 11}   # the chapters with sections on the shortest path to the milestone
 # The chapters that each chapter uses, from docs/plan/82_n24.md, Section 4.
-USES = {3: [2], 4: [1, 3], 5: [2], 7: [2, 5, 6], 8: [6], 9: [1, 8], 10: [2], 11: [2, 6, 8, 9, 10], 12: [2, 5, 6, 7]}
+USES = {4: [1, 3], 5: [2], 7: [2, 5, 6], 8: [6], 9: [1, 8], 10: [2], 11: [2, 6, 8, 9, 10], 12: [2, 5, 6, 7]}
 assert all(u < c for c, us in USES.items() for u in us)   # no cycle: every use goes back
 
 
@@ -30,7 +30,7 @@ def reach(edges):
 USED = {(u, c) for c, us in USES.items() for u in us}
 FULL_REACH = reach(USED)
 ARROWS = sorted((a, b) for a, b in USED if not any((a, m) in FULL_REACH and (m, b) in FULL_REACH for m in TITLES))
-assert ARROWS == [(1, 4), (1, 9), (2, 3), (2, 5), (2, 10), (3, 4), (5, 7), (6, 7), (6, 8), (7, 12), (8, 9), (9, 11),
+assert ARROWS == [(1, 4), (1, 9), (2, 5), (2, 10), (3, 4), (5, 7), (6, 7), (6, 8), (7, 12), (8, 9), (9, 11),
                   (10, 11)]
 assert USED <= reach(ARROWS)   # every use is an arrow or a chain of arrows
 
@@ -42,8 +42,8 @@ SEC_USES = {
     (1, 7): [(1, 3)], (1, 8): [(1, 7)], (1, 9): [(1, 7), (1, 8)], (1, 10): [],
     (2, 1): [], (2, 2): [], (2, 3): [], (2, 4): [(2, 2)], (2, 5): [(2, 4)], (2, 6): [(2, 2), (2, 4), (2, 5)],
     (2, 7): [(2, 4), (2, 5), (2, 6)], (2, 8): [(2, 4), (2, 5)], (2, 9): [(2, 2), (2, 8)], (2, 10): [],
-    (3, 1): [], (3, 2): [], (3, 3): [(3, 2)], (3, 4): [(3, 3)], (3, 5): [(3, 3)], (3, 6): [(3, 2)], (3, 7): [(3, 2)],
-    (3, 8): [(3, 7)], (3, 9): [(2, 3)], (3, 10): [],
+    (3, 1): [], (3, 2): [], (3, 3): [(3, 2)], (3, 4): [(3, 3)], (3, 5): [(3, 3)], (3, 6): [(3, 2), (3, 3)],
+    (3, 7): [(3, 2)], (3, 8): [(3, 7)], (3, 9): [], (3, 10): [],
     (4, 1): [], (4, 2): [(1, 4)], (4, 3): [(3, 3), (4, 2)], (4, 4): [(1, 6), (4, 2)], (4, 5): [(4, 2)],
     (4, 6): [(4, 2)], (4, 7): [(4, 6)], (4, 8): [(4, 4), (4, 6)], (4, 9): [(4, 7)], (4, 10): [],
     (5, 1): [], (5, 2): [], (5, 3): [(5, 2)], (5, 4): [(5, 2), (5, 3)], (5, 5): [(2, 3), (5, 2), (5, 3), (5, 4)],
@@ -72,7 +72,8 @@ SEC_USES = {
 }
 # The sections that name another section only to compare with it. A reading path need not hold the section that it
 # names.
-NAMED = {(5, 7): [(7, 6)], (7, 4): [(8, 5), (11, 7)], (8, 5): [(7, 4)], (8, 6): [(7, 5)], (9, 6): [(7, 7)],
+NAMED = {(3, 3): [(2, 2)], (3, 6): [(2, 8)], (3, 9): [(2, 3), (2, 5), (2, 6)], (5, 7): [(7, 6)],
+         (7, 4): [(8, 5), (11, 7)], (8, 5): [(7, 4)], (8, 6): [(7, 5)], (9, 6): [(7, 7)],
          (11, 7): [(8, 5)], (11, 8): [(9, 4)], (12, 6): [(1, 4)]}
 LINKS = {(c, n) for c, n in SECTIONS.items()}
 assert set(SEC_USES) == {(c, s) for c in SECTIONS for s in range(1, SECTIONS[c] + 1)}
@@ -183,8 +184,8 @@ ALT = ("Twelve small boxes, one for each chapter of the book, with its number an
        "column with Chapters 1, 3 and 2 from top to bottom. Part II has Chapter 4 at the top and Chapter 5 at the "
        "bottom. Part III has Chapters 8, 6 and 7 from top to bottom. Part V is a low frame with Chapter 12 at the "
        "bottom. Part IV has Chapters 9, 11 and 10 from top to bottom. Arrows go right in the top row from 1 to 4 and "
-       "from 8 to 9, and in the bottom row from 2 to 5, from 5 to 7 and from 7 to 12. An arrow goes up from 2 to 3, "
-       "and one from 3 runs right and up to 4. From 6 one arrow goes up to 8 and one goes down to 7. From 1 an arrow "
+       "from 8 to 9, and in the bottom row from 2 to 5, from 5 to 7 and from 7 to 12. An arrow from 3 runs "
+       "right and up to 4. From 6 one arrow goes up to 8 and one goes down to 7. From 1 an arrow "
        "runs above all frames to 9, and from 2 one runs below all frames to 10. Arrows go down from 9 to 11 and up "
        "from 10 to 11.")
 

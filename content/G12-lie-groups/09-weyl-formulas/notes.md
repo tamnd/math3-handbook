@@ -10,7 +10,7 @@ Diaconis and Shahshahani found the limit of the traces of random matrices [@diac
 
 ## Other books
 
-[@broeckertomdieck1985], [@hall2015], [@knapp2023] and [@bump2013] have the integration formula and the character formula. A9 Chapters 11 and 12 have the algebraic side. A8 Chapter 8 treats Schur polynomials, tableaux and the symmetric group, and A20 treats crystals.
+[@broeckertomdieck1985], [@hall2015], [@knapp2023] and [@bump2013] have the integration formula and the character formula. A9 Chapters 11 and 12 have the algebraic side. A8 Chapter 8 treats Schur polynomials, tableaux and the symmetric group, and A31 treats crystals.
 
 Mathlib has the Haar measure and the Weyl group of a root system, but not the Weyl character formula [@mathlib2026].
 

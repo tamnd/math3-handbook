@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/G2-classical-geometry/11-disc-half-plane/notes.md
-source_hash: "a8a8d68b"
+source_hash: "1c90d21d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Harold Coxeter vẽ các phép lát của đĩa, và Maurits Escher làm bốn b
 
 ## Đi tiếp từ đây
 
-Chương 12 dựng mô hình Klein, trong đó các đường thẳng là các dây cung, và đặt ba hình học của mặt phẳng vào chương trình của Klein. N5 nghiên cứu các ánh xạ Möbius như các song ánh chỉnh hình của mặt cầu Riemann, chứng minh bổ đề Schwarz-Pick cho khoảng cách của @prop:pdh-distance-disc, và dùng nhóm modula của Mục 11.6. G3 gặp lại nửa mặt phẳng như mặt với mêtric $(dx^2 + dy^2)/y^2$ có độ cong không đổi $-1$, và G25 nghiên cứu các nhóm phép đẳng cự tác động gián đoạn và các mặt mà chúng cho.
+Chương 12 dựng mô hình Klein, trong đó các đường thẳng là các dây cung, và đặt ba hình học của mặt phẳng vào chương trình của Klein. N5 nghiên cứu các ánh xạ Möbius như các song ánh chỉnh hình của mặt cầu Riemann, chứng minh bổ đề Schwarz-Pick cho khoảng cách của @prop:pdh-distance-disc, và dùng nhóm modula của Mục 11.6. G3 gặp lại nửa mặt phẳng như mặt với mêtric $(dx^2 + dy^2)/y^2$ có độ cong không đổi $-1$, và G6 nghiên cứu các nhóm phép đẳng cự tác động gián đoạn và các mặt mà chúng cho.
 
 ## Sách khác
 

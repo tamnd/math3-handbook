@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G12-lie-groups/09-weyl-formulas/notes.md
-source_hash: "61da97f6"
+source_hash: "ed699724"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Diaconis và Shahshahani tìm ra giới hạn của vết của các ma trận n
 
 ## Sách khác
 
-[@broeckertomdieck1985], [@hall2015], [@knapp2023] và [@bump2013] có công thức tích phân và công thức đặc trưng. A9, các Chương 11 và 12, có phía đại số. A8, Chương 8, trình bày các đa thức Schur, các bảng Young và nhóm đối xứng, và A20 trình bày các tinh thể.
+[@broeckertomdieck1985], [@hall2015], [@knapp2023] và [@bump2013] có công thức tích phân và công thức đặc trưng. A9, các Chương 11 và 12, có phía đại số. A8, Chương 8, trình bày các đa thức Schur, các bảng Young và nhóm đối xứng, và A31 trình bày các tinh thể.
 
 Mathlib có độ đo Haar và nhóm Weyl của một hệ nghiệm, nhưng không có công thức đặc trưng Weyl [@mathlib2026].
 

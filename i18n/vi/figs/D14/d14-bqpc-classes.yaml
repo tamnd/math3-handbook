@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-bqpc-classes.py in Vietnamese.
+alt:
+  d14-bqpc-classes: "Tám lớp vẽ thành các hộp, với các đường đi từ một lớp lên một lớp lớn hơn. P ở dưới cùng. Ở bên trái phía trên P là BPP, BQP trong một hộp được tô, và PP. Ở bên phải là NP và PH. Các đường đi từ P đến BPP và NP, từ BPP đến BQP và từ BQP đến PP; hai đường sau cùng có màu. Hai đường nữa cắt nhau ở giữa, từ BPP đến PH và từ NP đến PP. Một đường đi từ NP đến PH. PP và PH có các đường đến P với một lời sấm trong PP, là lớp nằm phía trên chúng, và lớp này có một đường đến PSPACE ở trên cùng."

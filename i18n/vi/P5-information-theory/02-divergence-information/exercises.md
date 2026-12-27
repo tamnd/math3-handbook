@@ -90,7 +90,7 @@ Cho $p \ne q$ dương tại mọi điểm của $\mathcal{X}$, và đặt $\varp
 :::
 
 ::: exercise exr:mutu-best-constant {level=3}
-Cho $U$ và $X$ là các bit cân đối với $\mathbb{P}(X = U) = \frac12 + \delta$, và cho $Y$ là $X$ sau khi đi qua kênh đối xứng nhị phân với nhiễu $p$. Tìm giới hạn của $I(U; Y)/I(U; X)$ khi $\delta \to 0$. Kết luận rằng không thể thay $(1 - 2p)^2$ trong @thm:mutu-contraction bằng một số nhỏ hơn.
+Cho $U$ và $X$ là các bit cân đối với $\mathbb{P}(X = U) = \frac12 + \delta$, và cho $Y$ là $X$ sau khi đi qua kênh nhị phân đối xứng với nhiễu $p$. Tìm giới hạn của $I(U; Y)/I(U; X)$ khi $\delta \to 0$. Kết luận rằng không thể thay $(1 - 2p)^2$ trong @thm:mutu-contraction bằng một số nhỏ hơn.
 :::
 
 ::: exercise exr:mutu-tree {level=4 source=evansschulman1999}

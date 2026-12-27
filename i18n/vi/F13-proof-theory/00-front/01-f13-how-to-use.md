@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/F13-proof-theory/00-front/01-f13-how-to-use.md
-source_hash: "ebdbce56"
+source_hash: "5ba522c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Cuốn sách dành cho sinh viên năm thứ nhất cao học đã học xong F3
 
 Bạn cần những phần sau của các cuốn sách trước.
 
-- Từ F2: bổ đề Kőnig ở Mục 4.6, suy diễn tự nhiên cho logic bậc nhất ở Chương 6, và các định lý đầy đủ và compact ở Chương 7 và 8. Mục 9.6 có các phép diễn giải một lý thuyết trong một lý thuyết khác. Số học Peano nằm ở Chương 10, còn các số Gödel và hai định lý bất toàn nằm ở Chương 11. F5 và F7 cũng cần F2, nên có lẽ bạn đã đọc nó.
+- Từ F2: bổ đề Kőnig ở Mục 4.6, suy diễn tự nhiên cho logic bậc nhất ở Chương 6, và các định lý đầy đủ và compact ở Chương 7 và 8. Mục 9.6 có các phép diễn giải một cấu trúc trong một cấu trúc khác. Số học Peano nằm ở Chương 10, còn các số Gödel và hai định lý bất toàn nằm ở Chương 11. F5 và F7 cũng cần F2, nên có lẽ bạn đã đọc nó.
 - Từ F3: các thứ tự tốt ở Chương 3, và quy nạp cùng đệ quy siêu hạn ở Chương 4. Bạn cũng cần cả Chương 5 về số học số thứ tự, với số thứ tự $\varepsilon_0$ ở Mục 5.6 và định lý Goodstein ở Mục 5.7.
 - Từ F5: các hàm đệ quy nguyên thủy ở Chương 3, và dạng chuẩn Kleene ở Mục 4.4. Bạn cũng cần bài toán dừng và các tập đếm được một cách hiệu quả ở Chương 6 và 8, và Chương 9 về tính bất toàn với định lý Löb. Chương 8 và 10 của cuốn sách này còn dùng phân cấp số học ở Chương 10 của F5, và Chương 5 và 9 dùng thời gian và lớp NP ở Mục 14.1 đến 14.3.
 - Từ F7: phép tính dãy suy diễn và khử cắt cho logic mệnh đề ở Chương 4, phần này chuẩn bị cho Chương 2. Chương 7 còn dùng phép dịch âm ở Mục 3.7 và Hệ T ở Mục 8.1.
@@ -113,7 +113,7 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Các phát biểu đúng mà số học Peano không chứng minh được: Mục 1.1 đến 1.5, 2.1 đến 2.3, 3.1 đến 3.6, 4.1 đến 4.5, 4.7 và 4.8. Tiếp theo là Mục 5.1 đến 5.7 và 6.1 đến 6.7.
 - Chương trình từ chứng minh: Mục 1.1 đến 1.6, 2.1 đến 2.5, 3.1 đến 3.6, 4.1 đến 4.5, 4.7, 4.8 và 5.1 đến 5.7. Tiếp theo là Chương 7 và Mục 8.1 đến 8.5 và 9.1 đến 9.7.
 - Các số thứ tự lớn hơn: Mục 1.1 đến 1.5 và 2.1 đến 2.3, Chương 3, và Mục 4.1 đến 4.7, 5.1, 5.2 và 8.1 đến 8.5. Tiếp theo là Mục 10.1 đến 10.8, 11.1 đến 11.8 và 12.1 đến 12.8.
-- Lộ trình tới cuốn sách dự kiến F20 Toán học đảo ngược: Mục 1.1 đến 1.5, 2.1 đến 2.3, 3.1 đến 3.4, 3.6, 3.8, 4.1 đến 4.7, 5.1, 5.2 và 8.1 đến 8.5. Tiếp theo là Chương 10 và Mục 11.1 đến 11.8.
-- Lộ trình tới cuốn sách dự kiến F22 Khai thác chứng minh: Mục 1.1 đến 1.6, 2.1 đến 2.5, 3.1 đến 3.6, 4.1 đến 4.5, 4.7, 4.8 và 5.1 đến 5.7. Tiếp theo là Chương 7 và Mục 8.1 đến 8.5.
+- Lộ trình tới cuốn sách dự kiến F20 Toán học đảo ngược: Mục 1.1 đến 1.5, 2.1 đến 2.3, 3.1 đến 3.4, 3.6 và 3.8. Sau đó đọc Mục 4.1 đến 4.7, 5.1, 5.2 và 8.1 đến 8.5. Tiếp theo là Chương 10 và Mục 11.1 đến 11.8.
+- Lộ trình tới cuốn sách dự kiến F22 Khai thác chứng minh: Mục 1.1 đến 1.6, 2.1 đến 2.5 và 3.1 đến 3.6. Sau đó đọc Mục 4.1 đến 4.5, 4.7, 4.8 và 5.1 đến 5.7. Tiếp theo là Chương 7 và Mục 8.1 đến 8.5.
 - Lộ trình tới cuốn sách dự kiến D24 Độ phức tạp mạch và chứng minh: Mục 1.1, 1.3, 1.4, 2.1 đến 2.4, 2.8, 5.1, 5.2 và 8.1 đến 8.5. Tiếp theo là Chương 9.
 - Một khóa học một học kỳ: lộ trình ngắn nhất tới cột mốc. Hãy thêm Mục 2.4 và 6.1 đến 6.3.

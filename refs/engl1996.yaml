@@ -1,0 +1,10 @@
+key: engl1996
+type: book
+authors: [Heinz W. Engl, Martin Hanke, Andreas Neubauer]
+title: Regularization of Inverse Problems
+publisher: Springer Netherlands
+address: Dordrecht
+year: 1996
+doi: 10.1007/978-94-009-1740-8
+open: false
+note: Graduate monograph on ill-posed linear equations in Hilbert spaces. Chapter 2 treats ill-posed equations and Chapter 5 Tikhonov's method, with the convergence rates.

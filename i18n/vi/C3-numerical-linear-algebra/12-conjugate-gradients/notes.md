@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/C3-numerical-linear-algebra/12-conjugate-gradients/notes.md
-source_hash: "2942cfa1"
+source_hash: "7350a86c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Trong hai mươi năm, CG được xem là một phương pháp trực tiếp th
 
 ## Đi tiếp từ đây
 
-Chương 13 thay đổi $\kappa$ bằng tiền điều kiện, đó là cách CG được dùng trong thực tế. Khi đó @prop:cgm-steps đếm số bước cho ma trận đã tiền điều kiện. Trong C4 Tối ưu hóa, các phương pháp gradient tăng tốc đạt cùng tốc độ $\sqrt{\kappa}$ cho các hàm lồi trơn, và CG phi tuyến mở rộng phương pháp ra ngoài các hàm bậc hai. Trong C10, CG và LSQR giải các bài toán bình phương tối thiểu lớn và các bài toán chính quy hóa trong khớp dữ liệu, ở đó bước dừng đóng vai trò một tham số chính quy hóa.
+Chương 13 thay đổi $\kappa$ bằng tiền điều kiện, đó là cách CG được dùng trong thực tế. Khi đó @prop:cgm-steps đếm số bước cho ma trận đã tiền điều kiện. Trong C4 Tối ưu hóa, các phương pháp gradient tăng tốc đạt cùng tốc độ $\sqrt{\kappa}$ cho các hàm lồi trơn, và CG phi tuyến mở rộng phương pháp ra ngoài các hàm bậc hai. C10 dùng CG và phương pháp đa lưới để giải các hệ tuyến tính đến từ các phương trình đạo hàm riêng. C26 giải các bài toán bình phương tối thiểu lớn với các phép phác họa ngẫu nhiên làm bộ tiền điều kiện.
 
 ## Sách khác
 

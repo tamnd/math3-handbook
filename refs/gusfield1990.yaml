@@ -1,0 +1,12 @@
+key: gusfield1990
+type: article
+authors: [Dan Gusfield]
+title: Very simple methods for all pairs network flow analysis
+journal: SIAM Journal on Computing
+volume: 19
+number: 1
+year: 1990
+pages: 143-155
+doi: 10.1137/0219009
+open: false
+note: Finds a cut tree of an undirected network with one flow computation less than the number of nodes, all in the original network, without contraction.
