@@ -1,0 +1,12 @@
+key: kimpollard1990
+type: article
+authors: [Jeankyung Kim, David Pollard]
+title: Cube Root Asymptotics
+journal: The Annals of Statistics
+volume: 18
+number: 1
+year: 1990
+pages: 191-219
+doi: 10.1214/aos/1176347498
+open: true
+note: Limit laws for estimators with the rate of the cube root of n, as the highest point of a Gaussian process minus a quadratic form.

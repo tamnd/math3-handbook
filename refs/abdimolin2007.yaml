@@ -1,0 +1,11 @@
+key: abdimolin2007
+type: incollection
+authors: [Hervé Abdi, Paul Molin]
+title: Lilliefors Test for Normality
+booktitle: Encyclopedia of Measurement and Statistics
+publisher: Sage
+year: 2007
+doi: 10.4135/9781412952644.n256
+url: https://personal.utdallas.edu/~herve/Abdi-Lillie2007-pretty.pdf
+open: true
+note: A table of critical values of the test of normality with estimated mean and variance, from 100,000 simulated samples for each size.

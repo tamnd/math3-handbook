@@ -1,0 +1,12 @@
+key: lilliefors1967
+type: article
+authors: [Hubert W. Lilliefors]
+title: On the Kolmogorov-Smirnov Test for Normality with Mean and Variance Unknown
+journal: Journal of the American Statistical Association
+volume: 62
+number: 318
+year: 1967
+pages: 399-402
+doi: 10.1080/01621459.1967.10482916
+open: false
+note: A table by simulation for the test of normality with estimated mean and variance.

@@ -1,0 +1,12 @@
+key: ginezinn1990
+type: article
+authors: [Evarist Giné, Joel Zinn]
+title: Bootstrapping General Empirical Measures
+journal: The Annals of Probability
+volume: 18
+number: 2
+year: 1990
+pages: 851-869
+doi: 10.1214/aop/1176990862
+open: true
+note: The bootstrap of the empirical process of a class of functions works in probability if and only if the class satisfies the central limit theorem.
