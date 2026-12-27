@@ -14,7 +14,7 @@ Lấy đường đi có các đỉnh 1, 2, 3 và hai cạnh có khả năng thô
 Các tọa độ của $w = (0.5, 0.2, 0.9)$ vẽ thành các cột. Các đường nét đứt là các mức 0.2, 0.5 và 0.9. Giữa hai đường, các phần tử đạt đến mức ấy tạo thành một tập, và các tập $\{1, 2, 3\}$, $\{1, 3\}$, $\{3\}$ tạo thành một xích. Ở bên phải là các giá trị của $f$ cho đường đi.
 :::
 
-Chọn $t$ ngẫu nhiên trong $[0, 1]$, sao cho các đoạn có độ dài bằng nhau có xác suất bằng nhau. $t$ nằm trong dải thấp nhất với xác suất 0.2, trong dải tiếp theo với xác suất 0.3, và trong dải thứ ba với xác suất 0.4. Trên mức 0.9, tập này rỗng. Vậy trung bình của $f$ trên mọi mức là
+Chọn $t$ ngẫu nhiên trong $[0, 1]$, sao cho các đoạn có độ dài bằng nhau có xác suất bằng nhau. Số này nằm trong dải thấp nhất với xác suất 0.2, trong dải tiếp theo với xác suất 0.3, và trong dải thứ ba với xác suất 0.4. Trên mức 0.9, tập này rỗng. Vậy trung bình của $f$ trên mọi mức là
 $$ 0.2 \cdot f(\{1, 2, 3\}) + 0.3 \cdot f(\{1, 3\}) + 0.4 \cdot f(\{3\}) = 0 + 0.6 + 0.4 = 1.0 . $$ {#eq:subm-path-value}
 Trung bình này là giá trị mà ta muốn. Cũng số ấy xuất hiện trong thuật toán tham lam, và ta dùng dạng đó cho định nghĩa, vì nó dùng được với mọi vectơ.
 
