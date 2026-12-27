@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-rhpr-arc.py in Vietnamese.
+alt:
+  n24-rhpr-arc: "Ba đường cong trên đường thẳng thực từ -3 đến 3, trong đó đoạn từ -1 đến 1 được tô đậm. Với gamma = 1/4 và gamma = 1/2, các đường cong tiến ra vô cực tại -1 và tiến tới 0 tại 1. Với gamma = -1/2, đường cong nét đứt bằng 0 tại -1 và tiến ra vô cực tại 1. Càng ra xa, cả ba đường cong càng gần giá trị 1."
