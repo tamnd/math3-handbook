@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="274.37pt" height="157.74pt" viewBox="0 0 274.37 157.74">
 <!-- figure f8-acfm-code from figs/F8/f8-acfm-code.py, function codefig; fig:acfm-code -->
-<metadata id="m3-figure">{"name": "f8-acfm-code", "source": "figs/F8/f8-acfm-code.py", "function": "codefig", "labels": ["fig:acfm-code"], "sha256": "58af1e19cb5b48a47600660d7bcfbdd9275866ab899c60be930192e9660da327", "alt": "Left: axes with the three points (0, 1), (1, 0) and (1, 1). Right: axes u_1 and t with three lines, one for each point: t = 1, t = u_1 and t = u_1 + 1, each labeled by its point."}</metadata>
+<metadata id="m3-figure">{"name": "f8-acfm-code", "source": "figs/F8/f8-acfm-code.py", "function": "codefig", "labels": ["fig:acfm-code"], "sha256": "9808cb59f02236ae18a4093f74af8913cefcaafb82fb392f7b5dae36d47ad780", "alt": "Left: axes with the three points (0, 1), (1, 0) and (1, 1). Right: axes u_1 and t with three lines, one for each point: t = 1, t = u_1 and t = u_1 + 1, each labeled by its point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
