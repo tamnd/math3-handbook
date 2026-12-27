@@ -77,7 +77,7 @@ s.Tour = Shortcut(s.Walk)
 return s
 ```
 
-The function `Euler` joins closed walks until all edges are used, as in the algorithm of Hierholzer (@alg:hierholzer). The order of the edges decides which Euler circuit it finds, and different circuits can give different tours. On the map the two orders of the tests give ABEDGFCH and AEDGFCBH, both with 42 km. One could try more circuits and keep the best tour. The theorem holds for each of them.
+The function `Euler` joins closed walks until all edges are used, as in the algorithm of Hierholzer (@alg:hierholzer). The order of the edges decides which Euler circuit it finds, and different circuits can give different tours. On the map the circuit of the program gives ABEDGFCH with 42 km, and the circuit A, B, C, F, G, D, E, B, H, A gives ABCFGDEH with 38 km. One could try more circuits and keep the best tour. The theorem holds for each of them.
 
 The tour is easy to improve. Take the tour A, B, E, D, G, F, C, H and turn the part E, D, G, F, C around. Then BC and EH replace BE and CH, and the length falls by $4 + 9 - 5 - 4 = 4$ km. The result ABCFGDEH has 38 km. In the plane such a change removes a crossing of two lines (@exr:trsp-crossing). But the theorem does not get a better number from this step.
 

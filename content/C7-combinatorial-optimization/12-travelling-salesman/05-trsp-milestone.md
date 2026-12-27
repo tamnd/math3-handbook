@@ -13,7 +13,7 @@ Take two triangles 0, 1, 2 and 3, 4, 5 and the three edges 03, 14 and 25 between
 
 *The tree.* A spanning tree has five edges, but $x$ has the sum 6. So we take $\frac56 x$, which has the sum 5. In @fig:trsp-milestone it is written as a mixture of six spanning trees. Each tree costs 5, and $\frac56 cx = 5$.
 
-*The matching.* The tree with the edges 02, 14, 25, 34, 45 has odd degrees at the vertices 0, 1, 3 and 4. To repair them we need edges in each cut that has an odd number of these four vertices on each side. Take $\frac12 x$, with $\frac12$ and $\frac14$ on the edges. Each cut of $x$ has at least the value 2, so each cut of $\frac12 x$ has at least the value 1. This is what a join needs on average. The cost of $\frac12 x$ is 3, and in fact two edges, 03 and 14, are enough.
+*The matching.* The tree with the edges 02, 14, 25, 34, 45 has odd degrees at the vertices 0, 1, 3 and 4. To repair them we need edges in each cut that has an odd number of these four vertices on each side. Take $\frac12 x$, with $\frac12$ and $\frac14$ on the edges. Each cut of $x$ has at least the value 2, so each cut of $\frac12 x$ has at least the value 1. By @thm:mpol-t-join this is enough for a mixture of joins. The cost of $\frac12 x$ is 3, and in fact two edges, 03 and 14, are enough.
 :::
 
 ::: figure fig:trsp-milestone {fig=c7-trsp-milestone width=0.98}
@@ -65,7 +65,7 @@ This is the milestone of the volume. Look at what the proof uses. The spanning t
 
 ## A number for each run
 
-The theorem gives $\operatorname{opt} / \operatorname{sub} \le \frac32 - \frac1n$ for each instance. The largest possible quotient is the *integrality gap* of the relaxation, so this gap is at most $\frac32$. There is a second use that is more practical. After one run you have a tour $C$ and the number $\operatorname{sub}$, and $c(C) / \operatorname{sub}$ is a ratio for this one instance. On the map it is $\frac{42}{38} \approx 1.105$, and the theorem promises $\frac{11}{8} = 1.375$. For the 40 random towns of Section 12.9 the program finds $5469 : 5075.5 \approx 1.078$.
+The theorem gives $\operatorname{opt} / \operatorname{sub} \le \frac32 - \frac1n$ for each instance. The least upper bound of these quotients is the *integrality gap* of the relaxation, so this gap is at most $\frac32$. There is a second use that is more practical. After one run you have a tour $C$ and the number $\operatorname{sub}$, and $c(C) / \operatorname{sub}$ is a ratio for this one instance. On the map it is $\frac{42}{38} \approx 1.105$, and the theorem promises $\frac{11}{8} = 1.375$. For the 40 random towns of Section 12.9 the program finds $5469 : 5075.5 \approx 1.078$.
 
 ::: check chk:trsp-milestone
 1. For a tour $x$ of five vertices, write $\frac45 x$ as a mixture of spanning trees.

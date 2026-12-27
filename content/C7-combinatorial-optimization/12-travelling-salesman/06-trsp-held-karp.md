@@ -85,11 +85,11 @@ Input: costs $c$ for $n \ge 3$ vertices, a special vertex $s$, a number $N$ of r
 6. return $\ell$
 :::
 
-::: proposition prop:trsp-ascent (The ascent is correct) {lean="none: rests on the convergence theorem of C4"}
+::: proposition prop:trsp-ascent (The ascent is correct) {lean="none: Mathlib has no spanning trees with costs, so the one-tree bound has no Lean form"}
 1. For all step lengths, the returned $\ell$ satisfies $\ell \le \operatorname{sub} \le \operatorname{opt}$. If the algorithm returns a tour in step 4, this tour is a best one, and $\ell = \operatorname{opt}$.
 2. The algorithm needs $O(n^2)$ steps for each round.
-3. Let $p^*$ be prices with $L(p^*) = \operatorname{sub}$, and let $R$ be the length of the vector $p^*$. Then
-$$ \operatorname{sub} - \ell \ \le \ \frac{R^2 + 4 n^2 \sum_{j \le N} \alpha_j^2}{2 \sum_{j \le N} \alpha_j} . $$
+3. Let $p^*$ be prices with $L(p^*) = \operatorname{sub}$. Then
+$$ \operatorname{sub} - \ell \ \le \ \frac{\lVert p^* \rVert^2 + 4 n^2 \sum_{j \le N} \alpha_j^2}{2 \sum_{j \le N} \alpha_j} . $$
 So $\ell$ tends to $\operatorname{sub}$ if the steps tend to 0 and their sum is infinite, for example for $\alpha_j = 1/j$.
 :::
 
@@ -102,7 +102,7 @@ So $\ell$ tends to $\operatorname{sub}$ if the steps tend to 0 and their sum is 
 
 If the algorithm stops in step 4, then $\ell = \operatorname{opt} = \operatorname{sub}$. Otherwise we argue as for @thm:prox-subgradient-rate in C4. Let $p_j$ be the prices in round $j$ and $g_j$ the subgradient there. By @eq:trsp-ascent-direction with $q = p^*$ we have $g_j \cdot (p_j - p^*) \ge \operatorname{sub} - L(p_j) \ge \operatorname{sub} - \ell$, so
 $$ \lVert p_{j+1} - p^* \rVert^2 = \lVert p_j - p^* \rVert^2 - 2 \alpha_j \, g_j \cdot (p_j - p^*) + \alpha_j^2 \lVert g_j \rVert^2 \le \lVert p_j - p^* \rVert^2 - 2 \alpha_j (\operatorname{sub} - \ell) + 4 n^2 \alpha_j^2 . $$
-Add this for $j = 1, \dots, N$. The start is $p_1 = 0$ with $\lVert p_1 - p^* \rVert^2 = R^2$, and the last square is at least 0. This gives the bound.
+Add this for $j = 1, \dots, N$. The start is $p_1 = 0$ with $\lVert p_1 - p^* \rVert^2 = \lVert p^* \rVert^2$, and the last square is at least 0. This gives the bound.
 
 Let $\alpha_j \to 0$ with an infinite sum. The quotient $\sum \alpha_j^2 / \sum \alpha_j$ is a mean of the $\alpha_j$ with the weights $\alpha_j$, and the total weight tends to infinity. So it tends to 0 with the $\alpha_j$.
 :::

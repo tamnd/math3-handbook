@@ -60,7 +60,7 @@ return tour
 
 ## A doubled tree
 
-A tour without one of its edges is a spanning tree. So a cheapest spanning tree is cheaper than a tour, and we can find one fast. How do we make a tour from a tree? Walk around it. If you use each edge once in each direction, you visit all vertices and come back.
+A tour without one of its edges is a spanning tree. So a cheapest spanning tree costs at most as much as a tour, and we can find one fast. How do we make a tour from a tree? Walk around it. If you use each edge once in each direction, you visit all vertices and come back.
 
 ::: theorem thm:trsp-double-tree (The doubled tree) {lean="none: Mathlib has no minimum spanning trees with costs"}
 Let $T$ be a cheapest spanning tree of an instance of the metric travelling salesman problem. Take each edge of $T$ twice, follow an Euler circuit of this multigraph, and take the shortcuts. The result is a tour of cost at most
@@ -98,7 +98,7 @@ Our driver uses the rule of the *nearest neighbor*. On the map the result depend
 
 Four starts find a shortest tour. But the rule gives no constant ratio. In the worst case its tour is longer than the best one by a factor that grows like $\log n$, and never by more [@rosenkrantzstearnslewis1977]. The last steps are the reason. The rule leaves some towns behind, and in the end it has to collect them.
 
-The rule of *nearest insertion* starts with one town. It always takes a town that is nearest to the towns of the present round trip, and puts it into the place where the length grows least. From A it takes H, B, E, D, G, C and F, and the round trip grows as 10, 18, 24, 32, 34, 40, 42. This rule has the ratio 2, because its tour costs at most twice a cheapest spanning tree (@exr:trsp-insertion).
+The rule of *nearest insertion* starts with one town. It always takes a town that is nearest to the towns of the present round trip, and puts it into the place where the length grows least. From A it takes B, E, D, G, H, C and F, and the round trip grows as 10, 18, 24, 32, 34, 40, 42. This rule has the ratio 2, because its tour costs at most twice a cheapest spanning tree (@exr:trsp-insertion).
 
 ::: check chk:trsp-first
 1. In the example with four towns, let $M = 3$. Which tours are the best ones now?

@@ -15,7 +15,7 @@ So the quotients $\operatorname{opt} / \operatorname{sub}$ tend to $\frac43$ for
 :::
 
 ::: proof
-*The relaxation is at least $3k + 3$.* Each pair costs at least 1, and $x(E) = n$ for each solution. So $cx \ge n = 3k + 3$.
+We show two bounds for each of the two values. *The relaxation is at least $3k + 3$.* Each pair costs at least 1, and $x(E) = n$ for each solution. So $cx \ge n = 3k + 3$.
 
 *The relaxation is at most $3k + 3$.* Let $x_e = 1$ on the $3k$ edges of the paths, $x_e = \frac12$ on the six edges of the triangles, and 0 elsewhere. The cost is $3k + 3$. The degrees are 2: a vertex inside a path has $1 + 1$, and an end of a path has $1 + \frac12 + \frac12$. Let $\emptyset \neq U \subsetneq V$. If $\delta(U)$ contains two edges of paths, then $x(\delta(U)) \ge 2$.
 

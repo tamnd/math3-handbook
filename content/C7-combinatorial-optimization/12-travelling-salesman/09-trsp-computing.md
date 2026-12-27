@@ -8,10 +8,10 @@ From 1976 to 2020 nobody had an algorithm for all metric instances with a ratio 
 
 The algorithm changes only one thing in @alg:trsp-christofides: the tree. We saw in Section 12.5 that $\frac{n-1}{n} x$ is a mixture of spanning trees. So take the mixture as a rule of chance, and choose a tree at random with these weights. Its expected cost is at most $\operatorname{sub}$, about as good as before. Now remember the generous step in the proof. The point $\frac12 x$ has the value 1 on each cut with $x(\delta(U)) = 2$, but a join needs this only if the cut has an odd number of odd vertices on each side. For a random tree, many of these cuts are even with some probability. Then one can lower $\frac12 x$ a little there. The hard part is to do this for all cuts at the same time, and the mixture must be chosen with care. The bound is for the expected cost of the tour.
 
-Later papers made three more steps. The same authors showed that the expected cost is at most $\frac32 - \varepsilon$ times $\operatorname{sub}$, so the integrality gap is below $\frac32$ too [@karlinkleinoveisgharan2022]. They removed the chance from the algorithm [@karlinkleinoveisgharan2023]. Gurvits, Klein and Leake gave a shorter analysis with the larger number $\varepsilon = 2.18 \cdot 10^{-34}$ [@gurvitskleinleake2024]. We state all these results without proof. A preprint of September 28, 2026 claims a gain above $2.78 \cdot 10^{-18}$ for the integrality gap [@song2026]. On December 27, 2026 it had no referee, and nothing in this chapter uses it.
+Later papers made three more steps. The same authors showed that the expected cost is at most $\frac32 - \varepsilon$ times $\operatorname{sub}$, so the integrality gap is below $\frac32$ too [@karlinkleinoveisgharan2022]. They removed the chance from the algorithm [@karlinkleinoveisgharan2023]. Gurvits, Klein and Leake gave a shorter analysis with the larger number $\varepsilon = 2.18 \cdot 10^{-34}$ [@gurvitskleinleake2024]. We state all these results without proof. A preprint of September 28, 2026 claims a gain above $2.78 \cdot 10^{-18}$ for a random algorithm and for the integrality gap [@song2026]. On December 27, 2026 it had no referee, and nothing in this chapter uses it.
 
 ::: figure fig:trsp-history {fig=c7-trsp-history width=0.95}
-The number $\varepsilon$ in the best known ratio $\frac32 - \varepsilon$ for all metric instances, on a logarithmic scale. Before 2020 there is only the ratio $\frac32$ itself, drawn as the dashed line at the bottom. The filled squares are refereed results. The hollow circle is the claim of 2026 without a referee, and it is about the relaxation. The line at the top is the gain $\frac16$ that belongs to the conjecture $\frac43$.
+The number $\varepsilon$ in the best known ratio $\frac32 - \varepsilon$ for all metric instances, on a logarithmic scale. Before 2020 there is only the ratio $\frac32$ itself, drawn as the dashed line at the bottom. The filled squares are refereed results. The hollow circle is the claim of 2026 without a referee, for an algorithm and for the relaxation. The line at the top is the gain $\frac16$ that belongs to the conjecture $\frac43$.
 :::
 
 There is also a limit from the other side. If P $\neq$ NP, no polynomial algorithm for the metric problem has a ratio below $\frac{123}{122}$, and for costs with a direction none has a ratio below $\frac{75}{74}$ [@karpinskilampisschmied2015]. So between $1.008$ and almost $1.5$ nobody knows the best possible ratio.
@@ -25,7 +25,7 @@ Input: a metric instance with whole numbers as costs, and any tour $C$. A *node*
 
 1. Start with a list that contains one node, with no fixed pairs and no cuts.
 2. If the list is empty, return $C$. Otherwise take a node off the list.
-3. Solve the program with the degree equations, the fixed pairs and the cuts of the node. If its value is greater than $c(C) - 1$, or if it has no solution, store the dual solution and go to 2.
+3. Solve the program with the degree equations, the fixed pairs and the cuts of the node. If its value is greater than $c(C) - 1$, store the dual solution and go to 2. If it has no solution, its dual program is unbounded, since $c \ge 0$. Store a dual solution with a value above $c(C) - 1$ and go to 2.
 4. Let $x$ be the solution. Find a smallest cut for the capacities $x$. If its value is below 2, add its inequality to the node, and go to 3.
 5. If $x$ is whole, it is a shorter tour. Put it in the place of $C$, and go to 3.
 6. Choose a pair $e$ with a fraction $x_e$. Put two copies of the node on the list: one must use $e$, and one must not use it. Go to 2.
@@ -55,7 +55,7 @@ var visit func(k int) error
 visit = func(k int) error {
     node := nodes[k]
     if node.In > 0 { // each tour uses the pair or does not use it
-        if _, twice := fixed[node.Branch]; twice || node.In <= k || node.Out <= k {
+        if _, twice := fixed[node.Branch]; twice || node.In <= k || node.Out <= k || node.In == node.Out {
             return fmt.Errorf("node %d does not split its tours", k)
         }
         for child, in := range map[int]bool{node.In: true, node.Out: false} {

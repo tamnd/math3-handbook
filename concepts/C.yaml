@@ -7651,7 +7651,7 @@
     en: [metric traveling salesman problem, metric TSP]
     vi: []
   home: C7/12-travelling-salesman/02-trsp-first
-  prerequisites: [travelling-salesman-problem, triangle-inequality, approximation-ratio]
+  prerequisites: [travelling-salesman-problem, triangle-inequality]
   mathlib: none
 - id: christofides-serdyukov-algorithm
   term:

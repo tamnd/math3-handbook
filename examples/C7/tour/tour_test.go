@@ -88,7 +88,8 @@ func TestEightTowns(t *testing.T) {
 	same(t, "length of the walk", Length(d, s.Walk), 42)
 	same(t, "tour", Name(s.Tour), "ABEDGFCH")
 	same(t, "length of the tour", Length(d, s.Tour), 42)
-	same(t, "other shortcut", Length(d, word("AEDGFCBH")), 42)
+	same(t, "another circuit", Length(d, word("ABCFGDEBH")), 42)
+	same(t, "its shortcut", Length(d, word("ABCFGDEH")), 38)
 	walk, tour := DoubleTree(d, 0)
 	same(t, "doubled tree", Name(walk), "ABEDGDEBHBCFCB")
 	same(t, "its length", Length(d, walk), 62)
@@ -172,6 +173,9 @@ func TestRelaxationOfEightTowns(t *testing.T) {
 		t.Error(err)
 	}
 	isRat(t, "bound of the text", bound, 38, 1)
+	if _, err := CheckProof(d, []Node{{Branch: [2]int{0, 1}, In: 1, Out: 1}, hand}, 38); err == nil {
+		t.Error("a proof with the same child twice passes")
+	}
 	tight := ""
 	for _, e := range AllPairs(8) {
 		if hand.rest(d, e).Sign() == 0 {

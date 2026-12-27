@@ -27,7 +27,7 @@ func CheckProof(d [][]int, nodes []Node, length int) (*big.Rat, error) {
 	visit = func(k int) error {
 		node := nodes[k]
 		if node.In > 0 { // each tour uses the pair or does not use it
-			if _, twice := fixed[node.Branch]; twice || node.In <= k || node.Out <= k {
+			if _, twice := fixed[node.Branch]; twice || node.In <= k || node.Out <= k || node.In == node.Out {
 				return fmt.Errorf("node %d does not split its tours", k)
 			}
 			for child, in := range map[int]bool{node.In: true, node.Out: false} {

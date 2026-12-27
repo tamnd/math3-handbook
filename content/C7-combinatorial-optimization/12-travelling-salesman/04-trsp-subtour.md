@@ -59,7 +59,7 @@ Let $n \ge 3$ and $x \in \mathbb{Q}^E$.
 *Part 2.* All constraints have the coefficients 0 and 1 and the right sides 0 and 2. So each of them has a size of $O(n^2)$ bits, and the class of all subtour polytopes satisfies the assumptions of @thm:pldy-gls. Part 1 solves the separation problem in polynomial time. So the theorem gives a best solution in polynomial time. The polytope is not empty, because it contains the tours, and it is bounded.
 :::
 
-Section 2.8 states @thm:pldy-gls with its source and does not prove it. So the words "in polynomial time" in part 2 rest on this theorem, as in Section 9.5. No other proof of this chapter uses part 2.
+Section 2.8 states @thm:pldy-gls with its source and does not prove it. So the words "in polynomial time" in part 2 rest on this theorem. No other proof of this chapter uses part 2.
 
 In practice one uses the loop of Section 2.9. Start with the degree equations, solve the program, and ask for a smallest cut. If its value is below 2, add its inequality and solve again. By @prop:pldy-loop-correct the loop stops with the right value, because there are finitely many inequalities. Nobody has a polynomial bound for its number of rounds, but on real maps it is small.
 

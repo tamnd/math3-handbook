@@ -1,7 +1,7 @@
 """C7, Chapter 12, fig:trsp-history. The gain over the ratio 3/2 by year, on a logarithmic scale.
 
 The numbers are those of the sources in Section 12.9: 10^-36 (2021), 2.18 * 10^-34 (2024), and the claim 2.78 * 10^-18
-of a preprint of 2026 about the integrality gap. The line at the top is 3/2 - 4/3 = 1/6."""
+of a preprint of 2026 for an algorithm and the integrality gap. The line at the top is 3/2 - 4/3 = 1/6."""
 
 from fractions import Fraction as Q
 from math import log10

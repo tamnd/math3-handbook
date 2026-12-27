@@ -33,7 +33,7 @@ You can check this proof with the table in some minutes. For a pair of towns, ad
 For BC we have $2 + 2 + 1 = 5$, and the distance is 5. For AF we have $3 + 3 + 1 = 7 \le 11$. For CF the moat does not count, because both towns are inside: $3 + 2 = 5$, and the distance is 5. For EG we have $2 + 2 = 4 \le 8$. For exactly 12 pairs the sum is equal to the distance, and these are the 12 roads of the map. So a trip of 38 km can use only roads, and it can cross the moat only twice.
 :::
 
-This is the kind of proof that we want: some numbers that anybody can add. Where do the radii and the moat come from? In Section 12.4 a linear program finds them.
+This is the kind of proof that we want: some numbers that anybody can add. The numbers are those of @ex:spst-map-relaxation, now as a picture. Where do they come from? In Section 12.4 a linear program finds them.
 
 ## How far does a list of trips go?
 
