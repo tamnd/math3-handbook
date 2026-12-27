@@ -87,3 +87,6 @@ example (x : Fin 3 → ℝ) (c : ℝ) : crossProduct x (c • x) = 0 := by
   sorry
 ```
 :::
+
+::: lean exr:nwtn-lean-torque
+:::

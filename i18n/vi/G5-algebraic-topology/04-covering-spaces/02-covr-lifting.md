@@ -1,7 +1,7 @@
 ---
 title: "Ánh xạ phủ và phép nâng"
 source: content/G5-algebraic-topology/04-covering-spaces/02-covr-lifting.md
-source_hash: "feab6263"
+source_hash: "07e67400"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mục này đặt tên cho tính chất chung của năm ví dụ và chứng mi
 
 ::: definition def:covr-covering (Ánh xạ phủ)
 Cho $p \colon \tilde{X} \to X$ là một ánh xạ. Một tập mở $U \subseteq X$ là **được phủ đều** bởi $p$ khi $p^{-1}(U)$ là hợp của các tập mở rời nhau $V_\alpha$ và $p$ ánh xạ mỗi $V_\alpha$ đồng phôi lên $U$. Các tập $V_\alpha$ là các lá nằm trên $U$. Ánh xạ $p$ là một **ánh xạ phủ** khi mỗi điểm của $X$ có một lân cận mở được phủ đều. Khi đó $\tilde{X}$, cùng với ánh xạ $p$, là một **không gian phủ** của $X$. Với $x \in X$, tập $p^{-1}(x)$ là thớ trên $x$.
+:::
+
+::: lean def:covr-covering
 :::
 
 @fig:covr-evenly-covered cho thấy một tập được phủ đều. Một tập con mở của một tập được phủ đều cũng được phủ đều. Ta không đòi hỏi $p$ là toàn ánh, và thớ trên một điểm có thể rỗng. Một ánh xạ phủ là một phép đồng phôi địa phương: mỗi điểm $\tilde{x}$ nằm trong một lá $V$, và $p$ ánh xạ $V$ đồng phôi lên một tập mở. Vậy $p$ là một ánh xạ mở, và các thớ là các không gian con rời rạc của $\tilde{X}$.
@@ -38,6 +41,9 @@ Với $X$ liên thông, số này là số lá của $p$, và $p$ là một ph�
 Cho $p \colon \tilde{X} \to X$ là một ánh xạ phủ và cho $f \colon Y \to X$ là một ánh xạ. Một **phép nâng** của $f$ là một ánh xạ $\tilde{f} \colon Y \to \tilde{X}$ với $p \circ \tilde{f} = f$.
 :::
 
+::: lean def:covr-lift
+:::
+
 ::: proposition prop:covr-unique-lift (Tính duy nhất của phép nâng)
 Cho $p \colon \tilde{X} \to X$ là một ánh xạ phủ, cho $Y$ là một không gian liên thông, và cho $\tilde{f}_1, \tilde{f}_2 \colon Y \to \tilde{X}$ là hai phép nâng của cùng một ánh xạ $f \colon Y \to X$. Nếu $\tilde{f}_1$ và $\tilde{f}_2$ trùng nhau tại một điểm, thì $\tilde{f}_1 = \tilde{f}_2$.
 :::
@@ -46,6 +52,9 @@ Cho $p \colon \tilde{X} \to X$ là một ánh xạ phủ, cho $Y$ là một khô
 Cho $A$ là tập các điểm $y \in Y$ với $\tilde{f}_1(y) = \tilde{f}_2(y)$. Cho $y \in Y$, cho $U$ là một lân cận được phủ đều của $f(y)$, và cho $V_1$ và $V_2$ là các lá trên $U$ chứa $\tilde{f}_1(y)$ và $\tilde{f}_2(y)$. Tập $N = \tilde{f}_1^{-1}(V_1) \cap \tilde{f}_2^{-1}(V_2)$ là một lân cận mở của $y$.
 
 Nếu $y \in A$, thì $V_1 = V_2$. Với $z \in N$, các điểm $\tilde{f}_1(z)$ và $\tilde{f}_2(z)$ nằm trong $V_1$ và có cùng ảnh $f(z)$, và $p$ đơn ánh trên $V_1$, nên chúng bằng nhau. Như thế $N \subseteq A$. Nếu $y \notin A$, thì $V_1 \ne V_2$, vì $p$ đơn ánh trên một lá và hai điểm có cùng ảnh. Các lá rời nhau, nên $\tilde{f}_1(z) \ne \tilde{f}_2(z)$ với mọi $z \in N$. Như thế $N$ không giao $A$. Vậy $A$ vừa mở vừa đóng. Nó khác rỗng, và $Y$ liên thông, nên $A = Y$.
+:::
+
+::: lean prop:covr-unique-lift
 :::
 
 Định lý chính của mục này là dạng tổng quát của @prop:fgrp-homotopy-lifting, với cùng một chứng minh.
@@ -66,6 +75,9 @@ Tại $t = t_{i-1}$ cả hai định nghĩa đều cho điểm duy nhất của 
 *Dán.* Theo tính duy nhất trên các đoạn, các phép nâng $\tilde{F}_{y_0}$ và $\tilde{F}_{y_1}$ trùng nhau trên $(N_{y_0} \cap N_{y_1}) \times I$. Vậy chúng xác định một hàm $\tilde{F}$ duy nhất trên $Y \times I$. Hàm đó liên tục, vì nó liên tục trên mỗi tập mở $N_{y_0} \times I$, và các tập này phủ $Y \times I$.
 :::
 
+::: lean thm:covr-homotopy-lifting
+:::
+
 Định lý nói rằng mỗi ánh xạ phủ có **tính chất nâng đồng luân**. Trường hợp $Y$ là một điểm cho phép nâng các đường, và trường hợp $Y = I$ cho phép nâng các đồng luân của các đường.
 
 ::: corollary cor:covr-path-lifting (Nâng đường)
@@ -76,6 +88,9 @@ Cho $p \colon \tilde{X} \to X$ là một ánh xạ phủ, cho $f$ là một đư
 Áp dụng @thm:covr-homotopy-lifting với $Y$ là một điểm và $F(y, t) = f(t)$.
 :::
 
+::: lean cor:covr-path-lifting
+:::
+
 Đây là **tính chất nâng đường** của các ánh xạ phủ.
 
 ::: corollary cor:covr-path-homotopy (Phép nâng của các đường đồng luân)
@@ -84,6 +99,9 @@ Cho $p \colon \tilde{X} \to X$ là một ánh xạ phủ, và cho $f$ và $g$ l�
 
 ::: proof
 Cho $F \colon I \times I \to X$ là một đồng luân rel $\partial I$ từ $f$ tới $g$, với $F(s, 0) = f(s)$ và $F(s, 1) = g(s)$. Theo @thm:covr-homotopy-lifting với $Y = I$, nó có một phép nâng $\tilde{F}$ với $\tilde{F}(s, 0) = \tilde{f}(s)$. Đường $t \mapsto \tilde{F}(0, t)$ nâng đường hằng tại $f(0)$ và bắt đầu tại $\tilde{x}$. Đường hằng tại $\tilde{x}$ là một phép nâng như vậy, nên theo @prop:covr-unique-lift, $\tilde{F}(0, t) = \tilde{x}$ với mọi $t$. Tương tự, $\tilde{F}(1, t) = \tilde{f}(1)$ với mọi $t$. Đường $s \mapsto \tilde{F}(s, 1)$ nâng $g$ và bắt đầu tại $\tilde{x}$, nên nó là $\tilde{g}$. Như thế $\tilde{g}(1) = \tilde{F}(1, 1) = \tilde{f}(1)$, và $\tilde{F}$ là một đồng luân rel $\partial I$ từ $\tilde{f}$ tới $\tilde{g}$.
+:::
+
+::: lean cor:covr-path-homotopy
 :::
 
 ## Tác động lên một thớ
@@ -100,6 +118,9 @@ Cho $p \colon (\tilde{X}, \tilde{x}_0) \to (X, x_0)$ là một ánh xạ phủ. 
 Cho $\tilde{f}$ là một vòng tại $\tilde{x}_0$ với $p_* [\tilde{f}] = 1$. Khi đó $p \circ \tilde{f}$ đồng luân rel $\partial I$ với vòng hằng $c$ tại $x_0$. Phép nâng của $p \circ \tilde{f}$ từ $\tilde{x}_0$ là $\tilde{f}$, và phép nâng của $c$ từ $\tilde{x}_0$ là vòng hằng. Theo @cor:covr-path-homotopy chúng đồng luân rel $\partial I$, nên $[\tilde{f}] = 1$.
 
 Nếu phép nâng $\tilde{f}$ của $f$ từ $\tilde{x}_0$ là một vòng, thì $[f] = p_* [\tilde{f}]$ nằm trong $H$. Ngược lại, cho $[f] = p_* [\tilde{g}]$ với một vòng $\tilde{g}$ tại $\tilde{x}_0$. Phép nâng của $p \circ \tilde{g}$ từ $\tilde{x}_0$ là $\tilde{g}$, một vòng. Vì $f \simeq p \circ \tilde{g}$ rel $\partial I$, phép nâng của $f$ từ $\tilde{x}_0$ kết thúc tại cùng điểm $\tilde{x}_0$, theo @cor:covr-path-homotopy.
+:::
+
+::: lean prop:covr-injective
 :::
 
 ::: proposition prop:covr-sheets (Số lá) {lean="none: thư viện này chưa phát biểu kết quả này"}

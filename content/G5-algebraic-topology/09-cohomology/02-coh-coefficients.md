@@ -14,6 +14,9 @@ $$ (a + a', b) - (a, b) - (a', b) , \qquad (a, b + b') - (a, b) - (a, b') . $$
 The tensor product of $A$ and $B$ is $A \otimes B = F / R$. The class of $(a, b)$ is written $a \otimes b$.
 :::
 
+::: lean def:coh-tensor
+:::
+
 This is the **tensor product of abelian groups**. It is the construction of A2 (@def:tp-tensor-product) with $\mathbb{Z}$ in place of the field. The map $(a, b) \mapsto a \otimes b$ is bilinear, by the choice of $R$. Each element of $A \otimes B$ is a finite sum $\sum_i a_i \otimes b_i$, and $(n a) \otimes b = n (a \otimes b) = a \otimes (n b)$ for each integer $n$. In particular $0 \otimes b = a \otimes 0 = 0$.
 
 As in A2 (@thm:tp-universal), for each bilinear map $\beta \colon A \times B \to C$ there is one homomorphism $\bar{\beta} \colon A \otimes B \to C$ with $\bar{\beta}(a \otimes b) = \beta(a, b)$. For homomorphisms $f \colon A \to A'$ and $g \colon B \to B'$ it gives the map $f \otimes g \colon A \otimes B \to A' \otimes B'$ with $a \otimes b \mapsto f(a) \otimes g(b)$.
@@ -34,6 +37,9 @@ Let $A$, $A'$ and $B$ be abelian groups and $n \ge 1$.
 4. The map $(a, b) \mapsto b \otimes a$ is bilinear, and so is its reverse.
 :::
 
+::: lean lem:coh-tensor-rules
+:::
+
 So the tensor product of two finitely generated abelian groups follows from their cyclic factors (@thm:fab-structure). By rule 3, $\mathbb{Z}/m \otimes \mathbb{Z}/n \cong (\mathbb{Z}/n) / m (\mathbb{Z}/n) \cong \mathbb{Z}/d$ with $d = \gcd(m, n)$. Also $\mathbb{Q} \otimes \mathbb{Z}/n = 0$, since $\mathbb{Q} = n \mathbb{Q}$, and $\mathbb{Z}^m \otimes \mathbb{Z}^k \cong \mathbb{Z}^{m k}$ by rules 1 and 2.
 
 The tensor product does not keep injective maps. Multiplication by $2$ on $\mathbb{Z}$ is injective, but tensored with $\mathbb{Z}/2$ it becomes multiplication by $2$ on $\mathbb{Z}/2$, the zero map. It keeps the other half of exactness.
@@ -46,6 +52,9 @@ Let $A' \xrightarrow{i} A \xrightarrow{j} A'' \to 0$ be exact, and let $B$ be an
 The map $j \otimes 1$ is onto, since $a'' \otimes b = j(a) \otimes b$ when $j(a) = a''$. Also $(j \otimes 1)(i \otimes 1) = j i \otimes 1 = 0$. Let $Q$ be the quotient of $A \otimes B$ by the image of $i \otimes 1$, so that $j \otimes 1$ induces a map $\bar{j} \colon Q \to A'' \otimes B$. We build an inverse of $\bar{j}$. For $a'' \in A''$ and $b \in B$ choose $a$ with $j(a) = a''$, and send $(a'', b)$ to the class of $a \otimes b$ in $Q$. Another choice is $a + i(a')$, which changes $a \otimes b$ by $i(a') \otimes b$, an element of the image. So the map is well defined, and it is bilinear. The homomorphism that it induces is inverse to $\bar{j}$ on generators. So $\bar{j}$ is an isomorphism, and the kernel of $j \otimes 1$ is the image of $i \otimes 1$.
 
 For a split sequence, $A \cong A' \oplus A''$ with $i$ and $j$ the inclusion and the projection, and rule 2 of @lem:coh-tensor-rules gives the claim.
+:::
+
+::: lean lem:coh-right-exact
 :::
 
 ## Homology with coefficients

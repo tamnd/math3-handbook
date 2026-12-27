@@ -10,7 +10,7 @@ A disk of states of the pendulum $H = \frac12p^2 - \cos q$ at the times $0$, $1.
 
 ## The Liouville volume
 
-::: definition def:hmec-liouville-volume (Liouville volume)
+::: definition def:hmec-liouville-volume (Liouville volume) {lean="none: math3-lean has this definition for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 Let $P$ be a phase space of dimension $2n$. The form $\omega^n = \omega \wedge \dots \wedge \omega$ vanishes at no point, so it gives $P$ an orientation. The **Liouville volume** of a compact region $D \subseteq P$ is
 $$ \operatorname{vol}(D) = \frac{1}{n!}\int_D \omega^n , $$ {#eq:hmec-volume}
 with this orientation, for each $D$ whose integral is defined. In a natural chart of $T^*Q$ it is the volume $\int_D dq^1 \cdots dq^n\,dp_1 \cdots dp_n$.
@@ -22,7 +22,7 @@ The last claim is @eq:dfm-canonical: $\omega^n$ is $\pm n!\,dq^1 \wedge \dots \w
 
 If $H$ depends on $t$, a motion depends on the time at which it starts. We write $\Phi_{t,s}(z)$ for the state at the time $t$ of the motion that is at $z$ at the time $s$. If $H$ does not depend on $t$, then $\Phi_{t,s} = \Phi_{t-s}$ is the flow. Motions may leave $P$ in finite time, so $\Phi_{t,s}$ is defined on an open set $P_{t,s} \subseteq P$. It is a diffeomorphism onto the open set $P_{s,t}$, and $\Phi_{t,s} = \Phi_{t,r} \circ \Phi_{r,s}$ on $P_{t,s}$ for $r$ between $s$ and $t$ (@thm:vff-fundamental-flows for the field $\partial_t + X_H$ on $\mathbb{R} \times P$).
 
-::: theorem thm:hmec-liouville (Liouville's theorem)
+::: theorem thm:hmec-liouville (Liouville's theorem) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 Let $H$ be a smooth function on a phase space $P$ of dimension $2n$, which may depend on $t$. Then
 
 1. $\Phi_{t,s}^*\,\omega = \omega$ on $P_{t,s}$;

@@ -1,7 +1,7 @@
 ---
 title: "Bài toán trị riêng y'' + λy = 0"
 source: content/N4-ordinary-differential-equations/07-boundary-value/05-bvp-eigen.md
-source_hash: "1febcbfb"
+source_hash: "7155df36"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ có một nghiệm $y \ne 0$. Một số $\lambda$ như vậy là một trị ri
 
 Với $L y = y''$, bài toán là $-y'' = \lambda y$. Toán tử $y \mapsto -y''$ trên các hàm thỏa các điều kiện đóng vai trò của một ma trận, và định nghĩa là định nghĩa [[eigenvalue|trị riêng]] trong A1, với các hàm thay cho các vectơ. Theo @thm:bvp-alternative, $\lambda$ là một trị riêng khi và chỉ khi bài toán $L y + \lambda y = g$ với các điều kiện này rơi vào trường hợp thứ hai.
 
-::: proposition prop:bvp-dirichlet-eigen (Các trị riêng của $-y'' = \lambda y$)
+::: proposition prop:bvp-dirichlet-eigen (Các trị riêng của $-y'' = \lambda y$) {lean="none: chứng minh cần nghiệm tổng quát của phương trình với từng điều kiện trong ba điều kiện biên, mà thư viện này chưa phát biểu"}
 Trên $[0, L]$, các trị riêng thực và các hàm riêng của $-y'' = \lambda y$ như sau.
 
 1. Điều kiện Dirichlet $y(0) = y(L) = 0$: $\lambda_n = \big( \frac{n\pi}{L} \big)^2$ với $n \ge 1$, với các hàm riêng $\sin \frac{n\pi t}{L}$.
@@ -39,9 +39,6 @@ Số hạng biên bằng $0$ trong mỗi trường hợp: trong trường hợp 
 Bây giờ cho $\lambda = \mu^2$ với $\mu > 0$, nên $y = c_1 \cos \mu t + c_2 \sin \mu t$ và $y' = \mu (-c_1 \sin \mu t + c_2 \cos \mu t)$. Với điều kiện Dirichlet, $y(0) = 0$ cho $c_1 = 0$, và $y(L) = c_2 \sin \mu L = 0$ với $c_2 \ne 0$ đòi hỏi $\mu L = n\pi$. Với điều kiện Neumann, $y'(0) = 0$ cho $c_2 = 0$, và $y'(L) = -c_1 \mu \sin \mu L = 0$ đòi hỏi $\mu L = n \pi$. Với điều kiện tuần hoàn, hai phương trình là
 $$ c_1 (\cos \mu L - 1) + c_2 \sin \mu L = 0 , \qquad -c_1 \sin \mu L + c_2 (\cos \mu L - 1) = 0 . $$
 Định thức của hệ này là $(\cos \mu L - 1)^2 + \sin^2 \mu L = 2 - 2 \cos \mu L$. Nó bằng $0$ khi và chỉ khi $\mu L = 2n\pi$, và khi đó cả bốn hệ số đều bằng $0$, nên mọi cặp $(c_1, c_2)$ đều là nghiệm.
-:::
-
-::: lean prop:bvp-dirichlet-eigen
 :::
 
 Cùng phép lấy tích phân từng phần đó với liên hợp phức $\bar y$ thay cho $y$ chỉ ra rằng không có trị riêng phức nào khác. Với bài toán Dirichlet, hàm riêng $\sin \frac{n\pi t}{L}$ có đúng $n - 1$ không điểm bên trong khoảng, như @fig:bvp-eigenfunctions cho thấy với $L = 1$.

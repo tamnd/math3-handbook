@@ -42,7 +42,7 @@ The natural row-by-row order of the grid is also consistently ordered. Give the 
 
 ## Young's relation
 
-::: theorem thm:cit-young (Young)
+::: theorem thm:cit-young (Young) {lean="none: the proof compares the characteristic polynomials of the SOR and Jacobi matrices through the scaling of def:cit-consistently-ordered, a long determinant computation that is not done here"}
 Let $A$ be consistently ordered and $\omega \ne 0$. A number $\lambda \ne 0$ is an eigenvalue of $G_\omega$ if and only if
 $$ (\lambda + \omega - 1)^{2} = \lambda \, \omega^{2} \mu^{2} $$ {#eq:cit-young}
 for some eigenvalue $\mu$ of $G_J$.
@@ -56,7 +56,7 @@ $$ \det(\lambda I - G_\omega) = \prod_{i=1}^{n} (\lambda + \omega - 1 - \omega s
 Thus $\lambda$ is an eigenvalue of $G_\omega$ if and only if $\lambda + \omega - 1 = \omega s \mu$ for an eigenvalue $\mu$ of $G_J$. Since $-\mu$ is an eigenvalue whenever $\mu$ is, this is the same as @eq:cit-young.
 :::
 
-::: proposition prop:cit-gs-jacobi-square (Gauss-Seidel and Jacobi)
+::: proposition prop:cit-gs-jacobi-square (Gauss-Seidel and Jacobi) {lean="none: it is the case omega = 1 of the theorem of Young, thm:cit-young, which is also not stated"}
 If $A$ is consistently ordered, then $\rho(G_{GS}) = \rho(G_J)^{2}$.
 :::
 
@@ -68,7 +68,7 @@ So for a consistently ordered matrix Gauss-Seidel needs half as many steps as Ja
 
 ## The best parameter
 
-::: theorem thm:cit-best-omega (The best SOR parameter)
+::: theorem thm:cit-best-omega (The best SOR parameter) {lean="none: it rests on the theorem of Young, thm:cit-young, which is also not stated, and on a study of the roots of a quadratic for each eigenvalue of the Jacobi matrix"}
 Let $A$ be consistently ordered, let the eigenvalues of $G_J$ be real, and let $\rho_J = \rho(G_J) < 1$. Let
 $$ \omega_{\mathrm{opt}} = \frac{2}{1 + \sqrt{1 - \rho_J^{2}}} . $$ {#eq:cit-omega-opt}
 For $0 < \omega < 2$,

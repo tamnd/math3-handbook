@@ -5126,6 +5126,13 @@ Words that need a choice:
 | pathwise uniqueness; uniqueness in law | tính duy nhất theo quỹ đạo; tính duy nhất theo phân phối |
 | drift; diffusion coefficient; diffusion matrix | độ trôi; hệ số khuếch tán; ma trận khuếch tán |
 | geometric Brownian motion; Euler-Maruyama scheme; stochastic flow | chuyển động Brown hình học; lược đồ Euler-Maruyama; luồng ngẫu nhiên |
+| start, starting point (of a solution) | điểm xuất phát, with nghiệm xuất phát từ x |
+| Picard iteration; Picard iterate; Grönwall's lemma | phép lặp Picard; phần tử lặp Picard; bổ đề Grönwall |
+| locally Lipschitz; linear growth condition | Lipschitz địa phương; điều kiện tăng trưởng tuyến tính |
+| explosion; explosion time; Lyapunov function; Khasminskii's test | sự bùng nổ, bùng nổ; thời điểm bùng nổ; hàm Lyapunov; tiêu chuẩn Khasminskii |
+| Milstein scheme; strong order, weak order; local error, global error | lược đồ Milstein; bậc mạnh, bậc yếu; sai số địa phương, sai số toàn cục |
+| root mean square; uncorrelated | căn trung bình bình phương; không tương quan |
+| Cox-Ingersoll-Ross equation | phương trình Cox-Ingersoll-Ross |
 | martingale problem | bài toán martingale |
 | change of measure; density process; Novikov's criterion | phép đổi độ đo; quá trình mật độ; tiêu chuẩn Novikov |
 | Cameron-Martin space; inverse Gaussian distribution | không gian Cameron-Martin; phân phối Gauss nghịch đảo |
@@ -5362,6 +5369,17 @@ Words that need a choice:
 | squared loss; absolute loss; total squared error | tổn thất bình phương; tổn thất tuyệt đối; tổng sai số bình phương |
 | positive part (of the James-Stein rule); shrunken value | phần dương; giá trị đã co lại |
 | location family; repeated play; round | họ vị trí; chơi lặp lại; vòng |
+| information conditions; score of a statistic | các điều kiện thông tin; hàm điểm của một thống kê |
+| best unbiased at a point; efficient (attains the bound) | không chệch tốt nhất tại điểm đó; hiệu quả |
+| foot of the perpendicular; zero estimator | chân đường vuông góc; ước lượng không chệch của số 0 |
+| difference quotient; central difference | tỉ số sai phân; sai phân trung tâm |
+| dominating integrable function; chi-squared distance | hàm khả tích trội; khoảng cách khi bình phương |
+| cosine prior; information in the prior | tiên nghiệm cosin; thông tin trong tiên nghiệm |
+| Gini's mean difference; signed-rank statistic; degenerate | độ sai khác trung bình Gini; thống kê hạng có dấu; suy biến |
+| batch; mean squares; balanced one-way layout | lô; các bình phương trung bình; mô hình một nhân tố cân bằng |
+| restricted maximum likelihood (REML) | hợp lý cực đại hạn chế, with the English at its first use; waits for a native reader (#2560) |
+| shape; scale; trigamma function; jackknife | tham số hình dạng; tham số tỉ lệ; hàm trigamma; phương pháp jackknife |
+| draws (of a simulation); log-density | giá trị rút; lôgarit của mật độ |
 
 Terms that the plan homes, by chapter:
 

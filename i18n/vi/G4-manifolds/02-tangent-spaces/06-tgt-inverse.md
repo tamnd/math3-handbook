@@ -1,7 +1,7 @@
 ---
 title: Định lý hàm ngược trên đa tạp
 source: content/G4-manifolds/02-tangent-spaces/06-tgt-inverse.md
-source_hash: "fa5e6b6c"
+source_hash: "56faf549"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Phủ kép $S^2 \to \mathbb{R}P^2$. (a) Hai đĩa nhỏ trên $S^2$ quanh hai đ
 
 Chương 1 đã dùng hai sự kiện mà nó không chứng minh. Sự kiện thứ nhất là số chiều của một đa tạp trơn được xác định tốt. Sự kiện thứ hai là không có điểm nào của một đa tạp có biên vừa là điểm trong vừa là điểm biên. Cả hai đều suy ra từ đại số tuyến tính của vi phân.
 
-::: theorem thm:tgt-invariance (Tính bất biến của số chiều và của biên) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: theorem thm:tgt-invariance (Tính bất biến của số chiều và của biên)
 1. Nếu một tập mở khác rỗng của $\mathbb{R}^m$ vi phôi với một tập mở của $\mathbb{R}^n$ thì $m = n$. Vậy một đa tạp trơn khác rỗng có một số chiều duy nhất.
 2. Cho $M$ là một đa tạp trơn có biên. Không có điểm nào của $M$ vừa là điểm trong vừa là điểm biên. Vậy $M$ là hợp rời của $\operatorname{Int} M$ và $\partial M$.
 :::
@@ -57,6 +57,9 @@ Chương 1 đã dùng hai sự kiện mà nó không chứng minh. Sự kiện t
 1. Cho $F \colon U \to V$ là một vi phôi và $\mathbf{a} \in U$. Theo @thm:tgt-chain-rule, $dF_{\mathbf{a}} \colon T_{\mathbf{a}}U \to T_{F(\mathbf{a})}V$ là một đẳng cấu. Theo @thm:tgt-basis hai không gian này có số chiều $m$ và $n$, nên $m = n$. Nếu một đa tạp có các bản đồ vào $\mathbb{R}^m$ và vào $\mathbb{R}^n$ tại cùng một điểm, ánh xạ chuyển của chúng sẽ là một vi phôi giữa các tập mở khác rỗng của $\mathbb{R}^m$ và $\mathbb{R}^n$.
 
 2. Giả sử $p$ có một bản đồ $(U, \varphi)$ với $\varphi(p)$ nằm trong tập mở $\{ x^n > 0 \}$, và một bản đồ $(V, \psi)$ với $\psi(p) \in \partial\mathbb{H}^n$. Thu nhỏ $U$ sao cho $U \subseteq V$ và $\varphi(U) \subseteq \{ x^n > 0 \}$. Khi đó $\varphi(U)$ mở trong $\mathbb{R}^n$. Ánh xạ $\tau = \psi \circ \varphi^{-1} \colon \varphi(U) \to \mathbb{H}^n$ trơn, với giá trị trong $\mathbb{H}^n$. Ánh xạ ngược $\sigma = \varphi \circ \psi^{-1}$ của nó trơn trên $\psi(U)$ theo nghĩa của Chương 1: gần $\psi(p)$, nó mở rộng được thành một ánh xạ trơn $\tilde{\sigma}$ trên một tập mở của $\mathbb{R}^n$. Từ $\tilde{\sigma} \circ \tau = \mathrm{id}$ gần $\varphi(p)$ và quy tắc dây chuyền, $D\tilde{\sigma}(\psi(p)) \, D\tau(\varphi(p)) = I_n$. Vậy ma trận vuông $D\tau(\varphi(p))$ khả nghịch. Theo @thm:inverse-function, $\tau$ biến một lân cận của $\varphi(p)$ lên một tập mở của $\mathbb{R}^n$ chứa $\psi(p)$. Mỗi tập mở của $\mathbb{R}^n$ chứa một điểm có $x^n = 0$ đều chứa các điểm có $x^n < 0$. Nhưng $\tau$ nhận giá trị trong $\mathbb{H}^n$, mâu thuẫn.
+:::
+
+::: lean thm:tgt-invariance
 :::
 
 Với đa tạp tôpô, cả hai khẳng định cũng đúng, nhưng khi đó không có vi phân để dùng. G5 chứng minh chúng bằng đồng điều. Các chứng minh trơn ở trên cho thấy cách dùng điển hình của vi phân: một câu hỏi về ánh xạ trở thành một câu hỏi về ánh xạ tuyến tính, và đại số tuyến tính trả lời nó.

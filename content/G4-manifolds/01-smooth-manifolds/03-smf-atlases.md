@@ -78,7 +78,7 @@ A smooth atlas $\mathcal{A}$ of $M$ is a **maximal atlas** when it is not contai
 ::: lean def:smf-maximal-atlas
 :::
 
-::: theorem thm:smf-maximal-atlas (Each atlas lies in one maximal atlas) {lean="none: this library has not stated it yet"}
+::: theorem thm:smf-maximal-atlas (Each atlas lies in one maximal atlas)
 Let $\mathcal{A}$ be a smooth atlas of a topological manifold $M$.
 
 1. The family $\overline{\mathcal{A}}$ of all charts of $M$ that are smoothly compatible with each chart of $\mathcal{A}$ is a maximal smooth atlas. It is the only maximal smooth atlas that contains $\mathcal{A}$.
@@ -91,6 +91,9 @@ Let $\mathcal{A}$ be a smooth atlas of a topological manifold $M$.
 It is maximal. Let $(U, \varphi)$ be a chart compatible with each chart of $\overline{\mathcal{A}}$. Then it is compatible with each chart of $\mathcal{A} \subseteq \overline{\mathcal{A}}$, so it lies in $\overline{\mathcal{A}}$. It is the only one. Let $\mathcal{M}$ be a maximal atlas with $\mathcal{A} \subseteq \mathcal{M}$. Each chart of $\mathcal{M}$ is compatible with each chart of $\mathcal{A}$, so $\mathcal{M} \subseteq \overline{\mathcal{A}}$. Since $\mathcal{M}$ is maximal and $\overline{\mathcal{A}}$ is an atlas, $\mathcal{M} = \overline{\mathcal{A}}$.
 
 2. Suppose that $\mathcal{A} \cup \mathcal{B}$ is a smooth atlas. Its maximal atlas contains $\mathcal{A}$ and $\mathcal{B}$, so by part 1 it equals $\overline{\mathcal{A}}$ and $\overline{\mathcal{B}}$. Conversely, suppose that $\overline{\mathcal{A}} = \overline{\mathcal{B}}$. Then $\mathcal{A} \cup \mathcal{B}$ lies in this one atlas, so its charts are compatible in pairs, and their domains cover $M$.
+:::
+
+::: lean thm:smf-maximal-atlas
 :::
 
 ::: definition def:smf-smooth-structure (Smooth structure)

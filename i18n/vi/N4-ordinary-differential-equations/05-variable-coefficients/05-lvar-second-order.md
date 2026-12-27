@@ -1,7 +1,7 @@
 ---
 title: Phương trình cấp hai
 source: content/N4-ordinary-differential-equations/05-variable-coefficients/05-lvar-second-order.md
-source_hash: "7fae0c8f"
+source_hash: "f3f6b9c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ $$ t^2 y'' + a t y' + b y = 0 , \qquad t > 0 , $$ {#eq:lvar-euler-cauchy}
 với các hằng số thực $a$ và $b$ là một **phương trình Euler-Cauchy**. Mỗi số hạng giữ nguyên dạng dưới phép co giãn $t \mapsto ct$, vì $t^k \frac{d^k}{dt^k}$ không thay đổi. Điều này gợi ý thử một lũy thừa $y = t^r$. Nó cho $t^r \big( r(r - 1) + a r + b \big)$, nên $t^r$ là nghiệm đúng khi
 $$ r(r - 1) + a r + b = 0 . $$ {#eq:lvar-indicial}
 
-::: proposition prop:lvar-euler-cauchy (Nghiệm của phương trình Euler-Cauchy)
+::: proposition prop:lvar-euler-cauchy (Nghiệm của phương trình Euler-Cauchy) {lean="none: chứng minh cần các nghiệm ứng với trường hợp nghiệm kép và trường hợp nghiệm phức của phương trình đặc trưng, cùng tính độc lập tuyến tính của chúng, mà thư viện này chưa phát biểu"}
 Cho $r_1$, $r_2$ là các nghiệm của @eq:lvar-indicial. Một hệ nghiệm cơ bản của @eq:lvar-euler-cauchy trên $(0, \infty)$ là
 
 1. $t^{r_1}$, $t^{r_2}$ nếu $r_1 \ne r_2$ là số thực;
@@ -55,9 +55,6 @@ Cho $r_1$, $r_2$ là các nghiệm của @eq:lvar-indicial. Một hệ nghiệm 
 Đặt $t = e^s$ và $u(s) = y(e^s)$. Khi đó $u'(s) = t y'(t)$ và $u''(s) = t^2 y''(t) + t y'(t)$, nên $t^2 y'' = u'' - u'$ và @eq:lvar-euler-cauchy trở thành
 $$ u'' + (a - 1) u' + b u = 0 . $$
 Đa thức đặc trưng $\lambda^2 + (a - 1)\lambda + b$ của nó chính là đa thức của @eq:lvar-indicial. Theo @thm:lsys-order-n-basis, một hệ nghiệm cơ bản là $e^{r_1 s}, e^{r_2 s}$, hoặc $e^{rs}, s e^{rs}$, hoặc $e^{\alpha s}\cos \beta s, e^{\alpha s} \sin \beta s$ trong ba trường hợp. Với $s = \ln t$, đó là các hàm trong danh sách. Ánh xạ $u \mapsto y = u \circ \ln$ là một song ánh tuyến tính giữa các không gian nghiệm, nên các hàm độc lập vẫn độc lập.
-:::
-
-::: lean prop:lvar-euler-cauchy
 :::
 
 Trên $(-\infty, 0)$, điều tương tự đúng với $|t|$ thay cho $t$. Tại $t = 0$, hệ số dẫn đầu $t^2$ triệt tiêu, và các nghiệm cho thấy điều gì có thể xảy ra tại một điểm như vậy. Chúng có thể trơn tại đó, như $t$ và $t^2$ với $t^2 y'' - 2ty' + 2y = 0$. Chúng có thể tiến ra vô cùng, như $t^{-1}$. Hoặc chúng có thể dao động vô hạn lần, như trong trường hợp thứ ba. Chương 6 cho thấy gần một điểm kỳ dị chính quy, mọi phương trình đều trông giống một phương trình Euler-Cauchy.

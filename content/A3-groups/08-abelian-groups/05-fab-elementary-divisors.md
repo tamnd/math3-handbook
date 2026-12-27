@@ -24,6 +24,9 @@ where the primes $p_i$ need not be distinct. The list of the prime powers $p_i^{
 Split each factor $\mathbb{Z}/d_j$ of @thm:fab-structure as above. Uniqueness is @thm:fab-uniqueness below.
 :::
 
+::: lean cor:fab-elementary
+:::
+
 ::: definition def:fab-elementary-divisors (Elementary divisors)
 The prime powers $p_1^{a_1}, \dots, p_k^{a_k}$ of @cor:fab-elementary, listed with their repetitions, are the **elementary divisors** of $G$.
 :::

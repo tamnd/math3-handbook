@@ -1,7 +1,7 @@
 ---
 title: "Các hệ Lagrangian trên TQ"
 source: content/C8-classical-mechanics/02-lagrangian-mechanics/04-lagm-tq.md
-source_hash: "e7770b92"
+source_hash: "3d0ab6fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Thực hiện phép lấy đạo hàm $d/dt$ trong các phương trình Lagrange
 $$ \sum_{j=1}^n \frac{\partial^2 L}{\partial v^i \partial v^j}(q^j)'' = \frac{\partial L}{\partial q^i} - \sum_{j=1}^n \frac{\partial^2 L}{\partial v^i \partial q^j}(q^j)' . $$ {#eq:lagm-expanded}
 Ta giải được các gia tốc khi ma trận $W(q, v) = (\partial^2 L/\partial v^i \partial v^j)$ khả nghịch.
 
-::: proposition prop:lagm-second-order-field (Một trường vectơ trên $TQ$)
+::: proposition prop:lagm-second-order-field (Một trường vectơ trên $TQ$) {lean="none: math3-lean chứng minh điều này cho không gian cấu hình là một tập mở của một không gian vectơ, chưa cho mọi đa tạp"}
 Cho $L$ là một Lagrangian trên $Q$ không phụ thuộc vào $t$, và cho $W$ khả nghịch tại mọi điểm của $TQ$, trong một bản đồ tự nhiên tại điểm đó. Có đúng một trường vectơ trơn $Z$ trên $TQ$ mà các đường cong tích phân của nó là các đường nâng của các chuyển động của $(Q, L)$. Trong một bản đồ tự nhiên
 $$ Z = \sum_{i=1}^n v^i\frac{\partial}{\partial q^i} + \sum_{i=1}^n a^i(q, v)\frac{\partial}{\partial v^i} , $$ {#eq:lagm-second-order}
 trong đó $a = (a^i)$ là nghiệm của $\sum_j W_{ij}a^j = \partial L/\partial q^i - \sum_j (\partial^2 L/\partial v^i\partial q^j)v^j$. Với mỗi $(p, v) \in TQ$ có đúng một chuyển động tối đại với $\gamma(0) = p$ và $\gamma'(0) = v$.

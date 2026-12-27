@@ -39,7 +39,7 @@ It costs $4 m n^{2}$ flops. In exact arithmetic the second pass finds $s = 0$ an
 
 The analysis of modified Gram-Schmidt rests on an observation of Björck and Paige [@bjorckpaige1992]. Put an $n \times n$ block of zeros on top of $A$ and run Householder QR on the result.
 
-::: theorem thm:qrl-mgs-householder (Modified Gram-Schmidt as Householder QR)
+::: theorem thm:qrl-mgs-householder (Modified Gram-Schmidt as Householder QR) {lean="none: the statement compares the runs of two algorithms in pseudocode step by step, and Mathlib has neither of them"}
 Let $A \in \mathbb{R}^{m \times n}$ have independent columns, and let @alg:qrl-mgs give $Q = [q_1 \cdots q_n]$ and $R$. Run @alg:qrl-householder-qr, with $\alpha = -\lVert x \rVert_2$ when $x_1 = 0$, on
 $$ \tilde{A} = \begin{bmatrix} 0_{n \times n} \\ A \end{bmatrix} \in \mathbb{R}^{(n + m) \times n} . $$ {#eq:qrl-padded}
 Then, in exact arithmetic, step $k$ uses $\beta_k = 1$ and the vector $v_k = \begin{bmatrix} e_k \\ q_k \end{bmatrix}$ of length $n + m$, and the triangular factor is $-R$.
@@ -61,7 +61,7 @@ So the $\hat{R}$ of modified Gram-Schmidt is backward stable, by @thm:qrl-househ
 
 ## What is known
 
-::: theorem thm:qrl-mgs-orthogonality (Loss of orthogonality of Gram-Schmidt)
+::: theorem thm:qrl-mgs-orthogonality (Loss of orthogonality of Gram-Schmidt) {lean="none: the rounding model is an assumption about the hardware, as in A2, and the constants are only quoted from the literature"}
 Let $A \in \mathbb{R}^{m \times n}$ have full column rank and $\kappa = \kappa_2(A)$, and let $c_1$ and $c_2$ denote constants that depend only on $m$ and $n$. Under @eq:bks-model:
 1. If $c_1 u \kappa < 1$, modified Gram-Schmidt computes $\hat{Q}$ with $\lVert I - \hat{Q}^{\mathsf T} \hat{Q} \rVert_2 \le c_2 u \kappa / (1 - c_1 u \kappa)$ [@bjorck1967; @bjorckpaige1992].
 2. If $c_1 u \kappa^{2} < 1$, classical Gram-Schmidt computes $\hat{Q}$ with $\lVert I - \hat{Q}^{\mathsf T} \hat{Q} \rVert_2 \le c_2 u \kappa^{2}$ [@giraud2005].

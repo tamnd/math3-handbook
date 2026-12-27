@@ -19,6 +19,9 @@ $$
 Expand the right side. The squares give the 16 products $a^2 w^2, a^2 x^2, \dots, d^2 z^2$ of the left side. Each of the 24 cross terms, such as $2 aw \cdot bx$ in the first square, appears once more with the opposite sign, here as $-2 ax \cdot bw$ in the second. So the cross terms cancel.
 :::
 
+::: lean prop:sqs-euler-identity
+:::
+
 So a product of sums of four squares is one. Since $1 = 1^2 + 0^2 + 0^2 + 0^2$ and $2 = 1^2 + 1^2 + 0^2 + 0^2$, it is enough to treat the odd primes.
 
 ## Lagrange's theorem

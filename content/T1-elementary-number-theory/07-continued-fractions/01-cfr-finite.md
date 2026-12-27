@@ -71,6 +71,9 @@ If $x = a/b$ is rational, the steps are Euclid's algorithm on $a$ and $b$, and t
 For uniqueness, let $x = [b_0; b_1, \dots, b_m]$ with integers $b_i$, $b_i \geq 1$ for $i \geq 1$, and $b_m \geq 2$ if $m \geq 1$. Then $y = [b_1; \dots, b_m] > 1$, by induction on $m$. So $x = b_0 + 1/y$ with $0 < 1/y < 1$, and $b_0 = \lfloor x \rfloor = a_0$ and $y = x_1$. By induction on $m$, $(b_1, \dots, b_m) = (a_1, \dots, a_n)$. An expansion ending in 1 becomes one ending in an entry $\geq 2$ when we merge its last two entries, so there are no others.
 :::
 
+::: lean prop:cfr-rational-finite
+:::
+
 ::: check chk:cfr-finite
 1. Expand $43/19$ and $19/43$ as continued fractions. How do the two expansions differ?
 2. Compute the value of $[1; 2, 3, 4]$.

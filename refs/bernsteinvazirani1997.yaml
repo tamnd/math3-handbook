@@ -1,0 +1,12 @@
+key: bernsteinvazirani1997
+type: article
+authors: [Ethan Bernstein, Umesh Vazirani]
+title: "Quantum complexity theory"
+journal: SIAM Journal on Computing
+volume: 26
+number: 5
+year: 1997
+pages: 1411-1473
+doi: 10.1137/S0097539796300921
+open: false
+note: The class BQP and an efficient universal quantum Turing machine.

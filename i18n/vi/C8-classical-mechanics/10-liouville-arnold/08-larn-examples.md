@@ -1,7 +1,7 @@
 ---
 title: "Con lắc, các trường xuyên tâm và cộng hưởng"
 source: content/C8-classical-mechanics/10-liouville-arnold/08-larn-examples.md
-source_hash: "3093827f"
+source_hash: "7402ce60"
 translator: agent
 reviewed_by: ""
 ---
@@ -131,7 +131,7 @@ Sự suy biến này có một lý do. Bài toán Kepler có nhiều tích phân
 
 ## Cộng hưởng và ánh xạ tần số
 
-::: definition def:larn-resonant (Xuyến cộng hưởng)
+::: definition def:larn-resonant (Xuyến cộng hưởng) {lean="none: math3-lean có định nghĩa này cho không gian pha là một tập mở của một không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Một xuyến bất biến là một **xuyến cộng hưởng** nếu vectơ tần số của nó là cộng hưởng: $\langle z, \nu\rangle = 0$ với một $z \in \mathbb{Z}^n$ nào đó, $z \ne 0$.
 :::
 

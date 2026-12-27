@@ -16,6 +16,9 @@ $$
 The two equal terms $\binom{2m + 1}{m}$ and $\binom{2m + 1}{m + 1}$ of row $2m + 1$ add up to at most $2^{2m + 1}$, so $M \leq 4^m$. By induction, $(m + 1)\# < 4^{m + 1}$. So $n\# \leq (m + 1)\#\, M < 4^{m + 1} 4^m = 4^n$. For real $x$, apply this to $n = \lfloor x \rfloor$.
 :::
 
+::: lean prop:cheb-primorial
+:::
+
 @fig:cheb-primorial compares $\theta(n)$ with the bound. The bound is off by a factor of about $\log 4 = 1.386$. The largest value of $\theta(n)/n$ for $n \leq 1000$ is $0.970$, at $n = 887$.
 
 ::: figure fig:cheb-primorial {fig=t1-cheb-primorial width=0.85}
