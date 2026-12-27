@@ -5300,6 +5300,10 @@ Words that need a choice:
 | shifted code; coset leader; odds | mã tịnh tiến; đại diện lớp kề; số chênh, as in P2 |
 | polar code; lower group, upper group (of the bits); flip (of a bit) | mã phân cực; nhóm dưới, nhóm trên; lần lật |
 | source-channel code; separated codes; joint encoder, joint decoder | mã nguồn-kênh; các mã tách rời; bộ mã hóa chung, bộ giải mã chung |
+| tame density; piecewise continuous | mật độ thuần (named by the chapter); liên tục từng khúc |
+| band; water-filling; water level; dry, wet (of a channel) | dải tần; phép rót nước; mực nước; khô, ngập |
+| share of the power; fair signs; decibel | phần công suất; các dấu cân đối; đêxiben |
+| body (in space); entropy power; trapezoidal rule | vật thể; công suất entropy; công thức hình thang |
 
 Terms that the plan homes, by chapter:
 

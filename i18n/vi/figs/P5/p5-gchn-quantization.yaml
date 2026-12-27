@@ -1,0 +1,5 @@
+# The labels of figs/P5/p5-gchn-quantization.py in Vietnamese.
+'(a)~the density': '(a)~mật độ'
+'(b)~the rounded value, $\Delta = 2$': '(b)~giá trị làm tròn, $\Delta = 2$'
+alt:
+  p5-gchn-quantization: "Hai hình có cùng các trục, từ 10 đến 30 trên trục hoành và từ 0 đến 0.15 trên trục tung. Bên trái: một mật độ có dạng vòm thoải với đỉnh 0.075 tại 20. Các đường thẳng đứng mảnh cắt diện tích bên dưới thành mười ô có độ rộng 2, và một ô được tô màu. Bên phải: mười cột, mỗi cột ứng với một ô, có cùng dạng vòm và có chiều cao đến 0.15, gấp đôi chiều cao của mật độ."

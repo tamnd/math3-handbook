@@ -59,7 +59,7 @@ Here the pairs $(X_j, Y_j)$ are independent, and each has the law of $(X_k, X_k 
 
 *The power.* If the word of a message has a power above $P$, we count the error of this message as 1. The squares of its letters are independent with the mean $P - \delta$ and a finite variance $s$. So by @thm:chebyshev-inequality the sum of the squares is above $nP$ with a chance of at most $\frac s{n \delta^2}$. With this new count the mean error of each message is at most $b_n = a_n + \frac s{n \delta^2}$, and $b_n \to 0$. So the mean of the average error over the tables is at most $b_n$ too. At least one table is not worse than this mean. We keep it.
 
-*The better half.* More than half of the messages cannot have a new error above $2 b_n$, because then the average would be above $b_n$. Keep $\lceil 2^{nR} \rceil$ messages with a new error of at most $2 b_n$, with their sets $D_m$. For $2 b_n < 1$ their words satisfy the power constraint, and the maximal error is at most $2 b_n$. For the finitely many other $n$ take any code, for example with all words equal to 0.
+*The better half.* More than half of the messages cannot have a new error above $2 b_n$, because then the average would be above $b_n$. Keep $\lceil 2^{nR} \rceil$ messages with a new error of at most $2 b_n$, with their sets $D_m$. For $2 b_n < 1$ their words satisfy the power constraint, and the maximal error is at most $2 b_n$. For the finitely many other $n$ take any code that satisfies the power constraint, for example with all words equal to 0.
 :::
 
 The factor 2 in $M$ and the round number of messages add at most 2 to $\log M$. For long words this is less than $n\varepsilon$, so it costs nothing in the rate. As in Chapter 9 the proof shows that good codes exist, but it gives no fast decoder.

@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-gchn-capacity.py in Vietnamese.
+alt:
+  p5-gchn-capacity: "Đồ thị có tỉ số tín hiệu trên nhiễu từ 0 đến 20 đêxiben trên trục hoành và số bit cho mỗi lần dùng từ 0 đến 3.5 trên trục tung. Đường cong C cao nhất. Đường này bắt đầu tại 0.5 và kết thúc tại 3.33. Ba đường cong thấp hơn lúc đầu đi gần đường này rồi trở nên nằm ngang: đường cho 2 mức ở độ cao 1, đường cho 4 mức ở độ cao 2, còn đường cho 8 mức tách ra ở gần 15 đêxiben và đạt 2.9 tại 20."
