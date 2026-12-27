@@ -32,6 +32,7 @@ $\mathsf{PRA}$ proves for all codes $a, b$ and all numbers $n, y, z$:
 3. A step changes only the last term of a code. So as long as the walk from $(a, n)$ has not reached 0, the walk from $(b + a, n)$ has the same numbers, and its codes have $b$ in front:
 $$ \operatorname{cd}(b + a, n, i) = b + \operatorname{cd}(a, n, i) , \qquad \operatorname{nb}(b + a, n, i) = \operatorname{nb}(a, n, i) . $$
 This is an induction on $i$. When the first walk arrives at $(0, z)$, the second one is at $(b, z)$ and goes on from there.
+
 4. The first two claims are part 2 for $\hat{\omega}^0 = 1$ and for the limit $\hat{\omega}^a$. For the third, the walk from $\hat{\omega}^{a + 1}$ goes to $n + 1$ copies of $\hat{\omega}^a$. Apply part 3 to one copy after another. The sequence of the $z_j$ and the numbers of steps between them are found by a bounded search in the one direction, and by an induction on $j$ in the other.
 :::
 
@@ -77,7 +78,7 @@ By induction $B(k)$ holds for all $k$. Since $\omega[n] = n + 1$, $F_\omega(n) =
 
 The outer induction is for the formula $B(k)$, which has two quantifiers, $\forall$ in front of $\exists$. Within the step $B(k)$ is used for the inputs $z_0, z_1, \dots$, which are not known in advance. A theory that has induction only for formulas $\exists y \, \theta$ with bounded $\theta$ cannot do this, as we will see in Chapter 8.
 
-What about $F_{\omega \cdot 2}$? Let $B(a)$ say that $F_a$ is total, for any code $a$. The proof above shows that for each code $a$
+What about $F_{\omega \cdot 2}$? Let $B(a)$ say that $F_a$ is total, for any code $a$. The proof above shows that for each code $a$ which is 0 or a limit
 $$ \text{if } B(a) , \text{ then } B(a + k) \text{ for all } k , \text{ and so } B(a + \omega) . $$
 Two uses give $B(\omega \cdot 2)$. An induction on $k$ with this sentence gives $B(\omega \cdot k)$ for all $k$, and so $B(\omega^2)$. Now look at the sentence
 $$ C(k) \; = \; \forall a \, \bigl( B(a) \rightarrow B(a + \omega^k) \bigr) , $$

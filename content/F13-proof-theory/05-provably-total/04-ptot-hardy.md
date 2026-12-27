@@ -48,9 +48,11 @@ The walk for $H_{\omega^2}(1)$ in ten states. Each state has the code in the upp
 1. We use induction on $\xi$. For $\xi = 0$ both sides are $H_\gamma(n)$. If $\xi = \eta + 1$, then $\gamma + \eta$ is normal, and
 $$ H_{\gamma + \eta + 1}(n) = H_{\gamma + \eta}(n + 1) = H_\gamma(H_\eta(n + 1)) = H_\gamma(H_{\eta + 1}(n)) . $$
 Let $\xi$ be a limit. The last term of $\gamma + \xi$ is the last term of $\xi$, so $(\gamma + \xi)[n] = \gamma + \xi[n]$. This sum is normal too, since $\xi[n]$ is 0 or its first exponent is at most the first exponent of $\xi$. So $H_{\gamma + \xi}(n) = H_{\gamma + \xi[n]}(n) = H_\gamma(H_{\xi[n]}(n)) = H_\gamma(H_\xi(n))$.
+
 2. We use induction on $\alpha$. First, $H_{\omega^0}(n) = H_1(n) = H_0(n + 1) = n + 1 = F_0(n)$. Next, $\omega^{\alpha + 1}[n] = \omega^\alpha \cdot (n + 1)$ is a sum of $n + 1$ equal terms. Part 1 takes off one term after another, so
 $$ H_{\omega^{\alpha + 1}}(n) = H_{\omega^\alpha \cdot (n + 1)}(n) = H_{\omega^\alpha}^{(n + 1)}(n) = F_\alpha^{(n + 1)}(n) = F_{\alpha + 1}(n) . $$
 For a limit $\alpha$ we have $\omega^\alpha[n] = \omega^{\alpha[n]}$. So $H_{\omega^\alpha}(n) = H_{\omega^{\alpha[n]}}(n) = F_{\alpha[n]}(n) = F_\alpha(n)$.
+
 3. The value $H_\alpha(n)$ does not change along the walk, and at the end it is the number. The number begins with $n$ and grows by 1 at each successor step.
 :::
 
