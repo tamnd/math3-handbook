@@ -2187,7 +2187,7 @@ volumes:
     budget: 452
     prerequisites: [P2, P8]
     msc: ["62F", "62C", "62G", "62E"]
-    status: writing
+    status: released
   - code: P8
     title: High-Dimensional Probability
     slug: high-dimensional-probability

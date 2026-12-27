@@ -81,7 +81,7 @@ Let $X \sim N(h, 1)$ with $\lvert h \rvert \le c$ for a known $c$.
 ::: exercise exr:cvlm-van-trees {level=3}
 Let $\psi \colon \Theta \to \mathbb{R}$ be continuously differentiable on an open set $\Theta \subseteq \mathbb{R}^k$, let the model satisfy the information conditions, and let $I = I(\theta_0)$ be invertible.
 
-1. For a vector $v$ look at the model $t \mapsto P_{\theta_0 + t v}$ with one parameter. Which lower bound does @cor:unbi-local give for the squared loss as its radius $c$ goes to $\infty$?
+1. For a vector $v$ look at the model $t \mapsto P_{\theta_0 + t v}$ with one parameter. Which lower bound does @cor:unbi-local give for the squared loss as the radius $c$ in that corollary goes to $\infty$?
 2. Show that the best $v$ gives $\dot\psi I^{-1} \dot\psi^{\mathsf T}$.
 3. Compare the result with @thm:cvlm-minimax: the conditions, the losses and the set of parameters.
 :::
@@ -95,7 +95,7 @@ Prove @thm:cvlm-almost-all for $k = m = 1$ and $\psi(\theta) = \theta$. Fix a co
 :::
 
 ::: exercise exr:cvlm-cut-third {level=2 compute=true}
-Change the cut of Hodges's estimator to $n^{-1/3}$. Compute $n E T_n^2$ at $\theta = 0$ and the largest value of $n E_\theta (T_n - \theta)^2$ for $n = 100$, $10^4$ and $10^6$. Compare the last one with the cut $n^{-1/4}$ for $n = 10^4$, and explain what you see.
+Change the cut of Hodges's estimator to $n^{-1/3}$. Compute $n E T_n^2$ at $\theta = 0$ and the largest value of $n E_\theta (T_n - \theta)^2$ for $n = 100$, $10^4$ and $10^6$. Compare the largest value for $n = 10^6$ with the largest value for the cut $n^{-1/4}$ and $n = 10^4$, and explain what you see.
 :::
 
 ::: exercise exr:cvlm-interval-lean {level=3 lean=true}
