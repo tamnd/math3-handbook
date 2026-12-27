@@ -7,7 +7,7 @@ title: Roots of equations
 Where are the solutions of $x \tan x = 1$? We write the equation as $\tan x = \frac1x$. @fig:asxp-tangent shows the two graphs. For each integer $k \ge 0$ there is one solution $x_k$ in $(k\pi, k\pi + \frac\pi2)$, because $x \tan x$ increases there from 0 to infinity. For large $k$ the graph of $\frac1x$ is close to 0, so $x_k$ is close to $k\pi$. How close?
 
 ::: figure fig:asxp-tangent {fig=n23-asxp-tangent width=0.85}
-The graphs of $\tan x$ and $\frac1x$ for $0 < x < 11$. The points are the solutions $x_0, x_1, x_2, x_3$ of $x \tan x = 1$. They come closer to the zeros $\pi, 2\pi, 3\pi$ of the tangent (small ticks).
+The graphs of $\tan x$ and $\frac1x$ for $0 < x < 11$. The points are the solutions $x_0, x_1, x_2, x_3$ of $x \tan x = 1$. They come closer to the zeros $\pi, 2\pi, 3\pi$ of the tangent (hollow dots).
 :::
 
 The method is iteration. We put the equation in the form $y = g(y)$ with a function $g$ that changes only a little when $y$ changes. Then we start with a rough value of $y$ and put it into $g$. Each step makes the error smaller by a factor of the size of $|g'|$. In an asymptotic problem this factor tends to 0, so each step also gives a new term of the expansion.

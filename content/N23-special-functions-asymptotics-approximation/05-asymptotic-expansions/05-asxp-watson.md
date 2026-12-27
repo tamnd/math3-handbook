@@ -7,7 +7,7 @@ title: "Watson's lemma"
 Many functions are given as integrals $\int_0^\infty e^{-zt} f(t) \, dt$ with a large parameter $z$. The factor $e^{-zt}$ makes the integrand small, except where $t$ is not much larger than $\frac{1}{|z|}$. So only the behavior of $f$ near 0 should matter. @fig:asxp-watson shows this for $z = 1$, 5 and 20.
 
 ::: figure fig:asxp-watson {fig=n23-asxp-watson width=0.8}
-The function $f(t) = (1 + t)^{-1/2}$ on $[0, 2]$ (thick, on top), and the weights $e^{-xt}$ for $x = 1$, 5 and 20 (from top to bottom). For large $x$ the weight is concentrated near $t = 0$, where $f$ is close to the first terms $1 - \frac t2 + \frac{3t^2}{8}$ of its Taylor series (dashed).
+The function $f(t) = (1 + t)^{-1/2}$ on $[0, 2]$ (thick), and the weights $e^{-xt}$ for $x = 1$, 5 and 20 (from top to bottom). For large $x$ the weight is concentrated near $t = 0$, where $f$ is close to the first terms $1 - \frac t2 + \frac{3t^2}{8}$ of its Taylor series (dashed).
 :::
 
 If $f$ is a power of $t$, the integral is known. For $\lambda > 0$ and $\operatorname{Re} z > 0$,

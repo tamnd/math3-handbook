@@ -48,13 +48,13 @@ def turn(left, right):
     for phi, col, name in RAYS:
         left.arrow((0, 0), at(2.7, phi), color=col, width=1.3)
         left.label(at(2.7, phi), name, pos="above right" if phi == 0 else "right", size="scriptsize", color=col, gap=4)
-    right.view(-3.4, 4.6, -3.1, 3.1)
+    right.view(-3.4, 5.0, -3.1, 3.1)
     for phi, col, _ in RAYS:
         right.path([at(r, t) for t in range(-90 - phi, 91 - phi, 2)], color=None, closed=True, fill=tint(col, 0.6),
                    opacity=0.35, layer=1)
-    right.arrow((-3.2, 0), (3.9, 0), color="muted", width=0.5)
+    right.arrow((-3.2, 0), (4.4, 0), color="muted", width=0.5)
     right.label((-3.0, 2.6), "z", pos="center", size="small")
     for phi, col, name in RAYS:
         right.segment(at(r, 90 - phi), at(r, -90 - phi), color=col, width=0.8, dash="dashed")
-        right.arrow((0, 0), at(1.9, -phi), color=col, width=1.3)
-        right.label(at(r, -phi), name, pos="above right" if phi == 0 else "right", size="scriptsize", color=col, gap=3)
+        right.arrow((0, 0), at(3.4, -phi), color=col, width=1.3)
+        right.label(at(3.4, -phi), name, pos="above right" if phi == 0 else "right", size="scriptsize", color=col, gap=3)

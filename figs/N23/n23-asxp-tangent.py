@@ -25,14 +25,14 @@ assert GAPS == sorted(GAPS, reverse=True) and all(GAPS[n] < 1 / (n * math.pi) fo
 
 LOW, HIGH = -1.6, 2.6
 ALT = ("Four rising branches of the tangent between dashed vertical lines, and the falling curve 1/x, which comes near "
-       "to the axis. The curve crosses each branch once above the axis, at 0.86, 3.43, 6.44 and 9.53. Small ticks "
-       "on the axis are at pi, 2 pi and 3 pi, and the crossings are closer and closer to them on the right side.")
+       "to the axis. The curve crosses each branch once above the axis, at 0.86, 3.43, 6.44 and 9.53. Hollow "
+       "dots on the axis are at pi, 2 pi and 3 pi, and the crossings are closer and closer to them on the right side.")
 
 
 @figure("n23-asxp-tangent", size=(FULL * 0.85, 2.6), aspect="auto", alt=ALT)
 def tangent(c):
-    c.axes(0, 11, LOW, HIGH, xlabel="x", ylabel="", xticks=[math.pi, 2 * math.pi, 3 * math.pi],
-           xticklabels=[r"\pi", r"2\pi", r"3\pi"], yticks=[-1, 1, 2], over=0.2, zero="")
+    c.axes(0, 11.4, LOW, HIGH, xlabel="x", ylabel="", xticks=(),
+           yticks=[-1, 1, 2], over=0.2, zero="")
     for n in range(4):
         c.segment(((n + 0.5) * math.pi, LOW), ((n + 0.5) * math.pi, HIGH), color="muted", width=0.5, dash="dashed")
         lo = n * math.pi + (math.atan(LOW) if n else 0)
@@ -40,6 +40,9 @@ def tangent(c):
         c.polyline([(lo + (hi - lo) * i / 80, math.tan(lo + (hi - lo) * i / 80)) for i in range(81)], color="series1",
                    width=1.1)
     c.function(lambda x: 1 / x, 1 / HIGH, 11, color="series2", width=1.1)
+    for n in (1, 2, 3):
+        c.point((n * math.pi, 0), color="ink", hollow=True, r=1.8)
+        c.label((n * math.pi, 0), r"\pi" if n == 1 else rf"{n}\pi", pos="below right", size="footnotesize", gap=4)
     for n, x in enumerate(ROOTS):
         c.point((x, 1 / x), color="ink", r=1.8)
         c.label((x, 1 / x), f"x_{n}", pos="right" if n == 0 else "above left", size="footnotesize", gap=4)

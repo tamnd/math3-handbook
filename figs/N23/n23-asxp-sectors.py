@@ -44,6 +44,6 @@ def sectors(c):
         c.segment(at(0 if not inner else R, t), at(TOP, t), color="series1", width=0.9, dash="solid" if inner else "dashed")
         c.label(at(TOP, t), name, pos=t, size="footnotesize", gap=2)
     p = (CENTER.real, CENTER.imag)
-    c.circle(p, EPS * Z, color="accent", width=1.1)
+    c.circle(p, EPS * Z, color="series2", width=1.1)
     c.point(p, "z", pos="below right", r=1.7, size="footnotesize")
     c.label(at(R, -28), "R", pos=152, size="footnotesize", gap=2)
