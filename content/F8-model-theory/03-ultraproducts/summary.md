@@ -22,6 +22,7 @@ title: Summary
 | $\mathfrak{M}^I / U$ | the ultrapower of $\mathfrak{M}$ | @sec:ulpr-los |
 | $\mathbb{Q}_p$ | the field of the $p$-adic numbers | @sec:ulpr-ax-kochen |
 | $\mathbb{F}_p((t))$ | the field of the formal Laurent series over $\mathbb{F}_p$ | @sec:ulpr-ax-kochen |
-| ${}^*\mathbb{R}$, ${}^*A$, ${}^*f$ | the nonstandard real numbers, and the meaning of $A$ and $f$ there | @sec:ulpr-hyperreals |
+| ${}^*\mathbb{R}$ | the field of the nonstandard real numbers | @sec:ulpr-hyperreals |
+| ${}^*A$, ${}^*f$ | the meaning of $A$ and $f$ in ${}^*\mathbb{R}$ | @sec:ulpr-hyperreals |
 | $x \approx y$ | $x - y$ is infinitely small | @sec:ulpr-hyperreals |
 | $\operatorname{st}(x)$ | the standard part of $x$ | @sec:ulpr-hyperreals |

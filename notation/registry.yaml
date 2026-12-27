@@ -177,6 +177,9 @@ symbols:
       - scope: F9/12-forcing-proof-assistant
         meaning: 'the value of a formula \varphi in a Boolean-valued model, as \lVert \varphi \rVert'
         concept: boolean-valued-model
+      - scope: F8/03-ultraproducts
+        meaning: 'the set of the indices i for which the factor \mathfrak{M}_i satisfies \varphi(a(i)), as \lVert \varphi(a) \rVert'
+        concept: ultraproduct
   - latex: 'A\mathbf{x}'
     meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
     concept: matrix-vector-product
@@ -2306,6 +2309,9 @@ symbols:
         meaning: is about equal to, as in a \approx b
       - scope: G17/05-ends-of-groups
         meaning: 'two cuts C and D that point at the same vertex of the structure tree, as C \approx D'
+      - scope: F8/03-ultraproducts
+        meaning: 'is infinitely near, as in x \approx y when x - y is infinitely small'
+        concept: nonstandard-reals
   - latex: '\aleph_0'
     meaning: aleph zero, the size of the natural numbers and of each countably infinite set
     concept: countably-infinite
@@ -11193,6 +11199,9 @@ symbols:
     local:
       - scope: F9/10-measurable-cardinals
         meaning: 'the element of the ultrapower of the universe that the function f represents'
+      - scope: F8/03-ultraproducts
+        meaning: 'the element of an ultraproduct that the function f represents'
+        concept: ultraproduct
   - latex: 'f_*'
     meaning: the homomorphism induced by a map f
     concept: induced-homomorphism
@@ -18134,6 +18143,10 @@ symbols:
     meaning: 'the right dual of an object X of a monoidal category'
     concept: dual-object
     volume: F14
+    local:
+      - scope: F8/03-ultraproducts
+        meaning: 'the meaning in the nonstandard real numbers of a set A of real numbers or of a real function f, as {}^*A and {}^*f'
+        concept: nonstandard-reals
   - latex: 'a_X'
     meaning: 'the component from X to X^{**} of a pivotal structure at the object X'
     concept: pivotal-category
@@ -18354,4 +18367,24 @@ symbols:
   - latex: '[X]^k'
     meaning: 'the set of the subsets of a set X with exactly k elements'
     concept: infinite-ramsey-theorem
+    volume: F8
+  # F8 Model Theory, Chapter 3
+  - latex: '\mathbb{K}'
+    meaning: 'the ultraproduct of the fields \mathbb{F}_p over a nonprincipal ultrafilter on the set of the primes'
+    concept: ultraproduct
+    volume: F8
+  - latex: '\mathfrak{M}^I / U'
+    meaning: 'the ultrapower of a structure \mathfrak{M} over an ultrafilter U on a set I'
+    concept: ultrapower
+    volume: F8
+  - latex: '\mathbb{F}_p((t))'
+    meaning: 'the field of the formal Laurent series over \mathbb{F}_p'
+    volume: F8
+  - latex: '{}^*\mathbb{R}'
+    meaning: 'the field of the nonstandard real numbers, an ultrapower of the real field'
+    concept: nonstandard-reals
+    volume: F8
+  - latex: '\operatorname{st}(.)'
+    meaning: 'the standard part of a finite nonstandard real number x, as \operatorname{st}(x)'
+    concept: standard-part
     volume: F8
