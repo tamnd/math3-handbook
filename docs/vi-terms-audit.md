@@ -5879,6 +5879,11 @@ Words that the chapters added:
 | 3 | Weinstein's splitting theorem; flux conjecture; Alexander trick | định lý tách Weinstein; giả thuyết thông lượng; thủ thuật Alexander |
 | 3 | regular level; swept area; last map (of a flow); proper map | mức chính quy; diện tích quét được; ánh xạ cuối; ánh xạ riêng |
 | 3 | Dehn twist; implicit midpoint rule; ring | phép xoắn Dehn; công thức trung điểm ẩn; hình vành khăn |
+| 4 | push-off; self-intersection number; antidiagonal | phép đẩy lệch; số tự giao; phản đường chéo |
+| 4 | lobe (of a figure eight); sector; immersed curve | thùy; hình quạt; đường cong dìm |
+| 4 | section (of a surface by a plane); section (of a bundle) | mặt cắt; lát cắt |
+| 4 | area class; rotation number; slogan | lớp diện tích; chỉ số quay; khẩu hiệu |
+| 4 | nearby Lagrangian conjecture | giả thuyết về các đa tạp con Lagrange ở gần |
 
 Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
 

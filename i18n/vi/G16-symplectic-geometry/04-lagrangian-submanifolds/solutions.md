@@ -131,7 +131,7 @@ Theo @cor:lagr-euclidean một mặt như vậy có $\chi = 0$, nhưng giống $
 :::
 
 ::: solution exr:lagr-rotation-number
-Cho $u = \gamma'/|\gamma'|$, một số phức đơn vị. Tiếp tuyến là $u\mathbb{R}$, nên $\rho = u^2$. Bậc của $u^2$ bằng hai lần bậc của $u$, và đây là khẳng định. Vậy chỉ các số chẵn xuất hiện. Tất cả các số chẵn đều xuất hiện. Một đường tròn chạy $k$ lần, $k \ne 0$, có chỉ số quay $k$ và chỉ số $2k$, còn hình số tám trong @ex:lagr-figure-eight có chỉ số $0$.
+Cho $u = \gamma'/|\gamma'|$, một số phức đơn vị. Tiếp tuyến là $u\mathbb{R}$, nên $\rho = u^2$. Bậc của $u^2$ bằng hai lần bậc của $u$, và đây là khẳng định. Vậy chỉ các số chẵn xuất hiện. Tất cả các số chẵn đều xuất hiện. Một đường tròn chạy $k$ lần, $k \ne 0$, có chỉ số quay $k$ và chỉ số Maslov $2k$, còn hình số tám trong @ex:lagr-figure-eight có chỉ số Maslov $0$.
 :::
 
 ::: solution exr:lagr-klein

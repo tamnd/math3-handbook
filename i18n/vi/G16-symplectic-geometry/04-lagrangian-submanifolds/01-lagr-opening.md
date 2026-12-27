@@ -31,5 +31,5 @@ Ta được lợi gì? Hãy lấy trường hợp cuối cùng. Một điểm b�
 ::: check chk:lagr-opening
 1. Mặt $q_2 = q_1$, $p_2 = -p_1$ trong $\mathbb{R}^4$ có phải là một mặt mà $\omega_0$ bằng không trên đó không? Còn $q_2 = q_1$, $p_2 = p_1$ thì sao?
 2. Đồ thị của $p = (aq_1 + bq_2, cq_1 + dq_2)$ là một mặt phẳng trong $\mathbb{R}^4$. Với những $a, b, c, d$ nào thì $\omega_0$ bằng không trên nó, và hàm $S$ nào thuộc về nó?
-3. Trong trường hợp hai con lắc, cho $c_1 = 1$. Vì sao khi đó tập $L$ không là một mặt tại mỗi điểm của nó?
+3. Trong trường hợp hai con lắc, cho $c_1 = 1$. Vì sao khi đó không phải tại mọi điểm của nó tập $L$ đều là một mặt?
 :::

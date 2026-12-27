@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Nếu một đa tạp con Lagrange của $\mathbb{R}^{2n}$ không khớp, ta có thể đo xem nó cách tính khớp bao xa. Phép đo này cho một lớp trong $H^1(L)$. Các không gian tiếp xúc cho một lớp thứ hai. Hai lớp này cùng nhau phân biệt được một số mặt xuyến trông như nhau ở gần chúng.
+Nếu một đa tạp con Lagrange của $\mathbb{R}^{2n}$ không khớp, ta có thể đo xem nó cách tính khớp bao xa. Phép đo này cho một lớp trong $H^1(L)$. Các không gian tiếp xúc cho một lớp thứ hai. Hai lớp này cùng nhau phân biệt được một số mặt xuyến có các lân cận trông như nhau.
 
 ## Hai lớp
 
@@ -82,7 +82,7 @@ Trên mặt cầu $S^2$ với dạng diện tích $\sigma$ có tổng diện tí
 2. Cho $\varphi$ là phép quay một góc $\pi$ quanh một trục nằm ngang. Nó biến $\{ h = c \}$ thành $\{ h = -c \}$. Theo @ex:hflw-sphere-height, áp dụng cho trục nằm ngang $e_1$, nó là ánh xạ $\varphi_H$ với hàm $H(u) = \pi u_1$.
 :::
 
-Chứng minh so sánh diện tích của cả các đĩa. Đường tròn $\{ h = c \}$ bao các đĩa có diện tích $2\pi(1 - c)$ và $2\pi(1 + c)$, và đĩa nhỏ hơn có đủ chỗ trong đĩa lớn hơn. @fig:lagr-equator cho thấy một xích đạo và một ảnh. Mỗi đường cong đóng trơn chia đôi diện tích là một ảnh như vậy, điều mà ta phát biểu mà không chứng minh.
+Chứng minh so sánh diện tích của các đĩa trọn vẹn. Đường tròn $\{ h = c \}$ bao các đĩa có diện tích $2\pi(1 - c)$ và $2\pi(1 + c)$, và đĩa nhỏ hơn có đủ chỗ trong đĩa lớn hơn. @fig:lagr-equator cho thấy một xích đạo và một ảnh. Mỗi đường cong đóng trơn chia đôi diện tích là một ảnh như vậy, điều mà ta phát biểu mà không chứng minh.
 
 ::: figure fig:lagr-equator {fig=g16-lagr-equator width=0.95}
 Các đường tròn trên mặt cầu. (a) Một xích đạo $E$ và ảnh $\varphi(E)$ của nó dưới một ánh xạ giữ nguyên diện tích. Hai miền tô nền nằm giữa hai đường cong có cùng diện tích, một miền ở trên $E$ và một miền ở dưới. (b) Đường tròn ở độ cao $\frac12$ và ảnh của nó dưới phép quay một góc $\pi$ quanh một trục nằm ngang. Chúng không gặp nhau.
