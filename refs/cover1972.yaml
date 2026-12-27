@@ -1,0 +1,12 @@
+key: cover1972
+type: article
+authors: [Thomas M. Cover]
+title: "Broadcast channels"
+journal: IEEE Transactions on Information Theory
+volume: 18
+number: 1
+year: 1972
+pages: 2-14
+doi: 10.1109/tit.1972.1054727
+open: false
+note: Introduces the broadcast channel and codes with clouds of words.

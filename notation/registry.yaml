@@ -1044,6 +1044,9 @@ symbols:
         meaning: 'the weights with integer values on the coroots, the weight lattice of a semisimple group'
       - scope: G12/10-compact-classification
         meaning: 'the lattice of the weights with integers on all coroots'
+      - scope: P5/12-multiuser-channels
+        meaning: 'the power of a signal, as P_1 and P_2 for two senders'
+        concept: power-constraint
   - latex: 'Q'
     meaning: a matrix with orthonormal columns
     concept: qr-factorization
@@ -1976,6 +1979,9 @@ symbols:
         meaning: 'the unicorn path between two arcs, as \mathcal{P}(a, b)'
       - scope: C9/10-learning-with-errors
         meaning: 'the half-open cell of a basis of a lattice, as \mathcal{P}(B)'
+      - scope: P5/12-multiuser-channels
+        meaning: 'the pentagon of the pairs of rates with the three bounds a, b and c, as \mathcal{P}(a, b, c)'
+        concept: capacity-region
   - latex: '\neg .'
     meaning: not, the negation of a statement
     concept: negation
@@ -3368,6 +3374,9 @@ symbols:
         meaning: 'a Lyapunov function in the test of Khasminskii for explosion'
       - scope: P6/01-quadratic-variation
         meaning: 'the sum of the absolute increments of x along a partition pi, as V(x, pi)'
+      - scope: P5/12-multiuser-channels
+        meaning: 'the channel that makes the weak output from the strong one, as V(z \mid y)'
+        concept: degraded-broadcast-channel
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -4209,6 +4218,8 @@ symbols:
         meaning: 'the functions of an asymptotic scale, as \varphi_n'
       - scope: F8/04-quantifier-elimination
         meaning: 'the form \varphi_{-\infty} of a formula \varphi for values of x below all bounds'
+      - scope: P5/12-multiuser-channels
+        meaning: 'the density of the normal law with the mean 0 and the variance N, as \varphi_N'
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -5729,6 +5740,9 @@ symbols:
         meaning: 'a coalgebra or a comonoid object'
       - scope: N23/06-steepest-descent
         meaning: 'the path of the integral for the Airy function Ai'
+      - scope: P5/12-multiuser-channels
+        meaning: 'the function \frac12 \log(1 + t), the capacity for the ratio t of the powers'
+        concept: gaussian-channel
   # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
@@ -6041,6 +6055,9 @@ symbols:
         meaning: 'the van der Waerden number for r colors and progressions of k terms, as W(r, k)'
       - scope: T8
         meaning: 'the set of the \psi-approximable numbers of [0, 1), as W(\psi)'
+      - scope: P5/12-multiuser-channels
+        meaning: 'a channel with two senders, as W(y \mid x_1, x_2), or a broadcast channel, as W(y, z \mid x)'
+        concept: multiple-access-channel
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -9898,6 +9915,9 @@ symbols:
         meaning: the set of all dyadic cubes
       - scope: C9
         meaning: 'a distinguisher, an algorithm that sees a sample and returns one bit'
+      - scope: P5/12-multiuser-channels
+        meaning: 'the set of the pairs of rates that superposition codes give for a degraded channel'
+        concept: superposition-code
   # G4 Manifolds, Chapter 12
   - latex: 'SU(.)'
     meaning: the special unitary group, the unitary n \times n matrices of determinant 1, as SU(2)
@@ -11000,6 +11020,9 @@ symbols:
         meaning: 'the symmetric submodel \{\tau_G : \tau \in \mathrm{HS}\}'
       - scope: N23/06-steepest-descent
         meaning: 'the number of values in the trapezoidal rule'
+      - scope: P5/12-multiuser-channels
+        meaning: 'the power of the noise, the variance of the noise in one use'
+        concept: gaussian-channel
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -11150,6 +11173,9 @@ symbols:
         meaning: the volume of a solid
       - scope: N23/04-tauberian-theorems
         meaning: 'the kernel 2F_{2r} - F_r, whose transform is a trapezoid, as V_r'
+      - scope: P5/12-multiuser-channels
+        meaning: 'the channel that makes the weak output from the strong one'
+        concept: degraded-broadcast-channel
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator
@@ -11669,6 +11695,9 @@ symbols:
         meaning: the unitary map of the radial reduction onto L^2(R^3)
       - scope: N20/07-sharp-isoperimetry
         meaning: 'the Wulff shape of a weight f on the unit sphere'
+      - scope: P5/12-multiuser-channels
+        meaning: 'a channel with two senders or two receivers, as W(y \mid x_1, x_2) and W(y, z \mid x)'
+        concept: multiple-access-channel
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -13851,6 +13880,9 @@ symbols:
         meaning: the repartitions of a curve, the families (r_p) of rational functions, almost all regular at p
       - scope: G9/11-immersions-h-principle
         meaning: a partial differential relation of first order, a subset of the jets J^1(M, N)
+      - scope: P5/12-multiuser-channels
+        meaning: 'the convex hull of the pentagons of a channel with two senders'
+        concept: capacity-region
   - latex: '\mathcal{R}(.)'
     meaning: the families (r_p) in R of order at least -D(p) at each point p, for a divisor D
     concept: laurent-tail-divisor
