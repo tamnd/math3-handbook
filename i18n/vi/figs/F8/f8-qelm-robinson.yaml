@@ -1,0 +1,3 @@
+# The alt text of figs/F8/f8-qelm-robinson.py in Vietnamese.
+alt:
+  f8-qelm-robinson: "Hai hàng. Hàng dưới có M0, M1, M2 và dấu ba chấm, hàng trên có N0, N1, N2 và dấu ba chấm. Các mũi tên trong mỗi hàng mang ký hiệu cấu trúc con sơ cấp. Các mũi tên mang ký hiệu cấu trúc con đi từ M0 lên N0, xuống M1, lên N1, xuống M2 và lên N2. Ở bên phải, cả hai hàng dẫn tới hợp K."

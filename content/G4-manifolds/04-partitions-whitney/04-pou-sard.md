@@ -44,7 +44,7 @@ Each piece is the image of a set of measure zero under a smooth transition map, 
 
 ## The image of a smaller manifold
 
-::: proposition prop:pou-mini-sard (Images of manifolds of lower dimension) {lean="none: this library has sets of measure zero, but not this result"}
+::: proposition prop:pou-mini-sard (Images of manifolds of lower dimension)
 Let $M$ be a smooth $m$-manifold and $N$ a smooth $n$-manifold with $m < n$, and let $F \colon M \to N$ be smooth. Then $F(M)$ has measure zero in $N$.
 :::
 
@@ -52,6 +52,9 @@ Let $M$ be a smooth $m$-manifold and $N$ a smooth $n$-manifold with $m < n$, and
 First let $M = U$ be open in $\mathbb{R}^m$ and $N = \mathbb{R}^n$. Define $G \colon U \times \mathbb{R}^{n - m} \to \mathbb{R}^n$ by $G(\mathbf{x}, \mathbf{y}) = F(\mathbf{x})$. It is smooth on an open set of $\mathbb{R}^n$, and $F(U) = G(U \times \{ \mathbf{0} \})$. The set $U \times \{ \mathbf{0} \}$ lies in a hyperplane, so it has measure zero, and @prop:pou-measure-zero-invariant shows that $F(U)$ has measure zero.
 
 In general, cover $M$ by countably many charts $(U_i, \varphi_i)$ such that $F(U_i)$ lies in the domain of a chart $(V_i, \psi_i)$ of $N$. Then $\psi_i(F(U_i))$ is the image of $\varphi_i(U_i)$ under the local representative $\psi_i \circ F \circ \varphi_i^{-1}$, which has measure zero by the first case. Since one atlas is enough, $F(M)$ is a countable union of sets of measure zero in $N$.
+:::
+
+::: lean prop:pou-mini-sard
 :::
 
 A smooth curve in the plane is a set of measure zero, and so is a smooth surface in $\mathbb{R}^3$. @fig:pou-mini-sard shows the covers of the proof for a curve. The proof needs a differentiable map. A continuous curve can fill a square, as the curve of Peano does, and its image does not have measure zero.

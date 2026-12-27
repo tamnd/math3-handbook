@@ -7162,3 +7162,102 @@
     vi: [các phép thu nhỏ bảng chữ cái]
   home: D14/11-pcp-theorem/08-pcpg-composition
   prerequisites: [assignment-tester, constraint-graph]
+- id: optimization-problem-np
+  term:
+    en: NP optimization problem
+    vi: bài toán tối ưu NP
+  forms:
+    en: [NP optimization problems]
+    vi: [các bài toán tối ưu NP]
+  home: D14/12-hardness-of-approximation/02-inap-ratios
+  prerequisites: [complexity-class-np]
+- id: approximation-algorithm
+  term:
+    en: approximation algorithm
+    vi: thuật toán xấp xỉ
+  forms:
+    en: [approximation algorithms]
+    vi: [các thuật toán xấp xỉ]
+  home: D14/12-hardness-of-approximation/02-inap-ratios
+  prerequisites: [optimization-problem-np, polynomial-time]
+- id: approximation-ratio
+  term:
+    en: approximation ratio
+    vi: tỉ số xấp xỉ
+  forms:
+    en: [approximation ratios]
+    vi: [các tỉ số xấp xỉ]
+  home: D14/12-hardness-of-approximation/02-inap-ratios
+  prerequisites: [approximation-algorithm]
+- id: polynomial-time-approximation-scheme
+  term:
+    en: polynomial-time approximation scheme
+    vi: sơ đồ xấp xỉ thời gian đa thức
+  forms:
+    en: [polynomial-time approximation schemes]
+    vi: [các sơ đồ xấp xỉ thời gian đa thức]
+  home: D14/12-hardness-of-approximation/02-inap-ratios
+  prerequisites: [approximation-ratio]
+- id: max-three-sat
+  term:
+    en: MAX-3SAT
+    vi: MAX-3SAT
+  home: D14/12-hardness-of-approximation/03-inap-gaps
+  prerequisites: [optimization-problem-np, three-sat]
+- id: gap-preserving-reduction
+  term:
+    en: gap-preserving reduction
+    vi: phép quy dẫn bảo toàn khoảng cách
+  forms:
+    en: [gap-preserving reductions]
+    vi: [các phép quy dẫn bảo toàn khoảng cách]
+  home: D14/12-hardness-of-approximation/03-inap-gaps
+  prerequisites: [gap-problem, polynomial-time-reduction]
+- id: apx-hard
+  term:
+    en: APX-hard
+    vi: APX-khó
+  home: D14/12-hardness-of-approximation/03-inap-gaps
+  prerequisites: [max-three-sat, approximation-ratio]
+- id: label-cover-problem
+  term:
+    en: label cover problem
+    vi: bài toán phủ nhãn
+  forms:
+    en: [label cover problems]
+    vi: [các bài toán phủ nhãn]
+  home: D14/12-hardness-of-approximation/05-inap-label-cover
+  prerequisites: [gap-problem]
+- id: parallel-repetition-theorem
+  term:
+    en: parallel repetition theorem
+    vi: định lý lặp song song
+  home: D14/12-hardness-of-approximation/05-inap-label-cover
+  prerequisites: [label-cover-problem]
+- id: hastad-three-bit-theorem
+  term:
+    en: "Håstad's three-bit theorem"
+    vi: định lý ba bit của Håstad
+  home: D14/12-hardness-of-approximation/07-inap-hastad
+  prerequisites: [gap-problem, pcp-theorem]
+- id: goemans-williamson-algorithm
+  term:
+    en: Goemans-Williamson algorithm
+    vi: thuật toán Goemans-Williamson
+  home: D14/12-hardness-of-approximation/08-inap-goemans-williamson
+  prerequisites: [max-cut, semidefinite-program, approximation-ratio]
+- id: integrality-gap
+  term:
+    en: integrality gap
+    vi: khoảng cách nguyên
+  forms:
+    en: [integrality gaps]
+    vi: [các khoảng cách nguyên]
+  home: D14/12-hardness-of-approximation/08-inap-goemans-williamson
+  prerequisites: [approximation-ratio]
+- id: unique-games-conjecture
+  term:
+    en: unique games conjecture
+    vi: giả thuyết trò chơi duy nhất
+  home: D14/12-hardness-of-approximation/09-inap-unique-games
+  prerequisites: [label-cover-problem]

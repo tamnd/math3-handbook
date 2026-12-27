@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.53pt" height="174.3pt" viewBox="0 0 301.53 174.3">
 <!-- figure n24-layr-double from figs/N24/n24-layr-double.py, function double; fig:layr-double -->
-<metadata id="m3-figure">{"name": "n24-layr-double", "source": "figs/N24/n24-layr-double.py", "function": "double", "labels": ["fig:layr-double"], "sha256": "7415121ff1d85333e9e0ce3c6d38ee05887d4fa1b4580b18655e2e74b342a1ed", "alt": "The graph of a function on the line from -3.5 to 3.5 with two jumps. Outside the ellipse, for x less than -2, it falls from 0 to -0.17 at -2. It jumps down by 0.5 to -0.67. Inside it is a straight line that falls to -1.33 at x = 2. There it jumps up by 1.5 to 0.17, and then it falls to 0. Open circles mark the limits, and a dot in the middle between them marks the value of K phi at -2 and at 2."}</metadata>
+<metadata id="m3-figure">{"name": "n24-layr-double", "source": "figs/N24/n24-layr-double.py", "function": "double", "labels": ["fig:layr-double"], "sha256": "1508b165fda9ac45d669fca832bd55424f4c80e689e325adfe36133af9354c6f", "alt": "The graph of a function on the line from -3.6 to 3.6 with two jumps. Outside the ellipse, for x less than -2, it falls from a value near 0 to -0.17 at -2. It jumps down by 0.5 to -0.67. Inside it is a straight line that falls to -1.33 at x = 2. There it jumps up by 1.5 to 0.17, and then it falls towards 0. Open circles mark the limits, and a dot in the middle between them marks the value of K phi at -2 and at 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

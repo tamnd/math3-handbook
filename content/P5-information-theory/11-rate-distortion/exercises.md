@@ -113,7 +113,7 @@ Show that some length $n$ has a plan with two numbers. The first number has at m
 ::: exercise exr:ratd-linear {level=4}
 A linear code is the set of all sums modulo 2 of $k$ words $g_1, \ldots, g_k$ of $n$ bits. We store a word by the number of the closest codeword. Let $0 < D < \frac12$, and let $V$ be the share of the words of $n$ bits in a ball with the radius $\lfloor Dn \rfloor$.
 
-1. Draw $g_1, \ldots, g_k$ at random, and fix a word $x$. Let $\mu = (2^k - 1) V$. Show that no nonzero sum lies within the distance $Dn$ of $x$ with a chance of at most $\frac1\mu$.
+1. Draw $g_1, \ldots, g_k$ at random, and fix a word $x$. Let $\mu = (2^k - 1) V$. Take the sums of at least one of the words $g_i$. Show that the chance that none of them lies within the distance $Dn$ of $x$ is at most $\frac1\mu$.
 2. Show that for each $R > 1 - h(D)$ and each $\delta > 0$ there are, for all large $n$, linear codes with $k \le nR$ and a mean share of errors of at most $D + \delta$ for fair bits.
 3. Let $Q$ be the share of the words that have no codeword within the distance $Dn$. Add one more random word $g$ to the generators. Show that the mean of the new share is $Q^2$.
 4. Show that in part 2 *every* word can have a codeword within the distance $Dn$.

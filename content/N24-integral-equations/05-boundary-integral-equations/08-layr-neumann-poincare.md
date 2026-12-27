@@ -136,7 +136,7 @@ Let $f = e^{x_1} \cos x_2$ on the ellipse with the half axes 2 and 1. The equili
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | error | 1.80 | .512 | .162 | .0532 | .0176 | .00587 | $2.4 \cdot 10^{-5}$ | $4.1 \cdot 10^{-10}$ |
 
-Each step divides the error by almost 3. This agrees with $q_\Gamma = 2 \cdot \frac16 = \frac13$. If we do not take $m(f)$ out, then the iteration $\varphi_{j+1} = 2K\varphi_j - 2f$ from $\varphi_0 = 0$ has the errors 3.70, 2.42, 2.07, 1.96, 1.92, 1.91 for $j = 1, \dots, 6$. They tend to $m(f)$ and not to 0, because the iteration goes to and fro between $\varphi + m(f)$ and $\varphi - m(f)$.
+Each step divides the error by about 3. This agrees with $q_\Gamma = 2 \cdot \frac16 = \frac13$. If we do not take $m(f)$ out, then the iteration $\varphi_{j+1} = 2K\varphi_j - 2f$ from $\varphi_0 = 0$ has the errors 3.70, 2.42, 2.07, 1.96, 1.92, 1.91 for $j = 1, \dots, 6$. They tend to $m(f)$ and not to 0, because the iteration goes to and fro between $\varphi + m(f)$ and $\varphi - m(f)$.
 :::
 
 The constant $m(f)$ has appeared in @sec:layr-neumann. For a density $\psi$ with the total charge 0 we have $m(S_0\psi) = \int_\Gamma (S_0\psi) \, \psi_0 \, ds = \int_\Gamma \psi \, (S_0\psi_0) \, ds = V \int_\Gamma \psi \, ds = 0$. So of all solutions of the inner Neumann problem $S_0\psi$ is the one with $m = 0$. This is why the program found $e^{x_1} \cos x_2 - 1.90291$ there.
