@@ -6,7 +6,7 @@ A program can integrate a smooth function over $[-1, 1]$ with five values of the
 
 This chapter starts with a positive measure on the line. If its moments are finite, the process of Gram and Schmidt gives a sequence of polynomials that are orthogonal to each other. Three facts carry the whole theory. The polynomials satisfy a recurrence with three terms. Their zeros are real, simple and interlaced. The zeros and the numbers $\lambda_n(x)$ of Christoffel are the nodes and the weights of the best rule of integration.
 
-The recurrence is a symmetric matrix with three diagonals. So the chapter is also about the way from a measure to a matrix and back. Each such matrix comes from a measure, and for bounded entries from only one. For unbounded entries two different measures can have the same moments.
+The recurrence is a symmetric matrix with three diagonals. So the chapter is also about the way from a measure to a matrix and back. Each such matrix comes from a measure with total mass 1, and for bounded entries from only one. For unbounded entries two different measures can have the same moments.
 
 The second half treats the families of Jacobi, Gegenbauer, Laguerre and Hermite. They have explicit formulas for everything: derivatives, differential equations, norms and generating functions. At the end we ask how these polynomials look for a large degree, and how a program computes their zeros.
 

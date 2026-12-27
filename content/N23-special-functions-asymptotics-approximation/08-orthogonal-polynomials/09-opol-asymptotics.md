@@ -60,7 +60,7 @@ We sum over $j < n$. The sums of the cosines stay bounded, because they are sums
 
 The asymptotic form fails for $\theta$ of the order $\frac1n$. There the zeros have distances of order $\frac1n$ from the end $\theta = 0$, and we use the variable $z = n\theta$.
 
-Let $J_\alpha$ be the [[bessel-function|Bessel function]] of @def:frob-bessel. The function $(z/2)^{-\alpha} J_\alpha(z)$ is the sum of a power series in $z^2$ without a fractional power, so it is an entire function:
+Let $J_\alpha$ be the [[bessel-function|Bessel function]] of @def:frob-bessel. It is not the Jacobi matrix $J_n$ of @sec:opol-zeros, which has no argument. The function $(z/2)^{-\alpha} J_\alpha(z)$ is the sum of a power series in $z^2$ without a fractional power, so it is an entire function:
 $$ (z/2)^{-\alpha} J_\alpha(z) = \sum_{k=0}^\infty \frac{(-1)^k}{k! \; \Gamma(\alpha + k + 1)} \Big( \frac z2 \Big)^{2k} \qquad (z \in \mathbb{C}) . $$ {#eq:opol-bessel-entire}
 
 ::: theorem thm:opol-mehler-heine (The formula of Mehler and Heine) {lean="none: Mathlib has neither Jacobi polynomials nor Bessel functions"}
@@ -173,7 +173,7 @@ It seems natural to compute the coefficients of $p_n$ and to give them to a prog
 On $[-1, 1]$ the largest coefficient of $P_{30}$ is $6.9 \cdot 10^9$, and the loss is smaller. The zeros of the rounded polynomial are real, but some of them have errors up to $6 \cdot 10^{-9}$. The nodes that our program computes from $J_{30}$ have errors below $10^{-12}$. The recurrence is the right way to store an orthogonal polynomial.
 :::
 
-For $n$ in the thousands there is a different way. The asymptotic formulas of this section give each zero with a small error, and one or two steps of Newton's method finish the work. The cost is then a constant times $n$.
+For $n$ in the thousands there is a different way. The asymptotic formulas of this section give each zero with a small error, and one or two steps of Newton's method finish the work. If asymptotic formulas also give the values of $P_n$ and $P_n'$ in these steps, the cost is a constant times $n$.
 
 ::: check chk:opol-asymptotics
 1. Which zeros $\theta$ does the main term of @eq:opol-legendre-asymptotic have, and what is their distance? Compare with @prop:opol-legendre-spacing.

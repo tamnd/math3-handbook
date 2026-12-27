@@ -29,7 +29,7 @@ The polynomial $q$ is not new. The Legendre polynomial $P_3(x) = \frac12(5x^3 - 
 
 The idea leaves many questions. If the integral has a weight, for example $\int e^{-x^2} f(x) \, dx$, or if it is a sum over infinitely many points, what replaces $P_3$? Are the zeros always real and different, and do they lie where the weight lives? Are the weights positive? How large is the error? How do we find 100 nodes without a loss of digits?
 
-There is one answer to all of them. For each positive measure with finite moments there is a sequence of polynomials $p_0, p_1, p_2, \dots$ that are orthogonal to each other. They satisfy a recurrence with three terms, and the numbers of this recurrence form a matrix. The matrix knows everything: its eigenvalues are the nodes, its eigenvectors give the weights, and it determines the measure if its entries are bounded. The classical polynomials of Legendre, Hermite, Laguerre and Jacobi are the cases in which we also have formulas for all the numbers.
+There is one answer to all of them. For each positive measure with finite moments there is a sequence of polynomials $p_0, p_1, p_2, \dots$ that are orthogonal to each other. They satisfy a recurrence with three terms, and the numbers of this recurrence form a matrix. The matrix knows everything: its eigenvalues are the nodes, its eigenvectors give the weights, and it determines the measure up to a constant factor if its entries are bounded. The classical polynomials of Legendre, Hermite, Laguerre and Jacobi are the cases in which we also have formulas for all the numbers.
 
 ::: check chk:opol-opening
 1. Which values do Simpson's rule and the rule of @eq:opol-three-point give for $\int_{-1}^1 x^4 \, dx$? Which value does the second rule give for $\int_{-1}^1 x^6 \, dx$?

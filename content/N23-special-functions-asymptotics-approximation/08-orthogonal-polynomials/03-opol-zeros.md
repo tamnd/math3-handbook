@@ -86,7 +86,7 @@ The zeros of $u$ in $(0, \pi)$ are the angles $\theta_k$. Let $N = n + \frac12$.
 Suppose that $\theta_{k+1} - \theta_k \ge \frac\pi N$. Then both zeros lie in $(0, \pi)$. The coefficient in @eq:opol-legendre-angle is larger than $N^2$ everywhere. By @thm:strm-comparison the function $u$ has a zero in the open interval $(\theta_k, \theta_k + \frac\pi N)$. This interval is contained in $(\theta_k, \theta_{k+1})$, where $u$ has no zero. This is a contradiction.
 :::
 
-For $n = 8$ the bound is $\frac{\pi}{8.5} = 0.369599$. The distances of the angles are between $0.366280$ at the ends and $0.368958$ in the middle, so the bound is almost reached. In $x$ the distances are then about $\frac{\pi}{n} \sqrt{1 - x^2}$. This is the function that we saw as the limit of $\lambda_n(x)$ in @fig:opol-christoffel, and @sec:opol-quadrature explains why.
+For $n = 8$ the bound is $\frac{\pi}{8.5} = 0.369599$. The distances of the angles are between $0.366280$ at the ends and $0.368958$ in the middle, so the bound is almost reached. In $x$ the distances are then about $\frac{\pi}{n} \sqrt{1 - x^2}$. The function $\pi \sqrt{1 - x^2}$ is also the limit of $n \, \lambda_n(x)$ in @fig:opol-christoffel, and @sec:opol-quadrature explains why.
 
 ::: check chk:opol-zeros
 1. Which number is the zero of $p_1$? Which numbers are the zeros of $p_2$ if $b_0 = b_1 = 0$?

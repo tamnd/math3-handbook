@@ -42,7 +42,7 @@ For the Legendre weight and $n = 5$ the nodes and weights are
 The weights have the sum 2. For $f(x) = e^x$ the rule gives an error of $8.2 \cdot 10^{-10}$. Two more nodes than in @sec:opol-opening made the error about 80000 times smaller.
 :::
 
-A Gauss rule belongs to a measure, and this is a chance. If an integrand has a difficult factor that is positive, we put this factor into the measure.
+A Gauss rule belongs to a measure, and we can use this. If an integrand has a difficult factor that is positive, we put this factor into the measure.
 
 ::: example ex:opol-singular (A singular factor)
 Let $I = \int_{-1}^1 \frac{\cos x}{\sqrt{1 - x^2}} \, dx = \pi J_0(1) = 2.40393943$. The integrand is not bounded near $\pm 1$. The Legendre rule with 20 nodes gives $2.3581$, so not even two digits after the point are right. Now we take the measure $\frac{dx}{\sqrt{1 - x^2}}$ and $f(x) = \cos x$. The nodes are the zeros $\cos \frac{(2k-1)\pi}{2n}$ of $T_n$, and all weights are $\frac\pi n$ (@exr:opol-chebyshev-weights). For $n = 3$ the rule gives

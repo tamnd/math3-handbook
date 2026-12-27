@@ -65,7 +65,7 @@ where we use @eq:opol-gauss-shift below with $A = 1$ and $B = r$. By @eq:opol-ge
 
 We used the Gaussian integral
 $$ \int_{-\infty}^\infty e^{-A t^2 + 2iBt} \, dt = \sqrt{\frac\pi A} \; e^{-B^2/A} \qquad (\operatorname{Re} A > 0, \; B \in \mathbb{C}) $$ {#eq:opol-gauss-shift}
-with the principal root. For $A > 0$ and real $B$ it is @thm:ftr-gaussian. Both sides are holomorphic in $A$ and in $B$, so it holds in general by the [[identity-theorem|identity theorem]].
+with the principal root. For $A > 0$ and real $B$ it is @thm:ftr-gaussian. The right side is holomorphic in $A$ and in $B$, and by @lem:gmfn-parameter, used on both half-lines, the left side is too. So the formula holds in general by the [[identity-theorem|identity theorem]].
 
 ::: theorem thm:opol-mehler (Mehler's formula) {lean="none: Mathlib has no Mehler kernel"}
 Let $r$ be complex with $|r| < 1$. For all complex $x$ and $y$

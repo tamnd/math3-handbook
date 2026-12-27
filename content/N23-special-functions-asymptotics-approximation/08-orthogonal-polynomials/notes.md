@@ -10,7 +10,7 @@ The names of the classical polynomials are older than their common theory. Pafnu
 
 The algorithm behind @prop:opol-golub-welsch was published by Gene Golub and John Welsch in 1969 [@golubwelsch1969].
 
-Two results of this century show that the subject is alive. In 2009 Doron Lubinsky compared the kernels $K_n$ of different measures on $[-1, 1]$ [@lubinsky2009]. Near a point where the density is positive and continuous, the kernel of a large class of measures has the same limit as the kernel of the Legendre weight. In 2011 Percy Deift, Alexander Its and Igor Krasovsky found the asymptotics of the determinants of moments for weights with singular points [@deiftitskrasovsky2011]. They work with orthogonal polynomials on the unit circle.
+Two results of this century use these tools. In 2009 Doron Lubinsky compared the kernels $K_n$ of different measures on $[-1, 1]$ [@lubinsky2009]. Near a point where the density is positive and continuous, the kernel of a large class of measures, rescaled to the distance of the zeros, has the same limit as for the Legendre weight. In 2011 Percy Deift, Alexander Its and Igor Krasovsky found the asymptotics of the determinants of moments for weights with singular points [@deiftitskrasovsky2011]. They work with orthogonal polynomials on the unit circle.
 
 ## Where it goes
 
@@ -18,7 +18,7 @@ Chapter 9 expands a plane wave in Legendre polynomials, and the coefficients are
 
 The Jacobi matrix is a discrete version of a differential operator of order two. If we take the infinite matrix with all rows as an operator, the measure is its spectral measure. The moment problem is then determinate if and only if this operator has only one self-adjoint extension. Barry Simon's paper treats the whole problem in this way [@simon1998].
 
-Random matrices are a second place where the kernel $K_n$ appears. Take a Hermitian $n \times n$ matrix whose entries are independent complex Gaussian numbers with suitable variances. The density of its eigenvalues contains the square of a Vandermonde determinant. So the kernel $K_n$ of the Hermite weight gives all correlations of the eigenvalues, and the formula of Christoffel and Darboux gives their limit for large $n$.
+Random matrices are a second place where the kernel $K_n$ appears. Take a Hermitian $n \times n$ matrix whose entries on and above the diagonal are independent Gaussian numbers with suitable variances, real on the diagonal and complex above it. The density of its eigenvalues contains the square of a Vandermonde determinant. So the kernel $K_n$ of the Hermite weight gives all correlations of the eigenvalues, and the formula of Christoffel and Darboux gives their limit for large $n$.
 
 Two chapters of this handbook met these polynomials with other tools. N8 uses the Hermite functions as eigenfunctions of the Fourier transform, and N4 finds the Legendre polynomials from a differential equation.
 

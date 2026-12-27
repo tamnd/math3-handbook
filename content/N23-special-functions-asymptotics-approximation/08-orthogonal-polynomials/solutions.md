@@ -251,7 +251,7 @@ Here $S = 1.822831162$ and $T = 0.598291302$. The nodes are 0 and $\pm\sqrt{(S \
 | $\pm 1.180457958$ | $0.070761105$ |
 
 The sum of the weights is $1.812804954 = \frac12 \Gamma(\frac14)$. The function `Gauss` of @sec:opol-asymptotics gives the same numbers.
-3. The first values are good. But the computed $a_{25}^2$ is $1.4451$ in place of $1.4435$, and $a_{30}^2$ is $0.514$ in place of $1.581$. The next value is $12.2$. The formula multiplies a small error by a factor near $3$ to $4$ in each step. The true sequence grows slowly like $\sqrt{n/12}$. For a large $n$ one solves the equations for $a_1^2, \dots, a_N^2$ together, with $\sqrt{(N+1)/12}$ in place of the unknown $a_{N+1}^2$.
+3. The first values are good. But the computed $a_{25}^2$ is $1.4451$ in place of $1.4435$, and $a_{30}^2$ is about $0.51$ in place of $1.581$. The next value is $12.2$. The formula multiplies a small error by a factor near $3$ to $4$ in each step. The true sequence grows slowly like $\sqrt{n/12}$. For a large $n$ one solves the equations for $a_1^2, \dots, a_N^2$ together, with $\sqrt{(N+1)/12}$ in place of the unknown $a_{N+1}^2$.
 :::
 
 ::: solution exr:opol-lean

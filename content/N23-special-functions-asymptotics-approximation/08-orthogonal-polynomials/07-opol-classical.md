@@ -26,7 +26,7 @@ The definition makes sense. By @thm:opol-recurrence the polynomial is a multiple
 @fig:opol-families shows one polynomial of each family with its weight. The zeros lie where the weight lives.
 
 ::: figure fig:opol-families {fig=n23-opol-families width=1}
-(a) $P_5$ with the weight 1 on $[-1, 1]$. (b) $L_5 = L_5^{(0)}$ with the weight $e^{-x}$. The part of the curve above 4 is cut off. (c) $H_5$ divided by 100, with the weight $e^{-x^2}$. The weights are dashed. The dots are the zeros.
+(a) $P_5$ with the weight 1 on $[-1, 1]$. (b) $L_5 = L_5^{(0)}$ with the weight $e^{-x}$. The parts of the curve above 4 and below $-4$ are cut off. (c) $H_5$ divided by 100, with the weight $e^{-x^2}$. The weights are dashed. The dots are the zeros.
 :::
 
 The families contain many old friends.
@@ -128,7 +128,7 @@ The norms and the first coefficients give the numbers of the recurrence.
 
 For the general Jacobi weight, with $s = \alpha + \beta$,
 $$ a_n^2 = \frac{4n (n + \alpha)(n + \beta)(n + s)}{(2n + s)^2 (2n + s + 1)(2n + s - 1)} , \qquad b_n = \frac{\beta^2 - \alpha^2}{(2n + s)(2n + s + 2)} . $$ {#eq:opol-jacobi-ab}
-If a factor appears above and below, we cancel it before we put in numbers. This matters for $a_1$ with $s = -1$ and for $b_0$ with $s = 0$.
+If a factor appears above and below, we cancel it before we put in numbers. This matters for $a_1$ with $s = -1$ and for $b_0$ with $s = 0$. In the table it matters for $a_1$ with $\lambda = 0$.
 
 To see this, let $h_n = \int y^2 \, w \, dx$. Then $\kappa_n = |k_n| / \sqrt{h_n}$, and $a_n = \kappa_{n-1}/\kappa_n$. For the Laguerre weight $\kappa_n^2 = \frac{1}{n! \, \Gamma(n + \alpha + 1)}$, so $a_n^2 = n(n + \alpha)$. The other quotients are computed in the same way, and the row for $(1 - x^2)^{\lambda - 1/2}$ is the case $\alpha = \beta = \lambda - \frac12$. For $b_n$ let $x^n + d_n x^{n-1} + \cdots$ be the polynomial $\pi_n = p_n/\kappa_n$. The coefficients of $x^n$ in @eq:opol-monic give $b_n = d_n - d_{n+1}$. By @eq:opol-laguerre-sum $d_n = -n(n + \alpha)$ for the Laguerre weight. By @eq:opol-hypergeometric
 $$ d_n = \frac{n (\alpha - \beta)}{2n + \alpha + \beta} $$ {#eq:opol-jacobi-second}
