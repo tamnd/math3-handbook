@@ -20,7 +20,7 @@ A small trick stops the search. We allow one more rule in the infinite calculus,
 
 For a formula $C$ that is a conjunction or begins with $\forall$ let $C_k$ be its part number $k$: if $C = C_0 \wedge C_1$, then $k$ is 0 or 1, and if $C = \forall x \, B(x)$, then $C_k = B(k)$. Then $\neg C$ is a disjunction or a formula with $\exists$, and $\neg C_k$ are its parts.
 
-::: definition def:gent-names (Names)
+::: definition def:gent-names (Names) {lean="none: the program in examples/F13/omegaproofs has the names as a Go type, and there is no version in Lean yet"}
 A *name* is a finite expression $h$. It has a last sequent $\operatorname{End}(h)$, a code $o(h)$ and a number $c(h)$ that bounds its cut rank. It has a last rule $\operatorname{rule}(h)$ with its main formula or cut formula, and parts $h[n]$ for the premises of this rule. The *basic names* are in this table.
 
 | Name | Last sequent | $o(h)$ | Last rule and parts |
