@@ -18,7 +18,7 @@ Apply @lem:hsev-termwise again and again. The series of $\partial^\nu f$ on $P(a
 Let $K \subset P(a, r)$ be compact. The maximum of $\lvert z_j - a_j \rvert$ on $K$ is smaller than $r_j$, so $K \subset \overline{P}(a, s)$ for some $s < r$. The series converges absolutely at $a + s$, and $\sup_K \lvert c_\nu (z - a)^\nu \rvert \le \lvert c_\nu \rvert s^\nu$.
 :::
 
-So the series converges at least in every polydisc with center $a$ that fits into $\Omega$. It can converge in more points, as the next example shows.
+So the series converges at least in every polydisc with center $a$ that fits into $\Omega$. It can converge in more points.
 
 ::: example ex:hsev-series (A series and all its points)
 For $f(z, w) = \frac{1}{3 - z - w}$ and $\lvert z \rvert + \lvert w \rvert < 3$ the geometric series and the binomial formula give
@@ -53,7 +53,7 @@ Let $\lvert f \rvert \le M$. For $\nu \ne 0$ and radii all equal to $R$, @eq:hse
 
 ## Mean values
 
-For one variable, the value at the center of a disc is the mean over the disc. For $n$ variables this holds for balls and for polydiscs.
+The value at the center is the mean over the ball or the polydisc.
 
 ::: proposition prop:hsev-mean (Mean values) {lean="none: not in Mathlib for several complex variables"}
 Let $E \subset \mathbb{C}^n$ be the polydisc $P(a, r)$ or the ball $B(a, r)$, and let $f \in \mathcal{O}(E)$.

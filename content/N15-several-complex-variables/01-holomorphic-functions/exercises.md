@@ -74,7 +74,7 @@ Show that each automorphism of $\Delta^n$ has the form $z \mapsto (g_1(z_{\sigma
 :::
 
 ::: exercise exr:hsev-shears {level=4 source=forstnerickutzschebauch2022}
-Let $G$ be the group of all automorphisms $F$ of $\mathbb{C}^2$ with $F(0) = 0$ and $F'(0) = I$. By @thm:hsev-cartan such a group is trivial for a bounded domain. Here it is so large that finitely many parameters do not describe it.
+Let $G$ be the group of all automorphisms $F$ of $\mathbb{C}^2$ with $F(0) = 0$ and $F'(0) = I$. For a bounded domain this group is trivial by @thm:hsev-cartan.
 
 1. For $h \in \mathcal{O}(\mathbb{C})$ with $h(0) = h'(0) = 0$ let $S_h(z, w) = (z, w + h(z))$. Show that $h \mapsto S_h$ is an injective homomorphism into $G$. So $G$ contains a copy of the additive group $\mathbb{C}^N$ for each $N$.
 2. Show that $G$ is not abelian.
@@ -83,10 +83,23 @@ Let $G$ be the group of all automorphisms $F$ of $\mathbb{C}^2$ with $F(0) = 0$ 
 :::
 
 ::: exercise exr:hsev-lean {level=2 lean=true}
-A step to the identity theorem in Lean. Prove that a function of two variables that is differentiable near a point is analytic on a slice, and that an analytic function on a polydisc that is 0 near the origin is 0.
+Prove the identity theorem on a bidisc in Lean: a function of two variables that is complex differentiable on the bidisc and 0 near the origin is 0. Use the first theorem below for slices.
 
 ```lean
-LEANPLACE
+import Mathlib.Analysis.Complex.CauchyIntegral
+
+open Metric Topology
+
+theorem eq_zero_on_disc {g : ℂ → ℂ} {r : ℝ}
+    (hg : DifferentiableOn ℂ g (ball 0 r)) (h0 : ∀ᶠ z in 𝓝 0, g z = 0) :
+    ∀ z ∈ ball (0 : ℂ) r, g z = 0 := by
+  sorry
+
+theorem eq_zero_on_bidisc {f : ℂ × ℂ → ℂ} {r s : ℝ}
+    (hf : DifferentiableOn ℂ f (ball 0 r ×ˢ ball 0 s))
+    (h0 : ∀ᶠ p in 𝓝 ((0 : ℂ), (0 : ℂ)), f p = 0) :
+    ∀ p ∈ ball (0 : ℂ) r ×ˢ ball (0 : ℂ) s, f p = 0 := by
+  sorry
 ```
 :::
 

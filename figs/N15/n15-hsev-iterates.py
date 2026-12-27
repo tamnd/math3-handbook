@@ -22,9 +22,9 @@ for m in range(1, 7):
     assert np.allclose(P.coef[:3], [0, 1, m])
 
 TOP = 1.0
-ALT = ("A square with x from 0 to 0.6 across and values from 0 to 1 upward. A dashed diagonal line starts at 0. Four "
+ALT = ("A chart with x from 0 to 0.6 across and values from 0 to 1 upward. A dashed diagonal line starts at 0. Four "
        "curves with the labels m = 1, 2, 4 and 8 start at 0 with the direction of the diagonal and bend upward, the "
-       "curve for m = 8 most. The curves for m = 2, 4 and 8 leave the picture at the height 1.")
+       "curve for m = 8 most. Each curve ends at the height 1, the curve for m = 8 first.")
 
 
 @figure("n15-hsev-iterates", size=(WIDE, 2.7), alt=ALT, aspect="auto")

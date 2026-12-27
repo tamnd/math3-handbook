@@ -89,7 +89,7 @@ Here is the first difference. For $n = 1$ the zeros of a function $f \ne 0$ on a
 ::: example ex:hsev-zero (The zeros of zw)
 The zero set of $f(z, w) = zw$ is the union of the two complex lines $z = 0$ and $w = 0$. @fig:hsev-zero shows its real points.
 
-So $f$ vanishes on a set with many limit points and is not 0. The identity theorem of N5, @thm:cif-identity, asks for one limit point. In $\mathbb{C}^n$ this is not enough: $f(z, w) = z$ is 0 on a whole complex line. @thm:hsev-identity needs an open set, or all derivatives at one point.
+So $f$ vanishes on a set with many limit points and is not 0. The identity theorem of N5, @thm:cif-identity, asks for one limit point, and in $\mathbb{C}^n$ this is not enough. @thm:hsev-identity needs an open set, or all derivatives at one point.
 :::
 
 ::: figure fig:hsev-zero {fig=n15-hsev-zero width=0.55}

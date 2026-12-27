@@ -39,8 +39,6 @@ For each $\zeta_1$ on this circle, $z_2 \mapsto f(\zeta_1, z_2, z_3, \ldots, z_n
 
 The limit is needed. If $\zeta_2$ lies on its circle and $z_1$ inside its disc, then $(\zeta_1, \zeta_2)$ is a point of the boundary. Nothing in the assumption says that $f$ is holomorphic in $z_1$ there.
 
-The formula uses only the values on the torus. For $n = 2$ the boundary of the bidisc has dimension 3, and a surface in it of dimension 2 determines $f$ inside.
-
 ## Four ways to say it
 
 We need one fact on series. A power series $\sum_\nu c_\nu (z - a)^\nu$ is a sum over all multi-indices, and we always ask for absolute convergence.

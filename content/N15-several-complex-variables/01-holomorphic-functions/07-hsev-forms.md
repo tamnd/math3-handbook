@@ -56,7 +56,7 @@ Let $f = \bar z \, d\bar z + \bar w \, d\bar w$. It is $\bar\partial$-closed, an
 
 Let $f = \bar z \, d\bar w$. Then $\bar\partial f = d\bar z \wedge d\bar w \ne 0$. We show that no open set $\Omega$ that is not empty has a solution, even of class $C^1$. Take a point $(a, b) \in \Omega$ and $\rho > 0$ such that $(z, w) \in \Omega$ for $\lvert z - a \rvert \le \rho$ and $\lvert w - b \rvert < \rho$. Suppose that $\bar\partial_1 u = 0$ and $\bar\partial_2 u = \bar z$. Then $u$ is holomorphic in $z$, and
 $$ I(w) = \int_{\lvert z - a \rvert = \rho} u(z, w) \, dz = 0 \qquad \text{for } \lvert w - b \rvert < \rho $$
-by @thm:cint-cauchy-disc. Since $u$ is of class $C^1$, we may differentiate under the integral. This gives
+by @thm:cint-cauchy-disc. Since $u$ is of class $C^1$, we may differentiate under the integral, by @thm:mct-parameter-derivative. This gives
 $$ 0 = \bar\partial I(w) = \int_{\lvert z - a \rvert = \rho} \bar z \, dz = 2\pi i \rho^2 . $$
 This is false, so there is no solution.
 :::

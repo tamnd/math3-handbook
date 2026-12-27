@@ -32,12 +32,12 @@ After this chapter you can:
 
 N5 gives the theory for one variable:
 
-- the derivative: @def:hol-complex-differentiable, @prop:hol-rules, @def:hol-wirtinger, @thm:hol-cauchy-riemann;
-- the formula of Cauchy: @thm:cif-integral-formula, @prop:cif-mean-value, @def:cif-locally-uniform, @thm:cif-weierstrass, @prop:cif-trapezoid-error;
+- the derivative: @def:hol-complex-differentiable, @prop:hol-rules, @def:hol-wirtinger;
+- the theorems of Cauchy: @thm:cint-cauchy-disc, @thm:cif-integral-formula, @prop:cif-mean-value, @def:cif-locally-uniform, @thm:cif-weierstrass, @prop:cif-trapezoid-error;
 - zeros and values: @thm:cif-identity, @thm:cif-maximum-modulus, @thm:argp-hurwitz, @thm:argp-open-mapping;
-- maps: @thm:conf-schwarz-lemma, @thm:conf-disc-automorphisms, @prop:argp-univalent-derivative, @def:rmt-exhaustion.
+- maps: @thm:conf-schwarz-lemma, @thm:conf-disc-automorphisms, @prop:argp-univalent-derivative.
 
-From N2 we use @thm:c1-implies-differentiable, @thm:chain-rule-rn, @thm:inverse-function, @thm:volume-ball and forms on open sets with @prop:df-wedge-rules, @prop:df-d-product, @thm:d-squared-zero, @thm:pullback-commutes-d. From N3 we use @thm:mcont-heine-cantor, @prop:nsp-derivative-limit, @thm:asc-arzela-ascoli, @cor:mcont-nearest-point. From N6 we use @thm:fub-tonelli, @thm:fub-fubini, @thm:cvar-linear, @thm:cvar-change-of-variables, @thm:cvar-polar, @thm:lsp-holder and @thm:mct-parameter-derivative.
+From N2 we use @def:multi-index, @thm:c1-implies-differentiable, @thm:chain-rule-rn, @thm:inverse-function, @thm:volume-ball and forms on open sets with @prop:df-wedge-rules, @prop:df-d-product, @thm:d-squared-zero, @thm:pullback-commutes-d. From N3 we use @thm:mcont-heine-cantor, @prop:nsp-derivative-limit, @thm:asc-arzela-ascoli, @cor:mcont-nearest-point. From N6 we use @thm:fub-tonelli, @thm:fub-fubini, @prop:cvar-rotation, @thm:cvar-change-of-variables, @thm:cvar-polar, @thm:lsp-holder and @thm:mct-parameter-derivative.
 
 One section needs the Fréchet spaces of N7, @def:lcvx-frechet. Submanifolds of $\mathbb{R}^m$ come from G4, @def:sie-slice-chart. From A2 we use @lem:inv-block-det, @thm:cip-cauchy-schwarz and @thm:cip-unitary-equivalent.
 

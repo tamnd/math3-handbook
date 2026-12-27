@@ -12,7 +12,7 @@ Let us look for a function of the complex variables $z$ and $w$ with the same fa
 
 The second attempt keeps the letters: $g_2(z, w) = \frac{zw}{z^2 + w^2}$. For fixed $w \ne 0$ this is holomorphic in $z$ except at two points. The denominator is 0 at $z = iw$ and at $z = -iw$, and there $g_2$ has poles. No choice of values at these points repairs them.
 
-So the attempt fails at the points where the denominator is 0. Real numbers do not see these points, because $x^2 + y^2 = 0$ holds only at the origin. For complex numbers $z^2 + w^2 = 0$ holds on two whole lines.
+Real numbers do not see these points, because $x^2 + y^2 = 0$ holds only at the origin. For complex numbers $z^2 + w^2 = 0$ holds on two whole lines.
 
 ## Why bounded functions are safe
 

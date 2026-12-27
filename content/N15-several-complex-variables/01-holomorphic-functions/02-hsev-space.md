@@ -6,7 +6,7 @@ A point of $\mathbb{C}^n$ is $z = (z_1, \ldots, z_n)$ with $z_j = x_j + i y_j$. 
 
 We use the inner product $\langle z, w \rangle = \sum_j z_j \bar w_j$, which is linear in $z$. A2 puts the conjugate at the other vector, and its theorems hold here with the two places exchanged. There are two norms:
 $$ \lvert z \rvert = \langle z, z \rangle^{1/2} = \Bigl( \sum_j \lvert z_j \rvert^2 \Bigr)^{1/2} , \qquad \lvert z \rvert_\infty = \max_j \lvert z_j \rvert , \qquad \lvert z \rvert_\infty \le \lvert z \rvert \le \sqrt n \, \lvert z \rvert_\infty . $$ {#eq:hsev-norms}
-So both give the same open sets, but their balls are different sets.
+So both give the same open sets.
 
 ## Balls and polydiscs
 
