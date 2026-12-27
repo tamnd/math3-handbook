@@ -1319,6 +1319,8 @@ symbols:
       - scope: P5/06-universal-coding
         meaning: 'the product of the chances for $a$ zeros and $b$ ones'
         concept: krichevsky-trofimov-estimator
+      - scope: P7/10-contiguity
+        meaning: 'the kernel of a randomized rule for one observation x of the limit experiment, as \kappa(x, \cdot)'
   - latex: 'A^{+}'
     meaning: the pseudoinverse of a matrix
     concept: pseudoinverse
@@ -2339,6 +2341,8 @@ symbols:
         meaning: 'the diagonal morphism of an S-scheme X to the fibre product of X with X over S'
       - scope: G12/05-haar-measure
         meaning: 'the modular function Delta_G of a Lie group G, mu_G(Ag) = Delta_G(g) mu_G(A)'
+      - scope: P7/10-contiguity
+        meaning: 'the score of a sample divided by \sqrt n, as \Delta_n'
   - latex: '. \sim .'
     meaning: two elements are equivalent under an equivalence relation
     concept: equivalence-relation
@@ -16035,6 +16039,9 @@ symbols:
     meaning: the matrix of a difference scheme with the step h, as L_h
     concept: nondivergence-form-operator
     volume: N11
+    local:
+      - scope: P7/10-contiguity
+        meaning: 'the limit law of a statistic under the local alternative h, as L_h'
   # N13 Harmonic Analysis, Chapter 3
   - latex: 'N_p'
     meaning: the norm of the Hilbert transform on the space with exponent p
