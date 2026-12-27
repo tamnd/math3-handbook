@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-layr-corner.py in Vietnamese.
+alt:
+  n24-layr-corner: "Bên trái: một hình vuông có đỉnh 0 ở phía dưới bên trái. Một chấm x nằm trên cạnh dưới, gần đỉnh này. Một đoạn thẳng đi từ x đến đầu trên của cạnh trái, và góc giữa đoạn thẳng này và cạnh dưới được đánh dấu. Một chấm y nằm trên cạnh trái. Bên phải: ba đường cong đi xuống theo v từ 0 đến 1. Với u = 0.4, đường cong bắt đầu ở 0.4 và giảm chậm. Với u = 0.2, đường cong bắt đầu ở 0.8. Với u = 0.1, đường cong bắt đầu ở 1.6 và giảm nhanh."

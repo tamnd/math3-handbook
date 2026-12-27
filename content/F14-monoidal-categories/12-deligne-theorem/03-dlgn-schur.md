@@ -53,7 +53,7 @@ Let $K$ have characteristic 0. Let $\mathcal{C}$ be a compact closed category th
 $$ \dim S_\lambda(X) = \prod_{(i, j) \in \lambda} \frac{t + c(i, j)}{h(i, j)} . $$ {#eq:dlgn-dimension}
 :::
 
-*Plan of the proof.* The dimension is the trace of an idempotent, and @prop:dlgn-cycles computes it in the group algebra. There it is the scalar by which $\sum_w t^{\operatorname{cyc}(w)} w$ acts on $S^\lambda$. By @lem:dlgn-product this element is a product of the $t + J_i$. We find the scalar one box at a time, by restriction from $S_n$ to $S_{n - 1}$.
+*Plan of the proof.* The dimension is the trace of an idempotent, and @prop:dlgn-cycles computes it in the group algebra. There it is $f^\lambda / n!$ times the scalar by which $\sum_w t^{\operatorname{cyc}(w)} w$ acts on $S^\lambda$. By @lem:dlgn-product this element is a product of the $t + J_i$. We find the scalar one box at a time, by restriction from $S_n$ to $S_{n - 1}$.
 
 ::: lemma lem:dlgn-contents (Transpositions and contents)
 Let $\lambda \vdash n$ with $n \geq 1$, and let $T_n$ be the sum of all transpositions of $S_n$. It acts on $S^\lambda$ as the scalar $\sum_{(i, j) \in \lambda} c(i, j)$. If $S^\mu$ is a summand of the restriction of $S^\lambda$ to $S_{n - 1}$, then $J_n$ acts on it as the content of the box of $\lambda$ that is not in $\mu$.
@@ -77,7 +77,7 @@ So $c_\lambda$ is the number of pairs in one row minus the number of pairs in on
 $$ \dim S_\lambda(X) = \sum_w e(w) \, t^{\operatorname{cyc}(w)} . $$
 Since $\operatorname{cyc}(w^{-1}) = \operatorname{cyc}(w)$, this sum is the coefficient of $1 \in S_n$ in the product $e_\lambda z$.
 
-*Step 2: the coefficient of 1.* For $w \neq 1$ the multiplication by $w$ on $K[S_n]$ has no fixed basis element. So for each $a \in K[S_n]$ the trace of the multiplication by $a$ on $K[S_n]$ is $n!$ times the coefficient of 1. By @eq:dlgn-group-algebra $K[S_n]$ is the sum of $f^\mu$ copies of each $S^\mu$. The element $e_\lambda z$ acts as $0$ on $S^\mu$ for $\mu \neq \lambda$. Let $z$ act on $S^\lambda$ as the scalar $z_\lambda$. Then $e_\lambda z$ acts on $S^\lambda$ as $z_\lambda E_{11}$, with the trace $z_\lambda$. So
+*Step 2: the coefficient of 1.* For $w \neq 1$ the multiplication by $w$ on $K[S_n]$ has no fixed basis element. So for each $a \in K[S_n]$ the trace of the multiplication by $a$ on $K[S_n]$ is $n!$ times the coefficient of 1. By @eq:dlgn-group-algebra $K[S_n]$ is the sum of $f^\mu$ copies of each $S^\mu$. The element $e_\lambda z$ acts as $0$ on $S^\mu$ for $\mu \neq \lambda$. Let $z$ act on $S^\lambda$ as the scalar $z_\lambda$. Then $e_\lambda z$ acts on $S^\lambda$ as $z_\lambda E^\lambda_{11}$, with the trace $z_\lambda$. So
 $$ \dim S_\lambda(X) = \frac{f^\lambda}{n!} \, z_\lambda = \frac{z_\lambda}{\prod_{(i, j) \in \lambda} h(i, j)} , $$
 by the hook length formula (@thm:ytab-hook-length).
 

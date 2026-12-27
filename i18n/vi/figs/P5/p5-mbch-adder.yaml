@@ -1,0 +1,10 @@
+# The labels of figs/P5/p5-mbch-adder.py in Vietnamese.
+'sender 1': 'bên gửi 1'
+'sender 2': 'bên gửi 2'
+'receiver': 'bên nhận'
+'sum': 'tổng'
+'bits': 'bit'
+'chance': 'xác suất'
+'01 or 10': '01 hoặc 10'
+alt:
+  p5-mbch-adder: "Hai hộp ở bên trái, bên gửi 1 ở trên bên gửi 2. Hai mũi tên đi ra từ hai hộp, mang các bit X1 và X2, gặp nhau trong một hình tròn có dấu cộng. Một mũi tên mang tổng Y đi từ hình tròn đến hộp của bên nhận. Một bảng ở bên phải có tổng 0 với cặp 00 và xác suất 1/4, tổng 1 với các cặp 01 và 10 và xác suất 1/2, và tổng 2 với cặp 11 và xác suất 1/4. Hàng của tổng 1 được tô màu."

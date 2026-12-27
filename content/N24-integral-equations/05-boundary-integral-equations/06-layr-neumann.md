@@ -6,7 +6,7 @@ In the Neumann problem the flow through the edge is given: find $u$, harmonic in
 
 A single layer potential fits this problem, since its normal derivative is known. By @eq:layr-single-jump $u = S_0\psi$ is a solution if
 $$ \big( K' + \tfrac12 \big) \psi = g . $$ {#eq:layr-neumann}
-Now the equation with $g = 0$ has a solution that is not 0. Indeed $(K + \frac12) 1 = 0$ by Gauss's lemma, and $K$ and $K'$ have null spaces of the same dimension.
+Now the equation with $g = 0$ has a solution that is not 0. Indeed $(K + \frac12) 1 = 0$ by Gauss's lemma, and $K + \frac12$ and $K' + \frac12$ have null spaces of the same dimension.
 
 ::: theorem thm:layr-neumann (The Neumann problem) {lean="none: the library has no layer potentials and no integral equations on a curve"}
 1. The solutions $\varphi \in C(\Gamma)$ of $(K + \frac12)\varphi = 0$ are the constants. The solutions $\psi \in C(\Gamma)$ of $(K' + \frac12)\psi = 0$ are the multiples of one function $\psi_0$ with $\int_\Gamma \psi_0 \, ds = 1$.
