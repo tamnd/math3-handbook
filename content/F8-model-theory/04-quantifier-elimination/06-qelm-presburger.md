@@ -14,11 +14,13 @@ $$ \bigvee_{r = 1}^{6} \bigl( 3a + r < 2b \; \wedge \; 6 \text{ divides } 3a + r
 The quantifier is gone, but the result uses divisibility by $6$.
 :::
 
+@fig:qelm-divisibility compares four cases.
+
 ::: figure fig:qelm-divisibility {fig=f8-qelm-divisibility width=0.95}
 The line of the numbers $6x$ for four choices of $a$ and $b$. The thick segment is the open interval from $3a$ to $2b$, and the marks are the multiples of $6$. In the second and the third row the interval contains a multiple of $6$. In the first row it contains rational numbers but no multiple of $6$, and in the last row it is empty.
 :::
 
-@fig:qelm-divisibility compares four cases. The example suggests that we add divisibility by fixed numbers to the language. Without it the elimination is not possible (@exr:qelm-even).
+The example suggests that we add divisibility by fixed numbers to the language. Without it the elimination is not possible (@exr:qelm-even).
 
 ## Language and axioms
 
@@ -92,11 +94,13 @@ A set $X \subseteq \mathbb{Z}$ is definable in $\mathbb{Z}$ with parameters, in 
 Let $\theta(x)$ be a quantifier-free formula with parameters that defines $X$. An atomic formula without divisibility has a constant truth value on $x > N$ and on $x < -N$ for some $N$. An atomic formula $D_m(kx + b)$ has the period $m$. Take a common $N$, and let $p$ be the product of all $m$. Conversely, a set with this property is the union of a finite set, of finitely many sets $\{x > N : x \equiv r \pmod p\}$, and of finitely many sets $\{x < -N : x \equiv r \pmod p\}$. Each of them is definable.
 :::
 
+@fig:qelm-periodic shows such a set.
+
 ::: figure fig:qelm-periodic {fig=f8-qelm-periodic width=0.95}
 The set of the integers $x$ with $(x < -3 \wedge D_3(x)) \vee x = -2 \vee x = 1 \vee x = 2 \vee (5 < x \wedge \neg D_2(x))$, drawn from $-18$ to $18$. It has the period $6$ on both sides, with different patterns, and no pattern in the middle. The picture shows a part of the infinite line.
 :::
 
-@fig:qelm-periodic shows such a set. The squares are not definable, since their distances grow.
+The squares are not definable, since their distances grow.
 
 ::: example ex:qelm-integers-without-names (Model complete without elimination)
 Drop the predicates $D_n$ and take the theory $T$ of $(\mathbb{Z}, +, <, 0, 1)$. The formula $D_n(x)$ is equivalent to $\exists y \, (x = ny)$. By axiom 3 its negation is equivalent to $\exists y \, (x = ny + 1 \vee \dots \vee x = ny + (n - 1))$. Both are existential. The theory $T_{\mathbb{Z}}$ eliminates quantifiers, so it is model complete, and $T$ is model complete by @prop:qelm-drop-names. But $T$ does not eliminate quantifiers, since the even numbers have no quantifier-free definition (@exr:qelm-even).

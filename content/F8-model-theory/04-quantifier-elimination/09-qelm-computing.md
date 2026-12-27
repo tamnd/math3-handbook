@@ -28,11 +28,13 @@ Input: a variable $x$ and a quantifier-free formula $\varphi$ of $\mathcal{L}_{\
 
 The result is correct: steps 1 and 2 give an equivalent formula by the proof of @thm:qelm-presburger, and steps 3 to 5 are @lem:qelm-test-points. The formula need not be a disjunction of conjunctions, since the lemma allows each formula that is built with $\wedge$ and $\vee$. This saves a step that can make a formula much longer.
 
+In @fig:qelm-cooper eight test points stand for infinitely many integers.
+
 ::: figure fig:qelm-cooper {fig=f8-qelm-cooper width=0.95}
 The test points for $\bigl( (2 < x \wedge x < 6) \vee 9 < x \bigr) \wedge D_4(x)$. Here $\Delta = 4$ and $B = \{2, 9\}$. The formula allows the $x$ in the thick segments that are multiples of $4$. The algorithm tests the four integers after $2$ and the four after $9$, and it finds $4$ and $12$. The picture leaves out the four tests of $\varphi_{-\infty}$, which is $\bot$ here. The right segment goes on without end.
 :::
 
-In @fig:qelm-cooper eight test points stand for infinitely many integers. In the package `presburger` a formula has only the atomic parts $0 < s$ and $D_m(s)$ and the negation of the second. The function `Normal` does step 2, `Points` finds $\Delta$ and $B$, and `Far` makes $\varphi_{-\infty}$. The rest is short.
+In the package `presburger` a formula has only the atomic parts $0 < s$ and $D_m(s)$ and the negation of the second. The function `Normal` does step 2, `Points` finds $\Delta$ and $B$, and `Far` makes $\varphi_{-\infty}$. The rest is short.
 
 ```go file=examples/F8/presburger/qelm_cooper.go region=cooper
 f = Normal(x, f)
@@ -58,7 +60,7 @@ One quantifier needs $\Delta \cdot (1 + \lvert B \rvert)$ copies of the formula,
 There is a constant $c > 0$ with the following property. For each algorithm that decides which sentences are true in $(\mathbb{N}, +)$ there is an $n_0$ such that for each $n > n_0$ there is a sentence of length $n$ for which the algorithm needs more than $2^{2^{cn}}$ steps.
 :::
 
-The proof is in [@fischerrabin1974], and no proof of this book uses the theorem. Such an algorithm exists by @cor:qelm-pr-complete. The authors remark that the bound also holds for nondeterministic algorithms. For $(\mathbb{R}, +)$ they prove a bound $2^{cn}$. So a theory can be decidable and still be out of reach for long sentences. For the sentences with $+$ and $\cdot$ that are true in $\mathbb{N}$ there is no algorithm at all (@cor:inc-church).
+The proof is in [@fischer1974], and no proof of this book uses the theorem. Such an algorithm exists by @cor:qelm-pr-complete. The authors remark that the bound also holds for nondeterministic algorithms. For $(\mathbb{R}, +)$ they prove a bound $2^{cn}$. So a theory can be decidable and still be out of reach for long sentences. For the sentences with $+$ and $\cdot$ that are true in $\mathbb{N}$ there is no algorithm at all (@cor:inc-church).
 
 ::: check chk:qelm-computing
 

@@ -71,11 +71,13 @@ with $\mathfrak{N}_0 = \mathfrak{N}$, $\mathfrak{M}_i \preccurlyeq \mathfrak{M}_
 Let $\mathfrak{K}$ be the union of the chain. It is the union of the elementary chain of the $\mathfrak{M}_i$ and also of the elementary chain of the $\mathfrak{N}_i$. By @thm:mstr-elementary-chain, $\mathfrak{M} \preccurlyeq \mathfrak{K}$ and $\mathfrak{N} \preccurlyeq \mathfrak{K}$. Since $\mathfrak{M} \subseteq \mathfrak{N}$, we get $\mathfrak{M} \preccurlyeq \mathfrak{N}$ (@prop:lsk-elementary-chain).
 :::
 
+@fig:qelm-robinson shows the step from 2 to 1.
+
 ::: figure fig:qelm-robinson {fig=f8-qelm-robinson width=0.95}
 The two chains in the proof. The zigzag of inclusions joins two rows. In each row a structure is an elementary substructure of the next one. Both rows have the same union $\mathfrak{K}$. The picture shows the first members of the infinite chains.
 :::
 
-@fig:qelm-robinson shows the step from 2 to 1. Condition 2 speaks of primitive formulas only, and the zigzag carries it to all formulas. Compare the theorem with @thm:qelm-test. For elimination, two models must agree over each common substructure. For model completeness, they must agree over a common part that is itself a model.
+Condition 2 speaks of primitive formulas only, and the zigzag carries it to all formulas. Compare the theorem with @thm:qelm-test. For elimination, two models must agree over each common substructure. For model completeness, they must agree over a common part that is itself a model.
 
 ## Definitions that are existential
 

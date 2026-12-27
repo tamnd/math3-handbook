@@ -61,7 +61,7 @@ Let $\chi(x, y)$ be the formula $\forall z \, (zx = xz \to zy = yz)$. It says th
 Suppose that $T^*$ is a model companion. The theory of groups is inductive, so it has an existentially closed model $G$ by @thm:qelm-existentially-closed, and $G$ is a model of $T^*$ by @thm:qelm-companion. Take $G' \succcurlyeq G$ with $a$ and $c$ from fact 1. Then $G'$ is a model of $T^*$, because it satisfies the same sentences as $G$. Take $H \supseteq G'$ from fact 2, and a model $K \supseteq H$ of $T^*$. Since $T^*$ is model complete, $G' \preccurlyeq K$, so $\chi(a, c)$ is true in $K$. But $t \in K$ commutes with $a$ and not with $c$, a contradiction.
 :::
 
-The first fact is the reason for the failure. In an existentially closed group with $a \neq 1$, the formula $\chi(a, c)$ is true if and only if $c$ is a power of $a$, by the second fact. "Power of $a$" speaks of infinitely many exponents, and compactness adds an element that is no power. Eklof and Sabbagh studied this question for groups and for modules over a ring [@eklofsabbagh1971].
+The first fact is the reason for the failure. In an existentially closed group with $a \neq 1$, the formula $\chi(a, c)$ is true if and only if $c$ is a power of $a$, by the second fact. "Power of $a$" speaks of infinitely many exponents, and compactness adds an element that is no power.
 
 ::: check chk:qelm-companions
 

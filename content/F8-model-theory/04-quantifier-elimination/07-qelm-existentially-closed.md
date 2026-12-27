@@ -16,11 +16,13 @@ Let $\mathfrak{M}$ be existentially closed. Suppose that $a < b$ in $M$ have no 
 Conversely let $\mathfrak{M}$ be dense without endpoints, let $\mathfrak{N} \supseteq \mathfrak{M}$ be a linear order and $\mathfrak{N} \models \varphi(a)$ with a primitive formula $\varphi$ and $a$ in $M$. The lexicographic order $\mathfrak{N}' = N \times \mathbb{Q}$ is dense without endpoints, and it contains $\mathfrak{N}$ as the points $(b, 0)$. An existential formula passes to the larger structure, so $\mathfrak{N}' \models \varphi(a)$. Since $\operatorname{DLO}$ is model complete, $\mathfrak{M} \preccurlyeq \mathfrak{N}'$, and $\mathfrak{M} \models \varphi(a)$.
 :::
 
+@fig:qelm-existential shows the first half of the example.
+
 ::: figure fig:qelm-existential {fig=f8-qelm-existential width=0.95}
 Above: the order $[0, 1] \cup [2, 3]$ with the order of the real numbers. It has a gap between $1$ and $2$, and two endpoints. Below: a larger order with a point $c$ in the gap, a point before $0$ and a point after $3$. Three primitive formulas are false above and true below. The picture leaves out that the larger order has gaps again.
 :::
 
-@fig:qelm-existential shows the first half. One step is not enough: the new point $c$ makes new gaps. We need a chain.
+One step is not enough: the new point $c$ makes new gaps. We need a chain.
 
 The other running examples behave in the same way. The existentially closed sets are the infinite sets. For the theory of all vector spaces over $K$ they are the infinite spaces. An existentially closed field is algebraically closed (@exr:qelm-fields), and Chapter 5 proves the converse.
 
