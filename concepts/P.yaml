@@ -6836,3 +6836,49 @@
     vi: []
   home: P7/10-contiguity/08-cgla-representation
   prerequisites: [limit-experiment, probability-kernel, le-cam-third-lemma]
+# P7 Mathematical Statistics, Chapter 11
+- id: posterior-consistency
+  term:
+    en: posterior consistency
+    vi: tính vững của hậu nghiệm
+  forms:
+    en: []
+    vi: []
+  home: P7/11-bernstein-von-mises/02-brvm-posterior
+  prerequisites: []
+- id: kullback-leibler-neighbourhood
+  term:
+    en: Kullback-Leibler neighbourhood
+    vi: lân cận Kullback-Leibler
+  forms:
+    en: [Kullback-Leibler neighbourhoods]
+    vi: []
+  home: P7/11-bernstein-von-mises/02-brvm-posterior
+  prerequisites: []
+- id: exponentially-powerful-tests
+  term:
+    en: tests with exponentially small errors
+    vi: kiểm định có sai lầm nhỏ theo hàm mũ
+  forms:
+    en: []
+    vi: []
+  home: P7/11-bernstein-von-mises/02-brvm-posterior
+  prerequisites: []
+- id: bernstein-von-mises-theorem
+  term:
+    en: Bernstein-von Mises theorem
+    vi: định lý Bernstein-von Mises
+  forms:
+    en: []
+    vi: []
+  home: P7/11-bernstein-von-mises/04-brvm-theorem
+  prerequisites: []
+- id: laplace-approximation-posterior
+  term:
+    en: Laplace approximation of the evidence
+    vi: xấp xỉ Laplace của bằng chứng
+  forms:
+    en: []
+    vi: []
+  home: P7/11-bernstein-von-mises/07-brvm-laplace
+  prerequisites: []
