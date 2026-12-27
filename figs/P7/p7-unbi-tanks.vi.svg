@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.04pt" height="118.41pt" viewBox="0 0 299.04 118.41">
 <!-- figure p7-unbi-tanks from figs/P7/p7-unbi-tanks.py, function tanks; fig:unbi-tanks -->
-<metadata id="m3-figure">{"name": "p7-unbi-tanks", "source": "figs/P7/p7-unbi-tanks.py", "function": "tanks", "labels": ["fig:unbi-tanks"], "sha256": "2672bf34cd59daf7928ca8075139d05f668d48e65420c9df220e85664a4bb942", "alt": "Thin bars over the whole numbers from 4 to 74. The heights grow faster and faster, from almost 0 below 20 to 0.054 at 74, where the bars stop. A dashed vertical line is at 60."}</metadata>
+<metadata id="m3-figure">{"name": "p7-unbi-tanks", "source": "figs/P7/p7-unbi-tanks.py", "function": "tanks", "labels": ["fig:unbi-tanks"], "sha256": "2672bf34cd59daf7928ca8075139d05f668d48e65420c9df220e85664a4bb942", "alt": "Các cột mảnh trên các số nguyên từ 4 đến 74. Độ cao tăng ngày càng nhanh, từ gần 0 ở dưới 20 đến 0.054 tại 74, nơi các cột dừng lại. Một đường thẳng đứng nét đứt ở 60."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.21pt" height="140.7pt" viewBox="0 0 372.21 140.7">
 <!-- figure p7-unbi-hcr from figs/P7/p7-unbi-hcr.py, function hcr; fig:unbi-hcr -->
-<metadata id="m3-figure">{"name": "p7-unbi-hcr", "source": "figs/P7/p7-unbi-hcr.py", "function": "hcr", "labels": ["fig:unbi-hcr"], "sha256": "8d8cd8a9fd99791130c7a3c0b9c442371d1542a742eb9608cd32032696802f92", "alt": "(a) A curve over the distance u from 0 to 0.6 that rises quickly from 0 to 0.00559 at u = 0.131 and then falls slowly to almost 0. A dashed horizontal line at 0.00833 is above it. (b) A curve over the distance from 0 to 1.3 that starts at 2.69, touches a dashed horizontal line at 3.24 at the distance 0.36, and then falls to 0.5."}</metadata>
+<metadata id="m3-figure">{"name": "p7-unbi-hcr", "source": "figs/P7/p7-unbi-hcr.py", "function": "hcr", "labels": ["fig:unbi-hcr"], "sha256": "8d8cd8a9fd99791130c7a3c0b9c442371d1542a742eb9608cd32032696802f92", "alt": "(a) Một đường cong theo khoảng cách u từ 0 đến 0.6, tăng nhanh từ 0 đến 0.00559 tại u = 0.131 rồi giảm chậm đến gần 0. Một đường nằm ngang nét đứt ở 0.00833 nằm trên nó. (b) Một đường cong theo khoảng cách từ 0 đến 1.3, bắt đầu ở 2.69, chạm một đường nằm ngang nét đứt ở 3.24 tại khoảng cách 0.36, rồi giảm đến 0.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
