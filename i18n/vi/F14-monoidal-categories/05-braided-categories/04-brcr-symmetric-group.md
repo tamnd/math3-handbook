@@ -12,14 +12,14 @@ Bây giờ hãy quên đi sợi nào nằm phía trước. Khi đó một chỗ 
 Cho $n \ge 1$. Nhóm đối xứng $S_n$ có các phần tử sinh $s_i = (i \ \ i + 1)$ với $1 \le i \le n - 1$ và các quan hệ @eq:brcr-braid-relations và $s_i^2 = 1$.
 :::
 
-Các chuyển vị $(i \ \ i + 1)$ thỏa các quan hệ này và sinh ra $S_n$. Vậy nhóm có trình bày này có ít nhất bằng ấy phần tử như $S_n$. Để thấy rằng nó không lớn hơn, ta đếm các lớp ghép, trước hết với $n = 4$.
+Các chuyển vị $(i \ \ i + 1)$ thỏa các quan hệ này và sinh ra $S_n$. Vậy nhóm có trình bày này có ít nhất bằng ấy phần tử như $S_n$. Để thấy rằng nó không lớn hơn, ta đếm các lớp kề, trước hết với $n = 4$.
 
 ::: example ex:brcr-cosets (Bốn phần tử)
-Cho $\Gamma$ là nhóm có các phần tử sinh $s_1, s_2, s_3$ và các quan hệ của định lý với $n = 4$, và cho $H$ là nhóm con sinh bởi $s_1$ và $s_2$. Ta xét bốn phần tử $p_1 = s_1 s_2 s_3$, $p_2 = s_2 s_3$, $p_3 = s_3$ và $p_4 = 1$. Khi xem như hoán vị, $p_k$ gửi 4 tới $k$. Nếu ta nhân một lớp ghép $p_k H$ về bên trái với một phần tử sinh, ta lại được một trong bốn lớp ghép ấy. Chẳng hạn, $s_1 p_2 H = p_1 H$ và $s_1 p_3 H = s_3 s_1 H = p_3 H$. Ta cũng có $s_2 p_1 H = s_2 s_1 s_2 s_3 H = s_1 s_2 s_1 s_3 H = s_1 s_2 s_3 s_1 H = p_1 H$. @fig:brcr-cosets cho thấy cả mười hai tích. Vậy bốn lớp ghép là đủ, và $\lvert \Gamma \rvert \le 4 \, \lvert H \rvert$.
+Cho $\Gamma$ là nhóm có các phần tử sinh $s_1, s_2, s_3$ và các quan hệ của định lý với $n = 4$, và cho $H$ là nhóm con sinh bởi $s_1$ và $s_2$. Ta xét bốn phần tử $p_1 = s_1 s_2 s_3$, $p_2 = s_2 s_3$, $p_3 = s_3$ và $p_4 = 1$. Khi xem như hoán vị, $p_k$ gửi 4 tới $k$. Nếu ta nhân một lớp kề $p_k H$ về bên trái với một phần tử sinh, ta lại được một trong bốn lớp kề ấy. Chẳng hạn, $s_1 p_2 H = p_1 H$ và $s_1 p_3 H = s_3 s_1 H = p_3 H$. Ta cũng có $s_2 p_1 H = s_2 s_1 s_2 s_3 H = s_1 s_2 s_1 s_3 H = s_1 s_2 s_3 s_1 H = p_1 H$. @fig:brcr-cosets cho thấy cả mười hai tích. Vậy bốn lớp kề là đủ, và $\lvert \Gamma \rvert \le 4 \, \lvert H \rvert$.
 :::
 
 ::: figure fig:brcr-cosets {fig=f14-brcr-cosets width=0.85}
-Bốn lớp ghép $p_k H$ với $n = 4$, xếp thành một hàng. Một cạnh có nhãn $s_i$ nối hai lớp ghép mà phần tử sinh $s_i$ đổi chỗ, và một khuyên có nghĩa là $s_i$ giữ nguyên lớp ghép đó. Một hoán vị trong lớp ghép $p_k H$ gửi 4 tới $k$, nên hình này cũng là tác động của $s_1, s_2, s_3$ lên các số $1, 2, 3, 4$.
+Bốn lớp kề $p_k H$ với $n = 4$, xếp thành một hàng. Một cạnh có nhãn $s_i$ nối hai lớp kề mà phần tử sinh $s_i$ đổi chỗ, và một khuyên có nghĩa là $s_i$ giữ nguyên lớp kề đó. Một hoán vị trong lớp kề $p_k H$ gửi 4 tới $k$, nên hình này cũng là tác động của $s_1, s_2, s_3$ lên các số $1, 2, 3, 4$.
 :::
 
 ::: proof
@@ -27,7 +27,7 @@ Bốn lớp ghép $p_k H$ với $n = 4$, xếp thành một hàng. Một cạnh 
 
 Cho $n \ge 2$, và cho $H$ là nhóm con của $\Gamma_n$ sinh bởi $s_1, \dots, s_{n - 2}$. Các phần tử này thỏa các quan hệ của $\Gamma_{n - 1}$. Vậy $H$ là một ảnh của $\Gamma_{n - 1}$ và $\lvert H \rvert \le (n - 1)!$. Với $1 \le k \le n$, đặt $p_k = s_k s_{k + 1} \cdots s_{n - 1}$, trong đó $p_n = 1$.
 
-*Khẳng định.* Với mọi $j$ và $k$, phần tử $s_j p_k$ nằm trong một trong các lớp ghép $p_1 H, \dots, p_n H$. Có bốn trường hợp.
+*Khẳng định.* Với mọi $j$ và $k$, phần tử $s_j p_k$ nằm trong một trong các lớp kề $p_1 H, \dots, p_n H$. Có bốn trường hợp.
 
 - Nếu $j = k - 1$ thì $s_{k - 1} p_k = p_{k - 1}$.
 - Nếu $j = k$ thì $s_k p_k = s_k^2 \, p_{k + 1} = p_{k + 1}$.

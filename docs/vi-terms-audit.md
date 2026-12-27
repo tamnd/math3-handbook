@@ -5462,6 +5462,11 @@ Terms that the plan homes, by chapter:
 | 5 | braided monoidal functor; Yang-Baxter equation; bicharacter of an abelian group | hàm tử monoidal bện; phương trình Yang-Baxter; song đặc trưng của nhóm abel |
 | 5 | braid group; braid category; super vector space | nhóm bện; phạm trù các bện; siêu không gian vectơ |
 | 5 | commutative monoid object; Markov category; Drinfeld center | vật vị nhóm giao hoán; phạm trù Markov; tâm Drinfeld |
+| 5 | swap, to exchange; double crossing; to cross over; in front, behind | phép đổi chỗ, đổi chỗ; chỗ giao cắt làm hai lần; đi qua phía trên; phía trước, phía sau. Hoán đổi stays the word for the interchange law |
+| 5 | braid relations; exponent sum; coloured braid; formal composite | các quan hệ bện; tổng số mũ; bện có màu; hợp thành hình thức |
+| 5 | loop (Artin action); base point; faithful action; braided equivalence | vòng dây; điểm gốc; tác động trung thành; tương đương bện |
+| 5 | categorical product; copy map, delete map; deterministic morphism | một tích trong phạm trù; ánh xạ sao chép, ánh xạ xóa; cấu xạ tất định |
+| 5 | half braiding; coset; centralizer | nửa phép bện; lớp kề; tâm hóa tử, as in A3 |
 | 6 | dual object; rigid category; tensor category | vật đối ngẫu; phạm trù cứng; phạm trù tensor |
 | 6 | compact closed category; invertible object | phạm trù đóng compact; vật khả nghịch |
 | 6 | pivotal category; spherical category | phạm trù pivotal; phạm trù cầu |
