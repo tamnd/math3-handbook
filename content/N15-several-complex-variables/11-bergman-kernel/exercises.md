@@ -55,7 +55,7 @@ Let $M = \{ \operatorname{Im} w = 0 \} \subset \mathbb{C}^2$, and let $h \colon 
 Let $S$ be the unit sphere in $\mathbb{C}^2$ with its surface measure $\sigma$, and let $f$ be a CR function of class $C^\infty$ on $S$.
 
 1. Show that $\int_S f \, z^a w^b \, d\sigma = 0$ for all integers $a, b \ge 0$ with $(a, b) \ne (0, 0)$.
-2. Show that this condition is not sufficient: find a function with these properties that is not a CR function.
+2. Show that this condition is not sufficient: find a smooth function on $S$ that satisfies the condition of part 1 and is not a CR function.
 :::
 
 ::: exercise exr:berg-compute {level=2 compute=true}

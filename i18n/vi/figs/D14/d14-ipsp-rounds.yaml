@@ -1,0 +1,7 @@
+# The labels of figs/D14/d14-ipsp-rounds.py in Vietnamese.
+'verifier': '{\scriptsize bộ kiểm chứng}'
+'prover': '{\scriptsize bên chứng minh}'
+'coins $r$': 'đồng xu $r$'
+'accept or reject': 'chấp nhận hoặc bác bỏ'
+alt:
+  d14-ipsp-rounds: "Hai đường thẳng đứng với một hộp ở trên đầu mỗi đường, “bộ kiểm chứng” ở bên trái và “bên chứng minh” ở bên phải. Giữa hai đường có bốn mũi tên nằm ngang từ trên xuống dưới: q 1 sang phải, a 1 sang trái, q 2 sang phải và a 2 sang trái. Các mũi tên sang phải được tô màu. Ở bên trái đường của bộ kiểm chứng có dòng chữ “đồng xu r” gần đầu trên, và dòng chữ “chấp nhận hoặc bác bỏ” ở cuối đường."

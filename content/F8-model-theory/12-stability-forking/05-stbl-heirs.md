@@ -85,7 +85,7 @@ Let $T$ be stable, let $\mathfrak{M}$ be a model, $p \in S_n(M)$ and $M \subsete
 :::
 
 ::: proof
-The type $p$ is definable by @thm:stbl-stable-theories, so it has exactly one heir $q$, and $q$ has the given form. It has a coheir by part 1 of @lem:stbl-definable-heir. Let $q'$ be any coheir of $p$ over $B$, and let $a$ realize $q'$. Let $\varphi(x, b) \in q'$, with an $\mathcal{L}$-formula $\varphi$. We show that $\models d_p \varphi(b)$.
+The type $p$ is definable by @thm:stbl-stable-theories, so it has exactly one heir $q$, and $q$ has the given form. The type $p$ has a coheir by part 1 of @lem:stbl-definable-heir. Let $q'$ be any coheir of $p$ over $B$, and let $a$ realize $q'$. Let $\varphi(x, b) \in q'$, with an $\mathcal{L}$-formula $\varphi$. We show that $\models d_p \varphi(b)$.
 
 Let $r = \operatorname{tp}(b / M)$. Since $\operatorname{tp}(a / Mb)$ is a coheir of $p$, the type $\operatorname{tp}(b / Ma)$ is an heir of $r$ (@lem:stbl-duality). It contains $\varphi(a, y)$. So by part 2 of @lem:stbl-definable-heir, for the type $r$ and the opposite formula $\varphi^*$, we have $\models d_r \varphi^*(a)$. This means $d_r \varphi^* \in p$. Now apply @lem:stbl-harrington to $p$ and $r$. It gives $d_p \varphi \in r$, so $\models d_p \varphi(b)$.
 

@@ -71,7 +71,7 @@ Take the cycle with $5$ vertices, two colours and the constraint "different". It
 | cycle | $1/5$ | $2/10$ | $0/20$ | $12/40$ |
 | cycle with loops | $1/10$ | $2/15$ | $8/45$ | $30/135$ |
 
-Without loops the unsat value falls to $0$ for $t = 2$. The first step of a walk asks $v_0$ about itself and $v_2$ about a neighbour of $v_2$. The second step asks $v_0$ about a neighbour and $v_2$ about itself. So each vertex can say the first colour for itself and the second colour for both neighbours, and all walks are satisfied. With loops, the unsat value grows from $0.1$ to $0.133$, $0.178$ and $0.222$. Loops mix the two kinds of steps, and a vertex must say the same thing after a walk with an even and with an odd number of real steps.
+Without loops the unsat value falls to $0$ for $t = 2$. The first step of a walk asks $v_0$ about itself and $v_2$ about a neighbour of $v_2$. The second step asks $v_0$ about a neighbour and $v_2$ about itself. So each vertex can say the first colour for itself and the second colour for both neighbours, and all walks are satisfied. With loops, the unsat value grows from $0.1$ to $0.133$, $0.178$ and $0.222$. Loops mix the two kinds of steps, and a vertex must say the same thing after a walk with an even and with an odd number of steps that are not loops.
 :::
 
 ## The amplification

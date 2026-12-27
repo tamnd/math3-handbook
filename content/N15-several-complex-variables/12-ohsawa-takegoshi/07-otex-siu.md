@@ -9,7 +9,7 @@ A plurisubharmonic function can be complicated near the points with the value $-
 For a weight $\varphi$ and $m \ge 1$ let $K_{m \varphi}$ be the reproducing kernel of the space $A^2(\Omega, m \varphi)$ from @prop:berg-weight.
 
 ::: theorem thm:otex-demailly (Demailly's approximation) {lean="none: not in Mathlib"}
-Let $\Omega \subset \mathbb{C}^n$ be bounded and pseudoconvex, with $\lvert z - w \rvert \le R$ for all $z, w \in \Omega$. Let $\varphi \in \operatorname{PSH}(\Omega)$ with $\varphi \ne -\infty$ on each component. For $m = 1, 2, \ldots$ let
+Let $\Omega \subset \mathbb{C}^n$ be bounded and pseudoconvex, with $\lvert z - w \rvert \le R$ for all $z, w \in \Omega$. Let $\varphi \in \operatorname{PSH}(\Omega)$ with $\varphi \not\equiv -\infty$ on each component. For $m = 1, 2, \ldots$ let
 $$ \varphi_m(z) = \frac1m \log K_{m \varphi}(z, z) . $$ {#eq:otex-phi-m}
 Then $\varphi_m \in \operatorname{PSH}(\Omega)$, and for all $z \in \Omega$ and $r > 0$ with $B(z, r) \subseteq \Omega$
 $$ \varphi(z) - \frac{n}{m} \log(\pi R^2) \le \varphi_m(z) \le \sup_{B(z, r)} \varphi + \frac1m \log \frac{n!}{\pi^n r^{2n}} . $$ {#eq:otex-demailly}
@@ -17,7 +17,7 @@ So $\varphi_m \to \varphi$ at each point.
 :::
 
 ::: proof
-*The lower bound.* If $\varphi(z) = -\infty$, there is nothing to prove. Otherwise @cor:otex-point for the weight $m \varphi$ gives $F$ with $F(z) = 1$ and $\lVert F \rVert_{m\varphi}^2 \le (\pi R^2)^n e^{-m \varphi(z)}$. So $K_{m\varphi}(z, z) \ge (\pi R^2)^{-n} e^{m \varphi(z)}$. In particular $\varphi_m \ne -\infty$ on each component. So $\varphi_m$ is plurisubharmonic by part 4 of @prop:berg-weight.
+*The lower bound.* If $\varphi(z) = -\infty$, there is nothing to prove. Otherwise @cor:otex-point for the weight $m \varphi$ gives $F$ with $F(z) = 1$ and $\lVert F \rVert_{m\varphi}^2 \le (\pi R^2)^n e^{-m \varphi(z)}$. So $K_{m\varphi}(z, z) \ge (\pi R^2)^{-n} e^{m \varphi(z)}$. In particular $\varphi_m \not\equiv -\infty$ on each component. So $\varphi_m$ is plurisubharmonic by part 4 of @prop:berg-weight.
 
 *The upper bound.* Let $f \in A^2(\Omega, m \varphi)$ have norm at most 1, and let $M = \sup_{B(z, r)} \varphi$. The ball $B(z, r)$ has the measure $\pi^n r^{2n} / n!$. By @prop:hsev-mean and the Cauchy-Schwarz inequality
 $$ \lvert f(z) \rvert^2 \le \frac{n!}{\pi^n r^{2n}} \int_{B(z, r)} \lvert f \rvert^2 \, d\lambda \le \frac{n!}{\pi^n r^{2n}} \, e^{m M} \int_\Omega \lvert f \rvert^2 e^{-m \varphi} \, d\lambda . $$
@@ -83,7 +83,7 @@ Here $\operatorname{ord}_x f = \infty$ if $f = 0$ near $x$.
 $$ S_{\varphi_m}(r) \le S_\varphi(2r) + \frac1m \log \frac{n!}{\pi^n} - \frac{2n}{m} \log r . $$
 Again we divide by $\log r < 0$ and let $r \to 0$.
 
-*The formula.* Let $k$ be the minimum on the right. It is finite, because $\varphi_m \ne -\infty$ on the component of $x$. Let $\overline{B}(x, s) \subset \Omega$. By part 1 of @prop:berg-weight all $f$ in the unit ball of $A^2(\Omega, m\varphi)$ satisfy $\lvert f \rvert \le C'$ on $\overline{B}(x, s)$ with one $C'$. For $\lvert w \rvert = 1$ the function $\tau^{-k} f(x + \tau w)$ is holomorphic for $\lvert \tau \rvert < s$, so by the maximum principle
+*The formula.* Let $k$ be the minimum on the right. It is finite, because $\varphi_m \not\equiv -\infty$ on the component of $x$. Let $\overline{B}(x, s) \subset \Omega$. By part 1 of @prop:berg-weight all $f$ in the unit ball of $A^2(\Omega, m\varphi)$ satisfy $\lvert f \rvert \le C'$ on $\overline{B}(x, s)$ with one $C'$. For $\lvert w \rvert = 1$ the function $\tau^{-k} f(x + \tau w)$ is holomorphic for $\lvert \tau \rvert < s$, so by the maximum principle
 $$ \lvert f(z) \rvert \le C' \Bigl( \frac{\lvert z - x \rvert}{s} \Bigr)^k \qquad \text{on } B(x, s) . $$
 Hence $\varphi_m(z) \le \frac{2k}{m} \log \lvert z - x \rvert + C''$, and $\nu(\varphi_m, x) \ge 2k/m$. If $f$ has order $k$ and norm 1, then $\varphi_m \ge \frac1m \log \lvert f \rvert^2$. So $\nu(\varphi_m, x) \le 2k/m$ by @ex:otex-lelong.
 :::
@@ -91,7 +91,7 @@ Hence $\varphi_m(z) \le \frac{2k}{m} \log \lvert z - x \rvert + C''$, and $\nu(\
 ## The theorem of Siu
 
 ::: theorem thm:otex-siu (Siu's semicontinuity theorem) {lean="none: not in Mathlib"}
-Let $\Omega \subseteq \mathbb{C}^n$ be open, and let $\varphi \in \operatorname{PSH}(\Omega)$ with $\varphi \ne -\infty$ on each component. For each $c > 0$ the set
+Let $\Omega \subseteq \mathbb{C}^n$ be open, and let $\varphi \in \operatorname{PSH}(\Omega)$ with $\varphi \not\equiv -\infty$ on each component. For each $c > 0$ the set
 $$ E_c(\varphi) = \{ x \in \Omega : \nu(\varphi, x) \ge c \} $$
 is an analytic set in $\Omega$.
 :::

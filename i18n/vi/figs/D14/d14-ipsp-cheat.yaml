@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-ipsp-cheat.py in Vietnamese.
+alt:
+  d14-ipsp-cheat: "Hai parabol có bề lõm quay xuống dưới, trên một trục ngang x từ -0.6 đến 2.6. Đường cong liền nét được tô màu là đa thức đúng 2 + x - x bình phương. Đường cong nét đứt là đa thức sai 2 + 3x - 2x bình phương. Hai đường gặp nhau tại hai điểm được đánh dấu, tại x = 0 với giá trị 2 và tại x = 2 với giá trị 0. Giữa hai điểm này, đường nét đứt ở cao hơn, và ở bên ngoài, đường này ở thấp hơn."

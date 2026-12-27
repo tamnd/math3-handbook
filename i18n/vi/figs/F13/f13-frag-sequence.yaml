@@ -1,0 +1,7 @@
+# The labels of figs/F13/f13-frag-sequence.py in Vietnamese.
+'start': 'bắt đầu'
+'result': 'kết quả'
+'place': 'vị trí'
+'the formula checks the start and each arc, and it reads the result': 'công thức kiểm tra số bắt đầu và mỗi cung, và đọc kết quả'
+alt:
+  f13-frag-sequence: "Ở trên cùng là một khung có hai số c = 7175183 và d = 6. Sáu mũi tên nét mảnh dẫn xuống sáu ô xếp thành một hàng, ứng với các vị trí từ 0 đến 5. Trên các mũi tên có các số chia 7, 13, 19, 25, 31 và 37. Các ô chứa các số dư 1, 2, 4, 8, 16 và 32. Ở dưới hàng ô, các vị trí được ghi bằng các số từ 0 đến 5, và một mũi tên hình cung dẫn từ mỗi ô đến ô kế tiếp, với nhãn: nhân 2. Một mũi tên từ bên trái chỉ vào ô đầu tiên, với dòng chữ “bắt đầu”, và một mũi tên từ ô cuối cùng chỉ sang bên phải, với dòng chữ “kết quả”. Ở dưới cùng là dòng chữ “công thức kiểm tra số bắt đầu và mỗi cung, và đọc kết quả”."

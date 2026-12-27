@@ -1,0 +1,5 @@
+# The labels of figs/D14/d14-ipsp-sum-check.py in Vietnamese.
+'sum over $x_3$': 'tổng theo $x_3$'
+'sum over $x_2$': 'tổng theo $x_2$'
+alt:
+  d14-ipsp-sum-check: "Ba hình vẽ từ trái sang phải. Đầu tiên là một hình lập phương với các hướng x 1 sang phải, x 2 lên trên và x 3 về phía sau, và một giá trị tại mỗi đỉnh. Với x 1 = 0, hai đỉnh dưới có giá trị 0 và hai đỉnh trên có giá trị 1. Với x 1 = 1, hai đỉnh trước có giá trị 0 và hai đỉnh sau có giá trị 1. Một mũi tên với dòng chữ “tổng theo x 3” dẫn tới một hình vuông có các giá trị 0 và 2 ở cạnh bên trái, 1 và 1 ở cạnh bên phải. Một mũi tên với dòng chữ “tổng theo x 2” dẫn tới một đường thẳng theo hướng x 1 với các giá trị 2 tại 0 và 2 tại 1, và một điểm được tô màu r 1 ở xa hơn về bên phải với giá trị s 1 của r 1."

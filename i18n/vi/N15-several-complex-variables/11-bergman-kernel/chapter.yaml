@@ -1,0 +1,9 @@
+title: "Nhân Bergman và hình học CR"
+budget: 42
+concepts: [bergman-space, bergman-kernel, bergman-projection, bergman-metric, cr-hypersurface, cr-function, tangential-cauchy-riemann, lewy-extension-theorem]
+figures: [n15-berg-extremal, n15-berg-levels, n15-berg-annulus, n15-berg-metric, n15-berg-compare, n15-berg-limit, n15-berg-tangent, n15-berg-discs, n15-berg-circles]
+sources: [fefferman1974, bellligocka1980, kohn1963, kohn1964, kerzman1971, chernmoser1974, baouenditreves1981, lewy1957, kohnrossi1965, bergman1922, sauer2026, range2010, lewy1956, bochner1943, openai2026semialgebraic, openai2026pinched, savalexiao2023, krantz2001, range1986, hormander1990, hormander1965, boasstraube1996, merkerporten2006, mathlib2026, malgrange1956, skwarczynski1969, dinew2010, wong1977, sukhov2019]
+source: content/N15-several-complex-variables/11-bergman-kernel/chapter.yaml
+source_hash: "d753c6a4"
+translator: agent
+reviewed_by: ""

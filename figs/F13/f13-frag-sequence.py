@@ -9,10 +9,13 @@ VAL = [C % m for m in DIV]
 assert DIV == [7, 13, 19, 25, 31, 37] and VAL == [1, 2, 4, 8, 16, 32]
 
 HI = 2.3
-ALT = ("At the top a box with the two numbers c, which is 7175183, and d, which is 6. Six thin arrows lead down to six boxes in a row, for the "
-       "places 0 to 5. Beside the arrows stand the divisors 7, 13, 19, 25, 31 and 37. The boxes hold the remainders 1, 2, 4, 8, 16 and 32. "
-       "Below the row an arc with an arrow leads from each box to the next one, with the words: times 2. An arrow from the left points at the first box with the "
-       "word start, and one from the last box points to the right with the word result.")
+ALT = ("At the top a box with the two numbers c, which is 7175183, and d, which is 6. Six thin arrows lead down "
+       "to six boxes in a row, for the places 0 to 5. Beside the arrows stand the divisors 7, 13, 19, 25, 31 and "
+       "37. The boxes hold the remainders 1, 2, 4, 8, 16 and 32. Below the row an arc with an arrow leads from "
+       "each box to the next one, with the words: times 2. An arrow from the left points at the first box with "
+       "the word start, and one from the last box points to the right with the word result. The word place "
+       "stands before the numbers of the places. The words at the bottom say that the formula checks the start "
+       "and each arc, and that it reads the result.")
 
 
 @figure("f13-frag-sequence", size=(FULL, HI), alt=ALT)

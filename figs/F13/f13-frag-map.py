@@ -17,10 +17,12 @@ PROVES = [(0, 1), (1, 2), (2, 4)]  # the first row proves that the second one is
 assert all(a < b for a, b in PROVES)
 
 HI = 3.15
-ALT = ("A column of seven boxes, the strongest theory at the top: PA, I sigma 3, I sigma 2, B sigma 2, I sigma 1, PRA, I sigma 0. Dots stand between PA and "
-       "I sigma 3. Beside each box stands its class of functions: bounded by F alpha with alpha below epsilon 0, below a tower of three "
-       "omegas, below omega to the omega. Then three times the primitive recursive ones, in one shaded band, and at the bottom the functions "
-       "bounded by polynomials. On the right side curved arrows with the word consistent lead from PA to I sigma 3, from I sigma 3 to I sigma 2, and from I sigma 2 to I sigma 1.")
+ALT = ("A column of seven boxes, the strongest theory at the top: PA, I sigma 3, I sigma 2, B sigma 2, I sigma "
+       "1, PRA, I sigma 0. Dots stand between PA and I sigma 3. Beside each box stands its class of functions: "
+       "bounded by F alpha with alpha below epsilon 0, below a tower of three omegas, below omega to the omega. "
+       "Then three times the primitive recursive ones, in one shaded band, and at the bottom the functions "
+       "bounded by polynomials. On the right side arrows with two right angles and the words proves consistent "
+       "lead from PA to I sigma 3, from I sigma 3 to I sigma 2, and from I sigma 2 to I sigma 1.")
 
 
 @figure("f13-frag-map", size=(FULL, HI), alt=ALT)

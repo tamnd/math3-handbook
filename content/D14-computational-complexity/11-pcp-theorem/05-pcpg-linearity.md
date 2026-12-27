@@ -92,7 +92,7 @@ Let $\mathrm{dist}(f, \ell) \leq \eta$ for a linear function $\ell$. For each fi
 The points $z$ and $x + z$ are both uniform. So $f(z) \neq \ell(z)$ has probability at most $\eta$, and so has $f(x + z) \neq \ell(x + z)$. If neither happens, the sum is $\ell(x + z) + \ell(z) = \ell(x)$.
 :::
 
-The word "fixed" matters. A question at a uniform place finds a right value with probability $1 - \eta$ without any correction. But the next section asks at places of a special form, and there the table could be wrong each time.
+The word "fixed" matters. A question at a uniform place finds a right value with probability at least $1 - \eta$ without any correction. But the next section asks at places of a special form, and there the table could be wrong each time.
 
 ::: check chk:pcpg-linearity
 1. The test rejects $f$ for exactly one pair in four. What does the theorem say about the distance?

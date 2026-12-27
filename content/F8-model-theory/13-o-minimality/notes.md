@@ -21,7 +21,7 @@ These preprints are not refereed.
 
 ## Where it goes
 
-The planned volume F18 studies o-minimal structures on $\mathbb{R}$ and the counting of rational points. Chapter 12 returns to the VC dimension. Volume G3 has the Euler characteristic of surfaces, a different number for sets that are not compact.
+The planned volume F18 studies o-minimal structures on $\mathbb{R}$ and the counting of rational points. Chapter 12 also treats the VC dimension. Volume G3 has the Euler characteristic of surfaces, a different number for sets that are not compact.
 
 ## Other books
 

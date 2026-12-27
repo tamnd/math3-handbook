@@ -1,0 +1,4 @@
+# The labels of figs/F13/f13-frag-functions.py in Vietnamese.
+'in none of these theories': 'không thuộc lý thuyết nào trong số này'
+alt:
+  f13-frag-functions: "Ba hộp chồng lên nhau, các hàm tăng chậm hơn ở dưới. Bên trái mỗi hộp có tên một lý thuyết. Hộp thấp nhất, của I Sigma 1, chứa các hàm F có chỉ số là một số: F 0, F 1, F 2, và cứ thế đến F k. Cạnh trên của nó có nhãn e 0 = omega. Hộp kế tiếp, của I Sigma 2, bắt đầu bằng F omega và chứa các hàm F có chỉ số là omega + 1, omega nhân 2, omega lũy thừa 2, và cứ thế đến omega lũy thừa k. Cạnh trên của nó có nhãn e 1 = omega lũy thừa omega. Hộp của I Sigma 3 bắt đầu bằng F có chỉ số omega lũy thừa omega. Cạnh trên của nó có nhãn e 2, là một tháp gồm ba omega. Tiếp theo là các dấu chấm. Ở phía trên là một đường đậm có nhãn epsilon 0. Một dấu ngoặc ở ngoài cùng bên trái cho biết PA bao gồm mọi thứ ở dưới đường này. Ở trên đường này là F epsilon 0, với dòng chữ “không thuộc lý thuyết nào trong số này”."

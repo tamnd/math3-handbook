@@ -52,7 +52,7 @@ Let $d$ be as above, with height $k \ge 1$. Put $t_0 = \omega \cdot k$ and $t_{i
 :::
 
 ::: proof
-We use the names of @def:gent-names with some changes. The names $\mathsf{T}(A)$, $\mathsf{Comb}(A)$, $\mathsf{Ind}(B)$ and $\mathsf{And}$ are not needed. $\mathsf{Id}(A)$ is as before: for a literal it is an axiom, since $A$ or $\neg A$ is true, and $o(\mathsf{Id}(A)) = 2 \operatorname{rk}(A)$.
+We use the names of @def:gent-names with some changes. The names $\mathsf{T}(A)$, $\mathsf{Comb}(A)$, $\mathsf{Ind}(B)$, $\mathsf{And}$ and $\mathsf{Or}^i$ are not needed. $\mathsf{Id}(A)$ is as before: for a literal it is an axiom, since $A$ or $\neg A$ is true, and $o(\mathsf{Id}(A)) = 2 \operatorname{rk}(A)$.
 
 *Finite derivations.* Let $d_1$ be a part of $d$ of height $k_1$, and let $\sigma$ give numbers to the free variables. The name $\mathsf{F}(d_1, \sigma)$ has the ordinal $\omega \cdot k_1$. If the last rule of $d_1$ is one for a quantifier, a cut or an axiom, the last rule and the parts are as in @lem:gent-finite. Let it now be an induction rule with the premise $d_2$ of height $k_2 < k_1$, the side formulas $\Gamma$, the formula $A(y)$ and the term $t$. Let $m$ be the value of $t$. Then the last rule of $\mathsf{F}(d_1, \sigma)$ is a repetition with the part $\mathsf{J}(m)$. Here $\mathsf{J}(j)$ is a new name with the last sequent $\Gamma\sigma, \neg A(0), A(j)$ for each number $j$. We define:
 

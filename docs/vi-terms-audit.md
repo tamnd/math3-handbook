@@ -5049,6 +5049,9 @@ Words that need a choice:
 | ways around (a barrier) | những con đường vòng |
 | generator; seed; adversary; distinguisher (Section 9.9, the GGM tree) | bộ sinh; hạt giống; kẻ tấn công; bộ phân biệt, as in C9 |
 | parity (the function); accepting path (of a machine with at most one); coset | hàm chẵn lẻ; nhánh chấp nhận, as in Chapter 4; lớp kề |
+| conversation; honest prover; prover that cheats | cuộc trao đổi; bên chứng minh trung thực; bên chứng minh gian dối |
+| popular letter; idle step; polylogarithmic | chữ cái phổ biến; bước nghỉ; đa lôgarit |
+| local test; local decoding; spoiled variable | phép kiểm tra cục bộ; giải mã cục bộ; biến hỏng |
 
 Terms that the plan homes, by chapter:
 
@@ -5776,6 +5779,8 @@ Words that need a choice:
 | rim (of a disc); wedge; dielectric layer | vành đĩa; góc nhị diện; lớp điện môi |
 | leveled error; alternation (the points, the property) | sai số san bằng; bộ điểm luân phiên, sự luân phiên |
 | defect; barycentric formula; best in the mean; linkage | số khuyết; công thức trọng tâm; xấp xỉ trung bình tốt nhất; cơ cấu thanh truyền |
+| essential supremum; converse theorem of Bernstein; saturation with the order $\varphi_n$ | cận trên đúng cốt yếu; định lý đảo của Bernstein; bão hòa với bậc $\varphi_n$ |
+| blocks; pieces; Steklov mean; function with a bounded spectrum; extrapolation | khối; mảnh; trung bình Steklov; hàm có phổ bị chặn; phép ngoại suy |
 
 Terms that the plan homes, by chapter:
 
@@ -6518,6 +6523,12 @@ Words that need a choice:
 | to stretch (a sequence of indiscernibles); careful extension; constructed set | kéo dãn; mở rộng cẩn thận; tập được dựng |
 | division ring; incidence relation; full model; threshold | vành chia; quan hệ liên thuộc; mô hình đầy; ngưỡng |
 | abstract elementary class; copy (of a tuple, a pair or a chain) | lớp sơ cấp trừu tượng; bản sao |
+| to shatter (a set); neighbor (of a vertex); half graph | phá vỡ hoàn toàn; đỉnh kề; nửa đồ thị |
+| staircase (in a picture); small doubling | hình bậc thang; hệ số nhân đôi nhỏ |
+| normality (of forking); distal structure | tính chuẩn tắc; cấu trúc distal |
+| restricted analytic function; algebraic part (of a set) | hàm giải tích hạn chế; phần đại số |
+| cylindrical algebraic decomposition; sample point | phân hoạch đại số hình trụ; điểm mẫu |
+| open core; refinement (of a cell decomposition) | lõi mở; phép làm mịn |
 
 Terms that the plan homes, by chapter:
 
@@ -6762,6 +6773,10 @@ Words that need a choice:
 | level of a type; bar recursion; metastability; proof mining | bậc của một kiểu; đệ quy thanh; tính giả ổn định; khai thác chứng minh |
 | disjunction property; existence property; thesis of Church; open assumption | tính chất tuyển; tính chất tồn tại; luận đề Church; giả thiết mở |
 | intensional; weakly extensional (theory) | có tính nội hàm; có tính ngoại diên yếu. The scheme of comprehension stays tiên đề nội hàm |
+| bounded quantifier, unbounded quantifier; alternating quantifiers | lượng từ bị chặn, lượng từ không bị chặn; các lượng từ luân phiên nhau |
+| the cut stays (it is not free); every other cut goes away | phép cắt ở lại; mọi phép cắt khác đều khử được |
+| truth formula; a formula defines a function in a theory | công thức chân lý; công thức định nghĩa một hàm trong một lý thuyết |
+| pigeonhole principle; remainder; common divisor | nguyên lý Dirichlet; số dư; ước chung |
 
 Terms that the plan homes, by chapter:
 
@@ -6916,11 +6931,17 @@ Words that need a choice:
 | spherical shell; compact support; gluing of two solutions | vỏ cầu; giá compact; dán hai nghiệm |
 | cusp of a curve; corner at a cusp; sheet over the base | điểm lùi của đường cong; mũi nhọn; tờ |
 | cone; discriminant; proper map | nón; biệt thức; ánh xạ riêng |
-| compact exhaustion; affine function; spherical shell; slit disc; chronicle | phép vét cạn bằng các bao; hàm affine; vỏ cầu; đĩa bị rạch; bài biên niên sử |
+| compact exhaustion; affine function; spherical shell; slit disc; chronicle | phép vét cạn bằng các bao; hàm afin; vỏ cầu; đĩa bị rạch; bài biên niên sử |
 | exhaustion function (of a domain); weakly pseudoconvex point; worm domain | hàm vét cạn; điểm giả lồi yếu; miền hình con sâu |
 | continuous family of discs; signed distance to the boundary | họ liên tục các đĩa; khoảng cách có dấu đến biên |
 | direct image of a sheaf; support and annihilator of a coherent sheaf; Koszul complex | ảnh trực tiếp của bó; giá và linh hóa tử của bó mạch lạc; phức Koszul |
 | diagonal sequence; power iteration; cross term, curvature term | dãy đường chéo; phép lặp lũy thừa; số hạng hỗn hợp, số hạng độ cong |
+| colimit; derived limit; flasque sheaf | đối giới hạn; giới hạn dẫn xuất; bó nhão |
+| slice (of a set or a box); obstruction | mặt cắt; trở ngại |
+| Oka manifold; contractible space | đa tạp Oka; không gian co rút được |
+| transformation rule (of the Bergman kernel); invariant metric | quy tắc biến đổi; mêtric bất biến |
+| complete orthonormal system | hệ trực chuẩn đầy đủ |
+| punctured disc; best constant; strong openness property | đĩa thủng; hằng số tốt nhất; tính mở mạnh |
 
 Terms that the plan homes, by chapter:
 

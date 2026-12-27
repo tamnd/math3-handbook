@@ -13,11 +13,13 @@ ROWS = [
 assert len(ROWS) == 3
 
 HI = 2.4
-ALT = ("Boxes one above the other, slower functions at the bottom. Beside each box stands a theory on the left. The lowest box, for I sigma 1, holds the functions F with a "
-       "number as index. Its upper border has the label e 0, which is omega. The next box, for I sigma 2, begins with F omega and holds the powers of omega as "
-       "indices. Its border has the label e 1, which is omega to the omega. The box for I sigma 3 begins with F of omega to the omega. "
-       "Its border has the label e 2. Dots follow. At the top is a thick line with the label epsilon 0. A bracket on the far left says that PA covers all "
-       "below this line. Above the line stands F epsilon 0.")
+ALT = ("Boxes one above the other, slower functions at the bottom. Beside each box stands a theory on the left. "
+       "The lowest box, for I sigma 1, holds the functions F with a number as index. Its upper border has the "
+       "label e 0, which is omega. The next box, for I sigma 2, begins with F omega and holds the powers of "
+       "omega as indices. Its border has the label e 1, which is omega to the omega. The box for I sigma 3 "
+       "begins with F of omega to the omega. Its border has the label e 2. Dots follow. At the top is a thick "
+       "line with the label epsilon 0. A bracket on the far left says that PA covers all below this line. Above "
+       "the line stands F epsilon 0 with the words in none of these theories.")
 
 
 @figure("f13-frag-functions", size=(FULL, HI), alt=ALT)

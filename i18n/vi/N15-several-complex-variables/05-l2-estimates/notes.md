@@ -28,7 +28,7 @@ Trong N9, một nghiệm của $- \Delta u = f$ có được từ đồng nhất
 
 ## Sách khác
 
-Cuốn sách của Hörmander [@hormander1990] có chứng minh với ba trọng trong Chương IV, và chứng minh của ta gần với chứng minh đó. Demailly [@demailly2012] chứng minh định lý trên các đa tạp phức, dùng các metric đầy đủ thay cho ba trọng. Một chứng minh khác trong sách giáo khoa có ở Krantz [@krantz2001], Chương 4.
+Cuốn sách của Hörmander [@hormander1990] có chứng minh với ba trọng trong Chương IV, và chứng minh của ta gần với chứng minh đó. Demailly [@demailly2012] chứng minh định lý trên các đa tạp phức, dùng các mêtric đầy đủ thay cho ba trọng. Một chứng minh khác trong sách giáo khoa có ở Krantz [@krantz2001], Chương 4.
 
 ## Lean
 
