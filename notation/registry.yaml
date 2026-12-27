@@ -3439,6 +3439,8 @@ symbols:
         meaning: 'density of a flag, or of a pair of flags, in a larger flag, as p(F; G)'
       - scope: P5/01-entropy-chain-rule
         meaning: 'the law of a random variable X, as p(x), and the conditional law of Y given X = x, as p(y \mid x)'
+      - scope: C7/05-weighted-matchings
+        meaning: 'the sum of y_v and of all y_S with v in S'
   # D1 Discrete Mathematics, Chapter 8
   - latex: 'B_n'
     meaning: the Bell number, the number of partitions of an n-set
@@ -7928,6 +7930,8 @@ symbols:
         meaning: the ring of the germs at the points over q of convergent power series in the affine coordinates, inside the ring \tilde{\mathcal{O}} of all holomorphic germs there
       - scope: T5/03-hensels-lemma
         meaning: the valuation ring of K, short for O_K
+      - scope: C7/05-weighted-matchings
+        meaning: 'the family of the sets with an odd number of at least three vertices'
   - latex: '\mathcal{I}'
     meaning: the icosahedral group, the rotation group of a regular icosahedron or dodecahedron with centre 0
     concept: icosahedral-group
@@ -9063,6 +9067,8 @@ symbols:
         meaning: 'the counit \varepsilon : C \to I of a comonoid object, a coalgebra or a bialgebra'
       - scope: C9/09-zero-knowledge
         meaning: the soundness error
+      - scope: C7/05-weighted-matchings
+        meaning: 'the change of the dual solution in one round'
   - latex: 'G^{\mathrm{ab}}'
     meaning: the abelianization of a group G, its quotient by the commutator subgroup
     concept: abelianization
@@ -18071,4 +18077,14 @@ symbols:
     volume: C7
   - latex: 'U_\theta'
     meaning: 'the set of the vertices below the height \theta'
+    volume: C7
+  # C7 Combinatorial Optimization, Chapter 5
+  - latex: 'Y_v'
+    meaning: 'the dual variable of the vertex v in the dual program for a matching of the largest weight'
+    volume: C7
+  - latex: 'z_S'
+    meaning: 'the dual variable of the odd set S in the dual program for a matching of the largest weight'
+    volume: C7
+  - latex: 'X \mathbin{\triangle} Y'
+    meaning: 'the set of the elements in exactly one of X and Y'
     volume: C7
