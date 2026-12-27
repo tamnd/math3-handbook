@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-siec-ends.py in Vietnamese.
+alt:
+  n24-siec-ends: "Hai hình trên khoảng từ -1 đến 1. Bên trái: ba đường cong tăng, không cắt nhau. Đường thấp nhất kết thúc ở giá trị 0 tại đầu mút phải, đường cao nhất bắt đầu từ giá trị 0 tại đầu mút trái, và đường ở giữa tiến tới âm vô cực ở đầu mút trái và tới dương vô cực ở đầu mút phải. Bên phải: nửa dưới của một elip có giá trị 0 ở cả hai đầu mút, và một đường cong thứ hai ở phía trên, tiến tới dương vô cực ở cả hai đầu mút."
