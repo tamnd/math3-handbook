@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Karl Menger spoke about the problem of a messenger who must visit given points in Vienna around 1930, and Merrill Flood made it known in the United States in the 1940s [@schrijver2005]. In 1954 Dantzig, Fulkerson and Johnson solved it for 49 cities with a linear program, and they added only the inequalities that they needed [@dantzigfulkersonjohnson1954]. This paper is the start of the method of cutting planes. The bound with one-trees is from Held and Karp [@heldkarp1970; @heldkarp1971], and Held, Wolfe and Crowder tested rules for the steps [@heldwolfecrowder1974].
+Around 1930 in Vienna, Karl Menger spoke about the problem of a messenger who must visit given points, and Merrill Flood made it known in the United States in the 1940s [@schrijver2005]. In 1954 Dantzig, Fulkerson and Johnson solved it for 49 cities with a linear program, and they added only the inequalities that they needed [@dantzigfulkersonjohnson1954]. This paper is the start of the method of cutting planes. The bound with one-trees is from Held and Karp [@heldkarp1970; @heldkarp1971], and Held, Wolfe and Crowder tested rules for the steps [@heldwolfecrowder1974].
 
 Christofides wrote his report in 1976. It was printed again in a journal in 2022 [@christofides1976]. Van Bevern and Slugina looked at the history: Christofides presented the algorithm in 1976, and Serdyukov published it independently in the Soviet Union in 1978 [@vanbevernslugina2020; @serdyukov1978]. For this reason the algorithm has both names. The analysis of simple rules is from Rosenkrantz, Stearns and Lewis [@rosenkrantzstearnslewis1977].
 

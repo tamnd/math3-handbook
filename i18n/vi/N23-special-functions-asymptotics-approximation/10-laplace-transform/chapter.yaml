@@ -1,0 +1,9 @@
+title: "Biến đổi Laplace và phép tính toán tử"
+budget: 53
+concepts: [laplace-abscissa, lerch-theorem, bromwich-integral, post-widder-formula, completely-monotone-function, operational-calculus, fractional-integral, abel-integral-equation, titchmarsh-convolution-theorem, talbot-method]
+figures: [n23-lopc-abel, n23-lopc-half-plane, n23-lopc-lerch, n23-lopc-gibbs, n23-lopc-bromwich, n23-lopc-widder, n23-lopc-monotone, n23-lopc-heat, n23-lopc-talbot]
+sources: [widder1941, titchmarsh1926, weidemantrefethen2007, trefethenweideman2014, talbot1979, lerch1903, heaviside1893, bromwich1917, bernstein1929, post1930, widder1932, hausdorff1921, abel1826c, oconnor1998ab, deakin1982, deakin1992, mathlib2026]
+source: content/N23-special-functions-asymptotics-approximation/10-laplace-transform/chapter.yaml
+source_hash: "504014e3"
+translator: agent
+reviewed_by: ""

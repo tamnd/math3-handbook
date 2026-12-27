@@ -365,6 +365,8 @@ symbols:
       - scope: N24/09-wiener-hopf
         meaning: 'the cut at T, the operator with P_T u = u on (0, T) and 0 on (T, \infty)'
         concept: finite-section-method
+      - scope: N24/11-index-theorems
+        meaning: 'the projection of H^2 onto the span of 1, z, \dots, z^{n-1}, as P_n; the projection \frac12(I \pm S) on a closed curve, as P_+ and P_-; the projection of L^2(\mathbb{R}) onto L^2(0, \infty), as P_{>}'
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -864,6 +866,8 @@ symbols:
         meaning: 'the sum of the first n terms of the Euler transform of a series, as E_n'
       - scope: N24/03-hilbert-schmidt-kernels
         meaning: 'the inside of the ellipse with the foci 1 and -1 whose half axes have the sum \rho, as E_\rho'
+      - scope: N24/11-index-theorems
+        meaning: 'the projection of H^2 onto the constants, as E_0, or the operator that sends z^k to z^j, as E_{jk}'
   - latex: '\operatorname{diag}(.)'
     meaning: the diagonal matrix with the listed diagonal entries
     concept: diagonalizable
@@ -1126,6 +1130,9 @@ symbols:
       - scope: N24/10-toeplitz-szego
         meaning: 'the orthogonal projection of L^2(\mathbb{T}) onto H^2'
         concept: hardy-space-circle
+      - scope: N24/11-index-theorems
+        meaning: 'the orthogonal projection of L^2(\mathbb{T}) onto the Hardy space H^2'
+        concept: hardy-space-circle
   - latex: 'Q'
     meaning: a matrix with orthonormal columns
     concept: qr-factorization
@@ -1161,6 +1168,9 @@ symbols:
         meaning: the number of queries to H
       - scope: G16/12-generating-functions-arnold
         meaning: 'its quadratic form, the form of a function that is quadratic at infinity'
+      - scope: N24/11-index-theorems
+        meaning: 'the projection I - P of L^2(\mathbb{T})'
+        concept: hardy-space-circle
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
@@ -1455,6 +1465,9 @@ symbols:
         meaning: 'the Wiener-Hopf operator W_t with the symbol t = (\omega - i)/(\omega + i); S'' is W_{1/t}'
       - scope: C7/12-travelling-salesman
         meaning: 'the set of the vertices with an odd degree in a cheapest spanning tree T'
+      - scope: N24/11-index-theorems
+        meaning: 'the singular Cauchy operator on a closed curve, with S^2 = I'
+        concept: singular-cauchy-operator
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -3279,6 +3292,8 @@ symbols:
         meaning: a family of finite sets, often of subsets of [n]
       - scope: D7/09-polynomial-method
         meaning: 'a family of subsets of [n]; \mathcal{F}_a is the family of its members with a points'
+      - scope: N24/11-index-theorems
+        meaning: 'the unitary Fourier transform on the line'
   - latex: '\mathbb{P}(.)'
     meaning: the probability of the event A; with a bar, as \mathbb{P}(A \mid B), the conditional probability of A given B (Chapter 2)
     concept: probability-measure
@@ -3884,6 +3899,9 @@ symbols:
       - scope: N23/02-euler-maclaurin
         meaning: 'the correction term with index j for \zeta(s), as T_j(s)'
       - scope: N24/10-toeplitz-szego
+        meaning: 'the Toeplitz matrix (a_{j-k}) of size n of a symbol a, as T_n(a)'
+        concept: toeplitz-determinant
+      - scope: N24/11-index-theorems
         meaning: 'the Toeplitz matrix (a_{j-k}) of size n of a symbol a, as T_n(a)'
         concept: toeplitz-determinant
   - latex: 'S_{.}(.)'
@@ -5355,6 +5373,8 @@ symbols:
         meaning: 'the torus \mathbb{R}^2/\mathbb{Z}^2'
       - scope: N24/10-toeplitz-szego
         meaning: 'the unit circle in \mathbb{C}, with the measure d\theta/2\pi'
+      - scope: N24/11-index-theorems
+        meaning: 'the unit circle of the complex plane, with the measure d\theta/2\pi'
   - latex: 'V_4'
     meaning: the Klein four-group
     concept: klein-four-group
@@ -5588,6 +5608,9 @@ symbols:
       - scope: N24/10-toeplitz-szego
         meaning: 'the Toeplitz operator f \mapsto P(af) on H^2, as T(a)'
         concept: toeplitz-operator
+      - scope: N24/11-index-theorems
+        meaning: 'the Toeplitz operator f \mapsto P(af) on H^2, as T(a)'
+        concept: toeplitz-operator
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)
@@ -5685,6 +5708,9 @@ symbols:
         meaning: 'the set of the ends of an arc at which a solution must be almost bounded'
       - scope: N23/13-jackson-and-bernstein
         meaning: 'the kernel (\pi - t)/2 on (0, 2\pi)'
+      - scope: N24/11-index-theorems
+        meaning: 'an operator that is an inverse of A up to compact operators'
+        concept: regularizer
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
@@ -6515,6 +6541,8 @@ symbols:
         meaning: 'the target of a box f of a monoidal signature, a word, as t(f)'
       - scope: N24/09-wiener-hopf
         meaning: 'the function (\omega - i)/(\omega + i), which maps the real line to the unit circle, as t(\omega)'
+      - scope: N24/11-index-theorems
+        meaning: 'the map (\omega - i)/(\omega + i) of the line onto the circle without 1, as t(\omega)'
   # D3 Graph Theory, Chapter 5
   - latex: '\operatorname{col}(.)'
     meaning: the coloring number of the graph G, one more than the largest least degree of a subgraph
@@ -6770,6 +6798,9 @@ symbols:
         concept: hankel-operator
       - scope: F13/07-dialectica
         meaning: 'the formula that says that program number e halts on the input e, as H(e)'
+      - scope: N24/11-index-theorems
+        meaning: 'the Hankel operator of a symbol a on H^2, with the matrix (a_{j+k+1}), as H(a)'
+        concept: hankel-operator
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -7404,6 +7435,8 @@ symbols:
       - scope: G16/11-capacities-hofer
         meaning: 'a symplectic capacity, a monotone and conformal map from the subsets of R^{2n} to [0, \infty], as c(A)'
         concept: symplectic-capacity
+      - scope: N24/11-index-theorems
+        meaning: 'the function a + b of a singular integral equation, or the reciprocal 1/a of a symbol'
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -7500,6 +7533,9 @@ symbols:
         meaning: 'a second Brownian motion at the time t, as W_t, where two Brownian motions meet'
       - scope: N24/09-wiener-hopf
         meaning: 'the Wiener-Hopf operator with the symbol \sigma, as W_\sigma'
+        concept: wiener-hopf-operator
+      - scope: N24/11-index-theorems
+        meaning: 'the Wiener-Hopf operator on the half-line with the symbol \sigma, as W_\sigma'
         concept: wiener-hopf-operator
   - latex: 'b'
     meaning: the block size of a blocked algorithm
@@ -8057,6 +8093,9 @@ symbols:
         meaning: 'a triangulated category'
       - scope: F14/11-tannakian-categories
         meaning: 'the category of the graded complex spaces with a semilinear map J with J^2 = (-1)^n in degree n'
+      - scope: N24/11-index-theorems
+        meaning: 'the Toeplitz algebra, the closed algebra that the Toeplitz operators with continuous symbols generate'
+        concept: toeplitz-algebra
   - latex: '\mathbb{R}_{\ell}'
     meaning: the Sorgenfrey line, the real line with the half-open intervals [a, b) as a basis
     concept: sorgenfrey-line
@@ -10895,6 +10934,9 @@ symbols:
         meaning: 'the function m - H inside { q < 1 } and f(q) outside, whose closed orbits we look for'
       - scope: N23/12-best-uniform-approximation
         meaning: 'a compact metric space, the domain of the continuous functions'
+      - scope: N24/11-index-theorems
+        meaning: 'a compact operator'
+        concept: compact-operator
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -11913,6 +11955,8 @@ symbols:
       - scope: N24/09-wiener-hopf
         meaning: 'the solution of Milne''s equation with J(x) - x \to q, as J(x)'
         concept: milne-problem
+      - scope: N24/11-index-theorems
+        meaning: 'the reflection on L^2(\mathbb{T}), (Jf)(z) = z^{-1} f(z^{-1})'
   # N7 Functional Analysis, Chapter 5
   - latex: 'B_X'
     meaning: the open unit ball of a normed space X, the x with ||x|| < 1
@@ -12180,6 +12224,8 @@ symbols:
         concept: riemann-hilbert-problem
       - scope: G16/10-non-squeezing
         meaning: 'the action of a loop x, the integral of \lambda along x minus the integral of K(x(t)), as \Phi(x)'
+      - scope: N24/11-index-theorems
+        meaning: 'the operator \mathcal{F}^{-1}U from H^2 onto L^2(0, \infty)'
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -13035,6 +13081,9 @@ symbols:
         meaning: 'the σ-algebra of the Kronecker factor of a system'
       - scope: C9/09-zero-knowledge
         meaning: the knowledge extractor
+      - scope: N24/11-index-theorems
+        meaning: 'the ideal of the compact operators on a Hilbert space'
+        concept: calkin-algebra
   - latex: 'f_\sharp'
     meaning: the chain map on singular chains induced by a map f
     concept: chain-map
@@ -13885,6 +13934,8 @@ symbols:
         meaning: 'the defect z - xy of a triple (g^x, g^y, g^z)'
       - scope: C9/11-post-quantum
         meaning: 'the number of layers of the hypertree of SLH-DSA; also the number of low bits of t that ML-DSA drops'
+      - scope: N24/11-index-theorems
+        meaning: 'the function a - b of a singular integral equation'
   # P4 Stochastic Processes, Chapter 3, symbol tables
   - latex: 'h_N'
     meaning: the hitting probability on the state space cut at the state N
@@ -20713,3 +20764,19 @@ symbols:
   - latex: 'X^b'
     meaning: 'the set \{ E < b \}, the sublevel set of a function E'
     volume: G16
+  # N24 Integral Equations, Chapter 11
+  - latex: '[.]'
+    meaning: 'the class of a bounded operator A in the Calkin algebra B(H)/\mathcal{K}, as [A]'
+    concept: calkin-algebra
+    volume: N24
+  - latex: '\sigma_{\mathrm{ess}}(.)'
+    meaning: 'the essential spectrum of a bounded operator, the spectrum of its class in the Calkin algebra'
+    concept: calkin-algebra
+    volume: N24
+  - latex: 'H^2_N'
+    meaning: 'the columns of N functions in the Hardy space H^2'
+    concept: matrix-symbol
+    volume: N24
+  - latex: 'a^{\#}'
+    meaning: 'the curve of a symbol a with jumps, closed by a segment at each jump'
+    volume: N24

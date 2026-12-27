@@ -6,11 +6,11 @@ title: Notes
 
 Fraïssé published his paper on the extension of properties of orders to relations in 1954 [@fraisse1954]. Erdős and Rényi wrote on asymmetric graphs in 1963 [@erdosrenyi1963]. Rado built the digits graph of Section 9.1 in 1964 and proved that each countable graph is an induced subgraph of it [@rado1964].
 
-Henson showed in 1971 that the graph of Rado is homogeneous. In the same paper he built a homogeneous universal graph without a complete subgraph on $p$ vertices, for each $p \geq 3$ [@henson1971].
+Henson showed in 1971 that the graph of Rado is ultrahomogeneous. In the same paper he built an ultrahomogeneous universal graph without a complete subgraph on $p$ vertices, for each $p \geq 3$ [@henson1971].
 
 Gurevich tells the history of the zero-one law [@gurevich2023]. Glebsky announced the law at the International Congress of Mathematicians in Moscow in 1966. He published a proof in 1969 with three of his students, Kogan, Liogonky and Talanov [@glebskii1969]. Fagin found the law independently and announced it in 1972, and his paper appeared in 1976 [@fagin1976]. Fagin's proof uses a complete theory that he credits to Gaifman [@gaifman1964a].
 
-Lachlan and Woodrow found all countable homogeneous graphs in 1980 [@lachlanwoodrow1980]. Cherlin found all countable homogeneous directed graphs [@cherlin1998]. Kechris, Pestov and Todorcevic connected limits with topological dynamics in 2005 [@kechrispestovtodorcevic2005].
+Lachlan and Woodrow found all countable ultrahomogeneous graphs in 1980 [@lachlanwoodrow1980]. Cherlin found all countable ultrahomogeneous directed graphs [@cherlin1998]. Kechris, Pestov and Todorcevic connected limits with topological dynamics in 2005 [@kechrispestovtodorcevic2005].
 
 ## Where it goes
 
@@ -22,6 +22,6 @@ Recent work on the question of Section 9.7 is not yet refereed, and no argument 
 
 - A treatment of Fraïssé's construction in a graduate text [@hodges1993, Chapter 7].
 - A short account of Fraïssé limits [@tentziegler2012, Section 4.4].
-- A survey of the homogeneous structures, with their classification [@macpherson2011].
-- Lecture notes with the lists of the homogeneous graphs [@hubicka2019].
+- A survey of the ultrahomogeneous structures, with their classification [@macpherson2011].
+- Lecture notes with the lists of the ultrahomogeneous graphs [@hubicka2019].
 - The library Mathlib has the age `FirstOrder.Language.age`, the classes `FirstOrder.Language.IsFraisse`, the uniqueness of the limit `FirstOrder.Language.IsFraisseLimit.nonempty_equiv`, and @thm:frai-age as `FirstOrder.Language.exists_countable_is_age_of_iff` [@mathlib2026].

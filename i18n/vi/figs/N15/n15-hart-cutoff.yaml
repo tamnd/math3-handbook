@@ -1,0 +1,3 @@
+# The alt text of figs/N15/n15-hart-cutoff.py in Vietnamese.
+alt:
+  n15-hart-cutoff: "Bốn tập lồng vào nhau. Tập lớn màu sáng là Omega. Bên trong có một tập được tô màu, là giá của chi, và trong tập này có một đường cong thứ hai. Giữa hai đường cong, nhãn ghi 0 không vượt quá chi và chi không vượt quá 1. Bên trong đường cong thứ hai, chi bằng 1, và ở đó có tập tối màu K. Trong phần sáng, nhãn ghi F = f."
