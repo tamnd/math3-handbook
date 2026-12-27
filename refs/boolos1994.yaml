@@ -1,0 +1,10 @@
+key: boolos1994
+type: book
+authors: [George S. Boolos]
+last_names: [Boolos]
+title: The Logic of Provability
+publisher: Cambridge University Press
+year: 1994
+doi: 10.1017/CBO9780511625183
+open: false
+note: A textbook on the modal logic that describes the provability formula of a theory, with the theorems of Solovay.

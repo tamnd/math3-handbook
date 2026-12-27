@@ -1,0 +1,5 @@
+title: Hilbert's program and what remains of it
+budget: 38
+concepts: [hilberts-program, finitary-proof, primitive-recursive-arithmetic, conservative-extension, proof-speed-up]
+figures: [f13-hilp-opening, f13-hilp-equations, f13-hilp-program, f13-hilp-pra, f13-hilp-levels, f13-hilp-second, f13-hilp-rosser, f13-hilp-speedup, f13-hilp-questions]
+sources: [hilbert1926, hilbertbernays1968, hilbertbernays1939, godel1931, lindstrom2017, zach2007, tait1981, feferman1960]
