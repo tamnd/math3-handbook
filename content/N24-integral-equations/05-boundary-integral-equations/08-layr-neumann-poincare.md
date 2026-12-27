@@ -70,7 +70,7 @@ Let $K\varphi = \lambda\varphi$, where $\lambda \ne 0$ is not in the list. The k
 :::
 
 ::: example ex:layr-ellipse-eigenvalues (The ellipse with the half axes 2 and 1)
-Here $q = \frac13$, and the eigenvalues are $-\frac12$, $\pm\frac16$, $\pm\frac{1}{18}$, $\pm\frac{1}{54}$, and so on. For $\cos nt$ the potential has less energy inside, and for $\sin nt$ it has more. For a circle $q = 0$, and only $-\frac12$ and 0 remain. For $b \to 0$ all eigenvalues tend to $\pm\frac12$, and the limit is no longer a closed curve (@fig:layr-spectrum).
+Here $q = \frac13$, and the eigenvalues are $-\frac12$, $\pm\frac16$, $\pm\frac{1}{18}$, $\pm\frac{1}{54}$, and so on. For the negative eigenvalues the field of an eigenfunction of $K'$ has less energy inside than outside, and for the positive ones it has more. For a circle $q = 0$, and only $-\frac12$ and 0 remain. For $b \to 0$ all eigenvalues tend to $\pm\frac12$, and the limit is no longer a closed curve (@fig:layr-spectrum).
 :::
 
 ::: figure fig:layr-spectrum {fig=n24-layr-spectrum width=0.8}
