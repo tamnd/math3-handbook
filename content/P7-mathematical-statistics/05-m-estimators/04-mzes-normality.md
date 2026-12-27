@@ -12,7 +12,7 @@ For a map $\theta \mapsto \psi_\theta(x) \in \mathbb{R}^k$ let $\dot\psi_\theta(
 Let $\Theta \subseteq \mathbb{R}^k$. The functions $\psi_\theta$ satisfy the *classical conditions* at $\theta_0$ under $P$ if:
 
 1. $\theta_0$ is an interior point of $\Theta$, and $P \psi_{\theta_0} = 0$;
-2. there are a ball $U$ around $\theta_0$ and a function $M$ with $P M < \infty$ such that for $P$-almost every $x$ the map $\theta \mapsto \psi_\theta(x)$ is continuously differentiable on $U$, with $\lvert \dot\psi_\theta(x) \rvert \le M(x)$;
+2. there are a ball $U \subseteq \Theta$ around $\theta_0$ and a function $M$ with $P M < \infty$ such that for $P$-almost every $x$ the map $\theta \mapsto \psi_\theta(x)$ is continuously differentiable on $U$, with $\lvert \dot\psi_\theta(x) \rvert \le M(x)$;
 3. $P \lvert \psi_{\theta_0} \rvert^2 < \infty$, and the matrix $V = -P \dot\psi_{\theta_0}$ is invertible.
 
 We write $S = P \psi_{\theta_0} \psi_{\theta_0}^{\mathsf T}$, and $V^{-\mathsf T}$ for the transpose of $V^{-1}$.
@@ -34,7 +34,7 @@ The proof of @eq:mzes-local-lln for $f = \dot\psi$ covers this mean along the se
 :::
 
 ::: figure fig:mzes-linearization {fig=p7-mzes-linearization width=0.8}
-For $30$ simulated values from the Cauchy law with the center $\theta_0 = 0$, the curve is the mean score $P_n \psi_\theta$. The line starts at the height $P_n \psi_{\theta_0} = 0.186$ and has the slope $-V = -\frac12$. Its zero $0.371$ is $V^{-1} P_n \psi_{\theta_0}$, the first term of @eq:mzes-linear without the factor $\sqrt n$. The zero of the curve is $\hat\theta_n = 0.280$.
+For $30$ simulated values from the Cauchy law with the center $\theta_0 = 0$, the curve is the mean score $P_n \psi_\theta$. At $\theta_0$ the line has the height $P_n \psi_{\theta_0} = 0.186$, and it has the slope $-V = -\frac12$. Its zero $0.371$ is $V^{-1} P_n \psi_{\theta_0}$, the first term of @eq:mzes-linear without the factor $\sqrt n$. The zero of the curve is $\hat\theta_n = 0.280$.
 :::
 
 ## Maximum likelihood
@@ -59,7 +59,7 @@ The second term is $o(t^2)$, since $W/t$ converges in $L^2(P)$ and $P(\lvert W \
 So $h^{\mathsf T} V h = h^{\mathsf T} I(\theta_0) h$ for every $h$. The matrix $V$ is symmetric, since $-\dot s_\theta$ is a matrix of second derivatives. Hence $V = I(\theta_0)$, and @thm:mzes-asymptotic-normal gives @eq:mzes-mle-law.
 :::
 
-For $k = 1$ this is @thm:mle-asymptotic-normal with weaker conditions: a bound for a third derivative gives a bound for $\dot s_\theta$ near $\theta_0$.
+For $k = 1$ this is close to @thm:mle-asymptotic-normal. A bound for $\dot s_\theta$ replaces the bound for a third derivative, and the information must be continuous near $\theta_0$.
 
 ::: example ex:mzes-cauchy-law (The limit law for the Cauchy center)
 The score is $s_\theta(x) = \frac{2u}{1 + u^2}$ with $u = x - \theta$. Its derivative is bounded by $2$, and $I = \frac12$. So the maximum likelihood estimator, which is consistent by @ex:mzes-cauchy-consistent, has $\sqrt n \, (\hat\theta_n - \theta_0) \Rightarrow N(0, 2)$.
@@ -72,7 +72,7 @@ Let $X$ be $1$ with the chance $\theta^2$ and $0$ otherwise, and let $\theta_0 =
 ## Zeros exist, but which one?
 
 ::: proposition prop:mzes-roots (One zero near the target) {lean="none: Mathlib has the fixed point theorem, but no theory of estimators"}
-Let $\psi_\theta$ satisfy the classical conditions at $\theta_0$. Then there is $\varepsilon > 0$ such that, with a chance that goes to $1$, the equation $P_n \psi_\theta = 0$ has exactly one solution $\hat\theta_n$ with $\lvert \theta - \theta_0 \rvert \le \varepsilon$. Let $\hat\theta_n = \theta_0$ on the other events. Then $\hat\theta_n$ is measurable, and $\hat\theta_n \to \theta_0$ in probability.
+Let $\psi_\theta$ satisfy the classical conditions at $\theta_0$. Then there is $\varepsilon > 0$ such that, with a chance that goes to $1$, the equation $P_n \psi_\theta = 0$ has exactly one solution $\hat\theta_n$ with $\lvert \theta - \theta_0 \rvert \le \varepsilon$. Let $\hat\theta_n = \theta_0$ outside the event of the proof. Then $\hat\theta_n$ is measurable, and $\hat\theta_n \to \theta_0$ in probability.
 :::
 
 ::: proof
@@ -82,7 +82,7 @@ Let $B$ be the closed ball around $\theta_0$ with the radius $\varepsilon$, and 
 But the ball depends on the unknown $\theta_0$.
 
 ::: pitfall pit:mzes-several-zeros (A zero of the likelihood equation need not be consistent)
-The six values $-5.1$, $-4.3$, $0.2$, $0.9$, $6.4$, $7.0$ from a Cauchy law have a log-likelihood with three local maxima, near $-4.21$, $0.51$ and $6.34$. Each is a zero of the score. More data do not cure this [@reeds1985]. Let $\theta_0 = 0$, and suppose that the largest value $X_{(n)}$ is above $3n + 1$ and all others are at most $n$. At $\theta = X_{(n)} - 1$ the largest value adds $1$ to the sum of the scores, and each other value adds more than $-\frac1n$. So the sum is positive there, and at $\theta = X_{(n)}$ it is negative. Between them is a zero beyond $3n$. The chance of this event is $n \, P(X > 3n + 1) \, P(X \le n)^{n - 1} \to \frac{1}{3 \pi} e^{-1/\pi} = 0.077$. So the largest zero is not consistent.
+In the Cauchy model the six values $-5.1$, $-4.3$, $0.2$, $0.9$, $6.4$, $7.0$ have a log-likelihood with three local maxima, near $-4.21$, $0.51$ and $6.34$. Each is a zero of the score. More data do not cure this [@reeds1985]. Let $\theta_0 = 0$, and suppose that the largest value $X_{(n)}$ is above $3n + 1$ and all others are at most $n$. At $\theta = X_{(n)} - 1$ the largest value adds $1$ to the sum of the scores, and each other value adds more than $-\frac1n$. So the sum is positive there, and at $\theta = X_{(n)}$ it is negative. Between them is a zero beyond $3n$. The chance of this event is $n \, P(X > 3n + 1) \, P(X \le n)^{n - 1} \to \frac{1}{3 \pi} e^{-1/\pi} = 0.077$. So the largest zero is not consistent.
 :::
 
 ::: check chk:mzes-normality

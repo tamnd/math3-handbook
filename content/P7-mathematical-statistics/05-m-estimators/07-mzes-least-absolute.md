@@ -32,7 +32,7 @@ Only the mean $\lambda$ of $\psi$ needs a derivative, and only at one point.
 
 ## The least sum of absolute errors
 
-Least squares is best only among the linear unbiased estimators (@thm:nlm-gauss-markov). The next estimator is not linear.
+The theorem of Gauss and Markov compares least squares only with linear unbiased estimators (@thm:nlm-gauss-markov). The next estimator is not linear.
 
 ::: example ex:mzes-lad (Regression with absolute errors)
 Let $y_i = z_i^{\mathsf T} \beta_0 + e_i$ with fixed vectors $z_i \in \mathbb{R}^k$. The errors $e_i$ are independent with one distribution function $F$, with $F(0) = \frac12$ and a derivative $f(0) > 0$ at $0$. Let $\frac1n \sum_{i \le n} z_i z_i^{\mathsf T} \to Q$ with a positive definite $Q$, and $\max_{i \le n} \lvert z_i \rvert / \sqrt n \to 0$. Let $\hat\beta_n$ be a lowest point of $\sum_i \lvert y_i - z_i^{\mathsf T} \beta \rvert$. Then
@@ -40,7 +40,7 @@ $$ \sqrt n \, (\hat\beta_n - \beta_0) \Rightarrow N \Big( 0, \frac{1}{4 f(0)^2} 
 *Proof.* Let $h = \sqrt n (\beta - \beta_0)$ and $c_i = z_i^{\mathsf T} h / \sqrt n$, and let $c = \max_i \lvert c_i \rvert$. Then $c \to 0$. The convex function $A_n(h) = \sum_i (\lvert e_i - c_i \rvert - \lvert e_i \rvert)$ is $\sum_i R_i - \sum_i c_i \operatorname{sgn}(e_i)$ almost surely, with $R_i = 2 \int_0^{c_i} (\mathbf{1}\{e_i \le u\} - \mathbf{1}\{e_i \le 0\}) \, du$. So $E R_i = 2 \int_0^{c_i} (F(u) - F(0)) \, du = f(0) c_i^2 + o(1) c_i^2$, where the term $o(1)$ is uniform in $i$ because $c \to 0$. Hence $\sum_i E R_i \to f(0) \, h^{\mathsf T} Q h$. Further $0 \le R_i \le 2 \lvert c_i \rvert \mathbf{1}\{\lvert e_i \rvert \le c\}$, so the variance of the sum is at most $4 \sum_i c_i^2 \, P(\lvert e_1 \rvert \le c) \to 0$. So @eq:mzes-quadratic holds with $V = 2 f(0) Q$ and $U_n = - \frac{1}{\sqrt n} \sum_i z_i \operatorname{sgn}(e_i)$. For $a \ne 0$ the terms of $a^{\mathsf T} U_n$ have a bound that goes to $0$, and the variance goes to $a^{\mathsf T} Q a$. By @thm:lind-lindeberg-feller and @thm:chf-cramer-wold $U_n \Rightarrow N(0, Q)$. Part 1 of @thm:mzes-convex-normal gives the limit law of $V^{-1} U_n$, and this is @eq:mzes-lad-law.
 :::
 
-Least squares has the limit variance $\sigma^2 Q^{-1}$ if the errors have the variance $\sigma^2$. The two differ by the factor $1/(4 f(0)^2 \sigma^2)$, as for the median and the mean (@prop:pest-median-efficiency). A large $e_i$ now has a bounded effect, but one vector $z_i$ far out can still pull the whole fit. For other quantiles of $y$ given $z$ replace the absolute value by the check function [@koenker1978].
+Least squares has the limit variance $\sigma^2 Q^{-1}$ if the errors have the mean $0$ and the variance $\sigma^2$. The two differ by the factor $1/(4 f(0)^2 \sigma^2)$, as for the median and the mean (@prop:pest-median-efficiency). A large $e_i$ now has a bounded effect, but one vector $z_i$ far out can still pull the whole fit. For other quantiles of $y$ given $z$ replace the absolute value by the check function [@koenker1978].
 
 ::: check chk:mzes-least-absolute
 1. Compute the variance of the limit law of the median for the uniform law on $(0, 1)$ and for the density $\frac12 e^{-\lvert x \rvert}$.

@@ -12,6 +12,8 @@ $$ \sup \{ M(\theta) : d(\theta, \theta_0) \ge \varepsilon \} < M(\theta_0) . $$
 If $M_n(\hat\theta_n) \ge M_n(\theta_0) - o_P(1)$, then $\hat\theta_n \to \theta_0$ in probability.
 :::
 
+If the supremum is not measurable, it is enough that a measurable upper bound goes to $0$ in probability.
+
 ::: proof
 Let $\Delta_n = \sup_\theta \lvert M_n - M \rvert$, and let $R_n \ge 0$ be the error in the last condition. Then
 $$ M(\hat\theta_n) \ge M_n(\hat\theta_n) - \Delta_n \ge M_n(\theta_0) - R_n - \Delta_n \ge M(\theta_0) - R_n - 2 \Delta_n . $$
@@ -67,7 +69,7 @@ The inequality of convexity for three points holds for $M_n$, and so for the lim
 
 *Reduction to fixed functions.* It is enough that each subsequence has a further subsequence along which the supremum goes to $0$ almost surely. Let $D$ be the countable set of the rational points of $\Omega$. For one point a further subsequence of $M_n(\theta)$ converges almost surely (@prop:lsp-riesz-subsequence). By a diagonal argument one subsequence serves for all points of $D$. So let $f_n$ be fixed convex functions with $f_n \to M$ on $D$. We show that $f_n \to M$ uniformly on $C$.
 
-*Bounds.* Finitely many cubes $Q_j'$ cover $C$, where $Q_j'$ has a center $c_j \in D$ and the rational half side $r_j$, and the cube $Q_j$ with the same center and the half side $2 r_j$ lies in $\Omega$. A point of $Q_j$ is a convex combination of the corners, and there the $f_n$ converge. So $f_n \le b$ on $Q_j$ with a number $b$ for all $n$. By convexity $f_n(\theta) \ge 2 f_n(c_j) - f_n(2 c_j - \theta) \ge 2 f_n(c_j) - b$. So $\lvert f_n \rvert \le b'$ on all $Q_j$ for all $n$.
+*Bounds.* Finitely many cubes $Q_j'$ cover $C$. Here $Q_j'$ has a center $c_j \in D$ and a rational half side $r_j$. The cube $Q_j$ with the same center and the half side $2 r_j$ lies in $\Omega$. A point of $Q_j$ is a convex combination of the corners, and there the $f_n$ converge. So $f_n \le b$ on $Q_j$ with a number $b$ for all $n$. By convexity $f_n(\theta) \ge 2 f_n(c_j) - f_n(2 c_j - \theta) \ge 2 f_n(c_j) - b$. So $\lvert f_n \rvert \le b'$ on all $Q_j$ for all $n$.
 
 *Slopes.* Let $\theta \ne \theta'$ be in $Q_j'$. Extend the segment from $\theta$ to $\theta'$ beyond $\theta'$ by the length $r_j$. It stays in $Q_j$. The slopes of a convex function grow along the segment, so $f_n(\theta') - f_n(\theta) \le \frac{2 b'}{r_j} \lvert \theta' - \theta \rvert$. The points can change roles. So all $f_n$ have a common Lipschitz constant $L$ on all $Q_j'$. The same proof works for $M$, with a larger $L$ if necessary.
 
@@ -84,7 +86,7 @@ Let $M_n$, $M$ and $\Omega$ be as in @lem:mzes-convexity, and let $M$ have exact
 ::: proof
 Let $\varepsilon > 0$ be so small that the closed ball $B$ around $\theta_0$ with the radius $\varepsilon$ lies in $\Omega$. The function $M$ is continuous, so $\eta = \min_{\partial B} M - M(\theta_0) > 0$. By @lem:mzes-convexity the event $A_n = \{\sup_B \lvert M_n - M \rvert \le \eta/3\}$ has a chance that goes to $1$. On $A_n$ each $h \in \partial B$ has $M_n(h) - M_n(\theta_0) \ge \eta/3$. Let $\theta \in \Omega$ lie outside $B$. The segment from $\theta_0$ to $\theta$ meets $\partial B$ in a point $h = (1 - t) \theta_0 + t \theta$ with $0 < t < 1$. Convexity gives $M_n(h) \le (1 - t) M_n(\theta_0) + t M_n(\theta)$, so on $A_n$
 $$ M_n(\theta) - M_n(\theta_0) \ge \tfrac1t \big( M_n(h) - M_n(\theta_0) \big) \ge \tfrac\eta3 . $$ {#eq:mzes-cone}
-So on $A_n$ the continuous function $M_n$ has a lowest point in $B$, and each point outside $B$ is higher than the infimum by at least $\eta/3$. This proves part 2 and the first half of part 1. For the choice in part 1 number the rational points of $\Omega$. Let $\hat\theta_n$ be the first one with $M_n(\hat\theta_n) \le \max(\inf M_n, -n) + \frac1n$.
+So on $A_n$ the continuous function $M_n$ has a lowest point in $B$, and each point outside $B$ is higher than the infimum by at least $\eta/3$. This proves part 2 and the first half of part 1. For the choice in part 1 number the rational points of $\Omega$. Let $\hat\theta_n$ be the first one with $M_n(\hat\theta_n) \le \max(\inf M_n, -n) + \frac1n$. On $A_n$ the infimum is at least $M(\theta_0) - \frac\eta3$, so for large $n$ the maximum is $\inf M_n$.
 :::
 
 ::: example ex:mzes-median-consistent (The median needs no moments)

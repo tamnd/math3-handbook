@@ -10,7 +10,7 @@ Let $T$ be a map from laws to numbers. For example, $T(P)$ is the median of $P$.
 $$ \operatorname{IF}(x) = \lim_{t \downarrow 0} \frac{T((1 - t) P + t \delta_x) - T(P)}{t} , $$ {#eq:mzes-influence}
 where it exists, and $\delta_x$ is the law with all mass at $x$. Its largest size $\sup_x \lvert \operatorname{IF}(x) \rvert$ is the **gross error sensitivity**. Frank Hampel introduced this curve [@hampel1974].
 
-Let $T(P)$ be a zero $\theta_0$ of $P \psi_\theta$. We look for the zero $\theta(t)$ of $(1 - t) P \psi_\theta + t \psi_\theta(x)$. If $P \psi_\theta$ and $\psi_\theta(x)$ are continuously differentiable in $\theta$ near $\theta_0$, and $V \ne 0$, then the implicit function theorem (@thm:implicit-function) gives a differentiable $\theta(t)$ with $-V \theta'(0) + \psi_{\theta_0}(x) = 0$. So $\operatorname{IF}(x) = V^{-1} \psi_{\theta_0}(x)$. This is the function in @eq:mzes-linear. So for the estimators of Sections 5.4 and 5.7 the variance of the limit law is $P \operatorname{IF}^2$. For a general map $T$ the influence function does not prove a limit law.
+Let $T(P)$ be a zero $\theta_0$ of $P \psi_\theta$. We look for the zero $\theta(t)$ of $(1 - t) P \psi_\theta + t \psi_\theta(x)$. If $P \psi_\theta$ and $\psi_\theta(x)$ are continuously differentiable in $\theta$ near $\theta_0$, and $V \ne 0$, then the implicit function theorem (@thm:implicit-function) gives a differentiable $\theta(t)$ with $-V \theta'(0) + \psi_{\theta_0}(x) = 0$. So $\operatorname{IF}(x) = V^{-1} \psi_{\theta_0}(x)$. This is the function in @eq:mzes-linear. So for the estimators of Section 5.4 the variance of the limit law is $P \operatorname{IF}^2$. By the table below this also holds for the median and for Huber's estimator at the standard normal law. For a general map $T$ the influence function does not prove a limit law.
 
 ::: example ex:mzes-influence (Five influence functions at the standard normal law)
 Let $z = 0.6745$ be the upper quartile of $N(0, 1)$. @fig:mzes-influence shows the five functions.
@@ -32,7 +32,7 @@ Influence functions at $N(0, 1)$. (a) Four estimators of the center: the mean (t
 
 ## The share of wrong data
 
-Let $m$ be the least number with this property: if we replace $m$ of the $n$ data by arbitrary numbers, the estimate can be undefined or as large as we like in absolute value. The breakdown point of the estimate for these data is $\frac mn$. Hampel studied this number for laws [@hampel1971]. Huber's estimate is here the center of the interval of all zeros of $\sum_i \max(-c, \min(c, x_i - \theta))$, for a fixed cut $c > 0$ or for $c = 1.4826 \, k \operatorname{MAD}$. If the MAD is $0$, we take the median.
+Replace $m$ of the $n$ data by arbitrary numbers. Let $m$ be the least number for which the estimate can then be undefined, or as large as we like in absolute value. The breakdown point of the estimate for these data is $\frac mn$. Hampel studied this number for laws [@hampel1971]. Huber's estimate is here the center of the interval of all zeros of $\sum_i \max(-c, \min(c, x_i - \theta))$, for a fixed cut $c > 0$ or for $c = 1.4826 \, k \operatorname{MAD}$. If the MAD is $0$, we take the median.
 
 ::: proposition prop:mzes-breakdown (Breakdown points) {lean="none: Mathlib has the median of a law, but no breakdown points"}
 For every $n$ data the breakdown points are:
@@ -58,7 +58,7 @@ For the MAD both directions matter: a scale $0$ is as useless as an infinite one
 
 ## Center and scale together
 
-In practice the scale is estimated too. Let $\psi_1$ be odd, let $\psi_2$ be even, and let $\theta$ and $\sigma$ solve $P_n \psi_1(\frac{x - \theta}{\sigma}) = 0$ and $P_n \psi_2(\frac{x - \theta}{\sigma}) = 0$. For a law that is symmetric about $\theta_0$ the mean of $\psi_1 \psi_2$ is $0$. For smooth functions the mixed derivatives in $V$ are means of the odd functions $u \psi_1'(u)$ and $\psi_2'(u)$, so they are $0$ too. So $V$ and $S$ are diagonal, and the error of the scale does not enter the limit law of the center. @exr:mzes-huber-scale proves this for Huber's estimator with any scale that has an error of the order $1/\sqrt n$. For skew laws the scale does enter.
+In practice the scale is estimated too. Let $\psi_1$ be odd, let $\psi_2$ be even, and let $\theta$ and $\sigma$ solve $P_n \psi_1(\frac{x - \theta}{\sigma}) = 0$ and $P_n \psi_2(\frac{x - \theta}{\sigma}) = 0$. For a law that is symmetric about $\theta_0$ the mean of $\psi_1 \psi_2$ is $0$. For smooth functions the mixed derivatives in $V$ are means of the odd functions $u \psi_1'(u)$ and $\psi_2'(u)$, so they are $0$ too. So $V$ and $S$ are diagonal, and the error of the scale does not enter the limit law of the center. @exr:mzes-huber-scale proves this for Huber's estimator with any scale that has an error of the order $1/\sqrt n$. For skew laws the scale can enter.
 
 ::: check chk:mzes-robustness
 1. For which $n$ is the breakdown point of the median exactly $\frac12$?

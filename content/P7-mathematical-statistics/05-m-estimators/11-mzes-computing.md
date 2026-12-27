@@ -5,7 +5,7 @@ title: Computing
 Huber's estimate is a weighted mean: its equation is $\sum_i w_i (x_i - \theta) = 0$ with $w_i = \psi(x_i - \theta)/(x_i - \theta)$. The weights depend on $\theta$, so we compute the two in turn. This method is called iteratively reweighted least squares. Let $w(r) = \min(1, \frac{c}{\lvert r \rvert})$ for a fixed cut $c > 0$, with $w(0) = 1$.
 
 ::: algorithm alg:mzes-irls (Huber's estimate by weighted means)
-Input: data $x_1, \ldots, x_n$, a cut $c$, a start $\theta_0$. Output: a point near a lowest point of $L(\theta) = \sum_i \rho(x_i - \theta)$.
+Input: data $x_1, \ldots, x_n$, a cut $c$, a start (the value $\theta_j$ for $j = 0$). Output: a point near a lowest point of $L(\theta) = \sum_i \rho(x_i - \theta)$.
 
 1. For the present value $\theta_j$ compute the weights $w_i = w(x_i - \theta_j)$.
 2. Let $\theta_{j+1} = \sum_i w_i x_i \big/ \sum_i w_i$.
@@ -36,8 +36,8 @@ for range rounds {
 ::: proof
 *Part 1.* Huber's loss is $\rho(r) = g(r^2)$ with $g'(u) = \frac12 w(\sqrt u)$. This derivative does not grow, so $g$ is concave and lies below its tangents. With $r_i = x_i - \theta_j$ the tangent at $r_i^2$ gives
 $$ \rho(x_i - \theta) \le \rho(r_i) + \tfrac12 w_i \big( (x_i - \theta)^2 - r_i^2 \big) , $$
-with equality for $\theta = \theta_j$. The sum over $i$ is a quadratic function $Q(\theta) \ge L(\theta)$ that touches $L$ at $\theta_j$. Its lowest point is $\theta_{j+1}$. With $w = \sum_i w_i > 0$
-$$ L(\theta_{j+1}) \le Q(\theta_{j+1}) = L(\theta_j) - \tfrac12 w \, (\theta_{j+1} - \theta_j)^2 . $$
+with equality for $\theta = \theta_j$. The sum over $i$ is a quadratic function $Q(\theta) \ge L(\theta)$ that touches $L$ at $\theta_j$. Its lowest point is $\theta_{j+1}$. With $W = \sum_i w_i > 0$
+$$ L(\theta_{j+1}) \le Q(\theta_{j+1}) = L(\theta_j) - \tfrac12 W \, (\theta_{j+1} - \theta_j)^2 . $$
 If $\theta_{j+1} = \theta_j$, then $\sum_i w_i r_i = \sum_i \psi(r_i) = 0$. This sum is $-L'(\theta_j)$, and $L$ is convex, so $\theta_j$ is a lowest point.
 
 *Part 2.* Let $T$ be the map of one round. It is continuous. A subsequence $\theta_{j_l}$ converges to $\theta^*$. The numbers $L(\theta_j)$ do not grow, so they converge. Hence $L(T(\theta^*)) = \lim_l L(\theta_{j_l + 1}) = L(\theta^*)$, and by part 1 $\theta^*$ is a lowest point. After the first round all $\theta_j$ lie between the least and the largest value of the data. So if the lowest point is unique, each subsequence has a further one that converges to it.
@@ -51,7 +51,7 @@ We start at the median $27$ with the cut $c = 1.345 \cdot 4.448 = 5.982$.
 | $\theta$ | $27$ | $27.316$ | $27.369$ | $27.378$ | $27.380$ |
 | $L(\theta)$ | $1297.18$ | $1293.67$ | $1293.57$ | $1293.57$ | $1293.57$ |
 
-In the end the value $-44$ has the weight $0.084$ and $-2$ has $0.204$. For the standard error use @eq:mzes-hats. The matrix $\hat V$ is the share of the data inside the cut, here $\frac{50}{66}$, and $\hat S$ is the mean of the squares of the clipped distances. The result $\sqrt{\hat S / n} \big/ \hat V$ is $0.64$, half of the $1.32$ of the mean. It treats the scale as known. For symmetric laws this makes no difference in the limit (@exr:mzes-huber-scale).
+In the end the value $-44$ has the weight $0.084$ and $-2$ has $0.204$. For the standard error use @eq:mzes-hats. The matrix $\hat V$ is the share of the data inside the cut, here $\frac{50}{66}$, and $\hat S$ is the mean of the squares of the clipped distances. The result $\sqrt{\hat S / n} \big/ \hat V$ is $0.64$, about half of the $1.32$ of the mean. It treats the scale as known. For symmetric laws this makes no difference in the limit (@exr:mzes-huber-scale).
 :::
 
 In regression $\theta$ is a vector, and step 2 is a weighted least squares fit. If $\psi$ is not monotone, the equation can have several zeros. Then use a good start and few steps, as in @thm:mzes-one-step.

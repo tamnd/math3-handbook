@@ -53,7 +53,7 @@ title: Solutions
 :::
 
 ::: answer chk:mzes-huber
-1. For $\varepsilon \to 0$ we have $k \to \infty$, and $\psi_k(y) = y$ on a set that grows to the whole line. The estimator becomes the mean. For $\varepsilon \to 1$ we have $k \to 0$ and $\psi_k / k \to \operatorname{sgn}$. The estimator becomes the median.
+1. For $\varepsilon \to 0$ we have $k \to \infty$, and $\psi_k(y) = y$ on a set that grows to the whole line. At each point $\psi_k / k \to 0$. The estimator becomes the mean. For $\varepsilon \to 1$ we have $k \to 0$ and $\psi_k / k \to \operatorname{sgn}$. The estimator becomes the median.
 2. Because $F_0 = (1 - \varepsilon) \Phi + \varepsilon G$, and the part $\varepsilon G$ cannot be negative.
 3. Since $G([-k, k]) = 0$, the price of $\psi_k$ is the largest one, $1.490$. For the mean the variance is $0.9 + 0.1 \cdot 100^2 = 1000.9$.
 :::

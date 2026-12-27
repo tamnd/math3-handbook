@@ -2,7 +2,7 @@
 title: Newcomb's light
 ---
 
-In 1882 Simon Newcomb measured the speed of light. He sent light to a mirror and back, on a path of about $7.4$ km, and he recorded the time $66$ times [@newcomb1891]. A value $x$ in the table below stands for the time $24.8 + \frac{x}{1000}$ millionths of a second. The values are those of Table 5 of a paper by Stephen Stigler [@stigler1977], in the copy of the R package MASS:
+In 1882 Simon Newcomb measured the speed of light. He sent light to a mirror and back, on a path of about $7.4$ km. One series of his has $66$ recorded times [@newcomb1891]. A value $x$ in the table below stands for the time $24.8 + \frac{x}{1000}$ millionths of a second. The values are those of Table 5 of a paper by Stephen Stigler [@stigler1977], in the copy of the R package MASS:
 
 | Value | $-44$ | $-2$ | 16 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

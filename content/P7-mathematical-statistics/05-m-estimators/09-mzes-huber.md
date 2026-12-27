@@ -47,7 +47,7 @@ The least favorable density $f_0$ for $\varepsilon = 0.1$ (solid) and the densit
 :::
 
 ::: example ex:mzes-huber-table (What the protection costs)
-The table gives $k$ and the largest variance $1/I_0$. The price of the median is $1/(4 f(0)^2)$ if $F$ has a density $f$ that is continuous at $0$, and this is at most $\frac{\pi}{2 (1 - \varepsilon)^2}$.
+The table gives $k$ and the largest variance $1/I_0$. The price of the median is $1/(4 f(0)^2)$ if $F$ has a density $f$ that is continuous at $0$, and this is at most $\frac{\pi}{2 (1 - \varepsilon)^2}$. The last column is the supremum over these $F$ only.
 
 | $\varepsilon$ | $k$ | Huber | Median |
 | --- | --- | --- | --- |
@@ -60,7 +60,7 @@ For the mean the largest variance is $\infty$. The usual cut $k = 1.345$ has the
 :::
 
 ::: pitfall pit:mzes-symmetric (The theorem needs symmetry)
-If the wrong values lie on one side, the target itself moves, and for large $n$ this bias is worse than any variance. In the neighbourhood with every $G$ the median has the least largest bias. For $\varepsilon = 0.1$ it is $0.140$ (@exr:mzes-median-bias).
+If the wrong values lie on one side, the target itself moves, and for large $n$ this bias is worse than any variance. In the neighbourhood with every $G$ the median has the least largest bias among all estimators that move with the data. For $\varepsilon = 0.1$ it is $0.140$ (@exr:mzes-median-bias).
 :::
 
 ::: check chk:mzes-huber

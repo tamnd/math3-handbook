@@ -25,7 +25,7 @@ For the Cauchy law the limit law of the median has the variance $\frac{\pi^2}{4}
 :::
 
 ::: figure fig:mzes-one-step {fig=p7-mzes-one-step width=0.8}
-Errors times $\sqrt n$ for $250$ samples of $n = 100$ values from a Cauchy law. The horizontal axis shows the error of the zero that the steps lead to. The vertical axis shows the error of the median (gray points) and of one step from it (dark points). In $2000$ samples the variances are $2.40$ for the median, $2.02$ for one step and $2.01$ for the zero.
+Errors times $\sqrt n$ for $250$ samples of $n = 100$ values from a Cauchy law. The horizontal axis shows the error of the zero that the steps lead to. The vertical axis shows the error of the median (gray points) and of one step from it (colored points). On the line the two errors are equal. In $2000$ samples the variances are $2.40$ for the median, $2.02$ for one step and $2.01$ for the zero.
 :::
 
 ::: check chk:mzes-one-step

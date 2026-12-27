@@ -5,7 +5,7 @@ title: Two ways to define an estimator
 ## Means under two laws
 
 Let $X_1, X_2, \ldots$ be independent with the law $P$ on a space $\mathcal{X}$. For a function $f$ on $\mathcal{X}$ with values in $\mathbb{R}$, $\mathbb{R}^k$ or a space of matrices we write
-$$ P f = \int f \, dP , \qquad P_n f = \frac1n \sum_{i = 1}^n f(X_i) , \qquad G_n f = \sqrt n \, (P_n f - P f) . $$ {#eq:mzes-means}
+$$ P f = \int f \, dP , \quad P_n f = \frac1n \sum_{i = 1}^n f(X_i) , \quad G_n f = \sqrt n \, (P_n f - P f) . $$ {#eq:mzes-means}
 Here $P_n$ is the empirical law, which gives each data point the mass $\frac1n$. If $f$ is integrable, then $P_n f \to P f$ almost surely (@prop:slaw-iid-truncation). If $f$ has values in $\mathbb{R}^k$ and $P \lvert f \rvert^2 < \infty$, then $G_n f \Rightarrow N(0, \operatorname{Cov}_P f)$ by the central limit theorem (@thm:lind-multivariate).
 
 A sequence of random vectors or matrices is $o_P(1)$ if it converges to $0$ in probability. It is $O_P(1)$ if it is bounded in probability: for each $\varepsilon > 0$ there is a number $M$ such that $P(\lvert Y_n \rvert > M) < \varepsilon$ for all large $n$. A sequence with a limit law is $O_P(1)$, and $o_P(1) \cdot O_P(1) = o_P(1)$. We write $o_P(1/\sqrt n)$ for $o_P(1)/\sqrt n$. Section 6.2 has the full calculus.
@@ -20,7 +20,7 @@ $$ P_n m_{\hat\theta_n} \ge \sup_{\theta \in \Theta} P_n m_\theta - o_P(1) . $$ 
 2. For each $\theta \in \Theta$ let $\psi_\theta \colon \mathcal{X} \to \mathbb{R}^k$ be measurable. The $\hat\theta_n$ are **Z-estimators** for $\psi_\theta$ if they solve the **estimating equation** $P_n \psi_{\hat\theta_n} = 0$ exactly, or up to a small error that each theorem states.
 :::
 
-The supremum in @eq:mzes-near-max need not be measurable. Then it must exceed the left side by at most a measurable variable that is $o_P(1)$. At a largest value in the interior the gradient of a smooth criterion is $0$. So with $\psi_\theta = \nabla_\theta m_\theta$ an M-estimator is a Z-estimator. The converse is false: a zero can be a lowest point.
+The supremum in @eq:mzes-near-max need not be measurable. Then it must exceed the left side by at most a measurable variable that is $o_P(1)$. At a largest value in the interior the gradient of a smooth criterion is $0$. So with $\psi_\theta = \nabla_\theta m_\theta$ an exact highest point in the interior is a Z-estimator. The converse is false: a zero can be a lowest point.
 
 ## A list of examples
 
@@ -50,7 +50,7 @@ Three criteria for Newcomb's data as functions of the center $\theta$: the sum o
 
 ## The target
 
-By the law of large numbers $P_n m_\theta$ is near $P m_\theta$, and $P_n \psi_\theta$ is near $P \psi_\theta$. So the estimator should be near the point $\theta_0$ where $P m_\theta$ is largest, or where $P \psi_\theta = 0$. This point is the *target*. It depends on the criterion and on the law $P$. For a symmetric law the mean and the median have the same target, the center. For a skew law the targets differ, and then the choice of the equation is a choice of the question.
+By the law of large numbers $P_n m_\theta$ is near $P m_\theta$, and $P_n \psi_\theta$ is near $P \psi_\theta$. So the estimator should be near the point $\theta_0$ where $P m_\theta$ is largest, or where $P \psi_\theta = 0$. This point is the *target*. It depends on the criterion and on the law $P$. For a symmetric law with a finite mean and a unique median both have the same target, the center. For a skew law the targets differ in general, and then the choice of the equation is a choice of the question.
 
 We call the target *identified* if it is the only maximum point of $P m_\theta$, or the only zero of $P \psi_\theta$. This is so for maximum likelihood in a right model with an identifiable parameter, as the next section shows. It also shows that this is not enough for consistency.
 
