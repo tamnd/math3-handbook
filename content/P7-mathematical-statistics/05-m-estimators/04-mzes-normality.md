@@ -34,7 +34,7 @@ The proof of @eq:mzes-local-lln for $f = \dot\psi$ covers this mean along the se
 :::
 
 ::: figure fig:mzes-linearization {fig=p7-mzes-linearization width=0.8}
-FIGLIN
+For $30$ simulated values from the Cauchy law with the center $\theta_0 = 0$, the curve is the mean score $P_n \psi_\theta$. The line starts at the height $P_n \psi_{\theta_0} = 0.186$ and has the slope $-V = -\frac12$. Its zero $0.371$ is $V^{-1} P_n \psi_{\theta_0}$, the first term of @eq:mzes-linear without the factor $\sqrt n$. The zero of the curve is $\hat\theta_n = 0.280$.
 :::
 
 The matrix $V$ need not be symmetric, so the transpose in $V^{-\mathsf T} = (V^{-1})^{\mathsf T}$ matters. It is symmetric if $\psi_\theta$ is the gradient of a criterion.

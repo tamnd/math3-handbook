@@ -45,7 +45,7 @@ ALT = ("Two falling curves of a chance with a logarithmic scale from 1 to 0.0001
 
 @figure("p7-mzes-median-of-means", size=(WIDE, 2.0), aspect="auto", alt=ALT)
 def median_of_means(c):
-    c.axes(0, 0.5, -4, 0, xlabel="t", ylabel="", xticks=[0.1, 0.2, 0.3, 0.4, 0.5], yticks=[-4, -3, -2, -1, 0],
+    c.axes(0, 0.5, -4, 0.1, xlabel="t", ylabel="", xticks=[0.1, 0.2, 0.3, 0.4, 0.5], yticks=[-4, -3, -2, -1, 0],
            yticklabels=["10^{-4}", "10^{-3}", "10^{-2}", "10^{-1}", "1"], over=0.02, zero="0", origin=(0, -4))
     c.curve([(0, 0)] + tail(MEAN, CHANCES))
     c.curve([(0, 0)] + tail(MEDIAN, CHANCES), color="ink", dash="dashed", width=0.9)

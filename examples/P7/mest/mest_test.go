@@ -160,6 +160,9 @@ func TestPoisson(t *testing.T) {
 	c, _ := Sandwich(data, poisson, z)
 	near(t, "usual", usual, 0.064, 0.0005)
 	near(t, "sandwich", math.Sqrt(c[1][1]), 0.136, 0.0005)
+	half := 1.96 * math.Sqrt(c[1][1])
+	near(t, "interval low", math.Exp(z[1]-half), 0.456, 0.0005)
+	near(t, "interval high", math.Exp(z[1]+half), 0.777, 0.0005)
 	t.Logf("slope %.4f usual %.4f sandwich %.4f, var %.2f %.2f", z[1], usual, math.Sqrt(c[1][1]), sd(Breaks[0])*sd(Breaks[0]), sd(Breaks[1])*sd(Breaks[1]))
 }
 
@@ -219,5 +222,13 @@ func TestCauchy(t *testing.T) {
 		}
 		near(t, "zero", z[0], w.zero, 0.005)
 	}
+	step := Median(x)
+	for _, v := range x {
+		u := v - Median(x)
+		step += 2.0 / 6 * 2 * u / (1 + u*u)
+	}
+	near(t, "one step from the median", step, 0.515, 0.0005)
+	z, _ := Solve(x, eq, []float64{0.5})
+	near(t, "middle zero", z[0], 0.509, 0.0005)
 	near(t, "chance of a far zero", math.Exp(-1/math.Pi)/(3*math.Pi), 0.077, 0.0005)
 }

@@ -34,11 +34,11 @@ ALT = ("(a) A solid curve that starts at 0, has its top 0.74 at x = 0.5 and fall
 
 @figure("p7-mzes-wrong-model", size=(FULL, 1.9), panels=2, share=False, aspect="auto", alt=ALT)
 def wrong_model(a, b):
-    a.axes(0, 4, 0, 1.05, xlabel="x", ylabel="", xticks=[1, 2, 3, 4], yticks=[0.5, 1], over=0.05, zero="0")
+    a.axes(0, 4, 0, 1.05, xlabel="x", ylabel="", xticks=[1, 2, 3, 4], yticks=[0.5, 1], over=0.25, zero="0")
     a.curve([(0.04 * i, gamma(0.04 * i)) for i in range(101)])
     a.curve([(0.04 * i, math.exp(-0.04 * i)) for i in range(101)], color="ink", dash="dashed", width=0.9)
     a.caption = "two densities with the mean 1"
-    b.axes(0.3, 3, 0, 0.85, xlabel="\\theta", ylabel="", xticks=[1, 2, 3], yticks=[0.116, 0.4, 0.8], over=0.04, zero="",
+    b.axes(0.3, 3, 0, 0.85, xlabel="\\theta", ylabel="", xticks=[1, 2, 3], yticks=[0.116, 0.4, 0.8], over=0.18, zero="",
            origin=(0.3, 0))
     b.curve([(0.42 + 0.02 * i, entropy(0.42 + 0.02 * i)) for i in range(130)])
     b.helper((0.3, entropy(1)), (1, entropy(1)))

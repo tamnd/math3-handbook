@@ -24,11 +24,11 @@ The start may be inefficient, since its error enters @eq:mzes-one-step-error onl
 ::: example ex:mzes-cauchy-step (From the median to full efficiency)
 For the Cauchy law the limit law of the median has the variance $\frac{\pi^2}{4} = 2.467$ (@ex:mzes-quantiles). The likelihood gives the variance $2$ (@ex:mzes-cauchy-law), so the efficiency of the median is $\frac{8}{\pi^2} = 0.811$. With the information $\frac12$ in place of $\tilde V_n$ the step from the median $\tilde\theta$ is
 $$ \hat\theta = \tilde\theta + \frac2n \sum_{i = 1}^n \frac{2 (x_i - \tilde\theta)}{1 + (x_i - \tilde\theta)^2} . $$ {#eq:mzes-cauchy-step}
-After the step the efficiency is $1$. For the six values of @pit:mzes-several-zeros the median is $0.55$, and the step leads to CAUCHYSTEP. The middle zero is $0.51$.
+After the step the efficiency is $1$. For the six values of @pit:mzes-several-zeros the median is $0.55$, and the step leads to $0.515$. The middle zero is $0.509$.
 :::
 
 ::: figure fig:mzes-one-step {fig=p7-mzes-one-step width=0.8}
-FIGSTEP
+Errors times $\sqrt n$ for $250$ samples of $n = 100$ values from a Cauchy law. The horizontal axis shows the error of the zero that the steps lead to. The vertical axis shows the error of the median (gray points) and of one step from it (dark points). In $2000$ samples the variances are $2.40$ for the median, $2.02$ for one step and $2.01$ for the zero.
 :::
 
 ::: check chk:mzes-one-step

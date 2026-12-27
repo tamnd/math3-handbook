@@ -24,7 +24,7 @@ Let $n = 1008$ and $K = 56$, with $18$ values in a block. Then $e^{-7} < 0.001$,
 :::
 
 ::: figure fig:mzes-median-of-means {fig=p7-mzes-median-of-means width=0.8}
-FIGMOM
+The chance that the error is larger than $t \sigma$, from $200000$ simulated samples with $n = 1008$, for a law with a finite variance and heavy tails. The solid curve is the mean and the dashed curve is the median of $56$ block means. The point is the bound of @ex:mzes-mom.
 :::
 
 ## Better constants and many dimensions

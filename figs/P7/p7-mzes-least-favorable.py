@@ -42,7 +42,7 @@ ALT = ("Two curves with their tops near x = 0, drawn as logarithms. The dashed o
 def least_favorable(c):
     c.axes(-4.6, 4.6, -4, 0, xlabel="x", ylabel="", xticks=[-4, -2, 2, 4], yticks=[-4, -3, -2, -1, 0],
            yticklabels=["10^{-4}", "10^{-3}", "10^{-2}", "10^{-1}", "1"], over=0.2, zero="", origin=(-4.6, -4))
-    pts = [-4.2 + 0.05 * i for i in range(169)]
+    pts = [-4.05 + 0.05 * i for i in range(163)]
     c.curve([(x, math.log10(density(x))) for x in pts], color="ink", dash="dashed", width=0.9)
     c.curve([(-4.6, math.log10(least(4.6))), (-K, math.log10(least(K)))] + [(x, math.log10(least(x))) for x in pts if abs(x) < K]
             + [(K, math.log10(least(K))), (4.6, math.log10(least(4.6)))])

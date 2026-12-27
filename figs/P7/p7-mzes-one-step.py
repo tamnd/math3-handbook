@@ -34,7 +34,7 @@ ALT = ("A square cloud of points along the diagonal from the lower left to the u
 
 @figure("p7-mzes-one-step", size=(WIDE, 2.6), aspect="equal", alt=ALT)
 def one_step(c):
-    c.axes(-4.6, 4.6, -4.6, 4.6, xlabel="", ylabel="", xticks=[-4, -2, 2, 4], yticks=[-4, -2, 2, 4], over=0.3, zero="",
+    c.axes(-4.6, 4.6, -4.6, 4.6, xlabel="", ylabel="", xticks=[-4, -2, 0, 2, 4], yticks=[-4, -2, 0, 2, 4], over=0.3, zero="",
            origin=(-4.6, -4.6))
     c.segment((-4.6, -4.6), (4.6, 4.6), color="ink", width=0.4)
     c.scatter([(float(z), float(m)) for z, m in zip(Z[:SHOWN], M[:SHOWN])], color="muted", r=0.9)

@@ -45,7 +45,7 @@ ALT = ("Three curves over the centers from 20 to 34, all 0 at their lowest point
 
 @figure("p7-mzes-criteria", size=(WIDE, 1.9), aspect="auto", alt=ALT)
 def criteria(c):
-    c.axes(20, 34.3, 0, 1.03, xlabel="\\theta", ylabel="", xticks=[20, 22, 24, 26, 28, 30, 32, 34], yticks=[0.5, 1], over=0.05,
+    c.axes(20, 34.3, 0, 1.22, xlabel="\\theta", ylabel="", xticks=[20, 22, 24, 26, 28, 30, 32, 34], yticks=[0.5, 1], over=0.05,
            zero="", origin=(20, 0))
     c.curve([(t, scaled("squares", t)) for t in GRID])
     c.curve([(t, scaled("absolute", t)) for t in GRID], color="ink", dash="dashed", width=0.9)
