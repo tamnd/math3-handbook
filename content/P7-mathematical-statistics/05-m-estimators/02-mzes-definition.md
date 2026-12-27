@@ -52,7 +52,7 @@ Three criteria for Newcomb's data as functions of the center $\theta$: the sum o
 
 By the law of large numbers $P_n m_\theta$ is near $P m_\theta$, and $P_n \psi_\theta$ is near $P \psi_\theta$. So the estimator should be near the point $\theta_0$ where $P m_\theta$ is largest, or where $P \psi_\theta = 0$. This point is the *target*. It depends on the criterion and on the law $P$. For a symmetric law the mean and the median have the same target, the center. For a skew law the targets differ, and then the choice of the equation is a choice of the question.
 
-We call the target *identified* if it is the only maximum point of $P m_\theta$, or the only zero of $P \psi_\theta$. This is so for maximum likelihood in a right model with an identifiable parameter, as the next section shows. It also shows that this alone is not enough for consistency.
+We call the target *identified* if it is the only maximum point of $P m_\theta$, or the only zero of $P \psi_\theta$. This is so for maximum likelihood in a right model with an identifiable parameter, as the next section shows. It also shows that this is not enough for consistency.
 
 ::: check chk:mzes-definition
 1. Which $\psi_\theta$ belongs to the pair (mean, variance) with $\theta = (\mu, v)$?

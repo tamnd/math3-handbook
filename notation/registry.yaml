@@ -355,6 +355,8 @@ symbols:
     concept: vector-space
     volume: A1
     local:
+      - scope: P7/05-m-estimators
+        meaning: 'the contamination neighbourhood of the normal law with the share \varepsilon'
       - scope: G8/11-symmetric-spaces
         meaning: the positive definite symmetric real n x n matrices with the affine-invariant metric
       - scope: C3/11-gmres
@@ -1217,6 +1219,8 @@ symbols:
     concept: sample-covariance
     volume: A1
     local:
+      - scope: P7/05-m-estimators
+        meaning: 'the matrix P \psi \psi^T at the target \theta_0, the covariance matrix of the estimating function'
       - scope: P7/02-decision-theory
         meaning: 'the risk set of a decision problem with finitely many parameters'
       - scope: D14/02-np-revisited
@@ -6762,6 +6766,8 @@ symbols:
     concept: bunch-kaufman-pivoting
     volume: C3
     local:
+      - scope: P7/05-m-estimators
+        meaning: 'the mean of \psi(X - \theta_0 - s) as a function of s'
       - scope: A8/08-symmetric-group
         meaning: a partition of n, as lambda = (lambda_1, lambda_2, ...)
       - scope: C3/05-singular-value-decomposition
@@ -7956,6 +7962,8 @@ symbols:
     concept: element-minimal-polynomial
     volume: A5
     local:
+      - scope: P7/05-m-estimators
+        meaning: 'the criterion of an M-estimator, as m_\theta'
       - scope: C4/08-newton-quasi-newton
         meaning: the quadratic model m_k(p) of f around the point x_k
       - scope: G6/02-branched-coverings
@@ -9848,6 +9856,8 @@ symbols:
     concept: halting-set
     volume: F5
     local:
+      - scope: P7/05-m-estimators
+        meaning: 'the number of the blocks of the median of means'
       - scope: P7/01-models-sufficiency
         meaning: 'the convex support of the statistic T of an exponential family'
       - scope: C3/13-preconditioning
@@ -10458,6 +10468,8 @@ symbols:
     concept: division-polynomial
     volume: T4
     local:
+      - scope: P7/05-m-estimators
+        meaning: 'the estimating function of a Z-estimator, as \psi_\theta'
       - scope: P7/04-optimal-tests
         meaning: 'the test with a window of the width \alpha that starts at a on the scale of probabilities, as \psi_a'
       - scope: T2/08-quadratic-fields
@@ -10740,6 +10752,8 @@ symbols:
     concept: volterra-operator
     volume: N7
     local:
+      - scope: P7/05-m-estimators
+        meaning: 'the matrix -P \dot\psi at the target \theta_0'
       - scope: P7/02-decision-theory
         meaning: 'the smallest largest risk of all rules, the minimax value'
       - scope: P5/04-equipartition
@@ -11316,6 +11330,8 @@ symbols:
     meaning: a ratio of two probabilities or two rates
     volume: P3
     local:
+      - scope: P7/05-m-estimators
+        meaning: 'the loss of an M-estimator, and its values \rho(x - \theta)'
       - scope: C4/12-nonconvex
         meaning: the Lipschitz constant rho of the Hessian matrix of f
       - meaning: the ratio q/p in the gambler's ruin
@@ -11433,6 +11449,8 @@ symbols:
     meaning: the function x \mapsto \int f(y) \, P(x, dy)
     volume: P3
     local:
+      - scope: P7/05-m-estimators
+        meaning: 'the mean of f under P, the integral of f with respect to P'
       - scope: P8/09-vc-dimension
         meaning: 'the integral of f with respect to the law P'
       - scope: P4/03-harmonic-drift
@@ -17772,4 +17790,15 @@ symbols:
   # P7 Mathematical Statistics, Chapter 4
   - latex: '\phi^*'
     meaning: a best test for the problem in question
+    volume: P7
+  # P7 Mathematical Statistics, Chapter 5
+  - latex: 'P_n f'
+    meaning: 'the mean of f over the data X_1, ..., X_n, the integral with respect to the empirical law P_n'
+    volume: P7
+  - latex: 'G_n f'
+    meaning: 'the scaled difference \sqrt n (P_n f - P f)'
+    volume: P7
+  - latex: '\operatorname{IF}(.)'
+    meaning: 'the influence function of a map T from laws to numbers at a law P, as \operatorname{IF}(x)'
+    concept: influence-function
     volume: P7

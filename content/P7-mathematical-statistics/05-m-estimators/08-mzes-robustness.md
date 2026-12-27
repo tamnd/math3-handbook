@@ -6,11 +6,11 @@ How much can a few wrong values change an estimate? From here on $\theta$ is one
 
 ## The influence of one value
 
-Let $T$ be a map from laws to numbers, for example $T(P) = $ the median of $P$. The estimate is $T(P_n)$. The **influence function** of $T$ at $P$ is the derivative
+Let $T$ be a map from laws to numbers. For example, $T(P)$ is the median of $P$. The estimate is $T(P_n)$. The **influence function** of $T$ at $P$ is the derivative
 $$ \operatorname{IF}(x) = \lim_{t \downarrow 0} \frac{T((1 - t) P + t \delta_x) - T(P)}{t} , $$ {#eq:mzes-influence}
 where it exists, and $\delta_x$ is the law with all mass at $x$. Its largest size $\sup_x \lvert \operatorname{IF}(x) \rvert$ is the **gross error sensitivity**. Frank Hampel introduced this curve [@hampel1974].
 
-Let $T(P)$ be a zero $\theta_0$ of $P \psi_\theta$. We look for the zero $\theta(t)$ of $(1 - t) P \psi_\theta + t \psi_\theta(x)$. If $P \psi_\theta$ and $\psi_\theta(x)$ are continuously differentiable in $\theta$ near $\theta_0$, and $V \ne 0$, then the implicit function theorem (@thm:implicit-function) gives a differentiable $\theta(t)$ with $-V \theta'(0) + \psi_{\theta_0}(x) = 0$. So $\operatorname{IF}(x) = V^{-1} \psi_{\theta_0}(x)$. This is the function in @eq:mzes-linear. So for the estimators of Sections 5.4 and 5.7 the variance of the limit law is $P \operatorname{IF}^2$. For a general map $T$ the influence function alone does not prove a limit law.
+Let $T(P)$ be a zero $\theta_0$ of $P \psi_\theta$. We look for the zero $\theta(t)$ of $(1 - t) P \psi_\theta + t \psi_\theta(x)$. If $P \psi_\theta$ and $\psi_\theta(x)$ are continuously differentiable in $\theta$ near $\theta_0$, and $V \ne 0$, then the implicit function theorem (@thm:implicit-function) gives a differentiable $\theta(t)$ with $-V \theta'(0) + \psi_{\theta_0}(x) = 0$. So $\operatorname{IF}(x) = V^{-1} \psi_{\theta_0}(x)$. This is the function in @eq:mzes-linear. So for the estimators of Sections 5.4 and 5.7 the variance of the limit law is $P \operatorname{IF}^2$. For a general map $T$ the influence function does not prove a limit law.
 
 ::: example ex:mzes-influence (Five influence functions at the standard normal law)
 Let $z = 0.6745$ be the upper quartile of $N(0, 1)$.
@@ -32,7 +32,7 @@ Influence functions at $N(0, 1)$. (a) Four estimators of the center: the mean (t
 
 ## The share of wrong data
 
-The breakdown point of an estimate for given data $x_1, \ldots, x_n$ is $\frac{m}{n}$, where $m$ is the least number with this property: if $m$ of the values are replaced by arbitrary numbers, the estimate can be as large as we like in absolute value, or undefined. Hampel studied this number for laws [@hampel1971]. Huber's estimate is here the center of the interval of all zeros of $\sum_i \max(-c, \min(c, x_i - \theta))$, for a fixed cut $c > 0$ or for $c = 1.4826 \, k \operatorname{MAD}$. If the MAD is $0$, we take the median.
+Let $m$ be the least number with this property: if we replace $m$ of the $n$ data by arbitrary numbers, the estimate can be undefined or as large as we like in absolute value. The breakdown point of the estimate for these data is $\frac mn$. Hampel studied this number for laws [@hampel1971]. Huber's estimate is here the center of the interval of all zeros of $\sum_i \max(-c, \min(c, x_i - \theta))$, for a fixed cut $c > 0$ or for $c = 1.4826 \, k \operatorname{MAD}$. If the MAD is $0$, we take the median.
 
 ::: proposition prop:mzes-breakdown (Breakdown points) {lean="none: Mathlib has the median of a law, but no breakdown points"}
 For every $n$ data the breakdown points are:
