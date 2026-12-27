@@ -74,7 +74,7 @@ $$ |d_s|^2 \le \Bigl(\sum_{k + l = s}\frac1{kl}\Bigr)\sum_{k + l = s}kl\,|x_k|^2
 The first factor is at most $1$. Indeed $\frac1{kl} = \frac1s(\frac1k + \frac1l)$, so the sum over all $k, l \ge 1$ with $k + l = s$ is $\frac2s\bigl(1 + \frac12 + \dots + \frac1{s - 1}\bigr)$. The bracket is at most $\frac s2$: it is $1$ for $s = 2$ and $\frac32$ for $s = 3$. When $s \ge 3$ grows by $1$, the bracket grows by $\frac1s \le \frac12$. So by @eq:nsqz-parseval
 $$ \int|x|^4 = \int|x^2|^2 = \sum_s|d_s|^2 \le \sum_{k, l}kl\,|x_k|^2|x_l|^2 = \Bigl(\sum_k k|x_k|^2\Bigr)^2 . $$
 
-*Several coordinates.* Let $x = (x^1, \dots, x^n)$, and let $S_j = \sum_k k|x_k^j|^2$. Then $|x|^2 = \sum_j|x^j|^2$ is a sum of continuous functions. By the triangle inequality for the norm $\lVert \cdot \rVert_2$ and by the first part,
+*Several coordinates.* Let $x = (x^1, \dots, x^n)$, where the upper index now numbers the coordinates, and let $S_j = \sum_k k|x_k^j|^2$. Then $|x|^2 = \sum_j|x^j|^2$ is a sum of continuous functions. By the triangle inequality for the norm $\lVert \cdot \rVert_2$ and by the first part,
 $$ \lVert\, |x|^2\, \rVert_2 \le \sum_j\lVert\, |x^j|^2\, \rVert_2 = \sum_j\Bigl(\int|x^j|^4\Bigr)^{1/2} \le \sum_jS_j = \sum_k k|x_k|^2 . $$
 The square of this is @eq:nsqz-l4.
 :::

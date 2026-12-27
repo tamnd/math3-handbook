@@ -32,7 +32,7 @@ The supremum of the fractions of $B^4(1)$ that $k$ equal balls fill is given by 
 McDuff and Polterovich found the numbers for $k \le 9$ in 1994, and Biran proved the last sentence in 1997 [@mcduffpolterovich1994; @biran1997]. A survey of Hutchings has the table [@hutchings2011b]. The proofs turn balls into points of a complex surface, and holomorphic spheres through these points give the bounds.
 
 ::: example ex:nsqz-packing-check (What the two bounds explain)
-For $k$ equal balls of the radius $r$ in $B^4(1)$ the fraction is $kr^4$. For $k = 7$ the table gives $7 \cdot \frac9{64} = \frac{63}{64}$, and for $k = 8$ it gives $8 \cdot \frac{36}{289} = \frac{288}{289}$. The two ball theorem gives $r^2 \le \frac12$ for $k \ge 2$, so the fraction is at most $\frac k4$. This explains the entries for $k = 2, 3, 4$. For $k = 5$ the bound $\frac54$ is weaker than the volume bound, and the true value $\frac45$ lies below both. So five balls know a restriction that no two of them see.
+For $k$ equal balls of the radius $r$ in $B^4(1)$ the fraction is $kr^4$. For $k = 7$ the table gives $7 \cdot \frac9{64} = \frac{63}{64}$, and for $k = 8$ it gives $8 \cdot \frac{36}{289} = \frac{288}{289}$. The two ball theorem gives $r^2 \le \frac12$ for $k \ge 2$, so the fraction is at most $\frac k4$. This explains why the entries are not larger for $k = 2, 3, 4$. For $k = 5$ the bound $\frac54$ is weaker than the volume bound, and the true value $\frac45$ lies below both. So five balls know a restriction that no two of them see.
 :::
 
 ::: figure fig:nsqz-packing {fig=g16-nsqz-packing width=0.95}

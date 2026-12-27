@@ -36,7 +36,7 @@ Let $\varphi \colon B^{2n}(r) \to \mathbb{R}^{2n}$ be a symplectic embedding. Th
 Suppose that the shadow lies in a disc with the center $c$ and a radius $s < r$. Take $s'$ with $s < s' < r$. The translation by $-c$ in the plane of $(q_1, p_1)$ is symplectic. After it the shadow lies in the open disc $|z_1| < s'$. So we have a symplectic embedding of $B^{2n}(r)$ in $Z(s')$, and $s' < r$. This contradicts @thm:nsqz-gromov.
 :::
 
-So at each time the cloud of @sec:nsqz-opening has a shadow that does not fit into a disc of a radius less than $1$. The corollary speaks of discs and not of the area of the shadow. A long snake could have a small area and still fit into no small disc. In fact this does not happen. *Stated*: the area of the shadow is at least $\pi r^2$ for each symplectic embedding, and this is a reformulation of Gromov's theorem [@abbondandolo2013]. The step from the corollary to this statement uses a map of the plane that keeps area and brings a shadow of small area into a small disc.
+So at each time the cloud of @sec:nsqz-opening has a shadow that does not fit into a disc of a radius less than $1$. The corollary speaks of discs and not of the area of the shadow. A long snake could have a small area and still fit into no small disc. In fact this does not happen. *Stated*: the area of the shadow is at least $\pi r^2$ for each symplectic embedding, and this is a reformulation of Gromov's theorem [@abbondandolo2013]. The step from the corollary to this statement uses an embedding of the shadow in the plane. It keeps area and puts a shadow of small area into a small disc. The shadow can have holes, so this embedding need not extend to the plane.
 
 One can ask the same for the projection to the space of $(z_1, \dots, z_k)$ with $1 < k < n$ and its volume of dimension $2k$. For linear symplectic maps the volume of the shadow is at least that of the ball $B^{2k}(r)$. For general embeddings it can be as small as we like. Both facts are in the same paper, and we do not use them.
 
@@ -45,7 +45,7 @@ Let $V(q_1, q_2)$ be a smooth function on $\mathbb{R}^2$. The shear
 $$ \varphi(q_1, p_1, q_2, p_2) = \Bigl(q_1,\ p_1 + \frac{\partial V}{\partial q_1},\ q_2,\ p_2 + \frac{\partial V}{\partial q_2}\Bigr) $$ {#eq:nsqz-shear}
 is the flow of $-V$ at the time $1$, so it is symplectic. Take $V = aq_1q_2 + \frac43q_1^3$. The new $p_1$ is $p_1 + aq_2 + 4q_1^2$. For a fixed $q_1$ with $|q_1| < 1$ the number $p_1 + aq_2$ runs over the interval of all $x$ with $x^2 < (1 + a^2)(1 - q_1^2)$. So the shadow of $B^4(1)$ is the set
 $$ \bigl\{ (q_1, y) : |q_1| < 1,\ |y - 4q_1^2| < \sqrt{(1 + a^2)(1 - q_1^2)} \bigr\} , $$ {#eq:nsqz-shear-shadow}
-and its area is $\pi\sqrt{1 + a^2}$. For $a = 0$ the shadow is a bent strip from the height $-1$ to more than $4$, and at $q_1 = .9$ it is thinner than $\frac1{10}$. Its area is $\pi$.
+and its area is $\pi\sqrt{1 + a^2}$. For $a = 0$ the shadow is a bent strip from the height $-1$ to more than $4$, and near $q_1 = .9$ a segment shorter than $\frac1{10}$ crosses it from edge to edge. Its area is $\pi$.
 
 For each $V$ the shadow of the ball under @eq:nsqz-shear has at least the area $\pi$. The points of the ball with a fixed $q_1$ and $q_2 = 0$ give an interval of the length $2\sqrt{1 - q_1^2}$ in the shadow, and the integral of these lengths is $\pi$. This argument needs no theorem, but it uses the special form of the map.
 :::
