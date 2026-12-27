@@ -33,7 +33,7 @@ def flow(x, t, n=800):
     return z.T
 
 
-S = np.linspace(0, 1, 4001)
+S = np.linspace(0, 1, 16001)
 CURVES = [flow(S, t) for t in TIMES]
 ZEROS = []
 for w in CURVES:
@@ -61,7 +61,11 @@ def pieces(w):
     yield np.array(run) - [cell, 0]
 
 
-ALT = "TODO"
+ALT = (
+    "Two pictures of a cylinder, cut open, with a horizontal black line O and gray sides. (a) A blue curve that "
+    "is a graph over the line. It rises to one high hump, then stays below the line, and it meets the line in two "
+    "black dots. (b) A long blue curve that turns back several times. It meets the line in four black dots."
+)
 
 
 @figure("g16-genf-zero-section", size=(5.0, 2.2), panels=2, alt=ALT, aspect="auto")
@@ -74,7 +78,9 @@ def zero(a, b):
             c.segment((x, -top), (x, top), color="muted", width=style.AXIS)
         for run in pieces(w):
             if len(run) > 2:
-                c.path(np.concatenate([run[:-1:12], run[-1:]]), color="series1", width=1.3)
+                s = np.append(0, np.cumsum(np.hypot(*np.diff(run / [1, 2 * top], axis=0).T)))
+                keep = np.searchsorted(s, np.linspace(0, s[-1], 240))
+                c.path(run[np.minimum(keep, len(run) - 1)], color="series1", width=1.3)
         for x in zs:
             c.point((x, 0), r=2.2)
         c.label((0, 0), "O", pos="left", size="footnotesize")

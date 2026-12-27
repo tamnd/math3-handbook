@@ -58,7 +58,13 @@ def flat(x, y):
 
 
 YS = np.linspace(-1, 1, 41)
-ALT = "TODO"
+ALT = (
+    "(a) A ring between two black circles. Twelve blue curves go from the inner circle to the outer circle and "
+    "wind around the ring in the same way. Two black dots lie in the middle of the ring, one on the left and one "
+    "on the right. (b) A horizontal strip with black boundary lines and five dashed vertical segments. Five blue "
+    "curves cross the strip from the lower left to the upper right. The first, the third and the fifth curve meet "
+    "their dashed segment in a black dot at half the height."
+)
 
 
 @figure("g16-genf-ring", size=(5.2, 2.4), panels=2, share=False, ratios=(1, 1.35), alt=ALT)

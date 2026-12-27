@@ -24,6 +24,7 @@ def contour(f, level, box, n=80):
     """The level line of f in the box, as polylines: linear crossings on the edges of a triangulated grid."""
     x0, x1, y0, y1 = box
     v = f(np.linspace(x0, x1, n + 1)[:, None], np.linspace(y0, y1, n + 1)[None, :]) - level
+    v = np.where(v == 0, 1e-12, v)
     link, where = {}, {}
 
     def cut(p, q):
@@ -69,7 +70,12 @@ def edge(f):
     return xs[ys[k] < R], ys[k][ys[k] < R]
 
 
-ALT = "TODO"
+ALT = (
+    "Two squares with gray level lines. (a) The level lines are smooth hyperbolas that open to the left, to the "
+    "right, to the top and to the bottom. The regions at the top and at the bottom are shaded blue and have a "
+    "thick blue boundary. (b) The level lines are wavy, and one more small closed line goes around the center. "
+    "Again there is one shaded region at the top and one at the bottom, now with wavy boundaries."
+)
 
 
 @figure("g16-genf-quadratic", size=(5.0, 2.6), panels=2, alt=ALT)

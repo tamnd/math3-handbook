@@ -70,8 +70,12 @@ area = -sum(p[0] * q[1] - p[1] * q[0] for p, q in zip(STAIRS, STAIRS[1:] + STAIR
 assert math.isclose(area, sum(Z[j][1] * (Z[(j + 1) % N][0] - Z[j][0]) for j in range(N)), abs_tol=1e-12)
 
 POSA = ("below", "left", "above left", "above", "right", "right")
-POSB = ("below", "left", "left", "above", "right", "right")
-ALT = "TODO"
+POSB = ("below", "right", "left", "above", "right", "right")
+ALT = (
+    "Two closed paths with six black dots, z with the indices 0 to 5. (a) At each dot a solid blue arrow starts, "
+    "and a dashed orange line joins its tip to the next dot. (b) Six solid blue arrows go from each dot directly "
+    "to the next dot and close up. Dotted gray stairs with horizontal and vertical parts join the same dots."
+)
 
 
 @figure("g16-genf-steps", size=(5.0, 2.5), panels=2, share=False, alt=ALT)

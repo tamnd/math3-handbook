@@ -47,7 +47,13 @@ def side(s):
     return [(s * R, -SMALL[-1][1])] + [(s * x, -y) for x, y in SMALL[::-1]] + [(s * x, y) for x, y in SMALL]
 
 
-ALT = "TODO"
+ALT = (
+    "Two squares with a saddle point at the center. (a) A dark blue region B on the left and one on the right, "
+    "each with a curved boundary. A light blue region Y between them fills the space between an upper and a lower "
+    "curve. A dashed square P stands around the center. (b) The same, but the light region W ends at the dashed "
+    "square. Twelve orange arrows, three near each corner of the dashed square, go outward to the left and the "
+    "right, toward the dark regions."
+)
 
 
 @figure("g16-genf-morse", size=(5.0, 2.6), panels=2, alt=ALT)

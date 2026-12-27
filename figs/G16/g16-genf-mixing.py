@@ -98,7 +98,12 @@ def thin(pts, tol=0.0016):
     return np.concatenate([thin(pts[:k + 1], tol)[:-1], thin(pts[k:], tol)])
 
 
-ALT = "TODO"
+ALT = (
+    "Two squares. (a) A regular grid of five vertical blue lines and five horizontal orange lines. (b) The image "
+    "of the grid under the motion: the lines are stretched into long thin folds, many of them close together "
+    "along two steep bands, with wide curls between. Fourteen black dots mark the points that return to their "
+    "place."
+)
 LINES = [((k / 5, 0), (k / 5, 1), "series1") for k in range(5)]
 LINES += [((0, k / 5), (1, k / 5), "series2") for k in range(5)]
 

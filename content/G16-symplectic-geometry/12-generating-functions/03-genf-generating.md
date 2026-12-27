@@ -125,7 +125,7 @@ $$ \mathcal{A}(z_0, \dots, z_{N - 1}) = \sum_{j = 0}^{N - 1}\Bigl( \langle y_j, 
 @fig:genf-steps shows both kinds of paths. In a general path the point $\Phi_j(z_j)$ is not $z_{j + 1}$.
 
 ::: figure fig:genf-steps {fig=g16-genf-steps width=0.95}
-Closed paths with six corners in the plane for six steps of the shears of the exercises, with $a = b = .2$. (a) A general path. The solid arrows go from $z_j$ to $\Phi_j(z_j)$, and the dashed lines are the jumps to $z_{j + 1}$. (b) A discrete Hamiltonian path. There are no jumps. The dotted stairs go from $(x_j, y_j)$ to $(x_{j + 1}, y_j)$ and then to $(x_{j + 1}, y_{j + 1})$, and their signed area is the first part of the action.
+Closed paths with six corners in the plane for six products of two shears with the amplitude $.2$. (a) A general path. The solid arrows go from $z_j$ to $\Phi_j(z_j)$, and the dashed lines are the jumps to $z_{j + 1}$. (b) A discrete Hamiltonian path. There are no jumps. The dotted stairs go from $(x_j, y_j)$ to $(x_{j + 1}, y_j)$ and then to $(x_{j + 1}, y_{j + 1})$, and their signed area is the first part of the action.
 :::
 
 If we add one vector $k \in \mathbb{Z}^{2n}$ to all corners, then $\mathcal{A}$ does not change. The functions $V_j$ are periodic, and the sum of $x_{j + 1} - x_j$ over the closed path is $0$. So $\mathcal{A}$ is a function on the quotient $X_N = (\mathbb{R}^{2n})^N/\mathbb{Z}^{2n}$.

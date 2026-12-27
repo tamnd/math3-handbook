@@ -31,6 +31,7 @@ def contour(f, level, box, n=80):
     """The level line of f in the box, as polylines: linear crossings on the edges of a triangulated grid."""
     x0, x1, y0, y1 = box
     v = f(np.linspace(x0, x1, n + 1)[:, None], np.linspace(y0, y1, n + 1)[None, :]) - level
+    v = np.where(v == 0, 1e-12, v)
     link, where = {}, {}
 
     def cut(p, q):
@@ -76,7 +77,13 @@ turn = np.unwrap(np.arctan2(*grad(0.05 * np.cos(th), 0.05 * np.sin(th))[::-1]))
 assert math.isclose(turn[-1] - turn[0], -4 * PI, abs_tol=1e-9)
 assert np.allclose(np.array(small(0.01, 0.007)), grad(0.01, 0.007), rtol=2e-3)
 
-ALT = "TODO"
+ALT = (
+    "(a) A square with three black lines through its center: a horizontal one, a vertical one and a falling "
+    "diagonal. They cut it into six sectors with solid blue and dashed orange level lines in turn. Black dots "
+    "mark the center, a point in the upper right with closed solid lines around it, and a point in the lower left "
+    "with closed dashed lines around it. (b) Three gray lines through a black dot, and blue arrows at sixteen "
+    "points of a circle around it and at eight points of a smaller circle."
+)
 
 
 @figure("g16-genf-three", size=(5.0, 2.6), panels=2, share=False, alt=ALT)

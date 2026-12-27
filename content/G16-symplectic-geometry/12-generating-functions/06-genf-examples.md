@@ -18,7 +18,7 @@ $$ \partial_xf = \pi\sin \pi y \, \sin \pi(2x + y) , \qquad \partial_yf = \pi\si
 :::
 
 ::: figure fig:genf-three {fig=g16-genf-three width=0.95}
-The function @eq:genf-three with three critical points. (a) Its level lines on the square $[-\frac12, \frac12]^2$, solid where $f > 0$ and dashed where $f < 0$. The straight lines $f = 0$ meet at the saddle in the center. The dots mark the maximum and the minimum. (b) The arrows of the field of $f$ near $0$. Along a circle around $0$ the arrow turns twice in the opposite sense.
+The function @eq:genf-three with three critical points. (a) Its level lines on the square $[-\frac12, \frac12]^2$, solid where $f > 0$ and dashed where $f < 0$. The straight lines $f = 0$ meet at the saddle in the center. The dots mark the maximum and the minimum. (b) The gradient of $f$ near $0$. Along a circle around $0$ the arrow turns twice in the opposite sense.
 :::
 
 ::: proposition prop:genf-three (Exactly three fixed points) {lean="none: Mathlib has no flows of Hamiltonian fields on the torus"}

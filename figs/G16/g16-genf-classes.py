@@ -1,6 +1,6 @@
 """G16, Chapter 12, fig:genf-classes. The sets E < b for E(u, x) = cos 2 pi u - x^2 on the cylinder.
 
-The program draws u from -1/4 to 3/4, so that the maximum u = 0 and the saddle u = 1/2 are inside. It asserts the two
+The program draws u from -.35 to .65, so that the maximum u = 0 and the saddle u = 1/2 are inside. It asserts the two
 critical points with their values and the signs of the second derivatives, and it counts the parts of the set and of
 its complement on a grid of the cylinder.
 """
@@ -12,7 +12,7 @@ import numpy as np
 from mhb.figlib import figure, style
 
 TAU = 2 * math.pi
-U0, U1, R = -0.25, 0.75, 2.0
+U0, U1, R = -0.35, 0.65, 2.0
 LEVELS = (-1.5, -0.2, 1.3)
 
 
@@ -45,7 +45,12 @@ assert math.isclose(e(0.5, 0), -1) and math.isclose(e(0, 0), 1)
 assert -math.cos(TAU * 0.5) * TAU**2 > 0 > -math.cos(0) * TAU**2
 assert LEVELS[0] < -1 < LEVELS[1] < 1 < LEVELS[2]
 
-ALT = "TODO"
+ALT = (
+    "Three pictures of a cylinder, cut open into a rectangle with black left and right sides. A hollow dot on the "
+    "left marks the maximum, and a solid dot on the right marks the saddle. (a) Two blue regions, one at the top "
+    "and one at the bottom, with a white band between them that is wide at the hollow dot and narrow at the solid "
+    "dot. (b) Everything is blue but a white oval around the hollow dot. (c) The whole rectangle is blue."
+)
 
 
 @figure("g16-genf-classes", size=(5.2, 2.1), panels=3, alt=ALT, aspect="auto")

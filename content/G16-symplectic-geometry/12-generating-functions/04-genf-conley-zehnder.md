@@ -13,7 +13,7 @@ Let $m \ge 1$, $k \ge 0$ and $X = T^m \times \mathbb{R}^k$ with the points $(u, 
 By @prop:genf-critical-fixed the discrete action is such a function with $m = 2n$, $k = 2n(N - 1)$ and $r = n(N - 1)$. After a linear change of $\xi$ we have $Q = |\xi^+|^2 - |\xi^-|^2$ with $\xi^- \in \mathbb{R}^r$. We fix a constant $C > 0$ with $|g| \le C$ and $|\nabla g| \le C$, and we write $X^b = \{ E < b \}$, $X_Q^b = \{ Q < b \}$ and $X^\infty = X$. These sets are open. @fig:genf-quadratic shows that $X^b$ is like $X_Q^b$ if $|b|$ is large. For small $|b|$ the function $g$ decides. All cohomology groups in this section and the next one have coefficients in $\mathbb{F}_2$, and we write $\alpha\beta$ for $\alpha \smile \beta$.
 
 ::: figure fig:genf-quadratic {fig=g16-genf-quadratic width=0.95}
-Level lines in the plane of $\xi$ for $k = 2$. (a) The form $Q = \xi_1^2 - \xi_2^2$. (b) The function $Q + g$ with the bounded function $g = 1.2\cos 3\xi_1\cos 3\xi_2$. The set where the function is less than $-3$ is shaded. Far from the origin the two pictures look the same.
+Level lines in the plane of $\xi$ for $k = 2$. (a) The form $Q = \xi_1^2 - \xi_2^2$. (b) The function $Q + g$ with the bounded function $g = 1.2\cos 3\xi_1\cos 3\xi_2$. The set where the function is less than $-3$ is shaded. It has two parts in both pictures.
 :::
 
 ::: lemma lem:genf-flow (The gradient flow) {lean="none: Mathlib has no singular cohomology of pairs"}
@@ -55,7 +55,7 @@ $$ c(v) = \inf\{ b \in [a, b_0] : \text{the restriction of } v \text{ to } (X^b,
 If the restriction to $(X^b, X^a)$ is not $0$, then it is not $0$ for larger $b$. So $c(v)$ is the level where the class appears. @fig:genf-classes shows an example.
 
 ::: figure fig:genf-classes {fig=g16-genf-classes width=0.98}
-The function $E(u, \xi) = \cos 2\pi u - \xi^2$ on $S^1 \times \mathbb{R}$, with $r = 1$. The horizontal direction is $u$, and the left side of each picture is glued to the right side. The set $X^b$ is shaded. (a) For $b = -1.5$ it has two parts. (b) After the critical value $-1$ of the saddle there is a path from the lower to the upper part, and the class $w$ appears. (c) After the value $1$ of the maximum the last hole is closed, and $\alpha w$ appears for the class $\alpha$ of the circle.
+The function $E(u, \xi) = \cos 2\pi u - \xi^2$ on $S^1 \times \mathbb{R}$, with $r = 1$. The horizontal direction is $u$, and the left side of each picture is glued to the right side. The set $X^b$ is shaded. The dots are the critical points. (a) For $b = -1.5$ it has two parts. (b) After the critical value $-1$ of the saddle there is a path from the lower to the upper part, and the class $w$ appears. (c) After the value $1$ of the maximum the last hole is closed, and $\alpha w$ appears for the class $\alpha$ of the circle.
 :::
 
 ::: lemma lem:genf-lusternik (Products move up) {lean="none: Mathlib has no singular cohomology of pairs"}
