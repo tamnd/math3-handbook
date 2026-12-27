@@ -5776,6 +5776,8 @@ Words that need a choice:
 | rim (of a disc); wedge; dielectric layer | vành đĩa; góc nhị diện; lớp điện môi |
 | leveled error; alternation (the points, the property) | sai số san bằng; bộ điểm luân phiên, sự luân phiên |
 | defect; barycentric formula; best in the mean; linkage | số khuyết; công thức trọng tâm; xấp xỉ trung bình tốt nhất; cơ cấu thanh truyền |
+| essential supremum; converse theorem of Bernstein; saturation with the order $\varphi_n$ | cận trên đúng cốt yếu; định lý đảo của Bernstein; bão hòa với bậc $\varphi_n$ |
+| blocks; pieces; Steklov mean; function with a bounded spectrum; extrapolation | khối; mảnh; trung bình Steklov; hàm có phổ bị chặn; phép ngoại suy |
 
 Terms that the plan homes, by chapter:
 

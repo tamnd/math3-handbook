@@ -102,7 +102,7 @@ Let $h = \frac{\pi}{2(n+1)}$. By @lem:jkbn-steklov and @thm:jkbn-favard,
 $$ E_n^*(f) \le \lVert f - f_h \rVert + E_n^*(f_h) \le \omega \Big( f, \frac h2 \Big) + h \cdot \frac{\omega(f, h)}{h} \le 2 \, \omega(f, h) . $$
 :::
 
-This is **Jackson's theorem**. Jackson used another method of approximation [@jackson1912]. The Bernstein polynomials give $\omega(f, n^{-1/2})$, and the best polynomials give $\omega(f, \frac1n)$ up to a constant.
+This is **Jackson's theorem**. Jackson used another method of approximation [@jackson1912]. The Bernstein polynomials give $\omega(f, n^{-1/2})$, and the best polynomials give $\omega(f, \frac1n)$ up to a constant factor.
 
 On an interval we use $x = \cos \theta$, as for the [[chebyshev-polynomial|Chebyshev polynomials]]. Let $E_n(f)$ be the distance from $f$ to $\mathcal{P}_n$ on $[-1, 1]$ as in Chapter 12.
 
