@@ -41,7 +41,7 @@ Each chapter has the same parts.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
 4. The sections. Each section gives definitions, theorems with full proofs, and examples. A box with the name "Pitfall" names an error that is easy to make.
 5. Algorithms. Most chapters give an algorithm with a program in the language Go. Examples are a Runge-Kutta solver, the exponential of a matrix, a series solution, a boundary value solver and a Poincaré map. The programs are in the folder `examples/N4` of the source of the book, with tests that check them. Most figures of phase portraits and of solutions are drawn from the output of such a program.
-6. Boxes with the name "In Lean". Some theorems of the book are also proved in Lean, a computer program that checks every step of a proof. The box gives the name of the theorem in Lean and its statement as Lean reads it. You can skip these boxes. F1, Chapter 12 teaches how to read them.
+6. Boxes with the name "In Lean". Some theorems of the book are also proved in Lean, a computer program that checks every step of a proof. The box gives the name of the theorem in Lean and its statement as Lean reads it. You can skip these boxes. F1 teaches how to read them, from Section 1.6 on.
 7. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 8. Notes: the history of the ideas, where they go in later mathematics, and other books.
 9. A summary.

@@ -1,7 +1,7 @@
 ---
 title: Phép nhúng
 source: content/G4-manifolds/03-submersions-immersions/03-sie-embeddings.md
-source_hash: "44d1b5a9"
+source_hash: "3bc3a176"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Hai điều kiện này độc lập với nhau. Điểm lùi $t \mapsto (t^2, t
 
 Hình số tám $\beta(t) = (\sin 2t, \sin t)$ của @ex:sie-figure-eight, trên khoảng $(-\pi, \pi)$, là một phép dìm đơn ánh. Ảnh $E$ của nó là cả đường cong, với gốc tọa độ $\beta(0) = (0, 0)$ là điểm tự cắt. Khi $t \to \pm\pi$, điểm $\beta(t)$ quay lại gốc tọa độ theo nhánh kia.
 
-::: proposition prop:sie-figure-eight (Hình số tám không phải là phép nhúng) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:sie-figure-eight (Hình số tám không phải là phép nhúng)
 Phép dìm đơn ánh $\beta \colon (-\pi, \pi) \to \mathbb{R}^2$, $\beta(t) = (\sin 2t, \sin t)$, không phải là một phép nhúng trơn.
 :::
 
@@ -29,6 +29,9 @@ Phép dìm đơn ánh $\beta \colon (-\pi, \pi) \to \mathbb{R}^2$, $\beta(t) = (
 Ảnh $E = \beta\big( (-\pi, \pi) \big)$ cũng là ảnh $\beta\big( [-\pi, \pi] \big)$ của một khoảng compact, vì $\beta(\pm\pi) = (0, 0) = \beta(0)$. Vậy $E$ compact. Khoảng $(-\pi, \pi)$ không compact. Vậy $\beta$ không phải là một phép đồng phôi lên $E$.
 
 Chứng minh thứ hai chỉ ra chỗ hỏng, và @fig:sie-figure-eight vẽ nó. Tập $I = (-0.2, 0.2)$ mở trong $(-\pi, \pi)$. Nếu $\beta$ là một phép đồng phôi lên $E$ thì tập $\beta(I)$ sẽ mở trong $E$, nên sẽ có một đĩa $D$ quanh gốc tọa độ với $D \cap E \subseteq \beta(I)$. Nhưng $\beta(t) \to (0, 0)$ khi $t \to \pi$, nên $D$ chứa các điểm $\beta(t)$ với $t$ gần $\pi$, và các điểm này không nằm trong $\beta(I)$ vì $\beta$ là đơn ánh.
+:::
+
+::: lean prop:sie-figure-eight
 :::
 
 ::: figure fig:sie-figure-eight {fig=g4-sie-figure-eight width=1.0}

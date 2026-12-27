@@ -1,0 +1,12 @@
+key: clark1970
+type: article
+authors: [J. M. C. Clark]
+title: The representation of functionals of Brownian motion by stochastic integrals
+journal: The Annals of Mathematical Statistics
+volume: 41
+number: 4
+year: 1970
+pages: 1282-1295
+doi: 10.1214/aoms/1177696903
+open: true
+note: Writes a functional of Brownian motion with a Fréchet derivative as its mean plus a stochastic integral, with the integrand given by the conditional mean of the derivative; the first form of the formula of Clark and Ocone.

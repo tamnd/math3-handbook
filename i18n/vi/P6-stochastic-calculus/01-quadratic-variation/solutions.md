@@ -63,7 +63,7 @@ Cho $(T_n)$ địa phương hóa $M$, và cho $s < t$. Vì $\lvert M_0 \rvert \l
 :::
 
 ::: solution exr:qvs-independent
-Cho $X = (B^1 + B^2)/\sqrt2$. Nó liên tục và thích nghi với $X_0 = 0$, và $X_t - X_s$ độc lập với $\mathcal{F}_s$ và có phân phối $N(0, \frac{t - s}{2} + \frac{t - s}{2}) = N(0, t - s)$. Vậy $X$ là một chuyển động Brown đối với bộ lọc, và $\mathbb{E}[X_t^2 - X_s^2 \mid \mathcal{F}_s] = \mathbb{E}[(X_t - X_s)^2] = t - s$ làm cho $X^2 - t$ thành một martingale. Do đó $\langle X \rangle_t = t$, và điều tương tự đúng với $(B^1 - B^2)/\sqrt2$. Theo @exr:qvs-scaling, $\langle B^1 + B^2 \rangle_t = \langle B^1 - B^2 \rangle_t = 2t$, và @eq:qvs-polarization cho $\langle B^1, B^2 \rangle = \frac14 (2t - 2t) = 0$.
+Cho $X = (B^1 + B^2)/\sqrt2$. Nó liên tục, thích nghi và thỏa mãn $X_0 = 0$, và $X_t - X_s$ độc lập với $\mathcal{F}_s$ và có phân phối $N(0, \frac{t - s}{2} + \frac{t - s}{2}) = N(0, t - s)$. Vậy $X$ là một chuyển động Brown đối với bộ lọc, và $\mathbb{E}[X_t^2 - X_s^2 \mid \mathcal{F}_s] = \mathbb{E}[(X_t - X_s)^2] = t - s$ làm cho $X^2 - t$ thành một martingale. Do đó $\langle X \rangle_t = t$, và điều tương tự đúng với $(B^1 - B^2)/\sqrt2$. Theo @exr:qvs-scaling, $\langle B^1 + B^2 \rangle_t = \langle B^1 - B^2 \rangle_t = 2t$, và @eq:qvs-polarization cho $\langle B^1, B^2 \rangle = \frac14 (2t - 2t) = 0$.
 :::
 
 ::: solution exr:qvs-bounded-below

@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/A1-linear-algebra/00-front/01-a1-how-to-use.md
-source_hash: "3d013f55"
+source_hash: "3b683aff"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn trước mà chương dùng đến.
 4. Các mục. Mỗi mục bắt đầu bằng một ví dụ cụ thể, thường trong hai hay ba chiều, mà bạn tính được bằng tay. Sau đó mục đưa ra định nghĩa, định lý với chứng minh đầy đủ, và các ví dụ có lời giải. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Mỗi phương pháp được viết thành các bước đánh số, và phần lớn còn được viết thành một chương trình bằng ngôn ngữ Go. Các chương trình nằm trong thư mục `examples/A1` của mã nguồn cuốn sách, trong môđun `github.com/tamnd/math3-handbook/examples`. Các gói là `mat`, `rref`, `lu`, `codes`, `graphics`, `det`, `eigen`, `markov`, `graph`, `ode`, `qr`, `lsq`, `chol`, `jacobi`, `svd` và `pca`, theo thứ tự mà các chương dùng chúng lần đầu. Mỗi gói có các phép thử kiểm tra chương trình với những đáp số bạn tìm được bằng tay. Các chương trình chỉ dùng thư viện chuẩn của Go và các gói khác của cùng môđun, nên bạn không cần gì khác để chạy chúng.
-6. Các khung có tên “Trong Lean”. Phần lớn các định lý của cuốn sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh, trong thư viện Lean của bộ sách. Khung này cho biết tên của định lý trong Lean và phát biểu của nó theo cách Lean đọc. Bạn có thể bỏ qua các khung này. F1, Chương 12 dạy cách đọc chúng.
+6. Các khung có tên “Trong Lean”. Phần lớn các định lý của cuốn sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh, trong thư viện Lean của bộ sách. Khung này cho biết tên của định lý trong Lean và phát biểu của nó theo cách Lean đọc. Bạn có thể bỏ qua các khung này. F1 dạy cách đọc chúng, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau và trong phần mềm, và các sách khác.
 9. Một bản tóm tắt, với một bảng các ký hiệu của chương.
