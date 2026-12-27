@@ -8034,8 +8034,8 @@
   prerequisites: [peano-arithmetic, arithmetical-hierarchy]
 - id: least-number-principle-schema
   term:
-    en: least number principle for a class of formulas
-    vi: nguyên lý số nhỏ nhất cho một lớp công thức
+    en: least number principle for a class
+    vi: nguyên lý số nhỏ nhất
   home: F13/08-fragments/02-frag-principles
   prerequisites: [sigma-n-induction]
 - id: collection-schema

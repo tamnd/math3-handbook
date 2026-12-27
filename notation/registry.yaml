@@ -3077,6 +3077,8 @@ symbols:
         meaning: 'the power series of (1 - e^(-z))/z, also at a linear map'
       - scope: A15/01-permutation-groups
         meaning: 'the share of the elements with a cycle of prime length p, n/2 < p <= n - 3, as \beta(n)'
+      - scope: F13/08-fragments
+        meaning: 'the function that takes a member of a coded sequence of numbers, as \beta(c, d, i) for the member i of the code c, d'
   - latex: '\operatorname{odd}(.)'
     meaning: the number of components of H with an odd number of vertices
     concept: perfect-matching
@@ -8956,6 +8958,8 @@ symbols:
         meaning: 'the singular functions of an integral operator K, orthonormal with K e_n = s_n \tilde e_n'
       - scope: F14/12-deligne-theorem
         meaning: 'an idempotent of K[S_n] of rank 1 on the Specht module of \lambda, as e_\lambda'
+      - scope: F13/08-fragments
+        meaning: 'the towers of ordinals with e_0 = \omega and e_{n + 1} = \omega^{e_n}, as e_n'
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
@@ -20023,10 +20027,6 @@ symbols:
     volume: F13
   - latex: '\mathsf{J}(.)'
     meaning: 'the name of a derivation that proves an induction step by step up to a number j, as \mathsf{J}(j)'
-    concept: infinitary-derivation
-    volume: F13
-  - latex: 'e_n'
-    meaning: 'the towers of ordinals with e_0 = \omega and e_{n + 1} = \omega^{e_n}'
     volume: F13
   # F8 Model Theory, Chapter 2
   - latex: '[X]^k'
