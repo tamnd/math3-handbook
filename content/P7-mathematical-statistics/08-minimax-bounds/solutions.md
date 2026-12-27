@@ -171,7 +171,7 @@ The means of $W_N$ and $S_N$ are $0$.
 $$ \exp \Big( 2 N \frac{a^2}{16} - \frac a4 (aN + t) \Big) = e^{-a^2 N/8 - at/4} . $$
 
 *Part 3.* The loss of the projection on the first $N$ coefficients is $L_N = R_N + \varepsilon^2 W_N$. Let $N_0$ be a number with the least $R_N$ for $N \le m$. From $C_{\hat N} \le C_{N_0}$ we get
-$$ R_{\hat N} \le R_{N_0} + \varepsilon^2 (W_{\hat N} - W_{N_0}) + 2 \varepsilon (S_{\hat N} - S_{N_0}) . $$ {#eq:mnlb-chosen-risk}
+$$ R_{\hat N} \le R_{N_0} + \varepsilon^2 (W_{\hat N} - W_{N_0}) + 2 \varepsilon (S_{\hat N} - S_{N_0}) . $$
 We bound the two random parts at the unknown place $\hat N$. Let $0 < a < \frac12$.
 
 First let $Z_1 = \max_N (W_N - aN)_+$. By part 2 and $\sum_{N \ge 1} e^{-a^2 N/8} \le \frac{8}{a^2}$
@@ -182,7 +182,7 @@ Second let $M_N = R_N + R_{N_0}$ and $Z_2 = \max_N \big( 2 \varepsilon (S_N - S_
 $$ P \big( 2 \varepsilon (S_N - S_{N_0}) \ge a M_N + t \big) \le \exp \Big( - \frac{(a M_N + t)^2}{8 \varepsilon^2 \rho} \Big) \le e^{-a^2 N/4 - at/(4 \varepsilon^2)} . $$
 For $\rho = 0$ the chance is $0$. The sum of $e^{-a^2 N/4}$ over $N \ge 0$ is at most $1 + \frac{4}{a^2} \le \frac{5}{a^2}$. Hence $E Z_2 \le \frac{5}{a^2} \cdot \frac{4 \varepsilon^2}{a} = \frac{20 \varepsilon^2}{a^3}$.
 
-Take the mean in @eq:mnlb-chosen-risk. Since $E W_{N_0} = 0$,
+Take the mean in the first inequality of this part. Since $E W_{N_0} = 0$,
 $$ E R_{\hat N} \le R_{N_0} + a E R_{\hat N} + \frac{32 \varepsilon^2}{a^3} + a E R_{\hat N} + a R_{N_0} + \frac{20 \varepsilon^2}{a^3} . $$
 So $(1 - 2a) E R_{\hat N} \le (1 + a) R_{N_0} + 52 \varepsilon^2/a^3$. The risk is
 $$ E L_{\hat N} = E R_{\hat N} + \varepsilon^2 E W_{\hat N} \le (1 + a) E R_{\hat N} + \frac{32 \varepsilon^2}{a^3} . $$

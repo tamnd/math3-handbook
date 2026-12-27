@@ -6133,10 +6133,10 @@
   prerequisites: []
 - id: higher-order-kernel
   term:
-    en: kernel of order m
-    vi: hạch bậc m
+    en: kernel of order $m$
+    vi: hạch bậc $m$
   forms:
-    en: [kernels of order m]
+    en: [kernels of order $m$]
     vi: []
   home: P7/08-minimax-bounds/02-mnlb-kernel
   prerequisites: [kernel-density-estimate]

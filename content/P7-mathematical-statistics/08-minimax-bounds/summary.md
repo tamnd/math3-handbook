@@ -14,10 +14,10 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\Sigma(\beta, L)$, $\mathcal{P}(\beta, L)$ | Hölder class, densities in it | @sec:mnlb-kernel |
+| $\Sigma(\beta, L)$ | Hölder class | @sec:mnlb-kernel |
+| $\mathcal{P}(\beta, L)$ | densities in the Hölder class | @sec:mnlb-kernel |
 | $l$ | largest integer that is strictly smaller than $\beta$ | @sec:mnlb-kernel |
 | $w_i$ | weights of a local polynomial | @sec:mnlb-regression |
-| $2s$ | distance of the points of the hypotheses | @sec:mnlb-two-points |
 | $d_H(w, w')$ | Hamming distance of two words | @sec:mnlb-fano |
 | $\Theta(\beta, Q)$ | Sobolev ellipsoid | @sec:mnlb-series |
 | $\varepsilon$ | noise level | @sec:mnlb-series |

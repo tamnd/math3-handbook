@@ -6,7 +6,7 @@ One bump changes a density at a point, but hardly in the integral of the square.
 
 ## A finite form of Fano's inequality
 
-The next lemma is a form of [[fano-inequality|Fano's inequality]]. Let $D(P \Vert Q)$ be the relative entropy.
+The next lemma is a form of Fano's inequality. Let $D(P \Vert Q)$ be the relative entropy.
 
 ::: lemma lem:mnlb-fano (Fano's bound for M laws) {lean="none: planned with InformationTheory.klDiv"}
 Let $M \ge 2$, let $P_1, \ldots, P_M$ be laws on one space, and let $\psi$ be a measurable function on it with values in $\{1, \ldots, M\}$. Then
@@ -25,7 +25,7 @@ As before, a random number in the rule changes nothing. Many hypotheses allow la
 
 ## Words that are far apart
 
-To use many hypotheses we need many points with large distances. For functions with $m$ bumps, each bump is up or not. So a function is a word of $m$ bits (@fig:mnlb-packing), and the distance is the number of places where two words differ, the [[hamming-distance|Hamming distance]] $d_H$. The next lemma is the **Varshamov-Gilbert lemma**.
+To use many hypotheses we need many points with large distances. For functions with $m$ bumps, each bump is up or not. So a function is a word of $m$ bits (@fig:mnlb-packing), and the distance is the number of places where two words differ, the Hamming distance $d_H$. The next lemma is the **Varshamov-Gilbert lemma**.
 
 ::: lemma lem:mnlb-varshamov-gilbert (Many words with large distances) {lean="none: planned with hammingDist"}
 Let $m \ge 8$. There is a set of at least $2^{m/8}$ words in $\{0, 1\}^m$ such that any two of them differ in at least $\frac m8$ places.

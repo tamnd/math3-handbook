@@ -1957,6 +1957,8 @@ symbols:
         meaning: 'the unicorn path between two arcs, as \mathcal{P}(a, b)'
       - scope: C9/10-learning-with-errors
         meaning: 'the half-open cell of a basis of a lattice, as \mathcal{P}(B)'
+      - scope: P7/08-minimax-bounds
+        meaning: 'the set of the probability densities in the Hölder class, as \mathcal{P}(\beta, L)'
   - latex: '\neg .'
     meaning: not, the negation of a statement
     concept: negation
@@ -9413,6 +9415,9 @@ symbols:
     meaning: the most ones that a machine with n states leaves on halting
     concept: busy-beaver-function
     volume: F5
+    local:
+      - scope: P7/08-minimax-bounds
+        meaning: 'the Hölder class of the functions with the smoothness \beta and the constant L, as \Sigma(\beta, L)'
   # G4 Manifolds, Chapter 3
   - latex: '\operatorname{rank}_{p} F'
     meaning: the rank of a smooth map F at a point p, the rank of its differential dF_p
@@ -13343,6 +13348,8 @@ symbols:
     local:
       - scope: S7/10-volume-of-boxes
         meaning: the length of a box
+      - scope: P7/08-minimax-bounds
+        meaning: 'the largest integer that is strictly smaller than \beta'
   - latex: '\mathbb{I}'
     meaning: the inertia tensor of a rigid body about the fixed point, in the body frame
     concept: inertia-tensor
@@ -18627,14 +18634,6 @@ symbols:
     concept: score-test
     volume: P7
   # P7 Mathematical Statistics, Chapter 8
-  - latex: '\Sigma(\beta, L)'
-    meaning: 'the Hölder class of the functions with the smoothness \beta and the constant L'
-    concept: holder-class
-    volume: P7
-  - latex: '\mathcal{P}(\beta, L)'
-    meaning: 'the set of all probability densities on the line that lie in the Hölder class \Sigma(\beta, L)'
-    concept: holder-class
-    volume: P7
   - latex: 'P_\beta'
     meaning: 'the constant of Pinsker for the Sobolev ellipsoid with the exponent \beta'
     concept: pinsker-constant
