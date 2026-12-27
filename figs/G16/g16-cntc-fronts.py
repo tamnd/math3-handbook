@@ -47,7 +47,8 @@ def crossings(strands):
     for i in range(len(strands)):
         for j in range(i):
             s, t = strands[i], strands[j]
-            q = np.linspace(max(s[0, 0], t[0, 0]), min(s[-1, 0], t[-1, 0]), 4001)[2:-2]
+            lo, hi = max(s[0, 0], t[0, 0]), min(s[-1, 0], t[-1, 0])
+            q = np.linspace(lo, hi, 4001)[2:-2] + 1e-4   # no sample at a crossing
             if len(q) < 10 or q[-1] <= q[0]:
                 continue
             f = np.interp(q, s[:, 0], s[:, 1]) - np.interp(q, t[:, 0], t[:, 1])
@@ -78,10 +79,10 @@ for S, cusps, number, writhe, tb in FRONTS:
     assert sum(way[i] * way[j] for i, j, _ in X) == writhe
     assert writhe - cusps // 2 == tb
 
-ALT = ("Four curves with pointed cusps on the left and on the right and no vertical tangents. The first is a lens with "
-       "two cusps. The second is a lens whose upper side has a zigzag. The third has two cusps on each side and three "
-       "crossings in a row in the middle. The fourth has two cusps on the left, four crossings, and one cusp inside "
-       "another one on the right.")
+ALT = ("Four curves with pointed cusps on the left and on the right and no vertical tangents. The first is a lens "
+       "with two cusps. The second is a lens whose upper side has a zigzag. The third has two cusps on each side and "
+       "three crossings in a row in the middle. The fourth has two cusps on the left, four crossings, and one cusp "
+       "inside another one on the right.")
 
 
 @figure("g16-cntc-fronts", size=(5.0, 3.2), panels=4, cols=2, alt=ALT)

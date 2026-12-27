@@ -25,9 +25,9 @@ front = np.concatenate(parts)
 assert np.max(np.abs(front[:, 1] - RISE / LONG * front[:, 0])) < 0.12
 assert np.max(np.abs(p)) <= 2 * R + 1e-12
 
-ALT = ("Two panels. On the left a dashed line rises slowly from left to right, and a thin zigzag with cusps follows it. On "
-       "the right a horizontal line touches the top of a shaded circle. Arrows run to the right on the line and "
-       "clockwise on the circle, and dots mark the leftmost and the rightmost point of the circle.")
+ALT = ("Two panels. On the left a dashed line rises slowly from left to right, and a thin zigzag with cusps follows "
+       "it. On the right a horizontal line touches the top of a shaded circle. Arrows run to the right on the line "
+       "and clockwise on the circle, and dots mark the leftmost and the rightmost point of the circle.")
 
 
 @figure("g16-cntc-zigzag", size=(5.2, 2.1), panels=2, share=False, ratios=(1.75, 1), alt=ALT)

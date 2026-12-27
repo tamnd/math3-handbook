@@ -17,21 +17,21 @@ for p in PS:
     assert np.isclose(u[2] / u[0], p)
     for q in QS:
         c = np.array([q, p, 0])
-        patches.append((p, [c + u + v, c - u + v, c - u - v, c + u - v]))
+        patches.append([c + u + v, c - u + v, c - u - v, c + u - v])
 
 ALT = ("Small tilted squares in five rows over a horizontal plane with the axes q and p. In the front row they fall "
        "steeply to the right, in the middle row they are horizontal, and in the back row they rise steeply to the "
        "right. In each row all squares are parallel.")
 
 
-@figure("g16-cntc-planes", size=(4.6, 2.5), view=(-68, 24), target=(1.4, 0, 0), alt=ALT)
+@figure("g16-cntc-planes", size=(4.6, 2.8), view=(-76, 34), target=(1.4, 0, 0), alt=ALT)
 def draw(c):
     for y in PS:
         c.segment3((-0.45, y, 0), (3.25, y, 0), color="light", width=0.5)
     for x in QS:
         c.segment3((x, -1.75, 0), (x, 1.75, 0), color="light", width=0.5)
-    for p, pts in patches:
-        c.polygon3(pts, fill="series1" if p else "series2", k=0.62, opacity=0.85, edge="ink", width=0.5)
+    for pts in patches:
+        c.polygon3(pts, fill="series1", k=0.62, opacity=0.85, edge="ink", width=0.5)
     o = np.array([-0.45, -1.75, 0])
     c.arrow3(o, o + (4.1, 0, 0), color="ink", width=0.8, label="q", pos="right")
     c.arrow3(o, o + (0, 3.9, 0), color="ink", width=0.8, label="p", pos="above")

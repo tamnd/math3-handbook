@@ -12,9 +12,9 @@ from mhb.figlib import figure, style
 
 N, STEP = 12, 0.85
 
-ALT = ("Two rows of thirteen short lines on a horizontal axis from z = 0 to z = 1. Each line has an arrow orthogonal to "
-       "it. In the upper row the arrow points to the right at the start and makes one full turn counterclockwise. In "
-       "the lower row it makes two full turns.")
+ALT = ("Two rows of thirteen short lines on a horizontal axis from z = 0 to z = 1. Each line has an arrow orthogonal "
+       "to it. In the upper row the arrow points to the right at the start and makes one full turn counterclockwise. "
+       "In the lower row it makes two full turns.")
 
 
 @figure("g16-cntc-torus", size=(5.0, 2.3), panels=2, cols=1, alt=ALT)

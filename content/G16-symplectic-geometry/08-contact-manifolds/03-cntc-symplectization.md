@@ -88,7 +88,7 @@ If $a/b = k/l$ is rational, with positive integers $k$ and $l$ without a common 
 
 ## Circle bundles
 
-On the unit sphere all Reeb orbits are closed with the same period, and the space of orbits is $\mathbb{C}P^n$, a symplectic manifold. This is a general fact. Let the circle $\mathbb{R}/\mathbb{Z}$ act freely on a manifold $P$ with the generating field $E$ and the quotient $\rho \colon P \to M$ (@thm:redu-quotient). A connection form $\alpha$ is an invariant 1-form with $\alpha(E) = 1$, and there is a closed 2-form $\beta$ on $M$ with $d\alpha = \rho^*\beta$ (@eq:redu-curvature).
+On the unit sphere all Reeb orbits are closed with the same period, and the space of orbits is $\mathbb{C}P^n$, a symplectic manifold. This is a general fact. Let the circle $\mathbb{R}/\mathbb{Z}$ act freely on a manifold $P$ with the generating field $E$ and the quotient $\rho \colon P \to M$ (@thm:redu-quotient). A connection form $\alpha$ is an invariant 1-form with $\alpha(E) = 1$. Then $d\alpha$ is invariant too, and $i_Ed\alpha = L_E\alpha - d(\alpha(E)) = 0$. By @lem:redu-basic-forms there is a closed 2-form $\beta$ on $M$ with $d\alpha = \rho^*\beta$. This is the curvature form of @sec:redu-stages.
 
 ::: theorem thm:cntc-boothby-wang (Boothby and Wang) {lean="none: Mathlib has no principal bundles with a connection"}
 1. A connection form $\alpha$ on $P$ is a contact form if and only if $\beta$ is symplectic. In this case the Reeb field is $E$, and each orbit is closed with the least period $1$.

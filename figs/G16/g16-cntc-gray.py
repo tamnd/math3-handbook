@@ -10,7 +10,7 @@ import numpy as np
 
 from mhb.figlib import figure
 
-T, H, V = 1.0, 0.15, 0.085
+T, H, V = 1.0, 0.15, 0.047
 form = lambda z, t: np.array([math.cos(2 * math.pi * z), math.sin(2 * math.pi * z), t])
 
 
@@ -37,9 +37,9 @@ for z in ZS:
         c, p, q = psi(x, t), H * (D @ u), V * (D @ v) / np.linalg.norm(D @ v) * (1 if t == 0 else 1.2)
         patches[t].append([c + p + q, c - p + q, c - p - q, c + p - q])
 
-ALT = ("Two panels. On the left small upright rectangles sit on a vertical line and turn around it from the bottom to "
-       "the top. On the right the line has become a helix, and the rectangles are tilted so that the helix runs along "
-       "each of them.")
+ALT = ("Two panels. On the left small upright rectangles sit on a vertical line and turn around it from the bottom "
+       "to the top. On the right the line has become a helix, and the rectangles are tilted so that the helix runs "
+       "along each of them.")
 
 
 @figure("g16-cntc-gray", size=(4.6, 3.1), panels=2, view=(-62, 16), target=(0, 0, 0.5), alt=ALT)
@@ -49,10 +49,9 @@ def draw(a, b):
         if t:
             c.segment3((0, 0, -0.12), (0, 0, 1.12), color="muted", width=0.5, dash="dashed")
         pts = [psi(np.array([0, 0, z]), t) for z in zz]
-        for p, q in zip(pts, pts[1:]):
-            c.segment3(p, q, color="series2", width=1.4)
         for poly in patches[t]:
             c.polygon3(poly, fill="series1", k=0.6, opacity=0.8, edge="ink", width=0.5)
+        c.path(np.array(pts), color="series2", width=1.4)
         c.view(-0.42, 0.42, -0.68, 0.68)
     a.caption = r"$\xi_0$ along a line"
     b.caption = r"$\xi_t$ along the helix"

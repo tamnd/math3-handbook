@@ -24,8 +24,8 @@ for s, c in FLOW.items():
     assert math.isclose(area(c) / area(S), math.exp(s), rel_tol=1e-9)
 
 ALT = ("Two panels with the same closed curve with three rounded bulges and a dot at the origin inside. On the left "
-       "arrows start on the curve and point away from the origin, all to the outside. On the right two dashed curves of "
-       "the same shape are inside the curve and two are outside.")
+       "arrows start on the curve and point away from the origin, all to the outside. On the right two dashed curves "
+       "of the same shape are inside the curve and two are outside.")
 
 
 @figure("g16-cntc-liouville", size=(4.8, 2.4), panels=2, alt=ALT)
@@ -33,7 +33,7 @@ def draw(a, b):
     for c in (a, b):
         c.region(S, color="series1", k=0.88)
         c.point((0, 0), color="ink", r=1.5)
-        c.view(-1.75, 1.95, -1.65, 1.65)
+        c.view(-1.85, 2.3, -1.95, 1.75)
     for i in range(0, 240, 15):
         a.arrow(S[i], S[i] * 1.5, color="series2", width=0.8)
     a.path(S, color="series1", width=1.4)
@@ -43,5 +43,5 @@ def draw(a, b):
         b.path(c, color="series2" if s > 0 else "series3", width=0.8, dash="dashed")
     b.path(S, color="series1", width=1.4)
     b.label((0, 0), "0", pos="below right")
-    b.label(FLOW[0.4][0], "s = 0.4", pos="above", color="series2", halo=True)
+    b.label(FLOW[0.4][0], "s = 0.4", pos="right", color="series2")
     b.caption = "the flow of $Z$"

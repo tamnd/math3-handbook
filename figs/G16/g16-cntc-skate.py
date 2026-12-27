@@ -25,10 +25,10 @@ for v, w in ((1, 1), (1, -1), (-1, -1), (-1, 1)):
     s = arcs[-1][-1]
 assert np.allclose(s, (0, 4 * (1 - math.cos(T)), 0), atol=1e-12)
 
-ALT = ("Two panels. On the left a path that starts at a dot at the bottom, swings to the right and up in two solid blue "
-       "arcs to a turning point, and comes back to the left in two dashed orange arcs. It ends straight above the "
-       "start. Short bars along the path show the blade. On the right the angle theta rises, falls through zero, and "
-       "rises to zero again.")
+ALT = ("Two panels. On the left a path that starts at a dot at the bottom, swings to the right and up in two solid "
+       "blue arcs to a turning point, and comes back to the left in two dashed orange arcs. It ends straight above "
+       "the start. Short bars along the path show the blade. On the right the angle theta rises, falls through zero, "
+       "and rises to zero again.")
 
 
 @figure("g16-cntc-skate", size=(5.0, 2.25), panels=2, share=False, ratios=(1, 1.15), alt=ALT)

@@ -1125,6 +1125,9 @@ symbols:
         meaning: 'the operator with the resolvent kernel r'
       - scope: F14/09-representation-categories
         meaning: 'a universal R-matrix of a bialgebra A, an element of A \otimes A'
+      - scope: G16/08-contact-manifolds
+        meaning: 'the Reeb field of a contact form \alpha, with \alpha(R) = 1 and i_R d\alpha = 0'
+        concept: reeb-vector-field
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -1643,6 +1646,9 @@ symbols:
         meaning: the ratio of the heart to the triangle in one step of the tree of Perron
       - scope: G16/06-reduction
         meaning: 'a connection form on a manifold with a free circle action, an invariant 1-form that is 1 on the field of the action'
+      - scope: G16/08-contact-manifolds
+        meaning: 'a contact form, a 1-form with \alpha \wedge (d\alpha)^n \ne 0 at each point'
+        concept: contact-structure
 
   # S22 Chapter 11
 
@@ -4279,6 +4285,8 @@ symbols:
         meaning: 'the height of the hypertree of SLH-DSA'
       - scope: N23/04-tauberian-theorems
         meaning: 'the function on \mathbb{R} whose limit is wanted, such as s(e^u) or e^{-u} \psi(e^u)'
+      - scope: G16/08-contact-manifolds
+        meaning: 'a contact Hamiltonian, the function \alpha(X) of a field X that keeps the contact structure'
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -12097,6 +12105,9 @@ symbols:
         meaning: the period matrix, with Z_{kj} = \int_{b_k} \omega_j
       - scope: D14/08-quantum
         meaning: the Pauli gate that changes the sign for the letter 1
+      - scope: G16/08-contact-manifolds
+        meaning: 'a Liouville vector field, a field with L_Z\omega = \omega'
+        concept: liouville-vector-field
   - latex: 'd_M(., .)'
     meaning: the Mahalanobis distance of two points for a positive definite covariance S
     concept: mahalanobis-distance
@@ -13587,6 +13598,9 @@ symbols:
         meaning: 'a real number without a hypothesis, to approximate by fractions'
       - scope: N20/12-simons-cone-bernstein
         meaning: 'the unit field \nabla f / \lvert \nabla f \rvert of the Simons cone'
+      - scope: G16/08-contact-manifolds
+        meaning: 'the contact structure of a contact form \alpha, the field of the hyperplanes \ker\alpha'
+        concept: contact-structure
   # C8 Classical Mechanics, Chapter 10
   - latex: 'g^\tau'
     meaning: the action of tau in R^n by the flows of n commuting fields, one after the other
@@ -18892,3 +18906,25 @@ symbols:
   - latex: '\operatorname{rk}_+(.)'
     meaning: 'the nonnegative rank of a matrix S with no negative entry, as \operatorname{rk}_+(S)'
     volume: C7
+  # G16 Symplectic Geometry, Chapter 8
+  - latex: '\alpha_0'
+    meaning: 'the standard contact form dz - \sum p_i dq_i on R^{2n+1}'
+    concept: contact-structure
+    volume: G16
+  - latex: 'J^1Q'
+    meaning: 'the space T^*Q \times R of the 1-jets of functions on Q, with the contact form dz - \lambda'
+    concept: contact-structure
+    volume: G16
+  - latex: 'S^*Q'
+    meaning: 'the unit cotangent bundle of a Riemannian manifold Q, the covectors of length 1'
+    volume: G16
+  - latex: 'X_h'
+    meaning: 'the field with \alpha(X_h) = h whose flow keeps the contact structure of the contact form \alpha'
+    volume: G16
+  - latex: '\operatorname{tb}(.)'
+    meaning: 'the Thurston-Bennequin number of a Legendrian knot L, as \operatorname{tb}(L)'
+    concept: thurston-bennequin-number
+    volume: G16
+  - latex: '\operatorname{rot}(.)'
+    meaning: 'the rotation number of an oriented Legendrian knot L, as \operatorname{rot}(L)'
+    volume: G16

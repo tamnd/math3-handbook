@@ -43,9 +43,9 @@ title: Solutions
 :::
 
 ::: answer chk:cntc-overtwisted
-1. $d\alpha_1 = -\sin r \, dr \wedge dz + (\sin r + r\cos r) \, dr \wedge d\theta$. So $\alpha_1 \wedge d\alpha_1$ is the sum of $\cos r(\sin r + r\cos r) \, dz \wedge dr \wedge d\theta$ and $-r\sin^2r \, d\theta \wedge dr \wedge dz$. With $dz \wedge dr \wedge d\theta = dr \wedge d\theta \wedge dz$ and $d\theta \wedge dr \wedge dz = -dr \wedge d\theta \wedge dz$ the factor is $\sin r\cos r + r$.
-2. On these circles $\alpha_1(\partial_\theta) = r\sin r$. For $r = 2\pi$ this is $0$, so the circle is Legendrian. For $r = \frac\pi2$ it is $\frac\pi2$, so the circle is transversal to the planes.
-3. For $r < \frac\pi2$ the form $\alpha_1/\cos r = dz + r\tan r \, d\theta$ has the same kernel. The function $\rho(r) = \sqrt{r\tan r} = r\sqrt{\tan r/r}$ is $r$ times a positive smooth function of $r^2$. It increases from $0$ to $\infty$ with a positive derivative. So $(r, \theta, z) \mapsto (\rho(r), \theta, z)$ is a diffeomorphism from the region onto $\mathbb{R}^3$, and it takes the planes to those of $dz + \rho^2 \, d\theta$. This is the standard structure. By @prop:cntc-overtwisted-disc it has no overtwisted disc, if Bennequin's inequality is granted.
+1. $d\eta = -\sin r \, dr \wedge dz + (\sin r + r\cos r) \, dr \wedge d\theta$. So $\eta \wedge d\eta$ is the sum of $\cos r(\sin r + r\cos r) \, dz \wedge dr \wedge d\theta$ and $-r\sin^2r \, d\theta \wedge dr \wedge dz$. With $dz \wedge dr \wedge d\theta = dr \wedge d\theta \wedge dz$ and $d\theta \wedge dr \wedge dz = -dr \wedge d\theta \wedge dz$ the factor is $\sin r\cos r + r$.
+2. On these circles $\eta(\partial_\theta) = r\sin r$. For $r = 2\pi$ this is $0$, so the circle is Legendrian. For $r = \frac\pi2$ it is $\frac\pi2$, so the circle is transversal to the planes.
+3. For $r < \frac\pi2$ the form $\eta/\cos r = dz + r\tan r \, d\theta$ has the same kernel. The function $\rho(r) = \sqrt{r\tan r} = r\sqrt{\tan r/r}$ is $r$ times a positive smooth function of $r^2$. It increases from $0$ to $\infty$ with a positive derivative. So $(r, \theta, z) \mapsto (\rho(r), \theta, z)$ is a diffeomorphism from the region onto $\mathbb{R}^3$, and it takes the planes to those of $dz + \rho^2 \, d\theta$. This is the standard structure. By @prop:cntc-overtwisted-disc it has no overtwisted disc, if Bennequin's inequality is granted.
 :::
 
 ::: answer chk:cntc-weinstein

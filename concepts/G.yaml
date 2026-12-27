@@ -13162,3 +13162,93 @@
     vi: [các phép nổ symplectic]
   home: G16/06-reduction/08-redu-cuts
   prerequisites: [symplectic-cut]
+- id: reeb-vector-field
+  term:
+    en: Reeb vector field
+    vi: trường vectơ Reeb
+  forms:
+    en: [Reeb field, Reeb fields, Reeb vector fields]
+    vi: [trường Reeb, các trường vectơ Reeb]
+  home: G16/08-contact-manifolds/02-cntc-forms
+  prerequisites: [contact-structure]
+- id: symplectization
+  term:
+    en: symplectization
+    vi: phép symplectic hóa
+  forms:
+    en: [symplectizations]
+    vi: [các phép symplectic hóa]
+  home: G16/08-contact-manifolds/03-cntc-symplectization
+  prerequisites: [contact-structure, symplectic-form]
+- id: liouville-vector-field
+  term:
+    en: Liouville vector field
+    vi: trường vectơ Liouville
+  forms:
+    en: [Liouville field, Liouville fields, Liouville vector fields]
+    vi: [trường Liouville, các trường vectơ Liouville]
+  home: G16/08-contact-manifolds/03-cntc-symplectization
+  prerequisites: [symplectic-form]
+- id: contact-type-hypersurface
+  term:
+    en: hypersurface of contact type
+    vi: siêu mặt kiểu tiếp xúc
+  forms:
+    en: [hypersurfaces of contact type]
+    vi: [các siêu mặt kiểu tiếp xúc]
+  home: G16/08-contact-manifolds/03-cntc-symplectization
+  prerequisites: [liouville-vector-field, contact-structure]
+- id: contactomorphism
+  term:
+    en: contactomorphism
+    vi: vi phôi tiếp xúc
+  forms:
+    en: [contactomorphisms]
+    vi: [các vi phôi tiếp xúc]
+  home: G16/08-contact-manifolds/04-cntc-darboux
+  prerequisites: [contact-structure]
+- id: legendrian-submanifold
+  term:
+    en: Legendrian submanifold
+    vi: đa tạp con Legendre
+  forms:
+    en: [Legendrian submanifolds, Legendrian knot, Legendrian knots]
+    vi: [các đa tạp con Legendre, nút Legendre]
+  home: G16/08-contact-manifolds/06-cntc-legendrian
+  prerequisites: [contact-structure, lagrangian-submanifold]
+- id: front-projection
+  term:
+    en: front projection
+    vi: phép chiếu front
+  forms:
+    en: [front projections]
+    vi: [các phép chiếu front]
+  home: G16/08-contact-manifolds/06-cntc-legendrian
+  prerequisites: [legendrian-submanifold]
+- id: thurston-bennequin-number
+  term:
+    en: Thurston-Bennequin number
+    vi: số Thurston-Bennequin
+  forms:
+    en: [number of Thurston and Bennequin]
+    vi: [số của Thurston và Bennequin]
+  home: G16/08-contact-manifolds/06-cntc-legendrian
+  prerequisites: [legendrian-submanifold, linking-number]
+- id: overtwisted-disk
+  term:
+    en: overtwisted disc
+    vi: đĩa xoắn quá mức
+  forms:
+    en: [overtwisted discs, overtwisted disk, overtwisted disks]
+    vi: [các đĩa xoắn quá mức]
+  home: G16/08-contact-manifolds/07-cntc-overtwisted
+  prerequisites: [contact-structure]
+- id: weinstein-conjecture
+  term:
+    en: Weinstein conjecture
+    vi: giả thuyết Weinstein
+  forms:
+    en: [Weinstein's conjecture, conjecture of Weinstein]
+    vi: [giả thuyết của Weinstein]
+  home: G16/08-contact-manifolds/08-cntc-weinstein
+  prerequisites: [reeb-vector-field]

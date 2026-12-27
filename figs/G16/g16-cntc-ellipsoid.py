@@ -12,7 +12,7 @@ import numpy as np
 from mhb.figlib import figure, style
 
 A, B, TIME = 1.0, math.sqrt(2), 9.0
-cuts = sorted({0.0, TIME} | {k * A for k in range(1, 10) if k * A < TIME} | {k * B for k in range(1, 10) if k * B < TIME})
+cuts = sorted({0.0, TIME} | {k * P for P in (A, B) for k in range(1, 10) if k * P < TIME})
 pieces = []
 for s, t in zip(cuts, cuts[1:]):
     m = (s + t) / 2
@@ -30,12 +30,12 @@ for r, T in ((R1, A), (R2, B)):
     form = (q[:-1] * p[1:] - p[:-1] * q[1:]) / 2
     assert math.isclose(form.sum(), T, rel_tol=1e-5)
 
-ALT = ("Two panels. On the left a square with the sides theta 1 and theta 2 is filled by parallel line pieces that rise to "
-       "the right with a slope less than 1. On the right two shaded discs with arrows that run counterclockwise on "
-       "their boundaries, a smaller one of area 1 and a larger one of area root 2.")
+ALT = ("Two panels. On the left a square with the sides theta 1 and theta 2 is filled by parallel line pieces that "
+       "rise to the right with a slope less than 1. On the right two shaded discs with arrows that run "
+       "counterclockwise on their boundaries, a smaller one of area 1 and a larger one of area root 2.")
 
 
-@figure("g16-cntc-ellipsoid", size=(5.2, 2.2), panels=2, ratios=(1.35, 3.1), alt=ALT)
+@figure("g16-cntc-ellipsoid", size=(5.2, 2.2), panels=2, share=False, ratios=(1.05, 2), alt=ALT)
 def draw(a, b):
     a.path([(0, 0), (1, 0), (1, 1), (0, 1)], color="ink", width=style.AXIS, closed=True)
     for p, q in pieces:
@@ -45,7 +45,7 @@ def draw(a, b):
     a.point((0, 0), color="ink", r=2.0)
     a.label((0.5, 0), r"\theta_1", pos="below")
     a.label((0, 0.5), r"\theta_2", pos="left")
-    a.view(-0.22, 1.08, -0.3, 1.2)
+    a.view(-0.16, 1.04, -0.14, 1.04)
     a.caption = "a torus"
     x2 = 1.72
     for x, r, col, area, j in ((0, R1, "series2", "1", 1), (x2, R2, "series3", r"\sqrt2", 2)):
