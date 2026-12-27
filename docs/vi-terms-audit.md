@@ -5126,6 +5126,13 @@ Words that need a choice:
 | pathwise uniqueness; uniqueness in law | tính duy nhất theo quỹ đạo; tính duy nhất theo phân phối |
 | drift; diffusion coefficient; diffusion matrix | độ trôi; hệ số khuếch tán; ma trận khuếch tán |
 | geometric Brownian motion; Euler-Maruyama scheme; stochastic flow | chuyển động Brown hình học; lược đồ Euler-Maruyama; luồng ngẫu nhiên |
+| start, starting point (of a solution) | điểm xuất phát, with nghiệm xuất phát từ x |
+| Picard iteration; Picard iterate; Grönwall's lemma | phép lặp Picard; phần tử lặp Picard; bổ đề Grönwall |
+| locally Lipschitz; linear growth condition | Lipschitz địa phương; điều kiện tăng trưởng tuyến tính |
+| explosion; explosion time; Lyapunov function; Khasminskii's test | sự bùng nổ, bùng nổ; thời điểm bùng nổ; hàm Lyapunov; tiêu chuẩn Khasminskii |
+| Milstein scheme; strong order, weak order; local error, global error | lược đồ Milstein; bậc mạnh, bậc yếu; sai số địa phương, sai số toàn cục |
+| root mean square; uncorrelated | căn trung bình bình phương; không tương quan |
+| Cox-Ingersoll-Ross equation | phương trình Cox-Ingersoll-Ross |
 | martingale problem | bài toán martingale |
 | change of measure; density process; Novikov's criterion | phép đổi độ đo; quá trình mật độ; tiêu chuẩn Novikov |
 | Cameron-Martin space; inverse Gaussian distribution | không gian Cameron-Martin; phân phối Gauss nghịch đảo |

@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/P6-stochastic-calculus/00-front/01-p6-how-to-use.md
-source_hash: "ea80d5ff"
+source_hash: "21097e7b"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,9 +22,9 @@ Mười hai chương của cuốn sách này, với tên ngắn, trong các khun
 
 ## Vì sao nên đọc
 
-Nhiễu có mặt trong phần lớn các mô hình của những thứ thay đổi theo thời gian: giá của một cổ phiếu, vị trí của một hạt trong chất lỏng, quy mô của một quần thể, sai số của một bộ lọc, trạng thái của một cỗ máy đang được điều khiển. Một mô hình loại này là một phương trình vi phân có một chuyển động Brown trong đó. Nghiệm của nó không có đạo hàm, nên phép tính vi tích phân của N1 không áp dụng được cho nó. Cuốn sách này đưa ra một phép tính vi tích phân áp dụng được, và chứng minh khi nào một phương trình như vậy có nghiệm và nghiệm ấy diễn biến ra sao.
+Nhiễu có mặt trong phần lớn các mô hình của những thứ thay đổi theo thời gian. Chẳng hạn, đó là giá của một cổ phiếu, vị trí của một hạt trong chất lỏng, quy mô của một quần thể, sai số của một bộ lọc và trạng thái của một cỗ máy đang được điều khiển. Một mô hình loại này là một phương trình vi phân có một chuyển động Brown trong đó. Nghiệm của nó không có đạo hàm, nên phép tính vi tích phân của N1 không áp dụng được cho nó. Cuốn sách này đưa ra một phép tính vi tích phân áp dụng được, và chứng minh khi nào một phương trình như vậy có nghiệm và nghiệm ấy diễn biến ra sao.
 
-Cũng phép tính vi tích phân ấy nối xác suất với phương trình đạo hàm riêng. Một trung bình trên các quỹ đạo của một quá trình khuếch tán là nghiệm của một phương trình parabolic, giá của một quyền chọn là nghiệm của phương trình Black-Scholes, và giá trị của một bài toán điều khiển là nghiệm của phương trình Hamilton-Jacobi-Bellman. Một chương trình có thể tính một trung bình như vậy bằng mô phỏng khi không biết công thức nào, và phương trình có thể cho chương trình biết cần tính gì.
+Cũng phép tính vi tích phân ấy nối xác suất với phương trình đạo hàm riêng. Một trung bình trên các quỹ đạo của một quá trình khuếch tán là nghiệm của một phương trình parabolic. Giá của một quyền chọn là nghiệm của phương trình Black-Scholes, và giá trị của một bài toán điều khiển là nghiệm của phương trình Hamilton-Jacobi-Bellman. Một chương trình có thể tính một trung bình như vậy bằng mô phỏng khi không biết công thức nào, và phương trình có thể cho chương trình biết cần tính gì.
 
 Khi đọc xong cuốn sách, bạn có thể:
 
@@ -44,7 +44,7 @@ Khi đọc xong cuốn sách, bạn có thể:
 
 ## Cuốn sách này dành cho ai
 
-Cuốn sách dành cho sinh viên năm thứ nhất của một chương trình sau đại học đã học xong P4 Quá trình ngẫu nhiên và N7 Giải tích hàm. Nó cũng dành cho người lớn tự học. Năm cuốn về sau dùng nó: quyển dự kiến P11 Phương trình đạo hàm riêng ngẫu nhiên, quyển dự kiến P12 Tiến hóa Schramm-Loewner và hấp dẫn lượng tử Liouville, quyển dự kiến C22 Toán tài chính, quyển dự kiến C36 Toán học của tiến hóa và quyển dự kiến N35 Trò chơi trường trung bình.
+Cuốn sách dành cho sinh viên năm thứ nhất của một chương trình sau đại học đã học xong P4 Quá trình ngẫu nhiên và N7 Giải tích hàm. Nó cũng dành cho người lớn tự học. Năm cuốn về sau dùng nó. Ba cuốn trong số đó là quyển dự kiến P11 Phương trình đạo hàm riêng ngẫu nhiên, quyển dự kiến P12 Tiến hóa Schramm-Loewner và hấp dẫn lượng tử Liouville và quyển dự kiến C22 Toán tài chính. Hai cuốn còn lại là quyển dự kiến C36 Toán học của tiến hóa và quyển dự kiến N35 Trò chơi trường trung bình.
 
 Bạn không cần N4 Phương trình vi phân thường, N9 Phương trình đạo hàm riêng hay kiến thức nào về tài chính: các kết quả về phương trình mà các chứng minh dùng đều được chứng minh trong cuốn sách này. Bạn cần các phần sau đây của các cuốn sách trước.
 
@@ -71,7 +71,7 @@ Mỗi chương có cùng các phần.
 9. Một bản tóm tắt.
 10. Bài tập trên một thang bốn bậc. Một sao (★) là một áp dụng trực tiếp của một mục. Hai sao (★★) cần chọn một phương pháp hay dùng hai mục cùng nhau. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, nhiều bài lấy từ các bài báo gốc. Mọi bài tập đều có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Một số định lý được phát biểu không kèm chứng minh, vì chứng minh của chúng cần cả một cuốn sách riêng. Năm định lý trong số đó là định lý Stroock-Varadhan về bài toán martingale, nguyên lý quy hoạch động, nguyên lý so sánh cho nghiệm nhớt, định lý Hille-Yosida, và định lý Delbaen-Schachermayer. Văn bản đánh dấu từng định lý đó bằng cụm từ “được phát biểu” và ghi tên nguồn của nó. Không kết quả nào có chứng minh đầy đủ lại dựa trên một định lý như vậy. Có vài kết quả dựa trên một định lý như thế, chẳng hạn cách suy ra phương trình Hamilton-Jacobi-Bellman trong Mục 10.3. Mỗi kết quả này nêu tên định lý được phát biểu ngay ở những từ đầu tiên.
+Một số định lý được phát biểu không kèm chứng minh, vì chứng minh của chúng cần cả một cuốn sách riêng. Ba định lý trong số đó là định lý Stroock-Varadhan về bài toán martingale, nguyên lý quy hoạch động và nguyên lý so sánh cho nghiệm nhớt. Hai định lý nữa là định lý Hille-Yosida và định lý Delbaen-Schachermayer. Văn bản đánh dấu từng định lý đó bằng cụm từ “được phát biểu” và ghi tên nguồn của nó. Không kết quả nào có chứng minh đầy đủ lại dựa trên một định lý như vậy. Có vài kết quả dựa trên một định lý như thế, chẳng hạn cách suy ra phương trình Hamilton-Jacobi-Bellman trong Mục 10.3. Mỗi kết quả này nêu tên định lý được phát biểu ngay ở những từ đầu tiên.
 
 Các Chương 5, 7, 10, 11 và 12 kết thúc bằng một mục có tên bắt đầu bằng “Liên kết”. Mục đó cho thấy chỗ chương gặp C1 Giải tích số, P2 Thống kê, N9 Phương trình đạo hàm riêng, C4 Tối ưu hóa và N12 Lý thuyết phổ. Không mục nào về sau của cuốn sách này dùng một mục Liên kết.
 
@@ -99,7 +99,7 @@ Chữ $B$ chỉ một chuyển động Brown, và $W$ chỉ chuyển động Bro
 
 Một phương trình $dX_t = b(X_t)\, dt + \sigma(X_t)\, dB_t$ có độ trôi $b$, hệ số khuếch tán $\sigma$ và ma trận khuếch tán $a = \sigma\sigma^\top$. Trong các Chương 5, 6 và 12, chữ $\sigma$ là hệ số này, và các thời điểm dừng là $\tau$ và $\rho$. Toán tử sinh là $\mathcal{L}$, nửa nhóm chuyển tiếp là $P_t$, còn $\mathbb{P}_x$ và $\mathbb{E}_x$ là phân phối và trung bình khi xuất phát tại $x$. Một độ đo xác suất thứ hai là $\mathbb{Q}$. Thời gian địa phương tại $a$ là $L^a_t$, và $\operatorname{sgn}(x)$ bằng $-1$ với $x \le 0$ và bằng $1$ với $x > 0$. Một hàm thuộc $C^{1,2}$ có một đạo hàm liên tục theo $t$ và hai đạo hàm liên tục theo $x$. Hàm phân phối chuẩn tắc là $\Phi$ và mật độ của nó là $\varphi$, như trong P3.
 
-Trong Chương 11, $S_t$ là giá của một cổ phiếu, $r$ là lãi suất, $\mu$ là tỉ suất sinh lợi và $\sigma$ là độ biến động, còn $\Delta$, $\Gamma$, $\nu$ và $\Theta$ là các hệ số Hy Lạp; ở đó $\Delta$ không bao giờ là toán tử Laplace. Một tham chiếu như “P4, Mục 12.6” chỉ đến một mục của P4.
+Trong Chương 11, $S_t$ là giá của một cổ phiếu, $r$ là lãi suất, $\mu$ là tỉ suất sinh lợi và $\sigma$ là độ biến động. Ở đó $\Delta$, $\Gamma$, $\nu$ và $\Theta$ là các hệ số Hy Lạp, và $\Delta$ không bao giờ là toán tử Laplace. Một tham chiếu như “P4, Mục 12.6” chỉ đến một mục của P4.
 
 ## Bốn phần
 
@@ -116,8 +116,8 @@ Phần IV, các Chương 10 đến 12, nói về điều khiển, tài chính v�
 Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa mọi mục mà các định nghĩa và chứng minh trong các mục của nó dùng, và chương trình của @fig:p6-chapter-graph kiểm tra điều này theo từng mục. Một số mục cũng phát biểu một kết quả từ ngoài lộ trình, hoặc nêu tên một kết quả để so sánh. Ở đó chỉ cần phát biểu là đủ. Trang “Đi tiếp từ đây” còn nêu các mục nằm ngoài những lộ trình này, và các quyển dự kiến không có lộ trình ở đây, chẳng hạn C36; hãy đọc các mục đó sau khi đi hết lộ trình.
 
 - Cột mốc: các Mục 1.2 đến 1.7, 2.2 đến 2.5, 3.2 đến 3.4, 5.2, 5.3 và 12.2 đến 12.4.
-- Một khóa học một học kỳ: các Chương 1, 2 và 3, và các Mục 4.1 đến 4.5, 5.1 đến 5.6, 7.1 đến 7.4, 8.1 đến 8.3 và 12.1 đến 12.4.
-- Lộ trình tới quyển dự kiến C22 Toán tài chính: các Mục 1.1 đến 1.7, các Chương 2 và 3, các Mục 4.1, 4.2, 4.5, 5.1 đến 5.6, 7.1 đến 7.4, 7.7, 8.1 đến 8.3 và 10.1 đến 10.7, và Chương 11.
-- Quá trình khuếch tán và phương trình, cho quyển dự kiến P11 Phương trình đạo hàm riêng ngẫu nhiên và cho bạn đọc của N9: các Mục 1.2 đến 1.7 và 2.2 đến 2.5, Chương 3, các Mục 4.2, 4.5, 5.2 đến 5.5 và 5.9, và các Chương 6 và 12.
-- Lộ trình tới quyển dự kiến P12 Tiến hóa Schramm-Loewner và hấp dẫn lượng tử Liouville: các Mục 1.2 đến 1.7, 2.2 đến 2.5, 3.2 đến 3.6, 4.1 đến 4.5, 5.2, 6.2, 6.3 và 6.8, và Chương 9.
-- Lộ trình tới quyển dự kiến N35 Trò chơi trường trung bình: các Mục 1.2 đến 1.7, 2.2 đến 2.5, 3.2 đến 3.5, 5.2, 5.3 và 5.6, Chương 10, và các Mục 12.2 đến 12.4.
+- Một khóa học một học kỳ: các Chương 1, 2 và 3, và các Mục 4.1 đến 4.5 và 5.1 đến 5.6. Sau đó là các Mục 7.1 đến 7.4, 8.1 đến 8.3 và 12.1 đến 12.4.
+- Lộ trình tới quyển dự kiến C22 Toán tài chính: các Mục 1.1 đến 1.7, các Chương 2 và 3, và các Mục 4.1, 4.2, 4.5 và 5.1 đến 5.6. Sau đó là các Mục 7.1 đến 7.4, 7.7, 8.1 đến 8.3 và 10.1 đến 10.7, và Chương 11.
+- Quá trình khuếch tán và phương trình, cho quyển dự kiến P11 Phương trình đạo hàm riêng ngẫu nhiên và cho bạn đọc của N9: các Mục 1.2 đến 1.7 và 2.2 đến 2.5, và Chương 3. Sau đó là các Mục 4.2, 4.5, 5.1 đến 5.5 và 5.9, và các Chương 6 và 12.
+- Lộ trình tới quyển dự kiến P12 Tiến hóa Schramm-Loewner và hấp dẫn lượng tử Liouville: các Mục 1.2 đến 1.7, 2.2 đến 2.5 và 3.2 đến 3.6. Sau đó là các Mục 4.1 đến 4.5, 5.2, 6.2, 6.3 và 6.8, và Chương 9.
+- Lộ trình tới quyển dự kiến N35 Trò chơi trường trung bình: các Mục 1.2 đến 1.7, 2.2 đến 2.6 và 3.2 đến 3.5. Sau đó là các Mục 5.1 đến 5.3 và 5.6, Chương 10, và các Mục 12.2 đến 12.4.

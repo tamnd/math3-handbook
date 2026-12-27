@@ -1,0 +1,15 @@
+key: bellarerogaway1994
+type: inproceedings
+authors: [Mihir Bellare, Phillip Rogaway]
+title: "Optimal asymmetric encryption"
+booktitle: "Advances in Cryptology: EUROCRYPT '94"
+series: Lecture Notes in Computer Science
+volume: 950
+publisher: Springer
+year: 1995
+pages: 92-111
+doi: 10.1007/BFb0053428
+url: https://cseweb.ucsd.edu/~mihir/papers/oaep.pdf
+accessed: 2026-12-27
+open: true
+note: The full version on the page of Bellare, whose numbering this book cites. Defines OAEP, two rounds of masks with hash functions G and H in front of a trapdoor permutation. Theorem 4.1 proves the semantic security of the basic scheme in the random oracle model, and Theorems 6.1 and 6.2 treat the scheme with the redundancy 0^{k1}, which the paper calls plaintext aware.

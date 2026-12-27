@@ -34,6 +34,12 @@ title: Solutions
 3. About a third of the bits, $2048/3 \approx 682$, a little less for $\epsilon > 0$.
 :::
 
+::: answer chk:rsac-padding
+1. The point $4048$ is not $2024$, so in the model $H(4048)$ is a uniform string, independent of $H(2024)$. To use the relation $4048 = 2 \cdot 2024$, the adversary must know the root $2024$ of $c^*$, and its query $H(2024)$ is the event $Q$ of the proof.
+2. It answers $T[c]$, and it draws this entry if it is new. A later query $u$ with $u \equiv c^d$ gets $T[u^e \bmod N] = T[c]$, the same entry.
+3. $n = 2048 - 256 - 256 = 1536$ bits. The term is $2^{40}/2^{256} = 2^{-216}$.
+:::
+
 ::: answer chk:rsac-rabin
 1. The units $2$, $5$, $16$ and $19$. The pair $2, 5$ is not of the form $x, -x$, and $\gcd(5 - 2, 21) = 3$.
 2. $1048565 = N - 2024 \equiv -2024$, and $(-x)^2 = x^2$.
@@ -67,6 +73,12 @@ A root is $x = b + 1013 h$ with $b = x \bmod 1013$ and $h = 849 (a - b) \bmod 10
 - $(-1, -1)$: $x = 1032246$, and $\gcd(1032245, N) = 1$.
 
 These are the four corners of @fig:rsac-square-roots. The roots $\pm 1$ give only trivial divisors.
+:::
+
+::: solution exr:rsac-oaep-invert
+1. Define $\Psi(s, t) = (s \oplus G(t \oplus H(s)),\ t \oplus H(s))$. Start from $(M, r)$, so $s = M \oplus G(r)$ and $t = r \oplus H(s)$. Then $t \oplus H(s) = r$, and $s \oplus G(r) = M$, so $\Psi(s, t) = (M, r)$. Start from $(s, t)$ and put $(M, r) = \Psi(s, t)$, so $r = t \oplus H(s)$ and $M = s \oplus G(r)$. Then $M \oplus G(r) = s$, and $r \oplus H(s) = t$, so the map sends $(M, r)$ to $(s, t)$. The two maps are inverse to each other, so both are bijections. No property of $G$ and $H$ was used, as in @prop:owfn-feistel: each step adds a function of the other part, and the same function removes it.
+
+2. A message has $n = 10 - 4 - 2 = 4$ bits, so there are $16$ messages. A string $s \,\|\, t$ passes the check exactly when $\Psi(s, t) = (M, r)$ has a block $M$ that ends with two zeros. There are $2^4$ such $M$ and $2^4$ values of $r$, and the bijection of part 1 gives $2^8 = 256$ strings that pass. That is $256/1024 = 1/4 = 2^{-k_1}$ of all strings. The program that draws @fig:rsac-oaep checks this count for 20 random pairs $G$, $H$.
 :::
 
 ::: solution exr:rsac-one-message
@@ -125,6 +137,18 @@ Since $1259 \cdot 1033 = 1300547$, the attack returns $d = 11$, $p = 1259$ and $
 3. $N^{1/4} \approx 33.77$, so $N^{1/4}/3 \approx 11.26 > 11$. Without decimals: $d < N^{1/4}/3$ means $81 d^4 < N$, and $81 \cdot 11^4 = 1185921 < 1300547$. The key lies inside the bound of @thm:rsac-wiener, close to its edge. Then $kN - ed = 9103829 - 9087793 = 16036$, and
 $$ \left| \frac{e}{N} - \frac{k}{d} \right| = \frac{kN - ed}{dN} = \frac{16036}{14306017} \approx 0.00112 , $$
 below $1/(2 \cdot 11^2) = 1/242 \approx 0.00413$, as the proof of @thm:rsac-wiener predicts.
+:::
+
+::: solution exr:rsac-kem-plain-hash
+1. Both $c'$ and $c^*$ lie in $\{0, \ldots, N - 1\}$. If they were equal, then $(2x^*)^e \equiv x^{*e}$, and since the power is a permutation (@lem:rsac-carmichael), $2x^* \equiv x^*$, so $x^* \equiv 0$, which is not a unit. So $c' \ne c^*$, and the query is allowed. Its answer is $H(c'^d \bmod N)$, and $c'^d \equiv (2x^*)^{ed} \equiv 2x^*$, so $k' = (2x^* \bmod N) \bmod 2^\ell$. For the running key, $c' = 8 \cdot 461920 \bmod N = 598619$, as in @ex:rsac-rsa-kem, and $k' = 4048 \bmod 256 = 208$.
+
+2. Let $w = 2x^* \bmod N$. If $2x^* < N$, then $w = 2x^*$ is even. Otherwise $w = 2x^* - N$ is odd, since $N$ is odd. Since $\ell \ge 1$, $k' = w \bmod 2^\ell$ has the parity of $w$, so the parity of $k'$ tells which case holds. If $k'$ is even, then $k' = 2x^* \bmod 2^\ell = 2(x^* \bmod 2^{\ell - 1})$, and $x^* \bmod 2^{\ell - 1} = k'/2$. If $k'$ is odd, then $2x^* = w + N \equiv k' + N \pmod{2^\ell}$, the number $(k' + N) \bmod 2^\ell$ is even, and $x^* \bmod 2^{\ell - 1} = ((k' + N) \bmod 2^\ell)/2$. In the example $k' = 208$ is even, and $x^* \bmod 128 = 104$. Indeed $2024 = 15 \cdot 128 + 104$.
+
+3. The adversary gets $c^*$ and $k_\beta$, sends $c'$, and computes $v = x^* \bmod 2^{\ell - 1}$ by part 2. It outputs $\beta' = 0$ if $k_\beta \bmod 2^{\ell - 1} = v$, and $\beta' = 1$ otherwise. If $\beta = 0$, then $k_0 = x^* \bmod 2^\ell$, so the test holds and $\beta' = 0$. If $\beta = 1$, then $k_1$ is uniform, and the test holds with probability $2^{1 - \ell}$. So
+$$ \Pr[\beta' = \beta] = \tfrac12 \cdot 1 + \tfrac12 (1 - 2^{1 - \ell}) = 1 - 2^{-\ell} , $$
+and the advantage is $\frac12 - 2^{-\ell}$.
+
+4. Step 1 fails. It replaces $H(x^*)$ by a fresh string $h^*$ and claims that only the query $x^*$ to $H$ can show the change. This uses fact 1 of @sec:hmsg-random-oracle: a value that nobody asked for is uniform and independent of all else. For $x \bmod 2^\ell$ the value $H(2x^*)$, which the decapsulation query reveals, fixes $\ell - 1$ bits of $H(x^*)$. Step 3 fails too, since the adversary computes $H$ itself and $\mathcal{B}$ sees no queries.
 :::
 
 ::: solution exr:rsac-rabin-redundancy
