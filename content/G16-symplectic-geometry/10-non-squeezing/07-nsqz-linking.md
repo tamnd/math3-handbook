@@ -68,7 +68,7 @@ is a homotopy from a constant map to $G_\tau$. A constant map is not onto, so it
 :::
 
 ::: figure fig:nsqz-flow {fig=g16-nsqz-flow width=0.95}
-The flow @eq:nsqz-flow for the model $\Phi(y, s) = 3s^2 - 2s^3 - y^2$ on a plane, at the times $0$, $.25$ and $.5$. Blue: the image of the half ball $0 \le s \le 1.6$, $|y| \le 1.3$. Orange: the two points of $\Gamma$ on the axis $y = 0$. The boundary runs down, and the image still contains the point of $\Gamma$ with $s > 0$. The cross is the critical point $(0, 1)$.
+The flow @eq:nsqz-flow for the model $\Phi(y, s) = 3s^2 - 2s^3 - 3y^2$ on a plane, at the times $0$, $.04$ and $.08$. Blue: the image of the set $0 \le s \le 1.6$, $|y| \le 1.3$, which stands for $\Sigma$. Orange: the two points $(0, \pm\frac12)$, which stand for $\Gamma$. Gray: the part of $\{ \Phi \ge \frac12 \}$ with $s > 0$. The boundary runs down and never meets the gray set, so the image still contains the upper point. The black dot is the critical point $(0, 1)$.
 :::
 
 ## Critical points
