@@ -5965,7 +5965,29 @@ Words from the pages of Chapters 1 and 2, for the later chapters:
 | preprint; refereed; claim | bản thảo; đã qua bình duyệt; tuyên bố |
 | weight; limit (of a knapsack) | trọng lượng, as in D12; giới hạn. Trọng số is the weight of an edge or of an element |
 
-Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính.
+Words from the pages of Chapter 3, for the later chapters:
+
+| English | Vietnamese |
+|---|---|
+| string; knot; pin; net (of strings) | sợi dây; nút; đinh ghim; tấm lưới |
+| tight, slack (string) | căng, chùng. A tight arc is cung chặt |
+| potential; reduced cost | thế; chi phí rút gọn |
+| to telescope | tổng thu gọn lại |
+| guess; guided search; allowed (guess) | ước đoán; tìm kiếm có ước đoán; được phép |
+| to finish (a vertex); open vertex; rule for ties | hoàn tất; đỉnh đang mở; quy tắc khi bằng nhau |
+| reachable from; layers (by distance) | tới được từ; các tầng |
+| tail, head (of an arc); loop; parallel arcs | đuôi, đầu, as in D3 and D12; khuyên; cung song song |
+| $s$-$t$ cut; packing of cuts; to fit into | lát cắt $s$-$t$; phép xếp các lát cắt; xếp vừa vào |
+| mean (of a cycle) | trung bình |
+| partition; class; component | phân hoạch; lớp; thành phần |
+| block; cut vertex | khối; đỉnh cắt |
+| contraction (of a set of vertices); to contract; to expand | phép co, with the English word in brackets; co; mở ra |
+| branching; disjoint arborescences | rừng có hướng từ gốc, with the English word in brackets; các cây có hướng từ gốc rời nhau |
+| critical set; weakest set | tập tới hạn; tập yếu nhất |
+| star (a tree); ring road | hình sao; đường vành đai |
+| checker; round (of an algorithm) | bộ kiểm tra; vòng |
+
+Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung.
 
 Terms that the plan homes, by chapter:
 

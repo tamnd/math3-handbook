@@ -5695,3 +5695,112 @@
     vi: []
   home: P7/04-optimal-tests/09-umpt-hellinger
   prerequisites: [hellinger-affinity, total-variation-distance]
+# P7 Mathematical Statistics, Chapter 5
+- id: z-estimator
+  term:
+    en: Z-estimator
+    vi: ước lượng Z
+  forms:
+    en: [Z-estimators, Z-estimation]
+    vi: []
+  home: P7/05-m-estimators/02-mzes-definition
+  prerequisites: [m-estimator]
+- id: estimating-equation
+  term:
+    en: estimating equation
+    vi: phương trình ước lượng
+  forms:
+    en: [estimating equations]
+    vi: []
+  home: P7/05-m-estimators/02-mzes-definition
+  prerequisites: [z-estimator]
+- id: wald-consistency-theorem
+  term:
+    en: Wald's consistency theorem
+    vi: định lý vững của Wald
+  forms:
+    en: []
+    vi: []
+  home: P7/05-m-estimators/03-mzes-consistency
+  prerequisites: [m-estimator, consistent-estimator]
+- id: misspecified-model
+  term:
+    en: misspecified model
+    vi: mô hình đặt sai
+  forms:
+    en: [misspecified models, misspecified]
+    vi: []
+  home: P7/05-m-estimators/05-mzes-misspecified
+  prerequisites: [statistical-model]
+- id: pseudo-true-parameter
+  term:
+    en: pseudo-true parameter
+    vi: tham số giả đúng
+  forms:
+    en: [pseudo-true parameters]
+    vi: []
+  home: P7/05-m-estimators/05-mzes-misspecified
+  prerequisites: [misspecified-model, relative-entropy]
+- id: one-step-estimator
+  term:
+    en: one-step estimator
+    vi: ước lượng một bước
+  forms:
+    en: [one-step estimators]
+    vi: []
+  home: P7/05-m-estimators/06-mzes-one-step
+  prerequisites: [z-estimator, newton-method]
+- id: influence-function
+  term:
+    en: influence function
+    vi: hàm ảnh hưởng
+  forms:
+    en: [influence functions]
+    vi: []
+  home: P7/05-m-estimators/08-mzes-robustness
+  prerequisites: [z-estimator]
+- id: gross-error-sensitivity
+  term:
+    en: gross error sensitivity
+    vi: độ nhạy với sai số thô
+  forms:
+    en: [gross error sensitivities]
+    vi: []
+  home: P7/05-m-estimators/08-mzes-robustness
+  prerequisites: [influence-function]
+- id: contamination-neighbourhood
+  term:
+    en: contamination neighbourhood
+    vi: lân cận nhiễm bẩn
+  forms:
+    en: [contamination neighbourhoods]
+    vi: []
+  home: P7/05-m-estimators/09-mzes-huber
+  prerequisites: [normal-distribution]
+- id: huber-minimax-theorem
+  term:
+    en: Huber's minimax theorem
+    vi: định lý minimax của Huber
+  forms:
+    en: []
+    vi: []
+  home: P7/05-m-estimators/09-mzes-huber
+  prerequisites: [contamination-neighbourhood, huber-loss]
+- id: median-of-means
+  term:
+    en: median of means
+    vi: trung vị của các trung bình
+  forms:
+    en: [medians of means]
+    vi: []
+  home: P7/05-m-estimators/10-mzes-heavy-tails
+  prerequisites: [median]
+- id: catoni-estimator
+  term:
+    en: Catoni's estimator
+    vi: ước lượng Catoni
+  forms:
+    en: []
+    vi: []
+  home: P7/05-m-estimators/10-mzes-heavy-tails
+  prerequisites: [m-estimator]

@@ -1,0 +1,5 @@
+# Labels and alt text of figs/P7/p7-mzes-influence.py in Vietnamese.
+'(a)~four estimators of the center': '(a)~bốn ước lượng của tâm'
+'(b)~the MAD': '(b)~MAD'
+alt:
+  p7-mzes-influence: "(a) Bốn hàm của x đi lên từ trái sang phải qua 0: một đường thẳng, một bước nhảy từ -1.253 lên 1.253, một hàm nét đứt bằng hằng số 1.349 ở ngoài 0.67, và một hàm nét đậm bằng hằng số 1.637 ở ngoài 1.345. (b) Một hàm có giá trị -0.787 giữa -0.67 và 0.67 và giá trị 0.787 ở ngoài khoảng đó."

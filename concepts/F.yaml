@@ -7493,3 +7493,92 @@
     vi: [các R-ma trận phổ dụng]
   home: F14/09-representation-categories/07-rphf-r-matrices
   prerequisites: [bialgebra, braided-monoidal-category]
+- id: expansion-of-structure
+  term:
+    en: expansion of a structure
+    vi: mở rộng ngôn ngữ của một cấu trúc
+  forms:
+    en: [expansion, expansions, expansions of a structure]
+    vi: [các mở rộng ngôn ngữ của một cấu trúc]
+  home: F8/01-structures-theories/02-mstr-expansions
+  prerequisites: [first-order-structure, constant-symbol]
+  mathlib: FirstOrder.Language.withConstants
+- id: reduct-of-structure
+  term:
+    en: reduct of a structure
+    vi: thu hẹp của một cấu trúc
+  forms:
+    en: [reduct, reducts, reducts of a structure]
+    vi: [các thu hẹp của một cấu trúc]
+  home: F8/01-structures-theories/02-mstr-expansions
+  prerequisites: [first-order-structure, expansion-of-structure]
+- id: atomic-diagram
+  term:
+    en: atomic diagram
+    vi: sơ đồ nguyên tử
+  forms:
+    en: [atomic diagrams]
+    vi: [các sơ đồ nguyên tử]
+  home: F8/01-structures-theories/03-mstr-diagrams
+  prerequisites: [expansion-of-structure, first-order-substructure]
+- id: elementary-diagram
+  term:
+    en: elementary diagram
+    vi: sơ đồ sơ cấp
+  forms:
+    en: [elementary diagrams]
+    vi: [các sơ đồ sơ cấp]
+  home: F8/01-structures-theories/03-mstr-diagrams
+  prerequisites: [atomic-diagram, elementary-embedding]
+  mathlib: FirstOrder.Language.elementaryDiagram
+- id: partial-elementary-map
+  term:
+    en: partial elementary map
+    vi: ánh xạ sơ cấp bộ phận
+  forms:
+    en: [partial elementary maps]
+    vi: [các ánh xạ sơ cấp bộ phận]
+  home: F8/01-structures-theories/04-mstr-partial-maps
+  prerequisites: [elementary-embedding, elementary-equivalence]
+- id: elementary-chain
+  term:
+    en: elementary chain
+    vi: xích sơ cấp
+  forms:
+    en: [elementary chains]
+    vi: [các xích sơ cấp]
+  home: F8/01-structures-theories/05-mstr-chains
+  prerequisites: [elementary-substructure]
+- id: definable-closure
+  term:
+    en: definable closure
+    vi: bao đóng định nghĩa được
+  forms:
+    en: [definable closures]
+    vi: [các bao đóng định nghĩa được]
+  home: F8/01-structures-theories/08-mstr-closure
+  prerequisites: [definable-set, expansion-of-structure]
+- id: model-theoretic-algebraic-closure
+  term:
+    en: algebraic closure in a structure
+    vi: bao đóng đại số trong một cấu trúc
+  forms:
+    en: [algebraic closures in a structure]
+    vi: [các bao đóng đại số trong một cấu trúc]
+  home: F8/01-structures-theories/08-mstr-closure
+  prerequisites: [definable-closure, algebraic-closure]
+- id: imaginary-element
+  term:
+    en: imaginary element
+    vi: phần tử ảo
+  forms:
+    en: [imaginary elements]
+    vi: [các phần tử ảo]
+  home: F8/01-structures-theories/09-mstr-imaginaries
+  prerequisites: [definable-set, equivalence-relation]
+- id: elimination-of-imaginaries
+  term:
+    en: elimination of imaginaries
+    vi: khử phần tử ảo
+  home: F8/01-structures-theories/09-mstr-imaginaries
+  prerequisites: [imaginary-element, definable-closure]

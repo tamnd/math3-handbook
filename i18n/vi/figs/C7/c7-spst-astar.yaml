@@ -1,0 +1,5 @@
+# The labels of figs/C7/c7-spst-astar.py in Vietnamese.
+'(a)~guess 0: 284 points': '(a)~ước đoán 0: 284 điểm'
+'(b)~guess with both axes: 74 points': '(b)~ước đoán dùng hai trục: 74 điểm'
+alt:
+  c7-spst-astar: 'Hai bản của một lưới có 26 nhân 13 điểm, với một bức tường có dạng dấu ngoặc mở về bên trái. Điểm xuất phát s ở bên trái bức tường và đích t ở bên phải. (a) Các chấm lớn lấp đầy một vùng rộng quanh s, từ mép trái qua bức tường đến t; 41 điểm ở bên phải là chấm nhỏ. (b) Các chấm lớn lấp đầy một vùng nhỏ giữa s và bức tường và một dải hẹp bên dưới bức tường đến t. Trong cả hai hình, một đường 22 bước đi từ s vòng qua bức tường đến t.'

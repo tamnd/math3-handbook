@@ -1,0 +1,9 @@
+key: ahuja1993
+type: book
+authors: [Ravindra K. Ahuja, Thomas L. Magnanti, James B. Orlin]
+title: "Network Flows: Theory, Algorithms, and Applications"
+publisher: Prentice Hall
+year: 1993
+isbn: 0-13-617549-X
+open: false
+note: A textbook on network flows with many models from practice, several algorithms for each problem, and detailed bounds on their running times.
