@@ -15,12 +15,12 @@ The set $Z$ may be empty, and then there is nothing to do.
 ::: proof
 By @thm:hsev-identity $Z$ contains no open set except the empty one. So $\Omega \setminus Z$ is dense in $\Omega$, and there is at most one continuous extension. This is true for each open part of $\Omega$ too. So it is enough to extend $f$ to a neighborhood of each $a \in Z$: where two of these neighborhoods meet, the extensions agree.
 
-*The coordinates.* Let $a \in Z$. In each ball around $a$ there is a point $b$ with $g(b) \ne 0$. Choose linear coordinates with $a = 0$ such that $b$ lies on the last axis, and write $z = (z', w)$. Then $g(0, w)$ is a holomorphic function of $w$ near 0 that is not 0 everywhere. By @prop:cif-zeros-isolated there is $c > 0$ with
+*The coordinates.* Let $a \in Z$. In a ball around $a$ in $\Omega$ there is a point $b$ with $g(b) \ne 0$. Choose affine coordinates with $a = 0$ such that $b$ lies on the last axis, and write $z = (z', w)$. Then $g(0, w)$ is a holomorphic function of $w$ near 0 that is not 0 everywhere. By @prop:cif-zeros-isolated there is $c > 0$ with
 $$ g(0, w) \ne 0 \qquad \text{for } 0 < \lvert w \rvert \le c . $$
 
 *The circle.* The function $g$ is continuous and has no zero on the compact set $z' = 0$, $\lvert w \rvert = c$. So there is $\delta > 0$ with $g(z', w) \ne 0$ for $\lvert z' \rvert < \delta$ and $\lvert w \rvert = c$. We take $c$ and $\delta$ so small that the set $\lvert z' \rvert < \delta$, $\lvert w \rvert \le c$ lies in a neighborhood $W$ of $a$ on which $f$ is bounded outside $Z$. @fig:hart-riemann shows this set. Put
 $$ F(z', w) = \frac{1}{2\pi i} \int_{\lvert \zeta \rvert = c} \frac{f(z', \zeta)}{\zeta - w} \, d\zeta \qquad \text{for } \lvert z' \rvert < \delta , \ \lvert w \rvert < c . $$
-As in the proof of @thm:hart-figure, $F$ is holomorphic.
+As in the proof of @thm:hart-figure, $F$ is holomorphic. For $n = 1$ there is no $z'$, and $F$ depends on $w$ only.
 
 *The values.* Fix $z'$ with $\lvert z' \rvert < \delta$. The function $g(z', \cdot)$ is holomorphic near the closed disc $\lvert w \rvert \le c$ and has no zero on the circle. So it has only finitely many zeros in the disc. Outside them $f(z', \cdot)$ is holomorphic and bounded. By Riemann's theorem for one variable, @thm:laur-riemann-removable, it extends to a holomorphic function $h$ near the closed disc. Cauchy's formula gives $F(z', w) = h(w)$. So $F = f$ at all points outside $Z$.
 :::
@@ -40,7 +40,7 @@ Let $\Omega \setminus Z = A \cup B$ with disjoint open sets $A$ and $B$. Let $f 
 A real curve cuts the plane into parts. The zero set of a holomorphic function has two real dimensions less than the space, and there is a way around it.
 
 ::: example ex:hart-bounds (How much growth is allowed)
-Let $f$ be holomorphic on $\Delta^2$ without the line $z = 0$. If $f$ is bounded, it extends. If $\lvert z f \rvert$ is bounded, then $zf$ extends to a function $h$, and $f = \frac hz$ with $h \in \mathcal{O}(\Delta^2)$. So $f$ extends exactly if $h(0, w) = 0$ for all $w$. This happens if $\lvert f \rvert \le \lvert z \rvert^{-1/2}$, see @exr:hart-root-bound. The function $\frac1z$ is the first one that fails.
+Let $f$ be holomorphic on $\Delta^2$ without the line $z = 0$. If $f$ is bounded, it extends. If $\lvert z f \rvert$ is bounded, then $zf$ extends to a function $h$, and $f = \frac hz$ with $h \in \mathcal{O}(\Delta^2)$. So $f$ extends exactly if $h(0, w) = 0$ for all $w$. This happens if $\lvert f \rvert \le \lvert z \rvert^{-1/2}$, see @exr:hart-root-bound. The bound $\lvert f \rvert \le \lvert z \rvert^{-1}$ is not enough: $\frac1z$ satisfies it.
 :::
 
 ## Two equations
@@ -62,7 +62,7 @@ The sets $\Omega \setminus E$ and $\Omega \setminus M$ are dense in $\Omega$. As
 *Part 2.* By @def:hsev-submanifold there are holomorphic coordinates near $a \in M$ in which $M$ is given by $\zeta_{k+1} = \cdots = \zeta_n = 0$ with $k \le n - 2$. After a new numbering $M$ lies in the set $\zeta_1 = \zeta_2 = 0$. By part 1 the restriction of $f$ to the complement of this larger set extends to a neighborhood of $a$. The extension agrees with $f$ on a dense set, and both are continuous outside $M$. So they agree outside $M$.
 :::
 
-A point is the case $k = 0$, so this contains part 2 of @cor:hart-isolated. The proposition is false for one equation, by $\frac1z$. Chapter 8 proves it for all analytic sets of codimension at least 2.
+A point is the case $k = 0$, so this contains part 2 of @cor:hart-isolated. For one equation the proposition is false, by $\frac1z$.
 
 ::: check chk:hart-removable
 1. Is $\{ (z, w) \in B_2 : z w \ne 0 \}$ connected?
