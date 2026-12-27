@@ -70,6 +70,8 @@ func Action(steps []Step, x, y []float64) float64 {
 	return a
 }
 
+// endregion
+
 // Derivatives returns the gradient and the Hessian of the action in the
 // order x[0], ..., x[N-1], y[0], ..., y[N-1].
 func Derivatives(steps []Step, x, y []float64) ([]float64, [][]float64) {
@@ -93,8 +95,6 @@ func Derivatives(steps []Step, x, y []float64) ([]float64, [][]float64) {
 	}
 	return g, h
 }
-
-// endregion
 
 // Solve solves m u = b by elimination with pivots. It reports false if a
 // pivot is too small.

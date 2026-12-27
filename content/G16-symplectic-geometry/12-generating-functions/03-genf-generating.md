@@ -43,7 +43,7 @@ In $d\beta$ the terms $\sum dy_j \wedge dx_j'$ and $\sum dx_j' \wedge dy_j$ canc
 Let $u = d\Phi(\delta z) - \delta z = (\delta x' - \delta x, \delta y' - \delta y)$. By @eq:genf-step the vector $u$ has the same length as the product of the matrix of $V$ with $(\delta x', \delta y)$. So $|u| \le \frac14(|\delta z| + |u|)$, hence $|u| \le \frac13|\delta z|$. So $\lVert d\Phi - 1 \rVert \le \frac13$, and $d\Phi$ is invertible. The equation $\Phi(z) = w$ is $z = w - (\Phi(z) - z)$, and its right side is a contraction. So it has exactly one solution, and $\Phi$ is a diffeomorphism.
 :::
 
-In the language of C8, the function $S(x', y) = \langle x', y \rangle - V(x', y)$ has the differential $\langle y', dx' \rangle + \langle x, dy \rangle$. So $S$ is a generating function in the sense of @def:hjac-generating-function. There the old position and the new momentum are the variables, so $S$ generates the inverse map $(x', y') \mapsto (x, y)$. The result in C8 is local. Here one function describes the whole map.
+The function $S(x', y) = \langle x', y \rangle - V(x', y)$ has the differential $\langle y', dx' \rangle + \langle x, dy \rangle$. In the sense of @def:hjac-generating-function, $S$ generates the inverse map $(x', y') \mapsto (x, y)$. The result in C8 is local. Here one function describes the whole map.
 
 ::: example ex:genf-translation (A translation)
 The translation $\Phi(x, y) = (x + \frac13, y)$ of $\mathbb{R}^2$ is a small map with $V = \frac13y$. Its derivatives are periodic, and $c = (0, \frac13)$. So $V$ is not periodic, and it has no critical point.
@@ -52,7 +52,7 @@ The translation $\Phi(x, y) = (x + \frac13, y)$ of $\mathbb{R}^2$ is a small map
 ::: example ex:genf-standard (The standard map with a small parameter)
 Let $\tau, \kappa > 0$. A wheel turns freely for a time $\tau$ and then gets a kick:
 $$ x' = x + \tau y , \qquad y' = y - \kappa\sin 2\pi x' , \qquad V(x', y) = \frac{\tau}{2}y^2 - \frac{\kappa}{2\pi}\cos 2\pi x' . $$ {#eq:genf-standard}
-This is a form of the [[standard-map|standard map]]. The function $V$ is periodic in $x'$ but not in $y$. So this is a map of the cylinder $T^*S^1$, and such maps return in @sec:genf-link-dynamics. With $x' = x + a\sin 2\pi y$ in the first step we get the two shears of @ex:genf-two-shears, and $V$ is @eq:genf-two-shears-v. In both cases $V$ has no term that mixes $x'$ and $y$. So @eq:genf-step defines the map for all values of the parameters.
+This is a form of the [[standard-map|standard map]]. The function $V$ is periodic in $x'$ but not in $y$. So this is a map of the cylinder $T^*S^1$, and such maps return in @sec:genf-link-dynamics. With $x' = x + a\sin 2\pi y$ in the first step we get the two shears of @ex:genf-two-shears, and $V$ is @eq:genf-two-shears-v. In both cases @eq:genf-step defines the map for all values of the parameters.
 :::
 
 ## The function of a short flow
@@ -69,9 +69,8 @@ $$ 0 = \sum_j dx_j' \wedge dy_j' - \sum_j dx_j \wedge dy_j + df \wedge dt . $$
 The first sum is the pullback of $\omega_0$ by $(t, z) \mapsto \Phi_t(z)$. It is $\Phi_t^*\omega_0 + dt \wedge \Phi_t^*(i_{X_t}\omega_0)$, and $\Phi_t^*\omega_0 = \omega_0$. So $dt \wedge \bigl( \Phi_t^*(i_{X_t}\omega_0) - df \bigr) = 0$. With $df$ taken at a fixed $t$, the form in the brackets has no term with $dt$. So it is zero.
 :::
 
-The lemma explains the vector $c$ of @prop:genf-generating. Let $\Phi_t$ for $0 \le t \le 1$ start at $\Phi_0 = \mathrm{id}$ with $V_0 = 0$. By @eq:genf-moving the integral of $i_{X_t}\omega_0$ over a coordinate loop is the derivative of the matching component of $c$, since $\Phi_t$ is homotopic to the identity. So $c$ for $t = 1$ lists the values of the flux (@def:hflw-flux) on the $2n$ coordinate loops. For the translation by $(\frac13, 0)$ this is the flux $\frac13[dy]$ of @ex:hflw-torus-flux.
+The lemma explains the vector $c$ of @prop:genf-generating. Let $\Phi_t$ for $0 \le t \le 1$ start at the identity with $V_0 = 0$. We integrate @eq:genf-moving over a coordinate loop and over $t$. So $c$ for $t = 1$ lists the values of the flux (@def:hflw-flux) on the $2n$ coordinate loops. For the translation by $(\frac13, 0)$ this is the flux $\frac13[dy]$ of @ex:hflw-torus-flux.
 
-Conversely, let $V$ be periodic with second derivatives as in part 5 of @prop:genf-generating. The functions $sV$, $0 \le s \le 1$, generate small maps that begin at the identity. By @eq:genf-moving they are the flow of the periodic function with the value $V(x', y)$ at $(x', y')$. So $V$ belongs to an element of $\operatorname{Ham}(T^{2n})$.
 
 For a given Hamiltonian $H$ on $T^{2n}$ let $\tilde\varphi_t$ be the flow of $X_{H_t}$ on $\mathbb{R}^{2n}$. It is the lift of $\varphi_H^t$ with $\tilde\varphi_0 = \mathrm{id}$, and $\tilde\varphi_t(z + k) = \tilde\varphi_t(z) + k$.
 
@@ -92,7 +91,7 @@ $$ V_t(w) = \int_s^tH_r\bigl( \Phi_r(G_r^{-1}(w)) \bigr)\,dr . $$ {#eq:genf-v-in
 The maps $\Phi_r$ and $G_r$ commute with integer shifts, and $H_r$ is periodic. So $V_t$ is periodic.
 :::
 
-By @eq:genf-v-integral, $V_t$ is close to $(t - s)H_s$ if $t - s$ is small. The equation @eq:genf-hamilton-jacobi is a form of the equation of Hamilton and Jacobi.
+So $V_t$ is close to $(t - s)H_s$ if $t - s$ is small.
 
 ## Which fixed points we count on the torus
 
@@ -156,10 +155,10 @@ At $t = s$ the bracket on the left is $0$. So the term with the number $j$ in @e
 *Part 4.* From $x_N = x_0$ and $x_j = x_{j + 1} - \zeta_j$ we find $x_{N - 1}, \dots, x_1$ one after the other, and $y_j = y_0 + \eta_j$. So $(z_0, \eta, \zeta)$ are linear coordinates of $(\mathbb{R}^{2n})^N$. A common shift changes only $z_0$. The sum of all differences $x_{j + 1} - x_j$ is $0$, so we may subtract $y_0$ from each $y_j$ in the first part of @eq:genf-action. This gives $Q$. With $\eta\zeta = \frac14(\eta + \zeta)^2 - \frac14(\eta - \zeta)^2$ for each of the $n(N - 1)$ pairs of coordinates we see the squares. Finally $g = -\sum_jV_j(x_{j + 1}, y_j)$. The functions $V_j$ are smooth and periodic, so they and their derivatives are bounded, and the change of coordinates is linear.
 :::
 
-For $N = 1$ there are no variables $\eta$ and $\zeta$, and $\mathcal{A} = -V_0$ on $T^{2n}$. For large $N$ the space is large, but it is a torus times a vector space, and $\mathcal{A}$ is a quadratic form up to a bounded error.
+For $N = 1$ there are no variables $\eta$ and $\zeta$, and $\mathcal{A} = -V_0$ on $T^{2n}$.
 
 ::: example ex:genf-two-steps (Two steps)
-Let $n = 1$, $N = 2$, $H = \varepsilon(\cos 2\pi x + \cos 2\pi y)$ and $V_0 = V_1 = \frac12H$. Each of the two maps is a product of two shears and close to the flow of $H$ for the time $\frac12$. With $\eta = y_1 - y_0$ and $\zeta = x_0 - x_1$ we have on $T^2 \times \mathbb{R}^2$
+Let $n = 1$, $N = 2$, $H = \varepsilon(\cos 2\pi x + \cos 2\pi y)$ and $V_0 = V_1 = \frac12H$. Each map is a product of two shears. With $\eta = y_1 - y_0$ and $\zeta = x_0 - x_1$ we have on $T^2 \times \mathbb{R}^2$
 $$ \mathcal{A} = \eta\zeta - \frac{\varepsilon}{2}\bigl( \cos 2\pi x_0 + \cos 2\pi(x_0 - \zeta) + \cos 2\pi y_0 + \cos 2\pi(y_0 + \eta) \bigr) . $$
 *Critical points.* Let $u = \sin 2\pi x_0$ and $v = \sin 2\pi y_0$. The derivatives in $x_0$ and $y_0$ give $\sin 2\pi(x_0 - \zeta) = -u$ and $\sin 2\pi(y_0 + \eta) = -v$. The derivatives in $\zeta$ and $\eta$ give $\eta = -\pi\varepsilon u$ and $\zeta = \pi\varepsilon v$. So $2|u| \le 2\pi|\zeta| = 2\pi^2\varepsilon|v|$, and in the same way $|v| \le \pi^2\varepsilon|u|$. If $\varepsilon < 1/\pi^2$, then $u = v = 0$. So $\mathcal{A}$ has exactly the four critical points with $x_0, y_0 \in \{ 0, \frac12 \}$ and $\eta = \zeta = 0$.
 

@@ -2,7 +2,7 @@
 title: The nondegenerate case
 ---
 
-If all fixed points are nondegenerate, then there are at least $4^n$ of them. For $n = 1$ this is $4$ in the place of $3$, and for large $n$ the difference is great. The proof counts how much the cohomology of $X^b$ can change when $b$ passes the value of a nondegenerate critical point.
+If all contractible fixed points are nondegenerate, then there are at least $4^n$ of them. The proof counts how much the cohomology of $X^b$ can change when $b$ passes the value of a nondegenerate critical point.
 
 ## The Morse lemma
 
@@ -33,14 +33,9 @@ Let $E$ be a generating function quadratic at infinity on $T^m \times \mathbb{R}
 :::
 
 ::: proof
-*One level.* The critical points in question are isolated and form a compact set, so they are finite in number. Suppose first that they have the same value $\gamma$. Call them $p_1, \dots, p_l$ and their indices $\lambda_1, \dots, \lambda_l$. Take disjoint charts as in @lem:genf-morse-lemma. In the chart of $p_i$ let $P_i$ be the box $|v^-| < \rho$, $|v^+| < \rho$, with a small $\rho$. Let $P$ be the union of the boxes. By part 3 of @lem:genf-flow there are $\varepsilon < \rho^2$ and $T$ with $\varphi_T(X^{\gamma + \varepsilon}) \subseteq X^{\gamma - \varepsilon} \cup P$. We take $\varepsilon$ so small that $a < \gamma - \varepsilon$ and $\gamma + \varepsilon < b$. Let
-$$ Y = X^{\gamma + \varepsilon} , \qquad B = X^{\gamma - \varepsilon} , \qquad W = (P \cap Y) \cup B . $$
-Let $i \colon (W, B) \to (Y, B)$ be the inclusion and $h \colon (Y, B) \to (W, B)$ the map $\varphi_T$. Then $i \circ h$ is homotopic to the identity of $(Y, B)$ through the maps $\varphi_t$. So $h^* \circ i^* = \mathrm{id}$, and $i^*$ is injective. Hence
-$$ \dim H^q(Y, B) \le \dim H^q(W, B) . $$
+*One level.* The critical points in question are isolated and form a compact set, so they are finite in number. Suppose first that they have the same value $\gamma$. Call them $p_1, \dots, p_l$ and their indices $\lambda_1, \dots, \lambda_l$. Take disjoint charts as in @lem:genf-morse-lemma. In the chart of $p_i$ let $P_i$ be the box $|v^-| < \rho$, $|v^+| < \rho$, with a small $\rho$. Let $P$ be the union of the boxes. By part 3 of @lem:genf-flow there are $\varepsilon < \rho^2$ and $T$ with $\varphi_T(X^{\gamma + \varepsilon}) \subseteq X^{\gamma - \varepsilon} \cup P$. We take $\varepsilon$ so small that $a < \gamma - \varepsilon$ and $\gamma + \varepsilon < b$. Let $Y = X^{\gamma + \varepsilon}$, $B = X^{\gamma - \varepsilon}$ and $W = (P \cap Y) \cup B$. Let $i \colon (W, B) \to (Y, B)$ be the inclusion and $h \colon (Y, B) \to (W, B)$ the map $\varphi_T$. Then $i \circ h$ is homotopic to the identity of $(Y, B)$ through the maps $\varphi_t$. So $h^* \circ i^* = \mathrm{id}$, and $i^*$ is injective. Hence $\dim H^q(Y, B) \le \dim H^q(W, B)$.
 
-*The handles.* The set $W \setminus P$ is closed in $W$ and lies in the open set $B$. So by excision $H^*(W, B) \cong H^*(P \cap Y, P \cap B)$, and this is the direct sum over the boxes. In the box $P_i$ the two sets are
-$$ |v^+|^2 - |v^-|^2 < \varepsilon \quad \text{and} \quad |v^+|^2 - |v^-|^2 < -\varepsilon . $$
-The homotopy $v^+ \mapsto (1 - t)v^+$ keeps both. It ends in the pair of the ball $|v^-| < \rho$ and the shell $\sqrt\varepsilon < |v^-| < \rho$ in $\mathbb{R}^\lambda$, with $\lambda = \lambda_i$. If $\lambda = 0$, this is a point and the empty set. If $\lambda \ge 1$, stretch the ball radially to $\mathbb{R}^\lambda$. Then the pair is the one in the proof of @lem:genf-classes with a point in the place of $T^m$. In both cases the cohomology is $\mathbb{F}_2$ in the degree $\lambda$ and $0$ in all other degrees. So $\dim H^q(W, B)$ is the number of the $i$ with $\lambda_i = q$.
+*The handles.* The set $W \setminus P$ is closed in $W$ and lies in the open set $B$. So by excision $H^*(W, B) \cong H^*(P \cap Y, P \cap B)$, and this is the direct sum over the boxes. In the box $P_i$ the function $|v^+|^2 - |v^-|^2$ is less than $\varepsilon$ on the first set and less than $-\varepsilon$ on the second one. The homotopy $v^+ \mapsto (1 - t)v^+$ keeps both. It ends in the pair of the ball $|v^-| < \rho$ and the shell $\sqrt\varepsilon < |v^-| < \rho$ in $\mathbb{R}^\lambda$, with $\lambda = \lambda_i$. If $\lambda = 0$, this is a point and the empty set. If $\lambda \ge 1$, stretch the ball radially to $\mathbb{R}^\lambda$. Then the pair is the one in the proof of @lem:genf-classes with a point in the place of $T^m$. In both cases the cohomology is $\mathbb{F}_2$ in the degree $\lambda$ and $0$ in all other degrees. So $\dim H^q(W, B)$ is the number of the $i$ with $\lambda_i = q$.
 
 *Several levels.* The exact sequence @eq:genf-triple gives $\dim H^q(Y, A) \le \dim H^q(Y, B) + \dim H^q(B, A)$ for each triple. Between two levels without critical values the group is $0$ by @lem:genf-flow. So we cut $[a, b]$ into pieces at noncritical levels such that each piece contains at most one critical value, and add. This proves part 1.
 
@@ -71,7 +66,6 @@ for each $j$. The matrix $1 - \partial_x\partial_yV$ is invertible, because the 
 So $\ker S$ consists of the lists with $\delta z_{j + 1} = d\Phi_j(z_j)\,\delta z_j$ for all $j$ and $\delta z_N = \delta z_0$. Such a list is determined by $\delta z_0$. By the chain rule, a vector $\delta z_0$ gives a closed list exactly if $d\Phi(z_0)\,\delta z_0 = \delta z_0$.
 :::
 
-For a small map with $N = 1$ this says that $z$ is a nondegenerate critical point of $V$ exactly if it is a nondegenerate fixed point of $\Phi$.
 
 ::: theorem thm:genf-nondegenerate-torus (Nondegenerate maps of the torus) {lean="none: Mathlib has no flows of time-dependent fields on manifolds"}
 Let $\varphi \in \operatorname{Ham}(T^{2n})$ be such that all its contractible fixed points are nondegenerate. Then there are at least $4^n$ of them.

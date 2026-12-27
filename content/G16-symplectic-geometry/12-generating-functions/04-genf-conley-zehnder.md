@@ -10,9 +10,7 @@ The discrete action is a quadratic form plus a bounded function on a torus times
 Let $m \ge 1$, $k \ge 0$ and $X = T^m \times \mathbb{R}^k$ with the points $(u, \xi)$. A smooth function $E$ on $X$ is a **generating function quadratic at infinity** if $E(u, \xi) = Q(\xi) + g(u, \xi)$, where $Q$ is a quadratic form without kernel and $g$ and its first derivatives are bounded. The number $r$ of negative squares of $Q$ is the *index* of $Q$. The cases $k = 0$, $r = 0$ and $r = k$ are allowed.
 :::
 
-By @prop:genf-critical-fixed the discrete action is such a function with $m = 2n$, $k = 2n(N - 1)$ and $r = n(N - 1)$. After a linear change of $\xi$ we have $Q = |\xi^+|^2 - |\xi^-|^2$ with $\xi^- \in \mathbb{R}^r$. We fix a constant $C > 0$ with $|g| \le C$ and $|\nabla g| \le C$, and we write
-$$ X^b = \{ E < b \} , \qquad X_Q^b = \{ Q < b \} , \qquad X^\infty = X . $$
-These sets are open. @fig:genf-quadratic shows that $X^b$ is like $X_Q^b$ if $|b|$ is large. For small $|b|$ the function $g$ decides. All cohomology groups in this section and the next one have coefficients in $\mathbb{F}_2$, and we write $\alpha\beta$ for $\alpha \smile \beta$.
+By @prop:genf-critical-fixed the discrete action is such a function with $m = 2n$, $k = 2n(N - 1)$ and $r = n(N - 1)$. After a linear change of $\xi$ we have $Q = |\xi^+|^2 - |\xi^-|^2$ with $\xi^- \in \mathbb{R}^r$. We fix a constant $C > 0$ with $|g| \le C$ and $|\nabla g| \le C$, and we write $X^b = \{ E < b \}$, $X_Q^b = \{ Q < b \}$ and $X^\infty = X$. These sets are open. @fig:genf-quadratic shows that $X^b$ is like $X_Q^b$ if $|b|$ is large. For small $|b|$ the function $g$ decides. All cohomology groups in this section and the next one have coefficients in $\mathbb{F}_2$, and we write $\alpha\beta$ for $\alpha \smile \beta$.
 
 ::: figure fig:genf-quadratic {fig=g16-genf-quadratic width=0.95}
 Level lines in the plane of $\xi$ for $k = 2$. (a) The form $Q = \xi_1^2 - \xi_2^2$. (b) The function $Q + g$ with the bounded function $g = 1.2\cos 3\xi_1\cos 3\xi_2$. The set where the function is less than $-3$ is shaded. Far from the origin the two pictures look the same.
@@ -43,9 +41,7 @@ Let $a < -C$, and let $b > C$ or $b = \infty$. There is a class $w \in H^r(X^b, 
 :::
 
 ::: proof
-*The form $Q$.* Let $s > 0$. We claim that there is a class $v \in H^r(X, X_Q^{-s})$ such that $\alpha \mapsto \alpha v$ is an isomorphism from $H^*(T^m)$ to $H^*(X, X_Q^{-s})$. If $r = 0$, then $X_Q^{-s}$ is empty, and $v = 1$ has this property, since we can contract $\xi$. Let $r \ge 1$. The homotopy $\xi^+ \mapsto (1 - t)\xi^+$ keeps $X_Q^{-s}$, so we can replace the pair by
-$$ (T^m \times \mathbb{R}^r, \; T^m \times \{ |\xi^-| > \sqrt s \}) . $$
-Add a point $\infty$ to $\mathbb{R}^r$. This gives the sphere $S^r$ and the open ball $B = \{ |\xi^-| > \sqrt s \} \cup \{ \infty \}$. By excision of $T^m \times \{ \infty \}$ we can replace the pair by $(T^m \times S^r, T^m \times B)$. The restriction from $H^*(T^m \times S^r)$ to $H^*(T^m \times B) = H^*(T^m)$ is onto, because the projection to $T^m$ gives an inverse from the right. So by the sequence of the pair (@thm:coh-cohomology-axioms) the relative group is the kernel of this restriction. By @thm:cup-kunneth each class on $T^m \times S^r$ is $\alpha + \beta\sigma$ with unique $\alpha, \beta \in H^*(T^m)$, where $\sigma \ne 0$ is the class of $H^r(S^r)$. Its restriction is $\alpha$. So the kernel consists of the classes $\beta\sigma$. Let $v$ be the relative class that goes to $\sigma$.
+*The form $Q$.* Let $s > 0$. We claim that there is a class $v \in H^r(X, X_Q^{-s})$ such that $\alpha \mapsto \alpha v$ is an isomorphism from $H^*(T^m)$ to $H^*(X, X_Q^{-s})$. If $r = 0$, then $X_Q^{-s}$ is empty, and $v = 1$ has this property, since we can contract $\xi$. Let $r \ge 1$. The homotopy $\xi^+ \mapsto (1 - t)\xi^+$ keeps $X_Q^{-s}$, so we can replace the pair by $(T^m \times \mathbb{R}^r, T^m \times \{ |\xi^-| > \sqrt s \})$. Add a point $\infty$ to $\mathbb{R}^r$. This gives the sphere $S^r$ and the open ball $B = \{ |\xi^-| > \sqrt s \} \cup \{ \infty \}$. By excision of $T^m \times \{ \infty \}$ we can replace the pair by $(T^m \times S^r, T^m \times B)$. The restriction from $H^*(T^m \times S^r)$ to $H^*(T^m \times B) = H^*(T^m)$ is onto, because the projection to $T^m$ gives an inverse from the right. So by the sequence of the pair (@thm:coh-cohomology-axioms) the relative group is the kernel of this restriction. By @thm:cup-kunneth each class on $T^m \times S^r$ is $\alpha + \beta\sigma$ with unique $\alpha, \beta \in H^*(T^m)$, where $\sigma \ne 0$ is the class of $H^r(S^r)$. Its restriction is $\alpha$. So the kernel consists of the classes $\beta\sigma$. Let $v$ be the relative class that goes to $\sigma$.
 
 *The function $E$.* Since $|E - Q| \le C$, we have
 $$ (X_Q^{b - C}, X_Q^{a - C}) \subseteq (X^b, X^a) \subseteq (X, X_Q^{a + C}) . $$ {#eq:genf-sandwich}
@@ -78,21 +74,16 @@ It comes from the exact sequence of the cochain complexes of the three pairs, as
 
 *Part 2.* Let $\gamma = c(v)$, and let $P$ be a union of disjoint open balls around the critical points with the value $\gamma$. By @lem:genf-flow there are $\varepsilon > 0$ and $T$ with $\varphi_T(X^{\gamma + \varepsilon}) \subseteq X^{\gamma - \varepsilon} \cup P$, and we can take $\varepsilon$ so small that $a \le \gamma - \varepsilon$ and $\gamma + \varepsilon \le b_0$. Let
 $$ Y = X^{\gamma + \varepsilon} , \qquad B = X^{\gamma - \varepsilon} , \qquad A = X^a , \qquad W = (P \cap Y) \cup B . $$
-By definition of $\gamma$ the restriction of $v$ to $(B, A)$ is $0$. So by @eq:genf-triple the restriction of $v$ to $(Y, A)$ comes from a class $\tilde v \in H^*(Y, B)$. The restriction of $\alpha$ to $P$ is $0$, because $\alpha$ has positive degree and $P$ consists of balls. So the restriction of $\alpha$ to $Y$ comes from a class $\tilde\alpha \in H^q(Y, P \cap Y)$. The sets are open, so @eq:cup-relative gives a product
-$$ \tilde\alpha\tilde v \in H^*(Y, W) , $$
-and it goes to the restriction of $\alpha v$ to $(Y, A)$. Hence $\alpha v$ is $0$ on the pair $(W, A)$. The map $\varphi_T$ of the pair $(Y, A)$ to itself is homotopic to the identity, and its image lies in $(W, A)$. So the restriction of $\alpha v$ to $(Y, A)$ is $0$ too. This says $c(\alpha v) \ge \gamma + \varepsilon$.
+By definition of $\gamma$ the restriction of $v$ to $(B, A)$ is $0$. So by @eq:genf-triple the restriction of $v$ to $(Y, A)$ comes from a class $\tilde v \in H^*(Y, B)$. The restriction of $\alpha$ to $P$ is $0$, because $\alpha$ has positive degree and $P$ consists of balls. So the restriction of $\alpha$ to $Y$ comes from a class $\tilde\alpha \in H^q(Y, P \cap Y)$. The sets are open, so @eq:cup-relative gives a product $\tilde\alpha\tilde v \in H^*(Y, W)$, and it goes to the restriction of $\alpha v$ to $(Y, A)$. Hence $\alpha v$ is $0$ on the pair $(W, A)$. The map $\varphi_T$ of the pair $(Y, A)$ to itself is homotopic to the identity, and its image lies in $(W, A)$. So the restriction of $\alpha v$ to $(Y, A)$ is $0$ too. This says $c(\alpha v) \ge \gamma + \varepsilon$.
 :::
 
-The reason in one sentence is this. If two classes $v$ and $\alpha v$ appear at the same level, then $\alpha$ is not zero near the critical points of this level. A finite set of points has a neighborhood where each class of positive degree is zero.
 
 ::: theorem thm:genf-cuplength (Critical points and the cup length) {lean="none: Mathlib has no singular cohomology of pairs"}
 Let $E$ be a generating function quadratic at infinity on $T^m \times \mathbb{R}^k$. Then $E$ has at least $m + 1$ critical points. If it has finitely many, then it has at least $m + 1$ different critical values.
 :::
 
 ::: proof
-Let $E$ have finitely many critical points. The torus $T^m$ is a product of $m$ circles. Let $\alpha_i \in H^1(T^m)$ be the pullback of the class $\ne 0$ of the circle with the number $i$. By @thm:cup-kunneth the product $\alpha_1 \cdots \alpha_m$ is not $0$. Take $w$ from @lem:genf-classes for $a$ and $b_0$, and let $v_0 = w$ and $v_i = \alpha_iv_{i - 1}$. Since $\alpha_i \cdots \alpha_1 \ne 0$, no $v_i$ is $0$. By @lem:genf-lusternik
-$$ c(v_0) < c(v_1) < \dots < c(v_m) , $$
-and these are $m + 1$ critical values.
+Let $E$ have finitely many critical points. The torus $T^m$ is a product of $m$ circles. Let $\alpha_i \in H^1(T^m)$ be the pullback of the class $\ne 0$ of the circle with the number $i$. By @thm:cup-kunneth the product $\alpha_1 \cdots \alpha_m$ is not $0$. Take $w$ from @lem:genf-classes for $a$ and $b_0$, and let $v_0 = w$ and $v_i = \alpha_iv_{i - 1}$. Since $\alpha_i \cdots \alpha_1 \ne 0$, no $v_i$ is $0$. By @lem:genf-lusternik $c(v_0) < c(v_1) < \dots < c(v_m)$, and these are $m + 1$ critical values.
 :::
 
 ::: remark rem:genf-compact (Closed manifolds)
@@ -105,15 +96,14 @@ Let $M$ be a closed connected manifold with a Riemannian metric, and let $f$ be 
 Each Hamiltonian diffeomorphism of $T^{2n}$ has at least $2n + 1$ contractible fixed points.
 :::
 
-The proof has four steps, and each of them is done above. Cut the flow into small steps. Describe each step by a periodic function. Add these functions to the discrete action, whose critical points are the fixed points. Count the critical points with the cohomology of the torus.
 
 ::: proof
 Let $\varphi = \varphi_H$ and $N \ge N_0$ as in @lem:genf-small-steps. By @prop:genf-critical-fixed the contractible fixed points of $\varphi$ correspond one to one to the critical points of the discrete action $\mathcal{A}$ on $X_N \cong T^{2n} \times \mathbb{R}^{2n(N - 1)}$, and $\mathcal{A}$ is a generating function quadratic at infinity. By @thm:genf-cuplength it has at least $2n + 1$ critical points.
 :::
 
-The theorem keeps the promise of @sec:hflw-opening: each Hamiltonian flow on $T^2$ has fixed points at the time $1$, and there are at least three. It gives a second proof that a translation is Hamiltonian only if it is the identity. The number $N$ depends on the size of $H$, but the bound does not. If $\varphi$ has finitely many contractible fixed points, then their orbits have at least $2n + 1$ different actions, by part 3 of @prop:genf-critical-fixed.
+This answers the question of @sec:hflw-opening: each Hamiltonian flow on $T^2$ has at least three fixed points at the time $1$. The number $N$ depends on the size of $H$, but the bound does not.
 
-Where did we use the torus? The covering space $\mathbb{R}^{2n}$ is a vector space with global coordinates $x$ and $y$. So we could describe each small step by one function $V$, and join the steps by the products $\langle y_j, x_{j + 1} - x_j \rangle$. On another manifold there are no such coordinates.
+Where did we use the torus? Its covering space $\mathbb{R}^{2n}$ has global coordinates $x$ and $y$. So one function $V$ describes each small step, and the products $\langle y_j, x_{j + 1} - x_j \rangle$ join the steps. Another manifold has no such coordinates.
 
 ::: check chk:genf-conley-zehnder
 1. Find $w$, $c(w)$ and $c(\alpha w)$ for $E(u, \xi) = \cos 2\pi u + \xi^2$ on $S^1 \times \mathbb{R}$.
