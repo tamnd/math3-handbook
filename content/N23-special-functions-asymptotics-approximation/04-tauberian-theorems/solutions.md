@@ -139,7 +139,7 @@ The right side holds because each $\ln p$ is at most $\ln x$. For the left side 
 1. For $x = p_n$ the theorem says $\frac{n \ln p_n}{p_n} \to 1$. We take logarithms: $\ln n + \ln \ln p_n - \ln p_n \to 0$. We divide by $\ln p_n \to \infty$ and use $\frac{\ln \ln p_n}{\ln p_n} \to 0$. This gives $\frac{\ln n}{\ln p_n} \to 1$. So
 $$ \frac{p_n}{n \ln n} = \frac{p_n}{n \ln p_n} \cdot \frac{\ln p_n}{\ln n} \to 1 . $$
 2. For $x \ge 2$ let $n = \pi(x)$, so $p_n \le x < p_{n+1}$. By hypothesis $\frac{p_n}{n \ln n} \to 1$ and $\frac{p_{n+1}}{n \ln n} \to 1$, because $\frac{(n + 1) \ln (n + 1)}{n \ln n} \to 1$. So $\frac{x}{n \ln n} \to 1$ as $x \to \infty$. Logarithms give $\ln x - \ln n - \ln \ln n \to 0$ and $\frac{\ln x}{\ln n} \to 1$. Therefore $\frac{\pi(x) \ln x}{x} = \frac{n \ln n}{x} \cdot \frac{\ln x}{\ln n} \to 1$.
-3. The quotients are $1.175$, $1.146$ and $1.137$. They are not close to 1, and they decrease slowly. The factor $\frac{\ln p_n}{\ln n}$ is $1 + \frac{\ln \ln n}{\ln n}$ up to smaller terms, and this tends to 1 very slowly. The approximation $n (\ln n + \ln \ln n - 1)$ is better: for $n = 10000$ the prime divided by it is $1.004$.
+3. The quotients are $1.175$, $1.146$ and $1.137$. They are not close to 1, and they decrease slowly. The factor $\frac{\ln p_n}{\ln n}$ is $1 + \frac{\ln \ln n}{\ln n}$ up to smaller terms, and this tends to 1 only slowly. The approximation $n (\ln n + \ln \ln n - 1)$ is better: for $n = 10000$ the prime divided by it is $1.004$.
 :::
 
 ::: solution exr:taub-phi
