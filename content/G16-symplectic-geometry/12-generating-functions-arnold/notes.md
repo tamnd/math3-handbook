@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Poincaré stated the theorem on the ring in 1912 and proved special cases [@poincare1912]. Birkhoff proved it in 1913 [@birkhoff1913a]. Arnold asked his question for symplectic maps in 1965 [@arnold1965]. Conley and Zehnder answered it for the torus in 1983 with loops and a reduction to finitely many dimensions [@conleyzehnder1983]. Chaperon [@chaperon1984] and then Laudenbach and Sikorav [@laudenbachsikorav1985] worked with broken paths. Floer joined these ideas with Gromov's holomorphic curves [@floer1988; @floer1989]. The weak form for degenerate maps is not settled in general, as a preprint of 2024 on the products of tori and projective spaces explains [@assellestarostka2024].
+Poincaré stated the theorem on the ring in 1912 and proved special cases [@poincare1912]. Birkhoff proved in 1913 that there is one fixed point [@birkhoff1913a], and in 1926 that there are two [@birkhoff1926]. Arnold asked in 1965 for common points of a torus and its image in $T^n \times B^n$ [@arnold1965], and later for fixed points on closed manifolds. Conley and Zehnder answered it for the torus in 1983 with loops and a reduction to finitely many dimensions [@conleyzehnder1983]. Chaperon [@chaperon1984] and then Laudenbach and Sikorav [@laudenbachsikorav1985] worked with broken paths. Floer joined these ideas with Gromov's holomorphic curves [@floer1988; @floer1989]. The weak form for degenerate maps is not settled in general, as a preprint of 2024 on the products of tori and projective spaces explains [@assellestarostka2024].
 
 ## Where it goes
 

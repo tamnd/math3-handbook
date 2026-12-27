@@ -4,6 +4,8 @@ title: The theorem of Conley and Zehnder
 
 The discrete action is a quadratic form plus a bounded function on a torus times a vector space. This section shows that such a function has critical points for topological reasons. Conley and Zehnder proved the theorem on fixed points in 1983 [@conleyzehnder1983]. Chaperon gave a proof with functions on spaces of finite dimension [@chaperon1984], and we follow this way.
 
+The proof has four steps. Far away the function is like its quadratic form. So the classes of the torus give classes of its sublevel sets. Each class appears at a critical value. If there are only finitely many critical points and we multiply a class by one of positive degree, the value goes up.
+
 ## Functions that are quadratic far away
 
 ::: definition def:genf-at-infinity (Quadratic at infinity) {lean="none: Mathlib has no such class of functions"}
@@ -77,7 +79,6 @@ $$ Y = X^{\gamma + \varepsilon} , \qquad B = X^{\gamma - \varepsilon} , \qquad A
 By definition of $\gamma$ the restriction of $v$ to $(B, A)$ is $0$. So by @eq:genf-triple the restriction of $v$ to $(Y, A)$ comes from a class $\tilde v \in H^*(Y, B)$. The restriction of $\alpha$ to $P$ is $0$, because $\alpha$ has positive degree and $P$ consists of balls. So the restriction of $\alpha$ to $Y$ comes from a class $\tilde\alpha \in H^q(Y, P \cap Y)$. The sets are open, so @eq:cup-relative gives a product $\tilde\alpha\tilde v \in H^*(Y, W)$, and it goes to the restriction of $\alpha v$ to $(Y, A)$. Hence $\alpha v$ is $0$ on the pair $(W, A)$. The map $\varphi_T$ of the pair $(Y, A)$ to itself is homotopic to the identity, and its image lies in $(W, A)$. So the restriction of $\alpha v$ to $(Y, A)$ is $0$ too. This says $c(\alpha v) \ge \gamma + \varepsilon$.
 :::
 
-
 ::: theorem thm:genf-cuplength (Critical points and the cup length) {lean="none: Mathlib has no singular cohomology of pairs"}
 Let $E$ be a generating function quadratic at infinity on $T^m \times \mathbb{R}^k$. Then $E$ has at least $m + 1$ critical points. If it has finitely many, then it has at least $m + 1$ different critical values.
 :::
@@ -96,14 +97,13 @@ Let $M$ be a closed connected manifold with a Riemannian metric, and let $f$ be 
 Each Hamiltonian diffeomorphism of $T^{2n}$ has at least $2n + 1$ contractible fixed points.
 :::
 
-
 ::: proof
 Let $\varphi = \varphi_H$ and $N \ge N_0$ as in @lem:genf-small-steps. By @prop:genf-critical-fixed the contractible fixed points of $\varphi$ correspond one to one to the critical points of the discrete action $\mathcal{A}$ on $X_N \cong T^{2n} \times \mathbb{R}^{2n(N - 1)}$, and $\mathcal{A}$ is a generating function quadratic at infinity. By @thm:genf-cuplength it has at least $2n + 1$ critical points.
 :::
 
 This answers the question of @sec:hflw-opening: each Hamiltonian flow on $T^2$ has at least three fixed points at the time $1$. The number $N$ depends on the size of $H$, but the bound does not.
 
-Where did we use the torus? Its covering space $\mathbb{R}^{2n}$ has global coordinates $x$ and $y$. So one function $V$ describes each small step, and the products $\langle y_j, x_{j + 1} - x_j \rangle$ join the steps. Another manifold has no such coordinates.
+Where did we use the torus? Its covering space $\mathbb{R}^{2n}$ has global coordinates $x$ and $y$. So one function $V$ describes each small step, and the products $\langle y_j, x_{j + 1} - x_j \rangle$ join the steps. Most other manifolds have no such coordinates.
 
 ::: check chk:genf-conley-zehnder
 1. Find $w$, $c(w)$ and $c(\alpha w)$ for $E(u, \xi) = \cos 2\pi u + \xi^2$ on $S^1 \times \mathbb{R}$.

@@ -71,7 +71,6 @@ The first sum is the pullback of $\omega_0$ by $(t, z) \mapsto \Phi_t(z)$. It is
 
 The lemma explains the vector $c$ of @prop:genf-generating. Let $\Phi_t$ for $0 \le t \le 1$ start at the identity with $V_0 = 0$. We integrate @eq:genf-moving over a coordinate loop and over $t$. So $c$ for $t = 1$ lists the values of the flux (@def:hflw-flux) on the $2n$ coordinate loops. For the translation by $(\frac13, 0)$ this is the flux $\frac13[dy]$ of @ex:hflw-torus-flux.
 
-
 For a given Hamiltonian $H$ on $T^{2n}$ let $\tilde\varphi_t$ be the flow of $X_{H_t}$ on $\mathbb{R}^{2n}$. It is the lift of $\varphi_H^t$ with $\tilde\varphi_0 = \mathrm{id}$, and $\tilde\varphi_t(z + k) = \tilde\varphi_t(z) + k$.
 
 ::: lemma lem:genf-small-steps (Small steps) {lean="none: Mathlib has no flows of time-dependent fields on manifolds"}
@@ -125,7 +124,7 @@ $$ \mathcal{A}(z_0, \dots, z_{N - 1}) = \sum_{j = 0}^{N - 1}\Bigl( \langle y_j, 
 @fig:genf-steps shows both kinds of paths. In a general path the point $\Phi_j(z_j)$ is not $z_{j + 1}$.
 
 ::: figure fig:genf-steps {fig=g16-genf-steps width=0.95}
-Closed paths with six corners in the plane for six products of two shears with the amplitude $.2$. (a) A general path. The solid arrows go from $z_j$ to $\Phi_j(z_j)$, and the dashed lines are the jumps to $z_{j + 1}$. (b) A discrete Hamiltonian path. There are no jumps. The dotted stairs go from $(x_j, y_j)$ to $(x_{j + 1}, y_j)$ and then to $(x_{j + 1}, y_{j + 1})$, and their signed area is the first part of the action.
+Closed paths with six corners in the plane for six products of two shears with the amplitude $.2$. (a) A general path. The solid arrows go from $z_j$ to $\Phi_j(z_j)$, and the dashed lines are the jumps to $z_{j + 1}$. (b) A discrete Hamiltonian path. There are no jumps. The dotted stairs go from $(x_j, y_j)$ to $(x_{j + 1}, y_j)$ and then to $(x_{j + 1}, y_{j + 1})$, and the sum of $y\,dx$ along them is the first part of the action.
 :::
 
 If we add one vector $k \in \mathbb{Z}^{2n}$ to all corners, then $\mathcal{A}$ does not change. The functions $V_j$ are periodic, and the sum of $x_{j + 1} - x_j$ over the closed path is $0$. So $\mathcal{A}$ is a function on the quotient $X_N = (\mathbb{R}^{2n})^N/\mathbb{Z}^{2n}$.

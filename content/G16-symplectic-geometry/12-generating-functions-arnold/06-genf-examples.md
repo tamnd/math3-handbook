@@ -33,7 +33,7 @@ The second derivatives of $f$ are $2\pi^2\sin \pi y\cos \pi(2x + y)$, $2\pi^2\si
 At $(0, 0)$ all second derivatives of $f$ are $0$. So the linear part of the flow there is the identity.
 :::
 
-So the bound $2n + 1$ of @thm:genf-arnold-torus is sharp for $n = 1$. There is no conflict with @thm:genf-nondegenerate-torus, because one point is degenerate. For the flow of $\varepsilon(\cos 2\pi x + \cos 2\pi y)$ with $0 < \varepsilon < 1/\pi^2$, @sec:hflw-opening found exactly four fixed points. So $4^n$ is sharp for $n = 1$ too.
+So the bound $2n + 1$ of @thm:genf-arnold-torus is sharp for $n = 1$. There is no conflict with @thm:genf-nondegenerate-torus, because one point is degenerate. For the flow of $\varepsilon(\cos 2\pi x + \cos 2\pi y)$ with $0 < \varepsilon < 1/\pi^2$, @sec:hflw-opening found exactly four fixed points. They are nondegenerate, because the linear flow at each of them has the frequency or the rate $4\pi^2\varepsilon < 4 < 2\pi$. The product of $n$ such maps has $4^n$ fixed points on $T^{2n}$, so $4^n$ is sharp for all $n$. For $2n + 1$ we have shown this only on $T^2$.
 
 ## Fixed points of other classes
 

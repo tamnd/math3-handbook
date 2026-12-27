@@ -2,7 +2,7 @@
 title: Arnold's conjecture
 ---
 
-A function on a closed manifold has critical points for topological reasons. A Hamiltonian map comes from functions. Arnold asked in 1965 if it inherits their critical points as fixed points [@arnold1965]. This section states the conjecture in its strong and weak forms and says what is known.
+A function on a closed manifold has critical points for topological reasons. A Hamiltonian map comes from functions. Arnold asked in 1965 a first question of this kind, for maps of $T^n \times B^n$ with a ball $B^n$ [@arnold1965]. Later he asked if a Hamiltonian map of a closed manifold inherits these critical points as fixed points. This section states the conjecture in its strong and weak forms and says what is known.
 
 ## Which fixed points we count
 
@@ -26,7 +26,7 @@ Let $\operatorname{crit}(M)$ be the least number of critical points of a smooth 
 - (A) each $\varphi \in \operatorname{Ham}(M)$ has at least $\operatorname{crit}(M)$ fixed points;
 - (B) each nondegenerate $\varphi \in \operatorname{Ham}(M)$ has at least $\operatorname{crit}^*(M)$ fixed points.
 
-Form (A) is what Arnold's note asks. For a small motion both are true by @thm:lagr-small-fixed-points. Cohomology gives lower bounds for $\operatorname{crit}(M)$ and $\operatorname{crit}^*(M)$, and these bounds lead to two weaker forms. We fix a field $F$ of coefficients.
+Form (A) is the general form that Arnold gave later, with a proof for maps near the identity [@arnold1989, Appendix 9]. For a small motion both are true, since by @thm:lagr-small-fixed-points the fixed points are the critical points of a function $f$ on $M$. For (B) we also use that a fixed point is nondegenerate exactly if it is so for $f$. Both mean that the graph of $\varphi$ is transversal to the diagonal. Cohomology gives lower bounds for $\operatorname{crit}(M)$ and $\operatorname{crit}^*(M)$, and these bounds lead to two weaker forms. We fix a field $F$ of coefficients.
 
 ::: definition def:genf-cup-length (Cup length) {lean="none: Mathlib has no cup product in singular cohomology"}
 Let $X$ be a nonempty space. The **cup length** $\operatorname{cl}(X; F)$ is the largest number $l$ for which there are classes $\alpha_1, \dots, \alpha_l$ of positive degree in $H^*(X; F)$ with $\alpha_1 \smile \dots \smile \alpha_l \ne 0$. It is $0$ if there is no class of positive degree except zero, and $\infty$ if there is no largest number.

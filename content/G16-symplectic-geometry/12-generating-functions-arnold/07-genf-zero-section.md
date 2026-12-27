@@ -36,7 +36,7 @@ Images of the zero section $O$ of $T^*S^1$, the horizontal line, under a Hamilto
 Let $Q$ be a closed connected manifold and $\varphi \in \operatorname{Ham}(T^*Q)$. Then $\varphi(Q)$ meets the zero section $Q$ in at least $\operatorname{cl}(Q; \mathbb{F}_2) + 1$ points.
 :::
 
-We state this theorem and do not prove it. Hofer proved it with paths in infinite dimension [@hofer1985]. Laudenbach and Sikorav found a proof with broken paths in finite dimension [@laudenbachsikorav1985]. For $Q = T^n$ it is the first part of @thm:genf-zero-section, which is due to Chaperon [@chaperon1984].
+We state this theorem and do not prove it. Hofer proved it with paths in infinite dimension [@hofer1985]. Laudenbach and Sikorav found a proof with broken paths in finite dimension [@laudenbachsikorav1985]. For $Q = T^n$ it is the first part of @thm:genf-zero-section, which is due to Chaperon, who gave a proof with broken paths in [@chaperon1984].
 
 This is a second reason why $\varphi(Q)$ meets $Q$. The first one was the self-intersection number (@thm:lagr-self-intersection), which needs $\chi(Q) \ne 0$. For the torus $\chi(T^n) = 0$, and this number gives nothing. In fact the graph of $dx_1$ does not meet $O$, and we reach it by the symplectic isotopy $(x, y) \mapsto (x, y + te_1)$. So the Hamiltonian condition is necessary (@exr:genf-closed-form).
 

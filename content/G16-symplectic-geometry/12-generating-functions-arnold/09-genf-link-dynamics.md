@@ -12,7 +12,7 @@ Let $R = S^1 \times [0, 1]$ be a ring with the area form $dx \wedge dy$. A homeo
 Let $\varphi$ be a homeomorphism of $R$ that keeps the area, the orientation and each boundary circle. Let a lift $\tilde\varphi$ move all points of the line $y = 0$ to the left and all points of the line $y = 1$ to the right. Then at least two points of $R$ lie below fixed points of $\tilde\varphi$.
 :::
 
-We state it and do not prove it. Poincaré proved special cases. Birkhoff found a proof in 1913 [@birkhoff1913a] and extended the theorem in 1926 [@birkhoff1926]. Brown and Neumann wrote a complete proof in modern terms [@brownneumann1977]. @fig:genf-ring shows an example with exactly two fixed points.
+We state it and do not prove it. Poincaré proved special cases. Birkhoff proved in 1913 that there is a fixed point, but his argument for a second one had a gap [@birkhoff1913a]. He closed it in 1926 in a more general theorem [@birkhoff1926]. Brown and Neumann wrote a complete proof in modern terms [@brownneumann1977]. @fig:genf-ring shows an example with exactly two fixed points.
 
 ::: figure fig:genf-ring {fig=g16-genf-ring width=0.95}
 A map of a ring that turns the two boundary circles in opposite senses. (a) The ring. The curves are the images of radial segments, and the dots are the two fixed points. (b) The lift to the strip. The dashed lines are vertical segments, and the solid curves are their images.

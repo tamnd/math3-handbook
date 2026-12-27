@@ -45,7 +45,7 @@ Let $E$ be a generating function quadratic at infinity on $T^m \times \mathbb{R}
 @fig:genf-morse shows the step for a saddle in the plane. The set $W$ is $B$ with a bridge. For an index $\lambda$ the bridge is a ball of dimension $\lambda$, made a little thick, and it is attached along its boundary.
 
 ::: figure fig:genf-morse {fig=g16-genf-morse width=0.95}
-The level set of a saddle $f = v_+^2 - v_-^2$ with $\varepsilon = .3$ and a box with $\rho = 1$. (a) The set $B = \{ f < -\varepsilon \}$, dark, has two parts, on the left and on the right. The set $Y = \{ f < \varepsilon \}$, light, joins them. The dashed square is the box $P$. (b) The set $W$ consists of $B$ and the part of $Y$ in the box. The arrows show the flow of $-\nabla f$, which moves $Y$ into $W$.
+The sets of the proof for a saddle $f = v_+^2 - v_-^2$ with $\varepsilon = .3$ and a box with $\rho = 1$. (a) The set $B = \{ f < -\varepsilon \}$, dark, has two parts, on the left and on the right. The set $Y = \{ f < \varepsilon \}$, light, joins them. The dashed square is the box $P$. (b) The set $W$ consists of $B$ and the part of $Y$ in the box. The arrows show the flow of $-\nabla f$, which moves $Y$ into $W$.
 :::
 
 ## The Hessian of the discrete action
@@ -65,7 +65,6 @@ for each $j$. The matrix $1 - \partial_x\partial_yV$ is invertible, because the 
 
 So $\ker S$ consists of the lists with $\delta z_{j + 1} = d\Phi_j(z_j)\,\delta z_j$ for all $j$ and $\delta z_N = \delta z_0$. Such a list is determined by $\delta z_0$. By the chain rule, a vector $\delta z_0$ gives a closed list exactly if $d\Phi(z_0)\,\delta z_0 = \delta z_0$.
 :::
-
 
 ::: theorem thm:genf-nondegenerate-torus (Nondegenerate maps of the torus) {lean="none: Mathlib has no flows of time-dependent fields on manifolds"}
 Let $\varphi \in \operatorname{Ham}(T^{2n})$ be such that all its contractible fixed points are nondegenerate. Then there are at least $4^n$ of them.
