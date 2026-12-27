@@ -196,7 +196,7 @@ $$ \frac{G_\nu(w)}{G_{\nu+1}(w)} = \nu + 1 + \sum_{k=1}^{\infty} \frac{w}{w - a_
 All the imaginary parts have the same sign and none of them is 0. So the quotient is not real, and $G_\nu(w) \ne 0$.
 3. For $s \ge 0$ we have $G_\nu(-s) = \sum_m \frac{(s/4)^m}{m! \, \Gamma(\nu + m + 1)}$. For $m = 0$ the coefficient is negative, because $\Gamma < 0$ on $(-1, 0)$. For $m \ge 1$ the number $\nu + m + 1$ is positive, so all other coefficients are positive. Thus $G_\nu(-s)$ increases strictly from a negative number to $\infty$, and it has exactly one zero $s_0 > 0$.
 
-Now $z^{-\nu} J_\nu(z) = 2^{-\nu} G_\nu(z^2)$. By parts 2 and 3 a zero $z$ has $z^2 > 0$ or $z^2 = -s_0$. In the first case $z$ is real, and the second case gives the two zeros $\pm i \sqrt{s_0}$.
+   Now $z^{-\nu} J_\nu(z) = 2^{-\nu} G_\nu(z^2)$. By parts 2 and 3 a zero $z$ has $z^2 > 0$ or $z^2 = -s_0$. In the first case $z$ is real, and the second case gives the two zeros $\pm i \sqrt{s_0}$.
 
 4. By @eq:bsfn-three-term $J_{-3/2} = -\frac1z J_{-1/2} - J_{1/2} = -\sqrt{\frac{2}{\pi z}} \, \big( \frac{\cos z}{z} + \sin z \big)$. For $z = it$ the bracket is $i \big( \sinh t - \frac{\cosh t}{t} \big)$. So the equation is $t \tanh t = 1$, and $t = 1.1997$.
 :::

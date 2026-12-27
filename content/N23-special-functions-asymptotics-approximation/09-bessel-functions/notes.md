@@ -16,7 +16,7 @@ Research on the zeros goes on. Filonov, Levitin, Polterovich and Sher proved Pó
 
 ## Where it goes
 
-Chapter 10 studies the Laplace transform. The transform of $J_0$ there is $1/\sqrt{1 + s^2}$. Chapter 11 treats the Hankel transform, which is @thm:bsfn-radial-fourier as a transform on the half-line.
+Chapter 10 studies the Laplace transform. The transform of $J_0$ is $1/\sqrt{1 + s^2}$. Chapter 11 treats the Hankel transform, which is @thm:bsfn-radial-fourier as a transform on the half-line.
 
 For an order $n$ that is large together with $x$, @sec:sdpt-examples finds the leading terms with saddle points. An expansion that holds uniformly for all $x$ uses the Airy function, and @prop:bsfn-airy is the first hint of it.
 
