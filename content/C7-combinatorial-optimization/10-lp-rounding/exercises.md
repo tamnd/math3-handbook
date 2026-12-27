@@ -44,7 +44,7 @@ Let $R$ be a set of $k \ge 2$ vertices in a connected graph with costs $c \ge 0$
 :::
 
 ::: exercise exr:lpro-tight-forest {level=2}
-Let $k \ge 3$ and $m \ge 2$ be integers. The ends $1, \dots, k$ form a cycle with the cost $2m$ for each edge. A center is joined to each end with the cost $m + 1$. All ends must be connected. Find the result of @alg:lpro-steiner-forest, its dual value and the optimum. What do you conclude about the ratio $2 - \frac2k$?
+Let $k \ge 3$ and $m \ge 3$ be integers. The ends $1, \dots, k$ form a cycle with the cost $2m$ for each edge. A center is joined to each end with the cost $m + 1$. All ends must be connected. Find the result of @alg:lpro-steiner-forest, its dual value and the optimum. What do you conclude about the ratio $2 - \frac2k$?
 :::
 
 ::: exercise exr:lpro-nonmetric {level=2}

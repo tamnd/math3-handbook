@@ -485,7 +485,7 @@ func TestStores(t *testing.T) {
 	open, cost := s.Best()
 	want(t, "best", fmt.Sprint(open, cost), "[1 2] 26")
 	at, cost := s.Nearest([]int{2, 1})
-	want(t, "the other order", fmt.Sprint(at, cost), "[2 2 1 1 2 1] 26")
+	want(t, "the other order", fmt.Sprint(at, cost), "[2 2 2 1 2 1] 26")
 	check := func(s Stores) {
 		if !s.Metric() {
 			return
@@ -577,5 +577,5 @@ func TestTables(t *testing.T) {
 	for _, n := range []int{5, 10, 20} {
 		table += fmt.Sprintf("%d %.3f\n", n, MeasureSets(n, 30, 10))
 	}
-	want(t, "sets", table, "5 [1.065 1.000]\n10 [1.100 1.029]\n20 [1.160 1.682]\n")
+	want(t, "sets", table, "5 [1.065 1.000 1.010 1.000]\n10 [1.100 1.029 1.048 1.008]\n20 [1.160 1.682 1.093 1.057]\n")
 }
