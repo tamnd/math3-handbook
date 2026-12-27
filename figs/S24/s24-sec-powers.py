@@ -16,9 +16,9 @@ for n in (2, 3, 4):
     assert abs(secant(lambda x: x ** n, 1, 1e-7) - n) < 1e-5
 assert abs(secant(math.sqrt, 1, 1e-7) - 0.5) < 1e-6 and abs(secant(lambda x: 1 / x, 1, 1e-7) + 1) < 1e-6
 
-ALT = ("Two panels. Panel a: the curves x squared, x cubed and x to the fourth for x from 0 to about 1.3, all through "
-       "(1, 1), with short dashed tangents there of slopes 2, 3 and 4. Panel b: the curves square root of x and 1 over "
-       "x for x from 0.3 to 2.5, crossing at (1, 1), with dashed tangents of slopes one half and -1.")
+ALT = ("Two panels. Panel a: the curves x squared, x cubed and x to the fourth for x from 0 to about 1.3, all "
+       "through (1, 1), with short dashed tangents there of slopes 2, 3 and 4. Panel b: the curves square root of x "
+       "and 1 over x for x up to 2.5, crossing at (1, 1), with dashed tangents of slopes one half and -1.")
 
 
 @figure("s24-sec-powers", size=(WIDE * 1.15, 2.3), panels=2, aspect="auto", alt=ALT)

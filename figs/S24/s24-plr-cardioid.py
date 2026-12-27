@@ -25,8 +25,8 @@ Q = (1.0, 0.0)
 d = 2 * (1 - math.cos(T))
 assert abs(P[0] - (1 + d * math.cos(T))) < 1e-12 and abs(P[1] - d * math.sin(T)) < 1e-12
 
-ALT = ("Two panels. Panel a: axes with a heart-shaped curve that has its sharp point at the pole and its widest point "
-       "at (2, 0), with eight marked points. Panel b: a fixed circle about the origin and a second circle of the same "
+ALT = ("Two panels. Panel a: axes with a heart-shaped curve that has its sharp point at the pole and reaches out to "
+       "(2, 0), with eight marked points. Panel b: a fixed circle about the origin and a second circle of the same "
        "size touching it on the upper left. A point P on the second circle lies on a heart-shaped curve with its "
        "sharp point at Q = (1, 0). A segment joins Q to P, and the angle t at Q is marked.")
 

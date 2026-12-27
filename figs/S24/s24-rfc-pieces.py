@@ -17,8 +17,9 @@ assert f(8) < 0.022
 
 ALT = ("Two panels with x from -1 to 8 and y from 0 to 1.6. Panel a: a shaded band below the x-axis, a dot at the "
        "origin, a short steep stroke at the upper left near the y-axis, and a short flat stroke near the x-axis on "
-       "the right, with the words 'above the axis'. Panel b: dots at the table values, such as 0.41 at x = -0.5, 0.37 "
-       "at x = 1, 0.54 at x = 2, 0.45 at x = 3 and 0.02 at x = 8, joined by a smooth curve with a hump at x = 2.")
+       "the right, with the words 'positive for x not 0' above the axis and 'never below the axis' in the band. "
+       "Panel b: dots at the table values, such as 0.41 at x = -0.5, 0.37 at x = 1, 0.54 at x = 2, 0.45 at x = 3 and "
+       "0.02 at x = 8, joined by a smooth curve with a hump at x = 2.")
 
 
 @figure("s24-rfc-pieces", size=(FULL, 1.9), panels=2, aspect="auto", alt=ALT)
