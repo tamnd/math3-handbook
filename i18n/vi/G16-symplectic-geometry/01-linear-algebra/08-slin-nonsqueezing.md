@@ -1,7 +1,7 @@
 ---
 title: "Không nén được bằng ánh xạ tuyến tính"
 source: content/G16-symplectic-geometry/01-linear-algebra/08-slin-nonsqueezing.md
-source_hash: "584145cf"
+source_hash: "6d376aa3"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Mệnh đề này sai với các mặt phẳng khác. Ánh xạ $\operatorname{d
 
 Hình cầu lớn đến đâu thì nằm vừa trong một tập, nếu ta được phép dời nó bằng các ánh xạ symplectic afin?
 
-::: definition def:slin-linear-width (Bề rộng symplectic tuyến tính)
+::: definition def:slin-linear-width (Bề rộng symplectic tuyến tính) {lean="none: Mathlib has no symplectic width"}
 **Bề rộng symplectic tuyến tính** của một tập $A \subseteq \mathbb{R}^{2n}$ là
 $$ w_L(A) = \sup\{ \pi r^2 : \text{có một ánh xạ symplectic afin đưa } B^{2n}(r) \text{ vào trong } A \} . $$ {#eq:slin-width}
 Nó là $0$ nếu không hình cầu nào nằm vừa, và nó có thể là $\infty$.
