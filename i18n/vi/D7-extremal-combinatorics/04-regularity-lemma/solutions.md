@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D7-extremal-combinatorics/04-regularity-lemma/solutions.md
-source_hash: "7289d7c1"
+source_hash: "bff8f05c"
 translator: agent
 reviewed_by: ""
 ---
@@ -120,7 +120,7 @@ Với $k$ và $\delta$ cố định và $n$ lớn, số này nhỏ hơn $\delta$
 
 ::: solution exr:szrl-four-cycles
 1. Gọi $c(u, v)$ là số đỉnh kề chung và $d(w)$ là bậc. Theo @eq:szrl-hom-c4 và hai lần dùng bất đẳng thức Cauchy-Schwarz,
-$$ \hom(C_4, G) = \sum_{u, v} c(u, v)^2 \ge \frac{1}{n^2} \Big( \sum_{u, v} c(u, v) \Big)^2 = \frac{1}{n^2} \Big( \sum_w d(w)^2 \Big)^2 \ge \frac{1}{n^2} \Big( \frac{(2m)^2}{n} \Big)^2 = \frac{(d n^2)^4}{n^4} = d^4 n^4 . $$
+$$ \begin{aligned} \hom(C_4, G) = \sum_{u, v} c(u, v)^2 &\ge \frac{1}{n^2} \Big( \sum_{u, v} c(u, v) \Big)^2 = \frac{1}{n^2} \Big( \sum_w d(w)^2 \Big)^2 \\ &\ge \frac{1}{n^2} \Big( \frac{(2m)^2}{n} \Big)^2 = \frac{(d n^2)^4}{n^4} = d^4 n^4 . \end{aligned} $$
 2. Một ánh xạ $u, x, v, y$ được đếm trong $\hom(C_4, G)$ mà không đơn ánh thì có $u = v$ hoặc $x = y$, vì hai đỉnh kề nhau có ảnh khác nhau. Khi $u = v$, có không quá $n$ cách chọn cho mỗi đỉnh $u$, $x$ và $y$, nên có không quá $n^3$ ánh xạ. Điều đó cũng đúng khi $x = y$. Vậy có ít nhất $d^4 n^4 - 2n^3$ ánh xạ là đơn ánh.
 3. Ở đây $d = \frac{5000}{10^4} = \frac{1}{2}$. Có ít nhất $\frac{10^8}{16} - 2 \cdot 10^6 = 4\,250\,000$ chu trình 4 đỉnh có nhãn. Mỗi chu trình 4 đỉnh được đếm 8 lần, nên có ít nhất $531\,250$ chu trình. Trong $K_{50,50}$, một chu trình 4 đỉnh được xác định bởi hai đỉnh ở mỗi phía. Có $\binom{50}{2}^2 = 1225^2 = 1\,500\,625$ chu trình như vậy.
 :::

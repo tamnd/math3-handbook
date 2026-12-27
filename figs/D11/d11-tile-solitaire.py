@@ -95,12 +95,12 @@ assert FRAMES[-1] == {(0, 2)}
 
 FILL = [tint("series1", 0.6), tint("series2", 0.6), tint("series3", 0.6)]
 S = 0.26
-ALT = ("Left: a six by six block of squares with a piece on each and the colour 0, 1 or 2 written in it; the "
-       "colours repeat along each diagonal. An arrow shows a piece at the right end of the top row jumping over its "
-       "neighbour to the empty square beyond the block. Under it: the counts 12, 12, 12 of the colours 0, 1, 2 "
-       "become 11, 11, 13. Right: four small boards of three by three squares. The first has three pieces in the "
-       "middle column and a fourth piece to the left of the top one; three jumps, one between each pair of boards, "
-       "leave only the fourth piece in its place.")
+ALT = ("Left: a six by six block of squares that all hold a piece, with the colour 0, 1 or 2 written in each square; "
+       "the colours repeat along each diagonal. An arrow shows the fifth piece of the top row jumping over the sixth "
+       "to the empty square beyond the block. Under it: the counts 12, 12, 12 of the colours 0, 1, 2 become 11, 11, "
+       "13. Right: four small boards of three by three squares. The first has three pieces in the middle column and "
+       "a fourth piece to the left of the top one; three jumps, one between each pair of boards, leave only the "
+       "fourth piece in its place.")
 
 
 def sq(c, x0, y0, p, s, fill=None):

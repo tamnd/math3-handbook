@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-aepr-histogram.py in Vietnamese.
+alt:
+  p5-aepr-histogram: "Một đồ thị với số chữ số 1 từ 60 đến 140 trên trục hoành và xác suất trên trục tung, có các vạch tại 0.02 và 0.04. Phân phối là một ngọn đồi gồm các bậc, với đỉnh gần 0.042 tại 100 chữ số 1. Phần từ 85 đến 115 chữ số 1 được tô màu, và một dấu ngoặc nhọn phía trên phần này ghi số 0.898. Ngọn đồi gần như phẳng ở phía dưới 70 và phía trên 130 chữ số 1."

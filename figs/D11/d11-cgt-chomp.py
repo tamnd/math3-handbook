@@ -23,9 +23,9 @@ REPLY = (3, 1)
 assert bite(bite(BOARD, CORNER), REPLY) == bite(BOARD, REPLY)
 assert all(CORNER not in bite(BOARD, m) for m in BOARD)
 
-ALT = ("Three boards of 4 rows and 7 columns with a cross in the bottom left cell. Left: the block of cells from column "
-       "4 and row 2 up to the top right corner is shaded. Middle: only the top right cell is shaded. Right: the top "
-       "right cell is hatched as already gone, and the same block as on the left is shaded.")
+ALT = ("Three boards of 4 rows and 7 columns with a cross in the bottom left cell. Left: the block of cells from "
+       "column 4 and row 2 up to the top right corner is shaded. Middle: only the top right cell is shaded. Right: "
+       "the top right cell is gray as already gone, and the same block as on the left is shaded.")
 
 
 def draw(c, gone_first, gone_now):

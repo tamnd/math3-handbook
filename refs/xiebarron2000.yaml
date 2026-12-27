@@ -1,0 +1,12 @@
+key: xiebarron2000
+type: article
+authors: [Qun Xie, Andrew R. Barron]
+title: 'Asymptotic minimax regret for data compression, gambling, and prediction'
+journal: IEEE Transactions on Information Theory
+volume: 46
+number: 2
+year: 2000
+pages: 431-445
+doi: 10.1109/18.825803
+open: false
+note: Finds the asymptotic value of the least worst regret for independent letters.

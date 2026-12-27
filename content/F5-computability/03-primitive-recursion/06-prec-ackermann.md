@@ -146,7 +146,7 @@ the last step by part 5. So $K + 2$ is a bound for $h$.
 *Recursion.* Let $h = \operatorname{Rec}(f, g)$, and let $M$ be at least a bound for $f$ and for $g$. Write $s = \max x$. We show by induction on $y$ that
 $$ h(x, y) < A(M + 1, s + y). $$ {#eq:prec-dominate-step}
 For $y = 0$, $h(x, 0) = f(x) < A(M, s) \le A(M + 1, s)$. For the step, the arguments $x$, $y$ and $h(x, y)$ of $g$ are all smaller than $A(M + 1, s + y)$: the first two are at most $s + y$, which is smaller by part 1, and the third by induction. So by part 2,
-$$ h(x, y + 1) = g(x, y, h(x, y)) < A(M, \max(s, y, h(x, y))) < A(M, A(M + 1, s + y)) = A(M + 1, s + y + 1). $$
+$$ \begin{aligned} h(x, y + 1) &= g(x, y, h(x, y)) < A(M, \max(s, y, h(x, y))) \\ &< A(M, A(M + 1, s + y)) = A(M + 1, s + y + 1). \end{aligned} $$
 Now let $t = \max(x, y) = \max(s, y)$. Then $s + y \le 2t < A(2, t)$. With $K = \max(M + 1, 2)$, @eq:prec-dominate-step and parts 2 and 5 give
 $$ h(x, y) < A(M + 1, A(2, t)) \le A(K, A(K, t)) < A(K + 2, t). $$
 So $K + 2$ is a bound for $h$.

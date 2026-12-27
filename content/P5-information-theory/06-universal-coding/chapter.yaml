@@ -1,0 +1,5 @@
+title: Universal coding and the Lempel-Ziv algorithms
+budget: 35
+concepts: [universal-code, regret-code, krichevsky-trofimov-estimator, lempel-ziv-parsing]
+figures: [p5-lziv-opening, p5-lziv-beta, p5-lziv-regret, p5-lziv-binomial, p5-lziv-tree, p5-lziv-parsing, p5-lziv-states, p5-lziv-rate, p5-lziv-return]
+sources: [coverthomas2006, polyanskiywu2025, shields1996, zivlempel1977, zivlempel1978, welch1984, krichevskytrofimov1981, rissanen1984, elias1975, kac1947, wynerziv1989, ornsteinweiss1993, willems1995, xiebarron2000, mathlib2026]

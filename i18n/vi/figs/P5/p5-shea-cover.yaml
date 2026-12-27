@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-shea-cover.py in Vietnamese.
+alt:
+  p5-shea-cover: "Một bảng có một cột cho mỗi chỉ số từ 1 đến 4. Hàng của tập {1, 2, 3} chứa H(1), H(2 | 1) và H(3 | 1, 2). Hàng của {1, 4} chứa H(1) và H(4 | 1). Hàng của {2, 4} chứa H(2) và H(4 | 2). Hàng của {3} chứa H(3). Hàng cuối cùng, ứng với cả bốn chỉ số, chứa H(1), H(2 | 1), H(3 | 1, 2) và H(4 | 1, 2, 3)."
