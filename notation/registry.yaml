@@ -352,6 +352,8 @@ symbols:
         meaning: 'the smallest subobject of X^n whose space contains the identity of \omega(X), as P_X, a projective generator of \langle X \rangle'
       - scope: F14/12-deligne-theorem
         meaning: 'the action of a permutation w on X^{\otimes n}, as P_w'
+      - scope: F8/09-fraisse-limits
+        meaning: 'the Paley graph on \mathbb{F}_q, as P_q'
       - scope: G16/10-non-squeezing
         meaning: 'the orthogonal projection of the continuous loops on E_N, as P_N'
   - latex: 'D_{.}(.)'
@@ -386,6 +388,9 @@ symbols:
         concept: transposed-kernel
       - scope: N24/03-hilbert-schmidt-kernels
         meaning: 'the operator with the transposed kernel k(y, x), without a conjugate, as K^T'
+      - scope: N24/07-singular-equations
+        meaning: 'the transposed operator for the pairing \int_\Gamma \varphi \psi dt, without a conjugate, as A^T'
+        concept: transposed-singular-equation
   - latex: '\mathcal{P}_{.}'
     meaning: the vector space of the polynomials of degree at most n with real coefficients
     concept: vector-space
@@ -884,6 +889,9 @@ symbols:
         meaning: 'the period lattice of the pairs (s, t) with s = tx modulo q'
       - scope: N23/07-hypergeometric-functions
         meaning: 'a path from -i\infty to i\infty that separates the poles of \Gamma(a + s) \Gamma(b + s) from those of \Gamma(-s)'
+      - scope: N24/07-singular-equations
+        meaning: 'the logarithmic operator, -1/\pi times the integral of \log|x - t| \varphi(t) over (-1, 1)'
+        concept: symm-equation
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -1310,6 +1318,8 @@ symbols:
       - scope: P5/06-universal-coding
         meaning: 'the product of the chances for $a$ zeros and $b$ ones'
         concept: krichevsky-trofimov-estimator
+      - scope: P7/10-contiguity
+        meaning: 'the kernel of a randomized rule for one observation x of the limit experiment, as \kappa(x, \cdot)'
   - latex: 'A^{+}'
     meaning: the pseudoinverse of a matrix
     concept: pseudoinverse
@@ -1382,6 +1392,9 @@ symbols:
       - scope: N24/10-toeplitz-szego
         meaning: 'the shift T(z) on H^2, the multiplication by z'
         concept: shift-operator
+      - scope: N24/07-singular-equations
+        meaning: 'the singular Cauchy operator on a closed curve, with S^2 = I'
+        concept: singular-cauchy-operator
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -1693,6 +1706,8 @@ symbols:
       - scope: G16/08-contact-manifolds
         meaning: 'a contact form, a 1-form with \alpha \wedge (d\alpha)^n \ne 0 at each point'
         concept: contact-structure
+      - scope: N24/07-singular-equations
+        meaning: 'in the problem of the wing, the angle between the plate and the stream'
 
   # S22 Chapter 11
 
@@ -2160,6 +2175,8 @@ symbols:
         meaning: 'the largest number of triples on n points such that no v points contain e of them, as f(n; v, e)'
       - scope: D7/12-hypergraph-containers
         meaning: 'the container that belongs to the fingerprint S, as f(S)'
+      - scope: F8/09-fraisse-limits
+        meaning: 'the bound \binom{n}{m} 2^m (1 - 2^{-m})^{n - m}, as f(n, m)'
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -2320,6 +2337,8 @@ symbols:
         meaning: 'the diagonal morphism of an S-scheme X to the fibre product of X with X over S'
       - scope: G12/05-haar-measure
         meaning: 'the modular function Delta_G of a Lie group G, mu_G(Ag) = Delta_G(g) mu_G(A)'
+      - scope: P7/10-contiguity
+        meaning: 'the score of a sample divided by \sqrt n, as \Delta_n'
   - latex: '. \sim .'
     meaning: two elements are equivalent under an equivalence relation
     concept: equivalence-relation
@@ -3714,6 +3733,9 @@ symbols:
         meaning: 'a bound for the cut rank of the derivation with the name h, as c(h)'
       - scope: C7/08-matroids
         meaning: 'the number of components of the graph (V, S), as c(S)'
+      - scope: N24/07-singular-equations
+        meaning: 'the logarithmic capacity of a closed curve \Gamma, as c(\Gamma)'
+        concept: logarithmic-capacity
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -3824,6 +3846,8 @@ symbols:
         meaning: 'the theory T_\infty of the infinite sets, the theory T_K of the infinite vector spaces over a field K, and the theory T_{\mathbb{Z}} of the integers with addition, order and divisibility by each n'
       - scope: F8/08-omitting-types
         meaning: 'the theory of a structure with new constants for a tuple a, as T_a'
+      - scope: F8/09-fraisse-limits
+        meaning: 'the theory of the limit of a Fraisse class \mathcal{K}, as T_{\mathcal{K}}'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -3994,6 +4018,8 @@ symbols:
         meaning: 'a signature'
       - scope: N23/06-steepest-descent
         meaning: 'the sign of the second derivative of the phase at a stationary point'
+      - scope: N24/07-singular-equations
+        meaning: 'the stress on the line of a crack, as \sigma(x)'
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -4410,6 +4436,8 @@ symbols:
         meaning: 'the function on \mathbb{R} whose limit is wanted, such as s(e^u) or e^{-u} \psi(e^u)'
       - scope: G16/08-contact-manifolds
         meaning: 'a contact Hamiltonian, the function \alpha(X) of a field X that keeps the contact structure'
+      - scope: N24/07-singular-equations
+        meaning: 'the half length of an interval'
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -5207,6 +5235,8 @@ symbols:
         meaning: the distance from x to the nearest prime power other than x
       - scope: F14/11-tannakian-categories
         meaning: 'the full subcategory of the subquotients of the finite sums X^m of an object X, as \langle X \rangle'
+      - scope: F8/09-fraisse-limits
+        meaning: 'the substructure generated by X, as \langle X \rangle'
   - latex: 'n\mathbb{Z}'
     meaning: the multiples of n, a subgroup of the integers
     volume: A3
@@ -5460,6 +5490,9 @@ symbols:
         meaning: 'the smallest standard parabolic subgroup MAN'
       - scope: D7/10-flag-algebras
         meaning: 'the bound of a certificate, the largest value v(L)'
+      - scope: N24/07-singular-equations
+        meaning: 'a regularizer of the operator A = aI + bS + K'
+        concept: regularizer
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
@@ -5823,6 +5856,8 @@ symbols:
         meaning: 'the width of a strip with a bound for zeta'
       - scope: T5/09-witt-vectors
         meaning: Fontaine's map from W(R) to the valuation ring of C_p
+      - scope: N24/07-singular-equations
+        meaning: 'the unit tangent vector of a closed curve at the point t, as a complex number, as \theta(t)'
   - latex: '\psi(.)'
     meaning: Chebyshev's function, the sum of Lambda(n) over n at most x
     concept: chebyshev-function
@@ -6420,6 +6455,8 @@ symbols:
         concept: moment-map
       - scope: F14/11-tannakian-categories
         meaning: 'the group scheme of the n-th roots of unity, as \mu_n, with the points r in R with r^n = 1'
+      - scope: F8/09-fraisse-limits
+        meaning: 'the fraction of the graphs on {1, ..., n} in which a sentence \sigma holds, as \mu_n(\sigma)'
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -6450,6 +6487,8 @@ symbols:
         meaning: 'the lower incomplete gamma function, the integral of e^{-t} t^{a-1} over (0, x), as \gamma(a, x)'
       - scope: C7/04-flows-cuts
         meaning: 'the smallest cost of a flow of value k, as \gamma(k)'
+      - scope: N24/07-singular-equations
+        meaning: 'the strength of the vortex sheet on the wing, as \gamma(x)'
   - latex: 'H(.)'
     meaning: the Heawood number of the genus g, the floor of (7 + sqrt(1 + 48g))/2, as H(g)
     concept: heawood-number
@@ -7075,6 +7114,9 @@ symbols:
         meaning: the kinetic energy of an eigenvector psi, the square of the norm of grad psi
       - scope: N24/05-boundary-integral-equations
         meaning: 'the unit tangent vector of the closed curve \Gamma, as T(y)'
+      - scope: N24/07-singular-equations
+        meaning: 'the finite Hilbert transform, 1/\pi times the principal value of the integral of \varphi(t)/(t - x) over (-1, 1)'
+        concept: finite-hilbert-transform
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -8273,6 +8315,8 @@ symbols:
         meaning: 'the inverse of a change of parameters, or a standardized fourth moment'
       - scope: N24/05-boundary-integral-equations
         meaning: 'the curvature of the closed curve \Gamma'
+      - scope: N24/07-singular-equations
+        meaning: 'a constant of the elastic material around a crack'
       - scope: G16/10-non-squeezing
         meaning: 'the distance of the frequencies at infinity from resonance, the least absolute value of 2\pi k - 2(\pi + \varepsilon)\mu_j'
   - latex: 'd_K'
@@ -8377,6 +8421,8 @@ symbols:
         meaning: 'the largest error delta_p in the passband and delta_s in the stopband of a specification'
       - scope: N20/12-simons-cone-bernstein
         meaning: 'the component i of the gradient of a function f along a hypersurface, as \delta_i f'
+      - scope: F8/09-fraisse-limits
+        meaning: 'the formula that describes the finite structure \mathfrak{D}, as \delta_{\mathfrak{D}}'
   # G2 Classical Geometry, Chapter 3: Isometries of space
   - latex: '\left\{., .\right\}'
     meaning: the Schläfli symbol {p, q} of a regular polyhedron with p-gons as faces and q faces at each vertex
@@ -8626,6 +8672,8 @@ symbols:
         meaning: 'the value of a closed circle in the Temperley-Lieb category, an element of the field K'
       - scope: C9/11-post-quantum
         meaning: 'the failure probability of an encryption scheme'
+      - scope: N24/07-singular-equations
+        meaning: 'the opening of a crack, as \delta(x)'
       - scope: G16/10-non-squeezing
         meaning: 'a radius with H = m for |z| < \delta'
   - latex: '\tau F'
@@ -8746,6 +8794,8 @@ symbols:
         meaning: 'the generator of a diffusion, \frac12 \sum a_{ij} \partial_i \partial_j + \sum b_i \partial_i'
       - scope: F8
         meaning: 'a language of first-order logic'
+      - scope: N24/07-singular-equations
+        meaning: 'the functions on (-1, 1) with a finite integral of |\varphi|^2 \sqrt{1 - t^2}'
   - latex: 'm_n(.)'
     meaning: Lebesgue measure on the space of n-tuples of reals
     concept: lebesgue-measure
@@ -9925,6 +9975,8 @@ symbols:
         meaning: 'the matrix of MixColumns in AES'
       - scope: F14/04-hopf-algebras
         meaning: 'a monoid object, or a monoid'
+      - scope: N24/07-singular-equations
+        meaning: 'the mean of a function over a period'
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -10169,6 +10221,8 @@ symbols:
       - scope: P5/12-multiuser-channels
         meaning: 'the set of the pairs of rates that superposition codes give for a degraded channel'
         concept: superposition-code
+      - scope: N24/07-singular-equations
+        meaning: 'the functions with \varphi(\pm 1) = 0 and a locally Hölder continuous derivative in \mathcal{L}'
   # G4 Manifolds, Chapter 12
   - latex: 'SU(.)'
     meaning: the special unitary group, the unitary n \times n matrices of determinant 1, as SU(2)
@@ -10517,6 +10571,9 @@ symbols:
         meaning: 'the operator with the kernel of the double layer potential on a curve, the Neumann-Poincaré operator'
       - scope: P7/08-minimax-bounds
         meaning: 'a kernel for estimates of a density or of a regression function, or a bump in a lower bound'
+      - scope: N24/07-singular-equations
+        meaning: 'an integral operator with a weakly singular kernel k on a closed curve'
+        concept: weakly-singular-kernel
       - scope: G16/10-non-squeezing
         meaning: 'the function m - H inside { q < 1 } and f(q) outside, whose closed orbits we look for'
   # F5 Computability, Chapters 7 and 8
@@ -11288,6 +11345,9 @@ symbols:
       - scope: P5/12-multiuser-channels
         meaning: 'the power of the noise, the variance of the noise in one use'
         concept: gaussian-channel
+      - scope: N24/07-singular-equations
+        meaning: 'the finite part operator, 1/\pi times the finite part of the integral of \varphi(t)/(t - x)^2 over (-1, 1)'
+        concept: finite-part-integral
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -11497,6 +11557,8 @@ symbols:
       - scope: G16/09-holomorphic-curves
         meaning: 'an almost complex structure on a manifold, a smooth field of linear maps J_x of the tangent spaces with J_x^2 = -1'
         concept: almost-complex-structure
+      - scope: N24/07-singular-equations
+        meaning: 'an interval of the line, on which Symm''s equation is solved'
   # N7 Functional Analysis, Chapter 5
   - latex: 'B_X'
     meaning: the open unit ball of a normed space X, the x with ||x|| < 1
@@ -11700,6 +11762,8 @@ symbols:
         scope: D5/01-codes-channel
       - scope: C8/07-hamiltonian-mechanics
         meaning: the conjugate momentum, a covector at the point q
+      - scope: N24/07-singular-equations
+        meaning: 'the constant pressure in a crack'
   # G5 Algebraic Topology, Chapter 3
   - latex: 'D_\infty'
     meaning: the infinite dihedral group Z/2 * Z/2
@@ -13285,6 +13349,8 @@ symbols:
         meaning: a bounded linear functional, the right side of a weak equation
       - scope: C9/02-pseudorandomness
         meaning: 'the stretch of a generator, the length of its output for a seed of lambda bits'
+      - scope: N24/07-singular-equations
+        meaning: 'the length of an interval'
       - scope: G16/10-non-squeezing
         meaning: 'the length of the interval on which the slope of f grows to \pi + \varepsilon'
   - latex: 'k'
@@ -13306,6 +13372,9 @@ symbols:
         meaning: 'the kernel of a mean k * h on \mathbb{R}'
       - scope: N24/05-boundary-integral-equations
         meaning: 'the kernel (x - y).n(y)/(2 pi |x - y|^2) of the double layer potential on a curve'
+      - scope: N24/07-singular-equations
+        meaning: 'a kernel with a weak singularity on a closed curve, as k(t, \tau)'
+        concept: weakly-singular-kernel
   - latex: 'n'
     meaning: the mean motion 2 pi/T of an elliptic orbit with the period T
     concept: kepler-equation
@@ -15938,6 +16007,9 @@ symbols:
     meaning: the matrix of a difference scheme with the step h, as L_h
     concept: nondivergence-form-operator
     volume: N11
+    local:
+      - scope: P7/10-contiguity
+        meaning: 'the limit law of a statistic under the local alternative h, as L_h'
   # N13 Harmonic Analysis, Chapter 3
   - latex: 'N_p'
     meaning: the norm of the Hilbert transform on the space with exponent p
@@ -16872,6 +16944,9 @@ symbols:
         meaning: 'an algebra; in Section 7 one of two elements with BA = q AB'
       - scope: N23/06-steepest-descent
         meaning: 'the coefficient of the first correction of an integral at an interior minimum'
+      - scope: N24/07-singular-equations
+        meaning: 'the operator aI + bS + K of a singular integral equation'
+        concept: singular-integral-equation
   - latex: 'g_t'
     meaning: 'the matrix diag(e^t, e^{-t})'
     volume: G12
@@ -19792,6 +19867,30 @@ symbols:
     meaning: 'the countable saturated model of a small complete theory, unique up to isomorphism'
     concept: small-theory
     volume: F8
+  # F8 Model Theory, Chapter 9
+  - latex: '\operatorname{Age}(.)'
+    meaning: 'the age of a structure \mathfrak{M}, the class of the finitely generated structures that embed into \mathfrak{M}'
+    concept: age-of-structure
+    volume: F8
+  - latex: '\mathfrak{H}_{.}'
+    meaning: 'the Henson graph, the limit of the finite graphs without K_n, as \mathfrak{H}_n'
+    concept: henson-graph
+    volume: F8
+  - latex: '\mathfrak{R}'
+    meaning: 'the random graph, the Fraisse limit of the finite graphs'
+    concept: countable-random-graph
+    volume: F8
+  - latex: 'm K_{.}'
+    meaning: 'm disjoint complete graphs on r vertices, as m K_r'
+    volume: F8
+  # N24 Integral Equations, Chapter 7
+  - latex: '\operatorname{FP}'
+    meaning: 'the finite part of a divergent integral with the kernel 1/(t - x)^2'
+    concept: finite-part-integral
+    volume: N24
+  - latex: '\mathcal{H}h'
+    meaning: 'the operator with the Hilbert kernel 1/(2\pi) \cot((\sigma - s)/2), applied to a periodic function h'
+    volume: N24
   # G16 Symplectic Geometry, Chapter 10
   - latex: 'E_N'
     meaning: 'the space of the loops that are sums of terms x_k e^{-2\pi ikt} with |k| at most N'
