@@ -5242,6 +5242,79 @@
     vi: mã hóa có xác thực
   home: C9/04-hash-functions/08-hmsg-authenticated
   prerequisites: [existential-unforgeability, semantic-security]
+# Chapter 5
+- id: public-key-encryption
+  term:
+    en: public-key encryption scheme
+    vi: hệ mã hóa khóa công khai
+  forms:
+    en: [public-key encryption, public-key encryption schemes]
+  home: C9/05-rsa-encryption/01-rsac-opening
+  prerequisites: [public-key, symmetric-cipher, security-game]
+- id: key-encapsulation-mechanism
+  term:
+    en: key encapsulation mechanism
+    vi: cơ chế đóng gói khóa
+  forms:
+    en: [KEM, key encapsulation mechanisms]
+  home: C9/05-rsa-encryption/02-rsac-hybrid
+  prerequisites: [public-key-encryption]
+- id: hybrid-encryption
+  term:
+    en: hybrid encryption
+    vi: mã hóa lai
+  forms:
+    en: [hybrid scheme, hybrid schemes]
+  home: C9/05-rsa-encryption/02-rsac-hybrid
+  prerequisites: [key-encapsulation-mechanism, symmetric-cipher]
+- id: trapdoor-permutation
+  term:
+    en: trapdoor permutation
+    vi: hoán vị cửa sập
+  forms:
+    en: [trapdoor permutations]
+  home: C9/05-rsa-encryption/03-rsac-assumption
+  prerequisites: [efficient-adversary, negligible-function]
+- id: rsa-problem
+  term:
+    en: RSA problem
+    vi: bài toán RSA
+  forms:
+    en: [RSA assumption]
+  home: C9/05-rsa-encryption/03-rsac-assumption
+  prerequisites: [rsa, trapdoor-permutation, carmichael-function]
+- id: wiener-attack
+  term:
+    en: Wiener's attack
+    vi: tấn công Wiener
+  home: C9/05-rsa-encryption/05-rsac-small-exponents
+  prerequisites: [rsa, cf-convergent]
+- id: rabin-cryptosystem
+  term:
+    en: Rabin cryptosystem
+    vi: hệ mật Rabin
+  home: C9/05-rsa-encryption/07-rsac-rabin
+  prerequisites: [quadratic-residue, chinese-remainder-theorem, public-key-encryption]
+- id: goldwasser-micali-cryptosystem
+  term:
+    en: Goldwasser-Micali cryptosystem
+    vi: hệ mật Goldwasser-Micali
+  forms:
+    en: [Goldwasser-Micali scheme]
+  home: C9/05-rsa-encryption/07-rsac-rabin
+  prerequisites: [jacobi-symbol, quadratic-residue, public-key-encryption]
+- id: quadratic-residuosity-assumption
+  term:
+    en: quadratic residuosity assumption
+    vi: giả thiết thặng dư bậc hai
+  home: C9/05-rsa-encryption/07-rsac-rabin
+  prerequisites: [jacobi-symbol, quadratic-residue, negligible-function]
+- id: quadratic-sieve
+  term:
+    en: quadratic sieve
+    vi: sàng bậc hai
+  home: C9/05-rsa-encryption/08-rsac-factoring
+  prerequisites: [smooth-number, chinese-remainder-theorem]
 # Chapter 10
 - id: euclidean-lattice-dual
   term:
@@ -5333,6 +5406,79 @@
     en: [worst-case to average-case reductions]
   home: C9/10-learning-with-errors/08-latw-worst-case
   prerequisites: [learning-with-errors, smoothing-parameter, security-reduction]
+# C9 Chapter 6
+- id: man-in-the-middle-attack
+  term:
+    en: man-in-the-middle attack
+    vi: tấn công người đứng giữa
+  forms:
+    en: [man-in-the-middle attacks, man in the middle]
+  home: C9/06-discrete-logarithms/01-dlgc-opening
+  prerequisites: [diffie-hellman]
+- id: computational-diffie-hellman
+  term:
+    en: computational Diffie-Hellman problem
+    vi: bài toán Diffie-Hellman tính toán
+  forms:
+    en: [CDH, computational Diffie-Hellman assumption]
+  home: C9/06-discrete-logarithms/02-dlgc-assumptions
+  prerequisites: [diffie-hellman, cyclic-group, efficient-adversary]
+- id: decisional-diffie-hellman
+  term:
+    en: decisional Diffie-Hellman problem
+    vi: bài toán Diffie-Hellman quyết định
+  forms:
+    en: [DDH, decisional Diffie-Hellman assumption]
+  home: C9/06-discrete-logarithms/02-dlgc-assumptions
+  prerequisites: [computational-diffie-hellman, distinguisher]
+- id: random-self-reduction
+  term:
+    en: random self-reduction
+    vi: phép tự quy dẫn ngẫu nhiên
+  forms:
+    en: [random self-reductions, randomly self-reducible]
+  home: C9/06-discrete-logarithms/03-dlgc-self-reduction
+  prerequisites: [decisional-diffie-hellman, security-reduction]
+- id: elgamal-encryption
+  term:
+    en: ElGamal encryption
+    vi: mã hóa ElGamal
+  forms:
+    en: [ElGamal scheme, hashed ElGamal]
+  home: C9/06-discrete-logarithms/04-dlgc-elgamal
+  prerequisites: [decisional-diffie-hellman, semantic-security]
+- id: cramer-shoup-cryptosystem
+  term:
+    en: Cramer-Shoup cryptosystem
+    vi: hệ mã Cramer-Shoup
+  forms:
+    en: [scheme of Cramer and Shoup]
+  home: C9/06-discrete-logarithms/05-dlgc-cramer-shoup
+  prerequisites: [elgamal-encryption, decisional-diffie-hellman]
+- id: kangaroo-method
+  term:
+    en: kangaroo method
+    vi: phương pháp chuột túi
+  forms:
+    en: [lambda method, kangaroos]
+  home: C9/06-discrete-logarithms/06-dlgc-generic
+  prerequisites: [discrete-logarithm, pollard-rho]
+- id: generic-group-model
+  term:
+    en: generic group model
+    vi: mô hình nhóm tổng quát
+  forms:
+    en: [generic algorithm, generic algorithms]
+  home: C9/06-discrete-logarithms/06-dlgc-generic
+  prerequisites: [cyclic-group, discrete-logarithm, baby-step-giant-step]
+- id: index-calculus
+  term:
+    en: index calculus
+    vi: phép tính chỉ số
+  forms:
+    en: [index calculus method]
+  home: C9/06-discrete-logarithms/07-dlgc-index-calculus
+  prerequisites: [discrete-logarithm, smooth-number, primitive-root]
 - id: averaging-principle
   term:
     en: averaging principle

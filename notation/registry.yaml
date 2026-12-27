@@ -796,6 +796,8 @@ symbols:
         meaning: 'Liouville''s constant, the sum of 10^(-k!) over k from 1 on'
       - scope: C9/10-learning-with-errors
         meaning: 'a lattice, the integer combinations of the rows of a basis B'
+      - scope: C9/06-discrete-logarithms
+        meaning: 'the period lattice of the pairs (s, t) with s = tx modulo q'
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -2454,6 +2456,8 @@ symbols:
         meaning: 'the length of the Lempel-Ziv code word in bits'
       - scope: C7/01-graph-problems
         meaning: 'the least weight of a set of the first i things of a knapsack with the value p, as L(i, p)'
+      - scope: C9/05-rsa-encryption
+        meaning: 'the function exp(sqrt(ln N ln ln N)) in the cost of factoring N, as L(N)'
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -3651,6 +3655,8 @@ symbols:
         meaning: 'the number of blocks of all messages together'
       - scope: F14/04-hopf-algebras
         meaning: 'the symmetry of a symmetric monoidal category, the exchange of two tensor factors'
+      - scope: C9/06-discrete-logarithms
+        meaning: 'an encoding of Z/qZ by strings in the generic group model'
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -6832,6 +6838,8 @@ symbols:
         meaning: 'the second variation of area at a minimal hypersurface in the direction \varphi, as Q(\varphi)'
       - scope: P6/01-quadratic-variation
         meaning: 'the sum of the squared increments of x along a partition pi, as Q(x, pi), and Q_s(M, pi) the sum stopped at the time s'
+      - scope: C9/05-rsa-encryption
+        meaning: 'the value x^2 - N of the quadratic sieve at x, as Q(x)'
   - latex: 't_{.}'
     meaning: the upper alpha point t_{k,alpha} of the t distribution with k degrees of freedom
     concept: t-distribution
@@ -12485,6 +12493,8 @@ symbols:
         meaning: 'the universal derivation B -> \Omega_{B/A}'
       - scope: S7/08-around-a-circle
         meaning: the diameter of a circle
+      - scope: C9/06-discrete-logarithms
+        meaning: 'the defect z - xy of a triple (g^x, g^y, g^z)'
   # P4 Stochastic Processes, Chapter 3, symbol tables
   - latex: 'h_N'
     meaning: the hitting probability on the state space cut at the state N
@@ -13026,6 +13036,9 @@ symbols:
     meaning: a cipher, with its algorithms for keys, encryption and decryption
     concept: symmetric-cipher
     volume: C9
+    local:
+      - scope: C9/05-rsa-encryption
+        meaning: 'a public-key encryption scheme, with its algorithms for keys, encryption and decryption'
   - latex: '. \leftarrow .'
     meaning: a random choice, uniform from a finite set S in x <- S, by the law D in x <- D
     concept: security-game
@@ -15284,6 +15297,8 @@ symbols:
     local:
       - scope: C9/02-pseudorandomness
         meaning: 'the set of the units modulo N whose Jacobi symbol is 1'
+      - scope: C9/05-rsa-encryption
+        meaning: 'the set of units modulo N with Jacobi symbol 1'
   # N12 Spectral Theory, Chapter 4
   - latex: 'D_f'
     meaning: the domain of the integral of a Borel function f against a projection-valued measure
@@ -17475,3 +17490,37 @@ symbols:
   - latex: 'N^\omega Q'
     meaning: 'the symplectic normal bundle of a symplectic submanifold Q, with the fiber (T_xQ)^\omega at x'
     volume: G16
+  # C9 Cryptography, Chapter 5
+  - latex: 'pk'
+    meaning: the public key of a public-key encryption scheme
+    concept: public-key-encryption
+    volume: C9
+  - latex: 'sk'
+    meaning: the secret key of a public-key encryption scheme
+    concept: public-key-encryption
+    volume: C9
+  - latex: '\mathcal{M}_{pk}'
+    meaning: the finite set of messages that the public key pk fixes
+    concept: public-key-encryption
+    volume: C9
+  - latex: '(\mathrm{Gen}, \mathrm{Encaps}, \mathrm{Decaps})'
+    meaning: a key encapsulation mechanism, with its algorithms for keys, encapsulation and decapsulation
+    concept: key-encapsulation-mechanism
+    volume: C9
+  - latex: '\mathrm{GenRSA}'
+    meaning: the key generator of RSA, which outputs a modulus N = pq and exponents e and d
+    concept: rsa-problem
+    volume: C9
+  - latex: 'QR_N'
+    meaning: the set of squares among the units modulo N
+    concept: quadratic-residuosity-assumption
+    volume: C9
+  # C9 Cryptography, Chapter 6
+  - latex: '\mathrm{Adv}_{\mathrm{CDH}}'
+    meaning: 'the advantage of an adversary for the computational Diffie-Hellman problem'
+    concept: computational-diffie-hellman
+    volume: C9
+  - latex: '\mathrm{Adv}_{\mathrm{DDH}}'
+    meaning: 'the advantage of a distinguisher for the decisional Diffie-Hellman problem'
+    concept: decisional-diffie-hellman
+    volume: C9
