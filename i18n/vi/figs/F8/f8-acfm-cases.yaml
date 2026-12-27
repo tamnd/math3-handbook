@@ -1,0 +1,5 @@
+# The labels of figs/F8/f8-acfm-cases.py in Vietnamese.
+'true': 'đúng'
+'false': 'sai'
+alt:
+  f8-acfm-cases: "Một cây các phép kiểm tra, đọc từ trên xuống. Gốc kiểm tra a = 0. Nếu a khác 0, câu trả lời là đúng. Nếu a = 0, nút tiếp theo kiểm tra b = 0; nếu b khác 0, câu trả lời là đúng. Nếu b = 0, nút cuối cùng kiểm tra c = 0: nếu c = 0, câu trả lời là đúng, và nếu c khác 0, câu trả lời là sai."

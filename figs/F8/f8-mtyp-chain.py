@@ -29,8 +29,8 @@ assert all(inside(p, 4) for p in ELL) and not all(inside(p, 2) for p in ELL)
 assert inside(B, 5) and not inside(B, 4)
 
 ALT = ("Six nested rounded boxes with a common lower left corner, labeled M_0, M_1, M_2, M_omega, M_alpha and "
-       "M_alpha+1 at their upper right corners, inside a larger dashed box for the union. Dots between the labels "
-       "mark the steps that are left out. A small ellipse A lies in M_alpha, and an arrow from A goes to a point b "
+       "M_alpha+1 at their upper right corners, inside a larger dashed box for the union. Dots before M_omega and "
+       "after M_alpha+1 mark the steps that are left out. A small ellipse A lies in M_alpha, and an arrow from A goes to a point b "
        "in M_alpha+1 outside M_alpha: b realizes a type over A.")
 
 

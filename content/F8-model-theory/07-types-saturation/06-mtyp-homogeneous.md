@@ -2,7 +2,7 @@
 title: Homogeneous and universal models
 ---
 
-Saturated models have two more properties. Partial elementary maps into them extend to larger domains, and so they contain a copy of each smaller model of their theory. This section proves that two saturated models of the same size are isomorphic, and that saturation is the sum of these two properties.
+Saturated models have two more properties. Partial elementary maps into them extend to larger domains, and so they contain a copy of each smaller model of their theory. This section proves that two saturated models of the same complete theory and the same size are isomorphic, and that saturation is the sum of these two properties.
 
 ## Extending partial elementary maps
 
@@ -34,10 +34,10 @@ Let $\mathfrak{M}$ be an $\mathcal{L}$-structure and $\kappa$ an infinite cardin
 :::
 
 ::: pitfall pit:mtyp-two-homogeneous (Two meanings of homogeneous)
-Chapter 9 calls a structure ultrahomogeneous if each isomorphism between finitely generated substructures extends to an automorphism. Some books call this homogeneous. That notion speaks of maps that keep the quantifier-free formulas, and ours speaks of maps that keep all formulas. In a relational language with quantifier elimination the two maps are the same for finite domains. For other theories the two notions differ.
+Chapter 9 calls a structure ultrahomogeneous if each isomorphism between finitely generated substructures extends to an automorphism. Some books call this homogeneous. That notion speaks of maps that keep the quantifier-free formulas, and ours speaks of maps that keep all formulas. In a relational language with quantifier elimination the two maps are the same for finite domains. For other theories the two notions can differ.
 :::
 
-A partial elementary map into a homogeneous model extends to an automorphism, by a back and forth of length $\lvert M \rvert$.
+A partial elementary map from a homogeneous model to itself, with a domain smaller than the model, extends to an automorphism, by a back and forth of length $\lvert M \rvert$.
 
 ::: proposition prop:mtyp-homogeneous-automorphism (Automorphisms of a homogeneous model)
 Let $\mathfrak{M}$ be an infinite homogeneous model and $f \colon A \to M$ a partial elementary map from $\mathfrak{M}$ to $\mathfrak{M}$ with $\lvert A \rvert < \lvert M \rvert$. Then $f$ extends to an automorphism of $\mathfrak{M}$.

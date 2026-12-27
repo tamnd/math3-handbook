@@ -1,0 +1,5 @@
+# The labels of figs/N23/n23-opol-simpson.py in Vietnamese.
+'$\text{Simpson}$': '$\text{Simpson}$'
+'$\text{Gauss}$': '$\text{Gauss}$'
+alt:
+  n23-opol-simpson: "Trái: đường cong đi lên của hàm mũ từ -1 đến 1. Các hình vuông đánh dấu đường cong tại -1, 0 và 1. Các dấu chấm đánh dấu đường cong tại 0 và ở gần -0.77 và 0.77. Phải: các cặp cột ứng với các bậc 0, 2, 4, 6 và 8. Với bậc 0 và 2, cả hai sai số bằng 0. Với bậc 4, chỉ quy tắc Simpson có sai số, khoảng 0.27. Với bậc 6 và 8, các cột của quy tắc này khoảng 0.38 và 0.44, còn các cột của quy tắc Gauss khoảng 0.05 và 0.08."

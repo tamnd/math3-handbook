@@ -1,0 +1,5 @@
+# The labels of figs/F8/f8-acfm-hyperbola.py in Vietnamese.
+'(a)~the shadow of the hyperbola': '(a)~cái bóng của hypebol'
+'(b)~the image of $(x, y) \mapsto (x, xy)$': '(b)~ảnh của $(x, y) \mapsto (x, xy)$'
+alt:
+  f8-acfm-hyperbola: "Bên trái: hai nhánh của hypebol xy = 1 và, trên trục x, cái bóng của nó: cả trục được vẽ đậm, với một vòng tròn rỗng tại 0. Bên phải: mặt phẳng u v được tô màu, đường thẳng u = 0 vẽ nét đứt và bị bỏ ra, và một điểm đặc tại gốc tọa độ, là điểm thuộc ảnh."

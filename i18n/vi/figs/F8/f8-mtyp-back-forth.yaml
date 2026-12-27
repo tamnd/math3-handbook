@@ -1,0 +1,6 @@
+# The labels of figs/F8/f8-mtyp-back-forth.py in Vietnamese.
+'1. forth': '1. tiến'
+'2. back': '2. lùi'
+'3. forth': '3. tiến'
+alt:
+  f8-mtyp-back-forth: "Hai đường nằm ngang: M ở trên với các điểm -1, 0 và 1, và N ở dưới với các điểm 0, 5 và 6. Ba mũi tên nối hai đường. Mũi tên 1, tiến, đi xuống từ 0 trong M tới 5 trong N. Mũi tên 2, lùi, đi lên từ 0 trong N tới -1 trong M. Mũi tên 3, tiến, đi xuống từ 1 trong M tới 6 trong N."

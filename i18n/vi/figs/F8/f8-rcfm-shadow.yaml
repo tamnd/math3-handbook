@@ -1,0 +1,3 @@
+# The alt text of figs/F8/f8-rcfm-shadow.py in Vietnamese.
+alt:
+  f8-rcfm-shadow: "Một hình cầu được vẽ bằng đường tròn viền ngoài, với ba trục x, y, z đi ra từ tâm. Hình tròn chung của hình cầu và mặt phẳng z = 0 được tô màu: đây là cái bóng. Trên biên của hình tròn này, tại chỗ phần dương của trục x đi ra khỏi hình cầu, một vòng tròn rỗng đánh dấu điểm thiếu (1, 0, 0). Một đường nét đứt thẳng đứng đi từ một điểm của hình cầu xuống bóng của điểm ấy. Một chấm trên trục z đánh dấu điểm (0, 0, 1), và một chấm tại tâm đánh dấu bóng của điểm này."
