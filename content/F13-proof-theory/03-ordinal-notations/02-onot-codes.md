@@ -8,7 +8,7 @@ The ordinal $\omega^\omega + \omega \cdot 2$ is an infinite set. Its name is a s
 
 In a normal form we write each term as often as it occurs, so $\omega \cdot 3$ becomes $\omega + \omega + \omega$. Then a name has only one kind of part, its exponents.
 
-::: definition def:onot-code (Codes below $\varepsilon_0$)
+::: definition def:onot-code (Codes below $\varepsilon_0$) {lean="none: planned in math3-lean with an own type of codes"}
 
 1. An *expression* is a finite sum
 $$ \omega^{a_1} + \omega^{a_2} + \dots + \omega^{a_k} $$

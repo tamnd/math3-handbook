@@ -1,14 +1,14 @@
 ---
 title: "Bạn đã sẵn sàng chưa?"
 source: content/N23-special-functions-asymptotics-approximation/00-front/02-n23-are-you-ready.md
-source_hash: "ac676120"
+source_hash: "37c08389"
 translator: agent
 reviewed_by: ""
 ---
 
 Bài kiểm tra này kiểm tra các kỹ năng mà cuốn sách này lấy từ N4 Phương trình vi phân thường, N5 Giải tích phức, N6 Độ đo, N8 Giải tích Fourier và N3 Giải tích thực. Bài có 15 câu hỏi. Hãy làm với bút chì và một máy tính bỏ túi đơn giản. Phần lớn mọi người cần khoảng 60 phút. Đáp án nằm ở cuối cuốn sách, trong @sec:n23-answers, và mỗi đáp án nêu tên mục dạy kỹ năng đó.
 
-Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn sai một câu, hãy đọc mục mà đáp án của câu đó nêu tên trước khi bạn học tới chương cần đến mục đó trong cuốn sách này. Câu 9 cần cho mọi chương. Câu 6 và 7 cần cho Chương 1, câu 8 và 14 cần cho Chương 2, và câu 13 cần cho Chương 3. Câu 8, 10, 11, 12 và 14 cần cho Chương 4, câu 2, 5 và 7 cần cho Chương 5, và câu 5, 7 và 14 cần cho Chương 6. Câu 1, 5 và 6 cần cho Chương 7, câu 4 và 11 cần cho Chương 8, và câu 1, 2, 4 và 7 cần cho Chương 9. Câu 3 và 5 cần cho Chương 10, câu 5, 10, 11 và 12 cần cho Chương 11, và câu 15 cần cho Chương 12 và 13.
+Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn sai một câu, hãy đọc mục mà đáp án của câu đó nêu tên trước khi bạn học tới chương cần đến mục đó trong cuốn sách này. Câu 9 cần cho mọi chương. Câu 6 và 7 cần cho Chương 1, câu 8 và 14 cần cho Chương 2, và câu 13 cần cho Chương 3. Câu 8, 10, 11, 12 và 14 cần cho Chương 4, câu 2, 5 và 7 cần cho Chương 5, và câu 5, 7 và 14 cần cho Chương 6. Câu 1, 5 và 6 cần cho Chương 7, câu 4 và 11 cần cho Chương 8, và câu 1, 2, 4 và 7 cần cho Chương 9. Câu 3, 5, 7, 10 và 14 cần cho Chương 10, câu 5, 10, 11 và 12 cần cho Chương 11, và câu 15 cần cho Chương 12 và 13.
 
 ## Phương trình vi phân
 

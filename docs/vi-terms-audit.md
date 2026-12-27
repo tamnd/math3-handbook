@@ -5935,7 +5935,7 @@ Words that need a choice:
 | reduced space | không gian rút gọn |
 | blow-up (symplectic); blow-up (of a solution) | phép nổ, as in G7; bùng nổ, as in N9 |
 | cut (symplectic); cut-off function | phép cắt symplectic; hàm cắt |
-| polytope; facet; edge; vertex | đa diện lồi, as in C4; mặt đối chiều một; cạnh; đỉnh |
+| polytope; facet; edge; vertex | đa diện lồi, as in C4; mặt tối đa, as in C7; cạnh; đỉnh |
 | weight (of a torus action); lattice | trọng, as in A9; dàn. Trọng số is the weight of an edge or of a sum |
 | flow; isotopy; path of maps | dòng; phép đẳng luân; đường các ánh xạ |
 | Hamiltonian; Hamiltonian vector field; Hamiltonian flow | hàm Hamilton; trường vectơ Hamilton; dòng Hamilton |
@@ -6028,6 +6028,24 @@ Words that the chapters added:
 | 6 | bending flow; flat triangle | dòng uốn; tam giác dẹt |
 | 6 | connection form; magnetic term; density | dạng liên thông; số hạng từ; mật độ |
 | 6 | cone point; shell; to blow up a point | đỉnh nón; lớp vỏ; nổ một điểm |
+| 7 | inward normal; corner chart; corner ball | pháp tuyến trong; bản đồ tại đỉnh; hình cầu tại đỉnh |
+| 7 | side (of a polytope); to cut a corner; lattice length | mặt bên, and cạnh in the plane; cắt một góc; độ dài theo dàn |
+| 7 | automorphism; doubly stochastic; dent | tự đẳng cấu; ngẫu nhiên kép; chỗ lõm |
+| 7 | toric variety; fan; sector (between two rays) | đa tạp đại số toric; quạt; miền góc, since hình quạt is a bounded sector |
+| 7 | Hirzebruch surface | mặt Hirzebruch |
+| 8 | skate; blade | giày trượt; lưỡi giày |
+| 8 | coorientable; circle bundle; plane field | đối định hướng được; phân thớ đường tròn; trường mặt phẳng |
+| 8 | strand (of a knot); branch (of a front); zigzag | sợi; nhánh; đoạn răng cưa |
+| 8 | loose (Legendrian knot); flexible; rigid | lỏng; mềm dẻo; cứng |
+| 8 | contact Hamiltonian; helix; heuristic argument | hàm Hamilton tiếp xúc; đường xoắn ốc; lập luận kinh nghiệm |
+| 9 | $J$-sphere; competitor (of a minimal surface); generic | $J$-mặt cầu; ánh xạ so sánh; điển hình, since tổng quát is "general" |
+| 9 | regular structure; expected dimension; evaluation map | cấu trúc chính quy; số chiều kỳ vọng; ánh xạ lấy giá trị |
+| 9 | monotonicity; positivity of intersections; least area | tính đơn điệu; tính dương của các giao điểm; diện tích nhỏ nhất |
+| 9 | symplectic area; antilinear; vector product | diện tích symplectic; tuyến tính liên hợp; tích có hướng |
+| 10 | linked with; half ball; approximate orbit | móc nối với; nửa hình cầu; quỹ đạo xấp xỉ |
+| 10 | resonance; gradient flow; mountain pass theorem | cộng hưởng; dòng gradient; định lý qua núi |
+| 10 | symplectic camel; uncertainty relation | con lạc đà symplectic; hệ thức bất định |
+| 10 | fraction (of a packing); full packing; spherical cap | tỉ lệ; phép xếp đầy; chỏm cầu |
 
 Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
 
@@ -6035,7 +6053,7 @@ Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ họ
 
 These words were decided from the plan (docs/plan/84_c7.md) and compared with the registry and with the Vietnamese pages of C4, D1, D3, D12, D14 and P5. They hold for the whole volume. The words of C4, D1, D3, D12, A1 and P1 stay. When a chapter makes a word a registry concept, the registry term rules. The title of the volume is Tối ưu tổ hợp, as the where-next pages of C4, D3, D12 and D14 have it.
 
-These words have no firm source and wait for a native reader (#2560): preflow, excess and active vertex (of a flow), order of largest adjacency, submodular, unimodular (of a matrix), moat, contraction of a set of vertices, blossom inequality, uncrossing, laminar, T-join, polymatroid, circuit of a matroid, extended formulation, slack matrix, nonnegative rank, isolation lemma, dual fitting, integrality gap, slack (of a pair or an edge), one-tree, interval matrix, first closure and lifting (of an inequality). The first use of each in the volume has the English word in brackets.
+These words have no firm source and wait for a native reader (#2560): preflow, excess and active vertex (of a flow), order of largest adjacency, submodular, unimodular (of a matrix), moat, contraction of a set of vertices, blossom inequality, uncrossing, laminar, T-join, polymatroid, circuit of a matroid, extended formulation, slack matrix, nonnegative rank, isolation lemma, dual fitting, integrality gap, slack (of a pair or an edge), one-tree, interval matrix, first closure and lifting (of an inequality), exchange graph, coloop, co-independent, transversal matroid, weight splitting, arboricity, matroid parity problem, supermodular, modular (function), monotone (function on sets), minimum norm point, discrete separation theorem, half-integral, makespan, iterative rounding, witness (of a client). The first use of each in the volume has the English word in brackets.
 
 Words that need a choice:
 
@@ -6206,7 +6224,93 @@ Words from the pages of Chapter 7, for the later chapters:
 | slope (of a line); upper border | hệ số góc; đường biên trên |
 | shift; pay; need (of people) | ca; tiền công; số người cần |
 
-Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt; 5 Cặp ghép và thuật toán Edmonds; 6 Đa diện cặp ghép; 7 Tính unimodular hoàn toàn và các bài toán quy hoạch nguyên.
+Words from the pages of Chapter 8, for the later chapters:
+
+| English | Vietnamese |
+|---|---|
+| independent; dependent (set) | độc lập; phụ thuộc, as in D12. For vectors always độc lập tuyến tính; phụ thuộc tuyến tính |
+| base (of a matroid); basis (of a vector space) | cơ sở; cơ sở của không gian vectơ, with the space named |
+| circuit; cycle (of a graph) | mạch, with the English word in brackets at the first use; chu trình |
+| rank (of a set); rank (of a matrix) | hạng của tập; hạng của ma trận |
+| loop; coloop; parallel elements | phần tử khuyên; phần tử đối khuyên; phần tử song song |
+| co-independent | đối độc lập |
+| maximal, minimal (under inclusion); largest, smallest. A minimal face stays mặt cực tiểu, as in Chapter 2 | tối đại, tối tiểu; lớn nhất, nhỏ nhất |
+| submodular | dưới môđun, with the English word in brackets at the first use |
+| class, limit (of a partition matroid) | lớp, giới hạn |
+| transversal matroid | matroid ngang, with the English words in brackets at the first use |
+| common independent set; common base | tập độc lập chung; cơ sở chung |
+| base polytope (of a matroid) | đa diện cơ sở |
+| exchange graph; start, end | đồ thị trao đổi; phần tử xuất phát, phần tử đích |
+| shortest path; shortcut; reached | đường đi ngắn nhất; lối tắt; tới được |
+| chain of exchanges | chuỗi các phép trao đổi. Xích stays for the chain of sets |
+| certificate | chứng chỉ |
+| packing; covering (with bases, trees, forests) | xếp; phủ |
+| disjoint spanning trees | các cây khung rời nhau, explained as đôi một không có cạnh chung |
+| copy (of an element) | bản sao |
+| union of matroids; union of sets | hợp của các matroid; hợp của các tập |
+| independent representatives | các phần tử đại diện độc lập |
+| question (to an oracle) | câu hỏi |
+| matroid parity problem | bài toán chẵn lẻ trên matroid |
+| tree with all colors | cây có đủ mọi màu |
+
+Words from the pages of Chapter 9, for the later chapters:
+
+| English | Vietnamese |
+|---|---|
+| submodular; supermodular; modular (function) | dưới môđun; trên môđun; môđun, each with the English word in brackets at the first use |
+| extra value; extra cost | giá trị tăng thêm; chi phí tăng thêm |
+| monotone; symmetric (function) | đơn điệu; đối xứng |
+| coverage function; coverage problem | hàm phủ; bài toán phủ |
+| polymatroid; base polytope | polymatroid; đa diện cơ sở |
+| greedy vector; greedy choice | vectơ tham lam; cách chọn tham lam |
+| rising order; falling order | thứ tự tăng dần; thứ tự giảm dần |
+| tight (set) | chặt |
+| Lovász extension; level set | mở rộng Lovász; tập mức |
+| smallest set; smallest cut (of a function on sets) | tập có giá trị nhỏ nhất; lát cắt nhỏ nhất. Tập bé nhất, tập lớn nhất only for inclusion among the sets with the smallest value |
+| certificate; bound | chứng chỉ; cận |
+| minimum norm point; duality gap | điểm có chuẩn nhỏ nhất; khe đối ngẫu |
+| rounding (from a point to a set) | phép làm tròn; sai số làm tròn for rounding errors |
+| round (of a method); question; routine | vòng; câu hỏi; thủ tục |
+| discrete separation theorem; separating function | định lý tách rời rạc; hàm tách |
+| lattice of sets; closed under union | dàn tập hợp; đóng với phép hợp |
+| share (of a cost); fair | cách chia; công bằng |
+| entropy; joint value | entropy; bộ giá trị đồng thời |
+| budget; quotient of extra value and cost | ngân sách; thương của giá trị tăng thêm và chi phí |
+| valley; ridge (of a graph of a function) | thung lũng; sống núi |
+| to merge (two elements into one); to contract (vertices) | gộp; co |
+| project; machine; gain; loss; profit | dự án; máy; khoản thu; khoản lỗ; lợi nhuận |
+| shop; block (of a town) | cửa hàng; ô phố |
+
+Words from the pages of Chapter 10, for the later chapters:
+
+| English | Vietnamese |
+|---|---|
+| to round; to round up; border (for rounding) | làm tròn; làm tròn lên; ngưỡng |
+| pattern (of a proof, of a method) | mẫu chung |
+| half-integral; halves; the part with halves | nửa nguyên; các giá trị một nửa; phần có các giá trị một nửa |
+| set cover; cover; edge cover | phủ tập hợp; phủ; phủ cạnh |
+| price (of an element); to offer | giá; đề nghị trả |
+| dual fitting | phép khớp đối ngẫu, with the English word in brackets at the first use |
+| clause; literal; truth values; satisfied, true (clause) | mệnh đề tuyển; literal; giá trị chân lý; được thỏa mãn, đúng, as in D12 and D14 |
+| fair coin; to toss; expected weight, expected cost | đồng xu cân đối; tung; trọng số kỳ vọng, chi phí kỳ vọng |
+| conditional expected value; to remove the coin | giá trị kỳ vọng có điều kiện; bỏ đồng xu |
+| paid (vertex, edge, place); to pay; payment; share (of the opening cost) | được trả đủ; trả; khoản tiền; phần góp |
+| last step; not needed | bước cuối; không cần thiết |
+| moat; width; to cross; to grow | hào; bề rộng; vượt qua; lớn lên |
+| active; passive (component) | hoạt động; không hoạt động |
+| ends (of the pairs in a Steiner problem) | đỉnh bắt buộc, the word for terminal. Đầu mút stays for the ends of an edge |
+| to separate a pair; speed; time, moment | tách một cặp; tốc độ; thời điểm |
+| place (facility); client; opening cost; open place | địa điểm; khách hàng; chi phí mở; địa điểm mở |
+| witness; conflict; phase; detour; common payer | nhân chứng; xung đột; pha; đường vòng; người trả tiền chung |
+| machine; job; load; makespan | máy; việc; tải; thời gian hoàn thành, with the English word in brackets at the first use |
+| split job; whole job | việc bị chia; việc nguyên |
+| iterative rounding; requirement (of a pair) | phép làm tròn lặp, with the English word in brackets at the first use; yêu cầu |
+| leader (among the clients); group | khách hàng đại diện; nhóm |
+| limit (for all polynomial algorithms); hypothesis | giới hạn; giả thiết. Giới hạn here is not the limit of a sequence |
+| unique games conjecture | giả thuyết trò chơi duy nhất, as in D14 |
+| fire station; site; district; guard; ring road | trạm cứu hỏa; địa điểm; khu phố; người gác; đường vành đai |
+
+Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt; 5 Cặp ghép và thuật toán Edmonds; 6 Đa diện cặp ghép; 7 Tính unimodular hoàn toàn và các bài toán quy hoạch nguyên; 8 Tối ưu hóa trên matroid và giao của hai matroid; 9 Hàm dưới môđun; 10 Làm tròn nghiệm quy hoạch tuyến tính và phương pháp gốc-đối ngẫu.
 
 Terms that the plan homes, by chapter:
 

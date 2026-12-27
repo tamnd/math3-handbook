@@ -1,0 +1,12 @@
+key: mahajanramesh1999
+type: article
+authors: [Sanjeev Mahajan, H. Ramesh]
+title: "Derandomizing Approximation Algorithms Based on Semidefinite Programming"
+journal: SIAM Journal on Computing
+volume: 28
+number: 5
+year: 1999
+pages: 1641-1663
+doi: 10.1137/S0097539796309326
+open: false
+note: "Replaces the random hyperplane by a choice without randomness, with a loss as small as one wants."

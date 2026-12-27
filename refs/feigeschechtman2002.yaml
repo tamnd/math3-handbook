@@ -1,0 +1,12 @@
+key: feigeschechtman2002
+type: article
+authors: [Uriel Feige, Gideon Schechtman]
+title: "On the optimality of the random hyperplane rounding technique for MAX CUT"
+journal: Random Structures & Algorithms
+volume: 20
+number: 3
+year: 2002
+pages: 403-440
+doi: 10.1002/rsa.10036
+open: false
+note: "Graphs for which the largest cut divided by the value of the semidefinite relaxation comes as close to the ratio of Goemans and Williamson as one wants."

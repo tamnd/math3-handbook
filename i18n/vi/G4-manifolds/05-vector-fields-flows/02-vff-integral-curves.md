@@ -1,7 +1,7 @@
 ---
 title: Đường cong tích phân
 source: content/G4-manifolds/05-vector-fields-flows/02-vff-integral-curves.md
-source_hash: "dc8a6870"
+source_hash: "2f25ffb3"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Cho $X$ là một trường vectơ trơn trên $M$ và $p \in M$.
 
 Trên mặt xuyến, các đường cong tích phân của một trường hằng là các đường thẳng trong các bản đồ góc. Dáng điệu của chúng phụ thuộc vào hệ số góc, như trong @fig:vff-kronecker.
 
-::: proposition prop:vff-kronecker (Dòng Kronecker) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:vff-kronecker (Dòng Kronecker)
 Cho $\alpha \in \mathbb{R}$, và cho $X = \partial/\partial u + \alpha \, \partial/\partial v$ trên mặt xuyến $T^2$ của @eq:smf-torus. Đường cong tích phân cực đại đi qua $\mathbf{x}(u_0, v_0)$ là
 $$ \gamma(t) = \mathbf{x}(u_0 + t, \ v_0 + \alpha t) , \qquad t \in \mathbb{R} . $$ {#eq:vff-kronecker}
 
@@ -82,6 +82,9 @@ Trong một bản đồ góc chứa $(u_0 + t, v_0 + \alpha t)$, đường cong 
 
 1. Tại thời điểm $t + 2\pi b$, các góc đã tăng thêm $2\pi b$ và $2\pi a$, và $\mathbf{x}$ tuần hoàn với chu kỳ $2\pi$ theo mỗi góc.
 2. Mặt xuyến tròn xoay vi phôi với $S^1 \times S^1 \subseteq \mathbb{C}^2$ qua $\mathbf{x}(u, v) \mapsto (e^{iu}, e^{iv})$. Qua ánh xạ này, $\gamma(2\pi s)$ trở thành $(e^{iu_0} e^{2\pi i s}, e^{iv_0} e^{2\pi i \alpha s})$. Đây là đường thẳng trù mật của @prop:sie-dense-line, nhân với điểm cố định $(e^{iu_0}, e^{iv_0})$. Phép nhân với một điểm cố định là một đồng phôi của $S^1 \times S^1$, nên nó giữ nguyên cả hai tính chất.
+:::
+
+::: lean prop:vff-kronecker
 :::
 
 Một dòng loại này là một **dòng Kronecker**, hay một **dòng tuyến tính trên xuyến**. Với $\alpha = 2/3$, đường cong khép lại sau khi $u$ quay ba vòng và $v$ quay hai vòng. Với $\alpha = \sqrt{2}$, nó không bao giờ khép lại, và khi $t$ tăng, nó đi tới gần mọi điểm của mặt xuyến.

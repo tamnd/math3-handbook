@@ -1,7 +1,7 @@
 ---
 title: Phân bố đối hợp
 source: content/G4-manifolds/11-frobenius/02-frb-involutive.md
-source_hash: "3d27a715"
+source_hash: "d99fe79a"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ Một $1$-dạng $\theta$ trên một đa tạp $3$ chiều là một **dạng t
 
 Theo chứng minh của @prop:frb-form-criterion, một cấu trúc tiếp xúc xa tính đối hợp nhất có thể, vì $d\theta(X, Y) = -\theta([X, Y])$ tại mỗi điểm. Không có hai trường nào trong $\ker\theta$ có móc nằm trong $\ker\theta$ tại một điểm mà ở đó chúng độc lập. Trên một đa tạp có số chiều $2m + 1$, điều kiện là $\theta \wedge (d\theta)^m \ne 0$.
 
-::: proposition prop:frb-contact (Các mặt phẳng của cấu trúc tiếp xúc) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:frb-contact (Các mặt phẳng của cấu trúc tiếp xúc)
 $1$-dạng $\theta = dz - y \, dx$ trên $\mathbb{R}^3$ là một dạng tiếp xúc, với $\theta \wedge d\theta = dx \wedge dy \wedge dz$. Vậy $\ker\theta$ không đối hợp, và không có mặt nào tiếp xúc với nó gần bất kỳ điểm nào. Trường mặt phẳng $\mathcal{H}$ của @ex:frb-four-fields trên $S^3$ cũng không đối hợp.
 :::
 
@@ -85,6 +85,9 @@ $1$-dạng $\theta = dz - y \, dx$ trên $\mathbb{R}^3$ là một dạng tiếp 
 $d\theta = -dy \wedge dx = dx \wedge dy$. Khi đó $\theta \wedge d\theta = dz \wedge dx \wedge dy - y \, dx \wedge dx \wedge dy = dx \wedge dy \wedge dz$, vì chuyển $dz$ qua hai nhân tử không làm đổi dấu. @prop:frb-form-criterion và @thm:frb-integrable-involutive cho phần còn lại đối với $\ker\theta$.
 
 Trên $S^3$, các trường $X_2 = A\mathbf{x}$ và $X_3 = B\mathbf{x}$ là tuyến tính, với $A$ và $B$ là ma trận của phép nhân bên trái với $j$ và với $k$. Với các trường tuyến tính, $[A\mathbf{x}, B\mathbf{x}] = (BA - AB)\mathbf{x}$, theo @eq:vff-bracket-coordinates. Ở đây $BA - AB$ là phép nhân với $kj - jk = -2i$. Vậy $[X_2, X_3] = -2X_1$, trường này trực giao với $\mathcal{H}$.
+:::
+
+::: lean prop:frb-contact
 :::
 
 Phép thử là số học chính xác đối với dữ liệu đa thức, và gói `examples/G4/frobenius` chạy nó với các dạng của Chương 8.

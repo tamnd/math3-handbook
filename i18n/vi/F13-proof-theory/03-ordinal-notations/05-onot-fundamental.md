@@ -1,7 +1,7 @@
 ---
 title: "Các bước đi xuống"
 source: content/F13-proof-theory/03-ordinal-notations/05-onot-fundamental.md
-source_hash: "65e95e14"
+source_hash: "0af6b022"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Trong trò chơi tự do, người chơi lựa chọn. Với một chương trì
 
 Mỗi mã $\alpha \ne 0$ có một số hạng cuối. Viết $\alpha = \gamma + \omega^\delta$, trong đó $\omega^\delta$ là số hạng cuối và $\gamma$ là tổng của các số hạng còn lại. Nếu $\delta = 0$ thì số hạng cuối là $1$, và $\alpha = \gamma + 1$ là một số thứ tự kế tiếp. Nếu $\delta > 0$ thì $\alpha$ là một số thứ tự giới hạn, và ta gọi $\alpha$ là một *mã giới hạn*.
 
-::: definition def:onot-fundamental-sequence (Dãy cơ bản)
+::: definition def:onot-fundamental-sequence (Dãy cơ bản) {lean="none: dự kiến làm trong math3-lean với một kiểu riêng cho các mã"}
 Cho $\lambda = \gamma + \omega^\delta$ là một mã có số hạng cuối $\omega^\delta$ và $\delta > 0$. **Dãy cơ bản** của $\lambda$ là dãy các mã $\lambda[0], \lambda[1], \lambda[2], \dots$ với
 $$ \lambda[n] = \gamma + \omega^\delta[n], \qquad \omega^{\eta + 1}[n] = \omega^\eta \cdot (n + 1), \qquad \omega^\delta[n] = \omega^{\delta[n]} \; \text{ nếu } \delta \text{ là số thứ tự giới hạn.} $$ {#eq:onot-fundamental}
 Một *bước với số* $n$ đi từ $\alpha + 1$ tới $\alpha$, và từ một số thứ tự giới hạn $\lambda$ tới $\lambda[n]$. Không có bước nào đi từ $0$. *Đường đi* từ $\alpha$ với số $n$ là dãy các mã bắt đầu bằng $\alpha$ và tiếp tục bằng các bước với số $n$.

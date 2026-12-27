@@ -12,7 +12,7 @@ Each skew-symmetric $3 \times 3$ matrix is $\hat{\mathbf{w}}$ for exactly one $\
 $$ R(\mathbf{n}, \theta) = I + \sin\theta \, K + (1 - \cos\theta) \, K^2 . $$ {#eq:smf-rodrigues}
 This is the formula of Rodrigues. Let us check that $R(\mathbf{n}, \theta)$ turns space by $\theta$ about $\mathbf{n}$. Since $K\mathbf{n} = \mathbf{n} \times \mathbf{n} = \mathbf{0}$, it fixes $\mathbf{n}$. For a unit vector $\mathbf{a} \perp \mathbf{n}$ let $\mathbf{b} = \mathbf{n} \times \mathbf{a}$. Then $K\mathbf{a} = \mathbf{b}$ and $K^2\mathbf{a} = \mathbf{n} \times \mathbf{b} = -\mathbf{a}$, so $R(\mathbf{n}, \theta)\mathbf{a} = \cos\theta \, \mathbf{a} + \sin\theta \, \mathbf{b}$. In the same way $R(\mathbf{n}, \theta)\mathbf{b} = -\sin\theta \, \mathbf{a} + \cos\theta \, \mathbf{b}$. In the orthonormal basis $\mathbf{a}, \mathbf{b}, \mathbf{n}$ the matrix is the rotation by $\theta$ in the plane of $\mathbf{a}$ and $\mathbf{b}$, with the third axis fixed. So $R(\mathbf{n}, \theta) \in SO(3)$, and its trace is $1 + 2\cos\theta$.
 
-::: lemma lem:smf-axis (Each rotation has an axis) {lean="none: this library has not stated it yet"}
+::: lemma lem:smf-axis (Each rotation has an axis)
 Each $A \in SO(3)$ equals $R(\mathbf{n}, \theta)$ for a unit vector $\mathbf{n}$ and an angle $\theta \in [0, \pi]$. The angle is determined by $\operatorname{tr} A = 1 + 2\cos\theta$. For $0 < \theta < \pi$ the axis $\mathbf{n}$ is determined by $A - A^{\mathsf T} = 2\sin\theta \, \hat{\mathbf{n}}$. For $\theta = \pi$ it is determined up to its sign by $A = 2\mathbf{n}\mathbf{n}^{\mathsf T} - I$, and for $\theta = 0$, $A = I$ for every $\mathbf{n}$.
 :::
 
@@ -22,6 +22,9 @@ $$ \det(A - I) = \det(A - A A^{\mathsf T}) = \det A \, \det(I - A^{\mathsf T}) =
 since $I - A$ is $3 \times 3$. So $\det(A - I) = 0$. Let $\mathbf{n}$ be a unit vector with $A\mathbf{n} = \mathbf{n}$. Then $A$ maps the plane $\mathbf{n}^\perp$ to itself, as it keeps inner products. In an orthonormal basis $\mathbf{a}, \mathbf{b} = \mathbf{n} \times \mathbf{a}$ of the plane its matrix is orthogonal with the determinant $\det A = 1$. So it is the matrix of a rotation of the plane by some angle $\theta \in (-\pi, \pi]$. If $\theta < 0$, replace $\mathbf{n}$ by $-\mathbf{n}$ and $\mathbf{b}$ by $-\mathbf{b}$, which changes $\theta$ to $-\theta$. Now $A$ and $R(\mathbf{n}, \theta)$ agree on the basis $\mathbf{a}, \mathbf{b}, \mathbf{n}$, so they are equal.
 
 The trace gives $\cos\theta$, and so $\theta \in [0, \pi]$. From @eq:smf-rodrigues, $A - A^{\mathsf T} = 2\sin\theta \, K$, since $K$ is skew-symmetric and $K^2$ is symmetric. For $\theta = \pi$, $A = I + 2K^2$, and $K^2 = \mathbf{n}\mathbf{n}^{\mathsf T} - I$ because $K^2\mathbf{v} = \mathbf{n} \times (\mathbf{n} \times \mathbf{v}) = (\mathbf{n} \cdot \mathbf{v})\mathbf{n} - \mathbf{v}$. The matrix $\mathbf{n}\mathbf{n}^{\mathsf T}$ fixes $\mathbf{n}$ up to sign.
+:::
+
+::: lean lem:smf-axis
 :::
 
 ## The ball of radius $\pi$
@@ -54,7 +57,7 @@ The rotation group as the closed ball of radius $\pi$. The centre is the identit
 
 A rotation $A$ has the angle $\pi$ exactly when $-1$ is an eigenvalue, that is, when $\det(I + A) = 0$. Let $V = \{ A \in SO(3) : \det(I + A) \ne 0 \}$, the open set of the rotations of angle less than $\pi$.
 
-::: proposition prop:smf-cayley (The Cayley chart) {lean="none: this library has not stated it yet"}
+::: proposition prop:smf-cayley (The Cayley chart)
 The map $c(A) = \mathbf{w}$, where $\hat{\mathbf{w}} = (I - A)(I + A)^{-1}$, is a homeomorphism of $V$ onto $\mathbb{R}^3$, with the inverse $\mathbf{w} \mapsto (I - \hat{\mathbf{w}})(I + \hat{\mathbf{w}})^{-1}$. For the rotation by $\theta < \pi$ about $\mathbf{n}$,
 $$ c\big( R(\mathbf{n}, \theta) \big) = -\tan(\theta/2) \, \mathbf{n} . $$ {#eq:smf-cayley}
 :::
@@ -69,6 +72,9 @@ Also $I + A = 2(I + S)^{-1}$ is invertible, so $A \in V$. The equation $A(I + S)
 For @eq:smf-cayley, use the basis $\mathbf{a}, \mathbf{b}, \mathbf{n}$ of the computation after @eq:smf-rodrigues. $A$ fixes $\mathbf{n}$, so $S\mathbf{n} = \mathbf{0}$. On the plane of $\mathbf{a}$ and $\mathbf{b}$, identified with $\mathbb{C}$ by $\mathbf{a} \mapsto 1$ and $\mathbf{b} \mapsto i$, $A$ is multiplication by $e^{i\theta}$, and $K = \hat{\mathbf{n}}$ is multiplication by $i$. So $S$ is multiplication by
 $$ \frac{1 - e^{i\theta}}{1 + e^{i\theta}} = \frac{e^{-i\theta/2} - e^{i\theta/2}}{e^{-i\theta/2} + e^{i\theta/2}} = -i\tan(\theta/2) , $$
 that is, $S = -\tan(\theta/2) \, K$.
+:::
+
+::: lean prop:smf-cayley
 :::
 
 The chart stretches the open ball of radius $\pi$ onto all of $\mathbb{R}^3$. Along each ray it sends the length $\theta$ to $\tan(\theta/2)$, up to the sign: the rotation by $3$ radians goes to the distance $\tan 1.5 \approx 14.10$, and the rotation by $3.14$ radians to about $1256$. The rotations of angle $\pi$ have gone to infinity.

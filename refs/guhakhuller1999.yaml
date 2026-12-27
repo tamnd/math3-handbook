@@ -1,0 +1,12 @@
+key: guhakhuller1999
+type: article
+authors: [Sudipto Guha, Samir Khuller]
+title: "Greedy strikes back: improved facility location algorithms"
+journal: Journal of Algorithms
+volume: 31
+number: 1
+year: 1999
+pages: 228-248
+doi: 10.1006/jagm.1998.0993
+open: false
+note: "An algorithm for facility location, and the lower bound 1.463 for the ratio under an assumption on NP."

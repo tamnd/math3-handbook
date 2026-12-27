@@ -1,0 +1,6 @@
+# The labels of figs/G16/g16-delz-fan.py in Vietnamese.
+'(a)~a trapezoid': '(a)~một hình thang'
+'(b)~the fan': '(b)~quạt'
+'(c)~a longer one': '(c)~một hình dài hơn'
+alt:
+  g16-delz-fan: "Ba khung. Bên trái là một hình thang được tô có cạnh trên đi xuống về bên phải, với bốn mũi tên khác màu từ trung điểm các cạnh hướng vào trong. Ở giữa là bốn tia từ một chấm đen, đi lên trên, sang trái, xuống dưới bên trái và sang phải, với cùng các màu đó, với các nhãn nu 1 đến nu 4 và bốn miền góc được tô ở giữa chúng. Bên phải là một hình thang dài hơn với cùng bốn mũi tên đó."
