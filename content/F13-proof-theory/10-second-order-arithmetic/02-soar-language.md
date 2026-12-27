@@ -23,7 +23,7 @@ The name can mislead. "Second-order" means only that there are variables for set
 @fig:soar-sorts shows the two sorts and what the axioms do between them.
 
 ::: figure fig:soar-sorts {fig=f13-soar-sorts width=0.9}
-Numbers and sets. A comprehension axiom takes a formula and gives a set of numbers. The induction axiom goes back: if a set contains 0 and is closed under the successor, then it contains all numbers. The five theories have the same numbers and differ in the formulas that comprehension may use.
+Numbers and sets. A comprehension axiom takes a formula and gives a set of numbers. The induction axiom goes back: if a set contains 0 and is closed under the successor, then it contains all numbers. The five theories have the same axioms for numbers and differ in the sets that they ask for.
 :::
 
 ## The base theory

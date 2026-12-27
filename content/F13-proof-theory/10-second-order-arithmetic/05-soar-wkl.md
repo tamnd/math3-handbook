@@ -92,7 +92,7 @@ These five intervals cover $[0, 1]$ (@fig:soar-heine-borel). The left end of $J_
 :::
 
 ::: figure fig:soar-heine-borel {fig=f13-soar-heine-borel width=0.95}
-The cover of the small tree. Above are the intervals $J_\sigma$ of the nodes. Below are the two gaps and the three outer intervals, which reach a little over the ends of their thirds.
+The cover of the small tree. Above are the intervals $J_\sigma$ of the nodes. Below are the two gaps and the three outer intervals, which reach a little over the ends of their thirds. All numbers count parts of $\frac{1}{27}$.
 :::
 
 ::: proof {of=thm:soar-heine-borel}

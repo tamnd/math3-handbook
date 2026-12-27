@@ -20,7 +20,7 @@ Now we need models $(M, \mathcal{S})$ that may contain strange numbers. Let $M$ 
 @fig:soar-conservation shows part 2.
 
 ::: figure fig:soar-conservation {fig=f13-soar-conservation width=0.9}
-A model of $\mathsf{PA}$ and the sets that we add. The numbers of the model stay the same: first the true numbers, then the strange ones. Each formula with one free variable gives one set. The set of the true numbers does not belong to the family.
+A model of $\mathsf{PA}$ and the sets that we add. The numbers of the model stay the same: first the true numbers, then the strange ones. Each formula with one free variable gives one set. The set of the true numbers, in the last row, does not belong to the family.
 :::
 
 ::: example ex:soar-cut (A set that we do not get)

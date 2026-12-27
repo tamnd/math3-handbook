@@ -45,7 +45,7 @@ Parts 1 and 2 are @thm:soar-heine-borel and @thm:soar-aca. We do not prove parts
 Now we can complete the table of @sec:soar-opening, and @fig:soar-five shows the systems as steps. The ordinal measures the strength, as in Chapter 4.
 
 ::: figure fig:soar-five {fig=f13-soar-five width=0.95}
-The five systems as steps. Each step names a theorem that is equivalent to the new axiom, and the ordinal of the theory. The first two theories have the same ordinal.
+The five systems as steps. Each step after the first names a theorem that is equivalent to the new axiom. At the foot stands the ordinal of the theory. The first two theories have the same ordinal.
 :::
 
 | Theory | A model of the theory before it, but not of it | Ordinal |

@@ -41,7 +41,7 @@ Now let $e$ start at the digit number 4. Then the levels 0 to 10 of the smaller 
 Question 2 is the important one. "The tree is finite" is a $\Sigma^0_1$ statement: some level is empty. So the oracle $X'$ answers it. @fig:soar-low-basis shows both answers.
 
 ::: figure fig:soar-low-basis {fig=f13-soar-low-basis width=0.95}
-Two steps of the proof. For the first program the nodes on which it does not halt (dark) end at a finite level. We keep the whole tree. For the second program they go on for ever, and we go on with them only.
+Two steps of the proof. For the first program the nodes on which it does not halt (dark) end at a finite level. We keep the whole tree. For the second program they go on for ever, and we go on with them only. Above level 7 the light nodes are left out.
 :::
 
 ::: proof {of=thm:soar-low-basis}
