@@ -46,7 +46,7 @@ ALT = ("Three parts. (a) The prism: an outer triangle 0, 1, 2 and an inner trian
        "4 are squares, and a dashed curve surrounds the vertices 3 and 5.")
 UNIT = {v: ((1.0 if v < 3 else 0.42) * cos(a), (1.0 if v < 3 else 0.42) * sin(a))
         for v, a in ((v, pi / 2 + 2 * pi * (v % 3) / 3) for v in range(6))}
-OUT = {0: "above", 1: "below", 2: "below", 3: "above right", 4: "below", 5: "below"}
+OUT = {0: "above", 1: "below", 2: "below"}
 
 
 def spot(v, o, s):
@@ -66,9 +66,13 @@ def milestone(c):
             if half and v in ODD:
                 h = 0.085
                 c.polygon([(x - h, y - h), (x + h, y - h), (x + h, y + h), (x - h, y + h)], fill="ink", width=0.4)
+                else:
+                c.point((x, y), r=1.9)
+            if v < 3:
                 c.label((x, y), str(v), pos=OUT[v], size="scriptsize", gap=3.6)
-            else:
-                c.point((x, y), str(v), pos=OUT[v], r=1.9, size="scriptsize")
+            else:  # the name of an inner vertex stands inside the small triangle
+                t = 1 - 0.31 / (0.42 * s)
+                c.label((o[0] + t * (x - o[0]), o[1] + t * (y - o[1])), str(v), pos="center", size="scriptsize")
     p, q = spot(3, right, s), spot(5, right, s)
     a, r = atan2(q[1] - p[1], q[0] - p[0]), 0.36
     ring = [(q[0] + r * cos(a - pi / 2 + pi * k / 16), q[1] + r * sin(a - pi / 2 + pi * k / 16)) for k in range(17)]

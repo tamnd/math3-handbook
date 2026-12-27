@@ -77,7 +77,7 @@ def double_tree(*cs):
             c.segment(TOWN[u], TOWN[v], color="accent", width=1.8)
     for p, name in zip(cs, ("the tree, 31 km", "the walk, 62 km", "the tour, 54 km")):
         for v, q in TOWN.items():
-            pos = "below" if p is c and v == "E" else "above right" if p is c and v == "C" else POS[v]
+            pos = "left" if p is c and v == "E" else "above right" if p is c and v == "C" else POS[v]
             if p is b:
                 pos = {"B": "below", "D": "below right", "E": "above left", "C": "below left"}.get(v, pos)
             p.point(q, v, pos=pos, r=1.9, size="footnotesize")

@@ -29,7 +29,7 @@ for i, p in enumerate(HULL):
 ALT = ("The map of the eight towns. The thick roads AB, BE, EH and AH form one round trip on the left, and CD, DG, FG "
        "and CF form another one on the right. A dashed closed curve surrounds A, B, E and H. Only the thin roads AC, BC "
        "and DE cross it. The thin road BH is inside it.")
-POS = {"A": "left", "B": "left", "C": "below", "D": "left", "E": "below", "F": "right", "G": "above", "H": "left"}
+POS = {"A": "left", "B": "left", "C": "below", "D": "right", "E": "above", "F": "right", "G": "above", "H": "left"}
 
 
 @figure("c7-trsp-subtours", size=(4.0, 2.8), alt=ALT)
@@ -40,5 +40,5 @@ def subtours(c):
     c.path([*CURVE, CURVE[0]], color="ink", width=1.2, dash="dashed")
     for v, p in TOWN.items():
         c.point(p, v, pos=POS[v], r=2.2)
-    c.text((1.1, 7.35), "18 km", size="footnotesize")
+    c.text((0.75, 3.0), "18 km", size="footnotesize")
     c.text((7.2, 3.6), "20 km", size="footnotesize")
