@@ -3,6 +3,7 @@ package integer
 import (
 	"errors"
 	"math/big"
+	"math/rand/v2"
 	"slices"
 
 	"github.com/tamnd/math3-handbook/examples/C7/polyhedra"
@@ -217,4 +218,24 @@ func (p Program) Search() (x []int, value int) {
 		}
 	}
 	return x, value
+}
+
+// Random returns a program with n unknowns and m rows with entries from 10 to 50. Each right side is half of the sum
+// of its row, and the values are close to the average entry of their column.
+func Random(n, m int, seed uint64) Program {
+	rng := rand.New(rand.NewPCG(seed, uint64(n*10+m)))
+	p := Program{C: make([]int, n)}
+	for range m {
+		a, sum := make([]int, n), 0
+		for j := range a {
+			a[j] = 10 + rng.IntN(41)
+			sum += a[j]
+			p.C[j] += a[j]
+		}
+		p.A, p.B = append(p.A, a), append(p.B, sum/2)
+	}
+	for j := range p.C {
+		p.C[j] = p.C[j]/m + rng.IntN(11)
+	}
+	return p
 }
