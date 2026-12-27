@@ -1,7 +1,7 @@
 ---
 title: "Tính đối ngẫu ở dạng ta dùng"
 source: content/C7-combinatorial-optimization/02-polyhedra-duality/03-pldy-duality.md
-source_hash: "100ff638"
+source_hash: "162f57be"
 translator: agent
 reviewed_by: ""
 ---
