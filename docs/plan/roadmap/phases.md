@@ -71,7 +71,7 @@ The first track has 9 volumes and 3,417 pages; the second has 9 volumes and 3,80
 ## Phase 7: graduate
 
 1. **Wave 1a, the graduate spine (14 volumes, 6,425 pages):** A10 Homological Algebra, N11 Elliptic Equations, G8 Riemannian Geometry, G13 Schemes, N13 Harmonic Analysis, N12 Spectral Theory, T3 Analytic Number Theory, N16 Ergodic Theory, G12 Lie Groups, T5 Local Fields, P8 High-Dimensional Probability, G9 Differential Topology, G17 Geometric Group Theory, D7 Extremal Combinatorics. Each has at least 10 dependents; A10 has 55.
-2. **Wave 1b (35 volumes, 15,092 pages):** the other graduate volumes whose prerequisites are all undergraduate, N20, which also needs N11 of wave 1a, and P7, which also needs P8 of wave 1a: D14, P6, N20, T8, P5, P7, F9, F14, N23, N24, G16, C7, F8, F13, A15, N15, G26, D9, D13, D15, C17, F10, F11, F12, A14, A18, A20, G27, C13, C21, C23, C24, A17, G25, D6.
+2. **Wave 1b (35 volumes, 15,096 pages):** the other graduate volumes whose prerequisites are all undergraduate, N20, which also needs N11 of wave 1a, and P7, which also needs P8 of wave 1a: D14, P6, N20, T8, P5, P7, F9, F14, N23, N24, G16, C7, F8, F13, A15, N15, G26, D9, D13, D15, C17, F10, F11, F12, A14, A18, A20, G27, C13, C21, C23, C24, A17, G25, D6.
 3. **Wave 2 (25 volumes, 10,800 pages):** G14, G11, A11, G10, T6, T7, N17, C14, N14, N19, G18, N22, C18, C12, N27, N29, C10, D16, D8, A16, A19, N25, C15, C22, G29.
 4. **Wave 3 (11 volumes, 4,700 pages):** G19, G15, A21, C19, A13, T10, T16, C20, N28, N26, G28.
 5. **Wave 4 (1 volume, 500 pages):** T11 Automorphic Forms, which needs A21 and T7.
