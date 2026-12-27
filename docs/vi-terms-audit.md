@@ -5863,6 +5863,10 @@ Words that need a choice:
 | center of mass; phantom (test object); sharp bound | khối tâm; vật thử (phantom); cận chặt |
 | outgoing solution; parallel curve; bounded rotation; cusp (of a curve) | nghiệm đi ra; đường song song; độ quay bị chặn; điểm lùi |
 | peak (of a kernel); quasiconformal reflection; half axes (of an ellipse) | đỉnh nhọn; phép phản xạ tựa bảo giác; các bán trục |
+| singular integral; gap (of a principal value), symmetric gap; extra term | tích phân kỳ dị; phần bỏ ra, phần bỏ ra đối xứng; số hạng thêm |
+| dispersion relation; bilinear pairing; maximal Hilbert transform | hệ thức tán sắc; phép ghép cặp song tuyến; biến đổi Hilbert cực đại |
+| left and right side of a curve (limits from the left and from the right) | bên trái và bên phải đường cong; giới hạn từ bên trái, từ bên phải |
+| trapezoidal rule | công thức hình thang, as in "công thức cầu phương" |
 
 Terms that the plan homes, by chapter:
 

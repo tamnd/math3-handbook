@@ -37,9 +37,9 @@ def normal(rho):
 assert all(index(normal(h)) == 1 and index(normal(-h)) == 0 for h in RHOS)
 assert abs((gamma(S + 1e-6) - gamma(S - 1e-6)) / 2e-6 - speed(S)) < 1e-6
 
-ALT = ("A closed curve with an arrow that shows the counterclockwise direction. The inside is light and has the name D. A "
-       "straight line crosses the curve at a right angle at a point t. Three dots on it come near t from the inside, and "
-       "three other dots come near t from the outside.")
+ALT = ("A closed curve with two arrows that show the counterclockwise direction. The inside is light and has the name D. "
+       "A straight line crosses the curve at a right angle at a point t. Three dots on it come near t from the inside, "
+       "and three other dots come near t from the outside.")
 
 
 def xy(z):
