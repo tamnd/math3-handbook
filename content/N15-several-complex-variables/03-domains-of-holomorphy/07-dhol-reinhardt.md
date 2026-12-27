@@ -2,7 +2,7 @@
 title: Reinhardt domains again
 ---
 
-Chapter 2 extends the functions on a Reinhardt domain $\Omega$ to a larger domain $\hat\Omega$. Is $\hat\Omega$ the end? And is each complete, logarithmically convex Reinhardt domain the domain of convergence of a power series? The hulls answer both questions. For Reinhardt domains the monomials alone are enough to bound a hull.
+Chapter 2 extends the functions on a Reinhardt domain $\Omega$ to a larger domain $\hat\Omega$. Is $\hat\Omega$ the end? And is each complete, logarithmically convex Reinhardt domain the domain of convergence of a power series? The hulls answer both questions. For Reinhardt domains the monomials are enough to bound a hull.
 
 ::: theorem thm:dhol-reinhardt (Complete Reinhardt domains) {lean="none: not in Mathlib"}
 For a complete Reinhardt domain $\Omega \subseteq \mathbb{C}^n$ these statements are equivalent.
@@ -35,6 +35,29 @@ So $\hat K_\Omega \subseteq L$, and $\hat K_\Omega$ is compact by @prop:dhol-hul
 :::
 
 Now the first question has an answer. Let $\Omega$ be a Reinhardt domain that meets each plane $z_j = 0$. The domain $\hat\Omega$ of @thm:hart-reinhardt is complete and logarithmically convex. By the theorem it is a domain of holomorphy, and some $F \in \mathcal{O}(\hat\Omega)$ stops at its whole boundary. So the function $F$ on $\Omega$ extends to $\hat\Omega$ and no further. In this sense one cannot go further than $\hat\Omega$.
+
+The proof is also a method. To see that a point is outside a hull, search for a monomial.
+
+```go file=examples/N15/hulls/hulls.go region=separate
+// Separate looks for a monomial z^j w^k with 1 <= j+k <= deg that is
+// larger at the point a than on each of the tori in K.
+func Separate(K []Radii, a Radii, deg int) (j, k int, ok bool) {
+    for d := 1; d <= deg; d++ {
+        for k := 0; k <= d; k++ {
+            top := 0.0
+            for _, r := range K {
+                top = math.Max(top, monomial(r, d-k, k))
+            }
+            if monomial(a, d-k, k) > top {
+                return d - k, k, true
+            }
+        }
+    }
+    return 0, 0, false
+}
+```
+
+Let $\Omega$ be the hull of @ex:hart-bidiscs, given by $\lvert z \rvert, \lvert w \rvert, \lvert zw \rvert < 2$. Let $K$ be the union of the two tori with the radii $(1, 1.9)$ and $(1.9, 1)$. For the point $(1.5, 1.5)$ the program finds $zw$, since $2.25 > 1.9$. For $(1.3, 1.4)$ it finds no monomial, for any degree. By the proof this point is in the set $L$ that belongs to the two tori.
 
 ## Four pictures
 

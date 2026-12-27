@@ -42,6 +42,6 @@ From Chapter 2 we use:
 - Reinhardt domains, @def:hart-reinhardt, with @lem:hart-tori, @thm:hart-laurent, @def:hart-log-convex, @prop:hart-log-convex and @thm:hart-reinhardt;
 - in the exercises @exr:hart-triangle.
 
-N5 gives the theory for one variable: @prop:gz-lacunary, @cor:cif-maximum-boundary, @thm:laur-riemann-removable and, for infinite products, @thm:ent-product-convergence and the estimate @eq:ent-product-bound. From N7 we use closed convex sets, @cor:hahn-closed-convex, and the closed convex hull, @def:wtop-closed-convex-hull.
+N5 gives the theory for one variable: @prop:gz-lacunary, @thm:cif-maximum-modulus with @cor:cif-maximum-boundary, @thm:argp-open-mapping, @thm:laur-riemann-removable and, for infinite products, @thm:ent-product-convergence and the estimate @eq:ent-product-bound. From N7 we use closed convex sets, @cor:hahn-closed-convex, and the closed convex hull, @def:wtop-closed-convex-hull.
 
 As before, $P(a, r)$ is an open polydisc, and $\overline{P}(a, r)$ is its closure. For two variables we write $(z, w)$, and $\Delta^2$ is the unit bidisc. A *component* of an open set is a connected component. It is open again, because balls are connected. The programs are in `examples/N15/hulls/`.

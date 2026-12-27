@@ -8423,6 +8423,8 @@ symbols:
         meaning: 'the component i of the gradient of a function f along a hypersurface, as \delta_i f'
       - scope: F8/09-fraisse-limits
         meaning: 'the formula that describes the finite structure \mathfrak{D}, as \delta_{\mathfrak{D}}'
+      - scope: N15/03-domains-of-holomorphy
+        meaning: 'the distance to the boundary in polydiscs of shape r, as \delta_r(z), and its least value on a set M, as \delta_r(M)'
   # G2 Classical Geometry, Chapter 3: Isometries of space
   - latex: '\left\{., .\right\}'
     meaning: the Schläfli symbol {p, q} of a regular polyhedron with p-gons as faces and q faces at each vertex
@@ -10726,6 +10728,8 @@ symbols:
         meaning: 'the Fourier coefficient of a measure \sigma on the circle, the integral of e^{2\pi inx} d\sigma, as \hat\sigma(n)'
       - scope: N15/02-hartogs-extension
         meaning: 'the least complete, logarithmically convex Reinhardt domain that contains \Omega, as \hat\Omega'
+      - scope: N15/03-domains-of-holomorphy
+        meaning: 'the holomorphically convex hull of a compact set K in \Omega, as \hat K_\Omega, and the polynomial hull of K, as \hat K'
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega
@@ -14468,6 +14472,8 @@ symbols:
     local:
       - scope: T5/01-absolute-values
         meaning: the Gauss norm for the radius r, the largest size of a term of a polynomial when x has the size r
+      - scope: N15/03-domains-of-holomorphy
+        meaning: 'the norm of \mathbb{C}^n whose balls are the polydiscs of shape r, the largest of the \lvert z_j \rvert / r_j'
   # N9 Partial Differential Equations, Chapter 2
   - latex: 'J_t'
     meaning: the Jacobian determinant det D phi_t of the flow of a vector field

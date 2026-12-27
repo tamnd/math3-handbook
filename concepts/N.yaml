@@ -16132,3 +16132,83 @@
   home: N15/08-analytic-sets/08-aset-chow
   prerequisites: [finite-holomorphic-map, dimension-analytic-set, complex-projective-space]
   mathlib: none
+- id: domain-of-holomorphy
+  term:
+    en: domain of holomorphy
+    vi: miền chỉnh hình
+  forms:
+    en: [domains of holomorphy]
+    vi: []
+  home: N15/03-domains-of-holomorphy/02-dhol-definitions
+  prerequisites: [holomorphic-function-several, hartogs-figure]
+  mathlib: none
+- id: domain-of-existence
+  term:
+    en: domain of existence
+    vi: miền tồn tại
+  forms:
+    en: []
+    vi: []
+  home: N15/03-domains-of-holomorphy/02-dhol-definitions
+  prerequisites: [domain-of-holomorphy, natural-boundary]
+  mathlib: none
+- id: holomorphically-convex-hull
+  term:
+    en: holomorphically convex hull
+    vi: bao lồi chỉnh hình
+  forms:
+    en: []
+    vi: []
+  home: N15/03-domains-of-holomorphy/03-dhol-hull
+  prerequisites: [holomorphic-function-several]
+  mathlib: none
+- id: holomorphically-convex-domain
+  term:
+    en: holomorphically convex domain
+    vi: miền lồi chỉnh hình
+  forms:
+    en: []
+    vi: []
+  home: N15/03-domains-of-holomorphy/03-dhol-hull
+  prerequisites: [holomorphically-convex-hull]
+  mathlib: none
+- id: cartan-thullen-theorem
+  term:
+    en: Cartan-Thullen theorem
+    vi: định lý Cartan-Thullen
+  forms:
+    en: []
+    vi: []
+  home: N15/03-domains-of-holomorphy/05-dhol-theorem
+  prerequisites: [domain-of-holomorphy, domain-of-existence, holomorphically-convex-domain, polydisc]
+  mathlib: none
+- id: analytic-polyhedron
+  term:
+    en: analytic polyhedron
+    vi: khối đa diện giải tích
+  forms:
+    en: [analytic polyhedra]
+    vi: []
+  home: N15/03-domains-of-holomorphy/06-dhol-examples
+  prerequisites: [holomorphically-convex-domain, polydisc]
+  mathlib: none
+- id: hartogs-triangle
+  term:
+    en: Hartogs triangle
+    vi: tam giác Hartogs
+  forms:
+    en: []
+    vi: []
+  home: N15/03-domains-of-holomorphy/06-dhol-examples
+  prerequisites: [domain-of-holomorphy, reinhardt-domain]
+  mathlib: none
+- id: polynomially-convex-set
+  term:
+    en: polynomially convex set
+    vi: tập lồi đa thức
+  forms:
+    en: []
+    vi: []
+  home: N15/03-domains-of-holomorphy/08-dhol-polynomial
+  prerequisites: [holomorphically-convex-hull]
+  mathlib: none
