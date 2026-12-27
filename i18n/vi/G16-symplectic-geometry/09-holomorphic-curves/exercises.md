@@ -48,7 +48,7 @@ Cho $(M_1, J_1)$ và $(M_2, J_2)$ là các đa tạp hầu phức, và $J = J_1 
 :::
 
 ::: exercise exr:jhol-lagrangian {level=2}
-Cho $\omega$ thuần hóa $J$ trên một không gian vectơ, và cho $L$ là một không gian con Lagrange. Chứng tỏ rằng $L \cap JL = 0$, nên $L$ không chứa đường thẳng phức nào. Cho một $J$ trên $(\mathbb{R}^4, \omega_0)$ với $J^2 = -1$ mà đối với nó một mặt phẳng Lagrange nào đó là một đường thẳng phức.
+Cho $\omega$ thuần hóa $J$ trên một không gian vectơ, và cho $L$ là một không gian con Lagrange. Chứng tỏ rằng $L \cap JL = 0$, nên $L$ không chứa đường thẳng phức nào. Hãy đưa ra một $J$ trên $(\mathbb{R}^4, \omega_0)$ với $J^2 = -1$ sao cho một mặt phẳng Lagrange nào đó là một đường thẳng phức.
 :::
 
 ::: exercise exr:jhol-coordinates {level=2}
@@ -70,7 +70,7 @@ Cho $T = \mathbb{R}^{2n}/L\mathbb{Z}^{2n}$ với dạng $\omega_T$ mà $\omega_0
 :::
 
 ::: exercise exr:jhol-critical {level=3}
-Cho $\Sigma$ là một mặt Riemann liên thông, và cho $u \colon \Sigma \to \mathbb{C}^n$ là một đường cong $J_0$-chỉnh hình khác hằng. Chứng tỏ rằng các điểm có $du = 0$ là cô lập. Cũng chứng tỏ rằng $u$ là đơn ánh ở gần một điểm $p$ có $du_p \ne 0$, và cho một $u$ đơn ánh có $du = 0$ tại một điểm.
+Cho $\Sigma$ là một mặt Riemann liên thông, và cho $u \colon \Sigma \to \mathbb{C}^n$ là một đường cong $J_0$-chỉnh hình khác hằng. Chứng tỏ rằng các điểm có $du = 0$ là cô lập. Cũng chứng tỏ rằng $u$ là đơn ánh ở gần một điểm $p$ có $du_p \ne 0$, và đưa ra một ví dụ $u$ đơn ánh có $du = 0$ tại một điểm.
 :::
 
 ::: exercise exr:jhol-soap {level=3}

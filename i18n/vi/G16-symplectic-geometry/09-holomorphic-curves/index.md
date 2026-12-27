@@ -28,7 +28,7 @@ Sau chương này bạn có thể:
 - tính một số Chern thứ nhất trên một mặt cầu, và một tensor Nijenhuis;
 - quyết định một ánh xạ có phải là một đường cong chỉnh hình hay không, và tính năng lượng của nó từ lớp của nó;
 - chứng minh rằng một đường cong chỉnh hình có diện tích nhỏ nhất, và chặn dưới diện tích của nó trong một hình cầu;
-- tìm bong bóng trong một họ mặt cầu, và nói khi nào không bong bóng nào có thể hình thành.
+- tìm bong bóng trong một họ mặt cầu, và nói khi nào không thể có bong bóng hình thành.
 
 ## Kiến thức cần có
 

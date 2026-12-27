@@ -11,7 +11,7 @@ reviewed_by: ""
 ## Định nghĩa
 
 ::: definition def:jhol-almost-complex (Cấu trúc hầu phức) {lean="none: Mathlib has no almost complex structures on manifolds"}
-Một **cấu trúc hầu phức** trên một đa tạp $M$ là một trường trơn $J$ các ánh xạ tuyến tính $J_x \colon T_xM \to T_xM$ với $J_x^2 = -1$ với mỗi $x \in M$. Cặp $(M, J)$ là một *đa tạp hầu phức*.
+Một **cấu trúc hầu phức** trên một đa tạp $M$ là một trường trơn $J$ gồm các ánh xạ tuyến tính $J_x \colon T_xM \to T_xM$ sao cho $J_x^2 = -1$ với mỗi $x \in M$. Cặp $(M, J)$ là một *đa tạp hầu phức*.
 
 Cho $\omega$ là một dạng symplectic trên $M$. Cấu trúc $J$ *bị thuần hóa bởi* $\omega$ nếu mỗi $J_x$ bị thuần hóa bởi $\omega_x$, và nó *tương thích với* $\omega$ nếu mỗi $J_x$ tương thích với $\omega_x$ (@def:slin-compatible).
 :::
@@ -35,7 +35,7 @@ Cho $(M, \omega)$ là một đa tạp symplectic.
 :::
 
 ::: proof
-*Phần 1.* Cho $g$ là một mêtric Riemann trên $M$. Tại mỗi điểm $x$, @prop:slin-polar-structure cho một cấu trúc tương thích $J_x = \Phi(g)_x$ trên $(T_xM, \omega_x)$. Ta khẳng định rằng $\Phi(g)$ trơn. Ở gần mỗi điểm $x_0$ có các trường vectơ trơn tạo thành một cơ sở symplectic tại mỗi điểm. Để thấy điều này, lấy các trường $X_1, \dots, X_{2n}$ có hệ số hằng trong một bản đồ và là một cơ sở symplectic tại $x_0$, theo thứ tự $e_1, f_1, e_2, \dots$. Đặt $e_1 = X_1$ và $f_1 = X_2/\omega(X_1, X_2)$ ở gần $x_0$. Thay mỗi $X$ khác bằng $X - \omega(X, f_1)e_1 + \omega(X, e_1)f_1$; điều này không làm thay đổi nó tại $x_0$. Sau đó tiếp tục theo cùng cách với các trường còn lại. Trong cơ sở này, $\omega$ là $\omega_0$ tại mỗi điểm, và $g$ là một hàm trơn của điểm với giá trị trong các tích trong trên $\mathbb{R}^{2n}$. Ma trận của $J_x$ là giá trị của một hàm trơn cố định tại $g_x$, theo chứng minh của chính mệnh đề đó. Vậy nó trơn theo $x$. Vì $M$ có một mêtric Riemann (@thm:tlie-metric-exists), $\mathcal{J}(M, \omega)$ khác rỗng.
+*Phần 1.* Cho $g$ là một mêtric Riemann trên $M$. Tại mỗi điểm $x$, @prop:slin-polar-structure cho một cấu trúc tương thích $J_x = \Phi(g)_x$ trên $(T_xM, \omega_x)$. Ta khẳng định rằng $\Phi(g)$ trơn. Ở gần mỗi điểm $x_0$ có các trường vectơ trơn tạo thành một cơ sở symplectic tại mỗi điểm. Để thấy điều này, lấy các trường $X_1, \dots, X_{2n}$ có hệ số hằng trong một bản đồ và là một cơ sở symplectic tại $x_0$, theo thứ tự $e_1, f_1, e_2, \dots$. Đặt $e_1 = X_1$ và $f_1 = X_2/\omega(X_1, X_2)$ ở gần $x_0$. Thay mỗi $X$ khác bằng $X - \omega(X, f_1)e_1 + \omega(X, e_1)f_1$; điều này không làm thay đổi nó tại $x_0$. Sau đó tiếp tục theo cùng cách với các trường còn lại. Trong cơ sở này, $\omega$ là $\omega_0$ tại mỗi điểm, và $g$ là một hàm trơn của điểm với giá trị trong các tích trong trên $\mathbb{R}^{2n}$. Ma trận của $J_x$ là giá trị của một hàm trơn cố định tại $g_x$, theo chính mệnh đề đó. Vậy nó trơn theo $x$. Vì $M$ có một mêtric Riemann (@thm:tlie-metric-exists), $\mathcal{J}(M, \omega)$ khác rỗng.
 
 Theo quy tắc dây chuyền, $\Phi$ liên tục trong tôpô $C^\infty$, và $J \mapsto g_J$ cũng vậy. Mệnh đề cũng nói rằng $\Phi(g_J) = J$. Cố định một mêtric $g_1$. Với các mêtric $g$ và $g_1$ và $0 \le t \le 1$, $(1 - t)g + tg_1$ là một mêtric. Vậy
 $$ H(t, J) = \Phi\big( (1 - t)\,g_J + t\,g_1 \big) $$ {#eq:jhol-retraction}
@@ -101,7 +101,7 @@ $$ \partial_{v_1} = -\zeta^2\,\partial_{w_1} , \qquad \partial_{v_k} = \zeta\,\p
 Định thức là $-\zeta^2\zeta^{n - 1} = -\zeta^{n + 1}$, nên một đường thẳng trong $\mathbb{C}P^n$ có $c_1 = n + 1$.
 :::
 
-Giá trị thứ nhất cũng đúng với $u(\zeta) = (\zeta, c)$ trong $S^2 \times T^{2n - 2}$, vì hình xuyến chỉ thêm vào các khung hằng: ở đó $c_1(u) = 2$.
+Giá trị thứ nhất cũng đúng với $u(\zeta) = (\zeta, c)$ trong $S^2 \times T^{2n - 2}$, vì xuyến thêm vào các khung hằng: ở đó $c_1(u) = 2$.
 
 ::: check chk:jhol-compatible
 1. Cho $J$ tương thích với $\omega$. Cấu trúc $-J$ tương thích với dạng nào?

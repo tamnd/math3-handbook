@@ -34,14 +34,14 @@ Cho $f$ là một hàm chỉnh hình trên đĩa $|\zeta| < R$.
 :::
 
 ::: proof
-*Phần 1.* Với một hàm chỉnh hình $h$, dạng $h \, d\zeta$ là đóng, vì $d(h \, d\zeta) = (h_t \, dt \wedge ds) + ih_s \, ds \wedge dt = (ih_s - h_t) \, ds \wedge dt = 0$. Cho $|\zeta_0| < \rho < R$. Ta áp dụng định lý Stokes cho $h(\zeta) = f(\zeta)/(\zeta - \zeta_0)$ trên đĩa $|\zeta| \le \rho$ bỏ đi một đĩa nhỏ bán kính $\delta$ quanh $\zeta_0$. Tích phân trên đường tròn nhỏ là $\int_0^{2\pi} if(\zeta_0 + \delta e^{i\theta}) \, d\theta$. Nó dần tới $2\pi if(\zeta_0)$ khi $\delta \to 0$. Vậy
+*Phần 1.* Với một hàm chỉnh hình $h$, dạng $h \, d\zeta$ là đóng, vì $d(h \, d\zeta) = (h_t \, dt \wedge ds) + ih_s \, ds \wedge dt = (ih_s - h_t) \, ds \wedge dt = 0$. Cho $|\zeta_0| < \rho < R$. Ta áp dụng định lý Stokes cho $h(\zeta) = f(\zeta)/(\zeta - \zeta_0)$ trên đĩa $|\zeta| \le \rho$ bỏ đi một đĩa nhỏ bán kính $\delta$ quanh $\zeta_0$. Tích phân trên đường tròn nhỏ là $\int_0^{2\pi} if(\zeta_0 + \delta e^{i\theta}) \, d\theta$. Nó tiến tới $2\pi if(\zeta_0)$ khi $\delta \to 0$. Vậy
 $$ f(\zeta_0) = \frac{1}{2\pi i}\int_{|\zeta| = \rho} \frac{f(\zeta)}{\zeta - \zeta_0} \, d\zeta , \qquad \frac{1}{\zeta - \zeta_0} = \sum_{m \ge 0} \frac{\zeta_0^m}{\zeta^{m + 1}} . $$ {#eq:jhol-cauchy}
 Chuỗi hình học hội tụ đều trên đường tròn, và ta được phép lấy tích phân từng số hạng. Các hệ số $c_m$ là các đạo hàm của $f$ tại $0$ chia cho $m!$, nên chúng không phụ thuộc vào $\rho$.
 
 *Phần 2.* Vì $f$ không là hằng, có một $c_m$ với $m \ge 1$ khác $0$. Cho $k$ là số $m$ nhỏ nhất như vậy. Khi đó $f - f(0) = \zeta^kh$ với một chuỗi lũy thừa $h$ và $h(0) = c_k \ne 0$. Ánh xạ $w \mapsto w^k$ có đạo hàm $kw^{k - 1} \ne 0$ tại một căn bậc $k$ của $c_k$. Theo định lý hàm ngược (@thm:tgt-inverse-function), nó có một ánh xạ ngược trơn ở gần $c_k$, và ánh xạ ngược là chỉnh hình, vì đạo hàm của nó là nghịch đảo của một phép nhân phức. Vậy $h = h_1^k$ ở gần $0$, và $\varphi = \zeta h_1$.
 :::
 
-Hai hệ quả là quan trọng. Cho $f$ là một hàm chỉnh hình không hằng trên một $\Sigma$ liên thông. Tập các điểm mà ở gần chúng $f$ là hằng là mở, và theo phần 2 nó đóng. Vậy nó rỗng, và $f$ có dạng của phần 2 ở gần mỗi điểm. Do đó các điểm nơi $f$ nhận một giá trị cho trước là cô lập, và $f$ là một ánh xạ mở, vì $w \mapsto w^k$ là một ánh xạ mở.
+Có hai hệ quả quan trọng. Cho $f$ là một hàm chỉnh hình khác hằng trên một $\Sigma$ liên thông. Tập các điểm có một lân cận mà trên đó $f$ là hằng là một tập mở, và theo phần 2 nó đóng. Vậy nó rỗng, và $f$ có dạng của phần 2 ở gần mỗi điểm. Do đó các điểm nơi $f$ nhận một giá trị cho trước là cô lập, và $f$ là một ánh xạ mở, vì $w \mapsto w^k$ là một ánh xạ mở.
 
 ## Năng lượng
 
@@ -54,11 +54,11 @@ Với mỗi 2-dạng đóng $\theta$ trên $M$ và một mặt đóng $\Sigma$, 
 ::: proposition prop:jhol-energy (Năng lượng và diện tích symplectic) {lean="none: Mathlib has no symplectic manifolds and no integration of forms on them"}
 Cho $J$ tương thích với $\omega$, cho $\Sigma$ là một mặt Riemann compact, có biên hoặc không có biên, và cho $u \colon \Sigma \to M$ là trơn. Khi đó
 $$ E(u) = \int_\Sigma u^*\omega + \frac12\int_\Sigma \big| u_s + Ju_t \big|^2 \, ds \, dt . $$ {#eq:jhol-energy-identity}
-Vậy $E(u) \ge \int_\Sigma u^*\omega$, với dấu bằng đúng khi $u$ là $J$-chỉnh hình. Năng lượng của một đường cong $J$-chỉnh hình trên một $\Sigma$ đóng là $\omega([u])$ và chỉ phụ thuộc vào lớp của nó.
+Vậy $E(u) \ge \int_\Sigma u^*\omega$, với dấu bằng khi và chỉ khi $u$ là $J$-chỉnh hình. Năng lượng của một đường cong $J$-chỉnh hình trên một $\Sigma$ đóng là $\omega([u])$ và chỉ phụ thuộc vào lớp của nó.
 :::
 
 ::: proof
-Vì $J$ giữ nguyên các độ dài, $|u_s + Ju_t|^2 = |u_s|^2 + |u_t|^2 + 2g_J(u_s, Ju_t)$. Số hạng cuối là $2\omega(u_s, J^2u_t) = -2\omega(u_s, u_t)$. Vậy $\frac12(|u_s|^2 + |u_t|^2) = \omega(u_s, u_t) + \frac12|u_s + Ju_t|^2$ tại mỗi điểm, và ta lấy tích phân. Tích phân thứ hai bằng $0$ đúng khi $u_s = -Ju_t$ ở mọi nơi, và đây là @eq:jhol-curve.
+Vì $J$ giữ nguyên các độ dài, $|u_s + Ju_t|^2 = |u_s|^2 + |u_t|^2 + 2g_J(u_s, Ju_t)$. Số hạng cuối là $2\omega(u_s, J^2u_t) = -2\omega(u_s, u_t)$. Vậy $\frac12(|u_s|^2 + |u_t|^2) = \omega(u_s, u_t) + \frac12|u_s + Ju_t|^2$ tại mỗi điểm, và ta lấy tích phân. Tích phân thứ hai bằng $0$ khi và chỉ khi $u_s = -Ju_t$ ở mọi nơi, và đây là @eq:jhol-curve.
 :::
 
 Trong số mọi ánh xạ của một mặt Riemann đóng thuộc cùng một lớp, các ánh xạ chỉnh hình có năng lượng nhỏ nhất. Tất cả chúng có cùng năng lượng, với mỗi $J$ tương thích. Cận này của năng lượng là lý do cho sự thành công của lý thuyết: diện tích của cả một họ đường cong được biết trước khi ta tìm ra bất kỳ đường cong nào trong họ.
@@ -108,5 +108,5 @@ func Energy(u Curve, a, b float64) float64 {
 ::: check chk:jhol-equation
 1. Với những số $a$ và $b$ nào thì $u(\zeta) = a\zeta + b\bar\zeta$ là một đường cong $J_0$-chỉnh hình trong $\mathbb{C}$? Tính $E(u)$ và $\int u^*\omega_0$ trên đĩa đơn vị.
 2. Cho $u$ là một đường cong $J$-chỉnh hình đóng với một $J$ tương thích. Năng lượng của $u \circ \varphi$ là bao nhiêu với một ánh xạ chỉnh hình $\varphi$ có bậc $d$ giữa các mặt Riemann đóng liên thông?
-3. Có một $J$-mặt cầu không hằng nào trong phân thớ đối tiếp xúc $T^*Q$ với một cấu trúc $J$ bị $\omega$ thuần hóa không?
+3. Có một $J$-mặt cầu khác hằng nào trong phân thớ đối tiếp xúc $T^*Q$ với một cấu trúc $J$ bị $\omega$ thuần hóa không?
 :::

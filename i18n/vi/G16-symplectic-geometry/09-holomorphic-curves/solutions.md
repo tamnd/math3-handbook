@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G16-symplectic-geometry/09-holomorphic-curves/solutions.md
-source_hash: "462d201f"
+source_hash: "2753856e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:jhol-opening
 1. Diện tích là $\int_{|z| < R} (1 + k^2|z|^{2k - 2}) \, ds \, dt = \pi R^2 + k\pi R^{2k}$.
-2. Các độ dài giống như với $z^2$, và $u_s$, $u_t$ lại trực giao với cùng độ dài. Vậy diện tích là $3\pi$. Hình chiếu trong mặt phẳng của $w$ bây giờ có định hướng ngược lại, nên $\int_{S'} \omega_0 = \pi - 2\pi = -\pi$. Các mặt phẳng tiếp xúc của $S'$ không phải là đường thẳng phức, trừ tại $z = 0$, nên diện tích và tích phân có thể khác nhau. Đường cong biên là $(e^{i\theta}, e^{-2i\theta})$ chứ không phải đường cong biên của $S$.
+2. Các độ dài giống như với $z^2$, và $u_s$, $u_t$ lại trực giao với cùng độ dài. Vậy diện tích là $3\pi$. Hình chiếu trên mặt phẳng của $w$ bây giờ có định hướng ngược lại, nên $\int_{S'} \omega_0 = \pi - 2\pi = -\pi$. Các mặt phẳng tiếp xúc của $S'$ không phải là đường thẳng phức, trừ tại $z = 0$, nên diện tích và tích phân có thể khác nhau. Đường cong biên là $(e^{i\theta}, e^{-2i\theta})$ chứ không phải đường cong biên của $S$.
 3. Không. Nó là diện tích trên đĩa $|z| < 1$, nơi $|(z, z^2)|$ đến gần $\sqrt2$. Phần nằm trong hình cầu đơn vị được cho bởi $|z|^2 + |z|^4 < 1$, tức là $|z|^2 < \tau = \frac12(\sqrt5 - 1)$. Diện tích của nó là $\pi(\tau + 2\tau^2) = \pi(2 - \tau)$, khoảng $1.3820\,\pi$.
 :::
 
@@ -28,7 +28,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:jhol-equation
-1. Ta có $u_s = a + b$ và $u_t = i(a - b)$. Vậy $u_t = iu_s$ đúng khi $b = 0$. Năng lượng là $\frac12\pi(|a + b|^2 + |a - b|^2) = \pi(|a|^2 + |b|^2)$. Tích phân là $\pi$ nhân với định thức của $u$ xem như một ánh xạ tuyến tính thực, tức là $\pi(|a|^2 - |b|^2)$. Hiệu là $2\pi|b|^2$.
+1. Ta có $u_s = a + b$ và $u_t = i(a - b)$. Vậy $u_t = iu_s$ khi và chỉ khi $b = 0$. Năng lượng là $\frac12\pi(|a + b|^2 + |a - b|^2) = \pi(|a|^2 + |b|^2)$. Tích phân là $\pi$ nhân với định thức của $u$ xem như một ánh xạ tuyến tính thực, tức là $\pi(|a|^2 - |b|^2)$. Hiệu là $2\pi|b|^2$.
 2. Theo @prop:jhol-energy, nó là $\int (u \circ \varphi)^*\omega = \int \varphi^*(u^*\omega) = d\,E(u)$.
 3. Không. Dạng $\omega = d\lambda$, sai khác dấu, là khớp, nên @cor:jhol-constant áp dụng được.
 :::
@@ -41,14 +41,14 @@ reviewed_by: ""
 
 ::: answer chk:jhol-spheres
 1. Điểm đó là $[0 : 1 : 1]$. Ba điểm nằm trên một đường thẳng chung chỉ khi các vectơ của chúng trong $\mathbb{C}^3$ phụ thuộc. Vậy nói chung không có đường thẳng nào.
-2. Như trong chứng minh, phần trong hình xuyến là hằng và $\varphi$ là chỉnh hình bậc $2$. Vậy các mặt cầu là $(\varphi(\zeta), c)$, trong đó $\varphi$ là một ánh xạ chỉnh hình bậc $2$. Ví dụ, $\varphi$ có thể là thương của hai đa thức bậc hai không có không điểm chung.
+2. Như trong chứng minh, phần trong xuyến là hằng và $\varphi$ là chỉnh hình bậc $2$. Vậy các mặt cầu là $(\varphi(\zeta), c)$, trong đó $\varphi$ là một ánh xạ chỉnh hình bậc $2$. Ví dụ, $\varphi$ có thể là thương của hai đa thức bậc hai không có không điểm chung.
 3. Có. Ta chỉ cần $v$ là $J_N$-chỉnh hình với $\int v^*\omega_N = 0$, và điều này làm cho $v$ là hằng. Tính liên thông của $N$ làm cho lớp $A$ không phụ thuộc vào $c$.
 :::
 
 ::: answer chk:jhol-bubbling
 1. Trong giới hạn, năng lượng là $\pi + \pi\tau/(1 + \tau)$. Nó là $\frac32\pi$ với $\tau = 1$.
 2. Ta có $u_\varepsilon(\sqrt\varepsilon\,\eta) = [\varepsilon\eta^2 : \varepsilon : \sqrt\varepsilon\,\eta] = [\sqrt\varepsilon\,\eta : \sqrt\varepsilon/\eta : 1]$. Trên các tập con compact của $\mathbb{C} \setminus \{0\}$, nó hội tụ tới hằng số $o = [0 : 0 : 1]$. Đây là cổ.
-3. Không. Một mặt cầu trong $\mathbb{C}P^2$ có diện tích $m\pi$ với $m$ nguyên, nên mỗi mặt cầu chỉnh hình khác hằng có năng lượng ít nhất là $\pi$. Tổng các năng lượng là $2\pi$, nên nhiều nhất hai mặt cầu khác hằng.
+3. Không. Một mặt cầu trong $\mathbb{C}P^2$ có diện tích symplectic $m\pi$ với $m$ nguyên, nên mỗi mặt cầu chỉnh hình khác hằng có năng lượng ít nhất là $\pi$. Tổng các năng lượng là $2\pi$, nên nhiều nhất hai mặt cầu khác hằng.
 :::
 
 ::: answer chk:jhol-moduli
@@ -72,7 +72,7 @@ Cho $f$ là một tọa độ của $u$. Nếu $f$ khác hằng, thì theo các 
 :::
 
 ::: solution exr:jhol-line-ball
-Cho $p$ là điểm của $L$ gần $0$ nhất. Các điểm của $L$ trong hình cầu cách $p$ một khoảng nhỏ hơn $\sqrt{r^2 - \delta^2}$. Vậy $L \cap B^{2n}(r)$ là một đĩa tròn có diện tích $\pi(r^2 - \delta^2)$, và vì $L$ là một đường thẳng phức nên đây cũng là tích phân của $\omega_0$. Cận $\pi r^2$ chỉ đúng với $\delta = 0$. Với $\delta > 0$, tâm không nằm trên đường cong, mà định lý đòi hỏi điều này. Với $p$ làm tâm, định lý cho đúng diện tích chính xác, vì hình cầu bán kính $\sqrt{r^2 - \delta^2}$ quanh $p$ nằm trong $B^{2n}(r)$: nếu $|x - p| < \sqrt{r^2 - \delta^2}$ và $x \in L$, thì $|x|^2 = \delta^2 + |x - p|^2 < r^2$.
+Cho $p$ là điểm của $L$ gần $0$ nhất. Các điểm của $L$ trong hình cầu cách $p$ một khoảng nhỏ hơn $\sqrt{r^2 - \delta^2}$. Vậy $L \cap B^{2n}(r)$ là một đĩa tròn có diện tích $\pi(r^2 - \delta^2)$, và vì $L$ là một đường thẳng phức nên đây cũng là tích phân của $\omega_0$. Cận $\pi r^2$ chỉ đúng với $\delta = 0$. Với $\delta > 0$, tâm không nằm trên đường cong, mà định lý đòi hỏi điều này. Với $p$ làm tâm, định lý cho đúng diện tích này, vì hình cầu bán kính $\sqrt{r^2 - \delta^2}$ quanh $p$ nằm trong $B^{2n}(r)$: nếu $|x - p| < \sqrt{r^2 - \delta^2}$ và $x \in L$, thì $|x|^2 = \delta^2 + |x - p|^2 < r^2$.
 :::
 
 ::: solution exr:jhol-surface
@@ -81,7 +81,7 @@ Cho $p$ là điểm của $L$ gần $0$ nhất. Các điểm của $L$ trong hì
 :::
 
 ::: solution exr:jhol-s6
-1. Trong một bộ ba $(k, k + 1, k + 3)$, các hiệu $b - a$, $c - b$ và $a - c$ là $1$, $2$ và $4$ theo modulo $7$. Vậy với $j - i \in \{1, 2, 4\}$, đúng một bộ ba cho $e_i \times e_j$. Với $j - i \in \{3, 5, 6\}$ ta có $i - j \in \{4, 2, 1\}$, và tính phản đối xứng cho tích này. Số $\langle e_i \times e_j, e_k\rangle$ là $1$ nếu $(i, j, k)$ là một bộ ba sai khác một phép đổi vòng quanh, nó là $-1$ nếu $(j, i, k)$ là một bộ ba như vậy, và nó là $0$ trong các trường hợp khác. Vậy nó đổi dấu khi hai chỉ số đổi chỗ cho nhau, và do tính tuyến tính điều này đúng với mọi vectơ.
+1. Trong một bộ ba $(k, k + 1, k + 3)$, các hiệu $b - a$, $c - b$ và $a - c$ là $1$, $2$ và $4$ theo modulo $7$. Vậy với $j - i \in \{1, 2, 4\}$, đúng một bộ ba cho $e_i \times e_j$. Với $j - i \in \{3, 5, 6\}$ ta có $i - j \in \{4, 2, 1\}$, và tính phản đối xứng cho tích này. Số $\langle e_i \times e_j, e_k\rangle$ là $1$ nếu $(i, j, k)$ là một bộ ba sai khác một hoán vị vòng quanh, nó là $-1$ nếu $(j, i, k)$ là một bộ ba như vậy, và nó là $0$ trong các trường hợp khác. Vậy nó đổi dấu khi hai chỉ số đổi chỗ cho nhau, và do tính tuyến tính điều này đúng với mọi vectơ.
 2. Cả hai vế là bậc hai theo $x$, nên chỉ cần chứng tỏ với các vectơ cơ sở $x$, $x'$, $y$ rằng
 $$ x \times (x' \times y) + x' \times (x \times y) = \langle x, y\rangle x' + \langle x', y\rangle x - 2\langle x, x'\rangle y . $$
 
@@ -89,7 +89,7 @@ Cho $x = x' = e_i$. Với $y = e_i$, cả hai vế là $0$. Với $y = e_j$ và 
 
 Cho $x = e_i$ và $x' = e_j$ với $i \ne j$. Với $y = e_i$, vế trái là $e_i \times (e_j \times e_i) = -e_i \times (e_i \times e_j) = e_j$, và vế phải cũng vậy. Trường hợp $y = e_j$ cũng thế. Nếu $y = \pm e_i \times e_j$, thì cả hai tích ở vế trái là $0$, vì $e_j \times y$ là một bội của $e_i$ và $e_i \times y$ là một bội của $e_j$. Vế phải cũng là $0$.
 
-Còn lại bốn vectơ cơ sở $y$ khác, với chúng vế phải là $0$. Quy tắc không thay đổi nếu ta cộng $1$ vào mọi chỉ số. Nó cũng không thay đổi nếu ta nhân đôi chúng: $(2k, 2k + 2, 2k + 6)$ là một phép đổi vòng quanh của $(m, m + 1, m + 3)$ với $m = 2k - 1$. Hai phép toán này đưa mỗi cặp có $j - i \in \{1, 2, 4\}$ về $(1, 2)$, và khẳng định đối xứng theo $i$ và $j$. Vậy cho $i = 1$, $j = 2$. Khi đó $e_1 \times e_2 = e_4$ và $y \in \{e_3, e_5, e_6, e_7\}$.
+Còn lại bốn vectơ cơ sở $y$ khác, với chúng vế phải là $0$. Quy tắc không thay đổi nếu ta cộng $1$ vào mọi chỉ số. Nó cũng không thay đổi nếu ta nhân đôi chúng: $(2k, 2k + 2, 2k + 6)$ là một hoán vị vòng quanh của $(m, m + 1, m + 3)$ với $m = 2k - 1$. Hai phép toán này đưa mỗi cặp có $j - i \in \{1, 2, 4\}$ về $(1, 2)$, và khẳng định đối xứng theo $i$ và $j$. Vậy cho $i = 1$, $j = 2$. Khi đó $e_1 \times e_2 = e_4$ và $y \in \{e_3, e_5, e_6, e_7\}$.
 
 | $y$ | $e_2 \times y$ | $e_1 \times (e_2 \times y)$ | $e_1 \times y$ | $e_2 \times (e_1 \times y)$ |
 |---|---|---|---|---|
@@ -104,7 +104,7 @@ Cột thứ ba và cột thứ năm triệt tiêu nhau trong mỗi hàng.
 :::
 
 ::: solution exr:jhol-product
-Ta có $du = (du_1, du_2)$, nên $du \circ j = J \circ du$ nói rằng $du_k \circ j = J_k \circ du_k$ với $k = 1, 2$. Đối với tensor, cho $a = (a_1, a_2)$ và $b = (b_1, b_2)$ là các vectơ tiếp xúc tại một điểm. Mở rộng $a_k$ và $b_k$ thành các trường $X_k$ và $Y_k$ trên $M_k$, và dùng $X = (X_1, X_2)$ và $Y = (Y_1, Y_2)$ trên đa tạp tích. Móc của các trường như vậy là $([X_1, Y_1], [X_2, Y_2])$, vì các trường của một nhân tử không phụ thuộc vào nhân tử kia. Vậy $N_J(a, b) = (N_{J_1}(a_1, b_1), N_{J_2}(a_2, b_2))$. Biểu thức này là $0$ với mọi $a$ và $b$ đúng khi cả hai tensor là $0$.
+Ta có $du = (du_1, du_2)$, nên $du \circ j = J \circ du$ nói rằng $du_k \circ j = J_k \circ du_k$ với $k = 1, 2$. Đối với tensor, cho $a = (a_1, a_2)$ và $b = (b_1, b_2)$ là các vectơ tiếp xúc tại một điểm. Mở rộng $a_k$ và $b_k$ thành các trường $X_k$ và $Y_k$ trên $M_k$, và dùng $X = (X_1, X_2)$ và $Y = (Y_1, Y_2)$ trên đa tạp tích. Móc của các trường như vậy là $([X_1, Y_1], [X_2, Y_2])$, vì các trường của một nhân tử không phụ thuộc vào nhân tử kia. Vậy $N_J(a, b) = (N_{J_1}(a_1, b_1), N_{J_2}(a_2, b_2))$. Biểu thức này là $0$ với mọi $a$ và $b$ khi và chỉ khi cả hai tensor là $0$.
 :::
 
 ::: solution exr:jhol-tensor
@@ -135,7 +135,7 @@ Ta có $(J - J_0)J_0 = JJ_0 + 1 = -J(J - J_0)$ và $(J + J_0)J_0 = JJ_0 - 1 = J(
 :::
 
 ::: solution exr:jhol-torus
-Như trong @lem:jhol-least-area, mặt cầu $u$ nâng được thành một ánh xạ vào $\mathbb{R}^{2n}$, và $\omega_T$ trở thành dạng khớp $\omega_0$. Vậy $\int u^*\omega_T = 0$, và $u$ là hằng theo @cor:jhol-constant. Với $J_0$, lấy mặt Riemann $\Sigma = \mathbb{C}/(L\mathbb{Z} + iL\mathbb{Z})$ và $u(\zeta) = (\zeta, 0, \dots, 0)$. Nó xác định tốt, chỉnh hình và khác hằng. Năng lượng của nó là $L^2$.
+Như trong @lem:jhol-least-area, mặt cầu $u$ nâng được thành một ánh xạ vào $\mathbb{R}^{2n}$, và $\omega_T$ trở thành dạng khớp $\omega_0$. Vậy $\int u^*\omega_T = 0$, và $u$ là hằng theo @cor:jhol-constant. Với $J_0$, lấy mặt Riemann $\Sigma = \mathbb{C}/(L\mathbb{Z} + iL\mathbb{Z})$ và $u(\zeta) = (\zeta, 0, \dots, 0)$. Nó được xác định tốt, chỉnh hình và khác hằng. Năng lượng của nó là $L^2$.
 :::
 
 ::: solution exr:jhol-critical
@@ -145,7 +145,7 @@ Nếu $du_p \ne 0$, thì một tọa độ $f$ nào đó của $u$ có $f'(p) \n
 :::
 
 ::: solution exr:jhol-soap
-1. Cho $X$ có giá compact trong hình cầu, và cho $\psi_t$ là dòng của nó. Theo định lý Sard có một $s < r$ sao cho giá nằm trong $B(s)$ và $|x|$ có giá trị chính quy $s$ trên $S$. Khi đó $\Sigma = \{x \in S : |x| \le s\}$ là một mặt Riemann compact có biên, và phép bao hàm $u$ của nó là chỉnh hình. Ánh xạ $\psi_t \circ u$ trùng với $u$ ở gần $\partial\Sigma$, nên nó là một đối thủ. Theo @thm:jhol-minimal, diện tích của nó có một cực tiểu tại $t = 0$, và đạo hàm của diện tích ở đó là $0$. Với một cơ sở trực chuẩn $e_1, e_2$ của $T_xS$, các vectơ $d\psi_te_i = e_i + tD_{e_i}X + O(t^2)$ dựng nên một hình bình hành có bình phương diện tích là $1 + 2t\operatorname{div}_SX + O(t^2)$. Vậy đạo hàm của diện tích là $\int_S \operatorname{div}_SX \, dA$.
+1. Cho $X$ có giá compact trong hình cầu, và cho $\psi_t$ là dòng của nó. Theo định lý Sard có một $s < r$ sao cho giá nằm trong $B(s)$ và $|x|$ có giá trị chính quy $s$ trên $S$. Khi đó $\Sigma = \{x \in S : |x| \le s\}$ là một mặt Riemann compact có biên, và phép bao hàm $u$ của nó là chỉnh hình. Ánh xạ $\psi_t \circ u$ trùng với $u$ ở gần $\partial\Sigma$, nên nó là một ánh xạ so sánh của $u$. Theo @thm:jhol-minimal, diện tích của nó có một cực tiểu tại $t = 0$, và đạo hàm của diện tích ở đó là $0$. Với một cơ sở trực chuẩn $e_1, e_2$ của $T_xS$, các vectơ $d\psi_te_i = e_i + tD_{e_i}X + O(t^2)$ dựng nên một hình bình hành có bình phương diện tích là $1 + 2t\operatorname{div}_SX + O(t^2)$. Vậy đạo hàm của diện tích là $\int_S \operatorname{div}_SX \, dA$.
 2. Cho $\varphi \colon [0, \infty) \to [0, 1]$ trơn, bằng $1$ ở gần $0$ và bằng $0$ trên $[1, \infty)$, với $\varphi' \le 0$. Với $s < r$, cho $I(s) = \int_S \varphi(|x|/s) \, dA$. Tích phân này hữu hạn, vì $S \cap \{|x| \le s\}$ là compact. Trường $X = \varphi(|x|/s)\,x$ là trơn với giá compact. Với $x^T$ là phần của $x$ tiếp xúc với $S$,
 $$ \operatorname{div}_SX = 2\varphi(|x|/s) + \varphi'(|x|/s)\,\frac{|x^T|^2}{s|x|} . $$
 Vì $S$ là cực tiểu, $|x^T| \le |x|$ và $\varphi' \le 0$,
@@ -160,7 +160,7 @@ Vậy $I(s)/s^2$ không giảm. Lấy một dãy các $\varphi$ như vậy tăng
 :::
 
 ::: solution exr:jhol-rational-curves
-1. Viết $F = (P_0, P_1, P_2)$. Ở gần một $\zeta_0$ hữu hạn, một $P_k(\zeta_0) \ne 0$ nào đó, và hai thương còn lại là chỉnh hình. Ở gần $\infty$, ta chia $F$ cho $\zeta^d$ và được các đa thức theo $\eta = 1/\zeta$ không đồng thời bằng $0$ tại $\eta = 0$. Vậy $u$ là chỉnh hình.
+1. Viết $F = (P_0, P_1, P_2)$. Ở gần một $\zeta_0$ hữu hạn, có một $k$ với $P_k(\zeta_0) \ne 0$, và hai thương còn lại là chỉnh hình. Ở gần $\infty$, ta chia $F$ cho $\zeta^d$ và được các đa thức theo $\eta = 1/\zeta$ không đồng thời bằng $0$ tại $\eta = 0$. Vậy $u$ là chỉnh hình.
 
 Cho $G$ là một bộ ba khác như trong bài tập. Ta nối $F$ và $G$ bằng $F_\lambda = (1 - \lambda)F + \lambda G$ với $\lambda \in \mathbb{C}$, và đọc các giá trị tại $\infty$ sau khi chia cho $\zeta^d$. Nếu $F(\zeta)$ và $G(\zeta)$ phụ thuộc với vô hạn $\zeta$, thì các đa thức $P_iR_j - P_jR_i$ là $0$, trong đó $G = (R_0, R_1, R_2)$. Khi đó $F$ và $G$ cho cùng một ánh xạ. Nếu không, $F_\lambda(\zeta) = 0$ chỉ có thể xảy ra với hữu hạn $\zeta$, và với mỗi giá trị đó chỉ với nhiều nhất một $\lambda$, vì $F(\zeta)$ và $G(\zeta)$ khác $0$. Vậy một đường từ $0$ đến $1$ trong $\mathbb{C}$ có thể tránh các $\lambda$ này, và hai ánh xạ đồng luân.
 

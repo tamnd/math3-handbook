@@ -1,7 +1,7 @@
 ---
 title: "Bong bóng"
 source: content/G16-symplectic-geometry/09-holomorphic-curves/07-jhol-bubbling.md
-source_hash: "878f150f"
+source_hash: "b0a0c88a"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ u_\varepsilon(\zeta) = [\zeta^2 : \varepsilon : \zeta] , \qquad u_\varepsilon
 Trong bản đồ afin $z = 1$, đây là $x = \zeta$, $y = \varepsilon/\zeta$. Khi $\varepsilon \to 0$, phương trình trở thành $xy = 0$, một cặp đường thẳng gặp nhau tại điểm $o = [0 : 0 : 1]$. @fig:jhol-conics cho thấy các điểm thực. Nhưng một mặt cầu không thể trở thành hai mặt cầu một cách liên tục. Vậy đường thẳng thứ hai đi đâu?
 
 ::: figure fig:jhol-conics {fig=g16-jhol-conics width=0.6}
-Các điểm thực của $xy = \varepsilon$ trong bản đồ $z = 1$, với $\varepsilon = 1$, $0.3$, $0.1$ và $0.01$. Hyperbol cuối cùng gần như không khác hai trục, trừ ở gần gốc tọa độ.
+Các điểm thực của $xy = \varepsilon$ trong bản đồ $z = 1$, với $\varepsilon = 1$, $0.3$, $0.1$ và $0.01$. Đường hypebol cuối cùng gần như không khác hai trục, trừ ở gần gốc tọa độ.
 :::
 
 ::: proposition prop:jhol-conics (Các đường cônic tách ra) {lean="none: Mathlib has no Fubini-Study form"}
@@ -37,13 +37,13 @@ Với $\tau = \varepsilon$, nó là $\pi$.
 *Phần 4.* Cho $F(\zeta) = (\zeta^2, \varepsilon, \zeta)$. Phép chiếu của $\mathbb{C}^3 \setminus \{0\}$ lên mặt cầu đơn vị chia cho độ dài. Theo phép tính của @ex:darb-fs-chart, $u_\varepsilon^*\omega_{\mathrm{FS}} = d(F^*\alpha/|F|^2)$ với $\alpha_z(v) = \frac12\langle iz, v\rangle$. Trên đường tròn $|\zeta| = \sqrt\tau$, đạo hàm của $F$ theo góc là $(2i\zeta^2, 0, i\zeta)$. Vậy $F^*\alpha = \frac12(2|\zeta|^4 + |\zeta|^2) \, d\theta = \frac12(2\tau^2 + \tau) \, d\theta$, và $|F|^2 = \tau^2 + \varepsilon^2 + \tau$. Định lý Stokes cho @eq:jhol-conic-energy. Với $\tau = \varepsilon$, tử số và mẫu số đều là $2\varepsilon^2 + \varepsilon$.
 :::
 
-Một nửa năng lượng nằm trong đĩa $|\zeta| < \sqrt\varepsilon$, dù $\varepsilon$ nhỏ đến đâu. Trong bản đồ $y = 1$, ánh xạ là $\zeta \mapsto (\zeta^2/\varepsilon, \zeta/\varepsilon)$, nên đạo hàm của nó tại $0$ có độ dài $1/\varepsilon$. Nó tăng ra vô hạn tại đó. Giới hạn $u_0$ trên $S^2 \setminus \{0\}$ không thấy đĩa này và chỉ có năng lượng $\pi$. Phần năng lượng $\pi$ còn thiếu thuộc về $v$. Ta chỉ thấy nó qua một thấu kính phóng to đĩa theo hệ số $1/\varepsilon$. Đây là **hiện tượng tạo bong bóng** (bubbling): năng lượng tập trung tại một điểm của miền xác định, và một thang đo mới cho thấy một mặt cầu khác ở đó, *bong bóng*. @fig:jhol-bubble cho thấy hai phần này.
+Một nửa năng lượng nằm trong đĩa $|\zeta| < \sqrt\varepsilon$, dù $\varepsilon$ nhỏ đến đâu. Trong bản đồ $y = 1$, ánh xạ là $\zeta \mapsto (\zeta^2/\varepsilon, \zeta/\varepsilon)$, nên đạo hàm của nó tại $0$ có độ dài $1/\varepsilon$. Nó bùng nổ tại đó. Giới hạn $u_0$ trên $S^2 \setminus \{0\}$ không thấy đĩa này và chỉ có năng lượng $\pi$. Phần năng lượng $\pi$ còn thiếu thuộc về $v$. Ta chỉ thấy nó qua một thấu kính phóng to đĩa theo hệ số $1/\varepsilon$. Đây là **hiện tượng tạo bong bóng** (bubbling): năng lượng tập trung tại một điểm của miền xác định, và một thang đo mới cho thấy một mặt cầu khác ở đó, *bong bóng*. @fig:jhol-bubble cho thấy hai phần này.
 
 ::: figure fig:jhol-bubble {fig=g16-jhol-bubble width=1.0}
 (a) Năng lượng trong đĩa $|\zeta| < e^x$, chia cho $\pi$, với bốn giá trị của $\varepsilon$. Mỗi đường cong có một bậc thang từ $0$ lên $1$ ở gần $e^x = \varepsilon$ và một bậc thang từ $1$ lên $2$ ở gần $e^x = 1$. (b) Mặt cầu với $\varepsilon$ nhỏ có một cổ mảnh (neck), và trong giới hạn nó tách thành hai mặt cầu chạm nhau tại điểm $o$.
 :::
 
-Công thức cho thấy hai giới hạn lần lượt từng giới hạn một. Với $\tau$ cố định và $\varepsilon \to 0$, năng lượng dần tới $\pi + \pi\tau/(1 + \tau)$. Số hạng thứ nhất là bong bóng, và số hạng thứ hai là năng lượng của $u_0$ trong đĩa.
+Công thức cho thấy hai giới hạn lần lượt từng giới hạn một. Với $\tau$ cố định và $\varepsilon \to 0$, năng lượng tiến tới $\pi + \pi\tau/(1 + \tau)$. Số hạng thứ nhất là bong bóng, và số hạng thứ hai là năng lượng của $u_0$ trong đĩa.
 
 ::: example ex:jhol-neck (Cổ)
 Cho $\varepsilon = 10^{-2}$. Bao nhiêu phần diện tích của $C_\varepsilon$ nằm trong hình cầu nhỏ $|x|^2 + |y|^2 < s^2$ của bản đồ $z = 1$ quanh $o$? Với $\tau = |\zeta|^2$, điều kiện là $\tau + \varepsilon^2/\tau < s^2$. Với $s^2 > 2\varepsilon$, đây là hình vành khăn giữa hai nghiệm $\tau_\pm = \frac12(s^2 \pm \sqrt{s^4 - 4\varepsilon^2})$. Tại các nghiệm, mẫu số của @eq:jhol-conic-energy là $\tau(1 + s^2)$, nên diện tích là
@@ -63,7 +63,7 @@ Cho $(M, \omega)$ là một đa tạp symplectic đóng. Cho $J_k \to J$ là cá
 3. Nếu $Z_i$ khác rỗng thì năng lượng tập trung tại một điểm của $Z_i$ là tổng các năng lượng của một số $v_j$ với $j \ne i$. Ít nhất một trong số đó không là hằng.
 :::
 
-Đây là **định lý compact Gromov cho đường cong chỉnh hình**. Năng lượng tập trung tại $\zeta \in Z_i$ là giới hạn, khi $\delta \to 0$, của các giới hạn của các năng lượng của $u_k \circ \varphi_k^i$ trong đĩa bán kính $\delta$ quanh $\zeta$, trong bản đồ $1/\zeta$ với $\zeta = \infty$. Định lý này là của Gromov [@gromov1985]. Chuyên khảo [@mcduffsalamon2004] trình bày chi tiết về các mặt cầu. Ta không chứng minh nó. Trong ví dụ, $m = 2$, các ánh xạ là $v_1 = u_0$ và $v_2 = v$, và $\varphi^2_\varepsilon(\eta) = \varepsilon\eta$. Các tập là $Z_1 = \{0\}$ và $Z_2 = \{\infty\}$, và $\pi$ tập trung tại mỗi điểm trong hai điểm đó.
+Đây là **định lý compact Gromov cho đường cong chỉnh hình**. Năng lượng tập trung tại $\zeta \in Z_i$ là giới hạn, khi $\delta \to 0$, của các giới hạn của các năng lượng của $u_k \circ \varphi_k^i$ trong đĩa bán kính $\delta$ quanh $\zeta$ (trong bản đồ $1/\zeta$ nếu $\zeta = \infty$). Định lý này là của Gromov [@gromov1985]. Chuyên khảo [@mcduffsalamon2004] trình bày chi tiết về các mặt cầu. Ta không chứng minh nó. Trong ví dụ, $m = 2$, các ánh xạ là $v_1 = u_0$ và $v_2 = v$, và $\varphi^2_\varepsilon(\eta) = \varepsilon\eta$. Các tập là $Z_1 = \{0\}$ và $Z_2 = \{\infty\}$, và $\pi$ tập trung tại mỗi điểm trong hai điểm đó.
 
 Các ánh xạ Möbius là cần thiết ngay cả khi không có bong bóng. Các mặt cầu $[k\zeta : 1]$ trong $\mathbb{C}P^1$ đều có cùng một ảnh, và chúng hội tụ tới một hằng bên ngoài $\zeta = 0$. Cách chọn $\varphi_k(\zeta) = \zeta/k$ sửa được điều này.
 
@@ -75,10 +75,10 @@ Các ánh xạ Möbius là cần thiết ngay cả khi không có bong bóng. C�
 Các năng lượng là $E(u_k) = \omega(A)$, nên định lý áp dụng được. Mỗi $v_i$ không là hằng có năng lượng $\omega([v_i]) > 0$, do đó ít nhất là $\omega(A)$. Tổng các năng lượng là $\omega(A)$. Vậy đúng một $v_i$ không là hằng, chẳng hạn $v_1$. Nếu $Z_1$ khác rỗng thì sẽ có một ánh xạ thứ hai không là hằng, theo phần 3. Vậy $Z_1$ rỗng, và $u_k \circ \varphi_k^1 \to v_1$ trên toàn bộ $S^2$. Với $k$ lớn, hai ánh xạ ở gần nhau và vì vậy đồng luân, nên $[v_1] = A$.
 :::
 
-Trong $\mathbb{C}P^n$, lớp của một đường thẳng có diện tích dương nhỏ nhất, vì $\mathbb{C}P^1$ là khung $2$ chiều của $\mathbb{C}P^n$ và lớp của nó sinh ra $H_2(\mathbb{C}P^n)$ (@prop:cell-cpn). Vậy mỗi mặt cầu có diện tích $m\pi$ với một số nguyên $m$. Do đó các đường thẳng không tạo bong bóng, còn các đường cônic thì có thể.
+Trong $\mathbb{C}P^n$, lớp của một đường thẳng có diện tích symplectic dương nhỏ nhất, vì $\mathbb{C}P^1$ là khung $2$ chiều của $\mathbb{C}P^n$ và lớp của nó sinh ra $H_2(\mathbb{C}P^n)$ (@prop:cell-cpn). Vậy mỗi mặt cầu có diện tích symplectic $m\pi$ với một số nguyên $m$. Do đó các đường thẳng không tạo bong bóng, còn các đường cônic thì có thể.
 
 ::: check chk:jhol-bubbling
 1. Với $\tau$ nào thì năng lượng trong @eq:jhol-conic-energy bằng $\frac32\pi$ trong giới hạn $\varepsilon \to 0$?
 2. Tìm giới hạn của $u_\varepsilon(\sqrt\varepsilon\,\eta)$ trên các tập con compact của $\mathbb{C} \setminus \{0\}$. Nó cho thấy phần nào của bức tranh?
-3. Có thể có ba mặt cầu không hằng xuất hiện trong giới hạn của một dãy đường cônic trong $\mathbb{C}P^2$ không?
+3. Có thể có ba mặt cầu khác hằng xuất hiện trong giới hạn của một dãy đường cônic trong $\mathbb{C}P^2$ không?
 :::

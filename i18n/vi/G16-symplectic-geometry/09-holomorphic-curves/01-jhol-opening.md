@@ -10,10 +10,10 @@ Cho $S$ là mặt $w = z^2$ trên đĩa $|z| \le 1$. Ta viết nó dưới dạn
 
 ## Ba phép tính
 
-**Thứ nhất.** Cho $z = s + it$. Các đạo hàm riêng của $u$ là $u_s = (1, 2z)$ và $u_t = (i, 2iz)$, nên $u_t = iu_s$. Các vectơ $v$ và $iv$ trực giao và có cùng độ dài. Vậy một hình vuông nhỏ của đĩa được biến thành một hình vuông nhỏ, có diện tích lớn hơn theo thừa số $|u_s|^2 = 1 + 4|z|^2$. Do đó
+**Thứ nhất.** Cho $z = s + it$. Các đạo hàm riêng của $u$ là $u_s = (1, 2z)$ và $u_t = (i, 2iz)$, nên $u_t = iu_s$. Các vectơ $v$ và $iv$ trực giao và có cùng độ dài. Vậy một hình vuông nhỏ của đĩa được biến thành một hình vuông nhỏ, có diện tích gấp $|u_s|^2 = 1 + 4|z|^2$ lần. Do đó
 $$ \operatorname{area}(S) = \int_{|z| < 1} (1 + 4|z|^2) \, ds \, dt = \pi + 2\pi = 3\pi . $$ {#eq:jhol-parabola-area}
 
-**Thứ hai.** Lấy tích phân dạng $\omega_0 = dq_1 \wedge dp_1 + dq_2 \wedge dp_2$ trên $S$. Số hạng thứ nhất cho diện tích của hình chiếu của $S$ trên mặt phẳng của $z$, bằng $\pi$. Số hạng thứ hai cho diện tích của hình chiếu trên mặt phẳng của $w$. Hình chiếu này là đĩa đơn vị, và $z \mapsto z^2$ phủ nó hai lần, nên số hạng này là $2\pi$. Tổng lại là $3\pi$, và không độ dài nào đã được đo.
+**Thứ hai.** Lấy tích phân dạng $\omega_0 = dq_1 \wedge dp_1 + dq_2 \wedge dp_2$ trên $S$. Số hạng thứ nhất cho diện tích của hình chiếu của $S$ trên mặt phẳng của $z$, bằng $\pi$. Số hạng thứ hai cho diện tích của hình chiếu trên mặt phẳng của $w$. Hình chiếu này là đĩa đơn vị, và $z \mapsto z^2$ phủ nó hai lần, nên số hạng này là $2\pi$. Tổng lại là $3\pi$, và ta không đo độ dài nào.
 
 Đây không phải là ngẫu nhiên. Ta có $\omega_0(u_s, u_t) = \omega_0(u_s, iu_s) = |u_s|^2$, và đây là thừa số của phép tính thứ nhất.
 

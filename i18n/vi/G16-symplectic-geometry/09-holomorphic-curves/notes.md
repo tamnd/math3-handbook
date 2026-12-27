@@ -12,8 +12,8 @@ Bài báo năm 1936 của Wirtinger nghiên cứu diện tích của các mặt 
 
 ## Đi tiếp từ đây
 
-Chương 10 dùng @thm:jhol-spheres-exist và @thm:jhol-monotonicity cho phép nhúng các hình cầu. Cuốn sách về hình học phức xét các đa tạp Kähler. Cuốn sách về các mặt cực tiểu đi tiếp với diện tích nhỏ nhất và tính đơn điệu. Trong cuốn sách về lý thuyết độ đo hình học, một dạng đóng vai trò của $\omega$ trong @thm:jhol-minimal được gọi là một dạng định cỡ (calibration). Cuốn sách về lý thuyết Floer nghiên cứu các đường cong chỉnh hình với những điều kiện khác ở biên và ở vô cực.
+Chương 10 dùng @thm:jhol-spheres-exist và @thm:jhol-monotonicity để nghiên cứu phép nhúng các hình cầu. Cuốn sách về hình học phức xét các đa tạp Kähler. Cuốn sách về các mặt cực tiểu đi tiếp với diện tích nhỏ nhất và tính đơn điệu. Trong cuốn sách về lý thuyết độ đo hình học, một dạng giữ vai trò của $\omega$ trong @thm:jhol-minimal được gọi là một dạng định cỡ (calibration). Cuốn sách về lý thuyết Floer nghiên cứu các đường cong chỉnh hình với những điều kiện khác ở biên và ở vô cực.
 
 ## Sách khác
 
-McDuff và Salamon xét các cấu trúc tương thích và những ứng dụng đầu tiên của các đường cong chỉnh hình trong [@mcduffsalamon2017]. Chuyên khảo [@mcduffsalamon2004] của họ là tài liệu tham khảo chuẩn về các mặt cầu, và nó chứng minh các định lý về mặt cầu mà ta phát biểu. Bài giảng của Wendl [@wendl2010] là miễn phí và đi qua phần giải tích từng bước một. Cannas da Silva [@cannasdasilva2001] là một phần nhập môn ngắn về các cấu trúc hầu phức và cấu trúc Kähler.
+McDuff và Salamon xét các cấu trúc tương thích và những ứng dụng đầu tiên của các đường cong chỉnh hình trong [@mcduffsalamon2017]. Chuyên khảo [@mcduffsalamon2004] của họ là tài liệu tham khảo chuẩn về các mặt cầu, và nó chứng minh các định lý về mặt cầu mà ta phát biểu. Bài giảng của Wendl [@wendl2010] là miễn phí và đi qua phần giải tích từng bước một. Cannas da Silva [@cannasdasilva2001] là một tài liệu nhập môn ngắn về các cấu trúc hầu phức và cấu trúc Kähler.

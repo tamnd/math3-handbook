@@ -72,7 +72,7 @@ Vậy mỗi đường cong $z_1^d + z_2^d + z_3^d = 0$ của @ex:darb-curves là
 
 Vì vậy một dạng symplectic, một cấu trúc phức và một mêtric có độ mạnh khác nhau. Mỗi đa tạp symplectic có một $J$ tương thích, theo @thm:jhol-compatible. Không phải lúc nào cũng chọn được một cấu trúc khả tích.
 
-Ta cũng có thể bắt đầu với $J$ và hỏi về dạng. Trong số chiều $4$, Donaldson hỏi: nếu một cấu trúc $J$ trên một đa tạp đóng bị thuần hóa bởi một dạng symplectic nào đó, thì nó có cũng tương thích với một dạng symplectic nào đó không? Một bản thảo đề ngày 6 tháng 10 năm 2026 tuyên bố một chứng minh rằng câu trả lời là có [@openai2026cb]. Ta chưa kiểm tra nó, và nó chưa được bình duyệt khi ta viết những dòng này.
+Ta cũng có thể bắt đầu với $J$ và hỏi về dạng. Trong số chiều $4$, Donaldson hỏi: nếu một cấu trúc $J$ trên một đa tạp đóng bị thuần hóa bởi một dạng symplectic nào đó, thì nó có tương thích với một dạng symplectic nào đó hay không? Một bản thảo đề ngày 6 tháng 10 năm 2026 tuyên bố một chứng minh rằng câu trả lời là có [@openai2026cb]. Ta chưa kiểm tra nó, và nó chưa được bình duyệt khi ta viết những dòng này.
 
 ::: check chk:jhol-integrable
 1. Tính $N_J(E_2, E_3)$ cho cấu trúc của @ex:jhol-not-integrable.
