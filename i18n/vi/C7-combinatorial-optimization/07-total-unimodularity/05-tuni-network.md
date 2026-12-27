@@ -34,7 +34,7 @@ Giả sử $B \subseteq A$ có $n - 1$ cung, gọi $M_B$ là ma trận con của
 *Mọi ma trận con khác.* Gọi $C$ là ma trận con vuông với các hàng $I \subseteq T$ và các cột $B \subseteq A$. Co mỗi cung của $T \setminus I$, tức là gộp hai đầu của nó thành một đỉnh. Việc này biến $T$ thành một cây có tập cung $I$. Một cung $b \in B$ trở thành một cung giữa các đỉnh mới. Đường đi cũ của nó trong $T$, khi bỏ các cung đã co, là một hành trình trong cây mới giữa hai đầu của cung mới, và hành trình này dùng mỗi cung nhiều nhất một lần. Trong một cây, một hành trình như thế là đường đi duy nhất. Vậy $C$ là ma trận mạng của cây mới và các cung của $B$, và nó có mọi hàng của ma trận này. Theo phần thứ nhất, định thức của nó là $0$, $1$ hoặc $-1$.
 :::
 
-Phương trình @eq:tuni-basis có một ý nghĩa đối với phương pháp đơn hình. Ma trận $N_T'$ của một cây bao trùm là một ma trận cơ sở của một bài toán quy hoạch về luồng, và các cột của $M$ là các cột của bảng đơn hình. Vậy với các bài toán luồng, mọi bảng đơn hình chỉ có các phần tử $0$, $1$, $-1$. Một phép đổi cơ sở cần các phép cộng, nhưng không cần phép chia nào.
+Phương trình @eq:tuni-basis có một ý nghĩa đối với phương pháp đơn hình. Ma trận $N_T'$ của một cây khung là một ma trận cơ sở của một bài toán quy hoạch về luồng, và các cột của $M$ là các cột của bảng đơn hình. Vậy với các bài toán luồng, mọi bảng đơn hình chỉ có các phần tử $0$, $1$, $-1$. Một phép đổi cơ sở cần các phép cộng, nhưng không cần phép chia nào.
 
 ## Các trường hợp quen thuộc
 
