@@ -15,7 +15,9 @@ The rule $\dot\psi X$ has the error $\dot\psi (X - h) \sim N(0, \Sigma)$ for eve
 
 Let $\tau > 0$, let $h$ have the prior law $N(0, \tau^2 \mathbf{1}_k)$, and let
 $$ V_\tau = \Big( I + \frac{1}{\tau^2} \mathbf{1}_k \Big)^{-1} . $$ {#eq:cvlm-posterior-cov}
-The product of the prior density and the likelihood ratio @eq:cgla-gauss-ratio is a constant times $e^{h^{\mathsf T} I x - \frac12 h^{\mathsf T} V_\tau^{-1} h}$. This is a constant times the density of $N(V_\tau I x, V_\tau)$ at $h$. So this is the posterior law of $h$, given $X = x$. Let $\zeta \sim N(0, V_\tau)$. For every $x$ and every action $a$ the posterior mean of the loss is
+The density of $N(h, I^{-1})$ divided by that of $N(0, I^{-1})$ is, at the point $x$,
+$$ e^{h^{\mathsf T} I x - \frac12 h^{\mathsf T} I h} . $$ {#eq:cvlm-shift-ratio}
+For a fixed $x$ the product of the prior density and this ratio is a constant times $e^{h^{\mathsf T} I x - \frac12 h^{\mathsf T} V_\tau^{-1} h}$. This is a constant times the density of $N(V_\tau I x, V_\tau)$ at $h$. So this is the posterior law of $h$, given $X = x$. Let $\zeta \sim N(0, V_\tau)$. For every $x$ and every action $a$ the posterior mean of the loss is
 $$ E \, \ell \big( a - \dot\psi V_\tau I x - \dot\psi \zeta \big) \ge E \, \ell(\dot\psi \zeta) , $$ {#eq:cvlm-posterior-loss}
 by @lem:cvlm-anderson for the normal vector $- \dot\psi \zeta$ and a constant $W$. For $a = \dot\psi V_\tau I x$ both sides are equal. So $\dot\psi$ times the posterior mean is a [[bayes-rule|Bayes rule]] for every bowl-shaped loss, and the least Bayes risk is
 $$ r_\tau = E \, \ell(Z_\tau) , \qquad Z_\tau \sim N \big( 0, \, \dot\psi V_\tau \dot\psi^{\mathsf T} \big) . $$ {#eq:cvlm-bayes-risk}
@@ -38,7 +40,7 @@ The theorem also covers the case $E \, \ell(Z) = \infty$: then every rule has ri
 Let $k = m = 1$, $I = 1$ and $\dot\psi = 1$, so $X \sim N(h, 1)$. The minimax risks for the three losses of @ex:cvlm-interval are $1$, $0.798$ and $0.317$. The rule is $X$ in all three cases. For the prior with $\tau = 3$ we have $V_\tau = 0.9$, and the least Bayes risk for the squared loss is $0.9$.
 :::
 
-The rule $\dot\psi X$ is minimax, but it need not be the only minimax rule. For $X \sim N(h, \mathbf{1}_d)$ with $d \ge 3$ and the loss $\lvert a - h \rvert^2$ the James-Stein estimator has a smaller risk than $X$ at every $h$ (@thm:dcsn-james-stein). Its largest risk is the same. Section 12.8 comes back to this.
+The rule $\dot\psi X$ is minimax, but it need not be the only minimax rule. For $X \sim N(h, \mathbf{1}_d)$ with $d \ge 3$ and the loss $\lvert a - h \rvert^2$ the James-Stein estimator has a smaller risk than $X$ at every $h$ (@thm:dcsn-james-stein). Its largest risk is the same (Section 12.8).
 
 ::: check chk:cvlm-gaussian-minimax
 1. Let $k = m = 1$ and $I = 4$. What is the minimax risk for the absolute loss?

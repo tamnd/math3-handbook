@@ -2,7 +2,7 @@
 title: Efficient estimators
 ---
 
-Up to a small error only one regular estimator reaches the bound, and in smooth models maximum likelihood finds it.
+Up to a small error only one regular estimator reaches the bound. Under classical conditions a consistent zero of the likelihood equation is such an estimator.
 
 ## One influence function
 
@@ -43,7 +43,7 @@ By @prop:cgla-dqm-sufficient on the ball the model is differentiable in quadrati
 
 A maximum likelihood estimator in the ball satisfies $P_n s_{\hat\theta_n} = 0$. That it is consistent must be shown first, and Section 5.3 has theorems for this. Without the conditions the claim can fail. For the uniform laws on $(0, \theta)$ the rate is not even $\sqrt n$ (@exr:cvlm-uniform).
 
-*Bayes estimators.* Under the conditions of @thm:brvm-bayes-estimators, with a prior density that is positive and continuous at $\theta_0$, the posterior median of $a^{\mathsf T} \theta$ satisfies @eq:cvlm-efficient. If the prior has a finite mean, the posterior mean does too. So these estimators are asymptotically efficient at $\theta_0$.
+*Bayes estimators.* Under the conditions of @thm:brvm-bayes-estimators, for a fixed vector $b \ne 0$ in $\mathbb{R}^k$, the posterior median of $b^{\mathsf T} \theta$ satisfies @eq:cvlm-efficient. If the prior has a finite mean, the posterior mean does too. So these estimators are asymptotically efficient at $\theta_0$.
 
 ## The price of a nuisance parameter
 

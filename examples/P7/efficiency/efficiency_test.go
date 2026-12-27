@@ -1,9 +1,13 @@
 package efficiency
 
 import (
+	"flag"
 	"math"
 	"testing"
 )
+
+// go test -run Long -long repeats the run with 400,000 samples of Section 12.9.
+var long = flag.Bool("long", false, "check the median with 400,000 samples")
 
 // near compares with a number of the text. The tolerance is half a unit of
 // its last digit.
@@ -116,7 +120,7 @@ func TestCheck(t *testing.T) {
 	}{
 		{"logistic, mean", Check(Mean, LogisticScore, 1.0/3, Logistic, n, reps, 1), 0.998, 0.010, 0.287, 0.003},
 		{"logistic, median", Check(Median, LogisticScore, 1.0/3, Logistic, n, reps, 1), 0.999, 0.011, 0.949, 0.010},
-		{"logistic, one step", Check(OneStep, LogisticScore, 1.0/3, Logistic, n, reps, 1), 1.002, 0.010, 0.008, 0.000},
+		{"logistic, one step", Check(OneStep, LogisticScore, 1.0/3, Logistic, n, reps, 1), 1.002, 0.010, 0.0079, 0.0002},
 		{"normal, Hodges", Check(Hodges, SumScore, 1, Normal, n, reps, 1), 0.015, 0.003, 1.006, 0.010},
 	} {
 		near(t, r.name+", slope", r.rep.Slope, r.slope, 5e-4)
@@ -124,6 +128,23 @@ func TestCheck(t *testing.T) {
 		near(t, r.name+", rest", r.rep.Rest, r.rest, 5e-4)
 		near(t, r.name+", error of the rest", r.rep.RestErr, r.restSE, 5e-4)
 	}
+	step := Check(OneStep, LogisticScore, 1.0/3, Logistic, n, reps, 1)
+	near(t, "one step, rest", step.Rest, 0.0079, 5e-5)
+	near(t, "one step, error of the rest", step.RestErr, 0.0002, 5e-5)
+	// The exact values for the estimator of Hodges: the means of Y^2 on
+	// |Y| >= c and on |Y| < c, where Y has the law N(0, 1).
+	near(t, "Hodges, exact slope", CutRisk(0, math.Sqrt(10)), 0.019, 5e-4)
+	near(t, "Hodges, exact rest", 1-CutRisk(0, math.Sqrt(10)), 0.981, 5e-4)
+}
+
+func TestLong(t *testing.T) {
+	if !*long {
+		t.Skip("use -long")
+	}
+	r := Check(Median, LogisticScore, 1.0/3, Logistic, 100, 400000, 1)
+	t.Logf("%.4f +- %.4f, %.4f +- %.4f", r.Slope, r.SlopeErr, r.Rest, r.RestErr)
+	near(t, "median, rest", r.Rest, 0.963, 5e-4)
+	near(t, "median, error of the rest", r.RestErr, 0.002, 5e-4)
 }
 
 // Under h/sqrt(n) the mean keeps its law and the estimator of Hodges does not.

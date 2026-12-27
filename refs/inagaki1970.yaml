@@ -8,5 +8,6 @@ number: 1
 year: 1970
 pages: 1-13
 doi: 10.1007/BF02506318
-open: false
+url: https://www.ism.ac.jp/editsec/aism/pdf/022_1_0001.pdf
+open: true
 note: A form of the convolution theorem, found at about the same time as that of Hájek.

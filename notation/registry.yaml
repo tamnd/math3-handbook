@@ -5854,6 +5854,8 @@ symbols:
         meaning: 'the space of the Lagrangian subspaces of R^{2n}, as \Lambda(n)'
       - scope: N23/11-mellin-and-hankel
         meaning: 'the Dirichlet series of a harmonic sum, the sum of \lambda_k \mu_k^{-s}'
+      - scope: P7/12-convolution-theorem
+        meaning: 'the limit of the likelihood ratios of the local parameter h against 0, as \Lambda(h) = e^{h^T \Delta - h^T I h/2}'
   # T1 Elementary Number Theory, Chapter 6
   - latex: 'r_2(.)'
     meaning: the number of pairs of integers (x, y) with x^2 + y^2 = n

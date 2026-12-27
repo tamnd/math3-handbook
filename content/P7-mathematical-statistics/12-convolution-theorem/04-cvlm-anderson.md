@@ -10,8 +10,8 @@ Every regular limit law is $N(0, \Sigma)$ with noise added. Does noise always ma
 A loss $\ell \colon \mathbb{R}^m \to [0, \infty)$ for the scaled error is **bowl-shaped** if for every $c \ge 0$ the set $\{x : \ell(x) \le c\}$ is closed, convex and symmetric about $0$. It may be empty.
 :::
 
-- The functions $\lvert x \rvert^2$, $\lvert x \rvert$ and $\mathbf{1}\{\lvert x \rvert > c\}$ are bowl-shaped, and so is $\min \{\ell, K\}$ for a bowl-shaped $\ell$ and $K > 0$. The last two are not convex.
-- $\mathbf{1}\{\lvert x \rvert \ge c\}$ is not bowl-shaped, because $\{\lvert x \rvert < c\}$ is not closed.
+- The functions $\lvert x \rvert^2$, $\lvert x \rvert$ and $\mathbf{1}\{\lvert x \rvert > c\}$ with $c \ge 0$ are bowl-shaped, and so is $\min \{\ell, K\}$ for a bowl-shaped $\ell$ and $K > 0$. The functions $\mathbf{1}\{\lvert x \rvert > c\}$ and $\min \{\lvert x \rvert^2, K\}$ are not convex.
+- For $c > 0$ the function $\mathbf{1}\{\lvert x \rvert \ge c\}$ is not bowl-shaped, because $\{\lvert x \rvert < c\}$ is not closed.
 
 A set $\{\ell \le c\}$ that is not empty contains $x$, $-x$ and so $0$. Hence $\ell(0)$ is the least value. Since the sets are closed, $\ell$ is *lower semicontinuous*: if $x_n \to x$, then $\liminf \ell(x_n) \ge \ell(x)$. For such a loss a limit in law gives one inequality:
 $$ Y_n \Rightarrow Y \quad \text{implies} \quad \liminf_{n \to \infty} E \, \ell(Y_n) \ge E \, \ell(Y) . $$ {#eq:cvlm-lsc}

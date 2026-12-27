@@ -12,7 +12,7 @@ P16 treats models in which an unknown function is a parameter. The inequality of
 
 ## Another book
 
-Van der Vaart [@vandervaart1998] derives both theorems from the representation theorem, and treats semiparametric models.
+Van der Vaart [@vandervaart1998] treats both theorems and semiparametric models.
 
 ## Lean
 

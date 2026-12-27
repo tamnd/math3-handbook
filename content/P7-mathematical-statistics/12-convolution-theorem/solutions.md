@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:cvlm-efficient
 1. Yes. We have $\sqrt n \, (T_n - \bar X) = n^{-1/4} \to 0$, so $T_n$ satisfies @eq:cvlm-efficient.
 2. It is $s_1$. The bound is $I_{11}^{-1}$ in both cases, so it costs nothing.
-3. For $\psi(\theta) = \cos \theta$. Since $\dot\psi = - \sin 0 = 0$, the bound is $\Sigma = 0$.
+3. For $\psi(\theta) = \cos \theta$, and for every other $\psi$ with $\psi(0) = 1$ and $\dot\psi(0) = 0$, because $\sqrt n \, (\cos T_n - 1) \to 0$ in probability. Since $\dot\psi = 0$, the bound is $\Sigma = 0$.
 :::
 
 ::: answer chk:cvlm-superefficiency
@@ -100,7 +100,7 @@ With the second weights $\sqrt n \, (T_n - \bar X) = \bar X$, and this goes to $
 Let $m_1$ and $m_2$ be the means of the two halves, and let $\theta$ be the true parameter. The variables $U_i = \sqrt{n/2} \, (m_i - \theta)$ are independent with the law $N(0, 1)$. The scaled error of $T_n = m_1$ is $\sqrt 2 \, U_1$. So it has the law $L = N(0, 2)$ for every $\theta$. Since $\Sigma = 1$, @eq:cvlm-convolution gives $M = N(0, 1)$.
 
 Let $\theta = \theta_0$. Then
-$$ \Delta_n = \sqrt n \, (\bar X - \theta_0) = \frac{U_1 + U_2}{\sqrt 2} , \qquad R = \sqrt 2 \, U_1 - \Delta_n = \frac{U_1 - U_2}{\sqrt 2} = \frac{\sqrt n}{2} (m_1 - m_2) . $$
+$$ \begin{aligned} \Delta_n &= \sqrt n \, (\bar X - \theta_0) = \frac{U_1 + U_2}{\sqrt 2} , \\ R &= \sqrt 2 \, U_1 - \Delta_n = \frac{U_1 - U_2}{\sqrt 2} = \frac{\sqrt n}{2} (m_1 - m_2) . \end{aligned} $$
 The pair $(R, \Delta_n)$ is normal with the covariance $\frac12 (1 - 1) = 0$. So $R$ and $\Delta_n$ are independent, for each even $n$.
 :::
 
@@ -194,7 +194,7 @@ As in step 1 of the proof of @thm:cvlm-convolution there is a further subsequenc
 :::
 
 ::: solution exr:cvlm-cut-third
-With $\mu = \sqrt n \, \theta$ the risk is $r(\mu, c)$ of @eq:cvlm-hodges-risk, now with $c = \sqrt n \cdot n^{-1/3} = n^{1/6}$. The functions `CutRisk` and `WorstCut` of Section 12.9 give:
+With $\mu = \sqrt n \, \theta$ the risk is $r(\mu, c)$ of @eq:cvlm-hodges-risk, now with $c = \sqrt n \cdot n^{-1/3} = n^{1/6}$. The function `CutRisk` of Section 12.9 and a search over $\mu$ (`WorstCut` in the program) give:
 
 | $n$ | $c$ | value at $\theta = 0$ | largest value |
 | --- | --- | --- | --- |

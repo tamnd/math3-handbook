@@ -21,6 +21,7 @@ title: Summary
 | $\Sigma$ | $\dot\psi I^{-1} \dot\psi^{\mathsf T}$ | @sec:cvlm-convolution |
 | $L_1 * L_2$ | convolution of two laws | @sec:cvlm-convolution |
 | $V_\tau$ | covariance of the posterior law | @sec:cvlm-gaussian-minimax |
+| $\Lambda(h)$ | limit of the likelihood ratios of $h$ against $0$ | @sec:cvlm-local-minimax |
 | $\ell_\varepsilon$ | lower envelope of $\ell$ | @sec:cvlm-local-minimax |
 | $\tilde s_1$ | efficient score | @sec:cvlm-efficient |
 | $P_{t,g}$ | the law $(1 + tg) \, dP$ | @sec:cvlm-beyond |

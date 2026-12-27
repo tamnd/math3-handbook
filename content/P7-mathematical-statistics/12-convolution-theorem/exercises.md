@@ -86,7 +86,7 @@ Let $\psi \colon \Theta \to \mathbb{R}$ be continuously differentiable on an ope
 3. Compare the result with @thm:cvlm-minimax: the conditions, the losses and the set of parameters.
 :::
 
-::: exercise exr:cvlm-almost-all {level=4 source=vandervaart1998}
+::: exercise exr:cvlm-almost-all {level=4 source=vandervaart1997}
 Prove @thm:cvlm-almost-all for $k = m = 1$ and $\psi(\theta) = \theta$. Fix a compact interval $K \subset \Theta$ and let $g_n(\theta) = E_\theta \, e^{iu \sqrt n (T_n - \theta)}$ and $g(\theta) = \varphi_{L_\theta}(u)$.
 
 1. Show that $\int_K \lvert g_n(\theta + \frac{h}{\sqrt n}) - g(\theta) \rvert \, d\theta \to 0$ for all real $u$ and $h$.

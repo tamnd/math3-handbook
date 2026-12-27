@@ -31,7 +31,7 @@ Since $\Phi(-x) \le \varphi_0(x)/x$ for $x > 0$, the middle term is at most $\fr
 Let $n = 100$, so $c = 3.162$. At the cut, $\mu = c$, the value is $5.50$, the same as the lower bound @eq:cvlm-hodges-worst to this precision. The largest value is $5.58$ at $\mu = 2.966$.
 :::
 
-## Every superefficient estimator pays
+## A risk that goes to 0 has a price
 
 ::: proposition prop:cvlm-price (A risk that goes to 0 costs an infinite one) {lean="none: not in Mathlib"}
 Let the model have local asymptotic normality at $\theta_0$, and let $\psi \colon \Theta \to \mathbb{R}$ have a derivative $\dot\psi \ne 0$ at $\theta_0$. Let $n E_{\theta_0} (T_n - \psi(\theta_0))^2 \to 0$. Then for every $h \in \mathbb{R}^k$
@@ -52,7 +52,7 @@ For the last claim take $h = t \dot\psi^{\mathsf T}$ with $t > 0$. The points $\
 | $1$ | $0.801$ | $1.261$ | $1.73$ |
 | $2$ | $0.261$ | $2.538$ | $2.19$ |
 
-Both rules are superefficient at $0$. Their largest value is above $1$, as @thm:cvlm-minimax says.
+Both rules are superefficient at $0$. Their largest value is above $1$. By @thm:cvlm-minimax it cannot be below $1$.
 
 ## The rule of James and Stein
 
@@ -70,7 +70,7 @@ The risk of $\bar X$ is $3$ for every $h$. So $T_n$ is better at every $h$, alth
 - The minimax bound for the loss $\lvert x \rvert^2$ is $E \lvert Z \rvert^2 = 3$. The supremum of @eq:cvlm-stein over $h$ is $3$ too.
 - For a single coordinate the bound is $1$, and it holds for each of the three.
 
-At a fixed $\theta \ne 0$ the factor changes $\bar X$ only by a term of the order $\frac1n$, so $T_n$ gains at $0$ only. By @thm:cvlm-almost-all an estimator of one parameter with a limit law at every $\theta$ is superefficient at most on a set of measure $0$.
+At a fixed $\theta \ne 0$ the factor changes $\bar X$ only by a term of the order $\frac1n$, so $T_n$ gains at $0$ only. Under the conditions of @thm:cvlm-almost-all on the model, an estimator of one parameter with a limit law at every $\theta$ is superefficient at most on a set of measure $0$.
 
 ::: check chk:cvlm-superefficiency
 1. Let $n = 100$. The value of @eq:cvlm-hodges-risk at $\mu = 10$ is near $1$. Why?

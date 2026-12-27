@@ -28,7 +28,7 @@ where $R \sim M$ and $\Delta \sim N(0, I)$ are independent.
 ::: proof
 *Step 1.* Under $\theta_0$ we have $S_n \Rightarrow L$ (take $h = 0$) and $\Delta_n \Rightarrow N(0, I)$. So the laws of $S_n$ are tight, those of $\Delta_n$ too, and hence those of the pairs (@thm:wconv-prokhorov). Take any subsequence. By the same theorem it has a further subsequence along which $(S_n, \Delta_n) \Rightarrow (S, \Delta)$ under $\theta_0$, with $S \sim L$ and $\Delta \sim N(0, I)$. We work along this one.
 
-*Step 2.* Fix $h \in \mathbb{R}^k$. By @eq:cgla-lan and the mapping theorem (@thm:wconv-mapping), under $\theta_0$,
+*Step 2.* Fix $h \in \mathbb{R}^k$. By @eq:cgla-lan, @thm:wconv-slutsky and the mapping theorem (@thm:wconv-mapping), under $\theta_0$,
 $$ \Big( S_n, \frac{dP^n_{\theta_0 + h/\sqrt n}}{dP^n_{\theta_0}} \Big) \Rightarrow (S, V) , \qquad V = e^{h^{\mathsf T} \Delta - \frac12 h^{\mathsf T} I h} . $$
 The laws are contiguous (@cor:cgla-linear). So by @thm:cgla-third-lemma $S_n$ has under $\theta_0 + h/\sqrt n$ the limit law $B \mapsto E [\mathbf{1}_B(S) V]$. By @eq:cvlm-shift this law is that of $S' + \dot\psi h$ with $S' \sim L$. Let $\varphi_L$ be the characteristic function of $L$ and $u \in \mathbb{R}^m$. The means of $e^{i u^{\mathsf T} x}$ under the two laws are equal, and so
 $$ E \, e^{i u^{\mathsf T} S + h^{\mathsf T} \Delta} = e^{\frac12 h^{\mathsf T} I h + i u^{\mathsf T} \dot\psi h} \, \varphi_L(u) . $$ {#eq:cvlm-identity}
@@ -86,11 +86,11 @@ $$ \liminf_{n \to \infty} \, n E_{\theta_0} \big( u^{\mathsf T} (T_n - \psi(\the
 
 The two parts are different statements. The variance of a limit law can be smaller than the limit of the variances, because rare large errors count in the second one only.
 
-There is a second view. By @thm:cgla-representation a regular $T_n$ belongs to a randomized rule for one observation $X \sim N(h, I^{-1})$. This rule has the law of $\dot\psi X$ plus independent noise.
+There is a second view. By @thm:cgla-representation the limit laws of $S_n$ for all $h$ are the laws of one randomized rule for one observation $X \sim N(h, I^{-1})$. For a regular $T_n$ this rule has for each $h$ the law of $\dot\psi X$ plus independent noise.
 
 ## Without regularity
 
-Hodges's estimator is superefficient at one point only. The next theorem shows that this is no accident. We state it without proof [@vandervaart1998, Section 8.6], and @exr:cvlm-almost-all proves it for one parameter.
+Hodges's estimator is superefficient at one point only. The next theorem shows that this is no accident. We state it without proof [@vandervaart1997, Section 27.3; @vandervaart1998, Section 8.6], and @exr:cvlm-almost-all proves it for one parameter.
 
 ::: theorem thm:cvlm-almost-all (Almost all parameters) {lean="none: not in Mathlib"}
 Let $\Theta \subseteq \mathbb{R}^k$ be open, let the densities $p_\theta(x)$ be jointly measurable, and let the model be differentiable in quadratic mean at every $\theta$ with an invertible $I(\theta)$. Let $\psi$ be differentiable on $\Theta$. For every $\theta \in \Theta$ let $\sqrt n \, (T_n - \psi(\theta)) \Rightarrow L_\theta$ under $\theta$. Then for almost every $\theta$ there is a law $M_\theta$ with $L_\theta = N(0, \Sigma_\theta) * M_\theta$, where $\Sigma_\theta$ is the matrix @eq:cvlm-sigma at $\theta$.
