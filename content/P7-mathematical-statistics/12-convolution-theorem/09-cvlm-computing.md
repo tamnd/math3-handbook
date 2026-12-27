@@ -4,7 +4,7 @@ title: Computing
 
 Is an estimator efficient? A simulation gives evidence, but no proof.
 
-The exact risk @eq:cvlm-hodges-risk is one line of code, and a search over $\mu$ finds the largest value. This gave the tables of Sections 12.1 and 12.8.
+The exact risk @eq:cvlm-hodges-risk is one line of code. A search over $\mu$ gave the largest values in Sections 12.1 and 12.8.
 
 ```go file=examples/P7/efficiency/efficiency.go region=risk
 // CutRisk is the mean of (Z - mu)^2, where Y has the law N(mu, 1),
@@ -12,16 +12,6 @@ The exact risk @eq:cvlm-hodges-risk is one line of code, and a search over $\mu$
 func CutRisk(mu, c float64) float64 {
     zero := Phi(c-mu) - Phi(-c-mu) // the chance of Z = 0
     return 1 + (mu*mu-1)*zero + (c-mu)*Dens(c-mu) + (c+mu)*Dens(c+mu)
-}
-
-// WorstCut returns the largest risk for mu >= 0, and its place.
-func WorstCut(c float64) (worst, at float64) {
-    for mu := 0.0; mu <= c+5; mu += 1e-4 {
-        if r := CutRisk(mu, c); r > worst {
-            worst, at = r, mu
-        }
-    }
-    return worst, at
 }
 ```
 

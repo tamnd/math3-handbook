@@ -45,8 +45,6 @@ We multiply by $\pi_h$ and add. Inside of the mean we have at least $G((Z_n(h))_
 *The limit.* By @eq:cgla-lan $\ln Z_n(h) = h^{\mathsf T} \Delta_n - \frac12 h^{\mathsf T} I h + o_P(1)$ under $\theta_0$ for each of the finitely many $h \in J$, with the same $\Delta_n \Rightarrow \Delta$. So $(Z_n(h))_{h \in J} \Rightarrow (Z(h))_{h \in J}$ by @thm:wconv-mapping. The function $G$ is continuous and not negative, so the argument of @eq:cvlm-lsc applies to it.
 :::
 
-Nothing is left of the estimators on the right side.
-
 ## The proof
 
 The loss must allow small moves of its argument. For $\varepsilon > 0$ the *lower envelope* of $\ell$ is

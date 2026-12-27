@@ -28,6 +28,8 @@ func CutRisk(mu, c float64) float64 {
 	return 1 + (mu*mu-1)*zero + (c-mu)*Dens(c-mu) + (c+mu)*Dens(c+mu)
 }
 
+// endregion
+
 // WorstCut returns the largest risk for mu >= 0, and its place.
 func WorstCut(c float64) (worst, at float64) {
 	for mu := 0.0; mu <= c+5; mu += 1e-4 {
@@ -37,8 +39,6 @@ func WorstCut(c float64) (worst, at float64) {
 	}
 	return worst, at
 }
-
-// endregion
 
 // SteinRisk is the risk of the rule of James and Stein for the law N(h, 1)
 // in three dimensions, as a function of the square of |h|.
