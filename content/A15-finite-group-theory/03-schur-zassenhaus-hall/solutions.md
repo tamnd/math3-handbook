@@ -13,11 +13,11 @@ title: Solutions
 ::: answer chk:schz-abelian
 1. The average of $0, 0, 3$ in $\mathbb{Z}/7$ is $3/3 = 1$. The complement is the stabilizer of 1. It consists of $x$, $2x + 6$ and $4x + 4$.
 2. Here $m = 2$, and the map $n \mapsto n^m$ sends both elements of $N$ to 0. So it is not a bijection. For $T = \{0, 1\}$ we get $d(1 + T, T) = 2$, and no $n \in N$ corrects this.
-3. A complement is a subgroup of order 2 other than $N$. There are two of them. The group is abelian, so each is conjugate only to itself.
+3. A complement is a subgroup of order 2 other than $N$. There are two of them. The group is abelian, so each is conjugate only to itself. So they fall into two classes.
 :::
 
 ::: answer chk:schz-theorem
-1. At two places. By @lem:schz-coprime-index a subgroup of order $m$ is a complement, so it is enough to look at orders. And @thm:schz-abelian in Case 2 needs that $|Z|$ is prime to $m$.
+1. At three places. By @lem:schz-coprime-index a subgroup of order $m$ is a complement, so it is enough to look at orders. The induction needs that $|N \cap M|$ and $|N/Z|$ are prime to $m$, which holds because they divide $|N|$. And @thm:schz-abelian in Case 2 needs that $|Z|$ is prime to $m$.
 2. A subgroup of order 4 is a complement of $N$, and all of them are conjugate by elements of $N$. So their number divides 9: it is 1, 3 or 9. All three occur. Examples are $\mathbb{Z}/36$, the group $S_3 \times \mathbb{Z}/3 \times \mathbb{Z}/2$, and $(\mathbb{Z}/3)^2 \rtimes \mathbb{Z}/4$, where a generator of $\mathbb{Z}/4$ acts by $x \mapsto -x$.
 3. As $G = NH$, each conjugate of $H$ has the form $nHn^{-1}$ with $n \in N$. So the number is $|N : N_N(H)|$. For $n \in N_N(H)$ and $h \in H$ the commutator $[n, h]$ lies in $N$ and in $H$, so it is 1. Hence $N_N(H) = C_N(H)$.
 :::
@@ -37,7 +37,7 @@ title: Solutions
 ::: answer chk:schz-converse
 1. The proof takes three complements with pairwise coprime indices for @lem:schz-three-subgroups. For $k = 2$ there are only two. The group $A_5$ with $A_4$ and $D_5$ shows that two are not enough.
 2. The indices are 25, 9 and 4. So the group has a 5-complement, a 3-complement and a 2-complement. By @thm:schz-converse it is solvable.
-3. The stabilizer $S_4$ of a point has the index 5, so it is a 5-complement. The group $S_5$ is not solvable, so some complement must be missing. A 2-complement would have the order 15, and by @ex:schz-no-fifteen there is none: a group of odd order in $S_5$ lies in $A_5$.
+3. The stabilizer $S_4$ of a point has the index 5, so it is a 5-complement. The group $S_5$ is not solvable, so some complement must be missing. A 2-complement would have the order 15, and by @ex:schz-no-fifteen there is none: a group of odd order in $S_5$ lies in $A_5$. A 3-complement would have the order 40. It would meet $A_5$ in a subgroup of order 20 or 40, and $A_5$ has neither. So the primes are 2 and 3.
 :::
 
 ::: answer chk:schz-systems
@@ -140,7 +140,7 @@ Let $1 = G_0 \le \dots \le G_n = G$ be a series of normal subgroups of $G$ with 
 
 *Products.* Let $H_0 \le \dots \le H_m = H$ be such a series of $H$. Then the groups $G_i \times 1$, followed by the groups $G \times H_j$, form such a series of $G \times H$.
 
-*Extensions.* If $N$ is cyclic and normal, and $G/N$ is supersolvable, then the preimages in $G$ of a series of $G/N$ together with 1 form a series of $G$ with cyclic factors.
+*Extensions.* Let $N$ be cyclic and normal, and let $G/N$ be supersolvable. Then the preimages in $G$ of a series of $G/N$, together with 1, form a series of $G$ with cyclic factors.
 
 If $N$ is only supersolvable, the statement is false. The group $A_4$ has the normal subgroup $V_4$ with $A_4/V_4 \cong \mathbb{Z}/3$. Both are abelian, but $A_4$ is not supersolvable.
 :::

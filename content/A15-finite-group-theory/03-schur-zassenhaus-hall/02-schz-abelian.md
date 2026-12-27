@@ -82,7 +82,7 @@ Conversely let $B$ be a complement of $N$ in $P$, so $P = NB$ and $N \cap B = 1$
 *The complement.* Let $T$ be good, and let $H = \{g \in G : d(gT, T) = 1\}$. The number $m$ is prime to $p$, and so to $|N|$. The existence part of the last proof used only the three rules and this fact. So $H$ is a complement of $N$ in $G$.
 :::
 
-If $|N|$ is prime to $|G : N|$, then $N = P$ and $B = 1$, and we have the first part of @thm:schz-abelian again.
+If $|N|$ is prime to $|G : N|$, then $N = P$ and $B = 1$, and we have the first part of @thm:schz-abelian again for a $p$-group $N$.
 
 ::: example ex:schz-gaschutz (One that splits and one that does not)
 In $S_4$ let $N = V_4$ be the normal Klein four-group. The Sylow 2-subgroup $D_4$ is $V_4 \rtimes \langle (1\ 2) \rangle$. So $V_4$ has a complement in $S_4$, although 2 divides both 4 and the index 6. The stabilizer $S_3$ of a point is one.
@@ -91,7 +91,7 @@ The group $\mathrm{SL}_2(3)$ has order 24. Its center is $Z = \{1, -1\}$. Is it 
 :::
 
 ::: example ex:schz-complements (The complements of $V_4$ in $A_4$)
-The index of $V_4$ in $A_4$ is 3, so the complements are the subgroups of order 3. There are four of them. The group $H_i$ consists of the rotations that fix the point $i$. By @thm:schz-abelian the group $V_4$ permutes them transitively by conjugation. @fig:schz-complements shows them. The element $(1\ 2)(3\ 4)$ exchanges $H_1$ with $H_2$ and $H_3$ with $H_4$.
+The index of $V_4$ in $A_4$ is 3, so the complements are the subgroups of order 3. There are four of them. The group $H_i$ consists of the even permutations that fix the point $i$. By @thm:schz-abelian the group $V_4$ permutes them transitively by conjugation. @fig:schz-complements shows them. The element $(1\ 2)(3\ 4)$ exchanges $H_1$ with $H_2$ and $H_3$ with $H_4$.
 :::
 
 ::: figure fig:schz-complements {fig=a15-schz-complements width=0.9}
@@ -101,5 +101,5 @@ The twelve elements of $A_4$ in a table. Each column is a coset of $V_4$. Each o
 ::: check chk:schz-abelian
 1. In @ex:schz-averaging find the complement that belongs to the choice $x$, $2x$, $4x + 3$.
 2. Let $N = \{0, 2\}$ in $G = \mathbb{Z}/4$. Where does the existence proof of @thm:schz-abelian stop?
-3. Let $G = \mathbb{Z}/2 \times \mathbb{Z}/2$ and $N = \mathbb{Z}/2 \times 0$. How many complements has $N$, and how many of them are conjugate to each other?
+3. Let $G = \mathbb{Z}/2 \times \mathbb{Z}/2$ and $N = \mathbb{Z}/2 \times 0$. How many complements has $N$, and into how many conjugacy classes do they fall?
 :::
