@@ -369,7 +369,8 @@ func TestTerms(t *testing.T) {
 	}
 }
 
-// Each rule that discharges an assumption stops if the formula is wrong.
+// Each rule that discharges an assumption stops if the formula is wrong. The
+// last three derivations break the condition on a variable.
 func TestWrongAssumption(t *testing.T) {
 	x, y := newVar("x", Nat), newVar("y", Nat)
 	good, bad := Equal(O, O), Equal(O, S(O))
@@ -380,6 +381,13 @@ func TestWrongAssumption(t *testing.T) {
 		"either right": func() { Either(Left(ByFact(good), good), "h", ByFact(bad), "k", Assume("k", bad)) },
 		"take":         func() { Take(some, x, "h", Assume("h", Equal(x, S(O)))) },
 		"induct":       func() { Induct(Equal(x, O), x, ByFact(good), "h", Assume("h", Equal(S(x), O)), O) },
+		"gen":          func() { Suppose("h", Equal(x, O), Gen(x, Assume("h", Equal(x, O)))) },
+		"take end":     func() { Take(some, x, "h", Assume("h", Equal(x, O))) },
+		"induct open": func() {
+			gx := Equal(Ap(f, x), O)
+			step := Use(ByFact(Then(gx, Equal(Ap(f, S(x)), O))), Assume("k", gx))
+			Suppose("k", gx, Induct(gx, x, ByFact(Equal(Ap(f, O), O)), "h", step, O))
+		},
 	} {
 		func() {
 			defer func() {
@@ -408,5 +416,29 @@ func TestNames(t *testing.T) {
 	if got := numbers(t, Witnesses(e, nil), nil); !slices.Equal(got, []int{5}) {
 		t.Errorf("witness %v, want 5", got)
 	}
-	Challenges(e, nil, nil)
+	h := Assume("h", all)
+	u := Suppose("h", all, At(Induct(all, x, h, "ih", h, Num(2)), Num(3)))
+	g := (*Env)(nil).With("f", Fun(func(i int) int { return i / 3 }))
+	if got := numbers(t, Witnesses(u, nil), g); !slices.Equal(got, []int{3}) {
+		t.Errorf("challenge %v, want 3", got)
+	}
+}
+
+// The variable of a rule and a free variable outside may have the same name.
+func TestVariables(t *testing.T) {
+	n, a, b, k := newVar("n", Nat), newVar("a", Nat), newVar("b", Nat), newVar("k", Nat)
+	all := Forall(a, Forall(b, Equal(Add(a, b), O)))
+	again := Gen(n, Gen(k, At(At(Assume("h", all), n), k)))
+	d := At(Gen(n, Suppose("h", all, At(At(again, S(n)), n))), Num(4))
+	if got := numbers(t, Witnesses(d, nil), nil); !slices.Equal(got, []int{5, 4}) {
+		t.Errorf("challenge %v, want 5, 4", got)
+	}
+	// Take opens "there is a with a = 5" with the name n, also used outside.
+	one := Forall(a, Equal(a, O))
+	some := Witness(Exists(a, Equal(a, Num(5))), Num(5), ByFact(Equal(Num(5), Num(5))))
+	in := Take(some, n, "c", Gen(k, At(Assume("h", one), k)))
+	e := At(Gen(n, Suppose("h", one, At(in, n))), Num(4))
+	if got := numbers(t, Witnesses(e, nil), nil); !slices.Equal(got, []int{4}) {
+		t.Errorf("challenge %v, want 4", got)
+	}
 }

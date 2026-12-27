@@ -29,7 +29,7 @@ title: Solutions
 
 1. $\bigl( ((x = 0) \vee C) \rightarrow C \bigr) \rightarrow C$. By part 3, for $P = \neg \neg (x = 0)$, this is equivalent to $\neg \neg (x = 0) \vee C$, and so to $x = 0 \vee C$.
 2. The largest divisor of 84 below 84 is 42, then come 21 and 7. The number 7 has no divisor $e$ with $2 \le e < 7$. So the run is $84, 42, 21, 7$.
-3. In the step from $\exists z \, (P \vee C)$ to $\exists z \, P \vee C$. If $z$ were free in $C$, we could not take $C$ out of the quantifier.
+3. In the step from $\exists z \, (P \vee C)$ to $\exists z \, P \vee C$. The translation itself already asks for a $z$ that does not occur in $C$. If $z$ were free in $C$, we could not take $C$ out of the quantifier.
 :::
 
 ::: answer chk:dial-modified

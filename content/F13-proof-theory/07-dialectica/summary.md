@@ -10,7 +10,7 @@ title: Summary
 - The Dialectica interpretation gives each formula witnesses and challenges (@def:dial-dialectica). A witness for $A \rightarrow B$ turns witnesses of $A$ into witnesses of $B$, and counterexamples to $B$ into counterexamples to $A$.
 - Each proof provides such terms, and equations of System T with induction show that they are good (@thm:dial-soundness). A decision joins two challenges to one assumption (@lem:dial-contraction). So $\mathsf{PA}$ is consistent if these equations are (@cor:dial-peano).
 - The functions of System T are exactly the provably total functions of $\mathsf{PA}$ (@thm:dial-system-t). For each single term $\mathsf{PA}$ proves that it has a value, but not for all terms at once (@cor:dial-termination).
-- A program can read the terms from a derivation (@alg:dial-extract). From the classical proof with the smallest value it reads a bound for the first calm window of a falling sequence of numbers between 0 and 1. The bound does not depend on the sequence (@prop:dial-metastable).
+- A program can read the terms from a derivation (@alg:dial-extract). From the classical proof with the smallest value it reads a walk. For a falling sequence of numbers between 0 and 1 this walk leads to a calm window. The bound for it does not depend on the sequence (@prop:dial-metastable).
 
 ## Symbols
 

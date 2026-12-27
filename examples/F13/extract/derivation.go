@@ -76,6 +76,24 @@ func (d *Deriv) uses(l string, f *Formula) bool {
 	return true
 }
 
+// rename puts the variable y for x in all formulas and terms of d. Gen, Take
+// and Induct give their variable a new name in this way, so that it cannot
+// meet another variable with the same name.
+func (d *Deriv) rename(x string, y *Term) *Deriv {
+	e := *d
+	e.End, e.P = Subst(d.End, x, y), nil
+	if d.F != nil {
+		e.F = Subst(d.F, x, y)
+	}
+	if d.T != nil {
+		e.T = Replace(d.T, x, y)
+	}
+	for _, p := range d.P {
+		e.P = append(e.P, p.rename(x, y))
+	}
+	return &e
+}
+
 // Assume uses the assumption f with the name l.
 func Assume(l string, f *Formula) *Deriv { return &Deriv{Rule: Hyp, L: l, End: f} }
 
@@ -142,7 +160,8 @@ func Absurd(d *Deriv, f *Formula) *Deriv {
 
 // Gen derives "for all x, A".
 func Gen(x *Term, d *Deriv) *Deriv {
-	return &Deriv{Rule: AllI, P: []*Deriv{d}, X: x, End: Forall(x, d.End)}
+	y := newVar(x.Name, x.Type)
+	return &Deriv{Rule: AllI, P: []*Deriv{d.rename(x.Name, y)}, X: y, End: Forall(x, d.End)}
 }
 
 // At takes the case t of a formula "for all x, A".
@@ -162,7 +181,10 @@ func Witness(f *Formula, t *Term, d *Deriv) *Deriv {
 func Take(d *Deriv, x *Term, l string, c *Deriv) *Deriv {
 	must(d.End.Op == Ex, "Take: no existence formula")
 	must(c.uses(l, Subst(d.End.A, d.End.X.Name, x)), "Take: wrong assumption")
-	return &Deriv{Rule: ExE, P: []*Deriv{d, c}, X: x, L: l, End: c.End}
+	y := newVar(x.Name, x.Type)
+	r := c.rename(x.Name, y)
+	must(Same(r.End, c.End), "Take: the variable is free in the conclusion")
+	return &Deriv{Rule: ExE, P: []*Deriv{d, r}, X: y, L: l, End: c.End}
 }
 
 // Induct derives f(t) from f(0) and from a derivation of f(x + 1) that uses
@@ -171,7 +193,9 @@ func Induct(f *Formula, x *Term, zero *Deriv, l string, step *Deriv, t *Term) *D
 	must(Same(Subst(f, x.Name, O), zero.End), "Induct: wrong start")
 	must(Same(Subst(f, x.Name, S(x)), step.End), "Induct: wrong step")
 	must(step.uses(l, f), "Induct: wrong assumption")
-	return &Deriv{Rule: Ind, P: []*Deriv{zero, step}, X: x, L: l, T: t, F: f, End: Subst(f, x.Name, t)}
+	y := newVar(x.Name, x.Type)
+	return &Deriv{Rule: Ind, P: []*Deriv{zero, step.rename(x.Name, y)}, X: y, L: l, T: t,
+		F: Subst(f, x.Name, y), End: Subst(f, x.Name, t)}
 }
 
 // Leaves collects the facts and the formulas of Cases in a derivation.

@@ -38,9 +38,9 @@ Let $P(\vec{x}, y)$ be a formula without quantifiers. If $\mathsf{HA} \vdash \ne
 :::
 
 ::: proof
-Let $C$ be the formula $\exists y \, P(\vec{x}, y)$ itself. The variable $y$ is bound in $C$, so we first write the assumption with another bound variable $z$, as $\neg \neg \exists z \, P(\vec{x}, z)$. By part 2 of @lem:dial-friedman $\mathsf{HA}$ proves the translation
+Let $C$ be the formula $\exists y \, P(\vec{x}, y)$ itself. The variable $y$ is bound in $C$, so we first write the assumption with a bound variable $z$ that does not occur in $C$, as $\neg \neg \exists z \, P(\vec{x}, z)$. By part 2 of @lem:dial-friedman $\mathsf{HA}$ proves the translation
 $$ \bigl( (\exists z \, P(\vec{x}, z))^C \rightarrow C \bigr) \rightarrow C . $$
-We show the premise $(\exists z \, P(\vec{x}, z))^C \rightarrow C$. By part 3 $(\exists z \, P)^C$ is equivalent to $\exists z \, (P \vee C)$. Here $z$ is not free in $C$, so $\exists z \, (P \vee C)$ is equivalent to $\exists z \, P \vee C$. The formula $\exists z \, P$ is $C$ with another name for the bound variable, so we have $C \vee C$, and this implies $C$. So the premise is derivable, and $C$ follows. The variables $\vec{x}$ stay free all the time. They are parameters.
+We show the premise $(\exists z \, P(\vec{x}, z))^C \rightarrow C$. The formula $(\exists z \, P)^C$ is $\exists z \, P^C$, and by part 3 it is equivalent to $\exists z \, (P \vee C)$. Here $z$ is not free in $C$, so $\exists z \, (P \vee C)$ is equivalent to $\exists z \, P \vee C$. The formula $\exists z \, P$ is $C$ with another name for the bound variable, so we have $C \vee C$, and this implies $C$. So the premise is derivable, and $C$ follows. The variables $\vec{x}$ stay free all the time. They are parameters.
 :::
 
 ::: theorem thm:dial-pi2-conservation (The same $\Pi_2$ sentences) {lean="none: Mathlib has no intuitionistic arithmetic"}

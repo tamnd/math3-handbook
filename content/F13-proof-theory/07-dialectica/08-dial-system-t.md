@@ -8,7 +8,7 @@ Which functions on numbers can be written in System T? The recursor $R_{\mathbb{
 
 Let $t$ be a closed term of type $\mathbb{N}$. In this section a *step* is a β-step or a step of the recursor, at any place inside the term. By @thm:indt-system-t-sn each sequence of steps from $t$ ends.
 
-It ends at a numeral. To see this, let $t$ be a closed term of type $\mathbb{N}$ that allows no step. We use induction on $t$. The term $0$ is a numeral, and if $t = S s$, then $s$ is a numeral by the hypothesis. In all other cases $t$ begins with $\lambda y . \, s$ or with $R_\tau \, a \, g \, s$, and arguments may follow. A variable cannot stand at the beginning, since $t$ is closed. After $\lambda y . \, s$ there is an argument, since $t$ has type $\mathbb{N}$, and this allows a β-step. In $R_\tau \, a \, g \, s$ the term $s$ is a numeral by the hypothesis, and this allows a step of the recursor. So these cases do not occur.
+It ends at a numeral. A step keeps the type and brings in no new free variable, so the last term is again closed and of type $\mathbb{N}$. So let $t$ be a closed term of type $\mathbb{N}$ that allows no step. We use induction on $t$. The term $0$ is a numeral, and if $t = S s$, then $s$ is a numeral by the hypothesis. In all other cases $t$ begins with $\lambda y . \, s$ or with $R_\tau \, a \, g \, s$, and arguments may follow. A variable cannot stand at the beginning, since $t$ is closed. After $\lambda y . \, s$ there is an argument, since $t$ has type $\mathbb{N}$, and this allows a β-step. In $R_\tau \, a \, g \, s$ the term $s$ is a numeral by the hypothesis, and this allows a step of the recursor. So these cases do not occur.
 
 To prove for all $t$ that a sequence of steps leads to a numeral, one uses the method of Tait. For each type $\sigma$ one defines what it means that a term of this type is computable. The definition for $\sigma \to \tau$ has a quantifier over all computable terms of type $\sigma$. So the formula gets longer with the type, and no single formula of arithmetic covers all types. But one term $t$ has only finitely many parts, and these have finitely many types. So for one term the method is a proof in $\mathsf{PA}$.
 
@@ -71,7 +71,7 @@ For each single closed term $a$ of type $\mathbb{N}$, $\mathsf{PA}$ proves that 
 :::
 
 ::: proof
-By @thm:indt-system-t-sn some sequence of steps leads from $a$ to a numeral. A program can check this one sequence, so already $\mathsf{PRA}$ proves the first statement by a calculation.
+By @thm:indt-system-t-sn and the argument at the start of this section some sequence of steps leads from $a$ to a numeral. A program can check this one sequence, so already $\mathsf{PRA}$ proves the first statement by a calculation.
 
 For the second one suppose that $\mathsf{PA}$ proves the sentence. Consider the function $h$ with $h(n) = v + 1$, if $n$ is the code of a closed term $t$ of type $\mathbb{N} \to \mathbb{N}$ and $v$ is the value of $t \, \underline{n}$, and $h(n) = 0$ if $n$ is no such code. The program for $h$ searches for a sequence of steps from $t \, \underline{n}$ to a numeral. By our assumption and @lem:ptot-search $\mathsf{PA}$ proves that it halts on each input. By @thm:dial-system-t there is a closed term $t$ for $h$. Let $m$ be its code. Then $t \, \underline{m}$ has the value $h(m)$, and by the definition of $h$ this value plus 1 is $h(m)$. This is a contradiction.
 :::
