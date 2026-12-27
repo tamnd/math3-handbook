@@ -56,7 +56,7 @@ Trái: các nhóm con của $D_6$ chứa nhóm con ổn định $\langle \sigma 
 Cho $G$ tác động bắc cầu lên một tập $X$ với $|X| \ge 2$. Tác động là *nguyên thủy* nếu nó chỉ có các khối tầm thường, và là *không nguyên thủy* nếu ngược lại. Một **nhóm hoán vị nguyên thủy** là một nhóm con của $\operatorname{Sym}(X)$ có tác động lên $X$ là nguyên thủy.
 :::
 
-Từ nguyên thủy chỉ dùng cho các tác động bắc cầu. Một nhóm giữ cố định cả hai điểm của một tập hai điểm chỉ giữ nguyên các cách chia tầm thường, nhưng ta vẫn không gọi nó là nguyên thủy.
+Từ "nguyên thủy" chỉ dùng cho các tác động bắc cầu. Một nhóm giữ cố định cả hai điểm của một tập hai điểm chỉ giữ nguyên các cách chia tầm thường, nhưng ta vẫn không gọi nó là nguyên thủy.
 
 ::: corollary cor:prim-maximal (Nhóm con ổn định tối đại) {lean="none: Mathlib có điều này cho các tác động nguyên thủy của nó, và liên kết chưa được tạo"}
 Cho $G$ tác động bắc cầu lên $X$ với $|X| \ge 2$. Tác động là nguyên thủy khi và chỉ khi $G_x$ là một nhóm con tối đại của $G$.
@@ -70,7 +70,7 @@ Vậy phân loại các tác động nguyên thủy cũng là phân loại các 
 
 ::: proposition prop:prim-two-transitive (Hai nguồn nhóm nguyên thủy) {lean="none: Mathlib có phần thứ nhất, và liên kết chưa được tạo"}
 1. Một tác động 2-bắc cầu (@def:indr-doubly-transitive) là nguyên thủy.
-2. Một tác động bắc cầu trên một số nguyên tố điểm là nguyên thủy.
+2. Một tác động bắc cầu trên một tập có số điểm là số nguyên tố thì nguyên thủy.
 :::
 
 ::: proof

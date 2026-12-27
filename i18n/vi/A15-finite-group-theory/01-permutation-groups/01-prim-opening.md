@@ -53,7 +53,7 @@ Chương trình tìm được các quỹ đạo $12, 10, 8, 2, 2, 2$ và cấp $
 
 ## Các từ dùng trong cả chương
 
-*Mọi nhóm trong cuốn sách này đều hữu hạn, trừ khi có nói khác.* Mọi tập mà một nhóm tác động lên cũng hữu hạn, và ta luôn giả sử chúng khác rỗng. Nhóm tác động từ bên trái. Ta viết $gx$ cho ảnh của điểm $x$ dưới $g$, và viết $G_x$ cho nhóm con ổn định của $x$. Số điểm là *bậc* của tác động. Một *nhóm hoán vị* trên $X$ là một nhóm con của $\operatorname{Sym}(X)$, nhóm gồm mọi hoán vị của $X$. Một nhóm $G$ tác động lên $X$ cho ta một nhóm hoán vị, là ảnh của $G \to \operatorname{Sym}(X)$, và tác động là trung thành khi không phần tử nào khác 1 giữ cố định mọi điểm (@def:act-faithful). Một tác động là bắc cầu nếu nó chỉ có một quỹ đạo (@def:act-fixed-points).
+*Mọi nhóm trong cuốn sách này đều hữu hạn, trừ khi có nói khác.* Mọi tập mà một nhóm tác động lên cũng hữu hạn, và ta luôn giả sử chúng khác rỗng. Nhóm tác động từ bên trái. Ta ký hiệu ảnh của điểm $x$ dưới $g$ là $gx$, và ký hiệu nhóm con ổn định của $x$ là $G_x$. Số điểm là *bậc* của tác động. Một *nhóm hoán vị* trên $X$ là một nhóm con của $\operatorname{Sym}(X)$, nhóm gồm mọi hoán vị của $X$. Một nhóm $G$ tác động lên $X$ cho ta một nhóm hoán vị, là ảnh của $G \to \operatorname{Sym}(X)$, và tác động là trung thành khi không phần tử nào khác 1 giữ cố định mọi điểm (@def:act-faithful). Một tác động là bắc cầu nếu nó chỉ có một quỹ đạo (@def:act-fixed-points).
 
 Với một tập con $Y$ của $X$, có hai nhóm con ổn định. *Nhóm con ổn định từng điểm* $G_{(Y)}$ gồm các phần tử giữ cố định mỗi điểm của $Y$. *Nhóm con ổn định của tập* $G_{\{Y\}}$ gồm các phần tử $g$ với $gY = Y$. Nhóm thứ nhất chuẩn tắc trong nhóm thứ hai, vì nó là hạt nhân của tác động của $G_{\{Y\}}$ lên $Y$.
 

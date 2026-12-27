@@ -90,9 +90,9 @@ $$
 Vậy sau khi đổi tên các điểm bằng $f$, hoán vị $g$ là hoán vị mà $((g_1, \dots, g_k), \sigma)$ cảm sinh theo @eq:prim-wreath-action. Tác động của $K \wr P$ là trung thành: một phần tử giữ cố định mọi cặp $(i, b)$ có $\sigma = 1$ và mọi $g_j = 1$. Vậy $K \wr P$ là một nhóm hoán vị của tập các cặp, và nó chứa ảnh của $G$. Cấp của nó là $|K|^k |P|$, và khẳng định cuối cùng là định lý Lagrange.
 :::
 
-Với hai cách tráo hoàn hảo, $k = 6$ và $|B| = 2$, nên $K = S_2$. Chương trình tính nhóm trên sáu khối. Nhóm này có các quỹ đạo $6, 5, 4$ dọc theo chuỗi của nó và có cấp 120. Vậy cấp của nhóm các cách tráo chia hết $2^6 \cdot 120 = 7680$. Đây đúng là cấp mà chương trình đã tìm được, nên nhóm là cả tích vòng hoa $S_2 \wr P$. Mục 1.7 cho biết $P$ là nhóm nào. Với mọi cỡ của cỗ bài, người ta đã biết nhóm của hai cách tráo hoàn hảo [@diaconis1983].
+Với hai cách tráo hoàn hảo, $k = 6$ và $|B| = 2$, nên $K = S_2$. Chương trình tính nhóm trên sáu khối. Nhóm này có các quỹ đạo $6, 5, 4$ dọc theo chuỗi của nó và có cấp 120. Vậy nhóm của hai cách tráo này có cấp chia hết $2^6 \cdot 120 = 7680$. Số này đúng là cấp mà chương trình đã tìm được, nên nhóm là cả tích vòng hoa $S_2 \wr P$. Mục 1.7 cho biết $P$ là nhóm nào. Với mọi cỡ của cỗ bài, người ta đã biết nhóm của hai cách tráo hoàn hảo [@diaconis1983].
 
-Định lý này giải thích từ nguyên thủy. Một nhóm không nguyên thủy nằm trong một tích vòng hoa của các nhóm có bậc nhỏ hơn.
+Định lý này giải thích từ "nguyên thủy". Một nhóm không nguyên thủy nằm trong một tích vòng hoa của các nhóm có bậc nhỏ hơn.
 
 ::: check chk:prim-algorithm
 1. Chạy @alg:prim-minimal-block cho nhóm sinh bởi $t \mapsto t + 1$ trên $\mathbb{Z}/12$ với hai điểm 0 và 8. Có bao nhiêu cặp vào hàng đợi?

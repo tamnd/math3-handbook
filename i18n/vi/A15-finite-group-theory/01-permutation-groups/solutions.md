@@ -17,13 +17,13 @@ reviewed_by: ""
 ::: answer chk:prim-actions
 1. Mỗi nhóm con cho một tác động, vì các nhóm con liên hợp của một nhóm abel thì bằng nhau. Các nhóm con có các cấp 1, 2, 3, 4, 6 và 12, nên có sáu tác động. Một nhóm con $H$ của một nhóm abel giữ cố định mọi lớp kề của $H$. Vậy chỉ có tác động trên 12 điểm là trung thành.
 2. Nhóm con ổn định của một đỉnh có cấp 2 và không giữ cố định đỉnh nào khác. Vậy tâm hóa tử là tầm thường.
-3. Đặt $b = f(0)$. Khi đó $f(x) = 2x + b$. Ánh xạ $x \mapsto 2x$ là một tự đẳng cấu của $\mathbb{Z}/5$, và $f$ là tự đẳng cấu này rồi đến một phép tịnh tiến. Đẳng thức đã cho nói rằng $f$ liên hợp phép tịnh tiến theo 1 thành phép tịnh tiến theo 2.
+3. Đặt $b = f(0)$. Khi đó $f(x) = 2x + b$. Ánh xạ $x \mapsto 2x$ là một tự đẳng cấu của $\mathbb{Z}/5$, và $f$ là tự đẳng cấu này, tiếp theo là một phép tịnh tiến. Đẳng thức đã cho nói rằng $f$ liên hợp phép tịnh tiến theo 1 thành phép tịnh tiến theo 2.
 :::
 
 ::: answer chk:prim-blocks
 1. Gọi $\rho$ là phép quay đi một đỉnh và $\sigma$ là phép phản xạ giữ cố định 0 và 2. Các nhóm con chứa $\langle \sigma \rangle$ là $\langle \sigma \rangle$, $\langle \rho^2, \sigma \rangle$ và $D_4$. Các khối là $\{0\}$, $\{0, 2\}$ và cả tập.
 2. Nếu $B$ và $B'$ chứa $x$, chúng tương ứng với các nhóm con $H$ và $H'$ chứa $G_x$. Quỹ đạo của $x$ dưới $H \cap H'$ là một khối. Nó nằm trong $B \cap B'$, và một điểm $gx \in B \cap B'$ có $g \in H \cap H'$. Vậy nó là $B \cap B'$. Cỡ $|H \cap H' : G_x|$ của nó chia hết 3 và 4, nên giao là $\{x\}$.
-3. Nhóm $N$ bắc cầu trên 10 điểm, nên cấp của nó là một bội của 10. Định lý để lại 10, 20, 30 và 40.
+3. Nhóm $N$ bắc cầu trên 10 điểm, nên cấp của nó là một bội của 10. Theo định lý, chỉ còn các cấp 10, 20, 30 và 40.
 :::
 
 ::: answer chk:prim-algorithm
@@ -87,7 +87,7 @@ Vì $R$ bắc cầu và có các nhóm con ổn định tầm thường, @thm:pr
 :::
 
 ::: solution exr:prim-two-cosets
-Tập $G_x g G_x$ gồm các phần tử $a$ với $ax \in G_x(gx)$. Quả thật, $ax = hgx$ với $h \in G_x$ có nghĩa là $a \in hgG_x$. Vậy $G = G_x \cup G_xgG_x$ khi và chỉ khi mọi điểm $ax \ne x$ nằm trong quỹ đạo của $gx$ dưới $G_x$. Vì $G$ bắc cầu, các điểm $ax$ là mọi điểm của $X$. Vậy điều kiện nói rằng $G_x$ bắc cầu trên $X \setminus \{x\}$, và theo @lem:prim-one-point-more, điều này có nghĩa là $G$ là 2-bắc cầu.
+Tập $G_x g G_x$ gồm các phần tử $a$ với $ax \in G_x(gx)$. Quả thật, $ax = hgx$ với $h \in G_x$ có nghĩa là $a \in hgG_x$. Vậy $G = G_x \cup G_xgG_x$ khi và chỉ khi mọi điểm $ax \ne x$ nằm trong quỹ đạo của $gx$ dưới $G_x$. Vì $G$ bắc cầu, các điểm $ax$ là tất cả các điểm của $X$. Vậy điều kiện nói rằng $G_x$ bắc cầu trên $X \setminus \{x\}$, và theo @lem:prim-one-point-more, điều này có nghĩa là $G$ là 2-bắc cầu.
 :::
 
 ::: solution exr:prim-derived
@@ -163,7 +163,7 @@ Phép kiểm thử `TestTwoRandom` của gói `examples/A15/permgroup` làm vi�
 | bắc cầu và không nguyên thủy | 190 |
 | nguyên thủy, nhưng không phải $A_{12}$ hay $S_{12}$ | 16 |
 
-Vậy một nhóm khổng lồ xuất hiện trong khoảng 90 phần trăm các trường hợp, và cứ bốn nhóm khổng lồ thì ba nhóm là $S_{12}$. Điều này đúng như chờ đợi: hai hoán vị ngẫu nhiên cùng chẵn với xác suất $1/4$. Các nhóm không nguyên thủy có 17 cấp khác nhau, từ 48 đến $1036800 = 2 \cdot 720^2$, là cấp của $S_6 \wr S_2$. Trong 16 nhóm nguyên thủy, 15 nhóm có cấp 95040 của nhóm của hai cách tráo, và một nhóm có cấp 7920.
+Vậy một nhóm khổng lồ xuất hiện trong khoảng 90 phần trăm các trường hợp, và cứ bốn nhóm khổng lồ thì ba nhóm là $S_{12}$. Điều này đúng như chờ đợi: hai hoán vị ngẫu nhiên cùng chẵn với xác suất $1/4$. Các nhóm không nguyên thủy có 17 cấp khác nhau, từ 48 đến $1036800 = 2 \cdot 720^2$, là cấp của $S_6 \wr S_2$. Trong 16 nhóm nguyên thủy, 15 nhóm có cấp 95040 như nhóm của hai cách tráo, và một nhóm có cấp 7920.
 
 Để có giá trị chính xác, gọi $t_n$ là số cặp trong $S_n$ sinh ra một nhóm bắc cầu. Hãy xếp mọi cặp theo quỹ đạo của điểm 1. Nếu quỹ đạo này có $k$ điểm, thì có $\binom{n - 1}{k - 1}$ cách chọn nó. Khi đó
 $$
