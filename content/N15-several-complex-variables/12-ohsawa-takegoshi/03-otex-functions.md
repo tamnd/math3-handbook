@@ -68,9 +68,9 @@ $$ q \ge \lvert h'(T + \eta) \rvert \, e^{- \eta \lvert h'(T) \rvert} \, e^{h(T)
 For $\eta \to 0$ the right side tends to $\lvert h'(T) \rvert \, e^{h(T) - 2 g(T)}$. At $T$ this is $\frac{s'}{s} \cdot \frac1s \cdot \frac{s^2}{(s')^2} = \frac{1}{s'(T)} = \frac{1}{1 - e^{-T}} > 1$. So $q \ge 1$ for small $\eta$.
 :::
 
-The number $1/s'(T)$ is close to 1 for large $T$. So the bound 1 in @eq:otex-tail loses almost nothing, and this is why the constant of the theorem comes out sharp. The choice of $\chi_T$ is the best one too. By the Cauchy-Schwarz inequality
+The number $1/s'(T)$ is close to 1 for large $T$. So the bound 1 in @eq:otex-tail loses almost nothing, and this is why the constant of the theorem comes out sharp. The choice of $\chi_T$ is almost the best one. By the Cauchy-Schwarz inequality
 $$ 1 = \Bigl( \int \chi' \, dt \Bigr)^2 \le \int \frac{(\chi')^2}{h''} \, e^{2 g(T) - h} \, dt \cdot \int h'' \, e^{h - 2 g(T)} \, dt , $$
-with equality if $\chi'$ is proportional to $h'' e^{h - 2 g(T)}$.
+with equality if $\chi'$ is proportional to $h'' e^{h - 2 g(T)}$. For small $\eta$ the term $\mu b$ has almost the whole integral of $h_T''$ over $(T, T + \eta)$, and our $\chi_T$ is made with this term.
 
 ::: check chk:otex-functions
 1. Compute $h$ and $g$ at $t = 2$ to four decimals.

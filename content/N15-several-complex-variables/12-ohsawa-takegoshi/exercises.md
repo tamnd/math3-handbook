@@ -68,7 +68,7 @@ Define the functions $s$, $h$ and $g$ of @eq:otex-hg in Lean on all of $\mathbb{
 :::
 
 ::: exercise exr:otex-prekopa {level=3}
-Let $I \subseteq \mathbb{R}$ be an open interval, $\varphi \colon \mathbb{R}^n \times I \to \mathbb{R}$ convex and $J(t) = \int_{\mathbb{R}^n} e^{-\varphi(x, t)} \, dx$. Show the theorem of Prékopa [@prekopa1971]: either $J = \infty$ on $I$, or $-\log J$ is a convex function on $I$. *Hint:* on the set of all $(z, \tau)$ with $z_1 \cdots z_n \ne 0$ and $\operatorname{Re} \tau \in I$ use the weight $\varphi(\log \lvert z_1 \rvert, \ldots, \log \lvert z_n \rvert, \operatorname{Re} \tau) + 2 \sum \log \lvert z_j \rvert$. Extend the function 1 from a slice, and take a mean over rotations.
+Let $I \subseteq \mathbb{R}$ be an open interval, $\varphi \colon \mathbb{R}^n \times I \to \mathbb{R}$ convex and $J(t) = \int_{\mathbb{R}^n} e^{-\varphi(x, t)} \, dx$. Show the theorem of Prékopa [@prekopa1973, Theorem 6]: either $J = \infty$ on $I$, or $-\log J$ is a convex function on $I$. *Hint:* on the set of all $(z, \tau)$ with $z_1 \cdots z_n \ne 0$ and $\operatorname{Re} \tau \in I$ use the weight $\varphi(\log \lvert z_1 \rvert, \ldots, \log \lvert z_n \rvert, \operatorname{Re} \tau) + 2 \sum \log \lvert z_j \rvert$. Extend the function 1 from a slice, and take a mean over rotations.
 :::
 
 ::: exercise exr:otex-openness {level=3}

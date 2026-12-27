@@ -45,7 +45,7 @@ Let $\varphi$ be plurisubharmonic near $x \in \mathbb{C}^n$, and not $-\infty$ n
 2. If $\nu(\varphi, x) < 2$, then $e^{-\varphi}$ is integrable near $x$, so $\mathcal{I}(\varphi)_x = \mathcal{O}_x$.
 :::
 
-These bounds are due to Skoda [@skoda1972]. Part 1 follows from @lem:otex-lelong: near $x$ we have $e^{-\varphi} \ge c \lvert z - x \rvert^{-2n}$ with $c > 0$. For part 2 we need two lemmas. We take $x = 0$ and write $M(r)$ for the mean of $\varphi$ over the sphere $\lvert z \rvert = r$, and $M_w(r)$ for the mean over the circle of all $r e^{i \theta} w$, where $\lvert w \rvert = 1$. The sphere has the invariant measure $\sigma$ with total mass 1. Since $\sigma$ is invariant under $w \mapsto e^{i \theta} w$, we have
+These bounds are due to Skoda [@skoda1972a, Proposition 7.1]. Part 1 follows from @lem:otex-lelong: near $x$ we have $e^{-\varphi} \ge c \lvert z - x \rvert^{-2n}$ with $c > 0$. For part 2 we need two lemmas. We take $x = 0$ and write $M(r)$ for the mean of $\varphi$ over the sphere $\lvert z \rvert = r$, and $M_w(r)$ for the mean over the circle of all $r e^{i \theta} w$, where $\lvert w \rvert = 1$. The sphere has the invariant measure $\sigma$ with total mass 1. Since $\sigma$ is invariant under $w \mapsto e^{i \theta} w$, we have
 $$ M(r) = \int_{\lvert w \rvert = 1} M_w(r) \, d\sigma(w) . $$ {#eq:otex-circles}
 The functions $M_w$ increase with $r$. They are convex functions of $\log r$ or constant $-\infty$: for smooth $\varphi$ this is @eq:plsh-derivative, and in general we use the mollified functions. So $M$ has the same properties, and it is finite, because $\varphi$ is integrable near 0.
 
@@ -104,7 +104,7 @@ The derivative of $f$ is not 0 on $\overline{W_0}$, so near a zero we can take $
 The integral of $\lvert z^2 - w^3 \rvert^{-c}$ over the bidisc without the set $\delta_s(\Delta^2)$, $s = 2^{-k}$, divided by the integral over $W_0$, against the number $k$ of shells. For $c = 1$ it stays bounded, for $c = \frac53$ it grows linearly, and for $c = 1.8$ it grows exponentially.
 :::
 
-In the example the set of all $c$ with $f \in \mathcal{I}(c \psi)_x$ is open. Demailly asked whether this is always true. Guan and Zhou proved this *strong openness* [@guanzhou2015a]: for each open set $\Omega$ and $\varphi \in \operatorname{PSH}(\Omega)$
+In the example the set of all $c > 0$ with $1 \in \mathcal{I}(c \log \lvert f \rvert)_0$ is open. Demailly asked whether the set of all $c > 0$ with $g \in \mathcal{I}(c \psi)_x$ is open for each plurisubharmonic $\psi$ and each germ $g$ at $x$. Guan and Zhou proved this *strong openness* [@guanzhou2015a]: for each open set $\Omega$ and $\varphi \in \operatorname{PSH}(\Omega)$
 $$ \mathcal{I}(\varphi) = \bigcup_{\varepsilon > 0} \mathcal{I}((1 + \varepsilon) \varphi) . $$ {#eq:otex-openness}
 Hiep found a short proof from the extension theorem by induction on $n$ [@hiep2014]. @exr:otex-openness treats $n = 1$.
 

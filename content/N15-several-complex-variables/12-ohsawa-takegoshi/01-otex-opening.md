@@ -9,9 +9,9 @@ $$ \int_\Omega \lvert F \rvert^2 \, d\lambda \le C \int_{\Omega'} \lvert f \rver
 and which data does the number $C$ depend on? On the left $\lambda$ is the Lebesgue measure of $\mathbb{C}^n$. On the right it is the Lebesgue measure of $\mathbb{C}^{n-1}$, for the coordinates $z' = (z_1, \ldots, z_{n-1})$.
 
 ::: example ex:otex-product (A product)
-Let $\Omega = \Omega' \times D$ with a bounded domain $D \subset \mathbb{C}$ that contains 0. The constant extension $F(z', z_n) = f(z')$ satisfies @eq:otex-question with $C = \lambda(D)$. It need not be the best extension: for the disc $D$ with center $\frac12$ and radius 1 we find $C = \frac{9}{16} \pi$ in @exr:otex-capacity-disc.
+Let $\Omega = \Omega' \times D$ with bounded domains $\Omega' \subset \mathbb{C}^{n-1}$ and $D \subset \mathbb{C}$, where $0 \in D$. The constant extension $F(z', z_n) = f(z')$ satisfies @eq:otex-question with $C = \lambda(D)$. It need not be the best extension: for the disc $D$ with center $\frac12$ and radius 1 we find $C = \frac{9}{16} \pi$ in @exr:otex-capacity-disc.
 
-Now let $D = D(0, R)$. Then no number $C < \pi R^2$ works. Let $F$ be an extension with a finite integral. For almost all $z'$ the function $F(z', \cdot)$ is in $A^2(D)$, and @prop:hsev-mean and the Cauchy-Schwarz inequality give
+Now let $D = D(0, R)$. Then no number $C < \pi R^2$ works for $f \ne 0$. Let $F$ be an extension with a finite integral. For almost all $z'$ the function $F(z', \cdot)$ is in $A^2(D)$, and @prop:hsev-mean and the Cauchy-Schwarz inequality give
 $$ \lvert f(z') \rvert^2 = \lvert F(z', 0) \rvert^2 \le \frac{1}{\pi R^2} \int_D \lvert F(z', z_n) \rvert^2 \, d\lambda(z_n) . $$
 We integrate over $z'$, and this gives $\int_\Omega \lvert F \rvert^2 \ge \pi R^2 \int_{\Omega'} \lvert f \rvert^2$.
 :::

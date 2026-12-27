@@ -27,7 +27,7 @@ After this chapter you can:
 
 From the earlier chapters we use:
 
-- Chapter 1: @prop:hsev-mean, @eq:hsev-l2-bound and @thm:hsev-montel;
+- Chapter 1: @prop:hsev-mean, @eq:hsev-l2-mean, @eq:hsev-l2-bound and @thm:hsev-montel;
 - Chapter 4: @prop:plsh-subharmonic with @eq:plsh-derivative and @eq:plsh-regular, @prop:plsh-calculus, @eq:plsh-levi-chi, @prop:plsh-operations, @thm:plsh-exhaustion;
 - Chapter 5: @lem:dbar-levi-norm, @def:dbar-minimal, @thm:dbar-hormander, @thm:dbar-singular, @thm:dbar-smooth, @lem:dbar-vanish;
 - Chapter 11: @thm:berg-kernel, @thm:berg-transform, @prop:berg-weight, @eq:berg-annulus.

@@ -35,9 +35,13 @@ for all small $r$. Let $\{z_0\} \times \overline{D}(0, r) \subset \Omega$ and $K
 
 **Step 3: extension.** Let $f \in A^2(\Omega_0, \varphi_0)$ have norm 1 and $\lvert f(z_0) \rvert^2 = K_0(z_0, z_0)$. We apply @thm:otex-extension to $\Omega \cap (\mathbb{C}^n \times D(0, r))$, with $t$ as the last coordinate. By @ex:otex-disc there is a holomorphic $F$ with $F(z, 0) = f(z)$ and
 $$ \int_{D(0, r)} N(t) \, d\lambda(t) \le \pi r^2 , \qquad N(t) = \int_{\Omega_t} \lvert F(z, t) \rvert^2 e^{-\varphi_t(z)} \, d\lambda(z) . $$ {#eq:otex-mean-norm}
-The function $F(z_0, t)$ is not 0 for almost all $t$, since $F(z_0, 0) \ne 0$. For almost all $t$ also $0 < N(t) < \infty$, and then
-$$ k(z_0, t) \ge \log \lvert F(z_0, t) \rvert^2 - \log N(t) . $$
-We take the mean over $D(0, r)$. The mean of $\log \lvert F(z_0, t) \rvert^2$ is at least its value $k(z_0, 0)$ at $t = 0$, by @eq:plsh-area-mean. By Jensen's inequality the mean of $\log N$ is at most the logarithm of the mean of $N$, and this is at most $\log 1 = 0$. This proves @eq:otex-area.
+**Step 4: logarithms.** The set $\{z_0\} \times \overline{D}(0, r)$ is compact. So there are a polydisc $P$ with center $z_0$ and a number $C$ with $P \times \overline{D}(0, r) \subset \Omega$ and $\varphi \le C$ on this set. By @eq:hsev-l2-mean on $P$
+$$ \lvert F(z_0, t) \rvert^2 \le C' \, N(t) \quad \text{for } \lvert t \rvert < r , \qquad C' = \frac{e^C}{\lambda(P)} . $$ {#eq:otex-point-norm}
+Let $u(t) = \log \lvert F(z_0, t) \rvert^2$. This is subharmonic on $D(0, r)$, and $u(0) = k(z_0, 0)$ is finite. By @eq:plsh-area-mean $\pi \varrho^2 u(0) \le \int_{D(0, \varrho)} u \, d\lambda$ for $0 < \varrho < r$. The positive part of $u$ is at most $\lvert F(z_0, t) \rvert^2$, which is integrable by @eq:otex-point-norm and @eq:otex-mean-norm. So the integrals of $\lvert u \rvert$ over $D(0, \varrho)$ are bounded. Hence $u$ is integrable on $D(0, r)$, and $\varrho \to r$ shows that its mean over $D(0, r)$ is at least $u(0)$.
+
+The function $\log N$ is integrable too, since $u - \log C' \le \log N \le N$. For almost all $t$ we have $0 < N(t) < \infty$, and then
+$$ k(z_0, t) \ge u(t) - \log N(t) . $$
+We take the mean over $D(0, r)$. The mean of $u$ is at least $k(z_0, 0)$. By Jensen's inequality the mean of $\log N$ is at most the logarithm of the mean of $N$, and this is at most $\log 1 = 0$. This proves @eq:otex-area.
 :::
 
 ::: example ex:otex-slices (Slices of a ball)
@@ -52,7 +56,7 @@ Left: the domain $\lvert z \rvert^2 < e^{-\lvert t \rvert^2}$ in the plane of $\
 
 ## A vector bundle
 
-Let $\Omega = \Omega_0 \times U$ with a bounded pseudoconvex $\Omega_0 \subset \mathbb{C}^n$ and an open $U \subseteq \mathbb{C}^m$, and let $\varphi$ be plurisubharmonic and smooth up to the boundary. Then the spaces $A^2(\Omega_0, \varphi_t)$ are equal as sets, and only the norm depends on $t$. Berndtsson proved that this bundle of Hilbert spaces over $U$ has positive curvature in the sense of Nakano [@berndtsson2009]. One consequence needs no curvature: if functionals $\xi_t$ on $A^2(\Omega_0, \varphi_t)$ depend holomorphically on $t$, then $\log \lVert \xi_t \rVert$ is plurisubharmonic. For $f \mapsto f(z)$ this is our theorem, since the square of the norm is $K_t(z, z)$.
+Let $\Omega = \Omega_0 \times U$ with a bounded pseudoconvex $\Omega_0 \subset \mathbb{C}^n$ and an open $U \subseteq \mathbb{C}^m$, and let $\varphi$ be plurisubharmonic and smooth up to the boundary. Then the spaces $A^2(\Omega_0, \varphi_t)$ are equal as sets, and only the norm depends on $t$. Berndtsson proved that this bundle of Hilbert spaces over $U$ has curvature at least 0 in the sense of Nakano, and positive curvature if $\varphi$ is strictly plurisubharmonic [@berndtsson2009]. One consequence needs no curvature: if functionals $\xi_t$ on $A^2(\Omega_0, \varphi_t)$ depend holomorphically on $t$, then $\log \lVert \xi_t \rVert$ is plurisubharmonic. For $f \mapsto f(z)$ this is our theorem, since the square of the norm is $K_t(z, z)$.
 
 There is also a way back. Berndtsson and Lempert proved the extension theorem with the best constant from results on variation [@berndtssonlempert2016]. @exr:otex-sublevel uses their idea for one inequality.
 

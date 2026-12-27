@@ -20,7 +20,7 @@ G6 constructs Green's function on a Riemann surface with Perron's method, and it
 
 ## Other books
 
-Demailly's book [@demailly2012] has chapters on Lelong numbers and on estimates in $L^2$. The survey of Błocki [@blocki2014a] is short, and it proves the extension theorem with some constant.
+Demailly's book [@demailly2012] has chapters on Lelong numbers and on estimates in $L^2$. The survey of Błocki [@blocki2014a] proves the extension theorem with some constant and explains the way to the best one.
 
 ## Lean
 
