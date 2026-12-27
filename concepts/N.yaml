@@ -16312,3 +16312,53 @@
   home: N15/04-pseudoconvexity/08-plsh-tubes
   prerequisites: [pseudoconvex-domain, reinhardt-domain]
   mathlib: none
+- id: weighted-l2-form
+  term:
+    en: 'weighted $L^2$ space of forms'
+    vi: 'không gian $L^2$ có trọng của các dạng'
+  forms:
+    en: ['weighted $L^2$ spaces of forms']
+    vi: []
+  home: N15/05-l2-estimates/04-dbar-weights
+  prerequisites: [form-of-type-pq, closed-operator]
+  mathlib: none
+- id: minimal-solution-dbar
+  term:
+    en: 'minimal solution of the $\bar\partial$-equation'
+    vi: 'nghiệm có chuẩn nhỏ nhất của phương trình $\bar\partial$'
+  forms:
+    en: []
+    vi: []
+  home: N15/05-l2-estimates/04-dbar-weights
+  prerequisites: [weighted-l2-form, dbar-equation]
+  mathlib: none
+- id: friedrichs-commutator-lemma
+  term:
+    en: Friedrichs' lemma on commutators
+    vi: bổ đề Friedrichs về hoán tử
+  forms:
+    en: []
+    vi: []
+  home: N15/05-l2-estimates/05-dbar-density
+  prerequisites: [mollifier, weighted-l2-form]
+  mathlib: none
+- id: bochner-kodaira-identity-flat
+  term:
+    en: 'basic identity for the $\bar\partial$-complex'
+    vi: 'đồng nhất thức cơ bản cho phức $\bar\partial$'
+  forms:
+    en: []
+    vi: []
+  home: N15/05-l2-estimates/06-dbar-identity
+  prerequisites: [levi-form, weighted-l2-form]
+  mathlib: none
+- id: hormander-l2-theorem
+  term:
+    en: 'Hörmander''s $L^2$ theorem'
+    vi: 'định lý $L^2$ của Hörmander'
+  forms:
+    en: []
+    vi: []
+  home: N15/05-l2-estimates/07-dbar-theorem
+  prerequisites: [bochner-kodaira-identity-flat, friedrichs-commutator-lemma, pseudoconvex-domain, hilbert-adjoint, riesz-frechet-theorem]
+  mathlib: none

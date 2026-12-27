@@ -2525,6 +2525,8 @@ symbols:
         meaning: the Hilbert symbol of two nonzero elements of a local field, 1 or -1, as (a, b)
       - scope: G17/03-growth
         meaning: 'the element of the first level stabilizer of Grigorchuk''s group with the parts g_0 and g_1'
+      - scope: N15/05-l2-estimates
+        meaning: 'the inner product of two functions or forms in a weighted space, linear in the second place, as (g, f)'
   - latex: '\lim_{x \to .} .'
     meaning: the limit of the function f at a, as \lim_{x \to a} f(x); with a^+ or a^- the one-sided limits, with \infty the limit at infinity
     concept: function-limit
@@ -3125,6 +3127,8 @@ symbols:
         meaning: 'the p-norm of a signal, named by its subscript, with the supremum for \infty'
       - scope: N16/11-multiple-recurrence
         meaning: 'the norm of L^2 for the conditional measure \mu_x, as \lVert f \rVert_x'
+      - scope: N15/05-l2-estimates
+        meaning: 'the norm of a form in the L^2 space with the weight \varphi, as \lVert f \rVert_\varphi'
   - latex: 'B_{.} .'
     meaning: the Bernstein polynomial of degree n of a function f on [0, 1], as B_n f
     concept: bernstein-polynomial
@@ -3658,6 +3662,8 @@ symbols:
         meaning: 'the number (3 - \sqrt{5})/2 = 2 - \varphi, for the golden ratio \varphi'
       - scope: C9/11-post-quantum
         meaning: 'an element of order 2n in Z_q, so a root of X^n + 1'
+      - scope: N15/05-l2-estimates
+        meaning: 'a smooth function with e^\psi at least the squares of the slopes of all cut-off functions'
   # D1 Discrete Mathematics, Chapter 7
   - latex: '[x^n]'
     meaning: the coefficient of x^n in a formal power series, as [x^n] A(x)
@@ -4394,6 +4400,8 @@ symbols:
         meaning: 'the automorphism of the unit ball that exchanges a and 0, as \varphi_a'
       - scope: N15/04-pseudoconvexity
         meaning: 'a disc of a continuous family of discs, as \varphi_t'
+      - scope: N15/05-l2-estimates
+        meaning: 'one of the three weights of the spaces for functions, (0, 1)-forms and (0, 2)-forms, as \varphi_1'
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -6685,6 +6693,8 @@ symbols:
     local:
       - scope: G7/03-morphisms-rational-maps
         meaning: the domain of definition of a rational map, the largest open set on which it is a morphism
+      - scope: N15/05-l2-estimates
+        meaning: 'the domain of an operator between Hilbert spaces, a subspace, as \operatorname{dom} T'
   - latex: '\operatorname{ran} .'
     meaning: the range of a relation R, the set of the second coordinates of its pairs
     concept: range
@@ -8442,6 +8452,8 @@ symbols:
         meaning: 'the formula that describes the finite structure \mathfrak{D}, as \delta_{\mathfrak{D}}'
       - scope: N15/03-domains-of-holomorphy
         meaning: 'the distance to the boundary in polydiscs of shape r, as \delta_r(z), and its least value on a set M, as \delta_r(M)'
+      - scope: N15/05-l2-estimates
+        meaning: 'the operator e^\varphi \partial_j e^{-\varphi}, as \delta_j'
   # G2 Classical Geometry, Chapter 3: Isometries of space
   - latex: '\left\{., .\right\}'
     meaning: the Schläfli symbol {p, q} of a regular polyhedron with p-gons as faces and q faces at each vertex
@@ -8697,6 +8709,8 @@ symbols:
         meaning: 'the opening of a crack, as \delta(x)'
       - scope: N15/08-analytic-sets
         meaning: 'the discriminant of the Weierstrass polynomial of the first dependent coordinate, a function of z'''
+      - scope: N15/05-l2-estimates
+        meaning: 'the operator e^\varphi \partial e^{-\varphi} on functions of one complex variable'
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -10763,6 +10777,8 @@ symbols:
         meaning: 'the edge Omega_c of a filter in continuous time'
       - scope: G13/10-smooth-morphisms
         meaning: 'the module of Kähler differentials \Omega_{B/A} of an algebra, or the sheaf of differentials \Omega_{X/S} of a morphism of schemes'
+      - scope: N15/05-l2-estimates
+        meaning: 'the sublevel set of the points where an exhaustion function p is less than a, as \Omega_a'
   # F5 Computability, Chapter 13
   - latex: 'x_{.}(.)'
     meaning: the Pell sequence x_n(a), with x_n(a) + y_n(a) sqrt(a^2 - 1) = (a + sqrt(a^2 - 1))^n
@@ -19931,6 +19947,9 @@ symbols:
   - latex: 'T^*'
     meaning: 'the smallest integer for which the program for jobs on machines has a solution'
     volume: C7
+    local:
+      - scope: N15/05-l2-estimates
+        meaning: 'the adjoint of a closed and densely defined operator T between Hilbert spaces'
   # N15 Several Complex Variables, Chapter 8
   - latex: '\mathcal{V}(.)'
     meaning: 'the germ of the common zeros of an ideal of germs of holomorphic functions, as \mathcal{V}(I)'
@@ -19955,4 +19974,16 @@ symbols:
   - latex: 'G_v'
     meaning: 'the Hartogs domain of a function v on G'
     concept: hartogs-domain-radius
+    volume: N15
+  # N15 Several Complex Variables, Chapter 5
+  - latex: 'L^2_{(0,q)}(., .)'
+    meaning: 'the forms of type (0, q) on an open set with a finite norm for a weight, as L^2_{(0,q)}(\Omega, \varphi)'
+    concept: weighted-l2-form
+    volume: N15
+  - latex: '\eta_\nu'
+    meaning: 'cut-off functions that are 1 on larger and larger compact sets'
+    volume: N15
+  - latex: '\lvert f \rvert_\varphi^2'
+    meaning: 'the square of the size of a (0, 1)-form f for the inverse of the Levi matrix of \varphi'
+    concept: hormander-l2-theorem
     volume: N15

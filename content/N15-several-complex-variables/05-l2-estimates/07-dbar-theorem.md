@@ -22,7 +22,7 @@ $$ [v, v] = \sum_{j=1}^n \bar f_j \, v_j = \lvert f \rvert_\varphi^2 . $$
 Now @eq:dbar-levi-cauchy is the Cauchy-Schwarz inequality $\lvert [v, g] \rvert^2 \le [v, v] \, [g, g]$. For $g = v$ both sides are equal. For $g = f$ we get $\lvert f \rvert^4 \le \lvert f \rvert_\varphi^2 \, \Lambda \, \lvert f \rvert^2$.
 :::
 
-So $\lvert f \rvert_\varphi^2$ is also the maximum of $\lvert \sum \bar f_j g_j \rvert^2 / L_\varphi(z; g)$ over $g \ne 0$. So $\lvert f \rvert_\varphi$ gets smaller if the Levi form gets larger.
+So $\lvert f \rvert_\varphi^2$ is also the maximum of $\lvert \sum \bar f_j g_j \rvert^2 / L_\varphi(z; g)$ over $g \ne 0$. Hence $\lvert f \rvert_\varphi$ gets smaller if the Levi form gets larger.
 
 ## The theorem
 
