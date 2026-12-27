@@ -4,7 +4,7 @@ title: From the program to numbers
 
 ## An answer that is nearly right
 
-The optimal vectors of the cycle with five vertices have the coordinate $\cos 144^\circ = -\frac{1 + \sqrt5}{4}$. This is not a fraction, so no machine that computes with fractions can print an exact solution. In the matrix of a solver the diagonal is only close to 1, and the smallest eigenvalue can be a little below 0.
+The optimal vectors of the cycle with five vertices have the coordinate $\cos 144^\circ = -\frac{1 + \sqrt5}{4}$. The value $\frac58 (5 + \sqrt5)$ is not a fraction either, so no machine that computes with fractions can print an exact solution. In the matrix of a solver the diagonal is only close to 1, and the smallest eigenvalue can be a little below 0.
 
 How long does this take? We state the known result without proof. Let the weights be rational numbers $w \ge 0$ with the sum $W$, and let $\varepsilon > 0$ be rational. Then a symmetric matrix $\tilde X$ with rational entries and
 $$ \lvert \tilde x_{ii} - 1 \rvert \le \varepsilon \text{ for all } i , \qquad \tilde X + \varepsilon I \succeq 0 , \qquad \sum_{ij} w_{ij} \frac{1 - \tilde x_{ij}}{2} \ge \operatorname{sdp}(G, w) - \varepsilon W $$ {#eq:sdpr-inexact}
@@ -54,7 +54,7 @@ Take an optimal solution $X$ with the smallest rank $r$. Suppose that $\frac{r(r
 
 An optimal solution as in the theorem is a **low-rank solution**. For the largest cut there is one equation $x_{ii} = 1$ for each vertex, so $m = n$. Then $r^2 < r(r + 1) \le 2n$, and vectors in fewer than $\sqrt{2n}$ dimensions are enough. For $n = 100$ this is $r \le 13$. For $n = 5$ it is $r \le 2$, which agrees with the vectors in the plane.
 
-The rank 1 would be a cut, and the theorem does not promise it. If @eq:sdpr-cut-program had an optimal solution of rank 1 for each graph, a fast method would solve an NP-hard problem.
+The rank 1 would be a cut, and the theorem does not promise it. For the triangle no optimal solution has rank 1, since $\frac94$ is larger than each cut.
 
 ::: check chk:sdpr-solve
 1. A solver returns numbers close to 1 on the diagonal, and its matrix has the smallest eigenvalue $-10^{-3}$. Its value is 50.02. Is 50.02 an upper bound for the largest cut?

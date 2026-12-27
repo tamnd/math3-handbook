@@ -31,7 +31,7 @@ More digits come from halving the interval: $\theta^* = 133.5634\ldots$ degrees 
 The solid curve is what the program counts for an edge, $\frac12 (1 - \cos\theta)$. The dashed line is the probability $\theta / \pi$ that the plane separates the edge. The dotted line is $\theta / (\alpha_{\mathrm{GW}} \pi)$. It touches the solid curve at 133.56 degrees, and it is nowhere below this curve.
 :::
 
-The mean over all edges is only as bad as $\alpha_{\mathrm{GW}}$ if nearly all edges have an angle near $\theta^*$. @exr:sdpr-near-bipartite shows a better result for graphs that are nearly bipartite.
+The mean over all edges is only as bad as $\alpha_{\mathrm{GW}}$ if nearly all of the value of the program comes from edges with an angle near $\theta^*$. @exr:sdpr-near-bipartite shows a better result for graphs that are nearly bipartite.
 
 ## A bound from an eigenvalue
 

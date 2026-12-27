@@ -42,7 +42,7 @@ $$ 1 - \frac\theta\pi \ge \alpha_{\mathrm{GW}} \, \frac{1 - \cos(\pi - \theta)}{
 *The sum.* All factors in @eq:sdpr-split and all weights are at least 0. So the expected weight is at least $\alpha_{\mathrm{GW}} \sum_l w_l p_l(v) = \alpha_{\mathrm{GW}} Z$. The last sentence holds because truth values are a feasible solution of the program with $v_i = \pm v_0$. Clauses that are always true add the same weight on both sides, and $\alpha_{\mathrm{GW}} < 1$.
 :::
 
-The better of two coins in Section 10.4 reached $\frac34$ for all clauses (@thm:lpro-max-sat). For clauses with at most two literals we now have $0.878$. The largest cut is a special case: for an edge $ij$ take the two clauses "$x_i$ or $x_j$" and "$\neg x_i$ or $\neg x_j$". If the edge is cut, both are true, and otherwise exactly one of them.
+The better of two coins in Section 10.4 reached $\frac34$ for all clauses (@thm:lpro-max-sat). For clauses with at most two literals we now have $0.878$. The largest cut is a special case: for an edge $ij$ take the two clauses "$x_i$ or $x_j$" and "$\neg x_i$ or $\neg x_j$". If the edge is cut, both are true, and otherwise exactly one of them. So the clauses count the total weight plus the cut, and a ratio for the clauses is not the same ratio for the cut.
 
 ::: check chk:sdpr-two-sat
 1. Write the clause "$\neg x$ or $\neg y$" with $v_0, v_1, v_2$. Check the four cases with $v_i = \pm v_0$.

@@ -20,7 +20,7 @@ Is a vector coloring perhaps the same as a coloring? In the plane it is, see @ex
 The Grötzsch graph has 11 vertices: a cycle $x_1, \dots, x_5$, a vertex $y_i$ joined to the two neighbors of $x_i$ in the cycle, and a vertex $z$ joined to all $y_i$. It has no coloring with three colors (@exr:col-mycielski). But it has a vector coloring in $\mathbb{R}^3$. Let $p_i$ be the point at the angle $144^\circ \cdot i$ on the unit circle of the plane, and take $(p_i, 0)$ for $x_i$, $\bigl( \frac{\sqrt3}{2} p_i, \frac12 \bigr)$ for $y_i$ and $(0, 0, -1)$ for $z$. The edges $x_i x_{i+1}$ have $\cos 144^\circ = -0.809\ldots$ The edges from $y_i$ to $x_{i \pm 1}$ have $\frac{\sqrt3}{2} \cos 144^\circ = -0.700\ldots$ The edges $y_i z$ have exactly $-\frac12$.
 :::
 
-So the vector coloring is a relaxation of the coloring. It is a vector program: minimize a number $t$ subject to $v_i \cdot v_j \le t$ for each edge and $v_i \cdot v_i = 1$. For a graph with three colors the smallest $t$ is at most $-\frac12$. By the results in Section 11.5 a solver finds in polynomial time unit vectors with
+So the vector coloring is a relaxation of the coloring. It is a vector program: minimize a number $t$ subject to $v_i \cdot v_j \le t$ for each edge and $v_i \cdot v_i = 1$. For a graph with three colors the smallest $t$ is at most $-\frac12$. The methods named in Section 11.5 solve this program too. We use from there, without proof, that they find in polynomial time unit vectors with
 $$ v_i \cdot v_j \le -\tfrac12 + \eta \quad \text{for each edge } ij $$ {#eq:sdpr-nearly}
 for each rational $\eta > 0$ that we name. The repair in @prop:sdpr-accuracy with $\varepsilon = \frac\eta3$ changes no entry by more than $\frac{2\eta}{3}$, and the solver itself loses at most $\frac\eta3$.
 

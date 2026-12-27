@@ -69,12 +69,12 @@ Let $w$ be real weights on the edges of a graph.
 $$ \sum_i y_i - \frac14 \sum_{i,j} l_{ij} \, v_i \cdot v_j = \sum_{i,j} m_{ij} \, v_i \cdot v_j = \sum_{k} \sum_{i,j} m_{ij} \, v_i(k) v_j(k) \ge 0 , $$ {#eq:sdpr-weak}
 because each inner sum is the quadratic form of $M$ at one vector.
 
-*Part 2.* The matrix $X = I$ is positive definite and has ones on the diagonal: all vectors are orthogonal. In the dual, let all $y_i$ be larger than $\frac14 \lambda_{\max}(L)$. Then the eigenvalues of $M$ are positive. The rest is @thm:ipm-sdp-duality, where our maximum is the minimum with the matrix $-\frac14 L$.
+*Part 2.* The matrix $X = I$ is positive definite and has ones on the diagonal: all vectors are orthogonal. In the dual, let all $y_i$ be equal to one number larger than $\frac14 \lambda_{\max}(L)$. Then the eigenvalues of $M$ are positive. The rest is @thm:ipm-sdp-duality, where our maximum is the minimum with the matrix $-\frac14 L$.
 
 *Part 3.* The left side of @eq:sdpr-weak is 0 now. So for each $k$ the vector $(v_1(k), \dots, v_n(k))$ has the value 0 in the quadratic form of $M \succeq 0$, and hence $M$ sends it to 0. The row $i$ of these equations says $(y_i - \frac14 d_i) v_i + \frac14 s_i = 0$. The number $y_i - \frac14 d_i$ is a diagonal entry of $M$, so it is at least 0. Taking lengths gives $y_i - \frac14 d_i = \frac14 \lVert s_i \rVert$.
 :::
 
-Part 3 has a picture. In an optimal solution each vector points exactly against the sum of its neighbors. Section 11.9 builds a solver and a certificate from this.
+Part 3 has a picture. In an optimal solution each vector points exactly against the weighted sum of its neighbors, if this sum is not 0. Section 11.9 builds a solver and a certificate from this.
 
 For the triangle, $d_i = 2$, and $s_i = v_j + v_k = -v_i$ has the length 1. So $y_i = \frac34$ for all three vertices, with the sum $\frac94$.
 

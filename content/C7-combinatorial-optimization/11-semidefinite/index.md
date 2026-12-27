@@ -12,7 +12,7 @@ For a large graph, nobody knows a fast method that finds the largest cut. @fig:s
 
 Arrows are easier than rooms. The best arrangement is the solution of a semidefinite program, and such programs are solved fast. Its value is an upper bound for every split. Then we must come back from arrows to rooms. For this we draw a line through the center at random. In more dimensions the line is a plane.
 
-In 1994 Goemans and Williamson found out how little this costs. The random plane gives in the mean more than 0.878 times the upper bound, for each graph and for all weights that are not negative. Before them, no method was known with a better constant than $\frac12$, which a coin reaches too.
+In 1994 Goemans and Williamson found out how little this costs. The random plane gives in the mean at least 0.878 times the upper bound, for each graph and for all weights that are not negative. Before them, no method was known with a better constant than $\frac12$, which a coin reaches too.
 
 ## Goals
 

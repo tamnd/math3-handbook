@@ -34,7 +34,7 @@ How do we get rooms from the arrows? Draw a line through the center in a random 
 
 Two arrows with an angle of 144 degrees are separated by the line with the probability $\frac{144}{180} = \frac45$. In the mean the line separates $5 \cdot \frac45 = 4$ pairs. No split has more than four, so each line that misses the five arrows must separate exactly four pairs.
 
-In general a random line is not perfect. The quotient of the mean 4 and the bound 4.5225 is $0.8844\ldots$ The next two sections prove that it is never below 0.878, for all graphs and all weights $w \ge 0$.
+In general a random line is not perfect. The quotient of the mean 4 and the bound 4.5225 is $0.8844\ldots$ Sections 11.3 and 11.4 prove that it is never below 0.878, for all graphs and all weights $w \ge 0$.
 
 ::: check chk:sdpr-opening
 1. Three people dislike each other. Which arrows would you give them? Find the value of the program over vectors for your arrows, the expected number of separated pairs for a random line, and the largest cut.
