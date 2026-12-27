@@ -63,10 +63,9 @@ for lg in LOGS:
 assert [round(D[j], 5) for j in (0, 2, 4, 6, 8)] == [0.18195, 0.13141, 0.10574, 0.08946, 0.08]
 assert all(D[j] > D[j + 1] for j in range(8))
 
-ALT = ("Two panels. (a) Bars of the law of the number of cycles for n = 1000, from 1 to 18, with their top near 8, "
-       "and a dashed normal bell that follows them closely. (b) Two falling rows of points against log10 n from 1 "
-       "to 5: the distance from the normal law falls from 0.18 to 0.08, and the Lyapunov ratio falls from 0.56 "
-       "to 0.29.")
+ALT = ("Two panels. (a) Bars of the law of the number of cycles for n = 1000, from 1 to 18, with their top at 7, and "
+       "a dashed normal bell that follows them closely. (b) Two falling rows of points against log10 n from 1 to 5: "
+       "the distance from the normal law falls from 0.18 to 0.08, and the Lyapunov ratio falls from 0.56 to 0.29.")
 
 
 @figure("p3-lind-opening", size=(FULL, 2.0), panels=2, share=False, aspect="auto", alt=ALT)

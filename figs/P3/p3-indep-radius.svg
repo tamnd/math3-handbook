@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.99pt" height="136.35pt" viewBox="0 0 380.99 136.35">
 <!-- figure p3-indep-radius from figs/P3/p3-indep-radius.py, function radius; fig:indep-radius -->
-<metadata id="m3-figure">{"name": "p3-indep-radius", "source": "figs/P3/p3-indep-radius.py", "function": "radius", "labels": ["fig:indep-radius"], "sha256": "b7b1be36f1d40d39bb2852e2f94c42b264a4a9654d89c347b118dc836cf5a7de", "alt": "Against log10 N from 1 to 4, twenty thin curves that start spread between about 0.9 and 1 at N = 10 and close in on the dashed level 1 as N grows."}</metadata>
+<metadata id="m3-figure">{"name": "p3-indep-radius", "source": "figs/P3/p3-indep-radius.py", "function": "radius", "labels": ["fig:indep-radius"], "sha256": "741ad5ca0074ffd541075063d78196ebcbcf0e6a412c822469f625acc39fb708", "alt": "Against log10 N from 1 to 4, twenty thin curves that start spread between about 0.87 and 1.07 at N = 10 and close in on the dashed level 1 as N grows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
