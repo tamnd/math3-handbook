@@ -29,7 +29,7 @@ For the second form let $q(z) = z^n \overline{p(z)}$ on the circle. This is the 
 
 With $n$ the set of the polynomials $q$ grows. So the quotients decrease,
 $$ a_0 = \frac{D_1(a)}{D_0(a)} \ge \frac{D_2(a)}{D_1(a)} \ge \frac{D_3(a)}{D_2(a)} \ge \cdots > 0 , $$
-and they have a limit. This limit is the infimum of $\int |q|^2 a \, dm$ over all polynomials $q$ with $q(0) = 1$.
+and they have a limit. This limit is the infimum of $\int |q|^2 a \, dm$ over all polynomials $q$ with $q(0) = 1$. @fig:tplz-minimum shows two of the best polynomials.
 
 ::: figure fig:tplz-minimum {fig=n24-tplz-minimum width=0.85}
 The symbol $a(e^{i\theta}) = \frac52 - 2\cos\theta$ and the functions $|p|^2$ for the best polynomials of degree 1 and 4. The best polynomial is large where $a$ is small. The dashed curve is $\frac{2}{a}$.
@@ -43,7 +43,7 @@ $$ \lim_{n \to \infty} \frac{D_{n+1}(a)}{D_n(a)} = \lim_{n \to \infty} D_n(a)^{1
 :::
 
 ::: proof
-The second limit follows from the first one, since $D_n(a)$ is the product of the first $n$ quotients: the means of a sequence with a limit in $[-\infty, \infty)$ have the same limit, and we use this for the logarithms.
+The second limit follows from the first one, since $D_n(a)$ is the product of the first $n$ quotients. The means of a sequence with a limit in $[-\infty, \infty)$ have the same limit, and we use this for the logarithms of the quotients.
 
 Let $L$ be the limit of the quotients. By @lem:tplz-least it is an infimum over polynomials $q$ with $q(0) = 1$. The lower bound $L \ge G(a)$ holds for each such $q$ by the inequality of Jensen. For the upper bound we need good polynomials. We would like to take $|q|^2 = \frac{G(a)}{a}$. An outer function has this property, up to a small change of $a$, and its Fejér means are polynomials.
 

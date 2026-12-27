@@ -53,13 +53,13 @@ $$ \langle f_n, H(a) f_n \rangle = \frac1n \sum_{j, k = 0}^{n-1} \frac{1}{j + k 
 On the other hand, $\langle g, f_n \rangle \to 0$ for each polynomial $g$, and since the $f_n$ are unit vectors, this holds for each $g \in H^2$. So $f_n$ converges weakly to 0. If $H(a)$ were compact, then $\lVert H(a) f_n \rVert_2 \to 0$ by @prop:fred-weak-to-norm. This contradicts the lower bound $\frac12$.
 :::
 
-The norm is exactly $\pi$ (@exr:tplz-hilbert-norm). The finite corners approach it very slowly. The largest singular value of the corner of size $n$ is 1.907 for $n = 20$, 2.274 for $n = 200$ and 2.501 for $n = 2000$. @fig:tplz-hankel compares the singular values with those for a smooth symbol.
+The norm is exactly $\pi$ (@exr:tplz-hilbert-norm). The finite corners approach it slowly. The largest singular value of the corner of size $n$ is 1.907 for $n = 20$, 2.274 for $n = 200$ and 2.501 for $n = 2000$. @fig:tplz-hankel compares the singular values with those for a smooth symbol.
 
 ::: figure fig:tplz-hankel {fig=n24-tplz-hankel width=0.8}
 Singular values $s_1, \dots, s_9$ on a logarithmic scale. The lowest points belong to $H(a)$ for $a(z) = e^z$. The three other rows belong to the corners of the Hilbert matrix of the sizes $n = 20$, $200$ and $2000$, from below to above.
 :::
 
-For $a(z) = e^z$ the entries are $\frac{1}{(j+k+1)!}$, and the singular values decrease very fast. For the Hilbert matrix each single singular value of the corners grows with $n$.
+For $a(z) = e^z$ the entries are $\frac{1}{(j+k+1)!}$, and the singular values decrease faster than any geometric sequence. For the Hilbert matrix each single singular value of the corners grows with $n$.
 
 ## The best symbol
 

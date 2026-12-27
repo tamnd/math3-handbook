@@ -12,6 +12,7 @@ The function $a$ is the **symbol of the Toeplitz operator** $T(a)$.
 
 The entry of $T(a)$ in row $j$ and column $k$ is $\langle z^j, T(a) z^k \rangle = \langle z^j, a z^k \rangle = a_{j-k}$. So $T_n(a)$ is the corner with the first $n$ rows and columns. The operator is bounded with $\lVert T(a) \rVert \le \lVert a \rVert_\infty$, and it is linear in $a$. From $\langle f, P(ag) \rangle = \langle \overline{a} f, g \rangle$ for $f, g \in H^2$ we get
 $$ T(a)^* = T(\overline{a}) . $$ {#eq:tplz-adjoint}
+@fig:tplz-projection shows the two steps of the operator, the product and the projection.
 
 ::: figure fig:tplz-projection {fig=n24-tplz-projection width=0.85}
 The operator $T(a)$ on the coefficients, for $f = 1 + 2z + 3z^2 + z^3$ and $a = z + z^{-2}$. The first row shows $f$, the second $af$, and the third $T(a)f = P(af)$. The projection removes the coefficients to the left of 0.
@@ -122,6 +123,8 @@ Let $g = c(a - \lambda)$. Then $\operatorname{Re} g \ge \delta$ almost everywher
 $$ |1 - tg|^2 = 1 - 2t \operatorname{Re} g + t^2 |g|^2 \le 1 - 2t\delta + t^2 M^2 = 1 - \frac{\delta^2}{M^2} < 1 . $$
 So $\lVert I - T(tg) \rVert = \lVert T(1 - tg) \rVert \le \lVert 1 - tg \rVert_\infty < 1$. By the Neumann series (@prop:cmap-neumann), $T(tg) = tc \, (T(a) - \lambda)$ is invertible, and $\lambda$ is not in the spectrum.
 :::
+
+The curve $a(\mathbb{T})$ in @fig:tplz-hull is the essential range of a symbol, and the dashed lines complete its convex hull.
 
 ::: figure fig:tplz-hull {fig=n24-tplz-hull width=0.6}
 The curve $a(\mathbb{T})$ for $a(z) = z + \frac14 z^4$. The spectrum of $T(a)$ is the region that the curve encloses, together with the curve. The light part is the rest of the convex hull.

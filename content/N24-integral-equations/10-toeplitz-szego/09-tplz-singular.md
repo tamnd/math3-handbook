@@ -46,7 +46,7 @@ return math.Log(e/d) / math.Ln2
 ```
 :::
 
-For the jump the slopes are $-0.24896$, $-0.24993$ and $-0.25000$ for $n = 4$, $16$ and $64$. For the double zero they are $0.848$, $0.957$ and $0.989$. They tend to 1 more slowly, because $D_n = n + 1$ is not exactly a multiple of $n$.
+For the jump the slopes are $-0.24896$, $-0.24993$ and $-0.25000$ for $n = 4$, $16$ and $64$. For the double zero they are $0.848$, $0.957$ and $0.989$. They tend to 1 more slowly, because $D_n = n + 1$ is not exactly a multiple of $n$. @fig:tplz-growth shows the three kinds of growth.
 
 ::: figure fig:tplz-growth {fig=n24-tplz-growth width=0.8}
 The numbers $D_n / G^n$ with logarithmic scales on both axes. From above to below: a symbol with a double zero, $|1 - z|^2$; a symbol with neither zero nor jump, $\frac52 - z - \frac1z$; a symbol with a jump, $e^{i(\theta - \pi)/2}$. The slopes for large $n$ are 1, 0 and $-\frac14$.

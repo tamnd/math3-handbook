@@ -59,7 +59,7 @@ So $YX - XY = H(b_+) H(\tilde b_-)$. By @prop:tplz-hankel-compact and @eq:tplz-s
 *Step 4: the limit.* By @thm:tplz-exponentials, $A - I$ is a trace class operator, and $\det A = \exp \sum_{k \ge 1} k \, b_k b_{-k}$. By part 1 of @thm:fdet-trace-class-determinant, $\det(\Pi_n A \Pi_n) \to \det A$. With @eq:tplz-corner-det this is the claim.
 :::
 
-This is the **strong limit theorem of Szegő**. Harold Widom was the first to prove it with operators [@widom1976]. The proof above follows a simpler version by Estelle Basor and William Helton, which the survey [@deiftitskrasovsky2013] describes.
+This is the **strong limit theorem of Szegő**. Harold Widom was the first to prove it with operators [@widom1976]. The proof above follows a simpler version by Estelle Basor and William Helton, which the survey [@deiftitskrasovsky2013] describes. @fig:tplz-triangular shows why the corner of size $n$ of a product of three factors is a product of corners in step 2.
 
 ::: figure fig:tplz-triangular {fig=n24-tplz-triangular width=0.95}
 The three factors in step 2: the lower triangular matrix of $T(a_+^{-1})$, the matrix of $T(a)$, and the upper triangular matrix of $T(a_-^{-1})$. The thick squares are the corners of size $n$. The first $n$ rows on the left and the first $n$ columns on the right meet only the corner of the matrix in the middle.
@@ -91,7 +91,7 @@ Let $a(z) = e^{z + 1/z}$. Here $b_1 = b_{-1} = 1$, and all other $b_k$ are 0. So
 | $D_n(a)$ | 2.27959 | 2.66638 | 2.71486 | 2.71814 | 2.718278 | 2.7182817 |
 | $e - D_n(a)$ | $4.4 \cdot 10^{-1}$ | $5.2 \cdot 10^{-2}$ | $3.4 \cdot 10^{-3}$ | $1.4 \cdot 10^{-4}$ | $4.1 \cdot 10^{-6}$ | $8.6 \cdot 10^{-8}$ |
 
-The determinants converge very fast, much faster than a power $q^n$ with $0 < q < 1$.
+The determinants converge faster than every power $q^n$ with $0 < q < 1$.
 :::
 
 ::: example ex:tplz-constant-determinants (Determinants that do not change)

@@ -4,7 +4,7 @@ title: Where the eigenvalues lie
 
 Let $a \in L^\infty(\mathbb{T})$ be real. Then $a_{-k} = \overline{a_k}$, so the matrix $T_n(a)$ is self-adjoint and has $n$ real eigenvalues, repeated by their multiplicity. We write them in rising order,
 $$ \lambda_1^{(n)} \le \lambda_2^{(n)} \le \dots \le \lambda_n^{(n)} . $$
-The infinite operator $T(a)$ has a full interval as its spectrum (@cor:tplz-real-symbol). For the matrices we can say more. For large $n$ their eigenvalues are distributed like the values of $a$ on the circle.
+The infinite operator $T(a)$ has a full interval as its spectrum (@cor:tplz-real-symbol). For the matrices we can say more. For large $n$ their eigenvalues are distributed like the values of $a$ on the circle (@fig:tplz-histogram).
 
 ::: figure fig:tplz-histogram {fig=n24-tplz-histogram width=0.85}
 The 60 eigenvalues of $T_{60}(a)$ for $a(e^{i\theta}) = 2\cos\theta + \cos 2\theta$, plotted over $\frac{j - 1/2}{60}$. The curve is the graph of $a$ in rising order: its value at $t$ is the number $c$ such that $a \le c$ on a set of measure $t$.
