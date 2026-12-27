@@ -19248,5 +19248,4 @@ symbols:
     volume: N24
   - latex: '\mathcal{H}h'
     meaning: 'the operator with the Hilbert kernel 1/(2\pi) \cot((\sigma - s)/2), applied to a periodic function h'
-    concept: hilbert-kernel-circle
     volume: N24
