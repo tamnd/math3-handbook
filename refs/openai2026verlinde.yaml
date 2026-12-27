@@ -1,0 +1,11 @@
+key: openai2026verlinde
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Fiber functors for finite symmetric tensor categories in positive characteristic
+series: Preprint of September 24, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Fiber-functors-for-finite-symmetric-tensor-categories-in-positive-characteristic-September-24-2026/paper.pdf
+open: true
+note: Claims the finite case of the conjecture of Benson, Etingof and Ostrik on functors to higher Verlinde categories. Not refereed.
