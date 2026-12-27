@@ -16872,7 +16872,7 @@
     vi: miền Hartogs của một hàm
   forms:
     en: [Hartogs domain of the function]
-    vi: []
+    vi: [miền Hartogs của hàm]
   home: N15/04-pseudoconvexity/08-plsh-tubes
   prerequisites: [pseudoconvex-domain, reinhardt-domain]
   mathlib: none

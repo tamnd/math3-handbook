@@ -2,7 +2,7 @@
 title: Subharmonic functions in the plane
 ---
 
-A convex function on an interval lies below each affine function that agrees with it at two points. In the plane the harmonic functions take the place of the affine ones, and circles take the place of pairs of points. The functions of this chapter are often not continuous, and they may take the value $-\infty$. An example is $\log \lvert z \rvert$.
+If a convex function on an interval agrees with an affine function at two points, then between them it is at most this affine function. In the plane the harmonic functions take the place of the affine ones, and circles take the place of pairs of points. The functions of this chapter are often not continuous, and they may take the value $-\infty$. An example is $\log \lvert z \rvert$.
 
 Let $X$ be a metric space. A function $v \colon X \to [-\infty, \infty)$ is *upper semicontinuous* if $\{ v < c \}$ is open in $X$ for each $c \in \mathbb{R}$. The same condition is $\limsup_{x \to a} v(x) \le v(a)$ for each $a \in X$. We need two facts about such a function on a compact space $X \ne \emptyset$.
 

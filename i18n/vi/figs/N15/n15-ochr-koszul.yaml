@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-ochr-koszul.py in Vietnamese.
+'(a)~monomials': '(a)~các đơn thức'
+'(b)~numbers in degree 3': '(b)~các số ở bậc 3'
+alt:
+  n15-ochr-koszul: "Hai hình. Bên trái, một lưới điểm, mỗi điểm ứng với một đơn thức. Một miền được tô màu có viền liền nét phủ các cột từ cột 1 trở đi, một miền khác phủ các hàng từ hàng 1 trở đi, và hai miền này có phần chung. Chỉ có điểm ở góc nằm ngoài cả hai miền. Bên phải, ba cột điểm với 2, 6 và 4 điểm, và các mũi tên nối các tên ở phía dưới các cột."

@@ -127,7 +127,7 @@ $$ -\log(\operatorname{Re} w - \lvert z \rvert^2) + 2 \log \lvert w + 1 \rvert .
 
 ::: solution exr:plsh-quartic
 1. Let $\rho = \lvert z \rvert^4 - \operatorname{Im} w$. The Levi form is $4 \lvert z \rvert^2 \lvert s \rvert^2 \ge 0$, so $D$ is pseudoconvex. The complex tangent vectors satisfy $2 \lvert z \rvert^2 \bar z s + \frac i2 t = 0$. So $t$ is determined by $s$, and the tangent vectors $\ne 0$ have $s \ne 0$. The form is 0 at such a vector exactly for $z = 0$. The weak points are $(0, x)$ with $x \in \mathbb{R}$.
-2. Take the line $w = x$. On it $\operatorname{Im} w = 0$, and $\overline D$ needs $0 \ge \lvert z \rvert^4$. So the only common point is $(0, x)$. For the domain @eq:plsh-kohn-nirenberg the line $w = 0$ fails: its right side is negative for some $z$, for example where $z^6 < 0$, because $\frac{15}{7} > 1$.
+2. Take the line $w = x$. On it $\operatorname{Im} w = 0$, and $\overline D$ needs $0 \ge \lvert z \rvert^4$. So the only common point is $(0, x)$. For the domain @eq:plsh-kohn-nirenberg the line $w = 0$ fails: the right side of the inequality is negative for some $z$, for example where $z^6 < 0$, because $\frac{15}{7} > 1$.
 :::
 
 ::: solution exr:plsh-change
