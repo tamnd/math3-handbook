@@ -6,7 +6,7 @@ The volume bound $w_G(A)^n \le n!\operatorname{vol}(A)$ holds for every open set
 
 ## The conjecture of Viterbo
 
-A **convex domain** is a bounded convex set in $\mathbb{R}^{2n}$ with a nonempty interior. For a convex domain $K$ with a smooth boundary, the Hofer-Zehnder capacity is the smallest action of a closed orbit on $\partial K$, by a theorem in the book of Hofer and Zehnder [@hoferzehnder1994]. Several other capacities agree with it on convex domains. The common value is the **Ekeland-Hofer-Zehnder capacity** $c_{EHZ}(K)$, and it extends to all convex domains [@haimkislevostrover2026]. For the ellipsoid $E(a)$ it is the smallest $a_j$, by @cor:hofr-ellipsoid-width.
+A *convex domain* is a bounded convex set in $\mathbb{R}^{2n}$ with a nonempty interior. For a convex domain $K$ with a smooth boundary, the Hofer-Zehnder capacity is the smallest action of a closed orbit on $\partial K$, by a theorem in the book of Hofer and Zehnder [@hoferzehnder1994]. Several other capacities agree with it on convex domains. The common value is the *Ekeland-Hofer-Zehnder capacity* $c_{EHZ}(K)$, and it extends to all convex domains [@haimkislevostrover2026]. For the ellipsoid $E(a)$ it is the smallest $a_j$, by @cor:hofr-ellipsoid-width.
 
 In 2000 Viterbo conjectured [@viterbo2000] that for each capacity $c$ and each convex domain $K \subseteq \mathbb{R}^{2n}$,
 $$ c(K)^n \le n!\operatorname{vol}(K) . $$ {#eq:hofr-viterbo}

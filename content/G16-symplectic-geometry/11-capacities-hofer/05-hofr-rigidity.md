@@ -6,7 +6,7 @@ The derivatives of a uniformly convergent sequence of maps need not converge. Th
 
 ## Symplectic homeomorphisms
 
-Let $M$ be a manifold. It is second countable, and it is regular, because it is Hausdorff and locally compact. So by the theorem of Urysohn (@thm:metz-urysohn) there is a distance $d$ on $M$ that gives its topology. A sequence of maps $\varphi_k \colon M \to M$ **converges uniformly on compact sets** to $\varphi$ if
+Let $M$ be a manifold. It is second countable, and it is regular, because it is Hausdorff and locally compact. So by the theorem of Urysohn (@thm:metz-urysohn) there is a distance $d$ on $M$ that gives its topology. A sequence of maps $\varphi_k \colon M \to M$ *converges uniformly on compact sets* to $\varphi$ if
 $$ \sup_{x \in C} d(\varphi_k(x), \varphi(x)) \to 0 \qquad \text{for each compact set } C \subseteq M . $$ {#eq:hofr-uniform}
 
 This does not depend on the choice of $d$, if $\varphi$ is continuous. Let $d'$ be another such distance. The set $\varphi(C)$ is compact, so it has a compact neighborhood $C'$. Its distance in $d$ from the complement of the interior of $C'$ is some $r > 0$, so $\varphi_k(C) \subseteq C'$ for large $k$. The identity from $(C', d)$ to $(C', d')$ is uniformly continuous, because $C'$ is compact. So the convergence in $d$ on $C$ gives the convergence in $d'$.

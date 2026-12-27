@@ -9,7 +9,7 @@ This section defines capacities on the subsets of $\mathbb{R}^{2n}$. It shows th
 Symplectic maps in this section are defined on open sets, and the sets that we measure are arbitrary. So we first say what it means that one set fits into another.
 
 ::: definition def:hofr-embeds (Symplectic embedding of a set) {lean="none: Mathlib has no symplectic embeddings"}
-Let $A, B \subseteq \mathbb{R}^{2n}$. The set $A$ **embeds symplectically** into $B$ if there are an open set $U \supseteq A$ and a symplectic embedding $\varphi \colon U \to \mathbb{R}^{2n}$, as in @def:nsqz-embedding, with $\varphi(A) \subseteq B$.
+Let $A, B \subseteq \mathbb{R}^{2n}$. The set $A$ *embeds symplectically* into $B$ if there are an open set $U \supseteq A$ and a symplectic embedding $\varphi \colon U \to \mathbb{R}^{2n}$, as in @def:nsqz-embedding, with $\varphi(A) \subseteq B$.
 :::
 
 If $A \subseteq B$, then $A$ embeds into $B$ by the identity of $\mathbb{R}^{2n}$. The relation is transitive. Let $\varphi \colon U \to \mathbb{R}^{2n}$ put $A$ into $B$, and let $\psi \colon V \to \mathbb{R}^{2n}$ put $B$ into $C$. Then $\psi \circ \varphi$ is defined on the open set $U \cap \varphi^{-1}(V)$, which contains $A$, and it is injective and symplectic. For an open set $A$ we may take $U = A$.
@@ -27,7 +27,7 @@ Two sets that a symplectic map takes onto each other embed into each other, so t
 ## The smallest and the largest capacity
 
 ::: definition def:hofr-gromov-width (Gromov width and cylindrical capacity) {lean="none: Mathlib has no symplectic embeddings"}
-For $A \subseteq \mathbb{R}^{2n}$ the **Gromov width** and the **cylindrical capacity** are
+For $A \subseteq \mathbb{R}^{2n}$ the **Gromov width** and the *cylindrical capacity* are
 $$ w_G(A) = \sup\{ \pi r^2 : B^{2n}(r) \text{ embeds into } A \} , \qquad c_Z(A) = \inf\{ \pi R^2 : A \text{ embeds into } Z(R) \} , $$ {#eq:hofr-width}
 with $\sup \emptyset = 0$ and $\inf \emptyset = \infty$.
 :::
@@ -62,7 +62,7 @@ If $B^{2n}(r)$ embeds into $A$, then $\pi r^2 = c(B^{2n}(r)) \le c(A)$. The supr
 
 For $a_1, \dots, a_n > 0$ let $E(a_1, \dots, a_n)$ be the ellipsoid of @eq:slin-ellipsoid, and let
 $$ P(a_1, \dots, a_n) = \{ z \in \mathbb{C}^n : \pi|z_j|^2 < a_j \text{ for } j = 1, \dots, n \} $$ {#eq:hofr-polydisc}
-be the **polydisc**, the product of discs with the areas $a_j$.
+be the *polydisc*, the product of discs with the areas $a_j$.
 
 ::: proposition prop:hofr-ellipsoid (Capacities of ellipsoids) {lean="none: Mathlib has no symplectic embeddings"}
 Let $c$ be a symplectic capacity on $\mathbb{R}^{2n}$, and let $a_1, \dots, a_n > 0$ with the smallest number $a_k$. Then $c$ has the value $a_k$ on $E(a_1, \dots, a_n)$, on $P(a_1, \dots, a_n)$ and on their closures.

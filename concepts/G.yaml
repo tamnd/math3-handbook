@@ -13396,3 +13396,84 @@
     vi: [các lập luận móc nối]
   home: G16/10-non-squeezing/07-nsqz-linking
   prerequisites: [hamiltonian-vector-field]
+- id: symplectic-capacity
+  term:
+    en: symplectic capacity
+    vi: dung lượng symplectic
+  forms:
+    en: [symplectic capacities]
+    vi: [các dung lượng symplectic]
+  home: G16/11-capacities-hofer/02-hofr-capacities
+  prerequisites: [symplectic-embedding, non-squeezing-theorem]
+- id: gromov-width
+  term:
+    en: Gromov width
+    vi: bề rộng Gromov
+  forms:
+    en: [Gromov widths]
+    vi: [các bề rộng Gromov]
+  home: G16/11-capacities-hofer/02-hofr-capacities
+  prerequisites: [symplectic-capacity, symplectic-embedding]
+- id: hofer-zehnder-capacity
+  term:
+    en: Hofer-Zehnder capacity
+    vi: dung lượng Hofer-Zehnder
+  forms:
+    en: [capacity of Hofer and Zehnder, Hofer-Zehnder capacities]
+    vi: [dung lượng của Hofer và Zehnder]
+  home: G16/11-capacities-hofer/03-hofr-hofer-zehnder
+  prerequisites: [symplectic-capacity, hamiltonian-vector-field, periodic-orbit]
+- id: symplectic-homeomorphism
+  term:
+    en: symplectic homeomorphism
+    vi: phép đồng phôi symplectic
+  forms:
+    en: [symplectic homeomorphisms]
+    vi: [các phép đồng phôi symplectic]
+  home: G16/11-capacities-hofer/05-hofr-rigidity
+  prerequisites: [symplectomorphism, homeomorphism, uniform-convergence]
+- id: hofer-norm
+  term:
+    en: Hofer norm
+    vi: chuẩn Hofer
+  forms:
+    en: [Hofer norms]
+    vi: [các chuẩn Hofer]
+  home: G16/11-capacities-hofer/06-hofr-norm
+  prerequisites: [hamiltonian-diffeomorphism-group, norm]
+- id: hofer-metric
+  term:
+    en: Hofer metric
+    vi: mêtric Hofer
+  forms:
+    en: [Hofer distance, Hofer metrics]
+    vi: [khoảng cách Hofer]
+  home: G16/11-capacities-hofer/06-hofr-norm
+  prerequisites: [hofer-norm, metric-space, bi-invariant-metric]
+- id: displacement-energy
+  term:
+    en: displacement energy
+    vi: năng lượng dời
+  forms:
+    en: [displacement energies]
+    vi: [năng lượng dời chỗ]
+  home: G16/11-capacities-hofer/07-hofr-energy
+  prerequisites: [hofer-norm, hamiltonian-diffeomorphism]
+- id: symplectic-folding
+  term:
+    en: symplectic folding
+    vi: phép gấp symplectic
+  forms:
+    en: [folding construction]
+    vi: [cách gấp symplectic]
+  home: G16/11-capacities-hofer/07-hofr-energy
+  prerequisites: [symplectic-embedding, hamiltonian-diffeomorphism]
+- id: ellipsoid-embedding-staircase
+  term:
+    en: Fibonacci staircase
+    vi: cầu thang Fibonacci
+  forms:
+    en: [infinite staircase, ellipsoid embedding staircase]
+    vi: [cầu thang symplectic]
+  home: G16/11-capacities-hofer/08-hofr-staircase
+  prerequisites: [symplectic-embedding, symplectic-capacity, ellipsoid]

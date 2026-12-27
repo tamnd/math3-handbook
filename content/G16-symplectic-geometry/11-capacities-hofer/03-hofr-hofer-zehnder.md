@@ -9,14 +9,14 @@ At the end of Chapter 10 we met a number that belongs to an open set: the suprem
 Let $(M, \omega)$ be a symplectic manifold of dimension $2n$, and let $X_H$ be the field of a smooth function $H \colon M \to \mathbb{R}$, with $\iota_{X_H}\omega = dH$.
 
 ::: definition def:hofr-hz-capacity (Capacity of Hofer and Zehnder) {lean="none: Mathlib has no flows of Hamiltonian fields on manifolds"}
-Let $U \subseteq M$ be open. A smooth function $H \colon M \to \mathbb{R}$ is **admissible** for $U$ if the following holds.
+Let $U \subseteq M$ be open. A smooth function $H \colon M \to \mathbb{R}$ is *admissible* for $U$ if the following holds.
 
 1. The support of $H$ is compact and lies in $U$.
 2. $0 \le H \le m(H)$, where $m(H) = \max H$.
 3. $H = m(H)$ on a nonempty open set, and $H = 0$ on a nonempty open subset of $U$.
 4. Each solution $x$ of $x' = X_H(x)$ with $x(T) = x(0)$ for some $T \in (0, 1]$ is constant.
 
-The **capacity of Hofer and Zehnder** of $U$ is $c_{HZ}(U) = \sup\{ m(H) : H \text{ is admissible for } U \}$, with $\sup \emptyset = 0$. For an arbitrary set $A \subseteq M$ let $c_{HZ}(A)$ be the infimum of $c_{HZ}(U)$ over all open sets $U \supseteq A$.
+The **Hofer-Zehnder capacity** of $U$ is $c_{HZ}(U) = \sup\{ m(H) : H \text{ is admissible for } U \}$, with $\sup \emptyset = 0$. For an arbitrary set $A \subseteq M$ let $c_{HZ}(A)$ be the infimum of $c_{HZ}(U)$ over all open sets $U \supseteq A$.
 :::
 
 Condition 4 forbids fast closed orbits, which close up in a time of at most $1$. Slow closed orbits and constant orbits are allowed. If $M$ is closed, then condition 1 says nothing for $U = M$. Then the second half of condition 3 is needed, because otherwise a constant function would be admissible with each value. @prop:hofr-hz-monotone shows that for an open set $A$ the two definitions give the same number.

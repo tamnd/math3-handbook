@@ -7,7 +7,7 @@ This section answers the third question of the opening. To move a ball of capaci
 ## The energy of a set
 
 ::: definition def:hofr-displacement-energy (Displacement energy) {lean="none: Mathlib has no flows of time-dependent fields on manifolds"}
-Let $A \subseteq \mathbb{R}^{2n}$. A map $\varphi$ **displaces** $A$ if $\varphi(A) \cap A = \emptyset$. The **displacement energy** of $A$ is
+Let $A \subseteq \mathbb{R}^{2n}$. A map $\varphi$ *displaces* $A$ if $\varphi(A) \cap A = \emptyset$. The **displacement energy** of $A$ is
 $$ e(A) = \inf\{ \lVert \varphi \rVert : \varphi \in \operatorname{Ham}(\mathbb{R}^{2n}),\ \varphi(A) \cap A = \emptyset \} , $$ {#eq:hofr-energy}
 with $e(A) = \infty$ if no element of $\operatorname{Ham}(\mathbb{R}^{2n})$ displaces $A$.
 :::

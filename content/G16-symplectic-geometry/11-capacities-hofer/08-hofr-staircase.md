@@ -41,7 +41,7 @@ The function $s$ of @eq:hofr-embedding-function has the following form [@mcduffs
 4. For $a \ge \frac{289}{36}$ we have $s(a) = \sqrt a$.
 :::
 
-So $s(a) = 2$ on $[2, 4]$, $s(a) = \frac a2$ on $[4, 5]$, $s(a) = \frac52$ on $[5, \frac{25}{4}]$, and so on. Each step has a slanted part and a flat part, and the corners $(a_{n+1}, \sqrt{a_{n+1}})$ lie on the graph of the volume bound $\sqrt a$. Above $\frac{289}{36}$ only the volume obstructs an embedding.
+So $s(a) = 2$ on $[2, 4]$, $s(a) = \frac a2$ on $[4, 5]$, $s(a) = \frac52$ on $[5, \frac{25}{4}]$, and so on. This shape is the **Fibonacci staircase**. Each step has a slanted part and a flat part, and the corners $(a_{n+1}, \sqrt{a_{n+1}})$ lie on the graph of the volume bound $\sqrt a$. Above $\frac{289}{36}$ only the volume obstructs an embedding.
 
 The program below computes the right side of @eq:hofr-ech for $k \le K$, for $a = m/100$, with integers only. A finite $K$ gives a lower bound for $s(a)$.
 

@@ -6,7 +6,7 @@ A capacity bounds the maxima of functions without fast orbits. We now turn this 
 
 ## A dense set of levels
 
-A **closed orbit** of a field $X$ is a solution $x$ of $x' = X(x)$ that is not constant and has $x(T) = x(0)$ for some $T > 0$. On a regular level of $F$ the orbits of $X_F$ are the characteristics (@prop:hflw-characteristics). So a closed orbit of $X_F$ on the level traces a closed characteristic.
+A *closed orbit* of a field $X$ is a solution $x$ of $x' = X(x)$ that is not constant and has $x(T) = x(0)$ for some $T > 0$. On a regular level of $F$ the orbits of $X_F$ are the characteristics (@prop:hflw-characteristics). So a closed orbit of $X_F$ on the level traces a closed characteristic.
 
 ::: theorem thm:hofr-dense-orbits (Closed orbits on a dense set of levels) {lean="none: Mathlib has no flows of Hamiltonian fields on manifolds"}
 Let $(M, \omega)$ be a symplectic manifold, let $F \colon M \to \mathbb{R}$ be smooth, and let $e > 0$. Suppose that $F^{-1}([-e, e])$ is compact and contains no critical point of $F$, that $F^{-1}(0)$ is not empty, and that $c_{HZ}(F^{-1}((-e, e))) < \infty$. Then the numbers $t \in (-e, e)$ for which $F^{-1}(t)$ carries a closed orbit of $X_F$ form a dense subset of $(-e, e)$.

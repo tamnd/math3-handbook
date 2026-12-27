@@ -6,14 +6,14 @@ A capacity measures sets. This section starts to measure maps. The size of a Ham
 
 ## Length and norm
 
-Let $(M, \omega)$ be a symplectic manifold, and let $H$ be a Hamiltonian with compact support, as in @sec:hflw-time. So $H$ is smooth on $[0, 1] \times M$, and it is $0$ outside $[0, 1] \times K$ for a compact set $K$. If $M$ is closed, then each smooth $H$ is allowed. For a function $f$ on $M$ that is constant outside a compact set, the **oscillation** is
+Let $(M, \omega)$ be a symplectic manifold, and let $H$ be a Hamiltonian with compact support, as in @sec:hflw-time. So $H$ is smooth on $[0, 1] \times M$, and it is $0$ outside $[0, 1] \times K$ for a compact set $K$. If $M$ is closed, then each smooth $H$ is allowed. For a function $f$ on $M$ that is constant outside a compact set, the *oscillation* is
 $$ \operatorname{osc} f = \max f - \min f . $$ {#eq:hofr-osc}
 The oscillation does not change if we add a constant to $f$, and $\operatorname{osc}(f \circ \psi) = \operatorname{osc} f$ for each bijection $\psi$ of $M$.
 
 Let $o(t) = \operatorname{osc} H_t$. The function $H$ is uniformly continuous on the compact set $[0, 1] \times K$, and it is $0$ outside this set. So $\max H_t$ and $\min H_t$ are continuous in $t$, and so is $o$. If $M$ is not closed, then $H_t$ takes the value $0$ outside $K$, so $\max H_t \ge 0 \ge \min H_t$.
 
 ::: definition def:hofr-hofer-norm (Hofer length and Hofer norm) {lean="none: Mathlib has no flows of time-dependent fields on manifolds"}
-The **Hofer length** of a Hamiltonian $H$ with compact support is
+The *Hofer length* of a Hamiltonian $H$ with compact support is
 $$ L(H) = \int_0^1 \operatorname{osc} H_t \, dt . $$ {#eq:hofr-length}
 The **Hofer norm** of $\varphi \in \operatorname{Ham}(M)$ is the infimum of $L(H)$ over all $H$ with compact support and $\varphi_H = \varphi$. We write it $\lVert \varphi \rVert$.
 :::
