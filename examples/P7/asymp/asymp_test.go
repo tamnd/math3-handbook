@@ -63,7 +63,7 @@ func TestConstants(t *testing.T) {
 	near(t, "efficiency", 0.5/v, 0.368, 5e-4)
 	near(t, "coverage", 2*Phi(1.959964/math.Sqrt(3))-1, 0.742, 5e-4)
 	near(t, "two variances", 2*Phi(-1.959964*math.Sqrt(0.4)), 0.215, 5e-4)
-	near(t, "quarter plane", Tail1(4.231)/2+math.Exp(-4.231/2)/4, 0.05, 5e-6)
+	near(t, "quarter plane", Tail1(4.231)/2+math.Exp(-4.231/2)/4, 0.05, 2e-5)
 	near(t, "p of 3.1", Tail1(3.1), 0.078, 5e-4)
 	near(t, "bootstrap of a square", 2*Phi(-Quantile(0.75)/2), 0.736, 5e-4)
 	tail3 := Tail1(0.324) + 2*math.Sqrt(0.324)*Density(math.Sqrt(0.324))

@@ -29,8 +29,10 @@ The last term is at most $\varepsilon/\tau$, and $\varepsilon > 0$ is free.
 *Part 2.* Fix data as in the first step. Given the data, $\bar X^* \to \mu$ in probability. By the mean value theorem $\varphi(\bar X^*) - \varphi(\bar X) = \dot\varphi_\xi (\bar X^* - \bar X)$ with a point $\xi$ between $\bar X$ and $\bar X^*$, with a chance that goes to $1$. Here $\dot\varphi_\xi \to \dot\varphi_\mu$ in probability. By rule 3 of @lem:dlth-rules $\hat H_n(x) \to \Phi_\tau(x)$ for every $x$.
 :::
 
+In @fig:dlth-bootstrap the bootstrap even sees that the law is skew.
+
 ::: figure fig:dlth-bootstrap {fig=p7-dlth-bootstrap width=0.85}
-Distribution functions of the studentized mean $\sqrt n \, (\bar X - \mu)/S$ for $n = 20$ exponential variables: the true one from simulation (solid), the one of $N(0, 1)$ (dashed), and the bootstrap one from a single sample (dotted). The bootstrap sees that the law is skew.
+Distribution functions of the studentized mean $\sqrt n \, (\bar X - \mu)/S$ for $n = 20$ exponential variables: the true one from simulation (solid), the one of $N(0, 1)$ (dashed), and the bootstrap one from a single sample (dotted).
 :::
 
 ## Where it fails

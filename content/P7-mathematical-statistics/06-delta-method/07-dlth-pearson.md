@@ -28,7 +28,7 @@ Let $p = N/n$, so $p \to \pi$ in probability. At a maximum $\hat\theta$ the left
 
 This proves @prop:hyt-pearson-df, with its conditions. R. A. Fisher brought the degrees of freedom into statistics in 1922, in a paper on contingency tables [@fisher1922b].
 
-*Independence.* Let a table have $a$ rows and $b$ columns, and let $\pi_{ij} = \alpha_i \beta_j$ with positive $\alpha_i$ and $\beta_j$ of the sum $1$. There are $k = (a - 1) + (b - 1)$ free parameters. The sums of the rows and columns of $\pi$ give them back. So the derivative has the rank $k$, and the condition in part 2 holds. The number of degrees of freedom is $ab - 1 - k = (a - 1)(b - 1)$, as in @prop:hyt-independence-test.
+*Independence.* Let a table have $a$ rows and $b$ columns, and let $\pi_{ij} = \alpha_i \beta_j$ with positive $\alpha_i$ and $\beta_j$ of the sum $1$. There are $k = (a - 1) + (b - 1)$ free parameters. The sums of the rows and columns of $\pi$ give them back. So the derivative has the rank $k$, and the condition in part 2 holds. The number of degrees of freedom is $ab - 1 - k = (a - 1)(b - 1)$, as in @prop:hyt-independence-test. For a $2 \times 2$ table it is $1$ (@fig:dlth-pearson-df).
 
 ::: figure fig:dlth-pearson-df {fig=p7-dlth-pearson-df width=0.85}
 The exact distribution function of $X^2$ (steps) for two groups of $20$ with the same chance $0.4$ of success, and the distribution functions of $\chi^2_1$ (solid) and of $\chi^2_3$ (dashed). With $3$ degrees of freedom the test would hardly ever reject.

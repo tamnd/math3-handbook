@@ -43,7 +43,7 @@ $$ r_n \big( \varphi(T_n) - \varphi(\theta) \big) = \dot\varphi_\theta \, r_n (T
 By rule 2 $r_n (T_n - \theta) = O_P(1)$, so $T_n - \theta = o_P(1)$. Let $R(h) = \varphi(\theta + h) - \varphi(\theta) - \dot\varphi_\theta h$. By @eq:dlth-derivative and rule 4 with $p = 1$ we get $r_n R(T_n - \theta) = o_P(1) \cdot \lvert r_n (T_n - \theta) \rvert = o_P(1)$. This is the equality in @eq:dlth-delta, and rule 3 gives the limit.
 :::
 
-This is the **multivariate delta method**. For one variable, the rate $\sqrt n$ and a normal limit it is @prop:sdist-delta-method. The derivative is needed at the one point $\theta$ only. At an inner point of $D$ it is the usual matrix of partial derivatives. If $T$ has the law $N(0, \Sigma)$, then the limit law is $N(0, \dot\varphi_\theta \Sigma \dot\varphi_\theta^{\mathsf T})$.
+This is the **multivariate delta method**. For one variable, the rate $\sqrt n$ and a normal limit it is @prop:sdist-delta-method. The derivative is needed at the one point $\theta$ only (@fig:dlth-delta). At an inner point of $D$ it is the usual matrix of partial derivatives. If $T$ has the law $N(0, \Sigma)$, then the limit law is $N(0, \dot\varphi_\theta \Sigma \dot\varphi_\theta^{\mathsf T})$.
 
 ::: figure fig:dlth-delta {fig=p7-dlth-delta width=0.85}
 The normal law with the mean $1$ and the standard deviation $0.2$ (below) goes through the curve $\varphi(t) = 1/t$. The result has the solid density at the left. The tangent at $1$ (dashed line) gives the dashed normal density instead.
@@ -62,7 +62,7 @@ where $\tau^2 = E \big( XY - \frac\rho2 (X^2 + Y^2) \big)^2$.
 
 *Normal pairs.* Here $E X^2 Y^2 = 1 + 2 \rho^2$, $E X^3 Y = E X Y^3 = 3 \rho$ and $E X^4 = E Y^4 = 3$. This gives $\tau^2 = (1 - \rho^2)^2$.
 
-*Fisher's logarithm.* The variance depends on the unknown $\rho$. Fisher used the function $z(r) = \frac12 \ln \frac{1 + r}{1 - r}$ [@fisher1915]. Its derivative is $1/(1 - r^2)$, so for normal pairs $\sqrt n \, (z(r) - z(\rho)) \Rightarrow N(0, 1)$. Also for finite $n$ the law of $z(r)$ is closer to a normal law (@fig:dlth-correlation).
+*Fisher's logarithm.* The variance depends on the unknown $\rho$. Fisher used the function $z(r) = \frac12 \ln \frac{1 + r}{1 - r}$ [@fisher1915]. Its derivative is $1/(1 - r^2)$, so for normal pairs $\sqrt n \, (z(r) - z(\rho)) \Rightarrow N(0, 1)$. Already for $n = 20$ the law of $z(r)$ is nearly normal, with a small shift (@fig:dlth-correlation).
 
 *Numbers.* Let $r = 0.6$ for $50$ normal pairs. Then $z(r) = 0.6931$. In small samples the standard error $1/\sqrt{n - 3}$ is better than $1/\sqrt n$; we use this without a proof. It gives the interval $0.6931 \pm 1.96/\sqrt{47}$ for $z(\rho)$. The inverse function of $z$ is the hyperbolic tangent, so the interval for $\rho$ is $(0.386, 0.753)$.
 :::
