@@ -1,7 +1,7 @@
 ---
 title: Sự tồn tại
 source: content/P6-stochastic-calculus/06-martingale-problem/05-wsol-existence.md
-source_hash: "01e3eccc"
+source_hash: "8c21b893"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Cho $d = m = 1$, $b = 0$, $x = 0$ và $\sigma(y) = 1 + \min(1, \sqrt{\lvert y \r
 | $1/64$ | $-0.0037$ | $2.8772$ | $0.7642$ |
 | $1/256$ | $-0.0014$ | $2.8776$ | $0.7634$ |
 
-Các trung bình ở gần $0$, đúng như tính đối xứng $\sigma(-y) = \sigma(y)$ đòi hỏi. Mômen bậc hai là $\mathbb{E} \int_0^1 \sigma(X_s)^2 \, ds$, nằm giữa $1$ và $4$. Nó tăng từ $2.46$ lên $2.88$ rồi ở lại cách $2.88$ không quá một sai số chuẩn, khoảng $0.013$. @fig:wsol-tightness cho thấy biểu đồ tần suất của lược đồ thô nhất thấp hơn ở giữa.
+Các trung bình ở gần $0$, đúng như tính đối xứng $\sigma(-y) = \sigma(y)$ đòi hỏi. Mômen bậc hai là $\mathbb{E} \int_0^1 \sigma(X_s)^2 \, ds$, nằm giữa $1$ và $4$. Nó tăng từ $2.46$ lên $2.88$ rồi ở lại cách $2.88$ không quá một sai số chuẩn, khoảng $0.015$. @fig:wsol-tightness cho thấy biểu đồ tần suất của lược đồ thô nhất thấp hơn ở giữa.
 :::
 
 ::: figure fig:wsol-tightness {fig=p6-wsol-tightness width=0.95}
