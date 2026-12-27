@@ -68,7 +68,7 @@ So $\mathbb{G}_m = D(\mathbb{Z})$ and $\mu_n = D(\mathbb{Z}/n)$. The group $\mat
 An affine group scheme $G$ is *algebraic* if $\mathcal{O}(G)$ is a finitely generated algebra. It is *finite* if $\mathcal{O}(G)$ has finite dimension. A homomorphism $f \colon N \to G$ is a *closed embedding* if $\mathcal{O}(G) \to \mathcal{O}(N)$ is surjective.
 :::
 
-The groups in @ex:tnag-groups are algebraic, and items 3, 5 and 6 are finite. The group $D(\Gamma)$ is algebraic exactly if $\Gamma$ is finitely generated: finitely many elements of $K[\Gamma]$ lie in $K[\Gamma']$ for a finitely generated subgroup $\Gamma'$, and generators of $\Gamma$ with their inverses generate the algebra $K[\Gamma]$.
+The groups in @ex:tnag-groups are algebraic, and items 3, 5 and 6 are finite. The group $D(\Gamma)$ is algebraic exactly if $\Gamma$ is finitely generated. Finitely many elements of $K[\Gamma]$ lie in $K[\Gamma']$ for a finitely generated subgroup $\Gamma'$. Conversely, generators of $\Gamma$ and their inverses generate the algebra $K[\Gamma]$.
 
 A *Hopf ideal* of a commutative Hopf algebra $A$ is an ideal $J$ with $\Delta(J) \subseteq J \otimes A + A \otimes J$, $\varepsilon(J) = 0$ and $S(J) \subseteq J$.
 
