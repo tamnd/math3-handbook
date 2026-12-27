@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-energy-bowl.py in Vietnamese.
 '(a)~ratio 2: 4 steps': '(a)~tỉ số 2: 4 bước'
 '(b)~ratio 10: 35 steps': '(b)~tỉ số 10: 35 bước'
+alt:
+  a1-energy-bowl: 'Hai phần gồm các elip mức với một đường đi zíc zắc về phía tâm. Trên cái bát tròn, đường đi đến tâm sau vài bước; trên cái bát dài, nó đi zíc zắc nhiều lần.'

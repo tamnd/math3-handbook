@@ -1,0 +1,3 @@
+# The alt text of figs/C9/c9-owfn-bbs.py in Vietnamese.
+alt:
+  c9-owfn-bbs: "Mười hai hình tròn trên một vòng, nối với nhau bằng các mũi tên theo chiều kim đồng hồ, bắt đầu từ đỉnh: 4, 16, 47, 119, 158, 93, 80, 130, 180, 5, 25, 207, rồi quay về 4. Các trạng thái lẻ được tô màu. Bit thấp của mỗi trạng thái đứng bên ngoài vòng; tính từ đỉnh, các bit đó là 0 0 1 1 0 1 0 0 0 1 1 1."

@@ -1,0 +1,3 @@
+# The words of figs/D7/d7-sset-kruskal-katona.py in Vietnamese.
+alt:
+  d7-sset-kruskal-katona: 'Một đồ thị của bóng nhỏ nhất của m bộ ba với m từ 0 đến 35. 36 điểm tăng theo từng bậc từ 0 tại m = 0 và 3 tại m = 1 đến 21 tại m = 35. Một đường cong trơn chạy dưới các điểm từ (1, 3) đến (35, 21) và chạm vào chúng tại m = 1, 4, 10, 20 và 35, ở đó các điểm được vẽ lớn hơn.'

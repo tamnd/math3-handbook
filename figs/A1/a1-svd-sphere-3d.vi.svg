@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.84pt" height="124.1pt" viewBox="0 0 329.84 124.1">
 <!-- figure a1-svd-sphere-3d from figs/A1/a1-svd-sphere-3d.py, function sphere; fig:svd-sphere-3d -->
-<metadata id="m3-figure">{"name": "a1-svd-sphere-3d", "source": "figs/A1/a1-svd-sphere-3d.py", "function": "sphere", "labels": ["fig:svd-sphere-3d"], "sha256": "2b7e8ef242c0eed76bed334346b1b68b3ec5eef51609baa200a093cebba25d46", "alt": "Left: a wire sphere with three perpendicular unit vectors v1, v2, v3. Right: a wire ellipsoid, long in one direction, middle in another and thin in the third, with its three axes drawn as sigma_i u_i."}</metadata>
+<metadata id="m3-figure">{"name": "a1-svd-sphere-3d", "source": "figs/A1/a1-svd-sphere-3d.py", "function": "sphere", "labels": ["fig:svd-sphere-3d"], "sha256": "2b7e8ef242c0eed76bed334346b1b68b3ec5eef51609baa200a093cebba25d46", "alt": "Bên trái: một mặt cầu dạng khung dây với ba vectơ đơn vị đôi một vuông góc v1, v2, v3. Bên phải: một ellipsoid dạng khung dây, dài theo một phương, vừa theo phương khác và mỏng theo phương thứ ba, với ba trục của nó vẽ thành sigma_i u_i."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

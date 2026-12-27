@@ -1,3 +1,5 @@
 # The labels of figs/C9/c9-owfn-switching.py in Vietnamese.
 '64 bits': '64 bit'
 '128 bits': '128 bit'
+alt:
+  c9-owfn-switching: "Hai đường cong theo lôgarit cơ số 2 của số truy vấn q, từ 0 đến 72; trục tung là lôgarit cơ số 2 của lợi thế, từ âm 80 đến 0. Cả hai đường đều tăng với hệ số góc 2 rồi uốn thành nằm ngang ở 0. Đường nét liền cho 64 bit đạt 0 gần q bằng 2 mũ 32. Đường nét đứt cho 128 bit ở mức âm 65 tại đó, ở mức âm 33 tại 2 mũ 48, và đạt 0 gần 2 mũ 64."

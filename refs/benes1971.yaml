@@ -1,0 +1,12 @@
+key: benes1971
+type: article
+authors: [V. E. Beneš]
+title: Existence of optimal stochastic control laws
+journal: SIAM Journal on Control
+volume: 9
+number: 3
+year: 1971
+pages: 446-472
+doi: 10.1137/0309034
+open: false
+note: Builds controlled diffusions by a change of measure and proves that the stochastic exponential of a drift of linear growth is a martingale.

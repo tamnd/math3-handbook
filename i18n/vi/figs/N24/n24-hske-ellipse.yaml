@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-hske-ellipse.py in Vietnamese.
+alt:
+  n24-hske-ellipse: "Ba elip lồng vào nhau, có tâm 0. Một đoạn thẳng nét đậm trên trục thực nối hai tiêu điểm chung -1 và 1. Elip nhỏ nhất dẹt và đi qua gần các tiêu điểm. Elip lớn nhất đi qua các điểm i và -i, được đánh dấu bằng các vòng tròn nhỏ rỗng, và cắt trục thực ở gần -1.41 và 1.41."

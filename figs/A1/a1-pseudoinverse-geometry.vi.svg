@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="181.28pt" viewBox="0 0 378.1 181.28">
 <!-- figure a1-pseudoinverse-geometry from figs/A1/a1-pseudoinverse-geometry.py, function pinv; fig:pseudoinverse-geometry -->
-<metadata id="m3-figure">{"name": "a1-pseudoinverse-geometry", "source": "figs/A1/a1-pseudoinverse-geometry.py", "function": "pinv", "labels": ["fig:pseudoinverse-geometry"], "sha256": "59688eec93b326b7a773ccfd511a80163dac7eb6e31ac3d4ce44c3e7530d242d", "alt": "Left: the row space and the null space of A as two perpendicular lines, the line of solutions of A x = p parallel to the null space, and x+ at the foot of the perpendicular from 0. Right: the column space line, the point b off the line, and its projection p."}</metadata>
+<metadata id="m3-figure">{"name": "a1-pseudoinverse-geometry", "source": "figs/A1/a1-pseudoinverse-geometry.py", "function": "pinv", "labels": ["fig:pseudoinverse-geometry"], "sha256": "59688eec93b326b7a773ccfd511a80163dac7eb6e31ac3d4ce44c3e7530d242d", "alt": "Bên trái: không gian hàng và không gian null của A là hai đường thẳng vuông góc, đường thẳng các nghiệm của A x = p song song với không gian null, và x+ nằm ở chân đường vuông góc hạ từ 0. Bên phải: đường thẳng không gian cột, điểm b ở ngoài đường thẳng, và hình chiếu p của nó."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

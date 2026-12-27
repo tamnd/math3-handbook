@@ -1,0 +1,4 @@
+# The labels of figs/F8/f8-ulpr-classes.py in Vietnamese.
+'ultraproduct': 'siêu tích'
+alt:
+  f8-ulpr-classes: "Một miền mang tên C chứa ba điểm ở bên trái, có tên N_Delta, N_Delta' và N_Delta''. Ba mũi tên với chữ “siêu tích” đi từ ba điểm này đến một điểm N ở bên phải, vẫn trong miền. Một đường nét đứt mang dấu tương đương sơ cấp nối điểm N với một điểm M, cũng nằm trong miền."

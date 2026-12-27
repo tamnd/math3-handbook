@@ -1,2 +1,4 @@
 # The labels of figs/A1/a1-pagerank-convergence.py in Vietnamese.
 error: sai số
+alt:
+  a1-pagerank-convergence: 'Ba đường đi xuống trên thang lũy thừa của 10 theo số bước. Đường dốc nhất, ứng với 0.85, đạt khoảng 10 mũ -9 sau 120 bước; đường ứng với 0.99 chỉ giảm rất ít.'

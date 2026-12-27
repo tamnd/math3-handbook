@@ -1,0 +1,3 @@
+# The words of figs/N12/n12-qfrm-heat-domination.py in Vietnamese.
+alt:
+  n12-qfrm-heat-domination: 'Ba phần ứng với t = 0.05, 0.2 và 0.5, mỗi phần trên khoảng từ 0 đến pi. Mỗi phần cho thấy một bướu nét liền, là nhân nhiệt Dirichlet có tâm tại pi/4 và bằng 0 ở hai đầu, và một bướu Gauss nét đứt có tâm tại pi/4. Tại t = 0.05 cả hai gần như là cùng một bướu cao và hẹp. Ở các thời điểm sau, các bướu thấp hơn và rộng hơn, và bướu nét liền nằm thấp hơn rõ rệt so với bướu nét đứt, nhất là ở gần đầu mút 0.'

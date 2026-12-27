@@ -1,0 +1,12 @@
+key: novikov1972
+type: article
+authors: [A. A. Novikov]
+title: On an identity for stochastic integrals
+journal: Theory of Probability and Its Applications
+volume: 17
+number: 4
+year: 1972
+pages: 717-720
+doi: 10.1137/1117088
+open: false
+note: Proves that the stochastic exponential of a continuous local martingale is a uniformly integrable martingale when the exponential of half its bracket has a finite mean; the English translation is dated 1973 by its publisher.

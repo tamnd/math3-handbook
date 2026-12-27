@@ -2,3 +2,5 @@
 '(a)~pure point': '(a)~điểm thuần túy'
 '(b)~absolutely continuous': '(b)~liên tục tuyệt đối'
 '(c)~singular continuous': '(c)~kỳ dị liên tục'
+alt:
+  n12-spbd-types: 'Ba phần, mỗi phần là một hàm tăng từ 0 đến 1 trên [0, 1]. Bên trái: một hàm bậc thang với các bước nhảy 1/4, 1/2, 1/4 tại 0.2, 0.5 và 0.8. Ở giữa: một đường cong trơn hình chữ S. Bên phải: hàm Cantor, một cầu thang của quỷ tăng liên tục nhưng nằm ngang trên khoảng một phần ba ở giữa và trên vô hạn khoảng nhỏ hơn.'

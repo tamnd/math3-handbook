@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.04pt" height="154.57pt" viewBox="0 0 376.04 154.57">
 <!-- figure p8-rvd-opening from figs/P8/p8-rvd-opening.py, function opening; fig:rvd-opening -->
-<metadata id="m3-figure">{"name": "p8-rvd-opening", "source": "figs/P8/p8-rvd-opening.py", "function": "opening", "labels": ["fig:rvd-opening"], "sha256": "75882d6c325e84ca24f88b61aaef9bc5b6e2f020653043a06f689247bf948e2b", "alt": "Two panels with three columns of 150 points each, for the dimensions 2, 20 and 1000. (a) The lengths: the columns are near 1.25, 4.4 and 31.6, and each column is only a few units high. (b) The lengths divided by the root of n: the column for n = 2 goes from near 0 to 2.35, the one for 20 from 0.5 to 1.4, and the one for 1000 is a short bar at 1."}</metadata>
+<metadata id="m3-figure">{"name": "p8-rvd-opening", "source": "figs/P8/p8-rvd-opening.py", "function": "opening", "labels": ["fig:rvd-opening"], "sha256": "75882d6c325e84ca24f88b61aaef9bc5b6e2f020653043a06f689247bf948e2b", "alt": "Hai phần, mỗi phần có ba cột gồm 150 điểm, ứng với các số chiều 2, 20 và 1000. (a) Các độ dài: các cột ở gần 1.25, 4.4 và 31.6, và mỗi cột chỉ cao vài đơn vị. (b) Các độ dài chia cho căn bậc hai của n: cột với n = 2 đi từ gần 0 đến 2.35, cột với n = 20 đi từ 0.5 đến 1.4, và cột với n = 1000 là một thanh ngắn ở mức 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

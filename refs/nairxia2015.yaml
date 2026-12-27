@@ -1,0 +1,12 @@
+key: nairxia2015
+type: inproceedings
+authors: [Chandra Nair, Lingxiao Xia, Mehdi Yazdanpanah]
+title: "Sub-optimality of Han-Kobayashi achievable region for interference channels"
+booktitle: 2015 IEEE International Symposium on Information Theory (ISIT)
+publisher: IEEE
+year: 2015
+pages: 2416-2420
+doi: 10.1109/isit.2015.7282889
+arxiv: "1502.02589"
+open: true
+note: Shows that for some channels the capacity region is strictly larger than the region of Han and Kobayashi.

@@ -1,2 +1,4 @@
 # The labels of figs/P8/p8-gcp-sudakov.py in Vietnamese.
 '(b)~lower bound': '(b)~cận dưới'
+alt:
+  p8-gcp-sudakov: '(a) Một elip với 13 điểm bên trong và trên elip, và các đường tròn mảnh bán kính 0.2 quanh chúng không chồng lên nhau. (b) Các chấm theo epsilon từ 0.1 đến 2. Chúng tăng từ khoảng 0.2 ở bên trái đến khoảng 0.8 ở bên phải, với những bước nhảy xuống, lớn nhất ở gần 1.15, và luôn ở dưới một đường nét đứt ở 0.966.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.5pt" height="133.53pt" viewBox="0 0 316.5 133.53">
 <!-- figure p8-vcu-margin from figs/P8/p8-vcu-margin.py, function margin; fig:vcu-margin -->
-<metadata id="m3-figure">{"name": "p8-vcu-margin", "source": "figs/P8/p8-vcu-margin.py", "function": "margin", "labels": ["fig:vcu-margin"], "sha256": "524fb1b24ef4cc5f02ae121065ba594261eafe1f6cb5db48d96fe494c20fb409", "alt": "(a) A disc with full dots on one side of a thick line and open dots on the other side. Two dashed lines are parallel to it, and two of the 48 points are between them. (b) A function that is 1 up to 0, falls in a straight line to 0 at gamma and stays 0. Two thin step functions fall at 0 and at gamma."}</metadata>
+<metadata id="m3-figure">{"name": "p8-vcu-margin", "source": "figs/P8/p8-vcu-margin.py", "function": "margin", "labels": ["fig:vcu-margin"], "sha256": "524fb1b24ef4cc5f02ae121065ba594261eafe1f6cb5db48d96fe494c20fb409", "alt": "(a) Một hình tròn với các chấm đặc ở một bên của một đường đậm và các chấm rỗng ở bên kia. Hai đường nét đứt song song với nó, và hai trong số 48 điểm nằm giữa chúng. (b) Một hàm bằng 1 cho đến 0, giảm theo đường thẳng xuống 0 tại gamma rồi giữ nguyên bằng 0. Hai hàm bậc thang nét mảnh giảm tại 0 và tại gamma."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

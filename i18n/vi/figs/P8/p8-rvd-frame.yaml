@@ -1,3 +1,5 @@
 # The labels of figs/P8/p8-rvd-frame.py in Vietnamese.
 '(a)~three unit vectors': '(a)~ba vectơ đơn vị'
 '(b)~$x$ from its products': '(b)~$x$ từ các tích của nó'
+alt:
+  p8-rvd-frame: 'Hai phần. (a) Ba mũi tên độ dài 1 từ gốc tọa độ đến một đường tròn nét đứt, ở 0, 120 và 240 độ. (b) Một mũi tên từ gốc tọa độ đến x = (1.2, 0.9), và một đường đi gồm ba mũi tên từ gốc tọa độ đến x. Mũi tên thứ nhất dài và nằm dọc theo trục thứ nhất, mũi tên thứ hai ngắn và đi lên sang trái, mũi tên thứ ba dài và đi lên sang phải.'

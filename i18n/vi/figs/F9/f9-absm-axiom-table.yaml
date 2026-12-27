@@ -8,3 +8,5 @@
 'replacement': 'thay thế'
 'infinity': 'vô hạn'
 'choice': 'chọn'
+alt:
+  f9-absm-axiom-table: 'Một bảng với chín hàng là các tiên đề và năm cột là các tập V_4, V_omega, V_(omega+omega), H(omega_1) và V_kappa. Trong V_4, các tiên đề ngoại diên, chính quy, tách và hợp đúng, năm tiên đề còn lại sai. Trong V_omega, chỉ tiên đề vô hạn sai. Trong V_(omega+omega), chỉ tiên đề thay thế sai. Trong H(omega_1), chỉ tiên đề tập lũy thừa sai. Trong V_kappa, cả chín tiên đề đều đúng.'

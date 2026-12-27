@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.21pt" height="126.65pt" viewBox="0 0 332.21 126.65">
 <!-- figure p8-tcd-convex from figs/P8/p8-tcd-convex.py, function convex; fig:tcd-convex -->
-<metadata id="m3-figure">{"name": "p8-tcd-convex", "source": "figs/P8/p8-tcd-convex.py", "function": "convex", "labels": ["fig:tcd-convex"], "sha256": "f85cf835c324c64388738eb3259e4d08f8382bc2cdbdcac64be097f31fceae50", "alt": "Two panels with the unit square. (a) A shaded disc K inside the square, and a segment from the corner (1, 1) to its nearest point. (b) The square of the patterns, with one dot at (1, 1) and an arrow from the origin to it."}</metadata>
+<metadata id="m3-figure">{"name": "p8-tcd-convex", "source": "figs/P8/p8-tcd-convex.py", "function": "convex", "labels": ["fig:tcd-convex"], "sha256": "f85cf835c324c64388738eb3259e4d08f8382bc2cdbdcac64be097f31fceae50", "alt": "Hai phần với hình vuông đơn vị. (a) Một hình tròn tô màu K bên trong hình vuông, và một đoạn thẳng từ đỉnh (1, 1) đến điểm gần nhất của nó. (b) Hình vuông của các vectơ sai khác, với một chấm tại (1, 1) và một mũi tên từ gốc tọa độ đến chấm đó."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

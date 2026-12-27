@@ -1,2 +1,4 @@
 # The labels of figs/N12/n12-mmax-monotone.py in Vietnamese.
 '(b)~$\mu_1, \mu_2, \mu_3$ divided by $\pi^2$': '(b)~$\mu_1, \mu_2, \mu_3$ chia cho $\pi^2$'
+alt:
+  n12-mmax-monotone: 'Hai phần. Bên trái: bốn hình chữ nhật có chiều cao 1, chung một góc ở gốc tọa độ, với chiều rộng 1, 1.5, 2 và 3, hình trước nằm trong hình sau. Bên phải: ba đường cong giảm theo a từ 1 đến 3: mu_1/pi^2 từ 2 xuống 1.11, mu_2/pi^2 từ 5 xuống 1.44, và mu_3/pi^2 từ 5 xuống 2, bắt đầu từ cùng một điểm với mu_2 và có một điểm gãy tại a = 1.63.'

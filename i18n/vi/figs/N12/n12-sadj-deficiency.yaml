@@ -1,0 +1,3 @@
+# The words of figs/N12/n12-sadj-deficiency.py in Vietnamese.
+alt:
+  n12-sadj-deficiency: 'Đồ thị của e^{-x} và e^{x} với x từ 0 đến 3. Cả hai bắt đầu ở 1. Đường cong e^{-x} giảm về 0, và vùng dưới đường cong giảm nhanh hơn e^{-2x}, có diện tích 1/2, được tô màu. Đường cong e^{x} đi lên và ra khỏi mép trên của hình ở gần x = 1.1.'

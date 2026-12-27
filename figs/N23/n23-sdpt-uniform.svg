@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.71pt" height="158.01pt" viewBox="0 0 296.71 158.01">
-<!-- figure n23-sdpt-uniform from figs/N23/n23-sdpt-uniform.py, function uniform_figure; fig:sdpt-uniform -->
-<metadata id="m3-figure">{"name": "n23-sdpt-uniform", "source": "figs/N23/n23-sdpt-uniform.py", "function": "uniform_figure", "labels": ["fig:sdpt-uniform"], "sha256": "54f31b52d8fe3ac089506abe8839cd8db672f35737092a46f5abdfba629a592d", "alt": "Three falling curves on the interval from 0 to 1. A solid curve begins at about 0.177 and falls to about 0.012. A dashed curve is close to it, a little lower. A dotted curve comes from far above at the left edge and meets them only near a = 0.6."}</metadata>
+<!-- figure n23-sdpt-uniform from figs/N23/n23-sdpt-uniform.py, function uniform_figure; no label -->
+<metadata id="m3-figure">{"name": "n23-sdpt-uniform", "source": "figs/N23/n23-sdpt-uniform.py", "function": "uniform_figure", "labels": [], "sha256": "8481a57f4e5b6ba00de18ce9d6b2e72d2562419217103984b4c4242adeb05445", "alt": "Three falling curves on the interval from 0 to 1. A solid curve begins at about 0.177 and falls to about 0.012. A dashed curve is close to it, a little lower. A dotted curve comes from far above on the left side and meets them only near a = 0.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

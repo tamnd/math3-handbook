@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="307.19pt" height="165.17pt" viewBox="0 0 307.19 165.17">
 <!-- figure p8-sgv-sums from figs/P8/p8-sgv-sums.py, function sums; fig:sgv-sums -->
-<metadata id="m3-figure">{"name": "p8-sgv-sums", "source": "figs/P8/p8-sgv-sums.py", "function": "sums", "labels": ["fig:sgv-sums"], "sha256": "e33532eadc42f41e36e6783835c2ab6fdb83cfff7b06eca0085fff1af879289a", "alt": "Dots for sums of 10 and of 100 random signs against the root of p. The upper dots follow the solid curve of a Gaussian variable and fall a little behind it on the right. The lower dots flatten earlier. A dashed line lies above all of them."}</metadata>
+<metadata id="m3-figure">{"name": "p8-sgv-sums", "source": "figs/P8/p8-sgv-sums.py", "function": "sums", "labels": ["fig:sgv-sums"], "sha256": "e33532eadc42f41e36e6783835c2ab6fdb83cfff7b06eca0085fff1af879289a", "alt": "Các chấm của những tổng gồm 10 và gồm 100 dấu ngẫu nhiên theo căn bậc hai của p. Các chấm phía trên đi theo đường cong nét liền của một biến Gauss và ở bên phải thì thấp hơn nó một chút. Các chấm phía dưới phẳng dần sớm hơn. Một đường nét đứt nằm trên tất cả các chấm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
