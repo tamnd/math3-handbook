@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/D3-graph-theory/01-graph-connectivity/notes.md
-source_hash: "d77e2777"
+source_hash: "c6209de9"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ W. T. Tutte chứng minh định lý bánh xe năm 1961 [@tutte1961], và R. Hal
 
 ## Đi tiếp từ đây
 
-Chương 2 dựng các đồ thị tới hạn nhân tử từ các tai lẻ, bằng phương pháp của @sec:kcon-ears. Chương 9 chứng minh lại định lý Robbins. C7 Tối ưu tổ hợp chứng minh định lý luồng cực đại và lát cắt cực tiểu, và các đường tăng của @sec:kcon-directed là trường hợp khả năng đơn vị của nó. Chương 12 dùng @thm:kcon-contractible-edge cho chứng minh của Thomassen về định lý Kuratowski. D10 đi tiếp với các minor và các phân tích cây.
+Chương 2 dựng các đồ thị tới hạn nhân tử từ các tai lẻ, bằng phương pháp của @sec:kcon-ears. Chương 9 chứng minh lại định lý Robbins. D12 Thuật toán chứng minh định lý luồng cực đại và lát cắt cực tiểu trong Chương 9, và các đường tăng của @sec:kcon-directed là trường hợp khả năng đơn vị của nó. Chương 12 dùng @thm:kcon-contractible-edge cho chứng minh của Thomassen về định lý Kuratowski. D10 đi tiếp với các minor và các phân tích cây.
 
 ## Sách khác
 

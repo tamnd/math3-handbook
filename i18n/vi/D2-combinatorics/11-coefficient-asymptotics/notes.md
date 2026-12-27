@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/D2-combinatorics/11-coefficient-asymptotics/notes.md
-source_hash: "6777a321"
+source_hash: "1c7e888d"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ G. H. Hardy và S. Ramanujan tìm ra chuỗi tiệm cận cho $p(n)$ năm 1918 [
 
 ## Đi tiếp từ đây
 
-Chương 12 tìm các hệ số của những chuỗi là nghiệm của các phương trình như $T = x \, \phi(T)$, và điểm kỳ dị căn bậc hai của chương này là trường hợp tổng quát ở đó. D6 dùng phương pháp điểm yên ngựa cho các hệ số của các tích và cho các hình dạng giới hạn của phân hoạch. N5 Giải tích phức chứng minh các sự kiện của các mục Liên kết của chương này: hàm giải tích, công thức Cauchy và chu tuyến của định lý chuyển. P1 chứng minh định lý giới hạn trung tâm mà hàm Gauss của phương pháp điểm yên ngựa phản ánh. Các số đếm của những cấu trúc ngẫu nhiên lớn, như số chu trình của một hoán vị ngẫu nhiên, có phân phối chuẩn theo cùng cơ chế đó.
+Chương 12 tìm các hệ số của những chuỗi là nghiệm của các phương trình như $T = x \, \phi(T)$, và điểm kỳ dị căn bậc hai của chương này là trường hợp tổng quát ở đó. N5 Giải tích phức chứng minh các sự kiện của các mục Liên kết của chương này: hàm giải tích, công thức Cauchy và chu tuyến của định lý chuyển. P3 chứng minh định lý giới hạn trung tâm mà hàm Gauss của phương pháp điểm yên ngựa phản ánh. Các số đếm của những cấu trúc ngẫu nhiên lớn, như số chu trình của một hoán vị ngẫu nhiên, có phân phối chuẩn theo cùng cơ chế đó.
 
 ## Sách khác
 

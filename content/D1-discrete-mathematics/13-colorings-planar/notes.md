@@ -14,7 +14,7 @@ J. Mycielski gave his construction of graphs with no triangle and large chromati
 
 ## Where it goes
 
-D3 Graph Theory proves Brooks's theorem, Vizing's theorem and Kuratowski's theorem, and it studies colorings of graphs drawn on other surfaces, where Heawood's bound replaces four colors. The probabilistic method of Chapter 15 gives graphs whose shortest cycle is long and whose chromatic number is large at the same time, a result of P. Erdős from 1959. C2 Algorithms returns to the question of why the chromatic number is hard to compute. Deciding whether a graph is 3-colorable is NP-complete, while a test for planarity takes time proportional to the size of the graph.
+D3 Graph Theory proves Brooks's theorem, Vizing's theorem and Kuratowski's theorem, and it studies colorings of graphs drawn on other surfaces, where Heawood's bound replaces four colors. The probabilistic method of Chapter 15 gives graphs whose shortest cycle is long and whose chromatic number is large at the same time, a result of P. Erdős from 1959. D12 Algorithms returns to the question of why the chromatic number is hard to compute. Deciding whether a graph is 3-colorable is NP-complete, while a test for planarity takes time proportional to the size of the graph.
 
 ## Other books
 

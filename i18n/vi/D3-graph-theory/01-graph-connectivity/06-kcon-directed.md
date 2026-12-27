@@ -1,7 +1,7 @@
 ---
 title: Đồ thị có hướng và đường tăng
 source: content/D3-graph-theory/01-graph-connectivity/06-kcon-directed.md
-source_hash: "c849fcf7"
+source_hash: "7e3ea67f"
 translator: agent
 reviewed_by: ""
 ---
@@ -117,7 +117,7 @@ Với các đường đi rời trong, tách mỗi đỉnh $v$ của $G$ thành m
 
 `Kappa` chạy trong thời gian tỉ lệ với $n^3(n + m)$ và `EdgeKappa` trong thời gian tỉ lệ với $n\,m(n + m)$. Các phép thử so sánh chúng với một phép tìm trên mọi tập, trên 600 đồ thị ngẫu nhiên.
 
-Nếu mỗi cung $a$ có thể mang tới $c(a)$ đơn vị, cũng các đường tăng đó tìm ra một luồng lớn nhất, và các cung ra khỏi $X$ cho một lát cắt có cùng khả năng. Đây là định lý luồng cực đại và lát cắt cực tiểu của Ford và Fulkerson, mà C7 Tối ưu tổ hợp trình bày.
+Nếu mỗi cung $a$ có thể mang tới $c(a)$ đơn vị, cũng các đường tăng đó tìm ra một luồng lớn nhất, và các cung ra khỏi $X$ cho một lát cắt có cùng khả năng. Đây là định lý luồng cực đại và lát cắt cực tiểu của Ford và Fulkerson, được chứng minh trong D12 Thuật toán (@thm:flw-max-flow-min-cut).
 
 ::: check chk:kcon-directed
 1. Định hướng các cạnh của $C_4$ sao cho mọi đỉnh có $\deg^{+}(v) = \deg^{-}(v) = 1$, và kiểm tra @eq:kcon-directed-handshake.

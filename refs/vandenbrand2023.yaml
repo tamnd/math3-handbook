@@ -1,0 +1,11 @@
+key: vandenbrand2023
+type: inproceedings
+authors: [Jan van den Brand, Li Chen, Rasmus Kyng, Yang P. Liu, Richard Peng, Maximilian Probst Gutenberg, Sushant Sachdeva, Aaron Sidford]
+title: A deterministic almost-linear time algorithm for minimum-cost flow
+booktitle: 2023 IEEE 64th Annual Symposium on Foundations of Computer Science (FOCS)
+publisher: IEEE
+year: 2023
+pages: 503-514
+doi: 10.1109/FOCS57990.2023.00037
+open: false
+note: A deterministic algorithm with time m^(1+o(1)) for maximum flows and minimum-cost flows with polynomially bounded integral data.

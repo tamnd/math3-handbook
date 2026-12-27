@@ -1,0 +1,12 @@
+key: diakonikolas2019
+type: article
+authors: [Ilias Diakonikolas, Gautam Kamath, Daniel Kane, Jerry Li, Ankur Moitra, Alistair Stewart]
+title: "Robust Estimators in High-Dimensions Without the Computational Intractability"
+journal: SIAM Journal on Computing
+volume: 48
+number: 2
+year: 2019
+pages: 742-864
+doi: 10.1137/17M1126680
+open: true
+note: Theorem 1.2 has a polynomial time algorithm for a normal law in many dimensions of which a share of the sample is corrupted. The preprint is arXiv 1604.06443.
