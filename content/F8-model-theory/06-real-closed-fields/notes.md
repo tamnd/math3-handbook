@@ -24,7 +24,7 @@ Chapter 13 gives the geometry of the definable sets of this chapter in a more ge
 
 ## Other books
 
-- [@marker2002, Section 3.3 and Appendix B]: real closed fields and the elimination of quantifiers in a graduate text on model theory, with the algebra of ordered fields in the appendix.
-- [@bochnakcosteroy1998, Chapters 1, 2, 5 and 6]: ordered fields and real closed fields, semialgebraic sets, the Tarski-Seidenberg theorem as a tool of transfer, and Hilbert's seventeenth problem.
-- [@basupollackroy2006, Chapter 2]: real closed fields with a view to algorithms.
-- [@mathlib2026]: the classes `IsFormallyReal` and `IsRealClosed`, and the sequence `Polynomial.sturmSeq` in the file `Mathlib/Algebra/Polynomial/Sturm/Sequence.lean`. That file has lemmas about the sequence. It has no form of @thm:rcfm-sturm, and no other file of this version uses `sturmSeq`.
+- Real closed fields and the elimination of quantifiers in a graduate text on model theory, with the algebra of ordered fields in the appendix [@marker2002, Section 3.3 and Appendix B].
+- Ordered fields and real closed fields, semialgebraic sets, the Tarski-Seidenberg theorem as a tool of transfer, and Hilbert's seventeenth problem [@bochnakcosteroy1998, Chapters 1, 2, 5 and 6].
+- Real closed fields with a view to algorithms [@basupollackroy2006, Chapter 2].
+- The classes `IsFormallyReal` and `IsRealClosed`, and the sequence `Polynomial.sturmSeq` in the file `Mathlib/Algebra/Polynomial/Sturm/Sequence.lean` [@mathlib2026]. That file has lemmas about the sequence. It has no form of @thm:rcfm-sturm, and no other file of this version uses `sturmSeq`.
