@@ -12,7 +12,7 @@ In the same years the technique moved to boundary value problems. Ben Noble's bo
 
 ## Where it goes
 
-Chapter 10 has the discrete form. The function $k(x - y)$ becomes a matrix $(a_{j-k})$ with infinitely many rows, the half-line becomes the numbers 0, 1, 2, ..., and the factors become power series in $z$ and in $\frac1z$. Section 10.8 studies the determinants of the cut matrices.
+Chapter 10 has the discrete form. The function $k(x - y)$ becomes a matrix $(a_{j-k})$ with infinitely many rows, the half-line becomes the numbers 0, 1, 2, ..., and the factors become power series in $z$ and in $\frac1z$. @sec:tplz-strong-szego studies the determinants of the cut matrices.
 
 Chapter 11 finds the index $-\kappa$ again, for symbols that are only continuous. There the approximation of @lem:whop-approximation is not necessary, because on $L^2$ the norm of an operator with a small symbol is small. In the last sections of that chapter the index takes its place among the index theorems.
 
