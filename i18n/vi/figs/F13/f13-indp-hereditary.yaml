@@ -1,0 +1,3 @@
+# The alt text of figs/F13/f13-indp-hereditary.py in Vietnamese.
+alt:
+  f13-indp-hereditary: "Cùng một cây được vẽ hai lần, với gốc ở dưới cùng. Gốc có ba con. Con thứ nhất có hai con: phía trên con đầu trong hai con ấy có thêm hai nút nối tiếp nhau, phía trên con sau có một nút. Con thứ hai có hai con, một con có thêm hai nút nối tiếp nhau và một con là lá. Con thứ ba có một con, và con này có một lá. Trong cây bên trái, gốc có số 100, các con của gốc có các số 6, 5 và 2, và mọi lá có số 0. Trong cây bên phải, các số được thay bằng các số thứ tự: các con của gốc có omega lũy thừa omega + omega, omega lũy thừa omega + 1, và omega."

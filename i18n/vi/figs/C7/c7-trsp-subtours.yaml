@@ -1,0 +1,5 @@
+# The words of figs/C7/c7-trsp-subtours.py in Vietnamese. The figure has only names of towns and lengths in km.
+'18 km': '18 km'
+'20 km': '20 km'
+alt:
+  c7-trsp-subtours: 'Bản đồ của tám thị trấn. Các con đường đậm AB, BE, EH và AH lập thành một chuyến đi vòng ở bên trái, còn CD, DG, FG và CF lập thành một chuyến khác ở bên phải. Một đường cong kín nét đứt bao quanh A, B, E và H. Chỉ các con đường mảnh AC, BC và DE cắt nó. Con đường mảnh BH nằm bên trong nó.'

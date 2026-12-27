@@ -52,7 +52,7 @@ title: Solutions
 ## Exercises
 
 ::: solution exr:brvm-poisson
-The likelihood is a multiple of $\theta^{30} e^{-10 \theta}$. So the posterior density is a multiple of $\theta^{31} e^{-11 \theta}$. This is the gamma law with the shape $32$ and the rate $11$. Its mean is $\frac{32}{11} = 2.909$ and its standard deviation $\frac{\sqrt{32}}{11} = 0.514$. The maximum likelihood estimate is $3$, and the information is $I(\theta) = \frac1\theta$. With $\hat I_n = \frac13$ the normal law is $N(3, 0.3)$ with the standard deviation $0.548$. The program of Section 11.9 gives the distance $0.101$ of the two laws.
+The likelihood is a multiple of $\theta^{30} e^{-10 \theta}$. So the posterior density is a multiple of $\theta^{31} e^{-11 \theta}$. This is the gamma law with the shape $32$ and the rate $11$. Its mean is $\frac{32}{11} = 2.909$ and its standard deviation $\frac{\sqrt{32}}{11} = 0.514$. The maximum likelihood estimate is $3$, and the information is $I(\theta) = \frac1\theta$. With $\hat I_n = \frac13$ the normal law is $N(3, 0.3)$ with the standard deviation $0.548$. The method of Section 11.9 gives the distance $0.101$ of the two laws.
 :::
 
 ::: solution exr:brvm-three-of-twenty
