@@ -111,15 +111,19 @@ func TestWeightedSign(t *testing.T) {
 		}
 		return s >= k
 	}
-	for _, c := range []struct{ h, power, se, exact, limit float64 }{
-		{1, 0.180, 0.008, 0.1825, 0.1985},
-		{2, 0.451, 0.040, 0.4559, 0.4804},
-		{3, 0.695, 0.137, 0.7522, 0.7730},
+	for _, c := range []struct{ h, power, se, trueSE, exact, limit float64 }{
+		{1, 0.180, 0.008, 0.0078, 0.1825, 0.1985},
+		{2, 0.451, 0.040, 0.0503, 0.4559, 0.4804},
+		{3, 0.695, 0.137, 0.6361, 0.7522, 0.7730},
 	} {
 		p, se := Weighted(rand.New(rand.NewPCG(10, 1)), drawNormal, logNormal, reject, 100, 20000, c.h)
 		near(t, "estimate", p, c.power, 0.0005)
-		near(t, "standard error", se, c.se, 0.0005)
-		near(t, "exact", Tail(100, k, Phi(c.h/10)), c.exact, four)
+		near(t, "estimated standard error", se, c.se, 0.0005)
+		exact := Tail(100, k, Phi(c.h/10))
+		near(t, "exact", exact, c.exact, four)
+		// The mean of the squares of weight times test is exp(h^2) times the power at 2h.
+		square := math.Exp(c.h*c.h) * Tail(100, k, Phi(2*c.h/10))
+		near(t, "true standard error", math.Sqrt((square-exact*exact)/20000), c.trueSE, four)
 		near(t, "limit", LimitPower(math.Sqrt(2/math.Pi), c.h, 0.05), c.limit, four)
 	}
 }

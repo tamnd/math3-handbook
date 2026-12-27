@@ -88,8 +88,9 @@ func Slopes(f func(float64) float64, end float64) (t, sign, wilcoxon float64) {
 
 // Weighted estimates the chance that a test rejects under the shift
 // h/sqrt(n), from samples that are drawn under the shift 0. The function
-// logRatio(x, t) is ln(f(x-t)/f(x)). It returns the estimate and its standard
-// error.
+// logRatio(x, t) is ln(f(x-t)/f(x)). It returns the estimate and
+// an estimate of its standard error. The second one is too small if the rare
+// samples with the largest weights are missing.
 func Weighted(rng *rand.Rand, draw func(*rand.Rand) float64, logRatio func(x, t float64) float64,
 	reject func([]float64) bool, n, reps int, h float64) (power, se float64) {
 	x, shift := make([]float64, n), h/math.Sqrt(float64(n))
