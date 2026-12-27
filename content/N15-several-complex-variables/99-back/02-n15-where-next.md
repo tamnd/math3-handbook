@@ -6,7 +6,7 @@ You can now solve the $\bar\partial$-equation with a bound that you choose, and 
 
 ## Complex Geometry
 
-Chapter 10 has manifolds with many holomorphic functions. A compact manifold has only constant ones, and then sections of line bundles take their place. The volume G15 on complex geometry studies these manifolds. A line bundle has a metric that looks locally like $e^{-\varphi}$, and the weights of Chapter 5 become curvature. Its milestone is the embedding theorem of Kodaira: a compact complex manifold with a positive line bundle is a submanifold of a projective space. G15 needs G6, G11 and N11.
+Chapter 10 has manifolds with many holomorphic functions. A compact connected manifold has only constant ones, and then sections of line bundles take their place. The volume G15 on complex geometry studies these manifolds. A line bundle has a metric that looks locally like $e^{-\varphi}$, and the weights of Chapter 5 become curvature. Its milestone is the embedding theorem of Kodaira: a compact complex manifold with a positive line bundle is a submanifold of a projective space. G15 needs G6, G11 and N11.
 
 ## Pluripotential Theory and Complex Monge-Ampère Equations
 
