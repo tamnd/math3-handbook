@@ -116,13 +116,13 @@ because $d\zeta_j = i \zeta_j \, d\theta_j$ cancels the factor $i$. For $n = 2$ 
 // Value returns the sum for Cauchy's integral of f at (z, w).
 // The torus has the radii r1 and r2 and carries N*N points.
 func Value(f Func, r1, r2 float64, N int, z, w complex128) complex128 {
-	var sum complex128
-	for _, a := range Circle(r1, N) {
-		for _, b := range Circle(r2, N) {
-			sum += f(a, b) * a / (a - z) * b / (b - w)
-		}
-	}
-	return sum / complex(float64(N*N), 0)
+    var sum complex128
+    for _, a := range Circle(r1, N) {
+        for _, b := range Circle(r2, N) {
+            sum += f(a, b) * a / (a - z) * b / (b - w)
+        }
+    }
+    return sum / complex(float64(N*N), 0)
 }
 ```
 
@@ -130,11 +130,13 @@ func Value(f Func, r1, r2 float64, N int, z, w complex128) complex128 {
 Let $f(z, w) = \frac{1}{3 - z - w}$, and take the unit torus and the point $(\frac12, \frac12)$, where $f = \frac12$. The errors for $N = 4, 8, 16, 32$ are 0.1059, 0.00480, $1.6 \cdot 10^{-5}$ and $2.3 \cdot 10^{-10}$. When $N$ becomes twice as large, the error is roughly squared.
 :::
 
+@fig:hsev-torus shows the grid and the errors.
+
 ::: figure fig:hsev-torus {fig=n15-hsev-torus width=1.0 panels=2}
 Left: the torus as a square of the two angles, with opposite sides glued, and the grid for $N = 8$. Each dot is one value of $f$ in the sum. Right: the error at $(\frac12, \frac12)$ for even $N$ from 4 to 32 on a logarithmic scale. The dots approach the line $2^{-N}$.
 :::
 
-@fig:hsev-torus shows the rule behind the numbers. As in @prop:cif-trapezoid-error, the sum over $N$ points cannot tell $\zeta^m$ from $\zeta^{m + N}$. The error has two sources. The series @eq:hsev-kernel of the kernel has the ratio $\lvert z_j \rvert / r_j$, here $\frac12$. The function $f$ is holomorphic in $\zeta_j$ up to some radius $R_j > r_j$, if the other variables stay on their closed discs. Its coefficients fall with the ratio $r_j / R_j$. The error is about $q^N$, where $q$ is the largest of these ratios. Here each $R_j < 2$ is allowed, so $q$ is as close to $\frac12$ as we like. @exr:hsev-torus proves the rule.
+As in @prop:cif-trapezoid-error, the sum over $N$ points cannot tell $\zeta^m$ from $\zeta^{m + N}$. The error has two sources. The series @eq:hsev-kernel of the kernel has the ratio $\lvert z_j \rvert / r_j$, here $\frac12$. The function $f$ is holomorphic in $\zeta_j$ up to some radius $R_j > r_j$, if the other variables stay on their closed discs. Its coefficients fall with the ratio $r_j / R_j$. The error is about $q^N$, where $q$ is the largest of these ratios. Here each $R_j < 2$ is allowed, so $q$ is as close to $\frac12$ as we like. @exr:hsev-torus proves the rule.
 
 ::: check chk:hsev-cauchy
 1. Where does the proof of @thm:hsev-cauchy use that $f$ is continuous on the closed polydisc, and not only on $P$?
