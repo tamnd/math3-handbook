@@ -5380,6 +5380,11 @@ Words that need a choice:
 | restricted maximum likelihood (REML) | hợp lý cực đại hạn chế, with the English at its first use; waits for a native reader (#2560) |
 | shape; scale; trigamma function; jackknife | tham số hình dạng; tham số tỉ lệ; hàm trigamma; phương pháp jackknife |
 | draws (of a simulation); log-density | giá trị rút; lôgarit của mật độ |
+| atom; share (of a sample); block; overlap (of two densities) | nguyên tử; tỉ lệ; đoạn; phần chung |
+| cut; window (of accepted values); draw at the cut | ngưỡng; cửa sổ; rút thăm. Rút thăm is the random choice of the test at its cut |
+| quantile function; failure rate; control batch | hàm phân vị; tần suất hỏng; đối chứng |
+| orbit; almost invariant; amenable group | quỹ đạo; hầu bất biến; nhóm amenable, which has no firm Vietnamese word (#2560) |
+| Pratt's identity; reflection; affine function | đồng nhất thức Pratt; phép phản xạ; hàm afin |
 
 Terms that the plan homes, by chapter:
 

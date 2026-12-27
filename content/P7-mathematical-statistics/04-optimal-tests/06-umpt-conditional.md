@@ -18,7 +18,7 @@ Subtract $m_0$ from all data. So we may suppose that $m_0 = 0$. The density of t
 $$ U = \sum_i X_i , \quad T = \sum_i X_i^2 , \quad \theta = \frac{m}{\sigma^2} , \quad \zeta = - \frac{1}{2 \sigma^2} , $$
 and $\Omega = \mathbb{R} \times (-\infty, 0)$ is open. The hypotheses are $\theta \le 0$ and $\theta = 0$.
 
-Let $W = U/\sqrt T$. For $\theta = 0$ the law of $W$ does not change if all data are multiplied by a constant, so it does not depend on $\sigma$. The statistic $T$ is sufficient and complete for $\theta = 0$ by @thm:smod-full-rank-complete. By Basu's theorem (@thm:smod-basu) $W$ and $T$ are independent for $\theta = 0$. So given $T = t$ the variable $U = W \sqrt t$ has a symmetric law without atoms, by the density in @ex:smod-normal-given-squares.
+Let $W = U/\sqrt T$. For $\theta = 0$ the law of $W$ does not change if all data are multiplied by a positive constant, so it does not depend on $\sigma$. The statistic $T$ is sufficient and complete for $\theta = 0$ by @thm:smod-full-rank-complete. By Basu's theorem (@thm:smod-basu) $W$ and $T$ are independent for $\theta = 0$. So given $T = t$ the variable $U = W \sqrt t$ has a symmetric law without atoms, by the density in @ex:smod-normal-given-squares.
 
 *Part 1.* Let $P(W > c) = \alpha$ for $\theta = 0$. The test that rejects for $U > c \sqrt T$ has the form and the condition of row (a), so it is UMPU by @thm:umpt-umpu-nuisance. Now
 $$ t_{obs} = \frac{\sqrt n \, \bar X}{s} = \sqrt{n - 1} \, \frac{W/\sqrt n}{\sqrt{1 - W^2/n}} , $$ {#eq:umpt-t-w}
