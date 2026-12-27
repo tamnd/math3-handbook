@@ -1,0 +1,13 @@
+key: boneh1999
+type: article
+authors: [Dan Boneh]
+title: "Twenty years of attacks on the RSA cryptosystem"
+journal: Notices of the American Mathematical Society
+volume: 46
+number: 2
+year: 1999
+pages: 203-213
+url: https://crypto.stanford.edu/~dabo/pubs/papers/RSA-survey.pdf
+accessed: 2026-12-25
+open: true
+note: A survey of attacks on RSA. It states Wiener's theorem for q < p < 2q and d < N^(1/4)/3 with its proof, and states Coppersmith's theorem on small roots of a monic polynomial modulo N with a sketch of the proof by lattice reduction. Zbl 0914.94007.
