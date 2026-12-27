@@ -365,6 +365,8 @@ symbols:
       - scope: N24/09-wiener-hopf
         meaning: 'the cut at T, the operator with P_T u = u on (0, T) and 0 on (T, \infty)'
         concept: finite-section-method
+      - scope: N15/10-stein-manifolds
+        meaning: 'the open polyhedra P_\nu that exhaust a Stein manifold'
       - scope: N24/11-index-theorems
         meaning: 'the projection of H^2 onto the span of 1, z, \dots, z^{n-1}, as P_n; the projection \frac12(I \pm S) on a closed curve, as P_+ and P_-; the projection of L^2(\mathbb{R}) onto L^2(0, \infty), as P_{>}'
   - latex: 'D_{.}(.)'
@@ -1166,6 +1168,8 @@ symbols:
         meaning: a sum of squares of the coordinates with signs
       - scope: C9/09-zero-knowledge
         meaning: the number of queries to H
+      - scope: N15/10-stein-manifolds
+        meaning: 'the closed square of the complex numbers whose real and imaginary parts have absolute value at most 1'
       - scope: G16/12-generating-functions-arnold
         meaning: 'its quadratic form, the form of a function that is quadratic at infinity'
       - scope: N24/11-index-theorems
@@ -3546,6 +3550,8 @@ symbols:
         meaning: 'the set of all points at most \delta from K in the maximum norm, as K_\delta'
       - scope: P7/11-bernstein-von-mises
         meaning: 'the Kullback-Leibler neighbourhood of the true parameter with the radius \varepsilon, as K_\varepsilon'
+      - scope: N15/10-stein-manifolds
+        meaning: 'the compact polyhedra K_\nu that exhaust a Stein manifold'
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -7107,6 +7113,8 @@ symbols:
         meaning: the sums of the Dirichlet and of the Neumann counting functions of the boxes, as N_D(lambda) and N_N(lambda)
       - scope: G17/07-amenability
         meaning: 'the points at a distance of at most m from a finite set F, as N_m(F)'
+      - scope: N15/10-stein-manifolds
+        meaning: 'the open box around a closed box K with sides that are longer by r in both directions, as N_r(K)'
   # A4 Rings, Chapter 11
   - latex: 'L_{.}(.)'
     meaning: the ideal of the leading coefficients of the polynomials of degree d in an ideal I of R[x], with 0, as L_d(I)
@@ -10550,6 +10558,8 @@ symbols:
         meaning: the Sobolev space W^{k,2}(U) of an open set U
       - scope: N13
         meaning: the real Hardy space H^1(R^n), which consists of the sums of atoms
+      - scope: N15/10-stein-manifolds
+        meaning: 'the cohomology of a sheaf \mathcal{F} near a compact set K, as H^q(K, \mathcal{F}), the colimit of the groups H^q(U, \mathcal{F}) over the open sets U that contain K'
   - latex: '[\omega]'
     meaning: the cohomology class of a closed form omega
     concept: cohomology-class
@@ -11099,6 +11109,8 @@ symbols:
       - scope: N15/04-pseudoconvexity
         meaning: 'the plurisubharmonic hull of a compact set K in \Omega, as \hat K_\Omega^{\mathrm{psh}}'
         concept: plurisubharmonic-hull
+      - scope: N15/10-stein-manifolds
+        meaning: 'the holomorphically convex hull of a compact set K in a complex manifold X, as \hat K_X'
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega
@@ -20754,6 +20766,23 @@ symbols:
   - latex: '\mathcal{I}_A'
     meaning: the ideal sheaf of the analytic set A
     concept: ideal-sheaf-analytic-set
+    volume: N15
+  # N15 Several Complex Variables, Chapter 10
+  - latex: '\mathcal{E}^{p, q}'
+    meaning: 'the sheaf of the smooth forms of type (p, q) on a complex manifold'
+    volume: N15
+  - latex: '\Omega^p'
+    meaning: 'the sheaf of the holomorphic forms of degree p on a complex manifold'
+    volume: N15
+  - latex: 'H^{p, q}(X)'
+    meaning: 'the Dolbeault cohomology of a complex manifold X, the closed forms of type (p, q) modulo the exact ones for \bar\partial'
+    concept: dolbeault-cohomology
+    volume: N15
+  - latex: '\lvert s \rvert_\nu'
+    meaning: 'the size of a section s near K_\nu, by its coefficients for fixed generators'
+    volume: N15
+  - latex: '\mathcal{O}^\ast'
+    meaning: 'the sheaf of the holomorphic functions without zeros'
     volume: N15
   # N15 Several Complex Variables, Chapter 6
   - latex: 'g_{ij}'
