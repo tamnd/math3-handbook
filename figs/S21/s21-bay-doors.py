@@ -19,7 +19,7 @@ def fr(q):
     return "1" if q == 1 else rf"\tfrac{{{q.numerator}}}{{{q.denominator}}}"
 
 
-@figure("s21-bay-doors", size=(FULL * 0.75, 2.4), alt="A tree that grows to the right. From the start, three branches, each marked one third, go to car behind door 1, door 2 and door 3. From car behind door 1, two branches marked one half go to host opens 2 and host opens 3, with the path probabilities one sixth and one sixth. From car behind door 2, a branch marked 1 goes to host opens 3, with one third. From car behind door 3, a branch marked 1 goes to host opens 2, with one third. The two leaves where the host opens door 3 are marked.")
+@figure("s21-bay-doors", size=(FULL * 0.75, 2.4), alt="A tree that grows to the right. From the start, three branches, each marked one third, go to car behind door 1, door 2 and door 3. From car behind door 1, two branches marked one half go to host opens 2 and host opens 3, with the path probabilities one sixth and one sixth. From car behind door 2, one branch goes to host opens 3, with one third. From car behind door 3, one branch goes to host opens 2, with one third. The two leaves where the host opens door 3 are marked.")
 def doors(c):
     root = (0, 0)
     mid = {1: (3, 1.6), 2: (3, 0), 3: (3, -1.6)}
