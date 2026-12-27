@@ -59,7 +59,7 @@ Trong @ex:stbl-random-graph-order còn có một lời hứa: không có công t
 Cấu trúc $(\mathbb{N}, +, \cdot)$ có cả hai tính chất. Công thức $\exists z \, (x + z = y)$ định nghĩa thứ tự. Công thức $\exists z \, (x \cdot z = y)$ nói rằng $x$ là ước của $y$. Với các số nguyên tố khác nhau $a_1, \dots, a_n$, cho $b_S$ là tích của các $a_i$ với $i \in S$. Khi đó $a_i$ là ước của $b_S$ khi và chỉ khi $i \in S$.
 :::
 
-Các trường xuất hiện trong cả bốn vùng. Các trường đóng đại số là ω-ổn định. Trường có thứ tự của các số thực có tính chất thứ tự chặt. Nó không có tính chất độc lập; Mục 13.8 chứng minh điều này cho các tập trên một đường thẳng. Các trường vô hạn thỏa mãn mọi câu đúng trong tất cả các trường hữu hạn được gọi là *giả hữu hạn*. Chúng có tính chất độc lập [@chatzidakis2009, 6.7]. Theo một định lý của Julia Robinson, $\mathbb{N}$ định nghĩa được trong trường $\mathbb{Q}$ [@robinson1949]. Vậy trường này có cả hai tính chất.
+Các trường xuất hiện trong cả bốn vùng. Các trường đóng đại số là ω-ổn định. Trường sắp thứ tự của các số thực có tính chất thứ tự chặt. Nó không có tính chất độc lập; Mục 13.8 chứng minh điều này cho các tập trên một đường thẳng. Các trường vô hạn thỏa mãn mọi câu đúng trong tất cả các trường hữu hạn được gọi là *giả hữu hạn*. Chúng có tính chất độc lập [@chatzidakis2009, 6.7]. Theo một định lý của Julia Robinson, $\mathbb{N}$ định nghĩa được trong trường $\mathbb{Q}$ [@robinson1949]. Vậy trường này có cả hai tính chất.
 
 ## Số chiều Vapnik-Chervonenkis
 
