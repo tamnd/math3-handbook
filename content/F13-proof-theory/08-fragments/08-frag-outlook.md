@@ -20,7 +20,7 @@ Can we allow more than $\mathsf{I}\Sigma_1$ and stay finitary? The next theory o
 Let $n \ge 0$. Every $\Pi_{n + 2}$ sentence that $\mathsf{B}\Sigma_{n + 1}$ proves is a theorem of $\mathsf{I}\Sigma_n$.
 :::
 
-We do not prove this theorem. It is often called the theorem of Paris and Friedman, and @sec:frag-notes says more on its history. There are proofs with models [@pariskirby1978], and one that takes a proof without free cuts and finds bounds in the place of witnesses [@buss1998fragments].
+We do not prove this theorem. It is often called the theorem of Paris and Friedman, and the notes of this chapter say more on its history. There are proofs with models [@pariskirby1978], and one that takes a proof without free cuts and finds bounds in the place of witnesses [@buss1998fragments].
 
 For $n = 1$ the theorem speaks of $\Pi_3$ sentences. It covers all sentences $\forall x \, \exists y \, B$. So $\mathsf{B}\Sigma_2$ has the same provably total functions as $\mathsf{I}\Sigma_1$, and for these sentences it is finitary too. This is useful, because $\mathsf{B}\Sigma_2$ is what one needs for many arguments with finitely many cases, such as a pigeonhole principle for infinitely many objects in finitely many boxes.
 
