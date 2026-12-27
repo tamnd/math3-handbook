@@ -11,7 +11,7 @@ Cho $\mathbb{R}$ tác động lên $\mathbb{R}^{2n}$ bởi $q_1 \mapsto q_1 + t$
 :::
 
 ::: exercise exr:redu-sphere-levels {level=1}
-Đường tròn quay mặt cầu đơn vị với $\mu = 2\pi h$. Với $c$ nào thì mức là rỗng, và với $c$ nào thì tác động lên nó là tự do? Khi đó không gian rút gọn là gì?
+Đường tròn quay mặt cầu đơn vị với $\mu = 2\pi h$. Với những $c$ nào thì mức là rỗng, và với những giá trị nào thì tác động lên nó là tự do? Khi đó không gian rút gọn là gì?
 :::
 
 ::: exercise exr:redu-poles {level=1}
