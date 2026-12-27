@@ -7642,3 +7642,44 @@
   home: C7/10-lp-rounding/07-lpro-facility
   prerequisites: [metric-space, primal-dual-method]
   mathlib: none
+# C7 Chapter 11 Cuts and semidefinite programs
+- id: vector-program
+  term:
+    en: vector program
+    vi: bài toán quy hoạch vectơ
+  forms:
+    en: [vector programs]
+    vi: [các bài toán quy hoạch vectơ]
+  home: C7/11-semidefinite/02-sdpr-vectors
+  prerequisites: [semidefinite-program, positive-semidefinite]
+  mathlib: none
+- id: random-hyperplane-rounding
+  term:
+    en: random hyperplane rounding
+    vi: phép làm tròn bằng siêu phẳng ngẫu nhiên
+  forms:
+    en: [random hyperplane rounding]
+    vi: [phép làm tròn bằng siêu phẳng ngẫu nhiên]
+  home: C7/11-semidefinite/03-sdpr-rounding
+  prerequisites: [vector-program, standard-normal-distribution, expected-value]
+  mathlib: none
+- id: low-rank-solution
+  term:
+    en: low-rank solution
+    vi: nghiệm hạng thấp
+  forms:
+    en: [low-rank solutions]
+    vi: [các nghiệm hạng thấp]
+  home: C7/11-semidefinite/05-sdpr-solve
+  prerequisites: [semidefinite-program]
+  mathlib: none
+- id: vector-coloring
+  term:
+    en: vector coloring
+    vi: phép tô màu vectơ
+  forms:
+    en: [vector colorings]
+    vi: [các phép tô màu vectơ]
+  home: C7/11-semidefinite/08-sdpr-coloring
+  prerequisites: [vector-program, coloring]
+  mathlib: none

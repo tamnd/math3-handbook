@@ -1,0 +1,13 @@
+key: loebl1992
+type: article
+authors: [Martin Loebl, Jaroslav Nešetřil]
+last_names: [Loebl, Nešetřil]
+title: An unprovable Ramsey-type theorem
+venue: Proceedings of the American Mathematical Society
+volume: 116
+number: 3
+pages: 819-824
+year: 1992
+doi: 10.1090/S0002-9939-1992-1095225-4
+open: false
+note: Gives a short proof that Peano arithmetic does not prove the principle of Paris and Harrington.
