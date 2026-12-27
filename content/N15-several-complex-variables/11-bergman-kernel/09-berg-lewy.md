@@ -32,7 +32,7 @@ Left: the circles $\lvert z \rvert^2 = s$ over which $u(\cdot, t)$ is integrated
 
 So the equation $L u = f$ has no $C^1$ solution near $0$ if $f = \psi'$ for a real $C^\infty$ function $\psi$ that is not real analytic near $0$. An example is
 $$ \psi(t) = e^{-1/t^2} , \qquad f(t) = \frac{2}{t^3} \, e^{-1/t^2} , \qquad \psi(0) = f(0) = 0 . $$ {#eq:berg-no-solution}
-All derivatives of $\psi$ at $0$ are 0, but $\psi \ne 0$. If $f$ is real analytic, the Cauchy-Kovalevskaya theorem (@thm:pcl-kovalevskaya) gives a local solution, since $L$ has a nonzero coefficient for $\partial / \partial x$. So smooth and real analytic right sides behave in different ways. The cause is the commutator $[L, \bar L] = 2i \, \partial / \partial t$, that is, the Levi form. For the flat hypersurface $\operatorname{Im} w = 0$ the field is $\partial / \partial\bar z$, and there each smooth right side has a solution.
+All derivatives of $\psi$ at $0$ are 0, but $\psi \ne 0$. If $f$ is real analytic, the Cauchy-Kovalevskaya theorem (@thm:pcl-kovalevskaya) gives a local solution, since, with $z = x + iy$, $L$ has a nonzero coefficient for $\partial / \partial x$. So smooth and real analytic right sides behave in different ways. The cause is the commutator $[L, \bar L] = 2i \, \partial / \partial t$, that is, the Levi form. For the flat hypersurface $\operatorname{Im} w = 0$ the field is $\partial / \partial\bar z$, and there each smooth right side has a solution.
 
 ## The complex of the boundary
 

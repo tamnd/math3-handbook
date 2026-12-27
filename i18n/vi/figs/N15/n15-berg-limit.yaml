@@ -1,0 +1,4 @@
+# The labels of figs/N15/n15-berg-limit.py in Vietnamese.
+'ball': 'hình cầu'
+alt:
+  n15-berg-limit: "Một biểu đồ với d từ 0 đến 0.3. Ba đường cong đi lên, bắt đầu từ các chấm trên trục đứng. Đường cao nhất bắt đầu tại 0.025 và được ghi hình cầu. Đường ở giữa bắt đầu tại 0.013, ứng với điểm (0, 1). Đường thấp nhất là đường nét đứt, bắt đầu tại 0 với độ dốc lớn, ứng với điểm (1, 0). Đường này đến gần đường ở giữa tại phía bên phải."

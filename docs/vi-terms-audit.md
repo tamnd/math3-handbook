@@ -6932,6 +6932,8 @@ Words that need a choice:
 | colimit; derived limit; flasque sheaf | đối giới hạn; giới hạn dẫn xuất; bó nhão |
 | slice (of a set or a box); obstruction | mặt cắt; trở ngại |
 | Oka manifold; contractible space | đa tạp Oka; không gian co rút được |
+| transformation rule (of the Bergman kernel); invariant metric | quy tắc biến đổi; mêtric bất biến |
+| complete orthonormal system | hệ trực chuẩn đầy đủ |
 
 Terms that the plan homes, by chapter:
 

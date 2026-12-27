@@ -4,7 +4,7 @@ title: Growth at the boundary
 
 On the ball $B_2$ let $z$ be a point with $\lvert z \rvert = 1 - d$. By @eq:berg-ball
 $$ d^3 \, K_{B_2}(z, z) = \frac{2}{\pi^2 (2 - d)^3} \to \frac{1}{4 \pi^2} = 0.02533 \qquad (d \to 0) . $$ {#eq:berg-ball-growth}
-For $d = 0.1$ and $d = 0.01$ the left side is $0.02954$ and $0.02571$. In this section we find such a limit for each pseudoconvex domain at a strongly pseudoconvex boundary point.
+For $d = 0.1$ and $d = 0.01$ the left side is $0.02954$ and $0.02571$. In this section we find such a limit for each bounded pseudoconvex domain at a strongly pseudoconvex boundary point.
 
 Let $\rho$ be a defining function of $\partial\Omega$ near $p$ with $\lvert d\rho(p) \rvert = 1$, for the usual length of the real gradient. The Levi form $L_\rho(p; w)$ on the complex tangent vectors $w$ has $n - 1$ real eigenvalues $\lambda_1, \ldots, \lambda_{n-1}$ in an orthonormal basis. By @lem:plsh-change they do not depend on the choice of $\rho$. For the unit ball $\rho = \frac12 (\lvert z \rvert^2 - 1)$ gives $\lambda_j = \frac12$.
 
@@ -14,7 +14,7 @@ $$ \lim_{d \to 0^+} d^{\, n+1} \, K_\Omega(p - d\nu, \, p - d\nu) = \frac{n!}{4 
 For $n = 1$ the product is empty, and the limit is $\frac{1}{4\pi}$.
 :::
 
-The plan of the proof is this. First we compute the kernel for the linear images of the ball that touch their tangent plane at $0$ with given eigenvalues. Then we show that only the part of $\Omega$ near $p$ matters. There a change of coordinates puts $\Omega$ between two of the model domains, one inside and one outside (@fig:berg-compare). By monotony the kernel of $\Omega$ lies between the two model kernels.
+The plan of the proof is this. First we compute the kernel for the affine images of the ball that touch their tangent plane at $0$ with given eigenvalues. Then we show that only the part of $\Omega$ near $p$ matters. There a change of coordinates puts $\Omega$ between two of the model domains, one inside and one outside (@fig:berg-compare). By monotony the kernel of $\Omega$ lies between the two model kernels.
 
 ::: figure fig:berg-compare {fig=n15-berg-compare width=0.6}
 The boundary of $\Omega$ near $p$ (thick), in the plane of $\operatorname{Re} w_n$ and one real direction of $w_1$. The outer model domain contains $\Omega$ near $p$, and near $p$ the inner one (gray) lies in $\Omega$.
@@ -74,7 +74,7 @@ By @thm:berg-transform $K_{\Omega \cap U}(z, z) = \lvert \det \Phi'(z) \rvert^2 
 :::
 
 ::: example ex:berg-boundary-ellipsoid (Two kinds of boundary points)
-Let $E = \{ \lvert z \rvert^2 + \lvert w \rvert^4 < 1 \}$. Near $(0, 1)$ the function $\rho = \frac14 (\lvert z \rvert^2 + \lvert w \rvert^4 - 1)$ has a gradient of length 1, and the Levi form on the complex tangent direction $(1, 0)$ is $\lambda = \frac14$. So $d^3 K_E \to \frac{1}{8\pi^2} = 0.01267$. The formula @eq:berg-ellipsoid gives $0.01618$ for $d = 0.1$ and $0.01270$ for $d = 0.001$.
+Let $E = \{ \lvert z \rvert^2 + \lvert w \rvert^4 < 1 \}$. At $(0, 1)$ the function $\rho = \frac14 (\lvert z \rvert^2 + \lvert w \rvert^4 - 1)$ has a gradient of length 1, and the Levi form on the complex tangent direction $(1, 0)$ is $\lambda = \frac14$. So $d^3 K_E \to \frac{1}{8\pi^2} = 0.01267$. The formula @eq:berg-ellipsoid gives $0.01618$ for $d = 0.1$ and $0.01270$ for $d = 0.001$.
 
 At $(1, 0)$ the Levi form is 0 on the complex tangent direction $(0, 1)$. The theorem does not apply there. For $z = 1 - d$ and $w = 0$ we have $s^2 = 2d - d^2$ in @eq:berg-ellipsoid, and
 $$ K_E = \frac{3}{2 \pi^2 s^5} \sim \frac{3}{2\pi^2 \, (2d)^{5/2}} . $$
