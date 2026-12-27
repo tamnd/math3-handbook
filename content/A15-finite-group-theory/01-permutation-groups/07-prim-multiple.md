@@ -27,7 +27,7 @@ For 2, $G$ acts transitively on the $n(n - 1) \cdots (n - k + 1)$ sequences of $
 
 The group $S_n$ is sharply $n$-transitive on $n$ points. It is also sharply $(n - 1)$-transitive, because the image of the last point is no choice. The group $A_n$ with $n \ge 3$ is sharply $(n - 2)$-transitive. Among the two permutations of $n$ points that send $n - 2$ given points to given images, one is even and the other one is odd. By Section 1.1 the group of the two shuffles $r$ and $s$ is sharply 5-transitive on 12 points.
 
-These are strong demands, and examples are rare. Jordan proved in 1872 that for $k \ge 4$ a sharply $k$-transitive group is $S_k$, $S_{k+1}$ or $A_{k+2}$, or $k = 4$ and $n = 11$, or $k = 5$ and $n = 12$ [@jordan1872; @dixon1996, Chapter 7]. The classification of the finite simple groups gives more: a 6-transitive group on $n$ points contains $A_n$. No proof without the classification is known. We do not prove these results and do not use them. @exr:prim-sharply-four treats the first step of Jordan's theorem.
+These are strong demands, and examples are rare. Jordan proved in the 1870s that for $k \ge 4$ a sharply $k$-transitive group is $S_k$, $S_{k+1}$ or $A_{k+2}$, or $k = 4$ and $n = 11$, or $k = 5$ and $n = 12$ [@dixon1996, Chapter 7]. The classification of the finite simple groups gives more: a 6-transitive group on $n$ points contains $A_n$. No proof without the classification is known. We do not prove these results and do not use them. @exr:prim-sharply-four treats the first step of Jordan's theorem.
 
 ## Fractional linear maps
 

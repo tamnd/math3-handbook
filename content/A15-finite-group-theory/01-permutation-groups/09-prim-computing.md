@@ -61,30 +61,30 @@ The answer "yes" is a proof, by @lem:prim-long-cycle. The answer "probably not" 
 
 ```go file=examples/A15/permgroup/giant.go region=giant
 for t := Trials(n, eps); t > 0; t-- {
-	if LongCycle(random()) > 0 {
-		return true // by the theorem of Jordan
-	}
+    if LongCycle(random()) > 0 {
+        return true // by the theorem of Jordan
+    }
 }
 return false
 ```
 
 For the group of the two shuffles, $n = 12$ and $p = 7$ is the only prime in the range. The order 95040 is not a multiple of 7, so the test never says "yes". Our program needs 49 trials for the answer "probably not" with $\varepsilon = 1/1000$. For two random permutations of 1000 points a "yes" comes after about ten trials.
 
-Where do the random elements come from? From a stabilizer chain you can draw them uniformly, by a random choice on each level. But a chain is what the test wants to avoid. In practice one keeps a short list of elements of $G$ and again and again multiplies a random entry by another one. After a warm-up the entries look random. For this method the probability $\varepsilon$ is an experience and not a theorem [@seress2003, Chapter 2]. The answer "yes" stays a proof.
+Where do the random elements come from? From a stabilizer chain you can draw them uniformly, by a random choice on each level. But a chain is what the test wants to avoid. In practice one keeps a short list of elements of $G$ and again and again multiplies a random entry by another one. After a warm-up the entries look random. For this method the bound $\varepsilon$ rests on experience and not on a proof [@seress2003, Chapter 2]. The answer "yes" stays a proof.
 
 How often do two random permutations generate a giant at all? Dixon proved that the probability goes to 1 [@dixon1969]. The main obstacle is a common fixed point: it has a probability of about $1/n$. @exr:prim-random-pairs asks you to count for $n = 12$.
 
 ## How many primitive groups are there?
 
-Every degree $n \ge 3$ has the primitive groups $A_n$ and $S_n$. The other ones are irregular. This table counts the primitive groups of degree $n$ up to conjugation in $S_n$, with $A_n$ and $S_n$ included.
+Every degree $n \ge 3$ has the primitive groups $A_n$ and $S_n$. Which other ones exist depends on $n$ in an irregular way. This table counts the primitive groups of degree $n$ up to conjugation in $S_n$, with $A_n$ and $S_n$ included.
 
 | $n$ | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | groups | 1 | 2 | 2 | 5 | 4 | 7 | 7 | 11 | 9 | 8 | 6 |
 
-The numbers are from the online encyclopedia of integer sequences [@oeis-primitive]. All primitive groups of degree less than 4096 are known [@coutts2011]. For most degrees there are only two. Jordan and his successors made such lists by hand, and the theorems of the last section are the tools that they needed. You can check the entry for $n = 6$ in part with this chapter: $A_6$, $S_6$, $\mathrm{PGL}_2(5)$, and its subgroup of index 2.
+The numbers are from the online encyclopedia of integer sequences [@oeisa000019]. All primitive groups of degree less than 4096 are known [@coutts2011]. For most degrees there are only two, by a theorem of Cameron, Neumann and Teague that uses the classification [@cameron1982]. The first lists for small degrees were made by hand, and the theorems of the last section exclude many cases there. You can check the entry for $n = 6$ in part with this chapter: $A_6$, $S_6$, $\mathrm{PGL}_2(5)$, and its subgroup of index 2.
 
-A primitive group that is not a giant is not only rare, it is also small. The oldest general result is this one.
+A primitive group that is not a giant is not only rare, it is also small. One of the oldest bounds is this one.
 
 *Theorem of Bochert.* Let $G$ be a primitive group of degree $n$ that does not contain $A_n$. Then $|S_n : G| \ge \lfloor (n + 1)/2 \rfloor!$ [@bochert1889].
 

@@ -42,9 +42,7 @@ Then $G$ is a small part of $S_{12}$. After five cards are placed, there are $7!
 ::: example ex:prim-other-shuffles (Two perfect shuffles)
 Change the shuffles a little. Cut the deck in the middle again, but interleave the two halves without turning one round. There are two ways to do it: the old top card stays on top, or it goes to the second place. The out-shuffle and the in-shuffle are
 $$
-o(t) = \begin{cases} 2t & t \le 5 \\ 2t - 11 & t \ge 6 , \end{cases}
-\qquad
-i(t) = \begin{cases} 2t + 1 & t \le 5 \\ 2t - 12 & t \ge 6 . \end{cases}
+o(t) = \begin{cases} 2t & t \le 5 \\ 2t - 11 & t \ge 6 , \end{cases} \qquad i(t) = \begin{cases} 2t + 1 & t \le 5 \\ 2t - 12 & t \ge 6 . \end{cases}
 $$ {#eq:prim-perfect-shuffles}
 The program finds the orbits $12, 10, 8, 2, 2, 2$ and the order $7680$. Now two cards do not go to any two places. The second number is 10 and not 11, so there is a place that $0$ and $1$ cannot reach together. Compute $o(11 - t) = 11 - o(t)$ and $i(11 - t) = 11 - i(t)$. Two cards that lie in mirror places $t$ and $11 - t$ lie in mirror places after each shuffle. So the six pairs $\{t, 11 - t\}$ stay together for ever. Section 1.4 shows how to find such pairs without a lucky guess.
 :::

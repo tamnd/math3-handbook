@@ -18,7 +18,7 @@ Let $G$ act transitively on $X$. A **block of imprimitivity**, or *block*, is a 
 
 The two notions fit together. If $B$ is a block, then its images $gB$ form a block system: two images $gB$ and $hB$ with a common point satisfy $h^{-1}gB \cap B \ne \varnothing$, so $gB = hB$. The images cover $X$, as $G$ is transitive. Conversely, each part of a block system is a block, because an element $g$ sends a part to a part, and two parts are equal or disjoint. All images of $B$ have the same number of points. So $|B|$ divides $|X|$, and the number of blocks is $|X|/|B|$.
 
-This count alone settles many cases. A transitive group of prime degree has no blocks except the trivial ones.
+This count settles many cases at once. A transitive group of prime degree has no blocks except the trivial ones.
 
 ## Blocks and subgroups
 
@@ -39,11 +39,7 @@ Thus the two maps are inverse to each other. The orbit-stabilizer theorem for $H
 ::: example ex:prim-hexagon-lattice (The blocks of the hexagon)
 In $D_6$ let $\rho$ be the rotation $t \mapsto t + 1$ and $\sigma$ the reflection $t \mapsto -t$. The stabilizer of 0 is $\langle \sigma \rangle$. A subgroup that contains $\sigma$ has the form $\langle \rho^d, \sigma \rangle$ with $d$ a divisor of 6, because its rotations form a cyclic group. So there are four of them, and they give the four blocks that contain the corner 0:
 $$
-\begin{array}{lcccc}
-\text{subgroup} & \langle \sigma \rangle & \langle \rho^3, \sigma \rangle & \langle \rho^2, \sigma \rangle & D_6 \\
-\text{order} & 2 & 4 & 6 & 12 \\
-\text{block} & \{0\} & \{0, 3\} & \{0, 2, 4\} & X
-\end{array}
+\begin{array}{lcccc} \text{subgroup} & \langle \sigma \rangle & \langle \rho^3, \sigma \rangle & \langle \rho^2, \sigma \rangle & D_6 \\ \text{order} & 2 & 4 & 6 & 12 \\ \text{block} & \{0\} & \{0, 3\} & \{0, 2, 4\} & X \end{array}
 $$
 @fig:prim-lattice shows the subgroups beside the blocks. The hexagon has no other block systems than the two of @fig:prim-blocks and the two trivial ones.
 :::
