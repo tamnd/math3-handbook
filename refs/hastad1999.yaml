@@ -1,0 +1,12 @@
+key: hastad1999
+type: article
+authors: [Johan Håstad]
+title: "Clique is hard to approximate within n^(1-ε)"
+journal: Acta Mathematica
+volume: 182
+number: 1
+year: 1999
+pages: 105-142
+doi: 10.1007/BF02392825
+open: false
+note: "Hardness of approximation for the size of the largest clique, with an exponent that is as near to 1 as one wants."

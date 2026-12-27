@@ -1,0 +1,12 @@
+key: zuckerman2007
+type: article
+authors: [David Zuckerman]
+title: "Linear Degree Extractors and the Inapproximability of Max Clique and Chromatic Number"
+journal: Theory of Computing
+volume: 3
+number: 6
+year: 2007
+pages: 103-128
+doi: 10.4086/toc.2007.v003a006
+open: false
+note: "Shows that for each ε > 0 the approximation of the largest clique and of the chromatic number within n^(1-ε) is NP-hard, by a new construction of dispersers."

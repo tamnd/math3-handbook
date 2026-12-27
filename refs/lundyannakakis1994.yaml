@@ -1,0 +1,12 @@
+key: lundyannakakis1994
+type: article
+authors: [Carsten Lund, Mihalis Yannakakis]
+title: "On the hardness of approximating minimization problems"
+journal: Journal of the ACM
+volume: 41
+number: 5
+year: 1994
+pages: 960-981
+doi: 10.1145/185675.306789
+open: false
+note: "Hardness of approximation for minimization problems, among them set cover, with a logarithmic factor."

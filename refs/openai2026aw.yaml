@@ -1,0 +1,11 @@
+key: openai2026aw
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "Perfect completeness for 2-to-1 games"
+series: "Preprint of September 23, 2026"
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Perfect-completeness-for-2-to-1-games-September-23-2026/paper.pdf
+open: true
+note: "Claims that it is NP-hard to distinguish satisfiable 2-to-1 games from games of small value. Not refereed."
