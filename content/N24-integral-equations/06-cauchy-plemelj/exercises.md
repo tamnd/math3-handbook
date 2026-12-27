@@ -124,6 +124,7 @@ $$ S(\varphi \, S\psi + \psi \, S\varphi) = \varphi\psi + S\varphi \, S\psi . $$
 ::: exercise exr:plem-double-layer {level=3}
 Let $\varphi \in C^\alpha(\Gamma)$ have real values, $0 < \alpha \le 1$. Let $\nu(y)$ be the unit normal vector at $y \in \Gamma$ that points to the outside, and $ds$ the length on $\Gamma$. We take points of the plane also as vectors in $\mathbb{R}^2$. The *double layer potential* of $\varphi$ is
 $$ W(x) = \int_\Gamma \frac{(x - y) \cdot \nu(y)}{2\pi \, |x - y|^2} \, \varphi(y) \, ds(y) , \qquad x \notin \Gamma . $$ {#eq:plem-double-layer}
+In @eq:layr-double this function is called $D\varphi$, and the normal is called $n$. We write $W$ and $\nu$, because $D$ is the inside here.
 
 1. Show that $W = -\operatorname{Re} C\varphi$.
 2. For $x \in \Gamma$ let $K\varphi(x)$ be the integral in @eq:plem-double-layer. Show that its kernel is bounded, and that $K\varphi = -\frac12 \operatorname{Re} S\varphi$.

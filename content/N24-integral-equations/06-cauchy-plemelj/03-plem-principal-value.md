@@ -50,7 +50,7 @@ Formula @eq:plem-subtracted shows how to work with $S$: take the value $\varphi(
 ::: example ex:plem-unequal-ellipse (Equal and unequal gaps)
 Let $\Gamma$ be the ellipse $\gamma(s) = 2 \cos s + i \sin s$ and $s = 1$. A program computes $\int \frac{d\tau}{\tau - t}$ without the parameters from $s - a$ to $s + b$.
 
-| $b$ | $a = b$ | $a = \frac b2$ |
+| $a$ | $b = a$ | $b = 2a$ |
 | --- | --- | --- |
 | 0.1 | $-0.04366 + 3.07751 i$ | $-0.75445 + 3.04740 i$ |
 | 0.01 | $-0.00437 + 3.13519 i$ | $-0.69965 + 3.13201 i$ |

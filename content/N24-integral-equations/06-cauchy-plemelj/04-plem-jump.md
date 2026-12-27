@@ -59,7 +59,7 @@ If $a$ is in the outside, this is $\frac{1}{z - a}$ in $D$ and 0 in the outside.
 ::: example ex:plem-real-part (The real part on the circle)
 Let $\Gamma$ be the unit circle and $\varphi(\tau) = \operatorname{Re} \tau$. On the circle $\bar\tau = \frac1\tau$, so $\varphi(\tau) = \frac12 \big( \tau + \frac1\tau \big)$. By Cauchy's formula for $\tau$ and @ex:plem-pole-jump with $a = 0$ for $\frac1\tau$,
 $$ \Phi(z) = \frac z2 \quad (|z| < 1) , \qquad \Phi(z) = -\frac{1}{2z} \quad (|z| > 1) . $$ {#eq:plem-real-part}
-So $\Phi^+(t) = \frac t2$ and $\Phi^-(t) = -\frac{1}{2t}$, and $S\varphi(t) = \frac12 \big( t - \frac1t \big) = i \operatorname{Im} t$. The density is real, but inside the circle $\Phi$ is not the real part of $z$. The Cauchy integral does not solve the problem to find a function with given values on $\Gamma$, unless $S\varphi = \varphi$.
+So $\Phi^+(t) = \frac t2$ and $\Phi^-(t) = -\frac{1}{2t}$, and $S\varphi(t) = \frac12 \big( t - \frac1t \big) = i \operatorname{Im} t$. The density is real, but inside the circle $\Phi$ is not the real part of $z$. The Cauchy integral does not solve the problem to find a holomorphic function in $D$ with given values on $\Gamma$, unless $S\varphi = \varphi$.
 :::
 
 ## The limits are Hölder functions
@@ -137,8 +137,8 @@ The next table shows the error of the computed value inside, for the rule withou
 
 | $d$ | method | $n = 64$ | $n = 256$ | $n = 1024$ |
 | --- | --- | --- | --- | --- |
-| 0.1 | plain | $2.7 \cdot 10^{-2}$ | $4.3 \cdot 10^{-7}$ | $10^{-15}$ |
-| 0.1 | @alg:plem-near | $2.5 \cdot 10^{-3}$ | $3.8 \cdot 10^{-8}$ | $10^{-15}$ |
+| 0.1 | plain | $2.7 \cdot 10^{-2}$ | $4.3 \cdot 10^{-7}$ | $< 10^{-15}$ |
+| 0.1 | @alg:plem-near | $2.5 \cdot 10^{-3}$ | $3.8 \cdot 10^{-8}$ | $< 10^{-15}$ |
 | 0.01 | plain | $0.78$ | $0.24$ | $3.3 \cdot 10^{-3}$ |
 | 0.01 | @alg:plem-near | $6.8 \cdot 10^{-3}$ | $2.2 \cdot 10^{-3}$ | $2.9 \cdot 10^{-5}$ |
 | 0.001 | plain | $0.96$ | $0.69$ | $1.3$ |

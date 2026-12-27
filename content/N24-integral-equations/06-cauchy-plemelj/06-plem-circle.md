@@ -115,7 +115,7 @@ By @thm:cst-hilbert-schmidt-kernel the integral operator in @eq:plem-compare is 
 We state the following results without proof.
 
 - *Densities in $L^p$.* Marcel Riesz proved that $S$ on the circle has a bounded extension to $L^p$ for $1 < p < \infty$ [@riesz1928]. By @eq:plem-compare the same holds for each closed curve of class $C^2$. For bounded or continuous functions it is false (@exr:plem-not-continuous).
-- *Curves with corners.* Let $\Gamma$ be the graph of a function $g \colon \mathbb{R} \to \mathbb{R}$ with $|g(x) - g(y)| \le N |x - y|$. The difference @eq:plem-difference-kernel is then in general not bounded, and our method fails. Alberto Calderón proved that $S$ is bounded on $L^2(\Gamma)$ if $N$ is smaller than a certain number [@calderon1977]. Ronald Coifman, Alan McIntosh and Yves Meyer proved it for every $N$ [@coifman1982].
+- *Curves with corners.* Let $\Gamma$ be the graph of a function $g \colon \mathbb{R} \to \mathbb{R}$ with $|g(x) - g(y)| \le N |x - y|$. The difference between the kernel of $\Gamma$ and $\frac{1}{y - x}$ is then in general not bounded, and our method fails. Alberto Calderón proved that $S$ is bounded on $L^2(\Gamma)$ if $N$ is smaller than a certain number [@calderon1977]. Ronald Coifman, Alan McIntosh and Yves Meyer proved it for every $N$ [@coifman1982].
 
 ::: check chk:plem-circle
 1. Compute $S\varphi$ on the unit circle for $\varphi(e^{is}) = \sin 2s$.

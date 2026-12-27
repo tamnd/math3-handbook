@@ -6,7 +6,7 @@ title: Notes
 
 Yulian Sokhotski studied Cauchy integrals in his doctoral thesis at St Petersburg in 1873, and there he found the formulas for their limits on both sides of a curve [@oconnor2007so]. In 1908 Josip Plemelj published the formulas in a short paper [@plemelj1908] and used them for a problem of Riemann on differential equations. So the formulas have both names, and many books in English call them the Plemelj formulas.
 
-Ivan Privalov collected his results on the boundary values of Cauchy integrals in a monograph, "The Cauchy Integral", which appeared in Saratov in 1918 [@oconnor2010pr]. The theorem that $S$ preserves the Hölder classes has his name.
+Ivan Privalov collected his results on the boundary values of Cauchy integrals in a monograph, "The Cauchy Integral", which appeared in 1918 [@oconnor2010pr]. The theorem that $S$ preserves the Hölder classes has his name.
 
 The formula for the exchange of two principal values has the names of Henri Poincaré and Gaston Bertrand. Bertrand studied integral equations with principal values for the theory of the tides, and his long paper on them is from 1923 [@bertrand1923].
 

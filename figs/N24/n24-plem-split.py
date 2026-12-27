@@ -46,11 +46,12 @@ ALT = ("Two panels over the angle s from 0 to 2 pi. Left, a wavy curve phi and t
 
 @figure("n24-plem-split", size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", alt=ALT)
 def split(left, right):
-    ticks = dict(xticks=[math.pi, 2 * math.pi], xticklabels=[r"\pi", r"2\pi"])
+    ticks = dict(xticks=[math.pi, 2 * math.pi], xticklabels=["", r"2\pi"])
     left.axes(0, 7.0, -1.0, 2.3, xlabel="s", ylabel="", yticks=[1, 2], over=0.3, zero="", **ticks)
     left.function(density, 0, 2 * math.pi, n=240, color="ink", width=1.3)
     left.function(lambda s: plus(s).real, 0, 2 * math.pi, n=240, color="series1", width=1.2)
     left.function(lambda s: minus(s).real, 0, 2 * math.pi, n=240, color="series2", width=1.2)
+    left.label((math.pi, 0), r"\pi", pos="below left", size="footnotesize", gap=2.6)
     left.label((0.75, density(0.75)), r"\varphi", pos="above right", size="footnotesize", gap=3)
     left.label((2 * math.pi, plus(0).real), r"\operatorname{Re} \Phi^+", pos="right", size="footnotesize", color="series1", gap=4)
     left.label((2 * math.pi, minus(0).real), r"\operatorname{Re} (-\Phi^-)", pos="right", size="footnotesize", color="series2",
@@ -58,5 +59,6 @@ def split(left, right):
     right.axes(0, 7.0, -1.0, 1.0, xlabel="s", ylabel="", yticks=[-1, 1], over=0.18, zero="", **ticks)
     right.function(lambda s: plus(s).imag, 0, 2 * math.pi, n=240, color="series1", width=1.2)
     right.function(lambda s: minus(s).imag, 0, 2 * math.pi, n=240, color="series2", width=1.2)
+    right.label((math.pi, 0), r"\pi", pos="below right", size="footnotesize", gap=2.6)
     right.label((2.3, plus(2.3).imag), r"\operatorname{Im} \Phi^+", pos="above right", size="footnotesize", color="series1", gap=3)
     right.label((2.3, minus(2.3).imag), r"\operatorname{Im} (-\Phi^-)", pos="below right", size="footnotesize", color="series2", gap=3)

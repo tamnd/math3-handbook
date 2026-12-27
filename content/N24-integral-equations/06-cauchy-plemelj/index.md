@@ -7,7 +7,7 @@ $$ \Phi(z) = \frac{1}{2\pi i} \int_\Gamma \frac{\varphi(\tau)}{\tau - z} \, d\ta
 still gives a holomorphic function, one inside and one outside. But when $z$ crosses the curve, $\Phi(z)$ jumps.
 
 ::: figure fig:plem-approach {fig=n24-plem-approach width=0.72}
-The Cauchy integral of $\varphi = \operatorname{Re} \tau$ over an ellipse, on a normal to the curve at a point $t$. The number $\rho$ is the position on the normal, with $\rho = 0$ at $t$. The real part jumps by $\varphi(t)$ at the curve, and the imaginary part is continuous. On the curve itself the principal value gives the mean of both limits (circle).
+The Cauchy integral of $\varphi = \operatorname{Re} \tau$ over an ellipse, on a normal to the curve at a point $t$. The point on the normal is $\gamma(1) + i\rho\gamma'(1)$ with $\gamma(s) = 2 \cos s + i \sin s$, so $\rho = 0$ at $t$. The distance to $t$ is $|\rho| \, |\gamma'(1)|$ and not $|\rho|$. The real part jumps by $\varphi(t)$ at the curve, and the imaginary part is continuous. On the curve itself the principal value gives the mean of both limits (circle).
 :::
 
 Yulian Sokhotski found the two limits in 1873, and Josip Plemelj proved the formulas under good conditions in 1908. Their difference is $\varphi$. Their sum is a singular integral over the curve that converges only as a principal value. It defines an operator $S$, and this chapter studies it.
@@ -33,6 +33,6 @@ From N5 you need Cauchy's formula for cycles (@thm:cif-general-formula), Morera'
 
 From N6 you need Fubini's theorem (@thm:fub-fubini) and dominated convergence (@thm:mct-dominated). From N7 you need Schur's test (@prop:bop-schur). From N8 you need Fourier series in $L^2$ (@thm:ltwo-riesz-fischer) and the Hilbert transform (@def:plch-hilbert, @thm:plch-hilbert-unitary, @prop:plch-principal-value).
 
-The chapter does not rest on Chapters 1 to 5. Kernels with a weak singularity (@def:fdet-weak) appear for comparison. Chapter 5 has a real form of the jump formulas, for the double layer potential, and @exr:plem-double-layer connects both.
+The chapter does not rest on Chapters 1 to 5. Kernels with a weak singularity (@def:fdet-weak) appear for comparison. Chapter 5 has a real form of the jump formulas, for the double layer potential (@thm:layr-double-jump), and @exr:plem-double-layer connects both.
 
 Functions have complex values. The theorems of N6 for real functions are used for the real and the imaginary part.

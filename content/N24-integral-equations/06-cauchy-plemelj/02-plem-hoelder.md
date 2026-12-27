@@ -31,7 +31,7 @@ Let $u_0 = \frac{m}{K + 1}$. If $|u| \le u_0$, then $|r u^2| \le \frac m2 |u| \l
 *Part 4.* Each point of $\Gamma$ is $\gamma(\sigma)$ with $|\sigma - s| \le \pi$. So by part 2 the point $z_\rho(s)$ is not on $\Gamma$ if $0 < |\rho| \le \rho_0$. The points with $0 < \rho \le \rho_0$ form a connected set, the image of a strip, so this set is in $D$ or in the outside. The same holds for the points with $-\rho_0 \le \rho < 0$. Since $\Gamma$ is the boundary of $D$ and of the outside, there are points of both as close to $\Gamma$ as we like, and by part 3 they belong to our two sets. So one of the two sets is in $D$ and the other in the outside. If we run through $\Gamma$ in the other direction, $\gamma'$ changes its sign, and the two sets change their places.
 :::
 
-From now on we choose the direction of part 4: *the inside $D$ is on the left of $\Gamma$*. This is the positive direction. It is the choice of Chapter 5, where the inside is called $\Omega$, and the normal $n$ that points out of $D$ is on the right.
+From now on we choose the direction of part 4: *the inside $D$ is on the left of $\Gamma$*. This is the positive direction. It is also the choice of Chapter 5 (@lem:layr-tube), where the inside is called $\Omega$, and the normal $n$ that points out of $D$ is on the right.
 
 ::: figure fig:plem-sides {fig=n24-plem-sides width=0.72}
 A closed curve with its direction. The inside $D$ is on the left. Points $z_\rho(s)$ on a normal come near the same point $t$ from both sides.
@@ -58,7 +58,7 @@ Let $0 < \alpha \le 1$. A function $\varphi \colon \Gamma \to \mathbb{C}$ is in 
 $$ \lVert \varphi \rVert_\alpha = \sup_{t} |\varphi(t)| + \sup_{t \ne \tau} \frac{|\varphi(t) - \varphi(\tau)|}{|t - \tau|^\alpha} < \infty . $$ {#eq:plem-hoelder-norm}
 :::
 
-So these are the [[holder-continuous|Hölder continuous]] functions on $\Gamma$. For $\alpha = 1$ they are the Lipschitz functions. We note four facts.
+So these are the [[holder-continuous|Hölder continuous]] functions on $\Gamma$. For $\alpha = 1$ they are the Lipschitz functions. Note that $C^1(\Gamma)$ is here the class of Lipschitz functions, and not the class of functions with a continuous derivative. We note four facts.
 
 - By @lem:plem-chord-arc, $\varphi \in C^\alpha(\Gamma)$ holds exactly when $f(s) = \varphi(\gamma(s))$ satisfies $|f(s) - f(\sigma)| \le B \, |s - \sigma|^\alpha$ for some $B$. The smallest such $B$ and $\sup |f|$ together give a norm that is equivalent to $\lVert \varphi \rVert_\alpha$. In particular, a function with a continuous derivative $f'$ is in $C^1(\Gamma)$.
 - It is enough to check the condition for $|t - \tau| \le \delta$ with some $\delta > 0$, if $\varphi$ is bounded. For $|t - \tau| > \delta$ the quotient is at most $2 \delta^{-\alpha} \sup |\varphi|$.

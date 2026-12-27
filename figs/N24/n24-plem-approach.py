@@ -49,7 +49,7 @@ IN, OUT, MEAN = phi(1e-12), phi(-1e-12), rule(T, skip=1.0)
 assert abs(IN - OUT - T.real) < 1e-9 and abs((IN + OUT) / 2 - MEAN) < 1e-9
 
 ALT = ("Two graphs over the position rho on a normal, from the outside on the left to the inside on the right. The real part "
-       "rises slowly to minus 0.36, jumps to 0.72 at rho = 0 and falls slowly. The imaginary part goes through 0.56 without "
+       "falls slowly to minus 0.36, jumps to 0.72 at rho = 0 and falls slowly. The imaginary part goes through 0.56 without "
        "a jump, with a corner there. A hollow circle at 0.18 marks the mean of both limits of the real part.")
 
 

@@ -25,8 +25,8 @@ The curve $\Gamma$ satisfies the condition on $L$. If we turn the plane so that 
 ::: theorem thm:plem-boundary-values (Boundary values of holomorphic functions) {lean="none: new; Mathlib has no boundary values of Cauchy integrals"}
 Let $0 < \alpha < 1$ and $\varphi \in C^\alpha(\Gamma)$.
 
-1. $S\varphi = \varphi$ holds if and only if $\varphi$ is the restriction to $\Gamma$ of a function that is continuous on $D \cup \Gamma$ and holomorphic in $D$. This function is $C\varphi$ in $D$.
-2. $S\varphi = -\varphi$ holds if and only if $\varphi$ is the restriction to $\Gamma$ of a function that is continuous on the outside together with $\Gamma$, holomorphic in the outside, and has the limit 0 at $\infty$. This function is $-C\varphi$ in the outside.
+1. $S\varphi = \varphi$ holds if and only if $\varphi$ is the restriction to $\Gamma$ of a function that is continuous on $D \cup \Gamma$ and holomorphic in $D$. This function is $C\varphi$ in $D$, and then $C\varphi = 0$ in the outside.
+2. $S\varphi = -\varphi$ holds if and only if $\varphi$ is the restriction to $\Gamma$ of a function that is continuous on the outside together with $\Gamma$, holomorphic in the outside, and has the limit 0 at $\infty$. This function is $-C\varphi$ in the outside, and then $C\varphi = 0$ in $D$.
 3. $S^2 = I$ on $C^\alpha(\Gamma)$.
 4. There is exactly one pair of functions $\Phi^+$, $\Phi^-$ as in parts 1 and 2 with $\varphi = \Phi^+ - \Phi^-$ on $\Gamma$. They are the values of $C\varphi$ on both sides.
 :::
@@ -36,9 +36,9 @@ Let $0 < \alpha < 1$ and $\varphi \in C^\alpha(\Gamma)$.
 
 This proves the uniqueness in part 4, since the difference of two pairs is a pair with the same values on $\Gamma$. The existence is @thm:plem-sokhotski-plemelj. Let $\Phi = C\varphi$ from now on.
 
-*Part 1.* Let $F$ be a function with the properties in part 1, and $F = \varphi$ on $\Gamma$. Then $F$ and 0 form a pair with the difference $\varphi$. So do $\Phi^+$ and $\Phi^-$. By uniqueness $\Phi = F$ in $D$, and $\Phi = 0$ in the outside. Hence $\Phi^- = 0$, and this means $S\varphi = \varphi$ by @eq:plem-jump. Conversely, if $S\varphi = \varphi$, then $\Phi^- = 0$ and $\Phi^+ = \varphi$. So $C\varphi$ in $D$ is the function that we look for.
+*Part 1.* Let $F$ be a function with the properties in part 1, and $F = \varphi$ on $\Gamma$. Then $F$ and 0 form a pair with the difference $\varphi$. So do $\Phi^+$ and $\Phi^-$. By uniqueness $\Phi = F$ in $D$, and $\Phi = 0$ in the outside. Hence $\Phi^- = 0$, and this means $S\varphi = \varphi$ by @eq:plem-jump. Conversely, if $S\varphi = \varphi$, then $\Phi^- = 0$ and $\Phi^+ = \varphi$. So $C\varphi$ in $D$ is the function that we look for, and the first half of the proof gives $C\varphi = 0$ in the outside.
 
-*Part 2.* In the same way, the pair 0 and $-F$ has the difference $\varphi$ if $F = \varphi$ on $\Gamma$. So $\Phi^+ = 0$, that is, $S\varphi = -\varphi$, and $F = -\Phi$. Conversely, $S\varphi = -\varphi$ gives $\Phi^+ = 0$ and $-\Phi^- = \varphi$.
+*Part 2.* In the same way, the pair 0 and $-F$ has the difference $\varphi$ if $F = \varphi$ on $\Gamma$. So $\Phi = 0$ in $D$, that is, $S\varphi = -\varphi$, and $F = -\Phi$ in the outside. Conversely, $S\varphi = -\varphi$ gives $\Phi^+ = 0$ and $-\Phi^- = \varphi$.
 
 *Part 3.* By @thm:plem-privalov $\Phi^+$ and $\Phi^-$ are in $C^\alpha(\Gamma)$. They are boundary values as in parts 1 and 2, so $S\Phi^+ = \Phi^+$ and $S\Phi^- = -\Phi^-$. Apply $S$ to $S\varphi = \Phi^+ + \Phi^-$:
 $$ S^2 \varphi = S\Phi^+ + S\Phi^- = \Phi^+ - \Phi^- = \varphi . $$
