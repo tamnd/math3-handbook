@@ -13063,3 +13063,48 @@
     vi: [các lớp Maslov]
   home: G16/04-lagrangian-submanifolds/08-lagr-area-class
   prerequisites: [lagrangian-submanifold, maslov-index, de-rham-cohomology]
+- id: symplectic-action
+  term:
+    en: symplectic action
+    vi: tác động symplectic
+  forms:
+    en: [symplectic actions]
+    vi: [các tác động symplectic]
+  home: G16/05-moment-maps/02-momt-definition
+  prerequisites: [smooth-group-action, symplectomorphism]
+- id: moment-map
+  term:
+    en: moment map
+    vi: ánh xạ mômen
+  forms:
+    en: [moment maps]
+    vi: [các ánh xạ mômen]
+  home: G16/05-moment-maps/02-momt-definition
+  prerequisites: [symplectic-action, hamiltonian-vector-field, lie-algebra-of-group, dual-space]
+- id: hamiltonian-group-action
+  term:
+    en: Hamiltonian group action
+    vi: tác động Hamilton của một nhóm
+  forms:
+    en: [Hamiltonian group actions]
+    vi: [các tác động Hamilton của một nhóm]
+  home: G16/05-moment-maps/02-momt-definition
+  prerequisites: [moment-map]
+- id: coadjoint-orbit
+  term:
+    en: coadjoint orbit
+    vi: quỹ đạo đối phụ hợp
+  forms:
+    en: [coadjoint orbits]
+    vi: [các quỹ đạo đối phụ hợp]
+  home: G16/05-moment-maps/04-momt-coadjoint
+  prerequisites: [smooth-group-action, orbit, lie-algebra-of-group, dual-space]
+- id: kirillov-kostant-souriau-form
+  term:
+    en: Kirillov-Kostant-Souriau form
+    vi: dạng Kirillov-Kostant-Souriau
+  forms:
+    en: [Kirillov-Kostant-Souriau forms]
+    vi: [các dạng Kirillov-Kostant-Souriau]
+  home: G16/05-moment-maps/04-momt-coadjoint
+  prerequisites: [coadjoint-orbit, symplectic-form]
