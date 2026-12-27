@@ -32,7 +32,7 @@ Input: $f \in C[a, b]$ with $f \notin V$, points $x_0 < \dots < x_n$ and a toler
 If $h = 0$, use $(-1)^i$ as the sign of $e$ at $x_i$ in step 3.
 :::
 
-After step 3 the error $e$ of the old $p$ has alternate signs at the new points. Its absolute value is $|h|$ at $n$ of them, and it is $M > |h|$ at $t$. @fig:chba-exchange shows two steps.
+After step 3 the error $e$ of the old $p$ has alternate signs at the new points if $h \ne 0$. For $h = 0$ it is 0 at the $n$ old points. Its absolute value is $|h|$ at $n$ of them, and it is $M > |h|$ at $t$. @fig:chba-exchange shows two steps.
 
 ::: figure fig:chba-exchange {fig=n23-chba-exchange width=1}
 Two steps of the exchange method for $e^x$ and polynomials of degree 2, with the start $-1$, $-\frac13$, $\frac13$, $1$. Dots mark the current points, and the dashed lines the current levels. (a) The first error has the level $0.0391$, and its largest absolute value is $0.0525$ at $0.5585$ (square). The point $\frac13$ goes. (b) The second error has the level $0.0443$ and the largest absolute value $0.0466$ at $-0.4355$ (square). The point $-\frac13$ goes.
@@ -107,7 +107,7 @@ In step 4 the two bounds differ by less than $10^{-13}$. The method gains much m
 The new point $t$ must replace a point where the error has the *same* sign. If one takes out the nearest point without a look at the signs, the error of the old $p$ need not alternate at the new points. Then @eq:chba-new-level fails, and the level can fall. In step 1 of @ex:chba-exchange-steps the right choice is to take out $-\frac13$. If $-1$ goes instead, the next level is only $0.0112$.
 :::
 
-Programs often exchange all points at once: they take one extreme point from each piece on which the error has one sign. This is the step in @alg:sw-remez. @eq:chba-new-level then has a mean of $n + 1$ numbers, all at least $|h_k|$ and one of them $M_k$. So the theorem holds for this form too, with the same proof. For $e^x$ and $\mathcal{P}_2$, with the start $-1$, $-\frac12$, $\frac12$, $1$, the levels are $0.0443369$, $0.0450171$ and $0.0450174$.
+Programs often exchange all points at once: they take one extreme point from each piece on which the error has one sign. If there are more than $n + 1$ pieces, they keep $n + 1$ successive ones, with the largest error among them. This is the step in @alg:sw-remez. @eq:chba-new-level then has a mean of $n + 1$ numbers, all at least $|h_k|$ and one of them $M_k$. So the theorem holds for this form too, with the same proof, if the first level is not 0. For $e^x$ and $\mathcal{P}_2$, with the start $-1$, $-\frac12$, $\frac12$, $1$, the levels are $0.0443369$, $0.0450171$ and $0.0450174$.
 
 ::: check chk:chba-exchange
 1. The current points are $x_0 < x_1 < x_2$ with the errors $h$, $-h$, $h$ for an $h > 0$. The largest error is at $t < x_0$, and it is negative there. Which point goes?

@@ -79,7 +79,7 @@ By @eq:chba-mean-error its mean error is $\int_{1/2}^1 e^x \, dx + \int_{-1}^{-1
 :::
 
 ::: pitfall pit:chba-mean-points (The points do not depend on $f$, but the theorem has a condition)
-Interpolation at the zeros of $U_{n+1}$ is a linear map, and it is much simpler than the exchange method. But it gives the best approximation in the mean only if the error has no other changes of sign. For $f = |x|$ and $n = 1$ the interpolation at $\pm \frac12$ gives the constant $\frac12$, and the error changes its sign exactly there. So it is best. For $n = 2$ the zeros of $U_3$ are $0$ and $\pm \frac{1}{\sqrt 2}$. The interpolating polynomial is $\sqrt2 \, x^2$, and the error does not change its sign at 0. So @cor:chba-canonical says nothing about it.
+Interpolation at the zeros of $U_{n+1}$ is a linear map, and it is much simpler than the exchange method. But @cor:chba-canonical shows that it gives the best approximation in the mean only for functions whose error changes its sign at these points and nowhere else. For other functions it can fail. For $f = |x|$ and $n = 1$ the interpolation at $\pm \frac12$ gives the constant $\frac12$, and the error changes its sign exactly there. So it is best. For $n = 2$ the zeros of $U_3$ are $0$ and $\pm \frac{1}{\sqrt 2}$. The interpolating polynomial is $\sqrt2 \, x^2$, and the error does not change its sign at 0. So @cor:chba-canonical says nothing about it.
 :::
 
 ::: check chk:chba-duality

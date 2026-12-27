@@ -90,7 +90,7 @@ Where are the poles of $r$? If $\operatorname{Re} x > 0$, then $|x + \xi^k| > |x
 
 ## The exact rate
 
-Let $E_{n,n}(|x|)$ be the best error for the type $(n, n)$. Newman's theorem says $E_{n,n}(|x|) \le 3 e^{-\sqrt n}$ for $n \ge 5$. The factor in the exponent can be improved to $\pi$ and not further. Varga, Ruttan and Carpenter computed these numbers for even $n \le 80$ and conjectured a limit, and Stahl proved it in 1993 [@stahl1993a; @filip2018, Section 7]:
+Let $E_{n,n}(|x|)$ be the best error for the type $(n, n)$. Newman's theorem says $E_{n,n}(|x|) \le 3 e^{-\sqrt n}$ for $n \ge 5$. The factor in the exponent can be improved to $\pi$ and not further. Varga, Ruttan and Carpenter computed these numbers for even $n \le 80$ and conjectured a limit, and Stahl proved it [@stahl1993a; @filip2018, Section 7]:
 $$ \lim_{n \to \infty} \frac{E_{n,n}(|x|)}{8 \, e^{-\pi \sqrt n}} = 1 . $$ {#eq:chba-stahl}
 We state this without proof. Stahl later found the constants for $x^\alpha$ on $[0, 1]$ too [@stahl2003]. @fig:chba-rates compares the three sizes.
 

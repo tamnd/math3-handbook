@@ -10,13 +10,13 @@ Haar found his condition in 1918 [@haar1918]. Mairhuber showed in 1956 that such
 
 Remez published his algorithm in 1934 [@remez1934]. Kolmogorov's criterion is from a paper of 1948 [@kolmogorov1948].
 
-Bernstein and others studied the best polynomials for $|x|$ in the 1910s and found that the error has the size $\frac1n$. Newman's paper of 1964 has four pages [@newman1964]. Varga, Ruttan and Carpenter computed best rational approximations with 200 decimal digits and conjectured the limit @eq:chba-stahl from the numbers. They worked with the square root on $[0, 1]$ and used $E_{2n,2n}(|x|) = E_{n,n}(\sqrt x)$, as in @exr:chba-root [@filip2018, Section 7]. Stahl's proof appeared in Russian in 1992 and in English in 1993 [@stahl1993a].
+Bernstein and others studied the best polynomials for $|x|$ in the 1910s and found that the error has the size $\frac1n$ [@filip2018, Section 7]. Newman's paper of 1964 has four pages [@newman1964]. Varga, Ruttan and Carpenter computed best rational approximations with 200 decimal digits and conjectured the limit @eq:chba-stahl from the numbers. They worked with the square root on $[0, 1]$ and used $E_{2n,2n}(|x|) = E_{n,n}(\sqrt x)$, as in @exr:chba-root [@filip2018, Section 7]. Stahl's proof appeared in Russian in 1992 and in English in 1993 [@stahl1993a].
 
 ## Where it goes
 
 The next chapter asks how fast $E_n(f)$ falls. The answer depends on the smoothness of $f$. Best approximation in the mean returns there as a tool: it gives the best constant for functions with a bounded derivative. The square root rate $e^{-\pi \sqrt n}$ and rational approximation in general belong to N39, the volume on rational approximation.
 
-In a Hilbert space the best approximation is the orthogonal projection. It is linear, and strong uniqueness fails there. If $p$ is the best approximation of $f$, then $\lVert f - q \rVert^2 = \lVert f - p \rVert^2 + \lVert p - q \rVert^2$, so near $p$ the distance grows only like $\lVert p - q \rVert^2$. The maximum norm has the opposite properties.
+In a Hilbert space the best approximation is the orthogonal projection. It is linear, and strong uniqueness fails there for $f \notin V$. If $p$ is the best approximation of $f$, then $\lVert f - q \rVert^2 = \lVert f - p \rVert^2 + \lVert p - q \rVert^2$, so near $p$ the distance grows only like $\lVert p - q \rVert^2$. The maximum norm has the opposite properties.
 
 The duality of @thm:chba-duality is the finite form of a general principle. For a function on a finite set, the distance and the weights are the two sides of a pair of linear programs.
 
