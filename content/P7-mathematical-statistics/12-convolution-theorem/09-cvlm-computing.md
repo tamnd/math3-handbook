@@ -2,11 +2,27 @@
 title: Computing
 ---
 
-Is an estimator efficient? A simulation gives evidence before anyone has a proof, or after someone has a formula and no trust in it.
+Is an estimator efficient? A simulation gives evidence, but no proof.
 
 The exact risk @eq:cvlm-hodges-risk is one line of code, and a search over $\mu$ finds the largest value. This gave the tables of Sections 12.1 and 12.8.
 
 ```go file=examples/P7/efficiency/efficiency.go region=risk
+// CutRisk is the mean of (Y - mu)^2 for the law N(mu, 1) of Z,
+// where Y = Z if |Z| >= c, and Y = 0 if not.
+func CutRisk(mu, c float64) float64 {
+    zero := Phi(c-mu) - Phi(-c-mu) // the chance of Y = 0
+    return 1 + (mu*mu-1)*zero + (c-mu)*Dens(c-mu) + (c+mu)*Dens(c+mu)
+}
+
+// WorstCut returns the largest risk for mu >= 0, and its place.
+func WorstCut(c float64) (worst, at float64) {
+    for mu := 0.0; mu <= c+5; mu += 1e-4 {
+        if r := CutRisk(mu, c); r > worst {
+            worst, at = r, mu
+        }
+    }
+    return worst, at
+}
 ```
 
 ## A check with the score
@@ -24,6 +40,18 @@ Input: a real estimator $T$, a law $P_{\theta_0}$ from which we can draw, the sc
 :::
 
 ```go file=examples/P7/efficiency/efficiency.go region=check
+for range reps {
+    for i := range x {
+        x[i] = draw(rng)
+    }
+    s := root * rule(x)      // the scaled error
+    delta := score(x) / root // the scaled sum of the scores
+    r := s - delta/info      // what the score does not explain
+    slope += s * delta
+    slope2 += s * delta * s * delta
+    rest += r * r
+    rest2 += r * r * r * r
+}
 ```
 
 We ran it with $n = 100$, $N = 20{,}000$ and a fixed seed, for the centre $\theta_0 = 0$ of a location family. The logistic law has the score $\tanh \frac x2$ and the information $\frac13$, so the bound is $3$.
@@ -35,12 +63,12 @@ We ran it with $n = 100$, $N = 20{,}000$ and a fixed seed, for the centre $\thet
 | logistic, one step from the median | $1.002 \pm 0.010$ | $0.008 \pm 0.000$ | $0$ |
 | normal, Hodges's estimator | $0.015 \pm 0.003$ | $1.006 \pm 0.010$ | $1$ |
 
-The first three rules are regular. Only the one-step estimator has almost no noise. For Hodges's estimator the first mean is near $0$ and not $1$. It does not move with the parameter.
+The first three rules are regular, and only the one-step estimator has almost no noise. For Hodges's estimator the first mean is near $0$ and not $1$.
 
 What the check cannot show:
 
 - It is for one $\theta_0$ and one $n$. For the median the mean of $R^2$ is still $5$ percent from its limit at $n = 100$.
-- It compares second moments. A limit law can have other second moments than the estimators, if rare errors are large.
+- Rare large errors can change the second moments but not the limit law.
 - A mean of $S \Delta$ near $\dot\psi$ does not prove regularity.
 
 ::: check chk:cvlm-computing

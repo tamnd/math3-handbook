@@ -2,11 +2,11 @@
 title: Anderson's lemma
 ---
 
-The convolution theorem says that every regular limit law is the normal law $N(0, \Sigma)$ with noise added. Does noise always make an error worse? For the variance yes. For other losses this needs a condition on the loss and a theorem on convex sets.
+Every regular limit law is $N(0, \Sigma)$ with noise added. Does noise always make an error worse? For the variance yes. For other losses this needs a condition on the loss and a theorem on convex sets.
 
 ## Losses
 
-Suppose that we pay $\ell(x)$ for the scaled error $x$. A loss should grow away from $0$, but it need not be convex.
+Suppose that we pay $\ell(x)$ for the scaled error $x$.
 
 ::: definition def:cvlm-bowl (Bowl-shaped loss)
 A function $\ell \colon \mathbb{R}^m \to [0, \infty)$ is **bowl-shaped** if for every $c \ge 0$ the set $\{x : \ell(x) \le c\}$ is closed, convex and symmetric about $0$. It may be empty.
@@ -14,15 +14,12 @@ A function $\ell \colon \mathbb{R}^m \to [0, \infty)$ is **bowl-shaped** if for 
 
 - The functions $\lvert x \rvert^2$, $\lvert x \rvert$ and $\mathbf{1}\{\lvert x \rvert > c\}$ are bowl-shaped, and so is $\min \{\ell, K\}$ for a bowl-shaped $\ell$ and $K > 0$. The last two are not convex.
 - $\mathbf{1}\{\lvert x \rvert \ge c\}$ is not bowl-shaped, because $\{\lvert x \rvert < c\}$ is not closed.
-- For $\ell(x) = \lvert x_1 \rvert$ on $\mathbb{R}^2$ the sets are strips. They are not bounded.
 
-A set $\{\ell \le c\}$ that is not empty contains $x$, $-x$ and so $0$. Hence $\ell(0)$ is the least value. Since the sets are closed, $\ell$ is *lower semicontinuous*: if $x_n \to x$, then $\liminf \ell(x_n) \ge \ell(x)$. For such a loss a limit in law gives one inequality without further conditions:
+A set $\{\ell \le c\}$ that is not empty contains $x$, $-x$ and so $0$. Hence $\ell(0)$ is the least value. Since the sets are closed, $\ell$ is *lower semicontinuous*: if $x_n \to x$, then $\liminf \ell(x_n) \ge \ell(x)$. For such a loss a limit in law gives one inequality:
 $$ Y_n \Rightarrow Y \quad \text{implies} \quad \liminf_{n \to \infty} E \, \ell(Y_n) \ge E \, \ell(Y) . $$ {#eq:cvlm-lsc}
 Indeed $E \, \ell(Y_n) = \int_0^\infty P(\ell(Y_n) > c) \, dc$. The set $\{\ell > c\}$ is open, so $\liminf P(\ell(Y_n) > c) \ge P(\ell(Y) > c)$ (@thm:wconv-portmanteau). Now use Fatou's lemma. Means may be $\infty$ here and below.
 
 ## An inequality for integrals
-
-Hölder's inequality bounds $\int f^{1 - \lambda} g^\lambda$ from above. The next lemma goes the other way: it takes the value at the point between $x$ and $y$.
 
 ::: lemma lem:cvlm-prekopa-leindler (Prékopa and Leindler) {lean="none: not in Mathlib"}
 Let $0 < \lambda < 1$, and let $f, g, q \colon \mathbb{R}^d \to [0, \infty]$ be Borel functions with
@@ -75,7 +72,7 @@ The set $C$ is symmetric and $- Z$ has the law of $Z$, so the two chances on the
 *Part 2.* For each $c \ge 0$ apply part 1 to the set $\{\ell \le c\}$ and a fixed value of $W$, and take the mean over $W$. This gives $P(\ell(Z + W) > c) \ge P(\ell(Z) > c)$. Integrate over $c \in (0, \infty)$.
 :::
 
-On the line $C$ is an interval $[-c, c]$, and one can compare the two integrals directly (@exr:cvlm-interval-lean).
+On the line one can compare the two integrals directly (@exr:cvlm-interval-lean).
 
 ::: example ex:cvlm-interval (An interval and three losses)
 Let $Z \sim N(0, 1)$ and $C = [-1, 1]$. The mass of $C$ under $N(\theta, 1)$ is $\Phi(1 - \theta) - \Phi(-1 - \theta)$. For $\theta = 0, 1, 2$ it is $0.683$, $0.477$ and $0.157$. @fig:cvlm-anderson shows a set in the plane.
@@ -87,9 +84,9 @@ For the losses $x^2$, $\lvert x \rvert$ and $\mathbf{1}\{\lvert x \rvert > 1\}$ 
 Level curves of a normal density in the plane, and a convex symmetric set $C$. (a) The set at its place has the mass $0.578$. (b) The set moved by the vector $- \theta$. Its mass, $0.227$, is the chance of $Z + \theta \in C$.
 :::
 
-Here is the general statement. Let $T_n$ be regular as in @thm:cvlm-convolution, so its limit law $L$ is the law of $Z + R$ with $Z \sim N(0, \Sigma)$ and an independent $R$. By @eq:cvlm-lsc and @eq:cvlm-noise, for every bowl-shaped $\ell$ and every $h$,
+In general, let $T_n$ be regular as in @thm:cvlm-convolution, so its limit law $L$ is the law of $Z + R$ with $Z \sim N(0, \Sigma)$ and an independent $R$. By @eq:cvlm-lsc and @eq:cvlm-noise, for every bowl-shaped $\ell$ and every $h$,
 $$ \liminf_{n \to \infty} E_{n,h} \, \ell \big( \sqrt n \, ( T_n - \psi(\theta_0 + \tfrac{h}{\sqrt n}) ) \big) \ge E \, \ell(Z) . $$ {#eq:cvlm-regular-loss}
-For regular estimators the question is answered: $N(0, \Sigma)$ is the best limit law for all bowl-shaped losses at once.
+So among regular estimators $N(0, \Sigma)$ is the best limit law for all bowl-shaped losses at once.
 
 ::: check chk:cvlm-anderson
 1. Is $\ell(x) = \lvert x_1 \rvert + \mathbf{1}\{x_2 \ne 0\}$ bowl-shaped on $\mathbb{R}^2$?

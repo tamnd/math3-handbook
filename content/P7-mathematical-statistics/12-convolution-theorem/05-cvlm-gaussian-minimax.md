@@ -2,14 +2,14 @@
 title: The minimax theorem for the normal shift
 ---
 
-Now we admit all estimators. We begin with the experiment that a smooth model approaches: one observation $X$ with the law $N(h, I^{-1})$, where $h \in \mathbb{R}^k$ is unknown.
+Now we admit all estimators. We begin with one observation $X$ with the law $N(h, I^{-1})$, where $h \in \mathbb{R}^k$ is unknown.
 
 ## The problem
 
 The matrix $I$ is symmetric with positive eigenvalues, $\dot\psi$ is an $m \times k$ matrix, and $\ell$ is a bowl-shaped loss on $\mathbb{R}^m$. We estimate $\dot\psi h$ by an action $a \in \mathbb{R}^m$ and pay $\ell(a - \dot\psi h)$. A [[randomized-decision-rule|randomized rule]] $\delta$ draws $a$ from a law $\delta(X, \cdot)$ (@def:dcsn-risk). Its risk at $h$ is
 $$ R(h, \delta) = E_h \int \ell(a - \dot\psi h) \, \delta(X, da) . $$ {#eq:cvlm-shift-risk}
 
-The rule $\dot\psi X$ has the error $\dot\psi (X - h) \sim N(0, \Sigma)$ with $\Sigma = \dot\psi I^{-1} \dot\psi^{\mathsf T}$, for every $h$. So its risk is the constant $E \, \ell(Z)$ with $Z \sim N(0, \Sigma)$. Has any rule a smaller largest risk? To show that the answer is no, we use normal priors.
+The rule $\dot\psi X$ has the error $\dot\psi (X - h) \sim N(0, \Sigma)$ with $\Sigma = \dot\psi I^{-1} \dot\psi^{\mathsf T}$, for every $h$. So its risk is the constant $E \, \ell(Z)$ with $Z \sim N(0, \Sigma)$. We use normal priors to show that no rule has a smaller largest risk.
 
 ## Normal priors
 

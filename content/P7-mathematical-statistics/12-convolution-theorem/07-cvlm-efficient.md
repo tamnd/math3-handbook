@@ -2,7 +2,7 @@
 title: Efficient estimators
 ---
 
-Which regular estimators reach the bound? Up to an error that vanishes there is only one, and maximum likelihood finds it.
+Up to a small error only one regular estimator reaches the bound, and in smooth models maximum likelihood finds it.
 
 ## One influence function
 
@@ -22,8 +22,6 @@ By @prop:cvlm-linear-regular $T_n$ is regular with $L = N(0, \Sigma)$.
 :::
 
 The function $\dot\psi I^{-1} s$ is the **efficient influence function**. Two asymptotically efficient estimators $T_n$ and $T_n'$ satisfy $\sqrt n \, (T_n - T_n') \to 0$ in probability under $\theta_0$. By contiguity the same holds under each $\theta_0 + h/\sqrt n$.
-
-Every other influence function $a$ with @eq:cvlm-condition is a sum $a = \dot\psi I^{-1} s + b$ with $E_{\theta_0} [b \, s^{\mathsf T}] = 0$. The part $b$ gives the noise.
 
 ## Maximum likelihood
 
@@ -53,7 +51,7 @@ Let $\theta = (\theta_1, \theta_2)$, and let $\theta_1$ be the parameter of inte
 $$ \tilde s_1 = s_1 - I_{12} I_{22}^{-1} s_2 , \qquad E_{\theta_0} \, \tilde s_1 \tilde s_1^{\mathsf T} = I_{11 \cdot 2} . $$ {#eq:cvlm-efficient-score}
 It is the part of $s_1$ that is not correlated with $s_2$. By the formula for the inverse in blocks (@prop:unbi-nuisance) the first block row of $I^{-1}$ is $I_{11 \cdot 2}^{-1} (1, \, - I_{12} I_{22}^{-1})$. So the efficient influence function and the bound for $\theta_1$ are
 $$ \dot\psi I^{-1} s = I_{11 \cdot 2}^{-1} \, \tilde s_1 , \qquad \Sigma = I_{11 \cdot 2}^{-1} . $$ {#eq:cvlm-nuisance}
-If $\theta_2$ is known, the score is $s_1$ and the bound is $I_{11}^{-1}$. For unbiased estimators this was @prop:unbi-nuisance. Now it holds for all regular estimators.
+If $\theta_2$ is known, the score is $s_1$ and the bound is $I_{11}^{-1}$.
 
 ::: example ex:cvlm-gamma (The shape of a gamma law)
 Let the data have the gamma law with the shape $a = 2$ and the scale $b$. By @eq:unbi-gamma $I_{11} = v(2) = 0.6449$ with the trigamma function $v$, and $I_{11 \cdot 2} = v(2) - \frac12 = 0.1449$. Three limit variances for estimators of the shape are:
@@ -64,7 +62,7 @@ Let the data have the gamma law with the shape $a = 2$ and the scale $b$. By @eq
 | efficient, scale unknown | $1/(v(2) - \frac12) = 6.900$ |
 | $\bar X^2$ divided by the sample variance | $2 a (a + 1) = 12$ |
 
-The last value is from @exr:mzes-gamma-shape. This moment estimator is a smooth function of two sample means. So it is asymptotically linear, and by @lem:unbi-interchange and the chain rule it satisfies @eq:cvlm-condition. It is regular, with noise of the variance $12 - 6.900 = 5.100$. For the same precision it needs $1.74$ times as many data as maximum likelihood.
+The last value is from @exr:mzes-gamma-shape. This moment estimator is a smooth function of two sample means. So it is asymptotically linear, and by @lem:unbi-interchange and the chain rule it satisfies @eq:cvlm-condition. It is regular, with noise of the variance $12 - 6.900 = 5.100$.
 :::
 
 ::: check chk:cvlm-efficient

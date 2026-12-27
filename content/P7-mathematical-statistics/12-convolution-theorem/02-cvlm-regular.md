@@ -26,15 +26,11 @@ The law $L$ may depend on $\theta_0$, but not on $h$. Let $S_n = \sqrt n \, (T_n
 $$ S_n \Rightarrow S + \dot\psi h \quad \text{under } \theta_0 + h/\sqrt n , \qquad S \sim L . $$ {#eq:cvlm-shift}
 If the true parameter moves, the estimator must move with it.
 
-A reason to want this: let $L$ be known and continuous, and take an interval $T_n \pm c/\sqrt n$ for a real $\psi$. If $T_n$ is regular, its coverage has the same limit for each sequence $\theta_0 + h/\sqrt n$. If not, the coverage at $\theta_0$ says little about the coverage at near parameters.
-
 ::: example ex:cvlm-regular (The mean, the median and Hodges's estimator)
-Take $P_\theta = N(\theta, 1)$ and $\psi(\theta) = \theta$.
-
-The error $\sqrt n \, (\bar X - \theta)$ has the law $N(0, 1)$ for every $\theta$ and $n$. So the mean is regular at each $\theta_0$ with $L = N(0, 1)$. The law of the error of the median does not depend on $\theta$ either. It has the limit $N(0, \frac\pi2)$, so the median is regular (@exr:cvlm-median).
+Take $P_\theta = N(\theta, 1)$ and $\psi(\theta) = \theta$. The error $\sqrt n \, (\bar X - \theta)$ has the law $N(0, 1)$ for every $\theta$ and $n$. So the mean is regular at each $\theta_0$ with $L = N(0, 1)$. The law of the error of the median does not depend on $\theta$ either. It has the limit $N(0, \frac\pi2)$, so the median is regular (@exr:cvlm-median).
 
 Let $T_n$ be Hodges's estimator and $\theta_0 = 0$. Under $h/\sqrt n$ the variable $\sqrt n \bar X$ has the law $N(h, 1)$. So the chance of $\lvert \sqrt n \bar X \rvert \ge n^{1/4}$ goes to $0$, and $T_n = 0$ with a chance that goes to $1$. Hence
-$$ \sqrt n \, \Big( T_n - \frac{h}{\sqrt n} \Big) \to - h \quad \text{in probability under } h/\sqrt n . $$ {#eq:cvlm-hodges-limit}
+$$ \sqrt n \, ( T_n - h/\sqrt n ) \to - h \quad \text{in probability under } h/\sqrt n . $$ {#eq:cvlm-hodges-limit}
 The limit depends on $h$, so $T_n$ is not regular at $0$ (@fig:cvlm-regular). At each $\theta_0 \ne 0$ it is regular: under $\theta_0 + h/\sqrt n$ the chance of $T_n \ne \bar X$ goes to $0$.
 :::
 
@@ -44,7 +40,7 @@ Distribution functions of the scaled error $\sqrt n \, (T_n - h/\sqrt n)$ under 
 
 ## Estimators that are nearly sums
 
-Most estimators of this book are sums up to a small error (@def:dlth-asymptotically-linear). For them the third lemma of Le Cam decides.
+Many estimators are sums up to a small error (@def:dlth-asymptotically-linear). For them the third lemma of Le Cam decides.
 
 ::: proposition prop:cvlm-linear-regular (Asymptotically linear estimators) {lean="none: Mathlib has no statistical models"}
 Let $a \colon \mathcal{X} \to \mathbb{R}^m$ with $E_{\theta_0} a = 0$ and $E_{\theta_0} \lvert a \rvert^2 < \infty$, and let
@@ -63,7 +59,7 @@ Normal laws with different means are different. So the limit is the same for all
 The function $a$ is the [[influence-function|influence function]] of the estimator. The condition @eq:cvlm-condition says that the covariance of the estimator with the score is the derivative of the target. For unbiased estimators this was the first step to the information bound (@lem:unbi-interchange).
 
 ::: example ex:cvlm-mean-sum (Two sums in the normal model)
-Let $P_\theta = N(\theta, 1)$ and $\theta_0 = 0$, so $s(x) = x$. The mean has $a(x) = x$ and $E_0 [a s] = 1 = \dot\psi$. The estimator $\frac12 \bar X$ has $a(x) = \frac12 x$ and $E_0 [a s] = \frac12$. It is not regular at $0$. Its scaled error under $h/\sqrt n$ has the law $N(-\frac12 h, \frac14)$. This is better than $N(0, 1)$ for small $h$ and worse for large $h$.
+Let $P_\theta = N(\theta, 1)$ and $\theta_0 = 0$, so $s(x) = x$. The mean has $a(x) = x$ and $E_0 [a s] = 1 = \dot\psi$. The estimator $\frac12 \bar X$ has $a(x) = \frac12 x$ and $E_0 [a s] = \frac12$. It is not regular at $0$. Its scaled error under $h/\sqrt n$ has the law $N(-\frac12 h, \frac14)$.
 :::
 
 ::: check chk:cvlm-regular

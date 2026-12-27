@@ -3,7 +3,7 @@ title: Exercises
 ---
 
 ::: exercise exr:cvlm-median {level=1}
-Let $P_\theta = N(\theta, 1)$. Show with @prop:sdist-quantile-asymptotic that the sample median is regular for $\theta$ at every $\theta_0$. Which property of the family do you use?
+Let $P_\theta = N(\theta, 1)$. Show with @prop:sdist-quantile-asymptotic that the sample median is regular for $\theta$ at every $\theta_0$. 
 :::
 
 ::: exercise exr:cvlm-constant {level=1}
@@ -11,7 +11,7 @@ Let $T_n = \psi(\theta_0)$ for every $n$. Find the limit law of the scaled error
 :::
 
 ::: exercise exr:cvlm-square {level=1}
-Let $P_\theta = N(\theta, 1)$ and $\psi(\theta) = \theta^2$. Find $\Sigma$ at $\theta_0 = 0$. Find the limit law of $\sqrt n \, (\bar X^2 - \theta^2)$ and that of $n (\bar X^2 - \theta^2)$ under $h/\sqrt n$. What does the bound say about this target?
+Let $P_\theta = N(\theta, 1)$ and $\psi(\theta) = \theta^2$. Find $\Sigma$ at $\theta_0 = 0$. Find the limit law of $\sqrt n \, (\bar X^2 - \theta^2)$ and that of $n (\bar X^2 - \theta^2)$ under $h/\sqrt n$.
 :::
 
 ::: exercise exr:cvlm-poisson {level=1}
@@ -23,7 +23,7 @@ Let $\bar X$ be asymptotically efficient for $\theta$ at $\theta_0$. Show that t
 :::
 
 ::: exercise exr:cvlm-half {level=2}
-Let $P_\theta = N(\theta, 1)$, let $n$ be even, and let $T_n$ be the mean of the first $\frac n2$ data. Find $L$ and $M$ in @eq:cvlm-convolution. Write the noise $R$ as a function of the two means of the halves, and check that it is independent of $\Delta_n$.
+Let $P_\theta = N(\theta, 1)$, let $n$ be even, and let $T_n$ be the mean of the first $\frac n2$ data. Find $L$ and $M$ in @eq:cvlm-convolution. Write the noise $R$ with the means of the two halves, and check that it is independent of $\Delta_n$.
 :::
 
 ::: exercise exr:cvlm-log-concave {level=2}
@@ -95,7 +95,7 @@ Prove @thm:cvlm-almost-all for $k = m = 1$ and $\psi(\theta) = \theta$. Fix a co
 :::
 
 ::: exercise exr:cvlm-cut-third {level=2 compute=true}
-Change the cut of Hodges's estimator to $n^{-1/3}$. Compute the value of $n E T_n^2$ at $\theta = 0$ and the largest value of $n E_\theta (T_n - \theta)^2$ for $n = 100$, $10^4$ and $10^6$. Compare the last one with the cut $n^{-1/4}$ for $n = 10^4$, and explain what you see. Is the new estimator superefficient at $0$?
+Change the cut of Hodges's estimator to $n^{-1/3}$. Compute $n E T_n^2$ at $\theta = 0$ and the largest value of $n E_\theta (T_n - \theta)^2$ for $n = 100$, $10^4$ and $10^6$. Compare the last one with the cut $n^{-1/4}$ for $n = 10^4$, and explain what you see.
 :::
 
 ::: exercise exr:cvlm-interval-lean {level=3 lean=true}
@@ -115,5 +115,5 @@ example (c t : ℝ) (hc : 0 ≤ c) :
 ## Talk about it
 
 - **Teach a classmate.** Explain with @fig:cvlm-hodges why a limit for each fixed $\theta$ says little about the worst $\theta$ for a given $n$.
-- **Discuss.** A colleague reports estimates of many effects and sets every estimate below a cut to $0$. For which questions is this useful, and what should the report say about errors near the cut?
+- **Discuss.** A colleague sets every estimate below a cut to $0$. What should the report say about errors near the cut?
 - **Project.** Choose a model with two parameters, for example the Weibull laws. Compute the efficient score of one of them, and check two estimators with @alg:cvlm-efficiency.

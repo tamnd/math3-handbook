@@ -2,7 +2,7 @@
 title: An estimator that seems too good
 ---
 
-Is the mean of a normal sample the best estimator of $\theta$ for large $n$? One example shows that the question needs care.
+Is the mean of a normal sample the best estimator of $\theta$ for large $n$? The question needs care.
 
 ## Hodges's estimator
 
@@ -14,13 +14,13 @@ The number $\sqrt n \, (\bar X - \theta)$ has the law $N(0, 1)$. So $\bar X$ is 
 - If $\theta = 0$, then $\lvert \bar X \rvert < n^{-1/4}$ means $\lvert \sqrt n \bar X \rvert < n^{1/4}$. The chance of this goes to $1$, so $\sqrt n \, T_n \to 0$ in probability.
 - If $\theta \ne 0$, the chance of $\lvert \bar X \rvert < n^{-1/4}$ goes to $0$. So $\sqrt n \, (T_n - \theta) \Rightarrow N(0, 1)$, as for the mean.
 
-The limit law is the same as that of the mean for each $\theta \ne 0$, and at $\theta = 0$ it is the mass $1$ at the point $0$. Let $\theta$ be a parameter with the information $I(\theta)$. A **superefficient estimator** at $\theta_0$ is one for which $\sqrt n \, (T_n - \theta_0)$ has under $\theta_0$ a limit law with a smaller mean square than $I(\theta_0)^{-1}$. This is the variance in the limit law of the [[maximum-likelihood-estimator|maximum likelihood estimator]] under the conditions of Chapter 5. Here $I(\theta) = 1$, and $T_n$ is superefficient at $0$.
+At $\theta = 0$ the limit law is the mass $1$ at the point $0$. Let $\theta$ be a parameter with the information $I(\theta)$. A **superefficient estimator** at $\theta_0$ is one for which $\sqrt n \, (T_n - \theta_0)$ has under $\theta_0$ a limit law with a smaller mean square than $I(\theta_0)^{-1}$. This is the variance in the limit law of the [[maximum-likelihood-estimator|maximum likelihood estimator]] under the conditions of Chapter 5. Here $I(\theta) = 1$, and $T_n$ is superefficient at $0$.
 
 So the following claim is false: "if $\sqrt n \, (T_n - \theta)$ has a normal limit law for each $\theta$, then its variance is at least $I(\theta)^{-1}$ for each $\theta$".
 
 ## The price
 
-Let $n$ be fixed and look at all $\theta$. The mean has $n E_\theta (\bar X - \theta)^2 = 1$ everywhere. For $T_n$ this number has an exact formula (@prop:cvlm-hodges), and @fig:cvlm-hodges shows it. It is very small at $0$ and large near the cut:
+Now fix $n$ and look at all $\theta$. The mean has $n E_\theta (\bar X - \theta)^2 = 1$ everywhere. For $T_n$ this number has an exact formula (@prop:cvlm-hodges), and @fig:cvlm-hodges shows it. It is very small at $0$ and large near the cut:
 
 | $n$ | cut $n^{-1/4}$ | $n E T_n^2$ at $\theta = 0$ | largest $n E_\theta (T_n - \theta)^2$ | at $\theta =$ |
 | --- | --- | --- | --- | --- |
@@ -33,9 +33,9 @@ If $\theta$ is a little smaller than the cut, the estimator is often $0$, and th
 
 ## Two ways to ask
 
-A theorem that says "nothing is better than the mean" must compare estimators at all parameters $\theta_0 + h/\sqrt n$ together. At this distance a sample of $n$ data cannot tell the parameters apart with certainty (Chapter 10). There are two ways:
+A theorem that says "nothing is better than the mean" must compare estimators at all parameters $\theta_0 + h/\sqrt n$ together. There are two ways:
 
-- *Forbid it.* We admit only estimators whose scaled error has the same limit law for each $h$. Hodges's estimator is not of this kind. For these estimators the convolution theorem gives the form of all limit laws.
+- *Forbid it.* We admit only estimators whose scaled error has the same limit law for each $h$. Hodges's estimator is not of this kind. The convolution theorem gives the form of all limit laws.
 - *Take the worst case.* We admit all estimators and look at the largest risk over several $h$. The local asymptotic minimax theorem bounds it from below.
 
 @fig:cvlm-chain shows the way to the two theorems.

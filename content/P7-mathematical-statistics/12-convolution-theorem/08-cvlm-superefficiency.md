@@ -2,7 +2,7 @@
 title: The price of superefficiency
 ---
 
-An estimator can beat the bound at one point. We compute what it pays, first for Hodges's estimator and then in general.
+What does an estimator pay for a gain at one point?
 
 ## The exact risk
 
@@ -28,7 +28,7 @@ Since $\Phi(-x) \le \varphi_0(x)/x$ for $x > 0$, the middle term is at most $\fr
 :::
 
 ::: example ex:cvlm-hodges-100 (One hundred data)
-Let $n = 100$, so $c = 3.162$. At $\theta = 0$ the value is $0.0186$. At the cut, $\mu = c$, it is $5.50$. The largest value is $5.58$ at $\mu = 2.966$, which is $\theta = 0.297$ or $0.94 \, n^{-1/4}$. The lower bound @eq:cvlm-hodges-worst is $5.5$.
+Let $n = 100$, so $c = 3.162$. At $\theta = 0$ the value is $0.0186$. At the cut, $\mu = c$, it is $5.50$, the same as the lower bound @eq:cvlm-hodges-worst to this precision. The largest value is $5.58$ at $\mu = 2.966$, which is $\theta = 0.297$ or $0.94 \, n^{-1/4}$.
 :::
 
 ## Every superefficient estimator pays
@@ -45,9 +45,7 @@ By Chebyshev's inequality $S_n = \sqrt n \, (T_n - \psi(\theta_0)) \to 0$ in pro
 For the last claim take $h = t \dot\psi^{\mathsf T}$ with $t > 0$. The points $\theta_0 + h/\sqrt n$ lie in each neighbourhood for large $n$, and $(\dot\psi h)^2 = t^2 \lvert \dot\psi \rvert^4$ is as large as we like.
 :::
 
-An estimator that says $\psi(\theta_0)$ too often cannot see that the parameter has moved. The proof is the definition of contiguity.
-
-*A partial gain.* The proposition is about a risk that goes to $0$. An estimator can gain a part and pay a bounded price. In the normal model change $\bar X$ to $0$ only if $\lvert \bar X \rvert < c/\sqrt n$ with a fixed $c$. The risk is $r(\mu, c)$ for each $n$:
+*A partial gain.* An estimator can also gain a part and pay a bounded price. In the normal model change $\bar X$ to $0$ only if $\lvert \bar X \rvert < c/\sqrt n$ with a fixed $c$. The risk is $r(\mu, c)$ for each $n$:
 
 | $c$ | value at $\theta = 0$ | largest value | at $\mu =$ |
 | --- | --- | --- | --- |
@@ -70,9 +68,9 @@ The risk of $\bar X$ is $3$ for every $h$. So $T_n$ is better at every $h$, alth
 
 - $T_n$ is not regular at $0$, because the law of its error depends on $h$. So the convolution theorem does not speak about it.
 - The minimax bound for the loss $\lvert x \rvert^2$ is $E \lvert Z \rvert^2 = 3$. The supremum of @eq:cvlm-stein over $h$ is $3$ too. $T_n$ reaches the bound and does not pass it.
-- The gain is for the sum of three squares. For the single coordinates the bound of @thm:cvlm-minimax is $1$, and it holds for each of them.
+- For a single coordinate the bound is $1$, and it holds for each of the three.
 
-At a fixed $\theta \ne 0$ the factor changes $\bar X$ only by a term of the order $\frac1n$. So $T_n$ has the limit law $N(0, \mathbf{1}_3)$ there, and it gains at $0$ only. By @thm:cvlm-almost-all an estimator with a limit law at every $\theta$ can be superefficient only on a set of measure $0$.
+At a fixed $\theta \ne 0$ the factor changes $\bar X$ only by a term of the order $\frac1n$, so $T_n$ gains at $0$ only. By @thm:cvlm-almost-all an estimator of one parameter with a limit law at every $\theta$ is superefficient at most on a set of measure $0$.
 
 ::: check chk:cvlm-superefficiency
 1. Let $n = 100$. The value of @eq:cvlm-hodges-risk at $\mu = 10$ is near $1$. Why?

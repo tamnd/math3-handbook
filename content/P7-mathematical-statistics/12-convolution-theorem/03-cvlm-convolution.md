@@ -2,7 +2,7 @@
 title: The convolution theorem
 ---
 
-What can the limit law of a regular estimator be? The sum of two independent variables, and one of the two is always the same normal variable.
+The limit law of a regular estimator is the law of a sum of two independent variables. One of the two is always the same normal variable.
 
 ## The theorem
 
@@ -13,7 +13,7 @@ is the information bound for unbiased estimators of $\psi$ from one observation 
 ::: theorem thm:cvlm-convolution (Hájek and Le Cam) {lean="none: not in Mathlib"}
 Let the model have local asymptotic normality at the inner point $\theta_0$ of $\Theta \subseteq \mathbb{R}^k$, with an invertible $I$. Let $\psi \colon \Theta \to \mathbb{R}^m$ be differentiable at $\theta_0$, and let $T_n$ be regular for $\psi$ at $\theta_0$ with the limit law $L$. Then there is exactly one law $M$ on $\mathbb{R}^m$ with
 $$ L = N \big( 0, \, \dot\psi \, I^{-1} \dot\psi^{\mathsf T} \big) * M . $$ {#eq:cvlm-convolution}
-More precisely, under $\theta_0$
+Moreover, under $\theta_0$
 $$ \big( \sqrt n \, (T_n - \psi(\theta_0)) - \dot\psi I^{-1} \Delta_n , \; \Delta_n \big) \Rightarrow (R, \Delta) , $$ {#eq:cvlm-split}
 where $R \sim M$ and $\Delta \sim N(0, I)$ are independent.
 :::
@@ -35,18 +35,18 @@ $$ E \, e^{i u^{\mathsf T} S + h^{\mathsf T} \Delta} = e^{\frac12 h^{\mathsf T} 
 
 *Step 3.* Fix $u$. Both sides of @eq:cvlm-identity have a meaning for $h \in \mathbb{C}^k$, since $E e^{r \lvert \Delta \rvert} < \infty$ for every $r$. We claim that they agree there. Fix all coordinates of $h$ except $h_j$. On the left we expand $e^{h_j \Delta_j}$. The sum of the absolute values of all terms is at most $e^{r \lvert \Delta \rvert}$ for some $r$. So by dominated convergence the left side is a power series in $h_j$ that converges for each $h_j \in \mathbb{C}$. The right side is the exponential of a polynomial in $h_j$ of degree 2, so it is such a series too. Let the identity hold for complex $h_1, \ldots, h_{j-1}$ and real $h_j, \ldots, h_k$. Then the two power series in $h_j$ agree for real $h_j$, so they have the same coefficients (@cor:ps-uniqueness, for the real and the imaginary parts), and they agree for complex $h_j$. After $k$ such steps the claim is proved.
 
-*Step 4.* Let $v \in \mathbb{R}^k$, $w = I^{-1} \dot\psi^{\mathsf T} u$ and $h = i (v - w)$. Put $R = S - \dot\psi I^{-1} \Delta$. Since $w^{\mathsf T} \Delta = u^{\mathsf T} \dot\psi I^{-1} \Delta$, the left side of @eq:cvlm-identity is $E \, e^{i u^{\mathsf T} R + i v^{\mathsf T} \Delta}$. On the right side we use $I w = \dot\psi^{\mathsf T} u$. The exponent is
-$$ \begin{aligned} & - \tfrac12 (v - w)^{\mathsf T} I (v - w) - u^{\mathsf T} \dot\psi (v - w) \\ & \quad = - \tfrac12 v^{\mathsf T} I v + v^{\mathsf T} I w - \tfrac12 w^{\mathsf T} I w - w^{\mathsf T} I v + w^{\mathsf T} I w \\ & \quad = - \tfrac12 v^{\mathsf T} I v + \tfrac12 w^{\mathsf T} I w , \end{aligned} $$
-and $w^{\mathsf T} I w = u^{\mathsf T} \Sigma u$ with $\Sigma$ from @eq:cvlm-sigma. So for all $u$ and $v$
+*Step 4.* Let $v \in \mathbb{R}^k$, $w = I^{-1} \dot\psi^{\mathsf T} u$ and $h = i (v - w)$. Put $R = S - \dot\psi I^{-1} \Delta$. Since $w^{\mathsf T} \Delta = u^{\mathsf T} \dot\psi I^{-1} \Delta$, the left side of @eq:cvlm-identity is $E \, e^{i u^{\mathsf T} R + i v^{\mathsf T} \Delta}$. Since $u^{\mathsf T} \dot\psi = w^{\mathsf T} I$, the exponent on the right side is
+$$ - \tfrac12 (v - w)^{\mathsf T} I (v - w) - w^{\mathsf T} I (v - w) = - \tfrac12 v^{\mathsf T} I v + \tfrac12 w^{\mathsf T} I w , $$
+and $w^{\mathsf T} I w = u^{\mathsf T} \Sigma u$. So for all $u$ and $v$
 $$ E \, e^{i u^{\mathsf T} R + i v^{\mathsf T} \Delta} = e^{\frac12 u^{\mathsf T} \Sigma u} \varphi_L(u) \cdot e^{-\frac12 v^{\mathsf T} I v} . $$ {#eq:cvlm-product}
-For $v = 0$ this gives $\varphi_R(u) = e^{\frac12 u^{\mathsf T} \Sigma u} \varphi_L(u)$. So the right side is $\varphi_R(u) \varphi_\Delta(v)$. This is the characteristic function of a pair of independent vectors with the laws of $R$ and $\Delta$. By @prop:chf-vector-uniqueness $R$ and $\Delta$ are independent.
+For $v = 0$ this gives $\varphi_R(u) = e^{\frac12 u^{\mathsf T} \Sigma u} \varphi_L(u)$. So the right side is $\varphi_R(u) \varphi_\Delta(v)$, and $R$ and $\Delta$ are independent by @prop:chf-vector-uniqueness.
 
-*The end.* Let $M$ be the law of $R$. Now $S = \dot\psi I^{-1} \Delta + R$ is a sum of two independent vectors, and $\dot\psi I^{-1} \Delta \sim N(0, \Sigma)$. This is @eq:cvlm-convolution. The characteristic function $\varphi_R$ is given by $L$ and $\Sigma$. So $M$ is unique and does not depend on the subsequence. Every subsequence has a further subsequence with the limit @eq:cvlm-split, so the whole sequence has this limit.
+*The end.* Let $M$ be the law of $R$. Now $S = \dot\psi I^{-1} \Delta + R$ is a sum of two independent vectors, and $\dot\psi I^{-1} \Delta \sim N(0, \Sigma)$. This is @eq:cvlm-convolution. It gives $\varphi_L(u) = e^{-\frac12 u^{\mathsf T} \Sigma u} \varphi_M(u)$, so $M$ is unique and does not depend on the subsequence. Every subsequence has a further subsequence with the limit @eq:cvlm-split, so the whole sequence has this limit.
 :::
 
 The proof used only @eq:cgla-delta and @eq:cgla-lan. So the theorem holds for each sequence of experiments with these two properties. The matrix $\dot\psi$ may have any rank.
 
-In the limit, a regular estimator is the efficient variable $\dot\psi I^{-1} \Delta$ plus noise $R$ that is independent of the score. @fig:cvlm-independence shows this for the median.
+@fig:cvlm-independence shows the two parts for the median.
 
 ::: figure fig:cvlm-independence {fig=p7-cvlm-independence width=0.98 panels=2}
 $400$ samples of $n = 100$ values from $N(0, 1)$, with $T_n$ the median. (a) The error $S_n = \sqrt n \, T_n$ against $\Delta_n = \sqrt n \bar X$, with the line $S_n = \Delta_n$. (b) The rest $S_n - \Delta_n$ against $\Delta_n$: no dependence is left.
@@ -86,11 +86,11 @@ $$ \liminf_{n \to \infty} \, n E_{\theta_0} \big( u^{\mathsf T} (T_n - \psi(\the
 
 The two parts are different statements. The variance of a limit law can be smaller than the limit of the variances, because rare large errors count in the second one only.
 
-The representation theorem gives a second view. By @eq:cvlm-shift and @thm:cgla-representation a regular $T_n$ belongs to a randomized rule for one observation $X \sim N(h, I^{-1})$. The law of this rule is $L$ moved by $\dot\psi h$. The convolution theorem says that such a rule has the law of $\dot\psi X$ plus independent noise.
+The representation theorem gives a second view. By @eq:cvlm-shift and @thm:cgla-representation a regular $T_n$ belongs to a randomized rule for one observation $X \sim N(h, I^{-1})$ whose law is $L$ moved by $\dot\psi h$. So this rule has the law of $\dot\psi X$ plus independent noise.
 
 ## Without regularity
 
-Hodges's estimator is superefficient at one point only. This is no accident. If $T_n$ has limit laws at all $\theta$, the points $\theta$ where the convolution fails form a set of Lebesgue measure $0$. This is a theorem of Le Cam. We state it without proof [@vandervaart1998, Section 8.6], and @exr:cvlm-almost-all proves it for one parameter.
+Hodges's estimator is superefficient at one point only. The next theorem shows that this is no accident. We state it without proof [@vandervaart1998, Section 8.6], and @exr:cvlm-almost-all proves it for one parameter.
 
 ::: theorem thm:cvlm-almost-all (Almost all parameters) {lean="none: not in Mathlib"}
 Let $\Theta \subseteq \mathbb{R}^k$ be open, let the densities $p_\theta(x)$ be jointly measurable, and let the model be differentiable in quadratic mean at every $\theta$ with an invertible $I(\theta)$. Let $\psi$ be differentiable on $\Theta$. For every $\theta \in \Theta$ let $\sqrt n \, (T_n - \psi(\theta)) \Rightarrow L_\theta$ under $\theta$. Then for almost every $\theta$ there is a law $M_\theta$ with
