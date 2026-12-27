@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Tannaka proved in 1939 a duality theorem for groups that need not be commutative [@tannaka1939]. By [@etingof2015] Cartier and Grothendieck's school later adapted this duality to algebraic groups, and this led to Tannakian categories. The paper [@cartier1962] has a duality between commutative affine group schemes and commutative formal groups over a field. Fibre functors on symmetric categories are the subject of Section 3 of [@delignemilne1982]. Before 1990 a commutative Hopf algebra was known to come from an exact faithful functor to spaces on a rigid symmetric category. Ulbrich showed in 1990 that without the symmetry there is still a Hopf algebra [@ulbrich1990]. @thm:tnfg-cocommutative is a case of a theorem of Cartier, Gabriel and Kostant, which [@etingof2015] proves in Section 5.10.
+Tannaka proved in 1939 a duality theorem for groups that need not be commutative [@tannaka1939]. By [@etingof2015] Cartier and Grothendieck's school later adapted this duality to algebraic groups, and this led to Tannakian categories. The paper [@cartier1962] has a duality between commutative affine group schemes and commutative formal groups over a field. Fibre functors on symmetric categories are the subject of Section 3 of [@delignemilne1982]. Before 1990 it was known that an exact faithful symmetric monoidal functor to spaces on a rigid symmetric category gives a commutative Hopf algebra. Ulbrich showed in 1990 that without the symmetry there is still a Hopf algebra [@ulbrich1990]. @thm:tnfg-cocommutative is a case of a theorem of Cartier, Gabriel and Kostant, which [@etingof2015] proves in Section 5.10.
 
 ## Where it goes
 

@@ -666,6 +666,8 @@ symbols:
         meaning: 'the hypersurface over a curve \gamma in the quarter plane, as M_\gamma'
       - scope: P6
         meaning: 'a continuous local martingale at the time t, as M_t'
+      - scope: F13/04-gentzen
+        meaning: 'the set of the numbers whose place in a well-founded order is below the ordinal \gamma, as M_\gamma'
   - latex: 'C_{.}'
     meaning: the cofactor (-1)^{i+j} M_{ij} of a square matrix
     concept: cofactor
@@ -1631,6 +1633,8 @@ symbols:
     concept: significance-level-school
     volume: S22
     local:
+      - scope: D14/12-hardness-of-approximation
+        meaning: 'the ratio 0.878567... of the random plane for MAX-CUT'
       - scope: T4/06-curves-finite-fields
         meaning: a root of T^2 - aT + q, the polynomial of the Frobenius endomorphism of a curve over F_q
       - scope: C3/04-qr-least-squares
@@ -1780,6 +1784,8 @@ symbols:
         meaning: 'the length of the second fundamental form of a hypersurface, the root of the sum of the squares of the principal curvatures, as \lvert A \rvert, and the length of its derivative, as \lvert \nabla A \rvert; for a vector the Euclidean length'
       - scope: F8/01-structures-theories
         meaning: 'the size of a set or of a structure; for a language \mathcal{L}, the number of its formulas, at least \aleph_0'
+      - scope: F13/04-gentzen
+        meaning: 'the place of a number n in a well-founded relation, an ordinal, as |n|'
   - latex: '\arg .'
     meaning: the principal argument of a nonzero complex number, in the interval -\pi < \arg z \le \pi
     concept: principal-argument
@@ -2619,6 +2625,9 @@ symbols:
         meaning: 'the function exp(sqrt(ln N ln ln N)) in the cost of factoring N, as L(N)'
       - scope: N24/04-abel-radon
         meaning: 'the kernel L(x, s) that is left after the second integration of an equation of Abel type'
+      - scope: C7/07-total-unimodularity
+        meaning: 'the value of the Lagrangian relaxation with the prices \lambda, as L(\lambda)'
+        concept: lagrangian-relaxation
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -3629,6 +3638,8 @@ symbols:
         meaning: 'the error \{\mu_\xi, \mu_\zeta\} - \mu_{[\xi, \zeta]} of a moment map \mu, as c(\xi, \zeta)'
       - scope: N24/05-boundary-integral-equations
         meaning: 'the logarithmic capacity of a closed curve \Gamma, as c(\Gamma)'
+      - scope: F13/04-gentzen
+        meaning: 'a bound for the cut rank of the derivation with the name h, as c(h)'
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -3779,6 +3790,8 @@ symbols:
         meaning: the class of (u^2 - 1)/8 modulo 2 for a unit u of Z_2, as o(u)
       - scope: F13
         meaning: 'the ordinal that is the value of the expression a, as o(a)'
+      - scope: F13/04-gentzen
+        meaning: 'the ordinal of the derivation with the name h, a code, as o(h)'
   - latex: 'O(.)'
     meaning: a function that is at most a constant times g near a point, as f(x) = O(g(x)) for x \to a
     concept: little-o-at-point
@@ -4772,6 +4785,8 @@ symbols:
         meaning: the endomorphism ring of an elliptic curve E
       - scope: F14
         meaning: 'the endomorphisms of an object of a monoidal category; those of the unit object I are the scalars, as \operatorname{End}(I)'
+      - scope: F13/04-gentzen
+        meaning: 'the last sequent of an infinite derivation that is given by its name'
   - latex: '[. : .]'
     meaning: the degree of a field extension
     concept: extension-degree
@@ -5919,6 +5934,8 @@ symbols:
         meaning: 'the language \mathcal{L}_K of the vector spaces over a field K'
       - scope: F8/04-quantifier-elimination
         meaning: 'the language \mathcal{L}_K of the vector spaces over K, and the language \mathcal{L}_{\mathbb{Z}} with +, <, 0, 1 and D_n for n \geq 2'
+      - scope: F13/04-gentzen
+        meaning: 'the language \mathcal{L}_A of arithmetic, and \mathcal{L}_A(X) with a set variable X'
   - latex: '\operatorname{At}(.)'
     meaning: the set of the atoms of a Boolean algebra
     concept: boolean-atom
@@ -11815,6 +11832,8 @@ symbols:
     meaning: a ratio of two probabilities or two rates
     volume: P3
     local:
+      - scope: D14/12-hardness-of-approximation
+        meaning: 'the approximation ratio'
       - scope: P7/05-m-estimators
         meaning: 'the loss of an M-estimator, and its values \rho(x - \theta)'
       - scope: C4/12-nonconvex
@@ -13661,6 +13680,8 @@ symbols:
     meaning: the stabilizer of a point under the action of R^n on a regular component, a discrete subgroup of R^n
     volume: C8
     local:
+      - scope: D14/12-hardness-of-approximation
+        meaning: 'a label cover instance'
       - scope: G12/12-lattices
         meaning: 'a discrete subgroup of a Lie group, for example SL(n, Z)'
       - scope: N16/12-amenable-groups
@@ -17801,6 +17822,9 @@ symbols:
     meaning: 'the largest part of the constraints of I that one assignment satisfies, as \mathrm{val}(I)'
     concept: constraint-satisfaction-problem
     volume: D14
+    local:
+      - scope: D14/12-hardness-of-approximation
+        meaning: 'the largest part of the edges of a label cover instance \Gamma that one labelling satisfies, as \mathrm{val}(\Gamma)'
   - latex: '\mathrm{UNSAT}(.)'
     meaning: 'the least part of the edges of a constraint graph G that an assignment violates, as \mathrm{UNSAT}(G)'
     concept: unsat-value
@@ -17812,6 +17836,27 @@ symbols:
   - latex: '\mathrm{dist}(.)'
     meaning: 'the distance from f to a nearest linear function, the least part of the points at which they differ, as \mathrm{dist}(f)'
     concept: linearity-test
+    volume: D14
+  # D14 Computational Complexity, Chapter 12
+  - latex: '\mathrm{opt}(.)'
+    meaning: 'the best value of a feasible solution of an instance x, as \mathrm{opt}(x)'
+    concept: optimization-problem-np
+    volume: D14
+  - latex: '\varepsilon_0'
+    meaning: 'the part of the clauses that each assignment violates in the no instances of MAX-3SAT'
+    concept: max-three-sat
+    volume: D14
+  - latex: '\mathrm{Gap}_{., .}(.)'
+    meaning: 'the gap problem of an optimization problem P with the bounds c and s, as \mathrm{Gap}_{c, s}(P)'
+    concept: gap-preserving-reduction
+    volume: D14
+  - latex: '\Gamma^k'
+    meaning: 'the label cover game that asks k questions of the game \Gamma at once'
+    concept: parallel-repetition-theorem
+    volume: D14
+  - latex: '\mathrm{sdp}(.)'
+    meaning: 'the largest value of the vector program for the cuts of a graph G, as \mathrm{sdp}(G)'
+    concept: goemans-williamson-algorithm
     volume: D14
   # D7 Extremal Combinatorics, Chapter 12
   - latex: 'd_{\mathcal{H}}(.)'
@@ -18839,6 +18884,40 @@ symbols:
   - latex: '<_{\mathrm{m}}'
     meaning: 'the multiset order, one or more moves that replace an element by finitely many smaller elements'
     volume: F13
+  # F13 Proof Theory, Chapter 4
+  - latex: '\mathsf{PA}(X)'
+    meaning: 'Peano arithmetic with one set variable X, a unary relation sign that may occur in the axioms of induction'
+    concept: peano-arithmetic
+    volume: F13
+  - latex: '\mathrm{Prog}_{.}(X)'
+    meaning: 'the formula that says that X contains each number whose predecessors in a relation \sqsubset it contains, as \mathrm{Prog}_\sqsubset(X)'
+    volume: F13
+  - latex: '\mathrm{TI}_{.}(X)'
+    meaning: 'transfinite induction for the set X along a relation \sqsubset on the numbers, as \mathrm{TI}_\sqsubset(X)'
+    volume: F13
+  - latex: '\prec_{.}'
+    meaning: 'the order of the codes below the code \alpha, a relation on all numbers, as \prec_\alpha'
+    volume: F13
+  - latex: 'A''(\xi)'
+    meaning: 'the Gentzen jump of a formula A: if A holds below \eta, then it holds below \eta + \omega^\xi, for all codes \eta'
+    concept: gentzen-jump
+    volume: F13
+  - latex: 'h[n]'
+    meaning: 'the name of the premise number n of the last rule of the infinite derivation with the name h'
+    concept: infinitary-derivation
+    volume: F13
+  - latex: '\mathsf{I}_C^k(h)'
+    meaning: 'the name of the derivation that inversion makes from h, with the part number k of the formula C in the place of C'
+    concept: infinitary-derivation
+    volume: F13
+  - latex: '\mathsf{R}_C(h_0, h_1)'
+    meaning: 'the name of the derivation that the reduction lemma makes from h_0 and h_1 in the place of a cut on C'
+    concept: infinitary-derivation
+    volume: F13
+  - latex: '\mathsf{E} h'
+    meaning: 'the name of the derivation that one step of cut elimination makes from h'
+    concept: infinitary-derivation
+    volume: F13
   # F8 Model Theory, Chapter 2
   - latex: '[X]^k'
     meaning: 'the set of the subsets of a set X with exactly k elements'
@@ -19041,6 +19120,24 @@ symbols:
     meaning: 'the Neumann-Poincaré operator of a curve with corners, with its value changed at the corners'
     concept: neumann-poincare-operator
     volume: N24
+  # C7 Combinatorial Optimization, Chapter 7
+  - latex: '\operatorname{lp}'
+    meaning: 'the value of the linear relaxation of an integer program'
+    concept: integer-linear-program
+    volume: C7
+  - latex: 'P'''
+    meaning: 'the first closure of a polyhedron P, given by its Chvátal-Gomory cuts'
+    concept: chvatal-gomory-cut
+    volume: C7
+  - latex: 'N_B'
+    meaning: 'the matrix with a row for each vertex and a column for each arc in B'
+    volume: C7
+  - latex: 'K_J'
+    meaning: 'the 0/1 points of a knapsack with zeros outside J'
+    volume: C7
+    local:
+      - scope: P4/01-kolmogorov-extension
+        meaning: 'a covariance function, with K_J its matrix on J'
   # N23 Special Functions, Chapter 8
   - latex: '\lambda_n(.)'
     meaning: 'the Christoffel function of a measure, the least square norm of a polynomial of a degree less than n with the value 1 at a point'

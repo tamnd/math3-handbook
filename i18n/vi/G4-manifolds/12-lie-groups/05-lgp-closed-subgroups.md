@@ -1,7 +1,7 @@
 ---
 title: Đồng cấu và nhóm con đóng
 source: content/G4-manifolds/12-lie-groups/05-lgp-closed-subgroups.md
-source_hash: "4072ef4b"
+source_hash: "59954589"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,13 +37,16 @@ Phần 3 không nói rằng mỗi đồng cấu đại số Lie đều đến t�
 
 Hệ quả đầu tiên là một công thức mà định lý về đồng cấu cho ngay lập tức.
 
-::: proposition prop:lgp-det-exp (Định thức và vết) {lean="none: Mathlib có hàm mũ ma trận, nhưng không có công thức này"}
+::: proposition prop:lgp-det-exp (Định thức và vết)
 Với mỗi $A \in M(n, \mathbb{R})$,
 $$ \det e^A = e^{\operatorname{tr} A} . $$ {#eq:lgp-det-exp}
 :::
 
 ::: proof
 Ánh xạ $\det \colon \mathrm{GL}_n(\mathbb{R}) \to \mathrm{GL}_1(\mathbb{R}) = \mathbb{R}^{\times}$ là một đồng cấu nhóm Lie với $d\det_I = \operatorname{tr}$ (@sec:sie-level-sets). Ánh xạ mũ của $\mathbb{R}^{\times}$ là hàm $e^x$ thông thường, theo @prop:lgp-exp-local áp dụng cho các ma trận $1 \times 1$. Phần 1 của @thm:lgp-homomorphism cho $\det e^A = e^{\operatorname{tr} A}$.
+:::
+
+::: lean prop:lgp-det-exp
 :::
 
 Với $A$ chéo, công thức là $\prod e^{a_{ii}} = e^{\sum a_{ii}}$, và với $A$ tam giác, đường chéo của $e^A$ là $e^{a_{ii}}$. Chứng minh trên không cần đến cả hai điều này. Nó cho thấy lần nữa rằng $\exp$ ánh xạ các ma trận có vết $0$ vào $SL(n, \mathbb{R})$, và rằng $\det e^A > 0$, nên $e^A$ luôn nằm trong thành phần đơn vị của $\mathrm{GL}_n(\mathbb{R})$.

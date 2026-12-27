@@ -1,0 +1,12 @@
+key: padbergrinaldi1991
+type: article
+authors: [Manfred Padberg, Giovanni Rinaldi]
+title: A branch-and-cut algorithm for the resolution of large-scale symmetric traveling salesman problems
+journal: SIAM Review
+volume: 33
+number: 1
+year: 1991
+pages: 60-100
+doi: 10.1137/1033004
+open: false
+note: Describes a program for tours that adds violated inequalities at the nodes of a branch and bound tree.
