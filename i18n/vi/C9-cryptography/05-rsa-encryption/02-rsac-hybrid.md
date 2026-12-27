@@ -1,7 +1,7 @@
 ---
 title: "Gói một khóa"
 source: content/C9-cryptography/05-rsa-encryption/02-rsac-hybrid.md
-source_hash: "dbbbd105"
+source_hash: "1e368b2d"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Một **cơ chế đóng gói khóa** với các khóa có độ dài $\ell(\lam
 Cơ chế là đúng nếu $\mathrm{Decaps}(sk, c) = k$ với mọi $(pk, sk)$ do $\mathrm{Gen}$ trả về và mọi đầu ra $(c, k)$ của $\mathrm{Encaps}(pk)$. Trong trò chơi chọn bản mã, người thách đấu $\mathcal{C}$ chọn $(pk, sk) \leftarrow \mathrm{Gen}(1^\lambda)$, $(c^*, k_0) \leftarrow \mathrm{Encaps}(pk)$, một khóa phân phối đều $k_1 \in \{0,1\}^{\ell(\lambda)}$ và một bit $\beta$. Sau đó $\mathcal{A}$ nhận $pk$, $c^*$ và $k_\beta$. Kẻ tấn công có thể gửi mọi $c \ne c^*$ và nhận $\mathrm{Decaps}(sk, c)$. Cuối cùng, kẻ tấn công trả về một bit $\beta'$. Cơ chế có độ an toàn CCA nếu với mọi kẻ tấn công hiệu quả $\mathcal{A}$, lợi thế $\mathrm{Adv}_{KEM}(\mathcal{A}) = |\Pr[\beta' = \beta] - 1/2|$ là không đáng kể. Khi không có truy vấn, trò chơi này định nghĩa độ an toàn CPA.
 :::
 
-Vậy khóa phải trông như phân phối đều, ngay cả khi đặt cạnh bản đóng gói của khóa và các câu trả lời cho mọi bản đóng gói khác. Từ một hệ mã hóa khóa công khai cho các thông điệp $\ell$ bit, ta có ngay một cơ chế: chọn $k$ rồi mã hóa $k$.
+Vậy khóa phải trông như phân phối đều, ngay cả khi đặt cạnh bản đóng gói của khóa và các câu trả lời cho mọi bản đóng gói khác. Từ một hệ mã hóa khóa công khai cho các thông điệp $\ell$ bit, ta có ngay một cơ chế: chọn $k$ rồi mã hóa $k$. @sec:rsac-padding dựng một cơ chế trực tiếp từ RSA, với $c = x^e \bmod N$ cho một $x$ ngẫu nhiên và một khóa được dẫn xuất từ $x$.
 
 ## Hệ mã hóa lai
 

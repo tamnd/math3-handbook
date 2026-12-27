@@ -1,7 +1,7 @@
 ---
 title: "Hai khóa"
 source: content/C9-cryptography/05-rsa-encryption/01-rsac-opening.md
-source_hash: "09091e3d"
+source_hash: "70bc4230"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $$ c = 2024^3 \bmod 1032247 = 461920 , $$ {#eq:rsac-running-ciphertext}
 và ta có $461920^{171703} \bmod 1032247 = 2024$. Theo môđun $\varphi(N) = 1030216$, nghịch đảo của 3 là $686811$, và số mũ này giải mã theo cùng một cách.
 :::
 
-Hệ mã hóa trong ví dụ không có lựa chọn ngẫu nhiên nào. @sec:rsac-textbook chỉ ra rằng đây là một lỗi chết người, và tên gọi RSA dạng sách giáo khoa (textbook RSA) dùng để chỉ dạng này. Cuốn sách này chưa bàn đến phần đệm của RSA. Trước hết ta cần một định nghĩa nhận ra được lỗi đó.
+Hệ mã hóa trong ví dụ không có lựa chọn ngẫu nhiên nào. @sec:rsac-textbook chỉ ra rằng đây là một lỗi chết người, và tên gọi RSA dạng sách giáo khoa (textbook RSA) dùng để chỉ dạng này. @sec:rsac-padding bổ sung lựa chọn ngẫu nhiên. Trước hết ta cần một định nghĩa nhận ra được lỗi đó.
 
 ## Hai trò chơi
 

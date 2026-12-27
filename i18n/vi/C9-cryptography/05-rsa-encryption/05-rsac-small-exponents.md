@@ -1,7 +1,7 @@
 ---
 title: "Số mũ bí mật nhỏ"
 source: content/C9-cryptography/05-rsa-encryption/05-rsac-small-exponents.md
-source_hash: "ec4574a0"
+source_hash: "8039ef54"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ Cho $N$ là một số nguyên và cho $f \in \mathbb{Z}[x]$ là một đa thứ
 
 Thuật toán không cần nhân tử nào của $N$. Chứng minh của mệnh đề dựng một dàn từ các đa thức $N^{m - v} x^u f(x)^v$ và tìm một vectơ ngắn, vectơ này cho một đa thức có nghiệm $x_0$ trên các số nguyên. Coppersmith đưa ra chứng minh trong bài báo của ông [@coppersmith1997], và Mục 4.1 của bài tổng quan của Boneh phác họa chứng minh ở một dạng đơn giản hơn do Howgrave-Graham đưa ra [@boneh1999]. Ở đây ta chỉ dùng mệnh đề. Với $\epsilon = 0$, số chiều là $O(\log N)$, nên thời gian là đa thức theo $\log N$ và $\delta$.
 
-Ứng dụng cho RSA với $e = 3$ là trực tiếp. Giả sử kẻ tấn công biết toàn bộ một thông điệp trừ một phần $x_0$: ta có $m = m_0 + x_0$ với $m_0$ đã biết và $|x_0| < N^{1/3}$. Khi đó $f(x) = (m_0 + x)^3 - c$, với các hệ số rút gọn theo môđun $N$, là một đa thức monic bậc 3, và $f(x_0) \equiv 0 \pmod N$. Mệnh đề tìm ra $x_0$. Vậy với $e = 3$, một thông điệp có dạng cố định đã biết không được bảo vệ nếu các bit chưa biết của thông điệp tạo thành một khối ngắn hơn một phần ba độ dài của thông điệp (@exr:rsac-partial-message). Tấn công của Håstad trên các thông điệp có liên hệ với nhau, đã nhắc đến trong @sec:rsac-textbook, là một ứng dụng khác. Cả hai cuộc tấn công đều cần một thông điệp có cấu trúc mà kẻ tấn công biết.
+Ứng dụng cho RSA với $e = 3$ là trực tiếp. Giả sử kẻ tấn công biết toàn bộ một thông điệp trừ một phần $x_0$: ta có $m = m_0 + x_0$ với $m_0$ đã biết và $|x_0| < N^{1/3}$. Khi đó $f(x) = (m_0 + x)^3 - c$, với các hệ số rút gọn theo môđun $N$, là một đa thức monic bậc 3, và $f(x_0) \equiv 0 \pmod N$. Mệnh đề tìm ra $x_0$. Vậy với $e = 3$, một thông điệp có dạng cố định đã biết không được bảo vệ nếu các bit chưa biết của thông điệp tạo thành một khối ngắn hơn một phần ba độ dài của thông điệp (@exr:rsac-partial-message). Tấn công của Håstad trên các thông điệp có liên hệ với nhau, đã nhắc đến trong @sec:rsac-textbook, là một ứng dụng khác. Cả hai cuộc tấn công đều cần một thông điệp có cấu trúc mà kẻ tấn công biết. Một phần đệm ngẫu nhiên, như trong @sec:rsac-padding, xóa bỏ cấu trúc đó.
 
 ::: pitfall pit:rsac-small-d (Cận không phải là một ranh giới an toàn)
 Ta dễ đọc @thm:rsac-wiener thành “một số $d$ lớn hơn $N^{1/4}/3$ là an toàn”. Trường hợp $d = 13$ ở trên cho thấy cuộc tấn công có thể thành công ở trên cận, và các phương pháp dàn còn đi xa hơn, tới $N^{0.292}$ [@boneh1999]. Hãy lấy $d$ là nghịch đảo của một số $e$ cố định, để $d$ có kích thước đầy đủ, và dùng dạng phần dư Trung Hoa của @ex:rsac-crt-form để tăng tốc độ.
