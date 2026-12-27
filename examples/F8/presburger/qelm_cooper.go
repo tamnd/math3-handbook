@@ -91,7 +91,7 @@ func Cooper(x string, f Formula) Formula {
 
 // project removes "there is an x" from f. It treats the parts of a
 // disjunction one by one, and it takes the parts without x out of a
-// conjunction.
+// conjunction. If the rest says x = t, it puts t in the place of x.
 func project(x string, f Formula) Formula {
 	switch f.Op {
 	case Or:
@@ -109,9 +109,39 @@ func project(x string, f Formula) Formula {
 				without = append(without, g)
 			}
 		}
-		return All(append(without, Cooper(x, All(with...)))...)
+		g := All(with...)
+		n := Normal(x, g)
+		if t, ok := value(x, n); ok {
+			g = n.Sub(x, t)
+		} else {
+			g = Cooper(x, g)
+		}
+		return All(append(without, g)...)
 	}
 	return Cooper(x, f)
+}
+
+// value looks in a normal conjunction f for two parts t < x+1 and x < t+1.
+func value(x string, f Formula) (t Term, ok bool) {
+	if f.Op != And {
+		return t, false
+	}
+	upper := map[string]bool{}
+	for _, g := range f.Args {
+		if g.Op == Pos && g.T.C[x] == -1 {
+			upper[g.T.Plus(Var(x)).String()] = true
+		}
+	}
+	for _, g := range f.Args {
+		if g.Op == Pos && g.T.C[x] == 1 {
+			// 0 < x+s says b < x with b = -s, and x < b+2 leaves x = b+1.
+			b := Var(x).Minus(g.T)
+			if upper[b.Plus(Num(2)).String()] {
+				return b.Plus(Num(1)), true
+			}
+		}
+	}
+	return t, false
 }
 
 // Eliminate returns a formula without quantifiers that is equivalent to f.
@@ -151,8 +181,8 @@ func Combination(c Term, a ...int64) Formula {
 		parts = append(parts, AtMost(Num(0), Var(v)))
 	}
 	f := All(append(parts, Equal(sum, c))...)
-	for i := range vars { // the last variable is the innermost one
-		f = Exists(vars[len(vars)-1-i], f)
+	for _, v := range vars {
+		f = Exists(v, f)
 	}
 	return f
 }
