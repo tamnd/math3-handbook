@@ -13,10 +13,10 @@ This file sets the order in which the 302 volumes are written. The phases 0 to 3
 | 4. Year two | v1.x, then v2.0.0 | the 17 year 2 volumes and D11 | 18 | 7,221 |
 | 5. Year three | v2.x, then v3.0.0 | the 17 year 3 volumes | 17 | 7,280 |
 | 6. Year four | v3.x, then v4.0.0 | the 12 year 4 volumes | 12 | 5,140 |
-| 7. Graduate | v4.x, then v5.0.0 | the 86 graduate volumes | 86 | 37,872 |
+| 7. Graduate | v4.x, then v5.0.0 | the 86 graduate volumes | 86 | 37,879 |
 | 8. Research | v5.x, then v6.0.0 | the 137 research volumes, with shelf X | 137 | 55,600 |
 | S. School track | beside phases 4 to 8 | G24, then high, middle and elementary | 25 | 6,796 |
-| Total | | | 302 | 123,232 |
+| Total | | | 302 | 123,239 |
 
 The major release `vN.0.0` marks a stage of the university track that is complete and read by a second reader: v1.0.0 the first year, v2.0.0 the second year, v3.0.0 the third, v4.0.0 the fourth, v5.0.0 graduate and v6.0.0 research. The minor numbers assume one release for each volume; a split or a merge changes them. A school volume takes the next minor number of the series in which it is released, and the release notes mark the end of each school level ("high school complete").
 

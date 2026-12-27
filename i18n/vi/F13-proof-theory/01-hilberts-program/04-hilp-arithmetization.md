@@ -1,7 +1,7 @@
 ---
 title: "PRA nói về các chứng minh"
 source: content/F13-proof-theory/01-hilberts-program/04-hilp-arithmetization.md
-source_hash: "7001f790"
+source_hash: "58a1530e"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ Còn phải chứng minh trong $\mathsf{PRA}$ rằng $p_h(\vec{x}, y)$ là một
 
 Ta muốn dùng định lý này cho những lý thuyết khác, chẳng hạn $\mathsf{PA}$. Ngôn ngữ của $\mathsf{PA}$ không có ký hiệu cho hàm lũy thừa. Nhưng ngôn ngữ ấy có các công thức định nghĩa đồ thị của mọi hàm tính được (@prop:ginc-graph), nên ta có thể dịch.
 
-::: definition def:hilp-contains-pra (Lý thuyết chứa PRA)
+::: definition def:hilp-contains-pra (Lý thuyết chứa PRA) {lean="none: Mathlib không có lý thuyết PRA"}
 Cho $T$ là một lý thuyết có ngôn ngữ chứa $0$ và $S$. Ta nói $T$ *chứa* $\mathsf{PRA}$ nếu có một phép dịch ứng mỗi công thức $A$ của $\mathsf{PRA}$ với một công thức $A^{\circ}$ của $T$ có cùng các biến tự do, sao cho:
 
 1. công thức $\bot^{\circ}$ là $\bot$, công thức $(A \rightarrow B)^{\circ}$ là $A^{\circ} \rightarrow B^{\circ}$, và $A(\bar{n})^{\circ}$ là $A^{\circ}(\bar{n})$ với mỗi số $n$; mã của $A^{\circ}$ là một hàm đệ quy nguyên thủy của mã của $A$, và $\mathsf{PRA}$ chứng minh các điều này;

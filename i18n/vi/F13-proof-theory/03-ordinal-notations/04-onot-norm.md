@@ -1,7 +1,7 @@
 ---
 title: "Có bao nhiêu mã ngắn?"
 source: content/F13-proof-theory/03-ordinal-notations/04-onot-norm.md
-source_hash: "d8fc386b"
+source_hash: "4a3bfa85"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Có vô hạn mã nhỏ hơn $\omega$, và có vô hạn mã nằm giữa $\omeg
 
 ## Chuẩn
 
-::: definition def:onot-norm (Chuẩn của một mã)
+::: definition def:onot-norm (Chuẩn của một mã) {lean="none: dự kiến làm trong math3-lean với một kiểu riêng cho các mã"}
 Viết $\alpha$ không dùng các dạng viết gọn. Khi đó **chuẩn của một ký hiệu số thứ tự** $\alpha$ là số $N(\alpha)$ các ký hiệu $\omega$ trong $\alpha$:
 $$ N(0) = 0, \qquad N(\omega^{\alpha_1} + \dots + \omega^{\alpha_k}) = k + N(\alpha_1) + \dots + N(\alpha_k) . $$ {#eq:onot-norm}
 :::
