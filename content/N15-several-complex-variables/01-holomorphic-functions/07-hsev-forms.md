@@ -65,6 +65,6 @@ If $u$ is one solution, then the others are $u + h$ with $h \in \mathcal{O}(\Ome
 
 ::: check chk:hsev-forms
 1. What are $\partial$ and $\bar\partial$ of $\lvert z \rvert^2 w$ on $\mathbb{C}^2$, where $\lvert z \rvert^2 = z \bar z$?
-2. How many basis forms of type $(1, 1)$ are there on $\mathbb{C}^3$, and how many 2-forms?
+2. How many basis forms of type $(1, 1)$ are there on $\mathbb{C}^3$, and how many basis 2-forms?
 3. For $f = w \, d\bar z$ on $\mathbb{C}^2$, is there a solution of $\bar\partial u = f$? Give one, or show that there is none.
 :::

@@ -36,7 +36,7 @@ Let $\varphi$ isolate $p$. Some model $\mathfrak{M}$ of $T$ has a solution $b$ o
 Conversely, let $\{p\} = [\varphi]$. Then $[\varphi]$ is not empty, so $T \cup \{\exists x \, \varphi\}$ has a model. Let $\psi \in p$, and suppose that $T \not\models \forall x \, (\varphi \to \psi)$. Then some model of $T$ has a solution $c$ of $\varphi \wedge \neg \psi$. Its type lies in $[\varphi]$ and does not contain $\psi$, so it differs from $p$. This contradicts $[\varphi] = \{p\}$.
 :::
 
-So a complete type is isolated in the sense of @def:omty-isolated exactly when it is an isolated point of the space $S_n(T)$. If $T$ is complete, an isolating formula $\varphi$ of $p$ belongs to $p$, since $[\varphi] = \{p\}$.
+So a complete type is isolated in the sense of @def:omty-isolated exactly when it is an isolated point of the space $S_n(T)$. A formula $\varphi$ that isolates a complete type $p$ belongs to $p$, since $[\varphi] = \{p\}$.
 
 ## Isolated types are realized
 

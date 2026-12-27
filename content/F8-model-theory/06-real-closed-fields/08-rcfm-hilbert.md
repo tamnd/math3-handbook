@@ -59,6 +59,6 @@ The planned volume C32 finds sums of squares of polynomials by semidefinite prog
 ::: check chk:rcfm-hilbert
 
 1. Write $x^2 - 2xy + 2y^2$ and $x^4 + 1$ as sums of squares of polynomials over $\mathbb{R}$.
-2. Show that $M(1, 1) = 0$, and that $(1, 1)$ is a smallest point of $M$.
+2. Show that $M(1, 1) = 0$, and that $(1, 1)$ is a point where $M$ has its smallest value.
 3. Where does the proof of @thm:rcfm-hilbert use that $R$ is real closed, and not only an ordered field?
 :::

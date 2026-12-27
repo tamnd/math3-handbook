@@ -67,7 +67,7 @@ title: Solutions
 ## Exercises
 
 ::: solution exr:cgla-bounded-shift
-Let $\lvert a_n \rvert \le C$. The ratio is $e^{a_n x - a_n^2/2} \le e^{C \lvert x \rvert}$, and $G = e^{C \lvert X \rvert}$ has a finite mean for $X \sim N(0, 1)$. So $Q_n(A_n) \le M P_n(A_n) + E[G \, \mathbf{1} \{G > M\}]$ for every $M$. If $P_n(A_n) \to 0$, let first $n \to \infty$ and then $M \to \infty$. This gives $Q_n(A_n) \to 0$.
+Let $\lvert a_n \rvert \le C$. The ratio is $e^{a_n x - a_n^2/2} \le e^{C \lvert x \rvert}$, and $G = e^{C \lvert X \rvert}$ has a finite mean for $X \sim N(0, 1)$. So $Q_n(A_n) \le M P_n(A_n) + E[G \, \mathbf{1} \{G > M\}]$ for every $M > 0$. If $P_n(A_n) \to 0$, let first $n \to \infty$ and then $M \to \infty$. This gives $Q_n(A_n) \to 0$.
 
 Let $a_n$ be unbounded. Then $\lvert a_n \rvert \to \infty$ along a subsequence. For these $n$ let $A_n = \{ \lvert x \rvert > \frac12 \lvert a_n \rvert \}$, and let $A_n = \emptyset$ for the others. Then $P_n(A_n) \to 0$. But $Q_n(A_n) \ge \Phi(\frac12 \lvert a_n \rvert) \to 1$ along the subsequence.
 :::
@@ -109,7 +109,7 @@ Let $L_n = dQ_n/dP_n$. By @eq:cgla-tight and @thm:wconv-prokhorov each subsequen
 $$ R(B) = E [ \mathbf{1}_B(X) V ] = P(X \in B) \, E V = P(X \in B) . $$
 The limit is the same for all subsequences, so $X_n \Rightarrow X$ under $Q_n$.
 
-In @ex:cgla-normal-shift the ratio is a function of $\bar X$, and for normal data the sample variance $S^2$ is independent of $\bar X$. So $\sqrt n \, (S^2 - 1)$ has the same limit law under both sequences. In fact its law is the same for every $n$. A test that uses only $S^2$ has the slope $0$ for the mean.
+In @ex:cgla-normal-shift the ratio is a function of $\bar X$, and for normal data the sample variance $S^2$ is independent of $\bar X$. So $\sqrt n \, (S^2 - 1)$ has the same limit law under both sequences. In fact for every $n$ its law is the same under both sequences. A test that uses only $S^2$ has the slope $0$ for the mean.
 :::
 
 ::: solution exr:cgla-location

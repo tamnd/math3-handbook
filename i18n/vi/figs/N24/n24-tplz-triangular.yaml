@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-tplz-triangular.py in Vietnamese.
+alt:
+  n24-tplz-triangular: "Ba ma trận đặt cạnh nhau, mỗi ma trận không có viền ở bên phải và ở phía dưới. Ma trận bên trái được tô màu ở phía dưới đường chéo, ma trận ở giữa được tô màu ở mọi nơi, và ma trận bên phải được tô màu ở phía trên đường chéo. Các nửa còn lại mang số 0. Trong mỗi ma trận, một hình vuông nét đậm ở góc trên bên trái có cỡ n. Trong ma trận bên trái, n hàng đầu chỉ được tô màu ở bên trong hình vuông này, và trong ma trận bên phải, n cột đầu chỉ được tô màu ở bên trong hình vuông này."

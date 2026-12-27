@@ -39,9 +39,9 @@ for _s in (0.3, 2.0, 4.4):
     assert abs(-cauchy(1.01 * cmath.exp(1j * _s)) - minus(_s)) < 0.03
     assert abs(plus(_s).real - minus(_s).real - 0.8) < 1e-12 and abs(plus(_s).imag + minus(_s).imag) < 1e-12
 
-ALT = ("Two panels over the angle s from 0 to 2 pi. Left, a wavy curve phi and two lower curves of half its height, which "
-       "differ from each other by a constant. At each angle the two values add up to phi. Right, two wavy curves that are "
-       "mirror images of each other in the horizontal axis.")
+ALT = ("Two panels over the angle s from 0 to 2 pi. Left, a wavy curve phi and two other curves whose waves have half the "
+       "height, which differ from each other by a constant. At each angle the two values add up to phi. Right, two wavy "
+       "curves that are mirror images of each other in the horizontal axis.")
 
 
 @figure("n24-plem-split", size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", alt=ALT)

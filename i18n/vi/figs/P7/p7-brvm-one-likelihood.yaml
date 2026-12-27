@@ -1,0 +1,5 @@
+# Labels and alt text of figs/P7/p7-brvm-one-likelihood.py in Vietnamese.
+'(a)~the logarithm of the likelihood': '(a)~lôgarit của hàm hợp lý'
+'(b)~the likelihood and the prior density': '(b)~hàm hợp lý và mật độ tiên nghiệm'
+alt:
+  p7-brvm-one-likelihood: "(a) Một đường cong nét liền và một parabol nét đứt có cùng đỉnh 0 tại 0.3. Chúng trùng nhau ở gần đỉnh. Ở bên trái đường nét liền giảm nhanh hơn, ở bên phải nó nằm hơi cao hơn parabol. (b) Một đường cong hình chuông nét liền có đỉnh tại 0.3 và một đường nét chấm có đỉnh tại 0.83, cả hai cao 1."

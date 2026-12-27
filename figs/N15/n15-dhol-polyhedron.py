@@ -38,9 +38,10 @@ assert np.allclose(np.abs(z * z - 1), 0.9, atol=1e-6) and np.abs(z).max() < RAD 
 y = np.linspace(-1.4, 1.4, 99)
 assert np.all(np.abs((1j * y) ** 2 - 1) >= 0.9) and abs(0 - 1) < 1.2
 
-ALT = ("Two pictures in the plane with the points -1 and 1. Left: a filled region with a narrow waist at 0. It is "
-       "bounded by an oval curve, and on the far left and the far right by arcs of the circle with the radius 1.4. "
-       "Right: two filled ovals, one around -1 and one around 1, inside the dashed circle.")
+ALT = ("Two pictures in the plane with the points -1, 0 and 1. Left: a filled region with a narrow waist at 0. It is "
+       "bounded above and below by a curve with two bulges, and on the far left and the far right by arcs of the "
+       "circle with the radius 1.4. Right: two filled ovals, one around -1 and one around 1, inside the dashed "
+       "circle, with 0 as a hollow dot between them.")
 
 
 @figure("n15-dhol-polyhedron", size=(WIDE, 1.9), panels=2, alt=ALT)

@@ -1,0 +1,5 @@
+# Labels and alt text of figs/P7/p7-brvm-wrong-model.py in Vietnamese.
+'(a)~the intervals of the model': '(a)~các khoảng của mô hình'
+'(b)~with the true standard error': '(b)~với sai số chuẩn đúng'
+alt:
+  p7-brvm-wrong-model: "Mỗi khung có hai mươi khoảng nằm ngang, khoảng này trên khoảng kia, với một chấm ở tâm và một đường thẳng đứng tại 0. (a) Các khoảng ngắn, và bảy khoảng trong số đó có nét đứt và không chạm đường thẳng. (b) Các khoảng có cùng tâm và dài gấp đôi, và một khoảng có nét đứt."

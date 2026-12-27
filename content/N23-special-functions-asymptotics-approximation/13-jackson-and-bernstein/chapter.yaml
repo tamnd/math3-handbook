@@ -1,0 +1,5 @@
+title: The theorems of Jackson and Bernstein
+budget: 38
+concepts: [second-modulus-of-continuity, zygmund-class, favard-constant-theorem, jackson-theorem, riesz-interpolation-formula, bernstein-derivative-inequality, markov-brothers-inequality, inverse-approximation-theorem, saturation-class, lethargy-theorem, bernstein-constant]
+figures: [n23-jkbn-bernstein, n23-jkbn-moduli, n23-jkbn-favard, n23-jkbn-kernel, n23-jkbn-riesz, n23-jkbn-markov, n23-jkbn-rates, n23-jkbn-ellipse, n23-jkbn-absolute]
+sources: [devorelorentz1993, cheney1966, trefethen2019, bernstein1912, bernstein1914b, jackson1912, rieszm1914, markoff1916, zygmund1945, vargacarpenter1985, mathlib2026]

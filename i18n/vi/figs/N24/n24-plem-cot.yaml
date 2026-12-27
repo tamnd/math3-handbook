@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-plem-cot.py in Vietnamese.
+alt:
+  n24-plem-cot: "Hai hình theo u từ -pi đến pi. Bên trái: đồ thị của một nửa cotang của u/2. Đồ thị giảm từ 0 xuống âm vô cực tại u = 0, rồi giảm từ dương vô cực về 0. Bên phải: hai đường cong trơn có các giá trị nằm giữa -1/2 và 1/2, không có điểm kỳ dị nào."

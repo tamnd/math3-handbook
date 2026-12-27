@@ -23,8 +23,8 @@ _mid = _d[4:-4, 4:-4]
 assert 0 < (np.abs(_mid) > 1e-12).sum() <= 6 and np.linalg.matrix_rank(_mid) <= 3
 
 ALT = ("Two boxes with the space L two of Gamma. An upper arrow with the letter A goes from the left box to the right one, and "
-       "a lower arrow with the letter B goes back. Below the left box a small box holds the result B A = I + K 1, with the word "
-       "compact next to K 1.")
+       "a lower arrow with the letter B goes back. Below the left box stands the result B A = I + K 1, with the word "
+       "compact below K 1.")
 
 
 @figure("n24-siec-regularizer", size=(FULL * 0.72, 1.7), alt=ALT)

@@ -1,0 +1,5 @@
+# Labels and alt text of figs/P7/p7-brvm-laplace.py in Vietnamese.
+'(a)~3 heads in 10 tosses': '(a)~3 mặt ngửa trong 10 lần tung'
+'(b)~36 heads in 100 tosses': '(b)~36 mặt ngửa trong 100 lần tung'
+alt:
+  p7-brvm-laplace: "(a) Với 3 trên 10, một đường cong lệch nét liền có đỉnh 1 tại 0.3 và một đường cong đối xứng nét đứt có cùng đỉnh. Ở bên trái đường nét đứt cao hơn và kéo dài qua 0, ở bên phải nó thấp hơn. (b) Với 36 trên 100, hai đường cong hẹp và gần như trùng nhau."

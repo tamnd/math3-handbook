@@ -1,0 +1,12 @@
+key: arora1998
+type: article
+authors: [Sanjeev Arora]
+title: "Polynomial time approximation schemes for Euclidean traveling salesman and other geometric problems"
+journal: "Journal of the ACM"
+volume: 45
+number: 5
+year: 1998
+pages: 753-782
+doi: 10.1145/290179.290180
+open: false
+note: "For points in the plane and each ε > 0, a tour with the ratio 1 + ε in polynomial time."

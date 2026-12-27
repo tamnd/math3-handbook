@@ -1,0 +1,11 @@
+key: viterbo1992
+type: article
+authors: [Claude Viterbo]
+title: Symplectic topology as the geometry of generating functions
+journal: Mathematische Annalen
+volume: 292
+year: 1992
+pages: 685-710
+doi: 10.1007/bf01444643
+open: false
+note: Defines numbers for Lagrangian submanifolds and symplectic maps from generating functions, with a proof of the camel theorem.

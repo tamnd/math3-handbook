@@ -1,0 +1,5 @@
+# The labels of figs/C7/c7-lpro-halves.py in Vietnamese.
+'(a)~value 7/2': '(a)~giá trị 7/2'
+'(b)~the part with halves': '(b)~phần có các giá trị một nửa'
+alt:
+  c7-lpro-halves: '(a) Một chu trình có các đỉnh a, b, c, d, e, mỗi đỉnh được vẽ bằng một hình tròn có nửa bên trái được tô. Một đỉnh s được tô kín và được nối với a, b, p và q, còn p và q là các hình tròn trống. (b) Riêng chu trình a, b, c, d, e. Các đỉnh a, c và d được tô, còn b và e để trống.'

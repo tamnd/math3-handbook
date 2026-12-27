@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-bsfn-zeros.py in Vietnamese.
+alt:
+  n23-bsfn-zeros: "Bốn đường cong ở trên trục nu từ -1 đến 5. Mỗi đường đi lên về bên phải. Đường thấp nhất bắt đầu ở 0 với nu = -1, lúc đầu rất dốc, và kết thúc ở 8.8. Ba đường còn lại bắt đầu ở 3.8, 7.0 và 10.2 và kết thúc ở 12.3, 15.7 và 19.0. Có các dấu chấm trên các đường cong tại nu = -1/2 và 1/2."

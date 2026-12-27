@@ -1,0 +1,9 @@
+title: "Định lý chuẩn bị Weierstrass và các vành địa phương"
+budget: 36
+concepts: [ring-of-holomorphic-germs, regular-germ-order, weierstrass-polynomial, weierstrass-preparation-theorem, weierstrass-division-analytic, puiseux-series]
+figures: [n15-wprp-zeros, n15-wprp-regular, n15-wprp-polydisc, n15-wprp-split, n15-wprp-induction, n15-wprp-discriminant, n15-wprp-loop, n15-wprp-newton]
+sources: [hormander1990, grauertremmert1984, gunningrossi2009, weierstrass1895, ruckert1933, puiseux1850, nicolaescu2013, noguchi2018, mathlib2026]
+source: content/N15-several-complex-variables/07-weierstrass-preparation/chapter.yaml
+source_hash: "2f3c66d8"
+translator: agent
+reviewed_by: ""

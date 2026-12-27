@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.33pt" height="189.15pt" viewBox="0 0 375.33 189.15">
-<!-- figure p7-mltp-chosen-intervals from figs/P7/p7-mltp-chosen-intervals.py, function intervals; no label -->
-<metadata id="m3-figure">{"name": "p7-mltp-chosen-intervals", "source": "figs/P7/p7-mltp-chosen-intervals.py", "function": "intervals", "labels": [], "sha256": "249d1950948fc7ca59062631f6e83a499f7e76382d0e1c962fb98012653388ae", "alt": "(a) Hai mươi khoảng thẳng đứng, mỗi khoảng có một chấm ở giá trị thật. Bảy khoảng được vẽ đậm và không cắt đường ở 0. Hai khoảng đậm ở vị trí 4 và 9 không chứa chấm của mình. (b) Cũng bảy khoảng đó, bây giờ dài hơn. Mỗi khoảng chứa chấm của mình. Hai khoảng ở vị trí 4 và 16 bây giờ cắt đường ở 0."}</metadata>
+<!-- figure p7-mltp-chosen-intervals from figs/P7/p7-mltp-chosen-intervals.py, function intervals; fig:mltp-chosen-intervals -->
+<metadata id="m3-figure">{"name": "p7-mltp-chosen-intervals", "source": "figs/P7/p7-mltp-chosen-intervals.py", "function": "intervals", "labels": ["fig:mltp-chosen-intervals"], "sha256": "249d1950948fc7ca59062631f6e83a499f7e76382d0e1c962fb98012653388ae", "alt": "(a) Hai mươi khoảng thẳng đứng, mỗi khoảng có một chấm ở giá trị thật. Bảy khoảng được vẽ đậm và không cắt đường ở 0. Hai khoảng đậm ở vị trí 4 và 9 không chứa chấm của mình. (b) Cũng bảy khoảng đó, bây giờ dài hơn. Mỗi khoảng chứa chấm của mình. Hai khoảng ở vị trí 4 và 16 bây giờ cắt đường ở 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

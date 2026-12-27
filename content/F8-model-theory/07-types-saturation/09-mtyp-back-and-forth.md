@@ -2,7 +2,7 @@
 title: Back and forth between saturated models
 ---
 
-Section 7.4 reduced elimination of quantifiers to types. In $\aleph_0$-saturated models a type is realized as soon as it is consistent, and this turns the reduction into a method: extend a map between finite tuples by one element at a time. We apply it to the discrete orders, and find all their models.
+Section 7.4 reduced elimination of quantifiers to types. In $\aleph_0$-saturated models a type over a finite set is realized as soon as it is consistent. This turns the reduction into a method: extend a map between finite tuples by one element at a time. We apply it to the discrete orders, and find all their models.
 
 ## The method
 
@@ -39,7 +39,7 @@ In a model, $S$ is increasing: if $x < y$, then $S(x) \leq y < S(y)$, since noth
 
 *$c$ is at finite distance from some $a_i$,* say $c = S^k(a_i)$. Let $d = S^k(b_i)$. A quantifier-free formula $\theta(x, y)$ becomes $\theta(x, S^k(x_i))$, a quantifier-free formula in $x$, so $\operatorname{qftp}(a, c) = \operatorname{qftp}(b, d)$.
 
-*$c$ is at infinite distance from all $a_i$.* The class of $c$ lies above the classes of some $a_i$ and below those of the others. Let $\Sigma(y)$ say $S^k(b_i) < y$ for all $k$ and the $b_i$ with $[a_i] < [c]$, and $y < S^k(b_j)$ for all $k$ and the $b_j$ with $[c] < [a_j]$. A finite part of $\Sigma$ has a solution. Let $b_i$ lie in the largest class below and $b_j$ in the smallest class above. Then $S^m(b_i)$ for large $m$ works, since $b_j$ is above the whole class of $b_i$. If no class lies below, use $S^{-m}(b_j)$, and if $n = 0$, any $d$. So $\Sigma$ is a partial type over a finite set, and some $d \in N$ realizes it (@lem:mtyp-one-variable). Each atomic formula with $y$ compares $S^m(y)$ with some $S^l(x_i)$, and it has the same truth value at $(a, c)$ and at $(b, d)$.
+*$c$ is at infinite distance from all $a_i$.* The class of $c$ lies above the classes of some $a_i$ and below those of the others. Let $\Sigma(y)$ say $S^k(b_i) < y$ for all $k$ and the $b_i$ with $[a_i] < [c]$, and $y < S^k(b_j)$ for all $k$ and the $b_j$ with $[c] < [a_j]$. A finite part of $\Sigma$ has a solution. Let $b_i$ lie in the largest class below and $b_j$ in the smallest class above. Then $S^m(b_i)$ for large $m$ works, since $b_j$ is above the whole class of $b_i$. If no class lies below, use $S^{-m}(b_j)$, and if $n = 0$, any $d$. So $\Sigma$ is a partial type over a finite set, and some $d \in N$ realizes it (@lem:mtyp-one-variable). Each atomic formula with $y$ compares $S^m(y)$ with some $S^l(x_i)$ or some $S^l(y)$, and it has the same truth value at $(a, c)$ and at $(b, d)$.
 
 So $T_{\mathrm{dis}}$ eliminates quantifiers. Since $\mathcal{L}$ has no constants, the proof of @thm:mtyp-back-and-forth shows that $T_{\mathrm{dis}}$ is complete. Chapter 4 proved the elimination by hand in @exr:qelm-integer-order.
 

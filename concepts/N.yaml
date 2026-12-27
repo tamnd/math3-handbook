@@ -15288,6 +15288,148 @@
   home: N24/06-cauchy-plemelj/06-plem-circle
   prerequisites: [singular-cauchy-operator]
   mathlib: none
+# N24 Integral Equations, Chapter 8
+- id: riemann-hilbert-problem
+  term:
+    en: Riemann-Hilbert problem
+    vi: bài toán Riemann-Hilbert
+  forms:
+    en: [Riemann-Hilbert problems]
+    vi: [các bài toán Riemann-Hilbert]
+  home: N24/08-riemann-hilbert/01-rhpr-opening
+  prerequisites: [cauchy-type-integral, sokhotski-plemelj-formulas, holder-continuous]
+  mathlib: none
+- id: index-of-coefficient
+  term:
+    en: index of the coefficient of a Riemann-Hilbert problem
+    vi: chỉ số của hệ số trong bài toán Riemann-Hilbert
+  forms:
+    en: [index of the coefficient]
+    vi: [chỉ số của hệ số]
+  home: N24/08-riemann-hilbert/02-rhpr-index
+  prerequisites: [riemann-hilbert-problem, winding-number]
+  mathlib: none
+- id: canonical-solution-rh
+  term:
+    en: canonical solution of a Riemann-Hilbert problem
+    vi: nghiệm chính tắc của bài toán Riemann-Hilbert
+  forms:
+    en: [canonical solution of the Riemann-Hilbert problem]
+    vi: []
+  home: N24/08-riemann-hilbert/03-rhpr-homogeneous
+  prerequisites: [riemann-hilbert-problem, index-of-coefficient, cauchy-type-integral]
+  mathlib: none
+- id: hilbert-boundary-problem
+  term:
+    en: "Hilbert's boundary value problem"
+    vi: bài toán biên Hilbert
+  forms:
+    en: ["Hilbert's boundary value problems"]
+    vi: []
+  home: N24/08-riemann-hilbert/07-rhpr-hilbert
+  prerequisites: [riemann-hilbert-problem, index-of-coefficient, harmonic-function]
+  mathlib: none
+- id: birkhoff-factorization
+  term:
+    en: Birkhoff factorization
+    vi: phân tích Birkhoff
+  forms:
+    en: [Birkhoff factorizations]
+    vi: []
+  home: N24/08-riemann-hilbert/08-rhpr-matrix
+  prerequisites: [riemann-hilbert-problem, canonical-solution-rh]
+  mathlib: none
+- id: partial-indices
+  term:
+    en: partial indices
+    vi: các chỉ số riêng
+  forms:
+    en: []
+    vi: [chỉ số riêng]
+  home: N24/08-riemann-hilbert/08-rhpr-matrix
+  prerequisites: [birkhoff-factorization, index-of-coefficient]
+  mathlib: none
+# N24 Integral Equations, Chapter 9
+- id: wiener-hopf-operator
+  term:
+    en: Wiener-Hopf operator
+    vi: toán tử Wiener-Hopf
+  forms:
+    en: [Wiener-Hopf operators]
+    vi: [các toán tử Wiener-Hopf]
+  home: N24/09-wiener-hopf/02-whop-symbol
+  prerequisites: [convolution-of-functions, lp-space, bounded-operator]
+  mathlib: none
+- id: wiener-hopf-symbol
+  term:
+    en: symbol of a Wiener-Hopf operator
+    vi: ký hiệu của toán tử Wiener-Hopf
+  forms:
+    en: [symbols of Wiener-Hopf operators]
+    vi: []
+  home: N24/09-wiener-hopf/02-whop-symbol
+  prerequisites: [wiener-hopf-operator, fourier-transform]
+  mathlib: none
+- id: wiener-hopf-factorization
+  term:
+    en: Wiener-Hopf factorization
+    vi: phân tích Wiener-Hopf
+  forms:
+    en: [Wiener-Hopf factorizations]
+    vi: []
+  home: N24/09-wiener-hopf/03-whop-factorization
+  prerequisites: [wiener-hopf-symbol, winding-number, canonical-solution-rh]
+  mathlib: none
+- id: krein-theorem-half-line
+  term:
+    en: "Krein's theorem on the half-line"
+    vi: định lý Krein trên nửa đường thẳng
+  forms:
+    en: []
+    vi: []
+  home: N24/09-wiener-hopf/04-whop-krein
+  prerequisites: [wiener-hopf-factorization, fredholm-index]
+  mathlib: none
+- id: wiener-hopf-technique
+  term:
+    en: Wiener-Hopf technique
+    vi: kỹ thuật Wiener-Hopf
+  forms:
+    en: []
+    vi: []
+  home: N24/09-wiener-hopf/06-whop-technique
+  prerequisites: [wiener-hopf-factorization, fourier-transform]
+  mathlib: none
+- id: milne-problem
+  term:
+    en: Milne problem
+    vi: bài toán Milne
+  forms:
+    en: []
+    vi: []
+  home: N24/09-wiener-hopf/07-whop-milne
+  prerequisites: [wiener-hopf-operator, wiener-hopf-factorization]
+  mathlib: none
+- id: hopf-constant
+  term:
+    en: "Hopf's constant"
+    vi: hằng số Hopf
+  forms:
+    en: []
+    vi: []
+  home: N24/09-wiener-hopf/07-whop-milne
+  prerequisites: [milne-problem]
+  mathlib: none
+- id: finite-section-method
+  term:
+    en: finite section method
+    vi: phương pháp cắt hữu hạn
+  forms:
+    en: []
+    vi: []
+  home: N24/09-wiener-hopf/08-whop-finite-section
+  prerequisites: [krein-theorem-half-line, fredholm-index]
+  mathlib: none
 # N24 Integral Equations, Chapter 10
 - id: toeplitz-determinant
   term:
@@ -15762,7 +15904,348 @@
   home: N23/09-bessel-functions/08-bsfn-addition
   prerequisites: [bessel-function]
   mathlib: none
+# N23 Special Functions, Asymptotics and Approximation, Chapter 10
+- id: laplace-abscissa
+  term:
+    en: abscissa of convergence of a Laplace transform
+    vi: hoành độ hội tụ của biến đổi Laplace
+  forms:
+    en: [abscissa of convergence of the transform, abscissas of convergence of Laplace transforms]
+    vi: []
+  home: N23/10-laplace-transform/01-lopc-opening
+  prerequisites: [laplace-transform]
+  mathlib: none
+- id: lerch-theorem
+  term:
+    en: "Lerch's theorem"
+    vi: định lý Lerch
+  forms:
+    en: [theorem of Lerch]
+    vi: []
+  home: N23/10-laplace-transform/02-lopc-uniqueness
+  prerequisites: [laplace-transform]
+  mathlib: none
+- id: bromwich-integral
+  term:
+    en: Bromwich integral
+    vi: tích phân Bromwich
+  forms:
+    en: [Bromwich integrals, integral of Bromwich]
+    vi: []
+  home: N23/10-laplace-transform/04-lopc-inversion
+  prerequisites: [laplace-transform, bounded-variation]
+  mathlib: none
+- id: post-widder-formula
+  term:
+    en: Post-Widder formula
+    vi: công thức Post-Widder
+  forms:
+    en: [formula of Post and Widder]
+    vi: []
+  home: N23/10-laplace-transform/05-lopc-post-widder
+  prerequisites: [laplace-transform]
+  mathlib: none
+- id: completely-monotone-function
+  term:
+    en: completely monotone function
+    vi: hàm đơn điệu hoàn toàn
+  forms:
+    en: [completely monotone functions, completely monotone]
+    vi: []
+  home: N23/10-laplace-transform/06-lopc-monotone
+  prerequisites: [laplace-transform]
+  mathlib: none
+- id: operational-calculus
+  term:
+    en: operational calculus
+    vi: phép tính toán tử
+  forms:
+    en: []
+    vi: []
+  home: N23/10-laplace-transform/07-lopc-operational
+  prerequisites: [laplace-transform]
+  mathlib: none
+- id: fractional-integral
+  term:
+    en: fractional integral
+    vi: tích phân phân thứ
+  forms:
+    en: [fractional integrals]
+    vi: []
+  home: N23/10-laplace-transform/07-lopc-operational
+  prerequisites: [beta-function, laplace-transform]
+  mathlib: none
+- id: abel-integral-equation
+  term:
+    en: "Abel's integral equation"
+    vi: phương trình tích phân Abel
+  forms:
+    en: ["Abel's equation"]
+    vi: []
+  home: N23/10-laplace-transform/07-lopc-operational
+  prerequisites: [fractional-integral]
+  mathlib: none
+- id: titchmarsh-convolution-theorem
+  term:
+    en: Titchmarsh convolution theorem
+    vi: định lý tích chập Titchmarsh
+  forms:
+    en: [theorem of Titchmarsh on convolutions]
+    vi: []
+  home: N23/10-laplace-transform/07-lopc-operational
+  prerequisites: [laplace-transform]
+  mathlib: none
+- id: talbot-method
+  term:
+    en: "Talbot's method"
+    vi: phương pháp Talbot
+  forms:
+    en: [method of Talbot]
+    vi: []
+  home: N23/10-laplace-transform/09-lopc-talbot
+  prerequisites: [bromwich-integral]
+  mathlib: none
+- id: mellin-transform
+  term:
+    en: Mellin transform
+    vi: biến đổi Mellin
+  forms:
+    en: [Mellin transforms, transform of Mellin]
+    vi: [các biến đổi Mellin]
+  home: N23/11-mellin-and-hankel/02-melh-transform
+  prerequisites: [fourier-transform]
+  mathlib: mellin
+- id: fundamental-strip
+  term:
+    en: fundamental strip
+    vi: dải cơ bản
+  forms:
+    en: [fundamental strips]
+    vi: [các dải cơ bản]
+  home: N23/11-mellin-and-hankel/02-melh-transform
+  prerequisites: [mellin-transform]
+  mathlib: none
+- id: mellin-inversion-theorem
+  term:
+    en: Mellin inversion theorem
+    vi: định lý nghịch đảo Mellin
+  forms:
+    en: [inversion theorem of Mellin, inversion theorem for the Mellin transform]
+    vi: []
+  home: N23/11-mellin-and-hankel/03-melh-inversion
+  prerequisites: [mellin-transform]
+  mathlib: mellinInv_mellin_eq
+- id: harmonic-sum-mellin
+  term:
+    en: harmonic sum
+    vi: tổng điều hòa
+  forms:
+    en: [harmonic sums]
+    vi: [các tổng điều hòa]
+  home: N23/11-mellin-and-hankel/05-melh-sums
+  prerequisites: [mellin-transform]
+  mathlib: none
+- id: ramanujan-master-theorem
+  term:
+    en: "Ramanujan's master theorem"
+    vi: định lý bậc thầy Ramanujan
+  forms:
+    en: [master theorem of Ramanujan]
+    vi: []
+  home: N23/11-mellin-and-hankel/06-melh-ramanujan
+  prerequisites: [mellin-transform, residue-theorem]
+  mathlib: none
+- id: hankel-transform
+  term:
+    en: Hankel transform
+    vi: biến đổi Hankel
+  forms:
+    en: [Hankel transforms, transform of Hankel]
+    vi: [các biến đổi Hankel]
+  home: N23/11-mellin-and-hankel/07-melh-hankel
+  prerequisites: [bessel-function, plancherel-theorem]
+  mathlib: none
 # N24 Integral Equations, Chapter 5
+- id: haar-space
+  term:
+    en: Haar space
+    vi: không gian Haar
+  forms:
+    en: [Haar spaces]
+    vi: [các không gian Haar]
+  home: N23/12-best-uniform-approximation/02-chba-haar
+  prerequisites: [best-uniform-approximation]
+  mathlib: none
+- id: kolmogorov-criterion
+  term:
+    en: Kolmogorov criterion
+    vi: tiêu chuẩn Kolmogorov
+  forms:
+    en: ["Kolmogorov's criterion", criterion of Kolmogorov]
+    vi: []
+  home: N23/12-best-uniform-approximation/03-chba-alternation
+  prerequisites: [best-uniform-approximation]
+  mathlib: none
+- id: haar-alternation-theorem
+  term:
+    en: alternation theorem for Haar spaces
+    vi: định lý luân phiên cho không gian Haar
+  forms:
+    en: []
+    vi: []
+  home: N23/12-best-uniform-approximation/03-chba-alternation
+  prerequisites: [haar-space, equioscillation]
+  mathlib: none
+- id: strong-uniqueness
+  term:
+    en: strong uniqueness
+    vi: tính duy nhất mạnh
+  forms:
+    en: [theorem on strong uniqueness]
+    vi: []
+  home: N23/12-best-uniform-approximation/04-chba-strong
+  prerequisites: [haar-space, kolmogorov-criterion]
+  mathlib: none
+- id: exchange-method
+  term:
+    en: exchange method
+    vi: phương pháp thay điểm
+  forms:
+    en: [exchange methods]
+    vi: []
+  home: N23/12-best-uniform-approximation/05-chba-exchange
+  prerequisites: [haar-alternation-theorem]
+  mathlib: none
+- id: rational-function-type
+  term:
+    en: type of a rational function
+    vi: kiểu của hàm hữu tỉ
+  forms:
+    en: []
+    vi: []
+  home: N23/12-best-uniform-approximation/08-chba-rational
+  prerequisites: []
+  mathlib: none
+- id: newman-rational-theorem
+  term:
+    en: "Newman's theorem on rational approximation"
+    vi: định lý Newman về xấp xỉ hữu tỉ
+  forms:
+    en: []
+    vi: []
+  home: N23/12-best-uniform-approximation/08-chba-rational
+  prerequisites: [rational-function-type]
+  mathlib: none
+- id: second-modulus-of-continuity
+  term:
+    en: second modulus of continuity
+    vi: môđun liên tục bậc hai
+  forms:
+    en: [second moduli of continuity, second modulus]
+    vi: []
+  home: N23/13-jackson-and-bernstein/02-jkbn-moduli
+  prerequisites: [modulus-of-continuity]
+  mathlib: none
+- id: zygmund-class
+  term:
+    en: Zygmund class
+    vi: lớp Zygmund
+  forms:
+    en: []
+    vi: []
+  home: N23/13-jackson-and-bernstein/02-jkbn-moduli
+  prerequisites: [second-modulus-of-continuity]
+  mathlib: none
+- id: favard-constant-theorem
+  term:
+    en: Favard's inequality
+    vi: bất đẳng thức Favard
+  forms:
+    en: []
+    vi: []
+  home: N23/13-jackson-and-bernstein/03-jkbn-jackson
+  prerequisites: [trigonometric-polynomial]
+  mathlib: none
+- id: jackson-theorem
+  term:
+    en: Jackson's theorem
+    vi: định lý Jackson
+  forms:
+    en: []
+    vi: []
+  home: N23/13-jackson-and-bernstein/03-jkbn-jackson
+  prerequisites: [modulus-of-continuity, favard-constant-theorem]
+  mathlib: none
+- id: riesz-interpolation-formula
+  term:
+    en: interpolation formula of M. Riesz
+    vi: công thức nội suy M. Riesz
+  forms:
+    en: [formula of M. Riesz]
+    vi: []
+  home: N23/13-jackson-and-bernstein/05-jkbn-inequalities
+  prerequisites: [trigonometric-polynomial]
+  mathlib: none
+- id: bernstein-derivative-inequality
+  term:
+    en: Bernstein's inequality for trigonometric polynomials
+    vi: bất đẳng thức Bernstein cho đa thức lượng giác
+  forms:
+    en: []
+    vi: []
+  home: N23/13-jackson-and-bernstein/05-jkbn-inequalities
+  prerequisites: [riesz-interpolation-formula]
+  mathlib: none
+- id: markov-brothers-inequality
+  term:
+    en: Markov brothers' inequality
+    vi: bất đẳng thức anh em Markov
+  forms:
+    en: []
+    vi: []
+  home: N23/13-jackson-and-bernstein/05-jkbn-inequalities
+  prerequisites: [bernstein-derivative-inequality, chebyshev-polynomial]
+  mathlib: none
+- id: inverse-approximation-theorem
+  term:
+    en: inverse theorem of approximation
+    vi: định lý ngược của lý thuyết xấp xỉ
+  forms:
+    en: [inverse theorems of approximation]
+    vi: []
+  home: N23/13-jackson-and-bernstein/06-jkbn-inverse
+  prerequisites: [bernstein-derivative-inequality, zygmund-class]
+  mathlib: none
+- id: saturation-class
+  term:
+    en: saturation class
+    vi: lớp bão hòa
+  forms:
+    en: [saturation classes]
+    vi: []
+  home: N23/13-jackson-and-bernstein/08-jkbn-saturation
+  prerequisites: [fejer-kernel]
+  mathlib: none
+- id: lethargy-theorem
+  term:
+    en: lethargy theorem
+    vi: định lý về sự hội tụ chậm tùy ý
+  forms:
+    en: []
+    vi: []
+  home: N23/13-jackson-and-bernstein/08-jkbn-saturation
+  prerequisites: [best-uniform-approximation]
+  mathlib: none
+- id: bernstein-constant
+  term:
+    en: Bernstein constant
+    vi: hằng số Bernstein
+  forms:
+    en: ["Bernstein's constant"]
+    vi: []
+  home: N23/13-jackson-and-bernstein/09-jkbn-absolute-value
+  prerequisites: [best-uniform-approximation]
+  mathlib: none
 - id: double-layer-potential
   term:
     en: double layer potential
@@ -16361,6 +16844,65 @@
     vi: []
   home: N15/05-l2-estimates/07-dbar-theorem
   prerequisites: [bochner-kodaira-identity-flat, friedrichs-commutator-lemma, pseudoconvex-domain, hilbert-adjoint, riesz-frechet-theorem]
+- id: sheaf-of-relations
+  term:
+    en: sheaf of relations
+    vi: bó các quan hệ
+  forms:
+    en: []
+    vi: []
+  home: N15/09-coherent-sheaves/02-ochr-coherent
+  prerequisites: [sheaf, stalk]
+  mathlib: none
+- id: coherent-analytic-sheaf
+  term:
+    en: coherent analytic sheaf
+    vi: bó giải tích mạch lạc
+  forms:
+    en: []
+    vi: []
+  home: N15/09-coherent-sheaves/02-ochr-coherent
+  prerequisites: [sheaf-of-relations, holomorphic-function-several]
+  mathlib: none
+- id: oka-coherence-theorem
+  term:
+    en: Oka's coherence theorem
+    vi: định lý mạch lạc Oka
+  forms:
+    en: []
+    vi: []
+  home: N15/09-coherent-sheaves/03-ochr-oka
+  prerequisites: [coherent-analytic-sheaf, weierstrass-division-analytic, weierstrass-preparation-theorem]
+  mathlib: none
+- id: ideal-sheaf-analytic-set
+  term:
+    en: ideal sheaf of an analytic set
+    vi: bó iđêan của tập giải tích
+  forms:
+    en: []
+    vi: []
+  home: N15/09-coherent-sheaves/05-ochr-cartan
+  prerequisites: [complex-analytic-set, sheaf]
+  mathlib: none
+- id: cartan-coherence-theorem
+  term:
+    en: Cartan's coherence theorem
+    vi: định lý mạch lạc Cartan
+  forms:
+    en: []
+    vi: []
+  home: N15/09-coherent-sheaves/05-ochr-cartan
+  prerequisites: [ideal-sheaf-analytic-set, oka-coherence-theorem, local-parametrization-theorem]
+  mathlib: none
+- id: complex-space
+  term:
+    en: complex space
+    vi: không gian phức
+  forms:
+    en: []
+    vi: []
+  home: N15/09-coherent-sheaves/06-ochr-spaces
+  prerequisites: [ideal-sheaf-analytic-set, coherent-analytic-sheaf]
   mathlib: none
 - id: levi-problem
   term:

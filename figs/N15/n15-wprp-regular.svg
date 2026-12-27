@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.32pt" height="156.6pt" viewBox="0 0 341.32 156.6">
 <!-- figure n15-wprp-regular from figs/N15/n15-wprp-regular.py, function draw; fig:wprp-regular -->
-<metadata id="m3-figure">{"name": "n15-wprp-regular", "source": "figs/N15/n15-wprp-regular.py", "function": "draw", "labels": ["fig:wprp-regular"], "sha256": "be2acae54c4f8be6e9fffc1987c21f5d3bffe74983b4c237dba398ea3d27aee1", "alt": "Two panels with a horizontal z-axis and a vertical w-axis. On the left both axes are thick, since they are the zero set of zw, and an arrow v goes from 0 to the upper right between them. On the right a thick parabola opens to the right. The arrow v at 0 crosses it, with the words order 1, and the vertical arrow is its tangent, with the words order 2."}</metadata>
+<metadata id="m3-figure">{"name": "n15-wprp-regular", "source": "figs/N15/n15-wprp-regular.py", "function": "draw", "labels": ["fig:wprp-regular"], "sha256": "48526bb5598116f7683b0901ee917660e8f6cf9672dd44157564550df95c602c", "alt": "Two panels with a horizontal z-axis and a vertical w-axis. On the left both axes are thick, since they are the zero set of zw, and an arrow v goes from 0 to the upper right between them. On the right a thick parabola opens to the right. The arrow v starts on it at 0 and runs inside it, with the words order 1, and the vertical arrow lies on its tangent at 0, with the words order 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

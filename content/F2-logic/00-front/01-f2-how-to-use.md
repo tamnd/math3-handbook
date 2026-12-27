@@ -71,5 +71,5 @@ You can read the book in order. The paths below are shorter, and each one leads 
 - The core path, for one semester: Chapters 1, 3, 5 and 7, and Sections 4.1 to 4.5, 6.1 to 6.6, 8.1, 8.2 and 8.4 to 8.6.
 - The path to F5 Computability: Chapters 1, 3, 5 and 11, and Sections 6.1 to 6.5, 7.1, 7.7 and 10.1 to 10.3.
 - The path to F7 Type Theory: Chapters 1 and 3, Section 4.1, and Sections 6.1 to 6.5 and 6.8.
-- The model theory path, to F8 Model Theory: Chapter 1, Sections 2.3 to 2.6, Chapters 5, 7, 8 and 9, and Sections 10.4 and 10.5.
+- The model theory path, to F8 Model Theory: Chapter 1, and Sections 2.1, 2.3 to 2.6, 3.1 to 3.6 and 4.1 to 4.6. Then come Chapter 5, Sections 6.1 to 6.6, Chapters 7, 8 and 9, and Sections 10.2 to 10.6.
 - The computation path: Chapter 1, Sections 2.1, 2.2, 2.7 and 2.8, Sections 3.8, 5.6 and 6.7, Section 9.4 and Section 11.1, with the Go programs.

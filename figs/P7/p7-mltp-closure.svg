@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="176.14pt" viewBox="0 0 377.76 176.14">
-<!-- figure p7-mltp-closure from figs/P7/p7-mltp-closure.py, function closure; no label -->
-<metadata id="m3-figure">{"name": "p7-mltp-closure", "source": "figs/P7/p7-mltp-closure.py", "function": "closure", "labels": [], "sha256": "6c47252cd4dbc1c0483a8398d1ac2b2962abf8a1438b8b2e1e537f4c4df91e24", "alt": "Seven boxes in three rows. The top box is the set of the hypotheses 1, 2, 3. The middle row has the three pairs and the bottom row the three single hypotheses. Lines join each set to its subsets. All boxes are tinted except the pair 2, 3, where 0.03 is larger than 0.025."}</metadata>
+<!-- figure p7-mltp-closure from figs/P7/p7-mltp-closure.py, function closure; fig:mltp-closure -->
+<metadata id="m3-figure">{"name": "p7-mltp-closure", "source": "figs/P7/p7-mltp-closure.py", "function": "closure", "labels": ["fig:mltp-closure"], "sha256": "b5da46bfb8334a70f2bb2765ab551e511739efd78b0fdf3e0be86d7c1dea4458", "alt": "Seven boxes in three rows. The top box is the set of the hypotheses 1, 2, 3. The middle row has the three pairs and the bottom row the three single hypotheses. Lines join each set to its subsets with one element fewer. All boxes are tinted except the pair 2, 3, where 0.03 is larger than 0.025."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

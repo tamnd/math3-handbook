@@ -15,11 +15,11 @@ Now let $\Omega \subsetneq \mathbb{C}^n$ be open, bounded or not, with a boundar
 :::
 
 ::: proof
-**(1) and (2)** are equivalent by @thm:dhol-cartan-thullen.
+*(1) and (2)* are equivalent by @thm:dhol-cartan-thullen.
 
-**(1) implies (3)** by @thm:plsh-holomorphy.
+*(1) implies (3)* by @thm:plsh-holomorphy.
 
-**(3) implies (2).** Let $\Omega$ be pseudoconvex and $K \subset \Omega$ compact. By @cor:lvpb-hulls $\hat K_\Omega = \hat K_\Omega^{\mathrm{psh}}$, and this hull is compact by @cor:plsh-hull. So $\Omega$ is holomorphically convex by @def:dhol-hull.
+*(3) implies (2).* Let $\Omega$ be pseudoconvex and $K \subset \Omega$ compact. By @cor:lvpb-hulls $\hat K_\Omega = \hat K_\Omega^{\mathrm{psh}}$, and this hull is compact by @cor:plsh-hull. So $\Omega$ is holomorphically convex by @def:dhol-hull.
 
 **The Levi condition** is equivalent to (3) by @thm:plsh-levi.
 :::

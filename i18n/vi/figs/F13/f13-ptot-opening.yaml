@@ -1,0 +1,5 @@
+# The labels of figs/F13/f13-ptot-opening.py in Vietnamese.
+'tower $t(x)$': 'tháp $t(x)$'
+'Ackermann $a(x)$': 'Ackermann $a(x)$'
+alt:
+  f13-ptot-opening: "Hai trục. Trục ngang có các đối số từ 0 đến 7. Trục đứng có các vạch 1, 2, 4, 16, 65536, phía trên là ba vạch cho các tháp tiếp theo, tất cả cách đều nhau, và phía dưới là số 0. Các điểm của hàm tháp nằm trên một đường thẳng đi từ vạch 1 đến góc trên bên phải. Các điểm của hàm gấp đôi và của hàm lũy thừa của 2 nằm trên hai đường cong thoải, ở dưới đường thẳng ấy kể từ đối số 3, và đường của hàm lũy thừa cao hơn. Các điểm của hàm Ackermann nằm cao hơn đường thẳng kể từ đối số 1. Chúng tăng nhanh hơn và đi từ độ cao của số 61 tại đối số 3 đến mép trên tại đối số 4."

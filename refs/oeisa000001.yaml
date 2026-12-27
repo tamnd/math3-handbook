@@ -1,0 +1,11 @@
+key: oeisa000001
+type: web
+authors: [The OEIS Foundation]
+last_names: [OEIS Foundation]
+title: "A000001: Number of groups of order n"
+publisher: The On-Line Encyclopedia of Integer Sequences
+year: 2026
+url: https://oeis.org/A000001
+accessed: 2026-12-27
+open: true
+note: Gives the number of the groups of order n up to isomorphism, with a table for the orders up to 2047.
