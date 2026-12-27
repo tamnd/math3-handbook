@@ -1,0 +1,11 @@
+key: openai2026median
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "The approximation threshold for metric k-median"
+series: "Preprint of September 24, 2026"
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/The-Approximation-Threshold-for-Metric-k-Median-September-24-2026/main.pdf
+open: true
+note: "Claims ratios for the metric k-median problem as near to 1 + 2/e as we like. Not refereed."

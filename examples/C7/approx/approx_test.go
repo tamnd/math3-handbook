@@ -251,7 +251,7 @@ func TestSat(t *testing.T) {
 	want(t, "four clauses", text(x)+" = "+value.RatString(), "1/2 1/2 = 4")
 	want(t, "most", MostSatisfied(2, FourClauses()), 3)
 	v, w := Decide(FourClauses(), Fair(2))
-	want(t, "decide", fmt.Sprint(v, w.RatString()), "[true true] 3")
+	want(t, "decide", fmt.Sprint(v, " ", w.RatString()), "[true true] 3")
 	table := ""
 	for k := 1; k <= 5; k++ {
 		a, b := Coins(k)
@@ -359,8 +359,9 @@ func TestForestOnTheMap(t *testing.T) {
 	F, cost := bestForest(g, Pairs())
 	want(t, "best", fmt.Sprint(F, cost), "[9 10 11] 17")
 	r, _ = SteinerForest(g, [][2]int{{0, 6}})
-	want(t, "AG", describe(g, r), "")
-	want(t, "moats", moats(r), "")
+	want(t, "AG", describe(g, r), "4:DG 5:AB 5:AH 6:AC 6:FG 15/2:CD kept DG AC CD cost 15 dual 15")
+	want(t, "moats", moats(r), "A:5 G:4 DG:2 ABH:1 ABCH:3/2 DFG:3/2 ")
+	want(t, "bought", CostOf(g, r.Bought), 31)
 	r, _ = ShortestPath(g, 0, 6)
 	want(t, "path", describe(g, r), "5:AB 5:AH 6:AC 9:BE 11:CD 11:CF 15:DG kept AC CD DG cost 15 dual 15")
 	want(t, "moats", moats(r), "A:5 ABH:1 ABCH:3 ABCEH:2 ABCDEFH:4 ")

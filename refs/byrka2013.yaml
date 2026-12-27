@@ -1,0 +1,12 @@
+key: byrka2013
+type: article
+authors: [Jarosław Byrka, Fabrizio Grandoni, Thomas Rothvoss, Laura Sanità]
+title: "Steiner tree approximation via iterative randomized rounding"
+journal: Journal of the ACM
+volume: 60
+number: 1
+year: 2013
+pages: 1-33
+doi: 10.1145/2432622.2432628
+open: false
+note: "A polynomial-time algorithm for the Steiner tree problem with ratio ln 4 + ε, which is less than 1.39."

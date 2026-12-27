@@ -1,0 +1,12 @@
+key: dinursafra2005
+type: article
+authors: [Irit Dinur, Samuel Safra]
+title: "On the hardness of approximating vertex cover"
+journal: Annals of Mathematics
+volume: 162
+number: 1
+year: 2005
+pages: 439-485
+doi: 10.4007/annals.2005.162.439
+open: false
+note: "It is NP-hard to approximate the smallest vertex cover within the ratio 1.3606."

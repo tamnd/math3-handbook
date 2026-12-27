@@ -1,0 +1,10 @@
+key: lauravisingh2011
+type: book
+authors: [Lap Chi Lau, R. Ravi, Mohit Singh]
+title: "Iterative Methods in Combinatorial Optimization"
+publisher: Cambridge University Press
+year: 2011
+isbn: 978-0-521-18943-9
+doi: 10.1017/CBO9780511977152
+open: false
+note: "A book on iterative rounding and on the number of tight inequalities at a corner."
