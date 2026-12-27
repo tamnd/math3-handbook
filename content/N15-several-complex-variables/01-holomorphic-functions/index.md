@@ -4,7 +4,7 @@ title: Holomorphic functions of several variables and Cauchy's formula on polydi
 
 Take the real function $\frac{xy}{x^2 + y^2}$ on the plane, and give it the value 0 at the origin. Fix $y$ and change $x$: you see a smooth function of $x$. Fix $x$ and change $y$: you see a smooth function of $y$. Now walk to the origin on the line $y = x$. The function has the value $\frac12$ on the whole way, and then it jumps to 0.
 
-@fig:hsev-real shows where the jump comes from. The function is constant on each half line that starts at the origin, and different half lines have different values. So a function of two real variables can be smooth in each variable and not even continuous.
+@fig:hsev-real shows where the jump comes from. The function is constant on each half line that starts at the origin, and different half lines can have different values. So a function of two real variables can be smooth in each variable and not even continuous.
 
 ::: figure fig:hsev-real {fig=n15-hsev-real width=0.8}
 The level lines of $\frac{xy}{x^2 + y^2}$ are half lines that end at the origin. The numbers at the edge are the values on them. On the two axes the value is 0. The value at the origin is 0 too, but each number from $-\frac12$ to $\frac12$ occurs as close to the origin as you like.
