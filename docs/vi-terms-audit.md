@@ -5684,6 +5684,11 @@ Words that need a choice:
 | integral form, exponential form (of Borel's method); Euler transform | dạng tích phân, dạng mũ; biến đổi Euler |
 | logarithmic mean; time average; weighted mean | trung bình lôgarit; trung bình theo thời gian; trung bình có trọng số |
 | two methods agree (on a series) | hai phương pháp cho cùng một tổng |
+| shift (the number by which a function is translated) | độ dời. The translated function is tịnh tiến or bản tịnh tiến |
+| dominated, monotone convergence theorem; supremum, infimum | định lý hội tụ bị trội, đơn điệu, as in N6; cận trên đúng, cận dưới đúng, as in N1 |
+| squarefree | không có ước chính phương, as in T1 |
+| zero-free region; free of poles | miền không chứa không điểm, as in T3; không chứa cực điểm |
+| jump (of a function); to put a function between two polynomials | bước nhảy; kẹp một hàm giữa hai đa thức |
 
 Terms that the plan homes, by chapter:
 
