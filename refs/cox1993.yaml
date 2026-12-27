@@ -1,0 +1,12 @@
+key: cox1993
+type: article
+authors: [Dennis D. Cox]
+title: "An Analysis of Bayesian Inference for Nonparametric Regression"
+journal: The Annals of Statistics
+volume: 21
+number: 2
+year: 1993
+pages: 903-923
+doi: 10.1214/aos/1176349157
+open: true
+note: Normal priors on an unknown function. The coverage of many posterior regions is infinitely often below each positive number, with prior probability 1.

@@ -8,7 +8,7 @@ A town wants to open shops. Each shop serves the 16 blocks of a square of four b
 The shop $e$ serves the 16 blocks of the thick square. The points mark the blocks that are new. (a) If only the shop $p$ is open, 13 blocks are new. (b) If $p$ and $q$ are open, 9 blocks are new.
 :::
 
-Let $f(S)$ be the number of blocks that the shops of $S$ serve together. Take two sets of shops, $S = \{p, e\}$ and $T = \{p, q\}$. The sum $f(S) + f(T)$ is $29 + 32 = 61$. For the union and the intersection we get $f(S \cup T) + f(S \cap T) = 41 + 16 = 57$. The first sum is larger, and it always is, as we show now.
+Let $f(S)$ be the number of blocks that the shops of $S$ serve together. Take two sets of shops, $S = \{p, e\}$ and $T = \{p, q\}$. The sum $f(S) + f(T)$ is $29 + 32 = 61$. For the union and the intersection we get $f(S \cup T) + f(S \cap T) = 41 + 16 = 57$. The first sum is larger, and it is never smaller, as we show now.
 
 ::: definition def:subm-submodular (Submodular function)
 Let $E$ be a finite set, and let $f$ be a function from the subsets of $E$ to $\mathbb{R}$. It is a **submodular function** if
@@ -16,7 +16,7 @@ $$ f(S \cup T) + f(S \cap T) \le f(S) + f(T) \qquad \text{for all } S, T \subset
 The function $f$ is *supermodular* if $-f$ is submodular, and *modular* if it is both.
 :::
 
-The value $f(\emptyset)$ can be any number. You have met the inequality before, without its name: for cuts in @lem:fcut-cut-submodular, and for the rank of a matroid in @thm:mati-rank-axioms. The definition compares two sets. The table of the last section compares the extra value of one element at two places. Both say the same.
+The value $f(\emptyset)$ can be any number. You have met the inequality before: for cuts in @lem:fcut-cut-submodular, and for the rank of a matroid in @thm:mati-rank-axioms. The definition compares two sets. The table of the last section compares the extra value of one element at two places. Both say the same.
 
 ::: proposition prop:subm-diminishing (The extra value falls) {lean="none: exercise exr:subm-lean-forms proves that parts 1 and 2 are equivalent"}
 Let $E$ be a finite set, and let $f$ be a function from its subsets to $\mathbb{R}$. The following are equivalent.

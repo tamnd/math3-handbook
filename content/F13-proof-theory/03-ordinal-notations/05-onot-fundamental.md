@@ -8,7 +8,7 @@ In the free game the player chooses. For a program, or for a formula that descri
 
 Each code $\alpha \ne 0$ has a last term. Write $\alpha = \gamma + \omega^\delta$, where $\omega^\delta$ is the last term and $\gamma$ is the sum of the others. If $\delta = 0$, the last term is $1$, and $\alpha = \gamma + 1$ is a successor. If $\delta > 0$, then $\alpha$ is a limit.
 
-::: definition def:onot-fundamental-sequence (Fundamental sequence)
+::: definition def:onot-fundamental-sequence (Fundamental sequence) {lean="none: planned in math3-lean with an own type of codes"}
 Let $\lambda = \gamma + \omega^\delta$ be a code with the last term $\omega^\delta$ and $\delta > 0$. The **fundamental sequence** of $\lambda$ is the sequence of codes $\lambda[0], \lambda[1], \lambda[2], \dots$ with
 $$ \lambda[n] = \gamma + \omega^\delta[n], \qquad \omega^{\eta + 1}[n] = \omega^\eta \cdot (n + 1), \qquad \omega^\delta[n] = \omega^{\delta[n]} \; \text{ if } \delta \text{ is a limit.} $$ {#eq:onot-fundamental}
 A *step with the number* $n$ goes from $\alpha + 1$ to $\alpha$, and from a limit $\lambda$ to $\lambda[n]$. There is no step from $0$. The *walk* from $\alpha$ with the number $n$ is the sequence of codes that begins with $\alpha$ and goes on by steps with the number $n$.

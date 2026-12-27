@@ -18,12 +18,15 @@ Let $F \colon \mathbb{R} \to S^1$, $F(t) = (\cos t, \sin t)$. The differential s
 
 The inclusion $\iota \colon S^2 \to \mathbb{R}^3$ gives a second example. By @prop:vff-restriction, the field $Z = (-y, x, 0)$ of $\mathbb{R}^3$ restricts to a field on $S^2$, and with $d\iota$ as the identification of @prop:sie-tangent-subspace, the two are $\iota$-related.
 
-::: lemma lem:vff-related-functions (Related fields on functions) {lean="none: this library has not stated it yet"}
+::: lemma lem:vff-related-functions (Related fields on functions)
 $X$ and $Y$ are $F$-related exactly when $X(f \circ F) = (Yf) \circ F$ for each $f \in C^\infty(N)$.
 :::
 
 ::: proof
 At $p$, the left side is $X_p(f \circ F) = dF_p(X_p) f$ by @def:tgt-differential, and the right side is $Y_{F(p)} f$. Two tangent vectors at $F(p)$ agree when they agree on all smooth functions.
+:::
+
+::: lean lem:vff-related-functions
 :::
 
 ## Pushforwards

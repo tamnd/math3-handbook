@@ -1,0 +1,12 @@
+key: fagin1976
+type: article
+authors: [Ronald Fagin]
+title: Probabilities on finite models
+journal: Journal of Symbolic Logic
+volume: 41
+number: 1
+year: 1976
+pages: 50-58
+doi: 10.2307/2272945
+open: false
+note: Proves that the fraction of the structures on n elements in which a first-order sentence holds tends to 0 or 1, geometrically fast, with a complete theory introduced by Gaifman, and the same for structures counted up to isomorphism.

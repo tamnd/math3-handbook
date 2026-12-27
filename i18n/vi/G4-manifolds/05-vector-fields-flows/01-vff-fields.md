@@ -1,7 +1,7 @@
 ---
 title: Trường vectơ trên đa tạp
 source: content/G4-manifolds/05-vector-fields-flows/01-vff-fields.md
-source_hash: "eded91e1"
+source_hash: "d5ff08fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ Một vectơ tiếp xúc lấy đạo hàm các hàm tại một điểm. Một 
 $$ (Xf)(p) = X_p f . $$ {#eq:vff-xf}
 Trong một bản đồ, @eq:vff-components và định nghĩa của $\partial/\partial x^i$ cho $Xf = \sum_i X^i \, \partial \hat{f}/\partial x^i$, trong đó $\hat{f} = f \circ \varphi^{-1}$ và các đạo hàm riêng được tính tại $\varphi(p)$. Trên $S^2$, trường quay của @ex:vff-sphere-rotation áp dụng cho $f(x, y, z) = x$ cho $Zf = -y$. Khi một điểm $(\cos\theta, \sin\theta)$ của xích đạo quay tới $(\cos(\theta + t), \sin(\theta + t))$, tọa độ thứ nhất của nó có đạo hàm $-\sin\theta = -y$ tại $t = 0$.
 
-::: proposition prop:vff-derivation (Trường là phép lấy đạo hàm) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:vff-derivation (Trường là phép lấy đạo hàm)
 Cho $X$ là một trường vectơ trơn trên $M$.
 
 1. Với $f \in C^\infty(M)$, hàm $Xf$ trơn. Ánh xạ $f \mapsto Xf$ tuyến tính trên $C^\infty(M)$ và thỏa $X(fg) = f \, Xg + g \, Xf$.
@@ -92,6 +92,9 @@ Cho $X$ là một trường vectơ trơn trên $M$.
 ::: proof
 1. Trong một bản đồ, $Xf = \sum_i X^i \, \partial \hat{f}/\partial x^i$ là một tổng các tích của các hàm trơn. Quy tắc cho $fg$ chính là @eq:tgt-leibniz tại mỗi điểm.
 2. Với $p \in M$, ánh xạ $X_p f = (Df)(p)$ tuyến tính và thỏa $X_p(fg) = f(p) X_p g + g(p) X_p f$. Vậy $X_p$ là một đạo hàm tại $p$, tức là một vectơ của $T_pM$. Điều này định nghĩa $X$, và nó là duy nhất vì $X_p f$ đã được cho với mỗi $f$. Để thấy $X$ trơn, lấy một bản đồ $(U, (x^i))$ và một điểm $q \in U$. Theo @lem:tgt-bump, có một $\beta \in C^\infty(M)$ có giá nằm trong $U$ và bằng $1$ trên một lân cận $U_0$ của $q$. Các hàm $\beta x^i$ mở rộng bằng $0$ thành các hàm trơn trên $M$. Với $p \in U_0$, hàm $\beta x^i$ trùng với $x^i$ gần $p$, nên theo @prop:tgt-local, thành phần $X^i(p) = X_p(x^i)$ bằng $X_p(\beta x^i) = D(\beta x^i)(p)$. Biểu thức này trơn theo $p$, nên các thành phần trơn gần $q$.
+:::
+
+::: lean prop:vff-derivation
 :::
 
 Vậy ta có thể xem một trường trơn như một phép lấy đạo hàm của đại số $C^\infty(M)$, và ta viết cả hai là $X$. Cách nhìn này dẫn tới móc Lie của @sec:vff-bracket.
