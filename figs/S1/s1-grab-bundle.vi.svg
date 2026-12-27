@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.74pt" height="89.43pt" viewBox="0 0 276.74 89.43">
-<!-- figure s1-grab-bundle from figs/S1/s1-grab-bundle.py; fig:grab-bundle -->
-<metadata id="m3-figure">{"name": "s1-grab-bundle", "source": "figs/S1/s1-grab-bundle.py", "function": "", "labels": ["fig:grab-bundle"], "sha256": "7796e45d50b5ac161745b447f6b1e7ad81ed6002c423903c22f0fef1caf810f2"}</metadata>
+<!-- figure s1-grab-bundle from figs/S1/s1-grab-bundle.py, function tikz; fig:grab-bundle -->
+<metadata id="m3-figure">{"name": "s1-grab-bundle", "source": "figs/S1/s1-grab-bundle.py", "function": "tikz", "labels": ["fig:grab-bundle"], "sha256": "643abc19e99ff3e96c87354b9f86543e4521639c2d671b36a9c0ebe43c4c702c", "alt": "Lan có 2 bó mười que tính và 7 que tính rời, với số 27. Ben có 3 bó mười que tính và 1 que tính rời, với số 31. Giữa hai số là dấu bé hơn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,3 @@
+# The words of figs/N12/n12-spbd-hermite.py in Vietnamese.
+alt:
+  n12-spbd-hermite: 'Đường tròn đơn vị với bốn chấm tại 1, -i, -1 và i. Bên cạnh mỗi chấm là một đồ thị nhỏ: tại 1 là bướu Gauss e0, tại -i là hàm lẻ e1 với một lần đổi dấu, tại -1 là hàm chẵn e2 với hai lần đổi dấu, và tại i là hàm lẻ e3 với ba lần đổi dấu.'

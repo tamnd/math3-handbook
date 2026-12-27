@@ -4,3 +4,5 @@ bread: bánh mì
 cheese: pho mát
 milk: sữa
 Monday: Thứ Hai
+alt:
+  a1-r4-data-vector: 'Bên trái là một dòng của bảng cho Thứ Hai: táo 4, bánh mì 1, pho mát 2, sữa 3. Một mũi tên dẫn đến vectơ cột q với các phần tử 4, 1, 2, 3, và một mũi tên thứ hai dẫn đến một biểu đồ thanh có bốn thanh với các độ cao này.'

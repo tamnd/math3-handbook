@@ -38,8 +38,6 @@ Each chapter has the same parts, so that you always know where you are.
 10. Exercises on a ladder of three steps. One star (★) is a direct use of the section. Two stars (★★) need a choice of method. Three stars (★★★) need an idea. Every exercise has an answer or a full solution at the end of the chapter.
 11. "Talk about it": questions to discuss with a friend or a group, an idea to explain to someone else, and a small project to show others.
 
-Some chapters also have a box with the name "A computer checked this". It shows that a rule of the book was checked by a computer program that tests proofs. You do not need to read the program. The box tells you that the reason in the text is complete.
-
 ## Read with a pencil
 
 Read with a pencil and squared paper next to you. When the text draws a number line, draw it too, and make the moves with your pencil. When a worked example gives a step, do the step before you read it. A calculator is useful for checks, but do the first examples of each section by hand. The aim is to see why each step works, and the numbers are small so that you can.

@@ -1,0 +1,5 @@
+title: "Hilbert-Schmidt kernels and eigenfunction expansions"
+budget: 39
+concepts: [singular-expansion-kernel, best-degenerate-approximation, approximation-number, weyl-multiplicative-inequality, first-kind-equation, picard-criterion, source-condition, jentzsch-theorem]
+figures: [n24-hske-decay, n24-hske-modes, n24-hske-rank, n24-hske-smooth, n24-hske-ellipse, n24-hske-weyl, n24-hske-picard, n24-hske-tikhonov, n24-hske-jentzsch]
+sources: [kress2014, engl1996, simon2005, gohbergkrein1969, stewart1993, schmidt1907, eckart1936, mercer1909, schur1909, picard1910, jentzsch1912, hilletamarkin1931, weyl1949, polya1950, dymkatsnelson2007, birmansolomyak1970, birmansolomyak1977, fournaissobolev2026, tikhonov1963, hansen1990, smithies1938, perron1907, frobenius1912, kreinrutman1948, hadamard1902, hadamard1923, riesz1907a, mathlib2026]

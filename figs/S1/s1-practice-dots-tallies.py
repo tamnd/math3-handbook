@@ -8,13 +8,22 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 
 
 SCALE = 1.05  # drawn at print size: see the width in the text
 GAP, H = 0.25, 1.1
 
 
-def tikz() -> str:
+ALT = ("Two dice and three groups of tally marks. (a) A die with one pip in each corner. (b) A die with two "
+       "columns of three pips. (c) Four upright marks with a fifth mark across them, then 2 more marks. (d) Four "
+       "upright marks with a fifth mark across them, then 4 more marks. (e) Four upright marks with a fifth mark "
+       "across them.")
+
+
+@figure("s1-practice-dots-tallies", alt=ALT)
+def tikz(_canvas) -> str:
     items = [("(a)", "die", 4), ("(b)", "die", 6), ("(c)", "tally", 7), ("(d)", "tally", 9), ("(e)", "tally", 5)]
     o, x = "", 0.0
     for lab, kind, n in items:

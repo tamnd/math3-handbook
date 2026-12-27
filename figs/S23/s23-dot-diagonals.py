@@ -5,6 +5,8 @@ checks the identity |u + v|^2 + |u - v|^2 = 2|u|^2 + 2|v|^2 with the numbers 41 
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -110,7 +112,12 @@ U = (4, 1)
 V = (1, 3)
 
 
-def tikz() -> str:
+ALT = ("A tinted parallelogram on a grid with the sides u and v from O. One coloured diagonal, u plus v, goes from "
+       "O to the opposite corner. The other, u minus v, goes from the end of v to the end of u.")
+
+
+@figure("s23-dot-diagonals", alt=ALT)
+def tikz(_canvas) -> str:
     O = (0, 0)
     W = add(U, V)
     s, d = W, sub(U, V)

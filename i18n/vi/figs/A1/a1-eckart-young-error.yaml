@@ -1,0 +1,3 @@
+# The words of figs/A1/a1-eckart-young-error.py in Vietnamese.
+alt:
+  a1-eckart-young-error: 'Hai đường đi xuống tính bằng phần trăm theo k từ 1 đến 66: tại k = 1, sai số Frobenius là 27 và sai số phổ là 16, và cả hai giảm về 0, đường Frobenius nằm trên đường phổ. Các điểm tại k = 1, 5, 20, 50 được đánh dấu.'

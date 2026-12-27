@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.13pt" height="162.35pt" viewBox="0 0 378.13 162.35">
 <!-- figure c9-zkpf-extractor from figs/C9/c9-zkpf-extractor.py, function extractor; no label -->
-<metadata id="m3-figure">{"name": "c9-zkpf-extractor", "source": "figs/C9/c9-zkpf-extractor.py", "function": "extractor", "labels": [], "sha256": "2906922d86e2a9be7184a09306cf5f591038130c1324843141592e24a34f55d7", "alt": "Left: a tree. A prover sends a = 360; from the same state it answers the challenge 5 with 692 and the challenge 9 with 165, and the two answers give the key 123. Right: a grid of 16 rows and 8 columns, with the accepted cells filled. Some rows are full, some empty, and some in between."}</metadata>
+<metadata id="m3-figure">{"name": "c9-zkpf-extractor", "source": "figs/C9/c9-zkpf-extractor.py", "function": "extractor", "labels": [], "sha256": "a4946714927708978f1e71b2d4d0f470a7218e1e48201d5398ffe79cf5e54ebc", "alt": "Left: a tree. A prover sends a = 360; from the same state it answers the challenge 5 with 692 and the challenge 9 with 165, and the two answers give the key 123. Right: a grid of 16 rows and 8 columns, with the accepted cells filled. Five rows are full, and each of the others has between one and six filled cells."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

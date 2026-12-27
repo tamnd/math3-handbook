@@ -1,14 +1,14 @@
 ---
 title: Ghi chú
 source: content/N7-functional-analysis/09-compact-fredholm/notes.md
-source_hash: "4b4dd8d7"
+source_hash: "3be91edc"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Năm 1903, Fredholm giải các phương trình tích phân loại hai với nhân liên tục bằng định thức, như giới hạn của các hệ tuyến tính hữu hạn [@fredholm1903]. @exr:fred-fredholm1903 đi theo định thức của ông. Năm 1904, Hilbert xét các nhân đối xứng, và khai triển các hàm theo các hàm riêng của chúng [@hilbert1904]. Riesz nghiên cứu phương trình $x - T x = y$ với $T$ compact trên các hàm liên tục với chuẩn max, không dùng tích trong [@riesz1918]. Bổ đề của ông về các phần tử gần trực giao cho lý thuyết của Mục 9.4.
+Năm 1903, Fredholm giải các phương trình tích phân loại hai với nhân liên tục bằng các chuỗi định thức [@fredholm1903]. @exr:fred-fredholm1903 đi theo định thức của ông. Năm 1904, Hilbert tìm lại các chuỗi này như giới hạn của các hệ tuyến tính hữu hạn. Ông cũng xét các nhân đối xứng, và khai triển các hàm theo các hàm riêng của chúng [@hilbert1904]. Riesz nghiên cứu phương trình $x - T x = y$ với $T$ compact trên các hàm liên tục với chuẩn max, không dùng tích trong [@riesz1918]. Bổ đề của ông về các phần tử gần trực giao cho lý thuyết của Mục 9.4.
 
 Năm 1930, Schauder chứng minh rằng toán tử liên hợp của một toán tử compact là compact [@schauder1930b]. Trong cùng tập tạp chí đó, ông chứng minh định lý điểm bất động của mình [@schauder1930]. Cùng năm đó, Nyström thay tích phân bằng một công thức cầu phương [@nystrom1930]. Năm 1954, Aronszajn và Smith tìm ra các không gian con bất biến của các toán tử compact [@aronszajnsmith1954], và năm 1973 Lomonosov mở rộng kết quả của họ [@lomonosov1973]. Cũng năm đó, Enflo dựng một không gian Banach khả li không có tính chất xấp xỉ [@enflo1973]. [@pietsch2007] kể lại lịch sử của các toán tử compact và các toán tử Fredholm.
 

@@ -13,6 +13,8 @@ STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0
 
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # A fixed orthographic view of right-handed space with the z-axis up: the eye looks from azimuth AZ and
 # elevation EL. The x-axis comes toward the reader at the lower left, the y-axis goes to the right.
 AZ, EL = math.radians(38), math.radians(22)
@@ -104,7 +106,12 @@ A, B, C = 3, 6, 2
 S = 0.9
 
 
-def tikz() -> str:
+ALT = ("A room drawn as a box with the lengths 6, 3 and 2 and a tinted floor. A coloured segment goes from the "
+       "floor corner P through the room to the opposite corner Q at the ceiling. Hidden edges are dashed.")
+
+
+@figure("s23-space-opening", alt=ALT)
+def tikz(_canvas) -> str:
     p, q = (A, 0, 0), (0, B, C)
     assert abs(norm3(sub3(q, p)) - 7) < 1e-12
     out = [STYLE]

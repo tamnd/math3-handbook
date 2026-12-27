@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="169.53pt" viewBox="0 0 377.47 169.53">
 <!-- figure s17-fcomp-read from figs/S17/s17-fcomp-read.py, function read; fig:fcomp-read -->
-<metadata id="m3-figure">{"name": "s17-fcomp-read", "source": "figs/S17/s17-fcomp-read.py", "function": "read", "labels": ["fig:fcomp-read"], "sha256": "9da23cddd5c908249a27cf4a09bf06e0d3d132d77fe89a6db4f9e1f9f852e144", "alt": "Left: the broken-line graph of f through (0, 1), (2, 3) and (4, 2), with a dashed path from x = 0 up to the point (0, 1). Right: the broken-line graph of g through (0, 4), (2, 0) and (4, 2), with a dashed path from x = 1 up to the point (1, 2) and across to the value 2 on the y-axis."}</metadata>
+<metadata id="m3-figure">{"name": "s17-fcomp-read", "source": "figs/S17/s17-fcomp-read.py", "function": "read", "labels": ["fig:fcomp-read"], "sha256": "534272aa39c405225d25735fb888aea29b526bea02b71332c3e6aa9966adb86d", "alt": "Left: the broken-line graph of f through (0, 1), (2, 3) and (4, 2), with the point (0, 1) marked f(0) = 1. Right: the broken-line graph of g through (0, 4), (2, 0) and (4, 2), with a dashed path from x = 1 up to the point (1, 2) and across to the value 2 on the y-axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

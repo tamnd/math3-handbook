@@ -2,3 +2,5 @@
 '(a)~a tree': '(a)~một cây'
 '(b)~the disc model': '(b)~mô hình đĩa'
 '(c)~the unit sphere': '(c)~mặt cầu đơn vị'
+alt:
+  g17-catz-opening: 'Ba tam giác có ba cạnh bằng nhau ở hàng trên, và ba tam giác phẳng có ba cạnh bằng nhau ở dưới chúng. Đường tô màu từ góc p đến trung điểm m có độ dài 1 trong một cây và 1.732 ở hình dưới. Trong mô hình đĩa của mặt phẳng hyperbolic, các độ dài là 1.988 và 2.376. Trên một mặt cầu, chúng là 1.571 và 1.360.'

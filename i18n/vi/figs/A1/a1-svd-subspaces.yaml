@@ -1,0 +1,3 @@
+# The words of figs/A1/a1-svd-subspaces.py in Vietnamese.
+alt:
+  a1-svd-subspaces: 'Hai cặp hình chữ nhật như ở Chương 5. Trong R^n, không gian hàng chứa v1 đến vr và không gian null chứa v_{r+1} đến vn. Trong R^m, không gian cột chứa u1 đến ur và không gian null trái chứa u_{r+1} đến um. Một mũi tên ghi A v_i = sigma_i u_i đi ngang từ không gian hàng sang không gian cột, một mũi tên ghi A chuyển vị u_i = sigma_i v_i đi ngược lại, và một mũi tên từ không gian null đi đến 0.'

@@ -1,0 +1,11 @@
+key: cunninghammarsh1978
+type: incollection
+authors: [W. H. Cunningham, A. B. Marsh]
+title: A primal algorithm for optimum matching
+booktitle: "Polyhedral Combinatorics"
+series: Mathematical Programming Studies
+year: 1978
+pages: 50-72
+doi: 10.1007/BFb0121194
+open: false
+note: Contains the proof that the inequalities of the matching polytope are totally dual integral.

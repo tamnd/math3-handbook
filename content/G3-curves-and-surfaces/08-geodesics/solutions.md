@@ -147,6 +147,7 @@ title: Solutions
 | error of $\mathbf{w}$ | $2.35 \cdot 10^{-6}$ | $1.49 \cdot 10^{-7}$ | $9.34 \cdot 10^{-9}$ | $5.83 \cdot 10^{-10}$ | $3.43 \cdot 10^{-11}$ |
 
 The ratios are $15.8$, $15.9$, $16.0$ and $17.0$. The Runge-Kutta method has the order $4$, so the end point has an error of order $h^4 = n^{-4}$, and the root $\mathbf{w}$ of the computed $\mathbf{F}$ moves by the same order, since $\mathbf{F}'$ is invertible. The last ratio is off because the value for $n = 800$ has an error of its own, near $2 \cdot 10^{-12}$.
+
 3. The geodesic has the speed $3.346648$, so the constant for the unit speed is $\varphi^2u'/\lVert \boldsymbol{\gamma}' \rVert = 1.570476$. At the $401$ points it varies by $2 \cdot 10^{-11}$, and the speed varies by $3 \cdot 10^{-11}$.
 :::
 

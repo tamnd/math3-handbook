@@ -153,6 +153,7 @@ Put $U = I - T$.
 Each step divides $h$ by about $10$ and the error by about $100$. By Section 9.5 the Nyström value at $1$ is $1 + \frac{\lambda}{2} / (\Delta - \frac{\lambda h^2}{6})$ with $\Delta = 1 - \frac{\lambda}{3}$. So the error is
 $$ \frac{\lambda}{2} \cdot \frac{\lambda h^2 / 6}{\Delta \, (\Delta - \lambda h^2 / 6)} \approx \frac{\lambda^2 h^2}{12 \Delta^2} = C h^2 , \qquad C = \frac{3 \lambda^2}{4 (3 - \lambda)^2} . $$
 $C$ is $0.1875$, $3$ and $630.75$ for the three values of $\lambda$. For $\lambda = 1$ and $n = 10$, $C h^2 = 2.315 \cdot 10^{-3}$.
+
 2. $\lambda = 2.9$ is close to the exceptional value $3$, where $I - \lambda A$ is not invertible, and $\Delta = \frac{1}{30}$ is small. The value at $1$ depends on the quadrature through $1 / (\Delta - \frac{\lambda h^2}{6})$, and the derivative of $1 / \Delta$ in $\Delta$ has the size $1 / \Delta^2 = 900$. So the quadrature error $\frac{\lambda h^2}{6}$ is multiplied by about $900 \cdot \frac{\lambda}{2}$, against $\frac94 \cdot \frac{\lambda}{2}$ for $\lambda = 1$. For $n = 10$ the change $\frac{\lambda h^2}{6} \approx 0.006$ is not even small against $\Delta$, so $C h^2 \approx 7.8$ underestimates the error.
 :::
 

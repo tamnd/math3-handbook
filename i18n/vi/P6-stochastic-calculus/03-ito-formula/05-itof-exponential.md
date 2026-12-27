@@ -1,7 +1,7 @@
 ---
 title: Hàm mũ ngẫu nhiên
 source: content/P6-stochastic-calculus/03-ito-formula/05-itof-exponential.md
-source_hash: "23e51227"
+source_hash: "2ab749b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,8 +11,9 @@ Trong phép tính vi tích phân thông thường, phương trình $z(t) = 1 + \
 ::: theorem thm:itof-exponential (Hàm mũ ngẫu nhiên)
 Cho $X$ là một semimartingale liên tục, và đặt
 $$ \mathcal{E}(X)_t = \exp \Big( X_t - X_0 - \frac12 \langle X \rangle_t \Big) . $$ {#eq:itof-exponential}
+
 1. $Z = \mathcal{E}(X)$ thỏa mãn $Z_t = 1 + \int_0^t Z_s \, dX_s$, và nó là semimartingale liên tục duy nhất thỏa mãn phương trình này.
-2. Nếu $X$ là một martingale địa phương liên tục thì $\mathcal{E}(X)$ là một martingale địa phương liên tục dương và là một siêu martingale, với $\mathbb{E} \, \mathcal{E}(X)_t \le 1$. Nó là một martingale khi và chỉ khi $\mathbb{E} \, \mathcal{E}(X)_t = 1$ với mọi $t$.
+2. Nếu $X$ là một martingale địa phương liên tục thì $\mathcal{E}(X)$ là một martingale địa phương liên tục dương và là một martingale trên, với $\mathbb{E} \, \mathcal{E}(X)_t \le 1$. Nó là một martingale khi và chỉ khi $\mathbb{E} \, \mathcal{E}(X)_t = 1$ với mọi $t$.
 :::
 
 ::: proof
@@ -21,7 +22,7 @@ $$ e^{Y_t} = 1 + \int_0^t e^{Y_s} \, dY_s + \frac12 \int_0^t e^{Y_s} \, d\langle
 Với tính duy nhất, cho $V$ là một semimartingale liên tục khác có $V_t = 1 + \int_0^t V \, dX$. Áp dụng công thức Itô với $e^{-y}$, ta được $d(Z^{-1}) = Z^{-1} (-dX + d\langle X \rangle)$. Các phần martingale của $V$ và $Z^{-1}$ là $\int V \, dM$ và $-\int Z^{-1} \, dM$, nên $d\langle V, Z^{-1} \rangle = -V Z^{-1} \, d\langle X \rangle$ theo @prop:itoi-stopping (2). Theo quy tắc tích,
 $$ d(V Z^{-1}) = V Z^{-1} (-dX + d\langle X \rangle) + Z^{-1} V \, dX - V Z^{-1} \, d\langle X \rangle = 0 . $$
 Vậy $V Z^{-1} = V_0 Z_0^{-1} = 1$, và $V = Z$.
-2. Nếu $X$ là một martingale địa phương thì $\int Z \, dX$ cũng vậy, nên $Z$ là một martingale địa phương liên tục dương với $Z_0 = 1$. Theo @prop:qvs-supermartingale (2) với $c = 0$, nó là một siêu martingale, nên $\mathbb{E} Z_t \le \mathbb{E} Z_0 = 1$. Một martingale có trung bình không đổi. Ngược lại, nếu $\mathbb{E} Z_t = 1$ với mọi $t$ và $s < t$ thì $Z_s - \mathbb{E}[Z_t \mid \mathcal{F}_s] \ge 0$ có trung bình $0$, nên nó triệt tiêu hầu chắc chắn, và $Z$ là một martingale.
+2. Nếu $X$ là một martingale địa phương thì $\int Z \, dX$ cũng vậy, nên $Z$ là một martingale địa phương liên tục dương với $Z_0 = 1$. Theo @prop:qvs-supermartingale (2) với $c = 0$, nó là một martingale trên, nên $\mathbb{E} Z_t \le \mathbb{E} Z_0 = 1$. Một martingale có trung bình không đổi. Ngược lại, nếu $\mathbb{E} Z_t = 1$ với mọi $t$ và $s < t$ thì $Z_s - \mathbb{E}[Z_t \mid \mathcal{F}_s] \ge 0$ có trung bình $0$, nên nó triệt tiêu hầu chắc chắn, và $Z$ là một martingale.
 :::
 
 $\mathcal{E}(X)$ là **hàm mũ ngẫu nhiên** của $X$, còn gọi là hàm mũ Doléans-Dade. Nó là hàm mũ của giải tích các semimartingale: vi phân của nó là $d\mathcal{E}(X) = \mathcal{E}(X) \, dX$. Với $X = \sigma B + \mu t$, nó là $\exp(\sigma B_t + (\mu - \sigma^2/2) t)$, chuyển động Brown hình học của Chương 5 và Chương 11, có trung bình tăng với tốc độ $\mu$ nhưng dọc theo hầu hết mọi quỹ đạo thì tăng với tốc độ $\mu - \sigma^2/2$. Chương 7 dùng $\mathcal{E}$ làm mật độ của một phép đổi độ đo, và ở đó câu hỏi của phần 2, trung bình có giữ nguyên bằng $1$ hay không, là câu hỏi trung tâm.

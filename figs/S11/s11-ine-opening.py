@@ -6,6 +6,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 BASE, SY, LIMIT = 95, 0.11, 120
 FRIENDS = [("Ana", 112), ("Ben", 118), ("Chen", 120), ("Dara", 127), ("Eli", 135)]
 W, GAP = 1.0, 0.6
@@ -15,7 +17,13 @@ def Y(h):
     return (h - BASE) * SY
 
 
-def tikz() -> str:
+ALT = ("A bar chart of heights h in cm: Ana 112, Ben 118, Chen 120, Dara 127 and Eli 135. A level line is marked h "
+       "at least 120. The bars of Chen, Dara and Eli reach the line and are tinted; the bars of Ana and Ben end "
+       "below it and are white.")
+
+
+@figure("s11-ine-opening", alt=ALT)
+def tikz(_canvas) -> str:
     out = ""
     top = Y(140)
     out += f"\\draw[ink, line width={VECTOR}pt, -{{Stealth[length=5pt]}}] (0,0) -- (0,{top + 0.3:.3f});\n"

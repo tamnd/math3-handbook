@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/D12-algorithms/08-dynamic-programming/exercises.md
-source_hash: "587bd634"
+source_hash: "a7e2f78f"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,6 +51,7 @@ Trong bài toán của Knuth, các lần tìm kiếm thất bại cũng có tr�
 
 ::: exercise exr:dyp-hirschberg {level=3}
 Cho $m \ge 2$ và $h = \lfloor m/2 \rfloor$. Cho $c^{+}(j) = \operatorname{lcs}(x_{\le h}, y_{\le j})$, và cho $c^{-}(j)$ là lcs của $x_{h+1} \cdots x_m$ và $y_{j+1} \cdots y_n$.
+
 1. Chứng minh rằng $\operatorname{lcs}(x, y) = \max_{0 \le j \le n} \bigl(c^{+}(j) + c^{-}(j)\bigr)$.
 2. Chứng minh rằng cả hai hàng mất $O(mn)$ bước và $O(n)$ bộ nhớ.
 3. Gọi đệ quy trên hai nửa tại $j$ tốt nhất, và chứng minh rằng toàn bộ thời gian nhiều nhất là một hằng số nhân $mn$, trong khi bộ nhớ vẫn là $O(m + n)$ [@hirschberg1975].

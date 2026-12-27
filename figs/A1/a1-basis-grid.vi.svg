@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="176.89pt" viewBox="0 0 357.18 176.89">
 <!-- figure a1-basis-grid from figs/A1/a1-basis-grid.py, function grid; fig:basis-grid -->
-<metadata id="m3-figure">{"name": "a1-basis-grid", "source": "figs/A1/a1-basis-grid.py", "function": "grid", "labels": ["fig:basis-grid"], "sha256": "8502d7eefd9facef5b03161a0da0a83bcbddd72003869a002838f22dd97aa2d2", "alt": "Two panels. Left: a slanted grid made from the arrows b1 = (2, 1) and b2 = (1, 2), with a path of one step along b1 and two steps along b2 to the point x = (4, 5). Right: the square grid, with a path of four steps to the right and five steps up to the same point."}</metadata>
+<metadata id="m3-figure">{"name": "a1-basis-grid", "source": "figs/A1/a1-basis-grid.py", "function": "grid", "labels": ["fig:basis-grid"], "sha256": "8502d7eefd9facef5b03161a0da0a83bcbddd72003869a002838f22dd97aa2d2", "alt": "Hai phần. Bên trái: một lưới xiên dựng từ các mũi tên b1 = (2, 1) và b2 = (1, 2), với một đường đi gồm một bước theo b1 và hai bước theo b2 đến điểm x = (4, 5). Bên phải: lưới ô vuông, với một đường đi gồm bốn bước sang phải và năm bước lên trên đến cùng điểm đó."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,3 +1,5 @@
 # The labels of figs/S11/s11-bot-halve.py in Vietnamese.
 '(a) before': '(a) trước'
 '(b) after': '(b) sau'
+alt:
+  s11-bot-halve: 'Bên trái, (a), trước: một chiếc cân thăng bằng có 2 hộp x trên đĩa bên trái và 6 ô vuông trên đĩa bên phải. Một mũi tên ghi chia cho 2 chỉ sang phải. Bên phải, (b), sau: một chiếc cân thăng bằng có 1 hộp x trên đĩa bên trái và 3 ô vuông trên đĩa bên phải.'

@@ -12,7 +12,7 @@ Oseledets [@oseledets1968] proved the multiplicative ergodic theorem, which give
 
 ## Where it goes
 
-Chapter 9 builds the horseshoe and the hyperbolic sets on which shadowing and positive entropy are proved in general. Chapter 11 turns the averages of @eq:chao-mean-log into Birkhoff averages and asks when they converge. Chapter 13 meets chaos again on the Julia sets of polynomials. The entropy of a measure, the variational principle that relates it to @def:chao-entropy, and the proof of the theorem of Oseledets belong to ergodic theory, in P3 and N16.
+Chapter 9 builds the horseshoe and the hyperbolic sets on which shadowing and positive entropy are proved in general. Chapter 11 turns the averages of @eq:chao-mean-log into Birkhoff averages and asks when they converge. Chapter 13 meets chaos again on the Julia sets of polynomials. N16, Chapter 8 defines the entropy of a measure and proves the variational principle, which relates it to @def:chao-entropy. The theorem of Oseledets belongs to the planned volume N42 Smooth Ergodic Theory and Rigidity.
 
 ## Other books
 

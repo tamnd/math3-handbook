@@ -13,6 +13,7 @@ Anyone can compute $f$ from $g$ and $h$, with $O(\log q)$ group operations for e
 ::: proposition prop:dlgc-period-lattice (The period lattice)
 Let $g$ have prime order $q$, let $h = g^x$, and let $f$ be the map @eq:dlgc-two-variables. Let
 $$ L = \{ (s, t) \in \mathbb{Z}^2 : s \equiv t x \pmod q \} . $$
+
 1. For all $(s, t)$ and $(s', t')$ in $\mathbb{Z}^2$, $f(s, t) = f(s', t')$ if and only if $(s - s', t - t') \in L$.
 2. $L$ is a subgroup of $\mathbb{Z}^2$ with basis $(q, 0)$ and $(x, 1)$, and it has index $q$ in $\mathbb{Z}^2$.
 3. If $(s, t) \in L$ and $q \nmid t$, then $x \equiv s t^{-1} \pmod q$.

@@ -1,7 +1,7 @@
 ---
 title: "Logic bậc hai xem như kiểu"
 source: content/F7-type-theory/05-system-f/04-sysf-logic.md
-source_hash: "047c180c"
+source_hash: "f5f32559"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,7 @@ Mỗi định nghĩa nói phép nối đó dùng được vào việc gì. Một
 
 ::: proposition prop:sysf-connectives (Các phép nối được định nghĩa)
 Với các định nghĩa này, các quy tắc đưa vào và loại bỏ của $\wedge$, $\vee$, $\bot$ và $\exists$ suy diễn được trong Hệ F. Viết bằng hạng thức:
+
 1. Nếu $\Gamma \vdash M : A$ và $\Gamma \vdash N : B$ thì $\Gamma \vdash \Lambda X.\lambda k{:}A \to B \to X.k\,M\,N : A \wedge B$. Nếu $\Gamma \vdash P : A \wedge B$ thì $\Gamma \vdash P\,[A]\,(\lambda a{:}A.\lambda b{:}B.a) : A$, và với $B$ cũng vậy.
 2. Nếu $\Gamma \vdash M : A$ thì $\Gamma \vdash \Lambda X.\lambda f{:}A \to X.\lambda g{:}B \to X.f\,M : A \vee B$, và với $B$ cũng vậy. Nếu $\Gamma \vdash P : A \vee B$, $\Gamma, x : A \vdash N_1 : C$ và $\Gamma, y : B \vdash N_2 : C$ thì $\Gamma \vdash P\,[C]\,(\lambda x{:}A.N_1)\,(\lambda y{:}B.N_2) : C$.
 3. Nếu $\Gamma \vdash P : \bot$ thì $\Gamma \vdash P\,[C] : C$.

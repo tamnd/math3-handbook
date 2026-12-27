@@ -12,7 +12,7 @@ P. Erdős proved the lower bound for Ramsey numbers in 1947 by counting graphs [
 
 ## Where it goes
 
-P1 Probability builds probability spaces in general, with infinitely many outcomes and with densities. It proves the laws of large numbers and the central limit theorem. Its first four chapters generalize the definitions of this chapter, and the finite case remains the model to keep in mind. Chapter 16 uses expectations to analyze algorithms with random choices, and C2 Algorithms continues this. D3 Graph Theory uses random graphs and the probabilistic method with second moments and deletions, and P2 Statistics turns Bayes's rule into a method of inference.
+P1 Probability builds probability spaces in general, with infinitely many outcomes and with densities. It proves the laws of large numbers, and it proves the central limit theorem for variables with a moment generating function. P3 Probability Theory proves this theorem for every law with a finite variance. Its first four chapters generalize the definitions of this chapter, and the finite case remains the model to keep in mind. Chapter 16 uses expectations to analyze algorithms with random choices, and D12 Algorithms continues this. D3 Graph Theory uses random graphs and the probabilistic method with second moments and deletions, and P2 Statistics turns Bayes's rule into a method of inference.
 
 ## Other books
 

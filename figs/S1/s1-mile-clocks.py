@@ -8,12 +8,19 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 TIMES = [(4, 0), (9, 30)]
 
 
-def tikz() -> str:
+ALT = ("Two clocks. Left, (a): the short hand points to 4 and the long hand to 12. Right, (b): the short hand is "
+       "halfway between 9 and 10 and the long hand points to 6.")
+
+
+@figure("s1-mile-clocks", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     for k, (h, m) in enumerate(TIMES):
         x = 1.6 + k * 4.6

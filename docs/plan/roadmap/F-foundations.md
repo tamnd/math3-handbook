@@ -19,7 +19,7 @@ Shelf F holds the language and the ground of all other shelves: proof, logic, se
 | F11 | Homotopy Type Theory | graduate | | F7, G5 | 450 |
 | F12 | History of Mathematics | graduate | | A5, N5, G2 | 450 |
 | F13 | Proof Theory | graduate | | F3, F5, F7 | 450 |
-| F14 | Monoidal Categories | graduate | | F6, A8 | 451 |
+| F14 | Monoidal Categories | graduate | | F6, A8 | 469 |
 | F15 | History of Modern Mathematics | research | | F12, F5, F6 | 400 |
 | F16 | Large Cardinals and Inner Models | research | | F9 | 450 |
 | F17 | Descriptive Set Theory and Borel Combinatorics | research | | F9, D3, N16 | 400 |
@@ -32,7 +32,7 @@ Shelf F holds the language and the ground of all other shelves: proof, logic, se
 | F24 | Large-Scale Formalization | research | | F7, A10 | 400 |
 | F25 | Tensor Categories | research | | F14, A9 | 400 |
 
-Totals: 25 volumes, 10,276 pages; by level: undergraduate 7 volumes, 2,765 pages (year 1: 1 volume, 363 pages; year 2: 3 volumes, 1,117 pages; year 3: 3 volumes, 1,285 pages); graduate 7 volumes, 3,161 pages; research 11 volumes, 4,350 pages.
+Totals: 25 volumes, 10,294 pages; by level: undergraduate 7 volumes, 2,765 pages (year 1: 1 volume, 363 pages; year 2: 3 volumes, 1,117 pages; year 3: 3 volumes, 1,285 pages); graduate 7 volumes, 3,179 pages; research 11 volumes, 4,350 pages.
 
 ## Undergraduate
 
@@ -216,7 +216,7 @@ level: graduate
 prereqs: [F2, F3, A5]
 pages: 450
 msc: [03C]
-status: planned
+status: writing
 ```
 
 **Why read it.** Model theory studies the sets that a first-order formula can define, and from that it proves theorems in algebra and geometry: an injective polynomial map from $\mathbb{C}^n$ to itself is onto, and every first-order fact about $\mathbb{C}$ is true in algebraically closed fields of large characteristic. It opens the research fields F18 and F19.
@@ -341,7 +341,7 @@ level: graduate
 prereqs: [F3, F5, F7]
 pages: 450
 msc: [03F]
-status: planned
+status: writing
 ```
 
 **Why read it.** Gödel showed that arithmetic cannot prove its own consistency; Gentzen then measured exactly what it lacks, an induction up to the ordinal $\varepsilon_0$. Proof theory turns proofs into objects you can transform and measure, and from that finds the true strength of a theory, the functions it can prove total, and the bounds hidden in its proofs. It opens F20 and F22.
@@ -364,7 +364,7 @@ title: Monoidal Categories
 slug: monoidal-categories
 level: graduate
 prereqs: [F6, A8]
-pages: 451
+pages: 469
 msc: [18M, 18D, 16T]
 status: writing
 ```

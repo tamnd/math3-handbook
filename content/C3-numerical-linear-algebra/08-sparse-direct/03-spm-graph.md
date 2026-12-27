@@ -8,6 +8,9 @@ From now on $A$ is symmetric positive definite, of order $n$, with $A = LL^{\mat
 Let $A$ be an $n \times n$ matrix with a symmetric sparsity pattern. The **graph of a matrix** $A$ is the graph $G(A)$ with the vertices $1, \dots, n$ and an edge $\{i, j\}$ for each pair $i \ne j$ with $a_{ij} \ne 0$.
 :::
 
+::: lean def:spm-matrix-graph
+:::
+
 The adjacency matrix of $G(A)$ (@def:adjacency-matrix) has a 1 where $A$ has a nonzero off the diagonal. A reordering gives new numbers to the vertices and keeps the graph. So an order of the unknowns is a numbering of the vertices. The graph of the 5-point matrix is the grid itself, and the matrix is its graph Laplacian (@def:graph-laplacian) plus a nonnegative diagonal. @fig:spm-graph shows a smaller example.
 
 ::: figure fig:spm-graph {fig=c3-spm-graph width=0.85}

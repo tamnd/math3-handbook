@@ -76,8 +76,9 @@ For all integers $a$, $b$ and $c$:
 ::: proof
 We prove parts 3 and 5. The others have proofs of the same kind, and @exr:int-order-proofs asks for them.
 
-3. The numbers $b - a$ and $c$ are positive, so by rule 6 their product $(b - a) c = bc - ac$ is positive. That is, $ac < bc$.
-5. By rule 7, either $a$ is positive or $-a$ is positive. In the first case $a^2 = a \cdot a$ is positive by rule 6. In the second case $a^2 = (-a)(-a)$ by @prop:int-arith-rules, and this is positive by rule 6.
+*Part 3.* The numbers $b - a$ and $c$ are positive, so by rule 6 their product $(b - a) c = bc - ac$ is positive. That is, $ac < bc$.
+
+*Part 5.* By rule 7, either $a$ is positive or $-a$ is positive. In the first case $a^2 = a \cdot a$ is positive by rule 6. In the second case $a^2 = (-a)(-a)$ by @prop:int-arith-rules, and this is positive by rule 6.
 :::
 
 ::: lean prop:int-order-rules

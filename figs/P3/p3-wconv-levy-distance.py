@@ -47,8 +47,9 @@ assert abs(L1 - 0.2808) < 5e-4 and abs(L2 - 0.1070) < 5e-4
 X1 = (1 + L1) / 2
 
 ALT = ("Two panels of distribution functions over -3 to 4. (a) Two S-shaped curves, one shifted right by 1, with a "
-       "small shaded square of side about 0.28 that fits between them near the middle. (b) An S-shaped curve with "
-       "two dashed copies above and below it, and a staircase that stays between the dashed copies.")
+       "small shaded box, about 0.28 wide and 0.28 high in the units of the axes, that fits between them near the "
+       "middle. (b) An S-shaped curve with two dashed copies above and below it, and a staircase that stays between "
+       "the dashed copies.")
 
 
 @figure("p3-wconv-levy-distance", size=(FULL, 2.1), panels=2, share=False, aspect="auto", alt=ALT)

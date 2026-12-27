@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="175.84pt" viewBox="0 0 377.47 175.84">
 <!-- figure s19-afm-waves from figs/S19/s19-afm-waves.py, function waves; fig:afm-waves -->
-<metadata id="m3-figure">{"name": "s19-afm-waves", "source": "figs/S19/s19-afm-waves.py", "function": "waves", "labels": ["fig:afm-waves"], "sha256": "42e06fc20dbf8b730187a3aa60f92e707d59f8608706f49b837bdc4b98c7ee81", "alt": "Three waves over two periods. The dotted waves y = 3 sin x and y = 4 cos x reach 3 and 4. The solid wave, their sum, reaches 5 at x about 0.64 and -5 half a period later."}</metadata>
+<metadata id="m3-figure">{"name": "s19-afm-waves", "source": "figs/S19/s19-afm-waves.py", "function": "waves", "labels": ["fig:afm-waves"], "sha256": "d33dc2b2134dfcbfa30758b8b08f6020cddd62ea3719c46e7a14d8beacfa758a", "alt": "Three waves over one period, from 0 to 2 pi. The dotted waves y = 3 sin x and y = 4 cos x reach 3 and 4. The solid wave, their sum, reaches 5 at x about 0.64 and -5 half a period later."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

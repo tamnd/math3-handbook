@@ -1,0 +1,6 @@
+# The labels of figs/F8/f8-qelm-opening.py in Vietnamese.
+'the shadow': 'cái bóng'
+'the fold': 'nếp gấp'
+'the surface': 'mặt cong'
+alt:
+  f8-qelm-opening: "Một tấm cong giống đường hầm nằm phía trên một hình chữ nhật phẳng, là mặt phẳng của b và c. Tấm cong có nửa trên và nửa dưới, gặp nhau ở một nếp gấp bên phải. Phần hình chữ nhật nằm dưới tấm cong được tô màu, và phần ấy kết thúc ở đường cong b^2 = 4c bên dưới nếp gấp. Một đường thẳng đứng nét đứt đi qua một điểm của phần tô màu gặp tấm cong hai lần."

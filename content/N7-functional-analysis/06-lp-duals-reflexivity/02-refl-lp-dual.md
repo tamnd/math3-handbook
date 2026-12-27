@@ -2,7 +2,7 @@
 title: The dual of $L^p$ for $1 < p < \infty$
 ---
 
-N3 proved that $L^1[a, b]$ is complete (@thm:leb-l1-complete), and N6 extended this to the spaces $L^p(\mu)$. This section finds their duals. N6 did one case in @exr:lsp-riesz-dual: for $1 < p \le 2$ on $[0, 1]$, the functionals come from $L^2$ through the Riesz-Fréchet theorem, as in Riesz's paper of 1910 [@riesz1910]. Here we use the Radon-Nikodym theorem, for all $p$ and all measures.
+N3 stated that $L^1[a, b]$ is complete (@thm:leb-l1-complete), and N6 proved it for all the spaces $L^p(\mu)$. This section finds their duals. N6 did one case in @exr:lsp-riesz-dual: for $1 < p \le 2$ on $[0, 1]$, the functionals come from $L^2$ through the Riesz-Fréchet theorem, as in Riesz's paper of 1910 [@riesz1910]. Here we use the Radon-Nikodym theorem, for all $p$ and all measures.
 
 ::: theorem thm:refl-lp-dual (The dual of $L^p$)
 Let $\mu$ be a measure, and let $1 < p < \infty$. For each $\varphi \in L^p(\mu)^*$ there is exactly one $g \in L^q(\mu)$ with $\varphi = \varphi_g$, and $\lVert g \rVert_q = \lVert \varphi \rVert$. So $g \mapsto \varphi_g$ is an isometric isomorphism of $L^q(\mu)$ onto $L^p(\mu)^*$.

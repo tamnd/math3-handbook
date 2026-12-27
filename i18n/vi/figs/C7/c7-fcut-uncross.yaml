@@ -1,0 +1,6 @@
+# The labels of figs/C7/c7-fcut-uncross.py in Vietnamese.
+'(a)~7 solid, 18 dashed': '(a)~nét liền 7, nét đứt 18'
+'(b)~13 solid, 6 dashed': '(b)~nét liền 13, nét đứt 6'
+'(c)~14 solid, 9 dashed': '(c)~nét liền 14, nét đứt 9'
+alt:
+  c7-fcut-uncross: 'Ba bản của bản đồ với khả năng thông qua của các con đường: AB 2, AC 4, AH 3, BC 1, BE 5, BH 5, CD 1, CF 1, DE 1, DG 3, EH 3 và FG 4. Bên trái: một đường cong khép kín nét liền quanh B, E và H và một đường nét đứt quanh A và B. Con đường AH được vẽ đậm và cắt cả hai đường cong. Ở giữa: một đường cong nét liền quanh B và một đường nét đứt quanh A, B, E và H. Con đường AH được vẽ đậm, nằm bên trong đường cong nét đứt và không đi vào đường nét liền. Bên phải: một đường cong nét liền quanh E và H và một đường nét đứt quanh A. Con đường BC được vẽ đậm và không cắt đường cong nào.'

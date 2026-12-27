@@ -10,6 +10,7 @@ Backward stability is a strong demand, and some good algorithms do not meet it. 
 
 ::: definition def:bks-mixed-stable (Forward stable and mixed stable) {lean="none: the rounding model is an assumption about the hardware, as in A2"}
 Let an algorithm compute $\hat{y}$ for $y = f(x)$, and let $\kappa_f(x)$ be the relative condition number of $f$ at $x$ (@def:flp-condition-number).
+
 1. The algorithm is **forward stable** if $\lVert \hat{y} - y \rVert \le c \, \kappa_f(x) \, u \lVert y \rVert$ for all $x$.
 2. The algorithm is **mixed forward-backward stable** if for all $x$
 $$ \hat{y} + \Delta y = f(x + \Delta x) , \qquad \lVert \Delta y \rVert \le c u \lVert y \rVert , \quad \lVert \Delta x \rVert \le c u \lVert x \rVert . $$ {#eq:bks-mixed}

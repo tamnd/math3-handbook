@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G17-geometric-group-theory/09-cat-zero-spaces/notes.md
-source_hash: "aae22d7f"
+source_hash: "f272def4"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ trên trường có hai phần tử [@gardam2021]. Đó là phản ví dụ đ�
 
 ## Đi tiếp từ đây
 
-Chương 11 xét các phức lập phương, và với chúng điều kiện về đồ thị liên kết là một điều kiện tổ hợp. G8 có các đa tạp với $K \leq 0$, G30 có các không gian đối xứng và G25 có các tòa nhà.
+Chương 11 xét các phức lập phương, và với chúng điều kiện về đồ thị liên kết là một điều kiện tổ hợp. G8 có các đa tạp với $K \leq 0$ và các không gian đối xứng, G30 có các dàn của chúng và G25 có các tòa nhà.
 
 ## Sách khác
 

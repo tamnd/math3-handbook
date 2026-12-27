@@ -6,11 +6,18 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from fractions import Fraction
 
+from mhb.figlib import figure  # noqa: E402
+
 LO, HI, U = 0, 24, 0.42
 LIMIT, MAN, BOX = 600, 80, 25
 
 
-def tikz() -> str:
+ALT = ("A number line for b with a dot at each whole number from 0 to 24. An upright mark stands at 20.8. The dots "
+       "from 0 to 20 on its left are closed, and the dots from 21 to 24 on its right are open.")
+
+
+@figure("s11-ine-lift", alt=ALT)
+def tikz(_canvas) -> str:
     bound = Fraction(LIMIT - MAN, BOX)
     assert float(bound) == 20.8
     out = numberline(LO, HI, 0, U, label_every=2)

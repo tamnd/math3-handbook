@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.7pt" height="158.07pt" viewBox="0 0 321.7 158.07">
 <!-- figure a1-pca-opening from figs/A1/a1-pca-opening.py, function opening; fig:pca-opening -->
-<metadata id="m3-figure">{"name": "a1-pca-opening", "source": "figs/A1/a1-pca-opening.py", "function": "opening", "labels": ["fig:pca-opening"], "sha256": "8391a5cd35142d8c3d9f100d475cd890c95c97d6b23b37d40385e8da6fe8c643", "alt": "A cloud of 150 points with the petal length from 1 to 7 cm across and the sepal length from 4.3 to 7.9 cm up. A small group sits at the lower left and a longer band runs up to the right. From the mean point a long coloured arrow points up the band, and a short black arrow points across it. A thin ellipse surrounds most points."}</metadata>
+<metadata id="m3-figure">{"name": "a1-pca-opening", "source": "figs/A1/a1-pca-opening.py", "function": "opening", "labels": ["fig:pca-opening"], "sha256": "8391a5cd35142d8c3d9f100d475cd890c95c97d6b23b37d40385e8da6fe8c643", "alt": "Một đám 150 điểm với chiều dài cánh hoa từ 1 đến 7 cm theo chiều ngang và chiều dài đài hoa từ 4.3 đến 7.9 cm theo chiều dọc. Một nhóm nhỏ nằm ở phía dưới bên trái và một dải dài hơn chạy lên phía phải. Từ điểm trung bình, một mũi tên dài tô màu chỉ dọc theo dải lên trên, và một mũi tên đen ngắn chỉ ngang qua dải. Một elip mảnh bao quanh hầu hết các điểm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

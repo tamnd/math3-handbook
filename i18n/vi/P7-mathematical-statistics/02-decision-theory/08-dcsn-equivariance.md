@@ -1,7 +1,7 @@
 ---
 title: "Tính đối xứng"
 source: content/P7-mathematical-statistics/02-decision-theory/08-dcsn-equivariance.md
-source_hash: "e6eeb705"
+source_hash: "95c25eb7"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một **ước lượng đẳng biến** là một hàm đo được $\delta \co
 
 ::: theorem thm:dcsn-pitman (Pitman) {lean="none: Mathlib không có ước lượng đẳng biến"}
 Giả sử một ước lượng đẳng biến $\delta_0$ nào đó có rủi ro hữu hạn. Gọi $N$ là tập mọi $x$ mà với nó $\int f(x - \theta \mathbf{1}) \, d\theta$ bằng $0$ hoặc $\int (1 + \theta^2) f(x - \theta \mathbf{1}) \, d\theta$ vô hạn. Khi đó $P_\theta(N) = 0$ với mọi $\theta$. Quy tắc
-$$ \delta_P(x) = \frac{\int \theta \, f(x - \theta \mathbf{1}) \, d\theta}{\int f(x - \theta \mathbf{1}) \, d\theta} \ \text{ với } x \notin N , \qquad \delta_P(x) = x_n \ \text{ với } x \in N , $$ {#eq:dcsn-pitman}
+$$ \begin{aligned} \delta_P(x) &= \frac{\int \theta \, f(x - \theta \mathbf{1}) \, d\theta}{\int f(x - \theta \mathbf{1}) \, d\theta} \ \text{ với } x \notin N , \\ \delta_P(x) &= x_n \ \text{ với } x \in N , \end{aligned} $$ {#eq:dcsn-pitman}
 là đẳng biến và có rủi ro nhỏ nhất trong mọi ước lượng đẳng biến. Mỗi ước lượng đẳng biến khác có cùng rủi ro này trùng với $\delta_P$ bên ngoài một tập không đáng kể đối với mọi $P_\theta$.
 :::
 
@@ -51,7 +51,7 @@ Cho $f = 0$ bên ngoài $[-b, b]^n$ với một $b > 0$ nào đó. Khi đó $\de
 
 ::: proof
 Quy tắc $X_n$ có rủi ro không quá $b^2$, nên áp dụng được @thm:dcsn-pitman. Gọi $R_0$ là rủi ro hằng của $\delta_P$. Với $M > 2b$, cho $\pi_M$ là tiên nghiệm đều trên $[-M, M]$, và cho $\delta_M$ là trung bình hậu nghiệm của nó. Nếu $\lvert x_n \rvert \le M - b$ thì $f(x - \theta \mathbf{1}) > 0$ đòi hỏi $\lvert x_n - \theta \rvert \le b$, nên $\lvert \theta \rvert \le M$. Với những $x \notin N$ như vậy, mật độ tiên nghiệm là hằng số ở nơi hàm hợp lý dương, và $\delta_M(x) = \delta_P(x)$. Nếu $\lvert \theta \rvert \le M - 2b$ thì $\lvert X_n \rvert \le M - b$ hầu chắc chắn dưới $P_\theta$. Do đó
-$$ R_0 \ge r(\pi_M) = \frac{1}{2M} \int_{-M}^{M} R(\theta, \delta_M) \, d\theta \ge \frac{1}{2M} \int_{-M + 2b}^{M - 2b} R_0 \, d\theta = \Big( 1 - \frac{2b}{M} \Big) R_0 . $$ {#eq:dcsn-pitman-bound}
+$$ \begin{aligned} R_0 &\ge r(\pi_M) = \frac{1}{2M} \int_{-M}^{M} R(\theta, \delta_M) \, d\theta \\ &\ge \frac{1}{2M} \int_{-M + 2b}^{M - 2b} R_0 \, d\theta = \Big( 1 - \frac{2b}{M} \Big) R_0 . \end{aligned} $$ {#eq:dcsn-pitman-bound}
 Vậy $r(\pi_M) \to R_0$ khi $M \to \infty$, và @thm:dcsn-minimax-limit chứng minh khẳng định.
 :::
 

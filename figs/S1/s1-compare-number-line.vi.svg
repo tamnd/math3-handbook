@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.51pt" height="68.21pt" viewBox="0 0 357.51 68.21">
-<!-- figure s1-compare-number-line from figs/S1/s1-compare-number-line.py; fig:compare-number-line -->
-<metadata id="m3-figure">{"name": "s1-compare-number-line", "source": "figs/S1/s1-compare-number-line.py", "function": "", "labels": ["fig:compare-number-line"], "sha256": "66f5482107268535f191b125f33a9ad81e23255a3998707f0d0e9c44a5967094"}</metadata>
+<!-- figure s1-compare-number-line from figs/S1/s1-compare-number-line.py, function tikz; fig:compare-number-line -->
+<metadata id="m3-figure">{"name": "s1-compare-number-line", "source": "figs/S1/s1-compare-number-line.py", "function": "tikz", "labels": ["fig:compare-number-line"], "sha256": "aa8c8caad9026b655fe43811f2f87c1e316a94b23a73c6eaea45c0fc6d2ae735", "alt": "Tia số từ 0 đến 10 với hai chấm ở 6 và 8. Hai lần nhảy một bước sang phải đi từ 6 đến 8. Một mũi tên dưới tia số chỉ sang phải với chữ lớn hơn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

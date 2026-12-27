@@ -1,0 +1,5 @@
+title: Ultraproducts and Łoś's theorem
+budget: 33
+concepts: [ultrapower, regular-ultrafilter, countably-incomplete-ultrafilter, pseudofinite-structure, pseudofinite-field, nonstandard-reals, standard-part]
+figures: [f8-ulpr-opening, f8-ulpr-squares, f8-ulpr-reduct, f8-ulpr-tree, f8-ulpr-saturation, f8-ulpr-classes, f8-ulpr-back-forth, f8-ulpr-cycles, f8-ulpr-hyperreal]
+sources: [skolem1934, lang1952, langweil1954, los1955, kochen1961, keisler1961, robinson1961, fraynemorelscott1962, keisler1964, axkochen1965, robinson1966, terjanian1966, ax1968, shelah1971, changkeisler1990, hodges1993, marker2002, chatzidakis2009, heathbrown2010, keisler2010, breuillardgreentao2012, hrushovski2012, kruckman2013, tentziegler2012, mathlib2026]

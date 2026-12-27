@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="193.23pt" height="129.08pt" viewBox="0 0 193.23 129.08">
-<!-- figure s23-fta-real-factors from figs/S23/s23-fta-real-factors.py; fig:fta-real-factors -->
-<metadata id="m3-figure">{"name": "s23-fta-real-factors", "source": "figs/S23/s23-fta-real-factors.py", "function": "", "labels": ["fig:fta-real-factors"], "sha256": "5b3f1016ffdd77f72817b2e833a393a7fb58d1f4b70ec184f23dd2f134762113"}</metadata>
+<!-- figure s23-fta-real-factors from figs/S23/s23-fta-real-factors.py, function tikz; fig:fta-real-factors -->
+<metadata id="m3-figure">{"name": "s23-fta-real-factors", "source": "figs/S23/s23-fta-real-factors.py", "function": "tikz", "labels": ["fig:fta-real-factors"], "sha256": "97df3000cd61efac7bcf14e4290c263df040bdfeff534174a4f164bb8e5fb1be", "alt": "Four dots on a dashed unit circle, the corners of a square with vertical and horizontal sides: plus or minus the square root of 2 over 2, plus or minus the square root of 2 over 2 times i. A vertical segment joins the two right dots and is marked z squared minus the square root of 2 times z plus 1. Another joins the two left dots and is marked z squared plus the square root of 2 times z plus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

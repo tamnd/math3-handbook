@@ -114,6 +114,9 @@ Use the package `examples/C3/gmres` or your own program. Let $A$ be the convecti
 In Lean with Mathlib, prove that $\lVert (1 - z / 2)^k \rVert \le (1/2)^k$ for every complex $z$ with $\lVert z - 2 \rVert \le 1$ and every $k \in \mathbb{N}$. This is the step of @prop:gmr-disc with $c = 2$ and $\rho = 1$.
 :::
 
+::: lean exr:gmr-lean
+:::
+
 ## Talk about it
 
 - The eigenvalues decide the speed of conjugate gradients, but not of GMRES. Which information about a nonnormal matrix would you compute first, and what does it cost?

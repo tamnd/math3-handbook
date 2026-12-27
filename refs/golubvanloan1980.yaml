@@ -1,6 +1,7 @@
 key: golubvanloan1980
 type: article
 authors: [Gene H. Golub, Charles F. Van Loan]
+last_names: [Golub, Van Loan]
 title: An analysis of the total least squares problem
 journal: SIAM Journal on Numerical Analysis
 volume: 17

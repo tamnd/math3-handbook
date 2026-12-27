@@ -24,6 +24,7 @@ This follows from @thm:trid-holder with $r = 1$, @thm:trid-ideal and $|\operator
 
 ::: theorem thm:trid-duality (Duality)
 For $B$ let $\ell_B(A) = \operatorname{tr}(AB)$.
+
 1. Let $1 < p < \infty$ and $\frac1p + \frac1q = 1$. Then $B \mapsto \ell_B$ is an isometric isomorphism of $\mathcal{S}_q$ onto the dual of $\mathcal{S}_p$.
 2. $B \mapsto \ell_B$ is an isometric isomorphism of $B(\mathcal{H})$ onto the dual of $\mathcal{S}_1$.
 3. $B \mapsto \ell_B$ is an isometric isomorphism of $\mathcal{S}_1$ onto the dual of $\mathcal{S}_\infty$.

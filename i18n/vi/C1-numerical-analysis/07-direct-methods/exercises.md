@@ -8,6 +8,7 @@ reviewed_by: ""
 
 ::: exercise exr:dls-lu-3x3 {level=1}
 Cho $A = \begin{pmatrix} 2 & 1 & 1 \\ 4 & 3 & 3 \\ 8 & 7 & 9 \end{pmatrix}$.
+
 1. Tính $PA = LU$ với chọn trụ một phần. Viết $P$, $L$ và $U$.
 2. Kiểm tra rằng mọi phần tử của $L$ có độ lớn không quá 1.
 3. Dùng các nhân tử để giải $Ax = (4, 10, 24)^{\mathsf T}$.
@@ -40,6 +41,7 @@ Giải hệ với ma trận ba đường chéo cấp 4 có các hàng $(-1, 2, -
 
 ::: exercise exr:dls-dominance-columns {level=2}
 Cho $A$ chéo trội ngặt theo cột.
+
 1. Chứng minh rằng chọn trụ một phần không đổi chỗ ở bước đầu tiên.
 2. Chứng minh rằng khối còn lại lại chéo trội ngặt theo cột. Dùng @thm:dls-diagonal-dominance cho $A^{\mathsf T}$, và sự kiện khối còn lại của $A^{\mathsf T}$ là chuyển vị của khối còn lại của $A$.
 3. Kết luận rằng chọn trụ một phần hoàn toàn không đổi chỗ hàng nào.
@@ -56,6 +58,7 @@ Với $L = \begin{pmatrix} l_{11} & 0 \\ l_{21} & l_{22} \end{pmatrix}$, viết 
 
 ::: exercise exr:dls-inverse-cost {level=2}
 Để tính $A^{-1}$, phân tích $PA = LU$ và giải $LUx_j = Pe_j$ với $j = 1, \dots, n$.
+
 1. Chứng minh rằng phép thế xuôi với $Pe_j$ chỉ cần các hàng bên dưới vị trí của số một, và tất cả $n$ phép thế xuôi cộng lại tốn khoảng $\frac{1}{3} n^{3}$ flop.
 2. Chứng minh rằng tổng chi phí là khoảng $2n^{3}$ flop, gấp ba lần chi phí của phép phân tích.
 3. So sánh chi phí giải $Ax = b$ với $k$ vế phải bằng các nhân tử và bằng $A^{-1}$.
@@ -63,6 +66,7 @@ Với $L = \begin{pmatrix} l_{11} & 0 \\ l_{21} & l_{22} \end{pmatrix}$, viết 
 
 ::: exercise exr:dls-cholesky-solve {level=3}
 Cho $\hat{L}$ là nhân tử Cholesky được tính của một ma trận xác định dương $A$, và cho $\hat{x}$ được tính bằng phép thế xuôi với $\hat{L}$ và phép thế ngược với $\hat{L}^{\mathsf T}$.
+
 1. Chứng minh rằng $\gamma_a + \gamma_b + \gamma_a \gamma_b \le \gamma_{a + b}$ và $\gamma_a + \gamma_b \le \gamma_{a + b}$.
 2. Chứng minh rằng $(A + \Delta A) \hat{x} = b$ với $\lvert \Delta A \rvert \le \gamma_{3n + 1} \lvert \hat{L} \rvert \lvert \hat{L} \rvert^{\mathsf T}$.
 3. Suy ra một cận cho $\lvert \Delta a_{ij} \rvert$ theo $\sqrt{a_{ii} a_{jj}}$, như trong @thm:dls-cholesky-stable.
@@ -70,6 +74,7 @@ Cho $\hat{L}$ là nhân tử Cholesky được tính của một ma trận xác 
 
 ::: exercise exr:dls-cholesky-positive {level=3}
 Cho $A$ là ma trận đối xứng xác định dương.
+
 1. Chứng minh rằng $a_{11} > 0$ và khối còn lại $a'_{ij} = a_{ij} - a_{i1} a_{1j} / a_{11}$ lại là ma trận đối xứng xác định dương.
 2. Chứng minh rằng $a'_{ii} \le a_{ii}$, và $\lvert a_{ij} \rvert \le \sqrt{a_{ii} a_{jj}}$ với mọi ma trận xác định dương.
 3. Kết luận rằng phép khử không chọn trụ chạy đến cùng trong số học chính xác với các phần tử trụ dương, và $\rho_n \le 1$.
@@ -77,6 +82,7 @@ Cho $A$ là ma trận đối xứng xác định dương.
 
 ::: exercise exr:dls-arrow-fill {level=3}
 Cho $A$ là ma trận mũi tên cấp $n$ với các phần tử khác không trên đường chéo và ở hàng và cột đầu tiên, và giả sử không có sự triệt tiêu nào xảy ra.
+
 1. Chứng minh rằng phép khử không chọn trụ lấp đầy mọi số không của $A$, nên phần lấp đầy có $(n - 1)(n - 2)$ phần tử.
 2. Chứng minh rằng sau khi đảo ngược thứ tự của các ẩn và các phương trình thì không có phần tử lấp đầy nào.
 3. So sánh chi phí của hai phép phân tích.
@@ -85,6 +91,7 @@ Cho $A$ là ma trận mũi tên cấp $n$ với các phần tử khác không tr
 
 ::: exercise exr:dls-lauchli {level=3}
 Cho $A$ là ma trận Läuchli của @sec:dls-least-squares với $\epsilon > 0$.
+
 1. Tìm các trị riêng của $A^{\mathsf T} A$, và chứng minh rằng $\kappa_2(A) = \sqrt{2 + \epsilon^{2}}/\epsilon$.
 2. Chứng minh rằng $Ax = b$ với $b = (2, \epsilon, \epsilon)^{\mathsf T}$ có nghiệm chính xác $x = (1, 1)^{\mathsf T}$ với phần dư bằng không.
 3. Chứng minh rằng $A^{\mathsf T} A$ được tính là suy biến với $\epsilon \le 2^{-27}$, và với $\epsilon = 10^{-6}$ thì có thể chờ đợi hệ phương trình chuẩn chỉ cho khoảng 4 chữ số đúng.
@@ -100,6 +107,7 @@ Cho $A$ là ma trận Läuchli của @sec:dls-least-squares với $\epsilon > 0$
 
 ::: exercise exr:dls-compute-growth {level=2 compute=true}
 Dùng hàm `Growth` của gói `linsys` để đo hệ số tăng trưởng của chọn trụ một phần cho các ma trận ngẫu nhiên với các phần tử chuẩn tắc độc lập.
+
 1. Lấy 20 ma trận cho mỗi cấp $n = 10, 50, 100, 200$ và $500$, và in ra giá trị trung bình và hệ số tăng trưởng lớn nhất với mỗi $n$.
 2. Khớp $\rho_n \approx c n^{\alpha}$ với các giá trị trung bình bằng bình phương tối thiểu trên các lôgarit, và so sánh $\alpha$ với @fig:dls-growth.
 3. So sánh hệ số tăng trưởng lớn nhất quan sát được với $n = 500$ với cận $2^{499}$.

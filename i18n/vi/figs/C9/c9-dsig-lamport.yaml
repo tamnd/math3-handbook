@@ -1,0 +1,3 @@
+# The alt text of figs/C9/c9-dsig-lamport.py in Vietnamese.
+alt:
+  c9-dsig-lamport: "Một lưới sáu ô gồm hai hàng, b = 0 ở trên và b = 1 ở dưới, và ba cột i = 1, 2, 3. Mỗi ô chứa một số bí mật và, ở dưới số đó, giá trị công khai là 4 mũ số đó theo môđun 2039. Các ô của thông điệp 101 được tô đậm: hàng 1 ở cột 1, hàng 0 ở cột 2 và hàng 1 ở cột 3, với các số bí mật 380, 986 và 198."

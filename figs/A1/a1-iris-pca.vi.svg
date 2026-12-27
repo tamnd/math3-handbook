@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.5pt" height="149.83pt" viewBox="0 0 320.5 149.83">
 <!-- figure a1-iris-pca from figs/A1/a1-iris-pca.py, function iris_pca; fig:iris-pca -->
-<metadata id="m3-figure">{"name": "a1-iris-pca", "source": "figs/A1/a1-iris-pca.py", "function": "iris_pca", "labels": ["fig:iris-pca"], "sha256": "8a27f3eebc0e2700cee595c11f18653145527f8cc006c2097d8ab89562b74289", "alt": "A scatter plot of 150 points with the first score from -3.2 to 3.8 across and the second score from -1.3 to 1.4 up. The setosa flowers, filled circles, form a separate group on the left. The versicolor flowers, hollow circles, and the virginica flowers, crosses, form two groups on the right that overlap a little."}</metadata>
+<metadata id="m3-figure">{"name": "a1-iris-pca", "source": "figs/A1/a1-iris-pca.py", "function": "iris_pca", "labels": ["fig:iris-pca"], "sha256": "8a27f3eebc0e2700cee595c11f18653145527f8cc006c2097d8ab89562b74289", "alt": "Một biểu đồ phân tán của 150 điểm với điểm thành phần chính thứ nhất từ -3.2 đến 3.8 theo chiều ngang và điểm thành phần chính thứ hai từ -1.3 đến 1.4 theo chiều dọc. Các bông hoa setosa, hình tròn đặc, tạo thành một nhóm tách riêng ở bên trái. Các bông hoa versicolor, hình tròn rỗng, và các bông hoa virginica, dấu chéo, tạo thành hai nhóm ở bên phải, chồng lên nhau một ít."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,5 @@
+# The labels of figs/P7/p7-umpt-generalized.py in Vietnamese.
+'(a)~a line and a convex curve': '(a)~đường thẳng và đường cong lồi'
+'(b)~a ratio and its cut': '(b)~một tỉ số và ngưỡng của nó'
+alt:
+  p7-umpt-generalized: "(a) Một đường cong lồi tăng và một đường thẳng gặp nhau tại hai điểm x = -1.96 và x = 1.96. Ở giữa hai điểm này, đường cong nằm dưới đường thẳng. Ở bên ngoài, đường cong nằm phía trên đường thẳng. (b) Một đường cong có đỉnh 0.824 tại x = 0 và một đường ngang ở độ cao 0.820. Đường cong nằm phía trên đường ngang trong dải tô nhạt từ -0.103 đến 0.103."

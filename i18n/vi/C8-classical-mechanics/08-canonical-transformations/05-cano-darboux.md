@@ -1,7 +1,7 @@
 ---
 title: "Định lý Darboux"
 source: content/C8-classical-mechanics/08-canonical-transformations/05-cano-darboux.md
-source_hash: "e612aadd"
+source_hash: "4b91cf3c"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Trên mặt cầu đơn vị, dùng kinh độ $\varphi$ và vĩ độ $\beta$, 
 Cho $\omega$ là một $2$-dạng đóng không suy biến trên một đa tạp $N$ có số chiều $2n$. Khi đó mỗi điểm của $N$ có một lân cận với các tọa độ chính tắc, tức là một bản đồ với $\omega = \sum_i dq^i \wedge dp_i$.
 :::
 
-Ta phát biểu định lý này, như G4 làm trong @sec:dfm-symplectic, và để chứng minh đầy đủ cho G16. Các chứng minh có trong [@arnold1989, §43] và [@lee2013, Chapter 22]. Ý tưởng của Moser rất ngắn. Chọn một bản đồ mà trong đó điểm này là $0$ và $\omega$ tại $0$ có dạng chuẩn $\omega_0 = \sum dq^i \wedge dp_i$, được mở rộng với các hệ số hằng. Nối hai dạng bằng $\omega_t = \omega_0 + t(\omega - \omega_0)$. Gần $0$, mọi $\omega_t$ với $0 \le t \le 1$ đều không suy biến. Theo bổ đề Poincaré (@thm:drc-poincare-lemma) $\omega - \omega_0 = d\alpha$, và ta có thể chọn $\alpha = 0$ tại điểm $0$. Cho các trường $Z_t$ được xác định bởi $i_{Z_t}\omega_t = -\alpha$. Dòng của các trường này mang $\omega_0$ tới $\omega$ gần $0$, vì sự thay đổi của $\omega_t$ theo $t$ và sự thay đổi dọc theo $Z_t$ triệt tiêu nhau. Bạn điền các bước còn thiếu trong @exr:cano-moser.
+Ta phát biểu định lý này, như G4 làm trong @sec:dfm-symplectic, và dành chứng minh đầy đủ cho G16 (@thm:darb-darboux). Các chứng minh có trong [@arnold1989, §43] và [@lee2013, Chapter 22]. Ý tưởng của Moser rất ngắn. Chọn một bản đồ mà trong đó điểm này là $0$ và $\omega$ tại $0$ có dạng chuẩn $\omega_0 = \sum dq^i \wedge dp_i$, được mở rộng với các hệ số hằng. Nối hai dạng bằng $\omega_t = \omega_0 + t(\omega - \omega_0)$. Gần $0$, mọi $\omega_t$ với $0 \le t \le 1$ đều không suy biến. Theo bổ đề Poincaré (@thm:drc-poincare-lemma) $\omega - \omega_0 = d\alpha$, và ta có thể chọn $\alpha = 0$ tại điểm $0$. Cho các trường $Z_t$ được xác định bởi $i_{Z_t}\omega_t = -\alpha$. Dòng của các trường này mang $\omega_0$ tới $\omega$ gần $0$, vì sự thay đổi của $\omega_t$ theo $t$ và sự thay đổi dọc theo $Z_t$ triệt tiêu nhau. Bạn điền các bước còn thiếu trong @exr:cano-moser.
 
 Cả hai giả thiết về $\omega$ đều cần thiết. Nếu $\omega = \sum dq^i \wedge dp_i$ gần mỗi điểm, thì $\omega$ đóng và không suy biến.
 

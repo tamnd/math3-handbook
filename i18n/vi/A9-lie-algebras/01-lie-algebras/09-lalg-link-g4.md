@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: Nhóm Lie"
 source: content/A9-lie-algebras/01-lie-algebras/09-lalg-link-g4.md
-source_hash: "33d7e5d4"
+source_hash: "31e231ea"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Với các [[matrix-lie-group|nhóm Lie ma trận]] của G4, @prop:lgp-commutat
 
 ## Đồng cấu và nhóm con {#sec:lalg-link-g4-subgroups link=G4}
 
-Một đồng cấu trơn giữa các nhóm Lie có một đạo hàm tại phần tử đơn vị, và @thm:lgp-homomorphism chỉ ra rằng đạo hàm này là một đồng cấu đại số Lie. Theo chiều ngược lại, @prop:lgp-subalgebra dựng từ mỗi đại số Lie con của đại số Lie của $G$ một nhóm con liên thông của $G$ có đại số Lie ấy. Vậy các đại số con của Mục 1.4 ứng với các nhóm con liên thông.
+Một đồng cấu trơn giữa các nhóm Lie có một đạo hàm tại phần tử đơn vị, và @thm:lgp-homomorphism chỉ ra rằng đạo hàm này là một đồng cấu đại số Lie. Theo chiều ngược lại, @prop:lgp-subalgebra dựng từ mỗi đại số Lie con của đại số Lie của $G$ một nhóm con liên thông của $G$ có đại số Lie ấy. G4 cho một phác thảo của chứng minh, và Chương 4 của G12 Nhóm Lie cho chứng minh đầy đủ. Vậy các đại số con của Mục 1.4 ứng với các nhóm con liên thông.
 
 Sự tương ứng này không hoàn hảo, vì các nhóm khác nhau có thể có cùng đại số Lie. G4 dựng một đồng cấu từ $SU(2)$, các quaternion đơn vị, lên $SO(3)$ với hạt nhân $\{\pm 1\}$ (@thm:lgp-su2-so3). Đạo hàm của nó là một đẳng cấu đại số Lie, và @exr:lalg-su2 tìm ra nó bằng ma trận. Hai nhóm khác nhau ở tâm và ở nhóm cơ bản, nhưng không khác nhau ở đại số Lie.
 

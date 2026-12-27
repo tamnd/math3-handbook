@@ -8,10 +8,18 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 
-def tikz() -> str:
+ALT = ("Four flat shapes in a row. (a) Three straight sides, with a corner pointing down. (b) Four straight sides, "
+       "all of the same length, and four square corners. (c) One round line with no corners. (d) Four straight "
+       "sides and four square corners, much longer than it is high.")
+
+
+@figure("s1-mile-shapes", alt=ALT)
+def tikz(_canvas) -> str:
     tri = [(0.0, 2.2), (2.6, 2.2), (1.7, 0.0)]
     sq = regular(4.6, 1.1, 1.1 * 2 ** 0.5, 4, 45)
     rect = [(9.2, 0.55), (13.2, 0.55), (13.2, 1.65), (9.2, 1.65)]

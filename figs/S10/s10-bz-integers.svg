@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="36.21pt" viewBox="0 0 377.67 36.21">
 <!-- figure s10-bz-integers from figs/S10/s10-bz-integers.py, function integers; fig:bz-integers -->
-<metadata id="m3-figure">{"name": "s10-bz-integers", "source": "figs/S10/s10-bz-integers.py", "function": "integers", "labels": ["fig:bz-integers"], "sha256": "b557ada09a4dbc2860359c7369124259cb7cd40cc469855589685486f285cd97", "alt": "A number line from -8 to 8 with a dot at every whole step. Rings above the line at -2.5, one half and 3.75 mark numbers between the dots."}</metadata>
+<metadata id="m3-figure">{"name": "s10-bz-integers", "source": "figs/S10/s10-bz-integers.py", "function": "integers", "labels": ["fig:bz-integers"], "sha256": "b52f37789189ac8ce26a3d9e6ff06a5fbfb9706501bd71e91629c5f086855005", "alt": "A number line from -8 to 8 with a dot at every whole step. Rings on the line at -2.5, one half and 3.75 mark numbers between the dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

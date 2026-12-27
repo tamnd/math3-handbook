@@ -1,0 +1,4 @@
+# The labels of figs/C9/c9-eccp-distortion.py in Vietnamese.
+'Frobenius': 'Frobenius'
+alt:
+  c9-eccp-distortion: "Một lưới vuông gồm 17 nhân 17 chấm cho các điểm aP + b phi(P). Hàng dưới cùng, với b = 0, là nhóm của P, và các điểm của nhóm này có tọa độ trong F_1019. Cột bên trái, với a = 0, là nhóm của phi(P). Một mũi tên cong có nhãn phi đi từ hàng dưới cùng tới cột bên trái, vì phi biến aP thành a phi(P). Một mũi tên dọc hai đầu cho thấy rằng Frobenius phản xạ lưới, biến b thành -b."

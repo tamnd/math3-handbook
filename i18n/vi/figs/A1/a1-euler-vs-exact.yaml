@@ -1,0 +1,3 @@
+# The words of figs/A1/a1-euler-vs-exact.py in Vietnamese.
+alt:
+  a1-euler-vs-exact: 'Một đường tròn đơn vị với các chấm cách đều trên đó, và hai đường xoắn ốc bắt đầu tại (1, 0) và xoắn ra ngoài, xa dần đường tròn. Đường có bước 0.25, vẽ với một chấm tại mỗi bước, lớn lên nhanh hơn đường có bước 0.1, vẽ bằng một đường không có chấm.'

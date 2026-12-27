@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="252.31pt" height="65.33pt" viewBox="0 0 252.31 65.33">
-<!-- figure s11-how-square from figs/S11/s11-how-square.py; fig:how-square -->
-<metadata id="m3-figure">{"name": "s11-how-square", "source": "figs/S11/s11-how-square.py", "function": "", "labels": ["fig:how-square"], "sha256": "aaf36e93ce0525b95046555e65aaf8cf55aceac75e0f4ce4d8e263f7b2ebb0d9"}</metadata>
+<!-- figure s11-how-square from figs/S11/s11-how-square.py, function tikz; fig:how-square -->
+<metadata id="m3-figure">{"name": "s11-how-square", "source": "figs/S11/s11-how-square.py", "function": "tikz", "labels": ["fig:how-square"], "sha256": "67b9310f2ed896035afa8a6f33826104dfc91e58e4eda7bcd69d0ff72f0d67d6", "alt": "Two number lines from minus 5 to 5. The upper one, for x equals 3, has one dot at 3. An arrow marked square goes down to the lower one, for x squared equals 9, which has dots at 3 and at minus 3; the dot at minus 3 has a circle around it and the word new."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

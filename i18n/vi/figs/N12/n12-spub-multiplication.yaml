@@ -1,3 +1,5 @@
 # The labels of figs/N12/n12-spub-multiplication.py in Vietnamese.
 '(a)~position': '(a)~vị trí'
 '(b)~frequency': '(b)~tần số'
+alt:
+  n12-spub-multiplication: 'Hai phần vẽ cùng tỉ lệ. Bên trái: bướu Gauss u, có chiều cao 1, và đường cong -u'''', bằng 2 pi tại 0, cắt mức không ở gần cộng trừ 0.4 và xuống dưới không ở cả hai bên trước khi trở về 0. Bên phải: biến đổi của u, cũng là bướu đó, và biến đổi của -u'''', một đường cong bằng 0 tại gốc tọa độ và có hai bướu cao khoảng 4.6 ở gần cộng trừ 0.56.'

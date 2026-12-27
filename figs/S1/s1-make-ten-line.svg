@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.01pt" height="56.4pt" viewBox="0 0 374.01 56.4">
-<!-- figure s1-make-ten-line from figs/S1/s1-make-ten-line.py; fig:make-ten-line -->
-<metadata id="m3-figure">{"name": "s1-make-ten-line", "source": "figs/S1/s1-make-ten-line.py", "function": "", "labels": ["fig:make-ten-line"], "sha256": "c6e92f1df3e2ed2622a0dc97ec6ed5c0722fc773ae49852b8044884ad09cd462"}</metadata>
+<!-- figure s1-make-ten-line from figs/S1/s1-make-ten-line.py, function tikz; fig:make-ten-line -->
+<metadata id="m3-figure">{"name": "s1-make-ten-line", "source": "figs/S1/s1-make-ten-line.py", "function": "tikz", "labels": ["fig:make-ten-line"], "sha256": "2f6e28b63f23640bf50d2a4dcd225e505e48cc6c3afc64945a07b36631c05ad4", "alt": "A number line from 0 to 20 with dots at 8, 10 and 13. A jump of 2 goes from 8 to 10, and a jump of 3 goes from 10 to 13."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

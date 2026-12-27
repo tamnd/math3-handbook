@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.15pt" height="147.93pt" viewBox="0 0 374.15 147.93">
 <!-- figure p7-unbi-silent-second from figs/P7/p7-unbi-silent-second.py, function silent; fig:unbi-silent-second -->
-<metadata id="m3-figure">{"name": "p7-unbi-silent-second", "source": "figs/P7/p7-unbi-silent-second.py", "function": "silent", "labels": ["fig:unbi-silent-second"], "sha256": "65a5fcd5ae737ff140132db1ff7fee9a7e2c48c40cecc7851836be619fe06cb7", "alt": "(a) Vertical bars over the shares 0, 0.1 and 0.2. The bar at 0 has the height 0.758, the bar at 0.1 the height 0.21, and the bar at 0.2 is very short. A dashed vertical line is at 0.0273. (b) Two rows of dots, each with one top and a long tail to the right. The black dots of 0.9 to the power S have their top at 0.0225, to the left of the dashed line at 0.0273. The open gray dots have their top on the line and lie farther to the right."}</metadata>
+<metadata id="m3-figure">{"name": "p7-unbi-silent-second", "source": "figs/P7/p7-unbi-silent-second.py", "function": "silent", "labels": ["fig:unbi-silent-second"], "sha256": "65a5fcd5ae737ff140132db1ff7fee9a7e2c48c40cecc7851836be619fe06cb7", "alt": "(a) Các cột thẳng đứng tại các tỉ lệ 0, 0.1 và 0.2. Cột tại 0 có độ cao 0.758, cột tại 0.1 có độ cao 0.21, và cột tại 0.2 rất ngắn. Một đường thẳng đứng nét đứt ở 0.0273. (b) Hai dãy chấm, mỗi dãy có một đỉnh và một đuôi dài về bên phải. Các chấm đen của 0.9 lũy thừa S có đỉnh ở 0.0225, bên trái đường nét đứt ở 0.0273. Các chấm rỗng màu xám có đỉnh trên đường này và nằm xa hơn về bên phải."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

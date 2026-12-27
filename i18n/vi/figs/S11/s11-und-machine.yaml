@@ -2,3 +2,5 @@
 '(a) forward': '(a) đi tới'
 '(b) back': '(b) đi lùi'
 '(c) the work': '(c) cách làm'
+alt:
+  s11-und-machine: '(a), đi tới: x vào máy nhân 3, rồi 3x vào máy cộng 5, và 20 đi ra. (b), đi lùi, từ phải sang trái: 20 vào máy trừ 5, rồi 15 vào máy chia cho 3, và 5 đi ra. (c), cách làm: x bằng ngoặc 20 trừ 5, chia cho 3, bằng 15 chia cho 3 bằng 5.'

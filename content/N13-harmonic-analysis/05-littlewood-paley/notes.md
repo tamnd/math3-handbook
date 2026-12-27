@@ -10,7 +10,7 @@ Littlewood and Paley announced the theorem on dyadic blocks of Fourier series in
 
 ## Where it goes
 
-Chapter 6 uses the pieces to prove that a function $m$ is a multiplier on $L^p$ when it is smooth on each octave, uniformly in the octaves. In Chapter 7 the square of $t \, \partial_t u$ gives a measure on the half-space, which describes the functions of bounded mean oscillation. In Chapter 8 the area integral describes the Hardy space, which takes the place of $L^1$ in @thm:hlp-g-function. The Haar functions (@prop:hilb-haar-complete) divide a function by scales too, but they have jumps; C6 builds smooth wavelets. N22 uses such bounds for equations that change in time.
+Chapter 6 uses the pieces to prove that a function $m$ is a multiplier on $L^p$ when it is smooth on each octave, uniformly in the octaves. In Chapter 7 the square of $t \, \partial_t u$ gives a measure on the half-space, which describes the functions of bounded mean oscillation. In Chapter 8 the area integral describes the Hardy space, which takes the place of $L^1$ in @thm:hlp-g-function. The Haar functions (@prop:hilb-haar-complete) divide a function by scales too, but they have jumps. C6 builds other wavelets with compact support, those of Daubechies. N22 uses such bounds for equations that change in time.
 
 ## Other books
 

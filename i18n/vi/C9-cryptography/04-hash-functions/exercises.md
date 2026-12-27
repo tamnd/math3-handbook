@@ -134,7 +134,7 @@ Cho $H$ là một hàm Merkle-Damgård được tạo từ một hàm nén $h$ v
 :::
 
 ::: exercise exr:hmsg-cgh {level=4 source=canettigoldreichhalevi2004}
-Bắt đầu từ một lược đồ chữ ký an toàn trong mô hình tiên tri ngẫu nhiên, với đầu ra $\ell$ bit cho máy tiên tri. Bên ký mới trước hết đọc thông điệp $m$ như một chương trình $P$ có nhiều nhất là $\lvert m \rvert$ bit. Các chương trình này là chương trình thường: các chương trình này không thể truy vấn máy tiên tri. Bên ký chạy $P$ trong một số bước cho bởi một đa thức cố định, trên $t = \lvert m \rvert + \lambda$ đầu vào $1, 2, \ldots, t$, được viết dưới dạng xâu. Nếu $P(j) = H(j)$ với tất cả các đầu vào đó, thì bên ký đưa ra khóa bí mật của mình. Nếu không, bên ký ký như trước.
+Bắt đầu từ một lược đồ chữ ký an toàn trong mô hình tiên tri ngẫu nhiên, với đầu ra $\ell$ bit cho máy tiên tri. Người ký mới trước hết đọc thông điệp $m$ như một chương trình $P$ có nhiều nhất là $\lvert m \rvert$ bit. Các chương trình này là chương trình thường: các chương trình này không thể truy vấn máy tiên tri. Người ký chạy $P$ trong một số bước cho bởi một đa thức cố định, trên $t = \lvert m \rvert + \lambda$ đầu vào $1, 2, \ldots, t$, được viết dưới dạng xâu. Nếu $P(j) = H(j)$ với tất cả các đầu vào đó, thì người ký đưa ra khóa bí mật của mình. Nếu không, người ký ký như trước.
 
 1. Cố định một chương trình $P$. Hãy chỉ ra rằng xác suất để $P(j) = H(j)$ với mọi $j \le t$ là $2^{-\ell t}$. Lấy tổng trên mọi chương trình có nhiều nhất là $\lvert m \rvert$ bit, và kết luận rằng lược đồ mới vẫn an toàn trong mô hình.
 2. Giả sử $H$ được thay bằng một họ hàm $H^s$ có một chương trình ngắn. Nêu một kẻ tấn công lấy được khóa bí mật.

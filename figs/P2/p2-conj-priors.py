@@ -18,9 +18,9 @@ for (k, n), (means, ints) in CASES.items():
         assert round(a / (a + b), 3) == m
         assert round(beta_q(0.025, a, b), 2) == lo and round(beta_q(0.975, a, b), 2) == hi
 
-ALT = ("Two panels over p from 0 to 1, each with three curves. Left, after 4 of 5, a solid and a dashed curve rise "
-       "towards p equal to 1 and a dotted curve peaks near 0.56. Right, after 70 of 100, three narrow peaks near 0.7 "
-       "almost on top of each other.")
+ALT = ("Two panels over p from 0 to 1, each with three curves. Left, after 4 of 5, a solid curve peaks at 0.8, a "
+       "dashed curve near 0.88 and a dotted curve near 0.56. Right, after 70 of 100, the solid and the dashed curve "
+       "coincide in a narrow peak at 0.7, and the dotted peak lies a little to the left.")
 
 
 def panel(ax, k, n, ymax, yt):

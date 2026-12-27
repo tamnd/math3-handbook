@@ -1,7 +1,7 @@
 ---
 title: Các số nguyên
 source: content/F1-proofs/08-integers/01-integer-rules.md
-source_hash: "aa6e6e25"
+source_hash: "62bdbe50"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,8 +80,9 @@ Với mọi số nguyên $a$, $b$ và $c$:
 ::: proof
 Ta chứng minh các phần 3 và 5. Các phần còn lại có chứng minh cùng kiểu, và @exr:int-order-proofs yêu cầu bạn làm chúng.
 
-3. Các số $b - a$ và $c$ đều dương, nên theo quy tắc 6, tích của chúng $(b - a) c = bc - ac$ là số dương. Tức là $ac < bc$.
-5. Theo quy tắc 7, hoặc $a$ dương, hoặc $-a$ dương. Trong trường hợp thứ nhất, $a^2 = a \cdot a$ dương theo quy tắc 6. Trong trường hợp thứ hai, $a^2 = (-a)(-a)$ theo @prop:int-arith-rules, và số này dương theo quy tắc 6.
+*Phần 3.* Các số $b - a$ và $c$ đều dương, nên theo quy tắc 6, tích của chúng $(b - a) c = bc - ac$ là số dương. Tức là $ac < bc$.
+
+*Phần 5.* Theo quy tắc 7, hoặc $a$ dương, hoặc $-a$ dương. Trong trường hợp thứ nhất, $a^2 = a \cdot a$ dương theo quy tắc 6. Trong trường hợp thứ hai, $a^2 = (-a)(-a)$ theo @prop:int-arith-rules, và số này dương theo quy tắc 6.
 :::
 
 ::: lean prop:int-order-rules

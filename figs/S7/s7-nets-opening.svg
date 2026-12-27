@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.74pt" height="140.9pt" viewBox="0 0 333.74 140.9">
 <!-- figure s7-nets-opening from figs/S7/s7-nets-opening.py, function nets_opening; fig:nets-opening -->
-<metadata id="m3-figure">{"name": "s7-nets-opening", "source": "figs/S7/s7-nets-opening.py", "function": "nets_opening", "labels": ["fig:nets-opening"], "sha256": "a70af3ae08104e52bbda0262861b210e2a25598343fe4f7e0253b8c367252462", "alt": "(a) A tall box of cereal drawn in a slanted view. (b) The same box opened out flat: four tall rectangles in a row, the front, the right side, the back and the left side, with a short rectangle above and below the front."}</metadata>
+<metadata id="m3-figure">{"name": "s7-nets-opening", "source": "figs/S7/s7-nets-opening.py", "function": "nets_opening", "labels": ["fig:nets-opening"], "sha256": "c4a3412ea76d78bc2d0032b8b230923263b4a1a4606f0ab3aaa883cfa334de0a", "alt": "(a) A tall box of cereal drawn in a slanted view. (b) The same box opened out flat: four tall rectangles in a row, the left side, the front, the right side and the back, with a short rectangle above and below the front."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-bqpc-simon-lines.py in Vietnamese.
+alt:
+  d14-bqpc-simon-lines: "Một hình lập phương có các cạnh mảnh màu xám, và tại mỗi đỉnh có một từ gồm ba bit. Bit thứ nhất tăng sang phải, bit thứ hai tăng về phía sau và bit thứ ba tăng lên trên. Một hình chữ nhật màu xám cắt hình lập phương dọc theo các đường chéo của mặt dưới và mặt trên. Các đỉnh 000, 110, 111 và 001 của nó là các chấm lớn có màu, và bốn đỉnh còn lại là các chấm nhỏ màu đen. Các đường nét đứt có màu nối 000 với 110 và 100 với 010 ở mặt dưới, và 001 với 111 và 101 với 011 ở mặt trên."

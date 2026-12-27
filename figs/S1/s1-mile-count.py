@@ -8,13 +8,20 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 STARS = 13
 TENS, ONES = 4, 7
 
 
-def tikz() -> str:
+ALT = ("Left, (a): stars in three uneven rows, with 5 in the first row, 5 in the second and 3 in the third. Right, "
+       "(b): 4 bundles of ten sticks and 7 loose sticks.")
+
+
+@figure("s1-mile-count", alt=ALT)
+def tikz(_canvas) -> str:
     places = scatter(STARS, 0.5, 0.4, 4.6, 2.2, 0.95, seed=7, gy=0.8)
     check_count("stars", len(places), STARS)
     o = "".join(star(x, y, 1.05) for x, y in places)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="309.47pt" height="156.8pt" viewBox="0 0 309.47 156.8">
 <!-- figure t1-dio-right-triangle from figs/T1/t1-dio-right-triangle.py, function plot; fig:dio-right-triangle -->
-<metadata id="m3-figure">{"name": "t1-dio-right-triangle", "source": "figs/T1/t1-dio-right-triangle.py", "function": "plot", "labels": ["fig:dio-right-triangle"], "sha256": "a2d10013e61c213b1e617d049f0fd1db54009d8f0910a5731615eb99dfb0347d", "alt": "Three right triangles drawn to one scale, each with the right angle at the bottom left. The first has legs 3 and 4, hypotenuse 5 and area 6. The second has legs 3/2 and 20/3, hypotenuse 41/6 and area 5. The third has legs 24/5 and 35/12, hypotenuse 337/60 and area 7."}</metadata>
+<metadata id="m3-figure">{"name": "t1-dio-right-triangle", "source": "figs/T1/t1-dio-right-triangle.py", "function": "plot", "labels": ["fig:dio-right-triangle"], "sha256": "60235aa6e33636aa9ee62f9812babe9c117b15ba4ab48d6d5daf002f7aa84bf2", "alt": "Three right triangles drawn to one scale, each with the right angle at the bottom left. The first has legs 3 and 4, hypotenuse 5 and area 6. The second has legs 3/2 and 20/3, hypotenuse 41/6 and area 5. The third has legs 24/5 and 35/12, hypotenuse 337/60 and area 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -72,7 +72,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="44.652" y="95.032"/>
 </g>
-<g fill="#84962c">
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="24.392" y="120.989"/>
 </g>
 <g fill="#1f2328">
@@ -98,7 +98,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="146.697" y="67.633"/>
 </g>
-<g fill="#84962c">
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="131.784" y="107.264"/>
 </g>
 <g fill="#1f2328">
@@ -128,7 +128,7 @@
 <use xlink:href="#glyph-1-5" x="262.805" y="106.175"/>
 <use xlink:href="#glyph-1-2" x="265.118" y="106.175"/>
 </g>
-<g fill="#84962c">
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="230.942" y="126.539"/>
 </g>
 </svg>

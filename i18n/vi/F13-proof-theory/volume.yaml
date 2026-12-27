@@ -1,0 +1,25 @@
+code: F13
+title: Lý thuyết chứng minh
+slug: proof-theory
+level: graduate
+year: 5
+budget: 510
+prerequisites: [F3, F5, F7]
+lean_lib: F13
+chapters:
+  - 01-hilberts-program
+  - 02-cuts-and-herbrand
+  - 03-ordinal-notations
+  - 04-gentzen
+  - 05-provably-total
+  - 06-independence
+  - 07-dialectica
+  - 08-fragments
+  - 09-bounded-arithmetic
+  - 10-second-order-arithmetic
+  - 11-predicativity
+  - 12-beyond-predicativity
+source: content/F13-proof-theory/volume.yaml
+source_hash: "144e0469"
+translator: agent
+reviewed_by: ""

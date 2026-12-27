@@ -19,6 +19,7 @@ So $Z(\mathbb{C}[G])$ has the dimension $r$, the number of classes, as $\mathcal
 ::: theorem thm:chor-central-idempotents (Central idempotents) {lean="none: the proof needs the centre of the group algebra and its basis of class sums, which Mathlib does not describe, and is left to a later pass"}
 For $\chi \in \operatorname{Irr}(G)$ put
 $$ e_\chi = \frac{\chi(1)}{|G|}\sum_{g \in G}\overline{\chi(g)}\,g. $$
+
 1. $e_\chi$ is central in $\mathbb{C}[G]$.
 2. On every representation $V$, $e_\chi$ acts as the projection onto the isotypic component $V_\chi$, the sum of the irreducible subrepresentations with the character $\chi$, along the sum of the other isotypic components.
 3. $e_\chi e_\psi = 0$ for $\chi \ne \psi$, $e_\chi^2 = e_\chi$, and $\sum_{\chi \in \operatorname{Irr}(G)}e_\chi = 1$.

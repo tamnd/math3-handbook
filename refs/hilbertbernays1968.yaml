@@ -1,0 +1,11 @@
+key: hilbertbernays1968
+type: book
+authors: [David Hilbert, Paul Bernays]
+last_names: [Hilbert, Bernays]
+title: Grundlagen der Mathematik I
+publisher: Springer
+series: Die Grundlehren der mathematischen Wissenschaften
+year: 1968
+doi: 10.1007/978-3-642-86894-8
+open: false
+note: Second edition of the first volume, which appeared in 1934. It has the finitary point of view and recursive arithmetic without quantifiers.

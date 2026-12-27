@@ -1,0 +1,12 @@
+key: chen2025
+type: article
+authors: [Li Chen, Rasmus Kyng, Yang P. Liu, Richard Peng, Maximilian Probst Gutenberg, Sushant Sachdeva]
+title: Maximum flow and minimum-cost flow in almost-linear time
+journal: Journal of the ACM
+volume: 72
+number: 3
+year: 2025
+pages: 1-103
+doi: 10.1145/3728631
+open: false
+note: The journal version of the algorithm with time m^(1+o(1)) for maximum flows and minimum-cost flows with polynomially bounded integral data.

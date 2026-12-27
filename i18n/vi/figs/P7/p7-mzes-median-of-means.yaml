@@ -1,0 +1,3 @@
+# The alt text of figs/P7/p7-mzes-median-of-means.py in Vietnamese.
+alt:
+  p7-mzes-median-of-means: "Hai đường cong giảm của một xác suất, với thang lôgarit từ 1 đến 0.0001. Đường nét đứt của trung vị của các trung bình giảm đến 0.0001 tại 0.13. Đường nét liền của trung bình thấp hơn một chút cho đến 0.005, sau đó uốn cong và mãi đến 0.29 mới giảm tới 0.0001. Một điểm ở xa bên phải, tại 0.471 và 0.0009, đánh dấu cận của định lý."

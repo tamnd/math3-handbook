@@ -1,7 +1,7 @@
 ---
 title: Lập luận đường chéo
 source: content/F1-proofs/10-cardinality/05-diagonal-argument.md
-source_hash: "2cfaf4f1"
+source_hash: "78f5f5e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Trong ngôn ngữ tập hợp, lập luận đường chéo phát biểu như sa
 
 ## Các số thực
 
-Mỗi dãy $x \in \{0, 1\}^{\mathbb{N}}$ cho số thực $0.x_0 x_1 x_2 \dots$ viết dưới dạng thập phân, một số trong $[0, 1)$ mà mọi chữ số đều là 0 hoặc 1. Hai dãy khác nhau cho hai số khác nhau. Những số duy nhất có hai khai triển thập phân là những số có một khai triển kết thúc bằng một dãy chữ số 9, chẳng hạn $0.0999\dots = 0.1$, và các dãy này không có chữ số 9 nào. N1, Chương 1 chứng minh các sự kiện này về số thập phân. Vậy hàm từ $\{0, 1\}^{\mathbb{N}}$ tới $[0, 1)$ là đơn ánh.
+Mỗi dãy $x \in \{0, 1\}^{\mathbb{N}}$ cho số thực $0.x_0 x_1 x_2 \dots$ viết dưới dạng thập phân, một số trong $[0, 1)$ mà mọi chữ số đều là 0 hoặc 1. Hai dãy khác nhau cho hai số khác nhau. Những số duy nhất có hai khai triển thập phân là những số có một khai triển kết thúc bằng một dãy chữ số 9, chẳng hạn $0.0999\dots = 0.1$, và các dãy này không có chữ số 9 nào. N1, Chương 1 chỉ ra rằng mỗi dãy chữ số là khai triển thập phân của một số thực. Ta dùng sự kiện về hai khai triển mà không chứng minh. Vậy hàm từ $\{0, 1\}^{\mathbb{N}}$ tới $[0, 1)$ là đơn ánh.
 
 ::: example ex:card-reals-uncountable (Tập các số thực không đếm được)
 Nếu $[0, 1)$ đếm được, sẽ có một đơn ánh $g \colon [0, 1) \to \mathbb{N}$. Hợp với đơn ánh ở trên, nó cho một đơn ánh từ $\{0, 1\}^{\mathbb{N}}$ tới $\mathbb{N}$, nên $\{0, 1\}^{\mathbb{N}}$ sẽ đếm được, điều này sai. Vậy $[0, 1)$ không đếm được, và $\mathbb{R}$, tập chứa nó, cũng vậy. N1, Chương 1 đưa ra một chứng minh thứ hai, bằng các khoảng lồng nhau.

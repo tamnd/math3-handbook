@@ -1,0 +1,4 @@
+# The labels of figs/C9/c9-dlgc-generic.py in Vietnamese.
+'$\log_2 \text{steps}$': '$\log_2 \text{số bước}$'
+alt:
+  c9-dlgc-generic: "Một đồ thị theo thang lôgarit. Trục hoành là lôgarit cơ số 2 của cấp q, từ 11 đến 20. Trục tung là lôgarit cơ số 2 của số bước. Mười điểm đo nằm trên một đường nét liền, là căn bậc hai của pi nhân q chia 2. Một đường nét đứt nằm dưới đường này, là căn bậc hai của q, chỉ mức mà ở đó một thuật toán tổng quát đạt xác suất thành công khoảng một nửa."

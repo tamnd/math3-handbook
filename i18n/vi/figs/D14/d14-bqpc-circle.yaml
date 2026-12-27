@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-bqpc-circle.py in Vietnamese.
+alt:
+  d14-bqpc-circle: "Một đường tròn màu xám với một trục ngang và một trục đứng đi qua tâm. Một đường nét đứt có màu đi qua tâm và tạo với trục ngang góc pi/8. Bốn điểm được đánh dấu trên đường tròn. Trạng thái cơ sở 0 ở đầu bên phải của trục ngang và trạng thái cơ sở 1 ở trên cùng. Tổng của hai trạng thái chia cho căn 2 ở vị trí 45 độ phía trên trục, và hiệu của chúng chia cho căn 2 ở vị trí 45 độ phía dưới. Hai mũi tên màu đen có đầu nhọn ở cả hai phía cắt đường nét đứt theo góc vuông. Mũi tên ngắn nối trạng thái 0 với tổng, và mũi tên dài nối trạng thái 1 với hiệu."

@@ -19,7 +19,7 @@ Then $\mathcal{V}$ accepts or rejects by a deterministic check of $(x, a, e, z)$
 
 1. Completeness: for $(x, w) \in R$, every honest run is accepted.
 2. Special soundness: an efficient algorithm $\mathcal{E}$ gets $x$ and two accepting transcripts $(a, e, z)$ and $(a, e', z')$ with $e \ne e'$, and outputs $w$ with $(x, w) \in R$.
-3. Special honest-verifier zero knowledge: an efficient algorithm $\mathcal{S}$ gets $x$ and $e \in \mathcal{C}$, and outputs $(a, z)$. For each $(x, w) \in R$ and each $e \in \mathcal{C}$, the triple $(a, e, z)$ has the law of an honest run with the challenge $e$.
+3. Special honest-verifier zero knowledge: an efficient algorithm $\mathcal{S}$ gets $x$ and $e \in \mathcal{C}$, and outputs $(a, z)$. For each $(x, w) \in R$ and each $e \in \mathcal{C}$, the triple $(a, e, z)$ has the law of an honest run with the challenge $e$. For every other $x$ and each $e$, the triple is still accepting.
 :::
 
 The name comes from the three arrows of a run, which zigzag like the letter $\Sigma$. Schnorr's protocol (@def:dsig-identification) is the model. The statement is $x = y$ in a group of prime order $q$ with generator $g$, and a witness is $w$ with $y = g^w$. The prover sends $a = g^k$ for a uniform $k$, and answers $z = k + e w \bmod q$. The check is $g^z = a \, y^e$, as in @eq:dsig-schnorr-check. Special soundness is @eq:dsig-extract: from $g^z y^{-e} = g^{z'} y^{-e'}$ we get $w = (z - z')(e - e')^{-1} \bmod q$. For the simulator, draw a uniform $z$ and put $a = g^z y^{-e}$, as in @eq:dsig-simulate. Section 8.4 proves that $(a, e, z)$ then has the law of an honest run.
@@ -66,7 +66,7 @@ The bound $\varepsilon(\varepsilon - 1/N)$ of @eq:zkpf-rewind is the forking lem
 
 ## Equal logarithms and one of two statements
 
-Sigma protocols exist for many relations of the group. The protocol of Chaum and Pedersen [@chaumpedersen1993] proves that two logarithms are equal. The statement is $(h, A, B)$ with $h \in G$, and a witness is $w$ with $A = g^w$ and $B = h^w$.
+Sigma protocols exist for many relations of the group. The protocol of Chaum and Pedersen [@chaumpedersen1993] proves that two logarithms are equal. The statement is $(h, A, B)$ with $h \in \mathbb{G}$, and a witness is $w$ with $A = g^w$ and $B = h^w$.
 
 1. The prover draws a uniform $k \in \mathbb{Z}/q\mathbb{Z}$ and sends $a = (a_1, a_2) = (g^k, h^k)$.
 2. The verifier sends a uniform $e \in \mathbb{Z}/q\mathbb{Z}$.

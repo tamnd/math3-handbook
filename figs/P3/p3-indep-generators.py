@@ -42,17 +42,17 @@ def cell(c, x, y, color, k):
 def generators(a, b):
     for x in A:
         for y in range(1, 7):
-            cell(a, x, y, "accent", 0.18)
+            cell(a, x, y, "accent", 0.82)
     for y in B:
         for x in range(1, 7):
             if x not in A:
-                cell(a, x, y, "accent", 0.18)
+                cell(a, x, y, "accent", 0.82)
     for x in A:
         for y in B:
-            cell(a, x, y, "accent", 0.75)
+            cell(a, x, y, "accent", 0.35)
     grid(a)
     a.caption = r"$\{X \in \{2, 5\}\} \cap \{Y \in \{1, 3, 4\}\}$"
-    for (i, j), k in zip(RECTS[::-1], (0.15, 0.35, 0.6)):
+    for (i, j), k in zip(RECTS[::-1], (0.85, 0.65, 0.4)):
         b.region([(0, 0), (i, 0), (i, j), (0, j)], color="accent", k=k)
     grid(b)
     for i, j in RECTS:

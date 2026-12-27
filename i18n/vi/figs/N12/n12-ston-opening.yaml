@@ -1,3 +1,5 @@
 # The labels of figs/N12/n12-ston-opening.py in Vietnamese.
 'width': 'độ rộng'
 '(b)~squared norm and width': '(b)~bình phương của chuẩn và độ rộng'
+alt:
+  n12-ston-opening: 'Hai phần. Bên trái: bốn đường cong hình chuông có tâm tại x = 0, với t = 0, 0.1, 0.2 và 0.4; đỉnh hạ từ 1 xuống khoảng 0.2 trong khi các đường cong rộng ra. Bên phải: theo t từ 0 đến 0.4, một đường nằm ngang ở độ cao 0.71 là bình phương của chuẩn, và độ rộng tăng từ 1 đến khoảng 5.1, gần như theo đường thẳng sau t = 0.1.'

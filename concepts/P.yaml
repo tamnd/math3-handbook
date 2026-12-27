@@ -4887,7 +4887,7 @@
 - id: zero-error-capacity
   term:
     en: zero-error capacity
-    vi: dung lượng với sai số không
+    vi: dung lượng không sai số
   forms:
     en: [zero-error capacities]
     vi: []
@@ -4902,6 +4902,312 @@
     vi: []
   home: P5/07-channel-capacity/08-cpty-redundancy
   prerequisites: [channel-capacity, divergence-finite-laws]
+- id: fano-inequality
+  term:
+    en: Fano's inequality
+    vi: bất đẳng thức Fano
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/02-cnvs-inequality
+  prerequisites: [conditional-entropy-variable, information-markov-triple]
+- id: channel-code
+  term:
+    en: channel code
+    vi: mã cho kênh
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/03-cnvs-codes
+  prerequisites: [discrete-memoryless-channel]
+- id: maximal-error-code
+  term:
+    en: maximal error of a code
+    vi: sai số lớn nhất của một mã
+  forms:
+    en: [maximal error of the code]
+    vi: [sai số lớn nhất của mã]
+  home: P5/08-fano-converse/03-cnvs-codes
+  prerequisites: [channel-code]
+- id: achievable-rate
+  term:
+    en: achievable rate
+    vi: tốc độ đạt được
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/03-cnvs-codes
+  prerequisites: [channel-code, maximal-error-code]
+- id: weak-converse
+  term:
+    en: weak converse
+    vi: phần đảo yếu
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/04-cnvs-converse
+  prerequisites: [fano-inequality, channel-code, channel-capacity]
+- id: feedback-code
+  term:
+    en: feedback code
+    vi: mã có phản hồi
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/05-cnvs-feedback
+  prerequisites: [channel-code]
+- id: strong-converse
+  term:
+    en: strong converse
+    vi: phần đảo mạnh
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/06-cnvs-strong-converse
+  prerequisites: [channel-code, channel-capacity]
+- id: fano-method
+  term:
+    en: Fano's method
+    vi: phương pháp Fano
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/07-cnvs-minimax
+  prerequisites: [fano-inequality]
+- id: jointly-typical-sequences
+  term:
+    en: jointly typical sequences
+    vi: các dãy điển hình đồng thời
+  forms:
+    en: []
+    vi: []
+  home: P5/09-channel-coding/02-ccth-joint
+  prerequisites: [typical-set, mutual-information]
+- id: random-coding
+  term:
+    en: random coding
+    vi: mã hóa ngẫu nhiên
+  forms:
+    en: []
+    vi: []
+  home: P5/09-channel-coding/03-ccth-coding
+  prerequisites: [channel-code, achievable-rate, jointly-typical-sequences]
+- id: expurgation-code
+  term:
+    en: expurgation of a code
+    vi: phép loại bỏ từ mã xấu
+  forms:
+    en: []
+    vi: []
+  home: P5/09-channel-coding/03-ccth-coding
+  prerequisites: [maximal-error-code]
+- id: information-density
+  term:
+    en: information density
+    vi: mật độ thông tin
+  forms:
+    en: []
+    vi: []
+  home: P5/09-channel-coding/04-ccth-one-shot
+  prerequisites: [mutual-information, discrete-memoryless-channel]
+- id: channel-dispersion
+  term:
+    en: channel dispersion
+    vi: độ phân tán của kênh
+  forms:
+    en: []
+    vi: []
+  home: P5/09-channel-coding/04-ccth-one-shot
+  prerequisites: [information-density, channel-capacity]
+- id: random-coding-exponent
+  term:
+    en: random coding exponent
+    vi: số mũ của mã hóa ngẫu nhiên
+  forms:
+    en: []
+    vi: []
+  home: P5/09-channel-coding/05-ccth-exponent
+  prerequisites: [random-coding, channel-capacity]
+- id: channel-polarization
+  term:
+    en: channel polarization
+    vi: sự phân cực kênh
+  forms:
+    en: []
+    vi: []
+  home: P5/09-channel-coding/07-ccth-polar
+  prerequisites: [discrete-memoryless-channel, channel-capacity]
+- id: source-channel-separation
+  term:
+    en: source-channel separation
+    vi: sự tách mã nguồn và mã kênh
+  forms:
+    en: []
+    vi: []
+  home: P5/09-channel-coding/08-ccth-separation
+  prerequisites: [random-coding, entropy-rate]
+- id: differential-entropy
+  term:
+    en: differential entropy
+    vi: entropy vi phân
+  forms:
+    en: []
+    vi: []
+  home: P5/10-gaussian-channel/02-gchn-entropy
+  prerequisites: [shannon-entropy, density]
+- id: gaussian-channel
+  term:
+    en: Gaussian channel
+    vi: kênh Gauss
+  forms:
+    en: []
+    vi: []
+  home: P5/10-gaussian-channel/04-gchn-channel
+  prerequisites: [channel-code, normal-distribution, differential-entropy]
+- id: power-constraint
+  term:
+    en: power constraint
+    vi: ràng buộc công suất
+  forms:
+    en: []
+    vi: []
+  home: P5/10-gaussian-channel/04-gchn-channel
+  prerequisites: [gaussian-channel]
+- id: signal-to-noise-ratio
+  term:
+    en: signal-to-noise ratio
+    vi: tỉ số tín hiệu trên nhiễu
+  forms:
+    en: []
+    vi: []
+  home: P5/10-gaussian-channel/04-gchn-channel
+  prerequisites: [gaussian-channel, power-constraint]
+- id: entropy-power-inequality
+  term:
+    en: entropy power inequality
+    vi: bất đẳng thức công suất entropy
+  forms:
+    en: []
+    vi: []
+  home: P5/10-gaussian-channel/08-gchn-epi
+  prerequisites: [differential-entropy]
+- id: distortion-function
+  term:
+    en: distortion function
+    vi: hàm độ méo
+  forms:
+    en: []
+    vi: []
+  home: P5/11-rate-distortion/02-ratd-function
+  prerequisites: [random-variable]
+- id: rate-distortion-function
+  term:
+    en: rate distortion function
+    vi: hàm tốc độ theo độ méo
+  forms:
+    en: []
+    vi: []
+  home: P5/11-rate-distortion/02-ratd-function
+  prerequisites: [distortion-function, mutual-information]
+- id: test-channel
+  term:
+    en: test channel
+    vi: kênh thử
+  forms:
+    en: [test channels]
+    vi: []
+  home: P5/11-rate-distortion/02-ratd-function
+  prerequisites: [distortion-function, mutual-information]
+- id: distortion-typical-pair
+  term:
+    en: distortion typical pair
+    vi: cặp điển hình theo độ méo
+  forms:
+    en: []
+    vi: []
+  home: P5/11-rate-distortion/05-ratd-coding
+  prerequisites: [test-channel, jointly-typical-sequences]
+- id: scalar-quantizer
+  term:
+    en: scalar quantizer
+    vi: bộ lượng tử hóa vô hướng
+  forms:
+    en: [scalar quantizers]
+    vi: []
+  home: P5/11-rate-distortion/08-ratd-quantizers
+  prerequisites: [rate-distortion-function]
+- id: multiple-access-channel
+  term:
+    en: multiple access channel
+    vi: kênh đa truy nhập
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/02-mbch-mac
+  prerequisites: [channel-code]
+- id: capacity-region
+  term:
+    en: capacity region
+    vi: miền dung lượng
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/02-mbch-mac
+  prerequisites: [multiple-access-channel, channel-capacity]
+- id: time-sharing
+  term:
+    en: time sharing
+    vi: chia sẻ thời gian
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/02-mbch-mac
+  prerequisites: [capacity-region]
+- id: successive-decoding
+  term:
+    en: successive decoding
+    vi: giải mã lần lượt
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/05-mbch-gaussian-mac
+  prerequisites: [multiple-access-channel, gaussian-channel]
+- id: broadcast-channel
+  term:
+    en: broadcast channel
+    vi: kênh quảng bá
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/06-mbch-broadcast
+  prerequisites: [channel-code, capacity-region]
+- id: degraded-broadcast-channel
+  term:
+    en: degraded broadcast channel
+    vi: kênh quảng bá suy giảm
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/06-mbch-broadcast
+  prerequisites: [broadcast-channel]
+- id: superposition-code
+  term:
+    en: superposition code
+    vi: mã chồng chất
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/07-mbch-superposition
+  prerequisites: [degraded-broadcast-channel, random-coding]
+- id: mrs-gerber-lemma
+  term:
+    en: "Mrs. Gerber's lemma"
+    vi: bổ đề bà Gerber
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/08-mbch-degraded-converse
+  prerequisites: [shannon-entropy]
 
 # P6 Stochastic Calculus, Chapter 1
 - id: finite-variation-process
@@ -5469,3 +5775,455 @@
     vi: []
   home: P7/03-unbiased-estimation/09-unbi-random-effects
   prerequisites: [random-effects-model]
+- id: stochastic-differential-equation
+  term:
+    en: stochastic differential equation
+    vi: phương trình vi phân ngẫu nhiên
+  forms:
+    en: [stochastic differential equations, SDE]
+    vi: []
+  home: P6/05-strong-solutions/02-ssde-definitions
+  prerequisites: [ito-integral, differential-equation, brownian-motion]
+- id: strong-solution-sde
+  term:
+    en: strong solution
+    vi: nghiệm mạnh
+  forms:
+    en: [strong solutions]
+    vi: []
+  home: P6/05-strong-solutions/02-ssde-definitions
+  prerequisites: [stochastic-differential-equation, filtration]
+- id: pathwise-uniqueness
+  term:
+    en: pathwise uniqueness
+    vi: tính duy nhất theo quỹ đạo
+  forms:
+    en: []
+    vi: []
+  home: P6/05-strong-solutions/02-ssde-definitions
+  prerequisites: [strong-solution-sde]
+- id: stochastic-flow
+  term:
+    en: stochastic flow
+    vi: luồng ngẫu nhiên
+  forms:
+    en: [stochastic flows]
+    vi: []
+  home: P6/05-strong-solutions/04-ssde-flows
+  prerequisites: [strong-solution-sde, kolmogorov-chentsov-theorem]
+- id: geometric-brownian-motion
+  term:
+    en: geometric Brownian motion
+    vi: chuyển động Brown hình học
+  forms:
+    en: []
+    vi: []
+  home: P6/05-strong-solutions/06-ssde-linear
+  prerequisites: [stochastic-differential-equation, stochastic-exponential]
+- id: euler-maruyama-scheme
+  term:
+    en: Euler-Maruyama scheme
+    vi: lược đồ Euler-Maruyama
+  forms:
+    en: [scheme of Euler and Maruyama]
+    vi: []
+  home: P6/05-strong-solutions/09-ssde-euler
+  prerequisites: [stochastic-differential-equation, euler-method]
+# P7 Mathematical Statistics, Chapter 4
+- id: generalized-neyman-pearson-lemma
+  term:
+    en: generalized Neyman-Pearson lemma
+    vi: bổ đề Neyman-Pearson suy rộng
+  forms:
+    en: []
+    vi: []
+  home: P7/04-optimal-tests/02-umpt-generalized
+  prerequisites: [neyman-pearson-lemma, randomized-test]
+- id: unbiased-test
+  term:
+    en: unbiased test
+    vi: kiểm định không chệch
+  forms:
+    en: [unbiased tests]
+    vi: []
+  home: P7/04-optimal-tests/04-umpt-unbiased
+  prerequisites: [power-function, significance-level]
+- id: umpu-test
+  term:
+    en: uniformly most powerful unbiased test
+    vi: kiểm định không chệch mạnh nhất đều
+  forms:
+    en: [uniformly most powerful unbiased tests, uniformly most powerful unbiased, UMPU, UMPU test, UMPU tests]
+    vi: []
+  home: P7/04-optimal-tests/04-umpt-unbiased
+  prerequisites: [unbiased-test, uniformly-most-powerful-test]
+- id: similar-test
+  term:
+    en: similar test
+    vi: kiểm định đồng dạng
+  forms:
+    en: [similar tests]
+    vi: []
+  home: P7/04-optimal-tests/05-umpt-nuisance
+  prerequisites: [unbiased-test, exponential-family]
+- id: neyman-structure
+  term:
+    en: Neyman structure
+    vi: cấu trúc Neyman
+  forms:
+    en: []
+    vi: []
+  home: P7/04-optimal-tests/05-umpt-nuisance
+  prerequisites: [similar-test, boundedly-complete-statistic, sufficient-statistic]
+- id: conditional-test
+  term:
+    en: conditional test
+    vi: kiểm định có điều kiện
+  forms:
+    en: [conditional tests]
+    vi: []
+  home: P7/04-optimal-tests/05-umpt-nuisance
+  prerequisites: [neyman-structure, regular-conditional-distribution]
+- id: invariant-test
+  term:
+    en: invariant test
+    vi: kiểm định bất biến
+  forms:
+    en: [invariant tests]
+    vi: []
+  home: P7/04-optimal-tests/07-umpt-invariance
+  prerequisites: [randomized-test]
+- id: maximal-invariant
+  term:
+    en: maximal invariant
+    vi: bất biến cực đại
+  forms:
+    en: [maximal invariants]
+    vi: []
+  home: P7/04-optimal-tests/07-umpt-invariance
+  prerequisites: [invariant-test]
+- id: uniformly-most-accurate-confidence-set
+  term:
+    en: uniformly most accurate confidence set
+    vi: tập tin cậy chính xác nhất đều
+  forms:
+    en: [uniformly most accurate confidence sets, uniformly most accurate]
+    vi: []
+  home: P7/04-optimal-tests/08-umpt-confidence
+  prerequisites: [confidence-interval, uniformly-most-powerful-test]
+- id: hellinger-affinity
+  term:
+    en: affinity
+    vi: độ tương hợp
+  forms:
+    en: [affinities]
+    vi: []
+  home: P7/04-optimal-tests/09-umpt-hellinger
+  prerequisites: [density]
+- id: hellinger-distance
+  term:
+    en: Hellinger distance
+    vi: khoảng cách Hellinger
+  forms:
+    en: [Hellinger distances]
+    vi: []
+  home: P7/04-optimal-tests/09-umpt-hellinger
+  prerequisites: [hellinger-affinity, total-variation-distance]
+# P6 Stochastic Calculus, Chapter 7
+- id: density-process
+  term:
+    en: density process
+    vi: quá trình mật độ
+  forms:
+    en: [density processes]
+    vi: []
+  home: P6/07-girsanov/02-girs-density
+  prerequisites: [radon-nikodym-derivative, conditional-expectation, uniformly-integrable-martingale]
+- id: girsanov-theorem
+  term:
+    en: Girsanov's theorem
+    vi: định lý Girsanov
+  home: P6/07-girsanov/03-girs-girsanov
+  prerequisites: [density-process, stochastic-exponential, local-martingale, quadratic-covariation]
+- id: novikov-criterion
+  term:
+    en: Novikov's criterion
+    vi: tiêu chuẩn Novikov
+  home: P6/07-girsanov/04-girs-novikov
+  prerequisites: [stochastic-exponential, quadratic-variation-process]
+- id: kazamaki-criterion
+  term:
+    en: Kazamaki's criterion
+    vi: tiêu chuẩn Kazamaki
+  home: P6/07-girsanov/04-girs-novikov
+  prerequisites: [novikov-criterion]
+- id: cameron-martin-space
+  term:
+    en: Cameron-Martin space
+    vi: không gian Cameron-Martin
+  forms:
+    en: [Cameron-Martin spaces]
+    vi: []
+  home: P6/07-girsanov/05-girs-cameron-martin
+  prerequisites: [wiener-measure]
+- id: cameron-martin-theorem
+  term:
+    en: Cameron-Martin theorem
+    vi: định lý Cameron-Martin
+  home: P6/07-girsanov/05-girs-cameron-martin
+  prerequisites: [cameron-martin-space, wiener-integral, girsanov-theorem]
+- id: inverse-gaussian-distribution
+  term:
+    en: inverse Gaussian distribution
+    vi: phân phối Gauss nghịch đảo
+  forms:
+    en: [inverse Gaussian distributions]
+    vi: []
+  home: P6/07-girsanov/07-girs-first-passage
+  prerequisites: [hitting-time, girsanov-theorem]
+# P6 Stochastic Calculus, Chapter 6
+- id: weak-solution-sde
+  term:
+    en: weak solution
+    vi: nghiệm yếu
+  forms:
+    en: [weak solutions]
+    vi: []
+  home: P6/06-martingale-problem/02-wsol-weak
+  prerequisites: [ito-integral, brownian-motion, filtration]
+- id: uniqueness-in-law
+  term:
+    en: uniqueness in law
+    vi: tính duy nhất theo phân phối
+  home: P6/06-martingale-problem/02-wsol-weak
+  prerequisites: [weak-solution-sde, wiener-measure]
+- id: yamada-watanabe-theorem
+  term:
+    en: Yamada-Watanabe theorem
+    vi: định lý Yamada-Watanabe
+  home: P6/06-martingale-problem/03-wsol-yamada-watanabe
+  prerequisites: [weak-solution-sde, uniqueness-in-law, regular-conditional-distribution]
+- id: martingale-problem
+  term:
+    en: martingale problem
+    vi: bài toán martingale
+  forms:
+    en: [martingale problems]
+    vi: []
+  home: P6/06-martingale-problem/04-wsol-martingale-problem
+  prerequisites: [weak-solution-sde, continuous-time-martingale, ito-formula, levy-characterization]
+- id: stroock-varadhan-theorem
+  term:
+    en: Stroock-Varadhan theorem
+    vi: định lý Stroock-Varadhan
+  home: P6/06-martingale-problem/06-wsol-uniqueness
+  prerequisites: [martingale-problem, kolmogorov-backward-equation]
+# P7 Mathematical Statistics, Chapter 5
+- id: z-estimator
+  term:
+    en: Z-estimator
+    vi: ước lượng Z
+  forms:
+    en: [Z-estimators, Z-estimation]
+    vi: []
+  home: P7/05-m-estimators/02-mzes-definition
+  prerequisites: [m-estimator]
+- id: estimating-equation
+  term:
+    en: estimating equation
+    vi: phương trình ước lượng
+  forms:
+    en: [estimating equations]
+    vi: []
+  home: P7/05-m-estimators/02-mzes-definition
+  prerequisites: [z-estimator]
+- id: wald-consistency-theorem
+  term:
+    en: Wald's consistency theorem
+    vi: định lý vững của Wald
+  forms:
+    en: []
+    vi: []
+  home: P7/05-m-estimators/03-mzes-consistency
+  prerequisites: [m-estimator, consistent-estimator]
+- id: misspecified-model
+  term:
+    en: misspecified model
+    vi: mô hình đặt sai
+  forms:
+    en: [misspecified models, misspecified]
+    vi: []
+  home: P7/05-m-estimators/05-mzes-misspecified
+  prerequisites: [statistical-model]
+- id: pseudo-true-parameter
+  term:
+    en: pseudo-true parameter
+    vi: tham số giả đúng
+  forms:
+    en: [pseudo-true parameters]
+    vi: []
+  home: P7/05-m-estimators/05-mzes-misspecified
+  prerequisites: [misspecified-model, relative-entropy]
+- id: one-step-estimator
+  term:
+    en: one-step estimator
+    vi: ước lượng một bước
+  forms:
+    en: [one-step estimators]
+    vi: []
+  home: P7/05-m-estimators/06-mzes-one-step
+  prerequisites: [z-estimator, newton-method]
+- id: influence-function
+  term:
+    en: influence function
+    vi: hàm ảnh hưởng
+  forms:
+    en: [influence functions]
+    vi: []
+  home: P7/05-m-estimators/08-mzes-robustness
+  prerequisites: [z-estimator]
+- id: gross-error-sensitivity
+  term:
+    en: gross error sensitivity
+    vi: độ nhạy với sai số thô
+  forms:
+    en: [gross error sensitivities]
+    vi: []
+  home: P7/05-m-estimators/08-mzes-robustness
+  prerequisites: [influence-function]
+- id: contamination-neighbourhood
+  term:
+    en: contamination neighbourhood
+    vi: lân cận nhiễm bẩn
+  forms:
+    en: [contamination neighbourhoods]
+    vi: []
+  home: P7/05-m-estimators/09-mzes-huber
+  prerequisites: [normal-distribution]
+- id: huber-minimax-theorem
+  term:
+    en: Huber's minimax theorem
+    vi: định lý minimax của Huber
+  forms:
+    en: []
+    vi: []
+  home: P7/05-m-estimators/09-mzes-huber
+  prerequisites: [contamination-neighbourhood, huber-loss]
+- id: median-of-means
+  term:
+    en: median of means
+    vi: trung vị của các trung bình
+  forms:
+    en: [medians of means]
+    vi: []
+  home: P7/05-m-estimators/10-mzes-heavy-tails
+  prerequisites: [median]
+- id: catoni-estimator
+  term:
+    en: Catoni's estimator
+    vi: ước lượng Catoni
+  forms:
+    en: []
+    vi: []
+  home: P7/05-m-estimators/10-mzes-heavy-tails
+  prerequisites: [m-estimator]
+# P7 Mathematical Statistics, Chapter 6
+- id: multivariate-delta-method
+  term:
+    en: multivariate delta method
+    vi: phương pháp delta nhiều biến
+  forms:
+    en: []
+    vi: []
+  home: P7/06-delta-method/02-dlth-delta
+  prerequisites: [convergence-in-distribution, delta-method]
+- id: second-order-delta-method
+  term:
+    en: second-order delta method
+    vi: phương pháp delta bậc hai
+  forms:
+    en: []
+    vi: []
+  home: P7/06-delta-method/02-dlth-delta
+  prerequisites: [multivariate-delta-method]
+- id: asymptotically-linear-estimator
+  term:
+    en: asymptotically linear estimator
+    vi: ước lượng tuyến tính tiệm cận
+  forms:
+    en: [asymptotically linear estimators, asymptotically linear]
+    vi: []
+  home: P7/06-delta-method/02-dlth-delta
+  prerequisites: [multivariate-delta-method]
+- id: bahadur-representation
+  term:
+    en: Bahadur representation
+    vi: biểu diễn Bahadur
+  forms:
+    en: []
+    vi: []
+  home: P7/06-delta-method/03-dlth-quantiles
+  prerequisites: [asymptotically-linear-estimator]
+- id: hajek-projection
+  term:
+    en: Hájek projection
+    vi: phép chiếu Hájek
+  forms:
+    en: [Hájek projections]
+    vi: []
+  home: P7/06-delta-method/04-dlth-projections
+  prerequisites: [conditional-expectation]
+- id: linear-rank-statistic
+  term:
+    en: linear rank statistic
+    vi: thống kê hạng tuyến tính
+  forms:
+    en: [linear rank statistics]
+    vi: []
+  home: P7/06-delta-method/05-dlth-rank
+  prerequisites: [rank-sum-test]
+- id: wald-test
+  term:
+    en: Wald test
+    vi: kiểm định Wald
+  forms:
+    en: [Wald tests]
+    vi: []
+  home: P7/06-delta-method/06-dlth-wilks
+  prerequisites: [likelihood-ratio-test]
+- id: score-test
+  term:
+    en: score test
+    vi: kiểm định theo hàm điểm
+  forms:
+    en: [score tests]
+    vi: []
+  home: P7/06-delta-method/06-dlth-wilks
+  prerequisites: [likelihood-ratio-test]
+- id: chi-bar-squared-distribution
+  term:
+    en: chi-bar-squared distribution
+    vi: phân phối khi bình phương trộn
+  forms:
+    en: [chi-bar-squared distributions]
+    vi: []
+  home: P7/06-delta-method/08-dlth-boundary
+  prerequisites: [likelihood-ratio-test]
+- id: bootstrap-consistency
+  term:
+    en: consistency of the bootstrap
+    vi: tính vững của bootstrap
+  forms:
+    en: []
+    vi: []
+  home: P7/06-delta-method/10-dlth-bootstrap
+  prerequisites: [bootstrap]
+- id: edgeworth-expansion
+  term:
+    en: Edgeworth expansion
+    vi: khai triển Edgeworth
+  forms:
+    en: [Edgeworth expansions]
+    vi: []
+  home: P7/06-delta-method/10-dlth-bootstrap
+  prerequisites: [convergence-in-distribution, bootstrap]

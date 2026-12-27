@@ -7251,6 +7251,98 @@
   home: F14/05-braided-categories/08-brcr-center
   prerequisites: [braided-monoidal-category]
   mathlib: CategoryTheory.Center
+- id: dual-object
+  term:
+    en: dual object
+    vi: vật đối ngẫu
+  forms:
+    en: [dual objects]
+    vi: [các vật đối ngẫu]
+  home: F14/06-rigid-categories/02-rgpv-duals
+  prerequisites: [monoidal-category]
+  mathlib: CategoryTheory.ExactPairing
+- id: rigid-category
+  term:
+    en: rigid category
+    vi: phạm trù cứng
+  forms:
+    en: [rigid categories]
+    vi: [các phạm trù cứng]
+  home: F14/06-rigid-categories/02-rgpv-duals
+  prerequisites: [dual-object]
+  mathlib: CategoryTheory.RigidCategory
+- id: invertible-object
+  term:
+    en: invertible object
+    vi: vật khả nghịch
+  forms:
+    en: [invertible objects]
+    vi: [các vật khả nghịch]
+  home: F14/06-rigid-categories/02-rgpv-duals
+  prerequisites: [monoidal-category]
+- id: tensor-category
+  term:
+    en: tensor category
+    vi: phạm trù tensor
+  forms:
+    en: [tensor categories]
+    vi: [các phạm trù tensor]
+  home: F14/06-rigid-categories/04-rgpv-closed
+  prerequisites: [rigid-category, abelian-category, linear-monoidal-category]
+- id: compact-closed-category
+  term:
+    en: compact closed category
+    vi: phạm trù đóng compact
+  forms:
+    en: [compact closed categories]
+    vi: [các phạm trù đóng compact]
+  home: F14/06-rigid-categories/05-rgpv-compact
+  prerequisites: [dual-object, symmetric-monoidal-category]
+- id: pivotal-category
+  term:
+    en: pivotal category
+    vi: phạm trù pivotal
+  forms:
+    en: [pivotal categories]
+    vi: [các phạm trù pivotal]
+  home: F14/06-rigid-categories/06-rgpv-trace
+  prerequisites: [dual-object]
+- id: categorical-trace
+  term:
+    en: categorical trace
+    vi: vết phạm trù
+  forms:
+    en: [categorical traces]
+    vi: [các vết phạm trù]
+  home: F14/06-rigid-categories/06-rgpv-trace
+  prerequisites: [pivotal-category]
+- id: categorical-dimension
+  term:
+    en: categorical dimension
+    vi: số chiều phạm trù
+  forms:
+    en: [categorical dimensions]
+    vi: [các số chiều phạm trù]
+  home: F14/06-rigid-categories/06-rgpv-trace
+  prerequisites: [categorical-trace]
+- id: spherical-category
+  term:
+    en: spherical category
+    vi: phạm trù cầu
+  forms:
+    en: [spherical categories]
+    vi: [các phạm trù cầu]
+  home: F14/06-rigid-categories/06-rgpv-trace
+  prerequisites: [categorical-trace]
+- id: temperley-lieb-category
+  term:
+    en: Temperley-Lieb category
+    vi: phạm trù Temperley-Lieb
+  forms:
+    en: [Temperley-Lieb categories]
+    vi: [các phạm trù Temperley-Lieb]
+  home: F14/06-rigid-categories/07-rgpv-temperley-lieb
+  prerequisites: [spherical-category, linear-monoidal-category]
 - id: enriched-category
   term:
     en: enriched category
@@ -7332,3 +7424,561 @@
     vi: [các phạm trù đầy đủ Cauchy]
   home: F14/07-enriched-categories/08-enrc-cauchy
   prerequisites: [lawvere-metric-space, completion]
+- id: comodule
+  term:
+    en: comodule
+    vi: đối môđun
+  forms:
+    en: [comodules]
+    vi: [các đối môđun]
+  home: F14/09-representation-categories/03-rphf-comodules
+  prerequisites: [coalgebra]
+- id: subcoalgebra
+  term:
+    en: subcoalgebra
+    vi: đối đại số con
+  forms:
+    en: [subcoalgebras]
+    vi: [các đối đại số con]
+  home: F14/09-representation-categories/03-rphf-comodules
+  prerequisites: [coalgebra]
+- id: fundamental-theorem-of-coalgebras
+  term:
+    en: fundamental theorem of coalgebras
+    vi: định lý cơ bản về đối đại số
+  home: F14/09-representation-categories/03-rphf-comodules
+  prerequisites: [comodule, subcoalgebra]
+- id: representation-ring
+  term:
+    en: representation ring
+    vi: vành biểu diễn
+  forms:
+    en: [representation rings]
+    vi: [các vành biểu diễn]
+  home: F14/09-representation-categories/04-rphf-fusion
+  prerequisites: [irreducible-representation, tensor-product-representations]
+- id: hopf-module
+  term:
+    en: Hopf module
+    vi: môđun Hopf
+  forms:
+    en: [Hopf modules]
+    vi: [các môđun Hopf]
+  home: F14/09-representation-categories/06-rphf-integrals
+  prerequisites: [hopf-algebra, comodule]
+- id: integral-in-a-hopf-algebra
+  term:
+    en: integral in a Hopf algebra
+    vi: tích phân trong đại số Hopf
+  forms:
+    en: [integrals in a Hopf algebra]
+    vi: [các tích phân trong đại số Hopf]
+  home: F14/09-representation-categories/06-rphf-integrals
+  prerequisites: [hopf-algebra]
+- id: quasitriangular-hopf-algebra
+  term:
+    en: quasitriangular Hopf algebra
+    vi: đại số Hopf tựa tam giác
+  forms:
+    en: [quasitriangular Hopf algebras]
+    vi: [các đại số Hopf tựa tam giác]
+  home: F14/09-representation-categories/07-rphf-r-matrices
+  prerequisites: [hopf-algebra, universal-r-matrix]
+- id: universal-r-matrix
+  term:
+    en: universal R-matrix
+    vi: R-ma trận phổ dụng
+  forms:
+    en: [universal R-matrices]
+    vi: [các R-ma trận phổ dụng]
+  home: F14/09-representation-categories/07-rphf-r-matrices
+  prerequisites: [bialgebra, braided-monoidal-category]
+- id: tensor-automorphism
+  term:
+    en: tensor automorphism
+    vi: tự đẳng cấu tensor
+  forms:
+    en: [tensor automorphisms]
+    vi: [các tự đẳng cấu tensor]
+  home: F14/10-tannaka-finite-groups/03-tnfg-theorem
+  prerequisites: [monoidal-functor, monoidal-natural-transformation]
+- id: tannaka-reconstruction
+  term:
+    en: Tannaka reconstruction
+    vi: phép dựng lại Tannaka
+  forms:
+    en: [Tannaka reconstructions]
+    vi: [các phép dựng lại Tannaka]
+  home: F14/10-tannaka-finite-groups/03-tnfg-theorem
+  prerequisites: [tensor-automorphism, grouplike-element]
+- id: fibre-functor
+  term:
+    en: fibre functor
+    vi: hàm tử thớ
+  forms:
+    en: [fibre functors]
+    vi: [các hàm tử thớ]
+  home: F14/10-tannaka-finite-groups/06-tnfg-fibre-functors
+  prerequisites: [tensor-category, monoidal-functor]
+- id: hilberts-program
+  term:
+    en: Hilbert's program
+    vi: chương trình Hilbert
+  forms:
+    en: []
+  home: F13/01-hilberts-program/02-hilp-program
+  prerequisites: [consistent-theory]
+- id: finitary-proof
+  term:
+    en: finitary proof
+    vi: chứng minh hữu hạn luận
+  forms:
+    en: [finitary proofs]
+  home: F13/01-hilberts-program/02-hilp-program
+  prerequisites: [hilberts-program]
+- id: primitive-recursive-arithmetic
+  term:
+    en: primitive recursive arithmetic
+    vi: số học đệ quy nguyên thủy
+  forms:
+    en: []
+  home: F13/01-hilberts-program/03-hilp-pra
+  prerequisites: [primitive-recursive-function, induction-schema]
+- id: conservative-extension
+  term:
+    en: conservative extension
+    vi: mở rộng bảo toàn
+  forms:
+    en: [conservative extensions]
+  home: F13/01-hilberts-program/06-hilp-relative
+  prerequisites: [first-order-derivation]
+- id: proof-speed-up
+  term:
+    en: speed-up of proofs
+    vi: sự rút ngắn chứng minh
+  forms:
+    en: []
+  home: F13/01-hilberts-program/07-hilp-speedup
+  prerequisites: [godel-numbering, peano-arithmetic]
+- id: affine-group-scheme
+  term:
+    en: affine group scheme
+    vi: lược đồ nhóm afin
+  forms:
+    en: [affine group schemes]
+    vi: [các lược đồ nhóm afin]
+  home: F14/11-tannakian-categories/02-tnag-group-schemes
+  prerequisites: [hopf-algebra, representable-functor]
+- id: diagonalizable-group-scheme
+  term:
+    en: diagonalizable group scheme
+    vi: lược đồ nhóm chéo hóa được
+  forms:
+    en: [diagonalizable group schemes]
+    vi: [các lược đồ nhóm chéo hóa được]
+  home: F14/11-tannakian-categories/02-tnag-group-schemes
+  prerequisites: [affine-group-scheme, grouplike-element]
+- id: neutral-tannakian-category
+  term:
+    en: neutral Tannakian category
+    vi: phạm trù Tannaka trung hòa
+  forms:
+    en: [neutral Tannakian categories]
+    vi: [các phạm trù Tannaka trung hòa]
+  home: F14/11-tannakian-categories/05-tnag-main-theorem
+  prerequisites: [fibre-functor, affine-group-scheme]
+- id: tensor-generator
+  term:
+    en: tensor generator
+    vi: vật sinh tensor
+  forms:
+    en: [tensor generators]
+    vi: [các vật sinh tensor]
+  home: F14/11-tannakian-categories/06-tnag-dictionary
+  prerequisites: [neutral-tannakian-category]
+- id: tannakian-category
+  term:
+    en: Tannakian category
+    vi: phạm trù Tannaka
+  forms:
+    en: [Tannakian categories]
+    vi: [các phạm trù Tannaka]
+  home: F14/11-tannakian-categories/08-tnag-tannakian
+  prerequisites: [neutral-tannakian-category]
+- id: expansion-of-structure
+  term:
+    en: expansion of a structure
+    vi: mở rộng ngôn ngữ của một cấu trúc
+  forms:
+    en: [expansion, expansions, expansions of a structure]
+    vi: [mở rộng ngôn ngữ, các mở rộng ngôn ngữ của một cấu trúc]
+  home: F8/01-structures-theories/02-mstr-expansions
+  prerequisites: [first-order-structure, constant-symbol]
+  mathlib: FirstOrder.Language.withConstants
+- id: reduct-of-structure
+  term:
+    en: reduct of a structure
+    vi: thu hẹp của một cấu trúc
+  forms:
+    en: [reduct, reducts, reducts of a structure]
+    vi: [thu hẹp, các thu hẹp của một cấu trúc]
+  home: F8/01-structures-theories/02-mstr-expansions
+  prerequisites: [first-order-structure, expansion-of-structure]
+- id: atomic-diagram
+  term:
+    en: atomic diagram
+    vi: sơ đồ nguyên tử
+  forms:
+    en: [atomic diagrams]
+    vi: [các sơ đồ nguyên tử]
+  home: F8/01-structures-theories/03-mstr-diagrams
+  prerequisites: [expansion-of-structure, first-order-substructure]
+- id: elementary-diagram
+  term:
+    en: elementary diagram
+    vi: sơ đồ sơ cấp
+  forms:
+    en: [elementary diagrams]
+    vi: [các sơ đồ sơ cấp]
+  home: F8/01-structures-theories/03-mstr-diagrams
+  prerequisites: [atomic-diagram, elementary-embedding]
+  mathlib: FirstOrder.Language.elementaryDiagram
+- id: partial-elementary-map
+  term:
+    en: partial elementary map
+    vi: ánh xạ sơ cấp bộ phận
+  forms:
+    en: [partial elementary maps]
+    vi: [các ánh xạ sơ cấp bộ phận]
+  home: F8/01-structures-theories/04-mstr-partial-maps
+  prerequisites: [elementary-embedding, elementary-equivalence]
+- id: elementary-chain
+  term:
+    en: elementary chain
+    vi: xích sơ cấp
+  forms:
+    en: [elementary chains]
+    vi: [các xích sơ cấp]
+  home: F8/01-structures-theories/05-mstr-chains
+  prerequisites: [elementary-substructure]
+- id: definable-closure
+  term:
+    en: definable closure
+    vi: bao đóng định nghĩa được
+  forms:
+    en: [definable closures]
+    vi: [các bao đóng định nghĩa được]
+  home: F8/01-structures-theories/08-mstr-closure
+  prerequisites: [definable-set, expansion-of-structure]
+- id: model-theoretic-algebraic-closure
+  term:
+    en: algebraic closure in a structure
+    vi: bao đóng đại số trong một cấu trúc
+  forms:
+    en: [algebraic closures in a structure]
+    vi: [các bao đóng đại số trong một cấu trúc]
+  home: F8/01-structures-theories/08-mstr-closure
+  prerequisites: [definable-closure, algebraic-closure]
+- id: imaginary-element
+  term:
+    en: imaginary element
+    vi: phần tử ảo
+  forms:
+    en: [imaginary elements]
+    vi: [các phần tử ảo]
+  home: F8/01-structures-theories/09-mstr-imaginaries
+  prerequisites: [definable-set, equivalence-relation]
+- id: elimination-of-imaginaries
+  term:
+    en: elimination of imaginaries
+    vi: khử phần tử ảo
+  home: F8/01-structures-theories/09-mstr-imaginaries
+  prerequisites: [imaginary-element, definable-closure]
+- id: one-sided-sequent-calculus
+  term:
+    en: one-sided sequent calculus
+    vi: phép tính dãy suy diễn một phía
+  forms:
+    en: [one-sided calculus, one-sided sequents]
+    vi: [phép tính một phía, dãy suy diễn một phía]
+  home: F13/02-cuts-and-herbrand/02-focl-calculus
+  prerequisites: [sequent-calculus, negation-normal-form, eigenvariable-condition]
+- id: negation-normal-form
+  term:
+    en: negation normal form
+    vi: dạng chuẩn phủ định
+  forms:
+    en: [negation normal forms]
+    vi: [các dạng chuẩn phủ định]
+  home: F13/02-cuts-and-herbrand/02-focl-calculus
+  prerequisites: [first-order-formula, literal]
+- id: cut-rank
+  term:
+    en: cut rank
+    vi: hạng cắt
+  forms:
+    en: [cut ranks]
+    vi: [các hạng cắt]
+  home: F13/02-cuts-and-herbrand/02-focl-calculus
+  prerequisites: [one-sided-sequent-calculus, cut-rule]
+- id: herbrand-theorem
+  term:
+    en: Herbrand's theorem
+    vi: định lý Herbrand
+  forms:
+    en: [theorem of Herbrand, Herbrand disjunction, Herbrand disjunctions]
+    vi: [phép tuyển Herbrand]
+  home: F13/02-cuts-and-herbrand/04-focl-herbrand
+  prerequisites: [one-sided-sequent-calculus, cut-elimination, prenex-normal-form]
+- id: herbrand-normal-form
+  term:
+    en: Herbrand normal form
+    vi: dạng chuẩn Herbrand
+  forms:
+    en: [Herbrand normal forms]
+    vi: [các dạng chuẩn Herbrand]
+  home: F13/02-cuts-and-herbrand/05-focl-skolem
+  prerequisites: [prenex-normal-form, herbrand-theorem]
+- id: skolemization
+  term:
+    en: Skolemization
+    vi: phép Skolem hóa
+  forms:
+    en: [Skolem function symbol, Skolem function symbols, Skolem axiom, Skolem axioms]
+    vi: [ký hiệu hàm Skolem, tiên đề Skolem]
+  home: F13/02-cuts-and-herbrand/05-focl-skolem
+  prerequisites: [skolem-function, prenex-normal-form]
+- id: midsequent-theorem
+  term:
+    en: midsequent theorem
+    vi: định lý dãy suy diễn giữa
+  forms:
+    en: [midsequent, midsequents]
+    vi: [dãy suy diễn giữa]
+  home: F13/02-cuts-and-herbrand/06-focl-midsequent
+  prerequisites: [one-sided-sequent-calculus, cut-elimination, prenex-normal-form]
+- id: ordinal-notation
+  term:
+    en: ordinal notation
+    vi: hệ ký hiệu số thứ tự
+  forms:
+    en: [ordinal notations]
+  home: F13/03-ordinal-notations/02-onot-codes
+  prerequisites: [cantor-normal-form]
+- id: natural-sum
+  term:
+    en: natural sum
+    vi: tổng tự nhiên
+  forms:
+    en: [natural sums]
+  home: F13/03-ordinal-notations/03-onot-natural-sum
+  prerequisites: [ordinal-notation]
+- id: norm-of-an-ordinal-notation
+  term:
+    en: norm of an ordinal notation
+    vi: chuẩn của một ký hiệu số thứ tự
+  forms:
+    en: [norms of ordinal notations]
+  home: F13/03-ordinal-notations/04-onot-norm
+  prerequisites: [ordinal-notation]
+- id: fundamental-sequence
+  term:
+    en: fundamental sequence
+    vi: dãy cơ bản
+  forms:
+    en: [fundamental sequences]
+  home: F13/03-ordinal-notations/05-onot-fundamental
+  prerequisites: [ordinal-notation]
+- id: transfinite-induction-schema
+  term:
+    en: schema of transfinite induction
+    vi: lược đồ quy nạp siêu hạn
+  forms:
+    en: [transfinite induction schema]
+  home: F13/03-ordinal-notations/06-onot-arithmetic
+  prerequisites: [ordinal-notation, primitive-recursive-arithmetic]
+- id: multiset-order
+  term:
+    en: multiset order
+    vi: thứ tự trên các đa tập
+  forms:
+    en: [multiset orders]
+  home: F13/03-ordinal-notations/08-onot-multisets
+  prerequisites: [well-founded-relation]
+- id: orderable-group
+  term:
+    en: orderable group
+    vi: nhóm sắp thứ tự được
+  forms:
+    en: [orderable groups]
+    vi: [các nhóm sắp thứ tự được]
+  home: F8/02-compactness-uses/03-cpct-ordered-groups
+  prerequisites: [group, total-order]
+- id: universal-theory
+  term:
+    en: universal theory
+    vi: lý thuyết phổ dụng
+  forms:
+    en: [universal theories]
+    vi: [các lý thuyết phổ dụng]
+  home: F8/02-compactness-uses/04-cpct-universal
+  prerequisites: [model-of-theory, first-order-substructure]
+- id: inductive-theory
+  term:
+    en: inductive theory
+    vi: lý thuyết quy nạp
+  forms:
+    en: [inductive theories]
+    vi: [các lý thuyết quy nạp]
+  home: F8/02-compactness-uses/05-cpct-inductive
+  prerequisites: [universal-theory]
+- id: explicit-definition
+  term:
+    en: explicit definition
+    vi: định nghĩa tường minh
+  forms:
+    en: [explicit definitions]
+    vi: [các định nghĩa tường minh]
+  home: F8/02-compactness-uses/07-cpct-beth
+  prerequisites: [model-of-theory, definable-set]
+- id: implicit-definition
+  term:
+    en: implicit definition
+    vi: định nghĩa ẩn
+  forms:
+    en: [implicit definitions]
+    vi: [các định nghĩa ẩn]
+  home: F8/02-compactness-uses/07-cpct-beth
+  prerequisites: [model-of-theory]
+- id: beth-definability
+  term:
+    en: Beth definability theorem
+    vi: định lý Beth về tính định nghĩa được
+  home: F8/02-compactness-uses/07-cpct-beth
+  prerequisites: [explicit-definition, implicit-definition, compactness-theorem]
+- id: infinite-ramsey-theorem
+  term:
+    en: infinite Ramsey theorem
+    vi: định lý Ramsey vô hạn
+  home: F8/02-compactness-uses/08-cpct-ramsey
+  prerequisites: [infinite-set]
+- id: indiscernible-sequence
+  term:
+    en: indiscernible sequence
+    vi: dãy không phân biệt được
+  forms:
+    en: [indiscernible sequences]
+    vi: [các dãy không phân biệt được]
+  home: F8/02-compactness-uses/09-cpct-indiscernibles
+  prerequisites: [first-order-structure, elementary-embedding, infinite-ramsey-theorem]
+- id: ultrapower
+  term:
+    en: ultrapower
+    vi: siêu lũy thừa
+  forms:
+    en: [ultrapowers]
+    vi: [các siêu lũy thừa]
+  home: F8/03-ultraproducts/02-ulpr-los
+  prerequisites: [ultraproduct]
+  mathlib: Filter.Germ
+- id: regular-ultrafilter
+  term:
+    en: regular ultrafilter
+    vi: siêu lọc chính quy
+  forms:
+    en: [regular ultrafilters]
+    vi: [các siêu lọc chính quy]
+  home: F8/03-ultraproducts/03-ulpr-size
+  prerequisites: [set-ultrafilter, cardinality]
+- id: countably-incomplete-ultrafilter
+  term:
+    en: countably incomplete ultrafilter
+    vi: siêu lọc không đầy đủ đếm được
+  forms:
+    en: [countably incomplete ultrafilters]
+    vi: [các siêu lọc không đầy đủ đếm được]
+  home: F8/03-ultraproducts/04-ulpr-saturation
+  prerequisites: [set-ultrafilter, countable-set]
+- id: pseudofinite-structure
+  term:
+    en: pseudofinite structure
+    vi: cấu trúc giả hữu hạn
+  forms:
+    en: [pseudofinite structures]
+    vi: [các cấu trúc giả hữu hạn]
+  home: F8/03-ultraproducts/07-ulpr-pseudofinite
+  prerequisites: [first-order-structure, elementary-equivalence]
+- id: pseudofinite-field
+  term:
+    en: pseudofinite field
+    vi: trường giả hữu hạn
+  forms:
+    en: [pseudofinite fields]
+    vi: [các trường giả hữu hạn]
+  home: F8/03-ultraproducts/07-ulpr-pseudofinite
+  prerequisites: [pseudofinite-structure, finite-field]
+- id: nonstandard-reals
+  term:
+    en: nonstandard real numbers
+    vi: số thực không chuẩn
+  forms:
+    en: [nonstandard real number]
+    vi: [các số thực không chuẩn]
+  home: F8/03-ultraproducts/09-ulpr-hyperreals
+  prerequisites: [ultrapower, real-number, ordered-field]
+  mathlib: Hyperreal
+- id: standard-part
+  term:
+    en: standard part
+    vi: phần chuẩn
+  forms:
+    en: [standard parts]
+    vi: [các phần chuẩn]
+  home: F8/03-ultraproducts/09-ulpr-hyperreals
+  prerequisites: [nonstandard-reals, supremum]
+  mathlib: ArchimedeanClass.stdPart
+- id: model-complete-theory
+  term:
+    en: model complete theory
+    vi: lý thuyết đầy đủ theo mô hình
+  forms:
+    en: [model complete theories]
+    vi: [các lý thuyết đầy đủ theo mô hình]
+  home: F8/04-quantifier-elimination/04-qelm-model-complete
+  prerequisites: [elementary-embedding, elementary-substructure, model-of-theory]
+- id: primitive-formula
+  term:
+    en: primitive formula
+    vi: công thức nguyên thủy
+  forms:
+    en: [primitive formulas]
+    vi: [các công thức nguyên thủy]
+  home: F8/04-quantifier-elimination/04-qelm-model-complete
+  prerequisites: [quantifier-elimination]
+- id: existentially-closed-structure
+  term:
+    en: existentially closed structure
+    vi: cấu trúc đóng tồn tại
+  forms:
+    en: [existentially closed structures]
+    vi: [các cấu trúc đóng tồn tại]
+  home: F8/04-quantifier-elimination/04-qelm-model-complete
+  prerequisites: [primitive-formula, first-order-substructure, model-of-theory]
+- id: ordered-divisible-abelian-group
+  term:
+    en: ordered divisible abelian group
+    vi: nhóm abel chia được có thứ tự
+  forms:
+    en: [ordered divisible abelian groups]
+    vi: [các nhóm abel chia được có thứ tự]
+  home: F8/04-quantifier-elimination/05-qelm-examples
+  prerequisites: [group, total-order]
+- id: model-companion
+  term:
+    en: model companion
+    vi: bạn mô hình
+  forms:
+    en: [model companions]
+    vi: [các bạn mô hình]
+  home: F8/04-quantifier-elimination/08-qelm-companions
+  prerequisites: [model-complete-theory, existentially-closed-structure, inductive-theory]

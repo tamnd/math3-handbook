@@ -5,6 +5,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from fractions import Fraction
 
+from mhb.figlib import figure  # noqa: E402
+
 N = 12          # the common denominator
 W = 0.6
 TOTAL = 7
@@ -14,7 +16,13 @@ def cells(x, y, k, fill):
     return "".join(f"\\filldraw[draw=ink, fill={fill}, line width={CONSTR}pt] ({x + j * W:.2f},{y:.2f}) rectangle ({x + (j + 1) * W:.2f},{y + 0.6:.2f});\n" for j in range(k))
 
 
-def tikz() -> str:
+ALT = ("A white bar x cut into 12 equal parts, with thicker lines after the fourth and the eighth part. Under it a "
+       "shorter bar of the same parts for x over 3 plus x over 4: 4 tinted parts marked x over 3 and 3 grey parts "
+       "marked x over 4. The whole shorter bar is marked 7.")
+
+
+@figure("s11-fra-bar-thirds", alt=ALT)
+def tikz(_canvas) -> str:
     third, quarter = N // 3, N // 4
     part = Fraction(TOTAL, third + quarter)
     x = part * N

@@ -1,0 +1,3 @@
+# The words of figs/S11/s11-wri-less-table.py in Vietnamese.
+alt:
+  s11-wri-less-table: 'Một bảng với n từ 0 đến 8. Hàng của n trừ 5 là âm 5, âm 4, âm 3, âm 2, âm 1, 0, 1, 2, 3. Hàng của 5 trừ n là 5, 4, 3, 2, 1, 0, âm 1, âm 2, âm 3. Hai số 0 dưới n bằng 5 có khung.'

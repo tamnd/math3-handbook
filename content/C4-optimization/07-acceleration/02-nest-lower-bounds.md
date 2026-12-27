@@ -30,6 +30,7 @@ The bound comes from a chain: each coordinate is coupled to its two neighbours, 
 ::: proposition prop:nest-worst-function (The worst function) {lean="none: the eigenvalue bounds and the formula for the minimizer of this quadratic need long matrix algebra"}
 Let $L > 0$ and $n \ge 1$, and let
 $$ f_n(x) = \frac{L}{4} \Big( \frac12 \Big( x_1^2 + \sum_{i=1}^{n-1} (x_i - x_{i+1})^2 + x_n^2 \Big) - x_1 \Big) , \qquad x \in \mathbb{R}^n . $$ {#eq:nest-worst}
+
 1. $f_n(x) = \frac12 x^{\mathsf T} A_n x - b^{\mathsf T} x$, where $A_n = \frac{L}{4} T_n$, the matrix $T_n$ is tridiagonal with $2$ on the diagonal and $-1$ beside it, and $b = \frac{L}{4} e_1$.
 2. $0 \le x^{\mathsf T} A_n x \le L \lVert x \rVert^2$ for all $x$, so $f_n$ is convex and L-smooth.
 3. The unique minimizer is $x^*_i = 1 - \frac{i}{n+1}$ for $i = 1, \dots, n$, and $f_n^* = \frac{L}{8} \big( \frac{1}{n+1} - 1 \big)$.

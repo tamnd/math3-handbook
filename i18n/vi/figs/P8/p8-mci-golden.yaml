@@ -1,0 +1,3 @@
+# The words of figs/P8/p8-mci-golden.py in Vietnamese.
+alt:
+  p8-mci-golden: 'Hai đường cong theo s từ 0 đến 1.6, cùng bắt đầu ở 2. Đường nét đứt nằm trên đường nét liền; khoảng cách giữa chúng không nhìn thấy được khi s dưới 0.5 và tăng đến khoảng 3.6 tại s = 1.6.'

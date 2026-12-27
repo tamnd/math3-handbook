@@ -65,9 +65,9 @@ MU, LAM = seen[R], len(WALK) - seen[R]
 assert MU == 13 and LAM == 15 and R == (66, 97)
 assert WALK[13][1:] == (37, 41) and (a, b) == (4, 35)
 
-ALT = ("A shape like the Greek letter rho. A straight tail of 13 dots runs from R_0 = G at the lower left up to "
-       "R_12, and joins a loop of 15 dots on a circle, from R_13 = (66, 97) round to R_27. An arrow from R_27 "
-       "returns to R_13.")
+ALT = ("A shape like the Greek letter rho. A straight tail of 13 dots runs from R_0 = G at the bottom up to R_12, "
+       "and joins a loop of 15 dots on a circle, from R_13 = (66, 97) round to R_27. An arrow from R_27 returns to "
+       "R_13.")
 
 
 @figure("t4-eccr-rho", size=(3.0, 3.6), aspect="equal", alt=ALT)

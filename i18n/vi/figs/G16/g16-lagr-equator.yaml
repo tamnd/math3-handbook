@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-lagr-equator.py in Vietnamese.
+'(a)~an equator and its image': '(a)~một xích đạo và ảnh của nó'
+'(b)~a smaller circle and its image': '(b)~một đường tròn nhỏ hơn và ảnh của nó'
+alt:
+  g16-lagr-equator: "Hai mặt cầu. Bên trái, xích đạo là một đường tròn màu đen, và nửa bị khuất của nó là nét đứt. Một đường cong màu xanh lam rời khỏi xích đạo ở mặt trước, chạy ở dưới nó trong phần bên trái và ở trên nó trong phần bên phải, và cắt nó ở giữa mặt trước. Hai miền nằm giữa hai đường cong được tô nền. Bên phải là một đường tròn màu đen ở nửa trên của mặt cầu và một đường tròn màu xanh lam ở nửa dưới, cả hai có phần bị khuất là nét đứt, và một đường nằm ngang nét đứt đi qua tâm và nhô ra ở cả hai bên."

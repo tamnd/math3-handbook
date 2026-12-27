@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.28pt" height="83.03pt" viewBox="0 0 339.28 83.03">
 <!-- figure p8-vcu-symmetrization from figs/P8/p8-vcu-symmetrization.py, function symmetrization; fig:vcu-symmetrization -->
-<metadata id="m3-figure">{"name": "p8-vcu-symmetrization", "source": "figs/P8/p8-vcu-symmetrization.py", "function": "symmetrization", "labels": ["fig:vcu-symmetrization"], "sha256": "57b3f67d1a6e00645537c9c1d2c19d13697878d1db66655287593c23f18c2c90", "alt": "Two panels with eight columns. In (a) the upper row has full dots and the lower row open dots. In (b) the columns 2, 3, 5 and 8 have a minus sign, and there the open dot is in the upper row and the full dot below."}</metadata>
+<metadata id="m3-figure">{"name": "p8-vcu-symmetrization", "source": "figs/P8/p8-vcu-symmetrization.py", "function": "symmetrization", "labels": ["fig:vcu-symmetrization"], "sha256": "57b3f67d1a6e00645537c9c1d2c19d13697878d1db66655287593c23f18c2c90", "alt": "Hai phần, mỗi phần có tám cột. Trong (a), hàng trên có các chấm đặc và hàng dưới có các chấm rỗng. Trong (b), các cột 2, 3, 5 và 8 có dấu trừ, và ở đó chấm rỗng nằm ở hàng trên còn chấm đặc nằm ở dưới."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.45pt" height="73.66pt" viewBox="0 0 382.45 73.66">
 <!-- figure d7-zara-chord from figs/D7/d7-zara-chord.py, function chord; fig:zara-chord -->
-<metadata id="m3-figure">{"name": "d7-zara-chord", "source": "figs/D7/d7-zara-chord.py", "function": "chord", "labels": ["fig:zara-chord"], "sha256": "24be04a903b58ffcdbddbbcfda9ffcc41d527b63623e181e62022f2275aad03b", "alt": "Five copies of a hexagon with one chord between two vertices at distance two. The vertices are filled and hollow in turn. The copies have a marked path of length 1, 2, 3, 4 and 5 from a filled to a hollow vertex. The paths of length 2 and 4 use the chord."}</metadata>
+<metadata id="m3-figure">{"name": "d7-zara-chord", "source": "figs/D7/d7-zara-chord.py", "function": "chord", "labels": ["fig:zara-chord"], "sha256": "24be04a903b58ffcdbddbbcfda9ffcc41d527b63623e181e62022f2275aad03b", "alt": "Năm bản của một lục giác với một dây cung giữa hai đỉnh có khoảng cách hai. Các đỉnh lần lượt là tô đặc và rỗng. Các bản có một đường đi được đánh dấu với độ dài 1, 2, 3, 4 và 5 từ một đỉnh tô đặc đến một đỉnh rỗng. Các đường đi có độ dài 2 và 4 dùng dây cung."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

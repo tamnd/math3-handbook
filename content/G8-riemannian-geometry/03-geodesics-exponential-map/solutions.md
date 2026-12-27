@@ -188,6 +188,7 @@ At the equator $x = 0$ and $K = 1$. At the pole $x = 1$ we have $h = 0$ and $h' 
 | $16$ to $20$ | $3.1721$ | $2.0668$ | $0.5803$ | $3.1843$ | $1.8386$ |
 
 The coordinates $\theta$ and $\theta - 2\pi$ belong to one point. Newton's method in the coordinates looks for one of them, so the program needs both to go around either side of the ellipsoid. In all twenty cases the shortest one that it finds goes to $\theta$.
+
 2. The curve that it finds is a geodesic up to the error of the steps, so its length is an upper bound for $d(p, q)$. In all twenty cases it is shorter than the image of the straight segment in the coordinates. The program does not prove that no other geodesic is shorter. Starts in $24$ directions, for the pairs $1$, $6$, $11$ and $16$, give the same lengths. This is evidence and not a proof.
 :::
 

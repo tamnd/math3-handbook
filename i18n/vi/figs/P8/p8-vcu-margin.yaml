@@ -1,3 +1,5 @@
 # The labels of figs/P8/p8-vcu-margin.py in Vietnamese.
 '(a)~a line with a margin': '(a)~một đường thẳng với lề'
 '(b)~the function $\varphi$': '(b)~hàm $\varphi$'
+alt:
+  p8-vcu-margin: '(a) Một hình tròn với các chấm đặc ở một bên của một đường đậm và các chấm rỗng ở bên kia. Hai đường nét đứt song song với nó, và hai trong số 48 điểm nằm giữa chúng. (b) Một hàm bằng 1 cho đến 0, giảm theo đường thẳng xuống 0 tại gamma rồi giữ nguyên bằng 0. Hai hàm bậc thang nét mảnh giảm tại 0 và tại gamma.'

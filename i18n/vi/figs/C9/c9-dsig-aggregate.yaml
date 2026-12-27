@@ -1,0 +1,6 @@
+# The labels of figs/C9/c9-dsig-aggregate.py in Vietnamese.
+'signer 1: buy': 'người ký 1: buy'
+'signer 2: sell': 'người ký 2: sell'
+'aggregate': 'chữ ký gộp'
+alt:
+  c9-dsig-aggregate: "Hai ô ở bên trái: người ký 1 với thông điệp buy và chữ ký (493, 621), người ký 2 với thông điệp sell và chữ ký (406, 115). Các mũi tên từ hai ô gặp nhau tại một dấu cộng, và một mũi tên dẫn tới chữ ký gộp (969, 464). Ở dưới là một phép kiểm tra: e(sigma, P0) bằng e(H(m_1), pk_1) nhân e(H(m_2), pk_2), tức là 130 + 960i = (789 + 947i)(842 + 512i)."

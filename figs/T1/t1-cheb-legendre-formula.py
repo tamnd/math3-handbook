@@ -21,8 +21,8 @@ ROWS = [N // 2 ** j for j in range(1, 5)]
 assert ROWS == [15, 7, 3, 1] and sum(ROWS) == sum(v2(n) for n in range(1, N + 1)) == 26
 
 ALT = ("Thirty columns, one for each n from 1 to 30. Column n has a stack of boxes, one for each power of 2 that "
-       "divides n. The bottom row has 15 boxes (the even numbers), the next 7 (multiples of 4), then 3 (multiples "
-       "of 8) and 1 (16). Labels at the right give 15, 7, 3, 1, total 26.")
+       "divides n. The bottom row has 15 boxes (the even numbers), the next 7 (multiples of 4), then 3 (multiples of "
+       "8) and 1 (16). Labels at the right give the counts 15, 7, 3 and 1, which add up to 26.")
 
 COLORS = ["series1", "series2", "series3", "series4"]
 

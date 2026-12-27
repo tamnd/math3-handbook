@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="219.82pt" height="66.75pt" viewBox="0 0 219.82 66.75">
-<!-- figure s11-sam-chain from figs/S11/s11-sam-chain.py; fig:sam-chain -->
-<metadata id="m3-figure">{"name": "s11-sam-chain", "source": "figs/S11/s11-sam-chain.py", "function": "", "labels": ["fig:sam-chain"], "sha256": "ceb0a76648931d1ed35bcc9818dbd265f4a8666fabd3edc79e702fc4300c8292"}</metadata>
+<!-- figure s11-sam-chain from figs/S11/s11-sam-chain.py, function tikz; fig:sam-chain -->
+<metadata id="m3-figure">{"name": "s11-sam-chain", "source": "figs/S11/s11-sam-chain.py", "function": "tikz", "labels": ["fig:sam-chain"], "sha256": "52188592374f3ed3afdb255cb792a657a82bf9367e3408966cb146305dae7bc5", "alt": "Một bảng ba dòng có các cột biểu thức, bước, x bằng 5 và x bằng âm 1. Bắt đầu là 3 nhân với ngoặc x cộng 2, cộng 2 nhân với ngoặc x trừ 1. Khai triển cho 3x cộng 6 cộng 2x trừ 2. Thu gọn cho 5x cộng 4. Ở các cột tô màu, dòng nào cũng có giá trị 29 và giá trị âm 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

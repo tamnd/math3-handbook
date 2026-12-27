@@ -10,6 +10,8 @@ the argument divided by 2 pi).
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -144,7 +146,13 @@ S = 1.0
 K = 0.21  # cm for one unit of the w-plane
 
 
-def tikz() -> str:
+ALT = ("A tinted ring about 0 between the circles of radius 5 and 11, with a dashed circle between them. A closed "
+       "curve goes three times around 0 and stays inside the ring. A short segment joins the point z cubed on the "
+       "dashed circle to the point p(z) on the curve.")
+
+
+@figure("s23-fta-leash", alt=ALT)
+def tikz(_canvas) -> str:
     cs = [1, 0, -1, 1]
     N = 720
     zs = [2 * cmath.exp(2j * math.pi * j / N) for j in range(N + 1)]

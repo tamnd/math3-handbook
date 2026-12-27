@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/P6-stochastic-calculus/99-back/02-p6-where-next.md
-source_hash: "aff871a9"
+source_hash: "39b4b6d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,19 +14,19 @@ Trong cuốn sách này, phương trình được dẫn động bởi một chuy
 
 ## Quyển dự kiến C22 Toán tài chính
 
-Chương 11 định giá các quyền chọn trên một cổ phiếu trong một thị trường đầy đủ. Quyển dự kiến C22 Toán tài chính bàn về các thị trường có nhiều tài sản, các thị trường trong thời gian rời rạc, lãi suất và các quyền chọn kiểu Mỹ. Định lý đầu tiên của nó là định lý Delbaen-Schachermayer (1994), được phát biểu trong Mục 11.7: một thị trường với giá liên tục không có bữa trưa miễn phí với rủi ro triệt tiêu khi và chỉ khi nó có một độ đo tương đương mà dưới độ đo đó các giá đã chiết khấu là các martingale địa phương. Định lý Girsanov của Chương 7, phép biểu diễn của Chương 8 và bài toán dừng tối ưu của Mục 10.7 là các công cụ của nó. Nó cũng cần C4 Tối ưu hóa.
+Chương 11 định giá các quyền chọn trên một cổ phiếu trong một thị trường đầy đủ. Quyển dự kiến C22 Toán tài chính bàn về các thị trường có nhiều tài sản, các thị trường trong thời gian rời rạc, lãi suất và các quyền chọn kiểu Mỹ. Định lý đầu tiên của nó là định lý Delbaen-Schachermayer (1994), được phát biểu trong Mục 11.7. Định lý này nói rằng một thị trường với giá liên tục không có bữa trưa miễn phí với rủi ro triệt tiêu khi và chỉ khi nó có một độ đo tương đương mà dưới độ đo đó các giá đã chiết khấu là các martingale địa phương. Định lý Girsanov của Chương 7, phép biểu diễn của Chương 8 và bài toán dừng tối ưu của Mục 10.7 là các công cụ của nó. Nó cũng cần C4 Tối ưu hóa.
 
 ## Quyển dự kiến N35 Trò chơi trường trung bình
 
-Chương 10 điều khiển một quá trình khuếch tán. Quyển dự kiến N35 Trò chơi trường trung bình điều khiển một số lớn người chơi, mỗi người phản ứng với phân phối của tất cả những người khác. Lasry và Lions (2007), cùng Huang, Malhamé và Caines (2006), nhận ra rằng ở giới hạn bài toán trở thành một cặp phương trình: một phương trình Hamilton-Jacobi-Bellman lùi theo thời gian cho một người chơi, và một phương trình Fokker-Planck tiến theo thời gian cho phân phối của tất cả. Định lý kiểm chứng của Mục 10.4 và phương trình tiến của Mục 12.7 là hai nửa đó. Quyển này cũng cần quyển dự kiến N21 Vận tải tối ưu.
+Chương 10 điều khiển một quá trình khuếch tán. Quyển dự kiến N35 Trò chơi trường trung bình điều khiển một số lớn người chơi, mỗi người phản ứng với phân phối của tất cả những người khác. Lasry và Lions (2007), cùng Huang, Malhamé và Caines (2006), nhận ra rằng ở giới hạn bài toán trở thành một cặp phương trình. Một phương trình là phương trình Hamilton-Jacobi-Bellman lùi theo thời gian cho một người chơi, và phương trình kia là phương trình Fokker-Planck tiến theo thời gian cho phân phối của tất cả. Định lý kiểm chứng của Mục 10.4 và phương trình tiến của Mục 12.7 là hai nửa đó. Quyển này cũng cần quyển dự kiến N21 Vận tải tối ưu.
 
 ## Quyển dự kiến P12 Tiến hóa Schramm-Loewner và hấp dẫn lượng tử Liouville
 
-Schramm (2000) nhận ra rằng một đường cong ngẫu nhiên trong mặt phẳng có phân phối bất biến bảo giác và có tính Markov miền thì phải thuộc cùng một họ đường cong, được dẫn động bởi phương trình Loewner với đầu vào $\sqrt{\kappa}\,B_t$. Quyển dự kiến P12 Tiến hóa Schramm-Loewner và hấp dẫn lượng tử Liouville chứng minh các tính chất của những đường cong này và chỉ ra rằng một số đường cong của vật lý thống kê hội tụ về chúng. Các chứng minh của nó dùng công thức Itô cho các quá trình phức, như trong Mục 4.4, các quá trình Bessel của Mục 3.6, các phép đổi thời gian của Mục 4.3 và thời gian địa phương của Chương 9. Quyển này cũng cần quyển dự kiến P10 Thấm và các mô hình lưới.
+Schramm (2000) nhận ra rằng một đường cong ngẫu nhiên trong mặt phẳng có phân phối bất biến bảo giác và có tính Markov miền thì phải thuộc cùng một họ đường cong. Các đường cong này được dẫn động bởi phương trình Loewner với đầu vào $\sqrt{\kappa}\,B_t$. Quyển dự kiến P12 Tiến hóa Schramm-Loewner và hấp dẫn lượng tử Liouville chứng minh các tính chất của những đường cong này và chỉ ra rằng một số đường cong của vật lý thống kê hội tụ về chúng. Các chứng minh của nó dùng công thức Itô cho các quá trình phức, như trong Mục 4.4, các quá trình Bessel của Mục 3.6, các phép đổi thời gian của Mục 4.3 và thời gian địa phương của Chương 9. Quyển này cũng cần quyển dự kiến P10 Thấm và các mô hình lưới.
 
 ## Quyển dự kiến C36 Toán học của tiến hóa
 
-Trong một quần thể gồm N gen thuộc hai loại, mô hình Wright-Fisher rút ngẫu nhiên mỗi thế hệ từ thế hệ trước. Khi tăng tốc thời gian lên N lần, tỉ lệ của một loại dần tới quá trình khuếch tán $dX_t = \sqrt{X_t(1 - X_t)}\, dB_t$, một phép xấp xỉ mà Fisher và Wright đã dùng và Feller đã làm cho chính xác vào năm 1951. Đây là một giới hạn thuộc loại mà bài toán martingale của Chương 6 chứng minh, và hệ số $\sqrt{x(1 - x)}$ liên tục Hölder với số mũ $\frac12$, nên Mục 5.8 cho tính duy nhất theo quỹ đạo. Nếu một loại có một lợi thế nhỏ $s/N$ trong mỗi thế hệ, phương trình có thêm độ trôi $sX_t(1 - X_t)$, và xác suất để nó chiếm cả quần thể khi bắt đầu từ tỉ lệ $x$ là $u(x) = (1 - e^{-2sx})/(1 - e^{-2s})$, công thức của Kimura (1962). Hàm này là nghiệm của phương trình $\frac12 x(1 - x) u'' + s x(1 - x) u' = 0$ với $u(0) = 0$ và $u(1) = 1$, một bài toán thoát thuộc loại của Mục 12.6. Quyển dự kiến C36 Toán học của tiến hóa bắt đầu từ các quá trình khuếch tán này rồi đi tiếp tới phả hệ của các gen, quá trình hợp nhất Kingman, và sự tiến hóa trong không gian. Nó cũng cần quyển dự kiến C23 Toán sinh học.
+Trong một quần thể gồm N gen thuộc hai loại, mô hình Wright-Fisher rút ngẫu nhiên mỗi thế hệ từ thế hệ trước. Khi tăng tốc thời gian lên N lần, tỉ lệ của một loại dần tới quá trình khuếch tán $dX_t = \sqrt{X_t(1 - X_t)}\, dB_t$, một phép xấp xỉ mà Fisher và Wright đã dùng và Feller đã làm cho chính xác vào năm 1951. Các giới hạn loại này được chứng minh bằng bài toán martingale của Chương 6, tuy cuốn sách này không chứng minh giới hạn vừa nêu. Hệ số $\sqrt{x(1 - x)}$ liên tục Hölder với số mũ $\frac12$, nên Mục 5.8 cho tính duy nhất theo quỹ đạo. Nếu một loại có một lợi thế nhỏ $s/N$ trong mỗi thế hệ, phương trình có thêm độ trôi $sX_t(1 - X_t)$, và xác suất để nó chiếm cả quần thể khi bắt đầu từ tỉ lệ $x$ là $u(x) = (1 - e^{-2sx})/(1 - e^{-2s})$, công thức của Kimura (1962). Hàm này là nghiệm của phương trình $\frac12 x(1 - x) u'' + s x(1 - x) u' = 0$ với $u(0) = 0$ và $u(1) = 1$, một bài toán thoát thuộc loại của Mục 12.6. Quyển dự kiến C36 Toán học của tiến hóa bắt đầu từ các quá trình khuếch tán này rồi đi tiếp tới phả hệ của các gen, quá trình hợp nhất Kingman, và sự tiến hóa trong không gian. Nó cũng cần quyển dự kiến C23 Toán sinh học.
 
 ## Quyển dự kiến C24 Lý thuyết điều khiển
 
@@ -42,15 +42,15 @@ Mục 8.4 viết mỗi phiếm hàm bình phương khả tích của một quỹ
 
 ## N9 Phương trình đạo hàm riêng
 
-Công thức Feynman-Kac trong Chương 12 giải phương trình truyền nhiệt với một thế, và Mục 12.6 giải bài toán Dirichlet bằng các vị trí thoát. N9 Phương trình đạo hàm riêng xử lý các phương trình này bằng giải tích: phương trình Laplace và các hàm Green trong các Chương 3 và 4 của nó, phương trình truyền nhiệt trong Chương 5, và phương trình Hamilton-Jacobi với công thức Hopf-Lax trong Chương 9. Hãy đọc hai cuốn sách song song, và so sánh mỗi công thức được chứng minh bằng quỹ đạo với chứng minh của nó bằng tích phân.
+Công thức Feynman-Kac trong Chương 12 giải phương trình truyền nhiệt với một thế, và Mục 12.6 giải bài toán Dirichlet bằng các vị trí thoát. N9 Phương trình đạo hàm riêng xử lý các phương trình này bằng giải tích. Các Chương 3 và 4 của nó bàn về phương trình Laplace và các hàm Green, và Chương 5 của nó bàn về phương trình truyền nhiệt. Chương 9 của nó bàn về phương trình Hamilton-Jacobi với công thức Hopf-Lax. Hãy đọc hai cuốn sách song song, và so sánh mỗi công thức được chứng minh bằng quỹ đạo với chứng minh của nó bằng tích phân.
 
 ## Các sách khác
 
 Sáu cuốn sách trình bày phần lớn nội dung của cuốn này, mỗi cuốn có thứ tự và phong cách riêng.
 
-- I. Karatzas và S. E. Shreve, *Brownian Motion and Stochastic Calculus*, bao gồm các Chương 1 đến 7 và 9 của cuốn sách này, định lý biểu diễn của Chương 8, công thức Feynman-Kac và giá của các quyền chọn, với chứng minh đầy đủ và nhiều bài tập, và có một chương dài về thời gian địa phương.
+- I. Karatzas và S. E. Shreve, *Brownian Motion and Stochastic Calculus*, bao gồm các Chương 1 đến 7 và 9 của cuốn sách này, định lý biểu diễn của Chương 8, công thức Feynman-Kac và giá của các quyền chọn. Sách có chứng minh đầy đủ và nhiều bài tập, và có một chương dài về thời gian địa phương.
 - D. Revuz và M. Yor, *Continuous Martingales and Brownian Motion*, đi xa hơn về thời gian địa phương, các định lý Ray-Knight và các chuyến đi, và bàn chi tiết về các quá trình Bessel.
-- J.-F. Le Gall, *Brownian Motion, Martingales, and Stochastic Calculus*, là một giáo trình ngắn và cẩn thận, bao gồm các Chương 1 đến 5, 7 và 9 của cuốn sách này, định lý biểu diễn của Chương 8 và các toán tử sinh của Chương 12.
+- J.-F. Le Gall, *Brownian Motion, Martingales, and Stochastic Calculus*, là một giáo trình ngắn và cẩn thận. Sách bao gồm các Chương 1 đến 5, 7 và 9 của cuốn sách này, định lý biểu diễn của Chương 8 và các toán tử sinh của Chương 12.
 - B. Øksendal, *Stochastic Differential Equations*, bắt đầu từ các ứng dụng và đi nhanh tới bài toán lọc, dừng tối ưu và điều khiển.
 - W. H. Fleming và H. M. Soner, *Controlled Markov Processes and Viscosity Solutions*, đi tiếp Chương 10, với chứng minh của nguyên lý quy hoạch động và của nguyên lý so sánh mà cuốn sách này chỉ phát biểu.
 - D. Nualart, *The Malliavin Calculus and Related Topics*, đi tiếp Chương 8 với đạo hàm trên không gian Wiener và cách dùng nó cho mật độ của các quá trình khuếch tán.

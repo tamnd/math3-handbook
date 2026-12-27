@@ -19,7 +19,7 @@ N = 4349
 assert rnd(N, 100) == 4300 and rnd(N, 10) == 4350 and rnd(rnd(N, 10), 100) == 4400
 
 
-@figure("s4-rnd4-twice", size=(FULL, 2.2), alt="A number line from 4300 to 4400. The point 4349 is one left of the dashed middle 4350. It is 49 from 4300 and 51 from 4400. Above the line a dashed path goes from 4349 to 4350 and on to 4400, marked as the wrong way.")
+@figure("s4-rnd4-twice", size=(FULL, 2.2), alt="A number line from 4300 to 4400. The point 4349 is one left of the dashed middle 4350. It is 49 from 4300 and 51 from 4400. Above the line a dashed arrow goes from 4350 to 4400, with the words round twice: wrong.")
 def twice(c):
     kid(c)
     X = round_line(c, N, 100, length=12.5)
