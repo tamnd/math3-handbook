@@ -78,7 +78,7 @@ With the sign $=$ the replacement of terms by variables can fail. For example, l
 ## The search has no computable bound
 
 ::: proposition prop:focl-no-bound (No computable bound on the terms) {lean="none: this undecidability result is not in Mathlib"}
-No program computes, for each sentence $\exists \vec x \, A$ with $A$ free of quantifiers, a number $N$ with this property: if the sentence is valid, then so is a finite set of closed instances of $A$ with terms of depth at most $N$.
+Let $A$ be free of quantifiers. A *depth bound* for the sentence $\exists \vec x \, A$ is a number $N$ with this property: if the sentence is valid, then finitely many closed instances of $A$ with terms of depth at most $N$ are valid together. No program computes a depth bound for each such sentence.
 :::
 
 ::: proof
@@ -87,7 +87,7 @@ Suppose that there is such a program. Let $\varphi$ be a sentence of the finite 
 
 ## Skolem functions
 
-The Herbrand normal form is made for a sentence that we want to prove. For an axiom the same idea has the opposite direction. An axiom $\forall x \, \exists y \, R(x, y)$ promises an object $y$ for each $x$. We may give it a name $f(x)$ and use $\forall x \, R(x, f(x))$ instead. Now @thm:focl-herbrand applies, since the axiom is universal. But the new axiom says more than the old one. Can it prove more about $R$?
+The Herbrand normal form is made for a sentence that we want to prove. For an axiom the same idea has the opposite direction. An axiom $\forall x \, \exists y \, R(x, y)$ promises an object $y$ for each $x$. We may give it a name $f(x)$ and use $\forall x \, R(x, f(x))$ instead. The axiom is universal, so @thm:focl-herbrand applies. But the new axiom says more than the old one. Can it prove more about $R$?
 
 ::: definition def:focl-skolemization (Skolemization)
 Let $\exists y \, \varphi$ be a formula of a language $\mathcal{L}$ whose free variables are $\vec x$. A *Skolem function symbol* for it is a new function symbol $f_\varphi$ with the arguments $\vec x$. Its *Skolem axiom* is the sentence
