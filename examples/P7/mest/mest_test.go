@@ -163,6 +163,13 @@ func TestPoisson(t *testing.T) {
 	half := 1.96 * math.Sqrt(c[1][1])
 	near(t, "interval low", math.Exp(z[1]-half), 0.456, 0.0005)
 	near(t, "interval high", math.Exp(z[1]+half), 0.777, 0.0005)
+	phi := 0.0
+	for _, d := range data {
+		m := math.Exp(z[0] + z[1]*d[0])
+		phi += (d[1] - m) * (d[1] - m) / m / 34
+	}
+	near(t, "phi", phi, 5.33, 0.005)
+	near(t, "with phi", usual*math.Sqrt(phi), 0.148, 0.0005)
 	t.Logf("slope %.4f usual %.4f sandwich %.4f, var %.2f %.2f", z[1], usual, math.Sqrt(c[1][1]), sd(Breaks[0])*sd(Breaks[0]), sd(Breaks[1])*sd(Breaks[1]))
 }
 
