@@ -7,7 +7,7 @@ title: A gap is a lower bound
 An instance of [[max-three-sat|**MAX-3SAT**]] is a list of $m \geq 1$ clauses, which may repeat. Each clause has one, two or three literals on different variables. A solution is an assignment, and its value is the number of satisfied clauses.
 
 ::: theorem thm:inap-max-three-sat (MAX-3SAT has no scheme) {lean="none: rests on the PCP theorem, which is not in Mathlib"}
-Let $\varepsilon_0$ be the constant $\varepsilon$ of @cor:pcpg-max-three-sat. If $\mathrm{P} \neq \mathrm{NP}$, then no approximation algorithm for MAX-3SAT has a constant ratio $\rho > 1 - \varepsilon_0$. This holds also for the instances in which each clause has exactly three literals. So MAX-3SAT has no polynomial-time approximation scheme.
+Let $\varepsilon_0$ be a positive rational number that is at most the constant $\varepsilon$ of @cor:pcpg-max-three-sat. If $\mathrm{P} \neq \mathrm{NP}$, then no approximation algorithm for MAX-3SAT has a constant ratio $\rho > 1 - \varepsilon_0$. This holds also for the instances in which each clause has exactly three literals. So MAX-3SAT has no polynomial-time approximation scheme.
 :::
 
 ::: proof
@@ -30,6 +30,8 @@ Let $P$ be an NP optimization problem, and let $c(x)$ and $s(x)$ be numbers that
 
 A [[gap-preserving-reduction|**gap-preserving reduction**]] from one gap problem to another one is a function $f$, computed in polynomial time, that sends yes instances to yes instances and no instances to no instances.
 :::
+
+A gap problem is a promise problem, and @def:pcpg-csp says what $\mathrm{NP}$-hard means for it. "It is $\mathrm{NP}$-hard to distinguish two groups" says the same. "It is $\mathrm{NP}$-hard to approximate $P$ within the ratio $\rho$" means that some $\mathrm{Gap}_{c, s}(P)$ is $\mathrm{NP}$-hard, with $s \leq \rho c$ for a maximization problem and $s \geq \rho c$ for a minimization problem. For a maximization problem the factor $F$ is the ratio $1/F$.
 
 A gap-preserving reduction promises nothing for the instances between the two groups. It may change the quotient $s/c$, and it may turn a maximization problem into a minimization problem, as in @fig:inap-gap. If the first gap problem is $\mathrm{NP}$-hard, then so is the second one.
 
@@ -68,7 +70,7 @@ Let $y$ be the solution of $f(x)$ that the algorithm finds. Its distance from th
 
 ## Four problems without a scheme
 
-::: theorem thm:inap-apx-hard (Four APX-hard problems) {lean="none: rests on the PCP theorem, which is not in Mathlib"}
+::: theorem thm:inap-apx-hard (Four APX-hard problems) {lean="none: this library has no optimization problems with a time bound"}
 These problems are APX-hard.
 
 1. MAX-3SAT for formulas in which each variable is in at most $193$ clauses.
@@ -78,7 +80,7 @@ These problems are APX-hard.
 :::
 
 ::: proof
-*Plan.* We make four L-reductions. First we replace each variable by many copies and tie the copies together with an expander. Then we use the graph of the literals. A vertex cover is the complement of an independent set. At last we write "$|S|$ minus the number of edges inside $S$" as the size of a cut.
+*Plan.* We make four L-reductions. First we replace each variable by many copies and tie the copies together with an expander. Then we use the graph of the literals. A vertex cover is the complement of an independent set. At last we write "$|S|$ minus the number of edges inside $S$" as the size of a cut. Steps 2 to 4 start from the problem of an earlier step. L-reductions can be composed (@exr:inap-compose), so each of the four problems gets one from MAX-3SAT.
 
 *Step 1, few occurrences.* Let $\varphi$ have $m$ clauses. An assignment and its opposite together satisfy each clause at least once, so $\mathrm{opt}(\varphi) \geq m/2$. Let the variable $x$ be in $k \geq 1$ clauses. Replace it by $k$ copies, one for each of these clauses. Take the $32$-regular expander $H_k$ of @cor:bppr-expander-every-size on the copies. For each edge $x_i x_j$ of $H_k$ that is no loop write three times the two clauses
 $$
@@ -106,7 +108,7 @@ $$
 $$
 so $\beta = 1$ by step 2. We have $|V| \leq 3m \leq 6\, \mathrm{opt}(\varphi)$ and $a = \mathrm{opt}(\varphi)$. So $|V| - a \leq 5\, \mathrm{opt}(\varphi)$, and $\alpha = 5$.
 
-*Step 4, MAX-CUT.* Let $G = (V, E)$ be a graph as in part 2 with $V \neq \emptyset$, let $a$ be the size of a largest independent set, and let $d = 194$. Write $d_u$ for the degree of $u$. Build a graph $H$ from $G$ with two new vertices $s$, $s'$.
+*Step 4, MAX-CUT.* Let $G = (V, E)$ be a graph as in part 2. The graphs of step 2 have $V \neq \emptyset$, since $m \geq 1$. Let $a$ be the size of a largest independent set, and let $d = 194$. Write $d_u$ for the degree of $u$. Build a graph $H$ from $G$ with two new vertices $s$, $s'$.
 
 - If $d_u < 2$, add $2 - d_u$ edges $us$. If $d_u > 2$, add $d_u - 2$ edges $us'$. Let $D$ be the number of all these edges $us'$.
 - Add $D$ edges $ss'$.
@@ -120,12 +122,14 @@ edges. If $s$ and $s'$ are on the same side, move $s'$ to the other side. This l
 The graph $H$ has parallel edges. Replace each edge $uv$ of $H$ by a path $u, p, q, v$ with two new vertices. This gives a graph $H'$ without parallel edges. If $u$ and $v$ are on different sides, then at most $3$ of the three edges are cut, and this is possible. If they are on the same side, then at most $2$ are cut, and this is possible too. So the largest cut of $H'$ is larger by $2|E_H|$ than the one of $H$. A cut of $H'$ that misses the optimum by $r$ gives a cut of $H$ that misses it by at most $r$. Together $\beta = \frac12$.
 
 It remains to compare the optima. There are at most $d|V|/2$ edges of $G$, at most $d|V|$ edges to $s$ or $s'$, and $D \leq d|V|$. So $\mathrm{opt}(H') \leq 3|E_H| \leq \frac{15d}{2} |V|$. Put vertices into a set one after the other, and remove each time the neighbours. This gives an independent set with at least $|V|/(d + 1)$ vertices. So $\mathrm{opt}(H') \leq \frac{15d(d + 1)}{2}\, a$. The constant $\alpha = \frac{15d(d+1)}{2}$ is large, but it is a constant.
+
+*Exact values.* Let $\varphi$ have $m$ clauses, and apply steps 1, 2 and 4 one after the other. Then the largest cut of $H'$ has $2D + 2(\mathrm{opt}(\varphi) + E') + 2|E_H|$ edges. So $\varphi$ is satisfiable if and only if $H'$ has a cut with $2D + 2(m + E') + 2|E_H|$ edges. Hence the decision form of MAX-CUT is $\mathrm{NP}$-complete.
 :::
 
 For @ex:inap-eight-clauses the graph $G_\varphi$ has $24$ vertices, and each of them has $2 + 4 = 6$ neighbours. Its largest independent sets have $7$ vertices, and its smallest vertex covers have $17$.
 
 ::: pitfall pit:inap-complement (The complement needs a large optimum)
-A vertex cover is the complement of an independent set, but this does not carry ratios in general. In the complete graph with $n$ vertices the least vertex cover has $n - 1$ vertices, and all $n$ vertices are a cover that is almost as small. Its complement is the empty independent set, which is a useless one. The L-reduction works because the largest independent set is a fixed part of all vertices. In step 4 the bound on the degree guarantees this.
+A vertex cover is the complement of an independent set, but this does not carry ratios in general. In the complete graph with $n$ vertices the least vertex cover has $n - 1$ vertices, and all $n$ vertices are a cover that is almost as small. Its complement is the empty independent set, which is a useless one. The L-reduction works because the largest independent set is a fixed part of all vertices. In step 3 this follows from $\mathrm{opt}(\varphi) \geq m/2$ and $|V| \leq 3m$: at least one sixth of the vertices is independent.
 :::
 
 ::: check chk:inap-gaps

@@ -12,7 +12,7 @@ $$
 $$ {#eq:inap-vector-program}
 Let $\mathrm{sdp}(G)$ be the largest value. The signs are the case in which all vectors are $v$ or $-v$. So $\mathrm{sdp}(G) \geq \mathrm{maxcut}(G)$. Such a larger problem is called a relaxation.
 
-The matrix $X$ with the entries $X_{ij} = \langle v_i, v_j \rangle$ is [[positive-semidefinite|positive semidefinite]] and has the diagonal entries $1$. Each such matrix comes from $n$ unit vectors. The value is linear in $X$. So @eq:inap-vector-program is a [[semidefinite-program|semidefinite program]] in the sense of @def:ipm-sdp. We state this fact on its solution without proof.
+The matrix $X$ with the entries $X_{ij} = \langle v_i, v_j \rangle$ is [[positive-semidefinite|positive semidefinite]] and has the diagonal entries $1$. Each such matrix comes from $n$ unit vectors. The value is linear in $X$. A semidefinite program maximizes a linear function of a symmetric matrix that is positive semidefinite and satisfies finitely many linear equations. So @eq:inap-vector-program is such a program. We state the next fact on its solution without proof.
 
 *Accuracy.* There is an algorithm with the following property. For a rational number $\eta \in (0, 1)$ it finds a symmetric rational matrix $X'$ with the diagonal entries $1$ for which $X' + \eta I$ is positive semidefinite, and
 $$
@@ -27,7 +27,7 @@ By the fact @eq:inap-accuracy on semidefinite programs the following holds. Let
 $$
 \alpha = \min_{0 < \theta \leq \pi} \frac{2}{\pi} \cdot \frac{\theta}{1 - \cos \theta} = 0.878567\dots
 $$
-For each rational $\varepsilon \in (0, \frac12)$ there is an algorithm with random bits and polynomial time that finds, for each graph $G$ with rational weights $w_{ij} \geq 0$, a cut with the mean weight at least $(\alpha - \varepsilon)\, \mathrm{maxcut}(G)$.
+For each rational $\varepsilon \in (0, \frac12)$ there is an algorithm with random bits and polynomial time that finds, for each graph $G$ with rational weights $w_{ij} \geq 0$, a cut with the mean weight at least $(\alpha - \varepsilon)\, \mathrm{maxcut}(G)$. Moreover $\mathrm{maxcut}(G) \geq \alpha\, \mathrm{sdp}(G)$.
 :::
 
 This is the [[goemans-williamson-algorithm|**Goemans-Williamson algorithm**]]. The idea of the proof: a random plane through the origin separates two vectors with a probability that is their angle divided by $\pi$ (@fig:inap-plane). Compare this with the contribution of the edge to the program, for each angle.
@@ -37,11 +37,11 @@ Two unit vectors with the angle $\theta$, seen in their own plane. The random pl
 :::
 
 ::: proof
-*The vectors.* Let $w(E) > 0$, since otherwise each cut is best. Take $X'$ from @eq:inap-accuracy for $\eta = \varepsilon/3$, and put $X = (X' + \eta I)/(1 + \eta)$. This matrix is positive semidefinite with diagonal entries $1$. Its value is
+*The vectors.* Let $w(E) > 0$, since otherwise each cut is best. Take $X'$ from @eq:inap-accuracy for $\eta = \varepsilon/4$, and put $X = (X' + 2\eta I)/(1 + 2\eta)$. The matrix $X' + \eta I$ is positive semidefinite, so $X$ is positive definite. Its diagonal entries are $1$. Its value is
 $$
-\sum_{ij \in E} \frac{w_{ij}}{2} \Bigl( 1 - \frac{X'_{ij}}{1 + \eta} \Bigr) \geq \frac{1}{1 + \eta} \sum_{ij \in E} w_{ij} \frac{1 - X'_{ij}}{2} \geq (1 - \eta) \bigl( \mathrm{sdp}(G) - \eta\, w(E) \bigr) .
+\sum_{ij \in E} \frac{w_{ij}}{2} \Bigl( 1 - \frac{X'_{ij}}{1 + 2\eta} \Bigr) \geq \frac{1}{1 + 2\eta} \sum_{ij \in E} w_{ij} \frac{1 - X'_{ij}}{2} \geq (1 - 2\eta) \bigl( \mathrm{sdp}(G) - \eta\, w(E) \bigr) .
 $$
-A random cut has half of the weight on average, as in @thm:drnd-max-cut, so $w(E) \leq 2\, \mathrm{maxcut}(G) \leq 2\, \mathrm{sdp}(G)$. Hence the value is at least $(1 - \eta)(1 - 2\eta)\, \mathrm{sdp}(G) \geq (1 - \varepsilon)\, \mathrm{sdp}(G)$. Write $X = V^{\mathsf{T}} V$ with the algorithm of Cholesky. The columns of $V$ are unit vectors $v_1, \dots, v_n$ with $\langle v_i, v_j \rangle = X_{ij}$.
+A random cut has half of the weight on average, as in @thm:drnd-max-cut, so $w(E) \leq 2\, \mathrm{maxcut}(G) \leq 2\, \mathrm{sdp}(G)$. Hence the value is at least $(1 - 2\eta)^2\, \mathrm{sdp}(G) \geq (1 - 4\eta)\, \mathrm{sdp}(G) = (1 - \varepsilon)\, \mathrm{sdp}(G)$. Write $X = V^{\mathsf{T}} V$ with the algorithm of Cholesky (@alg:cholesky). The columns of $V$ are unit vectors $v_1, \dots, v_n$ with $\langle v_i, v_j \rangle = X_{ij}$.
 
 *The plane.* Choose a vector $r \in \mathbb{R}^n$ with independent standard normal entries. The vertex $i$ goes to the first side if $\langle v_i, r \rangle \geq 0$, and to the second side if not. The density of $r$ is $(2\pi)^{-n/2} e^{-\|r\|^2/2}$. It depends only on the length of $r$, so it is the same in each orthonormal basis.
 
@@ -54,6 +54,7 @@ $$
 $$
 \alpha \sum_{ij \in E} w_{ij} \frac{1 - \langle v_i, v_j \rangle}{2} \geq \alpha (1 - \varepsilon)\, \mathrm{sdp}(G) \geq (\alpha - \varepsilon)\, \mathrm{maxcut}(G) .
 $$
+The largest cut is at least the mean, so $\mathrm{maxcut}(G) \geq \alpha(1 - \varepsilon)\, \mathrm{sdp}(G)$ for each $\varepsilon$, and hence $\mathrm{maxcut}(G) \geq \alpha\, \mathrm{sdp}(G)$.
 
 *The constant.* The quotient $q(\theta) = \frac{2}{\pi} \frac{\theta}{1 - \cos\theta}$ tends to $\infty$ for $\theta \to 0$, and $q(\pi) = 1$. Its derivative is $0$ if $1 - \cos\theta = \theta \sin\theta$, and for $0 < \theta < \pi$ this means $\tan\frac{\theta}{2} = \theta$. The function $\tan\frac\theta2 - \theta$ is strictly convex on $[0, \pi)$. It is $0$ at $\theta = 0$, where its slope is $-\frac12$, and it tends to $\infty$. So it has exactly one zero $\theta_0 > 0$. This is $\theta_0 = 2.33112\dots$, or $133.56$ degrees. There $q(\theta_0) = \frac{2}{\pi \sin\theta_0} = 0.878567\dots < 1$, and this is the minimum (@fig:inap-constant).
 
@@ -66,7 +67,7 @@ The chance that an edge is cut, divided by its contribution to the program, as a
 
 The digits $0.878567$ are cut, not rounded: $\alpha = 0.8785672\dots$
 
-*From the mean to one run.* Let $Z$ be the weight of the cut divided by $\mathrm{maxcut}(G)$. Then $Z \leq 1$ and $\mathbb{E}[Z] \geq \alpha - \varepsilon$. Let $p$ be the probability of $Z \geq \alpha - 2\varepsilon$. We get $\alpha - \varepsilon \leq p + \alpha - 2\varepsilon$, so $p \geq \varepsilon$. Take the best cut of $\lceil s/\varepsilon \rceil$ independent runs. It has at least the part $\alpha - 2\varepsilon$ of the largest weight with a probability of at least $1 - (1 - \varepsilon)^{s/\varepsilon} \geq 1 - e^{-s}$.
+*From the mean to one run.* Let $Z$ be the weight of the cut divided by $\mathrm{maxcut}(G)$. Then $Z \leq 1$ and $\mathbb{E}[Z] \geq \alpha - \varepsilon$. Let $p$ be the probability of $Z \geq \alpha - 2\varepsilon$. If $\alpha \leq 2\varepsilon$, then $p = 1$. Otherwise we get $\alpha - \varepsilon \leq p + \alpha - 2\varepsilon$, so $p \geq \varepsilon$. Let $s \geq 1$. Take the best cut of $\lceil s/\varepsilon \rceil$ independent runs. It has at least the part $\alpha - 2\varepsilon$ of the largest weight with a probability of at least $1 - (1 - \varepsilon)^{s/\varepsilon} \geq 1 - e^{-s}$.
 
 ## Five vertices
 
@@ -77,12 +78,12 @@ No choice is better. Let $L$ be the matrix with the quadratic form $\sum_{ij \in
 $$
 \sum_{ij \in E} \frac{1 - \langle v_i, v_j \rangle}{2} = \frac14 \sum_{ij \in E} \|v_i - v_j\|^2 \leq \frac{3.6180\dots}{4} \sum_{i=1}^{5} \|v_i\|^2 = 4.5225\dots
 $$
-So $\mathrm{maxcut}/\mathrm{sdp} = 4/4.5225 = 0.88446$, near to $\alpha$. Each edge is cut with the probability $\frac45$. The mean is $4$, and no cut has more edges, so the algorithm finds a best cut with probability one.
+So $\mathrm{maxcut}/\mathrm{sdp} = 4/4.5225 = 0.88446$, near to $\alpha$. Each edge is cut with the probability $\frac45$. The mean is $4$, and no cut has more edges, so with these exact vectors each random plane gives a best cut, with probability one.
 :::
 
 For a maximization problem the [[integrality-gap|**integrality gap**]] of a relaxation is the greatest lower bound, over all instances with a positive optimum, of the optimum divided by the optimum of the relaxation. For a minimization problem it is the least upper bound of this quotient. For @eq:inap-vector-program the theorem shows that the integrality gap is at least $\alpha$. The cycle shows that it is at most $0.88446$. An algorithm that compares its cut only with $\mathrm{sdp}(G)$ cannot prove a ratio above this number.
 
-If the weights can have both signs, the comparison for each edge fails. For sums $\sum_{i,j} a_{ij} \langle u_i, v_j \rangle$ with arbitrary real numbers $a_{ij}$, the inequality of Grothendieck compares the best value for unit vectors with the best value for signs, up to a constant.
+If the weights can have both signs, the comparison for each edge fails. For sums $\sum_{i,j} a_{ij} \langle u_i, v_j \rangle$ with arbitrary real numbers $a_{ij}$, the inequality of Grothendieck compares the best value for unit vectors with the best value for signs, up to a constant. P8 proves this inequality.
 
 A small program does not need the ellipsoid method. The function `Vectors` starts with random unit vectors. If all other vectors are fixed, then the best $v_i$ is the opposite direction of $\sum_j w_{ij} v_j$. The function takes the vertices in turn, `rounds` times. The value never falls, but this descent has no guarantee in this book. The type `Graph` has the number `N` of vertices and the list `Edges` of edges with the ends `U` and `V` and the weight `W`. The helper `Direction` returns a random unit vector, and `dot` is the inner product. `Round` cuts with the plane whose normal vector is `normal`.
 

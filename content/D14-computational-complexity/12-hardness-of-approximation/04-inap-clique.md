@@ -80,9 +80,9 @@ The number $448^t$ is at most $448\, m^{8.81}$, so the graph is computed in poly
 $$
 \mu + \frac{\lambda}{d}(1 - \mu) = 1 - \frac{8 - 5\sqrt2}{32}(1 - \mu) \leq 1 - \frac{8 - 5\sqrt2}{32}\, \varepsilon_0 = \beta < 1 .
 $$
-Also $\mu \leq 1 - \varepsilon_0 < \beta$. So fewer than $a \beta^{t+1}$ walks stay in $S_y$. Put $\delta = \ln(1/\beta)/\ln 448$. Then $\beta^{t+1} = (448^{t+1})^{-\delta} \leq N^{-\delta}$.
+Also $\mu \leq 1 - \varepsilon_0 < \beta$. So fewer than $a \beta^{t+1}$ walks stay in $S_y$. Let $\delta > 0$ be a rational number with $\delta \leq \ln(1/\beta)/\ln 448$. Then $\beta^{t+1} \leq (448^{t+1})^{-\delta} \leq N^{-\delta}$.
 
-The last sentence of the theorem is @lem:inap-gap with $c = a$, $s = a/N^\delta$ and $\rho = N^{-\delta}$.
+The last sentence of the theorem is @lem:inap-gap with $c = a$, $s = a/N^\delta$ and $\rho = N^{-\delta}$. For $\delta = p/q$ the comparison $K < a/N^\delta$ is the comparison $K^q N^p < a^q$ of integers.
 :::
 
 The number of steps is the point where both demands meet. With a constant number of steps the gap stays constant. With more than about $\log m$ steps the graph gets too large. With independent clauses instead of a walk, $\log_2 m$ clauses would give $m^{\log_2 m}$ choices, which is no polynomial.

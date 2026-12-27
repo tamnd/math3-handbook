@@ -361,9 +361,22 @@ func TestCutReduction(t *testing.T) {
 					excess += d - 2
 				}
 			}
-			h.Edges = append(h.Edges, Edge{n, n + 1, float64(excess + 1)})
-			if got := h.MaxCut(); got != float64(2*excess+1+2*independent) {
+			h.Edges = append(h.Edges, Edge{n, n + 1, float64(excess)})
+			if got := h.MaxCut(); got != float64(2*excess+2*independent) {
 				t.Fatalf("n = %d, code %d: cut %v, independent set %d", n, code, got, independent)
+			}
+			// Each edge becomes a path with two new vertices. The number of sides limits the size.
+			paths, edges := Graph{N: h.N}, 0
+			for _, e := range h.Edges {
+				for range int(e.W) {
+					p, q := paths.N, paths.N+1
+					paths.Edges = append(paths.Edges, Edge{e.U, p, 1}, Edge{p, q, 1}, Edge{q, e.V, 1})
+					paths.N += 2
+					edges++
+				}
+			}
+			if paths.N <= 20 && paths.MaxCut() != h.MaxCut()+float64(2*edges) {
+				t.Fatalf("n = %d, code %d: the paths change the cut", n, code)
 			}
 		}
 	}

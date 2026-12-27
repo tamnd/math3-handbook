@@ -15,7 +15,7 @@ Let $0 < \varepsilon < \frac14$. For lists of $m \geq 1$ equations $x + y + z = 
 2. each assignment satisfies at most $(\frac12 + \varepsilon) m$ equations.
 :::
 
-This is [[hastad-three-bit-theorem|**Håstad's three-bit theorem**]] [@hastad2001]. As a statement on verifiers: each language in $\mathrm{NP}$ has a verifier with $O(\log n)$ random bits that reads *three* bits of the proof and compares their sum with a bit $b$. It accepts correct proofs with the probability $1 - \varepsilon$, and it accepts all proofs of wrong statements with a probability of at most $\frac12 + \varepsilon$.
+This is [[hastad-three-bit-theorem|**Håstad's three-bit theorem**]] [@hastad2001]. As a statement on verifiers: each language in $\mathrm{NP}$ has a verifier with $O(\log n)$ random bits that reads *three* bits of the proof and compares their sum with a bit $b$. It accepts correct proofs with a probability of at least $1 - \varepsilon$, and it accepts all proofs of wrong statements with a probability of at most $\frac12 + \varepsilon$.
 
 ::: remark rem:inap-gauss (Why not probability one)
 In case 1 the number $1 - \varepsilon$ cannot be replaced by $1$, if $\mathrm{P} \neq \mathrm{NP}$. If all equations can be satisfied at once, then Gauss elimination modulo $2$ finds this out in polynomial time. This is the price of a test that is linear.
@@ -32,7 +32,7 @@ By Håstad's theorem (@thm:inap-hastad) the following holds, if $\mathrm{P} \neq
 :::
 
 ::: proof
-Let a list of $m$ equations be given, and let $k$ be the largest number of equations that one assignment satisfies. In each part we build an instance from the list and compute its optimum for $k \geq (1 - \varepsilon) m$ and for $k \leq (\frac12 + \varepsilon) m$. The quotient of the two bounds tends to the ratio of the corollary for $\varepsilon \to 0$. So for a given error we take Håstad's $\varepsilon$ small enough and use @lem:inap-gap.
+Let a list of $m$ equations be given, and let $k$ be the largest number of equations that one assignment satisfies. In each part we build an instance from the list and compute its optimum for $k \geq (1 - \varepsilon) m$ and for $k \leq (\frac12 + \varepsilon) m$. The quotient of the two bounds tends to the ratio of the corollary for $\varepsilon \to 0$. For a given ratio $\rho$ of the corollary use @lem:inap-gap with $s = \rho c$. For small $\varepsilon$ the no instances are strictly on the other side of $s$.
 
 *Part 1.* Of the eight assignments of $x, y, z$ four violate the equation. For each of these four write the clause that is false only for it. If an assignment satisfies the equation, then it satisfies all four clauses, and otherwise exactly three. So the largest number of satisfied clauses is $3m + k$. This is at least $(4 - \varepsilon) m$ or at most $(\frac72 + \varepsilon) m$, and $\frac72 : 4 = \frac78$.
 
@@ -47,7 +47,7 @@ If $b = 0$, take two new vertices $p_T$, $q_T$ for each end $T$, with the edges 
 
 If $b = 1$, take one new vertex $q$ with four parallel edges to each end, and two parallel edges between each pair of ends. The pairs contribute $2 j (4 - j)$, and the best side of $q$ gives $4 \max(j, 4 - j)$. The sum is $16$ for $j = 0$ and $j = 2$, and it is $18$ for $j = 1$ and $j = 3$.
 
-So for $b = 0$ a satisfied equation contributes $16$ and a violated one $14$. For $b = 1$ the numbers are $18$ and $16$. Let $M$ be the sum of the numbers for satisfied equations. Then the largest cut has $M - 2(m - k)$ edges. This is at least $M - 2\varepsilon m$ or at most $M - (1 - 2\varepsilon) m$. At least half of the equations have $b = 0$, so $M \leq 17m$, and
+So for $b = 0$ a satisfied equation contributes $16$ and a violated one $14$. For $b = 1$ the numbers are $18$ and $16$. Let $M$ be $16$ times the number of equations with $b = 0$ plus $18$ times the number with $b = 1$. Then the largest cut has $M - 2(m - k)$ edges. This is at least $M - 2\varepsilon m$ or at most $M - (1 - 2\varepsilon) m$. At least half of the equations have $b = 0$, so $M \leq 17m$, and
 $$
 \frac{M - (1 - 2\varepsilon) m}{M - 2\varepsilon m} \leq \frac{17 - 1 + 2\varepsilon}{17 - 2\varepsilon} \to \frac{16}{17} .
 $$
@@ -62,9 +62,9 @@ The table compares the results. The second column is what an algorithm reaches, 
 | linear equations, three variables | $\frac12$, random assignment | $\frac12 + \varepsilon$ |
 | MAX-3SAT, exactly three literals | $\frac78$, @exr:inap-random-assignment | $\frac78 + \varepsilon$ |
 | vertex cover | $2$, @exr:inap-vertex-cover-two | $\frac76 - \varepsilon$ |
-| MAX-CUT | $0.878$, Section 12.8 | $\frac{16}{17} + \varepsilon = 0.941\dots$ |
+| MAX-CUT | $0.878$ on average, with random bits, Section 12.8 | $\frac{16}{17} + \varepsilon$, with $\frac{16}{17} = 0.941\dots$ |
 
-For the first two problems the numbers meet: with the method of conditional probabilities (@def:drnd-conditional-method) the random assignment becomes an algorithm without random bits. For the last two this book leaves a space between them. It is the subject of the last two sections.
+For the first two problems the numbers meet: with the method of conditional probabilities (@def:drnd-conditional-method) the random assignment becomes an algorithm without random bits. For the last two this book leaves a space between them. Sections 12.8 and 12.9 are about the space for MAX-CUT.
 
 ::: check chk:inap-hastad
 1. Write the four clauses of part 1 for the equation $x + y + z = 1$.

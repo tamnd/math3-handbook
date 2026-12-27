@@ -8,7 +8,7 @@ Three people each have a problem that is too hard for them.
 - The second one divides the vertices of a graph into two sides. Many edges shall run between the sides. This is [[max-cut|MAX-CUT]].
 - The third one plans a tour through $n$ cities with given distances. This is the [[travelling-salesman-problem|travelling salesman problem]].
 
-Each problem has the same decision form: is there a solution of value at least $k$, or a tour of length at most $k$? All three questions are $\mathrm{NP}$-complete (@cor:ckl-knapsack-partition and @cor:ckl-tsp for the bag and the tour, @thm:inap-apx-hard for the cut). So if $\mathrm{P} \neq \mathrm{NP}$, none of the three people finds the best solution with a fast method for all inputs. As decision problems they look the same.
+Each problem has the same decision form: is there a solution of value at least $k$, or a tour of length at most $k$? All three questions are $\mathrm{NP}$-complete (@cor:ckl-knapsack-partition and @cor:ckl-tsp for the bag and the tour, the proof of @thm:inap-apx-hard for the cut). So if $\mathrm{P} \neq \mathrm{NP}$, none of the three people finds the best solution with a fast method for all inputs. As decision problems they look the same.
 
 Now the three ask for less. The solution need not be the best one, but it must come with a promise about its value.
 

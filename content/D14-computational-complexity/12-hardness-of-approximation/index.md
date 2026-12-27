@@ -5,7 +5,7 @@ title: Hardness of approximation
 A company has to choose $30$ of $1000$ places for its shops. The best choice is $\mathrm{NP}$-hard to find. The company does not need the best one: a choice with $99$ percent of the best value is good enough, if somebody can promise it. For some $\mathrm{NP}$-hard problems a fast algorithm can give each such promise. For others it can give a promise only up to a certain number, and for some it can promise nothing, if $\mathrm{P} \neq \mathrm{NP}$. @fig:inap-scale shows examples of all three kinds.
 
 ::: figure fig:inap-scale {fig=d14-inap-scale width=1}
-Eight problems and the part of the optimum. The dark bars show what an algorithm of this chapter or of an earlier book reaches. The hatched bars show what the results of this chapter exclude, if $\mathrm{P} \neq \mathrm{NP}$. For the last three problems each fixed part is excluded.
+Eight problems and the part of the optimum. The dark bars show what an algorithm of this chapter or of an earlier book reaches. The hatched bars show what the results of this chapter exclude, if $\mathrm{P} \neq \mathrm{NP}$. For the last three problems each fixed part is excluded. MAX-3SAT stands for formulas with exactly three literals in each clause, and the limit for MAX-CUT is for graphs with parallel edges. An empty space means that this chapter excludes nothing there.
 :::
 
 In Chapter 11 the PCP theorem gave a gap for $3$-CNF formulas: all clauses can be satisfied, or a fixed part is always violated. This chapter turns the gap into limits for approximation algorithms, and it carries the gap to graphs, games, set systems and cuts. For each limit we also look for an algorithm from the other side.

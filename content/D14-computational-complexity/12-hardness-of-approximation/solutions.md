@@ -114,7 +114,7 @@ Let $y$ be a feasible solution of $f(x)$ with the distance $r$ from the optimum.
 ::: solution exr:inap-clique-product
 (a) If $C$ is a clique of $G$, then all lists with entries in $C$ are a clique. So $\omega(G^{(k)}) \geq \omega(G)^k$. Conversely, let $K$ be a clique of $G^{(k)}$, and let $K_i$ be the set of the entries in place $i$. Two different elements of $K_i$ come from two lists that are joined, so they are joined in $G$. Hence $K_i$ is a clique, and $|K| \leq |K_1| \cdots |K_k| \leq \omega(G)^k$.
 
-(b) Let $\varepsilon \in (0, 1)$ be given, and choose $k$ with $\rho^{1/k} \geq 1 - \varepsilon$. This is a constant for fixed $\varepsilon$. The graph $G^{(k)}$ has $n^k$ vertices and is computed in polynomial time. The algorithm finds a clique $K$ in it with $|K| \geq \rho\, \omega(G)^k$. One of the $k$ cliques $K_i$ has at least $|K|^{1/k} \geq \rho^{1/k} \omega(G) \geq (1 - \varepsilon) \omega(G)$ vertices. Output it. So a constant ratio would give a scheme, and @thm:inap-apx-hard excludes a scheme.
+(b) Let $\varepsilon \in (0, 1)$ be given, and choose $k$ with $\rho^{1/k} \geq 1 - \varepsilon$. This is a constant for fixed $\varepsilon$. The graph $G^{(k)}$ has $n^k$ vertices and is computed in polynomial time. The algorithm finds a clique $K$ in it with $|K| \geq \rho\, \omega(G)^k$. One of the $k$ cliques $K_i$ has at least $|K|^{1/k} \geq \rho^{1/k} \omega(G) \geq (1 - \varepsilon) \omega(G)$ vertices. Output it. An independent set of a graph is a clique of its complement, so a constant ratio would give a scheme for independent sets. If $\mathrm{P} \neq \mathrm{NP}$, @thm:inap-apx-hard and @lem:inap-l-reduction exclude it.
 :::
 
 ::: solution exr:inap-sqrt-colours
@@ -182,7 +182,7 @@ $$
 $$
 because $x_0^2 = 1$. All factors are positive. Replace the signs by unit vectors $v_0, \dots, v_n$, with $v_a = \pm v_i$. The largest value $\mathrm{sdp}$ of the sum over all clauses is at least $\mathrm{opt}$. It is linear in the inner products, so this is a semidefinite program.
 
-*Accuracy.* As in the proof of @thm:inap-goemans-williamson, we find a matrix $X'$ with an error of at most $\eta m$, and we use $X = (X' + \eta I)/(1 + \eta)$. A term $\frac{1 \pm X'_{ij}}{2}$ becomes at least $\frac{1}{1 + \eta}$ times its old value. An assignment or its opposite satisfies half of the clauses, so $m \leq 2\, \mathrm{opt} \leq 2\, \mathrm{sdp}$. With $\eta = \varepsilon/3$ the vectors have a value of at least $(1 - \varepsilon)\, \mathrm{sdp}$.
+*Accuracy.* As in the proof of @thm:inap-goemans-williamson, we find a matrix $X'$ with an error of at most $\eta m$, and we use $X = (X' + 2\eta I)/(1 + 2\eta)$. A term $\frac{1 \pm X'_{ij}}{2}$ becomes at least $\frac{1}{1 + 2\eta}$ times its old value. An assignment or its opposite satisfies half of the clauses, so $m \leq 2\, \mathrm{opt} \leq 2\, \mathrm{sdp}$. With $\eta = \varepsilon/4$ the vectors have a value of at least $(1 - \varepsilon)\, \mathrm{sdp}$.
 
 *Rounding.* Take a random plane through the origin. The variable $i$ is true if $v_i$ and $v_0$ are on the same side. Let $\theta$ be the angle between two of the vectors $v_0, v_a, v_b$. They are separated with the probability $\frac\theta\pi \geq \alpha \frac{1 - \cos\theta}{2}$. They are on the same side with the probability $1 - \frac\theta\pi$. Use the inequality for the angle $\pi - \theta$:
 $$

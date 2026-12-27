@@ -40,13 +40,13 @@ The points with the same $(e, i, j)$ are a *block*. There are two kinds of sets:
 $$
 S_{u, i, a} = \{(e, i, j, x) : e \text{ starts at } u,\ x_{\pi_e(a)} = 0\}, \qquad T_{v, j, b} = \{(e, i, j, x) : e \text{ ends at } v,\ x_b = 1\}
 $$
-for $a \in \Sigma_U$ and $b \in \Sigma_V$. There are at most $|E|^3 \cdot 2^{|\Sigma_V|}$ points.
+for $a \in \Sigma_U$ and $b \in \Sigma_V$. The family is indexed by these names: two sets with different names are two members, also if they have the same points. This changes no least cover. There are at most $|E|^3 \cdot 2^{|\Sigma_V|}$ points.
 
 In the block $(e, i, j)$ with $e = (u, v)$ the set $S_{u, i, a}$ is the complement of the set $C_{\pi_e(a)}$ of @lem:inap-set-system, and $T_{v, j, b}$ is the set $C_b$. Other sets do not meet this block or belong to other copies. So a subfamily covers the block if and only if it contains some $S_{u, i, a}$ and $T_{v, j, b}$ with $\pi_e(a) = b$. All sets together cover all points.
 
 *Part 1.* Let $\ell$ be a labelling that satisfies all edges. Take $S_{u, i, \ell(u)}$ for all copies of all $u$, and $T_{v, j, \ell(v)}$ for all copies of all $v$. Each block is covered. The number of sets is $\sum_u d_u + \sum_v d_v = 2|E|$.
 
-*Part 2.* Let $\mathcal{C}$ be a cover with at most $\frac r2 |E|$ sets. We show $\mathrm{val}(\Gamma) \geq 2/r^2$. Let $A_{u, i}$ be the set of the labels $a$ with $S_{u, i, a} \in \mathcal{C}$, and let $B_{v, j}$ be the set of the labels $b$ with $T_{v, j, b} \in \mathcal{C}$. Choose for each $u$ a random copy $i(u)$ and for each $v$ a random copy $j(v)$, independent and uniform. Then choose random labels
+*Part 2.* Let $\mathcal{C}$ be a cover with at most $\frac r2 |E|$ sets. We show $\mathrm{val}(\Gamma) \geq 2/r^2$. Let $A_{u, i}$ be the set of the labels $a$ with $S_{u, i, a} \in \mathcal{C}$, and let $B_{v, j}$ be the set of the labels $b$ with $T_{v, j, b} \in \mathcal{C}$. Choose for each $u$ a random copy $i(u)$ and for each $v$ a random copy $j(v)$, independent and uniform. Then choose labels, uniformly and independently
 $$
 \ell(u) \in A_{u, i(u)}, \qquad \ell(v) \in B_{v, j(v)} .
 $$
@@ -73,7 +73,7 @@ Let $r = 4\rho$ and $\eta = 1/r^2$. By @cor:inap-label-cover there are alphabets
 
 ## The factor of the greedy rule
 
-The set system needs $2^{|\Sigma_V|}$ points. So the proof works only for alphabets of constant size, and this is why it gives constant factors. With smaller set systems and a better label cover problem the factor grows with $n$. For each $\varepsilon > 0$ it is $\mathrm{NP}$-hard to approximate set cover on $n$ points within the factor $(1 - \varepsilon) \ln n$. Feige proved this under a stronger assumption than $\mathrm{P} \neq \mathrm{NP}$ [@feige1998], and Dinur and Steurer proved it in this form [@dinursteurer2014]. We state it without proof.
+The set system has $2^{|\Sigma_V|}$ points, so the reduction is polynomial only if $|\Sigma_V|$ is at most a constant times $\log |\Gamma|$. In the corollary the alphabets have a constant size, and this gives all constant factors. With smaller set systems and a better label cover problem the factor grows with $n$. For each $\varepsilon > 0$ it is $\mathrm{NP}$-hard to approximate set cover on $n$ points within the factor $(1 - \varepsilon) \ln n$. Feige proved this under a stronger assumption than $\mathrm{P} \neq \mathrm{NP}$ [@feige1998], and Dinur and Steurer proved it in this form [@dinursteurer2014]. We state it without proof.
 
 The greedy rule has the ratio $H_n \leq 1 + \ln n$, and $(1 + \ln n)/\ln n \to 1$. So the upper and the lower bound have the same leading term. If $\mathrm{P} \neq \mathrm{NP}$, then no approximation algorithm has a ratio of $(1 - \varepsilon) \ln n$ for a constant $\varepsilon > 0$. The greedy rule itself needs about $0.72 \ln n$ times the optimum on some inputs (@exr:inap-greedy-cover).
 

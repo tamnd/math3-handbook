@@ -86,7 +86,7 @@ To make the gap larger, ask $k$ questions at once. The game $\Gamma^k$ has the l
 If $\mathrm{val}(\Gamma) = 1$, then $\mathrm{val}(\Gamma^k) = 1$. A player can use the best labelling in each place, so $\mathrm{val}(\Gamma^k) \geq \mathrm{val}(\Gamma)^k$. But the value can be larger.
 
 ::: pitfall pit:inap-repetition (The value is not multiplied)
-A player sees all $k$ questions before the first answer. So the answer to one question may depend on the others. For the game with four edges in @ex:inap-label-cover, the program `Best` finds $\mathrm{val}(\Gamma^2) = \frac{10}{16}$, while $\mathrm{val}(\Gamma)^2 = \frac{9}{16}$.
+A player sees all $k$ questions before the first answer. So the answer to one question may depend on the others. For the game with four edges in @ex:inap-label-cover, the method `Best` of `Game` finds $\mathrm{val}(\Gamma^2) = \frac{10}{16}$, while $\mathrm{val}(\Gamma)^2 = \frac{9}{16}$.
 :::
 
 ::: theorem thm:inap-raz (Raz, parallel repetition) {lean="none: a theorem of Raz that is stated without proof"}
@@ -96,7 +96,7 @@ For all $\varepsilon > 0$ and all sizes $p$ and $q$ of alphabets there is a cons
 This is the [[parallel-repetition-theorem|**parallel repetition theorem**]] [@raz1998]. The original theorem is for all games of two players with one round. We state it without proof. The constant $c$ depends only on $\varepsilon$, $p$ and $q$, not on the size of the graph.
 
 ::: corollary cor:inap-label-cover (Label cover with an arbitrary gap) {lean="none: rests on a theorem of Raz that is stated without proof"}
-By Raz's theorem the following holds for each $\eta > 0$. There are finite alphabets $\Sigma_U$, $\Sigma_V$ for which it is $\mathrm{NP}$-hard to distinguish label cover instances with $\mathrm{val}(\Gamma) = 1$ from instances with $\mathrm{val}(\Gamma) \leq \eta$.
+By Raz's theorem the following holds for each $\eta$ with $0 < \eta < 1$. There are finite alphabets $\Sigma_U$, $\Sigma_V$ for which it is $\mathrm{NP}$-hard to distinguish label cover instances with $\mathrm{val}(\Gamma) = 1$ from instances with $\mathrm{val}(\Gamma) \leq \eta$.
 :::
 
 ::: proof

@@ -22,7 +22,7 @@ $$
 $$ {#eq:inap-eigenvalue-bound}
 For the cycle with five vertices this bound is reached. For other graphs the entries of the best $y$ can be different.
 
-For the goal of this chapter the dual has a second use. An algorithm that outputs a cut together with a feasible $y$ gives a *proof* that its answer is good. Nobody has to trust the random bits: compute the weight of the cut, check that $\operatorname{diag}(y) - \frac14 L$ is positive semidefinite, and divide. By @thm:inap-goemans-williamson and strong duality there are always a cut and a $y$ with a quotient of at least $0.878$.
+For the goal of this chapter the dual has a second use. An algorithm that outputs a cut together with a feasible $y$ gives a *proof* that its answer is good. Nobody has to trust the random bits: compute the weight of the cut, check that $\operatorname{diag}(y) - \frac14 L$ is positive semidefinite, and divide. If $w(E) > 0$, then by @thm:inap-goemans-williamson and strong duality there are a cut and a $y$ with a quotient of at least $0.878$.
 
 C4 solves such programs with interior point methods, and its Section 9.7 has the barrier $-\log \det X$ for the cone of positive semidefinite matrices. The ellipsoid method behind @eq:inap-accuracy is the older way to a time bound in the length of the input.
 

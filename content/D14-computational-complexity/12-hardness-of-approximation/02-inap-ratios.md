@@ -28,7 +28,7 @@ The polynomial of a scheme may change with $\varepsilon$. A time of $n^{1/\varep
 By @thm:dyp-knapsack a table finds the best packing in time $O(nW)$ for the capacity $W$. This is not polynomial, since $W$ has only about $\log_2 W$ digits. We use a table over the *values* and make the values small first. A small change of all values changes the best value only a little.
 
 ::: proposition prop:inap-knapsack (A scheme for the knapsack problem) {lean="none: this library has no optimization problems with a time bound"}
-The knapsack problem has a scheme that needs at most $n(n^2/\varepsilon + 1)$ table entries. Its running time is at most a polynomial in the length of the input and in $1/\varepsilon$.
+The knapsack problem has a scheme that needs at most $(n+1)(n^2/\varepsilon + 1)$ table entries. Its running time is at most a polynomial in the length of the input and in $1/\varepsilon$.
 :::
 
 ::: proof
@@ -50,7 +50,7 @@ $$
 $$
 The second step holds because $S$ is best for the values $v_i'$. The last one holds because the item with the value $v_{\max}$ fits by itself, so $\mathrm{opt} \geq v_{\max}$.
 
-*The time.* Each $v_i'$ is at most $n/\varepsilon$, so the sum of the $v_i'$ is at most $n^2/\varepsilon$. The table has at most $n(n^2/\varepsilon + 1)$ entries besides the row for $i = 0$. Each entry is a number with at most the length of $\sum_i w_i$.
+*The time.* Each $v_i'$ is at most $n/\varepsilon$, so the sum of the $v_i'$ is at most $n^2/\varepsilon$. The table has at most $(n+1)(n^2/\varepsilon + 1)$ entries. Each entry is a number with at most the length of $\sum_i w_i$.
 :::
 
 ::: example ex:inap-knapsack (Four items)
