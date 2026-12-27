@@ -28,7 +28,7 @@ We first divide by the Weierstrass polynomial $W$ of $f$. By @thm:wprp-preparati
 
 *Existence.* Let $z' \in U'$ and $|z_n| < \rho$. Choose $\sigma$ with $\rho_1 < \sigma < \rho$ and $|z_n| < \sigma$, and put
 $$ q(z) = \frac{1}{2\pi i} \oint_{|\zeta| = \sigma} \frac{g(z', \zeta)}{W(z', \zeta)} \, \frac{d\zeta}{\zeta - z_n} . $$ {#eq:wprp-quotient}
-The integral does not depend on $\sigma$, because the integrand is holomorphic between two such circles. As in the last proof, $q$ is holomorphic on $U' \times D$. Cauchy's formula for $g(z', \cdot)$ gives
+The integral does not depend on $\sigma$, because the integrand is holomorphic between two such circles. As in the last proof, $q$ is holomorphic on $U' \times D$. By @thm:cif-integral-formula for $g(z', \cdot)$
 $$ g(z) - q(z) W(z) = \frac{1}{2\pi i} \oint_{|\zeta| = \sigma} \frac{g(z', \zeta)}{W(z', \zeta)} \, \frac{W(z', \zeta) - W(z', z_n)}{\zeta - z_n} \, d\zeta . $$ {#eq:wprp-remainder}
 The last fraction is a polynomial in $z_n$ of degree less than $k$. With $a_0 = 1$ it is $\sum_{j < k} b_j(z', \zeta) \, z_n^j$, where
 $$ b_j(z', \zeta) = \sum_{i = j + 1}^{k} a_{k - i}(z') \, \zeta^{i - 1 - j} , $$ {#eq:wprp-kernel}
@@ -40,7 +40,7 @@ and $r_j$ is holomorphic on $U'$.
 
 *The bound.* Let $M = \sup |g|$, and let $B$ be a bound of all $|b_j|$ on $\bar P' \times \bar D$. By @eq:wprp-coefficient-integral $|r_j| \le \rho BM/\delta$, so $|r| \le C_1M$ with a number $C_1$ that depends on $W$ and $P$. For $\rho_1 \le |z_n| < \rho$ we have
 $$ |q| = \frac{|g - r|}{|W|} \le \frac{(1 + C_1)M}{\delta} . $$
-For $|z_n| < \rho_1$ the same bound holds by the maximum principle in the variable $z_n$. This proves parts 1 and 2 for $W$.
+For $|z_n| < \rho_1$ the same bound holds by @thm:hsev-maximum in the variable $z_n$ on a disc $|z_n| < \sigma$. This proves parts 1 and 2 for $W$.
 
 *Division by $f$.* Let $f = uW$ with $u$ holomorphic and without zeros near $\bar P$. If $g = qW + r$, then $g = (q/u)f + r$, and each division by $f$ comes from one by $W$ in this way. The function $1/u$ is bounded on $P$, so the bound holds with another number $C$.
 
@@ -78,6 +78,25 @@ Suppose that $H \ne 0$, and let $m$ be the least order of the series $H_j$. All 
 The same proof shows that a division $g = qW + r$ of formal series is unique, and @exr:wprp-lean-division proves this in Lean for one variable over a ring of coefficients. The next listing divides truncated series with exact fractions. It goes up in the power of $z$, and in each step it divides by $f(0, w) = w^k \cdot (\text{unit})$.
 
 ```go file=examples/N15/weierstrass/weierstrass.go region=divide
+// Divide writes g = q*f + r for a germ f that is regular of order k in w.
+// The remainder r has degree less than k in w. The row q[0] has k terms
+// fewer in w than g[0], and each further row loses k more terms.
+func Divide(g, f Series, k int) (q, r Series) {
+    unit := invert(f[0][k:])
+    for i := range g {
+        rest := row(len(g[i]) - i*k)
+        for j := range rest {
+            rest[j].Set(g[i][j])
+        }
+        for l := 0; l < i; l++ {
+            subProduct(rest, q[l], f[i-l])
+        }
+        // Now rest = q[i]*f[0] + r[i], and f[0] = w^k times a unit.
+        r = append(r, rest[:k])
+        q = append(q, multiply(rest[k:], unit))
+    }
+    return q, r
+}
 ```
 
 By the proposition the numbers that it finds are the Taylor coefficients of the convergent solution. The preparation of $f$ is a division too. Let $w^k = qf + r$. For $z = 0$ the right side has the term $q(0, w)f(0, w)$ with only powers $w^i$, $i \ge k$, so $r(0, w) = 0$ and $q(0, 0) \ne 0$. Then $w^k - r$ is a Weierstrass polynomial, and it is the unit $q$ times $f$. For $f = e^w - 1 - w + z$ the program returns the coefficients of @eq:wprp-coefficients.

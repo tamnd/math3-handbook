@@ -25,7 +25,7 @@ Let $f_1, \dots, f_m$ be germs that are regular in $z_n$.
 :::
 
 ::: proof
-1. The functions $f_j(0, \cdot)$ are not identically $0$, so their zeros are isolated. Choose $\rho_0$ so small that all $f_j$ are holomorphic near the points $(0, z_n)$ with $|z_n| \le \rho_0$ and have no zeros there except $z_n = 0$. Let $\rho \le \rho_0$. The set where all $f_j$ are holomorphic is an open neighborhood of the compact set $\{0\} \times \bar D(0, \rho)$. The set where no $f_j$ is $0$ is an open neighborhood of $\{0\} \times \partial D(0, \rho)$. An open set that contains $\{0\} \times K$ with $K$ compact contains $\{|z_j| \le \delta \text{ for } j < n\} \times K$ for some $\delta > 0$. The last statement is clear from the definition.
+1. The functions $f_j(0, \cdot)$ are not identically $0$, so their zeros are isolated (@prop:cif-zeros-isolated). Choose $\rho_0$ so small that all $f_j$ are holomorphic near the points $(0, z_n)$ with $|z_n| \le \rho_0$ and have no zeros there except $z_n = 0$. Let $\rho \le \rho_0$. The set where all $f_j$ are holomorphic is an open neighborhood of the compact set $\{0\} \times \bar D(0, \rho)$. The set where no $f_j$ is $0$ is an open neighborhood of $\{0\} \times \partial D(0, \rho)$. An open set that contains $\{0\} \times K$ with $K$ compact contains $\{|z_j| \le \delta \text{ for } j < n\} \times K$ for some $\delta > 0$. The last statement is clear from the definition.
 2. The number of zeros is
 $$ N(z') = \frac{1}{2\pi i} \oint_{|\zeta| = \rho} \frac{\partial_n f(z', \zeta)}{f(z', \zeta)} \, d\zeta , $$ {#eq:wprp-number}
 by @thm:argp-power-sums. The integrand is continuous on the compact set $\bar P' \times \partial D$, so $N$ is continuous on $\bar P'$. It takes only integer values, and $\bar P'$ is connected. So $N(z') = N(0) = k$.
@@ -57,7 +57,7 @@ Put $W(z) = \prod_{i = 1}^{k} (z_n - w_i(z')) = z_n^k + a_1(z') \, z_n^{k - 1} +
 $$ m \, a_m = - \left( s_m + a_1 s_{m - 1} + \dots + a_{m - 1} s_1 \right) , \qquad 1 \le m \le k . $$ {#eq:wprp-newton-formulas}
 We can divide by $m$, so by induction each $a_m$ is a polynomial in $s_1, \dots, s_m$, and it is holomorphic on $V'$. For $z' = 0$ all $w_i$ are $0$, so $a_m(0) = 0$.
 
-*The unit.* For fixed $z' \in V'$ the functions $f(z', \cdot)$ and $W(z', \cdot)$ have the same zeros in $D$ with the same orders. So their quotient extends to a holomorphic function of $z_n \in D$ without zeros. Call it $u(z', \cdot)$. By Cauchy's formula on the circle, where $W$ is not $0$,
+*The unit.* For fixed $z' \in V'$ the functions $f(z', \cdot)$ and $W(z', \cdot)$ have the same zeros in $D$ with the same orders. So their quotient extends to a holomorphic function of $z_n \in D$ without zeros. Call it $u(z', \cdot)$. By @thm:cif-integral-formula on the circle, where $W$ is not $0$,
 $$ u(z', z_n) = \frac{1}{2\pi i} \oint_{|\zeta| = \rho} \frac{f(z', \zeta)}{W(z', \zeta)} \, \frac{d\zeta}{\zeta - z_n} , \qquad |z_n| < \rho . $$ {#eq:wprp-unit}
 The right side is continuous in $(z', z_n)$ and holomorphic in each variable, so $u$ is holomorphic on $V' \times D$. Near the points with $|z_n| = \rho$ the quotient $f/W$ is holomorphic without zeros. It agrees with $u$ where both are defined. So $u$ is holomorphic and without zeros near $\bar P$, and $f = uW$. This proves part 2 for this $W$, and the existence in part 1.
 

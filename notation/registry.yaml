@@ -4566,6 +4566,8 @@ symbols:
         meaning: 'the triangle of all (t, s) with 0 <= s <= t <= T'
       - scope: F8/04-quantifier-elimination
         meaning: 'a common multiple of the numbers m in the parts D_m of a formula'
+      - scope: N15/07-weierstrass-preparation
+        meaning: 'the discriminant of a Weierstrass polynomial, a holomorphic function of z'''
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -11073,6 +11075,9 @@ symbols:
       - scope: G16/05-moment-maps
         meaning: 'the coadjoint orbit of U(n) of the Hermitian matrices with the eigenvalues \lambda_1 \geq ... \geq \lambda_n, as \mathcal{O}_\lambda'
         concept: coadjoint-orbit
+      - scope: N15/07-weierstrass-preparation
+        meaning: 'the ring of the germs at 0 of the holomorphic functions of n variables, as \mathcal{O}_n, and the germs at a point a, as \mathcal{O}_{n, a}'
+        concept: ring-of-holomorphic-germs
   - latex: '[., ., .]'
     meaning: the binary quadratic form a x^2 + b x y + c y^2
     concept: binary-quadratic-form
@@ -11815,6 +11820,9 @@ symbols:
       - scope: P5/12-multiuser-channels
         meaning: 'a channel with two senders or two receivers, as W(y \mid x_1, x_2) and W(y, z \mid x)'
         concept: multiple-access-channel
+      - scope: N15/07-weierstrass-preparation
+        meaning: 'a Weierstrass polynomial in the last variable z_n'
+        concept: weierstrass-polynomial
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -19239,3 +19247,14 @@ symbols:
     meaning: 'the criterion of cross-validation for the bandwidth h of a kernel density estimate'
     concept: cross-validation
     volume: P7
+  # N15 Several Complex Variables, Chapter 7
+  - latex: '\mathfrak{m}_n'
+    meaning: 'the maximal ideal of \mathcal{O}_n, the germs at 0 with the value 0'
+    concept: ring-of-holomorphic-germs
+    volume: N15
+  - latex: '\hat{\mathcal{O}}_n'
+    meaning: the ring of the formal power series in z_1, ..., z_n
+    volume: N15
+  - latex: '\operatorname{ord} f'
+    meaning: the order of a germ f, the least degree of a term of its power series
+    volume: N15

@@ -7,7 +7,7 @@ Near a zero, a holomorphic function of one variable is a power $z^k$ times a fun
 @fig:wprp-zeros looks at the first of these functions. For each fixed $z$ it is a function of $w$. For $z = 0$ it has a double zero at $w = 0$. When $z$ moves away from $0$, the double zero splits into two zeros, and both stay in the disc $|w| < 1$.
 
 ::: figure fig:wprp-zeros {fig=n15-wprp-zeros width=1.0}
-The zeros of $e^w - 1 - w + z$ in the disc $|w| < 1$, for 24 points $z$ on the circle $|z| = 0.25$. Each $z$ gives two zeros. The two large dots belong to $z = 0.25$, and the two rings belong to $z = -0.25$.
+Left: 24 points $z$ on the circle $|z| = 0.25$. Right: the zeros of $e^w - 1 - w + z$ in the disc $|w| < 1$. Each $z$ gives two zeros. The two large dots belong to $z = 0.25$, and the two rings belong to $z = -0.25$.
 :::
 
 A polynomial of degree 2 in $w$ has two zeros too. Is there such a polynomial with the same zeros for each small $z$, and with coefficients that are holomorphic in $z$? The theorem of Weierstrass says yes, for each number of variables and each holomorphic function. This chapter proves it and draws the conclusions.
@@ -28,13 +28,13 @@ After this chapter you can:
 
 ## Prerequisites
 
-Chapter 1: @thm:hsev-equivalent, @thm:hsev-taylor, @prop:hsev-estimates, @thm:hsev-identity, @thm:hsev-maximum, @thm:hsev-weierstrass and @thm:hsev-inverse. The chapter uses nothing else of this book, so you can read it directly after Section 1.6.
+Chapter 1: @thm:hsev-equivalent, @thm:hsev-taylor, @thm:hsev-identity, @thm:hsev-maximum, @thm:hsev-weierstrass and @thm:hsev-inverse. The chapter uses nothing else of this book, so you can read it directly after Section 1.6.
 
 N5: @thm:argp-power-sums, @prop:cif-integral-holomorphic, @prop:cif-zeros-isolated, @thm:laur-riemann-removable, @thm:gz-monodromy, @thm:argp-local-form, @thm:cif-integral-formula.
 
-A4: @prop:ufd-prime-criterion, @prop:noeth-factorization-exists, @cor:noeth-direct-sum, @prop:noeth-fg-module, @thm:pring-division, @thm:pring-ufd, @prop:pring-irreducible-over-fraction-field, @lem:pring-divides-primitive. A5: @prop:splf-newton-identities, @cor:splf-symmetric-roots, @def:cgal-discriminant, @prop:cgal-cubic-formula, @thm:sepn-multiple-root. A6: @thm:jrad-nakayama.
+A4: @prop:ufd-prime-criterion, @prop:noeth-factorization-exists, @cor:noeth-direct-sum, @prop:noeth-fg-module, @thm:pring-division, @thm:pring-ufd, @prop:pring-irreducible-over-fraction-field. A5: @prop:splf-newton-identities, @def:cgal-discriminant, @prop:cgal-cubic-formula, @thm:sepn-multiple-root. A6: @thm:jrad-nakayama.
 
-A7: @thm:kpit-height, @def:rlr-regular-local, @def:rlr-regular-parameters, @thm:intx-integral-criteria, @cor:intx-dimension, @prop:intx-ufd-normal, @cor:acmp-embeds, @prop:acmp-local, @prop:acmp-power-series, @lem:acmp-compare, @prop:flt-completion.
+A7: @thm:kpit-height, @def:rlr-regular-local, @def:rlr-regular-parameters, @thm:intx-integral-criteria, @cor:intx-dimension, @prop:intx-ufd-normal, @cor:acmp-embeds, @prop:acmp-power-series, @prop:flt-completion.
 
 In this chapter $n \ge 1$, and a point of $\mathbb{C}^n$ is $z = (z', z_n)$ with $z' = (z_1, \dots, z_{n - 1})$. The space $\mathbb{C}^0$ is one point, and a function on it is a number. For $n = 2$ the coordinates are $(z, w)$. A polydisc $P = P' \times D$ has its center at $0$ if no other center is named. Here $P'$ is a polydisc in $\mathbb{C}^{n - 1}$ and $D = D(0, \rho)$ is a disc. A function that is holomorphic near a closed set is holomorphic on an open set that contains it. We write $\sup_P |g|$ for the supremum of $|g|$ on $P$, and it may be $\infty$.
 
