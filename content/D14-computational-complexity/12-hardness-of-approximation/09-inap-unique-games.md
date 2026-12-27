@@ -31,13 +31,13 @@ We state this without proof [@khotkindlermosselodonnell2007]. The number $\alpha
 A weaker form of the conjecture is a theorem. In a *2-to-2 game* both alphabets have $2k$ labels. For each edge $e = (u, v)$ the labels of $u$ are divided into $k$ pairs, the labels of $v$ are divided into $k$ pairs, and a bijection between the two lists of pairs is given. A labelling satisfies $e$ if the pair of $\ell(u)$ is sent to the pair of $\ell(v)$.
 
 ::: theorem thm:inap-two-to-two (2-to-2 games) {lean="none: a theorem of Khot, Minzer and Safra that is stated without proof"}
-For all $\varepsilon > 0$ and $\delta > 0$ there is a number $k$ such that it is $\mathrm{NP}$-hard to distinguish 2-to-2 games with $2k$ labels and a value of at least $1 - \varepsilon$ from those with a value of at most $\delta$.
+For all $\varepsilon > 0$ and $\delta > 0$ there is a number $k$ with this property. It is $\mathrm{NP}$-hard to distinguish 2-to-2 games with $2k$ labels and a value of at least $1 - \varepsilon$ from those with a value of at most $\delta$.
 :::
 
 Khot, Minzer and Safra completed the proof [@khotminzersafra2023]. We state the theorem without proof. It gives a gap for unique games in which about half of the edges can be satisfied.
 
 ::: corollary cor:inap-half-unique (Unique games with half of the edges) {lean="none: rests on a theorem of Khot, Minzer and Safra that is stated without proof"}
-By the theorem on 2-to-2 games (@thm:inap-two-to-two) the following holds. For all $\varepsilon > 0$ and $\delta > 0$ there is a number of labels for which it is $\mathrm{NP}$-hard to distinguish unique games with a value of at least $\frac{1 - \varepsilon}{2}$ from those with a value of at most $\frac{\delta}{2}$.
+By the theorem on 2-to-2 games (@thm:inap-two-to-two) the following holds. For all $\varepsilon > 0$ and $\delta > 0$ there is a number $k$ with this property. It is $\mathrm{NP}$-hard to distinguish unique games with $k$ labels and a value of at least $\frac{1 - \varepsilon}{2}$ from those with a value of at most $\frac{\delta}{2}$.
 :::
 
 ::: proof
@@ -48,7 +48,7 @@ The unique games conjecture demands the value $1 - \varepsilon$ in place of $\fr
 
 ## What is known on the day of writing
 
-This is the state on 27 December 2026, as far as this book has checked it. The theorems above are published and refereed. For the unique games conjecture itself we know no refereed proof. A preprint of 23 September 2026 claims a proof, by a reduction from $\mathrm{3SAT}$ [@openai2026av]. A second preprint of the same day claims a gap of $1$ against $\delta$ for games in which each label on the right comes from exactly two labels on the left [@openai2026aw]. A third one, of 24 September 2026, claims this: for each $\delta$ with $0 < \delta < \frac13$ it is $\mathrm{NP}$-hard to distinguish graphs with a proper $3$-colouring from graphs without an independent set of $\delta n$ vertices [@openai2026ax]. We found no refereed version of the three. In this book the conjecture stays a conjecture, and no proof rests on these claims.
+This is the state on 27 December 2026, as far as this book has checked it. The theorems above are published and refereed. For the unique games conjecture itself we know no refereed proof. A preprint of 23 September 2026 claims a proof, by a reduction from $\mathrm{3SAT}$ [@openai2026av]. A second preprint of the same day claims a gap of $1$ against $\delta$ for games in which each label on the right comes from exactly two labels on the left [@openai2026aw]. A third one, of 24 September 2026, is on graphs with $n$ vertices. For each $\delta$ with $0 < \delta < \frac13$ it claims that two groups are $\mathrm{NP}$-hard to distinguish: graphs with a proper $3$-colouring, and graphs without an independent set of $\delta n$ vertices [@openai2026ax]. We found no refereed version of the three. In this book the conjecture stays a conjecture, and no proof rests on these claims.
 
 ::: check chk:inap-unique-games
 1. Which of these label cover instances are unique games: the first game of @ex:inap-label-cover, its second game, the instances of @prop:inap-label-gap?

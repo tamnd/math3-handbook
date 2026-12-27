@@ -4,7 +4,7 @@ title: "Link: semidefinite programs"
 
 This section is for the readers of C4 Optimization. No other section of this book depends on it.
 
-## The dual bounds the cut {#sec:inap-link-semidefinite link=C4}
+## The dual bounds the cut {#sec:inap-link-dual-bound link=C4}
 
 In @ex:inap-five-cycle we proved that no choice of vectors is better than $4.5225$. Such a proof exists for every graph, and it comes from the dual program (@def:ipm-sdp). Let $L$ be the symmetric matrix with
 $$

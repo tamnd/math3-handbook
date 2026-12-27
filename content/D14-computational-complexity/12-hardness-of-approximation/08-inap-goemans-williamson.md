@@ -30,7 +30,7 @@ $$
 For each rational $\varepsilon \in (0, \frac12)$ there is an algorithm with random bits and polynomial time that finds, for each graph $G$ with rational weights $w_{ij} \geq 0$, a cut with the mean weight at least $(\alpha - \varepsilon)\, \mathrm{maxcut}(G)$.
 :::
 
-This is the [[goemans-williamson-algorithm|**Goemans-Williamson algorithm**]]. The idea of the proof: a random plane through the origin separates two vectors with a probability that is their angle divided by $\pi$. Compare this with the contribution of the edge to the program, for each angle.
+This is the [[goemans-williamson-algorithm|**Goemans-Williamson algorithm**]]. The idea of the proof: a random plane through the origin separates two vectors with a probability that is their angle divided by $\pi$ (@fig:inap-plane). Compare this with the contribution of the edge to the program, for each angle.
 
 ::: figure fig:inap-plane {fig=d14-inap-plane width=0.75}
 Two unit vectors with the angle $\theta$, seen in their own plane. The random plane appears as a line. It separates the vectors if it lies in one of the two shaded sectors, each with the angle $\theta$.
@@ -87,6 +87,42 @@ If the weights can have both signs, the comparison for each edge fails. For sums
 A small program does not need the ellipsoid method. The function `Vectors` starts with random unit vectors. If all other vectors are fixed, then the best $v_i$ is the opposite direction of $\sum_j w_{ij} v_j$. The function takes the vertices in turn, `rounds` times. The value never falls, but this descent has no guarantee in this book. The type `Graph` has the number `N` of vertices and the list `Edges` of edges with the ends `U` and `V` and the weight `W`. The helper `Direction` returns a random unit vector, and `dot` is the inner product. `Round` cuts with the plane whose normal vector is `normal`.
 
 ```go file=examples/D14/approx/maxcut.go region=vectors
+// Vectors starts with one random unit vector for each vertex and improves the value of the program
+// for MAX-CUT. A step replaces the vector of one vertex by the best one for the other vectors.
+func (g Graph) Vectors(dim, rounds int, rng *rand.Rand) [][]float64 {
+    x := make([][]float64, g.N)
+    for v := range x {
+        x[v] = Direction(dim, rng)
+    }
+    for range rounds {
+        for v := range x {
+            pull := make([]float64, dim) // the weighted sum of the vectors of the neighbours
+            for _, e := range g.Edges {
+                if e.U != v && e.V != v {
+                    continue
+                }
+                for i, c := range x[e.U+e.V-v] {
+                    pull[i] += e.W * c
+                }
+            }
+            if length := math.Sqrt(dot(pull, pull)); length > 1e-12 {
+                for i, c := range pull {
+                    x[v][i] = -c / length
+                }
+            }
+        }
+    }
+    return x
+}
+
+// Round cuts the vectors with a plane. The vertices on its positive side get the value true.
+func Round(x [][]float64, normal []float64) []bool {
+    side := make([]bool, len(x))
+    for v := range x {
+        side[v] = dot(x[v], normal) >= 0
+    }
+    return side
+}
 ```
 
 ::: check chk:inap-goemans-williamson

@@ -78,7 +78,7 @@ At the end each edge has a common end with a chosen edge, so the output is a ver
 ::: solution exr:inap-random-assignment
 (a) A clause with three literals on different variables is false for exactly one of the eight assignments of these variables. So it is satisfied with the probability $\frac78$. Add the means.
 
-(b) Fix the variables one after the other. For each partial assignment the mean number of satisfied clauses under a random rest is a sum of $m$ numbers that are easy to compute: a clause with a true literal gives $1$, and a clause without one and with $r$ free literals gives $1 - 2^{-r}$. The mean is the average of the means for the two values of the next variable. Choose the value with the larger one. The mean never falls, and at the end it is the number of satisfied clauses. This is the method of @def:drnd-conditional-method.
+(b) Fix the variables one after the other. For each partial assignment the mean number of satisfied clauses under a random rest is a sum of $m$ numbers that are easy to compute. A clause with a true literal gives $1$. A clause without one and with $r$ free literals gives $1 - 2^{-r}$. The mean is the average of the means for the two values of the next variable. Choose the value with the larger one. The mean never falls, and at the end it is the number of satisfied clauses. This is the method of @def:drnd-conditional-method.
 
 (c) At least $\frac78 m > m - 1$ clauses are satisfied if $m < 8$. The number is an integer, so it is $m$.
 :::
@@ -205,7 +205,7 @@ The test `TestVectors` in `examples/D14/approx` starts with vectors in $\mathbb{
 | complete, $6$ | $9.0000$ | $9$ | $1$ | $8.555$ |
 | Petersen | $12.5000$ | $12$ | $0.9600$ | $10.971$ |
 
-For the odd cycles neighbours have the angle $\pi - \frac\pi n$, so the mean is exactly $n - 1$. For the complete graphs with $4$ and $6$ vertices the value of the vectors equals the largest cut, but the mean is smaller: all vectors with the sum $0$ are best, and the descent does not find the signs. For the Petersen graph the quotient of the mean and the value of the vectors is $0.8777$ in the sample. The mean computed from the angles is $10.984$, and $10.984/12.5 = 0.8787$ is above the constant $0.878567$.
+For the odd cycles neighbours have the angle $\pi - \frac\pi n$, so the mean is exactly $n - 1$. For the complete graphs with $4$ and $6$ vertices the value of the vectors equals the largest cut, but the mean is smaller. All vectors with the sum $0$ are best, and the descent does not find the signs. For the Petersen graph the quotient of the mean and the value of the vectors is $0.8777$ in the sample. The mean computed from the angles is $10.984$, and $10.984/12.5 = 0.8787$ is above the constant $0.878567$.
 :::
 
 ::: solution exr:inap-lean-cut

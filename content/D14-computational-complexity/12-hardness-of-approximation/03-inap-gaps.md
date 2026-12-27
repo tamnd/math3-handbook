@@ -45,10 +45,10 @@ Let $\mathrm{Gap}_{c, s}(P)$ be $\mathrm{NP}$-hard, and let $\mathrm{P} \neq \ma
 Let $P$ be a maximization problem, and let $A$ be such an algorithm. On a yes instance it finds a value of at least $\rho(x) c(x) \geq s(x)$. On a no instance each value is less than $s(x)$. So we compare the value with $s(x)$ and decide the gap problem in polynomial time. For minimization turn the inequalities round.
 :::
 
-To compare all errors at once we need a stronger kind of reduction. It also carries each solution back.
+To compare all errors at once we need a stronger form of reduction. It also carries each solution back.
 
 ::: definition def:inap-apx-hard (L-reduction, APX-hard) {lean="none: this library has no optimization problems with a time bound"}
-Let $P$ and $Q$ be NP optimization problems. An *L-reduction* from $P$ to $Q$ consists of two functions $f$, $g$ that are computed in polynomial time and two constants $\alpha, \beta > 0$ such that for each instance $x$ of $P$ and each feasible solution $y$ of the instance $f(x)$ of $Q$
+Let $P$ and $Q$ be NP optimization problems. An *L-reduction* from $P$ to $Q$ consists of two functions $f$, $g$ that are computed in polynomial time and two constants $\alpha, \beta > 0$. For each instance $x$ of $P$ the value $f(x)$ is an instance of $Q$. For each feasible solution $y$ of $f(x)$ the following two conditions hold.
 
 1. $\mathrm{opt}_Q(f(x)) \leq \alpha \cdot \mathrm{opt}_P(x)$,
 2. $g(x, y)$ is a feasible solution of $x$, and $\bigl| c_P(x, g(x, y)) - \mathrm{opt}_P(x) \bigr| \leq \beta \cdot \bigl| c_Q(f(x), y) - \mathrm{opt}_Q(f(x)) \bigr|$.

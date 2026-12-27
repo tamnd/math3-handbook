@@ -36,7 +36,7 @@ The right side is $\mu + \frac{\lambda}{d}(1 - \mu)$.
 :::
 
 ::: example ex:inap-walk (Three steps on nine vertices)
-Take the graph $G_3$ of @def:bppr-gabber-galil. It is $8$-regular on the nine pairs $(x, y)$ modulo $3$, and $\lambda(G_3) = 4.606$ (@sec:bppr-gabber-galil). Let $S$ be the set of the four pairs with $x \neq 0$ and $y \neq 0$. There are $9 \cdot 8^3 = 4608$ walks with three steps, and a count gives $524$ that stay in $S$. This is the part $0.1137$. The lemma gives the bound $0.1984$. For four independent vertices the chance is $(4/9)^4 = 0.0390$.
+Take the graph $G_3$ of @def:bppr-gabber-galil. It is $8$-regular on the nine pairs $(x, y)$ modulo $3$, and $\lambda(G_3) = 4.606$ (@sec:bppr-gabber-galil). Let $S$ be the set of the four pairs with $x \neq 0$ and $y \neq 0$. There are $9 \cdot 8^3 = 4608$ walks with three steps, and a count gives $524$ that stay in $S$. This is the part $0.1137$. The lemma gives the bound $0.1984$. For four independent vertices the chance is $(4/9)^4 = 0.0390$ (@fig:inap-walk).
 :::
 
 ::: figure fig:inap-walk {fig=d14-inap-walk width=0.95}

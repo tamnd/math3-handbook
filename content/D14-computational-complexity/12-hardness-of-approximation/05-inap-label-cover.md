@@ -31,6 +31,42 @@ The two games of @ex:inap-label-cover. Lines in the graph of a game are edges. T
 The function `Best` finds the value of a small game. The type `Game` has the numbers `Left` and `Right` of vertices, the sizes `A` and `B` of the alphabets, and the list `Edges`. An edge has the ends `U` and `V` and the list `Map` of the values of $\pi_e$. The function tries all $|\Sigma_V|^{|V|}$ labellings of the right side. For each of them the best label at a left vertex does not depend on the other left vertices.
 
 ```go file=examples/D14/approx/labelcover.go region=labels
+// Best returns the largest number of satisfied edges and labels that reach it. It tries all labels
+// of the right side. For fixed labels there, each left vertex takes its own best label.
+func (g Game) Best() (most int, left, right []int) {
+    most = -1
+    r := make([]int, g.Right)
+    for {
+        votes := make([]int, g.Left*g.A) // the satisfied edges at u for the label a
+        for _, e := range g.Edges {
+            for a, b := range e.Map {
+                if r[e.V] == b {
+                    votes[e.U*g.A+a]++
+                }
+            }
+        }
+        sum, l := 0, make([]int, g.Left)
+        for u := range l {
+            for a := range g.A {
+                if votes[u*g.A+a] > votes[u*g.A+l[u]] {
+                    l[u] = a
+                }
+            }
+            sum += votes[u*g.A+l[u]]
+        }
+        if sum > most {
+            most, left, right = sum, l, append([]int(nil), r...)
+        }
+        v := 0 // the next word of labels, counted like a number in base B
+        for ; v < g.Right && r[v] == g.B-1; v++ {
+            r[v] = 0
+        }
+        if v == g.Right {
+            return most, left, right
+        }
+        r[v]++
+    }
+}
 ```
 
 ::: proposition prop:inap-label-gap (Clauses against variables) {lean="none: rests on the PCP theorem, which is not in Mathlib"}

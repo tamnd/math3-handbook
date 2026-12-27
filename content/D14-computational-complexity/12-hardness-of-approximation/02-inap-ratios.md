@@ -64,6 +64,29 @@ The four values of @ex:inap-knapsack on the scale of $K = 76.5$. Each value goes
 The function `Scheme` does the rounding with integers. The error is `a/b`, so the rounded value is $\lfloor v \cdot bn/(a \cdot v_{\max}) \rfloor$. The function `Best` fills the table of the proof and returns the indices of a best set.
 
 ```go file=examples/D14/approx/approx.go region=scheme
+// Scheme returns a set of items of weight at most capacity. Its value is at least 1 - a/b times the
+// largest value. The value v of an item becomes the integer part of v/scale for scale = (a/b)*top/n.
+func Scheme(weights, values []int, capacity, a, b int) []int {
+    var items, light, small []int // the items that fit, with weights and rounded values
+    top := 0
+    for i, w := range weights {
+        if w <= capacity {
+            items, light = append(items, i), append(light, w)
+            top = max(top, values[i])
+        }
+    }
+    if top == 0 {
+        return nil
+    }
+    for _, i := range items {
+        small = append(small, values[i]*b*len(items)/(a*top))
+    }
+    chosen := Best(light, small, capacity)
+    for j, k := range chosen {
+        chosen[j] = items[k]
+    }
+    return chosen
+}
 ```
 
 ## Tours: nothing at all
