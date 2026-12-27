@@ -44,7 +44,7 @@ def strips(c):
         c.segment((k, 0), (k, n), color="light", width=0.5)
         c.label((k, 0), str(k), pos="below", size="footnotesize", gap=4)
     c.arrow((-2.5, 0), (4.5, 0), color="muted", width=0.7)
-    c.label((4.5, 0), r"\operatorname{Re} s", pos="below left", size="footnotesize", gap=4)
+    c.label((-4.3, -0.3), r"\operatorname{Re} s", pos="right", size="footnotesize", gap=0)
     for i, (name, a, b, f) in enumerate(ROWS):
         y = n - 0.5 - i
         c.label((-4.3, y), name, pos="right", size="footnotesize", gap=0)

@@ -39,18 +39,21 @@ XS = [10 ** (-2 + 0.02 * _j) for _j in range(131)]
 ERR = [[abs(lambert(_x) - _f(_x)) for _x in XS] for _f, *_ in APPROX]
 for _e, _s in zip(ERR, (0, 1, 3)):
     assert abs(math.log10(_e[20] / _e[0]) / 0.4 - _s) < 0.06, (_s, _e[0], _e[20])
+assert [round(_e[-1], 3) for _e in ERR] == [0.221, 0.029, 0.001], [_e[-1] for _e in ERR]
 assert abs(ERR[2][10] / (XS[10] ** 3 / 86400) - 1) < 1e-2
 
 ALT = ("Two panels. Left: a solid curve that falls from 4 at x = 0.4 to about 0.02 at x = 4. A dotted curve is a little "
        "below it at the left and goes below zero after x = 1.8. A dashed curve starts together with the solid one and "
-       "ends a little above it, and a curve of dashes and dots lies between the two. Right: three curves of errors with "
+       "ends a little above it, and a curve of dashes and dots lies on the solid one. Right: three curves of errors with "
        "logarithmic scales for x from 0.01 to 4. At the left the first is level near 0.25, the second rises with "
-       "slope 1, and the third is far below and rises with slope 3. All end between 0.01 and 1.")
+       "slope 1, and the third is far below and rises with slope 3. At x = 4 they are near 0.2, 0.03 and 0.001.")
 
 
 @figure("n23-melh-divisors", size=(FULL, 2.5), panels=2, share=False, aspect="auto", alt=ALT)
 def divisors(left, right):
-    left.axes(0, 4.1, -0.6, 4.2, ylabel="", xticks=[1, 2, 3, 4], yticks=[0, 1, 2, 3, 4], over=0.2)
+    left.axes(0, 4.1, -0.6, 4.2, ylabel="", xticks=[1, 2, 3, 4], yticks=[0, 1, 2, 3, 4], over=0.2, zero="",
+              origin=(0, -0.6))
+    left.segment((0, 0), (4.1, 0), color="muted", width=0.5)
     left.function(lambda x: lambert(x), 0.4, 4, n=200, color="series1", width=1.5)
     for f, col, dash, name in APPROX:
         left.function(f, 0.4, 4, n=200, color=col, width=1.1, dash=dash)

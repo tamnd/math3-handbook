@@ -40,7 +40,7 @@ ALT = ("Left: a curve over u from minus 8 to 3 that rises slowly from 0, has its
 @figure("n23-melh-grid", size=(FULL, 2.4), panels=2, share=False, aspect="auto", alt=ALT)
 def grid(left, right):
     left.axes(-8, 3.1, 0, 0.5, xlabel="u", ylabel="F", xticks=[-8, -6, -4, -2, 0, 2], yticks=[0.2, 0.4], over=0.03,
-              zero="0", origin=(0, 0))
+              zero="", origin=(-8, 0))
     left.function(F, -8, 3, n=300, color="series1", width=1.2)
     for k in range(23):
         u = -8 + 0.5 * k

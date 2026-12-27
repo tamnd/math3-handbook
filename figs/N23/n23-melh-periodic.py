@@ -43,8 +43,9 @@ ALT = ("A smooth wave with three periods over the axis from 4 to 7. It goes up t
 
 @figure("n23-melh-periodic", size=(FULL * 0.85, 2.1), aspect="auto", alt=ALT)
 def periodic(c):
-    c.axes(4, 7.05, -2, 2, xlabel=r"\log_2 x", ylabel=r"10^6 P", xticks=[4, 5, 6, 7], yticks=[-1, 0, 1], over=0.12,
+    c.axes(4, 7.25, -2, 2, xlabel="", ylabel=r"10^6 P", xticks=[4, 5, 6, 7], yticks=[-1, 0, 1], over=0.12,
            zero="", origin=(4, 0))
+    c.label((7.42, 0), r"\log_2 x", pos="above left", size="small", gap=3)
     c.function(curve, 4, 7, n=300, color="series1", width=1.1)
     for v in VS:
         c.point((v, point(v)), color="series2", r=1.5)
