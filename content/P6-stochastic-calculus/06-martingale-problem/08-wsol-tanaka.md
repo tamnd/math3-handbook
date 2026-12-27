@@ -6,6 +6,7 @@ We return to the equation of Section 6.1 with the tools of this chapter. It sepa
 
 ::: proposition prop:wsol-tanaka (Tanaka's equation)
 For the equation $dX_t = \operatorname{sgn}(X_t) \, dB_t$ with $X_0 = 0$ of @eq:wsol-tanaka:
+
 1. there is a weak solution;
 2. uniqueness in law holds, and every solution is a Brownian motion;
 3. if $(X, B)$ is a solution, then so is $(-X, B)$, and pathwise uniqueness fails.

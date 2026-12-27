@@ -1,7 +1,7 @@
 ---
 title: Ví dụ Tanaka
 source: content/P6-stochastic-calculus/06-martingale-problem/08-wsol-tanaka.md
-source_hash: "43a4a33d"
+source_hash: "dfe037e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,7 @@ Ta trở lại phương trình của Mục 6.1 với các công cụ của chư�
 
 ::: proposition prop:wsol-tanaka (Phương trình Tanaka)
 Với phương trình $dX_t = \operatorname{sgn}(X_t) \, dB_t$ có $X_0 = 0$ của @eq:wsol-tanaka:
+
 1. có một nghiệm yếu;
 2. có tính duy nhất theo phân phối, và mọi nghiệm đều là chuyển động Brown;
 3. nếu $(X, B)$ là một nghiệm thì $(-X, B)$ cũng là một nghiệm, và không có tính duy nhất theo quỹ đạo.
