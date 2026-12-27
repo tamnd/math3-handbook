@@ -76,7 +76,8 @@ def draw(a, b):
     for _, q, col in sorted(parts, key=lambda s: s[0]):
         a.path(q, color="white", width=2.6)
         a.path(q, color=col, width=1.0)
-    ball = lambda h, w: BALL * flat(np.stack([math.sqrt(1 - h * h) * np.cos(w), math.sqrt(1 - h * h) * np.sin(w), h + 0 * w], -1))
+    ring = lambda w: np.stack([np.cos(w), np.sin(w), 0 * w], axis=-1)
+    ball = lambda h, w: BALL * flat(math.sqrt(1 - h * h) * ring(w) + [0, 0, h])
     b.circle((0, 0), BALL, color="ink", width=style.VECTOR)
     for h, col, _ in LATS:
         e = math.acos(max(-1, min(1, -math.tan(EL) * h / math.sqrt(1 - h * h))))
