@@ -1,0 +1,11 @@
+key: dinursteurer2014
+type: inproceedings
+authors: [Irit Dinur, David Steurer]
+title: "Analytical approach to parallel repetition"
+booktitle: "Proceedings of the 46th Annual ACM Symposium on Theory of Computing"
+publisher: ACM
+year: 2014
+pages: 624-633
+doi: 10.1145/2591796.2591884
+open: false
+note: "A new proof of parallel repetition for projection games, also for games with a small value, with stronger hardness results for set cover and label cover."

@@ -20,7 +20,7 @@ Let $\nu$ be the unit vector in the direction of $I^{-1/2} e_1$. Since $e_1^{\ma
 In about half of all samples the statistic is nearly $0$. For a test with the level $5$ percent we need $\frac12 P(\chi^2_1 > c) = 0.05$. So $c = 1.645^2 = 2.706$ and not $3.841$ (@fig:dlth-boundary). For a positive value of the statistic the p-value of $\chi^2_1$ must be halved. For the value $0$ the p-value is $1$.
 
 ::: figure fig:dlth-boundary {fig=p7-dlth-boundary width=0.85}
-The distribution function @eq:dlth-half-mass (solid) starts at the height $\frac12$. The one of $\chi^2_1$ (dashed) starts at $0$. At the height $0.95$ they have the values $2.706$ and $3.841$.
+The distribution function @eq:dlth-half-mass (solid) starts at the height $\frac12$. The one of $\chi^2_1$ (dashed) starts at $0$. They reach the height $0.95$ at $2.706$ and at $3.841$.
 :::
 
 ::: example ex:dlth-batches (A variance between batches)
