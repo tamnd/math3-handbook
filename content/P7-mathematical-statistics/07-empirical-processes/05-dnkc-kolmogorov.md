@@ -89,7 +89,7 @@ On one side one reflection is enough: $P(\sup B > x) = e^{-2x^2}$ (@exr:dnkc-one
 Let $x_\alpha$ be the point with $1 - K(x_\alpha) = \alpha$. Then the band $F_n(t) \pm x_\alpha / \sqrt n$ contains a continuous $F$ for all $t$ at once with a chance that goes to $1 - \alpha$. If $F$ has jumps, then $\sup \lvert B \circ F \rvert \le \sup \lvert B \rvert$, and the chance goes to at least $1 - \alpha$. But the limit law is another one, and @exr:dnkc-jump computes a case.
 
 ::: check chk:dnkc-kolmogorov
-1. In how many of the sets $A_j$, $B_j$ does a path with the word $- + - +$ lie, and what is its sum?
+1. In how many of the sets $A_j$, $B_j$ does a path with the word $- + - +$ lie, and what is the sum of the signs of these sets?
 2. Why do we first treat two samples of the same size, and not one sample?
 3. Two samples of the sizes $80$ and $120$ have the largest distance $0.2$. Find $x$ and the approximate chance.
 :::

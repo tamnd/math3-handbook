@@ -20,7 +20,7 @@ Shelf N holds analysis: calculus, real and complex analysis, measure and integra
 | N12 | Spectral Theory | graduate | | N8 | 413 |
 | N13 | Harmonic Analysis | graduate | | N8 | 475 |
 | N14 | Operator Algebras | graduate | | N12 | 450 |
-| N15 | Several Complex Variables | graduate | | N5, N7, G4 | 400 |
+| N15 | Several Complex Variables | graduate | | N5, N7, G4, A7, A10 | 522 |
 | N16 | Ergodic Theory | graduate | | N10, N7, P3 | 400 |
 | N17 | Calculus of Variations | graduate | | N11, C8 | 400 |
 | N18 | Nonlinear Dispersive and Wave Equations | research | | N22 | 450 |
@@ -59,7 +59,7 @@ Shelf N holds analysis: calculus, real and complex analysis, measure and integra
 | N51 | Amenability and Property (T) | research | | N26 | 350 |
 | N52 | Harmonic Measure and Rectifiability | research | | N20, N29 | 400 |
 
-Totals: 52 volumes, 22,269 pages; by level: undergraduate 10 volumes, 4,570 pages (year 1: 2 volumes, 1,050 pages; year 2: 3 volumes, 1,341 pages; year 3: 3 volumes, 1,329 pages; year 4: 2 volumes, 850 pages); graduate 17 volumes, 7,649 pages; research 25 volumes, 10,050 pages.
+Totals: 52 volumes, 22,391 pages; by level: undergraduate 10 volumes, 4,570 pages (year 1: 2 volumes, 1,050 pages; year 2: 3 volumes, 1,341 pages; year 3: 3 volumes, 1,329 pages; year 4: 2 volumes, 850 pages); graduate 17 volumes, 7,771 pages; research 25 volumes, 10,050 pages.
 
 ## Undergraduate
 
@@ -412,10 +412,10 @@ code: N15
 title: Several Complex Variables
 slug: several-complex-variables
 level: graduate
-prereqs: [N5, N7, G4]
-pages: 400
-msc: [32A, 32D, 32E, 32T, 32W]
-status: planned
+prereqs: [N5, N7, G4, A7, A10]
+pages: 522
+msc: [32A, 32B, 32C, 32D, 32E, 32T, 32U, 32W]
+status: writing
 ```
 
 **Why read it.** In two or more complex variables, new things happen: a function holomorphic on a shell extends to the whole ball, and only special domains carry functions that cannot extend. This volume explains which domains these are and gives the L^2 method for the ∂̄-equation, a main tool of complex geometry.

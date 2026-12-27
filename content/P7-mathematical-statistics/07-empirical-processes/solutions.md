@@ -196,7 +196,7 @@ Take $N(0, 1)$ data, as in @ex:dnkc-normality. In $100{,}000$ simulated samples 
 | simulation | $0.1765$ | $0.1920$ | $0.2225$ |
 | published | $0.1764$ | $0.1920$ | $0.2226$ |
 
-The exercise draws other samples than the example, so its 5 percent point differs from $0.1918$ by less than one standard error. With the cut $0.1918$ of the text the test rejects $58.3$ percent of the samples from an exponential law.
+The program takes the normal and the exponential samples in turn from one stream of random numbers. So after the first one the normal samples are not those of the example, although the seed is the same. The 5 percent point differs from $0.1918$ by less than one standard error. With the cut $0.1918$ of the text the test rejects $58.3$ percent of the samples from an exponential law.
 :::
 
 ::: solution exr:dnkc-lean

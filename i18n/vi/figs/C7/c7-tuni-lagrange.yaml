@@ -1,0 +1,5 @@
+# The labels of figs/C7/c7-tuni-lagrange.py in Vietnamese.
+relaxation: 'nới lỏng'
+best: 'tốt nhất'
+alt:
+  c7-tuni-lagrange: 'Một mặt phẳng với giá từ 0 đến 5 và cận từ 55 đến 85. Mười một đường thẳng mảnh. Đường biên trên vẽ đậm đi từ (0, 78) đến (1/4, 76.75), rồi đi xuống đến một chấm đặc tại (3, 74), rồi đi lên đến (5, 80). Một đường nằm ngang nét đứt ở 78.8 có nhãn nới lỏng, và một đường chấm nằm ngang ở 65 có nhãn tốt nhất.'
