@@ -208,7 +208,7 @@ year: 4
 prereqs: [T4, P1]
 pages: 518
 msc: [94A, 11T, 68P]
-status: writing
+status: released
 ```
 
 **Why read it.** Cryptography turns hard problems of number theory and lattices into secure communication, and it states security as a theorem: breaking the scheme is as hard as solving a known hard problem. This volume teaches the definitions, the reductions and the standard schemes, up to the post-quantum standards of 2024.

@@ -2374,7 +2374,7 @@ volumes:
     budget: 518
     prerequisites: [T4, P1]
     msc: ["94A", "11T", "68P"]
-    status: writing
+    status: released
   - code: C10
     title: Numerical PDE
     slug: numerical-pde
