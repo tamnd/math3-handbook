@@ -1,0 +1,5 @@
+# The labels of figs/F8/f8-omty-opening.py in Vietnamese.
+'nonstandard elements': 'các phần tử không chuẩn'
+'standard part': 'phần chuẩn'
+alt:
+  f8-omty-opening: "Một hàng gồm bảy chấm có nhãn từ 0 đến 6, là các giá trị của các số hạng số, tiếp theo là ba chấm nhỏ. Ở bên phải, nằm trên tất cả các chấm ấy theo thứ tự, có một đám mây tô màu chứa thêm nhiều chấm. Đám mây có nhãn “các phần tử không chuẩn”."
