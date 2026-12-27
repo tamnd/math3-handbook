@@ -93,7 +93,7 @@ So no number realizes $D$, and by @thm:dial-realizability $\mathsf{HA}$ does not
 :::
 
 ::: pitfall pit:dial-realized-true (Realized is not the same as true)
-The sentence $\neg D$ is realized, and it is false in the numbers. So "realized" does not mean "true". It means "true if all evidence must be computable". For sentences without $\rightarrow$, $\neg$ and $\forall$ the two agree. If you want both at once, change clause 4: a realizer of $A \rightarrow B$ must be as above, and in addition $A \rightarrow B$ must be true. @exr:dial-disjunction-property uses this version.
+The sentence $\neg D$ is realized, and it is false in the numbers. So "realized" does not mean "true". It means "true if all evidence must be computable". For sentences without $\rightarrow$, $\neg$ and $\forall$ the two agree. If you want both at once, change clause 4: a realizer of $A \rightarrow B$ must be as above, and in addition $A \rightarrow B$ must be true. @exr:dial-disjunction-property uses a stronger version, in which $\mathsf{HA}$ must prove $A \rightarrow B$.
 :::
 
 ::: check chk:dial-realizability
