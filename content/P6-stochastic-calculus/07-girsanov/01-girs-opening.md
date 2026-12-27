@@ -13,7 +13,7 @@ $$ \mathbb{P}\Big( \sup_{t \ge 0} X_t \ge 1 \Big) = \mathbb{E} \, e^{-1/2 - T_1/
 @fig:girs-reweight shows the weights. A path that reaches $1$ late gets a small weight, and a path that never reaches it gets none.
 
 ::: figure fig:girs-reweight {fig=p6-girs-reweight width=0.95}
-(a) Twenty paths of $B$ without drift on $[0, 20]$ and the level $1$. Each path that reaches $1$ is drawn darker the larger its weight $e^{-1/2 - T_1/8}$, and the paths that stay below $1$ are light grey. (b) The weight $e^{-1/2 - \tau/8}$ against the passage time $\tau$, from $e^{-1/2} = 0.6065$ at $\tau = 0$, with the passage times of the paths of (a) marked on the curve.
+(a) Twenty paths of $B$ without drift on $[0, 20]$ and the level $1$. Each path that reaches $1$ is drawn darker and thicker the larger its weight $e^{-1/2 - T_1/8}$, and the paths that stay below $1$ are light grey. (b) The weight $e^{-1/2 - \tau/8}$ against the passage time $\tau$, from $e^{-1/2} = 0.6065$ at $\tau = 0$, with the passage times of the paths of (a) marked on the curve.
 :::
 
 ::: example ex:girs-opening-weights (Two estimates of the same probability)

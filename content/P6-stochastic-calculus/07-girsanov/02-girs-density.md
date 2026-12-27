@@ -17,7 +17,7 @@ $$ Z_t = e^{\theta B_t - \theta^2 T/2} \, \mathbb{E} \, e^{\theta (B_T - B_t)} =
 :::
 
 ::: figure fig:girs-density-process {fig=p6-girs-density-process width=0.95}
-(a) Twenty paths of the density process $Z_t = e^{B_t - t/2}$ of @ex:girs-density-drift on $[0, 4]$, on a logarithmic scale, with the median $e^{-t/2}$ (dashed). (b) The mean of $Z_t$ over $2000$ paths, which stays near $1$, and the share of these paths with $Z_t < 1$, which grows to $0.84$ at $t = 4$.
+(a) Twenty paths of the density process $Z_t = e^{B_t - t/2}$ of @ex:girs-density-drift on $[0, 4]$, on a logarithmic scale, with the median $e^{-t/2}$ (dashed). (b) The mean of $Z_t$ over $2000$ paths (solid), which stays near $1$, and the share of these paths with $Z_t < 1$ (dotted), which grows to $0.84$ at $t = 4$.
 :::
 
 Conditional means under $\mathbb{Q}$ are conditional means under $\mathbb{P}$, weighted by the density.

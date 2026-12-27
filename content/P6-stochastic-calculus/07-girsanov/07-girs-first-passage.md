@@ -19,7 +19,7 @@ $$ \mu a - \frac{\mu^2 t}{2} - \frac{a^2}{2t} = -\frac{a^2 - 2 \mu a t + \mu^2 t
 For $\mu \ge 0$ the integrand of @eq:girs-inverse-gaussian is a probability density on $(0, \infty)$, by the next proposition. For $\mu > 0$ it is the **inverse Gaussian distribution** with the parameters $a$ and $\mu$. Its mean is $a/\mu$ and its variance $a/\mu^3$ (@exr:girs-ig-moments): the time to cover the distance $a$ at the speed $\mu$, with a spread that grows as the speed falls. @fig:girs-inverse-gaussian compares the densities for three drifts.
 
 ::: figure fig:girs-inverse-gaussian {fig=p6-girs-inverse-gaussian width=0.95}
-The densities of $T_1$ from @eq:girs-inverse-gaussian on $(0, 6]$ for the drifts $\mu = 0$, $0.5$ and $1$. For $\mu = 0$ the density decays like $t^{-3/2}$ and the mean is infinite; for $\mu = 0.5$ and $\mu = 1$ the means are $2$ and $1$.
+The densities of $T_1$ from @eq:girs-inverse-gaussian on $(0, 6]$ for the drifts $\mu = 0$ (dotted), $0.5$ (dashed) and $1$ (solid). For $\mu = 0$ the density decays like $t^{-3/2}$ and the mean is infinite; for $\mu = 0.5$ and $\mu = 1$ the means are $2$ and $1$.
 :::
 
 ::: proposition prop:girs-negative-drift (Will the level be reached?)
