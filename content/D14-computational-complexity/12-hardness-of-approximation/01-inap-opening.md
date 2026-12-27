@@ -20,10 +20,6 @@ Now the three ask for less. The solution need not be the best one, but it must c
 
 @fig:inap-scale puts these problems and some others on one line. The number is the part of the best value that is reached. For a problem in which small values are good, we divide the other way: a tour with twice the least length reaches the part $\frac12$.
 
-::: figure fig:inap-scale {fig=d14-inap-scale width=1}
-Seven problems and the part of the optimum. The dark bars show what an algorithm of this chapter or of an earlier book reaches. The hatched bars show what the results of this chapter exclude, if $\mathrm{P} \neq \mathrm{NP}$. For cliques and tours the part goes to $0$ for large inputs.
-:::
-
 What makes the difference? $\mathrm{NP}$-completeness is about one step: the value $k$ or the value $k - 1$. The usual reductions keep only this step. An algorithm that is wrong by one percent does not see it. To exclude such an algorithm we need a reduction that leads to two groups of instances with a wide gap between their values. The [[pcp-theorem|PCP theorem]] of Chapter 11 gives a first gap, for $3$-CNF formulas (@cor:pcpg-max-three-sat). In this chapter we carry the gap from problem to problem and make it wider on the way.
 
 ::: check chk:inap-opening
