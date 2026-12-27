@@ -12,6 +12,9 @@ $$\operatorname{Env}(A) = \{ (i, j) : f_i \le j < i \}.$$
 Its size is $\lvert \operatorname{Env}(A) \rvert = \sum_i (i - f_i)$, and the half-bandwidth is $\beta = \max_i (i - f_i)$.
 :::
 
+::: lean def:spm-envelope
+:::
+
 The envelope is also called the profile. Since $i - f_i \le \beta$, $\lvert \operatorname{Env}(A) \rvert \le n \beta$, and the envelope can be much smaller than the band. An envelope solver stores each row of $L$ from $f_i$ to $i$ as one contiguous piece, with no index for each entry.
 
 ::: theorem thm:spm-envelope-fill (Fill stays in the envelope)
@@ -20,6 +23,9 @@ Let $A$ be symmetric positive definite with $A = LL^{\mathsf T}$. If $l_{ij} \ne
 
 ::: proof
 Let $l_{ij} \ne 0$ with $j < i$. By @thm:spm-fill-path, $G(A)$ has a path $i, v_1, \dots, v_t = j$ with $v_s < j$ for $s < t$. Then $a_{i v_1} \ne 0$ and $v_1 \le j$, so $f_i \le j$. For the second part, $a_{i f_i} \ne 0$, and every nonzero of $A$ is a nonzero of $L$.
+:::
+
+::: lean thm:spm-envelope-fill
 :::
 
 So an envelope solver needs no symbolic phase beyond the numbers $f_i$. But it also stores the zeros of the envelope that do not fill.

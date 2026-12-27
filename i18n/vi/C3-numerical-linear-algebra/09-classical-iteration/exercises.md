@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C3-numerical-linear-algebra/09-classical-iteration/exercises.md
-source_hash: "c4cc856f"
+source_hash: "2a85ef3d"
 translator: agent
 reviewed_by: ""
 ---
@@ -96,6 +96,9 @@ Dùng gói `examples/C3/classical` hoặc chương trình của riêng bạn. V�
 
 ::: exercise exr:cit-lean-omega {level=2 lean=true}
 Trong Lean với Mathlib, chứng minh rằng $1 \le 2/(1 + \sqrt{1 - \rho^{2}}) < 2$ với mọi số thực $\rho$ với $0 \le \rho < 1$. Vậy $\omega_{\mathrm{opt}}$ nằm trong miền mà SOR có thể hội tụ.
+:::
+
+::: lean exr:cit-lean-omega
 :::
 
 ## Cùng trao đổi

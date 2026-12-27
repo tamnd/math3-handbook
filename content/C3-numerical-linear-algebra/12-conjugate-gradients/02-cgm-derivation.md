@@ -10,10 +10,16 @@ C1 introduced conjugate gradients as a better steepest descent, and A2 proved th
 Let $A$ be symmetric positive definite. The **energy norm** or **A-norm** of a vector $x$ is $\lVert x \rVert_A = (x^{\mathsf T} A x)^{1/2}$. It comes from the inner product $\langle x, y \rangle_A = x^{\mathsf T} A y$.
 :::
 
+::: lean def:cgm-energy-norm
+:::
+
 The name comes from mechanics. For $f(x) = \tfrac12 x^{\mathsf T} A x - b^{\mathsf T} x$, which is the energy of a discrete elastic system, $2(f(x) - f(x^{*})) = \lVert x - x^{*} \rVert_A^{2}$. So to make $\lVert x - x^{*} \rVert_A$ small is to make the energy small, and we can do it without knowing $x^{*}$.
 
 ::: definition def:cgm-conjugate (Conjugate directions)
 Two vectors $p$ and $q$ are **A-conjugate** when $p^{\mathsf T} A q = 0$, that is, when they are orthogonal in $\langle \cdot , \cdot \rangle_A$. Nonzero vectors $p_0, \dots, p_{k - 1}$ that are A-conjugate in pairs are **conjugate directions**.
+:::
+
+::: lean def:cgm-conjugate
 :::
 
 Conjugate directions are linearly independent, as any orthogonal set is. They make minimization in the energy norm a sum of one-dimensional problems.

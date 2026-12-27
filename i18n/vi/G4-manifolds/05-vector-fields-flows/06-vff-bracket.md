@@ -1,7 +1,7 @@
 ---
 title: Móc Lie
 source: content/G4-manifolds/05-vector-fields-flows/06-vff-bracket.md
-source_hash: "316b8c04"
+source_hash: "d935f1d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ [X, Y] f = X(Yf) - Y(Xf) . $$ {#eq:vff-bracket}
 
 Toán tử $[X, Y]$ tuyến tính, và nó tuân theo quy tắc tích: khi ta khai triển $X(Y(fg)) - Y(X(fg))$, các số hạng có một đạo hàm trên mỗi thừa số triệt tiêu nhau từng cặp, như @exr:vff-bracket-derivation yêu cầu bạn kiểm tra. Vậy theo @prop:vff-derivation, $[X, Y]$ là một trường vectơ trơn, gọi là **móc Lie của các trường vectơ** $X$ và $Y$. Tại một điểm, $[X, Y]_p f = X_p(Yf) - Y_p(Xf)$.
 
-::: proposition prop:vff-bracket-coordinates (Móc trong tọa độ) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:vff-bracket-coordinates (Móc trong tọa độ)
 Trong một bản đồ $(x^i)$ với $X = \sum_j X^j \, \partial/\partial x^j$ và $Y = \sum_j Y^j \, \partial/\partial x^j$,
 $$ [X, Y] = \sum_{i=1}^n \sum_{j=1}^n \Big( X^j \frac{\partial Y^i}{\partial x^j} - Y^j \frac{\partial X^i}{\partial x^j} \Big) \frac{\partial}{\partial x^i} . $$ {#eq:vff-bracket-coordinates}
 Với các trường trên một tập mở của $\mathbb{R}^n$, viết như các ánh xạ vào $\mathbb{R}^n$, công thức này là $[X, Y] = DY \, X - DX \, Y$.
@@ -28,6 +28,9 @@ Với các trường trên một tập mở của $\mathbb{R}^n$, viết như c�
 
 ::: proof
 Theo @eq:tgt-components, thành phần thứ $i$ của $[X, Y]$ là $[X, Y] x^i = X(Y^i) - Y(X^i)$, và $X(Y^i) = \sum_j X^j \, \partial Y^i/\partial x^j$.
+:::
+
+::: lean prop:vff-bracket-coordinates
 :::
 
 Với $X = \partial/\partial x$ và $Y = x \, \partial/\partial y$, chỉ còn lại số hạng $X^1 \, \partial Y^2/\partial x = 1$, nên $[X, Y] = \partial/\partial y$, như ta đã tìm ở trên. Các trường tọa độ có móc bằng $0$: $[\partial/\partial x^i, \partial/\partial x^j] f = \partial_i \partial_j \hat{f} - \partial_j \partial_i \hat{f} = 0$.
@@ -62,7 +65,7 @@ Với một vi phôi, mục 4 nói rằng $F_*[X, Y] = [F_*X, F_*Y]$. Vậy móc
 
 Với $\mathbf{a} \in \mathbb{R}^3$, đặt $V_{\mathbf{a}}(\mathbf{x}) = \mathbf{a} \times \mathbf{x}$, [[cross-product|tích có hướng]] của A1. Nó là trường vận tốc của phép quay quanh trục $\mathbf{a}$, và nó tiếp xúc với $S^2$, vì $\mathbf{x} \cdot (\mathbf{a} \times \mathbf{x}) = 0$. Các trường của @ex:vff-sphere-rotation là $L_x = V_{\mathbf{e}_1} = (0, -z, y)$, $L_y = V_{\mathbf{e}_2} = (z, 0, -x)$ và $L_z = V_{\mathbf{e}_3} = (-y, x, 0)$.
 
-::: proposition prop:vff-rotation-brackets (Móc của các trường quay) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:vff-rotation-brackets (Móc của các trường quay)
 Với $\mathbf{a}, \mathbf{b} \in \mathbb{R}^3$, $[V_{\mathbf{a}}, V_{\mathbf{b}}] = -V_{\mathbf{a} \times \mathbf{b}}$ trên $\mathbb{R}^3$ và trên $S^2$. Nói riêng
 $$ [L_x, L_y] = -L_z , \qquad [L_y, L_z] = -L_x , \qquad [L_z, L_x] = -L_y . $$ {#eq:vff-rotation-brackets}
 :::
@@ -71,6 +74,9 @@ $$ [L_x, L_y] = -L_z , \qquad [L_y, L_z] = -L_x , \qquad [L_z, L_x] = -L_y . $$ 
 $V_{\mathbf{b}}$ tuyến tính, nên $DV_{\mathbf{b}} \, \mathbf{v} = \mathbf{b} \times \mathbf{v}$. Theo @prop:vff-bracket-coordinates,
 $$ [V_{\mathbf{a}}, V_{\mathbf{b}}](\mathbf{x}) = \mathbf{b} \times (\mathbf{a} \times \mathbf{x}) - \mathbf{a} \times (\mathbf{b} \times \mathbf{x}) . $$
 Tích có hướng tuân theo đồng nhất thức Jacobi của riêng nó, $\mathbf{a} \times (\mathbf{b} \times \mathbf{x}) + \mathbf{b} \times (\mathbf{x} \times \mathbf{a}) + \mathbf{x} \times (\mathbf{a} \times \mathbf{b}) = \mathbf{0}$, suy ra từ $\mathbf{a} \times (\mathbf{b} \times \mathbf{c}) = (\mathbf{a} \cdot \mathbf{c})\mathbf{b} - (\mathbf{a} \cdot \mathbf{b})\mathbf{c}$. Cùng với $\mathbf{x} \times \mathbf{a} = -\mathbf{a} \times \mathbf{x}$, nó cho $\mathbf{b} \times (\mathbf{a} \times \mathbf{x}) - \mathbf{a} \times (\mathbf{b} \times \mathbf{x}) = \mathbf{x} \times (\mathbf{a} \times \mathbf{b}) = -V_{\mathbf{a} \times \mathbf{b}}(\mathbf{x})$. Trên $S^2$, các trường liên hệ $\iota$ với các trường của $\mathbb{R}^3$, nên mục 4 của @thm:vff-bracket-jacobi chuyển kết quả sang.
+:::
+
+::: lean prop:vff-rotation-brackets
 :::
 
 Vậy móc của các trường quay là tích có hướng của các trục của chúng, sai khác một dấu. Các trường $L_x$, $L_y$, $L_z$ sinh ra một đại số Lie số chiều $3$ bên trong $\mathfrak{X}(S^2)$, đó là đại số Lie của nhóm quay $SO(3)$. Chương 12 gặp lại nó và giải thích dấu này.

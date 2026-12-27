@@ -79,6 +79,9 @@ Use the package `examples/C3/krylov` or your own program. Let $A$ be the 5-point
 In Lean with Mathlib, prove that $\det(T - \theta I) = 0$ for $T = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$ and $\theta \in \{1, 3\}$. These are the Ritz values of two Lanczos steps in @exr:arn-ritz-2x2.
 :::
 
+::: lean exr:arn-lean-det
+:::
+
 ## Talk about it
 
 - For twenty years the Lanczos process was thought unreliable because its vectors lose orthogonality. Paige showed that the loss signals convergence. When is a defect of a method also a source of information?

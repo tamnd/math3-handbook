@@ -1,7 +1,7 @@
 ---
 title: Tập bản đồ trơn
 source: content/G4-manifolds/01-smooth-manifolds/03-smf-atlases.md
-source_hash: "92cb0341"
+source_hash: "0fed541c"
 translator: agent
 reviewed_by: ""
 ---
@@ -127,12 +127,15 @@ Từ nay trở đi, một đa tạp có nghĩa là một đa tạp trơn, và m�
 
 ## Hai cấu trúc trên đường thẳng
 
-::: proposition prop:smf-cube-root (Bản đồ $t^3$) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:smf-cube-root (Bản đồ $t^3$)
 Các ánh xạ $\varphi(t) = t$ và $\psi(t) = t^3$ là các bản đồ của $\mathbb{R}$ với miền $\mathbb{R}$. Mỗi bản đồ tự nó là một tập bản đồ trơn, và hai bản đồ không tương thích trơn. Vậy chúng cho hai cấu trúc trơn khác nhau trên $\mathbb{R}$.
 :::
 
 ::: proof
 Ánh xạ $\psi$ là một song ánh liên tục của $\mathbb{R}$ với nghịch đảo liên tục $t \mapsto t^{1/3}$, nên nó là một phép đồng phôi, và $(\mathbb{R}, \psi)$ là một bản đồ. Một tập bản đồ chỉ có một bản đồ là một tập bản đồ trơn, vì ánh xạ chuyển từ một bản đồ sang chính nó là ánh xạ đồng nhất. Ánh xạ chuyển $\varphi \circ \psi^{-1}(t) = t^{1/3}$ có tỉ sai phân $h^{1/3}/h = h^{-2/3}$ tại $0$, không bị chặn khi $h \to 0$. Vậy nó không khả vi tại $0$, và hai bản đồ không tương thích. Theo @thm:smf-maximal-atlas, hai tập bản đồ tối đại là khác nhau.
+:::
+
+::: lean prop:smf-cube-root
 :::
 
 @fig:smf-cube-root cho thấy hai ánh xạ chuyển. Hàm căn bậc ba có tiếp tuyến thẳng đứng tại $0$. Hai cấu trúc là hai tập bản đồ khác nhau. Chương 2 chứng minh rằng ánh xạ $t \mapsto t^{1/3}$ là một vi phôi từ $\mathbb{R}$ với bản đồ $\psi$ sang $\mathbb{R}$ với bản đồ $\varphi$, nên hai đa tạp là như nhau sai khác một vi phôi.

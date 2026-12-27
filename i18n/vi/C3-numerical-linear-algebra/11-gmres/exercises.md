@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C3-numerical-linear-algebra/11-gmres/exercises.md
-source_hash: "2e7b8894"
+source_hash: "3544d12e"
 translator: agent
 reviewed_by: ""
 ---
@@ -116,6 +116,9 @@ Dùng gói `examples/C3/gmres` hoặc chương trình của riêng bạn. Cho $A
 
 ::: exercise exr:gmr-lean {level=2 lean=true}
 Trong Lean với Mathlib, chứng minh rằng $\lVert (1 - z / 2)^k \rVert \le (1/2)^k$ với mọi số phức $z$ có $\lVert z - 2 \rVert \le 1$ và mọi $k \in \mathbb{N}$. Đây là bước của @prop:gmr-disc với $c = 2$ và $\rho = 1$.
+:::
+
+::: lean exr:gmr-lean
 :::
 
 ## Cùng trao đổi

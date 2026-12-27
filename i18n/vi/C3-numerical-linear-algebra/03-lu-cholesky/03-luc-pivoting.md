@@ -1,7 +1,7 @@
 ---
 title: Chọn trụ một phần, kiểu quân xe và toàn phần
 source: content/C3-numerical-linear-algebra/03-lu-cholesky/03-luc-pivoting.md
-source_hash: "485ea67b"
+source_hash: "719eec7a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ chặn sự tăng trưởng của nó [@wilkinson1961]. Cận này cho $f(10) = 
 
 ::: definition def:luc-rook (Chọn trụ kiểu quân xe)
 Ở bước $k$ của phép khử, **chọn trụ kiểu quân xe** lấy làm phần tử trụ một phần tử của khối đang xử lý có giá trị tuyệt đối lớn nhất trong hàng của nó và cũng trong cột của nó trong khối. Nó tìm một phần tử như vậy bằng một phép tìm luân phiên giữa các cột và các hàng. Bắt đầu với cột $k$ và phần tử lớn nhất của nó. Rồi lấy phần tử lớn nhất trong hàng của phần tử đó, rồi phần tử lớn nhất trong cột của phần tử mới. Tiếp tục như vậy cho tới khi một phần tử là lớn nhất trong cả hàng lẫn cột của nó. Các hàng và cột được đổi chỗ để đưa phần tử trụ tới vị trí $(k, k)$. Vậy kết quả là $PAQ = LU$ như với chọn trụ toàn phần.
+:::
+
+::: lean def:luc-rook
 :::
 
 Tên gọi này đến từ cờ vua: phép tìm di chuyển như một quân xe. Phần tử trụ không nhất thiết là phần tử lớn nhất của khối. Dù vậy, các hệ số nhân trong cột của nó thỏa $\lvert l_{ik} \rvert \le 1$, như với chọn trụ một phần, và các tỉ số $u_{kj}/u_{kk}$ trong hàng của nó cũng có độ lớn không quá 1.

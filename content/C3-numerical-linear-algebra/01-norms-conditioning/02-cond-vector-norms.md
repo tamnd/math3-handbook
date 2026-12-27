@@ -12,6 +12,9 @@ $$ \lVert x \rVert_p = \Big( \sum_{i=1}^n |x_i|^p \Big)^{1/p} , $$ {#eq:cond-p-n
 and $\lVert x \rVert_\infty = \max_i |x_i|$.
 :::
 
+::: lean def:cond-p-norm
+:::
+
 Example: for $x = (3, -4, 12)$, $\lVert x \rVert_1 = 19$, $\lVert x \rVert_2 = \sqrt{169} = 13$ and $\lVert x \rVert_\infty = 12$. The test `TestPNorms` of the package `norms` checks these values with the function `PNorm`.
 
 The name $\lVert x \rVert_\infty$ fits, since $\lVert x \rVert_p \to \lVert x \rVert_\infty$ as $p \to \infty$. Indeed, if $m = \lVert x \rVert_\infty$, then $m \le \lVert x \rVert_p \le n^{1/p} m$, and $n^{1/p} \to 1$. For $p < 1$ the formula @eq:cond-p-norm does not give a norm: for $p = \frac12$ the vectors $e_1$ and $e_2$ have norm 1, but $e_1 + e_2$ has norm $(1 + 1)^2 = 4$.
@@ -44,6 +47,9 @@ Multiply by $\lVert x \rVert_p \, \lVert y \rVert_q$.
 For the equality, let $x \ne 0$ and $1 < p < \infty$, and put $y_i = x_i |x_i|^{p-2}$, with $y_i = 0$ when $x_i = 0$. Then $\bar y_i x_i = |x_i|^p$, so $y^* x = \lVert x \rVert_p^p$. Since $(p - 1) q = p$, $\lVert y \rVert_q = (\sum_i |x_i|^p)^{1/q} = \lVert x \rVert_p^{p/q}$, and $\lVert x \rVert_p \, \lVert y \rVert_q = \lVert x \rVert_p^{1 + p/q} = \lVert x \rVert_p^p$. For $p = 1$ take $y_i = x_i / |x_i|$, or $y_i = 0$ when $x_i = 0$. For $p = \infty$ take $y = e_k$, where $|x_k|$ is the largest modulus.
 :::
 
+::: lean thm:cond-holder
+:::
+
 For $p = 2$ this is the Cauchy-Schwarz inequality. The equality case gives a formula for the $p$-norm as a maximum:
 $$ \lVert x \rVert_p = \max_{\lVert y \rVert_q = 1} |y^* x| . $$ {#eq:cond-p-norm-max}
 For each $y$ the function $x \mapsto |y^* x|$ satisfies the triangle inequality, and a maximum of such functions does too. So $\lVert x + z \rVert_p \le \lVert x \rVert_p + \lVert z \rVert_p$, which is Minkowski's inequality, and the $p$-norm is a norm for every $p \ge 1$.
@@ -58,6 +64,9 @@ $$ \lVert y \rVert_D = \max_{x \ne 0} \frac{|y^* x|}{\lVert x \rVert} = \max_{\l
 A **dual vector** of $x \ne 0$ is a vector $y$ with $\lVert y \rVert_D = 1$ and $y^* x = \lVert x \rVert$.
 :::
 
+::: lean def:cond-dual-norm
+:::
+
 The maximum exists because the unit sphere of the norm is closed and bounded, as for the operator norm (@def:man-operator-norm). The dual norm is a norm: it is positive, since $|y^* y| > 0$ for $y \ne 0$, and it satisfies the triangle inequality as a maximum of the functions $y \mapsto |y^* x|$. The definition gives the general form of Hölder's inequality:
 $$ |y^* x| \le \lVert y \rVert_D \, \lVert x \rVert . $$ {#eq:cond-dual-holder}
 By @thm:cond-holder the dual of the $p$-norm is the $q$-norm. So the 1-norm and the $\infty$-norm are dual to each other, and the 2-norm is its own dual. The test `TestDualVector` checks the dual vectors of `DualVector` for $p = 1, 2, 3$ and $\infty$.
@@ -70,6 +79,9 @@ The dual of the dual norm is the original norm: $\lVert x \rVert_{DD} = \lVert x
 By @eq:cond-dual-holder, $|y^* x| \le \lVert y \rVert_D \, \lVert x \rVert$, so $\lVert x \rVert_{DD} \le \lVert x \rVert$. For the other inequality let $x \ne 0$ and $x_0 = x / \lVert x \rVert$. The unit ball $B$ of the norm is closed, convex and has $0$ as an interior point, and $x_0$ lies on its boundary. A closed convex set with an interior point has a supporting hyperplane at each point of its boundary [@hornjohnson2013, Section 5.5]. So there is a nonzero real linear function $\ell$ on $F^n$ with $\ell(z) \le \ell(x_0)$ for all $z \in B$. Every real linear function on $F^n$ has the form $\ell(z) = \operatorname{Re}(y^* z)$, and since $\ell(0) = 0 < \ell(x_0)$ we can scale $y$ so that $\ell(x_0) = 1$. For $z \in B$ choose $\theta$ with $e^{i\theta} y^* z = |y^* z|$. Then $e^{i\theta} z \in B$, and $|y^* z| = \ell(e^{i\theta} z) \le 1$. So $\lVert y \rVert_D \le 1$. Also $|y^* x_0| \le 1$ and $\operatorname{Re}(y^* x_0) = 1$, so $y^* x_0 = 1$, $\lVert y \rVert_D = 1$ and $y^* x = \lVert x \rVert$. This $y$ is a dual vector of $x$, and it shows $\lVert x \rVert_{DD} \ge \lVert x \rVert$.
 :::
 
+::: lean prop:cond-dual-dual
+:::
+
 Example: the dual vectors of $x = (3, -4, 12)$ are $y = (1, -1, 1)$ for the 1-norm, $y = x/13$ for the 2-norm, and $y = (0, 0, 1)$ for the $\infty$-norm. A dual vector need not be unique. For the $\infty$-norm and $x = (1, 1)$, every $y = (t, 1 - t)$ with $0 \le t \le 1$ is one.
 
 ## Absolute and monotone norms
@@ -78,6 +90,9 @@ The $p$-norms see only the moduli of the entries. Not every norm does: $\lVert x
 
 ::: definition def:cond-absolute-norm (Absolute and monotone norms)
 A norm on $F^n$ is **absolute** if $\lVert\, |x| \,\rVert = \lVert x \rVert$ for all $x$. It is **monotone** if $|x| \le |y|$ implies $\lVert x \rVert \le \lVert y \rVert$.
+:::
+
+::: lean def:cond-absolute-norm
 :::
 
 The $p$-norms are both, and Bauer, Stoer and Witzgall proved that the two properties are the same [@bauerstoerwitzgall1961]. A third form of the property, about diagonal matrices, is the one that later chapters use.

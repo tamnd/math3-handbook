@@ -1,7 +1,7 @@
 ---
 title: Miền giá trị số và tăng trưởng tạm thời
 source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/07-ept-field.md
-source_hash: "49443457"
+source_hash: "6cf625c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Các trị riêng quyết định $A^k$ và $e^{tA}$ khi $k$ và $t$ lớn, như
 $$ W(A) = \{ x^{*} A x : x \in \mathbb{C}^n, \ \lVert x \rVert = 1 \} . $$
 :::
 
+::: lean def:ept-field-of-values
+:::
+
 ::: proposition prop:ept-spectrum-in-field (Các tính chất cơ bản)
 Cho $A$ là một ma trận $n \times n$.
 
@@ -25,6 +28,9 @@ Cho $A$ là một ma trận $n \times n$.
 
 ::: proof
 Với một vectơ riêng đơn vị $x$ có $A x = \lambda x$, ta được $x^{*} A x = \lambda$, điều này chứng minh khẳng định thứ nhất. Các khẳng định còn lại là @exr:ept-field-basic.
+:::
+
+::: lean prop:ept-spectrum-in-field
 :::
 
 Với một ma trận $2 \times 2$, $W(A)$ có một mô tả chính xác.
