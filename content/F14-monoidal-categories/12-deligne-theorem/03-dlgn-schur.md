@@ -10,7 +10,7 @@ Let $\lambda \vdash n$ be a partition of $n$. The [[specht-module|Specht module]
 $$ K[S_n] \to \prod_{\lambda \vdash n} \operatorname{End}_K(S^\lambda) . $$ {#eq:dlgn-group-algebra}
 It is an isomorphism. For $K = \mathbb{C}$ this is @cor:artw-closed with @thm:ytab-irreducible. A matrix of rational numbers that is invertible over $\mathbb{C}$ is invertible over $\mathbb{Q}$, so the claim holds for $K = \mathbb{Q}$, and then for each field $K \supseteq \mathbb{Q}$.
 
-Choose a basis of each $S^\lambda$, and let $E^\lambda_{ij} \in K[S_n]$ be the element that acts as $0$ on $S^\mu$ for $\mu \neq \lambda$ and as a matrix unit on $S^\lambda$, with the entry 1 in row $i$ and column $j$. Then $e_\lambda = E^\lambda_{11}$ is an idempotent.
+Choose a basis of each $S^\lambda$, and let $E^\lambda_{ij} \in K[S_n]$ act on $S^\lambda$ as the matrix unit with entry 1 in row $i$ and column $j$. On $S^\mu$ for $\mu \neq \lambda$ it acts as $0$. Then $e_\lambda = E^\lambda_{11}$ is an idempotent.
 
 ::: definition def:dlgn-schur-functor (Schur functor)
 Let $\lambda \vdash n$. The **Schur functor** $S_\lambda \colon \mathcal{C} \to \mathcal{C}$ sends $X$ to the image $S_\lambda(X)$ of the idempotent $P(e_\lambda)$ on $X^{\otimes n}$. It sends $f \colon X \to Y$ to the restriction of $f^{\otimes n}$, which commutes with all $P_w$. For the empty partition $S_\varnothing(X) = I$.
