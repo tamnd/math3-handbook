@@ -27,7 +27,7 @@ For set cover we took families of $2n$ random sets on $n$ elements. Each element
 | 10 | 1.100 | 1.029 |
 | 20 | 1.160 | 1.682 |
 
-For small families the program often has an integer solution, and then rounding is perfect. For larger ones $f$ grows and with it the number of sets that pass the border $\frac1f$. Greedy stays within 16 percent of the bound, far below $H_k$.
+For small families the program often has an integer solution, and then rounding is perfect. For larger ones $f$ grows and with it the number of sets that pass the border $\frac1f$. On average greedy stays within 16 percent of the bound, far below $H_k$.
 
 ## The best known ratios
 
@@ -43,7 +43,7 @@ How far can one go? For each problem there are two questions: the best ratio of 
 | Facility location, metric | 1.488 [@li2013] | 1.463 [@guhakhuller1999] | stronger than P $\neq$ NP |
 | Jobs on machines | 2 (@thm:lpro-scheduling) | $\frac32$ [@lenstrashmoystardos1990] | P $\neq$ NP |
 
-The limit $\frac78 + \varepsilon$ is for clauses with exactly three literals. In the table $\varepsilon$ is any positive number. For vertex cover the older limit was 1.36 [@dinursafra2005]. Under the unique games conjecture, it has no ratio $2 - \varepsilon$ [@khotregev2008]. For facility location the hypothesis is that not all problems in NP can be solved in $n^{O(\log \log n)}$ steps. The volume D14 explains such limits.
+The limit $\frac78 + \varepsilon$ is for clauses with exactly three literals. There a larger ratio is better, and no polynomial algorithm reaches the limit. In the table $\varepsilon$ is any positive number. For vertex cover the older limit was 1.36 [@dinursafra2005]. Under the unique games conjecture, vertex cover has no ratio $2 - \varepsilon$ [@khotregev2008]. For facility location the hypothesis is that not all problems in NP can be solved in $n^{O(\log \log n)}$ steps. The volume D14 explains such limits.
 
 Three claims are from the last weeks before this chapter was written. We looked at them again on December 27, 2026. They were preprints without a referee, and nothing in this chapter uses them. A text of December 14, 2026 claims a ratio a little below $\ln 4$ for the Steiner tree [@hajiaghayi2026]. Another one, of December 17, claims 1.288 for the same problem [@lizeng2026]. A text of November 25 claims a ratio for facility location that comes down to the limit 1.463 of the table [@hajiaghayimahdian2026].
 

@@ -7642,6 +7642,7 @@
   home: C7/10-lp-rounding/07-lpro-facility
   prerequisites: [metric-space, primal-dual-method]
   mathlib: none
+# C7 Chapter 11 Cuts and semidefinite programs
 - id: vector-program
   term:
     en: vector program
