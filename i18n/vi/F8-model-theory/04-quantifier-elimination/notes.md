@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/F8-model-theory/04-quantifier-elimination/notes.md
-source_hash: "c9ef9306"
+source_hash: "cd594b62"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,8 +20,8 @@ Chương 5 khử lượng từ cho các trường đóng đại số, và Chươ
 
 ## Sách khác
 
-- [@marker2000]: các bài giảng trình bày phép khử lượng từ và tính đầy đủ theo mô hình trong vài trang, đọc miễn phí.
-- [@marker2002, Mục 3.1]: khử lượng từ trong một giáo trình sau đại học.
-- [@tentziegler2012, Chương 3]: các định lý bảo toàn, phép khử lượng từ và các ví dụ, trình bày ngắn gọn.
-- [@hodges1993, Mục 2.7 và 3.3]: phép khử lượng từ bằng công thức và bằng trò chơi; Chương 8 có các mô hình đóng tồn tại và tính đầy đủ theo mô hình.
-- [@mathlib2026]: định lý `dlo_isComplete` về các thứ tự trù mật, và `definable_iff_isSemilinearSet` về các số tự nhiên với phép cộng.
+- Các bài giảng trình bày phép khử lượng từ và tính đầy đủ theo mô hình trong vài trang, đọc miễn phí [@marker2000].
+- Phép khử lượng từ trong một giáo trình sau đại học [@marker2002, Mục 3.1].
+- Các định lý bảo toàn, phép khử lượng từ và các ví dụ, trình bày ngắn gọn [@tentziegler2012, Chương 3].
+- Phép khử lượng từ bằng công thức và bằng trò chơi [@hodges1993, Mục 2.7 và 3.3]; Chương 8 của sách này có các mô hình đóng tồn tại và tính đầy đủ theo mô hình.
+- Định lý `dlo_isComplete` về các thứ tự trù mật, và `definable_iff_isSemilinearSet` về các số tự nhiên với phép cộng [@mathlib2026].
