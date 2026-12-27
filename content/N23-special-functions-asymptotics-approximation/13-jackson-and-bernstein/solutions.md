@@ -200,7 +200,7 @@ Each term of the sum is a product of numbers that are not negative.
 ```lean
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Nat.Choose.Basic
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.Positivity
 
 theorem bernstein_nonneg {f : ℝ → ℝ} {n : ℕ} {x : ℝ}

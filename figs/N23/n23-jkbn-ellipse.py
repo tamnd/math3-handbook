@@ -24,8 +24,8 @@ ALT = ("Three ellipses around the same center, one inside the other, with two do
 
 @figure("n23-jkbn-ellipse", size=(4.77, 2.3), aspect="equal", alt=ALT)
 def ellipse(c):
-    c.axes(-1.3, 1.3, -0.56, 0.56, xlabel="", ylabel="", xticks=[-1, -0.5, 0.5, 1], yticks=[-0.4, -0.2, 0.2, 0.4], over=0.05, zero="",
-           origin=(0, 0))
+    c.axes(-1.3, 1.3, -0.56, 0.56, xlabel="", ylabel="", xticks=[-1, -0.5, 0, 0.5, 1], yticks=[-0.4, -0.2, 0, 0.2, 0.4], over=0.05, zero="",
+           origin=(-1.3, -0.56))
     for rho, color, dash, w in ((1.1, "series3", "dotted", 1.1), (RHO, "series1", None, 1.4), (1.5, "series2", "dashed", 1.1)):
         a, b = axes_of(rho)
         pts = [(a * math.cos(2 * math.pi * k / 200), b * math.sin(2 * math.pi * k / 200)) for k in range(200)]

@@ -31,8 +31,8 @@ assert pole(58) > 0.59 / 58 ** 3 and pole(62) < 0.59 / 62 ** 3
 
 ALT = ("The logarithm of the error over the logarithm of n, for n from 2 to 32. Two nearly parallel rows of dots with solid lines "
        "fall slowly, from about minus 0.9 and minus 1.0 to minus 2.1 and minus 2.2. A third row falls three times as fast, to minus "
-       "4.7. A dashed curve starts above all rows near minus 0.5, bends down, and crosses the two upper rows a little beyond the "
-       "middle between 10 and 32. It ends at about minus 3.1, far above the third row.")
+       "4.7. A dashed curve starts above all rows near minus 0.5, bends down, and crosses the two upper rows near n = 17 and n = 20. "
+       "It ends at about minus 3.1, far above the third row.")
 
 
 @figure("n23-jkbn-rates", size=(4.77, 2.9), aspect="auto", alt=ALT)
