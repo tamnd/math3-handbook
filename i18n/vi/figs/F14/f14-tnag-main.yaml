@@ -1,0 +1,9 @@
+# The labels of figs/F14/f14-tnag-main.py in Vietnamese.
+'$\mathcal{C} \text{ abelian}$': '$\mathcal{C} \text{ abel}, \ \omega$'
+'$\omega \text{ exact, faithful}$': '$\text{khớp, trung thành}$'
+'$\text{coalgebra } B$': '$\text{đối đại số } B$'
+'$\text{product, unit}$': '$\text{tích, đơn vị}$'
+'$B \text{ bialgebra}$': '$B \text{ là song đại số}$'
+'$\text{antipode } S$': '$\text{ánh xạ đối cực } S$'
+alt:
+  f14-tnag-main: "Hai hàng, mỗi hàng bốn hộp, với một mũi tên từ mỗi hộp phía trên đến hộp phía dưới nó. Phạm trù C abel với omega khớp và trung thành cho ta đối đại số B với Delta và epsilon. Tích tensor X tensor Y và vật đơn vị I cho ta phép nhân và đơn vị, nên B là một song đại số. Phép đối xứng sigma cho ta ab = ba. Vật đối ngẫu của X cho ta ánh xạ đối cực S. Các mũi tên đi dọc theo hàng dưới đến một hộp cuối cùng với nhóm G và O(G) = B."

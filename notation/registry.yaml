@@ -1986,6 +1986,9 @@ symbols:
     meaning: the difference of two sets, the elements of the first that are not in the second
     concept: set-difference
     volume: F1
+    local:
+      - scope: C7/08-matroids
+        meaning: 'the deletion of a set of elements of a matroid, as M \setminus S'
   - latex: '.^{c}'
     meaning: the complement of a set in the universal set
     concept: complement
@@ -2004,6 +2007,8 @@ symbols:
       - scope: P5/12-multiuser-channels
         meaning: 'the pentagon of the pairs of rates with the three bounds a, b and c, as \mathcal{P}(a, b, c)'
         concept: capacity-region
+      - scope: P7/08-minimax-bounds
+        meaning: 'the set of the probability densities in the Hölder class, as \mathcal{P}(\beta, L)'
   - latex: '\neg .'
     meaning: not, the negation of a statement
     concept: negation
@@ -2037,6 +2042,8 @@ symbols:
         meaning: the family of the unions S \cup T of a set S of one family and a set T of another
       - scope: N16/08-entropy
         meaning: 'the join of two partitions, as \xi \vee \eta, and the σ-algebra that two σ-algebras generate'
+      - scope: C7/08-matroids
+        meaning: 'the union of matroids, as M_1 \vee M_2'
   - latex: '. \Rightarrow .'
     meaning: if ... then, the implication between two statements
     concept: implication
@@ -3010,6 +3017,9 @@ symbols:
         meaning: the diagonal matrix of the canonical angles between two subspaces, as Theta(X, Y)
       - scope: N20/11-minimizing-hypersurfaces
         meaning: 'the density of the boundary of a set E at a point x, as \Theta(E, x)'
+      - scope: P7/08-minimax-bounds
+        meaning: 'the Sobolev ellipsoid with the exponent \beta and the size Q, as \Theta(\beta, Q)'
+        concept: sobolev-ellipsoid
   # N1 Calculus, Chapter 14
   - latex: '\lVert . \rVert_{.}'
     meaning: the uniform norm of a bounded function g on a set D, as \lVert g \rVert_D, the supremum of |g(x)| over x in D
@@ -3642,6 +3652,8 @@ symbols:
         meaning: 'the logarithmic capacity of a closed curve \Gamma, as c(\Gamma)'
       - scope: F13/04-gentzen
         meaning: 'a bound for the cut rank of the derivation with the name h, as c(h)'
+      - scope: C7/08-matroids
+        meaning: 'the number of components of the graph (V, S), as c(S)'
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -7858,6 +7870,9 @@ symbols:
         meaning: 'the effective rank of the matrix \Sigma, its trace over its norm, as r(\Sigma)'
       - scope: P8/12-generic-chaining
         meaning: 'the largest length in a set T, as r(T), and the effective rank of a matrix \Sigma, its trace over its norm, as r(\Sigma)'
+      - scope: C7/08-matroids
+        meaning: 'the rank of a set S of elements of a matroid, the largest size of an independent subset, as r(S)'
+        concept: matroid-rank-function
   - latex: '\operatorname{BetaBin}(.)'
     meaning: the beta-binomial law with m trials and the parameters a and b
     concept: beta-binomial-distribution
@@ -8642,6 +8657,9 @@ symbols:
     meaning: the complete development of M, with every redex of M contracted
     concept: complete-development
     volume: F7
+    local:
+      - scope: C7/08-matroids
+        meaning: 'the dual matroid of a matroid M'
   - latex: '\ulcorner . \urcorner'
     meaning: the translation of a named λ-term to de Bruijn indices
     concept: de-bruijn-index
@@ -9402,6 +9420,8 @@ symbols:
         meaning: the soundness error
       - scope: C7/05-weighted-matchings
         meaning: 'the change of the dual solution in one round'
+      - scope: P7/08-minimax-bounds
+        meaning: 'the noise level of the sequence model, and in the section on privacy the level of local differential privacy'
   - latex: 'G^{\mathrm{ab}}'
     meaning: the abelianization of a group G, its quotient by the commutator subgroup
     concept: abelianization
@@ -9576,6 +9596,9 @@ symbols:
     meaning: the most ones that a machine with n states leaves on halting
     concept: busy-beaver-function
     volume: F5
+    local:
+      - scope: P7/08-minimax-bounds
+        meaning: 'the Hölder class of the functions with the smoothness \beta and the constant L, as \Sigma(\beta, L)'
   # G4 Manifolds, Chapter 3
   - latex: '\operatorname{rank}_{p} F'
     meaning: the rank of a smooth map F at a point p, the rank of its differential dF_p
@@ -10345,6 +10368,8 @@ symbols:
         meaning: 'the kernel 2k(v) - k(v - 1) - k(v - \sqrt{2}) in the proof of the prime number theorem'
       - scope: N24/05-boundary-integral-equations
         meaning: 'the operator with the kernel of the double layer potential on a curve, the Neumann-Poincaré operator'
+      - scope: P7/08-minimax-bounds
+        meaning: 'a kernel for estimates of a density or of a regression function, or a bump in a lower bound'
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -13547,6 +13572,8 @@ symbols:
     local:
       - scope: S7/10-volume-of-boxes
         meaning: the length of a box
+      - scope: P7/08-minimax-bounds
+        meaning: 'the largest integer that is strictly smaller than \beta'
   - latex: '\mathbb{I}'
     meaning: the inertia tensor of a rigid body about the fixed point, in the body frame
     concept: inertia-tensor
@@ -19185,3 +19212,30 @@ symbols:
     meaning: 'the Cauchy integral of a density \varphi on a closed curve \Gamma, a function off \Gamma'
     concept: cauchy-type-integral
     volume: N24
+  # C7 Combinatorial Optimization, Chapter 8
+  - latex: 'S + e'
+    meaning: 'the set S together with the element e'
+    volume: C7
+  - latex: 'S - e'
+    meaning: 'the set S without the element e'
+    volume: C7
+  - latex: 'r^*(S)'
+    meaning: 'the rank of a set S in the dual matroid'
+    concept: dual-matroid
+    volume: C7
+  - latex: 'M / S'
+    meaning: 'the contraction of a set S of elements of the matroid M'
+    concept: matroid-minor
+    volume: C7
+  # P7 Mathematical Statistics, Chapter 8
+  - latex: 'P_\beta'
+    meaning: 'the constant of Pinsker for the Sobolev ellipsoid with the exponent \beta'
+    concept: pinsker-constant
+    volume: P7
+  - latex: 's_\lambda'
+    meaning: 'the soft threshold, which moves a number by \lambda in the direction of 0 and stops there'
+    volume: P7
+  - latex: '\mathrm{CV}(h)'
+    meaning: 'the criterion of cross-validation for the bandwidth h of a kernel density estimate'
+    concept: cross-validation
+    volume: P7

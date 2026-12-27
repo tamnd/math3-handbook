@@ -1,0 +1,20 @@
+code: A15
+title: Finite Group Theory
+slug: finite-group-theory
+level: graduate
+year: 5
+budget: 490
+prerequisites: [A8]
+lean_lib: A15
+chapters:
+  - 01-permutation-groups
+  - 02-p-groups
+  - 03-schur-zassenhaus-hall
+  - 04-transfer
+  - 05-fusion
+  - 06-frobenius-groups
+  - 07-fitting-subgroups
+  - 08-projective-special-linear
+  - 09-classical-groups
+  - 10-onan-scott
+  - 11-classification

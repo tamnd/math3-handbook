@@ -1,0 +1,6 @@
+# The labels of figs/F14/f14-tnag-functor.py in Vietnamese.
+'60 elements': '60 phần tử'
+'6 elements': '6 phần tử'
+'48 elements': '48 phần tử'
+alt:
+  f14-tnag-functor: "Phía trên: một hàng gồm ba đại số. Một mũi tên đi từ F_2 ở giữa đến F_4 ở bên trái, và giữa F_2 và F_2[e] ở bên phải có hai mũi tên, mỗi chiều một mũi tên. Dưới mỗi đại số là nhóm SL_2 tương ứng, được vẽ với một chấm cho mỗi phần tử: 60 chấm đối với F_4, 6 chấm đối với F_2, và 48 chấm xếp thành 6 cột, mỗi cột 8 chấm, đối với F_2[e]. Giữa các nhóm cũng có các mũi tên như thế. Trong các nhóm của F_4 và F_2[e], 6 chấm của ảnh của SL_2(F_2) được đánh dấu."
