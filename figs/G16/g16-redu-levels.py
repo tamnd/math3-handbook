@@ -1,4 +1,4 @@
-"""G16, Chapter 6, fig:redu-levels. The reduced spheres of a circle action on CP^2 at five levels, and their area.
+"""G16, Chapter 6, fig:redu-levels. The reduced spheres of a circle action on CP^2 at four levels, and their area.
 
 At the level t the reduced space is a sphere of area t, drawn with its radius, on one scale.
 The program asserts the areas and that the integral of t from 0 to pi is pi^2/2, the volume of CP^2.

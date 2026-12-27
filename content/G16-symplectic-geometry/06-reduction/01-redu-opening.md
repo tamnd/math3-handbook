@@ -36,7 +36,7 @@ The result is $T^*\mathbb{R}^3$ with its own canonical form, and the energy is a
 
 A field $\xi_M$ of a symmetry and its function $\mu_\xi$ belong together: $\omega(\xi_M, \cdot) = d\mu_\xi$. On the level of $\mu$ all the functions $\mu_\xi$ are constant. So for a vector $v$ tangent to the level
 $$ \omega(\xi_M, v) = d\mu_\xi(v) = 0 . $$ {#eq:redu-kernel}
-If the fields $\xi_M$ are tangent to the level, then they lie in the kernel of the restricted form. They have to go before the form can be symplectic. In linear algebra this is the passage from a coisotropic subspace $W$ to $W/W^\omega$ (@prop:slin-reduction). It takes $r$ dimensions away for the level and $r$ dimensions for the kernel. This answers the two questions of the introduction at each single point.
+If the fields $\xi_M$ are tangent to the level, then they lie in the kernel of the restricted form. They have to go before the form can be symplectic. In linear algebra this is the passage from a coisotropic subspace $W$ to $W/W^\omega$ (@prop:slin-reduction). It takes $\dim G$ dimensions away for the level and $\dim G$ for the kernel. This answers the two questions of the introduction at each single point.
 
 Two things are left to prove, and both are about the whole space and not about a point.
 

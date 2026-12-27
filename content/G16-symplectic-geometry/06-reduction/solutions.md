@@ -85,7 +85,7 @@ Rotate space such that $\eta = \ell e_3$. If $q \times p = \eta$, then $q$ and $
 $$ p = p_r\,\frac{q}{r} + \frac{\eta \times q}{r^2} . $$
 So $(r, \varphi, p_r)$ with $r > 0$ are coordinates on the level. The stabilizer $G_\eta$ consists of the rotations around $e_3$, which act freely by $\varphi \mapsto \varphi + \gamma$. So $(r, p_r)$ are coordinates on the quotient. The unit vector $\eta \times q/(\ell r)$ is the direction in which $\varphi$ grows. So on the level
 $$ \lambda = p \cdot dq = p_r\,dr + \ell\,d\varphi , \qquad \omega = -d\lambda = dr \wedge dp_r . $$
-The two parts of $p$ are orthogonal, so $\lvert p\rvert^2 = p_r^2 + \ell^2/r^2$. This gives the energy. The term $\ell^2/(2mr^2)$ keeps the body away from the center.
+The two parts of $p$ are orthogonal, so $\lvert p\rvert^2 = p_r^2 + \ell^2/r^2$. This gives the energy. The term $\ell^2/(2mr^2)$ pushes the body away from the center.
 :::
 
 ::: solution exr:redu-triangles
@@ -177,7 +177,7 @@ func SampleArea(rng *rand.Rand, l [4]float64, eps float64, n int) (float64, int)
 }
 ```
 
-It gives $A \approx 12.50$, and @eq:redu-diagonal-range gives $2\pi(3 - 1) = 4\pi \approx 12.57$. The error has two sources. About $4500$ samples count, so the statistical error is near one percent. The volume in the ball is not exactly proportional to $\varepsilon^3$, and this error falls with $\varepsilon$. A smaller $\varepsilon$ needs more samples.
+It gives $A \approx 12.50$, and @eq:redu-diagonal-range gives $2\pi(3 - 1) = 4\pi \approx 12.57$. The error has two sources. About $4500$ samples count, so the statistical error is near $1.5$ percent. The volume in the ball is not exactly proportional to $\varepsilon^3$, and this error falls with $\varepsilon$. A smaller $\varepsilon$ needs more samples.
 :::
 
 ::: solution exr:redu-lean-quotient

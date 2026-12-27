@@ -21,8 +21,8 @@ for m, n in zip(VALUES[:-1], VALUES[1:]):
 assert after(C) == 0
 
 ALT = ("Two panels. On the left a shaded ring with circles around a white disc whose boundary is an orange circle. On the "
-       "right the same circles, smaller, around an orange dot in a shaded disc. Below each picture there is an axis. On "
-       "the left it is a half line from 0 with a mark at c, on the right the part after c is thick.")
+       "right the same circles, smaller, around an orange dot in a shaded disc. Below each picture there is a half line "
+       "from 0 with a mark at c, and the part after c is thick.")
 
 
 @figure("g16-redu-cut", size=(5.0, 2.7), panels=2, alt=ALT)

@@ -43,7 +43,7 @@ Let $T^n$ act on $T^*T^n$ by lifted translations. Find all reduced spaces.
 :::
 
 ::: exercise exr:redu-ellipsoid {level=2}
-Let $C = \{ \pi\lvert z_1\rvert^2/a + \pi\lvert z_2\rvert^2/b = 1 \} \subset \mathbb{C}^2$ with $a/b$ irrational. Find the closure of each leaf of $C$. Show that the space of the leaves is not Hausdorff.
+Let $C = \{ \pi\lvert z_1\rvert^2/a + \pi\lvert z_2\rvert^2/b = 1 \} \subset \mathbb{C}^2$ with $a, b > 0$ and $a/b$ irrational. Find the closure of each leaf of $C$. Show that the space of the leaves is not Hausdorff.
 :::
 
 ::: exercise exr:redu-hopf-class {level=2}
@@ -62,7 +62,7 @@ Consider the polygons with four sides of length $1$. Show that $SO(3)$ acts free
 The circle acts on $T^*S^3$ by the lift of the action of @exr:redu-hopf-class. Show that the reduced space at the level $c$ is $T^*\mathbb{C}P^1$ with the form $\omega_{\mathrm{can}} + \frac c\pi\tau^*\omega_{\mathrm{FS}}$. Which function does $\frac12\lvert p\rvert^2$ become? For which $c$ is the form exact?
 :::
 
-::: exercise exr:redu-two-cuts {level=4 source=lerman1995}
+::: exercise exr:redu-two-cuts {level=3}
 Let $\mu([z]) = \pi\sum_{j \le n}\lvert z_j\rvert^2/\lvert z\rvert^2$ on $\mathbb{C}P^n$, and let $0 < c < \pi$.
 
 1. Find the circle action, and show that it is free where $0 < \mu < \pi$.

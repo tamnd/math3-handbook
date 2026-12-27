@@ -33,11 +33,11 @@ So $W$ is coisotropic, and $\omega(\xi_M, v) = 0$ for $v \in W$. Hence $\iota^*\
 The reduction of $\mathbb{C}^2$ by the circle. (a) The level $\mu = c$ in $\mathbb{C}^2$ is a sphere $S^3$, drawn as the space $\mathbb{R}^3$ with one point at infinity. The curves are orbits of the circle. Those of one color lie on one torus. (b) The quotient is a sphere of the area $c$. Each orbit is one point, and each torus is one circle of latitude.
 :::
 
-*What the proof needs.* The compactness of $G$ entered only through @thm:redu-quotient and @lem:redu-basic-forms. The theorem holds for any Lie group $G$ if it acts freely on $Z$, if $Z/G$ is a manifold, and if $\pi$ is a submersion with the orbits as fibers. This covers the translations of two bodies. Their quotient map is $(Q, r, p) \mapsto (r, p)$, and it is visibly a submersion.
+*What the proof needs.* The compactness of $G$ entered only through @thm:redu-quotient and @lem:redu-basic-forms. The theorem holds for any Lie group $G$ if it acts freely on $Z$, if $Z/G$ is a manifold, and if $\pi$ is a submersion with the orbits as fibers. This covers the translations of two bodies. Their quotient map is $(Q, r, p) \mapsto (r, p)$, and it is a submersion.
 
 ## Other central values
 
-Let $c \in \mathfrak{g}^*$ be fixed by the coadjoint action, so $g \cdot c = c$ for all $g \in G$. We call such a value *central*. Then $\mu - c$ is also an equivariant moment map. If $G$ acts freely on $\mu^{-1}(c)$, the theorem gives the reduced space at the level $c$,
+Let $c \in \mathfrak{g}^*$ be fixed by the coadjoint action, so $g \cdot c = c$ for all $g \in G$. We call such a value *central*. Then $\mu - c$ is also an equivariant moment map. If $G$ acts freely on the nonempty level $\mu^{-1}(c)$, the theorem gives the reduced space at the level $c$,
 $$ M//_c G = \mu^{-1}(c)/G . $$ {#eq:redu-central-level}
 If $G$ is a torus, or any commutative group, then each $c$ is central. For $G = SO(3)$ only $c = 0$ is central, and @sec:redu-stages treats the other values.
 

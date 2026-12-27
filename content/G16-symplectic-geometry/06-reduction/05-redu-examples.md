@@ -7,7 +7,7 @@ We reduce spaces of matrices, a cotangent bundle and a product of spheres. The l
 ## Grassmannians
 
 ::: example ex:redu-grassmannian (Planes as a reduced space)
-The group $U(k)$ acts on the space $\mathbb{C}^{n \times k}$ of the $n \times k$ matrices by $g \cdot Z = Zg^{-1}$, with the moment map $\mu(Z) = -Z^*Z$ (@ex:momt-unitary). The coadjoint action is the conjugation of Hermitian matrices, so $-I$ is a central value. Its level is $\{ Z : Z^*Z = I \}$, the set of the matrices with orthonormal columns. If $Zg^{-1} = Z$, then multiplication by $Z^*$ gives $g = I$. So the action on the level is free. Two such matrices have the same column space exactly if they lie in one orbit. So the reduced space is the set of the complex $k$-planes in $\mathbb{C}^n$, the [[grassmannian|Grassmannian]] $\operatorname{Gr}(k, n)$. Its dimension is $2nk - 2k^2 = 2k(n - k)$. For $k = 1$ this is $\mathbb{C}P^{n-1}$ with $\omega_{\mathrm{FS}}$, since the level is the unit sphere.
+Let $k \le n$. The group $U(k)$ acts on the space $\mathbb{C}^{n \times k}$ of the $n \times k$ matrices by $g \cdot Z = Zg^{-1}$, with the moment map $\mu(Z) = -Z^*Z$ (@ex:momt-unitary). The coadjoint action is the conjugation of Hermitian matrices, so $-I$ is a central value. Its level is $\{ Z : Z^*Z = I \}$, the set of the matrices with orthonormal columns. If $Zg^{-1} = Z$, then multiplication by $Z^*$ gives $g = I$. So the action on the level is free. Two such matrices have the same column space exactly if they lie in one orbit. So the reduced space is the set of the complex $k$-planes in $\mathbb{C}^n$, the [[grassmannian|Grassmannian]] $\operatorname{Gr}(k, n)$. Its dimension is $2nk - 2k^2 = 2k(n - k)$. For $k = 1$ this is $\mathbb{C}P^{n-1}$ with $\omega_{\mathrm{FS}}$, since the level is the unit sphere.
 :::
 
 ## Cotangent bundles
@@ -30,7 +30,7 @@ $$ \bar\lambda(d\Psi\,a) = \bar p(d\bar\tau\,d\Psi\,a) = \bar p(d\rho\,d\tau\,a)
 This is @eq:redu-cotangent. We apply $-d$ to it. The form that $-d\bar\lambda$ gives on the quotient satisfies @eq:redu-reduced-form, so it is the reduced form.
 :::
 
-The two bodies of @sec:redu-opening are the case $Q = \mathbb{R}^6$ with the translations, and $Q/G = \mathbb{R}^3$ is the space of the relative positions. If $G$ acts on itself by left translations, the quotient is a point, so $T^*G//G$ is a point.
+The two bodies of @sec:redu-opening are like the case $Q = \mathbb{R}^6$ with the translations, and $Q/G = \mathbb{R}^3$ is the space of the relative positions. The group is not compact, but the same proof holds. If $G$ acts on itself by left translations, the quotient is a point, so $T^*G//G$ is a point.
 
 ## Polygons in space
 
@@ -56,7 +56,7 @@ Along this flow $m$ and $w$ are constant, so the flow is the rotation around $w$
 
 *The values.* For a length $d > 0$ of the diagonal there is a triangle with the sides $l_1, l_2, d$ and one with the sides $l_3, l_4, d$ exactly if $d$ lies in $[a, b]$. Here $a > 0$, and $a < b$: if $a = b$, then $l_1 + l_2 = \lvert l_3 - l_4\rvert$ or $l_3 + l_4 = \lvert l_1 - l_2\rvert$, which we excluded. Up to a rotation of space, each triangle is determined by its sides, and a pair of triangles is determined by $d$ and the angle between their planes. If $a < d < b$, no triangle is flat. So the polygons over $d$ are one orbit of the flow @eq:redu-bending. A rotation that keeps $u_3$ and $u_4$ is $I$, so the period on this orbit is $2\pi$ and not less. If $d = a$ or $d = b$, exactly one of the triangles is flat, since the polygon does not lie on a line. Then turning it changes nothing, and there is one point $x_a$ over $a$ and one point $x_b$ over $b$.
 
-*Coordinates.* So $\operatorname{Pol}$ is a compact surface with an action of the circle $\mathbb{R}/2\pi\mathbb{Z}$, free apart from the fixed points $x_a$ and $x_b$, whose Hamiltonian is $d$. By the equivariant Darboux theorem of @sec:darb-tubular there are Darboux coordinates $z$ near $x_a$ in which the circle acts by rotations. The action is free for $z \ne 0$ and $d$ has its minimum at $x_a$, so $d = a + \frac12\lvert z\rvert^2$. In the same way $d = b - \frac12\lvert z\rvert^2$ near $x_b$. Take an invariant metric that is the usual one in the coordinates $z$ near both points. Let $Y$ be the gradient of $d$, divided by its squared length. So $dd(Y) = 1$, and near the two points $Y$ is radial. Start at one point with $a < d < b$, follow the flow of $Y$, and turn by the angle $\theta$ of the circle. Each level of $d$ is one free orbit, so $(\theta, d)$ are coordinates on $\operatorname{Pol}$ without $x_a$ and $x_b$. In them $\omega(\partial_\theta, Y) = dd(Y) = 1$, so
+*Coordinates.* So $\operatorname{Pol}$ is a compact surface with an action of the circle $\mathbb{R}/2\pi\mathbb{Z}$, free apart from the fixed points $x_a$ and $x_b$, whose Hamiltonian is $d$. By the equivariant Darboux theorem of @sec:darb-tubular there are Darboux coordinates $z$ near $x_a$ in which the circle acts linearly. It keeps a compatible inner product, so after a linear symplectic change it acts by rotations. The action is free for $z \ne 0$ and $d$ has its minimum at $x_a$, so $d = a + \frac12\lvert z\rvert^2$. In the same way $d = b - \frac12\lvert z\rvert^2$ near $x_b$. Take an invariant metric that is the usual one in the coordinates $z$ near both points. Let $Y$ be the gradient of $d$, divided by its squared length. So $dd(Y) = 1$, and near the two points $Y$ is radial. Start at one point with $a < d < b$, follow the flow of $Y$, and turn by the angle $\theta$ of the circle. Each level of $d$ is one free orbit, so $(\theta, d)$ are coordinates on $\operatorname{Pol}$ without $x_a$ and $x_b$. In them $\omega(\partial_\theta, Y) = dd(Y) = 1$, so
 $$ \omega = d\theta \wedge dd . $$ {#eq:redu-polygon-form}
 
 *The sphere.* The sphere of radius $R = \frac12(b - a)$ with the form of @ex:momt-so3 has the same description. Its Hamiltonian is the height plus $\frac12(a + b)$, and the meridians take the place of the curves of $Y$. We map the point with the coordinates $(\theta, d)$ to the point of the sphere with the same coordinates. This keeps the forms. Near an end both spaces have the coordinate $z$, its absolute value depends only on $d$, and its angle is $\theta$ up to a sign and a constant. So near the end the map is a rotation $z \mapsto e^{i\gamma}z$, and it is smooth there too. The area is $4\pi R = 2\pi(b - a)$.
@@ -67,14 +67,14 @@ The flow of @eq:redu-bending is the *bending flow*. It treats the diagonal as a 
 ::: example ex:redu-quadrilateral (A space of quadrilaterals)
 Take the sides $1$, $2$, $2$ and $2.5$ in this order. No choice of signs gives $0$, since $1 \pm 2 \pm 2$ is a whole number and $2.5$ is not. The first triangle allows $1 \le d \le 3$, the second allows $0.5 \le d \le 4.5$. So $d$ fills $[1, 3]$, and the space is a sphere of the area $4\pi$. At $d = 1$ and $d = 3$ the first triangle is flat. @fig:redu-quadrilateral shows the space.
 
-The other diagonal $\lvert u_2 + u_3\rvert$ has the range $[1.5, 3.5]$, from the triangles $2, 2, d$ and $2.5, 1, d$. The length of the range is $2$ again, as it must be, since the space is the same.
+The other diagonal $\lvert u_2 + u_3\rvert$ has the range $[1.5, 3.5]$, from the triangles $2, 2, d$ and $2.5, 1, d$. The length of the range is $2$ again.
 :::
 
 ::: figure fig:redu-quadrilateral {fig=g16-redu-quadrilateral width=1.0}
 (a) Quadrilaterals in space with the sides $1$, $2$, $2$, $2.5$ and the diagonal $d = 2$. The triangle of the sides $u_1$ and $u_2$ is bent around the dashed diagonal by the angles $0$, $\frac{\pi}{2}$, $\pi$ and $\frac{3\pi}{2}$. (b) The sphere of all shapes. The height is $d$, and the four shapes are four points of the circle $d = 2$. At the two poles the triangle with the sides $1$ and $2$ is flat.
 :::
 
-For five sides the space has dimension $4$. The lengths of two diagonals from one corner generate commuting flows where they are not $0$. For five equal sides a diagonal can have the length $0$. We only state what is known: the space is diffeomorphic to $S^2 \times S^2$, blown up at three points, and it admits no symplectic circle action [@hausmannknutson2000, Sections 1 and 2]. @sec:redu-cuts explains blow-ups.
+For five sides the space has dimension $4$. The lengths of two diagonals from one corner generate commuting flows where they are not $0$. For five equal sides a diagonal can have the length $0$. We only state what is known: the space is diffeomorphic to $S^2 \times S^2$, blown up at three points, and it admits no symplectic circle action [@hausmannknutson2000, Sections 1 to 3]. @sec:redu-cuts explains blow-ups.
 
 ::: check chk:redu-examples
 1. What is the reduced space at the level $-I$ in @ex:redu-grassmannian for $k = n$? And for $k > n$?
