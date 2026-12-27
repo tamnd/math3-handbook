@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:tnsf-sieve
-1. Với 495, phép thử chuyển làm được điều đó. Phép thử Sylow để lại cho mỗi số nguyên tố một ứng viên khác 1. Với $p = 11$, ứng viên duy nhất là 45, và $495/(45 \cdot 11) = 1$. Số $1001 = 7 \cdot 11 \cdot 13$ bị phép thử Sylow loại. Với $p = 13$, các ước của 77 là 1, 7, 11 và 77, và chỉ có 1 đồng dư với 1 modulo 13.
+1. Số 495 bị phép thử chuyển loại. Phép thử Sylow để lại cho mỗi số nguyên tố một ứng viên khác 1. Với $p = 11$, ứng viên duy nhất là 45, và $495/(45 \cdot 11) = 1$. Số $1001 = 7 \cdot 11 \cdot 13$ bị phép thử Sylow loại. Với $p = 13$, các ước của 77 là 1, 7, 11 và 77, và chỉ có 1 đồng dư với 1 modulo 13.
 2. Số nguyên tố 7. Ứng viên duy nhất là $d = 8$, và $56/(8 \cdot 7) = 1$.
 3. Ảnh của $G$ trong $S_d$ nằm trong $A_d$, vì $G$ không có nhóm con chỉ số 2. Với $n = 112$, số $d = 7$ cho $7! = 5040 = 45 \cdot 112$. Nhưng $7!/2 = 2520$ không phải là một bội của 112.
 :::
@@ -53,7 +53,7 @@ reviewed_by: ""
 ::: answer chk:tnsf-multiplier
 1. Không, nó có thương $\mathbb{Z}/3$. Đồng cấu là $x \mapsto (x, 1)$. Đồng cấu này không toàn ánh, và điều đó không mâu thuẫn với @thm:tnsf-universal, vì nhóm lớn hơn không hoàn hảo.
 2. Không. Các $p$-nhóm con Sylow của $G$ có cấp 1 hoặc $p$, nên chúng là cyclic. Theo phần 3 của @thm:tnsf-universal, $p$ không là ước của $|M(G)|$.
-3. Chỉ có $-1$. Trên $\mathbb{F}_5$, một ma trận $M$ với $M^2 = 1$ và định thức 1 là chéo hóa được và mỗi trị riêng của nó là 1 hoặc $-1$, và điều kiện về định thức chỉ để lại $1$ và $-1$. Một ma trận nằm trên một tích của hai chuyển vị rời nhau có $M^2 = \pm 1$. Nó không phải là 1 hay $-1$, nên $M^2 = -1$, và $M$ có cấp 4.
+3. Chỉ có $-1$. Trên $\mathbb{F}_5$, một ma trận $M$ với $M^2 = 1$ và định thức 1 là chéo hóa được, và mỗi trị riêng của nó là 1 hoặc $-1$. Điều kiện về định thức chỉ để lại hai ma trận $1$ và $-1$. Một ma trận nằm trên một tích của hai chuyển vị rời nhau có $M^2 = \pm 1$. Nó không phải là 1 hay $-1$, nên $M^2 = -1$, và $M$ có cấp 4.
 :::
 
 ::: answer chk:tnsf-computing

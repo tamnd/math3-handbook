@@ -10,9 +10,9 @@ Những số nào không quá 1000 có thể là cấp của một nhóm đơn k
 
 ## Các phép thử
 
-Cho $G$ là một nhóm đơn không abel cấp $n$. Với một ước nguyên tố $p$ của $n$, gọi $p^e$ là lũy thừa lớn nhất của $p$ trong $n$, và gọi $n_p$ là số các $p$-nhóm con Sylow. Một *ứng viên* cho $p$ là một ước $d$ của $n/p^e$ đồng dư với 1 modulo $p$. Theo @thm:syl-third, $n_p$ là một ứng viên, và $n_p \ne 1$ vì $G$ là nhóm đơn.
+Cho $G$ là một nhóm đơn không abel cấp $n$. Với một ước nguyên tố $p$ của $n$, gọi $p^e$ là lũy thừa lớn nhất của $p$ trong $n$, và gọi $n_p$ là số các $p$-nhóm con Sylow. Một *ứng viên* cho $p$ là một ước $d$ của $n/p^e$ sao cho $d$ đồng dư với 1 modulo $p$. Theo @thm:syl-third, $n_p$ là một ứng viên, và $n_p \ne 1$ vì $G$ là nhóm đơn.
 
-Còn một điều kiện nữa. Nhóm $G$ tác động lên $d = n_p$ các $p$-nhóm con Sylow của nó bằng phép liên hợp. Tác động này bắc cầu và $G$ là nhóm đơn, nên đồng cấu $G \to S_d$ là đơn ánh. Ảnh của nó nằm trong $A_d$, vì $G$ không có nhóm con nào chỉ số 2. Do đó $n$ là ước của $d!/2$. Điều tương tự đúng với mọi nhóm con chỉ số $d > 1$ trong $G$.
+Còn một điều kiện nữa. Nhóm $G$ có $d = n_p$ nhóm con Sylow ứng với $p$, và nó tác động lên chúng bằng phép liên hợp. Tác động này bắc cầu và $G$ là nhóm đơn, nên đồng cấu $G \to S_d$ là đơn ánh. Ảnh của nó nằm trong $A_d$, vì $G$ không có nhóm con nào chỉ số 2. Do đó $n$ là ước của $d!/2$. Điều tương tự đúng với mọi nhóm con chỉ số $d > 1$ trong $G$.
 
 ::: algorithm alg:tnsf-sieve (Cái sàng cho các cấp của các nhóm đơn) {lean="none: được kiểm tra bằng các phép kiểm thử Go"}
 Đầu vào: một số nguyên $n > 1$. Đầu ra: "bị loại" cùng với số thứ tự của một phép thử, hoặc "còn lại". Nếu $n$ bị loại, thì không có nhóm đơn không abel nào cấp $n$.
@@ -53,12 +53,12 @@ Các số từ 1 đến 1000 trong hai mươi hàng, mỗi hàng năm mươi s�
 Gần như mọi số đều bị hai phép thử đầu tiên loại, và ta thấy trong @fig:tnsf-sieve rằng phần còn lại là các số có nhiều ước. Một số có nhiều ước thì có nhiều ứng viên. Đó là lý do vì sao 60, 120, 180, 360, 420, 720 và 840 là khó.
 
 ::: example ex:tnsf-order-1092 (Một cấp còn lại vì có lý do)
-Với $n = 1092 = 4 \cdot 3 \cdot 7 \cdot 13$, ứng viên duy nhất cho $p = 13$ là $d = 14$, và cho $p = 7$ là $d = 78$. Với $p = 13$, ta được $n/(14 \cdot 13) = 6$. Ước chung lớn nhất của 6 và 12 là 6, và phép thử chuyển không cho biết gì. Với $p = 7$, ta được $n/(78 \cdot 7) = 2$, và ước chung lớn nhất của 2 và 6 là 2. Với $p = 3$, có năm ứng viên sau phép thử chỉ số, và với $d = 13$ số này là 28, với ước chung lớn nhất là 2. Với $p = 2$ và $d = 13$, ta so sánh 21 với $1 \cdot 3$ và được 3. Vậy 1092 vượt qua mọi phép thử. Nó phải vượt qua, vì $\mathrm{PSL}_2(13)$ là một nhóm đơn có cấp này. Trong nhóm đó, một 13-nhóm con Sylow có 14 liên hợp, với chuẩn hóa tử cấp 78.
+Với $n = 1092 = 4 \cdot 3 \cdot 7 \cdot 13$, ứng viên duy nhất cho $p = 13$ là $d = 14$, và cho $p = 7$ là $d = 78$. Với $p = 13$, ta được $n/(14 \cdot 13) = 6$. Ước chung lớn nhất của 6 và 12 là 6, và phép thử chuyển không cho biết gì. Với $p = 7$, ta được $n/(78 \cdot 7) = 2$, và ước chung lớn nhất của 2 và 6 là 2. Với $p = 3$, có năm ứng viên sau phép thử chỉ số, và với $d = 13$ ta được 28, với ước chung lớn nhất là 2. Với $p = 2$ và $d = 13$, ta so sánh 21 với $1 \cdot 3$ và được 3. Vậy 1092 vượt qua mọi phép thử. Nó phải vượt qua, vì $\mathrm{PSL}_2(13)$ là một nhóm đơn có cấp này. Trong nhóm đó, một 13-nhóm con Sylow có 14 liên hợp, với chuẩn hóa tử cấp 78.
 :::
 
 ## Các nhóm đơn cấp nhỏ
 
-Còn lại những gì giữa 60 và 168? Có một số trong danh sách là 60, và ở đó ta muốn biết chính nhóm ấy. Công cụ là một phát biểu về các nhóm thay phiên.
+Còn lại những gì giữa 60 và 168? Một số trong danh sách là 60, và với số này ta muốn biết đó là nhóm nào. Công cụ là một phát biểu về các nhóm thay phiên.
 
 ::: lemma lem:tnsf-index-six (Các nhóm con chỉ số n trong nhóm thay phiên) {lean="none: không có trong Mathlib dưới dạng này"}
 Cho $n \ge 5$, và cho $H$ là một nhóm con chỉ số $n$ trong $A_n$. Khi đó $H \cong A_{n-1}$.
@@ -94,7 +94,7 @@ Trong năm hàng đầu, $n$ không là ước của $d!/2$. Trong các hàng kh
 *Cấp 60.* Ở đây cũng có sáu 5-nhóm con Sylow. Vậy $G$ đẳng cấu với một nhóm con của $A_6$, lần này có chỉ số $360/60 = 6$. Theo @lem:tnsf-index-six, $G \cong A_5$.
 :::
 
-Số 168 là số đầu tiên mà với nó loại lập luận này không kết thúc ở một nhóm quen thuộc. Có tồn tại một nhóm đơn cấp 168, và Chương 8 chứng minh rằng nó là duy nhất, sai khác một đẳng cấu.
+Số 168 là số đầu tiên mà loại lập luận này không dẫn đến một nhóm quen thuộc. Có một nhóm đơn cấp 168, và Chương 8 chứng minh rằng nó là duy nhất, sai khác một đẳng cấu.
 
 ::: check chk:tnsf-sieve
 1. Áp dụng @alg:tnsf-sieve cho $n = 495$ và cho $n = 1001$. Phép thử nào loại chúng?

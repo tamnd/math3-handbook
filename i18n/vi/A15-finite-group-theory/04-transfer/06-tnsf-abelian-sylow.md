@@ -28,7 +28,7 @@ $$ {#eq:tnsf-power-mod}
 
 *Phần 1.* Vì $P$ là abel, $G' \le \ker V$. Vậy ta có các bao hàm $P \cap N' \le P \cap G' \le P \cap \ker V$. Cho $x \in P$ với $V(x) = 1$. Theo @eq:tnsf-power-mod, $x^k \in P \cap N'$. Vì $k$ nguyên tố cùng nhau với cấp của $x$, phần tử $x$ là một lũy thừa của $x^k$. Vậy $x \in P \cap N'$, và ba nhóm bằng nhau.
 
-*Ảnh giao hoán với $N$.* Cho $u \in N$ và $g \in G$, và cho $t_i$ là các phần tử đại diện với $gt_i = t_{i'}h_i$. Phép liên hợp bởi $u$ cho
+*Các phần tử của ảnh giao hoán với các phần tử của $N$.* Cho $u \in N$ và $g \in G$, và cho $t_i$ là các phần tử đại diện với $gt_i = t_{i'}h_i$. Phép liên hợp bởi $u$ cho
 $$
 ugu^{-1} \cdot ut_iu^{-1} = ut_{i'}u^{-1} \cdot uh_iu^{-1} .
 $$

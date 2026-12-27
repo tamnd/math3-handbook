@@ -14,7 +14,7 @@ Bây giờ cho $H$ là một $p$-nhóm con Sylow $P$ của một nhóm hữu h�
 Cho $p$ là một số nguyên tố và $G$ là một nhóm hữu hạn. Một **p-phần bù chuẩn tắc** của $G$ là một nhóm con chuẩn tắc $K$ sao cho $p$ không là ước của $|K|$ và $|G : K|$ là một lũy thừa của $p$.
 :::
 
-Nếu $P$ là một $p$-nhóm con Sylow, thì định nghĩa nói rằng $G = KP$ và $K \cap P = 1$. Vậy $G = K \rtimes P$, và $G/K \cong P$, xem @fig:tnsf-complement. Nhóm con $K$ gồm tất cả các phần tử của $G$ có cấp nguyên tố cùng nhau với $p$: một phần tử như thế có ảnh tầm thường trong $p$-nhóm $G/K$. Do đó có nhiều nhất một $p$-phần bù chuẩn tắc. Nếu nó tồn tại, hai phần tử có cấp nguyên tố cùng nhau với $p$ có tích cũng có cấp nguyên tố cùng nhau với $p$. Nếu $p$ không là ước của $|G|$, thì $K = G$.
+Nếu $P$ là một $p$-nhóm con Sylow, thì định nghĩa nói rằng $G = KP$ và $K \cap P = 1$. Vậy $G = K \rtimes P$, và $G/K \cong P$, xem @fig:tnsf-complement. Nhóm con $K$ gồm tất cả các phần tử của $G$ có cấp nguyên tố cùng nhau với $p$: một phần tử như thế có ảnh tầm thường trong $p$-nhóm $G/K$. Do đó có nhiều nhất một $p$-phần bù chuẩn tắc. Nếu nó tồn tại, thì tích của hai phần tử có cấp nguyên tố cùng nhau với $p$ cũng có cấp nguyên tố cùng nhau với $p$. Nếu $p$ không là ước của $|G|$, thì $K = G$.
 
 ::: figure fig:tnsf-complement {fig=a15-tnsf-complement width=0.85}
 2-phần bù chuẩn tắc $K = \langle r^2 \rangle$ của $G = D_6$. Mỗi cột là một lớp kề của $K$ và chứa đúng một phần tử của $P = \{1, r^3, s, r^3s\}$, nằm trong một ô được tô màu. Thương $G/K$, ở hàng bên dưới, là một bản sao của $P$.

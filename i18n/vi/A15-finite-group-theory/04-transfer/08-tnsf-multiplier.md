@@ -14,7 +14,7 @@ Nhóm $\mathrm{SL}_2(5)$ có cấp 120 và có tâm $\{1, -1\}$. Thương có c�
 Một **mở rộng tâm** của một nhóm $G$ là một đồng cấu toàn ánh $\pi : E \to G$ có hạt nhân nằm trong tâm của $E$.
 :::
 
-Với mỗi nhóm abel $Z$, phép chiếu $G \times Z \to G$ là một mở rộng tâm. Nó không cho ta biết điều gì mới về $G$. Trong một tích trực tiếp, $Z$ chỉ giao với nhóm con hoán tử $(G \times Z)' = G' \times 1$ tại 1. Trường hợp thú vị là trường hợp ngược lại, khi hạt nhân nằm trong $E'$.
+Với mỗi nhóm abel $Z$, phép chiếu $G \times Z \to G$ là một mở rộng tâm. Nó không cho ta biết điều gì mới về $G$. Trong một tích trực tiếp, giao của $Z$ với nhóm con hoán tử $(G \times Z)' = G' \times 1$ chỉ gồm 1. Trường hợp thú vị là trường hợp ngược lại, khi hạt nhân nằm trong $E'$.
 
 ::: theorem thm:tnsf-stem (Các nhóm con của tâm nằm trong nhóm con hoán tử) {lean="none: không có trong Mathlib"}
 Cho $E$ là một nhóm hữu hạn, cho $Z \le Z(E) \cap E'$, và cho $P$ là một $p$-nhóm con Sylow của $E$. Khi đó $Z \cap P \le P'$. Nói riêng, $p$ không là ước của $|Z|$ nếu $P$ là abel.
@@ -34,7 +34,7 @@ Với $E = \mathrm{SL}_2(5)$, 2-nhóm con Sylow là $Q_8$, và $Q_8' = \{1, -1\}
 Một nhóm $G$ là một **nhóm hoàn hảo** nếu $G = G'$.
 :::
 
-Mọi nhóm đơn không abel là hoàn hảo. Một nhóm giải được chỉ hoàn hảo khi nó tầm thường. Một đồng cấu từ một nhóm hoàn hảo đến một nhóm abel là tầm thường, và điều này làm cho các đồng cấu từ các nhóm hoàn hảo trở nên cứng: hai đồng cấu chỉ khác nhau bởi các phần tử nằm trong tâm thì bằng nhau. Ta dùng lập luận này nhiều lần, nên ta viết nó ra.
+Mọi nhóm đơn không abel đều hoàn hảo. Một nhóm giải được chỉ hoàn hảo khi nó tầm thường. Một đồng cấu từ một nhóm hoàn hảo đến một nhóm abel là tầm thường, và điều này làm cho các đồng cấu từ các nhóm hoàn hảo trở nên cứng: hai đồng cấu chỉ khác nhau bởi các phần tử nằm trong tâm thì bằng nhau. Ta dùng lập luận này nhiều lần, nên ta viết nó ra.
 
 ::: lemma lem:tnsf-perfect (Hai sự kiện về các nhóm hoàn hảo) {lean="none: hai sự kiện ngắn, không có trong Mathlib dưới dạng này"}
 Cho $\pi : E \to G$ là một mở rộng tâm.
@@ -78,7 +78,7 @@ Cho $\varepsilon : E \to G$ là một mở rộng tâm. Vì $F$ là tự do, v�
 Phía bên phải của @fig:tnsf-cover biểu diễn tính chất phổ dụng bằng một sơ đồ. Công thức $(R \cap F')/[F, R]$ có nghĩa với mọi nhóm $G$. Đó là công thức Hopf cho nhóm đồng điều $H_2(G, \mathbb{Z})$, @eq:grss-hopf, và người ta lấy nhóm này làm nhân tử Schur của $G$ nếu $G$ không hoàn hảo. Nói riêng, nhóm này không phụ thuộc vào cách chọn $F$ và $R$.
 
 ::: figure fig:tnsf-cover {fig=a15-tnsf-cover width=0.95}
-Bên trái: mở rộng $\mathrm{SL}_2(5) \to A_5$. Trên mỗi phần tử của $A_5$ có hai ma trận $M$ và $-M$. Với một phần tử cho mỗi cấp 1, 2, 3 và 5, các số là cấp của phần tử ấy và cấp của hai ma trận của nó. Bên phải: tính chất phổ dụng. Với mỗi mở rộng tâm $E$, có đúng một mũi tên nét đứt sao cho tam giác giao hoán.
+Bên trái: mở rộng $\mathrm{SL}_2(5) \to A_5$. Trên mỗi phần tử của $A_5$ có hai ma trận $M$ và $-M$. Với mỗi cấp 1, 2, 3 và 5, ta lấy một phần tử. Các số là cấp của phần tử ấy và cấp của hai ma trận của nó. Bên phải: tính chất phổ dụng. Với mỗi mở rộng tâm $E$, có đúng một mũi tên nét đứt sao cho tam giác giao hoán.
 :::
 
 ## Nhân tử của $A_5$
@@ -99,10 +99,10 @@ Cho $h$ là ma trận đường chéo với các phần tử $2$ và $2^{-1} = 3
 *Kết luận.* Theo phần 2 của @thm:tnsf-universal, có một đồng cấu toàn ánh $\hat G \to \mathrm{SL}_2(5)$ trên $A_5$. Vì $|\hat G| = 60\,|M| \le 120$, nó là một đẳng cấu.
 :::
 
-Vậy câu trả lời cho câu hỏi ở đầu mục là không: lớn gấp đôi là giới hạn. Nếu $E \to A_5$ là một mở rộng tâm với $E$ hoàn hảo, thì $E$ là $A_5$ hoặc $\mathrm{SL}_2(5)$. Một mở rộng tâm với $E$ không hoàn hảo có $E'$ là một trong hai nhóm này, theo @lem:tnsf-perfect, và $E$ là $E'$ nhân với một nhóm con của tâm.
+Vậy câu trả lời cho câu hỏi ở đầu mục là không: lớn gấp đôi là giới hạn. Nếu $E \to A_5$ là một mở rộng tâm với $E$ hoàn hảo, thì $E$ là $A_5$ hoặc $\mathrm{SL}_2(5)$. Một mở rộng tâm với $E$ không hoàn hảo có $E'$ là một trong hai nhóm này, theo @lem:tnsf-perfect, và $E$ là tích của $E'$ với một nhóm con của tâm.
 
 ::: check chk:tnsf-multiplier
 1. $\mathrm{SL}_2(5) \times \mathbb{Z}/3$ có hoàn hảo không? Mô tả đồng cấu trên $A_5$ từ $\hat G = \mathrm{SL}_2(5)$ đến nhóm này.
-2. Cho $G$ là một nhóm hoàn hảo hữu hạn có cấp không chia hết cho $p^2$. $p$ có thể là ước của $|M(G)|$ không?
+2. Cho $G$ là một nhóm hoàn hảo hữu hạn có cấp không chia hết cho $p^2$. Số $p$ có thể là ước của $|M(G)|$ không?
 3. Phần tử nào của $\mathrm{SL}_2(5)$ có cấp 2? Các phần tử nằm trên một tích của hai chuyển vị rời nhau trong $A_5$ có những cấp nào?
 :::

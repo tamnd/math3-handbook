@@ -25,7 +25,7 @@ Học xong chương này, bạn có thể:
 - tính phép chuyển của một phần tử từ các chu trình của nó trên các lớp kề của một nhóm con;
 - từ chuẩn hóa tử của một $p$-nhóm con Sylow, chứng minh một nhóm có một $p$-phần bù chuẩn tắc;
 - mô tả các nhóm có mọi nhóm con Sylow đều cyclic, và đếm các nhóm có cấp không có ước chính phương;
-- với nhiều số cho trước, xác định rằng không có nhóm đơn nào có cấp này;
+- với nhiều số, xác định rằng không có nhóm đơn nào có cấp là số ấy;
 - giải thích nhân tử Schur của một nhóm hoàn hảo là gì, và tìm nhân tử Schur của $A_5$.
 
 ## Kiến thức cần có

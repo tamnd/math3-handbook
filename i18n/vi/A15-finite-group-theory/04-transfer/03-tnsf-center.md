@@ -28,7 +28,7 @@ Cho $G$ là một nhóm hữu hạn với một nhóm con $Z$ nằm trong tâm s
 Theo định lý, $g \mapsto g^n$ là một đồng cấu $G \to Z$ với hạt nhân $K$. Trên $Z$ nó là song ánh, vì $n$ nguyên tố cùng nhau với $|Z|$. Vậy $Z \cap K = 1$, và đồng cấu là toàn ánh. Do đó $|G : K| = |Z|$ và $G = ZK$. Cả hai nhóm con đều chuẩn tắc.
 :::
 
-Chương 3 sẽ tìm $K$ như một phần bù (@thm:schz-abelian). Ở đây ta được nó như một hạt nhân, và nhờ vậy ta thấy ngay rằng nó chuẩn tắc.
+Theo Chương 3, ta tìm được $K$ như một phần bù (@thm:schz-abelian). Ở đây ta được nó như một hạt nhân, và nhờ vậy ta thấy ngay rằng nó chuẩn tắc.
 
 ## Khi tâm có chỉ số hữu hạn
 
@@ -41,7 +41,7 @@ Cho $G$ là một nhóm có tâm với chỉ số hữu hạn $n$. Khi đó nhó
 ::: proof
 Cho $Z = Z(G)$. Kế hoạch có hai bước. Thứ nhất, $G'$ được sinh bởi hữu hạn phần tử. Thứ hai, $G' \cap Z$ là một nhóm abel với hữu hạn phần tử sinh, trong đó mọi cấp đều là ước của $n$.
 
-*Hữu hạn hoán tử.* Nếu $z, z' \in Z$, thì $[xz, yz'] = [x, y]$. Vậy một hoán tử chỉ phụ thuộc vào hai lớp kề của $Z$, và có nhiều nhất $n^2$ hoán tử. Chúng sinh ra $G'$.
+*Chỉ có hữu hạn hoán tử.* Nếu $z, z' \in Z$, thì $[xz, yz'] = [x, y]$. Vậy một hoán tử chỉ phụ thuộc vào hai lớp kề của $Z$, và có nhiều nhất $n^2$ hoán tử. Chúng sinh ra $G'$.
 
 *Phần giao.* Cho $A = G' \cap Z$. Chỉ số của nó trong $G'$ nhiều nhất là $n$. Lấy một đồng cấu từ một nhóm tự do $F$ hạng hữu hạn lên $G'$. Nghịch ảnh của $A$ có chỉ số hữu hạn trong $F$, nên nó hữu hạn sinh theo @prop:pres-schreier-index. Do đó $A$ hữu hạn sinh.
 
@@ -95,7 +95,7 @@ Sáu phần tử khả nghịch modulo 7, xếp thành ba cặp $\{s, -s\}$. S�
 Cách làm này cũng dùng được cho một số nguyên tố tổng quát. Với $a = 2$, số $m$ đếm các $s \in S$ thỏa mãn $2s > (p-1)/2$. Với $p = 8k + 1$, $8k + 3$, $8k + 5$ và $8k + 7$, số này lần lượt là $2k$, $2k + 1$, $2k + 1$ và $2k + 2$. Do đó nó chẵn khi và chỉ khi $p$ đồng dư với 1 hoặc 7 modulo 8. Vậy 2 là một bình phương modulo $p$ với đúng các số nguyên tố lẻ $p$ này.
 
 ::: check chk:tnsf-center
-1. Tâm của $D_4$ có cấp 2. @thm:tnsf-center cho đồng cấu nào từ $D_4$ đến tâm của nó? $g \mapsto g^2$ có là một đồng cấu không?
+1. Tâm của $D_4$ có cấp 2. @thm:tnsf-center cho đồng cấu nào từ $D_4$ đến tâm của nó? $g \mapsto g^2$ có phải cũng là một đồng cấu không?
 2. Dùng @prop:tnsf-gauss để xác định 5 có là một bình phương modulo 11 hay không.
 3. Tìm một nhóm $G$ với $|G : Z(G)| = 4$. @thm:tnsf-schur nói gì về các phần tử của $G'$, và chúng có những cấp nào?
 :::

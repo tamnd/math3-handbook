@@ -33,7 +33,7 @@ return v
 
 Để so sánh hai giá trị, ta phải xác định chúng có bằng nhau modulo $H'$ hay không. Để làm việc này, chương trình tính các phần tử sinh của $H'$, tức là các hoán tử của các phần tử sinh của $H$ cùng các liên hợp của chúng, cho đến khi không còn gì mới xuất hiện.
 
-Chương trình tìm một lớp kề bằng cách thử mọi $t_j$. Vậy một lần chạy tốn khoảng $n^2$ phép thử xem một hoán vị có nằm trong $H$ hay không. Điều này không có vấn đề gì với một chỉ số cỡ vài nghìn. Với các chỉ số lớn hơn, với mỗi lớp kề ta lưu một nhãn dễ tính. Nếu $H$ là nhóm con ổn định của một điểm, thì nhãn là ảnh của điểm này.
+Chương trình tìm một lớp kề bằng cách thử mọi $t_j$. Vậy một lần chạy tốn khoảng $n^2$ phép thử xem một hoán vị có nằm trong $H$ hay không. Điều này không có vấn đề gì với một chỉ số cỡ vài nghìn. Khi chỉ số lớn hơn, ta lưu cho mỗi lớp kề một nhãn dễ tính. Nếu $H$ là nhóm con ổn định của một điểm, thì nhãn là ảnh của điểm này.
 
 ## p-thương abel lớn nhất
 
@@ -68,7 +68,7 @@ Chương trình tìm một nhóm con Sylow bằng cách thêm các $p$-phần t�
 Trong $\mathrm{GL}_2(5)$, thương cấp 4 là định thức, với các giá trị trong $\mathbb{F}_5^\times$. Trong hàng cuối, $M_{11}$ là một nhóm các hoán vị của mười một điểm, một trong các nhóm Mathieu. Chương trình chỉ cho thấy rằng nhóm này không có nhóm con chuẩn tắc nào chỉ số 2. Để biết nó là nhóm đơn, cần các số nguyên tố khác và còn cần nhiều hơn thế, và Chương 11 chứng minh điều đó.
 
 ::: example ex:tnsf-gl25 (Định thức như một phép chuyển)
-Cho $G = \mathrm{GL}_2(5)$, và cho $Z$ là tâm của nó, gồm bốn ma trận vô hướng. Chỉ số là 120, và theo @thm:tnsf-center, phép chuyển là $g \mapsto g^{120}$. Mọi phần tử của $G$ có cấp là ước của 120, nên phép chuyển này tầm thường. Phép chuyển đến một 2-nhóm con Sylow tốt hơn nhiều: nó tìm được toàn bộ định thức. Phép chuyển đến một nhóm con nhỏ là một tích của nhiều nhân tử, và ở đây không còn lại gì từ chúng. @prop:tnsf-largest-quotient cần một chỉ số nguyên tố cùng nhau với $p$, và chỉ khi đó ánh xạ lũy thừa mới vô hại.
+Cho $G = \mathrm{GL}_2(5)$, và cho $Z$ là tâm của nó, gồm bốn ma trận vô hướng. Chỉ số là 120, và theo @thm:tnsf-center, phép chuyển là $g \mapsto g^{120}$. Mọi phần tử của $G$ có cấp là ước của 120, nên phép chuyển này tầm thường. Phép chuyển đến một 2-nhóm con Sylow tốt hơn nhiều: nó tìm được toàn bộ định thức. Phép chuyển đến một nhóm con nhỏ là một tích của nhiều nhân tử, và ở đây không còn lại gì của chúng. @prop:tnsf-largest-quotient cần một chỉ số nguyên tố cùng nhau với $p$, và chỉ khi đó ánh xạ lũy thừa mới vô hại.
 :::
 
 Trong lý thuyết trường các lớp, phép chuyển là cây cầu giữa các lớp iđêan của một trường số và các lớp iđêan của một mở rộng [@artin1929]. Trong cuốn sách này, nó trở lại ở Chương 5. Ở đó, câu hỏi là những phần tử nào của $P$ nằm trong $P \cap G'$ khi $P$ không abel.
