@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="161.53pt" height="82.21pt" viewBox="0 0 161.53 82.21">
-<!-- figure s23-moivre-closed-polygon from figs/S23/s23-moivre-closed-polygon.py; fig:moivre-closed-polygon -->
-<metadata id="m3-figure">{"name": "s23-moivre-closed-polygon", "source": "figs/S23/s23-moivre-closed-polygon.py", "function": "", "labels": ["fig:moivre-closed-polygon"], "sha256": "b673adb19dce7851c46aa71ed774bcbc1b56d76ed30f381ea82d933ac92fdb11"}</metadata>
+<!-- figure s23-moivre-closed-polygon from figs/S23/s23-moivre-closed-polygon.py, function tikz; fig:moivre-closed-polygon -->
+<metadata id="m3-figure">{"name": "s23-moivre-closed-polygon", "source": "figs/S23/s23-moivre-closed-polygon.py", "function": "tikz", "labels": ["fig:moivre-closed-polygon"], "sha256": "59006ccab0acb62fcdbd7565e05bc48da55dc00dce6085976543989e745e0990", "alt": "Two closed paths of arrows, head to tail, that start and end at 0; the first arrow is 1 and the second is z. Left, (a), n equals 5: the five arrows form a regular pentagon. Right, (b), n equals 8: the eight arrows form a regular octagon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

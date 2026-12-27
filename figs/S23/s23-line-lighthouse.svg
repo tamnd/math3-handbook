@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="204.18pt" height="153.9pt" viewBox="0 0 204.18 153.9">
-<!-- figure s23-line-lighthouse from figs/S23/s23-line-lighthouse.py; fig:line-lighthouse -->
-<metadata id="m3-figure">{"name": "s23-line-lighthouse", "source": "figs/S23/s23-line-lighthouse.py", "function": "", "labels": ["fig:line-lighthouse"], "sha256": "d4ab4490877565e8a32dc24564cb0cdb2b3db02faf09a6ab3832d63c965d8cde"}</metadata>
+<!-- figure s23-line-lighthouse from figs/S23/s23-line-lighthouse.py, function tikz; fig:line-lighthouse -->
+<metadata id="m3-figure">{"name": "s23-line-lighthouse", "source": "figs/S23/s23-line-lighthouse.py", "function": "tikz", "labels": ["fig:line-lighthouse"], "sha256": "fedc88eba36d16fbf1b8aca634d205a734172fc0eb7044a072fb25d2271dbb66", "alt": "Axes with a dashed rising line and five dots on it at (1, 1), (3, 2), (5, 3), (7, 4) and (9, 5). A lighthouse L stands at (6, 6) above the line. A segment of length square root of 5 goes from L to the dot (7, 4), marked C, 12:30, and meets the line at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

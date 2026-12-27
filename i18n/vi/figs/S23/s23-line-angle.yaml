@@ -1,3 +1,5 @@
 # The labels of figs/S23/s23-line-angle.py in Vietnamese.
 '(a) $\mathbf{d}$ and $\mathbf{e}$': '(a) $\mathbf{d}$ và $\mathbf{e}$'
 '(b) $\mathbf{d}$ and $-\mathbf{e}$': '(b) $\mathbf{d}$ và $-\mathbf{e}$'
+alt:
+  s23-line-angle: 'Cùng hai đường thẳng cắt nhau, vẽ hai lần. Bên trái, (a), d và e: mũi tên d chỉ sang phải, mũi tên e chỉ lên về bên trái, và góc giữa chúng là 105.3 độ. Bên phải, (b), d và âm e: mũi tên âm e chỉ xuống về bên phải dọc theo cùng đường thẳng, và góc giữa nó và d là 74.7 độ.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206.36pt" height="112.51pt" viewBox="0 0 206.36 112.51">
-<!-- figure s23-moivre-triple-angle from figs/S23/s23-moivre-triple-angle.py; fig:moivre-triple-angle -->
-<metadata id="m3-figure">{"name": "s23-moivre-triple-angle", "source": "figs/S23/s23-moivre-triple-angle.py", "function": "", "labels": ["fig:moivre-triple-angle"], "sha256": "f7de338db9e4ed14930ce013e8ca7ae834b8da9c001980e223e459499ce9aa2a"}</metadata>
+<!-- figure s23-moivre-triple-angle from figs/S23/s23-moivre-triple-angle.py, function tikz; fig:moivre-triple-angle -->
+<metadata id="m3-figure">{"name": "s23-moivre-triple-angle", "source": "figs/S23/s23-moivre-triple-angle.py", "function": "tikz", "labels": ["fig:moivre-triple-angle"], "sha256": "95a1b1267775cf7bb0f2b80dad9bcb8f64d7fe5d1e4ca9335607f349608f86b2", "alt": "The graph of y equals 4 x cubed minus 3x for x from minus 1 to 1 and the horizontal line y equals one half. They meet at three marked points with the x values cosine of 140 degrees and cosine of 100 degrees, both negative, and cosine of 20 degrees, close to 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

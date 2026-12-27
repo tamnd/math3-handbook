@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="268.01pt" height="116.86pt" viewBox="0 0 268.01 116.86">
-<!-- figure s23-cx-sets from figs/S23/s23-cx-sets.py; fig:cx-sets -->
-<metadata id="m3-figure">{"name": "s23-cx-sets", "source": "figs/S23/s23-cx-sets.py", "function": "", "labels": ["fig:cx-sets"], "sha256": "3737fd8748ff29bf665adb23e19e0c234acc275374f9b0c1d663028ee8b05e0c"}</metadata>
+<!-- figure s23-cx-sets from figs/S23/s23-cx-sets.py, function tikz; fig:cx-sets -->
+<metadata id="m3-figure">{"name": "s23-cx-sets", "source": "figs/S23/s23-cx-sets.py", "function": "tikz", "labels": ["fig:cx-sets"], "sha256": "240570c049e2b7f6001376cac50a13a154d6e618b5d152b1d55e97c85d628dc3", "alt": "Five boxes, one inside the other. The inmost box N holds 3 and 0. Around it Z adds minus 2, Q adds one half and minus 3 quarters, and R adds the square root of 2 and pi. The outer box C is tinted and adds i, 2 plus 3i and minus one half i."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
