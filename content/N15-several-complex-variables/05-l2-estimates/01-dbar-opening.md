@@ -4,7 +4,7 @@ title: A bound without a kernel
 
 In the plane a kernel solves the $\bar\partial$-equation. Let $f$ be a function of class $C^1$ with compact support in the unit disc $\Delta$. Its Cauchy transform @eq:hart-transform is a function $u$ with $\frac{\partial u}{\partial \bar z} = f$. For $z \in \Delta$ the disc $\Delta$ lies in the disc $D(z, 2)$, so
 $$ \lvert u(z) \rvert \le \frac{\sup \lvert f \rvert}{\pi} \int_{D(z, 2)} \frac{d\lambda(\zeta)}{\lvert z - \zeta \rvert} = \frac{\sup \lvert f \rvert}{\pi} \cdot 2\pi \cdot 2 = 4 \sup \lvert f \rvert . $$ {#eq:dbar-disc-sup}
-We get a solution and a bound for it. The bound depends on the size of the disc.
+The bound depends on the size of the disc.
 
 ## The whole plane
 
@@ -17,7 +17,7 @@ $$ \int_{\mathbb{C}} \lvert \bar z \rvert^2 e^{-\lvert z \rvert^2} \, d\lambda =
 The solution $\bar z$ and the right side 1 have the same weighted norm.
 
 ::: figure fig:dbar-weights {fig=n15-dbar-weights width=0.75}
-The weight $e^{-\varphi}$ along the real axis of the plane, for $\varphi = \lvert z \rvert^2$, for $\varphi = 2 \lvert z \rvert^2$ and for $\varphi = \lvert z \rvert^2 + \log \lvert z \rvert^2$. The first two weights are bounded. The third one goes to infinity at the point 0.
+The weight $e^{-\varphi}$ along the real axis of the plane, for $\varphi = \lvert z \rvert^2$, for $\varphi = 2 \lvert z \rvert^2$ and for $\varphi = \lvert z \rvert^2 + \log \lvert z \rvert^2$. The third weight goes to infinity at the point 0.
 :::
 
 ## Is this an accident?
@@ -34,7 +34,7 @@ Two questions are open. Does each $f$ with $\int \lvert f \rvert^2 e^{-\lvert z 
 $$ \int_{\mathbb{C}} \lvert u \rvert^2 e^{-\lvert z \rvert^2} \, d\lambda \le \int_{\mathbb{C}} \lvert f \rvert^2 e^{-\lvert z \rvert^2} \, d\lambda \ ? $$ {#eq:dbar-question}
 And is there such a bound in several variables, on domains for which we know no kernel?
 
-The answer to both is yes, and the proof writes down no solution. It is a principle of linear algebra. For a matrix $T$ the equation $T u = g$ has a solution with $\lvert u \rvert \le C$ exactly if $\lvert \langle g, f \rangle \rvert \le C \, \lvert T^* f \rvert$ for all vectors $f$. So we do not look for $u$. We prove an inequality for the adjoint $T^*$. For the $\bar\partial$-operator the adjoint is again a differential operator, and the inequality comes from integration by parts. There the second derivatives of $\varphi$ appear, and there the domain must be pseudoconvex.
+The answer to both is yes, and the proof writes down no solution. It is a principle of linear algebra. For a matrix $T$ the equation $T u = g$ has a solution with $\lvert u \rvert \le C$ exactly if $\lvert \langle g, f \rangle \rvert \le C \, \lvert T^* f \rvert$ for all vectors $f$. So we do not look for $u$. We prove an inequality for the adjoint $T^*$. For the $\bar\partial$-operator the adjoint is again a differential operator, and the inequality comes from integration by parts.
 
 ::: check chk:dbar-opening
 1. Find a solution of $\frac{\partial u}{\partial \bar z} = 1$ on $\mathbb{C}$ with $u(1) = 0$, and compute $\int \lvert u \rvert^2 e^{-\lvert z \rvert^2} d\lambda$.

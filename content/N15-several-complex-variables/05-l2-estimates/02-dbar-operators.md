@@ -8,7 +8,7 @@ The operator $\bar\partial$ is not defined on all of $L^2$, and it is not bounde
 
 All Hilbert spaces in this chapter are complex. We write $(g, f)$ for the inner product of a Hilbert space of functions or forms. It is linear in the second place $f$ and conjugate linear in $g$, as in N7. The product $\langle z, w \rangle$ of points of $\mathbb{C}^n$ is linear in the first place, as in Chapter 1.
 
-Let $H_1$ and $H_2$ be Hilbert spaces. An operator $T \colon H_1 \to H_2$ now means a linear map $T \colon \operatorname{dom} T \to H_2$ on a subspace $\operatorname{dom} T \subseteq H_1$. It is *densely defined* if $\operatorname{dom} T$ is dense in $H_1$. We write $\ker T$ and $\operatorname{ran} T$ for its kernel and its range. By @def:omap-closed-operator, $T$ is a closed operator if its graph is closed in $H_1 \times H_2$. In words: if $u_k \in \operatorname{dom} T$, $u_k \to u$ and $T u_k \to g$, then $u \in \operatorname{dom} T$ and $T u = g$. The kernel of a closed operator is a closed subspace: take $T u_k = 0$.
+Let $H_1$ and $H_2$ be Hilbert spaces. An operator $T \colon H_1 \to H_2$ now means a linear map $T \colon \operatorname{dom} T \to H_2$ on a subspace $\operatorname{dom} T \subseteq H_1$. It is *densely defined* if $\operatorname{dom} T$ is dense in $H_1$. We write $\ker T$ and $\operatorname{ran} T$ for its kernel and its range. By @def:omap-closed-operator, $T$ is a closed operator if its graph is closed in $H_1 \times H_2$. So if $u_k \in \operatorname{dom} T$, $u_k \to u$ and $T u_k \to g$, then $u \in \operatorname{dom} T$ and $T u = g$. The kernel of a closed operator is a closed subspace: take $T u_k = 0$.
 
 ::: definition def:dbar-adjoint (Adjoint of a densely defined operator) {lean="none: Mathlib has it as LinearPMap.adjoint"}
 Let $T \colon H_1 \to H_2$ be a densely defined operator. The *domain of the adjoint*, $\operatorname{dom} T^*$, is the set of all $f \in H_2$ for which there is a number $C$ with
@@ -19,9 +19,9 @@ $$ (T^* f, u) = (f, T u) \qquad \text{for all } u \in \operatorname{dom} T . $$ 
 
 There is exactly one such vector. By @eq:dbar-adjoint-domain the functional $u \mapsto (f, T u)$ extends from the dense set $\operatorname{dom} T$ to a bounded linear functional on $H_1$, and @thm:hilb-riesz-frechet gives its vector. The map $T^* \colon \operatorname{dom} T^* \to H_1$ is linear. For a bounded operator on all of $H_1$ it is the adjoint of N7.
 
-The domain is part of the operator. If we make $\operatorname{dom} T$ larger, there are more conditions in @eq:dbar-adjoint-domain, and $\operatorname{dom} T^*$ gets smaller. @exr:dbar-derivative-domains computes this for the derivative on an interval.
+If we make $\operatorname{dom} T$ larger, there are more conditions in @eq:dbar-adjoint-domain, and $\operatorname{dom} T^*$ gets smaller (@exr:dbar-derivative-domains).
 
-The adjoint is easier to see in terms of graphs. On $H_1 \times H_2$ and $H_2 \times H_1$ we use the inner products $(u, u') + (g, g')$, so both are Hilbert spaces. Let
+On $H_1 \times H_2$ and $H_2 \times H_1$ we use the inner products $(u, u') + (g, g')$, so both are Hilbert spaces. Let
 $$ W_T = \{ (- T u, u) : u \in \operatorname{dom} T \} \subseteq H_2 \times H_1 . $$
 This is the graph of $T$ with the two entries exchanged and one sign changed. So $W_T$ is closed exactly if $T$ is a closed operator. Equation @eq:dbar-adjoint says that $(f, T^* f)$ is orthogonal to $W_T$. Hence
 $$ \{ (f, T^* f) : f \in \operatorname{dom} T^* \} = W_T^\perp . $$ {#eq:dbar-graphs}
@@ -71,10 +71,10 @@ $$ (u, T^* f) = (g, f) \qquad \text{for all } f \in \operatorname{dom} T^* . $$
 The inequality is also necessary. If $T u = g$, then $\lvert (g, f) \rvert = \lvert (T u, f) \rvert = \lvert (u, T^* f) \rvert \le \lVert u \rVert \, \lVert T^* f \rVert$ for all $f \in \operatorname{dom} T^*$. So the least $C$ in @eq:dbar-dual-bound is the least norm of a solution.
 
 ::: example ex:dbar-small-matrix (Three small spaces)
-Let $T \colon \mathbb{C} \to \mathbb{C}^2$ and $S \colon \mathbb{C}^2 \to \mathbb{C}$ be $T u = (u, u)$ and $S(a, b) = a - b$. Then $S T = 0$ and $T^*(a, b) = a + b$. Let $g = (3, 3)$. On $\ker S$ the vectors are $f = (a, a)$, with $(g, f) = 6 a$ and $T^* f = 2 a$. So @eq:dbar-dual-bound holds with $C = 3$, and the solution is $u = 3$. Without the condition $S f = 0$ we have $(g, f) = 3 (a + b) = 3 \, T^* f$, the same bound, as the proof says. For $g = (1, 0)$, which is not in $\ker S$, the vector $f = (1, -1)$ has $T^* f = 0$ and $(g, f) = 1$, and no $C$ is enough.
+Let $T \colon \mathbb{C} \to \mathbb{C}^2$ and $S \colon \mathbb{C}^2 \to \mathbb{C}$ be $T u = (u, u)$ and $S(a, b) = a - b$. Then $S T = 0$ and $T^*(a, b) = a + b$. Let $g = (3, 3)$. On $\ker S$ the vectors are $f = (a, a)$, with $(g, f) = 6 a$ and $T^* f = 2 a$. So @eq:dbar-dual-bound holds with $C = 3$, and the solution is $u = 3$. For $g = (1, 0)$, which is not in $\ker S$, the vector $f = (1, -1)$ has $T^* f = 0$ and $(g, f) = 1$, and no $C$ is enough.
 :::
 
-The lemma does not say that $\operatorname{ran} T$ is closed or that it is all of $\ker S$. It speaks about one $g$ at a time. @exr:dbar-range-not-closed has a closed operator for which some $g$ in the closure of the range has no $C$.
+The lemma speaks about one $g$ at a time. The range of $T$ need not be closed (@exr:dbar-range-not-closed).
 
 ::: check chk:dbar-operators
 1. Where does the proof of @lem:dbar-functional use that $T$ is a closed operator, and where that $S$ is?

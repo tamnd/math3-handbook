@@ -2,7 +2,7 @@
 title: One variable
 ---
 
-In the plane the method is short. We can use test functions only, and no question about domains of operators comes up. The result answers the first question of @sec:dbar-opening for every open set and for many weights.
+In the plane test functions are enough, and no question about domains of operators comes up. The result answers the first question of @sec:dbar-opening.
 
 Let $D \subseteq \mathbb{C}$ be open and $\varphi \in C^\infty(D)$ real. In one variable we write $\partial = \frac{\partial}{\partial z}$ and $\bar\partial = \frac{\partial}{\partial \bar z}$, and $\varphi_{z \bar z} = \partial \bar\partial \varphi$, which is $\frac14 \Delta \varphi$. The inner product with the weight is
 $$ (g, f)_\varphi = \int_D \bar g \, f \, e^{-\varphi} \, d\lambda . $$
@@ -60,7 +60,7 @@ The example of @sec:dbar-opening shows that no constant smaller than 1 is possib
 ::: example ex:dbar-powers (A second right side)
 Let $f = \bar z$ on $\mathbb{C}$ with $\varphi = \lvert z \rvert^2$. The right side of @eq:dbar-one-bound is $\pi$, as in @eq:dbar-pi-pi. The function $u = \frac12 \bar z^2$ solves the equation, and
 $$ \int_{\mathbb{C}} \tfrac14 \lvert z \rvert^4 e^{-\lvert z \rvert^2} \, d\lambda = \frac{2\pi}{4} \int_0^\infty r^5 e^{-r^2} \, dr = \frac{2\pi}{4} \cdot 1 = \frac{\pi}{2} . $$
-It is orthogonal to the entire functions, since $z^2 h(z)$ has the mean 0 over circles. So it is the solution of least norm, and here the estimate is not sharp.
+It is orthogonal to the entire functions, since $z^2 h(z)$ has the mean 0 over circles. So it is the solution of least norm, and the estimate is not sharp here.
 :::
 
 ::: example ex:dbar-disc (The best weight for the disc)
