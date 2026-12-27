@@ -25,7 +25,7 @@ $F_3(n)$ repeats $F_2$. We have $F_3(0) = F_2(0) = 1$ and $F_3(1) = F_2(F_2(1)) 
 $$ F_3(2) = 402\,653\,184 \cdot 2^{402\,653\,184} - 1 = 3 \cdot 2^{402\,653\,211} - 1 , $$ {#eq:ptot-f3-of-2}
 because $402\,653\,184 = 3 \cdot 2^{27}$. This is a number with $121\,210\,695$ digits. For $n = 3$ the first two of four repetitions give $63$ and $F_2(63) = 2^{70} - 1$. So $F_3(3)$ has more than $2^{2^{70}}$ digits.
 
-At $0$ each function has the value 1: a successor step repeats once, and a limit step passes to $\lambda[0]$, so $F_\alpha(0) = F_0(0) = 1$. For the ordinal $\omega$ we get $F_\omega(1) = F_2(1) = 7$ and $F_\omega(2) = F_3(2)$. All other values $F_\alpha(n)$ with $\alpha \ge 3$ and $n \ge 1$ are too large to be written down. The smallest ones are $F_4(1) = F_3(2047)$ and $F_{\omega + 1}(1) = F_\omega(7) = F_8(7)$.
+At $0$ each function has the value 1: a successor step repeats once, and a limit step passes to $\lambda[0]$, so $F_\alpha(0) = F_0(0) = 1$. For the ordinal $\omega$ we get $F_\omega(1) = F_2(1) = 7$ and $F_\omega(2) = F_3(2)$. All other values $F_\alpha(n)$ with $\alpha \ge 3$ and $n \ge 1$ are too large to be written down. This begins at the argument 1, with $F_4(1) = F_3(2047)$ and $F_{\omega + 1}(1) = F_\omega(7) = F_8(7)$.
 :::
 
 @fig:ptot-fast shows the repetitions for $F_3(1)$, and @fig:ptot-table shows where the values that one can write end.
