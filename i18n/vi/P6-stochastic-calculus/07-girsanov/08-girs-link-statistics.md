@@ -12,7 +12,7 @@ Mục này đọc định lý Girsanov như một phát biểu của P2 Thống 
 
 Giả sử ta quan sát một quỹ đạo $X_t = \theta t + B_t$ trên $[0, T]$, với một độ trôi chưa biết $\theta \in \mathbb{R}$. Gọi $\mathbb{P}_\theta$ là phân phối của nó trên $C[0, T]$. Không có độ đo Lebesgue trên không gian các quỹ đạo, nên hàm hợp lý của @def:mle-likelihood cần một độ đo tham chiếu khác. Hãy lấy $\mathbb{P}_0$, tức độ đo Wiener. Theo @ex:girs-constant-drift,
 $$ \frac{d\mathbb{P}_\theta}{d\mathbb{P}_0}(X) = \exp\Big( \theta X_T - \frac{\theta^2 T}{2} \Big) , $$ {#eq:girs-likelihood}
-và đây là hàm hợp lý của $\theta$. Nó chỉ phụ thuộc vào quỹ đạo qua $X_T$, nên giá trị cuối là một thống kê đủ: khi biết $X_T$, quỹ đạo là một cầu Brown có phân phối không chứa $\theta$.
+và đây là hàm hợp lý của $\theta$. Nó chỉ phụ thuộc vào quỹ đạo qua $X_T$, nên giá trị cuối là một thống kê đủ: khi biết $X_T$, quỹ đạo là một cầu Brown có phân phối không phụ thuộc vào $\theta$.
 
 Hàm log hợp lý $\theta X_T - \theta^2 T/2$ là một parabol theo $\theta$, đạt giá trị lớn nhất tại
 $$ \hat\theta = \frac{X_T}{T} , $$ {#eq:girs-mle}
@@ -32,7 +32,7 @@ Hàm `DriftEstimates` của `examples/P6/girsanov` rút $10000$ giá trị của
 
 Ba dòng này đổi thang cùng $10000$ giá trị chuẩn tắc theo hệ số $1/\sqrt T$, nên chúng không phải là ba lần kiểm tra độc lập.
 
-Chỉ độ dài $T$ có ích. Quan sát cùng một khoảng ở thang mịn hơn không thêm được gì, vì hàm hợp lý chỉ dùng $X_T$. Phương sai của nhiễu có hành vi ngược lại. Nếu $X = \theta t + \sigma B$ thì các phân phối ứng với hai giá trị khác nhau của $\sigma$ kỳ dị lẫn nhau, như với $B$ và $2B$ trong Mục 7.3. Các tổng bình phương số gia theo một lưới mịn cho $\sigma^2 T$ không có sai số. Vậy trên một khoảng hữu hạn, hệ số khuếch tán được biết chính xác từ một quỹ đạo, còn độ trôi chỉ được biết với sai số cỡ $T^{-1/2}$.
+Chỉ độ dài $T$ có ích. Quan sát cùng một khoảng ở thang mịn hơn không thêm được gì, vì hàm hợp lý chỉ dùng $X_T$. Phương sai của nhiễu có hành vi ngược lại. Nếu $X = \theta t + \sigma B$ thì các phân phối ứng với hai giá trị khác nhau của $\sigma$ kỳ dị lẫn nhau, như với $B$ và $2B$ trong Mục 7.3. Các tổng bình phương số gia theo một lưới mịn cho đúng $\sigma^2 T$, không có sai số. Vậy trên một khoảng hữu hạn, hệ số khuếch tán được biết chính xác từ một quỹ đạo, còn độ trôi chỉ được biết với sai số cỡ $T^{-1/2}$.
 
 Độ phân kỳ Kullback-Leibler của @def:mle-kl giữa hai độ trôi là trung bình của log tỉ số hợp lý,
 $$ \mathbb{E}_\theta \log \frac{d\mathbb{P}_\theta}{d\mathbb{P}_{\theta'}} = (\theta - \theta') \, \mathbb{E}_\theta X_T - \frac{(\theta^2 - \theta'^2) T}{2} = \frac{(\theta - \theta')^2 T}{2} . $$

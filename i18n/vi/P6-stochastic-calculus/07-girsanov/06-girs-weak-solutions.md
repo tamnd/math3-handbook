@@ -9,7 +9,7 @@ reviewed_by: ""
 @thm:wsol-existence cần một độ trôi liên tục. Một phép đổi độ đo thì không cần tính liên tục. Hãy bắt đầu với một chuyển động Brown và đổi độ đo để nó nhận độ trôi $b(X)$: quỹ đạo vẫn như cũ, và dưới độ đo mới nó là nghiệm của phương trình.
 
 ::: theorem thm:girs-weak-existence (Nghiệm yếu với độ trôi bị chặn)
-Cho $b \colon \mathbb{R}^d \to \mathbb{R}^d$ là hàm Borel với $\lvert b(y) \rvert \le K$ với mọi $y$, và cho $x \in \mathbb{R}^d$. Khi đó phương trình
+Cho $b \colon \mathbb{R}^d \to \mathbb{R}^d$ là hàm Borel thỏa mãn $\lvert b(y) \rvert \le K$ với mọi $y$, và cho $x \in \mathbb{R}^d$. Khi đó phương trình
 $$ dX_t = b(X_t) \, dt + dB_t $$ {#eq:girs-bounded-drift}
 có một nghiệm yếu xuất phát từ $x$, và có tính duy nhất theo phân phối với điểm xuất phát $x$. Với mọi nghiệm yếu $(X, B)$ xuất phát từ $x$, mọi $n$ và mọi hàm bị chặn, $\mathcal{C}_n$-đo được $F \colon C^d \to \mathbb{R}$,
 $$ \mathbb{E} \, F(X) = \mathbb{E}\Big[ F(x + W) \exp\Big( \int_0^n b(x + W_s) \cdot dW_s - \frac12 \int_0^n \lvert b(x + W_s) \rvert^2 \, ds \Big) \Big] $$ {#eq:girs-bounded-drift-law}
@@ -43,6 +43,6 @@ Cho $d = 1$ và $b(y) = -\operatorname{sgn}(y)$, với quy ước $\operatorname
 :::
 
 ::: check chk:girs-weak-solutions
-1. Chứng minh sự tồn tại dùng ở đâu giả thiết $b$ bị chặn, chứ không chỉ $\int_0^t \lvert b(X_s) \rvert^2 \, ds < \infty$?
-2. Với $b = \mu$ là hằng số, @eq:girs-bounded-drift-law nói gì cho $F(x) = \mathbf{1}\{x(1) \le c\}$ với $n = 1$ và $x = 0$?
+1. Trong chứng minh sự tồn tại, giả thiết $b$ bị chặn, chứ không chỉ $\int_0^t \lvert b(X_s) \rvert^2 \, ds < \infty$, được dùng ở đâu?
+2. Với $b = \mu$ là hằng số, @eq:girs-bounded-drift-law nói gì khi lấy $F(x) = \mathbf{1}\{x(1) \le c\}$ với $n = 1$ và $x = 0$?
 :::

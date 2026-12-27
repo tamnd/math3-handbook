@@ -30,7 +30,7 @@ Mật độ này dương, nên hai phân phối tương đương.
 Đây là **định lý Cameron-Martin**. Với $h(t) = \theta t$, mật độ là $e^{\theta x(1) - \theta^2/2}$, trọng số của Mục 7.1. Với $h \notin H$, hai phân phối $\mathbb{W}_h$ và $\mathbb{W}$ kỳ dị lẫn nhau; phần này của định lý Cameron và Martin được phát biểu ở đây mà không chứng minh [@morters2010, Theorem 1.38]. @fig:girs-cameron-martin cho thấy một quỹ đạo, một hàm tịnh tiến $h \in H$ và quỹ đạo đã tịnh tiến.
 
 ::: figure fig:girs-cameron-martin {fig=p6-girs-cameron-martin width=0.95}
-(a) Một quỹ đạo Brown $B$ trên $[0, 1]$ (màu xám), hàm $h(t) = \sin(\pi t)$ của $H$ (nét đứt) và quỹ đạo đã tịnh tiến $B + h$ (nét liền). (b) Mật độ @eq:girs-cameron-martin của phép tịnh tiến, $\exp(\pi \int_0^1 \cos(\pi s) \, dB_s - \pi^2/4)$, là một hàm của biến chuẩn $g = \int_0^1 \cos(\pi s) \, dB_s$, với $\lVert h \rVert_H^2 = \pi^2/2$.
+(a) Một quỹ đạo Brown $B$ trên $[0, 1]$ (màu xám), hàm $h(t) = \sin(\pi t)$ của $H$ (nét đứt) và quỹ đạo đã tịnh tiến $B + h$ (nét liền). (b) Mật độ @eq:girs-cameron-martin của phép tịnh tiến, $\exp(\pi \int_0^1 \cos(\pi s) \, dB_s - \pi^2/4)$, như một hàm của biến chuẩn $g = \int_0^1 \cos(\pi s) \, dB_s$, với $\lVert h \rVert_H^2 = \pi^2/2$.
 :::
 
 Định lý đưa việc tính một số phiếm hàm Gauss về việc giải một phương trình tuyến tính. Một độ trôi phụ thuộc vào quỹ đạo, $\theta = -B$, cho quá trình Ornstein-Uhlenbeck.
@@ -41,7 +41,7 @@ $$ \mathbb{E} \exp\Big( -\frac12 \int_0^1 B_s^2 \, ds \Big) = (\cosh 1)^{-1/2} =
 :::
 
 ::: proof
-Đặt $L = -\int B \, dB$ trên $[0, 1]$, với $\langle L \rangle_1 = \int_0^1 B_s^2 \, ds$. Điều kiện Novikov đúng: bất đẳng thức Jensen (@prop:lsp-jensen) cho phân phối đều trên $[0, 1]$ cho $\exp(\frac12 \int_0^1 B_s^2 \, ds) \le \int_0^1 e^{B_s^2/2} \, ds$, và $\mathbb{E} \, e^{B_s^2/2} = (1 - s)^{-1/2}$ với $s < 1$, nên theo định lý Fubini (@thm:fub-fubini) trung bình không vượt quá $\int_0^1 (1 - s)^{-1/2} \, ds = 2$.
+Đặt $L = -\int B \, dB$ trên $[0, 1]$, với $\langle L \rangle_1 = \int_0^1 B_s^2 \, ds$. Điều kiện Novikov đúng: áp dụng bất đẳng thức Jensen (@prop:lsp-jensen) với phân phối đều trên $[0, 1]$, ta được $\exp(\frac12 \int_0^1 B_s^2 \, ds) \le \int_0^1 e^{B_s^2/2} \, ds$, và $\mathbb{E} \, e^{B_s^2/2} = (1 - s)^{-1/2}$ với $s < 1$, nên theo định lý Fubini (@thm:fub-fubini) trung bình không vượt quá $\int_0^1 (1 - s)^{-1/2} \, ds = 2$.
 
 Đặt $\mathbb{Q} = \mathcal{E}(L)_1 \cdot \mathbb{P}$. Theo @cor:girs-brownian với $\theta = -B$, quá trình $W_t = B_t + \int_0^{t \wedge 1} B_s \, ds$ là một chuyển động Brown dưới $\mathbb{Q}$. Trên $[0, 1]$, $B$ là nghiệm của $dB_t = -B_t \, dt + dW_t$ xuất phát từ $0$, nên theo @prop:ssde-ou, dưới $\mathbb{Q}$ biến $B_1$ có phân phối chuẩn với trung bình $0$ và phương sai $v = (1 - e^{-2})/2 = 0.4323$. Công thức Itô cho $\int_0^1 B_s \, dB_s = (B_1^2 - 1)/2$, nên
 $$ \exp\Big( -\frac12 \int_0^1 B_s^2 \, ds \Big) = \mathcal{E}(L)_1 \, e^{(B_1^2 - 1)/2} . $$
@@ -52,7 +52,7 @@ $$ \mathbb{E} \exp\Big( -\frac12 \int_0^1 B_s^2 \, ds \Big) = \mathbb{E}_{\mathb
 @fig:girs-ou-weight so sánh phân phối của $B_1$ dưới hai độ đo. Cùng phép tính đó với $\theta = -\sqrt{2 \lambda} \, B$ cho $\mathbb{E} \exp(-\lambda \int_0^1 B_s^2 \, ds) = (\cosh \sqrt{2 \lambda})^{-1/2}$ với $\lambda > 0$ (@exr:girs-quadratic-lambda). Cận Jensen trong chứng minh chỉ cho điều kiện Novikov khi $\lambda \le \frac12$, còn tiêu chuẩn Beneš (@exr:girs-benes) bao gồm trường hợp $\lambda > \frac12$. Tại $\lambda = -\frac12$, công thức kéo dài thành $(\cos 1)^{-1/2} = 1.3604$, giá trị chính xác của trung bình mà điều kiện Novikov cần, được phát biểu ở đây mà không chứng minh [@cameronmartin1945].
 
 ::: figure fig:girs-ou-weight {fig=p6-girs-ou-weight width=0.95}
-(a) Mật độ của $B_1$ dưới $\mathbb{P}$, tức mật độ chuẩn tắc (nét đứt), và dưới $\mathbb{Q}$, tức mật độ của phân phối chuẩn với phương sai $0.4323$ của quá trình Ornstein-Uhlenbeck (nét liền). (b) Thừa số $e^{(y^2 - 1)/2}$ trong chứng minh là một hàm của $y = B_1$, nhỏ hơn $1$ với $\lvert y \rvert < 1$ và tăng nhanh ở bên ngoài.
+(a) Mật độ của $B_1$ dưới $\mathbb{P}$, tức mật độ chuẩn tắc (nét đứt), và dưới $\mathbb{Q}$, tức mật độ của phân phối chuẩn với phương sai $0.4323$ của quá trình Ornstein-Uhlenbeck (nét liền). (b) Thừa số $e^{(y^2 - 1)/2}$ trong chứng minh như một hàm của $y = B_1$: nó nhỏ hơn $1$ với $\lvert y \rvert < 1$ và tăng nhanh ở bên ngoài.
 :::
 
 ::: example ex:girs-quadratic-sample (Phiếm hàm bậc hai bằng mô phỏng)

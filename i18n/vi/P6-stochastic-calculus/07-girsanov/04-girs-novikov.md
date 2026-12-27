@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Định lý Girsanov cần $\mathbb{E} \, \mathcal{E}(L)_T = 1$. Một martingale địa phương dương là một martingale trên (@thm:itof-exponential), nên $\mathcal{E}(L)^T$ là một martingale đúng khi trung bình của nó tại $T$ bằng $1$, và trung bình này có thể nhỏ hơn. Với các hàm dưới dấu tích phân bị chặn, điều kiện này đúng theo @exr:itof-exp-bounded, và cũng đúng theo tiêu chuẩn dưới đây (@exr:girs-novikov-bounded). Tiêu chuẩn dưới đây chỉ đòi hỏi một mômen mũ của móc.
+Định lý Girsanov cần $\mathbb{E} \, \mathcal{E}(L)_T = 1$. Một martingale địa phương dương là một martingale trên (@thm:itof-exponential), nên $\mathcal{E}(L)^T$ là một martingale khi và chỉ khi trung bình của nó tại $T$ bằng $1$, và trung bình này có thể nhỏ hơn. Với các hàm dưới dấu tích phân bị chặn, điều kiện này đúng theo @exr:itof-exp-bounded, và cũng đúng theo tiêu chuẩn dưới đây (@exr:girs-novikov-bounded). Tiêu chuẩn dưới đây chỉ đòi hỏi một mômen mũ của móc.
 
 ::: theorem thm:girs-novikov (Tiêu chuẩn Novikov)
 Cho $L$ là một martingale địa phương liên tục với $L_0 = 0$ và $T \in (0, \infty)$. Nếu
