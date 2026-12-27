@@ -18,7 +18,7 @@ for all $p$ for which the integral converges absolutely.
 :::
 
 ::: figure fig:abeq-radial {fig=n24-abeq-radial width=0.9}
-(a) A radial function and a line at the distance $p$ from its center. Darker means a larger value. (b) The function $f(r) = (1 - r^2)^2 (1 + 4r^2)$ of the picture. (c) Its line transform $F(p)$. The dot belongs to the line in (a).
+(a) A radial function and a line at the distance $p$ from its center. Darker means a larger value. (b) The function $f(r) = (1 - r^2)^2 (1 + 4r^2)$ of the picture. (c) Its line transform $F(p)$. The dot belongs to the line in (a), which has $p = 0.45$.
 :::
 
 The kernel is that of Abel, if we count from the outside. If $f(r) = 0$ for $r \ge b$, put

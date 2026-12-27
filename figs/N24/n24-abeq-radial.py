@@ -31,12 +31,11 @@ assert all(f(i / 500) <= TOP + 1e-12 for i in range(501)) and abs(TOP - 1.157) <
 ALT = ("Left: a disc with rings of different darkness. The darkest ring lies at less than half of the radius, the "
        "center is a little lighter and the edge is almost white. A straight line crosses the disc, and a short segment "
        "of length p goes from the center to it at a right angle. Middle: the profile f starts at 1, rises to 1.16 and "
-       "falls to 0 at r = 1. Right: the transform F falls from 1.68 at p = 0 to 0 at p = 1, with a dot at the p of "
-       "the line.")
+       "falls to 0 at r = 1. Right: the transform F falls from 1.68 at p = 0 to 0 at p = 1, with a dot at p = 0.45, "
+       "the distance of the line.")
 
 
-@figure("n24-abeq-radial", size=(FULL * 0.9, 1.85), panels=3, share=False, ratios=(1.05, 1, 1), aspect="auto",
-        alt=ALT)
+@figure("n24-abeq-radial", size=(FULL * 0.9, 1.85), panels=3, share=False, aspect="auto", alt=ALT)
 def radial(a, b, c):
     a.aspect = "equal"
     for i in range(RINGS, 0, -1):
@@ -53,7 +52,7 @@ def radial(a, b, c):
     a.label((foot[0] / 2, foot[1] / 2), "p", pos="below", size="footnotesize", gap=2.5)
     b.axes(0, 1.08, 0, 1.25, xlabel="r", ylabel="f", xticks=[0.5, 1], xticklabels=["0.5", "1"], yticks=[1], over=0.05)
     b.function(f, 0, 1, n=160, color="series1", width=1.4)
-    c.axes(0, 1.08, 0, 1.85, xlabel="p", ylabel="F", xticks=[P, 1], xticklabels=["p", "1"], yticks=[1], over=0.07)
+    c.axes(0, 1.08, 0, 1.85, xlabel="p", ylabel="F", xticks=[P, 1], xticklabels=["0.45", "1"], yticks=[1], over=0.07)
     c.helper((P, 0), (P, F(P)))
     c.function(F, 0, 1, n=160, color="series2", width=1.4)
     c.point((P, F(P)), color="series2", r=2.2)
