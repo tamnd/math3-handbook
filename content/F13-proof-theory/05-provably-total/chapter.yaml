@@ -1,0 +1,5 @@
+title: Provably total functions and the fast-growing hierarchy
+budget: 46
+concepts: [provably-total-function, fast-growing-hierarchy, hardy-hierarchy, controlled-descending-sequence, arithmetic-reflection-principle]
+figures: [f13-ptot-opening, f13-ptot-diagonal, f13-ptot-fast, f13-ptot-table, f13-ptot-hardy, f13-ptot-controlled, f13-ptot-false-path, f13-ptot-classes, f13-ptot-reflection]
+sources: [schwichtenbergwainer2012, fairtloughwainer1998, buchholzwainer1987]

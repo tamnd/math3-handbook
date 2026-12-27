@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-jhol-wirtinger.py in Vietnamese.
+'(a)~three unit vectors': '(a)~ba vectơ đơn vị'
+'(b)~the value $\cos\vartheta$': '(b)~giá trị $\cos\vartheta$'
+alt:
+  g16-jhol-wirtinger: "Hai khung. Bên trái, một nửa đường tròn với bốn mũi tên từ tâm của nó: một mũi tên hướng sang phải có tên J v, và ba mũi tên có màu ở các góc 35, 90 và 140 độ so với mũi tên J v. Một đường tròn nhỏ có một chấm ở tâm mang tên v. Bên phải, đồ thị của cosin từ 0 đến pi, đi xuống từ 1 đến trừ 1, với ba chấm có màu của các mũi tên. Chấm ở giữa nằm ở độ cao 0."

@@ -16124,4 +16124,153 @@
     vi: [các chuỗi Puiseux]
   home: N15/07-weierstrass-preparation/07-wprp-puiseux
   prerequisites: [weierstrass-polynomial, polynomial-discriminant]
+- id: hartogs-figure
+  term:
+    en: Hartogs figure
+    vi: hình Hartogs
+  forms:
+    en: [Hartogs figures]
+    vi: [các hình Hartogs]
+  home: N15/02-hartogs-extension/02-hart-figure
+  prerequisites: [polydisc]
+  mathlib: none
+- id: reinhardt-domain
+  term:
+    en: Reinhardt domain
+    vi: miền Reinhardt
+  forms:
+    en: [Reinhardt domains]
+    vi: [các miền Reinhardt]
+  home: N15/02-hartogs-extension/03-hart-reinhardt
+  prerequisites: [polydisc]
+  mathlib: none
+- id: logarithmically-convex-domain
+  term:
+    en: logarithmically convex Reinhardt domain
+    vi: miền Reinhardt lồi lôgarit
+  forms:
+    en: [logarithmically convex Reinhardt domains, logarithmically convex]
+    vi: [lồi lôgarit]
+  home: N15/02-hartogs-extension/03-hart-reinhardt
+  prerequisites: [reinhardt-domain]
+  mathlib: none
+- id: cauchy-pompeiu-formula
+  term:
+    en: Cauchy-Pompeiu formula
+    vi: công thức Cauchy-Pompeiu
+  forms:
+    en: [formula of Cauchy and Pompeiu]
+    vi: [công thức Cauchy và Pompeiu]
+  home: N15/02-hartogs-extension/04-hart-pompeiu
+  prerequisites: [dbar-equation]
+  mathlib: none
+- id: cauchy-transform-plane
+  term:
+    en: Cauchy transform of a function on the plane
+    vi: biến đổi Cauchy của hàm trên mặt phẳng
+  forms:
+    en: [Cauchy transform, Cauchy transforms]
+    vi: [biến đổi Cauchy]
+  home: N15/02-hartogs-extension/04-hart-pompeiu
+  prerequisites: [cauchy-pompeiu-formula]
+  mathlib: none
+- id: hartogs-extension-theorem
+  term:
+    en: "Hartogs' extension theorem"
+    vi: định lý thác triển Hartogs
+  forms:
+    en: ["Hartogs' theorem on compact holes"]
+    vi: [định lý Hartogs về lỗ compact]
+  home: N15/02-hartogs-extension/06-hart-extension
+  prerequisites: [holomorphic-function-several, dbar-equation]
+  mathlib: none
+- id: dolbeault-grothendieck-lemma
+  term:
+    en: Dolbeault-Grothendieck lemma
+    vi: bổ đề Dolbeault-Grothendieck
+  forms:
+    en: [lemma of Dolbeault and Grothendieck]
+    vi: [bổ đề của Dolbeault và Grothendieck]
+  home: N15/02-hartogs-extension/08-hart-dolbeault
+  prerequisites: [form-of-type-pq, dbar-equation, cauchy-transform-plane]
+  mathlib: none
+- id: complex-analytic-set
+  term:
+    en: complex analytic set
+    vi: tập giải tích phức
+  forms:
+    en: [complex analytic sets, analytic set, analytic sets]
+    vi: [tập giải tích, các tập giải tích]
+  home: N15/08-analytic-sets/02-aset-definition
+  prerequisites: [holomorphic-function-several, ring-of-holomorphic-germs]
+  mathlib: none
+- id: irreducible-germ-analytic
+  term:
+    en: irreducible germ of an analytic set
+    vi: mầm bất khả quy của tập giải tích
+  forms:
+    en: [irreducible germ, irreducible germs]
+    vi: [mầm bất khả quy, các mầm bất khả quy]
+  home: N15/08-analytic-sets/02-aset-definition
+  prerequisites: [complex-analytic-set, prime-ideal]
+  mathlib: none
+- id: regular-point-analytic-set
+  term:
+    en: regular point of an analytic set
+    vi: điểm chính quy của tập giải tích
+  forms:
+    en: [regular points of an analytic set]
+    vi: [các điểm chính quy của tập giải tích]
+  home: N15/08-analytic-sets/02-aset-definition
+  prerequisites: [complex-analytic-set]
+  mathlib: none
+- id: local-parametrization-theorem
+  term:
+    en: local parametrization theorem
+    vi: định lý tham số hóa địa phương
+  forms:
+    en: [local parametrization]
+    vi: [tham số hóa địa phương]
+  home: N15/08-analytic-sets/04-aset-parametrization
+  prerequisites: [irreducible-germ-analytic, weierstrass-polynomial, polynomial-discriminant]
+  mathlib: none
+- id: ruckert-nullstellensatz
+  term:
+    en: Rückert's Nullstellensatz
+    vi: định lý không điểm Rückert
+  forms:
+    en: []
+    vi: []
+  home: N15/08-analytic-sets/05-aset-nullstellensatz
+  prerequisites: [local-parametrization-theorem, radical-ideal]
+  mathlib: none
+- id: dimension-analytic-set
+  term:
+    en: dimension of an analytic set
+    vi: số chiều của tập giải tích
+  forms:
+    en: []
+    vi: []
+  home: N15/08-analytic-sets/06-aset-dimension
+  prerequisites: [complex-analytic-set, krull-dimension]
+  mathlib: none
+- id: finite-holomorphic-map
+  term:
+    en: finite holomorphic map
+    vi: ánh xạ chỉnh hình hữu hạn
+  forms:
+    en: [finite holomorphic maps]
+    vi: [các ánh xạ chỉnh hình hữu hạn]
+  home: N15/08-analytic-sets/08-aset-chow
+  prerequisites: [complex-analytic-set, proper-map]
+  mathlib: none
+- id: chow-theorem-analytic
+  term:
+    en: Chow's theorem on analytic sets
+    vi: định lý Chow về tập giải tích
+  forms:
+    en: []
+    vi: []
+  home: N15/08-analytic-sets/08-aset-chow
+  prerequisites: [finite-holomorphic-map, dimension-analytic-set, complex-projective-space]
   mathlib: none

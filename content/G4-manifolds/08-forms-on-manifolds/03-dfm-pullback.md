@@ -46,13 +46,16 @@ The restriction of a form to a submanifold is a pullback. If $\iota \colon S \to
 
 In the polar example the factor $r$ is the Jacobian determinant of $F$. This holds for every top form.
 
-::: proposition prop:dfm-top-pullback (The pullback of a top form) {lean="none: this library has not stated it yet"}
+::: proposition prop:dfm-top-pullback (The pullback of a top form)
 Let $F \colon M \to N$ be a smooth map of $n$-manifolds, with charts $(x^j)$ on $M$ and $(y^i)$ on $N$. Then
 $$ F^*\big( g \, dy^1 \wedge \dots \wedge dy^n \big) = (g \circ F) \, \det\Big( \frac{\partial F^i}{\partial x^j} \Big) \, dx^1 \wedge \dots \wedge dx^n . $$ {#eq:dfm-top-pullback}
 :::
 
 ::: proof
 By rule 1 it suffices to take $g = 1$. By @prop:dfm-wedge-basis the top form $F^*(dy^1 \wedge \dots \wedge dy^n)$ is $h \, dx^1 \wedge \dots \wedge dx^n$, where $h$ is its value on $(\partial_1, \dots, \partial_n)$. By @eq:dfm-pullback and @eq:dfm-wedge-det this value is $\det\big( dy^i(dF(\partial_j)) \big) = \det\big( \partial F^i / \partial x^j \big)$.
+:::
+
+::: lean prop:dfm-top-pullback
 :::
 
 This is @eq:df-pullback-det of N2, now between charts of manifolds. With $F$ the identity of $M$ and two charts, it gives the change of the top basis form,

@@ -77,7 +77,7 @@ Here the plus side is the upper half-plane. The matrix of the jump stands on the
 
 We state this without a full proof, but we can see where the orthogonality comes from. The first row says that $Y_{11}$ has no jump. It is an entire function with $Y_{11} \sim z^n$, so it is a polynomial $\pi_n$. Then $Y_{12}^+ - Y_{12}^- = \pi_n w$, so
 $$ Y_{12}(z) = \frac{1}{2\pi i} \int_{-\infty}^\infty \frac{\pi_n(x) \, w(x)}{x - z} \, dx . $$
-We need $z^n Y_{12}(z) \to 0$. As in @eq:rhpr-moment-series this says that $\int \pi_n(x) \, x^m \, w(x) \, dx = 0$ for $m = 0, \ldots, n - 1$. So the conditions of @sec:rhpr-nonhomogeneous are here the orthogonality. The problem @eq:rhpr-fik contains the number $n$ only at $\infty$, and this is why it is used to study $\pi_n$ for large $n$.
+We need $z^n Y_{12}(z) \to 0$. As in @eq:rhpr-moment-series this says that $\int \pi_n(x) \, x^m \, w(x) \, dx = 0$ for $m = 0, \ldots, n - 1$. Here the series need not converge, but the first $n$ terms with an error term are enough, because all moments of $w$ exist. So the conditions of @sec:rhpr-nonhomogeneous are here the orthogonality. The problem @eq:rhpr-fik contains the number $n$ only at $\infty$, and this is why it is used to study $\pi_n$ for large $n$.
 
 ::: check chk:rhpr-matrix
 1. Find the partial indices of the diagonal matrix with the entries $\frac{2t - 1}{t + 3}$ and $\frac{1}{t^2}$.

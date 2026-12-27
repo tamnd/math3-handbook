@@ -1,0 +1,3 @@
+# The labels of figs/G16/g16-delz-trapezoids.py in Vietnamese.
+alt:
+  g16-delz-trapezoids: "Bốn hình thang được tô có cùng chiều rộng, đứng cạnh nhau. Hình thứ nhất là một hình vuông với số 0 ở mỗi cạnh. Trong các hình khác, cạnh trên đi xuống về bên phải, và cạnh trái dài hơn trong mỗi hình tiếp theo. Các số ở cạnh trái là 1, 2 và 3, ở cạnh phải là -1, -2 và -3, và là 0 ở dưới và ở trên."

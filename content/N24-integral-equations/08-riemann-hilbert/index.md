@@ -33,6 +33,6 @@ After this chapter you can:
 
 The chapter rests on Chapter 6. You need the class $C^\alpha(\Gamma)$ (@def:plem-hoelder), the jump formulas (@thm:plem-sokhotski-plemelj), Privalov's theorem (@thm:plem-privalov) and the description of boundary values (@thm:plem-boundary-values). You also need gluing along a curve (@lem:plem-glue) and Cauchy integrals over an arc (@prop:plem-ends).
 
-From N5 you need Liouville's theorem for polynomials (@prop:cif-polynomial-growth), removable singularities (@thm:laur-riemann-removable), the argument principle (@thm:argp-argument-principle) and the uniqueness of a harmonic function with given boundary values (@cor:harm-uniqueness). From N2 you need the winding number (@def:winding-number). From N3 you need the Neumann series (@prop:cmap-neumann), from N7 Fredholm operators (@def:fred-operator, @def:fred-index), and from N8 Fourier series in $L^2$ (@thm:ltwo-riesz-fischer).
+From N5 you need Liouville's theorem for polynomials (@prop:cif-polynomial-growth), removable singularities (@thm:laur-riemann-removable) and the argument principle (@thm:argp-argument-principle). From N2 you need the winding number (@def:winding-number). From N3 you need the Neumann series (@prop:cmap-neumann), from N7 Fredholm operators (@def:fred-operator, @def:fred-index), and from N8 Fourier series in $L^2$ (@thm:ltwo-riesz-fischer).
 
 Dimensions are over the complex numbers, except in @sec:rhpr-hilbert, where they are over the real numbers.

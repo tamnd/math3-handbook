@@ -4,7 +4,7 @@ title: The homogeneous problem
 
 We solve $\Phi^+ = G\Phi^-$. If $G = e^h$ with a continuous $h$, then $\Phi = e^\Omega$ is a solution as soon as $\Omega^+ - \Omega^- = h$. This is the jump problem of Chapter 6, and $\Omega = Ch$ solves it. If $\kappa \ne 0$, there is no such $h$. But $t^{-\kappa} G(t)$ has the index 0 if the point 0 is in $D$, and the factor $t^\kappa$ can be moved to the function outside.
 
-In this section 0 is in $D$. This is no loss, because we can move the curve. We also assume $G \in C^\alpha(\Gamma)$ with $0 < \alpha < 1$ and $G(t) \ne 0$ for all $t$. A function in $C^1(\Gamma)$, that is, with a Lipschitz condition, is in $C^\alpha(\Gamma)$ for each $\alpha < 1$. So for the exponent 1 the results hold with any smaller exponent. With the exponent 1 itself they are false, because Privalov's theorem is false for it.
+In this section 0 is in $D$. This is no loss, because we can move the curve. We also assume $G \in C^\alpha(\Gamma)$ with $0 < \alpha < 1$ and $G(t) \ne 0$ for all $t$. A function in $C^1(\Gamma)$, that is, with a Lipschitz condition (it need not have a derivative), is in $C^\alpha(\Gamma)$ for each $\alpha < 1$. So for the exponent 1 the results hold with any smaller exponent. With the exponent 1 itself they are false, because Privalov's theorem is false for it.
 
 ## The canonical solution
 

@@ -1,0 +1,12 @@
+key: goemanswilliamson1995a
+type: article
+authors: [Michel X. Goemans, David P. Williamson]
+title: "A general approximation technique for constrained forest problems"
+journal: SIAM Journal on Computing
+volume: 24
+number: 2
+year: 1995
+pages: 296-317
+doi: 10.1137/S0097539793242618
+open: false
+note: "The primal-dual method for a class of problems on forests in graphs, among them the Steiner forest."

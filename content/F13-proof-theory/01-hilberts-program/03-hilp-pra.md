@@ -8,7 +8,7 @@ Which methods are finite? Hilbert gave examples and no definition. He computed w
 
 The functions come first. A primitive recursive function is built from a few initial functions by composition and by recursion $h(x, 0) = f(x)$, $h(x, y + 1) = g(x, y, h(x, y))$ (@def:prec-primitive-recursive). The steps by which it is built form a finite term, and we call this term a *definition* of the function. One function has many definitions. The theory has one function sign for each definition.
 
-::: definition def:hilp-pra (Primitive recursive arithmetic)
+::: definition def:hilp-pra (Primitive recursive arithmetic) {lean="none: Mathlib has no theory PRA"}
 The language of $\mathsf{PRA}$ has the sign $=$, the constant $0$, the unary function sign $S$, and a function sign for each definition of a primitive recursive function, with the same number of arguments. **Primitive recursive arithmetic** is the theory $\mathsf{PRA}$ in classical first-order logic with these axioms.
 
 1. $S(x) \ne 0$, and $S(x) = S(y) \rightarrow x = y$.

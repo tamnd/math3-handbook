@@ -1,0 +1,9 @@
+# The labels of figs/C7/c7-subm-hexagon.py in Vietnamese.
+'$(3,2,1)\ \ \text{order}\ 1\,2\,3$': '$(3,2,1)\ \ \text{thứ tự}\ 1\,2\,3$'
+'$(2,3,1)\ \ \text{order}\ 2\,1\,3$': '$(2,3,1)\ \ \text{thứ tự}\ 2\,1\,3$'
+'$(1,3,2)\ \ \text{order}\ 2\,3\,1$': '$(1,3,2)\ \ \text{thứ tự}\ 2\,3\,1$'
+'$(1,2,3)\ \ \text{order}\ 3\,2\,1$': '$(1,2,3)\ \ \text{thứ tự}\ 3\,2\,1$'
+'$(2,1,3)\ \ \text{order}\ 3\,1\,2$': '$(2,1,3)\ \ \text{thứ tự}\ 3\,1\,2$'
+'$(3,1,2)\ \ \text{order}\ 1\,3\,2$': '$(3,1,2)\ \ \text{thứ tự}\ 1\,3\,2$'
+alt:
+  c7-subm-hexagon: 'Một hình lục giác đều. Các góc của nó lần lượt là các vectơ (3, 2, 1), (2, 3, 1), (1, 3, 2), (1, 2, 3), (2, 1, 3) và (3, 1, 2). Ở mỗi góc có thứ tự của các phần tử ứng với nó: 1 2 3, 2 1 3, 2 3 1, 3 2 1, 3 1 2 và 1 3 2. Điểm (2, 2, 2) nằm ở giữa.'

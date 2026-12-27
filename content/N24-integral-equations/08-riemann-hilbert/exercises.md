@@ -24,7 +24,7 @@ Find the solution of $\Phi^+(t) - \Phi^-(t) = \frac{1}{t - 3}$ with $\Phi(\infty
 2. on the circle $|t| = 4$.
 :::
 
-::: exercise exr:rhpr-zero {level=1}
+::: exercise exr:rhpr-zero {level=2}
 Let $\Gamma$ be the unit circle and $G(t) = t - 1$. This coefficient has a zero on $\Gamma$.
 
 1. Find all solutions of $\Phi^+ = G\Phi^-$ that are bounded at $\infty$. *Hint: Consider the function that is $\Phi$ inside and $(z - 1)\Phi$ outside.*
@@ -85,13 +85,13 @@ Consider Hilbert's problem for $\lambda(e^{i\theta}) = e^{-i\theta}$ and a real 
 ::: exercise exr:rhpr-minus-one {level=2}
 Let $\kappa = \operatorname{wind} G = -1$.
 
-1. Show that $\Phi^+ = G\Phi^- + g$ has exactly one solution for each $g \in C^\alpha(\Gamma)$ that is bounded at $\infty$, and that $\Phi(\infty) = -\frac{\mu_0}{2\pi i}$ with the moment $\mu_0$ of @eq:rhpr-moments.
+1. Show that for each $g \in C^\alpha(\Gamma)$ the problem $\Phi^+ = G\Phi^- + g$ has exactly one solution that is bounded at $\infty$, and that $\Phi(\infty) = -\frac{\mu_0}{2\pi i}$ with the moment $\mu_0$ of @eq:rhpr-moments.
 2. Let $\Gamma$ be the unit circle, $G(t) = \frac1t$ and $g(t) = \frac{1}{t - 3} + \frac{1}{3t - 1}$. Find the solution and check $\Phi(\infty)$.
 3. A program must solve the problem $\Phi^+ = G\Phi^- + g$ with $\Phi(\infty) = 0$ and $\kappa = -1$. The data $g$ have small errors. What do you expect?
 :::
 
 ::: exercise exr:rhpr-null-space {level=2}
-Let $a + b = 1$ on $\Gamma$, and let $p = a - b$ be a polynomial without zeros on $\Gamma$. Let $a_1, \ldots, a_m$ be its zeros in $D$, repeated by their order, and $p_i(t) = \prod_{j=1}^m (t - a_j)$.
+Let $0 \in D$ and $a + b = 1$ on $\Gamma$, and let $p = a - b$ be a polynomial without zeros on $\Gamma$. Let $a_1, \ldots, a_m$ be its zeros in $D$, repeated by their order, and $p_i(t) = \prod_{j=1}^m (t - a_j)$.
 
 1. Show that the kernel of $aI + bS$ in $C^\alpha(\Gamma)$ consists of the functions $\frac{b \, Q}{p_i}$ with polynomials $Q$ of degree at most $m - 1$.
 2. Write down $a$, $b$ and the kernel for $p(t) = 4t^2 - 1$ on the unit circle. Check one function of the kernel in the equation.

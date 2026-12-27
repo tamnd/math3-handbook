@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.24pt" height="147.25pt" viewBox="0 0 271.24 147.25">
 <!-- figure n24-rhpr-setup from figs/N24/n24-rhpr-setup.py, function setup; fig:rhpr-setup -->
-<metadata id="m3-figure">{"name": "n24-rhpr-setup", "source": "figs/N24/n24-rhpr-setup.py", "function": "setup", "labels": ["fig:rhpr-setup"], "sha256": "ef60379fa5fb9b749088615b67afab33ecae951cb1d5a7b0a086a2c770ff42fe", "alt": "A closed curve Gamma with an arrow that shows the counterclockwise direction. The inside is light and has the name D. Two arrows come to a point t of the curve, one from the inside with the name Phi plus and one from the outside with the name Phi minus. Beside the curve stands the equation Phi plus = G Phi minus + g."}</metadata>
+<metadata id="m3-figure">{"name": "n24-rhpr-setup", "source": "figs/N24/n24-rhpr-setup.py", "function": "setup", "labels": ["fig:rhpr-setup"], "sha256": "2cf9ea252d3781a7e5aff4246373a55c6f7c6e7af21c3aaf135d654718b2a662", "alt": "A closed curve Gamma with an arrow that shows the counterclockwise direction. The inside is light and has the name D. Two arrows show how z comes to a point t of the curve, one from the inside with the name Phi plus and one from the outside with the name Phi minus. Beside the curve stands the equation Phi plus = G Phi minus + g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,11 @@
+key: openai2026multtwo
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Ambiently homeomorphic isolated hypersurfaces of multiplicities two and three
+series: Preprint of September 24, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Ambiently-homeomorphic-isolated-hypersurfaces-of-multiplicities-two-and-three-September-24-2026/paper.pdf
+open: true
+note: Claims two hypersurface germs with isolated singularities and the multiplicities 2 and 3 that a homeomorphism of the ambient space takes to each other, in a dimension divisible by 8. Not refereed.

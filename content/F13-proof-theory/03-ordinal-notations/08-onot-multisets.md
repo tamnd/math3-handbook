@@ -8,7 +8,7 @@ The proof that the free game ends used ordinals. The levels were numbers. What i
 
 Let $A$ be a set with a relation $<$. We read $y < x$ as "$y$ is simpler than $x$". A state of the game is a finite multiset $M$ on $A$: a finite collection in which an element can occur more than once. Let $M + K$ be the multiset with all elements of $M$ and of $K$, counted together.
 
-::: definition def:onot-multiset-order (Multiset order)
+::: definition def:onot-multiset-order (Multiset order) {lean="none: planned in math3-lean, from the relation for one move in Mathlib"}
 Let $<$ be a relation on $A$. A *move* takes one element $x$ out of a finite multiset and puts in finitely many elements $y_1, \dots, y_r$ with $y_i < x$ for each $i$, where $r \ge 0$. So it goes from $K + \{x\}$ to $K + \{y_1, \dots, y_r\}$. The **multiset order** on the finite multisets on $A$ is the relation $N <_{\mathrm{m}} M$ that holds if one comes from $M$ to $N$ by one or more moves.
 :::
 

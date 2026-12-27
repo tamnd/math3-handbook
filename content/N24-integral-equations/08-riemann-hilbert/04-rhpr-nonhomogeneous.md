@@ -17,7 +17,7 @@ Let $G$, $g$, $X$ and $\Psi$ be as above and $\kappa = \operatorname{wind} G$.
 1. The solutions of $\Phi^+ = G\Phi^- + g$ are the functions
 $$ \Phi = X \, (\Psi + P) \qquad \text{with a polynomial } P . $$ {#eq:rhpr-general}
 Their limits $\Phi^+$ and $\Phi^-$ are in $C^\alpha(\Gamma)$.
-2. Let $\kappa \ge -1$. For each $g$ there is a solution that is bounded at $\infty$. All of them are given by @eq:rhpr-general with $\deg P \le \kappa$. So there are $\kappa + 1$ free constants, and for $\kappa = -1$ there is exactly one solution.
+2. Let $\kappa \ge -1$. For each $g$ there is a solution that is bounded at $\infty$. All of them are given by @eq:rhpr-general with $\deg P \le \kappa$, where $\deg P \le -1$ means that $P = 0$. So there are $\kappa + 1$ free constants, and for $\kappa = -1$ there is exactly one solution.
 3. Let $\kappa \le -2$. There is a solution that is bounded at $\infty$ if and only if $\mu_m = 0$ for $m = 0, 1, \ldots, -\kappa - 2$. These are $-\kappa - 1$ conditions. Then $\Phi = X\Psi$ is the only one.
 4. For solutions with $\Phi(\infty) = 0$ the number $\kappa$ takes the place of $\kappa + 1$. If $\kappa \ge 0$, there is a solution for each $g$, and $\deg P \le \kappa - 1$. If $\kappa \le -1$, there is a solution if and only if $\mu_m = 0$ for $m = 0, \ldots, -\kappa - 1$. These are $-\kappa$ conditions, and $\Phi = X\Psi$ is the only solution.
 5. The conditions are independent: for given numbers $\nu_0, \ldots, \nu_r$ there is a $g \in C^\alpha(\Gamma)$ with $\mu_m = \nu_m$ for $m = 0, \ldots, r$.
@@ -69,7 +69,7 @@ For a check take $c_0 = c_1 = 0$. Then $G\Phi^- + g = -\frac{2t - 1}{t + 3} \cdo
 *A problem with conditions.* Let $G(t) = t^{-3}$. Then $\kappa = -3$, $X = 1$ inside and $X = z^3$ outside. A solution that is bounded at $\infty$ exists exactly when $\int_\Gamma g \, d\tau = 0$ and $\int_\Gamma g \, \tau \, d\tau = 0$. These are the two conditions $g_{-1} = g_{-2} = 0$ on the Fourier coefficients. If they hold, then $\Phi(z) = \sum_{n \ge 0} g_n z^n$ inside and $\Phi(z) = -\sum_{n \le -3} g_n z^{n + 3}$ outside.
 :::
 
-On the circle the moments are Fourier coefficients: if $\frac{g}{X^+} = \sum_k d_k t^k$, then $\mu_m = 2\pi i \, d_{-m-1}$. The function `Moments` of the package `examples/N24/rhp` computes them, and so a program can decide if a problem is solvable. In floating-point numbers the moments are never exactly 0. The program then finds a right side near $g$ for which the conditions hold.
+On the circle the moments are Fourier coefficients: if $\frac{g}{X^+} = \sum_k d_k t^k$, then $\mu_m = 2\pi i \, d_{-m-1}$. The function `Moments` of the package `examples/N24/rhp` computes them, and so a program can decide if a problem is solvable. In floating-point numbers the moments are never exactly 0. So a program compares them with a small bound. If they are below it, the program computes $X(\Psi + P)$. This function solves the problem for a right side near $g$.
 
 ::: pitfall pit:rhpr-plus-one (One constant more or less)
 For $\kappa = -1$ a solution that is bounded at $\infty$ always exists, but one with $\Phi(\infty) = 0$ needs a condition. If two books give the counts $\kappa + 1$ and $\kappa$, they use different classes. The singular equations of the next section need $\Phi(\infty) = 0$.

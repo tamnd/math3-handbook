@@ -115,7 +115,7 @@ with the branches off $[-1, 1]$ that behave at $\infty$ like $\frac1z$, 1, 1 and
 
 @thm:siec-finite-hilbert solves the equation of a thin wing with Chebyshev polynomials,
 $$ \frac1\pi \operatorname{PV} \int_{-1}^1 \frac{\varphi(t)}{t - x} \, dt = f(x) \qquad (-1 < x < 1) . $$ {#eq:rhpr-airfoil}
-The left side is $iS\varphi$, so $S\varphi = -if$. We look for $\varphi$ among the functions $\Phi^+ - \Phi^-$, where $\Phi$ is in a class $B$ and $\Phi(\infty) = 0$. For such a function
+Let $f \in C^\alpha([-1, 1])$ with $0 < \alpha < 1$. The left side is $iS\varphi$, so $S\varphi = -if$. We look for $\varphi$ among the functions $\Phi^+ - \Phi^-$, where $\Phi$ is in a class $B$ and $\Phi(\infty) = 0$. For such a function
 $$ \Phi = C\varphi , \qquad S\varphi = \Phi^+ + \Phi^- . $$ {#eq:rhpr-arc-density}
 To prove the first formula, let $z$ be off $\Gamma$, and integrate $\frac{\Phi(\tau)}{\tau - z}$ over a closed curve around $\Gamma$ that does not go around $z$. The curve consists of two lines parallel to the segment and two small circular arcs of the radius $r$ around the ends. By Cauchy's formula for the outside and $\Phi(\infty) = 0$ the integral is $-2\pi i \, \Phi(z)$. When the lines move to the segment, we get $\int (\Phi^- - \Phi^+) \frac{d\tau}{\tau - z}$ over $[-1 + r, 1 - r]$, plus the arcs. These have the length $O(r)$, and $|\Phi| = O(r^{-\delta})$ on them with $\delta < 1$. So their part tends to 0 for $r \to 0$. The second formula follows from the first one and part 1 of @prop:plem-ends, because $\varphi$ is Hölder continuous on each closed part of $(-1, 1)$.
 
@@ -135,7 +135,7 @@ The number $\kappa$ of the class says what happens to $c$:
 For a wing, $\varphi$ is the density of the circulation. The end where the air leaves the wing is sharp, and the speed must stay bounded there. This picks one of the two lines with $\kappa = 0$. The four lines agree with parts 2 to 4 of @thm:siec-finite-hilbert. There the solutions are sought in an $L^2$ space with a weight, and here the class of the canonical solution says what is allowed at the ends.
 
 ::: algorithm alg:rhpr-airfoil (The airfoil equation in four classes)
-Input: `f`, the class as two truth values `left` (bounded at $-1$) and `right` (bounded at 1), the point `x`, and the number `n` of nodes. Output: $\varphi(x)$ with $c = 0$. The program writes $f(t) = f(x) + (f(t) - f(x))$. The integral with the constant $f(x)$ is known in closed form. The rest has a smooth function times $\frac{1}{\sqrt{1 - t^2}}$, and the Gauss rule with the nodes $\cos \frac{\pi (j + 1/2)}{n}$ computes it.
+Input: `f`, the class as two truth values `left` (bounded at $-1$) and `right` (bounded at 1), the point `x`, and the number `n` of nodes. Output: $\varphi(x)$ with $c = 0$. The program writes $f(t) = f(x) + (f(t) - f(x))$. The integral with the constant $f(x)$ is known in closed form. The rest has a smooth function times $\frac{1}{\sqrt{1 - t^2}}$, and the Gauss rule with the nodes $\cos \frac{\pi (j + 1/2)}{n}$ computes it. The point $x$ must not be a node, because the quotient $\frac{f(t) - f(x)}{t - x}$ then has no value. For $x = 0$ this happens with each odd $n$.
 
 ```go file=examples/N24/rhp/rhp.go region=airfoil
 q := math.Sqrt(1 - x*x)
@@ -173,7 +173,7 @@ The differences of two rows are multiples of $\frac{1}{\sqrt{1 - x^2}}$. Put int
 
 ## Jumps on a closed curve
 
-A coefficient on a closed curve $\Gamma$ that is Hölder continuous up to one jump at a point $c$ is of the same kind. We cut $\Gamma$ at $c$. The curve is then an arc whose two ends are the same point, and $h = \log G$ has two limits $h(c+)$ and $h(c-)$ there. Behind $c$ and before $c$ the two logarithms add, and $X$ behaves near $c$ like the power
+A coefficient on a closed curve $\Gamma$ that is Hölder continuous up to one jump at a point $c$ is of the same kind. We cut $\Gamma$ at $c$. The curve is then an arc whose two ends are the same point, and $h = \log G$ has two limits $h(c+)$ and $h(c-)$ there. Here $h(c+)$ is the limit from the points after $c$ in the direction of $\Gamma$, and $h(c-)$ is the limit from the points before $c$. The start of the arc gives the term $-\frac{h(c+)}{2\pi i} \log(z - c)$ of $Ch$, and its end gives $\frac{h(c-)}{2\pi i} \log(z - c)$. We state the result without a proof: $X$ behaves near $c$ like the power
 $$ (z - c)^{\gamma_c} , \qquad \gamma_c = n + \frac{h(c-) - h(c+)}{2\pi i} , \qquad n \in \mathbb{Z} , $$ {#eq:rhpr-jump-exponent}
 times a function that is bounded and bounded away from 0. The integer $n$ again belongs to the class of solutions. With $X = (z - c)^n e^{Ch}$ the index of the class is $-n$. @exr:rhpr-jump treats an example with all formulas. For more jumps there is one factor for each of them. An arc $\Gamma_0$ is the special case in which $\Gamma_0$ is a part of $\Gamma$ and $G = 1$ on the rest. Then the coefficient has two jumps, and @eq:rhpr-jump-exponent gives @eq:rhpr-exponents.
 

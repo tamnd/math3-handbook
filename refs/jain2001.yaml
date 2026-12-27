@@ -1,0 +1,12 @@
+key: jain2001
+type: article
+authors: [Kamal Jain]
+title: "A factor 2 approximation algorithm for the generalized Steiner network problem"
+journal: Combinatorica
+volume: 21
+number: 1
+year: 2001
+pages: 39-60
+doi: 10.1007/s004930170004
+open: false
+note: "Iterative rounding: each corner of the linear program has an entry of at least 1/2."
