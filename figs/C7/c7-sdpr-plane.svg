@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.13pt" height="149.65pt" viewBox="0 0 302.13 149.65">
 <!-- figure c7-sdpr-plane from figs/C7/c7-sdpr-plane.py, function plane; fig:sdpr-plane -->
-<metadata id="m3-figure">{"name": "c7-sdpr-plane", "source": "figs/C7/c7-sdpr-plane.py", "function": "plane", "labels": ["fig:sdpr-plane"], "sha256": "8c6e24faf1934f7f8811392521e7c9fe49df794a0e55217a1719a8a4a1fbf06e", "alt": "Two panels. (a) A shaded plane in space through the common start of three arrows. The arrow g stands upright on the plane. The arrow u is above the plane and the arrow v is below it. (b) A circle with two arrows u and v that have the angle theta. Two opposite arcs of the circle are drawn thick, and each one has the length theta. A third arrow, the projection of g, points into one of the thick arcs, and its angle phi is measured from the horizontal axis."}</metadata>
+<metadata id="m3-figure">{"name": "c7-sdpr-plane", "source": "figs/C7/c7-sdpr-plane.py", "function": "plane", "labels": ["fig:sdpr-plane"], "sha256": "8d274c6abe467a7c43140f5182f72bc2c52f594ebbb011cfc8b705d20a5c3b46", "alt": "Two panels. (a) A shaded plane in space through the common start of three arrows. The arrow g stands upright on the plane. The arrow u is above the plane and the arrow v is below it. (b) A circle with two arrows u and v that have the angle theta. Two opposite arcs of the circle are drawn thick, and each one has the length theta. A third arrow, the projection of g, points into one of the thick arcs, and its angle phi is measured from the horizontal axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -42,25 +42,25 @@
 <path clip-rule="nonzero" d="M 213 2.03 L 252 2.03 L 252 83 L 213 83 Z M 213 2.03 "/>
 </clipPath>
 </defs>
-<path fill="none" stroke-width="1.196" stroke="#b45309" stroke-miterlimit="10" d="M 72.91 -76.34 L 106.4 -95.75 " transform="matrix(0.997, 0, 0, -0.997, -2.111, -1.645)"/>
-<path fill="#b45309" stroke-width="0.921" stroke="#b45309" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0.863, 0.5, 0.5, -0.863, 102.115, 92.745)"/>
-<path fill="#c2e4e1" fill-opacity="0.7" d="M 138.96 72.18 L 54.11 39.85 L 2.18 76.76 L 87.07 109.12 Z M 138.96 72.18 "/>
-<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 72.91 -76.34 L 77.1 -37.94 " transform="matrix(0.997, 0, 0, -0.997, -2.111, -1.645)"/>
-<path fill="#1f2328" stroke-width="0.889" stroke="#1f2328" stroke-miterlimit="10" d="M 3.96 0 L 1.48 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0.108, -0.991, -0.991, -0.108, 74.54, 38.26)"/>
-<path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 72.91 -76.34 L 100.84 -62.81 " transform="matrix(0.997, 0, 0, -0.997, -2.111, -1.645)"/>
-<path fill="#1d4ed8" stroke-width="0.921" stroke="#1d4ed8" stroke-miterlimit="10" d="M 4.1 0 L 1.52 0.94 L 2.4 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0.897, -0.435, -0.435, -0.897, 96.498, 61.923)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 141.48 -74.04 L 56.38 -41.61 " transform="matrix(0.997, 0, 0, -0.997, -2.111, -1.645)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 56.38 -41.61 L 4.31 -78.63 " transform="matrix(0.997, 0, 0, -0.997, -2.111, -1.645)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 4.31 -78.63 L 89.43 -111.09 " transform="matrix(0.997, 0, 0, -0.997, -2.111, -1.645)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 89.43 -111.09 L 141.48 -74.04 " transform="matrix(0.997, 0, 0, -0.997, -2.111, -1.645)"/>
+<path fill="none" stroke-width="1.196" stroke="#b45309" stroke-miterlimit="10" d="M 72.91 -73.16 L 89.66 -115.29 " transform="matrix(0.997, 0, 0, -0.997, -2.111, -1.645)"/>
+<path fill="#b45309" stroke-width="0.921" stroke="#b45309" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.4 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0.368, 0.926, 0.926, -0.368, 86.496, 111.304)"/>
+<path fill="#c2e4e1" fill-opacity="0.7" d="M 88.73 86.8 L 138.96 77.02 L 52.44 55.82 L 2.18 65.6 Z M 88.73 86.8 "/>
+<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 72.91 -73.16 L 79.67 -24.47 " transform="matrix(0.997, 0, 0, -0.997, -2.111, -1.645)"/>
+<path fill="#1f2328" stroke-width="0.889" stroke="#1f2328" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0.137, -0.988, -0.988, -0.137, 77.045, 24.815)"/>
+<path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 72.91 -73.16 L 114.2 -49.08 " transform="matrix(0.997, 0, 0, -0.997, -2.111, -1.645)"/>
+<path fill="#1d4ed8" stroke-width="0.921" stroke="#1d4ed8" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0.861, -0.502, -0.502, -0.861, 109.895, 48.385)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 91.11 -88.7 L 141.48 -78.89 " transform="matrix(0.997, 0, 0, -0.997, -2.111, -1.645)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 141.48 -78.89 L 54.71 -57.63 " transform="matrix(0.997, 0, 0, -0.997, -2.111, -1.645)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 54.71 -57.63 L 4.31 -67.44 " transform="matrix(0.997, 0, 0, -0.997, -2.111, -1.645)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 4.31 -67.44 L 91.11 -88.7 " transform="matrix(0.997, 0, 0, -0.997, -2.111, -1.645)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="72.656" y="27.015"/>
+<use xlink:href="#glyph-0-0" x="75.313" y="13.589"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-1" x="105.291" y="61.467"/>
+<use xlink:href="#glyph-0-1" x="118.462" y="47.56"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-2" x="110.69" y="97.383"/>
+<use xlink:href="#glyph-0-2" x="92.374" y="118.272"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="65.935" y="142.141"/>

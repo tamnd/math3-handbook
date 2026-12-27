@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="147.58pt" viewBox="0 0 302.5 147.58">
 <!-- figure c7-sdpr-two-sat from figs/C7/c7-sdpr-two-sat.py, function two_sat; fig:sdpr-two-sat -->
-<metadata id="m3-figure">{"name": "c7-sdpr-two-sat", "source": "figs/C7/c7-sdpr-two-sat.py", "function": "two_sat", "labels": ["fig:sdpr-two-sat"], "sha256": "09138fd96616c035a8475ebf6ef95d9cb297f57bf45c2982fc9a3f264a56caf8", "alt": "Two panels. (a) A circle with three arrows from its center. The arrow v_0 points up, the arrow a points up and to the right, and the arrow b points to the left and a little down. A dashed line through the center falls to the right. The half circle above the line is shaded and contains v_0 and a, but not b. (b) A circle with the arrow v_0 upwards and the arrows a and b, which are turned by 60 degrees to the left and to the right of it."}</metadata>
+<metadata id="m3-figure">{"name": "c7-sdpr-two-sat", "source": "figs/C7/c7-sdpr-two-sat.py", "function": "two_sat", "labels": ["fig:sdpr-two-sat"], "sha256": "6280bccbdf6681e16ef380e7050676075ae433b7e6bfd12e556b062c7e2c46e6", "alt": "Two panels. (a) A circle with three arrows from its center. The arrow v_0 points up, the arrow a points up and to the right, and the arrow b points to the left and a little down. A dashed line through the center falls to the right. The half circle above the line is shaded and contains v_0 and a, but not b. (b) A circle with the arrow v_0 upwards and the arrows a and b, which are turned by 60 degrees to the left and to the right of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -138,60 +138,60 @@
 <use xlink:href="#glyph-1-1" x="215.885" y="44.759"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="193.325" y="92.876"/>
+<use xlink:href="#glyph-1-2" x="193.325" y="85.555"/>
 </g>
-<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -72.55 71.77 L -69.77 71.77 " transform="matrix(0.997, 0, 0, -0.997, 265.673, 166.412)"/>
+<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -72.55 71.77 L -69.77 71.77 " transform="matrix(0.997, 0, 0, -0.997, 265.673, 159.091)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="193.325" y="101.46"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="197.288" y="97.28"/>
+<use xlink:href="#glyph-1-3" x="193.325" y="94.139"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="201.053" y="97.168"/>
+<use xlink:href="#glyph-0-5" x="197.288" y="89.959"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="207.195" y="97.168"/>
+<use xlink:href="#glyph-0-6" x="201.053" y="89.847"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="216.17" y="92.876"/>
-</g>
-<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -49.64 71.77 L -46.86 71.77 " transform="matrix(0.997, 0, 0, -0.997, 265.673, 166.412)"/>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="216.17" y="101.46"/>
+<use xlink:href="#glyph-0-7" x="207.195" y="89.847"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="222.121" y="97.168"/>
+<use xlink:href="#glyph-1-2" x="216.17" y="85.555"/>
+</g>
+<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -49.64 71.77 L -46.86 71.77 " transform="matrix(0.997, 0, 0, -0.997, 265.673, 159.091)"/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-4" x="216.17" y="94.139"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="231.094" y="92.876"/>
-</g>
-<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -34.68 71.77 L -31.9 71.77 " transform="matrix(0.997, 0, 0, -0.997, 265.673, 166.412)"/>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="231.094" y="101.46"/>
+<use xlink:href="#glyph-0-7" x="222.121" y="89.847"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="237.045" y="97.168"/>
+<use xlink:href="#glyph-1-2" x="231.094" y="85.555"/>
+</g>
+<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -34.68 71.77 L -31.9 71.77 " transform="matrix(0.997, 0, 0, -0.997, 265.673, 159.091)"/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-4" x="231.094" y="94.139"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="246.018" y="92.876"/>
-</g>
-<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -19.71 71.77 L -16.93 71.77 " transform="matrix(0.997, 0, 0, -0.997, 265.673, 166.412)"/>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="246.018" y="101.46"/>
+<use xlink:href="#glyph-0-7" x="237.045" y="89.847"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="249.981" y="97.28"/>
+<use xlink:href="#glyph-1-2" x="246.018" y="85.555"/>
+</g>
+<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -19.71 71.77 L -16.93 71.77 " transform="matrix(0.997, 0, 0, -0.997, 265.673, 159.091)"/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-4" x="246.018" y="94.139"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="256.229" y="97.168"/>
+<use xlink:href="#glyph-0-8" x="249.981" y="89.959"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="265.699" y="92.876"/>
+<use xlink:href="#glyph-0-9" x="256.229" y="89.847"/>
 </g>
-<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M 0.03 71.77 L 2.8 71.77 " transform="matrix(0.997, 0, 0, -0.997, 265.673, 166.412)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="265.699" y="101.46"/>
+<use xlink:href="#glyph-1-5" x="265.699" y="85.555"/>
+</g>
+<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M 0.03 71.77 L 2.8 71.77 " transform="matrix(0.997, 0, 0, -0.997, 265.673, 159.091)"/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-6" x="265.699" y="94.139"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="225.948" y="140.041"/>

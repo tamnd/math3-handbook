@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.44pt" height="218.93pt" viewBox="0 0 278.44 218.93">
 <!-- figure c7-sdpr-elliptope from figs/C7/c7-sdpr-elliptope.py, function elliptope; fig:sdpr-elliptope -->
-<metadata id="m3-figure">{"name": "c7-sdpr-elliptope", "source": "figs/C7/c7-sdpr-elliptope.py", "function": "elliptope", "labels": ["fig:sdpr-elliptope"], "sha256": "00b975c676a981ae12aa4551fa87b931b8674fd3ebabe547f1c6c83cf39340ea", "alt": "A solid body like a tetrahedron with round, blown-up faces, inside a cube with thin edges. The body touches four corners of the cube, which are marked and have the labels (1, 1, 1), (1, -1, -1), (-1, 1, -1) and (-1, -1, 1). Six straight segments join the four points on the surface, three in front and three dashed ones behind. Thin curves on the front show that the surface between the segments is curved."}</metadata>
+<metadata id="m3-figure">{"name": "c7-sdpr-elliptope", "source": "figs/C7/c7-sdpr-elliptope.py", "function": "elliptope", "labels": ["fig:sdpr-elliptope"], "sha256": "7b14d5d4892b3e36aa5bc85b3028b1bbb80ae9cef65805b65e5ab8d06d9b4e7e", "alt": "A solid body like a tetrahedron with round, blown-up faces, inside a cube with thin edges. The body touches four corners of the cube, which are marked and have the labels (1, 1, 1), (1, -1, -1), (-1, 1, -1) and (-1, -1, 1). Six straight segments join the four points on the surface, three in front and three dashed ones behind. Thin curves on the front show that the surface between the segments is curved."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -108,19 +108,19 @@
 <use xlink:href="#glyph-0-3" x="172.33" y="213.534"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="113.96" y="127.101"/>
-<use xlink:href="#glyph-0-4" x="117.145" y="127.101"/>
-<use xlink:href="#glyph-0-1" x="122.944" y="127.101"/>
-<use xlink:href="#glyph-0-2" x="127.105" y="127.101"/>
+<use xlink:href="#glyph-0-0" x="138.127" y="136.653"/>
+<use xlink:href="#glyph-0-4" x="141.313" y="136.653"/>
+<use xlink:href="#glyph-0-1" x="147.111" y="136.653"/>
+<use xlink:href="#glyph-0-2" x="151.272" y="136.653"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="130.559" y="127.101"/>
-<use xlink:href="#glyph-0-2" x="134.72" y="127.101"/>
+<use xlink:href="#glyph-0-1" x="154.726" y="136.653"/>
+<use xlink:href="#glyph-0-2" x="158.887" y="136.653"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="138.183" y="127.101"/>
-<use xlink:href="#glyph-0-1" x="143.982" y="127.101"/>
-<use xlink:href="#glyph-0-3" x="148.143" y="127.101"/>
+<use xlink:href="#glyph-0-4" x="162.35" y="136.653"/>
+<use xlink:href="#glyph-0-1" x="168.149" y="136.653"/>
+<use xlink:href="#glyph-0-3" x="172.31" y="136.653"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="3.48" y="42.702"/>
