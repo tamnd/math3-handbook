@@ -49,4 +49,4 @@ def hartogs(a, b):
     b.point(C * u, r=2.2)
     b.segment(C * u, W0, color="muted", width=0.6)
     b.label(C * u, r"\zeta", pos="below", size="footnotesize")
-    a.caption, b.caption = "the figure", "the plane of w"
+    a.caption, b.caption = "the figure", "the circle of integration"
