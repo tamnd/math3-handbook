@@ -59,7 +59,7 @@ The group $R$ is normal in $P$. If $R \ne 1$, then by @lem:pgrp-basic there is a
 Compare the last step with the proof of Burnside's theorem. There $P$ was central in $N_G(P)$, and one transfer to $P$ gave the complement. Here one transfer gives only an abelian quotient. The group $O^p(G)$ collects all steps of a chain of such quotients at once.
 
 ::: example ex:fusn-not-nilpotent (Where the condition fails)
-In $S_4$ the subgroup $V$ is normal, and $N_G(V)/C_G(V) \cong S_3$ is not a 2-group. In $\mathrm{SL}_2(3)$ the Sylow subgroup $Q_8$ is normal. The centralizer of $Q_8$ is $\{I, -I\}$, and the quotient has order 12. So both groups are not 2-nilpotent. In both cases one subgroup violates 3, and all other subgroups satisfy it. For $S_4$ all other subgroups have a normalizer that is a 2-group, a conjugate of $P$ or of $U$. For $\mathrm{SL}_2(3)$ a cyclic subgroup of order 4 has the normalizer $Q_8$. So the subgroups in 3 must include the larger ones.
+In $S_4$ the subgroup $V$ is normal, and $N_G(V)/C_G(V) \cong S_3$ is not a 2-group. In $\mathrm{SL}_2(3)$ the Sylow subgroup $Q_8$ is normal. The centralizer of $Q_8$ is $\{I, -I\}$, and the quotient has order 12. So neither group is 2-nilpotent. In both cases one subgroup violates 3, and all other subgroups satisfy it. In $S_4$ each other 2-subgroup $Q \ne 1$ has a normalizer that is a 2-group, a conjugate of $P$ or of $U$. For $\mathrm{SL}_2(3)$ a cyclic subgroup of order 4 has the normalizer $Q_8$. So the subgroups in 3 must include the larger ones.
 
 The group $\mathrm{SL}_2(3)$ shows one more thing. Its Sylow 2-subgroup has a single element $-I$ of order 2, and this element is fused to no other. The fusion takes place among the elements of order 4: all six of them are conjugate.
 :::
