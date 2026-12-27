@@ -9,7 +9,7 @@ The hypersurface $\operatorname{Im} w = \lvert z \rvert^2$ in the plane $\operat
 :::
 
 ::: theorem thm:berg-lewy-extension (Lewy's extension theorem) {lean="none: not in Mathlib"}
-Let $M \subset \mathbb{C}^2$ be a real hypersurface of class $C^\infty$ and $p \in M$. Let $\rho$ be a local $C^\infty$ defining function of $M$ whose Levi form on $H_p \setminus \{0\}$ is positive. Then each neighborhood $U$ of $p$ contains a neighborhood $U'$ of $p$ such that for each CR function $f$ of class $C^\infty$ on $M \cap U$ there is exactly one continuous function $F$ on $\{ z \in U' : \rho(z) \le 0 \}$ that is holomorphic on $\{ z \in U' : \rho(z) < 0 \}$ and equal to $f$ on $M \cap U'$.
+Let $M \subset \mathbb{C}^2$ be a real hypersurface of class $C^\infty$ and $p \in M$. Let $\rho$ be a local $C^\infty$ defining function of $M$ whose Levi form on $H_p \setminus \{0\}$ is positive. Then each neighborhood $U$ of $p$ contains a neighborhood $U'$ of $p$ with the following property. For each CR function $f$ of class $C^\infty$ on $M \cap U$ there is exactly one continuous function $F$ on $\{ z \in U' : \rho(z) \le 0 \}$ that is holomorphic on $\{ z \in U' : \rho(z) < 0 \}$ and equal to $f$ on $M \cap U'$.
 :::
 
 If the Levi form is negative, take $-\rho$. So **Lewy's extension theorem** applies if the Levi form is not 0 at $p$, and its sign gives the side.

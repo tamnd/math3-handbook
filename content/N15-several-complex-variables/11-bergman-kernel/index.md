@@ -28,4 +28,19 @@ After this chapter you can:
 
 ## Prerequisites
 
-PREREQ
+From Chapter 1 we use:
+
+- mean values and estimates: @eq:hsev-mean, @eq:hsev-l2-mean, @eq:hsev-l2-bound, @prop:hsev-estimates;
+- limits and uniqueness: @thm:hsev-weierstrass, @thm:hsev-montel, @thm:hsev-identity, @thm:hsev-maximum, @prop:hsev-osgood;
+- maps: @prop:hsev-jacobian, @thm:hsev-inverse, @prop:hsev-automorphisms, @thm:hsev-cartan, @thm:hsev-poincare.
+
+From Chapter 2 we use @thm:hart-laurent, @prop:hart-transform, @eq:hart-pompeiu-compact, @thm:hart-compact and @thm:hart-extension. From Chapter 4 we use:
+
+- the Levi form, @prop:plsh-levi-form, with @eq:plsh-levi-map, @lem:plsh-change and the example @eq:plsh-ball;
+- @prop:plsh-calculus, strongly pseudoconvex points, @def:plsh-strong, with @lem:plsh-strong and @eq:plsh-second-order.
+
+Chapter 5 gives smooth solutions of the $\bar\partial$-equation with a bound, @thm:dbar-smooth, and further @lem:dbar-vanish and @def:dbar-minimal.
+
+From N7 we use Hilbert spaces: @thm:hilb-riesz-frechet, @thm:hilb-parseval, @thm:hilb-decomposition. From N6 we use @thm:lsp-riesz-fischer, @thm:mct-fatou, @thm:fub-fubini and @thm:cvar-change-of-variables. From N5 we use @prop:cint-green, @thm:harm-schwarz-reflection, @prop:gz-beta-gamma and @thm:rmt-riemann-mapping. G4 gives smooth cut-off functions, @prop:pou-cutoff.
+
+As before, $\Delta$ is the unit disc, $B_n$ is the unit ball in $\mathbb{C}^n$, $\langle z, w \rangle = \sum z_j \bar w_j$, and $\lambda$ is the Lebesgue measure. The inner product $(g, f)$ of functions is linear in $f$. The programs are in `examples/N15/bergman/`.

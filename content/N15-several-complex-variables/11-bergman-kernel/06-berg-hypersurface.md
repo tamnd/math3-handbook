@@ -27,7 +27,7 @@ The restriction of a holomorphic function to $M$ is a CR function. Sums and prod
 ::: proposition prop:berg-cr (CR functions and extensions) {lean="none: not in Mathlib"}
 Let $M$ be a real hypersurface of class $C^2$ and $f \in C^1(M)$, with a $C^1$ extension $\tilde f$ to a neighborhood of $M$. Then $f$ is a CR function if and only if $\bar\partial \tilde f \wedge \bar\partial\rho = 0$ at the points of $M$.
 
-If $M$ and $f$ are of class $C^\infty$, then $f$ is a CR function if and only if there is a $C^\infty$ extension $f_1$ to a neighborhood of $M$ with $\bar\partial f_1 = 0$ at all points of $M$.
+Let $M$ and $f$ be of class $C^\infty$. Then $f$ is a CR function if and only if it has a $C^\infty$ extension $f_1$ to a neighborhood of $M$ with $\bar\partial f_1 = 0$ at all points of $M$.
 :::
 
 ::: proof
