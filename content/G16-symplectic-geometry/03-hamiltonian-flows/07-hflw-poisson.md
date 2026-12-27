@@ -28,11 +28,7 @@ Then $J(f, g, k)(x)$ depends only on $df_x$, $dg_x$ and $dk_x$. So $J = 0$ if at
 
 ::: proof
 The function $J$ changes its sign if two arguments are exchanged. So it is enough to show that $J$ is a derivation in $k$. We expand $J(f, g, hk)$ by the rule of Leibniz:
-$$ \begin{aligned}
-\{f, \{g, hk\}\} &= h\{f, \{g, k\}\} + \{f, h\}\{g, k\} + k\{f, \{g, h\}\} + \{f, k\}\{g, h\} , \\
-\{g, \{hk, f\}\} &= h\{g, \{k, f\}\} + \{g, h\}\{k, f\} + k\{g, \{h, f\}\} + \{g, k\}\{h, f\} , \\
-\{hk, \{f, g\}\} &= h\{k, \{f, g\}\} + k\{h, \{f, g\}\} .
-\end{aligned} $$
+$$ \begin{aligned} \{f, \{g, hk\}\} &= h\{f, \{g, k\}\} + \{f, h\}\{g, k\} + k\{f, \{g, h\}\} + \{f, k\}\{g, h\} , \\ \{g, \{hk, f\}\} &= h\{g, \{k, f\}\} + \{g, h\}\{k, f\} + k\{g, \{h, f\}\} + \{g, k\}\{h, f\} , \\ \{hk, \{f, g\}\} &= h\{k, \{f, g\}\} + k\{h, \{f, g\}\} . \end{aligned} $$
 The four products of two brackets cancel in pairs, because $\{f, h\} = -\{h, f\}$ and $\{k, f\} = -\{f, k\}$. So $J(f, g, hk) = hJ(f, g, k) + kJ(f, g, h)$. A derivation is a vector field, so its value at $x$ depends only on the differential at $x$. Thus $J(\cdot, \cdot, \cdot)(x)$ is a trilinear form on $T_x^*P$, and it is $0$ if it is $0$ on a spanning set.
 :::
 
