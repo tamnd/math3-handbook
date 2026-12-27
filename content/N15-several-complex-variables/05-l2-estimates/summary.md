@@ -3,7 +3,7 @@ title: Summary
 ---
 
 - Let $T$ and $S$ be closed and densely defined with $\operatorname{ran} T \subseteq \ker S$, and let $S g = 0$. A bound $\lvert (g, f) \rvert \le C \lVert T^* f \rVert$ for all $f \in \operatorname{dom} T^* \cap \ker S$ gives $u$ with $T u = g$ and $\lVert u \rVert \le C$ (@lem:dbar-functional).
-- In one variable $\bar\partial u = f$ has a solution with $\int \lvert u \rvert^2 e^{-\varphi} \le \int \lvert f \rvert^2 e^{-\varphi} / \varphi_{z \bar z}$ on each open set (@thm:dbar-one-variable). The constant 1 is sharp.
+- In one variable $\bar\partial u = f$ has a solution with $\int \lvert u \rvert^2 e^{-\varphi} \le \int \lvert f \rvert^2 e^{-\varphi} / \varphi_{z \bar z}$ on each open set (@thm:dbar-one-variable).
 - The minimal solution is orthogonal to the kernel of $\bar\partial$, and it has the least norm (@def:dbar-minimal).
 - For three suitable weights the smooth forms with compact support are dense for the graph norm (@prop:dbar-density). The proof uses @lem:dbar-friedrichs.
 - The Levi form of the weight appears in the basic identity as a term without derivatives (@prop:dbar-identity, @cor:dbar-estimate).

@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-We follow the introduction of McNeal and Varolin [@mcnealvarolin2015]. In the 1940s Bochner found a technique that gets results from the curvature term in an integration by parts, and Kodaira developed it further. In the late 1950s and the early 1960s this line of work and the work of Oka came together, in a method from partial differential equations.
+We follow the introduction of McNeal and Varolin [@mcnealvarolin2015]. In the 1940s Bochner found a technique that gets results from the curvature term in an integration by parts, and Kodaira developed it further. Around 1960 this line of work and the work of Oka came together, in a method from partial differential equations.
 
 Spencer had defined the $\bar\partial$-Neumann problem. It asks for the solution of least norm and for its derivatives up to the boundary. Kohn solved it on strongly pseudoconvex domains, after work of Morrey [@kohn1963; @kohn1964]. Shortly after, Hörmander [@hormander1965] and, independently, Andreotti and Vesentini found estimates with weights. The weights make the method work on every pseudoconvex domain.
 
@@ -16,7 +16,7 @@ Chapter 6 solves the Levi problem with @thm:dbar-smooth and @lem:dbar-vanish. Ch
 
 ## Link: unbounded operators
 
-The volume N12 studies closed operators for their own sake. In its language $T T^* + S^* S$ is a self-adjoint operator on the space of $(0, 1)$-forms, a Laplacian with a boundary condition. An estimate $c \lVert f \rVert^2 \le \lVert T^* f \rVert^2 + \lVert S f \rVert^2$ says that its spectrum lies in $[c, \infty)$. So it has a bounded inverse $N$, and $u = T^* N f$ is the minimal solution for a closed form $f$.
+In the language of N12, $T T^* + S^* S$ is a self-adjoint operator on the space of $(0, 1)$-forms, a Laplacian with a boundary condition. An estimate $c \lVert f \rVert^2 \le \lVert T^* f \rVert^2 + \lVert S f \rVert^2$ says that its spectrum lies in $[c, \infty)$. So it has a bounded inverse $N$, and $u = T^* N f$ is the minimal solution for a closed form $f$.
 
 ## Link: energy methods
 
