@@ -1,0 +1,5 @@
+# The labels of figs/C7/c7-subm-greedy-max.py in Vietnamese.
+'$\text{missing}$': '$\text{còn thiếu}$'
+'$\text{greedy}$': '$\text{tham lam}$'
+alt:
+  c7-subm-greedy-max: 'Một hệ tọa độ với số bước từ 0 đến 6 trên trục ngang và phần còn thiếu của giá trị tối ưu từ 0 đến 1 trên trục đứng. Đường nét liền có các điểm giảm từ 1 xuống 0.71, 0.53, 0.36, 0.23, 0.11 và 0.05. Đường nét đứt của cận giảm từ 1 xuống 0.83, 0.69, 0.58, 0.48, 0.40 và 0.33. Một đường nằm ngang nét chấm ở độ cao 1/e, khoảng 0.37, nằm phía trên điểm cuối của đường nét đứt.'

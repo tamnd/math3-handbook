@@ -1,0 +1,9 @@
+title: "Hàm dưới môđun"
+budget: 36
+concepts: [submodular-function, base-polytope, polymatroid, lovasz-extension, submodular-function-minimization, minimum-norm-point, discrete-separation-theorem]
+figures: [c7-subm-opening, c7-subm-diminishing, c7-subm-greedy, c7-subm-hexagon, c7-subm-level-sets, c7-subm-extension, c7-subm-norm, c7-subm-separation, c7-subm-greedy-max]
+sources: [bach2013, buchbinderfeldman2018, chakrabarty2017, chakrabartygraur2022, cunningham1985, edmonds1970, feige1998, feigemirrokni2011, frank1982, fujishige2005, grotschellovaszschrijver1981, grotschellovaszschrijver1988, iwatafleischerfujishige2001, lovasz1983, mathlib2026, nemhauserwolsey1978, nemhauserwolseyfisher1978, queyranne1998, schrijver2000, schrijver2003, wolfe1976]
+source: content/C7-combinatorial-optimization/09-submodular-functions/chapter.yaml
+source_hash: "7740d93d"
+translator: agent
+reviewed_by: ""
