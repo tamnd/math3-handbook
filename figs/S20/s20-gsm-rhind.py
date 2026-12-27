@@ -14,7 +14,7 @@ G, H = 0.55, 0.62  # gap between marks, height of a row
 pick = [1, 4, 2, 5, 3]  # the dark mark in each row
 
 
-@figure("s20-gsm-rhind", size=(FULL * 0.95, 2.5), alt="Five rows of seven small squares, labelled from the top: houses, cats, mice, spelt, hekat. In each row one square is dark, and lines join it to the seven squares of the row below. On the right the totals 7, 49, 343, 2401 and 16807 are written, and below them the sum 19607.")
+@figure("s20-gsm-rhind", size=(FULL * 0.95, 2.5), alt="Five rows of seven small squares, labelled from the top: houses, cats, mice, spelt, hekat. In each of the first four rows one square is dark, and lines join it to the seven squares of the row below. On the right the totals 7, 49, 343, 2401 and 16807 are written, and below them the sum 19607.")
 def rhind(c):
     s = 0.15
     for r in range(5):

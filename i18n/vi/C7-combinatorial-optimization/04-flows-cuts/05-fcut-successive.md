@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bạn muốn gửi 4 đơn vị từ $s$ đến $t$ sao cho rẻ nhất. Đơn vị đầu tiên đi theo một đường đi rẻ nhất. Đơn vị thứ hai làm gì? Nó đi theo một đường đi rẻ nhất trong mạng thặng dư, ở đó nó còn có thể đẩy lùi việc mà đơn vị đầu tiên đã làm. Kế hoạch đơn giản này là đúng. Việc của mục này là xem vì sao, và giữ cho mọi lần tìm kiếm không gặp chi phí âm.
+Bạn muốn gửi 4 đơn vị từ $s$ đến $t$ sao cho rẻ nhất. Đơn vị đầu tiên đi theo một đường đi rẻ nhất. Đơn vị thứ hai làm gì? Nó đi theo một đường đi rẻ nhất trong mạng thặng dư, ở đó nó còn có thể đẩy trả lại phần mà đơn vị đầu tiên đã gửi. Kế hoạch đơn giản này là đúng. Việc của mục này là xem vì sao, và giữ cho mọi lần tìm kiếm không gặp chi phí âm.
 
 ## Ba vòng làm bằng tay
 
@@ -49,7 +49,7 @@ Sau mỗi vòng của @alg:fcut-successive, luồng $f$ có chi phí nhỏ nhấ
 ::: proof
 Lúc bắt đầu, $\pi$ là một thế chấp nhận được cho $D_f = D_0$, mạng này chỉ có các cung có $u(a) > 0$. Giả sử trước một vòng, $\pi$ chấp nhận được cho $D_f$. Vậy $c_\pi \ge 0$, và thuật toán Dijkstra đúng (@thm:dijkstra-correct, định lý này cũng đúng cho đồ thị có hướng). Cho $d'(v) = \min(d(v), d(t))$ và $\pi' = \pi + d'$. Phép tính sau @eq:spst-cut-off cho thấy $d'(w) - d'(v) \le c_\pi(e)$ với mỗi cung thặng dư $e = (v, w)$. Vậy $c_{\pi'}(e) = c_\pi(e) + d'(v) - d'(w) \ge 0$, và $\pi'$ cũng chấp nhận được cho $D_f$.
 
-Trên đường đi ngắn nhất $P$, mọi khoảng cách nhiều nhất là $d(t)$, vì $c_\pi \ge 0$. Vậy $d' = d$ trên $P$. Mỗi cung $e = (v, w)$ của $P$ có $d(w) = d(v) + c_\pi(e)$, và do đó $c_{\pi'}(e) = 0$. Khi ta gửi luồng dọc theo $P$, các cung thặng dư mới chỉ có thể là các cung ngược của các cung của $P$. Chi phí rút gọn của chúng là $-0 = 0$. Vậy $\pi'$ chấp nhận được cho mạng thặng dư mới. Theo @thm:fcut-optimality, luồng mới là rẻ nhất so với giá trị của nó.
+Trên đường đi ngắn nhất $P$, mọi khoảng cách nhiều nhất là $d(t)$, vì $c_\pi \ge 0$. Vậy $d' = d$ trên $P$. Mỗi cung $e = (v, w)$ của $P$ có $d(w) = d(v) + c_\pi(e)$, và do đó $c_{\pi'}(e) = 0$. Khi ta gửi luồng dọc theo $P$, mọi cung thặng dư mới đều là cung ngược của các cung của $P$. Chi phí rút gọn của chúng là $-0 = 0$. Vậy $\pi'$ chấp nhận được cho mạng thặng dư mới. Theo @thm:fcut-optimality, luồng mới là rẻ nhất trong các luồng có cùng giá trị.
 
 Theo @eq:spst-telescope, $c(P) = \pi'(t) - \pi'(s)$. Giá trị $\pi(s)$ không bao giờ thay đổi, vì $d(s) = 0$, và $\pi(t)$ không bao giờ giảm. Vậy các chi phí $c(P)$ không bao giờ giảm.
 
@@ -92,7 +92,7 @@ Ba người thợ làm ba việc, mỗi người một việc. Bảng sau cho s�
 | thợ 2 | 5 | 2 | 6 |
 | thợ 3 | 4 | 4 | 8 |
 
-Nếu luôn lấy số nhỏ nhất còn lại, bạn được $1 + 4 + 6 = 11$. Có cách nào tốt hơn không? Tổng quát, cho $C = (c_{ij})$ là một ma trận $n \times n$ gồm các số thực. *Bài toán phân công* hỏi một hoán vị $\sigma$ có tổng $\sum_i c_{i\sigma(i)}$ nhỏ nhất.
+Nếu luôn lấy số nhỏ nhất còn lại, bạn được $1 + 4 + 6 = 11$. Có cách nào tốt hơn không? Tổng quát, cho $C = (c_{ij})$ là một ma trận $n \times n$ gồm các số thực. *Bài toán phân công* yêu cầu tìm một hoán vị $\sigma$ có tổng $\sum_i c_{i\sigma(i)}$ nhỏ nhất.
 
 Hãy dựng một mạng trong đó mọi khả năng thông qua bằng 1. Cung từ người thợ $i$ đến việc $j$ có chi phí $c_{ij}$. Các cung từ $s$ đến mỗi người thợ và từ mỗi việc đến $t$ có chi phí 0. Các luồng nguyên có giá trị $n$ chính là các phép phân công. Theo @thm:fcut-successive, thuật toán tìm được một luồng rẻ nhất có giá trị $n$, và luồng này nguyên. Vậy nó là một phép phân công rẻ nhất. Mỗi vòng làm giá trị tăng thêm đúng 1. *Bài toán phân công cần $n$ đường đi ngắn nhất*, và với dạng đơn giản của @alg:dijkstra, tổng cộng là $O(n^3)$ bước. Các chi phí có thể âm. Ta bắt đầu với $\pi = 0$ tại $s$ và các người thợ, với $\pi(j) = \min_i c_{ij}$ tại việc $j$, và với $\pi(t) = \min_j \pi(j)$. Khi đó mọi cung có chi phí rút gọn không âm.
 

@@ -1,0 +1,4 @@
+# The labels of figs/G16/g16-lagr-whitney.py in Vietnamese.
+'(b)~$n = 2$, sections $q_2 = 0,\ 0.5,\ 0.8$': '(b)~$n = 2$, các mặt cắt $q_2 = 0,\ 0.5,\ 0.8$'
+alt:
+  g16-lagr-whitney: "Hai khung có các trục tọa độ. Bên trái là một hình số tám nằm ngang. Hai thùy của nó được tô nền và mang số hai phần ba, và một mũi tên trên mỗi thùy chỉ chiều đi. Bên phải là ba hình số tám có ba cỡ khác nhau cắt nhau tại gốc tọa độ. Chúng có các nhãn 0, 0.5 và 0.8, và hình lớn nhất có nhãn 0."

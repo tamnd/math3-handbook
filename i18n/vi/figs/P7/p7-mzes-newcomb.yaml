@@ -1,0 +1,5 @@
+# Labels and alt text of figs/P7/p7-mzes-newcomb.py in Vietnamese.
+'(a)~all 66 values': '(a)~cả 66 giá trị'
+'(b)~the 64 values above 0': '(b)~64 giá trị lớn hơn 0'
+alt:
+  p7-mzes-newcomb: "(a) Các chấm xếp chồng cho 66 giá trị. Một chấm ở -44, một chấm ở -2, và 64 chấm còn lại tạo thành một đống từ 16 đến 40. (b) Chỉ riêng đống đó, với ba đường thẳng đứng mảnh ở 26.21, 27 và 27.75. Cột cao nhất, gồm bảy chấm, ở 28."

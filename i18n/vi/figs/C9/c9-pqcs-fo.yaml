@@ -1,0 +1,7 @@
+# The labels of figs/C9/c9-pqcs-fo.py in Vietnamese.
+'yes': 'có'
+'no': 'không'
+'(a)~encapsulation': '(a)~đóng gói'
+'(b)~decapsulation': '(b)~mở gói'
+alt:
+  c9-pqcs-fo: "Hai sơ đồ luồng. Hình bên trái, phép đóng gói: một thông điệp m phân phối đều đi vào một hộp G để tạo ra các đồng xu r, và m cùng r đi vào một hộp Enc để tạo ra bản mã c. Thông điệp cũng đi vào một hộp H để tạo ra khóa K. Hình bên phải, phép mở gói: bản mã c đi vào một hộp Dec để tạo ra m phẩy. Hộp Enc, được vẽ bằng màu nhấn, mã hóa lại m phẩy với các đồng xu G của m phẩy và cho c phẩy. Một hộp so sánh c phẩy với c. Nếu hai giá trị bằng nhau thì khóa là H của m phẩy, trong trường hợp ngược lại khóa là H phẩy của s và c."

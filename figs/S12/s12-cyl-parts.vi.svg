@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.17pt" height="140.88pt" viewBox="0 0 283.17 140.88">
 <!-- figure s12-cyl-parts from figs/S12/s12-cyl-parts.py, function parts; fig:cyl-parts -->
-<metadata id="m3-figure">{"name": "s12-cyl-parts", "source": "figs/S12/s12-cyl-parts.py", "function": "parts", "labels": ["fig:cyl-parts"], "sha256": "fd616a1cceb7811baeff8b56f7d029a2a99845157f54084abf7a12a6ccba780c", "alt": "Two prisms. The first stands upright. Its two ends are equal triangles, the top one is marked B, and a dashed line beside it shows the height h. The second has the shape of a house lying on its side. Its front end, a pentagon, is marked B, and its length is marked h."}</metadata>
+<metadata id="m3-figure">{"name": "s12-cyl-parts", "source": "figs/S12/s12-cyl-parts.py", "function": "parts", "labels": ["fig:cyl-parts"], "sha256": "d61fec1880c86d2ad739bede45d7f5d21dea7b7f155ab813db6607e5c1c74029", "alt": "Two prisms. The first stands upright. Its two ends are equal triangles, the top one is marked B, and its right edge is marked with the height h. The second has the shape of a house; as a prism it lies on its side. Its front end, a pentagon, is marked B, and its length is marked h."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

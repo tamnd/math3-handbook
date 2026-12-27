@@ -41,7 +41,7 @@ Với phép co, chúng tôi đã chạy 100000 lần trên bản đồ. Lát c�
 
 ## Thời gian gần tuyến tính
 
-Mọi cận của chương này đều là những tích như $n^2 m$, lớn hơn nhiều so với kích thước của đầu vào. Năm 2022, Chen, Kyng, Liu, Peng, Probst Gutenberg và Sachdeva đưa ra một thuật toán tìm được chính xác một luồng lớn nhất, và cả chính xác một luồng có chi phí nhỏ nhất, trong $m^{1 + o(1)}$ bước [@chen2022; @chen2025]. Các nhu cầu, chi phí và khả năng thông qua phải là số nguyên bị chặn bởi một đa thức theo kích thước của mạng, và thuật toán dùng các lựa chọn ngẫu nhiên. Một phiên bản không có lựa chọn ngẫu nhiên ra đời năm 2023 [@vandenbrand2023]. Ta phát biểu điều này và không dùng nó ở đâu cả. Như trong @sec:fcut-mean-cycle, luồng được dựng từ nhiều chu trình tốt, và một cấu trúc dữ liệu tìm mỗi chu trình trong trung bình $m^{o(1)}$ bước.
+Mọi cận của chương này đều là những tích như $n^2 m$, lớn hơn nhiều so với kích thước của đầu vào. Năm 2022, Chen, Kyng, Liu, Peng, Probst Gutenberg và Sachdeva đưa ra một thuật toán tìm được một luồng lớn nhất chính xác, và cả một luồng có chi phí nhỏ nhất chính xác, trong $m^{1 + o(1)}$ bước [@chen2022; @chen2025]. Các nhu cầu, chi phí và khả năng thông qua phải là số nguyên bị chặn bởi một đa thức theo kích thước của mạng, và thuật toán dùng các lựa chọn ngẫu nhiên. Một phiên bản không có lựa chọn ngẫu nhiên ra đời năm 2023 [@vandenbrand2023]. Ta phát biểu điều này và không dùng nó ở đâu cả. Như trong @sec:fcut-mean-cycle, luồng được dựng từ nhiều chu trình tốt, và một cấu trúc dữ liệu tìm mỗi chu trình trong trung bình $m^{o(1)}$ bước.
 
 ::: check chk:fcut-computing
 1. Một chương trình trả về một luồng có chi phí mà không có các giá. Làm sao tìm được các giá để thử, và việc đó tốn bao nhiêu?

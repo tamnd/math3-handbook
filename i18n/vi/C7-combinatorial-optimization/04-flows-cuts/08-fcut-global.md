@@ -16,7 +16,7 @@ Vậy $\lambda(G)$ là $\lambda(x, y)$ nhỏ nhất trên mọi cặp, và là n
 
 ## Luôn lấy đỉnh nối mạnh nhất
 
-Hãy bắt đầu trên bản đồ với tập $\{A\}$. Hết lần này đến lần khác, thêm vào thị trấn mà các con đường từ nó đến tập có khả năng thông qua lớn nhất. Từ A, các con đường đi đến B với 2, đến C với 4 và đến H với 3, vậy hãy thêm C. Bây giờ B có $2 + 1 = 3$ và H có 3; hãy lấy B trước. Cuối cùng bạn được thứ tự A, C, B, H, E, D, G, F. Khi thị trấn cuối cùng F được thêm vào, mọi thị trấn khác đã ở trong tập, và khả năng thông qua đến chúng là $1 + 4 = 5$.
+Hãy bắt đầu trên bản đồ với tập $\{A\}$. Hết lần này đến lần khác, thêm vào thị trấn nối với tập bằng các con đường có tổng khả năng thông qua lớn nhất. Từ A, các con đường đi đến B với 2, đến C với 4 và đến H với 3, vậy hãy thêm C. Bây giờ B có $2 + 1 = 3$ và H có 3; hãy lấy B trước. Cuối cùng bạn được thứ tự A, C, B, H, E, D, G, F. Khi thị trấn cuối cùng F được thêm vào, mọi thị trấn khác đã ở trong tập, và khả năng thông qua đến chúng là $1 + 4 = 5$.
 
 Theo bảng trong @sec:fcut-opening, $\lambda(G, F) = 5$. Vậy thị trấn cuối cùng là một lát cắt nhỏ nhất giữa chính nó và thị trấn áp chót. Điều này luôn đúng. Ta gọi một thứ tự $v_1, \dots, v_n$ của các đỉnh là một *thứ tự kề lớn nhất* (order of largest adjacency) nếu với $i \ge 2$, đỉnh $v_i$ có khả năng thông qua $u(A_{i-1}, v)$ lớn nhất trong mọi $v \notin A_{i-1}$. Ở đây $A_i = \{v_1, \dots, v_i\}$, và $u(X, v)$ là khả năng thông qua của mọi cạnh giữa $v$ và tập $X$.
 
@@ -85,12 +85,12 @@ Với một đống (heap) có thể tăng một giá trị trong thời gian h�
 
 ## Co ngẫu nhiên
 
-Chọn ngẫu nhiên một cạnh rồi co nó. Lặp lại cho đến khi còn hai đỉnh. Hai đỉnh này đại diện cho hai nhóm thị trấn. Trả về lát cắt đó. Đây là **thuật toán co ngẫu nhiên**. Một lát cắt nhỏ có ít cạnh, nên các cạnh của nó hiếm khi được chọn. Trên bản đồ, tổng khả năng thông qua là 33. Hãy chọn mỗi con đường với xác suất tỉ lệ với khả năng thông qua của nó. Khi đó bước đầu tiên chỉ phá hỏng lát cắt quanh D, F, G với xác suất $3/33$.
+Chọn ngẫu nhiên một cạnh rồi co nó. Lặp lại cho đến khi chỉ còn hai đỉnh. Hai đỉnh này đại diện cho hai nhóm thị trấn. Trả về lát cắt đó. Đây là **thuật toán co ngẫu nhiên**. Một lát cắt nhỏ có ít cạnh, nên các cạnh của nó hiếm khi được chọn. Trên bản đồ, tổng khả năng thông qua là 33. Hãy chọn một con đường với xác suất tỉ lệ với khả năng thông qua của nó. Khi đó bước đầu tiên chỉ phá hỏng lát cắt quanh D, F, G với xác suất $3/33$.
 
 ::: algorithm alg:fcut-contraction (Phép co ngẫu nhiên) {lean="none: được các phép thử Go kiểm tra"}
 Đầu vào: một đồ thị liên thông có $n \ge 2$ đỉnh và các khả năng thông qua hữu hạn $u > 0$.
 
-1. Chừng nào còn hơn hai đỉnh, chọn mỗi cạnh $e$ với xác suất $u(e) / u(E')$, trong đó $E'$ là tập các cạnh còn lại. Co $e$.
+1. Chừng nào còn hơn hai đỉnh, chọn một cạnh $e$ với xác suất $u(e) / u(E')$, trong đó $E'$ là tập các cạnh còn lại. Co $e$.
 2. Trả về tập các đỉnh ban đầu mà một trong hai đỉnh cuối cùng đại diện.
 :::
 
@@ -120,7 +120,7 @@ Hãy lặp lại lần chạy với các lựa chọn ngẫu nhiên mới, và g
 $$ \Bigl(1 - \frac{2}{n(n-1)}\Bigr)^r \le e^{-2r/(n(n-1))} . $$
 Vậy $r \ge \frac{n(n-1)}{2} \ln \frac1\eta$ lần chạy làm cho xác suất này nhiều nhất bằng một số $\eta > 0$ cho trước. Trên bản đồ, $n(n-1)/2 = 28$, và 194 lần chạy cho sai sót với xác suất nhiều nhất là $0.001$.
 
-Trong chương trình, mỗi lần chạy mất $O(nm)$ bước, nên tất cả các lần chạy cộng lại chậm hơn thuật toán Stoer-Wagner. Nhưng nguy hiểm chỉ đến gần cuối một lần chạy, và Karger và Stein chỉ lặp lại phần cuối. Với xác suất cao, họ tìm được một lát cắt cực tiểu toàn cục trong $O(n^2 \log^3 n)$ bước [@kargerstein1996]. Ta phát biểu điều này mà không chứng minh.
+Trong chương trình, mỗi lần chạy mất $O(nm)$ bước, nên tất cả các lần chạy cộng lại chậm hơn thuật toán Stoer-Wagner. Nhưng nguy hiểm nằm ở gần cuối một lần chạy, và Karger và Stein chỉ lặp lại phần cuối. Với xác suất cao, họ tìm được một lát cắt cực tiểu toàn cục trong $O(n^2 \log^3 n)$ bước [@kargerstein1996]. Ta phát biểu điều này mà không chứng minh.
 
 ::: pitfall pit:fcut-uniform-edge (Khả năng thông qua phải được tính đến)
 Đừng chọn cạnh theo phân bố đều khi các khả năng thông qua khác nhau. Giả sử một thị trấn được nối với phần còn lại bằng 1000 cạnh song song có khả năng thông qua $0.001$, và chín thị trấn kia tạo thành một cây gồm tám cạnh có khả năng thông qua 5. Lát cắt tốt nhất có khả năng thông qua 1. Cách chọn đều phá hỏng nó ngay ở bước đầu tiên với xác suất $1000/1008$.

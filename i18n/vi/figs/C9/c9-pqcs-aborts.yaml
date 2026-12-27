@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-pqcs-aborts.py in Vietnamese.
+'before the check': 'trước phép kiểm tra'
+'after the check': 'sau phép kiểm tra'
+alt:
+  c9-pqcs-aborts: "Bốn biểu đồ cột nhỏ xếp thành hai hàng và hai cột. Các hàng ứng với các khóa s = 2 và s = -1, các cột là phân phối của câu trả lời trước và sau phép kiểm tra. Trước phép kiểm tra, câu trả lời với s = 2 có phân phối đều trên -6 đến 10 và với s = -1 có phân phối đều trên -9 đến 7, mỗi giá trị có xác suất 1/17; một dải tô màu đánh dấu các giá trị từ -6 đến 6 qua được phép kiểm tra, và các cột nằm ngoài dải có màu nhạt. Sau phép kiểm tra, cả hai câu trả lời đều có phân phối đều trên -6 đến 6, mỗi giá trị có xác suất 1/13, và hai biểu đồ giống nhau."

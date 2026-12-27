@@ -15,7 +15,7 @@ assert sum(comb(N, k) for k in range(16, 21)) == 6196 and isclose(sum(PROB[k] fo
 S = 10
 
 
-@figure("s21-bdi-tail", size=(FULL * 0.8, 2.1), aspect="auto", alt="A bar chart of the number of heads in 20 tosses of a fair coin, symmetric about 10, with the tallest bar about 0.18. The bars from 0 to 4 and from 16 to 20 are dark and so short that they are hard to see. A label says that the dark bars together have the probability 0.012.")
+@figure("s21-bdi-tail", size=(FULL * 0.8, 2.1), aspect="auto", alt="A bar chart of the number of heads in 20 tosses of a fair coin, symmetric about 10, with the tallest bar about 0.18. The bars from 0 to 4 and from 16 to 20 are dark and so short that they are hard to see. An arrow with the label 0.0059 points to the dark bars on each side.")
 def tail(c):
     c.axes(-0.8, 20.8, 0, 2, xlabel="k", ylabel="", xticks=[0, 4, 10, 16, 20], yticks=[0, 1, 2],
            yticklabels=["0", "0.1", "0.2"], origin=(-0.8, 0), zero="")

@@ -12,7 +12,7 @@ Nathaniel Bowditch studied the curves of @sec:pmc-lissajous in 1815, with a pend
 
 ## Where it goes
 
-Chapter 7 describes curves by a distance and an angle, and the cardioid of @exr:pmc-cardioid comes back there. Chapter 9 finds slopes by shrinking a step, as @sec:pmc-speed found velocities. N1 turns "comes close to" into the limit, the velocity into the derivative $\big(x'(t), y'(t)\big)$, and the area and the length of the cycloid into integrals. In mechanics, every motion of a body in the plane is a parametric curve, and the velocity and the acceleration are its first two derivatives. In D2 and G3, a curve is defined as a map from an interval, as in @def:pmc-curve, and its shape is studied through its velocity.
+Chapter 7 describes curves by a distance and an angle, and the cardioid of @exr:pmc-cardioid comes back there. Chapter 9 finds slopes by shrinking a step, as @sec:pmc-speed found velocities. N1 turns "comes close to" into the limit, and N2 turns the velocity into the derivative $\big(x'(t), y'(t)\big)$, and the area and the length of the cycloid into integrals. In mechanics, every motion of a body in the plane is a parametric curve, and the velocity and the acceleration are its first two derivatives. In N2 and G3, a curve is defined as a map from an interval, as in @def:pmc-curve, and its shape is studied through its velocity.
 
 ## Other books
 

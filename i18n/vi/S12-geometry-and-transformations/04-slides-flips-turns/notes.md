@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S12-geometry-and-transformations/04-slides-flips-turns/notes.md
-source_hash: "1e7c5952"
+source_hash: "48a91688"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Bạn có biết? Euclid dời một tam giác trong Mệnh đề 4 của Quyể
 
 ## Những gì tiếp theo
 
-Chương 5 gọi hai hình là bằng nhau khi một phép dời hình biến hình này thành hình kia. Khi đó các cạnh bằng nhau và các góc bằng nhau của các tam giác bằng nhau suy ra từ @prop:mov-basic. Chương 6 thêm một phép biến đổi không phải là phép dời hình, phép vị tự từ một điểm, giữ nguyên góc và thay đổi mọi độ dài theo cùng một tỉ số. Trong S14, phép quay một phần tư vòng $(x, y) \mapsto (-y, x)$ của @prop:mov-quarter-turn cho phép kiểm tra hai đường thẳng vuông góc. S16 chứng minh sự kiện cơ bản của chương này từ các tiên đề. Trong S23, một phép trượt trở thành phép cộng một vectơ, và các phép biến đổi của mặt phẳng trở thành những ví dụ đầu tiên về nhóm.
+Chương 5 gọi hai hình là bằng nhau khi một phép dời hình biến hình này thành hình kia. Khi đó các cạnh bằng nhau và các góc bằng nhau của các tam giác bằng nhau suy ra từ @prop:mov-basic. Chương 6 thêm một phép biến đổi không phải là phép dời hình, phép vị tự từ một điểm, giữ nguyên góc và thay đổi mọi độ dài theo cùng một tỉ số. Trong S14, phép quay một phần tư vòng $(x, y) \mapsto (-y, x)$ của @prop:mov-quarter-turn cho phép kiểm tra hai đường thẳng vuông góc. S16 không dùng các phép dời hình: nó lấy trường hợp bằng nhau cạnh-góc-cạnh (SAS) của tam giác làm tiên đề, thay cho sự kiện cơ bản của chương này. Trong S23, một phép trượt trở thành phép cộng một vectơ, và các phép biến đổi của mặt phẳng trở thành những ví dụ đầu tiên về nhóm.
 
 ## Sách khác
 

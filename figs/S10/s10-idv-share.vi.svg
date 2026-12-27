@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="309.59pt" height="107.28pt" viewBox="0 0 309.59 107.28">
 <!-- figure s10-idv-share from figs/S10/s10-idv-share.py, function share; fig:idv-share -->
-<metadata id="m3-figure">{"name": "s10-idv-share", "source": "figs/S10/s10-idv-share.py", "function": "share", "labels": ["fig:idv-share"], "sha256": "6472189f0204af845f007ed66d2f5c449d80d4114370aa7207aa03fea967e0c1", "alt": "Three dashed boxes side by side, each with 4 negative counters in two rows of 2. A brace over the three boxes is marked 12 negative counters shared in 3 groups."}</metadata>
+<metadata id="m3-figure">{"name": "s10-idv-share", "source": "figs/S10/s10-idv-share.py", "function": "share", "labels": ["fig:idv-share"], "sha256": "be45c09034cf4a4f954ef5a552fb73c837fa0f8c890b5fcf22d4e4f3e48aa4f7", "alt": "Three dashed boxes side by side, each with 4 negative counters in two rows of 2. A brace over the three boxes is marked 12 negative counters in 3 equal groups."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

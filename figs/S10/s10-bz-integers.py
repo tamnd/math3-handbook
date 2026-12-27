@@ -10,7 +10,7 @@ U = 0.3
 NOT = [Fraction(-5, 2), Fraction(1, 2), Fraction(15, 4)]
 
 
-@figure("s10-bz-integers", size=(FULL, 1.2), alt="A number line from -8 to 8 with a dot at every whole step. Rings above the line at -2.5, one half and 3.75 mark numbers between the dots.")
+@figure("s10-bz-integers", size=(FULL, 1.2), alt="A number line from -8 to 8 with a dot at every whole step. Rings on the line at -2.5, one half and 3.75 mark numbers between the dots.")
 def integers(c):
     X = signed_line(c, -8, 8, unit=U)
     for k in range(-8, 9):

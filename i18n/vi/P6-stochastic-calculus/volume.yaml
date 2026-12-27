@@ -12,7 +12,7 @@ chapters:
   - 03-ito-formula
   - 04-levy-bdg
   - 05-strong-solutions
-  - 06-weak-solutions
+  - 06-martingale-problem
   - 07-girsanov
   - 08-martingale-representation
   - 09-local-time
@@ -20,6 +20,6 @@ chapters:
   - 11-black-scholes
   - 12-feynman-kac
 source: content/P6-stochastic-calculus/volume.yaml
-source_hash: "7c65c66a"
+source_hash: "62a1baf3"
 translator: agent
 reviewed_by: ""

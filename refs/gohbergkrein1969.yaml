@@ -1,0 +1,12 @@
+key: gohbergkrein1969
+type: book
+authors: [Israel C. Gohberg, Mark G. Krein]
+title: Introduction to the Theory of Linear Nonselfadjoint Operators in Hilbert Space
+publisher: American Mathematical Society
+address: Providence, RI
+series: Translations of Mathematical Monographs
+volume: 18
+year: 1969
+doi: 10.1090/mmono/018
+open: false
+note: Translated from the Russian. Chapter 2 treats the singular values of compact operators, which the book calls s-numbers, and their inequalities.

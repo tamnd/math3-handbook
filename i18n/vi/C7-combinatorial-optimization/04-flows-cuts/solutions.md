@@ -23,11 +23,11 @@ reviewed_by: ""
 ::: answer chk:fcut-push-relabel
 1. Bước 3 đẩy 2 đơn vị từ $a$ đến $t$. Khi đó $a$ không có lượng dư, và nó không được gán nhãn lại ở bước 4. Về sau $b$ gửi 3 đơn vị đến $t$, và còn lại một đơn vị. Đơn vị này đi qua đi lại giữa $b$ và $a$ và nâng cả hai lên, cho đến khi một trong hai đỉnh ở cao hơn $s$ và gửi nó về đó. Giá trị là $2 + 3 = 5$.
 2. Một đường đi từ $s$ đến $t$ có thể có $n - 1$ cung. Với $h(s) = n - 1$, nó có thể đi xuống một bậc trên mỗi cung. Khi đó một hàm độ cao không loại trừ một đường đi trong $D_f$, và ta mất chứng chỉ.
-3. Chỉ một đỉnh có lượng dư dương mới chắc chắn có một đường đi quay về $s$ trong $D_f$. Đường đi này cho cận $h(v) \le 2n - 1$.
+3. Chỉ những đỉnh có lượng dư dương mới chắc chắn có đường đi quay về $s$ trong $D_f$. Đường đi như thế cho cận $h(v) \le 2n - 1$.
 :::
 
 ::: answer chk:fcut-costs
-1. Có. Gửi 2, 1 và 2 tấn từ P đến X, Y và Z, và 1 và 3 tấn từ Q đến Y và Z. Chi phí là $4 + 3 + 12 + 1 + 6 = 26$. Vẫn các giá ấy chứng minh điều này, vì vẫn các tuyến ấy được dùng và QZ vẫn đầy.
+1. Có. Gửi 2, 1 và 2 tấn từ P đến X, Y và Z, và 1 và 3 tấn từ Q đến Y và Z. Chi phí là $4 + 3 + 12 + 1 + 6 = 26$. Chính các giá ấy chứng minh điều này, vì các tuyến được dùng vẫn như cũ và QZ vẫn đầy.
 2. Chu trình P, X, Q, Z, P có chi phí $2 - 4 + 2 - 6 = -6$. Mỗi cung đều còn chỗ trống.
 3. Mỗi kế hoạch chở 9 tấn, mỗi tấn trên một tuyến, nên mỗi kế hoạch tốn thêm 9, và vẫn các kế hoạch ấy là tốt nhất. Trong một mạng có các đường đi dài hơn, điều này sai. Hãy lấy một cung từ $s$ đến $t$ với chi phí 5 và một đường đi có ba cung với chi phí 4. Sau khi thay đổi, các chi phí là 6 và 7.
 :::
@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:fcut-mean-cycle
 1. Chu trình 1, 2, 3 có trung bình $-\frac23$, và chu trình 1, 2, 3, 4 có $-\frac24$. Vậy 1, 2, 3 đến trước với 2 đơn vị, rồi 1 đơn vị còn đi vừa một vòng theo chu trình kia. Chi phí là $2 \cdot (-2) + 1 \cdot (-2) = -6$.
 2. Các cung $a$ và $\bar a$ có chi phí rút gọn đối nhau. Vậy nhiều nhất một trong hai chi phí đó là âm.
-3. Mọi trung bình được nhân với 1000, nên có thể chọn vẫn các chu trình ấy, và lần chạy như cũ. Số $\varepsilon$ lớn gấp 1000 lần. Cận cho số vòng không phụ thuộc vào thừa số này.
+3. Mọi trung bình được nhân với 1000, nên vẫn có thể chọn các chu trình ấy, và lần chạy như cũ. Số $\varepsilon$ lớn gấp 1000 lần. Cận cho số vòng không phụ thuộc vào thừa số này.
 :::
 
 ::: answer chk:fcut-gomory-hu
@@ -59,7 +59,7 @@ reviewed_by: ""
 ::: answer chk:fcut-computing
 1. Tìm một thế chấp nhận được của $D_f$ bằng thuật toán Bellman-Ford, trong $O(nm)$ bước. Thế này tồn tại khi và chỉ khi luồng là rẻ nhất. Nếu không, thuật toán tìm được một chu trình âm.
 2. Gấp $933259 / 256831 \approx 3.6$ lần.
-3. Giá trị của luồng và khả năng thông qua của lát cắt. Bộ kiểm tra còn phải thử rằng luồng nằm trong giới hạn của các khả năng thông qua và được bảo toàn.
+3. Giá trị của luồng và khả năng thông qua của lát cắt. Bộ kiểm tra còn phải xét xem luồng có nằm trong giới hạn của các khả năng thông qua và có được bảo toàn hay không.
 :::
 
 ## Bài tập
@@ -73,7 +73,7 @@ Lát cắt $\{s, a\}$ cũng có khả năng thông qua $1 + 1 + 2 = 4$. Lấy tr
 :::
 
 ::: solution exr:fcut-preflow-not-flow
-1. Ở đây $n = 3$. Lúc bắt đầu, 2 đơn vị được đưa đến $a$. Bước 1 gán lại cho $a$ độ cao 1, và bước 2 đẩy 1 đơn vị đến $t$. Bây giờ $at$ đầy, và $a$ không tới được $t$ trong $D_f$. Lát cắt $\{s, a\}$ có khả năng thông qua 1, và nó là nhỏ nhất, vì đã có 1 đơn vị đến nơi. Nhưng $a$ vẫn còn lượng dư 1. Tiền luồng chỉ trở thành một luồng sau khi $a$ lên đến độ cao 4 và gửi đơn vị này trở lại.
+1. Ở đây $n = 3$. Lúc bắt đầu, 2 đơn vị được đưa đến $a$. Bước 1 gán nhãn lại $a$ lên độ cao 1, và bước 2 đẩy 1 đơn vị đến $t$. Bây giờ $at$ đầy, và $a$ không tới được $t$ trong $D_f$. Lát cắt $\{s, a\}$ có khả năng thông qua 1, và nó là nhỏ nhất, vì đã có 1 đơn vị đến nơi. Nhưng $a$ vẫn còn lượng dư 1. Tiền luồng chỉ trở thành một luồng sau khi $a$ lên đến độ cao 4 và gửi đơn vị này trở lại.
 2. Cho $U$ là tập các đỉnh không tới được $t$. Nó chứa $s$, vì có một hàm độ cao, và nó không chứa $t$. Mọi đỉnh hoạt động đều thuộc $U$. Cho $a$ là một cung từ $U$ đến một đỉnh ở ngoài. Nếu $a$ còn chỗ trống, đuôi của nó sẽ tới được $t$. Vậy $f(a) = u(a)$. Cho $a$ là một cung đi vào $U$. Nếu $f(a) > 0$, cung ngược sẽ còn chỗ trống, và đuôi của cung ngược này, vốn thuộc $U$, sẽ tới được $t$. Vậy $f(a) = 0$. Tổng mọi lượng dư ở ngoài $U$ là $f(\delta^+(U)) - f(\delta^-(U)) = u(\delta^+(U))$. Ở ngoài $U$, chỉ $t$ có lượng dư khác 0. Do đó $\operatorname{ex}_f(t) = u(\delta^+(U))$. Bây giờ cho $W$ là một lát cắt $s$-$t$ bất kỳ. Các đỉnh ở ngoài $W$ không có lượng dư âm. Vậy
 $$ \operatorname{ex}_f(t) \le \sum_{v \notin W} \operatorname{ex}_f(v) = f(\delta^+(W)) - f(\delta^-(W)) \le u(\delta^+(W)) . $$
 Vậy $U$ là một lát cắt nhỏ nhất.
@@ -216,5 +216,5 @@ Bây giờ hãy chọn một trong $2^{r-1} - 1$ lát cắt của $r$ đỉnh cu
 $$ \lvert f_1(e) \rvert + \lvert f_2(e) \rvert = \max(\lvert f(e) \rvert, \lvert g(e) \rvert) \le u(e) . $$
 Vậy ta đạt tới tổng $k_1 + k_2 = M$. Với các khả năng thông qua nguyên, $M$, $k_1$ và $k_2$ là số nguyên, và có thể chọn $f$ và $g$ nguyên. Vậy $f_1$ và $f_2$ là bội của $\frac12$.
 
-   Các luồng nguyên là không đủ. Hãy lấy một chu trình $a, b, c, d$ và thêm bốn cạnh $s_1 a$, $s_2 b$, $t_1 c$, $t_2 d$, tất cả với khả năng thông qua 1. Với cả hai loại hàng, hãy gửi $\frac12$ theo mỗi phía của chu trình. Mỗi cạnh của chu trình đều đầy, và cả hai giá trị là 1. Vậy $M = 2$, vì nhiều nhất 1 đơn vị có thể ra khỏi mỗi điểm phát. Một luồng nguyên của loại hàng thứ nhất với giá trị 1 dùng cả hai cạnh của chu trình tại $b$ hoặc cả hai cạnh tại $d$. Khi đó loại hàng thứ hai không thể ra khỏi $b$ hoặc không thể đến $d$. Vậy các luồng nguyên chỉ đạt tới tổng 1.
+   Các luồng nguyên là không đủ. Hãy lấy một chu trình $a, b, c, d$ và thêm bốn cạnh $s_1 a$, $s_2 b$, $t_1 c$, $t_2 d$, tất cả với khả năng thông qua 1. Với cả hai loại hàng, hãy gửi $\frac12$ theo mỗi phía của chu trình. Mỗi cạnh của chu trình đều đầy, và cả hai giá trị là 1. Vậy $M = 2$, vì nhiều nhất 1 đơn vị có thể ra khỏi mỗi đỉnh phát. Một luồng nguyên của loại hàng thứ nhất với giá trị 1 dùng cả hai cạnh của chu trình tại $b$ hoặc cả hai cạnh tại $d$. Khi đó loại hàng thứ hai không thể ra khỏi $b$ hoặc không thể đến $d$. Vậy các luồng nguyên chỉ đạt tới tổng 1.
 :::

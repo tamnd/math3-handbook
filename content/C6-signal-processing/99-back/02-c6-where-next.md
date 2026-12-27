@@ -18,7 +18,7 @@ Chapter 7 showed that wavelets form a basis of $L^2(\mathbb{R})$, and Chapter 6 
 
 ## N24 Integral Equations
 
-Section 3.6 solved finite Toeplitz systems. N24 is the volume on integral equations, and its plan includes infinite Toeplitz matrices as operators. It needs only N8 and its closure. It is not written yet.
+Section 3.6 solved finite Toeplitz systems. N24 is the volume on integral equations, and its plan includes infinite Toeplitz matrices as operators. It needs only N8 and its closure. Its first chapters are written.
 
 ## C24 Control Theory
 

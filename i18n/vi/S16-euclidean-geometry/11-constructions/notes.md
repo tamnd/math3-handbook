@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/S16-euclidean-geometry/11-constructions/notes.md
-source_hash: "090780ae"
+source_hash: "bc4c8453"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Những bộ dụng cụ khác cũng cho cùng các điểm. Năm 1672 Georg Moh
 
 ## Đi tiếp đến đâu
 
-Chương 12 đặt hệ tọa độ trên mặt phẳng. Một đường thẳng trở thành một phương trình bậc nhất và một đường tròn trở thành một phương trình bậc hai, và giao điểm của các đường thẳng và đường tròn được tìm bằng cách giải các phương trình này. Đây là nửa đầu của chứng minh mệnh đề đảo của @thm:cns-field, đã phác thảo ở @rem:cns-only-these. Nửa sau, và chứng minh của @thm:cns-impossible, cần đến bậc của một mở rộng trường, khái niệm được giới thiệu ở A5, Chương 3. Chứng minh rằng $\pi$ là số siêu việt dùng giải tích, và nó nằm trong các sách về lý thuyết số.
+Chương 12 đặt hệ tọa độ trên mặt phẳng. Một đường thẳng trở thành một phương trình bậc nhất và một đường tròn trở thành một phương trình bậc hai, và giao điểm của các đường thẳng và đường tròn được tìm bằng cách giải các phương trình này. Đây là nửa đầu của chứng minh mệnh đề đảo của @thm:cns-field, đã phác thảo ở @rem:cns-only-these. Nửa sau, và chứng minh của @thm:cns-impossible, cần đến bậc của một mở rộng trường. A5, Chương 1 giới thiệu khái niệm này, và A5, Chương 3 đưa ra các chứng minh. Chứng minh rằng $\pi$ là số siêu việt dùng giải tích, và nó nằm trong các sách về lý thuyết số.
 
 Các đường trung trực và các đường phân giác của @sec:cns-basic dẫn đến các điểm đặc biệt của tam giác ở Chương 9. Phép dựng tam giác ở @prop:cns-sss-exists là nửa “tồn tại” của các định lý về trường hợp bằng nhau ở Chương 4: trường hợp c.c.c nói rằng ba cạnh xác định tam giác, còn Tiên đề 8 nói rằng tam giác đó có tồn tại.
 

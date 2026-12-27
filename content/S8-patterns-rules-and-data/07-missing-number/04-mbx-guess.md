@@ -5,7 +5,7 @@ title: Guess, check and improve
 Kim thinks of a number. She multiplies it by itself, and then she adds the number. She gets 90. What is her number? The equation is $\square \times \square + \square = 90$. Here the box is in three places, so there is no single step to undo. Ben uses another method: guess, check and improve. He puts a guess in the box and works out the left side. If the result is too small, he tries a bigger number. If it is too big, he tries a smaller number. @fig:mbx-guess shows his guesses.
 
 ::: figure fig:mbx-guess {fig=s8-mbx-guess width=1}
-Guess, check and improve for $\square \times \square + \square = 90$. (a) The table of the guesses and their results. (b) The four guesses on a number line: each guess comes closer to 9.
+Guess, check and improve for $\square \times \square + \square = 90$. (a) The table of the guesses and their results. (b) The four guesses on a number line: 5, then 10, then 8, then 9. Each check shows whether the next guess must be bigger or smaller.
 :::
 
 His first guess is 5: $5 \times 5 + 5 = 30$, which is too small. His second guess is 10: $10 \times 10 + 10 = 110$, which is too big. So the number is between 5 and 10. He tries 8: $64 + 8 = 72$, too small. He tries 9: $81 + 9 = 90$. That is right, so Kim's number is 9.

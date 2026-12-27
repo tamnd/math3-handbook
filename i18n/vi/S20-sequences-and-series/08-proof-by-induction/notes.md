@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S20-sequences-and-series/08-proof-by-induction/notes.md
-source_hash: "fe5caead"
+source_hash: "4802443b"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,4 +22,4 @@ Cuốn sách ngắn của Sominskii là cả một giáo trình về chứng min
 
 ## Kiến thức này dẫn tới đâu
 
-Chương 9 tìm các tổng $1^2 + 2^2 + \dots + n^2$ và $1^3 + 2^3 + \dots + n^3$, và quy nạp là một cách để chứng minh chúng. Chương 10 và Chương 11 nghiên cứu các tổng không có điểm kết thúc, và dùng các bất đẳng thức giữa các lũy thừa như những bất đẳng thức của @sec:dmn-divisibility. S21 Đếm và xác suất chứng minh các sự kiện về số cách sắp xếp bằng quy nạp. F1 Chứng minh nghiên cứu quy nạp, quy nạp mạnh và phần tử nhỏ nhất của một tập các số tự nhiên một cách đầy đủ và cẩn thận, và chứng minh rằng phân tích ra thừa số nguyên tố là duy nhất. D1 Toán rời rạc giải tổng quát các quy tắc như $M_{n + 1} = 2M_n + 1$, và N3 Giải tích thực xây dựng các số thực dựa trên những chứng minh kiểu này.
+Chương 9 tìm các tổng $1^2 + 2^2 + \dots + n^2$ và $1^3 + 2^3 + \dots + n^3$, và quy nạp là một cách để chứng minh chúng. Chương 10 và Chương 11 nghiên cứu các tổng không có điểm kết thúc, và dùng các bất đẳng thức giữa các lũy thừa như những bất đẳng thức của @sec:dmn-divisibility. S21 Đếm và xác suất chứng minh các sự kiện về số cách sắp xếp bằng quy nạp. F1 Chứng minh nghiên cứu quy nạp, quy nạp mạnh và phần tử nhỏ nhất của một tập các số tự nhiên một cách đầy đủ và cẩn thận, và chứng minh rằng phân tích ra thừa số nguyên tố là duy nhất. D1 Toán rời rạc giải tổng quát các quy tắc như $M_{n + 1} = 2M_n + 1$, và F3 Lý thuyết tập hợp chứng minh nguyên lý quy nạp từ các tiên đề về tập hợp.
