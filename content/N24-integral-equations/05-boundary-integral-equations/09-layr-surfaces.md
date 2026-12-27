@@ -133,7 +133,7 @@ Then $\widetilde K1 = -\frac12$ everywhere. The integral of $|k(x, y)|$ over one
 $$ (D\varphi)^{\mathrm{in}} = \widetilde K\varphi - \tfrac12\varphi , \qquad (D\varphi)^{\mathrm{ex}} = \widetilde K\varphi + \tfrac12\varphi . $$
 So $\widetilde K\varphi$ is continuous for $\varphi \in C(\Gamma)$. In terms of $K$ itself the two limits at a corner are $K\varphi - (1 - \frac{\alpha_P}{2\pi})\varphi$ and $K\varphi + \frac{\alpha_P}{2\pi}\varphi$. The jump is again $\varphi$, but its two parts are no longer equal.
 
-**The operator is not compact.** Let $\alpha_P = \frac\pi2$, and take the coordinates above. For small $\varepsilon > 0$ let $\varphi_\varepsilon$ be a continuous function with values in $[0, 1]$ that is 1 at the points $(0, v)$ with $\varepsilon^{3/2} \le v \le \varepsilon^{1/2}$, and 0 at $P$, on the first side and at all points with $v \ge 2\varepsilon^{1/2}$. Then $(\widetilde K\varphi_\varepsilon)(P) = 0$. At $x = (\varepsilon, 0)$
+**The operator is not compact.** Let $\alpha_P = \frac\pi2$, and take the coordinates above. For small $\varepsilon > 0$ let $\varphi_\varepsilon$ be a continuous function with values in $[0, 1]$. It is 1 at the points $(0, v)$ with $\varepsilon^{3/2} \le v \le \varepsilon^{1/2}$. It is 0 at $P$, on the first side and at all points with $v \ge 2\varepsilon^{1/2}$. Then $(\widetilde K\varphi_\varepsilon)(P) = 0$. At $x = (\varepsilon, 0)$
 $$ (\widetilde K\varphi_\varepsilon)(x) \le - \frac{1}{2\pi} \Big( \arctan \varepsilon^{-1/2} - \arctan \varepsilon^{1/2} \Big) \to - \frac14 . $$
 So the functions $\widetilde K\varphi_\varepsilon$ are not equicontinuous, although $\lVert \varphi_\varepsilon \rVert = 1$. By @thm:asc-arzela-ascoli $\widetilde K$ is not compact. The other angles give the same result with $\frac{|\pi - \alpha|}{2\pi}$ in place of $\frac14$.
 
@@ -146,7 +146,7 @@ Let $\Gamma$ be the boundary of a square. Then $\frac12 - \widetilde K$ is a Fre
 ::: proof
 The plan: we split $\widetilde K$ into a part near the corners with a norm less than $\frac12$ and a compact part. This gives the index. Then we show that the null space is 0.
 
-*The splitting.* Let the sides have the length 1, let $0 < \rho < \frac18$, and let $\omega \colon \Gamma \to [0, 1]$ be continuous, 1 at the points at a distance of at most $\rho$ from a corner, and 0 at the points at a distance of at least $2\rho$ from all corners. We write
+*The splitting.* Let the sides have the length 1, let $0 < \rho < \frac18$, and let $\omega \colon \Gamma \to [0, 1]$ be continuous. Let $\omega$ be 1 at the points at a distance of at most $\rho$ from a corner, and 0 at the points at a distance of at least $2\rho$ from all corners. We write
 $$ \widetilde K = \omega \widetilde K \omega + L , \qquad L = (1 - \omega) \widetilde K + \omega \widetilde K (1 - \omega) , $$
 where $\omega$ stands for the multiplication by this function.
 

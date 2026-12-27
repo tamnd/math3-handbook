@@ -6,7 +6,7 @@ In @sec:layr-opening the solution was an integral of dipoles over the edge. We n
 
 Let $\varphi \in C(\Gamma)$. The **double layer potential** of $\varphi$ is the function
 $$ D\varphi(x) = \int_\Gamma \frac{\partial \Phi(x - y)}{\partial n(y)} \, \varphi(y) \, ds(y) = \int_\Gamma \frac{(x - y) \cdot n(y)}{2\pi |x - y|^2} \, \varphi(y) \, ds(y) , \qquad x \notin \Gamma . $$ {#eq:layr-double}
-We call $\varphi$ its density. The name comes from two layers of opposite charges at a very small distance from each other.
+We call $\varphi$ its density. The name comes from two layers of opposite charges at a small distance from each other.
 
 For fixed $y$ the kernel is harmonic in $x \ne y$. On a disc that has a positive distance from $\Gamma$, all its derivatives in $x$ are bounded, uniformly for $y \in \Gamma$. So we can differentiate under the integral (@thm:mct-parameter-derivative), and $D\varphi$ is harmonic in $\Omega$ and in $\Omega'$. Far away it is small. The kernel is at most $\frac{1}{2\pi |x - y|}$, and its derivatives in $x$ are of the order $|x - y|^{-2}$, so
 $$ |D\varphi(x)| \le \frac{A}{|x|} , \qquad |\nabla D\varphi(x)| \le \frac{A}{|x|^2} \qquad \text{for large } |x| , $$ {#eq:layr-double-decay}

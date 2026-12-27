@@ -19,7 +19,7 @@ title: Solutions
 ::: answer chk:layr-double
 1. The jump is $\varphi = 3 - 1 = 2$, and $K\varphi$ is the mean $\frac{1 + 3}{2} = 2$.
 2. The vector $x - y$ is orthogonal to $n(y)$, so $k(x, y) = 0$. On the diagonal the value is 0 too, since $\kappa = 0$.
-3. For $x$ near $x_0$ the kernel is very large at points $y$ near $x_0$. There $\varphi(y) - \varphi(x_0)$ is small, so the product stays under control. The difference $\varphi(y) - \varphi(y_0)$ is not small near $x_0$.
+3. For $x$ near $x_0$ the kernel is large at points $y$ near $x_0$. There $\varphi(y) - \varphi(x_0)$ is small, so the product stays under control. The difference $\varphi(y) - \varphi(y_0)$ is not small near $x_0$.
 :::
 
 ::: answer chk:layr-single

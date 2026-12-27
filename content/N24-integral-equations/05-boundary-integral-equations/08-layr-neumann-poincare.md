@@ -80,6 +80,28 @@ The eigenvalues $\pm\frac12 q^n$ for $n = 1, \dots, 8$ and the eigenvalue $-\fra
 For other curves the program computes the eigenvalues. It uses the symmetrization in the form of matrices. If $c(\Gamma) < 1$, then the matrix $M$ of $S_0$ is positive definite, so $M = LL^{\mathsf T}$ with a triangular matrix $L$. The matrix $L^{-1}(MK')L^{-\mathsf T}$ is symmetric, and it has the eigenvalues of $K'$. The condition on the capacity costs nothing, since $K$ does not change when the curve is made smaller.
 
 ```go file=examples/N24/layers/spectrum.go region=spectrum
+// Spectrum returns the eigenvalues of the discretized Neumann-Poincare
+// operator, in rising order. The capacity of the curve must be less than 1.
+// Then the matrix m of S_0 is positive definite, m = l l^T, and the matrix
+// l^{-1} (S_0 K') l^{-T} is symmetric and has the eigenvalues of K'.
+func (q Nodes) Spectrum() []float64 {
+    m := q.LogMatrix()
+    n := len(m)
+    b := make([][]float64, n)
+    for i := range b {
+        b[i] = make([]float64, n)
+        for j := range b[i] {
+            for k := range n {
+                b[i][j] += m[i][k] * q.Speed[k] * q.Kernel(j, k) * q.W[j] / q.Speed[j]
+            }
+        }
+    }
+    l := cholesky(m)
+    forward(l, b)
+    b = transpose(b)
+    forward(l, b)
+    return jacobi(b)
+}
 ```
 
 For the star with $r = 1 + .3 \cos 5\theta$ the program finds $-\frac12$, two double eigenvalues $\pm .2863$ and two double eigenvalues $\pm .2433$, and then $\pm .0749$ and $\pm .0693$. The numbers come in pairs $\pm\lambda$, as for the ellipse.

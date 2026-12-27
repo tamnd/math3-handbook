@@ -6,7 +6,7 @@ A harmonic function inside a curve is the sum of two integrals over the curve. O
 
 ## The curve and its neighborhood
 
-In this chapter $\Gamma$ is a [closed curve of class $C^2$]{.idx}: the trace of a function $\gamma \colon \mathbb{R} \to \mathbb{R}^2$ of class $C^2$ with the period $2\pi$, with $\gamma'(t) \ne 0$ for all $t$, and one to one on $[0, 2\pi)$. By the Jordan curve theorem (@thm:jordan-curve) the complement of $\Gamma$ consists of the inside $\Omega$, which is bounded, and the outside $\Omega'$. Both are open and path connected, and $\Gamma$ is the boundary of each of them.
+In this chapter $\Gamma$ is a [closed curve of class $C^2$]{.idx}. This is the trace of a function $\gamma \colon \mathbb{R} \to \mathbb{R}^2$ of class $C^2$ with the period $2\pi$, with $\gamma'(t) \ne 0$ for all $t$, and one to one on $[0, 2\pi)$. By the Jordan curve theorem (@thm:jordan-curve) the complement of $\Gamma$ consists of the inside $\Omega$, which is bounded, and the outside $\Omega'$. Both are open and path connected, and $\Gamma$ is the boundary of each of them.
 
 We write $T = \gamma'/|\gamma'|$ for the unit tangent vector and $n = (T_2, -T_1)$ for the normal on its right side. We choose the direction of the parameter so that $n$ points out of $\Omega$; @lem:layr-tube shows that one of the two directions does this. Then $\Omega$ is on the left of the curve. The length element is $ds = |\gamma'(t)| \, dt$, and $|\Gamma|$ is the length of $\Gamma$. We write $n(t)$ or $n(x)$ for the normal at $x = \gamma(t)$, and we do the same for other functions on $\Gamma$.
 
@@ -57,7 +57,7 @@ A unit charge at the point 0 of the plane has the potential
 $$ \Phi(x) = \frac{1}{2\pi} \log \frac{1}{|x|} , \qquad x \ne 0 . $$ {#eq:layr-phi}
 It is called the [fundamental solution]{.idx} of Laplace's equation. We have $\nabla \Phi(x) = - \frac{x}{2\pi |x|^2}$, and $\Phi$ is harmonic for $x \ne 0$. For $x \ne y$ and a unit vector $n(y)$ the chain rule gives
 $$ \frac{\partial \Phi(x - y)}{\partial n(y)} = - \nabla \Phi(x - y) \cdot n(y) = \frac{(x - y) \cdot n(y)}{2\pi |x - y|^2} . $$ {#eq:layr-dipole}
-This is the kernel of @eq:layr-opening-kernel. It is the potential of two opposite charges that are very close to each other in the direction of $n(y)$.
+This is the kernel of @eq:layr-opening-kernel. It is the potential of two opposite charges that are close to each other in the direction of $n(y)$.
 
 ::: remark rem:layr-signs (Signs)
 With this sign $\Phi$ is large and positive near its charge, and the flux of $\nabla \Phi$ out of a circle around 0 is $-1$. The normal $n$ points out of $\Omega$, also when we work outside. Some books have the opposite sign of $\Phi$ or of $n$. Then the terms $\pm \frac12 \varphi$ of the next sections change their signs.
@@ -68,7 +68,7 @@ With this sign $\Phi$ is large and positive near its charge, and the flux of $\n
 The normal derivative of a harmonic function on $\Gamma$ will often exist only as a limit from one side. We need a name for the good case.
 
 ::: definition def:layr-normal-derivative (Normal derivative from one side) {lean="none: the library has no closed curves of class C^2 and no boundary limits along their normals"}
-Let $v$ be harmonic in $\Omega$. The function $v$ has the **normal derivative $g$ from inside** if $v$ extends to a continuous function on $\Omega \cup \Gamma$ and
+Let $v$ be harmonic in $\Omega$. The function $v$ has the [normal derivative]{.idx} $g$ from inside if $v$ extends to a continuous function on $\Omega \cup \Gamma$ and
 $$ \lim_{s \to 0, \, s < 0} \; n(y) \cdot \nabla v(y + s \, n(y)) = g(y) \qquad \text{uniformly for } y \in \Gamma . $$ {#eq:layr-normal-derivative}
 We write $\partial_n^{\mathrm{in}} v = g$. If $v$ is harmonic in $\Omega'$ and extends continuously to $\Omega' \cup \Gamma$, and the limit for $s > 0$ exists uniformly, it is the normal derivative from outside, $\partial_n^{\mathrm{ex}} v$. The normal is the same in both cases.
 :::

@@ -20,6 +20,6 @@ For Lipschitz regions the maximum norm and the space $L^2(\Gamma)$ behave differ
 
 ## Other books
 
-[@kress2014, Chapter 6] is about potential theory, and [@kress2014, Chapter 7] about singular boundary integral equations. [@kellogg1929] is the classical book for potentials in space. Its Chapter 6 has the limits of the potentials at a surface, and its Chapter 11 the integral equations. [@kral1980] is about regions with a very general boundary.
+[@kress2014, Chapter 6] is about potential theory, and [@kress2014, Chapter 7] about singular boundary integral equations. [@kellogg1929] is the classical book for potentials in space. Its Chapter 6 has the limits of the potentials at a surface, and its Chapter 11 the integral equations. [@kral1980] is about regions with a general boundary.
 
 In Mathlib [@mathlib2026], a function that is harmonic on a neighborhood of a set is `InnerProductSpace.HarmonicOnNhd`. For a compact operator, `IsCompactOperator.hasEigenvalue_or_mem_resolventSet` says that a number $\lambda \ne 0$ is an eigenvalue or is in the resolvent set. Mathlib has no closed curves with an inside, no layer potentials and no jump relations. It also has no logarithmic capacity.

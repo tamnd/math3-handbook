@@ -2965,6 +2965,8 @@ symbols:
     concept: sample-space
     volume: P1
     local:
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the inside of the closed curve \Gamma; the outside is \Omega'''
       - meaning: the term (λx. x x)(λx. x x), which reduces only to itself
         scope: F5/05-lambda-calculus
       - scope: F5/12-kolmogorov-complexity
@@ -3508,6 +3510,8 @@ symbols:
     concept: stirling-first-kind
     volume: D1
     local:
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the logarithmic capacity of a closed curve \Gamma, as c(\Gamma)'
       - scope: P5/05-source-coding
         meaning: 'the code word of the letter x, as c(x); its length is \ell_x'
         concept: uniquely-decodable-code
@@ -6715,6 +6719,8 @@ symbols:
     concept: wy-representation
     volume: C3
     local:
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the unit tangent vector of the closed curve \Gamma, as T(y)'
       - scope: P5/05-source-coding
         meaning: 'the sum of all counts of a model'
       - scope: T4/04-mordell
@@ -7596,6 +7602,8 @@ symbols:
     concept: posterior-distribution
     volume: P2
     local:
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the mean of a function f on a curve with the equilibrium density as the weight, as m(f)'
       - scope: F14/02-coherence
         meaning: 'the measure of a word w, which each step of the rewriting lowers, as m(w)'
       - scope: D14/02-np-revisited
@@ -7865,6 +7873,8 @@ symbols:
     concept: klein-model
     volume: G2
     local:
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the curvature of the closed curve \Gamma'
       - scope: C4/09-interior-point
         meaning: the factor by which the penalty or the barrier parameter grows
       - scope: C3/12-conjugate-gradients
@@ -10049,6 +10059,8 @@ symbols:
     concept: halting-set
     volume: F5
     local:
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the operator with the kernel of the double layer potential on a curve, the Neumann-Poincaré operator'
       - scope: P7/05-m-estimators
         meaning: 'the number of the blocks of the median of means'
       - scope: P7/01-models-sufficiency
@@ -10960,6 +10972,8 @@ symbols:
     concept: volterra-operator
     volume: N7
     local:
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the constant value of the potential of the equilibrium density inside a curve'
       - scope: P5/09-channel-coding
         meaning: 'the dispersion of a channel, the least variance of the information density over the best input laws'
         concept: channel-dispersion
@@ -11243,6 +11257,8 @@ symbols:
     concept: seifert-van-kampen-theorem
     volume: G5
     local:
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the fundamental solution of -\Delta, in the plane (1/(2 pi)) log(1/|x|) and in space 1/(4 pi |x|)'
       - meaning: the distribution function of N(0, 1)
         scope: P3
       - scope: G5/07-exact-sequences-excision
@@ -12778,6 +12794,8 @@ symbols:
     concept: kepler-problem
     volume: C8
     local:
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the kernel (x - y).n(y)/(2 pi |x - y|^2) of the double layer potential on a curve'
       - scope: C8/05-symmetry-noether
         meaning: the degree of a homogeneous potential energy; also the constant of the Kepler potential
       - scope: T5
@@ -12795,6 +12813,8 @@ symbols:
     concept: kepler-equation
     volume: C8
     local:
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the outer unit normal of the closed curve \Gamma, as n(y)'
       - scope: C9/03-symmetric-encryption
         meaning: 'the block length of a block cipher'
       - scope: C9/11-post-quantum
@@ -13383,6 +13403,8 @@ symbols:
     meaning: the stabilizer of a point under the action of R^n on a regular component, a discrete subgroup of R^n
     volume: C8
     local:
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'a closed curve of class C^2 in the plane, and in the section on surfaces a closed surface'
       - scope: G12/12-lattices
         meaning: 'a discrete subgroup of a Lie group, for example SL(n, Z)'
       - scope: N16/12-amenable-groups
@@ -18423,4 +18445,17 @@ symbols:
     volume: N24
   - latex: 'f_\alpha^\delta'
     meaning: 'the minimum point of the functional ||K f - g||^2 + \alpha ||f||^2 for data g with an error of at most \delta'
+    volume: N24
+  # N24 Integral Equations, Chapter 5
+  - latex: 'D\varphi'
+    meaning: 'the double layer potential with the density \varphi on a curve or a surface'
+    concept: double-layer-potential
+    volume: N24
+  - latex: 'q_\Gamma'
+    meaning: 'the largest value of 2|\lambda| over the eigenvalues \lambda of the Neumann-Poincaré operator of a curve \Gamma other than -1/2'
+    concept: neumann-poincare-operator
+    volume: N24
+  - latex: '\widetilde K'
+    meaning: 'the Neumann-Poincaré operator of a curve with corners, with its value changed at the corners'
+    concept: neumann-poincare-operator
     volume: N24

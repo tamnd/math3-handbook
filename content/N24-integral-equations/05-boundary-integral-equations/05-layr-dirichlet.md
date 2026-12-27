@@ -49,6 +49,42 @@ The theorem is an existence theorem for a large class of regions, and also a met
 The Go program `examples/N24/layers` does this for each curve of class $C^2$. The first function is the kernel, the third one is steps 2 and 3, and the last one is step 4.
 
 ```go file=examples/N24/layers/layers.go region=nystrom
+// Kernel returns the kernel of K for the nodes i and j: the derivative of
+// Phi(x - y) along the normal at y, and its limit for i = j.
+func (q Nodes) Kernel(i, j int) float64 {
+    if i == j {
+        return -q.Kappa[i] / (4 * math.Pi)
+    }
+    return q.dipole(q.X[i], q.Y[i], j)
+}
+
+// dipole returns (x - y).n(y)/(2 pi |x - y|^2) for the node y with index j.
+func (q Nodes) dipole(x, y float64, j int) float64 {
+    dx, dy := x-q.X[j], y-q.Y[j]
+    return (dx*q.NX[j] + dy*q.NY[j]) / (2 * math.Pi * (dx*dx + dy*dy))
+}
+
+// Dirichlet solves (K - 1/2) phi = f at the nodes.
+func (q Nodes) Dirichlet(f []float64) []float64 {
+    a := make([][]float64, len(f))
+    for i := range a {
+        a[i] = make([]float64, len(f))
+        for j := range a[i] {
+            a[i][j] = q.Kernel(i, j) * q.W[j]
+        }
+        a[i][i] -= 0.5
+    }
+    return Solve(a, f)
+}
+
+// Double returns the double layer potential of phi at a point off the curve.
+func (q Nodes) Double(phi []float64, x, y float64) float64 {
+    u := 0.0
+    for j := range phi {
+        u += q.dipole(x, y, j) * phi[j] * q.W[j]
+    }
+    return u
+}
 ```
 
 Chapter 12 proves that the approximations converge, and how fast. For an ellipse the kernel and $f$ are analytic functions with the period $2\pi$, and the errors fall like $e^{-cN}$, as the table in @sec:layr-opening shows for the first point.
