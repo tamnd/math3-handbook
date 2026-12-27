@@ -117,7 +117,7 @@ $$ |u_n(c + N)| \le \frac{(|a|)_n (|b|)_n}{(\gamma)_n \, n!} . $$
 The sum of these bounds over $n$ converges by the first part, because $\gamma - |a| - |b| = 1 > 0$. For each $n \ge 1$ we have $u_n(c + N) \to 0$ as $N \to \infty$, and $u_0 = 1$. The bounds do not depend on $N$, so we can take the limit in each term, and $S(c + N) \to 1$.
 :::
 
-This is the proof of Gauss. If $\operatorname{Re} c > \operatorname{Re} b > 0$, there is a shorter one: Euler's integral at $z = 1$ is a Beta integral.
+This is the way of Gauss [@gauss1813b, Sections 17 to 23]. If $\operatorname{Re} c > \operatorname{Re} b > 0$, there is a shorter one: Euler's integral at $z = 1$ is a Beta integral.
 
 ::: example ex:hygf-gauss-values (Three values at 1)
 1. For $F(\frac12, \frac12; \frac32; 1)$ the theorem gives $\frac{\Gamma(3/2) \, \Gamma(1/2)}{\Gamma(1)^2} = \frac\pi2$. This is $\arcsin 1$.
