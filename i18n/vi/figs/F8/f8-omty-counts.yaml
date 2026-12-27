@@ -1,0 +1,5 @@
+# The labels of figs/F8/f8-omty-counts.py in Vietnamese.
+'6 types': '6 kiểu'
+'6 + 1 types': '6 + 1 kiểu'
+alt:
+  f8-omty-counts: "Mười ba khung nhỏ xếp thành hai hàng. Mỗi khung có ba điểm với các nhãn 1, 2 và 3, nằm ở một, hai hoặc ba độ cao; các điểm ở cùng độ cao thì bằng nhau, và điểm ở cao hơn thì lớn hơn. Hàng trên có sáu khung với ba độ cao. Hàng dưới có sáu khung với hai độ cao và một khung với cả ba điểm ở cùng một độ cao."
