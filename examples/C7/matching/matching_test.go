@@ -4,6 +4,7 @@ import (
 	"fmt"
 	"math/rand/v2"
 	"reflect"
+	"slices"
 	"testing"
 )
 
@@ -270,14 +271,9 @@ func TestPostman(t *testing.T) {
 		if g.N == 0 || len(g.Edges) == 0 {
 			continue
 		}
-		if d, _ := Distances(g); reflect.DeepEqual(d, d) {
-			far := false
-			for _, x := range d[0] {
-				far = far || x >= None
-			}
-			if far {
-				continue
-			}
+		d, _ := Distances(g)
+		if slices.Max(d[0]) >= None { // not connected
+			continue
 		}
 		tests++
 		walk, length := Postman(g, 0)
@@ -448,4 +444,21 @@ func TestLargestWork(t *testing.T) {
 		}
 		t.Log(n, len(g.Edges), size/2, w)
 	}
+}
+
+// Section 5.3: the path r a b c d e f g with one more edge bd, and the matching ab, cd, ef.
+func TestBridge(t *testing.T) {
+	g := Graph{N: 8}
+	for v := range 7 {
+		g.Edges = append(g.Edges, Edge{v, v + 1, 1})
+	}
+	g.Edges = append(g.Edges, Edge{2, 4, 1})
+	mate := []int{-1, 2, 1, 4, 3, 6, 5, -1}
+	adj := make([][]int, 8)
+	for _, e := range g.Edges {
+		adj[e.U], adj[e.V] = append(adj[e.U], e.V), append(adj[e.V], e.U)
+	}
+	var w Work
+	ok := phase(adj, mate, &w)
+	t.Log(ok, mate, w)
 }
