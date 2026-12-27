@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.14pt" height="150.34pt" viewBox="0 0 294.14 150.34">
 <!-- figure n15-hart-figure from figs/N15/n15-hart-figure.py, function hartogs; fig:hart-figure -->
-<metadata id="m3-figure">{"name": "n15-hart-figure", "source": "figs/N15/n15-hart-figure.py", "function": "hartogs", "labels": ["fig:hart-figure"], "sha256": "14cfc8e4dcb99411e06a61d6ae2b58e0264e74c56a96f9b18bbf61ec2cf1b229", "alt": "Two pictures. Left: axes |z| and |w| from 0 to 1. An L-shaped region is filled: the part left of a and the part above b. A dashed line at the height c runs through the upper part from side to side. Right: the plane of w. A ring between the radii b and 1 is filled and holds a circle with the radius c. The dot w lies in the empty disc in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "n15-hart-figure", "source": "figs/N15/n15-hart-figure.py", "function": "hartogs", "labels": ["fig:hart-figure"], "sha256": "e43a67dd4675fe06d52de08afef50de083229255c055c7158741d4b8158d666f", "alt": "Two pictures. Left: axes |z| and |w| from 0 to 1. An L-shaped region is filled: the part left of a and the part above b. A dashed line at the height c runs through the upper part from side to side. Right: the plane of w. A ring between the radii b and 1 is filled and holds a circle with the radius c. The dot w lies in the empty disc in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -162,7 +162,7 @@
 <use xlink:href="#glyph-1-4" x="223.244" y="56.953"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="249.89" y="95.392"/>
+<use xlink:href="#glyph-1-5" x="254.688" y="91.58"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="180.772" y="142.27"/>
