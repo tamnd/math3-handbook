@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="217.08pt" height="61pt" viewBox="0 0 217.08 61">
-<!-- figure s11-for-taxi from figs/S11/s11-for-taxi.py; fig:for-taxi -->
-<metadata id="m3-figure">{"name": "s11-for-taxi", "source": "figs/S11/s11-for-taxi.py", "function": "", "labels": ["fig:for-taxi"], "sha256": "c339edff9551f8b5fb63a470357f10d1eef984abf83c14024f074135ae4e4a86"}</metadata>
+<!-- figure s11-for-taxi from figs/S11/s11-for-taxi.py, function tikz; fig:for-taxi -->
+<metadata id="m3-figure">{"name": "s11-for-taxi", "source": "figs/S11/s11-for-taxi.py", "function": "tikz", "labels": ["fig:for-taxi"], "sha256": "a6d276426188bda392bab48abed0cd8df15bea3e0af5aeffd1b0c1c841596764", "alt": "A bar made of a grey part 3, marked start, and six equal parts 2, marked k equals 6 km. A measure under the whole bar says C equals 3 plus 2 times 6 equals 15."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,3 +1,5 @@
 # The labels of figs/S11/s11-bal-same-set.py in Vietnamese.
 'false': 'sai'
 'true': 'đúng'
+alt:
+  s11-bal-same-set: 'Một bảng với x từ 0 đến 6 có hai hàng, x cộng 2 bằng 5 và x bằng 3. Ở cả hai hàng, ô dưới số 3 được tô màu và ghi đúng; mọi ô khác ghi sai.'

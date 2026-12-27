@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="238.24pt" height="121.15pt" viewBox="0 0 238.24 121.15">
-<!-- figure s11-how-param-table from figs/S11/s11-how-param-table.py; fig:how-param-table -->
-<metadata id="m3-figure">{"name": "s11-how-param-table", "source": "figs/S11/s11-how-param-table.py", "function": "", "labels": ["fig:how-param-table"], "sha256": "f7114a264a36f7fce8e929ca9031192cb45a5007bd80a4cd53dd1f75b4232310"}</metadata>
+<!-- figure s11-how-param-table from figs/S11/s11-how-param-table.py, function tikz; fig:how-param-table -->
+<metadata id="m3-figure">{"name": "s11-how-param-table", "source": "figs/S11/s11-how-param-table.py", "function": "tikz", "labels": ["fig:how-param-table"], "sha256": "e7eb9312de7f1ef860fc1a8451940ead3a46d248b1c2c16106010f83a53fd88e", "alt": "Two tables. For a x equals 6 and a from minus 3 to 3, the row of x reads minus 2, minus 3, minus 6, none, 6, 3, 2, and the column of a equal to 0 has a frame. For k minus 2, times x, equals k minus 2 and k from 0 to 4, the row of x reads 1, 1, every, 1, 1, and the column of k equal to 2 has a frame."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

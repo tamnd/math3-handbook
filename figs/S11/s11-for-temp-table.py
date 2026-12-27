@@ -6,6 +6,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from fractions import Fraction
 
+from mhb.figlib import figure  # noqa: E402
+
 CS = [-40, -10, 0, 10, 20, 30, 37, 100]
 
 
@@ -14,7 +16,13 @@ def exact(c):
     return int(v) if v.denominator == 1 else float(v)
 
 
-def tikz() -> str:
+ALT = ("A table for C equal to minus 40, minus 10, 0, 10, 20, 30, 37 and 100. The row of 1.8 C plus 32 reads minus "
+       "40, 14, 32, 50, 68, 86, 98.6, 212. The row of 2C plus 30 reads minus 50, 10, 30, 50, 70, 90, 104, 230. The "
+       "two values 50 under C equal to 10 have a frame.")
+
+
+@figure("s11-for-temp-table", alt=ALT)
+def tikz(_canvas) -> str:
     code, vals = value_table([("1.8C + 32", exact), ("2C + 30", lambda c: 2 * c + 30)], CS, letter="C",
                              colw=0.95, first=2.1, mark_equal=True)
     assert [c for c, a, b in zip(CS, vals[0], vals[1]) if a == b] == [10]
