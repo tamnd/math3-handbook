@@ -84,7 +84,7 @@ Hãy thử mỗi định lý trên các nhóm nhỏ. Một vài nhóm trong số
 - $A_5$ cấp 60 và phủ kép $\mathrm{SL}_2(5)$ của nó.
 - Nhóm $\mathrm{GL}_3(2)$ cấp 168, tác động trên bảy điểm và trên bảy đường thẳng của mặt phẳng xạ ảnh nhỏ nhất.
 - $S_6$, nhóm đối xứng duy nhất có một tự đẳng cấu không phải là phép liên hợp.
-- Nhóm affine gồm mọi ánh xạ $x \mapsto ax + b$ trên một trường hữu hạn.
+- Nhóm afin gồm mọi ánh xạ $x \mapsto ax + b$ trên một trường hữu hạn.
 - Nhóm của hai cách tráo mười hai lá bài mở đầu Chương 1. Nó có 95040 phần tử, và đến Chương 11 ta mới biết tên của nó.
 
 Ba thói quen sẽ có ích. Thứ nhất, hãy tính cấp của nhóm, và viết nó thành tích các thừa số nguyên tố. Cấp thường quyết định định lý nào có thể áp dụng. Thứ hai, hãy vẽ các nhóm con mà một chứng minh dùng thành một sơ đồ, với các nhóm con lớn hơn ở phía trên. Nhiều chứng minh của cuốn sách này đi từng bước theo các đường của một sơ đồ như vậy. Thứ ba, hãy tìm chỗ mà một giả thiết được dùng. Nếu cấp của hai nhóm phải nguyên tố cùng nhau, hãy tìm một ví dụ trong đó chúng không như vậy và định lý sai.

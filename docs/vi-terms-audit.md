@@ -6623,7 +6623,7 @@ Words that need a choice:
 | polar form of a quadratic form | dạng cực. Dạng lượng giác is the polar form of a complex number |
 | transvection (of a vector space) | phép co dịch. Phép tịnh tiến trắc địa is the transvection of a symmetric space in G8 |
 | double cover; covering group | phủ kép; nhóm phủ |
-| affine, almost simple, diagonal, product and twisted wreath type | kiểu affine; kiểu hầu đơn; kiểu đường chéo; kiểu tích; kiểu tích vòng hoa xoắn |
+| affine, almost simple, diagonal, product and twisted wreath type | kiểu afin; kiểu hầu đơn; kiểu đường chéo; kiểu tích; kiểu tích vòng hoa xoắn |
 | classification (of the finite simple groups) | định lý phân loại for the theorem; sự phân loại for the work |
 | claim (a result that has only a preprint) | tuyên bố |
 | building; signalizer | building; signalizer, both kept |
