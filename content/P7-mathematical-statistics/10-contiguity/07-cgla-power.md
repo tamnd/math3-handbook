@@ -2,7 +2,7 @@
 title: The power near the hypothesis
 ---
 
-Now we can compare tests by their power near the hypothesis. P2 gave the efficiency of the sign test and of Wilcoxon's test with a formula that it did not prove (@sec:perm-efficiency). Here is the proof.
+Now we can compare tests by their power near the hypothesis. This also proves two formulas that P2 gave without a proof.
 
 Parameters of the form $\theta_0 + h/\sqrt n$ are called **local alternatives**. If the power of the tests $\phi_n$ at $\theta_0 + h/\sqrt n$ goes to $\pi(h)$ for every $h$, then $\pi$ is their **asymptotic power function**.
 
@@ -19,15 +19,15 @@ By part 2 of @cor:cgla-linear the left side of @eq:cgla-influence converges unde
 
 The vector $c$ is the *slope* of the test. The number $k_n$ may contain an estimate, $k_n = \hat\tau_n z_\alpha$ with $\hat\tau_n \to \tau$. If the $k_n$ are numbers and the size goes to $\alpha$, then $k_n \to \tau z_\alpha$, because the limit law has a positive density.
 
-By the Cauchy-Schwarz inequality $c^{\mathsf T} h \le (h^{\mathsf T} I h)^{1/2}$. For a real parameter no slope is larger than $\sqrt I$, and the statistic $\Delta_n$ has this slope. All these are limits for each fixed $h$.
+By the Cauchy-Schwarz inequality $c^{\mathsf T} h \le (h^{\mathsf T} I h)^{1/2}$. For a real parameter no slope is larger than $\sqrt I$, and the statistic $\Delta_n$ has this slope.
 
 ::: example ex:cgla-sign-slope (Mean and signs)
-For $N(\theta, 1)$ at $\theta_0 = 0$ the mean has $\psi(x) = x$ and the slope $1 = \sqrt I$. The share of positive values has $\psi = \mathbf{1}\{x > 0\} - \frac12$, $\tau = \frac12$ and the slope $2 \varphi_0(0) = 0.7979$, as in @ex:cgla-sign. For the same power the sign test needs an $h$ that is larger by the factor $1/0.7979$. With $\theta = h/\sqrt n$ these are $1/0.7979^2 = 1.57$ times as many data.
+For $N(\theta, 1)$ at $\theta_0 = 0$ the mean has $\psi(x) = x$ and the slope $1 = \sqrt I$. The share of positive values has $\psi = \mathbf{1}\{x > 0\} - \frac12$, $\tau = \frac12$ and the slope $2 \varphi_0(0) = 0.7979$, as in @ex:cgla-sign. For the same power the sign test needs $1/0.7979^2 = 1.57$ times as many data, since $h = \sqrt n \, \theta$.
 :::
 
 ## From slopes to sample sizes
 
-The last step took the limit formula as if it were exact. The efficiency of @def:perm-are is a limit of least sample sizes. The next lemma makes the step without a likelihood ratio.
+The efficiency of @def:perm-are is a limit of least sample sizes. The next lemma finds it without a likelihood ratio.
 
 For each $\theta$ in $[0, \bar\theta)$ and each $n \ge n_0$ let the sample of size $n$ have a law $P_{n, \theta}$. Let $\mu$ and $\tau$ be real functions of $\theta$, and let $T_n$ and $\hat\tau_n > 0$ be statistics. The test rejects the hypothesis $\theta = 0$ if
 $$ S_n = \sqrt n \, \frac{T_n - \mu(0)}{\hat\tau_n} > c_n , $$ {#eq:cgla-studentized}
@@ -99,7 +99,7 @@ $$ \hat\theta - \mu(\theta) = \frac1n \sum_{j=1}^n \big( F(e'_j + \theta) - \mu(
 where $e_i$ and $e'_j$ are the errors and $E \rho_{mn}^2 \le \frac{1}{4mn}$ for every $\theta$. As before, all variances go to $\frac1{12}$ under $\theta_N \to 0$. So we can take the constants $\tau(\theta)^2 = \hat\tau_N^2 = 1/(12 \lambda (1 - \lambda))$. The difference $e'_1 - e_1$ has the density $\int f(x + u) f(x) \, dx$ at $u$. It is symmetric, continuous, and $\int f^2$ at $u = 0$. So $\mu(\theta) = P_\theta(X_1 < Y_1)$ has the derivative $\int f^2$. The quotient of $(\int f^2)^2 \cdot 12 \lambda (1 - \lambda)$ and $\lambda (1 - \lambda)/\sigma^2$ is $12 \sigma^2 (\int f^2)^2$.
 :::
 
-The table gives the numbers for four laws. The efficiency of Wilcoxon's test is at least $0.864$ for every $f$ (@thm:perm-hodges-lehmann-bound).
+The efficiency of Wilcoxon's test is at least $0.864$ for every $f$ (@thm:perm-hodges-lehmann-bound). Four laws give:
 
 | law | sign test | Wilcoxon's test |
 | --- | --- | --- |

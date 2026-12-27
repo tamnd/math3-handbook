@@ -2,7 +2,7 @@
 title: Differentiable in quadratic mean
 ---
 
-Which models are smooth enough for a normal limit of the likelihood ratio? One derivative of $\sqrt{p_\theta}$ in $L^2$ at one point is enough.
+Which models are smooth enough for a normal limit of the likelihood ratio?
 
 Let $\{P_\theta : \theta \in \Theta\}$, $\Theta \subseteq \mathbb{R}^k$, be a model with densities $p_\theta$ for a σ-finite measure $\mu$ on $\mathcal{X}$. Let $\Theta$ contain a ball around $\theta_0$. The norm in $L^2(\mu)$ is $\lVert \cdot \rVert$. The function $\sqrt{p_\theta}$ has the norm $1$, and $\lVert \sqrt{p_\theta} - \sqrt{p_{\theta_0}} \rVert$ is the Hellinger distance (@def:umpt-hellinger).
 
@@ -34,7 +34,7 @@ $$ 0 = \lVert r_h \rVert^2 - \lVert r_0 \rVert^2 = 2 \langle r_0, g_h \rangle + 
 The last two terms are $o(\lvert h \rvert)$. So $h^{\mathsf T} E_{\theta_0} s_{\theta_0} = 2 \langle r_0, g_h \rangle = o(\lvert h \rvert)$. The left side is linear in $h$, so it is $0$.
 :::
 
-With $h/\sqrt n$ for $h$ we get $n H^2(P_{\theta_0 + h/\sqrt n}, P_{\theta_0}) \to \frac14 h^{\mathsf T} I(\theta_0) h$. If $I(\theta_0)$ is invertible, @prop:cgla-products says that samples begin to separate the parameters at the distance $1/\sqrt n$.
+With $h/\sqrt n$ for $h$ we get $n H^2(P_{\theta_0 + h/\sqrt n}, P_{\theta_0}) \to \frac14 h^{\mathsf T} I(\theta_0) h$.
 
 ::: proposition prop:cgla-dqm-sufficient (The information conditions are enough) {lean="none: Mathlib has no differentiable statistical models"}
 Let the model satisfy the information conditions (@def:unbi-regular) on an open set $\Theta \subseteq \mathbb{R}^k$. Then it is differentiable in quadratic mean at every $\theta_0 \in \Theta$, with the score $\nabla_\theta \ln p_\theta$ at $\theta_0$.
@@ -43,8 +43,6 @@ Let the model satisfy the information conditions (@def:unbi-regular) on an open 
 ::: proof
 Part 2 of @lem:unbi-interchange says that $\lVert r_{\theta_0 + h} - r_{\theta_0} - h^{\mathsf T} \dot r_{\theta_0} \rVert = o(\lvert h \rvert)$ with $r_\theta = \sqrt{p_\theta}$ and $\dot r_\theta = \frac12 s_\theta \sqrt{p_\theta}$. This is the square root of @eq:cgla-dqm.
 :::
-
-The definition covers more models than the information conditions.
 
 ::: example ex:cgla-laplace (A corner does no harm)
 Let $p_\theta(x) = \frac12 e^{-\lvert x - \theta \rvert}$ and $\theta_0 = 0$. For each $x$ the function $\theta \mapsto p_\theta(x)$ has a corner at $\theta = x$. So the information conditions fail. Let $s(x) = \operatorname{sgn} x$. For $t > 0$ the integral over $x < 0$, $0 < x < t$ and $x > t$ gives the affinity

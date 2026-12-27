@@ -75,8 +75,6 @@ Let $\ln \frac{dQ_n}{dP_n} \Rightarrow N(\mu, \sigma^2)$ under $P_n$, with $\sig
 The exponential function is continuous, so $dQ_n/dP_n \Rightarrow V = e^W$ with $W \sim N(\mu, \sigma^2)$. Since $V > 0$, $P_n$ is contiguous to $Q_n$. The mean is $E V = e^{\mu + \sigma^2/2}$, also for $\sigma = 0$. We have $E \min(V, K) = \lim_n E_{P_n} \min(L_n, K) \le 1$ for every $K$, so $E V \le 1$. This is the inequality in part 1. And $E V = 1$ holds if and only if $\mu = - \frac12 \sigma^2$.
 :::
 
-In @eq:cgla-normal-ratio the logarithm $h Z_n - \frac12 h^2$ has the law $N(-\frac12 h^2, h^2)$ for every $n$. The coin has such a law in the limit.
-
 ::: example ex:cgla-coin (The logarithm for the coin)
 Let $P_n$ be the law of $n$ tosses of a fair coin, and $Q_n$ that of $n$ tosses with the chance $\frac12 + \frac{h}{\sqrt n}$. With the number $S$ of heads and $\delta = 2h/\sqrt n$ the logarithm of the ratio is $S \ln (1 + \delta) + (n - S) \ln (1 - \delta)$. With $Z_n = (S - \frac n2)/(\frac12 \sqrt n)$ this is
 $$ \ln \frac{dQ_n}{dP_n} = \frac n2 \ln \big( 1 - \delta^2 \big) + \frac{\sqrt n}{2} Z_n \ln \frac{1 + \delta}{1 - \delta} . $$

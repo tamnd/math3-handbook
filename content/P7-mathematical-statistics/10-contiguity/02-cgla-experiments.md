@@ -10,7 +10,7 @@ When does a small chance under one law stay small under another law, if both law
 A **statistical experiment** is a family $(P_h : h \in H)$ of laws on one measurable space $(\mathcal{X}, \mathcal{A})$. The set $H$ is the parameter set.
 :::
 
-This is a statistical model with a new question: how well can the data tell the parameters apart? For this only the likelihood ratios count. For example, $n$ values from $N(\theta, 1)$ say as much about $\theta$ as one value from $N(\theta, \frac1n)$, their mean.
+This is a statistical model with a new question: how well can the data tell the parameters apart? For example, $n$ values from $N(\theta, 1)$ say as much about $\theta$ as one value from $N(\theta, \frac1n)$, their mean.
 
 Let $P$ and $Q$ be two laws with the densities $p$ and $q$ for a σ-finite measure $\mu$. One can always take $\mu = P + Q$. The *likelihood ratio* is
 $$ \frac{dQ}{dP} = \frac qp \qquad \text{where } p > 0 . $$
@@ -27,7 +27,7 @@ For each $n$ let $P_n$ and $Q_n$ be laws on a measurable space that may change w
 The sequence $Q_n$ is **contiguous** to the sequence $P_n$ if $P_n(A_n) \to 0$ implies $Q_n(A_n) \to 0$, for all measurable sets $A_n$. If also $P_n$ is contiguous to $Q_n$, the sequences are *mutually contiguous*.
 :::
 
-For two fixed laws this says that $P(A) = 0$ implies $Q(A) = 0$. So contiguity is absolute continuity for limits. As there, one can say it with two small numbers.
+For two fixed laws this says that $P(A) = 0$ implies $Q(A) = 0$. So contiguity is absolute continuity for limits.
 
 ::: lemma lem:cgla-epsilon (Small chances) {lean="none: not in Mathlib"}
 $Q_n$ is contiguous to $P_n$ if and only if for every $\varepsilon > 0$ there are $\delta > 0$ and $n_0$ such that $P_n(A) < \delta$ implies $Q_n(A) < \varepsilon$, for all $n \ge n_0$ and all measurable $A$.
@@ -77,7 +77,7 @@ So $d_n \to 0$ if and only if $\rho_n^n \to 1$, and $d_n \to 1$ if and only if $
 
 If $H(P_\theta, P_{\theta_0})$ lies between two positive multiples of $\lvert \theta - \theta_0 \rvert$ near $\theta_0$, then $d_n$ stays away from $0$ and $1$ for parameters whose distance has the order $1/\sqrt n$. This is so in smooth models (@sec:cgla-dqm). For $N(0, 1)$ and $N(h/\sqrt n, 1)$ the affinity is $e^{-h^2/(8n)}$, so $n H_n^2 \to \frac{h^2}{4}$. For the uniform laws on $(0, 1)$ and $(0, 1 + t)$, $t > 0$, the affinity is $(1 + t)^{-1/2}$. So $H^2 \approx t$, and the order is $\frac1n$.
 
-The distance does not decide about contiguity. In the second pair of @ex:cgla-not-contiguous $n H_n^2 \to h$ is bounded, but $Q_n^n$ is not contiguous to $P_n^n$. We need a finer tool, the limit law of the likelihood ratio.
+The distance does not decide about contiguity. In the second pair of @ex:cgla-not-contiguous $n H_n^2 \to h$ is bounded, but $Q_n^n$ is not contiguous to $P_n^n$.
 
 ::: check chk:cgla-experiments
 1. Let $P_n = N(0, 1)$ and $Q_n = N(0, 2)$ for all $n$. Are the sequences mutually contiguous? Are the sequences of the samples $P_n^n$ and $Q_n^n$?

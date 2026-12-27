@@ -62,7 +62,7 @@ Of $N$ data, $m$ have the density $f(x)$ and $n$ have the density $f(x - h/\sqrt
 In @prop:cgla-uniform let $T_n$ be real statistics with $T_n \Rightarrow L_h$ under $\theta_0 - \frac hn$.
 
 1. Let this hold for every $h \ge 0$. Show that there is one kernel $\kappa$ with $L_h(B) = E \kappa(h + Z, B)$ for all $h \ge 0$.
-2. Let it hold for every $h \in \mathbb{R}$. Show that there is one kernel for all $h \in \mathbb{R}$. Note that for $h < 0$ the laws are not contiguous to those for $h = 0$.
+2. Let it hold for every $h \in \mathbb{R}$. Show that there is one kernel for all $h \in \mathbb{R}$. For $h < 0$ the laws are not contiguous to those for $h = 0$.
 :::
 
 ::: exercise exr:cgla-weights {level=2 compute=true}
@@ -88,6 +88,6 @@ example {Ω : ℕ → Type*} [∀ n, MeasurableSpace (Ω n)] (P Q : ∀ n, Measu
 
 ## Talk about it
 
-- **Teach a classmate.** Explain with @fig:cgla-coin why the power at a fixed $p$ does not compare two tests, and the power at $\frac12 + h/\sqrt n$ does.
-- **Discuss.** A report says that a test has the asymptotic power $1$. What would you ask?
-- **Project.** Take a density that you like and compute the slopes of the three tests in @thm:cgla-wilcoxon. Which test comes closest to $\sqrt I$?
+- **Teach a classmate.** Explain with @fig:cgla-coin why we compare tests at $\frac12 + h/\sqrt n$.
+- **Discuss.** A test has the asymptotic power $1$. What would you ask?
+- **Project.** Choose a density and compute the slopes of the tests in @thm:cgla-wilcoxon. Which one comes closest to $\sqrt I$?

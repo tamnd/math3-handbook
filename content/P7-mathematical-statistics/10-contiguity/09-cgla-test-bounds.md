@@ -2,7 +2,7 @@
 title: Bounds for tests
 ---
 
-In the limit a test of a large sample is a test for one normal observation. There the Neyman-Pearson lemma gives the best power.
+For one normal observation the Neyman-Pearson lemma gives the best power. What does this say for large samples?
 
 Let $\psi$ be a real function on $\Theta$ with a derivative at $\theta_0$, the row vector $\dot\psi \ne 0$, and let $\psi(\theta_0) = 0$. We test $\psi(\theta) \le 0$ against $\psi(\theta) > 0$. For example $\psi(\theta) = \theta_1$, and the other parameters are unknown.
 
@@ -31,7 +31,7 @@ For one real parameter and $\psi(\theta) = \theta - \theta_0$ the bound is $\Phi
 Let $F(x) = 1/(1 + e^{-x})$ with $f = F (1 - F)$, and shift it by $\theta$. The score at $0$ is $-f'/f = 2F - 1$. Under $f$ the variable $F(X_1)$ is uniform on $(0, 1)$, so $I = E(2 F(X_1) - 1)^2 = \frac13$. Also $\int f^2 = \int_0^1 u (1 - u) \, du = \frac16$. The slope of Wilcoxon's signed-rank test is $\sqrt{12} \int f^2 = 1/\sqrt3 = \sqrt I$. So for logistic data Wilcoxon's test reaches the bound.
 :::
 
-For data from the $t$ law with $3$ degrees of freedom none of the three tests reaches the bound (@fig:cgla-envelope).
+In @fig:cgla-envelope none of the three tests reaches it.
 
 ::: figure fig:cgla-envelope {fig=p7-cgla-envelope width=0.85}
 Shifts $h/\sqrt n$ of data from the $t$ law with $3$ degrees of freedom, at the level $5$ percent. The thick curve is the bound @eq:cgla-bound with $\sqrt I = 0.816$. Below it are the asymptotic power functions of Wilcoxon's signed-rank test (dashed, slope $0.796$), of the sign test (dotted, slope $0.735$) and of the t test (thin, slope $0.577$).
@@ -62,7 +62,7 @@ jointly for finitely many $h$. The limit is the likelihood ratio of the laws of 
 
 So for $h \ge 0$ the ratios have the limits of one observation from an exponential law with an unknown starting point $h$. The rate is $n$ and not $\sqrt n$, and there is no local asymptotic normality.
 
-For $\theta_0 = 1$, $h = 1$ and $n = 100$ the distance is $1 - 0.99^{100} = 0.6340$, and the limit is $1 - e^{-1} = 0.6321$. The first number is also the power of a test of the size $0$. It rejects $\theta = 0.99$ if some value is larger than $0.99$, and the truth is $\theta = 1$.
+For $\theta_0 = 1$, $h = 1$ and $n = 100$ the distance is $1 - 0.99^{100} = 0.6340$, and the limit is $1 - e^{-1} = 0.6321$.
 
 ::: check chk:cgla-test-bounds
 1. Let $k = 2$, let $I$ have the diagonal $1, 1$ and the other entries $\rho$, and let $\psi(\theta) = \theta_1$. Find the bound. What does the unknown $\theta_2$ cost?
