@@ -7,7 +7,7 @@ title: Summary
 - The Lovász extension is convex exactly if $f$ is submodular, and it has the same smallest value on the cube as $f$ on the sets (@thm:subm-convex).
 - The smallest $f(S)$ is the largest $x^-(E)$ over the base polytope. So a point $x$ proves that a set is a smallest one (@thm:subm-min-max). A smallest set can be found in polynomial time, by a theorem that is stated with its source (@prop:subm-polynomial).
 - The signs of the entries of the minimum norm point give the smallest and the largest one of the smallest sets (@thm:subm-minimum-norm).
-- From a point near it, the sorted entries give a set whose value is at most $\sqrt{2 n \varepsilon}$ above the minimum (@prop:subm-rounding). With integers this gives an exact method (@alg:subm-minimum-norm).
+- From a point near it, the sorted entries give a set whose value is at most $\sqrt{n \varepsilon / 2}$ above the minimum (@prop:subm-rounding). With integers this gives an exact method (@alg:subm-minimum-norm).
 - For two submodular functions the largest common sum is the smallest $f_1(S) + f_2(E \setminus S)$ (@thm:subm-polymatroid-intersection).
 - Between a submodular function and a smaller supermodular one lies a modular function, and it is integer if both are (@thm:subm-discrete-separation).
 - The largest value with at most $k$ elements is hard to find (@prop:subm-coverage-hard). For a monotone $f$ the greedy choice reaches $1 - 1/e$ of it (@thm:subm-greedy-max).

@@ -48,7 +48,7 @@ A point near $x^*$ is not $x^*$. Its small entries can have the wrong sign, so w
 Let $f$ be submodular with $f(\emptyset) = 0$ and $\lvert E \rvert = n \ge 1$. For $x \in B(f)$ let
 $$ \varepsilon = \max \{x (x - s) : s \in B(f)\} $$ {#eq:subm-gap}
 be the duality gap of $\tfrac12 \lVert x \rVert^2$ at $x$. Order the elements such that $x_{e_1} \le \dots \le x_{e_n}$. Then one of the sets $E_0 = \emptyset, E_1, \dots, E_n$ satisfies
-$$ f(E_i) \le x^-(E) + \sqrt{n \varepsilon / 2} \le \min f + \sqrt{2 n \varepsilon} . $$ {#eq:subm-rounding}
+$$ f(E_i) \le x^-(E) + \sqrt{n \varepsilon / 2} \le \min f + \sqrt{n \varepsilon / 2} . $$ {#eq:subm-rounding}
 If $f$ has integer values and $\varepsilon < 2/n$, then this set has the smallest value of $f$.
 :::
 
