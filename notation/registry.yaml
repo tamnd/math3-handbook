@@ -3430,6 +3430,8 @@ symbols:
         meaning: 'the field K as a graded vector space in the degree a, for an element a of a group, as K_a'
       - scope: N15/01-holomorphic-functions
         meaning: 'the set of all points at most \delta from K in the maximum norm, as K_\delta'
+      - scope: P7/11-bernstein-von-mises
+        meaning: 'the Kullback-Leibler neighbourhood of the true parameter with the radius \varepsilon, as K_\varepsilon'
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -6189,6 +6191,8 @@ symbols:
         meaning: 'the parametric convex body of the x with |L_i(x)| \leq Q^{c_i} for all i, as \Pi_c(Q)'
       - scope: N24/10-toeplitz-szego
         meaning: 'the orthogonal projection of H^2 onto the polynomials of degree less than n, as \Pi_n'
+      - scope: P7/11-bernstein-von-mises
+        meaning: 'the posterior law after n observations, as \Pi_n'
   - latex: '\hat{0}'
     meaning: the least element of a poset; \hat{1} is the greatest element
     concept: graded-poset
@@ -19897,6 +19901,16 @@ symbols:
   - latex: 'T^*'
     meaning: 'the smallest integer for which the program for jobs on machines has a solution'
     volume: C7
+  # P7 Mathematical Statistics, Chapter 11
+  - latex: '\tilde\Pi_n'
+    meaning: 'the posterior law of \sqrt n (\theta - \theta_0)'
+    volume: P7
+  - latex: '\hat\ell_j'
+    meaning: 'the largest log likelihood of the model M_j'
+    volume: P7
+  - latex: 'B_{10}'
+    meaning: 'the Bayes factor of the model M_1 against the model M_0'
+    volume: P7
   # N15 Several Complex Variables, Chapter 8
   - latex: '\mathcal{V}(.)'
     meaning: 'the germ of the common zeros of an ideal of germs of holomorphic functions, as \mathcal{V}(I)'
