@@ -24,7 +24,7 @@ How many corners has the spanning tree polytope of the complete graph on four ve
 :::
 
 ::: exercise exr:spst-ratio {level=2}
-Each arc $a$ of a digraph with $n$ vertices has an integer cost with $\lvert c(a) \rvert \le C$ and an integer time $\tau(a)$ with $1 \le \tau(a) \le T$. Find a cycle with the smallest quotient $c(C)/\tau(C)$ by $O(\log(nCT))$ tests for a negative cycle, where $C \ge 1$ in the logarithm is the bound.
+Let $C$ and $T$ be positive integers. Each arc $a$ of a digraph with $n$ vertices has an integer cost with $\lvert c(a) \rvert \le C$ and an integer time $\tau(a)$ with $1 \le \tau(a) \le T$. The quotient of a cycle is its cost divided by its time. Find a cycle with the smallest quotient by $O(1 + \log(nCT))$ tests for a negative cycle.
 :::
 
 ::: exercise exr:spst-ring-corners {level=2}

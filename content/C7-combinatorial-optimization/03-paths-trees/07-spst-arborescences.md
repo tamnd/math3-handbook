@@ -75,14 +75,14 @@ Only numbers of single vertices can become negative, and only if some $m(v) < 0$
 
 *The time.* Each round without the recursive call takes $O(m)$ steps, since $n - 1 \le m$. Each contraction removes at least one vertex, so there are at most $n$ rounds.
 
-*Part 2.* If $k$ sets are given and each arc enters at most $c(a)$ of them, then each arborescence has an arc into each set, and counting gives a cost of at least $k$. Conversely, take $y_U$ copies of each set $U$. By (b) each arc enters at most $c(a)$ of them. A loop and an arc into $r$ enter none. Their number is $\sum_U y_U = c(F)$.
+*Part 2.* We count as in the proof of @thm:spst-cut-packing. If $k$ sets are given and each arc enters at most $c(a)$ of them, then each arborescence has an arc into each set, and counting gives a cost of at least $k$. Conversely, take $y_U$ copies of each set $U$. By (b) each arc enters at most $c(a)$ of them. A loop and an arc into $r$ enter none. Their number is $\sum_U y_U = c(F)$.
 :::
 
 In the example the numbers are $y_{\{1\}} = 3$, $y_{\{2\}} = 2$, $y_{\{3\}} = 1$, $y_{\{4\}} = 4$ and $y_{\{1, 2, 3\}} = 4$. The arc $r \to 2$ enters $\{2\}$ and $\{1, 2, 3\}$, and $2 + 4 = 6$ is its cost. The arc $r \to 1$ has the sum $3 + 4 = 7 < 8$. The arc $4 \to 2$ has the sum $2 + 4 = 6 < 8$, and $r \to 4$ has the sum $4 < 6$. The total is 14.
 
 Part 2 is a theorem of Fulkerson [@fulkerson1974]. It says that for $c \ge 0$ the program
 $$ \min cx \quad \text{subject to} \quad x \ge 0, \quad x(\delta^-(U)) \ge 1 \ \ (\emptyset \ne U \subseteq V \setminus \{r\}) $$ {#eq:spst-directed-cuts}
-has an arborescence as an optimal solution. Compare it with @sec:spst-cut-relaxation, where a cut needs one unit from an edge and the value can be almost half of the truth. Replace each edge of a graph by two arcs with its cost, and choose any root $r$. Then the cheapest arborescence costs as much as the cheapest spanning tree, and the relaxation @eq:spst-directed-cuts is exact. *The direction of the arcs closes the gap.*
+has an arborescence as an optimal solution, and that the numbers $y_U$ are a dual solution (@prop:pldy-duality). Compare it with @sec:spst-cut-relaxation, where a cut needs one unit from an edge and the value can be almost half of the truth. Replace each edge of a graph by two arcs with its cost, and choose any root $r$. Then the cheapest arborescence costs as much as the cheapest spanning tree, and the relaxation @eq:spst-directed-cuts is exact. *The direction of the arcs closes the gap.*
 
 ::: pitfall pit:spst-prim (The cheapest next arc is wrong)
 For graphs one can start at $r$ and always add the cheapest edge that leaves the present tree. For digraphs this fails. Take the arcs $r \to a$ of cost 2, $r \to b$ of cost 3 and $b \to a$ of cost 0. The rule takes $r \to a$ first and pays 5. The arcs $r \to b$ and $b \to a$ cost 3.

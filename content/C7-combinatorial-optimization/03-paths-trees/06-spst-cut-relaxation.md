@@ -27,7 +27,7 @@ For the cycle with $n$ edges and unit costs the second inequality is an equality
 ::: proof
 The first inequality is clear from the relaxation. The dual program has a number $y_U \ge 0$ for each $U$ with $\emptyset \ne U \subsetneq V$. The numbers of the cuts through an edge $e$ have a sum of at most $c_e$, and $\sum_U y_U$ is maximal. Let $y_U$ be *half of the time* during which $U$ is a component. At a time $\tau \ge c_e$ the ends of $e$ are in the same component, and $e$ is in no cut. At a time $\tau < c_e$ the edge $e$ is in the cuts $\delta(U)$ of at most two components $U$. So the sum for $e$ is at most $2 \cdot \tfrac12 c_e = c_e$, and $y$ is feasible. While $\kappa(\tau) \ge 2$, we have $\kappa(\tau) \le n$ and thus $\kappa(\tau) - 1 \le (1 - \tfrac1n) \kappa(\tau)$. Hence
 $$ c(T) = \int_0^\infty (\kappa(\tau) - 1) \, d\tau \le \Bigl( 1 - \frac1n \Bigr) \int_{\kappa(\tau) \ge 2} \kappa(\tau) \, d\tau = 2 \Bigl( 1 - \frac1n \Bigr) \sum_U y_U \le 2 \Bigl( 1 - \frac1n \Bigr) r . $$
-The last step is weak duality. For the cycle, $x = \tfrac12$ on each edge is feasible, and $y_{\{v\}} = \tfrac12$ for each vertex is feasible in the dual program. Both have the value $\tfrac n2$, so $r = \tfrac n2$. And $2 (1 - \tfrac1n) \tfrac n2 = n - 1 = c(T)$.
+The last step is weak duality (@prop:pldy-duality). For the cycle, $x = \tfrac12$ on each edge is feasible, and $y_{\{v\}} = \tfrac12$ for each vertex is feasible in the dual program. Both have the value $\tfrac n2$, so $r = \tfrac n2$. And $2 (1 - \tfrac1n) \tfrac n2 = n - 1 = c(T)$.
 :::
 
 Components that grow while a clock runs, and pay for the edges: this is a method that works for other problems too. Chapter 10 uses it for networks that connect only some pairs of vertices.

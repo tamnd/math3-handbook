@@ -41,7 +41,7 @@ All programs use integers. In the formula of Karp two quotients $p/q$ and $p'/q'
 
 ## Tests against complete search
 
-The tests of the package compare each algorithm with a complete search on small random inputs. Many of the costs are negative where the theorem allows it.
+The tests of the package compare each algorithm with a complete search on small random inputs. Many of the costs are negative where the theorem allows it, as in @thm:spst-karp and @thm:spst-arborescence.
 
 | algorithm | random inputs | vertices | compared with |
 | --- | --- | --- | --- |

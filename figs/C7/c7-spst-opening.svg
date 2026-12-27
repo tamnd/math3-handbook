@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.81pt" height="231.17pt" viewBox="0 0 332.81 231.17">
-<!-- figure c7-spst-opening from figs/C7/c7-spst-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "c7-spst-opening", "source": "figs/C7/c7-spst-opening.py", "function": "opening", "labels": [], "sha256": "ded7f497dab500ed05900e419699f28368dbfc694bee785fd4d21ba9cd04d5fa", "alt": "Two drawings of the net of eight knots with a scale of depth from 0 to 15. (a) A is at 0, B and H at 5, C at 6, E at 9, D and F at 11, G at 15. The strings AB, AC, AH, BE, CD, CF, DG and EH are thick, and BC, BH, DE and FG are thin and dashed. (b) A is at 0, B and H at 3, C at 6, E at 7, F at 9, D at 11, G at 15. The strings AC, BE, CD, DE, DG, EH and FG are thick, and AB, AH, BC, BH and CF are thin and dashed."}</metadata>
+<!-- figure c7-spst-opening from figs/C7/c7-spst-opening.py, function opening; fig:spst-opening -->
+<metadata id="m3-figure">{"name": "c7-spst-opening", "source": "figs/C7/c7-spst-opening.py", "function": "opening", "labels": ["fig:spst-opening"], "sha256": "ded7f497dab500ed05900e419699f28368dbfc694bee785fd4d21ba9cd04d5fa", "alt": "Two drawings of the net of eight knots with a scale of depth from 0 to 15. (a) A is at 0, B and H at 5, C at 6, E at 9, D and F at 11, G at 15. The strings AB, AC, AH, BE, CD, CF, DG and EH are thick, and BC, BH, DE and FG are thin and dashed. (b) A is at 0, B and H at 3, C at 6, E at 7, F at 9, D at 11, G at 15. The strings AC, BE, CD, DE, DG, EH and FG are thick, and AB, AH, BC, BH and CF are thin and dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
