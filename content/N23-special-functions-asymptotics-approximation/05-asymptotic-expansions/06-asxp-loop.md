@@ -20,7 +20,7 @@ Let $0 < \delta < \beta$. Then there are an $R > 0$ and a holomorphic function $
 $$ F(z) \sim \sum_{n=0}^{\infty} a_n \Gamma(\lambda_n) \, z^{-\lambda_n} \qquad (z \to \infty) , \ \text{uniformly in } W . $$ {#eq:asxp-watson-sector}
 :::
 
-By the identity theorem, $F$ is the only continuation of the integral to $W$. The proof has four steps. We define an integral for each ray. We show that two rays give the same function where both integrals converge. We choose a good ray for each $z$. At last we apply Watson's lemma on this ray.
+By the identity theorem, $F$ is the only continuation of the integral to $W$. The proof has four steps. We define an integral for each ray. We show that two rays give the same function where both integrals converge. We choose a good ray for each $z$. Finally we apply Watson's lemma on this ray.
 
 ::: proof
 Let $\beta' = \beta - \frac\delta2$, and take $C$ and $c$ for this $\beta'$. By the first condition with $N = 0$, and because $f$ is continuous, there is a $K$ with $|f(t)| \le K |t|^{\lambda_0 - 1}$ for $|\operatorname{Arg} t| \le \beta'$ and $|t| \le 1$.
