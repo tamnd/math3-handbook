@@ -113,7 +113,7 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Các phát biểu đúng mà số học Peano không chứng minh được: Mục 1.1 đến 1.5, 2.1 đến 2.3, 3.1 đến 3.6, 4.1 đến 4.5, 4.7 và 4.8. Tiếp theo là Mục 5.1 đến 5.7 và 6.1 đến 6.7.
 - Chương trình từ chứng minh: Mục 1.1 đến 1.6, 2.1 đến 2.5, 3.1 đến 3.6, 4.1 đến 4.5, 4.7, 4.8 và 5.1 đến 5.7. Tiếp theo là Chương 7 và Mục 8.1 đến 8.5 và 9.1 đến 9.7.
 - Các số thứ tự lớn hơn: Mục 1.1 đến 1.5 và 2.1 đến 2.3, Chương 3, và Mục 4.1 đến 4.7, 5.1, 5.2 và 8.1 đến 8.5. Tiếp theo là Mục 10.1 đến 10.8, 11.1 đến 11.8 và 12.1 đến 12.8.
-- Lộ trình tới cuốn sách dự kiến F20 Toán học đảo ngược: Mục 1.1 đến 1.5, 2.1 đến 2.3, 3.1 đến 3.4, 3.6, 3.8, 4.1 đến 4.7, 5.1, 5.2 và 8.1 đến 8.5. Tiếp theo là Chương 10 và Mục 11.1 đến 11.8.
-- Lộ trình tới cuốn sách dự kiến F22 Khai thác chứng minh: Mục 1.1 đến 1.6, 2.1 đến 2.5, 3.1 đến 3.6, 4.1 đến 4.5, 4.7, 4.8 và 5.1 đến 5.7. Tiếp theo là Chương 7 và Mục 8.1 đến 8.5.
+- Lộ trình tới cuốn sách dự kiến F20 Toán học đảo ngược: Mục 1.1 đến 1.5, 2.1 đến 2.3, 3.1 đến 3.4, 3.6 và 3.8. Sau đó đọc Mục 4.1 đến 4.7, 5.1, 5.2 và 8.1 đến 8.5. Tiếp theo là Chương 10 và Mục 11.1 đến 11.8.
+- Lộ trình tới cuốn sách dự kiến F22 Khai thác chứng minh: Mục 1.1 đến 1.6, 2.1 đến 2.5 và 3.1 đến 3.6. Sau đó đọc Mục 4.1 đến 4.5, 4.7, 4.8 và 5.1 đến 5.7. Tiếp theo là Chương 7 và Mục 8.1 đến 8.5.
 - Lộ trình tới cuốn sách dự kiến D24 Độ phức tạp mạch và chứng minh: Mục 1.1, 1.3, 1.4, 2.1 đến 2.4, 2.8, 5.1, 5.2 và 8.1 đến 8.5. Tiếp theo là Chương 9.
 - Một khóa học một học kỳ: lộ trình ngắn nhất tới cột mốc. Hãy thêm Mục 2.4 và 6.1 đến 6.3.

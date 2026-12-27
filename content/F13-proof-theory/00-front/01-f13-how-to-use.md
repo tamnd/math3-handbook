@@ -109,7 +109,7 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - True statements that Peano arithmetic cannot prove: Sections 1.1 to 1.5, 2.1 to 2.3, 3.1 to 3.6, 4.1 to 4.5, 4.7 and 4.8. Then come Sections 5.1 to 5.7 and 6.1 to 6.7.
 - Programs from proofs: Sections 1.1 to 1.6, 2.1 to 2.5, 3.1 to 3.6, 4.1 to 4.5, 4.7, 4.8 and 5.1 to 5.7. Then come Chapter 7 and Sections 8.1 to 8.5 and 9.1 to 9.7.
 - Larger ordinals: Sections 1.1 to 1.5 and 2.1 to 2.3, Chapter 3, and Sections 4.1 to 4.7, 5.1, 5.2 and 8.1 to 8.5. Then come Sections 10.1 to 10.8, 11.1 to 11.8 and 12.1 to 12.8.
-- The path to the planned volume F20 Reverse Mathematics: Sections 1.1 to 1.5, 2.1 to 2.3, 3.1 to 3.4, 3.6, 3.8, 4.1 to 4.7, 5.1, 5.2 and 8.1 to 8.5. Then come Chapter 10 and Sections 11.1 to 11.8.
-- The path to the planned volume F22 Proof Mining: Sections 1.1 to 1.6, 2.1 to 2.5, 3.1 to 3.6, 4.1 to 4.5, 4.7, 4.8 and 5.1 to 5.7. Then come Chapter 7 and Sections 8.1 to 8.5.
+- The path to the planned volume F20 Reverse Mathematics: Sections 1.1 to 1.5, 2.1 to 2.3, 3.1 to 3.4, 3.6 and 3.8. After them read Sections 4.1 to 4.7, 5.1, 5.2 and 8.1 to 8.5. Then come Chapter 10 and Sections 11.1 to 11.8.
+- The path to the planned volume F22 Proof Mining: Sections 1.1 to 1.6, 2.1 to 2.5 and 3.1 to 3.6. After them read Sections 4.1 to 4.5, 4.7, 4.8 and 5.1 to 5.7. Then come Chapter 7 and Sections 8.1 to 8.5.
 - The path to the planned volume D24 Circuit and Proof Complexity: Sections 1.1, 1.3, 1.4, 2.1 to 2.4, 2.8, 5.1, 5.2 and 8.1 to 8.5. Then comes Chapter 9.
 - A course of one semester: the shortest path to the milestone. Add Sections 2.4 and 6.1 to 6.3.
