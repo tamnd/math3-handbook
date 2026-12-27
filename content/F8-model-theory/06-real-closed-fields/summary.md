@@ -22,5 +22,5 @@ title: Summary
 | $K^{\mathrm{a}}$ | the elements of a real closed field that are algebraic over the subfield $K$ | 6.5 |
 | $\mathcal{L}_{\mathrm{or}}$ | the language $\{0, 1, +, -, \cdot, <\}$ of ordered rings | 6.6 |
 | $\operatorname{RCF}$ | the theory of the real closed ordered fields | 6.6 |
-| $\operatorname{int} S$ | the interior of the set $S$ | 6.7 |
+| $\operatorname{int} A$ | the interior of the set $A$ | 6.7 |
 | $\operatorname{sgn} a$ | the sign $-1$, $0$ or $1$ of $a$ | 6.9 |

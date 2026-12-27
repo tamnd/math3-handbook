@@ -41,6 +41,8 @@ Let $\theta : R \to R'$ be any isomorphism over $K$. It preserves the order by @
 
 In particular a real closure of $(K, <)$ has no automorphism over $K$ except the identity. For the algebraic closure this is false: complex conjugation is an automorphism of the algebraic closure of $\mathbb{Q}$ in $\mathbb{C}$.
 
+@fig:rcfm-closure shows the two real closures and the isomorphism between them.
+
 ::: figure fig:rcfm-closure {fig=f8-rcfm-closure width=0.72}
 An ordered field $K$ and two real closures $R$ and $R'$. Both are algebraic over $K$, and exactly one isomorphism $\varphi$ over $K$ connects them. It maps the $j$-th root of each polynomial over $K$ to the $j$-th root. The algebraic closure of $K$ contains both and is left out.
 :::

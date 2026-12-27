@@ -22,6 +22,8 @@ For $x$, $x - 1$ and $x^2 - x$ the roots are $0$ and $1$. The table is the follo
 | $x^2 - x$ | $+$ | $0$ | $-$ | $0$ | $+$ |
 :::
 
+@fig:rcfm-table shows the three graphs and the five cells.
+
 ::: figure fig:rcfm-table {fig=f8-rcfm-table width=0.85}
 The three graphs of @ex:rcfm-table over $[-0.6, 1.6]$, with the five cells marked below the axis and the signs of $x^2 - x$ in each cell.
 :::

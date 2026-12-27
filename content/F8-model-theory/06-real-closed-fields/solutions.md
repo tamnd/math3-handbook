@@ -148,7 +148,7 @@ Now each factor is a sum of two squares: $\kappa = (\sqrt{\kappa})^2 + 0^2$, $(x
 2. The family contains $T$, and the union of a chain in it is in it, so Zorn's lemma gives $P$. Each such set contains the squares, since $T$ does. Suppose that $a \notin P$ and $-a \notin P$. The sets $P + aP$ and $P - aP$ are closed under sums and products, as in @lem:rcfm-cone-step, and they are larger than $P$. By maximality they contain elements $-g^{2k} = p_1 + a q_1$ and $-g^{2l} = p_2 - a q_2$ with $p_i, q_i \in P$. Then $a q_1 = -(g^{2k} + p_1)$ and $a q_2 = g^{2l} + p_2$, and so
 $$ -g^{2(k+l)} = g^{2k} p_2 + g^{2l} p_1 + p_1 p_2 + a^2 q_1 q_2 \in P , $$
 which is false.
-3. Clearly $\mathfrak{p} + \mathfrak{p} \subseteq \mathfrak{p}$. Let $a \in \mathfrak{p}$ and $b \in R[x]$. By step 2, $b \in P$ or $-b \in P$, and in both cases $ab$ and $-ab$ are products of two elements of $P$. So $\mathfrak{p}$ is an ideal. It does not contain $1$, since $-1 = -g^0 \notin P$. Let $ab \in \mathfrak{p}$ with $a, b \notin \mathfrak{p}$. After a change of sign of $a$ and of $b$ we may assume $-a \notin P$ and $-b \notin P$, by step 2. By maximality $P - aP$ contains some $-g^{2k} = p_1 - a q_1$. Then $-g^{2k} b = p_1 b + (-ab) q_1 \in P$. In the same way $-g^{2l} = p_2 - b q_2$, and
+3. Since $P + P \subseteq P$, also $\mathfrak{p} + \mathfrak{p} \subseteq \mathfrak{p}$. Let $a \in \mathfrak{p}$ and $b \in R[x]$. By step 2, $b \in P$ or $-b \in P$, and in both cases $ab$ and $-ab$ are products of two elements of $P$. So $\mathfrak{p}$ is an ideal. It does not contain $1$, since $-1 = -g^0 \notin P$. Let $ab \in \mathfrak{p}$ with $a, b \notin \mathfrak{p}$. After a change of sign of $a$ and of $b$ we may assume $-a \notin P$ and $-b \notin P$, by step 2. By maximality $P - aP$ contains some $-g^{2k} = p_1 - a q_1$. Then $-g^{2k} b = p_1 b + (-ab) q_1 \in P$. In the same way $-g^{2l} = p_2 - b q_2$, and
 $$ -g^{2(k+l)} = g^{2k} p_2 + (-g^{2k} b) \, q_2 \in P , $$
 which is false. So $\mathfrak{p}$ is prime. Since $f$ and $-f$ lie in $T$, $f \in \mathfrak{p}$. If $g \in \mathfrak{p}$, then $-g^2 = (-g) g \in P$, which is false.
 4. Let $B = R[x] / \mathfrak{p}$, and call $\bar{a} \neq 0$ positive if $a \in P$. This does not depend on $a$, since $P + \mathfrak{p} \subseteq P$. By steps 2 and 3 exactly one of $\bar{a}$ and $-\bar{a}$ is positive. Sums of positive elements are positive: if $a, b \in P$ and $a + b \in \mathfrak{p}$, then $-a = -(a + b) + b \in P$ and $a \in \mathfrak{p}$. Products are positive, and not $0$ since $\mathfrak{p}$ is prime. So $B$ is an ordered domain. The constants in $R$ map injectively into $B$, because an ideal that contains a constant $c \neq 0$ contains $1$. The squares are positive, so the order on $R$ is the order of $R$. As in Step 1 of the proof of @thm:rcfm-tarski the order extends to the fraction field $k$ of $B$. Let $S$ be a real closure of $k$. The point $\xi = (\bar{x}_1, \dots, \bar{x}_n) \in S^n$ has $f(\xi) = \bar{f} = 0$ and $g(\xi) = \bar{g} \neq 0$. So $\exists y \, (f(y) = 0 \wedge g(y) \neq 0)$ holds in $S$. By part 2 of @cor:rcfm-decidable it holds in $R$, against the hypothesis.
@@ -158,7 +158,7 @@ A checker looks at step 3: the set $P - aP$ is larger than $P$ only if $-a \noti
 
 ::: solution exr:rcfm-field-language
 1. By @thm:rcfm-tarski a formula of $\mathcal{L}_{\mathrm{or}}$ is equivalent in $\mathbb{R}$ to a quantifier-free one. Push the negations to the atomic formulas. In $\mathbb{R}$ we have $f > 0$ if and only if $\exists z \, (f z^2 = 1)$, and $f \neq 0$ if and only if $\exists z \, (fz = 1)$. The negation of $f > 0$ is $f = 0 \vee \exists z \, (-f z^2 = 1)$. Conjunctions and disjunctions of existential formulas are existential, after a change of the names of the variables. So each formula of the language of fields is equivalent in $\mathbb{R}$ to an existential one. The equivalence is a sentence that is true in $\mathbb{R}$, so it belongs to $T$. By @thm:qelm-robinson-test, $T$ is model complete.
-2. The models of $T$ are the real closed fields. A model of $T$ satisfies the sentences "$-1$ is not a sum of $n$ squares", "$x$ or $-x$ is a square" and "each monic polynomial of degree $n$ has a root" for odd $n$, since they are true in $\mathbb{R}$. So it is real closed by condition 2 of @thm:rcfm-equivalents. Conversely a real closed field with its order is a model of $\operatorname{RCF}$, which is complete (@cor:rcfm-decidable), so it satisfies all sentences that are true in $\mathbb{R}$. Now each formally real field has an order (@thm:rcfm-orderable) and a real closure (@thm:rcfm-real-closure), and each real closed field is formally real. With part 1, $T$ is a model companion (@def:qelm-model-companion).
+2. The models of $T$ are the real closed fields. These sentences are true in $\mathbb{R}$: "$-1$ is not a sum of $n$ squares", "$x$ or $-x$ is a square", and "each monic polynomial of degree $n$ has a root" for odd $n$. So a model of $T$ satisfies them. So it is real closed by condition 2 of @thm:rcfm-equivalents. Conversely a real closed field with its order is a model of $\operatorname{RCF}$, which is complete (@cor:rcfm-decidable), so it satisfies all sentences that are true in $\mathbb{R}$. Now each formally real field has an order (@thm:rcfm-orderable) and a real closure (@thm:rcfm-real-closure), and each real closed field is formally real. With part 1, $T$ is a model companion (@def:qelm-model-companion).
 3. The formula $\forall z \, (x + z^2 = 0 \rightarrow z = 0)$. If $x \geq 0$ and $x + z^2 = 0$, then $z^2 = -x \leq 0$, so $z = 0$. If $x < 0$, then $z = \sqrt{-x} \neq 0$ has $x + z^2 = 0$.
 4. A quantifier-free formula in $x$ with parameters is a Boolean combination of equations $f(x) = 0$ with $f \in \mathbb{R}[x]$. Each of them defines a finite set or all of $\mathbb{R}$. Boolean combinations of finite and cofinite sets are finite or cofinite, and $[0, \infty)$ is neither.
 :::
@@ -183,13 +183,19 @@ It speaks about each upper bound $a$ of the $\lvert c_j \rvert$, which gives par
 :::
 
 ::: solution exr:rcfm-quintic
-The program
-```go
+The function `CountAllRoots` of the package `rcf` counts the real roots by Sturm's theorem, as $V(-\infty) - V(+\infty)$. The test `TestQuintic` runs it for each $a$:
+```go file=examples/F8/rcf/rcfm_test.go region=quintic
 for a := int64(-10); a <= 10; a++ {
-    fmt.Println(a, rcf.CountAllRoots(rcf.P(1, -a, 0, 0, 0, 1)))
+    want := 1
+    if a >= 2 {
+        want = 3
+    }
+    if n := CountAllRoots(P(1, -a, 0, 0, 0, 1)); n != want {
+        t.Errorf("a = %d: %d roots, want %d", a, n, want)
+    }
 }
 ```
-prints $3$ for $a = 2, 3, \dots, 10$ and $1$ for the other values. The test `TestQuintic` checks this.
+The test passes. So the polynomial has $3$ real roots for $a = 2, 3, \dots, 10$ and $1$ for the other values.
 
 By hand, with @exr:rcfm-rolle: let $f = x^5 - ax + 1$, so $f' = 5x^4 - a$. If $a \leq 0$, then $f' > 0$ except at $x = 0$, so $f$ is strictly increasing and has exactly one root. Let $a > 0$ and $t = \sqrt[4]{a/5}$. Then $f$ increases on $(-\infty, -t]$, decreases on $[-t, t]$ and increases on $[t, \infty)$. With $t^4 = a/5$,
 $$ f(-t) = 1 + \tfrac{4}{5} a t > 0 , \qquad f(t) = 1 - \tfrac{4}{5} a t . $$

@@ -101,6 +101,8 @@ Call a rational function $f / g$ positive if $fg$ is positive. This does not dep
 For each real $r$ the polynomial $t - r$ has the leading coefficient $1$, so $t > r$. Thus $t$ lies above all real numbers, and $1/t$ is positive but smaller than every positive real number.
 :::
 
+@fig:rcfm-infinite shows this order on a line.
+
 ::: figure fig:rcfm-infinite {fig=f8-rcfm-infinite width=0.9}
 The order of $\mathbb{R}(t)$ of @ex:rcfm-infinite. The real numbers form the left part of the line, with $1/t$ above $0$ and below every positive real. The elements $t$, $t + 1$, $2t$ and $t^2$ lie to the right of all real numbers. The gap between the two parts contains no real number, and the picture shows it shorter than it is.
 :::

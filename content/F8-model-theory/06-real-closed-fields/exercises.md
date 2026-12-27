@@ -99,7 +99,7 @@ Let $K$ be an ordered field, and let $p = x^n + c_{n-1} x^{n-1} + \dots + c_0$ w
 1. Show that each root $x$ of $p$ in $K$ satisfies $\lvert x \rvert < 1 + A$. This is sharper than @lem:rcfm-root-bound.
 2. Let $c_0 \neq 0$. Show that each root $x$ satisfies $\lvert x \rvert > \lvert c_0 \rvert / (\lvert c_0 \rvert + B)$, where $B = \max \{1, \lvert c_1 \rvert, \dots, \lvert c_{n-1} \rvert\}$.
 3. Let $q \in \mathbb{Z}[x]$ have degree $n$, and let all its coefficients have an absolute value at most $H$. Find bounds for the absolute values of the roots of $q$ in a real closed field from above, and for the roots $\neq 0$ from below, that depend only on $H$.
-4. For fixed $n$, the statement of part 1 is one sentence of $\mathcal{L}_{\mathrm{or}}$. Write it. Why would a proof of part 1 for $K = \mathbb{R}$ alone be enough for all real closed fields $K$?
+4. For fixed $n$, the statement of part 1 is one sentence of $\mathcal{L}_{\mathrm{or}}$. Write it. Why would a proof of part 1 for $K = \mathbb{R}$ only be enough for all real closed fields $K$?
 :::
 
 ::: exercise exr:rcfm-artin-schreier {level=4}

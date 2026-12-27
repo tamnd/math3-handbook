@@ -161,6 +161,7 @@ func TestTwoRootsInUnitInterval(t *testing.T) {
 // x^5 - ax + 1 has three real roots for a = 2, ..., 10 and one root for
 // the other integers a with |a| <= 10.
 func TestQuintic(t *testing.T) {
+	// region quintic
 	for a := int64(-10); a <= 10; a++ {
 		want := 1
 		if a >= 2 {
@@ -170,4 +171,5 @@ func TestQuintic(t *testing.T) {
 			t.Errorf("a = %d: %d roots, want %d", a, n, want)
 		}
 	}
+	// endregion
 }
