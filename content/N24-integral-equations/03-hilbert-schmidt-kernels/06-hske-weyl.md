@@ -43,7 +43,7 @@ For the last part we use $|\mu_n|^n \le |\mu_1 \cdots \mu_n| \le s_1 \cdots s_n$
 
 For $p = 2$ this is Schur's inequality of 1909, which bounds the eigenvalues by the kernel:
 $$ \sum_j |\mu_j|^2 \le \sum_j s_j^2 = \int_I \int_I |k(x, y)|^2 \, dx \, dy . $$ {#eq:hske-schur}
-Section 2.8 shows it for matrices by the triangular form, and @exr:hske-schur does the same for operators. For $p = 1$ we learn when the sum of the eigenvalues converges absolutely. By @thm:hske-smooth with $r = 1$ we have $s_n \le C n^{-3/2}$ if one derivative of the kernel in $x$ is in $L^2$. So then $\sum |\mu_j| \le \sum s_j < \infty$. A kernel that is only continuous need not have this property.
+The proof of @thm:fdet-regularized has it for operators of finite rank, by the triangular form, and @exr:hske-schur goes the same way for all Hilbert-Schmidt operators. For $p = 1$ we learn when the sum of the eigenvalues converges absolutely. By @thm:hske-smooth with $r = 1$ we have $s_n \le C n^{-3/2}$ if one derivative of the kernel in $x$ is in $L^2$. So then $\sum |\mu_j| \le \sum s_j < \infty$. A kernel that is only continuous need not have this property.
 
 ::: example ex:hske-weyl-matrix (One matrix)
 Let $A$ be the matrix with 8 rows and 8 columns and the entries $a_{ij} = \frac1j$ for $i \le j$ and $a_{ij} = 0$ for $i > j$. Its eigenvalues are on the diagonal, $\mu_j = \frac1j$. The program finds the singular values.

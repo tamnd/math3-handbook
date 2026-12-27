@@ -2,7 +2,7 @@
 title: The best degenerate approximation
 ---
 
-A degenerate kernel is a finite sum of products, $h(x, y) = \sum_{j=1}^N a_j(x) \overline{b_j(y)}$ with $a_j \in L^2(J)$ and $b_j \in L^2(I)$. Its operator $H f = \sum_j \langle b_j, f \rangle a_j$ has rank at most $N$. Conversely, a bounded operator $H$ of rank at most $N$ has such a kernel: take an orthonormal basis $a_1, \dots, a_r$ of its range, and $b_j = H^* a_j$. We say that $h$ has rank at most $N$. With a degenerate kernel an integral equation becomes a system of $N$ linear equations, as in Chapter 2. So we want to know how close such kernels can come to $k$.
+A degenerate kernel is a finite sum of products, $h(x, y) = \sum_{j=1}^N a_j(x) \overline{b_j(y)}$ with $a_j \in L^2(J)$ and $b_j \in L^2(I)$. Its operator $H f = \sum_j \langle b_j, f \rangle a_j$ has rank at most $N$. Conversely, a bounded operator $H$ of rank at most $N$ has such a kernel: take an orthonormal basis $a_1, \dots, a_r$ of its range, and $b_j = H^* a_j$. We say that $h$ has rank at most $N$. With a degenerate kernel an integral equation becomes a system of $N$ linear equations, as in @prop:fdet-degenerate. So we want to know how close such kernels can come to $k$.
 
 The first $N$ terms of the singular value expansion are a candidate. Erhard Schmidt proved in 1907 that nothing is better.
 
