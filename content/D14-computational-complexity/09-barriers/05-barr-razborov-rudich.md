@@ -70,6 +70,8 @@ A smaller $\varepsilon$ gives a weaker condition, so let $\varepsilon \leq 1$. S
 The difference in @eq:barr-gap is at least $2^{-cm}$. For large $k$ we have $c m \leq k^\varepsilon$, so the difference is at least $2^{-k^\varepsilon}$. This is a contradiction.
 :::
 
+Razborov and Rudich start from a pseudorandom generator, and they build the function family inside their proof [@razborovrudich1997]. We take the family as the assumption.
+
 The proof needs only one large $k$. For each $m$ some $k$ has $\lceil k^{\varepsilon/2} \rceil = m$. So the theorem stays true if a property is useful for infinitely many $n$ only.
 
 ::: pitfall pit:barr-natural (What the theorem does not say)
