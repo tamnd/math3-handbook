@@ -10,7 +10,7 @@ Ba người đầu bếp chia nhau ba việc trong một ngày. Hàng $i$ của 
 $$ A = \frac16 \begin{pmatrix} 3 & 2 & 1 \\ 0 & 4 & 2 \\ 3 & 0 & 3 \end{pmatrix} . $$ {#eq:mpol-cooks}
 Mỗi hàng có tổng 1, nên mỗi người đầu bếp làm việc cả ngày. Mỗi cột có tổng 1, nên mỗi việc được làm suốt cả ngày. Có kế hoạch nào mà tại mỗi thời điểm, mỗi người đầu bếp có một việc và mỗi việc có một người đầu bếp không? Hãy thử tìm một kế hoạch như thế với các phần sáu của ngày trước khi đọc tiếp.
 
-Tại mỗi thời điểm, kế hoạch là một hoán vị: nó giao cho người đầu bếp $i$ việc $\pi(i)$. Người đầu bếp 2 không bao giờ làm việc 1, và người đầu bếp 3 không bao giờ làm việc 2. Vậy chỉ có thể có ba hoán vị. Ma trận $P_1$ có các số 1 ở các vị trí 11, 22, 33, ma trận $P_2$ ở 12, 23, 31, và $P_3$ ở 13, 22, 31. Phần tử $\frac36$ ở vị trí 11 chỉ xuất hiện trong $P_1$, phần tử $\frac26$ ở 12 chỉ xuất hiện trong $P_2$, và phần tử $\frac16$ ở 13 chỉ xuất hiện trong $P_3$. Vậy ứng viên duy nhất là $A = \frac12 P_1 + \frac13 P_2 + \frac16 P_3$, và nó đúng ở cả chín vị trí. Các đầu bếp theo $P_1$ trong nửa ngày, theo $P_2$ trong một phần ba ngày và theo $P_3$ trong một phần sáu ngày. @fig:mpol-birkhoff cho thấy tổng này.
+Tại mỗi thời điểm, kế hoạch là một hoán vị: nó giao cho người đầu bếp $i$ việc $\pi(i)$. Người đầu bếp 2 không bao giờ làm việc 1, và người đầu bếp 3 không bao giờ làm việc 2. Vậy chỉ có thể có ba hoán vị. Ma trận $P_1$ có các số 1 ở các vị trí 11, 22, 33, ma trận $P_2$ ở 12, 23, 31, và $P_3$ ở 13, 22, 31. Phần tử $\frac36$ ở vị trí 11 chỉ xuất hiện trong $P_1$, phần tử $\frac26$ ở 12 chỉ xuất hiện trong $P_2$, và phần tử $\frac16$ ở 13 chỉ xuất hiện trong $P_3$. Vậy ứng viên duy nhất là $A = \frac12 P_1 + \frac13 P_2 + \frac16 P_3$, và nó đúng ở cả chín vị trí. Các đầu bếp làm theo $P_1$ trong nửa ngày, theo $P_2$ trong một phần ba ngày và theo $P_3$ trong một phần sáu ngày. @fig:mpol-birkhoff cho thấy tổng này.
 
 ::: figure fig:mpol-birkhoff {fig=c7-mpol-birkhoff width=0.95}
 Ma trận của các đầu bếp là tổng của ba ma trận hoán vị với các trọng số 1/2, 1/3 và 1/6. Một ô vuông được tô kín là một phần tử 1. Ở bên trái, các ô vuông có cỡ theo giá trị của các phần tử.
@@ -31,7 +31,7 @@ Cho $n \ge 1$. Tập $D_n$ các ma trận ngẫu nhiên kép cỡ $n \times n$ l
 ::: proof
 Tập $D_n$ là một tập đa diện trong $\mathbb{R}^{n \times n}$. Nó nằm trong khối lập phương gồm mọi ma trận có các phần tử từ 0 đến 1, và các điểm nguyên của nó là các ma trận hoán vị. Theo @cor:pldy-right-system, chỉ cần chứng minh rằng mỗi góc của $D_n$ là một ma trận nguyên. Ta dùng quy nạp theo $n$. Với $n = 1$, ma trận duy nhất là $(1)$.
 
-Cho $n \ge 2$, và cho $A$ là một góc. Theo @prop:cvxs-extreme-active, có $n^2$ ràng buộc độc lập tuyến tính chặt tại $A$. $2n$ phương trình của các hàng và các cột có hạng nhiều nhất là $2n - 1$, vì tổng của các phương trình hàng bằng tổng của các phương trình cột. Vậy ít nhất $n^2 - 2n + 1$ ràng buộc chặt có dạng $a_{ij} = 0$. Do đó $A$ có nhiều nhất $2n - 1$ phần tử dương.
+Giả sử $n \ge 2$, và $A$ là một góc. Theo @prop:cvxs-extreme-active, có $n^2$ ràng buộc độc lập tuyến tính chặt tại $A$. Hệ $2n$ phương trình của các hàng và các cột có hạng nhiều nhất là $2n - 1$, vì tổng của các phương trình hàng bằng tổng của các phương trình cột. Vậy ít nhất $n^2 - 2n + 1$ ràng buộc chặt có dạng $a_{ij} = 0$. Do đó $A$ có nhiều nhất $2n - 1$ phần tử dương.
 
 Mỗi hàng trong $n$ hàng có một phần tử dương. Nếu hàng nào cũng có hai phần tử dương thì có ít nhất $2n$ phần tử dương. Vậy có một hàng $i$ chỉ có một phần tử dương $a_{ij}$, và phần tử này bằng 1. Phần còn lại của cột $j$ bằng 0. Xóa hàng $i$ và cột $j$. Ta còn lại một ma trận ngẫu nhiên kép $A'$. Nó là một góc của $D_{n-1}$. Thật vậy, nếu $A'$ là trung điểm của hai ma trận khác trong tập này, thì ta có thể đặt lại hàng và cột ấy vào cả hai, và $A$ sẽ không phải là một góc. Theo giả thiết quy nạp, $A'$ là một ma trận nguyên, và $A$ cũng vậy.
 :::
@@ -88,7 +88,7 @@ Gọi $F$ là tập các cạnh có $0 < x_e < 1$, và giả sử $F$ khác rỗ
 
 Vậy $F$ rỗng, và $x$ là một điểm nguyên.
 
-Với khẳng định thứ hai, cho $x \ge 0$ thỏa các phương trình. Theo khẳng định thứ nhất, $x$ là một tổ hợp lồi của các cặp ghép. Với mỗi đỉnh $v$, tổng $x(\delta(v)) = 1$ là trung bình của các số $\lvert M \cap \delta(v) \rvert \le 1$. Vậy mỗi cặp ghép có trọng số dương phủ $v$, và nó là hoàn hảo.
+Với khẳng định thứ hai, giả sử $x \ge 0$ thỏa các phương trình. Theo khẳng định thứ nhất, $x$ là một tổ hợp lồi của các cặp ghép. Với mỗi đỉnh $v$, tổng $x(\delta(v)) = 1$ là trung bình của các số $\lvert M \cap \delta(v) \rvert \le 1$. Vậy mỗi cặp ghép có trọng số dương phủ $v$, và nó là hoàn hảo.
 :::
 
 Theo cách nói của @def:pldy-integral-polyhedron, cả hai tập đa diện đều nguyên. Một tập lẻ $U$ có nhiều đỉnh ở phía này hơn ở phía kia, và riêng các phương trình đã buộc phần chênh lệch phải đi qua lát cắt.
@@ -99,7 +99,7 @@ D1 chứng minh rằng trong một đồ thị hai phía, cỡ lớn nhất củ
 $$ \min \sum_{v \in V} y_v \quad \text{với điều kiện} \quad y \ge 0, \quad y_u + y_v \ge 1 \text{ với mỗi cạnh } uv . $$ {#eq:mpol-cover-program}
 Một phủ đỉnh là một nghiệm có các thành phần 0 và 1. Có nghiệm tối ưu nào thuộc loại này không? Lấy một nghiệm tối ưu $y$, và gọi $A$ và $B$ là hai phía của đồ thị. Chọn một ngưỡng $0 < \theta \le 1$ và đặt
 $$ C_\theta = \{a \in A : y_a \ge \theta\} \cup \{b \in B : y_b > 1 - \theta\} . $$
-Đây là một phủ đỉnh: nếu $ab$ là một cạnh có $y_a < \theta$ thì $y_b \ge 1 - y_a > 1 - \theta$. Nó lớn bao nhiêu? Lấy $\theta$ ngẫu nhiên từ khoảng từ 0 đến 1. Đỉnh $a$ nằm trong $C_\theta$ với xác suất $\min(y_a, 1)$, và $b$ với xác suất $\min(y_b, 1)$. Vậy cỡ kỳ vọng của $C_\theta$ nhiều nhất là $\sum_v y_v = \nu$. Do đó có một $C_\theta$ có cỡ nhiều nhất bằng số này. Không có phủ nào có ít hơn $\nu$ đỉnh, vì mỗi cạnh của một cặp ghép lớn nhất cần một đỉnh riêng. Vậy hai số bằng nhau.
+Đây là một phủ đỉnh: nếu $ab$ là một cạnh có $y_a < \theta$ thì $y_b \ge 1 - y_a > 1 - \theta$. Nó lớn bao nhiêu? Lấy $\theta$ ngẫu nhiên trong khoảng từ 0 đến 1. Đỉnh $a$ nằm trong $C_\theta$ với xác suất $\min(y_a, 1)$, và $b$ với xác suất $\min(y_b, 1)$. Vậy cỡ kỳ vọng của $C_\theta$ nhiều nhất là $\sum_v y_v = \nu$. Do đó có một $C_\theta$ có cỡ nhiều nhất bằng số này. Không có phủ nào có ít hơn $\nu$ đỉnh, vì mỗi cạnh của một cặp ghép lớn nhất cần một đỉnh riêng. Vậy hai số bằng nhau.
 
 ::: check chk:mpol-bipartite
 1. Ma trận có các hàng $(\frac12, \frac12)$ và $(\frac12, \frac12)$ là một tổ hợp lồi của hai ma trận. Đó là hai ma trận nào? Tổ hợp lồi này có duy nhất không?

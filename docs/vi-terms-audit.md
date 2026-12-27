@@ -6095,7 +6095,7 @@ Words from the pages of Chapter 5, for the later chapters:
 Words from the pages of Chapter 6, for the later chapters:
 
 | English | Vietnamese |
-| --- | --- |
+|---|---|
 | perfect matching polytope; matching polytope | đa diện cặp ghép hoàn hảo; đa diện cặp ghép |
 | T-join polyhedron; $T$-cut | tập đa diện T-nối; $T$-lát cắt |
 | edge cover polytope; spanning tree polytope | đa diện phủ cạnh; đa diện cây khung |

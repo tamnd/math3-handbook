@@ -41,7 +41,7 @@ for {
 
 Biến `t` là bảng đơn hình. Với các chi phí $c \ge 0$, phương pháp đối ngẫu có thể bắt đầu ngay. Sau mỗi vòng, nó đi tiếp từ bảng cũ, vì một bất đẳng thức mới chỉ phá hỏng tính chấp nhận được của $x$ chứ không phá hỏng tính chấp nhận được của nghiệm đối ngẫu. Hàm `Violated` dựng một cây Gomory-Hu cho các khả năng thông qua $x$. Nó trả về các bất đẳng thức của mọi cạnh lẻ của cây có nhãn nhỏ hơn 1, chứ không chỉ bất đẳng thức tốt nhất.
 
-Mọi số đều là phân số chính xác. Vì thế phép kiểm tra "nhỏ hơn 1" là chính xác, và không cần sai số cho phép nào. Một chương trình dùng số thập phân cần một số $\tau$ nhỏ, chẳng hạn $10^{-6}$, và kiểm tra "nhỏ hơn $1 - \tau$". Nếu không, một sai số làm tròn có thể khiến nó thêm mãi cùng một bất đẳng thức.
+Mọi số đều là phân số chính xác. Vì thế phép kiểm tra “nhỏ hơn 1” là chính xác, và không cần sai số cho phép nào. Một chương trình dùng số thập phân cần một số $\tau$ nhỏ, chẳng hạn $10^{-6}$, và kiểm tra “nhỏ hơn $1 - \tau$”. Nếu không, một sai số làm tròn có thể khiến nó thêm mãi cùng một bất đẳng thức.
 
 Vòng lặp có dừng không? Mỗi vòng thêm ít nhất một bất đẳng thức mà điểm vừa có vi phạm. Vậy không có bất đẳng thức nào xuất hiện hai lần, và chỉ có hữu hạn bất đẳng thức. Cận này là hàm mũ, nhưng các lần chạy thực tế tốt hơn nhiều.
 
@@ -63,7 +63,7 @@ Cho nhiều bộ xử lý cùng lúc tìm một cặp ghép hoàn hảo. Nếu m
 
 Hãy thử với bảng $2 \times 2$ gồm các trọng số $w_{11} = w_{22} = 1$, $w_{12} = 2$, $w_{21} = 3$. Hai cặp ghép hoàn hảo có các trọng số 2 và 5. Đặt $B_{ij} = 2^{w_{ij}}$. Khi đó $\det B = 2 \cdot 2 - 4 \cdot 8 = -28 = -2^2 \cdot 7$. Số mũ của 2 trong định thức là trọng số 2 của cặp ghép nhẹ nhất.
 
-Cách này đúng với mỗi đồ thị hai phía có $k$ đỉnh ở mỗi phía nếu cặp ghép hoàn hảo nhẹ nhất $M$ là duy nhất. Đặt $B_{ij} = 0$ nếu không có cạnh $ij$. Định thức là tổng của các số hạng $\pm 2^{w(N)}$ trên các cặp ghép hoàn hảo $N$. Mọi số hạng, trừ số hạng của $M$, đều chia hết cho $2^{w(M) + 1}$. Vậy $W = w(M)$ là số mũ của 2 trong $\det B$. Tương tự, cho $B^{ij}$ là $B$ bỏ đi hàng $i$ và cột $j$. Cạnh $ij$ nằm trong $M$ khi và chỉ khi
+Cách này đúng với mỗi đồ thị hai phía có $k$ đỉnh ở mỗi phía nếu cặp ghép hoàn hảo nhẹ nhất $M$ là duy nhất. Đặt $B_{ij} = 0$ nếu không có cạnh $ij$. Định thức là tổng của các số hạng $\pm 2^{w(N)}$ trên các cặp ghép hoàn hảo $N$. Mọi số hạng, trừ số hạng của $M$, đều chia hết cho $2^{w(M) + 1}$. Vậy $W = w(M)$ là số mũ của 2 trong $\det B$. Tương tự, gọi $B^{ij}$ là $B$ bỏ đi hàng $i$ và cột $j$. Cạnh $ij$ nằm trong $M$ khi và chỉ khi
 $$ 2^{w_{ij}} \det(B^{ij}) / 2^{W} \quad \text{là số lẻ} . $$ {#eq:mpol-odd-minor}
 Mọi định thức này có thể được tính cùng lúc, và mỗi định thức với nhiều bộ xử lý trong $O(\log^2 k)$ bước. Mulmuley, Vazirani và Vazirani tìm ra thuật toán này, cho cả các đồ thị tổng quát, trong đó một ma trận của Tutte thay cho $B$ [@mulmuley1987]. Nhưng vì sao cặp ghép nhẹ nhất là duy nhất?
 

@@ -27,7 +27,7 @@ Gọi $Q(G)$ là tập các nghiệm. Đó là một tập đa diện, và nó b
 ## Chứng minh thứ nhất: từ thuật toán
 
 ::: proof
-Cho $x$ là một góc của $Q(G)$. Theo @thm:pldy-faces, tập $\{x\}$ là một mặt của $Q(G)$. Vậy có một hàng $c$ sao cho $x$ là điểm duy nhất của $Q(G)$ có giá trị $cx$ nhỏ nhất. Lấy $c$ làm chi phí của các cạnh, và chạy thuật toán của @thm:wmat-edmonds-weighted.
+Giả sử $x$ là một góc của $Q(G)$. Theo @thm:pldy-faces, tập $\{x\}$ là một mặt của $Q(G)$. Vậy có một hàng $c$ sao cho $x$ là điểm duy nhất của $Q(G)$ có giá trị $cx$ nhỏ nhất. Lấy $c$ làm chi phí của các cạnh, và chạy thuật toán của @thm:wmat-edmonds-weighted.
 
 Bài toán tìm giá trị nhỏ nhất của $cx$ trên $Q(G)$ là bài toán quy hoạch cặp ghép của @def:wmat-dual. (Bài toán đó không có bất đẳng thức cho các tập một đỉnh, nhưng các bất đẳng thức này suy ra từ các phương trình.) Nó có giá trị tối ưu hữu hạn, nên các giá trị đối ngẫu bị chặn theo @prop:pldy-duality. Do đó thuật toán không cho câu trả lời thứ hai của nó. Nó trả về một cặp ghép hoàn hảo $M$ và một nghiệm đối ngẫu có giá trị $c(M)$. Không có điểm nào của $Q(G)$ có giá trị nhỏ hơn giá trị của một nghiệm đối ngẫu. Vậy $\chi^M$ là một điểm của $Q(G)$ có giá trị nhỏ nhất, và $x = \chi^M$.
 :::
@@ -37,7 +37,7 @@ Chứng minh này ngắn vì Chương 5 đã làm phần việc chính. Chứng 
 ## Chứng minh thứ hai: co cả hai phía của một lát cắt chặt
 
 ::: proof
-Ta dùng quy nạp theo $\lvert V \rvert + \lvert E \rvert$. Nếu $\lvert V \rvert$ lẻ thì cả hai tập đều rỗng, vì $x(\delta(V)) = 0$. Nếu $V$ rỗng thì chỉ có một điểm. Vậy cho $\lvert V \rvert = n \ge 2$ chẵn, và cho $x$ là một góc của $Q(G)$.
+Ta dùng quy nạp theo $\lvert V \rvert + \lvert E \rvert$. Nếu $\lvert V \rvert$ lẻ thì cả hai tập đều rỗng, vì $x(\delta(V)) = 0$. Nếu $V$ rỗng thì chỉ có một điểm. Vậy giả sử $\lvert V \rvert = n \ge 2$ là số chẵn, và $x$ là một góc của $Q(G)$.
 
 *Trường hợp 1: có một cạnh với $x_e = 0$.* Xóa $e$. Các giá trị còn lại là một điểm của $Q(G - e)$. Theo giả thiết quy nạp, nó là một tổ hợp lồi của các cặp ghép hoàn hảo của $G - e$, và đây cũng là các cặp ghép hoàn hảo của $G$.
 
@@ -58,7 +58,7 @@ Trong Trường hợp 3, ta đã dùng việc $x$ là một góc. Trong Trườn
 
 ## Định lý cho ta điều gì
 
-Định lý biến một câu hỏi về sự tồn tại của một cặp ghép thành việc tìm một điểm. Chẳng hạn, cho mỗi đỉnh có $r$ cạnh, cho $n$ chẵn, và cho mỗi lát cắt lẻ có ít nhất $r$ cạnh. Điểm có $\frac1r$ trên mỗi cạnh thỏa hệ này. Vậy đồ thị có một cặp ghép hoàn hảo, và hơn nữa, mỗi cạnh nằm trong một cặp ghép hoàn hảo (@exr:mpol-regular). Trong @exr:mpol-cubic, điều này chứng minh một định lý của Petersen.
+Định lý biến một câu hỏi về sự tồn tại của một cặp ghép thành việc tìm một điểm. Chẳng hạn, giả sử mỗi đỉnh có $r$ cạnh, $n$ chẵn, và mỗi lát cắt lẻ có ít nhất $r$ cạnh. Điểm có $\frac1r$ trên mỗi cạnh thỏa hệ này. Vậy đồ thị có một cặp ghép hoàn hảo, và hơn nữa, mỗi cạnh nằm trong một cặp ghép hoàn hảo (@exr:mpol-regular). Trong @exr:mpol-cubic, điều này chứng minh một định lý của Petersen.
 
 ::: pitfall pit:mpol-even-sets (Không có bất đẳng thức cho các tập chẵn)
 Bất đẳng thức $x(\delta(U)) \ge 1$ sai với các tập có số đỉnh chẵn. Trong $K_4$, cặp ghép hoàn hảo $\{12, 34\}$ không có cạnh nào trong lát cắt của $\{1, 2\}$. Vậy một chương trình thêm các lát cắt bị vi phạm phải xét tính chẵn lẻ của một phía. Một lát cắt nhỏ nhất trong *mọi* lát cắt thường là chẵn, và khi đó nó vô dụng.

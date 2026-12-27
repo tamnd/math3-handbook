@@ -22,18 +22,18 @@ Các mặt tối đa của $P$ cùng với các phương trình của bao afin c
 
 ## Bảng các độ hở
 
-Cho $P = \{x : Ax \le b\}$ là một khối đa diện, với $a_1, \dots, a_p$ là các hàng của $A$, và cho $P$ cũng là bao lồi của các điểm $v_1, \dots, v_q$. *Ma trận độ hở* (slack matrix) $S$ có các phần tử $S_{ij} = b_i - a_i v_j \ge 0$. Chúng cho biết điểm $v_j$ còn cách dấu bằng trong hàng $i$ bao xa. *Hạng không âm* (nonnegative rank) $\operatorname{rk}_+(S)$ là số $r$ nhỏ nhất mà $S = TW$ với các ma trận không âm $T$ có $r$ cột và $W$ có $r$ hàng. Một cột của $T$ nhân với hàng có cùng số thứ tự của $W$ là một ma trận hạng 1. Vậy $\operatorname{rk}_+(S)$ cũng là số nhỏ nhất các ma trận không âm hạng 1 có tổng bằng $S$.
+Cho $P = \{x : Ax \le b\}$ là một khối đa diện, với $a_1, \dots, a_p$ là các hàng của $A$, và giả sử $P$ cũng là bao lồi của các điểm $v_1, \dots, v_q$. *Ma trận độ hở* (slack matrix) $S$ có các phần tử $S_{ij} = b_i - a_i v_j \ge 0$. Chúng cho biết điểm $v_j$ còn cách dấu bằng trong hàng $i$ bao xa. *Hạng không âm* (nonnegative rank) $\operatorname{rk}_+(S)$ là số $r$ nhỏ nhất mà $S = TW$ với các ma trận không âm $T$ có $r$ cột và $W$ có $r$ hàng. Một cột của $T$ nhân với hàng có cùng số thứ tự của $W$ là một ma trận hạng 1. Vậy $\operatorname{rk}_+(S)$ cũng là số nhỏ nhất các ma trận không âm hạng 1 có tổng bằng $S$.
 
 ::: theorem thm:mpol-yannakakis (Yannakakis) {lean="none: không có trong Mathlib; một ví dụ được các phép thử Go kiểm tra"}
-Cho $P = \{x : Ax \le b\}$ là bao lồi của $v_1, \dots, v_q$ với $q \ge 1$, và cho mỗi hàng của $Ax \le b$ chặt tại một điểm nào đó của $P$. Khi đó $\operatorname{xc}(P) = \operatorname{rk}_+(S)$.
+Cho $P = \{x : Ax \le b\}$ là bao lồi của $v_1, \dots, v_q$ với $q \ge 1$, và giả sử mỗi hàng của $Ax \le b$ chặt tại một điểm nào đó của $P$. Khi đó $\operatorname{xc}(P) = \operatorname{rk}_+(S)$.
 :::
 
 ::: proof
-*Từ một cách phân tích đến một mô tả.* Cho $S = TW$ với $r = \operatorname{rk}_+(S)$. Hãy nhìn hệ
+*Từ một cách phân tích đến một mô tả.* Giả sử $S = TW$ với $r = \operatorname{rk}_+(S)$. Hãy nhìn hệ
 $$ Ax + Ty = b, \qquad y \ge 0 $$ {#eq:mpol-factor-system}
 có $r$ bất đẳng thức. Nếu $(x, y)$ là một nghiệm thì $Ax = b - Ty \le b$, nên $x \in P$. Với điểm $v_j$, lấy $y$ là cột $j$ của $W$. Khi đó $Ty$ là cột $j$ của $S$, tức là $b - Av_j$. Vậy $(v_j, y)$ là một nghiệm. Tập mọi $x$ thuộc về một nghiệm là lồi, chứa mỗi $v_j$ và nằm trong $P$. Vậy nó là $P$, và $\operatorname{xc}(P) \le r$.
 
-*Từ một mô tả đến một cách phân tích.* Cho @eq:mpol-extended-system là một mô tả mở rộng của $P$ có $r$ bất đẳng thức. Bất đẳng thức $a_i x \le b_i$ đúng với mỗi nghiệm $(x, y)$ của nó. Theo @cor:pldy-valid, nó là một tổ hợp của hệ: có một hàng $t_i \ge 0$ và một hàng $u_i$ có dấu tùy ý sao cho
+*Từ một mô tả đến một cách phân tích.* Giả sử @eq:mpol-extended-system là một mô tả mở rộng của $P$ có $r$ bất đẳng thức. Bất đẳng thức $a_i x \le b_i$ đúng với mỗi nghiệm $(x, y)$ của nó. Theo @cor:pldy-valid, nó là một tổ hợp của hệ: có một hàng $t_i \ge 0$ và một hàng $u_i$ có dấu tùy ý sao cho
 $$ u_i C + t_i F = a_i, \qquad u_i D + t_i G = 0, \qquad u_i e + t_i h \le b_i . $$
 Lấy một nghiệm $(x, y)$ cho một điểm $x \in P$ mà tại đó hàng $i$ chặt. Khi đó $b_i = a_i x = u_i (Cx + Dy) + t_i (Fx + Gy) \le u_i e + t_i h$. Vậy bất đẳng thức cuối cùng ở trên là một đẳng thức.
 
@@ -50,7 +50,7 @@ Hãy mô tả điểm $P = \{0\}$ trong $\mathbb{R}^1$ bằng $x \le 0$, $-x \le
 
 ## Một hình lục giác với năm bất đẳng thức
 
-Đánh số các góc của một hình lục giác đều là $0, \dots, 5$. Cho cạnh $i$ nối các góc $i$ và $i + 1$, và chọn đơn vị sao cho hai góc tiếp theo cách cạnh này một khoảng bằng 1. Hai góc đối diện cách nó một khoảng bằng 2. Vậy hàng thứ nhất của $S$ là $(0, 0, 1, 2, 2, 1)$, và mỗi hàng tiếp theo được dịch đi một vị trí. $S$ có là tổng của ít hơn sáu ma trận không âm hạng 1 không?
+Đánh số các góc của một hình lục giác đều là $0, \dots, 5$. Gọi cạnh $i$ là cạnh nối các góc $i$ và $i + 1$, và chọn đơn vị sao cho hai góc tiếp theo cách cạnh này một khoảng bằng 1. Hai góc đối diện cách nó một khoảng bằng 2. Vậy hàng thứ nhất của $S$ là $(0, 0, 1, 2, 2, 1)$, và mỗi hàng tiếp theo được dịch đi một vị trí. Ma trận $S$ có phải là tổng của ít hơn sáu ma trận không âm hạng 1 không?
 
 ```go file=examples/C7/matchpoly/hexagon.go region=hexagon
 w = [][]int{ // the five sides of the roof, at the corners 0 to 5

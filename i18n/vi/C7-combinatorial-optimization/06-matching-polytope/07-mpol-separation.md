@@ -25,9 +25,9 @@ Cho $G = (V, E)$ là một đồ thị với các khả năng thông qua $u \ge 
 :::
 
 ::: proof
-Cho $F$ là tập các cạnh của cây chia $T$ thành hai phần lẻ. Trước hết, một đỉnh $v$ có một số lẻ cạnh trong $F$ khi và chỉ khi $v \in T$. Thật vậy, các nhánh của $H$ tại $v$ gộp lại chứa $\lvert T \rvert$ hoặc $\lvert T \rvert - 1$ đỉnh của $T$, và số thứ hai, số lẻ, xảy ra khi $v \in T$. Vậy số nhánh có một số lẻ đỉnh của $T$ là lẻ khi và chỉ khi $v \in T$.
+Gọi $F$ là tập các cạnh của cây chia $T$ thành hai phần lẻ. Trước hết, một đỉnh $v$ có một số lẻ cạnh trong $F$ khi và chỉ khi $v \in T$. Thật vậy, các nhánh của $H$ tại $v$ gộp lại chứa $\lvert T \rvert$ hoặc $\lvert T \rvert - 1$ đỉnh của $T$, và số thứ hai, số lẻ, xảy ra khi $v \in T$. Vậy số nhánh có một số lẻ đỉnh của $T$ là lẻ khi và chỉ khi $v \in T$.
 
-Bây giờ cho $\delta(U)$ là một lát cắt bất kỳ của $G$ có $\lvert U \cap T \rvert$ lẻ. Đếm số cạnh trong $F$ tại mỗi đỉnh, rồi cộng các số này trên mọi $v \in U$. Tổng này lẻ, và một cạnh của $F$ có cả hai đầu trong $U$ được đếm hai lần. Vậy có một cạnh $xy \in F$ có đúng một đầu trong $U$. Một tập $U$ thuộc loại này tồn tại, chẳng hạn $U = \{t\}$ với $t \in T$, nên $F$ khác rỗng. Tập $U$ tách $x$ khỏi $y$, và nhãn của $xy$ là khả năng thông qua của một lát cắt nhỏ nhất giữa $x$ và $y$. Vậy nhãn này nhiều nhất là $u(\delta(U))$. Bản thân cạnh $xy$ cho một lát cắt chia $T$ thành hai phần lẻ. Vậy không có lát cắt nào như thế nhỏ hơn nhãn nhỏ nhất trong $F$.
+Bây giờ xét một lát cắt $\delta(U)$ bất kỳ của $G$ có $\lvert U \cap T \rvert$ lẻ. Đếm số cạnh trong $F$ tại mỗi đỉnh, rồi cộng các số này trên mọi $v \in U$. Tổng này lẻ, và một cạnh của $F$ có cả hai đầu trong $U$ được đếm hai lần. Vậy có một cạnh $xy \in F$ có đúng một đầu trong $U$. Có những tập $U$ như thế, chẳng hạn $U = \{t\}$ với $t \in T$, nên $F$ khác rỗng. Tập $U$ tách $x$ khỏi $y$, và nhãn của $xy$ là khả năng thông qua của một lát cắt nhỏ nhất giữa $x$ và $y$. Vậy nhãn này nhiều nhất là $u(\delta(U))$. Bản thân cạnh $xy$ cho một lát cắt chia $T$ thành hai phần lẻ. Vậy không có lát cắt nào như thế nhỏ hơn nhãn nhỏ nhất trong $F$.
 :::
 
 ::: algorithm alg:mpol-odd-cut (Lát cắt lẻ nhỏ nhất) {lean="none: được các phép thử Go kiểm tra"}
@@ -61,7 +61,7 @@ Bên trái: điểm của mục này, với các giá trị tính theo phần m�
 
 ## Kết quả này cho ta điều gì
 
-Cho $y \in \mathbb{Q}^E$ là một điểm, và cho $n$ chẵn. Để tách $y$ khỏi $\operatorname{PM}(G)$, trước hết kiểm tra $y \ge 0$ và các phương trình của các đỉnh. Nếu chúng đúng, chạy @alg:mpol-odd-cut với $u = y$ và $T = V$. Nếu lát cắt lẻ nhỏ nhất có khả năng thông qua ít nhất là 1 thì $y$ nằm trong khối đa diện. Nếu không, ta có một bất đẳng thức bị vi phạm. Cách này giải bài toán tách (@def:pldy-separation-problem) trong thời gian đa thức. Mọi bất đẳng thức đều có các hệ số 0 và 1. Vậy @thm:pldy-gls nói rằng có thể tìm một cặp ghép hoàn hảo rẻ nhất trong thời gian đa thức từ định lý Edmonds và các luồng. Thuật toán của Chương 5 nhanh hơn.
+Cho $y \in \mathbb{Q}^E$ là một điểm, và giả sử $n$ chẵn. Để tách $y$ khỏi $\operatorname{PM}(G)$, trước hết kiểm tra $y \ge 0$ và các phương trình của các đỉnh. Nếu chúng đúng, chạy @alg:mpol-odd-cut với $u = y$ và $T = V$. Nếu lát cắt lẻ nhỏ nhất có khả năng thông qua ít nhất là 1 thì $y$ nằm trong khối đa diện. Nếu không, ta có một bất đẳng thức bị vi phạm. Cách này giải bài toán tách (@def:pldy-separation-problem) trong thời gian đa thức. Mọi bất đẳng thức đều có các hệ số 0 và 1. Vậy @thm:pldy-gls nói rằng có thể tìm một cặp ghép hoàn hảo rẻ nhất trong thời gian đa thức từ định lý Edmonds và các luồng. Thuật toán của Chương 5 nhanh hơn.
 
 Hai định lý kia có cùng một hệ quả.
 

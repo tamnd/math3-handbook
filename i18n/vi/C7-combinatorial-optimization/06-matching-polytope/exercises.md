@@ -31,7 +31,7 @@ Chứng minh rằng mỗi ma trận ngẫu nhiên kép cỡ $n \times n$ là m�
 :::
 
 ::: exercise exr:mpol-regular {level=2}
-Cho $r \ge 1$, cho $G$ là một đồ thị không có khuyên trong đó mỗi đỉnh có $r$ cạnh, và cho số đỉnh là chẵn. Giả sử mỗi lát cắt $\delta(U)$ có $\lvert U \rvert$ lẻ có ít nhất $r$ cạnh. Chứng minh rằng mỗi cạnh của $G$ nằm trong một cặp ghép hoàn hảo.
+Cho $r \ge 1$, và cho $G$ là một đồ thị không có khuyên, trong đó mỗi đỉnh có $r$ cạnh và số đỉnh là chẵn. Giả sử mỗi lát cắt $\delta(U)$ có $\lvert U \rvert$ lẻ có ít nhất $r$ cạnh. Chứng minh rằng mỗi cạnh của $G$ nằm trong một cặp ghép hoàn hảo.
 :::
 
 ::: exercise exr:mpol-cubic {level=2}
@@ -43,15 +43,15 @@ Cho $G$ là một đồ thị không có khuyên, và cho $x$ là một góc c�
 :::
 
 ::: exercise exr:mpol-two-forms {level=2}
-1. Cho $x(\delta(v)) = 1$ với mỗi đỉnh $v$, và cho $U$ là một tập lẻ. Chứng minh rằng $x(\delta(U)) \ge 1$ đúng khi và chỉ khi $x(E[U]) \le \frac12(\lvert U \rvert - 1)$.
-2. Bây giờ chỉ cho $x \ge 0$ và $x(\delta(v)) \le 1$. Bất đẳng thức nào trong hai bất đẳng thức suy ra bất đẳng thức kia? Đưa ra một phản ví dụ cho chiều ngược lại.
+1. Giả sử $x(\delta(v)) = 1$ với mỗi đỉnh $v$, và $U$ là một tập lẻ. Chứng minh rằng $x(\delta(U)) \ge 1$ đúng khi và chỉ khi $x(E[U]) \le \frac12(\lvert U \rvert - 1)$.
+2. Bây giờ chỉ giả sử $x \ge 0$ và $x(\delta(v)) \le 1$. Bất đẳng thức nào trong hai bất đẳng thức suy ra bất đẳng thức kia? Đưa ra một phản ví dụ cho chiều ngược lại.
 :::
 
 ::: exercise exr:mpol-edge-cover {level=2}
 Cho $G$ là một đồ thị không có khuyên trong đó mỗi đỉnh có một cạnh. *Đa diện phủ cạnh* là bao lồi của các vectơ $\chi^F$ của mọi [[edge-cover|phủ cạnh]] $F$ (@def:gmat-edge-cover).
 
 1. Chứng minh rằng mỗi điểm của nó thỏa $0 \le x_e \le 1$ và, với mỗi tập lẻ $U$, $x(E[U]) + x(\delta(U)) \ge \frac12 (\lvert U \rvert + 1)$.
-2. Cho $G$ là đồ thị hai phía. Chứng minh rằng $0 \le x_e \le 1$ và $x(\delta(v)) \ge 1$ với mỗi $v$ mô tả khối đa diện này.
+2. Giả sử $G$ là đồ thị hai phía. Chứng minh rằng $0 \le x_e \le 1$ và $x(\delta(v)) \ge 1$ với mỗi $v$ mô tả khối đa diện này.
 3. Chứng minh rằng với một tam giác, hệ của phần 1 mô tả khối đa diện này. Tập lẻ $V$ cắt bỏ góc nào?
 
 (Hệ của phần 1 đúng với mỗi đồ thị [@schrijver2003, Chapter 27].)
@@ -66,7 +66,7 @@ Chứng minh bổ đề cô lập của Mục 6.9. Với một phần tử $e$, 
 :::
 
 ::: exercise exr:mpol-join-from-matching {level=3}
-Suy ra @thm:mpol-t-join từ @thm:mpol-edmonds. Cho $x$ thỏa @eq:mpol-join-system, và cho $N \ge 4$ là một số chẵn có $x_e \le N/16$ với mỗi $e$. Thay mỗi cạnh $uv$ bằng $N$ cạnh giữa các đỉnh mới, đôi một không có đầu chung. Với mỗi đỉnh $v$ của $G$, cho $C_v$ là tập các đầu mới tại $v$, và thêm một đỉnh $v^*$ nếu $v \in T$. Nối hai đỉnh bất kỳ của $C_v$ với nhau. Gọi đồ thị mới là $G'$.
+Suy ra @thm:mpol-t-join từ @thm:mpol-edmonds. Giả sử $x$ thỏa @eq:mpol-join-system, và $N \ge 4$ là một số chẵn có $x_e \le N/16$ với mỗi $e$. Thay mỗi cạnh $uv$ bằng $N$ cạnh giữa các đỉnh mới, đôi một không có đầu chung. Với mỗi đỉnh $v$ của $G$, gọi $C_v$ là tập các đầu mới tại $v$, và thêm một đỉnh $v^*$ nếu $v \in T$. Nối hai đỉnh bất kỳ của $C_v$ với nhau. Gọi đồ thị mới là $G'$.
 
 1. Chứng minh rằng mỗi cặp ghép hoàn hảo của $G'$ cho một $T$-nối $J$ của $G$, sao cho mỗi cạnh của $J$ có ít nhất một trong $N$ bản sao của nó nằm trong cặp ghép.
 2. Cho mỗi bản sao của $e$ giá trị $x_e / N$. Tìm các giá trị dương cho các cạnh bên trong $C_v$ sao cho tổng tại mỗi đỉnh của $G'$ là 1. (Hãy thử $\alpha + \beta_p + \beta_q$ cho cạnh $pq$.)
@@ -80,12 +80,12 @@ Các tổng lấy trên các đỉnh kề $j$ của $i$ và của $k$. Chứng m
 :::
 
 ::: exercise exr:mpol-general-facets {level=4 source=pulleyblankedmonds1974}
-Chứng minh @thm:mpol-general-facets cho một đồ thị $G$ không có khuyên và không có cạnh song song. Hãy dùng việc $\operatorname{M}(G)$ có số chiều $\lvert E \rvert$. Do đó một mặt tối đa chỉ có một bất đẳng thức, sai khác một thừa số, và tổng của hai bất đẳng thức luôn đúng mà không phải là bội của tổng ấy thì không cho mặt tối đa nào.
+Chứng minh @thm:mpol-general-facets cho một đồ thị $G$ không có khuyên và không có cạnh song song. Hãy dùng việc $\operatorname{M}(G)$ có số chiều $\lvert E \rvert$. Do đó một mặt tối đa chỉ có một bất đẳng thức, sai khác một thừa số, và tổng của hai bất đẳng thức luôn đúng không cho mặt tối đa nào, nếu hai bất đẳng thức ấy không phải là bội của tổng.
 
 1. Chứng minh rằng $x_e \ge 0$ luôn cho một mặt tối đa.
 2. Chứng minh rằng $x(\delta(v)) \le 1$ cho một mặt tối đa đúng với các đỉnh và các cạnh trong ý 2 của định lý.
-3. Cho bất đẳng thức bông hoa của $U$ với $\lvert U \rvert \ge 3$ cho một mặt tối đa không được cho bởi một đỉnh. Chứng minh rằng $G[U]$ là tới hạn nhân tử và vẫn liên thông khi bỏ đi một đỉnh bất kỳ.
-4. Bây giờ cho $H = G[U]$ có cả hai tính chất này, và cho $ax = \beta$ đúng với mọi cặp ghép trên mặt ấy. Chứng minh rằng $a_f = 0$ với mỗi $f \notin E[U]$. Chứng minh rằng $a_{px} = a_{pz}$ nếu có một cặp ghép có $\frac12(\lvert U \rvert - 1)$ cạnh trong $H$ bỏ sót $x$ và chứa $pz$, trong đó $px$ là một cạnh của $H$.
+3. Giả sử bất đẳng thức bông hoa của $U$ với $\lvert U \rvert \ge 3$ cho một mặt tối đa không được cho bởi một đỉnh. Chứng minh rằng $G[U]$ là tới hạn nhân tử và vẫn liên thông khi bỏ đi một đỉnh bất kỳ.
+4. Bây giờ giả sử $H = G[U]$ có cả hai tính chất này, và $ax = \beta$ đúng với mọi cặp ghép trên mặt ấy. Chứng minh rằng $a_f = 0$ với mỗi $f \notin E[U]$. Chứng minh rằng $a_{px} = a_{pz}$ nếu có một cặp ghép có $\frac12(\lvert U \rvert - 1)$ cạnh trong $H$ bỏ sót $x$ và chứa $pz$, trong đó $px$ là một cạnh của $H$.
 5. Giả sử không phải mọi cạnh của $H$ tại $p$ đều có cùng một $a$. Tách $p$ thành hai đỉnh, một đỉnh có các cạnh mang một giá trị và đỉnh kia có các cạnh còn lại. Dùng công thức Tutte-Berge để tìm ra mâu thuẫn, và hoàn thành chứng minh.
 :::
 

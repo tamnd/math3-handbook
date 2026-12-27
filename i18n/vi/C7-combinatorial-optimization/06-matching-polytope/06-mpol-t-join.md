@@ -33,7 +33,7 @@ Vậy nếu $x$ thỏa hệ này và $c \ge 0$ thì có một $T$-nối $J$ có 
 Nếu một thành phần của $G$ có tập đỉnh $K$ và $\lvert K \cap T \rvert$ lẻ thì không có $T$-nối nào. Khi đó hệ cũng không có nghiệm, vì nó chứa $0 = x(\delta(K)) \ge 1$. Nếu $T$ rỗng thì tập rỗng là một $T$-nối, và cả hai tập đều là $\mathbb{R}^E_{\ge 0}$.
 
 ::: proof
-Cho $R(G, T)$ là tập nghiệm của @eq:mpol-join-system. Theo @eq:mpol-join-cut, nó chứa tập đa diện $T$-nối. Với bao hàm còn lại, cho $R(G, T)$ khác rỗng. Nó là tổng của bao lồi của hữu hạn điểm và một nón trong $\mathbb{R}^E_{\ge 0}$ (@thm:lpsx-minkowski-weyl). Lấy ít điểm nhất có thể. Khi đó mỗi điểm trong số đó là một góc: một điểm ở giữa hai điểm khác của $R(G, T)$ có thể được bỏ đi, vì nón không chứa đường thẳng nào. Vậy với mỗi góc $x$, chỉ cần tìm một tổ hợp lồi $p \le x$ của các $T$-nối. Ta dùng quy nạp theo $\lvert V \rvert + \lvert E \rvert$. Lưu ý rằng $\lvert T \rvert$ chẵn, vì $x(\delta(V)) = 0$.
+Gọi $R(G, T)$ là tập nghiệm của @eq:mpol-join-system. Theo @eq:mpol-join-cut, nó chứa tập đa diện $T$-nối. Với bao hàm còn lại, giả sử $R(G, T)$ khác rỗng. Nó là tổng của bao lồi của hữu hạn điểm và một nón trong $\mathbb{R}^E_{\ge 0}$ (@thm:lpsx-minkowski-weyl). Lấy ít điểm nhất có thể. Khi đó mỗi điểm trong số đó là một góc: một điểm ở giữa hai điểm khác của $R(G, T)$ có thể được bỏ đi, vì nón không chứa đường thẳng nào. Vậy với mỗi góc $x$, chỉ cần tìm một tổ hợp lồi $p \le x$ của các $T$-nối. Ta dùng quy nạp theo $\lvert V \rvert + \lvert E \rvert$. Lưu ý rằng $\lvert T \rvert$ chẵn, vì $x(\delta(V)) = 0$.
 
 *Trường hợp 1: có một $x_e = 0$.* Xóa $e$, và dùng giả thiết quy nạp.
 
@@ -43,7 +43,7 @@ Cho $R(G, T)$ là tập nghiệm của @eq:mpol-join-system. Theo @eq:mpol-join-
 
 Giả sử $l = k$. Khi đó cả $k$ hình sao đều chặt và độc lập, và mọi đỉnh đều nằm trong $T$. Nếu có một đỉnh chỉ có một cạnh $uv$ thì $x_{uv} = 1$, và hình sao của $u$ sẽ không có cạnh nào khác. Thành phần này sẽ là một cạnh duy nhất với $l = k - 1$. Vậy mọi đỉnh có hai cạnh, và thành phần này là một chu trình. Độ dài của nó chẵn, vì nó chứa một số chẵn đỉnh của $T$. Nhưng khi đó các phương trình của nó phụ thuộc nhau, như trong chứng minh của @thm:mpol-edmonds. Vậy $l = k$ là không thể.
 
-Do đó mỗi thành phần là một cây. Cho $J$ là tập mọi cạnh $e$ mà khi bỏ đi thì cây chứa nó bị chia thành hai phần, mỗi phần có một số lẻ đỉnh của $T$. Lát cắt của một phần như thế là $\{e\}$, nên $x_e \ge 1$. Ta được $\chi^J \le x$. Hơn nữa $J$ là một $T$-nối. Tại một đỉnh $v$, các nhánh gộp lại chứa mọi đỉnh của $T$ trong cây, có thể trừ $v$. Số đỉnh này lẻ khi và chỉ khi $v \in T$. Vậy số nhánh có một số lẻ đỉnh của $T$ là lẻ khi và chỉ khi $v \in T$.
+Do đó mỗi thành phần là một cây. Gọi $J$ là tập mọi cạnh $e$ mà khi bỏ đi thì cây chứa nó bị chia thành hai phần, mỗi phần có một số lẻ đỉnh của $T$. Lát cắt của một phần như thế là $\{e\}$, nên $x_e \ge 1$. Ta được $\chi^J \le x$. Hơn nữa $J$ là một $T$-nối. Tại một đỉnh $v$, các nhánh gộp lại chứa mọi đỉnh của $T$ trong cây, có thể trừ $v$. Số đỉnh này lẻ khi và chỉ khi $v \in T$. Vậy số nhánh có một số lẻ đỉnh của $T$ là lẻ khi và chỉ khi $v \in T$.
 
 Với khẳng định cuối cùng, $cx \ge cp$ vì $c \ge 0$, và $cp$ là một trung bình của các chi phí $c(J)$. Vậy có một $J$ trong tổ hợp lồi có chi phí nhiều nhất là $cx$.
 :::
