@@ -1,0 +1,11 @@
+key: openai2026k3
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Every complex K3 surface is Oka
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Every-complex-K3-surface-is-Oka-September-23-2026/paper.pdf
+open: true
+note: Claims that every complex K3 surface is an Oka manifold. Not refereed.

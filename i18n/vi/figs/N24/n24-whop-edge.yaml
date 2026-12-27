@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-whop-edge.py in Vietnamese.
+alt:
+  n24-whop-edge: "Một đường cong theo x từ 0 đến 10. Đường cong bắt đầu ở độ cao 2 tại x = 0, lúc đầu tăng nhanh rồi tăng chậm, và đến gần một đường nằm ngang nét đứt ở độ cao 4. Tại x = 2, độ cao là 3.26."
