@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bây giờ sáu người chơi có thể ghép cặp tùy ý, nên đồ thị là $K_6$. Có $5 \cdot 3 \cdot 1 = 15$ cặp ghép hoàn hảo. Bao nhiêu trong số đó tránh cặp 12? Cặp 12 nằm trong ba cặp ghép, mỗi cặp ghép ứng với một cách ghép bốn người chơi còn lại. Vậy có 12 cặp ghép tránh nó. Bao nhiêu cặp ghép có đúng một cạnh giữa $\{1, 2, 3\}$ và $\{4, 5, 6\}$? Có $3 \cdot 3 = 9$ cách chọn cạnh này; khi đó hai cạnh kia đã được xác định. Sáu cặp ghép còn lại có ba cạnh như thế.
 
-Vậy bất đẳng thức $x_{12} \ge 0$ chặt tại 12 góc của $\operatorname{PM}(K_6)$, và bất đẳng thức lát cắt lẻ của $\{1, 2, 3\}$ chặt tại 9 góc. Các mặt này có đủ lớn để là mặt tối đa không? Trước hết ta cần số chiều của khối đa diện.
+Vậy bất đẳng thức $x_{12} \ge 0$ chặt tại 12 góc của $\operatorname{PM}(K_6)$, và bất đẳng thức lát cắt lẻ của $\{1, 2, 3\}$ chặt tại 9 góc. Các mặt này có đủ lớn để là mặt tối đa không? Trước hết ta cần số chiều của đa diện lồi.
 
 ::: proposition prop:mpol-dimension (Số chiều) {lean="none: Mathlib không có đa diện lồi của các cặp ghép"}
 Cho $n \ge 4$ là số chẵn. Khi đó $\dim \operatorname{PM}(K_n) = \binom n2 - n$.
@@ -38,7 +38,7 @@ Theo @thm:mpol-edmonds, các phương trình và các bất đẳng thức của
 
 Gọi $r$ là một trong các bất đẳng thức và $F$ là mặt của nó. Ta chứng minh hai khẳng định.
 
-*Khẳng định 1: $n$ phương trình và phương trình của $r$ là độc lập.* Giả sử tổ hợp với các hệ số $\alpha_v$ của các đỉnh và $\beta$ của $r$ bằng 0. Nếu $r$ là $x_{ab} \ge 0$, hãy nhìn các cạnh khác $ab$. Có ít nhất ba đỉnh ngoài $a$ và $b$, và như trước, mọi $\alpha_v$ của các đỉnh này đều bằng 0. Khi đó cũng có $\alpha_a = \alpha_b = 0$, nhờ một cạnh tới một đỉnh thứ ba, và $\beta = 0$. Nếu $r$ thuộc về lát cắt của $U$, hãy nhìn các cạnh bên trong $U$. Vì $\lvert U \rvert \ge 3$, mọi $\alpha_v$ có $v \in U$ đều bằng 0. Điều tương tự đúng với $V \setminus U$, và do đó $\beta = 0$.
+*Khẳng định 1: $n$ phương trình và phương trình của $r$ là độc lập.* Giả sử tổ hợp với các hệ số $\alpha_v$ của các đỉnh và $\beta$ của $r$ bằng 0. Nếu $r$ là $x_{ab} \ge 0$, hãy xét các cạnh khác $ab$. Có ít nhất ba đỉnh ngoài $a$ và $b$, và như trước, mọi $\alpha_v$ của các đỉnh này đều bằng 0. Khi đó cũng có $\alpha_a = \alpha_b = 0$, nhờ một cạnh tới một đỉnh thứ ba, và $\beta = 0$. Nếu $r$ thuộc về lát cắt của $U$, hãy xét các cạnh bên trong $U$. Vì $\lvert U \rvert \ge 3$, mọi $\alpha_v$ có $v \in U$ đều bằng 0. Điều tương tự đúng với $V \setminus U$, và do đó $\beta = 0$.
 
 *Khẳng định 2: với mỗi bất đẳng thức $s$ khác trong hai danh sách, có một cặp ghép hoàn hảo nằm trên $F$ mà tại đó $s$ không chặt.* Khi đó, tại trung bình của mọi cặp ghép hoàn hảo trên $F$, mọi bất đẳng thức khác đều không chặt. Vậy trên $F$, chỉ có các phương trình và $r$ luôn luôn chặt. Theo Khẳng định 1 và @lem:pldy-dimension, số chiều của $F$ là $\binom n2 - n - 1$, và $F$ là một mặt tối đa. Từ đó cũng suy ra $s$ có một mặt khác với mặt của $r$.
 

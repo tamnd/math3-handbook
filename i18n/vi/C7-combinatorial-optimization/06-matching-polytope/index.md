@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Sáu người chơi lập thành ba cặp cho một buổi tối chơi quần vợt. Các người chơi $a, b, c$ sống ở một thị trấn, còn $d, e, f$ sống ở một thị trấn khác. Một cặp gồm hai người cùng thị trấn trả 1 euro tiền xe. Giữa hai thị trấn, chỉ có thể có các cặp $ad$, $be$ và $cf$, và mỗi cặp này trả 10 euro. Ba cặp trả tổng cộng bao nhiêu? Một chương trình máy tính có một ẩn cho mỗi cặp trả lời là 3 euro. Nó cho mỗi cặp trong sáu cặp cùng thị trấn giá trị $\frac12$, như trong @fig:mpol-opening. Khi đó mỗi người chơi có hai nửa của hai bạn cặp. Nhưng ba cặp thật tốn ít nhất 12 euro.
+Sáu người chơi lập thành ba cặp cho một buổi tối chơi quần vợt. Các người chơi $a, b, c$ sống ở một thị trấn, còn $d, e, f$ sống ở một thị trấn khác. Một cặp gồm hai người cùng thị trấn trả 1 euro tiền xe. Giữa hai thị trấn, chỉ có thể có các cặp $ad$, $be$ và $cf$, và mỗi cặp này trả 10 euro. Ba cặp trả tổng cộng bao nhiêu? Một chương trình máy tính có một ẩn cho mỗi cặp trả lời là 3 euro. Nó cho mỗi cặp trong sáu cặp cùng thị trấn giá trị $\frac12$, như trong @fig:mpol-opening. Khi đó mỗi người chơi có hai bạn cặp, mỗi bạn một nửa. Nhưng ba cặp có thật thì tốn ít nhất 12 euro.
 
 ::: figure fig:mpol-opening {fig=c7-mpol-opening width=0.8}
 Hai tam giác, được nối với nhau bằng ba cạnh. Mỗi cạnh nét liền có giá trị 1/2 và chi phí 1. Mỗi cạnh nét chấm có giá trị 0 và chi phí 10. Các giá trị tại mỗi đỉnh có tổng 1. Đường nét đứt là lát cắt giữa hai tam giác, và các giá trị trên đó có tổng 0.

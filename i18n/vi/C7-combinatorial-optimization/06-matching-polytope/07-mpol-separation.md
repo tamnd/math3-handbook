@@ -1,12 +1,12 @@
 ---
 title: "Tìm một lát cắt lẻ bị vi phạm"
 source: content/C7-combinatorial-optimization/06-matching-polytope/07-mpol-separation.md
-source_hash: "d121c062"
+source_hash: "1be25ba0"
 translator: agent
 reviewed_by: ""
 ---
 
-Một chương trình cho sáu đỉnh $0, \dots, 5$ các giá trị sau. Mọi cạnh khác có giá trị 0.
+Một chương trình cho các cạnh giữa sáu đỉnh $0, \dots, 5$ các giá trị sau. Mọi cạnh khác có giá trị 0.
 
 | cạnh | 01 | 02 | 12 | 03 | 24 | 34 | 35 | 45 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -61,12 +61,12 @@ Bên trái: điểm của mục này, với các giá trị tính theo phần m�
 
 ## Kết quả này cho ta điều gì
 
-Cho $y \in \mathbb{Q}^E$ là một điểm, và giả sử $n$ chẵn. Để tách $y$ khỏi $\operatorname{PM}(G)$, trước hết kiểm tra $y \ge 0$ và các phương trình của các đỉnh. Nếu chúng đúng, chạy @alg:mpol-odd-cut với $u = y$ và $T = V$. Nếu lát cắt lẻ nhỏ nhất có khả năng thông qua ít nhất là 1 thì $y$ nằm trong khối đa diện. Nếu không, ta có một bất đẳng thức bị vi phạm. Cách này giải bài toán tách (@def:pldy-separation-problem) trong thời gian đa thức. Mọi bất đẳng thức đều có các hệ số 0 và 1. Vậy @thm:pldy-gls nói rằng có thể tìm một cặp ghép hoàn hảo rẻ nhất trong thời gian đa thức từ định lý Edmonds và các luồng. Thuật toán của Chương 5 nhanh hơn.
+Cho $y \in \mathbb{Q}^E$ là một điểm, và giả sử $n$ chẵn. Để tách $y$ khỏi $\operatorname{PM}(G)$, trước hết kiểm tra $y \ge 0$ và các phương trình của các đỉnh. Nếu chúng đúng, chạy @alg:mpol-odd-cut với $u = y$ và $T = V$. Nếu lát cắt lẻ nhỏ nhất có khả năng thông qua ít nhất là 1 thì $y$ nằm trong đa diện lồi. Nếu không, ta có một bất đẳng thức bị vi phạm. Cách này giải bài toán tách (@def:pldy-separation-problem) trong thời gian đa thức. Mọi bất đẳng thức đều có các hệ số 0 và 1. Vậy @thm:pldy-gls nói rằng có thể tìm một cặp ghép hoàn hảo rẻ nhất trong thời gian đa thức từ định lý Edmonds và các luồng. Thuật toán của Chương 5 nhanh hơn.
 
-Hai định lý kia có cùng một hệ quả.
+Hai định lý kia cũng có hệ quả như vậy.
 
 - Với tập đa diện $T$-nối có $\lvert T \rvert$ chẵn, kiểm tra $y \ge 0$, rồi dùng thuật toán với tập $T$. Nếu $T$ rỗng thì phép kiểm tra thứ nhất là đủ.
-- Với đa diện cặp ghép, kiểm tra $y \ge 0$ và các đỉnh, rồi dựng điểm $\widehat y$ trên hai bản như trong chứng minh của @thm:mpol-matching-polytope. Nếu một tập lẻ $W = A \cup B'$ có lát cắt nhỏ hơn 1 thì theo chứng minh, tập lẻ trong hai tập $A \setminus B$ và $B \setminus A$ vi phạm bất đẳng thức bông hoa của nó.
+- Với đa diện cặp ghép, kiểm tra $y \ge 0$ và các bất đẳng thức của các đỉnh, rồi dựng điểm $\widehat y$ trên hai bản như trong chứng minh của @thm:mpol-matching-polytope. Nếu một tập lẻ $W = A \cup B'$ có lát cắt nhỏ hơn 1 thì theo chứng minh, tập lẻ trong hai tập $A \setminus B$ và $B \setminus A$ vi phạm bất đẳng thức bông hoa của nó.
 
 ::: pitfall pit:mpol-terminals (Có các nhãn đúng là chưa đủ)
 Trong hình lăng trụ với $1/3$ trên mỗi cạnh, một lát cắt nhỏ nhất giữa hai đỉnh bất kỳ có khả năng thông qua $1$. Vậy đường đi $a, b, c, d, e, f$ với nhãn $1$ trên mỗi cạnh cho số đúng với mỗi cặp. Nhưng nó không phải là cây Gomory-Hu: cạnh $bc$ của nó tách tập $\{a, b\}$ ra, và $u(\delta(\{a, b\})) = 4/3$. Với $T = \{b, c\}$, cạnh này là cạnh lẻ duy nhất, và tập của nó không phải là một lát cắt lẻ nhỏ nhất. Chứng minh cần điều sau: mỗi cạnh của cây cho một lát cắt có khả năng thông qua bằng nhãn của nó.
@@ -75,6 +75,6 @@ Trong hình lăng trụ với $1/3$ trên mỗi cạnh, một lát cắt nhỏ n
 ::: check chk:mpol-separation
 1. Trong ví dụ, cho $T = \{0, 5\}$. Những cạnh nào của cây chia $T$ thành hai phần lẻ? Lát cắt nhỏ nhất như thế là gì?
 2. Vì sao định lý cần $u \ge 0$?
-3. Một cây chỉ có các nhãn ít nhất là 1. Khi đó $x$ có nằm trong khối đa diện không, nếu các phương trình đúng? Một điểm của khối đa diện có nhất thiết có một cây với các nhãn ít nhất là 1 không?
-4. Các phương trình của các đỉnh đúng. Vì sao một cây cho nhiều nhất $n - 3$ lát cắt lẻ bị vi phạm?
+3. Một cây chỉ có các nhãn ít nhất là 1. Khi đó $x$ có nằm trong đa diện lồi không, nếu các phương trình đúng? Một điểm của đa diện lồi có nhất thiết có một cây với các nhãn ít nhất là 1 không?
+4. Giả sử các phương trình của các đỉnh đều đúng. Vì sao một cây cho nhiều nhất $n - 3$ lát cắt lẻ bị vi phạm?
 :::

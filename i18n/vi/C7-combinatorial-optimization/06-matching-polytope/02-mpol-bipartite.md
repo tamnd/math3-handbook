@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ba người đầu bếp chia nhau ba việc trong một ngày. Hàng $i$ của ma trận cho biết người đầu bếp $i$ dành phần nào của ngày cho mỗi việc:
+Ba người đầu bếp chia nhau ba việc trong một ngày. Hàng $i$ của ma trận cho biết người đầu bếp $i$ dành bao nhiêu phần của ngày cho mỗi việc:
 $$ A = \frac16 \begin{pmatrix} 3 & 2 & 1 \\ 0 & 4 & 2 \\ 3 & 0 & 3 \end{pmatrix} . $$ {#eq:mpol-cooks}
 Mỗi hàng có tổng 1, nên mỗi người đầu bếp làm việc cả ngày. Mỗi cột có tổng 1, nên mỗi việc được làm suốt cả ngày. Có kế hoạch nào mà tại mỗi thời điểm, mỗi người đầu bếp có một việc và mỗi việc có một người đầu bếp không? Hãy thử tìm một kế hoạch như thế với các phần sáu của ngày trước khi đọc tiếp.
 
@@ -31,9 +31,9 @@ Cho $n \ge 1$. Tập $D_n$ các ma trận ngẫu nhiên kép cỡ $n \times n$ l
 ::: proof
 Tập $D_n$ là một tập đa diện trong $\mathbb{R}^{n \times n}$. Nó nằm trong khối lập phương gồm mọi ma trận có các phần tử từ 0 đến 1, và các điểm nguyên của nó là các ma trận hoán vị. Theo @cor:pldy-right-system, chỉ cần chứng minh rằng mỗi góc của $D_n$ là một ma trận nguyên. Ta dùng quy nạp theo $n$. Với $n = 1$, ma trận duy nhất là $(1)$.
 
-Giả sử $n \ge 2$, và $A$ là một góc. Theo @prop:cvxs-extreme-active, có $n^2$ ràng buộc độc lập tuyến tính chặt tại $A$. Hệ $2n$ phương trình của các hàng và các cột có hạng nhiều nhất là $2n - 1$, vì tổng của các phương trình hàng bằng tổng của các phương trình cột. Vậy ít nhất $n^2 - 2n + 1$ ràng buộc chặt có dạng $a_{ij} = 0$. Do đó $A$ có nhiều nhất $2n - 1$ phần tử dương.
+Giả sử $n \ge 2$, và $A$ là một góc. Theo @prop:cvxs-extreme-active, có $n^2$ ràng buộc độc lập tuyến tính và chặt tại $A$. Hệ $2n$ phương trình của các hàng và các cột có hạng nhiều nhất là $2n - 1$, vì tổng của các phương trình hàng bằng tổng của các phương trình cột. Vậy ít nhất $n^2 - 2n + 1$ ràng buộc chặt có dạng $a_{ij} = 0$. Do đó $A$ có nhiều nhất $2n - 1$ phần tử dương.
 
-Mỗi hàng trong $n$ hàng có một phần tử dương. Nếu hàng nào cũng có hai phần tử dương thì có ít nhất $2n$ phần tử dương. Vậy có một hàng $i$ chỉ có một phần tử dương $a_{ij}$, và phần tử này bằng 1. Phần còn lại của cột $j$ bằng 0. Xóa hàng $i$ và cột $j$. Ta còn lại một ma trận ngẫu nhiên kép $A'$. Nó là một góc của $D_{n-1}$. Thật vậy, nếu $A'$ là trung điểm của hai ma trận khác trong tập này, thì ta có thể đặt lại hàng và cột ấy vào cả hai, và $A$ sẽ không phải là một góc. Theo giả thiết quy nạp, $A'$ là một ma trận nguyên, và $A$ cũng vậy.
+Mỗi hàng trong $n$ hàng có ít nhất một phần tử dương. Nếu hàng nào cũng có ít nhất hai phần tử dương thì có ít nhất $2n$ phần tử dương. Vậy có một hàng $i$ chỉ có một phần tử dương $a_{ij}$, và phần tử này bằng 1. Phần còn lại của cột $j$ bằng 0. Xóa hàng $i$ và cột $j$. Ta còn lại một ma trận ngẫu nhiên kép $A'$. Nó là một góc của $D_{n-1}$. Thật vậy, nếu $A'$ là trung điểm của hai ma trận khác trong tập này, thì ta có thể đặt lại hàng và cột ấy vào cả hai, và $A$ sẽ không phải là một góc. Theo giả thiết quy nạp, $A'$ là một ma trận nguyên, và $A$ cũng vậy.
 :::
 
 Đây là **định lý Birkhoff-von Neumann**. Nó còn cho một thuật toán. Chương trình tìm một hoán vị $\pi$ mà mọi vị trí của nó đều có phần tử dương. Nó trừ đi ma trận hoán vị ấy với trọng số là phần tử nhỏ nhất trong các phần tử này, và lặp lại việc đó với phần còn lại.

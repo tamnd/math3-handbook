@@ -20,7 +20,7 @@ và số này lẻ, nên ít nhất là 1. @fig:mpol-t-join cho thấy một lá
 Một $T$-nối trong một lưới, vẽ đậm. Các hình vuông tô kín là các đỉnh của $T$. Đường nét đứt đi vòng quanh một tập $U$ có ba đỉnh của $T$.
 :::
 
-Trong các $T$-nối, ta tìm một tập rẻ nhất với các chi phí $c \ge 0$. Một tập cạnh lớn hơn không gây hại gì, nên ta mô tả mọi điểm nằm trên các tổ hợp lồi của các $T$-nối. **Tập đa diện T-nối** là tập
+Trong các $T$-nối, ta tìm một tập rẻ nhất với các chi phí $c \ge 0$. Một tập cạnh lớn hơn không gây hại gì, nên ta mô tả mọi điểm nằm phía trên các tổ hợp lồi của các $T$-nối. **Tập đa diện T-nối** là tập
 $$ \operatorname{conv} \{ \chi^J : J \text{ là một } T\text{-nối} \} + \mathbb{R}^E_{\ge 0} . $$ {#eq:mpol-join-polyhedron}
 Nó gồm mọi $x$ mà có một tổ hợp lồi $p$ của các $T$-nối với $p \le x$.
 
@@ -37,9 +37,9 @@ Gọi $R(G, T)$ là tập nghiệm của @eq:mpol-join-system. Theo @eq:mpol-joi
 
 *Trường hợp 1: có một $x_e = 0$.* Xóa $e$, và dùng giả thiết quy nạp.
 
-*Trường hợp 2: mọi $x_e$ đều dương, và $x(\delta(U)) = 1$ với một $T$-lát cắt nào đó có ít nhất hai đỉnh ở mỗi phía.* Co $V \setminus U$ thành một đỉnh $z$, và đưa $z$ vào tập mới $T_1 = (T \cap U) \cup \{z\}$. Như trong chứng minh của @thm:mpol-edmonds, các giá trị trên $E[U] \cup \delta(U)$ tạo thành một điểm của $R(G_1, T_1)$. Theo giả thiết quy nạp, nó nằm trên một tổ hợp lồi $\sum_J \lambda_J \chi^J$ của các $T_1$-nối. Mỗi $J$ có một số lẻ cạnh tại $z$, tức là ít nhất một cạnh, và $1 \le \sum_J \lambda_J \lvert J \cap \delta(U) \rvert \le x(\delta(U)) = 1$. Vậy mỗi $J$ có trọng số dương có đúng một cạnh trong $\delta(U)$, và tổ hợp lồi này có giá trị $x_f$ tại mỗi $f \in \delta(U)$. Điều tương tự đúng ở phía kia với các tập $J'$ và các trọng số $\mu_{J'}$. Nếu $J$ và $J'$ có chung cạnh $f \in \delta(U)$ thì $J \cup J'$ là một $T$-nối của $G$, vì tại mỗi đỉnh nó có bậc của $J$ hoặc của $J'$. Với các trọng số $\lambda_J \mu_{J'} / x_f$, các $T$-nối này tạo thành một tổ hợp lồi nằm dưới $x$, như trong @eq:mpol-glue.
+*Trường hợp 2: mọi $x_e$ đều dương, và $x(\delta(U)) = 1$ với một $T$-lát cắt nào đó có ít nhất hai đỉnh ở mỗi phía.* Co $V \setminus U$ thành một đỉnh $z$, và đưa $z$ vào tập mới $T_1 = (T \cap U) \cup \{z\}$. Như trong chứng minh của @thm:mpol-edmonds, các giá trị trên $E[U] \cup \delta(U)$ tạo thành một điểm của $R(G_1, T_1)$. Theo giả thiết quy nạp, nó nằm phía trên một tổ hợp lồi $\sum_J \lambda_J \chi^J$ của các $T_1$-nối. Mỗi $J$ có một số lẻ cạnh tại $z$, tức là ít nhất một cạnh, và $1 \le \sum_J \lambda_J \lvert J \cap \delta(U) \rvert \le x(\delta(U)) = 1$. Vậy mỗi $J$ có trọng số dương có đúng một cạnh trong $\delta(U)$, và tổ hợp lồi này có giá trị $x_f$ tại mỗi $f \in \delta(U)$. Điều tương tự đúng ở phía kia với các tập $J'$ và các trọng số $\mu_{J'}$. Nếu $J$ và $J'$ có chung cạnh $f \in \delta(U)$ thì $J \cup J'$ là một $T$-nối của $G$, vì tại mỗi đỉnh nó có bậc của $J$ hoặc của $J'$. Với các trọng số $\lambda_J \mu_{J'} / x_f$, các $T$-nối này tạo thành một tổ hợp lồi nằm phía dưới $x$, như trong @eq:mpol-glue.
 
-*Trường hợp 3: không rơi vào hai trường hợp trên.* Khi đó mỗi $T$-lát cắt chặt là hình sao của một đỉnh của $T$. Vì $x$ là một góc, có $\lvert E \rvert$ hình sao chặt độc lập. Hãy nhìn một thành phần của $G$ có $k$ đỉnh và $l$ cạnh. Nó chứa $l$ hình sao trong số này, nên $k - 1 \le l \le k$.
+*Trường hợp 3: không rơi vào hai trường hợp trên.* Khi đó mỗi $T$-lát cắt chặt là hình sao của một đỉnh của $T$. Vì $x$ là một góc, có $\lvert E \rvert$ hình sao chặt độc lập. Hãy xét một thành phần của $G$ có $k$ đỉnh và $l$ cạnh. Nó chứa $l$ hình sao trong số này, nên $k - 1 \le l \le k$.
 
 Giả sử $l = k$. Khi đó cả $k$ hình sao đều chặt và độc lập, và mọi đỉnh đều nằm trong $T$. Nếu có một đỉnh chỉ có một cạnh $uv$ thì $x_{uv} = 1$, và hình sao của $u$ sẽ không có cạnh nào khác. Thành phần này sẽ là một cạnh duy nhất với $l = k - 1$. Vậy mọi đỉnh có hai cạnh, và thành phần này là một chu trình. Độ dài của nó chẵn, vì nó chứa một số chẵn đỉnh của $T$. Nhưng khi đó các phương trình của nó phụ thuộc nhau, như trong chứng minh của @thm:mpol-edmonds. Vậy $l = k$ là không thể.
 
@@ -49,13 +49,13 @@ Với khẳng định cuối cùng, $cx \ge cp$ vì $c \ge 0$, và $cp$ là mộ
 :::
 
 ::: example ex:mpol-join-k4 (Một cận từ các hình sao)
-Cho $G = K_4$, $T = V$, và cho mỗi cạnh có chi phí 1. Điểm có $x_e = \frac13$ nằm trong tập đa diện này: các $T$-lát cắt chỉ là bốn hình sao, với giá trị 1. Nó có chi phí 2. Vậy có một $T$-nối có nhiều nhất hai cạnh, và một cặp ghép hoàn hảo là một tập như thế. Để có một cận dưới, hãy cho mỗi hình sao trong bốn hình sao trọng số $\frac12$. Mỗi cạnh nằm trong hai hình sao, nên nó mang 1. Mỗi $T$-nối gặp mỗi hình sao, nên nó có ít nhất $4 \cdot \frac12 = 2$ cạnh.
+Cho $G = K_4$, $T = V$, và cho mỗi cạnh có chi phí 1. Điểm có $x_e = \frac13$ nằm trong tập đa diện này: các $T$-lát cắt chỉ là bốn hình sao, với giá trị 1. Nó có chi phí 2. Vậy có một $T$-nối có nhiều nhất hai cạnh, và một cặp ghép hoàn hảo là một tập như thế. Để có một cận dưới, hãy cho mỗi hình sao trong bốn hình sao trọng số $\frac12$. Mỗi cạnh nằm trong hai hình sao, nên nó nhận tổng trọng số 1. Mỗi $T$-nối gặp mỗi hình sao, nên nó có ít nhất $4 \cdot \frac12 = 2$ cạnh.
 :::
 
 Câu cuối cùng của định lý là dạng mà Chương 12 dùng. Ở đó, một nửa của một điểm $x$ từ một bài toán nới lỏng của bài toán người bán hàng thỏa hệ này. Vậy có một $T$-nối có chi phí nhiều nhất là $\frac12 cx$, và không ai phải viết ra tổ hợp lồi.
 
 ::: pitfall pit:mpol-join-hull (Hai tập đa diện)
-Tập đa diện $T$-nối không phải là bao lồi của các $T$-nối. Nó còn chứa mọi điểm lớn hơn. Với $c \ge 0$, giá trị nhỏ nhất là như nhau. Nếu có một $c_e$ âm và tập đa diện này khác rỗng, thì $cx$ không có cận dưới trên nó, nhưng một $T$-nối rẻ nhất vẫn tồn tại. Mục 5.8 cho biết trước hết phải làm thế nào để bỏ các chi phí âm.
+Tập đa diện $T$-nối không phải là bao lồi của các $T$-nối. Nó còn chứa mọi điểm lớn hơn. Với $c \ge 0$, giá trị nhỏ nhất là như nhau. Nếu có một $c_e$ âm và tập đa diện này khác rỗng, thì trên tập này $cx$ không có cận dưới, nhưng một $T$-nối rẻ nhất vẫn tồn tại. Mục 5.8 cho biết trước hết phải làm thế nào để bỏ các chi phí âm.
 :::
 
 ::: check chk:mpol-t-join

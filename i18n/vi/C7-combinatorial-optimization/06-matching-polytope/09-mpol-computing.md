@@ -1,7 +1,7 @@
 ---
 title: "Tính toán"
 source: content/C7-combinatorial-optimization/06-matching-polytope/09-mpol-computing.md
-source_hash: "2b654291"
+source_hash: "ad9a296f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Hãy cho các người chơi của @sec:mpol-opening chạy qua một vòng lặ
 
 ## Vòng lặp
 
-Vòng lặp là @alg:pldy-cutting-loop với phép tìm kiếm là @alg:mpol-odd-cut. Ta cần điểm cuối cùng là một *góc* của bài toán quy hoạch. Khi đó nó cũng là một góc của $\operatorname{PM}(G)$, vì nó nằm trong $\operatorname{PM}(G)$ và khối đa diện này là một phần của tập nghiệm của bài toán quy hoạch. Vậy nó là một cặp ghép hoàn hảo. Phương pháp đơn hình cho các góc như thế.
+Vòng lặp là @alg:pldy-cutting-loop với phép tìm kiếm là @alg:mpol-odd-cut. Ta cần điểm cuối cùng là một *góc* của bài toán quy hoạch. Khi đó nó cũng là một góc của $\operatorname{PM}(G)$, vì nó nằm trong $\operatorname{PM}(G)$ và đa diện lồi này là một phần của tập nghiệm của bài toán quy hoạch. Vậy nó là một cặp ghép hoàn hảo. Phương pháp đơn hình cho các góc như thế.
 
 ```go file=examples/C7/matchpoly/loop.go region=loop
 c := polyhedra.Vec(cost...)
@@ -39,11 +39,11 @@ for {
 }
 ```
 
-Biến `t` là bảng đơn hình. Với các chi phí $c \ge 0$, phương pháp đối ngẫu có thể bắt đầu ngay. Sau mỗi vòng, nó đi tiếp từ bảng cũ, vì một bất đẳng thức mới chỉ phá hỏng tính chấp nhận được của $x$ chứ không phá hỏng tính chấp nhận được của nghiệm đối ngẫu. Hàm `Violated` dựng một cây Gomory-Hu cho các khả năng thông qua $x$. Nó trả về các bất đẳng thức của mọi cạnh lẻ của cây có nhãn nhỏ hơn 1, chứ không chỉ bất đẳng thức tốt nhất.
+Biến `t` là bảng đơn hình. Với các chi phí $c \ge 0$, phương pháp đối ngẫu có thể bắt đầu ngay. Sau mỗi vòng, nó đi tiếp từ bảng cũ, vì một bất đẳng thức mới chỉ phá hỏng tính chấp nhận được của $x$ chứ không phá hỏng tính chấp nhận được của nghiệm đối ngẫu. Hàm `Violated` dựng một cây Gomory-Hu cho các khả năng thông qua $x$. Nó trả về các bất đẳng thức của mọi cạnh lẻ có nhãn nhỏ hơn 1 của cây, chứ không chỉ bất đẳng thức tốt nhất.
 
 Mọi số đều là phân số chính xác. Vì thế phép kiểm tra “nhỏ hơn 1” là chính xác, và không cần sai số cho phép nào. Một chương trình dùng số thập phân cần một số $\tau$ nhỏ, chẳng hạn $10^{-6}$, và kiểm tra “nhỏ hơn $1 - \tau$”. Nếu không, một sai số làm tròn có thể khiến nó thêm mãi cùng một bất đẳng thức.
 
-Vòng lặp có dừng không? Mỗi vòng thêm ít nhất một bất đẳng thức mà điểm vừa có vi phạm. Vậy không có bất đẳng thức nào xuất hiện hai lần, và chỉ có hữu hạn bất đẳng thức. Cận này là hàm mũ, nhưng các lần chạy thực tế tốt hơn nhiều.
+Vòng lặp có dừng không? Mỗi vòng thêm ít nhất một bất đẳng thức mà điểm vừa tìm được vi phạm. Vậy không có bất đẳng thức nào xuất hiện hai lần, và chỉ có hữu hạn bất đẳng thức. Cận này là hàm mũ, nhưng các lần chạy thực tế tốt hơn nhiều.
 
 Để lập bảng, ta lấy $n$ điểm ngẫu nhiên trong một hình vuông có cạnh 1000. Chi phí của một cạnh của $K_n$ là khoảng cách, làm tròn lên thành một số nguyên.
 
@@ -69,7 +69,7 @@ Mọi định thức này có thể được tính cùng lúc, và mỗi định
 
 *Bổ đề cô lập* (isolation lemma) của họ nói như sau: cho $\mathcal{F}$ là một họ khác rỗng bất kỳ gồm các tập con của một tập $E$ có $m \ge 1$ phần tử. Cho mỗi phần tử một trọng số trong $1, \dots, 2m$, độc lập và với các xác suất bằng nhau. Khi đó, với xác suất ít nhất là $\frac12$, chỉ có một tập của $\mathcal{F}$ có trọng số nhỏ nhất. Bạn chứng minh bổ đề này trong @exr:mpol-isolation. Với ba cặp ghép hoàn hảo của $K_4$ và các trọng số từ 1 đến 12, chương trình đếm mọi trường hợp: 2741508 trong $12^6 = 2985984$ cách cho trọng số cô lập được một cặp ghép, khoảng 92 phần trăm.
 
-Các số ngẫu nhiên có cần thiết không? Với các đồ thị hai phía, Fenner, Gurjar và Thierauf dựng được một họ gồm $n^{O(\log n)}$ cách cho trọng số, trong đó ít nhất một cách cô lập một cặp ghép hoàn hảo. Vậy có thể tìm một cặp ghép hoàn hảo của một đồ thị hai phía mà không cần số ngẫu nhiên, bằng các mạch có cỡ $n^{O(\log n)}$ và độ sâu $O(\log^2 n)$ [@fennergurjarthierauf2021]. Chứng minh dùng khối đa diện của đồ thị hai phía trong @thm:mpol-bipartite: các điểm có trọng số nhỏ nhất tạo thành một mặt, và mỗi trọng số mới làm cho mặt ấy nhỏ đi. Svensson và Tarnawski làm được điều tương tự cho các đồ thị tổng quát với các mặt của khối đa diện của Edmonds. Họ cần $O(\log^3 n)$ bước với $n^{O(\log^2 n)}$ bộ xử lý [@svenssontarnawski2017]. Ta phát biểu cả hai kết quả mà không chứng minh.
+Các số ngẫu nhiên có cần thiết không? Với các đồ thị hai phía, Fenner, Gurjar và Thierauf dựng được một họ gồm $n^{O(\log n)}$ cách cho trọng số, trong đó ít nhất một cách cô lập một cặp ghép hoàn hảo. Vậy có thể tìm một cặp ghép hoàn hảo của một đồ thị hai phía mà không cần số ngẫu nhiên, bằng các mạch có cỡ $n^{O(\log n)}$ và độ sâu $O(\log^2 n)$ [@fennergurjarthierauf2021]. Chứng minh dùng đa diện lồi của đồ thị hai phía trong @thm:mpol-bipartite: các điểm có trọng số nhỏ nhất tạo thành một mặt, và mỗi trọng số mới làm cho mặt ấy nhỏ đi. Svensson và Tarnawski làm được điều tương tự cho các đồ thị tổng quát với các mặt của đa diện lồi của Edmonds. Họ cần $O(\log^3 n)$ bước với $n^{O(\log^2 n)}$ bộ xử lý [@svenssontarnawski2017]. Ta phát biểu cả hai kết quả mà không chứng minh.
 
 ::: check chk:mpol-computing
 1. Vì sao điểm cuối cùng của vòng lặp là một cặp ghép hoàn hảo chứ không phải một tổ hợp lồi?

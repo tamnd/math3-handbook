@@ -2,7 +2,7 @@
 title: To find a violated odd cut
 ---
 
-A program gives the six vertices $0, \dots, 5$ the following values. All other edges have the value 0.
+A program gives the edges between six vertices $0, \dots, 5$ the following values. All other edges have the value 0.
 
 | edge | 01 | 02 | 12 | 03 | 24 | 34 | 35 | 45 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

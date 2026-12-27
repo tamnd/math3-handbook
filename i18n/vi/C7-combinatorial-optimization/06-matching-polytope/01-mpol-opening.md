@@ -25,7 +25,7 @@ Sáu mặt phẳng này giới hạn một hình chóp kép. Các góc $(p, q, r
 $$ (1, 1, 1), \qquad (1, 0, 0), \qquad (0, 1, 0), \qquad (0, 0, 1), \qquad (0, 0, 0) . $$
 Bốn góc trong số đó là bốn cặp ghép hoàn hảo, theo thứ tự của danh sách ở trên. Góc thứ năm là $h$. Nó không phải là một tổ hợp lồi của các góc kia, vì một góc không bao giờ là một tổ hợp lồi của những điểm khác.
 
-## Một lát cắt bỏ góc ấy đi
+## Một lát cắt loại bỏ góc ấy
 
 Một bất đẳng thức duy nhất tách $h$ khỏi các cặp ghép. Đặt $U = \{a, b, c\}$. Lát cắt $\delta(U)$ gồm $ad$, $be$ và $cf$. Mỗi cặp ghép hoàn hảo có một cạnh trong đó, vì $U$ có một số lẻ đỉnh. Vậy mỗi cặp ghép hoàn hảo thỏa $x(\delta(U)) = p + q + r \ge 1$. Nhưng $h(\delta(U)) = 0$. Mặt phẳng $p + q + r = 1$ đi qua các góc $(1, 0, 0)$, $(0, 1, 0)$ và $(0, 0, 1)$. Nó cắt hình chóp kép thành hai hình chóp, và bỏ đi hình chóp có góc $h$. Phần còn lại là hình chóp có bốn góc là bốn cặp ghép. Vậy với đồ thị này, không còn thiếu gì nữa.
 
@@ -54,7 +54,7 @@ Một số bất đẳng thức không cho biết điều gì mới:
 :::
 
 ::: pitfall pit:mpol-convex (Một tổ hợp lồi không phải là một lựa chọn)
-Điểm $h$ cho mỗi người chơi “trung bình” một bạn cặp. Nhưng không cách rút thăm nào dùng được nó. Một cách rút thăm chọn ra một cặp ghép hoàn hảo cho mỗi cạnh $e$ một xác suất $x_e$, và $x$ này nằm trong $\operatorname{PM}(G)$. Buổi tối nào cũng có một cặp nối hai thị trấn, nên ba cặp nối hai thị trấn có các xác suất với tổng ít nhất bằng 1.
+Điểm $h$ cho mỗi người chơi “trung bình” một bạn cặp. Nhưng không cách rút thăm nào dùng được nó. Một cách rút thăm chọn ra một cặp ghép hoàn hảo cho mỗi cạnh $e$ một xác suất $x_e$, và $x$ này nằm trong $\operatorname{PM}(G)$. Buổi tối nào cũng có ít nhất một cặp nối hai thị trấn, nên ba cặp nối hai thị trấn có các xác suất với tổng ít nhất bằng 1.
 :::
 
 ::: check chk:mpol-opening

@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/C7-combinatorial-optimization/06-matching-polytope/summary.md
-source_hash: "80670a8a"
+source_hash: "c5d933a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,9 +9,9 @@ reviewed_by: ""
 - Khi chỉ có $x \ge 0$ và các phương trình của các đỉnh, một bài toán quy hoạch tuyến tính có thể chọn các số một nửa. Một lát cắt lẻ tách một điểm như thế khỏi mọi cặp ghép hoàn hảo (@def:mpol-perfect).
 - Các ma trận ngẫu nhiên kép là các tổ hợp lồi của các ma trận hoán vị (@thm:mpol-birkhoff). Với một đồ thị hai phía, các bất đẳng thức của các đỉnh mô tả mọi cặp ghép (@thm:mpol-bipartite).
 - Cùng với các lát cắt lẻ, các phương trình mô tả các cặp ghép hoàn hảo của mỗi đồ thị (@thm:mpol-edmonds). Một chứng minh dùng thuật toán của Chương 5, chứng minh kia dán hai tổ hợp lồi lại với nhau tại một lát cắt chặt.
-- Cùng với các bất đẳng thức bông hoa, chúng mô tả mọi cặp ghép (@thm:mpol-matching-polytope). Với các trọng số nguyên, bài toán đối ngẫu có một nghiệm tối ưu nguyên (@thm:mpol-cunningham-marsh).
-- Với $K_n$ có $n \ge 6$ chẵn, mỗi $x_e \ge 0$ và mỗi lát cắt lẻ có ít nhất ba đỉnh ở cả hai phía là một mặt tối đa (@thm:mpol-facets).
-- Các điểm nằm trên các tổ hợp lồi của các $T$-nối được cho bởi các $T$-lát cắt (@thm:mpol-t-join).
+- Cùng với các bất đẳng thức bông hoa, các bất đẳng thức của các đỉnh mô tả mọi cặp ghép (@thm:mpol-matching-polytope). Với các trọng số nguyên, bài toán đối ngẫu có một nghiệm tối ưu nguyên (@thm:mpol-cunningham-marsh).
+- Với $K_n$ có $n \ge 6$ chẵn, mỗi $x_e \ge 0$ và mỗi lát cắt lẻ có ít nhất ba đỉnh ở mỗi phía cho một mặt tối đa (@thm:mpol-facets).
+- Các điểm nằm phía trên các tổ hợp lồi của các $T$-nối được cho bởi các $T$-lát cắt (@thm:mpol-t-join).
 - Một cây Gomory-Hu có một lát cắt lẻ nhỏ nhất trong số $n - 1$ lát cắt của nó (@thm:mpol-padberg-rao, @alg:mpol-odd-cut).
 - Cỡ nhỏ nhất của một mô tả mở rộng là hạng không âm của ma trận độ hở (@thm:mpol-yannakakis).
 - Một bài toán quy hoạch tuyến tính với một vài lát cắt được thêm vào tìm được một cặp ghép hoàn hảo rẻ nhất. Các trọng số ngẫu nhiên cô lập một cặp ghép (@sec:mpol-computing).
