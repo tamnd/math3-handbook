@@ -14,7 +14,7 @@ The twelve chapters of this book, with short titles, in frames for the four part
 
 ## Why read it
 
-Gödel showed in 1931 that a consistent theory of arithmetic cannot prove its own consistency. Logic books often stop there. This book asks what comes after. If Peano arithmetic cannot prove that it is consistent, what exactly does it lack? The answer of Gentzen is one principle: induction along the ordinal $\varepsilon_0$. Peano arithmetic proves this induction up to each smaller ordinal, and it does not prove it up to $\varepsilon_0$ itself. A weak theory of finite means with that one induction added proves that Peano arithmetic is consistent. This theorem, with the list of the functions that Peano arithmetic proves total, is the milestone of the book.
+Gödel showed in 1931 that a consistent theory with enough arithmetic and a computable list of axioms cannot prove its own consistency. Logic books often stop there. This book asks what comes after. If Peano arithmetic cannot prove that it is consistent, what exactly does it lack? The answer of Gentzen is one principle: induction along the ordinal $\varepsilon_0$. Peano arithmetic proves this induction up to each smaller ordinal, and it does not prove it up to $\varepsilon_0$ itself. A weak theory of finite means with that one induction added proves that Peano arithmetic is consistent. This theorem, with the list of the functions that Peano arithmetic proves total, is the milestone of the book.
 
 The same method answers questions that look different. Does a proof that a number exists contain a program that finds the number? How much induction does a theorem need? What is left of arithmetic if each program must run in polynomial time? Which axioms on sets of numbers are behind the theorems of a first course in analysis? In each case we take the proofs of a theory, give them a simple form, and read the answer from the form.
 
@@ -38,7 +38,7 @@ The book is for students in the first year of a graduate program who have finish
 You need these parts of earlier books.
 
 - From F2: natural deduction for first-order logic in Chapter 6, and the completeness and compactness theorems in Chapters 7 and 8. Peano arithmetic is in Chapter 10, and Gödel numbers and the two incompleteness theorems are in Chapter 11. F5 and F7 need F2 too, so you have probably read it.
-- From F3: well-orders in Chapter 3, transfinite induction and recursion in Chapter 4, and all of Chapter 5 on the arithmetic of ordinals, with the ordinal $\varepsilon_0$ in Section 5.6 and the theorem of Goodstein in Section 5.7.
+- From F3: well-orders in Chapter 3, and transfinite induction and recursion in Chapter 4. You also need all of Chapter 5 on the arithmetic of ordinals, with the ordinal $\varepsilon_0$ in Section 5.6 and the theorem of Goodstein in Section 5.7.
 - From F5: primitive recursive functions in Chapter 3, the halting problem and computably enumerable sets in Chapters 6 and 8, and Chapter 9 on incompleteness with the theorem of Löb. Chapters 8 and 10 of this book also use the arithmetical hierarchy from Chapter 10 of F5, and Chapter 9 uses time and the class NP from Sections 14.1 and 14.3.
 - From F7: the sequent calculus and cut elimination for propositional logic in Chapter 4, which prepares Chapter 2. Chapter 7 also uses the negative translation from Section 3.7 and System T from Section 8.1.
 
