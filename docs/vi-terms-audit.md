@@ -4988,8 +4988,8 @@ Words that need a choice:
 | quantifier block; alternation | khối lượng từ; sự luân phiên |
 | gate; input gate; fan-in; circuit; uniform family | cổng; cổng đầu vào; số đầu vào của cổng; mạch; họ mạch đều. Chu trình stays for a cycle or circuit of a graph |
 | literal; clause; satisfiable; assignment | literal; mệnh đề tuyển, as in D12; thỏa được; phép gán |
-| gadget; junction | khối ghép, as in D12; khối nối |
-| matching; perfect matching; cycle cover | cặp ghép; cặp ghép hoàn hảo; phủ bằng chu trình |
+| gadget; junction | khối ghép, as in D12; chỗ nối |
+| matching; perfect matching; cycle cover | cặp ghép; cặp ghép hoàn hảo; phủ chu trình |
 | permanent; determinant | vĩnh thức; định thức |
 | vertex, edge, loop, parallel edges; walk; random walk | đỉnh, cạnh, khuyên, cạnh song song; hành trình; bước ngẫu nhiên |
 | expander; expansion; second eigenvalue; spectral gap | đồ thị giãn nở; độ giãn nở; trị riêng thứ hai; khe phổ |
@@ -5027,6 +5027,9 @@ Words that need a choice:
 | snapshot (of a circuit simulation); band, pattern, selection (in Lupanov's circuit) | ảnh tức thời; dải, mẫu, phép chọn |
 | leaf, term (of a formula); gain (of a rotation) | lá, hạng tử; độ lợi |
 | tally set; commutator; disjoint transpositions | tập đơn ký hiệu; hoán tử, as in A3; các phép đổi chỗ rời nhau |
+| term (of a DNF); disjunctive normal form; hit (of a sample) | số hạng; dạng chuẩn tuyển; lần trúng |
+| cycle cover; variable graph, clause graph; true cycle, false cycle | phủ chu trình; đồ thị của biến, đồ thị của mệnh đề tuyển; chu trình đúng, chu trình sai |
+| random equation; approximate counting, exact counting | phương trình ngẫu nhiên; đếm gần đúng, đếm chính xác |
 
 Terms that the plan homes, by chapter:
 
@@ -5058,9 +5061,9 @@ Terms that the plan homes, by chapter:
 | 6 | class NC; class AC⁰; branching program | lớp NC; lớp AC⁰; chương trình rẽ nhánh |
 | 6 | Nisan-Wigderson generator | bộ sinh Nisan-Wigderson |
 | 7 | class #P; parsimonious reduction; #P-complete | lớp #P; phép quy dẫn bảo toàn số nghiệm; #P-đầy đủ |
-| 7 | permanent of a matrix; Valiant's theorem on the permanent | vĩnh thức của một ma trận; định lý Valiant về vĩnh thức |
+| 7 | permanent of a matrix; Valiant's theorem on the permanent | vĩnh thức của ma trận; định lý Valiant về vĩnh thức |
 | 7 | Valiant-Vazirani theorem; class ⊕P; Toda's theorem | định lý Valiant-Vazirani; lớp ⊕P; định lý Toda |
-| 7 | fully polynomial randomized approximation scheme; downward self-reducible | sơ đồ xấp xỉ ngẫu nhiên hóa hoàn toàn đa thức; tự quy dẫn xuống dưới |
+| 7 | fully polynomial randomized approximation scheme; downward self-reducible | sơ đồ xấp xỉ ngẫu nhiên thời gian đa thức đầy đủ; tự quy dẫn xuống dưới |
 | 8 | qubit; quantum state; quantum measurement; entangled state | qubit; trạng thái lượng tử; phép đo lượng tử; trạng thái vướng víu |
 | 8 | no-cloning theorem; quantum gate; quantum circuit; class BQP | định lý không sao chép; cổng lượng tử; mạch lượng tử; lớp BQP |
 | 8 | Simon's problem; quantum query; hybrid lower bound for quantum search; forrelation | bài toán Simon; câu hỏi lượng tử; cận dưới lai cho tìm kiếm lượng tử; tương quan Fourier (forrelation) |

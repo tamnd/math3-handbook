@@ -1,0 +1,6 @@
+# The labels of figs/D14/d14-shrp-toda.py in Vietnamese.
+'$\text{modulo } 4$': '$\text{môđun } 4$'
+'$\text{modulo } 16$': '$\text{môđun } 16$'
+'$\text{sum } \equiv -6$': '$\text{tổng } \equiv -6$'
+alt:
+  d14-shrp-toda: "Ba hàng, mỗi hàng có tám hộp, mỗi hộp ứng với một từ gồm ba kết quả tung, từ 000 đến 111. Hàng thứ nhất có các số đếm 5, 3, 4, 7, 1, 9, 2, 3. Sáu số trong đó là lẻ, và các hộp của chúng được tô. Ở bên phải hàng này ghi N = 6. Các mũi tên có chữ g dẫn xuống hàng thứ hai, có số 3 trong các hộp được tô và số 0 trong các hộp khác, theo môđun 4. Các mũi tên dẫn tiếp xuống hàng thứ ba, có số 15 trong các hộp được tô và số 0 trong các hộp khác, theo môđun 16. Ở bên phải hàng thứ ba ghi rằng tổng đồng dư với -6."
