@@ -5766,6 +5766,8 @@ Words that need a choice:
 | QR iteration, QL iteration; Mehler kernel; gap (of a support); resolution of the degree n | phép lặp QR, phép lặp QL; nhân Mehler; khe hở; độ phân giải của bậc $n$ |
 | overtone; mode (of a drum); nodal diameter | họa âm; dạng dao động; đường kính nút |
 | forward, backward recurrence; second of arc; eccentricity | truy hồi tiến, truy hồi lùi; giây cung; tâm sai |
+| Talbot contour; to sweep across a singular point; slide | đường Talbot; vượt qua một điểm kỳ dị; đường trượt |
+| impulse response; unit element; sampling | đáp ứng xung; phần tử đơn vị; lấy mẫu |
 
 Terms that the plan homes, by chapter:
 

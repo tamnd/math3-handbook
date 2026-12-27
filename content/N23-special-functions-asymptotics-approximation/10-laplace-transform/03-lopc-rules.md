@@ -24,7 +24,7 @@ the first term on the right tends to 0 as $T \to \infty$. This is the rule, and 
 
 The rule for a derivative is the last row, read in the other direction. Let $f$ be absolutely continuous on each interval $[0, T]$, and let the transform of $f'$ have the abscissa of convergence $\sigma < \infty$. Then $f(t) = f(0) + \int_0^t f'(u) \, du$, and
 $$ \mathcal{L}\{f'\}(s) = s F(s) - f(0) \qquad (\operatorname{Re} s > \max(0, \sigma)) . $$ {#eq:lopc-derivative-rule}
-Here the convergence of the transform of $f$ is a result, and no bound on $f$ is assumed. The converse direction is false: $f$ can have a transform while $f'$ has a larger abscissa. For $f(t) = \sin(e^t)$ the integral of $f$ converges at each $s$ with $\operatorname{Re} s > -1$, while $f'(t) = e^t \cos(e^t)$ needs $\operatorname{Re} s > 0$ by @ex:lopc-abscissa.
+Here the convergence of the transform of $f$ is a result, and no bound on $f$ is assumed. The converse direction is false: $f$ can have a transform while $f'$ has a larger abscissa. For $f(t) = \sin(e^t)$ the transform of $f$ converges at each $s$ with $\operatorname{Re} s > -1$, while $f'(t) = e^t \cos(e^t)$ needs $\operatorname{Re} s > 0$ by @ex:lopc-abscissa.
 
 ## The transform of a Bessel function
 
