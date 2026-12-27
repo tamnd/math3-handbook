@@ -1,0 +1,13 @@
+key: fujisakiokamoto2013
+type: article
+authors: [Eiichiro Fujisaki, Tatsuaki Okamoto]
+last_names: [Fujisaki, Okamoto]
+title: Secure Integration of Asymmetric and Symmetric Encryption Schemes
+journal: Journal of Cryptology
+volume: 26
+number: 1
+year: 2013
+pages: 80-101
+doi: 10.1007/s00145-011-9114-1
+open: false
+note: The journal version of the transform of 1999 that joins a public-key scheme secure in a weak sense with a symmetric cipher into a scheme secure under chosen ciphertexts in the random oracle model, with the coins derived from the message by a hash function.

@@ -1,7 +1,7 @@
 ---
 title: Đọc phân tích
 source: content/A1-linear-algebra/13-svd/03-reading-the-svd.md
-source_hash: "2554f994"
+source_hash: "27ed7177"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,7 @@ Một phân tích giá trị kỳ dị chứa câu trả lời cho phần lớn 
 
 ::: theorem thm:svd-rank (SVD và bốn không gian con)
 Cho $A = U\Sigma V^{\mathsf T}$ là một phân tích giá trị kỳ dị của ma trận $A$ cỡ $m \times n$, với $r$ giá trị kỳ dị dương. Khi đó $r$ là hạng của $A$, và
+
 1. $\mathbf{v}_1, \dots, \mathbf{v}_r$ là một cơ sở trực chuẩn của không gian hàng $C(A^{\mathsf T})$;
 2. $\mathbf{v}_{r+1}, \dots, \mathbf{v}_n$ là một cơ sở trực chuẩn của không gian null $N(A)$;
 3. $\mathbf{u}_1, \dots, \mathbf{u}_r$ là một cơ sở trực chuẩn của không gian cột $C(A)$;

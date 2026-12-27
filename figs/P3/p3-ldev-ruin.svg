@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.23pt" height="147.94pt" viewBox="0 0 376.23 147.94">
 <!-- figure p3-ldev-ruin from figs/P3/p3-ldev-ruin.py, function ruin; fig:ldev-ruin -->
-<metadata id="m3-figure">{"name": "p3-ldev-ruin", "source": "figs/P3/p3-ldev-ruin.py", "function": "ruin", "labels": ["fig:ldev-ruin"], "sha256": "0a8c971f419d2dabf40b34be52dfb1d37a6b5f28c39e13bc4fc85b6c1f261e3c", "alt": "Two panels. (a) Ten saw-tooth paths start at 5, rise with the slope 1.2 and drop at the claims; some reach a negative value and stop, the others end between about 0 and 25 at t = 40. (b) On a log scale, dots fall on a straight solid line from about 0.83 at u = 0 to about 0.013 at u = 25, and a dashed parallel line lies above them."}</metadata>
+<metadata id="m3-figure">{"name": "p3-ldev-ruin", "source": "figs/P3/p3-ldev-ruin.py", "function": "ruin", "labels": ["fig:ldev-ruin"], "sha256": "6457b89d19e3c73bdb35c15fe7bb7ae921f057120afce03f3adee88ee5dd878b", "alt": "Two panels. (a) Ten saw-tooth paths start at 5, rise with the slope 1.2 and drop at the claims; some reach a negative value and stop, the others end between about 12 and 20 at t = 40. (b) On a log scale, dots fall on a straight solid line from about 0.83 at u = 0 to about 0.013 at u = 25, and a dashed parallel line lies above them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

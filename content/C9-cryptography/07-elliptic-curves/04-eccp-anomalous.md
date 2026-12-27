@@ -34,7 +34,7 @@ Part 3. Compute $S$ by double and add (@alg:eccr-double-add) from $P$. Each step
 
 For the formula, let $pP = S + P = (x_3, y_3)$. If $pP = O$, then $x_S = x_1$, and both sides are 0. Otherwise $\tilde{S} = -\tilde{P}$, so $x_S \equiv x_1$ and $y_1 - y_S \equiv 2y_1 \not\equiv 0 \pmod p$. The chord through $S$ and $P$ has slope $\lambda$ with $\mu = 1/\lambda = (x_1 - x_S)/(y_1 - y_S)$ and $v_p(\mu) \ge 1$. By @eq:glaw-short-add, $x_3 = \lambda^2 - x_1 - x_S$ and $y_3 = \lambda(x_1 - x_3) - y_1$. Multiply both by $\mu^3$:
 $$ \mu^3 x_3 = \mu \bigl( 1 - (x_1 + x_S)\mu^2 \bigr) , \qquad \mu^3 y_3 = -1 + (2x_1 + x_S)\mu^2 - y_1 \mu^3 . $$
-The second factor is $\equiv -1 \pmod{p^2}$, and the first is $\equiv \mu \pmod{p^3}$. So $t(pP) = x_3/y_3 \equiv -\mu \pmod{p^3}$, which is the formula.
+The second right side is $\equiv -1 \pmod{p^2}$, and the first is $\equiv \mu \pmod{p^3}$. So $t(pP) = x_3/y_3 \equiv -\mu \pmod{p^3}$, which is the formula.
 :::
 
 @fig:eccp-lift shows the path of the proof. In part 3 the subtraction $x_S - x_1$ is the step that needs $p^2$: modulo $p$ it is 0, and only its next digit in base $p$ carries the information.

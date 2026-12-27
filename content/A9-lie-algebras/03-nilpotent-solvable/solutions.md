@@ -98,6 +98,7 @@ $$
 $$
 
 Here $x^2 = E_{13}$ and $x^3 = 0$. For $j = 4$ the only term with $i \le 2$ and $4 - i \le 2$ is $i = 2$. It gives $\binom{4}{2} x^2 E_{31} x^2 = 6E_{13}E_{31}E_{13} = 6E_{13}$. So $(\operatorname{ad} x)^4 \ne 0$, while $(\operatorname{ad} x)^5 = 0$ by the lemma with $n = 3$.
+
 2. Now $x^{n-1} = E_{1n}$ and $x^n = 0$. For $j = 2n - 2$, the only term with $i \le n - 1$ and $j - i \le n - 1$ is $i = n - 1$, with the sign $(-1)^{n-1}$. It gives $(-1)^{n-1}\binom{2n-2}{n-1} E_{1n}E_{n1}E_{1n} = (-1)^{n-1}\binom{2n-2}{n-1} E_{1n}$. For $n = 2, 3, 4, 5$ the coefficients are $-2, 6, -20, 70$. So $(\operatorname{ad} x)^{2n-2} \ne 0$ over $\mathbb{Q}$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: SOR đối xứng và các phương pháp khối
 source: content/C3-numerical-linear-algebra/09-classical-iteration/06-cit-ssor.md
-source_hash: "1e87778d"
+source_hash: "83747bd6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Ma trận SOR $G_\omega$ không đối xứng, và với $\omega > \omega_{\math
 
 ::: definition def:cit-ssor (SSOR)
 Một bước **giảm dư liên tiếp đối xứng** (SSOR) là một lượt SOR theo thứ tự $1, \dots, n$ rồi một lượt SOR theo thứ tự $n, \dots, 1$, với cùng $\omega$.
+:::
+
+::: lean def:cit-ssor
 :::
 
 ::: algorithm alg:cit-ssor (Một bước SSOR)
@@ -37,6 +40,9 @@ Ma trận $M$ đối xứng xác định dương, $N$ đối xứng nửa xác �
 
 ::: proof
 Lượt xuôi là phép tách $M_1 = \omega^{-1} (D - \omega L)$, và lượt ngược là $M_1^{\mathsf T}$. Hai bước $x \mapsto x + M_1^{-1} r$ rồi $x \mapsto x + M_1^{-\mathsf T} r$ cho một bước với $M^{-1} = M_1^{-1} + M_1^{-\mathsf T} - M_1^{-\mathsf T} A M_1^{-1}$, tức là $M^{-1} = M_1^{-\mathsf T} (M_1 + M_1^{\mathsf T} - A) M_1^{-1}$. Ở đây $M_1 + M_1^{\mathsf T} - A = \omega^{-1} (2 - \omega) D$, và điều này cho $M$. Khai triển cả hai tích để được $\omega(2 - \omega)(M - N) = \omega(2 - \omega)(D - L - L^{\mathsf T})$. Cả $M$ và $N$ đều có dạng $X D^{-1} X^{\mathsf T}$ với $D > 0$, và $D - \omega L$ khả nghịch. Cuối cùng, $M^{-1} A$ đồng dạng với $M^{-1/2} A M^{-1/2}$, có các trị riêng dương, và $x^{\mathsf T} A x \le x^{\mathsf T} M x$ cho thấy chúng không vượt quá 1.
+:::
+
+::: lean prop:cit-ssor-split
 :::
 
 Vậy ma trận lặp SSOR $I - M^{-1} A$ có các trị riêng trong $[0, 1)$, và tăng tốc Chebyshev (@alg:cit-chebyshev) áp dụng được với $\lambda_{\mathrm{hi}} = 1$ và $\lambda_{\mathrm{lo}} = 1 - \rho$. Trên lưới $31 \times 31$ với $\omega = 1.84$, SSOR không tăng tốc có $\rho = 0.878$ và cần 107 bước để có sáu chữ số, nhiều hơn SOR một chút. Tăng tốc Chebyshev với bộ tiền điều kiện $M$ và $[\lambda_{\mathrm{lo}}, \lambda_{\mathrm{hi}}] = [0.1223, 1]$ cần 21 bước. Mỗi bước tốn khoảng gấp đôi một lượt SOR. Chương 13 dùng cùng $M$ làm bộ tiền điều kiện cho gradient liên hợp.

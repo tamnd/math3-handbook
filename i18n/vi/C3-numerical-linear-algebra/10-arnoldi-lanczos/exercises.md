@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C3-numerical-linear-algebra/10-arnoldi-lanczos/exercises.md
-source_hash: "6479ef44"
+source_hash: "909bb3ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,6 +81,9 @@ Dùng gói `examples/C3/krylov` hoặc chương trình của riêng bạn. Cho $
 
 ::: exercise exr:arn-lean-det {level=2 lean=true}
 Trong Lean với Mathlib, chứng minh rằng $\det(T - \theta I) = 0$ với $T = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$ và $\theta \in \{1, 3\}$. Đây là các giá trị Ritz của hai bước Lanczos trong @exr:arn-ritz-2x2.
+:::
+
+::: lean exr:arn-lean-det
 :::
 
 ## Cùng trao đổi

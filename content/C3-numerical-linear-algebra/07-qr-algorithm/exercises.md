@@ -85,6 +85,9 @@ theorem qra_trace {n : Type*} [Fintype n] [DecidableEq n]
 ```
 :::
 
+::: lean exr:qra-lean-trace
+:::
+
 ## Talk about it
 
 - The QR algorithm has no proof of global convergence for nonsymmetric matrices, yet every library relies on it. What evidence makes that reasonable?

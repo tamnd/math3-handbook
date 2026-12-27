@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="392.6pt" height="135.28pt" viewBox="0 0 392.6 135.28">
 <!-- figure p2-anova-residuals from figs/P2/p2-anova-residuals.py, function residuals; fig:anova-residuals -->
-<metadata id="m3-figure">{"name": "p2-anova-residuals", "source": "figs/P2/p2-anova-residuals.py", "function": "residuals", "labels": ["fig:anova-residuals"], "sha256": "4deb704f303eeee79bd9b13dfbcb5e4b6df791a8d73cd776d6d3adbec2d800af", "alt": "Two panels of residuals against fitted values near 2, 4, 6 and 8, with a line at 0. Left: four vertical bands of the same height, about 4. Right: the bands widen from about 2 to about 8, like a funnel."}</metadata>
+<metadata id="m3-figure">{"name": "p2-anova-residuals", "source": "figs/P2/p2-anova-residuals.py", "function": "residuals", "labels": ["fig:anova-residuals"], "sha256": "2c43da68a5a4dca55947cfe062b3b6926c8405cb732f6502291d5aa7b653a607", "alt": "Two panels of residuals against fitted values near 2, 4, 6 and 8, with a line at 0. Left: four vertical bands of nearly the same height, about 3 to 4. Right: the bands widen from about 1.5 to about 9, like a funnel."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

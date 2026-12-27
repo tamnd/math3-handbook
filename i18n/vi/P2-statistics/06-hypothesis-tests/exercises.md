@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P2-statistics/06-hypothesis-tests/exercises.md
-source_hash: "b7437bb7"
+source_hash: "a6702180"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,6 +86,7 @@ trong đó $T$ là thống kê của kiểm định t hai mẫu.
 ::: exercise exr:hyt-prove-holm {level=3}
 Với các giá trị p đã sắp xếp $p_{(1)} \le \cdots \le p_{(m)}$, định nghĩa các giá trị p hiệu chỉnh
 $$ \tilde p_{(j)} = \max_{i \le j} \min\bigl(1, (m - i + 1)\, p_{(i)}\bigr) . $$
+
 1. Chứng minh rằng thủ tục Holm ở mức $\alpha$ bác bỏ $H_{(j)}$ khi và chỉ khi $\tilde p_{(j)} \le \alpha$.
 2. Tính các giá trị p hiệu chỉnh của @ex:hyt-ten-p-values, và kiểm tra ba lần bác bỏ.
 3. Chứng minh lại @prop:hyt-holm dưới dạng này: chứng tỏ rằng nếu $\tilde p_{(j)} \le \alpha$ với một giả thuyết không đúng nào đó thì $\min_{i \in I_0} p_i \le \frac{\alpha}{m_0}$.

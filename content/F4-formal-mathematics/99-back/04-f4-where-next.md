@@ -12,9 +12,9 @@ This book used the rules of Lean as a user meets them. F7 states them as formal 
 
 Chapter 10 described the large projects of the last twenty years, and Chapter 11 the library of this handbook. F24 continues both. It teaches how to design definitions that scale to a library of millions of lines and how to plan with a blueprint. It also tells what the Liquid Tensor Experiment, the PFR project and the FLT project have taught.
 
-## The Lean of every volume
+## The Lean of the other volumes
 
-Each later volume of this handbook has Lean ties: a statement of the text is tied to a declaration of math3-lean. Read the Lean of the volumes that you study, and do the exercises with `lean=true` in a checkout of math3-lean, as in Section 11.5. A3 Groups and A4 Rings use the algebraic hierarchy of Chapter 4. A2 Advanced Linear Algebra continues Chapter 9, with the quotient space of its second proof.
+Many volumes of this handbook have Lean ties: a statement of the text is tied to a declaration of math3-lean. Read the Lean of the volumes that you study, and do the exercises with `lean=true` in a checkout of math3-lean, as in Section 11.5. A3 Groups and A4 Rings use the algebraic hierarchy of Chapter 4. A2 Advanced Linear Algebra continues Chapter 9, with the quotient space of its second proof.
 
 ## Later
 

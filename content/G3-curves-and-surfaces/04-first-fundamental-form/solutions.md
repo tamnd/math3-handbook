@@ -126,6 +126,7 @@ $$ \frac{a^2 + b^2}{(c - d)^2} + \frac{c + d}{c - d} = \frac{a^2 + b^2 + c^2 - d
 | $200$ | $1.292 \cdot 10^{-4}$ | $1.292 \cdot 10^{-4}$ | $-6.460 \cdot 10^{-4}$ | $2.52 \cdot 10^{-9}$ |
 
 The mesh errors are $-4.99$ to $-5.00$ times the midpoint errors. The integrand $\cos\varphi$ does not depend on $\theta$, and the midpoint sum in $\varphi$ is $h/\sin(h/2) = 2 + h^2/12 + \dots$ with $h = \pi/n$. So the midpoint error is $4\pi h^2/24 + \dots = \pi^3/(6n^2) + \dots$.
+
 2. The combination removes the terms of order $1/n^2$. Its error falls by a factor of $16$ at each doubling, so it is of order $1/n^4$.
 3. On the torus the integrand $R(A + R\cos v)$ does not depend on $u$, and the sum of $\cos v$ over equally spaced midpoints of a full period is $0$. So the midpoint sum equals the integral, and the only errors come from the differences and from rounding.
 :::

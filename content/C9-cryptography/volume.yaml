@@ -3,7 +3,7 @@ title: Cryptography
 slug: cryptography
 level: undergraduate
 year: 4
-budget: 400
+budget: 529
 prerequisites: [T4, P1]
 lean_lib: C9
 chapters:

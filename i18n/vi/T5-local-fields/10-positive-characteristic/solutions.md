@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T5-local-fields/10-positive-characteristic/solutions.md
-source_hash: "e9f9eee8"
+source_hash: "94dba9c0"
 translator: agent
 reviewed_by: ""
 ---
@@ -185,6 +185,7 @@ Với $b \neq b'$, ánh xạ $r \mapsto c_2(r(b - b'))$ là tuyến tính và kh
 Bây giờ ta sắp xếp các lớp $b$ theo $c = c_2(b)$. Với $c = 0$, tổng của $\psi(b)$ trên $\deg b \leq 1$ bằng $0$: ta thay $b$ bằng $c'b$ với một hằng số $c'$ không phải là bình phương, và $\psi(c') = \chi(c')^3 = -1$. Với $c \neq 0$, ta có $b = ca$ với một đa thức monic $a$ bậc $2$, và $\psi(b) = \chi(c)\psi(a)$. Vậy
 $$ G = \Bigl( \sum_{c \in \mathbb{F}_q^\times} \chi(c)e(c) \Bigr) \cdot \sum_{\substack{a \text{ monic} \\ \deg a = 2}} \left(\frac ag\right) . $$
 Theo luật thuận nghịch với các bậc $3$ và $2$, thừa số thứ hai là $a_2$. Thừa số thứ nhất là một tổng Gauss trên $\mathbb{F}_q$. Cùng phép tính đó, với $\mathbb{F}_q$ thay cho $A/(g)$, cho thấy giá trị tuyệt đối của nó là $\sqrt q$. Vậy $\lvert a_2 \rvert = q$, và $\alpha\beta = a_2$.
+
 3. Đặt $A_k = \mathbb{F}_{q^k}[t]$, và cho $P \in A$ là một đa thức bất khả quy monic bậc $n$. Đặt $m = \gcd(n, k)$. Trong $A_k$, đa thức $P$ là tích của $m$ đa thức bất khả quy khác nhau $P'$ bậc $\frac nm$. Trường thặng dư của $P'$ có bậc $\frac km$ trên $A/(P)$. Một phần tử của $A/(P)$ không phải là bình phương trở thành một bình phương khi và chỉ khi bậc này chẵn. Vậy $\left(\frac g{P'}\right) = z^{k/m}$ với $z = \left(\frac gP\right)$. Các nhân tử ứng với các $P'$ trong tích Euler tại $u^k$ có tích bằng
 $$ \bigl( 1 - z^{k/m}u^{kn/m} \bigr)^{-m} = \prod_{\omega^k = 1} \bigl( 1 - z(\omega u)^n \bigr)^{-1} , $$
 vì $\omega^n$ chạy $m$ lần qua các căn của đơn vị thỏa mãn $x^{k/m} = 1$. Tích trên mọi $P$ cho thấy hàm L trên $\mathbb{F}_{q^k}$ tại $u^k$ là

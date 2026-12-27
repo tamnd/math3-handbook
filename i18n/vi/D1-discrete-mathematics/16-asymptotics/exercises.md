@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D1-discrete-mathematics/16-asymptotics/exercises.md
-source_hash: "04c8b800"
+source_hash: "9c7768b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -105,6 +105,7 @@ Với phần 3, số mũ $d = 1/2$ không phải là số nguyên; hãy kiểm t
 
 ::: exercise exr:asy-growth-proof {level=2}
 Chứng minh @prop:growth-hierarchy.
+
 1. Viết $c = 1 + h$ với $h > 0$, và chặn dưới $c^n$ bằng số hạng $\binom{n}{k+1} h^{k+1}$ của khai triển nhị thức.
 2. Với một số nguyên $m \ge 2c$, so sánh $c^n / n!$ với $(1/2)^{n-m}$.
 3. Đặt $m = \lfloor \log_2 n \rfloor$ và dùng phần 1 với $c = 2$.
@@ -118,6 +119,7 @@ Chứng minh @cor:asy-master-all-n. Gọi $g$ là hàm trong kết luận, và t
 
 ::: exercise exr:asy-dijkstra-invariant {level=2}
 Hoàn thành chứng minh của @thm:dijkstra-correct.
+
 1. Chứng minh rằng (I3) đúng sau vòng mà trong đó $u$ được thêm vào $F$. Lấy một $(F \cup \{u\})$-hành trình ngắn nhất $W$ từ $s$ đến $v$, và xét đỉnh đứng trước $v$ trên $W$.
 2. Chứng minh rằng $D(v) = d_w(s, v)$ với mọi đỉnh $v$ khi vòng lặp dừng, và rằng hành trình ngược từ $v$ theo $P$ đến được $s$ và cho một đường đi ngắn nhất.
 :::

@@ -171,6 +171,7 @@ Hence $\mathbb{P}(E_n) \le (n + 1) \, c^m \, n^{-m(\gamma - 1/2)} \to 0$, since 
 | $0.7$ | $4.567$ | $8.568$ | $19.702$ | $39.858$ | $85.791$ |
 
 The seeds $5$ and $6$ give at $n = 20$ the values $1.554$, $2.050$, $4.984$, $19.936$, $79.743$ and $1.600$, $2.263$, $5.039$, $18.949$, $75.796$.
+
 2. For $\gamma = 0.3$ and $0.4$ the maximum is reached at a coarse grid, with $n \le 8$, and later grids do not change it. For $\gamma \ge \frac12$ it grows. At $n = 20$ we have $\sqrt{40 \ln 2} \approx 5.27$, and the comparison values for $\gamma = 0.5$, $0.6$ and $0.7$ are $5.27$, $21.1$ and $84.2$. The simulated values are within $11$ percent of them. For $\gamma = \frac12$ the growth is of the order $\sqrt n$ and hard to see in such a table.
 :::
 

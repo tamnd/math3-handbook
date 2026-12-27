@@ -1,7 +1,7 @@
 ---
 title: Mêtric Riemann
 source: content/G4-manifolds/07-tensors-lie-derivative/03-tlie-metrics.md
-source_hash: "1c7a3911"
+source_hash: "9805cc95"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Trường tensor $F^*h$ trơn và đối xứng, theo @eq:tlie-pullback-tensor. 
 
 Mêtric $\iota^*\bar{g}$ là **mêtric cảm sinh** của đa tạp con. **Mêtric tròn** của mặt cầu $S^n$ là mêtric cảm sinh từ $\mathbb{R}^{n + 1}$. Trong kinh độ và vĩ độ $(\theta, \varphi)$ nó là $\cos^2\varphi \, d\theta^2 + d\varphi^2$, theo @eq:tlie-induced-components, và đây chính là @eq:ffm-sphere của G3. Trong bản đồ chiếu nổi nó có một dạng đơn giản.
 
-::: proposition prop:tlie-round-metric (Mêtric tròn trong bản đồ chiếu nổi) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:tlie-round-metric (Mêtric tròn trong bản đồ chiếu nổi)
 Trong bản đồ chiếu nổi $\varphi_N$ của @eq:smf-stereographic, với các tọa độ $(u, v)$, mêtric tròn của $S^2$ là
 $$ g = \frac{4 \, (du^2 + dv^2)}{(1 + u^2 + v^2)^2} . $$ {#eq:tlie-round-metric}
 :::
@@ -54,6 +54,9 @@ $$ \frac{\partial\psi}{\partial u} = \frac{1}{D^2} \big( 2D - 4u^2, \ -4uv, \ 4u
 Khi đó $D^4 g_{11} = (2D - 4u^2)^2 + 16u^2v^2 + 16u^2 = 4D^2 - 16u^2 D + 16u^2(u^2 + v^2 + 1) = 4D^2$. Tương tự, $D^4 g_{22} = 4D^2$, và
 $$ D^4 g_{12} = -4uv(2D - 4u^2) - 4uv(2D - 4v^2) + 16uv = -16uvD + 16uv(u^2 + v^2 + 1) = 0 . $$
 Vậy $g_{11} = g_{22} = 4/D^2$ và $g_{12} = 0$, theo @eq:tlie-induced-components.
+:::
+
+::: lean prop:tlie-round-metric
 :::
 
 Ma trận của @eq:tlie-round-metric là một bội của ma trận đơn vị, nên bản đồ bảo toàn góc: nó là ánh xạ bảo giác của @prop:ffm-stereographic-conformal. Nó không bảo toàn độ dài. Một vectơ tại điểm $(u, v)$ có độ dài Euclid $\ell$ thì có độ dài $2\ell/D$ trên mặt cầu. Gần $0$, mặt cầu đo được gấp đôi mặt phẳng, còn ở xa $0$ nó đo được ít hơn nhiều. @fig:tlie-round-metric cho thấy hiệu ứng này trên các đường tròn: các đường tròn cùng một bán kính trên $S^2$ trở thành các đường tròn trong mặt phẳng lớn dần khi tâm của chúng đi xa khỏi $0$.

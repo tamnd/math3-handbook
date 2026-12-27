@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/D5-coding-theory/00-front/01-d5-how-to-use.md
-source_hash: "01723d0e"
+source_hash: "561b8844"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Mỗi chương có cùng các phần.
 
 Một số định lý được phát biểu không chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Trong số đó có định lý Tietäväinen-van Lint về mã hoàn hảo ở Chương 3 và định lý Gleason về mã tự đối ngẫu ở Chương 10. Cận của McEliece, Rodemich, Rumsey và Welch ở Chương 10 và các đồ thị giãn nở tường minh ở Chương 12 cũng chỉ được phát biểu. Văn bản đánh dấu từng định lý như vậy, nói nơi tìm chứng minh của nó, và kiểm tra nó trên các ví dụ mà phép tính với tới được.
 
-Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh, và F1, Chương 12 dạy cách đọc nó. Thư viện của bộ sách có một môđun cho mỗi chương của cuốn sách này. Thư viện Lean Mathlib có khoảng cách Hamming, các hàm entropy, trường hữu hạn, đa thức với thuật toán Euclid, định thức Vandermonde và phép nội suy Lagrange. Nó không có các mã tuyến tính, cyclic, Reed-Solomon, BCH, Reed-Muller hay Golay, không có đa thức trọng số, hệ Steiner, đồ thị giãn nở hay giải mã danh sách. Vì vậy phần lớn các định lý về mã chưa có chứng minh Lean.
+Sau nhiều phát biểu của cuốn sách này có một khung mang tên “Trong Lean”. Khung này cho biết tên của phát biểu trong Lean và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua nó. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh, và F1, Chương 12 dạy cách đọc nó. Thư viện của bộ sách có một môđun cho mỗi chương của cuốn sách này. Thư viện Lean Mathlib có khoảng cách Hamming, các hàm entropy, trường hữu hạn, đa thức với thuật toán Euclid, định thức Vandermonde và phép nội suy Lagrange. Nó không có các mã tuyến tính, cyclic, Reed-Solomon, BCH, Reed-Muller hay Golay, không có đa thức trọng số, hệ Steiner, đồ thị giãn nở hay giải mã danh sách. Vì vậy các định nghĩa cho những chủ đề này nằm trong thư viện của bộ sách.
 
 ## Cách đọc
 

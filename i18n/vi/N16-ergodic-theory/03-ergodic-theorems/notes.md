@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú và lịch sử"
 source: content/N16-ergodic-theory/03-ergodic-theorems/notes.md
-source_hash: "f8c47ef8"
+source_hash: "0f63eb5f"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Bourgain chứng minh rằng các trung bình $\frac1N \sum_{n<N} f(T^{n^2}x)$ h
 
 ## Đi tiếp đến đâu
 
-Chương 4 thay các trung bình bằng chính các số hạng và hỏi về tính trộn. Chương 6 áp dụng @thm:bkh-birkhoff cho các liên phân số, và Chương 8 định nghĩa entropy bằng @lem:bkh-fekete. Chương 10 cắt một hệ thành các phần ergodic, và Chương 11 nghiên cứu các trung bình trên nhiều lũy thừa của $T$. Định lý Oseledets nằm trong N27, và định lý Bourgain thuộc về N37.
+Chương 4 thay các trung bình bằng chính các số hạng và hỏi về tính trộn. Chương 6 áp dụng @thm:bkh-birkhoff cho các liên phân số, và Chương 8 định nghĩa entropy bằng @lem:bkh-fekete. Chương 10 cắt một hệ thành các phần ergodic, và Chương 11 nghiên cứu các trung bình trên nhiều lũy thừa của $T$. Định lý Oseledets nằm trong quyển dự kiến N42, và định lý Bourgain thuộc về N37.
 
 Chứng minh của @cor:bkh-strong-law là chứng minh thứ ba trong bộ sách này, sau các Chương 4 và 11 của P3. Bổ đề mặt trời mọc trong Chương 1 của N13 có cùng bức tranh như @fig:bkh-maximal.
 

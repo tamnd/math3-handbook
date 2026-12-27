@@ -31,6 +31,7 @@ In practice the step for $\alpha$ splits into three cases, as each ordinal is $0
 
 ::: proposition prop:tfr-induction-three (Induction with three cases)
 Let $\varphi(x)$ be a formula. Suppose that
+
 1. $\varphi(0)$ holds;
 2. for each ordinal $\alpha$, $\varphi(\alpha)$ implies $\varphi(\alpha + 1)$;
 3. for each limit ordinal $\lambda$, if $\varphi(\beta)$ holds for all $\beta < \lambda$, then $\varphi(\lambda)$ holds.

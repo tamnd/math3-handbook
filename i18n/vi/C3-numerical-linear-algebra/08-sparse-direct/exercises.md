@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C3-numerical-linear-algebra/08-sparse-direct/exercises.md
-source_hash: "958ce46c"
+source_hash: "8deed159"
 translator: agent
 reviewed_by: ""
 ---
@@ -121,6 +121,9 @@ Dùng gói `examples/C3/sparse` hoặc chương trình của riêng bạn.
 
 ::: exercise exr:spm-lean-count {level=2 lean=true}
 Trong Lean với Mathlib, định nghĩa ma trận 5 điểm của lưới $3 \times 3$ là `gridA : Matrix (Fin 9) (Fin 9) ℤ`, với các điểm được đánh số theo từng hàng bắt đầu từ 0. Chứng minh rằng nó có đúng 33 phần tử khác không và nó đối xứng.
+:::
+
+::: lean exr:spm-lean-count
 :::
 
 ## Cùng trao đổi

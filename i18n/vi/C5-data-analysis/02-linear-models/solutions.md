@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C5-data-analysis/02-linear-models/solutions.md
-source_hash: "d8855182"
+source_hash: "bbe69e32"
 translator: agent
 reviewed_by: ""
 ---
@@ -113,6 +113,7 @@ Vậy $K + k + 1$ B-spline sinh ra mọi hàm của @eq:linm-truncated-power, v�
 
 ::: solution exr:linm-koenker
 Mỗi khẳng định suy ra từ một phép đổi biến trong $F_\tau$.
+
 1. $\rho_\tau(\lambda u) = \lambda \rho_\tau(u)$ với $\lambda > 0$, nên $F_\tau(\lambda b; \lambda y) = \lambda F_\tau(b; y)$, và $b$ là điểm cực tiểu với $y$ khi và chỉ khi $\lambda b$ là điểm cực tiểu với $\lambda y$.
 2. $\rho_\tau(-u) = \rho_{1-\tau}(u)$, vì $-u(\tau - \mathbf{1}[-u < 0]) = u(1 - \tau - \mathbf{1}[u < 0])$ với $u \ne 0$. Vì vậy $F_\tau(-b; -y) = F_{1-\tau}(b; y)$.
 3. $(y + X\gamma) - X(b + \gamma) = y - Xb$, nên $F_\tau(b + \gamma; y + X\gamma) = F_\tau(b; y)$.

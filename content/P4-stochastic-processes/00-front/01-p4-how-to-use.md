@@ -56,7 +56,7 @@ Each chapter has the same parts.
 
 A few theorems are stated without proof, because their proofs need more than this book can hold. De Finetti's theorem in Chapter 1 and the theorem of Bayer and Diaconis on the riffle shuffle in Chapter 4 are among them. So are the formula of Lévy and Khintchine in Chapter 5, Blackwell's theorem for laws that are not arithmetic in Chapter 7, and the limit of the size of a large outbreak in Chapter 8. The text marks each of them, says where to find its proof, and checks it on an example or a simulation.
 
-The Lean library Mathlib has Kolmogorov's extension theorem, the Ionescu-Tulcea theorem, and invariant, reversible and irreducible kernels. It has filtrations, stopping times and martingales in discrete time, total variation, Prokhorov's theorem in both directions, and Gaussian processes. It also has Brownian motion as a property of a process. It has no ergodic theorem for chains, no mixing times, no point processes, no renewal theory and no branching processes. It also has no existence theorem for Brownian motion and no Donsker theorem, so these results have no Lean proof yet.
+The Lean library Mathlib has Kolmogorov's extension theorem, the Ionescu-Tulcea theorem, and invariant, reversible and irreducible kernels. It has filtrations, stopping times and martingales in discrete time, total variation, Prokhorov's theorem in both directions, and Gaussian processes. It also has Brownian motion as a property of a process. It has no ergodic theorem for chains, no mixing times, no point processes, no renewal theory and no branching processes. It also has no existence theorem for Brownian motion and no Donsker theorem.
 
 ## How to read
 

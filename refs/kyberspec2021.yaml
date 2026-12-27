@@ -1,0 +1,11 @@
+key: kyberspec2021
+type: report
+authors: [Roberto Avanzi, Joppe Bos, Léo Ducas, Eike Kiltz, Tancrède Lepoint, Vadim Lyubashevsky, John M. Schanck, Peter Schwabe, Gregor Seiler, Damien Stehlé]
+last_names: [Avanzi, Bos, Ducas, Kiltz, Lepoint, Lyubashevsky, Schanck, Schwabe, Seiler, Stehlé]
+title: "CRYSTALS-Kyber: Algorithm Specifications and Supporting Documentation (version 3.02)"
+series: Submission to the third round of the NIST post-quantum cryptography standardization process
+publisher: National Institute of Standards and Technology
+year: 2021
+url: https://pq-crystals.org/kyber/data/kyber-specification-round3-20210804.pdf
+open: true
+note: The specification of Kyber of 4 August 2021, from which ML-KEM was made. Theorem 1 bounds the advantage against the encryption scheme by module-LWE, and Section 5.1 explains why its security is estimated as that of plain LWE.

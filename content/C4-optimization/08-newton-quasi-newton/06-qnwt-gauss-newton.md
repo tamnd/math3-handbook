@@ -60,6 +60,7 @@ Far from $x^*$, or when $J_k$ is close to rank deficient, the Gauss-Newton step 
 ::: proposition prop:qnwt-levenberg-marquardt (The Levenberg-Marquardt step) {lean="none: the properties of the damped step need long matrix algebra that Mathlib does not have"}
 Let $J \in \mathbb{R}^{N \times n}$ and $r \in \mathbb{R}^N$ with $J^{\mathsf T} r \ne 0$. For $\lambda > 0$ put
 $$ d(\lambda) = -(J^{\mathsf T} J + \lambda I)^{-1} J^{\mathsf T} r . $$ {#eq:qnwt-lm}
+
 1. $d(\lambda)$ is the unique minimizer of $\lVert J d + r \rVert^2 + \lambda \lVert d \rVert^2$.
 2. $d(\lambda)$ minimizes $\lVert J d + r \rVert^2$ over the ball $\lVert d \rVert \le \lVert d(\lambda) \rVert$.
 3. $\lVert d(\lambda) \rVert$ decreases strictly in $\lambda$, and $\lambda d(\lambda) \to -J^{\mathsf T} r$ as $\lambda \to \infty$. If $J$ has full column rank, $d(\lambda)$ tends to the Gauss-Newton step as $\lambda \to 0$.

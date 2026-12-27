@@ -1,0 +1,3 @@
+# The alt text of figs/C9/c9-dlgc-lattice.py in Vietnamese.
+alt:
+  c9-dlgc-lattice: "Các điểm nguyên (s, t) với s từ 0 đến 22 và t từ 0 đến 5, vẽ bằng các chấm nhạt. Các điểm có s đồng dư với 3t modulo 11 là chấm đậm: (0, 0), (11, 0), (22, 0), (3, 1), (14, 1), (6, 2), (17, 2), và cứ thế tiếp tục. Mỗi hàng dịch sang phải 3 so với hàng ngay dưới. Hai mũi tên từ gốc tọa độ tới (11, 0) và tới (3, 1) tạo thành một cơ sở, và hình bình hành mà hai mũi tên này căng được tô màu. Hai điểm rỗng (5, 1) và (8, 2) có nhãn f = 4. Hiệu của hai điểm này là (3, 1), và hiệu này nằm trong dàn."

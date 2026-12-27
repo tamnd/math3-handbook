@@ -10,6 +10,7 @@ So $\mathbb{Z}/6$ looks like $H \times K \cong \mathbb{Z}/3 \times \mathbb{Z}/2$
 
 ::: definition def:sdp-internal-direct (Internal direct product)
 A group $G$ is the **internal direct product** of two subgroups $H$ and $K$ when
+
 1. $H$ and $K$ are normal in $G$,
 2. $H \cap K = \{e\}$, and
 3. $HK = G$, that is, every element of $G$ is a product $hk$ with $h \in H$ and $k \in K$.

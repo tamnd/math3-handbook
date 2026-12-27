@@ -8,7 +8,7 @@ K. Gödel proved the first incompleteness theorem in 1931, for a system of types
 
 ## Where it goes
 
-This chapter ends the volume. F5, Computability, gives programs an exact definition, proves @prop:inc-representability, and studies the decidable and the listable sets. It is also where the derivability conditions of @prop:inc-derivability-conditions get their proofs. F8, Model Theory, returns to the nonstandard models of $\mathsf{PA}$, among them the models of $\neg G_{\mathsf{PA}}$. F13, Proof Theory, compares theories by the sentences $\mathrm{Con}_T$ that they prove, and proves $\mathrm{Con}_{\mathsf{PA}}$ with induction along $\varepsilon_0$.
+This chapter ends the volume. F5, Computability, gives programs an exact definition, proves @prop:inc-representability, and studies the decidable and the listable sets. It also proves condition D1 of @prop:inc-derivability-conditions, and it explains the ideas behind D2 and D3 with references for their proofs. F8, Model Theory, returns to the nonstandard models of $\mathsf{PA}$, among them the models of $\neg G_{\mathsf{PA}}$. F13, Proof Theory, compares theories by the sentences $\mathrm{Con}_T$ that they prove, and proves $\mathrm{Con}_{\mathsf{PA}}$ with induction along $\varepsilon_0$.
 
 ## Other books
 

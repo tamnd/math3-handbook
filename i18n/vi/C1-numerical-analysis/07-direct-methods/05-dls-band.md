@@ -23,6 +23,7 @@ Phản ví dụ: một ma trận có hàng cuối và cột cuối đầy đủ 
 
 ::: proposition prop:dls-band-lu (LU của một ma trận băng) {lean="none: chứng minh dài: quy nạp trên các bước khử, theo dõi các phần tử bằng 0"}
 Cho $A$ có độ rộng băng dưới $p$ và độ rộng băng trên $q$.
+
 1. Nếu phép khử không chọn trụ chạy đến cùng, thì $L$ có độ rộng băng dưới $p$, $U$ có độ rộng băng trên $q$, và phép phân tích tốn không quá $n(2pq + p)$ flop.
 2. Với chọn trụ một phần, $U$ có độ rộng băng trên không quá $p + q$, và mỗi cột của $L$ có không quá $p$ phần tử khác không dưới đường chéo.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/S10-integers-and-rational-numbers/00-front/01-about-integers.md
-source_hash: "57cac320"
+source_hash: "41cedaa5"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,8 +41,6 @@ Chương nào cũng có cùng các phần, để bạn luôn biết mình đang 
 9. Tóm tắt của chương.
 10. Bài tập theo một chiếc thang ba bậc. Một sao (★) là dùng trực tiếp một mục. Hai sao (★★) cần chọn cách làm. Ba sao (★★★) cần một ý tưởng. Mọi bài tập đều có đáp số hoặc lời giải đầy đủ ở cuối chương.
 11. “Cùng trao đổi”: những câu hỏi để bàn với một người bạn hoặc một nhóm, một ý để giải thích cho người khác, và một dự án nhỏ để trình bày với mọi người.
-
-Một số chương còn có một khung tên là “Máy tính đã kiểm tra điều này”. Khung đó cho thấy một quy tắc của cuốn sách đã được kiểm tra bằng một chương trình máy tính chuyên kiểm tra các phép chứng minh. Bạn không cần đọc chương trình. Khung đó cho bạn biết lý do trong bài là đầy đủ.
 
 ## Đọc với cây bút chì
 

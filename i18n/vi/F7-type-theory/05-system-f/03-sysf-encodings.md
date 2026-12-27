@@ -1,7 +1,7 @@
 ---
 title: "Dữ liệu trong Hệ F"
 source: content/F7-type-theory/05-system-f/03-sysf-encodings.md
-source_hash: "53ac3832"
+source_hash: "f436a76a"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,6 +78,7 @@ Với định lý Girard của Chương 6, mọi hạng thức đóng có một 
 
 ::: proposition prop:sysf-numerals (Số học trên các số)
 Với mọi kiểu $A$, mọi hạng thức đóng $f : A \to A$ và $a : A$, và mọi $m, n \ge 0$:
+
 1. $\overline{n}\,[A]\,f\,a \twoheadrightarrow_\beta f^n a$;
 2. $\mathrm{succ}\,\overline{n} \twoheadrightarrow_\beta \overline{n + 1}$, $\mathrm{add}\,\overline{m}\,\overline{n} \twoheadrightarrow_\beta \overline{m + n}$ và $\mathrm{mul}\,\overline{m}\,\overline{n} \twoheadrightarrow_\beta \overline{m n}$;
 3. $\mathrm{iszero}\,\overline{0} \twoheadrightarrow_\beta \mathrm{true}$ và $\mathrm{iszero}\,\overline{n + 1} \twoheadrightarrow_\beta \mathrm{false}$.

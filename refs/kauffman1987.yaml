@@ -1,0 +1,12 @@
+key: kauffman1987
+type: article
+authors: [Louis H. Kauffman]
+title: State models and the Jones polynomial
+journal: Topology
+volume: 26
+number: 3
+year: 1987
+pages: 395-407
+doi: 10.1016/0040-9383(87)90009-7
+open: true
+note: Computes the Jones polynomial by a sum over states, where each crossing is replaced by two planar pictures.

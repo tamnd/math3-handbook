@@ -1,7 +1,7 @@
 ---
 title: Mặt cầu, mặt xuyến và số Betti
 source: content/G4-manifolds/10-de-rham/04-drc-spheres-tori.md
-source_hash: "a6079f24"
+source_hash: "4df620bf"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,7 @@ Cho $n \ge 1$. Khi đó $H^k(S^n) \cong \mathbb{R}$ với $k = 0$ và $k = n$, v
 
 ::: proof
 Trường hợp $n = 1$ là @prop:drc-circle. Cho $n \ge 2$, và giả sử kết quả đúng với $S^{n-1}$. Đặt $U = S^n \setminus \{N\}$ và $V = S^n \setminus \{S\}$, mặt cầu bỏ đi cực bắc và bỏ đi cực nam. Các phép chiếu nổi là các vi phôi từ $U$ và $V$ lên $\mathbb{R}^n$, và chúng biến $U \cap V$ lên $\mathbb{R}^n \setminus \{0\}$. Vậy $U$ và $V$ có đối đồng điều $\mathbb{R}$ ở bậc $0$ và $0$ ở các bậc cao hơn (@thm:drc-poincare-lemma), và $H^k(U \cap V) \cong H^k(S^{n-1})$ theo @eq:drc-punctured.
+
 1. Với $k \ge 1$, đoạn $H^k(U) \oplus H^k(V) \to H^k(U \cap V) \to H^{k+1}(S^n) \to H^{k+1}(U) \oplus H^{k+1}(V)$ của @eq:drc-mayer-vietoris có $0$ ở cả hai đầu. Vậy $\delta \colon H^k(S^{n-1}) \cong H^{k+1}(S^n)$. Theo giả thiết quy nạp, điều này cho $H^n(S^n) \cong \mathbb{R}$ và $H^{k+1}(S^n) = 0$ với $1 \le k \le n - 2$.
 2. Ở bậc $0$, dãy là $0 \to H^0(S^n) \to \mathbb{R}^2 \to H^0(U \cap V) \to H^1(S^n) \to 0$. Ở đây $U \cap V$ liên thông và $H^0(U \cap V) \cong \mathbb{R}$. Ánh xạ $\beta^*(a, b) = b - a$ là toàn ánh, nên $H^1(S^n) = 0$, và $H^0(S^n) \cong \mathbb{R}$.
 3. Trên bậc $n$, mọi nhóm đều bằng $0$. Dạng thể tích có tích phân dương, nên nó không khớp (@prop:stk-exact-zero), và lớp của nó sinh ra đường thẳng $H^n(S^n)$.

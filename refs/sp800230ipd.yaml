@@ -1,0 +1,12 @@
+key: sp800230ipd
+type: report
+authors: [Dustin Moody, Quynh Dang]
+title: Additional SLH-DSA Parameter Sets for Limited Signature Use Cases
+series: NIST Special Publication 800-230, Initial Public Draft
+publisher: National Institute of Standards and Technology
+year: 2026
+doi: 10.6028/NIST.SP.800-230.ipd
+url: https://csrc.nist.gov/pubs/sp/800/230/ipd
+accessed: 2026-12-25
+open: true
+note: The draft of 13 April 2026 with parameter sets of SLH-DSA for keys that sign far fewer than 2^64 messages; comments closed on 12 June 2026.
