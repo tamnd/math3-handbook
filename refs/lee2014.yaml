@@ -1,0 +1,13 @@
+key: lee2014
+type: article
+authors: [Gyesik Lee]
+last_names: [Lee]
+title: Friedman-Weiermann style independence results beyond Peano arithmetic
+venue: Journal of the Korean Mathematical Society
+volume: 51
+number: 2
+pages: 383-402
+year: 2014
+doi: 10.4134/jkms.2014.51.2.383
+open: true
+note: States the finite form of the theorem of Kruskal with the bound k + i as a theorem of Friedman and Smith that ATR₀ does not prove, and finds the threshold for slower bounds.

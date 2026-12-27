@@ -1,0 +1,14 @@
+key: buss1998fragments
+type: incollection
+authors: [Samuel R. Buss]
+title: First-order proof theory of arithmetic
+booktitle: Handbook of Proof Theory
+editors: [Samuel R. Buss]
+series: Studies in Logic and the Foundations of Mathematics
+volume: 137
+publisher: Elsevier
+year: 1998
+pages: 79-147
+doi: 10.1016/S0049-237X(98)80017-7
+open: false
+note: Fragments of arithmetic, their provably total functions by the witnessing method, bounded arithmetic, and the incompleteness theorems.

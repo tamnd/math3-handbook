@@ -1,0 +1,11 @@
+key: openai2026semialgebraic
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "Symmetry of semialgebraic bounded domains with compact quotient"
+series: "Preprint of September 24, 2026"
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Symmetry-of-semialgebraic-bounded-domains-with-compact-quotient-September-24-2026/paper.pdf
+open: true
+note: "Claims that a bounded semialgebraic domain with a properly discontinuous cocompact group of automorphisms is biholomorphic to a bounded symmetric domain. Not refereed."

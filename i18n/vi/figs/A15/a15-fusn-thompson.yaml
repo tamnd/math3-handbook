@@ -1,0 +1,7 @@
+# The labels of figs/A15/a15-fusn-thompson.py in Vietnamese.
+'$q\text{-group}$': '$q\text{-nhóm}$'
+'$p\text{-group}$': '$p\text{-nhóm}$'
+'$|A| \text{ maximal}$': '$|A| \text{ lớn nhất}$'
+'fixed vectors': 'vectơ bất động'
+alt:
+  a15-fusn-thompson: 'Bên trái: sơ đồ các nhóm con. Một đường đi lên từ 1 đến V = Z(Q), đến Q, đến K và đến G. Từ Q một đường khác đi đến P và từ P đến G. Bước từ Q đến K được ghi là q-nhóm, bước từ K đến G là p-nhóm. Bên phải: hai trục số cho chỉ số của C_V(A) trong V. Ở trục trên, cho p lẻ, một thanh đi từ bên trái đến |A : A giao Q| với đầu mút đặc, và một thanh thứ hai bắt đầu ở đó với đầu mút rỗng và đi sang phải. Ở trục dưới, cho p = 2, cả hai thanh có đầu mút đặc tại 2.'

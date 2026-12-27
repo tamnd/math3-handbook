@@ -17114,3 +17114,152 @@
   home: N15/06-levi-problem/07-lvpb-cousin-two
   prerequisites: [cousin-problem-first]
   mathlib: none
+- id: logarithmic-capacity-point
+  term:
+    en: logarithmic capacity with respect to a point
+    vi: dung lượng lôgarit đối với một điểm
+  forms:
+    en: [capacity with respect to a point]
+    vi: []
+  home: N15/12-ohsawa-takegoshi/02-otex-statement
+  prerequisites: [greens-function, subharmonic-function]
+  mathlib: none
+- id: ohsawa-takegoshi-theorem
+  term:
+    en: Ohsawa-Takegoshi theorem
+    vi: định lý Ohsawa-Takegoshi
+  forms:
+    en: []
+    vi: []
+  home: N15/12-ohsawa-takegoshi/02-otex-statement
+  prerequisites: [logarithmic-capacity-point, hormander-l2-theorem, pseudoconvex-domain]
+  mathlib: none
+- id: suita-conjecture
+  term:
+    en: Suita conjecture
+    vi: giả thuyết Suita
+  forms:
+    en: ["Suita's conjecture"]
+    vi: []
+  home: N15/12-ohsawa-takegoshi/06-otex-suita
+  prerequisites: [ohsawa-takegoshi-theorem, logarithmic-capacity-point]
+  mathlib: none
+- id: lelong-number
+  term:
+    en: Lelong number
+    vi: số Lelong
+  forms:
+    en: [Lelong numbers]
+    vi: []
+  home: N15/12-ohsawa-takegoshi/07-otex-siu
+  prerequisites: [plurisubharmonic-function]
+  mathlib: none
+- id: demailly-approximation
+  term:
+    en: Demailly's approximation
+    vi: xấp xỉ Demailly
+  forms:
+    en: []
+    vi: []
+  home: N15/12-ohsawa-takegoshi/07-otex-siu
+  prerequisites: [ohsawa-takegoshi-theorem, plurisubharmonic-function]
+  mathlib: none
+- id: siu-semicontinuity-theorem
+  term:
+    en: Siu's semicontinuity theorem
+    vi: định lý nửa liên tục Siu
+  forms:
+    en: []
+    vi: []
+  home: N15/12-ohsawa-takegoshi/07-otex-siu
+  prerequisites: [lelong-number, demailly-approximation, complex-analytic-set]
+  mathlib: none
+- id: multiplier-ideal-sheaf
+  term:
+    en: multiplier ideal sheaf
+    vi: bó iđêan nhân tử
+  forms:
+    en: [multiplier ideal sheaves]
+    vi: []
+  home: N15/12-ohsawa-takegoshi/08-otex-multiplier
+  prerequisites: [plurisubharmonic-function, coherent-analytic-sheaf, hormander-l2-theorem]
+- id: bergman-space
+  term:
+    en: Bergman space
+    vi: không gian Bergman
+  forms:
+    en: []
+    vi: []
+  home: N15/11-bergman-kernel/02-berg-kernel
+  prerequisites: [holomorphic-function-several, lp-space, hilbert-space]
+  mathlib: none
+- id: bergman-kernel
+  term:
+    en: Bergman kernel
+    vi: nhân Bergman
+  forms:
+    en: [Bergman kernels]
+    vi: []
+  home: N15/11-bergman-kernel/02-berg-kernel
+  prerequisites: [bergman-space, riesz-frechet-theorem, complete-orthonormal-system]
+  mathlib: none
+- id: bergman-projection
+  term:
+    en: Bergman projection
+    vi: phép chiếu Bergman
+  forms:
+    en: []
+    vi: []
+  home: N15/11-bergman-kernel/02-berg-kernel
+  prerequisites: [bergman-space, orthogonal-projection]
+  mathlib: none
+- id: bergman-metric
+  term:
+    en: Bergman metric
+    vi: mêtric Bergman
+  forms:
+    en: []
+    vi: []
+  home: N15/11-bergman-kernel/04-berg-metric
+  prerequisites: [bergman-kernel, biholomorphic-domains, levi-form]
+  mathlib: none
+- id: cr-hypersurface
+  term:
+    en: real hypersurface with its CR structure
+    vi: siêu mặt thực với cấu trúc CR
+  forms:
+    en: []
+    vi: []
+  home: N15/11-bergman-kernel/06-berg-hypersurface
+  prerequisites: [defining-function-boundary, levi-form]
+  mathlib: none
+- id: cr-function
+  term:
+    en: CR function
+    vi: hàm CR
+  forms:
+    en: [CR functions]
+    vi: []
+  home: N15/11-bergman-kernel/06-berg-hypersurface
+  prerequisites: [cr-hypersurface, tangential-cauchy-riemann]
+  mathlib: none
+- id: tangential-cauchy-riemann
+  term:
+    en: tangential Cauchy-Riemann equations
+    vi: phương trình Cauchy-Riemann tiếp xúc
+  forms:
+    en: []
+    vi: []
+  home: N15/11-bergman-kernel/06-berg-hypersurface
+  prerequisites: [cr-hypersurface, holomorphic-function-several]
+  mathlib: none
+- id: lewy-extension-theorem
+  term:
+    en: Lewy's extension theorem
+    vi: định lý thác triển Lewy
+  forms:
+    en: []
+    vi: []
+  home: N15/11-bergman-kernel/08-berg-lewy-extension
+  prerequisites: [cr-function, cauchy-transform-plane, levi-form]
+  mathlib: none

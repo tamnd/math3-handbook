@@ -1,0 +1,5 @@
+title: Fusion and Alperin's fusion theorem
+budget: 38
+concepts: [fusion-in-sylow-subgroup, control-of-fusion, weakly-closed-subgroup, focal-subgroup, p-local-subgroup, alperin-fusion-theorem, strongly-p-embedded-subgroup, essential-subgroup, p-nilpotent-group, fusion-system]
+figures: [a15-fusn-opening, a15-fusn-control, a15-fusn-focal, a15-fusn-chain, a15-fusn-embedded, a15-fusn-gl3, a15-fusn-frobenius, a15-fusn-thompson, a15-fusn-category]
+sources: [alperin1967, aschbacher2011, broto2003, burrell2026, cartaneilenberg1956, chermak2013, craven2011, frobenius1901a, glauberman1966, glauberman1968, goldschmidt1970a, grun1936, henkelynd2022, higman1953, isaacs2008, kurzweil2004, levioliver2002, mathlib2026, puig2006, ruizviruel2004, solomon1974, thompson1959, thompson1964]
