@@ -78,6 +78,9 @@ Use `examples/C3/precond` or your own program. For the model problem with $m = 1
 In Lean with Mathlib, prove that $\varphi = (1 + \sqrt{5})/2$ satisfies $\varphi^{2} - \varphi - 1 = 0$, so it is an eigenvalue in @thm:pcd-saddle-three. Use `Real.sq_sqrt` and `ring`.
 :::
 
+::: lean exr:pcd-lean
+:::
+
 ## Talk about it
 
 - A preconditioner that halves the steps and doubles the cost of a step gains nothing. How would you measure the gain on your own machine, and what would you report to a colleague?

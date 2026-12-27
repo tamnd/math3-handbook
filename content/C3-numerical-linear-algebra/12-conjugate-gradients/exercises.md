@@ -78,6 +78,9 @@ Use `examples/C3/cg` or your own program. For the model problem with $m = 15, 31
 In Lean with Mathlib, prove that a real polynomial $P$ of degree at most $n$ with $\lvert P(x) \rvert \le 1$ on $[-1, 1]$ satisfies $P(x) \le T_n(x)$ for $x \ge 1$. Use `Polynomial.Chebyshev.eval_iterate_derivative_le_of_forall_abs_le_one` with $k = 0$. This is the inequality of the uniqueness proof of @thm:cgm-chebyshev-minmax.
 :::
 
+::: lean exr:cgm-lean
+:::
+
 ## Talk about it
 
 - The bound of @cor:cgm-kappa-bound is the best that $\kappa$ can give, and CG often beats it by a factor of two. Would you report the bound or a measured count of steps to someone who plans a computation?

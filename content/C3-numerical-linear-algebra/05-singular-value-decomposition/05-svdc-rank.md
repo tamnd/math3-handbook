@@ -8,6 +8,9 @@ The opening section found three reasonable ranks for one matrix. The SVD turns t
 Let $A$ be a real $m \times n$ matrix with singular values $\sigma_1 \ge \sigma_2 \ge \dots$, and let $\tau \ge 0$. The **numerical rank** of $A$ for the tolerance $\tau$ is the number $\operatorname{rank}_\tau(A)$ of singular values with $\sigma_i > \tau$.
 :::
 
+::: lean def:svdc-numerical-rank
+:::
+
 For $\tau = 0$ this is the rank. By the theorem of Eckart and Young (@thm:eckart-young), the nearest matrix of rank at most $k$ in the 2-norm is at distance $\sigma_{k + 1}$. So $\operatorname{rank}_\tau(A)$ is the smallest rank of a matrix $B$ with $\lVert A - B \rVert_2 \le \tau$. @exr:svdc-distance proves the case $k = n - 1$.
 
 The tolerance should match the uncertainty in $A$. If the entries come from a computation in double precision, $\tau = \max(m, n)\, \varepsilon_{\mathrm{mach}} \sigma_1$ is the usual choice. If they are measured to a few digits, $\tau$ is the size of the measurement error.

@@ -51,7 +51,7 @@ Let $T^2$ be the torus of revolution @eq:smf-torus with the angle charts of @ex:
 
 The circle and the torus carry fields without zeros. So does every sphere of odd dimension.
 
-::: proposition prop:vff-odd-spheres (Odd spheres) {lean="none: this library has not stated it yet"}
+::: proposition prop:vff-odd-spheres (Odd spheres)
 On $S^{2n - 1} \subseteq \mathbb{R}^{2n}$ the field
 $$ X(x_1, x_2, \dots, x_{2n - 1}, x_{2n}) = (-x_2, x_1, \dots, -x_{2n}, x_{2n - 1}) $$ {#eq:vff-odd-field}
 is a smooth vector field with $\lVert X(p) \rVert = 1$ at each point. In particular it has no zero.
@@ -59,6 +59,9 @@ is a smooth vector field with $\lVert X(p) \rVert = 1$ at each point. In particu
 
 ::: proof
 The map $X$ is linear on $\mathbb{R}^{2n}$, so it is smooth. At $p \in S^{2n - 1}$ the terms of $p \cdot X(p)$ cancel in pairs, $-x_1 x_2 + x_2 x_1 = 0$ and so on. So $X(p) \in p^\perp = T_pS^{2n - 1}$, and @prop:vff-restriction applies. The length of $X(p)$ is the length of $p$, which is $1$.
+:::
+
+::: lean prop:vff-odd-spheres
 :::
 
 With $z_k = x_{2k - 1} + i x_{2k}$, the field @eq:vff-odd-field is the multiplication by $i$ on $\mathbb{C}^n$. For $n = 1$ it is the rotation field of the circle. For $n = 2$ it is the field $(-x_2, x_1, -x_4, x_3)$ on $S^3$, which we call the Hopf field. Its curves are the circles $t \mapsto e^{it} z$, the fibres of the Hopf map of @prop:sie-hopf-map. @fig:vff-odd-sphere draws them in the stereographic view of $S^3$, where they become linked circles.

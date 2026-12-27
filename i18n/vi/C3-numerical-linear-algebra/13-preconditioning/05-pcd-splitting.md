@@ -1,7 +1,7 @@
 ---
 title: Phép tách, đa thức và nghịch đảo xấp xỉ
 source: content/C3-numerical-linear-algebra/13-preconditioning/05-pcd-splitting.md
-source_hash: "96bda91a"
+source_hash: "cfe86819"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Khi đó ma trận SSOR $M$ của @prop:cit-ssor-split bằng $\check{L} \check{
 Nhân ra: $\check{L} \check{L}^{\mathsf T} = (\omega (2 - \omega))^{-1} (D - \omega L) D^{-1/2} D^{-1/2} (D - \omega L^{\mathsf T})$, đó chính là $M$ của @prop:cit-ssor-split. Đường chéo của $\check{L}$ là $D^{1/2} / \sqrt{\omega(2 - \omega)} > 0$, và phần dưới ngặt của nó là một bội của $L D^{-1/2}$, ma trận có cấu trúc thưa của $L$.
 :::
 
+::: lean prop:pcd-ssor-symmetric
+:::
+
 Vậy **bộ tiền điều kiện SSOR** trông giống IC(0) với một nhân tử không cần tính. Theo @prop:cit-ssor-split, nhắc lại, $M$ xác định dương và các trị riêng của $M^{-1} A$ nằm trong $(0, 1]$. Với $\omega$ gần giá trị tối ưu của SOR, $\kappa(M^{-1} A)$ có bậc $h^{-1}$ trên bài toán mẫu, so với $h^{-2}$ khi $\omega = 1$ [@axelsson1994]. Ta phát biểu điều này mà không chứng minh. Trong @fig:pcd-kappa-h, SSOR tại $\omega_{\mathrm{opt}}$ có $\kappa = 16.20$ khi $m = 63$ và các tỉ số gần 2. Trong @fig:pcd-opening nó cần 34 bước, ít nhất trong năm lựa chọn.
 
 ## Các bộ tiền điều kiện đa thức
@@ -36,6 +39,9 @@ Cho $A = I - B$ với $\rho(B) < 1$, và $p_k(A) = I + B + \dots + B^{k - 1}$, m
 Tổng triệt tiêu dần: $(I + B + \dots + B^{k - 1})(I - B) = I - B^{k}$. Vì $B = I - A$, $p_k(A)$ là một đa thức theo $A$. Các trị riêng của $I - B^{k}$ là $1 - \mu^{k}$, và $\lvert \mu^{k} \rvert \le \rho(B)^{k}$.
 :::
 
+::: lean prop:pcd-neumann
+:::
+
 Sau phép chia tỉ lệ Jacobi, $D^{-1/2} A D^{-1/2} = I - B$, và $\rho(B) < 1$ đúng với một ma trận $A$ chéo trội ngặt có đường chéo dương (@exr:pcd-neumann). Đa thức Neumann chỉ tốt gần $\lambda = 1$. Nếu phổ của $A$ nằm trong một khoảng đã biết $[\lambda_{\mathrm{lo}}, \lambda_{\mathrm{hi}}]$, lựa chọn tốt nhất làm cho $1 - \lambda p(\lambda)$ là đa thức Chebyshev co giãn của @eq:cit-chebyshev-p, nhắc lại. Khi đó $\lambda p(\lambda)$ cách 1 không quá $1 / T_k(\sigma)$ trên khoảng đó.
 
 Có một giới hạn. CG vốn đã áp dụng đa thức tốt nhất cho phổ thật. Một bộ tiền điều kiện đa thức bậc $k - 1$ làm cho mỗi bước ngoài tốn $k$ phép nhân, và tổng số phép nhân không giảm xuống dưới số phép nhân của CG. Thứ nó tiết kiệm là các tích trong, mà trên một máy song song mỗi tích trong cần một phép tính tổng toàn cục.
@@ -46,6 +52,9 @@ Vì sao phải xấp xỉ $A$ rồi nghịch đảo, khi ta có thể xấp xỉ
 
 ::: definition def:pcd-spai (Nghịch đảo xấp xỉ thưa)
 Cho $J$ là một tập các vị trí. **Nghịch đảo xấp xỉ thưa** của $A$ trên $J$, SPAI, là ma trận $M$ cực tiểu hóa $\lVert A M - I \rVert_F$ trên mọi $M$ với $m_{ij} = 0$ khi $(i, j) \notin J$.
+:::
+
+::: lean def:pcd-spai
 :::
 
 Chuẩn Frobenius làm cho bài toán tách rời thành các cột, và đây là điều làm cho SPAI song song được [@grote1997].

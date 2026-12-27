@@ -12,6 +12,9 @@ The matrix $(z I - A)^{-1}$ is the resolvent of $A$ at $z$. At the eigenvalues w
 Let $\varepsilon > 0$. The **pseudospectrum** $\Lambda_\varepsilon(A)$, or $\varepsilon$-pseudospectrum, is the set of $z \in \mathbb{C}$ with $\lVert (z I - A)^{-1} \rVert > 1 / \varepsilon$.
 :::
 
+::: lean def:ept-pseudospectrum
+:::
+
 ::: theorem thm:ept-pseudospectra (Three equivalent definitions) {lean="none: the second set needs the smallest singular value of zI - A and the third the 2-norm of the perturbation, and Mathlib has no ordered singular values"}
 For $\varepsilon > 0$ the following sets are equal:
 

@@ -44,6 +44,9 @@ Let $H$ have rows $(0, 1)$ and $(1, 0)$. With the Rayleigh shift $s = h_{22} = 0
 The matrix $H - s I = H$ is orthogonal, so its QR factorization with positive diagonal is $H = H \cdot I$. Then $H' = R Q + 0 \cdot I = I H = H$. Another choice of signs changes $Q$ to $Q D$ and $R$ to $D R$, which gives $D H D$. A rotation has determinant 1 and $\det H = -1$, so the rotation $G_1$ of @eq:qra-step that makes $r_{11} = 1$ makes $r_{22} = -1$. It gives $-H = D H D$ with $D = \operatorname{diag}(1, -1)$.
 :::
 
+::: lean prop:qra-rayleigh-fails
+:::
+
 C1 met the same matrix in @ex:evc-qr-stall. The eigenvalues are $1$ and $-1$, and the shift 0 lies halfway between them. Inverse iteration with this shift has the rate 1. The Laplacian of @fig:qra-opening stalls for the same reason: its spectrum is symmetric about the shift 2.
 
 ## The Wilkinson shift

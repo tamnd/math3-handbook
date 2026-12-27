@@ -49,6 +49,9 @@ $$ \hat{b}_r = P_r \cdots P_1 b + \sum_{k = 1}^{r} P_r \cdots P_{k + 1} f_k = P_
 because each $P_i$ is its own inverse. The sum is $\Delta b$. Its norm is at most $\sum_{k} \tilde{\gamma}_m (1 + \tilde{\gamma}_m)^{k - 1} \lVert b \rVert_2 = ((1 + \tilde{\gamma}_m)^{r} - 1) \lVert b \rVert_2$, and $(1 + \tilde{\gamma}_m)^{r} \le 1 + \tilde{\gamma}_{rm}$ by the product rule for $\tilde{\gamma}$, applied $r - 1$ times.
 :::
 
+::: lean lem:qrl-sequence
+:::
+
 The orthogonal factor in @eq:qrl-sequence does not depend on $b$. This is what makes the bound columnwise in the theorem.
 
 ## The theorem

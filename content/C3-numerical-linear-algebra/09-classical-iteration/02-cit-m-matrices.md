@@ -30,6 +30,9 @@ Let $B \ge 0$ be a square matrix.
 A real square matrix $A$ is a **Z-matrix** if $a_{ij} \le 0$ for all $i \ne j$. It is an **M-matrix** if $A = sI - B$ with $B \ge 0$ and $s > \rho(B)$.
 :::
 
+::: lean def:cit-m-matrix
+:::
+
 Every M-matrix is a Z-matrix. The 5-point matrix is $4I - B$, where $B$ has a 1 for each pair of neighbours, and $\rho(B) = 4 \cos \pi h < 4$ by @eq:cit-jacobi-eig. So it is an M-matrix.
 
 ::: theorem thm:cit-m-matrix (Three forms of an M-matrix) {lean="none: the proof uses the Perron-Frobenius facts of lem:cit-nonnegative, which Mathlib does not have, and they are also not stated here"}
