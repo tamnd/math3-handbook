@@ -23,7 +23,7 @@ The relations $\operatorname{Code}(x)$ and $x \prec y$, the norm $N(x)$, the sum
 
 1. for all $x$ and $y$ exactly one of $x \prec y$, $x = y$ and $y \prec x$ holds; if $x \prec y$ and $y \prec z$, then $x \prec z$; and never $x \prec 0$;
 2. for all codes $x, y, z$: $x \oplus y$ is a code, $x \oplus y = y \oplus x$, $(x \oplus y) \oplus z = x \oplus (y \oplus z)$, $x \oplus 0 = x$, and if $y \prec z$ then $x \oplus y \prec x \oplus z$;
-3. for all codes $x, y, z$ and all $n$: $\hat\omega^x$, $x \mathbin{\hat{+}} y$ and $x[n]$ are codes; $x \prec \hat\omega^x$; if $x \prec y$ then $\hat\omega^x \prec \hat\omega^y$; if $y \prec z$ then $x \mathbin{\hat{+}} y \prec x \mathbin{\hat{+}} z$; $(x \mathbin{\hat{+}} y) \mathbin{\hat{+}} z = x \mathbin{\hat{+}} (y \mathbin{\hat{+}} z)$; if $x, y \prec \hat\omega^z$ then $x \oplus y \prec \hat\omega^z$; if $x \ne 0$ then $x[n] \prec x$; and if $x$ is a limit, $y \prec x$ and $N(y) \le n$, then $y \prec x[n]$.
+3. the following laws for all codes $x, y, z$ and all $n$. First, $\hat\omega^x$, $x \mathbin{\hat{+}} y$ and $x[n]$ are codes. For the power, $x \prec \hat\omega^x$, and if $x \prec y$ then $\hat\omega^x \prec \hat\omega^y$. For the ordinary sum, $(x \mathbin{\hat{+}} y) \mathbin{\hat{+}} z = x \mathbin{\hat{+}} (y \mathbin{\hat{+}} z)$, and if $y \prec z$ then $x \mathbin{\hat{+}} y \prec x \mathbin{\hat{+}} z$. If $x, y \prec \hat\omega^z$, then $x \oplus y \prec \hat\omega^z$. If $x \ne 0$, then $x[n] \prec x$. If $x$ is a limit, $y \prec x$ and $N(y) \le n$, then $y \prec x[n]$.
 :::
 
 In the first part $x$ and $y$ are any numbers. The hats only separate operations on codes from the sum of numbers, and after this section we leave them out.

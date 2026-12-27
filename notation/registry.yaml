@@ -517,6 +517,8 @@ symbols:
         meaning: 'the number of lists of S gates for n inputs, as N(n, S)'
       - scope: N24/03-hilbert-schmidt-kernels
         meaning: 'the null space of an integral operator K, as N(K)'
+      - scope: F13
+        meaning: 'the norm of a code alpha, the number of its signs omega, as N(\alpha)'
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -548,6 +550,8 @@ symbols:
         meaning: 'the gate that gives 1 if exactly one of its two bits is 1'
       - scope: F14/04-hopf-algebras
         meaning: 'the sum of two maps in the category Ord of finite ordered sets, its tensor product'
+      - scope: F13
+        meaning: 'the natural sum of the codes alpha and beta, all terms of both in falling order'
   - latex: '\mathbb{F}_2'
     meaning: the field with the two elements 0 and 1, where 1 + 1 = 0
     concept: field
@@ -3688,6 +3692,8 @@ symbols:
         meaning: 'the class of (u^2 - 1)/8 modulo 2 for a unit u of Z_2, as o(u)'
       - scope: T5/11-hilbert-symbol
         meaning: the class of (u^2 - 1)/8 modulo 2 for a unit u of Z_2, as o(u)
+      - scope: F13
+        meaning: 'the ordinal that is the value of the expression a, as o(a)'
   - latex: 'O(.)'
     meaning: a function that is at most a constant times g near a point, as f(x) = O(g(x)) for x \to a
     concept: little-o-at-point
@@ -16940,6 +16946,9 @@ symbols:
   - latex: '\# .'
     meaning: the Ackermann number of a hereditarily finite set x, as \#x
     volume: F9
+    local:
+      - scope: F13
+        meaning: 'the number of the expression a, as \# a'
   - latex: '\Diamond'
     meaning: the diamond principle, one sequence of guesses catches each subset of \omega_1 on a stationary set
     concept: diamond-principle
@@ -18466,6 +18475,23 @@ symbols:
   - latex: 'T^S'
     meaning: 'the Skolemization of a theory T, with Skolem function symbols and their axioms'
     concept: skolemization
+    volume: F13
+  # F13 Proof Theory, Chapter 3
+  - latex: '\lambda[n]'
+    meaning: 'the member at the place n of the fundamental sequence of a limit \lambda'
+    concept: fundamental-sequence
+    volume: F13
+  - latex: '\mathrm{Prog}(A)'
+    meaning: 'the formula that says that A is progressive: if A holds below x, then it holds at x'
+    concept: transfinite-induction-schema
+    volume: F13
+  - latex: '\mathrm{TI}(\alpha, A)'
+    meaning: 'transfinite induction up to the code \alpha for the formula A'
+    concept: transfinite-induction-schema
+    volume: F13
+  - latex: '<_{\mathrm{m}}'
+    meaning: 'the multiset order, one or more moves that replace an element by finitely many smaller elements'
+    concept: multiset-order
     volume: F13
   # F8 Model Theory, Chapter 2
   - latex: '[X]^k'

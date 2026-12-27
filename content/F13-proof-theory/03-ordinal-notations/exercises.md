@@ -35,6 +35,7 @@ Let $\alpha$ and $\beta$ be codes with the exponents $\alpha_1, \dots, \alpha_k$
 :::
 
 ::: exercise exr:onot-number-exponents {level=2}
+
 1. Show that a code is below $\omega^\omega$ if and only if all its exponents are natural numbers. Conclude that the codes of this form have the order type $\omega^\omega$.
 2. What is the order type of the set of codes with at most two terms, whose exponents are natural numbers?
 :::
@@ -99,7 +100,7 @@ A *computable well-order* is a decidable set $D \subseteq \mathbb{N}$ with a dec
 ::: exercise exr:onot-descent-back {level=4 source=hirst1994}
 Let $L$ be a linear order on a set of natural numbers. We write a finite multiset on $L$ as a list $x_1 \ge x_2 \ge \dots \ge x_l$, and we compare lists as in part 2 of @def:onot-code. By the proof of @prop:onot-multiset-type this is the multiset order over $L$. Let $M_0, M_1, M_2, \dots$ be an infinite sequence of lists that goes down strictly. The goal is an infinite sequence in $L$ that goes down strictly. The proof should name each set that it uses.
 
-1. Suppose that there are a place $p \ge 1$ and a stage $s$ such that from the stage $s$ on the first $p - 1$ entries do not change, and that the entries at the place $p$ change again and again. Show that each $M_i$ with $i \ge s$ has at least $p$ entries, and find the sequence in $L$.
+1. Let $p \ge 1$ be a place and $s$ a stage. Suppose that the first $p - 1$ entries do not change from the stage $s$ on, and that the entries at the place $p$ change again and again. Show that each $M_i$ with $i \ge s$ has at least $p$ entries, and find the sequence in $L$.
 2. Suppose now that there is no such place. Show that for each $p$ all lists from some stage on have at least $p$ entries, and that the entry at the place $p$ is the same number $c_p$ from some stage on. Which formula defines the sequence $c_1, c_2, \dots$?
 3. Let $q_i$ be the first place at which $M_i$ and the sequence $c$ differ. Show that it exists, that $M_i$ has a larger entry there than $c$, and that $q_i$ tends to infinity.
 4. Show that $c$ goes down strictly at infinitely many places.

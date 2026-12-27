@@ -17,12 +17,12 @@ The smaller code has the larger norm. The norm does not respect the order, and i
 
 ## Codes and trees
 
-In @fig:onot-codes each vertex except the root stands for one sign $\omega$. So a code of norm $n$ is a tree with $n + 1$ vertices. Is each tree a code? The branches of a code are in falling order. A tree in the sense of combinatorics has no order among its branches. We can sort them, and we can do this in one way only.
+In @fig:onot-codes each vertex except the root stands for one sign $\omega$. So a code of norm $n$ is a tree with $n + 1$ vertices. Is each tree a code? The branches of a code are in falling order. A rooted tree of combinatorics has no order among its branches. Such trees are called unlabelled rooted trees: two of them are the same if one becomes the other by a change of the order of the branches (D2, @sec:smb-trees). We can sort the branches, and we can do this in one way only.
 
 ::: proposition prop:onot-trees (Codes are rooted trees) {lean="none: Mathlib has no unlabelled rooted trees"}
 Let $t_n$ be the number of codes of norm $n$.
 
-1. The codes of norm $n$ correspond one to one to the [[unlabelled-rooted-tree|unlabelled rooted trees]] with $n + 1$ vertices.
+1. The codes of norm $n$ correspond one to one to the unlabelled rooted trees with $n + 1$ vertices.
 2. $t_0 = 1$, and for $n \ge 1$
 $$ t_n = \sum \; \binom{t_0 + i_1 - 1}{i_1} \binom{t_1 + i_2 - 1}{i_2} \cdots \binom{t_{n - 1} + i_n - 1}{i_n} , $$ {#eq:onot-trees}
 where the sum is over all numbers $i_1, \dots, i_n \ge 0$ with $1 \cdot i_1 + 2 \cdot i_2 + \dots + n \cdot i_n = n$.
@@ -31,7 +31,7 @@ where the sum is over all numbers $i_1, \dots, i_n \ge 0$ with $1 \cdot i_1 + 2 
 
 ::: proof
 
-1. Let $\alpha$ have the exponents $\alpha_1, \dots, \alpha_k$. Its tree is a root whose branches carry the trees of $\alpha_1, \dots, \alpha_k$. We show by induction on the norm that the tree has $N(\alpha) + 1$ vertices. It has $1$ vertex for the root and $N(\alpha_i) + 1$ vertices for each branch, together $1 + k + N(\alpha_1) + \dots + N(\alpha_k) = 1 + N(\alpha)$. We show by induction on the number of vertices that each unlabelled rooted tree belongs to exactly one code. Such a tree is given by the finite [[multiset-selection|multiset]] of its branches. By the hypothesis each branch belongs to exactly one code, so the tree is given by a finite multiset of codes. Codes are linearly ordered, so a multiset of codes has exactly one list in which they do not go up. This list is the list of the exponents of one code.
+1. Let $\alpha$ have the exponents $\alpha_1, \dots, \alpha_k$. Its tree is a root whose branches carry the trees of $\alpha_1, \dots, \alpha_k$. We show by induction on the norm that the tree has $N(\alpha) + 1$ vertices. It has $1$ vertex for the root and $N(\alpha_i) + 1$ vertices for each branch, together $1 + k + N(\alpha_1) + \dots + N(\alpha_k) = 1 + N(\alpha)$. We show by induction on the number of vertices that each unlabelled rooted tree belongs to exactly one code. Such a tree is given by the finite multiset of its branches: the list of the branches without regard to their order. By the hypothesis each branch belongs to exactly one code, so the tree is given by a finite multiset of codes. Codes are linearly ordered, so a multiset of codes has exactly one list in which they do not go up. This list is the list of the exponents of one code.
 2. A code of norm $n \ge 1$ is given by the multiset of its exponents. Let $i_j$ be the number of exponents of norm $j - 1$, counted as often as they occur. Each of them gives $j$ to the norm of the sum, so $1 \cdot i_1 + 2 \cdot i_2 + \dots + n \cdot i_n = n$. For given $i_j$, one chooses for each $j$ a multiset of $i_j$ codes among the $t_{j - 1}$ codes of norm $j - 1$. There are $\binom{t_{j - 1} + i_j - 1}{i_j}$ such multisets (@thm:stars-and-bars).
 3. Each $t_n$ is finite by part 2 and induction on $n$.
 :::
@@ -42,7 +42,7 @@ where the sum is over all numbers $i_1, \dots, i_n \ge 0$ with $1 \cdot i_1 + 2 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Codes of norm $n$ | 1 | 1 | 2 | 4 | 9 | 20 | 48 | 115 | 286 |
 
-D2 counts rooted trees in another way (@sec:smb-trees) and gets the same numbers. They are also in the encyclopedia of integer sequences [@oeisa000081].
+D2 counts rooted trees in another way, by an equation for their generating function (@thm:smb-rooted-trees), and gets the same numbers. They are also in the encyclopedia of integer sequences [@oeisa000081].
 
 ::: example ex:onot-nine-codes (The nine codes of norm 4)
 In increasing order they are

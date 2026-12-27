@@ -7685,6 +7685,54 @@
     vi: [dãy suy diễn giữa]
   home: F13/02-cuts-and-herbrand/06-focl-midsequent
   prerequisites: [one-sided-sequent-calculus, cut-elimination, prenex-normal-form]
+- id: ordinal-notation
+  term:
+    en: ordinal notation
+    vi: hệ ký hiệu số thứ tự
+  forms:
+    en: [ordinal notations]
+  home: F13/03-ordinal-notations/02-onot-codes
+  prerequisites: [cantor-normal-form]
+- id: natural-sum
+  term:
+    en: natural sum
+    vi: tổng tự nhiên
+  forms:
+    en: [natural sums]
+  home: F13/03-ordinal-notations/03-onot-natural-sum
+  prerequisites: [ordinal-notation]
+- id: norm-of-an-ordinal-notation
+  term:
+    en: norm of an ordinal notation
+    vi: chuẩn của một ký hiệu số thứ tự
+  forms:
+    en: [norms of ordinal notations]
+  home: F13/03-ordinal-notations/04-onot-norm
+  prerequisites: [ordinal-notation]
+- id: fundamental-sequence
+  term:
+    en: fundamental sequence
+    vi: dãy cơ bản
+  forms:
+    en: [fundamental sequences]
+  home: F13/03-ordinal-notations/05-onot-fundamental
+  prerequisites: [ordinal-notation]
+- id: transfinite-induction-schema
+  term:
+    en: schema of transfinite induction
+    vi: lược đồ quy nạp siêu hạn
+  forms:
+    en: [transfinite induction schema]
+  home: F13/03-ordinal-notations/06-onot-arithmetic
+  prerequisites: [ordinal-notation, primitive-recursive-arithmetic]
+- id: multiset-order
+  term:
+    en: multiset order
+    vi: thứ tự trên các đa tập
+  forms:
+    en: [multiset orders]
+  home: F13/03-ordinal-notations/08-onot-multisets
+  prerequisites: [well-founded-relation]
 - id: orderable-group
   term:
     en: orderable group

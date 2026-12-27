@@ -6,7 +6,7 @@ The proof that the free game ends used ordinals. The levels were numbers. What i
 
 ## The order
 
-Let $A$ be a set with a relation $<$. We read $y < x$ as "$y$ is simpler than $x$". A state of the game is a finite [[multiset-selection|multiset]] $M$ on $A$: a finite collection in which an element can occur more than once. Let $M + K$ be the multiset with all elements of $M$ and of $K$, counted together.
+Let $A$ be a set with a relation $<$. We read $y < x$ as "$y$ is simpler than $x$". A state of the game is a finite multiset $M$ on $A$: a finite collection in which an element can occur more than once. Let $M + K$ be the multiset with all elements of $M$ and of $K$, counted together.
 
 ::: definition def:onot-multiset-order (Multiset order)
 Let $<$ be a relation on $A$. A *move* takes one element $x$ out of a finite multiset and puts in finitely many elements $y_1, \dots, y_r$ with $y_i < x$ for each $i$, where $r \ge 0$. So it goes from $K + \{x\}$ to $K + \{y_1, \dots, y_r\}$. The **multiset order** on the finite multisets on $A$ is the relation $N <_{\mathrm{m}} M$ that holds if one comes from $M$ to $N$ by one or more moves.
@@ -22,7 +22,7 @@ Let $A$ be the set of the numbers $1, 2, 3, \dots$, and let $y < x$ mean that $y
 Let $<$ be a [[well-founded-relation|well-founded]] relation on $A$. Then the multiset order on the finite multisets on $A$ is well-founded. In particular there is no infinite sequence of moves.
 :::
 
-The relation need not be linear, and it need not be transitive. The plan of the proof is to collect the multisets from which all games end into a set $W$, to show that $W$ is closed under adding one element, and to build each multiset from the empty one.
+The relation need not be linear, and it need not be transitive. The plan of the proof has three steps. We collect the multisets from which all games end into a set $W$. We show that $W$ is closed under adding one element. Then we build each multiset from the empty one.
 
 ::: proof
 A *result* of $M$ is a multiset to which one move leads from $M$. Call a set $X$ of finite multisets *closed* if it contains each $M$ whose results are all in $X$. Let $W$ be the intersection of all closed sets. $W$ is closed too: if all results of $M$ are in $W$, then they are in each closed set $X$, so $M$ is in each closed $X$, and $M \in W$.
@@ -60,7 +60,7 @@ By @def:onot-natural-sum, $h(M)$ is the normal form whose exponents are the elem
 
 *A move makes $h$ smaller.* Let the move go from $K + \{\xi\}$ to $K + \{\eta_1, \dots, \eta_r\}$ with $\eta_i < \xi$. By part 4 of @prop:onot-natural-sum, $\omega^{\eta_1} \oplus \dots \oplus \omega^{\eta_r} < \omega^\xi$. By part 2 the order stays when $h(K)$ is added on both sides. So $h$ falls in each move, and $N <_{\mathrm{m}} M$ implies $h(N) < h(M)$.
 
-*The converse.* Let $h(N) < h(M)$. By @lem:onot-count there is a largest $\xi$ that does not occur equally often in $M$ and $N$, and it occurs more often in $M$, say $c$ times in $M$ and $d$ times in $N$ with $d < c$. Start from $M$. Take out all elements below $\xi$, one in each move, with nothing in their place. Take out $c - d - 1$ copies of $\xi$ in the same way. Then take out one more copy of $\xi$ and put in all elements of $N$ that are below $\xi$. The result is $N$. There was at least one move, so $N <_{\mathrm{m}} M$.
+*The converse.* Let $h(N) < h(M)$. Let $\xi$ be the largest element that does not occur equally often in $M$ and $N$. By @lem:onot-count it occurs more often in $M$, say $c$ times in $M$ and $d$ times in $N$ with $d < c$. Start from $M$. Take out all elements below $\xi$, one in each move, with nothing in their place. Take out $c - d - 1$ copies of $\xi$ in the same way. Then take out one more copy of $\xi$ and put in all elements of $N$ that are below $\xi$. The result is $N$. There was at least one move, so $N <_{\mathrm{m}} M$.
 :::
 
 The smallest cases are a test. For $\alpha = 0$ there is only the empty multiset, and $\omega^0 = 1$. For $\alpha = 1$ all boxes have the level $0$, a state is a number, and the type is $\omega^1$. For $\alpha = 2$ there are $c_1$ boxes of level 1 and $c_0$ of level 0, and the type is $\omega^2$. If the levels are all codes below $\varepsilon_0$, the type is $\omega^{\varepsilon_0} = \varepsilon_0$: the states are again as many as the levels.

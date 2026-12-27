@@ -139,7 +139,7 @@ The norm is the sum of $1 + N(\xi)$ over all terms $\omega^\xi$, counted as ofte
 :::
 
 ::: solution exr:onot-count-codes
-The numbers are 719, 1842, 4766 and 12486. The function `Count` of the package uses @eq:onot-trees. It treats the exponents of norm $0$, then those of norm $1$, and so on, and it keeps for each $m \le n$ the number of codes of norm $m$ that use only the exponents treated so far. This needs no list. The number of codes of norm 100 has 45 digits. A list of so many codes is out of reach.
+The numbers are 719, 1842, 4766 and 12486. The function `Count` of the package uses @eq:onot-trees. It treats the exponents of norm $0$, then those of norm $1$, and so on. For each $m \le n$ it keeps the number of codes of norm $m$ that use only the exponents treated so far. This needs no list. The number of codes of norm 100 has 45 digits. A list of so many codes is out of reach.
 :::
 
 ::: solution exr:onot-lean-compare

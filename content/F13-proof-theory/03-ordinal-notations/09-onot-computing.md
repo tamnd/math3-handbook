@@ -9,6 +9,15 @@ The package `ordinals` holds the codes of this chapter, and the programs of Chap
 This is @alg:onot-compare, word for word:
 
 ```go file=examples/F13/ordinals/code.go region=compare
+// Compare returns -1, 0 or 1 if a is smaller than b, equal to b or larger than b (alg:onot-compare).
+func Compare(a, b Code) int {
+    for i := 0; i < len(a) && i < len(b); i++ {
+        if c := Compare(a[i], b[i]); c != 0 {
+            return c // the first exponents that differ decide
+        }
+    }
+    return cmp.Compare(len(a), len(b)) // one sum continues the other
+}
 ```
 
 The type also has values that are no codes, such as $1 + \omega$. The function `IsCode` finds them. All other functions expect codes, and they return codes.
@@ -28,6 +37,38 @@ Input: codes $\alpha$ and $\beta$ with the exponents $\alpha_1, \dots, \alpha_k$
 Step 1 is right because it is the merge of two sorted lists. Step 2 is @eq:onot-ordinary-sum. Step 3 uses that multiplication distributes over a sum on the right (part 3 of @prop:oar-mul-laws) and the product with one power, @lem:oar-normal-arith. Step 5 is @def:onot-fundamental-sequence, and the code of it is short:
 
 ```go file=examples/F13/ordinals/walk.go region=walk
+// At returns a[n], the n-th member of the fundamental sequence of a limit a (def:onot-fundamental-sequence).
+func At(a Code, n int) Code {
+    k := len(a) - 1
+    front, e := a[:k], a[k] // a = front + w^e
+    if IsSucc(e) {
+        return join(front, repeat(e[:len(e)-1], n+1))
+    }
+    return join(front, Pow(At(e, n)))
+}
+
+// Step goes one step down with the number n: from b+1 to b, and from a limit a to a[n]. The code 0 has no step, and Step
+// returns it again.
+func Step(a Code, n int) Code {
+    switch {
+    case IsSucc(a):
+        return a[:len(a)-1]
+    case IsLimit(a):
+        return At(a, n)
+    }
+    return a
+}
+
+// Walk returns the walk down from a with the number n: a, its step, the next step, and so on to 0. It ends early after
+// limit steps, since many walks are too long for any machine.
+func Walk(a Code, n, limit int) []Code {
+    w := []Code{a}
+    for len(a) > 0 && len(w) <= limit {
+        a = Step(a, n)
+        w = append(w, a)
+    }
+    return w
+}
 ```
 
 The package has more: `Exp2` for the powers $2^\alpha$ of @exr:onot-two-power, `Otimes` for the product of @exr:onot-natural-product, and `Number` for the number of a code in @eq:onot-number.

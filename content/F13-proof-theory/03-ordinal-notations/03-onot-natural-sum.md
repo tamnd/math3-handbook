@@ -16,7 +16,7 @@ Equal exponents are kept as often as they occur, so the natural sum has $k + l$ 
 
 The ordinary sum can be read from the codes too. A term $\omega^{\alpha_i}$ with $\alpha_i < \beta_1$ is swallowed by $\omega^{\beta_1}$ (@lem:oar-absorb). So for $\beta \ne 0$
 $$ \alpha + \beta = \omega^{\alpha_1} + \dots + \omega^{\alpha_i} + \omega^{\beta_1} + \dots + \omega^{\beta_l}, $$ {#eq:onot-ordinary-sum}
-where $i$ is the last place with $\alpha_i \ge \beta_1$, and $i = 0$ if there is none. This is the algorithm @alg:oar-add, for codes without coefficients.
+where $i$ is the last place with $\alpha_i \ge \beta_1$, and $i = 0$ if there is none. This is @alg:oar-add, for codes without coefficients.
 
 ::: example ex:onot-sums (The two sums)
 Let $\alpha = \omega^2 + \omega \cdot 3 + 1$ and $\beta = \omega^\omega + \omega \cdot 2$. The exponents are $2, 1, 1, 1, 0$ and $\omega, 1, 1$. Sorted together they are $\omega, 2, 1, 1, 1, 1, 1, 0$, as in @fig:onot-natural-sum. So

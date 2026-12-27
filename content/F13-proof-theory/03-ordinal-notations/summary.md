@@ -25,4 +25,4 @@ title: Summary
 | $x \prec y$ | the order of the codes with the numbers $x$ and $y$ | @sec:onot-arithmetic |
 | $\mathrm{Prog}(A)$ | the formula that says that $A$ is progressive | @sec:onot-arithmetic |
 | $\mathrm{TI}(\alpha, A)$ | transfinite induction up to $\alpha$ for the formula $A$ | @sec:onot-arithmetic |
-| $N <_{\mathrm{m}} M$ | the multiset order | @sec:onot-multisets |
+| $<_{\mathrm{m}}$ | the multiset order: one or more moves lead from the right side to the left side | @sec:onot-multisets |
