@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-jhol-monotone.py in Vietnamese.
+'(a)~the curve and three balls': '(a)~đường cong và ba hình cầu'
+'(b)~the quotient': '(b)~thương'
+alt:
+  g16-jhol-monotone: "Hai khung. Bên trái, ba đường tròn quanh gốc tọa độ và một parabol màu đen mở lên trên từ gốc tọa độ và ra khỏi đường tròn lớn nhất. Bên phải, một đường cong màu đen bắt đầu ở độ cao 1 và đi lên về phía độ cao 2, giữa hai đường nét đứt ở các độ cao này. Ba chấm trên đường cong có màu của các đường tròn."

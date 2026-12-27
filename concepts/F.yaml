@@ -7914,6 +7914,46 @@
     en: [Gentzen jumps]
   home: F13/04-gentzen/07-gent-jump
   prerequisites: [transfinite-induction-schema]
+- id: provably-total-function
+  term:
+    en: provably total function
+    vi: hàm toàn phần chứng minh được
+  forms:
+    en: [provably total functions]
+  home: F13/05-provably-total/02-ptot-definition
+  prerequisites: [computable-function, peano-arithmetic]
+- id: fast-growing-hierarchy
+  term:
+    en: fast-growing hierarchy
+    vi: hệ thống phân cấp tăng nhanh
+  forms:
+    en: [fast-growing hierarchies]
+  home: F13/05-provably-total/03-ptot-fast
+  prerequisites: [fundamental-sequence, epsilon-number]
+- id: hardy-hierarchy
+  term:
+    en: Hardy hierarchy
+    vi: hệ thống phân cấp Hardy
+  forms:
+    en: [Hardy hierarchies]
+  home: F13/05-provably-total/04-ptot-hardy
+  prerequisites: [fast-growing-hierarchy]
+- id: controlled-descending-sequence
+  term:
+    en: controlled descending sequence
+    vi: dãy giảm có kiểm soát
+  forms:
+    en: [controlled descending sequences]
+  home: F13/05-provably-total/06-ptot-controlled
+  prerequisites: [norm-of-an-ordinal-notation]
+- id: arithmetic-reflection-principle
+  term:
+    en: reflection principle for a theory
+    vi: nguyên lý phản xạ của một lý thuyết
+  forms:
+    en: [reflection principles for a theory]
+  home: F13/05-provably-total/08-ptot-reflection
+  prerequisites: [provably-total-function]
 - id: orderable-group
   term:
     en: orderable group
@@ -8091,3 +8131,331 @@
     vi: [các bạn mô hình]
   home: F8/04-quantifier-elimination/08-qelm-companions
   prerequisites: [model-complete-theory, existentially-closed-structure, inductive-theory]
+- id: lefschetz-principle
+  term:
+    en: Lefschetz principle
+    vi: nguyên lý Lefschetz
+  home: F8/05-algebraically-closed-fields/08-acfm-lefschetz
+  prerequisites: [algebraically-closed-field, characteristic, complete-theory, ultraproduct]
+- id: ax-grothendieck-theorem
+  term:
+    en: Ax-Grothendieck theorem
+    vi: định lý Ax-Grothendieck
+  home: F8/05-algebraically-closed-fields/09-acfm-ax-grothendieck
+  prerequisites: [algebraically-closed-field, definable-set, finite-field, lefschetz-principle]
+# F8 Chapter 6: real closed fields and Tarski's theorem
+- id: formally-real-field
+  term:
+    en: formally real field
+    vi: trường thực hình thức
+  forms:
+    en: [formally real, formally real fields]
+    vi: [thực hình thức, các trường thực hình thức]
+  home: F8/06-real-closed-fields/02-rcfm-formally-real
+  prerequisites: [field, ordered-field]
+  mathlib: IsFormallyReal
+- id: real-closed-field
+  term:
+    en: real closed field
+    vi: trường đóng thực
+  forms:
+    en: [real closed, real closed fields]
+    vi: [đóng thực, các trường đóng thực]
+  home: F8/06-real-closed-fields/03-rcfm-closed
+  prerequisites: [formally-real-field, algebraic-extension]
+  mathlib: IsRealClosed
+- id: real-closure
+  term:
+    en: real closure
+    vi: bao đóng thực
+  forms:
+    en: [real closures]
+    vi: [các bao đóng thực]
+  home: F8/06-real-closed-fields/05-rcfm-real-closure
+  prerequisites: [real-closed-field, ordered-field, algebraic-extension]
+- id: sturm-theorem
+  term:
+    en: Sturm's theorem
+    vi: định lý Sturm
+  forms:
+    en: []
+  home: F8/06-real-closed-fields/04-rcfm-sturm
+  prerequisites: [real-closed-field, polynomial]
+- id: semialgebraic-set
+  term:
+    en: semialgebraic set
+    vi: tập nửa đại số
+  forms:
+    en: [semialgebraic sets]
+    vi: [các tập nửa đại số]
+  home: F8/06-real-closed-fields/06-rcfm-tarski
+  prerequisites: [real-closed-field, polynomial]
+- id: tarski-seidenberg
+  term:
+    en: Tarski-Seidenberg theorem
+    vi: định lý Tarski-Seidenberg
+  forms:
+    en: []
+  home: F8/06-real-closed-fields/06-rcfm-tarski
+  prerequisites: [semialgebraic-set, quantifier-elimination]
+- id: hilbert-seventeenth
+  term:
+    en: Hilbert's seventeenth problem
+    vi: bài toán thứ mười bảy của Hilbert
+  forms:
+    en: []
+  home: F8/06-real-closed-fields/08-rcfm-hilbert
+  prerequisites: [real-closed-field, rational-function]
+- id: partial-type
+  term:
+    en: partial type
+    vi: kiểu bộ phận
+  forms:
+    en: [partial types]
+    vi: [các kiểu bộ phận]
+  home: F8/07-types-saturation/02-mtyp-types
+  prerequisites: [first-order-formula, compactness-theorem, first-order-structure]
+- id: complete-type
+  term:
+    en: complete type
+    vi: kiểu đầy đủ
+  forms:
+    en: [complete types]
+    vi: [các kiểu đầy đủ]
+  home: F8/07-types-saturation/02-mtyp-types
+  prerequisites: [partial-type, elementary-substructure]
+- id: realized-type
+  term:
+    en: realized type
+    vi: kiểu được thực hiện
+  forms:
+    en: [realized types]
+    vi: [các kiểu được thực hiện]
+  home: F8/07-types-saturation/02-mtyp-types
+  prerequisites: [complete-type]
+- id: type-space
+  term:
+    en: space of types
+    vi: không gian kiểu
+  forms:
+    en: [spaces of types]
+    vi: [các không gian kiểu]
+  home: F8/07-types-saturation/03-mtyp-space
+  prerequisites: [complete-type, topological-space, top-compact-space, stone-representation]
+- id: saturated-model
+  term:
+    en: saturated model
+    vi: mô hình bão hòa
+  forms:
+    en: [saturated models]
+    vi: [các mô hình bão hòa]
+  home: F8/07-types-saturation/05-mtyp-saturated
+  prerequisites: [realized-type, cardinal-number, elementary-chain, regular-cardinal]
+- id: homogeneous-model
+  term:
+    en: homogeneous model
+    vi: mô hình thuần nhất
+  forms:
+    en: [homogeneous models]
+    vi: [các mô hình thuần nhất]
+  home: F8/07-types-saturation/06-mtyp-homogeneous
+  prerequisites: [partial-elementary-map, cardinal-number]
+- id: universal-model
+  term:
+    en: universal model
+    vi: mô hình phổ dụng
+  forms:
+    en: [universal models]
+    vi: [các mô hình phổ dụng]
+  home: F8/07-types-saturation/06-mtyp-homogeneous
+  prerequisites: [elementary-embedding, cardinal-number]
+- id: big-model
+  term:
+    en: big model
+    vi: mô hình lớn
+  forms:
+    en: [big models]
+    vi: [các mô hình lớn]
+  home: F8/07-types-saturation/07-mtyp-big-model
+  prerequisites: [saturated-model, homogeneous-model, automorphism, definable-closure, model-theoretic-algebraic-closure]
+- id: isolated-type
+  term:
+    en: isolated type
+    vi: kiểu cô lập
+  forms:
+    en: [isolated types]
+    vi: [các kiểu cô lập]
+  home: F8/08-omitting-types/02-omty-isolated
+  prerequisites: [model-of-theory, complete-theory, isolated-point]
+- id: omitted-type
+  term:
+    en: omitted type
+    vi: kiểu bị bỏ qua
+  forms:
+    en: [omitted types]
+    vi: [các kiểu bị bỏ qua]
+  home: F8/08-omitting-types/02-omty-isolated
+  prerequisites: [first-order-structure, model-of-theory]
+- id: omitting-types-theorem
+  term:
+    en: omitting types theorem
+    vi: định lý bỏ qua kiểu
+  forms:
+    en: [omitting types]
+    vi: [bỏ qua kiểu]
+  home: F8/08-omitting-types/03-omty-theorem
+  prerequisites: [isolated-type, omitted-type, compactness-theorem]
+- id: prime-model
+  term:
+    en: prime model
+    vi: mô hình nguyên tố
+  forms:
+    en: [prime models]
+    vi: [các mô hình nguyên tố]
+  home: F8/08-omitting-types/04-omty-prime
+  prerequisites: [complete-theory, elementary-embedding]
+- id: atomic-model
+  term:
+    en: atomic model
+    vi: mô hình nguyên tử
+  forms:
+    en: [atomic models]
+    vi: [các mô hình nguyên tử]
+  home: F8/08-omitting-types/04-omty-prime
+  prerequisites: [isolated-type, prime-model]
+- id: small-theory
+  term:
+    en: small theory
+    vi: lý thuyết nhỏ
+  forms:
+    en: [small theories]
+    vi: [các lý thuyết nhỏ]
+  home: F8/08-omitting-types/05-omty-small
+  prerequisites: [complete-theory, countable-set]
+- id: ryll-nardzewski-theorem
+  term:
+    en: Ryll-Nardzewski theorem
+    vi: định lý Ryll-Nardzewski
+  forms:
+    en: [theorem of Ryll-Nardzewski]
+    vi: [định lý của Ryll-Nardzewski]
+  home: F8/08-omitting-types/06-omty-ryll-nardzewski
+  prerequisites: [categorical-theory, isolated-type, automorphism]
+- id: vaught-conjecture
+  term:
+    en: Vaught's conjecture
+    vi: giả thuyết Vaught
+  forms:
+    en: [conjecture of Vaught]
+    vi: [giả thuyết của Vaught]
+  home: F8/08-omitting-types/08-omty-vaught
+  prerequisites: [complete-theory, structure-isomorphism, countable-set]
+- id: end-extension
+  term:
+    en: end extension
+    vi: mở rộng cuối
+  forms:
+    en: [end extensions]
+    vi: [các mở rộng cuối]
+  home: F8/08-omitting-types/09-omty-arithmetic
+  prerequisites: [elementary-substructure, peano-arithmetic, nonstandard-model]
+# F8 Model Theory, Chapter 9
+- id: age-of-structure
+  term:
+    en: age of a structure
+    vi: tuổi của một cấu trúc
+  forms:
+    en: [age, ages of structures]
+    vi: [tuổi, tuổi của các cấu trúc]
+  home: F8/09-fraisse-limits/02-frai-age
+  prerequisites: [first-order-substructure, structure-isomorphism]
+- id: hereditary-property
+  term:
+    en: hereditary property
+    vi: tính chất di truyền
+  forms:
+    en: [hereditary properties]
+    vi: [các tính chất di truyền]
+  home: F8/09-fraisse-limits/02-frai-age
+  prerequisites: [age-of-structure]
+- id: joint-embedding-property
+  term:
+    en: joint embedding property
+    vi: tính chất nhúng chung
+  forms:
+    en: [joint embedding]
+    vi: [nhúng chung]
+  home: F8/09-fraisse-limits/02-frai-age
+  prerequisites: [age-of-structure]
+- id: amalgamation-property
+  term:
+    en: amalgamation property
+    vi: tính chất hợp nhất
+  forms:
+    en: [amalgamation, amalgam]
+    vi: [sự hợp nhất]
+  home: F8/09-fraisse-limits/03-frai-theorem
+  prerequisites: [first-order-substructure, structure-isomorphism]
+- id: ultrahomogeneous-structure
+  term:
+    en: ultrahomogeneous structure
+    vi: cấu trúc siêu thuần nhất
+  forms:
+    en: [ultrahomogeneous structures, ultrahomogeneous]
+    vi: [các cấu trúc siêu thuần nhất, siêu thuần nhất]
+  home: F8/09-fraisse-limits/03-frai-theorem
+  prerequisites: [first-order-substructure, structure-isomorphism]
+- id: fraisse-class
+  term:
+    en: Fraïssé class
+    vi: lớp Fraïssé
+  forms:
+    en: [Fraïssé classes]
+    vi: [các lớp Fraïssé]
+  home: F8/09-fraisse-limits/03-frai-theorem
+  prerequisites: [hereditary-property, joint-embedding-property, amalgamation-property]
+- id: fraisse-limit
+  term:
+    en: Fraïssé limit
+    vi: giới hạn Fraïssé
+  forms:
+    en: [Fraïssé limits]
+    vi: [các giới hạn Fraïssé]
+  home: F8/09-fraisse-limits/03-frai-theorem
+  prerequisites: [fraisse-class, ultrahomogeneous-structure, age-of-structure, countable-set]
+- id: henson-graph
+  term:
+    en: Henson graph
+    vi: đồ thị Henson
+  forms:
+    en: [Henson graphs]
+    vi: [các đồ thị Henson]
+  home: F8/09-fraisse-limits/04-frai-examples
+  prerequisites: [fraisse-limit]
+- id: extension-axiom
+  term:
+    en: extension axiom
+    vi: tiên đề mở rộng
+  forms:
+    en: [extension axioms]
+    vi: [các tiên đề mở rộng]
+  home: F8/09-fraisse-limits/06-frai-random-graph
+  prerequisites: [first-order-sentence]
+- id: countable-random-graph
+  term:
+    en: random graph
+    vi: đồ thị ngẫu nhiên
+  forms:
+    en: [the random graph]
+    vi: [đồ thị ngẫu nhiên đếm được]
+  home: F8/09-fraisse-limits/06-frai-random-graph
+  prerequisites: [extension-axiom, countable-set, fraisse-limit]
+- id: first-order-zero-one-law
+  term:
+    en: zero-one law for first-order logic
+    vi: luật 0-1 của logic bậc nhất
+  forms:
+    en: [zero-one law]
+    vi: [luật 0-1]
+  home: F8/09-fraisse-limits/07-frai-zero-one
+  prerequisites: [first-order-sentence, countable-random-graph, complete-theory]

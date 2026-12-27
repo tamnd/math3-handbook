@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-delz-reduction.py in Vietnamese.
+'(a)~the triangle': '(a)~tam giác'
+'(b)~a section of the orthant': '(b)~một thiết diện của góc tọa độ'
+alt:
+  g16-delz-reduction: "Hai khung. Bên trái là một tam giác được tô ở góc của hai trục a 1 và a 2, với ba mũi tên màu cam từ trung điểm các cạnh hướng vào trong, với các nhãn nu 1, nu 2 và nu 3. Bên phải là ba trục s 1, s 2 và s 3, vẽ nét đứt ở phía sau một tam giác được tô có các đỉnh nằm trên các trục, và một mũi tên màu cam từ điểm giữa của tam giác, với nhãn N."

@@ -1,0 +1,12 @@
+key: nemhauserwolseyfisher1978
+type: article
+authors: [George L. Nemhauser, Laurence A. Wolsey, Marshall L. Fisher]
+title: 'An analysis of approximations for maximizing submodular set functions I'
+journal: Mathematical Programming
+volume: 14
+number: 1
+year: 1978
+pages: 265-294
+doi: 10.1007/BF01588971
+open: false
+note: Analyzes the greedy algorithm for a monotone submodular function and a bound on the size of the set.

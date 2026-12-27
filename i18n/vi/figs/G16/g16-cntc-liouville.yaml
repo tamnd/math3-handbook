@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-cntc-liouville.py in Vietnamese.
+'(a)~the field $Z = \frac12z$': '(a)~trường $Z = \frac12z$'
+'(b)~the flow of $Z$': '(b)~dòng của $Z$'
+alt:
+  g16-cntc-liouville: "Hai khung với cùng một đường cong đóng có ba chỗ phình tròn và một chấm tại gốc tọa độ ở bên trong. Bên trái, các mũi tên bắt đầu trên đường cong và chỉ ra xa gốc tọa độ, tất cả đều hướng ra ngoài. Bên phải, hai đường cong nét đứt có cùng hình dạng nằm bên trong đường cong và hai đường nằm bên ngoài."

@@ -70,7 +70,7 @@ where $L$ is the value of @eq:lpro-facility-program. Phase one has at most $m + 
 *The other clients.* Let $j$ pay to no open place, and let $i$ be its witness. Then $d_{ij} \le \alpha_j$ and $t_i \le \alpha_j$. If $i \in O$, the way costs at most $\alpha_j$. If $i \notin O$, then $i$ is in conflict with some $i' \in O$, and there is a client $j'$ with positive shares for both. So $d_{ij'} < \alpha_{j'}$ and $d_{i'j'} < \alpha_{j'}$. We have seen that $\alpha_{j'} \le t_i$, and so $\alpha_{j'} \le t_i \le \alpha_j$. The detour @eq:lpro-detour, with the names of the two places exchanged, gives
 $$ d_{i'j} \le d_{i'j'} + d_{ij'} + d_{ij} \le \alpha_{j'} + \alpha_{j'} + \alpha_j \le 3 \alpha_j . $$
 
-*The sum.* A client of the first kind causes the cost $\alpha_j$, with its share of the opening, and a client of the second kind at most $3 \alpha_j$. The nearest open place is at least as good. There is a paid place, and the first one in the order is open, so $O$ is not empty. Weak duality gives the rest.
+*The sum.* A client of the first kind causes the cost $\alpha_j$, with its share of the opening, and a client of the second kind at most $3 \alpha_j$. The nearest open place is at least as good. So even $3 \sum_{i \in O} f_i$ plus all ways is at most $3 \sum_j \alpha_j$. There is a paid place, and the first one in the order is open, so $O$ is not empty. Weak duality gives the rest.
 :::
 
 A place with $f_i = 0$ is paid at the time 0 and has no payers. So it is in no conflict, and it is always open. This is right, since it costs nothing. If we sort all distances first, phase one runs in $O(mn \log (mn))$ steps [@jainvazirani2001].

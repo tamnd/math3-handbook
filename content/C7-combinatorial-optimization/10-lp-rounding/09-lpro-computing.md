@@ -31,11 +31,11 @@ For small families the program often has an integer solution, and then rounding 
 
 ## The best known ratios
 
-How far can one go? For each problem there are two questions: the best ratio of a polynomial algorithm, and a limit below which no polynomial algorithm can come under some hypothesis. The table has refereed results only.
+How far can one go? For each problem there are two questions: the best ratio of a polynomial algorithm, and a limit below which no polynomial algorithm can come under some hypothesis. The table has refereed results only. We leave out gains that go to 0 for large instances.
 
 | Problem | Ratio | Limit | Hypothesis |
 | --- | --- | --- | --- |
-| Vertex cover | 2 (@thm:lpro-half-integral) | 1.36 [@dinursafra2005] | P $\neq$ NP |
+| Vertex cover | 2 (@thm:lpro-half-integral) | $\sqrt2 - \varepsilon$ [@khotminzersafra2023] | P $\neq$ NP |
 | Set cover, $n$ elements | $H_k$ (@thm:lpro-greedy-set-cover) | $(1 - \varepsilon) \ln n$ [@dinursteurer2014] | P $\neq$ NP |
 | Clauses with 3 literals | $\frac78$ (@exr:lpro-three-literals) | $\frac78 + \varepsilon$ [@hastad2001] | P $\neq$ NP |
 | Steiner tree | $\ln 4 + \varepsilon < 1.39$ [@byrka2013] | $\frac{96}{95}$ [@chlebikchlebikova2008] | P $\neq$ NP |
@@ -43,9 +43,9 @@ How far can one go? For each problem there are two questions: the best ratio of 
 | Facility location, metric | 1.488 [@li2013] | 1.463 [@guhakhuller1999] | stronger than P $\neq$ NP |
 | Jobs on machines | 2 (@thm:lpro-scheduling) | $\frac32$ [@lenstrashmoystardos1990] | P $\neq$ NP |
 
-The limit $\frac78 + \varepsilon$ is for clauses with exactly three literals. In the table $\varepsilon$ is any positive number. Under the unique games conjecture, vertex cover has no ratio $2 - \varepsilon$ [@khotregev2008]. For facility location the hypothesis is that not all problems in NP can be solved in $n^{O(\log \log n)}$ steps. The volume D14 explains such limits.
+The limit $\frac78 + \varepsilon$ is for clauses with exactly three literals. In the table $\varepsilon$ is any positive number. For vertex cover the older limit was 1.36 [@dinursafra2005]. Under the unique games conjecture, it has no ratio $2 - \varepsilon$ [@khotregev2008]. For facility location the hypothesis is that not all problems in NP can be solved in $n^{O(\log \log n)}$ steps. The volume D14 explains such limits.
 
-Three claims are from the last weeks before this chapter was written. We looked at them again on December 27, 2026. They were preprints without a referee, and nothing in this chapter uses them. A text of December 14, 2026 claims a ratio a little below $\ln 4$ for the Steiner tree [@hajiaghayi2026]. Another one, of December 17, claims 1.288 for the same problem [@lizeng2026]. A text of November 25 claims a ratio that comes to 1.463 for facility location [@hajiaghayimahdian2026].
+Three claims are from the last weeks before this chapter was written. We looked at them again on December 27, 2026. They were preprints without a referee, and nothing in this chapter uses them. A text of December 14, 2026 claims a ratio a little below $\ln 4$ for the Steiner tree [@hajiaghayi2026]. Another one, of December 17, claims 1.288 for the same problem [@lizeng2026]. A text of November 25 claims a ratio for facility location that comes down to the limit 1.463 of the table [@hajiaghayimahdian2026].
 
 ::: check chk:lpro-computing
 1. In the first table, why can the mean for all bought edges be larger than $2 - \frac2k$ without contradicting the theorem?

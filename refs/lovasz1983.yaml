@@ -1,0 +1,11 @@
+key: lovasz1983
+type: chapter
+authors: [László Lovász]
+title: Submodular functions and convexity
+booktitle: 'Mathematical Programming The State of the Art'
+publisher: Springer
+year: 1983
+pages: 235-257
+doi: 10.1007/978-3-642-68874-4_10
+open: false
+note: Compares submodular functions with convex functions and has the extension of a set function to the whole space.

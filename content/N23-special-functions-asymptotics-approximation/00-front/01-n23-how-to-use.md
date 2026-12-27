@@ -11,7 +11,7 @@ A sum can also hide what you want to know. There are 78,498 primes up to a milli
 Wiener's theorem and the prime number theorem that follows from it are the milestone of the book. Both have a full proof in Chapter 4. Around them stand the functions that answer questions of this kind: the gamma function, the hypergeometric functions, the orthogonal polynomials and the functions of Bessel. Two chapters are on transforms, and the last two are on approximation by polynomials. @fig:n23-chapter-graph shows the way.
 
 ::: figure fig:n23-chapter-graph {fig=n23-front-chapter-graph width=0.95}
-The thirteen chapters of this book, with short titles, in frames for the five parts. The shaded Chapter 4 holds the milestone. It has no arrow, because it uses no other chapter. An arrow from one chapter to another says that the second chapter uses the first. A chapter can also use chapters from which a path of arrows reaches it. Only the arrows that no other path of arrows gives are drawn. Often only a few sections of the earlier chapter are needed. For example, Chapter 9 needs only two sections of Chapter 8.
+The thirteen chapters of this book, with short titles, in frames for the five parts. The shaded Chapter 4 holds the milestone. It has no arrow, because it uses no other chapter. An arrow from one chapter to another says that the second chapter uses the first. A chapter can also use chapters from which a path of arrows reaches it. Only the arrows that no other path of arrows gives are drawn. Often only a few sections of the earlier chapter are needed. For example, Chapter 9 needs only two sections of Chapter 1.
 :::
 
 ## Why read it
