@@ -1,0 +1,4 @@
+# The labels of figs/F13/f13-gent-jump.py in Vietnamese.
+'$A$ holds here': '$A$ đúng ở đây'
+alt:
+  f13-gent-jump: "Một đường thẳng gồm các mã. Đường này được tô màu từ 0 đến eta, là phần mà A đúng. Một mũi tên hình cung dài dẫn từ eta đến eta + omega lũy thừa xi. Ở dưới cung ấy có bốn cung ngắn dài bằng nhau, bắt đầu từ eta, và mỗi cung có độ dài omega lũy thừa xi phẩy. Đích zeta nằm giữa điểm cuối của cung ngắn thứ ba và điểm cuối của cung ngắn thứ tư. Điểm cuối của cung thứ tư vẫn ở trước eta + omega lũy thừa xi."

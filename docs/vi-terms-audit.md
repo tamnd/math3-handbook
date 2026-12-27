@@ -6638,6 +6638,9 @@ Words that need a choice:
 | partner (in the comparison of two trees) | đỉnh tương ứng |
 | descent principle; progressive (of a predicate) | nguyên lý giảm; lũy tiến |
 | computable in the limit; computable well-order | tính được theo giới hạn; thứ tự tốt tính được |
+| tooth, comb (of infinitely many premises in a picture) | răng, cái lược |
+| value form; place of a code (in a tower) | dạng giá trị; chỗ |
+| repetition rule; name of a derivation; stuck | phép lặp; tên của phép suy dẫn; bị kẹt |
 
 Terms that the plan homes, by chapter:
 
