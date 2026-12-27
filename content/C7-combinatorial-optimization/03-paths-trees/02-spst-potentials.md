@@ -6,7 +6,7 @@ A small digraph with one negative cost has the arcs $s \to a$ with cost 3, $a \t
 
 ## Feasible potentials
 
-In this chapter a digraph $D = (V, A)$ is finite. Loops and parallel arcs are allowed. Each arc $a$ has a real cost $c(a)$. An arc from $v$ to $w$ is written $a = (v, w)$, also when there are parallel ones. A *walk* can repeat vertices and arcs, and its cost counts each arc as often as the walk uses it. A *path* repeats no vertex. D12 calls a walk of smallest cost a shortest path (@def:gra-shortest-weight). We do the same, and write $\delta(s, v)$ for its cost, the *distance* from $s$ to $v$. If there is no negative cycle, we can cut out the cycles of a walk, and the cost does not rise. So then some shortest path is a path in the strict sense.
+In this chapter a digraph $D = (V, A)$ is finite. Loops and parallel arcs are allowed. The facts of D12 that we use stay true: of parallel arcs only the cheapest counts, a loop of cost at least 0 plays no role, and a loop of negative cost is a negative cycle. Each arc $a$ has a real cost $c(a)$. An arc from $v$ to $w$ is written $a = (v, w)$, also when there are parallel ones. A *walk* can repeat vertices and arcs, and its cost counts each arc as often as the walk uses it. A *path* repeats no vertex. D12 calls a walk of smallest cost a shortest path (@def:gra-shortest-weight). We do the same, and write $\delta(s, v)$ for its cost, the *distance* from $s$ to $v$. If there is no negative cycle, we can cut out the cycles of a walk, and the cost does not rise. So then some shortest path is a path in the strict sense.
 
 ::: definition def:spst-potential (Feasible potential)
 Let $D = (V, A)$ be a digraph with real costs $c$. A **feasible potential** for $c$ is a function $\pi : V \to \mathbb{R}$ with
@@ -73,6 +73,8 @@ The incidence vector of a path from $s$ to $t$ is feasible, and its value is the
 - *$t$ is not reachable, and there is no negative cycle.* Let $U$ be the set of the vertices that are not reachable from $s$. No arc enters $U$. So we can add any number $M \ge 0$ to $\pi$ on $U$, and $\pi$ stays feasible. The difference $\pi(t) - \pi(s)$ has no upper bound, and @eq:spst-flow is infeasible.
 - *$t$ is reachable, and there is a negative cycle.* Then no potential is feasible. The program @eq:spst-flow is unbounded, because we can add the incidence vector of the cycle again and again.
 
+If $t$ is not reachable and there is a negative cycle, both programs are infeasible.
+
 ::: pitfall pit:spst-negative-cycle (A negative cycle far away)
 Let a digraph have the arc $s \to t$ of cost 5, and a negative cycle that cannot be reached from $s$. The distance $\delta(s, t) = 5$ is finite, but there is no feasible potential, and the program @eq:spst-flow is unbounded. The remedy is to delete each vertex that is not on a walk from $s$ to $t$. This does not change $\delta(s, t)$. If a negative cycle is still there, then $\delta(s, t) = -\infty$, and otherwise the theorem applies.
 :::
@@ -108,11 +110,11 @@ Let $D$ have $n$ vertices and $m$ arcs, and let $h$ satisfy @eq:spst-guess.
 Since $-h$ is a feasible potential, there is no negative cycle.
 
 1. Put $d'[v] = d[v] - h(s) + h(v)$. Then a round chooses the unfinished vertex with the smallest $d'[u]$. The comparison in step 4 is the same as $d'[u] + c_{-h}(a) < d'[w]$. So the run is a run of the algorithm of Dijkstra with the costs $c_{-h} \ge 0$. By @thm:dijkstra-correct, which holds for digraphs too (@sec:gra-bellman-ford), $d'[u]$ is the distance from $s$ to $u$ for $c_{-h}$ when $u$ is finished. By @eq:spst-telescope the distance for $c$ is $d'[u] + h(s) - h(u) = d[u]$, with the same shortest paths. If no vertex can be chosen, then all reachable vertices are finished, and $t$ is not among them. Each round finishes one vertex, and it compares at most $n$ numbers. All executions of step 4 together look at each arc at most once.
-2. The values $d'[u]$ of the chosen vertices never fall. For $u$ had the smallest value, and each new value is $d'[u] + c_{-h}(a) \ge d'[u]$. The last chosen vertex is $t$, with $d'[t] = K - h(s)$. So each finished $v$ has $\delta(s, v) - h(s) + h(v) \le K - h(s)$. Now let $\delta(s, v) + h(v) < K$, and suppose that $v$ is not finished at the end. Take a shortest path from $s$ to $v$, and let $w$ be its first vertex that is not finished. It is not $s$, which is chosen first. Its predecessor was finished with the right distance, so $d'[w]$ is the distance from $s$ to $w$ for $c_{-h}$. Hence $d'[w] \le \delta(s, v) - h(s) + h(v) < d'[t]$, since the costs $c_{-h}$ are nonnegative. So the last round would have chosen $w$ and not $t$, a contradiction.
+2. The values $d'[u]$ of the chosen vertices never fall. For $u$ had the smallest value, and each new value is $d'[u] + c_{-h}(a) \ge d'[u]$. The last chosen vertex is $t$, with $d'[t] = K - h(s)$. So each finished $v$ has $\delta(s, v) - h(s) + h(v) \le K - h(s)$. Now let $\delta(s, v) + h(v) < K$, and suppose that $v$ is not finished at the end. Take a shortest path from $s$ to $v$, and let $w$ be its first vertex that is not finished. It is not $s$, which is chosen first. Its predecessor $u$ was finished with the right distance. It is not $t$, since the distances for $c_{-h}$ do not fall along the path, and at $v$ the distance is smaller than $d'[t]$. So the search looked at the arc from $u$ to $w$, and $d'[w]$ is the distance from $s$ to $w$ for $c_{-h}$. Hence $d'[w] \le \delta(s, v) - h(s) + h(v) < d'[t]$, since the costs $c_{-h}$ are nonnegative. So the last round would have chosen $w$ and not $t$, a contradiction.
 3. By part 2 for $h$ and for $h'$ we have $K \ge \delta(s, v) + h(v) \ge \delta(s, v) + h'(v) \ge K$.
 :::
 
-So a larger guess finishes the same vertices or fewer, up to vertices whose sum is exactly $K$. For these, the rule for ties decides. Let the costs be nonnegative, and compare with Dijkstra, where $h' = 0$. The exceptions have $\delta(s, v) = K$ and $h(v) = 0$. So there are none if $h(v) > 0$ for each $v \ne t$. The best guess is the true remaining distance $h(v) = \delta(v, t)$, and then all finished vertices lie on shortest paths from $s$ to $t$.
+So a larger guess finishes the same vertices or fewer, up to vertices whose sum is exactly $K$. For these, the rule for ties decides. Let the costs be nonnegative and $h \ge 0$, and compare with Dijkstra, where $h' = 0$. The exceptions have $\delta(s, v) = K$ and $h(v) = 0$. So there are none if $h(v) > 0$ for each $v \ne t$. If $t$ is reachable from each vertex, the best guess is the true remaining distance $h(v) = \delta(v, t)$, and then all finished vertices lie on shortest paths from $s$ to $t$.
 
 ::: example ex:spst-guess-map (A guess for the map)
 In the picture of @fig:gopt-opening the length of each road is the horizontal plus the vertical distance of its ends. Let $h(v)$ be the same distance from $v$ to G, along the two axes. By the triangle inequality for this distance, @eq:spst-guess holds.
@@ -125,7 +127,7 @@ In the picture of @fig:gopt-opening the length of each road is the horizontal pl
 Start in A. Then B, C and H are open, with the sums $5 + 10$, $6 + 9$ and $5 + 10$, all equal to 15. Our program breaks ties by the largest distance so far, so it takes C. Then D has the sum $11 + 4 = 15$ and F has $11 + 6 = 17$. It takes D and then G. Four towns are finished. The search of Dijkstra finishes all eight. With another rule for ties, B, H and E can be finished too, since their sums are exactly 15. F is never finished.
 :::
 
-The search also gives the dual solution. By @eq:spst-cut-off with $\rho = -h$, the function
+The search also gives the dual solution. By @eq:spst-cut-off with $\rho = -h$, and up to the constant $h(s)$, the function
 $$ \pi(v) = \min(d[v] + h(v), \ d[t]) - h(v) $$ {#eq:spst-search-potential}
 is a feasible potential with $\pi(t) - \pi(s) = \delta(s, t)$. Here $d[v]$ is the value at the end of the search. This works for an unfinished vertex too: for it both $d[v] + h(v)$ and $\delta(s, v) + h(v)$ are at least $d[t]$, so the minimum is $d[t]$. In the example we get $\pi = (0, 5, 6, 11, 9, 9, 15, 5)$.
 

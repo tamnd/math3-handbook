@@ -37,7 +37,7 @@ By weak duality (@prop:pldy-duality) $\chi^T$ is optimal in $Q$ and $z$ is optim
 *$Q \subseteq P$.* The polytope $P$ is the solution set of finitely many inequalities $ax \le \beta$ (@prop:cvxs-minkowski-weyl-bounded). For each of them, the maximum of $ax$ over $Q$ is attained by a spanning tree, by the first step with $c = -a$. The spanning trees are in $P$, so this maximum is at most $\beta$. Hence each $x \in Q$ satisfies all inequalities of $P$.
 :::
 
-The proof gives two results for the price of one. It shows again that Kruskal's algorithm is correct (@thm:kruskal-correct), now with a certificate. And it gives a complete list of inequalities. The corners of the polytope are exactly the vectors $\chi^T$, by @prop:pldy-linear-over-hull. If the costs are integers, then the numbers @eq:spst-kruskal-dual are integers too. So the system @eq:spst-tree-system is totally dual integral (@def:pldy-tdi). This is a second way to the theorem, by @thm:pldy-edmonds-giles.
+The proof gives two results for the price of one. First, it shows again that Kruskal's algorithm is correct, now with a certificate. The proof of @thm:kruskal-correct is for graphs without parallel edges, and it is the same with them. Second, our proof gives a complete list of inequalities. The corners of the polytope are exactly the vectors $\chi^T$, by @prop:pldy-linear-over-hull. If the costs are integers, then the numbers @eq:spst-kruskal-dual are integers too. So the system @eq:spst-tree-system is totally dual integral (@def:pldy-tdi). This is a second way to the theorem, by @thm:pldy-edmonds-giles.
 
 ::: example ex:spst-tree-dual (The map)
 Let the algorithm take the roads in the order BE, BH, DG, DE, AB, BC, CF. It creates the sets of the table.

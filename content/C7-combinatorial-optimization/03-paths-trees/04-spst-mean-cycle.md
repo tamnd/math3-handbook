@@ -5,7 +5,7 @@ title: The cheapest cycle for each step
 A machine runs in steps. Its states are the vertices of a digraph, each step is an arc, and the cost of the arc is paid at that step. The machine runs for years. What does a step cost in the long run, if we choose the steps well? A long walk must go around cycles. So the question is which cycle is the cheapest *for each step*. @fig:spst-karp shows an example that we work out by hand.
 
 ::: figure fig:spst-karp {fig=c7-spst-karp width=0.95}
-The formula of Karp on a small digraph. Left: the arcs with their costs. The two arcs of the best cycle are thick. Right: the row $k$ has the smallest cost $d_k(v)$ of a walk with exactly $k$ arcs from $s$ to $v$, and a dash means that there is no such walk. The last row has the largest quotient for each vertex. The smallest of these numbers is $3/2$.
+The formula of Karp on a small digraph. Left: the arcs with their costs. The two arcs of the best cycle are thick. Right: the row $k$ has the smallest cost $d_k(v)$ of a walk with exactly $k$ arcs from $s$ to $v$, and $\infty$ means that there is no such walk. The last row has the largest quotient for each vertex except $s$, which no walk with 5 arcs reaches. The smallest of these numbers is $3/2$.
 :::
 
 ## A table of walks
@@ -26,7 +26,7 @@ $$ d_0(s) = 0, \quad d_0(v) = \infty \ (v \ne s), \quad d_k(w) = \min_{a = (v, w
 ::: theorem thm:spst-karp (Karp) {lean="none: Mathlib has no minimum mean cycle; checked by the Go tests"}
 Let $D$ have $n$ vertices and $m$ arcs, let all vertices be reachable from $s$, and let $D$ have a cycle. Then
 $$ \mu^* = \min_{v : \, d_n(v) < \infty} \ \max_{0 \le k < n, \ d_k(v) < \infty} \ \frac{d_n(v) - d_k(v)}{n - k} . $$ {#eq:spst-karp}
-Let the minimum be attained at $v$, and let $W$ be a walk with $n$ arcs and the cost $d_n(v)$ from $s$ to $v$. Then $W$ contains a cycle, and *each* cycle on $W$ has the mean $\mu^*$. The table and the minimum take $O(nm)$ steps.
+Let the minimum be attained at $v$, and let $W$ be a walk with $n$ arcs and the cost $d_n(v)$ from $s$ to $v$. Then $W$ contains a cycle, and *each* cycle on $W$, a part of $W$ that closes without another repeated vertex, has the mean $\mu^*$. The table and the minimum take $O(nm)$ steps.
 :::
 
 ::: proof

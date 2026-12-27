@@ -73,4 +73,6 @@ def cuts(c):
         best = min(CURVE[s], key=lambda p: math.dist(p, AT[s]))
         c.label(best, str(n), pos="center", color="accent", size="footnotesize", halo=True)
     for v, p in TOWN.items():
-        c.point(p, v, pos=POS[v], r=2.0, size="footnotesize")
+        c.point(p, "" if v == "A" else v, pos=POS[v], r=2.0, size="footnotesize")
+    x, y = TOWN["A"]
+    c.label((x - 0.19, y - 0.19), "A", pos="center", size="footnotesize")   # inside the curve 5

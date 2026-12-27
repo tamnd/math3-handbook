@@ -45,7 +45,7 @@ So $\lvert \delta_B^-(U \cap U') \rvert = k - 1$. Since $w \in U \cap U'$ is out
 
 ## Finding them
 
-The proof is an algorithm. For an arc $a = (v, w)$ from $X$ to the outside we have to test if @eq:spst-rest survives without $a$. Only sets that contain $w$ and not $r$ matter. So the test is one maximum flow from $r$ to $w$ in the digraph $(V, B \setminus \{a\})$ with unit capacities. By @thm:flw-max-flow-min-cut the arc is good if and only if the flow has at least the value $k - 1$. If $a$ fails, there is a critical set $U'$ that $a$ enters. Later $B$ is smaller, and by @eq:spst-rest still $k - 1$ arcs enter $U'$. So $a$ fails until its head is in $X$. Hence each arc is tested at most once for each arborescence. This makes at most $km$ flow computations. Our program is for small digraphs, and it tries all sets.
+The proof is an algorithm. For an arc $a = (v, w)$ from $X$ to the outside we have to test if @eq:spst-rest survives without $a$. Only sets that contain $w$ and not $r$ matter. So the test is one maximum flow from $r$ to $w$ in the digraph $(V, B \setminus \{a\})$ with unit capacities, where parallel arcs become one arc with their number as capacity. By @thm:flw-max-flow-min-cut the arc is good if and only if the flow has at least the value $k - 1$. If $a$ fails, there is a critical set $U'$ that $a$ enters. Later $B$ is smaller, and by @eq:spst-rest still $k - 1$ arcs enter $U'$. So $a$ fails until its head is in $X$. Hence each arc is tested at most once for each arborescence. This makes at most $km$ flow computations. Our program is for small digraphs, and it tries all sets.
 
 ```go file=examples/C7/paths/disjoint.go region=grow
 for reached := 1 << r; reached != 1<<d.N-1; {

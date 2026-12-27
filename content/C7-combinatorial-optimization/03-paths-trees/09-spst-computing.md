@@ -23,7 +23,7 @@ if at != t || cost != pi[t]-pi[s] {
 return nil
 ```
 
-By @eq:spst-telescope a pair that passes this test is optimal. The package `examples/C7/paths` works in this way for the whole chapter. Each algorithm returns a solution together with a dual solution, and a separate function checks both.
+By @eq:spst-telescope a pair that passes this test is optimal. The package `examples/C7/paths` works in this way for the whole chapter. Except for the last row of the table, each algorithm returns a solution together with a dual solution, and a separate function checks both.
 
 | problem | solution | certificate | time |
 | --- | --- | --- | --- |
@@ -41,7 +41,7 @@ All programs use integers. In the formula of Karp two quotients $p/q$ and $p'/q'
 
 ## Tests against complete search
 
-The tests of the package compare each algorithm with a complete search on small random inputs. Many of the costs are negative where the theorem allows it, as in @thm:spst-karp and @thm:spst-arborescence.
+The tests of the package compare the algorithms on small random inputs with a complete search or with the bound of the dual solution. Many of the costs are negative where the theorem allows it, as in @thm:spst-karp and @thm:spst-arborescence.
 
 | algorithm | random inputs | vertices | compared with |
 | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ The tests of the package compare each algorithm with a complete search on small 
 | arborescence with $y$ | 3000 | 1 to 6 | all arborescences |
 | disjoint arborescences | 300 | 2 to 5 | the weakest set |
 
-A test of the checkers belongs to this as well. The package gives them wrong certificates, such as a potential with one number changed or a tree with a cycle, and they must refuse each of them. A checker that accepts everything would also pass all other tests.
+A test of the checkers belongs to this as well. The package gives each kind of checker a wrong certificate, such as a potential with one number changed or a tree with a cycle, and the checker must refuse it. A checker that accepts everything would also pass all other tests.
 
 ::: example ex:spst-random-guess (How much a guess saves)
 On the map, with G as the goal, we made 1000 random guesses that satisfy @eq:spst-guess. The search then finished 4 towns for 24 of them, 5 towns for 33, 6 towns for 135, 7 towns for 364, and all 8 towns for 444. So a random guess does not help much, though each of them is allowed. The guess with the two axes knows something about the map, and it finishes only the four towns of the shortest way. All 1001 searches return 15.

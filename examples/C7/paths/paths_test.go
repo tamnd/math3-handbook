@@ -558,4 +558,15 @@ func TestCheckersRefuse(t *testing.T) {
 	if CheckPath(roads, townA, townG, r.Path(roads, townG), pi) == nil {
 		t.Error("a wrong potential was accepted")
 	}
+	tree := Kruskal(8, Roads())
+	tree.Edges[6] = 4 // the road EH closes the cycle B, E, H
+	if CheckTree(8, Roads(), tree) == nil {
+		t.Error("a tree with a cycle was accepted")
+	}
+	two := TwoCycles()
+	m, _ := MeanCycle(two)
+	m.Pi[0]--
+	if CheckMean(two, m) == nil {
+		t.Error("a wrong potential for the mean was accepted")
+	}
 }

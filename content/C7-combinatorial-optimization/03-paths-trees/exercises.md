@@ -24,7 +24,11 @@ How many corners has the spanning tree polytope of the complete graph on four ve
 :::
 
 ::: exercise exr:spst-ratio {level=2}
-Let $C$ and $T$ be positive integers. Each arc $a$ of a digraph with $n$ vertices has an integer cost with $\lvert c(a) \rvert \le C$ and an integer time $\tau(a)$ with $1 \le \tau(a) \le T$. The quotient of a cycle is its cost divided by its time. Find a cycle with the smallest quotient by $O(1 + \log(nCT))$ tests for a negative cycle.
+Let $C$ and $T$ be positive integers. Let a digraph with $n$ vertices have a cycle. Each arc $a$ has an integer cost with $\lvert c(a) \rvert \le C$ and an integer time $\tau(a)$ with $1 \le \tau(a) \le T$. The quotient of a cycle is its cost divided by its time. Find a cycle with the smallest quotient by $O(1 + \log(nCT))$ tests for a negative cycle.
+:::
+
+::: exercise exr:spst-uniform {level=2}
+Let $n \ge 2$. Show that the vector with $x_e = 2/n$ for each edge is in the spanning tree polytope of $K_n$. Which inequalities for sets with at least two vertices are tight? Write $x$ as a mixture of spanning trees.
 :::
 
 ::: exercise exr:spst-ring-corners {level=2}
@@ -32,7 +36,7 @@ Let $G$ be a cycle with $n \ge 3$ edges. Show that the constraints of the cut re
 :::
 
 ::: exercise exr:spst-dimension {level=2}
-Let $G$ be a connected graph without loops, with $n \ge 2$ vertices, $m$ edges and $b$ blocks (@def:kcon-block). Show that the spanning tree polytope has the dimension $m - b$. Begin with one block, where any two edges lie on a common cycle.
+Let $G$ be a connected graph without loops, with $n \ge 2$ vertices, $m$ edges and $b$ blocks (@def:kcon-block). Show that the spanning tree polytope has the dimension $m - b$. Begin with one block. You may use that any two of its edges lie on a common cycle, where two parallel edges form a cycle too.
 :::
 
 ::: exercise exr:spst-free-root {level=2}

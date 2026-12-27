@@ -21,8 +21,7 @@ After this chapter you can:
 - find a cycle with the smallest mean cost with the formula of Karp;
 - write down the spanning tree polytope, and read a dual solution from Kruskal's algorithm;
 - compare the relaxation with cuts and the relaxation with partitions, and use the factor $2(1 - 1/n)$;
-- find a cheapest arborescence by contraction, together with a packing of cuts that proves it;
-- decide with a count of arcs if a digraph has $k$ arborescences without a common arc.
+- find a cheapest arborescence by contraction, with a packing of cuts as proof, and decide with a count of arcs if a digraph has $k$ arborescences without a common arc.
 
 ## Prerequisites
 

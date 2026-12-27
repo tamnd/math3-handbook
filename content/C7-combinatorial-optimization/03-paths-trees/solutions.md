@@ -18,7 +18,7 @@ title: Solutions
 
 ::: answer chk:spst-cut-packing
 1. Take the layers of the distances from A, up to 9: five times $\{A\}$, once $\{A, B, H\}$ and three times $\{A, B, C, H\}$.
-2. A cut can use an arc of length $2.5$ at most twice. So the integer packing has the same bound as for the lengths rounded down, which are 2 for roads of 4 and 5 km and 3 for roads of 6 km. With them the distance is $3 + 2 + 2 = 7$, so 7 cuts fit. With real weights the largest sum is the distance $7.5$.
+2. At most two of the cuts can contain an arc of length $2.5$. So the integer packing has the same bound as for the lengths rounded down, which are 2 for roads of 4 and 5 km and 3 for roads of 6 km. With them the distance is $3 + 2 + 2 = 7$, so 7 cuts fit. With real weights the largest sum is the distance $7.5$.
 3. Three times $\{A\}$, three times $\{A, B, H\}$, once $\{A, B, C, H\}$, twice $\{A, B, C, E, H\}$, twice $\{A, B, C, E, F, H\}$ and four times all towns but G. Together these are 15 cuts.
 :::
 
@@ -31,7 +31,7 @@ title: Solutions
 ::: answer chk:spst-tree-polytope
 1. The inequality for $U = \{B, E, H\}$: the sum of its three roads is 3, and $\lvert U \rvert - 1 = 2$.
 2. The roads BE, BH, DE, DG and FG have 4 km and form no cycle. With AB and BC they form a tree of 30 km. Take $z_V = 5$ and $z_U = -1$ for $U = \{B, D, E, F, G, H\}$. The value is $5 \cdot 7 - 1 \cdot 5 = 30$. Outside of $U$ each road has at least 5 km, and inside at least 4.
-3. It follows from the others. For $n \ge 3$ take for $U$ the two ends of $e$. Then $x_e \le x(E[U]) \le 1$. For $n = 2$ we have $x(E) = 1$.
+3. It follows from the others. A loop at $v$ has $x_e = 0$, from $U = \{v\}$. For another edge and $n \ge 3$ take for $U$ the two ends of $e$. Then $x_e \le x(E[U]) \le 1$. For $n = 2$ we have $x(E) = 1$.
 :::
 
 ::: answer chk:spst-cut-relaxation
@@ -89,6 +89,10 @@ Let $\lambda^*$ be the smallest quotient. For a number $\lambda$ the costs $c - 
 Start with the interval from $-C$ to $C + 1$. For $\lambda = C + 1$ the test gives some cycle. Then test the middle again and again, and keep the half with $\lambda^*$ in it. So the lower end is always at most $\lambda^*$, and the last cycle that was found has a quotient below the upper end. Stop when the interval is shorter than $1/(nT)^2$. The quotient of the last cycle and $\lambda^*$ are both in the interval, so they are equal. The number of tests is about $\log_2 \bigl( (2C + 1)(nT)^2 \bigr)$, and this is $O(1 + \log(nCT))$. The numbers $\lambda$ are fractions with a power of 2 in the denominator, and the test can use integers after a multiplication.
 :::
 
+::: solution exr:spst-uniform
+A set $U$ with $k$ vertices has $k(k-1)/2$ edges, so $x(E[U]) = \frac{k(k-1)}{2} \cdot \frac 2n = \frac kn (k-1) \le k - 1$. For $k \ge 2$ equality holds only for $k = n$, and this is the equation $x(E) = n - 1$. So no inequality for a set $U \ne V$ with at least two vertices is tight. The mean of all vectors $\chi^T$ is the same number on each edge, by symmetry, and its sum is $n - 1$. So each entry is $(n - 1) / \frac{n(n-1)}{2} = \frac 2n$, and $x$ is this mean.
+:::
+
 ::: solution exr:spst-ring-corners
 A cut of the cycle has at least two edges. For two edges $e \ne f$, the removal of both leaves two parts, and the cut between them is exactly $\{e, f\}$. So the constraints for two edges are among the cuts, and they imply all others because $x \ge 0$.
 
@@ -108,7 +112,7 @@ Let $S = \sum_a \lvert c(a) \rvert$ and $M = 2S + 1$. Add a vertex $q$ and an ar
 :::
 
 ::: solution exr:spst-acyclic
-Choose one entering arc for each $v \ne r$. Among these arcs there is no cycle, since $D$ has none. So each choice is an arborescence, by the remark before @alg:spst-edmonds-arborescence. (Loops and arcs into $r$ play no role.) Conversely, each arborescence is such a choice. The cost is a sum over the vertices, and it is smallest when each vertex has a cheapest arc. The number of cheapest arborescences is the product, over all $v \ne r$, of the number of cheapest arcs into $v$.
+Choose one entering arc for each $v \ne r$. Among these arcs there is no cycle, since $D$ has none. So each choice is an arborescence, by the remark before @alg:spst-edmonds-arborescence. (There is no loop, and an arc into $r$ would close a cycle, since each vertex is reachable from $r$.) Conversely, each arborescence is such a choice. The cost is a sum over the vertices, and it is smallest when each vertex has a cheapest arc. The number of cheapest arborescences is the product, over all $v \ne r$, of the number of cheapest arcs into $v$.
 :::
 
 ::: solution exr:spst-menger

@@ -14,10 +14,10 @@ The algorithm for cheapest arborescences was found three times. Chu and Liu publ
 
 ## Where it goes
 
-Potentials are the prices of Chapter 4, where the flow of smallest cost has them as a certificate. There one also cancels cycles with the smallest mean. In Chapter 6 a potential on the vertices of a graph proves that a matching has the largest weight. Chapter 8 replaces the forests by the independent sets of a matroid, and @thm:spst-tree-polytope becomes a special case. The growth of components from @sec:spst-cut-relaxation returns in Chapter 10, for networks that connect given pairs. In Chapter 12 the tour gets a bound from the spanning tree polytope.
+Potentials are the prices of Chapter 4, where the flow of smallest cost has them as a certificate. There one also cancels cycles with the smallest mean. In Chapter 5 numbers on the vertices, and on odd sets of vertices, prove that a matching is the best one. Chapter 8 replaces the forests by the independent sets of a matroid, and @thm:spst-tree-polytope becomes a special case. The growth of components from @sec:spst-cut-relaxation returns in Chapter 10, for networks that connect given pairs. In Chapter 12 the tour gets a bound from the spanning tree polytope.
 
 ## Other books
 
-[@schrijver2003, Chapter 8] treats shortest paths with potentials and cuts, and its Chapters 50 to 53 treat spanning trees and arborescences with their polyhedra. [@kortevygen2018, Chapter 6] has spanning trees, arborescences and their packing, and [@kortevygen2018, Chapter 7] has shortest paths and the smallest mean.
+[@schrijver2003, Chapters 6 to 8] treats shortest paths with cuts and potentials, and its Chapters 50 to 53 treat spanning trees and arborescences with their polyhedra. [@kortevygen2018, Chapter 6] has spanning trees, arborescences and their packing, and [@kortevygen2018, Chapter 7] has shortest paths and the smallest mean.
 
 Mathlib has walks as `SimpleGraph.Walk` and trees as `SimpleGraph.IsTree` [@mathlib2026]. We did not find the theorems of this chapter there.
