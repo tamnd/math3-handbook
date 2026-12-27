@@ -10,16 +10,16 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | middle | 6 | 1,640 |
 | high | 11 | 3,610 |
 | undergraduate | 54 | 22,846 |
-| graduate | 86 | 37,482 |
+| graduate | 86 | 37,517 |
 | research | 137 | 55,600 |
-| total | 302 | 122,724 |
+| total | 302 | 122,759 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
 | S School | 24 | 6,446 |
-| F Foundations | 25 | 10,250 |
+| F Foundations | 25 | 10,272 |
 | A Algebra | 33 | 13,710 |
-| N Analysis | 52 | 22,115 |
+| N Analysis | 52 | 22,128 |
 | G Geometry and topology | 44 | 18,789 |
 | T Number theory | 22 | 9,350 |
 | D Discrete mathematics | 26 | 10,268 |
@@ -136,7 +136,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [F11](F-foundations.md#f11-homotopy-type-theory) | Homotopy Type Theory | F7, G5 | 450 |
 | [F12](F-foundations.md#f12-history-of-mathematics) | History of Mathematics | A5, N5, G2 | 450 |
 | [F13](F-foundations.md#f13-proof-theory) | Proof Theory | F3, F5, F7 | 450 |
-| [F14](F-foundations.md#f14-monoidal-categories) | Monoidal Categories | F6, A8 | 425 |
+| [F14](F-foundations.md#f14-monoidal-categories) | Monoidal Categories | F6, A8 | 447 |
 | [A10](A-algebra.md#a10-homological-algebra) | Homological Algebra | A6, F6 | 450 |
 | [A11](A-algebra.md#a11-algebraic-groups) | Algebraic Groups | A9, A10, G7, F14 | 450 |
 | [A13](A-algebra.md#a13-algebraic-k-theory) | Algebraic K-Theory | A7, G10 | 450 |
@@ -158,7 +158,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [N19](N-analysis.md#n19-microlocal-analysis) | Microlocal Analysis | N11, N13, G4 | 400 |
 | [N20](N-analysis.md#n20-geometric-measure-theory) | Geometric Measure Theory | N11, G4 | 530 |
 | [N22](N-analysis.md#n22-evolution-equations) | Evolution Equations | N11, N13 | 450 |
-| [N23](N-analysis.md#n23-special-functions,-asymptotics-and-approximation) | Special Functions, Asymptotics and Approximation | N4, N8 | 577 |
+| [N23](N-analysis.md#n23-special-functions,-asymptotics-and-approximation) | Special Functions, Asymptotics and Approximation | N4, N8 | 590 |
 | [N24](N-analysis.md#n24-integral-equations) | Integral Equations | N8 | 400 |
 | [N25](N-analysis.md#n25-differential-and-difference-equations-in-the-complex-domain) | Differential and Difference Equations in the Complex Domain | N23, N24, G5 | 400 |
 | [N26](N-analysis.md#n26-abstract-harmonic-analysis) | Abstract Harmonic Analysis | N14, G12 | 400 |

@@ -41,7 +41,7 @@ The Go function `FromRegm` carries out @alg:turm-from-regm. On Add it builds a m
 Conversely, a register machine can hold the tape of a Turing machine. Number the tape alphabet as $\Gamma = \{ \gamma_0, \gamma_1, \dots, \gamma_{d - 1} \}$ with $\gamma_0 = \sqcup$ and $d \ge 2$, and read each symbol as the digit of its index. Cut the tape at the head. The cells from the head to the right, read outwards, are the digits in base $d$ of a number $R$, the lowest digit under the head. The cells left of the head, read outwards, are the digits of a number $L$. Since all but finitely many cells are blank, $L$ and $R$ are natural numbers.
 
 The head reads the digit $a = R \bmod d$. Writing the digit $b$ changes $R$ to $R - a + b$. A move right takes the digit under the head to the left half, and a move left brings the first digit of the left half under the head:
-$$ \text{right:}\quad L' = dL + b,\quad R' = \Bigl\lfloor \frac{R - a + b}{d} \Bigr\rfloor ; \qquad \text{left:}\quad L' = \Bigl\lfloor \frac{L}{d} \Bigr\rfloor,\quad R' = d\,(R - a + b) + (L \bmod d) . $$ {#eq:turm-move-numbers}
+$$ \begin{aligned} &\text{right:}\quad L' = dL + b,\quad R' = \Bigl\lfloor \frac{R - a + b}{d} \Bigr\rfloor ; \\ &\text{left:}\quad L' = \Bigl\lfloor \frac{L}{d} \Bigr\rfloor,\quad R' = d\,(R - a + b) + (L \bmod d) . \end{aligned} $$ {#eq:turm-move-numbers}
 @fig:turm-tape-as-numbers carries out a move right in base $3$.
 
 ::: figure fig:turm-tape-as-numbers {fig=f5-turm-tape-as-numbers width=1.0}

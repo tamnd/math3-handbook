@@ -1,7 +1,7 @@
 ---
 title: Phép liên hợp cho ta những gì
 source: content/A6-modules/06-hom-adjunction/07-hadj-functors.md
-source_hash: "2bdc436e"
+source_hash: "f85ee196"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $$ 0 \to \operatorname{Hom}_S(M \otimes N'', P) \xrightarrow{(1 \otimes b)^*} \o
 lên dãy đó, và theo phần 3 của định lý đó, với $v = 1_P$, chúng biến $(1 \otimes b)^*$ thành $b^*$ và $(1 \otimes a)^*$ thành $a^*$. Vậy dãy này cũng khớp, với mọi $P$. Phần 1 cho khẳng định.
 
 4. Cho $P$ là một $S$-môđun trái và $H = \operatorname{Hom}_S(M, P)$. Có các song ánh
-$$ \operatorname{Hom}_S\bigl(M \otimes \textstyle\bigoplus_i N_i, P\bigr) \cong \operatorname{Hom}_R\bigl(\textstyle\bigoplus_i N_i, H\bigr) \cong \prod_i \operatorname{Hom}_R(N_i, H) \cong \prod_i \operatorname{Hom}_S(M \otimes N_i, P) \cong \operatorname{Hom}_S\bigl(\textstyle\bigoplus_i (M \otimes N_i), P\bigr) , $$
+$$ \begin{aligned} \operatorname{Hom}_S\bigl(M \otimes \textstyle\bigoplus_i N_i, P\bigr) &\cong \operatorname{Hom}_R\bigl(\textstyle\bigoplus_i N_i, H\bigr) \cong \textstyle\prod_i \operatorname{Hom}_R(N_i, H) \\ &\cong \textstyle\prod_i \operatorname{Hom}_S(M \otimes N_i, P) \cong \operatorname{Hom}_S\bigl(\textstyle\bigoplus_i (M \otimes N_i), P\bigr) , \end{aligned} $$
 theo @thm:hadj-adjunction và @prop:hadj-sums-products. Theo dõi $f$ qua các song ánh này. Theo phần 3 của @thm:hadj-adjunction, nó đi đến $(\Phi(f)\iota_i)_i = (\Phi(f(1 \otimes \iota_i)))_i$, rồi đến $(f(1 \otimes \iota_i))_i$, và cuối cùng đến $fu$. Vậy hợp thành là $u^*$, và phần 2 cho khẳng định.
 :::
 

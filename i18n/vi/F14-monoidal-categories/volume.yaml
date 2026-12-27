@@ -3,7 +3,7 @@ title: "Phạm trù monoidal"
 slug: monoidal-categories
 level: graduate
 year: 5
-budget: 425
+budget: 447
 prerequisites: [F6, A8]
 lean_lib: F14
 chapters:
@@ -20,6 +20,6 @@ chapters:
   - 11-tannakian-categories
   - 12-deligne-theorem
 source: content/F14-monoidal-categories/volume.yaml
-source_hash: "a7ee5bc0"
+source_hash: "5ff1bb8f"
 translator: agent
 reviewed_by: ""

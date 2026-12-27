@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-proofs/04-sets/solutions.md
-source_hash: "e208f086"
+source_hash: "6b48e6e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -121,7 +121,7 @@ Ngược lại, giả sử $A \cup B = B$, và lấy $x \in A$. Khi đó $x \in 
 
 ::: solution exr:sets-product-laws
 Các phần tử của mỗi vế là các cặp có thứ tự. Với một cặp $(x, y)$:
-$$ (x, y) \in A \times (B \cup C) \iff x \in A \text{ và } (y \in B \text{ hoặc } y \in C) \iff (x \in A \text{ và } y \in B) \text{ hoặc } (x \in A \text{ và } y \in C), $$
+$$ \begin{aligned} (x, y) \in A \times (B \cup C) &\iff x \in A \text{ và } (y \in B \text{ hoặc } y \in C) \\ &\iff (x \in A \text{ và } y \in B) \text{ hoặc } (x \in A \text{ và } y \in C), \end{aligned} $$
 và mệnh đề cuối cùng nói rằng $(x, y) \in (A \times B) \cup (A \times C)$. Bước ở giữa là luật phân phối của “và” đối với “hoặc”. Luật thứ hai có cùng chứng minh, với “và” thay cho “hoặc”. Trong một lưới, $A \times (B \cup C)$ là tập hợp các hàng ứng với các phần tử của $B \cup C$, và nó là hợp của các hàng ứng với $B$ và các hàng ứng với $C$.
 :::
 
