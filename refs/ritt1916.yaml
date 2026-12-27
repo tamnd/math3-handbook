@@ -1,0 +1,12 @@
+key: ritt1916
+type: article
+authors: [J. F. Ritt]
+title: On the derivatives of a function at a point
+journal: Annals of Mathematics
+volume: 18
+number: 1
+year: 1916
+pages: 18-23
+doi: 10.2307/2007146
+open: false
+note: Constructs a function that is holomorphic in a sector and has given derivatives of all orders at the vertex. The factors in the construction are 1 minus an exponential.

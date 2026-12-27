@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-hflw-levels.py in Vietnamese.
+'(a)~$H$ and $X_H$': '(a)~$H$ và $X_H$'
+'(b)~$K$ and $X_K$': '(b)~$K$ và $X_K$'
+alt:
+  g16-hflw-levels: "Hai khung, mỗi khung có cùng một đường tròn đậm màu đen, các đường cong mảnh màu xám và mười hai mũi tên màu xanh lam bắt đầu trên đường tròn và chỉ theo chiều kim đồng hồ dọc theo nó. Bên trái, các đường cong mảnh là các đường tròn cùng tâm, và các mũi tên dài bằng nhau. Bên phải, các đường cong mảnh không phải là đường tròn, và hai đường ngoài cùng ra khỏi khung ở phía trái. Các mũi tên dài ở phía phải và ngắn ở phía trái."

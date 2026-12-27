@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.3pt" height="197.64pt" viewBox="0 0 302.3 197.64">
 <!-- figure p7-umpt-slices from figs/P7/p7-umpt-slices.py, function slices; no label -->
-<metadata id="m3-figure">{"name": "p7-umpt-slices", "source": "figs/P7/p7-umpt-slices.py", "function": "slices", "labels": [], "sha256": "1060ed0a3f7825f64931f8b5e674a23214cc8ed23f6ad7be22a0ed5d2b8756de", "alt": "A plane with the first count U to the right and the sum T upward. In each row T = t the points from 0 up to a cut are filled, and the next point is a ring. The cut moves to the right when t grows: from 0 for t up to 4 to 11 for t = 32. An open square marks the point U = 10, T = 32, which is filled."}</metadata>
+<metadata id="m3-figure">{"name": "p7-umpt-slices", "source": "figs/P7/p7-umpt-slices.py", "function": "slices", "labels": [], "sha256": "139bd8f9125550eac0a0daf5dfdcc1eaabf6024b4b987305e985e996029a2526", "alt": "A plane with the first count U to the right and the sum T upward. In each row T = t the points below a cut are filled, and the point at the cut is a ring. The cut moves to the right when t grows: from 0 for t up to 4 to 11 for t = 32. An open square marks the point U = 10, T = 32, which is filled."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

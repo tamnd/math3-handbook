@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.41pt" height="140.73pt" viewBox="0 0 377.41 140.73">
 <!-- figure p7-umpt-generalized from figs/P7/p7-umpt-generalized.py, function generalized; no label -->
-<metadata id="m3-figure">{"name": "p7-umpt-generalized", "source": "figs/P7/p7-umpt-generalized.py", "function": "generalized", "labels": [], "sha256": "4b46c01f9a5f2f6fc69c5b2ab9574ce6e34bed3b755f97a08b6ea201e441fabe", "alt": "(a) Một đường cong lồi tăng và một đường thẳng gặp nhau tại hai điểm x = -1.96 và x = 1.96. Giữa hai điểm, đường cong nằm dưới đường thẳng; ở bên ngoài, nó nằm trên. (b) Một đường cong có đỉnh 0.824 tại x = 0 và một đường ngang ở độ cao 0.820. Đường cong nằm trên đường ngang trong dải tô nhạt từ -0.103 đến 0.103."}</metadata>
+<metadata id="m3-figure">{"name": "p7-umpt-generalized", "source": "figs/P7/p7-umpt-generalized.py", "function": "generalized", "labels": [], "sha256": "4b46c01f9a5f2f6fc69c5b2ab9574ce6e34bed3b755f97a08b6ea201e441fabe", "alt": "(a) Một đường cong lồi tăng và một đường thẳng gặp nhau tại hai điểm x = -1.96 và x = 1.96. Ở giữa hai điểm này, đường cong nằm dưới đường thẳng. Ở bên ngoài, đường cong nằm phía trên đường thẳng. (b) Một đường cong có đỉnh 0.824 tại x = 0 và một đường ngang ở độ cao 0.820. Đường cong nằm phía trên đường ngang trong dải tô nhạt từ -0.103 đến 0.103."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

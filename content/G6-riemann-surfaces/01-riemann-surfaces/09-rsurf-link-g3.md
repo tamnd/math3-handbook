@@ -14,6 +14,6 @@ For a minimal surface more is true. The coordinate functions of an isothermal pa
 
 ## The genus of G3 {#sec:rsurf-link-g3-genus link=G3}
 
-G3 defines the genus of a compact connected surface by its disjoint handles (@def:ggb-genus), and shows that a surface of genus $g$ has Euler characteristic $2 - 2g$ (@thm:ggb-classification). By @eq:rsurf-euler-genus the same number fixes the genus of Section 1.8. So for a compact connected oriented regular surface $S$, the genus of G3 is the genus $g(S)$ of the complex structure above, and the global Gauss-Bonnet theorem reads
+G3 defines the genus of a compact connected surface by its disjoint handles (@def:ggb-genus), and shows that a surface of genus $g$ has Euler characteristic $2 - 2g$ (@prop:ggb-genus-chi). By @eq:rsurf-euler-genus the same number fixes the genus of Section 1.8. So for a compact connected oriented regular surface $S$, the genus of G3 is the genus $g(S)$ of the complex structure above, and the global Gauss-Bonnet theorem reads
 $$ \iint_S K \, dA = 2 \pi (2 - 2 g(S)) , $$
 by @thm:ggb-gauss-bonnet. That theorem is about surfaces in $\mathbb{R}^3$, but the same formula holds for a metric on an abstract compact oriented surface. So on a compact Riemann surface with a metric of constant curvature $K$, the genus fixes the sign of $K$: $K > 0$ for $g = 0$, $K = 0$ for $g = 1$ and $K < 0$ for $g \ge 2$. Chapter 10 uses the last case, with the hyperbolic plane.

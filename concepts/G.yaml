@@ -12982,3 +12982,84 @@
     vi: [các móc Lie-Poisson]
   home: G16/03-hamiltonian-flows/07-hflw-poisson
   prerequisites: [poisson-manifold, lie-algebra]
+- id: lagrangian-submanifold
+  term:
+    en: Lagrangian submanifold
+    vi: đa tạp con Lagrange
+  forms:
+    en: [Lagrangian submanifolds]
+    vi: [các đa tạp con Lagrange]
+  home: G16/04-lagrangian-submanifolds/02-lagr-definition
+  prerequisites: [lagrangian-subspace, symplectic-form, embedded-submanifold]
+- id: product-torus-lagrangian
+  term:
+    en: Lagrangian product torus
+    vi: xuyến tích Lagrange
+  forms:
+    en: [Lagrangian product tori]
+    vi: [các xuyến tích Lagrange]
+  home: G16/04-lagrangian-submanifolds/02-lagr-definition
+  prerequisites: [lagrangian-submanifold]
+- id: isotropic-submanifold
+  term:
+    en: isotropic submanifold
+    vi: đa tạp con đẳng hướng
+  forms:
+    en: [isotropic submanifolds]
+    vi: [các đa tạp con đẳng hướng]
+  home: G16/04-lagrangian-submanifolds/02-lagr-definition
+  prerequisites: [symplectic-form, symplectic-complement, embedded-submanifold]
+- id: coisotropic-submanifold
+  term:
+    en: coisotropic submanifold
+    vi: đa tạp con đối đẳng hướng
+  forms:
+    en: [coisotropic submanifolds]
+    vi: [các đa tạp con đối đẳng hướng]
+  home: G16/04-lagrangian-submanifolds/02-lagr-definition
+  prerequisites: [symplectic-form, symplectic-complement, embedded-submanifold]
+- id: conormal-bundle
+  term:
+    en: conormal bundle
+    vi: phân thớ đối pháp
+  forms:
+    en: [conormal bundles]
+    vi: [các phân thớ đối pháp]
+  home: G16/04-lagrangian-submanifolds/03-lagr-cotangent
+  prerequisites: [cotangent-bundle, embedded-submanifold]
+- id: weinstein-neighborhood-theorem
+  term:
+    en: Weinstein neighborhood theorem
+    vi: định lý lân cận Weinstein
+  forms:
+    en: ["Weinstein's neighborhood theorem"]
+    vi: [định lý lân cận của Weinstein]
+  home: G16/04-lagrangian-submanifolds/04-lagr-weinstein
+  prerequisites: [lagrangian-submanifold, cotangent-bundle, tubular-neighbourhood]
+- id: exact-lagrangian
+  term:
+    en: exact Lagrangian submanifold
+    vi: đa tạp con Lagrange khớp
+  forms:
+    en: [exact Lagrangian submanifolds]
+    vi: [các đa tạp con Lagrange khớp]
+  home: G16/04-lagrangian-submanifolds/07-lagr-exact
+  prerequisites: [lagrangian-submanifold, tautological-one-form, exact-form]
+- id: whitney-sphere
+  term:
+    en: Whitney sphere
+    vi: mặt cầu Whitney
+  forms:
+    en: [Whitney spheres]
+    vi: [các mặt cầu Whitney]
+  home: G16/04-lagrangian-submanifolds/07-lagr-exact
+  prerequisites: [exact-lagrangian, immersion]
+- id: maslov-class
+  term:
+    en: Maslov class
+    vi: lớp Maslov
+  forms:
+    en: [Maslov classes]
+    vi: [các lớp Maslov]
+  home: G16/04-lagrangian-submanifolds/08-lagr-area-class
+  prerequisites: [lagrangian-submanifold, maslov-index, de-rham-cohomology]

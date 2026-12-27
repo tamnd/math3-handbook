@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G8-riemannian-geometry/10-space-forms/notes.md
-source_hash: "1022e373"
+source_hash: "bdbfeb52"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Năm 1900, Hilbert hỏi rằng có phải chỉ có hữu hạn nhóm phép d�
 
 ## Đi tiếp từ đây
 
-Chương 11 trở lại với các mặt cầu và các không gian hyperbolic như các không gian đối xứng, và với một không gian thấu kính như một thương của một không gian đối xứng. Các nhóm của mặt phẳng có thương compact là 17 nhóm hình nền của G2. G31 nghiên cứu các nhóm rời rạc của $\mathbb{H}^3$, và G18 chứng minh rằng các đa tạp hyperbolic đóng có số chiều $n \ge 3$ được xác định bởi các nhóm của chúng.
+Chương 11 trở lại với các mặt cầu và các không gian hyperbolic như các không gian đối xứng, và với một không gian thấu kính như một thương của một không gian đối xứng. Các nhóm của mặt phẳng có thương compact là 17 nhóm hình nền của G2. G31 nghiên cứu các nhóm rời rạc của $\mathbb{H}^3$, và G18 chứng minh rằng các đa tạp hyperbolic đóng có số chiều $3$ được xác định bởi các nhóm của chúng.
 
 ## Sách khác
 

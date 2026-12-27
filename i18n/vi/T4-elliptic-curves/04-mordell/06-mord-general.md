@@ -1,7 +1,7 @@
 ---
 title: Trường hợp tổng quát và Weil
 source: content/T4-elliptic-curves/04-mordell/06-mord-general.md
-source_hash: "b9601460"
+source_hash: "cc5160b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Hàm $c_P$ đóng vai trò của căn của đơn vị $\sigma(\alpha)/\alpha$ t
 
 Nửa còn lại của lập luận là tính hữu hạn của $E(K)/2E(K)$. Trên $K$, đường cong là $y^2 = (x - e_1)(x - e_2)(x - e_3)$, và ánh xạ
 $$ P \mapsto (x - e_1, x - e_2) \in (K^\times/K^{\times 2})^2 $$
-tổng quát hóa $\alpha$. Khi được định nghĩa thích hợp tại các điểm cấp 2, nó đơn ánh trên $E(K)/2E(K)$. Ảnh của nó nằm trong các lớp có định giá chẵn tại mọi iđêan nguyên tố của $K$ không chia hết $2\Delta$. Nhóm con đó hữu hạn vì nhóm lớp của $K$ hữu hạn và nhóm đơn vị của nó hữu hạn sinh. Tập sách này không chứng minh hai sự kiện đó của lý thuyết số đại số. Về toàn bộ lập luận, xem [@silverman2009, Section VIII.1 and Proposition X.1.4], và về ánh xạ trên $\mathbb{Q}$, xem Chương 5.
+tổng quát hóa $\alpha$. Khi được định nghĩa thích hợp tại các điểm cấp 2, nó đơn ánh trên $E(K)/2E(K)$. Ảnh của nó nằm trong các lớp có định giá chẵn tại mọi iđêan nguyên tố của $K$ không chia hết $2\Delta$. Nhóm con đó hữu hạn vì nhóm lớp của $K$ hữu hạn và nhóm đơn vị của nó hữu hạn sinh. Tập sách này không chứng minh hai sự kiện đó của lý thuyết số đại số. T2 chứng minh cả hai (@thm:fcls-finite, @thm:unth-dirichlet). Về toàn bộ lập luận, xem [@silverman2009, Section VIII.1 and Proposition X.1.4], và về ánh xạ trên $\mathbb{Q}$, xem Chương 5.
 
 Thừa nhận điều này, $E(\mathbb{Q})/2E(\mathbb{Q})$ ánh xạ vào một nhóm hữu hạn với hạt nhân hữu hạn, nên nó hữu hạn. Điều này hoàn tất chứng minh định lý Mordell: định lý xuống thang áp dụng được với độ cao ngây thơ của mô hình @eq:mord-integral, như trong @sec:mord-weak. Chứng minh là trọn vẹn trong tập sách này với các đường cong có một điểm hữu tỉ cấp 2, và trong các trường hợp khác nó dựa vào tính hữu hạn trên $K$ được trích dẫn.
 

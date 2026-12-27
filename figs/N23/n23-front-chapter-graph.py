@@ -45,10 +45,10 @@ SEC_USES = {
     (2, 7): [], (2, 8): [], (2, 9): [(2, 4)], (2, 10): [],
     (3, 1): [], (3, 2): [], (3, 3): [(3, 2)], (3, 4): [(3, 2)], (3, 5): [(3, 2)], (3, 6): [(3, 2)],
     (3, 7): [(3, 2)], (3, 8): [(3, 2), (3, 3)], (3, 9): [(2, 3), (3, 3), (3, 7)], (3, 10): [],
-    (4, 1): [], (4, 2): [], (4, 3): [(4, 2)], (4, 4): [], (4, 5): [(4, 2), (4, 4)], (4, 6): [(4, 5)],
+    (4, 1): [], (4, 2): [], (4, 3): [(4, 2)], (4, 4): [], (4, 5): [(4, 2), (4, 4)], (4, 6): [(4, 1), (4, 2), (4, 3), (4, 5)],
     (4, 7): [(4, 5)], (4, 8): [(4, 4), (4, 5)], (4, 9): [(4, 7)], (4, 10): [],
-    (5, 1): [], (5, 2): [], (5, 3): [(5, 2)], (5, 4): [(5, 2)], (5, 5): [(1, 3), (5, 2)], (5, 6): [(1, 7), (5, 5)],
-    (5, 7): [(5, 2)], (5, 8): [(1, 3), (5, 2)], (5, 9): [(5, 2)], (5, 10): [],
+    (5, 1): [], (5, 2): [], (5, 3): [(5, 2)], (5, 4): [(5, 2)], (5, 5): [(1, 3), (5, 2)], (5, 6): [(1, 3), (1, 7), (5, 5)],
+    (5, 7): [(5, 2)], (5, 8): [(1, 3), (5, 1), (5, 2)], (5, 9): [(5, 2)], (5, 10): [],
     (6, 1): [], (6, 2): [(5, 2), (5, 5)], (6, 3): [(6, 2)], (6, 4): [(5, 2), (6, 2)], (6, 5): [(5, 5)],
     (6, 6): [(5, 5), (6, 5)], (6, 7): [(1, 7), (5, 5), (6, 5)], (6, 8): [(1, 8)], (6, 9): [(2, 7), (6, 6)],
     (6, 10): [],
@@ -73,7 +73,7 @@ SEC_USES = {
 }
 # The sections that name another section only to compare with it. A reading path need not hold the section that it
 # names.
-NAMED = {(1, 9): [(2, 7)], (3, 5): [(5, 1)]}
+NAMED = {(1, 9): [(2, 7)], (3, 5): [(5, 1)], (5, 1): [(3, 5)], (5, 5): [(2, 5)]}
 LINKS = {(c, 10) for c in TITLES}
 assert set(SEC_USES) == {(c, s) for c in SECTIONS for s in range(1, SECTIONS[c] + 1)}
 assert not any(x in LINKS for us in SEC_USES.values() for x in us)   # no section names a Link section
@@ -98,19 +98,20 @@ def sections(*ranges):
     return {(c, s) for c, a, b in ranges for s in range(a, b + 1)}
 
 
-# The reading paths of the front matter contain every section that their sections use. Section 10.1 is the one opening
-# with a definition that later sections use.
+# The reading paths of the front matter contain every section that their sections use. Section 10.1 has a
+# definition that later sections use, and Section 5.1 has the series that Section 5.8 studies. A path does not hold
+# Section 4.1, whose formula only Section 4.6 uses.
 PATHS = {
     "milestone": sections((4, 2, 2), (4, 4, 5), (4, 7, 7)),
     "prime numbers twice": sections((4, 2, 2), (4, 4, 5), (4, 7, 9)),
-    "divergent series": sections((1, 3, 3), (2, 2, 3), (3, 2, 9), (5, 2, 2), (5, 8, 8)),
-    "large parameter": sections((1, 3, 3), (1, 7, 7), (5, 2, 6), (5, 8, 8), (6, 2, 6)),
+    "divergent series": sections((1, 3, 3), (2, 2, 3), (3, 2, 9), (5, 1, 2), (5, 8, 8)),
+    "large parameter": sections((1, 3, 3), (1, 7, 7), (5, 1, 6), (5, 8, 8), (6, 2, 6)),
     "special functions": sections((1, 3, 3), (1, 7, 7), (2, 2, 3), (2, 5, 5), (5, 2, 2), (5, 5, 6), (6, 2, 3),
                                   (6, 5, 5), (7, 2, 9), (8, 2, 9), (9, 2, 9)),
     "transforms": sections((1, 3, 3), (1, 7, 8), (2, 2, 5), (2, 7, 7), (5, 2, 2), (5, 5, 6), (7, 2, 2), (8, 2, 2),
                            (8, 6, 7), (9, 2, 3), (10, 1, 5), (10, 8, 9), (11, 2, 8)),
     "approximation": sections((12, 2, 9), (13, 2, 9)),
-    "N25": sections((1, 3, 3), (1, 7, 7), (5, 2, 8), (6, 5, 6), (7, 2, 5), (7, 7, 7), (9, 2, 4)),
+    "N25": sections((1, 3, 3), (1, 7, 7), (5, 1, 8), (6, 5, 6), (7, 2, 5), (7, 7, 7), (9, 2, 4)),
     "N39": sections((12, 2, 9), (13, 2, 7), (13, 9, 9)),
     "one semester": sections((1, 2, 3), (1, 7, 7), (2, 2, 4), (3, 2, 2), (3, 4, 4), (4, 2, 2), (4, 4, 5), (4, 7, 7),
                              (5, 2, 2), (5, 5, 6), (6, 2, 2), (6, 5, 6), (7, 2, 2), (8, 2, 4), (8, 7, 7), (9, 2, 5),
@@ -119,7 +120,7 @@ PATHS = {
 for name, path in PATHS.items():
     missing = set().union(*(SEC_USES[x] for x in path)) - path
     assert not missing, (name, missing)
-    assert not path & LINKS and all(s > 1 or (c, s) == (10, 1) for c, s in path), name
+    assert not path & LINKS and all(s > 1 or (c, s) in {(5, 1), (10, 1)} for c, s in path), name
 assert {c for c, _ in PATHS["milestone"]} == MILESTONE
 
 # The layout, in the units of the canvas: (x, y) is the center of a chapter box. There are five columns and three rows.

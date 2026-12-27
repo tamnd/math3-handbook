@@ -22,7 +22,7 @@ The Möbius maps of Chapter 11 are the conformal maps of the Riemann sphere, and
 
 ## A4 Rings
 
-This book took finite fields as given, or built them by hand, as the field with four elements in @sec:hax-finite-models. A4 builds each finite field as a quotient $\mathbb{F}_p[x]/(f)$ with $f$ irreducible, so the planes $\mathbf{P}^2(\mathbb{F}_q)$ of Chapter 8 exist for each prime power $q$. Its Smith normal form describes the subgroups of $\mathbb{Z}^2$, such as the sublattices of the wallpaper lattices of Chapter 4. A4 needs A2 and A3.
+This book took finite fields as given, or built them by hand, as the field with four elements in @sec:hax-finite-models. A4 shows that a quotient $\mathbb{F}_p[x]/(f)$ with $f$ irreducible is a finite field. A5 proves that there is a field with $q$ elements for each prime power $q$, so the planes $\mathbf{P}^2(\mathbb{F}_q)$ of Chapter 8 exist for each such $q$. The Smith normal form of A4 describes the subgroups of $\mathbb{Z}^2$, such as the sublattices of the wallpaper lattices of Chapter 4. A4 needs A2 and A3.
 
 ## Other volumes
 

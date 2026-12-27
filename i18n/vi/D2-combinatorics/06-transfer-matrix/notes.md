@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/D2-combinatorics/06-transfer-matrix/notes.md
-source_hash: "ee7d7543"
+source_hash: "80233f5c"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ W. Penney đặt ra trò chơi của ông năm 1969, trên tạp chí Journal of
 
 ## Đi tiếp từ đây
 
-Chương 7 dựng các hàm sinh từ cấu trúc của các đối tượng, và các ngôn ngữ chính quy của @sec:tfm-automata nằm trong số các ví dụ đầu tiên của nó. Chương 11 tìm tốc độ tăng của các hệ số của những hàm không hữu tỉ. D9 nghiên cứu các ôtômat hữu hạn và các ngôn ngữ chính quy vì chính chúng. D3, Chương 10 quay lại các cặp ghép hoàn hảo và các định thức, ý tưởng đằng sau chứng minh của Kasteleyn. Tập A2 chứng minh định lý Perron và Frobenius.
+Chương 7 dựng các hàm sinh từ cấu trúc của các đối tượng, và các ngôn ngữ chính quy của @sec:tfm-automata nằm trong số các ví dụ đầu tiên của nó. Chương 11 tìm tốc độ tăng của các hệ số của những hàm không hữu tỉ. F5, Mục 2.6 so sánh các ôtômat hữu hạn với các máy Turing, và chỉ ra rằng các xâu đối xứng không tạo thành một ngôn ngữ chính quy. D3, Chương 10 quay lại các cặp ghép hoàn hảo và các định thức, ý tưởng đằng sau chứng minh của Kasteleyn. Tập A2 chứng minh định lý Perron và Frobenius.
 
 ## Sách khác
 

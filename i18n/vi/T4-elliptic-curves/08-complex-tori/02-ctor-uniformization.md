@@ -1,12 +1,12 @@
 ---
 title: "Mọi đường cong trên số phức đều là một mặt xuyến"
 source: content/T4-elliptic-curves/08-complex-tori/02-ctor-uniformization.md
-source_hash: "ae286006"
+source_hash: "4d599125"
 translator: agent
 reviewed_by: ""
 ---
 
-N5 đã chứng minh rằng mọi cặp $g_2, g_3$ với $g_2^3 - 27g_3^2 \neq 0$ đều đến từ một dàn (@thm:ell-uniformization). Mục này áp dụng kết quả đó cho một phương trình Weierstrass bất kỳ.
+Mọi cặp $g_2, g_3$ với $g_2^3 - 27g_3^2 \neq 0$ đều đến từ một dàn (@thm:ell-uniformization). N5 phát biểu định lý này, và G6, Mục 10.6 chứng minh nó. Mục này áp dụng kết quả đó cho một phương trình Weierstrass bất kỳ.
 
 ## Dạng dàn của một phương trình Weierstrass
 
