@@ -5799,6 +5799,9 @@ Words that need a choice:
 | source, target (of a fast sum); near list, far list; tree of squares | điểm nguồn, điểm đích; danh sách gần, danh sách xa; cây các hình vuông |
 | bound (noun); lower bound, upper bound; to bound | cận; cận dưới, cận trên; chặn. Bound is never giới hạn, and chặn is only the verb |
 | stated without proof; conjecture; open | được phát biểu mà không chứng minh; giả thuyết; mở |
+| potential (the function q in an equation of Sturm-Liouville type) | hàm thế. Thế vị is the potential of a density in Chapter 5 |
+| max norm; trace ideal; midpoint rule | chuẩn max; iđêan vết; công thức trung điểm |
+| mildly ill posed | đặt không chỉnh ở mức nhẹ |
 | rate of failure, rate of an exponential law; rate of replacements | cường độ, as in P1; tốc độ thay thế |
 | comparison test; argument principle; pairing | tiêu chuẩn so sánh; nguyên lý acgumen, as in N5; phép ghép cặp |
 | slide (of Abel's problem); flux | máng trượt; thông lượng |

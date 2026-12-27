@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-hske-decay.py in Vietnamese.
+alt:
+  n24-hske-decay: "Hai dãy chấm với n từ 1 đến 9 trên thang lôgarit. Các chấm của min(x, y) bắt đầu tại 0.4 và giảm chậm xuống khoảng 0.001. Các chấm của nhân exp(-(x - y) bình phương) bắt đầu tại 0.9 và giảm ngày càng nhanh, xuống khoảng 10 mũ âm 12 tại n = 9. Một đường nằm ngang nét đứt nằm ở mức 10 mũ âm 6. Năm chấm của dãy thứ hai nằm phía trên đường này."
