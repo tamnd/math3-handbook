@@ -28,7 +28,7 @@ It remains to check the axioms. For $a, b \in A$ the first equation of @eq:rphf-
 We need one step of the proof again for braidings: a natural construction on modules is determined by what it does to $1 \in A$.
 
 ::: figure fig:rphf-coproduct {fig=f14-rphf-coproduct width=0.95}
-The action on a tensor product. The strand of $a$ splits at $\Delta$, and one part acts on $V$ and the other one on $W$. For the second part to reach $W$ it must pass the strand of $V$. This is the flip of vector spaces.
+The action on a tensor product. The strand of $a$ splits at $\Delta$, and one part acts on $V$ and the other one on $W$. For the second part to reach $W$ it must pass the strand of $V$. This is the flip of vector spaces. Right: for $\Delta(g) = g \otimes g$ the element $g$ acts on both factors.
 :::
 
 For $A = K[G]$ the action is $g (v \otimes w) = gv \otimes gw$, the tensor product of representations (@def:rgal-tensor). For the functions $K^G$ on a finite group, a module is a sum of spaces $V_g$ on which the function $f$ acts by the number $f(g)$. Since $\Delta(f)(g, h) = f(gh)$, the product $V_g \otimes W_h$ has the degree $gh$. So $\mathsf{Mod}_{K^G}$ is the category of $G$-graded spaces.

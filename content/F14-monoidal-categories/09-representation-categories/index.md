@@ -5,7 +5,7 @@ title: Representation categories of groups and Hopf algebras
 The eight symmetries of a square form a group, and so do the eight quaternions $\pm 1, \pm i, \pm j, \pm k$. The two groups are not isomorphic. But write down the characters of their irreducible representations, and you get the same table twice.
 
 ::: figure fig:rphf-d4-q8 {fig=f14-rphf-d4-q8 width=0.95}
-One character table with two groups. The columns are the five classes, with their names in $D_4$ and in $Q_8$, and the rows are the irreducible characters. Below, arrows send each class to the class of its squares. The table is the same for both groups, and the arrows are not.
+One character table with two groups. Left: the columns are the five classes, with their names in $D_4$ and in $Q_8$, and the rows are the irreducible characters. Right: arrows send each class to the class of its squares. The table is the same for both groups, and the arrows are not.
 :::
 
 Representations can be added and multiplied, and there are maps between them. So the representations of a group form a monoidal category. How much of the group does this category know? The answer depends on the structure that we keep: the category, its tensor product, or also the flip $V \otimes W \to W \otimes V$. The flip separates the two groups in the picture.
