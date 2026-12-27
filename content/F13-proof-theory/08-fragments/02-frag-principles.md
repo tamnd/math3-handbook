@@ -117,10 +117,12 @@ In part 1 we collect the witnesses one after the other, by induction. Part 2 has
 1. We use induction on $n$, outside of the theories. It is enough to prove collection for a formula $A$ in $\Pi_n$. Work in $\mathsf{I}\Sigma_{n + 1}$, suppose $\forall x \le a \, \exists \vec{y} \, A(x, \vec{y})$, and let
 $$ C(z) = \exists w \; \forall x \le z \; \bigl( x \le a \rightarrow \exists \vec{y} \le w \; A(x, \vec{y}) \bigr) . $$
 *$C$ is $\Sigma_{n + 1}$.* For $n = 0$ the part after $\exists w$ is bounded. For $n \ge 1$ the theory contains $\mathsf{I}\Sigma_n$, and so by hypothesis $\mathsf{B}\Sigma_n$. By @lem:frag-bounded the part after $\exists w$ is $\Pi_n$.
-*Induction.* For $C(0)$ let $w$ be the largest number in a list $\vec{y}$ with $A(0, \vec{y})$. If $w$ is good for $C(z)$ and $S(z) \le a$, take a list $\vec{y}$ for $S(z)$. The largest number among $w$ and $\vec{y}$ is good for $C(S(z))$. If $S(z) > a$, then $w$ itself is good. So $C(a)$ holds, and this is the claim.
+
+   *Induction.* For $C(0)$ let $w$ be the largest number in a list $\vec{y}$ with $A(0, \vec{y})$. If $w$ is good for $C(z)$ and $S(z) \le a$, take a list $\vec{y}$ for $S(z)$. The largest number among $w$ and $\vec{y}$ is good for $C(S(z))$. If $S(z) > a$, then $w$ itself is good. So $C(a)$ holds, and this is the claim.
 
 2. We use induction on $n$ again. For $n = 0$ there is nothing to prove. Let $n \ge 1$. Then $\mathsf{B}\Sigma_{n + 1}$ contains $\mathsf{B}\Sigma_n$, and so by hypothesis it proves $\mathsf{I}\Sigma_{n - 1}$ and with it $\mathsf{I}\Pi_{n - 1}$. Let $A(x) = \exists \vec{y} \, \theta(x, \vec{y})$ with $\theta$ in $\Pi_{n - 1}$. Suppose $A(0)$ and $A(x) \rightarrow A(S(x))$ for all $x$. We want $A(a)$.
-*A bound.* For each $x$ there is a list $\vec{y}$ with $\theta(x, \vec{y}) \vee \neg A(x)$: if $A(x)$ holds, take a witness, and if not, take any list. The formula $\theta(x, \vec{y}) \vee \neg A(x)$ is $\Pi_n$. So collection gives a $w$ such that for each $x \le a$ some list $\vec{y} \le w$ is good. This means
+
+   *A bound.* For each $x$ there is a list $\vec{y}$ with $\theta(x, \vec{y}) \vee \neg A(x)$: if $A(x)$ holds, take a witness, and if not, take any list. The formula $\theta(x, \vec{y}) \vee \neg A(x)$ is $\Pi_n$. So collection gives a $w$ such that for each $x \le a$ some list $\vec{y} \le w$ is good. This means
 $$ \forall x \le a \; \bigl( A(x) \leftrightarrow A_w(x) \bigr) \qquad \text{with} \qquad A_w(x) = \exists \vec{y} \le w \; \theta(x, \vec{y}) . $$ {#eq:frag-bounded-copy}
 *Induction for the copy.* For $n = 1$ the formula $A_w$ is bounded. For $n \ge 2$ it is $\Pi_{n - 1}$ by @lem:frag-bounded. In both cases we have induction for $x \le a \rightarrow A_w(x)$. It holds for $x = 0$, since $A(0)$ holds. If it holds for $x$ and $S(x) \le a$, then $A_w(x)$, so $A(x)$, so $A(S(x))$, and so $A_w(S(x))$. For $x = a$ we get $A_w(a)$ and $A(a)$.
 :::
@@ -135,7 +137,7 @@ The ladder of fragments. Each arrow leads from a theory to a weaker one. The fou
 For each $n \ge 0$, $\mathsf{I}\Sigma_n$ does not prove all axioms of $\mathsf{B}\Sigma_{n + 1}$, and $\mathsf{B}\Sigma_{n + 1}$ does not prove all axioms of $\mathsf{I}\Sigma_{n + 1}$.
 :::
 
-We do not prove this theorem [@pariskirby1978]. The proofs build models of arithmetic with special cuts. The second half also follows from results of this chapter, and we show this in @sec:frag-outlook. The steps from $\mathsf{I}\Sigma_n$ to $\mathsf{I}\Sigma_{n + 1}$ are strict too, and for $n \ge 1$ we give a full proof in @sec:frag-consistency.
+We do not prove this theorem [@pariskirby1978]. The proofs build models of arithmetic. The second half also follows from results of this chapter, and we show this in @sec:frag-outlook. The steps from $\mathsf{I}\Sigma_n$ to $\mathsf{I}\Sigma_{n + 1}$ are strict too, and for $n \ge 1$ we give a full proof in @sec:frag-consistency.
 
 ::: check chk:frag-principles
 
