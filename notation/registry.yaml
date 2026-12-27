@@ -12417,7 +12417,7 @@ symbols:
       - scope: G9/10-exotic-spheres
         meaning: the odd number h - j for h + j = 1
       - scope: C9/11-post-quantum
-        meaning: 'the number of FORS trees of SLH-DSA; also the dimension of a code'
+        meaning: 'the number of FORS trees of SLH-DSA; also the rank of the module in module-LWE, ML-KEM and ML-DSA, and the dimension of a code'
   - latex: 'n'
     meaning: the mean motion 2 pi/T of an elliptic orbit with the period T
     concept: kepler-equation
@@ -12506,7 +12506,7 @@ symbols:
       - scope: S7/08-around-a-circle
         meaning: the diameter of a circle
       - scope: C9/11-post-quantum
-        meaning: 'the number of layers of the hypertree of SLH-DSA'
+        meaning: 'the number of layers of the hypertree of SLH-DSA; also the number of low bits of t that ML-DSA drops'
   # P4 Stochastic Processes, Chapter 3, symbol tables
   - latex: 'h_N'
     meaning: the hitting probability on the state space cut at the state N
@@ -17545,4 +17545,36 @@ symbols:
     volume: C9
   - latex: '\mathrm{len}'
     meaning: the number of chains of a one-time key of SLH-DSA, 2n + 3
+    volume: C9
+  - latex: 'B_\eta'
+    meaning: 'the centred binomial law on -eta, ..., eta, the law of a sum of eta differences of two uniform bits'
+    concept: ml-kem
+    volume: C9
+  - latex: '\mathrm{Compress}_d(.)'
+    meaning: 'the rounding of x in Z_q to d bits, round(2^d x / q) mod 2^d'
+    concept: ml-kem
+    volume: C9
+  - latex: '\mathrm{Decompress}_d(.)'
+    meaning: 'the map back from d bits to Z_q, y to round(q y / 2^d)'
+    concept: ml-kem
+    volume: C9
+  - latex: 'd_u'
+    meaning: the number of bits of a coefficient of u in a ciphertext of ML-KEM
+    concept: ml-kem
+    volume: C9
+  - latex: 'd_v'
+    meaning: the number of bits of a coefficient of v in a ciphertext of ML-KEM
+    concept: ml-kem
+    volume: C9
+  - latex: '\gamma_1'
+    meaning: the bound of the coefficients of the nonce y of ML-DSA
+    concept: ml-dsa
+    volume: C9
+  - latex: '\gamma_2'
+    meaning: half the step of the high bits of ML-DSA
+    concept: ml-dsa
+    volume: C9
+  - latex: '\mathrm{HighBits}(.)'
+    meaning: 'the high part r_1 of r in Z_q in r = 2 gamma_2 r_1 + r_0 with -gamma_2 < r_0 <= gamma_2, in ML-DSA'
+    concept: ml-dsa
     volume: C9
