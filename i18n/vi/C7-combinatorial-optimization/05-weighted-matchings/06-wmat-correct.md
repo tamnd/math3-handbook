@@ -63,7 +63,7 @@ Lúc bắt đầu một pha có ít nhất một đỉnh ngoài. Vậy có nhi�
 *Thời gian.* Một chương trình có thể giữ một danh sách các nút ngoài cùng hiện có, một bảng cho biết nút ngoài cùng của mỗi đỉnh và một bảng cho biết độ hở của mỗi cạnh. Một vòng xét mỗi cạnh một lần để tìm $\varepsilon$, một lần nữa để thay đổi các độ hở, và xét mỗi nút một lần. Một sự kiện thay đổi các nhãn, danh sách và bảng các nút ngoài cùng, việc này cần $O(n)$ bước. Vậy một vòng cần $O(n + m)$ bước, và có $O(n^2)$ vòng. Khi không có đỉnh cô lập, ta có $n \le 2m$.
 :::
 
-Nếu mọi chi phí đều bằng 0 thì câu trả lời thứ nhất là một cặp ghép hoàn hảo và câu trả lời thứ hai là một tập $A$ như trong định lý Tutte. Vậy chứng minh trên cho lại định lý Tutte một lần nữa. Nếu đồ thị là hai phía thì không có bông hoa nào, vì một cạnh giữa hai nút ngoài của một cây sẽ khép lại một chu trình lẻ. Khi đó định lý trở thành @thm:wmat-egervary, chỉ khác là phương pháp Hungary phát triển mỗi lần một cây.
+Nếu mọi chi phí đều bằng 0 thì câu trả lời thứ nhất là một cặp ghép hoàn hảo và câu trả lời thứ hai là một tập $A$ như trong định lý Tutte. Vậy chứng minh trên cho lại định lý Tutte một lần nữa. Nếu đồ thị là hai phía thì không có bông hoa nào, vì một cạnh giữa hai nút ngoài của một cây sẽ khép lại một chu trình lẻ. Khi đó định lý trở thành @thm:wmat-egervary, nhưng phương pháp Hungary phát triển mỗi lần một cây.
 
 Định lý cũng nói rằng bài toán quy hoạch cặp ghép @eq:wmat-primal có một nghiệm tối ưu gồm toàn số 0 và 1, với mỗi vectơ chi phí $c$, nếu $G$ có một cặp ghép hoàn hảo. Chương 6 dùng điều này để mô tả mọi cặp ghép hoàn hảo bằng các bất đẳng thức tuyến tính.
 

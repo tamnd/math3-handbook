@@ -18,7 +18,7 @@ Lúc nào mỗi đỉnh cũng nằm trong đúng một nút *ngoài cùng*, tứ
 - (I2) các cạnh trên chu trình của mỗi bông hoa đều chặt;
 - (I3) các cạnh của $M$ đều chặt.
 
-Với các cạnh nằm trong một bông hoa, ta chưa quyết định cạnh nào thuộc cặp ghép. Ta chỉ quyết định khi bông hoa được mở ra. Giả sử cạnh của cặp ghép ở $B$ kết thúc tại nút $B_1$ trên chu trình. Các nút còn lại trên chu trình có số lượng chẵn và đứng thành một hàng. Vậy ta ghép nút thứ hai với nút thứ ba, nút thứ tư với nút thứ năm, và cứ thế, bằng các cạnh của chu trình. Rồi ta làm như vậy trong mỗi bông hoa được mở tiếp theo. Một cạnh từ bên ngoài có thể kết thúc tại bất kỳ đỉnh nào của $B$, và luôn có cách ghép hết các đỉnh còn lại.
+Với các cạnh nằm trong một bông hoa, ta chưa quyết định cạnh nào thuộc cặp ghép. Việc này được quyết định khi bông hoa được mở ra. Giả sử cạnh của cặp ghép ở $B$ kết thúc tại nút $B_1$ trên chu trình. Các nút còn lại trên chu trình có số lượng chẵn và đứng thành một hàng. Vậy ta ghép nút thứ hai với nút thứ ba, nút thứ tư với nút thứ năm, và cứ thế, bằng các cạnh của chu trình. Rồi ta làm như vậy trong mỗi bông hoa được mở tiếp theo. Một cạnh từ bên ngoài có thể kết thúc tại bất kỳ đỉnh nào của $B$, và luôn có cách ghép hết các đỉnh còn lại.
 
 Lúc bắt đầu chưa có bông hoa nào, $M$ rỗng, và mọi $y_v$ bằng một nửa chi phí nhỏ nhất. Vậy (I1) đúng, và ít nhất một cạnh là chặt.
 

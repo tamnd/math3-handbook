@@ -110,7 +110,7 @@ Trên một đường đi có các trọng số $1, 1 + \delta, 1$ với $\delta
 :::
 
 ::: solution exr:wmat-concave
-Gọi $M$ là một cặp ghép tốt nhất có $k - 1$ cạnh và $M'$ là một cặp ghép tốt nhất có $k + 1$ cạnh. Mỗi đỉnh có bậc nhiều nhất là 2 trong $(V, M \mathbin{\triangle} M')$. Vậy các thành phần là các đường đi và các chu trình, và các cạnh của chúng lần lượt nằm trong $M$ và trong $M'$. Một chu trình có số cạnh của $M'$ bằng số cạnh của $M$, và trên một đường đi, hai số này chênh nhau nhiều nhất 1. Vì $M'$ có nhiều hơn hai cạnh, có một đường đi $P$ mà số cạnh của $M'$ nhiều hơn một. Bây giờ $M \mathbin{\triangle} P$ và $M' \mathbin{\triangle} P$ là các cặp ghép, và cả hai có $k$ cạnh. Gộp lại, chúng chứa đúng các cạnh của $M$ và $M'$ gộp lại, với cùng số lần. Vậy $f(k-1) + f(k+1) = w(M) + w(M') \le 2 f(k)$.
+Gọi $M$ là một cặp ghép tốt nhất có $k - 1$ cạnh và $M'$ là một cặp ghép tốt nhất có $k + 1$ cạnh. Mỗi đỉnh có bậc nhiều nhất là 2 trong $(V, M \mathbin{\triangle} M')$. Vậy các thành phần là các đường đi và các chu trình, và các cạnh của chúng lần lượt nằm trong $M$ và trong $M'$. Một chu trình có số cạnh của $M'$ bằng số cạnh của $M$, và trên một đường đi, hai số này chênh nhau nhiều nhất 1. Vì $M'$ có thêm hai cạnh, có một đường đi $P$ mà trên đó số cạnh của $M'$ nhiều hơn số cạnh của cặp ghép kia đúng một. Bây giờ $M \mathbin{\triangle} P$ và $M' \mathbin{\triangle} P$ là các cặp ghép, và cả hai có $k$ cạnh. Gộp lại, chúng chứa đúng các cạnh của $M$ và $M'$ gộp lại, với cùng số lần. Vậy $f(k-1) + f(k+1) = w(M) + w(M') \le 2 f(k)$.
 
 Chứng minh không dùng việc đồ thị là hai phía. Khẳng định đúng trong mọi đồ thị.
 :::

@@ -14,7 +14,7 @@ Bản đồ với bốn cặp được vẽ đậm, và một hình tròn quanh 
 
 Một con đường nối hai thị trấn phải đi ra khỏi cả hai hình tròn, nên nó dài ít nhất bằng tổng hai bán kính. Bốn con đường của một cách ghép cặp đi ra khỏi cả tám hình tròn. Vậy không có cách ghép cặp nào đi ít hơn 18 km.
 
-Một chứng minh như thế là một nghiệm của một bài toán quy hoạch tuyến tính đối ngẫu. Trong chương này, ta tìm cách ghép cặp ngắn nhất và các hình tròn cùng một lúc. Ta sẽ thấy rằng đôi khi chỉ các hình tròn thì không đủ. Khi đó một tập có số lẻ thị trấn được bao quanh bằng một con hào (moat). Năm 1965, Jack Edmonds phát hiện rằng các hình tròn và các hào cùng nhau luôn cho một chứng minh, và một thuật toán nhanh tìm được chúng.
+Một chứng minh như thế là một nghiệm của một bài toán quy hoạch tuyến tính đối ngẫu. Trong chương này, ta tìm cách ghép cặp ngắn nhất và các hình tròn cùng một lúc. Ta sẽ thấy rằng đôi khi các hình tròn là không đủ. Khi đó một tập có số lẻ thị trấn được bao quanh bằng một con hào (moat). Năm 1965, Jack Edmonds phát hiện rằng các hình tròn và các hào cùng nhau luôn cho một chứng minh, và một thuật toán nhanh tìm được chúng.
 
 Mục 5.1 xét tám thị trấn. Mục 5.2 xét các đồ thị có hai phía, trong đó mỗi người nhận một việc, và các giá thay cho các hình tròn. Mục 5.3 xem lại thuật toán bông hoa tìm cặp ghép lớn nhất và đếm số bước của nó. Mục 5.4 tìm ra các hào. Mục 5.5 và 5.6 trình bày thuật toán Edmonds và chứng minh rằng nó đúng. Mục 5.7 dùng nó để giải hai bài toán liên quan. Trong Mục 5.8, một người đưa thư đi qua mọi con phố của một thị trấn và muốn có ít phố phải đi hai lần nhất. Mục 5.9 chạy các chương trình.
 
@@ -27,7 +27,7 @@ Sau chương này, bạn có thể:
 - đếm số bước của thuật toán bông hoa tìm cặp ghép lớn nhất;
 - chạy thuật toán Edmonds trên một đồ thị nhỏ: phát triển các cây, thay đổi nghiệm đối ngẫu, co lại và mở ra các bông hoa;
 - chứng minh rằng thuật toán tìm được một cặp ghép hoàn hảo rẻ nhất hoặc chỉ ra rằng không có cặp ghép hoàn hảo nào;
-- đưa các câu hỏi về cặp ghép nặng nhất, phủ cạnh, T-nối và hành trình của người đưa thư về các câu hỏi về cặp ghép hoàn hảo.
+- đưa các câu hỏi về cặp ghép nặng nhất, phủ cạnh, T-nối (T-join) và hành trình của người đưa thư về các câu hỏi về cặp ghép hoàn hảo.
 
 ## Kiến thức cần có
 

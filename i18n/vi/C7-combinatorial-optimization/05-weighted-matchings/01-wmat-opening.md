@@ -33,7 +33,7 @@ Hai thị trấn không có con đường nối thẳng thì được nối bằ
 Tổng các bán kính là $2 \cdot 3 + 6 \cdot 2 = 18$. Vậy 18 km là độ dài nhỏ nhất.
 :::
 
-Chính các hình tròn này còn cho biết nhiều hơn. Một cách ghép cặp chỉ có độ dài 18 khi quy tắc là một đẳng thức cho mỗi cặp của nó. Ta gọi một cặp như thế là *chặt*. Các cặp chặt là tám con đường ở hai hàng đầu của bảng. Thị trấn F chỉ có một cặp chặt, nên F đi với C. Khi đó D chỉ còn G. Thị trấn A đi với B hoặc với H, rồi E đi với thị trấn kia. Vậy có đúng hai cách ghép cặp dài 18 km: AB, CF, DG, EH và AH, BE, CF, DG. Một bộ hình tròn chứng minh cho cả hai, và nó chứng minh rằng không có cách thứ ba.
+Chính các hình tròn này còn cho biết nhiều hơn. Một cách ghép cặp chỉ có độ dài 18 khi quy tắc là một đẳng thức cho mỗi cặp của nó. Ta gọi một cặp như thế là *chặt*. Các cặp chặt là tám con đường ở hai hàng đầu của bảng. Thị trấn F chỉ có một cặp chặt, nên F đi với C. Khi đó còn lại D cho G. Thị trấn A đi với B hoặc với H, rồi E đi với thị trấn kia. Vậy có đúng hai cách ghép cặp dài 18 km: AB, CF, DG, EH và AH, BE, CF, DG. Một bộ hình tròn chứng minh cho cả hai, và nó chứng minh rằng không có cách thứ ba.
 
 ## Bài toán
 

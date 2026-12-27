@@ -70,7 +70,7 @@ Cho $n$ người và $n$ việc, với một chi phí thực $c_{ij}$ cho mỗi 
 
 1. Một phép phân công và các giá thỏa @eq:wmat-prices, với đẳng thức cho mỗi cặp của phép phân công. Khi đó phép phân công là rẻ nhất, và
 $$ \min_M \sum_{ij \in M} c_{ij} = \max \Bigl\{ \sum_i u_i + \sum_j v_j : u_i + v_j \le c_{ij} \text{ với mỗi cặp được phép } ij \Bigr\} . $$ {#eq:wmat-egervary}
-2. Một tập $P$ gồm những người chỉ có cặp được phép với ít hơn $\lvert P \rvert$ việc. Khi đó không có phép phân công nào.
+2. Một tập $P$ gồm những người mà các cặp được phép của họ chứa ít hơn $\lvert P \rvert$ việc. Khi đó không có phép phân công nào.
 
 Nếu mọi chi phí đều nguyên thì mọi giá đều nguyên ở mỗi bước. Phương pháp cần $O(n^3)$ bước, trong đó một bước là một phép cộng, một phép so sánh hoặc một phép gán một số.
 :::
@@ -95,7 +95,7 @@ Các giá nói gì khi không có phép phân công nào? Trong trường hợp 
 
 Đặt $x_{ij}$ bằng 1 nếu người $i$ nhận việc $j$, và bằng 0 nếu không. Bài toán nới lỏng là cực tiểu hóa $\sum c_{ij} x_{ij}$ với điều kiện
 $$ \sum_j x_{ij} = 1 \ \text{ với mỗi } i, \qquad \sum_i x_{ij} = 1 \ \text{ với mỗi } j, \qquad x_{ij} \ge 0 . $$
-Theo @prop:pldy-duality, đối ngẫu của nó có một biến tự do cho mỗi phương trình. Bài toán đối ngẫu là cực đại hóa $\sum_i u_i + \sum_j v_j$ với điều kiện @eq:wmat-prices. Trong @prop:lpsx-transport-dual, các chữ $w_i = -u_i$ chỉ cùng các giá này. Định lý trên nói nhiều hơn tính đối ngẫu: bài toán nới lỏng có một nghiệm tối ưu gồm toàn số 0 và 1. Vậy trong đồ thị hai phía, bài toán nới lỏng không có khe. Khi chi phí nguyên, bài toán đối ngẫu còn có một nghiệm tối ưu nguyên. Chương 7 tìm ra lý do tổng quát của điều này trong ma trận của bài toán.
+Theo @prop:pldy-duality, đối ngẫu của nó có một biến tự do cho mỗi phương trình. Bài toán đối ngẫu là cực đại hóa $\sum_i u_i + \sum_j v_j$ với điều kiện @eq:wmat-prices. Trong @prop:lpsx-transport-dual, các chữ $w_i = -u_i$ ký hiệu cùng các giá này. Định lý trên nói nhiều hơn tính đối ngẫu: bài toán nới lỏng có một nghiệm tối ưu gồm toàn số 0 và 1. Vậy trong đồ thị hai phía, bài toán nới lỏng không có khe. Khi chi phí nguyên, bài toán đối ngẫu còn có một nghiệm tối ưu nguyên. Chương 7 tìm ra lý do tổng quát của điều này trong ma trận của bài toán.
 
 ::: pitfall pit:wmat-prices (Các giá nhỏ hơn không)
 Trong ví dụ, việc b có giá $-2$. Đây không phải là một lỗi, vì các biến là tự do. Hãy cộng một số $t$ vào mọi $v_j$ và trừ nó khỏi mọi $u_i$: không có gì thay đổi trong @eq:wmat-prices hay trong tổng. Vậy bạn có thể làm cho mọi $v_j$ không âm. Nhưng không phải lúc nào bạn cũng có thể làm cho mọi giá không âm. Cho người 1 cần 0 giờ cho a và cho b, người 2 và người 3 cần 0 giờ cho c, và mọi cặp khác có chi phí 1. Nếu không có giá nào âm thì mọi giá đều bằng 0. Nhưng mỗi phép phân công tốn ít nhất 1, vì 2 và 3 không thể cùng nhận c.
