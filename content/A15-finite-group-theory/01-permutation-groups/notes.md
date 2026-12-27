@@ -16,6 +16,6 @@ Chapter 6 studies transitive groups in which only the identity fixes two points.
 
 ## Other books
 
-[@dixon1996, Chapters 1 to 3] covers actions, blocks, orbital graphs and theorems of the kind of Jordan, and [@dixon1996, Chapter 7] is about multiply transitive groups. [@wielandt1964] is short and still good to read, with actions written on the right. [@praegerschneider2018, Chapters 2 and 3] treats minimal normal subgroups of permutation groups with modern methods. For algorithms see [@seress2003]: stabilizer chains in Chapter 4, blocks in Chapter 5 and the recognition of $A_n$ and $S_n$ in Chapter 10.
+[@dixon1996, Chapters 1 to 3] covers actions, blocks, orbital graphs and theorems of the kind of Jordan, and [@dixon1996, Chapter 7] is about multiply transitive groups. [@wielandt1964] is short and still good to read, with actions written on the right. [@praegerschneider2018, Chapters 2 and 3] treats minimal normal subgroups of permutation groups with modern methods. For algorithms see [@seress2003], with stabilizer chains in Chapter 4, blocks in Chapter 5 and the recognition of $A_n$ and $S_n$ in Chapter 10.
 
 Mathlib has blocks as `MulAction.IsBlock`, the correspondence of @thm:prim-blocks as `MulAction.block_stabilizerOrderIso`, primitive actions as `MulAction.IsPreprimitive`, multiple transitivity as `MulAction.IsMultiplyPretransitive`, and the theorems of Jordan in the file `Mathlib/GroupTheory/GroupAction/Jordan.lean` [@mathlib2026]. Orbital graphs and @thm:prim-higman are not there.
