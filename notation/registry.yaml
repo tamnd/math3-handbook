@@ -1148,6 +1148,8 @@ symbols:
         meaning: 'the operator with the resolvent kernel r'
       - scope: F14/09-representation-categories
         meaning: 'a universal R-matrix of a bialgebra A, an element of A \otimes A'
+      - scope: P7/09-multiple-testing
+        meaning: 'the number of the rejected hypotheses'
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -4125,6 +4127,8 @@ symbols:
         meaning: 'the density of Haar measure of SL(n, R) in the coordinates KAN, rho(a), the product of a_i/a_j over i < j'
       - scope: G17/03-growth
         meaning: 'the right translation of functions on a group, (\rho(g)f)(x) = f(xg)'
+      - scope: P7/09-multiple-testing
+        meaning: 'the detection boundary for few weak effects, as \rho(\beta)'
   # P1 Probability, Chapter 10
   - latex: '\xrightarrow{\mathbb{P}}'
     meaning: the sequence converges in probability
@@ -4469,6 +4473,9 @@ symbols:
         meaning: 'Milnor''s invariant modulo 7 of a boundary M of dimension 7, as \ell(M)'
       - scope: T8/10-thue-s-unit-equations
         meaning: 'the vector of the logarithms \log|u|_v of an S-unit u for the places v in M_S, as \ell(u)'
+      - scope: P7/09-multiple-testing
+        meaning: 'the local false discovery rate, the chance that a hypothesis is true, given its statistic, as \ell(t)'
+        concept: local-false-discovery-rate
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -7312,6 +7319,8 @@ symbols:
         meaning: 'the value x^2 - N of the quadratic sieve at x, as Q(x)'
       - scope: C7/06-matching-polytope
         meaning: 'the solutions of the linear system of Edmonds for the perfect matchings of a graph, as Q(G)'
+      - scope: P7/09-multiple-testing
+        meaning: 'the tail rate, the chance that a hypothesis is true if its statistic is at least z, as Q(z)'
   - latex: 't_{.}'
     meaning: the upper alpha point t_{k,alpha} of the t distribution with k degrees of freedom
     concept: t-distribution
@@ -11345,6 +11354,8 @@ symbols:
         concept: degraded-broadcast-channel
       - scope: N24/05-boundary-integral-equations
         meaning: 'the constant value of the potential of the equilibrium density inside a curve'
+      - scope: P7/09-multiple-testing
+        meaning: 'the number of the true hypotheses that a rule rejects'
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator
@@ -11920,6 +11931,8 @@ symbols:
         meaning: 'the map (gT, t) -> g t g^{-1} from G/T x T to G'
       - scope: F14/04-hopf-algebras
         meaning: 'a primitive n-th root of unity in a field'
+      - scope: P7/09-multiple-testing
+        meaning: 'the level of a false discovery rate or of a false coverage rate'
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -19425,3 +19438,28 @@ symbols:
     meaning: 'the spherical Bessel function \sqrt{\pi/(2z)} J_{n+1/2}(z), as j_n(z)'
     concept: spherical-bessel-function
     volume: N23
+  # P7 Mathematical Statistics, Chapter 9
+  - latex: 'I_0'
+    meaning: 'the set of the indices of the true hypotheses'
+    volume: P7
+  - latex: 'm_0'
+    meaning: 'the number of the true hypotheses among m'
+    volume: P7
+    local:
+      - scope: C6/07-wavelets
+        meaning: 'the transforms of h and g, divided by the root of 2'
+  - latex: 'p_{(.)}'
+    meaning: 'the k-th smallest of m p-values, as p_{(k)}'
+    volume: P7
+  - latex: 's_m'
+    meaning: 'the sum 1 + 1/2 + ... + 1/m in rules for any dependence'
+    concept: benjamini-yekutieli-procedure
+    volume: P7
+  - latex: '\hat\pi'
+    meaning: 'the estimate of the share of true hypotheses from the p-values above a number \lambda'
+    concept: storey-procedure
+    volume: P7
+  - latex: '\mathrm{HC}^*'
+    meaning: 'the statistic of higher criticism'
+    concept: higher-criticism
+    volume: P7
