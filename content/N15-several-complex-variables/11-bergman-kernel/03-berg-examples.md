@@ -52,7 +52,7 @@ With $c = \frac{b+3}{2}$ and the beta integral (@prop:gz-beta-gamma) this is $\f
 $$ K_E = \frac{1}{2\pi^2 s^5} \sum_{b=0}^\infty (b+1)(b+3) \, q^b = \frac{1}{2\pi^2 s^5} \cdot \frac{3 - q}{(1 - q)^3} = \frac{3 s - y}{2 \pi^2 s^3 (s - y)^3} . $$ {#eq:berg-ellipsoid}
 Here $\lvert q \rvert < 1$, because $\lvert w \rvert^4 \lvert w' \rvert^4 < (1 - \lvert z \rvert^2)(1 - \lvert z' \rvert^2) \le \lvert 1 - x \rvert^2 = \lvert s \rvert^4$.
 
-On the diagonal $K_E$ is $0.1520$ at the center, $0.3120$ for $\lvert z \rvert^2 = \frac14$, $w = 0$, and $0.3302$ for $z = 0$, $\lvert w \rvert^2 = \frac14$. The first number is again one over the volume.
+On the diagonal $K_E$ is $0.1520$ at the center, $0.3120$ for $\lvert z \rvert^2 = \frac14$, $w = 0$, and $0.3302$ for $z = 0$, $\lvert w \rvert^2 = \frac14$.
 :::
 
 ## Domains with holes
@@ -74,7 +74,7 @@ If we take out only the center of the disc, the kernel does not change. A holomo
 ::: example ex:berg-triangle (The Hartogs triangle)
 Let $T = \{ (z, w) : \lvert z \rvert < \lvert w \rvert < 1 \}$. The map $F(z, w) = (z / w, w)$ is biholomorphic from $T$ onto $\Delta \times (\Delta \setminus \{0\})$, with $\det F' = \frac1w$. By @prop:berg-reinhardt and the last remark, the kernel of the image is that of the bidisc. So @thm:berg-transform gives
 $$ K_T\bigl( (z, w), (z', w') \bigr) = \frac{1}{w \overline{w'}} \cdot \frac{1}{\pi^2 \bigl( 1 - \frac{z \overline{z'}}{w \overline{w'}} \bigr)^2 (1 - w \overline{w'})^2} = \frac{w \overline{w'}}{\pi^2 (w \overline{w'} - z \overline{z'})^2 (1 - w \overline{w'})^2} . $$ {#eq:berg-triangle}
-On the diagonal with $z = 0$ this is $\frac{1}{\pi^2 \lvert w \rvert^2 (1 - \lvert w \rvert^2)^2}$. It goes to infinity at the singular boundary point $0$.
+On the diagonal with $z = 0$ this is $\frac{1}{\pi^2 \lvert w \rvert^2 (1 - \lvert w \rvert^2)^2}$.
 :::
 
 ## Zeros
