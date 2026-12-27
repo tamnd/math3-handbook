@@ -2,7 +2,7 @@
 title: One variable at a time
 ---
 
-Let $g(x, y) = \frac{xy}{x^2 + y^2}$ be the function of @fig:hsev-real, with $g(0, 0) = 0$. On the line $y = tx$ without the origin the value is $\frac{t}{1 + t^2}$. Since $1 + t^2 \ge 2 \lvert t \rvert$, all values lie between $-\frac12$ and $\frac12$. So $g$ is bounded, but not continuous at the origin.
+Let $g(x, y) = \frac{xy}{x^2 + y^2}$ be the function of @fig:hsev-real, with $g(0, 0) = 0$. On the line $y = tx$ without the origin the value is $\frac{t}{1 + t^2}$. Since $1 + t^2 \ge 2 \lvert t \rvert$, all values lie between $-\frac12$ and $\frac12$. So $g$ is bounded and smooth in each variable, but not continuous at the origin.
 
 ## Two attempts with complex variables
 

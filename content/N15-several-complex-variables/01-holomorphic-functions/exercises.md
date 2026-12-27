@@ -37,7 +37,7 @@ Show that a unitary matrix gives an automorphism of $B_n$. Then show that each a
 ::: exercise exr:hsev-torus-maximum {level=2}
 Let $f$ be continuous on $\overline{P}(a, r)$ and holomorphic on $P(a, r)$. Show that $\lvert f \rvert$ takes its maximum over $\overline{P}(a, r)$ on the torus $\mathbb{T}(a, r)$.
 
-For the ball no smaller set serves all functions: let $S \subset \partial B_n$ with $S \ne \partial B_n$. Find a function $f$, continuous on $\overline{B_n}$ and holomorphic on $B_n$, such that $\lvert f \rvert$ does not take its maximum over $\overline{B_n}$ at any point of $S$.
+For the ball one needs the whole boundary: let $S \subset \partial B_n$ with $S \ne \partial B_n$. Find a function $f$, continuous on $\overline{B_n}$ and holomorphic on $B_n$, such that $\lvert f \rvert$ does not take its maximum over $\overline{B_n}$ at any point of $S$.
 :::
 
 ::: exercise exr:hsev-schwarz-ball {level=2}

@@ -8,7 +8,7 @@ William Osgood proved in 1899 that a bounded function is analytic if it is analy
 
 Henri Poincaré showed in 1907 that two domains in $\mathbb{C}^2$ cannot always be mapped onto each other. He also found the group of the ball [@poincare1907a]. His method assumes that the maps are still regular on the boundary. Karl Reinhardt remarked this in 1921 and did without it. Reinhardt's paper separates the ball and the bidisc [@reinhardt1921].
 
-Henri Cartan's long paper of 1931 proves the uniqueness theorem by iterates and gets from it the theorem on bounded circular domains, both in two variables. A footnote says that this proof for circular domains is already in his note of 1930. It adds that Heinrich Behnke published a proof for a part of these domains when Cartan announced the theorem [@cartan1931].
+Henri Cartan's long paper of 1931 proves the uniqueness theorem by iterates and gets from it the theorem on bounded circular domains (@cor:hsev-circular), both in two variables. A footnote says that this proof for circular domains is already in his note of 1930. It adds that Heinrich Behnke published a proof for a part of these domains when Cartan announced the theorem [@cartan1931].
 
 ## Where it goes
 

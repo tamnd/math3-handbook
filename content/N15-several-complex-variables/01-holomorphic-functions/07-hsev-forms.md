@@ -41,7 +41,7 @@ The proof compares types. A form is 0 exactly if its part of each type is 0.
 *Part 4.* The coefficients of $\bar\partial f$ are the $\bar\partial_j f$. Use @thm:hsev-equivalent.
 :::
 
-Part 3 says that types and $\bar\partial$ do not depend on the holomorphic coordinates. But for $F(z) = \bar z$ on $\mathbb{C}$ we have $F^* dz = d\bar z$, and the type changes from $(1, 0)$ to $(0, 1)$. For the function $f(z) = z$, $\bar\partial f = 0$, but $\bar\partial (F^* f) = d\bar z$.
+Part 3 says that types and $\bar\partial$ do not depend on the holomorphic coordinates. But $F(z) = \bar z$ is not holomorphic on $\mathbb{C}$: we have $F^* dz = d\bar z$, and the type changes from $(1, 0)$ to $(0, 1)$. For the function $f(z) = z$, $\bar\partial f = 0$, but $\bar\partial (F^* f) = d\bar z$.
 
 ## One unknown function and n equations
 
