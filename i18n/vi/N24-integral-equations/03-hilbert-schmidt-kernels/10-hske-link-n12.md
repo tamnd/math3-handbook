@@ -16,7 +16,7 @@ Bước đi từ các tích đến các tổng trong @cor:hske-weyl-sums là m�
 
 ## Các hệ phương trình từ phương trình tích phân {#sec:hske-link-matrices link=C3}
 
-Một công thức cầu phương biến $K f = g$ thành một hệ $A \mathbf{f} = \mathbf{g}$. C3 nghiên cứu các hệ như vậy. Hình @fig:svdc-picard của tập đó, vẽ cho một ma trận, trông giống @fig:hske-picard của chúng ta: các hệ số của dữ kiện giảm cùng các giá trị kỳ dị cho đến khi chạm mức của các sai số. Điều kiện Picard rời rạc (@def:svdc-picard) đòi hỏi sự giảm này. Điều kiện ấy có các cụm từ “tính trung bình” và “trên mức nhiễu”, vì một tổng hữu hạn luôn hội tụ. Vậy tiêu chuẩn Picard không có dạng chính xác cho một ma trận riêng lẻ.
+Một công thức cầu phương biến $K f = g$ thành một hệ $A \mathbf{f} = \mathbf{g}$. C3 nghiên cứu các hệ như vậy. @fig:svdc-picard, vẽ cho một ma trận, trông giống @fig:hske-picard của chúng ta: các hệ số của dữ kiện giảm cùng các giá trị kỳ dị cho đến khi chạm mức của các sai số. Điều kiện Picard rời rạc (@def:svdc-picard) đòi hỏi sự giảm này. Điều kiện ấy có các cụm từ “tính trung bình” và “trên mức nhiễu”, vì một tổng hữu hạn luôn hội tụ. Vậy tiêu chuẩn Picard không có dạng chính xác cho một ma trận riêng lẻ.
 
 Bài toán cực tiểu trong @def:svdc-tikhonov là bài toán của chúng ta với $\alpha = \lambda^2$, và @thm:svdc-filter là @eq:hske-tikhonov cho các ma trận. @alg:svdc-tikhonov thêm một quy tắc chọn $\lambda$ không cần $\delta$.
 
