@@ -31,6 +31,7 @@ So both $\lvert a \wedge f \rvert^2$ and the sum over $K$ are at most $\lvert a 
 
 Suppose that $L_\varphi(z; w) \ge c \, \lvert w \rvert^2$ for all $z$ and $w$. We use this for each $K$ with the vector $w_j = f_{jK}$, and add with @eq:dbar-q-count:
 $$ {\sum_{\lvert K \rvert = q-1}}' \sum_{j,k=1}^n \varphi_{j \bar k} \, f_{jK} \, \bar f_{kK} \ge q \, c \, \lvert f \rvert^2 . $$ {#eq:dbar-qc}
+
 ## The theorem for (0, q)-forms
 
 ::: theorem thm:dbar-higher (The estimate for $(0, q)$-forms) {lean="none: not in Mathlib"}
