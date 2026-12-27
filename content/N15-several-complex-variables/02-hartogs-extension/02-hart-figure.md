@@ -74,7 +74,7 @@ func Extend(f Func, c float64, N int, z, w complex128) complex128 {
 For a round hole the radius of the circle must change with $z'$. @fig:hart-shell shows this for a shell.
 
 ::: figure fig:hart-shell {fig=n15-hart-shell width=0.6}
-The shell $r < \lvert (z, w) \rvert < R$ in the plane of $\lvert z \rvert$ and $\lvert w \rvert$. Three thin Hartogs figures are drawn darker: each one is a short piece of the set where the vertical line stays in the shell or above the hole. The dashed line in the hole is reached by circles that lie in the shell above it.
+The shell $r < \lvert (z, w) \rvert < R$ in the plane of $\lvert z \rvert$ and $\lvert w \rvert$. Three thin Hartogs figures are drawn darker, each with its own heights for the circles. The one on the right lies in the shell, and its extension fills a strip of the hole. The next one uses this strip, and so on to the left.
 :::
 
 ::: corollary cor:hart-isolated (No isolated points, no holes in shells) {lean="none: not in Mathlib"}

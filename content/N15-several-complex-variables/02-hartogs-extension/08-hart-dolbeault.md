@@ -10,7 +10,7 @@ Let $n \ge 1$, let $D_1, \ldots, D_n$ be bounded open sets in the plane, and $D 
 
 This is the **Dolbeault-Grothendieck lemma**. For $q + 1 > n$ the only form is $f = 0$, and $u = 0$ is a solution.
 
-The plan of the proof has four steps:
+The plan of the proof has four steps. @fig:hart-induction shows them for $n = 3$.
 
 1. Sort the terms of $f$ by the differentials $d\bar z_1, \ldots, d\bar z_n$, and let $d\bar z_k$ be the last one that occurs.
 2. Because $\bar\partial f = 0$, the coefficients next to $d\bar z_k$ are holomorphic in the later variables $z_{k+1}, \ldots, z_n$.
@@ -18,7 +18,7 @@ The plan of the proof has four steps:
 4. Subtract. The rest contains only $d\bar z_1, \ldots, d\bar z_{k-1}$. Repeat on a smaller open set.
 
 ::: figure fig:hart-induction {fig=n15-hart-induction width=0.9}
-The steps for $n = 3$ and a form of type $(0, 1)$. Each step removes the last differential and makes the open set smaller, but it always contains $\overline D$. A filled box is a coefficient that may be different from 0. The text at the side says in which variables all coefficients are holomorphic.
+The steps for $n = 3$ and a form of type $(0, 1)$. Each step removes the last differential and makes the open set smaller, but it always contains $\overline D$. The function $u_j$ solves the equation in the variable $z_j$. A filled box is a coefficient that may be different from 0. The text at the side says in which variables all coefficients are holomorphic.
 :::
 
 ::: proof
@@ -33,7 +33,7 @@ $$ \sum_{J, K} \bar\partial_j g_{JK} \, d\bar z_j \wedge d\bar z_k \wedge dz_J \
 because $\bar\partial h$ has no term with both. These products of differentials are linearly independent, so
 $$ \bar\partial_j g_{JK} = 0 \qquad \text{for all } j > k . $$ {#eq:hart-later}
 
-*One equation.* The compact set $\overline D = \overline{D_1} \times \cdots \times \overline{D_n}$ has a positive distance from the complement of the open set where $f$ is given. So there are bounded open sets $D_j'' \supset \overline{D_j}$ such that $f$ is given on an open set that contains $\overline{D''}$, where $D'' = D_1'' \times \cdots \times D_n''$. Choose open sets $D_j'$ with $\overline{D_j} \subset D_j' $ and $\overline{D_j'} \subset D_j''$, and by @prop:pou-cutoff a function $\psi \in C^\infty_c(D_k'')$ with $\psi = 1$ on $D_k'$. For $z \in D''$ put
+*One equation.* The compact set $\overline D = \overline{D_1} \times \cdots \times \overline{D_n}$ has a positive distance from the complement of the open set where $f$ is given. So there are bounded open sets $D_j'' \supset \overline{D_j}$ such that $f$ is given on an open set that contains $\overline{D''}$, where $D'' = D_1'' \times \cdots \times D_n''$. Choose open sets $D_j'$ with $\overline{D_j} \subset D_j'$ and $\overline{D_j'} \subset D_j''$, and by @prop:pou-cutoff a function $\psi \in C^\infty_c(D_k'')$ with $\psi = 1$ on $D_k'$. For $z \in D''$ put
 $$ G_{JK}(z) = \frac1\pi \int_{D_k''} \frac{\psi(\zeta) \, g_{JK}(z_1, \ldots, z_{k-1}, \zeta, z_{k+1}, \ldots, z_n)}{z_k - \zeta} \, d\lambda(\zeta) . $$ {#eq:hart-step}
 The function $\psi g_{JK}$ is smooth and 0 for $\zeta$ outside a compact subset of $D_k''$. By @prop:hart-transform, with the other variables as parameters, $G_{JK}$ is smooth on $D''$, and
 $$ \bar\partial_k G_{JK} = \psi \, g_{JK} , \qquad \bar\partial_j G_{JK} = 0 \quad \text{for } j > k . $$
