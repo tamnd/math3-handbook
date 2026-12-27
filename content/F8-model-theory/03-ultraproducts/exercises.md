@@ -75,7 +75,7 @@ Let $a \colon \mathbb{N} \to \mathbb{R}$ be a sequence and $L \in \mathbb{R}$. A
 :::
 
 ::: exercise exr:ulpr-finite-order {level=2}
-Let $A$ be an infinite linear order with a first and a last element, in which each element except the last one has a next element and each element except the first one has a previous one. For example, let $A$ be a copy of $\mathbb{N}$ with a reversed copy of $\mathbb{N}$ above it.
+Let $A$ be an infinite linear order with a first and a last element. Suppose that each element except the last one has a next element, and that each element except the first one has a previous one. For example, let $A$ be a copy of $\mathbb{N}$ with a reversed copy of $\mathbb{N}$ above it.
 
 1. Let $m \geq 2^n + 1$. Find a strategy with which Duplicator wins the game of $n$ rounds on $A$ and $L_m$ (@thm:dfn-ef).
 2. Conclude that $A$ is pseudofinite, and show that $(\mathbb{N}, <)$ and $(\mathbb{Q}, <)$ are not.
