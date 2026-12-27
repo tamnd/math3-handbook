@@ -68,7 +68,7 @@ func TestSumCheck(t *testing.T) {
 		}
 	}
 	t.Log("found", found, "of 100")
-	if found < 95 {
+	if found != 95 { // the number in the text
 		t.Fatal(found)
 	}
 	const runs = 100000
@@ -176,7 +176,7 @@ func TestChance(t *testing.T) {
 	four, all := Chance([]uint64{0, 1, 2, 4}, 3, 3)
 	two, _ := Chance([]uint64{0, 1}, 3, 3)
 	t.Log(four, two, all)
-	if 8*four < 3*all || 4*two > all {
+	if four != 1695 || two != 960 || all != 4096 || 8*four < 3*all || 4*two > all {
 		t.Fatal(four, two, all)
 	}
 	plane, _ := Chance([]uint64{0, 1, 2, 3}, 3, 3)
@@ -254,7 +254,7 @@ func TestLiar(t *testing.T) {
 		t.Fatal(d)
 	}
 	t.Log("won", won)
-	if !slices.Equal(g.Deg, []int{2, 1, 1}) || math.Abs(float64(won)/100000-best) > 0.002 {
+	if won != 3889 || !slices.Equal(g.Deg, []int{2, 1, 1}) || math.Abs(float64(won)/100000-best) > 0.002 {
 		t.Fatal(won)
 	}
 }

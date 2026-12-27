@@ -15,10 +15,10 @@ Let $A$ be a set, $q$ a polynomial with $q(n) \geq 1$, and $D \in \mathrm{P}$. F
 2. $A$ is in the [[arthur-merlin-class|**class AM**]] if for some $q$ and $D$: the probability over $r$ that some $y$ has $\langle x, r y \rangle \in D$ is at least $\frac23$ for $x \in A$, and at most $\frac13$ for $x \notin A$.
 :::
 
-In $\mathrm{MA}$ Merlin writes first and Arthur then tests the message with coins. In $\mathrm{AM}$ Arthur sends the coins first, so Merlin's $y$ may depend on $r$. We say that $y$ is *good for* $r$ if $\langle x, ry \rangle \in D$. With an empty first message, $\mathrm{NP} \subseteq \mathrm{MA}$, and if Merlin's message is ignored, $\mathrm{BPP} \subseteq \mathrm{MA}$. Both classes are in $\mathrm{IP}$, because a verifier can send its coins as its question.
+In $\mathrm{MA}$ Merlin writes first and Arthur then tests the message with coins. In $\mathrm{AM}$ Arthur sends the coins first, so Merlin's $y$ may depend on $r$. We say that $y$ is *good for* $r$ if $\langle x, ry \rangle \in D$. The words $r$ and $y$ may also have two different polynomial lengths: fill up the shorter one, and let $D$ ignore the added letters. If Arthur ignores his coins, we get $\mathrm{NP} \subseteq \mathrm{MA}$, and if he ignores Merlin's message, we get $\mathrm{BPP} \subseteq \mathrm{MA}$. Both classes are in $\mathrm{IP}$. For $\mathrm{AM}$ the verifier sends its coins as its question. For $\mathrm{MA}$ it asks an empty question and then tests the answer with its coins.
 
 ::: lemma lem:ipsp-votes (Small error) {lean="none: a statement about classes with coins"}
-Let $s$ be a polynomial. A set in $\mathrm{MA}$ or $\mathrm{AM}$ has a protocol of the same kind with error at most $2^{-s(n)}$. For $\mathrm{MA}$ the length of $y$ does not change.
+Let $s$ be a polynomial with $s(n) \geq 1$. A set in $\mathrm{MA}$ or $\mathrm{AM}$ has a protocol of the same kind with error at most $2^{-s(n)}$. For $\mathrm{MA}$ the length of $y$ does not change.
 :::
 
 ::: proof
@@ -67,12 +67,12 @@ One exchange. In the order AMAM the messages two and three change places. Arthur
 
 *Games with a score.* At the end of a game a deterministic machine computes in polynomial time from $x$ and all messages a rational number between $0$ and $1$, the *score*. The *value* of the game is the mean score if Merlin plays best: go back from the end, take the mean over the words of Arthur and the maximum over the words of Merlin. A protocol is a game with the scores $0$ and $1$, and its value is the largest probability of acceptance.
 
-::: lemma lem:ipsp-copies (Independent copies) {lean="none: a statement about games with coins"}
-Play $l$ copies of a game at the same time, with independent coins, and let the score be the mean of the $l$ scores. Then the value is the value $v$ of one copy.
+::: lemma lem:ipsp-copies (Independent games) {lean="none: a statement about games with coins"}
+Play $l$ games at the same time, with independent coins, and let the score be the mean of the $l$ scores. Then the value is the mean of the $l$ values. So for $l$ copies of one game it is the value of one copy.
 :::
 
 ::: proof
-Go back from the end. The mean score is a sum of $l$ terms, and term $j$ depends only on the messages of copy $j$. The mean over independent words is taken in each term. The maximum over $(y^1, \dots, y^l)$ of a sum whose term $j$ depends only on $y^j$ is the sum of the maxima. So the sum keeps this form up to the first message.
+Go back from the end. The mean score is a sum of $l$ terms, and term $j$ depends only on the messages of game $j$. The mean over independent words is taken in each term. The maximum over $(y^1, \dots, y^l)$ of a sum whose term $j$ depends only on $y^j$ is the sum of the maxima. So the sum keeps this form up to the first message.
 :::
 
 ::: proof {of=thm:ipsp-babai-moran}

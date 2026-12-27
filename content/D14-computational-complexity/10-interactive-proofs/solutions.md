@@ -80,7 +80,7 @@ For the second part let $k = \lfloor c \log n \rfloor$. There are $2^k \leq n^c$
 :::
 
 ::: solution exr:ipsp-product
-By @prop:ipsp-repeat there are verifiers $V_A$ and $V_B$ with error at most $\frac18$. The new verifier runs $V_A$ and then $V_B$ with new coins. The honest prover plays both honest provers, one after the other.
+By @prop:ipsp-repeat there are verifiers $V_A$ and $V_B$ with error at most $\frac18$. The new verifier runs $V_A$ and then $V_B$ with new coins, and it writes the name of the verifier in front of each question. The honest prover plays both honest provers, one after the other.
 
 *Intersection.* Accept if both accept. For $x \in A \cap B$ one of the two rejects with probability at most $\frac18 + \frac18 = \frac14$. For $x \notin A$ the run of $V_A$ accepts with probability at most $\frac18$. For $x \notin B$ fix the coins of $V_A$. Then the prover in the second run is a fixed function, and $V_B$ accepts with probability at most $\frac18$.
 

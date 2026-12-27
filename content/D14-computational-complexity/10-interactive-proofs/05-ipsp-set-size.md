@@ -13,7 +13,7 @@ The sets of @ex:ipsp-four-words under the same three random equations. The words
 :::
 
 ::: lemma lem:ipsp-one-run (One run) {lean="none: a sum over pairs of words; Mathlib has no such statement"}
-Let $K \geq 1$, let $k \geq 1$ with $2^{k-2} < K \leq 2^{k-1}$, and put $p = K / 2^k$, so $\frac14 < p \leq \frac12$. Let $S \subseteq \{0, 1\}^m$, and let $k$ independent random equations be given.
+Let $K \geq 1$ be an integer, let $k \geq 1$ with $2^{k-2} < K \leq 2^{k-1}$, and put $p = K / 2^k$, so $\frac14 < p \leq \frac12$. Let $S \subseteq \{0, 1\}^m$, and let $k$ independent random equations be given.
 
 1. If $|S| \geq K$, then some word of $S$ solves all equations with probability at least $\frac34 p$.
 2. If $|S| \leq \frac K2$, then this probability is at most $\frac12 p$.
@@ -52,6 +52,8 @@ For the best Merlin the hits are independent events, one for each list. By @lem:
 $$ e^{-2t / 1024} = e^{-1200/1024} = 0.309\ldots < \frac13 . $$
 The numbers $k$ and $t$ and all words have polynomial length.
 :::
+
+This proof relativizes: with $D \in \mathrm{P}^A$ nothing changes.
 
 The program below plays one protocol with a set that is given as a list. A word $y$ is a number whose bits are its letters. An `Equation` has the mask `A` for $a$ and the bit `B` for $b$, and `bits.OnesCount64(e.A&y)%2` is $a \cdot y$. The argument `rng` is the source of the coins. `Hits` is one run, and it takes the place of the best Merlin. `AtLeast` finds $k$ and compares the share of the hits with $\frac58 \cdot K / 2^k$, written with integers.
 
@@ -106,11 +108,11 @@ $\mathrm{GNI} \in \mathrm{AM}$.
 :::
 
 ::: proof
-If the numbers of vertices differ, Arthur accepts. Otherwise let $S$ be the set of all pairs $(H, \sigma)$ in which $H$ is a graph on $\{1, \dots, n\}$ with $H \cong G_0$ or $H \cong G_1$, and $\sigma$ is a symmetry of $H$, so $\sigma(H) = H$.
+Arthur rejects a word that is not a pair of graphs. If the numbers of vertices differ, he accepts. Otherwise let $S$ be the set of all pairs $(H, \sigma)$ in which $H$ is a graph on $\{1, \dots, n\}$ with $H \cong G_0$ or $H \cong G_1$, and $\sigma$ is a symmetry of $H$, so $\sigma(H) = H$.
 
 Fix a graph $G$ with $s$ symmetries. Two permutations $\pi$ and $\rho$ give the same copy $\pi(G) = \rho(G)$ exactly if $\rho^{-1} \circ \pi$ is a symmetry of $G$. So $G$ has $\frac{n!}{s}$ copies. Each copy $\pi(G)$ has $s$ symmetries too, namely $\pi \circ \sigma \circ \pi^{-1}$ for the symmetries $\sigma$ of $G$. So the pairs with $H \cong G$ are exactly $n!$, whatever $s$ is.
 
-This gives $|S| = 2 \cdot n!$ if $G_0 \not\cong G_1$, and $|S| = n!$ if $G_0 \cong G_1$. Write the pairs as words of a fixed length. A certificate for $(H, \sigma) \in S$ is an index $i$ and a permutation $\pi$ with $\pi(G_i) = H$, and Arthur checks $\sigma(H) = H$ himself. Use @thm:ipsp-set-lower-bound with $K = 2 \cdot n!$, a number with $O(n \log n)$ bits.
+This gives $|S| = 2 \cdot n!$ if $G_0 \not\cong G_1$, and $|S| = n!$ if $G_0 \cong G_1$. Write the pairs as words of a fixed length. A certificate for $(H, \sigma) \in S$ is an index $i$ and a permutation $\pi$ with $\pi(G_i) = H$, and Arthur checks $\sigma(H) = H$ himself. Use @thm:ipsp-set-lower-bound with $K = 2 \cdot n!$, a number with $O(n \log n)$ bits for $n \geq 2$.
 :::
 
 ::: example ex:ipsp-pairs (Path and star again)
@@ -126,14 +128,14 @@ If $\mathrm{GI}$ is $\mathrm{NP}$-complete, then $\mathrm{PH} = \Sigma_2^p$.
 :::
 
 ::: proof
-*First, coNP is in AM.* Let $\mathrm{GI}$ be $\mathrm{NP}$-complete, and let $B \in \mathrm{coNP}$. Then there is a function $f$, computed in polynomial time, with $w \in B$ if and only if $f(w) \notin \mathrm{GI}$. Arthur computes $f(w)$. If it is not a pair of graphs, he accepts. Otherwise the protocol of @cor:ipsp-gni-am runs for the pair $f(w)$. So $B \in \mathrm{AM}$.
+*First, coNP is in AM.* Let $\mathrm{GI}$ be $\mathrm{NP}$-complete, and let $B \in \mathrm{coNP}$. Then there is a function $f$, computed in polynomial time, with $w \in B$ if and only if $f(w) \notin \mathrm{GI}$. Arthur computes $f(w)$. If it is not a pair of graphs, he accepts. Otherwise the protocol of @cor:ipsp-gni-am runs for the pair $f(w)$. All messages are filled up to a length that depends only on $|w|$. So $B \in \mathrm{AM}$.
 
 *Then, $\Sigma_2^p$ is in AM.* Let $A \in \Sigma_2^p$. By @def:phie-hierarchy there are a polynomial $q$ and a set $B \in \mathrm{coNP}$ with $x \in A$ if and only if some $y \in \{0, 1\}^{q(|x|)}$ has $\langle x, y \rangle \in B$. Merlin sends $y$, and then Arthur and Merlin play the protocol for $\langle x, y \rangle \in B$. For $x \in A$ the right $y$ leads to acceptance with probability at least $\frac23$. For $x \notin A$ each $y$ has probability at most $\frac13$. The order is MAM, with three messages. By @thm:ipsp-babai-moran, $A \in \mathrm{AM}$.
 
 *The collapse.* By @thm:ipsp-am-pi-two, $\Sigma_2^p \subseteq \mathrm{AM} \subseteq \Pi_2^p$. By @thm:phie-collapse with $k = 2$, $\mathrm{PH} = \Sigma_2^p$.
 :::
 
-The second and the third step use only $\mathrm{coNP} \subseteq \mathrm{AM}$, and in this form R. B. Boppana, J. Håstad and S. Zachos proved the theorem [@boppanahastadzachos1987]. This book proves neither $\mathrm{GI} \in \mathrm{P}$ nor the opposite. In 2016 Babai published an algorithm for $\mathrm{GI}$ that takes at most $2^{(\log n)^{c}}$ steps for a constant $c$ and large $n$ [@babai2016].
+The second and the third step use only $\mathrm{coNP} \subseteq \mathrm{AM}$, and in this form R. B. Boppana, J. Håstad and S. Zachos proved the theorem [@boppanahastadzachos1987]. This book proves neither $\mathrm{GI} \in \mathrm{P}$ nor the opposite. In 2016 Babai published an algorithm for $\mathrm{GI}$ that takes at most $2^{(\log n)^{c}}$ steps for a constant $c$ and large $n$ (@thm:npcr-babai, stated without proof) [@babai2016].
 
 ::: check chk:ipsp-set-size
 1. The set $S$ in the proof of @cor:ipsp-gni-am has pairs $(H, \sigma)$. Why does Merlin have to prove $H \cong G_0$ or $H \cong G_1$, but not that $\sigma$ is a symmetry?

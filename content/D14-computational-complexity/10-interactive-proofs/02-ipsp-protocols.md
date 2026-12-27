@@ -29,7 +29,7 @@ A set $A$ is in the [[complexity-class-ip|**class IP**]], written $\mathrm{IP}$,
 2. *Soundness.* For each $x \notin A$ and for each prover $P^*$, the verifier accepts $x$ with probability at most $\frac13$ in the conversation with $P^*$.
 :::
 
-The prover in Part 1 is called the *honest prover*. C9 Cryptography, Chapter 9, uses the same kind of conversation for another aim. There completeness has probability $1$, and the soundness error is a function of $n$.
+The prover in Part 1 is called the *honest prover*. C9 Cryptography, Chapter 9, uses the same kind of conversation for another aim.
 
 ::: pitfall pit:ipsp-soundness (Test the verifier against liars)
 A program that plays $V$ against the honest prover tests completeness only. Soundness speaks about each function $P^*$. A liar can send any word. So a verifier must check the form of each answer before it uses it.
@@ -44,7 +44,7 @@ A set is in $\mathrm{NP}$ if and only if it is in $\mathrm{IP}$ with a verifier 
 ::: proof
 Let $A \in \mathrm{NP}$. The verifier asks one empty question, takes the answer as a certificate, and checks it. The error is $0$.
 
-Conversely, let $V$ ignore its coins. Then each conversation is accepted with probability $0$ or $1$. So $x \in A$ if and only if there is a list of answers $a_1, a_2, \dots$ with which $V$ accepts. The list is a certificate: it has at most $p(n)$ words of length at most $p(n)$, and a deterministic machine plays $V$ with these answers.
+Conversely, let $V$ ignore its coins. Then each conversation is accepted with probability $0$ or $1$. For $x \in A$ there is a list of answers $a_1, a_2, \dots$ with which $V$ accepts. The list is a certificate: it has at most $p(n)$ words of length at most $p(n)$, and a deterministic machine plays $V$ with these answers. If $V$ accepts such a list, then the prover with these answers makes $V$ accept, and so $x \in A$ by soundness.
 :::
 
 ## Repeated runs
@@ -54,7 +54,7 @@ Let $A \in \mathrm{IP}$ and let $q$ be a polynomial with $q(n) \geq 1$. Then the
 :::
 
 ::: proof
-The new verifier runs $V$ for $k = 12 q(n)$ times, one run after the other, each time with new coins. It accepts if more than $\frac k2$ runs accept. The honest prover treats each run as if it were the first.
+The new verifier runs $V$ for $k = 12 q(n)$ times, one run after the other, each time with new coins. It writes the number of the run in front of each question, and it accepts if more than $\frac k2$ runs accept. So the honest prover knows where a run begins, and it treats each run as if it were the first.
 
 *A liar.* Let $x \notin A$. A prover may use in run $i$ what it has seen in the earlier runs, so the runs need not be independent. Let $X_i$ be $1$ if run $i$ accepts, and $0$ otherwise. Fix all coins of the runs $1, \dots, i - 1$. Then the conversation before run $i$ is fixed, and in run $i$ the prover is a fixed function of the questions of this run. That is one of the provers in Part 2 of @def:ipsp-class. So under this condition $X_i = 1$ has probability at most $\frac13$, and the mean of $2^{X_i}$ is at most $1 + \frac13 = \frac43$. This holds for all values of the earlier coins. So we can take the factors away one after the other, the last one first, and get for $S = X_1 + \dots + X_k$
 $$ \mathbb{E} \bigl[ 2^{S} \bigr] \leq \Bigl( \frac43 \Bigr)^k . $$
@@ -97,7 +97,7 @@ where $q$ and $a$ run through all words of length at most $p$. Each coin word th
 
 Chance and the prover alternate as $\forall$ and $\exists$ do in a formula of $\mathrm{TQBF}$ (@sec:spcx-tqbf), with a sum in the place of $\forall$.
 
-The proofs of this section relativize (@def:phie-relativized). If $V$ has an oracle $A$, then @prop:ipsp-in-pspace gives $\mathrm{IP}^A \subseteq \mathrm{PSPACE}^A$, since a machine in polynomial space with the oracle $A$ can play $V$.
+The proofs of this section relativize (@def:phie-relativized). If $V$ has an oracle $A$, then @prop:ipsp-in-pspace gives $\mathrm{IP}^A \subseteq \mathrm{PSPACE}^A$, since a machine in polynomial space with the oracle $A$ can play $V$. Here the cells of the query tape count as space.
 
 ::: check chk:ipsp-protocols
 1. In which place of @def:ipsp-class does the prover depend on $x$, and why does nobody have to compute it?

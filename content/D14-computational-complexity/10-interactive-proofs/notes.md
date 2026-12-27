@@ -10,7 +10,7 @@ One issue of the Journal of the ACM from 1992 has three papers behind @sec:ipsp-
 
 ## Where it goes
 
-Chapter 11 is about proofs of which a verifier reads a few letters. The way to it goes through @thm:ipsp-mip and the last part of @sec:ipsp-many-provers. C9 Cryptography, Chapter 9, asks what a verifier learns.
+Chapter 11 is about proofs of which a verifier reads a few letters. C9 Cryptography, Chapter 9, asks what a verifier learns.
 
 ## Other books
 

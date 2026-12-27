@@ -9,13 +9,13 @@ Graphs in this section are simple and have the vertices $1, \dots, n$ with $n \g
 The [[graph-non-isomorphism-problem|**graph non-isomorphism problem**]] is the set $\mathrm{GNI}$ of all pairs $\langle G_0, G_1 \rangle$ of graphs that are not isomorphic. The set of the pairs of isomorphic graphs is $\mathrm{GI}$. It is in $\mathrm{NP}$, with a permutation as the certificate. So $\mathrm{GNI} \in \mathrm{coNP}$. (A word that is not a pair of graphs is in neither set, and a machine finds this out in polynomial time.)
 
 ::: theorem thm:ipsp-gni (Goldreich, Micali, Wigderson) {lean="none: Mathlib has isomorphisms of graphs, but no interactive proofs"}
-$\mathrm{GNI} \in \mathrm{IP}$. There is a verifier with two rounds that accepts each member with probability $1$ for some prover, and accepts each non-member with probability at most $\frac13$ for each prover.
+$\mathrm{GNI} \in \mathrm{IP}$. There is a verifier with at most two rounds that accepts each member with probability $1$ for some prover, and accepts each non-member with probability at most $\frac13$ for each prover.
 :::
 
 The protocol is from [@gmw1991].
 
 ::: proof
-*The verifier.* If the numbers of vertices differ, it accepts without a question. If not, both graphs have the vertices $1, \dots, n$. In each of two rounds it chooses $b \in \{0, 1\}$ and a permutation $\pi$ at random, independent of everything before. It sends $H = \pi(G_b)$. It accepts if both answers are the right $b$.
+*The verifier.* It rejects a word that is not a pair of graphs. If the numbers of vertices differ, it accepts without a question. If not, both graphs have the vertices $1, \dots, n$. In each of two rounds it chooses $b \in \{0, 1\}$ and a permutation $\pi$ at random, independent of everything before. It sends $H = \pi(G_b)$. It accepts if both answers are the right $b$.
 
 A uniform permutation needs numbers that are uniform on $\{1, \dots, j\}$ for $j \leq n$. Fair coins do not give them exactly. We first assume that the verifier has such numbers, and return to the coins at the end.
 
@@ -32,9 +32,9 @@ Fix a prover, and fix all choices of the first round. In the second round the an
 
 ## What the prover must not see
 
-The proof of soundness uses one fact about the prover: its answer is a function of messages that are independent of $b$. If the prover sees all coins, it reads $b$ and always wins. This does not say that $\mathrm{GNI}$ needs a secret. In @sec:ipsp-set-size another protocol for the same set has open coins. It asks how many graphs $H$ there are.
+The proof of soundness uses one fact about the prover: its answer is a function of messages that are independent of $b$. If the prover sees all coins, it reads $b$ and always wins. But @sec:ipsp-set-size has a protocol for the same set with open coins.
 
-The theorem says nothing about the other sets in $\mathrm{coNP}$, since the copy $H$ exists only for problems with symmetry. The complete sets need another method (@sec:ipsp-sum-check).
+The theorem says nothing about the other sets in $\mathrm{coNP}$, since the copy $H$ exists only for problems with symmetry. The complete sets need another method (@sec:ipsp-sum-check). The theorem is about one fixed set, and it holds with every oracle, because the verifier needs none.
 
 ::: check chk:ipsp-non-isomorphism
 1. Where does the proof use that $G_0$ and $G_1$ have the same vertices $1, \dots, n$?

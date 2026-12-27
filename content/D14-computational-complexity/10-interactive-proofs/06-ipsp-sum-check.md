@@ -101,7 +101,7 @@ func SumCheck(p Field, g Poly, c int64, prove Prover, rng *rand.Rand) (ok bool, 
 }
 ```
 
-The function `Honest` in the same package makes the honest prover, which adds up the $2^{n-i}$ terms of @eq:ipsp-partial. The function `Liar` makes a prover whose messages pass each check and agree with the true polynomial at as many points as possible. In $100$ runs with the claim $5$ and a fixed seed, the liar was found $95$ times. The theorem allows it to win with probability at most $\frac{3 \cdot 2}{101} < 0.06$. In @exr:ipsp-liar you compute the largest chance of a liar.
+The function `Honest` in the same package makes the honest prover, which adds up the $2^{n-i}$ terms of @eq:ipsp-partial. The function `Liar` makes a prover whose messages pass each check. It picks the points of agreement at random, as many as the degree allows, and sometimes two of them are equal. In $100$ runs with the claim $5$ and a fixed seed, the liar was found $95$ times. The theorem allows it to win with probability at most $\frac{3 \cdot 2}{101} < 0.06$. In @exr:ipsp-liar you compute the largest chance of a liar.
 
 ## Counting assignments
 
@@ -118,7 +118,7 @@ Let $N$ be the length of the input, and let $\varphi$ have $n \geq 1$ variables 
 $$ \frac{64 N^3}{\log (128 N^3)} = \frac{64 N^3}{7 + 3 \log N} \geq 7 N^2 $$
 primes up to $128 N^3$. At most $6N^2$ of them are not above $6N^2$, and $7N^2 - 6N^2 \geq n$. So all these primes are at most $128 N^3$, and trial division takes polynomial time.
 
-*The protocol.* For each of the primes, one after the other, the players run the sum-check protocol for $\hat\varphi$ modulo $p$ and the claim $c \bmod p$. The verifier accepts if all runs accept.
+*The protocol.* For each of the primes, one after the other, the players run the sum-check protocol for $\hat\varphi$ modulo $p$ and the claim $c \bmod p$. Each run has $n$ rounds, so the prover knows where a run begins. The verifier accepts if all runs accept.
 
 *Completeness.* If $c$ is right, then it is right modulo each prime.
 
@@ -136,7 +136,7 @@ $\mathrm{P}^{\mathrm{\#P}} \subseteq \mathrm{IP}$. So $\mathrm{PH} \subseteq \ma
 :::
 
 ::: proof
-Let a machine $M$ decide $A$ in polynomial time with questions to a function $g \in \mathrm{\#P}$ (@def:shrp-reductions). On inputs of length $n$ it asks at most $t = t(n)$ questions, $t \geq 1$, and later questions may depend on earlier answers. The verifier runs $M$ itself. When $M$ asks for $g(w)$, the verifier computes a 3-CNF $\varphi_w$ with exactly $g(w)$ satisfying assignments (@thm:shrp-sharp-sat). The prover sends a number $c$ and proves $\langle \varphi_w, c \rangle$ with the protocol of @thm:ipsp-sharp-sat. They repeat this proof for the same $c$ with new coins, $\lceil \log 3t \rceil$ times. The verifier rejects if a run fails. Otherwise it gives $c$ to $M$ as the answer and goes on. At the end it accepts if $M$ accepts.
+Let a machine $M$ decide $A$ in polynomial time with questions to a function $g \in \mathrm{\#P}$ (@def:shrp-reductions). On inputs of length $n$ it asks at most $t = t(n)$ questions, $t \geq 1$, and later questions may depend on earlier answers. The verifier runs $M$ itself. When $M$ asks for $g(w)$, the verifier computes a 3-CNF $\varphi_w$ with exactly $g(w)$ satisfying assignments (@thm:shrp-sharp-sat). The prover sends a number $c$ and proves $\langle \varphi_w, c \rangle$ with the protocol of @thm:ipsp-sharp-sat. They repeat this proof for the same $c$ with new coins, $\lceil \log 3t \rceil$ times. The prover knows $M$, $x$ and its earlier numbers, so it knows $w$ and the place in the conversation. The verifier rejects if a run fails. Otherwise it gives $c$ to $M$ as the answer and goes on. At the end it accepts if $M$ accepts.
 
 The honest prover always convinces the verifier for $x \in A$. Let $x \notin A$. If each accepted number $c$ is right, then $M$ gets the true answers and rejects. For each question, whatever happened before, a wrong $c$ is accepted with probability at most $3^{-\lceil \log 3t \rceil} \leq \frac{1}{3t}$. So a wrong number is accepted at some question with probability at most $\frac13$.
 

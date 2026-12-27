@@ -20,7 +20,7 @@ By assumption $B$ has circuits of polynomial size. Merlin sends a circuit $C$ fo
 If $x \in A$, the right circuit plays $P$, and Arthur accepts with probability $1$. If $x \notin A$, let Merlin send any circuit. It is fixed before the coins are tossed, so with it Arthur plays some function of the questions. That is a prover for $V$. So Arthur accepts with probability at most $\frac13$.
 :::
 
-By @thm:ckts-karp-lipton the assumption already gives $\mathrm{PH} = \Sigma_2^p$. There a circuit for $\mathrm{SAT}$ can be checked, because it can be made to show an assignment. For $\mathrm{PSPACE}$ the interactive proof is the check.
+By @thm:ckts-karp-lipton the assumption already gives $\mathrm{PH} = \Sigma_2^p$. There a circuit for $\mathrm{SAT}$ can be checked, because it can be made to show an assignment. For $\mathrm{PSPACE}$ the interactive proof is the check, so our proof does not relativize as it stands.
 
 ## An oracle without interactive proofs
 

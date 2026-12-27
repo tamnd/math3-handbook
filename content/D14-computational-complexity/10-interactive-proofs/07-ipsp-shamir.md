@@ -6,7 +6,7 @@ title: Shamir's theorem
 
 A quantified formula $\forall x_1 \exists x_2 \cdots \varphi$ is a game with $2^n$ ends. We replace the sums of the last section by other operations. For a polynomial $g$ and a variable $x_i$ let $g|_{x_i = 0}$ and $g|_{x_i = 1}$ be the polynomials with a number put in for $x_i$. Define
 $$ \forall_i \, g = g|_{x_i = 0} \cdot g|_{x_i = 1} , \qquad \exists_i \, g = g|_{x_i = 0} + g|_{x_i = 1} - g|_{x_i = 0} \cdot g|_{x_i = 1} . $$ {#eq:ipsp-quantifiers}
-On the numbers $0$ and $1$ these are "and" and "or". So we could ask the prover for one variable after the other, as before. But each operator has a product, and it can double the degree in each variable that is left. After $n$ operators the degree in $x_1$ can be $2^{n-1}$ times the degree in $\hat\varphi$.
+On the numbers $0$ and $1$ these are "and" and "or". So we could ask the prover for one variable after the other, as before. But each operator has a product, and it can double the degree in each variable that is left. After the $n - 1$ operators for $x_n, \dots, x_2$ the degree in $x_1$ can be $2^{n-1}$ times the degree in $\hat\varphi$.
 
 The way out uses that only the values at $0$ and $1$ matter, and there $x^2 = x$. Define the [[linearization-operator|**linearization operator**]]
 $$ \Lambda_i \, g = (1 - x_i) \cdot g|_{x_i = 0} + x_i \cdot g|_{x_i = 1} $$ {#eq:ipsp-linearize}
@@ -28,13 +28,13 @@ The row @eq:ipsp-row for $n = 3$. Below each operator stands a bound for the deg
 Let $\hat\varphi$ be a polynomial over $\mathbb{F}_p$ in $x_1, \dots, x_n$ that has at each point of $\{0, 1\}^n$ the value $1$ or $0$ of a formula $\varphi$. Let its degree in each variable be at most $D$, with $D \geq 1$.
 
 1. The row @eq:ipsp-row has the value $1$ in $\mathbb{F}_p$ if $Q_1 x_1 \cdots Q_n x_n \, \varphi$ is true, and $0$ if it is false.
-2. Let $d_j$ be the largest degree, in the variable of operator $j$, that the polynomial at the right of operator $j$ can have. Then $d_1 + \dots + d_J \leq n(n + D)$.
+2. Let $d_j = 1$ if operator $j$ is a quantifier, $d_j = D$ if it is one of the last $n$ linearizations, and $d_j = 2$ for the other linearizations. Then the polynomial at the right of operator $j$ has degree at most $d_j$ in the variable of operator $j$, and $d_1 + \dots + d_J = n(n + D)$.
 :::
 
 ::: proof
 *Part 1.* Go through the row from the right. Suppose that a polynomial has the values of a formula $\psi$ at all points with coordinates $0$ and $1$. After $\Lambda_i$ this is still so. After $\forall_i$ or $\exists_i$ the new polynomial has the values of $\forall x_i \psi$ or $\exists x_i \psi$ at these points, by @eq:ipsp-quantifiers. All values are $0$ or $1$, so nothing can vanish modulo $p$, for any prime $p$. At the end no variable is left.
 
-*Part 2.* Each $\Lambda_i$ makes the degree in $x_i$ at most $1$, and it does not raise the degree in another variable. So the polynomial at the right of $Q_k$ has degree at most $1$ in all its variables, since $\Lambda_1, \dots, \Lambda_k$ have been applied. These are $n$ operators with $d_j \leq 1$. The operator $Q_k$ then gives a polynomial of degree at most $2$ in each variable. For $k \geq 2$ it meets the $k - 1$ operators $\Lambda_{1}, \dots, \Lambda_{k-1}$ at its left, so these have $d_j \leq 2$. Together these are $\frac{n(n-1)}{2}$ operators. The last $n$ linearizations meet the degree $D$ of $\hat\varphi$. The sum is at most $n + n(n-1) + nD = n^2 + nD$.
+*Part 2.* Each $\Lambda_i$ makes the degree in $x_i$ at most $1$, and it does not raise the degree in another variable. So the polynomial at the right of $Q_k$ has degree at most $1$ in all its variables, since $\Lambda_1, \dots, \Lambda_k$ have been applied. These are $n$ operators with $d_j = 1$. The operator $Q_k$ then gives a polynomial of degree at most $2$ in each variable. For $k \geq 2$ it meets the $k - 1$ operators $\Lambda_{1}, \dots, \Lambda_{k-1}$ at its left, so $d_j = 2$ is enough for them. Together these are $\frac{n(n-1)}{2}$ operators. The last $n$ linearizations meet the degree $D$ of $\hat\varphi$. The sum is $n + n(n-1) + nD = n^2 + nD$.
 :::
 
 ::: example ex:ipsp-row (Each x has a different y)
@@ -60,7 +60,7 @@ Let $\hat\varphi$, $n$, $D$, $p$ and the row be as in @lem:ipsp-row. There is a 
 ::: proof
 Let $g_J = \hat\varphi$, and let $g_{j-1}$ be the result of operator $j$ on $g_j$. So $g_0$ is the value of the row. Start with $r = (0, \dots, 0)$ and the claim $c_0 = 1$ for $g_0$.
 
-*Round $j$.* The claim is $g_{j-1}(r) = c_{j-1}$. (Only the variables that occur in $g_{j-1}$ matter.) Let $x_i$ be the variable of operator $j$, and let $s_j(X)$ be the polynomial $g_j$ at the point $r$ with $X$ in the place of $r_i$. The prover sends a polynomial $\tilde{s}$ of degree at most $d_j$. With $a = \tilde{s}(0)$ and $b = \tilde{s}(1)$ the verifier checks
+*Round $j$.* The claim is $g_{j-1}(r) = c_{j-1}$. (Only the variables that occur in $g_{j-1}$ matter.) Let $x_i$ be the variable of operator $j$, and let $s_j(X)$ be the polynomial $g_j$ at the point $r$ with $X$ in the place of $r_i$. The prover sends the $d_j + 1$ coefficients of a polynomial $\tilde{s}$. The verifier rejects if they are not $d_j + 1$ elements of $\mathbb{F}_p$. With $a = \tilde{s}(0)$ and $b = \tilde{s}(1)$ the verifier checks
 $$ c_{j-1} = \begin{cases} ab & \text{for } \forall_i , \\ a + b - ab & \text{for } \exists_i , \\ (1 - r_i) a + r_i b & \text{for } \Lambda_i . \end{cases} $$ {#eq:ipsp-checks}
 Then it chooses a new random value for $r_i$, sends it, and puts $c_j = \tilde{s}(r_i)$. After round $J$ it accepts if $\hat\varphi(r) = c_J$.
 
@@ -115,7 +115,7 @@ The argument `prove` is the prover. It gets the number `j` of the operator, the 
 $\mathrm{IP} = \mathrm{PSPACE}$. Each set in $\mathrm{PSPACE}$ has a protocol with public coins and completeness $1$.
 :::
 
-This is [[shamir-theorem|**Shamir's theorem**]] [@shamir1992].
+This is [[shamir-theorem|**Shamir's theorem**]] [@shamir1992]. The plan is this. First we turn the input $x$ into a quantified formula. Then we turn its matrix into a polynomial over $\mathbb{F}_p$. The protocol takes off one operator after the other, and each step costs one random point. At the end we bound the error by the sum of the degrees divided by $p$.
 
 ::: proof
 The inclusion $\mathrm{IP} \subseteq \mathrm{PSPACE}$ is @prop:ipsp-in-pspace. Let $A \in \mathrm{PSPACE}$. By @cor:spcx-tqbf-cnf a function in polynomial time takes $x$ to a formula $\Phi = Q_1 x_1 \cdots Q_n x_n \, \varphi$ such that $x \in A$ if and only if $\Phi$ is true. Here $\varphi$ is a conjunction of $m$ clauses with at most three literals. Let $N$ be the length of $\Phi$. As in @thm:ipsp-sharp-sat we remove repeated literals and clauses that are always true. Then $n, m \leq N$, and $\hat\varphi$ has degree at most $D = N$ in each variable.
@@ -140,7 +140,7 @@ For each set $A$ and each extension $\tilde{A}$ of $A$: $\mathrm{PSPACE}^A \subs
 :::
 
 ::: proof
-*A formula with $A$.* Let $M$ decide $B$ in space $p(n)$ with the oracle $A$, and let $x$ have length $n$. We use the proof of @thm:spcx-tqbf again. The bits of a configuration now also describe the query tape: for each cell the bits "it is blank", "it has the letter $1$" and "the head is here". There are still $O(p(n))$ bits. Only the formula $\operatorname{step}(C, D)$ changes. If $C$ is in the query state, then the next state depends on the word $w$ on the query tape. For $\ell = 0, \dots, p(n)$ let $A_\ell(w_1, \dots, w_\ell)$ be a new kind of atom, which is true if $w_1 \dots w_\ell \in A$. For each $\ell$ we add to $\operatorname{step}(C, D)$ a condition for the case that in $C$ exactly the first $\ell$ cells of the query tape are not blank. It says that the state of $D$ is "yes" exactly if $A_\ell(w_1, \dots, w_\ell)$. Here $w_i$ is the bit "cell $i$ has the letter $1$" of $C$. In both cases the query tape of $D$ is empty. This adds $O(p(n)^2)$ symbols.
+*A formula with $A$.* Let $M$ decide $B$ in space $p(n)$ with the oracle $A$, and let $x$ have length $n$. We use the proof of @thm:spcx-tqbf again. The bits of a configuration now also describe the query tape: for each cell the bits "it is blank", "it has the letter $1$" and "the head is here". There are still $O(p(n))$ bits. Only the formula $\operatorname{step}(C, D)$ changes. If $C$ is in the query state, then the next state depends on the word $w$ on the query tape. For $\ell = 0, \dots, p(n)$ let $A_\ell(w_1, \dots, w_\ell)$ be a new kind of atom, which is true if $w_1 \dots w_\ell \in A$. For each $\ell$ we add to $\operatorname{step}(C, D)$ a condition for the case that in $C$ the cells $0, \dots, \ell - 1$ of the query tape are not blank and cell $\ell$, if there is one, is blank. It says that the state of $D$ is "yes" exactly if $A_\ell(w_1, \dots, w_\ell)$. Here $w_i$ is the bit "cell $i - 1$ has the letter $1$" of $C$. In both cases the query tape of $D$ is empty and its head is at cell $0$. This adds $O(p(n)^2)$ symbols.
 
 As before, this gives in polynomial time a formula $Q_1 z_1 \cdots Q_k z_k \, \theta$ that is true exactly if $x \in B$. Here $\theta$ is built from variables and atoms with $\lnot$, $\land$ and $\lor$.
 
