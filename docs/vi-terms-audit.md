@@ -5415,6 +5415,9 @@ Words that need a choice:
 | quantile function; failure rate; control batch | hàm phân vị; tần suất hỏng; đối chứng |
 | orbit; almost invariant; amenable group | quỹ đạo; hầu bất biến; nhóm amenable, which has no firm Vietnamese word (#2560) |
 | Pratt's identity; reflection; affine function | đồng nhất thức Pratt; phép phản xạ; hàm afin |
+| highest point (of a criterion); zero (of a function); solution (of an equation) | điểm cao nhất; không điểm; nghiệm |
+| clipped; iteratively reweighted least squares; check function | bị cắt; bình phương tối thiểu có trọng số lặp; hàm kiểm tra, with the English at the first use of the last two |
+| heavy tails; price of protection; block | đuôi nặng; chi phí của sự bảo vệ; khối, for the median of means |
 
 Terms that the plan homes, by chapter:
 
