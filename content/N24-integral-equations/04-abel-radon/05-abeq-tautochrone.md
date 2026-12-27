@@ -4,7 +4,7 @@ title: The cycloid
 
 We return to the bead. A *slide* is given by an absolutely continuous function $x$ on $[0, H]$. The point of the slide at the height $y$ is $(x(y), y)$. The length up to the height $y$ and the time of descent are
 $$ S(y) = \int_0^y \sqrt{1 + x'(\eta)^2} \, d\eta , \qquad T(h) = \int_0^h \frac{S'(y)}{\sqrt{2g(h - y)}} \, dy . $$ {#eq:abeq-slide-time}
-So $S$ is absolutely continuous, $S(0) = 0$, and $S' = \sqrt{1 + x'^2} \ge 1$ almost everywhere. By @thm:abeq-inversion with $\alpha = \frac12$ and $f = \sqrt{2g} \, T$, the function $T$ determines $S'$ almost everywhere. Conversely, a function $T$ is the time of a slide exactly when @eq:abeq-descent has a solution $S' \in L^1$ with $S' \ge 1$. Then one can take $x' = \sqrt{S'^2 - 1}$.
+So $S$ is absolutely continuous, $S(0) = 0$, and $S' = \sqrt{1 + x'^2} \ge 1$ almost everywhere. By @thm:abeq-inversion with $\alpha = \frac12$ and $f = \sqrt{2g} \, T$, the function $T$ determines $S'$ almost everywhere. Conversely, a function $T$ is the time of a slide for almost every height exactly when @eq:abeq-descent has a solution $S' \in L^1$ with $S' \ge 1$. Then one can take $x' = \sqrt{S'^2 - 1}$.
 
 ::: example ex:abeq-straight (The time is a multiple of the root of the height)
 Let $T(h) = c \sqrt h$. Then $f(t) = c \sqrt{2g} \, \sqrt t$, and by @ex:abeq-powers the solution is the constant $S' = c \sqrt{\frac g2}$. So $x'$ has a constant size, and a slide with a continuous $x'$ is a straight line. Its angle $\vartheta$ with the ground has $\frac{1}{\sin \vartheta} = c \sqrt{\frac g2}$. This needs $c \ge \sqrt{2/g}$, and for $c = \sqrt{2/g}$ the bead falls straight down.
