@@ -1,0 +1,13 @@
+key: weiermann2003
+type: article
+authors: [Andreas Weiermann]
+last_names: [Weiermann]
+title: An application of graphical enumeration to PA
+venue: Journal of Symbolic Logic
+volume: 68
+number: 1
+pages: 5-16
+year: 2003
+doi: 10.2178/jsl/1045861503
+open: false
+note: Finds how fast the norms of a descending sequence of ordinals below epsilon_0 may grow such that a bound for its length is still provable, with the numbers of finite trees.

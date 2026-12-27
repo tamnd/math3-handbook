@@ -1,0 +1,14 @@
+key: simpson1985
+type: incollection
+authors: [Stephen G. Simpson]
+last_names: [Simpson]
+title: Nonprovability of certain combinatorial properties of finite trees
+booktitle: Harvey Friedman's Research on the Foundations of Mathematics
+series: Studies in Logic and the Foundations of Mathematics
+volume: 117
+publisher: North-Holland
+pages: 87-117
+year: 1985
+doi: 10.1016/S0049-237X(09)70156-9
+open: false
+note: Gives proofs of the results of Friedman on the theorem of Kruskal for finite trees and its finite form, which certain theories stronger than Peano arithmetic do not prove.

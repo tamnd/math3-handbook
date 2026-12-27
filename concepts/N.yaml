@@ -15823,6 +15823,107 @@
   home: N23/09-bessel-functions/08-bsfn-addition
   prerequisites: [bessel-function]
   mathlib: none
+# N23 Special Functions, Asymptotics and Approximation, Chapter 10
+- id: laplace-abscissa
+  term:
+    en: abscissa of convergence of a Laplace transform
+    vi: hoành độ hội tụ của biến đổi Laplace
+  forms:
+    en: [abscissa of convergence of the transform, abscissas of convergence of Laplace transforms]
+    vi: []
+  home: N23/10-laplace-transform/01-lopc-opening
+  prerequisites: [laplace-transform]
+  mathlib: none
+- id: lerch-theorem
+  term:
+    en: "Lerch's theorem"
+    vi: định lý Lerch
+  forms:
+    en: [theorem of Lerch]
+    vi: []
+  home: N23/10-laplace-transform/02-lopc-uniqueness
+  prerequisites: [laplace-transform]
+  mathlib: none
+- id: bromwich-integral
+  term:
+    en: Bromwich integral
+    vi: tích phân Bromwich
+  forms:
+    en: [Bromwich integrals, integral of Bromwich]
+    vi: []
+  home: N23/10-laplace-transform/04-lopc-inversion
+  prerequisites: [laplace-transform, bounded-variation]
+  mathlib: none
+- id: post-widder-formula
+  term:
+    en: Post-Widder formula
+    vi: công thức Post-Widder
+  forms:
+    en: [formula of Post and Widder]
+    vi: []
+  home: N23/10-laplace-transform/05-lopc-post-widder
+  prerequisites: [laplace-transform]
+  mathlib: none
+- id: completely-monotone-function
+  term:
+    en: completely monotone function
+    vi: hàm đơn điệu hoàn toàn
+  forms:
+    en: [completely monotone functions, completely monotone]
+    vi: []
+  home: N23/10-laplace-transform/06-lopc-monotone
+  prerequisites: [laplace-transform]
+  mathlib: none
+- id: operational-calculus
+  term:
+    en: operational calculus
+    vi: phép tính toán tử
+  forms:
+    en: []
+    vi: []
+  home: N23/10-laplace-transform/07-lopc-operational
+  prerequisites: [laplace-transform]
+  mathlib: none
+- id: fractional-integral
+  term:
+    en: fractional integral
+    vi: tích phân phân thứ
+  forms:
+    en: [fractional integrals]
+    vi: []
+  home: N23/10-laplace-transform/07-lopc-operational
+  prerequisites: [beta-function, laplace-transform]
+  mathlib: none
+- id: abel-integral-equation
+  term:
+    en: "Abel's integral equation"
+    vi: phương trình tích phân Abel
+  forms:
+    en: ["Abel's equation"]
+    vi: []
+  home: N23/10-laplace-transform/07-lopc-operational
+  prerequisites: [fractional-integral]
+  mathlib: none
+- id: titchmarsh-convolution-theorem
+  term:
+    en: Titchmarsh convolution theorem
+    vi: định lý tích chập Titchmarsh
+  forms:
+    en: [theorem of Titchmarsh on convolutions]
+    vi: []
+  home: N23/10-laplace-transform/07-lopc-operational
+  prerequisites: [laplace-transform]
+  mathlib: none
+- id: talbot-method
+  term:
+    en: "Talbot's method"
+    vi: phương pháp Talbot
+  forms:
+    en: [method of Talbot]
+    vi: []
+  home: N23/10-laplace-transform/09-lopc-talbot
+  prerequisites: [bromwich-integral]
+  mathlib: none
 # N24 Integral Equations, Chapter 5
 - id: double-layer-potential
   term:
