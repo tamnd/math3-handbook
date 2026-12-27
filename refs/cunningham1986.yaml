@@ -1,0 +1,12 @@
+key: cunningham1986
+type: article
+authors: [William H. Cunningham]
+title: Improved Bounds for Matroid Partition and Intersection Algorithms
+journal: SIAM Journal on Computing
+volume: 15
+number: 4
+year: 1986
+pages: 948-957
+doi: 10.1137/0215066
+open: false
+note: Bounds the total length of the augmenting paths and saves independence tests.

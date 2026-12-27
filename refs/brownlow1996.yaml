@@ -1,0 +1,12 @@
+key: brownlow1996
+type: article
+authors: [Lawrence D. Brown, Mark G. Low]
+title: A constrained risk inequality with applications to nonparametric functional estimation
+journal: Annals of Statistics
+volume: 24
+number: 6
+year: 1996
+pages: 2524-2535
+doi: 10.1214/aos/1032181166
+open: true
+note: Shows by an inequality for two laws that an estimator with a small risk at one point has a large risk at another, and that adaptation at a point costs a logarithmic factor.

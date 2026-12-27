@@ -33,7 +33,7 @@ Ba tầng của $\mathsf{PRA}$. Tầng thấp nhất có các ký hiệu hàm, m
 
 Hãy so sánh với $\mathsf{PA}$ (@def:pa-peano-arithmetic). Lý thuyết $\mathsf{PA}$ chỉ có các ký hiệu hàm $S$, $+$ và $\cdot$, và có quy nạp cho mọi công thức. Một công thức có lượng từ như $\forall y \, \exists z \, B(x, y, z)$ nói về vô hạn số trong mỗi bước của một phép quy nạp. Lý thuyết $\mathsf{PRA}$ cấm điều này, và đổi lại có nhiều hàm hơn.
 
-Trong dạng của chúng tôi, logic của $\mathsf{PRA}$ có các lượng từ, dù quy nạp không dùng chúng. Cách chọn này thuận tiện, vì ta muốn viết “có một chứng minh” thành một công thức của $\mathsf{PRA}$. Hilbert, Bernays và Skolem [@skolem1923; @hilbertbernays1968] ưa dùng một phép tính không có lượng từ, trong đó quy nạp là một quy tắc cho các công thức không có lượng từ. Hai dạng này chứng minh cùng các công thức không có lượng từ. Lý do là định lý Herbrand ở Mục 2.4, và chúng tôi không dùng sự kiện này.
+Trong dạng dùng ở đây, logic của $\mathsf{PRA}$ có các lượng từ, dù quy nạp không dùng chúng. Cách chọn này thuận tiện, vì ta muốn viết “có một chứng minh” thành một công thức của $\mathsf{PRA}$. Hilbert, Bernays và Skolem [@skolem1923; @hilbertbernays1968] ưa dùng một phép tính không có lượng từ, trong đó quy nạp là một quy tắc cho các công thức không có lượng từ. Hai dạng này chứng minh cùng các công thức không có lượng từ. Lý do là định lý Herbrand ở Mục 2.4, và ta không dùng kết quả này.
 
 ## Ba chứng minh
 
