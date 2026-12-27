@@ -18491,3 +18491,6 @@ symbols:
   - latex: 'K_J'
     meaning: 'the 0/1 points of a knapsack with zeros outside J'
     volume: C7
+    local:
+      - scope: P4/01-kolmogorov-extension
+        meaning: 'a covariance function, with K_J its matrix on J'
