@@ -1,0 +1,11 @@
+key: malliavin1978
+type: inproceedings
+authors: [Paul Malliavin]
+title: Stochastic calculus of variation and hypoelliptic operators
+booktitle: Proceedings of the International Symposium on Stochastic Differential Equations, Kyoto, 1976
+editors: [Kiyosi Itô]
+publisher: Wiley
+year: 1978
+pages: 195-263
+open: false
+note: Builds a differential calculus on Wiener space and uses it to prove that the laws of solutions of stochastic differential equations have smooth densities under Hörmander's condition; the start of the Malliavin calculus.

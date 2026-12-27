@@ -1,0 +1,12 @@
+key: efron2004c
+type: article
+authors: [Bradley Efron]
+title: "Large-scale simultaneous hypothesis testing: the choice of a null hypothesis"
+journal: Journal of the American Statistical Association
+volume: 99
+number: 465
+year: 2004
+pages: 96-104
+doi: 10.1198/016214504000000089
+open: false
+note: "Estimates the null law from the center of the observed test statistics, and uses a local version of the false discovery rate."

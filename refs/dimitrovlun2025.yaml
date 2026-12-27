@@ -1,0 +1,11 @@
+key: dimitrovlun2025
+type: article
+authors: [Dimitar K. Dimitrov, Yen Chi Lun]
+title: Monotonicity of zeros of derivatives of Bessel functions
+journal: Journal of Approximation Theory
+volume: 305
+year: 2025
+pages: "106102"
+doi: 10.1016/j.jat.2024.106102
+open: true
+note: Proves that all zeros of the derivative of order n of J_ν are real for ν > n - 1, and that its positive zeros increase with ν on (n - 1, ∞). An open copy is in the repository of UNESP (hdl.handle.net/11449/301871).

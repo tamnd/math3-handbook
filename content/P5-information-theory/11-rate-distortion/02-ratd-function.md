@@ -50,7 +50,7 @@ Let $p$ be a law on $\mathcal{X}$ and $d$ a distortion function.
 *Part 2.* If $D$ grows, the set $K_D$ grows, so the minimum does not increase. For the convexity let $W_0$ and $W_1$ be best matrices for $D_0$ and $D_1$, and let $0 \le \lambda \le 1$. The matrix $W = (1 - \lambda) W_0 + \lambda W_1$ has the distortion $(1 - \lambda) d(p, W_0) + \lambda d(p, W_1) \le (1 - \lambda) D_0 + \lambda D_1$. The information is convex in the matrix, by @thm:mutu-concave-convex. So
 $$ R\big( (1 - \lambda) D_0 + \lambda D_1 \big) \le I(p, W) \le (1 - \lambda) R(D_0) + \lambda R(D_1) . $$ {#eq:ratd-convex}
 
-*Part 3, from the right.* Let $D \ge D_{\min}$, and let $D_k > D$ fall to $D$. Let $W_k$ be a best matrix for $D_k$. All $W_k$ lie in a compact set, so a subsequence converges to a matrix $W$ (@prop:cpt-rm-sequential). Then $d(p, W) \le \lim D_k = D$, and along the subsequence $I(p, W) = \lim R(D_k)$. So $R(D) \le \lim R(D_k)$. Since $R$ does not increase, $R(D_k) \le R(D)$. The two limits agree.
+*Part 3, from the right.* Let $D \ge D_{\min}$, and let $D_k > D$ fall to $D$. Let $W_k$ be a best matrix for $D_k$. All $W_k$ lie in a compact set, so a subsequence converges to a matrix $W$ (@prop:cpt-rm-sequential). Then $d(p, W) \le \lim D_k = D$, and along the subsequence $I(p, W) = \lim R(D_k)$. So $R(D) \le \lim R(D_k)$. Since $R$ does not increase, $R(D_k) \le R(D)$. So the limit is $R(D)$.
 
 *Part 3, from the left.* Let $D > D_{\min}$ and $D_{\min} \le D' < D$. By @eq:ratd-convex with the points $D_{\min}$ and $D$,
 $$ R(D) \le R(D') \le \frac{D - D'}{D - D_{\min}} \, R(D_{\min}) + \frac{D' - D_{\min}}{D - D_{\min}} \, R(D) . $$
@@ -59,7 +59,7 @@ For $D' \to D$ the right side goes to $R(D)$.
 
 The convexity has a meaning. Take a code for $D_0$ and a code for $D_1$. Use the first one for one half of the letters and the second one for the other half. The mixture has the mean rate and the mean distortion of the two. So the best rate at the middle is at most the mean of the best rates.
 
-A convex curve that ends at 0 has no flat piece before. Suppose $R(D') = R(D) > 0$ for some $D < D'$. Then the line between $D$ and a point beyond $D_{\max}$ lies below $R(D')$ at the place $D'$, against the convexity. So $R$ falls strictly until it reaches 0.
+A convex curve that ends at 0 has no flat piece before. Suppose $R(D') = R(D) > 0$ for some $D < D'$. Then the line between the point of the curve at $D$ and a point of the curve beyond $D_{\max}$ lies below $R(D')$ at the place $D'$, against the convexity. So $R$ falls strictly until it reaches 0.
 
 ::: remark rem:ratd-duality (Capacity and rate distortion)
 In Chapter 7 the matrix $W$ was given by nature, and we chose the law $p$. We looked for the largest $I(p, W)$, and $I$ is concave in $p$. Now nature gives $p$, and we choose $W$. We look for the smallest $I(p, W)$, and $I$ is convex in $W$. Both problems are well behaved, for the two reasons of @thm:mutu-concave-convex.

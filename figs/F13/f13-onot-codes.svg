@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure f13-onot-codes from figs/F13/f13-onot-codes.py, function codes; fig:onot-codes -->
-<metadata id="m3-figure">{"name": "f13-onot-codes", "source": "figs/F13/f13-onot-codes.py", "function": "codes", "labels": ["fig:onot-codes"], "sha256": "51c70bae7c7cf9b32d40d6707a292161217c33cd4ea6b49d6c93452c7adb3bec", "alt": "Four trees with the root at the bottom, drawn as a small circle. The tree of 3 has three branches of one vertex. The tree of omega + 2 has three branches: the first one has two vertices, one above the other, and the others have one vertex. The tree of omega squared + omega has two branches: a vertex with two leaves, and a vertex with one leaf. The tree of omega to the omega + 1 has one branch: over its vertex stand a vertex with a leaf, and a leaf."}</metadata>
+<metadata id="m3-figure">{"name": "f13-onot-codes", "source": "figs/F13/f13-onot-codes.py", "function": "codes", "labels": ["fig:onot-codes"], "sha256": "4d50c96b240376de866ec2eb35614f5a9df4c78fa0e42a81147052ab43b700cc", "alt": "Four trees with the root at the bottom, drawn as a small circle. The tree of 3 has three branches of one vertex. The tree of omega + 2 has three branches: the first one has two vertices, one above the other, and the others have one vertex. The tree of omega squared + omega has two branches: a vertex with two leaves, and a vertex with one leaf. The tree of omega to the power (omega + 1) has one branch: over its vertex stand a vertex with a leaf, and a leaf."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

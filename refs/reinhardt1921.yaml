@@ -1,0 +1,15 @@
+key: reinhardt1921
+type: article
+authors: [Karl Reinhardt]
+title: Über Abbildungen durch analytische Funktionen zweier Veränderlicher
+journal: Mathematische Annalen
+volume: 83
+number: 3-4
+year: 1921
+pages: 211-255
+doi: 10.1007/BF01458383
+url: https://zenodo.org/record/1846589
+publisher: Springer
+language: German
+open: true
+note: Reinhardt proves that certain domains of the space of two complex variables cannot be mapped to each other by a one-to-one analytic map, with no condition at the boundary. The unit ball and the product of two discs are among them.

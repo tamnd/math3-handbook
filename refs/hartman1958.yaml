@@ -1,0 +1,12 @@
+key: hartman1958
+type: article
+authors: [Philip Hartman]
+title: On completely continuous Hankel matrices
+journal: Proceedings of the American Mathematical Society
+volume: 9
+number: 6
+year: 1958
+pages: 862-866
+doi: 10.1090/s0002-9939-1958-0108684-8
+open: true
+note: Proves that a Hankel matrix is compact exactly when it has a continuous symbol.
