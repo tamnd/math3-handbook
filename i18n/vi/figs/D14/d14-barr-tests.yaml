@@ -1,0 +1,13 @@
+# The labels of figs/D14/d14-barr-tests.py in Vietnamese. Each box has the name of the test above the words "phép thử".
+'proof': 'bản thảo'
+'oracle': 'lời sấm'
+'test': 'phép thử'
+'polynomial': 'đa thức'
+'table': 'bảng'
+'fails': 'sai'
+'an error': 'có chỗ sai'
+'an error, or no': 'có chỗ sai, hoặc'
+'such family': 'không có họ ấy'
+'read it': 'đọc kỹ'
+alt:
+  d14-barr-tests: "Một con đường từ trái sang phải. Nó bắt đầu ở chữ bản thảo, đi qua ba hình chữ nhật được tô màu có tên phép thử lời sấm, phép thử đa thức và phép thử bảng, và kết thúc ở chữ đọc kỹ. Từ mỗi hình chữ nhật có một mũi tên với chữ sai đi xuống. Dưới hai hình chữ nhật đầu là chữ có chỗ sai, và dưới hình thứ ba là có chỗ sai, hoặc không có họ ấy."

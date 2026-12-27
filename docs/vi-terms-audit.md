@@ -5041,6 +5041,14 @@ Words that need a choice:
 | hidden word; promise (in Simon's problem); birthday problem | từ ẩn; lời hứa; bài toán ngày sinh |
 | holds with every oracle; advantage; quasi-polynomial size | đúng với mọi lời sấm; lợi thế; cỡ tựa đa thức |
 | orthogonal matrix; unit matrix; scalar product; pure tensor; Kronecker product | ma trận trực giao; ma trận đơn vị; tích vô hướng; tensor thuần; tích Kronecker, as in A2 |
+| truth table; closed box (an oracle seen only through its answers) | bảng chân trị, as in the registry; hộp kín |
+| constructive, large, useful against (of a property in a natural proof); counting property | kiến thiết, lớn, hữu ích đối với; tính chất đếm |
+| key (of a function family); test (that tells two families apart); pseudorandom generator | khóa; phép thử; bộ sinh giả ngẫu nhiên, as in Chapter 5 |
+| partial function; randomized reduction | hàm bộ phận, as in F5; phép quy dẫn ngẫu nhiên hóa |
+| subcube; multilinear extension; to algebrize | khối lập phương con, as in D5; mở rộng đa tuyến tính; đại số hóa được |
+| ways around (a barrier) | những con đường vòng |
+| generator; seed; adversary; distinguisher (Section 9.9, the GGM tree) | bộ sinh; hạt giống; kẻ tấn công; bộ phân biệt, as in C9 |
+| parity (the function); accepting path (of a machine with at most one); coset | hàm chẵn lẻ; nhánh chấp nhận, as in Chapter 4; lớp kề |
 
 Terms that the plan homes, by chapter:
 
@@ -5300,6 +5308,10 @@ Words that need a choice:
 | shifted code; coset leader; odds | mã tịnh tiến; đại diện lớp kề; số chênh, as in P2 |
 | polar code; lower group, upper group (of the bits); flip (of a bit) | mã phân cực; nhóm dưới, nhóm trên; lần lật |
 | source-channel code; separated codes; joint encoder, joint decoder | mã nguồn-kênh; các mã tách rời; bộ mã hóa chung, bộ giải mã chung |
+| tame density; piecewise continuous | mật độ thuần (named by the chapter); liên tục từng khúc |
+| band; water-filling; water level; dry, wet (of a channel) | dải tần; phép rót nước; mực nước; khô, ngập |
+| share of the power; fair signs; decibel | phần công suất; các dấu cân đối; đêxiben |
+| body (in space); entropy power; trapezoidal rule | vật thể; công suất entropy; công thức hình thang |
 
 Terms that the plan homes, by chapter:
 

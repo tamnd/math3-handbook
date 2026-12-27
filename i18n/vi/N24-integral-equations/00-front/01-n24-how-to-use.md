@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N24-integral-equations/00-front/01-n24-how-to-use.md
-source_hash: "1f694dcd"
+source_hash: "45a72091"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng đến.
 4. Các mục. Trong đó có các định nghĩa, các định lý với chứng minh đầy đủ, và các ví dụ tính với con số. Một chứng minh dài bắt đầu bằng kế hoạch của nó, nói bằng lời. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc. Mục cuối có từ “Liên kết” trong tiêu đề.
 5. Thuật toán. Mỗi chương có các chương trình viết bằng ngôn ngữ Go. Ví dụ là một chương trình giải bài toán Dirichlet, một chương trình tính định thức Fredholm, và một phương pháp đa cực nhanh. Các chương trình nằm trong thư mục `examples/N24` của mã nguồn cuốn sách, cùng các phép thử kiểm tra những con số trong văn bản.
-6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có các toán tử compact, định lý luân phiên Fredholm, và các toán tử Fredholm cùng chỉ số của chúng. Chúng tôi không tìm thấy trong đó thế vị lớp, toán tử tích phân kỳ dị trên một đường cong hay toán tử Toeplitz. Vì vậy phần lớn các định lý của cuốn sách này vẫn đang chờ một chứng minh trong Mathlib. Mỗi chương có một bài tập trong Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có các toán tử compact, định lý luân phiên Fredholm, và các toán tử Fredholm cùng chỉ số của chúng. Chúng tôi không tìm thấy trong đó thế vị lớp, toán tử tích phân kỳ dị trên một đường cong hay toán tử Toeplitz. Vì vậy phần lớn các định lý của cuốn sách này vẫn đang chờ một chứng minh trong Mathlib. Mỗi chương có một bài tập trong Lean. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 9. Một bản tóm tắt.

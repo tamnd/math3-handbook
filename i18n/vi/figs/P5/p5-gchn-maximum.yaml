@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-gchn-maximum.py in Vietnamese.
+alt:
+  p5-gchn-maximum: "Hai hình có trục hoành từ -3 đến 3. Bên trái: một hình chữ nhật f có chiều cao 0.29 giữa -1.73 và 1.73, và một đường cong hình chuông g có chiều cao 0.40 tại 0, thấp hơn hình chữ nhật từ khoảng 0.8 đến 1.73 ở mỗi phía. Bên phải: một đoạn nằm ngang ở độ cao 1.79 giữa -1.73 và 1.73, ghi là -log f, và một parabol ghi là -log g có điểm thấp nhất 1.33 tại 0. Parabol cắt đoạn nằm ngang ở gần -0.8 và 0.8."

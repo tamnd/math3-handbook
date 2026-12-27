@@ -1,0 +1,10 @@
+key: buhrmanfortnowthierauf1998
+type: article
+authors: [H. Buhrman, L. Fortnow, T. Thierauf]
+title: "Nonrelativizing separations"
+venue: "Proceedings of the 13th Annual IEEE Conference on Computational Complexity"
+year: 1998
+pages: 8-12
+doi: 10.1109/ccc.1998.694585
+open: false
+note: A separation of a uniform class from P/poly that does not relativize.

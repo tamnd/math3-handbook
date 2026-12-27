@@ -1,0 +1,12 @@
+key: aaronsonwigderson2009
+type: article
+authors: [Scott Aaronson, Avi Wigderson]
+title: "Algebrization: A New Barrier in Complexity Theory"
+journal: ACM Transactions on Computation Theory
+volume: 1
+number: 1
+year: 2009
+pages: 1-54
+doi: 10.1145/1490270.1490272
+open: false
+note: Defines algebrization and shows that a solution of P versus NP needs methods that do not algebrize.

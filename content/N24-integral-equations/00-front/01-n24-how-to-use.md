@@ -62,7 +62,7 @@ Each chapter has the same parts.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
 4. The sections. They have the definitions, the theorems with full proofs, and worked examples with numbers. A long proof starts with its plan in words. A box with the name "Pitfall" names an error that is easy to make. The last section has the word "Link" in its heading.
 5. Algorithms. Each chapter has programs in the language Go. Examples are a solver for the Dirichlet problem, a program for Fredholm determinants, and a fast multipole method. The programs are in the folder `examples/N24` of the source of the book, with tests that check the numbers of the text.
-6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has compact operators, the alternative of Fredholm, and Fredholm operators with their index. We found no layer potential in it, no singular integral operator on a curve and no Toeplitz operator. So most theorems of this book still wait for a proof in Mathlib. Each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean.
+6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has compact operators, the alternative of Fredholm, and Fredholm operators with their index. We found no layer potential in it, no singular integral operator on a curve and no Toeplitz operator. So most theorems of this book still wait for a proof in Mathlib. Each chapter has one exercise in Lean. F1 teaches how to read Lean, from Section 1.6 on.
 7. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 8. Notes: the history of the ideas, where they go in later mathematics, and other books.
 9. A summary.
