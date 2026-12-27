@@ -4803,6 +4803,8 @@ symbols:
         meaning: 'the matrix with the entries p^\alpha q_i, for a vector p of R^N and a vector q of R^n, as p \otimes q'
       - scope: F14
         meaning: 'the product of two objects or of two morphisms of a monoidal category'
+      - scope: P6/08-martingale-representation
+        meaning: 'the function f(s_1) \cdots f(s_n) on [0, T]^n, as f^{\otimes n}'
   - latex: '. \otimes_{.} .'
     meaning: the tensor product over the field in the subscript, as V \otimes_{\mathbb{R}} W
     concept: tensor-product
@@ -11959,6 +11961,8 @@ symbols:
     local:
       - scope: P6
         meaning: 'the σ-algebra of the events up to the time t of a filtration with the usual conditions'
+      - scope: P6/08-martingale-representation
+        meaning: 'the natural filtration \sigma(B_s : s \le t) of a Brownian motion B, as \mathcal{F}^0_t'
   - latex: '\mathcal{F}_{0+}'
     meaning: the germ σ-algebra at 0
     volume: P3

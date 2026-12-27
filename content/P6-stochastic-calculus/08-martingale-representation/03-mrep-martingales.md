@@ -7,7 +7,7 @@ A variable $F \in L^2(\mathcal{F}_T)$ and its martingale $\mathbb{E}[F \mid \mat
 ::: theorem thm:mrep-martingale (Martingales are integrals)
 Let $M$ be a martingale of $(\mathcal{F}_t)$ with càdlàg paths, or a continuous local martingale of $(\mathcal{F}_t)$. Then $M_0$ is constant almost surely, the paths of $M$ are continuous, and there is a progressive process $H$ with $\int_0^t H_s^2 \, ds < \infty$ for all $t$, almost surely, such that
 $$ M_t = M_0 + \int_0^t H_s \, dB_s \quad \text{for all } t \ge 0, \text{ almost surely}. $$ {#eq:mrep-martingale}
-The process $H$ is unique up to a set of measure $0$ for $ds \otimes \mathbb{P}$. If $\mathbb{E} M_t^2 < \infty$ for all $t$, then $\mathbb{E} \int_0^t H_s^2 \, ds = \mathbb{E} (M_t - M_0)^2$.
+The process $H$ is unique up to a set of measure $0$ for $ds \otimes \mathbb{P}$. If $M$ is a martingale with $\mathbb{E} M_t^2 < \infty$ for all $t$, then $\mathbb{E} \int_0^t H_s^2 \, ds = \mathbb{E} (M_t - M_0)^2$.
 :::
 
 This is the **martingale representation theorem**. By @thm:ctm-cadlag every martingale of $(\mathcal{F}_t)$ has a càdlàg modification, so every martingale of the Brownian filtration has a continuous modification.
@@ -15,7 +15,7 @@ This is the **martingale representation theorem**. By @thm:ctm-cadlag every mart
 ::: proof
 The variable $M_0$ is measurable for $\mathcal{F}_0$, so it is constant almost surely by @thm:mrep-ito.
 
-Step 1: $\mathbb{E} M_t^2 < \infty$ for all $t$. For each $n \ge 1$, @thm:mrep-ito gives $M_n = M_0 + \int_0^n H^n \, dB$ with $H^n \in L^2(B^n)$, since $\mathbb{E} M_n = M_0$. Both sides are martingales in $t \le n$, so $M_t = \mathbb{E}[M_n \mid \mathcal{F}_t] = M_0 + \int_0^t H^n \, dB$ almost surely for $t \le n$. The same with $n + 1$ at $t = n$ is a second representation of $M_n$, so $H^{n+1} = H^n$ on $[0, n]$ up to a null set, by uniqueness in @thm:mrep-ito. Let $H = H^n$ on $(n - 1, n]$. Then $M_t = M_0 + (H \cdot B)_t$ almost surely for each $t$. Both sides are right-continuous, and they agree at all rational $t$ at once, so they agree for all $t$. The isometry @eq:itoi-isometry gives $\mathbb{E} \int_0^t H^2 \, ds = \mathbb{E} (M_t - M_0)^2$.
+Step 1: martingales with $\mathbb{E} M_t^2 < \infty$ for all $t$. For each $n \ge 1$, @thm:mrep-ito gives $M_n = M_0 + \int_0^n H^n \, dB$ with $H^n \in L^2(B^n)$, since $\mathbb{E} M_n = M_0$. Both sides are martingales in $t \le n$, so $M_t = \mathbb{E}[M_n \mid \mathcal{F}_t] = M_0 + \int_0^t H^n \, dB$ almost surely for $t \le n$. The same with $n + 1$ at $t = n$ is a second representation of $M_n$, so $H^{n+1} = H^n$ on $[0, n]$ up to a null set, by uniqueness in @thm:mrep-ito. Let $H = H^n$ on $(n - 1, n]$. Then $M_t = M_0 + (H \cdot B)_t$ almost surely for each $t$. Both sides are right-continuous, and they agree at all rational $t$ at once, so they agree for all $t$. The isometry @eq:itoi-isometry gives $\mathbb{E} \int_0^t H^2 \, ds = \mathbb{E} (M_t - M_0)^2$.
 
 Step 2: martingales. Let $M$ be a càdlàg martingale and $T > 0$. Let $F^k = \max(-k, \min(M_T, k))$, and let $M^k_t = \mathbb{E}[F^k \mid \mathcal{F}_t]$. By @thm:ctm-cadlag and Step 1 we may take each $M^k$ continuous. The process $\lvert M^k - M \rvert$ is a right-continuous submartingale, and Doob's inequality (@prop:ctm-doob) gives, for $\lambda > 0$,
 $$ \mathbb{P} \Big( \sup_{t \le T} \lvert M^k_t - M_t \rvert \ge \lambda \Big) \le \frac{\mathbb{E} \lvert F^k - M_T \rvert}{\lambda} , $$
@@ -31,7 +31,7 @@ Let $F = \mathbf{1}_{\{B_1 > 0\}}$. For $t < 1$ write $B_1 = B_t + W$ as in Sect
 $$ M_t = \Phi \Big( \frac{B_t}{\sqrt{1 - t}} \Big) \qquad (0 \le t < 1) . $$
 The function $u(t, x) = \Phi(x/\sqrt{1 - t})$ solves @eq:itof-backward-heat on $[0, 1) \times \mathbb{R}$: with $z = x/\sqrt{1 - t}$, $\partial_t u = z \varphi(z)/(2 (1 - t))$ and $\frac12 \partial_{xx} u = -z \varphi(z)/(2 (1 - t))$. Itô's formula with time (@cor:itof-time) on $[0, t]$ gives
 $$ M_t = \frac12 + \int_0^t H_s \, dB_s , \qquad H_s = \frac{1}{\sqrt{1 - s}} \, \varphi \Big( \frac{B_s}{\sqrt{1 - s}} \Big) . $$ {#eq:mrep-digital}
-As $t \uparrow 1$, $M_t \to F$ almost surely, since $B_1 \ne 0$ almost surely, and in $L^2$, since $0 \le M_t \le 1$. By monotone convergence and the isometry, $\mathbb{E} \int_0^1 H_s^2 \, ds = \lim_t \mathbb{E} (M_t - \frac12)^2 = \mathbb{E} (F - \frac12)^2 = \frac14$. So $H \in L^2(B^1)$, and $F = \frac12 + \int_0^1 H \, dB$ is the representation of @thm:mrep-ito. @fig:mrep-martingale shows $M$ on six paths.
+As $t \uparrow 1$, $M_t \to F$ almost surely, since $B_1 \ne 0$ almost surely, and in $L^2$, since $0 \le M_t \le 1$. By monotone convergence and the isometry, $\mathbb{E} \int_0^1 H_s^2 \, ds = \lim_t \mathbb{E} (M_t - \frac12)^2 = \mathbb{E} (F - \frac12)^2 = \frac14$. So $H \in L^2(B^1)$, and since $\int_0^t H \, dB \to \int_0^1 H \, dB$ in $L^2$ by the isometry, $F = \frac12 + \int_0^1 H \, dB$ is the representation of @thm:mrep-ito. @fig:mrep-martingale shows $M$ on six paths.
 :::
 
 ::: figure fig:mrep-martingale {fig=p6-mrep-martingale width=0.95 panels=2}
@@ -43,7 +43,7 @@ $$ \mathbb{E} H_t^2 = \frac{1}{2 \pi (1 - t)} \, \mathbb{E} e^{-B_t^2/(1 - t)} =
 and $\int_0^1 dt / (2 \pi \sqrt{1 - t^2}) = \frac14$, as found above. With $200000$ values of $B_t$ from the seed $181$, the package gives $\mathbb{E} H_t^2 = 0.26539$ at $t = 0.8$, against $0.26526$ (@fig:mrep-digital).
 
 ::: figure fig:mrep-digital {fig=p6-mrep-digital width=0.95 panels=2}
-(a) The integrand of @eq:mrep-digital as a function of $x = B_t$, for $t = 0.5$, $0.9$ and $0.99$: a bump at $0$ that grows taller and thinner. (b) Its mean square $1/(2 \pi \sqrt{1 - t^2})$, which blows up at $t = 1$ but has the area $\frac14$.
+(a) The integrand of @eq:mrep-digital as a function of $x = B_t$, for $t = 0.5$, $0.9$ and $0.99$: a bump at $0$ that grows taller and thinner. (b) Its mean square $1/(2 \pi \sqrt{1 - t^2})$, which blows up at $t = 1$ but has the area $\frac14$; the shaded part, cut at $t = 0.995$, has the area $0.234$.
 :::
 
 ::: check chk:mrep-martingales

@@ -51,7 +51,7 @@ Step 4: the theorem. Let $F \in L^2(\mathcal{F}_T)$ and $S = T + 1$. By the defi
 Step 5: the filtration. The paths of $H \cdot B$ are continuous, so $\int_0^T H \, dB = \lim_k \int_0^{T - 1/k} H \, dB$ almost surely. Each term is measurable for $\mathcal{F}_{T - 1/k} \subseteq \mathcal{G}_T$, and $\mathcal{G}_T$ contains the null sets, so $F$ agrees almost surely with a variable measurable for $\mathcal{G}_T$. For $G \in \mathcal{F}_T$ and $F = \mathbf{1}_G$ this makes $G$ differ from a set of $\mathcal{G}_T$ by a null set, so $G \in \mathcal{G}_T$. Last, let $G \in \mathcal{F}_0 \subseteq \mathcal{F}_T$, and write $\mathbf{1}_G = \mathbb{P}(G) + \int_0^T H \, dB$. Conditioning on $\mathcal{F}_0$ gives $\mathbf{1}_G = \mathbb{P}(G)$ almost surely, so $\mathbb{P}(G)$ is $0$ or $1$.
 :::
 
-The proof has the shape of @fig:mrep-dense. The last statement of the theorem is the zero-one law of Blumenthal: an event decided by the path on every interval $[0, \varepsilon]$ has probability $0$ or $1$.
+The proof has the shape of @fig:mrep-dense. The last statement of the theorem is the zero-one law of Blumenthal (@thm:bpth-blumenthal), proved here again from the representation: an event decided by the path on every interval $[0, \varepsilon]$ has probability $0$ or $1$.
 
 ::: example ex:mrep-exp (The integrand of $e^{B_1}$)
 Take $S = 1$ and $f = 1$ in @eq:mrep-exponential: $e^{B_1 - 1/2} = 1 + \int_0^1 e^{B_s - s/2} \, dB_s$. Multiplied by $e^{1/2}$ this is

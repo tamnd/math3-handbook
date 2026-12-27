@@ -34,8 +34,8 @@ assert len(EDGES) == 12
 ALT = ("Two panels. The first one shows the unit square with the axes s1 and s2 and the diagonal from (0, 0) to "
        "(1, 1); the triangle above the diagonal, where s1 is less than s2, is shaded. The second one shows the unit "
        "cube in an oblique view with the axes s1, s2 and s3. Inside it a shaded tetrahedron has the corners (0, 0, "
-       "0), (0, 0, 1), (0, 1, 1) and (1, 1, 1); its edge from (0, 0, 0) to (0, 1, 1) lies on the hidden back face "
-       "and is dashed, and the cube edges at the hidden corner are dotted.")
+       "0), (0, 0, 1), (0, 1, 1) and (1, 1, 1); its edge from (0, 0, 0) to (0, 1, 1) lies on the hidden left face, "
+       "where s1 is 0, and is dashed, and the cube edges at the hidden corner are dotted.")
 
 
 @figure("p6-mrep-simplex", size=(FULL, 2.3), panels=2, share=False, aspect="equal", alt=ALT)

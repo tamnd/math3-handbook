@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.45pt" height="158.38pt" viewBox="0 0 351.45 158.38">
-<!-- figure p6-mrep-simplex from figs/P6/p6-mrep-simplex.py, function simplex; no label -->
-<metadata id="m3-figure">{"name": "p6-mrep-simplex", "source": "figs/P6/p6-mrep-simplex.py", "function": "simplex", "labels": [], "sha256": "4ba5510d8c89ec6a712b168f3853e3494d094783fdfd05335c727b71c97146a4", "alt": "Two panels. The first one shows the unit square with the axes s1 and s2 and the diagonal from (0, 0) to (1, 1); the triangle above the diagonal, where s1 is less than s2, is shaded. The second one shows the unit cube in an oblique view with the axes s1, s2 and s3. Inside it a shaded tetrahedron has the corners (0, 0, 0), (0, 0, 1), (0, 1, 1) and (1, 1, 1); its edge from (0, 0, 0) to (0, 1, 1) lies on the hidden back face and is dashed, and the cube edges at the hidden corner are dotted."}</metadata>
+<!-- figure p6-mrep-simplex from figs/P6/p6-mrep-simplex.py, function simplex; fig:mrep-simplex -->
+<metadata id="m3-figure">{"name": "p6-mrep-simplex", "source": "figs/P6/p6-mrep-simplex.py", "function": "simplex", "labels": ["fig:mrep-simplex"], "sha256": "76cd850bf0c4405f4b65e758cdeb7c47a17a78b73c616bc4e341865ddfb8a89a", "alt": "Two panels. The first one shows the unit square with the axes s1 and s2 and the diagonal from (0, 0) to (1, 1); the triangle above the diagonal, where s1 is less than s2, is shaded. The second one shows the unit cube in an oblique view with the axes s1, s2 and s3. Inside it a shaded tetrahedron has the corners (0, 0, 0), (0, 0, 1), (0, 1, 1) and (1, 1, 1); its edge from (0, 0, 0) to (0, 1, 1) lies on the hidden left face, where s1 is 0, and is dashed, and the cube edges at the hidden corner are dotted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

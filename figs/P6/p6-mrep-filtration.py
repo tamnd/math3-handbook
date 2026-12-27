@@ -34,8 +34,8 @@ def filtration(a, b):
     a.text((0.5, 0.6), "path of $B$", size="footnotesize")
     a.text((1.5, 2.0), "path of $B$", size="footnotesize")
     a.text((1.5, 0.6), "$B$ and $\\xi$", size="footnotesize")
-    a.point((1, 1.15), label="\\xi = \\pm 1", pos="above", color="series2")
-    a.arrow((1, 1.1), (1, 0.9), color="series2", width=0.5)
+    a.point((1, 1.05), label="\\xi = \\pm 1", pos="right", color="series2")
+    a.arrow((1, 1.0), (1, 0.9), color="series2", width=0.5)
     b.axes(0, 2, -1.3, 1.3, xlabel="t", ylabel="N_t", xticks=[1, 2], yticks=[-1, 1], over=0.25, origin=(0, 0),
            zero="")
     for xi, color in zip(XI, ["series1", "series2"]):

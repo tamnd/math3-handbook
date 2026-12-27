@@ -31,7 +31,7 @@ The growth of $f$ makes the derivatives under the integral dominated by $C' e^{C
 $$ \mathbb{E}[F \mid \mathcal{F}_t] = v(t, X_t) , \qquad \mathbb{E}[\partial_n f(B_{t_1}, \dots, B_{t_n}) \mid \mathcal{F}_t] = \partial_n v(t, X_t) , $$
 where $X_r = (B_{r \wedge t_1}, \dots, B_{r \wedge t_{n-1}}, B_r)$.
 
-On $[t_{n-1}, t]$ the first $n - 1$ coordinates of $X$ are constant and the last is $B$. Itô's formula with time (@cor:itof-time) and the heat equation leave
+On $[t_{n-1}, t]$ the first $n - 1$ coordinates of $X$ are constant and the last is $B$. Itô's formula with time (@cor:itof-time, for $X$ on $[0, t]$ with $t < t_n$, where $v$ is $C^{1,2}$; the integrals against $dX^i$, $i < n$, vanish on $[t_{n-1}, t]$) and the heat equation leave
 $$ v(t, X_t) = v(t_{n-1}, X_{t_{n-1}}) + \int_{t_{n-1}}^t \partial_n v(r, X_r) \, dB_r \qquad (t_{n-1} \le t < t_n) . $$
 For $r \in (t_{n-1}, t_n]$ only the last term of @eq:mrep-malliavin is present, so $\partial_n v(r, X_r) = \mathbb{E}[D_r F \mid \mathcal{F}_r]$, a continuous adapted process with $\mathbb{E} (\partial_n v(r, X_r))^2 \le \mathbb{E} (\partial_n f)^2$. Let $t \uparrow t_n$. The integrals converge in $L^2$ by the isometry. Since $v(t, \cdot) \to f$ locally uniformly and $\lvert v(t, X_t) \rvert \le C' e^{C' \sup_{r \le T} \lvert B_r \rvert}$, which lies in $L^2$ by @prop:ctm-doob, the left side converges to $F$ in $L^2$ by dominated convergence. So
 $$ F = G + \int_{t_{n-1}}^{t_n} \mathbb{E}[D_r F \mid \mathcal{F}_r] \, dB_r , \qquad G = \mathbb{E}[F \mid \mathcal{F}_{t_{n-1}}] = g(B_{t_1}, \dots, B_{t_{n-1}}) , $$

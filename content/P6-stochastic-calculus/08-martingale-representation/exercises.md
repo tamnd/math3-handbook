@@ -31,7 +31,7 @@ Show that $\int_0^1 B_s \, ds = \int_0^1 (1 - s) \, dB_s$ by the formula of Clar
 :::
 
 ::: exercise exr:mrep-exp-chaos-theta {level=2}
-Let $T > 0$ and $\theta \in \mathbb{R}$. Find the chaos expansion of $e^{\theta B_T - \theta^2 T/2}$: the functions $f_n$, the variance of each chaos, and the sum of the variances. For $\theta = T = 1$ this is @ex:mrep-exp-chaos.
+Let $T > 0$ and $\theta \in \mathbb{R}$. Find the chaos expansion of $e^{\theta B_T - \theta^2 T/2}$: the functions $f_n$, the second moment of each chaos, and the sum of the second moments. For $\theta = T = 1$ this is @ex:mrep-exp-chaos.
 :::
 
 ::: exercise exr:mrep-orthogonal {level=2}

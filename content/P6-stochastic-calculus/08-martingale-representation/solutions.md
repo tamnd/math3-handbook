@@ -71,13 +71,13 @@ $F_m$ is cylindrical with a linear $f$, and for $t \in ((j - 1)/m, j/m]$, $D_t F
 :::
 
 ::: solution exr:mrep-exp-chaos-theta
-Take $f = \theta \mathbf{1}_{[0, T]}$ in the proof of @thm:mrep-chaos: $X_T = \theta B_T$ and $V_T = \theta^2 T$. So $f_n = \theta^n \mathbf{1}_{[0, T]^n}/n!$, and $I_n(f_n) = H_n(\theta^2 T, \theta B_T)/n! = \theta^n T^{n/2} \mathrm{He}_n(B_T/\sqrt T)/n!$. The chaos of order $n$ has the variance $n! \lVert f_n \rVert^2 = (\theta^2 T)^n/n!$, and the sum is $e^{\theta^2 T} = \mathbb{E} e^{2 \theta B_T - \theta^2 T}$.
+Take $f = \theta \mathbf{1}_{[0, T]}$ in the proof of @thm:mrep-chaos: $X_T = \theta B_T$ and $V_T = \theta^2 T$. So $f_n = \theta^n \mathbf{1}_{[0, T]^n}/n!$, and $I_n(f_n) = H_n(\theta^2 T, \theta B_T)/n! = \theta^n T^{n/2} \mathrm{He}_n(B_T/\sqrt T)/n!$. The chaos of order $n$ has the second moment $n! \lVert f_n \rVert^2 = (\theta^2 T)^n/n!$, and the sum is $e^{\theta^2 T} = \mathbb{E} e^{2 \theta B_T - \theta^2 T}$.
 :::
 
 ::: solution exr:mrep-orthogonal
 For $n, m \ge 1$, @eq:mrep-hermite writes both factors as integrals, and the isometry in the form $\mathbb{E} (\int a \, dB)(\int b \, dB) = \mathbb{E} \int a b \, ds$ gives
 $$ \mathbb{E} H_n(V_t, X_t) H_m(W_t, Y_t) = n m \int_0^t \mathbb{E} \big[ H_{n-1}(V_s, X_s) H_{m-1}(W_s, Y_s) \big] f(s) g(s) \, ds . $$
-If one index is $0$ and the other is not, the mean is $0$, since an integral has mean $0$. So for $n \ne m$ the induction ends at $0$. For $n = m$ the hypothesis gives $n^2 \int_0^t (n - 1)! \, C_s^{n-1} \, dC_s = n! \, C_t^n$. Since $H_n(V_T, X_T) = I_n(f^{\otimes n})$, and the symmetrized products of indicators of cells are combinations of such $f^{\otimes n}$ by polarization, the chaoses of different orders are orthogonal.
+If one index is $0$ and the other is not, the mean is $0$, since an integral has mean $0$. So for $n \ne m$ the induction ends at $0$. For $n = m$ the hypothesis gives $n^2 \int_0^t (n - 1)! \, C_s^{n-1} \, dC_s = n! \, C_t^n$. Since $H_n(V_T, X_T) = I_n(f^{\otimes n})$, and the symmetrized products of indicators of cells are combinations of such $f^{\otimes n}$ by polarization, $\widetilde{g_1 \otimes \cdots \otimes g_n} = \frac{1}{n!\,2^n} \sum_{\varepsilon \in \{\pm 1\}^n} \varepsilon_1 \cdots \varepsilon_n (\varepsilon_1 g_1 + \dots + \varepsilon_n g_n)^{\otimes n}$, the chaoses of different orders are orthogonal.
 :::
 
 ::: solution exr:mrep-cadlag-local

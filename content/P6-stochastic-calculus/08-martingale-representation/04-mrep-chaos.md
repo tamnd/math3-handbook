@@ -103,7 +103,7 @@ The theorem and @thm:mrep-ito are two views of one fact: the integrand of $I_n(f
 ::: example ex:mrep-exp-chaos (The chaos of an exponential)
 Take $T = 1$ and $F = e^{B_1 - 1/2}$. The proof above, with $f = 1$, gives
 $$ e^{B_1 - 1/2} = \sum_{n \ge 0} \frac{\mathrm{He}_n(B_1)}{n!} , \qquad f_n = \frac{1}{n!} \mathbf{1}_{[0, 1]^n} . $$
-The chaos of order $n$ has the variance $n! \lVert f_n \rVert^2 = 1/n!$, and @eq:mrep-chaos reads $\mathbb{E} e^{2 B_1 - 1} = e = \sum_n 1/n!$. So $\operatorname{Var} F = e - 1$. Cutting the series after the order $n$ leaves the error $(\sum_{k > n} 1/k!)^{1/2}$ in $L^2$:
+The chaos of order $n$ has the second moment $n! \lVert f_n \rVert^2 = 1/n!$, and @eq:mrep-chaos reads $\mathbb{E} e^{2 B_1 - 1} = e = \sum_n 1/n!$. So $\operatorname{Var} F = e - 1$. Cutting the series after the order $n$ leaves the error $(\sum_{k > n} 1/k!)^{1/2}$ in $L^2$:
 
 | order $n$ | $\sum_{k \le n} 1/k!$ | error in $L^2$ |
 | --- | --- | --- |
@@ -116,7 +116,7 @@ A few chaoses carry almost all of $F$ (@fig:mrep-chaos). The error at the order 
 :::
 
 ::: figure fig:mrep-chaos {fig=p6-mrep-chaos width=0.95 panels=2}
-(a) The variance $1/n!$ of the chaos of order $n$ of $e^{B_1 - 1/2}$, for $n = 0, \dots, 6$. (b) The partial sums $\sum_{k \le n} 1/k!$ for $n = 0, \dots, 8$, rising to $\mathbb{E} F^2 = e$, the dashed line.
+(a) The second moment $1/n!$ of the chaos of order $n$ of $e^{B_1 - 1/2}$, its variance for $n \ge 1$, for $n = 0, \dots, 6$. (b) The partial sums $\sum_{k \le n} 1/k!$ for $n = 0, \dots, 8$, rising to $\mathbb{E} F^2 = e$, the dashed line.
 :::
 
 Volume P8 High-Dimensional Probability bounds the variables of a fixed chaos. Their moments are controlled by the variance: for $q \ge 2$, $\lVert I_n(f) \rVert_q \le (q - 1)^{n/2} \lVert I_n(f) \rVert_2$ [@nualart2006, Chapter 1]. This hypercontractivity follows from the logarithmic Sobolev inequality of @thm:lsi-gauss, and @exr:lsi-hypercontractive treats it on the hypercube. An elementary $I_2(f)$ is a quadratic form with zero diagonal in the normal variables $\Delta B_k / \sqrt{\lvert A_k \rvert}$, so @thm:rmn-hanson-wright bounds its tails. This chapter proves none of these bounds.
