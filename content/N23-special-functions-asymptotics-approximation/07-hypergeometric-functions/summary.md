@@ -12,7 +12,7 @@ title: Summary
 - The confluent functions $M$ and $U$ (@def:hygf-confluent) solve $z w'' + (c - z) w' - a w = 0$, and $M(a, c, z) = e^z M(c - a, c, -z)$ (@prop:hygf-kummer). Watson's lemma also holds with a complex exponent (@lem:hygf-watson). It gives $U \sim z^{-a} \sum \frac{(a)_n (a - c + 1)_n}{n!} (-z)^{-n}$ for $\operatorname{Re} a > 0$ and $|\arg z| \le \frac{3\pi}2 - \delta$, and $M \sim \frac{\Gamma(c)}{\Gamma(a)} e^z z^{a-c}(1 + \cdots)$ in the right half-plane (@thm:hygf-confluent-asymptotic).
 - $\frac{\Gamma(a) \Gamma(b)}{\Gamma(c)} F(a, b; c; z)$ is the integral of $\frac{\Gamma(a + s) \Gamma(b + s) \Gamma(-s)}{\Gamma(c + s)} (-z)^s$ over a path that separates the poles, divided by $2\pi i$ (@thm:hygf-barnes). The integral of a product of four gamma functions has a closed form (@thm:hygf-barnes-lemma).
 - The series ${}_pF_q$ has $p$ parameters above and $q$ below (@def:hygf-general). The sum of Pfaff and Saalschütz evaluates a finite ${}_3F_2$ at 1 if the lower parameters add up to 1 plus the sum of the upper ones (@thm:hygf-saalschutz).
-- For the computation take the least of the six arguments $z$, $1 - z$, $\frac1z$, $\frac{z}{z - 1}$, $\frac{1}{1 - z}$, $1 - \frac1z$ (@alg:hygf-choice). Near $e^{\pm i\pi/3}$ none of them is small. If a parameter difference is almost an integer, digits are lost (@pit:hygf-near-integer).
+- For the computation take, of the six arguments $z$, $1 - z$, $\frac1z$, $\frac{z}{z - 1}$, $\frac{1}{1 - z}$, $1 - \frac1z$, the one with the least absolute value (@alg:hygf-choice). Near $e^{\pm i\pi/3}$ none of them is small. If a parameter difference is almost an integer, digits are lost (@pit:hygf-near-integer).
 
 ## Symbols
 

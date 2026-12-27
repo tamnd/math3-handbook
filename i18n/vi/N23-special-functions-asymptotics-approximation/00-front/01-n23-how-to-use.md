@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N23-special-functions-asymptotics-approximation/00-front/01-n23-how-to-use.md
-source_hash: "5fdd31fe"
+source_hash: "7301fceb"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Một tổng cũng có thể che mất điều bạn muốn biết. Có 78 498 s
 Định lý Wiener, cùng định lý số nguyên tố được suy ra từ nó, là cột mốc của cuốn sách. Cả hai có chứng minh đầy đủ ở Chương 4. Xung quanh chúng là các hàm trả lời những câu hỏi loại này: hàm gamma, các hàm siêu bội, các đa thức trực giao và các hàm Bessel. Hai chương nói về các phép biến đổi, và hai chương cuối nói về xấp xỉ bằng đa thức. @fig:n23-chapter-graph cho thấy con đường.
 
 ::: figure fig:n23-chapter-graph {fig=n23-front-chapter-graph width=0.95}
-Mười ba chương của cuốn sách này, với tên ngắn, trong các khung của năm phần. Chương 4, được tô nền, chứa cột mốc. Chương này không có mũi tên, vì nó không dùng chương nào khác. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng có thể dùng các chương mà từ đó có một đường đi theo các mũi tên tới nó. Hình chỉ vẽ những mũi tên không thể thay bằng một đường đi khác theo các mũi tên. Thường thì chỉ cần vài mục của chương trước. Chẳng hạn, Chương 9 chỉ cần hai mục của Chương 8.
+Mười ba chương của cuốn sách này, với tên ngắn, trong các khung của năm phần. Chương 4, được tô nền, chứa cột mốc. Chương này không có mũi tên, vì nó không dùng chương nào khác. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng có thể dùng các chương mà từ đó có một đường đi theo các mũi tên tới nó. Hình chỉ vẽ những mũi tên không thể thay bằng một đường đi khác theo các mũi tên. Thường thì chỉ cần vài mục của chương trước. Chẳng hạn, Chương 9 chỉ cần hai mục của Chương 1.
 :::
 
 ## Vì sao nên đọc

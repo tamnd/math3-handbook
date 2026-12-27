@@ -1,0 +1,11 @@
+# The labels of figs/F13/f13-focl-growth.py in Vietnamese.
+'cut rank 3': 'hạng cắt 3'
+'cut rank 2': 'hạng cắt 2'
+'cut rank 1': 'hạng cắt 1'
+'cut rank 0': 'hạng cắt 0'
+'number of': 'số lần'
+'logarithms': 'lấy lôgarit'
+'down to 1': 'để xuống tới 1'
+'each step removes the cuts of the largest rank': 'mỗi bước khử các phép cắt có hạng lớn nhất'
+alt:
+  f13-focl-growth: "Bốn cột, mỗi cột cao hơn cột trước một đơn vị. Các cột ứng với hạng cắt 3, 2, 1 và 0. Ở trên các cột là các cận cho chiều cao: 4, 16, 65536 và 2 lũy thừa 65536. Trục ở bên trái đếm số lần phải lấy lôgarit cơ số 2 cho đến khi giá trị bằng 1: 2, 3, 4 và 5 lần."

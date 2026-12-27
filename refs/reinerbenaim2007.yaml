@@ -1,0 +1,12 @@
+key: reinerbenaim2007
+type: article
+authors: [Anat Reiner-Benaim]
+title: "FDR control by the BH procedure for two-sided correlated tests with implications to gene expression data analysis"
+journal: Biometrical Journal
+volume: 49
+number: 1
+year: 2007
+pages: 107-126
+doi: 10.1002/bimj.200510313
+open: false
+note: "Studies the false discovery rate of the rule for two-sided tests of correlated variables and gives upper bounds."

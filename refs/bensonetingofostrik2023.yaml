@@ -1,0 +1,13 @@
+key: bensonetingofostrik2023
+type: article
+authors: [Dave Benson, Pavel Etingof, Victor Ostrik]
+title: New incompressible symmetric tensor categories in positive characteristic
+journal: Duke Mathematical Journal
+volume: 172
+number: 1
+year: 2023
+pages: 105-200
+doi: 10.1215/00127094-2022-0030
+arxiv: "2003.10499"
+open: true
+note: Builds the higher Verlinde categories for the powers of p. Conjecture 1.4 says that each symmetric tensor category of moderate growth has a functor to their union.
