@@ -4,7 +4,7 @@ title: Quantifier elimination
 
 For which numbers $b$ and $c$ does the equation $x^2 + bx + c = 0$ have a solution? The points $(b, c, x)$ that satisfy the equation form a surface over the plane of $b$ and $c$. A point $(b, c)$ of the plane belongs to the answer if some point of the surface lies above or below it. So the answer is the shadow of the surface, and @fig:qelm-opening shows it over the real numbers.
 
-::: figure fig:qelm-opening {fig=f8-qelm-opening width=0.95}
+::: figure fig:qelm-opening {fig=f8-qelm-opening width=0.68}
 The surface $x^2 + bx + c = 0$ over the real numbers, and its shadow on the plane of $b$ and $c$. The surface has a fold, and the shadow ends at the curve $b^2 = 4c$ under the fold. The picture shows a bounded part of the surface, and it leaves out the axis of $x$.
 :::
 

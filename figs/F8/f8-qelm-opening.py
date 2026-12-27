@@ -10,7 +10,7 @@ from math import sqrt
 
 from mhb.figlib import FULL, Camera, figure, tint
 
-B, LOW, H, FLOOR = 2.0, -2.0, 0.56, -5.2
+B, LOW, H, FLOOR = 2.0, -2.0, 0.56, -5.8
 WIDE, AT = 1.55, -1.5
 CAM = Camera(azimuth=24.0, elevation=24.0)
 NB, NX = 16, 24
@@ -49,7 +49,7 @@ ALT = ("A curved sheet like a tunnel lies over a flat rectangle, the plane of b 
        "the sheet twice.")
 
 
-@figure("f8-qelm-opening", size=(FULL * 0.9, 3.0), alt=ALT)
+@figure("f8-qelm-opening", size=(FULL * 0.68, 3.1), alt=ALT)
 def opening(c):
     def F(b, k):
         return P(b, k, FLOOR)
@@ -82,7 +82,7 @@ def opening(c):
         c.point(P(B, AT, x), r=1.8)
     c.segment(P(B, AT, roots(B, AT)[0]), P(B, AT, roots(B, AT)[1]), color="muted", width=0.5, dash="dashed")
     c.point(F(B, AT), r=1.8)
-    c.label(F(0.2, 0.0), "b^2 = 4c", pos="right", size="small", gap=5, color="accent")
+    c.label(F(-0.1, 0.98), "b^2 = 4c", pos="center", size="small", color="accent")
     c.text(F(0.1, -0.85), "the shadow", size="small", color="accent")
     c.text(P(*on(0.0, 0)), "the fold", pos="right", size="small", gap=6, color="accent")
     c.text(P(*on(0.4, 1)), "the surface", pos="left", size="small", gap=6)
