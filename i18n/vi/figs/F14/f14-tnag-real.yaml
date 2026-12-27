@@ -1,0 +1,5 @@
+# The labels of figs/F14/f14-tnag-real.py in Vietnamese.
+'$\text{degree } 0, \quad J^2 = 1$': '$\text{bậc } 0, \quad J^2 = 1$'
+'$\text{degree } 1, \quad J^2 = -1$': '$\text{bậc } 1, \quad J^2 = -1$'
+alt:
+  f14-tnag-real: "Bên trái, với tên bậc 0: một mặt phẳng với một đường thẳng nằm ngang gồm các vectơ thỏa mãn Jv = v. Một điểm z ở phía trên đường thẳng và một điểm Jz ở phía dưới là ảnh phản chiếu của nhau, và một mũi tên hai đầu nối hai điểm này. Bên phải, với tên bậc 1: bốn điểm trên một đường tròn, v ở bên phải, Jv ở trên, -v ở bên trái và -Jv ở dưới. Các mũi tên J đi từ mỗi điểm đến điểm tiếp theo quanh đường tròn. Một đường thẳng nằm ngang qua v và -v có tên là C v, và một đường thẳng đứng qua Jv và -Jv có tên là C Jv."
