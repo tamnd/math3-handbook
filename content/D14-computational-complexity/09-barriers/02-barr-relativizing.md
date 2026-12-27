@@ -73,7 +73,7 @@ A theorem with "no" is not weaker. It is the kind of theorem that a proof of $\m
 Two theorems are not in the table, because an oracle has no place in them. The tree evaluation problem of @thm:spcx-cook-mertz is one fixed problem, and its machine needs no questions. @thm:ckts-barrington turns formulas into programs, and with gates for $A$ it would first need a definition of a program with questions.
 
 ::: pitfall pit:barr-fixed-set (The wording counts)
-"$\mathrm{SAT}$ is NP-complete" fails with some oracles because $\mathrm{SAT}$ is a fixed set. "$\mathrm{NP}$ has a complete set" holds with every oracle. A complete set of $\mathrm{NP}^A$ contains the triples of a code of a machine, an input $x$ and a word $1^t$ such that the machine with the oracle $A$ accepts $x$ on a path of at most $t$ steps.
+"$\mathrm{SAT}$ is NP-complete" fails with some oracles because $\mathrm{SAT}$ is a fixed set. "$\mathrm{NP}$ has a complete set" holds with every oracle. The elements of a complete set of $\mathrm{NP}^A$ are triples: the code of a machine, an input $x$ and a word $1^t$. The machine with the oracle $A$ must accept $x$ on a path of at most $t$ steps.
 :::
 
 ::: check chk:barr-relativizing

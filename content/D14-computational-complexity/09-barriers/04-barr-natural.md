@@ -32,7 +32,7 @@ Let $\mu$ give each Boolean function of $n$ variables a number with $\mu(f \oplu
 The functions form pairs $\{ f, f \oplus h \}$. The sum of the two functions of a pair is $h$. So they cannot both have $\mu \leq s$.
 :::
 
-The size is such a number $\mu$. So a proof that bounds a number of this kind from below for one $h$ bounds it for half of all functions.
+The size is such a number $\mu$. So a proof that finds a large value of $\mu$ for one $h$ finds large values for half of all functions.
 
 ## Two properties
 
@@ -57,7 +57,7 @@ Consider disjunctions of conjunctions of variables and negations. A *subcube* of
 *Constructive.* A machine goes through all $3^n$ subcubes and looks at no more than $2^n$ entries for each. This takes time $2^{O(n)}$.
 :::
 
-A. A. Razborov and S. Rudich introduced natural proofs in 1994. They showed that the proofs of lower bounds known then, except those for circuits without negations, fall within their definition [@razborovrudich1997]. For the parity and $\mathrm{AC}^0$ (@thm:ckts-parity) this is @exr:barr-parity.
+A. A. Razborov and S. Rudich introduced natural proofs in 1994. They showed that the proofs of lower bounds known then, except those for circuits without negations, fall within their definition [@razborovrudich1997].
 
 ::: check chk:barr-natural
 1. Is the property "$f$ is the parity" constructive? Is it large?

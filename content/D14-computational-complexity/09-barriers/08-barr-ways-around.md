@@ -42,7 +42,7 @@ A proof of $\mathrm{P} = \mathrm{NP}$ has tests as well. With the set $B$ of @th
 "A set in $\mathrm{NP}$ needs a guess. A deterministic machine in polynomial time visits only polynomially many configurations, but there are $2^{p(n)}$ guesses. So it misses the right guess for some input, and $\mathrm{P} \neq \mathrm{NP}$." With the oracle $\mathrm{TQBF}$ each sentence sounds as true as before, but the result is false. The line that fails is "it misses the right guess". It assumes that a machine must visit a guess to know about it. One question to $\mathrm{TQBF}$ speaks about all guesses at once, and perhaps a clever algorithm does so too.
 :::
 
-A proof that passes all tests can still be wrong. The tests only find a certain kind of error, but they find it fast.
+A proof that passes all tests can still be wrong. The tests find only some errors, but they find them fast.
 
 ::: check chk:barr-ways-around
 1. The proof of @cor:ckts-meyer shows: if $\mathrm{P} = \mathrm{NP}$, then $\mathrm{EXP} \not\subseteq \mathrm{P/poly}$. Does this statement hold with every oracle?

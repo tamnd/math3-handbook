@@ -3895,6 +3895,8 @@ symbols:
       - scope: G12/02-exponential-map
         meaning: 'the part of degree n of the series X * Y'
   # P1 Probability, Chapter 12
+      - scope: D14/09-barriers
+        meaning: the event that a random oracle has no witness of length n
   - latex: 'P(.)'
     meaning: the transition probability P(i, j) of a Markov chain, the probability of a step from state i to state j
     concept: transition-matrix
@@ -17116,6 +17118,26 @@ symbols:
   - latex: '\mathrm{BQP}^A'
     meaning: the class \mathrm{BQP} for circuits with questions to A
     concept: quantum-query
+    volume: D14
+  # D14 Computational Complexity, Chapter 9
+  - latex: 'S^A'
+    meaning: the statement S with the oracle A for all machines and circuits
+    concept: relativizing-proof
+    volume: D14
+  - latex: 'f_y'
+    meaning: the function of a function family with the key y
+    concept: pseudorandom-circuit-family
+    volume: D14
+  - latex: '\mathrm{MCSP}'
+    meaning: the pairs of a truth table and a bound s for the size
+    concept: circuit-minimization-problem
+    volume: D14
+  - latex: '\tilde A_{n, K}'
+    meaning: the polynomial in n variables over the finite field K that extends the oracle A
+    concept: low-degree-extension
+    volume: D14
+  - latex: '\mathrm{ACC}^0'
+    meaning: the sets with circuits of polynomial size and constant depth with gates \mathrm{MOD}_m
     volume: D14
   # D7 Extremal Combinatorics, Chapter 12
   - latex: 'd_{\mathcal{H}}(.)'

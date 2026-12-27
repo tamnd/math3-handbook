@@ -21,7 +21,7 @@ There are many such extensions. The polynomials for different $n$ and $K$ have n
 
 One extension is the simplest. For $w \in \{0, 1\}^n$ let
 $$ \delta_w(x) = \prod_{w_i = 1} x_i \prod_{w_i = 0} (1 - x_i) , \qquad \tilde A_{n,K}(x) = \sum_{w \in A, \, |w| = n} \delta_w(x) . $$ {#eq:barr-multilinear}
-The polynomial $\delta_w$ is $1$ at $w$ and $0$ at all other words. All these polynomials are *multilinear*: the degree in each variable is at most $1$. A multilinear polynomial is fixed by its values at the $2^n$ words (@exr:barr-unique).
+The polynomial $\delta_w$ is $1$ at $w$ and $0$ at all other words. All these polynomials are *multilinear*: the degree in each variable is at most $1$. A multilinear polynomial is fixed by its values at the $2^n$ words. In fact each choice of values comes from a sum of the $\delta_w$, and the space of multilinear polynomials has the dimension $2^n$, one for each product of different variables. So the map to the values is onto and between spaces of equal dimension, and it is a bijection.
 
 ::: example ex:barr-five (Two bits over the field with five elements)
 Let $f$ have the values $f_{00}, f_{01}, f_{10}, f_{11} \in \mathbb{F}_5$ at the four words. The multilinear extension $q$ is
@@ -63,11 +63,11 @@ Only one side may ask the polynomial. It is the side that makes the statement ea
 The proof of Baker, Gill and Solovay hides a word that the machine did not ask. Now the machine asks points anywhere in $K^n$, and each value depends on the whole polynomial. The next lemma still hides a word. It is a count of dimensions.
 
 ::: lemma lem:barr-hide (A word hidden from all fields) {lean="none: linear algebra over many fields at once; the parts are in Mathlib"}
-Let $n \geq 1$. For each field $K$ let $Q_K \subseteq K^n$ be a finite set, and let all these sets together have fewer than $2^n$ elements. Then there is one word $w \in \{0, 1\}^n$ such that for each $K$ some polynomial $r_K$ over $K$ has these properties: its degree in each variable is at most $2$, it is $1$ at $w$ and $0$ at all other words, and it is $0$ on $Q_K$.
+Let $n \geq 1$. For each field $K$ let $Q_K \subseteq K^n$ be a finite set, and let all these sets together have fewer than $2^n$ elements. Then there is one word $w \in \{0, 1\}^n$ with the following property for all $K$ at the same time. Some polynomial $r_K$ over $K$ of degree at most $2$ in each variable is $1$ at $w$, is $0$ at all other words, and is $0$ on $Q_K$.
 :::
 
 ::: proof
-Fix $K$. The multilinear polynomials form a space of dimension $2^n$, and they correspond to their values at the words (@exr:barr-unique). Let $U_K$ be the subspace of those that are $0$ on $Q_K$. Each point gives one linear equation, so $\dim U_K \geq 2^n - |Q_K|$.
+Fix $K$. The multilinear polynomials form a space of dimension $2^n$, and they correspond to their values at the words, as we saw above. Let $U_K$ be the subspace of those that are $0$ on $Q_K$. Each point gives one linear equation, so $\dim U_K \geq 2^n - |Q_K|$.
 
 Let $Z_K$ be the set of words at which *all* polynomials of $U_K$ are $0$. An element of $U_K$ is fixed by its values at the other words, so $\dim U_K \leq 2^n - |Z_K|$. Together $|Z_K| \leq |Q_K|$.
 

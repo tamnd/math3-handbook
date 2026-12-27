@@ -5,10 +5,10 @@ title: The size of the smallest circuit
 The counting property of @sec:barr-natural asks if a function needs many gates. This is a computational problem of its own.
 
 ::: definition def:barr-mcsp (Minimum circuit size problem) {lean="none: Mathlib has no Boolean circuits"}
-The [[circuit-minimization-problem|**minimum circuit size problem**]] $\mathrm{MCSP}$ is the set of all pairs $\langle T, s \rangle$ such that $T$ is a word of length $2^n$ with $n \geq 1$, $s \geq 0$ is a number in binary, and the function with the truth table $T$ has size at most $s$.
+The [[circuit-minimization-problem|**minimum circuit size problem**]] $\mathrm{MCSP}$ is a set of pairs $\langle T, s \rangle$. Here $T$ is a word of length $2^n$ with $n \geq 1$, and $s \geq 0$ is a number in binary. The pair is in $\mathrm{MCSP}$ if the function with the truth table $T$ has size at most $s$.
 :::
 
-The input has length at least $N = 2^n$, since the table is a part of it. A circuit is a certificate, and it is short: by @prop:ckts-upper each function has size at most $13 \cdot 2^n / n$. So $\mathrm{MCSP} \in \mathrm{NP}$ (@exr:barr-mcsp-np). With a circuit in place of the table the question would be another one, with a much shorter input.
+The input has length at least $N = 2^n$, since the table is a part of it. A circuit is a certificate, and it is short: by @prop:ckts-upper each function has size at most $13 \cdot 2^n / n$. So $\mathrm{MCSP} \in \mathrm{NP}$: a machine guesses a circuit with at most $\min(s, 13 \cdot 2^n / n)$ gates and compares its values at all $2^n$ words with the table. With a circuit in place of the table the question would be another one, with a much shorter input.
 
 ::: example ex:barr-table (A table of length 16)
 Let $T = 0001\,0001\,0001\,1110$, so $n = 4$. The table belongs to $x_1 x_2 \oplus x_3 x_4$: its four blocks are the values of $(x_1, x_2)$, and only the last block, with $x_1 x_2 = 1$, is negated. Three gates are enough. Two are not, because the function depends on all four variables (@exr:ckts-all-variables). So $\langle T, 3 \rangle \in \mathrm{MCSP}$ and $\langle T, 2 \rangle \notin \mathrm{MCSP}$.
