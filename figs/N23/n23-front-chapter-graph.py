@@ -45,7 +45,7 @@ SEC_USES = {
     (2, 7): [], (2, 8): [], (2, 9): [(2, 4)], (2, 10): [],
     (3, 1): [], (3, 2): [], (3, 3): [(3, 2)], (3, 4): [(3, 2)], (3, 5): [(3, 2)], (3, 6): [(3, 2)],
     (3, 7): [(3, 2)], (3, 8): [(3, 2), (3, 3)], (3, 9): [(2, 3), (3, 3), (3, 7)], (3, 10): [],
-    (4, 1): [], (4, 2): [], (4, 3): [(4, 2)], (4, 4): [], (4, 5): [(4, 2), (4, 4)], (4, 6): [(4, 5)],
+    (4, 1): [], (4, 2): [], (4, 3): [(4, 2)], (4, 4): [], (4, 5): [(4, 2), (4, 4)], (4, 6): [(4, 1), (4, 2), (4, 3), (4, 5)],
     (4, 7): [(4, 5)], (4, 8): [(4, 4), (4, 5)], (4, 9): [(4, 7)], (4, 10): [],
     (5, 1): [], (5, 2): [], (5, 3): [(5, 2)], (5, 4): [(5, 2)], (5, 5): [(1, 3), (5, 2)], (5, 6): [(1, 7), (5, 5)],
     (5, 7): [(5, 2)], (5, 8): [(1, 3), (5, 2)], (5, 9): [(5, 2)], (5, 10): [],
@@ -98,8 +98,8 @@ def sections(*ranges):
     return {(c, s) for c, a, b in ranges for s in range(a, b + 1)}
 
 
-# The reading paths of the front matter contain every section that their sections use. Section 10.1 is the one opening
-# with a definition that later sections use.
+# The reading paths of the front matter contain every section that their sections use. Section 10.1 has a
+# definition that later sections use. A path does not hold Section 4.1, whose formula only Section 4.6 uses.
 PATHS = {
     "milestone": sections((4, 2, 2), (4, 4, 5), (4, 7, 7)),
     "prime numbers twice": sections((4, 2, 2), (4, 4, 5), (4, 7, 9)),

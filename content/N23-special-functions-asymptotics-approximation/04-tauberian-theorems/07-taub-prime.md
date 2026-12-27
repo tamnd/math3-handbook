@@ -10,7 +10,7 @@ On the other side $T(x) = \sum_{m \le x} \ln m$ is close to an integral. For $N 
 $$ |T(x) - (x \ln x - x + 1)| \le \ln x , \qquad x \ge 1 . $$ {#eq:taub-factorial-size}
 The two equations prove @eq:taub-factorial-mean. The first use of @eq:taub-factorial-identity is a bound for $\psi$.
 
-::: lemma lem:taub-chebyshev (Chebyshev's bound) {lean="Chebyshev.psi_le_const_mul_self"}
+::: lemma lem:taub-chebyshev (Chebyshev's bound) {lean="none: Mathlib has the lemma as Chebyshev.psi_le_const_mul_self; the tie comes with the Lean file of the volume"}
 For all $x > 0$ we have $\psi(x) \le 3x$.
 :::
 
@@ -117,7 +117,7 @@ for i := 1; i < n; i++ {
 
 ## The theorem
 
-::: theorem thm:taub-prime-number (Prime number theorem) {lean="Chebyshev.tendsto_psi_div_atTop"}
+::: theorem thm:taub-prime-number (Prime number theorem) {lean="none: Mathlib has the theorem as Chebyshev.tendsto_psi_div_atTop; the tie comes with the Lean file of the volume"}
 As $x \to \infty$,
 $$ \frac{\psi(x)}{x} \to 1 \qquad \text{and} \qquad \frac{\pi(x) \ln x}{x} \to 1 . $$
 :::
