@@ -5786,6 +5786,10 @@ Words that need a choice:
 | normed ring; trace ideal; sine kernel | vành định chuẩn; iđêan vết; nhân sin |
 | random walk; waveguide; photonic crystal; conductivity | bước đi ngẫu nhiên; ống dẫn sóng; tinh thể quang tử; độ dẫn điện |
 | trapezoid rule; Gauss rule | công thức hình thang; công thức Gauss, as in C1 |
+| pure tone; string | âm đơn; sợi dây |
+| convergent sequence of rules; rectangle rule | dãy công thức cầu phương hội tụ; công thức hình chữ nhật |
+| kernel that is cut off (at a bound) | nhân được cắt cụt |
+| generalized eigenvector; unitarily similar | vectơ riêng suy rộng; đồng dạng unita |
 | short name of Chapter 9 in the chapter graph (Half-line) | Nửa trục, only in that box; nửa đường thẳng in the text |
 
 Terms that the plan homes, by chapter:
