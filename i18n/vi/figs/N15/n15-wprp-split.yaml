@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-wprp-split.py in Vietnamese.
+'(a)~the whole curve': '(a)~toàn bộ đường cong'
+'(b)~the square around 0': '(b)~hình vuông quanh 0'
+alt:
+  n15-wprp-split: "Hai hình. Bên trái: một đường cong đến từ phía dưới bên phải, đi qua 0, tạo thành một vòng kín tới -1 trên trục z, lại đi qua 0 và rời đi lên phía trên bên phải. Một hình vuông nhỏ nằm quanh 0. Bên phải: hình vuông được phóng to. Hai nhánh hơi cong cắt nhau tại 0, gần hai đường thẳng nét đứt là các tiếp tuyến w = z và w = -z."

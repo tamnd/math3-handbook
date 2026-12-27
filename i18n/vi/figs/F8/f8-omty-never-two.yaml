@@ -1,0 +1,9 @@
+# The labels of figs/F8/f8-omty-never-two.py in Vietnamese.
+'$\text{prime}$': '$\text{nguyên tố}$'
+'$\text{omits } p$': '$\text{bỏ qua } p$'
+'$\text{prime over } a$': '$\text{nguyên tố trên } a$'
+'$\text{omits } q$': '$\text{bỏ qua } q$'
+'$\text{saturated}$': '$\text{bão hòa}$'
+'$\text{realizes } p, q$': '$\text{thực hiện } p, q$'
+alt:
+  f8-omty-never-two: "Ba khung nằm trên một hàng, nối với nhau bằng các mũi tên từ trái sang phải. Khung bên trái là mô hình nguyên tố M, mô hình này bỏ qua kiểu p. Khung ở giữa là mô hình K, nguyên tố trên một bộ a thực hiện p; mô hình này bỏ qua một kiểu q trên a. Khung bên phải là mô hình bão hòa N, mô hình này thực hiện p và q."

@@ -1,0 +1,12 @@
+key: traubvygenzenklusen2020
+type: inproceedings
+authors: [Vera Traub, Jens Vygen, Rico Zenklusen]
+title: "Reducing path TSP to TSP"
+venue: "Proceedings of the 52nd Annual ACM SIGACT Symposium on Theory of Computing (STOC 2020)"
+publisher: ACM
+year: 2020
+pages: "14-27"
+doi: 10.1145/3357713.3384256
+arxiv: "1907.10376"
+open: true
+note: "An algorithm with the ratio α for tours gives one with the ratio α + ε for paths."

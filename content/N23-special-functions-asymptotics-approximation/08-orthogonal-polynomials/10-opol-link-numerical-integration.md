@@ -26,7 +26,7 @@ $$ 2.3503369 \le \int_{-1}^1 e^x \, dx \le 2.3513512 . $$
 The true value is $2.3504024$. With the node $-1$ in place of 1 the Radau rule gives $2.3495063$. This is a lower bound, because then the factor is $x + 1 \ge 0$, and the Gauss rule with 3 nodes is better.
 :::
 
-How should one choose? For a smooth function and a cheap rule, take the Gauss rule or the rule of Clenshaw and Curtis, and double $n$ until two values agree. For a function with a singular factor at the ends, take the Gauss rule of this factor. For a function with a peak at an unknown place, take adaptive quadrature.
+How should one choose? For a smooth function, if you need a cheap rule, take the Gauss rule or the rule of Clenshaw and Curtis, and double $n$ until two values agree. For a function with a singular factor at the ends, take the Gauss rule of this factor. For a function with a peak at an unknown place, take adaptive quadrature.
 
 ::: check chk:opol-link-numerical-integration
 1. Which numbers $\alpha_k$ and $\beta_k$ does C1 have for the Legendre weight?

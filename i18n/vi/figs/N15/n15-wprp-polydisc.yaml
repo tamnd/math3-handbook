@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-wprp-polydisc.py in Vietnamese.
+'no zeros': 'không có không điểm'
+'zeros': 'các không điểm'
+alt:
+  n15-wprp-polydisc: "Một hình chữ nhật trên một trục ngang ghi độ lớn của z' đến r và một trục đứng ghi độ lớn của z_n đến rho. Cạnh trên được vẽ bằng nét đậm, với dòng chữ “không có không điểm”. Một dải được tô màu bắt đầu ở góc dưới bên trái 0, đi lên về phía phải, và kết thúc ở cạnh bên phải, phía dưới cạnh nét đậm."

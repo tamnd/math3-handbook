@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-wprp-zeros.py in Vietnamese.
+'(a)~24 values of $z$': '(a)~24 giá trị của $z$'
+'(b)~two zeros $w$ for each $z$': '(b)~hai không điểm $w$ với mỗi $z$'
+alt:
+  n15-wprp-zeros: "Hai hình. Bên trái: 24 điểm z trên đường tròn bán kính 0.25, gồm một chấm lớn ở bên phải tại 0.25, một vòng tròn nhỏ ở bên trái tại -0.25, và các chấm nhỏ. Bên phải: đường tròn đơn vị của mặt phẳng w, và bên trong nó có 48 điểm trên một đường cong hình bầu dục quanh 0. Hai vòng tròn nhỏ nằm trên trục thực, trong đó vòng bên trái ở xa 0 hơn, và hai chấm lớn nằm gần trục ảo, một ở phía trên và một ở phía dưới."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.51pt" height="140.73pt" viewBox="0 0 377.51 140.73">
-<!-- figure p7-brvm-wrong-model from figs/P7/p7-brvm-wrong-model.py, function wrong_model; no label -->
-<metadata id="m3-figure">{"name": "p7-brvm-wrong-model", "source": "figs/P7/p7-brvm-wrong-model.py", "function": "wrong_model", "labels": [], "sha256": "c439e668b1350963f1d5f9d15cfd0578d70937942d87a6f6ff7eaa7ed84794f3", "alt": "Mỗi khung có hai mươi khoảng nằm ngang, khoảng này trên khoảng kia, với một chấm ở tâm và một đường thẳng đứng tại 0. (a) Các khoảng ngắn, và bảy khoảng trong số đó có nét đứt và không chạm đường thẳng. (b) Các khoảng có cùng tâm và dài gấp đôi, và một khoảng có nét đứt."}</metadata>
+<!-- figure p7-brvm-wrong-model from figs/P7/p7-brvm-wrong-model.py, function wrong_model; fig:brvm-wrong-model -->
+<metadata id="m3-figure">{"name": "p7-brvm-wrong-model", "source": "figs/P7/p7-brvm-wrong-model.py", "function": "wrong_model", "labels": ["fig:brvm-wrong-model"], "sha256": "599be73a19a40b796f41b9fe67bb4492c16492bd8ae381d268e18118993871e9", "alt": "Mỗi khung có hai mươi khoảng nằm ngang, khoảng này trên khoảng kia, với một chấm ở tâm và một đường thẳng đứng tại 0. (a) Các khoảng ngắn, và bảy khoảng trong số đó có nét đứt và không chạm đường thẳng. (b) Các khoảng có cùng tâm và dài gấp đôi, và một khoảng có nét đứt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

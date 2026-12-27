@@ -1,0 +1,3 @@
+# The alt text of figs/F8/f8-acfm-opening.py in Vietnamese.
+alt:
+  f8-acfm-opening: "Hệ trục với x từ -2 đến 4. Hai parabol có bề lõm hướng lên. Parabol thứ nhất, y = x^2 - 3x + 2, cắt trục x tại 1 và 2. Parabol thứ hai, vẽ nét đứt, y = x^2 - x - 2, cắt trục x tại -1 và 2. Điểm chung (2, 0) là một điểm đặc; các nghiệm khác là các vòng tròn rỗng."

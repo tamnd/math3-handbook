@@ -1,0 +1,8 @@
+# The labels of figs/F13/f13-gent-names.py in Vietnamese.
+'repetition': 'phép lặp'
+'cut on $X(3)$': 'phép cắt trên $X(3)$'
+'axiom': 'tiên đề'
+'exists, number 2': 'tồn tại, số 2'
+'$\mathsf{I}_C^3(\mathsf{E}(\text{tooth } 3))$': '$\mathsf{I}_C^3(\mathsf{E}(\text{răng số } 3))$'
+alt:
+  f13-gent-names: "Năm khung trong một cây mọc từ dưới lên trên. Ở dưới cùng: E h, phép lặp, omega lũy thừa omega + 1, với cả omega + 1 ở số mũ. Ở trên khung này: R C của E Comb(X) và E Ex 3 của Id(X(3)), phép cắt trên X(3), omega lũy thừa omega, cộng omega. Ở trên khung ấy có hai khung. Bên trái: I C 3 của E Comb(X), phép lặp, omega lũy thừa omega. Bên phải: R C của E Comb(X) và E Id(X(3)), tiên đề, omega lũy thừa omega, cộng 1. Ở trên khung bên trái: I C 3 của E của răng số 3, “tồn tại” với số 2, omega lũy thừa 6."

@@ -78,7 +78,7 @@ The remainder is $r = z^2 + z^3 - (2z^2 + z^3)w$.
 ::: solution exr:wprp-cubic-discriminant
 The coefficients are $a_1 = 0$, $a_2 = a$ and $a_3 = b$. Newton's formulas give $s_1 = 0$, $s_2 = -2a$ and $s_3 = -3b$. From $w_i^4 = -aw_i^2 - bw_i$ we get $s_4 = -as_2 - bs_1 = 2a^2$. With $s_0 = 3$ the determinant is
 $$ \begin{vmatrix} 3 & 0 & -2a \\ 0 & -2a & -3b \\ -2a & -3b & 2a^2 \end{vmatrix} = 3(-4a^3 - 9b^2) + 8a^3 = -4a^3 - 27b^2 . $$
-If this germ in $\mathcal{O}_1$ is not $0$, then it has no zeros for small $z \ne 0$, and there the three zeros are different. The exception is $4a^3 = -27b^2$. Then $3 \operatorname{ord} a = 2 \operatorname{ord} b$ or $a = b = 0$, so $\operatorname{ord} a$ is even. Hence $a = -3c^2$ with $c \in \mathcal{O}_1$, and $b^2 = 4c^6$. We choose the sign of $c$ with $b = 2c^3$. So the exceptions are the polynomials $(w - c)^2(w + 2c)$ with $c \in \mathcal{O}_1$ and $c(0) = 0$.
+If this germ in $\mathcal{O}_1$ is not $0$, then it has no zeros for small $z \ne 0$, and there the three zeros are different. The exception is $4a^3 = -27b^2$. If $a = b = 0$, take $c = 0$. Otherwise $3 \operatorname{ord} a = 2 \operatorname{ord} b$, so $\operatorname{ord} a$ is even. Hence $a = -3c^2$ with $c \in \mathcal{O}_1$, and $b^2 = 4c^6$. We choose the sign of $c$ with $b = 2c^3$. So the exceptions are the polynomials $(w - c)^2(w + 2c)$ with $c \in \mathcal{O}_1$ and $c(0) = 0$.
 :::
 
 ::: solution exr:wprp-principal

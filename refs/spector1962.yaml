@@ -1,0 +1,13 @@
+key: spector1962
+type: incollection
+authors: [Clifford Spector]
+title: "Provably recursive functionals of analysis: a consistency proof of analysis by an extension of principles formulated in current intuitionistic mathematics"
+booktitle: Recursive Function Theory
+series: Proceedings of Symposia in Pure Mathematics
+volume: 5
+publisher: American Mathematical Society
+year: 1962
+pages: 1-27
+doi: 10.1090/pspum/005/0154801
+open: false
+note: Extends the Dialectica interpretation to analysis with a new recursion, bar recursion.

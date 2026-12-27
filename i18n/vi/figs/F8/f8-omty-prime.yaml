@@ -1,0 +1,4 @@
+# The labels of figs/F8/f8-omty-prime.py in Vietnamese.
+'prime model': 'mô hình nguyên tố'
+alt:
+  f8-omty-prime: "Bên trái là một khung chứa bao đóng đại số của trường các số hữu tỉ. Ba mũi tên đi từ khung này đến ba khung ở bên phải: bao đóng đại số của Q(t), trường các số phức, và bao đóng đại số của Q(t_1, t_2). Mỗi mũi tên là một phép nhúng sơ cấp."

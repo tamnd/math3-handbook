@@ -3,7 +3,7 @@ title: Hàm đặc biệt, tiệm cận và xấp xỉ
 slug: special-functions-asymptotics-approximation
 level: graduate
 year: 5
-budget: 670
+budget: 685
 prerequisites: [N4, N8]
 lean_lib: N23
 chapters:
@@ -18,9 +18,9 @@ chapters:
   - 09-bessel-functions
   - 10-laplace-transform
   - 11-mellin-and-hankel
-  - 12-best-approximation
+  - 12-best-uniform-approximation
   - 13-jackson-and-bernstein
 source: content/N23-special-functions-asymptotics-approximation/volume.yaml
-source_hash: "f43ef1c7"
+source_hash: "3c16be08"
 translator: agent
 reviewed_by: ""

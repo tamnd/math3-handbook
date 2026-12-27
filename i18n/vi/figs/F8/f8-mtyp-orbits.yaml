@@ -1,0 +1,5 @@
+# The labels of figs/F8/f8-mtyp-orbits.py in Vietnamese.
+'infinite orbits': 'các quỹ đạo vô hạn'
+'$\varphi(\mathbb{U}),\ \varphi \text{ over } A$': '$\varphi(\mathbb{U}),\ \varphi \text{ trên } A$'
+alt:
+  f8-mtyp-orbits: "Một khung tròn góc lớn U. Bên trái có một hình elip nhỏ A chứa ba điểm. Phía trên A có một điểm đơn lẻ với nhãn dcl(A), là một quỹ đạo có một phần tử. Kế đó là một đường tròn nét đứt chứa ba điểm, là một quỹ đạo hữu hạn trong acl(A). Bên phải có hai hàng điểm dài, là các quỹ đạo vô hạn. Một dải tô màu, là tập được định nghĩa bởi một công thức trên A, chứa ba điểm của quỹ đạo hữu hạn và hàng dưới, và không chứa điểm nào khác."
