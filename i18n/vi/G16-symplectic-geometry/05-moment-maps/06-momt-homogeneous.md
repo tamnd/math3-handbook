@@ -1,7 +1,7 @@
 ---
 title: "Các không gian thuần nhất"
 source: content/G16-symplectic-geometry/05-moment-maps/06-momt-homogeneous.md
-source_hash: "00000000"
+source_hash: "778937b1"
 translator: agent
 reviewed_by: ""
 ---

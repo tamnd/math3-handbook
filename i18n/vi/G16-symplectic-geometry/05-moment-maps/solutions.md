@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G16-symplectic-geometry/05-moment-maps/solutions.md
-source_hash: "00000000"
+source_hash: "3b9e202e"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G16-symplectic-geometry/05-moment-maps/exercises.md
-source_hash: "00000000"
+source_hash: "cf8bb398"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G16-symplectic-geometry/05-moment-maps/notes.md
-source_hash: "00000000"
+source_hash: "b46485d4"
 translator: agent
 reviewed_by: ""
 ---

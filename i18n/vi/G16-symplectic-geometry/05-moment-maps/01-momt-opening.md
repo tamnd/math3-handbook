@@ -1,7 +1,7 @@
 ---
 title: "Độ cao trên một mặt cầu quay"
 source: content/G16-symplectic-geometry/05-moment-maps/01-momt-opening.md
-source_hash: "00000000"
+source_hash: "83a36805"
 translator: agent
 reviewed_by: ""
 ---

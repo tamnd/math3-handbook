@@ -1,7 +1,7 @@
 ---
 title: "Định nghĩa và sự tồn tại"
 source: content/G16-symplectic-geometry/05-moment-maps/02-momt-definition.md
-source_hash: "00000000"
+source_hash: "1687877c"
 translator: agent
 reviewed_by: ""
 ---

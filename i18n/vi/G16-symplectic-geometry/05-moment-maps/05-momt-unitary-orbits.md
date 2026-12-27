@@ -1,7 +1,7 @@
 ---
 title: "Các quỹ đạo của nhóm unita"
 source: content/G16-symplectic-geometry/05-moment-maps/05-momt-unitary-orbits.md
-source_hash: "00000000"
+source_hash: "0423a871"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Các quỹ đạo đối phụ hợp"
 source: content/G16-symplectic-geometry/05-moment-maps/04-momt-coadjoint.md
-source_hash: "00000000"
+source_hash: "9e4e045a"
 translator: agent
 reviewed_by: ""
 ---

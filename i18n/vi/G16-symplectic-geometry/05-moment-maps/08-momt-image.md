@@ -1,7 +1,7 @@
 ---
 title: "Các sự kiện đầu tiên về ảnh"
 source: content/G16-symplectic-geometry/05-moment-maps/08-momt-image.md
-source_hash: "00000000"
+source_hash: "7499e0b4"
 translator: agent
 reviewed_by: ""
 ---

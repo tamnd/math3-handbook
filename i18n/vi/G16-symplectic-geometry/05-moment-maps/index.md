@@ -1,7 +1,7 @@
 ---
 title: "Ánh xạ mômen"
 source: content/G16-symplectic-geometry/05-moment-maps/index.md
-source_hash: "00000000"
+source_hash: "803b3928"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Khi không có ánh xạ mômen"
 source: content/G16-symplectic-geometry/05-moment-maps/07-momt-obstruction.md
-source_hash: "00000000"
+source_hash: "5654a0d6"
 translator: agent
 reviewed_by: ""
 ---
