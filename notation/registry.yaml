@@ -11961,8 +11961,6 @@ symbols:
     local:
       - scope: P6
         meaning: 'the σ-algebra of the events up to the time t of a filtration with the usual conditions'
-      - scope: P6/08-martingale-representation
-        meaning: 'the natural filtration \sigma(B_s : s \le t) of a Brownian motion B, as \mathcal{F}^0_t'
   - latex: '\mathcal{F}_{0+}'
     meaning: the germ σ-algebra at 0
     volume: P3
@@ -18441,6 +18439,9 @@ symbols:
   # P6 Stochastic Calculus, Chapter 8
   - latex: '\mathrm{He}_n'
     meaning: 'the Hermite polynomial of probability of degree n'
+    volume: P6
+  - latex: '\mathcal{F}^0_t'
+    meaning: 'the natural filtration \sigma(B_s : s \le t) of B'
     volume: P6
   # C7 Combinatorial Optimization, Chapter 3
   - latex: 'c_\pi(.)'
