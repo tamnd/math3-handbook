@@ -49,7 +49,7 @@ For $|z_n| < \rho_1$ the same bound holds by @thm:hsev-maximum in the variable $
 
 The number $C$ is explicit. For $W = w^2 - z$ on $\{|z| < \frac14\} \times \{|w| < 1\}$ we have $|W| \ge \frac34$ on the circle $|w| = 1$. The functions of @eq:wprp-kernel are $b_0 = \zeta$ and $b_1 = 1$. So $|r_0|$ and $|r_1|$ are at most $\frac43 \sup|g|$.
 
-The theorem can fail when the function has too few zeros in the disc. Let $k \ge 1$, and take a small polydisc around a point $(c', c_n)$ with $f(c', c_n) \ne 0$. There $1/f$ is holomorphic. So $1 = \frac{1}{f} \cdot f + 0$ and $1 = 0 \cdot f + 1$ are two divisions of the same function, both with a remainder of degree less than $k$. The number of zeros in the disc has to be the degree that we allow for the remainder.
+The theorem can fail when the function has too few zeros in the disc. Let $k \ge 1$, and take a small polydisc around a point $(c', c_n)$ with $f(c', c_n) \ne 0$. There $1/f$ is holomorphic. So $1 = \frac{1}{f} \cdot f + 0$ and $1 = 0 \cdot f + 1$ are two divisions of the same function, both with a remainder of degree less than $k$. The number of zeros in the disc has to be the number $k$ that bounds the degree of the remainder.
 
 ::: corollary cor:wprp-polynomial-quotient (Quotients of polynomials) {lean="none: rests on thm:wprp-division"}
 Let $W$ be a Weierstrass polynomial in $z_n$ and $g \in \mathcal{O}_{n - 1}[z_n]$. If $W$ divides $g$ in $\mathcal{O}_n$, then the quotient is a polynomial in $\mathcal{O}_{n - 1}[z_n]$.
