@@ -14,9 +14,9 @@ ROOTS = [0 if x * x > 1 else 1 if x * x == 1 else 2 for x in SAMPLES]
 COUNT = [2 * k + 1 for k in ROOTS]
 assert COUNT == [1, 3, 5, 3, 1] and sum(COUNT) == 13
 
-ALT = ("The unit circle with a shaded region inside. Two dotted vertical lines pass through (-1, 0) and (1, 0), and "
-       "these two points are marked. The upper and the lower arc have different colors from the lines. Below the "
-       "picture stand the numbers 1, 3, 5, 3, 1, one under each strip and each line.")
+ALT = ("The unit circle with a shaded region inside. Two dashed vertical lines pass through (-1, 0) and (1, 0), "
+       "and these two points are marked. The upper and the lower arc have different colors from the lines. Below "
+       "the picture stand the numbers 1, 3, 5, 3, 1, one under each strip and each line.")
 
 
 @figure("f8-omin-circle", size=(FULL * 0.7, 2.5), alt=ALT)

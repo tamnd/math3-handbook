@@ -1,0 +1,3 @@
+# The alt text of figs/F8/f8-omin-monotonicity.py in Vietnamese.
+alt:
+  f8-omin-monotonicity: "Đồ thị của một hàm trên khoảng từ -3 đến 3, với các đường thẳng đứng nét chấm tại -1, 1 và 2. Đồ thị đi lên cho đến -1, nhảy lên trên, đi xuống cho đến 1, không đổi cho đến 2, nhảy lên trên rồi lại đi lên. Các chấm đặc và các vòng tròn rỗng cho thấy các giá trị tại các bước nhảy."
