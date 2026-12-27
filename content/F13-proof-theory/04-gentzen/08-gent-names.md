@@ -31,7 +31,7 @@ A *name* is a finite expression $h$. It has a last sequent $\operatorname{End}(h
 | $\mathsf{Comb}(A)$ | $\neg A(0), E, \forall x \, A(x)$ | $\omega$ | ω-rule, the teeth of @lem:gent-induction |
 | $\mathsf{Ind}(B)$ | $B$ | $\omega + 4 + k$ | those of @lem:gent-induction |
 
-Here $d$ is a finite derivation of $\Gamma$ in the calculus of Chapter 2, and $\sigma$ gives numbers to its free variables. $A$ in $\mathsf{T}(A)$ is an axiom of $\mathsf{Q}$ or a true formula that one reaches from it by going to parts. $B$ is an axiom of induction with $k$ quantifiers in front. $c(\mathsf{F}(d, \sigma))$ is the cut rank of $d$, and the other basic names have $c(h) = 0$.
+Here $d$ is a finite derivation of $\Gamma$ in the calculus of Chapter 2, and $\sigma$ gives numbers to the free variables in it. $A$ in $\mathsf{T}(A)$ is an axiom of $\mathsf{Q}$ or a true formula that one reaches from it by going to parts. $B$ is an axiom of induction with $k$ quantifiers in front. $c(\mathsf{F}(d, \sigma))$ is the cut rank of $d$, and the other basic names have $c(h) = 0$.
 
 If $h_0$ and $h_1$ are names, then there are names $\mathsf{And}(h_0, h_1)$, $\mathsf{Or}^i(h_0)$, $\mathsf{Ex}^n(h_0)$ and $\mathsf{K}_C(h_0, h_1)$ for one more step by a rule. The ordinal is one more than the larger ordinal of the parts, and $c$ is the maximum of the numbers $c$ of the parts. For $\mathsf{K}_C$ it is also at least $\operatorname{rk}(C) + 1$.
 
@@ -134,7 +134,7 @@ So $\mathsf{PRA}$ with the descent principle for $d$ (@def:onot-descent) proves 
 :::
 
 ::: proof
-Let $p$ be a proof of $0 = 1$ in $\mathsf{PA}$. By the remark after @prop:gent-calculus a primitive recursive function finds axioms $B_1, \dots, B_k$ of $\mathsf{PA}$ and a finite derivation $e$ of $\neg B_1, \dots, \neg B_k, 0 = 1$. Let $\sigma$ be empty. As in the proof of @thm:gent-embedding cut the axioms one after another, with the names $\mathsf{T}(B_j)$ and $\mathsf{Ind}(B_j)$. This gives a name $g$ whose last sequent has no other formula than $\bar{0} = \bar{1}$. Now define
+Let $p$ be a proof of $0 = 1$ in $\mathsf{PA}$. By the remark after @prop:gent-calculus a primitive recursive function finds axioms $B_1, \dots, B_k$ of $\mathsf{PA}$ and a finite derivation $e$ of $\neg B_1, \dots, \neg B_k, 0 = 1$. Let $\sigma$ put 0 in the place of each free variable that occurs in $e$. As in the proof of @thm:gent-embedding cut the axioms one after another, with the names $\mathsf{T}(B_j)$ and $\mathsf{Ind}(B_j)$. This gives a name $g$ whose last sequent has no other formula than $\bar{0} = \bar{1}$. Now define
 $$ h_0 = \mathsf{E} \cdots \mathsf{E} \, g \;\; \text{with } c(g) \text{ signs } \mathsf{E} , \qquad h_{i + 1} = h_i[0] , \qquad d(p, i) = o(h_i) . $$
 If $p$ is not a proof of $0 = 1$, let $d(p, i) = 0$. By @thm:gent-names $d$ is primitive recursive.
 
