@@ -5276,7 +5276,7 @@ Terms that the plan homes, by chapter:
 | 5 | uniquely decodable code; McMillan's inequality; Sardinas-Patterson test | mã giải mã được duy nhất; bất đẳng thức McMillan; phép thử Sardinas-Patterson |
 | 5 | Shannon code; Shannon-Fano-Elias code; arithmetic code | mã Shannon; mã Shannon-Fano-Elias; mã số học |
 | 6 | universal code; regret of a code | mã phổ dụng; độ hối tiếc của một mã |
-| 6 | Krichevsky-Trofimov estimator; Lempel-Ziv parsing | hàm ước lượng Krichevsky-Trofimov; phép tách Lempel-Ziv |
+| 6 | Krichevsky-Trofimov estimator; Lempel-Ziv parsing | ước lượng Krichevsky-Trofimov; phép tách Lempel-Ziv |
 | 7 | discrete memoryless channel; channel capacity; Z-channel; symmetric channel | kênh rời rạc không nhớ; dung lượng của kênh; kênh Z; kênh đối xứng |
 | 7 | Blahut-Arimoto algorithm; zero-error capacity; redundancy-capacity theorem | thuật toán Blahut-Arimoto; dung lượng với sai số không; định lý độ dư thừa và dung lượng |
 | 8 | Fano's inequality; Fano's method; channel code; maximal error of a code | bất đẳng thức Fano; phương pháp Fano; mã cho kênh; sai số lớn nhất của một mã |
