@@ -1,0 +1,7 @@
+# The labels of figs/F13/f13-ptot-controlled.py in Vietnamese.
+'$\text{budget } n + i$': '$\text{hạn mức } n + i$'
+'code': 'mã'
+'step $i$': 'bước $i$'
+'norm': 'chuẩn'
+alt:
+  f13-ptot-controlled: "Một biểu đồ có các bước từ 1 đến 8 trên trục ngang. Dưới mỗi bước có một mã: omega + 1, omega, 5, 4, 3, 2, 1, 0. Các cột có chiều cao 3, 2, 5, 4, 3, 2, 1 và 0. Một đường có các điểm đi lên từ độ cao 3 ở bước 1 đến độ cao 10 ở bước 8. Cột của bước 1 và cột của bước 3 chạm tới đường này, còn mọi cột khác đều kết thúc ở dưới nó."

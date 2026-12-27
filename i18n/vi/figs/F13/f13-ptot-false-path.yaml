@@ -1,0 +1,10 @@
+# The labels of figs/F13/f13-ptot-false-path.py in Vietnamese.
+'step for $\exists$': 'bước cho $\exists$'
+'step for $\wedge$, first part false': 'bước cho $\wedge$, phần đầu sai'
+'take $x = 4$': 'lấy $x = 4$'
+'take $x = 3$': 'lấy $x = 3$'
+'take $x = 2$': 'lấy $x = 2$'
+'take $x = 1$': 'lấy $x = 1$'
+'$1 < 2 \; \wedge \; \neg \, 2 < 2 \; \text{ is true}$': '$1 < 2 \; \wedge \; \neg \, 2 < 2 \; \text{ đúng}$'
+alt:
+  f13-ptot-false-path: "Bảy hộp xếp thành hai cột, được nối bằng các mũi tên đi lên, từ bên này sang bên kia. Cột trái có bốn hộp cho các bước của công thức tồn tại. Từ dưới lên: 5 nhỏ hơn 2, lấy 4, số thứ tự 10; 4 nhỏ hơn 2, lấy 3, số thứ tự 8; 3 nhỏ hơn 2, lấy 2, số thứ tự 6; 2 nhỏ hơn 2, lấy 1, số thứ tự 4. Cột phải có ba hộp nằm xen giữa, chứa các phép hội: 4 nhỏ hơn 2 và không phải 5 nhỏ hơn 2, số thứ tự 9; 3 nhỏ hơn 2 và không phải 4 nhỏ hơn 2, số thứ tự 7; 2 nhỏ hơn 2 và không phải 3 nhỏ hơn 2, số thứ tự 5. Trong mỗi phép hội, phần đầu sai. Hộp trên cùng được tô đậm, bên phải có lời ghi: trường hợp ứng với 1 là đúng."

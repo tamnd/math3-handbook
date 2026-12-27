@@ -69,7 +69,7 @@ $$ \lvert f(z) \rvert^2 \le \frac{1}{(\pi \delta^2)^n} \int_\Omega \lvert f \rve
 :::
 
 ::: proof
-The idea is to average first over circles with center $a$, one in each complex line through $a$. We may take $a = 0$, since a translation does not change $\lambda$.
+The idea is to average first over circles with center $a$, each in a complex line through $a$. We may take $a = 0$, since a translation does not change $\lambda$.
 
 *Part 1.* For $\theta \in [0, 2\pi]$ the map $\zeta \mapsto e^{i\theta} \zeta$ sends $E$ onto $E$. It keeps lengths in $\mathbb{R}^{2n}$, so it preserves $\lambda$ by @prop:cvar-rotation. So $\int_E f(e^{i\theta} \zeta) \, d\lambda(\zeta)$ is the same number $I = \int_E f \, d\lambda$ for each $\theta$, and the same holds for $\lvert f \rvert$. By @thm:fub-tonelli the function $f(e^{i\theta} \zeta)$ is integrable on $[0, 2\pi] \times E$. By @thm:fub-fubini,
 $$ I = \frac{1}{2\pi} \int_0^{2\pi} \int_E f(e^{i\theta} \zeta) \, d\lambda(\zeta) \, d\theta = \int_E \biggl( \frac{1}{2\pi} \int_0^{2\pi} f(e^{i\theta} \zeta) \, d\theta \biggr) d\lambda(\zeta) . $$
