@@ -314,7 +314,7 @@ func TestQuadratic(t *testing.T) {
 	near(t, "largest", base+float64(Largest(3, edges)), 24, 0)
 }
 
-// The six clauses of Section 11.7: x or y, y or z, z or x, and the same with three negations.
+// Six clauses for the triangle: x or y, y or z, z or x, and the same with three negations. Then the clause of the figure.
 func TestClauses(t *testing.T) {
 	v := turns(3, 120)
 	sum := 0.0

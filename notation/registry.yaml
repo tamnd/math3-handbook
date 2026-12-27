@@ -19272,3 +19272,15 @@ symbols:
   - latex: 'T^*'
     meaning: 'the smallest integer for which the program for jobs on machines has a solution'
     volume: C7
+  # C7 Combinatorial Optimization, Chapter 11
+  - latex: '\alpha_{\mathrm{GW}}'
+    meaning: 'the constant of Goemans and Williamson, the smallest quotient of the probability that a random plane separates an edge and the number that the program counts'
+    concept: random-hyperplane-rounding
+    volume: C7
+  - latex: '\operatorname{sdp}(.)'
+    meaning: 'the value of the vector program for the largest cut of a graph with weights, as \operatorname{sdp}(G, w)'
+    concept: vector-program
+    volume: C7
+  - latex: '\operatorname{Diag}(.)'
+    meaning: 'the matrix with the entries of a vector on the diagonal and zeros outside, as \operatorname{Diag}(y)'
+    volume: C7
