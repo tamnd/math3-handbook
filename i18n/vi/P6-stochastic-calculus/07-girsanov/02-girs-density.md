@@ -32,12 +32,12 @@ $$ \mathbb{E}_{\mathbb{Q}}[X \mid \mathcal{F}_s] = \frac{\mathbb{E}[X Z_t \mid \
 :::
 
 ::: proof
-$\mathbb{Q}(Z_s = 0) = \mathbb{E}[Z_s \mathbf{1}\{Z_s = 0\}] = 0$. Biến $XZ_t$ là $\mathbb{P}$-khả tích, vì $\mathbb{E} \lvert X \rvert Z_t = \mathbb{E}_{\mathbb{Q}} \lvert X \rvert$. Gọi $R$ là vế phải của @eq:girs-bayes trên $\{Z_s > 0\}$ và bằng $0$ ở nơi khác; biến này $\mathcal{F}_s$-đo được. Với $A \in \mathcal{F}_s$, đặt $A' = A \cap \{Z_s > 0\}$. Dùng mật độ $Z_s$ trên $\mathcal{F}_s$, mật độ $Z_t$ trên $\mathcal{F}_t$ và @thm:cexp-properties, ta có
+$\mathbb{Q}(Z_s = 0) = \mathbb{E}[Z_s \mathbf{1}\{Z_s = 0\}] = 0$. Biến $XZ_t$ là $\mathbb{P}$-khả tích, vì $\mathbb{E} \lvert X \rvert Z_t = \mathbb{E}_{\mathbb{Q}} \lvert X \rvert$. Gọi $R$ là biến bằng vế phải của @eq:girs-bayes trên $\{Z_s > 0\}$ và bằng $0$ ở nơi khác; biến này $\mathcal{F}_s$-đo được. Với $A \in \mathcal{F}_s$, đặt $A' = A \cap \{Z_s > 0\}$. Dùng mật độ $Z_s$ trên $\mathcal{F}_s$, mật độ $Z_t$ trên $\mathcal{F}_t$ và @thm:cexp-properties, ta có
 $$ \mathbb{E}_{\mathbb{Q}}[R \mathbf{1}_A] = \mathbb{E}[Z_s R \mathbf{1}_{A'}] = \mathbb{E}\big[\mathbb{E}[X Z_t \mid \mathcal{F}_s] \mathbf{1}_{A'}\big] = \mathbb{E}[X Z_t \mathbf{1}_{A'}] = \mathbb{E}_{\mathbb{Q}}[X \mathbf{1}_{A'}] = \mathbb{E}_{\mathbb{Q}}[X \mathbf{1}_A] , $$
 trong đó bước cuối đúng vì $\mathbb{Q}(A \setminus A') = 0$. Vậy $R$ là một phiên bản của $\mathbb{E}_{\mathbb{Q}}[X \mid \mathcal{F}_s]$.
 :::
 
-Do đó một quá trình thích nghi $Y$ với $\mathbb{E}_{\mathbb{Q}} \lvert Y_t \rvert < \infty$ là một $\mathbb{Q}$-martingale trên $[0, T]$ khi và chỉ khi $YZ$ là một $\mathbb{P}$-martingale trên $[0, T]$. Thật vậy, @eq:girs-bayes với $X = Y_t$ cho $\mathbb{E}_{\mathbb{Q}}[Y_t \mid \mathcal{F}_s] = Y_s$ đúng khi $\mathbb{E}[Y_t Z_t \mid \mathcal{F}_s] = Y_s Z_s$ trên $\{Z_s > 0\}$. Trên $\{Z_s = 0\}$ cả hai vế của đẳng thức sau đều bằng $0$, vì $\mathbb{E}[Z_t \mathbf{1}\{Z_s = 0\}] = \mathbb{E}[Z_s \mathbf{1}\{Z_s = 0\}] = 0$ và $Z_t \ge 0$ buộc $Z_t = 0$ ở đó.
+Do đó một quá trình thích nghi $Y$ với $\mathbb{E}_{\mathbb{Q}} \lvert Y_t \rvert < \infty$ là một $\mathbb{Q}$-martingale trên $[0, T]$ khi và chỉ khi $YZ$ là một $\mathbb{P}$-martingale trên $[0, T]$. Thật vậy, @eq:girs-bayes với $X = Y_t$ cho $\mathbb{E}_{\mathbb{Q}}[Y_t \mid \mathcal{F}_s] = Y_s$ khi và chỉ khi $\mathbb{E}[Y_t Z_t \mid \mathcal{F}_s] = Y_s Z_s$ trên $\{Z_s > 0\}$. Trên $\{Z_s = 0\}$ cả hai vế của đẳng thức thứ hai này đều bằng $0$, vì $\mathbb{E}[Z_t \mathbf{1}\{Z_s = 0\}] = \mathbb{E}[Z_s \mathbf{1}\{Z_s = 0\}] = 0$ và $Z_t \ge 0$ buộc $Z_t = 0$ ở đó.
 
 Từ đây trở đi, $\mathbb{Q} \sim \mathbb{P}$ trên $\mathcal{F}_T$ và $\mathbb{Q} = \mathbb{P}$ trên $\mathcal{F}_0$, nên $Z_0 = 1$. Với bộ lọc của một chuyển động Brown, mọi martingale đều có một bản sửa đổi liên tục (Chương 8), và khi đó $Z$ cũng vậy.
 
@@ -46,11 +46,11 @@ Cho $\mathbb{Q} \sim \mathbb{P}$ trên $\mathcal{F}_T$, và cho quá trình mậ
 :::
 
 ::: proof
-Đặt $\tau = \inf\{t \le T : Z_t = 0\}$, với $\inf \emptyset = \infty$, và cho $t \le T$ hữu hạn. Tập $\{\tau \le t\}$ thuộc $\mathcal{F}_{\tau \wedge t}$, và trên tập đó $Z_{\tau \wedge t} = 0$ do tính liên tục. Định lý dừng tùy chọn cho $\tau \wedge t \le t$ cho
+Đặt $\tau = \inf\{t \le T : Z_t = 0\}$, với $\inf \emptyset = \infty$, và cho $t \le T$ hữu hạn. Tập $\{\tau \le t\}$ thuộc $\mathcal{F}_{\tau \wedge t}$, và trên tập đó $Z_{\tau \wedge t} = 0$ do tính liên tục. Áp dụng định lý dừng tùy chọn với $\tau \wedge t \le t$, ta được
 $$ \mathbb{Q}(\tau \le t) = \mathbb{E}[Z_t \mathbf{1}\{\tau \le t\}] = \mathbb{E}[Z_{\tau \wedge t} \mathbf{1}\{\tau \le t\}] = 0 . $$
-Vì $\mathbb{P} \ll \mathbb{Q}$ trên $\mathcal{F}_t$, ta cũng có $\mathbb{P}(\tau \le t) = 0$. Cho $t$ chạy qua các số nguyên không vượt quá $T$ và chính $T$, ta được $\tau = \infty$ hầu chắc chắn. Vậy mỗi quỹ đạo của $Z$ dương và liên tục, nên có một cận dưới dương trên mỗi khoảng compact, và $Z^{-1}$ liên tục và thích nghi. Tích phân $L$ tồn tại, và $\langle L \rangle = \int Z^{-2} \, d\langle Z \rangle$ theo @prop:itoi-stopping.
+Vì $\mathbb{P} \ll \mathbb{Q}$ trên $\mathcal{F}_t$, ta cũng có $\mathbb{P}(\tau \le t) = 0$. Cho $t$ chạy qua các số nguyên không vượt quá $T$ và chính $T$, ta được $\tau = \infty$ hầu chắc chắn. Vậy mỗi quỹ đạo của $Z$ dương và liên tục, nên có một cận dưới dương trên mỗi đoạn compact, và $Z^{-1}$ liên tục và thích nghi. Tích phân $L$ tồn tại, và $\langle L \rangle = \int Z^{-2} \, d\langle Z \rangle$ theo @prop:itoi-stopping.
 
-Đặt $\tau_n = \inf\{t : Z_t \le 1/n\}$ và lấy $f \in C^2(\mathbb{R})$ với $f = \log$ trên $[1/n, \infty)$. Công thức Itô (@thm:itof-ito) cho $f(Z^{\tau_n})$ cho
+Đặt $\tau_n = \inf\{t : Z_t \le 1/n\}$ và lấy $f \in C^2(\mathbb{R})$ với $f = \log$ trên $[1/n, \infty)$. Áp dụng công thức Itô (@thm:itof-ito) cho $f(Z^{\tau_n})$, ta được
 $$ \log Z_t = \int_0^t \frac{dZ_s}{Z_s} - \frac12 \int_0^t \frac{d\langle Z \rangle_s}{Z_s^2} = L_t - \frac12 \langle L \rangle_t \qquad \text{với } t \le \tau_n , $$
 và $\tau_n \to \infty$, nên $Z = \exp(L - \frac12 \langle L \rangle) = \mathcal{E}(L)$. Nếu ta cũng có $Z = \mathcal{E}(L')$, thì $L - L' = \frac12 (\langle L \rangle - \langle L' \rangle)$ là một martingale địa phương liên tục có biến phân hữu hạn và xuất phát từ $0$, nên bằng $0$ theo @thm:qvs-fv-constant.
 :::

@@ -12,7 +12,7 @@ P4 chứng minh điều này từ các xác suất thoát của @prop:ctm-wald, 
 
 Có một cách khác để thấy @eq:girs-opening. Tại một thời điểm cố định $t$, biến $X_t$ có phân phối chuẩn với trung bình $-t/2$ và phương sai $t$, và tỉ số giữa mật độ của nó và mật độ của $B_t$ là
 $$ \frac{e^{-(x + t/2)^2/(2t)}}{e^{-x^2/(2t)}} = e^{-x/2 - t/8} . $$
-Vậy $\mathbb{E} f(X_t) = \mathbb{E}[f(B_t) \, e^{-B_t/2 - t/8}]$: thêm một độ trôi là đổi các trọng số trên các quỹ đạo của $B$. Mục 7.3 chứng minh rằng cùng trọng số đó dùng được cho cả quỹ đạo trên $[0, t]$. Khi áp dụng tại thời điểm $T_1$ mà $B$ chạm mức $1$, nó cho trọng số $e^{-1/2 - T_1/8}$ trên các quỹ đạo đạt tới $1$, vì $B_{T_1} = 1$. Với biến đổi Laplace $\mathbb{E} e^{-\lambda T_1} = e^{-\sqrt{2 \lambda}}$ của @prop:ctm-first-passage tại $\lambda = \frac18$,
+Vậy $\mathbb{E} f(X_t) = \mathbb{E}[f(B_t) \, e^{-B_t/2 - t/8}]$: thêm một độ trôi là đổi các trọng số trên các quỹ đạo của $B$. Mục 7.3 chứng minh rằng cùng trọng số đó dùng được cho cả quỹ đạo trên $[0, t]$. Khi áp dụng tại thời điểm $T_1$ mà $B$ chạm mức $1$ lần đầu, nó cho trọng số $e^{-1/2 - T_1/8}$ trên các quỹ đạo đạt tới $1$, vì $B_{T_1} = 1$. Với biến đổi Laplace $\mathbb{E} e^{-\lambda T_1} = e^{-\sqrt{2 \lambda}}$ của @prop:ctm-first-passage tại $\lambda = \frac18$,
 $$ \mathbb{P}\Big( \sup_{t \ge 0} X_t \ge 1 \Big) = \mathbb{E} \, e^{-1/2 - T_1/8} = e^{-1/2} e^{-1/2} = e^{-1} . $$
 @fig:girs-reweight cho thấy các trọng số. Một quỹ đạo đạt tới $1$ muộn nhận một trọng số nhỏ, và một quỹ đạo không bao giờ đạt tới $1$ thì không nhận trọng số nào.
 
@@ -27,7 +27,7 @@ Gói `examples/P6/girsanov` ước lượng $\mathbb{P}(\max_{s \le 20} X_s \ge 
 :::
 
 ::: algorithm alg:girs-weights (Trọng số của một thời điểm chạm mức)
-Hàm `Weight` biến một giá trị chuẩn tắc $z$ thành thời điểm $a^2/z^2$ mà $B$ chạm mức $a$, và trả về trọng số của thời điểm đó ứng với độ trôi $\mu$.
+Hàm `Weight` biến một giá trị chuẩn tắc $z$ thành thời điểm $a^2/z^2$ mà $B$ chạm mức $a$ lần đầu, và trả về trọng số của thời điểm đó ứng với độ trôi $\mu$.
 
 ```go file=examples/P6/girsanov/girsanov.go region=weights
 tau := a * a / (z * z)
