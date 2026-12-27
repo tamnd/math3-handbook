@@ -1,0 +1,5 @@
+# The labels of figs/P5/p5-cpty-redundancy.py in Vietnamese.
+'$0.4 \text{ and } 0.6$': '$0.4 \text{ và } 0.6$'
+'$0.5 \text{ and } 0.6$': '$0.5 \text{ và } 0.6$'
+alt:
+  p5-cpty-redundancy: "Hai đường cong tăng theo số lần tung n từ 0 đến 200, nằm dưới một đường nét đứt ở mức 1. Đường cong phía trên, cho các đồng xu 0.4 và 0.6, có các chấm ở độ cao 0.247 với n = 10, 0.729 với n = 50 và 0.917 với n = 100, và kết thúc ở 0.991. Đường cong phía dưới, cho các đồng xu 0.5 và 0.6, đạt 0.491 với n = 100 và kết thúc ở 0.727."

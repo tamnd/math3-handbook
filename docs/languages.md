@@ -80,7 +80,7 @@ reviewed_by: Duc-Tam Nguyen    # empty until reviewed
 
 - A language fixes its terms for a volume before the translation of the volume starts, in one pull request that fills the registry for that volume. Translators use the registry and do not choose their own terms.
 - The bold term at the home must be the registry term of that language, as in English (check C001 runs for each language).
-- The glossary and the index of a translated volume come from the registry terms of that language, sorted by the collation of the language from Unicode CLDR (Vietnamese alphabet order; pinyin order for `zh-CN`; stroke order for `zh-TW`; gojūon order of the readings for `ja`, which needs the `reading` field in the registry for `ja` terms).
+- The index of a translated volume comes from the registry terms of that language, sorted by the collation of the language from Unicode CLDR (Vietnamese alphabet order; pinyin order for `zh-CN`; stroke order for `zh-TW`; gojūon order of the readings for `ja`, which needs the `reading` field in the registry for `ja` terms).
 - A term that the literature in a language usually leaves in English (for example some names of spaces) may keep the English word; the registry records this on purpose.
 
 ## 5. What is shared and what is translated
@@ -96,7 +96,7 @@ reviewed_by: Duc-Tam Nguyen    # empty until reviewed
 | Figures | the program and the data | the text labels, through `figs.yaml` |
 | Citations and the bibliography | keys and records | the print style follows the language (for example the order of names for Chinese and Japanese authors) |
 | Notes on history | | yes, with the same sources |
-| Lean boxes and the formal statements appendix | the Lean statement stays as Lean prints it | the surrounding words; the docstrings of math3-lean stay in English |
+| Lean boxes | the Lean statement stays as Lean prints it | the surrounding words; the docstrings of math3-lean stay in English |
 | Fixed words of the toolchain | | `strings.yaml` |
 | Go listings | the code | comments stay in English |
 

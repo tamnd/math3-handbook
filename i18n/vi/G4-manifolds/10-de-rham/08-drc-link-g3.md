@@ -1,7 +1,7 @@
 ---
 title: Đặc trưng Euler và Gauss-Bonnet
 source: content/G4-manifolds/10-de-rham/08-drc-link-g3.md
-source_hash: "912fe1a8"
+source_hash: "203dcd17"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Phần 1 là đại số tuyến tính và đúng với mỗi phức hữu hạn
 
 Cho $S$ là một mặt định hướng liên thông compact với một mêtric Riemann, và cho $dA$ là dạng diện tích của nó. Dạng $K \, dA$ là một $2$-dạng, nên nó đóng. Theo tính đơn ánh trong phần 1 của @thm:drc-top-cohomology, mà ta đã phát biểu không kèm chứng minh, lớp của nó được xác định bởi tích phân của nó. Với $S = T^2$, @prop:drc-torus chứng minh điều này. Cho $\mu$ là một $2$-dạng bất kỳ với $\int_S \mu = 1$. Khi đó định lý Gauss-Bonnet (@thm:ggb-gauss-bonnet) nói rằng
 $$ [K \, dA] = 2\pi\chi(S) \, [\mu] \quad \text{trong } H^2(S) . $$ {#eq:drc-gauss-bonnet-class}
-Hãy đổi mêtric. Khi đó $K$ và $dA$ thay đổi, nhưng lớp thì không, vì tích phân vẫn là $2\pi\chi(S)$. Chương 9 đã chỉ ra nhiều hơn: một cách địa phương, $K \, dA = -d\theta$ với dạng liên thông $\theta$ của một khung (@eq:stk-connection-curvature). Vậy $K \, dA$ khớp trên mỗi tập có một khung, và lớp của nó là một vật cản đối với một khung trên toàn bộ $S$. Lớp của $K \, dA / 2\pi$ là lớp Euler của phân thớ tiếp xúc, và tích phân của nó là $\chi(S)$. G9 dựng các lớp như vậy cho mọi phân thớ vectơ, từ độ cong của một liên thông.
+Hãy đổi mêtric. Khi đó $K$ và $dA$ thay đổi, nhưng lớp thì không, vì tích phân vẫn là $2\pi\chi(S)$. Chương 9 đã chỉ ra nhiều hơn: một cách địa phương, $K \, dA = -d\theta$ với dạng liên thông $\theta$ của một khung (@eq:stk-connection-curvature). Vậy $K \, dA$ khớp trên mỗi tập có một khung, và lớp của nó là một vật cản đối với một khung trên toàn bộ $S$. Lớp của $K \, dA / 2\pi$ là lớp Euler của phân thớ tiếp xúc, và tích phân của nó là $\chi(S)$. Quyển dự kiến G11 dựng các lớp như vậy cho các phân thớ vectơ, từ độ cong của một liên thông.
 
 Với một mặt $S \subset \mathbb{R}^3$, ánh xạ Gauss $N \colon S \to S^2$ kéo lùi dạng diện tích của $S^2$ về $K \, dA$. Vậy @eq:drc-gauss-map cho $\deg N \cdot 4\pi = 2\pi\chi(S)$, và
 $$ \deg N = \tfrac{1}{2}\chi(S) = 1 - g $$ {#eq:drc-gauss-map-degree}
@@ -36,7 +36,7 @@ với mặt giống $g$. Mặt cầu có $\deg N = 1$, mặt xuyến có $0$, v�
 
 ## Quả cầu lông, hai lần {#sec:drc-link-g3-hairy link=G3}
 
-G3 đã chứng minh rằng mỗi trường vectơ trên một mặt định hướng compact với $\chi \ne 0$ đều có một không điểm (@thm:ggb-hairy-ball). Chứng minh đó cộng các chỉ số của các không điểm và dùng định lý Poincaré-Hopf (@thm:ggb-poincare-hopf). @prop:drc-hairy-ball chứng minh trường hợp $S^2$ theo một cách khác. Một trường không có không điểm sẽ làm cho ánh xạ xuyên tâm đối đồng luân với ánh xạ đồng nhất, mâu thuẫn với $\deg a = -1$. Chứng minh bằng bậc dùng được trên mọi mặt cầu chẵn chiều $S^{2k}$, và trường hợp $k = 1$ là mặt cầu của G3. Chứng minh bằng chỉ số dùng được trên mọi mặt với $\chi \ne 0$. Hopf đã kết hợp hai ý tưởng này: trên mỗi đa tạp compact, tổng các chỉ số của một trường có các không điểm cô lập là $\chi(M)$ của @eq:drc-euler-characteristic [@hopf1927]. G5 chứng minh điều này bằng bậc của chương này.
+G3 đã chứng minh rằng mỗi trường vectơ trên một mặt định hướng compact với $\chi \ne 0$ đều có một không điểm (@thm:ggb-hairy-ball). Chứng minh đó cộng các chỉ số của các không điểm và dùng định lý Poincaré-Hopf (@thm:ggb-poincare-hopf). @prop:drc-hairy-ball chứng minh trường hợp $S^2$ theo một cách khác. Một trường không có không điểm sẽ làm cho ánh xạ xuyên tâm đối đồng luân với ánh xạ đồng nhất, mâu thuẫn với $\deg a = -1$. Chứng minh bằng bậc dùng được trên mọi mặt cầu chẵn chiều $S^{2k}$, và trường hợp $k = 1$ là mặt cầu của G3. Chứng minh bằng chỉ số dùng được trên mọi mặt với $\chi \ne 0$. Hopf đã kết hợp hai ý tưởng này: trên mỗi đa tạp compact, tổng các chỉ số của một trường có các không điểm cô lập là $\chi(M)$ của @eq:drc-euler-characteristic [@hopf1927]. G9 chứng minh điều này bằng các số giao (@thm:oint-poincare-hopf).
 
 ::: check chk:drc-link-g3
 1. Một phép tam giác phân của chai Klein có $V = 16$ và $E = 48$. Hãy tìm $F$ từ @prop:drc-euler và các số Betti $1, 1, 0$.

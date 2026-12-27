@@ -1,7 +1,7 @@
 ---
 title: "Những ứng dụng đầu tiên"
 source: content/G5-algebraic-topology/02-fundamental-group/06-fgrp-applications.md
-source_hash: "4c210e86"
+source_hash: "58e3ed37"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ nên $g_t$ không có nghiệm trên đường tròn $|z| = R$. Lại theo @lem:
 ::: lean cor:fgrp-algebra
 :::
 
-Chứng minh này đếm số lần ảnh của một đường tròn bán kính lớn quấn quanh $0$. S23 chứng minh định lý bằng giá trị nhỏ nhất của $|g|$ (@thm:fta-fundamental), và N5 chứng minh nó bằng định lý Liouville.
+Chứng minh này đếm số lần ảnh của một đường tròn bán kính lớn quấn quanh $0$. S23 giải thích định lý theo cùng cách đó, nhưng không chứng minh hết các bước (@thm:fta-fundamental). N5 chứng minh nó bằng định lý Liouville.
 
 ## Mặt cầu và số chiều của không gian
 

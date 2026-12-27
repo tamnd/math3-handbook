@@ -39,7 +39,7 @@ For the lower bound give each source the weight $\frac12$. Let $\theta$ be the s
 
 We need a bound for $h$. Let $v = \min(u, 1 - u)$. By @eq:entr-small, $v \ln \frac1v \le 2 \sqrt v$. And $\ln s \le s - 1$ with $s = \frac1{1 - v}$ gives $(1 - v) \ln \frac1{1 - v} \le v \le \sqrt v$. Since $\max(u, 1 - u) \ge \frac12$, we have $v \le 2 u (1 - u)$. Together
 $$ h(u) \le \frac{3 \sqrt v}{\ln 2} \le \frac{3 \sqrt2}{\ln 2} \sqrt{u (1 - u)} = \frac{3 \sqrt2}{\ln 2} \cdot \frac{\sqrt{p^n(x) q^n(x)}}{2 m(x)} . $$
-Multiply by $m(x)$ and add over all words. The sum of $\sqrt{p^n(x) q^n(x)}$ over all words is $\varrho^n$, because it splits into $n$ sums over one letter. So $H(\theta \mid X^n) \le \frac{3 \sqrt2}{2 \ln 2} \varrho^n = \frac3{\sqrt2 \ln 2} \varrho^n$.
+Multiply by $m(x)$ and add over all words. The sum of $\sqrt{p^n(x) q^n(x)}$ over all words is $\varrho^n$, because it is a product of $n$ sums over one letter. So $H(\theta \mid X^n) \le \frac{3 \sqrt2}{2 \ln 2} \varrho^n = \frac3{\sqrt2 \ln 2} \varrho^n$.
 :::
 
 For the coins 0.4 and 0.6 we have $\varrho = 2 \sqrt{0.24} = 0.980$. The exact prices are 0.029 bits for $n = 1$, 0.247 for $n = 10$, 0.729 for $n = 50$ and 0.917 for $n = 100$. @fig:cpty-redundancy shows them.
