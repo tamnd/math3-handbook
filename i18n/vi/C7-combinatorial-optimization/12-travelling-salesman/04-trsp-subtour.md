@@ -1,7 +1,7 @@
 ---
 title: "Bài toán nới lỏng theo lộ trình con"
 source: content/C7-combinatorial-optimization/12-travelling-salesman/04-trsp-subtour.md
-source_hash: "f7f78c76"
+source_hash: "be78b550"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Một lộ trình dùng đúng hai cạnh ở mỗi đỉnh. Điều này dễ v
 Nó trả về chi phí 36 với $x_e = 2$ cho bốn cặp AH, BE, CF và DG, và $x_e = 0$ cho các cặp còn lại. Người lái xe đi từ A đến H rồi quay lại, từ B đến E rồi quay lại, và cứ như thế. Mọi phương trình đều đúng, nhưng đây không phải là một lộ trình. Có những nghiệm nguyên khác cũng không phải là lộ trình. Hai chuyến đi vòng A, B, E, H và C, D, G, F trong @fig:trsp-subtours cũng thỏa mãn từng phương trình.
 
 ::: figure fig:trsp-subtours {fig=c7-trsp-subtours width=0.9}
-Hai chuyến đi vòng, A, B, E, H dài 18 km và C, D, G, F dài 20 km. Mỗi thị trấn có hai cạnh. Đường cong nét đứt là lát cắt của tập $\{A, B, E, H\}$. Các con đường AC, BC, DE, DH và mọi cặp khác giữa hai phía không được dùng, nên lát cắt có giá trị 0. Một lộ trình vượt qua nó ít nhất hai lần.
+Hai chuyến đi vòng, A, B, E, H dài 18 km và C, D, G, F dài 20 km. Mỗi thị trấn có hai cạnh. Đường cong nét đứt là lát cắt của tập $\{A, B, E, H\}$. Các con đường AC, BC, DE và mọi cặp khác giữa hai phía không được dùng, nên lát cắt có giá trị 0. Một lộ trình vượt qua nó ít nhất hai lần.
 :::
 
 Hai chuyến này sai ở đâu? Không ai ra khỏi tập $U = \{A, B, E, H\}$. Một lộ trình phải ra khỏi tập này và phải trở về, nên nó dùng ít nhất hai cạnh của lát cắt $\delta(U)$. Đây là thêm một bất đẳng thức tuyến tính, và có một bất đẳng thức như vậy cho mỗi tập thị trấn.
