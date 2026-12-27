@@ -21,7 +21,7 @@ Cho $P$ là một $p$-nhóm con Sylow abel của một nhóm hữu hạn $G$, ch
 ::: proof
 Cho $k = |G : P|$, một số nguyên tố cùng nhau với $p$. Ta tính $V$ trên $P$ bằng @lem:tnsf-evaluation. Bổ đề Burnside thay phép liên hợp trong $G$ bằng một phép liên hợp trong $N$.
 
-*Trên $P$, phép chuyển là một ánh xạ lũy thừa modulo $N'$.* Cho $x \in P$. Khi đó $V(x)$ là một tích của các phần tử $s_j^{-1}x^{r_j}s_j$ trong $P$. Theo @lem:tnsf-burnside-fusion, có các $u_j \in N$ với $s_j^{-1}x^{r_j}s_j = u_j^{-1}x^{r_j}u_j$. Phần tử này khác $x^{r_j}$ một hoán tử của các phần tử của $N$, và hoán tử này nằm trong $P$. Vậy
+*Trên $P$, phép chuyển là một ánh xạ lũy thừa modulo $N'$.* Cho $x \in P$. Khi đó $V(x)$ là một tích của các phần tử $s_j^{-1}x^{r_j}s_j$ trong $P$. Theo @lem:tnsf-burnside-fusion, có các $u_j \in N$ với $s_j^{-1}x^{r_j}s_j = u_j^{-1}x^{r_j}u_j$. Phần tử này sai khác $x^{r_j}$ một hoán tử của các phần tử của $N$, và hoán tử này nằm trong $P$. Vậy
 $$
 V(x) \in x^k\,(P \cap N') .
 $$ {#eq:tnsf-power-mod}

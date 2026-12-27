@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Cho $H$ là một nhóm con của $G$. Nếu ta thay mỗi phần tử của $G$ bằng một phần tử đại diện của lớp kề chứa nó, ta phạm một sai số nằm trong $H$. Phép chuyển là tích của các sai số này. Một lớp kề cho một phần tử của $H$ phụ thuộc vào một cách chọn, nhưng khi lấy hết mọi lớp kề, các cách chọn triệt tiêu nhau. Muốn vậy, các sai số phải giao hoán, nên ta tính trong nhóm abel $H/H'$.
+Cho $H$ là một nhóm con của $G$. Nếu ta thay mỗi phần tử của $G$ bằng một phần tử đại diện của lớp kề chứa nó, ta mắc một sai số nằm trong $H$. Phép chuyển là tích của các sai số này. Một lớp kề cho một phần tử của $H$ phụ thuộc vào một cách chọn, nhưng khi lấy hết mọi lớp kề, các cách chọn triệt tiêu nhau. Muốn vậy, các sai số phải giao hoán, nên ta tính trong nhóm abel $H/H'$.
 
 Trong mục này, $G$ có thể vô hạn. Chỉ cần chỉ số của $H$ hữu hạn.
 

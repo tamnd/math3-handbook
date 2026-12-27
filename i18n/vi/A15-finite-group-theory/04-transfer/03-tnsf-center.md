@@ -32,7 +32,7 @@ Theo Chương 3, ta tìm được $K$ như một phần bù (@thm:schz-abelian).
 
 ## Khi tâm có chỉ số hữu hạn
 
-Nếu tâm lớn, phần lớn các hoán tử phải tầm thường. Với một nhóm vô hạn, điều này có thể được phát biểu chính xác.
+Nếu tâm lớn, ta chờ đợi rằng phần lớn các hoán tử là tầm thường. Với một nhóm vô hạn, điều này có thể được phát biểu chính xác.
 
 ::: theorem thm:tnsf-schur (Schur) {lean="none: Mathlib có cận Subgroup.card_commutator_le_of_finite_commutatorSet theo số các hoán tử"}
 Cho $G$ là một nhóm có tâm với chỉ số hữu hạn $n$. Khi đó nhóm con hoán tử $G'$ hữu hạn, và $x^n = 1$ với mọi $x \in G'$.

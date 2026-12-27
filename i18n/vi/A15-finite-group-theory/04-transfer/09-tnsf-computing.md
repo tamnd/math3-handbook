@@ -19,7 +19,7 @@ Một nhóm hoán vị cấp một triệu có một danh sách ngắn các ph�
 4. Kết quả là $v$.
 :::
 
-Bước 2 tìm được mọi lớp kề, vì các phần tử sinh của $G$ nối chúng với nhau: danh sách kết thúc với một tập các lớp kề đóng dưới phép nhân với các phần tử sinh, và $G$ bắc cầu trên các lớp kề. Các chuỗi ổn định hóa có trong A3 (@alg:alt-schreier-sims). Bước 3 là định nghĩa của phép chuyển. Trong Go, đó là một vòng lặp ngắn, trong đó `tr.Coset(x)` trả về chỉ số của lớp kề của $x$.
+Bước 2 tìm được mọi lớp kề, vì các phần tử sinh của $G$ nối chúng với nhau: danh sách kết thúc với một tập các lớp kề đóng dưới phép nhân với các phần tử sinh, và $G$ bắc cầu trên các lớp kề. Các chuỗi ổn định hóa có trong A3 (@alg:alt-schreier-sims). Bước 3 là định nghĩa của phép chuyển. Trong Go, đó là một vòng lặp ngắn, trong đó `tr.Coset(x)` trả về số thứ tự của lớp kề của $x$.
 
 ```go file=examples/A15/transfer/transfer.go region=transfer
 v := perm.Identity(len(g))
@@ -71,7 +71,7 @@ Trong $\mathrm{GL}_2(5)$, thương cấp 4 là định thức, với các giá t
 Cho $G = \mathrm{GL}_2(5)$, và cho $Z$ là tâm của nó, gồm bốn ma trận vô hướng. Chỉ số là 120, và theo @thm:tnsf-center, phép chuyển là $g \mapsto g^{120}$. Mọi phần tử của $G$ có cấp là ước của 120, nên phép chuyển này tầm thường. Phép chuyển đến một 2-nhóm con Sylow tốt hơn nhiều: nó tìm được toàn bộ định thức. Phép chuyển đến một nhóm con nhỏ là một tích của nhiều nhân tử, và ở đây không còn lại gì của chúng. @prop:tnsf-largest-quotient cần một chỉ số nguyên tố cùng nhau với $p$, và chỉ khi đó ánh xạ lũy thừa mới vô hại.
 :::
 
-Trong lý thuyết trường các lớp, phép chuyển là cây cầu giữa các lớp iđêan của một trường số và các lớp iđêan của một mở rộng [@artin1929]. Trong cuốn sách này, nó trở lại ở Chương 5. Ở đó, câu hỏi là những phần tử nào của $P$ nằm trong $P \cap G'$ khi $P$ không abel.
+Trong lý thuyết trường lớp, phép chuyển là cây cầu giữa các lớp iđêan của một trường số và các lớp iđêan của một mở rộng [@artin1929]. Trong cuốn sách này, nó trở lại ở Chương 5. Ở đó, câu hỏi là những phần tử nào của $P$ nằm trong $P \cap G'$ khi $P$ không abel.
 
 ::: check chk:tnsf-computing
 1. @alg:tnsf-transfer liệt kê bao nhiêu lớp kề với $G = S_6$ và một 3-nhóm con Sylow? Ảnh của phép chuyển là gì?

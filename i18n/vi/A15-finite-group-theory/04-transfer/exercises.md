@@ -81,7 +81,7 @@ Dùng @thm:tnsf-holder, tính số các nhóm của mỗi cấp dưới 1000 kh�
 
 1. Có bao nhiêu cấp như thế, kể cả 1? Mỗi giá trị của $f$ xuất hiện bao nhiêu lần?
 2. Giá trị lớn nhất là bao nhiêu, và nó xuất hiện với những cấp nào?
-3. Các giá trị 3 và 7 chỉ xuất hiện với các cấp 609 và 903. Giải thích chúng bằng các ước nguyên tố của hai cấp này.
+3. Các giá trị 3 và 7 lần lượt chỉ xuất hiện với cấp 609 và cấp 903. Giải thích chúng bằng các ước nguyên tố của hai cấp này.
 :::
 
 ::: exercise exr:tnsf-lean-transfer {level=2 lean=true}

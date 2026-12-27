@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A15-finite-group-theory/04-transfer/solutions.md
-source_hash: "35bd6ae4"
+source_hash: "723c1f83"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ reviewed_by: ""
 ::: answer chk:tnsf-computing
 1. Nó liệt kê $720/9 = 80$ lớp kề. Nhóm $S_6/S_6'$ có cấp 2, nên $S_6$ không có thương nào cấp 3. Theo @prop:tnsf-largest-quotient, ảnh là tầm thường.
 2. Không có nhóm con chuẩn tắc nào chỉ số 3. Tổng quát hơn, không có thương nào khác 1 là một 3-nhóm, vì mọi 3-nhóm khác 1 đều có một thương cấp 3.
-3. Để tìm các chu trình, với mỗi $t_i$ ta cần chỉ số của lớp kề của $gt_i$. Đó là $n$ lần tìm kiếm trong danh sách, như trước. Sau đó các phần tử $s_j^{-1}g^{r_j}s_j$ tốn ít công, vì chúng không cần lần tìm kiếm nào.
+3. Để tìm các chu trình, với mỗi $t_i$ ta cần số thứ tự của lớp kề của $gt_i$. Đó là $n$ lần tìm kiếm trong danh sách, như trước. Sau đó các phần tử $s_j^{-1}g^{r_j}s_j$ tốn ít công, vì chúng không cần lần tìm kiếm nào.
 :::
 
 ## Bài tập
@@ -158,7 +158,7 @@ Nó chỉ bằng $xy$ khi $x = 1$. Vậy $u$ có hai điểm bất động và 5
 :::
 
 ::: solution exr:tnsf-756
-Giả sử $G$ là một nhóm đơn cấp 756. Kế hoạch là chứng minh rằng hai 3-nhóm con Sylow có giao nhỏ, và mỗi giao như thế tạo ra đủ nhiều phần tử cấp 6. Khi đó có quá nhiều phần tử. Như trong Mục 4.7, $|G|$ là ước của $d!/2$ nếu $G$ có một nhóm con chỉ số $d > 1$. Vậy không có nhóm con nào chỉ số 2, 4 hoặc 7, vì $2!/2 = 1$, $4!/2 = 12$ và $7!/2 = 2520$.
+Giả sử $G$ là một nhóm đơn cấp 756. Kế hoạch là chứng minh rằng hai 3-nhóm con Sylow khác nhau bất kỳ có giao nhỏ, và mỗi giao như thế tạo ra đủ nhiều phần tử cấp 6. Khi đó có quá nhiều phần tử. Như trong Mục 4.7, $|G|$ là ước của $d!/2$ nếu $G$ có một nhóm con chỉ số $d > 1$. Vậy không có nhóm con nào chỉ số 2, 4 hoặc 7, vì $2!/2 = 1$, $4!/2 = 12$ và $7!/2 = 2520$.
 
 *Các phần tử cấp 7.* Các ước của 108 đồng dư với 1 modulo 7 là 1 và 36. Vậy có ba mươi sáu 7-nhóm con Sylow, và chúng chứa $36 \cdot 6 = 216$ phần tử cấp 7. Với một nhóm $S$ trong số đó, ta có $|N_G(S)| = 21$. Theo @thm:tnsf-burnside, $N_G(S) \ne C_G(S)$, nên $C_G(S) = S$. Nói riêng, không có phần tử cấp 3 nào giao hoán với một phần tử cấp 7.
 
@@ -176,7 +176,7 @@ Cho $W$ là nghịch ảnh của $V_4$ trong $H$. Nhóm con $D$ nằm trong tâm
 
 *Phép đếm.* Cho $\mathcal{D}$ là tập tất cả các giao cấp 3 của hai 3-nhóm con Sylow. Cho $D \in \mathcal{D}$. Nếu $D$ nằm trong một 3-nhóm con Sylow $P$, thì $N_P(D)$ là một trong bốn 3-nhóm con Sylow của $N_G(D)$. Các $P$ khác nhau cho các nhóm khác nhau, vì hai nhóm $P$ khác nhau không bao giờ có 9 phần tử chung. Vậy $D$ nằm trong nhiều nhất bốn 3-nhóm con Sylow.
 
-Nếu ta đếm mỗi phần tử một lần cho mỗi nhóm chứa nó, thì hai mươi tám 3-nhóm con Sylow có $28 \cdot 26 = 728$ phần tử khác 1. Một phần tử nằm trong nhiều hơn một nhóm sinh ra một $D \in \mathcal{D}$ nào đó, và nó được đếm nhiều nhất 4 lần. Có $2\,|\mathcal{D}|$ phần tử như thế. Vậy số các phần tử $x \ne 1$ có cấp là một lũy thừa của 3 ít nhất là $728 - 3 \cdot 2\,|\mathcal{D}|$. Có ít nhất $6\,|\mathcal{D}|$ phần tử cấp 6. Cùng với các phần tử cấp 7, ta được ít nhất
+Nếu ta đếm mỗi phần tử một lần cho mỗi nhóm chứa nó, thì hai mươi tám 3-nhóm con Sylow có $28 \cdot 26 = 728$ phần tử khác 1. Nếu một phần tử như thế nằm trong nhiều hơn một nhóm, thì nó sinh ra một $D \in \mathcal{D}$ nào đó, và nó được đếm nhiều nhất 4 lần. Có $2\,|\mathcal{D}|$ phần tử nằm trong nhiều hơn một nhóm. Vậy số các phần tử $x \ne 1$ có cấp là một lũy thừa của 3 ít nhất là $728 - 3 \cdot 2\,|\mathcal{D}|$. Có ít nhất $6\,|\mathcal{D}|$ phần tử cấp 6. Cùng với các phần tử cấp 7, ta được ít nhất
 $$
 728 - 6\,|\mathcal{D}| + 6\,|\mathcal{D}| + 216 = 944
 $$
@@ -207,7 +207,7 @@ Cho $p$ là một số nguyên tố và $\hat P$ là một $p$-nhóm con Sylow c
 | 24 | 2 | 546 |
 
 2. Giá trị lớn nhất là 24, với các cấp $546 = 2 \cdot 3 \cdot 7 \cdot 13$ và $798 = 2 \cdot 3 \cdot 7 \cdot 19$.
-3. Các giá trị 3 và 7 xuất hiện một lần. Với $609 = 3 \cdot 7 \cdot 29$, số nguyên tố 3 có thể tác động lên 7, và 7 có thể tác động lên 29, nhưng 3 không thể tác động lên 29. Các số hạng là 1 với $d = 609$, 1 với $d = 203$ và 1 với $d = 87$. Với $903 = 3 \cdot 7 \cdot 43$, số nguyên tố 3 còn có thể tác động lên 43. Các số hạng là 1 với $d = 903$, $(3^2 - 1)/(3 - 1) = 4$ với $d = 301$, 1 với $d = 129$ và 1 với $d = 43$.
+3. Mỗi giá trị 3 và 7 chỉ xuất hiện một lần. Với $609 = 3 \cdot 7 \cdot 29$, số nguyên tố 3 có thể tác động lên 7, và 7 có thể tác động lên 29, nhưng 3 không thể tác động lên 29. Các số hạng là 1 với $d = 609$, 1 với $d = 203$ và 1 với $d = 87$. Với $903 = 3 \cdot 7 \cdot 43$, số nguyên tố 3 còn có thể tác động lên 43. Các số hạng là 1 với $d = 903$, $(3^2 - 1)/(3 - 1) = 4$ với $d = 301$, 1 với $d = 129$ và 1 với $d = 43$.
 
 Chương trình cộng một số hạng cho mỗi ước $d$ của $n$. Lời gọi `Factors(n)` cho các số nguyên tố `P` cùng với số mũ của chúng. Số hạng được tính như sau.
 

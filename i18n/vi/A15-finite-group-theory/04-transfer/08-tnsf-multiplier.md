@@ -1,7 +1,7 @@
 ---
 title: "Mở rộng tâm và nhân tử Schur"
 source: content/A15-finite-group-theory/04-transfer/08-tnsf-multiplier.md
-source_hash: "35ae05da"
+source_hash: "2138495f"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Với $E = \mathrm{SL}_2(5)$, 2-nhóm con Sylow là $Q_8$, và $Q_8' = \{1, -1\}
 Một nhóm $G$ là một **nhóm hoàn hảo** nếu $G = G'$.
 :::
 
-Mọi nhóm đơn không abel đều hoàn hảo. Một nhóm giải được chỉ hoàn hảo khi nó tầm thường. Một đồng cấu từ một nhóm hoàn hảo đến một nhóm abel là tầm thường, và điều này làm cho các đồng cấu từ các nhóm hoàn hảo trở nên cứng: hai đồng cấu chỉ khác nhau bởi các phần tử nằm trong tâm thì bằng nhau. Ta dùng lập luận này nhiều lần, nên ta viết nó ra.
+Mọi nhóm đơn không abel đều hoàn hảo. Một nhóm giải được chỉ hoàn hảo khi nó tầm thường. Một đồng cấu từ một nhóm hoàn hảo đến một nhóm abel là tầm thường, và điều này làm cho các đồng cấu từ các nhóm hoàn hảo trở nên cứng: hai đồng cấu chỉ khác nhau bởi các phần tử nằm trong tâm thì bằng nhau. Ta dùng lập luận này nhiều lần, nên ta phát biểu nó thành một bổ đề.
 
 ::: lemma lem:tnsf-perfect (Hai sự kiện về các nhóm hoàn hảo) {lean="none: hai sự kiện ngắn, không có trong Mathlib dưới dạng này"}
 Cho $\pi : E \to G$ là một mở rộng tâm.
@@ -55,14 +55,14 @@ Cho $\pi : E \to G$ là một mở rộng tâm.
 Một **mở rộng tâm phổ dụng** của $G$ là một mở rộng tâm $\pi : \hat G \to G$ sao cho với mỗi mở rộng tâm $\varepsilon : E \to G$ có đúng một đồng cấu $\varphi : \hat G \to E$ thỏa mãn $\varepsilon\varphi = \pi$. Với một nhóm hoàn hảo $G$, **nhân tử Schur** $M(G)$ là hạt nhân của mở rộng tâm phổ dụng của nó.
 :::
 
-Như mọi khi với một định nghĩa kiểu này, hai mở rộng tâm phổ dụng của $G$ đẳng cấu với nhau bởi đúng một đẳng cấu trên $G$. Vậy $M(G)$ được xác định sai khác một đẳng cấu. Sự tồn tại của nó là một định lý.
+Như mọi khi với một định nghĩa kiểu này, hai mở rộng tâm phổ dụng của $G$ đẳng cấu với nhau bởi đúng một đẳng cấu trên $G$, tức là một đẳng cấu tương thích với hai ánh xạ đến $G$. Vậy $M(G)$ được xác định sai khác một đẳng cấu. Sự tồn tại của nó là một định lý.
 
 ::: theorem thm:tnsf-universal (Mở rộng tâm phổ dụng của một nhóm hoàn hảo) {lean="none: không có trong Mathlib"}
 Cho $G$ là một nhóm hoàn hảo, và cho $G \cong F/R$ với một nhóm tự do $F$ và một nhóm con chuẩn tắc $R$ của $F$. Khi đó:
 
 1. $F'/[F, R] \to G$ là một mở rộng tâm phổ dụng của $G$, và nhóm $F'/[F, R]$ là hoàn hảo. Vậy $M(G) \cong (R \cap F')/[F, R]$.
 2. Nếu $\varepsilon : E \to G$ là một mở rộng tâm với $E$ hoàn hảo, thì đồng cấu $\hat G \to E$ là toàn ánh, và $\ker \varepsilon$ là một thương của $M(G)$.
-3. Nếu $G$ hữu hạn, thì $\hat G$ và $M(G)$ hữu hạn. Một số nguyên tố $p$ chỉ là ước của $|M(G)|$ khi các $p$-nhóm con Sylow của $G$ không cyclic.
+3. Nếu $G$ hữu hạn, thì $\hat G$ và $M(G)$ hữu hạn. Một số nguyên tố $p$ chỉ có thể là ước của $|M(G)|$ khi các $p$-nhóm con Sylow của $G$ không cyclic.
 :::
 
 ::: proof
@@ -88,7 +88,7 @@ Nhóm $\mathrm{SL}_2(5)$ là hoàn hảo, $\mathrm{SL}_2(5)/\{1, -1\} \cong A_5$
 :::
 
 ::: proof
-*$\mathrm{SL}_2(5)$ là hoàn hảo.* Với $x \in \mathbb{F}_5$, cho $u(x) = \begin{pmatrix} 1 & x \\ 0 & 1 \end{pmatrix}$, và cho $u^-(x)$ là chuyển vị của nó. Các ma trận này sinh ra $\mathrm{SL}_2(5)$. Thật vậy, phép nhân bên trái với chúng cộng một bội của một hàng vào hàng kia. Lấy một ma trận có cột thứ nhất là $(a, c)$. Nếu $c = 0$, thì $a \ne 0$, và ta cộng hàng thứ nhất vào hàng thứ hai. Vậy cho $c \ne 0$. Một bội của hàng thứ hai làm cho $a = 1$, rồi một bội của hàng thứ nhất làm cho $c = 0$. Định thức bằng 1, nên bây giờ ma trận là một $u(x)$ nào đó.
+*$\mathrm{SL}_2(5)$ là hoàn hảo.* Với $x \in \mathbb{F}_5$, cho $u(x) = \begin{pmatrix} 1 & x \\ 0 & 1 \end{pmatrix}$, và cho $u^-(x)$ là ma trận chuyển vị của nó. Các ma trận này sinh ra $\mathrm{SL}_2(5)$. Thật vậy, phép nhân bên trái với chúng cộng một bội của một hàng vào hàng kia. Lấy một ma trận có cột thứ nhất là $(a, c)$. Nếu $c = 0$, thì $a \ne 0$, và ta cộng hàng thứ nhất vào hàng thứ hai. Vậy cho $c \ne 0$. Một bội của hàng thứ hai làm cho $a = 1$, rồi một bội của hàng thứ nhất làm cho $c = 0$. Định thức bằng 1, nên bây giờ ma trận là một $u(x)$ nào đó.
 
 Cho $h$ là ma trận đường chéo với các phần tử $2$ và $2^{-1} = 3$. Khi đó $hu(x)h^{-1} = u(4x)$, và hoán tử $[h, u(x)] = u(4x)\,u(x)^{-1} = u(3x)$. Vậy mọi $u(x)$ là hoán tử. Tương tự, $hu^-(x)h^{-1} = u^-(4x)$, vì $3 \cdot 3 = 4$ trong $\mathbb{F}_5$, và $[h, u^-(x)] = u^-(3x)$. Vậy mọi phần tử sinh là hoán tử, và nhóm là hoàn hảo.
 
@@ -102,7 +102,7 @@ Cho $h$ là ma trận đường chéo với các phần tử $2$ và $2^{-1} = 3
 Vậy câu trả lời cho câu hỏi ở đầu mục là không: lớn gấp đôi là giới hạn. Nếu $E \to A_5$ là một mở rộng tâm với $E$ hoàn hảo, thì $E$ là $A_5$ hoặc $\mathrm{SL}_2(5)$. Một mở rộng tâm với $E$ không hoàn hảo có $E'$ là một trong hai nhóm này, theo @lem:tnsf-perfect, và $E$ là tích của $E'$ với một nhóm con của tâm.
 
 ::: check chk:tnsf-multiplier
-1. $\mathrm{SL}_2(5) \times \mathbb{Z}/3$ có hoàn hảo không? Mô tả đồng cấu trên $A_5$ từ $\hat G = \mathrm{SL}_2(5)$ đến nhóm này.
+1. $\mathrm{SL}_2(5) \times \mathbb{Z}/3$ có hoàn hảo không? Mô tả đồng cấu từ $\hat G = \mathrm{SL}_2(5)$ đến nhóm này tương thích với hai ánh xạ đến $A_5$.
 2. Cho $G$ là một nhóm hoàn hảo hữu hạn có cấp không chia hết cho $p^2$. Số $p$ có thể là ước của $|M(G)|$ không?
 3. Phần tử nào của $\mathrm{SL}_2(5)$ có cấp 2? Các phần tử nằm trên một tích của hai chuyển vị rời nhau trong $A_5$ có những cấp nào?
 :::

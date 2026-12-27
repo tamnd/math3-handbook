@@ -21,7 +21,7 @@ Nếu $P$ là một $p$-nhóm con Sylow, thì định nghĩa nói rằng $G = KP
 :::
 
 ::: example ex:tnsf-complements (Những nhóm nào có p-phần bù chuẩn tắc)
-Nhóm $S_3$ có 2-phần bù chuẩn tắc $A_3$. Nó không có 3-phần bù chuẩn tắc, vì các phần tử cấp 2 sinh ra cả nhóm. Nhóm $A_4$ có 3-phần bù chuẩn tắc $V_4$ và không có 2-phần bù chuẩn tắc. Một nhóm lũy linh có một $p$-phần bù chuẩn tắc với mỗi $p$, đó là tích các nhóm con Sylow khác của nó (@thm:solv-finite-nilpotent). Một nhóm đơn không abel không có phần bù nào như thế với một ước nguyên tố của cấp của nó.
+Nhóm $S_3$ có 2-phần bù chuẩn tắc $A_3$. Nó không có 3-phần bù chuẩn tắc, vì các phần tử cấp 2 sinh ra cả nhóm. Nhóm $A_4$ có 3-phần bù chuẩn tắc $V_4$ và không có 2-phần bù chuẩn tắc. Một nhóm lũy linh có một $p$-phần bù chuẩn tắc với mỗi $p$, đó là tích các nhóm con Sylow khác của nó (@thm:solv-finite-nilpotent). Một nhóm đơn không abel không có phần bù nào như thế với bất kỳ ước nguyên tố nào của cấp của nó.
 :::
 
 ## Các phần tử liên hợp trong tâm của một nhóm con Sylow
@@ -56,7 +56,7 @@ Số $|G : P|$ nguyên tố cùng nhau với $p$, nên ánh xạ lũy thừa là
 Gọi $K$ là hạt nhân của $V$. Khi đó $V(G) = P$ và $|G : K| = |P|$. Vậy $|K| = |G : P|$ nguyên tố cùng nhau với $p$, và $K$ là một $p$-phần bù chuẩn tắc.
 :::
 
-Giả thiết về $P$ chính là $N_G(P) = C_G(P)$. Nó bao hàm việc $P$ là abel, vì $P \le N_G(P)$. Chỉ giả thiết rằng $P$ là chuẩn hóa tử của chính nó thì không đủ, như một 2-nhóm con Sylow của $S_4$ cho thấy. Chỉ giả thiết rằng $P$ là abel cũng không đủ, như $A_5$ cho thấy với $p = 2$, khi $N_G(P) \cong A_4$. Cả hai nhóm này đều không có 2-phần bù chuẩn tắc.
+Giả thiết về $P$ chính là $N_G(P) = C_G(P)$. Nó bao hàm việc $P$ là abel, vì $P \le N_G(P)$. Chỉ giả thiết rằng $P$ là chuẩn hóa tử của chính nó thì không đủ, như một 2-nhóm con Sylow của $S_4$ cho thấy. Chỉ giả thiết rằng $P$ là abel cũng không đủ, như $A_5$ cho thấy với $p = 2$, trong đó $N_G(P) \cong A_4$. Cả hai nhóm này đều không có 2-phần bù chuẩn tắc.
 
 ## Số nguyên tố nhỏ nhất
 
