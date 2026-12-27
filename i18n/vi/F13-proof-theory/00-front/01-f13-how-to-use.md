@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/F13-proof-theory/00-front/01-f13-how-to-use.md
-source_hash: "947b24ec"
+source_hash: "5ba522c9"
 translator: agent
 reviewed_by: ""
 ---
