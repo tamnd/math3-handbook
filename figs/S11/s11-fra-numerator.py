@@ -5,11 +5,19 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from fractions import Fraction
 
+from mhb.figlib import figure  # noqa: E402
+
 X = 6
 S = 0.9
 
 
-def tikz() -> str:
+ALT = ("Two bars with the same left end. The upper bar is x plus 1; a thick mark in its middle shows its half, x "
+       "plus 1 over 2, equal to 7 halves. The lower bar is x over 2 plus 1, equal to 4, and it ends to the right "
+       "of that mark.")
+
+
+@figure("s11-fra-numerator", alt=ALT)
+def tikz(_canvas) -> str:
     half = Fraction(X + 1, 2)
     wrong = Fraction(X, 2) + 1
     assert half == Fraction(7, 2) and wrong == 4 and half != wrong

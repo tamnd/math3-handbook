@@ -5,11 +5,18 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from fractions import Fraction
 
+from mhb.figlib import figure  # noqa: E402
+
 D = 120
 VS = [120, 60, 40, 30, 20, 10, 1]
 
 
-def tikz() -> str:
+ALT = ("A table with two rows. The speeds v are 120, 60, 40, 30, 20, 10, 1 and 0. The times t under them are 1, 2, "
+       "3, 4, 6, 12, 120, and the word none under the speed 0; that last column is tinted.")
+
+
+@figure("s11-for-speed-table", alt=ALT)
+def tikz(_canvas) -> str:
     ts = [Fraction(D, v) for v in VS]
     assert all(t * v == D for t, v in zip(ts, VS))
     rows = [["{speed $v$}"] + [num(v) for v in VS] + ["0"], ["{time $t$}"] + [num(t) for t in ts] + ["{none}"]]

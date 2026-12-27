@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.08pt" height="111.97pt" viewBox="0 0 306.08 111.97">
-<!-- figure s1-ten-and-three from figs/S1/s1-ten-and-three.py; fig:ten-and-three -->
-<metadata id="m3-figure">{"name": "s1-ten-and-three", "source": "figs/S1/s1-ten-and-three.py", "function": "", "labels": ["fig:ten-and-three"], "sha256": "4c12fc772b37d691cb8d83761957c3bb1e7ab95a816de47beb14c966bea356d2"}</metadata>
+<!-- figure s1-ten-and-three from figs/S1/s1-ten-and-three.py, function tikz; fig:ten-and-three -->
+<metadata id="m3-figure">{"name": "s1-ten-and-three", "source": "figs/S1/s1-ten-and-three.py", "function": "tikz", "labels": ["fig:ten-and-three"], "sha256": "ce6efa185f15f06ee2b5d9a146aff275f91150188f361ae02dfb474d4126b753", "alt": "Left, (a): a full ten frame with the number 10 beside it, and under it a ten frame with 3 counters and the number 3. Right, (b): a wide card 10, a plus sign and a narrow card 3. An arrow leads down to the two cards together: the 3 lies on the 0 of the 10, and they show 13."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

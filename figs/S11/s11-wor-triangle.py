@@ -4,12 +4,19 @@ import os, sys, math
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 X = (180 - 20) // 4
 A, B, C = X, 2 * X, X + 20
 BASE = 5.0
 
 
-def tikz() -> str:
+ALT = ("A triangle with the angle x at the lower left, the angle 2x at the lower right and the angle x plus 20 at "
+       "the top. Below stands x equals 40, 2x equals 80, x plus 20 equals 60.")
+
+
+@figure("s11-wor-triangle", alt=ALT)
+def tikz(_canvas) -> str:
     assert A + B + C == 180
     ac = BASE * math.sin(math.radians(B)) / math.sin(math.radians(C))
     cx, cy = ac * math.cos(math.radians(A)), ac * math.sin(math.radians(A))

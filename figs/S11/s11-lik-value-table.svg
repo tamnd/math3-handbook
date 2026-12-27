@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.9pt" height="51.15pt" viewBox="0 0 226.9 51.15">
-<!-- figure s11-lik-value-table from figs/S11/s11-lik-value-table.py; fig:lik-value-table -->
-<metadata id="m3-figure">{"name": "s11-lik-value-table", "source": "figs/S11/s11-lik-value-table.py", "function": "", "labels": ["fig:lik-value-table"], "sha256": "9e8f24c40139a7a64a84a141c62ade438559ffc026d533570d08861f249bbcee"}</metadata>
+<!-- figure s11-lik-value-table from figs/S11/s11-lik-value-table.py, function tikz; fig:lik-value-table -->
+<metadata id="m3-figure">{"name": "s11-lik-value-table", "source": "figs/S11/s11-lik-value-table.py", "function": "tikz", "labels": ["fig:lik-value-table"], "sha256": "8bb4aae264410283dadaaea36d87c5df416191362291805c6b4c61715de131f8", "alt": "A table for x from minus 2 to 4. The row of 2x plus 3x and the row of 5x are the same, minus 10, minus 5, 0, 5, 10, 15, 20, and all their cells are tinted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

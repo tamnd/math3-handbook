@@ -6,6 +6,8 @@ its real part 3 and its imaginary part 2i. Method: the script takes Python compl
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -139,7 +141,13 @@ def arc(v, a, b, r=0.6, dx=0.0, col="ink!70", text=None, d=0.32, opt="constr"):
         out += "\n" + rf"\node[{col.split('!')[0]}] at {P(add(v, ((r + d) * math.cos(tm), (r + d) * math.sin(tm))), dx)} {{{text}}};"
     return out
 
-def tikz() -> str:
+ALT = ("A grid with the real axis and the imaginary axis and six points: 3 plus 2i, 3i, minus 2 plus i, minus 1, "
+       "minus 3 minus 2i and 2 minus 2i. From 3 plus 2i dashed lines go to 3 on the real axis and to 2i on the "
+       "imaginary axis.")
+
+
+@figure("s23-plane-points", alt=ALT)
+def tikz(_canvas) -> str:
     zs = [3 + 2j, -2 + 1j, -3 - 2j, 2 - 2j, -1 + 0j, 3j]
     names = ["$3 + 2i$", "$-2 + i$", "$-3 - 2i$", "$2 - 2i$", "$-1$", "$3i$"]
     pos = ["above right", "above left", "below left", "below right", "above left", "right"]

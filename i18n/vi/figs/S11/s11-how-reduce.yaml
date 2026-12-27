@@ -4,3 +4,5 @@
 'solutions': 'nghiệm'
 'none': 'vô nghiệm'
 'every number': 'mọi số'
+alt:
+  s11-how-reduce: 'Một bảng gồm ba phương trình cùng dạng a x bằng b, các số a và b, và nghiệm. Phương trình thứ nhất trở thành 2x bằng âm 6, có nghiệm âm 3. Phương trình thứ hai trở thành 0x bằng âm 5, vô nghiệm. Phương trình thứ ba trở thành 0x bằng 0, và mọi số đều là nghiệm.'

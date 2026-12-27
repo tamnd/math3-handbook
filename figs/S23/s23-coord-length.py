@@ -5,6 +5,8 @@ that the length computed from the components is 5 and equals the distance from O
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -109,7 +111,12 @@ def arc(v, a, b, r=0.6, dx=0.0, col="ink!70", text=None, d=0.32):
 V = (4, 3)
 
 
-def tikz() -> str:
+ALT = ("A right triangle on a grid with a horizontal side 4 from O and a vertical side 3. The arrow from O along "
+       "the longest side is marked with the square root of 4 squared plus 3 squared, equals 5.")
+
+
+@figure("s23-coord-length", alt=ALT)
+def tikz(_canvas) -> str:
     O = (0, 0)
     V1 = (V[0], 0)
     L = math.sqrt(V[0] ** 2 + V[1] ** 2)

@@ -4,11 +4,19 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11_bot import *
 
+from mhb.figlib import figure  # noqa: E402
+
 SX, SY = 0.95, 0.2
 X0, X1, Y0, Y1 = 0, 6, 0, 22
 
 
-def tikz() -> str:
+ALT = ("Two rising lines on a grid for x from 0 to 6. The steeper line y equals 3x plus 4 starts at height 4, and "
+       "the line y equals x plus 10 starts at height 10. They cross at a dot with the label (3, 13), and dashed "
+       "lines go from the dot to both axes.")
+
+
+@figure("s11-bot-graph", alt=ALT)
+def tikz(_canvas) -> str:
     x = value_level(3, 4, 1, 10)
     y = 3 * x + 4
     out = axes(X0, X1 + 0.4, Y0, Y1, SX, SY, ystep=2, ylabel_every=4)

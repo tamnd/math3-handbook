@@ -4,12 +4,20 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 D, VA, VB = 60, 18, 12
 T = D // (VA + VB)
 U = 0.16
 
 
-def tikz() -> str:
+ALT = ("Three number lines from 0 to 60 km, with a round mark for A, 18 km/h, and a square mark for B, 12 km/h. "
+       "(a), t equals 0: A at 0 and B at 60, 60 km apart. (b), t equals 1: A at 18 and B at 48, 30 km apart. (c), "
+       "t equals 2: both at 36.")
+
+
+@figure("s11-wor-cyclists", alt=ALT)
+def tikz(_canvas) -> str:
     assert VA * T + VB * T == D
     out = ""
     for t in range(T + 1):

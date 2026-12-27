@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="204.3pt" height="153.5pt" viewBox="0 0 204.3 153.5">
-<!-- figure s23-space-line from figs/S23/s23-space-line.py; fig:space-line -->
-<metadata id="m3-figure">{"name": "s23-space-line", "source": "figs/S23/s23-space-line.py", "function": "", "labels": ["fig:space-line"], "sha256": "2b943e4bb76bc48a46ab0757ab6790db4e93b29732ebb84424bdd91812903d81"}</metadata>
+<!-- figure s23-space-line from figs/S23/s23-space-line.py, function tikz; fig:space-line -->
+<metadata id="m3-figure">{"name": "s23-space-line", "source": "figs/S23/s23-space-line.py", "function": "tikz", "labels": ["fig:space-line"], "sha256": "682c8d9c024139dd30cf32ed484a6e1a5a81568e27ea9a5c23886d1639ae1d1c", "alt": "Axes x, y and z with a rising line in space. On it lie A with t equals 0, M with t equals one half and B with t equals 1, and the arrow d starts at A. Dashed vertical lines go from the three points down to three dots on the grey floor; these dots lie on a line, the shadow of the first."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
