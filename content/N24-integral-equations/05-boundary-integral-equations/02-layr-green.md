@@ -40,6 +40,12 @@ So $F$ is one to one for $|s| < \varepsilon_0$ with some $\varepsilon_0$. The po
 *Part 5.* By @eq:layr-tube-derivative the derivative of $t \mapsto F(t, s)$ is a positive multiple of $\gamma'(t)$. So $\Gamma_s$ is a simple closed curve of class $C^1$ with the tangent vector $T(t)$ and the given length element. Let $s < 0$, let $\Omega_s$ be the set in the lemma, and let $W_s$ be the union of $\Omega'$, $\Gamma$ and the points $F(t, \sigma)$ with $s < \sigma < 0$. Then the plane without $\Gamma_s$ is the union of the disjoint sets $\Omega_s$ and $W_s$. The set $W_s$ is open, as it is the union of $\Omega'$ and the points $F(t, \sigma)$ with $s < \sigma < \varepsilon_0$. These two sets are connected and have common points, so $W_s$ is connected. The complement of $\Omega_s$ is the union of $\Omega' \cup \Gamma$, which is closed, and of the compact set of the $F(t, \sigma)$ with $s \le \sigma \le 0$. So $\Omega_s$ is open. By @thm:jordan-curve the plane without $\Gamma_s$ has exactly two connected parts. One of them is $W_s$, which is not bounded. So the other one, the inside, is $\Omega_s$. Points $F(t, s + \delta)$ with small $\delta > 0$ are not in $\Omega_s$, so $n(t)$ points out of $\Omega_s$. The proof for $s > 0$ is the same with $\Omega$ and $\Omega'$ exchanged.
 :::
 
+@fig:layr-parallel shows why $s$ has to be small. On the ellipse with the half axes 2 and 1 the largest curvature is $\frac{a}{b^2} = 2$, at the ends of the long axis. For $s < -\frac12$ the factor $1 + s\kappa$ is negative there, and the curve $\Gamma_s$ crosses itself.
+
+::: figure fig:layr-parallel {fig=n24-layr-parallel width=0.8}
+The ellipse with the half axes 2 and 1 and its parallel curves for $s = .3$, $s = -.3$ and $s = -.8$. Each short line is normal to all of them. The curve for $s = -.8$ has four sharp points and crosses itself.
+:::
+
 Two consequences are used in every section of this chapter. The first one is a formula with a flux. Let $G$ be a field of class $C^1$ on an open set that contains $\Gamma_s$ and its inside $\Omega_s$. By @prop:green-flux-form and part 5
 $$ \int_{\Omega_s} \operatorname{div} G \, dx = \int_\Gamma G(y + s \, n(y)) \cdot n(y) \, (1 + s \kappa(y)) \, ds(y) . $$ {#eq:layr-flux}
 All parallel curves carry the parameter of $\Gamma$, so this is an integral over the fixed curve $\Gamma$. The second consequence is an inequality. Let $x \in \mathbb{R}^2$, let $x_0$ be a point of $\Gamma$ with the least distance from $x$, and let $y \in \Gamma$. Then $|x - x_0| \le |x - y|$, and so
