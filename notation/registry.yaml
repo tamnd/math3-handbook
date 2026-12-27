@@ -1326,6 +1326,8 @@ symbols:
         meaning: 'the matrix of the second moments of a random vector X, the mean of X X^T'
       - scope: F14/03-string-diagrams
         meaning: 'a monoidal signature with the letters S and the boxes B'
+      - scope: P7/12-convolution-theorem
+        meaning: 'the best limit covariance \dot\psi I^{-1} \dot\psi^T of regular estimators of \psi'
   - latex: '\lVert . \rVert_F'
     meaning: the Frobenius norm of a matrix, the square root of the sum of the squares of its entries
     concept: frobenius-norm
@@ -4256,6 +4258,8 @@ symbols:
         meaning: 'the convolution over a factor of a kernel H and a function f, the integral of H(x, x'') f(x'') for the conditional measure at x'
       - scope: N24/01-volterra-equations
         meaning: 'the convolution on the half-line, the integral of a(t - s) b(s) over (0, t)'
+      - scope: P7/12-convolution-theorem
+        meaning: 'the convolution of two laws, the law of the sum of two independent vectors'
   - latex: '\operatorname{Cov}(.)'
     meaning: the covariance of X and Y
     concept: covariance
@@ -5335,6 +5339,8 @@ symbols:
         meaning: 'the largest size of a Boolean function of n variables'
       - scope: N23/03-summability
         meaning: 'with the upper index k, the sum of A_{n-j}^k a_j over j <= n for a series with the terms a_j'
+      - scope: P7/12-convolution-theorem
+        meaning: 'the scaled error \sqrt n (T_n - \psi(\theta_0)) of an estimator with the target at \theta_0'
   - latex: '\operatorname{ord}(.)'
     meaning: the order of an element of a group
     concept: order-of-element
@@ -5895,6 +5901,8 @@ symbols:
         meaning: 'the space of the Lagrangian subspaces of R^{2n}, as \Lambda(n)'
       - scope: N23/11-mellin-and-hankel
         meaning: 'the Dirichlet series of a harmonic sum, the sum of \lambda_k \mu_k^{-s}'
+      - scope: P7/12-convolution-theorem
+        meaning: 'the limit of the likelihood ratios of the local parameter h against 0, as \Lambda(h) = e^{h^T \Delta - h^T I h/2}'
   # T1 Elementary Number Theory, Chapter 6
   - latex: 'r_2(.)'
     meaning: the number of pairs of integers (x, y) with x^2 + y^2 = n
@@ -20422,3 +20430,17 @@ symbols:
   - latex: '\operatorname{acl}^{\mathrm{eq}}(.)'
     meaning: 'the set of the elements of \mathbb{U}^{\mathrm{eq}} that are algebraic over a set A'
     volume: F8
+  # P7 Mathematical Statistics, Chapter 12
+  - latex: 'E_{n,h}'
+    meaning: 'the mean of n data under \theta_0 + h/\sqrt n'
+    volume: P7
+  - latex: 'V_\tau'
+    meaning: 'the covariance matrix (I + \tau^{-2} 1)^{-1} of the posterior law of a normal shift under the prior N(0, \tau^2 1)'
+    volume: P7
+  - latex: '\ell_\varepsilon'
+    meaning: 'the lower envelope of a loss \ell, its least value in the ball of radius \varepsilon around a point'
+    concept: bowl-shaped-loss
+    volume: P7
+  - latex: 'P_{t,g}'
+    meaning: 'the law (1 + t g) dP on a curve through P with the score g'
+    volume: P7

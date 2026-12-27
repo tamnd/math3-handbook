@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.64pt" height="190.87pt" viewBox="0 0 301.64 190.87">
 <!-- figure c7-gopt-squaring from figs/C7/c7-gopt-squaring.py, function squaring; fig:gopt-squaring -->
-<metadata id="m3-figure">{"name": "c7-gopt-squaring", "source": "figs/C7/c7-gopt-squaring.py", "function": "squaring", "labels": ["fig:gopt-squaring"], "sha256": "875d4784e96d7def5bafd7933a7b8986495921776562aef38aefe4ee76d27b62", "alt": "Một đồ thị của số bit trên thang lôgarit theo số bước k từ 0 đến 8. Đường nét đứt có hình vuông, bình phương lặp lại: 2, 3, 5, 9, 17, 33, 65, 129, 257. Đường chấm có hình tam giác, phép khử không rút gọn: 5, 11, 32, 113, 437, 1741, 6955, 27809, 27809. Đường liền có chấm, phép khử ở dạng tối giản: 5, 10, 12, 17, 23, 29, 34, 37, 37."}</metadata>
+<metadata id="m3-figure">{"name": "c7-gopt-squaring", "source": "figs/C7/c7-gopt-squaring.py", "function": "squaring", "labels": ["fig:gopt-squaring"], "sha256": "378c18b431af465324c81e55ee41c43f8ac140bd4baa13584870f946a687736b", "alt": "Một đồ thị của số bit trên thang lôgarit theo số bước k từ 0 đến 8. Đường nét đứt có hình vuông, bình phương lặp lại: 2, 3, 5, 9, 17, 33, 65, 129, 257. Đường chấm có hình tam giác, phép khử không rút gọn: 5, 11, 32, 113, 437, 1741, 6955, 27809, 27809. Đường liền có chấm, phép khử ở dạng tối giản: 5, 10, 12, 17, 23, 29, 34, 37, 37."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

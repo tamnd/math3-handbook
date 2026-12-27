@@ -2184,7 +2184,7 @@ volumes:
     slug: mathematical-statistics
     shelf: P
     level: graduate
-    budget: 450
+    budget: 452
     prerequisites: [P2, P8]
     msc: ["62F", "62C", "62G", "62E"]
     status: writing

@@ -6330,7 +6330,34 @@ Words from the pages of Chapter 10, for the later chapters:
 | unique games conjecture | giả thuyết trò chơi duy nhất, as in D14 |
 | fire station; site; district; guard; ring road | trạm cứu hỏa; địa điểm; khu phố; người gác; đường vành đai |
 
-Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt; 5 Cặp ghép và thuật toán Edmonds; 6 Đa diện cặp ghép; 7 Tính unimodular hoàn toàn và các bài toán quy hoạch nguyên; 8 Tối ưu hóa trên matroid và giao của hai matroid; 9 Hàm dưới môđun; 10 Làm tròn nghiệm quy hoạch tuyến tính và phương pháp gốc-đối ngẫu.
+Words from the pages of Chapter 11, for the later chapters:
+
+| English | Vietnamese |
+|---|---|
+| random plane; angle; arrow | mặt phẳng ngẫu nhiên; góc; mũi tên |
+| corner (of a convex body); corner (of a cube) | điểm cực biên; góc |
+| to split; a split; side; to separate (an edge) | chia; cách chia; phía; tách |
+| the program counts (a number for an edge); a clause counts | bài toán quy hoạch gán (giá trị …) cho (một cạnh); mệnh đề tuyển được tính là |
+| table of inner products; quadratic form | bảng các tích trong; dạng toàn phương |
+| weighted degree; weighted Laplacian | bậc có trọng số; ma trận Laplace có trọng số |
+| eigenvalue bound | cận theo trị riêng lớn nhất |
+| in the mean; the promise (of a theorem); to promise | tính trung bình; mức bảo đảm; bảo đảm |
+| loss (of a rounding); gain (of groups) | phần mất; lợi ích |
+| low-rank factor; row step; pivot | thừa số có hạng thấp; bước theo hàng; phần tử trụ |
+| certificate; to repair (a certificate); solver | chứng chỉ; sửa; chương trình giải |
+| coloring with three colors; bad edge; region | cách tô ba màu; cạnh xấu; vùng |
+| clause; truth value; switch; wish | mệnh đề tuyển; giá trị chân lý; công tắc; nguyện vọng |
+| half circle (the arc); half circle (shaded) | nửa đường tròn; nửa hình tròn |
+| polar coordinates; joint density; pseudorandom | tọa độ cực; mật độ đồng thời; giả ngẫu nhiên |
+| second moment; fourth moment; sign pattern | mômen bậc hai; mômen bậc bốn; mẫu dấu |
+| projection matrix; test of Weierstrass | ma trận chiếu; tiêu chuẩn Weierstrass |
+| unique games conjecture | giả thuyết trò chơi duy nhất (unique games conjecture) |
+| cut norm; correlation clustering | chuẩn lát cắt (cut norm), as in D7; phân cụm theo tương quan (correlation clustering) |
+| theta number; perfect graph; sums of squares | số theta (theta number); đồ thị hoàn hảo; các tổng bình phương |
+| triangle inequalities; postulate of Bertrand | bất đẳng thức tam giác; định đề Bertrand |
+| Petersen, Grötzsch, Clebsch graph | đồ thị Petersen, Grötzsch, Clebsch |
+
+Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt; 5 Cặp ghép và thuật toán Edmonds; 6 Đa diện cặp ghép; 7 Tính unimodular hoàn toàn và các bài toán quy hoạch nguyên; 8 Tối ưu hóa trên matroid và giao của hai matroid; 9 Hàm dưới môđun; 10 Làm tròn nghiệm quy hoạch tuyến tính và phương pháp gốc-đối ngẫu; 11 Quy hoạch nửa xác định và thuật toán Goemans-Williamson.
 
 Terms that the plan homes, by chapter:
 
