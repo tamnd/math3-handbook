@@ -2,7 +2,7 @@
 title: The primal-dual method
 ---
 
-The rounding in Section 10.2 needs an optimal solution of a linear program. For a graph with a million edges this is a lot of work. In this section we get the same ratio with one look at each edge.
+The rounding in Section 10.2 needs an optimal solution of a linear program. For a graph with a million edges this takes long. In this section we get the same ratio with one look at each edge.
 
 ## Edges that pay
 
