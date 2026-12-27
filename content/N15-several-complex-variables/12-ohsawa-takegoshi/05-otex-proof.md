@@ -28,7 +28,7 @@ The proof of @thm:otex-extension has five steps.
 4. Show that $u = 0$ on the slice. Then $F = f(z') \chi_T(t) - u$ is an extension.
 5. Let $\Omega_0$ grow to $\Omega$ and the smooth weights decrease to $\varphi$.
 
-In @fig:otex-cutoff the set where $\alpha$ is not 0 is a thin shell around the slice. It moves to the slice for $T \to \infty$.
+In @fig:otex-cutoff the form $\alpha$ lives on a thin shell, which moves to the slice for $T \to \infty$.
 
 ::: figure fig:otex-cutoff {fig=n15-otex-cutoff width=0.95 panels=2}
 Left: the function $\chi_T(t)$ for $T = 3$, which goes from 0 to 1 on a short interval. Right: the plane of $z_n$ for $D = \Delta$, where $t = - 2 \log \lvert z_n \rvert$. The form $\alpha$ is not 0 only on the shaded ring, and $f(z') \chi_T(t) = f(z')$ inside it.
@@ -101,8 +101,6 @@ $$ F(a) = 1 \qquad \text{and} \qquad \int_\Omega \lvert F \rvert^2 e^{-\varphi} 
 ::: proof
 We may take $a = 0$. For $0 \le k \le n$ let $\Omega^{(k)}$ be the set of all $x \in \mathbb{C}^k$ with $(x, 0) \in \Omega$, and $\varphi^{(k)}(x) = \varphi(x, 0)$. By part 4 of @prop:plsh-operations $\Omega^{(k)}$ is pseudoconvex, and $\varphi^{(k)}$ is plurisubharmonic. Since $0 \in \Omega$ and $\Omega$ is open, each coordinate of a point of $\Omega$ is less than $R$ in absolute value. So $\Omega^{(k)} \subseteq \mathbb{C}^{k-1} \times D(0, R)$ for $k \ge 1$. We start with the value 1 on the point $\Omega^{(0)}$, where the integral is $e^{-\varphi(0)}$. We extend $n$ times with @thm:otex-extension, from $\Omega^{(k-1)}$ to $\Omega^{(k)}$. By @ex:otex-disc each step costs the factor $\pi R^2$.
 :::
-
-The slices $\Omega^{(k)}$ need not be connected, and $\varphi^{(k)}$ can be $-\infty$ on some of their components. The theorem allows both.
 
 ::: example ex:otex-centers (The constants at the center)
 For $\varphi = 0$ and a Reinhardt set $\Omega$ that contains $0$ and is star-shaped about 0, the best $F$ with $F(0) = 1$ is the constant 1, by a mean over rotations as in @ex:otex-ball. So the least square norm is the volume.
