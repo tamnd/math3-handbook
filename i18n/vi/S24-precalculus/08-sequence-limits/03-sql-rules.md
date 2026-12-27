@@ -1,7 +1,7 @@
 ---
 title: "Các quy tắc tính giới hạn"
 source: content/S24-precalculus/08-sequence-limits/03-sql-rules.md
-source_hash: "66e8a6f8"
+source_hash: "fc252bbd"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,7 @@ Tìm một $N$ cho mỗi $\varepsilon$ thì làm được, nhưng chậm. Trong 
 
 ::: theorem thm:sql-rules (Các quy tắc tính giới hạn)
 Cho $a_n \to A$ và $b_n \to B$, và cho $c$ là một số. Khi đó
+
 1. $a_n + b_n \to A + B$ và $a_n - b_n \to A - B$;
 2. $c\,a_n \to cA$;
 3. $a_n b_n \to AB$;

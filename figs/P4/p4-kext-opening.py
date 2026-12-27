@@ -21,8 +21,9 @@ assert all(abs(FRAC[k] - TOSS[: k + 1].mean()) < 1e-12 for k in range(N))
 assert np.all(np.abs(WALK) <= 3 * np.sqrt(T))
 
 ALT = ("Two panels over the times 1 to 50. (a) Points at the heights 0 and 1 for the tosses, and a curve for the "
-       "fraction of heads that wanders near one half. (b) Five wiggly paths of a random walk that spread out, "
-       "between two dashed curves plus and minus 2 times the root of n.")
+       "fraction of heads that wanders near one half. (b) Five wiggly paths of a random walk that spread out, and "
+       "two dashed curves plus and minus 2 times the root of n. Four paths stay between the curves, and the fifth "
+       "goes a little below the lower one near the end.")
 
 SER = ["series1", "series2", "series3", "series4", "series5"]
 

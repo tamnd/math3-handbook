@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C3-numerical-linear-algebra/02-backward-stability/exercises.md
-source_hash: "09d53393"
+source_hash: "442891b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,6 +57,9 @@ theorem two_roundings (u d₁ d₂ : ℝ) (h0 : 0 ≤ u) (h1 : 2 * u < 1)
     |(1 + d₁) * (1 + d₂) - 1| ≤ 2 * u / (1 - 2 * u) := by
   sorry
 ```
+:::
+
+::: lean exr:bks-lean-gamma-two
 :::
 
 ::: exercise exr:bks-sum-order {level=2}

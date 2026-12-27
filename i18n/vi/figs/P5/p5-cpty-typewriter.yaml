@@ -1,0 +1,5 @@
+# The labels of figs/P5/p5-cpty-typewriter.py in Vietnamese.
+'$\text{key}$': '$\text{phím}$'
+'$\text{print}$': '$\text{in ra}$'
+alt:
+  p5-cpty-typewriter: "Hai hàng ô vuông với các chữ cái từ A đến H. Từ mỗi phím ở hàng trên, một mũi tên đi xuống cùng chữ cái đó ở hàng dưới, và một mũi tên thứ hai đi tới chữ cái tiếp theo. Các phím A, C, E, G và các mũi tên của chúng có màu đậm. Các mũi tên của hai phím màu đậm không bao giờ gặp nhau. Mũi tên thứ hai của H là một đoạn ngắn nét đứt, vì chữ cái tiếp theo không được vẽ."

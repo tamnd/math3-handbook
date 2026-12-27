@@ -10,7 +10,7 @@ Von Neumann proved the mean ergodic theorem [@vonneumann1932a] by the spectral t
 
 ## Where it goes
 
-Chapter 12 studies maps that keep area, for which the integral of area is invariant and Poincaré's recurrence applies. The ergodic theorems with their proofs, mixing and entropy of measures are the subject of P3 and N16. The Gauss map leads to the metric theory of continued fractions in T1.
+Chapter 12 studies maps that keep area, for which the integral of area is invariant and Poincaré's recurrence applies. The ergodic theorems with their proofs, mixing and entropy of measures are the subject of N16. The Gauss map leads to the metric theory of continued fractions, in Chapter 6 of N16.
 
 ## Other books
 

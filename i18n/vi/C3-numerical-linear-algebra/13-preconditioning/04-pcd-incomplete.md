@@ -1,7 +1,7 @@
 ---
 title: Các phân tích không đầy đủ
 source: content/C3-numerical-linear-algebra/13-preconditioning/04-pcd-incomplete.md
-source_hash: "1f3990cb"
+source_hash: "6f759236"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Chương 8 đã phân tích chính xác một ma trận thưa và chống lại 
 
 ::: definition def:pcd-ilu0 (LU không đầy đủ trên một cấu trúc thưa)
 Cho $\mathcal{S}$ là một tập các vị trí $(i, j)$ chứa đường chéo. Một **phân tích LU không đầy đủ** của $A$ trên $\mathcal{S}$ là một ma trận tam giác dưới đơn vị $L$ và một ma trận tam giác trên $U$ với $l_{ij} = u_{ij} = 0$ khi $(i, j) \notin \mathcal{S}$ và $(L U)_{ij} = a_{ij}$ khi $(i, j) \in \mathcal{S}$. Khi $\mathcal{S}$ là cấu trúc thưa của $A$ cùng với đường chéo, nó được gọi là ILU(0).
+:::
+
+::: lean def:pcd-ilu0
 :::
 
 Vậy $A = L U - R$, trong đó phần dư $R$ bằng không trên $\mathcal{S}$. Khi $A$ và $\mathcal{S}$ đối xứng và phân tích tồn tại với đường chéo $D$ của $U$ dương, thì $U = D L^{\mathsf T}$ do tính duy nhất, và $M = (L D^{1/2})(L D^{1/2})^{\mathsf T}$. Đây là **phân tích Cholesky không đầy đủ**, IC(0) với cấu trúc thưa của $A$. Nó không lưu nhiều hơn $A$, và một lần giải với $M$ là một phép thế xuôi và một phép thế ngược.

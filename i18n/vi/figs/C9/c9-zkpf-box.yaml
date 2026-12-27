@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-zkpf-box.py in Vietnamese.
+'$\text{commit: } c \text{ hides } m$': '$\text{cam kết: } c \text{ che giấu } m$'
+'$\text{open: } c \text{ binds to } m$': '$\text{mở: } c \text{ ràng buộc với } m$'
+alt:
+  c9-zkpf-box: "Hình bên trái: bên chứng minh gửi một cam kết c cho bên kiểm chứng, sau đó gửi giá trị mở (m, r), và bên kiểm chứng kiểm tra rằng c bằng g mũ m nhân h mũ r. Hình bên phải: một lưới gồm 121 cặp (m, r) với m và r từ 0 đến 10. Mười một cặp được đánh dấu, mỗi cột một cặp: đây là các giá trị mở của một cam kết. Hai điểm được đánh dấu, (5, 7) và (6, 3), có ghi nhãn."

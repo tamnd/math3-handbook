@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N12-spectral-theory/11-trace-ideals-weyl-law/exercises.md
-source_hash: "5fb17394"
+source_hash: "ea08a6e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,6 +67,7 @@ Cho $U = \{(x, y) \in \mathbb{R}^2 : |y| < e^{-x^2}\}$. Chứng minh rằng $|U|
 ::: exercise exr:trid-polygon {level=4 source=kac1966}
 Kac [@kac1966] cho biết rằng với một đa giác $U$ có các góc $\alpha_1, \ldots, \alpha_m$,
 $$ \operatorname{tr} e^{t\Delta_U} = \frac{|U|}{4\pi t} - \frac{|\partial U|}{8\sqrt{\pi t}} + \sum_i \frac{\pi^2 - \alpha_i^2}{24\pi\alpha_i} + o(1) . $$
+
 1. Kiểm tra số hạng hằng số cho hình vuông cạnh $\pi$ bằng @eq:trid-square-trace.
 2. Tam giác $0 < y < x < \pi$ có các trị riêng Dirichlet $j^2 + k^2$ với $j > k \ge 1$. Tính vết nhiệt của nó với sai số $o(1)$ từ @eq:trid-square-trace, và kiểm tra cả ba số hạng của công thức, với hằng số $\frac38$.
 3. Chứng minh rằng trong mọi tam giác, số hạng hằng số nhỏ nhất ở tam giác đều, tại đó nó bằng $\frac13$.
@@ -74,6 +75,7 @@ $$ \operatorname{tr} e^{t\Delta_U} = \frac{|U|}{4\pi t} - \frac{|\partial U|}{8\
 
 ::: exercise exr:trid-liyau1983 {level=4 source=liyau1983}
 Li và Yau [@liyau1983] chứng minh @eq:trid-li-yau dưới dạng $\frac1N \sum_{k \le N} \lambda_k \ge \frac{n}{n + 2} C_n (N/|U|)^{2/n}$.
+
 1. Tìm $C_n$, và chứng minh rằng nó là hằng số của định luật Weyl cho $\lambda_N$.
 2. Chứng minh rằng @eq:trid-li-yau kéo theo bất đẳng thức Berezin $\sum_k (\lambda - \lambda_k)_+ \le \frac{2}{n + 2} \omega_n |U| \lambda^{1 + n/2} / (2\pi)^n$, bằng cách viết vế trái dưới dạng $\max_N (N\lambda - \sum_{k \le N} \lambda_k)$.
 3. Chứng minh điều ngược lại, bằng cách chọn $\lambda$ theo $N$ cho trước.

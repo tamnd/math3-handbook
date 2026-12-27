@@ -1,7 +1,7 @@
 ---
 title: Lưu trữ
 source: content/C3-numerical-linear-algebra/08-sparse-direct/02-spm-storage.md
-source_hash: "c5a817bb"
+source_hash: "c59512f7"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một chương trình thưa chỉ lưu các phần tử có thể khác không. 
 
 ::: definition def:spm-csr (Định dạng hàng thưa nén)
 Cho $A$ là một ma trận $n \times n$, với các hàng và các cột được đếm từ 0. **Định dạng hàng thưa nén** của $A$ gồm ba mảng. `Val` chứa các giá trị được lưu theo từng hàng, và `Col[p]` là cột của `Val[p]`. `RowPtr` có độ dài $n + 1$, với `RowPtr[0]` $= 0$, và các phần tử của hàng $i$ là các phần tử có $\mathrm{RowPtr}[i] \le p < \mathrm{RowPtr}[i + 1]$. Vậy `RowPtr[n]` $= \operatorname{nnz}(A)$. Trong mỗi hàng, các cột được xếp theo thứ tự tăng dần.
+:::
+
+::: lean def:spm-csr
 :::
 
 Tên ngắn là CSR. @fig:spm-csr cho thấy các mảng của một ma trận cấp 5.

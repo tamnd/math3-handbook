@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.33pt" height="179.57pt" viewBox="0 0 364.33 179.57">
 <!-- figure p2-anova-contrasts from figs/P2/p2-anova-contrasts.py, function contrasts; fig:anova-contrasts -->
-<metadata id="m3-figure">{"name": "p2-anova-contrasts", "source": "figs/P2/p2-anova-contrasts.py", "function": "contrasts", "labels": ["fig:anova-contrasts"], "sha256": "823ef7933d625419bf902265c7028fd8d3d7dca5adc0bf9169f5cb4498bdff11", "alt": "Six rows, one for each pair of fertilizers, with four horizontal intervals in each row: unadjusted t, Bonferroni, Tukey and Scheffe. A vertical line marks 0. The rows B minus A, D minus A and D minus C lie right of 0 for all four methods. The row B minus C, at minus 3, misses 0 only for the unadjusted interval."}</metadata>
+<metadata id="m3-figure">{"name": "p2-anova-contrasts", "source": "figs/P2/p2-anova-contrasts.py", "function": "contrasts", "labels": ["fig:anova-contrasts"], "sha256": "03202f7df6eb7c20a0548f6c1c039eed2eae91238ecbdfd7a4a613208231a962", "alt": "Six rows, one for each pair of fertilizers, with four horizontal intervals in each row: unadjusted t, Bonferroni, Tukey and Scheffe. A vertical line marks 0. The rows B minus A, D minus A and D minus C lie right of 0 for all four methods. The row C minus B, at minus 3, misses 0 only for the unadjusted interval."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

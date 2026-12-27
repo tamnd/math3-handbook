@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D7-extremal-combinatorics/08-linear-algebra-method/solutions.md
-source_hash: "7f9bfe6d"
+source_hash: "97cb0987"
 translator: agent
 reviewed_by: ""
 ---
@@ -208,6 +208,7 @@ Mã này đã được kiểm tra với Lean 4.36.0 và Mathlib.
 $$ {*}111, \quad {*}000, \quad 1{*}10, \quad 110{*}, \quad 10{*}1, \quad 0{*}01, \quad 01{*}0, \quad 001{*} . $$
 
 Một cạnh được phủ một lần cho mỗi vị trí mà một từ có 1 và từ kia có 0. Kiểm tra 28 cặp cho thấy có 1 hoặc 3 vị trí như vậy. Các cạnh $12$, $36$, $48$ và $57$ được phủ ba lần, và các cạnh khác được phủ một lần. Để kiểm tra: $4 \cdot 9 = 36 = 24 + 3 \cdot 4$.
+
 3. Với $n = 3$, cận là 1. Nhưng một biclique không có tam giác, nên không thể phủ ba cạnh của $K_3$. Theo @thm:ldim-graham-pollak, hai biclique là đủ.
 :::
 
@@ -219,6 +220,7 @@ Một cạnh được phủ một lần cho mỗi vị trí mà một từ có 1
 $$ Q_2 = 1 - (1 - E_1)(1 - E_2)(1 - E_4), \qquad Q_3 = 1 - (1 - E_1^2)(1 - E_3^2) . $$
 
 Khi đó $Q_2$ chẵn đúng khi $8 \mid j$. Modulo 3, mỗi nhân tử $1 - E_r^2$ là 0 hoặc 1, nên $Q_3$ chia hết cho 3 đúng khi $9 \mid j$. Các bậc là 7 và 8. Đặt $Q = 3 Q_2 + 4 Q_3$. Đa thức này đồng dư với $Q_2$ modulo 2 và với $Q_3$ modulo 3. Vậy $6 \mid Q(x)$ đúng khi $72 \mid j$. Vì $0 \le j \le 71$, điều này nghĩa là $j = 0$.
+
 4. Với các giá trị 0 và 1, ta có thể thay $z_i^e$ bằng $z_i$. Vậy modulo 6, đa thức là $\sum_I c_I \prod_{i \in I} z_i$, trong đó $I$ chạy qua các tập con của $[71]$ có không quá 8 phần tử và $c_I \in \{0, \dots, 5\}$. Gọi $S_w$ là tập gồm mọi bộ ba $(I, u, c)$ với $1 \le c \le c_I$, trong đó $u$ là phần của từ $w$ tại các vị trí thuộc $I$. Các từ $w$ và $w'$ có một bộ ba chung $(I, u, c)$ đúng khi chúng trùng nhau tại mọi vị trí thuộc $I$. Vậy $\lvert S_w \cap S_{w'} \rvert = \sum_I c_I \prod_{i \in I} z_i$.
 5. Với $w = w'$, mọi $z_i$ bằng 1, nên $\lvert S_w \rvert = \sum_I c_I = k$ là như nhau với mọi từ, và $k \equiv Q(0) \equiv 0 \pmod 6$. Với $w \ne w'$, có một $1 - z_i$ bằng 1, nên kích thước của giao không chia hết cho 6. Đặc biệt, các tập này khác nhau, nên $k > 0$. Có $q^{71}$ tập. Số $h$ các bộ ba không quá $5 \sum_{i \le 8} \binom{71}{i} q^i \le C q^8$ với $C = 5 \cdot 2^{71}$. Vậy $\binom h5 \le h^5 \le C^5 q^{40}$, và số này nhỏ hơn $q^{71}$ với $q$ lớn. Nguồn dùng các lũy thừa cao hơn của 2 và 3. Khi đó số biến tăng nhanh hơn bậc, và số tập lớn hơn mỗi lũy thừa cố định của $h$.
 :::

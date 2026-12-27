@@ -1,6 +1,7 @@
 key: dongarra1988
 type: article
 authors: [Jack J. Dongarra, Jeremy Du Croz, Sven Hammarling, Richard J. Hanson]
+last_names: [Dongarra, Du Croz, Hammarling, Hanson]
 title: An extended set of FORTRAN basic linear algebra subprograms
 journal: ACM Transactions on Mathematical Software
 volume: 14

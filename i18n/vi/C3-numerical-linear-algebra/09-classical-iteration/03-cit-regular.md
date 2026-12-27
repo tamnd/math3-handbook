@@ -1,7 +1,7 @@
 ---
 title: Phép tách chính quy
 source: content/C3-numerical-linear-algebra/09-classical-iteration/03-cit-regular.md
-source_hash: "6063bd4b"
+source_hash: "f3e89e36"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một phép tách $A = M - N$ cho phép lặp $M x_{k+1} = N x_k + b$ với ma t
 
 ::: definition def:cit-regular-splitting (Phép tách chính quy)
 Một phép tách $A = M - N$ là một **phép tách chính quy** nếu $M$ khả nghịch, $M^{-1} \ge 0$ và $N \ge 0$.
+:::
+
+::: lean def:cit-regular-splitting
 :::
 
 Nếu $A = D - L - U$ với $D > 0$ là ma trận đường chéo và $L, U \ge 0$, thì Jacobi ($M = D$, $N = L + U$) và Gauss-Seidel ($M = D - L$, $N = U$) là chính quy. Với Gauss-Seidel, $D^{-1} L$ là tam giác dưới ngặt, nên $(D^{-1} L)^{n} = 0$ và

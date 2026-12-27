@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N5-complex-analysis/12-gamma-zeta/solutions.md
-source_hash: "af68638a"
+source_hash: "41fdcb30"
 translator: agent
 reviewed_by: ""
 ---
@@ -125,7 +125,8 @@ reviewed_by: ""
 :::
 
 ::: solution exr:gz-lean
-1. và 2. Hai chứng minh dưới đây viết lại trường hợp cụ thể của bổ đề.
+1 và 2. Hai chứng minh dưới đây viết lại trường hợp cụ thể của bổ đề.
+
 3. Với $s = -n$, trong Mathlib $\Gamma(-n) = 0$ và $\sin(-\pi n) = 0$, nên cả hai vế bằng $0$. Với $s = n \ge 1$, $\Gamma(1 - n) = 0$ theo cách tương tự. Ví dụ thứ ba dưới đây cho thấy trường hợp đầu.
 
 ```lean

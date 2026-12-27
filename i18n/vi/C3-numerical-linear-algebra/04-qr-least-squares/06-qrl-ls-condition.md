@@ -1,7 +1,7 @@
 ---
 title: Tính điều kiện của bài toán bình phương tối thiểu
 source: content/C3-numerical-linear-algebra/04-qr-least-squares/06-qrl-ls-condition.md
-source_hash: "bd604650"
+source_hash: "a43a254e"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,6 +84,9 @@ Phần dư và nghiệm cùng thỏa mãn $r + A x = b$ và $A^{\mathsf T} r = 0
 ::: definition def:qrl-augmented-system (Hệ mở rộng)
 Cho $A \in \mathbb{R}^{m \times n}$ và $\alpha > 0$. **Hệ mở rộng** của bài toán bình phương tối thiểu với $A$ và $b$ là
 $$ K_\alpha \begin{bmatrix} r / \alpha \\ x \end{bmatrix} = \begin{bmatrix} b \\ 0 \end{bmatrix} , \qquad K_\alpha = \begin{bmatrix} \alpha I_m & A \\ A^{\mathsf T} & 0 \end{bmatrix} . $$ {#eq:qrl-augmented}
+:::
+
+::: lean def:qrl-augmented-system
 :::
 
 Hàng khối thứ nhất là $r + A x = b$, và hàng thứ hai là $A^{\mathsf T} r / \alpha = 0$. Vậy $(r/\alpha, x)$ là nghiệm của @eq:qrl-augmented khi và chỉ khi $x$ là một nghiệm bình phương tối thiểu với phần dư $r$ (@thm:normal-equations).

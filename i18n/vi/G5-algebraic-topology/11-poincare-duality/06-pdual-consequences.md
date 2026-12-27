@@ -1,7 +1,7 @@
 ---
 title: "Các hệ quả của đối ngẫu"
 source: content/G5-algebraic-topology/11-poincare-duality/06-pdual-consequences.md
-source_hash: "c128c103"
+source_hash: "dd01b762"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,7 @@ Theo phần 2 của @prop:pdual-cap-cup, $\langle a \smile b, [M] \rangle = \lan
 ::: theorem thm:pdual-pairing (Phép ghép cặp tích cup) {lean="none: phát biểu dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Cho $M$ là một đa tạp đóng được $R$-định hướng $n$ chiều, và xét
 $$ H^k(M; R) \times H^{n-k}(M; R) \to R , \qquad (a, b) \mapsto \langle a \smile b, [M] \rangle . $$ {#eq:pdual-pairing}
+
 1. Nếu $R$ là một trường, phép ghép cặp không suy biến. Với mỗi $a \ne 0$ có $b$ với $\langle a \smile b, [M] \rangle \ne 0$, và với mỗi $b \ne 0$ có $a$ với cùng tính chất đó.
 2. Nếu $R = \mathbb{Z}$, cho $\mathcal{T}^k$ là nhóm con xoắn của $H^k(M)$. Khi đó phép ghép cặp cảm sinh một phép ghép cặp giữa $H^k(M) / \mathcal{T}^k$ và $H^{n-k}(M) / \mathcal{T}^{n-k}$. Ma trận của nó trong hai cơ sở bất kỳ là vuông với định thức $\pm 1$.
 :::

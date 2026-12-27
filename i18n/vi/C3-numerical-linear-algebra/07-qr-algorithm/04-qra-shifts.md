@@ -1,7 +1,7 @@
 ---
 title: Dịch chuyển
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/04-qra-shifts.md
-source_hash: "28c057c2"
+source_hash: "4360cc55"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ Cho $H$ có các hàng $(0, 1)$ và $(1, 0)$. Với dịch chuyển Rayleigh $s 
 
 ::: proof
 Ma trận $H - s I = H$ là trực giao, nên phân tích QR của nó với đường chéo dương là $H = H \cdot I$. Khi đó $H' = R Q + 0 \cdot I = I H = H$. Một cách chọn dấu khác đổi $Q$ thành $Q D$ và $R$ thành $D R$, và cho $D H D$. Một phép quay có định thức 1 và $\det H = -1$, nên phép quay $G_1$ của @eq:qra-step làm $r_{11} = 1$ sẽ làm $r_{22} = -1$. Nó cho $-H = D H D$ với $D = \operatorname{diag}(1, -1)$.
+:::
+
+::: lean prop:qra-rayleigh-fails
 :::
 
 C1 đã gặp cùng ma trận này trong @ex:evc-qr-stall. Các trị riêng là $1$ và $-1$, và dịch chuyển 0 nằm chính giữa chúng. Phép lặp nghịch đảo với dịch chuyển này có tốc độ 1. Toán tử Laplace của @fig:qra-opening bị kẹt vì cùng lý do: phổ của nó đối xứng qua dịch chuyển 2.

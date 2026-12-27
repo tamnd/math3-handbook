@@ -47,7 +47,7 @@ Each chapter has the same parts.
 8. A summary.
 9. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, some of them from classic papers and books. Every exercise has a solution or a hint at the end of its chapter.
 
-Boxes with the name "In Lean" stand after many statements of this book. Such a box gives the name of the statement in Lean and the statement as Lean reads it, and you can skip it. Many theorems of the book are also proved in Lean, a computer program that checks every step of a proof, in the Lean library of the series, and each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean. The Lean library Mathlib has much of Galois theory, but not constructions with ruler and compass, Dedekind's theorem on factors modulo primes or Chebotarev's theorem, so the theorems on these have no Lean proof yet.
+Boxes with the name "In Lean" stand after many statements of this book. Such a box gives the name of the statement in Lean and the statement as Lean reads it, and you can skip it. Many theorems of the book are also proved in Lean, a computer program that checks every step of a proof, in the Lean library of the series, and each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean. The Lean library Mathlib has much of Galois theory, but not constructions with ruler and compass, Dedekind's theorem on factors modulo primes or Chebotarev's theorem.
 
 ## How to read
 
@@ -75,5 +75,5 @@ You can read the book in order. The paths below are shorter, and each one leads 
 - The classical problems: the core, then Chapters 3, 7, 8 and 9.
 - The path to finite fields and coding (D5): Chapters 1, 2, 4, 5, 6 and 7.
 - The path to number theory (T2 and T4): the core, then Chapters 5, 7, 10 and 12.
-- The path to commutative algebra and model theory (A7 and F8): the core, then Chapters 5 and 11.
+- The path to commutative algebra and model theory (A7 and F8): the core, then Chapters 5 and 11. For A7, also read Sections 12.1 and 12.2, on the algebraic closure of a finite field and on inverse limits.
 - A course of one semester: Chapters 1 to 4 and 6 to 9.

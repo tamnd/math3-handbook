@@ -10,6 +10,7 @@ In this section a closed type has no free type variable, and all terms are close
 
 ::: definition def:sysf-relation (Relational interpretation)
 An environment $\rho$ assigns to each type variable $X$ of a finite set $\operatorname{dom}(\rho)$ two closed types $\rho_1 X$ and $\rho_2 X$ and a relation $\rho X : \rho_1 X \leftrightarrow \rho_2 X$. For a type $A$ with $\operatorname{FTV}(A) \subseteq \operatorname{dom}(\rho)$, let $\rho_1 A$ and $\rho_2 A$ be $A$ with each free $X$ replaced by $\rho_1 X$ and by $\rho_2 X$. The relation $[\![A]\!]\rho : \rho_1 A \leftrightarrow \rho_2 A$ is defined by recursion on $A$:
+
 1. $[\![X]\!]\rho = \rho X$;
 2. $(f, g) \in [\![A \to B]\!]\rho$ if $(f\,a, g\,b) \in [\![B]\!]\rho$ for all $(a, b) \in [\![A]\!]\rho$;
 3. $(f, g) \in [\![\forall X.A]\!]\rho$ if $(f\,[B], g\,[C]) \in [\![A]\!]\rho[X \mapsto R]$ for all closed types $B$, $C$ and all relations $R : B \leftrightarrow C$.
@@ -36,6 +37,7 @@ Clause 3 quantifies over all relations, among them $[\![\forall X.A]\!]\rho$ its
 
 ::: proof
 Each part is by induction on $A$.
+
 1. For $X$ this holds since $\rho X$ is a relation. If $(f, g) \in [\![A \to B]\!]\rho$ and $f =_\beta f'$, $g =_\beta g'$, then $f'\,a =_\beta f\,a$ and $g'\,b =_\beta g\,b$, so the induction hypothesis for $B$ gives $(f'\,a, g'\,b) \in [\![B]\!]\rho$. The case of $\forall$ is the same with $f'\,[B] =_\beta f\,[B]$.
 2. The relation of a type depends only on the values of $\rho$ at its free variables.
 3. For $A = X$ both sides are $[\![B]\!]\rho$, and for another variable both are its value. The case of $\to$ follows from the induction hypothesis. For $A = \forall Y.D$, rename $Y$ so that $Y \ne X$, $Y \notin \operatorname{dom}(\rho)$ and $Y \notin \operatorname{FTV}(B)$. Then $A[X := B] = \forall Y.D[X := B]$, and for each $R$ the induction hypothesis gives $[\![D[X := B]]\!]\rho[Y \mapsto R] = [\![D]\!]\rho[Y \mapsto R][X \mapsto [\![B]\!]\rho[Y \mapsto R]]$. By part 2, $[\![B]\!]\rho[Y \mapsto R] = [\![B]\!]\rho$, and the two updates commute since $X \ne Y$.

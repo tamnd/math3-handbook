@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/solutions.md
-source_hash: "460c2e13"
+source_hash: "04077c46"
 translator: agent
 reviewed_by: ""
 ---
@@ -169,6 +169,7 @@ Bây giờ cho $n = 3$, $a_0 = a_1$ và $b_i = a_i - a_0 \ne 0$ với $i = 2, 3$
 ::: solution exr:tspc-biduality
 Đặt $r = \dim X$, cho $X_0$ là tập các điểm trơn của $X$, và
 $$ C = \{ (p, H) : p \in X_0 , \ \mathbb{T}_pX \subseteq H \} , \qquad C_X = \overline{C} . $$
+
 1. Như trong chứng minh của @thm:tspc-bertini, $C$ đóng trong $X_0 \times \check{\mathbb{P}}^n$, vì $J(a)$ có hạng $n - r$ trên $X_0$. Theo @thm:mrat-complete phép chiếu $C \to X_0$ biến các tập đóng thành các tập đóng. Các thớ của nó là các không gian tuyến tính có số chiều $n - r - 1 \ge 0$. Theo @thm:vdim-irreducible $C$ là bất khả quy, và $\dim C = r + (n - r - 1) = n - 1$. Điều tương tự đúng với bao đóng của nó. Ảnh của $C_X$ trong $\check{\mathbb{P}}^n$ là đóng, và ảnh của $C$ trù mật trong đó. Vậy nó là $X^*$.
 2. Theo @lem:tspc-generic-surjective cho cấu xạ trội $C \to X^*$ có một tập mở khác rỗng $C' \subseteq C$ với ba tính chất tại mỗi điểm $c = (p, H) \in C'$. Điểm $c$ trơn trên $C$, $H$ trơn trên $X^*$, và $T_cC \to T_HX^*$ là toàn ánh.
 

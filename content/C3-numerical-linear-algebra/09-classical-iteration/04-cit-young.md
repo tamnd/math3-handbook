@@ -10,12 +10,18 @@ C1 gave the best SOR parameter for the model problem (@prop:itm-optimal-omega). 
 A square matrix $A$ has **property A** if its indices split into two sets $S_1$ and $S_2$ such that $a_{ij} \ne 0$ with $i \ne j$ implies that $i$ and $j$ lie in different sets.
 :::
 
+::: lean def:cit-property-a
+:::
+
 So $A$ has property A when the graph of $A$ is bipartite (@def:bipartite-graph). For the grid, colour the point $(i, j)$ red when $i + j$ is even and black when $i + j$ is odd, as on a chessboard. Each neighbour of a red point is black, so the 5-point matrix has property A. The **red-black ordering** numbers all the red points first and then all the black points.
 
 ::: definition def:cit-consistently-ordered (Consistent ordering)
 Let $A = D - L - U$ with $D$ invertible. For every complex $\alpha \ne 0$ let
 $$ J(\alpha) = \alpha D^{-1} L + \alpha^{-1} D^{-1} U . $$
 The matrix $A$ is **consistently ordered** if the eigenvalues of $J(\alpha)$, with their multiplicities, do not depend on $\alpha$.
+:::
+
+::: lean def:cit-consistently-ordered
 :::
 
 Here $J(1) = G_J$. With $\alpha = -1$ we get $J(-1) = -G_J$, so the eigenvalues of $G_J$ come in pairs $\pm \mu$ for a consistently ordered matrix. That is the symmetry of @fig:cit-jacobi-spectrum. Unlike property A, consistent ordering depends on the order of the unknowns.
@@ -30,6 +36,9 @@ with $D_1$ and $D_2$ diagonal, and $A$ is consistently ordered.
 An entry $a_{ij} \ne 0$ with $i \ne j$ joins $S_1$ and $S_2$, so the two diagonal blocks are diagonal. Then $D^{-1} L$ is the block $D_2^{-1} E$ below the diagonal and $D^{-1} U$ is the block $D_1^{-1} C$ above it. With $P = \operatorname{diag}(I, \alpha I)$,
 $$ P \, G_J \, P^{-1} = \begin{pmatrix} 0 & \alpha^{-1} D_1^{-1} C \\ \alpha D_2^{-1} E & 0 \end{pmatrix} = J(\alpha) , $$
 so $J(\alpha)$ is similar to $G_J$.
+:::
+
+::: lean prop:cit-red-black
 :::
 
 @fig:cit-red-black shows the red-black order of the $7 \times 7$ grid.

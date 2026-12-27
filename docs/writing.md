@@ -18,7 +18,7 @@ This file is the standard for the text of Math 3.0. Each writer, human or agent,
 
 | Group | Words and phrases |
 | --- | --- |
-| Hype | beautiful, elegant, powerful, remarkable, striking, stunning, profound, deep (as praise; a deep leaf of a tree is allowed), magic, magical, amazing, crucial, vital, pivotal, key idea, key step, key point, key fact, key insight, key result, key observation, key property, key role, key lemma, key tool, key ingredient, key concept, key feature (and their plurals; a key of a dictionary, a sort or a cipher is allowed), robust (outside its technical sense; the relatively robust representations of numerical linear algebra are allowed), seamless |
+| Hype | beautiful, elegant, powerful, remarkable, striking, stunning, profound, deep (as praise; a deep leaf of a tree is allowed), magic, magical, amazing, crucial, vital, pivotal (a pivotal category and a pivotal structure are allowed), key idea, key step, key point, key fact, key insight, key result, key observation, key property, key role, key lemma, key tool, key ingredient, key concept, key feature (and their plurals; a key of a dictionary, a sort or a cipher is allowed), robust (outside its technical sense; the relatively robust representations of numerical linear algebra are allowed), seamless |
 | False ease | clearly, obviously, trivially, simply, just (as "only easy"), of course, it is easy to see, it is straightforward, the reader can easily verify, needless to say |
 | AI style | delve, dive into, deep dive, unpack, unlock, leverage, harness, journey, landscape, realm, tapestry, navigate (outside graphs), embark, foster, underscore, showcase, intricate, nuanced, multifaceted, holistic, synergy, testament, in today's world, it is worth noting, it is important to note, let us explore, in this section we will explore |
 | Filler | basically, essentially, actually, really, very (a very ample divisor is allowed), quite, in order to (use "to"), due to the fact that (use "because"), at this point in time, a number of (use "some" or the number) |
@@ -88,13 +88,13 @@ After each main result, the text can show the Lean statement in a box with the L
 :::
 ```
 
-The box prints the statement as Lean prints it, the name, and a mark for a complete proof. The appendix "Formal statements" of each volume lists all ties. The text never copies a Lean statement by hand.
+The box prints the Lean name, the statement as Lean prints it, and a line that says whether the proof is complete ([lean.md](lean.md), section 8). The text never copies a Lean statement by hand.
 
 Rules for the box:
 
-- At most one box for each section in school and undergraduate volumes, so that the text stays a text for humans. The other ties appear only as the small mark after the statement and in the appendix.
+- At most one box for each section in school and undergraduate volumes, so that the text stays a text for humans. The other ties are not printed.
 - The box is optional for the reader: the text never depends on it.
-- The first box of a volume refers to the appendix "How to read Lean".
+- The front page "How to use this book" says in one sentence what a Lean box is, and that the reader can skip it. It names F1, Chapter 12, which teaches how to read Lean. It gives no number of boxes or proofs, because such a number changes with each new tie.
 
 ## 7. Notation
 

@@ -36,7 +36,7 @@ where $\mathbf{e}$ marks the start state and $\mathbf{f}$ marks the accepting st
 Each word of length $n$ gives one walk of length $n$ from $s_0$, and each such walk comes from one word, since the edges out of a state carry different letters. The word is in $L$ when the walk ends in $F$. So $\ell_n = \sum_{t \in F} (A^n)_{s_0 t}$, and @thm:tfm-transfer gives the rest.
 :::
 
-The converse fails: a rational generating function need not come from a regular language. Kleene proved in 1956 that the regular languages are those described by regular expressions, built from letters by union, concatenation and repetition. In 1959 Rabin and Scott showed that automata which may choose between several transitions accept no more languages than those of @def:tfm-automaton. D9 takes up both.
+The converse fails: a rational generating function need not come from a regular language. Kleene proved in 1956 that the regular languages are those described by regular expressions, built from letters by union, concatenation and repetition. In 1959 Rabin and Scott showed that automata which may choose between several transitions accept no more languages than those of @def:tfm-automaton. This book proves neither theorem; the papers are [@kleene1956] and [@rabinscott1959].
 
 ## The automaton of a pattern
 

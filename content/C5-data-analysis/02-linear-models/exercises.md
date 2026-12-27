@@ -50,6 +50,7 @@ Show that $1, x, \ldots, x^k$ and each $(x - \xi_m)_+^k$ are combinations of the
 
 ::: exercise exr:linm-koenker {level=4 source=koenker1978}
 Let $\hat\beta(\tau; y, X)$ be any minimizer of $F_\tau$. Show that minimizers can be chosen so that:
+
 1. $\hat\beta(\tau; \lambda y, X) = \lambda \hat\beta(\tau; y, X)$ for $\lambda > 0$;
 2. $\hat\beta(\tau; -y, X) = -\hat\beta(1 - \tau; y, X)$;
 3. $\hat\beta(\tau; y + X\gamma, X) = \hat\beta(\tau; y, X) + \gamma$ for every $\gamma \in \mathbb{R}^p$;

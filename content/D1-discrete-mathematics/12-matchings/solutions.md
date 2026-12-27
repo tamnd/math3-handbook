@@ -99,7 +99,8 @@ title: Solutions
 :::
 
 ::: solution exr:match-bipartite-compute
-1. and 2. One run of 2000 graphs for each $c$ gave the frequencies $0.336$, $0.523$, $0.688$ and $0.805$. The limits $e^{-2 e^{-c}}$ are $0.297$, $0.479$, $0.640$ and $0.763$. The frequencies are a little larger, since $n = 100$ is far from the limit.
+1 and 2. One run of 2000 graphs for each $c$ gave the frequencies $0.336$, $0.523$, $0.688$ and $0.805$. The limits $e^{-2 e^{-c}}$ are $0.297$, $0.479$, $0.640$ and $0.763$. The frequencies are a little larger, since $n = 100$ is far from the limit.
+
 3. The frequencies of graphs with no vertex of degree 0 were $0.376$, $0.546$, $0.701$ and $0.809$. A vertex of degree 0 forbids a perfect matching, and most graphs without a perfect matching had one. This suggests that isolated vertices are the main obstacle in a random graph, and Erdős and Rényi proved that this is so for large $n$.
 :::
 

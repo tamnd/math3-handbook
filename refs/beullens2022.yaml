@@ -1,0 +1,12 @@
+key: beullens2022
+type: inproceedings
+authors: [Ward Beullens]
+title: Breaking Rainbow Takes a Weekend on a Laptop
+booktitle: "Advances in Cryptology, CRYPTO 2022"
+series: Lecture Notes in Computer Science
+publisher: Springer
+pages: 464-479
+year: 2022
+doi: 10.1007/978-3-031-15979-4_16
+open: false
+note: The key recovery attack on the multivariate signature scheme Rainbow at its parameters of category 1.

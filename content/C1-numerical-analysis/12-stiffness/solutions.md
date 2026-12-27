@@ -95,7 +95,7 @@ The columns add up to 0, so 0 is an eigenvalue. The other two are $-0.0214$ and 
 :::
 
 ::: solution exr:stf-robertson-compute
-On server3 with the absolute tolerance $10^{-4}$ times the relative one:
+With the absolute tolerance $10^{-4}$ times the relative one:
 
 | Solver | rtol | Steps | Evals | Rejected |
 | --- | --- | --- | --- | --- |

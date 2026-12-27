@@ -1,7 +1,7 @@
 ---
 title: Bình phương tối thiểu toàn phần
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/07-svdc-tls.md
-source_hash: "27f4d11f"
+source_hash: "b62b6f8b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bình phương tối thiểu dồn toàn bộ sai số vào $b$: nó thay đổi
 Cho $A$ là một ma trận thực cỡ $m \times n$ với $m > n$, và $b \in \mathbb R^{m}$. **Bài toán bình phương tối thiểu toàn phần** là
 $$ \min \bigl\lVert [\Delta A, \; \Delta b] \bigr\rVert_F \quad \text{với điều kiện} \quad (A + \Delta A) x = b + \Delta b . $$ {#eq:svdc-tls}
 Một vectơ $x$ thỏa ràng buộc với một hiệu chỉnh nhỏ nhất là một nghiệm bình phương tối thiểu toàn phần $x_{\mathrm{TLS}}$.
+:::
+
+::: lean def:svdc-tls
 :::
 
 Viết $C = [A, \; b]$, cỡ $m \times (n + 1)$, và $\Delta C = [\Delta A, \; \Delta b]$. Ràng buộc nói rằng $(C + \Delta C) z = 0$ với $z = (x, -1)$. Vậy ta tìm ma trận gần $C$ nhất có một vectơ trong hạt nhân với phần tử cuối khác 0. Theo @thm:eckart-young, ma trận gần nhất có hạng $n$ đến từ bộ ba kỳ dị cuối cùng của $C$.

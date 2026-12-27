@@ -191,6 +191,7 @@ Since $\varphi_{\varepsilon, i} \ge 0$ with the integral $1$, the double integra
 | exact | 0.10132118 | 0.02533030 | 0.01125791 | 0.1666667 |
 
 The errors are positive, and $n^2$ times the error is $0.08375$, $0.08334$ and $0.08333$ for $j = 1$. So the error is close to $1/(12 n^2)$.
+
 2. The sum of all eigenvalues is the trace of the matrix, $\frac1n \sum_{i=1}^{n-1} x_i (1 - x_i) = \frac16 - \frac{1}{6 n^2}$. This is the trapezoid rule for $\int_0^1 x (1 - x) \, dx$, with its error $-\frac{1}{6 n^2}$.
 3. At the end nodes the kernel is $0$. For the interior nodes, $a_{ij} = \frac1n k(x_i, x_j) = \frac{1}{n^3} \min(i, j) (n - \max(i, j))$. The second difference matrix $D$ of size $n - 1$, with $2$ on the diagonal and $-1$ beside it, has the inverse $\min(i, j)(n - \max(i, j))/n$. So $a = (n^2 D)^{-1}$. $D$ has the eigenvalues $4 \sin^2(j \pi/(2 n))$, so
 $$ \nu_j = \frac{1}{4 n^2 \sin^2(j \pi / (2 n))} = \frac{1}{j^2 \pi^2} + \frac{1}{12 n^2} + O\Big( \frac{j^2}{n^4} \Big) . $$

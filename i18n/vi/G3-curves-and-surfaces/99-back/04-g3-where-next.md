@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/G3-curves-and-surfaces/99-back/04-g3-where-next.md
-source_hash: "bc2a9d7b"
+source_hash: "ac88c34b"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Các mặt chính quy của Chương 3 là các đa tạp con số chiều $2$ t
 
 ## G5 Tôpô đại số
 
-Chương 10 đã chứng minh rằng $\chi$ không phụ thuộc vào phép tam giác phân, bằng định lý Gauss-Bonnet và do đó bằng một mêtric, và đã phát biểu định lý phân loại mặt compact. G5 chứng minh cả hai bằng đồng điều, cho mọi mặt được tam giác phân. Chỉ số quay của Chương 2 là bậc của một ánh xạ từ đường tròn vào đường tròn. G5 định nghĩa bậc của mọi ánh xạ giữa các mặt compact đã định hướng. Khi đó $\iint_S K\,dA$ bằng $4\pi$ nhân với bậc của ánh xạ Gauss, và định lý Poincaré-Hopf của Mục 10.6 trở thành một phát biểu về lớp Euler. G5 cần G1 và A4.
+Chương 10 đã chứng minh rằng $\chi$ không phụ thuộc vào phép tam giác phân, bằng định lý Gauss-Bonnet và do đó bằng một mêtric, và đã phát biểu định lý phân loại mặt compact. G5 chứng minh, không cần mêtric, rằng $\chi$ như nhau với các mặt đồng phôi. Nó cũng chứng minh sự phân loại sai khác một phép đồng phôi, và G9 chứng minh sự phân loại sai khác một vi phôi. Chỉ số quay của Chương 2 là bậc của một ánh xạ từ đường tròn vào đường tròn. G5 định nghĩa bậc của mọi ánh xạ giữa các mặt compact đã định hướng. Khi đó $\iint_S K\,dA$ bằng $4\pi$ nhân với bậc của ánh xạ Gauss, và định lý Poincaré-Hopf của Mục 10.6 trở thành một phát biểu về lớp Euler. G5 cần G1 và A4.
 
 ## G11 Các lớp đặc trưng
 

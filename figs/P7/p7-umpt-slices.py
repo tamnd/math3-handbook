@@ -23,8 +23,8 @@ CUTS = {t: cut(t) for t in range(1, TOP + 1)}
 assert CUTS[32][0] == 11 and abs(CUTS[32][1] - 0.830) < 5e-4
 assert all(CUTS[t][0] == 0 for t in range(1, 5)) and CUTS[5][0] == 1
 
-ALT = ("A plane with the first count U to the right and the sum T upward. In each row T = t the points from 0 up to a cut are "
-       "filled, and the next point is a ring. The cut moves to the right when t grows: from 0 for t up to 4 to 11 for "
+ALT = ("A plane with the first count U to the right and the sum T upward. In each row T = t the points below a cut are "
+       "filled, and the point at the cut is a ring. The cut moves to the right when t grows: from 0 for t up to 4 to 11 for "
        "t = 32. An open square marks the point U = 10, T = 32, which is filled.")
 
 

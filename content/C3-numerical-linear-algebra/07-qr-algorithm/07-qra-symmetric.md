@@ -38,6 +38,9 @@ $$ f(\lambda) = 1 + \rho \sum_{i = 1}^{n} \frac{z_i^{2}}{d_i - \lambda} , $$ {#e
 and $f(\lambda) = 0$ is the **secular equation**.
 :::
 
+::: lean def:qra-secular
+:::
+
 The name of the [[secular-equation|secular equation]] comes from celestial mechanics, where such equations gave the slow (secular) changes of planetary orbits. @fig:qra-secular draws the secular function for $n = 4$.
 
 ::: theorem thm:qra-secular (Eigenvalues of a rank-one change)
@@ -52,6 +55,9 @@ No $d_j$ is an eigenvalue. If $(D + \rho z z^{\mathsf T}) x = d_j x$, row $j$ gi
 Let $\lambda$ be an eigenvalue with eigenvector $x$. Then $(D - \lambda I) x = -\rho (z^{\mathsf T} x) z$, and $z^{\mathsf T} x \ne 0$ since $D - \lambda I$ is invertible. Hence $x$ is a multiple of $(D - \lambda I)^{-1} z$. Multiplying $x = -\rho (z^{\mathsf T} x) (D - \lambda I)^{-1} z$ by $z^{\mathsf T}$ and dividing by $z^{\mathsf T} x$ gives $f(\lambda) = 0$. Conversely, if $f(\lambda) = 0$, then
 $$ (D + \rho z z^{\mathsf T}) (D - \lambda I)^{-1} z = \lambda (D - \lambda I)^{-1} z + f(\lambda) z = \lambda (D - \lambda I)^{-1} z . $$
 Now $f'(\lambda) = \rho \sum z_i^{2} / (d_i - \lambda)^{2} > 0$, so $f$ increases between its poles. Near $d_i$ it tends to $+\infty$ from the left and to $-\infty$ from the right. So $f$ has one root in each interval $(d_i, d_{i + 1})$ and one right of $d_n$, where it rises toward 1. It has none left of $d_1$, where it lies above 1. At $\lambda = d_n + \rho \lVert z \rVert^{2}$ every $\lvert d_i - \lambda \rvert \ge \rho \lVert z \rVert^{2}$, with strict inequality for $i < n$, so $f(\lambda) > 0$. These are $n$ roots, so they are all the eigenvalues.
+:::
+
+::: lean thm:qra-secular
 :::
 
 ::: figure fig:qra-secular {fig=c3-qra-secular width=0.9}

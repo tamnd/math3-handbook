@@ -25,6 +25,9 @@ It stops when $\beta_j = 0$. After $k$ steps, $T_k$ is the $k \times k$ symmetri
 $$ A V_k = V_k T_k + \beta_k v_{k + 1} e_k^{\mathsf T} . $$ {#eq:arn-lanczos-relation}
 :::
 
+::: lean def:arn-lanczos
+:::
+
 The process computes $\alpha_j$ after it subtracts $\beta_{j - 1} v_{j - 1}$. In exact arithmetic this changes nothing, since $v_j \perp v_{j - 1}$, and in floating point it is the more accurate order, as Paige showed. The Go function `Lanczos` of `examples/C3/krylov` adds the reorthogonalization of @sec:arn-finite as an option.
 
 ::: algorithm alg:arn-lanczos (Lanczos process)

@@ -4,6 +4,7 @@ title: Exercises
 
 ::: exercise exr:hlf-compute {level=1}
 Find the doubling time or the half-life of each model, with $t$ in hours.
+
 1. $Q(t) = 4 \cdot 1.2^t$
 2. $Q(t) = 1.07^t$
 3. $Q(t) = 2 \cdot 3^t$
@@ -30,6 +31,7 @@ Without a calculator, find the age of samples that keep $\frac12$, $\frac18$ and
 
 ::: exercise exr:hlf-caffeine {level=1}
 Use the opening of the chapter, with the half-life 5 hours for caffeine.
+
 1. When is 1 mg of the first cup left?
 2. You drink a second cup of 100 mg at 13:00. How much caffeine is in your body at 23:00?
 :::

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C3-numerical-linear-algebra/12-conjugate-gradients/exercises.md
-source_hash: "575ebb71"
+source_hash: "c74238a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,6 +80,9 @@ Dùng `examples/C3/cg` hoặc chương trình của riêng bạn. Với bài to�
 
 ::: exercise exr:cgm-lean {level=2 lean=true}
 Trong Lean với Mathlib, chứng minh rằng một đa thức thực $P$ bậc không quá $n$ với $\lvert P(x) \rvert \le 1$ trên $[-1, 1]$ thỏa mãn $P(x) \le T_n(x)$ với $x \ge 1$. Dùng `Polynomial.Chebyshev.eval_iterate_derivative_le_of_forall_abs_le_one` với $k = 0$. Đây là bất đẳng thức trong chứng minh tính duy nhất của @thm:cgm-chebyshev-minmax.
+:::
+
+::: lean exr:cgm-lean
 :::
 
 ## Cùng trao đổi

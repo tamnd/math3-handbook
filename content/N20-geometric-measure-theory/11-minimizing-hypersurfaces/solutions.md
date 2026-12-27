@@ -106,6 +106,7 @@ $$ 2\pi \int \Big( g \sqrt{1 + \rho'^2} + \frac{\rho \rho' g'}{\sqrt{1 + \rho'^2
 So the bracket is $0$. We have $\big( \rho' (1 + \rho'^2)^{-1/2} \big)' = \rho'' (1 + \rho'^2)^{-3/2}$. So the bracket is $(1 + \rho'^2)^{-3/2} \big( (1 + \rho'^2)^2 - \rho'^2 (1 + \rho'^2) - \rho \rho'' \big)$, and this is $(1 + \rho'^2)^{-3/2} (1 + \rho'^2 - \rho\rho'')$. This gives the equation.
 
 The function $q = \rho (1 + \rho'^2)^{-1/2}$ has the derivative $\rho' (1 + \rho'^2)^{-3/2} (1 + \rho'^2 - \rho\rho'') = 0$. So $q = a$ with a constant $a > 0$, and $\rho \ge a$. The equation gives $\rho'' = \frac{1 + \rho'^2}{\rho} = \frac{\rho}{a^2}$. So $\rho(s) = c_1 e^{s/a} + c_2 e^{-s/a}$. The condition $\rho^2 - a^2 \rho'^2 = a^2$ gives $4 c_1 c_2 = a^2$, and $\rho > 0$ gives $c_1, c_2 > 0$. With $c_1 = \frac a2 e^{-b/a}$ this is $\rho(s) = a \cosh \frac{s-b}{a}$. Each such function is a solution.
+
 2. No. By @cor:mnsr-low a minimizer in $\mathbb{R}^3$ with a nonempty boundary is a half-space.
 :::
 

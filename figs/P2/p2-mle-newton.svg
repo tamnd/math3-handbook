@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.15pt" height="137.06pt" viewBox="0 0 374.15 137.06">
 <!-- figure p2-mle-newton from figs/P2/p2-mle-newton.py, function newton; fig:mle-newton -->
-<metadata id="m3-figure">{"name": "p2-mle-newton", "source": "figs/P2/p2-mle-newton.py", "function": "newton", "labels": ["fig:mle-newton"], "sha256": "2c6b4616d07d8b7b21a6833242e7bc5dfc6e7c58e8cb3d959b16afed7be5e72b", "alt": "The decreasing convex curve of the score of the gamma shape a, from a equal to 0.3 to 3.2, crossing 0 at 2.65. From a start at 0.5, four tangent lines lead down to the axis at 0.86, 1.41, 2.04 and 2.51, and dashed vertical lines go back up to the curve. The steps climb toward the root without passing it."}</metadata>
+<metadata id="m3-figure">{"name": "p2-mle-newton", "source": "figs/P2/p2-mle-newton.py", "function": "newton", "labels": ["fig:mle-newton"], "sha256": "07d6170f5327c5d1b552c2a363f34f15cae3f7f07b18ab059e09142509fba5e6", "alt": "The decreasing convex curve of the score of the gamma shape a, from a near 0.4 to 3.2, crossing 0 at 2.65. From a start at 0.5, four tangent lines lead down to the axis at 0.86, 1.41, 2.04 and 2.51, and dashed vertical lines go back up to the curve. The steps climb toward the root without passing it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

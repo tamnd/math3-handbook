@@ -52,7 +52,7 @@ Each chapter has the same parts.
 
 A few theorems are stated without proof, because their proofs need more than this book can hold. Spencer's constant 6 in Chapter 10, the limit $2\sqrt{n}$ for the longest increasing subsequence in Chapter 7, and the inequality of van den Berg and Kesten in Chapter 8 are among them. The text marks each of them, says where to find its proof, and checks it on examples.
 
-Lean is a computer program that checks every step of a proof, and F1, Chapter 12 teaches how to read it. The library of the series has a module for each chapter of this book. The Lean library Mathlib defines the random graph $G(V, p)$. It has the inequalities of Harris and Kleitman, the four functions theorem, the inequalities of FKG and Holley, and the inequalities of Hoeffding and Azuma. It has no tournaments, no property B, no local lemma, no inequality of Janson or Talagrand, no thresholds and no discrepancy, so these results have no Lean proof yet.
+Boxes with the name "In Lean" stand after many statements of this book. Such a box gives the name of the statement in Lean and the statement as Lean reads it, and you can skip it. Lean is a computer program that checks every step of a proof, and F1, Chapter 12 teaches how to read it. The library of the series has a module for each chapter of this book. The Lean library Mathlib defines the random graph $G(V, p)$. It has the inequalities of Harris and Kleitman, the four functions theorem, the inequalities of FKG and Holley, and the inequalities of Hoeffding and Azuma. It has no tournaments, no property B, no local lemma, no inequality of Janson or Talagrand, no thresholds and no discrepancy, so the definitions for these topics are in the library of the series.
 
 ## How to read
 

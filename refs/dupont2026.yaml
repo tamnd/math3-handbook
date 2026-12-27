@@ -1,6 +1,7 @@
 key: dupont2026
 type: preprint
 authors: [Emilien Dupont, Marvin Eisenberger, Borislav Kozlovskii, Abbas Mehrabian, Francisco J. R. Ruiz, Abigail See, Renfei Zhou, Josh Alman, Virginia Vassilevska Williams, Matej Balog]
+last_names: [Dupont, Eisenberger, Kozlovskii, Mehrabian, Ruiz, See, Zhou, Alman, Vassilevska Williams, Balog]
 title: Improving the matrix multiplication exponent with modern optimization and AlphaEvolve
 year: 2026
 arxiv: "2608.16884"

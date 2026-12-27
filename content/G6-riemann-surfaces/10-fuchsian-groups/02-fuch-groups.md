@@ -13,6 +13,7 @@ By @thm:conf-types a Möbius map is parabolic, elliptic, hyperbolic or loxodromi
 
 ::: proposition prop:fuch-trace-types (Types in $H$) {lean="none: Lean proves only that the trace sorts the matrices into the elliptic, parabolic and hyperbolic types of Mathlib; the fixed points, the rotation and the normal forms are missing"}
 Let $T \neq 1$ in $\operatorname{PSL}(2, \mathbb{R})$ have the trace $\pm \tau$.
+
 1. If $|\tau| < 2$, then $T$ is elliptic. It has exactly one fixed point $p$ in $H$, and in a disc coordinate $w$ with $w(p) = 0$ it is a rotation $w \mapsto e^{i \theta} w$.
 2. If $|\tau| = 2$, then $T$ is parabolic. It has exactly one fixed point at infinity and none in $H$, and it is conjugate in $\operatorname{PSL}(2, \mathbb{R})$ to $z \mapsto z + 1$ or to $z \mapsto z - 1$.
 3. If $|\tau| > 2$, then $T$ is hyperbolic. It has exactly two fixed points at infinity and none in $H$, and it is conjugate to $z \mapsto \lambda z$ with $\lambda > 1$ and $\sqrt{\lambda} + 1/\sqrt{\lambda} = |\tau|$.
@@ -43,6 +44,7 @@ By $C(z) = \frac{z - i}{z + i}$ the same words apply to groups of automorphisms 
 
 ::: theorem thm:fuch-discrete (Discrete groups act properly discontinuously) {lean="none: Lean proves only that a discrete group acts properly discontinuously; the converse and the statements on stabilizers and discs are missing"}
 Let $\Gamma$ be a subgroup of $\operatorname{PSL}(2, \mathbb{R})$. Then $\Gamma$ is discrete if and only if for each compact $K \subset H$ there are only finitely many $g \in \Gamma$ with $gK \cap K \neq \varnothing$. In this case:
+
 1. each stabilizer $\Gamma_p$ with $p \in H$ is a finite cyclic group;
 2. each $p \in H$ has arbitrarily small open discs $U$ with $gU = U$ for $g \in \Gamma_p$ and $gU \cap U = \varnothing$ for the other $g \in \Gamma$.
 :::
