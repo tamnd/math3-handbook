@@ -14,11 +14,11 @@ Christofides viết báo cáo của ông năm 1976. Báo cáo được in lại 
 
 Năm 1980, Wolsey so sánh thuật toán với bài toán nới lỏng theo lộ trình con [@wolsey1980]. Năm 1990, Shmoys và Williamson đưa ra một chứng minh khác bằng cận của Held và Karp [@shmoyswilliamson1990]. Chứng minh trong Mục 12.5 theo dạng thường dùng hiện nay, với hai tập đa diện [@williamsonshmoys2011, Chương 11]. Bước xuống dưới $\frac32$ là của Karlin, Klein và Oveis Gharan [@karlinkleinoveisgharan2021].
 
-## Các ý tưởng đi tới đâu
+## Đi tiếp từ đây
 
 Tập C33 nghiên cứu quy hoạch nguyên, và nhánh và cắt là một trong những phương pháp chính của tập đó. D14 có lý thuyết về các giới hạn của việc xấp xỉ, và D15 nghiên cứu các thuật toán dùng ngẫu nhiên, như các thuật toán trong Mục 12.9. Câu hỏi về khe nguyên vẫn còn mở. Cook, Hougardy và Petrich tuyên bố các giá trị chính xác của nó cho đến 16 thị trấn trong một bản thảo năm 2026 [@cookhougardypetrich2026]. Chúng tôi đã xem trang của bản thảo này ngày 27 tháng 12 năm 2026. Khi đó nó chưa qua người phản biện nào, và không có gì trong chương này dùng nó.
 
-## Các sách khác
+## Sách khác
 
 [@traubvygen2024] là cả một cuốn sách về các thuật toán xấp xỉ cho bài toán này và các biến thể của nó. Sách có chứng minh của phần lớn các kết quả mà ta chỉ phát biểu, kể cả của tỉ số không đổi cho chi phí có chiều. [@williamsonshmoys2011] có các thuật toán với các tỉ số 2 và $\frac32$ trong Chương 2 và bài toán nới lỏng trong Chương 11. [@applegate2006] kể cách người ta giải các thể hiện có hàng nghìn thị trấn, với nhiều chi tiết lịch sử. [@schrijver2003] có lý thuyết đa diện của các lộ trình.
 
