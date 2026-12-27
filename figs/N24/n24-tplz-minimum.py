@@ -41,8 +41,8 @@ assert abs(square(Q1, 0) - 1.96) < 1e-12 and 3.64 < square(Q4, 0) < 3.65
 
 ALT = ("Four curves over the angle from -pi to pi. The symbol a has its least value 0.5 at 0 and its largest value 4.5 at "
        "both ends. The curve for degree 1 is a low hill with the height 1.96 at 0. The curve for degree 4 has the height 3.64 "
-       "at 0 and is below 1 for angles larger than about 1.3. The dashed curve 2/a has the height 4 at 0 and is close to "
-       "the curve for degree 4.")
+       "at 0 and is below 1 for angles whose absolute value is larger than about 1.3. The dashed curve 2/a has the height 4 "
+       "at 0 and is close to the curve for degree 4.")
 
 
 @figure("n24-tplz-minimum", size=(FULL * 0.85, 2.5), aspect="auto", alt=ALT)
