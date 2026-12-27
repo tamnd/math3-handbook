@@ -103,13 +103,13 @@ Let $A = B$ be the matrix of @ex:tuni-triangle-matrix. The first column of $B^{-
 The costs do not occur in the theorem. The next corollary is the form that we use most often.
 
 ::: corollary cor:tuni-both-integer (Integer solutions on both sides) {lean="none: needs the duality theorem and the faces of a polyhedron"}
-Let $A$ be totally unimodular, and let $b$ and $c$ have integer entries. If the program
+Let $A$ be totally unimodular, and let the program
 $$ \max cx \quad \text{subject to} \quad Ax \le b, \quad x \ge 0 $$ {#eq:tuni-primal}
-has a finite optimum, then it has an optimal solution with integer entries, and so has its dual program $\min yb$ subject to $yA \ge c$, $y \ge 0$. The same holds if some rows are equations or have $\ge$, if some unknowns are free, and if there are bounds $l_j \le x_j \le u_j$ with integers $l_j$ and $u_j$.
+have a finite optimum. If $b$ has integer entries, then the program has an optimal solution with integer entries. If $c$ has integer entries, then its dual program $\min yb$ subject to $yA \ge c$, $y \ge 0$ has an optimal solution with integer entries. The same holds if some rows are equations or have $\ge$, if some unknowns are free, and if there are bounds $l_j \le x_j \le u_j$. The bounds belong to the right side, so they must be integers for the first claim.
 :::
 
 ::: proof
-Rewrite the first program as $\max cx$ subject to $Mx \le d$: a row with $\ge$ is multiplied by $-1$, an equation gives two rows $a_i$ and $-a_i$, and the sign of an unknown or a bound gives a row $\pm e_j$. By @lem:tuni-operations the matrix $M$ is totally unimodular, and $d$ is an integer vector. The optimal points contain a minimal face (@cor:pldy-optimal-face), and it contains an integer point by @lem:tuni-integral. This is the claim for the primal program.
+Rewrite the first program as $\max cx$ subject to $Mx \le d$: a row with $\ge$ is multiplied by $-1$, an equation gives two rows $a_i$ and $-a_i$, and the sign of an unknown or a bound gives a row $\pm e_j$. By @lem:tuni-operations the matrix $M$ is totally unimodular, and $d$ is an integer vector if $b$ and the bounds are. The optimal points contain a minimal face (@cor:pldy-optimal-face), and it contains an integer point by @lem:tuni-integral. This is the claim for the primal program.
 
 By @prop:pldy-duality the dual program has a finite optimum too. Its rows are the columns of $A$, its right side is $c$, and it has conditions of the same kinds. If there are bounds, it has more unknowns, one for each bound, and their columns are $\pm e_j$. So its matrix is the transpose of a matrix that is totally unimodular, and the first part of the proof applies to it.
 :::

@@ -2,10 +2,10 @@
 title: Two colors for the rows
 ---
 
-Take some of the hours of the shop, for example the hours 1, 3, 4, 6 and 7. Can you split them into a red class and a blue class such that each shift has almost as many red hours as blue ones? "Almost" means that the numbers differ by at most 1. In @fig:tuni-two-colors the colors alternate: red for 1, 4, 7 and blue for 3, 6. Shift A has the red hours 1 and 4 and the blue hour 3. The difference is 1. For the shifts A to F the differences are $1, -1, 0, 1, 1, 0$.
+Take some of the hours of the shop, for example the hours 1, 3, 4, 6 and 7. Can you split them into a shaded class and a white class such that each shift has almost as many shaded hours as white ones? "Almost" means that the numbers differ by at most 1. In @fig:tuni-two-colors the colors alternate: shaded for 1, 4, 7 and white for 3, 6. Shift A has the shaded hours 1 and 4 and the white hour 3. The difference is 1. For the shifts A to F the differences are $1, -1, 0, 1, 1, 0$.
 
 ::: figure fig:tuni-two-colors {fig=c7-tuni-two-colors width=0.8}
-Five hours of the shop with alternating signs, and the six shifts. The number at each shift is the sum of the signs of its chosen hours. It is always 0, 1 or $-1$.
+Five hours of the shop with alternating signs, and the six shifts. The rows with a plus are shaded. The number at each shift is the sum of the signs of its chosen hours. It is always 0, 1 or $-1$.
 :::
 
 This works for each choice of the hours. A shift covers hours that follow each other, so it meets the chosen hours in a run, and in a run with alternating colors the numbers differ by at most 1.
