@@ -3030,6 +3030,9 @@ symbols:
         meaning: 'the fraction of the wealth in the stock'
       - scope: F14/05-braided-categories
         meaning: 'the map from the braid group to the symmetric group, the permutation of a braid'
+      - scope: C7
+        meaning: 'a feasible potential, a function on the vertices of a digraph with \pi(w) - \pi(v) \le c(a) for each arc a = (v, w)'
+        concept: feasible-potential
   - latex: '\tan .'
     meaning: the tangent, sin x / cos x
     concept: tangent-function
@@ -3259,6 +3262,8 @@ symbols:
         meaning: 'the Dehn function of a finite presentation'
       - scope: C7
         meaning: 'the set of the edges with exactly one end in a set U of vertices, as \delta(U)'
+      - scope: C7/03-paths-trees
+        meaning: 'the distance from the vertex s to the vertex v, as \delta(s, v); the set of the edges between different classes of a partition, as \delta(\mathcal{P}); the set of the edges with exactly one end in U, as \delta(U)'
   - latex: '\Delta(.)'
     meaning: the largest degree of a vertex of a graph G
     concept: vertex-degree
@@ -8208,6 +8213,8 @@ symbols:
     local:
       - meaning: the n-torsion subgroup E[n] of an elliptic curve, the points P with nP = O
         scope: T4
+      - scope: C7
+        meaning: 'the set of the edges of a graph with both ends in a set U of vertices, as E[U]'
   - latex: '\top'
     meaning: the true formula, written as an abbreviation of bot -> bot in intuitionistic logic
     concept: craig-interpolation
@@ -8590,6 +8597,9 @@ symbols:
   - latex: 'd_k(.)'
     meaning: the k-th binary digit of a number x in [0, 1)
     volume: N6
+    local:
+      - scope: C7/03-paths-trees
+        meaning: 'the smallest cost of a walk with exactly k arcs from s to v, as d_k(v)'
   # N6 Measure, Chapter 12
   - latex: 'C_c(.)'
     meaning: the space of the continuous functions with compact support on a space X
@@ -17361,3 +17371,18 @@ symbols:
     meaning: 'the object of transformations between two enriched functors F and G'
     concept: enriched-functor
     volume: F14
+  # C7 Combinatorial Optimization, Chapter 3
+  - latex: 'c_\pi(.)'
+    meaning: 'the reduced cost c(a) + \pi(v) - \pi(w) of an arc a = (v, w) for a potential \pi'
+    concept: feasible-potential
+    volume: C7
+  - latex: '\delta^+(.)'
+    meaning: 'the set of the arcs of a digraph that leave a set U of vertices, as \delta^+(U)'
+    volume: C7
+  - latex: '\delta^-(.)'
+    meaning: 'the set of the arcs of a digraph that enter a set U of vertices, as \delta^-(U)'
+    volume: C7
+  - latex: '\mu^*'
+    meaning: 'the smallest mean cost of a cycle of a digraph'
+    concept: minimum-mean-cycle
+    volume: C7
