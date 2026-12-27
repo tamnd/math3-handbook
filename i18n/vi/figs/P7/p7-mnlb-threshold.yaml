@@ -1,0 +1,3 @@
+# The alt text of figs/P7/p7-mnlb-threshold.py in Vietnamese.
+alt:
+  p7-mnlb-threshold: "(a) Một đường gấp khúc liền nét bằng 0 giữa -3.723 và 3.723, còn ở ngoài là đường thẳng có hệ số góc 1. Một đường chấm qua gốc tọa độ song song với hai phần ngoài và nằm xa trục hoành hơn. (b) Một đường cong liền nét bắt đầu từ 0, tăng như bình phương và đến gần độ cao 14.86 của đường chấm khi theta lớn hơn 6. Đường nét đứt tăng đến 1 tại theta = 1 rồi giữ nguyên."

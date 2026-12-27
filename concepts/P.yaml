@@ -6354,3 +6354,139 @@
     vi: []
   home: P7/07-empirical-processes/08-dnkc-rates
   prerequisites: [m-estimator, brownian-motion]
+# P7 Mathematical Statistics, Chapter 8
+- id: minimax-risk
+  term:
+    en: minimax risk
+    vi: rủi ro minimax
+  forms:
+    en: []
+    vi: []
+  home: P7/08-minimax-bounds/04-mnlb-two-points
+  prerequisites: [minimax-rule]
+- id: rate-of-convergence-minimax
+  term:
+    en: minimax rate
+    vi: tốc độ minimax
+  forms:
+    en: [minimax rates]
+    vi: []
+  home: P7/08-minimax-bounds/04-mnlb-two-points
+  prerequisites: [minimax-risk]
+- id: holder-class
+  term:
+    en: Hölder class
+    vi: lớp Hölder
+  forms:
+    en: [Hölder classes]
+    vi: []
+  home: P7/08-minimax-bounds/02-mnlb-kernel
+  prerequisites: []
+- id: higher-order-kernel
+  term:
+    en: kernel of order $m$
+    vi: hạch bậc $m$
+  forms:
+    en: [kernels of order $m$]
+    vi: []
+  home: P7/08-minimax-bounds/02-mnlb-kernel
+  prerequisites: [kernel-density-estimate]
+- id: local-polynomial-estimator
+  term:
+    en: local polynomial estimator
+    vi: ước lượng đa thức địa phương
+  forms:
+    en: [local polynomial estimators]
+    vi: []
+  home: P7/08-minimax-bounds/03-mnlb-regression
+  prerequisites: [holder-class]
+- id: le-cam-two-point-method
+  term:
+    en: "Le Cam's two-point method"
+    vi: phương pháp hai điểm của Le Cam
+  forms:
+    en: []
+    vi: []
+  home: P7/08-minimax-bounds/04-mnlb-two-points
+  prerequisites: [minimax-risk]
+- id: varshamov-gilbert-lemma
+  term:
+    en: Varshamov-Gilbert lemma
+    vi: bổ đề Varshamov-Gilbert
+  forms:
+    en: []
+    vi: []
+  home: P7/08-minimax-bounds/05-mnlb-fano
+  prerequisites: [hamming-distance]
+- id: assouad-lemma
+  term:
+    en: "Assouad's lemma"
+    vi: bổ đề Assouad
+  forms:
+    en: []
+    vi: []
+  home: P7/08-minimax-bounds/06-mnlb-assouad
+  prerequisites: [minimax-risk, hamming-distance]
+- id: sobolev-ellipsoid
+  term:
+    en: Sobolev ellipsoid
+    vi: ellipsoid Sobolev
+  forms:
+    en: [Sobolev ellipsoids]
+    vi: []
+  home: P7/08-minimax-bounds/07-mnlb-series
+  prerequisites: []
+- id: orthogonal-series-estimator
+  term:
+    en: orthogonal series estimator
+    vi: ước lượng bằng chuỗi trực giao
+  forms:
+    en: [orthogonal series estimators]
+    vi: []
+  home: P7/08-minimax-bounds/07-mnlb-series
+  prerequisites: []
+- id: pinsker-constant
+  term:
+    en: "Pinsker's constant"
+    vi: hằng số Pinsker
+  forms:
+    en: []
+    vi: []
+  home: P7/08-minimax-bounds/07-mnlb-series
+  prerequisites: [sobolev-ellipsoid, minimax-risk]
+- id: oracle-inequality
+  term:
+    en: oracle inequality
+    vi: bất đẳng thức oracle
+  forms:
+    en: [oracle inequalities]
+    vi: []
+  home: P7/08-minimax-bounds/08-mnlb-adaptation
+  prerequisites: []
+- id: adaptive-estimator
+  term:
+    en: adaptive estimator
+    vi: ước lượng thích nghi
+  forms:
+    en: [adaptive estimators]
+    vi: []
+  home: P7/08-minimax-bounds/08-mnlb-adaptation
+  prerequisites: [rate-of-convergence-minimax]
+- id: local-differential-privacy
+  term:
+    en: local differential privacy
+    vi: tính riêng tư vi phân địa phương
+  forms:
+    en: []
+    vi: []
+  home: P7/08-minimax-bounds/09-mnlb-privacy
+  prerequisites: []
+- id: randomized-response
+  term:
+    en: randomized response
+    vi: trả lời ngẫu nhiên hóa
+  forms:
+    en: []
+    vi: []
+  home: P7/08-minimax-bounds/09-mnlb-privacy
+  prerequisites: [local-differential-privacy]
