@@ -121,7 +121,7 @@ This is a second proof of @thm:mati-intersection, and it does not use the first 
 Let the edge $f$ have the color 4 again. The algorithm adds $a$, $b$, $c$ and $d$ as in the greedy choice. In the fifth search the starts are $g$ and $i$. Both have the color 4, so their only arc of the second matroid goes to $d$. From $d$ we reach $f$, $g$ and $i$. The edge $f$ has the color 4 too, and it only leads back to $d$. So $R = \{d, f, g, i\}$, and no end is reached: the only end is $h$. The certificate is $S = \{a, b, c, e, h\}$. This is the set of @fig:mati-certificate, and now we know how it was found.
 :::
 
-For the two partition matroids of a bipartite graph (@ex:mati-bipartite) the path of the algorithm is an augmenting path of the matching, and we are back in Chapter 5.
+For the two partition matroids of a bipartite graph (@ex:mati-bipartite) the path of the algorithm is an augmenting path of the matching, as in D1.
 
 ::: check chk:mati-algorithm
 1. In @fig:mati-exchange, which path do you get from the start $i$? Which set does it give?
