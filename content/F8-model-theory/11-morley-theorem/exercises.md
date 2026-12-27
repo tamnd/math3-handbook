@@ -105,7 +105,7 @@ Let $T$ be uncountably categorical and not $\aleph_0$-categorical. Suppose that 
 1. Show that two countable models are isomorphic if and only if they have the same dimension.
 2. Show that some countable model has the dimension $\aleph_0$, and that some countable model has a finite dimension. Let $m$ be the least dimension of a model.
 3. Let $\mathfrak{M}$ have the dimension $m$. Show that $D(\mathfrak{M})$ is the closure in $D(\mathfrak{M})$ of a basis of $m$ elements, and that it is infinite.
-4. Let $n \geq m$, and let $B$ be an independent set of $n$ elements in $D(\mathfrak{N})$ for some model $\mathfrak{N}$. Let $q$ be the type over $B$ of the solutions of $\varphi$ that are not algebraic over $B$. Show that $q$ is not isolated.
+4. Let $n \geq m$, and let $B$ be an independent set of $n$ elements in $D(\mathfrak{N})$ for some model $\mathfrak{N}$. Let $q$ be the type over $B$ of the solutions of $\varphi$, in elementary extensions of $\mathfrak{N}$, that are not algebraic over $B$. Show that $q$ is not isolated.
 5. Conclude that the prime model over $B$ has the dimension $n$.
 :::
 

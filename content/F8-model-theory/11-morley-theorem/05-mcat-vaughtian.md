@@ -18,13 +18,13 @@ Let $\mathfrak{M}$ be the countable model with two infinite classes $C_0$ and $C
 On the left the pair of the example: the class $C_1$ gets the new point $c$, and the class $C_0$ stays the same. On the right a pair in general: $\mathfrak{N}$ is larger than $\mathfrak{M}$, but the infinite set defined by $\varphi$ lies inside $\mathfrak{M}$. The classes are infinite, and the picture shows five points of each.
 :::
 
-There is no such pair for $\operatorname{ACF}_0$. An infinite definable subset of $K$ is cofinite, so a new element of the field lies in it.
+There is no such pair for $\operatorname{ACF}_0$. An infinite definable subset of $K^n$ has an infinite projection to some coordinate. This projection is cofinite in $K$, so it gets each new element of the field, and the set gets a new tuple.
 
 ::: theorem thm:mcat-two-cardinal (A large model with a countable infinite definable set)
 Let $T$ be a complete theory with infinite models in a countable language that has a Vaughtian pair. Then there are a model $\mathfrak{K}$ of $T$ of size $\aleph_1$ and an $\mathcal{L}(K)$-formula $\varphi$ such that $\varphi(\mathfrak{K})$ is countably infinite.
 :::
 
-The proof has four steps. We make the pair countable. We make both models homogeneous with the same types, so that they become isomorphic. Then we can put a copy of the pair on top of itself $\omega_1$ times.
+After a preparation the proof has four steps. We make the pair countable. We make both models homogeneous with the same types, so that they become isomorphic. Then we can put a copy of the pair on top of itself $\omega_1$ times.
 
 ::: proof
 Let $\mathfrak{M} \preccurlyeq \mathfrak{N}$ be a Vaughtian pair with the formula $\varphi(x, a)$ and the finite tuple $a$ in $M$.
