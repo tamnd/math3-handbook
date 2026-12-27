@@ -154,7 +154,7 @@ Let $k(x) = \frac{1}{2\sqrt{2\pi}} \, e^{-x^2/2}$, half of the density of the no
 :::
 
 ::: exercise exr:whop-lean {level=2 lean=true}
-Prove in Lean that $u(x) = 4 - 2e^{-x/2}$ solves the equation of Section 9.1. For $x \ge 0$ show:
+Prove in Lean that $u(x) = 4 - 2e^{-x/2}$ solves the equation of @sec:whop-opening. For $x \ge 0$ show:
 
 1. $\int_0^x e^{-(x - y)} \, u(y) \, dy = 4 - 4e^{-x/2}$;
 2. $\int_x^\infty e^{-(y - x)} \, u(y) \, dy = 4 - \frac43 e^{-x/2}$;
@@ -163,6 +163,6 @@ Prove in Lean that $u(x) = 4 - 2e^{-x/2}$ solves the equation of Section 9.1. Fo
 
 ## Talk about it
 
-1. On the whole line one asks only whether $\sigma$ has a zero. On the half-line one asks also how often its curve goes around 0. Where does this second question come from? Explain it to a friend with the particle of Section 9.1.
+1. On the whole line one asks only whether $\sigma$ has a zero. On the half-line one asks also how often its curve goes around 0. Where does this second question come from? Explain it to a friend with the particle of @sec:whop-opening.
 2. A computer solves the cut equation on $(0, T)$, not the equation on $(0, \infty)$. It always gives some answer. What would you check before you trust it?
 3. In the mixed problem and in Milne's problem we had to choose a class of functions before the answer was unique. Is this choice a weakness of the method, or does it say something about the problem?

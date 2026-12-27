@@ -7,7 +7,7 @@ $$ u(x) - \int_0^T k(x - y) \, u(y) \, dy = g(x) , \qquad 0 < x < T . $$ {#eq:wh
 Does this equation have a solution $u_T$, and does $u_T$ tend to the solution on the half-line as $T \to \infty$? This way to solve an equation is the **finite section method**. For Wiener-Hopf equations the answer depends on the winding number.
 
 ::: example ex:whop-cut (Cut equations for λ = 3/8)
-Let $k(x) = \frac38 e^{-|x|}$ and $g = 1$. As in Section 9.1 the equation @eq:whop-cut is the differential equation $u'' = \frac14 u - 1$ with $u'(0) = u(0) - 1$, but now there is the second condition $u'(T) = 1 - u(T)$. The solution is
+Let $k(x) = \frac38 e^{-|x|}$ and $g = 1$. As in @sec:whop-opening the equation @eq:whop-cut is the differential equation $u'' = \frac14 u - 1$ with $u'(0) = u(0) - 1$, but now there is the second condition $u'(T) = 1 - u(T)$. The solution is
 $$ u_T(x) = 4 - \frac{6}{3 + e^{-T/2}} \big( e^{-x/2} + e^{-(T - x)/2} \big) . $$
 The solution on the half-line is $u(x) = 4 - 2e^{-x/2}$. We compare the two at the edge and in the middle.
 
@@ -17,7 +17,7 @@ The solution on the half-line is $u(x) = 4 - 2e^{-x/2}$. We compare the two at t
 | 4 | 1.8273 | 2 | 2.5920 | 3.2642 |
 | 8 | 1.9757 | 2 | 3.4619 | 3.7293 |
 
-On each fixed interval $[0, a]$ we have $u_T \to u$. But at the far end $u_T(T) = u_T(0) \to 2$, while $u(T) \to 4$. The cut makes a second edge, and $u_T$ feels it over a length of about 2. For the particle of Section 9.1 there are now two edges where it can be lost.
+On each fixed interval $[0, a]$ we have $u_T \to u$. But at the far end $u_T(T) = u_T(0) \to 2$, while $u(T) \to 4$. The cut makes a second edge, and $u_T$ feels it over a length of about 2. For the particle of @sec:whop-opening there are now two edges where it can be lost.
 :::
 
 ::: algorithm alg:whop-cut (The cut equation by the midpoint rule)

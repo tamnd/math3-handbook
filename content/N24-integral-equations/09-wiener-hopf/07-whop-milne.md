@@ -10,7 +10,7 @@ To find the solutions of this equation is the **Milne problem**. Milne wrote abo
 
 Nothing is lost inside the star, since $\int k \, dx = \int_1^\infty \frac{ds}{s^2} = 1$. The transform of $k$ is a mean of the transforms @eq:whop-two-transforms:
 $$ \hat k(\omega) = \int_1^\infty \frac{ds}{s^2 + \omega^2} = \frac{\arctan \omega}{\omega} , \qquad \sigma(\omega) = 1 - \frac{\arctan \omega}{\omega} = \frac{\omega^2}{3} - \frac{\omega^4}{5} + \cdots $$ {#eq:whop-milne-symbol}
-So $\sigma$ has a double zero at $\omega = 0$, and Section 9.4 does not apply. On the whole line the constant 1 and the function $x$ satisfy $u = k * u$. We expect a solution on the half-line that looks like $x + q$ for large $x$. Which constant $q$ does the edge choose?
+So $\sigma$ has a double zero at $\omega = 0$, and @sec:whop-krein does not apply. On the whole line the constant 1 and the function $x$ satisfy $u = k * u$. We expect a solution on the half-line that looks like $x + q$ for large $x$. Which constant $q$ does the edge choose?
 
 ## The zero is taken out
 

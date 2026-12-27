@@ -96,7 +96,7 @@ Let $Pu = 2e^{-x} \int_0^\infty e^{-y} u(y) \, dy$. Then $P e^{-x} = 2e^{-x} \cd
 
 ::: solution exr:whop-one-sided-kernel
 1. For $y > x$ we have $k(x - y) = 0$, so the equation is $u(x) - \int_0^x k(x - y) \, u(y) \, dy = g(x)$. By @prop:volt-convolution-resolvent it has exactly one solution that is integrable on each bounded interval. So $W_\sigma$ is injective on $L^p(0, \infty)$. For $\kappa < 0$ it is not injective by @thm:whop-krein. Hence $\kappa \ge 0$.
-2. Here $\sigma \in \mathcal{W}_+$. If $\kappa = 0$, then $\sigma = \sigma_+$ by part 3 of the check questions of Section 9.3. So $\sigma$ has no zero for $\operatorname{Im} \omega \ge 0$. Conversely, let $\sigma$ have no zero there. As a function of $t$ it is continuous without zeros on the closed disc, and $\kappa = 0$ as in Step 5 of the proof of @thm:whop-factorization. With $z = -i\omega$ this is the condition of @thm:volt-paley-wiener, $1 - \hat a(z) \ne 0$ for $\operatorname{Re} z \ge 0$ with $a = k$. That theorem has a stronger claim at one point: it does not assume in advance that $\sigma$ has no real zero.
+2. Here $\sigma \in \mathcal{W}_+$. If $\kappa = 0$, then $\sigma = \sigma_+$ by part 3 of the check questions of @sec:whop-factorization. So $\sigma$ has no zero for $\operatorname{Im} \omega \ge 0$. Conversely, let $\sigma$ have no zero there. As a function of $t$ it is continuous without zeros on the closed disc, and $\kappa = 0$ as in Step 5 of the proof of @thm:whop-factorization. With $z = -i\omega$ this is the condition of @thm:volt-paley-wiener, $1 - \hat a(z) \ne 0$ for $\operatorname{Re} z \ge 0$ with $a = k$. That theorem has a stronger claim at one point: it does not assume in advance that $\sigma$ has no real zero.
 3. Exactly if $g$ satisfies the $\kappa$ conditions @eq:whop-conditions. If they hold, Krein's theorem gives a solution in $L^p(0, \infty)$, and by uniqueness it is the solution of the Volterra equation. If they do not hold, there is no solution in $L^p(0, \infty)$.
 :::
 
@@ -113,7 +113,7 @@ All solutions are $u = 3e^{-2x} + ce^{-x}$ with a constant $c$. Check: $S'(3e^{-
 2. Now $\hat g$ is continuous, and $\hat u(\omega) = \frac{\omega^2 + 1}{\omega^2} \hat g(\omega)$ almost everywhere. If $\hat g(0) \ne 0$, then $|\hat u(\omega)| \ge \frac{c}{\omega^2}$ near 0 with some $c > 0$. This function is not in $L^2$. So $\int g \, dx = \hat g(0) = 0$.
 3. Let $w(x) = -\frac12 \int |x - y| \, g(y) \, dy$. Then $w'' = -g$. Let $g = 0$ outside $[-R, R]$, and $m = \int y \, g(y) \, dy$. For $x > R$ we get $w(x) = -\frac12 \int (x - y) \, g(y) \, dy = \frac m2$, and for $x < -R$ we get $w(x) = -\frac m2$. So $w$ is bounded, and $u = g + w$ too.
 
-   Next we show $k * u = w$. The function $v = k * u$ is bounded and satisfies $v - v'' = u$, because $k(x) = \frac12 e^{-|x|}$ (as in Section 9.1). Also $w - w'' = w + g = u$. So $z = v - w$ satisfies $z'' = z$. A bounded solution of this equation on $\mathbb{R}$ is 0. Hence $u - k * u = g + w - w = g$.
+   Next we show $k * u = w$. The function $v = k * u$ is bounded and satisfies $v - v'' = u$, because $k(x) = \frac12 e^{-|x|}$ (as in @sec:whop-opening). Also $w - w'' = w + g = u$. So $z = v - w$ satisfies $z'' = z$. A bounded solution of this equation on $\mathbb{R}$ is 0. Hence $u - k * u = g + w - w = g$.
 
    The solution is in $L^2(\mathbb{R})$ if and only if $m = 0$. For $m = 0$ it has compact support. For $m \ne 0$ it has the limits $\pm\frac m2$. Then there is no solution in $L^2(\mathbb{R})$ at all: $\hat g(\omega) = im\omega + O(\omega^2)$ near 0, so $\frac{\omega^2 + 1}{\omega^2} \hat g$ is not in $L^2$.
 :::
@@ -121,7 +121,7 @@ All solutions are $u = 3e^{-2x} + ce^{-x}$ with a constant $c$. Check: $S'(3e^{-
 ::: solution exr:whop-oscillation
 1. For $\lambda = 1$ the formula @eq:whop-opening-wave has $\beta = 1$. Direct check: $\int_0^x e^y (\sin y + \cos y) \, dy = e^x \sin x$ and $\int_x^\infty e^{-y} (\sin y + \cos y) \, dy = e^{-x} \cos x$. So the integral over $(0, \infty)$ is $\sin x + \cos x$.
 2. By @eq:whop-opening-ode the bounded solutions are the bounded functions with $u'' = -u - 1$ and $u'(0) = u(0) - 1$. So $u = -1 + A\cos x + B\sin x$ with $B = A - 2$. These are $u(x) = -1 - 2\sin x + A(\sin x + \cos x)$ with any constant $A$.
-3. Let $u \in L^p(0, \infty)$ with $p < \infty$ be a solution. The kernel $e^{-|x|}$ is in $L^q$ for the conjugate exponent $q$. By Hölder's inequality $u = \int_0^\infty e^{-|x-y|} u(y) \, dy$ is bounded, and it is continuous. So it is a multiple of $\sin x + \cos x$ by Section 9.1. This function is periodic, so only the multiple 0 is in $L^p(0, \infty)$.
+3. Let $u \in L^p(0, \infty)$ with $p < \infty$ be a solution. The kernel $e^{-|x|}$ is in $L^q$ for the conjugate exponent $q$. By Hölder's inequality $u = \int_0^\infty e^{-|x-y|} u(y) \, dy$ is bounded, and it is continuous. So it is a multiple of $\sin x + \cos x$ by @sec:whop-opening. This function is periodic, so only the multiple 0 is in $L^p(0, \infty)$.
 4. We have $c \sin(\beta x + \beta x_0) = c\cos(\beta x_0) \sin \beta x + c\sin(\beta x_0) \cos \beta x$. So $c \cos \beta x_0 = 1$ and $c \sin \beta x_0 = \beta$. This gives $x_0 = \frac{\arctan \beta}{\beta}$ and $c = \sqrt{1 + \beta^2}$. For $\lambda \to \frac12$ we have $\beta \to 0$ and $x_0 \to 1$. This fits the solution $1 + x$ for $\lambda = \frac12$, which is 0 at $-1$. For Milne's equation the corresponding number is $q$.
 :::
 
@@ -130,7 +130,7 @@ All solutions are $u = 3e^{-2x} + ce^{-x}$ with a constant $c$. Check: $S'(3e^{-
 2. $|\hat k(\omega)| \le c < 1$, so $\sigma$ is positive and $\kappa = 0$. By @prop:whop-constant $u(0) = \frac{1}{\sqrt{1 - c}}$ and $u(\infty) = \frac{1}{1 - c}$. For $c = 0.9$ these are 3.1623 and 10.
 3. For $|\operatorname{Im} \omega| < 1$ the formula for $\hat k$ as an integral holds too. At $\omega = -i\eta$ it is
 $$ \hat k(-i\eta) = c \int_1^\infty \frac{ds}{s^2 - \eta^2} = \frac{c}{2\eta} \log \frac{1 + \eta}{1 - \eta} = c \Big( 1 + \frac{\eta^2}{3} + \frac{\eta^4}{5} + \cdots \Big) . $$
-This increases from $c$ to $\infty$ for $0 < \eta < 1$, so it is 1 at exactly one point. For $c = 0.9$ a bisection gives $\eta = 0.5254$. This is a zero of $\sigma_+$. As in Section 9.5 we expect that the edge is felt over the length $\frac1\eta = 1.9032$.
+This increases from $c$ to $\infty$ for $0 < \eta < 1$, so it is 1 at exactly one point. For $c = 0.9$ a bisection gives $\eta = 0.5254$. This is a zero of $\sigma_+$. As in @sec:whop-rational we expect that the edge is felt over the length $\frac1\eta = 1.9032$.
 :::
 
 ::: solution exr:whop-milne-edge
@@ -213,7 +213,7 @@ By part 2 at least one of the two operators is injective. So part 3 or part 4 ap
    | 1024 | 0.70710678 | 0.84407602 | $0.81796520 - 0.16633582i$ |
 
    By @cor:whop-even $\sigma_+(0) = \sqrt{\sigma(0)} = \frac{1}{\sqrt2}$. For real $\omega$ we have $\sigma_-(\omega) = \overline{\sigma_+(\omega)}$, so $|\sigma_+(1)|^2 = \sigma(1)$ and $|\sigma_+(1)| = \sqrt{1 - \frac12 e^{-1/2}} = 0.83470634$. The program agrees with both in all digits.
-3. As in Section 9.1 $u(x) = 1 + \int_0^\infty k(x - y) \, u(y) \, dy$. By @prop:whop-constant $u(0) = \frac{1}{\sqrt{\sigma(0)}} = \sqrt2$ and $u(\infty) = 2$. The value at the edge does not depend on the law of the steps, if it is symmetric. The function `Cut` on $(0, 20)$ gives $u(1) = 1.740849$, 1.740787, 1.740771 and 1.740767 for $n = 250$, 500, 1000 and 2000. So $u(1) = 1.7408$.
+3. As in @sec:whop-opening $u(x) = 1 + \int_0^\infty k(x - y) \, u(y) \, dy$. By @prop:whop-constant $u(0) = \frac{1}{\sqrt{\sigma(0)}} = \sqrt2$ and $u(\infty) = 2$. The value at the edge does not depend on the law of the steps, if it is symmetric. The function `Cut` on $(0, 20)$ gives $u(1) = 1.740849$, 1.740787, 1.740771 and 1.740767 for $n = 250$, 500, 1000 and 2000. So $u(1) = 1.7408$.
 :::
 
 ::: solution exr:whop-lean
@@ -226,7 +226,7 @@ import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 
 open Real MeasureTheory Set Filter Topology
 
-/-- The solution of Section 9.1. -/
+/-- The solution of @sec:whop-opening. -/
 noncomputable def u (x : ℝ) : ℝ := 4 - 2 * exp (-x / 2)
 
 /-- Part 1, with an antiderivative. -/

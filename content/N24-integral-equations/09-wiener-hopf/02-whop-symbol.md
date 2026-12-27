@@ -41,7 +41,7 @@ It is much simpler than $W_\sigma$, because $\widehat{C_\sigma u} = \sigma \hat 
 
 Let $\mathcal{W}$ be the set of the functions $\alpha + \hat f$ on $\mathbb{R}$ with $\alpha \in \mathbb{C}$ and $f \in L^1(\mathbb{R})$. The number $\alpha$ is the limit at $\pm\infty$, and then $\hat f$ determines $f$. So the norm
 $$ \lVert \alpha + \hat f \rVert = |\alpha| + \lVert f \rVert_1 $$ {#eq:whop-norm}
-is well defined. With this norm $\mathcal{W}$ is complete. The product of two elements is in $\mathcal{W}$, since $\hat f \hat g = \widehat{f * g}$, and the norm of the product is at most the product of the norms. So $\mathcal{W}$ is a commutative [[banach-algebra]] with the unit 1. As in Section 1.8 one can also write it as $\mathbb{C}\delta \oplus L^1(\mathbb{R})$. Also $|\tau(\omega)| \le \lVert \tau \rVert$ for $\tau \in \mathcal{W}$ and all $\omega$.
+is well defined. With this norm $\mathcal{W}$ is complete. The product of two elements is in $\mathcal{W}$, since $\hat f \hat g = \widehat{f * g}$, and the norm of the product is at most the product of the norms. So $\mathcal{W}$ is a commutative [[banach-algebra]] with the unit 1. As in @sec:volt-paley-wiener one can also write it as $\mathbb{C}\delta \oplus L^1(\mathbb{R})$. Also $|\tau(\omega)| \le \lVert \tau \rVert$ for $\tau \in \mathcal{W}$ and all $\omega$.
 
 For $\tau = \alpha + \hat f$ in $\mathcal{W}$ let $C_\tau u = \alpha u + f * u$ on $L^p(\mathbb{R})$. By Young's inequality and Fubini's theorem
 $$ \lVert C_\tau u \rVert_p \le \lVert \tau \rVert \, \lVert u \rVert_p , \qquad C_{\sigma\tau} = C_\sigma C_\tau . $$ {#eq:whop-convolution-product}
@@ -53,7 +53,7 @@ The characters of $\mathcal{W}$ are the maps $\tau \mapsto \tau(\omega)$ with $\
 :::
 
 ::: proof
-These maps are characters. Let $\varphi$ be any character. The elements $\alpha + \hat f$ with $f = 0$ on $(-\infty, 0)$ form an algebra. It is the algebra $\mathcal{A}$ of Section 1.8, and $\varphi$ is a character on it. By @lem:volt-characters there are two possibilities for such $f$. Either $\varphi(\hat f) = 0$ for all $f$, or there is a $z$ with $\operatorname{Re} z \ge 0$ and
+These maps are characters. Let $\varphi$ be any character. The elements $\alpha + \hat f$ with $f = 0$ on $(-\infty, 0)$ form an algebra. It is the algebra $\mathcal{A}$ of @sec:volt-paley-wiener, and $\varphi$ is a character on it. By @lem:volt-characters there are two possibilities for such $f$. Either $\varphi(\hat f) = 0$ for all $f$, or there is a $z$ with $\operatorname{Re} z \ge 0$ and
 $$ \varphi(\hat f) = \int_0^\infty f(x) \, e^{-zx} \, dx \quad \text{for all } f . $$
 In the same way, for $f = 0$ on $(0, \infty)$ either $\varphi(\hat f) = 0$, or there is a $z'$ with $\operatorname{Re} z' \ge 0$ and $\varphi(\hat f) = \int_{-\infty}^0 f(x) \, e^{z' x} \, dx$.
 

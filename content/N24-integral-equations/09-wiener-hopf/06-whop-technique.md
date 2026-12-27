@@ -117,13 +117,13 @@ This is @eq:whop-flux.
 Left: the flux $\sqrt{2/(\pi x)} \, e^{-x}$ through the edge for $x > 0$. For $x < 0$ the flux is 0. Right: the boundary value of $u$, which is $e^{-x}$ for $x > 0$ and $e^{|x|} \operatorname{erfc} \sqrt{2|x|}$ for $x < 0$. It is continuous at 0 with the value 1, but its slope on the left is infinite.
 :::
 
-At the point 0 the flux is infinite like $x^{-1/2}$, and $u \approx 1 - \frac{2}{\sqrt\pi} \sqrt{2r} \sin \frac\theta2$. The crack of Section 7.7 has the same square root at its tip. In both problems the condition on the boundary changes its type at one point, and the exponent $\frac12$ comes from this change.
+At the point 0 the flux is infinite like $x^{-1/2}$, and $u \approx 1 - \frac{2}{\sqrt\pi} \sqrt{2r} \sin \frac\theta2$. The crack of @sec:siec-hypersingular has the same square root at its tip. In both problems the condition on the boundary changes its type at one point, and the exponent $\frac12$ comes from this change.
 
 ::: pitfall pit:whop-energy (Without the energy there are more solutions)
 The function $v = r^{-1/2} e^{-r} \sin \frac\theta2$ satisfies $\Delta v = v$. It is 0 for $x > 0$, $y = 0$, and $\partial_y v = 0$ for $x < 0$, $y = 0$. So $u + cv$ satisfies all three conditions of @eq:whop-mixed at each point with $y > 0$ or $x \ne 0$. But $|\nabla v|$ grows like $r^{-3/2}$ at 0, and its square is not integrable there. In the technique $v$ belongs to a constant $E \ne 0$. Its flux is not integrable at 0, so our assumption on $q$ excluded it. In such problems the condition at the edge point is a part of the problem.
 :::
 
-::: example ex:whop-mixed-slow (The boundary value e^{-cx})
+::: example ex:whop-mixed-slow (A boundary value that decreases more slowly)
 Let $0 < c < 1$, and replace $e^{-x}$ by $e^{-cx}$ in @eq:whop-mixed. The pole moves from $-i$ to $-ic$. The number to move to the left side is $i \sqrt{-ic - i} = \sqrt{1 + c} \, e^{i\pi/4}$, so
 $$ H(\omega) = \sqrt{1 + c} \, e^{i\pi/4} \, \frac{\sqrt{\omega + i}}{\omega + ic} = \sqrt{1 + c} \, \frac{e^{i\pi/4}}{\sqrt{\omega + i}} \Big( 1 + \frac{i(1 - c)}{\omega + ic} \Big) . $$
 A product of transforms is the transform of a convolution. So under the assumptions of the technique the flux is

@@ -9,7 +9,7 @@ If the symbol is rational, we find the factors from its zeros and poles, and the
 By @eq:whop-two-transforms the symbol of $k(x) = \lambda e^{-|x|}$ is
 $$ \sigma(\omega) = 1 - \frac{2\lambda}{\omega^2 + 1} = \frac{\omega^2 + 1 - 2\lambda}{\omega^2 + 1} . $$ {#eq:whop-exponential-symbol}
 
-::: proposition prop:whop-exponential (The kernel λe^{-|x|}) {lean="none: rests on thm:whop-krein"}
+::: proposition prop:whop-exponential (The exponential kernel) {lean="none: rests on thm:whop-krein"}
 Let $\lambda < \frac12$ be real and $b = \sqrt{1 - 2\lambda}$. Then $\sigma_+ = \frac{\omega + ib}{\omega + i}$, $\sigma_- = \frac{\omega - ib}{\omega - i}$, and $\gamma_+(x) = \gamma_-(x) = (1 - b)e^{-bx}$. For $1 \le p \le \infty$ and $g \in L^p(0, \infty)$ the equation
 $$ u(x) = g(x) + \lambda \int_0^\infty e^{-|x - y|} \, u(y) \, dy $$
 has exactly one solution $u \in L^p(0, \infty)$. It is $u(x) = g(x) + \int_0^\infty r(x, y) \, g(y) \, dy$ with
@@ -35,7 +35,7 @@ So $g = 1$ gives $u(x) = 1 + \frac34 \big( 4 - 2e^{-x/2} \big) - \frac14 \cdot 2
 
 ## Complex zeros
 
-::: example ex:whop-cosine (The kernel e^{-|x|} cos x)
+::: example ex:whop-cosine (A kernel with a cosine)
 Let $k(x) = \frac34 e^{-|x|} \cos x$. It is the mean of two exponential functions with the exponents $-(1 \pm i)|x|$, and
 $$ \sigma(\omega) = \frac{\omega^4 - \frac32 \omega^2 + 1}{\omega^4 + 4} . $$
 The poles are $\pm 1 \pm i$, with all four choices of the signs. The zeros satisfy $\omega^2 = \frac34 \pm \frac{\sqrt7}{4} i$, so they are $\pm\alpha \pm i\beta$ with $\alpha = \sqrt{7/8}$ and $\beta = \frac{1}{2\sqrt2}$ (@fig:whop-planes). There are two zeros and two poles in each half-plane, so $\kappa = 0$. The lower ones give
