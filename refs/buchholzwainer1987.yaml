@@ -1,0 +1,14 @@
+key: buchholzwainer1987
+type: incollection
+authors: [Wilfried Buchholz, Stanley S. Wainer]
+title: "Provably computable functions and the fast growing hierarchy"
+booktitle: Logic and Combinatorics
+editors: [Stephen G. Simpson]
+series: Contemporary Mathematics
+volume: 65
+publisher: American Mathematical Society
+year: 1987
+pages: 179-198
+doi: 10.1090/conm/065/891248
+open: false
+note: Proves by infinite derivations that the provably total functions of Peano arithmetic are those with a bound in the fast-growing hierarchy below epsilon-zero.

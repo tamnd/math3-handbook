@@ -1,0 +1,5 @@
+# The labels of figs/A15/a15-prim-blocks.py in Vietnamese.
+'(a)~three blocks of two corners': '(a)~ba khối, mỗi khối hai đỉnh'
+'(b)~two blocks of three corners': '(b)~hai khối, mỗi khối ba đỉnh'
+alt:
+  a15-prim-blocks: 'Hai bản của một hình lục giác với các đỉnh 0 đến 5, đánh số ngược chiều kim đồng hồ từ đỉnh 0 ở bên phải. Bên trái: ba đoạn thẳng đậm nối các đỉnh đối nhau 0 và 3, 1 và 4, 2 và 5. Bên phải: một tam giác nét liền có các đỉnh tô đặc 0, 2, 4 và một tam giác nét đứt có các đỉnh rỗng 1, 3, 5.'

@@ -1,0 +1,12 @@
+key: schwichtenberg1971
+type: article
+authors: [Helmut Schwichtenberg]
+title: "Eine Klassifikation der ε₀-rekursiven Funktionen"
+journal: Zeitschrift für mathematische Logik und Grundlagen der Mathematik
+volume: 17
+issue: 1
+year: 1971
+pages: 61-74
+doi: 10.1002/malq.19710170113
+open: false
+note: In German. Classifies the functions that are defined by recursion along ordinals below epsilon-zero with a hierarchy of fast-growing functions.

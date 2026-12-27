@@ -1,0 +1,12 @@
+key: barvinok1995
+type: article
+authors: [Alexander Barvinok]
+title: "Problems of distance geometry and convex properties of quadratic maps"
+journal: Discrete & Computational Geometry
+volume: 13
+number: 2
+year: 1995
+pages: 189-202
+doi: 10.1007/BF02574037
+open: false
+note: "Shows that a feasible semidefinite program with few equations has a solution of low rank."

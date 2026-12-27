@@ -43,8 +43,8 @@ Then $g$ is smooth and falls from $m$ to $0$, with $g = m$ for $u \le w$ and $g 
 
 *The function in the cylinder.* Let $H = G \circ \varphi^{-1}$ on the open set $\varphi(B^{2n}(r))$, and $H = 0$ on the complement of the compact set $\varphi(A)$. The two open sets cover $\mathbb{R}^{2n}$, and on their intersection both definitions give $0$. So $H$ is smooth, and its support is a compact subset of $\varphi(A) \subset Z(1)$. Also $0 \le H \le m$, and $H = m$ on the open set $\varphi(\{ \pi|z|^2 < w \})$.
 
-*The contradiction.* By @thm:nsqz-periodic there is an orbit $x$ of $H$ with $x(t + 1) = x(t)$ that is not constant. At points outside $\varphi(B^{2n}(r))$ the field $X_H$ is $0$, so the orbits through these points are constant. By uniqueness $x$ stays in $\varphi(B^{2n}(r))$. Let $y = \varphi^{-1} \circ x$. Since $\varphi$ keeps the form and $G = H \circ \varphi$, for each vector $w$
-$$ \omega_0(\dot y, w) = \omega_0(\dot x, d\varphi_y w) = dH_x(d\varphi_y w) = dG_y(w) . $$ {#eq:nsqz-carry}
+*The contradiction.* By @thm:nsqz-periodic there is an orbit $x$ of $H$ with $x(t + 1) = x(t)$ that is not constant. At points outside $\varphi(B^{2n}(r))$ the field $X_H$ is $0$, so the orbits through these points are constant. By uniqueness $x$ stays in $\varphi(B^{2n}(r))$. Let $y = \varphi^{-1} \circ x$. Since $\varphi$ keeps the form and $G = H \circ \varphi$, for each vector $\xi$
+$$ \omega_0(\dot y, \xi) = \omega_0(\dot x, d\varphi_y \xi) = dH_x(d\varphi_y \xi) = dG_y(\xi) . $$ {#eq:nsqz-carry}
 So $y$ is an orbit of $G$. It has the period $1$ and is not constant. By @eq:nsqz-radial-orbits, $y(1) = e^{-2\pi i g'(u)}y(0)$ with $y(0) \ne 0$. So $g'(u)$ is an integer, and it lies in $(-1, 0]$. This gives $g'(u) = 0$, and then $y$ is constant. This is a contradiction.
 :::
 
@@ -61,11 +61,11 @@ The function of @ex:nsqz-slow-ball. (a) The graph of $g$ over the area $u$. It f
 The rest of the proof is a chain of four steps.
 
 1. *A functional.* The orbits of period $1$ are the critical points of the action on the space of loops (@sec:nsqz-loops). This functional has no maximum and no minimum. It has infinitely many directions in which it rises and infinitely many in which it falls.
-2. *A better function.* We change $H$ outside the cylinder into a function that grows like a quadratic form. The new system has more orbits, but they have an action $\le 0$ (@sec:nsqz-extension). An orbit with a positive action is the one that we want.
-3. *A saddle.* A small sphere $\Gamma$ on which the action is positive is linked with the boundary of a large half ball $\Sigma$ on which the action is at most $0$. This gives a critical point on a finite-dimensional space of loops (@sec:nsqz-linking).
+2. *A better function.* We change $H$ outside the cylinder into a function that grows like a quadratic form. The new system has more orbits, but the added orbits have an action $\le 0$ (@sec:nsqz-extension). An orbit with a positive action is the one that we want.
+3. *A saddle.* A small sphere $\Gamma$, on which the action is positive, is linked with the boundary of a large half ball $\Sigma$. On this boundary the action is at most $0$. This gives a critical point on a finite-dimensional space of loops (@sec:nsqz-linking).
 4. *A limit.* The dimension goes to infinity, and the critical points converge to an orbit with a positive action (@sec:nsqz-limit).
 
-The number $\pi$ enters in step 2. It is the action of the loop $e^{-2\pi it}$, which goes once around the disc of the cylinder.
+The number $\pi$ enters in step 2. It is the integral of $p_1\,dq_1$ over the loop $e^{-2\pi it}$, which goes once around the disc of the cylinder.
 
 ::: check chk:nsqz-periodic-orbits
 1. Find the least period of the orbit of $H(z) = (\pi|z|^2)^2$ through a point with $|z| = 1$.

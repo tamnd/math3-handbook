@@ -1,0 +1,13 @@
+key: axler2010
+type: incollection
+authors: [Sheldon Axler]
+title: Toeplitz operators
+booktitle: A Glimpse at Hilbert Space Operators
+publisher: Birkhäuser
+address: Basel
+year: 2010
+pages: 125-133
+doi: 10.1007/978-3-0346-0347-8_9
+url: https://axler.net/ToeplitzOperators.pdf
+open: true
+note: A short survey of the work of Halmos on Toeplitz operators and of what followed.

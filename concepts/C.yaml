@@ -6996,7 +6996,7 @@
     vi: tìm kiếm A*
   forms:
     en: [A* algorithm]
-    vi: [thuật toán A*]
+    vi: [thuật toán A*, tìm kiếm A sao]
   home: C7/03-paths-trees/02-spst-potentials
   prerequisites: [feasible-potential, shortest-path-weight]
   mathlib: none
@@ -7293,4 +7293,393 @@
     vi: độ phức tạp mở rộng
   home: C7/06-matching-polytope/08-mpol-extension
   prerequisites: [extended-formulation]
+  mathlib: none
+# C7 Chapter 7 Total unimodularity and integer programs
+- id: integer-linear-program
+  term:
+    en: integer linear program
+    vi: bài toán quy hoạch nguyên
+  forms:
+    en: [integer linear programs, integer program, integer programs]
+    vi: [các bài toán quy hoạch nguyên]
+  home: C7/07-total-unimodularity/02-tuni-integer-program
+  prerequisites: [linear-program, relaxation-of-a-problem]
+  mathlib: none
+- id: integer-hull
+  term:
+    en: integer hull
+    vi: bao nguyên
+  forms:
+    en: [integer hulls]
+    vi: [các bao nguyên]
+  home: C7/07-total-unimodularity/02-tuni-integer-program
+  prerequisites: [polyhedron-convex, convex-hull]
+  mathlib: none
+- id: totally-unimodular-matrix
+  term:
+    en: totally unimodular matrix
+    vi: ma trận unimodular hoàn toàn
+  forms:
+    en: [totally unimodular matrices, totally unimodular]
+    vi: [các ma trận unimodular hoàn toàn, unimodular hoàn toàn]
+  home: C7/07-total-unimodularity/03-tuni-unimodular
+  prerequisites: [determinant]
+  mathlib: Matrix.IsTotallyUnimodular
+- id: network-matrix
+  term:
+    en: network matrix
+    vi: ma trận mạng
+  forms:
+    en: [network matrices]
+    vi: [các ma trận mạng]
+  home: C7/07-total-unimodularity/05-tuni-network
+  prerequisites: [tree, totally-unimodular-matrix]
+  mathlib: none
+- id: chvatal-gomory-cut
+  term:
+    en: Chvátal-Gomory cut
+    vi: nhát cắt Chvátal-Gomory
+  forms:
+    en: [Chvátal-Gomory cuts]
+    vi: [các nhát cắt Chvátal-Gomory]
+  home: C7/07-total-unimodularity/06-tuni-chvatal-gomory
+  prerequisites: [integer-hull]
+  mathlib: none
+- id: cutting-plane-method
+  term:
+    en: cutting-plane method
+    vi: phương pháp mặt phẳng cắt
+  forms:
+    en: [cutting-plane methods]
+    vi: [các phương pháp mặt phẳng cắt]
+  home: C7/07-total-unimodularity/06-tuni-chvatal-gomory
+  prerequisites: [chvatal-gomory-cut]
+  mathlib: none
+- id: cover-inequality
+  term:
+    en: cover inequality
+    vi: bất đẳng thức phủ
+  forms:
+    en: [cover inequalities]
+    vi: [các bất đẳng thức phủ]
+  home: C7/07-total-unimodularity/07-tuni-valid
+  prerequisites: [knapsack-problem, facet]
+  mathlib: none
+- id: lagrangian-relaxation
+  term:
+    en: Lagrangian relaxation
+    vi: nới lỏng Lagrange
+  forms:
+    en: [Lagrangian relaxations]
+    vi: [các nới lỏng Lagrange]
+  home: C7/07-total-unimodularity/08-tuni-lagrangian
+  prerequisites: [relaxation-of-a-problem, integer-linear-program]
+  mathlib: none
+- id: branch-and-cut
+  term:
+    en: branch and cut
+    vi: nhánh và cắt
+  forms:
+    en: []
+    vi: []
+  home: C7/07-total-unimodularity/09-tuni-computing
+  prerequisites: [branch-and-bound, cutting-plane-method]
+  mathlib: none
+# C7 Chapter 8 Matroid optimization and matroid intersection
+- id: matroid-rank-function
+  term:
+    en: rank function of a matroid
+    vi: hàm hạng của matroid
+  forms:
+    en: [rank functions of matroids]
+    vi: [các hàm hạng của matroid]
+  home: C7/08-matroids/02-mati-rank
+  prerequisites: [matroid]
+  mathlib: Matroid.eRk
+- id: matroid-circuit
+  term:
+    en: circuit of a matroid
+    vi: mạch của matroid
+  forms:
+    en: [circuits of a matroid]
+    vi: [các mạch của matroid]
+  home: C7/08-matroids/02-mati-rank
+  prerequisites: [matroid]
+  mathlib: Matroid.IsCircuit
+- id: partition-matroid
+  term:
+    en: partition matroid
+    vi: matroid phân hoạch
+  forms:
+    en: [partition matroids]
+    vi: [các matroid phân hoạch]
+  home: C7/08-matroids/02-mati-rank
+  prerequisites: [matroid]
+  mathlib: none
+- id: dual-matroid
+  term:
+    en: dual matroid
+    vi: matroid đối ngẫu
+  forms:
+    en: [dual matroids]
+    vi: [các matroid đối ngẫu]
+  home: C7/08-matroids/03-mati-dual
+  prerequisites: [matroid-base, matroid-rank-function]
+  mathlib: Matroid.dual
+- id: matroid-minor
+  term:
+    en: minor of a matroid
+    vi: minor của matroid
+  forms:
+    en: [minors of a matroid]
+    vi: [các minor của matroid]
+  home: C7/08-matroids/03-mati-dual
+  prerequisites: [matroid-rank-function]
+  mathlib: Matroid.IsMinor
+- id: matroid-polytope
+  term:
+    en: matroid polytope
+    vi: đa diện matroid
+  forms:
+    en: [matroid polytopes]
+    vi: [các đa diện matroid]
+  home: C7/08-matroids/04-mati-polytope
+  prerequisites: [matroid-rank-function, total-dual-integrality]
+  mathlib: none
+- id: matroid-intersection
+  term:
+    en: matroid intersection
+    vi: giao của hai matroid
+  forms:
+    en: []
+    vi: []
+  home: C7/08-matroids/05-mati-intersection
+  prerequisites: [matroid-rank-function, matroid-minor]
+  mathlib: none
+- id: matroid-union
+  term:
+    en: matroid union
+    vi: hợp của các matroid
+  forms:
+    en: [matroid unions]
+    vi: []
+  home: C7/08-matroids/07-mati-union
+  prerequisites: [matroid-intersection, partition-matroid]
+  mathlib: none
+- id: arboricity
+  term:
+    en: arboricity
+    vi: số rừng phủ
+  forms:
+    en: [arboricities]
+    vi: []
+  home: C7/08-matroids/07-mati-union
+  prerequisites: [forest, matroid-union]
+  mathlib: none
+- id: weight-splitting
+  term:
+    en: weight splitting
+    vi: phép tách trọng số
+  forms:
+    en: [weight splittings]
+    vi: [các phép tách trọng số]
+  home: C7/08-matroids/08-mati-weighted
+  prerequisites: [matroid-intersection, matroid-base]
+  mathlib: none
+
+# C7 Chapter 9 Submodular functions
+- id: submodular-function
+  term:
+    en: submodular function
+    vi: hàm dưới môđun
+  forms:
+    en: [submodular functions]
+    vi: [các hàm dưới môđun]
+  home: C7/09-submodular-functions/02-subm-submodular
+  prerequisites: []
+  mathlib: none
+- id: base-polytope
+  term:
+    en: base polytope
+    vi: đa diện cơ sở
+  forms:
+    en: [base polytopes]
+    vi: [các đa diện cơ sở]
+  home: C7/09-submodular-functions/03-subm-base
+  prerequisites: [submodular-function, polytope]
+  mathlib: none
+- id: polymatroid
+  term:
+    en: polymatroid
+    vi: polymatroid
+  forms:
+    en: [polymatroids]
+    vi: [các polymatroid]
+  home: C7/09-submodular-functions/03-subm-base
+  prerequisites: [submodular-function]
+  mathlib: none
+- id: lovasz-extension
+  term:
+    en: Lovász extension
+    vi: mở rộng Lovász
+  forms:
+    en: [Lovász extensions]
+    vi: [các mở rộng Lovász]
+  home: C7/09-submodular-functions/04-subm-lovasz-extension
+  prerequisites: [submodular-function, convex-function-rn]
+  mathlib: none
+- id: submodular-function-minimization
+  term:
+    en: submodular function minimization
+    vi: cực tiểu hóa hàm dưới môđun
+  home: C7/09-submodular-functions/05-subm-minimization
+  prerequisites: [submodular-function, base-polytope]
+  mathlib: none
+- id: minimum-norm-point
+  term:
+    en: minimum norm point
+    vi: điểm có chuẩn nhỏ nhất
+  forms:
+    en: [minimum norm points]
+    vi: [các điểm có chuẩn nhỏ nhất]
+  home: C7/09-submodular-functions/06-subm-minimum-norm
+  prerequisites: [base-polytope]
+  mathlib: none
+- id: discrete-separation-theorem
+  term:
+    en: discrete separation theorem
+    vi: định lý tách rời rạc
+  home: C7/09-submodular-functions/07-subm-two
+  prerequisites: [submodular-function]
+# C7 Chapter 10 LP rounding and the primal-dual method
+- id: set-cover-problem
+  term:
+    en: set cover problem
+    vi: bài toán phủ tập hợp
+  forms:
+    en: [set cover problems]
+    vi: [các bài toán phủ tập hợp]
+  home: C7/10-lp-rounding/03-lpro-set-cover
+  prerequisites: [linear-program, np-hard]
+  mathlib: none
+- id: half-integrality
+  term:
+    en: half-integrality
+    vi: tính nửa nguyên
+  forms:
+    en: []
+    vi: []
+  home: C7/10-lp-rounding/02-lpro-half-integral
+  prerequisites: [vertex-cover, extreme-point]
+  mathlib: none
+- id: dual-fitting
+  term:
+    en: dual fitting
+    vi: phép khớp đối ngẫu
+  forms:
+    en: []
+    vi: []
+  home: C7/10-lp-rounding/03-lpro-set-cover
+  prerequisites: [set-cover-problem, weak-duality]
+  mathlib: none
+- id: randomized-rounding
+  term:
+    en: randomized rounding
+    vi: phép làm tròn ngẫu nhiên hóa
+  forms:
+    en: []
+    vi: []
+  home: C7/10-lp-rounding/04-lpro-random
+  prerequisites: [linear-program, expected-value]
+  mathlib: none
+- id: maximum-satisfiability
+  term:
+    en: maximum satisfiability problem
+    vi: bài toán thỏa được cực đại
+  forms:
+    en: [maximum satisfiability]
+    vi: []
+  home: C7/10-lp-rounding/04-lpro-random
+  prerequisites: [satisfiable-formula]
+  mathlib: none
+- id: primal-dual-method
+  term:
+    en: primal-dual method
+    vi: phương pháp gốc-đối ngẫu
+  forms:
+    en: [primal-dual methods]
+    vi: [các phương pháp gốc-đối ngẫu]
+  home: C7/10-lp-rounding/05-lpro-primal-dual
+  prerequisites: [complementary-slackness, weak-duality, vertex-cover]
+  mathlib: none
+- id: steiner-tree
+  term:
+    en: Steiner tree
+    vi: cây Steiner
+  forms:
+    en: [Steiner trees]
+    vi: [các cây Steiner]
+  home: C7/10-lp-rounding/06-lpro-steiner
+  prerequisites: [spanning-tree]
+  mathlib: none
+- id: steiner-forest
+  term:
+    en: Steiner forest
+    vi: rừng Steiner
+  forms:
+    en: [Steiner forests]
+    vi: [các rừng Steiner]
+  home: C7/10-lp-rounding/06-lpro-steiner
+  prerequisites: [steiner-tree, primal-dual-method]
+  mathlib: none
+- id: facility-location-problem
+  term:
+    en: facility location problem
+    vi: bài toán đặt cơ sở phục vụ
+  forms:
+    en: [facility location problems, facility location]
+    vi: [các bài toán đặt cơ sở phục vụ]
+  home: C7/10-lp-rounding/07-lpro-facility
+  prerequisites: [metric-space, primal-dual-method]
+  mathlib: none
+# C7 Chapter 11 Cuts and semidefinite programs
+- id: vector-program
+  term:
+    en: vector program
+    vi: bài toán quy hoạch vectơ
+  forms:
+    en: [vector programs]
+    vi: [các bài toán quy hoạch vectơ]
+  home: C7/11-semidefinite/02-sdpr-vectors
+  prerequisites: [semidefinite-program, positive-semidefinite]
+  mathlib: none
+- id: random-hyperplane-rounding
+  term:
+    en: random hyperplane rounding
+    vi: phép làm tròn bằng siêu phẳng ngẫu nhiên
+  forms:
+    en: [random hyperplane rounding]
+    vi: [phép làm tròn bằng siêu phẳng ngẫu nhiên]
+  home: C7/11-semidefinite/03-sdpr-rounding
+  prerequisites: [vector-program, standard-normal-distribution, expected-value]
+  mathlib: none
+- id: low-rank-solution
+  term:
+    en: low-rank solution
+    vi: nghiệm hạng thấp
+  forms:
+    en: [low-rank solutions]
+    vi: [các nghiệm hạng thấp]
+  home: C7/11-semidefinite/05-sdpr-solve
+  prerequisites: [semidefinite-program]
+  mathlib: none
+- id: vector-coloring
+  term:
+    en: vector coloring
+    vi: phép tô màu vectơ
+  forms:
+    en: [vector colorings]
+    vi: [các phép tô màu vectơ]
+  home: C7/11-semidefinite/08-sdpr-coloring
+  prerequisites: [vector-program, coloring]
   mathlib: none

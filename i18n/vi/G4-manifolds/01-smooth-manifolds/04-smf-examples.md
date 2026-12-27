@@ -1,7 +1,7 @@
 ---
 title: Những ví dụ đầu tiên
 source: content/G4-manifolds/01-smooth-manifolds/04-smf-examples.md
-source_hash: "67310531"
+source_hash: "dc2a2359"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Nhóm $SO(3)$ nằm trong $\mathrm{GL}_3(\mathbb{R})$, nhưng nó không mở tr
 
 ## Đồ thị
 
-::: proposition prop:smf-graph-charts (Đồ thị của các ánh xạ trơn) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:smf-graph-charts (Đồ thị của các ánh xạ trơn)
 Cho $U \subseteq \mathbb{R}^n$ mở và $f \colon U \to \mathbb{R}^k$ trơn. Đồ thị của nó
 $$ \Gamma(f) = \{ (\mathbf{x}, f(\mathbf{x})) : \mathbf{x} \in U \} \subseteq \mathbb{R}^{n+k} $$
 với tôpô con là một $n$-đa tạp tôpô, và bản đồ duy nhất $\pi(\mathbf{x}, \mathbf{y}) = \mathbf{x}$ là một tập bản đồ trơn của nó.
@@ -45,6 +45,9 @@ với tôpô con là một $n$-đa tạp tôpô, và bản đồ duy nhất $\pi
 
 ::: proof
 $\Gamma(f)$ Hausdorff và đếm được thứ hai, vì nó là một không gian con của $\mathbb{R}^{n+k}$. Ánh xạ $\pi \colon \Gamma(f) \to U$ là thu hẹp của một ánh xạ tuyến tính, nên nó liên tục. Nó là song ánh, với nghịch đảo $\mathbf{x} \mapsto (\mathbf{x}, f(\mathbf{x}))$, vốn liên tục vì $f$ liên tục. Vậy $\pi$ là một phép đồng phôi lên tập mở $U$, và $\Gamma(f)$ là Euclid địa phương. Một tập bản đồ chỉ có một bản đồ là trơn.
+:::
+
+::: lean prop:smf-graph-charts
 :::
 
 Bán cầu trên $\{ z > 0 \}$ của $S^2$ là đồ thị của $f(x, y) = \sqrt{1 - x^2 - y^2}$ trên đĩa đơn vị mở. Vậy các bản đồ đồ thị của @sec:smf-four-examples là các bản đồ loại này.

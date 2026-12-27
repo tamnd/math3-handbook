@@ -59,7 +59,7 @@ This proof uses nothing from @sec:nsqz-curves and nothing from Chapter 9. Its to
 
 Each hypothesis of @thm:nsqz-periodic has its place in the proof.
 
-- *The support lies in $Z(1)$.* So it fits into the ellipsoid $\{ q < 1 \}$, whose shortest axis has the area $\pi$. The large axes have the weights $M^{-2}$. They make $\beta$ and $\rho$ worse for a long support, but not the condition $m > \pi$.
+- *The support lies in $Z(1)$.* So it fits into the ellipsoid $\{ q < 1 \}$, whose shortest axis has the area $\pi$. The large axes have the weights $M^{-2}$. For a long support they make $\rho$ larger and $\kappa$ smaller. They change neither $\beta$ nor the condition $m > \pi$.
 - *The maximum is larger than $\pi$.* So $K$ can grow faster than $\pi q$ outside, and $\Phi$ is at most $0$ on the far part of $\partial\Sigma_N$.
 - *$H = m$ near a point.* So $K$ vanishes near $0$, and the quadratic part wins on the small sphere $\Gamma_N$.
 - *$0 \le H \le m$.* So $0 \le K$, and $K \le C|z|^4$ for all $z$.

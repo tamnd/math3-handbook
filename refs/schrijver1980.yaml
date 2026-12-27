@@ -1,0 +1,13 @@
+key: schrijver1980
+type: inproceedings
+authors: [A. Schrijver]
+title: On cutting planes
+booktitle: Combinatorics 79
+series: Annals of Discrete Mathematics
+volume: 9
+publisher: Elsevier
+year: 1980
+pages: 291-296
+doi: 10.1016/S0167-5060(08)70085-2
+open: false
+note: Extends the theorem of Chvátal on finitely many rounds from polytopes to all rational polyhedra.

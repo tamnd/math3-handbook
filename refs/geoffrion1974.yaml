@@ -1,0 +1,13 @@
+key: geoffrion1974
+type: inproceedings
+authors: [A. M. Geoffrion]
+title: Lagrangean relaxation for integer programming
+booktitle: Approaches to Integer Programming
+series: Mathematical Programming Studies
+volume: 2
+publisher: Springer
+year: 1974
+pages: 82-114
+doi: 10.1007/BFb0120690
+open: false
+note: Studies the bounds for integer programs that come from moving some conditions into the objective function with prices.

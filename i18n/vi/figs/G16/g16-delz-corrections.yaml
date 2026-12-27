@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-delz-corrections.py in Vietnamese.
+'(a)~the sets': '(a)~các tập'
+'(b)~the function $\chi$': '(b)~hàm $\chi$'
+alt:
+  g16-delz-corrections: "Hai khung. Bên trái là một lục giác với ba đường thẳng đứng nét đứt tại t l, t l+1 và t l+2. Phần bên trái đường thứ nhất có màu xanh lam với nhãn V l, phần giữa hai đường đầu đậm hơn, và phần giữa hai đường cuối có màu cam với nhãn U l+1. Bên phải là đồ thị của một hàm bằng 1 ở bên trái, giảm ở giữa t l và t l+1, và bằng 0 ở bên phải, với các nhãn Psi l và Phi l+1."

@@ -30,7 +30,7 @@ The statement compares two radii, and a map can have any shape. So a proof needs
 
 Closed orbits give such numbers. A symplectic map carries the orbits of a function $H$ to those of the moved function $H \circ \varphi^{-1}$, and the periods stay the same. In a thin cylinder a function that rises to a large maximum must have a fast orbit. The reason is visible for $n = 1$. In a disc of the area $a$ a function of $\pi|z|^2$ rises from $0$ to the maximum $m$ over a distance $a$, so somewhere its slope has at least the size $m/a$. We see in @sec:nsqz-periodic-orbits that the slope is the frequency of the orbit. If $m > a$, then an orbit closes in a time less than $1$.
 
-In more than two dimensions the function has more room to rise slowly. The surprise is that this room does not help. The proof finds the fast orbit as a critical point of a functional on a space of loops, and a [[linking-argument|linking argument]] shows that this point exists.
+In more than two dimensions the function has more room to rise slowly. The surprise is that this room does not help. The proof finds the fast orbit as a critical point of a functional on a space of loops, and an argument with two linked sets shows that this point exists.
 
 ::: check chk:nsqz-opening
 1. Give a linear map of $\mathbb{R}^4$ with the determinant $1$ that puts $B^4(3)$ into $Z(1)$, and find the least length of an interval that contains the values of $q_2$ on the image.

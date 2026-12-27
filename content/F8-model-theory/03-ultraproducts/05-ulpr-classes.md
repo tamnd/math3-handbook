@@ -15,7 +15,7 @@ A class $\mathcal{C}$ of $\mathcal{L}$-structures is axiomatizable if and only i
 The proof uses one operation after the other, as in @fig:ulpr-classes.
 
 ::: figure fig:ulpr-classes {fig=f8-ulpr-classes width=0.9}
-A structure $\mathfrak{M}$ that satisfies all sentences that are true in the whole class $\mathcal{C}$. For each finite set $\Delta$ of sentences that are true in $\mathfrak{M}$ there is a member $\mathfrak{N}_\Delta$ of $\mathcal{C}$ with the same sentences. The first operation leads to an ultraproduct $\mathfrak{N}$ of these members, and the second one to $\mathfrak{M}$. The picture shows only three of the members.
+A structure $\mathfrak{M}$ that satisfies all sentences that are true in the whole class $\mathcal{C}$. For each finite set $\Delta$ of sentences that are true in $\mathfrak{M}$ there is a member $\mathfrak{N}_\Delta$ of $\mathcal{C}$ in which the sentences of $\Delta$ are true too. The first operation leads to an ultraproduct $\mathfrak{N}$ of these members, and the second one to $\mathfrak{M}$. The picture shows only three of the members.
 :::
 
 ::: proof

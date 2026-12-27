@@ -1,7 +1,7 @@
 ---
 title: "Những phương tiện hữu hạn"
 source: content/F13-proof-theory/01-hilberts-program/03-hilp-pra.md
-source_hash: "5c2e0d88"
+source_hash: "b44ef1e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Những phương pháp nào là hữu hạn? Hilbert đưa ra các ví dụ mà 
 
 Trước hết là các hàm. Một hàm đệ quy nguyên thủy được dựng từ vài hàm ban đầu bằng phép hợp và bằng đệ quy $h(x, 0) = f(x)$, $h(x, y + 1) = g(x, y, h(x, y))$ (@def:prec-primitive-recursive). Các bước dựng nên nó tạo thành một hạng thức hữu hạn, và ta gọi hạng thức này là một *định nghĩa* của hàm. Một hàm có nhiều định nghĩa. Lý thuyết có một ký hiệu hàm cho mỗi định nghĩa.
 
-::: definition def:hilp-pra (Số học đệ quy nguyên thủy)
+::: definition def:hilp-pra (Số học đệ quy nguyên thủy) {lean="none: Mathlib không có lý thuyết PRA"}
 Ngôn ngữ của $\mathsf{PRA}$ có ký hiệu $=$, hằng $0$, ký hiệu hàm một ngôi $S$, và một ký hiệu hàm cho mỗi định nghĩa của một hàm đệ quy nguyên thủy, với cùng số đối số. **Số học đệ quy nguyên thủy** là lý thuyết $\mathsf{PRA}$ trong logic bậc nhất cổ điển với các tiên đề sau.
 
 1. Ta có $S(x) \ne 0$, và $S(x) = S(y) \rightarrow x = y$.
@@ -33,7 +33,7 @@ Ba tầng của $\mathsf{PRA}$. Tầng thấp nhất có các ký hiệu hàm, m
 
 Hãy so sánh với $\mathsf{PA}$ (@def:pa-peano-arithmetic). Lý thuyết $\mathsf{PA}$ chỉ có các ký hiệu hàm $S$, $+$ và $\cdot$, và có quy nạp cho mọi công thức. Một công thức có lượng từ như $\forall y \, \exists z \, B(x, y, z)$ nói về vô hạn số trong mỗi bước của một phép quy nạp. Lý thuyết $\mathsf{PRA}$ cấm điều này, và đổi lại có nhiều hàm hơn.
 
-Trong dạng của chúng tôi, logic của $\mathsf{PRA}$ có các lượng từ, dù quy nạp không dùng chúng. Cách chọn này thuận tiện, vì ta muốn viết “có một chứng minh” thành một công thức của $\mathsf{PRA}$. Hilbert, Bernays và Skolem [@skolem1923; @hilbertbernays1968] ưa dùng một phép tính không có lượng từ, trong đó quy nạp là một quy tắc cho các công thức không có lượng từ. Hai dạng này chứng minh cùng các công thức không có lượng từ. Lý do là định lý Herbrand ở Mục 2.4, và chúng tôi không dùng sự kiện này.
+Trong dạng dùng ở đây, logic của $\mathsf{PRA}$ có các lượng từ, dù quy nạp không dùng chúng. Cách chọn này thuận tiện, vì ta muốn viết “có một chứng minh” thành một công thức của $\mathsf{PRA}$. Hilbert, Bernays và Skolem [@skolem1923; @hilbertbernays1968] ưa dùng một phép tính không có lượng từ, trong đó quy nạp là một quy tắc cho các công thức không có lượng từ. Hai dạng này chứng minh cùng các công thức không có lượng từ. Lý do là định lý Herbrand ở Mục 2.4, và ta không dùng kết quả này.
 
 ## Ba chứng minh
 

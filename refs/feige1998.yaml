@@ -1,0 +1,12 @@
+key: feige1998
+type: article
+authors: [Uriel Feige]
+title: "A threshold of ln n for approximating set cover"
+journal: Journal of the ACM
+volume: 45
+number: 4
+year: 1998
+pages: 634-652
+doi: 10.1145/285055.285059
+open: false
+note: "Shows that no polynomial-time algorithm approximates set cover within (1 - o(1)) ln n, unless NP has slightly superpolynomial time algorithms. Also shows that the ratio 1 - 1/e is the best possible for the largest coverage with k sets, if P and NP differ."

@@ -6,7 +6,7 @@ The function $\Phi_N$ is at least $\beta$ on the sphere $\Gamma_N$ and at most $
 
 ## The idea in three dimensions
 
-Take a height function on $\mathbb{R}^3$, a circle $\Gamma$ and a half disc $\Sigma$ that meets $\Gamma$ in one point. The boundary of $\Sigma$ is a closed curve that is linked with the circle, as two links of a chain. The height is at least $\beta$ on $\Gamma$ and at most $0$ on $\partial\Sigma$. Now let all points run downhill. The curve $\partial\Sigma$ stays below the level $\beta$, so it never touches the circle. Hence it stays linked, and the moving surface always meets $\Gamma$. So at each time some point of the surface has a height of at least $\beta$. A point that runs downhill for a long time and does not get below $\beta$ must come near a point where the slope is $0$. This is a **linking argument**. @fig:nsqz-linking shows the two sets.
+Take a height function on $\mathbb{R}^3$, a circle $\Gamma$ and a half disc $\Sigma$ that meets $\Gamma$ in one point. The boundary of $\Sigma$ is a closed curve that is linked with the circle, as two links of a chain. The height is at least $\beta$ on $\Gamma$ and at most $0$ on $\partial\Sigma$. Now let all points run downhill. The curve $\partial\Sigma$ stays below the level $\beta$, so it never touches the circle. Hence it stays linked, and the moving surface always meets $\Gamma$. So at each time some point of the surface has a height of at least $\beta$. A point that runs downhill for a long time and does not get below $\beta$ must pass points where the slope is as small as we like. With enough control at infinity there is then a point where the slope is $0$. This is a **linking argument**. @fig:nsqz-linking shows the two sets.
 
 ::: figure fig:nsqz-linking {fig=g16-nsqz-linking width=0.9}
 The half ball $\Sigma$, blue, in the space of the directions $E^- \oplus E^0$ and $e$, and the sphere $\Gamma$, orange, in $E^+$. One direction stands for $E^- \oplus E^0$, and two directions stand for $E^+$. The two sets meet in one point, on the axis of $e$. The curve $\partial\Sigma$ and the circle $\Gamma$ are linked.
@@ -34,7 +34,7 @@ $$ \lVert ix' - P_N(\nabla K(x)) \rVert_2^2 = |w_0|^2 + \sum_{k \ne 0}2\pi|k| \c
 Since $Qx \in E_N$, we have $P_N(\nabla K(x)) = Qx + P_N(b(x))$, and $\lVert P_N(b(x)) \rVert_2 \le \lVert b(x) \rVert_2 \le B_0$. So $\kappa\lVert x \rVert_2 \le \lVert ix' - Qx \rVert_2 \le B_0 + \sqrt{2\pi N}\lVert w \rVert$. At a critical point $w = 0$.
 :::
 
-The lemma replaces compactness. For large loops the equation is nearly the linear equation $ix' = Qx$. Its solutions turn with the frequency $1 + \varepsilon/\pi$ in the first coordinate, and slower in the others, and no such solution closes after the time $1$.
+The lemma replaces compactness. For large loops the equation is nearly the linear equation $ix' = Qx$. Its solutions turn with the frequency $1 + \varepsilon/\pi$ in the first coordinate, and slower in the others, and no such solution except $0$ closes after the time $1$.
 
 The function $\Phi_N$ is smooth on $E_N$, since we may differentiate $\int K(x(t))\,dt$ under the integral. Consider the equation
 $$ \frac{dx}{d\tau} = -\nabla\Phi_N(x) \qquad \text{on } E_N . $$ {#eq:nsqz-flow}
@@ -50,7 +50,7 @@ For each $\tau \ge 0$ the sets $\varphi_\tau(\Sigma_N)$ and $\Gamma_N$ have a co
 :::
 
 ::: proof
-Let $V = E_N^- \oplus E^0 \oplus \mathbb{R}$. We regard $\Sigma_N$ as the set of the points $(y, s) \in V$ with $\lVert y \rVert \le \rho$ and $0 \le s \le \rho$. For $x \in \Sigma_N$ and $0 \le \sigma \le \tau$ put
+Let $V = E_N^- \oplus E^0 \oplus \mathbb{R}$. On $V$ we use the norm $(\lVert y \rVert^2 + s^2)^{1/2}$. We regard $\Sigma_N$ as the set of the points $(y, s) \in V$ with $\lVert y \rVert \le \rho$ and $0 \le s \le \rho$. For $x \in \Sigma_N$ and $0 \le \sigma \le \tau$ put
 $$ F_\sigma(x) = \bigl(\varphi_\sigma(x)^- + \varphi_\sigma(x)^0 ,\ \lVert \varphi_\sigma(x)^+ \rVert - \sqrt{2\pi S_0}\bigr) \in V . $$ {#eq:nsqz-degree-map}
 This is continuous in $(\sigma, x)$, and $F_\sigma(x) = 0$ exactly if $\varphi_\sigma(x) \in \Gamma_N$. We must find a zero of $F_\tau$.
 
@@ -66,6 +66,8 @@ are a homotopy from $G_0$ to $G_\tau$. The map $G_0$ is $v \mapsto Av/\lVert Av 
 $$ (\lambda, v) \mapsto \frac{F_\tau(p + \lambda(\vartheta(v) - p))}{\lVert F_\tau(p + \lambda(\vartheta(v) - p)) \rVert} $$
 is a homotopy from a constant map to $G_\tau$. A constant map is not onto, so its degree is $0$ (part 3 of the same theorem), and $\deg G_\tau = 0$. This is a contradiction.
 :::
+
+@fig:nsqz-flow shows the lemma for a function on a plane.
 
 ::: figure fig:nsqz-flow {fig=g16-nsqz-flow width=0.95}
 The flow @eq:nsqz-flow for the model $\Phi(y, s) = 3s^2 - 2s^3 - 3y^2$ on a plane, at the times $0$, $.04$ and $.08$. Blue: the image of the set $0 \le s \le 1.6$, $|y| \le 1.3$, which stands for $\Sigma$. Orange: the two points $(0, \pm\frac12)$, which stand for $\Gamma$. Gray: the part of $\{ \Phi \ge \frac12 \}$ with $s > 0$. The boundary runs down and never meets the gray set, so the image still contains the upper point. The black dot is the critical point $(0, 1)$.

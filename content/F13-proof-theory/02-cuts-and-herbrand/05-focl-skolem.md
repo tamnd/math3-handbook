@@ -10,7 +10,7 @@ and @thm:focl-herbrand says nothing about it, since a universal quantifier stand
 
 Read the sentence as a game. You name a person $x$. Then an opponent names a person $y$, and the opponent wins if $x$ drinks and $y$ does not. The answer of the opponent may depend on your choice, so it is a function $f$ of $x$. The sentence is true if no function $f$ wins against all your choices, that is, if $\exists x \, (D(x) \to D(f(x)))$ is true for each $f$. This last sentence has only existential quantifiers.
 
-::: definition def:focl-herbrand-form (Herbrand normal form)
+::: definition def:focl-herbrand-form (Herbrand normal form) {lean="none: Mathlib has no Herbrand normal form"}
 Let $A$ be a prenex sentence $Q_1 x_1 \dots Q_n x_n \, M$ with the matrix $M$. For each $j$ with $Q_j = \forall$ take a new function symbol $f_j$, whose arguments are the variables $x_i$ with $i < j$ and $Q_i = \exists$. If there are none, $f_j$ is a new constant. In $M$ replace each such $x_j$ by $f_j$ with its arguments, and call the result $M^H$. The **Herbrand normal form** $A^H$ of $A$ is the sentence $M^H$ with the quantifiers $\exists x_i$ of $A$ in front. For a set $\Gamma$ of prenex sentences, $\Gamma^H$ is the set of their Herbrand normal forms, with different new symbols for different sentences.
 :::
 
@@ -89,7 +89,7 @@ Suppose that there is such a program. Let $\varphi$ be a sentence of the finite 
 
 The Herbrand normal form is made for a sentence that we want to prove. For an axiom the same idea has the opposite direction. An axiom $\forall x \, \exists y \, R(x, y)$ promises an object $y$ for each $x$. We may give it a name $f(x)$ and use $\forall x \, R(x, f(x))$ instead. The axiom is universal, so @thm:focl-herbrand applies. But the new axiom says more than the old one. Can it prove more about $R$?
 
-::: definition def:focl-skolemization (Skolemization)
+::: definition def:focl-skolemization (Skolemization) {lean="none: Mathlib has Skolem functions for all formulas of a language at once, but not for one formula"}
 Let $\exists y \, \varphi$ be a formula of a language $\mathcal{L}$ whose free variables are $\vec x$. A *Skolem function symbol* for it is a new function symbol $f_\varphi$ with the arguments $\vec x$. Its *Skolem axiom* is the sentence
 $$ \forall \vec x \, \bigl( \exists y \, \varphi(\vec x, y) \to \varphi(\vec x, f_\varphi(\vec x)) \bigr). $$
 Let $T$ be a theory in $\mathcal{L}$. Put $\mathcal{L}_0 = \mathcal{L}$, and let $\mathcal{L}_{i+1}$ be $\mathcal{L}_i$ with a Skolem function symbol for each formula $\exists y \, \varphi$ of $\mathcal{L}_i$ that has none yet. The **Skolemization** $T^S$ of $T$ is $T$ with the Skolem axioms of all these symbols, in the union of the languages $\mathcal{L}_i$.

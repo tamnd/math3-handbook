@@ -1,0 +1,19 @@
+# The labels of figs/N15/n15-front-chapter-graph.py in Vietnamese.
+'Part I': 'Phần I'
+'Part II': 'Phần II'
+'Part III': 'Phần III'
+'Part IV': 'Phần IV'
+'1 Holomorphy': '1 Chỉnh hình'
+'2 Hartogs': '2 Hartogs'
+'3 Hulls': '3 Bao chỉnh hình'
+"4 Levi's test": '4 Điều kiện Levi'
+'5 Estimates': '5 Ước lượng'
+'6 Levi problem': '6 Bài toán Levi'
+'7 Germs': '7 Mầm'
+'8 Analytic sets': '8 Tập giải tích'
+"9 Oka's theorem": '9 Định lý Oka'
+'10 Stein': '10 Stein'
+'11 Bergman': '11 Bergman'
+'12 Extension': '12 Thác triển'
+alt:
+  n15-front-chapter-graph: "Mười hai hộp nhỏ, mỗi hộp cho một chương của cuốn sách, ghi số chương và một tên ngắn, nằm trong bốn khung có nhãn ứng với bốn phần. Các hộp của Chương 1 đến Chương 6, tức là các chương có mục nằm trên đường ngắn nhất đến cột mốc, được tô nền. Phần I ở bên trái là một cột gồm Chương 3, 2 và 1 từ trên xuống dưới. Phần II ở phía trên, bên phải Phần I, là một hàng gồm Chương 4, 5 và 6 từ trái sang phải. Phần III ở dưới Phần II có Chương 8, 9 và 10 trên một hàng và Chương 7 ở dưới Chương 8. Phần IV ở bên phải có Chương 11 nằm trên Chương 12. Có các mũi tên đi lên từ 1 đến 2, từ 2 đến 3 và từ 7 đến 8. Có các mũi tên đi sang phải từ 1 đến 7, từ 2 đến 8, từ 3 đến 4, từ 4 đến 5, từ 5 đến 6, từ 8 đến 9 và từ 9 đến 10. Hai mũi tên từ 5 chạy giữa các phần, một mũi tên đi xuống đến 10 và một mũi tên đi xuống đến 11. Một mũi tên từ 6 vòng qua bên phải Phần IV đến 12. Một mũi tên từ 9 chạy bên dưới 10 đến 12, và một mũi tên đi xuống từ 11 đến 12."

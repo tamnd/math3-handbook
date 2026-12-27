@@ -1,0 +1,7 @@
+# The labels of figs/G16/g16-cntc-fronts.py in Vietnamese.
+'(a)~an unknot': '(a)~một nút tầm thường'
+'(b)~an unknot with a zigzag': '(b)~một nút tầm thường có đoạn răng cưa'
+'(c)~a right trefoil': '(c)~một nút ba lá phải'
+'(d)~a left trefoil': '(d)~một nút ba lá trái'
+alt:
+  g16-cntc-fronts: "Bốn đường cong với các điểm lùi nhọn ở bên trái và bên phải và không có tiếp tuyến thẳng đứng. Đường thứ nhất là một hình thấu kính với hai điểm lùi. Đường thứ hai là một hình thấu kính mà cạnh trên có một đoạn răng cưa. Đường thứ ba có hai điểm lùi ở mỗi bên và ba điểm bắt chéo thành một hàng ở giữa. Đường thứ tư có hai điểm lùi ở bên trái, bốn điểm bắt chéo, và ở bên phải một điểm lùi nằm bên trong một điểm lùi khác."

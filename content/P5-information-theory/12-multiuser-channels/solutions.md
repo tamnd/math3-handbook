@@ -213,7 +213,7 @@ func Search(e, p float64, m int) []Point {
 | 0.3 | 0.3781 | 0.3319 |
 | 0.4 | 0.2375 | 0.1882 |
 
-The turns use the capacities 0.7628 and 0.5310. All pairs of the search are achievable by @thm:mbch-degraded-coding, since the region is convex. So the hull is a lower bound for the region, up to the rounding of the computer. It does not prove that nothing more is possible. The search has only a grid and only two values of $U$, and the stated bound allows up to three.
+The turns use the capacities 0.7628 and 0.5310. All pairs of the search lie in the region by @thm:mbch-degraded-coding, and the region is convex. So the hull is a lower bound for the region, up to the rounding of the computer. It does not prove that nothing more is possible. The search has only a grid and only two values of $U$, and the stated bound allows up to three.
 :::
 
 ::: solution exr:mbch-lean-star

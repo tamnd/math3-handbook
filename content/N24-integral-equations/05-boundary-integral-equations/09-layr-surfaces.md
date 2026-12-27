@@ -113,7 +113,7 @@ $$ \psi = 3E \cos\theta , \qquad K'\psi = - \tfrac12 E \cos\theta = - \tfrac16 \
 At the poles the field outside is $3E$, three times the field without the ball, and it does not depend on the size of the ball. As in @eq:layr-two-energies the part $\lambda + \frac12 = \frac13$ of the energy of $u$ is inside.
 :::
 
-On a circle the eigenvalue of $\cos\theta$ is 0. On a sphere it is $-\frac16$. By @eq:layr-ball and part 3 of the theorem 0 is not an eigenvalue of $K$ on the sphere. A compact operator with this property has no finite rank, and $K$ is self-adjoint here, so it has infinitely many eigenvalues that are not 0. The harmonic polynomials of degree $l$ give the eigenvalue $-\frac{1}{2(2l + 1)}$. All these numbers are negative, so the pairs $\pm\lambda$ belong to the plane.
+On a circle the eigenvalue of $\cos\theta$ is 0. On a sphere it is $-\frac16$. By @eq:layr-ball and part 3 of the theorem 0 is not an eigenvalue of $K$ on the sphere. A compact operator with this property has no finite rank, and $K$ is self-adjoint here, so it has infinitely many eigenvalues that are not 0. The homogeneous harmonic polynomials of degree $l$ give the eigenvalue $-\frac{1}{2(2l + 1)}$. All these numbers are negative, so the pairs $\pm\lambda$ belong to the plane.
 
 ## A corner
 

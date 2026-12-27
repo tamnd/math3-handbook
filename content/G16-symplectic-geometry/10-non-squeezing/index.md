@@ -8,7 +8,7 @@ A cloud of dust in a phase space moves with the flow of a mechanical system. The
 The unit ball of $\mathbb{R}^4$, blue, and the cylinder $\{ |z_1| < \frac25 \}$, gray. (a) The plane of $(q_1, q_2)$ before a map. (b) The same plane after the map $(z_1, z_2) \mapsto (\frac25z_1, \frac52z_2)$, which keeps the volume. The image lies in the cylinder. (c) The plane of $(q_1, p_1)$ after the map $q_1 \mapsto \frac25q_1$, $p_1 \mapsto \frac52p_1$, which keeps $\omega_0$. The shadow of the image is long and leaves the disc.
 :::
 
-In 1985 Gromov proved that no symplectic map can do what the first map does, linear or not. A ball fits into a cylinder over a disc of the plane $(q_1, p_1)$ only if its radius is at most the radius of the disc. This was a turning point of the subject. Before it nobody knew if symplectic maps have a geometry of their own, or if they are only maps that keep the volume with some more equations.
+In 1985 Gromov proved that no symplectic map can do what the first map does, linear or not. A ball fits into a cylinder over a disc of the plane $(q_1, p_1)$ only if its radius is at most the radius of the disc. This was a turning point of the subject. Before it little was known on the question if symplectic maps have a geometry of their own, or if they are only maps that keep the volume with some more equations.
 
 This chapter has a complete proof, and it is the longest proof of the volume. It does not use holomorphic curves. It looks for a closed orbit of a function in the cylinder, and finds it as a critical point of the action on a space of loops.
 

@@ -15227,6 +15227,310 @@
   home: N24/04-abel-radon/09-abeq-stability
   prerequisites: [radial-line-transform]
   mathlib: none
+# N24 Integral Equations, Chapter 6
+- id: cauchy-type-integral
+  term:
+    en: Cauchy integral of a density
+    vi: tích phân Cauchy của một mật độ
+  forms:
+    en: [Cauchy integral of the density, Cauchy integrals of densities]
+    vi: []
+  home: N24/06-cauchy-plemelj/04-plem-jump
+  prerequisites: [index-of-curve]
+  mathlib: none
+- id: singular-cauchy-operator
+  term:
+    en: singular Cauchy operator
+    vi: toán tử Cauchy kỳ dị
+  forms:
+    en: [singular Cauchy operators]
+    vi: []
+  home: N24/06-cauchy-plemelj/03-plem-principal-value
+  prerequisites: [cauchy-principal-value, holder-continuous]
+  mathlib: none
+- id: sokhotski-plemelj-formulas
+  term:
+    en: Sokhotski-Plemelj formulas
+    vi: các công thức Sokhotski-Plemelj
+  forms:
+    en: [Plemelj formulas, formulas of Sokhotski and Plemelj]
+    vi: [công thức Sokhotski-Plemelj]
+  home: N24/06-cauchy-plemelj/04-plem-jump
+  prerequisites: [cauchy-type-integral, singular-cauchy-operator]
+  mathlib: none
+- id: privalov-theorem
+  term:
+    en: "Privalov's theorem"
+    vi: định lý Privalov
+  forms:
+    en: [theorem of Privalov]
+    vi: []
+  home: N24/06-cauchy-plemelj/04-plem-jump
+  prerequisites: [singular-cauchy-operator, sokhotski-plemelj-formulas]
+  mathlib: none
+- id: poincare-bertrand-formula
+  term:
+    en: Poincaré-Bertrand formula
+    vi: công thức Poincaré-Bertrand
+  forms:
+    en: [formula of Poincaré and Bertrand]
+    vi: []
+  home: N24/06-cauchy-plemelj/05-plem-involution
+  prerequisites: [singular-cauchy-operator, weakly-singular-kernel]
+  mathlib: none
+- id: hilbert-kernel-circle
+  term:
+    en: Hilbert kernel
+    vi: nhân Hilbert
+  forms:
+    en: [Hilbert kernels]
+    vi: []
+  home: N24/06-cauchy-plemelj/06-plem-circle
+  prerequisites: [singular-cauchy-operator]
+  mathlib: none
+# N24 Integral Equations, Chapter 8
+- id: riemann-hilbert-problem
+  term:
+    en: Riemann-Hilbert problem
+    vi: bài toán Riemann-Hilbert
+  forms:
+    en: [Riemann-Hilbert problems]
+    vi: [các bài toán Riemann-Hilbert]
+  home: N24/08-riemann-hilbert/01-rhpr-opening
+  prerequisites: [cauchy-type-integral, sokhotski-plemelj-formulas, holder-continuous]
+  mathlib: none
+- id: index-of-coefficient
+  term:
+    en: index of the coefficient of a Riemann-Hilbert problem
+    vi: chỉ số của hệ số trong bài toán Riemann-Hilbert
+  forms:
+    en: [index of the coefficient]
+    vi: [chỉ số của hệ số]
+  home: N24/08-riemann-hilbert/02-rhpr-index
+  prerequisites: [riemann-hilbert-problem, winding-number]
+  mathlib: none
+- id: canonical-solution-rh
+  term:
+    en: canonical solution of a Riemann-Hilbert problem
+    vi: nghiệm chính tắc của bài toán Riemann-Hilbert
+  forms:
+    en: [canonical solution of the Riemann-Hilbert problem]
+    vi: []
+  home: N24/08-riemann-hilbert/03-rhpr-homogeneous
+  prerequisites: [riemann-hilbert-problem, index-of-coefficient, cauchy-type-integral]
+  mathlib: none
+- id: hilbert-boundary-problem
+  term:
+    en: "Hilbert's boundary value problem"
+    vi: bài toán biên Hilbert
+  forms:
+    en: ["Hilbert's boundary value problems"]
+    vi: []
+  home: N24/08-riemann-hilbert/07-rhpr-hilbert
+  prerequisites: [riemann-hilbert-problem, index-of-coefficient, harmonic-function]
+  mathlib: none
+- id: birkhoff-factorization
+  term:
+    en: Birkhoff factorization
+    vi: phân tích Birkhoff
+  forms:
+    en: [Birkhoff factorizations]
+    vi: []
+  home: N24/08-riemann-hilbert/08-rhpr-matrix
+  prerequisites: [riemann-hilbert-problem, canonical-solution-rh]
+  mathlib: none
+- id: partial-indices
+  term:
+    en: partial indices
+    vi: các chỉ số riêng
+  forms:
+    en: []
+    vi: [chỉ số riêng]
+  home: N24/08-riemann-hilbert/08-rhpr-matrix
+  prerequisites: [birkhoff-factorization, index-of-coefficient]
+  mathlib: none
+# N24 Integral Equations, Chapter 10
+- id: toeplitz-determinant
+  term:
+    en: Toeplitz determinant
+    vi: định thức Toeplitz
+  forms:
+    en: [Toeplitz determinants]
+    vi: []
+  home: N24/10-toeplitz-szego/01-tplz-opening
+  prerequisites: [determinant, fourier-coefficient]
+  mathlib: none
+- id: hardy-space-circle
+  term:
+    en: Hardy space of the circle
+    vi: không gian Hardy của đường tròn
+  forms:
+    en: [Hardy spaces of the circle]
+    vi: []
+  home: N24/10-toeplitz-szego/02-tplz-hardy
+  prerequisites: [hilbert-space, fourier-series, lp-space]
+  mathlib: none
+- id: outer-function
+  term:
+    en: outer function
+    vi: hàm ngoài
+  forms:
+    en: [outer functions]
+    vi: []
+  home: N24/10-toeplitz-szego/02-tplz-hardy
+  prerequisites: [hardy-space-circle, holomorphic-function, poisson-kernel]
+  mathlib: none
+- id: toeplitz-operator
+  term:
+    en: Toeplitz operator
+    vi: toán tử Toeplitz
+  forms:
+    en: [Toeplitz operators]
+    vi: []
+  home: N24/10-toeplitz-szego/03-tplz-toeplitz
+  prerequisites: [hardy-space-circle, orthogonal-projection, bounded-operator]
+  mathlib: none
+- id: toeplitz-symbol
+  term:
+    en: symbol of a Toeplitz operator
+    vi: ký hiệu của toán tử Toeplitz
+  forms:
+    en: [symbol of the Toeplitz operator, symbols of Toeplitz operators]
+    vi: []
+  home: N24/10-toeplitz-szego/03-tplz-toeplitz
+  prerequisites: [toeplitz-operator]
+  mathlib: none
+- id: hankel-operator
+  term:
+    en: Hankel operator
+    vi: toán tử Hankel
+  forms:
+    en: [Hankel operators]
+    vi: []
+  home: N24/10-toeplitz-szego/03-tplz-toeplitz
+  prerequisites: [hardy-space-circle, orthogonal-projection, bounded-operator]
+  mathlib: none
+- id: nehari-theorem
+  term:
+    en: "Nehari's theorem"
+    vi: định lý Nehari
+  forms:
+    en: [theorem of Nehari]
+    vi: []
+  home: N24/10-toeplitz-szego/04-tplz-hankel
+  prerequisites: [hankel-operator, operator-norm]
+  mathlib: none
+- id: szego-first-limit-theorem
+  term:
+    en: first limit theorem of Szegő
+    vi: định lý giới hạn thứ nhất của Szegő
+  forms:
+    en: ["Szegő's first limit theorem"]
+    vi: []
+  home: N24/10-toeplitz-szego/05-tplz-first-szego
+  prerequisites: [toeplitz-determinant, hardy-space-circle, outer-function]
+  mathlib: none
+- id: strong-szego-limit-theorem
+  term:
+    en: strong limit theorem of Szegő
+    vi: định lý giới hạn mạnh của Szegő
+  forms:
+    en: ["Szegő's strong limit theorem"]
+    vi: []
+  home: N24/10-toeplitz-szego/08-tplz-strong-szego
+  prerequisites: [toeplitz-determinant, toeplitz-operator, hankel-operator, determinant-trace-class]
+  mathlib: none
+- id: fisher-hartwig-symbol
+  term:
+    en: Fisher-Hartwig symbol
+    vi: ký hiệu Fisher-Hartwig
+  forms:
+    en: [Fisher-Hartwig symbols]
+    vi: []
+  home: N24/10-toeplitz-szego/09-tplz-singular
+  prerequisites: [strong-szego-limit-theorem]
+  mathlib: none
+# N24 Integral Equations, Chapter 7
+- id: singular-integral-equation
+  term:
+    en: singular integral equation
+    vi: phương trình tích phân kỳ dị
+  forms:
+    en: [singular integral equations]
+    vi: []
+  home: N24/07-singular-equations/02-siec-constant
+  prerequisites: [singular-cauchy-operator, holder-continuous]
+  mathlib: none
+- id: regularizer
+  term:
+    en: regularizer of an operator
+    vi: toán tử chính quy hóa của một toán tử
+  forms:
+    en: [regularizer, regularizers]
+    vi: [toán tử chính quy hóa]
+  home: N24/07-singular-equations/03-siec-regularizer
+  prerequisites: [singular-integral-equation, compact-operator, fredholm-operator]
+  mathlib: none
+- id: transposed-singular-equation
+  term:
+    en: transposed singular equation
+    vi: phương trình kỳ dị chuyển vị
+  forms:
+    en: [transposed equation, transposed singular equations]
+    vi: []
+  home: N24/07-singular-equations/04-siec-solvability
+  prerequisites: [singular-integral-equation, regularizer]
+  mathlib: none
+- id: finite-hilbert-transform
+  term:
+    en: finite Hilbert transform
+    vi: biến đổi Hilbert hữu hạn
+  forms:
+    en: [finite Hilbert transforms]
+    vi: []
+  home: N24/07-singular-equations/05-siec-interval
+  prerequisites: [cauchy-principal-value, chebyshev-polynomial]
+  mathlib: none
+- id: airfoil-equation
+  term:
+    en: airfoil equation
+    vi: phương trình cánh máy bay
+  forms:
+    en: [airfoil equations, equation of the airfoil]
+    vi: []
+  home: N24/07-singular-equations/01-siec-opening
+  prerequisites: [cauchy-principal-value]
+  mathlib: none
+- id: symm-equation
+  term:
+    en: "Symm's equation"
+    vi: phương trình Symm
+  forms:
+    en: [equation of Symm]
+    vi: []
+  home: N24/07-singular-equations/06-siec-logarithm
+  prerequisites: [single-layer-potential, finite-hilbert-transform]
+  mathlib: none
+- id: finite-part-integral
+  term:
+    en: finite part integral
+    vi: tích phân phần hữu hạn
+  forms:
+    en: [finite part integrals]
+    vi: []
+  home: N24/07-singular-equations/07-siec-hypersingular
+  prerequisites: [cauchy-principal-value]
+  mathlib: none
+- id: hypersingular-equation
+  term:
+    en: hypersingular integral equation
+    vi: phương trình tích phân siêu kỳ dị
+  forms:
+    en: [hypersingular integral equations, hypersingular equation]
+    vi: []
+  home: N24/07-singular-equations/07-siec-hypersingular
+  prerequisites: [finite-part-integral, finite-hilbert-transform]
+  mathlib: none
 - id: laplace-method
   term:
     en: "Laplace's method"
@@ -15358,6 +15662,167 @@
   home: N23/07-hypergeometric-functions/09-hygf-saalschutz
   prerequisites: [hypergeometric-function]
   mathlib: Complex.regularizedHGFun
+- id: orthonormal-polynomials-of-measure
+  term:
+    en: orthonormal polynomials of a measure
+    vi: đa thức trực chuẩn của một độ đo
+  forms:
+    en: [orthonormal polynomial of a measure]
+    vi: []
+  home: N23/08-orthogonal-polynomials/02-opol-recurrence
+  prerequisites: [lebesgue-stieltjes-measure, gram-schmidt]
+  mathlib: none
+- id: christoffel-darboux-formula
+  term:
+    en: Christoffel-Darboux formula
+    vi: công thức Christoffel-Darboux
+  forms:
+    en: []
+    vi: []
+  home: N23/08-orthogonal-polynomials/02-opol-recurrence
+  prerequisites: [orthonormal-polynomials-of-measure]
+  mathlib: none
+- id: christoffel-function
+  term:
+    en: Christoffel function
+    vi: hàm Christoffel
+  forms:
+    en: [Christoffel functions]
+    vi: []
+  home: N23/08-orthogonal-polynomials/02-opol-recurrence
+  prerequisites: [orthonormal-polynomials-of-measure]
+  mathlib: none
+- id: jacobi-matrix
+  term:
+    en: Jacobi matrix
+    vi: ma trận Jacobi ba đường chéo
+  forms:
+    en: [Jacobi matrices]
+    vi: []
+  home: N23/08-orthogonal-polynomials/03-opol-zeros
+  prerequisites: [orthonormal-polynomials-of-measure, symmetric-matrix]
+  mathlib: none
+- id: gauss-rule-of-measure
+  term:
+    en: Gauss rule of a measure
+    vi: quy tắc Gauss của một độ đo
+  forms:
+    en: [Gauss rules of a measure]
+    vi: []
+  home: N23/08-orthogonal-polynomials/04-opol-quadrature
+  prerequisites: [orthonormal-polynomials-of-measure, christoffel-function]
+  mathlib: none
+- id: favard-theorem
+  term:
+    en: "Favard's theorem"
+    vi: định lý Favard
+  forms:
+    en: [theorem of Favard]
+    vi: []
+  home: N23/08-orthogonal-polynomials/05-opol-favard
+  prerequisites: [jacobi-matrix]
+  mathlib: none
+- id: moment-problem
+  term:
+    en: moment problem
+    vi: bài toán mômen
+  forms:
+    en: [problem of moments]
+    vi: []
+  home: N23/08-orthogonal-polynomials/05-opol-favard
+  prerequisites: [orthonormal-polynomials-of-measure]
+  mathlib: none
+- id: jacobi-polynomial
+  term:
+    en: Jacobi polynomial
+    vi: đa thức Jacobi
+  forms:
+    en: [Jacobi polynomials]
+    vi: []
+  home: N23/08-orthogonal-polynomials/07-opol-classical
+  prerequisites: [orthonormal-polynomials-of-measure, pochhammer-symbol]
+  mathlib: none
+- id: gegenbauer-polynomial
+  term:
+    en: Gegenbauer polynomial
+    vi: đa thức Gegenbauer
+  forms:
+    en: [Gegenbauer polynomials]
+    vi: []
+  home: N23/08-orthogonal-polynomials/07-opol-classical
+  prerequisites: [jacobi-polynomial]
+  mathlib: none
+- id: laguerre-polynomial
+  term:
+    en: Laguerre polynomial
+    vi: đa thức Laguerre
+  forms:
+    en: [Laguerre polynomials]
+    vi: []
+  home: N23/08-orthogonal-polynomials/07-opol-classical
+  prerequisites: [orthonormal-polynomials-of-measure, pochhammer-symbol]
+  mathlib: none
+- id: mehler-heine-formula
+  term:
+    en: Mehler-Heine formula
+    vi: công thức Mehler-Heine
+  forms:
+    en: []
+    vi: []
+  home: N23/08-orthogonal-polynomials/09-opol-asymptotics
+  prerequisites: [jacobi-polynomial, bessel-function]
+  mathlib: none
+# N23 Special Functions, Asymptotics and Approximation, Chapter 9
+- id: hankel-function
+  term:
+    en: Hankel function
+    vi: hàm Hankel
+  forms:
+    en: [Hankel functions]
+    vi: [các hàm Hankel]
+  home: N23/09-bessel-functions/04-bsfn-hankel
+  prerequisites: [bessel-function, asymptotic-expansion]
+  mathlib: none
+- id: mcmahon-expansion
+  term:
+    en: McMahon expansion
+    vi: khai triển McMahon
+  forms:
+    en: [McMahon's expansion]
+    vi: []
+  home: N23/09-bessel-functions/05-bsfn-zeros
+  prerequisites: [bessel-function, asymptotic-expansion]
+  mathlib: none
+- id: modified-bessel-function
+  term:
+    en: modified Bessel function
+    vi: hàm Bessel biến dạng
+  forms:
+    en: [modified Bessel functions]
+    vi: [các hàm Bessel biến dạng]
+  home: N23/09-bessel-functions/06-bsfn-modified
+  prerequisites: [bessel-function]
+  mathlib: none
+- id: fourier-bessel-series
+  term:
+    en: Fourier-Bessel series
+    vi: chuỗi Fourier-Bessel
+  forms:
+    en: []
+    vi: [các chuỗi Fourier-Bessel]
+  home: N23/09-bessel-functions/07-bsfn-fourier-bessel
+  prerequisites: [bessel-function, complete-orthonormal-system]
+  mathlib: none
+- id: spherical-bessel-function
+  term:
+    en: spherical Bessel function
+    vi: hàm Bessel cầu
+  forms:
+    en: [spherical Bessel functions]
+    vi: [các hàm Bessel cầu]
+  home: N23/09-bessel-functions/08-bsfn-addition
+  prerequisites: [bessel-function]
+  mathlib: none
 # N24 Integral Equations, Chapter 5
 - id: double-layer-potential
   term:
@@ -15438,4 +15903,293 @@
     vi: []
   home: N24/05-boundary-integral-equations/08-layr-neumann-poincare
   prerequisites: [neumann-poincare-operator, single-layer-potential, inner-product]
+  mathlib: none
+- id: polydisc
+  term:
+    en: polydisc
+    vi: đa đĩa
+  forms:
+    en: [polydiscs, bidisc, bidiscs]
+    vi: [các đa đĩa]
+  home: N15/01-holomorphic-functions/02-hsev-space
+  prerequisites: [metric-open-set]
+  mathlib: none
+- id: distinguished-boundary
+  term:
+    en: distinguished boundary
+    vi: biên đặc biệt
+  forms:
+    en: [distinguished boundaries]
+    vi: []
+  home: N15/01-holomorphic-functions/02-hsev-space
+  prerequisites: [polydisc]
+  mathlib: none
+- id: holomorphic-function-several
+  term:
+    en: holomorphic function of several variables
+    vi: hàm chỉnh hình nhiều biến
+  forms:
+    en: [holomorphic functions of several variables]
+    vi: [các hàm chỉnh hình nhiều biến]
+  home: N15/01-holomorphic-functions/03-hsev-cauchy
+  prerequisites: [holomorphic-function, wirtinger-derivatives, total-derivative]
+  mathlib: none
+- id: biholomorphic-domains
+  term:
+    en: biholomorphic domains
+    vi: các miền song chỉnh hình với nhau
+  forms:
+    en: []
+    vi: []
+  home: N15/01-holomorphic-functions/06-hsev-maps
+  prerequisites: [holomorphic-function-several]
+  mathlib: none
+- id: form-of-type-pq
+  term:
+    en: 'form of type $(p, q)$'
+    vi: 'dạng kiểu $(p, q)$'
+  forms:
+    en: ["forms of type $(p, q)$"]
+    vi: ["các dạng kiểu $(p, q)$"]
+  home: N15/01-holomorphic-functions/07-hsev-forms
+  prerequisites: [wedge-product, exterior-derivative, holomorphic-function-several]
+  mathlib: none
+- id: dbar-equation
+  term:
+    en: '$\bar\partial$-equation'
+    vi: 'phương trình $\bar\partial$'
+  forms:
+    en: ['$\bar\partial$-equations']
+    vi: []
+  home: N15/01-holomorphic-functions/07-hsev-forms
+  prerequisites: [form-of-type-pq, closed-form]
+  mathlib: none
+- id: cartan-uniqueness-theorem
+  term:
+    en: "Cartan's uniqueness theorem"
+    vi: định lý duy nhất Cartan
+  forms:
+    en: [uniqueness theorem of Cartan]
+    vi: [định lý duy nhất của Cartan]
+  home: N15/01-holomorphic-functions/08-hsev-ball
+  prerequisites: [holomorphic-function-several]
+  mathlib: none
+- id: circular-domain
+  term:
+    en: circular domain
+    vi: miền tròn
+  forms:
+    en: [circular domains]
+    vi: [các miền tròn]
+  home: N15/01-holomorphic-functions/08-hsev-ball
+  prerequisites: [holomorphic-function-several]
+# N15 Several Complex Variables, Chapter 7
+- id: ring-of-holomorphic-germs
+  term:
+    en: ring of germs of holomorphic functions
+    vi: vành các mầm hàm chỉnh hình
+  forms:
+    en: [rings of germs of holomorphic functions]
+    vi: [các vành mầm hàm chỉnh hình]
+  home: N15/07-weierstrass-preparation/02-wprp-germs
+  prerequisites: [germ, local-ring, integral-domain]
+  mathlib: none
+- id: regular-germ-order
+  term:
+    en: germ regular in a variable
+    vi: mầm chính quy theo một biến
+  forms:
+    en: [germs regular in a variable]
+    vi: [các mầm chính quy theo một biến]
+  home: N15/07-weierstrass-preparation/02-wprp-germs
+  prerequisites: [ring-of-holomorphic-germs]
+  mathlib: none
+- id: weierstrass-polynomial
+  term:
+    en: Weierstrass polynomial
+    vi: đa thức Weierstrass
+  forms:
+    en: [Weierstrass polynomials]
+    vi: [các đa thức Weierstrass]
+  home: N15/07-weierstrass-preparation/03-wprp-preparation
+  prerequisites: [ring-of-holomorphic-germs]
+  mathlib: none
+- id: weierstrass-preparation-theorem
+  term:
+    en: Weierstrass preparation theorem
+    vi: định lý chuẩn bị Weierstrass
+  forms:
+    en: [preparation theorem]
+    vi: [định lý chuẩn bị]
+  home: N15/07-weierstrass-preparation/03-wprp-preparation
+  prerequisites: [weierstrass-polynomial, regular-germ-order]
+  mathlib: none
+- id: weierstrass-division-analytic
+  term:
+    en: Weierstrass division for germs
+    vi: phép chia Weierstrass cho mầm
+  forms:
+    en: [division for germs]
+    vi: [phép chia cho mầm]
+  home: N15/07-weierstrass-preparation/04-wprp-division
+  prerequisites: [weierstrass-polynomial, weierstrass-preparation-theorem]
+  mathlib: none
+- id: puiseux-series
+  term:
+    en: Puiseux series
+    vi: chuỗi Puiseux
+  forms:
+    en: [convergent Puiseux series]
+    vi: [các chuỗi Puiseux]
+  home: N15/07-weierstrass-preparation/07-wprp-puiseux
+  prerequisites: [weierstrass-polynomial, polynomial-discriminant]
+- id: hartogs-figure
+  term:
+    en: Hartogs figure
+    vi: hình Hartogs
+  forms:
+    en: [Hartogs figures]
+    vi: [các hình Hartogs]
+  home: N15/02-hartogs-extension/02-hart-figure
+  prerequisites: [polydisc]
+  mathlib: none
+- id: reinhardt-domain
+  term:
+    en: Reinhardt domain
+    vi: miền Reinhardt
+  forms:
+    en: [Reinhardt domains]
+    vi: [các miền Reinhardt]
+  home: N15/02-hartogs-extension/03-hart-reinhardt
+  prerequisites: [polydisc]
+  mathlib: none
+- id: logarithmically-convex-domain
+  term:
+    en: logarithmically convex Reinhardt domain
+    vi: miền Reinhardt lồi lôgarit
+  forms:
+    en: [logarithmically convex Reinhardt domains, logarithmically convex]
+    vi: [lồi lôgarit]
+  home: N15/02-hartogs-extension/03-hart-reinhardt
+  prerequisites: [reinhardt-domain]
+  mathlib: none
+- id: cauchy-pompeiu-formula
+  term:
+    en: Cauchy-Pompeiu formula
+    vi: công thức Cauchy-Pompeiu
+  forms:
+    en: [formula of Cauchy and Pompeiu]
+    vi: [công thức Cauchy và Pompeiu]
+  home: N15/02-hartogs-extension/04-hart-pompeiu
+  prerequisites: [dbar-equation]
+  mathlib: none
+- id: cauchy-transform-plane
+  term:
+    en: Cauchy transform of a function on the plane
+    vi: biến đổi Cauchy của hàm trên mặt phẳng
+  forms:
+    en: [Cauchy transform, Cauchy transforms]
+    vi: [biến đổi Cauchy]
+  home: N15/02-hartogs-extension/04-hart-pompeiu
+  prerequisites: [cauchy-pompeiu-formula]
+  mathlib: none
+- id: hartogs-extension-theorem
+  term:
+    en: "Hartogs' extension theorem"
+    vi: định lý thác triển Hartogs
+  forms:
+    en: ["Hartogs' theorem on compact holes"]
+    vi: [định lý Hartogs về lỗ compact]
+  home: N15/02-hartogs-extension/06-hart-extension
+  prerequisites: [holomorphic-function-several, dbar-equation]
+  mathlib: none
+- id: dolbeault-grothendieck-lemma
+  term:
+    en: Dolbeault-Grothendieck lemma
+    vi: bổ đề Dolbeault-Grothendieck
+  forms:
+    en: [lemma of Dolbeault and Grothendieck]
+    vi: [bổ đề của Dolbeault và Grothendieck]
+  home: N15/02-hartogs-extension/08-hart-dolbeault
+  prerequisites: [form-of-type-pq, dbar-equation, cauchy-transform-plane]
+  mathlib: none
+- id: complex-analytic-set
+  term:
+    en: complex analytic set
+    vi: tập giải tích phức
+  forms:
+    en: [complex analytic sets, analytic set, analytic sets]
+    vi: [tập giải tích, các tập giải tích]
+  home: N15/08-analytic-sets/02-aset-definition
+  prerequisites: [holomorphic-function-several, ring-of-holomorphic-germs]
+  mathlib: none
+- id: irreducible-germ-analytic
+  term:
+    en: irreducible germ of an analytic set
+    vi: mầm bất khả quy của tập giải tích
+  forms:
+    en: [irreducible germ, irreducible germs]
+    vi: [mầm bất khả quy, các mầm bất khả quy]
+  home: N15/08-analytic-sets/02-aset-definition
+  prerequisites: [complex-analytic-set, prime-ideal]
+  mathlib: none
+- id: regular-point-analytic-set
+  term:
+    en: regular point of an analytic set
+    vi: điểm chính quy của tập giải tích
+  forms:
+    en: [regular points of an analytic set]
+    vi: [các điểm chính quy của tập giải tích]
+  home: N15/08-analytic-sets/02-aset-definition
+  prerequisites: [complex-analytic-set]
+  mathlib: none
+- id: local-parametrization-theorem
+  term:
+    en: local parametrization theorem
+    vi: định lý tham số hóa địa phương
+  forms:
+    en: [local parametrization]
+    vi: [tham số hóa địa phương]
+  home: N15/08-analytic-sets/04-aset-parametrization
+  prerequisites: [irreducible-germ-analytic, weierstrass-polynomial, polynomial-discriminant]
+  mathlib: none
+- id: ruckert-nullstellensatz
+  term:
+    en: Rückert's Nullstellensatz
+    vi: định lý không điểm Rückert
+  forms:
+    en: []
+    vi: []
+  home: N15/08-analytic-sets/05-aset-nullstellensatz
+  prerequisites: [local-parametrization-theorem, radical-ideal]
+  mathlib: none
+- id: dimension-analytic-set
+  term:
+    en: dimension of an analytic set
+    vi: số chiều của tập giải tích
+  forms:
+    en: []
+    vi: []
+  home: N15/08-analytic-sets/06-aset-dimension
+  prerequisites: [complex-analytic-set, krull-dimension]
+  mathlib: none
+- id: finite-holomorphic-map
+  term:
+    en: finite holomorphic map
+    vi: ánh xạ chỉnh hình hữu hạn
+  forms:
+    en: [finite holomorphic maps]
+    vi: [các ánh xạ chỉnh hình hữu hạn]
+  home: N15/08-analytic-sets/08-aset-chow
+  prerequisites: [complex-analytic-set, proper-map]
+  mathlib: none
+- id: chow-theorem-analytic
+  term:
+    en: Chow's theorem on analytic sets
+    vi: định lý Chow về tập giải tích
+  forms:
+    en: []
+    vi: []
+  home: N15/08-analytic-sets/08-aset-chow
+  prerequisites: [finite-holomorphic-map, dimension-analytic-set, complex-projective-space]
   mathlib: none

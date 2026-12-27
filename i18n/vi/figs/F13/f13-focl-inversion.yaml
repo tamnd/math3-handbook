@@ -1,0 +1,6 @@
+# The labels of figs/F13/f13-focl-inversion.py in Vietnamese.
+'height 2': 'chiều cao 2'
+'height 1': 'chiều cao 1'
+'$\mathrm{ax}$': '$\mathrm{ax}$'
+alt:
+  f13-focl-inversion: "Ba phép suy dẫn. Bên trái, với chiều cao 2: từ các tiên đề “A, không A” và “B, không B”, quy tắc cho “hoặc” dẫn tới “A, không A hoặc không B” và “B, không A hoặc không B”, và quy tắc cho “và” dẫn tới “A và B, không A hoặc không B”. Một mũi tên dẫn đến hai phép suy dẫn ở bên phải, mỗi phép suy dẫn có chiều cao 1: một của “A, không A hoặc không B” và một của “B, không A hoặc không B”."
