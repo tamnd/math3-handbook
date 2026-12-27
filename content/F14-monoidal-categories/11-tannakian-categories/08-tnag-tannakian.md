@@ -10,7 +10,7 @@ Let $\mathcal{T}$ be the following category. An object is a $\mathbb{Z}$-graded 
 $$ J(v + w) = J(v) + J(w) , \qquad J(zv) = \bar{z} J(v) \quad (z \in \mathbb{C}) , \qquad J^2 = (-1)^n \text{ on } V^n . $$ {#eq:tnag-real-structure}
 A morphism is a complex linear map that respects the degrees and commutes with $J$. The tensor product is taken over $\mathbb{C}$, with $J(v \otimes w) = J(v) \otimes J(w)$, and the symmetry is the flip without signs. This is an object, since $J \otimes J$ has the square $(-1)^m (-1)^n = (-1)^{m + n}$ on $V^m \otimes W^n$.
 
-In degree 0 such a $J$ is a complex conjugation: $V^0$ is the complex form of the real space $\{ v : Jv = v \}$. In degree 1 there is no nonzero vector with $Jv = zv$, since $J^2 v = \bar{z} z v$ is not $-v$. So the smallest object of degree 1 has complex dimension 2. It is
+In degree 0 such a $J$ is a complex conjugation: $V^0$ is the complex form of the real space $\{ v : Jv = v \}$. In degree 1 there is no nonzero vector with $Jv = zv$, since $J^2 v = \bar{z} z v$ is not $-v$. So the smallest object of degree 1 has complex dimension 2 (@fig:tnag-real). It is
 $$ X = \mathbb{C}^2 , \qquad J(a, b) = (-\bar{b}, \bar{a}) . $$ {#eq:tnag-quaternion-object}
 
 ::: figure fig:tnag-real {fig=f14-tnag-real width=0.95}
@@ -18,7 +18,7 @@ The map $J$ on two degrees. Left: in degree 0 it is a reflection of the complex 
 :::
 
 ::: definition def:tnag-tannakian (Tannakian category)
-Let $K$ be a field. A **Tannakian category** over $K$ is a $K$-linear abelian category $\mathcal{C}$ with a rigid symmetric monoidal structure that satisfies the first item of @def:tnag-neutral, and for which there are a field $L \supseteq K$ and an exact, faithful, $K$-linear, strong monoidal and symmetric functor $\mathcal{C} \to \mathsf{Vect}_L$. Such a functor is a *fibre functor over $L$*.
+Let $K$ be a field. A **Tannakian category** over $K$ is a $K$-linear abelian category $\mathcal{C}$ with a rigid symmetric monoidal structure that satisfies the first item of @def:tnag-neutral. There must be a field $L \supseteq K$ and an exact, faithful, $K$-linear, strong monoidal and symmetric functor $\mathcal{C} \to \mathsf{Vect}_L$, a *fibre functor over $L$*.
 :::
 
 So the category is neutral if we can take $L = K$.

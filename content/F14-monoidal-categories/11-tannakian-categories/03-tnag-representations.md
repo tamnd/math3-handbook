@@ -8,7 +8,7 @@ Take $R = K[x] = \mathcal{O}(\mathbb{G}_a)$ and $r = x$. Then $e_1$ goes to $e_1
 $$ \rho(e_1) = e_1 \otimes 1 , \qquad \rho(e_2) = e_2 \otimes 1 + e_1 \otimes x . $$ {#eq:tnag-unipotent}
 
 ::: definition def:tnag-representation (Representation)
-Let $G$ be an affine group scheme over $K$. A *representation* of $G$ on a vector space $V$ is an action of the group $G(R)$ on the $R$-module $V \otimes R$ by $R$-linear maps, for each $R$ in $\mathsf{CAlg}_K$, such that for each homomorphism $u \colon R \to R'$ the map $1 \otimes u \colon V \otimes R \to V \otimes R'$ satisfies $(1 \otimes u)(g z) = u(g) (1 \otimes u)(z)$. A map of representations is a linear map $f$ such that all maps $f \otimes 1_R$ commute with $G(R)$. The category of the representations of finite dimension is $\operatorname{Rep}_K(G)$.
+Let $G$ be an affine group scheme over $K$. A *representation* of $G$ on a vector space $V$ is an action of the group $G(R)$ on the $R$-module $V \otimes R$ by $R$-linear maps, for each $R$ in $\mathsf{CAlg}_K$. For each homomorphism $u \colon R \to R'$ the map $1 \otimes u \colon V \otimes R \to V \otimes R'$ must satisfy $(1 \otimes u)(g z) = u(g) (1 \otimes u)(z)$. A map of representations is a linear map $f$ such that all maps $f \otimes 1_R$ commute with $G(R)$. The category of the representations of finite dimension is $\operatorname{Rep}_K(G)$.
 :::
 
 Here $u(g) = u \circ g$. For $V$ of finite dimension a representation is a homomorphism $G \to \operatorname{GL}_V$.
