@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.84pt" height="183.67pt" viewBox="0 0 320.84 183.67">
 <!-- figure n23-melh-strips from figs/N23/n23-melh-strips.py, function strips; fig:melh-strips -->
-<metadata id="m3-figure">{"name": "n23-melh-strips", "source": "figs/N23/n23-melh-strips.py", "function": "strips", "labels": ["fig:melh-strips"], "sha256": "fa9505a1bf8aab2e2e6736a101c6b5b499a6c23e1563aa926250e14bb08391d7", "alt": "Six rows above a number line for the real part of s from minus 2 to 4. Each row has a function and an interval. The exponential function of minus x: from 0 to the right without end. One over e to the x minus 1: from 1 to the right without end. One over 1 plus x: from 0 to 1. One over 1 plus x squared: from 0 to 2. The logarithm of 1 plus x: from minus 1 to 0. The function x squared times e to the minus x: from minus 2 to the right without end."}</metadata>
+<metadata id="m3-figure">{"name": "n23-melh-strips", "source": "figs/N23/n23-melh-strips.py", "function": "strips", "labels": ["fig:melh-strips"], "sha256": "ad1be112287deb5b1d170c44971def52481fd763349c6d9dc44081f968a2ff56", "alt": "Six rows above a number line for the real part of s from minus 2 to 4. Each row has a function and an interval. The exponential function of minus x: from 0 to the right without end. One over e to the x minus 1: from 1 to the right without end. One over 1 plus x: from 0 to 1. One over 1 plus x squared: from 0 to 2. The logarithm of 1 plus x: from minus 1 to 0. The function x squared times e to the minus x: from minus 2 to the right without end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -153,11 +153,11 @@
 <use xlink:href="#glyph-0-5" x="295.078" y="171.797"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="297.522" y="170.971"/>
-<use xlink:href="#glyph-1-1" x="302.192" y="170.971"/>
+<use xlink:href="#glyph-1-0" x="7.962" y="171.627"/>
+<use xlink:href="#glyph-1-1" x="12.632" y="171.627"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="307.074" y="170.971"/>
+<use xlink:href="#glyph-0-6" x="17.514" y="171.627"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-7" x="7.962" y="20.933"/>
