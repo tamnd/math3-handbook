@@ -6427,6 +6427,13 @@ Words that need a choice:
 | detour | đường vòng |
 | tactic; inductive family (computer proofs) | chiến thuật; họ quy nạp |
 | the planned volume F20 | cuốn sách dự kiến F20 |
+| main formula; side formulas or context; minor formula | công thức chính; ngữ cảnh; công thức phụ |
+| valid together (of the literals of an axiom) | cùng nhau hằng đúng |
+| weakening; inversion | phép làm yếu; phép nghịch đảo |
+| instance (of a rule, of a formula) | trường hợp riêng |
+| Herbrand disjunction; interpolant | tuyển Herbrand; công thức nội suy |
+| prenex; prefix | dạng tiền tố; tiền tố |
+| tower of twos; tower of exponentials | tháp gồm các số 2; tháp lũy thừa |
 
 Terms that the plan homes, by chapter:
 
