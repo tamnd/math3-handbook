@@ -18,7 +18,7 @@ Một trường số là một mở rộng hữu hạn của $\mathbb{Q}$, nên 
 
 ## T4 Đường cong eliptic
 
-Các điểm của một đường cong eliptic trên $\mathbb{Q}$ tạo thành một nhóm, và nhóm Galois của $\overline{\mathbb{Q}}/\mathbb{Q}$ tác động lên các điểm có cấp hữu hạn của nó. Định lý Mordell nói rằng nhóm các điểm hữu tỉ là hữu hạn sinh. T4 chứng minh nó cho các đường cong có một điểm hữu tỉ cấp 2. Với các đường cong còn lại, nó dùng tác động này và ý tưởng của lý thuyết Kummer ở Chương 8, và nó thừa nhận không chứng minh một bước của lý thuyết số đại số. Nó cũng cần T1 và N5.
+Các điểm của một đường cong eliptic trên $\mathbb{Q}$ tạo thành một nhóm, và nhóm Galois của $\overline{\mathbb{Q}}/\mathbb{Q}$ tác động lên các điểm có cấp hữu hạn của nó. Định lý Mordell nói rằng nhóm các điểm hữu tỉ là hữu hạn sinh. T4 chứng minh nó cho các đường cong có một điểm hữu tỉ cấp 2. Với các đường cong còn lại, T4 dùng tác động này và ý tưởng của lý thuyết Kummer ở Chương 8, và thừa nhận một bước của lý thuyết số đại số mà không chứng minh. Nó cũng cần T1 và N5.
 
 ## D5 Lý thuyết mã
 
