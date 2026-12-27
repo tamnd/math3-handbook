@@ -1,0 +1,12 @@
+key: marcus1976
+type: article
+authors: [Ruth Marcus, Eric Peritz, K. R. Gabriel]
+title: "On closed testing procedures with special reference to ordered analysis of variance"
+journal: Biometrika
+volume: 63
+number: 3
+year: 1976
+pages: 655-660
+doi: 10.1093/biomet/63.3.655
+open: false
+note: "Stepwise tests with a fixed experimentwise error for a set of hypotheses that is closed under intersection."

@@ -131,7 +131,7 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - Equations with a memory: Sections 1.2 to 1.9.
 - Determinants of kernels: Sections 2.2, 2.4 to 2.9 and 12.2 to 12.4.
 - Equations of the first kind and inverse problems: Sections 1.2 to 1.4, 1.6, 3.2 to 3.8 and 4.2 to 4.9.
-- A solver for the Laplace equation: Sections 2.2 to 2.4, 5.2 to 5.9, 6.2 to 6.6, 7.5, 7.6 and 12.2 to 12.9.
+- A solver for the Laplace equation: Sections 2.2 to 2.4, 5.2 to 5.9, 6.2 to 6.6, 7.2, 7.5, 7.6 and 12.2 to 12.9.
 - Jump problems in the plane: Sections 2.3, 6.2 to 6.8, 7.2 to 7.5, 7.7 and 8.2 to 8.9. This is the path to the planned volume Differential and Difference Equations in the Complex Domain.
 - Equations on the half-line: Sections 1.2, 1.3, 1.7, 1.8, 8.2 and 9.2 to 9.8.
 - Toeplitz determinants: Sections 2.2, 2.4, 2.5, 2.8, 2.9 and 10.2 to 10.9.

@@ -27,7 +27,7 @@ The capacity region is closed. So take $(r_1, r_2) \in \mathcal{D}$ and $0 < t <
 
 *The strong receiver* looks for the only pair $(m_1, m_2)$ for which the triple $(u^n(m_2), x^n(m_1, m_2), y^n)$ is typical in the sense of @eq:mbch-typical. Again the true triple is typical with a chance that goes to 1. There are two kinds of wrong pairs.
 
-*Right cloud, wrong word.* For $m_1 \ne 1$ the word $X^n(m_1, 1)$ has the law $p(x \mid u_i)$ in the letter $i$, given all values of $U^n(1)$ and $Y^n$. By @lem:mbch-conditional-typical these words add at most $2^{n R_1} \, 2^{-n (I(X; Y \mid U) - 4 \varepsilon)}$.
+*Right cloud, wrong word.* For $m_1 \ne 1$ the word $X^n(m_1, 1)$ has the law $p(x \mid u_i)$ in the letter $i$, given any values of $U^n(1)$ and $Y^n$. By @lem:mbch-conditional-typical these words add at most $2^{n R_1} \, 2^{-n (I(X; Y \mid U) - 4 \varepsilon)}$.
 
 *Wrong cloud.* For $m_2 \ne 1$ the pair of words $(U^n(m_2), X^n(m_1, m_2))$ is independent of $Y^n$, for each $m_1$. The lemma with a constant in place of $U$ and with $(U, X)$ in place of $X$ gives the exponent $I(U, X; Y) - 4 \varepsilon$. There are at most $2^{n R_2} M_1 \le 2 \cdot 2^{n (R_1 + R_2)}$ such pairs. By the chain rule (@thm:mutu-chain-rule) and the data processing inequality (@thm:mutu-data-processing) for $U \to Y \to Z$
 $$ I(U, X; Y) = I(U; Y) + I(X; Y \mid U) \ge I(U; Z) + I(X; Y \mid U) . $$ {#eq:mbch-cloud-exponent}
