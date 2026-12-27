@@ -15358,3 +15358,54 @@
   home: N23/07-hypergeometric-functions/09-hygf-saalschutz
   prerequisites: [hypergeometric-function]
   mathlib: Complex.regularizedHGFun
+# N23 Special Functions, Asymptotics and Approximation, Chapter 9
+- id: hankel-function
+  term:
+    en: Hankel function
+    vi: hàm Hankel
+  forms:
+    en: [Hankel functions]
+    vi: [các hàm Hankel]
+  home: N23/09-bessel-functions/04-bsfn-hankel
+  prerequisites: [bessel-function, asymptotic-expansion]
+  mathlib: none
+- id: mcmahon-expansion
+  term:
+    en: McMahon expansion
+    vi: khai triển McMahon
+  forms:
+    en: [McMahon's expansion]
+    vi: []
+  home: N23/09-bessel-functions/05-bsfn-zeros
+  prerequisites: [bessel-function, asymptotic-expansion]
+  mathlib: none
+- id: modified-bessel-function
+  term:
+    en: modified Bessel function
+    vi: hàm Bessel biến dạng
+  forms:
+    en: [modified Bessel functions]
+    vi: [các hàm Bessel biến dạng]
+  home: N23/09-bessel-functions/06-bsfn-modified
+  prerequisites: [bessel-function]
+  mathlib: none
+- id: fourier-bessel-series
+  term:
+    en: Fourier-Bessel series
+    vi: chuỗi Fourier-Bessel
+  forms:
+    en: []
+    vi: [các chuỗi Fourier-Bessel]
+  home: N23/09-bessel-functions/07-bsfn-fourier-bessel
+  prerequisites: [bessel-function, complete-orthonormal-system]
+  mathlib: none
+- id: spherical-bessel-function
+  term:
+    en: spherical Bessel function
+    vi: hàm Bessel cầu
+  forms:
+    en: [spherical Bessel functions]
+    vi: [các hàm Bessel cầu]
+  home: N23/09-bessel-functions/08-bsfn-addition
+  prerequisites: [bessel-function]
+  mathlib: none

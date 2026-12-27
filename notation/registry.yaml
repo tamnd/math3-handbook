@@ -1819,6 +1819,8 @@ symbols:
         meaning: 'the forgetful functor from the representations of a finite group, or from the modules over an algebra, to vector spaces'
       - scope: F14/11-tannakian-categories
         meaning: 'the fibre functor, or the exact faithful functor to vector spaces; \omega_R is \omega with values tensored with R'
+      - scope: N23/09-bessel-functions
+        meaning: 'the number z - \nu\pi/2 - \pi/4 in the expansions of the Bessel functions for large z'
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -6076,6 +6078,8 @@ symbols:
       - scope: P5/12-multiuser-channels
         meaning: 'a channel with two senders, as W(y \mid x_1, x_2), or a broadcast channel, as W(y, z \mid x)'
         concept: multiple-access-channel
+      - scope: N23/09-bessel-functions
+        meaning: 'the Wronskian f g'' - f'' g of two functions, as W(f, g)'
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -13341,6 +13345,9 @@ symbols:
     meaning: the Sylvester matrix of order 2^m, with the entry (-1)^(a.x) in row a and column x
     concept: hadamard-code
     volume: D5
+    local:
+      - scope: N23/09-bessel-functions
+        meaning: 'the harmonic number 1 + 1/2 + ... + 1/m'
   - latex: '\widehat{F}'
     meaning: the Walsh-Hadamard transform of a function F on F_2^m
     volume: D5
@@ -14769,6 +14776,8 @@ symbols:
         meaning: the cosine of the Givens rotation G_k
       - scope: N16/06-continued-fraction-digits
         meaning: 'the Gauss measure of the set of the points with the first digit k'
+      - scope: N23/09-bessel-functions
+        meaning: 'the coefficients of the Fourier-Bessel series of a function'
   - latex: 'Rf'
     meaning: 'the Radon transform of a function on the plane, its integrals over all lines, as Rf(\varphi, s)'
     concept: radon-transform
@@ -18941,4 +18950,16 @@ symbols:
   - latex: '\vartheta_{.}'
     meaning: 'the theta functions of q for j = 2, 3, 4: the sums of q^{(n + 1/2)^2}, of q^{n^2} and of (-1)^n q^{n^2} over all integers n'
     concept: theta-function
+    volume: N23
+  # N23 Special Functions, Asymptotics and Approximation, Chapter 9
+  - latex: 'Y_\nu(.)'
+    meaning: 'the Bessel function of the second kind, as Y_\nu(z)'
+    volume: N23
+  - latex: '\beta_{\nu,k}'
+    meaning: 'the first approximation (k + \nu/2 - 1/4)\pi of the positive zero number k of J_\nu'
+    concept: mcmahon-expansion
+    volume: N23
+  - latex: 'j_n(.)'
+    meaning: 'the spherical Bessel function \sqrt{\pi/(2z)} J_{n+1/2}(z), as j_n(z)'
+    concept: spherical-bessel-function
     volume: N23
