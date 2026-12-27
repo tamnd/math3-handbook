@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.46pt" height="179.57pt" viewBox="0 0 373.46 179.57">
 <!-- figure f14-dlgn-growth from figs/F14/f14-dlgn-growth.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f14-dlgn-growth", "source": "figs/F14/f14-dlgn-growth.py", "function": "draw", "labels": [], "sha256": "4fdcf201ef74a4a5e117cdeb7e683786bf7e419356f51fb4b082120c2b899075", "alt": "A graph with n from 0 to 24 on the horizontal axis and a logarithmic vertical axis from 1 to 10 to the power 13. Two straight lines show 2 to the n and 3 to the n. The curve of the square root of n factorial bends up. It passes the lower line at n = 9 and the upper line at n = 22. The points of the sum of the numbers f lie above the curve and pass the lines earlier."}</metadata>
+<metadata id="m3-figure">{"name": "f14-dlgn-growth", "source": "figs/F14/f14-dlgn-growth.py", "function": "draw", "labels": [], "sha256": "0e93243b2ed98fa529541006bbd3b51ce77411ee56587624265e555bff96be68", "alt": "A graph with n from 0 to 24 on the horizontal axis and a logarithmic vertical axis from 1 to 10 to the power 13. Two straight lines show 2 to the n and 3 to the n. The curve of the square root of n factorial bends up. It passes the lower line at n = 9 and the upper line at n = 22. The points of the sum of the numbers f lie above the curve from n = 2 on, and pass the lines earlier."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

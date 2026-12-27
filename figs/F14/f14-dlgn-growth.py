@@ -32,10 +32,10 @@ assert all(SUMS[n] ** 2 >= factorial(n) for n in range(TOP + 1))
 for N, first in ((2, 9), (3, 22)):
     assert [factorial(n) > N ** (2 * n) for n in range(1, TOP + 1)] == [n >= first for n in range(1, TOP + 1)]
 
-ALT = ("A graph with n from 0 to 24 on the horizontal axis and a logarithmic vertical axis from 1 to 10 to the power 13. Two "
-       "straight lines show 2 to the n and 3 to the n. The curve of the square root of n factorial bends up. It passes the "
-       "lower line at n = 9 and the upper line at n = 22. The points of the sum of the numbers f lie above the curve and pass "
-       "the lines earlier.")
+ALT = ("A graph with n from 0 to 24 on the horizontal axis and a logarithmic vertical axis from 1 to 10 to the power "
+       "13. Two straight lines show 2 to the n and 3 to the n. The curve of the square root of n factorial bends up. "
+       "It passes the lower line at n = 9 and the upper line at n = 22. The points of the sum of the numbers f lie "
+       "above the curve from n = 2 on, and pass the lines earlier.")
 SX, SY = 0.34, 0.3                                     # the units of the canvas for one step of n and one power of 10
 
 

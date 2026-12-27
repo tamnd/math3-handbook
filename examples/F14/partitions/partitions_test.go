@@ -162,8 +162,8 @@ func TestPartitionFunctor(t *testing.T) {
 // Section 12.7: the pairing by the trace has the kernel of the functor to
 // representations of S_n, and no kernel for t = 1/2.
 func TestNegligible(t *testing.T) {
-	for n, want := range []int{1, 1, 8, 14, 15} {
-		if got := GramRank(2, rat(int64(n), 1)); n > 0 && got != want {
+	for n, want := range []int{0, 1, 8, 14, 15} {
+		if got := GramRank(2, rat(int64(n), 1)); got != want {
 			t.Errorf("t=%d: rank %d, want %d", n, got, want)
 		}
 	}
