@@ -7954,6 +7954,34 @@
     en: [reflection principles for a theory]
   home: F13/05-provably-total/08-ptot-reflection
   prerequisites: [provably-total-function]
+- id: independence-result
+  term:
+    en: independence result
+    vi: kết quả độc lập
+  forms:
+    en: [independence results]
+  home: F13/06-indp-unprovable/03-indp-goodstein
+  prerequisites: [peano-arithmetic, provably-total-function, goodstein-sequence]
+- id: hydra-game
+  term:
+    en: hydra game
+    vi: trò chơi hydra
+  home: F13/06-indp-unprovable/04-indp-hydra
+  prerequisites: [rooted-tree, natural-sum]
+- id: relatively-large-set
+  term:
+    en: relatively large set
+    vi: tập lớn tương đối
+  forms:
+    en: [relatively large sets]
+  home: F13/06-indp-unprovable/06-indp-ramsey
+  prerequisites: [pigeonhole-principle]
+- id: paris-harrington-principle
+  term:
+    en: Paris-Harrington principle
+    vi: nguyên lý Paris-Harrington
+  home: F13/06-indp-unprovable/06-indp-ramsey
+  prerequisites: [relatively-large-set, konig-lemma]
 - id: orderable-group
   term:
     en: orderable group
@@ -8459,3 +8487,147 @@
     vi: [luật 0-1]
   home: F8/09-fraisse-limits/07-frai-zero-one
   prerequisites: [first-order-sentence, countable-random-graph, complete-theory]
+- id: morley-rank
+  term:
+    en: Morley rank
+    vi: hạng Morley
+  forms:
+    en: [Morley ranks]
+    vi: [các hạng Morley]
+  home: F8/10-morley-rank/02-morr-rank
+  prerequisites: [definable-set, saturated-model, ordinal]
+- id: morley-degree
+  term:
+    en: Morley degree
+    vi: bậc Morley
+  forms:
+    en: [Morley degrees]
+    vi: [các bậc Morley]
+  home: F8/10-morley-rank/03-morr-degree
+  prerequisites: [morley-rank]
+- id: omega-stable-theory
+  term:
+    en: ω-stable theory
+    vi: lý thuyết ω-ổn định
+  forms:
+    en: [ω-stable theories, ω-stable]
+    vi: [các lý thuyết ω-ổn định, ω-ổn định]
+  home: F8/10-morley-rank/04-morr-omega-stable
+  prerequisites: [complete-theory, complete-type]
+- id: totally-transcendental-theory
+  term:
+    en: totally transcendental theory
+    vi: lý thuyết siêu việt hoàn toàn
+  forms:
+    en: [totally transcendental theories, totally transcendental]
+    vi: [các lý thuyết siêu việt hoàn toàn, siêu việt hoàn toàn]
+  home: F8/10-morley-rank/04-morr-omega-stable
+  prerequisites: [morley-rank, complete-theory]
+- id: minimal-definable-set
+  term:
+    en: minimal definable set
+    vi: tập định nghĩa được cực tiểu
+  forms:
+    en: [minimal definable sets]
+    vi: [các tập định nghĩa được cực tiểu]
+  home: F8/10-morley-rank/05-morr-strongly-minimal
+  prerequisites: [definable-set]
+- id: strongly-minimal-set
+  term:
+    en: strongly minimal set
+    vi: tập cực tiểu mạnh
+  forms:
+    en: [strongly minimal sets, strongly minimal, strongly minimal theory]
+    vi: [các tập cực tiểu mạnh, cực tiểu mạnh]
+  home: F8/10-morley-rank/05-morr-strongly-minimal
+  prerequisites: [minimal-definable-set, elementary-substructure]
+- id: pregeometry
+  term:
+    en: pregeometry
+    vi: tiền hình học
+  forms:
+    en: [pregeometries]
+    vi: [các tiền hình học]
+  home: F8/10-morley-rank/06-morr-pregeometry
+  prerequisites: [model-theoretic-algebraic-closure]
+- id: connected-component-of-definable-group
+  term:
+    en: connected component of a definable group
+    vi: thành phần liên thông của một nhóm định nghĩa được
+  forms:
+    en: [connected components of definable groups]
+    vi: [các thành phần liên thông của các nhóm định nghĩa được]
+  home: F8/10-morley-rank/08-morr-groups
+  prerequisites: [definable-set, omega-stable-theory]
+- id: o-minimal-structure
+  term:
+    en: o-minimal structure
+    vi: cấu trúc o-cực tiểu
+  forms:
+    en: [o-minimal structures]
+    vi: [các cấu trúc o-cực tiểu]
+  home: F8/13-o-minimality/02-omin-definition
+  prerequisites: [definable-set, dense-linear-order, interval]
+- id: definably-connected-set
+  term:
+    en: definably connected set
+    vi: tập liên thông định nghĩa được
+  forms:
+    en: [definably connected sets]
+    vi: [các tập liên thông định nghĩa được]
+  home: F8/13-o-minimality/02-omin-definition
+  prerequisites: [definable-set, dense-linear-order]
+- id: definable-choice
+  term:
+    en: definable choice
+    vi: phép chọn định nghĩa được
+  forms:
+    en: [definable choices]
+    vi: [các phép chọn định nghĩa được]
+  home: F8/13-o-minimality/03-omin-choice
+  prerequisites: [definable-set, equivalence-relation, o-minimal-structure]
+- id: monotonicity-theorem
+  term:
+    en: monotonicity theorem
+    vi: định lý đơn điệu
+  forms:
+    en: [monotonicity theorem for o-minimal structures]
+    vi: [định lý đơn điệu cho cấu trúc o-cực tiểu]
+  home: F8/13-o-minimality/04-omin-monotonicity
+  prerequisites: [o-minimal-structure, strictly-monotone, continuity]
+- id: o-minimal-cell
+  term:
+    en: cell in an o-minimal structure
+    vi: ô trong một cấu trúc o-cực tiểu
+  forms:
+    en: [cells in an o-minimal structure]
+    vi: [các ô trong một cấu trúc o-cực tiểu]
+  home: F8/13-o-minimality/05-omin-cells
+  prerequisites: [o-minimal-structure, graph-of-function, continuity]
+- id: cell-decomposition
+  term:
+    en: cell decomposition
+    vi: phân tích ô
+  forms:
+    en: [cell decompositions]
+    vi: [các phân tích ô]
+  home: F8/13-o-minimality/05-omin-cells
+  prerequisites: [o-minimal-cell]
+- id: o-minimal-dimension
+  term:
+    en: dimension of a definable set
+    vi: số chiều của một tập định nghĩa được
+  forms:
+    en: [dimensions of definable sets]
+    vi: [số chiều của các tập định nghĩa được]
+  home: F8/13-o-minimality/07-omin-dimension
+  prerequisites: [o-minimal-cell, cell-decomposition]
+- id: euler-characteristic-of-definable-set
+  term:
+    en: Euler characteristic of a definable set
+    vi: đặc trưng Euler của một tập định nghĩa được
+  forms:
+    en: [Euler characteristics of definable sets]
+    vi: [đặc trưng Euler của các tập định nghĩa được]
+  home: F8/13-o-minimality/07-omin-dimension
+  prerequisites: [cell-decomposition, o-minimal-dimension]

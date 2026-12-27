@@ -559,6 +559,8 @@ symbols:
         meaning: 'the null space of an integral operator K, as N(K)'
       - scope: F13
         meaning: 'the norm of a code alpha, the number of its signs omega, as N(\alpha)'
+      - scope: F8/13-o-minimality
+        meaning: 'the number of the rational points of X with height at most T, as N(X, T)'
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -622,6 +624,9 @@ symbols:
         meaning: the dimension of a scheme
       - scope: F14/06-rigid-categories
         meaning: 'the dimension of an object of a spherical category, the trace of its identity'
+      - scope: F8/10-morley-rank
+        meaning: 'the size of a basis of a set B in a pregeometry, and the dimension of a tuple b over a set A, as \dim(b/A)'
+        concept: pregeometry
   - latex: '[.]_{\mathcal{.}\mathcal{.}}'
     meaning: the matrix of a linear map T in the basis B of its domain and the basis C of its target, as [T]_{\mathcal{C}\mathcal{B}}
     concept: matrix-of-map
@@ -906,6 +911,8 @@ symbols:
         concept: symm-equation
       - scope: C7/10-lp-rounding
         meaning: 'the value of the linear program that belongs to a problem'
+      - scope: C7/11-semidefinite
+        meaning: 'the weighted Laplacian of a graph'
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -2894,6 +2901,9 @@ symbols:
         meaning: 'the functions on G in the theorem of Borel and Weil, with f(gt) = e^{-\lambda}(t)f(g) and Zf = 0 for the root vectors Z of the negative roots, as \Gamma(\lambda)'
       - scope: N23/01-gamma-and-beta
         meaning: 'the upper incomplete gamma function, the integral of e^{-t} t^{a-1} over (x, \infty), as \Gamma(a, x)'
+      - scope: F8/13-o-minimality
+        meaning: 'the graph of the function f, as \Gamma(f)'
+        concept: graph-of-function
   # D1 Discrete Mathematics, Chapter 1
   - latex: '[n]'
     meaning: the set {1, 2, ..., n} of the first n positive integers
@@ -3594,6 +3604,9 @@ symbols:
       - scope: G16/09-holomorphic-curves
         meaning: 'the energy of a map u of a Riemann surface, half the integral of |du|^2, as E(u)'
         concept: pseudoholomorphic-curve
+      - scope: F8/13-o-minimality
+        meaning: 'the Euler characteristic of the definable set X, as E(X)'
+        concept: euler-characteristic-of-definable-set
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -3613,6 +3626,8 @@ symbols:
         meaning: 'the Dehn function of a finite presentation'
       - scope: C7
         meaning: 'the set of the edges with exactly one end in a set U of vertices, as \delta(U)'
+      - scope: F13/06-indp-unprovable
+        meaning: 'the largest exponent whose coefficients in two codes of ordinals differ, as \delta(\alpha, \beta)'
       - scope: C7/03-paths-trees
         meaning: 'the distance from the vertex s to the vertex v, as \delta(s, v); the set of the edges between different classes of a partition, as \delta(\mathcal{P}); the set of the edges with exactly one end in U, as \delta(U)'
   - latex: '\Delta(.)'
@@ -5373,6 +5388,9 @@ symbols:
         meaning: the closure of the graph G
       - scope: F8/01-structures-theories
         meaning: 'one of the two closures dcl and acl of a set in a structure'
+      - scope: F8/10-morley-rank
+        meaning: 'the closure of a set B in a pregeometry, and the closure of A \cup B, as \operatorname{cl}_A(B)'
+        concept: pregeometry
   - latex: 'C_G(.)'
     meaning: the centralizer of an element x in G
     concept: centralizer
@@ -5653,6 +5671,9 @@ symbols:
   - latex: '\operatorname{inv}(.)'
     meaning: the number of inversions of a permutation p, as inv(p)
     volume: D11
+    local:
+      - scope: F13/06-indp-unprovable
+        meaning: 'the least h for which the binary length taken h times gives at most 2, as \operatorname{inv}(i)'
   # T1 Elementary Number Theory, Chapter 1
   - latex: '\mathbb{Z}/n\mathbb{Z}'
     meaning: the integers modulo n, the residue classes modulo n with their sum and product
@@ -6349,6 +6370,8 @@ symbols:
     local:
       - scope: N12/12-scattering
         meaning: the transmission coefficient t(k) of a potential on the line
+      - scope: F13/06-indp-unprovable
+        meaning: 'the start 2_{n+2} + 2_{n+1} of a long Goodstein sequence, as t(n)'
       - scope: D12
         meaning: the tower function, t(0) = 1 and t(j) = 2^t(j-1)
       - scope: P2
@@ -7438,6 +7461,8 @@ symbols:
         meaning: the degree of vertex i of a weighted graph, the sum of the weights at i
       - scope: A10
         meaning: 'the differential C_i -> C_(i-1) of a chain complex'
+      - scope: C7/11-semidefinite
+        meaning: 'the weighted degree of the vertex i'
   - latex: 'f_i'
     meaning: the superdiagonal entry b_(i,i+1) of an upper bidiagonal matrix B
     concept: bidiagonal-matrix
@@ -7772,6 +7797,8 @@ symbols:
     concept: peano-kernel
     volume: C1
     local:
+      - scope: F13/06-indp-unprovable
+        meaning: 'the largest coefficient in the code \alpha of an ordinal, at any depth of the exponents, as K(\alpha)'
       - scope: P7/07-empirical-processes
         meaning: 'the distribution function of the largest absolute value of a Brownian bridge, as K(x)'
       - scope: G13
@@ -7826,6 +7853,8 @@ symbols:
     concept: bernoulli-polynomial
     volume: C1
     local:
+      - scope: F13/06-indp-unprovable
+        meaning: 'the bump of m, the number with b + 1 in the place of b in the hereditary form of m in base b, as B_b(m); the stage at which the hydra battle from the code \alpha and the stage n ends, if the head on the right is always cut, as B_\alpha(n)'
       - scope: G1/12-function-spaces
         meaning: the set of the maps g with sup over K of d(f, g) less than ε, a basic set of the topology of compact convergence, as B_K(f, ε)
       - scope: T2/05-geometry-of-numbers
@@ -12163,6 +12192,8 @@ symbols:
       - scope: N15/07-weierstrass-preparation
         meaning: 'a Weierstrass polynomial in the last variable z_n'
         concept: weierstrass-polynomial
+      - scope: C7/11-semidefinite
+        meaning: 'the sum of all weights of a graph'
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -13644,6 +13675,8 @@ symbols:
       - scope: N24/08-riemann-hilbert
         meaning: 'the right side of a Riemann-Hilbert problem \Phi^+ = G\Phi^- + g'
         concept: riemann-hilbert-problem
+      - scope: C7/11-semidefinite
+        meaning: 'a vector with independent standard normal entries'
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx
@@ -19319,6 +19352,9 @@ symbols:
     meaning: 'the atomic diagram of a structure'
     concept: atomic-diagram
     volume: F8
+    local:
+      - scope: C7/11-semidefinite
+        meaning: 'the matrix with the entries of a vector on the diagonal and zeros outside, as \operatorname{Diag}(y)'
   - latex: '\operatorname{Diag}_{\mathrm{el}}(.)'
     meaning: 'the elementary diagram of a structure'
     concept: elementary-diagram
@@ -19482,6 +19518,21 @@ symbols:
   - latex: '\mathrm{Rfn}_T'
     meaning: 'the reflection principle for a theory T: a program that stops by a proof in T stops'
     concept: arithmetic-reflection-principle
+    volume: F13
+  # F13 Proof Theory, Chapter 6
+  - latex: 'o_b(m)'
+    meaning: 'the ordinal that comes out if the hereditary form of m in base b has \omega in the place of b'
+    concept: goodstein-sequence
+    volume: F13
+  - latex: 'v_c(\alpha)'
+    meaning: 'the number that comes out if c stands in the place of \omega in the Cantor normal form of \alpha'
+    volume: F13
+  - latex: 'c^r_j'
+    meaning: 'entry j in row r of the differences of the exponents for a finite set of bases of a Goodstein walk'
+    volume: F13
+  - latex: '[n, N] \to_* (m)^k_c'
+    meaning: 'each colouring of the subsets of size k of the numbers from n to N with c colours has a relatively large homogeneous set with at least m members'
+    concept: paris-harrington-principle
     volume: F13
   # F8 Model Theory, Chapter 2
   - latex: '[X]^k'
@@ -19912,6 +19963,8 @@ symbols:
     local:
       - scope: A9/08-weyl-group
         meaning: 'the simple reflection of the simple root \alpha_i'
+      - scope: C7/11-semidefinite
+        meaning: 'the weighted sum of the vectors of the neighbors of the vertex i'
   - latex: 'M_\Delta'
     meaning: 'the symplectic toric manifold that Delzant constructs from the polytope \Delta'
     concept: symplectic-toric-manifold
@@ -20125,6 +20178,46 @@ symbols:
   - latex: '\varphi_\tau'
     meaning: 'the flow of the field -\nabla\Phi_N on E_N'
     volume: G16
+  # F8 Model Theory, Chapter 10
+  - latex: '\operatorname{MR}(.)'
+    meaning: 'the Morley rank of a definable set, and of the type of a tuple a over a set A, as \operatorname{MR}(a/A)'
+    concept: morley-rank
+    volume: F8
+  - latex: '\operatorname{MD}(.)'
+    meaning: 'the Morley degree of a definable set, and of the type of a tuple a over a set A, as \operatorname{MD}(a/A)'
+    concept: morley-degree
+    volume: F8
+  - latex: 'G^\circ'
+    meaning: 'the connected component of a definable group G, the least definable subgroup of finite index'
+    concept: connected-component-of-definable-group
+    volume: F8
+  # F8 Model Theory, Chapter 13
+  - latex: '\mathbb{R}_{\mathrm{an}}'
+    meaning: 'the field \mathbb{R} with all restricted analytic functions'
+    volume: F8
+  - latex: '\mathbb{R}_{\mathrm{exp}}'
+    meaning: 'the field \mathbb{R} with the exponential function'
+    volume: F8
+  - latex: 'X^{\mathrm{alg}}'
+    meaning: 'the algebraic part of X, the union of all infinite connected semialgebraic subsets of X'
+    volume: F8
+  # C7 Combinatorial Optimization, Chapter 11
+  - latex: '\alpha_{\mathrm{GW}}'
+    meaning: 'the constant of Goemans and Williamson, the smallest quotient of the probability that a random plane separates an edge and the number that the program counts'
+    concept: random-hyperplane-rounding
+    volume: C7
+  - latex: '\operatorname{sdp}(.)'
+    meaning: 'the value of the vector program for the largest cut of a graph with weights, as \operatorname{sdp}(G, w)'
+    concept: vector-program
+    volume: C7
+  - latex: 'w_{ij}'
+    meaning: 'the weight of the edge ij of a graph'
+    concept: vector-program
+    volume: C7
+  - latex: '\theta^*'
+    meaning: 'the angle at which the quotient of Goemans and Williamson is smallest, about 133.56 degrees'
+    concept: random-hyperplane-rounding
+    volume: C7
   # N24 Integral Equations, Chapter 9
   - latex: '\mathcal{W}_{.}'
     meaning: 'the functions \alpha + \hat f in \mathcal{W} with f = 0 on the negative half-line, as \mathcal{W}_+, or on the positive half-line, as \mathcal{W}_-'
