@@ -6053,6 +6053,14 @@ Words that need a choice:
 | factor of $N$; factor of a product | nhân tử; thừa số |
 | smooth number; factor base | số trơn; cơ sở nhân tử |
 | union bound | cận hợp |
+| random oracle; the oracle | tiên tri ngẫu nhiên, for the model and its function; máy tiên tri, for the box that answers queries, as in Chapter 4 |
+| RSA mechanism; encapsulation; decapsulation query | cơ chế RSA; bản đóng gói; truy vấn mở gói |
+| padding of RSA; encoding (of a standard); encoded block | phần đệm, as for a block cipher; cách mã hóa dữ liệu (encoding); khối kết quả của cách mã hóa dữ liệu (encoded block). Mã hóa alone is encryption |
+| mask; mask generation function; seed; data block; label | mặt nạ; hàm sinh mặt nạ; hạt giống; khối dữ liệu; nhãn |
+| tight reduction; to lose a square | phép quy dẫn chặt; mất một bình phương |
+| plaintext awareness; partial-domain one-way | tính nhận biết bản rõ; một chiều trên một phần miền. The English stays in brackets at the first place |
+| rail (of a Feistel picture); entry (of a lazy table) | nhánh; ô |
+| fact (of the random oracle model) | sự kiện. Biến cố stays the event of a probability space |
 
 Terms that the plan homes, by chapter:
 
@@ -6073,3 +6081,4 @@ Terms that the plan homes, by chapter:
 | 5 | Wiener's attack; quadratic sieve | tấn công Wiener; sàng bậc hai |
 | 5 | Rabin cryptosystem; Goldwasser-Micali cryptosystem | hệ mật Rabin; hệ mật Goldwasser-Micali |
 | 5 | quadratic residuosity assumption | giả thiết thặng dư bậc hai |
+| 5 | OAEP (optimal asymmetric encryption padding) | OAEP (phần đệm mã hóa bất đối xứng tối ưu) |

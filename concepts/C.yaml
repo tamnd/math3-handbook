@@ -5383,6 +5383,7 @@
     vi: OAEP
   forms:
     en: [optimal asymmetric encryption padding]
+    vi: [phần đệm mã hóa bất đối xứng tối ưu]
   home: C9/05-rsa-encryption/06-rsac-padding
   prerequisites: [rsa-problem, public-key-encryption, random-oracle-model]
 - id: rabin-cryptosystem
