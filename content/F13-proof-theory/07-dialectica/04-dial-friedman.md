@@ -38,9 +38,9 @@ Let $P(\vec{x}, y)$ be a formula without quantifiers. If $\mathsf{HA} \vdash \ne
 :::
 
 ::: proof
-Let $C$ be the formula $\exists y \, P(\vec{x}, y)$ itself. By part 2 of @lem:dial-friedman $\mathsf{HA}$ proves
-$$ \bigl( \exists y \, P(\vec{x}, y) \bigr)^C \rightarrow C , \quad \text{and then} \quad C . $$
-In detail: $(\neg \neg \exists y \, P)^C$ is $\bigl( (\exists y \, P)^C \rightarrow C \bigr) \rightarrow C$. By part 3 $(\exists y \, P)^C$ is equivalent to $\exists y \, (P \vee C)$. Here $y$ is not free in $C$, so $\exists y \, (P \vee C)$ is equivalent to $\exists y \, P \vee C$, which is $C \vee C$. So the premise $(\exists y \, P)^C \rightarrow C$ is derivable, and $C$ follows. The variables $\vec{x}$ stay free all the time. They are parameters.
+Let $C$ be the formula $\exists y \, P(\vec{x}, y)$ itself. The variable $y$ is bound in $C$, so we first write the assumption with another bound variable $z$, as $\neg \neg \exists z \, P(\vec{x}, z)$. By part 2 of @lem:dial-friedman $\mathsf{HA}$ proves the translation
+$$ \bigl( (\exists z \, P(\vec{x}, z))^C \rightarrow C \bigr) \rightarrow C . $$
+We show the premise $(\exists z \, P(\vec{x}, z))^C \rightarrow C$. By part 3 $(\exists z \, P)^C$ is equivalent to $\exists z \, (P \vee C)$. Here $z$ is not free in $C$, so $\exists z \, (P \vee C)$ is equivalent to $\exists z \, P \vee C$. The formula $\exists z \, P$ is $C$ with another name for the bound variable, so we have $C \vee C$, and this implies $C$. So the premise is derivable, and $C$ follows. The variables $\vec{x}$ stay free all the time. They are parameters.
 :::
 
 ::: theorem thm:dial-pi2-conservation (The same $\Pi_2$ sentences) {lean="none: Mathlib has no intuitionistic arithmetic"}
@@ -51,7 +51,7 @@ Let $P(\vec{x}, y)$ be a formula without quantifiers. Then $\mathsf{PA} \vdash \
 One direction holds since $\mathsf{HA}$ is a part of $\mathsf{PA}$. For the other let $\mathsf{PA} \vdash \exists y \, P(\vec{x}, y)$. By @thm:dial-negative $\mathsf{HA}$ proves $\neg \forall y \, \neg P^N$. Now $P^N$ is equivalent to $P$ in $\mathsf{HA}$, since both are formulas without quantifiers and classically equivalent (@lem:dial-decidable). And $\neg \forall y \, \neg P$ implies $\neg \neg \exists y \, P$: if $\neg \exists y \, P$, then $\neg P$ for each $y$. So $\mathsf{HA} \vdash \neg \neg \exists y \, P(\vec{x}, y)$. The rule of Markov gives $\mathsf{HA} \vdash \exists y \, P(\vec{x}, y)$, and we can put the quantifiers $\forall \vec{x}$ in front.
 :::
 
-This keeps the promise of @sec:hilp-relative. The sentences "program $e$ halts on each input" have the form $\forall x \, \exists s \, \mathrm{Run}(\bar{e}, x, s)$. So $\mathsf{PA}$ and $\mathsf{HA}$ have the same provably total functions (@def:ptot-provably-total), and all bounds of Chapter 5 hold for both. All steps change derivations by primitive recursive recipes, so $\mathsf{PRA}$ proves the theorem.
+This keeps the promise of @sec:hilp-relative. The sentences "program $e$ halts on each input" have the form $\forall x \, \exists s \, \mathrm{Run}(\bar{e}, x, s)$. For $\mathsf{HA}$ we use the words *provably total* in the same sense: some program $e$ computes the function, and $\mathsf{HA}$ proves this sentence for $e$. So $\mathsf{PA}$ and $\mathsf{HA}$ have the same provably total functions (@def:ptot-provably-total), and all bounds of Chapter 5 hold for both. All steps change derivations by primitive recursive recipes, so $\mathsf{PRA}$ proves the theorem.
 
 Together with @cor:dial-church-rule we have reached the first goal: from a classical proof of $\forall x \, \exists y \, P(x, y)$ in $\mathsf{PA}$ we get a program that finds $y$ from $x$. Here is the trick at work in a concrete proof (@fig:dial-friedman).
 
@@ -90,5 +90,5 @@ The theorem stops at $\forall \exists$. The formula $\exists s \, \forall t \, \
 
 1. Write out $(\neg \neg (x = 0))^C$ and simplify it with part 3 of @lem:dial-friedman.
 2. Run the program of @ex:dial-divisor for $n = 84$, with the largest divisor each time.
-3. Where does the proof of @thm:dial-markov-rule use that $y$ is not free in $C$?
+3. Where does the proof of @thm:dial-markov-rule use that $z$ is not free in $C$?
 :::

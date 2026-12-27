@@ -6,7 +6,11 @@ Which functions on numbers can be written in System T? The recursor $R_{\mathbb{
 
 ## Each term has a value
 
-Let $t$ be a closed term of type $\mathbb{N}$. By @thm:indt-system-t-sn each sequence of steps from $t$ ends, and it ends at a numeral. To prove this for all $t$ one uses the method of Tait: for each type $\sigma$ one defines what it means that a term of this type is computable. The definition for $\sigma \to \tau$ has a quantifier over all computable terms of type $\sigma$. So the formula gets longer with the type, and no single formula of arithmetic covers all types. But one term $t$ has only finitely many parts, and these have finitely many types. So for one term the method is a proof in $\mathsf{PA}$.
+Let $t$ be a closed term of type $\mathbb{N}$. In this section a *step* is a β-step or a step of the recursor, at any place inside the term. By @thm:indt-system-t-sn each sequence of steps from $t$ ends.
+
+It ends at a numeral. To see this, let $t$ be a closed term of type $\mathbb{N}$ that allows no step. We use induction on $t$. The term $0$ is a numeral, and if $t = S s$, then $s$ is a numeral by the hypothesis. In all other cases $t$ begins with $\lambda y . \, s$ or with $R_\tau \, a \, g \, s$, and arguments may follow. A variable cannot stand at the beginning, since $t$ is closed. After $\lambda y . \, s$ there is an argument, since $t$ has type $\mathbb{N}$, and this allows a β-step. In $R_\tau \, a \, g \, s$ the term $s$ is a numeral by the hypothesis, and this allows a step of the recursor. So these cases do not occur.
+
+To prove that a sequence of steps leads to a numeral for all $t$ one uses the method of Tait: for each type $\sigma$ one defines what it means that a term of this type is computable. The definition for $\sigma \to \tau$ has a quantifier over all computable terms of type $\sigma$. So the formula gets longer with the type, and no single formula of arithmetic covers all types. But one term $t$ has only finitely many parts, and these have finitely many types. So for one term the method is a proof in $\mathsf{PA}$.
 
 ::: lemma lem:dial-computable (One term at a time) {lean="none: Mathlib has no System T"}
 Let $t$ be a closed term of type $\mathbb{N} \to \mathbb{N}$. Then $\mathsf{PA}$ proves the sentence "for each $x$ some sequence of steps leads from $t \, \underline{x}$ to a numeral".
@@ -57,7 +61,7 @@ This proves @thm:indt-system-t-pa, which F7 stated without a proof. There, "prov
 Together with @thm:ptot-classification we now have four descriptions of one class of functions (@fig:dial-system-t). By @cor:ptot-epsilon the function $F_{\varepsilon_0}$ has no term in System T.
 
 ::: figure fig:dial-system-t {fig=f13-dial-system-t width=0.95}
-Four descriptions of the same functions. They are total by a proof in $\mathsf{PA}$, or by one in $\mathsf{HA}$. They have a closed term of System T. They are computable in a time bounded by a function $F_\alpha$ with $\alpha < \varepsilon_0$. Each arrow names the theorem that leads from one to the next.
+Four descriptions of the same functions. They are total by a proof in $\mathsf{PA}$, or by one in $\mathsf{HA}$. They have a closed term of System T. They are computable in a time bounded by a function $F_\alpha$ with $\alpha < \varepsilon_0$. Each arrow says where the step is proved.
 :::
 
 ## All terms at once
@@ -79,7 +83,7 @@ So this is one more true sentence of the form $\forall \exists$ that $\mathsf{PA
 Does the method end with $\mathsf{PA}$? The theory called *analysis* speaks about numbers and about sets of numbers, and it has the comprehension axiom for each formula. One way to write it down is $\mathsf{PA}^\omega$, which is $\mathsf{HA}^\omega$ with classical logic, together with the axiom of choice for numbers $\forall x^{\mathbb{N}} \, \exists y^\sigma \, A(x, y) \rightarrow \exists Y \, \forall x \, A(x, Y x)$. In classical logic this axiom gives comprehension: take for $A(x, y)$ the formula "$y = 0$ if and only if $B(x)$". After the negative translation the axiom of choice is no longer free, since double negations stand inside it. C. Spector found a new recursion that interprets it. *Bar recursion* defines a functional on finite sequences. It continues a sequence as long as a given functional $Y$ has not yet reached its stopping condition, and it assumes that each infinite sequence reaches it.
 
 ::: theorem thm:dial-spector (Spector) {lean="none: stated without proof"}
-Let $A$ be a theorem of $\mathsf{PA}^\omega$ with the axiom of choice for numbers. Then there are closed terms $t$ of System T with bar recursion in all types such that $(A^N)_D(t, x)$ is provable without quantifiers from the equations of these terms.
+Let $A$ be a sentence that $\mathsf{PA}^\omega$ proves with the axiom of choice for numbers. Then there are closed terms $t$ of System T with bar recursion in all types such that $(A^N)_D(t, x)$ is provable in $\mathsf{T}$ with the equations for bar recursion and a weak rule of extensionality.
 :::
 
 We state this theorem without proof and use it nowhere [@spector1962; @kohlenbach2008, Chapter 11]. Bar recursion does not hold in the model of all functions, since a discontinuous $Y$ need not reach its condition. It holds in models of continuous functionals. So the terms of Spector compute, but it is harder to show that they stop. In the language of ordinals, analysis lies beyond $\varepsilon_0$ and beyond the ordinal $\Gamma_0$ of Chapter 11.

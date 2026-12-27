@@ -39,22 +39,7 @@ func Witnesses(d *Deriv, c Context) []*Term {
 func inductionStep(d *Deriv, c Context) (Context, []*Term) {
 	wit, _ := Types(d.End)
 	v := vars("v", wit)
-	return c.with(d.L, hypothesis(d), v), v
-}
-
-// hypothesis is the formula f(x) of an induction, read from f(x + 1).
-func hypothesis(d *Deriv) *Formula { return d.P[1].hyp(d.L) }
-
-func (d *Deriv) hyp(l string) *Formula {
-	if d.Rule == Hyp && d.L == l {
-		return d.End
-	}
-	for _, p := range d.P {
-		if f := p.hyp(l); f != nil {
-			return f
-		}
-	}
-	return nil
+	return c.with(d.L, d.F, v), v
 }
 
 func otherWitnesses(d *Deriv, c Context) []*Term {
@@ -186,7 +171,7 @@ func inductionChallenges(d *Deriv, c Context, y []*Term) map[string][]*Term {
 	in, v := inductionStep(d, c)
 	u := recursion(wit, Witnesses(d.P[0], c), d.X, v, Witnesses(d.P[1], in), d.X)
 	z := vars("y", chal)
-	step := Challenges(d.P[1], in, z)
+	step := without(Challenges(d.P[1], in, z), d.L)
 	names := map[string]bool{}
 	for l := range start {
 		names[l] = true
@@ -194,7 +179,6 @@ func inductionChallenges(d *Deriv, c Context, y []*Term) map[string][]*Term {
 	for l := range step {
 		names[l] = true
 	}
-	delete(names, d.L)
 	out := map[string][]*Term{}
 	for l := range names {
 		_, ts := Types(c[l].F)

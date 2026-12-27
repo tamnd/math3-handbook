@@ -7,7 +7,7 @@ The proof of @thm:dial-soundness is a table with one line for each rule. A progr
 ## The algorithm
 
 ::: algorithm alg:dial-extract (Extraction) {lean="none: the program in examples/F13/extract checks it by tests"}
-Input: a derivation $d$ of $A$ in $\mathsf{HA}^\omega$. Its leaves are assumptions, formulas without quantifiers that $\mathsf{T}$ proves, and formulas $P \vee \neg P$ with $P$ without quantifiers. Output: the terms $t$ with $\mathsf{T} \vdash A_D(t, x)$. Two procedures call each other.
+Input: a derivation $d$ of $A$ in $\mathsf{HA}^\omega$ without the rule for equality. Its leaves are assumptions, formulas without quantifiers that $\mathsf{T}$ proves, and formulas $P \vee \neg P$ with $P$ without quantifiers. Output: the terms $t$ with $\mathsf{T} \vdash A_D(t, x)$. Two procedures call each other.
 
 1. $\mathrm{Witnesses}(d)$ goes from the last rule of $d$ to its premises. It gives the witness $t(\vec{u})$ of the conclusion, as in the proof of @thm:dial-soundness.
 2. $\mathrm{Challenges}(d, y)$ takes a challenge $y$ to the conclusion of $d$ and gives for each open assumption $A_i$ the challenge $s_i(\vec{u}, y)$.
@@ -70,7 +70,7 @@ func merge(c Context, one, two map[string][]*Term) map[string][]*Term {
 }
 ```
 
-The functions that build a derivation compare the formulas at each step, so a wrong use of modus ponens stops the program. They do not check the conditions on variables, and they believe the leaves without quantifiers. The tests evaluate each leaf of our four derivations at 200 random choices of small values. This finds mistakes, but it is no proof in $\mathsf{T}$.
+The program knows the rules for the connectives, for the quantifiers and for induction. It has no rule for equality, and it does not know the three principles of @eq:dial-principles. The functions that build a derivation compare the premises of a rule, and the assumptions that it discharges, with the formulas that the rule needs. So a wrong premise in modus ponens stops the program. Formulas count as the same only up to the names of bound variables, not up to conversion. The functions do not check the conditions on variables, and they believe the leaves without quantifiers. The tests evaluate each leaf of our four derivations at 200 random choices of small values. This finds mistakes, but it is no proof in $\mathsf{T}$.
 
 ## The first proof gives the walk
 
@@ -131,7 +131,7 @@ A sequence that falls from 1 to 0 can fall by $1/10$ at most ten times. So for $
 The sequence $a_n = 1 - n/10$, up to $n = 10$, and the windows from $n$ to $2n + 1$. In the first four windows the sequence falls by $1/10$ or more. The window from 15 to 31 is calm.
 :::
 
-T. Tao called this property *metastability*. The sequence need not have settled forever, but it is calm in a window that is as long as you want. For @eq:dial-cauchy itself there is no computable bound. For the version with windows there is one, and it does not even look at the sequence. It is the term that sits in the classical proof with the smallest value.
+T. Tao called this property *metastability*. The sequence need not have settled forever, but it is calm in a window that is as long as you want.
 
 This is where the planned volume F22, Proof Mining, starts. It reads bounds from proofs in analysis that use limits and compactness.
 

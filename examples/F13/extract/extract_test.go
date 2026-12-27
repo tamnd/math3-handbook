@@ -368,3 +368,45 @@ func TestTerms(t *testing.T) {
 		}
 	}
 }
+
+// Each rule that discharges an assumption stops if the formula is wrong.
+func TestWrongAssumption(t *testing.T) {
+	x, y := newVar("x", Nat), newVar("y", Nat)
+	good, bad := Equal(O, O), Equal(O, S(O))
+	some := Witness(Exists(y, Equal(y, O)), O, ByFact(good))
+	for name, build := range map[string]func(){
+		"suppose":      func() { Suppose("h", good, Assume("h", bad)) },
+		"either left":  func() { Either(Left(ByFact(good), good), "h", Assume("h", bad), "k", ByFact(bad)) },
+		"either right": func() { Either(Left(ByFact(good), good), "h", ByFact(bad), "k", Assume("k", bad)) },
+		"take":         func() { Take(some, x, "h", Assume("h", Equal(x, S(O)))) },
+		"induct":       func() { Induct(Equal(x, O), x, ByFact(good), "h", Assume("h", Equal(S(x), O)), O) },
+	} {
+		func() {
+			defer func() {
+				if recover() == nil {
+					t.Errorf("%s: a wrong assumption is accepted", name)
+				}
+			}()
+			build()
+		}()
+	}
+}
+
+// The same name may stand for an assumption outside and inside an induction,
+// and a step may leave its hypothesis unused.
+func TestNames(t *testing.T) {
+	x, y, k := newVar("x", Nat), newVar("y", Nat), newVar("k", Nat)
+	all := Forall(k, Equal(Ap(f, k), O))
+	three := Equal(Ap(f, Num(3)), O)
+	d := Suppose("ih", all, Induct(three, x, At(Assume("ih", all), Num(3)), "ih", Assume("ih", three), Num(5)))
+	if got := numbers(t, Witnesses(d, nil), (*Env)(nil).With("f", Fun(table(0)))); !slices.Equal(got, []int{3}) {
+		t.Errorf("challenge %v, want 3", got)
+	}
+	some := func(t *Term) *Formula { return Exists(y, Equal(t, y)) }
+	e := Induct(some(x), x, Witness(some(O), O, ByFact(Equal(O, O))), "ih",
+		Witness(some(S(x)), S(x), ByFact(Equal(S(x), S(x)))), Num(5))
+	if got := numbers(t, Witnesses(e, nil), nil); !slices.Equal(got, []int{5}) {
+		t.Errorf("witness %v, want 5", got)
+	}
+	Challenges(e, nil, nil)
+}

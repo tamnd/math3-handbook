@@ -78,6 +78,8 @@ Let $\forall x \, \exists y \, A(x, y)$ be a sentence that $\mathsf{HA}$ proves.
 Let $e$ realize the sentence. For each $n$ the number $c = \varphi_e(n)$ is defined, and $(c)_1$ realizes $A(\bar{n}, \bar{y})$ with $y = (c)_0$. So $f(n) = (\varphi_e(n))_0$ and $g(n) = (\varphi_e(n))_1$ are the functions we want. If $A$ has no quantifiers, then a realized sentence $A(\bar{n}, \bar{y})$ is true. If it were false, then $\mathsf{HA}$ would prove its negation by a computation (@lem:hilp-computes), and the negation would be realized. The two realizers together would give a realizer of $\bot$.
 :::
 
+The rule of Church usually says more: there is a program $e$ such that $\mathsf{HA}$ itself proves that $e$ finds a good $y$ for each $x$. To prove this, one needs a form of realizability with truth, inside $\mathsf{HA}$.
+
 In $\mathsf{PA}$ the statement is false. $\mathsf{PA}$ proves that for each program $e$ there is a $y$ with "$y = 0$ and $e$ halts on $e$, or $y = 1$ and $e$ does not halt on $e$". A computable $f$ for this sentence would decide the halting problem.
 
 ## What Heyting arithmetic does not prove

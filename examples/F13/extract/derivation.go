@@ -33,19 +33,47 @@ const (
 )
 
 // Deriv is a derivation of End. A rule that discharges assumptions has their
-// names in L and M. X is the variable of the rule and T its term.
+// names in L and M. X is the variable of the rule and T its term. F is the
+// induction hypothesis f(x) of an induction.
 type Deriv struct {
 	Rule Rule
 	End  *Formula
 	P    []*Deriv
 	L, M string
 	X, T *Term
+	F    *Formula
 }
 
 func must(ok bool, format string, args ...any) {
 	if !ok {
 		panic(fmt.Sprintf(format, args...))
 	}
+}
+
+// closes says if the rule discharges the name l in its premise i.
+func (d *Deriv) closes(i int, l string) bool {
+	switch d.Rule {
+	case ImpI:
+		return l == d.L
+	case OrE:
+		return i == 1 && l == d.L || i == 2 && l == d.M
+	case ExE, Ind:
+		return i == 1 && l == d.L
+	}
+	return false
+}
+
+// uses says if each open assumption of d with the name l is the formula f.
+func (d *Deriv) uses(l string, f *Formula) bool {
+	if d.Rule == Hyp && d.L == l {
+		return Same(d.End, f)
+	}
+	for i, p := range d.P {
+		if !d.closes(i, l) && !p.uses(l, f) {
+			return false
+		}
+	}
+	return true
 }
 
 // Assume uses the assumption f with the name l.
@@ -87,11 +115,13 @@ func Right(a *Formula, d *Deriv) *Deriv {
 // Either derives C from "A or B", from A with the name l and from B with m.
 func Either(d *Deriv, l string, a *Deriv, m string, b *Deriv) *Deriv {
 	must(d.End.Op == Or && Same(a.End, b.End), "Either: wrong formulas")
+	must(a.uses(l, d.End.A) && b.uses(m, d.End.B), "Either: wrong assumption")
 	return &Deriv{Rule: OrE, P: []*Deriv{d, a, b}, L: l, M: m, End: a.End}
 }
 
 // Suppose derives f -> B from a derivation of B that uses f with the name l.
 func Suppose(l string, f *Formula, d *Deriv) *Deriv {
+	must(d.uses(l, f), "Suppose: wrong assumption")
 	return &Deriv{Rule: ImpI, P: []*Deriv{d}, L: l, End: Then(f, d.End)}
 }
 
@@ -131,6 +161,7 @@ func Witness(f *Formula, t *Term, d *Deriv) *Deriv {
 // uses A(x) with the name l.
 func Take(d *Deriv, x *Term, l string, c *Deriv) *Deriv {
 	must(d.End.Op == Ex, "Take: no existence formula")
+	must(c.uses(l, Subst(d.End.A, d.End.X.Name, x)), "Take: wrong assumption")
 	return &Deriv{Rule: ExE, P: []*Deriv{d, c}, X: x, L: l, End: c.End}
 }
 
@@ -139,7 +170,8 @@ func Take(d *Deriv, x *Term, l string, c *Deriv) *Deriv {
 func Induct(f *Formula, x *Term, zero *Deriv, l string, step *Deriv, t *Term) *Deriv {
 	must(Same(Subst(f, x.Name, O), zero.End), "Induct: wrong start")
 	must(Same(Subst(f, x.Name, S(x)), step.End), "Induct: wrong step")
-	return &Deriv{Rule: Ind, P: []*Deriv{zero, step}, X: x, L: l, T: t, End: Subst(f, x.Name, t)}
+	must(step.uses(l, f), "Induct: wrong assumption")
+	return &Deriv{Rule: Ind, P: []*Deriv{zero, step}, X: x, L: l, T: t, F: f, End: Subst(f, x.Name, t)}
 }
 
 // Leaves collects the facts and the formulas of Cases in a derivation.

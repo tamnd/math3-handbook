@@ -29,7 +29,7 @@ title: Solutions
 
 1. $\bigl( ((x = 0) \vee C) \rightarrow C \bigr) \rightarrow C$. By part 3, for $P = \neg \neg (x = 0)$, this is equivalent to $\neg \neg (x = 0) \vee C$, and so to $x = 0 \vee C$.
 2. The largest divisor of 84 below 84 is 42, then come 21 and 7. The number 7 has no divisor $e$ with $2 \le e < 7$. So the run is $84, 42, 21, 7$.
-3. In the step from $\exists y \, (P \vee C)$ to $\exists y \, P \vee C$. If $y$ were free in $C$, we could not take $C$ out of the quantifier.
+3. In the step from $\exists z \, (P \vee C)$ to $\exists z \, P \vee C$. If $z$ were free in $C$, we could not take $C$ out of the quantifier.
 :::
 
 ::: answer chk:dial-modified
@@ -74,7 +74,7 @@ $(P \vee \neg P)^N$ is $\neg (\neg P \wedge \neg \neg P)$. Assume $\neg P \wedge
 :::
 
 ::: solution exr:dial-swap
-In the sense of Kleene each number of the program $\Lambda a . \, \langle (a)_1, (a)_0 \rangle$ realizes the sentence. If $a$ realizes $A \wedge B$, then $(a)_1$ realizes $B$ and $(a)_0$ realizes $A$.
+In the sense of Kleene the number $\Lambda a . \, \langle (a)_1, (a)_0 \rangle$ realizes the sentence. If $a$ realizes $A \wedge B$, then $(a)_1$ realizes $B$ and $(a)_0$ realizes $A$.
 
 The modified realizers are lists. Let $s$ stand for evidence for $A$ and $t$ for evidence for $B$. The terms are $\lambda s . \lambda t . \, t$ and $\lambda s . \lambda t . \, s$.
 
@@ -135,7 +135,7 @@ We must show in $\mathsf{HA}^\omega$: if $a \mathrel{\mathbf{mr}} A(0)$ and $\fo
 1. Evidence for the premise is a list $Y, T$ such that $\forall x \, \bigl( T x \mathrel{\mathbf{mr}} A(x, Y x) \bigr)$. Evidence for the conclusion is a function $Y'$ together with evidence $T'$ for $\forall x \, A(x, Y' x)$, and this means $\forall x \, \bigl( T' x \mathrel{\mathbf{mr}} A(x, Y' x) \bigr)$. So $Y' = Y$ and $T' = T$ are right.
 2. Let $a$ realize $\forall x \, \exists y \, A(x, y)$. Then $\varphi_a(x)$ is defined for each $x$, its first part $y$ is a number, and its second part realizes $A(\bar{x}, \bar{y})$. Let $e = \Lambda x . \, (\varphi_a(x))_0$. It can be computed from $a$. Program $e$ halts on each $x$. So a search finds the code $s(x)$ of its run, and $U(s(x)) = (\varphi_a(x))_0$. The number 0 realizes the true equation $\mathrm{Run}(e, x, s(x))$. So the number
 $$ \bigl\langle e , \ \Lambda x . \, \langle s(x), \langle 0, (\varphi_a(x))_1 \rangle \rangle \bigr\rangle $$
-realizes the conclusion, and it can be computed from $a$.
+realizes the conclusion, and it can be computed from $a$. For an instance with parameters put $\Lambda$ for the parameters in front.
 
 3. If $\mathsf{HA}$ with finitely many sentences of the scheme proved $\bot$, then @thm:dial-realizability would give a realizer of $\bot$ from their realizers. In $\mathsf{PA}$ let $A(x, y)$ be the formula "$y = 0$ and $x$ halts on $x$, or $y = 1$ and $x$ does not halt on $x$". $\mathsf{PA}$ proves $\forall x \, \exists y \, A(x, y)$. With the thesis there would be a program that decides the halting problem. The proof of @thm:halt-halting refutes this, and it can be written down in $\mathsf{PA}$.
 :::
@@ -170,7 +170,7 @@ By @thm:dial-realizability some number $e$ realizes $A \vee B$, and the proof co
 ::: solution exr:dial-friedman-limit
 
 1. Assume $\neg B(e)$. If $\mathrm{Run}(e, e, s)$ held for some $s$, then $y = s$ would satisfy $\forall z \, P$, and $B(e)$ would follow. So $\neg \mathrm{Run}(e, e, s)$ for each $s$. But then $P$ holds for $y = 0$ and each $z$, since its premise is false. So $B(e)$ again, a contradiction.
-2. By @lem:dial-friedman $\mathsf{HA}$ proves $(\neg \neg B)^C$, and this is $(B^C \rightarrow C) \rightarrow C$. We would need the implication $B^C \rightarrow C$. By part 3 of the lemma $B^C$ is equivalent to $\exists y \, \forall z \, (P \vee C)$. So the implication needed is $\exists y \, \forall z \, (P \vee C) \rightarrow C$.
+2. By @lem:dial-friedman $\mathsf{HA}$ proves $(\neg \neg B)^C$, and this is $(B^C \rightarrow C) \rightarrow C$. We would need the implication $B^C \rightarrow C$. By part 3 of the lemma $B^C$ is equivalent to $\exists y \, \forall z \, (P \vee C)$, up to the names of the bound variables. So the implication needed is $\exists y \, \forall z \, (P \vee C) \rightarrow C$.
 3. If $\mathsf{HA}$ proved this implication, then it would prove $C = B(e)$ and then $\forall e \, B(e)$. By @cor:dial-church-rule there would be a computable function $f$ such that $\forall z \, (\mathrm{Run}(\bar{e}, \bar{e}, z) \rightarrow \mathrm{Run}(\bar{e}, \bar{e}, \overline{f(e)}))$ is realized for each $e$. For each $z$ the formula under $\forall z$ has no quantifiers and is realized, so it is true. Then $e$ halts on $e$ if and only if $\mathrm{Run}(e, e, f(e))$, and we could decide the halting problem.
 
 For one quantifier we went from $\exists y \, (P \vee C)$ to $\exists y \, P \vee C$. This is correct in intuitionistic logic. Now we would have to go from $\forall z \, (P \vee C)$ to $\forall z \, P \vee C$. A proof of the first formula may choose $P$ for some $z$ and $C$ for others, and it does not know in advance if $C$ will ever be chosen. In classical logic one asks "is there a $z$ with $\neg P$?", and this question has no computable answer.
