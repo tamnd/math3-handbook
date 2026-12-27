@@ -17117,13 +17117,19 @@ symbols:
     concept: digital-signature
     volume: C9
   - latex: 'pk'
-    meaning: the public key of a signature scheme or of a public-key scheme
-    concept: digital-signature
+    meaning: the public key of a public-key encryption scheme
+    concept: public-key-encryption
     volume: C9
+    local:
+      - scope: C9/08-digital-signatures
+        meaning: the public key of a signature scheme
   - latex: 'sk'
-    meaning: the secret key of a signature scheme or of a public-key scheme
-    concept: digital-signature
+    meaning: the secret key of a public-key encryption scheme
+    concept: public-key-encryption
     volume: C9
+    local:
+      - scope: C9/08-digital-signatures
+        meaning: the secret key of a signature scheme
   - latex: '\mathsf{Forge}'
     meaning: the game of forgery under chosen messages
     concept: digital-signature
