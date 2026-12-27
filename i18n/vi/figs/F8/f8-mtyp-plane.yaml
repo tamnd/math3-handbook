@@ -1,0 +1,5 @@
+# The labels of figs/F8/f8-mtyp-plane.py in Vietnamese.
+'generic type': 'kiểu tổng quát'
+'of the plane': 'của mặt phẳng'
+alt:
+  f8-mtyp-plane: "Hai trục tọa độ với parabol y = x bình phương. Một chấm đặc tại (2, 1), nằm ngoài parabol và có nhãn (a, b), biểu diễn một kiểu được thực hiện. Một chấm rỗng trên parabol có nhãn (t, t bình phương), là kiểu tổng quát của đường cong. Dòng chữ giữa trục y và nhánh bên phải chỉ kiểu tổng quát của mặt phẳng, kiểu này không nằm trên đường cong nào."

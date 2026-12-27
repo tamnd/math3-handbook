@@ -1,0 +1,5 @@
+# The labels of figs/F8/f8-acfm-nullstellensatz.py in Vietnamese.
+'a zero of $I$': 'một không điểm của $I$'
+'a common zero exists': '\shortstack{tồn tại một\\không điểm chung}'
+alt:
+  f8-acfm-nullstellensatz: "Ba khung lồng nhau: K nằm trong K[x]/m, và K[x]/m nằm trong L. Điểm xi, là bộ các lớp của các biến, nằm trong khung ở giữa và là một không điểm của I. Một mũi tên đi từ L trở về K với dòng chữ: tồn tại một không điểm chung."

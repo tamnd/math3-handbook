@@ -1,0 +1,3 @@
+# The alt text of figs/F8/f8-mtyp-discrete.py in Vietnamese.
+alt:
+  f8-mtyp-discrete: "Năm đoạn thẳng nằm ngang ngắn xếp thành một hàng, mỗi đoạn có năm chấm cách đều nhau và hai đầu kéo dài bằng nét đứt. Bên dưới là các nhãn q = -1, -1/2, 0, 1/2 và 1. Dấu ba chấm giữa các đoạn và ở hai đầu của hàng biểu diễn những bản sao khác. Chấm đầu, chấm cuối và chấm giữa của bản sao ở giữa có nhãn lần lượt là (0, -2), (0, 2) và (0, 0)."

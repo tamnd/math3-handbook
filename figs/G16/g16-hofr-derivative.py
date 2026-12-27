@@ -38,7 +38,7 @@ for x in g:
             assert np.linalg.det(A @ J) > 0.7
 
 ALT = ("Two panels. In the first, a solid blue slanted ellipse, the image of the circle under A, and three dashed "
-       "closed curves around it. The dashed curve for lambda = 1 is pushed far to one side, and the curves for one "
+       "closed curves. The dashed curve for lambda = 1 is pushed far to one side, and the curves for one "
        "half and one eighth come closer and closer to the solid ellipse. In the second, two dashed slanted ellipses, "
        "one inside the other, and between them a solid orange closed curve with small waves.")
 

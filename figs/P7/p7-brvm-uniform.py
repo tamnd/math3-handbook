@@ -37,8 +37,6 @@ def gap(n):
 
 
 assert gap(100) < gap(10)
-GAPS = (second(10)(0), second(100)(0))
-print("gamma prior at t = 0:", GAPS)
 
 ALT = ("Two panels with three falling curves on the range from 0 to 5. The solid and the dashed curve start at 1.11 and nearly agree. The dotted curve of "
        "the gamma prior starts lower. (a) For n = 10 it is nearly flat at first and much higher on the right. (b) For n = 100 it is near the others.")

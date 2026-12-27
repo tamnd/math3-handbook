@@ -216,7 +216,7 @@ level: graduate
 prereqs: [F2, F3, A5]
 pages: 450
 msc: [03C]
-status: writing
+status: review
 ```
 
 **Why read it.** Model theory studies the sets that a first-order formula can define, and from that it proves theorems in algebra and geometry: an injective polynomial map from $\mathbb{C}^n$ to itself is onto, and every first-order fact about $\mathbb{C}$ is true in algebraically closed fields of large characteristic. It opens the research fields F18 and F19.
