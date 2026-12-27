@@ -619,6 +619,9 @@ symbols:
         meaning: the dimension of a scheme
       - scope: F14/06-rigid-categories
         meaning: 'the dimension of an object of a spherical category, the trace of its identity'
+      - scope: F8/10-morley-rank
+        meaning: 'the size of a basis of a set B in a pregeometry, and the dimension of a tuple b over a set A, as \dim(b/A)'
+        concept: pregeometry
   - latex: '[.]_{\mathcal{.}\mathcal{.}}'
     meaning: the matrix of a linear map T in the basis B of its domain and the basis C of its target, as [T]_{\mathcal{C}\mathcal{B}}
     concept: matrix-of-map
@@ -5358,6 +5361,9 @@ symbols:
         meaning: the closure of the graph G
       - scope: F8/01-structures-theories
         meaning: 'one of the two closures dcl and acl of a set in a structure'
+      - scope: F8/10-morley-rank
+        meaning: 'the closure of a set B in a pregeometry, and the closure of A \cup B, as \operatorname{cl}_A(B)'
+        concept: pregeometry
   - latex: 'C_G(.)'
     meaning: the centralizer of an element x in G
     concept: centralizer
@@ -20066,6 +20072,19 @@ symbols:
   - latex: '\varphi_\tau'
     meaning: 'the flow of the field -\nabla\Phi_N on E_N'
     volume: G16
+  # F8 Model Theory, Chapter 10
+  - latex: '\operatorname{MR}(.)'
+    meaning: 'the Morley rank of a definable set, and of the type of a tuple a over a set A, as \operatorname{MR}(a/A)'
+    concept: morley-rank
+    volume: F8
+  - latex: '\operatorname{MD}(.)'
+    meaning: 'the Morley degree of a definable set, and of the type of a tuple a over a set A, as \operatorname{MD}(a/A)'
+    concept: morley-degree
+    volume: F8
+  - latex: 'G^\circ'
+    meaning: 'the connected component of a definable group G, the least definable subgroup of finite index'
+    concept: connected-component-of-definable-group
+    volume: F8
   # F8 Model Theory, Chapter 13
   - latex: '\mathbb{R}_{\mathrm{an}}'
     meaning: 'the field \mathbb{R} with all restricted analytic functions'
