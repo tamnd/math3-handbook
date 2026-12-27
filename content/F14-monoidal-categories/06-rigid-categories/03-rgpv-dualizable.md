@@ -54,7 +54,7 @@ Let $X = \{2, 3\}$, $Y = \{4, 6\}$ and let $S$ be the relation "divides", $S = \
 ## Functors
 
 ::: example ex:rgpv-endofunctors (A dual functor is an adjoint)
-In the category of functors $\mathcal{D} \to \mathcal{D}$ with $F \otimes G = F \circ G$ a left dual of $F$ is a functor $F^*$ with $\operatorname{ev} \colon F^* F \Rightarrow 1$ and $\operatorname{coev} \colon 1 \Rightarrow F F^*$. The zigzag equations are @eq:strd-zigzag for $L = F^*$ and $R = F$. So a left dual of $F$ is a left adjoint of $F$, and a right dual of $F$ is a right adjoint.
+In the category of functors $\mathcal{D} \to \mathcal{D}$ with $F \otimes G = F \circ G$ a left dual of $F$ is a functor $F^*$ with $\operatorname{ev} \colon F^* F \Rightarrow 1$ and $\operatorname{coev} \colon 1 \Rightarrow F F^*$. The zigzag equations are the triangle identities of @thm:adj-unit-counit for the functors $F^*$ and $F$. So a left dual of $F$ is a left adjoint of $F$, and a right dual of $F$ is a right adjoint.
 
 Take the functor $F = A \times -$ on $\mathsf{Set}$. It has the right adjoint $\operatorname{Map}(A, -)$. If $A$ does not have exactly one element, then $F(\{\ast\}) \cong A$ is not a terminal set, so $F$ does not preserve limits and has no left adjoint (@thm:adj-preserves-limits). In this category an object can have a right dual without a left dual.
 :::

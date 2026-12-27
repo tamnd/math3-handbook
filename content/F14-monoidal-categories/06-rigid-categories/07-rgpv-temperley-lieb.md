@@ -93,7 +93,7 @@ This is a multiple of $1$ only for $A^4 = 1$. So for other $A$ the full twist on
 
 A program stores a matching as the list of partners of its points. The product follows the strands through the middle points and counts the circles.
 
-```go file=examples/F14/matchings/matchings.go region=MUL
+```go file=examples/F14/matchings/matchings.go region=mul
 ```
 
 ::: check chk:rgpv-temperley-lieb
