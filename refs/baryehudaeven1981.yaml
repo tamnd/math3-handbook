@@ -1,0 +1,12 @@
+key: baryehudaeven1981
+type: article
+authors: [Reuven Bar-Yehuda, Shimon Even]
+title: "A linear-time approximation algorithm for the weighted vertex cover problem"
+journal: Journal of Algorithms
+volume: 2
+number: 2
+year: 1981
+pages: 198-203
+doi: 10.1016/0196-6774(81)90020-1
+open: false
+note: "An algorithm for the vertex cover problem with weights that works in linear time and has ratio 2."

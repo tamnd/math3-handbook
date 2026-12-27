@@ -1,0 +1,12 @@
+key: weidemantrefethen2007
+type: article
+authors: [J. A. C. Weideman, L. N. Trefethen]
+title: Parabolic and hyperbolic contours for computing the Bromwich integral
+journal: Mathematics of Computation
+volume: 76
+number: 259
+year: 2007
+pages: 1341-1356
+doi: 10.1090/S0025-5718-07-01945-X
+open: true
+note: Finds the best parameters of a parabola and of a hyperbola for the trapezoidal rule, for transforms with singularities on the negative real axis.

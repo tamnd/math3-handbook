@@ -1,0 +1,5 @@
+# The labels of figs/N24/n24-plem-triangle.py in Vietnamese.
+'(a)~first over $\tau_1$': '(a)~theo $\tau_1$ trước'
+'(b)~first over $\tau$': '(b)~theo $\tau$ trước'
+alt:
+  n24-plem-triangle: "Hai hình vẽ của một hình vuông quanh điểm (t, t), mỗi hình có đường thẳng đứng tau = t và đường chéo tau_1 = tau. Trong hình bên trái, một đường thẳng đứng nét đậm bị ngắt ở chỗ nó gặp đường chéo. Trong hình bên phải, một đường nằm ngang nét đậm bị ngắt ở hai chỗ: tại đường thẳng tau = t và tại đường chéo."

@@ -1,0 +1,11 @@
+key: openai2026cc
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Symplectic Ball Packings in Higher Dimensions
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/tree/main/preprints/Symplectic-Ball-Packings-in-Higher-Dimensions-September-23-2026
+open: true
+note: Claims that in dimension six and more the volume bound and the bound for two balls decide which finite sets of disjoint balls fit into a ball. Not refereed.

@@ -1,0 +1,9 @@
+title: "Làm tròn nghiệm quy hoạch tuyến tính và phương pháp gốc-đối ngẫu"
+budget: 38
+concepts: [half-integrality, set-cover-problem, dual-fitting, randomized-rounding, maximum-satisfiability, primal-dual-method, steiner-tree, steiner-forest, facility-location-problem]
+figures: [c7-lpro-opening, c7-lpro-halves, c7-lpro-greedy, c7-lpro-coins, c7-lpro-price, c7-lpro-moats, c7-lpro-degrees, c7-lpro-facility, c7-lpro-jobs]
+sources: [agrawalkleinravi1995, ahmadi2025, baryehudaeven1981, byrka2013, chlebikchlebikova2008, chudakshmoys2003, chvatal1979, dinursafra2005, dinursteurer2014, goemanswilliamson1994, goemanswilliamson1995a, gonzalez1985, guhakhuller1999, hajiaghayi2026, hajiaghayimahdian2026, hastad2001, hochbaum1982, jain2001, jainvazirani2001, johnson1974, khotminzersafra2023, khotregev2008, lauravisingh2011, lenstrashmoystardos1990, li2013, lizeng2026, lovasz1975b, mathlib2026, nemhausertrotter1975, openai2026az, openai2026median, raghavan1988, raghavanthompson1987, vazirani2001, williamsonshmoys2011]
+source: content/C7-combinatorial-optimization/10-lp-rounding/chapter.yaml
+source_hash: "ce496161"
+translator: agent
+reviewed_by: ""

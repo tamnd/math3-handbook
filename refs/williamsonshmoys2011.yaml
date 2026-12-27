@@ -1,0 +1,10 @@
+key: williamsonshmoys2011
+type: book
+authors: [David P. Williamson, David B. Shmoys]
+title: "The Design of Approximation Algorithms"
+publisher: Cambridge University Press
+year: 2011
+isbn: 978-0-521-19527-0
+doi: 10.1017/CBO9780511921735
+open: false
+note: "A textbook on approximation algorithms with the methods of rounding and the primal-dual method."
