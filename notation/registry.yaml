@@ -343,6 +343,8 @@ symbols:
         meaning: 'the predicate for the classes of E in the language of \mathfrak{M}^{\mathrm{eq}}, as P_E'
       - scope: N24/04-abel-radon
         meaning: 'the projection onto the step functions with N equal steps on (0, 1), as P_N'
+      - scope: F14/11-tannakian-categories
+        meaning: 'the smallest subobject of X^n whose space contains the identity of \omega(X), as P_X, a projective generator of \langle X \rangle'
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -447,6 +449,8 @@ symbols:
         meaning: 'the constant of the theorem of Siegel, which the proof does not compute'
       - scope: D14/06-circuits
         meaning: 'the value of the output of the circuit C for the word x, as C(x)'
+      - scope: F14/11-tannakian-categories
+        meaning: 'the span of the matrix coefficients of a representation V in the algebra of functions, as C(V)'
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -524,6 +528,8 @@ symbols:
         meaning: 'the number of lists of S gates for n inputs, as N(n, S)'
       - scope: N24/03-hilbert-schmidt-kernels
         meaning: 'the null space of an integral operator K, as N(K)'
+      - scope: F13
+        meaning: 'the norm of a code alpha, the number of its signs omega, as N(\alpha)'
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -555,6 +561,8 @@ symbols:
         meaning: 'the gate that gives 1 if exactly one of its two bits is 1'
       - scope: F14/04-hopf-algebras
         meaning: 'the sum of two maps in the category Ord of finite ordered sets, its tensor product'
+      - scope: F13
+        meaning: 'the natural sum of the codes alpha and beta, all terms of both in falling order'
   - latex: '\mathbb{F}_2'
     meaning: the field with the two elements 0 and 1, where 1 + 1 = 0
     concept: field
@@ -1626,6 +1634,8 @@ symbols:
         meaning: the exponent pi/omega of the corner function in a sector with the angle omega
       - scope: N13/12-kakeya
         meaning: the ratio of the heart to the triangle in one step of the tree of Perron
+      - scope: G16/06-reduction
+        meaning: 'a connection form on a manifold with a free circle action, an invariant 1-form that is 1 on the field of the action'
 
   # S22 Chapter 11
 
@@ -1794,6 +1804,8 @@ symbols:
         meaning: 'the unit direction of a path at a saddle point'
       - scope: F14/10-tannaka-finite-groups
         meaning: 'the forgetful functor from the representations of a finite group, or from the modules over an algebra, to vector spaces'
+      - scope: F14/11-tannakian-categories
+        meaning: 'the fibre functor, or the exact faithful functor to vector spaces; \omega_R is \omega with values tensored with R'
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -3730,6 +3742,8 @@ symbols:
         meaning: 'the class of (u^2 - 1)/8 modulo 2 for a unit u of Z_2, as o(u)'
       - scope: T5/11-hilbert-symbol
         meaning: the class of (u^2 - 1)/8 modulo 2 for a unit u of Z_2, as o(u)
+      - scope: F13
+        meaning: 'the ordinal that is the value of the expression a, as o(a)'
   - latex: 'O(.)'
     meaning: a function that is at most a constant times g near a point, as f(x) = O(g(x)) for x \to a
     concept: little-o-at-point
@@ -5020,6 +5034,8 @@ symbols:
     local:
       - scope: T3/07-explicit-formula
         meaning: the distance from x to the nearest prime power other than x
+      - scope: F14/11-tannakian-categories
+        meaning: 'the full subcategory of the subquotients of the finite sums X^m of an object X, as \langle X \rangle'
   - latex: 'n\mathbb{Z}'
     meaning: the multiples of n, a subgroup of the integers
     volume: A3
@@ -6205,6 +6221,8 @@ symbols:
       - scope: G16/05-moment-maps
         meaning: 'the function \langle \mu, \xi \rangle for a moment map \mu, a Hamiltonian of the field \xi_M, as \mu_\xi'
         concept: moment-map
+      - scope: F14/11-tannakian-categories
+        meaning: 'the group scheme of the n-th roots of unity, as \mu_n, with the points r in R with r^n = 1'
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -6799,6 +6817,8 @@ symbols:
         meaning: 'an element of order 3 in \mathbb{F}_p'
       - scope: C9/11-post-quantum
         meaning: 'the bound of the shift c s in the rejection step of ML-DSA'
+      - scope: G16/06-reduction
+        meaning: 'the curvature form of a connection form \alpha, the 2-form on the base whose pullback is d\alpha'
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -7369,6 +7389,8 @@ symbols:
       - scope: N24/02-fredholm-determinant
         meaning: 'the Fredholm determinant D(\lambda) of a kernel, and with three arguments its first minor D(x, y; \lambda)'
         concept: fredholm-determinant
+      - scope: F14/11-tannakian-categories
+        meaning: 'the diagonalizable group scheme of an abelian group \Gamma, as D(\Gamma), with the points \operatorname{Hom}(\Gamma, R^\times)'
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -7499,6 +7521,8 @@ symbols:
         meaning: a triangulated category
       - scope: A10/12-derived-categories
         meaning: 'a triangulated category'
+      - scope: F14/11-tannakian-categories
+        meaning: 'the category of the graded complex spaces with a semilinear map J with J^2 = (-1)^n in degree n'
   - latex: '\mathbb{R}_{\ell}'
     meaning: the Sorgenfrey line, the real line with the half-open intervals [a, b) as a basis
     concept: sorgenfrey-line
@@ -9335,6 +9359,8 @@ symbols:
         meaning: the kernel of the Frobenius map of the additive group scheme where p = 0, as alpha_p
       - scope: G16/04-lagrangian-submanifolds
         meaning: 'the closed 1-form that belongs to a symplectomorphism \psi near the identity, as \alpha_\psi'
+      - scope: F14/11-tannakian-categories
+        meaning: 'the group scheme \alpha_p of the r in R with r^p = 0, under addition, in characteristic p; \alpha, \beta are also elements of a group of degrees'
   # F6 Category Theory, Chapter 11
   - latex: '\operatorname{Lan}_{.} .'
     meaning: the left Kan extension of a functor F along a functor K
@@ -11176,6 +11202,9 @@ symbols:
     meaning: the open unit ball of a normed space X, the x with ||x|| < 1
     concept: open-ball
     volume: N7
+    local:
+      - scope: F14/11-tannakian-categories
+        meaning: 'the coalgebra that is dual to the algebra A_X of the natural endomorphisms of \omega on \langle X \rangle'
   - latex: 'C_{2\pi}'
     meaning: the space of the continuous functions f on [-pi, pi] with f(-pi) = f(pi), with the max norm
     concept: continuous-function
@@ -14887,6 +14916,8 @@ symbols:
         meaning: 'the twisting sheaf on projective space over any ring'
       - scope: G13/09-line-bundles-and-divisors
         meaning: the twisting sheaf on projective space, or the sheaf p^*O(a) \otimes q^*O(b) on a product of projective spaces, as O(a, b)
+      - scope: F14/11-tannakian-categories
+        meaning: 'the algebra of functions on an affine group scheme G, as \mathcal{O}(G), a commutative Hopf algebra'
   - latex: '\operatorname{Pic}(.)'
     meaning: the Picard group of a variety, the classes of its line bundles
     concept: picard-group-variety
@@ -16271,10 +16302,16 @@ symbols:
     meaning: the additive group scheme, whose points in a ring A are the elements of A
     concept: group-scheme
     volume: G13
+    local:
+      - scope: F14/11-tannakian-categories
+        meaning: 'the additive group over a field K, with the points R under addition for each commutative algebra R'
   - latex: '\mathbb{G}_m'
     meaning: the multiplicative group scheme, whose points in a ring A are the units of A
     concept: group-scheme
     volume: G13
+    local:
+      - scope: F14/11-tannakian-categories
+        meaning: 'the multiplicative group over a field K, with the points R^\times for each commutative algebra R'
   - latex: '\operatorname{GL}_n'
     meaning: the group scheme of the invertible matrices of size n
     concept: group-scheme
@@ -17068,6 +17105,9 @@ symbols:
   - latex: '\# .'
     meaning: the Ackermann number of a hereditarily finite set x, as \#x
     volume: F9
+    local:
+      - scope: F13
+        meaning: 'the number of the expression a, as \# a'
   - latex: '\Diamond'
     meaning: the diamond principle, one sequence of guesses catches each subset of \omega_1 on a stationary set
     concept: diamond-principle
@@ -18623,6 +18663,22 @@ symbols:
     meaning: 'the Skolemization of a theory T, with Skolem function symbols and their axioms'
     concept: skolemization
     volume: F13
+  # F13 Proof Theory, Chapter 3
+  - latex: '\lambda[n]'
+    meaning: 'the member at the place n of the fundamental sequence of a limit \lambda'
+    concept: fundamental-sequence
+    volume: F13
+  - latex: '\mathrm{Prog}(A)'
+    meaning: 'the formula that says that A is progressive: if A holds below x, then it holds at x'
+    concept: transfinite-induction-schema
+    volume: F13
+  - latex: '\mathrm{TI}(\alpha, A)'
+    meaning: 'transfinite induction up to the code \alpha for the formula A'
+    concept: transfinite-induction-schema
+    volume: F13
+  - latex: '<_{\mathrm{m}}'
+    meaning: 'the multiset order, one or more moves that replace an element by finitely many smaller elements'
+    volume: F13
   # F8 Model Theory, Chapter 2
   - latex: '[X]^k'
     meaning: 'the set of the subsets of a set X with exactly k elements'
@@ -18735,6 +18791,9 @@ symbols:
     meaning: 'the group of the tensor automorphisms of a strong monoidal functor F, as \operatorname{Aut}^{\otimes}(F)'
     concept: tensor-automorphism
     volume: F14
+    local:
+      - scope: F14/11-tannakian-categories
+        meaning: 'the functor that sends a commutative algebra R to the group of the monoidal automorphisms of the fibre functor \omega over R, as \operatorname{Aut}^{\otimes}(\omega)'
   - latex: 'c_\xi'
     meaning: 'the coefficient map of a linear form \xi on a representation, v \mapsto (x \mapsto \xi(xv))'
     volume: F14
@@ -18749,3 +18808,29 @@ symbols:
   - latex: '\mathcal{L}^+'
     meaning: 'the language \mathcal{L} with a new predicate for each formula'
     volume: F8
+  # G16 Symplectic Geometry, Chapter 6
+  - latex: 'P/G'
+    meaning: 'the space of the orbits of an action of a group G on a manifold P'
+    volume: G16
+  - latex: 'M//G'
+    meaning: 'the reduced space \mu^{-1}(0)/G of a manifold M with a moment map \mu of the group G'
+    concept: reduced-phase-space
+    volume: G16
+  - latex: 'M//_cG'
+    meaning: 'the reduced space \mu^{-1}(c)/G at a level c that the coadjoint action fixes'
+    concept: reduced-phase-space
+    volume: G16
+  - latex: '\mathcal{O}^-'
+    meaning: 'a coadjoint orbit \mathcal{O} with the opposite symplectic form -\omega_{\mathcal{O}}'
+    volume: G16
+  - latex: 'M_{\geq c}'
+    meaning: 'the symplectic cut of M at c, which keeps the part \mu > c and adds the reduced space at c'
+    concept: symplectic-cut
+    volume: G16
+  # F14 Monoidal Categories, Chapter 11
+  - latex: '\mathsf{CAlg}_{.}'
+    meaning: 'the category of the commutative algebras over a field K and their homomorphisms, as \mathsf{CAlg}_K'
+    volume: F14
+  - latex: 'A_X'
+    meaning: 'the algebra of the natural endomorphisms of the functor \omega on the subcategory \langle X \rangle'
+    volume: F14
