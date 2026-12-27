@@ -29,7 +29,7 @@ Let $C$ be a coisotropic submanifold of codimension $r$ in $(M, \omega)$. Let $\
 ::: proof
 The fibers are the leaves, so the kernel of $d\rho_x$ is $K_x$. As $d\rho_x$ is onto, there is at most one form $\omega_B$.
 
-*Existence near a point of $C$.* By the local form of a submersion (@cor:sie-local-forms), each point of $C$ has a neighborhood $W$ with coordinates $(u, y)$ in which $\rho$ is $(u, y) \mapsto u$ and $y$ runs through a ball. The fields $\partial_{y_j}$ lie in $K$, so $i_{\partial_{y_j}}\omega_C = 0$. By Cartan's formula (@thm:dfm-cartan)
+*Existence near a point of $C$.* We use the local form of a submersion (@cor:sie-local-forms). Each point of $C$ has a neighborhood $W$ with coordinates $(u, y)$ in which $\rho$ is $(u, y) \mapsto u$ and $y$ runs through a ball. The fields $\partial_{y_j}$ lie in $K$, so $i_{\partial_{y_j}}\omega_C = 0$. By Cartan's formula (@thm:dfm-cartan)
 $$ \mathcal{L}_{\partial_{y_j}}\omega_C = d\,i_{\partial_{y_j}}\omega_C + i_{\partial_{y_j}}d\omega_C = 0 . $$ {#eq:redu-lie-leaf}
 So $\omega_C$ contains no $dy_j$, and its coefficients do not depend on $y$. It is the pullback of a form $\beta_W$ on the open set $\rho(W)$.
 
