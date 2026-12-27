@@ -1444,6 +1444,8 @@ symbols:
         concept: singular-cauchy-operator
       - scope: N24/09-wiener-hopf
         meaning: 'the Wiener-Hopf operator W_t with the symbol t = (\omega - i)/(\omega + i); S'' is W_{1/t}'
+      - scope: C7/12-travelling-salesman
+        meaning: 'the set of the vertices with an odd degree in a cheapest spanning tree T'
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -2760,6 +2762,8 @@ symbols:
       - scope: G16/11-capacities-hofer
         meaning: 'the Hofer length of a Hamiltonian H, the integral of \operatorname{osc} H_t over [0, 1], as L(H)'
         concept: hofer-norm
+      - scope: C7/12-travelling-salesman
+        meaning: 'the bound of a cheapest one-tree for the prices p of the vertices, as L(p)'
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -3394,6 +3398,8 @@ symbols:
       - scope: C7
         meaning: 'a feasible potential, a function on the vertices of a digraph with \pi(w) - \pi(v) \le c(a) for each arc a = (v, w)'
         concept: feasible-potential
+      - scope: A15/03-schur-zassenhaus-hall
+        meaning: 'a set of primes; \pi'' is the set of all other primes'
   - latex: '\tan .'
     meaning: the tangent, sin x / cos x
     concept: tangent-function
@@ -3822,6 +3828,8 @@ symbols:
       - scope: N24/07-singular-equations
         meaning: 'the logarithmic capacity of a closed curve \Gamma, as c(\Gamma)'
         concept: logarithmic-capacity
+      - scope: C7/12-travelling-salesman
+        meaning: 'the cost of a pair uv of vertices, with the triangle inequality, as c(uv), and the cost of a set of edges'
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -4442,6 +4450,8 @@ symbols:
       - scope: G16/11-capacities-hofer
         meaning: 'the Hofer distance of two Hamiltonian maps, d(\varphi, \psi) = \lVert \varphi^{-1}\psi \rVert'
         concept: hofer-metric
+      - scope: A15/03-schur-zassenhaus-hall
+        meaning: 'the product of the quotients st^{-1} for two transversals S and T of a normal abelian subgroup, as d(S, T)'
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -5453,6 +5463,9 @@ symbols:
     meaning: the centralizer of an element x in G
     concept: centralizer
     volume: A3
+    local:
+      - scope: A15/03-schur-zassenhaus-hall
+        meaning: 'the subgroup C_G(A) of the elements of G that a group A of automorphisms fixes'
   - latex: 'N_G(.)'
     meaning: the normalizer of a subgroup H in G
     concept: normalizer
@@ -7285,6 +7298,8 @@ symbols:
         concept: finite-hilbert-transform
       - scope: N24/08-riemann-hilbert
         meaning: 'the operator F \mapsto -P_-(\Delta F) on the matrix functions on the circle'
+      - scope: C7/12-travelling-salesman
+        meaning: 'a cheapest spanning tree'
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -12305,6 +12320,8 @@ symbols:
         concept: weierstrass-polynomial
       - scope: C7/11-semidefinite
         meaning: 'the sum of all weights of a graph'
+      - scope: C7/12-travelling-salesman
+        meaning: 'the set of the vertices with a wrong parity for a path'
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -12677,6 +12694,8 @@ symbols:
         meaning: 'the diffusion matrix \sigma\sigma^{\mathsf T} of a stochastic differential equation, as a(x)'
       - scope: N23/03-summability
         meaning: 'the entire function \sum a_n t^n/n! of Borel''s method for a series with the terms a_n, as a(t)'
+      - scope: A15/03-schur-zassenhaus-hall
+        meaning: 'the image a(g) of g in G under the automorphism that belongs to a in A'
   - latex: '\langle ., . \rangle_\pi'
     meaning: the inner product of functions with the weights \pi
     volume: P4
@@ -20444,3 +20463,16 @@ symbols:
   - latex: 'P_{t,g}'
     meaning: 'the law (1 + t g) dP on a curve through P with the score g'
     volume: P7
+  # A15 Finite Group Theory, Chapter 3
+  - latex: '\mathcal{X}_i'
+    meaning: 'the set of the p_i-complements of a solvable group'
+    concept: hall-subgroup
+    volume: A15
+  # C7 Combinatorial Optimization, Chapter 12
+  - latex: '\operatorname{sub}'
+    meaning: 'the value of the subtour relaxation'
+    concept: subtour-relaxation
+    volume: C7
+  - latex: 'G_k'
+    meaning: 'two triangles that are joined by three paths with k edges each'
+    volume: C7

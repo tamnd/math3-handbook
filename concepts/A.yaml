@@ -8875,3 +8875,53 @@
     en: [coclasses]
   home: A15/02-p-groups/08-pgrp-maximal-class
   prerequisites: [p-group, lower-central-series]
+- id: schur-zassenhaus-theorem
+  term:
+    en: Schur-Zassenhaus theorem
+  home: A15/03-schur-zassenhaus-hall/03-schz-theorem
+  prerequisites: [semidirect-product, normal-subgroup]
+- id: coprime-action
+  term:
+    en: coprime action
+  forms:
+    en: [coprime actions]
+  home: A15/03-schur-zassenhaus-hall/04-schz-coprime
+  prerequisites: [schur-zassenhaus-theorem, group-action]
+- id: glauberman-lemma
+  term:
+    en: Glauberman's lemma
+  home: A15/03-schur-zassenhaus-hall/04-schz-coprime
+  prerequisites: [coprime-action]
+- id: hall-subgroup
+  term:
+    en: Hall subgroup
+  forms:
+    en: [Hall subgroups]
+  home: A15/03-schur-zassenhaus-hall/05-schz-hall
+  prerequisites: [sylow-subgroup, solvable-group]
+- id: sylow-system
+  term:
+    en: Sylow system
+  forms:
+    en: [Sylow systems]
+  home: A15/03-schur-zassenhaus-hall/07-schz-systems
+  prerequisites: [hall-subgroup]
+- id: carter-subgroup
+  term:
+    en: Carter subgroup
+  forms:
+    en: [Carter subgroups]
+  home: A15/03-schur-zassenhaus-hall/07-schz-systems
+  prerequisites: [nilpotent-group, solvable-group]
+- id: chief-series
+  term:
+    en: chief series
+  home: A15/03-schur-zassenhaus-hall/08-schz-supersolvable
+  prerequisites: [minimal-normal-subgroup, composition-series]
+- id: supersolvable-group
+  term:
+    en: supersolvable group
+  forms:
+    en: [supersolvable groups]
+  home: A15/03-schur-zassenhaus-hall/08-schz-supersolvable
+  prerequisites: [chief-series, solvable-group]

@@ -1,0 +1,3 @@
+# The alt text of figs/F8/f8-omty-tree.py in Vietnamese.
+alt:
+  f8-omty-tree: "Một cây nhị phân có bốn mức. Gốc là phi_rỗng. Mỗi nút phi_s có hai nút con ở bên dưới, phi_s0 ở bên trái và phi_s1 ở bên phải, xuống đến tám lá từ phi_000 đến phi_111. Các đường nét đứt dưới các lá cho thấy rằng cây còn tiếp tục."

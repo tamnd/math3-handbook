@@ -1,0 +1,8 @@
+key: song2026
+type: preprint
+authors: [Zhao Song]
+title: "A Sharper Explicit Bound on the Subtour-LP Integrality Gap for Metric TSP"
+year: 2026
+arxiv: "2609.34600"
+open: true
+note: "Preprint of 28 September 2026. Claims a gain above 2.78 times 10^(-18) below 3/2 for a randomized algorithm and for the relaxation. Not refereed when this chapter was written."
