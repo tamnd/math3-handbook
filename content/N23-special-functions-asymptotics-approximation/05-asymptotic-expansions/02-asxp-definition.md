@@ -41,14 +41,14 @@ One direction is clear, because $O(\varphi_N)$ is $o(\varphi_{N-1})$ for a scale
 
 The word *uniformly* needs care when $D$ is a sector. If the expansion holds "uniformly for $\alpha < \arg z < \beta$", then the constants and the neighborhoods for all $N$ are the same for all directions of the sector. This is @def:asxp-expansion for $D$ equal to the sector. If it holds "uniformly in each smaller closed sector", then each closed sector $\alpha' \le \arg z \le \beta'$ with $\alpha < \alpha' \le \beta' < \beta$ has its own constants. They can grow when $\alpha' \to \alpha$ or $\beta' \to \beta$.
 
-::: example ex:asxp-S (The integral S)
+::: example ex:asxp-integral (The integral S)
 By @eq:asxp-euler-remainder, $S(x) \sim \sum_{n \ge 0} (-1)^n n! \, x^n$ as $x \to 0$ in $[0, \infty)$. Here the constant for the error after $N$ terms is $N!$, and the bound holds for all $x \ge 0$. With $y = \frac1x$ the statement becomes $S(1/y) \sim \sum_{n \ge 0} (-1)^n n! \, y^{-n}$ as $y \to \infty$. We can pass between 0 and $\infty$ in this way whenever we like.
 :::
 
 A Taylor series is an expansion too. If $f$ has derivatives of all orders on an interval around 0, Taylor's formula gives $f(x) \sim \sum \frac{f^{(n)}(0)}{n!} x^n$ as $x \to 0$, even if the Taylor series diverges for each $x \ne 0$, and also if it converges to another function.
 
 If $g$ has no zeros near $z_0$, we write $f \sim g \sum a_n \varphi_n$ for $f \sim \sum a_n \, (g \varphi_n)$. This is the same as $\frac fg \sim \sum a_n \varphi_n$. For example $E(x) = \int_x^\infty \frac{e^{-u}}{u} \, du$ satisfies $E(x) = \frac{e^{-x}}{x} S \big( \frac1x \big)$ for $x > 0$, by the substitution $u = x + t$. So
-$$ \int_x^\infty \frac{e^{-u}}{u} \, du \sim \frac{e^{-x}}{x} \Big( 1 - \frac1x + \frac{2!}{x^2} - \frac{3!}{x^3} + \cdots \Big) , \qquad x \to \infty . $$ {#eq:asxp-E1}
+$$ \int_x^\infty \frac{e^{-u}}{u} \, du \sim \frac{e^{-x}}{x} \Big( 1 - \frac1x + \frac{2!}{x^2} - \frac{3!}{x^3} + \cdots \Big) , \qquad x \to \infty . $$ {#eq:asxp-e-one}
 
 ## What is unique, and what is not
 

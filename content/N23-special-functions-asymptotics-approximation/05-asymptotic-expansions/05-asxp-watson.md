@@ -34,8 +34,8 @@ $$ \int_0^T e^{-\sigma |z| t} K t^{\lambda_N - 1} \, dt \le K \, \Gamma(\lambda_
 For $t \ge T$ we write $e^{-\sigma |z| t} = e^{-(\sigma |z| - c') t} e^{-c' t} \le e^{-(\sigma |z| - c') T} e^{-c' t}$. So the integral over $(T, \infty)$ is at most $C_N e^{-(\sigma |z| - c') T}$. This is $O(|z|^{-\lambda_N})$ as $z \to \infty$. The constants depend on $N$ and $\delta$, and not on $\operatorname{Arg} z$.
 :::
 
-The theorem has weak hypotheses. The function $f$ can have jumps or integrable singularities away from 0, and two functions that agree on a small interval $(0, T)$ give the same expansion. The price is that the result can diverge even if the series of $f$ converges near 0. The new factor $\Gamma(\lambda_n)$ grows faster than each power $r^n$ in the common case $\lambda_n = \lambda_0 + n$. The integral $S$ is the example: for $x > 0$ the substitution $t = \frac sx$ in @eq:asxp-S gives
-$$ x \, S(x) = \int_0^\infty e^{-s/x} \frac{1}{1 + s} \, ds , $$ {#eq:asxp-S-laplace}
+The theorem has weak hypotheses. The function $f$ can have jumps or integrable singularities away from 0, and two functions that agree on a small interval $(0, T)$ give the same expansion. The price is that the result can diverge even if the series of $f$ converges near 0. The new factor $\Gamma(\lambda_n)$ grows faster than each power $r^n$ in the common case $\lambda_n = \lambda_0 + n$. The integral $S$ is the example: for $x > 0$ the substitution $t = \frac sx$ in @eq:asxp-integral gives
+$$ x \, S(x) = \int_0^\infty e^{-s/x} \frac{1}{1 + s} \, ds , $$ {#eq:asxp-integral-laplace}
 and the geometric series $\sum (-1)^n s^n$ becomes $\sum (-1)^n n! \, x^{n+1}$.
 
 ::: pitfall pit:asxp-exponent (The exponent is one less)
@@ -57,9 +57,9 @@ As in the last proof, the left side is the modulus of $\int_0^\infty e^{-zt} r_N
 
 ::: example ex:asxp-watson (A square root)
 Let $I(x) = \int_0^\infty e^{-xt} \frac{dt}{\sqrt{t (1 + t)}}$ for $x > 0$. Near 0 the binomial series gives $f(t) = \sum \binom{-1/2}{n} t^{n - 1/2}$, so $\lambda_n = n + \frac12$. We have $\Gamma(n + \frac12) = \sqrt\pi \, (\frac12)_n$ with $(\frac12)_n = \frac12 \cdot \frac32 \cdots (n - \frac12)$, and $\binom{-1/2}{n} = (-1)^n \frac{(1/2)_n}{n!}$. By Watson's lemma
-$$ I(x) \sim \sqrt{\frac\pi x} \sum_{n=0}^{\infty} \frac{(-1)^n}{n!} \Big( \frac12 \Big)_n^2 \, x^{-n} = \sqrt{\frac\pi x} \Big( 1 - \frac{1}{4x} + \frac{9}{32 x^2} - \frac{75}{128 x^3} + \frac{3675}{2048 x^4} - \cdots \Big) . $$ {#eq:asxp-I}
+$$ I(x) \sim \sqrt{\frac\pi x} \sum_{n=0}^{\infty} \frac{(-1)^n}{n!} \Big( \frac12 \Big)_n^2 \, x^{-n} = \sqrt{\frac\pi x} \Big( 1 - \frac{1}{4x} + \frac{9}{32 x^2} - \frac{75}{128 x^3} + \frac{3675}{2048 x^4} - \cdots \Big) . $$ {#eq:asxp-sqrt-integral}
 
-How good is it? Let $g(t) = (1 + t)^{-1/2}$. The sign of $g^{(N)}$ is $(-1)^N$, and $|g^{(N)}|$ decreases on $[0, \infty)$. So by Taylor's formula with the remainder of Lagrange, the error of the binomial series after $N$ terms lies between 0 and the first omitted term, for every $t > 0$. The integral keeps this property. Hence the error of @eq:asxp-I after $N$ terms lies between 0 and the first omitted term, for every $x > 0$.
+How good is it? Let $g(t) = (1 + t)^{-1/2}$. The sign of $g^{(N)}$ is $(-1)^N$, and $|g^{(N)}|$ decreases on $[0, \infty)$. So by Taylor's formula with the remainder of Lagrange, the error of the binomial series after $N$ terms lies between 0 and the first omitted term, for every $t > 0$. The integral keeps this property. Hence the error of @eq:asxp-sqrt-integral after $N$ terms lies between 0 and the first omitted term, for every $x > 0$.
 
 At $x = 10$ the value is $I(10) = 0.5478075643$, and $I(10) / \sqrt{\pi/10} = 0.9773566865$. The partial sums of the bracket are $1$, $0.975$, $0.9778125$, $0.9772266$ and $0.9774060$. After four terms the error (sum minus value) is $-1.3 \cdot 10^{-4}$, and the first omitted term is $1.79 \cdot 10^{-4}$.
 :::

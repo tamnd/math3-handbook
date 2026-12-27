@@ -47,7 +47,7 @@ $$ h(x) = \int_x^\infty \frac{1 - e^{-2(t - x)}}{2} \, \Big( (q(t) - 1) h(t) - t
 Let $B$ be the space of continuous functions $h$ on $[X_0, \infty)$ with $\lVert h \rVert = \sup x^{N - \rho} |h(x)| < \infty$. It is complete. The factor before the bracket lies in $[0, \frac12]$. So the part of the right side with $h$ is at most
 $$ \frac12 \int_x^\infty \frac Qt \, \lVert h \rVert \, t^{\rho - N} \, dt = \frac{Q}{2 (N - \rho)} \, \lVert h \rVert \, x^{\rho - N} , $$
 and $\frac{Q}{2(N - \rho)} \le \frac12$. The part with $g_N$ is $O(x^{\rho - N})$, so it is in $B$. Hence the right side of @eq:asxp-volterra is a contraction of $B$ with the factor $\frac12$, and it has a fixed point $h$. This gives a solution with
-$$ w(x) = e^{-x} x^\rho \Big( \sum_{k=0}^{N-1} a_k^- x^{-k} + O(x^{-N}) \Big) . $$ {#eq:asxp-one-N}
+$$ w(x) = e^{-x} x^\rho \Big( \sum_{k=0}^{N-1} a_k^- x^{-k} + O(x^{-N}) \Big) . $$ {#eq:asxp-one-n}
 
 *The solution $w_+$.* Let $\kappa = 1$, $\rho = \frac{q_1}{2}$ and $N \ge \max(1, \rho + 2Q)$, and let $m = N + 1 - \rho$. Again $\varepsilon'' - \varepsilon = P$ with $P = (q - 1) \varepsilon - G$, but now $G = e^x x^\rho g_N$ grows. We take $X \ge \max(X_0, m)$ and
 $$ \varepsilon(x) = - \frac12 \int_x^\infty e^{x - t} P(t) \, dt - \frac12 \int_X^x e^{t - x} P(t) \, dt . $$
@@ -55,11 +55,11 @@ Two differentiations show that $\varepsilon'' - \varepsilon = P$. With $\varepsi
 $$ h(x) = - \frac12 \int_x^\infty p(t) \, dt - \frac12 \int_X^x e^{-2(x - t)} p(t) \, dt . $$ {#eq:asxp-two-sided}
 Suppose that $|p(t)| \le A t^{-m}$ for $t \ge X$. The first term is at most $\frac{A}{2 (N - \rho)} \, x^{\rho - N}$. The function $t^{-m} e^t$ is increasing for $t \ge m$, so in the second integral $t^{-m} e^{t} \le x^{-m} e^x$. Hence the second term is at most $\frac A2 \, x^{-m} e^{-x} \int_X^x e^t \, dt \le \frac A2 \, x^{-m}$. Since $x \ge m \ge N - \rho$, this is at most $\frac{A}{2 (N - \rho)} \, x^{\rho - N}$. Together
 $$ |h(x)| \le \frac{A}{N - \rho} \, x^{\rho - N} . $$
-In the space $B$ on $[X, \infty)$ the part of $p$ with $h$ has $A = Q \lVert h \rVert$. So the right side of @eq:asxp-two-sided is a contraction with the factor $\frac{Q}{N - \rho} \le \frac12$. Its fixed point gives a solution with the form @eq:asxp-one-N, with $e^x$, $\rho = \frac{q_1}2$ and $a_k^+$.
+In the space $B$ on $[X, \infty)$ the part of $p$ with $h$ has $A = Q \lVert h \rVert$. So the right side of @eq:asxp-two-sided is a contraction with the factor $\frac{Q}{N - \rho} \le \frac12$. Its fixed point gives a solution with the form @eq:asxp-one-n, with $e^x$, $\rho = \frac{q_1}2$ and $a_k^+$.
 
 *All $N$ together.* For each large $N$ we now have two solutions $w_-^{(N)}$ and $w_+^{(N)}$. Fix one large number $M$, and let $w_\pm = w_\pm^{(M)}$. The quotient $w_+ / w_-$ tends to infinity, so the two solutions are linearly independent. By @thm:lvar-dimension every solution is $w = \alpha w_- + \beta w_+$.
 
-- Let $w$ be a solution with $w \, e^{x} x^{q_1/2} \to 1$. Then $\beta = 0$, because $w_+ e^x x^{q_1/2}$ is not bounded, and so $\alpha = 1$. Thus $w = w_-$. In particular $w_-$ is unique, and $w_-^{(N)} = w_-$ for all large $N$. So @eq:asxp-one-N holds for $w_-$ and all large $N$. For a smaller $N$ it follows, because the additional terms are $O(x^{-N})$.
+- Let $w$ be a solution with $w \, e^{x} x^{q_1/2} \to 1$. Then $\beta = 0$, because $w_+ e^x x^{q_1/2}$ is not bounded, and so $\alpha = 1$. Thus $w = w_-$. In particular $w_-$ is unique, and $w_-^{(N)} = w_-$ for all large $N$. So @eq:asxp-one-n holds for $w_-$ and all large $N$. For a smaller $N$ it follows, because the additional terms are $O(x^{-N})$.
 - Let $w$ be a solution with $w \, e^{-x} x^{-q_1/2} \to 1$. Then $\beta = 1$, so $w = w_+ + \alpha w_-$. This holds for $w = w_+^{(N)}$ and each large $N$. Now $w_- e^{-x} x^{-q_1/2}$ is $O(x^{-K})$ for every $K$. So $w_+$ and $w_+^{(N)}$ have the same expansion up to the error $O(x^{-N})$, and $w_+$ has the expansion for all $N$. The same is true for $w_+ + \alpha w_-$ with any $\alpha$.
 :::
 
@@ -91,9 +91,10 @@ At $x = 10$ the exact factor is $e^{10} w_-(10) = 0.98813927$. The first correct
 How do we know the exact factor? Let $g(x) = \int_1^\infty e^{-xu} (u^2 - 1)^{-1/2} \, du$ for $x > 0$. We may differentiate under the integral sign (@lem:gmfn-parameter), and
 $$ x g'' + g' - x g = \int_1^\infty e^{-xu} \, \frac{x (u^2 - 1) - u}{\sqrt{u^2 - 1}} \, du = 0 , $$
 because the integrand is the derivative of $- e^{-xu} \sqrt{u^2 - 1}$, which is 0 at $u = 1$ and at infinity.
-So $w = \sqrt x \, g$ satisfies $w'' = \frac{1}{\sqrt x} (x g'' + g') - \frac{g}{4 x^{3/2}} = (1 - \frac{1}{4x^2}) w$. With $u = 1 + 2s$ we find $g(x) = e^{-x} I(2x)$ for the integral $I$ of @ex:asxp-watson. By @eq:asxp-I, $\sqrt{\frac{2x}{\pi}} \, g(x) \, e^{x} \to 1$. The uniqueness in @thm:asxp-irregular gives
+
+So $w = \sqrt x \, g$ satisfies $w'' = \frac{1}{\sqrt x} (x g'' + g') - \frac{g}{4 x^{3/2}} = (1 - \frac{1}{4x^2}) w$. With $u = 1 + 2s$ we find $g(x) = e^{-x} I(2x)$ for the integral $I$ of @ex:asxp-watson. By @eq:asxp-sqrt-integral, $\sqrt{\frac{2x}{\pi}} \, g(x) \, e^{x} \to 1$. The uniqueness in @thm:asxp-irregular gives
 $$ w_-(x) = \sqrt{\frac{2x}{\pi}} \, e^{-x} \, I(2x) . $$
-Now @eq:asxp-I at $2x$ is the same series, as it must be. The function $g$ is a Bessel function, and Chapter 9 returns to it.
+Now @eq:asxp-sqrt-integral at $2x$ is the same series, as it must be. The function $g$ is a Bessel function, and Chapter 9 returns to it.
 :::
 
 ::: check chk:asxp-ode

@@ -5,7 +5,7 @@ title: A divergent series that computes
 ## An integral and its series
 
 For $x \ge 0$ let
-$$ S(x) = \int_0^\infty \frac{e^{-t}}{1 + xt} \, dt . $$ {#eq:asxp-S}
+$$ S(x) = \int_0^\infty \frac{e^{-t}}{1 + xt} \, dt . $$ {#eq:asxp-integral}
 This is the number that @sec:smby-borel attaches to the series $1 - x + 2! \, x^2 - 3! \, x^3 + \cdots$ in @eq:smby-factorial. Here we start from the integral. The geometric series suggests the calculation
 $$ S(x) = \int_0^\infty e^{-t} \big( 1 - xt + x^2 t^2 - \cdots \big) \, dt = 1 - x + 2! \, x^2 - 3! \, x^3 + \cdots , $$ {#eq:asxp-euler-series}
 since $\int_0^\infty e^{-t} t^n \, dt = n!$. Two steps are wrong. The geometric series converges only for $t < \frac1x$, and the integral runs to infinity. And the result diverges for each $x \ne 0$, because the quotient $(n + 1) |x|$ of two consecutive terms tends to infinity.

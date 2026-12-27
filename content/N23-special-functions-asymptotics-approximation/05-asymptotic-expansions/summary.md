@@ -19,7 +19,7 @@ title: Summary
 | --- | --- | --- |
 | $S(x)$ | the integral $\int_0^\infty \frac{e^{-t}}{1 + xt} \, dt$ | @sec:asxp-opening |
 | $s_N(x)$ | the sum of the first $N$ terms of $\sum (-1)^n n! \, x^n$ | @sec:asxp-opening |
-| $(\varphi_n)$ | an asymptotic scale | @sec:asxp-definition |
+| $\varphi_n$ | the functions of an asymptotic scale | @sec:asxp-definition |
 | $f \sim \sum a_n \varphi_n$ | the series is an asymptotic expansion of $f$ | @sec:asxp-definition |
 | $\operatorname{Arg} z$, $\operatorname{Log} z$ | the principal argument in $(-\pi, \pi]$ and the principal logarithm | @sec:asxp-borel-ritt |
 | $I(x)$ | the integral $\int_0^\infty e^{-xt} \frac{dt}{\sqrt{t(1 + t)}}$ | @sec:asxp-watson |

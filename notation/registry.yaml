@@ -2168,6 +2168,8 @@ symbols:
         meaning: f is asymptotic to g, the quotient f(x)/g(x) tends to 1 as x tends to infinity
       - scope: G13/09-line-bundles-and-divisors
         meaning: linear equivalence of divisors, the difference of the two divisors is principal
+      - scope: N23/05-asymptotic-expansions
+        meaning: 'a function and its asymptotic expansion in a scale, as f \sim \sum a_n \varphi_n'
   - latex: 'a \equiv b \pmod{n}'
     meaning: a is congruent to b modulo n, that is, n divides a - b
     concept: equivalence-relation
@@ -2556,6 +2558,8 @@ symbols:
         meaning: the curve of the points of rank 1 of a map f between surfaces, as S(f)
       - scope: D7/12-hypergraph-containers
         meaning: 'the fingerprint of an independent set I, as S(I)'
+      - scope: N23/05-asymptotic-expansions
+        meaning: 'the integral of e^{-t}/(1 + xt) over t > 0, as S(x), and its limits S_+ and S_- on the two sides of the cut'
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -3562,6 +3566,8 @@ symbols:
         meaning: 'the return time of the word of the first n symbols of a sequence, as R_n'
       - scope: N23/02-euler-maclaurin
         meaning: 'the remainder of the Stirling series with m - 1 terms, as R_m(z)'
+      - scope: N23/05-asymptotic-expansions
+        meaning: 'the error S(x) - s_N(x) after N terms of the series of Euler, as R_N'
   - latex: 'o(.)'
     meaning: a function that is small compared with g near a point, as f(x) = o(g(x)) for x \to a
     concept: little-o-at-point
@@ -4016,6 +4022,8 @@ symbols:
         meaning: 'the derivative of the auxiliary function of order m on the diagonal, with the powers of the logarithms divided out, as \varphi_m'
       - scope: F14
         meaning: 'the map $F(A) \otimes F(B) \to F(A \otimes B)$ of a lax monoidal functor F, as \varphi_{A, B}'
+      - scope: N23/05-asymptotic-expansions
+        meaning: 'the functions of an asymptotic scale, as \varphi_n'
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -5016,6 +5024,8 @@ symbols:
         meaning: 'the set of the joinings of two measures, as J(\mu, \nu)'
       - scope: P7/03-unbiased-estimation
         meaning: 'the information of a prior density w, as J(w)'
+      - scope: N23/05-asymptotic-expansions
+        meaning: 'the integral of e^{xt} f(t)/(2 \pi i) over a loop around the negative axis, as J(x)'
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -7039,6 +7049,8 @@ symbols:
         meaning: 'Hermite''s integral of e^(t-u) f(u) over the segment from 0 to t, as I(t)'
       - scope: P7
         meaning: 'the information matrix of a model with several parameters, as I(\theta)'
+      - scope: N23/05-asymptotic-expansions
+        meaning: 'the integral of e^{-xt} (t(1 + t))^{-1/2} over t > 0, as I(x)'
   - latex: 'I_n(.)'
     meaning: the Fisher information of a sample of size n, n times the information of one observation
     concept: fisher-information
@@ -7716,6 +7728,8 @@ symbols:
         meaning: 'the base of a bound \kappa^w for families of w-sets; a link is then (1/\kappa)-spread'
       - scope: C9/03-symmetric-encryption
         meaning: 'the key length of a block cipher'
+      - scope: N23/05-asymptotic-expansions
+        meaning: 'the rate in a solution e^{\kappa x} x^\rho \sum a_k x^{-k} of a linear differential equation at infinity'
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -9243,6 +9257,8 @@ symbols:
         meaning: 'the reflection of a root \alpha on i\mathfrak{t}, as s_\alpha'
       - scope: P7
         meaning: 'the score of a model at the parameter \theta, as s_\theta'
+      - scope: N23/05-asymptotic-expansions
+        meaning: 'the sum of the first N terms of the series 1 - x + 2! x^2 - 3! x^3 + ..., as s_N(x)'
   - latex: '\tilde{T}_{.}'
     meaning: the (k + 1) by k tridiagonal matrix of the relation A V_k = V_{k+1} tilde T_k of Lanczos or of the biorthogonalization
     concept: lanczos-biorthogonalization
@@ -11332,6 +11348,8 @@ symbols:
         meaning: 'half the sum of the positive restricted roots with their multiplicities'
       - scope: D7/10-flag-algebras
         meaning: 'the edge density, of a graph or of a limit'
+      - scope: N23/05-asymptotic-expansions
+        meaning: 'the exponent of x in a solution e^{\kappa x} x^\rho \sum a_k x^{-k} of a linear differential equation at infinity'
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -17714,4 +17732,19 @@ symbols:
   - latex: 'A_n^k'
     meaning: 'the number (k + 1)_n/n! for a real k > -1, with k as an upper index and not as an exponent'
     concept: cesaro-mean-of-order
+    volume: N23
+  - latex: '\operatorname{Arg} .'
+    meaning: 'the principal argument of a complex number, in (-\pi, \pi]'
+    volume: N23
+  - latex: '\operatorname{Log} .'
+    meaning: 'the principal logarithm of a complex number, holomorphic on the plane without (-\infty, 0]'
+    volume: N23
+  - latex: '\tilde S'
+    meaning: 'the continuation of the integral S(x) of e^{-t}/(1 + xt) to |\arg x| < 3\pi/2'
+    volume: N23
+  - latex: 'w_+'
+    meaning: 'the solution of w'''' = qw that grows like e^x x^\rho at infinity, or the one that oscillates like e^{ix} x^\rho'
+    volume: N23
+  - latex: 'w_-'
+    meaning: 'the solution of w'''' = qw that decays like e^{-x} x^\rho at infinity, or the one that oscillates like e^{-ix} x^\rho'
     volume: N23

@@ -66,7 +66,7 @@ Left: the plane of $x$ with the cut $(-\infty, 0]$. The point $-y$ can be reache
 :::
 
 ::: proposition prop:asxp-euler-jump (The jump and the larger sector) {lean="none: Mathlib has the residue theorem only in special cases"}
-1. The integral @eq:asxp-S converges for each $x$ in the slit plane, and $S$ is holomorphic there. For $y > 0$ the limits $S_\pm(-y) = \lim_{\varepsilon \to 0+} S(-y \pm i\varepsilon)$ exist, and
+1. The integral @eq:asxp-integral converges for each $x$ in the slit plane, and $S$ is holomorphic there. For $y > 0$ the limits $S_\pm(-y) = \lim_{\varepsilon \to 0+} S(-y \pm i\varepsilon)$ exist, and
 $$ S_+(-y) - S_-(-y) = - \frac{2\pi i}{y} \, e^{-1/y} . $$ {#eq:asxp-jump}
 2. $S$ has a continuation $\tilde S$ to the points $x = r e^{i\theta}$ with $r > 0$ and $|\theta| < \frac{3\pi}2$ on the surface of the logarithm. For $0 < \delta < \pi$, $|\theta| \le \frac{3\pi}2 - \delta$ and each $N \ge 0$
 $$ \Big| \tilde S(x) - \sum_{n=0}^{N-1} (-1)^n n! \, x^n \Big| \le \frac{N! \, |x|^N}{(\sin \frac\delta2)^{N+2}} . $$ {#eq:asxp-large-sector}

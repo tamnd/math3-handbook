@@ -101,7 +101,7 @@ For $k = 1$, $q = 4.712389$ and the three terms give $4.49381$. The exact root i
 ::: solution exr:asxp-log-laplace
 1. $\ln(1 + t) = \sum_{n \ge 1} \frac{(-1)^{n-1}}{n} t^n$ near 0, and $\ln (1 + t) \le t$. Here $\lambda = n + 1$, so by Watson's lemma
 $$ F(x) \sim \sum_{n=1}^{\infty} \frac{(-1)^{n-1}}{n} \cdot \frac{n!}{x^{n+1}} = \frac{1}{x^2} - \frac{1}{x^3} + \frac{2!}{x^4} - \frac{3!}{x^5} + \cdots . $$
-2. By parts $F(x) = \frac1x \int_0^\infty \frac{e^{-xt}}{1 + t} \, dt$, and this integral is $\frac1x S(\frac1x)$ by @eq:asxp-S-laplace. So @prop:asxp-euler-error holds: the error has the sign of the first omitted term, and it is smaller.
+2. By parts $F(x) = \frac1x \int_0^\infty \frac{e^{-xt}}{1 + t} \, dt$, and this integral is $\frac1x S(\frac1x)$ by @eq:asxp-integral-laplace. So @prop:asxp-euler-error holds: the error has the sign of the first omitted term, and it is smaller.
 3. The best numbers of terms at $x = 10$ are 9 and 10, and the sum of ten terms is $0.0091545632$. The error (sum minus value) is $-1.8 \cdot 10^{-6}$, since $F(10) = 0.0091563333$.
 :::
 
@@ -190,7 +190,7 @@ If two functions have the same coefficients and such bounds, then their differen
 | $20$ | $0.9543708985$ | $0.9076137084$ | $-5059.9$ |
 | $25$ | $0.9543709303$ | $1.3551800935$ | $8.6 \cdot 10^6$ |
 
-2. Substitute $t = \exp(u - e^{-u})$ in @eq:asxp-S. The new integrand decays fast at both ends, and the trapezoidal rule with the step $\frac{1}{64}$ gives full accuracy. The values are $S(0.05) = 0.954370909919$, $S(0.1) = 0.915633339398$ and $S(0.2) = 0.852110881424$.
+2. Substitute $t = \exp(u - e^{-u})$ in @eq:asxp-integral. The new integrand decays fast at both ends, and the trapezoidal rule with the step $\frac{1}{64}$ gives full accuracy. The values are $S(0.05) = 0.954370909919$, $S(0.1) = 0.915633339398$ and $S(0.2) = 0.852110881424$.
 3. The best $N$ is 20, 10 and 5. The errors $s_N - S$ are $-1.15 \cdot 10^{-8}$, $-1.77 \cdot 10^{-4}$ and $1.83 \cdot 10^{-2}$. For $x = 0.05$ only $N = 1$ gives an error above one percent. For $x = 0.1$ these are $N = 1$, $N = 2$ and all $N$ from 21 to 25. For $x = 0.2$ it is every $N$.
 :::
 
