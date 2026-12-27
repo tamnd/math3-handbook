@@ -28,18 +28,18 @@ Two copies of a graph with five vertices, and a dashed edge between each vertex 
 :::
 
 ::: proof
-Each matching satisfies the system, and so does each mixture of matchings. Now let $x$ satisfy the system. Let $\widehat G$ consist of $G$, a copy $G'$ with a vertex $v'$ for each $v$ and an edge $e'$ for each $e$, and the edges $vv'$ for all $v \in V$. Put
+Each matching satisfies the system, and so does each mixture of matchings. Now let $x$ satisfy the system. Let $\widehat{G}$ consist of $G$, a copy $G'$ with a vertex $v'$ for each $v$ and an edge $e'$ for each $e$, and the edges $vv'$ for all $v \in V$. Put
 $$ \widehat x_e = \widehat x_{e'} = x_e, \qquad \widehat x_{vv'} = 1 - x(\delta(v)) . $$
-No value is negative, and the sum at each vertex of $\widehat G$ is 1. We check the odd cuts. An odd set of $\widehat G$ has the form $W = A \cup B'$ with $A, B \subseteq V$, where $\lvert A \rvert + \lvert B \rvert$ is odd. The edge $vv'$ is in its cut if $v$ is in exactly one of $A$ and $B$. So
+No value is negative, and the sum at each vertex of $\widehat{G}$ is 1. We check the odd cuts. An odd set of $\widehat{G}$ has the form $W = A \cup B'$ with $A, B \subseteq V$, where $\lvert A \rvert + \lvert B \rvert$ is odd. The edge $vv'$ is in its cut if $v$ is in exactly one of $A$ and $B$. So
 $$ \widehat x(\delta(W)) = x(\delta(A)) + x(\delta(B)) + \sum_{v \in A \mathbin{\triangle} B} \bigl( 1 - x(\delta(v)) \bigr) . $$ {#eq:mpol-two-cuts}
 One of the sets $A \setminus B$ and $B \setminus A$ is odd, since their sizes have an odd sum. Call it $C$. Each edge in $\delta(C)$ is in $\delta(A)$ or in $\delta(B)$. To see this, let $C = A \setminus B$, and let $pq$ be an edge with $p \in C$ and $q \notin C$. If $q \notin A$, the edge is in $\delta(A)$. If $q \in A$, then $q \in B$ and $p \notin B$, so the edge is in $\delta(B)$. The case $C = B \setminus A$ is the same. In @eq:mpol-two-cuts we keep only the terms of $C$ in the sum. This gives
 $$ \widehat x(\delta(W)) \ge x(\delta(C)) + \lvert C \rvert - \sum_{v \in C} x(\delta(v)) = \lvert C \rvert - 2 x(E[C]) \ge 1 . $$
 Here the sum over $C$ counts each edge inside $C$ twice and each edge of $\delta(C)$ once, and the last step is the blossom inequality of $C$.
 
-So $\widehat x$ satisfies the system of @thm:mpol-edmonds for $\widehat G$, and it is a mixture of perfect matchings of $\widehat G$. The edges of a perfect matching of $\widehat G$ that lie in $G$ form a matching of $G$. So $x$ is a mixture of matchings of $G$.
+So $\widehat x$ satisfies the system of @thm:mpol-edmonds for $\widehat{G}$, and it is a mixture of perfect matchings of $\widehat{G}$. The edges of a perfect matching of $\widehat{G}$ that lie in $G$ form a matching of $G$. So $x$ is a mixture of matchings of $G$.
 :::
 
-For a triangle the graph $\widehat G$ is the prism of @sec:mpol-opening. The point with the three halves becomes the point $h$, and the blossom inequality of the triangle becomes the cut between the two triangles.
+For a triangle the graph $\widehat{G}$ is the prism of @sec:mpol-opening. The point with the three halves becomes the point $h$, and the blossom inequality of the triangle becomes the cut between the two triangles.
 
 ## Whole numbers in the dual
 

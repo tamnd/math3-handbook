@@ -21,7 +21,7 @@ title: Summary
 | $\operatorname{M}(G)$ | the matching polytope of $G$ | @sec:mpol-bipartite |
 | $Q(G)$ | the solutions of the system of Edmonds | @sec:mpol-edmonds |
 | $E[U]$ | the set of the edges with both ends in $U$ | @sec:mpol-matching |
-| $\widehat G$ | two copies of $G$ with an edge between each two twins | @sec:mpol-matching |
+| $\widehat{G}$ | two copies of $G$ with an edge between each two twins | @sec:mpol-matching |
 | $R(G, T)$ | the points $x \ge 0$ with at least 1 on each $T$-cut | @sec:mpol-t-join |
 | $\operatorname{xc}(P)$ | the extension complexity of $P$ | @sec:mpol-extension |
 | $S$ | the slack matrix | @sec:mpol-extension |

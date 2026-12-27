@@ -49,7 +49,7 @@ Describe the point $P = \{0\}$ in $\mathbb{R}^1$ by $x \le 0$, $-x \le 0$ and $x
 Number the corners of a regular hexagon $0, \dots, 5$. Let side $i$ join the corners $i$ and $i + 1$, and choose the unit such that the next two corners have the distance 1 from it. The two opposite corners have the distance 2. So the first row of $S$ is $(0, 0, 1, 2, 2, 1)$, and each next row is shifted by one place. Is $S$ a sum of fewer than six nonnegative matrices of rank 1?
 
 ```go file=examples/C7/matchpoly/hexagon.go region=hexagon
-w = [][]int{ // the five sides of the roof, at the corners 0, …, 5
+w = [][]int{ // the five sides of the roof, at the corners 0 to 5
     {0, 1, 0, 0, 1, 0}, // the bottom
     {0, 0, 1, 1, 0, 0}, // the two slopes
     {1, 0, 0, 0, 0, 1},

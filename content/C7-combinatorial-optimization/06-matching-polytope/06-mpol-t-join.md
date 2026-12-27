@@ -10,10 +10,10 @@ The four sets are $\{s\}$, $\{s, a, b\}$, $\{s, a\}$ and $\{s, b\}$. The point w
 
 Let $G = (V, E)$ be a graph without loops, and let $T \subseteq V$. A cut $\delta(U)$ is a *$T$-cut* if $\lvert U \cap T \rvert$ is odd. Each $T$-join $J$ (@def:wmat-t-join) has an edge in each $T$-cut. For add the degrees in $(V, J)$ over the vertices of $U$. The sum is odd, since exactly the vertices of $T$ have an odd degree. Each edge of $J$ inside $U$ counts twice. So
 $$ \lvert J \cap \delta(U) \rvert \equiv \lvert U \cap T \rvert \pmod 2 , $$ {#eq:mpol-join-cut}
-and the number is odd, hence at least 1.
+and the number is odd, hence at least 1. @fig:mpol-t-join shows a cut with three edges of $J$.
 
 ::: figure fig:mpol-t-join {fig=c7-mpol-t-join width=0.8}
-A $T$-join in a grid, drawn thick. The filled squares are the vertices of $T$. The dashed line goes around a set $U$ with three vertices of $T$. The $T$-join has three edges in the cut of $U$.
+A $T$-join in a grid, drawn thick. The filled squares are the vertices of $T$. The dashed line goes around a set $U$ with three vertices of $T$.
 :::
 
 For $T$-joins we ask for a cheapest one with costs $c \ge 0$. A larger set of edges does no harm, so we describe all points above mixtures of $T$-joins. The **T-join polyhedron** is the set

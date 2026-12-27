@@ -11,7 +11,7 @@ func Hexagon() (s, t, w [][]int) {
 		s = append(s, row)
 	}
 	// region hexagon
-	w = [][]int{ // the five sides of the roof, at the corners 0, …, 5
+	w = [][]int{ // the five sides of the roof, at the corners 0 to 5
 		{0, 1, 0, 0, 1, 0}, // the bottom
 		{0, 0, 1, 1, 0, 0}, // the two slopes
 		{1, 0, 0, 0, 0, 1},
