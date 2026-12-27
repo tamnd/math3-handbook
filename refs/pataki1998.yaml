@@ -1,0 +1,12 @@
+key: pataki1998
+type: article
+authors: [Gábor Pataki]
+title: "On the Rank of Extreme Matrices in Semidefinite Programs and the Multiplicity of Optimal Eigenvalues"
+journal: Mathematics of Operations Research
+volume: 23
+number: 2
+year: 1998
+pages: 339-358
+doi: 10.1287/moor.23.2.339
+open: false
+note: "Bounds the rank of the extreme matrices of a semidefinite program by the count of its equations."
