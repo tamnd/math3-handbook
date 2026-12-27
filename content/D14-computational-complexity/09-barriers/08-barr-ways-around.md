@@ -2,7 +2,7 @@
 title: Ways around
 ---
 
-Three barriers stand on the way to $\mathrm{P} \neq \mathrm{NP}$. But some lower bounds are proved, and at least one of them passes all three.
+Three barriers stand on the way to $\mathrm{P} \neq \mathrm{NP}$. But some lower bounds are proved, and the proof of at least one of them neither relativizes nor algebrizes.
 
 ## An algorithm that proves a lower bound
 
@@ -12,11 +12,11 @@ Let $\mathrm{ACC}^0$ be the class of all sets that a family of circuits of polyn
 There is a set in $\mathrm{NEXP}$ that is not in $\mathrm{ACC}^0$.
 :::
 
-R. Williams published this in 2014 [@williams2014]. The proof starts with an algorithm. It decides if an $\mathrm{ACC}^0$ circuit with $n$ inputs has the value $1$ somewhere, and it is faster than a test of all $2^n$ inputs. Suppose now that $\mathrm{NEXP} \subseteq \mathrm{ACC}^0$. Then a certificate for a set in $\mathrm{NTIME}(2^n)$ is the table of a function with a small circuit. A machine guesses this circuit and uses the fast algorithm to check it. So it decides the set in nondeterministic time $o(2^n)$, against the hierarchy theorem for nondeterministic time.
+R. Williams published this in 2014 [@williams2014]. The proof starts with an algorithm. It decides if an $\mathrm{ACC}^0$ circuit with $n$ inputs has the value $1$ somewhere, and it is faster than a test of all $2^n$ inputs. Suppose now that $\mathrm{NEXP} \subseteq \mathrm{ACC}^0$. Then one can show for a set in $\mathrm{NTIME}(2^n)$ that each accepted input has a certificate that is the table of a function with a small circuit. A machine guesses this circuit and uses the fast algorithm to check it. So it decides the set in nondeterministic time $o(2^n)$, against the hierarchy theorem for nondeterministic time.
 
 We have seen a small case of this idea. If $\mathrm{P} = \mathrm{NP}$, then $\mathrm{EXP}$ has a set without small circuits (@cor:ckts-meyer). There too, a fast algorithm gives a lower bound.
 
-What about the barriers? Williams discusses them in the paper. There are oracles with $\mathrm{NEXP}^A \subseteq \mathrm{ACC}^A$, and even with $\mathrm{NEXP}^{\tilde A} \subseteq \mathrm{ACC}^A$, which he credits to S. Aaronson. So the theorem holds neither with every oracle nor in the sense of @def:barr-algebrize. For natural proofs his claim is weaker. The proof uses a diagonal argument and no evident property of truth tables, but he says that it is hard to rule out formally that it can be made natural.
+What about the barriers? Williams discusses them in the paper. There are oracles with $\mathrm{NEXP}^A \subseteq \mathrm{ACC}^A$, where the circuits also get gates for $A$, and even with $\mathrm{NEXP}^{\tilde A} \subseteq \mathrm{ACC}^A$, which he credits to S. Aaronson. So the theorem holds neither with every oracle nor in the sense of @def:barr-algebrize. For natural proofs his claim is weaker. The proof uses a diagonal argument and no evident property of truth tables, but he says that it is hard to rule out formally that it can be made natural.
 
 @fig:barr-table collects the results. For $\mathrm{PSPACE} \subseteq \mathrm{IP}$ Chapter 10 has the proofs: the theorem fails with some oracle, and it algebrizes.
 

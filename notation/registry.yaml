@@ -3894,9 +3894,9 @@ symbols:
         meaning: the size of generation n of a branching process
       - scope: G12/02-exponential-map
         meaning: 'the part of degree n of the series X * Y'
-  # P1 Probability, Chapter 12
       - scope: D14/09-barriers
         meaning: the event that a random oracle has no witness of length n
+  # P1 Probability, Chapter 12
   - latex: 'P(.)'
     meaning: the transition probability P(i, j) of a Markov chain, the probability of a step from state i to state j
     concept: transition-matrix

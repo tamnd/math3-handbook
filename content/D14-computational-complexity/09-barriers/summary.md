@@ -3,7 +3,7 @@ title: Summary
 ---
 
 - Neither $\mathrm{P} = \mathrm{NP}$ nor $\mathrm{P} \neq \mathrm{NP}$ holds with every oracle. So no proof that relativizes decides the question (@prop:barr-relativization).
-- The hierarchy theorems, the theorem of Savitch and Toda's theorem hold with every oracle. The completeness of $\mathrm{SAT}$ for $\mathrm{NP}$ and of $\mathrm{TQBF}$ for $\mathrm{PSPACE}$, and $\mathrm{DTIME}(T) \subseteq \mathrm{SPACE}(\sqrt{T \log T})$, do not (@prop:barr-fails).
+- The time hierarchy theorems, the theorem of Savitch and Toda's theorem hold with every oracle. The completeness of $\mathrm{SAT}$ for $\mathrm{NP}$ and of $\mathrm{TQBF}$ for $\mathrm{PSPACE}$, and $\mathrm{DTIME}(T) \subseteq \mathrm{SPACE}(\sqrt{T \log T})$, do not (@prop:barr-fails).
 - For a random oracle $A$ we have $\mathrm{P}^A \neq \mathrm{NP}^A$ and $\mathrm{NP}^A \neq \mathrm{coNP}^A$, each with probability $1$ (@thm:barr-random-oracle, @thm:barr-np-conp).
 - A natural property can be decided from the truth table in time $2^{O(n)}$, and for some constant $c$ and all large $n$ it contains at least $2^{-cn} \cdot 2^{2^n}$ functions of $n$ variables (@def:barr-natural).
 - If for some $\varepsilon > 0$ a function family in $\mathrm{P/poly}$ is pseudorandom against circuits of size $2^{k^\varepsilon}$, then no natural property is useful against $\mathrm{P/poly}$ (@thm:barr-razborov-rudich).
@@ -25,4 +25,4 @@ title: Summary
 | $\mathrm{MCSP}$ | the pairs of a truth table and a bound $s$ for the size | @sec:barr-mcsp |
 | $\tilde A_{n, K}$ | the polynomial in $n$ variables over $K$ that extends $A$ | @sec:barr-algebrization |
 | $\delta_w$ | the multilinear polynomial that is $1$ at $w$ and $0$ at the other words | @sec:barr-algebrization |
-| $\mathrm{ACC}^0$ | the sets with circuits of constant depth and gates $\mathrm{MOD}_m$ | @sec:barr-ways-around |
+| $\mathrm{ACC}^0$ | the sets with circuits of polynomial size and constant depth with gates $\mathrm{MOD}_m$ | @sec:barr-ways-around |

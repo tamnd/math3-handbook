@@ -44,7 +44,7 @@ func Fits(f Table, s int, known []Table) bool {
 }
 ```
 
-Gates with two equal nodes are not tried, because a gate with a constant does the same. For $n = 3$ the program gives again the numbers $5, 33, 114, 80, 24$. The pairs $\langle T, s \rangle$ cut this list at $s$ (@fig:barr-mcsp). This search is much too slow for long tables.
+Gates with two equal nodes are not tried, because a gate with a constant does the same. The function `Size` raises `s` from $0$ until `Fits` gives the answer yes. For $n = 3$ the program gives again the numbers $5, 33, 114, 80, 24$. The pairs $\langle T, s \rangle$ cut this list at $s$ (@fig:barr-mcsp). This search is much too slow for long tables.
 
 ::: figure fig:barr-mcsp {fig=d14-barr-mcsp width=0.75}
 The $256$ functions of three variables by size. For $s = 2$ the problem $\mathrm{MCSP}$ has the answer yes for the $152$ functions left of the cut and no for the $104$ functions right of it.
@@ -60,7 +60,7 @@ The counting property $\mathcal{H}$ is large and useful (@sec:barr-natural). We 
 
 V. Kabanets and J.-Y. Cai studied the problem in this light in 2000 [@kabanetscai2000]. They give further consequences of $\mathrm{MCSP} \in \mathrm{P}$. They also argue that a proof that $\mathrm{MCSP}$ is NP-complete would give strong lower bounds for circuits. This book proves neither that $\mathrm{MCSP}$ is NP-complete nor that it is not.
 
-For a partial form there is a theorem. A *partial function* has a table with the letters $0$, $1$ and $*$. The input is such a table and a number $s$. The question is if some circuit with at most $s$ gates is right at all places with $0$ or $1$.
+For a partial form there is a theorem. A *partial function* has a table with the letters $0$, $1$ and $*$. The input is such a table and a number $s$. The question is if some circuit with at most $s$ gates is right at all places with $0$ or $1$. A *randomized reduction* is a reduction by a probabilistic machine that may err with probability at most $\frac13$ on each input.
 
 ::: theorem thm:barr-hirahara (Hirahara) {lean="none: stated only; Mathlib has no Boolean circuits"}
 The minimum circuit size problem for partial functions is NP-hard under randomized reductions in polynomial time.

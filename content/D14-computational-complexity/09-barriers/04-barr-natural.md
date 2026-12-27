@@ -57,7 +57,7 @@ Consider disjunctions of conjunctions of variables and negations. A *subcube* of
 *Constructive.* A machine goes through all $3^n$ subcubes and looks at no more than $2^n$ entries for each. This takes time $2^{O(n)}$.
 :::
 
-A. A. Razborov and S. Rudich introduced natural proofs in 1994. They showed that the proofs of lower bounds known then, except those for circuits without negations, fall within their definition [@razborovrudich1997].
+A. A. Razborov and S. Rudich introduced natural proofs in 1994. They argue that the proofs of lower bounds known then, except those for circuits without negations, fall within their definition [@razborovrudich1997].
 
 ::: check chk:barr-natural
 1. Is the property "$f$ is the parity" constructive? Is it large?

@@ -17,7 +17,9 @@ Let $A \subseteq \{0, 1\}^*$. A [[low-degree-extension|**low-degree extension**]
 A *question* to $\tilde A$ is a word $\langle p, \mu, x_1, \dots, x_n \rangle$ with $x_i \in K$, where all residues are written in binary. If a machine asks, the answer $\tilde A_{n,K}(x_1, \dots, x_n)$ replaces the question on the query tape in one step. A word that is not a question gets the empty word as the answer.
 :::
 
-There are many such extensions. The polynomials for different $n$ and $K$ have nothing to do with each other away from the words. The classes $\mathrm{P}^{\tilde A}$, $\mathrm{NP}^{\tilde A}$ and so on are defined as for an oracle. In polynomial time a machine can use fields with up to $2^{p(n)}$ elements, for a polynomial $p$. A question at a word gives the oracle $A$ back, so $\mathrm{P}^A \subseteq \mathrm{P}^{\tilde A}$ and $\mathrm{NP}^A \subseteq \mathrm{NP}^{\tilde A}$.
+Aaronson and Wigderson allow any constant in place of $2$.
+
+There are many such extensions. The polynomials for different $n$ and $K$ have nothing to do with each other away from the words. The classes $\mathrm{P}^{\tilde A}$, $\mathrm{NP}^{\tilde A}$ and so on are defined as for an oracle. In polynomial time a machine can use fields with up to $2^{q(n)}$ elements, for a polynomial $q$. A question at a word gives the oracle $A$ back, so $\mathrm{P}^A \subseteq \mathrm{P}^{\tilde A}$ and $\mathrm{NP}^A \subseteq \mathrm{NP}^{\tilde A}$.
 
 One extension is the simplest. For $w \in \{0, 1\}^n$ let
 $$ \delta_w(x) = \prod_{w_i = 1} x_i \prod_{w_i = 0} (1 - x_i) , \qquad \tilde A_{n,K}(x) = \sum_{w \in A, \, |w| = n} \delta_w(x) . $$ {#eq:barr-multilinear}
@@ -50,7 +52,7 @@ func Extend(p int, f, x []int) int {
 ## Statements that algebrize
 
 ::: definition def:barr-algebrize (Algebrization) {lean="none: Mathlib has no classes defined by time"}
-Let $\mathcal{C}$ and $\mathcal{D}$ be two classes that are defined by machines.
+Let $\mathcal{C}$ and $\mathcal{D}$ be two classes that are defined by machines or circuits.
 
 1. The statement $\mathcal{C} \subseteq \mathcal{D}$ *algebrizes* if $\mathcal{C}^A \subseteq \mathcal{D}^{\tilde A}$ for each set $A$ and each low-degree extension $\tilde A$ of $A$.
 2. The statement $\mathcal{C} \not\subseteq \mathcal{D}$ *algebrizes* if $\mathcal{C}^{\tilde A} \not\subseteq \mathcal{D}^A$ for each set $A$ and each low-degree extension $\tilde A$ of $A$.
@@ -107,14 +109,14 @@ With the final $A$ and $\tilde A$ the machine $P_i$ is wrong on $1^{n_i}$: it ac
 :::
 
 ::: proof (of Part 2)
-Let $A = \mathrm{TQBF}$, and let $\tilde A$ be the multilinear extension of @eq:barr-multilinear over each $K$. We show that $\tilde A$ can be computed in polynomial space. Given a word, first check that it is a question. For this, test all possible divisors of $p$ and of $\mu$. Then go through all words $w \in \{0, 1\}^n$ one after the other. For each $w$ decide if $w \in \mathrm{TQBF}$ (@thm:spcx-tqbf). If yes, compute $\delta_w(x)$ with $n$ multiplications in $K$ and add it to the sum. Only one element for the sum and one for the product stay on the tape, and an element is not longer than the question.
+Let $A = \mathrm{TQBF}$, and let $\tilde A$ be the multilinear extension of @eq:barr-multilinear over each $K$. We show that $\tilde A$ can be computed in polynomial space. Given a word, first check that it is a question. For this, test all possible divisors of $p$ and of $\mu$. Then go through all words $w \in \{0, 1\}^n$ one after the other. For each $w$ decide if $w \in \mathrm{TQBF}$ (@thm:spcx-tqbf). If yes, compute $\delta_w(x)$ with $n$ multiplications in $K$ and add it to the sum. Only one element for the sum and one for the product stay on the tape, and the length of an element is polynomial in the length of the question.
 
 A machine for a set in $\mathrm{NP}^{\tilde A}$ runs in polynomial time, so its questions have polynomial length. A deterministic machine goes through all paths and computes all answers itself, in polynomial space. So $\mathrm{NP}^{\tilde A} \subseteq \mathrm{PSPACE}$. By @thm:phie-baker-gill-solovay $\mathrm{PSPACE} = \mathrm{P}^{\mathrm{TQBF}} = \mathrm{P}^A$.
 :::
 
-## Why degree 2
+## Why the proof uses degree 2
 
-With multilinear polynomials only, the first part is false. In @ex:barr-five the point $(3, 3)$ is $(\frac12, \frac12)$, since $2 \cdot 3 = 1$ in $\mathbb{F}_5$.
+With multilinear polynomials only, this proof of the first part fails, because the set $L_A$ becomes easy. Aaronson and Wigderson prove the first part for multilinear extensions too, with another set and another method [@aaronsonwigderson2009]. In @ex:barr-five the point $(3, 3)$ is $(\frac12, \frac12)$, since $2 \cdot 3 = 1$ in $\mathbb{F}_5$.
 
 ::: proposition prop:barr-point (One point gives the sum) {lean="none: a finite sum of products; Mathlib has no oracle machines"}
 Let $q$ be a multilinear polynomial in $n \geq 1$ variables over $\mathbb{F}_p$ with an odd prime $p$. Then
@@ -125,7 +127,7 @@ So if $\tilde A$ is the multilinear extension of $A$, then $L_A = \{ 1^n : A \te
 ::: proof
 We have $q = \sum_w q(w) \, \delta_w$, and each $\delta_w$ has the value $2^{-n}$ at this point, since $1 - \frac12 = \frac12$.
 
-Let $a \leq 2^n$ be the number of words of length $n$ in $A$. For an odd prime $p$ one question gives $2^{-n} a$ modulo $p$, so it tells if $p$ divides $a$. Ask this for the first $n$ odd primes. Their product is at least $3^n > 2^n$. So all of them divide $a$ only if $a = 0$. By @lem:spcx-primes these primes are bounded by a polynomial in $n$, and trial division finds them.
+Let $a \leq 2^n$ be the number of words of length $n$ in $A$. For an odd prime $p$ one question gives $2^{-n} a$ modulo $p$, so it tells if $p$ divides $a$. Ask this for the first $n$ odd primes. Their product is at least $3^n > 2^n$. So all of them divide $a$ only if $a = 0$. By @lem:spcx-primes these primes are bounded by a polynomial in $n$, and trial division finds them. For $n = 0$ one question to $\tilde A_{0,K}$ is enough.
 :::
 
 A field of characteristic $2$ has no point $\frac12$. For such a field the proposition says nothing. The lemma has no exception for these fields, since it never divides by $2$.

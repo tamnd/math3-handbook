@@ -39,7 +39,7 @@ func TestGap(t *testing.T) {
 	}
 }
 
-// TestMean gives the numbers of the compute exercise.
+// TestMean compares the mean size of random functions of three variables with the exact mean.
 func TestMean(t *testing.T) {
 	var size [256]int
 	for f := range size {

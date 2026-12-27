@@ -8,7 +8,7 @@ T. Baker, J. Gill and R. Solovay published the two oracles for $\mathrm{P}$ and 
 
 C. H. Bennett and Gill studied the random oracle in 1981 [@bennettgill1981]. They proved for a random $A$ that each of the classes for logarithmic space, $\mathrm{P}^A$, $\mathrm{NP}^A$, $\mathrm{PP}^A$ and $\mathrm{PSPACE}^A$ is properly contained in the next, with probability $1$. They also conjectured that a statement on such classes is true without an oracle if it is true with probability $1$ for a random oracle. @pit:barr-random-oracle shows why the kind of statement must be restricted.
 
-H. Buhrman, L. Fortnow and T. Thierauf proved in 1998 that a class above $\mathrm{NEXP}$ with random bits is not in $\mathrm{P/poly}$ [@buhrmanfortnowthierauf1998]. With a certain oracle this is false, so the proof does not relativize. Aaronson and Wigderson show that the theorem algebrizes [@aaronsonwigderson2009]. They introduced the term "algebrization" and most of @sec:barr-algebrization. Their paper also explains why a multilinear extension is not enough for Part 1 of @thm:barr-algebrization, with an observation of A. Juma, V. Kabanets, C. Rackoff and A. Shpilka.
+H. Buhrman, L. Fortnow and T. Thierauf proved in 1998 that a class above $\mathrm{NEXP}$ with random bits is not in $\mathrm{P/poly}$ [@buhrmanfortnowthierauf1998]. With a certain oracle this is false, so the proof does not relativize. Aaronson and Wigderson show that the theorem algebrizes [@aaronsonwigderson2009]. They introduced the term "algebrization" and most of @sec:barr-algebrization. Their paper also explains why the set $L_A$ of our proof of Part 1 of @thm:barr-algebrization is easy with a multilinear extension, with an observation of A. Juma, V. Kabanets, C. Rackoff and A. Shpilka.
 
 ## Where it goes
 
