@@ -42,7 +42,7 @@ def panels(left, right):
     left.curve([(a + (b - a) * (i / 120) ** 2, flux(a + (b - a) * (i / 120) ** 2)) for i in range(121)], color="series1")
     left.segment((-3, 0), (0, 0), color="series1", width=1.8)
     left.caption = "the flux"
-    right.axes(-3, 3.25, 0, 1.2, xlabel="x", ylabel="", xticks=[-3, -2, -1, 1, 2, 3], yticks=[0.5, 1], over=0.1)
+    right.axes(-3, 3.25, 0, 1.2, xlabel="x", ylabel="", xticks=[-3, -2, -1, 1, 2, 3], yticks=[1], over=0.1)
     right.curve([(-3 * (i / 160) ** 3, edge(-3 * (i / 160) ** 3)) for i in range(160, -1, -1)], color="series1")
     right.curve([(3 * i / 80, edge(3 * i / 80)) for i in range(81)], color="series2")
     right.point((0, 1), color="ink", r=1.8)

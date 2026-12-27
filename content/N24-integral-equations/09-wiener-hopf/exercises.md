@@ -88,7 +88,7 @@ Let $E_1(x) = \int_1^\infty e^{-xs} \, \frac{ds}{s}$ and $0 < c < 1$. Let $k(x) 
 3. Show that $\sigma$ has exactly one zero $\omega = -i\eta$ with $0 < \eta < 1$. Compute $\eta$ for $c = 0.9$.
 :::
 
-::: exercise exr:whop-milne-edge {level=2}
+::: exercise exr:whop-milne-edge {level=3}
 Let $k(x) = \frac12 E_1(|x|)$, and let $J$ be the solution @eq:whop-milne-solution of Milne's equation. We find $J(0)$ again, now without the factors.
 
 1. Show that $J'(x) = J(0) \, k(x) + \int_0^\infty k(x - y) \, J'(y) \, dy$ for almost all $x > 0$.

@@ -2,7 +2,7 @@
 title: Wiener-Hopf equations
 ---
 
-A particle starts at a point $x > 0$ of a line. At each point that it visits it stops with the probability $\frac14$, and otherwise it jumps to the left or to the right by a random distance with the density $\frac12 e^{-|t|}$. If it lands at a point below 0, it is lost. The mean number of points $\ge 0$ that it visits satisfies
+A particle starts at a point $x > 0$ of a line. At each point that it visits it stops with the probability $\frac14$, and otherwise it jumps to the left or to the right by a random distance with the density $\frac12 e^{-|t|}$. If it lands at a point below 0, it is lost. The mean number of points $\ge 0$ that it visits, with the start, satisfies
 $$ u(x) = 1 + \frac38 \int_0^\infty e^{-|x - y|} \, u(y) \, dy , \qquad x > 0 . $$
 Without the edge at 0 the answer is the constant 4. With the edge it is $u(x) = 4 - 2e^{-x/2}$. How do we find this function? And why is the value at the edge exactly the square root of the value far away?
 
@@ -31,8 +31,8 @@ After this chapter you can:
 
 ## Prerequisites
 
-From this volume you need Section 1.8, with the algebra of a point mass and $L^1(0, \infty)$ (@lem:volt-half-plane, @lem:volt-characters), and the winding number of a function on a closed curve (@def:rhpr-index, @prop:rhpr-index).
+From this volume you need @sec:volt-paley-wiener, with the algebra of a point mass and $L^1(0, \infty)$ (@lem:volt-half-plane, @lem:volt-characters), and the winding number of a function on a closed curve (@def:rhpr-index, @prop:rhpr-index).
 
-From N7 you need the theory of commutative Banach algebras (@thm:gelf-transform, @prop:gelf-maximal, @thm:gelf-wiener), the open mapping theorem (@thm:omap-open-mapping) and Fredholm operators (@def:fred-operator, @def:fred-index, @prop:fred-open). From N8 you need the Fourier transform on $L^1$ and $L^2$ (@thm:ftr-convolution, @thm:ftr-inversion, @cor:ftr-injective, @thm:plch-plancherel). It has another normalization there, and @rem:whop-transform gives the change of variable.
+From N7 you need the theory of commutative Banach algebras (@thm:gelf-transform, @prop:gelf-maximal, @thm:gelf-wiener) and the open mapping theorem (@thm:omap-open-mapping). You also need compact and Fredholm operators (@prop:fred-ideal, @def:fred-operator, @def:fred-index, @prop:fred-open) and one fact on the norm of $L^p$ (@prop:refl-holder-norm). From N8 you need the Fourier transform on $L^1$ and $L^2$ (@thm:ftr-riemann-lebesgue, @thm:ftr-convolution, @prop:ftr-derivative, @thm:ftr-inversion, @cor:ftr-injective, @thm:plch-plancherel), and one result on Sobolev spaces (@prop:tdis-sobolev-integer). The transform has another normalization there, and @rem:whop-transform gives the change of variable.
 
-From N6 you need Young's inequality (@prop:lsp-young-convolution), dense sets and translations in $L^p$ (@thm:lsp-dense, @prop:lsp-translation). From N5 you need the theorems of Morera and Liouville (@thm:cif-morera, @thm:cif-liouville, @prop:cif-polynomial-growth).
+From N6 you need Young's inequality (@prop:lsp-young-convolution), dense sets and translations in $L^p$ (@thm:lsp-dense, @prop:lsp-translation). From N5 you need the theorems of Morera and Liouville (@thm:cif-morera, @thm:cif-liouville, @prop:cif-polynomial-growth). Smaller tools are the Weierstrass theorem of N3 (@thm:sw-weierstrass) and the divergence theorem of N2 (@prop:green-flux-form). Some exercises also use the reflection principle and the identity theorem of N5, and results of Chapter 1 on Volterra equations.

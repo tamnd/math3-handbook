@@ -126,7 +126,7 @@ Insert the first formula in the second one. By Fubini's theorem the double integ
 
 On the whole line the resolvent kernel depends only on $x - y$. Here the third term depends also on the distance of the points from the edge.
 
-For the right side 1 the factors give the answer without the kernel $r$. This explains the edge value of Section 9.1.
+For the right side 1 the factors give the answer without the kernel $r$. This explains the edge value of @sec:whop-opening.
 
 ::: proposition prop:whop-constant (The right side 1) {lean="none: rests on thm:whop-krein"}
 Let $\kappa = 0$. The solution of $W_\sigma u = 1$ in $L^\infty(0, \infty)$ is

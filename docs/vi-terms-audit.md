@@ -6049,7 +6049,7 @@ Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ họ
 
 These words were decided from the plan (docs/plan/84_c7.md) and compared with the registry and with the Vietnamese pages of C4, D1, D3, D12, D14 and P5. They hold for the whole volume. The words of C4, D1, D3, D12, A1 and P1 stay. When a chapter makes a word a registry concept, the registry term rules. The title of the volume is Tối ưu tổ hợp, as the where-next pages of C4, D3, D12 and D14 have it.
 
-These words have no firm source and wait for a native reader (#2560): preflow, excess and active vertex (of a flow), order of largest adjacency, submodular, unimodular (of a matrix), moat, contraction of a set of vertices, blossom inequality, uncrossing, laminar, T-join, polymatroid, circuit of a matroid, extended formulation, slack matrix, nonnegative rank, isolation lemma, dual fitting, integrality gap, slack (of a pair or an edge), one-tree, interval matrix, first closure and lifting (of an inequality), exchange graph, coloop, co-independent, transversal matroid, weight splitting, arboricity, matroid parity problem, supermodular, modular (function), monotone (function on sets), minimum norm point, discrete separation theorem. The first use of each in the volume has the English word in brackets.
+These words have no firm source and wait for a native reader (#2560): preflow, excess and active vertex (of a flow), order of largest adjacency, submodular, unimodular (of a matrix), moat, contraction of a set of vertices, blossom inequality, uncrossing, laminar, T-join, polymatroid, circuit of a matroid, extended formulation, slack matrix, nonnegative rank, isolation lemma, dual fitting, integrality gap, slack (of a pair or an edge), one-tree, interval matrix, first closure and lifting (of an inequality), exchange graph, coloop, co-independent, transversal matroid, weight splitting, arboricity, matroid parity problem, supermodular, modular (function), monotone (function on sets), minimum norm point, discrete separation theorem, half-integral, makespan, iterative rounding, witness (of a client). The first use of each in the volume has the English word in brackets.
 
 Words that need a choice:
 
@@ -6277,7 +6277,36 @@ Words from the pages of Chapter 9, for the later chapters:
 | project; machine; gain; loss; profit | dự án; máy; khoản thu; khoản lỗ; lợi nhuận |
 | shop; block (of a town) | cửa hàng; ô phố |
 
-Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt; 5 Cặp ghép và thuật toán Edmonds; 6 Đa diện cặp ghép; 7 Tính unimodular hoàn toàn và các bài toán quy hoạch nguyên; 8 Tối ưu hóa trên matroid và giao của hai matroid; 9 Hàm dưới môđun.
+Words from the pages of Chapter 10, for the later chapters:
+
+| English | Vietnamese |
+|---|---|
+| to round; to round up; border (for rounding) | làm tròn; làm tròn lên; ngưỡng |
+| pattern (of a proof, of a method) | mẫu chung |
+| half-integral; halves; the part with halves | nửa nguyên; các giá trị một nửa; phần có các giá trị một nửa |
+| set cover; cover; edge cover | phủ tập hợp; phủ; phủ cạnh |
+| price (of an element); to offer | giá; đề nghị trả |
+| dual fitting | phép khớp đối ngẫu, with the English word in brackets at the first use |
+| clause; literal; truth values; satisfied, true (clause) | mệnh đề tuyển; literal; giá trị chân lý; được thỏa mãn, đúng, as in D12 and D14 |
+| fair coin; to toss; expected weight, expected cost | đồng xu cân đối; tung; trọng số kỳ vọng, chi phí kỳ vọng |
+| conditional expected value; to remove the coin | giá trị kỳ vọng có điều kiện; bỏ đồng xu |
+| paid (vertex, edge, place); to pay; payment; share (of the opening cost) | được trả đủ; trả; khoản tiền; phần góp |
+| last step; not needed | bước cuối; không cần thiết |
+| moat; width; to cross; to grow | hào; bề rộng; vượt qua; lớn lên |
+| active; passive (component) | hoạt động; không hoạt động |
+| ends (of the pairs in a Steiner problem) | đỉnh bắt buộc, the word for terminal. Đầu mút stays for the ends of an edge |
+| to separate a pair; speed; time, moment | tách một cặp; tốc độ; thời điểm |
+| place (facility); client; opening cost; open place | địa điểm; khách hàng; chi phí mở; địa điểm mở |
+| witness; conflict; phase; detour; common payer | nhân chứng; xung đột; pha; đường vòng; người trả tiền chung |
+| machine; job; load; makespan | máy; việc; tải; thời gian hoàn thành, with the English word in brackets at the first use |
+| split job; whole job | việc bị chia; việc nguyên |
+| iterative rounding; requirement (of a pair) | phép làm tròn lặp, with the English word in brackets at the first use; yêu cầu |
+| leader (among the clients); group | khách hàng đại diện; nhóm |
+| limit (for all polynomial algorithms); hypothesis | giới hạn; giả thiết. Giới hạn here is not the limit of a sequence |
+| unique games conjecture | giả thuyết trò chơi duy nhất, as in D14 |
+| fire station; site; district; guard; ring road | trạm cứu hỏa; địa điểm; khu phố; người gác; đường vành đai |
+
+Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt; 5 Cặp ghép và thuật toán Edmonds; 6 Đa diện cặp ghép; 7 Tính unimodular hoàn toàn và các bài toán quy hoạch nguyên; 8 Tối ưu hóa trên matroid và giao của hai matroid; 9 Hàm dưới môđun; 10 Làm tròn nghiệm quy hoạch tuyến tính và phương pháp gốc-đối ngẫu.
 
 Terms that the plan homes, by chapter:
 

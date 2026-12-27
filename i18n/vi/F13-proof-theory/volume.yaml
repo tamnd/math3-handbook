@@ -12,7 +12,7 @@ chapters:
   - 03-ordinal-notations
   - 04-gentzen
   - 05-provably-total
-  - 06-independence
+  - 06-indp-unprovable
   - 07-dialectica
   - 08-fragments
   - 09-bounded-arithmetic
@@ -20,6 +20,6 @@ chapters:
   - 11-predicativity
   - 12-beyond-predicativity
 source: content/F13-proof-theory/volume.yaml
-source_hash: "75d5eee6"
+source_hash: "520045c6"
 translator: agent
 reviewed_by: ""
