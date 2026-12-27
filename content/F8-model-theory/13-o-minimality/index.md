@@ -10,7 +10,7 @@ Left: the graph of $x^3 - x$, and in color on the axis the set where it is posit
 
 This chapter studies ordered structures in which only sets of the first kind appear. A structure is *o-minimal* if each definable subset of its line is a finite union of points and intervals. The condition speaks about one dimension only, but it controls the definable sets and functions in all dimensions. Each definable set is cut into finitely many cells of a simple shape. Each definable function is continuous on the pieces of such a cut.
 
-The main example is an ordered field that is real closed. There the definable sets are the semialgebraic sets of Chapter 6. The theory also holds for richer structures, for example for the real field with the exponential function. We state the difficult theorem that this one is o-minimal.
+The main example is an ordered field that is real closed. There the definable sets are the semialgebraic sets of Chapter 6. The theory also holds for richer structures, for example for the real field with the exponential function.
 
 Section 13.2 gives the definition and examples. Sections 13.3 to 13.5 lead to the main theorem, the decomposition into cells. Sections 13.6 and 13.7 use it for components, uniform bounds, the dimension and the Euler characteristic. Section 13.8 states what is known about analytic functions, the exponential function and rational points, and Section 13.9 computes cells of the plane by a program.
 

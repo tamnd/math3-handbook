@@ -55,8 +55,6 @@ This is the theorem of Pila and Wilkie [@pilawilkie2006]. A proof with an append
 Let $X = \{(a, b, c) \in \mathbb{R}^3 : 1 < a, b < 2, \; c = a^b\}$, a definable set in $\mathbb{R}_{\mathrm{exp}}$. For each rational $q \in (1, 2)$ the curve of the points $(a, q, a^q)$ is semialgebraic and lies in $X^{\mathrm{alg}}$. By [@bhardwajvandendries2022, Introduction] these curves are all of $X^{\mathrm{alg}}$. So here $X \setminus X^{\mathrm{alg}}$ has no rational point at all, since $b$ is irrational on it.
 :::
 
-The planned volume F18 is about this theorem and its use in number theory.
-
 ## Families of subsets of the line
 
 O-minimality also limits how a definable family can cut finite sets. A family $\mathcal{S}$ of subsets of $M$ *shatters* a finite set $F \subseteq M$ if each subset of $F$ is of the form $F \cap S$ with $S \in \mathcal{S}$. The *VC dimension* of $\mathcal{S}$ is the largest size of a finite set that $\mathcal{S}$ shatters, or $\infty$ if there is no largest size. Chapter 12 has more on this number.

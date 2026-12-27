@@ -2,11 +2,9 @@
 title: Sets with finitely many pieces
 ---
 
-Two facts about polynomials and one about the sine show what this chapter is about.
-
 A polynomial $p \neq 0$ in one variable has finitely many real roots. Between two neighboring roots it has no change of sign, by the intermediate value theorem. So the set of all $x$ with $p(x) > 0$ is a finite union of open intervals. By elimination of quantifiers more is true (@cor:rcfm-line): each set of real numbers that a formula in $+$, $\cdot$ and $<$ defines is a finite union of points and open intervals.
 
-The sine does not fit into this picture. Its zeros are infinitely many points with no interval between them that belongs to the set. So the sine on all of $\mathbb{R}$ has no definition from $+$, $\cdot$, $<$ and real constants.
+The zeros of the sine are infinitely many points with no interval between them that belongs to the set. So the sine on all of $\mathbb{R}$ has no definition from $+$, $\cdot$, $<$ and real constants.
 
 ## The circle in the plane
 
