@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="192.67pt" viewBox="0 0 302.16 192.67">
 <!-- figure a15-fusn-control from figs/A15/a15-fusn-control.py, function control; fig:fusn-control -->
-<metadata id="m3-figure">{"name": "a15-fusn-control", "source": "figs/A15/a15-fusn-control.py", "function": "control", "labels": ["fig:fusn-control"], "sha256": "3516d61425df4b216fea229008964cdb7dffd6323cce46b620bef0b8e3ea3040", "alt": "Three boxes. On the left P with the elements x = (1 2 3) and y = (4 5 6). On the right, in a large frame with the name C_G(y), above the group g P g inverse with the elements y and (7 1 2), and below again P with y and x. An arrow g goes from the left box to the upper right box, an arrow c from there down to the lower right box, and an arrow n = cg from the left box to the lower right box."}</metadata>
+<metadata id="m3-figure">{"name": "a15-fusn-control", "source": "figs/A15/a15-fusn-control.py", "function": "control", "labels": ["fig:fusn-control"], "sha256": "8b04d62d3a2d3fe68e7b95ead3f3cfb893cc8307c3408c2bd2b0bcb72be5b244", "alt": "Three boxes. On the left P with the elements x = (1 2 3) and y = (4 5 6). On the right, in a large frame with the name C_G(y), above the group g P g inverse with the elements y = g x g inverse and g y g inverse, and below again P with y = n x n inverse and n y n inverse. An arrow g goes from the left box to the upper right box, an arrow c from there down to the lower right box, and an arrow n = cg from the left box to the lower right box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
