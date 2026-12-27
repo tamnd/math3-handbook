@@ -1,0 +1,11 @@
+key: leevaliant2022
+type: inproceedings
+authors: [Jasper C. H. Lee, Paul Valiant]
+title: "Optimal Sub-Gaussian Mean Estimation in R"
+venue: "2021 IEEE 62nd Annual Symposium on Foundations of Computer Science"
+publisher: IEEE
+year: 2022
+pages: 672-683
+doi: 10.1109/FOCS52979.2021.00071
+open: true
+note: An estimator of the mean with the constant of the normal law for each law with a finite variance, which need not be known. The preprint is arXiv 2011.08384.

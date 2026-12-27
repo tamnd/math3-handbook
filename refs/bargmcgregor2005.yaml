@@ -1,0 +1,13 @@
+key: bargmcgregor2005
+type: article
+authors: [Alexander Barg, Andrew McGregor]
+title: Distance distribution of binary codes and the error probability of decoding
+journal: IEEE Transactions on Information Theory
+volume: 51
+number: 12
+year: 2005
+pages: 4237-4246
+doi: 10.1109/tit.2005.858977
+arxiv: "cs/0407011"
+open: true
+note: Finds the exact error exponent of the binary symmetric channel in a range of rates below the critical rate, for the noise from 0.046 up to one half.

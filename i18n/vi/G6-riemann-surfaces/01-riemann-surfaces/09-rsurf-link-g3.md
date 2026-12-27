@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: tọa độ đẳng nhiệt"
 source: content/G6-riemann-surfaces/01-riemann-surfaces/09-rsurf-link-g3.md
-source_hash: "f188dcb7"
+source_hash: "12710f92"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,6 @@ Với một mặt cực tiểu, ta có nhiều hơn thế. Các hàm tọa độ
 
 ## Giống của G3 {#sec:rsurf-link-g3-genus link=G3}
 
-G3 định nghĩa giống của một mặt liên thông compact bằng các quai rời nhau của nó (@def:ggb-genus), và chứng tỏ rằng một mặt giống $g$ có đặc trưng Euler $2 - 2g$ (@thm:ggb-classification). Theo @eq:rsurf-euler-genus, cùng con số đó xác định giống của Mục 1.8. Vậy với một mặt chính quy định hướng liên thông compact $S$, giống của G3 là giống $g(S)$ của cấu trúc phức ở trên, và định lý Gauss-Bonnet toàn cục có dạng
+G3 định nghĩa giống của một mặt liên thông compact bằng các quai rời nhau của nó (@def:ggb-genus), và chứng tỏ rằng một mặt giống $g$ có đặc trưng Euler $2 - 2g$ (@prop:ggb-genus-chi). Theo @eq:rsurf-euler-genus, cùng con số đó xác định giống của Mục 1.8. Vậy với một mặt chính quy định hướng liên thông compact $S$, giống của G3 là giống $g(S)$ của cấu trúc phức ở trên, và định lý Gauss-Bonnet toàn cục có dạng
 $$ \iint_S K \, dA = 2 \pi (2 - 2 g(S)) , $$
 theo @thm:ggb-gauss-bonnet. Định lý đó nói về các mặt trong $\mathbb{R}^3$, nhưng cùng công thức đúng cho một mêtric trên một mặt định hướng compact trừu tượng. Vậy trên một mặt Riemann compact với một mêtric có độ cong hằng $K$, giống xác định dấu của $K$: $K > 0$ khi $g = 0$, $K = 0$ khi $g = 1$ và $K < 0$ khi $g \ge 2$. Chương 10 dùng trường hợp cuối, với mặt phẳng hyperbolic.

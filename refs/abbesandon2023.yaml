@@ -1,0 +1,11 @@
+key: abbesandon2023
+type: article
+authors: [Emmanuel Abbe, Colin Sandon]
+title: "A proof that Reed-Muller codes achieve Shannon capacity on symmetric channels"
+journal: 2023 IEEE 64th Annual Symposium on Foundations of Computer Science (FOCS)
+year: 2023
+pages: 177-193
+doi: 10.1109/focs57990.2023.00020
+arxiv: "2304.02509"
+open: true
+note: Proves that Reed-Muller codes reach the capacity of symmetric channels with binary input, with a small block error.

@@ -1,7 +1,7 @@
 ---
 title: Lời nhắn cho cha mẹ và giáo viên
 source: content/S7-shapes-area-and-volume/00-front/03-s7-for-parents.md
-source_hash: "8c5631ca"
+source_hash: "e9b785af"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Các Chương 1 đến 4 nói về các hình. Chương 1 xây dựng góc như 
 
 Các Chương 5 đến 11 nói về các đại lượng: chu vi (Chương 5), diện tích hình chữ nhật tính bằng mét vuông và với các cạnh là số thập phân (Chương 6), và diện tích hình bình hành, hình tam giác và hình thang (Chương 7). Không có công thức nào đến mà không có lý do: cắt hình ra, di chuyển các mảnh, và được một hình đã biết diện tích. Trong các Chương 8 và 9, trẻ đo các đồ vật tròn bằng một sợi dây, thấy rằng chu vi hình tròn dài hơn 3 lần đường kính một chút, và xếp các miếng cắt của một hình tròn thành một hình gần giống hình chữ nhật. Các Chương 10 và 11 xếp đầy các cái hộp bằng các khối lập phương và mở chúng ra thành hình khai triển.
 
-Số $\pi$ xuất hiện như một kết quả đo, khoảng 3.14. Cuốn sách cho thấy $\pi$ nằm giữa 3 và 4, nhưng chứng minh rằng cùng một số đó đúng cho mọi hình tròn, và chứng minh công thức diện tích hình tròn, phải đợi đến S12 (Hình học và các phép biến hình).
+Số $\pi$ xuất hiện như một kết quả đo, khoảng 3.14. Cuốn sách cho thấy $\pi$ nằm giữa 3 và 4, nhưng chứng minh rằng cùng một số đó đúng cho mọi hình tròn phải đợi đến S12 (Hình học và các phép biến hình). Chứng minh chính xác công thức diện tích hình tròn cần đến giải tích, và N1 (Giải tích) đưa ra chứng minh đó.
 
 ## Ba khó khăn thường gặp
 

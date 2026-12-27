@@ -16,7 +16,7 @@ Other sets of tools give the same points. Georg Mohr in 1672 and Lorenzo Mascher
 
 ## Where it goes
 
-Chapter 12 puts coordinates on the plane. A line becomes an equation of degree 1 and a circle an equation of degree 2, and the meeting points of lines and circles are found by solving these equations. This is the first half of the proof of the converse of @thm:cns-field, sketched in @rem:cns-only-these. The second half, and the proof of @thm:cns-impossible, need the degree of a field extension, which A5, Chapter 3 introduces. The proof that $\pi$ is transcendental uses calculus, and it is in the books on number theory.
+Chapter 12 puts coordinates on the plane. A line becomes an equation of degree 1 and a circle an equation of degree 2, and the meeting points of lines and circles are found by solving these equations. This is the first half of the proof of the converse of @thm:cns-field, sketched in @rem:cns-only-these. The second half, and the proof of @thm:cns-impossible, need the degree of a field extension. A5, Chapter 1 introduces it, and A5, Chapter 3 gives the proofs. The proof that $\pi$ is transcendental uses calculus, and it is in the books on number theory.
 
 The perpendicular bisectors and the angle bisectors of @sec:cns-basic lead to the special points of a triangle in Chapter 9. The triangle construction of @prop:cns-sss-exists is the existence half of the congruence theorems of Chapter 4: SSS says that the three sides fix the triangle, and Axiom 8 says that the triangle is there.
 

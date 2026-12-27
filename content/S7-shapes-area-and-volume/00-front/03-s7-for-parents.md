@@ -10,7 +10,7 @@ Chapters 1 to 4 are about shapes. Chapter 1 builds an angle as an amount of turn
 
 Chapters 5 to 11 are about measures: perimeter (Chapter 5), the area of a rectangle in square metres and with decimal sides (Chapter 6), and the areas of the parallelogram, triangle and trapezoid (Chapter 7). No formula comes without a reason: cut the shape, move the pieces, and get a shape with a known area. In Chapters 8 and 9 the child measures round things with string, finds that a circumference is a little more than 3 diameters, and lays the slices of a circle out as a near rectangle. Chapters 10 and 11 fill boxes with cubes and unfold them into nets.
 
-The number $\pi$ comes in as a measurement, about 3.14. The book shows that $\pi$ is between 3 and 4, but the proofs that the same number works for every circle and of the area of a circle wait for S12 (Geometry and Transformations).
+The number $\pi$ comes in as a measurement, about 3.14. The book shows that $\pi$ is between 3 and 4, but the proof that the same number works for every circle waits for S12 (Geometry and Transformations). An exact proof of the area of a circle needs calculus, and N1 (Calculus) gives it.
 
 ## Three usual difficulties
 

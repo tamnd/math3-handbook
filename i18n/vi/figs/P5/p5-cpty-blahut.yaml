@@ -1,0 +1,5 @@
+# The labels of figs/P5/p5-cpty-blahut.py in Vietnamese.
+'(a)~Z-channel': '(a)~kênh Z'
+'(b)~three inputs': '(b)~ba đầu vào'
+alt:
+  p5-cpty-blahut: "Hai hình với các bước từ 0 đến 12 trên trục hoành và một đường nằm ngang ở mức dung lượng. Hình bên trái: cận trên giảm từ 0.415 xuống đường này, và cận dưới tăng từ 0.315 lên đường này sau vài bước. Hình bên phải: cận trên giảm chậm từ 0.420 xuống 0.338 ở bước 12, vẫn nằm trên đường ở mức 0.329, và cận dưới tăng từ 0.306 lên 0.328."

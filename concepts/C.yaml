@@ -7039,6 +7039,66 @@
     vi: [các cây có hướng từ gốc có chi phí nhỏ nhất]
   home: C7/03-paths-trees/07-spst-arborescences
   prerequisites: [arborescence, minimum-spanning-tree]
+# C7 Chapter 4 Flows and cuts
+- id: flow-decomposition
+  term:
+    en: flow decomposition
+    vi: sự phân tích luồng
+  forms:
+    en: [flow decompositions, decomposition of a flow]
+    vi: [phân tích luồng, các sự phân tích luồng]
+  home: C7/04-flows-cuts/02-fcut-program
+  prerequisites: [network-flow]
+  mathlib: none
+- id: push-relabel-algorithm
+  term:
+    en: push-relabel algorithm
+    vi: thuật toán đẩy và gán nhãn lại
+  forms:
+    en: [push and relabel, push-relabel algorithms]
+    vi: [đẩy và gán nhãn lại]
+  home: C7/04-flows-cuts/03-fcut-push-relabel
+  prerequisites: [network-flow, residual-network]
+  mathlib: none
+- id: minimum-cost-flow
+  term:
+    en: minimum cost flow
+    vi: luồng có chi phí nhỏ nhất
+  forms:
+    en: [minimum cost flows, minimum-cost flow, minimum-cost flows]
+    vi: [các luồng có chi phí nhỏ nhất]
+  home: C7/04-flows-cuts/04-fcut-costs
+  prerequisites: [network-flow, linear-program]
+  mathlib: none
+- id: gomory-hu-tree
+  term:
+    en: Gomory-Hu tree
+    vi: cây Gomory-Hu
+  forms:
+    en: [Gomory-Hu trees]
+    vi: [các cây Gomory-Hu]
+  home: C7/04-flows-cuts/07-fcut-gomory-hu
+  prerequisites: [s-t-cut]
+  mathlib: none
+- id: global-minimum-cut
+  term:
+    en: global minimum cut
+    vi: lát cắt cực tiểu toàn cục
+  forms:
+    en: [global minimum cuts]
+    vi: [các lát cắt cực tiểu toàn cục]
+  home: C7/04-flows-cuts/08-fcut-global
+  prerequisites: [s-t-cut]
+  mathlib: none
+- id: random-contraction-algorithm
+  term:
+    en: random contraction algorithm
+    vi: thuật toán co ngẫu nhiên
+  forms:
+    en: [random contraction]
+    vi: [co ngẫu nhiên]
+  home: C7/04-flows-cuts/08-fcut-global
+  prerequisites: [global-minimum-cut]
   mathlib: none
 # C9 Chapter 11 The post-quantum standards
 - id: post-quantum-cryptography

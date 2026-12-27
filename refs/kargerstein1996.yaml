@@ -1,0 +1,12 @@
+key: kargerstein1996
+type: article
+authors: [David R. Karger, Clifford Stein]
+title: A new approach to the minimum cut problem
+journal: Journal of the ACM
+volume: 43
+number: 4
+year: 1996
+pages: 601-640
+doi: 10.1145/234533.234534
+open: false
+note: A faster randomized algorithm for the minimum cut that repeats the late contractions more often than the early ones. It also finds all cuts within a factor of the minimum.
