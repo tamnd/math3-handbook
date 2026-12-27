@@ -77,9 +77,11 @@ So $E \ge \frac{2}{27}n^3 - \frac12(n + 1) - n^2 \ge \frac{2}{27}n^3 - 2n^2$.
 The exponent $s(m - s)$ with $m = r(r+1)/2$ and $s = n - r$ for $n = 30$, as a function of the number $r$ of generators. For small $r$ the space $W$ is small. For $r$ near 30 there is no room for a subspace. The maximum 2000 is at $r = 20 = \frac23 \cdot 30$. It is equal to $\frac{2}{27} \cdot 30^3$.
 :::
 
-The number $2/27$ is the correct one. Higman proved the lower bound in 1960 together with an upper bound with the larger factor $2/15$ in place of $2/27$ [@higman1960]. Sims proved in 1965 that there are at most $p^{\frac{2}{27}n^3 + O(n^{8/3})}$ groups of order $p^n$ [@sims1965]. We state the two upper bounds without proof. So in the exponent, the leading term of the true number comes from groups of class at most 2.
+The number $2/27$ is the correct one. Higman proved a lower bound of this form in 1960, together with an upper bound that has the factor $2/15$ in the exponent [@higman1960]. Sims proved in 1965 that there are at most $p^{\frac{2}{27}n^3 + O(n^{8/3})}$ groups of order $p^n$ [@sims1965]. We state the two upper bounds without proof. Together with the theorem the bound of Sims shows that $\frac{2}{27}n^3$ is the true leading term of the exponent.
 
-For small $n$ the bound in the theorem is useless, since $\frac{2}{27}n^3 - 2n^2 < 0$ for $n < 27$. The method gives more if one counts the subspaces exactly. For order $2^9$ and $r = 6$, $s = 3$ the space $W$ has dimension 21. The exact number of subspaces of codimension 3 divided by $|\mathrm{GL}_6(2)|$ is about QQ1. So at least QQ2 groups of order 512 have a quotient $G_6/U$ of this form, and the true number of groups is 10494213. In @exr:pgrp-higman-numbers you compute such numbers for all $n \le 12$.
+For small $n$ the bound in the theorem is useless, since $\frac{2}{27}n^3 - 2n^2 \le 0$ for $n \le 27$. The proof gives more if one counts the subspaces exactly. Take $p = 2$, $r = 6$ and $s = 4$. The space $W$ has dimension $m = 21$, and it has 959458073589354016755 subspaces of codimension 4. The group $\mathrm{GL}_6(2)$ has 20158709760 elements. The quotient is $47595212442.3$. So at least 47595212443 groups of order 1024 are of the form $G_6/U$. This is more than 96 percent of all groups of order 1024. In @exr:pgrp-higman-numbers you compute such numbers for all $n \le 12$.
+
+So most groups of order 1024 are quotients of one group of order $2^{27}$ by central subgroups. An old question asks if almost all finite groups are 2-groups. A preprint of October 2026 announces a proof of this [@liqiao2026]. As of 27 December 2026 it is not published in a journal.
 
 ::: check chk:pgrp-counting
 1. How many groups of order $p^3$ does @prop:pgrp-upper-bound allow, and how many are there?

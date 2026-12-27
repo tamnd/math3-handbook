@@ -83,7 +83,7 @@ The isomorphism is easy to find from the planes. Let $i, j$ generate the first f
 Let $X = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ and $Y = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$. Then $X^2 = Y^2 = 1$ and $XY = -YX$, so $X$ and $Y$ generate a group isomorphic to $D_4$ with the center $\{1, -1\}$. Take $n$ tensor factors, and let $X_i$ and $Y_i$ act in the $i$-th factor. These $2n$ matrices of size $2^n$ generate the group $2_+^{1+2n}$. In quantum computing a product of such matrices describes an error on $n$ quantum bits. The form $\beta$ decides if two errors commute.
 :::
 
-The example gives a representation of degree $2^n$. By @exr:pgrp-extraspecial-characters every irreducible character of an extraspecial group of order $p^{1+2n}$ has degree 1 or $p^n$. Extraspecial groups occur inside many simple groups, as the largest normal 2-subgroup of the centralizer of an involution. We meet the sporadic groups in Chapter 11.
+The example gives a representation of degree $2^n$. By @exr:pgrp-extraspecial-characters every irreducible character of an extraspecial group of order $p^{1+2n}$ has degree 1 or $p^n$. Extraspecial groups also occur as centralizers. In the simple group $\mathrm{GL}_3(2)$ of order 168 there are 21 involutions, all conjugate, so the centralizer of each one has order 8. It is a group $D_4$.
 
 ::: check chk:pgrp-extraspecial
 1. Show that an abelian subgroup of an extraspecial group of order $p^{1+2n}$ has order at most $p^{1+n}$.
