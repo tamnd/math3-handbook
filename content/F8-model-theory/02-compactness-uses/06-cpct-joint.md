@@ -23,7 +23,7 @@ The square for a common elementary substructure $\mathfrak{A}$. All four arrows 
 :::
 
 ::: example ex:cpct-amalgams (One gap, three amalgams)
-Let $\mathfrak{A} = (\mathbb{Q}, <)$. Let $\mathfrak{M}$ be the order on $\mathbb{Q} \cup \{s\}$ and $\mathfrak{N}$ the order on $\mathbb{Q} \cup \{t\}$, where both $s$ and $t$ lie above the rational numbers $q$ with $q \leq 0$ or $q^2 < 2$, and below all others. All three are models of $\operatorname{DLO}$, and by @thm:dfn-dlo-qe they are elementary extensions of $\mathfrak{A}$. In an amalgam $\mathfrak{K}$ we can have $g(s) = t$. But $g(s) < t$ and $t < g(s)$ are possible too, for example in $\mathbb{Q} \cup \{s\} \cup \{t\}$ with more points between $s$ and $t$. So $\mathfrak{K}$ is not unique.
+Let $\mathfrak{A} = (\mathbb{Q}, <)$. Let $\mathfrak{M}$ be the order on $\mathbb{Q} \cup \{s\}$ and $\mathfrak{N}$ the order on $\mathbb{Q} \cup \{t\}$, where both $s$ and $t$ lie above the rational numbers $q$ with $q \leq 0$ or $q^2 < 2$, and below all others. All three are models of $\operatorname{DLO}$, and by @thm:dfn-dlo-qe $\mathfrak{M}$ and $\mathfrak{N}$ are elementary extensions of $\mathfrak{A}$. In an amalgam $\mathfrak{K}$ we can have $g(s) = t$. But $g(s) < t$ and $t < g(s)$ are possible too, for example in $\mathbb{Q} \cup \{s\} \cup \{t\}$ with more points between $s$ and $t$. So $\mathfrak{K}$ is not unique.
 :::
 
 ## Two languages
@@ -63,7 +63,7 @@ The $\mathfrak{M}_i$ form an elementary chain in the language $\mathcal{L}_1$, a
 Now give each symbol of $\mathcal{L}_2$ that is not in $\mathcal{L}_1$ the meaning on $M$ that it has on $N$, moved by $g^{-1}$. The result is a structure for $\mathcal{L}_1 \cup \mathcal{L}_2$. Its reduct to $\mathcal{L}_1$ is $\mathfrak{M}$, and its reduct to $\mathcal{L}_2$ is isomorphic to $\mathfrak{N}$ by $g$. So it is a model of $T_1 \cup T_2$.
 :::
 
-The single maps $g_i$ are not onto. Only the back and forth between the two chains makes the union onto.
+The single maps $g_i$ need not be onto. Only the back and forth between the two chains makes the union onto.
 
 ::: example ex:cpct-not-complete (The common theory must be complete)
 Let $T_1$ say in the language $\{P\}$ that $P$ has exactly one element and that exactly one element is outside $P$. Let $T_2$ say in the language $\{Q\}$ that $Q$ has exactly one element and that exactly two are outside. The common language has only equality. Both theories have models, and $T_0 = \emptyset$ follows from both. But a model of both would have two and three elements. The theory $T_0$ is not complete: it does not decide the number of elements.
