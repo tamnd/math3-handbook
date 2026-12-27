@@ -19,10 +19,10 @@ for _u, _a in zip(U, (0.189, 0.219, 0.234)):
     _s = sum(k(_u, (j + 0.5) / 4000) for j in range(4000)) / 4000
     assert abs(_s - math.atan(1 / _u) / (2 * math.pi)) < 1e-6 and abs(_s - _a) < 5e-4
 
-ALT = ("Left: a square with the corner 0 at the lower left. A dot x is on the lower side near the corner. Two segments go "
-       "from x to the two ends of the left side, and the angle between them is marked. A dot y is on the left side. "
-       "Right: three falling curves over v from 0 to 1. For u = 0.4 the curve starts at 0.4 and falls slowly. For u = 0.2 "
-       "it starts at 0.8. For u = 0.1 it starts at 1.6 and falls fast.")
+ALT = ("Left: a square with the corner 0 at the lower left. A dot x is on the lower side near the corner. A "
+       "segment goes from x to the upper end of the left side, and the angle between it and the lower side is "
+       "marked. A dot y is on the left side. Right: three falling curves over v from 0 to 1. For u = 0.4 the curve "
+       "starts at 0.4 and falls slowly. For u = 0.2 it starts at 0.8. For u = 0.1 it starts at 1.6 and falls fast.")
 
 
 @figure("n24-layr-corner", size=(FULL * 0.98, 2.4), panels=2, share=False, ratios=(1, 1.7), aspect="auto", alt=ALT)

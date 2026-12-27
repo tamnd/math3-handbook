@@ -52,7 +52,7 @@ Step 2 is where the vanishing of one Schur functor enters: it bounds $p$ and $q$
 
 ## Semisimple categories
 
-A *symmetric fusion category* over $K$ is a tensor category over $K$ (@def:rgpv-tensor-category) with a symmetry that is semisimple and has finitely many simple objects, up to isomorphism.
+A *symmetric fusion category* over $K$ is a semisimple tensor category over $K$ (@def:rgpv-tensor-category) with a symmetry and with finitely many simple objects, up to isomorphism.
 
 ::: corollary cor:dlgn-fusion (Symmetric fusion categories)
 Let $K$ be algebraically closed of characteristic 0. Each symmetric fusion category over $K$ is equivalent, as a $K$-linear symmetric monoidal category, to $\operatorname{Rep}_K(G, \varepsilon)$ for a finite group $G$ and a central element $\varepsilon$ with $\varepsilon^2 = 1$.
