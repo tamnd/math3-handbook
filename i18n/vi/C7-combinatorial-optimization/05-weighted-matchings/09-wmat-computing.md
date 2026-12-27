@@ -10,7 +10,7 @@ Gói `examples/C7/matching` có các chương trình cho chương này: phương
 
 ## Chỉ dùng số nguyên
 
-Theo @prop:wmat-half-integral, mọi biến đều là bội của $\frac12$ nếu các chi phí là số nguyên. Vậy chương trình lưu $2 y_v$, $2 y_S$ và hai lần độ hở của mỗi cạnh. Tất cả các số này đều nguyên. Trong giới hạn 2, chương trình chia độ hở đã nhân đôi của một cạnh giữa hai nút ngoài cho 2. Chứng minh của mệnh đề nói rằng số này chẵn.
+Theo @prop:wmat-half-integral, mọi biến đều là bội của $\frac12$ nếu các chi phí là số nguyên. Vậy chương trình lưu $2 y_v$, $2 y_S$ và hai lần độ hở của mỗi cạnh. Tất cả các số này đều nguyên. Trong giới hạn 2, chương trình chia độ hở đã nhân đôi của một cạnh giữa hai nút ngoài cho 2. Chứng minh của mệnh đề cho thấy độ hở đã nhân đôi ấy là số chẵn.
 
 ## Bộ kiểm tra
 
@@ -63,10 +63,10 @@ Các phép thử của gói dùng bộ kiểm tra trên 4000 đồ thị ngẫu 
 ::: example ex:wmat-second-proof (Một chứng minh thứ hai cho các thị trấn)
 Với tám thị trấn, chương trình không tìm ra các hình tròn của Mục 5.1. Nó trả về các cặp AB, CF, DG và EH với các bán kính
 $$ y_A = y_C = y_F = y_G = \tfrac52, \qquad y_B = y_E = y_H = 2, \qquad y_D = \tfrac32 , $$
-và với một con hào rộng $\frac12$ quanh B, E và H. Các bán kính có tổng $\frac{35}{2}$, và cộng thêm hào thì được 18. Hãy kiểm tra một con đường vượt qua hào: AB có $\frac52 + 2 + \frac12 = 5$ km. Có nhiều nghiệm đối ngẫu tối ưu, và chương trình trả về một trong số đó. Vì vậy một phép thử không được so sánh nghiệm đối ngẫu với một nghiệm đã lưu. Nó phải kiểm tra nghiệm ấy.
+và với một con hào rộng $\frac12$ quanh B, E và H. Các bán kính có tổng $\frac{35}{2}$, và cộng thêm hào thì được 18. Hãy kiểm tra một con đường vượt qua hào: AB có $\frac52 + 2 + \frac12 = 5$ km. Có nhiều nghiệm đối ngẫu tối ưu, và chương trình trả về một trong số đó. Vì vậy một phép thử không được so sánh nghiệm đối ngẫu với một nghiệm đã lưu. Nó phải kiểm tra chính nghiệm mà chương trình trả về.
 :::
 
-## Phải làm việc bao nhiêu?
+## Chương trình phải làm bao nhiêu việc?
 
 Bảng sau cho các lần chạy với các điểm ngẫu nhiên trong một hình vuông cạnh 1000. Mỗi cặp điểm có chi phí là khoảng cách của nó, làm tròn lên thành số nguyên. Số vòng là số lần thay đổi nghiệm đối ngẫu. Hai cột cuối cho số hào lúc kết thúc và tổng các bề rộng của chúng.
 

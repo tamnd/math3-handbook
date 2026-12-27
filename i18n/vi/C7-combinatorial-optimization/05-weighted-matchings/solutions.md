@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C7-combinatorial-optimization/05-weighted-matchings/solutions.md
-source_hash: "7bd628e5"
+source_hash: "e85afcc7"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ reviewed_by: ""
 1. Số $\varepsilon$ có thể bằng 0. Với chi phí thực, các số $\varepsilon$ dương cũng có thể ngày càng nhỏ đi, đến mức giá trị không bao giờ vượt qua một cận nào đó.
 2. Câu trả lời thứ hai, vì 9 lẻ. Nếu đồ thị là đầy đủ thì $G - A$ có nhiều nhất một thành phần. Số này chỉ lớn hơn $\lvert A \rvert$ khi $A = \emptyset$.
 3. Ở chỗ đếm số lần mở ra. Các đỉnh của một bông hoa mới vẫn là đỉnh ngoài trong pha đó. Vậy bông hoa không được mở ra trước pha sau, và chỉ các bông hoa cũ được tính.
-4. Hai. Một bông hoa có 7 đỉnh cùng với mọi bông hoa bên trong nó có nhiều nhất là $(7 - 1)/2 = 3$ bông.
+4. Hai. Tính cả bông hoa có 7 đỉnh và mọi bông hoa bên trong nó, có nhiều nhất $(7 - 1)/2 = 3$ bông.
 :::
 
 ::: answer chk:wmat-variants
@@ -100,7 +100,7 @@ Với một $T$-nối, thành phần có $a$ và $b$ chứa một số chẵn đ
 :::
 
 ::: solution exr:wmat-bottleneck
-Với một số $t$, gọi $G_t$ là đồ thị hai phía gồm mọi cặp có $s_{ij} \ge t$. Có một phép phân công có chất lượng nhỏ nhất ít nhất bằng $t$ khi và chỉ khi $G_t$ có một cặp ghép hoàn hảo. Nếu $t$ tăng thì $G_t$ mất đi các cạnh. Vậy hãy sắp thứ tự các giá trị khác nhau, có nhiều nhất $n^2$ giá trị, và tìm giá trị tốt lớn nhất $t$ bằng cách chia đôi danh sách. Giá trị nhỏ nhất lúc nào cũng tốt. Việc này cần nhiều nhất $\lceil \log_2 n^2 \rceil + 1 = O(\log n)$ phép thử, và mỗi phép thử là một lần tìm cặp ghép lớn nhất. Cặp ghép hoàn hảo của $G_t$ tốt cuối cùng là câu trả lời.
+Với một số $t$, gọi $G_t$ là đồ thị hai phía gồm mọi cặp có $s_{ij} \ge t$. Có một phép phân công có chất lượng nhỏ nhất ít nhất bằng $t$ khi và chỉ khi $G_t$ có một cặp ghép hoàn hảo. Nếu $t$ tăng thì $G_t$ mất đi các cạnh. Vậy hãy sắp thứ tự các giá trị khác nhau, có nhiều nhất $n^2$ giá trị, và tìm giá trị tốt lớn nhất $t$ bằng cách chia đôi danh sách. Giá trị nhỏ nhất lúc nào cũng tốt. Việc này cần nhiều nhất $\lceil \log_2 n^2 \rceil + 1 = O(\log n)$ phép thử, và mỗi phép thử là một lần tìm cặp ghép lớn nhất. Câu trả lời là một cặp ghép hoàn hảo của $G_t$ với giá trị tốt lớn nhất ấy.
 :::
 
 ::: solution exr:wmat-greedy-half
@@ -122,7 +122,7 @@ Có hữu hạn $\{s, t\}$-nối, và có ít nhất một, nên có một $J$ r
 :::
 
 ::: solution exr:wmat-join-exists
-Nếu có một $T$-nối thì các số là chẵn, theo @lem:wmat-join-paths. Bây giờ cho chúng chẵn. Trong mỗi thành phần, hãy ghép các đỉnh của $T$ thành từng cặp, và chọn một đường đi cho mỗi cặp. Theo @eq:wmat-join-sum, hiệu đối xứng của mọi đường đi này là một $T$-nối.
+Nếu có một $T$-nối thì điều kiện trong đề bài đúng, theo @lem:wmat-join-paths. Bây giờ giả sử điều kiện ấy đúng. Trong mỗi thành phần, hãy ghép các đỉnh của $T$ thành từng cặp, và chọn một đường đi cho mỗi cặp. Theo @eq:wmat-join-sum, hiệu đối xứng của mọi đường đi này là một $T$-nối.
 
 Cho $G$ là một cây, $J$ là một $T$-nối, và $e$ là một cạnh. Bỏ $e$ đi thì cây có hai phần. Gọi $K$ là một trong hai phần ấy. Tổng các bậc trong $(V, J)$ trên các đỉnh của $K$ tính mỗi cạnh của $J$ nằm trong $K$ hai lần và tính $e$ một lần, nếu $e \in J$. Tổng này có cùng tính chẵn lẻ với $\lvert T \cap K \rvert$. Vậy $e \in J$ khi và chỉ khi $\lvert T \cap K \rvert$ lẻ. Điều này mô tả $J$ hoàn toàn, nên có nhiều nhất một tập như thế.
 :::
@@ -130,7 +130,7 @@ Cho $G$ là một cây, $J$ là một $T$-nối, và $e$ là một cạnh. Bỏ 
 ::: solution exr:wmat-directed-postman
 Cho một hành trình khép kín dùng con phố $a$ đúng $k_a \ge 1$ lần, và đặt $f_a = k_a - 1 \ge 0$. Hành trình đi vào mỗi giao lộ $v$ bao nhiêu lần thì đi ra khỏi đó bấy nhiêu lần. Vậy số lượt đi thêm ra khỏi $v$ trừ số lượt đi thêm vào $v$ bằng $b_v$, là số con phố đi vào $v$ trừ số con phố đi ra khỏi $v$. Các số $f$ này là một luồng nguyên có lượng cung cấp $b_v$ tại $v$. Tổng của mọi $b_v$ là 0.
 
-Một luồng như thế có thể được cắt thành các đường đi và các chu trình có hướng, trong đó có $b_v$ đường đi bắt đầu tại mỗi $v$ có $b_v > 0$ và $-b_v$ đường đi kết thúc tại mỗi $v$ có $b_v < 0$. Các chu trình có chi phí ít nhất là 0, và một đường đi có chi phí ít nhất bằng khoảng cách giữa hai đầu của nó. Vậy hãy đặt $b_v$ người cho mỗi $v$ có $b_v > 0$ và $-b_v$ việc cho mỗi $v$ có $b_v < 0$. Chi phí của một cặp là độ dài của một đường đi có hướng ngắn nhất. Các độ dài này là hữu hạn, vì từ mỗi giao lộ ta tới được mọi giao lộ khác. Mỗi luồng có chi phí ít nhất bằng chi phí của một phép phân công rẻ nhất. Ngược lại, các đường đi ngắn nhất của một phép phân công rẻ nhất cho một luồng có chi phí này, và theo @thm:wmat-egervary đó là một luồng nguyên. Cứ mỗi lần một đường đi dùng $a$, hãy thêm một bản sao của nó. Bây giờ mỗi giao lộ có số con phố đi vào bằng số con phố đi ra, và đồ thị liên thông. Theo @thm:dig-euler-directed, có một hành trình khép kín qua mọi con phố và mọi bản sao.
+Một luồng như thế có thể được cắt thành các đường đi và các chu trình có hướng, trong đó có $b_v$ đường đi bắt đầu tại mỗi $v$ có $b_v > 0$ và $-b_v$ đường đi kết thúc tại mỗi $v$ có $b_v < 0$. Các chu trình có chi phí ít nhất là 0, và một đường đi có chi phí ít nhất bằng khoảng cách giữa hai đầu của nó. Vậy hãy đặt $b_v$ người cho mỗi $v$ có $b_v > 0$ và $-b_v$ việc cho mỗi $v$ có $b_v < 0$. Chi phí của một cặp là độ dài của một đường đi có hướng ngắn nhất. Các độ dài này là hữu hạn, vì từ mỗi giao lộ ta tới được mọi giao lộ khác. Mỗi luồng có chi phí ít nhất bằng chi phí của một phép phân công rẻ nhất. Ngược lại, các đường đi ngắn nhất của một phép phân công rẻ nhất cho một luồng có chi phí này, và theo @thm:wmat-egervary đó là một luồng nguyên. Mỗi lần một đường đi dùng con phố $a$, hãy thêm một bản sao của con phố ấy. Bây giờ mỗi giao lộ có số con phố đi vào bằng số con phố đi ra, và đồ thị liên thông. Theo @thm:dig-euler-directed, có một hành trình khép kín qua mọi con phố và mọi bản sao.
 
 Một con phố có thể được dùng ba lần. Lấy ba con phố từ $x$ đến $y$ và một con phố từ $y$ đến $x$. Khi đó mỗi hành trình khép kín dùng mọi con phố đi từ $y$ đến $x$ ít nhất ba lần.
 :::
@@ -183,7 +183,7 @@ Nó nối hai nút ngoài, nên giới hạn 2 cho $\varepsilon \le y_v$. Sau v�
 
 3. Đặt $J = E \setminus F$. Tại mỗi mặt, bậc trong $F^*$ và bậc trong $J^*$ cộng lại bằng bậc trong $G^*$. Vậy mọi bậc trong $F^*$ đều chẵn khi và chỉ khi $J^*$ có bậc lẻ đúng tại các mặt của $T$. Điều này nói rằng $J^*$ là một $T$-nối. Một khuyên được tính hai lần và không ảnh hưởng đến tính chẵn lẻ. Vì $w(F) = w(E) - w(J)$, một lát cắt lớn nhất ứng với một $T$-nối rẻ nhất.
 
-Để tính nó, hãy đưa mỗi khuyên của $G^*$ vào $J$ nếu trọng số của nó âm, và bỏ nó ra nếu không. Với các cạnh khác, hãy dùng @eq:wmat-join-negative và @thm:wmat-t-join. Đồ thị $G^*$ có nhiều nhất $m + 1$ mặt và $m$ cạnh, nên thời gian là đa thức.
+Để tính nó, hãy đưa mỗi khuyên của $G^*$ vào $J$ nếu trọng số của nó âm, và bỏ nó ra nếu không. Với các cạnh khác, hãy dùng @eq:wmat-join-negative và @thm:wmat-t-join. Đồ thị $G^*$ có nhiều nhất $m + 1$ đỉnh và $m$ cạnh, nên thời gian là đa thức.
 
 4. Bản đồ có các mặt ABC, ABH và BEH với ba con đường, BCDE và CDGF với bốn con đường, và mặt ngoài với bảy con đường AC, CF, FG, GD, DE, EH và HA. Vậy $T$ gồm ba mặt đầu và mặt ngoài. Tập rẻ nhất gồm hai con đường AB và EH với 9 km: AB nối các mặt ABC và ABH, còn EH nối BEH với mặt ngoài. Vậy lát cắt lớn nhất có $57 - 9 = 48$ km. Hai phía của nó là A, B, D, F và C, E, G, H, và mọi con đường trừ AB và EH đều nối hai phía.
 :::
