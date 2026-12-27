@@ -1,0 +1,13 @@
+key: merzon2021
+type: incollection
+authors: [A. Merzon, P. Zhevandrov, J. E. De la Paz Méndez, T. J. Villalba Vega]
+title: "Time-Dependent Approach to Uniqueness of the Sommerfeld Solution to a Problem of Diffraction by a Half-Plane"
+booktitle: Operator Theory, Functional Analysis and Applications
+publisher: Birkhäuser
+series: "Operator Theory: Advances and Applications"
+year: 2021
+pages: 455-482
+doi: 10.1007/978-3-030-51945-2_23
+arxiv: "1908.01663"
+open: true
+note: Gives Sommerfeld's solution, its history and a proof of its uniqueness.

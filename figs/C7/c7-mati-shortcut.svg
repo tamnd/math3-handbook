@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.24pt" height="122.75pt" viewBox="0 0 353.24 122.75">
 <!-- figure c7-mati-shortcut from figs/C7/c7-mati-shortcut.py, function shortcut; fig:mati-shortcut -->
-<metadata id="m3-figure">{"name": "c7-mati-shortcut", "source": "figs/C7/c7-mati-shortcut.py", "function": "shortcut", "labels": ["fig:mati-shortcut"], "sha256": "a4fa287ec3a0aeec00a2cfe3c197672d43dd9ad998da5b01e66d820b32851b2f", "alt": "Two panels. (a) A graph with the vertices 1, 2, 3, 4: the thick edges y1 from 1 to 2 with color 1 and y2 from 2 to 3 with color 2, two parallel edges x1 with color 2 and x2 with color 3 from 1 to 3, and x0 from 3 to 4 with color 1. (b) The exchange graph with the arcs from x0 to y1, y1 to x1, x1 to y2, y2 to x2, and the thick arc from y1 to x2."}</metadata>
+<metadata id="m3-figure">{"name": "c7-mati-shortcut", "source": "figs/C7/c7-mati-shortcut.py", "function": "shortcut", "labels": ["fig:mati-shortcut"], "sha256": "f17ad218b17d2fd120a33b9913e01f35817731b8215ab2d1f9e9b4e3196bf461", "alt": "Two panels. (a) A graph with the vertices 1, 2, 3, 4: the thick edges y1 from 1 to 2 with color 1 and y2 from 2 to 3 with color 2, two parallel edges x1 with color 2 and x2 with color 3 from 1 to 3, and x0 from 3 to 4 with color 1. (b) The exchange graph with the thin arcs from y1 to x1, x1 to y2 and y2 to x2, and the thick arcs from x0 to y1 and from y1 to x2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

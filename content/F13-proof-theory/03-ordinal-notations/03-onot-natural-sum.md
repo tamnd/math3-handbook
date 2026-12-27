@@ -8,7 +8,7 @@ The ordinary sum places one order after another, and a long order swallows a sho
 
 ## Definition
 
-::: definition def:onot-natural-sum (Natural sum)
+::: definition def:onot-natural-sum (Natural sum) {lean="none: planned in math3-lean with an own type of codes"}
 Let $\alpha = \omega^{\alpha_1} + \dots + \omega^{\alpha_k}$ and $\beta = \omega^{\beta_1} + \dots + \omega^{\beta_l}$ be codes. Their **natural sum** $\alpha \oplus \beta$ is the code whose exponents are $\alpha_1, \dots, \alpha_k, \beta_1, \dots, \beta_l$, sorted such that they do not go up.
 :::
 

@@ -1,0 +1,11 @@
+key: openai2026cb
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Taming implies compatibility on four-manifolds
+series: Preprint of October 6, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/tree/main/preprints/Taming-implies-compatibility-on-four-manifolds-October-6-2026
+open: true
+note: Claims that a smooth almost complex structure on a closed connected manifold of dimension four that some symplectic form tames is compatible with some symplectic form. Not refereed.

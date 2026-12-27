@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N24-integral-equations/00-front/01-n24-how-to-use.md
-source_hash: "45a72091"
+source_hash: "564e896d"
 translator: agent
 reviewed_by: ""
 ---
@@ -111,7 +111,7 @@ Trong chủ đề này, dấu gây ra nhiều lỗi hơn ý tưởng. Các quy t
 - Trong Chương 5, chữ $\Phi$ là hàm $\frac{1}{2\pi} \log \frac{1}{|x|}$, còn trong Chương 6 đến 8 chữ này là một hàm chỉnh hình ở ngoài $\Gamma$.
 - Chữ $S_0$ là toán tử của thế vị lớp đơn, còn $S$ không có chỉ số dưới là toán tử kỳ dị có nhân $\frac{1}{\pi i (\tau - t)}$.
 - Chỉ số của một toán tử $A$ là $\dim \ker A - \dim \operatorname{coker} A$. Chữ $\kappa$ là một số vòng quấn, còn trong Chương 5 thì $\kappa(t)$ là một độ cong.
-- Biến đổi Fourier của N8 có $e^{-2\pi i x \xi}$. Chương 9 dùng $e^{i \omega x}$, như các sách về chủ đề này, và khung đầu tiên của chương nói cách đi từ dạng này sang dạng kia.
+- Biến đổi Fourier của N8 có $e^{-2\pi i x \xi}$. Chương 9 dùng $e^{i \omega x}$, như các sách về chủ đề này, và @rem:whop-transform nói cách đi từ dạng này sang dạng kia.
 
 Các cụm từ “toán tử Hankel” và “ma trận Hankel” luôn được viết đầy đủ, vì tên Hankel cũng thuộc về một phép biến đổi và một hàm. Một tham chiếu như “N7, Mục 9.5” chỉ tới một mục của N7.
 
@@ -135,7 +135,7 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Phương trình có nhớ: Mục 1.2 đến 1.9.
 - Định thức của nhân: Mục 2.2, 2.4 đến 2.9 và 12.2 đến 12.4.
 - Phương trình loại một và bài toán ngược: Mục 1.2 đến 1.4, 1.6, 3.2 đến 3.8 và 4.2 đến 4.9.
-- Một chương trình giải phương trình Laplace: Mục 2.2 đến 2.4, 5.2 đến 5.9, 6.2 đến 6.6, 7.5, 7.6 và 12.2 đến 12.9.
+- Một chương trình giải phương trình Laplace: Mục 2.2 đến 2.4, 5.2 đến 5.9, 6.2 đến 6.6, 7.2, 7.5, 7.6 và 12.2 đến 12.9.
 - Bài toán bước nhảy trong mặt phẳng: Mục 2.3, 6.2 đến 6.8, 7.2 đến 7.5, 7.7 và 8.2 đến 8.9. Đây là lộ trình tới cuốn Phương trình vi phân và sai phân trong miền phức, hiện còn trong kế hoạch.
 - Phương trình trên nửa đường thẳng: Mục 1.2, 1.3, 1.7, 1.8, 8.2 và 9.2 đến 9.8.
 - Định thức Toeplitz: Mục 2.2, 2.4, 2.5, 2.8, 2.9 và 10.2 đến 10.9.

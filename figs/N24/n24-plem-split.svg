@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="147.63pt" viewBox="0 0 358.09 147.63">
 <!-- figure n24-plem-split from figs/N24/n24-plem-split.py, function split; fig:plem-split -->
-<metadata id="m3-figure">{"name": "n24-plem-split", "source": "figs/N24/n24-plem-split.py", "function": "split", "labels": ["fig:plem-split"], "sha256": "945060d8e0cf0f061eea0680cee0ad5ed5b506a2c5f4752ac846841a52c84881", "alt": "Two panels over the angle s from 0 to 2 pi. Left, a wavy curve phi and two lower curves of half its height, which differ from each other by a constant. At each angle the two values add up to phi. Right, two wavy curves that are mirror images of each other in the horizontal axis."}</metadata>
+<metadata id="m3-figure">{"name": "n24-plem-split", "source": "figs/N24/n24-plem-split.py", "function": "split", "labels": ["fig:plem-split"], "sha256": "6b738da7542a67d739787c4630bdaee60c7255806ae77849d5cb94afa13c543e", "alt": "Two panels over the angle s from 0 to 2 pi. Left, a wavy curve phi and two other curves whose waves have half the height, which differ from each other by a constant. At each angle the two values add up to phi. Right, two wavy curves that are mirror images of each other in the horizontal axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,11 @@
+key: li2013
+type: article
+authors: [Shi Li]
+title: "A 1.488 approximation algorithm for the uncapacitated facility location problem"
+journal: Information and Computation
+volume: 222
+year: 2013
+pages: 45-58
+doi: 10.1016/j.ic.2012.01.007
+open: false
+note: "The ratio 1.488 for facility location with metric distances."

@@ -22,7 +22,7 @@ như ta chỉ ra trong @ex:layr-opening. Nhân này không có điểm kỳ dị
 $$ - \frac12 \varphi(t) - \int_0^{2\pi} \frac{\varphi(\tau)}{\pi \, (5 - 3 \cos(t + \tau))} \, d\tau = f(t) , \qquad 0 \le t \le 2\pi , $$ {#eq:layr-opening-equation}
 trong đó $\varphi(t)$ và $f(t)$ là các giá trị tại $\gamma(t)$. Đây là một phương trình loại hai có nhân trơn.
 
-**Tính bằng số.** Lấy $N$ tham số $t_j = \frac{2\pi j}{N}$ và thay tích phân bằng tổng có các trọng số bằng nhau $\frac{2\pi}{N}$. Quy tắc với các bước bằng nhau này chính là quy tắc hình thang cho một hàm có chu kỳ $2\pi$. Ta được $N$ phương trình tuyến tính cho $N$ số $\varphi_j \approx \varphi(t_j)$:
+**Tính bằng số.** Lấy $N$ tham số $t_j = \frac{2\pi j}{N}$ và thay tích phân bằng tổng có các trọng số bằng nhau $\frac{2\pi}{N}$. Quy tắc với các bước bằng nhau này chính là công thức hình thang cho một hàm có chu kỳ $2\pi$. Ta được $N$ phương trình tuyến tính cho $N$ số $\varphi_j \approx \varphi(t_j)$:
 $$ - \frac12 \varphi_i - \frac2N \sum_{j=0}^{N-1} \frac{\varphi_j}{5 - 3 \cos(t_i + t_j)} = f(t_i) , \qquad i = 0, \dots, N - 1 . $$ {#eq:layr-opening-system}
 Cũng quy tắc ấy, áp dụng vào @eq:layr-opening-u, cho $u(x)$. Bảng sau cho các sai số $|u_N - u|$ tại hai điểm, trong đó $u_N$ là giá trị tính từ $N$ nút.
 

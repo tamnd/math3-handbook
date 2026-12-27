@@ -1,0 +1,12 @@
+key: nemhauserwolsey1978
+type: article
+authors: [George L. Nemhauser, Laurence A. Wolsey]
+title: Best algorithms for approximating the maximum of a submodular set function
+journal: Mathematics of Operations Research
+volume: 3
+number: 3
+year: 1978
+pages: 177-188
+doi: 10.1287/moor.3.3.177
+open: false
+note: Shows that no algorithm with a polynomial number of questions has a better guarantee than the greedy algorithm for a monotone submodular function and a bound on the size.

@@ -1,0 +1,12 @@
+key: freedman1999
+type: article
+authors: [David Freedman]
+title: "Wald Lecture: On the Bernstein-von Mises theorem with infinite-dimensional parameters"
+journal: The Annals of Statistics
+volume: 27
+number: 4
+year: 1999
+pages: 1119-1141
+doi: 10.1214/aos/1017938917
+open: true
+note: Infinitely many normal means with normal priors. The squared distance of the parameter and the posterior mean has different laws under the posterior and under a fixed parameter.

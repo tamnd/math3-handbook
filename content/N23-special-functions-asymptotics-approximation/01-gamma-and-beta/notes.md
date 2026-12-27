@@ -14,7 +14,7 @@ Otto Hölder proved in 1886 that $\Gamma$ satisfies no algebraic differential eq
 
 ## Where it goes
 
-Chapter 2 finds the size of $\Gamma$ in the whole slit plane. It gives the formula of Stirling with bounds for the error, and it explains why the trapezoidal rule of @sec:gmfn-computing is so accurate. Chapter 7 uses the Pochhammer symbol for the hypergeometric series, and its value at 1 is a quotient of four gamma functions. The contour of Hankel comes back for the functions of Bessel in Chapter 9 and for the inverse Laplace transform in Chapter 10. In Chapter 11, $\Gamma$ is a Mellin transform, and the integral of Cauchy is one case of a general rule.
+Chapter 2 finds the size of $\Gamma$ in the whole slit plane. It gives the formula of Stirling with bounds for the error, and it explains why the trapezoidal rule of @sec:gmfn-computing is so accurate. Chapter 7 uses the Pochhammer symbol for the hypergeometric series, and its value at 1 is a quotient of four gamma functions. The contour of Hankel comes back for the functions of Bessel in Chapter 9 and for the inverse Laplace transform in Chapter 10. In Chapter 11, $\Gamma$ is the Mellin transform of $e^{-x}$, and its poles give the power series of $e^{-x}$.
 
 ## Other books
 

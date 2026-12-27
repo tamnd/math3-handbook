@@ -1,0 +1,12 @@
+key: burermonteiro2003
+type: article
+authors: [Samuel Burer, Renato D. C. Monteiro]
+title: "A nonlinear programming algorithm for solving semidefinite programs via low-rank factorization"
+journal: Mathematical Programming
+volume: 95
+number: 2
+year: 2003
+pages: 329-357
+doi: 10.1007/s10107-002-0352-8
+open: false
+note: "Solves semidefinite programs through a factor with few columns in place of the matrix."

@@ -1,0 +1,8 @@
+# The labels of figs/C7/c7-lpro-price.py in Vietnamese.
+'(a)~what each road pays': '(a)~mỗi con đường trả bao nhiêu'
+'(b)~what each town gets': '(b)~mỗi thị trấn nhận bao nhiêu'
+'$\mathrm{ab}{:}\,3$': '$\mathrm{ab}{:}\,3$'
+'$\mathrm{bc}{:}\,1$': '$\mathrm{bc}{:}\,1$'
+'$\mathrm{cd}{:}\,1$': '$\mathrm{cd}{:}\,1$'
+alt:
+  c7-lpro-price: '(a) Một hình vuông với các thị trấn a, b, c, d có các trọng số 3, 4, 2, 5. Con đường ab trả 3, bc trả 1, cd trả 1 và ad trả 0. Các thị trấn a, b, c được tô và d để trống. (b) Bốn cột có các chiều cao 3, 4, 2 và 5. Cột a được ab tô đầy với 3. Cột b được tô đầy bởi ab với 3 và bc với 1. Cột c được tô đầy bởi bc với 1 và cd với 1. Cột d chỉ có 1 từ cd và để trống ở phía trên.'

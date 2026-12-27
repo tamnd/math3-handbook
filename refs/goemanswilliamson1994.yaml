@@ -1,0 +1,12 @@
+key: goemanswilliamson1994
+type: article
+authors: [Michel X. Goemans, David P. Williamson]
+title: "New 3/4-approximation algorithms for the maximum satisfiability problem"
+journal: SIAM Journal on Discrete Mathematics
+volume: 7
+number: 4
+year: 1994
+pages: 656-666
+doi: 10.1137/S0895480192243516
+open: false
+note: "Randomized rounding of a linear program for maximum satisfiability, and the better of two solutions, with ratio 3/4."

@@ -73,7 +73,7 @@ A $1$-form $\theta$ on a $3$-manifold is a **contact form** when $\theta \wedge 
 
 By the proof of @prop:frb-form-criterion a contact structure is as far from involutive as possible, since $d\theta(X, Y) = -\theta([X, Y])$ at each point. No two fields in $\ker\theta$ have their bracket in $\ker\theta$ at a point where they are independent. On a manifold of dimension $2m + 1$ the condition is $\theta \wedge (d\theta)^m \ne 0$.
 
-::: proposition prop:frb-contact (The contact planes) {lean="none: this library has not stated it yet"}
+::: proposition prop:frb-contact (The contact planes)
 The $1$-form $\theta = dz - y \, dx$ on $\mathbb{R}^3$ is a contact form, with $\theta \wedge d\theta = dx \wedge dy \wedge dz$. So $\ker\theta$ is not involutive, and no surface is tangent to it near any point. The plane field $\mathcal{H}$ of @ex:frb-four-fields on $S^3$ is not involutive either.
 :::
 
@@ -81,6 +81,9 @@ The $1$-form $\theta = dz - y \, dx$ on $\mathbb{R}^3$ is a contact form, with $
 $d\theta = -dy \wedge dx = dx \wedge dy$. Then $\theta \wedge d\theta = dz \wedge dx \wedge dy - y \, dx \wedge dx \wedge dy = dx \wedge dy \wedge dz$, since moving $dz$ past two factors does not change the sign. @prop:frb-form-criterion and @thm:frb-integrable-involutive give the rest for $\ker\theta$.
 
 On $S^3$, the fields $X_2 = A\mathbf{x}$ and $X_3 = B\mathbf{x}$ are linear, with $A$ and $B$ the matrices of the left products by $j$ and by $k$. For linear fields $[A\mathbf{x}, B\mathbf{x}] = (BA - AB)\mathbf{x}$, by @eq:vff-bracket-coordinates. Here $BA - AB$ is the product by $kj - jk = -2i$. So $[X_2, X_3] = -2X_1$, which is orthogonal to $\mathcal{H}$.
+:::
+
+::: lean prop:frb-contact
 :::
 
 The test is exact arithmetic for polynomial data, and the package `examples/G4/frobenius` runs it with the forms of Chapter 8.

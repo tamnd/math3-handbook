@@ -1,0 +1,12 @@
+key: heaviside1893
+type: article
+authors: [Oliver Heaviside]
+title: On Operators in Physical Mathematics. Part I
+journal: Proceedings of the Royal Society of London
+volume: 52
+number: 315-320
+year: 1893
+pages: 504-529
+doi: 10.1098/rspl.1892.0093
+open: false
+note: Calculates with the operator p = d/dt as with an algebraic quantity, also with powers that are not integers, to solve differential equations. Part II is in volume 54.

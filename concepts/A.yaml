@@ -8700,3 +8700,108 @@
     vi: [các nâng cấp dg]
   home: A10/13-total-derived-functors/08-tdrf-beyond
   prerequisites: [triangulated-category, hom-complex]
+- id: semiregular-action
+  term:
+    en: semiregular action
+  forms:
+    en: [semiregular actions]
+  home: A15/01-permutation-groups/02-prim-actions
+  prerequisites: [stabilizer, orbit]
+- id: regular-action
+  term:
+    en: regular action
+  forms:
+    en: [regular actions]
+  home: A15/01-permutation-groups/02-prim-actions
+  prerequisites: [semiregular-action]
+- id: holomorph
+  term:
+    en: holomorph
+  forms:
+    en: [holomorphs]
+  home: A15/01-permutation-groups/02-prim-actions
+  prerequisites: [semidirect-product, automorphism, regular-action]
+- id: block-of-imprimitivity
+  term:
+    en: block of imprimitivity
+  forms:
+    en: [blocks of imprimitivity]
+  home: A15/01-permutation-groups/03-prim-blocks
+  prerequisites: [orbit, stabilizer]
+- id: block-system
+  term:
+    en: block system
+  forms:
+    en: [block systems]
+  home: A15/01-permutation-groups/03-prim-blocks
+  prerequisites: [block-of-imprimitivity]
+- id: primitive-permutation-group
+  term:
+    en: primitive permutation group
+  forms:
+    en: [primitive permutation groups]
+  home: A15/01-permutation-groups/03-prim-blocks
+  prerequisites: [block-of-imprimitivity, symmetric-group]
+- id: orbital-graph
+  term:
+    en: orbital graph
+  forms:
+    en: [orbital graphs]
+  home: A15/01-permutation-groups/05-prim-orbitals
+  prerequisites: [orbit]
+- id: suborbit
+  term:
+    en: suborbit
+  forms:
+    en: [suborbits]
+  home: A15/01-permutation-groups/05-prim-orbitals
+  prerequisites: [orbit, stabilizer]
+- id: characteristic-subgroup
+  term:
+    en: characteristic subgroup
+  forms:
+    en: [characteristic subgroups]
+  home: A15/01-permutation-groups/06-prim-minimal-normal
+  prerequisites: [automorphism, normal-subgroup]
+- id: minimal-normal-subgroup
+  term:
+    en: minimal normal subgroup
+  forms:
+    en: [minimal normal subgroups]
+  home: A15/01-permutation-groups/06-prim-minimal-normal
+  prerequisites: [normal-subgroup]
+- id: elementary-abelian-group
+  term:
+    en: elementary abelian group
+  forms:
+    en: [elementary abelian groups]
+  home: A15/01-permutation-groups/06-prim-minimal-normal
+  prerequisites: [abelian-group]
+- id: socle-of-group
+  term:
+    en: socle of a group
+  forms:
+    en: [socles of groups]
+  home: A15/01-permutation-groups/06-prim-minimal-normal
+  prerequisites: [minimal-normal-subgroup]
+- id: multiply-transitive-action
+  term:
+    en: multiply transitive action
+  forms:
+    en: [multiply transitive actions]
+  home: A15/01-permutation-groups/07-prim-multiple
+  prerequisites: [orbit]
+- id: sharply-transitive-action
+  term:
+    en: sharply k-transitive action
+  forms:
+    en: [sharply k-transitive actions]
+  home: A15/01-permutation-groups/07-prim-multiple
+  prerequisites: [multiply-transitive-action, regular-action]
+- id: jordan-theorem-primitive-groups
+  term:
+    en: theorem of Jordan on primitive groups
+  forms:
+    en: [theorems of Jordan on primitive groups]
+  home: A15/01-permutation-groups/08-prim-jordan
+  prerequisites: [primitive-permutation-group, alternating-group]

@@ -1,0 +1,12 @@
+key: atkinson1975
+type: article
+authors: [M. D. Atkinson]
+title: An algorithm for finding the blocks of a permutation group
+journal: Mathematics of Computation
+volume: 29
+number: 131
+year: 1975
+pages: 911-913
+doi: 10.1090/S0025-5718-1975-0367030-3
+open: true
+note: The algorithm that joins classes until they form a block system.
