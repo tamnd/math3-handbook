@@ -3,7 +3,7 @@ title: Summary
 ---
 
 - An operator $A$ between Banach spaces is a Fredholm operator exactly when it has an inverse up to compact operators (@thm:gkrn-atkinson). For a Hilbert space this says that the class $[A]$ is invertible in the Calkin algebra. The index depends only on the class, and it is constant along a path of Fredholm operators (@cor:gkrn-calkin).
-- The essential spectrum of $A$ is the set of all $\lambda$ for which $A - \lambda$ is not a Fredholm operator (@eq:gkrn-essential).
+- By @eq:gkrn-essential the essential spectrum of $A$ is the set of all $\lambda$ for which $A - \lambda$ is not a Fredholm operator.
 - If $a$ or $b$ is continuous, then $T(a) T(b) - T(ab)$ is compact (@prop:gkrn-semicommutator). No compact operator $K$ hides the symbol: $\lVert (T(a) + K)(z^n q) \rVert_2 \to \lVert aq \rVert_2$ (@lem:gkrn-translates).
 - The Toeplitz algebra consists of the operators $T(a) + K$ with $a \in C(\mathbb{T})$ and $K$ compact. Modulo compact operators it is $C(\mathbb{T})$ (@thm:gkrn-toeplitz-algebra).
 - For $a \in C(\mathbb{T})$ and compact $K$ the operator $T(a) + K$ is a Fredholm operator exactly when $a$ has no zero on $\mathbb{T}$, and its index is $-\operatorname{wind} a$ (@thm:gkrn-gohberg-krein). The proof joins $a = z^\kappa e^b$ to $z^\kappa$.

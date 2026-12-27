@@ -80,9 +80,9 @@ The first one has two entries that are 0, and $T(a)$ is invertible. The second o
 
 ## Symbols with jumps
 
-Let $a$ be continuous except at finitely many points, with limits from both sides at these points. The curve $a(\mathbb{T})$ is then broken. Israel Gohberg and Nahum Krupnik showed how to close it. At each jump $\tau$ add the segment from the limit $a(\tau - 0)$ before the jump to the limit $a(\tau + 0)$ after it. This gives a closed curve $a^{\#}$. We state their theorem without a proof [@gohbergkrupnik2010].
+Let $a$ be continuous except at finitely many points, with limits from both sides at these points. The curve $a(\mathbb{T})$ is then broken. We close it with segments. At each jump $\tau$ add the segment from the limit $a(\tau - 0)$ before the jump to the limit $a(\tau + 0)$ after it. This gives a closed curve $a^{\#}$. The next theorem goes back to Harold Widom in 1960 and to Israel Gohberg and Nahum Krupnik in 1968 [@widom1960; @gohbergkrupnik2010]. We state it without a proof. The survey [@karlovychshargorodsky2026] sketches one, for all spaces $H^p$ with $1 < p < \infty$.
 
-::: theorem thm:gkrn-jumps (Gohberg and Krupnik) {lean="none: the library has no Toeplitz operators on the Hardy space, and the book states the theorem without a proof"}
+::: theorem thm:gkrn-jumps (Widom, Gohberg and Krupnik) {lean="none: the library has no Toeplitz operators on the Hardy space, and this handbook states the theorem without a proof"}
 Let $a$ be continuous on $\mathbb{T}$ except at finitely many points, with finite limits from both sides at each of them. Then $T(a)$ is a Fredholm operator on $H^2$ if and only if the closed curve $a^{\#}$ does not contain 0. In this case $\operatorname{ind} T(a)$ is minus the winding number of $a^{\#}$ around 0.
 :::
 
@@ -104,7 +104,7 @@ The theorem says the same. The segment from $e^{2\pi i\beta}$ to 1 closes the ar
 The curves of $a_\beta(e^{i\theta}) = e^{i\beta\theta}$ with the segment that closes them, for $\beta = 0.35$, $0.5$ and $0.65$. On the left 0 is outside the closed curve, and the index is 0. In the middle 0 is on the segment, and $T(a)$ is not a Fredholm operator. On the right the curve goes around 0, and the index is $-1$.
 :::
 
-The segment is a fact about the space $H^2$. On the sequence spaces $\ell^p$ with $p \ne 2$ circular arcs take the place of the segments, and their shape depends on $p$ [@rochsilbermann2012]. So for symbols with jumps the index can depend on $p$. For continuous symbols this does not happen, since there is nothing to close.
+The segment is a fact about the space $H^2$. On the sequence spaces $\ell^p$ with $p \ne 2$ circular arcs take the place of the segments, and their shape depends on $p$ [@rochsilbermann2012]. So for symbols with jumps the index can depend on $p$. For a symbol with an absolutely convergent Fourier series this does not happen. Its operator is bounded on each $\ell^p$, and its curve has no gap to close.
 
 ::: check chk:gkrn-systems
 1. Find the index of $T(a)$ for the matrix symbol $a$ with the diagonal entries $z^2$ and $z^{-1}$ and the entry 1 in the first row and second column.

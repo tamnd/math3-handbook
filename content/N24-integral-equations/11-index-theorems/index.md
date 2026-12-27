@@ -2,7 +2,7 @@
 title: "Fredholm index: the theorems of Noether and Gohberg-Krein"
 ---
 
-Hold a rubber band around a nail in the wall. You can stretch it and bend it, but as long as it does not cross the nail, it goes around the nail the same number of times. Now take a linear equation $Au = g$ in infinitely many unknowns. It can have free constants in its solution, and it can have conditions on the right side. This chapter shows that for three families of integral equations the constants minus the conditions are the number of turns of a curve around the point 0.
+Hold a rubber band around a nail in the wall. You can stretch it and bend it, but as long as it does not cross the nail, it goes around the nail the same number of times. Now take a linear equation $Au = g$ in infinitely many unknowns. It can have free constants in its solution, and it can have conditions on the right side. This chapter shows that for three families of integral equations the constants minus the conditions are, up to the sign, the number of turns of a curve around the point 0.
 
 We met such counts three times. In Chapter 8 the number of solutions of a Riemann-Hilbert problem and of a singular integral equation was the winding number of the coefficient. In Chapter 9 the Wiener-Hopf equation on the half-line had null vectors or conditions, and their number was again a winding number. In Chapter 10 the right shift was injective but not onto, and its symbol $z$ goes once around 0. Each time a factorization of the symbol solved the equation, and the count was a by-product.
 

@@ -20,7 +20,7 @@ From $P(\overline{a} g) = 0$ we get in the same way $\overline{\overline{a} g} =
 Thus all Fourier coefficients of $\varphi$ are 0, and $\varphi = 0$ almost everywhere (@thm:fser-uniqueness). By @thm:tplz-log-integrable $f$ and $g$ are different from 0 almost everywhere. So $a = 0$ almost everywhere.
 :::
 
-The result is **Coburn's lemma**. The symbol need not be continuous. The proof uses both sides of the circle: $a f \overline g$ has no coefficients on either side, because $f$ and $g$ are null vectors.
+The result is **Coburn's lemma**. The symbol need not be continuous. The proof uses the two null vectors for two halves of the coefficients of $a f \overline g$. Because of $f$ one half is 0, and because of $g$ the other half is 0.
 
 So a Toeplitz operator that is a Fredholm operator has only one of the two obstacles. It is injective, or its range is the whole space. Its index then gives both dimensions:
 $$ \dim \ker T(a) = \max(\operatorname{ind} T(a), 0) , \qquad \operatorname{codim} \operatorname{ran} T(a) = \max(-\operatorname{ind} T(a), 0) . $$ {#eq:gkrn-both-dimensions}
@@ -44,7 +44,7 @@ $$ \sigma(T(a)) = a(\mathbb{T}) \, \cup \, \{ \lambda \in \mathbb{C} \setminus a
 3. The index of $T(a - \lambda)$ is $-\kappa$. Use @eq:gkrn-both-dimensions, and @lem:fred-closed-range for the range.
 :::
 
-The spectrum is the curve with its holes filled, except the holes with the number 0. This sharpens @thm:tplz-hartman-wintner for continuous symbols: the spectrum contains the curve and lies in its convex hull, and now we know which points between them belong to it. For a real symbol the curve is an interval that is run back and forth. No point has a winding number other than 0, and we get @cor:tplz-real-symbol for continuous symbols again. For a symbol in $H^\infty$ the numbers are never negative, and the points of the holes are the values $a(z)$ with $|z| < 1$.
+The spectrum is the curve with its holes filled, except the holes with the number 0. This sharpens @thm:tplz-hartman-wintner for continuous symbols: the spectrum contains the curve and lies in its convex hull, and now we know which points between them belong to it. For a real symbol the curve is an interval that is run back and forth. No point has a winding number other than 0, and we get @cor:tplz-real-symbol for continuous symbols again. For a symbol in $H^\infty$ the numbers are never negative, and the points of the filled holes are the values $a(z)$ with $|z| < 1$ that do not lie on the curve.
 
 ::: example ex:gkrn-ellipse (An ellipse with its inside)
 Let $a(z) = z + \frac{1}{4z}$. At $z = e^{i\theta}$
