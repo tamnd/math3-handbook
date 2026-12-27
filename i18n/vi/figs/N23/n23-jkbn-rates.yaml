@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-jkbn-rates.py in Vietnamese.
+alt:
+  n23-jkbn-rates: "Lôgarit của sai số theo lôgarit của n, với n từ 2 đến 32. Hai dãy chấm gần như song song, có đường nét liền đi qua, đi xuống chậm, từ khoảng -0.9 và -1.0 đến -2.1 và -2.2. Dãy thứ ba đi xuống nhanh gấp ba, đến -4.7. Một đường cong nét đứt bắt đầu ở phía trên mọi dãy, gần -0.5, uốn xuống và cắt hai dãy phía trên ở gần n = 17 và n = 20. Đường này kết thúc ở khoảng -3.1, cao hơn dãy thứ ba nhiều."
