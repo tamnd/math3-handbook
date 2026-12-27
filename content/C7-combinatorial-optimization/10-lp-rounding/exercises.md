@@ -70,7 +70,7 @@ A digraph has $m \ge 2$ arcs. For each of $r$ calls a nonempty list of paths is 
 2. Write the linear program, and let $W$ be its value. Choose a path for each call at random. Show for $W \ge 6 \ln m$: with a probability of at least $1 - \frac1m$, no arc has more than $W + \sqrt{6 W \ln m}$ paths.
 :::
 
-::: exercise exr:lpro-k-center {level=3}
+::: exercise exr:lpro-k-center {level=3 source=gonzalez1985}
 Given are $n$ points with distances that satisfy the triangle inequality, and a number $k \le n$. Choose $k$ centers such that the largest distance of a point to its nearest center is minimal.
 
 1. Start with any point as the first center. Again and again take the point that is farthest from all chosen centers as the next one. Show that this has the ratio 2.
