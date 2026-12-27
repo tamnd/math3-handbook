@@ -21,7 +21,7 @@ Then $\delta_\pi$ is a Bayes rule for $\pi$. A rule $\delta$ is a Bayes rule for
 
 ::: proof
 Let $\delta$ be any rule. Everything is nonnegative, so Tonelli's theorem and @thm:cexp-disintegration give
-$$ r(\pi, \delta) = \mathbb{E} \int_A L(\vartheta, a) \, \delta(X, da) = \int_{\mathcal{X}} \int_A \rho(a \mid x) \, \delta(x, da) \, M(dx) . $$ {#eq:dcsn-bayes-exchange}
+$$ \begin{aligned} r(\pi, \delta) &= \mathbb{E} \int_A L(\vartheta, a) \, \delta(X, da) \\ &= \int_{\mathcal{X}} \int_A \rho(a \mid x) \, \delta(x, da) \, M(dx) . \end{aligned} $$ {#eq:dcsn-bayes-exchange}
 Let $\rho^*(x) = \rho(\delta_\pi(x) \mid x)$. The inner integral is at least $\rho^*(x)$ for almost every $x$, and it is $\rho^*(x)$ for the rule $\delta_\pi$. So $r(\pi, \delta) \ge r(\pi, \delta_\pi)$, and the right side is finite by the hypothesis. This shows that $\delta_\pi$ is a Bayes rule.
 
 The difference $r(\pi, \delta) - r(\pi, \delta_\pi)$ is the integral of $\int_A (\rho(a \mid x) - \rho^*(x)) \, \delta(x, da) \ge 0$. It is $0$ exactly when this function is $0$ for $M$-almost every $x$. That is the condition in the last statement.

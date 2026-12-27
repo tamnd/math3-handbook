@@ -27,9 +27,9 @@ LOW, TOP = -15.0, 7.0
 found = {(a, b) for a in range(-12, 13) for b in range(-12, 13)
          if abs(a * a - 2 * b * b) == 1 and 0 < a + b * R2 < M and abs(a - b * R2) < M}
 assert found == set(E.values())
-ALT = ("Above, a plane with the four branches of the hyperbolas xy = 1 and xy = -1 on its right half. Seven points lie on "
-       "them, some near the horizontal axis and some near the vertical one. Below, a line with seven evenly spaced points, "
-       "labelled by the exponents from -3 to 3.")
+ALT = ("Above, the right half of a plane with one branch of each of the hyperbolas xy = 1 and xy = -1. Seven points "
+       "lie on them, some near the horizontal axis and some near the vertical one. Below, a line with seven evenly "
+       "spaced points, labelled by the exponents from -3 to 3.")
 
 
 @figure("t2-unth-opening", size=(WIDE * 0.94, 3.6), alt=ALT)

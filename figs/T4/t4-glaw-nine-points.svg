@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="162.07pt" height="224.83pt" viewBox="0 0 162.07 224.83">
 <!-- figure t4-glaw-nine-points from figs/T4/t4-glaw-nine-points.py, function nine; fig:glaw-nine-points -->
-<metadata id="m3-figure">{"name": "t4-glaw-nine-points", "source": "figs/T4/t4-glaw-nine-points.py", "function": "nine", "labels": ["fig:glaw-nine-points"], "sha256": "8d07fd93e023edf8893d463d1a3b75ffbc52cb44017fcd1e949e8e610a5436ed", "alt": "A curve in one piece that opens to the right, with nine marked points: P, Q, R, P * Q, P + Q, Q * R, Q + R and X, and the point O at infinity. Three solid lines and three dashed lines pass through them. Two of the lines are vertical, one solid and one dashed, and they meet at O."}</metadata>
+<metadata id="m3-figure">{"name": "t4-glaw-nine-points", "source": "figs/T4/t4-glaw-nine-points.py", "function": "nine", "labels": ["fig:glaw-nine-points"], "sha256": "7f615f56bea03d7552ba9722a7f25da941d807ff8114ce9a6d4bbb57e075d604", "alt": "A curve in one piece that opens to the right, with eight marked points: P, Q, R, P * Q, P + Q, Q * R, Q + R and X. The ninth point O lies at infinity. Three solid lines and three dashed lines pass through them. Two of the lines are vertical, one solid and one dashed, and they meet at O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -18,7 +18,7 @@ For each prior $\pi$ on $\Theta$ we have $r(\pi) = \inf_{s \in S} \, \langle \pi
 
 ::: proof
 The left side is an infimum over more rules, so it is at most the right side. Let $\delta$ be a rule with $r(\pi, \delta) < \infty$. For $N \ge 1$ let $T_N$ be the set of all $a \in A$ with $\max_i L(\theta_i, a) \le N$. Let $\delta_N$ draw $a$ from $\delta(x, \cdot)$, use it if $a \in T_N$, and otherwise draw a new action from $\delta_0(x, \cdot)$. Then
-$$ R(\theta_i, \delta_N) = \int \int_{T_N} L(\theta_i, a) \, \delta(x, da) \, P_{\theta_i}(dx) + \int \delta(x, A \setminus T_N) \int L(\theta_i, a) \, \delta_0(x, da) \, P_{\theta_i}(dx) . $$
+$$ \begin{aligned} R(\theta_i, \delta_N) &= \int \int_{T_N} L(\theta_i, a) \, \delta(x, da) \, P_{\theta_i}(dx) \\ &\quad + \int \delta(x, A \setminus T_N) \int L(\theta_i, a) \, \delta_0(x, da) \, P_{\theta_i}(dx) . \end{aligned} $$
 This is at most $N + R(\theta_i, \delta_0) < \infty$, so $\delta_N$ has a risk vector in $S$. Let $N \to \infty$. All losses are finite, so the sets $A \setminus T_N$ decrease to the empty set. The first term is at most $R(\theta_i, \delta)$, and the second one tends to $0$ by dominated convergence. Add over the $i$ with $\pi_i > 0$: the limit superior of $r(\pi, \delta_N)$ is at most $r(\pi, \delta)$.
 :::
 

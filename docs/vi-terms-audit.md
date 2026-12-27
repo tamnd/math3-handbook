@@ -5169,6 +5169,16 @@ Words that need a choice:
 | invariant law | phân phối bất biến, which is độ đo bất biến of P4 Chapter 2 when it has mass one |
 | Langevin diffusion; time reversal of a diffusion | khuếch tán Langevin; phép đảo thời gian của một quá trình khuếch tán, as đảo thời gian của xích in P4 Chapter 6 |
 | score in x; score-based diffusion model | hàm điểm theo x, with the word hàm điểm of `score-function` in P2; the P6 score is ∇_x log p_t, the gradient in the state, not the P2 score in the parameter, and the text never links it to that concept; mô hình khuếch tán dựa trên hàm điểm |
+| well posed, well-posedness (of a martingale problem) | đặt chỉnh, tính đặt chỉnh, as in N9 |
+| tight family, tightness; uniformly elliptic, ellipticity | họ chặt, tính chặt, as in P3; eliptic đều, tính eliptic, as in N11 |
+| path space; coordinate process; Wiener measure | không gian quỹ đạo; quá trình tọa độ; độ đo Wiener, as in P3 |
+| regular conditional law; kernel; transition function | phân phối có điều kiện chính quy; hạch; hàm chuyển |
+| gluing (of two solutions, or of a law and a kernel) | dán lại |
+| backward equation; heat kernel; test function; cut-off | phương trình lùi; hạch nhiệt; hàm thử; hàm cắt |
+| cylinder set; diagonal argument; limit point; point mass | tập trụ; lập luận đường chéo; điểm giới hạn; khối lượng điểm |
+| filtered space; continuation (of a path after a stopping time) | không gian có bộ lọc; phần nối tiếp |
+| reflection, mirror image (of a path); long-run average | phép phản xạ, ảnh phản xạ, ảnh gương; trung bình dài hạn |
+| no solution is adapted to the completed filtration of B | không nghiệm nào thích nghi với bộ lọc đầy đủ hóa của B. Tanaka's equation is never said to have "no strong solution", in either language |
 
 Terms that the plan homes, by chapter:
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.84pt" height="176.47pt" viewBox="0 0 320.84 176.47">
 <!-- figure t4-ecff-sato-tate from figs/T4/t4-ecff-sato-tate.py, function sato_tate; fig:ecff-sato-tate -->
-<metadata id="m3-figure">{"name": "t4-ecff-sato-tate", "source": "figs/T4/t4-ecff-sato-tate.py", "function": "sato_tate", "labels": ["fig:ecff-sato-tate"], "sha256": "8460d300e3cc81f0e4a9cffa9a941da0edf1e5c39d78131dcac3abe4ff6e82e1", "alt": "Ten bars over the interval from -1 to 1, low at both ends and about 0.6 to 0.7 high in the middle, with a smooth half-ellipse curve through them that reaches 2 / pi, about 0.64, at t = 0 and falls to 0 at -1 and 1. The bars follow the curve closely."}</metadata>
+<metadata id="m3-figure">{"name": "t4-ecff-sato-tate", "source": "figs/T4/t4-ecff-sato-tate.py", "function": "sato_tate", "labels": ["fig:ecff-sato-tate"], "sha256": "efe488720f37f409bf711de0534805be4a57a4fb9268d28172bca894011ce33d", "alt": "Ten bars over the interval from -1 to 1, low at both ends and about 0.5 to 0.7 high in the middle, with a smooth half-ellipse curve through them that reaches 2 / pi, about 0.64, at t = 0 and falls to 0 at -1 and 1. The bars follow the curve closely."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

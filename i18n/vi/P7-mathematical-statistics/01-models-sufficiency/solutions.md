@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/P7-mathematical-statistics/01-models-sufficiency/solutions.md
-source_hash: "21a10dbb"
+source_hash: "6f92fd13"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ $$ E X = A'(\eta) = \frac{e^\eta}{1 - e^\eta} = \frac{1 - p}{p} , \qquad \operat
 
 ::: solution exr:smod-one-to-one
 1. Cho $\kappa$ là hạch của $T$, đặt $V = f(T)$, gọi $D$ là ảnh của $f$, và cố định một giá trị $t_0$. Đặt $\kappa'(v, B) = \kappa(f^{-1}(v), B)$ với $v \in D$ và $\kappa'(v, B) = \kappa(t_0, B)$ với $v \notin D$. Đây là một hạch xác suất, vì $D$ và $f^{-1}$ đo được. Biến cố $V \in C$ là biến cố $T \in f^{-1}(C)$. Vậy
-$$ P_\theta(X \in B, \, V \in C) = \int_{f^{-1}(C)} \kappa(t, B) \, P_\theta^T(dt) = \int_{f^{-1}(C)} \kappa'(f(t), B) \, P_\theta^T(dt) = \int_C \kappa'(v, B) \, P_\theta^V(dv) . $$
+$$ \begin{aligned} P_\theta(X \in B, \, V \in C) &= \int_{f^{-1}(C)} \kappa(t, B) \, P_\theta^T(dt) = \int_{f^{-1}(C)} \kappa'(f(t), B) \, P_\theta^T(dt) \\ &= \int_C \kappa'(v, B) \, P_\theta^V(dv) . \end{aligned} $$
 Hạch $\kappa'$ không phụ thuộc vào $\theta$, nên $V$ là đủ.
 2. Cho $T = t_0$ là hằng. Nếu $T$ là đủ, thì @eq:smod-sufficient với $C$ là toàn không gian cho $P_\theta(X \in B) = \kappa(t_0, B)$ với mọi $\theta$, nên mọi phân phối bằng nhau. Nếu mọi phân phối bằng $P$, thì $\kappa(t_0, \cdot) = P$ là một hạch dùng được cho mọi $\theta$.
 :::
