@@ -45,7 +45,7 @@ A proof of $\mathrm{P} = \mathrm{NP}$ has tests as well. With the set $B$ of @th
 A proof that passes all tests can still be wrong. The tests find only some errors, but they find them fast.
 
 ::: check chk:barr-ways-around
-1. The proof of @cor:ckts-meyer shows: if $\mathrm{P} = \mathrm{NP}$, then $\mathrm{EXP} \not\subseteq \mathrm{P/poly}$. Does this statement hold with every oracle?
+1. Could the oracle test use the set $B$ of @thm:phie-baker-gill-solovay in place of $\mathrm{TQBF}$?
 2. Someone proves $\mathrm{P} \neq \mathrm{NP}$ with a property that only one function in $2^{2^{n/2}}$ has. Which barrier does this avoid?
 3. Why does the second test use $\mathrm{TQBF}$ and not a random oracle?
 :::

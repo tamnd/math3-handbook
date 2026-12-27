@@ -17695,6 +17695,7 @@ symbols:
     volume: D14
   - latex: '\mathrm{ACC}^0'
     meaning: the sets with circuits of polynomial size and constant depth with gates \mathrm{MOD}_m
+    volume: D14
   # D14 Computational Complexity, Chapter 10
   - latex: '\mathrm{IP}'
     meaning: the sets with interactive proofs
