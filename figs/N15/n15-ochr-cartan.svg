@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.91pt" height="162.03pt" viewBox="0 0 303.91 162.03">
 <!-- figure n15-ochr-cartan from figs/N15/n15-ochr-cartan.py, function draw; fig:ochr-cartan -->
-<metadata id="m3-figure">{"name": "n15-ochr-cartan", "source": "figs/N15/n15-ochr-cartan.py", "function": "draw", "labels": ["fig:ochr-cartan"], "sha256": "b2ffb195135641583192bc786d85a1416382932269e4f4500ff11d31f16f06fb", "alt": "Two panels. On the left, a curve with a corner at 0 that opens to the right, and a dashed vertical line through the corner. On the right, a graph over the c-axis: the horizontal line at height 2, with one point on it over 0, and a second point at height 4 over 0."}</metadata>
+<metadata id="m3-figure">{"name": "n15-ochr-cartan", "source": "figs/N15/n15-ochr-cartan.py", "function": "draw", "labels": ["fig:ochr-cartan"], "sha256": "75f4345acdde35e896bd85731a0033abda612fb023f6dff91bb9055fcbc9cbe8", "alt": "Two panels. On the left, a curve with a corner at 0 that opens to the right, and a dashed vertical line through the corner. On the right, a graph over the c-axis: the horizontal line at height 2, with one point on it over 0, and a second point at height 4 over 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -177,8 +177,6 @@
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.93 Z M 3.4 0 " transform="matrix(0.994, 0, 0, -0.994, 281.751, 134.92)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 267.68 -133.48 L 267.68 -2.58 " transform="matrix(0.994, 0, 0, -0.994, -24.437, 2.229)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.93 Z M 3.4 0 " transform="matrix(0, -0.994, -0.994, 0, 241.649, 6.339)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 266.18 -79.57 L 269.18 -79.57 " transform="matrix(0.994, 0, 0, -0.994, -24.437, 2.229)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 266.18 -25.63 L 269.18 -25.63 " transform="matrix(0.994, 0, 0, -0.994, -24.437, 2.229)"/>
 <path fill="none" stroke-width="1.494" stroke="#962c6a" stroke-miterlimit="10" d="M 227.23 -79.57 L 308.13 -79.57 " transform="matrix(0.994, 0, 0, -0.994, -24.437, 2.229)"/>
 <path fill="#962c6a" d="M 244.22 81.32 C 244.22 79.9 243.07 78.75 241.65 78.75 C 240.23 78.75 239.07 79.9 239.07 81.32 C 239.07 82.75 240.23 83.9 241.65 83.9 C 243.07 83.9 244.22 82.75 244.22 81.32 Z M 244.22 81.32 "/>
 <path fill="#1f2328" d="M 244.22 27.7 C 244.22 26.28 243.07 25.12 241.65 25.12 C 240.23 25.12 239.07 26.28 239.07 27.7 C 239.07 29.12 240.23 30.28 241.65 30.28 C 243.07 30.28 244.22 29.12 244.22 27.7 Z M 244.22 27.7 "/>
@@ -186,10 +184,10 @@
 <use xlink:href="#glyph-0-2" x="289.545" y="136.832"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="233.69" y="83.733"/>
+<use xlink:href="#glyph-2-3" x="233.464" y="90.631"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="233.69" y="30.11"/>
+<use xlink:href="#glyph-2-4" x="231.322" y="30.11"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="246.123" y="91.814"/>

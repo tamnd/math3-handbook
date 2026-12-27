@@ -86,7 +86,7 @@ Let $\mathcal{A}$ be the sheaf of the real analytic functions on $\mathbb{R}^3$,
 :::
 
 ::: figure fig:ochr-real {fig=n15-ochr-real width=0.6}
-The real umbrella $x^2 = y^2z$. For $z < 0$ only the $z$-axis belongs to it.
+The real umbrella $x^2 = y^2z$. For $z < 0$ only the $z$-axis belongs to it, with points such as $a$.
 :::
 
 ::: exercise exr:ochr-normalization {level=3}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.21pt" height="184.25pt" viewBox="0 0 357.21 184.25">
 <!-- figure n15-ochr-koszul from figs/N15/n15-ochr-koszul.py, function draw; fig:ochr-koszul -->
-<metadata id="m3-figure">{"name": "n15-ochr-koszul", "source": "figs/N15/n15-ochr-koszul.py", "function": "draw", "labels": ["fig:ochr-koszul"], "sha256": "7c523d0df8ee866b2f4158f0b1a7d1b17c16334efb31349faf256bdf98a440e3", "alt": "Two panels. On the left, a grid of points, one for each monomial. A shaded region with a solid border covers the columns from 1 on, another one the rows from 1 on, and they overlap. Only the corner point lies outside. On the right, three columns of points with 2, 6 and 4 points, and arrows between the names below them."}</metadata>
+<metadata id="m3-figure">{"name": "n15-ochr-koszul", "source": "figs/N15/n15-ochr-koszul.py", "function": "draw", "labels": ["fig:ochr-koszul"], "sha256": "1c4bed0bfcc7d22e27e3c18214c49d948715b85b1985653f03a9a5c698fd4282", "alt": "Two panels. On the left, a grid of points, one for each monomial. A shaded region with a solid border covers the columns from 1 on, another one the rows from 1 on, and they overlap. Only the corner point lies outside. On the right, three columns of points with 2, 6 and 4 points, and arrows between the names below them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -106,13 +106,13 @@
 <path fill="#1f2328" d="M 135.98 53.34 C 135.98 52.52 135.32 51.85 134.5 51.85 C 133.68 51.85 133.01 52.52 133.01 53.34 C 133.01 54.16 133.68 54.82 134.5 54.82 C 135.32 54.82 135.98 54.16 135.98 53.34 Z M 135.98 53.34 "/>
 <path fill="#1f2328" d="M 135.98 26.46 C 135.98 25.64 135.32 24.97 134.5 24.97 C 133.68 24.97 133.01 25.64 133.01 26.46 C 133.01 27.28 133.68 27.95 134.5 27.95 C 135.32 27.95 135.98 27.28 135.98 26.46 Z M 135.98 26.46 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="25.229" y="144.375"/>
+<use xlink:href="#glyph-0-0" x="25.229" y="129.215"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="52.125" y="148.043"/>
+<use xlink:href="#glyph-0-1" x="52.125" y="129.135"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="10.929" y="108.728"/>
+<use xlink:href="#glyph-0-2" x="24.32" y="102.287"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="52.178" y="176.088"/>

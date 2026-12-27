@@ -1,4 +1,4 @@
-"""N15, Chapter 9, fig:ochr-real. The real points of x^2 = y^2 z and the ideals on the two halves of the axis."""
+"""N15, Chapter 9, fig:ochr-real. The real points of x^2 = y^2 z with the points 0 and a on the axis."""
 
 import numpy as np
 
@@ -15,7 +15,7 @@ def umbrella(y, s):
 
 
 ALT = ("A surface in space that rises from a line and crosses itself along the vertical axis. Below the surface only "
-       "the axis goes on. The label (f) stands at the bottom of the surface, and the label (x, y) at the axis below it.")
+       "the axis goes on. A point 0 is marked where the surface ends on the axis, and a point a on the axis below it.")
 
 
 @figure("n15-ochr-real", size=(HALF, 2.7), alt=ALT)
@@ -29,8 +29,8 @@ def draw(a):
     a.point(CAM.project((0, 0, 0)), color="ink", r=2.2)
     p0 = np.asarray(CAM.project((0, 0, 0)))
     a.segment(p0, p0 + np.array([0.62, -0.3]), color="ink", width=0.6)
-    a.label(p0 + np.array([0.62, -0.3]), r"\mathcal{J}_0 = (f)", pos="right", size="footnotesize", gap=2)
+    a.label(p0 + np.array([0.62, -0.3]), "0", pos="right", size="footnotesize", gap=2)
     a.point(CAM.project((0, 0, -0.65)), color="ink", r=2.2)
-    a.label(CAM.project((0, 0, -0.65)), r"\mathcal{J}_a = (x, y)", pos="right", size="footnotesize", gap=5)
+    a.label(CAM.project((0, 0, -0.65)), "a", pos="right", size="footnotesize", gap=5)
     a.arrow(CAM.project((0, 0, 1)), CAM.project((0, 0, 1.4)), color="ink", width=0.6)
     a.label(CAM.project((0, 0, 1.4)), "z", pos="above")
