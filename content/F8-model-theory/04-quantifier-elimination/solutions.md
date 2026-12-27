@@ -31,7 +31,7 @@ title: Solutions
 ::: answer chk:qelm-examples
 1. $3a < 2b$. The condition says $3a < 6x < 2b$. If $3a < 2b$, take $y$ halfway between them, and $x$ with $6x = y$.
 2. The group $0$ satisfies all other axioms, but $\exists x \, \neg x = 0$ is false in it. So the theory would not be complete. The test fails too: $0$ is a common substructure of $0$ and $\mathbb{Q}$, and $0 < x$ has a solution only in $\mathbb{Q}$.
-3. For example the set of all $g > 0$. No line is definable. By @cor:qelm-doag-line an infinite definable set contains all points between $g$ and $h$ for some $g < h$. Among them are two points with the same first coordinate, close to $g$. So only the lines with a constant first coordinate remain. Such a line has upper bounds in the group, but no least one. A finite union of intervals and points that has an upper bound has a least one.
+3. For example the set of all $g > 0$. No line is definable. By @cor:qelm-doag-line an infinite definable set contains all points between $g$ and $h$ for some $g < h$. Among them are two points with the same first coordinate, close to $g$. So only the lines with a constant first coordinate remain. Such a line has upper bounds in the group, but no least one. A nonempty finite union of intervals and points that has an upper bound has a least one.
 :::
 
 ::: answer chk:qelm-presburger
@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:qelm-existentially-closed
 1. Suppose that the order is finite. It has a last point $a$ (an order is not empty). In a larger order there is a point above $a$, so $\exists y \, (a < y)$ is true there and false in the given order.
 2. All models of $T$, by @thm:qelm-robinson-test or by the second question of @chk:qelm-model-complete.
-3. The spaces with exactly $8$ elements. Such a space has no larger model of the theory. A smaller space $V$ lies in a space with $8$ elements, and there a formula says that some $y$ is different from all elements of $V$.
+3. The spaces with exactly $8$ elements. Such a space has no larger model of the theory. A smaller space $V$ lies in a space with $8$ elements, and the formula that says that some $y$ is different from all elements of $V$ is true there and false in $V$.
 :::
 
 ::: answer chk:qelm-companions
