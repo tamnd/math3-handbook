@@ -7,7 +7,7 @@ title: The class BQP
 ::: definition def:bqpc-bqp (The class BQP) {lean="none: Mathlib has no classes defined by time and no quantum circuits"}
 A set $A \subseteq \{0, 1\}^*$ is in $\mathrm{BQP}$ if there is a deterministic machine in polynomial time that writes, for each $n \geq 0$ and from the input $1^n$,
 
-1. a number $w \geq 0$ of *work qubits*,
+1. a word $1^w$, which gives the number $w \geq 0$ of *work qubits*,
 2. a circuit $Q_n$ of Hadamard gates and Toffoli gates on $m = n + w + 2$ qubits,
 3. the number of one qubit, the *output qubit*,
 
@@ -18,7 +18,7 @@ This is the [[complexity-class-bqp|**class BQP**]]. The letters stand for bounde
 
 - The machine sees only $1^n$. So all words of length $n$ share one circuit, and $x$ enters as a basis state. The machine writes in polynomial time, and so $w$ and the size of $Q_n$ are at most polynomial in $n$.
 - There is one measurement, at the end. In place of a measurement in the middle, a controlled NOT copies the qubit to a new qubit, which no later gate touches. The final probabilities are the same.
-- The amplitudes are real, and all gates come from a set of two gates. @thm:bqpc-shi explains why this is enough.
+- The amplitudes are real, and all gates come from a set of two gates. By @thm:bqpc-shi these two approximate each orthogonal gate.
 
 ## Coins
 
@@ -55,11 +55,13 @@ All factors other than $U_i - V_i$ are orthogonal and keep lengths. So the term 
 
 So a circuit with $s$ gates tolerates an error of $\frac{1}{100 s}$ in each gate: the probability of acceptance changes by at most $\frac{1}{50}$.
 
-Which sets of gates give the same class? The following theorem is from Y. Shi's paper [@shi2003, Theorem 1.1]. We state it without a proof, and no proof in this book uses it.
+Which gates can we build from these two? The following theorem is from Y. Shi's paper [@shi2003, Theorem 1.1]. We state it without a proof, and no proof in this book uses it.
 
 ::: theorem thm:bqpc-shi (Shi, stated) {lean="none: Mathlib has no quantum circuits; stated without a proof"}
 Let $U$ be an orthogonal matrix with $2^k$ rows, and let $\varepsilon > 0$. There are $r \geq 0$, a state $\lvert e \rangle$ of $r$ qubits and a circuit $Q$ of Hadamard gates and Toffoli gates on $k + r$ qubits with the following property. For all states $\lvert \psi \rangle$ of $k$ qubits, $Q \lvert \psi \rangle \lvert e \rangle$ and $(U \lvert \psi \rangle) \lvert e \rangle$ have a difference of length at most $\varepsilon$. A circuit of the same two gates makes $\lvert e \rangle$ from a basis state.
 :::
+
+That another finite set of gates gives the same class needs also a bound for the size of $Q$ and a machine that writes $Q$. We do not prove this.
 
 ## Error reduction
 

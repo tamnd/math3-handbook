@@ -22,6 +22,8 @@ The reflection at the mean is a map that we can build. Let $\lvert u \rangle = 2
 Left, one step for $N = 16$ in the plane with the marked vector $\lvert w \rangle$ as the vertical axis. The question reflects $\lvert u \rangle$ in the horizontal axis, and the second gate reflects in the line of $\lvert u \rangle$. The result is a rotation by $2 \theta$. Right, the probability of the marked place after $t$ steps, for $N = 1024$.
 :::
 
+The function `Sign` multiplies the amplitudes of the words for which its argument is true with $-1$.
+
 ```go file=examples/D14/quantum/grover.go region=grover
 // Grover returns the probability of the marked word after t steps of Grover's algorithm for the
 // 2^n words of n bits.
@@ -48,7 +50,7 @@ After $t$ steps the marked place has the probability $\sin^2 ((2t + 1) \theta)$ 
 ## No algorithm is much better
 
 ::: theorem thm:bqpc-bbbv (Bennett, Bernstein, Brassard and Vazirani) {lean="none: Mathlib has no quantum circuits"}
-Let $S \subseteq \{0, 1\}^n$ have $N \geq 1$ elements. Take a circuit that asks a function $\{0, 1\}^n \to \{0, 1\}$ at most $T$ times. Between the questions it may use all orthogonal gates that do not depend on the function, on any number of further qubits. A question may be controlled by another qubit. Let $\lvert \varphi \rangle$ be the last state for the function that is $0$ everywhere, and for $x \in S$ let $\lvert \varphi^x \rangle$ be the last state for the function that is $1$ only at $x$.
+Let $S \subseteq \{0, 1\}^n$ have $N \geq 1$ elements. Take a circuit that asks a function $\{0, 1\}^n \to \{0, 1\}$ at most $T$ times. Between the questions it may use all orthogonal gates that do not depend on the function, on any number of further qubits. A question may be controlled by another qubit: then it acts only on the words with the letter $1$ at this qubit. Let $\lvert \varphi \rangle$ be the last state for the function that is $0$ everywhere, and for $x \in S$ let $\lvert \varphi^x \rangle$ be the last state for the function that is $1$ only at $x$.
 
 1. $\displaystyle \sum_{x \in S} \bigl| \lvert \varphi^x \rangle - \lvert \varphi \rangle \bigr|^2 \leq 4 T^2$.
 2. Suppose that the circuit accepts with probability at least $\frac23$ for each function with one mark $x \in S$, and with probability at most $\frac13$ for the function without a mark. Then $T \geq \frac{1}{12} \sqrt N$.
@@ -71,7 +73,7 @@ The sum over $x \in S$ and @eq:bqpc-weights give Part 1.
 
 The bound and Grover's algorithm agree up to a constant factor. The place $x$ is chosen after the circuit. For a fixed $x$ there is a circuit that asks only $f(x)$.
 
-Now take the $2^n$ words of length $n$ as places. A circuit that only asks needs at least $\frac{1}{12} \, 2^{n/2}$ questions. In this sense a quantum computer does not try all certificates at once.
+Now take the $2^n$ words of length $n$ as places. A circuit that only asks, and that decides with probability at least $\frac23$ if there is a marked word, needs at least $\frac{1}{12} \, 2^{n/2}$ questions. In this sense a quantum computer does not try all certificates at once.
 
 ## NP and BQP with an oracle
 
@@ -90,10 +92,8 @@ Run $W_i$ on $1^n$ with the oracle $A_{i-1}$. It asks at most $p$ words. If the 
 $$ \varrho + \frac{4 p}{\sqrt{2^n - p}} < \tfrac13 + \tfrac13 = \tfrac23 . $$
 Let $A_i = A_{i-1} \cup \{x\}$ for the first such $x$.
 
-*The end.* Let $A$ be the union of all $A_i$. The later stages add only words of length more than $p_i(n_i)$. Neither $W_i$ on $1^{n_i}$ nor its circuit asks such a word, because each qubit of a question costs at least one step of writing. So with the oracle $A$ the machine $W_i$ writes the same circuit, and it accepts $1^{n_i}$ with the same probability as in stage $i$. If $1^{n_i} \notin L_A$, this is more than $\frac13$, and if $1^{n_i} \in L_A$, it is less than $\frac23$. So no $W_i$ shows $L_A \in \mathrm{BQP}^A$. The probabilities are fractions that one can compute exactly by @eq:bqpc-pairs, so each stage is finite and $A$ is decidable.
+*The end.* Let $A$ be the union of all $A_i$. The later stages add only words of length more than $p_i(n_i)$. Neither $W_i$ on $1^{n_i}$ nor its circuit asks such a word, because each qubit of a question costs at least one step of writing. So with the oracle $A$ the machine $W_i$ writes the same circuit, and it accepts $1^{n_i}$ with the same probability as in stage $i$. If $1^{n_i} \notin L_A$, this is more than $\frac13$, and if $1^{n_i} \in L_A$, it is less than $\frac23$. If the result of $W_i$ in stage $i$ was not a circuit, then it is the same with the oracle $A$, and $W_i$ does not decide $L_A$. So no $W_i$ shows $L_A \in \mathrm{BQP}^A$. The probabilities are fractions that one can compute exactly by @eq:bqpc-pairs, so each stage is finite and $A$ is decidable.
 :::
-
-So a proof of $\mathrm{NP} \subseteq \mathrm{BQP}$ that stays valid with every oracle would contradict the corollary.
 
 ::: check chk:bqpc-search
 1. Let $N = 4$ and do a second step of Grover's algorithm in @ex:bqpc-four. What is now the probability of the marked word?

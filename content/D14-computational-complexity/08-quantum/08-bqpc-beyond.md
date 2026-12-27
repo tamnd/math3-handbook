@@ -2,8 +2,6 @@
 title: Beyond the hierarchy?
 ---
 
-Now we compare $\mathrm{BQP}$ with $\mathrm{NP}$ and with the hierarchy $\mathrm{PH}$.
-
 ## Factoring
 
 Recall the set $\mathrm{FACTOR}$ of the pairs $\langle N, d \rangle$ of numbers in binary for which $N$ has a divisor $e$ with $1 < e \leq d$. It is in $\mathrm{NP} \cap \mathrm{coNP}$ (@prop:npcr-factoring).
@@ -27,7 +25,7 @@ Let $n \geq 1$.
 2. There is a circuit on $n + 1$ qubits that asks one controlled sign question to $f$ and one to $g$. Its other gates are $n + 2$ Hadamard gates and $n$ controlled Hadamard gates. It starts with $\lvert 0^{n+1} \rangle$, and the measurement of the control qubit gives $0$ with the probability $\frac12 (1 + \Phi(f, g))$.
 :::
 
-Here a sign question to $f$ multiplies $\lvert x \rangle$ with $f(x)$, and a gate that is controlled by the letter $c$ of a qubit acts only on the words with this value of $c$.
+Here a sign question to $f$ multiplies $\lvert x \rangle$ with $f(x)$, and a gate that is controlled by the letter $c$ of a qubit acts only on the words with this value of $c$. The controlled Hadamard gate is a further orthogonal gate, which Hadamard and Toffoli gates only approximate (@thm:bqpc-shi).
 
 ::: proof
 Let $\lvert F \rangle = 2^{-n/2} \sum_x f(x) \lvert x \rangle$ and $\lvert G \rangle = 2^{-n/2} \sum_y g(y) \lvert y \rangle$. These are states. Let $\lvert \widehat F \rangle$ be the state that we get from $\lvert F \rangle$ with $H$ on each of the $n$ qubits. By @eq:bqpc-hadamard-all,

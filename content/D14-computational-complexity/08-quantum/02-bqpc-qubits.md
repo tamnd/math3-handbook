@@ -26,7 +26,7 @@ $$ p(u) = \sum_v a_{uv}^2 . $$
 After the result $u$ the state is $\frac{1}{\sqrt{p(u)}} \sum_v a_{uv} \lvert uv \rangle$. A result with $p(u) = 0$ does not occur, and it has no state after it. The same definition holds for each other choice of $k$ qubits.
 :::
 
-@fig:bqpc-measure shows the rule for two qubits. The measurement selects a part of the vector and stretches it to the length $1$. If we measure first some qubits and then the others, each word $x$ has the probability $a_x^2$, as if we measure them at once. For $p(u) \cdot a_{uv}^2 / p(u) = a_{uv}^2$.
+@fig:bqpc-measure shows the rule for two qubits. The measurement selects a part of the vector and stretches it to the length $1$. If we measure first some qubits and then the others, each word $x$ has the probability $a_x^2$, as if we measure them at once. For $p(u) \cdot a_{uv}^2 / p(u) = a_{uv}^2$ if $p(u) > 0$. If $p(u) = 0$, then all $a_{uv}$ are $0$.
 
 ::: figure fig:bqpc-measure {fig=d14-bqpc-measure width=1}
 Measurement of the first qubit of $\frac{1}{\sqrt{10}} (2 \lvert 00 \rangle + \lvert 01 \rangle - \lvert 10 \rangle + 2 \lvert 11 \rangle)$. The bars are the amplitudes. The result selects two bars, and both are divided by $\sqrt{p}$.
@@ -65,7 +65,7 @@ This is the [[no-cloning-theorem|**no-cloning theorem**]] of W. K. Wootters and 
 Let $s = \lvert \psi \rangle \cdot \lvert \varphi \rangle$ and $t = \lvert g \rangle \cdot \lvert h \rangle$. An orthogonal matrix keeps scalar products. So we take the scalar product of the two equations and use @eq:bqpc-product-dot on both sides. The left sides give $s \cdot \lvert e \rangle \cdot \lvert e \rangle = s$, and the right sides give $s^2 t$. If $s \neq 0$, then $s t = 1$. By the inequality of Cauchy and Schwarz (@thm:orth-cauchy-schwarz) $|s| \leq 1$ and $|t| \leq 1$, so $|s| = 1$. For two vectors of length $1$ this means $\lvert \psi \rangle = \pm \lvert \varphi \rangle$: with $s = \pm 1$ we have $\bigl| \lvert \psi \rangle - s \lvert \varphi \rangle \bigr|^2 = 1 - 2 s^2 + s^2 = 0$.
 :::
 
-So no map copies both $\lvert 0 \rangle$ and $\frac{1}{\sqrt2} (\lvert 0 \rangle + \lvert 1 \rangle)$. Copies of the basis states are possible. The map with $\lvert a \rangle \lvert b \rangle \mapsto \lvert a \rangle \lvert a \oplus b \rangle$, where $\oplus$ is the sum modulo $2$, copies $a \in \{0, 1\}$ if $b = 0$. It is linear, so it sends $\frac{1}{\sqrt2} (\lvert 0 \rangle + \lvert 1 \rangle) \lvert 0 \rangle$ to the entangled state $\lvert \beta \rangle$ and not to two copies.
+So no such map copies both $\lvert 0 \rangle$ and $\frac{1}{\sqrt2} (\lvert 0 \rangle + \lvert 1 \rangle)$. Copies of the basis states are possible. The map with $\lvert a \rangle \lvert b \rangle \mapsto \lvert a \rangle \lvert a \oplus b \rangle$, where $\oplus$ is the sum modulo $2$, copies $a \in \{0, 1\}$ if $b = 0$. It is linear, so it sends $\frac{1}{\sqrt2} (\lvert 0 \rangle + \lvert 1 \rangle) \lvert 0 \rangle$ to the entangled state $\lvert \beta \rangle$ and not to two copies.
 
 ::: check chk:bqpc-qubits
 1. Measure the second qubit in the state of @fig:bqpc-measure. What are the probabilities, and what is the state after the result $1$?

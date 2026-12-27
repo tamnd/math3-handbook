@@ -47,8 +47,6 @@ It is $0$ if $s \cdot y = 1$, and $\pm 2^{1-n}$ if $s \cdot y = 0$. There are $2
 *Let $s = 0^n$.* Then each amplitude is $\pm 2^{-n}$, and there are $2^n$ values. Each $y$ has the probability $2^{-n}$, and $V_s$ contains all words.
 :::
 
-Two paths to the same $\lvert y \rangle \lvert v \rangle$ go through $x$ and through $x \oplus s$. They cancel if $s \cdot y = 1$.
-
 ::: example ex:bqpc-simon-three (Three bits)
 Let $n = 3$ and $s = 110$. Then $s \cdot y = y_1 + y_2$ modulo $2$, and the results are $000$, $001$, $110$ and $111$, each with probability $\frac14$. In the cube of all words they form a plane (@fig:bqpc-simon-lines). The results $001$ and $111$ together give the equations $s_3 = 0$ and $s_1 + s_2 + s_3 = 0$. So $s$ is $000$ or $110$.
 :::
@@ -72,10 +70,10 @@ If they do not span $V$, they all lie in a subspace of dimension $d - 1$. Such a
 ::: proof (of Part 2 of @thm:bqpc-simon)
 The algorithm finds the solutions $t$ of the $n + 2$ equations $t \cdot y = 0$ by elimination. If $t = 0^n$ is the only solution, it answers $0^n$. If there is exactly one other solution, it answers this one. In all other cases it answers $0^n$.
 
-The space $V_s$ has the dimension $n$ if $s = 0^n$, and $n - 1$ if not. If the results span $V_s$, the solutions are the words orthogonal to $V_s$, and these are $0^n$ and $s$. So the answer is right. By @lem:bqpc-span the results do not span $V_s$ with probability less than $2^{n - (n+2)} = \frac14$.
+The space $V_s$ has the dimension $n$ if $s = 0^n$, and $n - 1$ if not. If the results span $V_s$, the solutions are the words orthogonal to $V_s$. The words orthogonal to a space of dimension $d$ are $2^{n-d}$ in number, and $0^n$ and $s$ are among them. So there are no others. So the answer is right. By @lem:bqpc-span the results do not span $V_s$ with probability less than $2^{n - (n+2)} = \frac14$.
 :::
 
-This is one round on the simulator. The function `Query` applies one question to `f`, and `Measure` measures all qubits.
+This is one round on the simulator. The function `Query` applies one question to `f`, and `Measure` measures all qubits. The argument `rng` gives the random numbers for the measurement.
 
 ```go file=examples/D14/quantum/simon.go region=simon
 // Round is one round of Simon's algorithm: a random word y with y.s = 0 for the hidden word s of f.
@@ -92,7 +90,36 @@ func Round(n int, f func(uint64) uint64, rng *rand.Rand) uint64 {
 }
 ```
 
-The function `Simon` of the package runs the rounds and solves the equations.
+The function `Simon` runs the rounds and solves the equations. Each new word is added to the stored rows with the same highest bit, until it is $0$ or becomes a new row.
+
+```go file=examples/D14/quantum/simon.go region=solve
+// Simon runs k rounds. It returns the only nonzero word that fulfils all equations y.s = 0 if the
+// rank is n-1, and 0 otherwise. The second value is the rank.
+func Simon(n, k int, f func(uint64) uint64, rng *rand.Rand) (s uint64, rank int) {
+    row := make([]uint64, n) // row[i] is 0 or has its highest bit at the place i
+    for range k {
+        y := Round(n, f, rng)
+        for i := n - 1; i >= 0 && y != 0; i-- {
+            if y>>i&1 == 1 {
+                if row[i] == 0 {
+                    row[i] = y
+                    rank++
+                }
+                y ^= row[i]
+            }
+        }
+    }
+    if rank != n-1 {
+        return 0, rank
+    }
+    for i := range n { // the place without a row is the free bit of s
+        if row[i] == 0 || bits.OnesCount64(row[i]&s)%2 == 1 {
+            s |= 1 << i
+        }
+    }
+    return s, rank
+}
+```
 
 ## Machines with coins
 
@@ -106,7 +133,7 @@ If $q \geq 2^n$, the claim is true. So let $q < 2^n$. We may assume that the alg
 *The difference.* If $s$ is none of the words $x_i \oplus x_j$ with $i < j$, the two runs are equal. The $x_i$ do not depend on $s$. There are at most $\frac{q (q-1)}{2}$ such words, so the runs differ with probability at most $\delta = \frac{q (q-1)}{2 (2^n - 1)}$. The algorithm says "$s = 0^n$" with probability at least $\frac23$ in the first case, and with probability at most $\frac13$ in the second case. This holds for each $f$, so also for a random $f$. Hence $\frac13 \leq \delta$.
 :::
 
-D. R. Simon published the algorithm in 1997 [@simon1997]. For $n = 20$ the quantum algorithm needs $22$ questions. The theorem says that an algorithm with coins needs at least $837$. This is the birthday problem: $1024$ different random questions find two words with the same value with probability $0.393$, and $1206$ with probability above $\frac12$.
+The journal version of D. R. Simon's paper is from 1997 [@simon1997]. For $n = 20$ the quantum algorithm needs $22$ questions and fails with probability less than $\frac14$. An algorithm with coins that decides with probability at least $\frac23$ if $s = 0^n$ needs at least $837$. This is the birthday problem: for $s \neq 0^n$, $1024$ different random questions find two words with the same value with probability $0.393$, and $1206$ with probability above $\frac12$.
 
 ## An oracle
 
@@ -128,7 +155,7 @@ where $n_0 = 0$. Now let $f_{n_i}$ run through all functions with the promise, a
 The later stages change $A$ only in words of length $2 n_k > p_i(n_i)$ with $k > i$, and $M_i$ on $1^{n_i}$ never asks such a word. So also with the final $A$ the machine $M_i$ does not decide $L$ with error at most $\frac13$. Each stage is a finite search, so $A$ is decidable.
 :::
 
-By the remark after @thm:bqpc-pp we have $\mathrm{BQP}^A \subseteq \mathrm{PP}^A$ for each $A$, where $M$ asks the oracle when a path passes a question. A proof of $\mathrm{BQP} = \mathrm{BPP}$ that stays valid with every oracle would contradict the corollary.
+By the remark after @thm:bqpc-pp we have $\mathrm{BQP}^A \subseteq \mathrm{PP}^A$ for each $A$, where $M$ asks the oracle when a path passes a question. Here $\mathrm{PP}^A$ is the class $\mathrm{PP}$ for machines with the oracle $A$.
 
 ::: check chk:bqpc-simon
 1. Let $n = 3$ and $s = 111$. Which results $y$ can occur?

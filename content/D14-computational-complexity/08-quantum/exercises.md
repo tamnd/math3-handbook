@@ -33,11 +33,11 @@ Let $A, B \in \mathrm{BQP}$. Show that (a) the complement of $A$ and (b) $A \cap
 :::
 
 ::: exercise exr:bqpc-subroutine {level=2}
-Let $B \in \mathrm{BQP}$. Show that $\mathrm{BQP}^B = \mathrm{BQP}$. So $\mathrm{BQP}^{\mathrm{BQP}} = \mathrm{BQP}$. Hint: replace a question $u$ by a copy of $u$, a run of a circuit for $B$ on the copy, a controlled NOT, and the steps back. How far is the result from the state after the question?
+Let $B \in \mathrm{BQP}$. Show that $\mathrm{BQP}^B = \mathrm{BQP}$. So $\mathrm{BQP}^{\mathrm{BQP}} = \mathrm{BQP}$, where the left side is the union of the $\mathrm{BQP}^B$ over all $B \in \mathrm{BQP}$. Hint: replace a question $u$ by a copy of $u$, a run of a circuit for $B$ on the copy, a controlled NOT, and the steps back. How far is the result from the state after the question?
 :::
 
 ::: exercise exr:bqpc-deutsch-jozsa {level=2}
-A function $f : \{0, 1\}^n \to \{0, 1\}$ is constant, or it takes the value $1$ exactly $2^{n-1}$ times. This is the problem of D. Deutsch and R. Jozsa. (a) Decide between the two cases with one sign question and without error. (b) How many questions does a deterministic algorithm need at most, and why not fewer? (c) Show that a randomized algorithm with $3$ questions has an error of at most $\frac14$.
+Let $n \geq 1$. A function $f : \{0, 1\}^n \to \{0, 1\}$ is constant, or it takes the value $1$ exactly $2^{n-1}$ times. This is the problem of D. Deutsch and R. Jozsa. (a) Decide between the two cases with one sign question and without error. (b) How many questions does a deterministic algorithm need at most, and why not fewer? (c) Show that a randomized algorithm with $3$ questions has an error of at most $\frac14$.
 :::
 
 ::: exercise exr:bqpc-bernstein-vazirani {level=2}
@@ -63,7 +63,7 @@ $$ \frac12 - \frac{\sin (4 m \theta)}{4 m \sin (2 \theta)} . $$
 :::
 
 ::: exercise exr:bqpc-parity {level=3}
-A circuit asks the letters of a word $X \in \{0, 1\}^N$ with $T$ questions $\lvert i \rangle \lvert b \rangle \mapsto \lvert i \rangle \lvert b \oplus X_i \rangle$. (a) Show that the probability of acceptance is a polynomial in $X_1, \dots, X_N$ of degree at most $2T$, on $\{0, 1\}^N$. (b) Let $P$ be a polynomial of degree less than $N$. Show that $\sum_X (-1)^{X_1 + \dots + X_N} P(X) = 0$. (c) Suppose that for each $X$ the circuit finds the parity of $X_1 + \dots + X_N$ with probability at least $\frac23$. Show that $T \geq \frac{N}{2}$. (d) Find the parity with $\lceil \frac N2 \rceil$ questions and without error.
+Let $N \geq 1$. A circuit asks the letters of a word $X \in \{0, 1\}^N$ with $T$ questions $\lvert i \rangle \lvert b \rangle \mapsto \lvert i \rangle \lvert b \oplus X_i \rangle$. (a) Show that the probability of acceptance is a polynomial in $X_1, \dots, X_N$ of degree at most $2T$, on $\{0, 1\}^N$. (b) Let $P$ be a polynomial of degree less than $N$. Show that $\sum_X (-1)^{X_1 + \dots + X_N} P(X) = 0$. (c) Suppose that for each $X$ the circuit finds the parity of $X_1 + \dots + X_N$ with probability at least $\frac23$. Show that $T \geq \frac{N}{2}$. (d) Find the parity with $\lceil \frac N2 \rceil$ questions and without error.
 :::
 
 ::: exercise exr:bqpc-threshold {level=3}

@@ -58,7 +58,7 @@ L. Adleman, J. DeMarrais and M.-D. Huang published this bound in 1997 [@adlemand
 
 The bound also holds for each oracle. If a gate permutes the words, a path passes through it as through a Toffoli gate, and $M$ can ask the oracle for the image. We return to this at the end of the next section.
 
-The class $\mathrm{PP}$ contains $\mathrm{NP}$, and by Toda's theorem (@thm:shrp-toda, @exr:shrp-pp-oracle) $\mathrm{PH} \subseteq \mathrm{P}^{\mathrm{PP}}$. So both $\mathrm{BQP}$ and $\mathrm{NP}$ lie in $\mathrm{PP}$, and the theorem does not compare them.
+The class $\mathrm{PP}$ contains $\mathrm{NP}$, and by Toda's theorem (@thm:shrp-toda, @exr:shrp-pp-oracle) $\mathrm{PH} \subseteq \mathrm{P}^{\mathrm{PP}}$.
 
 ::: check chk:bqpc-simulation
 1. In @ex:bqpc-eight-paths measure the third qubit. What are $E$ and $O$, and what is the probability of the result $1$?

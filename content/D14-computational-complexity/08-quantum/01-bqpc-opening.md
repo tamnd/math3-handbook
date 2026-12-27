@@ -31,7 +31,7 @@ So a look in the middle changes the result. It is not enough to say that the bit
 
 A machine with coins accepts with the number of its accepting paths, divided by the number of all paths. A quantum machine can choose the signs such that the paths to wrong answers cancel. This is possible only if the paths meet: they must end in the same word. All algorithms of this chapter arrange such meetings.
 
-How large is the gain? The sums have exponentially many terms, but a machine in polynomial space can add them. In @sec:bqpc-simulation we find a better bound with the class $\mathrm{PP}$. In @sec:bqpc-simon signs find a hidden word that coins do not find. In @sec:bqpc-search we prove that signs do not help enough to search all words of length $n$ in polynomial time.
+How large is the gain? The sums have exponentially many terms, but a machine in polynomial space can add them.
 
 ::: check chk:bqpc-opening
 1. Take two steps of the quantum coin, starting with $1$. What are the amplitudes of the two ends?

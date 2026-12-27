@@ -22,7 +22,7 @@ ALT = ("Five columns of words joined by lines from left to right. The first colu
        "fourth has the same words, but the Toffoli gate has changed 110 to 111. In the fifth column are the ends 000, 100, 010, 110, 011 and 111. Each end 000 and 100 has two lines, from "
        "000 and from 100, and each other end has one line. "
        "The lines of the last step from 100 to 100 and from 111 to 111 are dashed and coloured. "
-       "The words above the steps are H on qubit 1, H on qubit 2, Toffoli, and H on qubit 1. At the right stands the sum of the signs for each end: 2, 0, 1, 1, 1 and minus 1.")
+       "The words above the steps are H on qubit 1, H on qubit 2, Toffoli, and H on qubit 1. At the right stands the sum of the signs for each end: 2, 0, 1, 1, 1 and minus 1. The sum 0 of the end 100 is coloured.")
 
 COLS = [0.0, 2.6, 5.2, 7.4, 10.0]
 ROWS = [{"000": 0.0}, {"000": 0.9, "100": -0.9}, {"000": 1.8, "100": 0.6, "010": -0.6, "110": -1.8},

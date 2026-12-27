@@ -22,7 +22,7 @@ assert all(isclose(v, 0.25) for v in P.values())
 assert all(isclose(v, -0.5 if k == (1, 1) else 0.5) for k, v in Q.items())
 assert isclose(Q[0, 0] + Q[0, 1], 1) and isclose(Q[1, 0] + Q[1, 1], 0, abs_tol=1e-12)
 
-ALT = ("Two trees with arrows from left to right. Each tree has the root 0, the middle positions 0 and 1, and four ends in the order 0, 0, 1, 1. "
+ALT = ("Two trees with arrows from left to right, with the titles fair coin and quantum coin. Each tree has the root 0, the middle positions 0 and 1, and four ends in the order 0, 0, 1, 1. "
        "From each middle position one arrow goes to an end 0 and one to an end 1. In the left tree the number 1/4 stands at each end. "
        "Braces give the sums, probability 1/2 for the end 0 and 1/2 for the end 1. In the right tree the numbers are 1/2, 1/2, 1/2 and minus 1/2. The arrows of the "
        "path from 0 to 1 to 1 are thick and coloured, and so is its number. The braces give the amplitude 1 for the end 0 and 0 for the end 1.")
