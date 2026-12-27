@@ -14,7 +14,7 @@ Pollard gave the $p - 1$ method in 1974 and the rho method in 1975 [@pollard1974
 
 ## Where it goes
 
-The orders of units and the Chinese remainder theorem carry every test of this chapter. T4 brings elliptic curves, which give a factoring method that finds a prime factor $p$ in a time that depends on $p$ only, and primality proofs for numbers with no useful factors of $n \pm 1$. C9 treats cryptography: padding for RSA, signatures, discrete logarithms, and the lattices behind FIPS 203. The ring $X$ of the Lucas-Lehmer test is a first example of a finite field with $q^2$ elements, which A3 builds in general.
+The orders of units and the Chinese remainder theorem carry every test of this chapter. T4 brings elliptic curves, which give a factoring method that finds a prime factor $p$ in a time that depends on $p$ only, and primality proofs for numbers with no useful factors of $n \pm 1$. C9 treats cryptography: padding for RSA, signatures, discrete logarithms, and the lattices behind FIPS 203. The ring $X$ of the Lucas-Lehmer test is a first example of a finite field with $q^2$ elements, which A5 builds in general.
 
 ## Other books
 

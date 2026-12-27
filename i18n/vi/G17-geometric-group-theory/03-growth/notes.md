@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G17-geometric-group-theory/03-growth/notes.md
-source_hash: "b38ed4e5"
+source_hash: "ef475660"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Gromov chứng minh định lý của ông năm 1981 [@gromov1981b]. Chứng min
 
 ## Đi tiếp từ đây
 
-Chương 4 nghiên cứu các nhóm hyperbolic. Chúng có tăng trưởng theo hàm mũ, hoặc là hữu hạn, hoặc là $\mathbb{Z}$ ảo. Chương 7 dùng bất đẳng thức trong chứng minh của @lem:grow-laplacian: một nhóm có tăng trưởng dưới hàm mũ là amenable. Toán tử $A$ mô tả một bước ngẫu nhiên trên $G$, và P4 xét các bước ngẫu nhiên. N43 xét các nhóm xấp xỉ và định lý của Breuillard, Green và Tao.
+Chương 4 nghiên cứu các nhóm hyperbolic. Chúng có tăng trưởng theo hàm mũ, hoặc là hữu hạn, hoặc là $\mathbb{Z}$ ảo. Chương 7 dùng bất đẳng thức trong chứng minh của @lem:grow-laplacian: một nhóm có tăng trưởng dưới hàm mũ là amenable. Toán tử $A$ mô tả một bước ngẫu nhiên trên $G$, và P4 xét các bước ngẫu nhiên. D8 xét các nhóm xấp xỉ, và A24 xét định lý của Breuillard, Green và Tao về chúng.
 
 ## Sách khác
 

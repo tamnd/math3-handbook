@@ -39,7 +39,7 @@ where the second term is 0 also for $\alpha = 0$. For $\alpha = 1$ all rows are 
 
 The number $1 - \alpha$ is easy to believe. In the mean the part $1 - \alpha$ of all bits arrives, so no method can bring more. But the sender does not know which bits get lost, and it is not clear yet that this ignorance costs nothing.
 
-@fig:cpty-curves compares the two kinds of noise. A flipped bit costs far more than a lost one. With $\varepsilon = 0.11$ about half of the capacity is gone, while $\alpha = 0.11$ leaves 0.89. The reader of a flipped bit does not see that it is wrong. The symmetric channel is useless at $\varepsilon = \frac12$, and at $\varepsilon = 1$ it is perfect again, since a reader can flip each bit back.
+@fig:cpty-curves compares the two kinds of noise. A flipped bit costs far more than a lost one. With $\varepsilon = 0.11$ about half of the capacity is gone, while $\alpha = 0.11$ leaves 0.89. The reader of a flipped bit does not see that it is wrong. The binary symmetric channel is useless at $\varepsilon = \frac12$, and at $\varepsilon = 1$ it is perfect again, since a reader can flip each bit back.
 
 ::: figure fig:cpty-curves {fig=p5-cpty-curves width=0.8}
 The capacity of the binary symmetric channel, $1 - h(\varepsilon)$, and of the erasure channel, $1 - \alpha$, against the chance that a bit is flipped or lost.

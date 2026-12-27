@@ -88,13 +88,13 @@ After each main result, the text can show the Lean statement in a box with the L
 :::
 ```
 
-The box prints the statement as Lean prints it, the name, and a mark for a complete proof. The appendix "Formal statements" of each volume lists all ties. The text never copies a Lean statement by hand.
+The box prints the Lean name, the statement as Lean prints it, and a line that says whether the proof is complete ([lean.md](lean.md), section 8). The text never copies a Lean statement by hand.
 
 Rules for the box:
 
-- At most one box for each section in school and undergraduate volumes, so that the text stays a text for humans. The other ties appear only as the small mark after the statement and in the appendix.
+- At most one box for each section in school and undergraduate volumes, so that the text stays a text for humans. The other ties are not printed.
 - The box is optional for the reader: the text never depends on it.
-- The first box of a volume refers to the appendix "How to read Lean".
+- The front page "How to use this book" says in one sentence what a Lean box is, and that the reader can skip it. It names F1, Chapter 12, which teaches how to read Lean. It gives no number of boxes or proofs, because such a number changes with each new tie.
 
 ## 7. Notation
 
