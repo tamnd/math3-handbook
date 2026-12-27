@@ -51,7 +51,7 @@ If $x \mapsto k(x, y)$ is an entire function for almost every $y$, and its supre
 ::: example ex:hske-entire (The kernels $e^{cxy}$ and $e^{-(x-y)^2}$)
 Let $c > 0$ and $k(x, y) = e^{cxy}$ on $[0, 1]^2$. With $x = \frac12 (1 + z)$ and $z \in E_\rho$ we have $\operatorname{Re} x \le \frac12 + \frac14 (\rho + \frac1\rho)$. So $|k| \le M = e^{c/2 + c\rho/4 + c/(4\rho)}$ for all $y \in [0, 1]$. In step 3 of the proof the interval has now the length 1, so the factor $\sqrt2$ is not there, and
 $$ s_n \le \frac{2 \rho^2}{\rho - 1} \, e^{c/2 + c/(4\rho)} \cdot e^{c\rho/4} \rho^{-n} . $$
-The product $e^{c\rho/4} \rho^{-n}$ is smallest for $\rho = \frac{4n}{c}$, and then it is $\big( \frac{4n}{ec} \big)^{-n}$. So $s_n$ falls about like $n^{-n}$.
+The product $e^{c\rho/4} \rho^{-n}$ is smallest for $\rho = \frac{4n}{c}$, which we can take for $n > \frac c4$. Then it is $\big( \frac{4n}{ec} \big)^{-n}$, so the bound has the factor $n^{-n}$.
 
 Now $e^{-(x - y)^2} = e^{-x^2} e^{2xy} e^{-y^2}$. So the Gaussian operator is $G = R T R$, where $T$ has the kernel $e^{2xy}$, and $R$ is the multiplication by $e^{-x^2}$, with norm at most 1. Part 4 of @lem:hske-approximation-numbers gives $s_n(G) \le s_n(T)$. This is the answer to the question at the start of the chapter: the Gaussian kernel is entire in $x$, and $\min(x, y)$ has only one derivative in $L^2$.
 :::
