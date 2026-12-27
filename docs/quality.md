@@ -26,6 +26,9 @@ This file decides how Math 3.0 knows that a chapter and a volume are good: the m
 | S012 | Each fenced code block prints as code: a fence that ends a block has nothing after it, and no code block is inside display math or a figure | fault |
 | S013 | No TeX in a row of a pipe table outside `$...$` and code (a command, `x^2`, `x^{n}`, `F_p`), which the page prints as it is | warning |
 | S014 | A row of a pipe table in summary.md has no formula in words outside `$...$` and code: the name of a Greek letter or a sign `=`, `<`, `>`, `->` (names of the subject such as "gamma function" or "beta numbers" are right) | warning |
+| S015 | Each letter of the text has a font in the books, or LaTeX in mhb/fonts.py that draws it | fault |
+| S016 | A blank line stands before each list, heading, table and quote that follows a line of a paragraph or a display: with none, pandoc prints it as text of the paragraph | fault |
+| S017 | The numbers of an ordered list run on, as 1, 2, 3 or 4, 5, 6: pandoc counts from the first number and prints 1, 2, 3, 5 as 1, 2, 3, 4 | fault |
 
 ### Labels and references (R)
 
@@ -39,6 +42,8 @@ This file decides how Math 3.0 knows that a chapter and a volume are good: the m
 | R006 | Each record of `refs/` parses and has the name of its file (fault), and has a title, a year, the authors, a way to find the work and only the fields of the schema (warning) | fault, warning |
 | R010 | In a draft volume, an `@label` that names no label yet: an open reference | warning |
 | R011 | No kind word right before a reference that prints it again, as "Theorem @thm:x" | warning |
+| R012 | No other noun of a numbered thing right before a reference, as "Weyl's theorem @cor:x", which prints "Weyl's theorem Corollary 8.2": put the reference in parentheses | warning |
+| R013 | No reference with a capital in its kind, as `@Thm:x`: it is no reference, and the page and the book print it as it is (code and formulas are left out) | fault |
 
 ### Concepts and notation (C)
 
