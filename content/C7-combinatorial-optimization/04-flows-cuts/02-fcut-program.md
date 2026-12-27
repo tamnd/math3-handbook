@@ -29,7 +29,7 @@ Write the largest flow as a linear program, with one unknown $f(a)$ for each arc
 $$ \max\ f(\delta^+(s)) - f(\delta^-(s)) \quad \text{subject to} \quad \operatorname{ex}_f(v) = 0 \ (v \ne s, t), \quad 0 \le f \le u . $$ {#eq:fcut-primal}
 Assume that all capacities are finite. The rules of @prop:pldy-duality give an unknown $y(a) \ge 0$ for each capacity and a free unknown $p(v)$ for each inner vertex. Put $\pi(v) = 1 - p(v)$ for the inner vertices, $\pi(s) = 0$ and $\pi(t) = 1$. Then the constraint for the arc $a = (v, w)$ is $\pi(w) - \pi(v) \le y(a)$, and the dual is
 $$ \min\ \sum_{a \in A} u(a)\, y(a) \quad \text{subject to} \quad y \ge 0, \quad \pi(s) = 0, \ \pi(t) = 1, \quad \pi(w) - \pi(v) \le y(a) . $$ {#eq:fcut-dual}
-So $\pi$ is a feasible potential for the lengths $y$, and it lifts $t$ by 1 over $s$. By @thm:spst-duality we can also say it without $\pi$: *choose lengths $y \ge 0$ so that each path from $s$ to $t$ has at least the length 1, and make $\sum u(a) y(a)$ small.* We call a feasible pair $(\pi, y)$ a *fractional cut*. An $s$-$t$ cut $U$ is a special case: put $\pi = 0$ on $U$ and $\pi = 1$ outside, and $y(a) = 1$ for the arcs that leave $U$.
+So $\pi$ is a feasible potential for the lengths $y$, and it lifts $t$ by 1 over $s$. By @thm:spst-duality we can also say it without $\pi$. *Choose lengths $y \ge 0$ so that each path from $s$ to $t$ has at least the length 1, and make $\sum u(a) y(a)$ small*. We call a feasible pair $(\pi, y)$ a *fractional cut*. An $s$-$t$ cut $U$ is a special case: put $\pi = 0$ on $U$ and $\pi = 1$ outside, and $y(a) = 1$ for the arcs that leave $U$.
 
 In the example $y$ is the rise of the height, and the value is $5.1$. Now cut the network at a height $\theta$. Below $\theta$ is the set $U_\theta$ of the vertices with $\pi(v) < \theta$.
 
@@ -59,7 +59,7 @@ There are finitely many cuts. Let $U$ be a cheapest one. By what we proved, no f
 
 This proves @thm:flw-max-flow-min-cut again, by duality and without augmenting paths. It also shows that *each* fractional cut can be rounded without a loss. This is rare. In Chapter 3 the cut relaxation of the spanning tree loses up to a factor of 2 (@prop:spst-cut-gap).
 
-What if there is no path from $s$ to $t$? Then the largest value is 0. The set of the vertices that $s$ reaches is a cut that no arc leaves, with the capacity 0. And what if some capacities are infinite? If each path from $s$ to $t$ has an arc with finite capacity, some cut has finite capacity $K$, and we can replace $\infty$ by $K + 1$ without a change of the largest flow or the smallest cut. Otherwise there is a path with only infinite capacities, and the value has no upper bound.
+What if there is no path from $s$ to $t$? Then the largest value is 0. The set of the vertices that $s$ reaches is a cut that no arc leaves, with the capacity 0. And what if some capacities are infinite? If each path from $s$ to $t$ has an arc with finite capacity, some cut has finite capacity $K$. We can then replace $\infty$ by $K + 1$ without a change of the largest flow or the smallest cut. Otherwise there is a path with only infinite capacities, and the value has no upper bound.
 
 ## Flows are made of paths and cycles
 
@@ -70,7 +70,7 @@ Let $f \ge 0$ be a function on the arcs of $D$ with $\operatorname{ex}_f(v) = 0$
 :::
 
 ::: proof
-In this proof an arc with $f(a) > 0$ is called a flow arc. *First take out the cycles.* As long as the flow arcs contain a cycle $C$, let $x$ be the smallest $f(a)$ on $C$, note $C$ with the amount $x$, and subtract $x$ from $f$ on $C$. All excesses stay the same, so the value stays $k$. At least one flow arc of $C$ becomes empty.
+In this proof an arc with $f(a) > 0$ is called a flow arc. *First take out the cycles*. As long as the flow arcs contain a cycle $C$, let $x$ be the smallest $f(a)$ on $C$, note $C$ with the amount $x$, and subtract $x$ from $f$ on $C$. All excesses stay the same, so the value stays $k$. At least one flow arc of $C$ becomes empty.
 
 *Now the flow arcs contain no cycle.* If no flow arc is left, then $k = 0$ and we are done. Otherwise start with any flow arc and go forward. At a vertex $v \ne s, t$ something arrives, so something leaves, and we can go on. No vertex comes twice, since there is no cycle. So the walk ends in $s$ or in $t$. In the same way we go backward from the first arc and end in $s$ or in $t$. The two ends are different, again since there is no cycle. So each flow arc is on a path of flow arcs from $s$ to $t$ or from $t$ to $s$. Both kinds cannot occur together, because a path from $s$ to $t$ and a path from $t$ to $s$ contain a cycle.
 

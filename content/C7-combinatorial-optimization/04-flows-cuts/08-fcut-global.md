@@ -81,22 +81,22 @@ With a heap that can raise a value in constant time on average, all orders toget
 
 ## Contract at random
 
-Choose an edge at random and contract it. Repeat until two vertices are left. They stand for two groups of towns. Return this cut. A small cut has few edges, so they are seldom chosen. On the map the total capacity is 33. Choose a road with a probability proportional to its capacity. Then the first step destroys the cut around D, F, G with the probability $3/33$ only.
+Choose an edge at random and contract it. Repeat until two vertices are left. They stand for two groups of towns. Return this cut. This is the **random contraction algorithm**. A small cut has few edges, so they are seldom chosen. On the map the total capacity is 33. Choose a road with a probability proportional to its capacity. Then the first step destroys the cut around D, F, G with the probability $3/33$ only.
 
 ::: algorithm alg:fcut-contraction (Random contraction) {lean="none: checked by the Go tests"}
-Input: a connected graph with $n \ge 2$ vertices and finite capacities $u > 0$. This is the **random contraction algorithm**.
+Input: a connected graph with $n \ge 2$ vertices and finite capacities $u > 0$.
 
 1. While there are more than two vertices, choose an edge $e$ with the probability $u(e) / u(E')$, where $E'$ is the set of the edges that are left. Contract $e$.
 2. Return the set of the original vertices that one of the last two vertices stands for.
 :::
 
-The graph stays connected, so there is always an edge to choose. After $n - 2$ contractions the algorithm stops.
+The graph stays connected, so there is always an edge to choose. After $n - 2$ contractions the algorithm stops. @fig:fcut-contraction shows a run with luck.
 
 ::: figure fig:fcut-contraction {fig=c7-fcut-contraction width=0.95}
 One run on the map that finds the best cut. From left to right: the map, the graph with five vertices after three contractions, and the last two vertices after six. A number is the sum of the capacities between two vertices. The roads that were contracted before each picture are named below it. The run never chose one of the three thick roads CD, CF and DE.
 :::
 
-@fig:fcut-contraction shows a run with luck. How much luck is necessary?
+How much luck is necessary?
 
 ::: theorem thm:fcut-karger (Karger) {lean="none: the proof needs a probability space for a run of random contractions; checked by the Go tests with 100000 runs"}
 Let $G$ be a connected graph with $n \ge 2$ vertices and finite capacities $u > 0$. Let $\delta(U)$ be a fixed global minimum cut. Then @alg:fcut-contraction returns this cut with a probability of at least $\frac{2}{n(n-1)}$. Hence $G$ has at most $\frac{n(n-1)}{2}$ global minimum cuts, where $U$ and $V \setminus U$ count as one cut.

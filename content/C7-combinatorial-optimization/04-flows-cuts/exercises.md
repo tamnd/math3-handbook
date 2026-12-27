@@ -76,7 +76,7 @@ Two goods share an undirected graph $G$ with finite capacities $u \ge 0$. The fi
 
 1. Show that the sum is at most $M$.
 2. Let $k_1 = \min(\lambda(s_1, t_1), M)$ and $k_2 = M - k_1$. Show that $k_2 \le \lambda(s_2, t_2)$.
-3. Show that there is a flow $f$ within the capacities that brings $k_1$ from $s_1$ to $t_1$ and at the same time $k_2$ from $s_2$ to $t_2$, if we do not ask which unit goes where. Show that there is a flow $g$ of this kind with $s_2$ and $t_2$ exchanged.
+3. Show that there is a flow $f$ within the capacities that sends out $k_1$ at $s_1$ and $k_2$ at $s_2$ and brings $k_1$ to $t_1$ and $k_2$ to $t_2$. We do not ask which unit goes where. Show that there is a flow $g$ of this kind with $s_2$ and $t_2$ exchanged.
 4. Look at $\frac12(f + g)$ and $\frac12(f - g)$. What follows for integral capacities? Find a graph with integral capacities where integral flows do not reach $M$.
 :::
 

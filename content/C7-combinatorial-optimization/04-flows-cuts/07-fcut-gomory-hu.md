@@ -28,11 +28,11 @@ The two sets divide $V$ into the four parts $U \cap W$, $U \setminus W$, $W \set
 For example, an edge between $U \cap W$ and $U \setminus W$ is in $\delta(W)$ and in $\delta(U \cap W)$, and in no other of the four cuts. Since $u(e) \ge 0$, the first inequality follows. For the second one use $\delta(W) = \delta(V \setminus W)$, and apply @eq:fcut-submodular to $U$ and $V \setminus W$. Their intersection is $U \setminus W$. Their union is the complement of $W \setminus U$, and it has the same cut as $W \setminus U$.
 :::
 
+@fig:fcut-uncross shows the example. The first inequality also holds for the arcs that enter a set, as in @eq:spst-submodular, and for the arcs that leave it. The second one fails for arcs. Let the only arc go from $z$ to $v$, and let $U = \{v, z\}$ and $W = \{z\}$. No arc enters $U$ or $W$, but one arc enters $U \setminus W = \{v\}$.
+
 ::: figure fig:fcut-uncross {fig=c7-fcut-uncross width=0.95}
 Left: two groups of towns that cross, $U = \{B, E, H\}$ with a solid border and the capacity 7, and $W = \{A, B\}$ with a dashed border and the capacity 18. Middle: the intersection $\{B\}$ with 13 and the union $\{A, B, E, H\}$ with 6. The road AH, drawn thick, is in both cuts on the left and in none here. Right: the differences $\{E, H\}$ with 14 and $\{A\}$ with 9. Here the road BC, drawn thick, has disappeared from both cuts.
 :::
-
-@fig:fcut-uncross shows the example. The first inequality also holds for the arcs that enter a set, as in @eq:spst-submodular, and for the arcs that leave it. The second one fails for arcs. Let the only arc go from $z$ to $v$, and let $U = \{v, z\}$ and $W = \{z\}$. No arc enters $U$ or $W$, but one arc enters $U \setminus W = \{v\}$.
 
 The next lemma says how smallest cuts use this. Inside of a smallest cut there is always room for the other smallest cuts.
 
@@ -50,7 +50,7 @@ Let $p \in U$ and $q \notin U$, so $q \notin W$. Then $U \cup W$ contains $p$ an
 A **Gomory-Hu tree** of $G$ is a tree $T$ with the vertex set $V$ and with this property. For each edge $xy$ of $T$, the two parts of $T$ without $xy$ are the two sides of a smallest cut between $x$ and $y$ in $G$. The *label* of $xy$ is the capacity $\lambda(x, y)$ of this cut.
 :::
 
-Let $x$ and $y$ be any two vertices. *Then $\lambda(x, y)$ is the smallest label on the path from $x$ to $y$ in $T$, and the edge with this label shows a smallest cut between $x$ and $y$.* By @eq:fcut-ultra, $\lambda(x, y)$ is at least the smallest label on the path. Each edge of the path separates $x$ from $y$ in $T$, so its cut separates them in $G$, and $\lambda(x, y)$ is at most its label.
+Let $x$ and $y$ be any two vertices. *Then $\lambda(x, y)$ is the smallest label on the path from $x$ to $y$ in $T$, and the edge with this label shows a smallest cut between $x$ and $y$*. By @eq:fcut-ultra, $\lambda(x, y)$ is at least the smallest label on the path. Each edge of the path separates $x$ from $y$ in $T$, so its cut separates them in $G$, and $\lambda(x, y)$ is at most its label.
 
 On the map the tree is the one of @sec:fcut-opening. @fig:fcut-tree shows it.
 
@@ -84,7 +84,7 @@ Each graph $G$ with $n \ge 2$ vertices and capacities $u \ge 0$ has a Gomory-Hu 
 ::: proof
 Each step makes one bag more and needs one flow. So there are $n - 1$ steps, and the result is a tree on $V$. We show that the following holds all the time.
 
-*Invariant.* For each edge of the tree of bags, between the bags $X$ and $Y$, there are vertices $x \in X$ and $y \in Y$ such that the two sides of the edge form a smallest cut between $x$ and $y$ in $G$, and its capacity is the label.
+*Invariant*. For each edge of the tree of bags, between the bags $X$ and $Y$, there are vertices $x \in X$ and $y \in Y$ with this property. The two sides of the edge form a smallest cut between $x$ and $y$ in $G$, and its capacity is the label.
 
 At the end the bags are single vertices, and the invariant is @def:fcut-gomory-hu-tree. At the start there are no edges. Consider a step.
 

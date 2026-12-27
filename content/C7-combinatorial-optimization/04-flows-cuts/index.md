@@ -2,7 +2,7 @@
 title: Flows and cuts
 ---
 
-On the map of the eight towns each road now carries a number of trucks per minute. How many trucks per minute can leave A and arrive at F? Nine trucks fit onto the roads at A, and five fit onto the roads at F. But only three arrive. @fig:fcut-opening shows why: every way from A to F uses one of the roads CD, CF and DE, and each of them carries one truck.
+On the map of the eight towns the number at each road is now a capacity, in trucks per minute. How many trucks per minute can leave A and arrive at F? Nine trucks fit onto the roads at A, and five fit onto the roads at F. But only three arrive. @fig:fcut-opening shows why: every way from A to F uses one of the roads CD, CF and DE, and each of them carries one truck.
 
 ::: figure fig:fcut-opening {fig=c7-fcut-opening width=0.8}
 The map with capacities. The number on a road is the number of trucks per minute that it carries in each direction. The dashed curve goes around the towns D, F and G. It crosses only the three thick roads CD, CF and DE, and together they carry 3 trucks. So no more than 3 trucks per minute can enter the three towns.

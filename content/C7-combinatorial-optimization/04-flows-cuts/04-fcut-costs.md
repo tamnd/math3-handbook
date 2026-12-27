@@ -88,6 +88,6 @@ Along an arc that is used, the price rises by at least the cost of the transport
 
 ::: check chk:fcut-costs
 1. The shop X wants 2 tons and the shop Z wants 5. Is there a feasible plan? What does the best plan cost, and do the prices of @ex:fcut-transport still prove it?
-2. Find a negative cycle in the residual network of the plan that sends 1 ton from P to X, 4 tons from P to Z, 2 tons from Q to X and 2 tons from Q to Y.
+2. A plan sends 1 ton from P to X, 4 tons from P to Z, 2 tons from Q to X and 2 tons from Q to Y. Find a negative cycle in its residual network.
 3. All costs grow by 1. Which plans are the best now? Is this also true for each other network?
 :::

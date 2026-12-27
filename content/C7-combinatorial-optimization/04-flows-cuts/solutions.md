@@ -42,7 +42,7 @@ title: Solutions
 
 ::: answer chk:fcut-gomory-hu
 1. The path is H, B, A, C, D, G with the labels 11, 7, 6, 3, 4. So $\lambda(H, G) = 3$. Without the edge CD the part with G is $\{D, F, G\}$, and this is a smallest cut.
-2. $G$ itself, with its capacities as labels. The smallest cut between $x$ and $y$ takes the cheapest edge on the path between them. This edge alone gives the two parts of the tree.
+2. $G$ itself, with its capacities as labels. The smallest cut between $x$ and $y$ takes the cheapest edge on the path between them. This one edge gives the two parts of the tree.
 3. The road AH makes the first one strict. Its ends are in $W \setminus U$ and $U \setminus W$. The road BC makes the second one strict. It joins $U \cap W$ with the towns outside of both groups. The differences are $2 \cdot 3 = 6$ and $2 \cdot 1 = 2$.
 :::
 
@@ -105,9 +105,9 @@ If $k$ and all capacities are integers, the new network has integral data. A che
 ::: solution exr:fcut-three-numbers
 If the numbers come from a graph, the argument after @eq:fcut-ultra shows that the two smallest of each three are equal.
 
-Now let the condition hold. Then @eq:fcut-ultra is true for each three vertices, whichever of the numbers is the smallest. With induction $\lambda(x, y)$ is at least the smallest number on any path from $x$ to $y$ in the complete graph. Let $T$ be a spanning tree of the complete graph with the largest sum of the numbers $\lambda$ on its edges, and let $q$ be the smallest number on the path in $T$ from $x$ to $y$. We have just seen $\lambda(x, y) \ge q$. If $\lambda(x, y) > q$, exchange the edge with the number $q$ for the edge $xy$. This gives a spanning tree with a larger sum, a contradiction. So $\lambda(x, y) = q$.
+Now let the condition hold. Then @eq:fcut-ultra is true for each three vertices, whichever of the numbers is the smallest. With induction $\lambda(x, y)$ is at least the smallest number on any path from $x$ to $y$ in the complete graph. Let $T$ be a spanning tree of the complete graph with the largest sum of the numbers $\lambda$ on its edges. Let $q$ be the smallest number on the path in $T$ from $x$ to $y$. So $\lambda(x, y) \ge q$. If $\lambda(x, y) > q$, exchange the edge with the number $q$ for the edge $xy$. This gives a spanning tree with a larger sum, a contradiction. So $\lambda(x, y) = q$.
 
-Take $T$ as the graph, with the numbers of its edges as capacities. A cut between $x$ and $y$ contains an edge of the path between them, and the edge with $q$ alone gives a cut. So the smallest cut between $x$ and $y$ has the capacity $q = \lambda(x, y)$.
+Take $T$ as the graph, with the numbers of its edges as capacities. A cut between $x$ and $y$ contains an edge of the path between them, and one edge with $q$ already gives a cut. So the smallest cut between $x$ and $y$ has the capacity $q = \lambda(x, y)$.
 :::
 
 ::: solution exr:fcut-star
