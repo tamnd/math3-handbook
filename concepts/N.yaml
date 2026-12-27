@@ -15287,6 +15287,77 @@
   home: N23/06-steepest-descent/08-sdpt-uniform
   prerequisites: [asymptotic-expansion]
   mathlib: none
+# N23 Special Functions, Asymptotics and Approximation, Chapter 7
+- id: hypergeometric-function
+  term:
+    en: hypergeometric function
+    vi: hàm siêu bội
+  forms:
+    en: [hypergeometric functions, hypergeometric series]
+    vi: [các hàm siêu bội, chuỗi siêu bội]
+  home: N23/07-hypergeometric-functions/02-hygf-series
+  prerequisites: [power-series, gamma-function, analytic-continuation]
+  mathlib: ordinaryHypergeometric
+- id: contiguous-relation
+  term:
+    en: contiguous relation
+    vi: hệ thức kề
+  forms:
+    en: [contiguous relations]
+    vi: [các hệ thức kề]
+  home: N23/07-hypergeometric-functions/04-hygf-ode
+  prerequisites: [hypergeometric-function]
+  mathlib: none
+- id: connection-formula
+  term:
+    en: connection formula
+    vi: công thức nối
+  forms:
+    en: [connection formulas]
+    vi: [các công thức nối]
+  home: N23/07-hypergeometric-functions/05-hygf-connection
+  prerequisites: [hypergeometric-function, regular-singular-point]
+  mathlib: none
+- id: quadratic-transformation
+  term:
+    en: quadratic transformation
+    vi: phép biến đổi bậc hai
+  forms:
+    en: [quadratic transformations]
+    vi: [các phép biến đổi bậc hai]
+  home: N23/07-hypergeometric-functions/06-hygf-quadratic
+  prerequisites: [hypergeometric-function]
+  mathlib: none
+- id: confluent-hypergeometric-function
+  term:
+    en: confluent hypergeometric function
+    vi: hàm siêu bội hợp lưu
+  forms:
+    en: [confluent hypergeometric functions]
+    vi: [các hàm siêu bội hợp lưu]
+  home: N23/07-hypergeometric-functions/07-hygf-confluent
+  prerequisites: [hypergeometric-function]
+  mathlib: none
+- id: mellin-barnes-integral
+  term:
+    en: Mellin-Barnes integral
+    vi: tích phân Mellin-Barnes
+  forms:
+    en: [Mellin-Barnes integrals]
+    vi: [các tích phân Mellin-Barnes]
+  home: N23/07-hypergeometric-functions/08-hygf-barnes
+  prerequisites: [gamma-function, residue-theorem]
+  mathlib: none
+- id: generalized-hypergeometric-series
+  term:
+    en: generalized hypergeometric series
+    vi: chuỗi siêu bội tổng quát
+  forms:
+    en: []
+    vi: [các chuỗi siêu bội tổng quát]
+  home: N23/07-hypergeometric-functions/09-hygf-saalschutz
+  prerequisites: [hypergeometric-function]
+  mathlib: Complex.regularizedHGFun
 # N24 Integral Equations, Chapter 5
 - id: double-layer-potential
   term:

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.21pt" height="179.57pt" viewBox="0 0 356.21 179.57">
-<!-- figure n23-sdpt-airy from figs/N23/n23-sdpt-airy.py, function airy; no label -->
-<metadata id="m3-figure">{"name": "n23-sdpt-airy", "source": "figs/N23/n23-sdpt-airy.py", "function": "airy", "labels": [], "sha256": "dab788cc04bec289819f3be4a0d29567d7e6e35d60f0152a6a06ff8dd90937e5", "alt": "Two waves on the left side with slowly falling height towards the left. On the right side Ai falls to 0 and Bi rises out of the picture. Dashed curves lie on the solid ones, and near 0 they leave them and bend up."}</metadata>
+<!-- figure n23-sdpt-airy from figs/N23/n23-sdpt-airy.py, function airy; fig:sdpt-airy -->
+<metadata id="m3-figure">{"name": "n23-sdpt-airy", "source": "figs/N23/n23-sdpt-airy.py", "function": "airy", "labels": ["fig:sdpt-airy"], "sha256": "dab788cc04bec289819f3be4a0d29567d7e6e35d60f0152a6a06ff8dd90937e5", "alt": "Two waves on the left side with slowly falling height towards the left. On the right side Ai falls to 0 and Bi rises out of the picture. Dashed curves lie on the solid ones, and near 0 they leave them and bend up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
