@@ -916,6 +916,8 @@ symbols:
     concept: rayleigh-quotient
     volume: A1
     local:
+      - scope: C7/06-matching-polytope
+        meaning: 'the points x >= 0 with at least 1 on each T-cut of a graph, as R(G, T)'
       - scope: P5/07-channel-capacity
         meaning: 'the price for not knowing which source of a finite family is at work, as R(\Theta)'
         concept: redundancy-capacity
@@ -1256,6 +1258,8 @@ symbols:
     concept: sample-covariance
     volume: A1
     local:
+      - scope: C7/06-matching-polytope
+        meaning: 'the slack matrix of a polytope: the entry (i, j) is the slack of inequality i at the point j'
       - scope: P7/05-m-estimators
         meaning: 'the matrix P \psi \psi^T at the target \theta_0, the covariance matrix of the estimating function'
       - scope: P7/02-decision-theory
@@ -3181,6 +3185,8 @@ symbols:
     concept: derangement
     volume: D1
     local:
+      - scope: C7/06-matching-polytope
+        meaning: 'the set of the doubly stochastic n x n matrices'
       - scope: A3
         meaning: the dihedral group of order 2n, the symmetries of a regular n-gon
       - scope: P2
@@ -7035,6 +7041,8 @@ symbols:
     meaning: the regularized upper incomplete gamma function Q(a, x) = 1 - P(a, x)
     volume: P2
     local:
+      - scope: C7/06-matching-polytope
+        meaning: 'the solutions of the linear system of Edmonds for the perfect matchings of a graph, as Q(G)'
       - scope: P5/04-equipartition
         meaning: 'the chance that a standard normal variable exceeds t, as Q(t)'
       - scope: P4/04-mixing-first-look
@@ -16220,6 +16228,8 @@ symbols:
     meaning: 'the set of the isomorphism classes of the irreducible representations of a compact group G'
     volume: G12
     local:
+      - scope: C7/06-matching-polytope
+        meaning: 'two copies of a graph G with an edge between each vertex and its copy'
       - scope: F14/04-hopf-algebras
         meaning: 'the group of the homomorphisms of a finite abelian group G to the units of a field'
   - latex: 'd_V'
@@ -18445,4 +18455,20 @@ symbols:
     volume: C7
   - latex: 'X \mathbin{\triangle} Y'
     meaning: 'the set of the elements in exactly one of X and Y'
+    volume: C7
+  # C7 Combinatorial Optimization, Chapter 6
+  - latex: '\operatorname{PM}(.)'
+    meaning: 'the perfect matching polytope of a graph G, as \operatorname{PM}(G)'
+    concept: perfect-matching-polytope
+    volume: C7
+  - latex: '\operatorname{M}(.)'
+    meaning: 'the matching polytope of a graph G, as \operatorname{M}(G)'
+    concept: matching-polytope
+    volume: C7
+  - latex: '\operatorname{xc}(.)'
+    meaning: 'the extension complexity of a polytope P, as \operatorname{xc}(P)'
+    concept: extension-complexity
+    volume: C7
+  - latex: '\operatorname{rk}_+(.)'
+    meaning: 'the nonnegative rank of a matrix S with no negative entry, as \operatorname{rk}_+(S)'
     volume: C7
