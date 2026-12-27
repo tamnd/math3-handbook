@@ -23,6 +23,7 @@ assert np.argmax(OUTER) in (0, 640) and 6.2 < OUTER.max() < 6.4 and 3.0 < INNER.
 for q in (np.pi / 2, np.pi, 3 * np.pi / 2):
     near = np.abs(T - q) < 0.1
     assert np.abs(T[near][np.argmax(OUTER[near])] - q) < 0.03
+S = 9.6 / (2 * np.pi)
 M = np.arange(1, 11)
 ANGLES = (0, np.pi / 2, 3 * np.pi / 4)
 ROWS = [size(1 - 0.5 ** M, np.full(10, q)) for q in ANGLES]
@@ -37,12 +38,15 @@ ALT = ("Two charts. Left: the modulus over the angle from 0 to 2 pi. The curve f
 
 @figure("n15-dhol-gap", size=(WIDE, 2.2), panels=2, alt=ALT)
 def gap(a, b):
-    a.axes(0, 6.6, 0, 7, xlabel=r"\theta", ylabel="", xticks=(), yticks=(2, 4, 6), zero="", over=0.08)
-    a.path(np.column_stack([T, INNER]), color="muted", width=1.0)
-    a.path(np.column_stack([T, OUTER]), color="accent", width=1.0)
+    a.axes(0, 10.6, 0, 11, xlabel=r"\theta", ylabel="", xticks=(), yticks=(), zero="", over=0.08)
+    a.path(np.column_stack([S * T, 1.6 * INNER]), color="muted", width=1.0)
+    a.path(np.column_stack([S * T, 1.6 * OUTER]), color="accent", width=0.8)
     for x, s in ((0, "0"), (np.pi, r"\pi"), (2 * np.pi, r"2\pi")):
-        a.tick((x, 0), (0, 1))
-        a.label((x, 0), s, pos="below", size="footnotesize")
+        a.tick((S * x, 0), (0, 1))
+        a.label((S * x, 0), s, pos="below", size="footnotesize")
+    for y in (2, 4, 6):
+        a.tick((0, 1.6 * y), (1, 0))
+        a.label((0, 1.6 * y), str(y), pos="left", size="footnotesize")
     b.axes(0, 10.6, 0, 11, xlabel="m", ylabel="", xticks=(5, 10), yticks=(5, 10), zero="", over=0.08)
     for row, c, s in zip(ROWS, ("accent", "ink", "muted"), ("0", r"\pi/2", r"3\pi/4")):
         b.path(np.column_stack([M, row]), color=c, width=0.7)

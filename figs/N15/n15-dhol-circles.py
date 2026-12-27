@@ -17,8 +17,8 @@ assert np.all(np.isclose(r, 1) | (np.maximum(r, 1 / r) > 1))
 
 
 def draw(x, y, h):
-    """An oblique view: x to the right, y to the back, h up."""
-    return np.column_stack([x + 0.38 * y, 0.32 * y + 0.75 * h])
+    """An oblique view: x to the right, y to the back and a little to the left, h up."""
+    return np.column_stack([x - 0.4 * y, 0.32 * y + 0.75 * h])
 
 
 FLAT = draw(Z.real, Z.imag, 0 * T)
@@ -35,10 +35,10 @@ def circles(a, b):
     for c in (a, b):
         c.view(-1.95, 1.95, -1.15, 1.25)
         c.path(list(map(tuple, FRAME)), color="muted", width=0.5, closed=True)
-        c.label((-1.55, -0.42), "z", pos="center", size="footnotesize", color="muted")
+        c.label(draw(np.array([-1.12]), np.array([1.08]), np.zeros(1))[0], "z", pos="center", size="footnotesize", color="muted")
     a.region(list(map(tuple, FLAT[:-1])), k=0.75, edge="accent", width=1.6)
     a.label((0, 0), r"\hat K_1", pos="center", color="accent")
-    a.label(FLAT[126], "K_1", pos="below right", size="footnotesize")
+    a.label(draw(np.array([1.08]), np.array([-1.02]), np.zeros(1))[0], "K_1", pos="center", size="footnotesize")
     b.path(FLAT, color="muted", width=0.8, dash="dashed")
     for i in range(0, 144, 9):
         b.segment(FLAT[i], HIGH[i], color="muted", width=0.5)
