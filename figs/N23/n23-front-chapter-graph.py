@@ -5,7 +5,7 @@ An arrow from one chapter to another says that the second chapter uses the first
 list of section prerequisites below, checks that they form no cycle, and draws only the arrows that do not follow from
 a chain of others (the transitive reduction). It checks that the drawn arrows give back every use. It also checks the
 reading paths of the front matter section by section: each path contains every section that its sections use. Last it
-checks the drawing: no arrow runs through a box, and no two arrows cross.
+checks the drawing: no arrow runs through a box, and only one pair of arrows crosses.
 """
 
 from mhb.figlib import FULL, figure, tint
@@ -16,7 +16,7 @@ TITLES = {1: "Gamma", 2: "Euler-Maclaurin", 3: "Summability", 4: "Tauberian", 5:
 PARTS = {"I": [1, 2, 3, 4], "II": [5, 6], "III": [7, 8, 9], "IV": [10, 11], "V": [12, 13]}
 MILESTONE = {4}   # the chapters with sections on the shortest path to the milestone
 # The chapters that each chapter uses, from docs/plan/81_n23.md, Section 4.
-USES = {3: [2], 5: [1], 6: [1, 2, 5], 7: [1, 2, 5], 8: [1, 2, 6, 7], 9: [1, 5, 8], 10: [1, 2, 5, 8], 11: [1, 2, 8, 9],
+USES = {3: [2], 5: [1], 6: [1, 2, 5], 7: [1, 2, 5], 8: [1, 2, 6, 7], 9: [1], 10: [1, 2, 5, 8], 11: [1, 2, 8, 9],
         13: [12]}
 assert all(u < c for c, us in USES.items() for u in us)   # no cycle: every use goes back
 
@@ -32,7 +32,8 @@ def reach(edges):
 USED = {(u, c) for c, us in USES.items() for u in us}
 FULL_REACH = reach(USED)
 ARROWS = sorted((a, b) for a, b in USED if not any((a, m) in FULL_REACH and (m, b) in FULL_REACH for m in TITLES))
-assert ARROWS == [(1, 5), (2, 3), (2, 6), (2, 7), (5, 6), (5, 7), (6, 8), (7, 8), (8, 9), (8, 10), (9, 11), (12, 13)]
+assert ARROWS == [(1, 5), (1, 9), (2, 3), (2, 6), (2, 7), (5, 6), (5, 7), (6, 8), (7, 8), (8, 10), (8, 11),
+                  (9, 11), (12, 13)]
 assert USED <= reach(ARROWS)   # every use is an arrow or a chain of arrows
 
 # The sections of each chapter, and the sections that the definitions and proofs of a section use, from the plan
@@ -59,9 +60,10 @@ SEC_USES = {
     (8, 1): [], (8, 2): [], (8, 3): [(8, 2)], (8, 4): [(8, 2), (8, 3)], (8, 5): [(8, 2), (8, 3), (8, 4)],
     (8, 6): [(1, 3), (8, 2)], (8, 7): [(7, 2), (8, 2)], (8, 8): [(8, 7)], (8, 9): [(2, 5), (6, 3), (8, 3), (8, 7)],
     (8, 10): [],
-    (9, 1): [], (9, 2): [], (9, 3): [(1, 7), (9, 2)], (9, 4): [(5, 5), (5, 6), (9, 2), (9, 3)],
-    (9, 5): [(9, 2), (9, 4)], (9, 6): [(9, 2), (9, 4)], (9, 7): [(9, 4), (9, 5)], (9, 8): [(8, 7), (9, 3)],
-    (9, 9): [(9, 4), (9, 5)], (9, 10): [],
+    (9, 1): [], (9, 2): [(1, 3)], (9, 3): [(1, 3), (1, 7), (9, 2)], (9, 4): [(1, 3), (9, 2), (9, 3)],
+    (9, 5): [(9, 2), (9, 3), (9, 4)], (9, 6): [(1, 3), (9, 2), (9, 3), (9, 4)],
+    (9, 7): [(1, 3), (9, 2), (9, 4), (9, 5)], (9, 8): [(9, 2), (9, 3)],
+    (9, 9): [(9, 2), (9, 3), (9, 4), (9, 5), (9, 6)], (9, 10): [],
     (10, 1): [], (10, 2): [(10, 1)], (10, 3): [(10, 1)], (10, 4): [(10, 1)], (10, 5): [(10, 1)],
     (10, 6): [(8, 5), (10, 2), (10, 5)], (10, 7): [(10, 2), (10, 3)], (10, 8): [(1, 8), (5, 6), (10, 2)],
     (10, 9): [(2, 7), (10, 4)], (10, 10): [],
@@ -75,7 +77,8 @@ SEC_USES = {
 }
 # The sections that name another section only to compare with it. A reading path need not hold the section that it
 # names.
-NAMED = {(1, 9): [(2, 7)], (3, 5): [(5, 1)], (5, 1): [(3, 5)], (5, 5): [(2, 5)], (7, 7): [(5, 5), (5, 8)]}
+NAMED = {(1, 9): [(2, 7)], (3, 5): [(5, 1)], (5, 1): [(3, 5)], (5, 5): [(2, 5)], (7, 7): [(5, 5), (5, 8)],
+         (9, 3): [(6, 7)], (9, 4): [(5, 8)], (9, 6): [(5, 8), (6, 7)], (9, 9): [(6, 7)]}
 LINKS = {(c, 10) for c in TITLES}
 assert set(SEC_USES) == {(c, s) for c in SECTIONS for s in range(1, SECTIONS[c] + 1)}
 assert not any(x in LINKS for us in SEC_USES.values() for x in us)   # no section names a Link section
@@ -147,15 +150,19 @@ for p, chs in PARTS.items():   # each part frame holds the boxes of its chapters
 
 # The path of each arrow, from the edge of one box to the edge of the other, a gap g away.
 g = 0.08
-G1, G2, G3 = 4.725, 9.675, 14.625   # the free columns between the first four columns of boxes
-UP, DOWN = 4.35, 2.375              # the free height between the two upper rows, and the one below Parts I and II
-ROUTE = {(2, 6): [(BOX[2][2] + g, YS[1] + 0.25), (G1, YS[1] + 0.25), (G1, UP), (G2, UP), (G2, YS[2]),
+G1, G2, G3, G4 = 4.725, 9.675, 14.625, 19.575   # the free columns between the five columns of boxes
+UP, DOWN, TOP = 4.35, 2.375, 6.03   # the free heights between the two upper rows, below Parts I and II, and above 6
+ROUTE = {(2, 6): [(BOX[2][2] + g, YS[1] + 0.25), (G1, YS[1] + 0.25), (G1, UP), (G2 + 0.04, UP), (G2 + 0.04, YS[2]),
                   (BOX[6][0] - g, YS[2])],
          (2, 7): [(BOX[2][2] + g, YS[1] - 0.25), (G1, YS[1] - 0.25), (G1, DOWN), (G3 - 0.12, DOWN),
                   (G3 - 0.12, YS[0] - 0.25), (BOX[7][0] - g, YS[0] - 0.25)],
          (5, 7): [(BOX[5][2] + g, YS[1] - 0.25), (G3 + 0.12, YS[1] - 0.25), (G3 + 0.12, YS[0] + 0.25),
                   (BOX[7][0] - g, YS[0] + 0.25)],
-         (6, 8): [(BOX[6][2] + g, YS[2]), (G3, YS[2]), (G3, YS[1] + 0.25), (BOX[8][0] - g, YS[1] + 0.25)]}
+         (6, 8): [(BOX[6][2] + g, YS[2]), (G3, YS[2]), (G3, YS[1] + 0.25), (BOX[8][0] - g, YS[1] + 0.25)],
+         (1, 9): [(BOX[1][2] + g, YS[1] + 0.25), (G2 - 0.12, YS[1] + 0.25), (G2 - 0.12, TOP), (G3, TOP),
+                  (G3, YS[2] + 0.25), (BOX[9][0] - g, YS[2] + 0.25)],
+         (8, 11): [(BOX[8][2] + g, YS[1] + 0.25), (G4, YS[1] + 0.25), (G4, YS[2] - 0.25),
+                   (BOX[11][0] - g, YS[2] - 0.25)]}
 for a, b in ARROWS:
     if (a, b) in ROUTE:
         continue
@@ -186,17 +193,19 @@ def cross(p, q, r, s):
 SEGS = {e: list(zip(pts, pts[1:])) for e, pts in ROUTE.items()}
 assert all(p[0] == q[0] or p[1] == q[1] for segs in SEGS.values() for p, q in segs)
 assert not any(meets(p, q, BOX[n]) for segs in SEGS.values() for p, q in segs for n in BOX)   # no arrow meets a box
-assert not any(cross(*s, *t) for e in SEGS for f in SEGS if e < f for s in SEGS[e] for t in SEGS[f])
+CROSSINGS = [(e, f) for e in SEGS for f in SEGS if e < f for s in SEGS[e] for t in SEGS[f] if cross(*s, *t)]
+assert CROSSINGS == [((1, 9), (2, 6))]   # one crossing
 
 ALT = ("Thirteen small boxes, one for each chapter of the book, with its number and a short title, in five labeled "
        "frames for the five parts. The box of Chapter 4, which has all the sections on the shortest path to the "
        "milestone, is shaded. Part I, at the top left, has two columns: Chapter 3 above Chapter 2, and Chapter 4 above "
        "Chapter 1. Part V, below it, is a row with Chapters 12 and 13. Part II, in the middle, has Chapter 6 above "
        "Chapter 5. Part III, to its right, is a column with Chapters 9, 8 and 7 from top to bottom. Part IV, on the "
-       "right, has Chapter 11 above Chapter 10. Arrows go up from 2 to 3, from 5 to 6, from 7 to 8 and from 8 to 9. "
-       "Arrows go right from 1 to 5, from 8 to 10, from 9 to 11 and from 12 to 13. Two arrows leave 2. One runs above "
+       "right, has Chapter 11 above Chapter 10. Arrows go up from 2 to 3, from 5 to 6, and from 7 to 8. Arrows "
+       "go right from 1 to 5, from 8 to 10, from 9 to 11 and from 12 to 13. Two arrows leave 2. One runs above "
        "Chapter 1 to 6, and one runs below Parts I and II to 7. An arrow from 5 runs down to 7, and one from 6 runs "
-       "down to 8. No arrow touches Chapter 4.")
+       "down to 8. An arrow from 1 runs above Chapter 6 to 9, and crosses the arrow from 2 to 6. An arrow from 8 runs "
+       "up to 11. No arrow touches Chapter 4.")
 
 
 @figure("n23-front-chapter-graph", size=(FULL, 2.1), alt=ALT)

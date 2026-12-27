@@ -1,0 +1,11 @@
+key: blanchardroquain2009
+type: article
+authors: [Gilles Blanchard, Etienne Roquain]
+title: "Adaptive false discovery rate control under independence and dependence"
+journal: Journal of Machine Learning Research
+volume: 10
+year: 2009
+pages: 2837-2871
+url: https://www.jmlr.org/papers/v10/blanchard09a.html
+open: true
+note: "Proves the control of the false discovery rate for several adaptive rules, among them the rule with the estimate of Storey and no cut."
