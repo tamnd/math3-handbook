@@ -1950,6 +1950,8 @@ symbols:
         meaning: 'the number z - \nu\pi/2 - \pi/4 in the expansions of the Bessel functions for large z'
       - scope: N24/09-wiener-hopf
         meaning: 'the variable of the transform \hat f(\omega), real or in a half-plane'
+      - scope: N15/06-levi-problem
+        meaning: 'the slice \{ z'' : (z'', 0) \in \Omega \} of an open set by the hyperplane z_n = 0'
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -20701,6 +20703,10 @@ symbols:
   - latex: '\mathcal{I}_A'
     meaning: the ideal sheaf of the analytic set A
     concept: ideal-sheaf-analytic-set
+    volume: N15
+  # N15 Several Complex Variables, Chapter 6
+  - latex: 'g_{ij}'
+    meaning: 'the holomorphic function on the overlap of two sets of a cover, the difference m_i - m_j or the quotient f_i / f_j of local data'
     volume: N15
   # G16 Symplectic Geometry, Chapter 12
   - latex: '\operatorname{crit}^*(.)'

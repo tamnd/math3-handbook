@@ -16904,3 +16904,63 @@
   home: N15/09-coherent-sheaves/06-ochr-spaces
   prerequisites: [ideal-sheaf-analytic-set, coherent-analytic-sheaf]
   mathlib: none
+- id: levi-problem
+  term:
+    en: Levi problem
+    vi: bài toán Levi
+  forms:
+    en: []
+    vi: []
+  home: N15/06-levi-problem/01-lvpb-opening
+  prerequisites: [pseudoconvex-domain, domain-of-holomorphy, levi-form]
+  mathlib: none
+- id: behnke-stein-theorem-union
+  term:
+    en: Behnke-Stein theorem on unions
+    vi: định lý Behnke-Stein về hợp tăng
+  forms:
+    en: []
+    vi: []
+  home: N15/06-levi-problem/04-lvpb-consequences
+  prerequisites: [levi-problem, domain-of-holomorphy]
+  mathlib: none
+- id: oka-weil-theorem
+  term:
+    en: Oka-Weil theorem
+    vi: định lý Oka-Weil
+  forms:
+    en: []
+    vi: []
+  home: N15/06-levi-problem/05-lvpb-runge
+  prerequisites: [polynomially-convex-set, hormander-l2-theorem]
+  mathlib: none
+- id: runge-pair
+  term:
+    en: Runge pair of domains
+    vi: cặp miền Runge
+  forms:
+    en: []
+    vi: []
+  home: N15/06-levi-problem/05-lvpb-runge
+  prerequisites: [holomorphically-convex-hull, oka-weil-theorem]
+  mathlib: none
+- id: cousin-problem-first
+  term:
+    en: first Cousin problem
+    vi: bài toán Cousin thứ nhất
+  forms:
+    en: []
+    vi: []
+  home: N15/06-levi-problem/06-lvpb-cousin
+  prerequisites: [meromorphic-function, smooth-partition-of-unity, dbar-equation]
+  mathlib: none
+- id: cousin-problem-second
+  term:
+    en: second Cousin problem
+    vi: bài toán Cousin thứ hai
+  forms:
+    en: []
+    vi: []
+  home: N15/06-levi-problem/07-lvpb-cousin-two
+  prerequisites: [cousin-problem-first]
+  mathlib: none
