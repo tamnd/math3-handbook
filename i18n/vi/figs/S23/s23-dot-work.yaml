@@ -2,3 +2,5 @@
 '(a) along the move': '(a) theo chiều dời'
 '(b) at an angle': '(b) hợp một góc'
 '(c) the part along $\mathbf{d}$': '(c) phần dọc theo $\mathbf{d}$'
+alt:
+  s23-dot-work: 'Ba hình nhỏ với một chiếc hộp trên mặt đất, một mũi tên lực F và một mũi tên d sang phải. (a), theo chiều dời: F cùng hướng với d. (b), hợp một góc: F đi lên và hợp với d góc theta. (c), phần dọc theo d: bên dưới F có một mũi tên tô màu dọc theo d, ghi độ dài của F nhân côsin theta.'

@@ -8,13 +8,20 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 A, B = 9, 7
 STEP = 1.1
 
 
-def tikz() -> str:
+ALT = ("Two number lines from 0 to 10. Top, (a): seven jumps of one step go to the left from 9 to 2. Bottom, (b): "
+       "two jumps of one step go to the right from 7 to 9.")
+
+
+@figure("s1-count-up", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     # (a) count back B from A
     o += text(-0.9, 0.5, "(a)", "\\large")

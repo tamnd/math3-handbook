@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="191.81pt" height="109.78pt" viewBox="0 0 191.81 109.78">
-<!-- figure s23-space-opening from figs/S23/s23-space-opening.py; fig:space-opening -->
-<metadata id="m3-figure">{"name": "s23-space-opening", "source": "figs/S23/s23-space-opening.py", "function": "", "labels": ["fig:space-opening"], "sha256": "40ed0228de42625b977c5fc284728ac8cbbbd8d55b44ac4876cd75ded2dd71a7"}</metadata>
+<!-- figure s23-space-opening from figs/S23/s23-space-opening.py, function tikz; fig:space-opening -->
+<metadata id="m3-figure">{"name": "s23-space-opening", "source": "figs/S23/s23-space-opening.py", "function": "tikz", "labels": ["fig:space-opening"], "sha256": "f99f45bafca4513bf4127257cd2b845231c3835ab8df48d1061e1cd4a4f4e6dc", "alt": "A room drawn as a box with the lengths 6, 3 and 2 and a tinted floor. A coloured segment goes from the floor corner P through the room to the opposite corner Q at the ceiling. Hidden edges are dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

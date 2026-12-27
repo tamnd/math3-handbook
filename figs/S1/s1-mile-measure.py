@@ -8,13 +8,20 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 L = 7.0
 CLIP = 1.0
 
 
-def tikz() -> str:
+ALT = ("A ribbon between two dashed lines, and under it 7 paper clips that touch each other from one end of the "
+       "ribbon to the other.")
+
+
+@figure("s1-mile-measure", alt=ALT)
+def tikz(_canvas) -> str:
     o = ribbon(0, 0.75, L, 0.4)
     n = 0
     while (n + 1) * CLIP <= L + 1e-9:

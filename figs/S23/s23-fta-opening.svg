@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.98pt" height="119.38pt" viewBox="0 0 301.98 119.38">
-<!-- figure s23-fta-opening from figs/S23/s23-fta-opening.py; fig:fta-opening -->
-<metadata id="m3-figure">{"name": "s23-fta-opening", "source": "figs/S23/s23-fta-opening.py", "function": "", "labels": ["fig:fta-opening"], "sha256": "18e89cad2a3107d8dac30df6eefbbe61861727fde1e8d9591f8e66b2616f4020"}</metadata>
+<!-- figure s23-fta-opening from figs/S23/s23-fta-opening.py, function tikz; fig:fta-opening -->
+<metadata id="m3-figure">{"name": "s23-fta-opening", "source": "figs/S23/s23-fta-opening.py", "function": "tikz", "labels": ["fig:fta-opening"], "sha256": "68db606148d1851c1a3415b94bfb42ac6a7b41f004727d2c62ae5ab50762d721", "alt": "Left, (a), one real root: the graph of y equals x cubed minus x plus 1 crosses the x axis once, at minus 1.32, and stays above the axis after that. Right, (b), three complex roots: minus 1.32 on the real axis, and 0.66 plus 0.56 i and 0.66 minus 0.56 i, one above and one below the axis, with a dashed circle about the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

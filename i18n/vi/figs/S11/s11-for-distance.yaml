@@ -1,2 +1,4 @@
 # The labels of figs/S11/s11-for-distance.py in Vietnamese.
 '$d$ (km)': '$d$ (km)'
+alt:
+  s11-for-distance: 'Một trục số của quãng đường d theo ki-lô-mét. Các chấm tại 0, 60, 120, 180 và 240 có nhãn t bằng 0, 1, 2, 3 và 4. Từ mỗi chấm có một mũi tên cong ghi cộng 60 đến chấm tiếp theo.'

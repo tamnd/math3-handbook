@@ -14,6 +14,8 @@ STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0
 
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # A fixed orthographic view of right-handed space with the z-axis up: the eye looks from azimuth AZ and
 # elevation EL. The x-axis comes toward the reader at the lower left, the y-axis goes to the right.
 AZ, EL = math.radians(38), math.radians(22)
@@ -104,7 +106,12 @@ def arc3(c, u, w, a0, a1, r, n=40):
 S = 1.6
 
 
-def tikz() -> str:
+ALT = ("A tinted plane in space with two points A and P in it. The arrow from A to P lies in the plane. The "
+       "coloured arrow n goes up from A at a right angle to it.")
+
+
+@figure("s23-space-plane-normal", alt=ALT)
+def tikz(_canvas) -> str:
     A, N = (1, 1, 1), (-1, 1, 4)
     u, w = (1, 1, 0), (2, -2, 1)
     assert d3(N, u) == 0 and d3(N, w) == 0

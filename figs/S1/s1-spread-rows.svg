@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.51pt" height="75.6pt" viewBox="0 0 347.51 75.6">
-<!-- figure s1-spread-rows from figs/S1/s1-spread-rows.py; fig:spread-rows -->
-<metadata id="m3-figure">{"name": "s1-spread-rows", "source": "figs/S1/s1-spread-rows.py", "function": "", "labels": ["fig:spread-rows"], "sha256": "bbb1ae6de4c3b86d83c39c79fcedd219f4f6e031b6eb2c3b16fb6f56bd4444ac"}</metadata>
+<!-- figure s1-spread-rows from figs/S1/s1-spread-rows.py, function tikz; fig:spread-rows -->
+<metadata id="m3-figure">{"name": "s1-spread-rows", "source": "figs/S1/s1-spread-rows.py", "function": "tikz", "labels": ["fig:spread-rows"], "sha256": "844efe028206744e145e69fd17515068f2506f5927cac066f47cc781841d1cc9", "alt": "Left, (a): a row of 7 dark counters close together above a longer row of 7 white counters further apart. Right, (b): the same two rows, with a line from each dark counter to one white counter; no counter is left over."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

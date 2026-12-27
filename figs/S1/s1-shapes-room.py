@@ -8,12 +8,19 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 FLAGS = 5
 
 
-def tikz() -> str:
+ALT = ("A room. On the wall hang a string of 5 small triangle flags, a window of two tall panes, a round clock and "
+       "a square picture of a flower. On the table stand a cube, a cylinder, a ball and a cone.")
+
+
+@figure("s1-shapes-room", alt=ALT)
+def tikz(_canvas) -> str:
     o = frame_box(0, 0, 13.2, 6.4, "ink", width="1pt", fill="accent!5")
     o += f"\\draw[ink,{LINE}] {pt(0, 1.0)} -- {pt(13.2, 1.0)};\n"
     wall = []

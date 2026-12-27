@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208.88pt" height="105.19pt" viewBox="0 0 208.88 105.19">
-<!-- figure s1-place-chart from figs/S1/s1-place-chart.py; fig:place-chart -->
-<metadata id="m3-figure">{"name": "s1-place-chart", "source": "figs/S1/s1-place-chart.py", "function": "", "labels": ["fig:place-chart"], "sha256": "47323b3d63b9b8498c2735bbc7eae6137646b762c7008d5132e729601a932fcd"}</metadata>
+<!-- figure s1-place-chart from figs/S1/s1-place-chart.py, function tikz; fig:place-chart -->
+<metadata id="m3-figure">{"name": "s1-place-chart", "source": "figs/S1/s1-place-chart.py", "function": "tikz", "labels": ["fig:place-chart"], "sha256": "b1e61229e5580673c7352cf70aec2466b72c020feae44e0bd5e53e8277c7cb31", "alt": "A chart with two columns. The column tens holds 3 bundles of ten sticks, with the digit 3 under it. The column ones holds 4 loose sticks, with the digit 4 under it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

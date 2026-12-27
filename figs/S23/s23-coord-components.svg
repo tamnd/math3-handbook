@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.24pt" height="116.7pt" viewBox="0 0 370.24 116.7">
-<!-- figure s23-coord-components from figs/S23/s23-coord-components.py; fig:coord-components -->
-<metadata id="m3-figure">{"name": "s23-coord-components", "source": "figs/S23/s23-coord-components.py", "function": "", "labels": ["fig:coord-components"], "sha256": "bcdfeea8e4316e9b8bd6b9c84c5f411eb24ccbaa4f9465b5d3476071a588332a"}</metadata>
+<!-- figure s23-coord-components from figs/S23/s23-coord-components.py, function tikz; fig:coord-components -->
+<metadata id="m3-figure">{"name": "s23-coord-components", "source": "figs/S23/s23-coord-components.py", "function": "tikz", "labels": ["fig:coord-components"], "sha256": "8e358108f845a45b1abe26c41146f1113d12ec50e915f8d94db98f350d561871", "alt": "Three panels, each with the vector v from O to the point 4 right and 3 up on a grid. (a), v, e1 and e2: the short arrows e1 to the right and e2 up. (b), four steps e1: four copies of e1 in a row, 4 e1. (c), three steps e2: after the four steps to the right, three copies of e2 go up, 3 e2, and end at the end of v."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

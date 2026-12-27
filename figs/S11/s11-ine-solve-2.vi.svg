@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="243.49pt" height="76.98pt" viewBox="0 0 243.49 76.98">
-<!-- figure s11-ine-solve-2 from figs/S11/s11-ine-solve-2.py; fig:ine-solve-2 -->
-<metadata id="m3-figure">{"name": "s11-ine-solve-2", "source": "figs/S11/s11-ine-solve-2.py", "function": "", "labels": ["fig:ine-solve-2"], "sha256": "14dbf5c4a10eddb65fcea2ac048111c2da1e620c2a09e0a4883aa75e45b42cba"}</metadata>
+<!-- figure s11-ine-solve-2 from figs/S11/s11-ine-solve-2.py, function tikz; fig:ine-solve-2 -->
+<metadata id="m3-figure">{"name": "s11-ine-solve-2", "source": "figs/S11/s11-ine-solve-2.py", "function": "tikz", "labels": ["fig:ine-solve-2"], "sha256": "c36ae655bd372886f0d02c813c4649512663b97f6713e56bc684f49e5a14ebd9", "alt": "Một trục số từ âm 8 đến 3 có một chấm đặc tại âm 3 và một tia đậm sang trái, ghi x nhỏ hơn hoặc bằng âm 3. Một đầu mũi tên màu đen tại âm 5, nằm trong tia, ghi đúng: âm 2 nhân âm 5 cộng 1 bằng 11. Một đầu mũi tên màu trắng tại 0, nằm ngoài tia, ghi sai: âm 2 nhân 0 cộng 1 bằng 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

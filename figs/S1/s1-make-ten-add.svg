@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="272.21pt" height="121.32pt" viewBox="0 0 272.21 121.32">
-<!-- figure s1-make-ten-add from figs/S1/s1-make-ten-add.py; fig:make-ten-add -->
-<metadata id="m3-figure">{"name": "s1-make-ten-add", "source": "figs/S1/s1-make-ten-add.py", "function": "", "labels": ["fig:make-ten-add"], "sha256": "be7f2842f5bbc9e6e9e70b3a3a2cb5d6f5574404dc61eafdfff3a4af2d183b49"}</metadata>
+<!-- figure s1-make-ten-add from figs/S1/s1-make-ten-add.py, function tikz; fig:make-ten-add -->
+<metadata id="m3-figure">{"name": "s1-make-ten-add", "source": "figs/S1/s1-make-ten-add.py", "function": "tikz", "labels": ["fig:make-ten-add"], "sha256": "ec88a33f75345e7e1cd8876af08d241a8687e98f8cd529641a918a72197bbb93", "alt": "Left, (a): a ten frame with 8 dark counters above a ten frame with 5 white counters, and under them 8 plus 5. An arrow with the number 2 leads to the right, (b): the first frame is full, with 8 dark and 2 white counters, the second holds 3 white counters, and under them 10 plus 3 equals 13."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

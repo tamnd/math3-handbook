@@ -1,3 +1,5 @@
 # The labels of figs/S11/s11-how-axb.py in Vietnamese.
 '(b) no solution': '(b) vô nghiệm'
 '(c) every number': '(c) mọi số'
+alt:
+  s11-how-axb: 'Ba chiếc cân. (a), x bằng 4: 3 hộp x với 12 ô vuông, cân thăng bằng. (b), vô nghiệm: đĩa bên trái trống, 0x, với 5 ô vuông, và đĩa bên phải thấp hơn. (c), mọi số: hai đĩa trống, 0x và 0, cân thăng bằng.'

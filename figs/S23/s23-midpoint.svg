@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="154.7pt" height="112.74pt" viewBox="0 0 154.7 112.74">
-<!-- figure s23-midpoint from figs/S23/s23-midpoint.py; fig:midpoint -->
-<metadata id="m3-figure">{"name": "s23-midpoint", "source": "figs/S23/s23-midpoint.py", "function": "", "labels": ["fig:midpoint"], "sha256": "9174ea442c8c55ec44d59d67c06719c9cfdb11ef2a39d7307dd6cb472a68fa4b"}</metadata>
+<!-- figure s23-midpoint from figs/S23/s23-midpoint.py, function tikz; fig:midpoint -->
+<metadata id="m3-figure">{"name": "s23-midpoint", "source": "figs/S23/s23-midpoint.py", "function": "tikz", "labels": ["fig:midpoint"], "sha256": "d4ef2693265cd4459cb3d69e182b0d0074fd3c27d6399cd08e726e3feb19e7cc", "alt": "Arrows go from O to A and from O to B. Dashed sides complete the parallelogram with the fourth corner C. The segments AB and OC cross at the point M, and a coloured arrow goes from O to M, half of the way to C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

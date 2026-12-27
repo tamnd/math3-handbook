@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="139.47pt" height="115.41pt" viewBox="0 0 139.47 115.41">
-<!-- figure s23-coord-sum from figs/S23/s23-coord-sum.py; fig:coord-sum -->
-<metadata id="m3-figure">{"name": "s23-coord-sum", "source": "figs/S23/s23-coord-sum.py", "function": "", "labels": ["fig:coord-sum"], "sha256": "25c6784fbbed866e18e5cda5ed2f4d49cab9659827c7201224ec99de63805909"}</metadata>
+<!-- figure s23-coord-sum from figs/S23/s23-coord-sum.py, function tikz; fig:coord-sum -->
+<metadata id="m3-figure">{"name": "s23-coord-sum", "source": "figs/S23/s23-coord-sum.py", "function": "tikz", "labels": ["fig:coord-sum"], "sha256": "3c3875011a1c45e0a32ae9cc50f239d442e35cfcda754109d3d3ea7de9bc88aa", "alt": "On a grid the arrow u goes from O 4 right and 1 up, and the arrow v goes on from its end 1 right and 3 up. The coloured arrow u plus v goes from O to the end of v. Dashed lines show its steps, 4 plus 1 to the right and 1 plus 3 up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
