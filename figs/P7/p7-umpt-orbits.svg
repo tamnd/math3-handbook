@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="189.13pt" height="188.93pt" viewBox="0 0 189.13 188.93">
 <!-- figure p7-umpt-orbits from figs/P7/p7-umpt-orbits.py, function orbits; no label -->
-<metadata id="m3-figure">{"name": "p7-umpt-orbits", "source": "figs/P7/p7-umpt-orbits.py", "function": "orbits", "labels": [], "sha256": "254dc9b5688badaa47d9201e9cb34c94851f8d4c3327bafe69eef1671f94b015", "alt": "The plane of Z1 and Z3. Three pairs of lines through 0, symmetric in both axes: steep dashed lines for F = 0.25, dotted diagonals for F = 1, and flat solid lines for F = 4. The two sectors around the horizontal axis, outside the solid lines, are tinted. The point 0 is an open circle."}</metadata>
+<metadata id="m3-figure">{"name": "p7-umpt-orbits", "source": "figs/P7/p7-umpt-orbits.py", "function": "orbits", "labels": [], "sha256": "83c843668e625750aab59f8d580f69c9bee6ce960419cbddc6f71234b542a404", "alt": "The plane of Z1 and Z3. Three pairs of lines through 0, symmetric in both axes: steep dashed lines for F = 0.25, dotted diagonals for F = 1, and flat solid lines for F = 4. The two sectors around the horizontal axis, between the solid lines, are tinted. The point 0 is an open circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

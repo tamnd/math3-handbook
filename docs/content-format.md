@@ -203,7 +203,7 @@ Three planes meet in one point: the system has one solution.
 ## 6. Terms, concepts and the index
 
 - `**term**` in bold marks the home of a concept. The term must match the `term` (or a listed form) of a concept in the registry whose home is this section; a bold term without a concept is a fault, and a concept without its bold term at the home is a fault.
-- Each bold term goes to the index and to the glossary of the volume.
+- Each bold term goes to the index of the volume.
 - Other index entries use a span: `[eigenvalue]{.idx}` or `[Gram matrix]{.idx sub="of a basis"}`. The text inside the span is printed as it is.
 - A recall of a concept from another place uses a concept reference: `[[basis]]` prints the word "basis" and, at its first use in a chapter, a small reference to its home (as "A1 §3.2" in the margin of the PDF, a link in the EPUB). `[[basis|bases]]` prints "bases".
 - The check fails when a concept is used with `[[...]]` in a section that comes before its home in every reading path, unless the reference is marked forward: `[[spectral-theorem>]]`.
@@ -226,7 +226,7 @@ Three planes meet in one point: the system has one solution.
 ## 9. Code
 
 - Go listings come from files in `examples/<code>/` (they stay in Go, E1) with a region marker: ```` ```go file=examples/A1/rref/rref.go region=pivot ```` . The toolchain copies the region and the build of the examples runs their tests on a server. Hand-written Go in the text is a fault.
-- Lean appears only through `::: lean` boxes ([writing.md](writing.md), section 6) and through fenced `lean` blocks in the appendix "How to read Lean", which the toolchain checks against a file in math3-lean in the same way.
+- The Lean statement of a result appears only through a `::: lean` box ([writing.md](writing.md), section 6). Fenced `lean` blocks are for text that teaches Lean, such as F1, Chapter 12 and F4, and for exercises in Lean. The toolchain does not check these blocks, so the writer checks them with the Lean and the Mathlib of `EDITION`.
 
 ## 10. The link to Lean
 
@@ -241,13 +241,13 @@ theorem rank_add_finrank_ker ... := ...
 
 In the handbook, the label of the statement. Nothing else: the writer does not write the Lean name in the Markdown.
 
-`EDITION` pins the commit of math3-lean. The handbook keeps a copy of `book.json` of that commit in `lean/book.json`, so that a writer needs no Lean to check or build the book. `mhb lean fetch` takes `book.json` from the release of math3-lean (or from a build on server3) when the pin moves, and the pull request that moves the pin commits the new copy. `mhb check` then:
+`EDITION` pins the commit of math3-lean. The handbook keeps a copy of `book.json` of that commit in `lean/book.json`, so that a writer needs no Lean to check or build the book. The pull request that moves the pin copies the new `book.json` by hand and commits it. `mhb check` then:
 
-- fails on each formal statement (by the table of section 5) with no tie and no `lean="none: ..."` reason;
-- fails on each tie in `book.json` to a label that does not exist;
+- warns on each formal statement (by the table of section 5) with no tie and no `lean="none: ..."` reason;
+- warns on each tie in `book.json` to a label that does not exist;
 - fails on each tie whose proof is not complete, at the school and undergraduate levels; warns at the graduate and research levels when the declaration is a `def ... : Prop` without a proof;
 - fails when a definition in the book has a tie to a theorem, or the other way round;
-- writes the appendix "Formal statements" of each volume from the ties.
+- fails on each `::: lean` box whose label has no tie.
 
 ## 11. What the format does not allow
 

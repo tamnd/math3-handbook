@@ -187,7 +187,7 @@ Each finding is a line with the place and a proposal. Findings on the mathematic
 
 ## 3. The reading of a volume
 
-When all chapters of a volume are merged, one more reading covers the volume as a whole: the introduction, the flow between chapters, the notation table, the index (no entries that only point to one use in a list), the glossary, the formal statements appendix, and the length of each chapter. Its findings go into one pull request "A1: reading of the volume".
+When all chapters of a volume are merged, one more reading covers the volume as a whole: the introduction, the flow between chapters, the notation table, the index (no entries that only point to one use in a list), the Lean boxes, and the length of each chapter. Its findings go into one pull request "A1: reading of the volume".
 
 For v1.0.0, a second reader who did not write the volume reads each of the seven first year volumes from end to end and does all ★ and a sample of the ★★ exercises.
 
@@ -204,7 +204,7 @@ For v1.0.0, a second reader who did not write the volume reads each of the seven
 **A volume is done when:**
 
 - all its chapters are done;
-- the apparatus is complete: introduction, summaries with symbol tables, solutions and hints, notation appendix, index, glossary, formal statements appendix, "How to read Lean", bibliography;
+- the apparatus is complete: the front pages with "How to use this book", summaries with symbol tables, solutions and hints, the table of notation, the index, and the list of works cited in each chapter;
 - the reading of the volume is merged;
 - no open `doubt` issue on the volume;
 - the PDF and EPUB build from a clean clone on a server;

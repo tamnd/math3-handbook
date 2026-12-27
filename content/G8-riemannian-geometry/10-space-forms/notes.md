@@ -12,7 +12,7 @@ Hilbert asked in 1900 whether there are only finitely many groups of motions of 
 
 ## Where it goes
 
-Chapter 11 returns to spheres and hyperbolic spaces as symmetric spaces, and to a lens space as a quotient of one. The groups of the plane with a compact quotient are the 17 wallpaper groups of G2. G31 studies the discrete groups of $\mathbb{H}^3$, and G18 proves that closed hyperbolic manifolds of dimension $n \ge 3$ are determined by their groups.
+Chapter 11 returns to spheres and hyperbolic spaces as symmetric spaces, and to a lens space as a quotient of one. The groups of the plane with a compact quotient are the 17 wallpaper groups of G2. G31 studies the discrete groups of $\mathbb{H}^3$, and G18 proves that closed hyperbolic manifolds of dimension $3$ are determined by their groups.
 
 ## Other books
 

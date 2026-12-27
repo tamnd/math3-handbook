@@ -72,7 +72,7 @@ A reading prerequisite does not always mean a Lean import. The school volumes, f
 | L003 | At the school and undergraduate levels, each tied declaration has a complete proof and only the three standard axioms | fault |
 | L004 | At the graduate and research levels, a statement-only tie (`def ... : Prop`) | warning |
 | L005 | `lean/book.json` comes from the commit pinned in `EDITION`, with the same Lean and Mathlib versions | fault |
-| L006 | The Lean boxes and the appendix "How to read Lean" match `book.json` and math3-lean | fault |
+| L006 | Each Lean box names a tied label, and a section with tied formal statements has a box (at each level but elementary) | fault for a box without a tie; warning for a section without a box |
 
 Lean follows the text: a writer writes the text, and a Lean follower adds the ties later. So a formal statement with no tie yet is a warning (L001), not a fault, and so is a tie whose label the text does not have yet (L002).
 
@@ -80,13 +80,13 @@ The same table is in [quality.md](quality.md), section 1.
 
 ## 8. How the reader sees it
 
-After each formal statement the PDF prints a small mark and the Lean name in small type: one mark for a proof, another for a statement without proof, and a pointer to the appendix when there is no Lean form. The appendix "Formal statements" of each volume lists every tie by chapter, with the reasons for the missing ones. The introduction of the volume gives one line of totals, such as "Lean: 212 of 212 formal statements proved", with the pinned commit and versions. The EPUB and the website open the Lean statement in place and link to the file and lines at the pinned commit.
-
-A writer can also show the Lean statement of a main result in a box ([writing.md](writing.md), section 6):
+The reader sees a tie only in a box, which a writer puts after the statement ([writing.md](writing.md), section 6):
 
 ```markdown
 ::: lean thm:rank-nullity
 :::
 ```
 
-The box is generated from `book.json`. Nobody copies a Lean statement into the text by hand.
+The box has the title "In Lean" and is generated from `book.json`. It prints the Lean name, the statement as Lean prints it, and a line that says whether the proof in Lean is complete. The PDF and the EPUB show at most eight lines of a statement, and then a link to the file and the line in math3-lean at the pinned commit. The website shows the whole statement. When the docstring of the declaration has the word "Partial:", the title is "In Lean (partial)", and the box says that the Lean statement covers only part of the text. Nobody copies a Lean statement into the text by hand.
+
+A tie without a box and a reason `lean="none: ..."` are not printed. The front page "How to use this book" of a volume with Lean boxes says in one sentence what a box is, and F1, Chapter 12 teaches how to read one.

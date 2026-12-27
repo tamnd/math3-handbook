@@ -1,0 +1,5 @@
+title: Representation categories of groups and Hopf algebras
+budget: 33
+concepts: [comodule, subcoalgebra, fundamental-theorem-of-coalgebras, representation-ring, hopf-module, integral-in-a-hopf-algebra, quasitriangular-hopf-algebra, universal-r-matrix]
+figures: [f14-rphf-d4-q8, f14-rphf-coproduct, f14-rphf-coaction, f14-rphf-fusion-s3, f14-rphf-invariant, f14-rphf-hopf-module, f14-rphf-r-matrix]
+sources: [etingof2015, montgomery1993, kassel1995, larsonsweedler1969, radford1976, larsonradford1988, larsonradford1988b, tambarayamagami1998, etingofgelaki2001, mathlib2026]
