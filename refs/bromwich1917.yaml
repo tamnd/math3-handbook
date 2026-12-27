@@ -1,0 +1,12 @@
+key: bromwich1917
+type: article
+authors: [T. J. I'A. Bromwich]
+title: Normal Coordinates in Dynamical Systems
+journal: Proceedings of the London Mathematical Society
+volume: s2-15
+number: 1
+year: 1917
+pages: 401-448
+doi: 10.1112/plms/s2-15.1.401
+open: true
+note: Solves linear systems with given initial data by complex integrals, and shows that the method of operators of Heaviside for constant forces is equivalent to it.
