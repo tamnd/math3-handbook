@@ -1,0 +1,13 @@
+key: kechrispestovtodorcevic2005
+type: article
+authors: [A. S. Kechris, V. G. Pestov, S. Todorcevic]
+title: "Fraïssé limits, Ramsey theory, and topological dynamics of automorphism groups"
+journal: Geometric and Functional Analysis
+volume: 15
+number: 1
+year: 2005
+pages: 106-189
+doi: 10.1007/s00039-005-0503-1
+arxiv: "math/0305241"
+open: true
+note: Proves that the automorphism group of the limit of a Fraïssé class of ordered structures is extremely amenable if and only if the class has the Ramsey property.
