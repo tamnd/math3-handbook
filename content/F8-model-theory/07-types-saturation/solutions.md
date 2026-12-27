@@ -36,7 +36,7 @@ title: Solutions
 
 ::: answer chk:mtyp-homogeneous
 1. Let $\mathfrak{M}$ be an infinite set. By @thm:qelm-examples the theory $T_\infty$ eliminates quantifiers. So a map between subsets of $M$ is partial elementary if and only if it keeps the formulas $x = y$, that is, if and only if it is injective. Let $f \colon A \to M$ be injective with $\lvert A \rvert < \lvert M \rvert$, and $b \in M$. If $b \in A$, let $c = f(b)$. Otherwise choose $c \notin f(A)$, which exists since $\lvert f(A) \rvert < \lvert M \rvert$. Then $f \cup \{(b, c)\}$ is injective.
-2. Universality gives elementary embeddings only for structures of size at most $\lvert M \rvert$. A smaller $\mathfrak{N}$ that contains $A \cup \{c\}$ would do as well, but a larger one might not embed into $\mathfrak{M}$.
+2. Universality gives elementary embeddings only for structures of size at most $\lvert M \rvert$. A larger $\mathfrak{N}$ has no injective map into $M$ at all.
 3. Yes. The theory of dense orders without endpoints eliminates quantifiers (@thm:dfn-dlo-qe), so the maps that keep the order are partial elementary. The map $f$ keeps the order. Send $\frac{1}{2}$ to $6$ and $3$ to $8$; both extensions keep the order.
 :::
 
@@ -54,7 +54,7 @@ title: Solutions
 
 ::: answer chk:mtyp-back-and-forth
 1. Let $x = (0, 3)$ and $y = (0, 5)$. Then $S^k(x) = S^l(y)$ holds if and only if $k = l + 2$, and $S^k(x) < S^l(y)$ if and only if $k < l + 2$; for example $y = S^2(x)$ is in the type. For $(0, 3)$ and $(1, 2)$ the type says $S^k(x) < S^l(y)$ for all $k, l$. Each element of the second copy has the same quantifier-free type over $(0, 3)$, for example $d = (1, 7)$.
-2. $\mathbb{Z} + \mathbb{Z}$ is not, since $\{0, 1\}$ has endpoints (part 3 of @thm:mtyp-discrete-orders). $\mathbb{R} \cdot \mathbb{Z}$ is, since $\mathbb{R}$ is dense without endpoints.
+2. $\mathbb{Z} + \mathbb{Z}$ is not, since $\{0, 1\}$ has endpoints (part 3 of @thm:mtyp-discrete-orders). $\mathbb{R} \times \mathbb{Z}$ is, since $\mathbb{R}$ is dense without endpoints.
 3. The formula $\exists z \, (x < z \wedge z < y)$ is not equivalent to a quantifier-free one. A quantifier-free formula in $x, y$ in the language $\{<\}$ is a Boolean combination of $x < y$, $y < x$ and $x = y$. The pairs $(0, 1)$ and $(0, 2)$ satisfy the same such formulas, but only the second satisfies the formula.
 :::
 
@@ -161,7 +161,7 @@ For $p \in S_n(R)$ let $P_p = \{f \in R[x] : (f(x) \geq 0) \in p\}$.
 
 *Injective.* An atomic formula over $R$ in $x$ says $f(x) = 0$ or $f(x) > 0$ for some $f \in R[x]$, after we move all terms to one side. Here $f(x) = 0$ lies in $p$ if and only if $f \in P_p \cap (-P_p)$, and $f(x) > 0$ lies in $p$ if and only if $f \notin -P_p$. By @thm:rcfm-tarski each formula over $R$ is equivalent in $R$ to a quantifier-free formula over $R$. So $P_p$ decides each formula of $p$, and $P_p = P_q$ implies $p = q$.
 
-*Onto.* Let $P$ be a prime cone with $P \cap R = R_{\geq 0}$, and $\mathfrak{p} = P \cap (-P)$. In the domain $D = R[x]/\mathfrak{p}$ let $\bar{f} \geq 0$ mean $f \in P$. This does not depend on $f$: if $f \in P$ and $g - f \in \mathfrak{p} \subseteq P$, then $g \in P + P \subseteq P$. The positive elements $\bar{f} \neq 0$ with $f \in P$ are closed under $+$ and under $\cdot$, since $\mathfrak{p}$ is prime. Each $\bar{f}$ is positive, $0$ or negative, and exactly one holds. So $D$ is an ordered domain. On the field of fractions $F$ (@thm:idom-fraction-field) let $u / v > 0$ mean $u v > 0$. As in @ex:rcfm-infinite, this does not depend on $u$ and $v$, and it orders $F$. For $c \in R$, $c \in \mathfrak{p}$ gives $c \geq 0$ and $-c \geq 0$, so $c = 0$. So $R$ lies in $F$, and its order is the order of $F$ restricted, since $P \cap R = R_{\geq 0}$.
+*Onto.* Let $P$ be a prime cone with $P \cap R = R_{\geq 0}$, and $\mathfrak{p} = P \cap (-P)$. In the domain $D = R[x]/\mathfrak{p}$ let $\bar{f} \geq 0$ mean $f \in P$. This does not depend on $f$: if $f \in P$ and $g - f \in \mathfrak{p} \subseteq P$, then $g \in P + P \subseteq P$. The positive elements $\bar{f} \neq 0$ with $f \in P$ are closed under $\cdot$, since $\mathfrak{p}$ is prime. They are closed under $+$ too: if $f, g \in P$ and $f + g \in \mathfrak{p}$, then $-f = g - (f + g) \in P$, so $f \in \mathfrak{p}$. Each $\bar{f}$ is positive, $0$ or negative, and exactly one holds. So $D$ is an ordered domain. On the field of fractions $F$ (@thm:idom-fraction-field) let $u / v > 0$ mean $u v > 0$. As in @ex:rcfm-infinite, this does not depend on $u$ and $v$, and it orders $F$. For $c \in R$, $c \in \mathfrak{p}$ gives $c \geq 0$ and $-c \geq 0$, so $c = 0$. So $R$ lies in $F$, and its order is the order of $F$ restricted, since $P \cap R = R_{\geq 0}$.
 
 Let $S$ be a real closure of $F$ (@thm:rcfm-real-closure). Then $R \subseteq S$ are real closed, so $R \preccurlyeq S$ by part 2 of @cor:rcfm-decidable. Let $b = (\bar{x}_1, \dots, \bar{x}_n) \in S^n$ and $p = \operatorname{tp}(b/R)$, a type in $S_n(R)$ by @rem:mtyp-extension-types. Then $f(b) = \bar{f}$, so $f(b) \geq 0$ if and only if $f \in P$. So $P_p = P$.
 :::

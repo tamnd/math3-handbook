@@ -37,9 +37,9 @@ We prove 2 first. Let $p_i$ be in the variables $x^i$, a tuple of length $n_i$.
 
 *Step 2, the sentences.* Let $\Sigma = \operatorname{Diag}_{\mathrm{el}}(\mathfrak{M}) \cup \bigcup_{i \in I} p_i(d^i)$, a set of sentences of $\mathcal{L}(M)$ with the new constants.
 
-*Step 3, a finite part.* A finite $\Sigma_0 \subseteq \Sigma$ contains formulas of $p_i(d^i)$ for finitely many $i$ only, and finitely many for each such $i$.
+*Step 3, a finite part.* A finite $\Sigma' \subseteq \Sigma$ contains formulas of $p_i(d^i)$ for finitely many $i$ only, and finitely many for each such $i$.
 
-*Step 4, a model of the finite part.* For each such $i$ the finitely many formulas of $p_i$ have a common solution $b^i \in M^{n_i}$, since $p_i$ is a partial type. Give $d^i$ the value $b^i$ in $\mathfrak{M}_M$, and give the other new constants any values. This structure is a model of $\Sigma_0$.
+*Step 4, a model of the finite part.* For each such $i$ the finitely many formulas of $p_i$ have a common solution $b^i \in M^{n_i}$, since $p_i$ is a partial type. Give $d^i$ the value $b^i$ in $\mathfrak{M}_M$, and give the other new constants any values. This structure is a model of $\Sigma'$.
 
 By compactness $\Sigma$ has a model $\mathfrak{N}'$. Let $\kappa = \lvert M \rvert + \lvert \mathcal{L} \rvert + \lvert I \rvert$. The language of $\Sigma$ has $\kappa$ formulas. If $\lvert N' \rvert > \kappa$, then @thm:mstr-downward gives an elementary substructure of $\mathfrak{N}'$ of size $\kappa$, and it is again a model of $\Sigma$. So we may assume $\lvert N' \rvert \leq \kappa$. The reduct of $\mathfrak{N}'$ to $\mathcal{L}(M)$ is a model of the elementary diagram. By @prop:mstr-diagram we may replace it by an isomorphic copy $\mathfrak{N}$ with $\mathfrak{M} \preccurlyeq \mathfrak{N}$. The value of $d^i$ realizes $p_i$ in $\mathfrak{N}$.
 

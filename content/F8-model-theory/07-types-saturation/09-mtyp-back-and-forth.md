@@ -24,14 +24,14 @@ The case $n = 0$ is the reason for @ex:qelm-empty. Without constants, the assump
 
 Let $\mathcal{L} = \{<, S, S^{-1}\}$ with function symbols $S$ and $S^{-1}$. Let $T_{\mathrm{dis}}$ say that $<$ is a linear order, that $S(S^{-1}(x)) = x = S^{-1}(S(x))$, that $x < S(x)$, and that no $y$ lies strictly between $x$ and $S(x)$. Write $S^k$ for $S$ applied $k$ times, and $S^{-k}$ for $S^{-1}$ applied $k$ times. Each term is equivalent modulo $T_{\mathrm{dis}}$ to some $S^k(x)$ with $k \in \mathbb{Z}$.
 
-In a model, $S$ is increasing: if $x < y$, then $S(x) \leq y < S(y)$, since nothing lies between $x$ and $S(x)$. The *distance* from $a$ to $b$ is $k$ if $b = S^k(a)$, and $\infty$ if there is no such $k$. Let $a \sim b$ mean finite distance. The class of $a$ is $\{S^k(a) : k \in \mathbb{Z}\}$, ordered like $\mathbb{Z}$. It is convex: if $a < z < S^k(a)$ with $k \geq 1$, then $z = S^j(a)$ with $0 < j < k$, by induction on $k$. So the classes are ordered by $[a] < [b]$ if $a < b$ and $a \not\sim b$. For a linear order $I$, the set $I \times \mathbb{Z}$ with the lexicographic order and $S(i, k) = (i, k + 1)$ is a model, written $I \cdot \mathbb{Z}$.
+In a model, $S$ is increasing: if $x < y$, then $S(x) \leq y < S(y)$, since nothing lies between $x$ and $S(x)$. The *distance* from $a$ to $b$ is $k$ if $b = S^k(a)$, and $\infty$ if there is no such $k$. Let $a \sim b$ mean finite distance. The class of $a$ is $\{S^k(a) : k \in \mathbb{Z}\}$, ordered like $\mathbb{Z}$. It is convex: if $a < z < S^k(a)$ with $k \geq 1$, then $z = S^j(a)$ with $0 < j < k$, by induction on $k$. So the classes are ordered by $[a] < [b]$ if $a < b$ and $a \not\sim b$. For a linear order $I$, the set $I \times \mathbb{Z}$ with the lexicographic order and $S(i, k) = (i, k + 1)$ is a model.
 
 ::: theorem thm:mtyp-discrete-orders (Discrete orders without ends)
 
 1. $T_{\mathrm{dis}}$ eliminates quantifiers and is complete. So it axiomatizes $\operatorname{Th}(\mathbb{Z}, <, S, S^{-1})$.
-2. Each model of $T_{\mathrm{dis}}$ is isomorphic to $I \cdot \mathbb{Z}$ for some nonempty linear order $I$, the order of its classes.
-3. $I \cdot \mathbb{Z}$ is $\aleph_0$-saturated if and only if $I$ is dense without endpoints. The countable saturated model is $\mathbb{Q} \cdot \mathbb{Z}$.
-4. $\mathbb{Z}$, as the first copy in $\mathbb{Z} + \mathbb{Z} = \{0, 1\} \cdot \mathbb{Z}$, is an elementary substructure.
+2. Each model of $T_{\mathrm{dis}}$ is isomorphic to $I \times \mathbb{Z}$ for some nonempty linear order $I$, the order of its classes.
+3. $I \times \mathbb{Z}$ is $\aleph_0$-saturated if and only if $I$ is dense without endpoints. The countable saturated model is $\mathbb{Q} \times \mathbb{Z}$.
+4. $\mathbb{Z}$, as the first copy in $\mathbb{Z} + \mathbb{Z} = \{0, 1\} \times \mathbb{Z}$, is an elementary substructure.
 :::
 
 ::: proof
@@ -45,15 +45,15 @@ So $T_{\mathrm{dis}}$ eliminates quantifiers. Since $\mathcal{L}$ has no constan
 
 2. Choose an element $e_i$ in each class $i$, by the axiom of choice. The map $S^k(e_i) \mapsto (i, k)$ is onto $I \times \mathbb{Z}$, and it respects $<$ and $S$ by convexity.
 
-3. If $I$ has a largest element $i$, the type $\{S^k((i, 0)) < y : k \in \mathbb{Z}\}$ is a partial type over $\{(i, 0)\}$, and $I \cdot \mathbb{Z}$ omits it. A smallest element is the same. If $i < j$ in $I$ have nothing between them, then $I \cdot \mathbb{Z}$ omits $\{S^k((i, 0)) < y < S^k((j, 0)) : k \in \mathbb{Z}\}$, which is a partial type as in part 1. Conversely, let $I$ be dense without endpoints, $A$ finite and $p \in S_1(A)$, realized by $c$ in an elementary extension. If $c = S^k(a)$ with $a \in A$, then $c$ is in $I \cdot \mathbb{Z}$. Otherwise the class of $c$ lies between two classes of elements of $A$, or beyond them all. Since $I$ is dense without endpoints, some $(i, 0)$ lies in the same position. By the computation of part 1, $(i, 0)$ and $c$ have the same quantifier-free type over $A$, so the same type, by the elimination. By @thm:dfn-cantor each countable dense order without endpoints is isomorphic to $\mathbb{Q}$.
+3. If $I$ has a largest element $i$, the type $\{S^k((i, 0)) < y : k \in \mathbb{Z}\}$ is a partial type over $\{(i, 0)\}$, and $I \times \mathbb{Z}$ omits it. A smallest element is the same. If $i < j$ in $I$ have nothing between them, then $I \times \mathbb{Z}$ omits $\{S^k((i, 0)) < y < S^k((j, 0)) : k \in \mathbb{Z}\}$, which is a partial type as in part 1. Conversely, let $I$ be dense without endpoints, $A$ finite and $p \in S_1(A)$, realized by $c$ in an elementary extension. If $c = S^k(a)$ with $a \in A$, then $c$ is in $I \times \mathbb{Z}$. Otherwise the class of $c$ lies between two classes of elements of $A$, or beyond them all. Since $I$ is dense without endpoints, some $(i, 0)$ lies in the same position. By the computation of part 1, $(i, 0)$ and $c$ have the same quantifier-free type over $A$, so the same type, by the elimination. By @thm:dfn-cantor each countable dense order without endpoints is isomorphic to $\mathbb{Q}$.
 
-4. The first copy is closed under $S$ and $S^{-1}$, so it is a substructure, and it is a model. A theory that eliminates quantifiers has elementary substructures here (@prop:qelm-elementary).
+4. The first copy is closed under $S$ and $S^{-1}$, so it is a substructure, and it is a model. Since $T_{\mathrm{dis}}$ eliminates quantifiers, it is an elementary substructure (@prop:qelm-elementary).
 :::
 
 @fig:mtyp-discrete shows an $\aleph_0$-saturated model.
 
 ::: figure fig:mtyp-discrete {fig=f8-mtyp-discrete width=0.95}
-The model $\mathbb{Q} \cdot \mathbb{Z}$: copies of $\mathbb{Z}$ in a row, one for each rational number. Between two copies and beyond each copy lie more copies. The picture shows five copies and a few points of each.
+The model $\mathbb{Q} \times \mathbb{Z}$: copies of $\mathbb{Z}$ in a row, one for each rational number. Between two copies and beyond each copy lie more copies. The picture shows five copies and a few points of each.
 :::
 
 ::: example ex:mtyp-z-plus-z (The order Z + Z is not homogeneous)
@@ -63,6 +63,6 @@ Let $\mathfrak{M} = \mathbb{Z} + \mathbb{Z}$. A quantifier-free formula in one v
 ::: check chk:mtyp-back-and-forth
 
 1. Which atomic formulas in $x$ and $y$ does $\operatorname{qftp}((0, 3), (0, 5))$ contain in $\mathbb{Z} + \mathbb{Z}$? Give a $d$ with $\operatorname{qftp}((0, 3), (1, 2)) = \operatorname{qftp}((0, 3), d)$ and $d \neq (1, 2)$.
-2. Is $\mathbb{Z} + \mathbb{Z}$ an $\aleph_0$-saturated model? Is $\mathbb{R} \cdot \mathbb{Z}$?
+2. Is $\mathbb{Z} + \mathbb{Z}$ an $\aleph_0$-saturated model? Is $\mathbb{R} \times \mathbb{Z}$?
 3. Why does $(\mathbb{Z}, <)$, without $S$ and $S^{-1}$, fail to eliminate quantifiers?
 :::

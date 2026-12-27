@@ -71,7 +71,9 @@ If the chain had length $\omega$ only, a countable set $A$ could take one elemen
 2. The theorem gives a $\kappa^+$-saturated $\mathfrak{N} \succcurlyeq \mathfrak{M}$ with $\lvert N \rvert \leq 2^\kappa = \kappa^+$. Suppose $\lvert N \rvert \leq \kappa$. The set $\{x \neq a : a \in N\}$ is a partial type over $N$, since $N$ is infinite, and $\lvert N \rvert < \kappa^+$. By @lem:mtyp-one-variable it is realized in $\mathfrak{N}$, which is absurd. So $\lvert N \rvert = \kappa^+$, and $\mathfrak{N}$ is $\lvert N \rvert$-saturated.
 :::
 
-The continuum hypothesis is the case $\kappa = \aleph_0$ of $2^\kappa = \kappa^+$. So under CH each infinite structure of size at most $\aleph_1$ in a countable language has a saturated elementary extension of size $\aleph_1$. Chapter 8 shows that a countable saturated model of a complete theory exists exactly when each $S_n(T)$ is countable. Chapter 11 gives saturated models in each regular uncountable size for the theories it studies, and Section 7.8 finds the saturated algebraically closed fields.
+The continuum hypothesis is the case $\kappa = \aleph_0$ of $2^\kappa = \kappa^+$. So under CH each infinite structure of size at most $\aleph_1$ in a countable language has a saturated elementary extension of size $\aleph_1$. Without such a hypothesis a saturated model of a given size can fail to exist. An $\aleph_1$-saturated dense order without endpoints contains a copy of $\mathbb{Q}$ and realizes each of its $2^{\aleph_0}$ cuts (Exercise 6). So if $2^{\aleph_0} > \aleph_1$, no dense order without endpoints of size $\aleph_1$ is saturated.
+
+Chapter 8 shows that a countable saturated model of a complete theory exists exactly when each $S_n(T)$ is countable. Chapter 11 gives saturated models in each regular uncountable size for the theories it studies, and Section 7.8 finds the saturated algebraically closed fields.
 
 @fig:mtyp-chain shows the chain of the proof.
 

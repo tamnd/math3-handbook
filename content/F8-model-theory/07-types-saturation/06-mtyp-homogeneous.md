@@ -29,12 +29,12 @@ List $B \setminus A$ as $(b_\alpha)_{\alpha < \mu}$ with $\mu \leq \kappa$. By r
 ::: definition def:mtyp-homogeneous (Homogeneous and universal models)
 Let $\mathfrak{M}$ be an $\mathcal{L}$-structure and $\kappa$ an infinite cardinal.
 
-1. $\mathfrak{M}$ is *$\kappa$-homogeneous* if for each partial elementary map $f \colon A \to M$ from $\mathfrak{M}$ to $\mathfrak{M}$ with $\lvert A \rvert < \kappa$ and each $b \in M$ there is a $c \in M$ such that $f \cup \{(b, c)\}$ is partial elementary. It is a **homogeneous model** if it is $\lvert M \rvert$-homogeneous.
+1. $\mathfrak{M}$ is *$\kappa$-homogeneous* if for each partial elementary map $f \colon A \to M$ from $\mathfrak{M}$ to $\mathfrak{M}$ with $\lvert A \rvert < \kappa$ and each $b \in M$ there is a $c \in M$ such that $f \cup \{(b, c)\}$ is partial elementary. It is a **homogeneous model** if this holds for each such $f$ with $\lvert A \rvert < \lvert M \rvert$.
 2. $\mathfrak{M}$ is a **universal model** if each $\mathcal{L}$-structure $\mathfrak{N} \equiv \mathfrak{M}$ with $\lvert N \rvert \leq \lvert M \rvert$ has an elementary embedding into $\mathfrak{M}$.
 :::
 
 ::: pitfall pit:mtyp-two-homogeneous (Two meanings of homogeneous)
-Chapter 9 calls a structure homogeneous if each isomorphism between finite substructures extends to an automorphism. That notion speaks of maps that keep the quantifier-free formulas, and ours speaks of maps that keep all formulas. In a relational language with quantifier elimination the two maps are the same for finite domains. For other theories the two notions differ, so read the definition that each chapter uses.
+Chapter 9 calls a structure ultrahomogeneous if each isomorphism between finitely generated substructures extends to an automorphism. Some books call this homogeneous. That notion speaks of maps that keep the quantifier-free formulas, and ours speaks of maps that keep all formulas. In a relational language with quantifier elimination the two maps are the same for finite domains. For other theories the two notions differ.
 :::
 
 A partial elementary map into a homogeneous model extends to an automorphism, by a back and forth of length $\lvert M \rvert$.
@@ -102,6 +102,6 @@ The hypothesis asks only for the types over $\emptyset$, and Chapter 8 counts th
 ::: check chk:mtyp-homogeneous
 
 1. Show that each infinite set, in the empty language, is a homogeneous model.
-2. In the proof of @thm:mtyp-homogeneous-universal, why must $\mathfrak{N}$ have size exactly $\lvert M \rvert$, and not larger?
+2. In the proof of @thm:mtyp-homogeneous-universal, why do we take $\mathfrak{N}$ of size at most $\lvert M \rvert$?
 3. Let $\mathfrak{M} = (\mathbb{Q}, <)$ and $f \colon \{0, 1\} \to \mathbb{Q}$ with $f(0) = 5$ and $f(1) = 7$. Is $f$ partial elementary? Extend it to $\frac{1}{2}$ and to $3$.
 :::

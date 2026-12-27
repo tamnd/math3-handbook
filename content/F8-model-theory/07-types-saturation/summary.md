@@ -8,7 +8,7 @@ title: Summary
 - $\kappa^+$-saturated elementary extensions exist (@thm:mtyp-saturated-exists). Saturated means homogeneous and universal, and saturated models of the same size and theory are isomorphic (@thm:mtyp-homogeneous-universal, @thm:mtyp-saturated-unique).
 - The big model realizes all small types, and its automorphisms move tuples exactly within types (@thm:mtyp-big-model, @thm:mtyp-automorphisms).
 - An algebraically closed field is saturated if and only if its transcendence degree is infinite. The real line is not saturated (@prop:mtyp-acf-saturated, @prop:mtyp-real-not-saturated).
-- Back and forth between $\aleph_0$-saturated models proves elimination; the models of $T_{\mathrm{dis}}$ are the orders $I \cdot \mathbb{Z}$ (@thm:mtyp-discrete-orders).
+- Back and forth between $\aleph_0$-saturated models proves elimination; the models of $T_{\mathrm{dis}}$ are the orders $I \times \mathbb{Z}$ (@thm:mtyp-discrete-orders).
 
 ## Symbols
 
@@ -21,4 +21,4 @@ title: Summary
 | $\mathbb{U}$ | the big model | 7.7 |
 | $\operatorname{Aut}(\mathbb{U}/A)$ | the automorphisms of $\mathbb{U}$ that fix $A$ | 7.7 |
 | $T_{\mathrm{dis}}$ | the theory of discrete orders without ends | 7.9 |
-| $I \cdot \mathbb{Z}$ | copies of $\mathbb{Z}$ ordered like $I$ | 7.9 |
+| $I \times \mathbb{Z}$ | copies of $\mathbb{Z}$ ordered like $I$ | 7.9 |

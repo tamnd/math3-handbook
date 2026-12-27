@@ -41,8 +41,6 @@ Let $\mathfrak{M}$ be an $\mathcal{L}$-structure, $A \subseteq M$ and $n \geq 1$
 4. For a partial type $\Sigma$ we have $[\Sigma] = \bigcap_{\sigma \in \Sigma} [\sigma]$, an intersection of closed sets, so a closed set. Conversely, let $C$ be closed and nonempty. Its complement is open, a union $\bigcup_{i \in I} [\varphi_i]$. By part 1, $C = \bigcap_{i \in I} [\neg \varphi_i] = [\Sigma]$ with $\Sigma = \{\neg \varphi_i : i \in I\}$. A finite part of $\Sigma$ lies in a type $p \in C$, so it has a common solution, and $\Sigma$ is a partial type.
 :::
 
-The proof of compactness used one fact only: each partial type lies in a complete type. That fact came from the compactness theorem through @prop:mtyp-realize. So the compactness of $S_n(A)$ is the compactness theorem, said in the words of topology.
-
 ## Isolated types
 
 A type $p \in S_n(A)$ is isolated if and only if $\{p\} = [\varphi]$ for some formula $\varphi$. Indeed, if $\{p\}$ is open, it is a union of basic sets, and one of them contains $p$; it is then equal to $\{p\}$. We say that $\varphi$ *isolates* $p$. Then $\varphi \in p$, and $\mathfrak{M}_A \models \forall x \, (\varphi \to \psi)$ for each $\psi \in p$, since otherwise $\varphi \wedge \neg \psi$ would have a solution, whose type lies in $[\varphi]$ and differs from $p$. A type over $A$ that contains $x = a$ for some $a \in A$ is isolated by that formula. The next chapter studies the isolated types and the models that realize only them.

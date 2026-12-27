@@ -32,7 +32,7 @@ for q, r in zip(COPIES, COPIES[1:]):
 
 ALT = ("Five short horizontal lines in a row, each with five dots at equal distances and dashed ends. Under them "
        "the labels q = -1, -1/2, 0, 1/2 and 1. Dots between the lines and at the two ends stand for more copies. "
-       "The dots of the middle copy are labeled (0, -1), (0, 0) and (0, 1).")
+       "The two ends and the middle of the middle copy are labeled (0, -2), (0, 2) and (0, 0).")
 
 
 @figure("f8-mtyp-discrete", size=(FULL * 0.95, 1.3), alt=ALT)
@@ -48,5 +48,5 @@ def discrete(c):
         c.label((x0, -0.12), "q = " + name, pos="below", size="footnotesize", gap=4)
     for q, r in zip([Q(-3, 2)] + COPIES, COPIES + [Q(3, 2)]):
         c.label(((X(q, 0) + X(r, 0)) / 2, 0), r"\cdots", pos="center", size="footnotesize")
-    for k, name in ((-1, "(0, -1)"), (0, "(0, 0)"), (1, "(0, 1)")):
-        c.label((X(0, k), 0), name, pos=90 + 35 * -k, size="scriptsize", gap=5)
+    for k, name in ((-2, "(0, -2)"), (0, "(0, 0)"), (2, "(0, 2)")):
+        c.label((X(0, k), 0), name, pos=90 - 10 * k, size="scriptsize", gap=5)
