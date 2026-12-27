@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-mrep-martingale.py in Vietnamese.
+alt:
+  p6-mrep-martingale: "Hai khung trên khoảng thời gian từ 0 đến 1. Khung thứ nhất vẽ sáu quỹ đạo Brown gồ ghề đi từ 0; bốn quỹ đạo kết thúc phía trên 0, giữa khoảng 0.45 và 1.5, và hai quỹ đạo kết thúc phía dưới 0, ở khoảng -0.9 và -2.1. Khung thứ hai vẽ, với mỗi quỹ đạo, xác suất có điều kiện để B tại thời điểm 1 là dương. Mọi đường bắt đầu ở một phần hai, chuyển động theo quỹ đạo của nó, và bị đẩy tới 1 hoặc 0 khi thời gian tới gần 1: bốn đường của các quỹ đạo kết thúc phía trên 0 đi tới 1, một trong số đó sau khi xuống khoảng 0.5 gần t = 0.9, còn hai đường kia đã xuống 0 vào khoảng t = 0.6."

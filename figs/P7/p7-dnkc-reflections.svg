@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.04pt" height="175.84pt" viewBox="0 0 359.04 175.84">
 <!-- figure p7-dnkc-reflections from figs/P7/p7-dnkc-reflections.py, function reflections; fig:dnkc-reflections -->
-<metadata id="m3-figure">{"name": "p7-dnkc-reflections", "source": "figs/P7/p7-dnkc-reflections.py", "function": "reflections", "labels": ["fig:dnkc-reflections"], "sha256": "ef4ab01a8d264da74e4d36f576d22330244d69a3b6659de5200114c78badd4fd", "alt": "A thick path starts at 0, touches the line at 3, then the line at -3, and ends at 0. A thin path leaves it at the first touch as its mirror image, rises to the line at 9 and ends at 6. A dashed path leaves the thin one there as its mirror image and ends at 12."}</metadata>
+<metadata id="m3-figure">{"name": "p7-dnkc-reflections", "source": "figs/P7/p7-dnkc-reflections.py", "function": "reflections", "labels": ["fig:dnkc-reflections"], "sha256": "34ba795d70fa68cd7717b2f0e43451d79ab10912ec655cd496f36ed0a0e14e5b", "alt": "A thick path starts at 0, touches the line at k, then the line at -k, and ends at 0. A thin path leaves it at the first touch as its mirror image, rises to the line at 3k and ends at 2k. A dashed path leaves the thin one there as its mirror image and ends at 4k."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

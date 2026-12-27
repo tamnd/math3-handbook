@@ -1,0 +1,16 @@
+# The labels of figs/F13/f13-focl-rules.py in Vietnamese.
+'axiom': 'tiên đề'
+'and': 'và'
+'or, first part': 'hoặc, phần thứ nhất'
+'or, second part': 'hoặc, phần thứ hai'
+'for all': 'với mọi'
+'exists': 'tồn tại'
+'cut': 'cắt'
+'literals valid together': 'cùng nhau hằng đúng'
+'$y$ not free in $\Gamma, \forall x \, A$': '$y$ không tự do trong $\Gamma, \forall x \, A$'
+'for each term $t$': 'với mỗi hạng thức $t$'
+'cut formula $C$': 'công thức cắt $C$'
+'$\mathrm{ax}$': '$\mathrm{ax}$'
+'$\mathrm{cut}$': '$\mathrm{cut}$'
+alt:
+  f13-focl-rules: "Bảy cây nhỏ xếp thành hai hàng. Hàng thứ nhất: tiên đề Gamma, không có gì ở trên vạch ngang, dùng được nếu các literal của Gamma cùng nhau hằng đúng; quy tắc “và”, với các tiền đề “Gamma, A” và “Gamma, B” và kết luận “Gamma, A và B”; quy tắc “hoặc”, một lần với tiền đề “Gamma, A” và một lần với tiền đề “Gamma, B”, cả hai lần với kết luận “Gamma, A hoặc B”. Hàng thứ hai: quy tắc “với mọi”, từ “Gamma, A với y thay cho x” đến “Gamma, với mọi x A”, trong đó y không tự do trong kết luận; quy tắc “tồn tại”, từ “Gamma, A với t thay cho x” đến “Gamma, tồn tại x A”, với mỗi hạng thức t; phép cắt, từ “Gamma, C” và “Gamma, không C” đến Gamma."
