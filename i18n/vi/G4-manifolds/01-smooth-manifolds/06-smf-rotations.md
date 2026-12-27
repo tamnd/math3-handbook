@@ -1,7 +1,7 @@
 ---
 title: Nhóm các phép quay
 source: content/G4-manifolds/01-smooth-manifolds/06-smf-rotations.md
-source_hash: "ec6deb84"
+source_hash: "e6269bea"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Mỗi ma trận phản đối xứng cỡ $3 \times 3$ là $\hat{\mathbf{w}}$ v�
 $$ R(\mathbf{n}, \theta) = I + \sin\theta \, K + (1 - \cos\theta) \, K^2 . $$ {#eq:smf-rodrigues}
 Đây là công thức Rodrigues. Ta kiểm tra rằng $R(\mathbf{n}, \theta)$ quay không gian một góc $\theta$ quanh $\mathbf{n}$. Vì $K\mathbf{n} = \mathbf{n} \times \mathbf{n} = \mathbf{0}$, nó giữ nguyên $\mathbf{n}$. Với một vectơ đơn vị $\mathbf{a} \perp \mathbf{n}$, cho $\mathbf{b} = \mathbf{n} \times \mathbf{a}$. Khi đó $K\mathbf{a} = \mathbf{b}$ và $K^2\mathbf{a} = \mathbf{n} \times \mathbf{b} = -\mathbf{a}$, nên $R(\mathbf{n}, \theta)\mathbf{a} = \cos\theta \, \mathbf{a} + \sin\theta \, \mathbf{b}$. Tương tự, $R(\mathbf{n}, \theta)\mathbf{b} = -\sin\theta \, \mathbf{a} + \cos\theta \, \mathbf{b}$. Trong cơ sở trực chuẩn $\mathbf{a}, \mathbf{b}, \mathbf{n}$, ma trận là phép quay một góc $\theta$ trong mặt phẳng của $\mathbf{a}$ và $\mathbf{b}$, với trục thứ ba đứng yên. Vậy $R(\mathbf{n}, \theta) \in SO(3)$, và vết của nó là $1 + 2\cos\theta$.
 
-::: lemma lem:smf-axis (Mỗi phép quay có một trục) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: lemma lem:smf-axis (Mỗi phép quay có một trục)
 Mỗi $A \in SO(3)$ bằng $R(\mathbf{n}, \theta)$ với một vectơ đơn vị $\mathbf{n}$ và một góc $\theta \in [0, \pi]$. Góc được xác định bởi $\operatorname{tr} A = 1 + 2\cos\theta$. Với $0 < \theta < \pi$, trục $\mathbf{n}$ được xác định bởi $A - A^{\mathsf T} = 2\sin\theta \, \hat{\mathbf{n}}$. Với $\theta = \pi$, nó được xác định sai khác dấu bởi $A = 2\mathbf{n}\mathbf{n}^{\mathsf T} - I$, và với $\theta = 0$, $A = I$ với mọi $\mathbf{n}$.
 :::
 
@@ -26,6 +26,9 @@ $$ \det(A - I) = \det(A - A A^{\mathsf T}) = \det A \, \det(I - A^{\mathsf T}) =
 vì $I - A$ có cỡ $3 \times 3$. Vậy $\det(A - I) = 0$. Cho $\mathbf{n}$ là một vectơ đơn vị với $A\mathbf{n} = \mathbf{n}$. Khi đó $A$ đưa mặt phẳng $\mathbf{n}^\perp$ vào chính nó, vì nó giữ nguyên tích trong. Trong một cơ sở trực chuẩn $\mathbf{a}, \mathbf{b} = \mathbf{n} \times \mathbf{a}$ của mặt phẳng, ma trận của nó trực giao với định thức $\det A = 1$. Vậy nó là ma trận của một phép quay mặt phẳng một góc $\theta \in (-\pi, \pi]$ nào đó. Nếu $\theta < 0$, thay $\mathbf{n}$ bởi $-\mathbf{n}$ và $\mathbf{b}$ bởi $-\mathbf{b}$, điều này đổi $\theta$ thành $-\theta$. Bây giờ $A$ và $R(\mathbf{n}, \theta)$ trùng nhau trên cơ sở $\mathbf{a}, \mathbf{b}, \mathbf{n}$, nên chúng bằng nhau.
 
 Vết cho ta $\cos\theta$, và do đó cho $\theta \in [0, \pi]$. Từ @eq:smf-rodrigues, $A - A^{\mathsf T} = 2\sin\theta \, K$, vì $K$ phản đối xứng và $K^2$ đối xứng. Với $\theta = \pi$, $A = I + 2K^2$, và $K^2 = \mathbf{n}\mathbf{n}^{\mathsf T} - I$ vì $K^2\mathbf{v} = \mathbf{n} \times (\mathbf{n} \times \mathbf{v}) = (\mathbf{n} \cdot \mathbf{v})\mathbf{n} - \mathbf{v}$. Ma trận $\mathbf{n}\mathbf{n}^{\mathsf T}$ xác định $\mathbf{n}$ sai khác dấu.
+:::
+
+::: lean lem:smf-axis
 :::
 
 ## Quả cầu bán kính $\pi$
@@ -58,7 +61,7 @@ Nhóm các phép quay như quả cầu đóng bán kính $\pi$. Tâm là phép �
 
 Một phép quay $A$ có góc $\pi$ khi và chỉ khi $-1$ là một trị riêng, tức là khi $\det(I + A) = 0$. Cho $V = \{ A \in SO(3) : \det(I + A) \ne 0 \}$, tập mở các phép quay có góc nhỏ hơn $\pi$.
 
-::: proposition prop:smf-cayley (Bản đồ Cayley) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:smf-cayley (Bản đồ Cayley)
 Ánh xạ $c(A) = \mathbf{w}$, trong đó $\hat{\mathbf{w}} = (I - A)(I + A)^{-1}$, là một phép đồng phôi từ $V$ lên $\mathbb{R}^3$, với nghịch đảo $\mathbf{w} \mapsto (I - \hat{\mathbf{w}})(I + \hat{\mathbf{w}})^{-1}$. Với phép quay một góc $\theta < \pi$ quanh $\mathbf{n}$,
 $$ c\big( R(\mathbf{n}, \theta) \big) = -\tan(\theta/2) \, \mathbf{n} . $$ {#eq:smf-cayley}
 :::
@@ -73,6 +76,9 @@ Ngoài ra $I + A = 2(I + S)^{-1}$ khả nghịch, nên $A \in V$. Phương trìn
 Với @eq:smf-cayley, dùng cơ sở $\mathbf{a}, \mathbf{b}, \mathbf{n}$ của phép tính sau @eq:smf-rodrigues. $A$ giữ nguyên $\mathbf{n}$, nên $S\mathbf{n} = \mathbf{0}$. Trên mặt phẳng của $\mathbf{a}$ và $\mathbf{b}$, đồng nhất với $\mathbb{C}$ qua $\mathbf{a} \mapsto 1$ và $\mathbf{b} \mapsto i$, $A$ là phép nhân với $e^{i\theta}$, và $K = \hat{\mathbf{n}}$ là phép nhân với $i$. Vậy $S$ là phép nhân với
 $$ \frac{1 - e^{i\theta}}{1 + e^{i\theta}} = \frac{e^{-i\theta/2} - e^{i\theta/2}}{e^{-i\theta/2} + e^{i\theta/2}} = -i\tan(\theta/2) , $$
 tức là $S = -\tan(\theta/2) \, K$.
+:::
+
+::: lean prop:smf-cayley
 :::
 
 Bản đồ kéo giãn quả cầu mở bán kính $\pi$ ra toàn bộ $\mathbb{R}^3$. Dọc theo mỗi tia, nó đưa độ dài $\theta$ tới $\tan(\theta/2)$, sai khác dấu: phép quay $3$ radian đi tới khoảng cách $\tan 1.5 \approx 14.10$, và phép quay $3.14$ radian đi tới khoảng $1256$. Các phép quay có góc $\pi$ đã đi ra vô cùng.

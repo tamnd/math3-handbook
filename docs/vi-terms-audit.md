@@ -6034,6 +6034,10 @@ Words that the chapters added:
 | 8 | strand (of a knot); branch (of a front); zigzag | sợi; nhánh; đoạn răng cưa |
 | 8 | loose (Legendrian knot); flexible; rigid | lỏng; mềm dẻo; cứng |
 | 8 | contact Hamiltonian; helix; heuristic argument | hàm Hamilton tiếp xúc; đường xoắn ốc; lập luận kinh nghiệm |
+| 9 | $J$-sphere; competitor (of a minimal surface); generic | $J$-mặt cầu; ánh xạ so sánh; điển hình, since tổng quát is "general" |
+| 9 | regular structure; expected dimension; evaluation map | cấu trúc chính quy; số chiều kỳ vọng; ánh xạ lấy giá trị |
+| 9 | monotonicity; positivity of intersections; least area | tính đơn điệu; tính dương của các giao điểm; diện tích nhỏ nhất |
+| 9 | symplectic area; antilinear; vector product | diện tích symplectic; tuyến tính liên hợp; tích có hướng |
 
 Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
 
@@ -6041,7 +6045,7 @@ Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ họ
 
 These words were decided from the plan (docs/plan/84_c7.md) and compared with the registry and with the Vietnamese pages of C4, D1, D3, D12, D14 and P5. They hold for the whole volume. The words of C4, D1, D3, D12, A1 and P1 stay. When a chapter makes a word a registry concept, the registry term rules. The title of the volume is Tối ưu tổ hợp, as the where-next pages of C4, D3, D12 and D14 have it.
 
-These words have no firm source and wait for a native reader (#2560): preflow, excess and active vertex (of a flow), order of largest adjacency, submodular, unimodular (of a matrix), moat, contraction of a set of vertices, blossom inequality, uncrossing, laminar, T-join, polymatroid, circuit of a matroid, extended formulation, slack matrix, nonnegative rank, isolation lemma, dual fitting, integrality gap, slack (of a pair or an edge), one-tree, interval matrix, first closure and lifting (of an inequality), exchange graph, coloop, co-independent, transversal matroid, weight splitting, arboricity, matroid parity problem. The first use of each in the volume has the English word in brackets.
+These words have no firm source and wait for a native reader (#2560): preflow, excess and active vertex (of a flow), order of largest adjacency, submodular, unimodular (of a matrix), moat, contraction of a set of vertices, blossom inequality, uncrossing, laminar, T-join, polymatroid, circuit of a matroid, extended formulation, slack matrix, nonnegative rank, isolation lemma, dual fitting, integrality gap, slack (of a pair or an edge), one-tree, interval matrix, first closure and lifting (of an inequality), exchange graph, coloop, co-independent, transversal matroid, weight splitting, arboricity, matroid parity problem, supermodular, modular (function), monotone (function on sets), minimum norm point, discrete separation theorem. The first use of each in the volume has the English word in brackets.
 
 Words that need a choice:
 
@@ -6241,7 +6245,35 @@ Words from the pages of Chapter 8, for the later chapters:
 | matroid parity problem | bài toán chẵn lẻ trên matroid |
 | tree with all colors | cây có đủ mọi màu |
 
-Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt; 5 Cặp ghép và thuật toán Edmonds; 6 Đa diện cặp ghép; 7 Tính unimodular hoàn toàn và các bài toán quy hoạch nguyên; 8 Tối ưu hóa trên matroid và giao của hai matroid.
+Words from the pages of Chapter 9, for the later chapters:
+
+| English | Vietnamese |
+|---|---|
+| submodular; supermodular; modular (function) | dưới môđun; trên môđun; môđun, each with the English word in brackets at the first use |
+| extra value; extra cost | giá trị tăng thêm; chi phí tăng thêm |
+| monotone; symmetric (function) | đơn điệu; đối xứng |
+| coverage function; coverage problem | hàm phủ; bài toán phủ |
+| polymatroid; base polytope | polymatroid; đa diện cơ sở |
+| greedy vector; greedy choice | vectơ tham lam; cách chọn tham lam |
+| rising order; falling order | thứ tự tăng dần; thứ tự giảm dần |
+| tight (set) | chặt |
+| Lovász extension; level set | mở rộng Lovász; tập mức |
+| smallest set; smallest cut (of a function on sets) | tập có giá trị nhỏ nhất; lát cắt nhỏ nhất. Tập bé nhất, tập lớn nhất only for inclusion among the sets with the smallest value |
+| certificate; bound | chứng chỉ; cận |
+| minimum norm point; duality gap | điểm có chuẩn nhỏ nhất; khe đối ngẫu |
+| rounding (from a point to a set) | phép làm tròn; sai số làm tròn for rounding errors |
+| round (of a method); question; routine | vòng; câu hỏi; thủ tục |
+| discrete separation theorem; separating function | định lý tách rời rạc; hàm tách |
+| lattice of sets; closed under union | dàn tập hợp; đóng với phép hợp |
+| share (of a cost); fair | cách chia; công bằng |
+| entropy; joint value | entropy; bộ giá trị đồng thời |
+| budget; quotient of extra value and cost | ngân sách; thương của giá trị tăng thêm và chi phí |
+| valley; ridge (of a graph of a function) | thung lũng; sống núi |
+| to merge (two elements into one); to contract (vertices) | gộp; co |
+| project; machine; gain; loss; profit | dự án; máy; khoản thu; khoản lỗ; lợi nhuận |
+| shop; block (of a town) | cửa hàng; ô phố |
+
+Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt; 5 Cặp ghép và thuật toán Edmonds; 6 Đa diện cặp ghép; 7 Tính unimodular hoàn toàn và các bài toán quy hoạch nguyên; 8 Tối ưu hóa trên matroid và giao của hai matroid; 9 Hàm dưới môđun.
 
 Terms that the plan homes, by chapter:
 

@@ -58,7 +58,7 @@ Let $e_1, \dots, e_n$ be a basis of $V$, with the dual basis $\varepsilon^1, \do
 $$ \varepsilon^I = \varepsilon^{i_1} \wedge \dots \wedge \varepsilon^{i_k} . $$
 By @eq:dfm-wedge-det, $\varepsilon^I(e_{j_1}, \dots, e_{j_k})$ is $1$ for $(j_1, \dots, j_k) = I$, and $0$ for every other increasing tuple $J$, since then some row of the matrix $\big( \varepsilon^{i_a}(e_{j_b}) \big)$ is $0$.
 
-::: proposition prop:dfm-wedge-basis (A basis of the alternating tensors) {lean="none: this library has not stated it yet"}
+::: proposition prop:dfm-wedge-basis (A basis of the alternating tensors)
 The tensors $\varepsilon^I$, for the increasing $k$-tuples $I$ of $\{1, \dots, n\}$, form a basis of $\Lambda^k(V^*)$. Each $\alpha \in \Lambda^k(V^*)$ is
 $$ \alpha = \sum_{I} \alpha(e_{i_1}, \dots, e_{i_k}) \, \varepsilon^I , $$ {#eq:dfm-basis-expansion}
 so $\dim \Lambda^k(V^*) = \binom{n}{k}$. For $k = n$ there is one basis element, and $\varepsilon^1 \wedge \dots \wedge \varepsilon^n (v_1, \dots, v_n)$ is the determinant of the matrix of the coordinates of $v_1, \dots, v_n$.
@@ -66,6 +66,9 @@ so $\dim \Lambda^k(V^*) = \binom{n}{k}$. For $k = n$ there is one basis element,
 
 ::: proof
 Let $\beta$ be the right side of @eq:dfm-basis-expansion. Then $\beta$ and $\alpha$ agree on each increasing tuple of basis vectors, by the values of $\varepsilon^I$ above. By @eq:dfm-alt-permutation they agree on each tuple of distinct basis vectors, and both are $0$ on tuples with a repeat. Two $k$-linear maps that agree on all tuples of basis vectors are equal, so $\alpha = \beta$, and the $\varepsilon^I$ span. If $\sum_I c_I \varepsilon^I = 0$, evaluate it on $(e_{j_1}, \dots, e_{j_k})$ for an increasing $J$. This gives $c_J = 0$, so the $\varepsilon^I$ are independent. For $k = n$, @eq:dfm-wedge-det gives the determinant of the matrix $\big( \varepsilon^i(v_j) \big)$ of the coordinates.
+:::
+
+::: lean prop:dfm-wedge-basis
 :::
 
 In the coordinates $x^1, \dots, x^n$ of $\mathbb{R}^n$ we write $dx^i$ for the dual basis, as in Chapter 7, and $dx^I$ for $\varepsilon^I$. Then $dx^I(v_1, \dots, v_k)$ is the minor of the matrix $(v_1 \cdots v_k)$ on the rows $I$. A wedge of $dx^i$ in any order is $0$ or $\pm dx^I$: sort the indices and count the swaps. For example $dx^3 \wedge dx^1 \wedge dx^2 = dx^1 \wedge dx^2 \wedge dx^3$, a cyclic shift of three factors.

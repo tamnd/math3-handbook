@@ -1,0 +1,11 @@
+key: gonzalez1985
+type: article
+authors: [Teofilo F. Gonzalez]
+title: "Clustering to minimize the maximum intercluster distance"
+journal: Theoretical Computer Science
+volume: 38
+year: 1985
+pages: 293-306
+doi: 10.1016/0304-3975(85)90224-5
+open: false
+note: "A greedy algorithm that takes the farthest point again and again, with ratio 2, and a proof that a smaller ratio is NP-hard to reach."

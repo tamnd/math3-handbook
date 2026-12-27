@@ -1,0 +1,12 @@
+key: nemhausertrotter1975
+type: article
+authors: [G. L. Nemhauser, L. E. Trotter]
+title: "Vertex packings: structural properties and algorithms"
+journal: Mathematical Programming
+volume: 8
+number: 1
+year: 1975
+pages: 232-248
+doi: 10.1007/BF01580444
+open: false
+note: "Shows that the entries 0 and 1 of an optimal solution of the linear program for stable sets are also right for some optimal stable set."
