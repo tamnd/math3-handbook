@@ -8,7 +8,9 @@ G. Gentzen gave his first consistency proof for arithmetic in 1936 [@gentzen1936
 
 K. Schütte put the rule with infinitely many premises in the place of induction and gave ordinals to the infinite derivations [@schutte1950]. The one-sided calculus with finite sets of formulas in Section 4.3 follows W. Tait [@tait1968]. G. Mints described the elimination of cuts in infinite derivations as an operation that writes its result step by step, with a rule that repeats its premise [@mints1978]. W. Buchholz showed that the steps of Gentzen's second proof come out of this operation, if one works with finite names [@buchholz1997]. Section 4.8 follows his paper.
 
-What an ordinal says about a theory was discussed by G. Kreisel [@kreisel1968] and later by M. Rathjen [@rathjen1999]. A draft by A. Bryce and R. Goré of February 2026 describes a version of Gentzen's proof that a proof assistant has checked [@brycegore2026].
+An old objection to Gentzen's proof is that induction up to $\varepsilon_0$ is not provable in $\mathsf{PA}$, so the proof assumes something that $\mathsf{PA}$ does not give. This is right, and the second incompleteness theorem says that it must be so. But the rest of the proof needs much less than $\mathsf{PA}$. Section 4.8 uses $\mathsf{PRA}$, which has induction only for formulas without quantifiers, and one sentence about one computable function.
+
+What an ordinal says about a theory was discussed by G. Kreisel [@kreisel1968] and later by M. Rathjen [@rathjen1999]. A draft by A. Bryce and R. Goré of February 2026 describes a version of Gentzen's proof that a proof assistant has checked [@brycegore2026]. The draft is not refereed, and no proof in this chapter rests on it.
 
 ## Where it goes
 

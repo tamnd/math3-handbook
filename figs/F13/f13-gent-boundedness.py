@@ -6,10 +6,10 @@ from mhb.figlib import FULL, figure, tint
 HALF = 3.9
 
 HI = 1.5
-ALT = ("A line of places from 0. A shaded strip lies on it from 0 to 2 to the alpha and is called the set M. It has a mark in "
-       "the middle, at 2 to the alpha prime. Above the line two bows of equal length lead from 0 to the middle, with the "
-       "words first part, and from the middle to the end of the second half, with the words second part. The place of s lies "
-       "in the first half or at its end. A number n outside the strip is marked as not reached.")
+ALT = ("A line of places from 0. A shaded strip lies on it from 0 to 2 to the alpha and is called the set M. It has marks "
+       "at 2 to the alpha prime and at twice this value, before the end of the strip. Above the line two bows of equal length "
+       "lead from 0 to the first mark, with the words first part, and from there to the second mark, with the words second "
+       "part. The place of s is at most the first mark. A number n outside the strip is marked as not reached.")
 
 
 @figure("f13-gent-boundedness", size=(0.95 * FULL, HI), alt=ALT)

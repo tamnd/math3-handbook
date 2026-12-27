@@ -89,7 +89,7 @@ Let $T$ be $\mathsf{PA}(X)$ with the axioms $\mathrm{TI}(\varepsilon_0, A)$ for 
 In @def:gent-names we have $o(\mathsf{E} h) = \omega^{o(h)}$.
 
 1. Find a name $h$ such that $o(\mathsf{E} h) = 2^{o(h)}$ would make part 3 of @thm:gent-names false.
-2. Let $3^\alpha = \omega^\beta \cdot 3^n$ for $\alpha = \omega \cdot \beta + n$. Show that this is the power of ordinals, and that $3^\alpha \oplus 3^\beta < 3^\gamma$ whenever $\alpha, \beta < \gamma$.
+2. Let $3^\alpha = \omega^\beta \cdot 3^n$ for $\alpha = \omega \cdot \beta + n$. Show that this is the power of ordinals, and that $3^\alpha \oplus 3^\delta < 3^\gamma$ whenever $\alpha, \delta < \gamma$.
 3. Show that @thm:gent-names stays true with $o(\mathsf{E} h) = 3^{o(h)}$. Which ordinals do $\mathsf{E} h$ and $\mathsf{E}\mathsf{E} h$ have then, for the name $h$ in @eq:gent-small-name?
 :::
 
@@ -102,7 +102,7 @@ Let $d$ be the function of @thm:gent-consistency.
 :::
 
 ::: exercise exr:gent-finite-derivations {level=4 source=takeuti1987}
-Gentzen's proof of 1938 has no infinite derivations. It gives an ordinal to each finite derivation. This exercise is a guide to it. We take the calculus of @def:focl-calculus with the rule of induction @eq:gent-induction-rule. As axioms we also allow each sequent of literals that is true for all numbers in the place of its variables. The *grade* of a cut or of an induction is the rank of its formula. The *level* of a line is the largest grade of a cut or an induction below it, and 0 if there is none. Suppose that there is a derivation of the sequent $0 = 1$.
+Gentzen's proof of 1938 has no infinite derivations. It gives an ordinal to each finite derivation. This exercise is a guide to it. We take the calculus of @def:focl-calculus with the rule of induction @eq:gent-induction-rule. As axioms we also allow each sequent of literals that is true for all numbers in the place of its variables. The *grade* of a cut or of an induction is the rank of its formula. The *level* of a line is the largest grade of a cut or an induction below it, and 0 if there is none. Suppose that there is a derivation of the sequent $0 = 1$. A proof of $0 = 1$ in $\mathsf{PA}$ gives one: derive the axioms of $\mathsf{PA}$ from these sequents and the rule of induction, and cut them (compare @exr:gent-induction-rule). Among the axioms of $\mathsf{Q}$ only Q3 and Q8 need the rule.
 
 1. The *end part* consists of the lines from which one comes down to the last line only through cuts and inductions. Show that one can put 0 in the place of the free variables of the end part that are no variables of an induction.
 2. Suppose that the end part has an induction, and take a lowest one. Its term $t$ is closed. Replace the induction by as many cuts as the value of $t$ says.

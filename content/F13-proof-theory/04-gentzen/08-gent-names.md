@@ -33,11 +33,11 @@ A *name* is a finite expression $h$. It has a last sequent $\operatorname{End}(h
 
 Here $d$ is a finite derivation of $\Gamma$ in the calculus of Chapter 2, and $\sigma$ gives numbers to the free variables in it. $A$ in $\mathsf{T}(A)$ is an axiom of $\mathsf{Q}$ or a true formula that one reaches from it by going to parts. $B$ is an axiom of induction with $k$ quantifiers in front. $c(\mathsf{F}(d, \sigma))$ is the cut rank of $d$, and the other basic names have $c(h) = 0$.
 
-If $h_0$ and $h_1$ are names, then there are names $\mathsf{And}(h_0, h_1)$, $\mathsf{Or}^i(h_0)$, $\mathsf{Ex}^n(h_0)$ and $\mathsf{K}_C(h_0, h_1)$ for one more step by a rule. The ordinal is one more than the larger ordinal of the parts, and $c$ is the maximum of the numbers $c$ of the parts. For $\mathsf{K}_C$ it is also at least $\operatorname{rk}(C) + 1$.
+If $h_0$ and $h_1$ are names, then there are names $\mathsf{And}(h_0, h_1)$, $\mathsf{Or}^i(h_0)$, $\mathsf{Ex}^n(h_0)$ and $\mathsf{K}_C(h_0, h_1)$ for one more step by a rule. The main formula of the step belongs to the name, and we leave it out when the text shows it. The last sequent of $\mathsf{K}_C(h_0, h_1)$ has the formulas of $\operatorname{End}(h_0)$ except $C$ and those of $\operatorname{End}(h_1)$ except $\neg C$. For the other three, take the formulas of the parts without the minor formulas, and add the main formula. The ordinal is one more than the larger ordinal of the parts, and $c$ is the maximum of the numbers $c$ of the parts. For $\mathsf{K}_C$ it is also at least $\operatorname{rk}(C) + 1$.
 
 There are three *operations* on names.
 
-1. *Inversion* $\mathsf{I}_C^k(h)$, where $C$ is a conjunction or begins with $\forall$. The last sequent is $\operatorname{End}(h)$ with $C_k$ in the place of $C$, and $o$ and $c$ are those of $h$. If $\operatorname{rule}(h)$ has the main formula $C$, the last rule is a repetition with the part $\mathsf{I}_C^k(h[k])$. In all other cases it is $\operatorname{rule}(h)$ with the parts $\mathsf{I}_C^k(h[n])$.
+1. *Inversion* $\mathsf{I}_C^k(h)$, where $C$ is a conjunction or begins with $\forall$. The last sequent has $C_k$ and all formulas of $\operatorname{End}(h)$ except $C$, and $o$ and $c$ are those of $h$. If $\operatorname{rule}(h)$ has the main formula $C$, the last rule is a repetition with the part $\mathsf{I}_C^k(h[k])$. In all other cases it is $\operatorname{rule}(h)$ with the parts $\mathsf{I}_C^k(h[n])$.
 2. *Reduction* $\mathsf{R}_C(h_0, h_1)$, where $C$ is a conjunction, a formula with $\forall$, a literal $X(m)$ or a true literal without $X$. Its last sequent has the formulas of $\operatorname{End}(h_0)$ except $C$ and those of $\operatorname{End}(h_1)$ except $\neg C$. We put
 $$ o = o(h_0) \oplus o(h_1) , \qquad c = \max \bigl( c(h_0), c(h_1), \operatorname{rk}(C) \bigr) . $$
 The last rule comes from the first of these cases that applies.
@@ -77,7 +77,7 @@ The functions $\operatorname{End}$, $o$, $c$, $\operatorname{rule}$ and $h, n \m
 
 *Basic names.* For the last four rows of the table and for the steps by one rule, the claims are the computations in the proofs that the table quotes. They are inductions on numbers and formulas. We check $\mathsf{F}(d, \sigma)$ at an axiom, since the proof of @lem:gent-finite used a structure $(\mathbb{N}, M)$ there. Let $\Lambda$ be the literals of the axiom, and suppose that no value form of a literal in $\Lambda$ is a true literal without $X$. Then $t$ and $u$ have equal values whenever $t \ne u$ is in $\Lambda$. By induction on the steps that build the relation $\sim$ of @lem:focl-axioms, all terms with $t \sim u$ have equal values. The first condition of that lemma is impossible, since $\top$ is true. In the second condition $t = u$ would be a true literal. So there are $P(\vec t\,)$ and $\neg P(\vec u)$ with equal values. If $P$ were the sign $<$, one of them would be true. So $P$ is $X$, and the value form contains $X(n)$ and $\neg X(n)$. For the other rules of $d$ the claims are clear from @lem:gent-finite.
 
-Now we go through the operations. The proof is an induction on the expression $h$, so the claims hold for the names under the first sign.
+Now we go through the operations. The proof is an induction on the expression $h$, so the claims hold for the names under the first sign. An induction in $\mathsf{PRA}$ allows no unbounded quantifier. So fix a bound $H$ for the expressions and a number $N$, and prove the claims for all $h \le H$ and all $n \le \max(N, H, 1)$. The induction uses only parts with such numbers, as in the table above.
 
 *Inversion.* Let $h' = \mathsf{I}_C^k(h)$. If $\operatorname{rule}(h)$ is an axiom, then $\operatorname{End}(h)$ is an axiom, and it does not need $C$, which is no literal. So $\operatorname{End}(h')$ is an axiom. If the main formula is $C$, then $\operatorname{End}(h[k])$ has only formulas of $\operatorname{End}(h)$ and $C_k$. After the inversion only formulas of $\operatorname{End}(h')$ remain. The ordinal is $o(h[k]) \prec o(h) = o(h')$. In all other cases the main formula is not $C$, so it is in $\operatorname{End}(h')$, and the claims for $h[n]$ and $h$ give those for $h'[n]$ and $h'$.
 
@@ -155,7 +155,7 @@ A proof of $0 = 1$ would give a machine that says "repetition" at each step for 
 Suppose that $\mathsf{PA}$ is consistent.
 
 1. $\mathsf{PA}$ does not prove the descent principle for the function $d$ of @thm:gent-consistency. $\mathsf{PRA}$ does not prove it either.
-2. There is a formula $D(x)$ of arithmetic, without $X$, such that $\mathsf{PA}$ does not prove $\mathrm{TI}(\varepsilon_0, D)$.
+2. There is a formula $D(x)$ of arithmetic, without $X$ but perhaps with a further free variable, such that $\mathsf{PA}$ does not prove $\mathrm{TI}(\varepsilon_0, D)$.
 :::
 
 ::: proof
