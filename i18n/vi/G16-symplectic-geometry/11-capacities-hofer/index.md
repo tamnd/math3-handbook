@@ -1,7 +1,7 @@
 ---
 title: "Các dung lượng symplectic và mêtric Hofer"
 source: content/G16-symplectic-geometry/11-capacities-hofer/index.md
-source_hash: "e32c3b85"
+source_hash: "b552fd46"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,4 +44,4 @@ Từ Chương 1 ta dùng định lý về các ánh xạ tuyến tính giữ ngu
 
 Từ các cuốn khác ta dùng các hàm bướu (@prop:pou-cutoff, @lem:pou-step), định lý của Weierstrass về các đa thức (@thm:weierstrass-approximation) và định lý mêtric hóa Urysohn (@thm:metz-urysohn).
 
-Các dấu là các dấu của cả cuốn sách. Ta viết $z = q + ip$ và $\omega_0 = \sum_j dq_j \wedge dp_j$. Trường của một hàm $H$ được cho bởi $\iota_{X_H}\omega = dH$, vậy trong $\mathbb{R}^{2n}$ ta có $q' = \partial H/\partial p$, $p' = -\partial H/\partial q$ và $X_H = -i\nabla H$. Dòng của $\pi|z|^2$ là $e^{-2\pi it}z$. Các hình cầu $B^{2n}(r)$ và các hình trụ $Z(R) = \{ q_1^2 + p_1^2 < R^2 \}$ là mở, và ellipsoid $E(a_1, \dots, a_n)$ là tập mở của @eq:slin-ellipsoid.
+Các dấu là các dấu của cả cuốn sách. Ta viết $z = q + ip$ và $\omega_0 = \sum_j dq_j \wedge dp_j$. Trường của một hàm $H$ được cho bởi $i_{X_H}\omega = dH$, vậy trong $\mathbb{R}^{2n}$ ta có $q' = \partial H/\partial p$, $p' = -\partial H/\partial q$ và $X_H = -i\nabla H$. Dòng của $\pi|z|^2$ là $e^{-2\pi it}z$. Các hình cầu $B^{2n}(r)$ và các hình trụ $Z(R) = \{ q_1^2 + p_1^2 < R^2 \}$ là mở, và ellipsoid $E(a_1, \dots, a_n)$ là tập mở của @eq:slin-ellipsoid.

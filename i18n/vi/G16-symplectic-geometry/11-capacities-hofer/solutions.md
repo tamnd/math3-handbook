@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G16-symplectic-geometry/11-capacities-hofer/solutions.md
-source_hash: "b1976e9c"
+source_hash: "3ca73039"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:hofr-norm
 1. $dH_t = dF$ trên $M$, nên $X_{H_t} = X_F$, và hai dòng trùng nhau. Ngoài ra $\operatorname{osc} H_t = \operatorname{osc} F$ với mỗi $t$.
 2. Với $k \ge 1$ dùng quy tắc tích $k - 1$ lần. Với $k < 0$ dùng $\varphi^k = (\varphi^{-1})^{|k|}$ và $\lVert \varphi^{-1} \rVert = \lVert \varphi \rVert$. Với $k = 0$ dùng $\lVert \mathrm{id} \rVert = 0$.
-3. $\widehat F = -1$ ở ngoài một tập compact, nên nó không bằng $0$ ở ngoài một tập compact, trong khi @sec:hflw-time đòi hỏi điều đó.
+3. $\widehat F = -1$ ở ngoài một tập compact, nên nó không triệt tiêu ở ngoài một tập compact. Nhưng @sec:hflw-time đòi hỏi một hàm Hamilton phải có tính chất này.
 :::
 
 ::: answer chk:hofr-energy

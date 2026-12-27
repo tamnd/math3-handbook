@@ -1,7 +1,7 @@
 ---
 title: "Dung lượng của Hofer và Zehnder"
 source: content/G16-symplectic-geometry/11-capacities-hofer/03-hofr-hofer-zehnder.md
-source_hash: "2e9e1fa9"
+source_hash: "9200609c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Các hàm chấp nhận được
 
-Cho $(M, \omega)$ là một đa tạp symplectic có số chiều $2n$, và cho $X_H$ là trường của một hàm trơn $H \colon M \to \mathbb{R}$, với $\iota_{X_H}\omega = dH$.
+Cho $(M, \omega)$ là một đa tạp symplectic có số chiều $2n$, và cho $X_H$ là trường của một hàm trơn $H \colon M \to \mathbb{R}$, với $i_{X_H}\omega = dH$.
 
 ::: definition def:hofr-hz-capacity (Dung lượng của Hofer và Zehnder) {lean="none: Mathlib has no flows of Hamiltonian fields on manifolds"}
 Cho $U \subseteq M$ là tập mở. Một hàm trơn $H \colon M \to \mathbb{R}$ là *chấp nhận được* đối với $U$ nếu các điều sau đúng.
