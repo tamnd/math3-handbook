@@ -12,7 +12,7 @@ title: Solutions
 ::: answer chk:stei-manifolds
 1. Let $(u_1, u_2) = (z_1/z_0, z_2/z_0)$ on $U_0$ and $(v_0, v_2) = (z_0/z_1, z_2/z_1)$ on $U_1$. Then $v_0 = 1/u_1$ and $v_2 = u_2/u_1$ where $u_1 \ne 0$.
 2. In a chart around $a$ the function $f_i$ is holomorphic on a ball without its center. Since $n \ge 2$, it extends to the center by @cor:hart-isolated. So $f_i$ is the restriction of a holomorphic function on $X$, and this is constant by @prop:stei-constant.
-3. The construction of the map $F$ fails. In Hopf's surface $E$ is the image of the boundary of a compact manifold of dimension 3. If the torus contains a compact submanifold $E$ of dimension 1, then $\int_E\omega > 0$ for its Kähler form $\omega$. So by Stokes's theorem there is no such map for $E$.
+3. The construction of the map $F$ fails. In Hopf's surface $E$ is the image of the boundary of a compact manifold of real dimension 3. If the torus contains a compact submanifold $E$ of complex dimension 1, then $\int_E\omega > 0$ for the Kähler form $\omega$ of the torus. So by Stokes's theorem there is no such map for $E$.
 :::
 
 ::: answer chk:stei-stein

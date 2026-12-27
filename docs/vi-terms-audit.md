@@ -6520,6 +6520,9 @@ Words that need a choice:
 | to stretch (a sequence of indiscernibles); careful extension; constructed set | kéo dãn; mở rộng cẩn thận; tập được dựng |
 | division ring; incidence relation; full model; threshold | vành chia; quan hệ liên thuộc; mô hình đầy; ngưỡng |
 | abstract elementary class; copy (of a tuple, a pair or a chain) | lớp sơ cấp trừu tượng; bản sao |
+| to shatter (a set); neighbor (of a vertex); half graph | phá vỡ hoàn toàn; đỉnh kề; nửa đồ thị |
+| staircase (in a picture); small doubling | hình bậc thang; hệ số nhân đôi nhỏ |
+| normality (of forking); distal structure | tính chuẩn tắc; cấu trúc distal |
 | restricted analytic function; algebraic part (of a set) | hàm giải tích hạn chế; phần đại số |
 | cylindrical algebraic decomposition; sample point | phân hoạch đại số hình trụ; điểm mẫu |
 | open core; refinement (of a cell decomposition) | lõi mở; phép làm mịn |
@@ -6926,6 +6929,9 @@ Words that need a choice:
 | continuous family of discs; signed distance to the boundary | họ liên tục các đĩa; khoảng cách có dấu đến biên |
 | direct image of a sheaf; support and annihilator of a coherent sheaf; Koszul complex | ảnh trực tiếp của bó; giá và linh hóa tử của bó mạch lạc; phức Koszul |
 | diagonal sequence; power iteration; cross term, curvature term | dãy đường chéo; phép lặp lũy thừa; số hạng hỗn hợp, số hạng độ cong |
+| colimit; derived limit; flasque sheaf | đối giới hạn; giới hạn dẫn xuất; bó nhão |
+| slice (of a set or a box); obstruction | mặt cắt; trở ngại |
+| Oka manifold; contractible space | đa tạp Oka; không gian co rút được |
 
 Terms that the plan homes, by chapter:
 
