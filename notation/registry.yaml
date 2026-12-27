@@ -1611,6 +1611,8 @@ symbols:
         meaning: the point of F_2^m with a single 1 in place i
       - scope: F14/06-rigid-categories
         meaning: 'the planar matching with an upper and a lower arc at the places i and i + 1, a generator of the Temperley-Lieb algebra'
+      - scope: G16/07-convexity-toric
+        meaning: 'the self-intersection of the sphere over the side number i of a Delzant polygon'
 
   # S22 Chapter 8
   - latex: '\hat{p}'
@@ -4606,6 +4608,8 @@ symbols:
         meaning: 'the triangle of all (t, s) with 0 <= s <= t <= T'
       - scope: F8/04-quantifier-elimination
         meaning: 'a common multiple of the numbers m in the parts D_m of a formula'
+      - scope: G16/07-convexity-toric
+        meaning: 'a polytope in \mathfrak{t}^*, the image of a moment map'
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -13131,6 +13135,8 @@ symbols:
     local:
       - scope: N8/06-plancherel
         meaning: the autocorrelation of f in L^2, the integral of conj(f(y)) f(y + x) over y
+      - scope: G16/07-convexity-toric
+        meaning: 'the automorphism of a toric manifold that turns the fiber over a by \nabla f(a)'
   - latex: 'A_{\mathfrak{p}}'
     meaning: the localization of A at the complement of a prime p
     concept: ring-localization
@@ -13774,6 +13780,9 @@ symbols:
     meaning: 'a separated momentum, a function of its own position and of the parameters'
     concept: separation-of-variables-hj
     volume: C8
+    local:
+      - scope: G16/07-convexity-toric
+        meaning: 'a weight of a torus action at a point, a vector of the lattice in \mathfrak{t}^*'
   - latex: '\xi'
     meaning: 'the elliptic coordinate xi > 0 of a point in the plane, with x = c cosh(xi) cos(eta)'
     concept: elliptic-coordinates
@@ -19463,3 +19472,41 @@ symbols:
     meaning: 'the statistic of higher criticism'
     concept: higher-criticism
     volume: P7
+  # G16 Symplectic Geometry, Chapter 7
+  - latex: '\mathfrak{h}^\circ'
+    meaning: 'the covectors in \mathfrak{t}^* that vanish on the subspace \mathfrak{h} of \mathfrak{t}'
+    volume: G16
+  - latex: 'C_x'
+    meaning: 'the local cone of a moment map of a torus at the point x, the sum of \mathfrak{h}^\circ and the cone of the weights'
+    volume: G16
+  - latex: '\mathcal{O}_\lambda'
+    meaning: 'the set of the Hermitian matrices with the spectrum \lambda'
+    concept: coadjoint-orbit
+    volume: G16
+  - latex: '\nu_i'
+    meaning: 'the primitive inward normal of the facet number i of a Delzant polytope'
+    concept: delzant-polytope
+    volume: G16
+  - latex: 's_i'
+    meaning: 'the function a \mapsto \langle a, \nu_i\rangle - c_i, which is 0 on the facet number i of a Delzant polytope'
+    concept: delzant-polytope
+    volume: G16
+    local:
+      - scope: A9/08-weyl-group
+        meaning: 'the simple reflection of the simple root \alpha_i'
+  - latex: 'M_\Delta'
+    meaning: 'the symplectic toric manifold that Delzant constructs from the polytope \Delta'
+    concept: symplectic-toric-manifold
+    volume: G16
+  - latex: '\Psi_v'
+    meaning: 'the corner chart of M_\Delta at the vertex v of \Delta'
+    concept: symplectic-toric-manifold
+    volume: G16
+  - latex: '\Delta_c'
+    meaning: 'the polytope \Delta with a corner cut off by c'
+    concept: delzant-polytope
+    volume: G16
+  - latex: '\Delta_{a, b, k}'
+    meaning: 'the Hirzebruch trapezoid with the lower side b, the right side a and an upper side with the slope -k'
+    concept: hirzebruch-trapezoid
+    volume: G16
