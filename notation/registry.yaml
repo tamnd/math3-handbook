@@ -17136,7 +17136,7 @@ symbols:
     volume: D14
   - latex: '\mathrm{GI}'
     meaning: the pairs of isomorphic graphs
-    concept: graph-isomorphism
+    concept: graph-non-isomorphism-problem
     volume: D14
   - latex: '\mathrm{GNI}'
     meaning: the pairs of graphs that are not isomorphic
@@ -17148,7 +17148,6 @@ symbols:
     volume: D14
   - latex: '\tilde{A}'
     meaning: an extension of the set A by polynomials of low degree
-    concept: oracle-complexity-class
     volume: D14
   - latex: '\mathrm{MIP}'
     meaning: the sets with interactive proofs with several provers
