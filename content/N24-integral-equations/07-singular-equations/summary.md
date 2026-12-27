@@ -15,14 +15,14 @@ title: Summary
 
 | Equation | Free constants | Conditions on $f$ |
 | --- | --- | --- |
-| $a\varphi + bS\varphi = f$ on a closed curve, constants with $a^2 \ne b^2$ | 0 | 0 |
-| the same with functions $a$, $b$, and $K$ | $\dim \ker A$ | $\dim \ker A^{\mathsf T}$ |
-| $T\varphi = f$ on $(-1, 1)$, in $\mathcal{L}$ | 1 | 0 |
-| $T\varphi = f$, bounded at one given end, $f$ Hölder | 0 | 0 |
-| $T\varphi = f$, bounded at both ends, $f$ Hölder | 0 | 1 |
-| $L\varphi = f$ on an interval with $\ell \ne 4$, $f$ as in @eq:siec-symm-data | 0 | 0 |
-| $L\varphi = f$ with $\ell = 4$, $f$ as in @eq:siec-symm-data | 1 | 1 |
-| $N\varphi = f$ with $\varphi(\pm 1) = 0$, $f$ Hölder | 0 | 0 |
+| Closed curve, $a\varphi + bS\varphi = f$ and constants with $a^2 \ne b^2$ | 0 | 0 |
+| The same with functions $a$, $b$, and $K$ | $\dim \ker A$ | $\dim \ker A^{\mathsf T}$ |
+| Interval, $T\varphi = f$ in $\mathcal{L}$ | 1 | 0 |
+| Interval, $T\varphi = f$, bounded at one given end, $f$ Hölder | 0 | 0 |
+| Interval, $T\varphi = f$, bounded at both ends, $f$ Hölder | 0 | 1 |
+| Interval, $L\varphi = f$ with $\ell \ne 4$, $f$ as in @eq:siec-symm-data | 0 | 0 |
+| Interval, $L\varphi = f$ with $\ell = 4$, $f$ as in @eq:siec-symm-data | 1 | 1 |
+| Interval, $N\varphi = f$ with $\varphi(\pm 1) = 0$, $f$ Hölder | 0 | 0 |
 
 ## Symbols
 
