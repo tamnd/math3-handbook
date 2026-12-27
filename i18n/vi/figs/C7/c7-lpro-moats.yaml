@@ -1,0 +1,6 @@
+# The labels of figs/C7/c7-lpro-moats.py in Vietnamese.
+'(a)~time 3/2': '(a)~thời điểm 3/2'
+'(b)~time 5/2': '(b)~thời điểm 5/2'
+'(c)~time 7/2': '(c)~thời điểm 7/2'
+alt:
+  c7-lpro-moats: 'Bản đồ tám thị trấn, vẽ ba lần. (a) Thời điểm 3/2: các thị trấn A, C, F, G được tô, và từ mỗi thị trấn đó có một đoạn dày có màu, dài 3/2, đi dọc theo mỗi con đường bắt đầu từ đó. (b) Thời điểm 5/2: các đoạn có độ dài 5/2, con đường CF được tô màu hoàn toàn, và chỉ A và G được tô. (c) Thời điểm 7/2: các đoạn từ A và G có độ dài 7/2, các đoạn từ C và F vẫn là 5/2, các con đường AC, CF và FG được tô màu hoàn toàn, và không thị trấn nào được tô.'

@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/N23-special-functions-asymptotics-approximation/01-gamma-and-beta/notes.md
-source_hash: "146512f9"
+source_hash: "dc5b9f31"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Năm 1886, Otto Hölder chứng minh rằng $\Gamma$ không thỏa mãn phương
 
 ## Đi tiếp từ đây
 
-Chương 2 tìm độ lớn của $\Gamma$ trên toàn mặt phẳng có vết cắt. Chương đó đưa ra công thức Stirling cùng các cận sai số, và giải thích vì sao quy tắc hình thang của @sec:gmfn-computing chính xác đến thế. Chương 7 dùng ký hiệu Pochhammer cho chuỗi siêu bội, và giá trị của chuỗi này tại 1 là một thương của bốn hàm gamma. Chu tuyến Hankel trở lại với các hàm Bessel ở Chương 9 và với biến đổi Laplace ngược ở Chương 10. Ở Chương 11, $\Gamma$ là một biến đổi Mellin, và tích phân Cauchy là một trường hợp của một quy tắc tổng quát.
+Chương 2 tìm độ lớn của $\Gamma$ trên toàn mặt phẳng có vết cắt. Chương đó đưa ra công thức Stirling cùng các cận sai số, và giải thích vì sao quy tắc hình thang của @sec:gmfn-computing chính xác đến thế. Chương 7 dùng ký hiệu Pochhammer cho chuỗi siêu bội, và giá trị của chuỗi này tại 1 là một thương của bốn hàm gamma. Chu tuyến Hankel trở lại với các hàm Bessel ở Chương 9 và với biến đổi Laplace ngược ở Chương 10. Ở Chương 11, $\Gamma$ là biến đổi Mellin của $e^{-x}$, và các cực điểm của nó cho chuỗi lũy thừa của $e^{-x}$.
 
 ## Sách khác
 

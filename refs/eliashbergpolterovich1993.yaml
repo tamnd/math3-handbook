@@ -1,0 +1,12 @@
+key: eliashbergpolterovich1993
+type: article
+authors: [Yakov Eliashberg, Leonid Polterovich]
+title: Bi-invariant metrics on the group of Hamiltonian diffeomorphisms
+journal: International Journal of Mathematics
+volume: 4
+number: 5
+year: 1993
+pages: 727-738
+doi: 10.1142/S0129167X93000352
+open: false
+note: Shows that on the compactly supported Hamiltonian diffeomorphisms of R^2n the analog of the Hofer norm with the L^p norm, 1 <= p < infinity, in place of the oscillation gives no metric.

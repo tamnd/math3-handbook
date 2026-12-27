@@ -1,0 +1,12 @@
+key: post1930
+type: article
+authors: [Emil L. Post]
+title: Generalized differentiation
+journal: Transactions of the American Mathematical Society
+volume: 32
+number: 4
+year: 1930
+pages: 723-781
+doi: 10.1090/S0002-9947-1930-1501560-X
+open: true
+note: Defines f(D) for functions f by a limit of differences. The associated limit of derivatives of f inverts the Laplace transform of a continuous function.

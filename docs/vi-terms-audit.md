@@ -5400,12 +5400,12 @@ Words that need a choice:
 | kernel (of a density estimate, of a U-statistic, of a conditional law) | hạch in all three, as in P2 and P3 |
 | bandwidth; curve estimate; density; regression function | độ rộng băng; ước lượng đường cong; mật độ; hàm hồi quy |
 | hypercube; word; reduction to a test | siêu lập phương; từ; quy về một kiểm định |
-| adaptive; oracle; threshold | thích nghi; oracle, kept with the words giá trị lý tưởng at its first use; ngưỡng |
+| adaptive; oracle; threshold | thích nghi; oracle, kept with the words người mách nước lý tưởng at its first use; ngưỡng |
 | multiple testing; discovery; false discovery; true null | kiểm định bội; phát hiện; phát hiện sai; giả thuyết H_0 đúng. The words giả thuyết không đúng are not used, since they also mean a hypothesis that is false |
 | step-up; step-down; positive dependence | bước lên; bước xuống; phụ thuộc dương |
 | contiguous; near parameter; local parameter; local alternative | liền kề; tham số gần; tham số địa phương; giả thuyết đối địa phương. Kề nhau stays for vertices |
 | experiment; limit experiment; Gaussian shift | thí nghiệm; thí nghiệm giới hạn; phép dịch chuyển Gauss |
-| differentiable in quadratic mean; log-likelihood ratio | khả vi theo trung bình bình phương; logarit của tỉ số hợp lý |
+| differentiable in quadratic mean; log-likelihood ratio | khả vi theo trung bình bình phương; lôgarit của tỉ số hợp lý |
 | regular; superefficient; efficient; efficiency | chính quy; siêu hiệu quả; hiệu quả; tính hiệu quả |
 | bowl-shaped; symmetric convex set | hình bát; tập lồi đối xứng |
 | stated without proof; open; preprint, not refereed | được phát biểu mà không chứng minh; mở; bản thảo, chưa qua phản biện |
@@ -5446,6 +5446,10 @@ Words that need a choice:
 | maximal inequality; ends of a bracket; truncation | bất đẳng thức cực đại; hai đầu của ngoặc; phép cắt cụt, as in P3 |
 | shell (of a peeling argument); separated maximum | lớp vỏ; cực đại tách biệt |
 | differentiable tangentially to a subspace | khả vi theo phương tiếp xúc với một không gian con |
+| mean integrated squared error; bump, hollow; tent function | sai số bình phương tích phân trung bình; bướu, chỗ trũng; hàm hình lều |
+| sequence model; soft threshold, hard threshold; median of means | mô hình dãy; ngưỡng mềm, ngưỡng cứng; trung vị của các trung bình |
+| oracle, a person who gives hints; contraction (of a divergence) | người mách nước lý tưởng; sự co |
+| privacy level; private answer, public answer; histogram | mức riêng tư; câu trả lời riêng tư, câu trả lời công khai; biểu đồ tần số ghép nhóm |
 
 Terms that the plan homes, by chapter:
 
@@ -5863,6 +5867,10 @@ Words that need a choice:
 | center of mass; phantom (test object); sharp bound | khối tâm; vật thử (phantom); cận chặt |
 | outgoing solution; parallel curve; bounded rotation; cusp (of a curve) | nghiệm đi ra; đường song song; độ quay bị chặn; điểm lùi |
 | peak (of a kernel); quasiconformal reflection; half axes (of an ellipse) | đỉnh nhọn; phép phản xạ tựa bảo giác; các bán trục |
+| singular integral; gap (of a principal value), symmetric gap; extra term | tích phân kỳ dị; phần bỏ ra, phần bỏ ra đối xứng; số hạng thêm |
+| dispersion relation; bilinear pairing; maximal Hilbert transform | hệ thức tán sắc; phép ghép cặp song tuyến; biến đổi Hilbert cực đại |
+| left and right side of a curve (limits from the left and from the right) | bên trái và bên phải đường cong; giới hạn từ bên trái, từ bên phải |
+| trapezoidal rule | công thức hình thang, as in "công thức cầu phương" |
 
 Terms that the plan homes, by chapter:
 
@@ -6034,6 +6042,14 @@ Words that the chapters added:
 | 8 | strand (of a knot); branch (of a front); zigzag | sợi; nhánh; đoạn răng cưa |
 | 8 | loose (Legendrian knot); flexible; rigid | lỏng; mềm dẻo; cứng |
 | 8 | contact Hamiltonian; helix; heuristic argument | hàm Hamilton tiếp xúc; đường xoắn ốc; lập luận kinh nghiệm |
+| 9 | $J$-sphere; competitor (of a minimal surface); generic | $J$-mặt cầu; ánh xạ so sánh; điển hình, since tổng quát is "general" |
+| 9 | regular structure; expected dimension; evaluation map | cấu trúc chính quy; số chiều kỳ vọng; ánh xạ lấy giá trị |
+| 9 | monotonicity; positivity of intersections; least area | tính đơn điệu; tính dương của các giao điểm; diện tích nhỏ nhất |
+| 9 | symplectic area; antilinear; vector product | diện tích symplectic; tuyến tính liên hợp; tích có hướng |
+| 10 | linked with; half ball; approximate orbit | móc nối với; nửa hình cầu; quỹ đạo xấp xỉ |
+| 10 | resonance; gradient flow; mountain pass theorem | cộng hưởng; dòng gradient; định lý qua núi |
+| 10 | symplectic camel; uncertainty relation | con lạc đà symplectic; hệ thức bất định |
+| 10 | fraction (of a packing); full packing; spherical cap | tỉ lệ; phép xếp đầy; chỏm cầu |
 
 Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
 
@@ -6041,7 +6057,7 @@ Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ họ
 
 These words were decided from the plan (docs/plan/84_c7.md) and compared with the registry and with the Vietnamese pages of C4, D1, D3, D12, D14 and P5. They hold for the whole volume. The words of C4, D1, D3, D12, A1 and P1 stay. When a chapter makes a word a registry concept, the registry term rules. The title of the volume is Tối ưu tổ hợp, as the where-next pages of C4, D3, D12 and D14 have it.
 
-These words have no firm source and wait for a native reader (#2560): preflow, excess and active vertex (of a flow), order of largest adjacency, submodular, unimodular (of a matrix), moat, contraction of a set of vertices, blossom inequality, uncrossing, laminar, T-join, polymatroid, circuit of a matroid, extended formulation, slack matrix, nonnegative rank, isolation lemma, dual fitting, integrality gap, slack (of a pair or an edge), one-tree, interval matrix, first closure and lifting (of an inequality), exchange graph, coloop, co-independent, transversal matroid, weight splitting, arboricity, matroid parity problem. The first use of each in the volume has the English word in brackets.
+These words have no firm source and wait for a native reader (#2560): preflow, excess and active vertex (of a flow), order of largest adjacency, submodular, unimodular (of a matrix), moat, contraction of a set of vertices, blossom inequality, uncrossing, laminar, T-join, polymatroid, circuit of a matroid, extended formulation, slack matrix, nonnegative rank, isolation lemma, dual fitting, integrality gap, slack (of a pair or an edge), one-tree, interval matrix, first closure and lifting (of an inequality), exchange graph, coloop, co-independent, transversal matroid, weight splitting, arboricity, matroid parity problem, supermodular, modular (function), monotone (function on sets), minimum norm point, discrete separation theorem, half-integral, makespan, iterative rounding, witness (of a client). The first use of each in the volume has the English word in brackets.
 
 Words that need a choice:
 
@@ -6241,7 +6257,64 @@ Words from the pages of Chapter 8, for the later chapters:
 | matroid parity problem | bài toán chẵn lẻ trên matroid |
 | tree with all colors | cây có đủ mọi màu |
 
-Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt; 5 Cặp ghép và thuật toán Edmonds; 6 Đa diện cặp ghép; 7 Tính unimodular hoàn toàn và các bài toán quy hoạch nguyên; 8 Tối ưu hóa trên matroid và giao của hai matroid.
+Words from the pages of Chapter 9, for the later chapters:
+
+| English | Vietnamese |
+|---|---|
+| submodular; supermodular; modular (function) | dưới môđun; trên môđun; môđun, each with the English word in brackets at the first use |
+| extra value; extra cost | giá trị tăng thêm; chi phí tăng thêm |
+| monotone; symmetric (function) | đơn điệu; đối xứng |
+| coverage function; coverage problem | hàm phủ; bài toán phủ |
+| polymatroid; base polytope | polymatroid; đa diện cơ sở |
+| greedy vector; greedy choice | vectơ tham lam; cách chọn tham lam |
+| rising order; falling order | thứ tự tăng dần; thứ tự giảm dần |
+| tight (set) | chặt |
+| Lovász extension; level set | mở rộng Lovász; tập mức |
+| smallest set; smallest cut (of a function on sets) | tập có giá trị nhỏ nhất; lát cắt nhỏ nhất. Tập bé nhất, tập lớn nhất only for inclusion among the sets with the smallest value |
+| certificate; bound | chứng chỉ; cận |
+| minimum norm point; duality gap | điểm có chuẩn nhỏ nhất; khe đối ngẫu |
+| rounding (from a point to a set) | phép làm tròn; sai số làm tròn for rounding errors |
+| round (of a method); question; routine | vòng; câu hỏi; thủ tục |
+| discrete separation theorem; separating function | định lý tách rời rạc; hàm tách |
+| lattice of sets; closed under union | dàn tập hợp; đóng với phép hợp |
+| share (of a cost); fair | cách chia; công bằng |
+| entropy; joint value | entropy; bộ giá trị đồng thời |
+| budget; quotient of extra value and cost | ngân sách; thương của giá trị tăng thêm và chi phí |
+| valley; ridge (of a graph of a function) | thung lũng; sống núi |
+| to merge (two elements into one); to contract (vertices) | gộp; co |
+| project; machine; gain; loss; profit | dự án; máy; khoản thu; khoản lỗ; lợi nhuận |
+| shop; block (of a town) | cửa hàng; ô phố |
+
+Words from the pages of Chapter 10, for the later chapters:
+
+| English | Vietnamese |
+|---|---|
+| to round; to round up; border (for rounding) | làm tròn; làm tròn lên; ngưỡng |
+| pattern (of a proof, of a method) | mẫu chung |
+| half-integral; halves; the part with halves | nửa nguyên; các giá trị một nửa; phần có các giá trị một nửa |
+| set cover; cover; edge cover | phủ tập hợp; phủ; phủ cạnh |
+| price (of an element); to offer | giá; đề nghị trả |
+| dual fitting | phép khớp đối ngẫu, with the English word in brackets at the first use |
+| clause; literal; truth values; satisfied, true (clause) | mệnh đề tuyển; literal; giá trị chân lý; được thỏa mãn, đúng, as in D12 and D14 |
+| fair coin; to toss; expected weight, expected cost | đồng xu cân đối; tung; trọng số kỳ vọng, chi phí kỳ vọng |
+| conditional expected value; to remove the coin | giá trị kỳ vọng có điều kiện; bỏ đồng xu |
+| paid (vertex, edge, place); to pay; payment; share (of the opening cost) | được trả đủ; trả; khoản tiền; phần góp |
+| last step; not needed | bước cuối; không cần thiết |
+| moat; width; to cross; to grow | hào; bề rộng; vượt qua; lớn lên |
+| active; passive (component) | hoạt động; không hoạt động |
+| ends (of the pairs in a Steiner problem) | đỉnh bắt buộc, the word for terminal. Đầu mút stays for the ends of an edge |
+| to separate a pair; speed; time, moment | tách một cặp; tốc độ; thời điểm |
+| place (facility); client; opening cost; open place | địa điểm; khách hàng; chi phí mở; địa điểm mở |
+| witness; conflict; phase; detour; common payer | nhân chứng; xung đột; pha; đường vòng; người trả tiền chung |
+| machine; job; load; makespan | máy; việc; tải; thời gian hoàn thành, with the English word in brackets at the first use |
+| split job; whole job | việc bị chia; việc nguyên |
+| iterative rounding; requirement (of a pair) | phép làm tròn lặp, with the English word in brackets at the first use; yêu cầu |
+| leader (among the clients); group | khách hàng đại diện; nhóm |
+| limit (for all polynomial algorithms); hypothesis | giới hạn; giả thiết. Giới hạn here is not the limit of a sequence |
+| unique games conjecture | giả thuyết trò chơi duy nhất, as in D14 |
+| fire station; site; district; guard; ring road | trạm cứu hỏa; địa điểm; khu phố; người gác; đường vành đai |
+
+Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt; 5 Cặp ghép và thuật toán Edmonds; 6 Đa diện cặp ghép; 7 Tính unimodular hoàn toàn và các bài toán quy hoạch nguyên; 8 Tối ưu hóa trên matroid và giao của hai matroid; 9 Hàm dưới môđun; 10 Làm tròn nghiệm quy hoạch tuyến tính và phương pháp gốc-đối ngẫu.
 
 Terms that the plan homes, by chapter:
 
@@ -6565,6 +6638,9 @@ Words that need a choice:
 | partner (in the comparison of two trees) | đỉnh tương ứng |
 | descent principle; progressive (of a predicate) | nguyên lý giảm; lũy tiến |
 | computable in the limit; computable well-order | tính được theo giới hạn; thứ tự tốt tính được |
+| tooth, comb (of infinitely many premises in a picture) | răng, cái lược |
+| value form; place of a code (in a tower) | dạng giá trị; chỗ |
+| repetition rule; name of a derivation; stuck | phép lặp; tên của phép suy dẫn; bị kẹt |
 
 Terms that the plan homes, by chapter:
 

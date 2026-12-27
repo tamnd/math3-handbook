@@ -41,7 +41,7 @@ def hexagon(c):
     c.polygon([flat(x) for x in RING], fill=tint("accent", 0.88), color="ink", width=1.3)
     for x in RING:
         u, v = flat(x)
-        side = "below" if v < -1 else "above" if v > 1 else "left" if u < 0 else "right"
+        side = ("below " if v < -1 else "above " if v > 1 else "") + ("left" if u < 0 else "right")
         order = r"\,".join(str(e + 1) for e in CORNERS[x])
         c.point((u, v), color="accent")
         c.label((u, v), "(" + ",".join(map(str, x)) + r")\ \ \text{order}\ " + order, pos=side, size="scriptsize")

@@ -1,0 +1,5 @@
+# The labels of figs/C7/c7-lpro-opening.py in Vietnamese.
+'(a)~parts with the sum 19/6': '(a)~các phần có tổng 19/6'
+'(b)~four stations': '(b)~bốn trạm'
+alt:
+  c7-lpro-opening: 'Hai bản sao của một bản đồ có bảy địa điểm, vẽ bằng các hình tròn mang các số từ 1 đến 7, và bảy khu phố, vẽ bằng các chấm từ a đến g. Các đoạn thẳng nối địa điểm 1 với a, b, c, địa điểm 2 với a, d, địa điểm 3 với b, d, địa điểm 4 với c, d, địa điểm 5 với e, f, địa điểm 6 với f, g, và địa điểm 7 với e, g. (a) Hai phần ba của hình tròn 1, một phần ba của các hình tròn 2, 3 và 4, và một nửa của các hình tròn 5, 6 và 7 được tô. (b) Các hình tròn 1, 2, 5 và 6 được tô kín, và các hình tròn khác để trống.'

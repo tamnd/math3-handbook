@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-jhol-bubble.py in Vietnamese.
+'(a)~the energy divided by $\pi$': '(a)~năng lượng chia cho $\pi$'
+'(b)~the neck': '(b)~cổ'
+alt:
+  g16-jhol-bubble: "Hai khung. Bên trái, bốn đường cong trên trục x. Chúng rời độ cao 0 ở gần x bằng trừ 9, trừ 7, trừ 5 và trừ 3, đi lên đến độ cao 1, rồi cùng nhau đi lên từ 1 đến 2 ở gần x bằng 0. Bên phải, một mặt gồm hai phần tròn nối với nhau bằng một cổ mảnh, rồi một mũi tên hướng xuống, rồi hai mặt cầu chạm nhau tại điểm o."

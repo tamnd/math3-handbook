@@ -1,0 +1,5 @@
+# The labels of figs/C7/c7-lpro-jobs.py in Vietnamese.
+'(a)~the corner for T = 9': '(a)~góc với T = 9'
+'(b)~a plan with the loads 12 and 7': '(b)~một phương án có các tải 12 và 7'
+alt:
+  c7-lpro-jobs: 'Hai bản sao của một đồ thị với các máy 1 và 2 là các hình vuông và các việc từ 1 đến 4 là các hình tròn. Các việc 1 và 3 được nối với máy 1. Các việc 2 và 4 được nối với cả hai máy, và bốn cạnh này tạo thành một chu trình. (a) Các cạnh của các việc 1 và 3 có số 1, các cạnh từ các việc 2 và 4 đến máy 1 có số 1/4, và các cạnh từ chúng đến máy 2 có số 3/4. (b) Các cạnh từ việc 2 đến máy 2 và từ việc 4 đến máy 1 thì dày, các cạnh của các việc 1 và 3 thì mảnh, và hai cạnh còn lại là đường chấm.'

@@ -5,9 +5,9 @@ title: Summary
 - On each symplectic manifold the compatible almost complex structures form a contractible set that is not empty. A compatible structure near a closed set extends (@thm:jhol-compatible).
 - The number $c_1(u)$ of a sphere is the index of a loop in $\operatorname{Sp}(2n)$. It depends only on the homotopy class (@prop:jhol-chern-number). It is $2$ for $S^2$ and $n + 1$ for a line in $\mathbb{C}P^n$.
 - If $J$ comes from complex charts, then $N_J = 0$ (@prop:jhol-nijenhuis). The converse is the stated theorem of Newlander and Nirenberg. Not each symplectic manifold is a Kähler manifold (@def:jhol-kahler).
-- A $J$-holomorphic curve satisfies $du \circ j = J \circ du$, that is, $u_t = J(u)u_s$. Its energy is $\int u^*\omega$ (@prop:jhol-energy). A closed curve with $\int u^*\omega = 0$ is constant (@cor:jhol-constant).
+- A $J$-holomorphic curve satisfies $du \circ j = J \circ du$, that is, $u_t = J(u)u_s$. Its energy is $\int u^*\omega$ (@prop:jhol-energy). A closed connected curve with $\int u^*\omega = 0$ is constant (@cor:jhol-constant).
 - Wirtinger's inequality $|\omega(v, w)| \le |v \wedge w|$ (@lem:jhol-wirtinger) shows that a holomorphic curve has the least area among its competitors (@thm:jhol-minimal).
-- A proper holomorphic curve through the center of a ball of the radius $r$ in $\mathbb{C}^n$ has at least the area $\pi r^2$ (@thm:jhol-monotonicity).
+- A nonconstant proper holomorphic curve through the center of a ball of the radius $r$ in $\mathbb{C}^n$ has at least the area $\pi r^2$ (@thm:jhol-monotonicity).
 - Exactly one line goes through two points of $\mathbb{C}P^n$ (@prop:jhol-lines). For a product structure on $S^2 \times T$ the spheres in the class of the fiber are the fibers (@prop:jhol-product-spheres).
 - A sequence of spheres can lose energy in a point, and a new scale shows a bubble there (@prop:jhol-conics). By Gromov's stated theorem nothing else goes wrong (@thm:jhol-gromov-compactness). In a class of least positive area no bubble forms (@cor:jhol-no-bubble).
 - For each compatible $J$ on $S^2 \times T$ a $J$-sphere in the class of the fiber goes through each point, stated (@thm:jhol-spheres-exist).

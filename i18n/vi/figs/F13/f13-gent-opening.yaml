@@ -1,0 +1,7 @@
+# The labels of figs/F13/f13-gent-opening.py in Vietnamese.
+'$\mathrm{induction}$': '$\text{quy nạp}$'
+'$\mathrm{ax}$': '$\mathrm{ax}$'
+'$\mathrm{cut}$': '$\mathrm{cut}$'
+'stuck': 'bị kẹt'
+alt:
+  f13-gent-opening: "Một phép suy dẫn được vẽ thành cây. Ở dưới cùng là “D, với mọi x, S(0 + x) = S(x)”. Ở trên dãy này là “D, S(0 + z) = S(z)”. Dãy này có được từ một phép cắt với hai tiền đề. Tiền đề bên phải “0 + z khác z, S(0 + z) = S(z)” là một tiên đề. Tiền đề bên trái “D, 0 + z = z” có được từ quy tắc quy nạp. Các tiền đề của quy tắc này là “D, 0 + 0 = 0” và “D, 0 + y khác y, 0 + S(y) = S(y)”. Một mũi tên đi lên từ mức của phép cắt và dừng ở đường kẻ của phép quy nạp, cùng với dòng chữ “bị kẹt”."

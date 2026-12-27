@@ -63,7 +63,7 @@ title: Solutions
 ::: answer chk:subm-computing
 1. With integers there are no rounding errors, so the proof of optimality is exact.
 2. Multiply $f$ by a common denominator of the values. The smallest sets stay the same.
-3. In the round 1 the values are 1 and $-1$. So $s = z = (1, -2)$, $T = 1$ and $S = \{1, 2\}$. The test says $-1 + 2 < 1$, which is false. The new order is 2, 1. In the round 2 the values are $-1$ and $-1$, so $s = (0, -1)$, $z = (1, -4)$ and $T = 3$. Now $-3 + 4 < 3$, and the algorithm returns $\{1, 2\}$ with $x = (\tfrac13, -\tfrac43)$.
+3. In round 1 the values are 1 and $-1$. So $s = z = (1, -2)$, $T = 1$ and $S = \{1, 2\}$. The test says $-1 + 2 < 1$, which is false. The new order is 2, 1. In round 2 the values are $-1$ and $-1$, so $s = (0, -1)$, $z = (1, -4)$ and $T = 3$. Now $-3 + 4 < 3$, and the algorithm returns $\{1, 2\}$ with $x = (\tfrac13, -\tfrac43)$.
 4. It reaches $41/50 = 0.82$, and the bound is $0.75$.
 :::
 

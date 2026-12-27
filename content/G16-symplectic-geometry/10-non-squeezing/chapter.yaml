@@ -1,0 +1,5 @@
+title: Gromov's non-squeezing theorem
+budget: 40
+concepts: [non-squeezing-theorem, symplectic-embedding, symplectic-ball-packing, linking-argument]
+figures: [g16-nsqz-needle, g16-nsqz-cylinders, g16-nsqz-sphere-in-ball, g16-nsqz-radial, g16-nsqz-fourier, g16-nsqz-extension, g16-nsqz-linking, g16-nsqz-flow, g16-nsqz-packing]
+sources: [gromov1985, hoferzehnder1994, mcduffsalamon2004, mcduffsalamon2017, ekelandhofer1989, ekelandhofer1990, eliashberggromov1991, viterbo1992, mcduff1991b, mcduffpolterovich1994, biran1997, hutchings2011b, abbondandolo2013, allais2018, openai2026cc]

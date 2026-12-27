@@ -20,7 +20,7 @@ assert all(math.dist(p, q) > 2 * R + 0.05 for p, q in itertools.combinations(cen
 
 ALT = ("A row of five equal blue spheres above a gray parallelogram. A dashed line goes down from each sphere to a "
        "point of the parallelogram. The horizontal sides carry one arrow each, and the slanted sides carry two arrows "
-       "each. The points c and T and one sphere have names.")
+       "each. The point c, the parallelogram T and one sphere have names.")
 
 
 @figure("g16-jhol-fibers", size=(4.5, 2.4), alt=ALT)
