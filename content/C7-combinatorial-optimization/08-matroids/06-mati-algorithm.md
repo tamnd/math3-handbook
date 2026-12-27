@@ -11,7 +11,7 @@ Let $M_1$ and $M_2$ be matroids on $E$, and let $I$ be a common independent set.
 - the arc $y \to x$ if $I - y + x$ is independent in $M_1$;
 - the arc $x \to y$ if $I - y + x$ is independent in $M_2$.
 
-The *starts* are the elements $x \notin I$ for which $I + x$ is independent in $M_1$. The *ends* are the elements $x \notin I$ for which $I + x$ is independent in $M_2$. So a path from a start to an end goes in and out of $I$ by turns. The first and the last element are not in $I$.
+The *starts* are the elements $x \notin I$ for which $I + x$ is independent in $M_1$. The *ends* are the elements $x \notin I$ for which $I + x$ is independent in $M_2$. So a path from a start to an end goes in and out of $I$ by turns. The first and the last element are not in $I$. @fig:mati-exchange shows the graph for the opening example.
 
 ::: figure fig:mati-exchange {fig=c7-mati-exchange width=0.98}
 The exchange graph of $I = \{a, b, c, d\}$ in the opening graph. The upper row is $I$. (a) The arcs of the first matroid: these exchanges give a forest. (b) The arcs of the second matroid: these exchanges give different colors. The arcs in color are the path $g, d, f, a, e, b, h$. The start $g$ and the end $h$ are filled, and the other start is $i$.

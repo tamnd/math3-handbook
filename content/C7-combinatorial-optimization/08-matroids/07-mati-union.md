@@ -46,11 +46,11 @@ Let the trees exist. Each of them joins the $p$ classes, so it has at least $p -
 Conversely let the condition hold. The partitions into two classes show that $G$ is connected. Let $n = \lvert V \rvert$, so $r(E) = n - 1$ in the matroid of $G$. For $T \subseteq E$ take the components of $(V, T)$ as the classes, and let $p$ be their number. Then $r(T) = n - p$. No edge of $T$ joins two classes. So $\lvert E \setminus T \rvert \ge k(p - 1) = k(r(E) - r(T))$, and @cor:mati-pack-cover gives $k$ bases without a common element.
 :::
 
+@fig:mati-packing shows a graph with two such trees. The partition is a certificate, as the set $S$ was before: the partition into two boxes forbids three trees.
+
 ::: figure fig:mati-packing {fig=c7-mati-packing width=0.8}
 Two copies of $K_4$ joined by two edges. The solid edges and the dashed edges are two spanning trees, and they use all 14 edges. Three spanning trees without a common edge do not exist: only 2 edges run between the two boxes, and three trees need 3 such edges.
 :::
-
-The partition is a certificate, as the set $S$ was before. In @fig:mati-packing two trees exist, and the partition into two boxes forbids three trees.
 
 It is not enough to count all edges. Two copies of $K_5$ joined by a single edge have 10 vertices and 21 edges, and two spanning trees need only 18. But the single edge would be in both trees. The partition into the two copies shows this: $1 < 2 \cdot 1$. On the other hand, a graph with many edges in each cut always has many trees. If $G$ is $2k$-edge-connected, it has $k$ spanning trees without a common edge (@exr:mati-edge-connected).
 

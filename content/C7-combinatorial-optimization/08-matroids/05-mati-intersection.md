@@ -2,7 +2,7 @@
 title: The matroid intersection theorem
 ---
 
-Go back to the nine lanes, with the lane $f$ in the color 4. The program says that only four lanes fit. Split the edges into $S = \{a, b, c, e, h\}$ and the rest $T = \{d, f, g, i\}$. A set without cycles has at most $r_1(S) = 3$ edges in $S$, because $S$ joins only four villages. A set with different colors has at most $r_2(T) = 1$ edge in $T$. So a set that is good for both has at most $3 + 1 = 4$ edges. This small sum proves the maximum.
+Go back to the nine lanes, with the lane $f$ in the color 4. The program says that only four lanes fit. Split the edges into $S = \{a, b, c, e, h\}$ and the rest $T = \{d, f, g, i\}$. A set without cycles has at most $r_1(S) = 3$ edges in $S$, because $S$ joins only four villages. A set with different colors has at most $r_2(T) = 1$ edge in $T$. So a set that is good for both has at most $3 + 1 = 4$ edges. This small sum proves the maximum, and @fig:mati-certificate shows it.
 
 ## A bound that is always reached
 
@@ -18,7 +18,7 @@ $$ \max \{ \lvert I \rvert : I \text{ is independent in } M_1 \text{ and } M_2 \
 A certificate. The solid edges are $S = \{a, b, c, e, h\}$, and the dashed edges are all edges of the color 4. The solid edges leave three parts, so $r_1(S) = 6 - 3 = 3$. The dashed edges have one color, so $r_2(E \setminus S) = 1$. No tree with different colors exists, and four edges are the maximum.
 :::
 
-@fig:mati-certificate shows the example of the start. The proof removes one element in two ways, by deletion and by contraction, and it combines the two results with submodularity.
+The proof removes one element in two ways, by deletion and by contraction, and it combines the two results with submodularity.
 
 ::: proof
 The inequality $\le$ is @eq:mati-weak. We show by induction on $\lvert E \rvert$ that some common independent set and some $S$ have the same number. For $E = \emptyset$ both numbers are 0.

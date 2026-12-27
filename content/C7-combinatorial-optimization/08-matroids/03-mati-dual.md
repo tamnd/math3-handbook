@@ -36,13 +36,13 @@ An element that is in no base is a loop. An element that is in *each* base is a 
 
 ## Plane graphs
 
-For a plane graph the partner can be drawn. Recall the dual graph $G^*$ of a connected plane graph $G$ (@def:kur-dual): it has a vertex in each face of $G$, and for each edge $e$ of $G$ an edge $e^*$ that crosses $e$.
+For a plane graph the partner can be drawn. Recall the dual graph $G^*$ of a connected plane graph $G$ (@def:kur-dual): it has a vertex in each face of $G$, and for each edge $e$ of $G$ an edge $e^*$ that crosses $e$. @fig:mati-dual shows an example.
 
 ::: figure fig:mati-dual {fig=c7-mati-dual width=0.75}
 A plane graph (solid lines, round vertices) and its dual graph (dashed lines, square vertices, one of them outside). The thick solid edges are a spanning tree $T$. The thick dashed edges cross the edges that are not in $T$, and they form a spanning tree of the dual graph.
 :::
 
-In @fig:mati-dual the graph has 5 vertices, 7 edges and 4 faces. The spanning tree has 4 edges, and the 3 other edges are crossed by a spanning tree of the dual graph. No face is cut off, because $T$ has no cycle that could enclose it.
+The graph has 5 vertices, 7 edges and 4 faces. The spanning tree has 4 edges, and the 3 other edges are crossed by a spanning tree of the dual graph. No face is cut off, because $T$ has no cycle that could enclose it.
 
 ::: proposition prop:mati-planar-dual (The dual of a plane graph) {lean="none: needs the faces of plane drawings, which Mathlib does not have"}
 Let $G$ be a connected plane graph with the dual graph $G^*$. A set $T$ of edges is a spanning tree of $G$ if and only if the edges $e^*$ with $e \notin T$ form a spanning tree of $G^*$. So $M(G)^*$ is the matroid $M(G^*)$, with the name $e$ for $e^*$.

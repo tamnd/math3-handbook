@@ -34,11 +34,13 @@ So $\chi^I$ is optimal. The numbers $y_S$, together with $-w(e)$ as the factor o
 
 The sets with $y_S > 0$ form a chain $S_1 \subset S_2 \subset \dots$, one inside the next. Remember this. In Section 8.8 the chains make two matroids work together.
 
+@fig:mati-polytope shows the polytope for the graph of a triangle.
+
 ::: figure fig:mati-polytope {fig=c7-mati-polytope width=0.6}
 The matroid polytope of a triangle with the edges $a, b, c$. It is the unit cube without the corner $abc$, which the inequality $x_a + x_b + x_c \le 2$ cuts off. The seven corners are the forests. The face in color belongs to the spanning trees $ab$, $ac$, $bc$.
 :::
 
-@fig:mati-polytope shows the case of the triangle. The only inequalities that we need there are $x_e \le 1$ and $x(E) \le 2$, together with $x \ge 0$. The inequality for $\{a, b\}$ is the sum of two others. In general many of the $2^{\lvert E \rvert}$ inequalities are superfluous, but still exponentially many can be necessary. This does no harm, because the greedy algorithm optimizes over the polytope without a look at the list. By @thm:pldy-gls we can then also separate: for a given $x$ we can find a set with $x(S) > r(S)$, or learn that no such set exists, in polynomial time.
+For the triangle the only inequalities that we need are $x_e \le 1$ and $x(E) \le 2$, together with $x \ge 0$. The inequality for $\{a, b\}$ is the sum of two others. In general many of the $2^{\lvert E \rvert}$ inequalities are superfluous, but still exponentially many can be necessary. This does no harm, because the greedy algorithm optimizes over the polytope without a look at the list. By @thm:pldy-gls we can then also separate: for a given $x$ we can find a set with $x(S) > r(S)$, or learn that no such set exists, in polynomial time.
 
 ## Bases
 
