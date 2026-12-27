@@ -1,0 +1,11 @@
+key: cook1975
+type: inproceedings
+authors: [Stephen A. Cook]
+title: "Feasibly constructive proofs and the propositional calculus (Preliminary Version)"
+booktitle: Proceedings of the Seventh Annual ACM Symposium on Theory of Computing
+publisher: ACM
+year: 1975
+pages: 83-97
+doi: 10.1145/800116.803756
+open: false
+note: A theory of equations between functions in polynomial time, and its proofs as short proofs in propositional logic.
