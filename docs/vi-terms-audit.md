@@ -6394,6 +6394,12 @@ Words that need a choice:
 | ordinal analysis | phân tích số thứ tự |
 | collapse (of ordinals) | phép thu gọn. Phép co is the Mostowski collapse of F3 |
 | base theory | lý thuyết nền |
+| bound (noun) | cận; bị chặn is the adjective |
+| arithmetization; code | phép số học hóa; mã |
+| Rosser proof; disturbed (of a proof) | chứng minh Rosser; bị phá |
+| interpretation of a theory; to restrict quantifiers to a domain | phép diễn giải; giới hạn các lượng từ vào miền |
+| detour | đường vòng |
+| tactic; inductive family (computer proofs) | chiến thuật; họ quy nạp |
 | the planned volume F20 | cuốn sách dự kiến F20 |
 
 Terms that the plan homes, by chapter:

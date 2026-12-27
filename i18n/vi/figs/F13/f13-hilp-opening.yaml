@@ -1,0 +1,7 @@
+# The labels of figs/F13/f13-hilp-opening.py in Vietnamese.
+'sum with $S$': 'tổng với $S$'
+'sum with $0$': 'tổng với $0$'
+'$S$ on both sides': '$S$ ở hai vế'
+'chain': 'bắc cầu'
+alt:
+  f13-hilp-opening: "Một cây suy dẫn với kết luận SS0 + SS0 = SSSS0 ở dưới cùng. Quy tắc cuối cùng là quy tắc bắc cầu. Tiền đề bên trái của nó là SS0 + SS0 = S(SS0 + S0), một trường hợp riêng của quy tắc cho tổng với S. Tiền đề bên phải là S(SS0 + S0) = SSSS0, nhận được từ SS0 + S0 = SSS0 bằng cách đặt S ở hai vế. Đẳng thức này có được bằng quy tắc bắc cầu từ SS0 + S0 = S(SS0 + 0), một tổng với S, và từ S(SS0 + 0) = SSS0. Đẳng thức cuối này có được bằng cách đặt S ở hai vế của SS0 + 0 = SS0, một trường hợp riêng của quy tắc cho tổng với 0."

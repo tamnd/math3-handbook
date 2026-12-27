@@ -11,7 +11,7 @@ ALT = ("Two wide boxes, one above the other. The upper box is ideal mathematics:
        "lower box on the left is real statements, with finite objects that one can check. A path starts in the lower "
        "box, goes up into the upper box, runs to the right through it, and comes down to a real statement in the "
        "lower box. A second box at the lower right is a finitary proof of consistency. An arrow leads from it up to "
-       "the ideal mathematics, and it says that the system above is consistent.")
+       "the ideal mathematics, with the words: makes it safe.")
 
 
 @figure("f13-hilp-program", size=(WI, HI), alt=ALT)

@@ -1,0 +1,10 @@
+# The labels of figs/F13/f13-hilp-pra.py in Vietnamese.
+'function signs': 'ký hiệu hàm'
+'equations': 'đẳng thức'
+'induction': 'quy nạp'
+'sum': 'tổng'
+'product': 'tích'
+'power': 'lũy thừa'
+'$A$ without quantifiers': '$A$ không có lượng từ'
+alt:
+  f13-hilp-pra: "Ba tầng, tầng này ở trên tầng kia. Tầng dưới cùng có bốn khung: S, tức số kế tiếp; tổng; tích; lũy thừa. Các mũi tên dẫn từ S đến tổng, từ tổng đến tích và từ tích đến lũy thừa, vì mỗi hàm được định nghĩa từ hàm đứng trước nó. Tầng giữa có hai đẳng thức ở phía trên mỗi khung trong ba khung sau: x + 0 = x và x + S(y) = S(x + y); x nhân 0 = 0 và x nhân S(y) = x nhân y + x; x mũ 0 = S(0) và x mũ S(y) = x mũ y nhân x. Tầng trên cùng có quy tắc quy nạp: từ A(0) và A(x) kéo theo A(S(x)), suy ra A(x), với A không có lượng từ."

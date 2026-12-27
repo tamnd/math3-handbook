@@ -1,0 +1,6 @@
+# The labels of figs/F13/f13-hilp-speedup.py in Vietnamese.
+'proof in $\mathsf{PA}$ with $\mathrm{Con}_{\mathsf{PA}}$': 'chứng minh trong $\mathsf{PA}$ với $\mathrm{Con}_{\mathsf{PA}}$'
+'no proof in $\mathsf{PA}$': 'không có chứng minh trong $\mathsf{PA}$'
+'shortest proof in $\mathsf{PA}$': 'chứng minh ngắn nhất trong $\mathsf{PA}$'
+alt:
+  f13-hilp-speedup: "Một đường nằm ngang với các vạch cách đều nhau: 2 chỉ số 0, 2 chỉ số 1, 2 chỉ số 2, 2 chỉ số 3, 2 chỉ số 4, với các giá trị 1, 2, 4, 16 và 65536 ở dưới, rồi đến các dấu chấm, rồi đến vạch 2 chỉ số p. Một điểm đứng ngay sau vạch 2 chỉ số 4 là mã p của chứng minh trong PA với tiên đề Con của PA. Một dải tô màu phủ đường này từ đầu bên trái đến vạch 2 chỉ số p: ở đây không có mã nào của một chứng minh trong PA. Một mũi tên chỉ sang bên phải vạch này, nơi có chứng minh ngắn nhất trong PA."

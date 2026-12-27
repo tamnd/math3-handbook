@@ -1,0 +1,9 @@
+# The labels of figs/F13/f13-hilp-second.py in Vietnamese.
+'third condition': 'điều kiện thứ ba'
+'equivalence for $G$': 'tương đương cho $G$'
+'turned around': 'lấy phản đảo'
+'by the upper box': 'theo khung trên'
+'first condition': 'điều kiện thứ nhất'
+'$T$ is not consistent': '$T$ mâu thuẫn'
+alt:
+  f13-hilp-second: "Hai khung, khung này ở trên khung kia. Khung trên là PRA. Ở bên trái của nó là Box G. Một mũi tên đi lên từ Box G đến Box Box G, với dòng chữ “điều kiện thứ ba”. Một mũi tên khác đi xuống Box của (Box G kéo theo mâu thuẫn), với dòng chữ “tương đương cho G”. Từ mỗi công thức trong hai công thức này có một mũi tên dẫn đến Box của mâu thuẫn. Một mũi tên với dòng chữ “lấy phản đảo” dẫn đến công thức Con kéo theo G. Khung dưới là T, với giả thiết rằng T chứng minh Con. Khung này có Con, rồi G, rồi phủ định của G, với một mũi tên từ mỗi công thức đến công thức tiếp theo, và ở cuối là dòng chữ “T mâu thuẫn”."

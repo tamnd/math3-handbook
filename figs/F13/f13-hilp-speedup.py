@@ -11,7 +11,7 @@ assert T == [1, 2, 4, 16, 65536]
 
 HI = 1.45
 ALT = ("A horizontal line with marks at equal distances: 2 sub 0, 2 sub 1, 2 sub 2, 2 sub 3, 2 sub 4, with the values 1, "
-       "2, 4, 16 and 65536 under them, then dots, then the mark 2 sub p. A dot near the left end, after 2 sub 4, is "
+       "2, 4, 16 and 65536 under them, then dots, then the mark 2 sub p. A dot just after the mark 2 sub 4 is "
        "the code p of the proof in PA with the axiom Con of PA. A tinted band covers the line from the left end to "
        "the mark 2 sub p: here is no code of a proof in PA. An arrow points to the right of this mark, where the "
        "shortest proof in PA is.")
