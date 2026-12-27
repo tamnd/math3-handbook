@@ -56,7 +56,7 @@ Let $E = \{a, b, c\}$, and take three partition matroids. The first allows at mo
 The dual solution contains the split of the weights that we saw at the start.
 
 ::: theorem thm:mati-weight-splitting (Frank: weight splitting) {lean="none: not in Mathlib; checked by the Go tests"}
-Let $M_1$ and $M_2$ be matroids on $E$ with a common base, and let $w$ be a real weight for each element. A common base $B$ is a heaviest common base if and only if there are weights $w_1$ and $w_2$ with $w = w_1 + w_2$ such that $B$ is a heaviest base of $M_1$ for $w_1$ and a heaviest base of $M_2$ for $w_2$. The pair $(w_1, w_2)$ is called a **weight splitting**. If $w$ has integer values, then $w_1$ and $w_2$ can be chosen with integer values.
+Let $M_1$ and $M_2$ be matroids on $E$ with a common base, and let $w$ be a real weight for each element. A pair of weights $w_1$, $w_2$ with $w_1 + w_2 = w$ is called a **weight splitting**. A common base $B$ is a heaviest common base if and only if there is a weight splitting with this property: $B$ is a heaviest base of $M_1$ for $w_1$ and a heaviest base of $M_2$ for $w_2$. If $w$ has integer values, then $w_1$ and $w_2$ can be chosen with integer values.
 :::
 
 ::: proof
