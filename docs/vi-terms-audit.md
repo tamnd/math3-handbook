@@ -5052,6 +5052,8 @@ Words that need a choice:
 | conversation; honest prover; prover that cheats | cuộc trao đổi; bên chứng minh trung thực; bên chứng minh gian dối |
 | popular letter; idle step; polylogarithmic | chữ cái phổ biến; bước nghỉ; đa lôgarit |
 | local test; local decoding; spoiled variable | phép kiểm tra cục bộ; giải mã cục bộ; biến hỏng |
+| tour (travelling salesman); closed walk; terminal | lộ trình; hành trình khép kín; đỉnh đầu cuối |
+| semidefinite program; 2-to-2 game | bài toán quy hoạch nửa xác định; trò chơi hai đối hai |
 
 Terms that the plan homes, by chapter:
 
