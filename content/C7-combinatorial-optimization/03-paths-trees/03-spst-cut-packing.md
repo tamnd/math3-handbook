@@ -45,10 +45,10 @@ The cuts are the dual solutions of a program with many constraints:
 $$ \min cx \quad \text{subject to} \quad x \ge 0, \quad x(\delta^+(U)) \ge 1 \ \text{ for each } U \text{ with } s \in U, \ t \notin U . $$ {#eq:spst-cut-program}
 A dual solution gives each set a weight $y_U \ge 0$, such that the weights of the cuts through each arc $a$ have a sum of at most $c(a)$. The objective is $\sum_U y_U$. So @thm:spst-cut-packing says that for nonnegative integer costs both programs have optimal solutions with integers, and that a path is one of them. For nonnegative real costs we take the different values $0 = d_0 < d_1 < \dots < d_r = \delta(s, t)$ among the numbers $\min(\delta(s, v), \delta(s, t))$. The set $\{v : \delta(s, v) < d_j\}$ gets the weight $d_j - d_{j-1}$, and the count in the proof becomes a sum of lengths. If $t$ is not reachable, then the set of all reachable vertices has an empty cut. The empty cut fits any number of times, and the program @eq:spst-cut-program is infeasible.
 
-Compare this with the potentials. If $\pi$ is feasible and $\pi(s) = 0$, then the sets $\{v : \pi(v) < i\}$ for $i = 1, \dots, \pi(t)$ are such cuts. So a potential is a packing in a compressed form: $n$ numbers instead of up to $\delta(s, t)$ sets. For costs that can be negative only the potential is left.
+Compare this with the potentials. If the feasible potential $\pi$ has integer values and $\pi(s) = 0$, then the sets $\{v : \pi(v) < i\}$ for $i = 1, \dots, \pi(t)$ are such cuts. So a potential is a packing in a compressed form: $n$ numbers instead of up to $\delta(s, t)$ sets. For costs that can be negative only the potential is left.
 
 ::: check chk:spst-cut-packing
 1. Find 9 cuts between A and E on the map that fit into the lengths.
 2. All lengths are halved. How many cuts between A and G fit now? What is the largest sum of real weights?
-3. Why does the theorem need $t \ne s$? What does the formula with $U_i$ give for $t = s$?
+3. Which cuts do you get from the potential with the values $0, 3, 6, 11, 7, 9, 15, 3$ for A to H? How often does each appear?
 :::

@@ -62,6 +62,23 @@ Kruskal's algorithm on the map and its dual solution. Left: the edges of the che
 Here is the whole algorithm. The two sides of an edge that joins two components pay its cost back, and the new set gets it. A single vertex has the factor 0, so the program does not store it.
 
 ```go file=examples/C7/paths/trees.go region=dual
+for _, i := range order {
+    e := edges[i]
+    if &comp[e.U][0] == &comp[e.V][0] {
+        continue // both ends are in the same component
+    }
+    for _, v := range []int{e.U, e.V} { // the two sets below the new one get their final numbers
+        if at[v] >= 0 {
+            t.Sets[at[v]].Times -= e.Cost
+        }
+    }
+    set := append(append([]int{}, comp[e.U]...), comp[e.V]...)
+    sort.Ints(set)
+    for _, v := range set {
+        comp[v], at[v] = set, len(t.Sets)
+    }
+    t.Edges, t.Sets = append(t.Edges, i), append(t.Sets, Cut{set, e.Cost})
+}
 ```
 
 ::: pitfall pit:spst-tree-box (Bounds for single edges are not enough)

@@ -25,7 +25,7 @@ $$ d_0(s) = 0, \quad d_0(v) = \infty \ (v \ne s), \quad d_k(w) = \min_{a = (v, w
 
 ::: theorem thm:spst-karp (Karp) {lean="none: Mathlib has no minimum mean cycle; checked by the Go tests"}
 Let $D$ have $n$ vertices and $m$ arcs, let all vertices be reachable from $s$, and let $D$ have a cycle. Then
-$$ \mu^* = \min_{v : \, d_n(v) < \infty} \ \max_{\substack{0 \le k \le n - 1 \\ d_k(v) < \infty}} \ \frac{d_n(v) - d_k(v)}{n - k} . $$ {#eq:spst-karp}
+$$ \mu^* = \min_{v : \, d_n(v) < \infty} \ \max_{0 \le k < n, \ d_k(v) < \infty} \ \frac{d_n(v) - d_k(v)}{n - k} . $$ {#eq:spst-karp}
 If the minimum is attained at $v$, and $W$ is a walk with $n$ arcs and the cost $d_n(v)$ from $s$ to $v$, then $W$ contains a cycle, and *each* cycle on $W$ has the mean $\mu^*$. The table and the minimum take $O(nm)$ steps.
 :::
 
@@ -52,6 +52,21 @@ The maximum runs over finite entries $d_k(v)$ only, and the minimum over the ver
 What if not every vertex is reachable from one vertex? Then add a new vertex $q$ and an arc of cost 0 from $q$ to each vertex. This creates no cycle. In the new digraph, with $n + 1$ vertices, the walks from $q$ with $k + 1$ arcs are the walks of $D$ with $k$ arcs that start anywhere. For $v \ne q$ we have $d_0(v) = \infty$ in the new table. So @eq:spst-karp holds again for $D$, with $d_0(v) = 0$ for *each* vertex $v$. The program does it in this way, and it compares the quotients without fractions.
 
 ```go file=examples/C7/paths/karp.go region=karp
+end, num, den := -1, 0, 1 // the best quotient so far is num/den, at the vertex end
+for v := range n {
+    if cost[n][v] == None {
+        continue
+    }
+    p, q := cost[n][v]-cost[0][v], n // the largest quotient at v, over k = 0, …, n−1
+    for k := 1; k < n; k++ {
+        if cost[k][v] != None && (cost[n][v]-cost[k][v])*q > p*(n-k) {
+            p, q = cost[n][v]-cost[k][v], n-k
+        }
+    }
+    if end < 0 || p*den < num*q {
+        end, num, den = v, p, q
+    }
+}
 ```
 
 ::: check chk:spst-mean-cycle
