@@ -54,7 +54,7 @@ We write the case $k = 1$. More arguments change nothing.
 
 This proves @thm:indt-system-t-pa, which F7 stated without a proof. There, "provably total" was said with a formula $\varphi(\vec{x}, y)$ of $\Sigma_1$ form that defines the graph of $f$. This is the same notion. If $\mathsf{PA}$ proves that a program $e$ halts on each input, then $\exists s \, (\mathrm{Run}(\bar{e}, x, s) \wedge U(s) = y)$ is such a formula. Conversely let $\varphi(x, y)$ be $\exists z \, \theta(x, y, z)$. A program that searches for a pair $\langle y, z \rangle$ with $\theta$ and gives out $y$ computes $f$, and @lem:ptot-search shows that $\mathsf{PA}$ proves its totality.
 
-Together with @thm:ptot-classification we now have four descriptions of one class of functions (@fig:dial-system-t). By @cor:ptot-epsilon the function $F_{\varepsilon_0}$ has no term in System T, and the same holds for the length of Goodstein sequences by @thm:indp-goodstein.
+Together with @thm:ptot-classification we now have four descriptions of one class of functions (@fig:dial-system-t). By @cor:ptot-epsilon the function $F_{\varepsilon_0}$ has no term in System T.
 
 ::: figure fig:dial-system-t {fig=f13-dial-system-t width=0.95}
 Four descriptions of the same functions: total by a proof in $\mathsf{PA}$, total by a proof in $\mathsf{HA}$, given by a closed term of System T, and computable in a time bounded by a function $F_\alpha$ with $\alpha < \varepsilon_0$. Each arrow names the theorem that leads from one to the next.
@@ -72,7 +72,7 @@ By @thm:indt-system-t-sn some sequence of steps leads from $a$ to a numeral. A p
 For the second one suppose that $\mathsf{PA}$ proves the sentence. Consider the function $h$ with $h(n) = v + 1$, if $n$ is the code of a closed term $t$ of type $\mathbb{N} \to \mathbb{N}$ and $v$ is the value of $t \, \underline{n}$, and $h(n) = 0$ if $n$ is no such code. The program for $h$ searches for a sequence of steps from $t \, \underline{n}$ to a numeral. By our assumption and @lem:ptot-search $\mathsf{PA}$ proves that it halts on each input. By @thm:dial-system-t there is a closed term $t$ for $h$. Let $m$ be its code. Then $t \, \underline{m}$ has the value $h(m)$, and by the definition of $h$ this value plus 1 is $h(m)$. This is a contradiction.
 :::
 
-So this is one more true sentence of the form $\forall \exists$ that $\mathsf{PA}$ does not prove, as in Chapter 6. The proof that all terms have values needs all formulas $C_\sigma$ at once, or an ordinal like $\varepsilon_0$.
+So this is one more true sentence of the form $\forall \exists$ that $\mathsf{PA}$ does not prove. The proof that all terms have values needs all formulas $C_\sigma$ at once, or an ordinal like $\varepsilon_0$.
 
 ## Beyond arithmetic
 
