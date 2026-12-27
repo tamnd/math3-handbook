@@ -54,6 +54,8 @@ Let $n \ge 1$.
 3. $\mathsf{PA}$ proves $\mathrm{Con}_{\mathsf{I}\Sigma_n}$ for each $n$. It does not prove the one sentence "for all $n$, $\mathsf{I}\Sigma_n$ is consistent".
 :::
 
+@fig:frag-consistency shows the plan of the proof.
+
 ::: figure fig:frag-consistency {fig=f13-frag-consistency width=1.0}
 How one level sees the one below. On the left a proof of $0 = 1$ in the lower theory loses its free cuts. On the right the higher theory reads the result from the top down with one truth formula, and it has the induction for this.
 :::

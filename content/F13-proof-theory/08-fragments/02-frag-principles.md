@@ -70,7 +70,7 @@ For $n = 0$ the words $\Sigma$ and $\Pi$ mean the same, and steps 1 and 2 suffic
 Step 4 leads to the third principle. Suppose that for each $x \le a$ there is a $y$ with $A(x, y)$. The numbers $x \le a$ are finitely many. Choose a $y$ for each of them, and let $w$ be the largest one. Then for each $x \le a$ there is a $y \le w$. So a quantifier without a bound gets a bound, and one number $w$ replaces many numbers. @fig:frag-collection shows this.
 
 ::: figure fig:frag-collection {fig=f13-frag-collection width=0.95}
-Seven numbers $x$ with one witness $y$ above each. The line at the height $w = 9$ is above all of them. After collection the search for each $y$ can stop at this line.
+Seven numbers $x$ with one witness $y$ above each. The line at the height $w = 9$ goes through the highest one, and no other point is above it. After collection the search for each $y$ can stop at this line.
 :::
 
 ::: definition def:frag-collection (Collection) {lean="none: Mathlib has no fragments of arithmetic"}

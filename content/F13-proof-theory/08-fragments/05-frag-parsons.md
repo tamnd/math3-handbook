@@ -26,7 +26,7 @@ $$ h(0, v) = v , \qquad h(S(y), v) = g(y, h(y, v)) = h(y, v) + h(y, v) . $$ {#eq
 In the cut, line 6 delivers the number 1, and line 4 takes it in. For $x = 5$ the values of $h(0, 1), \dots, h(5, 1)$ are 1, 2, 4, 8, 16, 32. So $h(x, 1) = 2^x$.
 :::
 
-Look at the last three rules. A cut becomes a composition of functions, and an induction becomes a primitive recursion. These are the two ways to make new primitive recursive functions. This is the idea of the **witnessing method**: follow a derivation from the top down, and carry a function that finds the witnesses of each sequent.
+Look at the last three rules. A cut becomes a composition of functions, and an induction becomes a primitive recursion. These are the two ways to make new primitive recursive functions. This is the idea of the **witnessing method**: follow a derivation from the top down, and carry a function that finds the witnesses of each sequent. @fig:frag-witness shows the numbers that flow through our example.
 
 ::: figure fig:frag-witness {fig=f13-frag-witness width=1.0}
 The derivation of @ex:frag-witness-power as a flow of numbers. Each box is one sequent. Numbers enter a box on the left, for its formula with $\forall$, and leave it on the right as witnesses. The box of the induction contains the step box and uses it again and again.

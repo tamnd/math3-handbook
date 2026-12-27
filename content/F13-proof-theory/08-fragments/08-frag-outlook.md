@@ -37,7 +37,7 @@ Now let $n = 0$. The sentence that $2^x$ exists for all $x$ is $\Pi_2$. $\mathsf
 @fig:frag-map has the theories of arithmetic of Chapters 1, 4 and 8.
 
 ::: figure fig:frag-map {fig=f13-frag-map width=1.0}
-The theories of arithmetic from weak to strong. For each one the figure says which functions it proves total. A line on the right side tells which theory proves the consistency of which other one.
+The theories of arithmetic, the strongest one at the top. For each one the figure says which functions it proves total. In the shaded band these are the same. An arrow on the right side leads from a theory to one that it proves consistent.
 :::
 
 Three things on this map are worth remembering. The way from $\mathsf{PRA}$ to $\mathsf{B}\Sigma_2$ costs nothing for sentences $\forall x \, \exists y \, B$. Each step from $\mathsf{I}\Sigma_n$ to $\mathsf{I}\Sigma_{n + 1}$ costs an exponential of ordinals and gives a proof of consistency. And $\mathsf{PA}$ is not a last step but the union of all steps.

@@ -27,8 +27,10 @@ For $n = 1$ the codes below $e_0 = \omega$ are the numbers, and we get the primi
 - $F_{\omega^\omega}$ is not provably total in $\mathsf{I}\Sigma_2$, since $\omega^\omega = e_1$. It is in $\mathsf{I}\Sigma_3$, since $\omega^\omega < e_2$.
 :::
 
+@fig:frag-functions shows the whole picture.
+
 ::: figure fig:frag-functions {fig=f13-frag-functions width=1.0}
-The fast-growing hierarchy, cut at the towers. Each box holds the functions that the theory beside it proves total. The function whose index is the tower at the border belongs to the next box.
+The fast-growing hierarchy, cut at the towers. Each box holds the functions that the theory beside it proves total and the theory below it does not. The function whose index is the tower at the border belongs to the next box.
 :::
 
 ## Induction with a better height
