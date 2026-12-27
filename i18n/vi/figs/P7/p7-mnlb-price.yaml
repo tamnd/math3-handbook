@@ -1,3 +1,3 @@
 # The alt text of figs/P7/p7-mnlb-price.py in Vietnamese.
 alt:
-  p7-mnlb-price: "Ba đường đi xuống trên các trục logarit, với n từ 10 đến một triệu. Đường nét đứt của trung bình mẫu giảm nhanh nhất và kết thúc ở 0.000001. Đường cong liền nét của ước lượng hạch bắt đầu thấp hơn, gần 0.02, nhưng giảm chậm hơn. Nó cắt đường nét đứt gần n = 1000 và ở cuối cao gấp 5 lần đường đó. Đường chấm nằm phía trên nó và gần như song song với nó ở bên phải."
+  p7-mnlb-price: "Ba đường đi xuống trên các trục lôgarit, với n từ 10 đến một triệu. Đường nét đứt của trung bình mẫu giảm nhanh nhất và kết thúc ở 0.000001. Đường cong liền nét của ước lượng hạch bắt đầu thấp hơn, gần 0.02, nhưng giảm chậm hơn. Nó cắt đường nét đứt gần n = 1000 và ở cuối cao gấp 5 lần đường đó. Đường chấm nằm phía trên nó và gần như song song với nó ở bên phải."

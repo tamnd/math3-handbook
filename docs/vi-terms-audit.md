@@ -5400,12 +5400,12 @@ Words that need a choice:
 | kernel (of a density estimate, of a U-statistic, of a conditional law) | hạch in all three, as in P2 and P3 |
 | bandwidth; curve estimate; density; regression function | độ rộng băng; ước lượng đường cong; mật độ; hàm hồi quy |
 | hypercube; word; reduction to a test | siêu lập phương; từ; quy về một kiểm định |
-| adaptive; oracle; threshold | thích nghi; oracle, kept with the words giá trị lý tưởng at its first use; ngưỡng |
+| adaptive; oracle; threshold | thích nghi; oracle, kept with the words người mách nước lý tưởng at its first use; ngưỡng |
 | multiple testing; discovery; false discovery; true null | kiểm định bội; phát hiện; phát hiện sai; giả thuyết H_0 đúng. The words giả thuyết không đúng are not used, since they also mean a hypothesis that is false |
 | step-up; step-down; positive dependence | bước lên; bước xuống; phụ thuộc dương |
 | contiguous; near parameter; local parameter; local alternative | liền kề; tham số gần; tham số địa phương; giả thuyết đối địa phương. Kề nhau stays for vertices |
 | experiment; limit experiment; Gaussian shift | thí nghiệm; thí nghiệm giới hạn; phép dịch chuyển Gauss |
-| differentiable in quadratic mean; log-likelihood ratio | khả vi theo trung bình bình phương; logarit của tỉ số hợp lý |
+| differentiable in quadratic mean; log-likelihood ratio | khả vi theo trung bình bình phương; lôgarit của tỉ số hợp lý |
 | regular; superefficient; efficient; efficiency | chính quy; siêu hiệu quả; hiệu quả; tính hiệu quả |
 | bowl-shaped; symmetric convex set | hình bát; tập lồi đối xứng |
 | stated without proof; open; preprint, not refereed | được phát biểu mà không chứng minh; mở; bản thảo, chưa qua phản biện |
@@ -5446,6 +5446,10 @@ Words that need a choice:
 | maximal inequality; ends of a bracket; truncation | bất đẳng thức cực đại; hai đầu của ngoặc; phép cắt cụt, as in P3 |
 | shell (of a peeling argument); separated maximum | lớp vỏ; cực đại tách biệt |
 | differentiable tangentially to a subspace | khả vi theo phương tiếp xúc với một không gian con |
+| mean integrated squared error; bump, hollow; tent function | sai số bình phương tích phân trung bình; bướu, chỗ trũng; hàm hình lều |
+| sequence model; soft threshold, hard threshold; median of means | mô hình dãy; ngưỡng mềm, ngưỡng cứng; trung vị của các trung bình |
+| oracle, a person who gives hints; contraction (of a divergence) | người mách nước lý tưởng; sự co |
+| privacy level; private answer, public answer; histogram | mức riêng tư; câu trả lời riêng tư, câu trả lời công khai; biểu đồ tần số ghép nhóm |
 
 Terms that the plan homes, by chapter:
 
