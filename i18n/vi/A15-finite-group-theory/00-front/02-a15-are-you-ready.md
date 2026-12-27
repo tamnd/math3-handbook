@@ -12,7 +12,7 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 
 ## Nhóm và tác động
 
-1. $D_6$ là nhóm gồm 12 phép đối xứng của một hình lục giác đều, và nó tác động trên các đỉnh $0, 1, \dots, 5$. Hãy tìm nhóm con ổn định của đỉnh 0 và kiểm tra cấp của nó bằng định lý quỹ đạo và nhóm con ổn định. Làm sao có được nhóm con ổn định của đỉnh 1 từ nhóm con ấy? Đỉnh nào khác có cùng nhóm con ổn định với 0?
+1. $D_6$ là nhóm gồm 12 phép đối xứng của một hình lục giác đều, và nó tác động trên các đỉnh $0, 1, \dots, 5$. Hãy tìm nhóm con ổn định của đỉnh 0 và kiểm tra cấp của nó bằng định lý quỹ đạo-nhóm con ổn định. Làm sao có được nhóm con ổn định của đỉnh 1 từ nhóm con ấy? Đỉnh nào khác có cùng nhóm con ổn định với 0?
 2. $S_4$ có bao nhiêu 3-nhóm con Sylow và bao nhiêu 2-nhóm con Sylow? Hãy tìm giao của mọi 2-nhóm con Sylow của nó.
 3. Hãy chứng minh rằng không có nhóm đơn nào có cấp 30.
 4. Cho $N$ là một nhóm con chuẩn tắc của một nhóm hữu hạn $G$, và cho $P$ là một $p$-nhóm con Sylow của $N$. Hãy chứng minh rằng $G = N\,N_G(P)$. Hãy kiểm tra các cấp với $G = S_4$, $N = A_4$ và $p = 3$.

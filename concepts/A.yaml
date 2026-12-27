@@ -8805,3 +8805,73 @@
     en: [theorems of Jordan on primitive groups]
   home: A15/01-permutation-groups/08-prim-jordan
   prerequisites: [primitive-permutation-group, alternating-group]
+- id: three-subgroups-lemma
+  term:
+    en: three subgroups lemma
+  forms:
+    en: [three subgroups lemmas]
+  home: A15/02-p-groups/02-pgrp-commutators
+  prerequisites: [commutator]
+- id: frattini-subgroup
+  term:
+    en: Frattini subgroup
+  forms:
+    en: [Frattini subgroups]
+  home: A15/02-p-groups/03-pgrp-frattini
+  prerequisites: [subgroup]
+- id: burnside-basis-theorem
+  term:
+    en: Burnside basis theorem
+  forms:
+    en: [Burnside basis theorems]
+  home: A15/02-p-groups/03-pgrp-frattini
+  prerequisites: [frattini-subgroup, p-group]
+- id: thompson-subgroup
+  term:
+    en: Thompson subgroup
+  forms:
+    en: [Thompson subgroups]
+  home: A15/02-p-groups/04-pgrp-abelian
+  prerequisites: [p-group, abelian-group]
+- id: generalized-quaternion-group
+  term:
+    en: generalized quaternion group
+  forms:
+    en: [generalized quaternion groups]
+  home: A15/02-p-groups/05-pgrp-cyclic
+  prerequisites: [quaternion-group, cyclic-group]
+- id: semidihedral-group
+  term:
+    en: semidihedral group
+  forms:
+    en: [semidihedral groups]
+  home: A15/02-p-groups/05-pgrp-cyclic
+  prerequisites: [dihedral-group, cyclic-group]
+- id: central-product
+  term:
+    en: central product
+  forms:
+    en: [central products]
+  home: A15/02-p-groups/06-pgrp-extraspecial
+  prerequisites: [direct-product, center-of-group]
+- id: extraspecial-group
+  term:
+    en: extraspecial group
+  forms:
+    en: [extraspecial groups]
+  home: A15/02-p-groups/06-pgrp-extraspecial
+  prerequisites: [p-group, center-of-group, commutator-subgroup]
+- id: p-group-of-maximal-class
+  term:
+    en: p-group of maximal class
+  forms:
+    en: [$p$-group of maximal class, p-groups of maximal class]
+  home: A15/02-p-groups/08-pgrp-maximal-class
+  prerequisites: [p-group, lower-central-series]
+- id: coclass
+  term:
+    en: coclass
+  forms:
+    en: [coclasses]
+  home: A15/02-p-groups/08-pgrp-maximal-class
+  prerequisites: [p-group, lower-central-series]
