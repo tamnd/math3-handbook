@@ -12,7 +12,7 @@ The [[continuum-hypothesis|continuum hypothesis]] says $2^{\aleph_0} = \aleph_1$
 Assume $2^{\aleph_0} = \aleph_1$. Let $\mathcal{L}$ be a countable language, let $\mathfrak{M} \equiv \mathfrak{N}$ be $\mathcal{L}$-structures with at most $2^{\aleph_0}$ elements, and let $U$ be a nonprincipal ultrafilter on $\mathbb{N}$. Then $\mathfrak{M}^{\mathbb{N}} / U \cong \mathfrak{N}^{\mathbb{N}} / U$.
 :::
 
-Both ultrapowers have $\aleph_1$ elements. So we can list the elements of both in sequences of length $\omega_1$, and treat them one after the other. At each step only countably many elements are treated, and then @thm:ulpr-countable-saturation finds a partner for the next one (@fig:ulpr-back-forth).
+If the two structures are infinite, both ultrapowers have $\aleph_1$ elements. So we can list the elements of both in sequences of length $\omega_1$, and treat them one after the other. At each step only countably many elements are treated, and then @thm:ulpr-countable-saturation finds a partner for the next one (@fig:ulpr-back-forth).
 
 ::: figure fig:ulpr-back-forth {fig=f8-ulpr-back-forth width=0.9}
 One step of the construction. The map $f_\alpha$ joins a countable set in the left ultrapower to a countable set in the right one. First the element $m_\alpha$ gets a partner on the right, then the element $n_\alpha$ gets a partner on the left. The picture shows one of $\omega_1$ steps, and four pairs of a map that has countably many.

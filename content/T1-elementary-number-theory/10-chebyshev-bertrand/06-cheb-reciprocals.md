@@ -4,7 +4,7 @@ title: The sum of the reciprocals of the primes
 
 The squares are rare among the integers, and $\sum 1/n^2$ converges. The primes are much more frequent. In 1737 Euler showed that the sum of $1/p$ over the primes is infinite, and wrote that it behaves like the logarithm of $\sum 1/n$ [@euler1737]. The proof below follows his idea with an explicit bound.
 
-::: proposition prop:cheb-reciprocals (Euler's divergence) {lean="none: this library has the divergence of the sum of the reciprocals of the primes, but not the lower bound log log x minus 1"}
+::: proposition prop:cheb-reciprocals (Euler's divergence)
 For every real $x \geq 2$,
 $$
 \sum_{p \leq x} \frac{1}{p} > \log \log x - 1 .
@@ -26,6 +26,9 @@ $$
 \log \log x < \log P(x) = \sum_{p \leq x} -\log\Big(1 - \frac1p\Big) \leq \sum_{p \leq x} \frac1p + \sum_{p \leq x} \frac{1}{p^2} .
 $$
 The last sum is less than $\sum_{n \geq 2} \frac{1}{n(n - 1)} = 1$, which proves the bound.
+:::
+
+::: lean prop:cheb-reciprocals
 :::
 
 @fig:cheb-reciprocals compares the sum with $\log \log x$. The difference settles quickly. It is $0.342$ at $x = 10$, $0.276$ at $x = 100$ and $0.2615$ at $x = 10^6$.

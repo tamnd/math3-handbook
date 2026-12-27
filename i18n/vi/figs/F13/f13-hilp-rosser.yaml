@@ -1,0 +1,10 @@
+# The labels of figs/F13/f13-hilp-rosser.py in Vietnamese.
+'any $A$': '$A$ bất kỳ'
+'$A$ is $0 = 1$': '$A$ là $0 = 1$'
+'stop': 'dừng'
+'$A$ has a': '$A$ có một'
+'Rosser proof': 'chứng minh Rosser'
+'$0 = 1$ has no': '$0 = 1$ không có'
+'$\mathsf{PA}$ checks: no proof of $0 = 1$': '$\mathsf{PA}$ kiểm tra: không có chứng minh của $0 = 1$'
+alt:
+  f13-hilp-rosser: "Hai hàng, mỗi hàng tám ô, mỗi ô là một chứng minh có thể có, với các mã 0, 1, 2, 3, v.v. ở phía trên các ô. Ở hàng trên, ô có mã 4 được tô đậm và mang chữ A. Một mũi tên chạy dọc theo hàng và dừng ở đó: A có một chứng minh Rosser. Ở hàng dưới, A là đẳng thức 0 = 1. Ô có mã k có một chứng minh của phủ định của A, và mũi tên dừng ở đó. Các ô đứng trước nó có dấu gạch chéo: PA kiểm tra rằng chúng không phải là chứng minh của 0 = 1. Vậy 0 = 1 không có chứng minh Rosser."

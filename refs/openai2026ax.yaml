@@ -1,0 +1,11 @@
+key: openai2026ax
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "Hardness of finding large independent sets in three-colorable graphs"
+series: "Preprint of September 24, 2026"
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Hardness-of-finding-large-independent-sets-in-three-colorable-graphs-September-24-2026/Hardness-of-finding-large-independent-sets-in-three-colorable-graphs-September-24-2026.pdf
+open: true
+note: "Claims that it is NP-hard to distinguish 3-colourable graphs from graphs without large independent sets. Not refereed."

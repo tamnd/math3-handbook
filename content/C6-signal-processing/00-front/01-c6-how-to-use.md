@@ -59,7 +59,7 @@ Each chapter has the same parts.
 
 A few theorems are stated without proof, because their proofs need more than this book can hold. Landau's theorem on the density of samples in Chapter 2, Hudson's theorem on the Wigner distribution in Chapter 6 and the result on random rows of the Fourier matrix in Chapter 10 are among them. The text marks each of these theorems and says where to find its proof.
 
-Lean is a computer program that checks every step of a proof, and F1, Chapter 12 teaches how to read it. The Lean library Mathlib has the discrete Fourier transform, Fourier series in $L^2$, Plancherel's theorem on the line, the Poisson summation formula and Gaussian measures. Our search of the library at the end of 2026 found no sampling theorem, no wavelet and no restricted isometry. So the Lean exercises of this book work with the sums, the inequalities and the linear algebra inside the proofs.
+Lean is a computer program that checks every step of a proof, and F1 teaches how to read it, from Section 1.6 on. A box with the name "In Lean" gives the Lean name of the statement above it and the statement as Lean reads it, and you can skip it. The Lean library Mathlib has the discrete Fourier transform, Fourier series in $L^2$, Plancherel's theorem on the line, the Poisson summation formula and Gaussian measures. Our search of the library at the end of 2026 found no sampling theorem, no wavelet and no restricted isometry. So the Lean exercises of this book work with the sums, the inequalities and the linear algebra inside the proofs.
 
 ## How to read
 

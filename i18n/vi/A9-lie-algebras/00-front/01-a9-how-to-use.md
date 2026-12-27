@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/A9-lie-algebras/00-front/01-a9-how-to-use.md
-source_hash: "9a0ee554"
+source_hash: "86bc0006"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Mỗi chương có cùng các phần.
 
 Một vài định lý được phát biểu không có chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Trong số đó có các định lý Levi và Ado trong Chương 5, tính liên hợp của các đại số con Cartan trong Chương 6 và định lý Serre trong Chương 9. Văn bản đánh dấu từng định lý như vậy, nói nơi tìm chứng minh của nó, và kiểm tra nó trên các đại số của cuốn sách.
 
-Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh, và F1, Chương 12 dạy cách đọc Lean. Thư viện của bộ sách có một module cho mỗi chương của cuốn sách này. Thư viện Lean Mathlib có đại số Lie, các định lý Engel và Lie, dạng Killing, hệ nghiệm và nhóm Weyl. Nó không có định lý Weyl về tính hoàn toàn khả quy, không có định lý PBW và không có công thức đặc trưng Weyl, nên các kết quả này chưa có chứng minh Lean.
+Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh, và F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6. Một khung mang tên “Trong Lean” cho biết tên trong Lean của phát biểu ở phía trên nó và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua khung này. Thư viện của bộ sách có một module cho mỗi chương của cuốn sách này. Thư viện Lean Mathlib có đại số Lie, các định lý Engel và Lie, dạng Killing, hệ nghiệm và nhóm Weyl. Nó không có định lý Weyl về tính hoàn toàn khả quy, không có định lý PBW và không có công thức đặc trưng Weyl, nên các kết quả này chưa có chứng minh Lean.
 
 ## Cách đọc
 

@@ -23,6 +23,6 @@ After this chapter you can:
 
 Chapters 3 to 5: @def:unbi-u-statistic, @thm:unbi-u-variance, @ex:unbi-u-variance, @prop:unbi-information-rules, @ex:umpt-table, @thm:mzes-asymptotic-normal, @cor:mzes-mle, @eq:mzes-local-lln, @eq:mzes-mle-law, @eq:mzes-segment. P2: @prop:sdist-delta-method, @prop:sdist-quantile-asymptotic, @def:hyt-lrt, @thm:hyt-wilks, @pit:hyt-wilks-boundary, @prop:hyt-pearson-df, @prop:hyt-independence-test, @ex:hyt-horse-fit, @thm:hyt-duality, @thm:nlm-idempotent-chi-squared, @eq:nlm-f, @prop:nlm-large-sample, @prop:perm-rank-sum-moments, @prop:perm-u-pairs, @thm:boot-mean-consistent, @thm:boot-max-fails. P3: @thm:wconv-mapping, @thm:wconv-slutsky, @thm:chf-cramer-wold, @thm:lind-multivariate, @thm:lind-lindeberg-feller. N2: @thm:inverse-function. N6: @thm:lsp-dense.
 
-In this chapter $\varphi$ is a map or a score function, and $\varphi_0$ and $\Phi$ are the density and the distribution function of $N(0, 1)$. The matrix $\mathbf{1}_k$ is the identity matrix. The letter $r$ is the sample correlation, the order of a kernel or the number of conditions.
+In this chapter $\varphi$ is a map or the function that gives the rank scores, and $\varphi_0$ and $\Phi$ are the density and the distribution function of $N(0, 1)$. The matrix $\mathbf{1}_k$ is the identity matrix. The letter $r$ is the sample correlation, the order of a kernel or the number of conditions.
 
 The programs are in `examples/P7/asymp/`.

@@ -1,0 +1,12 @@
+key: razborovrudich1997
+type: article
+authors: [Alexander A. Razborov, Steven Rudich]
+title: "Natural Proofs"
+journal: Journal of Computer and System Sciences
+volume: 55
+number: 1
+year: 1997
+pages: 24-35
+doi: 10.1006/jcss.1997.1494
+open: false
+note: Defines natural proofs and shows that they cannot give bounds above every polynomial if strong pseudorandom generators exist.

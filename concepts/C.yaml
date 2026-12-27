@@ -6996,7 +6996,7 @@
     vi: tìm kiếm A*
   forms:
     en: [A* algorithm]
-    vi: [thuật toán A*]
+    vi: [thuật toán A*, tìm kiếm A sao]
   home: C7/03-paths-trees/02-spst-potentials
   prerequisites: [feasible-potential, shortest-path-weight]
   mathlib: none
@@ -7293,4 +7293,95 @@
     vi: độ phức tạp mở rộng
   home: C7/06-matching-polytope/08-mpol-extension
   prerequisites: [extended-formulation]
+  mathlib: none
+# C7 Chapter 7 Total unimodularity and integer programs
+- id: integer-linear-program
+  term:
+    en: integer linear program
+    vi: bài toán quy hoạch nguyên
+  forms:
+    en: [integer linear programs, integer program, integer programs]
+    vi: [các bài toán quy hoạch nguyên]
+  home: C7/07-total-unimodularity/02-tuni-integer-program
+  prerequisites: [linear-program, relaxation-of-a-problem]
+  mathlib: none
+- id: integer-hull
+  term:
+    en: integer hull
+    vi: bao nguyên
+  forms:
+    en: [integer hulls]
+    vi: [các bao nguyên]
+  home: C7/07-total-unimodularity/02-tuni-integer-program
+  prerequisites: [polyhedron-convex, convex-hull]
+  mathlib: none
+- id: totally-unimodular-matrix
+  term:
+    en: totally unimodular matrix
+    vi: ma trận unimodular hoàn toàn
+  forms:
+    en: [totally unimodular matrices, totally unimodular]
+    vi: [các ma trận unimodular hoàn toàn, unimodular hoàn toàn]
+  home: C7/07-total-unimodularity/03-tuni-unimodular
+  prerequisites: [determinant]
+  mathlib: Matrix.IsTotallyUnimodular
+- id: network-matrix
+  term:
+    en: network matrix
+    vi: ma trận mạng
+  forms:
+    en: [network matrices]
+    vi: [các ma trận mạng]
+  home: C7/07-total-unimodularity/05-tuni-network
+  prerequisites: [tree, totally-unimodular-matrix]
+  mathlib: none
+- id: chvatal-gomory-cut
+  term:
+    en: Chvátal-Gomory cut
+    vi: nhát cắt Chvátal-Gomory
+  forms:
+    en: [Chvátal-Gomory cuts]
+    vi: [các nhát cắt Chvátal-Gomory]
+  home: C7/07-total-unimodularity/06-tuni-chvatal-gomory
+  prerequisites: [integer-hull]
+  mathlib: none
+- id: cutting-plane-method
+  term:
+    en: cutting-plane method
+    vi: phương pháp mặt phẳng cắt
+  forms:
+    en: [cutting-plane methods]
+    vi: [các phương pháp mặt phẳng cắt]
+  home: C7/07-total-unimodularity/06-tuni-chvatal-gomory
+  prerequisites: [chvatal-gomory-cut]
+  mathlib: none
+- id: cover-inequality
+  term:
+    en: cover inequality
+    vi: bất đẳng thức phủ
+  forms:
+    en: [cover inequalities]
+    vi: [các bất đẳng thức phủ]
+  home: C7/07-total-unimodularity/07-tuni-valid
+  prerequisites: [knapsack-problem, facet]
+  mathlib: none
+- id: lagrangian-relaxation
+  term:
+    en: Lagrangian relaxation
+    vi: nới lỏng Lagrange
+  forms:
+    en: [Lagrangian relaxations]
+    vi: [các nới lỏng Lagrange]
+  home: C7/07-total-unimodularity/08-tuni-lagrangian
+  prerequisites: [relaxation-of-a-problem, integer-linear-program]
+  mathlib: none
+- id: branch-and-cut
+  term:
+    en: branch and cut
+    vi: nhánh và cắt
+  forms:
+    en: []
+    vi: []
+  home: C7/07-total-unimodularity/09-tuni-computing
+  prerequisites: [branch-and-bound, cutting-plane-method]
   mathlib: none

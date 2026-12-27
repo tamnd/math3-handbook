@@ -33,7 +33,7 @@ The group $SO(3)$ lies in $\mathrm{GL}_3(\mathbb{R})$, but it is not open there:
 
 ## Graphs
 
-::: proposition prop:smf-graph-charts (Graphs of smooth maps) {lean="none: this library has not stated it yet"}
+::: proposition prop:smf-graph-charts (Graphs of smooth maps)
 Let $U \subseteq \mathbb{R}^n$ be open and $f \colon U \to \mathbb{R}^k$ smooth. Its graph
 $$ \Gamma(f) = \{ (\mathbf{x}, f(\mathbf{x})) : \mathbf{x} \in U \} \subseteq \mathbb{R}^{n+k} $$
 with the subspace topology is a topological $n$-manifold, and the one chart $\pi(\mathbf{x}, \mathbf{y}) = \mathbf{x}$ is a smooth atlas of it.
@@ -41,6 +41,9 @@ with the subspace topology is a topological $n$-manifold, and the one chart $\pi
 
 ::: proof
 $\Gamma(f)$ is Hausdorff and second countable as a subspace of $\mathbb{R}^{n+k}$. The map $\pi \colon \Gamma(f) \to U$ is the restriction of a linear map, so it is continuous. It is one to one and onto, with the inverse $\mathbf{x} \mapsto (\mathbf{x}, f(\mathbf{x}))$, which is continuous because $f$ is. So $\pi$ is a homeomorphism onto the open set $U$, and $\Gamma(f)$ is locally Euclidean. An atlas with one chart is smooth.
+:::
+
+::: lean prop:smf-graph-charts
 :::
 
 The upper hemisphere $\{ z > 0 \}$ of $S^2$ is the graph of $f(x, y) = \sqrt{1 - x^2 - y^2}$ over the open unit disc. So the graph charts of @sec:smf-four-examples are charts of this kind.

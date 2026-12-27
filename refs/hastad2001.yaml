@@ -1,0 +1,12 @@
+key: hastad2001
+type: article
+authors: [Johan Håstad]
+title: "Some optimal inapproximability results"
+journal: Journal of the ACM
+volume: 48
+number: 4
+year: 2001
+pages: 798-859
+doi: 10.1145/502090.502098
+open: false
+note: "Hardness of approximation for linear equations modulo a prime and for satisfiability with clauses of at least three literals, up to an arbitrary positive number, with consequences for MAX-CUT and vertex cover."

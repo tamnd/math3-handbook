@@ -117,7 +117,7 @@ So the matrix of $dF_I$ is $\begin{pmatrix} 0 & -1 & 0 \\ 1 & 0 & 0 \end{pmatrix
 
 Two charts at $p$ give two bases of $T_pM$. How are they related? Apply @eq:tgt-differential-coordinates to the identity map, with the chart $\varphi = (x^i)$ on the source and $\tilde{\varphi} = (\tilde{x}^j)$ on the target. The local representative is the transition map $\tilde{\varphi} \circ \varphi^{-1}$.
 
-::: proposition prop:tgt-change-of-coordinates (The change of coordinates rule) {lean="none: this library has the tangent space as the space of derivations at a point, but not this result"}
+::: proposition prop:tgt-change-of-coordinates (The change of coordinates rule)
 Let $(x^i)$ and $(\tilde{x}^j)$ be the coordinates of two smooth charts at $p$. Then
 $$ \frac{\partial}{\partial x^i}\Big|_p = \sum_{j=1}^n \frac{\partial \tilde{x}^j}{\partial x^i}(p) \, \frac{\partial}{\partial \tilde{x}^j}\Big|_p , $$ {#eq:tgt-change-basis}
 where $\partial \tilde{x}^j/\partial x^i(p)$ is the partial derivative of the transition map $\tilde{\varphi} \circ \varphi^{-1}$ at $\varphi(p)$. The components of $v \in T_pM$ change by
@@ -126,6 +126,9 @@ $$ \tilde{v}^j = \sum_{i=1}^n \frac{\partial \tilde{x}^j}{\partial x^i}(p) \, v^
 
 ::: proof
 The first formula is @eq:tgt-differential-coordinates for the identity of $M$. For the second, $\tilde{v}^j = v(\tilde{x}^j)$ by @eq:tgt-components. Write $v = \sum_i v^i \, \partial/\partial x^i|_p$ and apply @eq:tgt-coordinate-vector to $f = \tilde{x}^j$.
+:::
+
+::: lean prop:tgt-change-of-coordinates
 :::
 
 The rule @eq:tgt-change-components is the second way of @sec:tgt-velocities: a tangent vector has a vector of components in each chart, and they change by the Jacobian matrix of the transition map. This is the old definition of a contravariant vector in physics.
@@ -157,12 +160,15 @@ It acts on functions by $\gamma'(t_0) f = (f \circ \gamma)'(t_0)$.
 
 In a chart $(x^i)$, the curve has the components $\hat{\gamma}^i = x^i \circ \gamma$, and @eq:tgt-differential-coordinates gives $\gamma'(t_0) = \sum_i (\hat{\gamma}^i)'(t_0) \, \partial/\partial x^i|_{\gamma(t_0)}$. If $M$ is an open set of $\mathbb{R}^n$, this is the usual velocity vector of N1 and N2.
 
-::: proposition prop:tgt-velocity-derivation (Each tangent vector is a velocity) {lean="none: this library has the tangent space as the space of derivations at a point, but not this result"}
+::: proposition prop:tgt-velocity-derivation (Each tangent vector is a velocity)
 Let $v \in T_pM$. There is a smooth curve $\gamma \colon (-\delta, \delta) \to M$ with $\gamma(0) = p$ and $\gamma'(0) = v$. If $F \colon M \to N$ is smooth, then $(F \circ \gamma)'(0) = dF_p(v)$.
 :::
 
 ::: proof
 Let $(U, \varphi)$ be a chart at $p$ and $\hat{\mathbf{v}} = (v(x^1), \dots, v(x^n))$ the components of $v$. Choose $\delta > 0$ such that $\varphi(p) + t\hat{\mathbf{v}} \in \varphi(U)$ for $\lvert t \rvert < \delta$, and let $\gamma(t) = \varphi^{-1}\big( \varphi(p) + t\hat{\mathbf{v}} \big)$. Its components are $\hat{\gamma}^i(t) = x^i(p) + t v^i$, with the derivatives $v^i$, so $\gamma'(0) = v$ by @eq:tgt-components. The last statement is the chain rule: $(F \circ \gamma)'(0) = d(F \circ \gamma)_0(d/dt) = dF_p\big( \gamma'(0) \big)$.
+:::
+
+::: lean prop:tgt-velocity-derivation
 :::
 
 So the first way of @sec:tgt-velocities also gives $T_pM$. Two curves through $p$ define the same derivation exactly when their components have the same derivatives at $0$ in one chart, and so in each chart.
