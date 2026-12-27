@@ -98,6 +98,7 @@ With compactness: add a constant $c$ to $\mathcal{L}_{\mathrm{or}}$, and take th
 1. If $p$ is constant, $p' = 0$. Otherwise $u = p - p(a)$ is not constant, and $a$, $b$ are roots of $u$. It has finitely many roots, so there is a smallest root $b' \in (a, b]$. Put $a' = a$. Then $u$ has no root in $(a', b')$. Write $u = (x - a')^m (x - b')^n w$ with $m, n \geq 1$ and $w(a') \neq 0 \neq w(b')$. Then $w$ has no root in $[a', b']$, so it has one sign there (@cor:rcfm-intermediate, part 3). The product rule gives $p' = u' = (x - a')^{m-1} (x - b')^{n-1} h$ with
 $$ h = m (x - b') w + n (x - a') w + (x - a')(x - b') w' . $$
 So $h(a') = m (a' - b') w(a')$ and $h(b') = n (b' - a') w(b')$. They have opposite signs, so $h$ has a root $t \in (a', b')$ by part 2, and $p'(t) = 0$.
+
 2. Let $g = (b - a) p - (p(b) - p(a))(x - a)$. Then $g(a) = (b - a) p(a) = g(b)$. By part 1 there is $t \in (a, b)$ with $0 = g'(t) = (b - a) p'(t) - (p(b) - p(a))$.
 3. Let $u < v$ in $[a, b]$. By part 2 there is $t \in (u, v) \subseteq (a, b)$ with $p(v) - p(u) = p'(t)(v - u) > 0$.
 
@@ -148,9 +149,11 @@ Now each factor is a sum of two squares: $\kappa = (\sqrt{\kappa})^2 + 0^2$, $(x
 2. The family contains $T$, and the union of a chain in it is in it, so Zorn's lemma gives $P$. Each such set contains the squares, since $T$ does. Suppose that $a \notin P$ and $-a \notin P$. The sets $P + aP$ and $P - aP$ are closed under sums and products, as in @lem:rcfm-cone-step, and they are larger than $P$. By maximality they contain elements $-g^{2k} = p_1 + a q_1$ and $-g^{2l} = p_2 - a q_2$ with $p_i, q_i \in P$. Then $a q_1 = -(g^{2k} + p_1)$ and $a q_2 = g^{2l} + p_2$, and so
 $$ -g^{2(k+l)} = g^{2k} p_2 + g^{2l} p_1 + p_1 p_2 + a^2 q_1 q_2 \in P , $$
 which is false.
+
 3. Since $P + P \subseteq P$, also $\mathfrak{p} + \mathfrak{p} \subseteq \mathfrak{p}$. Let $a \in \mathfrak{p}$ and $b \in R[x]$. By step 2, $b \in P$ or $-b \in P$, and in both cases $ab$ and $-ab$ are products of two elements of $P$. So $\mathfrak{p}$ is an ideal. It does not contain $1$, since $-1 = -g^0 \notin P$. Let $ab \in \mathfrak{p}$ with $a, b \notin \mathfrak{p}$. After a change of sign of $a$ and of $b$ we may assume $-a \notin P$ and $-b \notin P$, by step 2. By maximality $P - aP$ contains some $-g^{2k} = p_1 - a q_1$. Then $-g^{2k} b = p_1 b + (-ab) q_1 \in P$. In the same way $-g^{2l} = p_2 - b q_2$, and
 $$ -g^{2(k+l)} = g^{2k} p_2 + (-g^{2k} b) \, q_2 \in P , $$
 which is false. So $\mathfrak{p}$ is prime. Since $f$ and $-f$ lie in $T$, $f \in \mathfrak{p}$. If $g \in \mathfrak{p}$, then $-g^2 = (-g) g \in P$, which is false.
+
 4. Let $B = R[x] / \mathfrak{p}$, and call $\bar{a} \neq 0$ positive if $a \in P$. This does not depend on $a$, since $P + \mathfrak{p} \subseteq P$. By steps 2 and 3 exactly one of $\bar{a}$ and $-\bar{a}$ is positive. Sums of positive elements are positive: if $a, b \in P$ and $a + b \in \mathfrak{p}$, then $-a = -(a + b) + b \in P$ and $a \in \mathfrak{p}$. Products are positive, and not $0$ since $\mathfrak{p}$ is prime. So $B$ is an ordered domain. The constants in $R$ map injectively into $B$, because an ideal that contains a constant $c \neq 0$ contains $1$. The squares are positive, so the order on $R$ is the order of $R$. As in Step 1 of the proof of @thm:rcfm-tarski the order extends to the fraction field $k$ of $B$. Let $S$ be a real closure of $k$. The point $\xi = (\bar{x}_1, \dots, \bar{x}_n) \in S^n$ has $f(\xi) = \bar{f} = 0$ and $g(\xi) = \bar{g} \neq 0$. So $\exists y \, (f(y) = 0 \wedge g(y) \neq 0)$ holds in $S$. By part 2 of @cor:rcfm-decidable it holds in $R$, against the hypothesis.
 
 In step 3 the change of the signs comes first, since the set $P - aP$ is larger than $P$ only if $-a \notin P$.
@@ -167,6 +170,7 @@ In step 3 the change of the signs comes first, since the set $P - aP$ is larger 
 1. Let $x$ be a root with $\lvert x \rvert \geq 1 + A$. If $A = 0$, then $x^n = 0$, so $x = 0$, which is false. If $A > 0$, then $\lvert x \rvert > 1$ and
 $$ \lvert x \rvert^n = \Bigl\lvert \sum_{j < n} c_j x^j \Bigr\rvert \leq A \sum_{j < n} \lvert x \rvert^j = A \, \frac{\lvert x \rvert^n - 1}{\lvert x \rvert - 1} < A \, \frac{\lvert x \rvert^n}{\lvert x \rvert - 1} . $$
 So $\lvert x \rvert - 1 < A$, which is false.
+
 2. A root $x$ is not $0$, and $y = 1/x$ is a root of $y^n + (c_1 / c_0) y^{n-1} + \dots + (c_{n-1} / c_0) y + 1 / c_0$. The largest absolute value of these coefficients is $B / \lvert c_0 \rvert$. By part 1, $\lvert y \rvert < 1 + B / \lvert c_0 \rvert$, and this gives the bound.
 3. Let $q = a_n x^n + \dots + a_0$ with $a_n \neq 0$. Then $\lvert a_n \rvert \geq 1$, so the coefficients $a_j / a_n$ of the monic polynomial have absolute values at most $H$, and each root has $\lvert x \rvert < 1 + H$. For a root $x \neq 0$ write $q = x^k q_1$ with $q_1(0) \neq 0$. Then $1/x$ is a root of the polynomial with the coefficients of $q_1$ in the opposite order. It has integer coefficients of absolute value at most $H$, so $\lvert 1/x \rvert < 1 + H$, and $\lvert x \rvert > 1/(1 + H)$.
 4. For fixed $n$, the sentence is
