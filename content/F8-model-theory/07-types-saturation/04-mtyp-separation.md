@@ -51,13 +51,7 @@ By compactness $\Sigma'$ has a model with a tuple $b$ for $c$. Its type $q$ cont
 *The end.* Let $\delta \in \Delta$ be equivalent to $\delta_{p_1} \vee \dots \vee \delta_{p_k}$, and $\delta = \bot_\Delta$ if $k = 0$. By Claim 2, $T \models \forall x \, (\varphi \to \delta)$. By Claim 1 each $\delta_{p_i}$ implies $\varphi$ modulo $T$, so $T \models \forall x \, (\delta \to \varphi)$.
 :::
 
-The case $k = 0$ occurs when no model of $T$ has a solution of $\varphi$. This is why $\Delta$ must contain a false formula. The members of $\Delta$ that are equivalent to $\neg \bot_\Delta$ hold in all models of $T$.
-
-The proof used the assumption on $\Delta$ only for types that contain $\varphi$ or $\neg \varphi$, and only to show that they agree on $\varphi$. So a sharper form holds for one formula.
-
-*If $p \cap \Delta = q \cap \Delta$ implies that $\varphi \in p \Leftrightarrow \varphi \in q$, for all $p, q \in S_n(T)$, then $\varphi$ is equivalent modulo $T$ to a member of $\Delta$.*
-
-Indeed, in Claim 1 the type $q$ with $q_\Delta = p_\Delta$ then contains $\varphi$, which is the contradiction we need.
+The case $k = 0$ occurs when no model of $T$ has a solution of $\varphi$. This is why $\Delta$ must contain a false formula.
 
 Chapter 4 compares two models through a common substructure (@thm:qelm-separation). Here the comparison runs through complete types, and $\Delta$ need not consist of quantifier-free formulas.
 

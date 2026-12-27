@@ -2,11 +2,11 @@
 title: The space of types
 ---
 
-The set $S_n(A)$ carries a topology, and in this topology the compactness theorem becomes the compactness of a space. This section gives the few facts of topology that we need, proves that $S_n(A)$ is compact, Hausdorff and totally disconnected, and shows that $S_n(A)$ is the Stone space of a Boolean algebra.
+The set $S_n(A)$ carries a topology, and in it the compactness theorem becomes the compactness of a space. We give the few facts of topology that we need.
 
 ## Words from topology
 
-No earlier volume in our path defines a topology, so we give the words here. A *topology* on a set $X$ is a family of subsets of $X$, the *open* sets, that contains $\emptyset$ and $X$ and is closed under unions of any size and under finite intersections. A set is *closed* if its complement is open, and *clopen* if it is both. A family $\mathcal{B}$ of subsets of $X$ is a *basis* if it contains $X$ and is closed under finite intersections. The sets that are unions of members of $\mathcal{B}$ then form a topology, the topology *generated* by $\mathcal{B}$.
+No earlier volume in our path defines a topology. A *topology* on a set $X$ is a family of subsets of $X$, the *open* sets, that contains $\emptyset$ and $X$ and is closed under unions of any size and under finite intersections. A set is *closed* if its complement is open, and *clopen* if it is both. A family $\mathcal{B}$ of subsets of $X$ is a *basis* if it contains $X$ and is closed under finite intersections. The sets that are unions of members of $\mathcal{B}$ then form a topology, the topology *generated* by $\mathcal{B}$.
 
 The space $X$ is *compact* if each cover of $X$ by open sets has a finite subcover. If $\mathcal{B}$ is a basis, it is enough to test covers by members of $\mathcal{B}$: a cover by open sets gives a cover by the basic sets inside them, and a finite subcover of the second gives one of the first. A closed subset $C$ of a compact space is compact: add $X \setminus C$ to an open cover of $C$. The space is *Hausdorff* if any two different points lie in disjoint open sets. It is *totally disconnected* if for any two different points $p, q$ some clopen set contains $p$ and not $q$. A point $p$ is *isolated* if $\{p\}$ is open.
 
@@ -43,8 +43,6 @@ Let $\mathfrak{M}$ be an $\mathcal{L}$-structure, $A \subseteq M$ and $n \geq 1$
 
 The proof of compactness used one fact only: each partial type lies in a complete type. That fact came from the compactness theorem through @prop:mtyp-realize. So the compactness of $S_n(A)$ is the compactness theorem, said in the words of topology.
 
-Two partial types can give the same closed set, for example $\Sigma$ and the set of all the consequences of $\Sigma$. In part 4 the set $[\Sigma]$ is the set of the complete types that extend $\Sigma$.
-
 ## Isolated types
 
 A type $p \in S_n(A)$ is isolated if and only if $\{p\} = [\varphi]$ for some formula $\varphi$. Indeed, if $\{p\}$ is open, it is a union of basic sets, and one of them contains $p$; it is then equal to $\{p\}$. We say that $\varphi$ *isolates* $p$. Then $\varphi \in p$, and $\mathfrak{M}_A \models \forall x \, (\varphi \to \psi)$ for each $\psi \in p$, since otherwise $\varphi \wedge \neg \psi$ would have a solution, whose type lies in $[\varphi]$ and differs from $p$. A type over $A$ that contains $x = a$ for some $a \in A$ is isolated by that formula. The next chapter studies the isolated types and the models that realize only them.
@@ -65,7 +63,7 @@ The space $S_1(K)$ for an algebraically closed field $K$. Each element of $K$ gi
 
 Let $B_n(A)$ be the set of the $\mathcal{L}(A)$-formulas in $x$ modulo the relation $\mathfrak{M}_A \models \forall x \, (\varphi \leftrightarrow \psi)$. With $\wedge$, $\vee$ and $\neg$ it is a Boolean algebra, the *Lindenbaum algebra* of $\operatorname{Th}(\mathfrak{M}_A)$ in $n$ variables. A complete type $p$ gives the set of the classes of its members. This set is an ultrafilter of $B_n(A)$, since $p$ is closed under $\wedge$ and under consequence and contains exactly one of $\varphi$ and $\neg \varphi$. Conversely the members of the classes in an ultrafilter form a complete type. So $S_n(A)$ is the set of the ultrafilters of $B_n(A)$, and by part 1 of @thm:mtyp-space the map $\varphi \mapsto [\varphi]$ is the map $s$ of Stone's theorem @thm:bool-stone.
 
-That theorem asks that each proper filter $F$ of the algebra lies in an ultrafilter. For $B_n(A)$ this holds for each size of $A$ and $\mathcal{L}$. The members of the classes in $F$ form a set closed under $\wedge$ that does not contain a formula without solutions, so a partial type. It lies in a complete type, whose classes form an ultrafilter that contains $F$. Here the compactness theorem has the role that the axiom of choice has in @thm:club-ultrafilter-exists for filters on a set. By part 3 of @thm:mtyp-space the image of $s$ is the set of all the clopen sets, so $B_n(A)$ is isomorphic to the algebra of the clopen subsets of its space of ultrafilters.
+Each proper filter $F$ of $B_n(A)$ lies in an ultrafilter: the members of its classes form a partial type, and a complete type that contains it gives the ultrafilter. Here compactness has the role of the axiom of choice in @thm:club-ultrafilter-exists. By part 3 of @thm:mtyp-space the image of $s$ is the set of all the clopen sets, so $B_n(A)$ is isomorphic to the algebra of the clopen subsets of its space of ultrafilters.
 
 ::: check chk:mtyp-space
 

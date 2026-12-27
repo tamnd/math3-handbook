@@ -24,8 +24,6 @@ Let $\mathfrak{N}$ be $\kappa$-saturated, $f \colon A \to N$ a partial elementar
 List $B \setminus A$ as $(b_\alpha)_{\alpha < \mu}$ with $\mu \leq \kappa$. By recursion on $\alpha \leq \mu$ we define partial elementary maps $f_\alpha$ with domain $A \cup \{b_\beta : \beta < \alpha\}$, each extending the earlier ones. Let $f_0 = f$. For $\alpha < \mu$ the domain of $f_\alpha$ has size at most $\lvert A \rvert + \lvert \alpha \rvert < \kappa$, so @lem:mtyp-extend-one gives $f_{\alpha + 1}$. At a limit $\alpha$ let $f_\alpha$ be the union of the earlier maps. It is partial elementary, since each finite tuple of its domain lies in the domain of one earlier map. Then $g = f_\mu$. A partial elementary map with domain $M$ is an elementary embedding.
 :::
 
-So a $\kappa$-saturated $\mathfrak{N}$ with $\lvert M \rvert \leq \kappa$ and $\mathfrak{M} \equiv \mathfrak{N}$ contains an elementary copy of $\mathfrak{M}$: the empty map is partial elementary, since the two structures satisfy the same sentences. This is the promise of Chapter 1 that the target need not grow.
-
 ## Homogeneous and universal models
 
 ::: definition def:mtyp-homogeneous (Homogeneous and universal models)
@@ -46,10 +44,8 @@ Let $\mathfrak{M}$ be an infinite homogeneous model and $f \colon A \to M$ a par
 :::
 
 ::: proof
-Let $\lambda = \lvert M \rvert$ and list $M$ as $(m_\alpha)_{\alpha < \lambda}$. By recursion we define partial elementary maps $f_\alpha$ for $\alpha \leq \lambda$, each extending the earlier ones, such that $\operatorname{dom} f_\alpha$ consists of $A$ and at most two more elements for each $\beta < \alpha$. Let $f_0 = f$, and at limits take unions. Given $f_\alpha$ with $\alpha < \lambda$, its domain has size below $\lambda$. Homogeneity extends $f_\alpha$ to a map $h$ with $m_\alpha$ in its domain. The inverse $h^{-1}$ is partial elementary from $\mathfrak{M}$ to $\mathfrak{M}$ with a domain of size below $\lambda$. Homogeneity extends it to a map $k$ with $m_\alpha$ in its domain. Let $f_{\alpha + 1} = k^{-1}$. It extends $f_\alpha$, and $m_\alpha$ lies in its domain and in its range. The map $f_\lambda$ is partial elementary from $M$ onto $M$, so an automorphism.
+Let $\lambda = \lvert M \rvert$ and list $M$ as $(m_\alpha)_{\alpha < \lambda}$. By recursion we define partial elementary maps $f_\alpha$ for $\alpha \leq \lambda$, each extending the earlier ones, such that $\operatorname{dom} f_\alpha$ consists of $A$ and at most two more elements for each $\beta < \alpha$. Let $f_0 = f$, and at limits take unions. Given $f_\alpha$ with $\alpha < \lambda$, its domain has size below $\lambda$: it is finite if $\lambda = \aleph_0$, and of size at most $\lvert A \rvert + \lvert \alpha \rvert + \aleph_0 < \lambda$ otherwise. Homogeneity extends $f_\alpha$ to a map $h$ with $m_\alpha$ in its domain. The inverse $h^{-1}$ is partial elementary from $\mathfrak{M}$ to $\mathfrak{M}$ with a domain of size below $\lambda$. Homogeneity extends it to a map $k$ with $m_\alpha$ in its domain. Let $f_{\alpha + 1} = k^{-1}$. It extends $f_\alpha$, and $m_\alpha$ lies in its domain and in its range. The map $f_\lambda$ is partial elementary from $M$ onto $M$, so an automorphism.
 :::
-
-The domain of $f_\alpha$ has size below $\lambda$ for $\alpha < \lambda$. If $\lambda = \aleph_0$, then $A$ and $\alpha$ are finite, and so is $\operatorname{dom} f_\alpha$. If $\lambda > \aleph_0$, then $\lvert \operatorname{dom} f_\alpha \rvert \leq \lvert A \rvert + \lvert \alpha \rvert + \aleph_0 < \lambda$. We count the elements directly; a union of fewer than $\lambda$ sets of size below $\lambda$ can have size $\lambda$ when $\lambda$ is singular.
 
 ::: theorem thm:mtyp-homogeneous-universal (Saturated means homogeneous and universal)
 Let $\mathfrak{M}$ be an $\mathcal{L}$-structure with $\lvert M \rvert \geq \lvert \mathcal{L} \rvert$. Then $\mathfrak{M}$ is saturated if and only if it is homogeneous and universal.
@@ -101,7 +97,7 @@ Let $\mathfrak{M}$ and $\mathfrak{N}$ be countable homogeneous models. Assume th
 List $M$ and $N$, and use forth and back in turn on the first element that is not yet treated. The union of the finite maps is partial elementary from $M$ onto $N$, so an isomorphism.
 :::
 
-The hypothesis asks only for the types over $\emptyset$, and Chapter 8 counts these. If $\mathfrak{M}$ and $\mathfrak{N}$ are countable and saturated with $\mathfrak{M} \equiv \mathfrak{N}$, they realize all types over $\emptyset$, by @lem:mtyp-one-variable, and they are homogeneous by @lem:mtyp-extend-one. So the proposition gives @thm:mtyp-saturated-unique again in this case.
+The hypothesis asks only for the types over $\emptyset$, and Chapter 8 counts these.
 
 ::: check chk:mtyp-homogeneous
 

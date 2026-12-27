@@ -28,21 +28,13 @@ In the ordered field $(\mathbb{R}, +, -, \cdot, 0, 1, <)$ we need no parameters 
 $$ \Pi(x) = \{\underline{n} < x : n \in \mathbb{N}\} . $$
 Each finite part has a solution in $\mathbb{R}$, a number larger than the largest $n$. No real number satisfies all of $\Pi$, because the real numbers are Archimedean. Chapter 3 built elementary extensions of $\mathbb{R}$ with infinitely large elements as ultrapowers. Section 7.2 shows that compactness gives such an extension for each set of formulas of this kind.
 
-## Gaps over all elements
+## Gaps over all elements, and the questions
 
-Some gaps can never be filled in the structure itself. In each infinite structure $\mathfrak{M}$ the set $\{x \neq a : a \in M\}$ has solutions for each finite part, and it has no solution in $M$. This set uses all elements of $M$ as parameters. So we can ask a structure to fill only the gaps that use fewer parameters than it has elements.
+In each infinite structure $\mathfrak{M}$ each finite part of $\{x \neq a : a \in M\}$ has a solution, and the whole set has none in $M$. So we can ask a structure to fill only the gaps over fewer parameters than it has elements. The rational order fills the gaps over finite sets, and the real order fails over the countable set $\mathbb{Q}$, by $\Sigma_0$. Three questions follow.
 
-The rational order does this for finite sets of parameters. A set of formulas with finitely many parameters $a_1 < \dots < a_k$ can ask $x$ to be one of the $a_i$, or to lie in one of the $k + 1$ open intervals between them. Each such interval has rational elements. Section 7.2 proves that nothing else can be asked. The real order fails for countable sets of parameters: $\Sigma_0$ uses the countable set $\mathbb{Q}$ as its parameters.
-
-## The questions
-
-The examples lead to three questions.
-
-1. Which sets of formulas describe an element of some elementary extension? Section 7.2 answers: exactly the sets of which each finite part has a solution.
-2. Is there, for each structure, an elementary extension that fills all gaps over sets with fewer parameters than its size? Section 7.5 gives one under a hypothesis on cardinals, and Section 7.7 builds a weaker version without it.
-3. Are two such structures of the same size isomorphic? Section 7.6 proves it for elementarily equivalent structures. For the rational order this gives Cantor's theorem (@thm:dfn-cantor) again.
-
-The set $\Sigma$ comes back in Section 7.2 as one of the types over $\mathbb{Q}$. The set $\Sigma_0$ comes back in Section 7.3 as a point of the space of types, and $\Pi$ comes back in Section 7.8.
+1. Which sets of formulas describe an element of some elementary extension? Section 7.2 answers them.
+2. Has each structure an elementary extension that fills all gaps over sets smaller than itself? See Sections 7.5 and 7.7.
+3. Are two such structures of the same size isomorphic? Section 7.6 proves it for elementarily equivalent ones, and this gives Cantor's theorem (@thm:dfn-cantor) again.
 
 ::: check chk:mtyp-opening
 
