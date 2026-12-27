@@ -1,0 +1,5 @@
+title: Plurisubharmonic functions and pseudoconvexity
+budget: 41
+concepts: [hartogs-separate-analyticity, plurisubharmonic-function, levi-form, pseudoconvex-domain, plurisubharmonic-hull, continuity-principle-discs, defining-function-boundary, strongly-pseudoconvex-domain, tube-domain, hartogs-domain-radius]
+figures: [n15-plsh-two-sides, n15-plsh-means, n15-plsh-separate, n15-plsh-glue, n15-plsh-discs, n15-plsh-exhaustion, n15-plsh-levi, n15-plsh-ellipsoid, n15-plsh-tube]
+sources: [hormander1990, range1986, krantz2001, demailly2012, noguchi2018, hartogs1906, levi1910, bochner1938, kohnnirenberg1973, kolar2007, diederichfornaess1977, diederichfornaess1977a, krantzpeloso2007, mathlib2026]
