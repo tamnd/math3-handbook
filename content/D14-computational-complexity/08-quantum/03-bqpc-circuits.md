@@ -4,7 +4,7 @@ title: Circuits of gates
 
 ## Gates
 
-A [[quantum-gate|**quantum gate**]] on $k$ qubits is an orthogonal matrix with $2^k$ rows. To apply it to $k$ chosen qubits of a state of $m$ qubits means: for each value of the other $m - k$ letters, multiply the vector of the $2^k$ amplitudes that belong to this value with the matrix. This keeps the sum of the squares. So states go to states.
+A [[quantum-gate|**quantum gate**]] on $k$ qubits is an orthogonal matrix with $2^k$ rows. We can apply it to $k$ chosen qubits of a state of $m$ qubits. Each value of the other $m - k$ letters has a vector of $2^k$ amplitudes, and we multiply each of these vectors with the matrix. This keeps the sum of the squares. So states go to states.
 
 We use these gates, where $a, b, c \in \{0, 1\}$ and $\oplus$ is the sum modulo $2$.
 

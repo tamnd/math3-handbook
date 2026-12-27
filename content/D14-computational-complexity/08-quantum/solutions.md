@@ -195,7 +195,7 @@ By induction $e_k \leq \bigl( \frac32 \cdot 3^k - \frac12 \bigr) \varrho$. Since
 :::
 
 ::: solution exr:bqpc-lean
-The step `dot` is @eq:bqpc-product-dot, and `keep` says that a unitary matrix keeps the scalar product. Then `h` is the equation $s = s^2$ for $s = $ `star ψ ⬝ᵥ φ`.
+The step `dot` is @eq:bqpc-product-dot, and `keep` says that a unitary matrix keeps the scalar product. Then `h` is the equation $s = s^2$, where $s$ is the scalar product `star ψ ⬝ᵥ φ`.
 
 ```lean
 import Mathlib.Basic.Complex.Basic

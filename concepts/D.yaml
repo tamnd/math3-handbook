@@ -6828,3 +6828,95 @@
     vi: [các sơ đồ xấp xỉ ngẫu nhiên thời gian đa thức đầy đủ]
   home: D14/07-counting-complexity/09-shrp-sampling
   prerequisites: [sharp-p-class, complexity-class-bpp]
+- id: qubit
+  term:
+    en: qubit
+    vi: qubit
+  forms:
+    en: [qubits]
+  home: D14/08-quantum/02-bqpc-qubits
+  prerequisites: []
+- id: quantum-state
+  term:
+    en: quantum state
+    vi: trạng thái lượng tử
+  forms:
+    en: [quantum states]
+    vi: [các trạng thái lượng tử]
+  home: D14/08-quantum/02-bqpc-qubits
+  prerequisites: [qubit]
+- id: quantum-measurement
+  term:
+    en: quantum measurement
+    vi: phép đo lượng tử
+  forms:
+    en: [quantum measurements]
+    vi: [các phép đo lượng tử]
+  home: D14/08-quantum/02-bqpc-qubits
+  prerequisites: [quantum-state]
+- id: entangled-state
+  term:
+    en: entangled state
+    vi: trạng thái rối
+  forms:
+    en: [entangled states]
+    vi: [các trạng thái rối]
+  home: D14/08-quantum/02-bqpc-qubits
+  prerequisites: [quantum-state]
+- id: no-cloning-theorem
+  term:
+    en: no-cloning theorem
+    vi: định lý không sao chép
+  home: D14/08-quantum/02-bqpc-qubits
+  prerequisites: [quantum-state, entangled-state]
+- id: quantum-gate
+  term:
+    en: quantum gate
+    vi: cổng lượng tử
+  forms:
+    en: [quantum gates]
+    vi: [các cổng lượng tử]
+  home: D14/08-quantum/03-bqpc-circuits
+  prerequisites: [quantum-state]
+- id: quantum-circuit
+  term:
+    en: quantum circuit
+    vi: mạch lượng tử
+  forms:
+    en: [quantum circuits]
+    vi: [các mạch lượng tử]
+  home: D14/08-quantum/03-bqpc-circuits
+  prerequisites: [quantum-gate]
+- id: complexity-class-bqp
+  term:
+    en: class BQP
+    vi: lớp BQP
+  home: D14/08-quantum/04-bqpc-class
+  prerequisites: [quantum-circuit, quantum-measurement, complexity-class-bpp]
+- id: quantum-query
+  term:
+    en: quantum query
+    vi: truy vấn lượng tử
+  forms:
+    en: [quantum queries]
+    vi: [các truy vấn lượng tử]
+  home: D14/08-quantum/06-bqpc-simon
+  prerequisites: [quantum-circuit, oracle-complexity-class]
+- id: simon-problem
+  term:
+    en: Simon's problem
+    vi: bài toán Simon
+  home: D14/08-quantum/06-bqpc-simon
+  prerequisites: [quantum-query]
+- id: bbbv-theorem
+  term:
+    en: hybrid lower bound for quantum search
+    vi: cận dưới lai cho tìm kiếm lượng tử
+  home: D14/08-quantum/07-bqpc-search
+  prerequisites: [quantum-query]
+- id: forrelation
+  term:
+    en: forrelation
+    vi: forrelation
+  home: D14/08-quantum/08-bqpc-beyond
+  prerequisites: [quantum-query]

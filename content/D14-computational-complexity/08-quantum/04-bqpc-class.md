@@ -60,7 +60,7 @@ So a circuit with $s$ gates tolerates an error of $\frac{1}{100 s}$ in each gate
 Which sets of gates give the same class? The following theorem is from Y. Shi's paper [@shi2003, Theorem 1.1]. We state it without a proof, and no proof in this book uses it.
 
 ::: theorem thm:bqpc-shi (Shi, stated) {lean="none: Mathlib has no quantum circuits; stated without a proof"}
-Let $U$ be an orthogonal matrix with $2^k$ rows, and let $\varepsilon > 0$. There are $r \geq 0$, a state $\lvert e \rangle$ of $r$ qubits and a circuit $Q$ of Hadamard gates and Toffoli gates on $k + r$ qubits such that $Q \lvert \psi \rangle \lvert e \rangle$ and $(U \lvert \psi \rangle) \lvert e \rangle$ have a difference of length at most $\varepsilon$, for all states $\lvert \psi \rangle$ of $k$ qubits. A circuit of the same two gates makes $\lvert e \rangle$ from a basis state.
+Let $U$ be an orthogonal matrix with $2^k$ rows, and let $\varepsilon > 0$. There are $r \geq 0$, a state $\lvert e \rangle$ of $r$ qubits and a circuit $Q$ of Hadamard gates and Toffoli gates on $k + r$ qubits with the following property. For all states $\lvert \psi \rangle$ of $k$ qubits, $Q \lvert \psi \rangle \lvert e \rangle$ and $(U \lvert \psi \rangle) \lvert e \rangle$ have a difference of length at most $\varepsilon$. A circuit of the same two gates makes $\lvert e \rangle$ from a basis state.
 :::
 
 The theorem speaks about real matrices. At the end of the chapter we replace complex gates by real ones, with one more qubit.

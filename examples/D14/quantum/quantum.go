@@ -37,6 +37,8 @@ func (s State) Toffoli(a, b, c int) {
 	}
 }
 
+// endregion gates
+
 // Probability is the probability that a measurement of the qubit q gives 1.
 func (s State) Probability(q int) float64 {
 	var p float64
@@ -47,8 +49,6 @@ func (s State) Probability(q int) float64 {
 	}
 	return p
 }
-
-// endregion gates
 
 // Norm is the length of the vector.
 func (s State) Norm() float64 {

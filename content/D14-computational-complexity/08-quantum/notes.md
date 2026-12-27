@@ -8,7 +8,7 @@ R. P. Feynman's paper on the simulation of physics with computers is from 1982 [
 
 One issue of the SIAM Journal on Computing from 1997 contains five papers behind this chapter: E. Bernstein and U. Vazirani on quantum complexity theory [@bernsteinvazirani1997], Simon [@simon1997], Shor [@shor1997], C. H. Bennett, Bernstein, G. Brassard and Vazirani [@bennett1997a], and Adleman, DeMarrais and Huang [@adlemandemarrais1997]. Bernstein and Vazirani proved $\mathrm{BPP} \subseteq \mathrm{BQP} \subseteq \mathrm{PSPACE}$. L. Fortnow and J. Rogers proved in 1999 that an oracle in $\mathrm{BQP}$ does not enlarge $\mathrm{PP}$, and that with a certain oracle $\mathrm{P} = \mathrm{BQP}$ although the polynomial hierarchy is infinite [@fortnowrogers1999].
 
-In a preprint of 24 September 2026 that is not refereed, OpenAI claims that quantum circuits of constant depth cannot compute the parity, if they have polynomially many qubits, all gates on one qubit and Toffoli gates with any number of inputs [@openai2026at]. No proof in this book uses this.
+In a preprint of 24 September 2026 that is not refereed, OpenAI claims a lower bound for quantum circuits of constant depth [@openai2026at]. The circuits have polynomially many qubits, all gates on one qubit, and Toffoli gates with any number of inputs. The claim is that they cannot compute the parity. No proof in this book uses it.
 
 ## Where it goes
 

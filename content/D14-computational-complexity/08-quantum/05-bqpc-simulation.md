@@ -16,7 +16,7 @@ Let $e(y)$ be the last word of the path, and let $\sigma(y) \in \{1, -1\}$ be it
 ::: lemma lem:bqpc-paths (Amplitudes are sums over paths) {lean="none: Mathlib has no quantum circuits"}
 At the end of $Q$ the word $z$ has the amplitude
 $$ 2^{-h/2} \sum_{y : \, e(y) = z} \sigma(y) . $$
-Let $q$ be a qubit. Among the pairs $(y, y')$ of words with the same end $e(y) = e(y')$, for which the letter of this end at $q$ is $1$, let $E$ be the number of pairs with $\sigma(y) = \sigma(y')$ and $O$ the number of pairs with $\sigma(y) \neq \sigma(y')$. A measurement of $q$ at the end gives $1$ with the probability
+Let $q$ be a qubit. Take the pairs $(y, y')$ of words with the same end $e(y) = e(y')$ for which the letter of this end at $q$ is $1$. Let $E$ be the number of these pairs with $\sigma(y) = \sigma(y')$, and $O$ the number with $\sigma(y) \neq \sigma(y')$. A measurement of $q$ at the end gives $1$ with the probability
 $$ 2^{-h} (E - O) . $$ {#eq:bqpc-pairs}
 :::
 

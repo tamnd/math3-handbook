@@ -28,7 +28,7 @@ We may ask $f$, and we want $s$. For $s = 0^n$ the function is a permutation of 
 A round of the algorithm uses $2n$ qubits that start as $0$. It applies $H$ to each of the first $n$ qubits, asks $f$ once, applies $H$ to each of the first $n$ qubits again, and measures them (@fig:bqpc-simon).
 
 ::: figure fig:bqpc-simon {fig=d14-bqpc-simon width=0.85}
-One round of Simon's algorithm. Each line stands for $n$ qubits. The lower line is not used after the question, but its values make the paths meet in pairs.
+One round of Simon's algorithm. Each line stands for $n$ qubits, and a box with $H$ for a Hadamard gate on each of them. The lower line is not used after the question, but its values make the paths meet in pairs.
 :::
 
 ::: theorem thm:bqpc-simon (Simon) {lean="none: Mathlib has no quantum circuits and no randomized algorithms with questions"}
@@ -152,7 +152,7 @@ Here $\mathrm{BPP}^A$ is the class $\mathrm{BPP}$ for probabilistic machines wit
 
 *$L \in \mathrm{BQP}^A$.* A circuit asks $f_n$ with $n$ questions to $A$: for $j = 1, \dots, n$ it changes the letter number $j$ of the second half from $0$ to $1$ and asks, with the qubit $y_j$ as the target. Then it changes these letters back. The circuit does $n + 2$ rounds on separate qubits, without the measurements. By @thm:bqpc-classical a circuit of Toffoli gates then decides if the input is $1^n$ and if the $n + 2$ results do not span the space $\{0, 1\}^n$. This is the output. If $1^n \in L$, the answer is always $1$, since all results lie in $V_s$. If $1^n \notin L$, it is $1$ with probability less than $\frac14$ (@lem:bqpc-span). For all inputs that are not in $\{1\}^*$, and for $n = 0$, it is $0$.
 
-*$L \notin \mathrm{BPP}^A$.* As in @sec:phie-two-oracles there is a list $M_1, M_2, \dots$ of probabilistic oracle machines with clocks, with polynomials $p_i$, such that $M_i$ runs in time $p_i$ with each oracle, and each set of $\mathrm{BPP}^A$ is decided with error at most $\frac13$ by some $M_i$ with the oracle $A$. Start with $f_n(x) = x$ for all $n$. In stage $i \geq 1$ choose the least $n_i$ with
+*$L \notin \mathrm{BPP}^A$.* As in @sec:phie-two-oracles there is a list $M_1, M_2, \dots$ of probabilistic oracle machines with clocks. With each oracle $M_i$ runs in time $p_i$, for a polynomial $p_i$. Each set of $\mathrm{BPP}^A$ is decided with error at most $\frac13$ by some $M_i$ with the oracle $A$. Start with $f_n(x) = x$ for all $n$. In stage $i \geq 1$ choose the least $n_i$ with
 $$ n_i > n_{i-1} , \qquad 2 n_i > p_j(n_j) \ \text{ for all } j < i , \qquad p_i(n_i)^2 < \tfrac23 (2^{n_i} - 1) , $$ {#eq:bqpc-stage}
 where $n_0 = 0$. Now let $f_{n_i}$ run through all functions with the promise, and leave the other $f_n$ as they are. On $1^{n_i}$ the machine $M_i$ asks at most $p_i(n_i)$ words, and each answer needs at most one value of $f_{n_i}$. By Part 3 of @thm:bqpc-simon it cannot be right with probability at least $\frac23$ for each of these functions. We fix $f_{n_i}$ as the first function for which it is not.
 

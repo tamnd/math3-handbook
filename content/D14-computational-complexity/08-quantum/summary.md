@@ -22,11 +22,13 @@ title: Summary
 | $\lvert \psi \rangle \cdot \lvert \varphi \rangle$ | the scalar product of two states | @sec:bqpc-qubits |
 | $\lvert \psi \rangle \lvert \varphi \rangle$ | the product of two states | @sec:bqpc-qubits |
 | $H$ | the Hadamard gate | @sec:bqpc-circuits |
-| $X$, $Z$ | the Pauli gates that flip a letter and that change the sign for the letter $1$ | @sec:bqpc-circuits |
+| $X$ | the Pauli gate that flips a letter | @sec:bqpc-circuits |
+| $Z$ | the Pauli gate that changes the sign for the letter $1$ | @sec:bqpc-circuits |
 | $x \oplus y$ | the sum of two words modulo $2$ in each place | @sec:bqpc-circuits |
 | $\mathrm{BQP}$ | the sets that quantum circuits of polynomial size decide with an error of at most $\frac13$ | @sec:bqpc-class |
 | $\lVert M \rVert$ | the largest length of $M v$ for vectors $v$ of length $1$ | @sec:bqpc-class |
-| $E$, $O$ | the numbers of pairs of paths with equal and with different signs | @sec:bqpc-simulation |
+| $E$ | the number of pairs of paths with the same end and equal signs | @sec:bqpc-simulation |
+| $O$ | the number of pairs of paths with the same end and different signs | @sec:bqpc-simulation |
 | $x \cdot y$ | for words, $x_1 y_1 + \dots + x_n y_n$ modulo $2$ | @sec:bqpc-simon |
 | $V_s$ | the space of the words $y$ with $s \cdot y = 0$ | @sec:bqpc-simon |
 | $\mathrm{BQP}^A$ | the class $\mathrm{BQP}$ for circuits with questions to $A$ | @sec:bqpc-simon |

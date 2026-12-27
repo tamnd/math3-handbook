@@ -21,7 +21,7 @@ A state of one qubit is $\cos \alpha \, \lvert 0 \rangle + \sin \alpha \, \lvert
 To *measure* all qubits of $\lvert \psi \rangle$ gives the result $x$ with probability $a_x^2$. By @eq:bqpc-state these numbers have the sum $1$. We often look at only some of the qubits.
 
 ::: definition def:bqpc-measurement (Measurement of some qubits) {lean="none: Mathlib has no quantum measurements"}
-Let $\lvert \psi \rangle$ be a state of $m$ qubits with the amplitudes $a_{uv}$, where $u$ consists of the first $k$ letters and $v$ of the others. A [[quantum-measurement|**measurement**]] of the first $k$ qubits gives the result $u \in \{0, 1\}^k$ with the probability
+Let $\lvert \psi \rangle$ be a state of $m$ qubits with the amplitudes $a_{uv}$, where $u$ consists of the first $k$ letters and $v$ of the others. A [[quantum-measurement|**quantum measurement**]], or *measurement*, of the first $k$ qubits gives the result $u \in \{0, 1\}^k$ with the probability
 $$ p(u) = \sum_v a_{uv}^2 . $$
 After the result $u$ the state is $\frac{1}{\sqrt{p(u)}} \sum_v a_{uv} \lvert uv \rangle$. A result with $p(u) = 0$ does not occur, and it has no state after it. The same definition holds for each other choice of $k$ qubits.
 :::

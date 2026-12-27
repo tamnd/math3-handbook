@@ -12,7 +12,7 @@ Recall the set $\mathrm{FACTOR}$ of the pairs $\langle N, d \rangle$ of numbers 
 $\mathrm{FACTOR} \in \mathrm{BQP}$.
 :::
 
-P. W. Shor's paper [@shor1997] gives a quantum algorithm with small error that finds the factors of a number of $n$ binary digits in a time polynomial in $n$. Like Simon's algorithm, it finds a hidden period from a function that takes equal values at equal distances. The proof belongs to C38 Quantum Computation. In a preprint of 25 September 2026 that is not refereed, OpenAI claims circuits of polynomial size over a fixed finite set of gates that find all factors with probability $1$ [@openai2026au]. No proof in this book uses the theorem or the claim.
+P. W. Shor's paper [@shor1997] gives a quantum algorithm with small error that finds the factors of a number with $n$ binary digits in a time polynomial in $n$. Like Simon's algorithm, it finds a hidden period from a function that takes equal values at equal distances. The proof belongs to C38 Quantum Computation. In a preprint of 25 September 2026 that is not refereed, OpenAI claims circuits of polynomial size over a fixed finite set of gates that find all factors with probability $1$ [@openai2026au]. No proof in this book uses the theorem or the claim.
 
 ## The forrelation of two functions
 
