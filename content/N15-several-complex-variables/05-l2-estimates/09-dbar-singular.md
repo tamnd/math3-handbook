@@ -29,9 +29,7 @@ $$ \int_{\Omega_b} \lvert u_m \rvert^2 e^{-\varphi_{\varepsilon_l} - 2\sigma} \,
 On $\Omega_b$ the weight $\varphi_{\varepsilon_l} + 2\sigma$ is bounded. As in step 4 for @thm:dbar-hormander, a diagonal sequence converges weakly in $L^2(\Omega_b)$ for all $b$, and its limit $u$ satisfies $\bar\partial u = f$. By @cor:wtop-lower-semicontinuous $u$ has the bound of @eq:dbar-fixed-weight for each $l \ge b$. Now let $l \to \infty$ with $b$ fixed: $e^{-\varphi_{\varepsilon_l}}$ increases to $e^{-\varphi}$, and we use @thm:mct-monotone. Then let $b \to \infty$.
 :::
 
-The order of the two limits matters. The bound for $u_m$ has a weight that depends on $m$. We first compare it with one fixed weight.
-
-@thm:dbar-higher also holds if $\varphi$ is not smooth and $\varphi - c \lvert z \rvert^2$ is plurisubharmonic. The proof is the same: mollify $v = \varphi - c \lvert z \rvert^2$, use the weights $v_{\varepsilon_m} + c \lvert z \rvert^2$ on $\Omega_m$, and leave out $\sigma$.
+@thm:dbar-higher also holds if $\varphi - c \lvert z \rvert^2$ is plurisubharmonic and not smooth, by the same proof: mollify $v = \varphi - c \lvert z \rvert^2$, use the weights $v_{\varepsilon_m} + c \lvert z \rvert^2$ on $\Omega_m$, and leave out $\sigma$.
 
 ## Smooth solutions
 
@@ -50,7 +48,7 @@ The Riemann sums of $\int \kappa_\varepsilon(z - \cdot) \beta(z) \, d\lambda(z)$
 
 *Independence of $\varepsilon$.* Let $\beta$ have compact support in $\Omega^{\varepsilon + \delta}$. We use @eq:dbar-smear for $u_\varepsilon$ and $\kappa_\delta * \beta$, and then with $\varepsilon$ and $\delta$ exchanged:
 $$ \int (\kappa_\delta * u_\varepsilon) \, \beta \, d\lambda = \langle u, \kappa_\varepsilon * \kappa_\delta * \beta \rangle = \int (\kappa_\varepsilon * u_\delta) \, \beta \, d\lambda . $$
-So $\kappa_\delta * u_\varepsilon = \kappa_\varepsilon * u_\delta$ on $\Omega^{\varepsilon + \delta}$. A holomorphic function does not change: $\kappa_\delta * u_\varepsilon = u_\varepsilon$. This is the proof of part 1 of @prop:hsev-mean with the factor $\kappa_\delta$ under the integral, which is constant on circles around the center. So $u_\varepsilon = u_\delta$ on $\Omega^{\varepsilon + \delta}$, and all $u_\varepsilon$ together define one $h \in \mathcal{O}(\Omega)$. For $\varepsilon \to 0$ the right side of @eq:dbar-smear goes to $\langle u, \beta \rangle$ by part 2 of @thm:lcvx-mollifier-density.
+So $\kappa_\delta * u_\varepsilon = \kappa_\varepsilon * u_\delta$ on $\Omega^{\varepsilon + \delta}$. A holomorphic function does not change: $\kappa_\delta * u_\varepsilon = u_\varepsilon$. This is the proof of part 1 of @prop:hsev-mean with the factor $\kappa_\delta$ under the integral, which is constant on circles around the center. So $u_\varepsilon = u_\delta$ on $\Omega^{\varepsilon + \delta}$. Let $h(z)$ be the common value of all $u_\varepsilon(z)$ with $\varepsilon$ less than half the distance from $z$ to the boundary. Then $h \in \mathcal{O}(\Omega)$. For $\varepsilon \to 0$ the right side of @eq:dbar-smear goes to $\langle u, \beta \rangle$ by part 2 of @thm:lcvx-mollifier-density.
 :::
 
 ::: theorem thm:dbar-smooth (Smooth solutions) {lean="none: not in Mathlib"}
@@ -64,7 +62,9 @@ Let $\Omega \subseteq \mathbb{C}^n$ be open, and let $f$ be a $(0, 1)$-form with
 ::: proof
 *Part 1.* Let $P$ be a polydisc with $\overline P \subset \Omega$. By @cor:hart-polydisc there is $v \in C^\infty(P)$ with $\bar\partial v = f$ on $P$. The distribution $u - v$ on $P$ satisfies @lem:dbar-weyl, so $u = v + h$ with $h \in \mathcal{O}(P)$, and $u$ is smooth on $P$. On the intersection of two polydiscs the two smooth functions agree by @prop:lcvx-function-determined.
 
-*Part 2.* A solution in $L^2_{\mathrm{loc}}(\Omega)$ exists by @cor:dbar-local. By part 1 it is smooth, after a change on a set of measure 0. *Part 3.* We do the same with @thm:dbar-singular. The change does not alter the integral.
+*Part 3.* The function $u$ of @thm:dbar-singular is smooth by part 1, after a change on a set of measure 0. The change does not alter the integral.
+
+*Part 2.* Let $p$ be the function of @thm:plsh-exhaustion, and let $A_m$ be the integral of $\lvert f \rvert^2$ over $\{ m - 1 \le p < m \}$. Choose a convex increasing $\chi \in C^\infty(\mathbb{R})$ with $\chi \ge 0$ and $\chi(t) \ge \log(2^m (1 + A_m))$ for $t \ge m - 1 \ge 0$. Then $\int_\Omega \lvert f \rvert^2 e^{-\chi(p)} \, d\lambda \le \int_{\{ p < 0 \}} \lvert f \rvert^2 \, d\lambda + \sum_{m \ge 1} 2^{-m} < \infty$. By part 3 of @prop:plsh-calculus $\chi(p)$ is plurisubharmonic, and we use part 3 of the theorem with $\varphi = \chi(p)$.
 :::
 
 ## Values at a point
@@ -96,12 +96,12 @@ This is the way to prescribe values. Let $\chi$ be smooth with compact support a
 ## Without pseudoconvexity
 
 ::: example ex:dbar-shell (The theorem fails on a shell)
-Let $S = \{ (z, w) \in \mathbb{C}^2 : \frac12 < \lvert (z, w) \rvert < 1 \}$ and $N = \lvert z \rvert^2 + \lvert w \rvert^2$. We take the form $f = (\bar z \, d\bar w - \bar w \, d\bar z) / N^2$ of @eq:hart-form. It is smooth and closed on $S$, and $\lvert f \rvert^2 = N^{-3} < 64$. So for $\varphi = \lvert z \rvert^2 + \lvert w \rvert^2$ the right side of @eq:dbar-hormander is finite.
+Let $D = \{ (z, w) \in \mathbb{C}^2 : \frac12 < \lvert (z, w) \rvert < 1 \}$ and $N = \lvert z \rvert^2 + \lvert w \rvert^2$. We take the form $f = (\bar z \, d\bar w - \bar w \, d\bar z) / N^2$ of @eq:hart-form. It is smooth and closed on $D$, and $\lvert f \rvert^2 = N^{-3} < 64$. So for $\varphi = \lvert z \rvert^2 + \lvert w \rvert^2$ the right side of @eq:dbar-hormander is finite.
 
-But no $u \in L^2_{\mathrm{loc}}(S)$ satisfies $\bar\partial u = f$. By part 1 of @thm:dbar-smooth such a $u$ is smooth. By @eq:hart-first the function $h = z u - \bar w / N$ is holomorphic on $S$. By @thm:hart-extension it extends to a holomorphic function on the ball. So $w \mapsto h(0, w)$ is holomorphic for $\lvert w \rvert < 1$, and its integral over the circle $\lvert w \rvert = \frac34$ is 0. But $h(0, w) = - \frac1w$ on this circle, and the integral is $- 2\pi i$.
+But no $u \in L^2_{\mathrm{loc}}(D)$ satisfies $\bar\partial u = f$. By part 1 of @thm:dbar-smooth such a $u$ is smooth. By @eq:hart-first the function $h = z u - \bar w / N$ is holomorphic on $D$. By @thm:hart-extension it extends to a holomorphic function on the ball. So $w \mapsto h(0, w)$ is holomorphic for $\lvert w \rvert < 1$, and its integral over the circle $\lvert w \rvert = \frac34$ is 0. But $h(0, w) = - \frac1w$ on this circle, and the integral is $- 2\pi i$.
 :::
 
-So @thm:dbar-hormander, @thm:dbar-higher and @cor:dbar-local need a hypothesis on $\Omega$, and $S$ is not pseudoconvex.
+So the theorems need a hypothesis on $\Omega$, and $D$ is not pseudoconvex.
 
 ::: check chk:dbar-singular
 1. For which real $s$ does $\varphi = s \log \lvert z \rvert^2$ on $\Delta$ force $u(0) = 0$ for each continuous $u$ with $\int_\Delta \lvert u \rvert^2 e^{-\varphi} \, d\lambda < \infty$?

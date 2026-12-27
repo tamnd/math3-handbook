@@ -8,10 +8,10 @@ title: Summary
 - For three suitable weights the smooth forms with compact support are dense for the graph norm (@prop:dbar-density). The proof uses @lem:dbar-friedrichs.
 - The Levi form of the weight appears in the basic identity as a term without derivatives (@prop:dbar-identity, @cor:dbar-estimate).
 - Hörmander's theorem: on a pseudoconvex open set each closed $(0, 1)$-form $f$ has a solution with $\int \lvert u \rvert^2 e^{-\varphi} \le \int \lvert f \rvert_\varphi^2 e^{-\varphi}$ (@thm:dbar-hormander). The Levi form may also be degenerate (@cor:dbar-degenerate).
-- If $\varphi - c \lvert z \rvert^2$ is plurisubharmonic, closed $(0, q)$-forms have solutions with the constant $\frac{1}{qc}$ (@thm:dbar-higher). Closed forms in $L^2_{\mathrm{loc}}$ have solutions in $L^2_{\mathrm{loc}}$ (@cor:dbar-local).
-- For every plurisubharmonic weight there is an estimate with the extra factor $(1 + \lvert z \rvert^2)^{-2}$ (@thm:dbar-singular).
+- Let $\Omega$ be pseudoconvex. If $\varphi - c \lvert z \rvert^2$ is plurisubharmonic, closed $(0, q)$-forms have solutions with the constant $\frac{1}{qc}$ (@thm:dbar-higher). Closed forms in $L^2_{\mathrm{loc}}$ have solutions in $L^2_{\mathrm{loc}}$ (@cor:dbar-local).
+- For every plurisubharmonic weight on a pseudoconvex set there is an estimate with the extra factor $(1 + \lvert z \rvert^2)^{-2}$ (@thm:dbar-singular).
 - A distribution $u$ with $\bar\partial u = 0$ is a holomorphic function (@lem:dbar-weyl). For a smooth closed $(0, 1)$-form each solution in $L^2_{\mathrm{loc}}$ is smooth (@thm:dbar-smooth).
-- If $e^{-\varphi}$ is not integrable near $a$, a finite weighted integral forces $u(a) = 0$ (@lem:dbar-vanish).
+- If $e^{-\varphi}$ is not integrable near $a$, a finite weighted integral forces $u(a) = 0$ for continuous $u$ (@lem:dbar-vanish).
 
 ## Symbols
 

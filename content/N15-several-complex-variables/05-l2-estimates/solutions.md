@@ -18,7 +18,7 @@ title: Solutions
 
 ::: answer chk:dbar-one-variable
 1. $\delta \alpha = \partial \bar z - \bar z \cdot \bar z = - \bar z^2$. Further $\delta \bar\partial \alpha = \delta 1 = - \bar z$ and $\bar\partial \delta \alpha = - 2 \bar z$. The difference is $\bar z = \varphi_{z \bar z} \, \alpha$ with $\varphi_{z \bar z} = 1$.
-2. In the dual inequality: we divide by $\sqrt{\varphi_{z \bar z}}$, and in the last step we drop the term with $\lvert \bar\partial \alpha \rvert^2$. For a finite $N$ we also need that $\varphi_{z \bar z}$ is not 0 where $f$ is not 0.
+2. At the start it gives the positive minimum on $K$, so that $f$ is integrable on $K$. In the dual inequality we divide by $\sqrt{\varphi_{z \bar z}}$. For a finite $N$ we also need that $\varphi_{z \bar z}$ is not 0 where $f$ is not 0.
 3. On the disc of radius $R$ take the weight $t \lvert z \rvert^2 / R^2$. Then $\varphi_{z \bar z} = t / R^2$, and the area gives another factor $R^2$. So the bound is $(e^t - 1) \pi R^4 / t^2$, with its least value $4.851 \, R^4$ at the same $t$.
 :::
 
@@ -151,7 +151,7 @@ For $n = 1$ this is $\frac{\pi}{2}$.
 :::
 
 ::: solution exr:dbar-compute
-1. The derivative of $(e^t - 1)/t^2$ is 0 exactly if $t e^t = 2 (e^t - 1)$. The function $t e^t - 2 (e^t - 1)$ is 0 at 0. Its derivative $(t - 1) e^t$ is negative for $t < 1$ and positive for $t > 1$. So there is one zero with $t > 0$, and it is larger than 1. Bisection gives $t = 1.594$ and the bound $4.851$. For all $f$ on the disc this is the inequality $\int_\Delta \lvert u \rvert^2 \le 1.544 \int_\Delta \lvert f \rvert^2$, since $4.851 / \pi = 1.544$.
+1. The derivative of $(e^t - 1)/t^2$ is 0 exactly if $t e^t = 2 (e^t - 1)$. The function $t e^t - 2 (e^t - 1)$ is 0 at 0. Its derivative $(t - 1) e^t$ is negative for $t < 1$ and positive for $t > 1$. So there is one zero with $t > 0$, and it is larger than 1. Bisection gives $t = 1.594$ and the bound $4.851$. For a general $f$ the weight $t \lvert z \rvert^2$ gives $\int_\Delta \lvert u \rvert^2 \le \frac{e^t}{t} \int_\Delta \lvert f \rvert^2$, and the least factor is $e = 2.718$, at $t = 1$.
 2. The function $u = \sum_j \frac{a_j}{j+1} \bar z \lvert z \rvert^{2j}$ is a solution. For $h \in \mathcal{O}(\Delta)$ the mean of $\bar h u$ over each circle is 0. So $u$ is minimal, and
 $$ \int_\Delta \lvert u \rvert^2 \, d\lambda = \pi \sum_{j,k=0}^m \frac{a_j \bar a_k}{(j+1)(k+1)(j+k+2)} , \qquad \int_\Delta \lvert f \rvert^2 \, d\lambda = \pi \sum_{j,k=0}^m \frac{a_j \bar a_k}{j + k + 1} . $$
 The largest quotient is the largest eigenvalue of $B^{-1} A$ for the matrices $A$ and $B$ of the two sums. The program finds it by power iteration.
@@ -203,7 +203,7 @@ func Quotient(m int) float64 {
 }
 ```
 
-It gives $0.5$, $0.68958$, $0.69166$, $0.69166$, $0.69166$ for $m = 0, \ldots, 4$. So the weight $t \lvert z \rvert^2$ gives for these $f$ a bound that is too large by a factor of about $2.2$.
+It gives $0.5$, $0.68958$, $0.69166$, $0.69166$, $0.69166$ for $m = 0, \ldots, 4$. For $f = 1$ the bound of part 1 is $4.851 / \pi = 1.544$ in the place of $0.5$. For all $f$ the weights $t \lvert z \rvert^2$ give the factor $e = 2.718$, which is about $3.9$ times the largest quotient here.
 
 The same package finds minimal solutions for each polynomial $f$ in $z$ and $\bar z$, with exact fractions. The powers of $z$ are orthogonal to each other on the disc and on the plane with the weight $e^{-\lvert z \rvert^2}$, so the projection is a sum.
 

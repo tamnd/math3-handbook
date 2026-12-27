@@ -31,7 +31,7 @@ From Chapter 1 we use @prop:hsev-dbar, @prop:hsev-mean, @eq:hsev-mean and @eq:hs
 - the Cauchy transform @eq:hart-transform and the equation on a polydisc, @cor:hart-polydisc;
 - in examples @prop:hart-punctured and @thm:hart-extension.
 
-From Chapter 4 we use the Levi form, @prop:plsh-operations, @prop:plsh-calculus, @ex:plsh-standard and above all @thm:plsh-exhaustion.
+From Chapter 4 we use @prop:plsh-levi-form, @prop:plsh-operations, @prop:plsh-calculus, @ex:plsh-standard and above all @thm:plsh-exhaustion.
 
 N7 gives these results:
 

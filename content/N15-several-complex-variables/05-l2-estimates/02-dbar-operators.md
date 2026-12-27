@@ -75,5 +75,5 @@ The lemma speaks about one $g$ at a time. The range of $T$ need not be closed (@
 ::: check chk:dbar-operators
 1. Where does the proof of @lem:dbar-functional use that $T$ is a closed operator, and where that $S$ is?
 2. Let $T$ be a bounded operator on all of $H_1$. What is $\operatorname{dom} T^*$?
-3. Let $u$ be a solution of $T u = g$, and let $P$ be the orthogonal projection of $H_1$ onto $\ker T$. Show that $u - P u$ is the solution of least norm.
+3. Let $T$ be closed and $u$ a solution of $T u = g$, and let $P$ be the orthogonal projection of $H_1$ onto $\ker T$. Show that $u - P u$ is the solution of least norm.
 :::

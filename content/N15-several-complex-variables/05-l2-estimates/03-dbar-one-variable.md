@@ -50,7 +50,7 @@ On a compact set $K \subset D$ the function $e^{-\varphi} / \varphi_{z \bar z}$ 
 *The dual inequality.* For $\alpha \in C^\infty_c(D)$ the Cauchy-Schwarz inequality and @lem:dbar-identity-one give
 $$ \lvert (f, \alpha)_\varphi \rvert^2 = \left\lvert \int_D \frac{\bar f}{\sqrt{\varphi_{z \bar z}}} \, \sqrt{\varphi_{z \bar z}} \, \alpha \, e^{-\varphi} \, d\lambda \right\rvert^2 \le N^2 \int_D \varphi_{z \bar z} \, \lvert \alpha \rvert^2 e^{-\varphi} \, d\lambda \le N^2 \, \lVert \delta \alpha \rVert_\varphi^2 . $$
 
-*The functional.* Let $V$ be the space of all $- \delta \alpha$ with $\alpha \in C^\infty_c(D)$, in the Hilbert space $H$ of the measurable functions $u$ with $\int \lvert u \rvert^2 e^{-\varphi} d\lambda < \infty$. By the dual inequality $\ell(- \delta \alpha) = (f, \alpha)_\varphi$ is a well defined linear functional on $V$ with $\lvert \ell(h) \rvert \le N \, \lVert h \rVert_\varphi$. It extends to the closure of $V$. By @thm:hilb-riesz-frechet there is $u \in H$ with $\lVert u \rVert_\varphi \le N$ and $(u, - \delta \alpha)_\varphi = (f, \alpha)_\varphi$ for all $\alpha$.
+*The functional.* Let $V$ be the space of all $- \delta \alpha$ with $\alpha \in C^\infty_c(D)$, in the Hilbert space $H$ (@thm:lsp-riesz-fischer) of the measurable functions $u$ with $\int \lvert u \rvert^2 e^{-\varphi} d\lambda < \infty$. By the dual inequality $\ell(- \delta \alpha) = (f, \alpha)_\varphi$ is a well defined linear functional on $V$ with $\lvert \ell(h) \rvert \le N \, \lVert h \rVert_\varphi$. It extends to the closure of $V$. By @thm:hilb-riesz-frechet there is $u \in H$ with $\lVert u \rVert_\varphi \le N$ and $(u, - \delta \alpha)_\varphi = (f, \alpha)_\varphi$ for all $\alpha$.
 
 *The equation.* Let $\beta \in C^\infty_c(D)$ be given. We put $\alpha = \bar\beta \, e^{\varphi}$. Then $\bar\alpha \, e^{-\varphi} = \beta$, and the conjugate of $e^{-\varphi} \delta \alpha = \partial \bar\beta$ is $\bar\partial \beta$. The conjugate of the last equation is $(- \delta \alpha, u)_\varphi = (\alpha, f)_\varphi$, and this is @eq:dbar-weak-one.
 :::
@@ -66,7 +66,7 @@ It is orthogonal to the entire functions, since $z^2 h(z)$ has the mean 0 over c
 ::: example ex:dbar-disc (The best weight for the disc)
 Now let $D = \Delta$ and $f = 1$, and look for a solution with a small integral $\int_\Delta \lvert u \rvert^2 d\lambda$ without a weight. The theorem needs a weight with $\varphi_{z \bar z} > 0$. We take $\varphi = t \lvert z \rvert^2$ and use $e^{-t} \le e^{-\varphi} \le 1$ on $\Delta$:
 $$ \int_\Delta \lvert u \rvert^2 \, d\lambda \le e^t \int_\Delta \lvert u \rvert^2 e^{-\varphi} \, d\lambda \le e^t \int_\Delta \frac{e^{-t \lvert z \rvert^2}}{t} \, d\lambda = \frac{(e^t - 1) \, \pi}{t^2} . $$ {#eq:dbar-disc-bound}
-@fig:dbar-constant shows the right side. The least value is $4.851$, at $t = 1.594$. The solution of least norm is again $\bar z$, with the integral $\frac{\pi}{2} = 1.571$. The bound is too large by a factor of about 3, but it holds for each $f$. With $t = 1$ we get $\int_\Delta \lvert u \rvert^2 d\lambda \le e \int_\Delta \lvert f \rvert^2 d\lambda$.
+@fig:dbar-constant shows the right side. The least value is $4.851$, at $t = 1.594$. The solution of least norm is again $\bar z$, with the integral $\frac{\pi}{2} = 1.571$. The bound is too large by a factor of about 3. For each $f$ the choice $t = 1$ gives $\int_\Delta \lvert u \rvert^2 d\lambda \le e \int_\Delta \lvert f \rvert^2 d\lambda$.
 :::
 
 ::: figure fig:dbar-constant {fig=n15-dbar-constant width=0.7}

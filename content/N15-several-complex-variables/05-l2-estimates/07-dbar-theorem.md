@@ -27,7 +27,7 @@ So $\lvert f \rvert_\varphi^2$ is also the maximum of $\lvert \sum \bar f_j g_j 
 ## The theorem
 
 ::: theorem thm:dbar-hormander (Hörmander's $L^2$ theorem) {lean="none: not in Mathlib"}
-Let $\Omega \subseteq \mathbb{C}^n$ be pseudoconvex, and let $\varphi \in C^\infty(\Omega)$ be a real function whose Levi form is positive definite at each point. Let $f$ be a $(0, 1)$-form with measurable coefficients and
+Let $\Omega \subseteq \mathbb{C}^n$ be pseudoconvex, and let $\varphi \in C^\infty(\Omega)$ be a real function whose Levi form is positive definite at each point. Let $f$ be a $(0, 1)$-form with measurable coefficients and, with $\lvert f \rvert_\varphi$ of @lem:dbar-levi-norm,
 $$ \int_\Omega \lvert f \rvert_\varphi^2 \, e^{-\varphi} \, d\lambda < \infty , \qquad \bar\partial f = 0 \ \text{ in the sense of distributions.} $$
 Then there is $u \in L^2(\Omega, \varphi)$ with $\bar\partial u = f$ in the sense of distributions and
 $$ \int_\Omega \lvert u \rvert^2 e^{-\varphi} \, d\lambda \le \int_\Omega \lvert f \rvert_\varphi^2 \, e^{-\varphi} \, d\lambda . $$ {#eq:dbar-hormander}
@@ -51,7 +51,7 @@ Let $N^2$ be the right side of @eq:dbar-hormander, and let $a > 0$ and $\varepsi
 
 **Step 2.** Let $\Lambda(z)$ be the largest eigenvalue of $(\varphi_{j \bar k}(z))$, and let $\mu(z) > 0$ be the least eigenvalue of the matrix of $p$. Both are continuous. We look for $\chi \in C^\infty(\mathbb{R})$ with $\chi = 0$ on $(-\infty, a]$, $\chi' \ge 0$, $\chi'' \ge 0$ and, at all points with $p \ge a + 1$,
 $$ \chi(p) \ge 2 \psi + \log(1 + \Lambda) , \qquad \chi'(p) \, \mu \ge \Big( 1 + \frac1\varepsilon \Big) \lvert \partial \psi \rvert^2 . $$ {#eq:dbar-chi}
-For $t \in \mathbb{R}$ let $m(t)$ be the sum of the maxima of $2\psi + \log(1 + \Lambda)$ and of $(1 + \frac1\varepsilon) \lvert \partial \psi \rvert^2 / \mu$ on the compact set $\{ p \le t \}$. This is a finite increasing function of $t$. There is $h \in C^\infty(\mathbb{R})$, increasing, with $h = 0$ on $(-\infty, a]$ and $h(t) \ge 2 m(t + 1)$ for $t \ge a + \frac12$: we add smooth steps, one on each interval of length $\frac12$. Let $\chi(t) = \int_a^t h(s) \, ds$ for $t \ge a$ and 0 for $t < a$. For $t \ge a + 1$ we have $\chi'(t) = h(t) \ge m(t)$, and $\chi(t) \ge \int_{t - 1/2}^t h \ge m(t)$. This gives @eq:dbar-chi.
+For $t \in \mathbb{R}$ let $m(t)$ be the sum of the maxima of $2\psi + \log(1 + \Lambda)$ and of $(1 + \frac1\varepsilon) \lvert \partial \psi \rvert^2 / \mu$ on the compact set $\{ p \le t \}$, and 0 if this set is empty. This is a finite increasing function of $t$. There is $h \in C^\infty(\mathbb{R})$, increasing, with $h = 0$ on $(-\infty, a]$ and $h(t) \ge 2 m(t + 1)$ for $t \ge a + \frac12$: we add smooth steps, one on each interval of length $\frac12$. Let $\chi(t) = \int_a^t h(s) \, ds$ for $t \ge a$ and 0 for $t < a$. For $t \ge a + 1$ we have $\chi'(t) = h(t) \ge m(t)$, and $\chi(t) \ge \int_{t - 1/2}^t h \ge m(t)$. This gives @eq:dbar-chi.
 
 Let $\Phi = \varphi + \chi(p)$. We take the weights
 $$ \varphi_1 = \Phi - 2 \psi , \qquad \varphi_2 = \Phi - \psi , \qquad \varphi_3 = \Phi $$
@@ -77,7 +77,7 @@ Let $b \to \infty$ and use @thm:mct-monotone: this is @eq:dbar-hormander.
 In @fig:dbar-limit the solutions are bounded on larger and larger sets. The minimal solution of @def:dbar-minimal satisfies the bound too.
 
 ::: figure fig:dbar-limit {fig=n15-dbar-limit width=0.75}
-Three solutions $u_1, u_2, u_3$ on an interval that stands for $\Omega$. The solution $u_m$ can be large outside $\Omega_m$.
+A sketch: three solutions $u_1, u_2, u_3$ on an interval that stands for $\Omega$. The solution $u_m$ can be large outside $\Omega_m$.
 :::
 
 ## A degenerate Levi form
@@ -92,7 +92,7 @@ $$ \bar\partial u = f \qquad \text{and} \qquad \int_\Omega \lvert u \rvert^2 e^{
 :::
 
 ::: proof
-With $w = f(z)$ we get $\lvert f \rvert^2 \le \Lambda H$. So the coefficients are in $L^2_{\mathrm{loc}}(\Omega)$. For $s > 0$ let $\varphi_s = \varphi + s \lvert z \rvert^2$. Its Levi form is that of $\varphi$ plus $s \lvert w \rvert^2$, so it is positive definite, and $\lvert f \rvert_{\varphi_s}^2 \le H$ by @lem:dbar-levi-norm. @thm:dbar-hormander gives $u_s$ with $\bar\partial u_s = f$ and
+With $w = f(z)$ we get $\lvert f \rvert^2 \le \Lambda H$. So the coefficients are in $L^2_{\mathrm{loc}}(\Omega)$. For $s > 0$ let $\varphi_s = \varphi + s \lvert z \rvert^2$. Its Levi form is that of $\varphi$, which is $\ge 0$ by @prop:plsh-levi-form, plus $s \lvert w \rvert^2$. So it is positive definite, and $\lvert f \rvert_{\varphi_s}^2 \le H$ by @lem:dbar-levi-norm. @thm:dbar-hormander gives $u_s$ with $\bar\partial u_s = f$ and
 $$ \int_\Omega \lvert u_s \rvert^2 e^{-\varphi - s \lvert z \rvert^2} \, d\lambda \le \int_\Omega H \, e^{-\varphi - s \lvert z \rvert^2} \, d\lambda \le \int_\Omega H \, e^{-\varphi} \, d\lambda . $$
 So the functions $v_s = u_s \, e^{-s \lvert z \rvert^2 / 2}$ are bounded in $L^2(\Omega, \varphi)$. For a sequence $s \to 0$ they converge weakly to some $u$, whose norm has the same bound. For $\beta \in C^\infty_c(\Omega)$ we have $\int u_s \, \bar\partial_j \beta \, d\lambda = \int v_s \, e^{s \lvert z \rvert^2 / 2} \, \bar\partial_j \beta \, d\lambda \to \int u \, \bar\partial_j \beta \, d\lambda$, since $e^{s \lvert z \rvert^2/2} \to 1$ uniformly on the support of $\beta$. So $\bar\partial u = f$.
 :::

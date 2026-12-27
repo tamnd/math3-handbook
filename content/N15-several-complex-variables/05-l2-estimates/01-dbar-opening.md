@@ -26,7 +26,7 @@ Another solution cannot do better. Let $h$ be entire. The function $z \, h(z)$ i
 $$ \int_{\lvert z \rvert < R} \lvert \bar z + h \rvert^2 e^{-t \lvert z \rvert^2} \, d\lambda = \int_{\lvert z \rvert < R} \lvert z \rvert^2 e^{-t \lvert z \rvert^2} \, d\lambda + \int_{\lvert z \rvert < R} \lvert h \rvert^2 e^{-t \lvert z \rvert^2} \, d\lambda $$ {#eq:dbar-pythagoras}
 for each $R$, because $\lvert \bar z + h \rvert^2 = \lvert z \rvert^2 + \lvert h \rvert^2 + 2 \operatorname{Re}(z h)$. For $R \to \infty$ we see that $\bar z$ has the least norm of all solutions, and that $\bar z$ is orthogonal to the entire functions in the weighted space.
 
-Two questions are open. Does each $f$ with $\int \lvert f \rvert^2 e^{-\lvert z \rvert^2} d\lambda < \infty$ have a solution $u$ with
+Two questions remain. Does each $f$ with $\int \lvert f \rvert^2 e^{-\lvert z \rvert^2} d\lambda < \infty$ have a solution $u$ with
 $$ \int_{\mathbb{C}} \lvert u \rvert^2 e^{-\lvert z \rvert^2} \, d\lambda \le \int_{\mathbb{C}} \lvert f \rvert^2 e^{-\lvert z \rvert^2} \, d\lambda \ ? $$ {#eq:dbar-question}
 And is there such a bound in several variables, on domains for which we know no kernel?
 

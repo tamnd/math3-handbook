@@ -20,7 +20,7 @@ In the language of N12, $T T^* + S^* S$ is a self-adjoint operator on the space 
 
 ## Link: energy methods
 
-In N9 a solution of $- \Delta u = f$ comes from the identity $\int \lvert \nabla u \rvert^2 = \int f u$ and an inequality of Poincaré. The pattern is the same here, but the positive term contains no derivatives. Its factor is the Levi form of a weight that we choose.
+In N9 a solution of $- \Delta u = f$ comes from the identity $\int \lvert \nabla u \rvert^2 = \int f u$ and an inequality of Poincaré. Here the positive term is the Levi form of a weight that we choose.
 
 ## Other books
 

@@ -38,7 +38,11 @@ ALT = ("Two charts over the real axis. Left: the graph of log |z|^2 goes down wi
 @figure("n15-dbar-pole", size=(WIDE, 2.3), panels=2, aspect="auto", share=False, alt=ALT)
 def pole(a, b):
     a.view(-2.35, 2.75, -4.7, 6.2)
-    a.axes(-2.1, 2.1, -4.2, 5.2, xlabel="", ylabel="", xticks=(-1, 1), yticks=(), zero="", over=0.3)
+    a.axes(-2.1, 2.1, -4.2, 5.2, xlabel="", ylabel="", xticks=(), yticks=(), zero="", over=0.3)
+    a.path([(-1, -0.12), (-1, 0.12)], color="ink", width=0.8)
+    a.path([(1, -0.12), (1, 0.12)], color="ink", width=0.8)
+    a.label((-1, 0), "-1", pos="below left", size="footnotesize", gap=2)
+    a.label((1, 0), "1", pos="below right", size="footnotesize", gap=2)
     a.label((2.4, 0), "x", pos="right", gap=2)
     for s in (-1, 1):
         t = np.geomspace(A, 2.05, 80)
@@ -54,7 +58,7 @@ def pole(a, b):
     b.path(np.column_stack([t, t ** 2 / 2 + 0.25]), color="accent", width=1.4)
     b.point((0, 0), r=1.9)
     b.point((0, 0.25), hollow=True, r=2.2, color="accent")
-    b.label((0, 0.39), "0.25", pos="right", size="footnotesize", gap=3)
+    b.label((0, 0.25), "0.25", pos="below right", size="footnotesize", gap=3)
     b.label((1, 0.5), r"\frac12 \bar z^2", pos="right", size="footnotesize", gap=3)
     b.label((1, 0.75), r"\frac12 \bar z^2 + \frac14", pos="above", size="footnotesize", color="accent", gap=3)
     a.caption, b.caption = "a weight with a pole", "two solutions"

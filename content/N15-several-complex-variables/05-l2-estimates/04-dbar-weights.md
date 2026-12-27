@@ -36,7 +36,7 @@ Each form with coefficients in $C^\infty_c(\Omega)$ is in the domain. These form
 :::
 
 ::: definition def:dbar-minimal (Minimal solution) {lean="none: not in Mathlib"}
-Let $f \in L^2_{(0,q)}(\Omega, \varphi)$, and suppose that $\bar\partial u = f$ has a solution in $L^2_{(0,q-1)}(\Omega, \varphi)$. The **minimal solution of the $\bar\partial$-equation** for the weight $\varphi$ is the solution $u$ in this space that is orthogonal to all $h \in L^2_{(0,q-1)}(\Omega, \varphi)$ with $\bar\partial h = 0$.
+Let $f$ be a $(0, q)$-form with coefficients in $L^2_{\mathrm{loc}}(\Omega)$, and suppose that $\bar\partial u = f$ has a solution in $L^2_{(0,q-1)}(\Omega, \varphi)$. The **minimal solution of the $\bar\partial$-equation** for the weight $\varphi$ is the solution $u$ in this space that is orthogonal to all $h \in L^2_{(0,q-1)}(\Omega, \varphi)$ with $\bar\partial h = 0$.
 :::
 
 It exists, and it is unique. The forms $h$ with $\bar\partial h = 0$ are a closed subspace $Z$, by the argument of the last proof. If $v$ is any solution and $P$ the projection onto $Z$, then $u = v - P v$ is a solution orthogonal to $Z$. All solutions are $u + h$ with $h \in Z$, and $\lVert u + h \rVert^2 = \lVert u \rVert^2 + \lVert h \rVert^2$. So $u$ is the only solution orthogonal to $Z$, and it is the one of least norm. This norm is the distance from $v$ to $Z$. For $q = 1$ the space $Z$ consists of the holomorphic functions in $L^2(\Omega, \varphi)$, by @lem:dbar-weyl. On $\mathbb{C}$ with $\varphi = \lvert z \rvert^2$ the function $\bar z$ is the minimal solution for $f = d\bar z$.

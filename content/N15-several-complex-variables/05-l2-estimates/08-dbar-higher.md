@@ -68,7 +68,7 @@ A form of type $(p, q)$ is $\sum_I' dz_I \wedge f_I$ with $(0, q)$-forms $f_I$, 
 ## No weight
 
 ::: corollary cor:dbar-local (Solutions in $L^2_{\mathrm{loc}}$) {lean="none: not in Mathlib"}
-Let $\Omega \subseteq \mathbb{C}^n$ be pseudoconvex and $q \ge 1$. Let $f$ be a $(0, q)$-form with coefficients in $L^2_{\mathrm{loc}}(\Omega)$ and $\bar\partial f = 0$ in the sense of distributions. Then there is a $(0, q-1)$-form $u$ with coefficients in $L^2_{\mathrm{loc}}(\Omega)$ and $\bar\partial u = f$.
+Let $\Omega \subseteq \mathbb{C}^n$ be pseudoconvex and $1 \le q \le n$. Let $f$ be a $(0, q)$-form with coefficients in $L^2_{\mathrm{loc}}(\Omega)$ and $\bar\partial f = 0$ in the sense of distributions. Then there is a $(0, q-1)$-form $u$ with coefficients in $L^2_{\mathrm{loc}}(\Omega)$ and $\bar\partial u = f$.
 :::
 
 ::: proof

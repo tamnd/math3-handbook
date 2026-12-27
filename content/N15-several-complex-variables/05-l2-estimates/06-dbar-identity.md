@@ -6,15 +6,15 @@ In one variable everything came from @lem:dbar-identity-one. For $(0, 1)$-forms 
 
 Let $\Omega \subseteq \mathbb{C}^n$ be open and $\varphi \in C^\infty(\Omega)$ real. We write $\varphi_{j \bar k} = \partial_j \bar\partial_k \varphi$ and, for a function $v$,
 $$ \delta_j v = e^{\varphi} \, \partial_j (e^{-\varphi} v) = \partial_j v - (\partial_j \varphi) \, v . $$ {#eq:dbar-delta}
-As in @eq:dbar-parts-one and @eq:dbar-commutator-one, for $v, w \in C^1(\Omega)$, one of them with compact support,
+The integral of $\bar\partial_j (\bar v w e^{-\varphi})$ or $\partial_j (\bar v w e^{-\varphi})$ is 0 if $v, w \in C^1(\Omega)$ and one of them has compact support. By the product rule
 $$ (v, \bar\partial_j w)_\varphi = - (\delta_j v, w)_\varphi , \qquad (v, \delta_j w)_\varphi = - (\bar\partial_j v, w)_\varphi , $$ {#eq:dbar-parts}
-and for functions of class $C^2$
+and for functions of class $C^2$, since $\delta_j = \partial_j - \partial_j \varphi$,
 $$ \delta_j \bar\partial_k - \bar\partial_k \delta_j = \varphi_{j \bar k} . $$ {#eq:dbar-commutator-n}
 
 ## The identity
 
 ::: proposition prop:dbar-identity (The basic identity) {lean="none: not in Mathlib"}
-Let $\Omega \subseteq \mathbb{C}^n$ be open, $\varphi \in C^\infty(\Omega)$ real, and let $f = \sum f_j \, d\bar z_j$ have coefficients in $C^2(\Omega)$ with compact support. Then
+Let $\Omega \subseteq \mathbb{C}^n$ be open, $\varphi \in C^\infty(\Omega)$ real, and let $f = \sum f_j \, d\bar z_j$ have coefficients in $C^2(\Omega)$ with compact support. With $\delta_j$ of @eq:dbar-delta
 $$ \int_\Omega \Big\lvert \sum_{j=1}^n \delta_j f_j \Big\rvert^2 e^{-\varphi} \, d\lambda + \int_\Omega \lvert \bar\partial f \rvert^2 e^{-\varphi} \, d\lambda = \sum_{j,k=1}^n \int_\Omega \lvert \bar\partial_k f_j \rvert^2 e^{-\varphi} \, d\lambda + \int_\Omega \sum_{j,k=1}^n \varphi_{j \bar k} \, f_j \bar f_k \, e^{-\varphi} \, d\lambda . $$ {#eq:dbar-identity}
 :::
 

@@ -42,7 +42,7 @@ Let $T$ be the bounded operator on $\ell^2$ with $T e_k = \frac1k e_k$ for $k \g
 :::
 
 ::: exercise exr:dbar-zero-origin {level=2}
-Let $f \in C^\infty(\mathbb{C})$ with $I = \int_{\mathbb{C}} \lvert f \rvert^2 \lvert z \rvert^{-2} e^{-\lvert z \rvert^2} \, d\lambda < \infty$. Use only @thm:dbar-one-variable, and not @thm:dbar-singular, to find a smooth solution of $\bar\partial u = f$ on $\mathbb{C}$ with $u(0) = 0$ and $\int_{\mathbb{C}} \lvert u \rvert^2 \lvert z \rvert^{-2} e^{-\lvert z \rvert^2} \, d\lambda \le I$.
+Let $f \in C^\infty(\mathbb{C})$ with $I = \int_{\mathbb{C}} \lvert f \rvert^2 \lvert z \rvert^{-2} e^{-\lvert z \rvert^2} \, d\lambda < \infty$. Use @thm:dbar-one-variable, and not @thm:dbar-singular, to find a smooth solution of $\bar\partial u = f$ on $\mathbb{C}$ with $u(0) = 0$ and $\int_{\mathbb{C}} \lvert u \rvert^2 \lvert z \rvert^{-2} e^{-\lvert z \rvert^2} \, d\lambda \le I$.
 :::
 
 ::: exercise exr:dbar-poincare {level=2}
