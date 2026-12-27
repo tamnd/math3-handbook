@@ -43,12 +43,12 @@ for _k in range(1, 145):
     assert level(steep(_b), _b) < level(steep(_b - 0.01), _b - 0.01)
     assert solve(_b, 1, -1) < steep(_b) < solve(_b, 1, 1)
 
-BS = [-B + 2 * B * k / 200 for k in range(201)]
+BS = [-B + 2 * B * k / 500 for k in range(501)]
 
 
 def branch(lev, side, bs):
     pts = [(solve(b, lev, side), b) for b in bs]
-    return [p for p in pts if abs(p[0]) <= A]
+    return [p for p in pts if abs(p[0]) <= A + 0.12]
 
 
 ALT = ("A square with thin level lines around a saddle point in its center. Two thick lines cross there at a right angle. "

@@ -38,11 +38,13 @@ ALT = ("Left: three curves on the interval from -1 to 1, all with the value 1 at
 @figure("n23-sdpt-peak", size=(FULL, 2.1), aspect="auto", alt=ALT, panels=2)
 def peak(left, right):
     left.axes(-1, 1, 0, 1.05, xlabel="t", ylabel="", xticks=[-1, 1], yticks=[1], over=0.06, zero="0")
-    for n, col, at in ((10, "series1", 0.33), (100, "series2", 0.125), (1000, "series3", 0.0)):
+    for n, col, at in ((10, "series1", None), (100, "series2", (0.32, 0.88)), (1000, "series3", (-0.32, 0.88))):
         left.function(lambda t, n=n: f(t, n), -1, 1, n=400, color=col, width=1.2)
         if at:
-            left.label((at, f(at, n)), f"n = {n}", pos="right", size="scriptsize", color=col, gap=3)
-    left.label((-0.03, 0.62), "n = 1000", pos="left", size="scriptsize", color="series3", gap=16)
+            t = math.copysign(math.sqrt(1 - 0.6 ** (1 / n)), at[0])
+            left.segment((t, 0.6), at, color=col, width=0.5)
+            left.label(at, f"n = {n}", pos="right" if t > 0 else "left", size="scriptsize", color=col, gap=2)
+    left.label((0.36, f(0.36, 10)), "n = 10", pos="right", size="scriptsize", color="series1", gap=5)
     right.axes(-3, 3, 0, 1.05, xlabel="s", ylabel="", xticks=[-2, -1, 1, 2], yticks=[1], over=0.12, zero="0")
     for n, col, at in ((2, "series4", -0.95), (10, "series1", 1.0)):
         r = min(3.0, math.sqrt(n))

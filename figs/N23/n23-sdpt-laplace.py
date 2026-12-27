@@ -43,9 +43,11 @@ def laplace(left, right):
     left.label((2.2, phi(2.2)), r"\varphi(t) = t - \ln t", pos="above", size="footnotesize", color="series1", gap=8)
     right.region([(1 - R, 0), (1 + R, 0), (1 + R, 1), (1 - R, 1)], color="muted", k=0.82)
     right.axes(0, 3, 0, 1.05, xlabel="t", ylabel="", xticks=[1, 2, 3], yticks=[1], over=0.12, zero="0")
-    for x, col, at in ((5, "series1", 1.75), (20, "series2", 1.3), (100, "series3", 0)):
+    for x, col, at in ((5, "series1", 1.75), (20, "series2", 0), (100, "series3", 0)):
         right.function(lambda t, x=x: w(t, x), 0.002, 3, n=500, color=col, width=1.2)
         if at:
             right.label((at, w(at, x)), f"x = {x}", pos="right", size="scriptsize", color=col, gap=4)
     right.segment((1.08, w(1.08, 100)), (1.62, 0.9), color="series3", width=0.5)
     right.label((1.62, 0.9), "x = 100", pos="right", size="scriptsize", color="series3", gap=2)
+    right.segment((0.8, w(0.8, 20)), (0.5, 0.9), color="series2", width=0.5)
+    right.label((0.5, 0.9), "x = 20", pos="left", size="scriptsize", color="series2", gap=2)

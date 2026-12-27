@@ -33,8 +33,10 @@ ALT = ("Left: a wave between -1 and 1 on the interval from 0 to 1. It begins fla
 
 @figure("n23-sdpt-fresnel", size=(FULL * 0.95, 2.1), aspect="auto", alt=ALT, panels=2)
 def fresnel(left, right):
-    left.axes(0, 1, -1.05, 1.05, xlabel="t", ylabel="", xticks=[0.5, 1], yticks=[-1, 1], over=0.05, zero="0")
-    left.function(f, 0, 1, n=900, color="series1", width=0.9)
-    right.axes(0, 1, 0, 0.105, xlabel="u", ylabel="", xticks=[0.5, 1], yticks=[0.05, 0.1], over=0.05, zero="0")
+    left.axes(0, 1, -1.05, 1.05, xlabel="t", ylabel="", xticks=[0, 0.5, 1], yticks=[-1, 0, 1], over=0.05, zero="",
+              origin=(0, -1.05))
+    left.segment((0, 0), (1, 0), color="muted", width=0.5)
+    left.path([(math.sqrt(k / 1000), math.cos(k / 10)) for k in range(1001)], color="series1", width=0.9)
+    right.axes(0, 1, 0, 0.105, xlabel="u", ylabel="", xticks=[0, 0.5, 1], yticks=[0.05, 0.1], over=0.05, zero="")
     right.segment((0, LEVEL), (1, LEVEL), color="ink", width=0.7, dash="dashed")
     right.path(TABLE[::4], color="series2", width=1.1)
