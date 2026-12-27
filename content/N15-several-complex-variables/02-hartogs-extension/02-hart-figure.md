@@ -53,7 +53,7 @@ The formula for $f$ makes sense at $(0.8, 0.3)$ too, and it gives $e^{0.24} / 0.
 | 16 | 1.412565 | $6.6 \cdot 10^{-5}$ |
 | 32 | 1.412499 | $1.0 \cdot 10^{-9}$ |
 
-By @prop:cif-trapezoid-error two ratios decide about the error. The pole of the kernel gives $\lvert w \rvert / c = 0.3 / 0.6 = \frac12$. The function $\zeta \mapsto f(0.8, \zeta)$ has its pole at $\zeta = 1.2$, and this gives $0.6 / 1.2 = \frac12$. So we expect errors that fall like $2^{-N}$, up to a constant.
+As in @prop:cif-trapezoid-error, two ratios decide about the error. The pole of the kernel gives $\lvert w \rvert / c = 0.3 / 0.6 = \frac12$. The function $\zeta \mapsto f(0.8, \zeta)$ has its pole at $\zeta = 1.2$, and this gives $0.6 / 1.2 = \frac12$. So we expect errors that fall like $2^{-N}$, up to a constant.
 :::
 
 ```go file=examples/N15/hartogs/hartogs.go region=extend
