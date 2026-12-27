@@ -1,0 +1,10 @@
+key: macintyrewilkie1996
+type: incollection
+authors: [Angus Macintyre, A. J. Wilkie]
+title: On the decidability of the real exponential field
+booktitle: "Kreiseliana: About and Around Georg Kreisel"
+publisher: A K Peters
+year: 1996
+pages: 441-467
+open: false
+note: Proves that the theory of the real exponential field is decidable if Schanuel's conjecture for the real numbers holds.

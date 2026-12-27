@@ -1,0 +1,12 @@
+key: nehari1957
+type: article
+authors: [Zeev Nehari]
+title: On bounded bilinear forms
+journal: Annals of Mathematics
+volume: 65
+number: 1
+year: 1957
+pages: 153-162
+doi: 10.2307/1969670
+open: false
+note: Proves that a Hankel matrix is bounded exactly when it has a bounded symbol, with equality of the norms for the best symbol.
