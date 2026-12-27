@@ -1,0 +1,12 @@
+key: hofer1990
+type: article
+authors: [Helmut Hofer]
+title: On the topological properties of symplectic maps
+journal: "Proceedings of the Royal Society of Edinburgh: Section A Mathematics"
+volume: 115
+number: 1-2
+year: 1990
+pages: 25-38
+doi: 10.1017/S0308210500024549
+open: false
+note: Defines the norm on the group of compactly supported Hamiltonian diffeomorphisms of R^2n that now carries the name of Hofer.

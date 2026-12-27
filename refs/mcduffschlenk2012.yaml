@@ -1,0 +1,13 @@
+key: mcduffschlenk2012
+type: article
+authors: [Dusa McDuff, Felix Schlenk]
+title: The embedding capacity of 4-dimensional symplectic ellipsoids
+journal: Annals of Mathematics
+volume: 175
+number: 3
+year: 2012
+pages: 1191-1282
+doi: 10.4007/annals.2012.175.3.5
+arxiv: "0912.0532"
+open: true
+note: Computes the smallest ball into which the ellipsoid E(1, a) embeds, for all a >= 1. The answer begins with an infinite staircase built from the odd Fibonacci numbers.
