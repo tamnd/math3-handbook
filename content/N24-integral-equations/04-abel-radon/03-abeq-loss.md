@@ -52,9 +52,9 @@ $$ \frac{1}{2\pi n} \le \frac{2}{(4n - 3)\pi} = s_{2n - 1}(V) \le s_n(J^\beta) \
 Divide by the last two factors.
 :::
 
-The lower bound costs almost nothing, because $J^\beta$ and $J^{1 - \beta}$ share the loss of $V$, and neither can take more than its part.
+The proof of the lower bound is short, because the upper bound for $J^{1 - \beta}$ and the known singular values of $V$ give it.
 
-The constants of the theorem are not sharp. The exact limit is known: $n^\beta s_n(J^\beta) \to \pi^{-\beta}$ as $n \to \infty$. We state this without proof; see [@dostanic1993] and [@burman2007]. The program `SingularValues` in `examples/N24/abel` computes the numbers from a matrix of $J^\beta$ in Legendre polynomials. @fig:abeq-singular shows them.
+The constants of the theorem are not sharp. The exact limit is known: $n^\beta s_n(J^\beta) \to \pi^{-\beta}$ as $n \to \infty$. We state this without proof; see [@dostanic1993] for $\beta \le \frac12$ and [@vugorenflo1995] for all orders. The program `SingularValues` in `examples/N24/abel` computes the numbers from a matrix of $J^\beta$ in Legendre polynomials. @fig:abeq-singular shows them.
 
 | $n$ | 1 | 2 | 4 | 8 | 16 | 32 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -72,6 +72,6 @@ For $\alpha = \frac12$ this has a simple meaning. Suppose that the data have an 
 
 ::: check chk:abeq-loss
 1. Use the limit above to estimate for how many $n$ we have $s_n(J^{1/2}) \ge 0.01$. Compare with $V$.
-2. For which $\beta$ is $J^\beta$ a Hilbert-Schmidt operator on $L^2(0, 1)$? Read the answer from @thm:abeq-singular-values, and then from the kernel.
+2. For which $\beta \in (0, 1]$ is $J^\beta$ a Hilbert-Schmidt operator on $L^2(0, 1)$? Read the answer from @thm:abeq-singular-values, and then from the kernel.
 3. For $\beta = 1$ the first formula in the proof of @prop:abeq-smoothing has another value of $\lVert d \rVert_1$. Which one?
 :::

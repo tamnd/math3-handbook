@@ -63,7 +63,7 @@ In medicine this is the interior problem: rays through a small region of the bod
 :::
 
 ::: check chk:abeq-radon
-1. Use @eq:abeq-center for $f(x) = e^{-\pi |x|^2}$ and compute $f(0)$ from its line transform.
+1. Use @eq:abeq-center for $f(x) = e^{-\pi |x|^2}$ and compute $f(0)$ from its line transform. This function has no compact support, but the formula holds for it too.
 2. Let $f(x) = 0$ for $|x| \ge b$. For which $q$ is $F_x(q) = 0$ for certain?
 3. Let $f$ be the function 1 on the disc $|x| < 1$ and 0 outside, and let $|x| > 1$. Then $f(x) = 0$. Is $F_x'(q)$ of one sign? Why can the integral in @eq:abeq-radon be 0?
 :::

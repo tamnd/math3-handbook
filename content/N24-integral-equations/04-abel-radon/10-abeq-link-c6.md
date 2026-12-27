@@ -10,7 +10,7 @@ C6, Section 8.8 has the same transform @def:imgp-radon, with $s$ for our $p$. Th
 
 C6 computes $f$ from $Rf$ by [[filtered-back-projection|filtered back-projection]] (@thm:imgp-filtered-back-projection): multiply $\hat g(\varphi, \sigma)$ by $|\sigma|$, transform back, and integrate over all lines through $x$. Radon's formula @eq:abeq-radon does the two steps in the other order. It first takes the mean over the lines at each distance from $x$, and then it filters with $-\frac{1}{\pi q} \frac{d}{dq}$. For one point $x$ the second order needs one sum over $q$. For a whole picture the first order is faster, because the filter acts only once on each angle.
 
-The factor $|\sigma|$ is not a mistake against the factor $|\sigma|^{1/2}$ of @thm:abeq-stability. The integral over the lines through $x$ is itself smoothing, and it gives the other half back.
+The factor $|\sigma|$ does not contradict the factor $|\sigma|^{1/2}$ of @thm:abeq-stability. The integral over the lines through $x$ is itself smoothing, and it gives the other half back.
 
 ## How many lines? {#sec:abeq-link-sampling link=C6}
 

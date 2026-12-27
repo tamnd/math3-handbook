@@ -14,8 +14,8 @@ Here $S'$ is the unknown function, and it stands only under the integral. This i
 
 A length on the wire is at least the difference of the heights, so $S'(y) \ge 1$. For $S' = 1$ the bead falls straight down, and $T(h) = \sqrt{2h/g}$. No wire is faster than this.
 
-For a given wire the integral is easy to compute, if we first remove the root. The substitution $y = h \sin^2 x$ in @eq:abeq-descent gives
-$$ T(h) = \sqrt{\frac{2h}{g}} \int_0^{\pi/2} S'(h \sin^2 x) \, \sin x \, dx . $$ {#eq:abeq-descent-sine}
+For a given wire the integral is easy to compute, if we first remove the root. The substitution $y = h \sin^2 \psi$ in @eq:abeq-descent gives
+$$ T(h) = \sqrt{\frac{2h}{g}} \int_0^{\pi/2} S'(h \sin^2 \psi) \, \sin \psi \, d\psi . $$ {#eq:abeq-descent-sine}
 
 ::: algorithm alg:abeq-descent (The time of descent)
 Input: a function `ds` that returns $S'(y)$, the height $h$, the number $g$ and the number $n$ of steps. Output: an approximation of $T(h)$. The program takes the middle point of each step in @eq:abeq-descent-sine. It is the function `DescentTime` of the package `examples/N24/abel`.
@@ -24,8 +24,8 @@ Input: a function `ds` that returns $S'(y)$, the height $h$, the number $g$ and 
 sum := 0.0
 d := math.Pi / 2 / float64(n)
 for i := 0; i < n; i++ {
-    x := (float64(i) + 0.5) * d
-    sum += ds(h*math.Sin(x)*math.Sin(x)) * math.Sin(x) * d
+    psi := (float64(i) + 0.5) * d
+    sum += ds(h*math.Sin(psi)*math.Sin(psi)) * math.Sin(psi) * d
 }
 return math.Sqrt(2*h/g) * sum
 ```

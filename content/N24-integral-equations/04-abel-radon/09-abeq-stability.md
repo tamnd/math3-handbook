@@ -5,7 +5,7 @@ title: Stability
 Two functions $f$ have almost the same line integrals. How far apart can they be? For radial functions the answer comes from @sec:abeq-loss: the line transform is an integral of order $\frac12$ in the variable $p^2$. For all functions the Fourier transform gives an exact answer.
 
 For $f \in L^1(\mathbb{R}^2)$ we use $\hat f(\xi) = \int f(x) \, e^{-2\pi i x \cdot \xi} \, dx$ as in N8. A rotation keeps the measure of the plane, so by Fubini's theorem $Rf(\varphi, p)$ exists for every $\varphi$ and almost every $p$, and $\int |Rf(\varphi, p)| \, dp \le \lVert f \rVert_1$. Let $\hat g(\varphi, \sigma) = \int Rf(\varphi, p) \, e^{-2\pi i p \sigma} \, dp$ be the transform in $p$. The points of the line satisfy $x \cdot \theta = p$, so by Fubini
-$$ \hat g(\varphi, \sigma) = \int_{-\infty}^\infty \int_{-\infty}^\infty f(p\theta + t\theta^\perp) \, e^{-2\pi i \sigma x \cdot \theta} \, dt \, dp = \hat f(\sigma \theta) . $$ {#eq:abeq-slice}
+$$ \hat g(\varphi, \sigma) = \int_{-\infty}^\infty \int_{-\infty}^\infty f(p\theta + t\theta^\perp) \, e^{-2\pi i \sigma p} \, dt \, dp = \hat f(\sigma \theta) . $$ {#eq:abeq-slice}
 So the integrals over all lines orthogonal to $\theta$ give $\hat f$ on the line through 0 in the direction $\theta$.
 
 ::: theorem thm:abeq-stability (Half a derivative) {lean="none: Mathlib has no Radon transform"}

@@ -6,7 +6,7 @@ A strong absorber, for example a piece of metal, hides everything on the lines t
 
 For a bounded Borel function $f$ with $f(x) = 0$ for $|x| \ge b$ and for $l \in \mathbb{Z}$ let
 $$ f_l(r) = \frac{1}{2\pi} \int_0^{2\pi} f(r \cos \vartheta, r \sin \vartheta) \, e^{-il\vartheta} \, d\vartheta , \qquad g_l(p) = \frac{1}{2\pi} \int_0^{2\pi} Rf(\varphi, p) \, e^{-il\varphi} \, d\varphi . $$ {#eq:abeq-angle-coefficients}
-We also need the Chebyshev polynomials $T_n$, with $T_n(\cos \psi) = \cos n\psi$ (@def:sw-chebyshev-polynomial). So $T_0 = 1$, $T_1(x) = x$ and $T_2(x) = 2x^2 - 1$.
+We also need the Chebyshev polynomials $T_n$, with $T_n(\cos \psi) = \cos n\psi$ (@def:sw-chebyshev-polynomial). So $T_0 = 1$, $T_1(x) = x$ and $T_2(x) = 2x^2 - 1$. By $T_{n + 1}(x) = 2x \, T_n(x) - T_{n - 1}(x)$ each $T_n$ is a polynomial, so it also has values for $|x| > 1$.
 
 ::: theorem thm:abeq-cormack (Cormack's formula) {lean="none: Mathlib has no Radon transform"}
 Let $f$ be a bounded Borel function on $\mathbb{R}^2$ with $f(x) = 0$ for $|x| \ge b$. For $l \in \mathbb{Z}$ and $0 \le p < b$
@@ -93,7 +93,7 @@ $$ f_l(r) = - \frac1\pi \int_r^\infty g_l'(p) \, T_{|l|} \Big( \frac pr \Big) \f
 which Cormack published in 1963 [@cormack1963; @natterer2001]. It shows once more that $f_l(r)$ needs only the lines with $p \ge r$. We do not use it and do not prove it. But look at the polynomial: in @eq:abeq-cormack its argument $\frac pr$ is at most 1, and here it is at least 1. For $p = 2r$ we have $T_{10}(2) = 262087$ and $T_{20}(2) \approx 1.4 \cdot 10^{11}$. So an error in the outer data that turns fast with the angle becomes huge on the way in. The data around the hole determine the function there, but not in a stable way.
 
 ::: check chk:abeq-support
-1. Let $f(x) = x_1 e^{-\pi |x|^2}$. Then $f_1(r) = \frac r2 e^{-\pi r^2}$ and $Rf(\varphi, p) = p \cos \varphi \, e^{-\pi p^2}$. Check @eq:abeq-cormack-inverse for $l = 1$ with the substitution $p^2 = r^2 + q^2$.
+1. Let $f(x) = x_1 e^{-\pi |x|^2}$. Then $f_1(r) = \frac r2 e^{-\pi r^2}$ and $Rf(\varphi, p) = p \cos \varphi \, e^{-\pi p^2}$. Check @eq:abeq-cormack-inverse for $l = 1$ with the substitution $p^2 = r^2 + q^2$. This function has no compact support, but the formula holds for it too.
 2. Is there a bounded Borel function with compact support and with $Rf(\varphi, p) = p$ for $|p| \le 1$ and all $\varphi$?
 3. The function $z^{-2}$ has $f_{-2}(r) = r^{-2}$, and all other $f_l$ are 0. Show with the substitution $r = \frac{p}{\cos \psi}$ that the integral in @eq:abeq-cormack, taken up to $\infty$, is 0 for $l = -2$.
 :::

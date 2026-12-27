@@ -49,7 +49,7 @@ Solve $\int_0^t \frac{1 + t - s}{\sqrt{t - s}} \, u(s) \, ds = \sqrt t$. Here $k
 $$ L(x, s) = \int_0^1 \frac{1 + (x - s)\tau}{\sqrt{\tau (1 - \tau)}} \, d\tau = \pi + \frac\pi2 (x - s) , \qquad g(x) = \int_0^x \frac{\sqrt t}{\sqrt{x - t}} \, dt = \frac\pi2 x . $$
 We used $B(\frac12, \frac12) = \pi$ and $B(\frac12, \frac32) = \frac\pi2$. The equation @eq:abeq-general-second-kind is $u(x) + \frac12 \int_0^x u(s) \, ds = \frac12$. So $u(0) = \frac12$ and $u' = -\frac12 u$, and $u(t) = \frac12 e^{-t/2}$.
 
-The program of @alg:abeq-invert takes the values of $k$ in the middle of each step. On $[0, 1]$ the largest error is $0.0115$ for 10 steps, $0.0060$ for 20, $0.0031$ for 40 and $0.0016$ for 80. Here half the step gives half the error.
+The program of @alg:abeq-invert takes the values of $k$ in the middle of each step. On $[0, 1]$ the largest error is $0.0115$ for 10 steps, $0.0060$ for 20, $0.0031$ for 40 and $0.0015$ for 80. The largest error is in the first step. There the program gives $\frac{1}{2 + h}$, and the exact value in the middle of the step is $\frac12 e^{-h/4}$. The difference is about $\frac h8$, so half the step gives half the error.
 :::
 
 ::: pitfall pit:abeq-corner (A kernel that is not smooth at 0)

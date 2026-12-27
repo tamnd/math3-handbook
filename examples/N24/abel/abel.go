@@ -61,8 +61,8 @@ func DescentTime(ds func(y float64) float64, h, g float64, n int) float64 {
 	sum := 0.0
 	d := math.Pi / 2 / float64(n)
 	for i := 0; i < n; i++ {
-		x := (float64(i) + 0.5) * d
-		sum += ds(h*math.Sin(x)*math.Sin(x)) * math.Sin(x) * d
+		psi := (float64(i) + 0.5) * d
+		sum += ds(h*math.Sin(psi)*math.Sin(psi)) * math.Sin(psi) * d
 	}
 	return math.Sqrt(2*h/g) * sum
 	// endregion

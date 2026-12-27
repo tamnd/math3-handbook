@@ -66,7 +66,7 @@ For $\alpha = \frac12$ and $\gamma = \frac12$ this is the constant $\frac{\Gamma
 For $-1 < \gamma \le -\alpha$ there is no solution in $L^1$. Here $g$ is a multiple of $x^{\gamma + \alpha}$. This is a constant other than 0 for $\gamma = -\alpha$, and it is not bounded near 0 for $\gamma < -\alpha$. So $g$ is not equal to an absolutely continuous function with the value 0 at 0. In the case $\gamma = -\alpha$ the right side is the kernel $t^{-\alpha}$ itself. The "solution" would be the mass 1 at the point 0, which is not a function.
 :::
 
-A solution in $L^1$ need not be bounded. If $|u| \le M$, then $|f(t)| \le \frac{M}{1 - \alpha} \, t^{1 - \alpha}$, so $f$ goes to 0 at 0. For a continuous $f$ with $f(0) \ne 0$ the solution is therefore never bounded. The bead shows why this is right: a wire on which a short way takes a long time must be almost horizontal near the ground, so $S'(y) \to \infty$ as $y \to 0$.
+A solution in $L^1$ need not be bounded. If $|u| \le M$, then $|f(t)| \le \frac{M}{1 - \alpha} \, t^{1 - \alpha}$, so $f$ goes to 0 at 0. For a continuous $f$ with $f(0) \ne 0$ the solution is therefore never bounded. The bead shows why this is right: a wire on which a short way takes a long time must be almost horizontal near the ground, so $S'(y)$ cannot stay bounded as $y \to 0$.
 
 ## The program
 
@@ -100,7 +100,7 @@ For $f(t) = \sqrt t$ and $\alpha = \frac12$ the solution is the constant $\frac1
 | --- | --- | --- | --- | --- |
 | largest error | $2.24 \cdot 10^{-5}$ | $5.62 \cdot 10^{-6}$ | $1.41 \cdot 10^{-6}$ | $3.52 \cdot 10^{-7}$ |
 
-Half the step gives a quarter of the error.
+Half the step gives a quarter of the error. Near 0 the error is larger, because the solution $\frac2\pi \sqrt t$ has a vertical tangent there. In the first step of the length $h$ it is about $0.05 \sqrt h$. This is $0.0070$ for 50 steps and $0.0025$ for 400 steps.
 
 ::: check chk:abeq-inversion
 1. Solve $\int_0^t \frac{u(s)}{\sqrt[3]{t - s}} \, ds = t$.

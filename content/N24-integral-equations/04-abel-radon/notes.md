@@ -14,7 +14,7 @@ In 1956 Allan Cormack, a lecturer of physics in Cape Town, worked at a hospital 
 
 Sigurdur Helgason proved the support theorem for functions that decrease faster than every power, in a space of any dimension [@helgason1965]. He and Donald Ludwig described the range [@ludwig1966].
 
-The size of the singular values of $J^\beta$ was studied much later. The exact limit in @sec:abeq-loss is in [@dostanic1993], and [@burman2007] gives an error term.
+The size of the singular values of $J^\beta$ was studied much later. The exact limit in @sec:abeq-loss is proved in [@dostanic1993] for $\beta \le \frac12$ and in [@vugorenflo1995] for all orders. Sharp bounds with an error term are in [@burman2007].
 
 ## Where it goes
 

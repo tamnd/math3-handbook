@@ -29,7 +29,7 @@ After this chapter you can:
 
 From Chapter 1 you need weakly singular kernels and equations of the first kind (@def:volt-weak, @lem:volt-weak-composition, @thm:volt-first-kind). From Chapter 3 you need two facts on singular values (@lem:hske-approximation-numbers).
 
-From N6 you need Fubini's theorem (@thm:fub-tonelli, @thm:fub-fubini), dominated convergence with its rules for integrals with a parameter (@thm:mct-dominated, @thm:mct-parameter-continuity, @thm:mct-parameter-derivative), absolutely continuous functions (@thm:ldiff-ftc) and polar coordinates (@thm:cvar-polar). From N3 you need the Chebyshev polynomials (@def:sw-chebyshev-polynomial).
+From N6 you need Fubini's theorem (@thm:fub-tonelli, @thm:fub-fubini), dominated convergence with its rules for integrals with a parameter (@thm:mct-dominated, @thm:mct-parameter-continuity, @thm:mct-parameter-derivative), absolutely continuous functions (@thm:ldiff-ftc) and polar coordinates (@thm:cvar-polar). One exercise uses mollifiers (@prop:lsp-mollify). From N3 you need the Chebyshev polynomials (@def:sw-chebyshev-polynomial).
 
 From N5 you need the functions $\Gamma$ and $B$ (@def:gz-beta, @prop:gz-beta-gamma, @thm:gz-reflection). Some exercises use residues (@thm:res-residue-theorem). From N7 you need the singular values of a compact operator (@def:cst-singular-values). From N8 you need Fejér's theorem for Fourier series (@thm:fejr-fejer), and the Fourier transform with its inversion and Plancherel's theorem (@thm:ftr-inversion, @thm:plch-plancherel).
 

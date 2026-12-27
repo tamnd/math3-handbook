@@ -47,7 +47,7 @@ ALT = ("Two rows of dots that fall from left to right, with logarithmic scales o
 def singular(c):
     lg = math.log10
     ns, ss = [1, 2, 4, 8, 16, 32], [0.01, 0.1, 1]
-    c.axes(0, lg(36), -2.15, 0, xlabel="n", ylabel="", xticks=[lg(n) for n in ns], xticklabels=[str(n) for n in ns],
+    c.axes(0, lg(36), -2.15, 0.12, xlabel="n", ylabel="", xticks=[lg(n) for n in ns], xticklabels=[str(n) for n in ns],
            yticks=[lg(s) for s in ss], yticklabels=["0.01", "0.1", "1"], over=0.05, zero="", origin=(0, -2.15))
     for b, s, col, dash in ((0.5, HALF, "series1", "dashed"), (1.0, ONE, "series2", "dashed")):
         c.segment((0, -b * lg(math.pi)), (lg(34), -b * lg(34 * math.pi)), color=col, width=0.8, dash=dash)

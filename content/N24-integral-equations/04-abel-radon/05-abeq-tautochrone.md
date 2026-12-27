@@ -43,7 +43,7 @@ The cycloid is drawn by a point of a circle with the radius $R$ that rolls under
 
 There is a reason in mechanics for the equal times. Let $s(t)$ be the length that is still before the bead at the time $t$. On the cycloid its height is $y = \frac{s^2}{8R}$ by @eq:abeq-tautochrone-length, so the energy law is
 $$ \frac12 \Big( \frac{ds}{dt} \Big)^2 + \frac{g}{8R} \, s^2 = gh . $$
-This is the energy law of a mass on a spring. So the bead moves like $s(t) = S(h) \cos \frac{\pi t}{2T_0}$, and the period of a spring does not depend on the amplitude. The height is $y(t) = h \cos^2 \frac{\pi t}{2T_0}$, and @fig:abeq-cycloid at the start of the chapter shows it for three beads.
+The force along the wire gives $s'' = -\frac{g}{4R} \, s$. This is the equation of a mass on a spring, and the bead starts at rest at $s(0) = S(h)$. So the bead moves like $s(t) = S(h) \cos \frac{\pi t}{2T_0}$, and the period of a spring does not depend on the amplitude. The height is $y(t) = h \cos^2 \frac{\pi t}{2T_0}$, and @fig:abeq-cycloid at the start of the chapter shows it for three beads.
 
 ::: pitfall pit:abeq-folded (The time does not see the direction)
 Without the continuity of $x'$ the cycloid is not the only answer. The integral @eq:abeq-slide-time contains $x'^2$ only. So we may reflect the part of the slide above any height, and we may do this at many heights. The bead then goes to and fro, and it needs the same time. What $T$ determines is the length $S(y)$, not the curve.
