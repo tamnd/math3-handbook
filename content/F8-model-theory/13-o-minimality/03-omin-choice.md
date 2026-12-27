@@ -67,6 +67,6 @@ If $a$ is not in $X$, or lies in the closure of $X \setminus \{a\}$, we can use 
 ::: check chk:omin-choice
 
 1. Which point does the recipe choose from the set $\{(x, y) \in \mathbb{R}^2 : x^2 + y^2 < 1\}$?
-2. Why does the recipe ask first for a least element? Give a set $D$ for which the formula with $\frac{a + b}{2}$ gives a point outside $D$ if the first case is left out.
+2. Why does the recipe ask first for a least element? Give a set $D$ for which the element $b$ in the second case does not exist.
 3. Let $X$ be the graph of $1/x$ on $(0, \infty)$ in $\mathbb{R}^2$. Is there a point in the closure of $X$ that is not in $X$?
 :::

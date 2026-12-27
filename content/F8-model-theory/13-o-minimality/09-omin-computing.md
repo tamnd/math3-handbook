@@ -46,6 +46,24 @@ The coefficients of $P(a, y)$ are numbers $g(a)$, and the program stores $g$ mod
 The program is in `examples/F8/cad`, on top of the Sturm chains of Chapter 6. This function goes through the columns. The two values of `Cuts` are the squarefree part of $s$ and the polynomial $P$.
 
 ```go file=examples/F8/cad/omin_cells.go region=decompose
+// Decompose returns the columns of a cell decomposition of the plane, from
+// left to right. On each cell the sign of each polynomial in ps is constant.
+func Decompose(ps []Poly2) []Column {
+    cut, p := Cuts(ps)
+    if cut.Deg() < 1 {
+        return []Column{column(Rational(new(big.Rat)), 1, ps, p)}
+    }
+    iv := rcf.Isolate(cut)
+    if len(iv) == 0 {
+        return []Column{column(Rational(new(big.Rat)), 1, ps, p)}
+    }
+    cs := []Column{column(Rational(iv[0].Lo), 1, ps, p)}
+    for _, i := range iv {
+        cs = append(cs, column(&Alg{cut, i.Lo, i.Hi}, 0, ps, p))
+        cs = append(cs, column(Rational(i.Hi), 1, ps, p))
+    }
+    return cs
+}
 ```
 
 ## Two curves
