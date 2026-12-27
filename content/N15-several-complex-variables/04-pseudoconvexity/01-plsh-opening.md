@@ -20,7 +20,7 @@ This proof uses only a small part of $S$ near $p$. It works because the center o
 
 Let us look at a surface that is curved in another way. Let $\alpha \in \mathbb{C}$ and $c \in \mathbb{R}$, and take the domain
 $$ \Omega = \{ (z, w) : \operatorname{Re} w + \operatorname{Re}(\alpha z^2) + c \lvert z \rvert^2 < 0 \} $$ {#eq:plsh-model}
-near the boundary point 0. The line $w = 0$ touches the boundary there. On it the left side is $\operatorname{Re}(\alpha z^2) + c \lvert z \rvert^2$, and for $\lvert \alpha \rvert > \lvert c \rvert$ this function takes both signs near 0. So the line is partly inside and partly outside. But the term with $\alpha$ is not a real difference. The map $(z, w) \mapsto (z, w + \alpha z^2)$ is biholomorphic, and it removes this term. The number $c$ cannot be removed in this way, and it alone will decide.
+near the boundary point 0. The line $w = 0$ touches the boundary there. On it the left side is $\operatorname{Re}(\alpha z^2) + c \lvert z \rvert^2$, and for $\lvert \alpha \rvert > \lvert c \rvert$ this function takes both signs near 0. So the line is partly inside and partly outside. But the term with $\alpha$ is not a real difference. The map $(z, w) \mapsto (z, w + \alpha z^2)$ is biholomorphic, and it removes this term. The number $c$ cannot be removed in this way, and its sign will decide.
 
 There is a formula for $c$ that does not see $\alpha$. The mean of $\operatorname{Re}(\alpha z^2)$ over a circle around 0 is 0. So $c$ is the mean of the left side over the circle $\lvert z \rvert = r$, $w = 0$, divided by $r^2$.
 
