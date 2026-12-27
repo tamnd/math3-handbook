@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.39pt" height="122.4pt" viewBox="0 0 356.39 122.4">
 <!-- figure n15-stei-slices from figs/N15/n15-stei-slices.py, function draw; fig:stei-slices -->
-<metadata id="m3-figure">{"name": "n15-stei-slices", "source": "figs/N15/n15-stei-slices.py", "function": "draw", "labels": ["fig:stei-slices"], "sha256": "cbd9764b24b66638cab54d9d67b7e92194b1a21966a8f1e94d803607e701ca61", "alt": "Two panels, each with a rectangle that stands for the box, over an axis x from a to b. Left: a thick vertical segment K_t at x = t, with a shaded strip on both sides of it. Right: the rectangle is cut by vertical segments into four strips S_1 to S_4, every second one shaded. One of the cuts is thick."}</metadata>
+<metadata id="m3-figure">{"name": "n15-stei-slices", "source": "figs/N15/n15-stei-slices.py", "function": "draw", "labels": ["fig:stei-slices"], "sha256": "2506ebcd093d7fb5dc589fd815532a16340cad7ba0b16598462c27463784d9aa", "alt": "Two panels, each with a rectangle that stands for the box, over an axis x from a to b. Left: a thick vertical segment K_t at x = t, with a shaded strip on both sides of it. Right: the rectangle is cut by vertical segments into four strips S_1 to S_4, every second one shaded. One of the cuts, K_{t_2}, is thick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -84,6 +84,9 @@
 </g>
 <g id="glyph-3-14">
 <path d="M 1.52 -3.19 C 1.5 -3.47 1.48 -3.78 1.45 -3.88 C 1.42 -3.92 1.41 -3.94 1.34 -3.94 C 1.09 -3.84 0.86 -3.77 0.23 -3.69 C 0.22 -3.62 0.23 -3.48 0.27 -3.44 C 0.73 -3.39 0.84 -3.34 0.84 -2.83 L 0.84 -1.09 C 0.84 -0.36 0.72 -0.31 0.23 -0.28 C 0.17 -0.22 0.17 -0.03 0.23 0.02 C 0.5 0.02 0.84 0 1.2 0 C 1.55 0 1.83 0.02 2.09 0.02 C 2.16 -0.03 2.16 -0.22 2.09 -0.28 C 1.64 -0.33 1.55 -0.36 1.55 -1.09 L 1.55 -2.55 C 1.55 -2.73 1.62 -2.84 1.69 -2.92 C 2.05 -3.28 2.38 -3.45 2.66 -3.45 C 3 -3.45 3.25 -3.23 3.25 -2.64 L 3.25 -1.09 C 3.25 -0.36 3.17 -0.31 2.69 -0.28 C 2.66 -0.22 2.66 -0.03 2.69 0.02 C 2.92 0.02 3.25 0 3.61 0 C 3.97 0 4.25 0.02 4.48 0.02 C 4.52 -0.03 4.52 -0.22 4.48 -0.28 C 4.03 -0.31 3.95 -0.36 3.95 -1.09 L 3.95 -2.5 C 3.95 -2.62 3.95 -2.75 3.94 -2.86 C 4.38 -3.34 4.77 -3.45 5.12 -3.45 C 5.45 -3.45 5.66 -3.25 5.66 -2.66 L 5.66 -1.09 C 5.66 -0.36 5.56 -0.31 5.11 -0.28 C 5.06 -0.22 5.06 -0.03 5.11 0.02 C 5.33 0.02 5.66 0 6.02 0 C 6.38 0 6.69 0.02 6.94 0.02 C 6.98 -0.03 6.98 -0.22 6.94 -0.28 C 6.44 -0.31 6.36 -0.36 6.36 -1.09 L 6.36 -2.5 C 6.36 -3.3 6.23 -3.92 5.44 -3.92 C 4.98 -3.92 4.44 -3.75 3.97 -3.25 C 3.94 -3.23 3.89 -3.19 3.88 -3.27 C 3.8 -3.62 3.44 -3.92 2.98 -3.92 C 2.47 -3.92 2 -3.61 1.62 -3.19 C 1.58 -3.16 1.53 -3.09 1.52 -3.19 Z M 1.52 -3.19 "/>
+</g>
+<g id="glyph-4-0">
+<path d="M 0.3 -2.31 C 0.3 -2.22 0.39 -2.12 0.5 -2.12 C 0.58 -2.12 0.73 -2.22 0.73 -2.33 C 0.73 -2.36 0.72 -2.39 0.72 -2.42 C 0.7 -2.47 0.67 -2.5 0.67 -2.55 C 0.67 -2.67 0.8 -2.84 1.16 -2.84 C 1.34 -2.84 1.59 -2.72 1.59 -2.25 C 1.59 -1.94 1.48 -1.67 1.19 -1.38 L 0.83 -1.02 C 0.34 -0.52 0.25 -0.28 0.25 0.02 C 0.25 0.02 0.52 0 0.67 0 L 1.53 0 C 1.69 0 1.92 0.02 1.92 0.02 C 1.98 -0.25 2.03 -0.62 2.05 -0.77 C 2.02 -0.8 1.95 -0.81 1.89 -0.8 C 1.81 -0.45 1.73 -0.33 1.55 -0.33 L 0.67 -0.33 C 0.67 -0.56 1.02 -0.89 1.03 -0.92 L 1.53 -1.41 C 1.81 -1.67 2.03 -1.89 2.03 -2.27 C 2.03 -2.8 1.59 -3.02 1.19 -3.02 C 0.64 -3.02 0.3 -2.61 0.3 -2.31 Z M 0.3 -2.31 "/>
 </g>
 </g>
 </defs>
@@ -173,10 +176,13 @@
 <use xlink:href="#glyph-1-4" x="318.148" y="50.557"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="261.711" y="10.688"/>
+<use xlink:href="#glyph-0-1" x="260.536" y="9.488"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="267.403" y="12.562"/>
+<use xlink:href="#glyph-1-0" x="266.229" y="11.362"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-4-0" x="267.579" y="12.611"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="206.984" y="92.938"/>
