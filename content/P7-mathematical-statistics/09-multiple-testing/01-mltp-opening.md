@@ -3,7 +3,7 @@ title: Fifteen p-values
 ---
 
 A trial with $421$ patients after a heart attack compared a new way to give the drug rt-PA with a standard treatment, APSAC. One part of the analysis has fifteen comparisons of events after the start of the treatment. The fifteen p-values, in increasing order, are [@benjaminihochberg1995]
-$$ \begin{aligned} &0.0001, \ 0.0004, \ 0.0019, \ 0.0095, \ 0.0201, \ 0.0278, \ 0.0298, \ 0.0344, \\ &0.0459, \ 0.3240, \ 0.4262, \ 0.5719, \ 0.6528, \ 0.7590, \ 1.0000 . \end{aligned} $$ {#eq:mltp-fifteen}
+$$ \begin{aligned} &0.0001, \ 0.0004, \ 0.0019, \ 0.0095, \ 0.0201, \\ &0.0278, \ 0.0298, \ 0.0344, \ 0.0459, \ 0.3240, \\ &0.4262, \ 0.5719, \ 0.6528, \ 0.7590, \ 1.0000 . \end{aligned} $$ {#eq:mltp-fifteen}
 Nine of them are below $0.05$. The value $0.0095$ belongs to the most serious event, the death of a patient. Which of the nine differences may the report announce?
 
 ## Many tests give many errors
