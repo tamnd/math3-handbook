@@ -6227,3 +6227,130 @@
     vi: []
   home: P7/06-delta-method/10-dlth-bootstrap
   prerequisites: [convergence-in-distribution, bootstrap]
+# P7 Mathematical Statistics, Chapter 7
+- id: envelope-function
+  term:
+    en: envelope of a class
+    vi: hàm bao của lớp hàm
+  forms:
+    en: [envelope, envelopes]
+    vi: []
+  home: P7/07-empirical-processes/02-dnkc-glivenko
+  prerequisites: [lp-space]
+- id: glivenko-cantelli-class
+  term:
+    en: Glivenko-Cantelli class
+    vi: lớp Glivenko-Cantelli
+  forms:
+    en: [Glivenko-Cantelli classes]
+    vi: []
+  home: P7/07-empirical-processes/02-dnkc-glivenko
+  prerequisites: [glivenko-cantelli-theorem, empirical-process]
+- id: bracketing-number
+  term:
+    en: bracketing number
+    vi: số ngoặc
+  forms:
+    en: [bracketing numbers]
+    vi: []
+  home: P7/07-empirical-processes/02-dnkc-glivenko
+  prerequisites: [covering-number]
+- id: weak-convergence-bounded-functions
+  term:
+    en: weak convergence in a space of bounded functions
+    vi: hội tụ yếu trong không gian các hàm bị chặn
+  forms:
+    en: [weak convergence with outer expectations]
+    vi: []
+  home: P7/07-empirical-processes/03-dnkc-weak
+  prerequisites: [weak-convergence-of-measures]
+- id: asymptotically-equicontinuous-process
+  term:
+    en: asymptotically equicontinuous process
+    vi: quá trình đồng liên tục tiệm cận
+  forms:
+    en: [asymptotically equicontinuous, asymptotic equicontinuity]
+    vi: []
+  home: P7/07-empirical-processes/03-dnkc-weak
+  prerequisites: [weak-convergence-bounded-functions]
+- id: p-bridge
+  term:
+    en: P-bridge
+    vi: cầu Brown theo P
+  forms:
+    en: [P-bridges]
+    vi: []
+  home: P7/07-empirical-processes/04-dnkc-donsker
+  prerequisites: [brownian-bridge, gaussian-process]
+- id: donsker-class
+  term:
+    en: Donsker class
+    vi: lớp Donsker
+  forms:
+    en: [Donsker classes]
+    vi: []
+  home: P7/07-empirical-processes/04-dnkc-donsker
+  prerequisites: [p-bridge, weak-convergence-bounded-functions]
+- id: uniform-entropy-condition
+  term:
+    en: uniform entropy condition
+    vi: điều kiện entropy đều
+  forms:
+    en: []
+    vi: []
+  home: P7/07-empirical-processes/04-dnkc-donsker
+  prerequisites: [covering-number, envelope-function]
+- id: kolmogorov-distribution
+  term:
+    en: Kolmogorov distribution
+    vi: phân phối Kolmogorov
+  forms:
+    en: []
+    vi: []
+  home: P7/07-empirical-processes/05-dnkc-kolmogorov
+  prerequisites: [brownian-bridge, kolmogorov-smirnov-test]
+- id: hadamard-derivative
+  term:
+    en: Hadamard derivative
+    vi: đạo hàm Hadamard
+  forms:
+    en: [Hadamard derivatives]
+    vi: []
+  home: P7/07-empirical-processes/06-dnkc-functional-delta
+  prerequisites: [frechet-derivative]
+- id: functional-delta-method
+  term:
+    en: functional delta method
+    vi: phương pháp delta phiếm hàm
+  forms:
+    en: []
+    vi: []
+  home: P7/07-empirical-processes/06-dnkc-functional-delta
+  prerequisites: [hadamard-derivative, delta-method]
+- id: quantile-process
+  term:
+    en: quantile process
+    vi: quá trình phân vị
+  forms:
+    en: [quantile processes]
+    vi: []
+  home: P7/07-empirical-processes/06-dnkc-functional-delta
+  prerequisites: [quantile-function, brownian-bridge]
+- id: peeling-argument
+  term:
+    en: peeling argument
+    vi: phép bóc lớp
+  forms:
+    en: [peeling]
+    vi: []
+  home: P7/07-empirical-processes/08-dnkc-rates
+  prerequisites: [m-estimator, empirical-process]
+- id: cube-root-asymptotics
+  term:
+    en: cube-root asymptotics
+    vi: tiệm cận căn bậc ba
+  forms:
+    en: []
+    vi: []
+  home: P7/07-empirical-processes/08-dnkc-rates
+  prerequisites: [m-estimator, brownian-motion]

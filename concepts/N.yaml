@@ -15358,3 +15358,84 @@
   home: N23/07-hypergeometric-functions/09-hygf-saalschutz
   prerequisites: [hypergeometric-function]
   mathlib: Complex.regularizedHGFun
+# N24 Integral Equations, Chapter 5
+- id: double-layer-potential
+  term:
+    en: double layer potential
+    vi: thế vị lớp kép
+  forms:
+    en: [double layer potentials, potential of a double layer, double layer]
+    vi: [các thế vị lớp kép, lớp kép]
+  home: N24/05-boundary-integral-equations/03-layr-double
+  prerequisites: [harmonic-function, unit-normal-field, integral-operator]
+  mathlib: none
+- id: single-layer-potential
+  term:
+    en: single layer potential
+    vi: thế vị lớp đơn
+  forms:
+    en: [single layer potentials, potential of a single layer, single layer]
+    vi: [các thế vị lớp đơn, lớp đơn]
+  home: N24/05-boundary-integral-equations/04-layr-single
+  prerequisites: [harmonic-function, integral-operator]
+  mathlib: none
+- id: jump-relations
+  term:
+    en: jump relations
+    vi: các hệ thức bước nhảy
+  forms:
+    en: [jump relation]
+    vi: [hệ thức bước nhảy]
+  home: N24/05-boundary-integral-equations/04-layr-single
+  prerequisites: [double-layer-potential, single-layer-potential]
+  mathlib: none
+- id: boundary-integral-equation
+  term:
+    en: boundary integral equation
+    vi: phương trình tích phân biên
+  forms:
+    en: [boundary integral equations]
+    vi: [các phương trình tích phân biên]
+  home: N24/05-boundary-integral-equations/05-layr-dirichlet
+  prerequisites: [double-layer-potential, jump-relations, dirichlet-problem, fredholm-alternative]
+  mathlib: none
+- id: equilibrium-density
+  term:
+    en: equilibrium density
+    vi: mật độ cân bằng
+  forms:
+    en: [equilibrium densities]
+    vi: [các mật độ cân bằng]
+  home: N24/05-boundary-integral-equations/07-layr-capacity
+  prerequisites: [single-layer-potential, jump-relations]
+  mathlib: none
+- id: logarithmic-capacity
+  term:
+    en: logarithmic capacity
+    vi: dung lượng lôgarit
+  forms:
+    en: [logarithmic capacities]
+    vi: [các dung lượng lôgarit]
+  home: N24/05-boundary-integral-equations/07-layr-capacity
+  prerequisites: [equilibrium-density]
+  mathlib: none
+- id: neumann-poincare-operator
+  term:
+    en: Neumann-Poincaré operator
+    vi: toán tử Neumann-Poincaré
+  forms:
+    en: [Neumann-Poincaré operators]
+    vi: [các toán tử Neumann-Poincaré]
+  home: N24/05-boundary-integral-equations/08-layr-neumann-poincare
+  prerequisites: [double-layer-potential, transposed-kernel, compact-operator]
+  mathlib: none
+- id: plemelj-symmetrization
+  term:
+    en: "Plemelj's symmetrization"
+    vi: phép đối xứng hóa Plemelj
+  forms:
+    en: [symmetrization of Plemelj]
+    vi: []
+  home: N24/05-boundary-integral-equations/08-layr-neumann-poincare
+  prerequisites: [neumann-poincare-operator, single-layer-potential, inner-product]
+  mathlib: none
