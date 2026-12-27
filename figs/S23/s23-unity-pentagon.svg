@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="158.72pt" height="143.53pt" viewBox="0 0 158.72 143.53">
-<!-- figure s23-unity-pentagon from figs/S23/s23-unity-pentagon.py; fig:unity-pentagon -->
-<metadata id="m3-figure">{"name": "s23-unity-pentagon", "source": "figs/S23/s23-unity-pentagon.py", "function": "", "labels": ["fig:unity-pentagon"], "sha256": "4221f41ed5e116eadcb6e757102263030cf434e3ac99855f2b39a780919ccca2"}</metadata>
+<!-- figure s23-unity-pentagon from figs/S23/s23-unity-pentagon.py, function tikz; fig:unity-pentagon -->
+<metadata id="m3-figure">{"name": "s23-unity-pentagon", "source": "figs/S23/s23-unity-pentagon.py", "function": "tikz", "labels": ["fig:unity-pentagon"], "sha256": "57f682dd446090c09b10e40a3296010d0d335009d64a96462238803fbc5c7d06", "alt": "A regular pentagon in the unit circle with one corner at 1 and the next at omega, at the angle 72 degrees. The side between them is marked s. A dashed line from omega meets the real axis at a right angle at cosine of 72 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

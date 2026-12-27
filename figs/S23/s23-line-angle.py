@@ -41,6 +41,8 @@ def dot(p, q):
 
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 D, E = (3.0, 1.0), (-2.0, 3.0)
 S = 0.62
 SH = 5.4
@@ -50,7 +52,13 @@ def ang(u, v):
     return math.degrees(math.acos(dot(u, v) / math.hypot(*u) / math.hypot(*v)))
 
 
-def tikz() -> str:
+ALT = ("The same two crossing lines twice. Left, (a), d and e: the arrow d points to the right, the arrow e up to "
+       "the left, and the angle between them is 105.3 degrees. Right, (b), d and minus e: the arrow minus e points "
+       "down to the right along the same line, and the angle between it and d is 74.7 degrees.")
+
+
+@figure("s23-line-angle", alt=ALT)
+def tikz(_canvas) -> str:
     th, ph = ang(D, E), ang(D, (-E[0], -E[1]))
     assert abs(th + ph - 180) < 1e-9 and th > 90 > ph
     C = (2.6, 2.2)

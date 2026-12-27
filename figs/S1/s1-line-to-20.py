@@ -8,12 +8,19 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 STEP = 0.62
 
 
-def tikz() -> str:
+ALT = ("A number line from 0 to 20 with dots at 10 and 20. Three jumps of one step go from 10 to 13. A bracket "
+       "under the line marks the numbers from 11 to 19.")
+
+
+@figure("s1-line-to-20", alt=ALT)
+def tikz(_canvas) -> str:
     o = number_line(0, 0, 0, 20, STEP, size="\\normalsize", highlight=(10, 20))
     for k in range(3):
         o += hop(nl_x(0, 0, 10 + k, STEP), nl_x(0, 0, 11 + k, STEP), 0.12, 0.55, str(k + 1))

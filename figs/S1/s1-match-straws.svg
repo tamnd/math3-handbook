@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.02pt" height="97.62pt" viewBox="0 0 282.02 97.62">
-<!-- figure s1-match-straws from figs/S1/s1-match-straws.py; fig:match-straws -->
-<metadata id="m3-figure">{"name": "s1-match-straws", "source": "figs/S1/s1-match-straws.py", "function": "", "labels": ["fig:match-straws"], "sha256": "cc394445be4d1e98c16114225e28ec2a122da09368e2996745722c4db5769276"}</metadata>
+<!-- figure s1-match-straws from figs/S1/s1-match-straws.py, function tikz; fig:match-straws -->
+<metadata id="m3-figure">{"name": "s1-match-straws", "source": "figs/S1/s1-match-straws.py", "function": "tikz", "labels": ["fig:match-straws"], "sha256": "505adb0c6037184683058a48e5dfb2508b91fbe4e8841be5dc7a9c7183faf2ea", "alt": "Six cups in a row above 5 straws. A line joins each straw to one cup. The sixth cup has no line, and a ring stands round it."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0.06 23 L 39 23 L 39 63 L 0.06 63 Z M 0.06 23 "/>

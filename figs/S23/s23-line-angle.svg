@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="253.16pt" height="103.48pt" viewBox="0 0 253.16 103.48">
-<!-- figure s23-line-angle from figs/S23/s23-line-angle.py; fig:line-angle -->
-<metadata id="m3-figure">{"name": "s23-line-angle", "source": "figs/S23/s23-line-angle.py", "function": "", "labels": ["fig:line-angle"], "sha256": "da1c02853b1eee26dbe3aebd9f346952cd7395de059890683d1cf47807a06577"}</metadata>
+<!-- figure s23-line-angle from figs/S23/s23-line-angle.py, function tikz; fig:line-angle -->
+<metadata id="m3-figure">{"name": "s23-line-angle", "source": "figs/S23/s23-line-angle.py", "function": "tikz", "labels": ["fig:line-angle"], "sha256": "b5a4e70d43d16e46b93abb1d050417cb11c2ecab7da11cebde987d1fd4d33608", "alt": "The same two crossing lines twice. Left, (a), d and e: the arrow d points to the right, the arrow e up to the left, and the angle between them is 105.3 degrees. Right, (b), d and minus e: the arrow minus e points down to the right along the same line, and the angle between it and d is 74.7 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

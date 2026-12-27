@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.93pt" height="121.8pt" viewBox="0 0 240.93 121.8">
-<!-- figure s23-fta-conjugate from figs/S23/s23-fta-conjugate.py; fig:fta-conjugate -->
-<metadata id="m3-figure">{"name": "s23-fta-conjugate", "source": "figs/S23/s23-fta-conjugate.py", "function": "", "labels": ["fig:fta-conjugate"], "sha256": "59b9666901e34473d91785372c30950fc20e9fb5975c7191b7dc7b209a4ce9df"}</metadata>
+<!-- figure s23-fta-conjugate from figs/S23/s23-fta-conjugate.py, function tikz; fig:fta-conjugate -->
+<metadata id="m3-figure">{"name": "s23-fta-conjugate", "source": "figs/S23/s23-fta-conjugate.py", "function": "tikz", "labels": ["fig:fta-conjugate"], "sha256": "26b40320fa01795b2c9ed8d8dc83001fd42b14baf526ddbf46d191a842e7b558", "alt": "Two complex planes with a dashed unit circle. Left, (a), z to the power 5 plus z plus 1: five roots, one on the real axis and two pairs joined by vertical segments, mirror images in the real axis; one pair is marked omega and omega bar. Right, (b), z cubed minus i: three roots on the circle, one of them minus i at the bottom; an open dot at the top is marked i, not a root."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

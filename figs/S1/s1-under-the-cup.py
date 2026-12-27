@@ -8,13 +8,20 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 N, SEEN = 7, 3
 STEP = 0.55
 
 
-def tikz() -> str:
+ALT = ("Three pictures of one row of counters. (a) 7 dark counters. (b) 3 dark counters, and a cup over the rest "
+       "of the row. (c) The cup is gone: 3 dark counters and 4 white counters.")
+
+
+@figure("s1-under-the-cup", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     for p, x0 in enumerate((0.0, 4.6, 9.2)):
         places = [(x0 + 0.3 + k * STEP, 0.4) for k in range(N)]

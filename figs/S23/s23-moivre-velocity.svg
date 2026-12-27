@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.47pt" height="167.95pt" viewBox="0 0 183.47 167.95">
-<!-- figure s23-moivre-velocity from figs/S23/s23-moivre-velocity.py; fig:moivre-velocity -->
-<metadata id="m3-figure">{"name": "s23-moivre-velocity", "source": "figs/S23/s23-moivre-velocity.py", "function": "", "labels": ["fig:moivre-velocity"], "sha256": "bcb8ccaf2500f9d54b786db5524b63cb0889b9661dd5a3399683fb6c47db273b"}</metadata>
+<!-- figure s23-moivre-velocity from figs/S23/s23-moivre-velocity.py, function tikz; fig:moivre-velocity -->
+<metadata id="m3-figure">{"name": "s23-moivre-velocity", "source": "figs/S23/s23-moivre-velocity.py", "function": "tikz", "labels": ["fig:moivre-velocity"], "sha256": "1385fb942fe1b231ed7ce6a77657551d5647c86e0abd8294e6afd131eda85229", "alt": "A unit circle in the complex plane with five dots, each joined to the centre. At each dot a coloured arrow touches the circle and points counterclockwise, at a right angle to the radius. One dot is marked e to the power i t, and its arrow is marked i times e to the power i t."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

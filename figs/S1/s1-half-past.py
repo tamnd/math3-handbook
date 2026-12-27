@@ -8,9 +8,16 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
-def tikz() -> str:
+ALT = ("Three clocks with the names half past 2, half past 6 and half past 11. On each clock the long minute hand "
+       "points to 6 and the short hour hand is halfway between its number and the next one.")
+
+
+@figure("s1-half-past", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     for k, h in enumerate([2, 6, 11]):
         x = 1.6 + k * 4.4

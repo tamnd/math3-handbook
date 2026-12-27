@@ -7,6 +7,8 @@ Method: repeated multiplication; the script checks |w^n + 1| for the three value
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -97,7 +99,14 @@ S = 0.8
 SHIFT = 4.9
 
 
-def tikz() -> str:
+ALT = ("Three complex planes with the dashed upper half of the unit circle and a path of points from 1. (a), n "
+       "equals 4: the path leaves the circle, and its end w to the power 4 lies far from minus 1. (b), n equals "
+       "16: the path runs a little outside the circle, and w to the power 16 lies close to minus 1. (c), n equals "
+       "64: the path nearly covers the half circle, and w to the power 64 lies almost at minus 1.")
+
+
+@figure("s23-moivre-euler-limit", alt=ALT)
+def tikz(_canvas) -> str:
     out = [STYLE]
     errs = []
     for k, n in enumerate([4, 16, 64]):

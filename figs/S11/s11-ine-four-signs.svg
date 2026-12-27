@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="218.9pt" height="123.58pt" viewBox="0 0 218.9 123.58">
-<!-- figure s11-ine-four-signs from figs/S11/s11-ine-four-signs.py; fig:ine-four-signs -->
-<metadata id="m3-figure">{"name": "s11-ine-four-signs", "source": "figs/S11/s11-ine-four-signs.py", "function": "", "labels": ["fig:ine-four-signs"], "sha256": "88d582648eee8ac5563c9397a2d9e9bf05c8fa0f7073354ae5fb52f931f50399"}</metadata>
+<!-- figure s11-ine-four-signs from figs/S11/s11-ine-four-signs.py, function tikz; fig:ine-four-signs -->
+<metadata id="m3-figure">{"name": "s11-ine-four-signs", "source": "figs/S11/s11-ine-four-signs.py", "function": "tikz", "labels": ["fig:ine-four-signs"], "sha256": "042ddb3c4bc2cae52ca61ff013c5a9dc19c6a9e6412db5ff2cbe9b8b757d0e01", "alt": "Four number lines from minus 3 to 7, each with a thick ray that starts at 2. For x less than 2: an open dot, ray to the left. For x greater than 2: an open dot, ray to the right. For x at most 2: a closed dot, ray to the left. For x at least 2: a closed dot, ray to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

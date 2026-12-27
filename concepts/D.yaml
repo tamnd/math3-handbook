@@ -7001,3 +7001,101 @@
     vi: [các chứng minh tương tác nhiều người chứng minh]
   home: D14/10-interactive-proofs/09-ipsp-many-provers
   prerequisites: [complexity-class-ip]
+- id: pcp-verifier
+  term:
+    en: PCP verifier
+    vi: bộ kiểm chứng PCP
+  forms:
+    en: [PCP verifiers]
+    vi: [các bộ kiểm chứng PCP]
+  home: D14/11-pcp-theorem/02-pcpg-verifiers
+  prerequisites: [complexity-class-np]
+- id: pcp-theorem
+  term:
+    en: PCP theorem
+    vi: định lý PCP
+  home: D14/11-pcp-theorem/02-pcpg-verifiers
+  prerequisites: [pcp-verifier]
+- id: constraint-satisfaction-problem
+  term:
+    en: constraint satisfaction problem
+    vi: bài toán thỏa mãn ràng buộc
+  forms:
+    en: [constraint satisfaction problems]
+    vi: [các bài toán thỏa mãn ràng buộc]
+  home: D14/11-pcp-theorem/02-pcpg-verifiers
+  prerequisites: [complexity-class-np]
+- id: gap-problem
+  term:
+    en: gap problem
+    vi: bài toán khoảng cách
+  forms:
+    en: [gap problems]
+    vi: [các bài toán khoảng cách]
+  home: D14/11-pcp-theorem/02-pcpg-verifiers
+  prerequisites: [constraint-satisfaction-problem, promise-problem]
+- id: constraint-graph
+  term:
+    en: constraint graph
+    vi: đồ thị ràng buộc
+  forms:
+    en: [constraint graphs]
+    vi: [các đồ thị ràng buộc]
+  home: D14/11-pcp-theorem/03-pcpg-constraint-graphs
+  prerequisites: [constraint-satisfaction-problem]
+- id: unsat-value
+  term:
+    en: unsat value
+    vi: giá trị không thỏa mãn
+  forms:
+    en: [unsat values]
+    vi: [các giá trị không thỏa mãn]
+  home: D14/11-pcp-theorem/03-pcpg-constraint-graphs
+  prerequisites: [constraint-graph]
+- id: graph-powering
+  term:
+    en: powering of a constraint graph
+    vi: lũy thừa của đồ thị ràng buộc
+  forms:
+    en: [powerings of constraint graphs]
+    vi: [các lũy thừa của đồ thị ràng buộc]
+  home: D14/11-pcp-theorem/04-pcpg-powering
+  prerequisites: [constraint-graph, regular-graph]
+- id: gap-amplification
+  term:
+    en: gap amplification
+    vi: khuếch đại khoảng cách
+  home: D14/11-pcp-theorem/04-pcpg-powering
+  prerequisites: [graph-powering, unsat-value, expander-graph]
+- id: linearity-test
+  term:
+    en: linearity test
+    vi: phép kiểm tra tính tuyến tính
+  forms:
+    en: [linearity tests]
+    vi: [các phép kiểm tra tính tuyến tính]
+  home: D14/11-pcp-theorem/05-pcpg-linearity
+- id: blr-theorem
+  term:
+    en: Blum-Luby-Rubinfeld theorem
+    vi: định lý Blum-Luby-Rubinfeld
+  home: D14/11-pcp-theorem/05-pcpg-linearity
+  prerequisites: [linearity-test]
+- id: assignment-tester
+  term:
+    en: assignment tester
+    vi: bộ kiểm tra phép gán
+  forms:
+    en: [assignment testers]
+    vi: [các bộ kiểm tra phép gán]
+  home: D14/11-pcp-theorem/07-pcpg-testers
+  prerequisites: [linearity-test, boolean-circuit]
+- id: alphabet-reduction
+  term:
+    en: alphabet reduction
+    vi: thu nhỏ bảng chữ cái
+  forms:
+    en: [alphabet reductions]
+    vi: [các phép thu nhỏ bảng chữ cái]
+  home: D14/11-pcp-theorem/08-pcpg-composition
+  prerequisites: [assignment-tester, constraint-graph]

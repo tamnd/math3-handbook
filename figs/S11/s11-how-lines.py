@@ -5,6 +5,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 SX, SY = 0.55, 0.17
 X0, X1, Y0, Y1 = -3.5, 3, -2, 12
 W = (X1 - X0) * SX + 0.5
@@ -34,7 +36,13 @@ def graph(lines, meet=None, extra=""):
     return out + extra + "\\end{scope}\n"
 
 
-def tikz() -> str:
+ALT = ("Three graphs. (a), one point: the rising line y equals 2x plus 3 crosses the level line y equals 5 at a "
+       "dot above x equal to 1. (b), no point: the parallel lines y equals 2x plus 5 and y equals 2x plus 3. (c), "
+       "one line: a dashed line lies on a wide tinted line, y equals 2x plus 6.")
+
+
+@figure("s11-how-lines", alt=ALT)
+def tikz(_canvas) -> str:
     x = 1
     assert 2 * x + 3 == 5
     a = graph([(2, 3, "accent", "y = 2x + 3", -0.9, "right"), (0, 5, "ink", "y = 5", -3.4, "above right")], meet=(x, 5))

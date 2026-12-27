@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="241.08pt" height="51.15pt" viewBox="0 0 241.08 51.15">
-<!-- figure s11-bal-never from figs/S11/s11-bal-never.py; fig:bal-never -->
-<metadata id="m3-figure">{"name": "s11-bal-never", "source": "figs/S11/s11-bal-never.py", "function": "", "labels": ["fig:bal-never"], "sha256": "8bd38eb575b825184952c28d8cc6e0688c718b17101d901366ac093353963746"}</metadata>
+<!-- figure s11-bal-never from figs/S11/s11-bal-never.py, function tikz; fig:bal-never -->
+<metadata id="m3-figure">{"name": "s11-bal-never", "source": "figs/S11/s11-bal-never.py", "function": "tikz", "labels": ["fig:bal-never"], "sha256": "44d4c633e4069f38a867e5b5eb13cb477ab0746ebd6155775036754bae7fd26d", "alt": "A table for x equal to minus 2, minus 1, 0, 1, 2, 3 and 10. The row of the left side x plus 1 reads minus 1, 0, 1, 2, 3, 4, 11. The row of the right side x reads minus 2, minus 1, 0, 1, 2, 3, 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

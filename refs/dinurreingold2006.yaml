@@ -1,0 +1,12 @@
+key: dinurreingold2006
+type: article
+authors: [Irit Dinur, Omer Reingold]
+title: "Assignment testers: towards a combinatorial proof of the PCP theorem"
+journal: SIAM Journal on Computing
+volume: 36
+number: 4
+year: 2006
+pages: 975-1024
+doi: 10.1137/S0097539705446962
+open: false
+note: Defines assignment testers, which can be composed without conditions on their construction, and uses them in proofs of PCP theorems.

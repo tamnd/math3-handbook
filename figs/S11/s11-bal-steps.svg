@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.42pt" height="244.9pt" viewBox="0 0 367.42 244.9">
-<!-- figure s11-bal-steps from figs/S11/s11-bal-steps.py; fig:bal-steps -->
-<metadata id="m3-figure">{"name": "s11-bal-steps", "source": "figs/S11/s11-bal-steps.py", "function": "", "labels": ["fig:bal-steps"], "sha256": "0ea1a6dc472f98bb5cd8107fa23f1a0d08c296fd6b3acc681f3387801bfc3815"}</metadata>
+<!-- figure s11-bal-steps from figs/S11/s11-bal-steps.py, function tikz; fig:bal-steps -->
+<metadata id="m3-figure">{"name": "s11-bal-steps", "source": "figs/S11/s11-bal-steps.py", "function": "tikz", "labels": ["fig:bal-steps"], "sha256": "d479b1af4f19aa0d31317c57dbd7b506ec68e8f8f0252c2cb6e6d71312def1ab", "alt": "Four level balances. (a): 3 boxes and 4 squares against 1 box and 10 squares, with one box crossed out on each pan. (b): 2 boxes and 4 squares against 10 squares, with 4 squares crossed out on each pan. (c): 2 boxes against 6 squares. (d): 1 box against 3 squares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="151.84pt" height="138.15pt" viewBox="0 0 151.84 138.15">
-<!-- figure s23-unity-square-centre from figs/S23/s23-unity-square-centre.py; fig:unity-square-centre -->
-<metadata id="m3-figure">{"name": "s23-unity-square-centre", "source": "figs/S23/s23-unity-square-centre.py", "function": "", "labels": ["fig:unity-square-centre"], "sha256": "6558a13bd3fedded13a7c2bd4d5ab2d51c7c41650c2e9a056c4bd12d16acab14"}</metadata>
+<!-- figure s23-unity-square-centre from figs/S23/s23-unity-square-centre.py, function tikz; fig:unity-square-centre -->
+<metadata id="m3-figure">{"name": "s23-unity-square-centre", "source": "figs/S23/s23-unity-square-centre.py", "function": "tikz", "labels": ["fig:unity-square-centre"], "sha256": "24579184f5e1abb75788c7bfdde3d2b684e4fc564e353f5ee5a2fa5d1b55603b", "alt": "A square standing on one corner in the complex plane, with the centre c equals 1 plus i and the corners 3 plus i, 1 plus 3i, minus 1 plus i and 1 minus i. Arrows go from the centre to 3 plus i and to 1 plus 3i, and the angle between them is 90 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

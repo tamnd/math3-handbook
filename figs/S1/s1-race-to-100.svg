@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.28pt" height="69.77pt" viewBox="0 0 370.28 69.77">
-<!-- figure s1-race-to-100 from figs/S1/s1-race-to-100.py; fig:race-to-100 -->
-<metadata id="m3-figure">{"name": "s1-race-to-100", "source": "figs/S1/s1-race-to-100.py", "function": "", "labels": ["fig:race-to-100"], "sha256": "4190400a93b765ffea10389e4e21737ad797eb37b698e13187b6081e8042b1c1"}</metadata>
+<!-- figure s1-race-to-100 from figs/S1/s1-race-to-100.py, function tikz; fig:race-to-100 -->
+<metadata id="m3-figure">{"name": "s1-race-to-100", "source": "figs/S1/s1-race-to-100.py", "function": "tikz", "labels": ["fig:race-to-100"], "sha256": "d7ef4fb9830a4504d66a563bb43ba7937c473a0f2311394c8748e0d5fea67450", "alt": "Left: 4 bundles of ten sticks and 7 loose sticks, with the number 47, and a die that shows 5. An arrow leads to the right: 5 bundles and 2 loose sticks, with the number 52."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

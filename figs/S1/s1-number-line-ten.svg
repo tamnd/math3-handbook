@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.92pt" height="30.49pt" viewBox="0 0 355.92 30.49">
-<!-- figure s1-number-line-ten from figs/S1/s1-number-line-ten.py; fig:number-line-ten -->
-<metadata id="m3-figure">{"name": "s1-number-line-ten", "source": "figs/S1/s1-number-line-ten.py", "function": "", "labels": ["fig:number-line-ten"], "sha256": "f33ff195a88c2ca512e71454d389e244d6f98ab3d36db2363bb5f4bdc4204dec"}</metadata>
+<!-- figure s1-number-line-ten from figs/S1/s1-number-line-ten.py, function tikz; fig:number-line-ten -->
+<metadata id="m3-figure">{"name": "s1-number-line-ten", "source": "figs/S1/s1-number-line-ten.py", "function": "tikz", "labels": ["fig:number-line-ten"], "sha256": "210088d53976b03edd6e838d8995da48c7370b48ad837d8abf137a10a7e13579", "alt": "A number line with an arrow at the right end and marks at equal steps for the numbers from 0 to 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

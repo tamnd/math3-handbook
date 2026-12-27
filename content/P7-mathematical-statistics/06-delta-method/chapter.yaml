@@ -1,0 +1,5 @@
+title: "The delta method and the Wilks theorem"
+budget: 34
+concepts: [multivariate-delta-method, second-order-delta-method, asymptotically-linear-estimator, bahadur-representation, hajek-projection, linear-rank-statistic, wald-test, score-test, chi-bar-squared-distribution, bootstrap-consistency, edgeworth-expansion]
+figures: [p7-dlth-three-tests, p7-dlth-delta, p7-dlth-correlation, p7-dlth-quantile-expansion, p7-dlth-projection, p7-dlth-wilks-geometry, p7-dlth-pearson-df, p7-dlth-boundary, p7-dlth-bootstrap]
+sources: [vandervaart1998, fisher1915, ghosh1971, bahadur1966, fisher1922b, bortkiewicz1898, chernofflehmann1954, brazzalemameli2024, athreya1987, feller1971, hall1992, wilks1938, wald1943, rao1948, hoeffding1948, hajek1968, chernoff1954, efron1979, bickel1981, mathlib2026]

@@ -1,7 +1,7 @@
 ---
 title: "Quy tắc Bayes"
 source: content/P7-mathematical-statistics/02-decision-theory/03-dcsn-bayes.md
-source_hash: "73448076"
+source_hash: "b4407224"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Khi đó $\delta_\pi$ là một quy tắc Bayes đối với $\pi$. Một quy t�
 
 ::: proof
 Cho $\delta$ là một quy tắc bất kỳ. Mọi đại lượng đều không âm, nên định lý Tonelli và @thm:cexp-disintegration cho
-$$ r(\pi, \delta) = \mathbb{E} \int_A L(\vartheta, a) \, \delta(X, da) = \int_{\mathcal{X}} \int_A \rho(a \mid x) \, \delta(x, da) \, M(dx) . $$ {#eq:dcsn-bayes-exchange}
+$$ \begin{aligned} r(\pi, \delta) &= \mathbb{E} \int_A L(\vartheta, a) \, \delta(X, da) \\ &= \int_{\mathcal{X}} \int_A \rho(a \mid x) \, \delta(x, da) \, M(dx) . \end{aligned} $$ {#eq:dcsn-bayes-exchange}
 Đặt $\rho^*(x) = \rho(\delta_\pi(x) \mid x)$. Tích phân bên trong ít nhất là $\rho^*(x)$ với hầu mọi $x$, và nó bằng $\rho^*(x)$ với quy tắc $\delta_\pi$. Vậy $r(\pi, \delta) \ge r(\pi, \delta_\pi)$, và vế phải hữu hạn theo giả thiết. Điều này chứng minh rằng $\delta_\pi$ là một quy tắc Bayes.
 
 Hiệu $r(\pi, \delta) - r(\pi, \delta_\pi)$ là tích phân của $\int_A (\rho(a \mid x) - \rho^*(x)) \, \delta(x, da) \ge 0$. Nó bằng $0$ khi và chỉ khi hàm này bằng $0$ với $M$-hầu mọi $x$. Đó là điều kiện trong khẳng định cuối.

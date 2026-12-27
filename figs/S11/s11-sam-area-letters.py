@@ -4,10 +4,18 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 A, B = 2.2, 1.3   # lengths in cm; any lengths give the same four pieces
 
 
-def tikz() -> str:
+ALT = ("A large square cut into four parts. Its top side and its left side are each cut into a longer piece a and "
+       "a shorter piece b. The parts are the square a squared, two grey rectangles ab, and the small square b "
+       "squared.")
+
+
+@figure("s11-sam-area-letters", alt=ALT)
+def tikz(_canvas) -> str:
     cols = [(A, "a"), (B, "b")]
     rows = [(A, "a"), (B, "b")]
     cells = [["a^2", "ab"], ["ab", "b^2"]]

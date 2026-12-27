@@ -1,3 +1,5 @@
 # The labels of figs/S1/s1-teen-bingo.py in Vietnamese.
 'Lan': 'Lan'
 'Ben': 'Ben'
+alt:
+  s1-teen-bingo: 'Hai tấm thẻ 7 và 6 với dấu cộng ở giữa, và một mũi tên đến số 13 trên bảng của Lan. Bảng của Lan có 11, 13, 14, 16, 17 và 18, với đồ đếm ở 13 và 16. Bảng của Ben có 11, 12, 13, 15, 16 và 18, với một đồ đếm ở 11.'

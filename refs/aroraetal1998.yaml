@@ -1,0 +1,12 @@
+key: aroraetal1998
+type: article
+authors: [Sanjeev Arora, Carsten Lund, Rajeev Motwani, Madhu Sudan, Mario Szegedy]
+title: "Proof verification and the hardness of approximation problems"
+journal: Journal of the ACM
+volume: 45
+number: 3
+year: 1998
+pages: 501-555
+doi: 10.1145/278298.278306
+open: false
+note: Proves the PCP theorem with a logarithmic number of random bits and a constant number of queries, and concludes that no MAX SNP-hard problem has a polynomial-time approximation scheme unless P = NP.

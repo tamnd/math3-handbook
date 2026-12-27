@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="242.49pt" height="35.56pt" viewBox="0 0 242.49 35.56">
-<!-- figure s11-bal-square-table from figs/S11/s11-bal-square-table.py; fig:bal-square-table -->
-<metadata id="m3-figure">{"name": "s11-bal-square-table", "source": "figs/S11/s11-bal-square-table.py", "function": "", "labels": ["fig:bal-square-table"], "sha256": "412ec2f156ac6a214abf59d5a08a0508fcb74d76a9af7540d0e0d082a8b760bc"}</metadata>
+<!-- figure s11-bal-square-table from figs/S11/s11-bal-square-table.py, function tikz; fig:bal-square-table -->
+<metadata id="m3-figure">{"name": "s11-bal-square-table", "source": "figs/S11/s11-bal-square-table.py", "function": "tikz", "labels": ["fig:bal-square-table"], "sha256": "8c11e90d900e5a777776c19881b314b375d3c4f47f32d05f734a7de7aefed537", "alt": "A table for x from minus 4 to 4. The row of x squared reads 16, 9, 4, 1, 0, 1, 4, 9, 16. The columns of minus 3 and of 3, where x squared is 9, have a frame."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

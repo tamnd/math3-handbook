@@ -6,6 +6,8 @@ is 0 for the drawn P and for a set of other points of the circle.
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -111,7 +113,13 @@ R = 2.6
 T = math.radians(62)
 
 
-def tikz() -> str:
+ALT = ("A circle with centre O and the diameter from A to B. Arrows a, b and p go from O to A, to B and to a point "
+       "P on the circle. Coloured arrows go from P to A and from P to B, and the angle between them at P is marked "
+       "as a right angle.")
+
+
+@figure("s23-dot-thales", alt=ALT)
+def tikz(_canvas) -> str:
     O = (0, 0)
     A, B = (-R, 0), (R, 0)
     Pt = (R * math.cos(T), R * math.sin(T))

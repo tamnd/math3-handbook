@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216.98pt" height="51.15pt" viewBox="0 0 216.98 51.15">
-<!-- figure s11-sam-curve-table from figs/S11/s11-sam-curve-table.py; fig:sam-curve-table -->
-<metadata id="m3-figure">{"name": "s11-sam-curve-table", "source": "figs/S11/s11-sam-curve-table.py", "function": "", "labels": ["fig:sam-curve-table"], "sha256": "6a57e634cbdddca7952510f0aa1b757231a1df7caa42cd1a1f6ebbc04f44fcc8"}</metadata>
+<!-- figure s11-sam-curve-table from figs/S11/s11-sam-curve-table.py, function tikz; fig:sam-curve-table -->
+<metadata id="m3-figure">{"name": "s11-sam-curve-table", "source": "figs/S11/s11-sam-curve-table.py", "function": "tikz", "labels": ["fig:sam-curve-table"], "sha256": "8febe009c8274f1e1b1690be34b144dd29d9e3304e0929fdff431db37de4baab", "alt": "A table for x from minus 2 to 3. The row of 3x plus 2 reads minus 4, minus 1, 2, 5, 8, 11. The row of x squared plus 2x plus 2 reads 2, 1, 2, 5, 10, 17. The equal values under 0 and 1 have a frame."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

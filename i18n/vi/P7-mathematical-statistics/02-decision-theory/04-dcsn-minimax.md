@@ -1,13 +1,13 @@
 ---
 title: "Quy tắc minimax"
 source: content/P7-mathematical-statistics/02-decision-theory/04-dcsn-minimax.md
-source_hash: "83254747"
+source_hash: "1f062ab1"
 translator: agent
 reviewed_by: ""
 ---
 
 Cách thứ ba xét rủi ro lớn nhất $\sup_\theta R(\theta, \delta)$ và không cần tiên nghiệm. Một **quy tắc minimax** là một quy tắc $\delta$ có rủi ro lớn nhất nhỏ nhất có thể: $\sup_\theta R(\theta, \delta) \le \sup_\theta R(\theta, \delta')$ với mỗi quy tắc $\delta'$, ngẫu nhiên hóa hay không. Các tiên nghiệm cho một cận dưới cho rủi ro lớn nhất của mọi quy tắc, vì một trung bình không vượt quá giá trị lớn nhất:
-$$ \sup_{\theta \in \Theta} R(\theta, \delta') \ge \int_\Theta R(\theta, \delta') \, \pi(d\theta) = r(\pi, \delta') \ge r(\pi) \qquad \text{với mỗi quy tắc } \delta' \text{ và mỗi tiên nghiệm } \pi . $$ {#eq:dcsn-prior-bound}
+$$ \begin{aligned} \sup_{\theta \in \Theta} R(\theta, \delta') &\ge \int_\Theta R(\theta, \delta') \, \pi(d\theta) = r(\pi, \delta') \ge r(\pi) \\ &\qquad \text{với mỗi quy tắc } \delta' \text{ và mỗi tiên nghiệm } \pi . \end{aligned} $$ {#eq:dcsn-prior-bound}
 Ta dùng các giả thiết về $\Theta$ và $L$ trong @sec:dcsn-bayes.
 
 ## Một tiên nghiệm
