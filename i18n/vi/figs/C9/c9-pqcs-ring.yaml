@@ -1,0 +1,4 @@
+# The labels of figs/C9/c9-pqcs-ring.py in Vietnamese.
+'$\text{column } j \text{ holds } X^j a$': '$\text{cột } j \text{ chứa } X^j a$'
+alt:
+  c9-pqcs-ring: "Một ma trận cỡ bốn nhân bốn, rồi một cột với b_0 đến b_3, một dấu bằng và một cột với c_0 đến c_3. Trên đường chéo và phía dưới đường chéo, hàng k và cột j của ma trận chứa a với chỉ số k trừ j. Phía trên đường chéo, các ô được tô màu và chứa trừ a với chỉ số 4 cộng k trừ j: trừ a_3, trừ a_2, trừ a_1 ở hàng thứ nhất, trừ a_3, trừ a_2 ở hàng thứ hai và trừ a_3 ở hàng thứ ba. Mỗi cột là cột đứng trước nó dịch xuống một ô, và ô ở dưới cùng được đưa lên trên cùng với một dấu trừ."

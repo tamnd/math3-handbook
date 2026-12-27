@@ -1,0 +1,9 @@
+key: herbrand1930
+type: thesis
+authors: [Jacques Herbrand]
+title: Recherches sur la théorie de la démonstration
+school: Université de Paris
+year: 1930
+url: https://www.numdam.org/item/THESE_1930__110__1_0/
+open: true
+note: In French, 136 pages. Chapter 5 has the theorem that reduces a proof in first-order logic to a proof in propositional logic.
