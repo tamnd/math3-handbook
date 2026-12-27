@@ -5296,6 +5296,10 @@ Words that need a choice:
 | list of answers; error pattern; channel with memory; maximum likelihood decoder | danh sách câu trả lời; mẫu lỗi; kênh có nhớ; bộ giải mã hợp lý cực đại |
 | encoder; decoder; gap (between a rate and the capacity) | bộ mã hóa; bộ giải mã; khe hở |
 | coupling; total variation | ghép cặp; biến phân toàn phần |
+| joint equipartition; dependence testing bound; sphere packing bound (for the exponent) | tính chất phân hoạch đều đồng thời; cận kiểm định sự phụ thuộc; cận xếp cầu, as in D5 |
+| shifted code; coset leader; odds | mã tịnh tiến; đại diện lớp kề; số chênh, as in P2 |
+| polar code; lower group, upper group (of the bits); flip (of a bit) | mã phân cực; nhóm dưới, nhóm trên; lần lật |
+| source-channel code; separated codes; joint encoder, joint decoder | mã nguồn-kênh; các mã tách rời; bộ mã hóa chung, bộ giải mã chung |
 
 Terms that the plan homes, by chapter:
 
