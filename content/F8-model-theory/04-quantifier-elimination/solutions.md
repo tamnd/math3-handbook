@@ -42,7 +42,7 @@ title: Solutions
 
 ::: answer chk:qelm-existentially-closed
 1. Suppose that the order is finite. It has a last point $a$ (an order is not empty). In a larger order there is a point above $a$, so $\exists y \, (a < y)$ is true there and false in the given order.
-2. All models of $T$, by @prop:qelm-submodel or by the second question of @chk:qelm-model-complete.
+2. All models of $T$, by @thm:qelm-robinson-test or by the second question of @chk:qelm-model-complete.
 3. The spaces with exactly $8$ elements. Such a space has no larger model of the theory. A smaller space $V$ lies in a space with $8$ elements, and there a formula says that some $y$ is different from all elements of $V$.
 :::
 
@@ -84,7 +84,7 @@ For $b > a + 3$ there is always a solution.
 
 ::: solution exr:qelm-integer-order
 1. The pairs $(0, 1)$ and $(0, 2)$ satisfy the same atomic formulas $x < y$, $y < x$, $x = y$, $x < x$ and so on. So they satisfy the same quantifier-free formulas. But $\exists z \, (x < z \wedge z < y)$ is true for the second pair only.
-2. Let $T$ be this theory. In its models $S$ is a bijection that respects the order in both directions, $S^{-1}$ is its inverse, and $S(x)$ is the next point after $x$. By @lem:dfn-qe-one we remove $\exists x$ from a conjunction of literals. Each term is $S^k(y)$ with $k \in \mathbb{Z}$, and $S^k(x) < t$ is equivalent to $x < S^{-k}(t)$. An atomic formula with $x$ on both sides, $S^k(x) < S^j(x)$ or $S^k(x) = S^j(x)$, is always true or always false. So each other literal compares $x$ with a term $t$ without $x$. If one of them is $x = t$, put $t$ in the place of $x$. Replace $\neg x < t$ by $x = t \vee t < x$ and $\neg x = t$ by $x < t \vee t < x$, and distribute. There remains $\bigwedge t_i < x \wedge \bigwedge x < u_j$ with literals without $x$. If there are no $t_i$ or no $u_j$, there is a solution, because no model has a first or a last point. Otherwise the least candidate is $S(t)$ for the largest $t = t_i$. So $\exists x$ is equivalent to the conjunction of all $S(t_i) < u_j$.
+2. Let $T$ be this theory. In its models $S$ is a bijection that respects the order in both directions, $S^{-1}$ is its inverse, and $S(x)$ is the next point after $x$. By @lem:dfn-qe-one we remove $\exists x$ from a conjunction of literals. Each term is $S^k(y)$ with $k \in \mathbb{Z}$, and $S^k(x) < t$ is equivalent to $x < S^{-k}(t)$. An atomic formula with $x$ on both sides, $S^k(x) < S^j(x)$ or $S^k(x) = S^j(x)$, is always true or always false. So each other literal compares $x$ with a term $t$ without $x$. Replace $\neg x < t$ by $x = t \vee t < x$, $\neg t < x$ by $x = t \vee x < t$ and $\neg x = t$ by $x < t \vee t < x$, and distribute. If a conjunction contains $x = t$, put $t$ in the place of $x$. In the others there remains $\bigwedge t_i < x \wedge \bigwedge x < u_j$ with literals without $x$. If there are no $t_i$ or no $u_j$, there is a solution, because no model has a first or a last point. Otherwise the least candidate is $S(t)$ for the largest $t = t_i$. So $\exists x$ is equivalent to the conjunction of all $S(t_i) < u_j$.
 :::
 
 ::: solution exr:qelm-first-element
@@ -123,7 +123,7 @@ Let $K$ be an existentially closed field and $f = a_n X^n + \dots + a_0$ a polyn
 :::
 
 ::: solution exr:qelm-equivalence
-1. By @lem:dfn-qe-one remove $\exists x$ from a conjunction of literals. We drop $x = x$ and $E(x, x)$, which are always true. If $x = t$ occurs, put $t$ in the place of $x$. Otherwise the literals with $x$ are some $E(x, t_i)$, $\neg E(x, u_j)$ and $\neg x = w_k$. If at least one $E(x, t_1)$ occurs, then $\exists x$ is equivalent to $\bigwedge_i E(t_1, t_i) \wedge \bigwedge_j \neg E(t_1, u_j)$. Indeed the class of $t_1$ is infinite, so finitely many $w_k$ do not fill it. If no $E(x, t_i)$ occurs, a solution always exists: take a point in a class that contains no $u_j$ and no $w_k$. So $T$ eliminates quantifiers. In a language without constants the only quantifier-free sentences are built from $\bot$, so each sentence or its negation follows from $T$, and $T$ is complete.
+1. By @lem:dfn-qe-one remove $\exists x$ from a conjunction of literals. We drop $x = x$ and $E(x, x)$, which are always true. A conjunction with one of their negations is equivalent to $\bot$. If $x = t$ occurs, put $t$ in the place of $x$. Otherwise the literals with $x$ are some $E(x, t_i)$, $\neg E(x, u_j)$ and $\neg x = w_k$. If at least one $E(x, t_1)$ occurs, then $\exists x$ is equivalent to $\bigwedge_i E(t_1, t_i) \wedge \bigwedge_j \neg E(t_1, u_j)$. Indeed the class of $t_1$ is infinite, so finitely many $w_k$ do not fill it. If no $E(x, t_i)$ occurs, a solution always exists: take a point in a class that contains no $u_j$ and no $w_k$. So $T$ eliminates quantifiers. In a language without constants the only quantifier-free sentences are built from $\bot$, so each sentence or its negation follows from $T$, and $T$ is complete.
 2. The class of $a$ has one other element $a'$, and $x = a'$ is the only candidate. It is a solution if and only if $b \neq a'$. This is equivalent to $a = b \vee \neg E(a, b)$.
 :::
 

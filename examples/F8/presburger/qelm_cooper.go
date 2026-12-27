@@ -9,7 +9,7 @@ func lcm(a, b int64) int64 {
 	return mul(a/x, b)
 }
 
-// Normal does steps 1 and 2 of the algorithm for a formula f without
+// Normal does step 2 of the algorithm for a formula f without
 // quantifiers: in the result x has only the coefficients 1 and -1, and only 1
 // in a divisibility. It has a solution x if and only if f has one.
 func Normal(x string, f Formula) Formula {

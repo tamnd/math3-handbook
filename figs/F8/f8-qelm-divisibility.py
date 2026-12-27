@@ -38,6 +38,5 @@ def divisibility(c):
             c.point((6 * x * s, y), r=2.6, color="accent")
             c.label((6 * x * s, y), f"x = {x}", pos="above", size="scriptsize", gap=5, color="accent")
         if not sol:
-            c.text((20.3 * s, y), "none", pos="right", size="small", gap=5, color="muted")
-        else:
-            c.label((20.3 * s, y), "6x", pos="right", size="small", gap=5, color="muted")
+            c.text((20.3 * s, y), "no solution", pos="right", size="small", gap=20, color="muted")
+        c.label((20.3 * s, y), "6x", pos="right", size="small", gap=5, color="muted")

@@ -51,7 +51,7 @@ $$ \exists x \, \varphi(x, y) \iff \bigvee_{r = 1}^{\Delta} \varphi_{-\infty}(r,
 ::: proof
 *From left to right.* Let $x$ be a solution. The formula $\varphi$ is built with $\wedge$ and $\vee$ only. So it stays true at another element $x'$ if each of the four kinds of parts that is true at $x$ is true at $x'$.
 
-*Case 1: some $t \in B$ has a value below $x$.* Let $t$ be the one with the largest value below $x$. Choose $r \in \{1, \dots, \Delta\}$ with $t + r \equiv x \pmod \Delta$, and let $x' = t + r$. We claim that $x' \leq x$. We have $x - t = \Delta y + r$ for some $y$. If $y < 0$, then $y \leq -1$ and $x - t \leq r - \Delta \leq 0$, but $x - t > 0$. So $y \geq 0$ and $x \geq t + r$. Now compare the parts. If $s < x$ is true for a term $s \in B$, then $s \leq t < x'$. If $x < s$ is true, then $x' \leq x < s$. The divisibility parts have the same truth at $x$ and $x'$, since each $m$ divides $\Delta$. So $\varphi(t + r, y)$ is true.
+*Case 1: some $t \in B$ has a value below $x$.* Let $t$ be the one with the largest value below $x$. Choose $r \in \{1, \dots, \Delta\}$ with $t + r \equiv x \pmod \Delta$, and let $x' = t + r$. We claim that $x' \leq x$. We have $x - t = \Delta w + r$ for some $w$. If $w < 0$, then $w \leq -1$ and $x - t \leq r - \Delta \leq 0$, but $x - t > 0$. So $w \geq 0$ and $x \geq t + r$. Now compare the parts. If $s < x$ is true for a term $s \in B$, then $s \leq t < x'$. If $x < s$ is true, then $x' \leq x < s$. The divisibility parts have the same truth at $x$ and $x'$, since each $m$ divides $\Delta$. So $\varphi(t + r, y)$ is true.
 
 *Case 2: no $t \in B$ has a value below $x$.* Then all parts $t < x$ are false at $x$. Choose $r \in \{1, \dots, \Delta\}$ with $r \equiv x \pmod \Delta$. Then each part that is true at $x$ is true at $r$ after the replacement. So $\varphi_{-\infty}(r, y)$ is true.
 
@@ -103,7 +103,7 @@ The set of the integers $x$ with $(x < -3 \wedge D_3(x)) \vee x = -2 \vee x = 1 
 The squares are not definable, since their distances grow.
 
 ::: example ex:qelm-integers-without-names (Model complete without elimination)
-Drop the predicates $D_n$ and take the theory $T$ of $(\mathbb{Z}, +, <, 0, 1)$. The formula $D_n(x)$ is equivalent to $\exists y \, (x = ny)$. By axiom 3 its negation is equivalent to $\exists y \, (x = ny + 1 \vee \dots \vee x = ny + (n - 1))$. Both are existential. The theory $T_{\mathbb{Z}}$ eliminates quantifiers, so it is model complete, and $T$ is model complete by @prop:qelm-drop-names. But $T$ does not eliminate quantifiers, since the even numbers have no quantifier-free definition (@exr:qelm-even).
+Drop the predicates $D_n$ and take the theory $T$ of $(\mathbb{Z}, +, <, 0, 1)$. The formula $D_n(x)$ is equivalent to $\exists y \, (x = ny)$. By axiom 3 and the uniqueness of the remainder, its negation is equivalent to $\exists y \, (x = ny + 1 \vee \dots \vee x = ny + (n - 1))$. Both are existential. The theory $T_{\mathbb{Z}}$ eliminates quantifiers, so it is model complete, and $T$ is model complete by @prop:qelm-drop-names. But $T$ does not eliminate quantifiers, since the even numbers have no quantifier-free definition (@exr:qelm-even).
 :::
 
 ## Presburger arithmetic
@@ -122,7 +122,7 @@ Let $\mathfrak{N}$ be a model of $\mathsf{Pr}$. F2 shows after @def:pa-presburge
 *The sentences.* For a formula $\varphi$ of $\{0, S, +, <\}$ let $\varphi^+$ be the formula of $\mathcal{L}_{\mathbb{Z}}$ with $t + 1$ for $S(t)$, in which each quantifier $\exists y$ or $\forall y$ ranges over the $y \geq 0$ only. By induction on $\varphi$, for a tuple $a$ in $N$ we have $\mathfrak{N} \models \varphi(a)$ if and only if $G \models \varphi^+(a)$. For a sentence $\sigma$ and the model $\mathbb{N}$, whose group is $\mathbb{Z}$, we get: $\mathbb{N} \models \sigma$ if and only if $\mathbb{Z} \models \sigma^+$. By @cor:qelm-presburger-complete, $G$ and $\mathbb{Z}$ satisfy the same sentences. So $\mathfrak{N} \models \sigma$ if and only if $\mathbb{N} \models \sigma$. Hence $\mathsf{Pr}$ is complete, and the program for $\sigma^+$ decides $\sigma$.
 :::
 
-This proves @thm:pa-presburger-complete. The proof also gives the elimination that F2 used in @prop:dfn-presburger-periodic. In F2 the congruences $x \equiv_m y$ belong to the language. For a formula $\varphi$ of that language, $\varphi^+$ is equivalent modulo $T_{\mathbb{Z}}$ to a quantifier-free formula $\theta$ of $\mathcal{L}_{\mathbb{Z}}$. The terms of $\theta$ have no minus sign, so their values at elements of $N$ are in $N$, and $D_m(t)$ says $t \equiv_m 0$. So $\theta$ is a quantifier-free formula of F2 that is equivalent to $\varphi$ in each model of $\mathsf{Pr}$.
+This proves @thm:pa-presburger-complete. The proof also gives the elimination that F2 used in @prop:dfn-presburger-periodic. In F2 the congruences $x \equiv_m y$ belong to the language. In $\varphi^+$ we write $D_m(s + (m - 1) t)$ for $s \equiv_m t$, with $t + 1$ for $S(t)$ as before. For a formula $\varphi$ of that language, $\varphi^+$ is equivalent modulo $T_{\mathbb{Z}}$ to a quantifier-free formula $\theta$ of $\mathcal{L}_{\mathbb{Z}}$. The terms of $\theta$ have no minus sign, so their values at elements of $N$ are in $N$, and $D_m(t)$ says $t \equiv_m 0$. So $\theta$ is a quantifier-free formula of F2 that is equivalent to $\varphi$ in each model of $\mathsf{Pr}$.
 
 ::: check chk:qelm-presburger
 

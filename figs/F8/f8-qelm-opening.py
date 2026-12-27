@@ -59,21 +59,20 @@ def opening(c):
     shade = tint("accent", 0.72)
     c.polygon([F(-B, LOW), *edge, F(B, LOW)], fill=shade, color=shade, width=0.1)
     c.curve(edge, width=1.3)
-    quads = []
-    for i in range(NB):
-        for j in range(NX):
-            corner = [on(GB[i], GS[j]), on(GB[i + 1], GS[j]), on(GB[i + 1], GS[j + 1]), on(GB[i], GS[j + 1])]
-            mid = [sum(q[k] for q in corner) / 4 for k in range(3)]
-            quads.append((CAM.depth((mid[0], WIDE * mid[1], H * mid[2])), i, j, [P(*q) for q in corner]))
-    for _, i, j, q in sorted(quads, key=lambda t: t[0]):
-        pale = tint("accent", 0.9 if j >= NX // 2 else 0.8)
-        c.polygon(q, fill=pale, color=pale, width=0.2)
-        if i % 4 == 0:
-            c.segment(q[0], q[3], color="muted", width=0.3)
-        if i == NB - 1:
-            c.segment(q[1], q[2], color="ink", width=0.8)
-        if j == 0 or j == NX - 1:
-            c.segment(*((q[0], q[1]) if j == 0 else (q[3], q[2])), color="ink", width=0.8)
+    # First the lower half of the sheet, then the upper half, which lies above it. In each half all patches are filled
+    # before the lines are drawn, each line as one path.
+    for js, light in ((range(NX // 2), 0.8), (range(NX // 2, NX), 0.9)):
+        pale = tint("accent", light)
+        for i in range(NB):
+            for j in js:
+                corner = [on(GB[i], GS[j]), on(GB[i + 1], GS[j]), on(GB[i + 1], GS[j + 1]), on(GB[i], GS[j + 1])]
+                c.polygon([P(*q) for q in corner], fill=pale, color=pale, width=0.2)
+        part = [GS[j] for j in (*js, js[-1] + 1)]
+        for i in range(0, NB, 4):
+            c.curve([P(*on(GB[i], s)) for s in part], color="muted", width=0.3)
+        c.curve([P(*on(B, s)) for s in part], width=0.8)
+        end = part[0] if part[0] == -1 else part[-1]
+        c.curve([P(*on(b, end)) for b in GB], width=0.8)
     c.curve([P(*on(b, 0)) for b in GB], width=1.3)
     for b in (-B, B):
         c.helper(P(*on(b, 0)), F(b, b * b / 4))
