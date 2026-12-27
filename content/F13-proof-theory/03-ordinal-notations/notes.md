@@ -8,7 +8,7 @@ G. Cantor found the normal form and the ordinals $\varepsilon$ with $\omega^\var
 
 G. Gentzen gave the codes a new task. His consistency proof of 1936 gives an ordinal to each derivation, and a finitary reader must be able to handle these ordinals [@gentzen1936]. So he did not speak about sets. He wrote the ordinals below $\varepsilon_0$ as finite decimal numbers, and the order of the ordinals was the usual order of these numbers. Later authors use the sums of powers of $\omega$, as we do. Goodstein used them for his sequences [@goodstein1944], which are the subject of Chapter 6. The textbook of Takeuti discusses at length why one can accept that the order of the codes has no infinite descent [@takeuti1987].
 
-That the type of an order says little about its use in proof theory was a theme of G. Kreisel [@kreisel1968]. The survey of Rathjen begins with this problem [@rathjen1999]. N. Dershowitz and Z. Manna brought the multiset order into computer science in 1979, as a method to prove that programs stop [@dershowitzmanna1979]. The number of rooted trees goes back to Cayley [@cayley1857].
+That the type of an order says little about its use in proof theory was a theme of G. Kreisel [@kreisel1968]. The survey of Rathjen discusses it too [@rathjen1999]. N. Dershowitz and Z. Manna brought the multiset order into computer science in 1979, as a method to prove that programs stop [@dershowitzmanna1979]. The number of rooted trees goes back to Cayley [@cayley1857].
 
 ## Where it goes
 

@@ -97,7 +97,7 @@ There are now three statements about the codes, and they must not be mixed up.
 - *Transfinite induction for the formulas of $T$.* This is a schema. A theory can prove some of its members and not others.
 - *The descent principle.* It speaks only about sequences with a primitive recursive definition, one sentence for each $f$.
 
-Chapter 4 proves two facts about them. Peano arithmetic proves $\mathrm{TI}(\alpha, A)$ for each code $\alpha$ and each formula $A$, and it does not prove all sentences $\mathrm{TI}(\varepsilon_0, A)$. And there is one function $f$ with this property: $\mathsf{PRA}$ with the descent principle for $f$ proves that $\mathsf{PA}$ is consistent. So by @thm:hilp-second $\mathsf{PA}$ does not prove this descent principle, and $\mathsf{PRA}$ does not either.
+Chapter 4 proves two facts about them. Peano arithmetic proves $\mathrm{TI}(\alpha, A)$ for each code $\alpha$ and each formula $A$. If it is consistent, it does not prove all sentences $\mathrm{TI}(\varepsilon_0, A)$. And there is one function $f$ with this property: $\mathsf{PRA}$ with the descent principle for $f$ proves that $\mathsf{PA}$ is consistent. So by @thm:hilp-second a consistent $\mathsf{PA}$ does not prove this descent principle, and $\mathsf{PRA}$ does not either.
 
 ::: check chk:onot-arithmetic
 

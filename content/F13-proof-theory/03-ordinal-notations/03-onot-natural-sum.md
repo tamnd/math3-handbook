@@ -64,7 +64,7 @@ So the game on two tables gets the ordinal $\alpha \oplus \beta$, and by part 2 
 The ordinary sum has only a part of these laws. It is associative, and it grows strictly on the right: if $\beta < \gamma$, then $\alpha + \beta < \alpha + \gamma$ (@prop:oar-add-laws). It is not commutative, since $1 + \omega = \omega < \omega + 1$. It does not grow strictly on the left, since $0 < 1$ but $0 + \omega = 1 + \omega$. Part 4 holds for it too, as we saw in the proof of @thm:onot-order-type. The two sums are compared in @exr:onot-sum-below and @exr:onot-sums-equal: $\alpha + \beta \le \alpha \oplus \beta$, and the two are equal if and only if nothing is swallowed.
 
 ::: pitfall pit:onot-not-continuous (Limits)
-The natural sum does not respect limits. The numbers $n$ go up to $\omega$, and the sums $1 \oplus n = n + 1$ go up to $\omega$ too, but $1 \oplus \omega = \omega + 1$. For the ordinary sum $1 + \omega$ is the supremum of all $1 + n$, by part 7 of @prop:oar-add-laws. A function on ordinals that is defined by suprema is the ordinary sum, and a function that counts pieces is the natural sum.
+The natural sum does not respect limits. The numbers $n$ go up to $\omega$, and the sums $1 \oplus n = n + 1$ go up to $\omega$ too, but $1 \oplus \omega = \omega + 1$. For the ordinary sum $1 + \omega$ is the supremum of all $1 + n$, by part 7 of @prop:oar-add-laws. The ordinary sum is defined with suprema. The natural sum counts pieces.
 :::
 
 ::: check chk:onot-natural-sum

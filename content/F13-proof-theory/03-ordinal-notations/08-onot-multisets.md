@@ -63,7 +63,7 @@ By @def:onot-natural-sum, $h(M)$ is the normal form whose exponents are the elem
 *The converse.* Let $h(N) < h(M)$. Let $\xi$ be the largest element that does not occur equally often in $M$ and $N$. By @lem:onot-count it occurs more often in $M$, say $c$ times in $M$ and $d$ times in $N$ with $d < c$. Start from $M$. Take out all elements below $\xi$, one in each move, with nothing in their place. Take out $c - d - 1$ copies of $\xi$ in the same way. Then take out one more copy of $\xi$ and put in all elements of $N$ that are below $\xi$. The result is $N$. There was at least one move, so $N <_{\mathrm{m}} M$.
 :::
 
-The smallest cases are a test. For $\alpha = 0$ there is only the empty multiset, and $\omega^0 = 1$. For $\alpha = 1$ all boxes have the level $0$, a state is a number, and the type is $\omega^1$. For $\alpha = 2$ there are $c_1$ boxes of level 1 and $c_0$ of level 0, and the type is $\omega^2$. If the levels are all codes below $\varepsilon_0$, the type is $\omega^{\varepsilon_0} = \varepsilon_0$: the states are again as many as the levels.
+The smallest cases are a test. For $\alpha = 0$ there is only the empty multiset, and $\omega^0 = 1$. For $\alpha = 1$ all boxes have the level $0$, a state is a number, and the type is $\omega^1$. For $\alpha = 2$ there are $c_1$ boxes of level 1 and $c_0$ of level 0, and the type is $\omega^2$. If the levels are all codes below $\varepsilon_0$, the type is $\omega^{\varepsilon_0} = \varepsilon_0$: the states have the same type as the levels.
 
 ## Programs that stop
 
