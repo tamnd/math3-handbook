@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-gchn-spheres.py in Vietnamese.
+alt:
+  p5-gchn-spheres: "Một hình tròn lớn chứa mười đĩa nhỏ tô màu không chồng lên nhau. Một đĩa nhỏ ở giữa và chín đĩa xếp thành một vòng gần mép. Mỗi đĩa nhỏ có một chấm ở tâm, là từ mã. Một mũi tên từ tâm đến mép của hình tròn lớn chỉ bán kính của hình tròn này, bằng căn bậc hai của n(P + N). Một mũi tên trong một đĩa nhỏ chỉ bán kính của các đĩa nhỏ, bằng căn bậc hai của nN."

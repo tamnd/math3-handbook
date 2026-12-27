@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.24pt" height="225.6pt" viewBox="0 0 271.24 225.6">
-<!-- figure n23-sdpt-landscape from figs/N23/n23-sdpt-landscape.py, function landscape; no label -->
-<metadata id="m3-figure">{"name": "n23-sdpt-landscape", "source": "figs/N23/n23-sdpt-landscape.py", "function": "landscape", "labels": [], "sha256": "c218812a2c601208b9c63354398085bdfb176d06536c3292a78732471c4f6b34", "alt": "A rectangle with thin level lines around a saddle point in its center. Two thick lines cross there at a right angle. The shaded sectors between them are above and below the center. A curve with two arrows leaves the center up and down inside the shaded sectors and bends slowly to the right. The levels 0.6 and 0.8 are written in the upper sector and 1.3 and 1.7 on the right."}</metadata>
+<!-- figure n23-sdpt-landscape from figs/N23/n23-sdpt-landscape.py, function landscape; fig:sdpt-landscape -->
+<metadata id="m3-figure">{"name": "n23-sdpt-landscape", "source": "figs/N23/n23-sdpt-landscape.py", "function": "landscape", "labels": ["fig:sdpt-landscape"], "sha256": "c218812a2c601208b9c63354398085bdfb176d06536c3292a78732471c4f6b34", "alt": "A rectangle with thin level lines around a saddle point in its center. Two thick lines cross there at a right angle. The shaded sectors between them are above and below the center. A curve with two arrows leaves the center up and down inside the shaded sectors and bends slowly to the right. The levels 0.6 and 0.8 are written in the upper sector and 1.3 and 1.7 on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
