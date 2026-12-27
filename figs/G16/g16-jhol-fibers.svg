@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.5pt" height="161.65pt" viewBox="0 0 320.5 161.65">
 <!-- figure g16-jhol-fibers from figs/G16/g16-jhol-fibers.py, function draw; fig:jhol-fibers -->
-<metadata id="m3-figure">{"name": "g16-jhol-fibers", "source": "figs/G16/g16-jhol-fibers.py", "function": "draw", "labels": ["fig:jhol-fibers"], "sha256": "4c0649e90f51e73f6760df18db6cbeb24facc4a50ad0b11f0a7cbcd5581d4888", "alt": "A row of five equal blue spheres above a gray parallelogram. A dashed line goes down from each sphere to a point of the parallelogram. The horizontal sides carry one arrow each, and the slanted sides carry two arrows each. The points c and T and one sphere have names."}</metadata>
+<metadata id="m3-figure">{"name": "g16-jhol-fibers", "source": "figs/G16/g16-jhol-fibers.py", "function": "draw", "labels": ["fig:jhol-fibers"], "sha256": "8e58ef6cc0b703298b67969f16b2e1fc6a432044ce159a18ac6fbed326a2326d", "alt": "A row of five equal blue spheres above a gray parallelogram. A dashed line goes down from each sphere to a point of the parallelogram. The horizontal sides carry one arrow each, and the slanted sides carry two arrows each. The point c, the parallelogram T and one sphere have names."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
