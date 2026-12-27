@@ -204,6 +204,8 @@ symbols:
         meaning: 'the diagonal entries of a in the factorization g = kan of SL(n, R), as a_i'
       - scope: C7
         meaning: 'row i of the matrix A of a linear system, as a_i'
+      - scope: N24/03-hilbert-schmidt-kernels
+        meaning: 'the approximation number a_n(T), the distance of T to the operators of rank less than n'
   - latex: '[A \mid \mathbf{b}]'
     meaning: the augmented matrix of the system Ax = b
     concept: augmented-matrix
@@ -361,6 +363,8 @@ symbols:
       - scope: N24/02-fredholm-determinant
         meaning: 'the operator with the transposed kernel k(y, x), without a conjugate, as K^T'
         concept: transposed-kernel
+      - scope: N24/03-hilbert-schmidt-kernels
+        meaning: 'the operator with the transposed kernel k(y, x), without a conjugate, as K^T'
   - latex: '\mathcal{P}_{.}'
     meaning: the vector space of the polynomials of degree at most n with real coefficients
     concept: vector-space
@@ -441,6 +445,8 @@ symbols:
     concept: null-space
     volume: A1
     local:
+      - scope: D14/10-interactive-proofs
+        meaning: 'the number of coin words that the best prover wins after a history h, as N(h)'
       - scope: P5/03-entropy-inequalities
         meaning: 'the set of the neighbours of a vertex v, as N(v)'
       - scope: T3/12-riemann-hypothesis
@@ -509,6 +515,8 @@ symbols:
         meaning: 'the neighborhood of a vertex v, the set of its neighbors'
       - scope: D14/06-circuits
         meaning: 'the number of lists of S gates for n inputs, as N(n, S)'
+      - scope: N24/03-hilbert-schmidt-kernels
+        meaning: 'the null space of an integral operator K, as N(K)'
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -777,6 +785,8 @@ symbols:
         meaning: 'the error after m corrections in the Euler-Maclaurin formula'
       - scope: N23/03-summability
         meaning: 'the sum of the first n terms of the Euler transform of a series, as E_n'
+      - scope: N24/03-hilbert-schmidt-kernels
+        meaning: 'the inside of the ellipse with the foci 1 and -1 whose half axes have the sum \rho, as E_\rho'
   - latex: '\operatorname{diag}(.)'
     meaning: the diagonal matrix with the listed diagonal entries
     concept: diagonalizable
@@ -3473,6 +3483,8 @@ symbols:
         meaning: 'density of a flag, or of a pair of flags, in a larger flag, as p(F; G)'
       - scope: P5/01-entropy-chain-rule
         meaning: 'the law of a random variable X, as p(x), and the conditional law of Y given X = x, as p(y \mid x)'
+      - scope: C7/05-weighted-matchings
+        meaning: 'the sum of y_v and of all y_S with v in S'
   # D1 Discrete Mathematics, Chapter 8
   - latex: 'B_n'
     meaning: the Bell number, the number of partitions of an n-set
@@ -3617,6 +3629,9 @@ symbols:
         meaning: 'the map (q, p) -> (q, p + \alpha_q) of a cotangent bundle for a 1-form \alpha, as T_\alpha'
       - scope: F8/01-structures-theories
         meaning: 'one of the four theories of the section on spectra, as T_K for vector spaces over K, T_\infty for infinite sets and T_P for a predicate P'
+      - scope: F8
+        meaning: 'the set of the sentences of one form that follow from a theory T: the universal sentences, as T_\forall, or the \forall\exists-sentences, as T_{\forall\exists}'
+        concept: universal-theory
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -6104,6 +6119,8 @@ symbols:
       - scope: G16/04-lagrangian-submanifolds
         meaning: 'the Maslov class of a Lagrangian submanifold L of \mathbb{R}^{2n}, a class in H^1(L), as \mu_L'
         concept: maslov-class
+      - scope: N24/03-hilbert-schmidt-kernels
+        meaning: 'the nonzero eigenvalues of a compact operator, repeated by their algebraic multiplicity, with falling modulus'
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -6610,6 +6627,8 @@ symbols:
         meaning: an eigenvector of the mean matrix, the values of one individual of each type
       - scope: D5/12-expander-codes
         meaning: the number of the unsatisfied checks
+      - scope: N24/03-hilbert-schmidt-kernels
+        meaning: 'the positive eigenfunction of an integral operator K with a positive kernel'
   - latex: '\operatorname{ulp}(.)'
     meaning: the unit in the last place of x, the gap from |x| to the next larger floating point number
     concept: unit-in-the-last-place
@@ -8007,6 +8026,8 @@ symbols:
         meaning: the ring of the germs at the points over q of convergent power series in the affine coordinates, inside the ring \tilde{\mathcal{O}} of all holomorphic germs there
       - scope: T5/03-hensels-lemma
         meaning: the valuation ring of K, short for O_K
+      - scope: C7/05-weighted-matchings
+        meaning: 'the family of the sets with an odd number of at least three vertices'
   - latex: '\mathcal{I}'
     meaning: the icosahedral group, the rotation group of a regular icosahedron or dodecahedron with centre 0
     concept: icosahedral-group
@@ -8156,6 +8177,8 @@ symbols:
         meaning: the wave e^(2 pi i k.x) on the torus, for an integer vector k, as e_k
       - scope: T5/04-complete-dvrs
         meaning: the absolute ramification index of a field K with a discrete valuation, the valuation of p, as e_K
+      - scope: N24/03-hilbert-schmidt-kernels
+        meaning: 'the singular functions of an integral operator K, orthonormal with K e_n = s_n \tilde e_n'
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
@@ -9151,6 +9174,8 @@ symbols:
         meaning: 'the counit \varepsilon : C \to I of a comonoid object, a coalgebra or a bialgebra'
       - scope: C9/09-zero-knowledge
         meaning: the soundness error
+      - scope: C7/05-weighted-matchings
+        meaning: 'the change of the dual solution in one round'
   - latex: 'G^{\mathrm{ab}}'
     meaning: the abelianization of a group G, its quotient by the commutator subgroup
     concept: abelianization
@@ -9449,6 +9474,8 @@ symbols:
         meaning: 'the sum of the first N terms of the series 1 - x + 2! x^2 - 3! x^3 + ..., as s_N(x)'
       - scope: G16/04-lagrangian-submanifolds
         meaning: 'a 1-form \alpha on Q as a map from Q to T^*Q, as s_\alpha'
+      - scope: N24/03-hilbert-schmidt-kernels
+        meaning: 'the singular values of an integral operator K in falling order, as s_n(K)'
   - latex: '\tilde{T}_{.}'
     meaning: the (k + 1) by k tridiagonal matrix of the relation A V_k = V_{k+1} tilde T_k of Lanczos or of the biorthogonalization
     concept: lanczos-biorthogonalization
@@ -11591,6 +11618,8 @@ symbols:
         meaning: 'the exponent of x in a solution e^{\kappa x} x^\rho \sum a_k x^{-k} of a linear differential equation at infinity'
       - scope: F14/09-representation-categories
         meaning: 'the coaction of a right comodule V over a coalgebra C, a linear map from V to V \otimes C'
+      - scope: N24/03-hilbert-schmidt-kernels
+        meaning: 'the largest eigenvalue of an integral operator with a positive kernel'
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -11937,6 +11966,9 @@ symbols:
     meaning: the characteristic map of the cell e_alpha
     concept: characteristic-map
     volume: G5
+    local:
+      - scope: N24/03-hilbert-schmidt-kernels
+        meaning: 'the functional ||K f - g||^2 + \alpha ||f||^2 of Tikhonov'
   - latex: '\varphi_\alpha'
     meaning: the attaching map of the cell e_alpha
     concept: attaching-map
@@ -12523,6 +12555,8 @@ symbols:
         meaning: 'the integral f^H of a function f on a group G over the cosets gH of a closed subgroup H'
       - scope: G12/09-weyl-formulas
         meaning: 'the multiplicity of V(\lambda) in a tensor power of C^n under U(n), again a number of paths'
+      - scope: N24/03-hilbert-schmidt-kernels
+        meaning: 'the solution of least norm of K f = g, as f^\dagger'
   # A8 Representations of Finite Groups, Chapter 9
   - latex: 'S^\lambda'
     meaning: the Specht module of S_n for the partition lambda, spanned by the polytabloids of shape lambda, as S^lambda
@@ -14114,6 +14148,8 @@ symbols:
     local:
       - scope: N13/09-weights
         meaning: the dual weight w^(1-p') of a weight w in A_p
+      - scope: N24/03-hilbert-schmidt-kernels
+        meaning: 'the positive eigenfunction of the operator K^T with the transposed kernel'
   - latex: 'G_{1000}'
     meaning: the random (5, 10)-regular Tanner graph with 1000 positions and seed 1
     concept: tanner-graph
@@ -17396,6 +17432,30 @@ symbols:
     meaning: the class \mathrm{BQP} for circuits with questions to A
     concept: quantum-query
     volume: D14
+  # D14 Computational Complexity, Chapter 10
+  - latex: '\mathrm{IP}'
+    meaning: the sets with interactive proofs
+    concept: complexity-class-ip
+    volume: D14
+  - latex: '\mathrm{GI}'
+    meaning: the pairs of isomorphic graphs
+    concept: graph-non-isomorphism-problem
+    volume: D14
+  - latex: '\mathrm{GNI}'
+    meaning: the pairs of graphs that are not isomorphic
+    concept: graph-non-isomorphism-problem
+    volume: D14
+  - latex: '\mathrm{AM}'
+    meaning: the sets with a protocol in which Arthur sends coins and Merlin answers
+    concept: arthur-merlin-class
+    volume: D14
+  - latex: '\tilde{A}'
+    meaning: an extension of the set A by polynomials of low degree
+    volume: D14
+  - latex: '\mathrm{MIP}'
+    meaning: the sets with interactive proofs with several provers
+    concept: multi-prover-interactive-proof
+    volume: D14
   # D7 Extremal Combinatorics, Chapter 12
   - latex: 'd_{\mathcal{H}}(.)'
     meaning: 'the number of edges of a hypergraph \mathcal{H} that contain a set T of vertices, as d_{\mathcal{H}}(T)'
@@ -17583,6 +17643,9 @@ symbols:
     meaning: 'Martin''s axiom for all \kappa below the continuum'
     concept: martins-axiom
     volume: F9
+    local:
+      - scope: D14/10-interactive-proofs
+        meaning: 'the sets with a protocol in which Merlin writes and Arthur tests with coins'
   - latex: '\dot{\mathbb{Q}}'
     meaning: 'a name for a forcing poset'
     concept: two-step-iteration
@@ -18245,6 +18308,43 @@ symbols:
   - latex: 'w_-'
     meaning: 'the solution of w'''' = qw that decays like e^{-x} x^\rho at infinity, or the one that oscillates like e^{-ix} x^\rho'
     volume: N23
+  # F13 Proof Theory, Chapter 1
+  - latex: '\mathsf{PRA}'
+    meaning: 'primitive recursive arithmetic'
+    concept: primitive-recursive-arithmetic
+    volume: F13
+  - latex: 'A^{\circ}'
+    meaning: 'the translation of a formula A of primitive recursive arithmetic into the language of a theory'
+    concept: primitive-recursive-arithmetic
+    volume: F13
+  - latex: '\ulcorner A(\dot{x}) \urcorner'
+    meaning: 'the code of A with the numeral of x in place of the variable x, as a function of x'
+    concept: provability-predicate
+    volume: F13
+  - latex: '\operatorname{num}'
+    meaning: 'the function that takes n to the code of the numeral of n'
+    concept: godel-numbering
+    volume: F13
+  - latex: '\Box_T'
+    meaning: 'the sentence that says that the theory T proves the translation of A'
+    concept: provability-predicate
+    volume: F13
+  - latex: '\mathrm{Prov}^{R}'
+    meaning: 'the provability formula of Rosser, a proof of A with no smaller or equal proof of not A'
+    concept: provability-predicate
+    volume: F13
+  - latex: '2_k'
+    meaning: 'the towers 2_0 = 1 and 2_{k+1} = 2^{2_k}'
+    concept: proof-speed-up
+    volume: F13
+  - latex: '\mathrm{Prf}_T'
+    meaning: 'the function of primitive recursive arithmetic that checks proofs in the theory T'
+    concept: provability-predicate
+    volume: F13
+  - latex: 'A^{\iota}'
+    meaning: 'the translation of a formula A by an interpretation of theories'
+    concept: first-order-interpretation
+    volume: F13
   # G16 Symplectic Geometry, Chapter 4
   - latex: 'N^*K'
     meaning: 'the conormal bundle of a submanifold K of Q, the covectors at the points of K that are zero on the tangent space of K'
@@ -18310,3 +18410,33 @@ symbols:
     meaning: 'the influence function of a map T from laws to numbers at a law P, as \operatorname{IF}(x)'
     concept: influence-function
     volume: P7
+  # F8 Model Theory, Chapter 2
+  - latex: '[X]^k'
+    meaning: 'the set of the subsets of a set X with exactly k elements'
+    concept: infinite-ramsey-theorem
+    volume: F8
+  # N24 Integral Equations, Chapter 3
+  - latex: 'k_N'
+    meaning: 'the sum of the first N terms of the singular value expansion of a kernel k'
+    concept: best-degenerate-approximation
+    volume: N24
+  - latex: 'g^\delta'
+    meaning: 'data with an error of at most \delta for an equation K f = g'
+    concept: first-kind-equation
+    volume: N24
+  - latex: 'f_\alpha'
+    meaning: 'the minimum point of the functional ||K f - g||^2 + \alpha ||f||^2'
+    volume: N24
+  - latex: 'f_\alpha^\delta'
+    meaning: 'the minimum point of the functional ||K f - g||^2 + \alpha ||f||^2 for data g with an error of at most \delta'
+    volume: N24
+  # C7 Combinatorial Optimization, Chapter 5
+  - latex: 'Y_v'
+    meaning: 'the dual variable of the vertex v in the dual program for a matching of the largest weight'
+    volume: C7
+  - latex: 'z_S'
+    meaning: 'the dual variable of the odd set S in the dual program for a matching of the largest weight'
+    volume: C7
+  - latex: 'X \mathbin{\triangle} Y'
+    meaning: 'the set of the elements in exactly one of X and Y'
+    volume: C7

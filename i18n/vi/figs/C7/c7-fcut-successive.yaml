@@ -1,0 +1,6 @@
+# The labels of figs/C7/c7-fcut-successive.py in Vietnamese.
+'(a)~round 1: 2 units': '(a)~vòng 1: 2 đơn vị'
+'(b)~round 2: 1 unit': '(b)~vòng 2: 1 đơn vị'
+'(c)~round 3: 1 unit': '(c)~vòng 3: 1 đơn vị'
+alt:
+  c7-fcut-successive: 'Ba bản của mạng có s ở bên trái, a ở trên, b ở dưới và t ở bên phải. Vòng 1: đường đi nét đậm s, a, b, t. Các cung ghi luồng và chi phí: sa 2 và 1, ab 2 và 1, bt 2 và 1. Các cung sb và at là nét đứt. Các thế của s, a, b, t là 0, 1, 2, 3. Vòng 2: đường đi nét đậm s, b, t. Các cung ghi sa 2 và 1, sb 1 và 3, ab 2 và 1, bt 3 và 1, còn at là nét đứt. Các thế là 0, 2, 3, 4. Vòng 3: đường đi nét đậm s, b, a, t, với một mũi tên đậm từ b đến a bên cạnh cung ab. Các cung ghi sa 2 và 1, sb 2 và 3, ab 1 và 1, at 1 và 4, bt 3 và 1. Các thế là 0, 2, 3, 6.'

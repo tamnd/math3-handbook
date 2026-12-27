@@ -1,0 +1,12 @@
+key: shen1992
+type: article
+authors: [Alexander Shen]
+title: "IP = SPACE: simplified proof"
+journal: Journal of the ACM
+volume: 39
+number: 4
+year: 1992
+pages: 878-880
+doi: 10.1145/146585.146613
+open: false
+note: Proves Shamir's theorem with operators that lower the degree of a polynomial after each quantifier.
