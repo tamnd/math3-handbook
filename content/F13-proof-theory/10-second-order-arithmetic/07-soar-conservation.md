@@ -59,7 +59,9 @@ If $\mathsf{I}\Sigma_1$ proves $A$, then $\mathsf{RCA}_0$ proves it too, because
 :::
 
 ::: proof
-Part 1 is the same argument with part 2 of the lemma. For part 2, first note that $\mathsf{ACA}_0$ proves induction for all arithmetical formulas with the parameter $X$, so it proves the axioms of $\mathsf{PA}(X)$. Now suppose that $\mathsf{PA}(X)$ does not prove $A(X)$. Then there is a model $(M, U)$ of $\mathsf{PA}(X)$ in which it is false. Part 3 of the lemma gives a model $(M, \mathcal{S})$ of $\mathsf{ACA}_0$ with $U \in \mathcal{S}$. If the free variable $X$ has the value $U$, then $A(X)$ is false in this model. So $\mathsf{ACA}_0$ does not prove $A(X)$.
+*Part 1.* $\mathsf{ACA}_0$ has induction for each arithmetical formula, so it proves all axioms of $\mathsf{PA}$ and all their consequences. If $\mathsf{PA}$ does not prove $A$, take a model $M$ of $\mathsf{PA}$ in which $A$ is false. By part 2 of the lemma, $M$ with its definable subsets is a model of $\mathsf{ACA}_0$. The sentence $A$ speaks only about $M$, so it is still false.
+
+*Part 2.* $\mathsf{ACA}_0$ proves induction for all arithmetical formulas with the parameter $X$, so it proves the axioms of $\mathsf{PA}(X)$. Now suppose that $\mathsf{PA}(X)$ does not prove $A(X)$. Then there is a model $(M, U)$ of $\mathsf{PA}(X)$ in which it is false. Part 3 of the lemma gives a model $(M, \mathcal{S})$ of $\mathsf{ACA}_0$ with $U \in \mathcal{S}$. If the free variable $X$ has the value $U$, then $A(X)$ is false in this model. So $\mathsf{ACA}_0$ does not prove $A(X)$.
 :::
 
 Which sentences are covered? In @thm:soar-rca-conservative and in part 1 of @thm:soar-aca-conservative: *all* sentences without set variables, free or bound. The number of quantifiers over numbers does not matter, so this is more than a theorem on $\Pi_2$ sentences. But a sentence that mentions a set, such as "each bounded rising sequence has a limit", is not covered. $\mathsf{PA}$ cannot even write it.

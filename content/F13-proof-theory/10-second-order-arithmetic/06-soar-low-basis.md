@@ -9,7 +9,7 @@ Kleene's tree has no computable path. Then how much does a path have to know? Th
 For each set $X$ we have $\emptyset' \le_T X'$, since $\emptyset \le_T X$ and the jump is monotone (@prop:ahier-jump-monotone). So $\emptyset'$ is the smallest value that a jump can have.
 
 ::: definition def:soar-low (Low sets) {lean="none: the jump of a set as an oracle has no name in Mathlib"}
-A set $X$ is **low** if $X' \le_T \emptyset'$.
+A **low set** is a set $X$ of natural numbers with $X' \le_T \emptyset'$. We also say that $X$ is low.
 :::
 
 F5 has this word in @exr:ahier-low. Each computable set is low. A low set may be not computable, but questions of the form "does this program halt, if it can ask about $X$?" are not harder than the same questions without $X$. For us one fact is important.
@@ -18,7 +18,7 @@ If $\emptyset' \le_T X$, then $X$ is not low. For then $\emptyset'' \le_T X'$. I
 
 ## Deciding the jump on the way
 
-C. Jockusch and R. Soare proved in 1972 that each infinite computable 0-1 tree has a low path [@jockuschsoare1972]. We need a form that can be used again and again, so we start from a low set $X$ in place of a computable one.
+C. Jockusch and R. Soare proved the **low basis theorem** in 1972: each infinite computable 0-1 tree has a low path [@jockuschsoare1972]. We need a form that can be used again and again, so we start from a low set $X$ in place of a computable one.
 
 ::: theorem thm:soar-low-basis (Low basis theorem) {lean="none: the jump of a set as an oracle has no name in Mathlib"}
 Let $X$ be low, and let $T$ be an infinite 0-1 tree with $T \le_T X$. Then $T$ has a path $P$ such that $X \oplus P$ is low.
@@ -29,9 +29,9 @@ So $P$ is low too, because $P \le_T X \oplus P$. The statement for computable tr
 The idea is to decide the jump *before* we know the path. Take a program $e$ that asks about $X$ and about the path. Will it halt on $e$? This depends on the path. So we try to keep only nodes on which it does not halt. Either infinitely many nodes are left, and we go on with these. Or only finitely many are left, and then the program halts on each path. In both cases the question for $e$ is answered for all paths that we can still take.
 
 ::: example ex:soar-three-questions (Three questions for one program)
-Take the tree $T$ of @ex:soar-level-five, and suppose that no program after number 7 halts. Let $e$ be the program that reads the digits number 3, 4, 5, ... of a path and halts as soon as it finds a 1. There are three questions.
+Take the tree $T$ of @ex:soar-level-five, and suppose that no program after number 7 halts. Let $e$ be the program that reads the digits number 3, 4, 5, ... of a path, one digit in each step, and halts as soon as it finds a 1. There are three questions.
 
-1. *For one node $\sigma$: does $e$ halt within $|\sigma|$ steps, if $\sigma$ gives the answers?* A finite test decides this. On the node 00101 it halts, since the digit number 4 is 1. On 00100 it does not halt: it asks for the digit number 5, and the node is too short.
+1. *For one node $\sigma$: does $e$ halt within $|\sigma|$ steps, if $\sigma$ gives the answers?* A finite test decides this. On the node 00101 it halts after 2 steps, since the digit number 4 is 1. On 00100 it does not halt: it asks for the digit number 5, and the node is too short.
 2. *Is the tree of all nodes on which $e$ does not halt still infinite?* Such nodes have only zeros from place 3 on. The levels 0 to 7 of this tree have 1, 2, 4, 2, 2, 2, 2 and 0 nodes. It is finite, because program 3 forces the digit number 3 to be 1.
 3. *Does $e$ halt on the path $P$ that we shall take in the end?* Yes, whatever path we take. We keep the whole tree and have the answer.
 

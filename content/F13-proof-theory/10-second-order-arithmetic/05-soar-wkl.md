@@ -2,9 +2,9 @@
 title: Trees of zeros and ones
 ---
 
-Between the computable sets and the jump there is room. One axiom in this room is the lemma of König for trees of zeros and ones. The proof in F2 asks at each node which side has infinitely many nodes above it, and no program answers this. But must it be so? Perhaps another proof finds a path by a program.
+Between the computable sets and the jump there is room. One axiom in this room is the lemma of König for trees of zeros and ones. The proof in F2 asks at each node which side has infinitely many nodes above it, and no program answers this. But must it be so? Can another proof give a path that a program computes?
 
-It does not. We build an infinite tree that a program decides, and that has no computable path.
+No proof can do that. There is an infinite tree that a program decides, and that has no computable path. We build it now.
 
 ## A tree without a computable path
 
@@ -32,7 +32,7 @@ $$ 00100 , \quad 00101 , \quad 00110 , \quad 00111 , \quad 01100 , \quad 01101 ,
 
 Which of them lie on a path? After 7 steps program 3 halts with output 0, and so the digit number 3 must be 1. The four nodes with $\sigma(3) = 0$ have children on level 6 and nothing on level 7. They are dead ends. But on level 5 nothing shows it, and level 6 does not show it either. Program 5 halts with output 4. It puts no condition on its digit.
 
-The other four nodes lie on paths, if no program after number 7 halts with output 0 or 1. The levels 0 to 8 have 1, 2, 4, 2, 4, 8, 16, 16 and 32 nodes. The number falls, or does not grow, where a program has halted (@fig:soar-kleene-tree).
+The other four nodes lie on paths, if no program after number 7 halts with output 0 or 1. The levels 0 to 8 have 1, 2, 4, 2, 4, 8, 16, 16 and 32 nodes. From one level to the next the number doubles, except where a program with output 0 or 1 has halted and fixes a digit. This happens at level 3 for the programs 0 and 2, and at level 7 for program 3 (@fig:soar-kleene-tree).
 :::
 
 ::: figure fig:soar-kleene-tree {fig=f13-soar-kleene-tree width=1.0}

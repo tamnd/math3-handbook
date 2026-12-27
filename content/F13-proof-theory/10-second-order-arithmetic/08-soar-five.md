@@ -2,7 +2,7 @@
 title: Five systems
 ---
 
-Some theorems need sets that no arithmetical formula defines. Two more axioms cover nearly all of them. Their theorems, and the ordinals except $\varepsilon_0$, are only *stated* in this section. We say each time that we do not prove them here, and where a proof is.
+Some theorems need sets that no arithmetical formula defines. Two more axioms cover many of them. Their theorems, and the ordinals except $\varepsilon_0$, are only *stated* in this section. We say each time that we do not prove them here, and where a proof is.
 
 ## Two stronger axioms
 
@@ -86,7 +86,7 @@ $\mathsf{PRA}$ speaks only about numbers and primitive recursive functions. So w
 
 Colour each pair of natural numbers red or blue. The infinite theorem of Ramsey for pairs says: there is an infinite set of numbers whose pairs all have the same colour. $\mathsf{ACA}_0$ proves it, and $\mathsf{WKL}_0$ does not (C. Jockusch). Over $\mathsf{RCA}_0$ it implies neither $\mathsf{ACA}_0$ (D. Seetapun and T. Slaman [@seetapunslaman1995]) nor weak König's lemma (J. Liu). So it is equivalent to none of the five. We do not prove this here. The survey of B. Eastaugh has the references [@eastaugh2024].
 
-Which $\Pi^1_1$ sentences does it prove, together with $\mathsf{RCA}_0$? If $\theta$ in $\forall Z \, \theta$ is $\Pi^0_4$, the answer is known: the same ones as $\mathsf{RCA}_0$ with collection for $\Sigma^0_2$ formulas [@lehouerou2026]. The question for all $\Pi^1_1$ sentences is open in that paper. A text of 3 October 2026 by Y.-S. Hwang on ResearchGate (number 415180723) claims the same answer for them. On 28 December 2026 we found no refereed version, and nothing in this book rests on it.
+Which $\Pi^1_1$ sentences does it prove, together with $\mathsf{RCA}_0$? If $\theta$ in $\forall Z \, \theta$ is $\Pi^0_4$, the answer is known: the same ones as $\mathsf{RCA}_0$ with collection for $\Sigma^0_2$ formulas [@lehouerou2026]. For all $\Pi^1_1$ sentences the question is open in the refereed literature, as far as we found on 28 December 2026. A text of 3 October 2026 by Y.-S. Hwang on ResearchGate (number 415180723) claims the same answer for them. We found no refereed version of it, and nothing in this book rests on it.
 
 The planned volume F20 goes on with these theories.
 

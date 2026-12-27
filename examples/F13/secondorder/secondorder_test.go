@@ -169,6 +169,12 @@ func TestTree(t *testing.T) {
 		sizes = append(sizes, len(Level(r, n)))
 	}
 	want(t, "levels for the registers", sizes, "[1 1 1 1 1 1 1 1 1 1 2 2 2]")
+	for e := range 12 {
+		out, halted := Registers{}.Run(e, 3)
+		want(t, fmt.Sprintf("program %d has output 0 or 1", e), halted && out < 2, e != 9)
+	}
+	out, _ := Registers{}.Run(9, 3)
+	want(t, "output of program 9", out, 2)
 	want(t, "level 12 for the registers", Level(r, 12), "[110110111011 110110111111]")
 }
 

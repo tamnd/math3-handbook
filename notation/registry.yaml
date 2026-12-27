@@ -20120,6 +20120,51 @@ symbols:
     meaning: 'the union of the theories \mathsf{S}^i_2'
     concept: polynomial-induction
     volume: F13
+  # F13 Proof Theory, Chapter 10
+  - latex: '\mathcal{L}_2'
+    meaning: 'the language of second-order arithmetic, with variables for numbers and variables for sets of numbers'
+    concept: second-order-arithmetic
+    volume: F13
+  - latex: '\mathsf{RCA}_0'
+    meaning: 'the base theory of second-order arithmetic, with induction for \Sigma^0_1 formulas and comprehension for \Delta^0_1 ones'
+    concept: recursive-comprehension
+    volume: F13
+  - latex: '\Sigma^0_n'
+    meaning: 'the formulas of second-order arithmetic with n blocks of quantifiers over numbers, the first one existential, set parameters, and no quantifier over sets'
+    concept: second-order-arithmetic
+    volume: F13
+  - latex: '\Pi^0_n'
+    meaning: 'the formulas of second-order arithmetic with n blocks of quantifiers over numbers, the first one universal, set parameters, and no quantifier over sets'
+    concept: second-order-arithmetic
+    volume: F13
+  - latex: '\mathrm{REC}'
+    meaning: 'the family of the computable sets of natural numbers'
+    concept: turing-ideal
+    volume: F13
+  - latex: '\mathsf{ACA}_0'
+    meaning: 'the theory \mathsf{RCA}_0 with arithmetical comprehension'
+    concept: arithmetical-comprehension
+    volume: F13
+  - latex: '\mathsf{WKL}_0'
+    meaning: 'the theory \mathsf{RCA}_0 with weak König''s lemma'
+    concept: weak-konig-lemma
+    volume: F13
+  - latex: 'I_\sigma'
+    meaning: 'the closed interval of a string \sigma of zeros and ones, by halves'
+    concept: weak-konig-lemma
+    volume: F13
+  - latex: 'J_\sigma'
+    meaning: 'the closed interval of a string \sigma of zeros and ones, by outer thirds'
+    concept: weak-konig-lemma
+    volume: F13
+  - latex: '\mathsf{ATR}_0'
+    meaning: 'the theory \mathsf{ACA}_0 with arithmetical transfinite recursion'
+    concept: second-order-arithmetic
+    volume: F13
+  - latex: '\Pi^1_1\text{-}\mathsf{CA}_0'
+    meaning: 'the theory \mathsf{ACA}_0 with comprehension for the \Pi^1_1 formulas'
+    concept: second-order-arithmetic
+    volume: F13
   # F8 Model Theory, Chapter 2
   - latex: '[X]^k'
     meaning: 'the set of the subsets of a set X with exactly k elements'

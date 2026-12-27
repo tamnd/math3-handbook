@@ -89,7 +89,11 @@ type Search struct {
 func (p Search) Halts(node string) bool {
 	must(p.From >= 0 && (p.Want == '0' || p.Want == '1'), "a wrong search")
 	digits(node)
-	for x := p.From; x < len(node); x++ {
+	for step := 1; step <= len(node); step++ {
+		x := p.From + step - 1
+		if x >= len(node) {
+			return false
+		}
 		if node[x] == p.Want {
 			return true
 		}
