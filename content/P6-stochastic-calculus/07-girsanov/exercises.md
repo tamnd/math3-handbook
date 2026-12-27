@@ -65,7 +65,7 @@ Let $b \colon [0, \infty) \times \mathbb{R}^d \to \mathbb{R}^d$ be Borel and bou
 ::: exercise exr:girs-entropy {level=3}
 For $h \in H$ show that the relative entropy of $\mathbb{W}_h$ with respect to $\mathbb{W}$ is
 $$ \int \log \frac{d\mathbb{W}_h}{d\mathbb{W}} \, d\mathbb{W}_h = \frac12 \int_0^1 h'(s)^2 \, ds . $$
-Use that $I_h$ has the law $N(\lVert h \rVert_H^2, \lVert h \rVert_H^2)$ under $\mathbb{W}_h$. Compare with the divergence $(\theta - \theta')^2 T/2$ of @sec:girs-likelihood.
+Use that $I_h$ has the law $N(\lVert h \rVert_H^2, \lVert h \rVert_H^2)$ under $\mathbb{W}_h$. Compare with the divergence $(\theta - \theta')^2 T/2$ between the laws of $\theta t + B$ and $\theta' t + B$ on $[0, T]$.
 :::
 
 ::: exercise exr:girs-benes {level=4}

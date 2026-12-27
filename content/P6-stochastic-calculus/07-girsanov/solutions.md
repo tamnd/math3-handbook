@@ -30,7 +30,7 @@ title: Solutions
 :::
 
 ::: answer chk:girs-weak-solutions
-1. The bound $\lvert b \rvert \le K$ gives $\langle L \rangle_n \le K^2 n$, so Novikov's condition holds and each $\mathbb{Q}_n$ is a probability. A finite integral of $\lvert b(X) \rvert^2$ alone does not give $\mathbb{E} \, \mathcal{E}(L)_n = 1$; @ex:girs-strict shows that the mean can fall. The bound is used again for $N$ in the proof of uniqueness.
+1. The bound $\lvert b \rvert \le K$ gives $\langle L \rangle_n \le K^2 n$, so Novikov's condition holds and each $\mathbb{Q}_n$ is a probability. A finite integral of $\lvert b(X) \rvert^2$ is not enough for $\mathbb{E} \, \mathcal{E}(L)_n = 1$; @ex:girs-strict shows that the mean can fall. The bound is used again for $N$ in the proof of uniqueness.
 2. With $b = \mu$ it says $\mathbb{P}(X_1 \le c) = \mathbb{E}[\mathbf{1}\{W_1 \le c\} e^{\mu W_1 - \mu^2/2}] = \Phi(c - \mu)$, the law $N(\mu, 1)$ of $\mu + W_1$: the theorem of Cameron and Martin for $h(t) = \mu t$.
 :::
 
@@ -126,7 +126,7 @@ Put $L = \int b(s, X_s) \cdot dX_s$, so $\langle L \rangle_n \le K^2 n$, and def
 ::: solution exr:girs-entropy
 Under $\mathbb{W}_h$ the path is $B + h$. Along the step functions $g_k$ that define $I_h$, $\int g_k \, d(B + h) = \int g_k \, dB + \int_0^1 g_k h' \, ds$. The first term converges almost surely along the subsequence, and the second tends to $\lVert h \rVert_H^2$. So $I_h(B + h) = I_h(B) + \lVert h \rVert_H^2$ almost surely, and $I_h$ has the law $N(\lVert h \rVert_H^2, \lVert h \rVert_H^2)$ under $\mathbb{W}_h$. By @eq:girs-cameron-martin,
 $$ \int \log \frac{d\mathbb{W}_h}{d\mathbb{W}} \, d\mathbb{W}_h = \int \Big( I_h - \frac12 \lVert h \rVert_H^2 \Big) \, d\mathbb{W}_h = \lVert h \rVert_H^2 - \frac12 \lVert h \rVert_H^2 = \frac12 \int_0^1 h'(s)^2 \, ds . $$
-For $h(t) = (\theta - \theta') t$ on $[0, 1]$ this is $(\theta - \theta')^2/2$. A common shift by $\theta' t$ does not change the divergence, so this agrees with $(\theta - \theta')^2 T/2$ of @sec:girs-likelihood for $T = 1$.
+For $h(t) = (\theta - \theta') t$ on $[0, 1]$ this is $(\theta - \theta')^2/2$. A common shift by $\theta' t$ does not change the divergence, so this agrees with the divergence $(\theta - \theta')^2 T/2$ between the laws of $\theta t + B$ and $\theta' t + B$ on $[0, T]$ for $T = 1$.
 :::
 
 ::: solution exr:girs-benes
