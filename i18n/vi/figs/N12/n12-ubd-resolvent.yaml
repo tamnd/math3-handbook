@@ -1,0 +1,3 @@
+# The words of figs/N12/n12-ubd-resolvent.py in Vietnamese.
+alt:
+  n12-ubd-resolvent: 'Một đường cong trên thang đứng lôgarit với a từ -4 đến 6. Nó tăng chậm từ 0.21 tại a = -4, qua chấm 2/pi = 0.64 tại a = 0, rồi tăng nhanh tới khoảng 34 tại a = 6. Hai đường cong nét đứt đi theo nó, 1/|a| ở bên trái và e^a/(2a) ở bên phải, và nó tiến gần chúng khi |a| tăng.'

@@ -2,3 +2,5 @@
 '(a) $r = 0.8$, winds 0 times': '(a) $r = 0.8$, quấn 0 lần'
 '(b) $r = 0.869$, meets 0': '(b) $r = 0.869$, qua 0'
 '(c) $r = 0.95$, winds 2 times': '(c) $r = 0.95$, quấn 2 lần'
+alt:
+  s23-fta-jump: 'Ba khung nhìn quanh điểm 0, mỗi khung có hai cung của một đường cong cắt nhau trên trục thực. (a), r bằng 0.8, quấn 0 lần: chỗ cắt nằm bên phải 0. (b), r bằng 0.869, qua 0: chỗ cắt nằm tại 0. (c), r bằng 0.95, quấn 2 lần: chỗ cắt nằm bên trái 0.'

@@ -1,7 +1,7 @@
 ---
 title: Vật đối ngẫu
 source: content/F14-monoidal-categories/06-rigid-categories/02-rgpv-duals.md
-source_hash: "73599bf6"
+source_hash: "c3a4959a"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Một *vật đối ngẫu phải* của $X$ là một vật ${}^*X$ nhận $X$ 
 @fig:rgpv-zigzag cho thấy @eq:rgpv-zigzag. Một chỗ quay ở phía dưới đọc vật đối ngẫu trước, và một chỗ quay ở phía trên đọc vật ban đầu trước. Vật đơn vị $I$ là vật đối ngẫu trái và phải của chính nó, với các cấu xạ đồng nhất.
 
 ::: pitfall pit:rgpv-sides (Tên của hai phía)
-Các sách không thống nhất phía nào là phía trái. Mathlib gọi $X^*$ của ta là một vật đối ngẫu phải: lớp `ExactPairing X Y` của nó có các ánh xạ $I \to X \otimes Y$ và $Y \otimes X \to I$, và khi đó $Y$ là vật đối ngẫu phải `Xᘁ` của $X$. Trước khi dùng một công thức của một tài liệu khác, hãy xem phép lấy giá trị ở đó có nguồn là vật nào.
+Các sách không thống nhất phía nào là phía trái. Mathlib gọi $X^*$ của ta là một vật đối ngẫu phải: lớp `ExactPairing X Y` của nó có các ánh xạ $I \to X \otimes Y$ và $Y \otimes X \to I$, và khi đó $Y$ là vật đối ngẫu phải của $X$. Trước khi dùng một công thức của một tài liệu khác, hãy xem phép lấy giá trị ở đó có nguồn là vật nào.
 :::
 
 Nếu ta đảo ngược thứ tự của mọi tích tensor thì một vật đối ngẫu trái trở thành một vật đối ngẫu phải. Vậy mỗi khẳng định dưới đây về các vật đối ngẫu trái đều có một ảnh gương, và ta dùng ảnh gương đó mà không chứng minh lại.

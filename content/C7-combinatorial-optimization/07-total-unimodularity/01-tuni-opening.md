@@ -20,7 +20,7 @@ With the needs $d = (2, 2, 3, 5, 4, 3, 3, 2)$ and the pay $c = (9, 8, 9, 5, 4, 7
 $$ \min cx \quad \text{subject to} \quad Mx \ge d, \quad x \ge 0 . $$ {#eq:tuni-staff}
 In each column of $M$ the ones stand together, because a shift has no break. We call such a matrix an *interval matrix*.
 
-The simplex method found the plan above. Was this luck? We gave the program 300 random needs with entries from 0 to 9. Each time the plan and the prices had only whole entries. Section 7.5 proves that this must be so for each interval matrix and each whole need. It does not depend on the pay.
+The simplex method found the plan above. Was this luck? We gave the program 300 random needs with entries from 0 to 9. Each time the plan and the prices had only whole entries. Section 7.4 proves that this must be so for each interval matrix. Whole needs give a whole plan for any pay $c \ge 0$, and whole pay gives whole prices.
 
 ::: example ex:tuni-by-hand (A corner by hand)
 Take only the hours 3, 4, 5 and the shifts A, B, E. With equality in the three rows we get

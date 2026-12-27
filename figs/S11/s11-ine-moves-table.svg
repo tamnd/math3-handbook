@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="188.64pt" height="146.16pt" viewBox="0 0 188.64 146.16">
-<!-- figure s11-ine-moves-table from figs/S11/s11-ine-moves-table.py; fig:ine-moves-table -->
-<metadata id="m3-figure">{"name": "s11-ine-moves-table", "source": "figs/S11/s11-ine-moves-table.py", "function": "", "labels": ["fig:ine-moves-table"], "sha256": "97a6df657850e54762598c8641b4a1f4eb7ec0062ebf2f05f9809ff66712841a"}</metadata>
+<!-- figure s11-ine-moves-table from figs/S11/s11-ine-moves-table.py, function tikz; fig:ine-moves-table -->
+<metadata id="m3-figure">{"name": "s11-ine-moves-table", "source": "figs/S11/s11-ine-moves-table.py", "function": "tikz", "labels": ["fig:ine-moves-table"], "sha256": "c3d02b2c65e5bc948e4540b1f867d507e73231a46823d55a28042bac0d56a3d1", "alt": "A table of moves with the columns left, sign and right. It starts with 2 less than 5. The sign stays less than for add 3, take away 7, multiply by 3 and divide by 2. In the three tinted rows, multiply by minus 1, multiply by minus 3 and divide by minus 2, the sign is greater than."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

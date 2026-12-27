@@ -1,2 +1,4 @@
 # The labels of figs/S23/s23-fta-conjugate.py in Vietnamese.
 '$i$ (not a root)': '$i$ (không là nghiệm)'
+alt:
+  s23-fta-conjugate: 'Hai mặt phẳng phức có đường tròn đơn vị nét đứt. Bên trái, (a), z mũ 5 cộng z cộng 1: năm nghiệm, một nghiệm trên trục thực và hai cặp nối bằng đoạn thẳng đứng, đối xứng với nhau qua trục thực; một cặp ghi omega và omega gạch ngang. Bên phải, (b), z lập phương trừ i: ba nghiệm trên đường tròn, một trong số đó là âm i ở dưới cùng; một chấm rỗng ở trên cùng ghi i, không là nghiệm.'

@@ -102,7 +102,7 @@ For $k = 1$, $q = 4.712389$ and the three terms give $4.49381$. The exact root i
 1. $\ln(1 + t) = \sum_{n \ge 1} \frac{(-1)^{n-1}}{n} t^n$ near 0, and $\ln (1 + t) \le t$. Here $\lambda = n + 1$, so by Watson's lemma
 $$ F(x) \sim \sum_{n=1}^{\infty} \frac{(-1)^{n-1}}{n} \cdot \frac{n!}{x^{n+1}} = \frac{1}{x^2} - \frac{1}{x^3} + \frac{2!}{x^4} - \frac{3!}{x^5} + \cdots . $$
 2. By parts $F(x) = \frac1x \int_0^\infty \frac{e^{-xt}}{1 + t} \, dt$, and this integral is $\frac1x S(\frac1x)$ by @eq:asxp-integral-laplace. So @prop:asxp-euler-error holds: the error has the sign of the first omitted term, and it is smaller.
-3. At $x = 10$ the bound is smallest for 9 and for 10 terms, and the sum of ten terms is $0.0091545632$. The error (sum minus value) is $-1.8 \cdot 10^{-6}$, since $F(10) = 0.0091563333$.
+3. At $x = 10$ the bound is smallest for 9 and for 10 terms, and the sum of ten terms is $0.0091545632$. The error (sum minus value) is $-1.8 \cdot 10^{-6}$, since $F(10) = 0.0091563334$.
 :::
 
 ::: solution exr:asxp-arctan-laplace

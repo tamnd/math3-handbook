@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="242.94pt" height="150.68pt" viewBox="0 0 242.94 150.68">
-<!-- figure s23-three-arrows from figs/S23/s23-three-arrows.py; fig:three-arrows -->
-<metadata id="m3-figure">{"name": "s23-three-arrows", "source": "figs/S23/s23-three-arrows.py", "function": "", "labels": ["fig:three-arrows"], "sha256": "fb3f97442ad2b7aba5c4b81e7f74ffd5a8aaa6287416499d96577743a6c27e25"}</metadata>
+<!-- figure s23-three-arrows from figs/S23/s23-three-arrows.py, function tikz; fig:three-arrows -->
+<metadata id="m3-figure">{"name": "s23-three-arrows", "source": "figs/S23/s23-three-arrows.py", "function": "tikz", "labels": ["fig:three-arrows"], "sha256": "0c246be875e2d95b499e0f4b3ed9a18f6e0bc40f051a9eb0bee884a46b6a56f9", "alt": "The same path of three arrows u, v and w from P to Q twice, with a coloured arrow straight from P to Q. Left, (a), the bracket u plus v, plus w: a dashed arrow u plus v goes from P to the end of v. Right, (b), u plus the bracket v plus w: a dashed arrow v plus w goes from the end of u to Q."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.02pt" height="133.42pt" viewBox="0 0 311.02 133.42">
-<!-- figure s11-bal-sets from figs/S11/s11-bal-sets.py; fig:bal-sets -->
-<metadata id="m3-figure">{"name": "s11-bal-sets", "source": "figs/S11/s11-bal-sets.py", "function": "", "labels": ["fig:bal-sets"], "sha256": "fada72f2a80472bf2e1f64314deaec262c7a9fb665febe427f58bec0baf7a0d8"}</metadata>
+<!-- figure s11-bal-sets from figs/S11/s11-bal-sets.py, function tikz; fig:bal-sets -->
+<metadata id="m3-figure">{"name": "s11-bal-sets", "source": "figs/S11/s11-bal-sets.py", "function": "tikz", "labels": ["fig:bal-sets"], "sha256": "95ae68e7b03c09a8138d50d047dd3a81116a8f7d92c3708383b7b7600e1ab765", "alt": "Four number lines from minus 5 to 5, one under the other. For x plus 2 equals 5 there is a dot at 3. For x squared equals 9 there are dots at minus 3 and 3. For x plus 1 equals x there is no dot, and the set is written as empty braces. For x plus x equals 2x the whole line is marked, with the words every number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -42,11 +42,20 @@ def dot(p, q):
 
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 N, A, P = (3.0, 4.0), (4.0, 0.0), (5.0, 4.0)
 S = 0.8
 
 
-def tikz() -> str:
+ALT = ("Axes with the falling line 3x plus 4y equals 12 through the point A at 4 on the x axis. An arrow goes from "
+       "A to the point P (5, 4), and the arrow n at A has the direction at a right angle to the line. A tinted "
+       "rectangle has the corners A, N, P and F, with F on the line and N in the direction of n; the equal sides "
+       "FP and AN are thick.")
+
+
+@figure("s23-line-distance", alt=ALT)
+def tikz(_canvas) -> str:
     nn = math.hypot(*N)
     un = (N[0] / nn, N[1] / nn)
     AP = (P[0] - A[0], P[1] - A[1])

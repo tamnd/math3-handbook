@@ -5,10 +5,18 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11_bal import *
 
+from mhb.figlib import figure  # noqa: E402
+
 A, B, C, D = 2, 3, 0, 9
 
 
-def tikz() -> str:
+ALT = ("Two balances, each with 2 boxes x and 3 squares on the left pan and 9 squares on the right pan. Left, (a), "
+       "for x equal to 2: the right pan hangs lower, 7 is less than 9. Right, (b), for x equal to 4: the left pan "
+       "hangs lower, 11 is greater than 9.")
+
+
+@figure("s11-bal-tilt", alt=ALT)
+def tikz(_canvas) -> str:
     items = []
     for x in (2, 4):
         left, right = A * x + B, C * x + D

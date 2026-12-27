@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="242.87pt" height="238.71pt" viewBox="0 0 242.87 238.71">
 <!-- figure t1-zn-opening from figs/T1/t1-zn-opening.py, function opening; fig:zn-opening -->
-<metadata id="m3-figure">{"name": "t1-zn-opening", "source": "figs/T1/t1-zn-opening.py", "function": "opening", "labels": ["fig:zn-opening"], "sha256": "3d0e96696f46f2e226bb0678edfd5c991f6693e0a6d7c31a3c336913dde88019", "alt": "A twelve by twelve table with the headings 0 to 11 for the rows and the columns. The cell in row a and column b holds the product ab modulo 12. The rows 1, 5, 7 and 11 are shaded blue; each holds the numbers 0 to 11 once. In the other rows, the cells that hold 0 in a column other than 0 are shaded orange."}</metadata>
+<metadata id="m3-figure">{"name": "t1-zn-opening", "source": "figs/T1/t1-zn-opening.py", "function": "opening", "labels": ["fig:zn-opening"], "sha256": "301263149c590dde49b802cabb1cf8f5f92799fb359619eadefe2d7ea069ee60", "alt": "A twelve by twelve table with the headings 0 to 11 for the rows and the columns. The cell in row a and column b holds the product ab modulo 12. The rows 1, 5, 7 and 11 are shaded blue; each holds the numbers 0 to 11 once. In the rows 2, 3, 4, 6, 8, 9 and 10, the cells that hold 0 in a column other than 0 are shaded orange."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

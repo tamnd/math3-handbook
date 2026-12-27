@@ -103,8 +103,9 @@ assert -8 < TOP < -7
 
 ALT = ("A curve over the values of the noise from -1100 to 1100, with the logarithm to base 2 of the probability on "
        "the vertical axis from -300 to 0. The curve is highest at 0, near -7.7, and falls like a parabola on both "
-       "sides. Two shaded bands start at -832 and 832, where the curve is near -176, and show the values that can "
-       "make the decryption fail.")
+       "sides. Dashed vertical lines stand at -832 and 832, where the curve is near -176. The shaded bands outside "
+       "these lines show the values that can make the decryption fail. A label under the curve says that 256 times "
+       "the probability of these values is 2 to the power -164.8.")
 
 
 @figure("c9-pqcs-noise", size=(4.8, 2.6), aspect="auto", alt=ALT)

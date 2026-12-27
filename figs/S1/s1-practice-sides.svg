@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.86pt" height="82.57pt" viewBox="0 0 343.86 82.57">
-<!-- figure s1-practice-sides from figs/S1/s1-practice-sides.py; fig:practice-sides -->
-<metadata id="m3-figure">{"name": "s1-practice-sides", "source": "figs/S1/s1-practice-sides.py", "function": "", "labels": ["fig:practice-sides"], "sha256": "9d0faafa3ded735053b7d23825e190a272bb514099edf805c3d92d7dcb4a027b"}</metadata>
+<!-- figure s1-practice-sides from figs/S1/s1-practice-sides.py, function tikz; fig:practice-sides -->
+<metadata id="m3-figure">{"name": "s1-practice-sides", "source": "figs/S1/s1-practice-sides.py", "function": "tikz", "labels": ["fig:practice-sides"], "sha256": "20fabb3a20287039f12581fea9349827cffb041cbe54b16064b3188190a2f10e", "alt": "Five flat shapes with straight sides and a dot at each corner. (a) A triangle. (b) A shape with 4 sides of different lengths, standing on a corner. (c) A shape with one corner at the top, two at the sides and two at the bottom. (d) A shape with a flat top, a flat bottom and one corner pointing out on each side. (e) A shape with a flat top, a flat bottom, a straight side on the left and on the right, and four slanted sides between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

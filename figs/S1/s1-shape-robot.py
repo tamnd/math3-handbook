@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 PARTS = [
@@ -28,7 +30,13 @@ PARTS = [
 FILL = {"triangle": "accent!55", "square": "accent!20", "rectangle": "accent!35", "circle": "white"}
 
 
-def tikz() -> str:
+ALT = ("A robot made of flat shapes. A triangle is its hat and a square its head, with two circles for the eyes "
+       "and a rectangle for the mouth. The body is a rectangle with three circles for buttons, and four more "
+       "rectangles make the arms and the legs.")
+
+
+@figure("s1-shape-robot", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     for kind, p in PARTS:
         if kind == "circle":

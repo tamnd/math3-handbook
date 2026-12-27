@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-volt-lamps.py in Vietnamese.
+alt:
+  n24-volt-lamps: "Hai đường cong với thời gian từ 0 đến 6. Đường cong f tăng từ 0 đến giá trị lớn nhất 0.37 tại thời điểm 1 rồi giảm dần về 0. Đường cong h bắt đầu tại 0 với cùng hệ số góc, nằm phía trên f, rồi trở nên gần như nằm ngang, sát phía dưới một đường nét đứt nằm ngang ở độ cao 1/2. Các chấm đánh dấu h tại các thời điểm 1, 2 và 3."

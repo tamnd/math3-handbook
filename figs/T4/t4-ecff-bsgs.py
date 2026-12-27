@@ -55,9 +55,10 @@ assert HIT == (3, 2)
 assert mult(105, P) is O
 GIANT = [82 + 7 * k for k in range(4)]
 
-ALT = ("A horizontal number line from 82 to 122 with ticks every 5. Above it, three arcs hop from 82 to 89, 89 to "
-       "96 and 96 to 103, each marked +7. Below it, from 103, small dots mark 103 to 109, the baby steps j = 0 to "
-       "6, labelled j = 0, ..., 6. The dot at 105 is filled in a second colour and labelled 105P = O.")
+ALT = ("A horizontal number line from 82 to 122 with a tick at each integer and a longer one every 5. Above it, "
+       "three arcs hop from 82 to 89, 89 to 96 and 96 to 103, each marked +7. Below it, from 103, small dots mark "
+       "103 to 109, the baby steps j = 0 to 6, labelled j = 0, ..., 6. The dot at 105 is filled in a second colour "
+       "and labelled 105P = O.")
 
 
 @figure("t4-ecff-bsgs", size=(FULL, 1.35), aspect="auto", alt=ALT)

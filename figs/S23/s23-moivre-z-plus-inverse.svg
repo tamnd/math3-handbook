@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="151.16pt" height="135.78pt" viewBox="0 0 151.16 135.78">
-<!-- figure s23-moivre-z-plus-inverse from figs/S23/s23-moivre-z-plus-inverse.py; fig:moivre-z-plus-inverse -->
-<metadata id="m3-figure">{"name": "s23-moivre-z-plus-inverse", "source": "figs/S23/s23-moivre-z-plus-inverse.py", "function": "", "labels": ["fig:moivre-z-plus-inverse"], "sha256": "fee2a68ac0b562009becc01b44d16a6e9c51727f6cc544afef3c25351f0a327c"}</metadata>
+<!-- figure s23-moivre-z-plus-inverse from figs/S23/s23-moivre-z-plus-inverse.py, function tikz; fig:moivre-z-plus-inverse -->
+<metadata id="m3-figure">{"name": "s23-moivre-z-plus-inverse", "source": "figs/S23/s23-moivre-z-plus-inverse.py", "function": "tikz", "labels": ["fig:moivre-z-plus-inverse"], "sha256": "4724481d12706d1d2ca3336e6941a09231a160dffcf45fb03fef197619a990e9", "alt": "A tinted parallelogram in the complex plane. Arrows go from the origin to z at the angle theta above the real axis and to 1 over z equals z bar at the angle theta below it. The diagonal arrow lies on the real axis and ends at 2 cosine theta. Dashed arcs of a circle pass through z and z bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

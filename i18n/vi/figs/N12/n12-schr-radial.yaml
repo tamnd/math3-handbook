@@ -1,2 +1,4 @@
 # The labels of figs/N12/n12-schr-radial.py in Vietnamese.
 '(b)~the levels by $\ell$': '(b)~các mức theo $\ell$'
+alt:
+  n12-schr-radial: 'Hai phần. Bên trái: theo r từ 0 đến 40, ba đường cong: -1/r giảm tới âm vô cùng tại 0, -1/r + 2/r^2 với giá trị nhỏ nhất -1/8 tại r = 4, và -1/r + 6/r^2 với giá trị nhỏ nhất -1/24 tại r = 12; các đường ngang nét đứt ở -1/4, -1/16 và -1/36. Bên phải: bốn cột l = 0, 1, 2, 3 với các vạch ngắn ở các độ cao -1/(4n^2); cột l = 0 có các vạch với n = 1 đến 4, cột l = 3 chỉ có vạch với n = 4, và các cột được ghi các bội 1, 3, 5, 7. Tổng của mỗi mức được ghi ở đầu bên phải của mức: 1, 4, 9 và 16.'

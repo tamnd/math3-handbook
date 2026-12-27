@@ -1,3 +1,5 @@
 # The labels of figs/S1/s1-number-war.py in Vietnamese.
 'Lan': 'Lan'
 'Ben': 'Ben'
+alt:
+  s1-number-war: 'Hai tấm thẻ. Thẻ của Lan có số 7 và một khung mười ô có 7 đồ đếm. Thẻ của Ben có số 5 và một khung mười ô có 5 đồ đếm.'

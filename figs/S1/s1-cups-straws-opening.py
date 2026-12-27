@@ -8,12 +8,19 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 CUPS, STRAWS = 6, 5
 
 
-def tikz() -> str:
+ALT = ("A short row of 6 cups close together, and under it a longer row of 5 straws far apart. Lan stands beside "
+       "them with a question mark.")
+
+
+@figure("s1-cups-straws-opening", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     cups = [(1.2 + k * 1.25, 2.2) for k in range(CUPS)]
     straws = [(0.4 + k * 2.3, 0.0) for k in range(STRAWS)]

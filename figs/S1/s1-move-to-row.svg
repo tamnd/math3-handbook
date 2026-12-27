@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.84pt" height="77.07pt" viewBox="0 0 328.84 77.07">
-<!-- figure s1-move-to-row from figs/S1/s1-move-to-row.py; fig:move-to-row -->
-<metadata id="m3-figure">{"name": "s1-move-to-row", "source": "figs/S1/s1-move-to-row.py", "function": "", "labels": ["fig:move-to-row"], "sha256": "3036af915f52e625955bc3a3e759952a544b64884aec93d7bc9d2aee14b9a22c"}</metadata>
+<!-- figure s1-move-to-row from figs/S1/s1-move-to-row.py, function tikz; fig:move-to-row -->
+<metadata id="m3-figure">{"name": "s1-move-to-row", "source": "figs/S1/s1-move-to-row.py", "function": "tikz", "labels": ["fig:move-to-row"], "sha256": "300c5d73a78a4615dd6c80188739f429e3fd9977c907d4d39c718152a2e2a35e", "alt": "A dish with 3 buttons, and an arrow from it to a row of 5 buttons with the numbers from 1 to 5 above them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

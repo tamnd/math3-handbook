@@ -5,10 +5,18 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 K, TOTAL, SC = 4, 28, 0.3
 
 
-def tikz() -> str:
+ALT = ("Two bars of length 28. (a), 4x equals 28: the bar is made of 4 equal parts x. (b), x equals 28 divided by "
+       "4 equals 7: the bar is cut into 4 equal parts; the first is grey and marked 7, and the other three are "
+       "dashed and empty.")
+
+
+@figure("s11-und-bar-times", alt=ALT)
+def tikz(_canvas) -> str:
     x = TOTAL // K
     assert K * x == TOTAL
     out, end = bar(0, 0, [(x, "x", "x")] * K, scale=SC)

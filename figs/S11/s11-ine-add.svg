@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="274.79pt" height="71.14pt" viewBox="0 0 274.79 71.14">
-<!-- figure s11-ine-add from figs/S11/s11-ine-add.py; fig:ine-add -->
-<metadata id="m3-figure">{"name": "s11-ine-add", "source": "figs/S11/s11-ine-add.py", "function": "", "labels": ["fig:ine-add"], "sha256": "96e0f503171e1f4bf7e8205940fce6c085fdce8f87da124dc0d0cacea0ccc4d0"}</metadata>
+<!-- figure s11-ine-add from figs/S11/s11-ine-add.py, function tikz; fig:ine-add -->
+<metadata id="m3-figure">{"name": "s11-ine-add", "source": "figs/S11/s11-ine-add.py", "function": "tikz", "labels": ["fig:ine-add"], "sha256": "2363af3f6a95734db13007f84fda4c6bd4d9c59b7c546a58541cd5c2b03b3381", "alt": "Two number lines from minus 1 to 10. The upper one, for 2 less than 5, has dots at 2 and 5. Two arrows marked plus 3 go down and to the right to the lower one, for 2 plus 3 less than 5 plus 3, with dots at 5 and 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

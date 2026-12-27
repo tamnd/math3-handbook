@@ -6,6 +6,8 @@ The product of a complex number and its conjugate as a table of four cells: (a) 
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -159,7 +161,14 @@ def table(rows, cols, cells, dx):
     return out
 
 
-def tikz() -> str:
+ALT = ("Two tables with 2 rows and 2 columns. Left, (a), rows a and bi, columns a and minus bi: a squared, minus "
+       "abi, abi, and minus b squared i squared equals b squared; the product is a squared plus b squared. Right, "
+       "(b), rows 3 and 4i, columns 3 and minus 4i: 9, minus 12i, 12i, and minus 16 i squared equals 16; the "
+       "product is 25. In both tables the two cells with i are grey and the other two are tinted.")
+
+
+@figure("s23-cx-conj-grid", alt=ALT)
+def tikz(_canvas) -> str:
     z = 3 + 4j
     zb = z.conjugate()
     cells = [[3 * 3, 3 * -4j], [4j * 3, 4j * -4j]]

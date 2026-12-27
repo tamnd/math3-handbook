@@ -3,3 +3,5 @@
 'Ana: $3x + 4$': 'Ana: $3x + 4$'
 'Ben: $x + 10$': 'Ben: $x + 10$'
 'Ana minus Ben': 'Ana trừ Ben'
+alt:
+  s11-bot-table: 'Một bảng cho các tuần x từ 0 đến 6. Hàng của Ana, 3x cộng 4, là 4, 7, 10, 13, 16, 19, 22. Hàng của Ben, x cộng 10, là 10, 11, 12, 13, 14, 15, 16. Hàng Ana trừ Ben là âm 6, âm 4, âm 2, 0, 2, 4, 6. Cột của tuần 3 được tô màu.'

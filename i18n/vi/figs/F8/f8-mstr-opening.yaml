@@ -1,0 +1,3 @@
+# The alt text of figs/F8/f8-mstr-opening.py in Vietnamese.
+alt:
+  f8-mstr-opening: "Hai hàng điểm nằm ngang. Hàng trên gồm các số nguyên chẵn từ -4 đến 6, hàng dưới gồm mọi số nguyên từ -4 đến 6. Các đường đứt nét thẳng đứng nối mỗi số chẵn với chính số đó ở hàng kia. Phần nằm giữa 0 và 2 được tô nền: ở hàng trên phần này trống, còn ở hàng dưới nó chứa điểm 1."

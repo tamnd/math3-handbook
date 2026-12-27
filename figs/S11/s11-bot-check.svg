@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="398.46pt" height="129.53pt" viewBox="0 0 398.46 129.53">
-<!-- figure s11-bot-check from figs/S11/s11-bot-check.py; fig:bot-check -->
-<metadata id="m3-figure">{"name": "s11-bot-check", "source": "figs/S11/s11-bot-check.py", "function": "", "labels": ["fig:bot-check"], "sha256": "1070bd0f96d72a28a3ccba22dfede08b51ac1f5357f9266b1b9760980167bc77"}</metadata>
+<!-- figure s11-bot-check from figs/S11/s11-bot-check.py, function tikz; fig:bot-check -->
+<metadata id="m3-figure">{"name": "s11-bot-check", "source": "figs/S11/s11-bot-check.py", "function": "tikz", "labels": ["fig:bot-check"], "sha256": "64c8fcdae9b880d4da92bc982091403905f332e2692f1301e6f19d82a49428a0", "alt": "Left, (a), for x equal to 2: the left pan holds 10 squares, 3 times 2 plus 4, and the right pan holds 12 squares, 2 plus 10; the balance tilts down to the right. Right, (b), for x equal to 3: both pans hold 13 squares, and the balance is level."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

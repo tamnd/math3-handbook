@@ -7,6 +7,8 @@ with three). The y values are drawn at 1/6 of their size in (a) and at 1/14 in (
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -151,7 +153,14 @@ def meetings(p, q):
     return [xs[k] for k in range(len(xs) - 1) if g[k] == 0 or g[k] * g[k + 1] < 0]
 
 
-def tikz() -> str:
+ALT = ("Two graphs with the curve y equals x cubed and a line. Left, (a), x cubed equals 6x plus 9: the line y "
+       "equals 6x plus 9 meets the curve at one point, at x equal to 3. Right, (b), x cubed equals 15x plus 4: the "
+       "line y equals 15x plus 4 meets the curve at three points, one of them at x equal to 4, the other two at "
+       "negative x.")
+
+
+@figure("s23-cx-cubic-line", alt=ALT)
+def tikz(_canvas) -> str:
     cases = [(6, 9, -3.4, 3.6, 6.0, [3.0]), (15, 4, -4.6, 4.8, 14.0, [-2 - math.sqrt(3), -2 + math.sqrt(3), 4.0])]
     m1, m2 = meetings(6, 9), meetings(15, 4)
     assert len(m1) == 1 and abs(m1[0] - 3) < 1e-2

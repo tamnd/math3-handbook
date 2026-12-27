@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="191.4pt" viewBox="0 0 371.92 191.4">
 <!-- figure g17-hypg-boundary from figs/G17/g17-hypg-boundary.py, function boundary; fig:hypg-boundary -->
-<metadata id="m3-figure">{"name": "g17-hypg-boundary", "source": "figs/G17/g17-hypg-boundary.py", "function": "boundary", "labels": ["fig:hypg-boundary"], "sha256": "9aacebf51a2fbf09cb39fb95b344709b67b34243dad48d8c2bf730bf3c87f5ff", "alt": "Left: a tree in a circle. Four edges leave the middle vertex 1 and end at a, b and their inverses, three more edges leave each of these, and so on up to the circle, which is drawn as many short arcs. A coloured way leads from 1 to a point of the circle. Right: four rows of intervals. The first has 4 intervals, and in each next row three shorter intervals lie under each interval. One interval in each row is coloured, each under the one before."}</metadata>
+<metadata id="m3-figure">{"name": "g17-hypg-boundary", "source": "figs/G17/g17-hypg-boundary.py", "function": "boundary", "labels": ["fig:hypg-boundary"], "sha256": "9aacebf51a2fbf09cb39fb95b344709b67b34243dad48d8c2bf730bf3c87f5ff", "alt": "Bên trái: một cây trong một đường tròn. Bốn cạnh rời đỉnh giữa 1 và kết thúc tại a, b và các nghịch đảo của chúng, ba cạnh nữa rời mỗi đỉnh này, và cứ như thế cho đến đường tròn, được vẽ thành nhiều cung ngắn. Một đường tô màu dẫn từ 1 đến một điểm của đường tròn. Bên phải: bốn hàng khoảng. Hàng thứ nhất có 4 khoảng, và trong mỗi hàng tiếp theo có ba khoảng ngắn hơn nằm dưới mỗi khoảng. Trong mỗi hàng có một khoảng được tô màu, khoảng này nằm dưới khoảng kia."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -8,13 +8,20 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 N = 34
 H = 1.1
 
 
-def tikz() -> str:
+ALT = ("Left, (a): a heap of many loose sticks that cross each other. Right, (b): 3 bundles of ten sticks and 4 "
+       "loose sticks side by side.")
+
+
+@figure("s1-sticks-opening", alt=ALT)
+def tikz(_canvas) -> str:
     import random
     rng = random.Random(7)
     places = scatter(N, 0.3, 0.0, 4.8, 1.5, 0.27, seed=5, gy=0.75)

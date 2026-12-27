@@ -1,3 +1,5 @@
 # The labels of figs/N12/n12-mmax-weak-coupling.py in Vietnamese.
 '(a)~$V$ and the bound state, $\lambda = 0.5$': '(a)~$V$ và trạng thái liên kết, $\lambda = 0.5$'
 '(b)~$E(\lambda)$ and $-\lambda^2$': '(b)~$E(\lambda)$ và $-\lambda^2$'
+alt:
+  n12-mmax-weak-coupling: 'Hai phần. Bên trái: giếng vuông, bằng -1 giữa -1 và 1 và bằng 0 ở ngoài, và trạng thái liên kết với lambda = 0.5, là một vòm côsin có chiều cao 1 ở trong giếng và giảm chậm ở ngoài giếng. Bên phải: theo lambda từ 0 đến 1, năng lượng E(lambda) giảm từ 0 xuống khoảng -0.45, và parabol nét đứt -lambda^2 nằm ngay dưới nó ở gần 0 rồi xuống tới -1.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.4pt" height="109.27pt" viewBox="0 0 350.4 109.27">
-<!-- figure s1-practice-read-bundles from figs/S1/s1-practice-read-bundles.py; fig:practice-read-bundles -->
-<metadata id="m3-figure">{"name": "s1-practice-read-bundles", "source": "figs/S1/s1-practice-read-bundles.py", "function": "", "labels": ["fig:practice-read-bundles"], "sha256": "5103816a36c0a5b9d4c59c2167909a537b3eaadcae3a8f864322c5778468a1e3"}</metadata>
+<!-- figure s1-practice-read-bundles from figs/S1/s1-practice-read-bundles.py, function tikz; fig:practice-read-bundles -->
+<metadata id="m3-figure">{"name": "s1-practice-read-bundles", "source": "figs/S1/s1-practice-read-bundles.py", "function": "tikz", "labels": ["fig:practice-read-bundles"], "sha256": "8247cf0ac80ac3b18e4220f973f87f5c345ded154abf6d67bce8acf9eea2f547", "alt": "Five groups of bundles of ten sticks and loose sticks. (a) 2 bundles and 3 sticks. (b) 4 bundles and no loose sticks. (c) 1 bundle and 5 sticks. (d) 3 bundles and 6 sticks. (e) 5 bundles and 2 sticks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

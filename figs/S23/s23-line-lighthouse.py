@@ -41,11 +41,19 @@ def dot(p, q):
 
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 A, D, L = (1.0, 1.0), (2.0, 1.0), (6.0, 6.0)
 S = 0.62
 
 
-def tikz() -> str:
+ALT = ("Axes with a dashed rising line and five dots on it at (1, 1), (3, 2), (5, 3), (7, 4) and (9, 5). A "
+       "lighthouse L stands at (6, 6) above the line. A segment of length square root of 5 goes from L to the dot "
+       "(7, 4), marked C, 12:30, and meets the line at a right angle.")
+
+
+@figure("s23-line-lighthouse", alt=ALT)
+def tikz(_canvas) -> str:
     t0 = dot(D, (L[0] - A[0], L[1] - A[1])) / dot(D, D)
     C = add(A, D, t0)
     assert t0 == 3 and C == (7.0, 4.0)

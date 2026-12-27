@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.21pt" height="95.73pt" viewBox="0 0 351.21 95.73">
-<!-- figure s1-birds-one-word from figs/S1/s1-birds-one-word.py; fig:birds-one-word -->
-<metadata id="m3-figure">{"name": "s1-birds-one-word", "source": "figs/S1/s1-birds-one-word.py", "function": "", "labels": ["fig:birds-one-word"], "sha256": "515e207cdf9cf02dc756b7f5cbfd94532a36ed0643da0684918a16639f0d3f84"}</metadata>
+<!-- figure s1-birds-one-word from figs/S1/s1-birds-one-word.py, function tikz; fig:birds-one-word -->
+<metadata id="m3-figure">{"name": "s1-birds-one-word", "source": "figs/S1/s1-birds-one-word.py", "function": "tikz", "labels": ["fig:birds-one-word"], "sha256": "1db2645a943f643960be1fcaaa334e211998eef78bb9fb866c3823016ef60159", "alt": "Five birds in a row on a fence. Under each bird an arrow points up to it from one word: one, two, three, four, five."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

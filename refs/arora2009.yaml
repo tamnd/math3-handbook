@@ -7,4 +7,4 @@ year: 2009
 isbn: 978-0-521-42426-4
 doi: 10.1017/CBO9780511804090
 open: false
-note: A graduate textbook on complexity theory. Chapter 1 counts the steps of Turing machines and of their simulations, Chapter 2 proves the Cook-Levin theorem, and Chapter 3 proves the hierarchy theorems and the theorem of Baker, Gill and Solovay.
+note: A graduate textbook on complexity theory. Chapter 1 counts the steps of Turing machines and of their simulations, Chapter 2 proves the Cook-Levin theorem, and Chapter 3 proves the hierarchy theorems and the theorem of Baker, Gill and Solovay. Chapter 11 introduces the PCP theorem and the difficulty of approximation, and Chapter 22 gives proofs of PCP theorems with the Fourier transform.

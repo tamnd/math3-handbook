@@ -5,10 +5,17 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11_bot import *
 
+from mhb.figlib import figure  # noqa: E402
+
 A, B, C, D = 4, 2, 1, 11
 
 
-def tikz() -> str:
+ALT = ("A level balance. The left pan holds 4 boxes x and 2 small squares. The right pan holds 1 box x and 11 "
+       "small squares.")
+
+
+@figure("s11-mile-balance", alt=ALT)
+def tikz(_canvas) -> str:
     x = value_level(A, B, C, D)
     assert x == 3 and A * x + B == C * x + D == 14
     return balance_eq(A, B, C, D, show=False)

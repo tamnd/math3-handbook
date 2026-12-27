@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.18pt" height="112.5pt" viewBox="0 0 332.18 112.5">
-<!-- figure s1-cover-sum from figs/S1/s1-cover-sum.py; fig:cover-sum -->
-<metadata id="m3-figure">{"name": "s1-cover-sum", "source": "figs/S1/s1-cover-sum.py", "function": "", "labels": ["fig:cover-sum"], "sha256": "6e1c92b87ce7d64c2b4fcc70638a2ff873d10568d8e79c9bef5ce7b4aa4e3660"}</metadata>
+<!-- figure s1-cover-sum from figs/S1/s1-cover-sum.py, function tikz; fig:cover-sum -->
+<metadata id="m3-figure">{"name": "s1-cover-sum", "source": "figs/S1/s1-cover-sum.py", "function": "tikz", "labels": ["fig:cover-sum"], "sha256": "63ce5955feb9ef5390840e634895373d61ebc060766d6fc0d3e08f418b453eca", "alt": "Two cards, 2 and 3, with a plus sign between them. An arrow goes from the cards to the 5 on a strip of squares from 0 to 10. Counters already cover the squares of 4, 7 and 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

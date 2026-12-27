@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="244.29pt" height="37.95pt" viewBox="0 0 244.29 37.95">
-<!-- figure s11-lik-minus-bracket from figs/S11/s11-lik-minus-bracket.py; fig:lik-minus-bracket -->
-<metadata id="m3-figure">{"name": "s11-lik-minus-bracket", "source": "figs/S11/s11-lik-minus-bracket.py", "function": "", "labels": ["fig:lik-minus-bracket"], "sha256": "075e80ee6bb7a7694a2002a3422f78098676b4fadcbe1156076b79d9a7d8e413"}</metadata>
+<!-- figure s11-lik-minus-bracket from figs/S11/s11-lik-minus-bracket.py, function tikz; fig:lik-minus-bracket -->
+<metadata id="m3-figure">{"name": "s11-lik-minus-bracket", "source": "figs/S11/s11-lik-minus-bracket.py", "function": "tikz", "labels": ["fig:lik-minus-bracket"], "sha256": "9e5e53b75f0b66d13ec83045ecd0095a0acfbf3f93523e9e6603b76aa2184ae6", "alt": "Left, (a), x minus 4: one long tile x and four dashed tiles minus 1. Right, (b), the opposite, minus x plus 4: one long dashed tile minus x and four unit tiles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

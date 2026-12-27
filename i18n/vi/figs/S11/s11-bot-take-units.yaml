@@ -1,3 +1,5 @@
 # The labels of figs/S11/s11-bot-take-units.py in Vietnamese.
 '(a) before': '(a) trước'
 '(b) after': '(b) sau'
+alt:
+  s11-bot-take-units: 'Bên trái, (a), trước: một chiếc cân thăng bằng có 2 hộp x và 4 ô vuông trên đĩa bên trái, 10 ô vuông trên đĩa bên phải; mỗi đĩa có 4 ô vuông bị gạch chéo. Một mũi tên ghi trừ 4 chỉ sang phải. Bên phải, (b), sau: một chiếc cân thăng bằng có 2 hộp x với 6 ô vuông.'

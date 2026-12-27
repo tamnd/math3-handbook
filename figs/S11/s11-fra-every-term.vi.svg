@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="405.99pt" height="98.35pt" viewBox="0 0 405.99 98.35">
-<!-- figure s11-fra-every-term from figs/S11/s11-fra-every-term.py; fig:fra-every-term -->
-<metadata id="m3-figure">{"name": "s11-fra-every-term", "source": "figs/S11/s11-fra-every-term.py", "function": "", "labels": ["fig:fra-every-term"], "sha256": "479c455b9f49dde4212d5ce81be86a4322651c0b59a26199d39ecc6da3976d3b"}</metadata>
+<!-- figure s11-fra-every-term from figs/S11/s11-fra-every-term.py, function tikz; fig:fra-every-term -->
+<metadata id="m3-figure">{"name": "s11-fra-every-term", "source": "figs/S11/s11-fra-every-term.py", "function": "tikz", "labels": ["fig:fra-every-term"], "sha256": "826847dabc1ebf36b7d9cd85a94fe0d239e4fa3a2c9b95653feecf26dbeefa34", "alt": "(a) một bản: một thanh gồm x phần 2 và 3 bằng một thanh 5. (b) hai bản: một thanh gồm x phần 2, x phần 2, 3 và 3 bằng một thanh gồm 5 và 5. Dưới thanh bên trái là các số đo x và 6, dưới thanh bên phải là số đo 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

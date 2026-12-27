@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="257.63pt" height="48.72pt" viewBox="0 0 257.63 48.72">
-<!-- figure s11-wri-opening from figs/S11/s11-wri-opening.py; fig:wri-opening -->
-<metadata id="m3-figure">{"name": "s11-wri-opening", "source": "figs/S11/s11-wri-opening.py", "function": "", "labels": ["fig:wri-opening"], "sha256": "6a697137383eb382b5e2468af1a393c2db2b8f78f0aa09b22c9536c71d714173"}</metadata>
+<!-- figure s11-wri-opening from figs/S11/s11-wri-opening.py, function tikz; fig:wri-opening -->
+<metadata id="m3-figure">{"name": "s11-wri-opening", "source": "figs/S11/s11-wri-opening.py", "function": "tikz", "labels": ["fig:wri-opening"], "sha256": "6ce75f932abd81b48e0fa1b594cbd9cb986502a7f58d79277ef970e2eaeb9648", "alt": "Two bars. The bar of Ana is one part n. The bar of Tom is one part n and a grey part 3. A bracket joins both bars and says together 2n plus 3 equals 25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

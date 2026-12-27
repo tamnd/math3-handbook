@@ -6,6 +6,8 @@ perpendicular to s, and that its size is sqrt(50^2 - 25^2). Forces are drawn at 
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -111,7 +113,13 @@ ANG = math.radians(30)
 K = 0.06
 
 
-def tikz() -> str:
+ALT = ("A box on a ramp of 30 degrees that rises to the right. From the box the arrow g goes straight down. Two "
+       "coloured arrows at a right angle to each other split it: minus 25 s down along the ramp, and g plus 25 s "
+       "into the ramp. Dashed lines complete the rectangle with the diagonal g.")
+
+
+@figure("s23-dot-ramp", alt=ALT)
+def tikz(_canvas) -> str:
     s = (math.cos(ANG), math.sin(ANG))
     n = (-math.sin(ANG), math.cos(ANG))
     g = (0, -50)

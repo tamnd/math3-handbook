@@ -1,0 +1,4 @@
+# The labels of figs/F8/f8-qelm-periodic.py in Vietnamese.
+'no pattern': 'không có quy luật'
+alt:
+  f8-qelm-periodic: "Các số nguyên từ -18 đến 18 trên một đường thẳng. Các phần tử của tập là các điểm đặc: -18, -15, -12, -9, -6, rồi -2, 1, 2, rồi 7, 9, 11, 13, 15, 17. Các số nguyên khác là các vòng tròn nhỏ rỗng. Các dấu ngoặc ở bên trái và bên phải đánh dấu những đoạn có độ dài 6, trong đó quy luật lặp lại."

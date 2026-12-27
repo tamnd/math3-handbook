@@ -8,7 +8,7 @@ prerequisites: [F3, F5, F7]
 lean_lib: F13
 chapters:
   - 01-hilberts-program
-  - 02-cut-elimination
+  - 02-cuts-and-herbrand
   - 03-ordinal-notations
   - 04-gentzen
   - 05-provably-total
@@ -20,6 +20,6 @@ chapters:
   - 11-predicativity
   - 12-beyond-predicativity
 source: content/F13-proof-theory/volume.yaml
-source_hash: "144e0469"
+source_hash: "75d5eee6"
 translator: agent
 reviewed_by: ""

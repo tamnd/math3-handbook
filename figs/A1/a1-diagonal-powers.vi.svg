@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.87pt" height="176.73pt" viewBox="0 0 377.87 176.73">
 <!-- figure a1-diagonal-powers from figs/A1/a1-diagonal-powers.py, function diagonal_powers; fig:diagonal-powers -->
-<metadata id="m3-figure">{"name": "a1-diagonal-powers", "source": "figs/A1/a1-diagonal-powers.py", "function": "diagonal_powers", "labels": ["fig:diagonal-powers"], "sha256": "b65c4dc72024cfd0ab0340836263fd5e720218efe37494e0d8f499149ffe7230", "alt": "Two panels. Left: nine points that start on the vertical axis and bend toward a diagonal line. Right: the same nine points in eigen coordinates, moving right and toward the horizontal axis on a smooth curve."}</metadata>
+<metadata id="m3-figure">{"name": "a1-diagonal-powers", "source": "figs/A1/a1-diagonal-powers.py", "function": "diagonal_powers", "labels": ["fig:diagonal-powers"], "sha256": "b65c4dc72024cfd0ab0340836263fd5e720218efe37494e0d8f499149ffe7230", "alt": "Hai phần. Bên trái: chín điểm bắt đầu trên trục đứng và uốn cong về phía một đường thẳng chéo. Bên phải: cũng chín điểm đó trong tọa độ theo các vectơ riêng, đi sang phải và tiến về trục ngang trên một đường cong trơn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

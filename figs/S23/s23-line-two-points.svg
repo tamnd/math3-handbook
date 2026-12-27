@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="200.04pt" height="146.81pt" viewBox="0 0 200.04 146.81">
-<!-- figure s23-line-two-points from figs/S23/s23-line-two-points.py; fig:line-two-points -->
-<metadata id="m3-figure">{"name": "s23-line-two-points", "source": "figs/S23/s23-line-two-points.py", "function": "", "labels": ["fig:line-two-points"], "sha256": "d444bc4fa5963f34c0dd120f2aac58359849861b23e4b0ef838063197a4f023c"}</metadata>
+<!-- figure s23-line-two-points from figs/S23/s23-line-two-points.py, function tikz; fig:line-two-points -->
+<metadata id="m3-figure">{"name": "s23-line-two-points", "source": "figs/S23/s23-line-two-points.py", "function": "tikz", "labels": ["fig:line-two-points"], "sha256": "a1a81e8f145a649c53da786f0c827fd86fb5e6cfc3bc7a8fe89bd672dd8a7626", "alt": "Axes with a rising line and five points on it: t equals minus one half, then A with t equals 0, M with t equals one half, B with t equals 1, and t equals 3 halves. The segment from A to B is thick and coloured, with M in its middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

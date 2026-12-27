@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="224.8pt" height="72.81pt" viewBox="0 0 224.8 72.81">
-<!-- figure s11-wor-opening from figs/S11/s11-wor-opening.py; fig:wor-opening -->
-<metadata id="m3-figure">{"name": "s11-wor-opening", "source": "figs/S11/s11-wor-opening.py", "function": "", "labels": ["fig:wor-opening"], "sha256": "30e7b8ffa55eb9e06c2bec17c35fb8a6eb82d2f32bb7f517b7e0578e184685f3"}</metadata>
+<!-- figure s11-wor-opening from figs/S11/s11-wor-opening.py, function tikz; fig:wor-opening -->
+<metadata id="m3-figure">{"name": "s11-wor-opening", "source": "figs/S11/s11-wor-opening.py", "function": "tikz", "labels": ["fig:wor-opening"], "sha256": "08b607b9b718626b382609bb39bf9aa75c68165f90d950a051b491845a391093", "alt": "A bar model of three shares. The bar of Ana is one part a. The bar of Ben is one part a and a grey part 4. The bar of Cleo is two parts a. The three bars together are marked 52 euros."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

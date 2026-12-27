@@ -8,7 +8,7 @@ Leopold Löwenheim proved in 1915 that a sentence with an infinite model has a c
 
 Jerzy Łoś published in 1954 that a theory without finite models is complete if it is categorical in one infinite size [@los1954]. Robert L. Vaught wrote on complete theories in the same year [@vaught1954]. In addition Łoś asked how the uncountable sizes are related, and Michael Morley answered in 1965 [@morley1965]. The games of the exercise on $\mathbb{Z} + \mathbb{Z}$ go back to Andrzej Ehrenfeucht [@ehrenfeucht1961].
 
-Interpretations of one theory in another were a tool in the book of Alfred Tarski, Andrzej Mostowski and Raphael M. Robinson of 1953 [@tarski1953]. Bruno Poizat credits Saharon Shelah with the structure $\mathfrak{M}^{\mathrm{eq}}$, in a paper of 1983 on elimination of imaginaries [@poizat1983]. Shelah's book on classification [@shelah1990] first appeared in 1978.
+Interpretations of one theory in another were a tool in the book of Alfred Tarski, Andrzej Mostowski and Raphael M. Robinson of 1953 [@tarski1953]. In a paper of 1983 on elimination of imaginaries, Bruno Poizat credits Saharon Shelah with the structure $\mathfrak{M}^{\mathrm{eq}}$ [@poizat1983]. Shelah's book on classification [@shelah1990] first appeared in 1978.
 
 ## Where it goes
 

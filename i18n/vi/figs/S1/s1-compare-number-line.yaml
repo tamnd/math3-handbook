@@ -1,2 +1,4 @@
 # The labels of figs/S1/s1-compare-number-line.py in Vietnamese.
 'more': 'lớn hơn'
+alt:
+  s1-compare-number-line: 'Tia số từ 0 đến 10 với hai chấm ở 6 và 8. Hai lần nhảy một bước sang phải đi từ 6 đến 8. Một mũi tên dưới tia số chỉ sang phải với chữ lớn hơn.'

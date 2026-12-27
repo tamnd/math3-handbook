@@ -5,3 +5,5 @@
 '(b) $\div$ both sides': '(b) $\div$ hai vế'
 '(c) cancel': '(c) rút gọn'
 '(d) turn round': '(d) đổi chiều'
+alt:
+  s11-for-side-by-side: 'Một bảng có hai cột, số và chữ, và bốn bước. (a) bắt đầu: 15 bằng 5w, và A bằng lw. (b) chia hai vế: 15 phần 5 bằng 5w phần 5, và A phần l bằng lw phần l. (c) rút gọn: 3 bằng w, và A phần l bằng w. (d) đổi chiều, được tô màu: w bằng 3, và w bằng A phần l.'

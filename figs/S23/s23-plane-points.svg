@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206.14pt" height="151.27pt" viewBox="0 0 206.14 151.27">
-<!-- figure s23-plane-points from figs/S23/s23-plane-points.py; fig:plane-points -->
-<metadata id="m3-figure">{"name": "s23-plane-points", "source": "figs/S23/s23-plane-points.py", "function": "", "labels": ["fig:plane-points"], "sha256": "b859880f9879e7482a0c47383db7ef4a73a7ace136ae95c17974a1db2d855ef8"}</metadata>
+<!-- figure s23-plane-points from figs/S23/s23-plane-points.py, function tikz; fig:plane-points -->
+<metadata id="m3-figure">{"name": "s23-plane-points", "source": "figs/S23/s23-plane-points.py", "function": "tikz", "labels": ["fig:plane-points"], "sha256": "f41da60aa391eb32262c8d6235da1d0b5046644276a5bc173db037fe2d0d5f89", "alt": "A grid with the real axis and the imaginary axis and six points: 3 plus 2i, 3i, minus 2 plus i, minus 1, minus 3 minus 2i and 2 minus 2i. From 3 plus 2i dashed lines go to 3 on the real axis and to 2i on the imaginary axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

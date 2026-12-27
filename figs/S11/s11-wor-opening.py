@@ -6,12 +6,19 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from _s11_wor import *
 
+from mhb.figlib import figure  # noqa: E402
+
 TOTAL, MORE = 52, 4
 A = (TOTAL - MORE) // 4
 S = 0.2
 
 
-def tikz() -> str:
+ALT = ("A bar model of three shares. The bar of Ana is one part a. The bar of Ben is one part a and a grey part 4. "
+       "The bar of Cleo is two parts a. The three bars together are marked 52 euros.")
+
+
+@figure("s11-wor-opening", alt=ALT)
+def tikz(_canvas) -> str:
     assert A + (A + MORE) + 2 * A == TOTAL
     out = ""
     rows = [("Ana", [(A, "a", "x")]), ("Ben", [(A, "a", "x"), (MORE, "4", "n")]), ("Cleo", [(A, "a", "x"), (A, "a", "x")])]

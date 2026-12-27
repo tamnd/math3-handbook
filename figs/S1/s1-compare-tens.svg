@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="211.94pt" height="111.18pt" viewBox="0 0 211.94 111.18">
-<!-- figure s1-compare-tens from figs/S1/s1-compare-tens.py; fig:compare-tens -->
-<metadata id="m3-figure">{"name": "s1-compare-tens", "source": "figs/S1/s1-compare-tens.py", "function": "", "labels": ["fig:compare-tens"], "sha256": "2cc2971f654ecde5e15a43ed9215628a008cdd10735183a3ee497f7cd122fec6"}</metadata>
+<!-- figure s1-compare-tens from figs/S1/s1-compare-tens.py, function tikz; fig:compare-tens -->
+<metadata id="m3-figure">{"name": "s1-compare-tens", "source": "figs/S1/s1-compare-tens.py", "function": "tikz", "labels": ["fig:compare-tens"], "sha256": "55e190e57970644fba039d7043691cc08ddf908ee8e928f9a4dcdd5234520348", "alt": "Top row: the number 52 with 5 bundles of ten and 2 loose sticks; a frame stands round the fifth bundle. Bottom row: the number 48 with 4 bundles of ten and 8 loose sticks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

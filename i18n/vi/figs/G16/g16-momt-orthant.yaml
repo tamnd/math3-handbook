@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-momt-orthant.py in Vietnamese.
+'(a)~the image': '(a)~ảnh'
+'(b)~three preimages': '(b)~ba nghịch ảnh'
+alt:
+  g16-momt-orthant: "Hai khung. Khung bên trái cho thấy một góc phần tư tô nền với hai trục và ba chấm: một chấm màu xanh lam ở bên trong, một chấm màu cam trên trục hoành, và một chấm màu đỏ ở đỉnh góc. Khung bên phải cho thấy một mặt xuyến màu xanh lam với một lưới các đường tròn, một đường tròn màu cam và một chấm màu đỏ, đặt cạnh nhau."

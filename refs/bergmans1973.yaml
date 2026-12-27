@@ -1,0 +1,12 @@
+key: bergmans1973
+type: article
+authors: [Patrick P. Bergmans]
+title: "Random coding theorem for broadcast channels with degraded components"
+journal: IEEE Transactions on Information Theory
+volume: 19
+number: 2
+year: 1973
+pages: 197-207
+doi: 10.1109/tit.1973.1054980
+open: false
+note: Proves that superposition codes work for each degraded broadcast channel.

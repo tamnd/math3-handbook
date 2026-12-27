@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.37pt" height="201.14pt" viewBox="0 0 370.37 201.14">
-<!-- figure c9-front-chapter-graph from figs/C9/c9-front-chapter-graph.py, function chapter_graph; fig:c9-chapter-graph -->
-<metadata id="m3-figure">{"name": "c9-front-chapter-graph", "source": "figs/C9/c9-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:c9-chapter-graph"], "sha256": "9b6e34f0d9b1417d4e6210f92ddcde73fddda392cb3ab3812c95c03090fbe411", "alt": "Eleven boxes, one for each chapter, and arrows between them. Solid arrows lead from Chapter 1 through 2, 3, 4, 5 and 6 to 8, and on to 9 and 11. A solid arrow leads from 6 to 7, one from 2 to 10 and one from 10 to 11. Dashed arrows lead from 4, 5 and 8 to 10, with the numbers 4.3, 5.1 and 8.6, and from 7 to 8 and 9, with the numbers 8.6, 8.7 and 9.8. Each box names its part, and the boxes of each part share a color."}</metadata>
+<!-- figure c9-front-chapter-graph from figs/C9/c9-front-chapter-graph.py, function chapter_graph; no label -->
+<metadata id="m3-figure">{"name": "c9-front-chapter-graph", "source": "figs/C9/c9-front-chapter-graph.py", "function": "chapter_graph", "labels": [], "sha256": "0eed13e24e75940dd5a417f7da075a4b42a1aa5fcba9414bc85f2d297797fe31", "alt": "Eleven boxes, one for each chapter, and arrows between them. Solid arrows lead from Chapter 1 through 2, 3, 4, 5 and 6 to 8, and from 8 to 9 and to 11. A solid arrow leads from 6 to 7, one from 1 to 10 and one from 10 to 11. Dashed arrows lead from 4 and 5 to 10, with the numbers 4.3 and 5.1, and from 7 to 8 and 9, with the numbers 8.6, 8.7 and 9.8. Each box names its part, and the boxes of each part share a color."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -184,10 +184,10 @@
 </g>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 90.28 -11.71 L 98.79 -11.71 " transform="matrix(0.996, 0, 0, -0.996, -5.119, 2.284)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.996, 0, 0, -0.996, 91.597, 13.942)"/>
+<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 48.41 -24.83 L 48.41 -80.96 L 98.79 -80.96 " transform="matrix(0.996, 0, 0, -0.996, -5.119, 2.284)"/>
+<path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.996, 0, 0, -0.996, 91.597, 82.898)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 185.22 -11.71 L 193.72 -11.71 " transform="matrix(0.996, 0, 0, -0.996, -5.119, 2.284)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.996, 0, 0, -0.996, 186.126, 13.942)"/>
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 143.35 -24.83 L 143.35 -65.17 " transform="matrix(0.996, 0, 0, -0.996, -5.119, 2.284)"/>
-<path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0, 0.996, 0.996, 0, 137.621, 65.524)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 238.25 -24.83 L 238.25 -30.56 " transform="matrix(0.996, 0, 0, -0.996, -5.119, 2.284)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0, 0.996, 0.996, 0, 232.122, 31.06)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 238.25 -59.47 L 238.25 -65.17 " transform="matrix(0.996, 0, 0, -0.996, -5.119, 2.284)"/>
@@ -200,8 +200,8 @@
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0, 0.996, 0.996, 0, 232.122, 134.48)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 238.25 -163.33 L 238.25 -169.03 " transform="matrix(0.996, 0, 0, -0.996, -5.119, 2.284)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0, 0.996, 0.996, 0, 232.122, 168.945)"/>
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 196.38 -184.82 L 187.88 -184.82 " transform="matrix(0.996, 0, 0, -0.996, -5.119, 2.284)"/>
-<path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(-0.996, 0, 0, 0.996, 183.616, 186.319)"/>
+<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 196.38 -150.21 L 164.27 -150.21 L 164.27 -169.03 " transform="matrix(0.996, 0, 0, -0.996, -5.119, 2.284)"/>
+<path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0, 0.996, 0.996, 0, 158.452, 168.945)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 143.35 -94.08 L 143.35 -169.03 " transform="matrix(0.996, 0, 0, -0.996, -5.119, 2.284)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0, 0.996, 0.996, 0, 137.621, 168.945)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 322.02 -128.72 L 322.02 -150.21 L 282.82 -150.21 " transform="matrix(0.996, 0, 0, -0.996, -5.119, 2.284)"/>
@@ -212,8 +212,6 @@
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0, 0.996, 0.996, 0, 158.452, 65.524)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 196.38 -80.96 L 187.88 -80.96 " transform="matrix(0.996, 0, 0, -0.996, -5.119, 2.284)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(-0.996, 0, 0, 0.996, 183.616, 82.898)"/>
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 196.38 -150.21 L 164.27 -150.21 L 164.27 -96.75 " transform="matrix(0.996, 0, 0, -0.996, -5.119, 2.284)"/>
-<path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0, -0.996, -0.996, 0, 158.452, 100.272)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="15.628" y="10.331"/>
 </g>
@@ -561,10 +559,5 @@
 <use xlink:href="#glyph-0-26" x="180.308" y="79.719"/>
 <use xlink:href="#glyph-0-46" x="183.998" y="79.719"/>
 <use xlink:href="#glyph-0-0" x="185.744" y="79.719"/>
-</g>
-<g fill="#6b7280">
-<use xlink:href="#glyph-0-36" x="170.57" y="148.675"/>
-<use xlink:href="#glyph-0-46" x="174.26" y="148.675"/>
-<use xlink:href="#glyph-0-29" x="176.006" y="148.675"/>
 </g>
 </svg>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.48pt" height="137.45pt" viewBox="0 0 366.48 137.45">
 <!-- figure t8-dmet-strips from figs/T8/t8-dmet-strips.py, function plot; fig:dmet-strips -->
-<metadata id="m3-figure">{"name": "t8-dmet-strips", "source": "figs/T8/t8-dmet-strips.py", "function": "plot", "labels": ["fig:dmet-strips"], "sha256": "2ce1620bd8bcfd626c63feac71c5a79720b5105b30acd223de3e6059aaea3bbd", "alt": "Three squares. In the first, strips that go down to the right cover a quarter of the area. In the second, steeper strips that go up to the right cover a quarter. The third shows both outlines and, dark, the small rectangles where they cross, a sixteenth of the area."}</metadata>
+<metadata id="m3-figure">{"name": "t8-dmet-strips", "source": "figs/T8/t8-dmet-strips.py", "function": "plot", "labels": ["fig:dmet-strips"], "sha256": "fc1841e65d64cefaebf7433e63e6e2bba7cae2d264a854a97b45244cb23968e8", "alt": "Three squares. In the first, strips that go down to the right cover a quarter of the area. In the second, steeper strips that go up to the right cover a quarter. The third shows both kinds of strips in pale colors and, dark, the small rectangles where they cross, a sixteenth of the area."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

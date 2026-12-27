@@ -3,3 +3,5 @@
 'Tia': 'Tia'
 '(a) before': '(a) trước'
 '(b) Sam gives $10$': '(b) Sam cho $10$'
+alt:
+  s11-wor-twice: 'Bên trái, (a), trước: thanh của Sam gồm hai phần t, còn thanh của Tia là một phần t. Bên phải, (b), Sam cho 10: thanh của Sam gồm t và 10, cuối thanh có một đoạn trống nét đứt, và một mũi tên đi từ đoạn này đến phần 10 mới ở cuối thanh của Tia; bây giờ cả hai thanh đều là t và 10.'

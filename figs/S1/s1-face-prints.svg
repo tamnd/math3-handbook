@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.88pt" height="161.68pt" viewBox="0 0 305.88 161.68">
-<!-- figure s1-face-prints from figs/S1/s1-face-prints.py; fig:face-prints -->
-<metadata id="m3-figure">{"name": "s1-face-prints", "source": "figs/S1/s1-face-prints.py", "function": "", "labels": ["fig:face-prints"], "sha256": "ffb60e975f852c14cd552fc925f4c2b8868224fbdaa805fd4c5d80f8a21e5874"}</metadata>
+<!-- figure s1-face-prints from figs/S1/s1-face-prints.py, function tikz; fig:face-prints -->
+<metadata id="m3-figure">{"name": "s1-face-prints", "source": "figs/S1/s1-face-prints.py", "function": "tikz", "labels": ["fig:face-prints"], "sha256": "0c7e781c31cee9c50d068fbef7aebc6b3e3f33041835052a13a74fa8ad5b590c", "alt": "Three solid shapes, and under each one the print of its flat bottom face. (a) A cube prints a square. (b) A cylinder prints a circle. (c) A cone prints a circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

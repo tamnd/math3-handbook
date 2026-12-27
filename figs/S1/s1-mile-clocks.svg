@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="223.65pt" height="112.27pt" viewBox="0 0 223.65 112.27">
-<!-- figure s1-mile-clocks from figs/S1/s1-mile-clocks.py; fig:s1-mile-clocks -->
-<metadata id="m3-figure">{"name": "s1-mile-clocks", "source": "figs/S1/s1-mile-clocks.py", "function": "", "labels": ["fig:s1-mile-clocks"], "sha256": "6294cf6b3282825cb868cf5aee366964d43d73462890875ff422c643cd83fbec"}</metadata>
+<!-- figure s1-mile-clocks from figs/S1/s1-mile-clocks.py, function tikz; fig:s1-mile-clocks -->
+<metadata id="m3-figure">{"name": "s1-mile-clocks", "source": "figs/S1/s1-mile-clocks.py", "function": "tikz", "labels": ["fig:s1-mile-clocks"], "sha256": "89b60106fbc2c8f680b0a23d4bd64c58a34a25b1d4fedbcedc212968f7c58cb6", "alt": "Two clocks. Left, (a): the short hand points to 4 and the long hand to 12. Right, (b): the short hand is halfway between 9 and 10 and the long hand points to 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

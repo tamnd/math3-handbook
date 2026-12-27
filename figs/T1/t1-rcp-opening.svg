@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="130.25pt" height="161.31pt" viewBox="0 0 130.25 161.31">
 <!-- figure t1-rcp-opening from figs/T1/t1-rcp-opening.py, function rect; fig:rcp-opening -->
-<metadata id="m3-figure">{"name": "t1-rcp-opening", "source": "figs/T1/t1-rcp-opening.py", "function": "rect", "labels": ["fig:rcp-opening"], "sha256": "447ac31dad58f423d1efce0e6b45f657e0c6d1571a407f88bafa2a864b10b6f6", "alt": "A rectangle of lattice points with x from 1 to 3 and y from 1 to 5. A line from the origin with slope 11/7 crosses the rectangle as its diagonal. Eight points below the line are filled blue, seven points above it are hollow orange."}</metadata>
+<metadata id="m3-figure">{"name": "t1-rcp-opening", "source": "figs/T1/t1-rcp-opening.py", "function": "rect", "labels": ["fig:rcp-opening"], "sha256": "0b717ce76f3b62a259b90c2afd71468fe6916bf18242be50d97985f316f30e77", "alt": "A rectangle of lattice points with x from 1 to 3 and y from 1 to 5. A line from the origin with slope 11/7 crosses the rectangle and leaves it at the top right corner. Eight points below the line are filled blue, seven points above it are hollow orange."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

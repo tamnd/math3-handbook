@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.25pt" height="49.53pt" viewBox="0 0 379.25 49.53">
-<!-- figure s1-practice-add-frames from figs/S1/s1-practice-add-frames.py; fig:practice-add-frames -->
-<metadata id="m3-figure">{"name": "s1-practice-add-frames", "source": "figs/S1/s1-practice-add-frames.py", "function": "", "labels": ["fig:practice-add-frames"], "sha256": "1620a83640dd65b1289c6d1ea9a20a7d627ae9e287788796320c8f0766cf7584"}</metadata>
+<!-- figure s1-practice-add-frames from figs/S1/s1-practice-add-frames.py, function tikz; fig:practice-add-frames -->
+<metadata id="m3-figure">{"name": "s1-practice-add-frames", "source": "figs/S1/s1-practice-add-frames.py", "function": "tikz", "labels": ["fig:practice-add-frames"], "sha256": "4b07409bc2e5bf1f15e515aa06b5fb7dcd4f78669cad1f7f8bd9dcc8b6251ea9", "alt": "Five ten frames with dark and white counters. (a) 3 dark and 2 white. (b) 6 dark and 3 white. (c) 4 dark and 4 white. (d) 2 dark and 7 white. (e) 5 dark and 5 white."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="219.82pt" height="66.75pt" viewBox="0 0 219.82 66.75">
-<!-- figure s11-sam-chain from figs/S11/s11-sam-chain.py; fig:sam-chain -->
-<metadata id="m3-figure">{"name": "s11-sam-chain", "source": "figs/S11/s11-sam-chain.py", "function": "", "labels": ["fig:sam-chain"], "sha256": "ceb0a76648931d1ed35bcc9818dbd265f4a8666fabd3edc79e702fc4300c8292"}</metadata>
+<!-- figure s11-sam-chain from figs/S11/s11-sam-chain.py, function tikz; fig:sam-chain -->
+<metadata id="m3-figure">{"name": "s11-sam-chain", "source": "figs/S11/s11-sam-chain.py", "function": "tikz", "labels": ["fig:sam-chain"], "sha256": "52188592374f3ed3afdb255cb792a657a82bf9367e3408966cb146305dae7bc5", "alt": "A table of three lines with the columns expression, step, x equal to 5 and x equal to minus 1. The start is 3 times the bracket x plus 2, plus 2 times the bracket x minus 1. Expand gives 3x plus 6 plus 2x minus 2. Collect gives 5x plus 4. In the tinted columns every line has the value 29 and the value minus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

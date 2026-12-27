@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="188.74pt" height="61.59pt" viewBox="0 0 188.74 61.59">
-<!-- figure s11-fra-percent from figs/S11/s11-fra-percent.py; fig:fra-percent -->
-<metadata id="m3-figure">{"name": "s11-fra-percent", "source": "figs/S11/s11-fra-percent.py", "function": "", "labels": ["fig:fra-percent"], "sha256": "2b37a2b69c181591a27e5ab154bd0b9f03a3f5110636c9e368675a61f0325c83"}</metadata>
+<!-- figure s11-fra-percent from figs/S11/s11-fra-percent.py, function tikz; fig:fra-percent -->
+<metadata id="m3-figure">{"name": "s11-fra-percent", "source": "figs/S11/s11-fra-percent.py", "function": "tikz", "labels": ["fig:fra-percent"], "sha256": "40fabd057e7d6abd29da8bc0499ddb26c9fd11ad809a4315384f75298422b94a", "alt": "A bar x made of 5 equal parts of 20 percent. The first 4 parts are tinted, and the measure under them says 80 percent of x equals 64. The last part is dashed and marked off."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -6,13 +6,21 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from fractions import Fraction
 
+from mhb.figlib import figure  # noqa: E402
+
 A, B = 2, 5
 MOVES = [("{add $3$}", lambda v: v + 3), ("{take away $7$}", lambda v: v - 7), ("{multiply by $3$}", lambda v: 3 * v),
          ("{divide by $2$}", lambda v: Fraction(v, 2)), ("{multiply by $-1$}", lambda v: -v),
          ("{multiply by $-3$}", lambda v: -3 * v), ("{divide by $-2$}", lambda v: Fraction(v, -2))]
 
 
-def tikz() -> str:
+ALT = ("A table of moves with the columns left, sign and right. It starts with 2 less than 5. The sign stays less "
+       "than for add 3, take away 7, multiply by 3 and divide by 2. In the three tinted rows, multiply by minus 1, "
+       "multiply by minus 3 and divide by minus 2, the sign is greater than.")
+
+
+@figure("s11-ine-moves-table", alt=ALT)
+def tikz(_canvas) -> str:
     rows = [["{move}", "{left}", "{sign}", "{right}"], ["{start}", num(A), "<", num(B)]]
     shade = set()
     for i, (name, f) in enumerate(MOVES):

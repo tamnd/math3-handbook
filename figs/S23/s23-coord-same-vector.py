@@ -5,6 +5,8 @@ start + (3, 1); the script checks that all four have the same steps and that the
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -110,7 +112,13 @@ V = (3, 1)
 STARTS = [(0, 0), (1, 2), (-3, 3), (-2, -2)]
 
 
-def tikz() -> str:
+ALT = ("Axes x and y on a grid with four parallel arrows of the same length, each 3 right and 1 up. The coloured "
+       "one goes from O to the point (3, 1). Another goes from (1, 2) to (4, 3). The other two start at other "
+       "places on the grid.")
+
+
+@figure("s23-coord-same-vector", alt=ALT)
+def tikz(_canvas) -> str:
     ends = [add(s, V) for s in STARTS]
     assert all(sub(e, s) == V for s, e in zip(STARTS, ends)) and ends[1] == (4, 3) and ends[0] == (3, 1)
     out = [STYLE, grid(-4, -3, 5, 4)] + axes(-4.5, -3.5, 5.6, 4.6)

@@ -6,10 +6,18 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from fractions import Fraction
 
+from mhb.figlib import figure  # noqa: E402
+
 LO, HI, U, X0 = -3, 10, 0.5, 3.4
 
 
-def tikz() -> str:
+ALT = ("Three number lines from minus 3 to 10, each with a thick segment that has a closed dot at the left end and "
+       "an open dot at the right end. For 2x plus 3 the segment goes from 1 to 9. After the note take away 3 it "
+       "goes from minus 2 to 6, for 2x. After the note divide by 2 it goes from minus 1 to 3, for x.")
+
+
+@figure("s11-ine-double-solve", alt=ALT)
+def tikz(_canvas) -> str:
     a, b = 1, 9
     steps = [(f"{a} \\le 2x + 3 < {b}", a, b)]
     a, b = a - 3, b - 3

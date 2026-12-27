@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="264.29pt" height="69.63pt" viewBox="0 0 264.29 69.63">
-<!-- figure s11-lik-collect from figs/S11/s11-lik-collect.py; fig:lik-collect -->
-<metadata id="m3-figure">{"name": "s11-lik-collect", "source": "figs/S11/s11-lik-collect.py", "function": "", "labels": ["fig:lik-collect"], "sha256": "3b92fc22b207d21df7c48f21fb6648ef7c96d3d3ca64aada7862ec385a268f54"}</metadata>
+<!-- figure s11-lik-collect from figs/S11/s11-lik-collect.py, function tikz; fig:lik-collect -->
+<metadata id="m3-figure">{"name": "s11-lik-collect", "source": "figs/S11/s11-lik-collect.py", "function": "tikz", "labels": ["fig:lik-collect"], "sha256": "327845f909f51a845c3b584c472bdc43fbb562461dc2ebe54dbaf8e8f0c88d8a", "alt": "Left, (a): 2 long tiles x and 3 unit tiles, a plus sign, then 3 long tiles x and 1 unit tile, for 2x plus 3 plus 3x plus 1. Right, (b): a loop around 5 long tiles x and a loop around 4 unit tiles, for 5x plus 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -6,10 +6,19 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from fractions import Fraction
 
+from mhb.figlib import figure  # noqa: E402
+
 W, GAP = 1.35, 2.2
 
 
-def tikz() -> str:
+ALT = ("(a): in the top row C goes through a machine times 1.8, which gives 1.8 C, and then through a machine plus "
+       "32, and comes out as F. In the row below, from right to left, F goes through a machine minus 32 and then "
+       "through a machine divided by 1.8, and comes out as C. (b): two lines for C equal to 100: 1.8 times 100 "
+       "plus 32 equals 212, and 212 minus 32, divided by 1.8, equals 100.")
+
+
+@figure("s11-for-temp-machine", alt=ALT)
+def tikz(_canvas) -> str:
     c = 100
     k = Fraction(9, 5)
     f = k * c + 32

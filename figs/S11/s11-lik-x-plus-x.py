@@ -4,10 +4,17 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 X = 3
 
 
-def tikz() -> str:
+ALT = ("Left, (a), x plus x equals 2x: two long narrow tiles x side by side. Right, (b), x times x equals x "
+       "squared: a large square with the side x.")
+
+
+@figure("s11-lik-x-plus-x", alt=ALT)
+def tikz(_canvas) -> str:
     assert 2 * X != X * X
     a, wa, _ = tiles(0, 0, ["x", "x"], gap=0.0)
     b, wb, _ = tile(0, 0, "xx")

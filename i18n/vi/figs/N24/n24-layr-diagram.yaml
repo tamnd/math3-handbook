@@ -1,0 +1,8 @@
+# The labels of figs/N24/n24-layr-diagram.py in Vietnamese.
+'Dirichlet inside': 'Dirichlet trong'
+'Neumann outside': 'Neumann ngoài'
+'transposed': 'chuyển vị'
+'Dirichlet outside': 'Dirichlet ngoài'
+'Neumann inside': 'Neumann trong'
+alt:
+  n24-layr-diagram: "Bốn ô trong hai hàng. Hàng thứ nhất: Dirichlet trong với toán tử K - 1/2 và Neumann ngoài với toán tử K' - 1/2, được nối bằng một đường có ghi chữ “chuyển vị” và số chiều 0. Hàng thứ hai: Dirichlet ngoài với K + 1/2 và Neumann trong với K' + 1/2, được nối bằng một đường có ghi cùng chữ ấy và số chiều 1."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="285.24pt" height="130.41pt" viewBox="0 0 285.24 130.41">
-<!-- figure s23-space-axes from figs/S23/s23-space-axes.py; fig:space-axes -->
-<metadata id="m3-figure">{"name": "s23-space-axes", "source": "figs/S23/s23-space-axes.py", "function": "", "labels": ["fig:space-axes"], "sha256": "c7374a46bec3dd898e1f5ffad49dfc3c16abb9d471e3332ffa59ab70375655e2"}</metadata>
+<!-- figure s23-space-axes from figs/S23/s23-space-axes.py, function tikz; fig:space-axes -->
+<metadata id="m3-figure">{"name": "s23-space-axes", "source": "figs/S23/s23-space-axes.py", "function": "tikz", "labels": ["fig:space-axes"], "sha256": "b78748b53fea3eb389334edbf8f4642ba258843004a0558a92e631d5ae4ff8ae", "alt": "Two systems of three axes with the z axis upwards. Left, (a), right-handed: x points to the front left and y to the right, and a curved arrow about the z axis turns from x to y, counterclockwise as seen from above. Right, (b), left-handed: x and y have changed places, and the curved arrow turns the other way."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="90.07pt" viewBox="0 0 378.1 90.07">
 <!-- figure t4-glaw-j-line from figs/T4/t4-glaw-j-line.py, function jline; fig:glaw-j-line -->
-<metadata id="m3-figure">{"name": "t4-glaw-j-line", "source": "figs/T4/t4-glaw-j-line.py", "function": "jline", "labels": ["fig:glaw-j-line"], "sha256": "b42e1a1a928c155acbf9785177d1e0e5377891b071680eff8516e93ccab132a9", "alt": "A horizontal line labelled j with three marked points. At 0 sit the curves y^2 = x^3 + 1 and y^2 = x^3 - 2, at 1728 the curve y^2 = x^3 - x, and at 110592/37, a little to the right of 1728, the curve y^2 + y = x^3 - x."}</metadata>
+<metadata id="m3-figure">{"name": "t4-glaw-j-line", "source": "figs/T4/t4-glaw-j-line.py", "function": "jline", "labels": ["fig:glaw-j-line"], "sha256": "7e399d17c4b1c93925ad80b336b91dc684ce0875b7684af163b5eb7fbfcf0cfa", "alt": "A horizontal line labelled j with three marked points. At 0 sit the curves y^2 = x^3 + 1 and y^2 = x^3 - 2, at 1728 the curve y^2 = x^3 - x, and at 110592/37, to the right of 1728, the curve y^2 + y = x^3 - x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

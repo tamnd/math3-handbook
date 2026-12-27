@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 A, B = 2, 3
@@ -15,7 +17,12 @@ COVERED = [4, 7, 9]
 SQ = 1.05
 
 
-def tikz() -> str:
+ALT = ("Two cards, 2 and 3, with a plus sign between them. An arrow goes from the cards to the 5 on a strip of "
+       "squares from 0 to 10. Counters already cover the squares of 4, 7 and 9.")
+
+
+@figure("s1-cover-sum", alt=ALT)
+def tikz(_canvas) -> str:
     assert A + B not in COVERED
     o = ""
     for n in range(11):

@@ -1,3 +1,5 @@
 # The labels of figs/S23/s23-dot-projection.py in Vietnamese.
 '(a) $\mathbf{u}$ and $\mathbf{v}$': '(a) $\mathbf{u}$ và $\mathbf{v}$'
 '(b) drop the perpendicular': '(b) hạ đường vuông góc'
+alt:
+  s23-dot-projection: 'Ba hình nhỏ với các mũi tên u và v từ O và đường thẳng của v. (a), u và v. (b), hạ đường vuông góc: một đường nét đứt đi từ điểm cuối của u đến đường thẳng của v và vuông góc với nó. (c), p bằng proj v u: mũi tên p đi từ O dọc theo đường thẳng đến chân đường vuông góc, và mũi tên u trừ p đi từ đó đến điểm cuối của u.'

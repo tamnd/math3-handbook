@@ -2,3 +2,5 @@
 '(a) 3 along $x$': '(a) 3 dọc theo $x$'
 '(b) then 4 along $y$': '(b) rồi 4 dọc theo $y$'
 '(c) then 2 up': '(c) rồi 2 lên trên'
+alt:
+  s23-space-box: 'Ba hình nhỏ với các trục x, y và z trong không gian. (a), 3 dọc theo x: một mũi tên 3 e1. (b), rồi 4 dọc theo y: một mũi tên 4 e2 đi tiếp từ điểm cuối của nó. (c), rồi 2 lên trên: một mũi tên 2 e3 đi tiếp đến điểm P (3, 4, 2), là một đỉnh của hình hộp vẽ dọc theo các trục, có đỉnh đối diện tại gốc tọa độ.'

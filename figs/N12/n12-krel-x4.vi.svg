@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.76pt" height="142.96pt" viewBox="0 0 372.76 142.96">
 <!-- figure n12-krel-x4 from figs/N12/n12-krel-x4.py, function x4; fig:krel-x4 -->
-<metadata id="m3-figure">{"name": "n12-krel-x4", "source": "figs/N12/n12-krel-x4.py", "function": "x4", "labels": ["fig:krel-x4"], "sha256": "1d5789d45e67cd239b84974518884aa368ac538fbaff9b679321b13f8c2f09af", "alt": "Two panels against n. Left: for n from 4 to 40, dots that fall from 1.071 towards a dashed level at 1.0604, in equal pairs, since odd basis functions do not change the ground state. Right: the two errors on a log scale, falling in steps at about the same rate, from about 1e-2 at n = 4 to about 1e-10 at n = 40."}</metadata>
+<metadata id="m3-figure">{"name": "n12-krel-x4", "source": "figs/N12/n12-krel-x4.py", "function": "x4", "labels": ["fig:krel-x4"], "sha256": "1d5789d45e67cd239b84974518884aa368ac538fbaff9b679321b13f8c2f09af", "alt": "Hai phần theo n. Bên trái: với n từ 4 đến 40, các chấm hạ từ 1.071 về phía một mức nét đứt ở 1.0604, thành từng cặp bằng nhau, vì các hàm cơ sở lẻ không làm thay đổi trạng thái cơ bản. Bên phải: hai sai số trên thang lôgarit, giảm theo từng bậc với tốc độ gần như nhau, từ khoảng 1e-2 tại n = 4 xuống khoảng 1e-10 tại n = 40."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

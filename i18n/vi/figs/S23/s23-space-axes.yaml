@@ -1,3 +1,5 @@
 # The labels of figs/S23/s23-space-axes.py in Vietnamese.
 '(a) right-handed': '(a) hệ thuận'
 '(b) left-handed': '(b) hệ nghịch'
+alt:
+  s23-space-axes: 'Hai hệ ba trục có trục z hướng lên trên. Bên trái, (a), hệ thuận: x chỉ về phía trước bên trái và y chỉ sang phải, và một mũi tên cong quanh trục z quay từ x đến y, ngược chiều kim đồng hồ khi nhìn từ trên xuống. Bên phải, (b), hệ nghịch: x và y đổi chỗ cho nhau, và mũi tên cong quay theo chiều ngược lại.'

@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 
 JUMPS = 4
 
@@ -15,7 +17,12 @@ JUMPS = 4
 SCALE = 1.2  # drawn at print size: see the width in the text
 
 
-def tikz() -> str:
+ALT = ("A number line from 0 to 10. Four jumps of one step, numbered from 1 to 4, go from 0 to 4, where a frog "
+       "sits.")
+
+
+@figure("s1-frog-jumps", alt=ALT)
+def tikz(_canvas) -> str:
     s = 0.95
     o = number_line(0, 0, 0, 10, s, size="\\Large", tick=0.18)
     ends = [(k + 1) * s for k in range(JUMPS)]

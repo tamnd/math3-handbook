@@ -4,11 +4,19 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 LO, HI, U = -7, 7, 0.55
 PTS = [2, 5]
 
 
-def tikz() -> str:
+ALT = ("A number line from minus 7 to 7 with a dashed upright line at 0, marked mirror. Curved arrows go from the "
+       "dots at 2 and 5 over that line to squares at minus 2 and minus 5. Below stands 2 less than 5 on the right "
+       "and minus 2 greater than minus 5 on the left.")
+
+
+@figure("s11-ine-mirror", alt=ALT)
+def tikz(_canvas) -> str:
     out = numberline(LO, HI, 0, U)
     z = nl_x(0, LO, U)
     out += f"\\draw[muted, dashed, line width={CONSTR}pt] ({z:.3f},-0.6) -- ({z:.3f},2.0);\n"

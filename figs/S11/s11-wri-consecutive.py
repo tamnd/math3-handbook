@@ -5,6 +5,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 N = 4
 S = 0.42
 D = 1.0          # from one column to the next
@@ -23,7 +25,13 @@ def labels(labs):
     return "".join(text(S / 2 + D * i, -0.3, f"${lab}$", size="\\small") for i, lab in enumerate(labs))
 
 
-def tikz() -> str:
+ALT = ("Left, (a), 4 plus 5 plus 6: three columns of 4, 5 and 6 squares, marked n, n plus 1 and n plus 2; an arrow "
+       "goes from the coloured top square of the last column to the top of the first. Right, (b), 3 times 5 equals "
+       "15: three columns of 5 squares, each marked n plus 1, with the coloured square on top of the first.")
+
+
+@figure("s11-wri-consecutive", alt=ALT)
+def tikz(_canvas) -> str:
     assert N + (N + 1) + (N + 2) == 3 * (N + 1)
     a = col(0, N) + col(D, N + 1) + col(2 * D, N + 2, "accent!45") + labels(["n", "n + 1", "n + 2"])
     a += (f"\\draw[accent, line width={VECTOR}pt, -{{Stealth[length=5pt]}}] ({2 * D + S / 2:.2f},{(N + 2) * S + 0.1:.2f}) "

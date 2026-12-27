@@ -1,3 +1,5 @@
 # The labels of figs/S23/s23-plane-opening.py in Vietnamese.
 '(a) a half turn': '(a) nửa vòng'
 '(b) two quarter turns': '(b) hai phần tư vòng'
+alt:
+  s23-plane-opening: 'Bên trái, (a), nửa vòng: phía trên trục số, một mũi tên cong ghi nhân âm 1 đi từ 2 đến âm 2. Bên phải, (b), hai phần tư vòng: có thêm một trục thứ hai hướng lên trên, một mũi tên cong ghi nhân i đi từ 2 đến 2i, và một mũi tên nữa ghi nhân i đi từ 2i đến âm 2.'

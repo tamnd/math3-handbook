@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="259.06pt" height="164.42pt" viewBox="0 0 259.06 164.42">
 <!-- figure t1-prt-cost from figs/T1/t1-prt-cost.py, function plot; fig:prt-cost -->
-<metadata id="m3-figure">{"name": "t1-prt-cost", "source": "figs/T1/t1-prt-cost.py", "function": "plot", "labels": ["fig:prt-cost"], "sha256": "915416bcdd8f39000052e9aae63c70758a40f0ce2bf7819d6f33b2dcd9a3a8d9", "alt": "A plot of log10 of the time in seconds against the number of digits, from 10 to 1000 on a logarithmic scale. The trial division line rises steeply and passes one year near 30 digits and the age of the universe near 53 digits. The Miller-Rabin curve stays low, from about a millionth of a second at 10 digits to about a third of a second at 1000 digits."}</metadata>
+<metadata id="m3-figure">{"name": "t1-prt-cost", "source": "figs/T1/t1-prt-cost.py", "function": "plot", "labels": ["fig:prt-cost"], "sha256": "0747e246ce94832d1dfdaa3101bf23024ce6633539f9a6439d4af54b89d6f035", "alt": "A plot of log10 of the time in seconds against the number of digits, from 10 to 1000 on a logarithmic scale. The trial division line rises steeply and passes one year near 33 digits and the age of the universe near 53 digits. The Miller-Rabin curve stays low, from about a millionth of a second at 10 digits to about a third of a second at 1000 digits."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

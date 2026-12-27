@@ -1,0 +1,5 @@
+# The labels of figs/N24/n24-fdet-coefficients.py in Vietnamese.
+'bound': 'cận'
+'not smooth': 'không trơn'
+alt:
+  n24-fdet-coefficients: "Ba dãy với n từ 0 đến 12 trên thang lôgarit, tất cả đều có giá trị 1 tại n = 0. Đường nét đứt tăng chậm đến khoảng 10 mũ 3 tại n = 12. Các chấm tròn tăng một chút cho đến n = 2 rồi giảm chậm đến khoảng 10 mũ âm 6. Các ô vuông giảm càng lúc càng nhanh, đến khoảng 10 mũ âm 13 tại n = 5."

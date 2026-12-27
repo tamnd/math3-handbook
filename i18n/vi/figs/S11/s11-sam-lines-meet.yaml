@@ -1,2 +1,4 @@
 # The labels of figs/S11/s11-sam-lines-meet.py in Vietnamese.
 '$\text{value}$': '$\text{giá trị}$'
+alt:
+  s11-sam-lines-meet: 'Một đồ thị có đường thẳng 2x cộng 3 và đường thẳng nét đứt x cộng 5 ít dốc hơn. Chúng cắt nhau tại chấm (2, 7), và một đường nét đứt mảnh đi từ chấm đó xuống 2 trên trục x.'

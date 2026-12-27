@@ -10,10 +10,10 @@ Gomory announced his algorithm in 1958 [@gomory1958]. Chvátal's paper of 1973 l
 
 ## Where it goes
 
-C33 studies cutting planes as proofs: how long must a proof with rounded inequalities be? In this volume, Chapter 8 uses the matrix of two chains of sets for the intersection of two matroids. Section 12.6 applies Lagrangian prices to tours: the easy problem is a spanning tree with one more edge, and each vertex has a price. Section 12.9 solves tours by branch and cut.
+C33 goes on with the theory of cuts and rounds and with branch and cut. It also has lattices and the algorithm of Lenstra for a fixed number of unknowns. D24 studies cutting planes as proofs: how long must a proof with rounded inequalities be? In this volume, Chapter 8 uses the matrix of two chains of sets for the intersection of two matroids. Section 12.6 applies Lagrangian prices to tours: the easy problem is a spanning tree with one more edge, and each vertex has a price. Section 12.9 solves tours by branch and cut.
 
 ## Other books
 
-[@schrijver1986] treats total unimodularity in Chapters 19 to 21 and cutting planes in Chapters 23 and 24. [@kortevygen2018] has both in Chapter 5. The book of Wolsey covers branch and bound, cutting planes, strong inequalities and Lagrangian duality in Chapters 7 to 10, with many models from practice [@wolsey2020].
+[@schrijver1986] treats total unimodularity in Chapters 19 to 21, cutting planes in Chapter 23, and branch and bound and Lagrangian relaxation in Chapter 24. [@kortevygen2018] has total unimodularity, cutting planes and Lagrangian relaxation in Chapter 5. The book of Wolsey covers branch and bound, cutting planes, strong inequalities and Lagrangian duality in Chapters 7 to 10, with many models from practice [@wolsey2020].
 
 Mathlib has the definition `Matrix.IsTotallyUnimodular` and the operations of @lem:tuni-operations, for example `Matrix.IsTotallyUnimodular.transpose` and `Matrix.fromRows_one_isTotallyUnimodular_iff` [@mathlib2026]. It does not have the theorems of Hoffman and Kruskal or of Ghouila-Houri, as far as we found.

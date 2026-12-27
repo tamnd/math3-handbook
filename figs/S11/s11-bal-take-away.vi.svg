@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.42pt" height="112.24pt" viewBox="0 0 367.42 112.24">
-<!-- figure s11-bal-take-away from figs/S11/s11-bal-take-away.py; fig:bal-take-away -->
-<metadata id="m3-figure">{"name": "s11-bal-take-away", "source": "figs/S11/s11-bal-take-away.py", "function": "", "labels": ["fig:bal-take-away"], "sha256": "9e322981d5e08310b70cb4135f1a7a80bfd42cb6948133c8dad453e087b92124"}</metadata>
+<!-- figure s11-bal-take-away from figs/S11/s11-bal-take-away.py, function tikz; fig:bal-take-away -->
+<metadata id="m3-figure">{"name": "s11-bal-take-away", "source": "figs/S11/s11-bal-take-away.py", "function": "tikz", "labels": ["fig:bal-take-away"], "sha256": "bf09cca0dd9c42ea3d61282d7592ec5232b9041fd6c6221aec587d24e5fc4cf9", "alt": "Bên trái, (a): một chiếc cân thăng bằng có 2 hộp x và 3 ô vuông trên đĩa bên trái, 9 ô vuông trên đĩa bên phải; mỗi đĩa có 3 ô vuông bị gạch chéo. Bên phải, (b): một chiếc cân thăng bằng có 2 hộp x trên đĩa bên trái và 6 ô vuông trên đĩa bên phải."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 SHAPES = {
@@ -21,7 +23,14 @@ SHAPES = {
 TRIANGLES = [k for k, (how, p) in SHAPES.items() if how == "closed" and len(p) == 3]
 
 
-def tikz() -> str:
+ALT = ("Six shapes. (a) Three straight sides, with one corner pointing down. (b) Three straight lines that leave a "
+       "gap at the bottom left. (c) Two straight sides and one round side. (d) Three straight sides, with one "
+       "corner pointing to the right. (e) Four straight sides. (f) Three straight sides, one upright and one "
+       "level.")
+
+
+@figure("s1-triangle-or-not", alt=ALT)
+def tikz(_canvas) -> str:
     assert TRIANGLES == ["a", "d", "f"]
     o = ""
     for k, (how, p) in SHAPES.items():

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="191.89pt" height="160.03pt" viewBox="0 0 191.89 160.03">
-<!-- figure s23-unity-square-root from figs/S23/s23-unity-square-root.py; fig:unity-square-root -->
-<metadata id="m3-figure">{"name": "s23-unity-square-root", "source": "figs/S23/s23-unity-square-root.py", "function": "", "labels": ["fig:unity-square-root"], "sha256": "2d30af6b3174756471c599778916a3b41ba131490f892e8dc459ebbe043efa85"}</metadata>
+<!-- figure s23-unity-square-root from figs/S23/s23-unity-square-root.py, function tikz; fig:unity-square-root -->
+<metadata id="m3-figure">{"name": "s23-unity-square-root", "source": "figs/S23/s23-unity-square-root.py", "function": "tikz", "labels": ["fig:unity-square-root"], "sha256": "3bc48ab7322ead283f5d261d079061ed6299d043028b2dbd9a9ac121fdbc4475", "alt": "A complex plane with the arrow w equals 3 plus 4i at the angle phi. The two opposite arrows 2 plus i and minus 2 minus i end on a dashed circle, marked: the modulus of 2 plus i equals the square root of 5. The arrow 2 plus i has the angle phi over 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

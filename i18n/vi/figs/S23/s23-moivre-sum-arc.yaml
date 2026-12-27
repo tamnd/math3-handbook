@@ -2,3 +2,5 @@
 '(a) head to tail': '(a) nối đuôi nhau'
 '(b) the ends on a circle': '(b) trên một đường tròn'
 '(c) the sum': '(c) tổng'
+alt:
+  s23-moivre-sum-arc: 'Ba hình nhỏ. (a), nối đuôi nhau: sáu mũi tên cùng độ dài, 1, z, z bình phương cho đến z mũ 5, bắt đầu tại 0 và uốn về bên trái như một cung. (b), trên một đường tròn: một đường tròn nét đứt có tâm 1 chia cho ngoặc 1 trừ z đi qua 0 và qua điểm cuối của các mũi tên. (c), tổng: một mũi tên tô màu đi thẳng từ 0 đến điểm cuối của mũi tên cuối cùng, ghi 1 cộng z và cứ thế đến z mũ 5.'

@@ -8,13 +8,20 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 START, ROLL = 47, 5
 H = 1.5
 
 
-def tikz() -> str:
+ALT = ("Left: 4 bundles of ten sticks and 7 loose sticks, with the number 47, and a die that shows 5. An arrow "
+       "leads to the right: 5 bundles and 2 loose sticks, with the number 52.")
+
+
+@figure("s1-race-to-100", alt=ALT)
+def tikz(_canvas) -> str:
     t, u = divmod(START, 10)
     s, w = tens_and_ones(0, 0, t, u, H, gap=0.14)
     o = s + text(w / 2, -0.55, f"${START}$", "\\huge")

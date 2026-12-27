@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="270.14pt" height="118.34pt" viewBox="0 0 270.14 118.34">
-<!-- figure s1-doubles from figs/S1/s1-doubles.py; fig:doubles -->
-<metadata id="m3-figure">{"name": "s1-doubles", "source": "figs/S1/s1-doubles.py", "function": "", "labels": ["fig:doubles"], "sha256": "ed0bcd00369a630233b16c81adb219320e872ad573639e90ebedf732ab3396d2"}</metadata>
+<!-- figure s1-doubles from figs/S1/s1-doubles.py, function tikz; fig:doubles -->
+<metadata id="m3-figure">{"name": "s1-doubles", "source": "figs/S1/s1-doubles.py", "function": "tikz", "labels": ["fig:doubles"], "sha256": "b024f9c59bae5bb402f9b691d738a3efef03ef7ae1cf2bc917aa05b3c0492cd1", "alt": "Five rows of counters on the two sides of a dashed line, dark on the left and white on the right, the same number on each side: from 1 and 1 at the top to 5 and 5 at the bottom. Beside the rows are the sums, from 1 plus 1 equals 2 to 5 plus 5 equals 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -5,12 +5,19 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from _s11_wor import *
 
+from mhb.figlib import figure  # noqa: E402
+
 SUM, DIFF = 50, 14
 SMALL = (SUM - DIFF) // 2
 S = 0.2
 
 
-def tikz() -> str:
+ALT = ("A bar model of two numbers. The bar small is one part s and ends 14 before the other bar. The bar large is "
+       "a part s and a grey part 14. The two bars together are marked 50, and below stands 2s plus 14 equals 50.")
+
+
+@figure("s11-wor-sum-diff", alt=ALT)
+def tikz(_canvas) -> str:
     assert SMALL + (SMALL + DIFF) == SUM
     c1, _ = bar(0, 0, [(SMALL, "s", "x")], scale=S)
     c2, end = bar(0, -0.9, [(SMALL, "s", "x"), (DIFF, "14", "n")], scale=S)

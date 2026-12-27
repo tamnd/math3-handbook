@@ -6,6 +6,8 @@ is a quarter turn, then two of them make the half turn, and i * i = -1. Method: 
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -142,7 +144,13 @@ def arc(v, a, b, r=0.6, dx=0.0, col="ink!70", text=None, d=0.32, opt="constr"):
 S = 0.62
 
 
-def tikz() -> str:
+ALT = ("Left, (a), a half turn: over a number line one curved arrow, marked times minus 1, goes from 2 to minus 2. "
+       "Right, (b), two quarter turns: with a second axis upwards, one curved arrow marked times i goes from 2 to "
+       "2i, and another marked times i goes from 2i to minus 2.")
+
+
+@figure("s23-plane-opening", alt=ALT)
+def tikz(_canvas) -> str:
     a, b = 2 * (-1), 2 * 1j
     c = b * 1j
     assert a == -2 and b == 2j and c == -2

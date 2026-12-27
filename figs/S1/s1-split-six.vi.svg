@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="175.86pt" height="141.98pt" viewBox="0 0 175.86 141.98">
-<!-- figure s1-split-six from figs/S1/s1-split-six.py; fig:split-six -->
-<metadata id="m3-figure">{"name": "s1-split-six", "source": "figs/S1/s1-split-six.py", "function": "", "labels": ["fig:split-six"], "sha256": "c6b36174e4aaf7b5ddd4c124b7b8569a346e27654384efb12d7e3cb8ae5ec455"}</metadata>
+<!-- figure s1-split-six from figs/S1/s1-split-six.py, function tikz; fig:split-six -->
+<metadata id="m3-figure">{"name": "s1-split-six", "source": "figs/S1/s1-split-six.py", "function": "tikz", "labels": ["fig:split-six"], "sha256": "d6a2de5f844909305919d970f76280bf9912139337e86bdd8536e8764ee8b87a", "alt": "Bảy hàng, mỗi hàng 6 đồ đếm, màu sẫm trước rồi đến màu trắng, bên cạnh mỗi hàng là hai phần: 6 và 0, 5 và 1, 4 và 2, 3 và 3, 2 và 4, 1 và 5, 0 và 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

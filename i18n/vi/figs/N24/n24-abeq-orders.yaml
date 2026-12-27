@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-abeq-orders.py in Vietnamese.
+alt:
+  n24-abeq-orders: "Bốn đường cong xuất phát từ gốc tọa độ với t từ 0 đến 2. Đường ứng với cấp 1 là một đường thẳng. Các đường khác bắt đầu với một tiếp tuyến thẳng đứng rồi cong sang phải, và cấp càng nhỏ thì đường cong tăng càng nhanh lúc đầu. Ở gần t = 1 các đường cắt nhau, và tại t = 2 đường ứng với cấp 1 cao nhất, còn đường ứng với cấp một phần tư thấp nhất."

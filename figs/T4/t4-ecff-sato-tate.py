@@ -40,9 +40,9 @@ assert BINS == [62, 109, 163, 129, 145, 160, 165, 131, 104, 60]
 H = [b / (len(VALS) * 0.2) for b in BINS]
 assert abs(sum(h * 0.2 for h in H) - 1) < 1e-12
 
-ALT = ("Ten bars over the interval from -1 to 1, low at both ends and about 0.6 to 0.7 high in the middle, with a "
-       "smooth half-ellipse curve through them that reaches 2 / pi, about 0.64, at t = 0 and falls to 0 at -1 and "
-       "1. The bars follow the curve closely.")
+ALT = ("Ten bars over the interval from -1 to 1, low at both ends and about 0.5 to 0.7 high in the middle, with a "
+       "smooth half-ellipse curve through them that reaches 2 / pi, about 0.64, at t = 0 and falls to 0 at -1 and 1. "
+       "The bars follow the curve closely.")
 
 
 @figure("t4-ecff-sato-tate", size=(FULL * 0.85, 2.5), aspect="auto", alt=ALT)

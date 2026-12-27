@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.53pt" height="94.01pt" viewBox="0 0 370.53 94.01">
-<!-- figure s11-wor-four-steps from figs/S11/s11-wor-four-steps.py; fig:wor-four-steps -->
-<metadata id="m3-figure">{"name": "s11-wor-four-steps", "source": "figs/S11/s11-wor-four-steps.py", "function": "", "labels": ["fig:wor-four-steps"], "sha256": "93b28128ee9f8c72e4930df76cf39ad9c1e64da9b3d28c2e51b8215316d74638"}</metadata>
+<!-- figure s11-wor-four-steps from figs/S11/s11-wor-four-steps.py, function tikz; fig:wor-four-steps -->
+<metadata id="m3-figure">{"name": "s11-wor-four-steps", "source": "figs/S11/s11-wor-four-steps.py", "function": "tikz", "labels": ["fig:wor-four-steps"], "sha256": "cfd7bfc65314ca3970d9d07c6d0e81e6474aedf1d0e0a9a7d27ba576c7f5cd24", "alt": "Four boxes joined by arrows. (a), name: n shirts. (b), write: 6n plus 15 equals 117. (c), solve: 6n equals 102, n equals 17. (d), check, answer: 17 times 6 plus 15 equals 117, 17 shirts. A dashed arrow marked the story goes from the last box back to the first."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -7,6 +7,8 @@ the same modulus and a zero dot product, and checks that i^4 = 1 maps the house 
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -143,7 +145,14 @@ def arc(v, a, b, r=0.6, dx=0.0, col="ink!70", text=None, d=0.32, opt="constr"):
 S = 0.6
 
 
-def tikz() -> str:
+ALT = ("Left, (a), z and iz: the arrow z equals a plus bi, a to the right and b up, and the arrow iz equals minus "
+       "b plus ai, b to the left and a up, make a right angle at 0. Right, (b), four quarter turns: a small tinted "
+       "house H stands upright, and curved arrows lead counterclockwise about 0 to iH, to minus H upside down, to "
+       "minus iH and back to H.")
+
+
+@figure("s23-plane-turn", alt=ALT)
+def tikz(_canvas) -> str:
     O = (0, 0)
     out = [STYLE]
     z = 3 + 1j

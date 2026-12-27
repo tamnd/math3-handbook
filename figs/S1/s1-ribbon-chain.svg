@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="195.98pt" height="102.56pt" viewBox="0 0 195.98 102.56">
-<!-- figure s1-ribbon-chain from figs/S1/s1-ribbon-chain.py; fig:ribbon-chain -->
-<metadata id="m3-figure">{"name": "s1-ribbon-chain", "source": "figs/S1/s1-ribbon-chain.py", "function": "", "labels": ["fig:ribbon-chain"], "sha256": "187a9053f512731be6527877f0402db1dc678c77d71c5ca38c3bcbf2dc1d3b0d"}</metadata>
+<!-- figure s1-ribbon-chain from figs/S1/s1-ribbon-chain.py, function tikz; fig:ribbon-chain -->
+<metadata id="m3-figure">{"name": "s1-ribbon-chain", "source": "figs/S1/s1-ribbon-chain.py", "function": "tikz", "labels": ["fig:ribbon-chain"], "sha256": "032818239e82ceb67a806a21653b24b801287a8ef86851890443dc2b925b191d", "alt": "Three pairs of ribbons whose left ends stand on one dashed line. (a) A dark ribbon above a shorter middle one. (b) The middle ribbon above a shorter light one. (c) The dark ribbon above the light one, which is much shorter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.64pt" height="199.98pt" viewBox="0 0 364.64 199.98">
 <!-- figure g17-wmet-index from figs/G17/g17-wmet-index.py, function index_two; fig:wmet-index -->
-<metadata id="m3-figure">{"name": "g17-wmet-index", "source": "figs/G17/g17-wmet-index.py", "function": "index_two", "labels": ["fig:wmet-index"], "sha256": "2bef188d3f44c511b3b8d8583485b3b0f9f9deca2f383e0107db4553a732beb4", "alt": "Left: a tree that branches from a centre into crosses that get smaller. The dots change between full and open along each horizontal line and stay the same along each vertical line. Right: two vertices, H full and Ha open. A heavy arrow marked a goes from H to Ha, a thin arrow marked a goes back, and each vertex has a loop marked b."}</metadata>
+<metadata id="m3-figure">{"name": "g17-wmet-index", "source": "figs/G17/g17-wmet-index.py", "function": "index_two", "labels": ["fig:wmet-index"], "sha256": "2bef188d3f44c511b3b8d8583485b3b0f9f9deca2f383e0107db4553a732beb4", "alt": "Bên trái: một cây phân nhánh từ tâm thành các hình chữ thập nhỏ dần. Các chấm lần lượt là đặc và rỗng dọc theo mỗi đường nằm ngang và giữ nguyên loại dọc theo mỗi đường thẳng đứng. Bên phải: hai đỉnh, H đặc và Ha rỗng. Một mũi tên đậm ghi a đi từ H đến Ha, một mũi tên mảnh ghi a đi ngược lại, và mỗi đỉnh có một khuyên ghi b."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

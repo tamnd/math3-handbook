@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.81pt" height="98.85pt" viewBox="0 0 326.81 98.85">
-<!-- figure s1-practice-teen-sums from figs/S1/s1-practice-teen-sums.py; fig:practice-teen-sums -->
-<metadata id="m3-figure">{"name": "s1-practice-teen-sums", "source": "figs/S1/s1-practice-teen-sums.py", "function": "", "labels": ["fig:practice-teen-sums"], "sha256": "ef95b7591bb56fd5f189a807097dd9a8690a02a8d3df6ecbb5c2f01035081015"}</metadata>
+<!-- figure s1-practice-teen-sums from figs/S1/s1-practice-teen-sums.py, function tikz; fig:practice-teen-sums -->
+<metadata id="m3-figure">{"name": "s1-practice-teen-sums", "source": "figs/S1/s1-practice-teen-sums.py", "function": "tikz", "labels": ["fig:practice-teen-sums"], "sha256": "fd682291aa5aa152f2a5fc145fe3e7117e4c37f5471ed18487adfc6ff6d878c5", "alt": "Three pairs of ten frames, dark counters above and white counters below, with the sum to find. (a) 9 dark and 4 white, for 9 plus 4. (b) 7 dark and 6 white, for 7 plus 6. (c) 8 dark and 7 white, for 8 plus 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

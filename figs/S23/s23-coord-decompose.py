@@ -5,6 +5,8 @@ Cramer's rule here); the script checks a = 1, b = 2 and that the path of arrows 
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -111,7 +113,12 @@ V = (3, -1)
 W = (7, 0)
 
 
-def tikz() -> str:
+ALT = ("A grid with a path of three arrows from O: u goes 1 right and 2 up, then v goes 3 right and 1 down, twice. "
+       "The path ends at the end of the arrow w, which goes 7 to the right from O.")
+
+
+@figure("s23-coord-decompose", alt=ALT)
+def tikz(_canvas) -> str:
     det = U[0] * V[1] - U[1] * V[0]
     a = (W[0] * V[1] - W[1] * V[0]) / det
     b = (U[0] * W[1] - U[1] * W[0]) / det

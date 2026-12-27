@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.31pt" height="154.94pt" viewBox="0 0 374.31 154.94">
 <!-- figure p8-sgv-degrees from figs/P8/p8-sgv-degrees.py, function graph_degrees; fig:sgv-degrees -->
-<metadata id="m3-figure">{"name": "p8-sgv-degrees", "source": "figs/P8/p8-sgv-degrees.py", "function": "graph_degrees", "labels": ["fig:sgv-degrees"], "sha256": "b8e59bc2f4f168323db4021bea21e96180f10e668daacddd8e5d31ccf6b7912a", "alt": "Two panels with 1,000 dots each, one for each vertex, at the height of its degree divided by the mean. (a) The dots form a narrow band around 1. (b) The dots lie on horizontal rows from 0 to more than 2."}</metadata>
+<metadata id="m3-figure">{"name": "p8-sgv-degrees", "source": "figs/P8/p8-sgv-degrees.py", "function": "graph_degrees", "labels": ["fig:sgv-degrees"], "sha256": "b8e59bc2f4f168323db4021bea21e96180f10e668daacddd8e5d31ccf6b7912a", "alt": "Hai phần, mỗi phần có 1000 chấm, mỗi đỉnh một chấm, ở độ cao bằng bậc của đỉnh chia cho kỳ vọng. (a) Các chấm tạo thành một dải hẹp quanh 1. (b) Các chấm nằm trên những hàng ngang từ 0 đến hơn 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

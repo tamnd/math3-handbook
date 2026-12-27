@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-ccth-speed.py in Vietnamese.
+alt:
+  p5-ccth-speed: "Đồ thị có độ dài n từ 100 đến 100000 trên trục hoành theo thang lôgarit và tốc độ từ 0 đến 0.5 trên trục tung. Mười điểm đi lên từ 0.17 tại 100 đến 0.49 tại 100000. Một đường cong chạy hơi cao hơn các điểm và tiến lại gần chúng. Một đường nét đứt tại 0.5 đánh dấu dung lượng."

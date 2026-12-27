@@ -121,7 +121,7 @@ Equality holds exactly when $\lVert \mathbf{r} \rVert = 0$, that is, when $\math
 The two cases of the Cauchy-Schwarz inequality for $\mathbf{u} = (3, 1)$. In (a) $\mathbf{v}$ is off the line of $\mathbf{u}$, and the projection $\mathbf{p}$ (the tinted segment) is shorter than $\mathbf{v}$: the inequality is strict. In (b) $\mathbf{v}$ lies on the line of $\mathbf{u}$, so $\mathbf{p} = \mathbf{v}$ and equality holds.
 :::
 
-Lean checks this theorem in the library math3-lean, and the box below shows the statement that it checks. This is the first such box of the volume. The appendix "How to read Lean" explains how to read it; you can skip each box without loss for the rest of the text.
+Lean checks this theorem in the library math3-lean, and the box below shows the statement that it checks. F1, Section 1.6 explains the parts of such a statement, and F1, Section 2.6 explains the sign ∃; you can skip each box without loss for the rest of the text.
 
 ::: lean thm:cauchy-schwarz
 :::

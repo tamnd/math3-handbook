@@ -38,7 +38,7 @@ Each chapter has the same parts.
 1. A figure and a problem that the chapter solves.
 2. Goals: what you can do after the chapter.
 3. Prerequisites: the chapters of this book, of N3 and of F3 that the chapter uses.
-4. The sections. Each section starts with a small example that you can check by hand: a topology on three points, a subset of the plane, a square with its edges glued. Then it gives definitions, theorems with full proofs, and more examples. A box with the name "Pitfall" names an error that is easy to make.
+4. The sections. Each section starts with a small example that you can check by hand: a topology on three points, a subset of the plane, a square with its edges glued. Then it gives definitions, theorems with full proofs, and more examples. A box with the name "Pitfall" names an error that is easy to make. A box with the name "In Lean" gives the Lean name of the statement above it and the statement as Lean reads it, and you can skip it. Lean is a computer program that checks every step of a proof, and F1 teaches how to read it, from Section 1.6 on.
 5. Algorithms. Some sections give an algorithm, with a program in the language Go. The programs are in the folder `examples/G1` of the source of the book, with tests that check them. They list all the topologies on a finite set, find the orbit of a set under closure and complement, sort finite spaces by the separation axioms, and compute a Urysohn function on a grid.
 6. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 7. Notes: the history of the ideas, where they go in later mathematics, and other books.

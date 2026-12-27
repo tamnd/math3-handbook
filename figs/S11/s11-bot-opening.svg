@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="203.01pt" height="115.92pt" viewBox="0 0 203.01 115.92">
-<!-- figure s11-bot-opening from figs/S11/s11-bot-opening.py; fig:bot-opening -->
-<metadata id="m3-figure">{"name": "s11-bot-opening", "source": "figs/S11/s11-bot-opening.py", "function": "", "labels": ["fig:bot-opening"], "sha256": "aba3ada11fa9f45f2b41e4eacba9f4369ef49118e5548d967ff3ed4d3201321b"}</metadata>
+<!-- figure s11-bot-opening from figs/S11/s11-bot-opening.py, function tikz; fig:bot-opening -->
+<metadata id="m3-figure">{"name": "s11-bot-opening", "source": "figs/S11/s11-bot-opening.py", "function": "tikz", "labels": ["fig:bot-opening"], "sha256": "53d2e8d3e3ccdf18e60d0f972a7beed637f51024ef199f6e85292f7a03513c3d", "alt": "A level balance. The left pan holds 3 bags x and 4 marbles, drawn as small squares, and is labelled 3x plus 4. The right pan holds 1 bag x and 10 marbles and is labelled x plus 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

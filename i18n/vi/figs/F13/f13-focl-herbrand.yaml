@@ -1,0 +1,6 @@
+# The labels of figs/F13/f13-focl-herbrand.py in Vietnamese.
+'$\exists,\ \text{term } c$': '$\exists,\ \text{với } c$'
+'$\exists,\ \text{term } f(c)$': '$\exists,\ \text{với } f(c)$'
+'$\mathrm{ax}$': '$\mathrm{ax}$'
+alt:
+  f13-focl-herbrand: "Bên trái: một phép suy dẫn của D có một nhánh. Từ cuối đi lên: D, nhờ một bước cho “tồn tại” với hạng thức c; “D, không P(c) hoặc P(f(c))”, nhờ một bước cho “hoặc”; “D, P(f(c))”, nhờ một bước cho “tồn tại” với hạng thức f(c); “D, P(f(c)), không P(f(c)) hoặc P(f(f(c)))”, nhờ một bước cho “hoặc”; và tiên đề “D, P(f(c)), không P(f(c))”. Hai hạng thức được đánh dấu. Bên phải: các mũi tên dẫn từ hai bước cho “tồn tại” đến các trường hợp riêng “P(c) kéo theo P(f(c))” và “P(f(c)) kéo theo P(f(f(c)))”, được nối với nhau bằng “hoặc”."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="253.16pt" height="103.48pt" viewBox="0 0 253.16 103.48">
-<!-- figure s23-line-angle from figs/S23/s23-line-angle.py; fig:line-angle -->
-<metadata id="m3-figure">{"name": "s23-line-angle", "source": "figs/S23/s23-line-angle.py", "function": "", "labels": ["fig:line-angle"], "sha256": "da1c02853b1eee26dbe3aebd9f346952cd7395de059890683d1cf47807a06577"}</metadata>
+<!-- figure s23-line-angle from figs/S23/s23-line-angle.py, function tikz; fig:line-angle -->
+<metadata id="m3-figure">{"name": "s23-line-angle", "source": "figs/S23/s23-line-angle.py", "function": "tikz", "labels": ["fig:line-angle"], "sha256": "b5a4e70d43d16e46b93abb1d050417cb11c2ecab7da11cebde987d1fd4d33608", "alt": "Cùng hai đường thẳng cắt nhau, vẽ hai lần. Bên trái, (a), d và e: mũi tên d chỉ sang phải, mũi tên e chỉ lên về bên trái, và góc giữa chúng là 105.3 độ. Bên phải, (b), d và âm e: mũi tên âm e chỉ xuống về bên phải dọc theo cùng đường thẳng, và góc giữa nó và d là 74.7 độ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

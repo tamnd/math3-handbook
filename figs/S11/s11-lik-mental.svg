@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="137.08pt" height="52.3pt" viewBox="0 0 137.08 52.3">
-<!-- figure s11-lik-mental from figs/S11/s11-lik-mental.py; fig:lik-mental -->
-<metadata id="m3-figure">{"name": "s11-lik-mental", "source": "figs/S11/s11-lik-mental.py", "function": "", "labels": ["fig:lik-mental"], "sha256": "dcb8a9a37a1ba9cbf08b0ebc40c7af17afccc30bf3ed5e40773f1ad4cc54882e"}</metadata>
+<!-- figure s11-lik-mental from figs/S11/s11-lik-mental.py, function tikz; fig:lik-mental -->
+<metadata id="m3-figure">{"name": "s11-lik-mental", "source": "figs/S11/s11-lik-mental.py", "function": "tikz", "labels": ["fig:lik-mental"], "sha256": "9f960bfd5d73dfe6e74d7dea997214457dc6b5c08eca13e63ac73133560a6420", "alt": "A long rectangle of height 6 and width 47, cut into two parts. The left part has width 40 and area 240, and the right part has width 7 and area 42."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

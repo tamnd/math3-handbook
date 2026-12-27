@@ -6,6 +6,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 ONE = ["3 + 4", "7 + 2", "9"]
 TWO = [["3 + 4", "7"], ["7 + 2", "9"]]
 STEP = 1.8
@@ -29,7 +31,13 @@ def chain(x0, parts):
     return out, verdicts
 
 
-def tikz() -> str:
+ALT = ("Left, (a), one line: 3 plus 4, equals, 7 plus 2, equals, 9. Under it stand the values 7, 9 and 9; under "
+       "the first equals sign is the word false, under the second the word true. Right, (b), two lines: 3 plus 4 "
+       "equals 7, and 7 plus 2 equals 9, with the word true under each equals sign.")
+
+
+@figure("s11-bal-equals-chain", alt=ALT)
+def tikz(_canvas) -> str:
     a, va = chain(0, ONE)
     assert va == [False, True]
     b1, vb1 = chain(0, TWO[0])

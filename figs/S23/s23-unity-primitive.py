@@ -8,6 +8,8 @@ script checks that w^m is primitive exactly when gcd(m, 12) = 1, by testing (w^m
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -88,7 +90,14 @@ SHIFT = 3.55
 N = 12
 
 
-def tikz() -> str:
+ALT = ("Three circles with twelve points at equal distances. (a), primitive, filled: omega and its powers 5, 7 and "
+       "11 are filled dots, the other eight are open. (b), powers of omega to the power 5: the path visits all "
+       "twelve points and draws a star. (c), powers of omega to the power 4: the path visits only three points and "
+       "draws a triangle.")
+
+
+@figure("s23-unity-primitive", alt=ALT)
+def tikz(_canvas) -> str:
     w = cmath.exp(2j * math.pi / N)
     pts = [w ** k for k in range(N)]
 

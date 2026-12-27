@@ -1,3 +1,5 @@
 # The labels of figs/N12/n12-spub-opening.py in Vietnamese.
 '(a)~the symbol $4\pi^2\xi^2$': '(a)~nhân tử $4\pi^2\xi^2$'
 '(b)~the multiplier of $E(\Omega)$': '(b)~nhân tử của $E(\Omega)$'
+alt:
+  n12-spub-opening: 'Hai phần. Bên trái: parabol 4 pi^2 xi^2 theo xi từ -1.6 đến 1.6. Khoảng từ 20 đến 60 được đánh dấu trên trục đứng; các đường nét đứt từ hai đầu của nó gặp parabol rồi hạ xuống trục xi, ở đó hai khoảng tô màu, từ khoảng 0.71 đến 1.23 và từ -1.23 đến -0.71, tạo thành nghịch ảnh. Bên phải: hàm chỉ thị của nghịch ảnh đó, bằng 1 trên hai khoảng này và bằng 0 ở nơi khác.'

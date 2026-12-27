@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="152.9pt" height="196.67pt" viewBox="0 0 152.9 196.67">
-<!-- figure s23-space-plane-distance from figs/S23/s23-space-plane-distance.py; fig:space-plane-distance -->
-<metadata id="m3-figure">{"name": "s23-space-plane-distance", "source": "figs/S23/s23-space-plane-distance.py", "function": "", "labels": ["fig:space-plane-distance"], "sha256": "7e0ed771d29d78c3d11e28dfbde1ac988e343f9265a125efc61d7ae482758367"}</metadata>
+<!-- figure s23-space-plane-distance from figs/S23/s23-space-plane-distance.py, function tikz; fig:space-plane-distance -->
+<metadata id="m3-figure">{"name": "s23-space-plane-distance", "source": "figs/S23/s23-space-plane-distance.py", "function": "tikz", "labels": ["fig:space-plane-distance"], "sha256": "e0a3eaddb39d0789e5db64c01e28c3619b9264d6cc66855135fa6a211e4e509f", "alt": "A tinted slanted plane and a point P in front of it. A segment of length 3 goes from P to the point F in the plane and meets the plane there at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

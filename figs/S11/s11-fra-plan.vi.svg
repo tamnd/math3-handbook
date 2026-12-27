@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.13pt" height="169.68pt" viewBox="0 0 258.13 169.68">
-<!-- figure s11-fra-plan from figs/S11/s11-fra-plan.py; fig:fra-plan -->
-<metadata id="m3-figure">{"name": "s11-fra-plan", "source": "figs/S11/s11-fra-plan.py", "function": "", "labels": ["fig:fra-plan"], "sha256": "eacd0756e67f79f66a55e41986d5d31dfcaa665d3d69177d98faf0c9bbbc0f49"}</metadata>
+<!-- figure s11-fra-plan from figs/S11/s11-fra-plan.py, function tikz; fig:fra-plan -->
+<metadata id="m3-figure">{"name": "s11-fra-plan", "source": "figs/S11/s11-fra-plan.py", "function": "tikz", "labels": ["fig:fra-plan"], "sha256": "9d9d7e1d32761d63fcda3f81f55a20ea0ab8b8e47ecb14cff29e14b7bfffe716", "alt": "Một chuỗi sáu khung từ trên xuống dưới: 1 khử mẫu, 2 phá ngoặc, 3 thu gọn, 4 chuyển vế, 5 chia, và 6 thử lại trong khung nét đứt. Bên cạnh chuỗi là một ví dụ. Ví dụ bắt đầu bằng x trừ 1 phần 2, trừ x trừ 3 phần 3, bằng 2 trừ x phần 6; các dòng sau dẫn đến 2x bằng 9, x bằng 9 phần 2, và bước thử lại 5 phần 4 bằng 5 phần 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

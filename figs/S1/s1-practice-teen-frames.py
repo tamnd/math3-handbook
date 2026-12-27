@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 NUMS = [12, 15, 17, 19, 20]
@@ -15,7 +17,12 @@ CELL = 0.44
 PITCH = 2.7
 
 
-def tikz() -> str:
+ALT = ("Five pairs of ten frames. In each pair the top frame is full. The bottom frame holds (a) 2 counters, (b) 5 "
+       "counters, (c) 7 counters, (d) 9 counters, (e) 10 counters.")
+
+
+@figure("s1-practice-teen-frames", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     for k, n in enumerate(NUMS):
         x = k * PITCH

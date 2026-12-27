@@ -1,0 +1,5 @@
+title: Differential entropy and the Gaussian channel
+budget: 34
+concepts: [differential-entropy, gaussian-channel, power-constraint, signal-to-noise-ratio, entropy-power-inequality]
+figures: [p5-gchn-channel, p5-gchn-quantization, p5-gchn-densities, p5-gchn-maximum, p5-gchn-capacity, p5-gchn-spheres, p5-gchn-constellation, p5-gchn-water, p5-gchn-band]
+sources: [coverthomas2006, polyanskiywu2025, shannon1948, shannon1949b, hartley1928, stam1959, blachman1965, rioul2011, polyanskiy2010, polyanskiy2010b, mathlib2026]

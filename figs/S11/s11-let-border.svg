@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="81.02pt" height="100.06pt" viewBox="0 0 81.02 100.06">
-<!-- figure s11-let-border from figs/S11/s11-let-border.py; fig:let-border -->
-<metadata id="m3-figure">{"name": "s11-let-border", "source": "figs/S11/s11-let-border.py", "function": "", "labels": ["fig:let-border"], "sha256": "5db0a1fbdc8fdb2c496b14a6c172d30d52630315051bf96cb6a0b6ebdf47e621"}</metadata>
+<!-- figure s11-let-border from figs/S11/s11-let-border.py, function tikz; fig:let-border -->
+<metadata id="m3-figure">{"name": "s11-let-border", "source": "figs/S11/s11-let-border.py", "function": "tikz", "labels": ["fig:let-border"], "sha256": "bb97dbaed4e6d54ea34a9fe970daca9ddf9bc450835bee74fc2ed725ff062fac", "alt": "A square pond with a border of grey square tiles, 6 tiles along each side counted with the corners. The side of the pond is as long as 4 tiles and is marked n equals 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

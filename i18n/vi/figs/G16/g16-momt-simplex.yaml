@@ -1,0 +1,3 @@
+# The labels of figs/G16/g16-momt-simplex.py in Vietnamese.
+alt:
+  g16-momt-simplex: "Một tam giác tô nền có góc vuông ở phía dưới bên trái. Các đỉnh của nó được ghi các điểm [1:0:0] ở góc vuông, [0:1:0] ở bên phải và [0:0:1] ở trên cùng, và các cạnh của nó được ghi z 1 = 0, z 2 = 0 và z 0 = 0. Một chấm ở bên trong có nhãn T 2, và một chấm trên cạnh dài có nhãn S 1."

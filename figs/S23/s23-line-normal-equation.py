@@ -5,6 +5,8 @@ the point (2, 1.5) of the line at a third of their length. Method: the intercept
 equation, and the script checks n . d = 0 and that (2, 1.5) is on the line.
 """
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -43,7 +45,13 @@ N, D, M = (3.0, 4.0), (-4.0, 3.0), (2.0, 1.5)
 S = 0.9
 
 
-def tikz() -> str:
+ALT = ("Axes with the line 3x plus 4y equals 12 from (0, 3) down to (4, 0). At the point (2, 1.5) of the line two "
+       "arrows start: d along the line, up to the left, and the coloured arrow n at a right angle to the line, up "
+       "to the right.")
+
+
+@figure("s23-line-normal-equation", alt=ALT)
+def tikz(_canvas) -> str:
     X, Y = (4.0, 0.0), (0.0, 3.0)
     for p in (X, Y, M):
         assert dot(N, p) == 12

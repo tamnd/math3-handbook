@@ -4,10 +4,18 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 LO, HI, U = -4, 6, 0.6
 
 
-def tikz() -> str:
+ALT = ("Two number lines from minus 4 to 6. The upper one, for x plus 1 equals 4, has one dot at 3. An arrow "
+       "marked times 0 goes down to the lower one, for 0 times the bracket x plus 1 equals 0 times 4, where the "
+       "whole line is marked.")
+
+
+@figure("s11-how-zero", alt=ALT)
+def tikz(_canvas) -> str:
     sol = [x for x in range(LO, HI + 1) if x + 1 == 4]
     assert sol == [3]
     out = numberline(LO, HI, 0, U)

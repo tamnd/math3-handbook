@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.55pt" height="114.28pt" viewBox="0 0 278.55 114.28">
-<!-- figure s23-polar-argument from figs/S23/s23-polar-argument.py; fig:polar-argument -->
-<metadata id="m3-figure">{"name": "s23-polar-argument", "source": "figs/S23/s23-polar-argument.py", "function": "", "labels": ["fig:polar-argument"], "sha256": "d73c9f37ffeef7128aca59feca5dd1380a96c55dc396401fd932164f2b57a74d"}</metadata>
+<!-- figure s23-polar-argument from figs/S23/s23-polar-argument.py, function tikz; fig:polar-argument -->
+<metadata id="m3-figure">{"name": "s23-polar-argument", "source": "figs/S23/s23-polar-argument.py", "function": "tikz", "labels": ["fig:polar-argument"], "sha256": "4ea4a39cc4bccb119995d4ddc0530f0700e8439912fd1c2de7f2b833c0b9f5e6", "alt": "Three panels with the same arrow to a point z on a dashed circle, up to the left. (a), theta equals 2 pi over 3: the turn goes straight to z, counterclockwise. (b), theta equals 2 pi over 3 plus 2 pi: the turn goes once more around 0 before it stops at z. (c), theta equals minus 4 pi over 3: the turn goes clockwise to z."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="242.49pt" height="128.78pt" viewBox="0 0 242.49 128.78">
-<!-- figure s23-river-opening from figs/S23/s23-river-opening.py; fig:river-opening -->
-<metadata id="m3-figure">{"name": "s23-river-opening", "source": "figs/S23/s23-river-opening.py", "function": "", "labels": ["fig:river-opening"], "sha256": "41b0c3dd23865c40f29df64b3f7a8305b6d33c8005c3c4c8471a81092b160d1e"}</metadata>
+<!-- figure s23-river-opening from figs/S23/s23-river-opening.py, function tikz; fig:river-opening -->
+<metadata id="m3-figure">{"name": "s23-river-opening", "source": "figs/S23/s23-river-opening.py", "function": "tikz", "labels": ["fig:river-opening"], "sha256": "52003779f4f28153e45f50d28fd98cd046acca9cd99a309201ff7a523a450ac3", "alt": "A river between two level banks; small arrows show that the water flows to the right. From the point P on the lower bank an arrow 4 goes straight across. A dashed arrow 3 goes on along the upper bank to the point Q. The coloured arrow from P to Q has the length 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

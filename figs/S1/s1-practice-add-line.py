@@ -8,13 +8,20 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 SUMS = [(3, 4), (6, 2)]
 STEP = 1.1
 
 
-def tikz() -> str:
+ALT = ("Two number lines from 0 to 10. Top, (a): a dot at 3 and four jumps of one step to the right. Bottom, (b): "
+       "a dot at 6 and two jumps of one step to the right.")
+
+
+@figure("s1-practice-add-line", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     for i, (a, b) in enumerate(SUMS):
         y = -i * 2.3

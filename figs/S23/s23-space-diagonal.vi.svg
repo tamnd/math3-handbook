@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="261.68pt" height="107.05pt" viewBox="0 0 261.68 107.05">
-<!-- figure s23-space-diagonal from figs/S23/s23-space-diagonal.py; fig:space-diagonal -->
-<metadata id="m3-figure">{"name": "s23-space-diagonal", "source": "figs/S23/s23-space-diagonal.py", "function": "", "labels": ["fig:space-diagonal"], "sha256": "935980a79b5aca7f34f1f9749510862f6412c7ac37b5cd5aecbefa0c8ac846d4"}</metadata>
+<!-- figure s23-space-diagonal from figs/S23/s23-space-diagonal.py, function tikz; fig:space-diagonal -->
+<metadata id="m3-figure">{"name": "s23-space-diagonal", "source": "figs/S23/s23-space-diagonal.py", "function": "tikz", "labels": ["fig:space-diagonal"], "sha256": "15dbd2897e7e907e4b2cab4423c813652194896233612c98fb9b08508de3cfef", "alt": "Cùng một hình hộp vẽ hai lần. Bên trái, (a), trên sàn: một tam giác vuông tô màu trên sàn có các cạnh 3 và 4, và cạnh dài nhất từ O đến Q là 5. Bên phải, (b), dựng đứng: một tam giác vuông tô màu đứng trên OQ bằng 5 với cạnh thẳng đứng QP bằng 2, và cạnh dài nhất từ O đến P là căn bậc hai của 29."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

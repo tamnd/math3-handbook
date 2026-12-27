@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="185.1pt" height="98.69pt" viewBox="0 0 185.1 98.69">
-<!-- figure s23-arrows-grid from figs/S23/s23-arrows-grid.py; fig:arrows-grid -->
-<metadata id="m3-figure">{"name": "s23-arrows-grid", "source": "figs/S23/s23-arrows-grid.py", "function": "", "labels": ["fig:arrows-grid"], "sha256": "281849385eb4beaf583a6cb78bcc19e933b3914bf44704490566bf89958aaace"}</metadata>
+<!-- figure s23-arrows-grid from figs/S23/s23-arrows-grid.py, function tikz; fig:arrows-grid -->
+<metadata id="m3-figure">{"name": "s23-arrows-grid", "source": "figs/S23/s23-arrows-grid.py", "function": "tikz", "labels": ["fig:arrows-grid"], "sha256": "9da04f328c812505443fd6c903cfe6b62b25f47a11c6f46488e13a63e6ebe6a2", "alt": "A grid of dots with four arrows. The coloured arrows from A to B and from C to D both go 3 right and 2 up. The arrow from E to F goes 2 right and 3 up. The arrow from G to H goes 3 left and 2 down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

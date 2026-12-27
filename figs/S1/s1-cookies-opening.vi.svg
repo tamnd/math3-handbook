@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.32pt" height="92.28pt" viewBox="0 0 367.32 92.28">
-<!-- figure s1-cookies-opening from figs/S1/s1-cookies-opening.py; fig:cookies-opening -->
-<metadata id="m3-figure">{"name": "s1-cookies-opening", "source": "figs/S1/s1-cookies-opening.py", "function": "", "labels": ["fig:cookies-opening"], "sha256": "3902130efb22a78d6e6bf023782b033e6c6d9d5d8028a1a14cc1ea4bfecaf280"}</metadata>
+<!-- figure s1-cookies-opening from figs/S1/s1-cookies-opening.py, function tikz; fig:cookies-opening -->
+<metadata id="m3-figure">{"name": "s1-cookies-opening", "source": "figs/S1/s1-cookies-opening.py", "function": "tikz", "labels": ["fig:cookies-opening"], "sha256": "65f4b8c071de7dec837469f78d438232dc1c751f2405bb3e0c132d0ea1076e8b", "alt": "Đĩa của Lan có 5 chiếc bánh quy và 3 chỗ trống vẽ bằng nét đứt. Một mũi tên dẫn từ đĩa đó sang đĩa của Ben, trên đĩa có 3 chiếc bánh quy."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

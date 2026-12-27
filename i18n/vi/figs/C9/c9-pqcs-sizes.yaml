@@ -15,4 +15,4 @@
 'SLH-DSA-128f': 'SLH-DSA-128f'
 'SLH-DSA-256f': 'SLH-DSA-256f'
 alt:
-  c9-pqcs-sizes: "Hai nhóm thanh nằm ngang trên một thang lôgarit của số byte, từ 10 đến 100000. Mỗi lược đồ có hai thanh: một thanh nhạt cho khóa công khai và một thanh đậm cho bản mã hoặc chữ ký. Trong nhóm trao đổi khóa, X25519 có 32 byte cho mỗi chiều và ML-KEM có khoảng 800 đến 1600 byte. Trong nhóm chữ ký, Ed25519 và RSA-3072 ở dưới 400 byte, ML-DSA có khóa công khai từ 1312 đến 2592 byte và chữ ký từ 2420 đến 4627 byte, và SLH-DSA có khóa công khai 32 hoặc 64 byte và chữ ký từ 7856 đến 49856 byte."
+  c9-pqcs-sizes: "Hai nhóm thanh nằm ngang trên một thang lôgarit của số byte, từ 10 đến 100000. Mỗi lược đồ có hai thanh: một thanh nhạt cho giá trị công khai hoặc khóa công khai và một thanh đậm cho giá trị trả lời hoặc chữ ký. Trong nhóm trao đổi khóa, X25519 có 32 byte cho mỗi chiều, còn ML-KEM có giá trị công khai từ 800 đến 1568 byte và giá trị trả lời từ 768 đến 1568 byte. Trong nhóm chữ ký, Ed25519 và RSA-3072 ở dưới 400 byte, ML-DSA có khóa công khai từ 1312 đến 2592 byte và chữ ký từ 2420 đến 4627 byte, và SLH-DSA có khóa công khai 32 hoặc 64 byte và chữ ký từ 7856 đến 49856 byte."

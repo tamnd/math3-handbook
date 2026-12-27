@@ -1,0 +1,3 @@
+# The labels of figs/C7/c7-mpol-odd-cut.py in Vietnamese. The figure has only math labels.
+alt:
+  c7-mpol-odd-cut: 'Hai hình với các đỉnh từ 0 đến 5: một tam giác 1, 0, 2 ở bên trái và một tam giác 5, 3, 4 ở bên phải. Hình bên trái: các cạnh có các nhãn 01: 8, 02: 1, 12: 2, 03: 1, 24: 7, 34: 1, 35: 8, 45: 2, và một đường thẳng đứng nét đứt cắt 03 và 24. Hình bên phải: một đường đi 0, 1, 2, 4, 5, 3 với các nhãn 10, 4, 8, 4, 10. Các cạnh 01, 24 và 35 vẽ nét liền, các cạnh 12 và 45 vẽ nét chấm.'

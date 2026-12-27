@@ -1,0 +1,14 @@
+key: buchholz1997
+type: incollection
+authors: [Wilfried Buchholz]
+title: "Explaining Gentzen's consistency proof within infinitary proof theory"
+booktitle: Computational Logic and Proof Theory
+editors: [Georg Gottlob, Alexander Leitsch, Daniele Mundici]
+series: Lecture Notes in Computer Science
+volume: 1289
+publisher: Springer
+year: 1997
+pages: 4-17
+doi: 10.1007/3-540-63385-5_29
+open: false
+note: Shows that the reductions of Gentzen's second consistency proof are the cut elimination for infinite derivations with the omega-rule, read through finite names of these derivations.

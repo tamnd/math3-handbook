@@ -5,10 +5,17 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 XS = [0, 1, 2, 3, 4, 5, 6]
 
 
-def tikz() -> str:
+ALT = ("A table for x from 0 to 6 with two rows. In the row x equals 3 only the cell under 3 is tinted and says "
+       "true, and the others say false. In the row 0x equals 0 every cell is tinted and says true.")
+
+
+@figure("s11-bal-times-zero", alt=ALT)
+def tikz(_canvas) -> str:
     a = [x == 3 for x in XS]
     b = [0 * x == 0 * 3 for x in XS]
     assert sum(a) == 1 and all(b)

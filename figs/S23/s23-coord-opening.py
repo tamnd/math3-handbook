@@ -5,6 +5,8 @@ Method: Q = P + (4, 3), R = Q + (2, -2); the script checks that R - P = (6, 1).
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -111,7 +113,12 @@ U = (4, 3)
 V = (2, -2)
 
 
-def tikz() -> str:
+ALT = ("Three points P, Q and R on a grid. An arrow (4, 3) goes from P up to Q, and an arrow (2, minus 2) goes "
+       "from Q down to R. A coloured arrow (6, 1) goes straight from P to R.")
+
+
+@figure("s23-coord-opening", alt=ALT)
+def tikz(_canvas) -> str:
     Q = add(P0, U)
     R = add(Q, V)
     assert sub(R, P0) == (6, 1)

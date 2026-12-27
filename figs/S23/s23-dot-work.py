@@ -6,6 +6,8 @@ against |F| cos(theta) and checks that the rest is perpendicular to d.
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -117,7 +119,13 @@ def box(dx):
             rf"\draw[constr, draw=ink] {P((-0.5, 0), dx)} -- {P((5.3, 0), dx)};"]
 
 
-def tikz() -> str:
+ALT = ("Three panels with a box on the ground, a force arrow F and an arrow d to the right. (a), along the move: F "
+       "has the direction of d. (b), at an angle: F rises at the angle theta to d. (c), the part along d: below F "
+       "a coloured arrow along d is marked with the length of F times cosine theta.")
+
+
+@figure("s23-dot-work", alt=ALT)
+def tikz(_canvas) -> str:
     A = (1, 0.5)
     D = (4, 0)
     out = [STYLE]

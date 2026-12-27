@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="197.39pt" height="189.25pt" viewBox="0 0 197.39 189.25">
-<!-- figure s11-und-machine from figs/S11/s11-und-machine.py; fig:und-machine -->
-<metadata id="m3-figure">{"name": "s11-und-machine", "source": "figs/S11/s11-und-machine.py", "function": "", "labels": ["fig:und-machine"], "sha256": "63d362b4d2c453997d8d1735b72692ede77f4d8db06a24b58a113c0f3823662a"}</metadata>
+<!-- figure s11-und-machine from figs/S11/s11-und-machine.py, function tikz; fig:und-machine -->
+<metadata id="m3-figure">{"name": "s11-und-machine", "source": "figs/S11/s11-und-machine.py", "function": "tikz", "labels": ["fig:und-machine"], "sha256": "fca9714e169f6e0cff4307974995d9c53c1241b5d5c72c3d40555a34baec3039", "alt": "(a), đi tới: x vào máy nhân 3, rồi 3x vào máy cộng 5, và 20 đi ra. (b), đi lùi, từ phải sang trái: 20 vào máy trừ 5, rồi 15 vào máy chia cho 3, và 5 đi ra. (c), cách làm: x bằng ngoặc 20 trừ 5, chia cho 3, bằng 15 chia cho 3 bằng 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

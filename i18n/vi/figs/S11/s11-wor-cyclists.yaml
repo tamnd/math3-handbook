@@ -1,3 +1,5 @@
 # The labels of figs/S11/s11-wor-cyclists.py in Vietnamese.
 '$A$, $18$ km/h': '$A$, $18$ km/h'
 '$B$, $12$ km/h': '$B$, $12$ km/h'
+alt:
+  s11-wor-cyclists: 'Ba trục số từ 0 đến 60 km, với dấu tròn cho A, 18 km/h, và dấu vuông cho B, 12 km/h. (a), t bằng 0: A ở 0 và B ở 60, cách nhau 60 km. (b), t bằng 1: A ở 18 và B ở 48, cách nhau 30 km. (c), t bằng 2: cả hai ở 36.'

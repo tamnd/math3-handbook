@@ -2,3 +2,5 @@
 classical: cổ điển
 modified: cải biên
 Householder: Householder
+alt:
+  a1-loss-of-orthogonality: 'Một đồ thị trên thang lũy thừa của 10 của độ mất trực giao theo cỡ n của ma trận Hilbert, từ 2 đến 12. Gram-Schmidt cổ điển đi lên nhanh nhất và đạt khoảng 1 tại n = 7. Gram-Schmidt cải biên đi lên chậm hơn. Householder nằm ngang ở gần 10 mũ -15.'

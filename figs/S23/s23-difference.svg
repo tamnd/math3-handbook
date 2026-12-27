@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="127.17pt" height="92.71pt" viewBox="0 0 127.17 92.71">
-<!-- figure s23-difference from figs/S23/s23-difference.py; fig:difference -->
-<metadata id="m3-figure">{"name": "s23-difference", "source": "figs/S23/s23-difference.py", "function": "", "labels": ["fig:difference"], "sha256": "3c86449a2049b9bec2a1740ea31608de19fa664527aecb20fd19d84e46acb9fd"}</metadata>
+<!-- figure s23-difference from figs/S23/s23-difference.py, function tikz; fig:difference -->
+<metadata id="m3-figure">{"name": "s23-difference", "source": "figs/S23/s23-difference.py", "function": "tikz", "labels": ["fig:difference"], "sha256": "7adff73ac78bbda07ea721d9998a2fb42be8bebd6280750cfff00a1b1187ec10", "alt": "Two arrows from the point O: u ends at A and v ends at B. A coloured arrow from B to A is marked u minus v."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

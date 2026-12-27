@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.27pt" height="133.44pt" viewBox="0 0 377.27 133.44">
 <!-- figure n12-spub-opening from figs/N12/n12-spub-opening.py, function opening; fig:spub-opening -->
-<metadata id="m3-figure">{"name": "n12-spub-opening", "source": "figs/N12/n12-spub-opening.py", "function": "opening", "labels": ["fig:spub-opening"], "sha256": "a2f0fa7d24f87a393d817d6c5de90fb9d6a9ca26af0ea4c6ba1e981aa27fb3b3", "alt": "Two panels. Left: the parabola 4 pi^2 xi^2 over xi from -1.6 to 1.6. The interval from 20 to 60 is marked on the vertical axis; dashed lines from its ends meet the parabola and drop to the xi axis, where two shaded intervals, from about 0.71 to 1.23 and from -1.23 to -0.71, form the preimage. Right: the indicator of that preimage, a function equal to 1 on the two intervals and 0 elsewhere."}</metadata>
+<metadata id="m3-figure">{"name": "n12-spub-opening", "source": "figs/N12/n12-spub-opening.py", "function": "opening", "labels": ["fig:spub-opening"], "sha256": "a2f0fa7d24f87a393d817d6c5de90fb9d6a9ca26af0ea4c6ba1e981aa27fb3b3", "alt": "Hai phần. Bên trái: parabol 4 pi^2 xi^2 theo xi từ -1.6 đến 1.6. Khoảng từ 20 đến 60 được đánh dấu trên trục đứng; các đường nét đứt từ hai đầu của nó gặp parabol rồi hạ xuống trục xi, ở đó hai khoảng tô màu, từ khoảng 0.71 đến 1.23 và từ -1.23 đến -0.71, tạo thành nghịch ảnh. Bên phải: hàm chỉ thị của nghịch ảnh đó, bằng 1 trên hai khoảng này và bằng 0 ở nơi khác."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

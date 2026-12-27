@@ -5,10 +5,18 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 BUDGET, PRICE, SC = 50, 7, 0.2
 
 
-def tikz() -> str:
+ALT = ("Three bars with the same left end and an upright line at 50. The dashed bar at the top, you have, ends at "
+       "the line. The bar of 7 tickets, 7 parts of 7, ends just before the line: 49 is at most 50. The bar of 8 "
+       "tickets has one more dashed part of 7 and crosses the line: 56 is greater than 50.")
+
+
+@figure("s11-ine-tickets", alt=ALT)
+def tikz(_canvas) -> str:
     n = BUDGET // PRICE
     assert PRICE * n <= BUDGET < PRICE * (n + 1)
     out, end = bar(0, 1.6, [(BUDGET, "50", "e")], scale=SC)

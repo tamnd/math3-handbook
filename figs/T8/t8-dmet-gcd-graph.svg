@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.5pt" height="189.6pt" viewBox="0 0 284.5 189.6">
 <!-- figure t8-dmet-gcd-graph from figs/T8/t8-dmet-gcd-graph.py, function plot; fig:dmet-gcd-graph -->
-<metadata id="m3-figure">{"name": "t8-dmet-gcd-graph", "source": "figs/T8/t8-dmet-gcd-graph.py", "function": "plot", "labels": ["fig:dmet-gcd-graph"], "sha256": "0bccca88d62e71eb911eabb3bc5f1d20f85d1df00189838e9d331d6e6dd70deb", "alt": "A graph with 28 points, each with a number from 2 to 60, and 34 edges. The numbers 4, 6, 8, 12, 15 and 60 have many edges. 28 edges are solid, and 6 edges, for example between 4 and 15, are dashed: their numbers have no common divisor."}</metadata>
+<metadata id="m3-figure">{"name": "t8-dmet-gcd-graph", "source": "figs/T8/t8-dmet-gcd-graph.py", "function": "plot", "labels": ["fig:dmet-gcd-graph"], "sha256": "4b8bc8a554539991298bda0972c7607a62217062e1657ff8708548b468a0c54c", "alt": "A graph with 28 points, each with a number from 2 to 60, and 34 edges. The numbers 2, 4, 6, 12, 15 and 60 have four or five edges each. 28 edges are solid, and 6 edges, for example between 4 and 15, are dashed: their numbers have no common divisor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -6,10 +6,18 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from fractions import Fraction
 
+from mhb.figlib import figure  # noqa: E402
+
 A, B, R, SC = 4, 1, 7, 0.9
 
 
-def tikz() -> str:
+ALT = ("(a), 4x plus 1 equals 7: a bar of length 7 made of four parts x, together 6, and a grey part 1. (b), x "
+       "equals 6 divided by 4 equals 3 halves: a grey bar of 6 units with three thick marks that cut it into 4 "
+       "equal parts; the first part is marked x equals 3 halves.")
+
+
+@figure("s11-und-fraction-bar", alt=ALT)
+def tikz(_canvas) -> str:
     x = Fraction(R - B, A)
     assert A * x + B == R and x == Fraction(3, 2)
     out, end = bar(0, 0, [(x, "x", "x")] * A + [(B, f"{B}", "n")], scale=SC)

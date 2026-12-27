@@ -39,9 +39,9 @@ assert max(f for n, f in DATA if n > 9) == dict(DATA)[1891] == 5 / 21
 CARM = [561, 1105, 1729]
 
 ALT = ("A scatter plot of the share of strong liars against n for the odd composite n below 2000. A dashed line at "
-       "one quarter bounds all the points. The point n = 9 touches the line; a few points lie near 0.1 to 0.2 for "
-       "small n, and most points lie on the floor near 0. The Carmichael numbers 561, 1105 and 1729 are marked and "
-       "lie low.")
+       "one quarter bounds all the points. The point n = 9 touches the line, and the points 703 and 1891 come close "
+       "to it; a few points lie near 0.1 to 0.2 for small n, and most points lie on the floor near 0. The Carmichael "
+       "numbers 561, 1105 and 1729 are marked and lie low.")
 
 
 @figure("t1-prt-liars", size=(FULL * 0.8, 2.2), aspect="auto", alt=ALT)

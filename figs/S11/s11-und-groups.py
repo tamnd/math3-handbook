@@ -5,6 +5,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 A, B, R = 3, 6, 12
 
 
@@ -17,7 +19,13 @@ def side_groups(x, kinds_each, per_row):
     return out, x
 
 
-def tikz() -> str:
+ALT = ("Three loops, an equals sign and three more loops. Each loop on the left holds one long tile x and 2 unit "
+       "tiles, and each loop on the right holds 4 unit tiles. Below stands 3x plus 6 equals 12, each group: x plus "
+       "2 equals 4.")
+
+
+@figure("s11-und-groups", alt=ALT)
+def tikz(_canvas) -> str:
     assert B % A == 0 and R % A == 0 and (B // A, R // A) == (2, 4)
     left, x = side_groups(0.0, ["x"] + ["1"] * (B // A), 2)
     out = left + text(x + 0.1, 0.9, "$=$", anchor="west", size="\\large")

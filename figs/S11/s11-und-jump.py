@@ -5,10 +5,17 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 ADD, TOTAL, LO, HI, U = 7, 12, 0, 14, 0.6
 
 
-def tikz() -> str:
+ALT = ("A number line from 0 to 14 with a dot at 5, marked x, and a dot at 12. A curved arrow marked plus 7 goes "
+       "above the line from 5 to 12, and a dashed arrow marked minus 7 goes back below the line from 12 to 5.")
+
+
+@figure("s11-und-jump", alt=ALT)
+def tikz(_canvas) -> str:
     x = TOTAL - ADD
     assert x + ADD == TOTAL and LO <= x <= HI
     out = numberline(LO, HI, 0, U)

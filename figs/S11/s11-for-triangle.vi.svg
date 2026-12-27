@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.58pt" height="81.44pt" viewBox="0 0 299.58 81.44">
-<!-- figure s11-for-triangle from figs/S11/s11-for-triangle.py; fig:for-triangle -->
-<metadata id="m3-figure">{"name": "s11-for-triangle", "source": "figs/S11/s11-for-triangle.py", "function": "", "labels": ["fig:for-triangle"], "sha256": "05b387beacd7d4d33e563ed422a0e1c111792ee415351187a3ad40f7e407ef48"}</metadata>
+<!-- figure s11-for-triangle from figs/S11/s11-for-triangle.py, function tikz; fig:for-triangle -->
+<metadata id="m3-figure">{"name": "s11-for-triangle", "source": "figs/S11/s11-for-triangle.py", "function": "tikz", "labels": ["fig:for-triangle"], "sha256": "c3ec799174963ad3ad84d47fd32c5074ecd74e6efd5087a470df42bb08f3c965", "alt": "Bốn hình tam giác, mỗi hình được chia thành một phần trên và hai phần dưới. (a): d ở trên, v và t ở dưới. (b): phần trên bị che, nhãn là d bằng v nhân t. (c): chỗ của v bị che, nhãn là v bằng d phần t. (d): chỗ của t bị che, nhãn là t bằng d phần v."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

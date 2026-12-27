@@ -1,0 +1,11 @@
+key: shannon1959
+type: article
+authors: [Claude E. Shannon]
+title: Coding theorems for a discrete source with a fidelity criterion
+journal: Institute of Radio Engineers, International Convention Record
+volume: 7
+pages: 142-163
+year: 1959
+doi: 10.1109/9780470544242.ch21
+open: false
+note: The paper that began rate distortion theory, with the coding theorem for a discrete source. The DOI is that of the reprint in his Collected Papers of 1993 (IEEE Press).

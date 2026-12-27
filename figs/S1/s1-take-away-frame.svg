@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="182.25pt" height="97.9pt" viewBox="0 0 182.25 97.9">
-<!-- figure s1-take-away-frame from figs/S1/s1-take-away-frame.py; fig:take-away-frame -->
-<metadata id="m3-figure">{"name": "s1-take-away-frame", "source": "figs/S1/s1-take-away-frame.py", "function": "", "labels": ["fig:take-away-frame"], "sha256": "251b6357b13248802b988fde26fe79545dce8715e9073daf3615fc93501e47f1"}</metadata>
+<!-- figure s1-take-away-frame from figs/S1/s1-take-away-frame.py, function tikz; fig:take-away-frame -->
+<metadata id="m3-figure">{"name": "s1-take-away-frame", "source": "figs/S1/s1-take-away-frame.py", "function": "tikz", "labels": ["fig:take-away-frame"], "sha256": "ab4bd1d66bcf4ff6513a532b2571a0afc30aa34f20d3be12b86230dd55ff714f", "alt": "A ten frame with 5 counters in the top row and 2 crossed out counters in the bottom row. Under it stands 7 minus 2 equals 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

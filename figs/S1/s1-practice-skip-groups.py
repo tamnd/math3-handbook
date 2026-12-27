@@ -8,9 +8,16 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
-def tikz() -> str:
+ALT = ("Three pictures of equal groups. (a) 8 rings with 2 counters in each. (b) 6 rows with 5 stars in each. (c) "
+       "4 full ten frames.")
+
+
+@figure("s1-practice-skip-groups", alt=ALT)
+def tikz(_canvas) -> str:
     o, n = "", 0
     for k in range(8):
         x = (k % 4) * 0.95

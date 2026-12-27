@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="201.89pt" height="174.53pt" viewBox="0 0 201.89 174.53">
-<!-- figure s23-cx-opening from figs/S23/s23-cx-opening.py; fig:cx-opening -->
-<metadata id="m3-figure">{"name": "s23-cx-opening", "source": "figs/S23/s23-cx-opening.py", "function": "", "labels": ["fig:cx-opening"], "sha256": "c4789f054937fac667b3bdcd36de922959a1b0336765ec99a4a01ad9df19a008"}</metadata>
+<!-- figure s23-cx-opening from figs/S23/s23-cx-opening.py, function tikz; fig:cx-opening -->
+<metadata id="m3-figure">{"name": "s23-cx-opening", "source": "figs/S23/s23-cx-opening.py", "function": "tikz", "labels": ["fig:cx-opening"], "sha256": "5b5449f1dc145700bc63c7d5b58766865a7b1acb7d002d642482c94c14803188", "alt": "The graph of y equals x cubed minus 15x minus 4. The curve rises to a top left of the y axis, falls to a lowest point near x equal to 2 and rises again. It crosses the x axis at three marked points: minus 2 minus the square root of 3, minus 2 plus the square root of 3, and 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

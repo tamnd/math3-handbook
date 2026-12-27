@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="162.18pt" height="120.94pt" viewBox="0 0 162.18 120.94">
-<!-- figure s23-unity-cos72 from figs/S23/s23-unity-cos72.py; fig:unity-cos72 -->
-<metadata id="m3-figure">{"name": "s23-unity-cos72", "source": "figs/S23/s23-unity-cos72.py", "function": "", "labels": ["fig:unity-cos72"], "sha256": "b4dd219523cfd7bebf6bcbfac1d765933a4e01b9f8e8229ab542d8bdad0dcaa7"}</metadata>
+<!-- figure s23-unity-cos72 from figs/S23/s23-unity-cos72.py, function tikz; fig:unity-cos72 -->
+<metadata id="m3-figure">{"name": "s23-unity-cos72", "source": "figs/S23/s23-unity-cos72.py", "function": "tikz", "labels": ["fig:unity-cos72"], "sha256": "f4c7b1e1275ff13cced3479831a56bd6310c7245861a8b08b5877f0ed919adf3", "alt": "A regular pentagon in the unit circle with the corners 1, omega and its powers 2, 3 and 4. Arrows go from 0 to the last four. Dashed lines from omega and omega to the power 4 meet at the point a on the positive real axis; dashed lines from omega squared and omega cubed meet at the point b on the negative real axis, outside the circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

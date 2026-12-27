@@ -2,3 +2,5 @@
 '(a) they meet': '(a) cắt nhau'
 '(b) parallel': '(b) song song'
 '(c) skew': '(c) chéo nhau'
+alt:
+  s23-space-skew: 'Ba hình lập phương, mỗi hình có đường thẳng l dọc theo cạnh trên ở phía trước bên trái và đường thẳng m dọc theo một cạnh khác. (a), cắt nhau: m là cạnh đứng phía trước và cắt l tại một đỉnh được đánh dấu. (b), song song: m là cạnh trên ở phía sau, cùng phương với l. (c), chéo nhau: m là cạnh đứng ở bên phải, khác phương với l và không cắt l.'

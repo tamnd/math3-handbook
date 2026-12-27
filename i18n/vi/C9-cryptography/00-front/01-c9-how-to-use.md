@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/C9-cryptography/00-front/01-c9-how-to-use.md
-source_hash: "39a4db4c"
+source_hash: "c830ceed"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Alice và Bob công khai thống nhất với nhau số nguyên tố 2039 và số 4. Alice chọn bí mật 123 và gửi $4^{123} \equiv 572$. Bob chọn bí mật 456 và gửi $4^{456} \equiv 1777$. Alice nâng 1777 lên lũy thừa 123, Bob nâng 572 lên lũy thừa 456, và cả hai cùng được 348. Eve nghe được 2039, 4, 572 và 1777. Cô ấy có tìm được 348 không? Với các số cỡ này, một chương trình ngắn tìm ra ngay. Với một số nguyên tố 2048 bit thì chưa ai biết cách nào, và cũng chưa ai chứng minh được rằng không có cách nào. Vậy nói rằng cuộc trao đổi này an toàn có nghĩa là gì? T1 và T4 đã dạy cách tính một cuộc trao đổi như vậy. Cuốn sách này hỏi có thể chứng minh được gì về một kẻ tấn công cũng biết tính toán. Với mỗi phương pháp, nó cho ba thứ: một định nghĩa về những gì kẻ tấn công được làm, một giả thiết, và một chứng minh rằng ai phá được phương pháp thì cũng phá được giả thiết. @fig:c9-chapter-graph cho thấy mười một chương của cuốn sách và cách chúng phụ thuộc vào nhau.
 
 ::: figure fig:c9-chapter-graph {fig=c9-front-chapter-graph width=0.95}
-Mười một chương của cuốn sách này trong bốn phần, với tên rút gọn. Các hộp của mỗi phần có cùng một màu. Một mũi tên liền nét từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng dùng mọi chương mà từ đó có một đường đi theo các mũi tên liền nét đến nó. Một mũi tên đứt nét nói rằng chỉ một mục cần dùng đến chương kia, hoặc chỉ một mục được dùng, và số của mục đó đứng cạnh mũi tên. Các Mục 8.7 và 9.8 và đoạn về EdDSA trong Mục 8.6 dùng Chương 7. Chương 10 dùng các Mục 4.3 và 5.1, và phần tấn công vào số dùng một lần của nó dùng Mục 8.6.
+Mười một chương của cuốn sách này trong bốn phần, với tên rút gọn. Các hộp của mỗi phần có cùng một màu. Một mũi tên liền nét từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng dùng mọi chương mà từ đó có một đường đi theo các mũi tên liền nét đến nó. Một mũi tên đứt nét nói rằng chỉ một mục cần dùng đến chương kia, hoặc chỉ một mục được dùng, và số của mục đó đứng cạnh mũi tên. Các Mục 8.7 và 9.8 và đoạn về EdDSA trong Mục 8.6 dùng Chương 7. Chương 10 dùng các Mục 4.3 và 5.1.
 :::
 
 ## Vì sao nên đọc
@@ -37,13 +37,13 @@ Khi học xong cuốn sách, bạn có thể:
 
 Cuốn sách dành cho sinh viên năm thứ tư đại học đã học xong T4 Đường cong eliptic và P1 Xác suất. Bạn không cần đã học thuật toán hay độ phức tạp: Chương 1 định nghĩa thế nào là một kẻ tấn công hiệu quả. Nó cũng dành cho người lập trình và cho người lớn tự học. Bạn có thể học cùng bạn bè hay một lớp, tấn công các hệ mã đồ chơi của nhau và so sánh các con số.
 
-Từ T4 bạn cần các Chương 1 đến 4 và 6 đến 9, và Mục 10.3 về số lớp. Các chương này có luật nhóm, hạt nhân của phép rút gọn, cận Hasse và cấu trúc của nhóm trên một trường hữu hạn. Chúng cũng có các đường cong siêu kỳ dị, lôgarit rời rạc trên một đường cong, ECDSA, các đẳng giống và cặp ghép Weil. Các Chương 7 và 8 dùng đến hầu hết những điều này. Các Chương 1 đến 6 không dùng đường cong, nhưng các Chương 4 và 6 dùng hai kết quả của T4, Mục 7.3, mà chứng minh của chúng đúng trong mọi nhóm cyclic hữu hạn.
+Từ T4 bạn cần các Chương 1 đến 4 và 6 đến 9, và Mục 10.3 về số lớp. Các chương này có luật nhóm, hạt nhân của phép rút gọn, cận Hasse và cấu trúc của nhóm trên một trường hữu hạn. Chúng cũng có các đường cong siêu kỳ dị, lôgarit rời rạc trên một đường cong, ECDSA, các đẳng giống và cặp ghép Weil. Các Chương 7 và 8 dùng đến hầu hết những điều này, và Mục 10.3 dùng ECDSA. Các Chương 1 đến 6 không dùng đường cong, nhưng các Chương 4 và 6 dùng hai kết quả của T4, Mục 7.3, mà chứng minh của chúng đúng trong mọi nhóm cyclic hữu hạn.
 
 Từ P1 bạn cần các Chương 1 đến 6, 10, 12 và 13. Các chương này có xác suất có điều kiện, tính độc lập, kỳ vọng, các phân phối thường gặp và các cận đuôi dạng mũ. Chúng cũng có khoảng cách biến phân toàn phần và các phương pháp mô phỏng.
 
 Từ T1 bạn cần các Chương 1 và 2, các Mục 3.1, 3.2, 3.4, 3.5, 4.6 và 7.4, và Chương 11. Các phần này có số học modulo $n$, cấp và căn nguyên thủy, và tiêu chuẩn Euler. Chúng cũng có căn bậc hai modulo một số nguyên tố và modulo $n$, ký hiệu Jacobi, tiêu chuẩn Legendre cho phân số hội tụ, và các phép thử và phương pháp cho số nguyên tố và thừa số.
 
-Bao đóng của cuốn sách này cũng chứa A1 đến A5, D1, F1, N1, N2, N3, N5 và các cuốn sách phổ thông. Từ A5 bạn cần trường hữu hạn và đa thức chia đường tròn, từ A4 cần vành thương, và từ A3 cần nhóm cyclic và các nhóm con của $\mathbb{Z}^n$. Từ A1 bạn cần quá trình Gram-Schmidt. Từ D1 bạn cần thời gian chạy và đồ thị, từ A2 cần biến đổi Fourier rời rạc, và từ N5 cần hàm theta. D12 Thuật toán, D5 Lý thuyết mã và N8 Giải tích Fourier không nằm trong bao đóng. Nhiều người đọc đã gặp chúng, và mỗi Chương 1, 3, 10 và 11 kết thúc bằng một mục liên kết đến một trong ba cuốn đó. Bạn có thể bỏ qua các mục liên kết này. Hãy làm bài kiểm tra @sec:c9-are-you-ready trước. Bài kiểm tra mất khoảng 45 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó. @sec:c9-recall liệt kê những gì cuốn sách nhắc lại từ các cuốn trước.
+Bao đóng của cuốn sách này cũng chứa A1 đến A5, D1, F1, N1, N2, N3, N5 và các cuốn sách phổ thông. Từ A5 bạn cần trường hữu hạn và đa thức chia đường tròn, từ A4 cần vành thương, và từ A3 cần nhóm cyclic và các nhóm con của $\mathbb{Z}^n$. Từ A1 bạn cần quá trình Gram-Schmidt. Từ D1 bạn cần thời gian chạy và đồ thị, từ A2 cần biến đổi Fourier rời rạc, và từ N5 cần hàm theta. D12 Thuật toán, D5 Lý thuyết mã, N8 Giải tích Fourier và T2 Lý thuyết số đại số không nằm trong bao đóng. Nhiều người đọc đã gặp chúng, và các Chương 1, 3, 10 và 11 kết thúc bằng các mục liên kết đến chúng. Bạn có thể bỏ qua các mục liên kết này. Hãy làm bài kiểm tra @sec:c9-are-you-ready trước. Bài kiểm tra mất khoảng 45 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó. @sec:c9-recall liệt kê những gì cuốn sách nhắc lại từ các cuốn trước.
 
 ## Một chương diễn ra thế nào
 
@@ -61,7 +61,7 @@ Mỗi chương có cùng các phần.
 
 Một vài định lý được phát biểu mà không có chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Định lý Coppersmith về các nghiệm nhỏ trong Chương 5, định lý Minkowski và bước lượng tử của định lý Regev trong Chương 10 nằm trong số đó. Cuốn sách đánh dấu mỗi định lý như vậy và nói có thể tìm chứng minh của nó ở đâu.
 
-Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh, và F1, Chương 12 dạy cách đọc nó. Thư viện Mathlib của Lean có trường hữu hạn, ký hiệu Legendre và ký hiệu Jacobi, phân số hội tụ, nhóm của một đường cong eliptic, các dàn và định lý Minkowski. Nó không có hệ mã nào, không có trò chơi an toàn, không có chữ ký và không có bài toán học với lỗi. Vì vậy các bài tập Lean của cuốn sách này làm việc với phần đại số, phần đếm và các bất đẳng thức bên trong các chứng minh.
+Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh, và F1 dạy cách đọc nó, bắt đầu từ Mục 1.6. Thư viện Mathlib của Lean có trường hữu hạn, ký hiệu Legendre và ký hiệu Jacobi, phân số hội tụ, nhóm của một đường cong eliptic, các dàn và định lý Minkowski. Nó không có hệ mã nào, không có trò chơi an toàn, không có chữ ký và không có bài toán học với lỗi. Vì vậy các bài tập Lean của cuốn sách này làm việc với phần đại số, phần đếm và các bất đẳng thức bên trong các chứng minh.
 
 ## Cách đọc
 
@@ -76,7 +76,7 @@ Cuốn sách giữ bốn quy tắc.
 
 Bạn có thể kiểm tra một số con số của cuốn sách ngay bây giờ. Khóa RSA với $N = 1019 \cdot 1013 = 1032247$ và $e = 3$ đưa 2024 đến $2024^3 \bmod N = 461920$. Hai xâu chữ số 69235 và 95303 có các giá trị SHA-256 bắt đầu bằng cùng 32 bit. Đường cong $y^2 = x^3 + 5x + 33$ trên trường có 1019 phần tử có đúng 1019 điểm, và Chương 7 chỉ ra vì sao điều này là một thảm họa. Dàn gồm mọi tổ hợp nguyên của $(23, 14)$ và $(37, 23)$ chứa vectơ $(1, 3)$, và nó không có vectơ khác không nào ngắn hơn.
 
-Các hệ nhỏ là để học. Một chương trình trong cuốn sách này cho thấy một ý tưởng. Nó không che giấu thời gian chạy của mình, các khóa của nó quá ngắn, và chưa ai rà soát để tìm lỗi trong nó. Đừng bảo vệ dữ liệu thật bằng nó, hay bằng bất kỳ hệ mã nào mà bạn tự viết theo một cuốn sách. Hãy dùng một thư viện do các chuyên gia bảo trì, chẳng hạn gói `crypto` của Go. Mỗi chương nêu tên phần của thư viện làm công việc của chương đó. Chỉ tấn công các hệ thống của chính bạn, hoặc các hệ thống mà chủ của chúng đã nhờ bạn tấn công.
+Các hệ nhỏ là để học. Một chương trình trong cuốn sách này cho thấy một ý tưởng. Nó không che giấu thời gian chạy của mình, các khóa của nó quá ngắn, và chưa ai rà soát để tìm lỗi trong nó. Đừng bảo vệ dữ liệu thật bằng nó, hay bằng bất kỳ hệ mã nào mà bạn tự viết theo một cuốn sách. Hãy dùng một thư viện do các chuyên gia bảo trì, chẳng hạn gói `crypto` của Go. Nhiều chương nêu tên gói làm công việc của mình. Chỉ tấn công các hệ thống của chính bạn, hoặc các hệ thống mà chủ của chúng đã nhờ bạn tấn công.
 
 ## Ký hiệu
 
@@ -104,6 +104,6 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Lộ trình khóa công khai: phần cốt lõi, rồi các Chương 5 và 6.
 - Lộ trình đến đường cong: lộ trình khóa công khai, rồi Chương 7.
 - Lộ trình đến chữ ký và chứng minh: lộ trình khóa công khai, rồi các Mục 8.1 đến 8.6 và 8.8, và các Mục 9.1 đến 9.7. Hãy bỏ qua đoạn về EdDSA trong Mục 8.6. Đoạn đó và Mục 8.7 dùng Chương 7, còn Mục 9.8 dùng các Chương 6 và 7.
-- Lộ trình đến cột mốc: các Chương 1 và 2, các Mục 4.3 và 5.1, và Chương 10, không kể phần tấn công vào số dùng một lần trong Mục 10.3.
-- Lộ trình đến các tiêu chuẩn hậu lượng tử: lộ trình đến chữ ký và chứng minh, rồi các Chương 10 và 11.
+- Lộ trình đến cột mốc: Chương 1, các Mục 4.3 và 5.1, và Chương 10.
+- Lộ trình đến các tiêu chuẩn hậu lượng tử: lộ trình khóa công khai, rồi các Mục 8.1 đến 8.6 và 8.8, không kể đoạn về EdDSA, và sau đó là các Chương 10 và 11.
 - Một khóa học một học kỳ: các Chương 1 đến 6, cùng các Mục 8.1 đến 8.6 và 8.8, không kể đoạn về EdDSA trong Mục 8.6.

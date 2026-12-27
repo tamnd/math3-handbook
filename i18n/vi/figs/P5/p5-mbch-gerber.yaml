@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-mbch-gerber.py in Vietnamese.
+alt:
+  p5-mbch-gerber: "Các trục đi từ 0 đến 1, với entropy v và hàm f_q(v). Ba đường cong ứng với q = 0.02, 0.11 và 0.25 bắt đầu trên trục đứng tại các độ cao 0.14, 0.50 và 0.81. Các đường cong dốc dần về bên phải và cùng kết thúc tại (1, 1). Giá trị q lớn hơn cho đường cong cao hơn. Một đường thẳng nét đứt từ (0, 0) đến (1, 1) nằm phía dưới cả ba đường cong."

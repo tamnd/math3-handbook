@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="384.92pt" height="49.53pt" viewBox="0 0 384.92 49.53">
-<!-- figure s1-practice-make-ten from figs/S1/s1-practice-make-ten.py; fig:practice-make-ten -->
-<metadata id="m3-figure">{"name": "s1-practice-make-ten", "source": "figs/S1/s1-practice-make-ten.py", "function": "", "labels": ["fig:practice-make-ten"], "sha256": "0cd1b1eefcd8412afe3fa5b31690cab987865fad24b94ed4e64f14114808c28f"}</metadata>
+<!-- figure s1-practice-make-ten from figs/S1/s1-practice-make-ten.py, function tikz; fig:practice-make-ten -->
+<metadata id="m3-figure">{"name": "s1-practice-make-ten", "source": "figs/S1/s1-practice-make-ten.py", "function": "tikz", "labels": ["fig:practice-make-ten"], "sha256": "b716cb2b7b8604c090b9a8e02e2c08c900daed47cea35802608408832826a615", "alt": "Five ten frames. (a) A full top row and 2 counters in the bottom row. (b) 2 counters in the top row. (c) A full top row and an empty bottom row. (d) A full top row and 4 counters in the bottom row. (e) 4 counters in the top row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

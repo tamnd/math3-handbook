@@ -5,6 +5,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 TRIPS = [(4, "+\\,7", "-\\,7", lambda v: v + 7, lambda v: v - 7),
          (6, "\\times 3", "\\div 3", lambda v: v * 3, lambda v: v // 3)]
 DX = 3.0
@@ -20,5 +22,11 @@ def trip(start, go, back, f, g, i):
     return out, DX + 0.8, f"${go}$ then ${back}$"
 
 
-def tikz() -> str:
+ALT = ("Left, (a): an arrow marked plus 7 goes from the circle 4 to the circle 11, and a dashed arrow marked minus "
+       "7 goes back. Right, (b): an arrow marked times 3 goes from the circle 6 to the circle 18, and a dashed "
+       "arrow marked divided by 3 goes back.")
+
+
+@figure("s11-und-pairs", alt=ALT)
+def tikz(_canvas) -> str:
     return panels([trip(*t, i) for i, t in enumerate(TRIPS)], gap=1.4, ycap=-0.4)

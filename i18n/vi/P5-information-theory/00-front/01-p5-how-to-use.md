@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/P5-information-theory/00-front/01-p5-how-to-use.md
-source_hash: "9d910c0d"
+source_hash: "33204f84"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,9 +46,9 @@ Cuốn sách dành cho sinh viên năm thứ nhất cao học đã học xong P1
 Bạn không cần lý thuyết độ đo, không cần phần đại số nào vượt quá một tổng hữu hạn, và không cần biết gì về mã. Các chữ cái của một nguồn lập thành một tập hữu hạn, nên một xác suất hầu như luôn là một tổng hữu hạn. Bạn cần những phần sau của các cuốn sách trước.
 
 - Từ P1: Chương 1 đến 4 về xác suất, biến ngẫu nhiên và kỳ vọng, cùng các bất đẳng thức ở Mục 4.6 và 4.7. Bạn cũng cần Mục 7.1 đến 7.4 về phân phối đồng thời, Mục 8.1 và 8.3 về phân phối có điều kiện, và Chương 10 về các luật số lớn.
-- Cũng từ P1: Mục 5.1 về phân phối nhị thức, Mục 11.5 và 11.7 về định lý giới hạn trung tâm, và Mục 12.1 đến 12.3 và 12.6 đến 12.8 về xích Markov. Mục 6.3 về phân phối chuẩn chỉ cần từ Chương 10 trở đi.
+- Cũng từ P1: Mục 5.1 về phân phối nhị thức, và Mục 11.5 và 11.7 về định lý giới hạn trung tâm. Về xích Markov, bạn cần Mục 12.1 đến 12.3 và 12.6 đến 12.8. Mục 6.3 về phân phối chuẩn chỉ cần từ Chương 10 trở đi.
 - Từ N3: Mục 4.2 và 4.5 về tập compact, và Mục 5.4 và 5.5 về hàm liên tục trên các tập đó.
-- Từ N1: Mục 2.6 về các giới hạn cơ bản, Mục 8.4, 8.6 và 8.7 về dấu của đạo hàm, quy tắc L'Hôpital và hàm lồi, Chương 4 về chuỗi, Mục 12.4 về tích phân suy rộng, và Chương 9 về định lý Taylor.
+- Từ N1: Mục 2.6 về các giới hạn cơ bản, Chương 4 về chuỗi, Chương 9 về định lý Taylor, và Mục 12.4 về tích phân suy rộng. Bạn cũng cần Mục 8.4, 8.6 và 8.7 về dấu của đạo hàm, quy tắc L'Hôpital và hàm lồi.
 - Từ D1: Mục 2.4 về hệ số đa thức. Với Chương 3, bạn còn cần Chương 9 về đồ thị, và Mục 12.1 và 13.1 về cặp ghép và tập độc lập.
 
 Những cuốn sách mà cuốn này dựa vào, trực tiếp hay gián tiếp, còn có F1 và các cuốn của bậc phổ thông. Hãy làm bài kiểm tra @sec:p5-are-you-ready trước. Bài này mất khoảng 60 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
@@ -62,7 +62,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng đến.
 4. Các mục. Trong đó có các định nghĩa, các định lý với chứng minh đầy đủ, và các ví dụ tính với con số. Một chứng minh dài bắt đầu bằng kế hoạch của nó, nói bằng lời. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Mỗi chương có các chương trình viết bằng ngôn ngữ Go. Ví dụ là một bộ mã hóa số học, thuật toán Lempel-Ziv, thuật toán Blahut-Arimoto và một bộ giải mã cho các mã cực. Các chương trình nằm trong thư mục `examples/P5` của mã nguồn cuốn sách, cùng các phép thử kiểm tra những con số trong văn bản.
-6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có hàm entropy nhị phân, độ phân kỳ của hai độ đo, và bất đẳng thức Kraft-McMillan. Chúng tôi không tìm thấy trong đó entropy của một biến ngẫu nhiên, thông tin tương hỗ, kênh hay dung lượng. Vì vậy phần lớn các định lý của cuốn sách này vẫn đang chờ một chứng minh trong Mathlib. Mỗi chương có một bài tập trong Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có hàm entropy nhị phân, độ phân kỳ của hai độ đo, và bất đẳng thức Kraft-McMillan. Chúng tôi không tìm thấy trong đó entropy của một biến ngẫu nhiên, thông tin tương hỗ, kênh hay dung lượng. Vì vậy phần lớn các định lý của cuốn sách này vẫn đang chờ một chứng minh trong Mathlib. Mỗi chương có một bài tập trong Lean. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 9. Một bản tóm tắt.

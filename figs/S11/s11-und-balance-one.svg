@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.41pt" height="124.71pt" viewBox="0 0 350.41 124.71">
-<!-- figure s11-und-balance-one from figs/S11/s11-und-balance-one.py; fig:und-balance-one -->
-<metadata id="m3-figure">{"name": "s11-und-balance-one", "source": "figs/S11/s11-und-balance-one.py", "function": "", "labels": ["fig:und-balance-one"], "sha256": "e5505b00f22d3c17c95954148766fb9acc94d4123dc2dd23420e5b82314bfe86"}</metadata>
+<!-- figure s11-und-balance-one from figs/S11/s11-und-balance-one.py, function tikz; fig:und-balance-one -->
+<metadata id="m3-figure">{"name": "s11-und-balance-one", "source": "figs/S11/s11-und-balance-one.py", "function": "tikz", "labels": ["fig:und-balance-one"], "sha256": "fb61fcf70380573b603166e106701bc9a06205538ab3a90cfe93fa5186ab3ebc", "alt": "Left, (a), 3x plus 5 equals 20: a level balance with 3 boxes x and 5 squares on the left pan and 20 squares on the right pan; 5 squares are crossed out on each pan. Right, (b), 3x equals 15: a level balance with 3 boxes x against 15 squares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

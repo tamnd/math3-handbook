@@ -1,3 +1,5 @@
 # The labels of figs/S11/s11-bal-never.py in Vietnamese.
 'left side $x + 1$': 'vế trái $x + 1$'
 'right side $x$': 'vế phải $x$'
+alt:
+  s11-bal-never: 'Một bảng với x bằng âm 2, âm 1, 0, 1, 2, 3 và 10. Hàng của vế trái x cộng 1 là âm 1, 0, 1, 2, 3, 4, 11. Hàng của vế phải x là âm 2, âm 1, 0, 1, 2, 3, 10.'

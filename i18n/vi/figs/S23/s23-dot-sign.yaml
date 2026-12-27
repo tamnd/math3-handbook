@@ -2,3 +2,5 @@
 '(a) acute, $\mathbf{u} \cdot \mathbf{v} > 0$': '(a) góc nhọn, $\mathbf{u} \cdot \mathbf{v} > 0$'
 '(b) right, $\mathbf{u} \cdot \mathbf{v} = 0$': '(b) góc vuông, $\mathbf{u} \cdot \mathbf{v} = 0$'
 '(c) obtuse, $\mathbf{u} \cdot \mathbf{v} < 0$': '(c) góc tù, $\mathbf{u} \cdot \mathbf{v} < 0$'
+alt:
+  s23-dot-sign: 'Ba hình nhỏ với mũi tên u sang phải và mũi tên v từ cùng điểm O. (a), góc nhọn, u chấm v lớn hơn 0: v đi lên về bên phải. (b), góc vuông, u chấm v bằng 0: v đi thẳng lên trên. (c), góc tù, u chấm v nhỏ hơn 0: v đi lên về bên trái.'

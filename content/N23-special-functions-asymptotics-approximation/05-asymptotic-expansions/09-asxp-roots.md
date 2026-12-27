@@ -85,7 +85,7 @@ For $y \ge e^e$ we have $\ell \ge 1$, so both errors are $O(\ell^2 / L^2)$. Now 
 | --- | --- | --- | --- | --- |
 | $10^3$ | $4.9751$ | $5.2549$ | $5.2496$ | $0.28$ |
 | $10^6$ | $11.1897$ | $11.3798$ | $11.3834$ | $0.19$ |
-| $10^{100}$ | $224.8194$ | $224.8430$ | $224.8431$ | $0.024$ |
+| $10^{100}$ | $224.8193$ | $224.8429$ | $224.8431$ | $0.024$ |
 
 Iteration of $W \mapsto \ln y - \ln W$ from $\ln y$ gives for $y = 1000$ the values $6.9078$, $4.9751$, $5.3033$, $5.2394$, $5.2515$, $5.2492$, and the limit $5.2496$. The values lie on the two sides of the limit in turn, because the derivative $-\frac1W$ is negative. The error decreases by the factor $\frac1W \approx 0.19$ in each step.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "SLH-DSA"
 source: content/C9-cryptography/11-post-quantum/07-pqcs-slh-dsa.md
-source_hash: "cc950b09"
+source_hash: "1022a978"
 translator: agent
 reviewed_by: ""
 ---

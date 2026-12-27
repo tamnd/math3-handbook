@@ -8,12 +8,19 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 EVENTS = [(7, "wake up"), (8, "school"), (12, "lunch"), (16, "play"), (20, "bed")]
 
 
-def tikz() -> str:
+ALT = ("A line with an arrow from earlier to later, and five clocks above it: wake up at 7 o'clock, school at 8, "
+       "lunch at 12, play at 4 and bed at 8.")
+
+
+@figure("s1-day-timeline", alt=ALT)
+def tikz(_canvas) -> str:
     hours = [h for h, _ in EVENTS]
     assert hours == sorted(hours)
     o = f"\\draw[ink,line width=1pt,-{{Stealth[length=6pt]}}] {pt(-0.1, 0)} -- {pt(12.8, 0)};\n"

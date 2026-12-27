@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-taub-kernel.py in Vietnamese.
+alt:
+  n23-taub-kernel: "Đồ thị có các bước nhảy ngày càng gần nhau khi v tăng. Đồ thị bắt đầu từ 2, giảm đến 1, nhảy lên 2 tại ln 2, và sau v = 1.4 thì nằm giữa hai đường cong nét đứt tiến tới 0. Phần lớn các giá trị lớn hơn 0, còn các giá trị khác chỉ nhỏ hơn 0 một chút. Tại v = 6, giá trị tuyệt đối nhỏ hơn 0.02."

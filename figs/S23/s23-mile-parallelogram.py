@@ -6,6 +6,8 @@ midpoint and that AM = v + u / 2, the answer of the question.
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures: vectors 0.8 pt, construction 0.4 pt, one accent colour with a light tint.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
          r" constr/.style={draw=muted, line width=0.4pt}, lbl/.style={inner sep=1.8pt}}")
@@ -22,7 +24,12 @@ def side_label(p, q, text, d=0.3, side=1, col="ink"):
     return rf"\node[{col}] at ({mx - side * d * dy / n:.2f},{my + side * d * dx / n:.2f}) {{{text}}};"
 
 
-def tikz() -> str:
+ALT = ("A tinted parallelogram ABCD. The arrow u goes along the bottom side from A to B, and the arrow v goes from "
+       "A up to D. A dot M marks the middle of the top side between D and C.")
+
+
+@figure("s23-mile-parallelogram", alt=ALT)
+def tikz(_canvas) -> str:
     C = (B[0] + D[0] - A[0], B[1] + D[1] - A[1])
     M = ((C[0] + D[0]) / 2, (C[1] + D[1]) / 2)
     u = (B[0] - A[0], B[1] - A[1])

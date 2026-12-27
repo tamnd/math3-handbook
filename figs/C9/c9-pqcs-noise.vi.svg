@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.04pt" height="178.78pt" viewBox="0 0 341.04 178.78">
 <!-- figure c9-pqcs-noise from figs/C9/c9-pqcs-noise.py, function noise; no label -->
-<metadata id="m3-figure">{"name": "c9-pqcs-noise", "source": "figs/C9/c9-pqcs-noise.py", "function": "noise", "labels": [], "sha256": "ca1e8a6b9abb06cad461675eaf2db69cb33327559c9ca92a3640c0338880f2ff", "alt": "Một đường cong trên các giá trị của nhiễu từ -1100 đến 1100, với lôgarit cơ số 2 của xác suất trên trục tung từ -300 đến 0. Đường cong cao nhất tại 0, gần -7.7, và giảm như một parabol ở cả hai phía. Hai dải tô màu bắt đầu tại -832 và 832, nơi đường cong ở gần -176, và chỉ ra các giá trị có thể làm cho phép giải mã thất bại."}</metadata>
+<metadata id="m3-figure">{"name": "c9-pqcs-noise", "source": "figs/C9/c9-pqcs-noise.py", "function": "noise", "labels": [], "sha256": "25a6b5721ba8693f3337ab3f72d2b49ad0b6d60305755dae9902a9ce1879f46f", "alt": "Một đường cong trên các giá trị của nhiễu từ -1100 đến 1100, với lôgarit cơ số 2 của xác suất trên trục tung từ -300 đến 0. Đường cong cao nhất tại 0, gần -7.7, và giảm như một parabol ở cả hai phía. Hai đường thẳng đứng nét đứt nằm tại -832 và 832, nơi đường cong ở gần -176. Các dải tô màu bên ngoài hai đường này chỉ ra các giá trị có thể làm cho phép giải mã thất bại. Một nhãn bên dưới đường cong cho biết 256 lần xác suất của các giá trị này bằng 2 mũ -164.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Đa tạp con nhúng
 source: content/G4-manifolds/03-submersions-immersions/04-sie-submanifolds.md
-source_hash: "b26fde05"
+source_hash: "5dfd6352"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,12 +60,15 @@ Vậy “đa tạp con nhúng” là một tính chất của tập con, không 
 
 Ảnh của các phép nhúng là các ví dụ cơ bản. Cho $F \colon P \to M$ là một phép nhúng trơn. Khi đó $F(P)$ là một đa tạp con nhúng của $M$, có cùng số chiều với $P$, và $F$ là một vi phôi từ $P$ lên $F(P)$. Để thấy điều này, ta chuyển cấu trúc của $P$ sang $F(P)$ qua phép đồng phôi $F$. Trong cấu trúc này, $F \colon P \to F(P)$ là một vi phôi, và phép bao hàm của $F(P)$ là $F$ hợp với vi phôi ngược, nên nó là một phép dìm và một phép đồng phôi lên ảnh của nó. Theo @thm:sie-proper-embedding, mặt xuyến $X(S^1 \times S^1) \subseteq \mathbb{R}^3$ của @sec:sie-embeddings là một đa tạp con nhúng.
 
-::: proposition prop:sie-graph (Đồ thị là đa tạp con nhúng) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:sie-graph (Đồ thị là đa tạp con nhúng)
 Cho $U \subseteq \mathbb{R}^m$ mở và $f \colon U \to \mathbb{R}^n$ trơn. Đồ thị $\Gamma(f) = \{ (\mathbf{x}, f(\mathbf{x})) : \mathbf{x} \in U \}$ là một đa tạp con nhúng của $\mathbb{R}^{m+n}$ có số chiều $m$.
 :::
 
 ::: proof
 Ánh xạ $\varphi(\mathbf{x}, \mathbf{y}) = (\mathbf{x}, \mathbf{y} - f(\mathbf{x}))$ là một vi phôi từ $U \times \mathbb{R}^n$ lên chính nó, với ánh xạ ngược $(\mathbf{x}, \mathbf{z}) \mapsto (\mathbf{x}, \mathbf{z} + f(\mathbf{x}))$. Nó biến $\Gamma(f)$ lên $U \times \{\mathbf{0}\}$. Vậy nó là một bản đồ lát cắt phủ toàn bộ $\Gamma(f)$, và @thm:sie-slice-chart áp dụng được.
+:::
+
+::: lean prop:sie-graph
 :::
 
 Bản đồ $\hat\varphi$ của đồ thị là phép chiếu $(\mathbf{x}, f(\mathbf{x})) \mapsto \mathbf{x}$, tức bản đồ của @prop:smf-graph-charts. Vậy cấu trúc của Chương 1 là cấu trúc nhúng duy nhất. Điều tương tự đúng cho mặt cầu. Bán cầu trên $\{ z > 0 \}$ của $S^2$ là đồ thị của $\sqrt{1 - x^2 - y^2}$ trên đĩa mở, nên mỗi điểm của $S^2$ có một bản đồ lát cắt, và cấu trúc của @thm:smf-sphere là cấu trúc nhúng.

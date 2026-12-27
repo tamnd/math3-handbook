@@ -5,6 +5,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 N = 5
 W, GAP = 1.35, 1.0
 
@@ -16,7 +18,13 @@ def row(y, steps, mid, end):
     return out
 
 
-def tikz() -> str:
+ALT = ("Two rows of machines. (a), add 3, then double: 5 goes into the machine plus 3, 8 goes on into the machine "
+       "times 2, and 16 comes out, 2 times the bracket n plus 3. (b), double, then add 3: 5 goes into the machine "
+       "times 2, 10 goes on into the machine plus 3, and 13 comes out, 2n plus 3.")
+
+
+@figure("s11-wri-machines", alt=ALT)
+def tikz(_canvas) -> str:
     assert (N + 3, 2 * (N + 3)) == (8, 16) and (2 * N, 2 * N + 3) == (10, 13)
     cx = (0.6 + machine_width(2, W, GAP)) / 2
     out = row(0, ["+\\,3", "\\times 2"], N + 3, 2 * (N + 3))

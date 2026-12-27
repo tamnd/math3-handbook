@@ -4,10 +4,17 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 A_, B_, H, S = 4, 8, 3, 0.5
 
 
-def tikz() -> str:
+ALT = ("A trapezium with the short parallel side a at the top and the long parallel side b at the bottom. A dashed "
+       "upright line from the left end of a to b shows the height h.")
+
+
+@figure("s11-for-trapezium", alt=ALT)
+def tikz(_canvas) -> str:
     assert (A_ + B_) * H / 2 == 18
     off = (B_ - A_) / 2 * S
     out = f"\\filldraw[draw=ink, fill=accent!15, line width={VECTOR}pt] (0,0) -- ({B_ * S:.2f},0) -- ({off + A_ * S:.2f},{H * S:.2f}) -- ({off:.2f},{H * S:.2f}) -- cycle;\n"

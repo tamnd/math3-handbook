@@ -8,12 +8,19 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 N, DARK = 6, 4
 
 
-def tikz() -> str:
+ALT = ("Left, (a): a cup with counters in it, and short lines beside it that show shaking. Right, (b): six "
+       "counters on a table, 4 with the dark side up and 2 with the white side up.")
+
+
+@figure("s1-shake-spill", alt=ALT)
+def tikz(_canvas) -> str:
     o = f"\\fill[accent!20,draw=ink,{LINE},line join=round] (0.2,2.4) -- (2.2,2.4) -- (1.9,0.2) -- (0.5,0.2) -- cycle;\n"
     for x, y in [(0.75, 2.6), (1.25, 2.75), (1.7, 2.55)]:
         o += counter(x, y, 0.24, 1)

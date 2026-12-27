@@ -1,2 +1,4 @@
 # The labels of figs/S1/s1-line-to-20.py in Vietnamese.
 '11 to 19': '11 đến 19'
+alt:
+  s1-line-to-20: 'Tia số từ 0 đến 20 với hai chấm ở 10 và 20. Ba lần nhảy một bước đi từ 10 đến 13. Một dấu ngoặc dưới tia số đánh dấu các số từ 11 đến 19.'

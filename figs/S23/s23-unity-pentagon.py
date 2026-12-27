@@ -8,6 +8,8 @@ checks both values up to 1e-12, and that s is about 1.1756.
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -86,7 +88,13 @@ def arc(c, t0, t1, r, dx=0.0, col="ink!70", text=None, d=0.3, opt="constr"):
 S = 1.9
 
 
-def tikz() -> str:
+ALT = ("A regular pentagon in the unit circle with one corner at 1 and the next at omega, at the angle 72 degrees. "
+       "The side between them is marked s. A dashed line from omega meets the real axis at a right angle at cosine "
+       "of 72 degrees.")
+
+
+@figure("s23-unity-pentagon", alt=ALT)
+def tikz(_canvas) -> str:
     w = cmath.exp(2j * math.pi / 5)
     pts = [w ** k for k in range(5)]
     foot = complex(w.real, 0)

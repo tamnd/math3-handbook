@@ -7,6 +7,8 @@ math.atan(b/a) and the correction -pi for a < 0 and b < 0.
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -96,7 +98,13 @@ def polar(r, t):
 S = 0.95
 
 
-def tikz() -> str:
+ALT = ("A complex plane with a dashed line of slope b over a equals 1 through 0. Two arrows lie on it: one to 1 "
+       "plus i with the angle pi over 4, and one the opposite way to minus 1 minus i with the angle minus 3 pi "
+       "over 4, turned clockwise.")
+
+
+@figure("s23-polar-arctan", alt=ALT)
+def tikz(_canvas) -> str:
     z1, z2 = 1 + 1j, -1 - 1j
     assert close(math.atan(z1.imag / z1.real), math.pi / 4) and close(math.atan(z2.imag / z2.real), math.pi / 4)
     assert close(cmath.phase(z1), math.pi / 4) and close(cmath.phase(z2), -3 * math.pi / 4)

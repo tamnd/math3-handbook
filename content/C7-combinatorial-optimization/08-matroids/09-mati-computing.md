@@ -70,9 +70,9 @@ The problem is in NP, because we can check a given set quickly. We reduce from t
 A Hamiltonian path of $G$, with one of its two directions, gives $n - 1$ arcs that are independent in all three matroids. Conversely let $F$ be a common independent set with $n - 1$ arcs. By the first matroid $F$ is a spanning tree. By the other two each vertex has at most one arc in $F$ that leaves it and at most one that enters it. So each vertex has at most two neighbors in the tree. A tree in which each degree is at most 2 is a path. So $F$ is a Hamiltonian path of $G$.
 :::
 
-The new problem is still in the class of @def:gopt-problem, and we can use the bound of any two of the three matroids. A round trip through all vertices, without one of its arcs, is a common independent set of the three matroids in the proof. So any two of them give a bound for the traveling salesman problem. But an exact answer for all three in polynomial time would give P = NP.
+The new problem is still in the class of @def:gopt-problem, and we can use the bound of any two of the three matroids. A round trip through all vertices, without one of its arcs, is a common independent set of the three matroids in the proof. Take any two of them. If no cost is negative, the cost of a cheapest common independent set of $n - 1$ arcs is a lower bound for the travelling salesman problem. But an exact answer for all three in polynomial time would give P = NP.
 
-The border also shows in the numbers. If we always add a heaviest possible element, we get at least half of the optimum for two matroids (@exr:mati-greedy-half), and in the same way at least one third for three.
+The border also shows in the numbers. Let no weight be negative. If we always add a heaviest possible element, we get at least half of the optimum for two matroids (@exr:mati-greedy-half), and in the same way at least one third for three.
 
 ## Matroid parity
 

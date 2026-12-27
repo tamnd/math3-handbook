@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="195.98pt" height="86.69pt" viewBox="0 0 195.98 86.69">
-<!-- figure s1-measure-clips from figs/S1/s1-measure-clips.py; fig:measure-clips -->
-<metadata id="m3-figure">{"name": "s1-measure-clips", "source": "figs/S1/s1-measure-clips.py", "function": "", "labels": ["fig:measure-clips"], "sha256": "66b411f32fbf3dd06d262ba05ffe372bddfcf9c92e8121261c893b7e8c49c8e4"}</metadata>
+<!-- figure s1-measure-clips from figs/S1/s1-measure-clips.py, function tikz; fig:measure-clips -->
+<metadata id="m3-figure">{"name": "s1-measure-clips", "source": "figs/S1/s1-measure-clips.py", "function": "tikz", "labels": ["fig:measure-clips"], "sha256": "ab0f47f0f6a9bb2de581e871b9f0cd29b0f4a2f5a33271d3e139ef84e1ba7d28", "alt": "The same pencil drawn twice, with paper clips under it, between two dashed lines at its ends. Top, (a): 6 clips touch each other from end to end. Bottom, (b): 4 clips with gaps between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

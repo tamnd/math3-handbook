@@ -8,12 +8,19 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 ALL, GIVE = 8, 3
 
 
-def tikz() -> str:
+ALT = ("Lan's plate has 5 cookies and 3 empty dashed places. An arrow leads from it to Ben's plate, where there "
+       "are 3 cookies.")
+
+
+@figure("s1-cookies-opening", alt=ALT)
+def tikz(_canvas) -> str:
     o = dish(2.9, 1.1, 2.1, 1.25) + dish(9.0, 1.1, 1.6, 1.0)
     places = [(1.6 + c * 0.88, 0.62 + r * 0.95) for r in range(2) for c in range(4)]
     check_count("cookies at the start", len(places), ALL)

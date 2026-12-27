@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.49pt" height="65.37pt" viewBox="0 0 281.49 65.37">
-<!-- figure s11-how-zero from figs/S11/s11-how-zero.py; fig:how-zero -->
-<metadata id="m3-figure">{"name": "s11-how-zero", "source": "figs/S11/s11-how-zero.py", "function": "", "labels": ["fig:how-zero"], "sha256": "293e19efd7c30bccade140613335a499a0214b48636b62ab79e0fd1c691a2c52"}</metadata>
+<!-- figure s11-how-zero from figs/S11/s11-how-zero.py, function tikz; fig:how-zero -->
+<metadata id="m3-figure">{"name": "s11-how-zero", "source": "figs/S11/s11-how-zero.py", "function": "tikz", "labels": ["fig:how-zero"], "sha256": "c5c4b8e7484a634f1e2182d2a324043bf5d9525d28318206a4ce73a6f1201b48", "alt": "Two number lines from minus 4 to 6. The upper one, for x plus 1 equals 4, has one dot at 3. An arrow marked times 0 goes down to the lower one, for 0 times the bracket x plus 1 equals 0 times 4, where the whole line is marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

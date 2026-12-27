@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="274.44pt" height="139.51pt" viewBox="0 0 274.44 139.51">
-<!-- figure s1-fish-marked from figs/S1/s1-fish-marked.py; fig:fish-marked -->
-<metadata id="m3-figure">{"name": "s1-fish-marked", "source": "figs/S1/s1-fish-marked.py", "function": "", "labels": ["fig:fish-marked"], "sha256": "fa58c949fc1ca0372ea5ed6b4c87f71bc0c5085e37e1b3eacff540e9e19a4acb"}</metadata>
+<!-- figure s1-fish-marked from figs/S1/s1-fish-marked.py, function tikz; fig:fish-marked -->
+<metadata id="m3-figure">{"name": "s1-fish-marked", "source": "figs/S1/s1-fish-marked.py", "function": "tikz", "labels": ["fig:fish-marked"], "sha256": "f1a83d85b60026a546bcec306c6350ee1d8a52b286a7b7713cdbf0cdcbba9078", "alt": "Nine fish in a tank. The 5 fish on the left have a line drawn across them; the 4 others have no mark."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0.2 0 L 273.68 0 L 273.68 139.02 L 0.2 139.02 Z M 0.2 0 "/>

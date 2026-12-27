@@ -1,0 +1,12 @@
+# The labels of figs/F8/f8-mstr-spectra.py in Vietnamese.
+'infinite sets': 'các tập vô hạn'
+'$1 \quad\text{and}\quad 1$': '$1 \quad\text{và}\quad 1$'
+'$\aleph_0 \quad\text{and}\quad 1$': '$\aleph_0 \quad\text{và}\quad 1$'
+'$1 \quad\text{and}\quad 2^{\aleph_1}$': '$1 \quad\text{và}\quad 2^{\aleph_1}$'
+'$\aleph_0 \quad\text{and}\quad \aleph_0$': '$\aleph_0 \quad\text{và}\quad \aleph_0$'
+'one of size $\aleph_0$': 'một ở cỡ $\aleph_0$'
+'one of size $\aleph_1$': 'một ở cỡ $\aleph_1$'
+'many of size $\aleph_0$': 'nhiều ở cỡ $\aleph_0$'
+'many of size $\aleph_1$': 'nhiều ở cỡ $\aleph_1$'
+alt:
+  f8-mstr-spectra: "Một bảng có hai cột và hai hàng. Các cột: một hoặc nhiều mô hình ở cỡ aleph_0. Các hàng: một hoặc nhiều mô hình ở cỡ aleph_1. Một và một: các tập vô hạn, 1 và 1. Nhiều và một: các trường đóng đại số, aleph_0 và 1. Một và nhiều: các thứ tự trù mật, 1 và 2 mũ aleph_1. Nhiều và nhiều: lý thuyết T_P, aleph_0 và aleph_0."

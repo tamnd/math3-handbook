@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="245.53pt" height="101.71pt" viewBox="0 0 245.53 101.71">
-<!-- figure s11-und-neg-line from figs/S11/s11-und-neg-line.py; fig:und-neg-line -->
-<metadata id="m3-figure">{"name": "s11-und-neg-line", "source": "figs/S11/s11-und-neg-line.py", "function": "", "labels": ["fig:und-neg-line"], "sha256": "86eddf02e78c3cf9c7fba2f9c7497d342ea03f18b8c622e403a618f63e3b809c"}</metadata>
+<!-- figure s11-und-neg-line from figs/S11/s11-und-neg-line.py, function tikz; fig:und-neg-line -->
+<metadata id="m3-figure">{"name": "s11-und-neg-line", "source": "figs/S11/s11-und-neg-line.py", "function": "tikz", "labels": ["fig:und-neg-line"], "sha256": "f0b7912d6e2e5e4b05b9585d230532c7e92ca90d43af19836a154ccaa969fc88", "alt": "A number line from minus 7 to 6 with a dot at minus 5, marked x, and a dot at 4. A curved arrow marked plus 9 goes above the line from minus 5 to 4, and a dashed arrow marked minus 9 goes back below the line from 4 to minus 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

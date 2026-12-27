@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180.69pt" height="168.76pt" viewBox="0 0 180.69 168.76">
-<!-- figure s23-fta-circles from figs/S23/s23-fta-circles.py; fig:fta-circles -->
-<metadata id="m3-figure">{"name": "s23-fta-circles", "source": "figs/S23/s23-fta-circles.py", "function": "", "labels": ["fig:fta-circles"], "sha256": "047f4b45a36f843ce16e6c8a474a04249047d3b5a9363710b58192f892d432e6"}</metadata>
+<!-- figure s23-fta-circles from figs/S23/s23-fta-circles.py, function tikz; fig:fta-circles -->
+<metadata id="m3-figure">{"name": "s23-fta-circles", "source": "figs/S23/s23-fta-circles.py", "function": "tikz", "labels": ["fig:fta-circles"], "sha256": "06d15f380f0a5d5a6fe5543e4ede590673ede2d5a4dced8d805ef3dfb674935f", "alt": "Three circles about 0 in the complex plane with the radii r equals 0.5, 1 and 2, and three dots. No dot lies inside the smallest circle. Two dots, one above the other, lie between the smallest and the middle circle. The third dot lies on the negative real axis between the middle and the largest circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

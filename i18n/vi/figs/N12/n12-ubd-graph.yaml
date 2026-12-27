@@ -1,0 +1,3 @@
+# The words of figs/N12/n12-ubd-graph.py in Vietnamese.
+alt:
+  n12-ubd-graph: 'Hai trục, tọa độ thứ k của x nằm ngang và tọa độ thứ k của A x thẳng đứng; trục đứng là không gian con {0} + H. Bốn đường thẳng qua gốc tọa độ với hệ số góc 1, 2, 4 và 8, có nhãn k = 1, 2, 4, 8. Khi k tăng, các đường thẳng quay dần về trục đứng, nhưng mỗi đường chỉ cắt trục này tại gốc tọa độ.'

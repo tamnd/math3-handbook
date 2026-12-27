@@ -1,3 +1,5 @@
 # The labels of figs/S11/s11-wri-odd-sum.py in Vietnamese.
 'a new pair': 'một cặp mới'
 'sum $= 12 = 2 \cdot 6$': 'tổng $= 12 = 2 \cdot 6$'
+alt:
+  s11-wri-odd-sum: 'Các viên đếm xếp thành hai hàng. Bên trái là 3 cặp và một viên màu xám, 2a cộng 1 bằng 7. Bên phải là 2 cặp và một viên màu xám, 2b cộng 1 bằng 5. Một khung ghi một cặp mới chứa hai viên màu xám. Bên cạnh ghi tổng bằng 12 bằng 2 nhân 6.'

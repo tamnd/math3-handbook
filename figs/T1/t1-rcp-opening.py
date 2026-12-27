@@ -21,8 +21,8 @@ def leg(a, p):
 assert leg(Q, P) == 1 and leg(P, Q) == -1
 
 ALT = ("A rectangle of lattice points with x from 1 to 3 and y from 1 to 5. A line from the origin with slope 11/7 "
-       "crosses the rectangle as its diagonal. Eight points below the line are filled blue, seven points above it are "
-       "hollow orange.")
+       "crosses the rectangle and leaves it at the top right corner. Eight points below the line are filled blue, "
+       "seven points above it are hollow orange.")
 
 
 @figure("t1-rcp-opening", size=(1.9, 2.9), alt=ALT)

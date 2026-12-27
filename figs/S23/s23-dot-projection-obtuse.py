@@ -5,6 +5,8 @@ Method: the script checks u . v = -7, the projection, and that u - proj_v u is p
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -110,7 +112,13 @@ U = (-3, 2)
 V = (3, 1)
 
 
-def tikz() -> str:
+ALT = ("On a grid the arrow v goes from O to the right and slightly up, and the arrow u goes up to the left. The "
+       "angle theta between them is obtuse. A dashed line from the end of u meets the line of v at a right angle "
+       "on the other side of O, and the coloured arrow proj v u goes from O to that point, against v.")
+
+
+@figure("s23-dot-projection-obtuse", alt=ALT)
+def tikz(_canvas) -> str:
     O = (0, 0)
     t = inner(U, V) / inner(V, V)
     p = mul(t, V)

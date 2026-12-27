@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-lights-out.py in Vietnamese.
 (a) before: (a) trước
 (b) after: (b) sau
+alt:
+  a1-lights-out: 'Hai bảng 5 nhân 5 ô với một mũi tên từ (a) trước đến (b) sau. Ô ở hàng 2, cột 3 được đánh dấu trong (a). Trong (b), ô này và ô ở trên nó sáng, các ô kề bên trái, bên phải và ở dưới tối, và các ô khác không thay đổi.'

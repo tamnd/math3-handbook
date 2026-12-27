@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.48pt" height="90.69pt" viewBox="0 0 339.48 90.69">
-<!-- figure n23-smby-map from figs/N23/n23-smby-map.py, function chart; no label -->
-<metadata id="m3-figure">{"name": "n23-smby-map", "source": "figs/N23/n23-smby-map.py", "function": "chart", "labels": [], "sha256": "4131b987bf24fc0245c8efee59eef9fae1afe0fa89061c8e173f61de14f5e15a", "alt": "Bảy ô với các mũi tên từ trái sang phải. Từ ô “hội tụ” có một mũi tên đi lên về bên phải đến (C, k) và một mũi tên đi xuống về bên phải đến (E, q). Ở hàng trên, các mũi tên đi từ (C, k) đến (C, l) rồi đến Abel. Ở hàng dưới, các mũi tên đi từ (E, q) đến (E, r) rồi đến Borel."}</metadata>
+<!-- figure n23-smby-map from figs/N23/n23-smby-map.py, function chart; fig:smby-map -->
+<metadata id="m3-figure">{"name": "n23-smby-map", "source": "figs/N23/n23-smby-map.py", "function": "chart", "labels": ["fig:smby-map"], "sha256": "4131b987bf24fc0245c8efee59eef9fae1afe0fa89061c8e173f61de14f5e15a", "alt": "Bảy ô với các mũi tên từ trái sang phải. Từ ô “hội tụ” có một mũi tên đi lên về bên phải đến (C, k) và một mũi tên đi xuống về bên phải đến (E, q). Ở hàng trên, các mũi tên đi từ (C, k) đến (C, l) rồi đến Abel. Ở hàng dưới, các mũi tên đi từ (E, q) đến (E, r) rồi đến Borel."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

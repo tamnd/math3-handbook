@@ -7,6 +7,8 @@ z + 1/z = 2 cos theta, and draws the rhombus 0, z, z + 1/z, 1/z.
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -96,7 +98,13 @@ def polar(r, t):
 S = 1.9
 
 
-def tikz() -> str:
+ALT = ("A tinted parallelogram in the complex plane. Arrows go from the origin to z at the angle theta above the "
+       "real axis and to 1 over z equals z bar at the angle theta below it. The diagonal arrow lies on the real "
+       "axis and ends at 2 cosine theta. Dashed arcs of a circle pass through z and z bar.")
+
+
+@figure("s23-moivre-z-plus-inverse", alt=ALT)
+def tikz(_canvas) -> str:
     t = math.radians(50)
     z = polar(1, t)
     zi = 1 / z

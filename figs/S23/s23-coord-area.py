@@ -6,6 +6,8 @@ this against (a1 b2 - a2 b1)/2 and the shoelace formula.
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -111,7 +113,12 @@ A = (5, 2)
 B = (2, 4)
 
 
-def tikz() -> str:
+ALT = ("A tinted triangle with the corners O, A (a1, a2) and B (b1, b2) on a grid. It lies inside the rectangle "
+       "with the opposite corners O and (a1, b2); A is on the right side of the rectangle and B on its top side.")
+
+
+@figure("s23-coord-area", alt=ALT)
+def tikz(_canvas) -> str:
     O = (0, 0)
     K = (A[0], B[1])
     assert 0 < B[0] < A[0] and 0 < A[1] < B[1]

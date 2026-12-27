@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="402.28pt" height="148.44pt" viewBox="0 0 402.28 148.44">
-<!-- figure s23-space-skew from figs/S23/s23-space-skew.py; fig:space-skew -->
-<metadata id="m3-figure">{"name": "s23-space-skew", "source": "figs/S23/s23-space-skew.py", "function": "", "labels": ["fig:space-skew"], "sha256": "14f5e70fde7346c21cd16ab9090a7bf761d0703b9c2d38c4a9c5b1dfb83961eb"}</metadata>
+<!-- figure s23-space-skew from figs/S23/s23-space-skew.py, function tikz; fig:space-skew -->
+<metadata id="m3-figure">{"name": "s23-space-skew", "source": "figs/S23/s23-space-skew.py", "function": "tikz", "labels": ["fig:space-skew"], "sha256": "c484367749c2effb6a52a2789dea9aa0ad2f3219cac7b44cd8fcd4c95f2c05f4", "alt": "Ba hình lập phương, mỗi hình có đường thẳng l dọc theo cạnh trên ở phía trước bên trái và đường thẳng m dọc theo một cạnh khác. (a), cắt nhau: m là cạnh đứng phía trước và cắt l tại một đỉnh được đánh dấu. (b), song song: m là cạnh trên ở phía sau, cùng phương với l. (c), chéo nhau: m là cạnh đứng ở bên phải, khác phương với l và không cắt l."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

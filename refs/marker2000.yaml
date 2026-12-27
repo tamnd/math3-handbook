@@ -1,0 +1,12 @@
+key: marker2000
+type: chapter
+authors: [David Marker]
+title: Introduction to Model Theory
+booktitle: "Model Theory, Algebra, and Geometry"
+publisher: Cambridge University Press
+year: 2000
+pages: 15-36
+doi: 10.1017/9781009701464.002
+url: https://library.slmath.org/books/Book39/files/marker.pdf
+open: true
+note: Lecture notes that go from structures and compactness to quantifier elimination, model completeness and types in a few pages.

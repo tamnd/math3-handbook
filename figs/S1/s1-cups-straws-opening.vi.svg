@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.62pt" height="112.77pt" viewBox="0 0 329.62 112.77">
-<!-- figure s1-cups-straws-opening from figs/S1/s1-cups-straws-opening.py; fig:cups-straws-opening -->
-<metadata id="m3-figure">{"name": "s1-cups-straws-opening", "source": "figs/S1/s1-cups-straws-opening.py", "function": "", "labels": ["fig:cups-straws-opening"], "sha256": "fa43ad8d5f131971e239a4570ef2fcf058e5947801e8dab541f96082287953b6"}</metadata>
+<!-- figure s1-cups-straws-opening from figs/S1/s1-cups-straws-opening.py, function tikz; fig:cups-straws-opening -->
+<metadata id="m3-figure">{"name": "s1-cups-straws-opening", "source": "figs/S1/s1-cups-straws-opening.py", "function": "tikz", "labels": ["fig:cups-straws-opening"], "sha256": "e1f7688deaf75299a977307e2e5d8e763ae46b3e97ebfc97e1d798d6df252eb8", "alt": "Một hàng ngắn gồm 6 cái cốc đứng sát nhau, và ở dưới là một hàng dài hơn gồm 5 ống hút đứng cách xa nhau. Lan đứng bên cạnh với một dấu hỏi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

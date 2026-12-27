@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="118.24pt" height="119.65pt" viewBox="0 0 118.24 119.65">
-<!-- figure s23-space-line-plane from figs/S23/s23-space-line-plane.py; fig:space-line-plane -->
-<metadata id="m3-figure">{"name": "s23-space-line-plane", "source": "figs/S23/s23-space-line-plane.py", "function": "", "labels": ["fig:space-line-plane"], "sha256": "464cef7fb625a277ad8a470fa16d18c8f997a9eae1bd82324b86dd30b5c312b4"}</metadata>
+<!-- figure s23-space-line-plane from figs/S23/s23-space-line-plane.py, function tikz; fig:space-line-plane -->
+<metadata id="m3-figure">{"name": "s23-space-line-plane", "source": "figs/S23/s23-space-line-plane.py", "function": "tikz", "labels": ["fig:space-line-plane"], "sha256": "d5471896f4cb397f12bb2c3aab58302f085a41af81475d4854f807084d856d9f", "alt": "A tinted slanted plane x minus y plus 2z equals 4 and a steep line through it. The line meets the plane at the marked point (2, 2, 2). The part above this point is solid; the part below, with the point A, is dashed, since it lies behind the plane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

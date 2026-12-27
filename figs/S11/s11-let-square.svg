@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="213.22pt" height="80.89pt" viewBox="0 0 213.22 80.89">
-<!-- figure s11-let-square from figs/S11/s11-let-square.py; fig:let-square -->
-<metadata id="m3-figure">{"name": "s11-let-square", "source": "figs/S11/s11-let-square.py", "function": "", "labels": ["fig:let-square"], "sha256": "69239a9c715dbf3c873be9598defe00d84c9643f7327a919439f4e4e347f6146"}</metadata>
+<!-- figure s11-let-square from figs/S11/s11-let-square.py, function tikz; fig:let-square -->
+<metadata id="m3-figure">{"name": "s11-let-square", "source": "figs/S11/s11-let-square.py", "function": "tikz", "labels": ["fig:let-square"], "sha256": "e52378dcd6d2f24fe3a00e24414e432ab5b2c6153ecc80b2c99c23891632ad3e", "alt": "Four squares on one level, made of small squares: 1 for n equal to 1, 2 rows of 2 for n equal to 2, 3 rows of 3 for n equal to 3, and 4 rows of 4 for n equal to 4. Under them n squared is 1, 4, 9 and 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

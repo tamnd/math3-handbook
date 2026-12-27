@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.04pt" height="140.27pt" viewBox="0 0 376.04 140.27">
 <!-- figure n12-mmax-ritz from figs/N12/n12-mmax-ritz.py, function ritz; fig:mmax-ritz -->
-<metadata id="m3-figure">{"name": "n12-mmax-ritz", "source": "figs/N12/n12-mmax-ritz.py", "function": "ritz", "labels": ["fig:mmax-ritz"], "sha256": "078af8ecea7f1e3bf2e5baaeb59d6f99219ec4a061d0baf390d86191228458c5", "alt": "Two panels. Left: four sequences of dots against n from 1 to 24, starting at n = 1, 2, 3, 4 and falling in steps onto dashed lines at 1.06, 3.80, 7.46 and 11.64. Right: the logarithm of the errors against n; each sequence falls roughly along a straight line, the lowest fastest, to about 1e-7 at n = 24 for the first."}</metadata>
+<metadata id="m3-figure">{"name": "n12-mmax-ritz", "source": "figs/N12/n12-mmax-ritz.py", "function": "ritz", "labels": ["fig:mmax-ritz"], "sha256": "078af8ecea7f1e3bf2e5baaeb59d6f99219ec4a061d0baf390d86191228458c5", "alt": "Hai phần. Bên trái: bốn dãy chấm theo n từ 1 đến 24, bắt đầu tại n = 1, 2, 3, 4 và hạ theo từng bậc xuống các đường nét đứt ở 1.06, 3.80, 7.46 và 11.64. Bên phải: lôgarit của các sai số theo n; mỗi dãy giảm gần như theo một đường thẳng, dãy thấp nhất giảm nhanh nhất, xuống khoảng 1e-7 tại n = 24 với giá trị thứ nhất."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

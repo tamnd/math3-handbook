@@ -5,6 +5,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 A, B, R = 2, 7, 19
 HALF, PAN = 1.6, 2.4
 WID = 2 * HALF + PAN
@@ -17,6 +19,12 @@ def scale(v):
     return code, WID, f"$x = {v}$"
 
 
-def tikz() -> str:
+ALT = ("Two balances, each with 2 boxes and 7 squares on the left pan and 19 squares on the right pan. Left, (a), "
+       "x equals 6: 2 times 6 plus 7 equals 19, and the balance is level. Right, (b), x equals 13: 2 times 13 plus "
+       "7 equals 33, and the left pan hangs lower.")
+
+
+@figure("s11-und-check", alt=ALT)
+def tikz(_canvas) -> str:
     assert A * 6 + B == R and A * 13 + B == 33
     return panels([scale(6), scale(13)], gap=1.0, ycap=-0.65)

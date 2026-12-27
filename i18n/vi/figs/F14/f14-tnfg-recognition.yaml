@@ -1,0 +1,8 @@
+# The labels of figs/F14/f14-tnfg-recognition.py in Vietnamese.
+'$\mathcal{C} \text{ abelian, } \omega \text{ exact and faithful}$': '$\mathcal{C} \text{ abel, } \omega \text{ khớp và trung thành}$'
+'$\text{algebra } H$': '$\text{đại số } H$'
+'$\text{unit } I$': '$\text{vật đơn vị } I$'
+'$\text{left duals } X^*$': '$\text{đối ngẫu trái } X^*$'
+'$\text{symmetry, respected by } \omega$': '$\text{phép đối xứng, tương thích với } \omega$'
+alt:
+  f14-tnfg-recognition: "Một bảng có hai cột, C cùng với omega ở bên trái và H = End(omega) ở bên phải, và mỗi hàng có một mũi tên hai đầu. C abel với omega khớp và trung thành ứng với đại số H. Tích tensor X tensor Y ứng với phép đối nhân Delta từ H đến H tensor H. Vật đơn vị I ứng với đối đơn vị epsilon từ H đến K. Các đối ngẫu trái X sao ứng với ánh xạ đối cực S từ H đến H. Một phép đối xứng tương thích với omega ứng với Delta = tau Delta."

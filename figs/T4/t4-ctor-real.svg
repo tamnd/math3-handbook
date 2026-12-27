@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.53pt" height="216.05pt" viewBox="0 0 305.53 216.05">
 <!-- figure t4-ctor-real from figs/T4/t4-ctor-real.py, function real; fig:ctor-real -->
-<metadata id="m3-figure">{"name": "t4-ctor-real", "source": "figs/T4/t4-ctor-real.py", "function": "real", "labels": ["fig:ctor-real"], "sha256": "291e12c0e2dbd97fecaa054177fb70b9ec9504136736974b2e5e80a17ec22f22", "alt": "Four panels in two rows. Top left: a rectangular grid of lattice points with the cell 0, omega_1, omega_1 + omega_2, omega_2 outlined; a thick solid line along the real axis and a thick dashed line halfway up. Top right: the curve y^2 + y = x^3 - x, a solid branch and a dashed oval. Bottom left: a rhombic grid of lattice points with the cell outlined and a thick solid line along the real axis only. Bottom right: the curve y^2 = x^3 - 2, one solid piece to the right of x = 2^(1/3)."}</metadata>
+<metadata id="m3-figure">{"name": "t4-ctor-real", "source": "figs/T4/t4-ctor-real.py", "function": "real", "labels": ["fig:ctor-real"], "sha256": "04760693eeff506da6395a3ada9b70f11b960d65f46e57eb97bf4e55992af9d3", "alt": "Four panels in two rows. Top left: a rectangle with the lattice points 0, omega_1, omega_1 + omega_2 and omega_2 at its corners; a thick solid line along the real axis and a thick dashed line halfway up. Top right: the curve y^2 + y = x^3 - x, a solid branch and a dashed oval. Bottom left: a slanted cell with lattice points at its corners and a thick solid line along the real axis only. Bottom right: the curve y^2 = x^3 - 2, one solid piece to the right of x = 2^(1/3)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

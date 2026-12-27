@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="131.32pt" viewBox="0 0 378.1 131.32">
 <!-- figure g17-grow-steps from figs/G17/g17-grow-steps.py, function steps; fig:grow-steps -->
-<metadata id="m3-figure">{"name": "g17-grow-steps", "source": "figs/G17/g17-grow-steps.py", "function": "steps", "labels": ["fig:grow-steps"], "sha256": "813e2392cb527dbb07b0d767b3e14096249d6aa8fc3603333e37883c44315338", "alt": "Two rows of boxes. The lower row says: the growth of G is at most C n to the d; G acts on V with a finite dimension that is not 0; a subgroup G' of finite index maps onto Z; the kernel K has the degree d - 1; G is virtually nilpotent. The upper row has harmonic functions, unitary groups, growth of a kernel and solvable groups, with arrows to the steps between the lower boxes. A dashed arrow goes back from the kernel to the first box."}</metadata>
+<metadata id="m3-figure">{"name": "g17-grow-steps", "source": "figs/G17/g17-grow-steps.py", "function": "steps", "labels": ["fig:grow-steps"], "sha256": "813e2392cb527dbb07b0d767b3e14096249d6aa8fc3603333e37883c44315338", "alt": "Hai hàng hộp. Hàng dưới ghi: tăng trưởng của G không quá C n mũ d; G tác động lên V có số chiều hữu hạn và khác 0; một nhóm con G' có chỉ số hữu hạn có ánh xạ toàn ánh lên Z; hạt nhân K có bậc d - 1; G là nhóm lũy linh ảo. Hàng trên có hàm điều hòa, nhóm unita, tăng trưởng của một hạt nhân và nhóm giải được, với các mũi tên đến các bước giữa các hộp dưới. Một mũi tên nét đứt quay lại từ hạt nhân đến hộp đầu tiên."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

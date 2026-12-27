@@ -6,6 +6,8 @@ projection of F onto d and that the rest is at a right angle to d.
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -110,7 +112,13 @@ def arc(v, a, b, r=0.6, dx=0.0, col="ink!70", text=None, d=0.32):
 ANG = math.radians(30)
 
 
-def tikz() -> str:
+ALT = ("A sled on level ground is pulled by a rope that rises to the right at 30 degrees. The arrow F lies along "
+       "the rope. A coloured arrow along the ground direction, the part along d, ends right below the end of F at "
+       "a right angle. Below the ground the arrow d shows the move to the right.")
+
+
+@figure("s23-dot-opening", alt=ALT)
+def tikz(_canvas) -> str:
     A = (1.6, 0.45)                      # where the rope meets the sled
     F = (3 * math.cos(ANG), 3 * math.sin(ANG))
     D = (4.5, 0)

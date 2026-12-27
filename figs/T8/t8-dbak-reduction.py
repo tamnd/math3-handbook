@@ -32,8 +32,9 @@ def curve(n):
 
 assert [n for n in range(M + 1) if curve(n) >= EPS][-1] == 18
 
-ALT = ("Axes with n from 0 to 100 and distances from 0 to 0.4. A shaded strip lies between 0.15 and 0.25, with a dashed middle "
-       "line. A row of points crosses the strip slowly. A curve falls steeply and is below the strip from n = 19 on.")
+ALT = ("Axes with n from 0 to 100 and distances from 0 to 0.4. A shaded strip lies between 0.15 and 0.25, with a "
+       "dashed middle line. A row of points rises slowly from the middle line to the upper edge of the strip. A "
+       "curve falls steeply and is below the strip from n = 19 on.")
 
 
 @figure("t8-dbak-reduction", size=(4.8, 2.4), aspect="auto", alt=ALT)

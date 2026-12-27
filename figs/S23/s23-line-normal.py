@@ -5,6 +5,8 @@ Method: a = (2, 1.5), n = (1, 2), direction d = (-2, 1); P = a + 1.1 d and a poi
 checks n . d = 0, n . (p - a) = 0 and n . (q - a) != 0.
 """
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -43,7 +45,13 @@ A, N, D = (2.0, 1.5), (1.0, 2.0), (-2.0, 1.0)
 S = 1.0
 
 
-def tikz() -> str:
+ALT = ("A falling line through the points P and A. At A a coloured arrow n stands at a right angle to the line. "
+       "The arrow from A to P lies along the line. A dashed arrow goes from A to a point Q off the line and is not "
+       "at a right angle to n.")
+
+
+@figure("s23-line-normal", alt=ALT)
+def tikz(_canvas) -> str:
     assert dot(N, D) == 0
     P = add(A, D, 1.1)
     Q = (3.6, 3.4)

@@ -14,7 +14,7 @@ Let $A \subseteq M$. The language $\mathcal{L}(A)$ is $\mathcal{L}$ with a new c
 
 An *extension* has more elements, and an *expansion* has more symbols on the same elements. The ordered field $(\mathbb{R}, +, \cdot, <)$ is an expansion of $(\mathbb{R}, <)$, and it is an extension of $(\mathbb{Q}, +, \cdot, <)$. The definition of truth (@def:fol-satisfaction) uses only the universe and the symbols that occur in the formula. So an $\mathcal{L}$-formula says the same in $\mathfrak{M}'$ as in $\mathfrak{M}$.
 
-More symbols can give more definable sets, and they leave fewer automorphisms, or the same ones. @fig:mstr-names shows this for one name.
+More symbols can give more definable sets, and they leave fewer automorphisms, or the same ones. @fig:mstr-names shows this for two names.
 
 ::: figure fig:mstr-names {fig=f8-mstr-names width=0.95}
 Above: the order $(\mathbb{Z}, <)$. The shift by 1 moves each point and is an automorphism. Below: the same order with the names $c_0$ and $c_3$ for two points. The shift is no automorphism now, because it moves the points that have names. The picture shows eight of the infinitely many points.

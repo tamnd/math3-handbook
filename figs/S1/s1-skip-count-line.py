@@ -8,9 +8,16 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
-def tikz() -> str:
+ALT = ("Three number lines with ten equal jumps each, starting at 0. Top, (a): jumps of 2 up to 20. Middle, (b): "
+       "jumps of 5 up to 50. Bottom, (c): jumps of 10 up to 100.")
+
+
+@figure("s1-skip-count-line", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     rows = [(2, 20, 0.6), (5, 50, 0.24), (10, 100, 0.12)]
     for i, (by, end, step) in enumerate(rows):

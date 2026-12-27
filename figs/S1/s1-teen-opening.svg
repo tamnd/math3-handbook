@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="249.13pt" height="68.56pt" viewBox="0 0 249.13 68.56">
-<!-- figure s1-teen-opening from figs/S1/s1-teen-opening.py; fig:teen-opening -->
-<metadata id="m3-figure">{"name": "s1-teen-opening", "source": "figs/S1/s1-teen-opening.py", "function": "", "labels": ["fig:teen-opening"], "sha256": "210f0252d7c744d27ac41a296c8108ebc1aafc91d157bf9aeb7d365d78901de8"}</metadata>
+<!-- figure s1-teen-opening from figs/S1/s1-teen-opening.py, function tikz; fig:teen-opening -->
+<metadata id="m3-figure">{"name": "s1-teen-opening", "source": "figs/S1/s1-teen-opening.py", "function": "tikz", "labels": ["fig:teen-opening"], "sha256": "06f7d7491784fe98b3c9f08e766860fdb70fb3908bab63caa3ecf585f9adec76", "alt": "An egg box with two rows of five places, all full, and beside it a bowl with 3 eggs."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0.36 0 L 154 0 L 154 68.12 L 0.36 68.12 Z M 0.36 0 "/>

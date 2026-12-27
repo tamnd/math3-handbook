@@ -4,10 +4,17 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 NS = [1, 2, 3, 4, 5, 6]
 
 
-def tikz() -> str:
+ALT = ("A table of the number of squares n from 1 to 6. The row of matches reads 4, 7, 10, 13, 16, 19. A curved "
+       "arrow marked plus 3 goes from each number of matches to the next.")
+
+
+@figure("s11-let-match-table", alt=ALT)
+def tikz(_canvas) -> str:
     code, vals = value_table([("{matches}", lambda n: 3 * n + 1)], NS, letter="{squares $n$}", first=2.2, colw=1.0)
     out = code
     for j in range(len(NS) - 1):

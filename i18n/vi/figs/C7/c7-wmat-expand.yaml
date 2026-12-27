@@ -1,0 +1,5 @@
+# The labels of figs/C7/c7-wmat-expand.py in Vietnamese.
+'(a)~before': '(a)~trước'
+'(b)~after': '(b)~sau'
+alt:
+  c7-wmat-expand: 'Hai khung. Bên trái: một hình tròn trắng lớn chứa một chu trình gồm năm nút nhỏ, trong đó có p ở bên trái và q ở bên phải. Một cạnh mảnh nối một nút được tô ở ngoài với p, và một cạnh đậm nối q với một nút được tô khác ở ngoài. Bên phải: hình tròn lớn không còn nữa. Đường từ nút được tô bên trái đi qua p, một nút được tô ở trên cùng và q tới nút được tô bên phải. Các cạnh của nó lần lượt là mảnh, đậm, mảnh và đậm, còn p và q có màu trắng. Hai nút ở dưới có màu xám với viền nét đứt, một cạnh đậm nối chúng với nhau, và các cạnh nét chấm nối chúng với p và với q.'

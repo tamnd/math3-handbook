@@ -7,6 +7,8 @@ can be seen; the script checks that cos and sin of each angle give z/|z|.
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -102,7 +104,14 @@ def spiral(t1, r0, r1, dx):
     return path(pts, "constr, draw=accent, line width=0.6pt, -{Stealth[length=4pt]}", dx)
 
 
-def tikz() -> str:
+ALT = ("Three panels with the same arrow to a point z on a dashed circle, up to the left. (a), theta equals 2 pi "
+       "over 3: the turn goes straight to z, counterclockwise. (b), theta equals 2 pi over 3 plus 2 pi: the turn "
+       "goes once more around 0 before it stops at z. (c), theta equals minus 4 pi over 3: the turn goes clockwise "
+       "to z.")
+
+
+@figure("s23-polar-argument", alt=ALT)
+def tikz(_canvas) -> str:
     z = complex(-1, math.sqrt(3))
     angles = [2 * math.pi / 3, 2 * math.pi / 3 + 2 * math.pi, 2 * math.pi / 3 - 2 * math.pi]
     for t in angles:

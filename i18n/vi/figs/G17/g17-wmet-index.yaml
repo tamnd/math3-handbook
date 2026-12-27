@@ -1,3 +1,5 @@
 # The labels of figs/G17/g17-wmet-index.py in Vietnamese.
 '(a)~the ball of radius $4$': '(a)~hình cầu bán kính $4$'
 '(b)~the quotient by $H$': '(b)~thương theo $H$'
+alt:
+  g17-wmet-index: 'Bên trái: một cây phân nhánh từ tâm thành các hình chữ thập nhỏ dần. Các chấm lần lượt là đặc và rỗng dọc theo mỗi đường nằm ngang và giữ nguyên loại dọc theo mỗi đường thẳng đứng. Bên phải: hai đỉnh, H đặc và Ha rỗng. Một mũi tên đậm ghi a đi từ H đến Ha, một mũi tên mảnh ghi a đi ngược lại, và mỗi đỉnh có một khuyên ghi b.'

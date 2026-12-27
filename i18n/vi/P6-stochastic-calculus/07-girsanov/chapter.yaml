@@ -1,0 +1,9 @@
+title: "Định lý Girsanov"
+budget: 30
+concepts: [density-process, girsanov-theorem, novikov-criterion, kazamaki-criterion, cameron-martin-space, cameron-martin-theorem, inverse-gaussian-distribution]
+figures: [p6-girs-drift, p6-girs-reweight, p6-girs-density-process, p6-girs-strict, p6-girs-cameron-martin, p6-girs-ou-weight, p6-girs-bounded-drift, p6-girs-inverse-gaussian, p6-girs-likelihood]
+sources: [cameronmartin1944, cameronmartin1945, girsanov1960, benes1971, novikov1972, zvonkin1974, kazamaki1977, veretennikov1981, karatzasshreve1991, revuzyor1999, legall2016, oksendal2003, morters2010, kutoyants2004, mathlib2026, degenneledvinkamarionpfaffelhuber2025, coelho2026]
+source: content/P6-stochastic-calculus/07-girsanov/chapter.yaml
+source_hash: "ba279620"
+translator: agent
+reviewed_by: ""

@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/F8-model-theory/00-front/01-f8-how-to-use.md
-source_hash: "c862c671"
+source_hash: "fd55ef09"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,13 +20,13 @@ Mười ba chương của cuốn sách này, với tên ngắn, trong các khung
 
 Một khóa học logic nhìn vào một công thức và hỏi nó có đúng hay không, hoặc nó có một chứng minh hay không. Cuốn sách này nhìn vào mọi mô hình của một lý thuyết cùng một lúc. Nó hỏi các mô hình có thể có những phần tử nào, một công thức có thể cắt ra những tập nào trong chúng, và có bao nhiêu mô hình. Các câu hỏi này thuộc về logic, nhưng câu trả lời thường là các định lý của đại số, hình học và tổ hợp.
 
-Đây là ba ví dụ. Hãy lấy một câu về phép cộng và phép nhân. Nếu câu này đúng trong $\mathbb{C}$, thì nó đúng trong mỗi trường đóng đại số có đặc trưng $p$, với mọi số nguyên tố $p$ trừ một số hữu hạn. Chương 5 chứng minh điều đó, và dùng các trường hữu hạn để chứng minh một định lý về các ánh xạ của $\mathbb{C}^n$. Một đa thức nhiều biến với hệ số thực mà không nhận giá trị âm tại điểm nào là một tổng các bình phương của các thương của các đa thức. Đó là bài toán thứ mười bảy của Hilbert, và ở Chương 6 một lập luận ngắn với các mô hình giải được nó. Ví dụ thứ ba nói về các đồ thị hữu hạn. Trong ít nhất 99.8 phần trăm các đồ thị trên các đỉnh từ 1 đến 50, hai đỉnh bất kỳ có một đỉnh kề chung. Chương 9 chứng minh rằng mỗi câu bậc nhất về đồ thị đúng trong hầu hết các đồ thị hữu hạn lớn hoặc trong hầu như không đồ thị nào, và một đồ thị vô hạn quyết định trường hợp nào xảy ra.
+Đây là ba ví dụ. Hãy lấy một câu về phép cộng và phép nhân. Nếu câu này đúng trong $\mathbb{C}$, thì nó đúng trong mỗi trường đóng đại số có đặc số $p$, với mọi số nguyên tố $p$ trừ một số hữu hạn. Chương 5 chứng minh điều đó, và dùng các trường hữu hạn để chứng minh một định lý về các ánh xạ của $\mathbb{C}^n$. Một đa thức nhiều biến với hệ số thực mà không nhận giá trị âm tại điểm nào là một tổng các bình phương của các thương của các đa thức. Đó là bài toán thứ mười bảy của Hilbert, và ở Chương 6 một lập luận ngắn với các mô hình giải được nó. Ví dụ thứ ba nói về các đồ thị hữu hạn. Trong ít nhất 99.8 phần trăm các đồ thị trên các đỉnh từ 1 đến 50, hai đỉnh bất kỳ có một đỉnh kề chung. Chương 9 chứng minh rằng mỗi câu bậc nhất về đồ thị đúng trong hầu hết các đồ thị hữu hạn lớn hoặc trong hầu như không đồ thị nào, và một đồ thị vô hạn quyết định trường hợp nào xảy ra.
 
 Khi học xong cuốn sách, bạn có thể:
 
 - dùng tính compact để đi từ các mảnh hữu hạn tới một đối tượng vô hạn, và để tìm một mô hình có một phần tử mà bạn muốn;
 - chứng minh tính chất khử lượng từ của một lý thuyết bằng một tiêu chuẩn, và đọc từ đó những tập nào là định nghĩa được;
-- chuyển một phát biểu giữa $\mathbb{C}$ và các trường có đặc trưng lớn, và giữa $\mathbb{R}$ và mọi trường đóng thực;
+- chuyển một phát biểu giữa $\mathbb{C}$ và các trường có đặc số lớn, và giữa $\mathbb{R}$ và mọi trường đóng thực;
 - dùng một thuật toán để quyết định một câu về các số thực, hoặc về các số nguyên với phép cộng, có đúng hay không;
 - mô tả các phần tử mà một mô hình có thể có bằng kiểu của chúng, thực hiện các kiểu trong một mô hình lớn, và bỏ qua chúng trong một mô hình nhỏ;
 - đếm các mô hình đếm được của một lý thuyết trong các ví dụ chuẩn, và giải thích vì sao số đó không bao giờ là hai;
@@ -58,7 +58,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng đến.
 4. Các mục. Mỗi khái niệm mới được chỉ ra ngay trên cùng vài ví dụ. Sau đó là các định lý với chứng minh đầy đủ, và thêm ví dụ. Một chứng minh dài bắt đầu bằng kế hoạch của nó, nói bằng lời. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Các Chương 4, 5, 6, 8, 9 và 13 có các chương trình viết bằng ngôn ngữ Go. Chúng quyết định các câu, chiếu các tập, đếm các kiểu, dựng các đồ thị và đếm các ô. Chúng nằm trong thư mục `examples/F8` của mã nguồn cuốn sách, cùng các phép thử kiểm tra các số của chúng.
-6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có ngôn ngữ bậc nhất, siêu tích, tính compact và tiêu chuẩn Vaught. Vào cuối năm 2026, nó chưa có hạng Morley và chưa có lý thuyết về sự rẽ nhánh. Các khung có tên "Trong Lean", ở những chương có chúng, cho tên Lean và phát biểu Lean của một kết quả. Bạn có thể bỏ qua các khung đó. Mỗi chương có nhiều nhất một bài tập trong Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có ngôn ngữ bậc nhất, siêu tích, tính compact và tiêu chuẩn Vaught. Vào cuối năm 2026, nó chưa có hạng Morley và chưa có lý thuyết về sự rẽ nhánh. Các khung có tên "Trong Lean", ở những chương có chúng, cho tên Lean và phát biểu Lean của một kết quả. Bạn có thể bỏ qua các khung đó. Mỗi chương có nhiều nhất một bài tập trong Lean. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 9. Một bản tóm tắt.
@@ -97,7 +97,7 @@ $\mathfrak{M} \equiv \mathfrak{N}$ nói rằng cùng những câu đúng trong h
 
 $\operatorname{tp}(a/A)$ là kiểu của $a$ trên $A$, tức là tập mọi công thức với tham số lấy từ $A$ mà $a$ thỏa mãn. $S_n(A)$ là tập mọi kiểu đầy đủ trên $A$ theo $n$ biến. $\operatorname{acl}(A)$ là bao đóng đại số của $A$ trong một cấu trúc và $\operatorname{dcl}(A)$ là bao đóng định nghĩa được. $\operatorname{MR}$ là hạng Morley.
 
-Các lý thuyết có tên ngắn là $\operatorname{DLO}$ cho các thứ tự tuyến tính trù mật không có điểm đầu mút, $\operatorname{ACF}$ cho các trường đóng đại số, $\operatorname{ACF}_p$ cho các trường đóng đại số có đặc trưng $p$, và $\operatorname{RCF}$ cho các trường đóng thực. “Đếm được” nghĩa là hữu hạn hoặc có cỡ $\aleph_0$. Một tham chiếu như “F2, Mục 8.3” chỉ tới một mục của F2.
+Các lý thuyết có tên ngắn là $\operatorname{DLO}$ cho các thứ tự tuyến tính trù mật không có điểm đầu mút, $\operatorname{ACF}$ cho các trường đóng đại số, $\operatorname{ACF}_p$ cho các trường đóng đại số có đặc số $p$, và $\operatorname{RCF}$ cho các trường đóng thực. “Đếm được” nghĩa là hữu hạn hoặc có cỡ $\aleph_0$. Một tham chiếu như “F2, Mục 8.3” chỉ tới một mục của F2.
 
 ## Năm phần
 

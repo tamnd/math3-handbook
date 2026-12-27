@@ -1,0 +1,3 @@
+# The labels of figs/C7/c7-wmat-prices.py in Vietnamese.
+alt:
+  c7-wmat-prices: 'Một bảng có các hàng 1 đến 4 và các cột a đến d. Hàng 1 có 3, 1, 4, 2, hàng 2 có 3, 3, 1, 4, hàng 3 có 7, 2, 3, 1 và hàng 4 có 7, 1, 5, 3. Các giá của các hàng là 3, 1, 2, 3, và các giá của các cột là 0, trừ 2, 0, trừ 1. Các ô 1a, 1b, 1d, 2c, 3d và 4b có khung đậm, và các ô 1a, 2c, 3d và 4b được tô.'

@@ -1,7 +1,7 @@
 ---
 title: "Tổn thất và rủi ro"
 source: content/P7-mathematical-statistics/02-decision-theory/02-dcsn-risk.md
-source_hash: "69948ecc"
+source_hash: "815366c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,12 +24,12 @@ Người dùng một quy tắc ngẫu nhiên hóa nhìn thấy $x$, rồi rút m
 
 ::: definition def:dcsn-risk (Hàm rủi ro)
 **Hàm rủi ro** của một quy tắc $\delta$ là
-$$ R(\theta, \delta) = E_\theta L(\theta, \delta(X)) = \int_{\mathcal{X}} \int_A L(\theta, a) \, \delta(x, da) \, P_\theta(dx) , \qquad \theta \in \Theta , $$ {#eq:dcsn-risk}
+$$ R(\theta, \delta) = E_\theta L(\theta, \delta(X)) = \int_{\mathcal{X}} \int_A L(\theta, a) \, \delta(x, da) \, P_\theta(dx) , \quad \theta \in \Theta , $$ {#eq:dcsn-risk}
 với giá trị trong $[0, \infty]$.
 :::
 
 Để ước lượng một tham số trong $\mathbb{R}^k$, ta lấy $A = \mathbb{R}^k$. Với tổn thất bình phương $L(\theta, a) = \lvert a - \theta \rvert^2$, rủi ro là [[mean-squared-error|sai số bình phương trung bình]]. Với một kiểm định $\Theta_0$ đối với $\Theta_1 = \Theta \setminus \Theta_0$, ta lấy $A = \{0, 1\}$, trong đó $1$ nghĩa là ta bác bỏ $\Theta_0$, và cho tổn thất bằng $1$ nếu quyết định sai và $0$ nếu quyết định đúng. Khi đó một quy tắc là một hàm $\phi(x) = \delta(x, \{1\})$, tức xác suất ta bác bỏ sau khi nhìn thấy $x$. Đây là một [[randomized-test|kiểm định ngẫu nhiên hóa]], và
-$$ R(\theta, \phi) = E_\theta \, \phi(X) \ \text{ với } \theta \in \Theta_0 , \qquad R(\theta, \phi) = 1 - E_\theta \, \phi(X) \ \text{ với } \theta \in \Theta_1 . $$ {#eq:dcsn-test-risk}
+$$ \begin{aligned} R(\theta, \phi) &= E_\theta \, \phi(X) \ \text{ với } \theta \in \Theta_0 , \\ R(\theta, \phi) &= 1 - E_\theta \, \phi(X) \ \text{ với } \theta \in \Theta_1 . \end{aligned} $$ {#eq:dcsn-test-risk}
 
 ::: definition def:dcsn-admissible (Quy tắc tốt hơn hẳn và quy tắc chấp nhận được)
 Một quy tắc $\delta'$ *tốt hơn hẳn* quy tắc $\delta$ nếu $R(\theta, \delta') \le R(\theta, \delta)$ với mọi $\theta \in \Theta$, và bất đẳng thức là ngặt với ít nhất một $\theta$. Một **quy tắc chấp nhận được** là một quy tắc mà không quy tắc nào, ngẫu nhiên hóa hay không, tốt hơn hẳn nó. Các quy tắc khác được gọi là *không chấp nhận được*.
@@ -75,7 +75,7 @@ Cho tập các hành động $A \subseteq \mathbb{R}^k$ là lồi, và cho $a \m
 *Phần 1.* Hàm $x \mapsto \int \lvert a \rvert \, \delta(x, da)$ đo được, và $\bar\delta$ cũng vậy. Theo @lem:dcsn-jensen, $\bar\delta(x) \in A$ với mọi $x$. Tập mà trên đó ta tự đặt $\bar\delta(x) = a_0$ là không đáng kể đối với mỗi $P_\theta$. Với mọi $x$ khác, bổ đề cho $L(\theta, \bar\delta(x)) \le \int L(\theta, a) \, \delta(x, da)$. Lấy tích phân đối với $P_\theta$.
 
 *Phần 2.* Gọi $\kappa$ là hạch của @def:smod-sufficient, như nhau với mọi $\theta$. Đặt $\kappa_\delta(t, B) = \kappa(t, \delta^{-1}(B))$. Đây là một phân phối có điều kiện chính quy của $\delta(X)$ khi biết $T$ dưới mỗi $P_\theta$. Theo @thm:cexp-disintegration cho các hàm $\lvert a \rvert$ và $L(\theta, a)$ của $a = \delta(X)$,
-$$ E_\theta \lvert \delta(X) \rvert = \int \int \lvert a \rvert \, \kappa_\delta(t, da) \, P_\theta^T(dt) , \qquad R(\theta, \delta) = \int \int L(\theta, a) \, \kappa_\delta(t, da) \, P_\theta^T(dt) . $$ {#eq:dcsn-rb-proof}
+$$ \begin{aligned} E_\theta \lvert \delta(X) \rvert &= \int \int \lvert a \rvert \, \kappa_\delta(t, da) \, P_\theta^T(dt) , \\ R(\theta, \delta) &= \int \int L(\theta, a) \, \kappa_\delta(t, da) \, P_\theta^T(dt) . \end{aligned} $$ {#eq:dcsn-rb-proof}
 Vậy $\kappa_\delta$ là một quy tắc ngẫu nhiên hóa cho bài toán với dữ liệu $T$, và nó có cùng rủi ro với $\delta$. Gọi $\eta$ là trung bình của nó như trong phần 1, với chứng minh dùng được cho dữ liệu trong một không gian đo được bất kỳ. Điều này cho bất đẳng thức giữa các rủi ro. Với mỗi tọa độ, @thm:cexp-disintegration nói rằng $\eta(T)$ là một phiên bản của $E_\theta(\delta(X) \mid T)$.
 
 *Phần 3.* Nếu hai rủi ro bằng nhau và hữu hạn thì $\int L(\theta, a) \, \kappa_\delta(t, da) - L(\theta, \eta(t))$ là một hàm của $t$ có giá trị $\ge 0$ và có tích phân $0$ đối với $P_\theta^T$. Vậy nó bằng $0$ với hầu mọi $t$. Theo phần 3 của bổ đề, $\kappa_\delta(t, \cdot)$ là khối lượng điểm tại $\eta(t)$ với những $t$ này. Khi đó $P_\theta(\delta(X) \ne \eta(T)) = \int \kappa_\delta(t, A \setminus \{\eta(t)\}) \, P_\theta^T(dt) = 0$.

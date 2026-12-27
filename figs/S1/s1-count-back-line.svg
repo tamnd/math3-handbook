@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.51pt" height="50.63pt" viewBox="0 0 357.51 50.63">
-<!-- figure s1-count-back-line from figs/S1/s1-count-back-line.py; fig:count-back-line -->
-<metadata id="m3-figure">{"name": "s1-count-back-line", "source": "figs/S1/s1-count-back-line.py", "function": "", "labels": ["fig:count-back-line"], "sha256": "46ddeeec7833391a14953b0f7d749181cf3b4d9997d87d0947365a32eb758bc3"}</metadata>
+<!-- figure s1-count-back-line from figs/S1/s1-count-back-line.py, function tikz; fig:count-back-line -->
+<metadata id="m3-figure">{"name": "s1-count-back-line", "source": "figs/S1/s1-count-back-line.py", "function": "tikz", "labels": ["fig:count-back-line"], "sha256": "a5ace46c05a291dc60123e94d170962647a8ab6ead49f6ddcd520858ffb5ae5c", "alt": "A number line from 0 to 10 with dots at 9 and 6. Three jumps of one step, numbered 1, 2 and 3, go to the left from 9 to 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

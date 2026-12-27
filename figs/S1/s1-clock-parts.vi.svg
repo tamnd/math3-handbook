@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.86pt" height="130.1pt" viewBox="0 0 258.86 130.1">
-<!-- figure s1-clock-parts from figs/S1/s1-clock-parts.py; fig:clock-parts -->
-<metadata id="m3-figure">{"name": "s1-clock-parts", "source": "figs/S1/s1-clock-parts.py", "function": "", "labels": ["fig:clock-parts"], "sha256": "22b1245d106fcfb98c3e847c8ed29dc12675952f83b7fa10602b161f81b186e9"}</metadata>
+<!-- figure s1-clock-parts from figs/S1/s1-clock-parts.py, function tikz; fig:clock-parts -->
+<metadata id="m3-figure">{"name": "s1-clock-parts", "source": "figs/S1/s1-clock-parts.py", "function": "tikz", "labels": ["fig:clock-parts"], "sha256": "53fdd42a9a138e8c0086abd16205b1483cec265b1a96a021c8a80ffd52fbc1eb", "alt": "Một chiếc đồng hồ có kim ngắn và dày chỉ số 3, kim dài và mảnh chỉ số 12. Chú giải bên cạnh ghi tên kim ngắn và dày là kim giờ, kim dài và mảnh là kim phút."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

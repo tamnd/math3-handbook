@@ -8,7 +8,7 @@ For $n \ge 1$ let $\Lambda(n) = \ln p$ if $n = p^j$ with a prime number $p$ and 
 $$ T(x) = \ln \lfloor x \rfloor ! = \sum_{nd \le x} \Lambda(d) = \sum_{n \le x} \psi \Big( \frac xn \Big) , \qquad x \ge 1 . $$ {#eq:taub-factorial-identity}
 On the other side $T(x) = \sum_{m \le x} \ln m$ is close to an integral. For $N = \lfloor x \rfloor$ the sum lies between $\int_1^N \ln y \, dy$ and $\int_1^N \ln y \, dy + \ln N$. With $\int_1^x \ln y \, dy = x \ln x - x + 1$ we get
 $$ |T(x) - (x \ln x - x + 1)| \le \ln x , \qquad x \ge 1 . $$ {#eq:taub-factorial-size}
-The two equations prove @eq:taub-factorial-mean. The first use of @eq:taub-factorial-identity is a bound for $\psi$.
+The two formulas prove @eq:taub-factorial-mean. The first use of @eq:taub-factorial-identity is a bound for $\psi$.
 
 ::: lemma lem:taub-chebyshev (Chebyshev's bound) {lean="none: Mathlib has the lemma as Chebyshev.psi_le_const_mul_self; the tie comes with the Lean file of the volume"}
 For all $x > 0$ we have $\psi(x) \le 3x$.
@@ -73,7 +73,7 @@ The interchange is allowed by @thm:fub-fubini, because the same calculation with
 *No zero.* Let $\xi \ne 0$. By @thm:gz-no-zeros-line, $\zeta(1 + 2\pi i \xi) \ne 0$. Suppose that $e^{-iy} + e^{-i \sqrt2 y} = 2$ with $y = 2\pi \xi$. Two numbers of absolute value 1 have the sum 2 only if both are 1. So $y = 2\pi m$ and $\sqrt2 \, y = 2\pi n$ with integers $m, n$, and $m \ne 0$. Then $\sqrt2 = \frac nm$, and this is false.
 :::
 
-Now we see why $K$ has two different shifts. With $2k(v) - 2k(v - 1)$ the factor would be $2 (1 - e^{-z})$, and it is 0 at each integer $\xi$. A second shift that is not a rational multiple of the first one removes all these zeros. But near a point where both numbers $e^{-z}$ and $e^{-\sqrt2 z}$ are close to 1 the factor is small.
+Now we see why $K$ has two different shifts. With $2k(v) - 2k(v - 1)$ the factor would be $2 (1 - e^{-z})$, and it is 0 at each integer $\xi$. A second shift that is not a rational multiple of the first one removes all these zeros except the one at $\xi = 0$, where the pole of $\zeta$ cancels it. But near a point where both numbers $e^{-z}$ and $e^{-\sqrt2 z}$ are close to 1 the factor is small.
 
 ::: example ex:taub-factor (How small is the factor?)
 Let $q(y) = |2 - e^{-iy} - e^{-i \sqrt2 \, y}|$ for $1 \le y \le 200$. A program computes $q$ on a grid with the step $0.1$. The smallest value on the grid is $0.0181$ at $y = 106.7$. This is wrong. The function has narrow minima, and a grid point can miss one. So the program goes to each local minimum on the grid and looks again between the two neighbors.

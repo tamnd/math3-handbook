@@ -1,3 +1,5 @@
 # The labels of figs/S11/s11-lik-check-table.py in Vietnamese.
 '(a) agree': '(a) trùng nhau'
 '(b) differ': '(b) khác nhau'
+alt:
+  s11-lik-check-table: 'Hai bảng với x từ 0 đến 4. Ở cả hai bảng, biểu thức thứ nhất, 3 nhân với ngoặc x cộng 2 trừ 2 nhân với ngoặc x trừ 1, có các giá trị 8, 9, 10, 11, 12. Ở (a), trùng nhau, x cộng 8 có cùng các giá trị đó và các ô được tô màu. Ở (b), khác nhau, x cộng 4 có các giá trị 4, 5, 6, 7, 8.'

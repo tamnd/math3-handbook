@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="221.23pt" height="146.25pt" viewBox="0 0 221.23 146.25">
-<!-- figure s11-lik-check-table from figs/S11/s11-lik-check-table.py; fig:lik-check-table -->
-<metadata id="m3-figure">{"name": "s11-lik-check-table", "source": "figs/S11/s11-lik-check-table.py", "function": "", "labels": ["fig:lik-check-table"], "sha256": "7943b18c11da6bdc87b38273623cadfb36abf3540db1a49d2a2788fdfd16c3e9"}</metadata>
+<!-- figure s11-lik-check-table from figs/S11/s11-lik-check-table.py, function tikz; fig:lik-check-table -->
+<metadata id="m3-figure">{"name": "s11-lik-check-table", "source": "figs/S11/s11-lik-check-table.py", "function": "tikz", "labels": ["fig:lik-check-table"], "sha256": "fbf05b5874d7d3affdd98a01d7e67bf2a17fcd61ba020f66c6f0598819db319c", "alt": "Hai bảng với x từ 0 đến 4. Ở cả hai bảng, biểu thức thứ nhất, 3 nhân với ngoặc x cộng 2 trừ 2 nhân với ngoặc x trừ 1, có các giá trị 8, 9, 10, 11, 12. Ở (a), trùng nhau, x cộng 8 có cùng các giá trị đó và các ô được tô màu. Ở (b), khác nhau, x cộng 4 có các giá trị 4, 5, 6, 7, 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

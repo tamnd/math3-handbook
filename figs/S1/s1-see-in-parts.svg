@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.44pt" height="107.53pt" viewBox="0 0 336.44 107.53">
-<!-- figure s1-see-in-parts from figs/S1/s1-see-in-parts.py; fig:see-in-parts -->
-<metadata id="m3-figure">{"name": "s1-see-in-parts", "source": "figs/S1/s1-see-in-parts.py", "function": "", "labels": ["fig:see-in-parts"], "sha256": "e2ad8e64c284dfe0b1e08b3192523633efd31c1c485e186d004d3f397325d97b"}</metadata>
+<!-- figure s1-see-in-parts from figs/S1/s1-see-in-parts.py, function tikz; fig:see-in-parts -->
+<metadata id="m3-figure">{"name": "s1-see-in-parts", "source": "figs/S1/s1-see-in-parts.py", "function": "tikz", "labels": ["fig:see-in-parts"], "sha256": "8d196a4750dee9e0dd1314a379c3a34bbe4d4dddc96bf851573f8acc7cabc625", "alt": "Three cards with dark dots and ringed white dots. The card of 6 has a row of 3 dark dots above a row of 3 white dots. The card of 7 has 5 dark dots placed as on a die and 2 white dots beside them. The card of 8 has a square of 4 dark dots beside a square of 4 white dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

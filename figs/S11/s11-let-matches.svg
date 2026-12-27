@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.87pt" height="42.37pt" viewBox="0 0 302.87 42.37">
-<!-- figure s11-let-matches from figs/S11/s11-let-matches.py; fig:let-matches -->
-<metadata id="m3-figure">{"name": "s11-let-matches", "source": "figs/S11/s11-let-matches.py", "function": "", "labels": ["fig:let-matches"], "sha256": "b2febccff09006376ec07e2e8cbef119e665d3c802a947b4a6a64743c31b1114"}</metadata>
+<!-- figure s11-let-matches from figs/S11/s11-let-matches.py, function tikz; fig:let-matches -->
+<metadata id="m3-figure">{"name": "s11-let-matches", "source": "figs/S11/s11-let-matches.py", "function": "tikz", "labels": ["fig:let-matches"], "sha256": "aedd9553e174518c273a4e6559a909c91157a57470d004995d26c8880c723a9c", "alt": "Rows of squares made of matches. (a): 1 square, 4 matches. (b): 2 squares, 7 matches. (c): 3 squares, 10 matches. (d): 4 squares, 13 matches. In (b), (c) and (d) the last square of the row has 3 matches in colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

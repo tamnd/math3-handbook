@@ -5,6 +5,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 HALF, PAN = 1.75, 2.1
 W = 2 * HALF + PAN
 
@@ -15,7 +17,13 @@ def check():
     assert all(2 * (x + 3) == 2 * x + 6 for x in range(-10, 11))
 
 
-def tikz() -> str:
+ALT = ("Three balances. (a), one number: 2 boxes x and 3 squares against 5 squares, level. (b), never: 2 boxes x "
+       "and 3 squares against 2 boxes x and 5 squares, and the right pan hangs lower. (c), every number: 2 boxes x "
+       "and 6 squares on each pan, level, with the labels 2 times the bracket x plus 3, and 2x plus 6.")
+
+
+@figure("s11-how-opening", alt=ALT)
+def tikz(_canvas) -> str:
     check()
     c = W / 2
     a = balance_eq(2, 3, 0, 5, value=1, half=HALF, pan=PAN, ox=c)

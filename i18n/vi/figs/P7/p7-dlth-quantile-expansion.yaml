@@ -1,0 +1,3 @@
+# The alt text of figs/P7/p7-dlth-quantile-expansion.py in Vietnamese.
+alt:
+  p7-dlth-quantile-expansion: "Một hàm bậc thang đi lên gần một đường cong trơn mảnh. Tại tứ phân vị q các bậc có độ cao 0.675, thấp hơn độ cao p = 0.75. Từ đó một đường nét đứt đi lên với hệ số góc của đường cong và gặp độ cao p tại 0.911, gần phân vị mẫu 0.944."

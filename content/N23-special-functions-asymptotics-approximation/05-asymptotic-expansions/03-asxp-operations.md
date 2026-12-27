@@ -92,7 +92,7 @@ Let $f$ be holomorphic for $|z| > R$, with $R \ge 0$, and let $f(z) \sim \sum_{n
 The function $h(w) = f(1/w)$ is holomorphic for $0 < |w| < \frac1R$, or for all $w \ne 0$ if $R = 0$. The condition for $N = 0$ says that $h$ is bounded near 0. So 0 is a removable singularity (@thm:laur-riemann-removable). After we define $h(0)$ correctly, $h$ is the sum of its Taylor series $\sum c_n w^n$ for $|w| < \frac1R$. A convergent power series is an expansion as $w \to 0$, so $f(z) \sim \sum c_n z^{-n}$. By @prop:asxp-unique, $a_n = c_n$ for all $n$.
 :::
 
-The converse form is the useful one. If the series diverges for all $z$, then no function that is holomorphic for all large $|z|$ has it as an expansion in all directions. So a function with a divergent expansion has a cut, or the expansion fails in some direction. @sec:asxp-stokes shows this for the function $S$.
+The contrapositive form is the useful one. If the series diverges for all $z$, then no function that is holomorphic for all large $|z|$ has it as an expansion in all directions. So a function with a divergent expansion has a cut, or the expansion fails in some direction. @sec:asxp-stokes shows this for the function $S$.
 
 ::: check chk:asxp-operations
 1. Find the first three terms of the expansion of $S(x)^2$ as $x \to 0+$.

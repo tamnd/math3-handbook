@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="159.96pt" height="136.85pt" viewBox="0 0 159.96 136.85">
-<!-- figure s23-line-normal-equation from figs/S23/s23-line-normal-equation.py; fig:line-normal-equation -->
-<metadata id="m3-figure">{"name": "s23-line-normal-equation", "source": "figs/S23/s23-line-normal-equation.py", "function": "", "labels": ["fig:line-normal-equation"], "sha256": "1c0ed3bda1b719af6fc9254e2966b5b626f0ab7c1ffc515f535532f630676965"}</metadata>
+<!-- figure s23-line-normal-equation from figs/S23/s23-line-normal-equation.py, function tikz; fig:line-normal-equation -->
+<metadata id="m3-figure">{"name": "s23-line-normal-equation", "source": "figs/S23/s23-line-normal-equation.py", "function": "tikz", "labels": ["fig:line-normal-equation"], "sha256": "6ccf1032fa7fcd1cbd9917583763eff41d72347463af071f906a4b642f618335", "alt": "Axes with the line 3x plus 4y equals 12 from (0, 3) down to (4, 0). At the point (2, 1.5) of the line two arrows start: d along the line, up to the left, and the coloured arrow n at a right angle to the line, up to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

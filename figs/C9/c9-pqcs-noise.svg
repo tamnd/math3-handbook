@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.04pt" height="178.78pt" viewBox="0 0 341.04 178.78">
 <!-- figure c9-pqcs-noise from figs/C9/c9-pqcs-noise.py, function noise; no label -->
-<metadata id="m3-figure">{"name": "c9-pqcs-noise", "source": "figs/C9/c9-pqcs-noise.py", "function": "noise", "labels": [], "sha256": "ca1e8a6b9abb06cad461675eaf2db69cb33327559c9ca92a3640c0338880f2ff", "alt": "A curve over the values of the noise from -1100 to 1100, with the logarithm to base 2 of the probability on the vertical axis from -300 to 0. The curve is highest at 0, near -7.7, and falls like a parabola on both sides. Two shaded bands start at -832 and 832, where the curve is near -176, and show the values that can make the decryption fail."}</metadata>
+<metadata id="m3-figure">{"name": "c9-pqcs-noise", "source": "figs/C9/c9-pqcs-noise.py", "function": "noise", "labels": [], "sha256": "25a6b5721ba8693f3337ab3f72d2b49ad0b6d60305755dae9902a9ce1879f46f", "alt": "A curve over the values of the noise from -1100 to 1100, with the logarithm to base 2 of the probability on the vertical axis from -300 to 0. The curve is highest at 0, near -7.7, and falls like a parabola on both sides. Dashed vertical lines stand at -832 and 832, where the curve is near -176. The shaded bands outside these lines show the values that can make the decryption fail. A label under the curve says that 256 times the probability of these values is 2 to the power -164.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

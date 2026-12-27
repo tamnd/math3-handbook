@@ -5,6 +5,8 @@ the script checks the sum against the length sqrt(164), since the two directions
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -111,7 +113,13 @@ F1 = (10 * math.cos(math.radians(30)), 10 * math.sin(math.radians(30)))
 F2 = (8 * math.cos(math.radians(120)), 8 * math.sin(math.radians(120)))
 
 
-def tikz() -> str:
+ALT = ("Axes x and y with two force arrows from O: F1 at 30 degrees and F2 at 120 degrees to the x axis. Dashed "
+       "lines complete the parallelogram, whose diagonal from O is the arrow F1 plus F2. Dotted lines go from the "
+       "ends of F1 and F2 down to the x axis.")
+
+
+@figure("s23-coord-angle", alt=ALT)
+def tikz(_canvas) -> str:
     O = (0, 0)
     T = add(F1, F2)
     assert abs(math.hypot(*T) - math.sqrt(164)) < 1e-12

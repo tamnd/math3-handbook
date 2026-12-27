@@ -1,0 +1,11 @@
+key: babaietal1991
+type: inproceedings
+authors: [László Babai, Lance Fortnow, Leonid A. Levin, Mario Szegedy]
+title: "Checking computations in polylogarithmic time"
+booktitle: Proceedings of the 23rd Annual ACM Symposium on Theory of Computing (STOC)
+publisher: ACM
+year: 1991
+pages: 21-32
+doi: 10.1145/103418.103428
+open: false
+note: Writes proofs and computations in a form that can be checked in polylogarithmic time.

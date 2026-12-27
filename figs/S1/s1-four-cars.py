@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 
 WORDS = ["one", "two", "three", "four"]
 
@@ -15,7 +17,12 @@ WORDS = ["one", "two", "three", "four"]
 SCALE = 1.2  # drawn at print size: see the width in the text
 
 
-def tikz() -> str:
+ALT = ("Four cars in a row with the words one, two, three and four above them. The last word, four, has a frame, "
+       "and an arrow leads from it to the number 4.")
+
+
+@figure("s1-four-cars", alt=ALT)
+def tikz(_canvas) -> str:
     o = f"\\draw[muted,line width=1pt] (-0.4,-0.1) -- (7.0,-0.1);\n"
     for k, w in enumerate(WORDS):
         x = 0.6 + k * 1.75

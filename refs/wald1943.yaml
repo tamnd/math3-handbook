@@ -1,0 +1,12 @@
+key: wald1943
+type: article
+authors: [Abraham Wald]
+title: Tests of statistical hypotheses concerning several parameters when the number of observations is large
+journal: Transactions of the American Mathematical Society
+volume: 54
+number: 3
+year: 1943
+pages: 426-482
+doi: 10.1090/S0002-9947-1943-0012401-3
+open: true
+note: Tests of several parameters in large samples, from the maximum likelihood estimates and their covariance matrix.

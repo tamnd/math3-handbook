@@ -4,10 +4,18 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 ADD, TOTAL, LO, HI, U = 9, 4, -7, 6, 0.6
 
 
-def tikz() -> str:
+ALT = ("A number line from minus 7 to 6 with a dot at minus 5, marked x, and a dot at 4. A curved arrow marked "
+       "plus 9 goes above the line from minus 5 to 4, and a dashed arrow marked minus 9 goes back below the line "
+       "from 4 to minus 5.")
+
+
+@figure("s11-und-neg-line", alt=ALT)
+def tikz(_canvas) -> str:
     x = TOTAL - ADD
     assert x + ADD == TOTAL and x == -5
     out = numberline(LO, HI, 0, U)

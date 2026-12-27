@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/P7-mathematical-statistics/03-unbiased-estimation/solutions.md
-source_hash: "12e24fc5"
+source_hash: "dcf79b86"
 translator: agent
 reviewed_by: ""
 ---
@@ -120,7 +120,7 @@ $$ T = \psi(\theta) + \frac{\dot\psi(\theta)}{I(\theta)} \, s_\theta \quad P_\th
 Nếu $\dot\psi(\theta) = 0$ với một $\theta$, thì $T$ là hằng $P_\theta$-hầu chắc chắn. Các tập không đáng kể là như nhau với mọi tham số, nên trường hợp này bị loại. Do đó $s_\theta = c(\theta)(T - \psi(\theta))$ hầu chắc chắn, với hàm liên tục $c = I/\dot\psi$.
 
 Tập ngoại lệ phụ thuộc vào $\theta$. Lấy hợp $N$ của các tập này với $\theta \in \Theta$ hữu tỉ. Đó là một tập không đáng kể với mọi $P_\theta$, nên $N \cap \mathcal{X}_0$ là một tập $\mu$-không đáng kể. Với $x \in \mathcal{X}_0 \setminus N$, cả hai vế liên tục theo $\theta$ và bằng nhau với $\theta$ hữu tỉ. Vậy chúng bằng nhau với mọi $\theta$. Lấy tích phân từ $\theta_0$ đến $\theta$:
-$$ \ln p_\theta(x) - \ln p_{\theta_0}(x) = a(\theta) T(x) - b(\theta) , \qquad a(\theta) = \int_{\theta_0}^\theta c(t) \, dt , \quad b(\theta) = \int_{\theta_0}^\theta c(t) \psi(t) \, dt . $$
+$$ \begin{aligned} \ln p_\theta(x) - \ln p_{\theta_0}(x) &= a(\theta) T(x) - b(\theta) , \\ a(\theta) &= \int_{\theta_0}^\theta c(t) \, dt , \quad b(\theta) = \int_{\theta_0}^\theta c(t) \psi(t) \, dt . \end{aligned} $$
 Với $x \notin \mathcal{X}_0$, cả hai mật độ bằng $0$.
 :::
 
@@ -158,7 +158,7 @@ $$ \int (T(x) - \psi(\theta)) \, D_\theta(x) \, p_\theta(x) \, w(\theta) \, d\th
 *Bất đẳng thức.* Gọi $Q$ là phân phối của $(\theta, X)$ với mật độ $p_\theta(x) w(\theta)$. Vì $E_\theta s_\theta = 0$, các số hạng hỗn hợp triệt tiêu và
 $$ \int D D^{\mathsf T} \, dQ = \int I w \, d\theta + 4 \int \nabla u \, \nabla u^{\mathsf T} \, d\theta = M . $$
 Vậy $(T - \psi) D$ khả tích dưới $Q$. Gradient của $\psi$ bị chặn ở nơi $w > 0$. Theo @thm:fub-fubini, tích phân của đồng nhất thức theo $x$ cho $\int (T - \psi) D \, dQ = a$. Với $c = M^{-1} a$, bất đẳng thức Cauchy-Schwarz cho
-$$ (a^{\mathsf T} M^{-1} a)^2 = \Big( \int (T - \psi) \, c^{\mathsf T} D \, dQ \Big)^2 \le \int (T - \psi)^2 \, dQ \cdot c^{\mathsf T} M c = \int (T - \psi)^2 \, dQ \cdot a^{\mathsf T} M^{-1} a . $$
+$$ \begin{aligned} (a^{\mathsf T} M^{-1} a)^2 &= \Big( \int (T - \psi) \, c^{\mathsf T} D \, dQ \Big)^2 \\ &\le \int (T - \psi)^2 \, dQ \cdot c^{\mathsf T} M c = \int (T - \psi)^2 \, dQ \cdot a^{\mathsf T} M^{-1} a . \end{aligned} $$
 Với $a \ne 0$, chia cho $a^{\mathsf T} M^{-1} a > 0$. Với $a = 0$, không có gì phải chứng minh.
 :::
 

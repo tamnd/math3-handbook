@@ -1,3 +1,5 @@
 # The labels of figs/S11/s11-how-param-table.py in Vietnamese.
 'none': 'không có'
 'every': 'mọi số'
+alt:
+  s11-how-param-table: 'Hai bảng. Với a x bằng 6 và a từ âm 3 đến 3, hàng của x là âm 2, âm 3, âm 6, vô nghiệm, 6, 3, 2, và cột của a bằng 0 có khung. Với k trừ 2, nhân x, bằng k trừ 2 và k từ 0 đến 4, hàng của x là 1, 1, mọi số, 1, 1, và cột của k bằng 2 có khung.'

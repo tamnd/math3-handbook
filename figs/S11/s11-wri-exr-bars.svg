@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="159.73pt" height="117.87pt" viewBox="0 0 159.73 117.87">
-<!-- figure s11-wri-exr-bars from figs/S11/s11-wri-exr-bars.py; fig:wri-exr-bars -->
-<metadata id="m3-figure">{"name": "s11-wri-exr-bars", "source": "figs/S11/s11-wri-exr-bars.py", "function": "", "labels": ["fig:wri-exr-bars"], "sha256": "a86ae8843243d5657c475b0989f12f6b702476525691b67387d6cb436843b931"}</metadata>
+<!-- figure s11-wri-exr-bars from figs/S11/s11-wri-exr-bars.py, function tikz; fig:wri-exr-bars -->
+<metadata id="m3-figure">{"name": "s11-wri-exr-bars", "source": "figs/S11/s11-wri-exr-bars.py", "function": "tikz", "labels": ["fig:wri-exr-bars"], "sha256": "9e10b692f3b325c08c86120072720207f89fe2ea19df163a8d8a66dc23e9c758", "alt": "Three bars. Bar A is made of two parts n and a grey part 4. Bar B has the whole length n, and its last piece of length 2 is dashed and empty. Bar C has the length n and is cut into two equal parts; the first part holds a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

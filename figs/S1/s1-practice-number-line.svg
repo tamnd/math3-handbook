@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.92pt" height="39.77pt" viewBox="0 0 355.92 39.77">
-<!-- figure s1-practice-number-line from figs/S1/s1-practice-number-line.py; fig:practice-number-line -->
-<metadata id="m3-figure">{"name": "s1-practice-number-line", "source": "figs/S1/s1-practice-number-line.py", "function": "", "labels": ["fig:practice-number-line"], "sha256": "534d12c35ea292cddfe5ec113af38e185d0d1150b81fa66715072bc63617cc19"}</metadata>
+<!-- figure s1-practice-number-line from figs/S1/s1-practice-number-line.py, function tikz; fig:practice-number-line -->
+<metadata id="m3-figure">{"name": "s1-practice-number-line", "source": "figs/S1/s1-practice-number-line.py", "function": "tikz", "labels": ["fig:practice-number-line"], "sha256": "852b53c5577f0811169158670fb8aa8bc374acc7a9387ad7d7be8165a0bc90dd", "alt": "A number line from 0 to 10. Three numbers are covered by boxes with a question mark: the one between 2 and 4, the one between 5 and 7 and the one between 8 and 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

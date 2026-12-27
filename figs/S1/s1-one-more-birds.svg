@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.45pt" height="110.14pt" viewBox="0 0 288.45 110.14">
-<!-- figure s1-one-more-birds from figs/S1/s1-one-more-birds.py; fig:one-more-birds -->
-<metadata id="m3-figure">{"name": "s1-one-more-birds", "source": "figs/S1/s1-one-more-birds.py", "function": "", "labels": ["fig:one-more-birds"], "sha256": "90f37b397fa5d5897eb547ebe2e8aa7fdbc657f3da0b36ab66348a05b9c9b6e7"}</metadata>
+<!-- figure s1-one-more-birds from figs/S1/s1-one-more-birds.py, function tikz; fig:one-more-birds -->
+<metadata id="m3-figure">{"name": "s1-one-more-birds", "source": "figs/S1/s1-one-more-birds.py", "function": "tikz", "labels": ["fig:one-more-birds"], "sha256": "48a4ee0fdf84339b3a64f4092090bd5f07f4be3437265e8ce42d6ceee90e20e9", "alt": "Two wires with birds. Top, (a): 5 birds sit in a row, and a white bird has just landed at the end; an arrow points down to it. Bottom, (b): 4 birds sit in a row, the fifth place is an empty dashed ring, and a white bird flies away from it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

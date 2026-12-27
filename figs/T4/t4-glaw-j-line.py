@@ -28,8 +28,8 @@ CURVES = [(r"y^2 = x^3 + 1", (0, 0, 0, 0, 1)), (r"y^2 = x^3 - 2", (0, 0, 0, 0, -
 JS = [j_of(*a) for _, a in CURVES]
 assert JS == [0, 0, 1728, Fr(110592, 37)]
 
-ALT = ("A horizontal line labelled j with three marked points. At 0 sit the curves y^2 = x^3 + 1 and y^2 = x^3 - 2, at "
-       "1728 the curve y^2 = x^3 - x, and at 110592/37, a little to the right of 1728, the curve y^2 + y = x^3 - x.")
+ALT = ("A horizontal line labelled j with three marked points. At 0 sit the curves y^2 = x^3 + 1 and y^2 = x^3 - 2, "
+       "at 1728 the curve y^2 = x^3 - x, and at 110592/37, to the right of 1728, the curve y^2 + y = x^3 - x.")
 
 
 @figure("t4-glaw-j-line", size=(FULL, 1.3), aspect="auto", alt=ALT)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.2pt" height="123.05pt" viewBox="0 0 369.2 123.05">
 <!-- figure p8-cms-isoperimetry from figs/P8/p8-cms-isoperimetry.py, function isoperimetry; fig:cms-isoperimetry -->
-<metadata id="m3-figure">{"name": "p8-cms-isoperimetry", "source": "figs/P8/p8-cms-isoperimetry.py", "function": "isoperimetry", "labels": ["fig:cms-isoperimetry"], "sha256": "25bd0dcde74308173e1eaa97f55a3b1fef828d42d3d38f3718b64a588c9b44a6", "alt": "Three squares with vertical stripes. (a) The left half is dark, and a lighter strip is next to it. (b) A dark strip in the middle has a lighter strip on each side. (c) The left and the right part are dark, and only a narrow strip in the middle is white. Each square has the two axes and dashed circles of the radii 1 and 2 around the origin."}</metadata>
+<metadata id="m3-figure">{"name": "p8-cms-isoperimetry", "source": "figs/P8/p8-cms-isoperimetry.py", "function": "isoperimetry", "labels": ["fig:cms-isoperimetry"], "sha256": "25bd0dcde74308173e1eaa97f55a3b1fef828d42d3d38f3718b64a588c9b44a6", "alt": "Ba hình vuông với các dải thẳng đứng. (a) Nửa bên trái đậm, và cạnh nó là một dải nhạt hơn. (b) Một dải đậm ở giữa có một dải nhạt hơn ở mỗi bên. (c) Phần bên trái và phần bên phải đậm, và chỉ một dải hẹp ở giữa là màu trắng. Mỗi hình vuông có hai trục và hai đường tròn nét đứt bán kính 1 và 2 quanh gốc tọa độ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

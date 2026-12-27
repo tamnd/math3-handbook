@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="146.51pt" height="125.98pt" viewBox="0 0 146.51 125.98">
-<!-- figure s11-wor-triangle from figs/S11/s11-wor-triangle.py; fig:wor-triangle -->
-<metadata id="m3-figure">{"name": "s11-wor-triangle", "source": "figs/S11/s11-wor-triangle.py", "function": "", "labels": ["fig:wor-triangle"], "sha256": "78d50eb1d3a3adb9c0365a48313f31b5308dccc43806bb806bd24ccf0d704b1d"}</metadata>
+<!-- figure s11-wor-triangle from figs/S11/s11-wor-triangle.py, function tikz; fig:wor-triangle -->
+<metadata id="m3-figure">{"name": "s11-wor-triangle", "source": "figs/S11/s11-wor-triangle.py", "function": "tikz", "labels": ["fig:wor-triangle"], "sha256": "952a5def381d8047c55c714c70adb640d3e5f9352b8b3ff1bdfbfa9fe94dfbe0", "alt": "A triangle with the angle x at the lower left, the angle 2x at the lower right and the angle x plus 20 at the top. Below stands x equals 40, 2x equals 80, x plus 20 equals 60."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

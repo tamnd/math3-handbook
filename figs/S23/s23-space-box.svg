@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="473.79pt" height="127.92pt" viewBox="0 0 473.79 127.92">
-<!-- figure s23-space-box from figs/S23/s23-space-box.py; fig:space-box -->
-<metadata id="m3-figure">{"name": "s23-space-box", "source": "figs/S23/s23-space-box.py", "function": "", "labels": ["fig:space-box"], "sha256": "5996b56733944038d26bb24519c2fb75836fc1cb288ab76737d83277b7f5a71a"}</metadata>
+<!-- figure s23-space-box from figs/S23/s23-space-box.py, function tikz; fig:space-box -->
+<metadata id="m3-figure">{"name": "s23-space-box", "source": "figs/S23/s23-space-box.py", "function": "tikz", "labels": ["fig:space-box"], "sha256": "9c103a028f2adb12cf542a5a6f64cb15963f1170e0cdf7b7c95c978d5aadf975", "alt": "Three panels with axes x, y and z in space. (a), 3 along x: an arrow 3 e1. (b), then 4 along y: an arrow 4 e2 goes on from its end. (c), then 2 up: an arrow 2 e3 goes on to the point P (3, 4, 2), which is a corner of a box drawn along the axes with the opposite corner at the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

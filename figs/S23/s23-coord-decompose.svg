@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="173.28pt" height="83.75pt" viewBox="0 0 173.28 83.75">
-<!-- figure s23-coord-decompose from figs/S23/s23-coord-decompose.py; fig:coord-decompose -->
-<metadata id="m3-figure">{"name": "s23-coord-decompose", "source": "figs/S23/s23-coord-decompose.py", "function": "", "labels": ["fig:coord-decompose"], "sha256": "9dcd54dab9eafa4ec0982e5ea55feb7434078a414c02297e742697881411eaa4"}</metadata>
+<!-- figure s23-coord-decompose from figs/S23/s23-coord-decompose.py, function tikz; fig:coord-decompose -->
+<metadata id="m3-figure">{"name": "s23-coord-decompose", "source": "figs/S23/s23-coord-decompose.py", "function": "tikz", "labels": ["fig:coord-decompose"], "sha256": "f891df6c121cd88af16ba99325e4966e0d8e3445e61fdef0a04216cfd85e715b", "alt": "A grid with a path of three arrows from O: u goes 1 right and 2 up, then v goes 3 right and 1 down, twice. The path ends at the end of the arrow w, which goes 7 to the right from O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

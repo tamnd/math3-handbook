@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.16pt" height="81.98pt" viewBox="0 0 316.16 81.98">
-<!-- figure s23-dot-sign from figs/S23/s23-dot-sign.py; fig:dot-sign -->
-<metadata id="m3-figure">{"name": "s23-dot-sign", "source": "figs/S23/s23-dot-sign.py", "function": "", "labels": ["fig:dot-sign"], "sha256": "46c69c881084dabe6d516057ccf6f52aecc9334866eb5a1b4325d83d08f63dac"}</metadata>
+<!-- figure s23-dot-sign from figs/S23/s23-dot-sign.py, function tikz; fig:dot-sign -->
+<metadata id="m3-figure">{"name": "s23-dot-sign", "source": "figs/S23/s23-dot-sign.py", "function": "tikz", "labels": ["fig:dot-sign"], "sha256": "d50865694d854dcad0322375dab0d7af82eae3b71445e6d779b4460ba39863e7", "alt": "Ba hình nhỏ với mũi tên u sang phải và mũi tên v từ cùng điểm O. (a), góc nhọn, u chấm v lớn hơn 0: v đi lên về bên phải. (b), góc vuông, u chấm v bằng 0: v đi thẳng lên trên. (c), góc tù, u chấm v nhỏ hơn 0: v đi lên về bên trái."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

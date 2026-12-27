@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="243.49pt" height="75.96pt" viewBox="0 0 243.49 75.96">
-<!-- figure s11-ine-solve-2 from figs/S11/s11-ine-solve-2.py; fig:ine-solve-2 -->
-<metadata id="m3-figure">{"name": "s11-ine-solve-2", "source": "figs/S11/s11-ine-solve-2.py", "function": "", "labels": ["fig:ine-solve-2"], "sha256": "14dbf5c4a10eddb65fcea2ac048111c2da1e620c2a09e0a4883aa75e45b42cba"}</metadata>
+<!-- figure s11-ine-solve-2 from figs/S11/s11-ine-solve-2.py, function tikz; fig:ine-solve-2 -->
+<metadata id="m3-figure">{"name": "s11-ine-solve-2", "source": "figs/S11/s11-ine-solve-2.py", "function": "tikz", "labels": ["fig:ine-solve-2"], "sha256": "c36ae655bd372886f0d02c813c4649512663b97f6713e56bc684f49e5a14ebd9", "alt": "A number line from minus 8 to 3 with a closed dot at minus 3 and a thick ray to the left, marked x at most minus 3. A black arrowhead at minus 5, inside the ray, says true: minus 2 times minus 5 plus 1 equals 11. A white arrowhead at 0, outside the ray, says false: minus 2 times 0 plus 1 equals 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

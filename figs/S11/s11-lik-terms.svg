@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="199.9pt" height="56.46pt" viewBox="0 0 199.9 56.46">
-<!-- figure s11-lik-terms from figs/S11/s11-lik-terms.py; fig:lik-terms -->
-<metadata id="m3-figure">{"name": "s11-lik-terms", "source": "figs/S11/s11-lik-terms.py", "function": "", "labels": ["fig:lik-terms"], "sha256": "840048597dbf75322efda79e7582b9c45597c1b2c04597cea700123de2802690"}</metadata>
+<!-- figure s11-lik-terms from figs/S11/s11-lik-terms.py, function tikz; fig:lik-terms -->
+<metadata id="m3-figure">{"name": "s11-lik-terms", "source": "figs/S11/s11-lik-terms.py", "function": "tikz", "labels": ["fig:lik-terms"], "sha256": "d805bb9815a68df5d5e84327517025225a54a9109f36e238048909b3e60bb640", "alt": "The expression 5x squared, minus 3x, plus 7, with a bracket under each of its three parts, and each part is called a term. The first has the coefficient 5, the second has the coefficient minus 3, and the third is the constant term."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

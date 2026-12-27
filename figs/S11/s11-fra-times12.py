@@ -5,7 +5,14 @@ from _s11 import *
 from _s11_fra import times_rows
 from fractions import Fraction
 
+from mhb.figlib import figure  # noqa: E402
 
-def tikz() -> str:
+
+ALT = ("The equation x over 3 plus x over 4 equals 7, and under it the equation 4x plus 3x equals 84. Three arrows "
+       "marked times 12 go down, from each term to the term below it.")
+
+
+@figure("s11-fra-times12", alt=ALT)
+def tikz(_canvas) -> str:
     assert 12 * Fraction(1, 3) == 4 and 12 * Fraction(1, 4) == 3 and 12 * 7 == 84
     return times_rows(["\\frac{x}{3}", "+", "\\frac{x}{4}", "=", "7"], ["4x", "+", "3x", "=", "84"], "\\times 12")

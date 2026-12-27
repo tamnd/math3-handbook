@@ -8,9 +8,17 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
-def tikz() -> str:
+ALT = ("(a) A ball with an arrow under it to the right. (b) Three cubes, one on top of the other. (c) Two "
+       "cylinders, one standing on top of the other, and beside them a cylinder lying on its side with an arrow "
+       "under it to the right.")
+
+
+@figure("s1-roll-stack", alt=ALT)
+def tikz(_canvas) -> str:
     o = solid_sphere(1.0, 0.8, 0.8, "accent!45")
     o += f"\\draw[accent,line width=1.3pt,-{{Stealth[length=5pt]}}] {pt(0.2, -0.25)} -- {pt(2.4, -0.25)};\n"
     cubes = 0

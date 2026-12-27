@@ -1,3 +1,5 @@
 # The labels of figs/D7/d7-esst-blowup.py in Vietnamese.
 '(a)~one good triangle': '(a)~một tam giác tốt'
 '(b)~8 triples, 12 pairs': '(b)~8 bộ ba, 12 cặp'
+alt:
+  d7-esst-blowup: 'Bên trái: ba lớp hình tròn với các màu 1, 2 và 3, mỗi lớp có ba đỉnh, và một tam giác có một đỉnh trong mỗi lớp. Bên phải: ba lớp, mỗi lớp có hai đỉnh. Cả 12 cặp đỉnh từ hai lớp khác nhau đều được nối, và một trong 8 tam giác được tô màu.'

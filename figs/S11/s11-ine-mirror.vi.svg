@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="242.69pt" height="108.8pt" viewBox="0 0 242.69 108.8">
-<!-- figure s11-ine-mirror from figs/S11/s11-ine-mirror.py; fig:ine-mirror -->
-<metadata id="m3-figure">{"name": "s11-ine-mirror", "source": "figs/S11/s11-ine-mirror.py", "function": "", "labels": ["fig:ine-mirror"], "sha256": "d68eec55ab7a59bc6a2d0ceec0b6211ddf0877f84da4bca3f0b0073a6adc6dbd"}</metadata>
+<!-- figure s11-ine-mirror from figs/S11/s11-ine-mirror.py, function tikz; fig:ine-mirror -->
+<metadata id="m3-figure">{"name": "s11-ine-mirror", "source": "figs/S11/s11-ine-mirror.py", "function": "tikz", "labels": ["fig:ine-mirror"], "sha256": "d8f5bffef9629a279a200d145edd7fb4435ace7b0d10727ed3c74ee0e1bd0ce9", "alt": "Một trục số từ âm 7 đến 7 có một đường nét đứt thẳng đứng tại 0, ghi đối xứng. Các mũi tên cong đi từ các chấm tại 2 và 5 qua đường đó đến các ô vuông tại âm 2 và âm 5. Phía dưới ghi 2 nhỏ hơn 5 ở bên phải và âm 2 lớn hơn âm 5 ở bên trái."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

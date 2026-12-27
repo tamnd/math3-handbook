@@ -1,3 +1,5 @@
 # The labels of figs/S23/s23-unity-sum-zero.py in Vietnamese.
 '(a) from $0$': '(a) từ $0$'
 '(b) head to tail': '(b) nối đuôi nhau'
+alt:
+  s23-unity-sum-zero: 'Bên trái, (a), từ 0: năm mũi tên 1, omega và các lũy thừa bậc 2, 3 và 4 của nó đi từ 0 đến các điểm cách đều nhau trên đường tròn đơn vị. Bên phải, (b), nối đuôi nhau: cũng năm mũi tên đó, mỗi mũi tên vẽ từ điểm cuối của mũi tên trước, tạo thành một ngũ giác đều bắt đầu và kết thúc tại 0.'

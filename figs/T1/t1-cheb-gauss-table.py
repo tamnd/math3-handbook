@@ -19,9 +19,9 @@ for i in range(2, 317):
 COUNTS = [sum(SIEVE[1000 * (k - 1):1000 * k]) for k in range(1, 101)]
 assert COUNTS[0] == 168 and COUNTS[1] == 135 and COUNTS[99] == 87 and sum(COUNTS) == 9592
 
-ALT = ("Dots for the number of primes in each block of 1000 numbers up to 100000: 168 in the first block, 135 in "
-       "the second, then a slow decline with scatter to about 80 near 100000. A smooth curve 1000/log x passes "
-       "through the middle of the dots.")
+ALT = ("Dots for the number of primes in each block of 1000 numbers up to 100000: 168 in the first block, 135 in the "
+       "second, then a slow decline with scatter to about 87 near 100000. A smooth curve 1000/log x passes through "
+       "the middle of the dots.")
 
 
 @figure("t1-cheb-gauss-table", size=(FULL * 0.85, 2.2), aspect="auto", alt=ALT)

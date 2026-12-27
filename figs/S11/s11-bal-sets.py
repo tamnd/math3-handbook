@@ -7,6 +7,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from fractions import Fraction
 
+from mhb.figlib import figure  # noqa: E402
+
 LO, HI, U = -5, 5, 0.55
 EQS = [("x + 2 = 5", lambda x: x + 2 == 5, "\\{3\\}"),
        ("x^2 = 9", lambda x: x * x == 9, "\\{-3, 3\\}"),
@@ -14,7 +16,13 @@ EQS = [("x + 2 = 5", lambda x: x + 2 == 5, "\\{3\\}"),
        ("x + x = 2x", lambda x: x + x == 2 * x, "\\text{every number}")]
 
 
-def tikz() -> str:
+ALT = ("Four number lines from minus 5 to 5, one under the other. For x plus 2 equals 5 there is a dot at 3. For x "
+       "squared equals 9 there are dots at minus 3 and 3. For x plus 1 equals x there is no dot, and the set is "
+       "written as empty braces. For x plus x equals 2x the whole line is marked, with the words every number.")
+
+
+@figure("s11-bal-sets", alt=ALT)
+def tikz(_canvas) -> str:
     out = ""
     tests = [Fraction(k, 4) for k in range(4 * LO, 4 * HI + 1)]
     for i, (tex, f, setx) in enumerate(EQS):

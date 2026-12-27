@@ -5,11 +5,19 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 XS = [0, 1, 2, 3, 4]
 E = ("3(x + 2) - 2(x - 1)", lambda x: 3 * (x + 2) - 2 * (x - 1))
 
 
-def tikz() -> str:
+ALT = ("Two tables for x from 0 to 4. In both, the first expression, 3 times the bracket x plus 2 minus 2 times "
+       "the bracket x minus 1, has the values 8, 9, 10, 11, 12. In (a), agree, x plus 8 has the same values and "
+       "the cells are tinted. In (b), differ, x plus 4 has the values 4, 5, 6, 7, 8.")
+
+
+@figure("s11-lik-check-table", alt=ALT)
+def tikz(_canvas) -> str:
     code, vals = value_table([E, ("x + 8", lambda x: x + 8)], XS, first=3.4, shade_equal=True, y=1.65)
     assert vals[0] == vals[1]
     code2, v2 = value_table([E, ("x + 4", lambda x: x + 4)], XS, first=3.4, y=1.65)

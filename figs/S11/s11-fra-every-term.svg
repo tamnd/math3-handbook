@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="416.71pt" height="98.35pt" viewBox="0 0 416.71 98.35">
-<!-- figure s11-fra-every-term from figs/S11/s11-fra-every-term.py; fig:fra-every-term -->
-<metadata id="m3-figure">{"name": "s11-fra-every-term", "source": "figs/S11/s11-fra-every-term.py", "function": "", "labels": ["fig:fra-every-term"], "sha256": "479c455b9f49dde4212d5ce81be86a4322651c0b59a26199d39ecc6da3976d3b"}</metadata>
+<!-- figure s11-fra-every-term from figs/S11/s11-fra-every-term.py, function tikz; fig:fra-every-term -->
+<metadata id="m3-figure">{"name": "s11-fra-every-term", "source": "figs/S11/s11-fra-every-term.py", "function": "tikz", "labels": ["fig:fra-every-term"], "sha256": "826847dabc1ebf36b7d9cd85a94fe0d239e4fa3a2c9b95653feecf26dbeefa34", "alt": "(a) one copy: a bar made of x over 2 and 3 equals a bar 5. (b) two copies: a bar made of x over 2, x over 2, 3 and 3 equals a bar made of 5 and 5. Under the left bar the measures are x and 6, and under the right bar the measure is 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

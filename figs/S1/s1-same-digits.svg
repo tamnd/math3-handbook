@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.67pt" height="93.38pt" viewBox="0 0 296.67 93.38">
-<!-- figure s1-same-digits from figs/S1/s1-same-digits.py; fig:same-digits -->
-<metadata id="m3-figure">{"name": "s1-same-digits", "source": "figs/S1/s1-same-digits.py", "function": "", "labels": ["fig:same-digits"], "sha256": "4595214d12321e38bb91380ee6e6c6b14e143235da803a2d8fd196565ebe68b3"}</metadata>
+<!-- figure s1-same-digits from figs/S1/s1-same-digits.py, function tikz; fig:same-digits -->
+<metadata id="m3-figure">{"name": "s1-same-digits", "source": "figs/S1/s1-same-digits.py", "function": "tikz", "labels": ["fig:same-digits"], "sha256": "f81905aff48b60e67ddff8c76be1523f87c69149eddb7644257c64662d91e10f", "alt": "Left, (a): 2 bundles of ten sticks and 4 loose sticks, with the number 24. Right, (b): 4 bundles of ten sticks and 2 loose sticks, with the number 42."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

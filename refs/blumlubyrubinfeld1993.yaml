@@ -1,0 +1,12 @@
+key: blumlubyrubinfeld1993
+type: article
+authors: [Manuel Blum, Michael Luby, Ronitt Rubinfeld]
+title: "Self-testing/correcting with applications to numerical problems"
+journal: Journal of Computer and System Sciences
+volume: 47
+number: 3
+year: 1993
+pages: 549-595
+doi: 10.1016/0022-0000(93)90044-W
+open: false
+note: Tests and corrects programs that compute a function with structure, among them linear functions.

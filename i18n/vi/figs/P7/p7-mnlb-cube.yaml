@@ -1,0 +1,3 @@
+# The alt text of figs/P7/p7-mnlb-cube.py in Vietnamese.
+alt:
+  p7-mnlb-cube: "Một hình lập phương vẽ phối cảnh. Các đỉnh mang các từ 000, 001, 010, 011, 100, 101, 110 và 111. Bốn cạnh song song đi từ một từ có bit thứ nhất bằng 0 đến một từ có bit thứ nhất bằng 1 được vẽ đậm. Tám cạnh còn lại mảnh."

@@ -5,6 +5,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11_bot import *
 
+from mhb.figlib import figure  # noqa: E402
+
 A, B, C, D = 3, 4, 1, 10
 
 
@@ -16,6 +18,12 @@ def one(v: int) -> str:
                    half=HALF, pan=PAN, ox=BW / 2)
 
 
-def tikz() -> str:
+ALT = ("Left, (a), for x equal to 2: the left pan holds 10 squares, 3 times 2 plus 4, and the right pan holds 12 "
+       "squares, 2 plus 10; the balance tilts down to the right. Right, (b), for x equal to 3: both pans hold 13 "
+       "squares, and the balance is level.")
+
+
+@figure("s11-bot-check", alt=ALT)
+def tikz(_canvas) -> str:
     assert (A * 2 + B, C * 2 + D) == (10, 12) and A * 3 + B == C * 3 + D == 13
     return panels([(one(2), BW, "$x = 2$: tilts"), (one(3), BW, "$x = 3$: level")], gap=PGAP, ycap=YCAP)

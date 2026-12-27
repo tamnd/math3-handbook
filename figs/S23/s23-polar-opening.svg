@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="108.07pt" height="116.93pt" viewBox="0 0 108.07 116.93">
-<!-- figure s23-polar-opening from figs/S23/s23-polar-opening.py; fig:polar-opening -->
-<metadata id="m3-figure">{"name": "s23-polar-opening", "source": "figs/S23/s23-polar-opening.py", "function": "", "labels": ["fig:polar-opening"], "sha256": "c4f50047a0fcbf1bb3ada54225565053a3713df7a4378967f4a23dc9b5e3bb7c"}</metadata>
+<!-- figure s23-polar-opening from figs/S23/s23-polar-opening.py, function tikz; fig:polar-opening -->
+<metadata id="m3-figure">{"name": "s23-polar-opening", "source": "figs/S23/s23-polar-opening.py", "function": "tikz", "labels": ["fig:polar-opening"], "sha256": "279ec5772b56f4b72b4634a00fa4e874376d6b3ff92640bbc4cc636d408eb7be", "alt": "Two triangles in the complex plane. The grey triangle T has the corners 1, 2 and 2 plus i. The larger coloured triangle, the bracket 1 plus i times T, has the corners 1 plus i, 2 plus 2i and 1 plus 3i. A curved arrow at 0 marks a turn through pi over 4 from the direction of 1 to the direction of 1 plus i."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

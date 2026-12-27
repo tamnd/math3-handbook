@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 TRIS = [[(0, 0), (2.0, 0), (1.0, 1.8)],
@@ -16,7 +18,12 @@ TRIS = [[(0, 0), (2.0, 0), (1.0, 1.8)],
         [(6.9, 0.3), (8.6, 0.0), (7.4, 1.5)]]
 
 
-def tikz() -> str:
+ALT = ("Left, (a): four triangles with a dot at each corner. One stands on a side, one points down, one has a "
+       "square corner and one is tilted. Right, (b): a small, a middle and a large circle.")
+
+
+@figure("s1-triangles-circles", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     for t in TRIS:
         check_count("corners", len(t), 3)

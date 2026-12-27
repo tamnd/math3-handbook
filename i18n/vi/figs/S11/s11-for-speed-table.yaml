@@ -2,3 +2,5 @@
 'speed $v$': 'tốc độ $v$'
 'time $t$': 'thời gian $t$'
 'none': 'không có'
+alt:
+  s11-for-speed-table: 'Một bảng có hai hàng. Các tốc độ v là 120, 60, 40, 30, 20, 10, 1 và 0. Các thời gian t ở dưới là 1, 2, 3, 4, 6, 12, 120, còn dưới tốc độ 0 ghi không có; cột cuối này được tô màu.'

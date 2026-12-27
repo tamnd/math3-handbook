@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="242.69pt" height="147.68pt" viewBox="0 0 242.69 147.68">
-<!-- figure s11-wri-less-than from figs/S11/s11-wri-less-than.py; fig:wri-less-than -->
-<metadata id="m3-figure">{"name": "s11-wri-less-than", "source": "figs/S11/s11-wri-less-than.py", "function": "", "labels": ["fig:wri-less-than"], "sha256": "44bd0f2b4ef32c7fe7ed292d0b2a353f1ae1ad2faf64514c39365f220f2be348"}</metadata>
+<!-- figure s11-wri-less-than from figs/S11/s11-wri-less-than.py, function tikz; fig:wri-less-than -->
+<metadata id="m3-figure">{"name": "s11-wri-less-than", "source": "figs/S11/s11-wri-less-than.py", "function": "tikz", "labels": ["fig:wri-less-than"], "sha256": "6a9713159b5ae9a0c8ed4e7ea2b273b5d19e459e56b94e616242a84f4b2ada23", "alt": "Two number lines from minus 4 to 10. (a), n minus 5 equals 8 minus 5 equals 3: an arrow marked minus 5 goes from the dot at 8 to the dot at 3. (b), 5 minus n equals 5 minus 8 equals minus 3: an arrow marked minus 8 goes from the dot at 5 to the dot at minus 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

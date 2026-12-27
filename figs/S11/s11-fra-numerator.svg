@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="220.38pt" height="122.96pt" viewBox="0 0 220.38 122.96">
-<!-- figure s11-fra-numerator from figs/S11/s11-fra-numerator.py; fig:fra-numerator -->
-<metadata id="m3-figure">{"name": "s11-fra-numerator", "source": "figs/S11/s11-fra-numerator.py", "function": "", "labels": ["fig:fra-numerator"], "sha256": "fc45436b01b5d7cea9df8968c79d2c77e4b39e6a7dd6c39e23bba5b53dcd9b54"}</metadata>
+<!-- figure s11-fra-numerator from figs/S11/s11-fra-numerator.py, function tikz; fig:fra-numerator -->
+<metadata id="m3-figure">{"name": "s11-fra-numerator", "source": "figs/S11/s11-fra-numerator.py", "function": "tikz", "labels": ["fig:fra-numerator"], "sha256": "fba2a13c6e9f7c6f8f159ec997f9ee6e7a941343ceefddfa2435092b6ecbba03", "alt": "Two bars with the same left end. The upper bar is x plus 1; a thick mark in its middle shows its half, x plus 1 over 2, equal to 7 halves. The lower bar is x over 2 plus 1, equal to 4, and it ends to the right of that mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -82,7 +82,7 @@ $$ E X = A'(\eta) = \frac{e^\eta}{1 - e^\eta} = \frac{1 - p}{p} , \qquad \operat
 
 ::: solution exr:smod-one-to-one
 1. Let $\kappa$ be the kernel of $T$, let $V = f(T)$, let $D$ be the image of $f$, and fix one value $t_0$. Put $\kappa'(v, B) = \kappa(f^{-1}(v), B)$ for $v \in D$ and $\kappa'(v, B) = \kappa(t_0, B)$ for $v \notin D$. This is a probability kernel, since $D$ and $f^{-1}$ are measurable. The event $V \in C$ is the event $T \in f^{-1}(C)$. So
-$$ P_\theta(X \in B, \, V \in C) = \int_{f^{-1}(C)} \kappa(t, B) \, P_\theta^T(dt) = \int_{f^{-1}(C)} \kappa'(f(t), B) \, P_\theta^T(dt) = \int_C \kappa'(v, B) \, P_\theta^V(dv) . $$
+$$ \begin{aligned} P_\theta(X \in B, \, V \in C) &= \int_{f^{-1}(C)} \kappa(t, B) \, P_\theta^T(dt) = \int_{f^{-1}(C)} \kappa'(f(t), B) \, P_\theta^T(dt) \\ &= \int_C \kappa'(v, B) \, P_\theta^V(dv) . \end{aligned} $$
 The kernel $\kappa'$ does not depend on $\theta$, so $V$ is sufficient.
 2. Let $T = t_0$ be constant. If $T$ is sufficient, then @eq:smod-sufficient with the whole space as $C$ gives $P_\theta(X \in B) = \kappa(t_0, B)$ for all $\theta$, so all laws are equal. If all laws are equal to $P$, then $\kappa(t_0, \cdot) = P$ is a kernel that serves all $\theta$.
 :::

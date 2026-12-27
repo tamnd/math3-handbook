@@ -1,7 +1,7 @@
 ---
 title: Các ứng dụng của phân hoạch đơn vị
 source: content/G4-manifolds/04-partitions-whitney/03-pou-uses.md
-source_hash: "45bff0ac"
+source_hash: "30140711"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Các tập mở $U$ và $M \setminus A$ phủ $M$. Lấy một phân hoạch đ�
 
 Một hàm trên một tập đóng $A \subseteq M$ là trơn trên $A$ khi mỗi điểm $p \in A$ có một lân cận mở $W_p$ trong $M$ và một hàm trơn trên $W_p$ trùng với $f$ trên $A \cap W_p$. Với một đa tạp con đóng, điều này giống như tính trơn của $f$ như một ánh xạ giữa các đa tạp, nhờ các bản đồ lát cắt của Chương 3.
 
-::: proposition prop:pou-extension (Mở rộng các hàm trơn) {lean="none: thư viện này có các phân hoạch đơn vị trơn, nhưng không có kết quả này"}
+::: proposition prop:pou-extension (Mở rộng các hàm trơn)
 Cho $A \subseteq M$ đóng, $f \colon A \to \mathbb{R}^k$ trơn trên $A$, và $U \supseteq A$ mở. Khi đó có một ánh xạ trơn $F \colon M \to \mathbb{R}^k$ với $F = f$ trên $A$ và $\operatorname{supp} F \subseteq U$.
 :::
 
@@ -35,6 +35,9 @@ Cho $A \subseteq M$ đóng, $f \colon A \to \mathbb{R}^k$ trơn trên $A$, và $
 Với mỗi $p \in A$, chọn $W_p$ và một hàm trơn $\tilde{f}_p$ trên $W_p$ trùng với $f$ trên $A \cap W_p$. Ta có thể thay $W_p$ bởi $W_p \cap U$. Các tập $W_p$, $p \in A$, và $M \setminus A$ tạo thành một phủ mở của $M$. Lấy một phân hoạch đơn vị trơn $(\psi_p)_{p \in A}$, $\psi_0$ phụ thuộc phủ này, và đặt
 $$ F = \sum_{p \in A} \psi_p \tilde{f}_p , $$
 trong đó mỗi số hạng bằng $0$ bên ngoài $W_p$. Mỗi số hạng trơn trên $M$ theo quy tắc dán theo giá, và tổng này hữu hạn địa phương, nên $F$ trơn. Với $x \in A$, $\psi_0(x) = 0$ và $\tilde{f}_p(x) = f(x)$ mỗi khi $\psi_p(x) \ne 0$, nên $F(x) = \sum_p \psi_p(x) f(x) = f(x)$. Giá của $F$ nằm trong hợp các giá của các $\psi_p$, hợp này đóng nhờ tính hữu hạn địa phương và nằm trong $U$.
+:::
+
+::: lean prop:pou-extension
 :::
 
 Tập $A$ phải đóng. Trên $A = (0, \infty) \subseteq \mathbb{R}$, một tập không đóng, hàm trơn $f(x) = 1/x$ không có mở rộng liên tục nào lên $\mathbb{R}$.
@@ -52,7 +55,7 @@ Trên một đa tạp compact, mọi hàm liên tục đều là hàm vét cạn
 
 Một hàm vét cạn là một ánh xạ riêng theo nghĩa của G1 (@def:tcpt-proper). Một tập compact $K \subseteq \mathbb{R}$ nằm trong một $(-\infty, c]$ nào đó, nên $f^{-1}(K)$ là một tập con đóng của tập compact $f^{-1}\big( (-\infty, c] \big)$, và nó compact. Chiều ngược lại cần một cận dưới: một hàm riêng bị chặn dưới là một hàm vét cạn. Hàm $x \mapsto x$ trên $\mathbb{R}$ là riêng nhưng không phải là hàm vét cạn, vì $(-\infty, 0]$ không compact. Hàm $x \mapsto e^x$ không riêng, vì nghịch ảnh của $[0, 1]$ là $(-\infty, 0]$.
 
-::: proposition prop:pou-exhaustion (Sự tồn tại của hàm vét cạn) {lean="none: thư viện này có các phân hoạch đơn vị trơn, nhưng không có kết quả này"}
+::: proposition prop:pou-exhaustion (Sự tồn tại của hàm vét cạn)
 Mỗi đa tạp trơn $M$ có một hàm vét cạn trơn $f \colon M \to [1, \infty)$.
 :::
 
@@ -60,6 +63,9 @@ Mỗi đa tạp trơn $M$ có một hàm vét cạn trơn $f \colon M \to [1, \i
 Như trong chứng minh của @lem:pou-compact-exhaustion, có đếm được tập mở $V_1, V_2, \dots$ có bao đóng compact phủ $M$. Lấy một phân hoạch đơn vị trơn $(\psi_j)$ phụ thuộc $(V_j)$, và đặt
 $$ f = \sum_{j \ge 1} j \, \psi_j . $$
 Tổng này hữu hạn địa phương, nên $f$ trơn, và $f \ge \sum_j \psi_j = 1$. Cho $c \in \mathbb{R}$, và lấy một số nguyên $N \ge c$. Nếu $p \notin \bar{V}_1 \cup \dots \cup \bar{V}_N$ thì $\psi_j(p) = 0$ với $j \le N$, nên $f(p) = \sum_{j > N} j \psi_j(p) \ge (N + 1) \sum_{j > N} \psi_j(p) = N + 1 > c$. Vậy tập mức dưới $f^{-1}\big( (-\infty, c] \big)$ nằm trong tập compact $\bar{V}_1 \cup \dots \cup \bar{V}_N$. Nó đóng vì $f$ liên tục, nên nó compact.
+:::
+
+::: lean prop:pou-exhaustion
 :::
 
 Các tập mức dưới $f^{-1}\big( (-\infty, j] \big)$ của một hàm vét cạn trơn tạo thành một dãy vét cạn compact, và định lý Sard của @sec:pou-sard sẽ làm cho biên của chúng trơn với hầu hết các mức. @sec:pou-whitney dùng một hàm vét cạn để nhúng một đa tạp không compact thành một tập con đóng của $\mathbb{R}^N$.

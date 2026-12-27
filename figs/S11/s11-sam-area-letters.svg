@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="116.28pt" height="117.96pt" viewBox="0 0 116.28 117.96">
-<!-- figure s11-sam-area-letters from figs/S11/s11-sam-area-letters.py; fig:sam-area-letters -->
-<metadata id="m3-figure">{"name": "s11-sam-area-letters", "source": "figs/S11/s11-sam-area-letters.py", "function": "", "labels": ["fig:sam-area-letters"], "sha256": "2abf7937f821b86649e8686d8a158cae1f67ecd806b2b25bd6e47445af1bd1c0"}</metadata>
+<!-- figure s11-sam-area-letters from figs/S11/s11-sam-area-letters.py, function tikz; fig:sam-area-letters -->
+<metadata id="m3-figure">{"name": "s11-sam-area-letters", "source": "figs/S11/s11-sam-area-letters.py", "function": "tikz", "labels": ["fig:sam-area-letters"], "sha256": "dcbd7087c5a04ec241ded5d069768b8d3c817c60b0a6354fea5b942e218baca9", "alt": "A large square cut into four parts. Its top side and its left side are each cut into a longer piece a and a shorter piece b. The parts are the square a squared, two grey rectangles ab, and the small square b squared."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

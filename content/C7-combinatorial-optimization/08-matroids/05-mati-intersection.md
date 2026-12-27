@@ -67,7 +67,7 @@ Take $X = \{1, 2, 3\}$, $Y = \{p, q, s\}$ and the edges $1p, 2p, 3p, 3q, 3s$. Th
 
 This is no accident. In general let $X'$ be the set of the ends of $S$ in $X$, and $Y'$ the set of the ends of $E \setminus S$ in $Y$. Then $r_1(S) + r_2(E \setminus S) = \lvert X' \rvert + \lvert Y' \rvert$, and $X' \cup Y'$ meets each edge. So the smallest value of the sum is at least the size $\beta(G)$ of a smallest vertex cover. By @thm:mati-intersection there is a matching of this size, and a matching is never larger than a vertex cover. So $\nu(G) = \beta(G)$, and we have proved the theorem of Kőnig again (@thm:konig). It says that for two partition matroids with the limits 1 the set $S$ can be read as a set of vertices.
 
-The theorem of Hall (@thm:hall) follows too, and we can prove more. Rado found the following form in 1942 [@rado1942]. The numbers that we choose must not only be different. They must form an independent set.
+The theorem of Hall (@thm:hall) follows too, and we can prove more. Rado found the following form in 1942 [@rado1942]. The elements that we choose must not only be different. They must form an independent set.
 
 ::: proposition prop:mati-rado (Rado: independent representatives) {lean="none: Mathlib has Hall's theorem, not Rado's"}
 Let $A_1, \dots, A_n$ be subsets of $E$, and let $M$ be a matroid on $E$ with the rank function $r$. There are different elements $a_1 \in A_1, \dots, a_n \in A_n$ such that $\{a_1, \dots, a_n\}$ is independent if and only if

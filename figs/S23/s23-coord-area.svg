@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="152.22pt" height="113.84pt" viewBox="0 0 152.22 113.84">
-<!-- figure s23-coord-area from figs/S23/s23-coord-area.py; fig:coord-area -->
-<metadata id="m3-figure">{"name": "s23-coord-area", "source": "figs/S23/s23-coord-area.py", "function": "", "labels": ["fig:coord-area"], "sha256": "bfbfdb9ba71f989d0460471b9bc43fdc9d61651b538c6ad2bf09afa0be779ab3"}</metadata>
+<!-- figure s23-coord-area from figs/S23/s23-coord-area.py, function tikz; fig:coord-area -->
+<metadata id="m3-figure">{"name": "s23-coord-area", "source": "figs/S23/s23-coord-area.py", "function": "tikz", "labels": ["fig:coord-area"], "sha256": "ba4676f8e6410c6d4b372443386a3ac1b2e7a63e5691bc6e621e3f3d7450941b", "alt": "A tinted triangle with the corners O, A (a1, a2) and B (b1, b2) on a grid. It lies inside the rectangle with the opposite corners O and (a1, b2); A is on the right side of the rectangle and B on its top side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

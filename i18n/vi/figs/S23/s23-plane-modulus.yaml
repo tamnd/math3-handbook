@@ -1,2 +1,4 @@
 # The labels of figs/S23/s23-plane-modulus.py in Vietnamese.
 '(b) the distance $|z - w|$': '(b) khoảng cách $|z - w|$'
+alt:
+  s23-plane-modulus: 'Hai tam giác vuông trên lưới ô vuông. Bên trái, (a), môđun của 3 cộng 4i bằng 5: các cạnh là 3 và 4, và mũi tên từ 0 đến z bằng 3 cộng 4i có độ dài 5. Bên phải, (b), khoảng cách: hai điểm z bằng 1 cộng 4i và w bằng 5 cộng i được nối bằng một đoạn thẳng dài 5, các cạnh nét đứt là 4 và 3.'

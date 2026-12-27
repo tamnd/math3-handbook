@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="236.81pt" height="116.35pt" viewBox="0 0 236.81 116.35">
-<!-- figure s11-how-divide from figs/S11/s11-how-divide.py; fig:how-divide -->
-<metadata id="m3-figure">{"name": "s11-how-divide", "source": "figs/S11/s11-how-divide.py", "function": "", "labels": ["fig:how-divide"], "sha256": "b624ad96a5b02c286222e5f7bea35ca6dc183592bfdfb0d0b7f0d70388611865"}</metadata>
+<!-- figure s11-how-divide from figs/S11/s11-how-divide.py, function tikz; fig:how-divide -->
+<metadata id="m3-figure">{"name": "s11-how-divide", "source": "figs/S11/s11-how-divide.py", "function": "tikz", "labels": ["fig:how-divide"], "sha256": "b71b23b51dba5bbcd3884ebe7bcd7c3774c9b5b18b9b23ace9af49ff4e131c08", "alt": "Two tables for x from minus 2 to 4. In the upper one the row of x squared reads 4, 1, 0, 1, 4, 9, 16 and the row of 3x reads minus 6, minus 3, 0, 3, 6, 9, 12; the columns of 0 and of 3 have a frame. In the lower one the row of x and a row of the number 3 agree only in the framed column of 3. At the side an arrow marked divided by x goes from x squared equals 3x to x equals 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

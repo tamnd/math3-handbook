@@ -16,7 +16,7 @@ Let $T$ be sufficient and boundedly complete for a model, and let $V$ be ancilla
 Let $\kappa$ be the kernel of $T$, let $D$ be a measurable set of values of $V$, and let $q = P_\theta(V \in D)$, which is the same number for all $\theta$. The function $g(t) = \kappa(t, \{x : V(x) \in D\}) - q$ is bounded and measurable, and @eq:smod-sufficient with $C = \mathcal{T}$ gives
 $$ E_\theta \, g(T) = P_\theta(V \in D) - q = 0 \qquad \text{for all } \theta . $$
 So $g(T) = 0$ almost surely. For every measurable $C \subseteq \mathcal{T}$ we get
-$$ P_\theta(V \in D, \, T \in C) = \int_C \kappa(t, \{V \in D\}) \, P_\theta^T(dt) = q \, P_\theta(T \in C) = P_\theta(V \in D) \, P_\theta(T \in C) . $$
+$$ \begin{aligned} P_\theta(V \in D, \, T \in C) &= \int_C \kappa(t, \{V \in D\}) \, P_\theta^T(dt) \\ &= q \, P_\theta(T \in C) = P_\theta(V \in D) \, P_\theta(T \in C) . \end{aligned} $$
 :::
 
 This is **Basu's theorem**.
@@ -43,7 +43,7 @@ For the uniform laws on $(\theta - \frac12, \theta + \frac12)$ and $n \ge 2$ the
 
 ::: example ex:smod-range (The range tells how exact the estimate is)
 Estimate $\theta$ by the midrange $M = \frac12 (X_{(1)} + X_{(n)})$. The pair $(X_{(1)}, X_{(n)})$ has the density $n(n - 1)(x_{(n)} - x_{(1)})^{n-2}$ on the triangle $\theta - \frac12 < x_{(1)} < x_{(n)} < \theta + \frac12$. The density depends only on the range. So given $R = r$ the midrange has the uniform law on the interval $\theta \pm \frac{1 - r}{2}$. Therefore
-$$ P_\theta\big( \lvert M - \theta \rvert \le 0.475 (1 - r) \mid R = r \big) = 0.95 , \qquad P_\theta( \lvert M - \theta \rvert > w ) = (1 - 2w)^n . $$ {#eq:smod-range}
+$$ \begin{aligned} P_\theta\big( \lvert M - \theta \rvert \le 0.475 (1 - r) \mid R = r \big) &= 0.95 , \\ P_\theta( \lvert M - \theta \rvert > w ) &= (1 - 2w)^n . \end{aligned} $$ {#eq:smod-range}
 The second formula, for $0 \le w \le \frac12$, ignores the range. For $n = 5$ it gives the half width $w = 0.225$ of an interval with $95$ percent. Given the range the half width is $0.095$ for $r = 0.8$ and $0.333$ for $r = 0.3$. The mean of $R$ is $\frac{n-1}{n+1} = \frac23$, so the mean half width is $\frac{0.475}{3} = 0.158$.
 
 Both methods are right in $95$ percent of all samples. But $M \pm 0.225$ is right in all samples with $r = 0.8$, and only in $64$ percent of the samples with $r = 0.3$. @fig:smod-range shows two such samples.

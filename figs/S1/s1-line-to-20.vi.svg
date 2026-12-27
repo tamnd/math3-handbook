@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.01pt" height="68.4pt" viewBox="0 0 374.01 68.4">
-<!-- figure s1-line-to-20 from figs/S1/s1-line-to-20.py; fig:line-to-20 -->
-<metadata id="m3-figure">{"name": "s1-line-to-20", "source": "figs/S1/s1-line-to-20.py", "function": "", "labels": ["fig:line-to-20"], "sha256": "ae09b61c1628aac2fb72dab66c053df580f134b9daf17458ff61d9c6918a17c1"}</metadata>
+<!-- figure s1-line-to-20 from figs/S1/s1-line-to-20.py, function tikz; fig:line-to-20 -->
+<metadata id="m3-figure">{"name": "s1-line-to-20", "source": "figs/S1/s1-line-to-20.py", "function": "tikz", "labels": ["fig:line-to-20"], "sha256": "b0c58c666306d63ab9502409242915ca60d3af3df26f413cb381ca37a9a8667d", "alt": "Tia số từ 0 đến 20 với hai chấm ở 10 và 20. Ba lần nhảy một bước đi từ 10 đến 13. Một dấu ngoặc dưới tia số đánh dấu các số từ 11 đến 19."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,12 @@
+# The labels of figs/F13/f13-focl-opening.py in Vietnamese.
+'$c = \sqrt 2^{\sqrt 2}$ is': '$c = \sqrt 2^{\sqrt 2}$ là số'
+'first pair $(\sqrt 2, \sqrt 2)$': 'cặp thứ nhất $(\sqrt 2, \sqrt 2)$'
+'second pair $(\sqrt 2^{\sqrt 2}, \sqrt 2)$': 'cặp thứ hai $(\sqrt 2^{\sqrt 2}, \sqrt 2)$'
+'rational': 'hữu tỉ'
+'irrational': 'vô tỉ'
+'power $\sqrt 2^{\sqrt 2}$ rational': 'lũy thừa $\sqrt 2^{\sqrt 2}$ hữu tỉ'
+'first number rational': 'số thứ nhất hữu tỉ'
+'power $\sqrt 2^{\sqrt 2}$ irrational': 'lũy thừa $\sqrt 2^{\sqrt 2}$ vô tỉ'
+'power $\bigl(\sqrt 2^{\sqrt 2}\bigr)^{\sqrt 2} = 2$ rational': 'lũy thừa $\bigl(\sqrt 2^{\sqrt 2}\bigr)^{\sqrt 2} = 2$ hữu tỉ'
+alt:
+  f13-focl-opening: "Một bảng có hai hàng, mỗi hàng cho một trường hợp, và một cột cho mỗi cặp. Trường hợp 1, số căn bậc hai của 2 lũy thừa căn bậc hai của 2 là hữu tỉ: cặp thứ nhất, gồm hai lần căn bậc hai của 2, được đánh dấu, vì lũy thừa của nó hữu tỉ; cặp thứ hai không được đánh dấu, vì số thứ nhất của nó hữu tỉ. Trường hợp 2, số đó là vô tỉ: cặp thứ nhất không được đánh dấu, vì lũy thừa của nó vô tỉ; cặp thứ hai được đánh dấu, vì lũy thừa của nó bằng 2."

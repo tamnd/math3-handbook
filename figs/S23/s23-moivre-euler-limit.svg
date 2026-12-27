@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.22pt" height="89.79pt" viewBox="0 0 330.22 89.79">
-<!-- figure s23-moivre-euler-limit from figs/S23/s23-moivre-euler-limit.py; fig:moivre-euler-limit -->
-<metadata id="m3-figure">{"name": "s23-moivre-euler-limit", "source": "figs/S23/s23-moivre-euler-limit.py", "function": "", "labels": ["fig:moivre-euler-limit"], "sha256": "eb35a0b0746eb14bd78f2eec2797685ec5f9ea07a95b1f7b0e5c8789167f23ca"}</metadata>
+<!-- figure s23-moivre-euler-limit from figs/S23/s23-moivre-euler-limit.py, function tikz; fig:moivre-euler-limit -->
+<metadata id="m3-figure">{"name": "s23-moivre-euler-limit", "source": "figs/S23/s23-moivre-euler-limit.py", "function": "tikz", "labels": ["fig:moivre-euler-limit"], "sha256": "ea4b23be99a4e243b8b7dc33b469a4acbeb9048d591b7c33fbade27e60606933", "alt": "Three complex planes with the dashed upper half of the unit circle and a path of points from 1. (a), n equals 4: the path leaves the circle, and its end w to the power 4 lies far from minus 1. (b), n equals 16: the path runs a little outside the circle, and w to the power 16 lies close to minus 1. (c), n equals 64: the path nearly covers the half circle, and w to the power 64 lies almost at minus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

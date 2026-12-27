@@ -34,8 +34,9 @@ assert all(p % n == 1 for n, ps in PRIM.items() for p in ps)
 assert PRIM[11] == [23, 89] and PRIM[23] == [47, 178481] and PRIM[12] == [13]
 
 ALT = ("Dots for n from 2 to 24, at the height log base 10 of each primitive prime factor of 2 to the n minus 1. "
-       "There are one to three dots per n, from 3 at n = 2 up to 178481 at n = 23. The column at n = 6 is empty and "
-       "marked. A dashed line, log of n plus 1, stays below all dots.")
+       "There are one or two dots per n; the lowest is 3 at n = 2 and the highest 524287 at n = 19. The column at n "
+       "= 6 is empty and marked. A dashed line, log of n plus 1, passes through the lowest dots, and no dot lies "
+       "below it.")
 
 
 @figure("t1-oly-zsigmondy", size=(FULL * 0.85, 2.2), aspect="auto", alt=ALT)

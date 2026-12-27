@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="184.22pt" height="99.38pt" viewBox="0 0 184.22 99.38">
-<!-- figure s11-fra-expand-tiles from figs/S11/s11-fra-expand-tiles.py; fig:fra-expand-tiles -->
-<metadata id="m3-figure">{"name": "s11-fra-expand-tiles", "source": "figs/S11/s11-fra-expand-tiles.py", "function": "", "labels": ["fig:fra-expand-tiles"], "sha256": "c64a431870054ae30ff9ed8596993f32615dd495e4048f5abd6018ed1a2795a4"}</metadata>
+<!-- figure s11-fra-expand-tiles from figs/S11/s11-fra-expand-tiles.py, function tikz; fig:fra-expand-tiles -->
+<metadata id="m3-figure">{"name": "s11-fra-expand-tiles", "source": "figs/S11/s11-fra-expand-tiles.py", "function": "tikz", "labels": ["fig:fra-expand-tiles"], "sha256": "5b538c6591009ae63251974afeab69737c7c3bcdfc164b6dc5f0a34fc8789728", "alt": "Left: three looped rows, each with one long tile x and two dashed tiles minus 1; above them stands 3 times the bracket x minus 2, and below them 3x minus 6. Right: two looped rows, each with one long tile x and one unit tile; above them stands 2 times the bracket x plus 1, and below them 2x plus 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

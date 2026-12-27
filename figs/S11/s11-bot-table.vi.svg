@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="249.58pt" height="66.75pt" viewBox="0 0 249.58 66.75">
-<!-- figure s11-bot-table from figs/S11/s11-bot-table.py; fig:bot-table -->
-<metadata id="m3-figure">{"name": "s11-bot-table", "source": "figs/S11/s11-bot-table.py", "function": "", "labels": ["fig:bot-table"], "sha256": "867db3e482df485b483787dffb6a69f8a801bbe1304e00c3c93816675975d7ff"}</metadata>
+<!-- figure s11-bot-table from figs/S11/s11-bot-table.py, function tikz; fig:bot-table -->
+<metadata id="m3-figure">{"name": "s11-bot-table", "source": "figs/S11/s11-bot-table.py", "function": "tikz", "labels": ["fig:bot-table"], "sha256": "d2741dc411b545896a1da41aa955e0a038942a4d1f1416722cd00a7ccde7514e", "alt": "Một bảng cho các tuần x từ 0 đến 6. Hàng của Ana, 3x cộng 4, là 4, 7, 10, 13, 16, 19, 22. Hàng của Ben, x cộng 10, là 10, 11, 12, 13, 14, 15, 16. Hàng Ana trừ Ben là âm 6, âm 4, âm 2, 0, 2, 4, 6. Cột của tuần 3 được tô màu."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

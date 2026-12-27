@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.37pt" height="173.24pt" viewBox="0 0 334.37 173.24">
-<!-- figure s11-how-decide from figs/S11/s11-how-decide.py; fig:how-decide -->
-<metadata id="m3-figure">{"name": "s11-how-decide", "source": "figs/S11/s11-how-decide.py", "function": "", "labels": ["fig:how-decide"], "sha256": "6e855d6265f0b5910c8d29c49f285034e7af09e370523a09f1f34e90fcf79d7a"}</metadata>
+<!-- figure s11-how-decide from figs/S11/s11-how-decide.py, function tikz; fig:how-decide -->
+<metadata id="m3-figure">{"name": "s11-how-decide", "source": "figs/S11/s11-how-decide.py", "function": "tikz", "labels": ["fig:how-decide"], "sha256": "0a19742a3a668c8ddedfd37ff84e68cca148874aea2c258b04b8ee3171e2d7d2", "alt": "Một sơ đồ bắt đầu từ a x bằng b. Câu hỏi thứ nhất: a có khác 0 không. Có thì đi đến x bằng b phần a. Không thì đi đến câu hỏi thứ hai: b có bằng 0 không. Ở đó, có thì đi đến mọi số, còn không thì đi đến vô nghiệm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

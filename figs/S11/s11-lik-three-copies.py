@@ -4,10 +4,17 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 K, A, B = 3, 1, 2
 
 
-def tikz() -> str:
+ALT = ("Three looped rows, one under the other. Each row holds one long tile x and two unit tiles and has the "
+       "label x plus 2 beside it.")
+
+
+@figure("s11-lik-three-copies", alt=ALT)
+def tikz(_canvas) -> str:
     out = ""
     nx = nu = 0
     for r in range(K):

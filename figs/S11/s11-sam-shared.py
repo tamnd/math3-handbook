@@ -4,6 +4,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 N = 4
 L = 1.4
 
@@ -12,7 +14,12 @@ def stick(x0, y0, x1, y1, col, w="2.6pt"):
     return f"\\draw[{col}, line width={w}, line cap=round, shorten <=2pt, shorten >=2pt] ({x0:.2f},{y0:.2f}) -- ({x1:.2f},{y1:.2f});\n"
 
 
-def tikz() -> str:
+ALT = ("A row of 4 squares made of matches. The 3 upright matches between two squares are in colour, each with "
+       "times 2 under it. Below stands 4 times 4, minus the bracket 4 minus 1, equals 13.")
+
+
+@figure("s11-sam-shared", alt=ALT)
+def tikz(_canvas) -> str:
     out = ""
     count = 0
     for k in range(N):

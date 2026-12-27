@@ -8,6 +8,8 @@ to the three roots. Shown for z = 1 + i. Method: roots by Durand-Kerner and Newt
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -141,7 +143,12 @@ def curve(pts, opt="curve, accent", dx=0.0, k=1.0):
 S = 1.5
 
 
-def tikz() -> str:
+ALT = ("A complex plane with the point z equals 1 plus i and three dots: z1 on the negative real axis, z2 above "
+       "and z3 below the positive real axis. Three segments join z to z1, z2 and z3 and are marked d1, d2 and d3.")
+
+
+@figure("s23-fta-product", alt=ALT)
+def tikz(_canvas) -> str:
     cs = [1, 0, -1, 1]
     rs = sorted(proots(cs), key=lambda z: z.imag)
     z = 1 + 1j

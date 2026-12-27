@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="274.44pt" height="139.51pt" viewBox="0 0 274.44 139.51">
-<!-- figure s23-coord-tline from figs/S23/s23-coord-tline.py; fig:coord-tline -->
-<metadata id="m3-figure">{"name": "s23-coord-tline", "source": "figs/S23/s23-coord-tline.py", "function": "", "labels": ["fig:coord-tline"], "sha256": "173d9f91ec754163b3d83ee352ea64a73da3085356dda516bd854a5d61c2e310"}</metadata>
+<!-- figure s23-coord-tline from figs/S23/s23-coord-tline.py, function tikz; fig:coord-tline -->
+<metadata id="m3-figure">{"name": "s23-coord-tline", "source": "figs/S23/s23-coord-tline.py", "function": "tikz", "labels": ["fig:coord-tline"], "sha256": "457ffed9e962089cb8a63d902bb93f36e67b9726a82a5661933151e075659589", "alt": "A slanted line with five marked points at equal distances. They are marked t equals minus one half, t equals 0 at A, t equals one half in the middle, t equals 1 at B and t equals 3 halves. The segment from A to B is thick and coloured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

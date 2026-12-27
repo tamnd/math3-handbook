@@ -4,6 +4,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 N = 5
 D = 0.5
 
@@ -18,7 +20,12 @@ def pairs(x, n, extra):
     return out
 
 
-def tikz() -> str:
+ALT = ("Left: 5 pairs of counters in two rows, marked 2n equals 10. Right: 5 pairs of counters and one more grey "
+       "counter at the end of the lower row, marked 2n plus 1 equals 11.")
+
+
+@figure("s11-wri-even-odd", alt=ALT)
+def tikz(_canvas) -> str:
     assert 2 * N == 10 and 2 * N + 1 == 11
     out = pairs(0, N, False) + text((N - 1) * D / 2, -0.5, f"$2n = {2 * N}$")
     x = N * D + 1.2

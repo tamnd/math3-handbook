@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="318.09pt" height="75.45pt" viewBox="0 0 318.09 75.45">
-<!-- figure s1-subtract-zero from figs/S1/s1-subtract-zero.py; fig:subtract-zero -->
-<metadata id="m3-figure">{"name": "s1-subtract-zero", "source": "figs/S1/s1-subtract-zero.py", "function": "", "labels": ["fig:subtract-zero"], "sha256": "f85c792438e43a71a985a32802f9ab645707a80eb03ad870547ee5e4838ed97b"}</metadata>
+<!-- figure s1-subtract-zero from figs/S1/s1-subtract-zero.py, function tikz; fig:subtract-zero -->
+<metadata id="m3-figure">{"name": "s1-subtract-zero", "source": "figs/S1/s1-subtract-zero.py", "function": "tikz", "labels": ["fig:subtract-zero"], "sha256": "f061393604cff79e3fbcb35c92c2a1a98f05c776d0067ee7e6ab4fcc02927f8b", "alt": "Left, (a): 5 apples, none crossed out, and under them 5 minus 0 equals 5. Right, (b): 5 apples, all crossed out, and under them 5 minus 5 equals 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

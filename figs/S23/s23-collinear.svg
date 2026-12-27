@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="204.23pt" height="94.01pt" viewBox="0 0 204.23 94.01">
-<!-- figure s23-collinear from figs/S23/s23-collinear.py; fig:collinear -->
-<metadata id="m3-figure">{"name": "s23-collinear", "source": "figs/S23/s23-collinear.py", "function": "", "labels": ["fig:collinear"], "sha256": "68cce0a264d84683d0593c2c08d67bff201a3829c2356adc16119e6f4024b912"}</metadata>
+<!-- figure s23-collinear from figs/S23/s23-collinear.py, function tikz; fig:collinear -->
+<metadata id="m3-figure">{"name": "s23-collinear", "source": "figs/S23/s23-collinear.py", "function": "tikz", "labels": ["fig:collinear"], "sha256": "5b66e51d994ff38fedf89be2d7cf217cebfedf3149d45806f54ecc980af2f76c", "alt": "A slanted line with the points D, A, B and C in this order. Arrows go along the line from A to B, from A on to C, and from A back to D. A dashed arrow goes from A to a point P that does not lie on the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

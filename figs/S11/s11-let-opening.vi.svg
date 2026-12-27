@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.63pt" height="90.55pt" viewBox="0 0 304.63 90.55">
-<!-- figure s11-let-opening from figs/S11/s11-let-opening.py; fig:let-opening -->
-<metadata id="m3-figure">{"name": "s11-let-opening", "source": "figs/S11/s11-let-opening.py", "function": "", "labels": ["fig:let-opening"], "sha256": "30414c610887097d252a00e06c39c37b55b961b8f45fcbf90807f723230dc9d2"}</metadata>
+<!-- figure s11-let-opening from figs/S11/s11-let-opening.py, function tikz; fig:let-opening -->
+<metadata id="m3-figure">{"name": "s11-let-opening", "source": "figs/S11/s11-let-opening.py", "function": "tikz", "labels": ["fig:let-opening"], "sha256": "0b662f0706961f058cf8aa9fb11a247033e1217e9816e7e701f582a960000639", "alt": "Năm phần nối với nhau bằng mũi tên. (a), nghĩ một số n: một hộp n. (b), gấp đôi: hai hộp, 2n. (c), cộng 6: hai hộp và 6 ô vuông nhỏ, 2n cộng 6. (d), chia đôi: một hộp và 3 ô vuông, n cộng 3. (e), trừ n: cái hộp bị gạch chéo và còn lại 3 ô vuông, 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

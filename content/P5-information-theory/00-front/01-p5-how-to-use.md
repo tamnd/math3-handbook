@@ -42,9 +42,9 @@ The book is for students in the first year of a graduate program who have finish
 You do not need measure theory, algebra beyond a finite sum, or any knowledge of codes. The letters of a source are a finite set, so a probability is almost always a finite sum. You need these parts of earlier books.
 
 - From P1: Chapters 1 to 4 on probability, random variables and expectation, with the inequalities of Sections 4.6 and 4.7. Also Sections 7.1 to 7.4 on joint laws, Sections 8.1 and 8.3 on conditional laws, and Chapter 10 on the laws of large numbers.
-- Also from P1: Section 5.1 on the binomial law, Sections 11.5 and 11.7 on the central limit theorem, and Sections 12.1 to 12.3 and 12.6 to 12.8 on Markov chains. Section 6.3 on the normal law is needed only from Chapter 10 on.
+- Also from P1: Section 5.1 on the binomial law, and Sections 11.5 and 11.7 on the central limit theorem. For Markov chains you need Sections 12.1 to 12.3 and 12.6 to 12.8. Section 6.3 on the normal law is needed only from Chapter 10 on.
 - From N3: Sections 4.2 and 4.5 on compact sets, and Sections 5.4 and 5.5 on continuous functions on them.
-- From N1: Section 2.6 on standard limits, Sections 8.4, 8.6 and 8.7 on the sign of the derivative, L'Hôpital's rule and convex functions, Chapter 4 on series, Section 12.4 on improper integrals, and Chapter 9 on Taylor's theorem.
+- From N1: Section 2.6 on standard limits, Chapter 4 on series, Chapter 9 on Taylor's theorem, and Section 12.4 on improper integrals. Also Sections 8.4, 8.6 and 8.7 on the sign of the derivative, L'Hôpital's rule and convex functions.
 - From D1: Section 2.4 on multinomial coefficients. For Chapter 3 you also need Chapter 9 on graphs, and Sections 12.1 and 13.1 on matchings and independent sets.
 
 The closure of this book also holds F1 and school volumes. Take the test @sec:p5-are-you-ready first. It takes about 60 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start.
@@ -58,7 +58,7 @@ Each chapter has the same parts.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
 4. The sections. They have the definitions, the theorems with full proofs, and worked examples with numbers. A long proof starts with its plan in words. A box with the name "Pitfall" names an error that is easy to make.
 5. Algorithms. Each chapter has programs in the language Go. Examples are an arithmetic coder, the Lempel-Ziv algorithm, the Blahut-Arimoto algorithm and a decoder for polar codes. The programs are in the folder `examples/P5` of the source of the book, with tests that check the numbers of the text.
-6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has the binary entropy function, the divergence of two measures, and the inequality of Kraft and McMillan. We found no entropy of a random variable in it, no mutual information, no channel and no capacity. So most theorems of this book still wait for a proof in Mathlib. Each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean.
+6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has the binary entropy function, the divergence of two measures, and the inequality of Kraft and McMillan. We found no entropy of a random variable in it, no mutual information, no channel and no capacity. So most theorems of this book still wait for a proof in Mathlib. Each chapter has one exercise in Lean. F1 teaches how to read Lean, from Section 1.6 on.
 7. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 8. Notes: the history of the ideas, where they go in later mathematics, and other books.
 9. A summary.

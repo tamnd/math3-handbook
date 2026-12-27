@@ -4,10 +4,19 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 PAIRS = [(0, 5), (4, 0), (1, 1), (3, 2), (-1, 1)]
 
 
-def tikz() -> str:
+ALT = ("A table of five pairs a and b with the values of a plus b, squared, and of a squared plus b squared. For "
+       "the pairs 0 and 5, and 4 and 0, the two values are equal, 25 and 16; they have a frame and the note the "
+       "same. For the pairs 1 and 1, 3 and 2, and minus 1 and 1 the values are 4 and 2, 25 and 13, 0 and 2; they "
+       "are tinted, with the note counterexamples.")
+
+
+@figure("s11-sam-counter-table", alt=ALT)
+def tikz(_canvas) -> str:
     r1 = [(a + b) ** 2 for a, b in PAIRS]
     r2 = [a * a + b * b for a, b in PAIRS]
     rows = [["a"] + [num(a) for a, _ in PAIRS], ["b"] + [num(b) for _, b in PAIRS],

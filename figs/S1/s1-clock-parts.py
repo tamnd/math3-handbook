@@ -8,12 +8,19 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 R = 2.2
 
 
-def tikz() -> str:
+ALT = ("A clock with the short thick hand on 3 and the long thin hand on 12. A key beside it names the short thick "
+       "hand the hour hand and the long thin hand the minute hand.")
+
+
+@figure("s1-clock-parts", alt=ALT)
+def tikz(_canvas) -> str:
     o = clock(0, 0, 3, 0, r=R, size="\\Large")
     # a key beside the clock: each hand is drawn again, with its name
     o += f"\\draw[ink,line width=2.6pt,line cap=round] {pt(3.2, 0.6)} -- {pt(4.2, 0.6)};\n"

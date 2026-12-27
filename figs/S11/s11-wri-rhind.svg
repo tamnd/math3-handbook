@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="140.55pt" height="59.3pt" viewBox="0 0 140.55 59.3">
-<!-- figure s11-wri-rhind from figs/S11/s11-wri-rhind.py; fig:wri-rhind -->
-<metadata id="m3-figure">{"name": "s11-wri-rhind", "source": "figs/S11/s11-wri-rhind.py", "function": "", "labels": ["fig:wri-rhind"], "sha256": "96a01d44d5390fb25679038bd1c5082a7067a64584ee91e22f52244eaf2c92f1"}</metadata>
+<!-- figure s11-wri-rhind from figs/S11/s11-wri-rhind.py, function tikz; fig:wri-rhind -->
+<metadata id="m3-figure">{"name": "s11-wri-rhind", "source": "figs/S11/s11-wri-rhind.py", "function": "tikz", "labels": ["fig:wri-rhind"], "sha256": "2d8022bb201007f09b51ce0329621b2c703f153c52d3223058dc75fb820cfd91", "alt": "A bar of 5 equal parts. The first 4 parts are tinted and together marked x. The fifth part is grey and marked x over 4. The whole bar is marked 15."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="143.45pt" height="124pt" viewBox="0 0 143.45 124">
-<!-- figure s23-coord-centroid from figs/S23/s23-coord-centroid.py; fig:coord-centroid -->
-<metadata id="m3-figure">{"name": "s23-coord-centroid", "source": "figs/S23/s23-coord-centroid.py", "function": "", "labels": ["fig:coord-centroid"], "sha256": "ef0da08510c2b5df962889ea5c1249fe1f3c1d53f4419a9987486d1cec657ef8"}</metadata>
+<!-- figure s23-coord-centroid from figs/S23/s23-coord-centroid.py, function tikz; fig:coord-centroid -->
+<metadata id="m3-figure">{"name": "s23-coord-centroid", "source": "figs/S23/s23-coord-centroid.py", "function": "tikz", "labels": ["fig:coord-centroid"], "sha256": "f9c8d121b3e924a8bc23f76230866c44a6d1790923ff0393d8e13fe3c08bad9f", "alt": "A triangle on a grid with A at the lower left corner, B 6 right and 1 up from A, and C 3 right and 5 up from A. Its three medians meet at the marked point G, 3 right and 2 up from A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

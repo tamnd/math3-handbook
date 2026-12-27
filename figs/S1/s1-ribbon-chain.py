@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 LEN = {"dark": 6.0, "mid": 4.5, "light": 3.0}
@@ -15,7 +17,13 @@ FILL = {"dark": "accent!75", "mid": "accent!45", "light": "accent!18"}
 PAIRS = [("dark", "mid"), ("mid", "light"), ("dark", "light")]
 
 
-def tikz() -> str:
+ALT = ("Three pairs of ribbons whose left ends stand on one dashed line. (a) A dark ribbon above a shorter middle "
+       "one. (b) The middle ribbon above a shorter light one. (c) The dark ribbon above the light one, which is "
+       "much shorter.")
+
+
+@figure("s1-ribbon-chain", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     for k, (a, b) in enumerate(PAIRS):
         assert LEN[a] > LEN[b]

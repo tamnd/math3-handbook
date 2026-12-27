@@ -8,13 +8,21 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 A, B = 4, 3
 CELL = 0.8
 
 
-def tikz() -> str:
+ALT = ("Left, (a): a ten frame with 4 dark counters and 1 white counter in the top row and 2 white counters in the "
+       "bottom row, and under it 4 plus 3 equals 7. Right, (b): a number bond with 7 at the top, joined to 4 and 3 "
+       "below.")
+
+
+@figure("s1-add-frame-bond", alt=ALT)
+def tikz(_canvas) -> str:
     o = ten_frame(0.0, 0.0, A, B, CELL)
     o += text(2.0, -0.55, f"${A} + {B} = {A + B}$", "\\Large")
     o += text(2.0, -1.45, "(a)", "\\large")

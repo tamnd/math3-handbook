@@ -1,3 +1,5 @@
 # The labels of figs/P8/p8-cms-extension.py in Vietnamese.
 '(a)~$f$ on the circle': '(a)~$f$ trên đường tròn'
 '(b)~level sets of $F$ in the plane': '(b)~các tập mức của $F$ trong mặt phẳng'
+alt:
+  p8-cms-extension: '(a) Một đường hình sin có hai chu kỳ giữa các góc 0 và 360 độ, với giá trị lớn nhất bằng một nửa. (b) Mặt phẳng với hai trục, gốc tọa độ và đường tròn đơn vị. Trong mỗi góc phần tư có ba đường cong uốn về phía gốc tọa độ và kết thúc ở khoảng cách 2 từ gốc. Các đường cong là nét liền trong góc phần tư thứ nhất và thứ ba, và là nét đứt trong hai góc còn lại.'

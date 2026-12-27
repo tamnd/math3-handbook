@@ -1,0 +1,6 @@
+# The labels of figs/P5/p5-mbch-broadcast.py in Vietnamese.
+'sender': 'bên gửi'
+'receiver 1': 'bên nhận 1'
+'receiver 2': 'bên nhận 2'
+alt:
+  p5-mbch-broadcast: "Hai sơ đồ khối. Bên trái: một mũi tên mang X đi từ hộp của bên gửi đến một hộp chứa kênh W, và hai mũi tên mang Y và Z đi từ hộp này đến các hộp của bên nhận 1 và bên nhận 2. Bên phải: một mũi tên mang X đi từ bên gửi đến một hộp W1. Đầu ra Y của hộp này đi đến bên nhận 1 và cũng đi xuống một hộp V. Đầu ra Z của V đi đến bên nhận 2."

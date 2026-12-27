@@ -1,0 +1,13 @@
+key: rioul2011
+type: article
+authors: [Olivier Rioul]
+title: Information theoretic proofs of entropy power inequalities
+journal: IEEE Transactions on Information Theory
+volume: 57
+number: 1
+year: 2011
+pages: 33-55
+doi: 10.1109/tit.2010.2090193
+arxiv: "0704.1751"
+open: true
+note: Compares the proofs of the entropy power inequality, names its equality case and its relation to the Brunn-Minkowski inequality, and gives a new proof.

@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/C9-cryptography/99-back/02-c9-where-next.md
-source_hash: "d25a6450"
+source_hash: "af1fb194"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Chương 10 đã phát biểu định lý Minkowski mà không chứng minh, và
 
 ## Chứng minh, tính ngẫu nhiên và máy tính lượng tử
 
-Ba chủ đề của cuốn sách này có những cuốn riêng trong kế hoạch của bộ sách. Chương 9 đã gặp chứng minh tương tác, và D14 bàn tiếp về chúng. Chương 2 đã gặp tính giả ngẫu nhiên, và D16 bàn tiếp về nó. @sec:rsac-factoring cùng các Mục 6.8 và 10.8 đã dùng một máy tính lượng tử như một cỗ máy tìm chu kỳ và chuẩn bị các trạng thái, và C38 là cuốn sách về tính toán lượng tử. Chưa cuốn nào trong ba cuốn này được viết, và cuốn sách này không khẳng định gì về nội dung của chúng.
+Ba chủ đề của cuốn sách này dẫn đến các cuốn khác. Chương 9 đã gặp chứng minh tương tác, và chúng thuộc về D14 Độ phức tạp tính toán, cuốn sách về các lớp bài toán. @sec:rsac-factoring cùng các Mục 6.8 và 10.8 đã dùng một máy tính lượng tử như một cỗ máy tìm chu kỳ và chuẩn bị các trạng thái. Chương 8 của D14 định nghĩa mạch lượng tử và lớp các bài toán mà chúng giải được trong thời gian đa thức. D14 cần D12, F5 Tính toán được và D4 Phương pháp xác suất, nên hãy đọc các cuốn này trước. Chương 2 đã gặp tính giả ngẫu nhiên. Kế hoạch của bộ sách có cuốn D16 cho chủ đề này, và C38 cho tính toán lượng tử, nhưng hai cuốn này chưa được viết.
 
 ## Chọn một con đường
 

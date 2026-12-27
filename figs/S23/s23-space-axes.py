@@ -13,6 +13,8 @@ STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0
 
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # A fixed orthographic view of right-handed space with the z-axis up: the eye looks from azimuth AZ and
 # elevation EL. The x-axis comes toward the reader at the lower left, the y-axis goes to the right.
 AZ, EL = math.radians(38), math.radians(22)
@@ -104,7 +106,13 @@ S = 1.6
 SH = 5.2
 
 
-def tikz() -> str:
+ALT = ("Two systems of three axes with the z axis upwards. Left, (a), right-handed: x points to the front left and "
+       "y to the right, and a curved arrow about the z axis turns from x to y, counterclockwise as seen from "
+       "above. Right, (b), left-handed: x and y have changed places, and the curved arrow turns the other way.")
+
+
+@figure("s23-space-axes", alt=ALT)
+def tikz(_canvas) -> str:
     e1, e2, e3 = (1, 0, 0), (0, 1, 0), (0, 0, 1)
     assert cross3(e1, e2) == e3
     # seen from above, the projected e1 -> e2 turn has positive area

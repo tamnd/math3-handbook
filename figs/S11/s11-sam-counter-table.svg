@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="188.64pt" height="85.38pt" viewBox="0 0 188.64 85.38">
-<!-- figure s11-sam-counter-table from figs/S11/s11-sam-counter-table.py; fig:sam-counter-table -->
-<metadata id="m3-figure">{"name": "s11-sam-counter-table", "source": "figs/S11/s11-sam-counter-table.py", "function": "", "labels": ["fig:sam-counter-table"], "sha256": "2add4e65c5271495f3495460978118a2e839e261030341bf1da9f2dc37040d8d"}</metadata>
+<!-- figure s11-sam-counter-table from figs/S11/s11-sam-counter-table.py, function tikz; fig:sam-counter-table -->
+<metadata id="m3-figure">{"name": "s11-sam-counter-table", "source": "figs/S11/s11-sam-counter-table.py", "function": "tikz", "labels": ["fig:sam-counter-table"], "sha256": "78b10bb468d65e9efb15ced31dca505f819a87a7c6098740cdd2b8adb728dcf0", "alt": "A table of five pairs a and b with the values of a plus b, squared, and of a squared plus b squared. For the pairs 0 and 5, and 4 and 0, the two values are equal, 25 and 16; they have a frame and the note the same. For the pairs 1 and 1, 3 and 2, and minus 1 and 1 the values are 4 and 2, 25 and 13, 0 and 2; they are tinted, with the note counterexamples."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

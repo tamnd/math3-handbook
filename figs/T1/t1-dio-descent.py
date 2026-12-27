@@ -11,8 +11,8 @@ H = [9.0, 6.6, 4.8, 3.4, 2.3, 1.5, 1.0]
 assert all(H[i] > H[i + 1] for i in range(len(H) - 1))
 
 ALT = ("A staircase falling from left to right. The steps are labelled z_0, z_1, z_2 and so on, each lower than the "
-       "one before. A dashed floor at height 1 marks the least positive integer; the last step stands on "
-       "it, and the words no smaller positive z stand beside it.")
+       "one before. A dashed line at height 1 marks the least positive integer. The last step, z_k, reaches just up "
+       "to it, and the words no smaller positive z stand to its right.")
 
 
 @figure("t1-dio-descent", size=(WIDE, 2.3), aspect="auto", alt=ALT)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="164.64pt" height="133.56pt" viewBox="0 0 164.64 133.56">
-<!-- figure s23-dot-closest from figs/S23/s23-dot-closest.py; fig:dot-closest -->
-<metadata id="m3-figure">{"name": "s23-dot-closest", "source": "figs/S23/s23-dot-closest.py", "function": "", "labels": ["fig:dot-closest"], "sha256": "123587644fd1104dd7684e6e5a17daf48bd23cc908fb65c61a124e9a890b781f"}</metadata>
+<!-- figure s23-dot-closest from figs/S23/s23-dot-closest.py, function tikz; fig:dot-closest -->
+<metadata id="m3-figure">{"name": "s23-dot-closest", "source": "figs/S23/s23-dot-closest.py", "function": "tikz", "labels": ["fig:dot-closest"], "sha256": "53c511cb033aa1f86a283481f2a187d778724eb6c9ce0269a6a513d07508751d", "alt": "A grid with the line of v through O. An arrow goes from O to the point P, 1 right and 5 up. A dashed segment of length square root of 16.2 goes from P to the line and meets it at a right angle in the point F. A coloured arrow goes from O to F."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

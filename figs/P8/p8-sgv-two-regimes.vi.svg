@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.97pt" height="154.83pt" viewBox="0 0 374.97 154.83">
 <!-- figure p8-sgv-two-regimes from figs/P8/p8-sgv-two-regimes.py, function regimes; fig:sgv-two-regimes -->
-<metadata id="m3-figure">{"name": "p8-sgv-two-regimes", "source": "figs/P8/p8-sgv-two-regimes.py", "function": "regimes", "labels": ["fig:sgv-two-regimes"], "sha256": "9998506d438f2becb73375d97099c99528ae15855a36cfc3eb2451482b00c0b8", "alt": "Two panels. (a) A parabola that goes over into a straight line at t = 2; the rest of the parabola and of the line is dashed. (b) On a logarithmic scale the dots of the chi-squared tail leave the dashed Gaussian tail and fall more slowly; the solid bound is above them."}</metadata>
+<metadata id="m3-figure">{"name": "p8-sgv-two-regimes", "source": "figs/P8/p8-sgv-two-regimes.py", "function": "regimes", "labels": ["fig:sgv-two-regimes"], "sha256": "9998506d438f2becb73375d97099c99528ae15855a36cfc3eb2451482b00c0b8", "alt": "Hai phần. (a) Một parabol chuyển thành một đường thẳng tại t = 2; phần còn lại của parabol và của đường thẳng được vẽ nét đứt. (b) Trên thang lôgarit, các chấm của đuôi khi bình phương rời khỏi đuôi Gauss nét đứt và giảm chậm hơn; cận nét liền nằm phía trên chúng."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

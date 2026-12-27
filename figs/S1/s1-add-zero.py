@@ -8,12 +8,19 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 N = 4
 
 
-def tikz() -> str:
+ALT = ("A plate with 4 cookies and the number 4 under it, a plus sign, and an empty plate with the number 0 under "
+       "it.")
+
+
+@figure("s1-add-zero", alt=ALT)
+def tikz(_canvas) -> str:
     o = dish(1.8, 1.0, 1.6, 0.95) + dish(6.4, 1.0, 1.6, 0.95)
     cookies = [(1.3 + c * 1.0, 0.65 + r * 0.75) for r in range(2) for c in range(2)]
     check_count("cookies", len(cookies), N)

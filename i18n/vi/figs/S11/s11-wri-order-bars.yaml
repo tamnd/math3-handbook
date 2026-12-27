@@ -1,3 +1,5 @@
 # The labels of figs/S11/s11-wri-order-bars.py in Vietnamese.
 '$16$ for $n = 5$': '$16$ với $n = 5$'
 '$13$ for $n = 5$': '$13$ với $n = 5$'
+alt:
+  s11-wri-order-bars: 'Hai thanh. Thanh của 2 nhân với ngoặc n cộng 3 gồm n, 3, n và 3, ghi 16 với n bằng 5. Thanh của 2n cộng 3 gồm n, n và 3, ngắn hơn, ghi 13 với n bằng 5.'

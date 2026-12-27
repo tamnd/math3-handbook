@@ -4,6 +4,8 @@ The line through A and B as r = a + t(b - a). Method: A = (2, 1.5), B = (5, 3.5)
 points for t = -1/2, 0, 1/2, 1, 3/2 and checks that t = 1/2 gives the midpoint and t = 1 gives B.
 """
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -42,7 +44,13 @@ A, B = (2.0, 1.5), (5.0, 3.5)
 S = 0.8
 
 
-def tikz() -> str:
+ALT = ("Axes with a rising line and five points on it: t equals minus one half, then A with t equals 0, M with t "
+       "equals one half, B with t equals 1, and t equals 3 halves. The segment from A to B is thick and coloured, "
+       "with M in its middle.")
+
+
+@figure("s23-line-two-points", alt=ALT)
+def tikz(_canvas) -> str:
     D = (B[0] - A[0], B[1] - A[1])
     P = {t: add(A, D, t) for t in (-0.5, 0, 0.5, 1, 1.5)}
     assert P[1] == B and P[0.5] == ((A[0] + B[0]) / 2, (A[1] + B[1]) / 2)

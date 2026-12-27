@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.37pt" height="121.31pt" viewBox="0 0 347.37 121.31">
-<!-- figure s23-fta-vieta from figs/S23/s23-fta-vieta.py; fig:fta-vieta -->
-<metadata id="m3-figure">{"name": "s23-fta-vieta", "source": "figs/S23/s23-fta-vieta.py", "function": "", "labels": ["fig:fta-vieta"], "sha256": "19520833666c80f32c38487a8d6fe70f31a95f5e5c72b6d0f0b1388b9272c7ee"}</metadata>
+<!-- figure s23-fta-vieta from figs/S23/s23-fta-vieta.py, function tikz; fig:fta-vieta -->
+<metadata id="m3-figure">{"name": "s23-fta-vieta", "source": "figs/S23/s23-fta-vieta.py", "function": "tikz", "labels": ["fig:fta-vieta"], "sha256": "06b8287a2d9d899dbc10b2c09886e284973d338e484425ebc0613c53ff6659ed", "alt": "Two tinted triangles in the complex plane whose corners are the roots of a cubic; dashed lines go from the corners to an open dot, the centroid. Left, (a), z cubed minus 3 z squared plus z minus 3: the corners are 3, i and minus i, and the centroid is 1. Right, (b), z cubed minus z plus 1: one corner lies on the negative real axis, the other two lie one above the other on the right, and the centroid is 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

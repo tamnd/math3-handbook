@@ -5,6 +5,8 @@ A regular hexagon ABCDEF with centre O, and the two vectors u = OA and v = OB. M
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -15,7 +17,12 @@ R = 1.9
 NAMES = "ABCDEF"
 
 
-def tikz() -> str:
+ALT = ("A regular hexagon with the corners A, B, C, D, E and F and the centre O, which is joined to all corners. "
+       "Two coloured arrows go from O, u to A and v to the next corner B.")
+
+
+@figure("s23-hexagon", alt=ALT)
+def tikz(_canvas) -> str:
     V = {n: (R * math.cos(math.radians(60 * k - 30)), R * math.sin(math.radians(60 * k - 30)))
          for k, n in enumerate(NAMES)}
     s = (V["A"][0] + V["C"][0], V["A"][1] + V["C"][1])

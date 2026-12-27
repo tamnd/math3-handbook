@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/A8-representations-of-finite-groups/00-front/01-a8-how-to-use.md
-source_hash: "e2cb5e59"
+source_hash: "4762f106"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Mỗi chương có cùng các phần.
 
 Một vài định lý được phát biểu không có chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Quy tắc Murnaghan-Nakayama trong Chương 9 và định lý nói rằng các đặc trưng Brauer bất khả quy là một cơ sở trong Chương 11 nằm trong số đó. Văn bản đánh dấu từng định lý như vậy, nói nơi tìm chứng minh của nó, và kiểm tra nó trên các bảng của cuốn sách.
 
-Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh, và F1, Chương 12 dạy cách đọc Lean. Thư viện của bộ sách có một module cho mỗi chương của cuốn sách này. Thư viện Lean Mathlib có biểu diễn và đặc trưng của chúng, các hệ thức trực giao, định lý Maschke, phép cảm sinh cùng luật thuận nghịch Frobenius, kiểu chu trình của các hoán vị, lớp kép, biểu đồ Young và tính nguyên của các giá trị đặc trưng. Nó không có định lý $p^a q^b$ của Burnside, không có công thức Mackey, không có định lý Clifford, không có môđun Specht, không có công thức độ dài móc, không có chỉ số Frobenius-Schur và không có đặc trưng Brauer, nên các kết quả này chưa có chứng minh Lean.
+Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh, và F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6. Một khung mang tên “Trong Lean” cho biết tên trong Lean của phát biểu ở phía trên nó và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua khung này. Thư viện của bộ sách có một module cho mỗi chương của cuốn sách này. Thư viện Lean Mathlib có biểu diễn và đặc trưng của chúng, các hệ thức trực giao, định lý Maschke, phép cảm sinh cùng luật thuận nghịch Frobenius, kiểu chu trình của các hoán vị, lớp kép, biểu đồ Young và tính nguyên của các giá trị đặc trưng. Nó không có định lý $p^a q^b$ của Burnside, không có công thức Mackey, không có định lý Clifford, không có môđun Specht, không có công thức độ dài móc, không có chỉ số Frobenius-Schur và không có đặc trưng Brauer, nên các kết quả này chưa có chứng minh Lean.
 
 ## Cách đọc
 

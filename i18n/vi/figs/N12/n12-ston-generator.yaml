@@ -1,3 +1,5 @@
 # The labels of figs/N12/n12-ston-generator.py in Vietnamese.
 'Gaussian': 'hàm Gauss'
 '(a)~$(T(t) u - u)/t$ and $u''$': '(a)~$(T(t) u - u)/t$ và $u''$'
+alt:
+  n12-ston-generator: 'Hai phần. Bên trái: ba đường cong của các thương sai phân của hàm Gauss, là những sóng trông như hàm lẻ với một chỗ trũng ở gần x = 0.4 và một đỉnh ở gần x = -0.4, tiến gần đường cong nét đứt của đạo hàm khi t đi từ 0.5 tới 0.05. Bên phải: theo t từ 0 đến 1, chuẩn với hàm Gauss tăng chậm từ khoảng 1.06 tại t = 1 lên mức nét đứt 1.49 khi t giảm, còn chuẩn với hàm chỉ thị tăng từ khoảng 1.4 tại t = 1 lên gần 6 tại t = 0.06.'

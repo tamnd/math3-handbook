@@ -6,6 +6,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from fractions import Fraction as F
 
+from mhb.figlib import figure  # noqa: E402
+
 STEPS = [
     ("start", "\\tfrac{x - 1}{2} - \\tfrac{x - 3}{3} = 2 - \\tfrac{x}{6}",
      lambda x: ((x - 1) / 2 - (x - 3) / 3, 2 - x / 6)),
@@ -17,7 +19,14 @@ STEPS = [
 ]
 
 
-def tikz() -> str:
+ALT = ("A chain of six boxes from top to bottom: 1 clear the fractions, 2 expand the brackets, 3 collect like "
+       "terms, 4 move the terms, 5 divide, and 6 check in a dashed box. Beside the chain stands an example. It "
+       "starts with x minus 1 over 2, minus x minus 3 over 3, equals 2 minus x over 6, and the next lines lead to "
+       "2x equals 9, x equals 9 halves, and the check 5 quarters equals 5 quarters.")
+
+
+@figure("s11-fra-plan", alt=ALT)
+def tikz(_canvas) -> str:
     sol = F(9, 2)
     for _, _, f in STEPS:
         l, r = f(sol)

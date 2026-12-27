@@ -1,2 +1,4 @@
 # The labels of figs/S11/s11-for-triangle.py in Vietnamese.
 '(a) the triangle': '(a) tam giác'
+alt:
+  s11-for-triangle: 'Bốn hình tam giác, mỗi hình được chia thành một phần trên và hai phần dưới. (a): d ở trên, v và t ở dưới. (b): phần trên bị che, nhãn là d bằng v nhân t. (c): chỗ của v bị che, nhãn là v bằng d phần t. (d): chỗ của t bị che, nhãn là t bằng d phần v.'

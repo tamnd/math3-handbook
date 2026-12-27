@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="123.67pt" height="140pt" viewBox="0 0 123.67 140">
-<!-- figure s23-hexagon from figs/S23/s23-hexagon.py; fig:hexagon -->
-<metadata id="m3-figure">{"name": "s23-hexagon", "source": "figs/S23/s23-hexagon.py", "function": "", "labels": ["fig:hexagon"], "sha256": "b1313d047e2ecb7b4e0f883de647d8bdfab68e594f0f02d1e9bc9b1ecc7dfc69"}</metadata>
+<!-- figure s23-hexagon from figs/S23/s23-hexagon.py, function tikz; fig:hexagon -->
+<metadata id="m3-figure">{"name": "s23-hexagon", "source": "figs/S23/s23-hexagon.py", "function": "tikz", "labels": ["fig:hexagon"], "sha256": "0d834c117921edb25d291b40f1852ab23fb1cbd0163438a7bd9fe422ec1e71f2", "alt": "A regular hexagon with the corners A, B, C, D, E and F and the centre O, which is joined to all corners. Two coloured arrows go from O, u to A and v to the next corner B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

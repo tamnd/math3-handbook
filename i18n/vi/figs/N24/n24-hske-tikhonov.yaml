@@ -1,0 +1,6 @@
+# The labels of figs/N24/n24-hske-tikhonov.py in Vietnamese.
+'data': 'dữ kiện'
+'method': 'phương pháp'
+'error': 'sai số'
+alt:
+  n24-hske-tikhonov: "Một đường cong với các thang lôgarit, với alpha từ 10 mũ âm 6 đến 1. Đường cong giảm từ 1.7 đến điểm thấp nhất 0.016 ở gần alpha = 0.005 rồi tăng trở lại đến 0.5. Ở bên trái, một đường nét đứt luôn giảm nhập vào đường cong, và ở bên phải, một đường nét đứt luôn tăng nhập vào đường cong. Hai đường nét đứt cắt nhau ở gần điểm thấp nhất."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.54pt" height="142.54pt" viewBox="0 0 376.54 142.54">
 <!-- figure t1-arf-sigma-ratio from figs/T1/t1-arf-sigma-ratio.py, function ratio; fig:arf-sigma-ratio -->
-<metadata id="m3-figure">{"name": "t1-arf-sigma-ratio", "source": "figs/T1/t1-arf-sigma-ratio.py", "function": "ratio", "labels": ["fig:arf-sigma-ratio"], "sha256": "bb67788dd5b8d41c8ec44dc14e8cecccd8f69094ad78c72cddf8f480f30bbfd6", "alt": "Dots for n from 1 to 200 at height sigma(n) divided by n, between 1 and about 3.2. A horizontal line at height 2 is labelled perfect. The dots at 6 and 28 lie on the line and are marked. Dots above the line are orange (abundant numbers, all even here), dots below are blue. The primes form a low band just above 1."}</metadata>
+<metadata id="m3-figure">{"name": "t1-arf-sigma-ratio", "source": "figs/T1/t1-arf-sigma-ratio.py", "function": "ratio", "labels": ["fig:arf-sigma-ratio"], "sha256": "0d03b7cd5f3b3e59377e49c35544c3d0ea686678067baa03b6b1aa70b90e9e84", "alt": "Dots for n from 1 to 200 at height sigma(n) divided by n, between 1 and about 3. A horizontal line at height 2 is labelled perfect. The dots at 6 and 28 lie on the line and are marked. Dots above the line are orange (abundant numbers, all even here), dots below are blue. The primes form a low band just above 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

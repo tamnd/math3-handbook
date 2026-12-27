@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="175.28pt" height="143.73pt" viewBox="0 0 175.28 143.73">
-<!-- figure s23-multiples from figs/S23/s23-multiples.py; fig:multiples -->
-<metadata id="m3-figure">{"name": "s23-multiples", "source": "figs/S23/s23-multiples.py", "function": "", "labels": ["fig:multiples"], "sha256": "67434f85236eafdc30af650dabe43a62cd3a4c404b7eab0f004e64b21c4e8b1d"}</metadata>
+<!-- figure s23-multiples from figs/S23/s23-multiples.py, function tikz; fig:multiples -->
+<metadata id="m3-figure">{"name": "s23-multiples", "source": "figs/S23/s23-multiples.py", "function": "tikz", "labels": ["fig:multiples"], "sha256": "843aa49641d81765db0111e8f8d4b2f01c570d9a49aa67d27d49a274522225ce", "alt": "Five parallel arrows, one below the other, start at dots on a dotted vertical line. The arrow v points to the right, 2v is twice as long, and one half v is half as long. The arrow minus v points to the left with the length of v, and minus 1.5 v points to the left and is longer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
