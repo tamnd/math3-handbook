@@ -12,7 +12,7 @@ Skorokhod dựng nghiệm của các phương trình ngẫu nhiên có hệ số
 
 ## Đi tiếp từ đây
 
-Chương 7 dựng nghiệm yếu của $dX_t = b(X_t) \, dt + dB_t$ với $b$ là hàm Borel bị chặn bằng một phép đổi độ đo, không cần $b$ liên tục. Chương 9 chứng minh công thức Tanaka, và Mục 9.7 dùng nó để chứng tỏ rằng không nghiệm nào của @eq:wsol-tanaka thích nghi với bộ lọc đầy đủ hóa của $B$. Chương 12 nghiên cứu toán tử sinh $\mathcal{L}$ và nửa nhóm của một quá trình khuếch tán, và nối bài toán martingale của Mục 6.4 với phương trình lùi của Mục 6.6.
+Bằng một phép đổi độ đo, Chương 7 dựng nghiệm yếu của $dX_t = b(X_t) \, dt + dB_t$ với $b$ là hàm Borel bị chặn, không cần $b$ liên tục. Chương 9 chứng minh công thức Tanaka, và Mục 9.7 dùng nó để chứng tỏ rằng không nghiệm nào của @eq:wsol-tanaka thích nghi với bộ lọc đầy đủ hóa của $B$. Chương 12 nghiên cứu toán tử sinh $\mathcal{L}$ và nửa nhóm của một quá trình khuếch tán, và nối bài toán martingale của Mục 6.4 với phương trình lùi của Mục 6.6.
 
 ## Sách khác
 

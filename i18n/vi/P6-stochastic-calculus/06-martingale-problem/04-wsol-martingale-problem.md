@@ -15,7 +15,7 @@ $$ M^f_t = f(X_t) - f(X_0) - \int_0^t \mathcal{L} f(X_s) \, ds , $$ {#eq:wsol-mf
 một quá trình liên tục với $\lvert M^f_t \rvert \le 2 \sup \lvert f \rvert + t \sup \lvert \mathcal{L} f \rvert$.
 
 ::: definition def:wsol-martingale-problem (Bài toán martingale)
-Một phân phối $\mathbb{P}$ trên $(C^d, \mathcal{C})$ giải bài toán martingale cho $(a, b)$ xuất phát từ $x \in \mathbb{R}^d$ nếu $\mathbb{P}(X_0 = x) = 1$ và $M^f$ là một martingale đối với $(\mathcal{C}_t)$ dưới $\mathbb{P}$ với mọi $f \in C_c^\infty(\mathbb{R}^d)$. Bài toán martingale là đặt chỉnh nếu nó có đúng một nghiệm $\mathbb{P}_x$ xuất phát từ mỗi $x$.
+Một phân phối $\mathbb{P}$ trên $(C^d, \mathcal{C})$ giải bài toán martingale cho $(a, b)$ xuất phát từ $x \in \mathbb{R}^d$ nếu $\mathbb{P}(X_0 = x) = 1$ và $M^f$ là một martingale đối với $(\mathcal{C}_t)$ dưới $\mathbb{P}$ với mọi $f \in C_c^\infty(\mathbb{R}^d)$. Bài toán martingale là đặt chỉnh nếu có đúng một nghiệm $\mathbb{P}_x$ cho mỗi điểm xuất phát $x$.
 :::
 
 Đây là **bài toán martingale** của @eq:wsol-sde. Nó chỉ liên quan đến $a$, $b$ và một phân phối trên các quỹ đạo. Dưới một nghiệm $\mathbb{P}$, ta có thể dùng bộ lọc $(\mathcal{C}_t)$ sau khi đầy đủ hóa và làm cho liên tục phải: với $A \in \mathcal{C}_{s+}$ và $\varepsilon > 0$, ta có $\mathbb{E}[(M^f_t - M^f_{s + \varepsilon}) \mathbf{1}_A] = 0$, rồi cho $\varepsilon \downarrow 0$ theo định lý hội tụ bị chặn. Vậy $M^f$ vẫn là một martingale, và các điều kiện thông thường được thỏa mãn.
@@ -25,7 +25,7 @@ Cho $b$ và $\sigma$ là các hàm Borel bị chặn trên các tập compact, $
 
 1. Nếu $(X, B)$ là một nghiệm yếu xuất phát từ $x$, thì phân phối của $X$ giải bài toán martingale cho $(a, b)$ xuất phát từ $x$.
 2. Nếu $\mathbb{P}$ giải bài toán martingale xuất phát từ $x$, thì dưới $\mathbb{P}$ quá trình $M_t = X_t - x - \int_0^t b(X_s) \, ds$ là một martingale địa phương liên tục với $\langle M^i, M^j \rangle_t = \int_0^t a_{ij}(X_s) \, ds$.
-3. Nếu thêm nữa $m = d$ và $\sigma(y)$ khả nghịch với mỗi $y$, với $\sigma^{-1}$ bị chặn trên các tập compact, thì mỗi nghiệm của bài toán martingale xuất phát từ $x$ là phân phối của một nghiệm yếu xuất phát từ $x$.
+3. Nếu thêm nữa $m = d$, $\sigma(y)$ khả nghịch với mỗi $y$ và $\sigma^{-1}$ bị chặn trên các tập compact, thì mỗi nghiệm của bài toán martingale xuất phát từ $x$ là phân phối của một nghiệm yếu xuất phát từ $x$.
 :::
 
 ::: proof
@@ -42,7 +42,7 @@ $$ \langle B^k, B^l \rangle_t = \int_0^t \bigl( \sigma^{-1} a \, (\sigma^{-1})^{
 vì $\sigma^{-1} \sigma \sigma^{\mathsf T} (\sigma^{\mathsf T})^{-1} = I$. Theo @thm:bdg-levy, $B$ là một chuyển động Brown đối với bộ lọc. Theo @eq:itoi-associativity, $\int \sigma(X) \, dB = \int \sigma \sigma^{-1}(X) \, dM = M$, nên $X_t = x + \int_0^t b(X_s) \, ds + \int_0^t \sigma(X_s) \, dB_s$. Do đó $(X, B)$ trên $(C^d, \mathcal{C}, \mathbb{P})$ là một nghiệm yếu xuất phát từ $x$, và phân phối của $X$ là $\mathbb{P}$.
 :::
 
-Phần 3 vẫn đúng khi bỏ giả thiết $\sigma$ khả nghịch và với mọi $m$, nhưng khi đó phải dựng $B$ trên một không gian lớn hơn, có một chuyển động Brown độc lập với $X$ để lấp các hướng mà $\sigma$ suy biến [@karatzasshreve1991, Section 5.4], [@ikedawatanabe1989, Chapter IV]. Ta chỉ dùng dạng tổng quát này như một kết quả được phát biểu. Với dạng này, tính duy nhất theo phân phối với các nghiệm xuất phát từ $x$ có nghĩa là bài toán martingale có nhiều nhất một nghiệm xuất phát từ $x$.
+Phần 3 vẫn đúng khi bỏ giả thiết $\sigma$ khả nghịch và với mọi $m$, nhưng khi đó phải dựng $B$ trên một không gian lớn hơn, có một chuyển động Brown độc lập với $X$ để lấp các hướng mà $\sigma$ suy biến [@karatzasshreve1991, Section 5.4], [@ikedawatanabe1989, Chapter IV]. Ta chỉ dùng dạng tổng quát này như một kết quả được phát biểu mà không chứng minh. Với dạng này, tính duy nhất theo phân phối với các nghiệm xuất phát từ $x$ có nghĩa là bài toán martingale có nhiều nhất một nghiệm xuất phát từ $x$.
 
 ::: example ex:wsol-drift-mp (Chuyển động Brown có độ trôi)
 Cho $d = m = 1$, $b = \mu$ và $\sigma = 1$, nên $\mathcal{L} f = \mu f' + \frac12 f''$. Giả sử $\mathbb{P}$ giải bài toán martingale xuất phát từ $x$. Trong phần 2, các hàm thử $y$ và $y^2$, được cắt ở ngoài $[-n, n]$, cho thấy $M_t = X_t - x - \mu t$ là một martingale địa phương liên tục với $\langle M \rangle_t = t$. Theo @thm:bdg-levy, $M$ là một chuyển động Brown, nên $\mathbb{P}$ là phân phối của $x + \mu t + W_t$ với $W$ là một chuyển động Brown. Theo phần 1, phân phối này giải bài toán, nên bài toán là đặt chỉnh. Ở đây $f(y) = y$ cho độ trôi và $f(y) = y^2$ cho móc.

@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:wsol-sgn-start {level=1}
-Cho $X$ là một chuyển động Brown xuất phát từ $x \ne 0$ và $B = \int \operatorname{sgn}(X) \, dX$. Chứng tỏ rằng $(X, B)$ giải $dX_t = \operatorname{sgn}(X_t) \, dB_t$ xuất phát từ $x$, và mọi nghiệm xuất phát từ $x$ đều có phân phối của $x + W$ với $W$ là một chuyển động Brown xuất phát từ $0$.
+Cho $X$ là một chuyển động Brown xuất phát từ $x \ne 0$ và $B = \int \operatorname{sgn}(X) \, dX$. Chứng tỏ rằng $(X, B)$ giải $dX_t = \operatorname{sgn}(X_t) \, dB_t$ xuất phát từ $x$, và rằng mọi nghiệm xuất phát từ $x$ đều có phân phối của $x + W$ với $W$ là một chuyển động Brown xuất phát từ $0$.
 :::
 
 ::: exercise exr:wsol-reflect-later {level=1}
@@ -80,7 +80,7 @@ Chứng minh trong Lean với Mathlib rằng $x(t) = 0$ và $x(t) = t^2/4$ đề
 
 ## Cùng trao đổi
 
-- Một nghiệm là hàm của $B$ là một công thức biến nhiễu thành một quỹ đạo. Một nghiệm yếu chỉ là một phân phối. Những câu hỏi nào về một mô hình, chẳng hạn giá quyền chọn hay trung bình dài hạn, chỉ cần đến phân phối?
+- Một nghiệm viết được thành hàm của $B$ là một công thức biến nhiễu thành một quỹ đạo. Một nghiệm yếu chỉ là một phân phối. Những câu hỏi nào về một mô hình, chẳng hạn giá quyền chọn hay trung bình dài hạn, chỉ cần đến phân phối?
 - Phương trình Tanaka có đúng một phân phối, nhưng không nghiệm nào thích nghi với bộ lọc đầy đủ hóa của $B$. Điều này nói gì về việc mô phỏng phương trình bằng lược đồ từ một quỹ đạo cho trước của $B$?
 - Bài toán martingale thay phương trình bằng một họ martingale. Những quá trình nào khác, chẳng hạn xích Markov hay quá trình có bước nhảy, có thể được mô tả theo cùng cách đó?
-- Dự án: trong `examples/P6/weaksolutions`, đổi `Euler` để chạy $dX_t = -\operatorname{sgn}(X_t) \, dt + dB_t$, và so sánh phân phối của $X_1$ với vài bước khác nhau với mật độ dừng $e^{-2 \lvert y \rvert}$.
+- Dự án: trong `examples/P6/weaksolutions`, đổi `Euler` để chạy $dX_t = -\operatorname{sgn}(X_t) \, dt + dB_t$, và so sánh phân phối của $X_1$, khi dùng vài bước khác nhau, với mật độ dừng $e^{-2 \lvert y \rvert}$.

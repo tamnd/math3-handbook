@@ -6,13 +6,13 @@ translator: agent
 reviewed_by: ""
 ---
 
-Hai nghiệm yếu có thể sống trên các không gian khác nhau, nên tính duy nhất theo quỹ đạo không nói trực tiếp điều gì về chúng. Cách khắc phục là dựng một không gian chứa bản sao của cả hai, với một chuyển động Brown chung (@fig:wsol-gluing). Để làm việc này, trước hết ta kiểm tra rằng việc là một nghiệm là một tính chất của phân phối đồng thời của $(X, B)$.
+Hai nghiệm yếu có thể sống trên các không gian khác nhau, nên tính duy nhất theo quỹ đạo không nói trực tiếp điều gì về chúng. Cách khắc phục là dựng một không gian chứa bản sao của cả hai, với một chuyển động Brown chung (@fig:wsol-gluing). Để làm việc này, trước hết ta kiểm tra rằng một cặp có là nghiệm hay không chỉ phụ thuộc vào phân phối đồng thời của $(X, B)$.
 
 ::: figure fig:wsol-gluing {fig=p6-wsol-gluing width=0.95}
 Không gian trong chứng minh của @thm:wsol-yamada-watanabe. Mỗi nghiệm $(X^j, B^j)$ trên không gian riêng của nó cho phân phối có điều kiện $Q^j(w, \cdot)$ của $X^j$ khi biết $B^j = w$, và @eq:wsol-gluing ghép hai phân phối này trên một tích của các không gian quỹ đạo, với một quỹ đạo Brown chung $w$.
 :::
 
-::: lemma lem:wsol-law (Việc là nghiệm là một tính chất của phân phối đồng thời)
+::: lemma lem:wsol-law (Có là nghiệm hay không chỉ phụ thuộc vào phân phối đồng thời)
 Cho $X$ là một quá trình liên tục và thích nghi trong $\mathbb{R}^d$, $B$ là một chuyển động Brown trong $\mathbb{R}^m$ đối với $(\mathcal{F}_t)$, và $\sigma$ là một hàm Borel sao cho, hầu chắc chắn, $\int_0^t \lvert \sigma(X_s) \rvert^2 \, ds < \infty$ với mọi $t$. Khi đó có các ánh xạ Borel $\Phi_n \colon C^d \times C^m \to C^d$, chỉ phụ thuộc vào $\sigma$, sao cho $\rho(\Phi_n(X, B), \int_0^\cdot \sigma(X_s) \, dB_s) \to 0$ theo xác suất. Nói riêng:
 
 1. phân phối của bộ ba $(X, B, \int_0^\cdot \sigma(X_s) \, dB_s)$ chỉ phụ thuộc vào phân phối của cặp $(X, B)$;
@@ -24,14 +24,14 @@ Cho $X$ là một quá trình liên tục và thích nghi trong $\mathbb{R}^d$, 
 
 Cố định $T$ và một quỹ đạo với $f = \sigma(X_\cdot) \in L^2[0, T]$, và viết $A_n f = H^n(X)$. Theo bất đẳng thức Cauchy-Schwarz, giá trị trên $(t_k, t_{k+1}]$ có bình phương không vượt quá $n \int_{t_{k-1}}^{t_k} \lvert f \rvert^2 \, dr$, nên $\lVert A_n f \rVert_{L^2[0, T]} \le \lVert f \rVert_{L^2[0, T]}$. Với $g$ liên tục, $A_n g(s)$ là một trung bình của $g$ trên các điểm cách $s$ không quá $2/n$, trừ trên $[0, t_1]$, nên $A_n g \to g$ trong $L^2[0, T]$. Các hàm liên tục trù mật trong $L^2[0, T]$ (@thm:lsp-dense), và cùng với cận $\lVert A_n \rVert \le 1$, điều này cho $A_n f \to f$. Vậy $K^n = H^n(X) - \sigma(X)$ thỏa mãn $\int_0^T \lvert K^n_s \rvert^2 \, ds \to 0$ hầu chắc chắn.
 
-Cho $\delta > 0$ và $\tau_n = \inf\{t : \int_0^t \lvert K^n_s \rvert^2 \, ds \ge \delta\}$. Bất đẳng thức Doob (@prop:ctm-doob) và phép đẳng cự (@cor:itoi-isometry) cho $\mathbb{E} \sup_{t \le T \wedge \tau_n} \lvert \int_0^t K^n \, dB \rvert^2 \le 4 \delta$, nên
+Cho $\delta > 0$ và đặt $\tau_n = \inf\{t : \int_0^t \lvert K^n_s \rvert^2 \, ds \ge \delta\}$. Bất đẳng thức Doob (@prop:ctm-doob) và phép đẳng cự (@cor:itoi-isometry) cho $\mathbb{E} \sup_{t \le T \wedge \tau_n} \lvert \int_0^t K^n \, dB \rvert^2 \le 4 \delta$, nên
 $$ \mathbb{P}\Bigl( \sup_{t \le T} \Bigl\lvert \int_0^t K^n_s \, dB_s \Bigr\rvert > \varepsilon \Bigr) \le \mathbb{P}\Bigl( \int_0^T \lvert K^n_s \rvert^2 \, ds \ge \delta \Bigr) + \frac{4 \delta}{\varepsilon^2} . $$
 Số hạng thứ nhất dần tới $0$, và $\delta$ là tùy ý. Điều này đúng với mỗi $T$, và đó chính là sự hội tụ theo $\rho$.
 
 Với phần 1, phân phối của $(X, B, \Phi_n(X, B))$ là ảnh của phân phối của $(X, B)$, và các bộ ba này hội tụ theo xác suất, do đó theo phân phối, tới $(X, B, \int \sigma(X) \, dB)$. Với phần 2, điều kiện $\int_0^t (\lvert b(x(s)) \rvert + \lvert \sigma(x(s)) \rvert^2) \, ds < \infty$ với mọi $t$ là một điều kiện Borel trên quỹ đạo $x$, nên nó đúng hầu chắc chắn với $X'$. Tập các bộ ba $(x, w, y)$ có $x(t) = x(0) + \int_0^t b(x(s)) \, ds + y(t)$ với mọi $t$ hữu tỉ là một tập Borel, và theo phần 1 nó có cùng xác suất $1$ đối với cả hai bộ ba. Theo tính liên tục, đẳng thức khi đó đúng với mọi $t$.
 :::
 
-Các ánh xạ $\Phi_n$ không liên quan đến bộ lọc. Vậy tích phân $\int \sigma(X) \, dB$ là như nhau đối với mọi bộ lọc mà $X$ thích nghi và $B$ là một chuyển động Brown đối với bộ lọc đó.
+Các ánh xạ $\Phi_n$ không liên quan đến bộ lọc. Vậy tích phân $\int \sigma(X) \, dB$ là như nhau với mọi bộ lọc mà đối với nó $X$ thích nghi và $B$ là một chuyển động Brown.
 
 ::: theorem thm:wsol-yamada-watanabe (Yamada và Watanabe)
 Cho $x \in \mathbb{R}^d$. Giả sử @eq:wsol-sde có một nghiệm yếu xuất phát từ $x$, và có tính duy nhất theo quỹ đạo với các nghiệm xuất phát từ $x$. Khi đó:
@@ -51,7 +51,7 @@ Theo @thm:salg-pi-lambda, $\theta_t w$ độc lập với $\sigma(x^1(s), x^2(s)
 
 *Bước 3: tính duy nhất theo quỹ đạo.* Theo @lem:wsol-law, phần 2, mỗi $(x^j, w)$ là một nghiệm yếu xuất phát từ $x$ trên $(\Omega, (\mathcal{G}_t), \mathbb{P})$. Đây là hai nghiệm trên cùng một không gian với cùng một chuyển động Brown, nên $x^1 = x^2$ hầu chắc chắn. Khi đó $X^1$ và $X^2$ có phân phối của $x^1$ và của $x^2$, và hai phân phối này bằng nhau. Đây là phần 1.
 
-*Bước 4: một hàm của nhiễu.* Lấy cùng một nghiệm yếu hai lần, nên $Q^1 = Q^2 = Q$. Bước 3 cho $\int (Q(w, \cdot) \otimes Q(w, \cdot))(\Delta) \, \mathbb{W}(dw) = 1$ với đường chéo $\Delta$ của $C^d \times C^d$. Vậy với $\mathbb{W}$-hầu mọi $w$ và mọi tập Borel $A$, $Q(w, A) \, Q(w, A^c) = 0$, và $Q(w, \cdot)$ chỉ nhận các giá trị $0$ và $1$. Một phân phối như vậy trên một không gian mêtric khả li là một khối lượng điểm. Thật vậy, với mỗi $k$, trong đếm được hình cầu bán kính $1/k$ phủ không gian có một hình cầu có khối lượng $1$. Giao của các hình cầu này có khối lượng $1$ và có nhiều nhất một điểm. Ánh xạ $w \mapsto (Q(w, \cdot) \otimes Q(w, \cdot))(\Delta)$ đo được, theo @thm:salg-pi-lambda áp dụng cho các tập tích, nên tập $N_0$ nơi nó nhỏ hơn $1$ là một tập đo được có độ đo không. Ở ngoài $N_0$, phân phối $Q(w, \cdot)$ là một khối lượng điểm. Gọi $F(w)$ là điểm này với $w \notin N_0$, và là quỹ đạo hằng $x$ với $w \in N_0$. Với $A \in \mathcal{C}_t$, $\mathbf{1}_A(F(w)) = Q(w, A)$ ở ngoài $N_0$, và $Q(\cdot, A) = q$ hầu khắp nơi, với $q$ đo được đối với $\mathcal{W}_t$ theo Bước 2. Đây là tính đo được của $F$, và $(F(w), w)$ có phân phối của $(X^1, B^1)$.
+*Bước 4: một hàm của nhiễu.* Lấy cùng một nghiệm yếu hai lần, nên $Q^1 = Q^2 = Q$. Bước 3 cho $\int (Q(w, \cdot) \otimes Q(w, \cdot))(\Delta) \, \mathbb{W}(dw) = 1$ với đường chéo $\Delta$ của $C^d \times C^d$. Vậy với $\mathbb{W}$-hầu mọi $w$ và mọi tập Borel $A$, $Q(w, A) \, Q(w, A^c) = 0$, và $Q(w, \cdot)$ chỉ nhận các giá trị $0$ và $1$. Một phân phối như vậy trên một không gian mêtric khả li là một khối lượng điểm. Thật vậy, với mỗi $k$, trong số đếm được các hình cầu bán kính $1/k$ phủ không gian, có một hình cầu có khối lượng $1$. Giao của các hình cầu này có khối lượng $1$ và có nhiều nhất một điểm. Ánh xạ $w \mapsto (Q(w, \cdot) \otimes Q(w, \cdot))(\Delta)$ đo được, theo @thm:salg-pi-lambda áp dụng cho các tập tích, nên tập $N_0$ nơi nó nhỏ hơn $1$ là một tập đo được có độ đo không. Ở ngoài $N_0$, phân phối $Q(w, \cdot)$ là một khối lượng điểm. Gọi $F(w)$ là điểm này với $w \notin N_0$, và là quỹ đạo hằng $x$ với $w \in N_0$. Với $A \in \mathcal{C}_t$, $\mathbf{1}_A(F(w)) = Q(w, A)$ ở ngoài $N_0$, và $Q(\cdot, A) = q$ hầu khắp nơi, với $q$ đo được đối với $\mathcal{W}_t$ theo Bước 2. Đây là tính đo được của $F$, và $(F(w), w)$ có phân phối của $(X^1, B^1)$.
 
 *Bước 5: mọi không gian.* Cho $B$ là một chuyển động Brown đối với $(\mathcal{F}_t)$ trên một không gian có bộ lọc. Nó có phân phối $\mathbb{W}$, nên nghịch ảnh của các tập có $\mathbb{W}$-độ đo không là các tập có độ đo không, và các tập này thuộc $\mathcal{F}_0$. Do đó $F(B)$ liên tục và thích nghi, và $(F(B), B)$ có phân phối của nghiệm yếu $(X^1, B^1)$. Theo @lem:wsol-law, nó là một nghiệm, do đó là một nghiệm mạnh xuất phát từ $x$ trên không gian này, và theo tính duy nhất theo quỹ đạo, mọi nghiệm mạnh khác đều bằng nó.
 :::

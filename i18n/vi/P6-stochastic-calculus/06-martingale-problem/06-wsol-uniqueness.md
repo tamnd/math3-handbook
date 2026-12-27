@@ -16,7 +16,7 @@ $$ \mathbb{E}^{\mathbb{P}} [ f(X_t) \mid \mathcal{C}_s ] = u_f(t - s, X_s) \qqua
 :::
 
 ::: proof
-Giả sử $\mathbb{P}$ giải bài toán martingale xuất phát từ $x$. Theo @thm:wsol-equivalence, phần 2, với chứng minh chỉ dùng $a$ và $b$, ta có $X = x + M + \int b(X) \, ds$ với một martingale địa phương liên tục $M$ và $\langle M^i, M^j \rangle = \int a_{ij}(X) \, ds$. Cố định $f$ và $t$, và đặt $g(r, y) = u_f(t - r, y)$ với $r \le t$. Theo công thức Itô có thời gian (@cor:itof-time),
+Giả sử $\mathbb{P}$ giải bài toán martingale xuất phát từ $x$. Theo @thm:wsol-equivalence, phần 2, mà chứng minh chỉ dùng $a$ và $b$, ta có $X = x + M + \int b(X) \, ds$ với một martingale địa phương liên tục $M$ và $\langle M^i, M^j \rangle = \int a_{ij}(X) \, ds$. Cố định $f$ và $t$, và đặt $g(r, y) = u_f(t - r, y)$ với $r \le t$. Theo công thức Itô có thời gian (@cor:itof-time),
 $$ g(r, X_r) = g(0, x) + \sum_i \int_0^r \partial_i g(q, X_q) \, dM^i_q + \int_0^r (\partial_q g + \mathcal{L} g)(q, X_q) \, dq . $$
 Hàm dưới dấu tích phân cuối cùng là $-\partial_t u_f + \mathcal{L} u_f = 0$. Tích phân ngẫu nhiên có móc $\int_0^r \nabla g^{\mathsf T} a \nabla g \, dq$, bị chặn với $r \le t$, nên nó là một martingale trên $[0, t]$ (@prop:qvs-h2-bracket). Do đó $\mathbb{E}[g(t, X_t) \mid \mathcal{C}_s] = g(s, X_s)$, và đây là @eq:wsol-conditional vì $g(t, \cdot) = f$.
 
@@ -43,7 +43,7 @@ Với các hệ số trơn, có thể giải phương trình lùi bằng lý thu
 Cho $a$ bị chặn, liên tục và eliptic đều, và cho $b$ là một hàm Borel bị chặn. Khi đó bài toán martingale cho $(a, b)$ là đặt chỉnh. Nguồn là [@stroockvaradhan1969]; định lý được chứng minh trong [@stroockvaradhan1979, Chapter 7].
 :::
 
-Đây là **định lý Stroock-Varadhan**. Cùng với @thm:wsol-equivalence, với các hệ số như vậy, định lý cho một nghiệm yếu xuất phát từ mỗi $x$ và tính duy nhất theo phân phối. Độ trôi có thể có bước nhảy: $dX_t = -\operatorname{sgn}(X_t) \, dt + dB_t$ có đúng một phân phối. Trong trường hợp một chiều, còn có một kết quả mạnh hơn. Zvonkin đã chứng minh tính duy nhất theo quỹ đạo cho $dX_t = b(X_t) \, dt + dB_t$ với $b$ là hàm Borel bị chặn [@zvonkin1974], nên theo @thm:wsol-yamada-watanabe, các nghiệm của nó là nghiệm mạnh.
+Đây là **định lý Stroock-Varadhan**. Kết hợp với @thm:wsol-equivalence, định lý cho biết: khi các hệ số như vậy, có một nghiệm yếu xuất phát từ mỗi $x$ và có tính duy nhất theo phân phối. Độ trôi có thể có bước nhảy: $dX_t = -\operatorname{sgn}(X_t) \, dt + dB_t$ có đúng một phân phối. Trong trường hợp một chiều, còn có một kết quả mạnh hơn. Zvonkin đã chứng minh tính duy nhất theo quỹ đạo cho $dX_t = b(X_t) \, dt + dB_t$ với $b$ là hàm Borel bị chặn [@zvonkin1974], nên theo @thm:wsol-yamada-watanabe, các nghiệm của nó là nghiệm mạnh.
 
 ::: check chk:wsol-uniqueness
 1. Với $b = 0$ và $a = 1$, $u_f$ là gì, và @eq:wsol-conditional nói gì?
