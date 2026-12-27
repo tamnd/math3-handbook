@@ -164,7 +164,7 @@ We work in $\mathsf{RCA}_0$ with the theorem of Heine and Borel. Let $T$ be a 0-
 *A finite part bounds $T$.* Finitely many intervals cover $[0, 1]$. Let $m$ be larger than the lengths of all their sequences. Suppose that $T$ has a node $\sigma$ of length $m$. We show that the middle point $z$ of $Q_\sigma$ is not covered. Take $k < m$, and let $\rho$ be the first $k$ digits of $\sigma$. Let the length of $Q_\rho$ be 1 for a moment, with the left end 0.
 
 - The interval $Q_\sigma$ lies in the second or the third quarter of $Q_\rho$. If $m = k + 1$, then $z$ is $\frac{3}{8}$ or $\frac{5}{8}$. If $m > k + 1$, then $z$ is inside the middle half of this quarter. In both cases $\frac{5}{16} < z < \frac{11}{16}$. So $z$ is not in the first or the last quarter of $\rho$ with $\frac{1}{16}$ more.
-- The other intervals of level $k$ come from sequences different from $\rho$. They lie outside of $Q_\rho$, and with what is added they reach less than $\frac{1}{4}$ into it. So they do not contain $z$. For the sequences outside $T$ this is the only case, since $\rho \in T$.
+- The other intervals of level $k$ come from sequences different from $\rho$. They lie outside of $Q_\rho$, and with what is added they reach at most $\frac{1}{4}$ into it. So they do not contain $z$. For the sequences outside $T$ this is the only case, since $\rho \in T$.
 
 This is a contradiction. So $T$ has no node on level $m$.
 :::
