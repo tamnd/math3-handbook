@@ -12,7 +12,7 @@ chapters:
   - 03-ito-formula
   - 04-levy-bdg
   - 05-strong-solutions
-  - 06-weak-solutions
+  - 06-martingale-problem
   - 07-girsanov
   - 08-martingale-representation
   - 09-local-time

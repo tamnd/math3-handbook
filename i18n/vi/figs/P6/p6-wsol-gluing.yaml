@@ -1,0 +1,8 @@
+# The labels of figs/P6/p6-wsol-gluing.py in Vietnamese.
+'$(X^1, B^1)$ on $\Omega_1$': '$(X^1, B^1)$ trên $\Omega_1$'
+'$(X^2, B^2)$ on $\Omega_2$': '$(X^2, B^2)$ trên $\Omega_2$'
+'law of $X^1$ given': 'phân phối của $X^1$ khi biết'
+'law of $X^2$ given': 'phân phối của $X^2$ khi biết'
+'on $C \times C \times C$:': 'trên $C \times C \times C$:'
+alt:
+  p6-wsol-gluing: "Một sơ đồ gồm năm khung. Ở bên trái là hai khung: cặp X1, B1 trên không gian Omega1 và cặp X2, B2 trên không gian Omega2. Các mũi tên dẫn tới hai khung ở giữa: phân phối Q1 của X1 khi biết B1 = w và phân phối Q2 của X2 khi biết B2 = w. Từ cả hai khung này, các mũi tên dẫn tới một khung ở bên phải: độ đo W(dw) Q1(w, dx) Q2(w, dy) trên tích của ba không gian quỹ đạo."
