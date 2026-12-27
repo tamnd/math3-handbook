@@ -50,6 +50,8 @@ def hull(pts):
 SURFACE = [(math.cos(a), math.cos(b), math.cos(a - b)) for a in np.linspace(0, math.pi, 61)
            for b in np.linspace(0, 2 * math.pi, 121)]
 NMAX = 60
+UP = 4.6        # one unit of the rank in panel (b), in units of n
+HIDDEN = (1, -1, -1)
 
 
 def rank(n):
@@ -60,7 +62,9 @@ assert all(rank(n) < math.sqrt(2 * n) for n in range(1, 2000)) and rank(100) == 
 JUMPS = [r * (r + 1) // 2 for r in range(1, 12) if r * (r + 1) // 2 <= NMAX]
 assert rank(NMAX) == 10
 
-ALT = ("Two panels. (a) The rounded body with four corners inside a thin cube. The front segment between two corners is "
+assert min(CORNERS, key=lambda p: np.array(p) @ CAM.eye) == HIDDEN
+
+ALT = ("Two panels. (a) The rounded body inside a thin cube, with three marked corners in front. One segment between two corners is "
        "thick. A point X is in its middle, and an arrow goes from X along the segment to a corner. (b) A plot for n from 1 "
        "to 60. The solid steps go up by 1 at n = 1, 3, 6, 10, 15, 21, 28, 36, 45 and 55 and end at 10. The dashed curve, "
        "the square root of 2n, is above the steps and ends near 11.")
@@ -88,14 +92,16 @@ def low_rank(a, b):
     s = 0.16 * n
     a.arrow(tuple(np.array(flat(m)) + s), tuple(np.array(flat((-1, 0.85, -0.85))) + s), color="ink", width=1.0)
     for p in CORNERS:
-        a.point(flat(p), color="ink", r=2.0)
-    a.point(flat(m), "X", pos="below", color="ink", r=2.4, gap=4)
-    b.view(-6, 70, -1.6, 13)
-    b.axes(0, NMAX, 0, 11, xlabel="n", ylabel="", xticks=[10, 20, 30, 40, 50, 60], yticks=[5, 10], over=0.0)
-    b.function(lambda x: math.sqrt(2 * x), 0, NMAX, color="series2", width=1.1, dash="dashed")
+        if p != HIDDEN:
+            a.point(flat(p), color="ink", r=2.0)
+    a.point(flat(m), "X", pos="right", color="ink", r=2.4, gap=5)
+    b.view(-6, 70, -8, 60)
+    b.axes(0, NMAX, 0, 11 * UP, xlabel="n", ylabel="", xticks=[20, 40, 60], yticks=[5 * UP, 10 * UP],
+           yticklabels=["5", "10"], over=0.0)
+    b.function(lambda x: UP * math.sqrt(2 * x), 0, NMAX, color="series2", width=1.1, dash="dashed")
     pts = []
     for r, x in enumerate(JUMPS, 1):
         pts += [(x, r - 1), (x, r)] if r > 1 else [(x, r)]
-    b.polyline(pts + [(NMAX, len(JUMPS))], color="series1", width=1.3)
-    b.label((24, math.sqrt(48)), r"\sqrt{2n}", pos="above left", color="series2", gap=3)
-    b.label((36, 7.6), "r", pos="right", color="series1", gap=6)
+    b.polyline([(x, UP * y) for x, y in pts + [(NMAX, len(JUMPS))]], color="series1", width=1.3)
+    b.label((24, UP * math.sqrt(48)), r"\sqrt{2n}", pos="above left", color="series2", gap=3)
+    b.label((36, UP * 7), "r", pos="below right", color="series1", gap=4)

@@ -53,4 +53,4 @@ def two_sat(a, b):
     b.arc((0, 0), 0.4, 90, 150, color="ink", width=0.5)
     b.label(at(60, 0.44), r"60^\circ", pos="above right", gap=0)
     b.label(at(120, 0.44), r"60^\circ", pos="above left", gap=0)
-    b.label((0, -0.55), r"\tfrac14 \bigl(3 + \tfrac12 + \tfrac12 + \tfrac12\bigr) = \tfrac98", pos="center")
+    b.label((0, -0.4), r"\tfrac14 \bigl(3 + \tfrac12 + \tfrac12 + \tfrac12\bigr) = \tfrac98", pos="center")

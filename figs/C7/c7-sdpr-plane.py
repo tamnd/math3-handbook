@@ -14,7 +14,7 @@ def unit(v):
     return np.array(v, float) / np.linalg.norm(v)
 
 
-G, U, V = unit((0.2, -0.15, 1)), unit((0.95, -0.2, 0.55)), unit((0.55, 0.75, -0.62))
+G, U, V = unit((0.1, 0.1, 1)), unit((0.9, 0.3, 0.6)), unit((0.6, -0.35, -0.75))
 assert G @ U > 0.3 and G @ V < -0.3
 A, B, PHI = 15, 85, 135
 THETA = B - A
@@ -43,9 +43,9 @@ ALT = ("Two panels. (a) A shaded plane in space through the common start of thre
        "axis.")
 
 
-@figure("c7-sdpr-plane", size=(WIDE, 2.4), panels=2, share=False, view=(-60, 16), alt=ALT)
+@figure("c7-sdpr-plane", size=(WIDE, 2.4), panels=2, share=False, view=(-60, 13), alt=ALT)
 def plane(a, b):
-    a.polygon3(plane_patch(G, 0, (0, 0, 0), 1.05), fill="series3", k=0.75, opacity=0.7, edge="muted")
+    a.polygon3(plane_patch(G, 0, (0, 0, 0), 0.95), fill="series3", k=0.75, opacity=0.7, edge="muted")
     a.arrow3((0, 0, 0), tuple(G), color="ink", width=1.1, label="g", pos="above")
     a.arrow3((0, 0, 0), tuple(U), color="series1", width=1.2, label="u", pos="right")
     a.arrow3((0, 0, 0), tuple(V), color="series2", width=1.2, label="v", pos="right")

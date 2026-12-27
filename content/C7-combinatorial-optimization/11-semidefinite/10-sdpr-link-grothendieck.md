@@ -4,7 +4,7 @@ title: "Link: Grothendieck's inequality and wider programs"
 
 Three other volumes use vectors in the place of signs. The later chapters do not depend on this section.
 
-## Vectors and signs in P8, D14 and C32 {#sec:sdpr-link-grothendieck link=P8,D14}
+## Vectors and signs in P8, D14 and C32 {#sec:sdpr-link-signs link=P8,D14}
 
 In Section 11.6 the matrix had to be positive semidefinite. Take now any real matrix with $m$ rows and $n$ columns, and choose signs $x_i$ for the rows and $y_j$ for the columns. The inequality of Grothendieck says that there is one constant $K$, the same for all sizes and all matrices, with
 $$ \max_{\lVert u_i \rVert = \lVert v_j \rVert = 1} \sum_{i,j} a_{ij} \, u_i \cdot v_j \le K \max_{x_i, y_j = \pm 1} \sum_{i,j} a_{ij} \, x_i y_j . $$

@@ -100,7 +100,7 @@ def elliptope(c):
         front = outward(m) @ CAM.eye > 0
         c.segment(flat(p), flat(q), color="ink" if front else "muted", width=1.1 if front else 0.7,
                   dash="solid" if front else "dashed")
-    for p, pos in zip(CORNERS, ("right", "below", "above", "left")):
+    for p, pos in zip(CORNERS, ("right", "below", "right", "left")):
         c.point(flat(p), "(%d, %d, %d)" % p, pos=pos, color="ink", r=2.2)
     for p, name, pos in (((0, -1, -1), "x_{12}", "below"), ((1, 0, -1), "x_{13}", "below"), ((-1, -1, 0), "x_{23}", "left")):
         c.label(flat(p), name, pos=pos)
