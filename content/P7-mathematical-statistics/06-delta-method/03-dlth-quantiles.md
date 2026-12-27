@@ -21,9 +21,9 @@ For the second line let $s = t + \frac\varepsilon2$. The event lies in $\{ Z_n(s
 *All values.* $B_n$ converges in law, so $B_n = O_P(1)$. Let $\eta > 0$, and let $M$ be a multiple of $\varepsilon$ with $P(\lvert B_n \rvert \ge M) \le \eta$ for all $n$. Suppose $\lvert B_n \rvert < M$ and $\lvert A_n - B_n \rvert > 2 \varepsilon$. Let $j \varepsilon \le B_n < (j + 1) \varepsilon$ with an integer $j$. Then $A_n \ge (j + 2) \varepsilon$ or $A_n \le (j - 1) \varepsilon$. This is one of finitely many events of the form @eq:dlth-ghosh. So $\limsup P(\lvert A_n - B_n \rvert > 2 \varepsilon) \le \eta$, for every $\eta > 0$.
 :::
 
-This is the **Bahadur representation** of the sample quantile. An error $o_P(n^{-1/2})$ from the derivative at one point is due to J. K. Ghosh [@ghosh1971]. Bahadur has stronger conditions, a bounded second derivative of $F$ near $q$ and $f(q) > 0$. Then with probability $1$ the error in @eq:dlth-bahadur is $O(n^{-3/4} (\ln n)^{3/4})$ [@bahadur1966]. We state this rate without a proof.
+This is the **Bahadur representation** of the sample quantile. An error $o_P(n^{-1/2})$ from the derivative at one point is due to J. K. Ghosh [@ghosh1971]. Bahadur has stronger conditions, a bounded second derivative of $F$ near $q$ and $f(q) > 0$. Then with probability $1$ the error in @eq:dlth-bahadur is at most of the order $n^{-3/4}$ times a power of $\ln n$ [@bahadur1966]. We state this rate without a proof.
 
-The freedom in $p_n$ covers all usual definitions of a sample quantile, also the mean of the two middle values for the median.
+The freedom in $p_n$ covers all usual definitions of a sample quantile. For an even $n$ the two middle values have the same expansion, so their mean, the usual median, has it too.
 
 ::: figure fig:dlth-quantile-expansion {fig=p7-dlth-quantile-expansion width=0.85}
 The empirical distribution function (steps) of $40$ values from $N(0, 1)$ near the quartile $q = 0.6745$, and the distribution function $\Phi$ (thin curve). The dashed line starts at the point $(q, F_n(q))$ and has the slope $f(q)$. It meets the height $p = 0.75$ close to the sample quantile $\hat q$.
@@ -48,6 +48,6 @@ For the sample standard deviation $S$ the variance of the limit is $\frac12 \sig
 
 ::: check chk:dlth-quantiles
 1. Find the variance of the limit law of $\sqrt n \, \hat q$ for the median of the uniform law on $(0, 1)$.
-2. Let $F(x) = \frac12$ for all $x$ in $[1, 2]$. Why has the sample median no limit then?
+2. Let $F(x) = \frac12$ for all $x$ in $[1, 2]$. Why has the sample median no limit in probability then?
 3. In which step of the proof is $f(q) > 0$ needed?
 :::

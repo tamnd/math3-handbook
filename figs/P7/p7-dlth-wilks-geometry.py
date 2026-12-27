@@ -29,14 +29,14 @@ ALT = ("(a) Two ellipses around a point above. The larger one touches a line thr
 
 
 def scene(c, top, foot, line, back, names):
-    c.axes(-0.5, 3.2, -0.5, 3.4, xlabel=names[0], ylabel=names[1], xticks=[], yticks=[], over=0.15, zero="0")
+    c.axes(-0.5, 3.2, -0.5, 3.4, xlabel=names[0], ylabel=names[1], xticks=[], yticks=[], over=0.15, zero="")
     for radius in (0.6 * R, R):
         c.curve([tuple(top + radius * (back @ u)) for u in CIRCLE], width=1.0)
     ends = [t for t in (-0.5, 3.2 / float(np.max(line)))]
     c.segment(tuple(ends[0] * line), tuple(ends[1] * line), color="ink", width=1.0)
     c.point(tuple(top), names[2], pos="above", r=1.6, gap=2)
     c.point(tuple(foot), names[3], pos="below right", r=1.6)
-    c.point((0, 0), r=1.6)
+    c.point((0, 0), "0", pos="below right", r=1.6, size="footnotesize")
 
 
 @figure("p7-dlth-wilks-geometry", size=(FULL, 2.6), panels=2, share=False, aspect="equal", alt=ALT)

@@ -21,7 +21,7 @@ Write $\beta = \ln \frac{p_1 (1 - p_2)}{(1 - p_1) p_2}$ for the log odds ratio. 
 
 - the difference of the heights, which is $\frac12 G$;
 - the horizontal distance $\hat\beta$ in units of its standard error, whose square is $W$;
-- the slope of the curve at $0$, in units of its standard deviation under the hypothesis. The slope is $12 - 8.5 = 3.5$, its variance is about $2.444$, and $3.5^2/2.444 = 5.013$ is Pearson's statistic.
+- the slope of the curve at $0$, in units of its standard deviation under the hypothesis. The slope is $12 - 8.5 = 3.5$, its variance is $2.44375$, and $3.5^2/2.44375 = 5.013$ is Pearson's statistic.
 
 For a parabola with the right curvature the three answers would agree. Near its highest point a smooth curve is almost a parabola, and in a large sample only a short piece matters. Section 6.6 makes this precise. The number of degrees of freedom is the number of conditions that the hypothesis sets, here the one condition $\beta = 0$.
 
@@ -29,7 +29,7 @@ For a parabola with the right curvature the three answers would agree. Near its 
 
 P2 has the delta method for one variable (@prop:sdist-delta-method). It states three results without a full proof: Wilks's theorem for several parameters (@thm:hyt-wilks), the degrees of freedom of Pearson's statistic (@prop:hyt-pearson-df) and the $F$ test in large samples (@prop:nlm-large-sample). We prove them here.
 
-One idea joins the sections. A complicated statistic is a mean of independent terms plus an error that vanishes in the limit. We find the mean, bound the error, and apply the central limit theorem.
+One idea joins the sections. A complicated statistic is a mean of independent terms, or a smooth function of such means, plus an error that vanishes in the limit. We find the means, bound the error, and apply the central limit theorem.
 
 ::: check chk:dlth-opening
 1. Compute $G$ for a table with the rows $(10, 10)$ and $(5, 15)$.

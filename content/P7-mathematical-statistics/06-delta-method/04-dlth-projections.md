@@ -25,7 +25,7 @@ A question on a limit law is now a question on two variances.
 
 ## U-statistics
 
-Let $h$ be a symmetric [[kernel-of-u-statistic|kernel]] of the order $r$, and let $U_n$ be the mean of $h$ over all subsets of $r$ data (@def:unbi-u-statistic). Let $\theta = E \, h(X_1, \ldots, X_r)$. Let $h_1(x) = E \, h(x, X_2, \ldots, X_r)$ and $\zeta_1 = \operatorname{Var} h_1(X_1)$.
+Let $h$ be a symmetric [[kernel-of-u-statistic|kernel]] of the order $r$, and let $U_n$ be the mean of $h$ over all subsets of $r$ data (@def:unbi-u-statistic). Let $\theta = E \, h(X_1, \ldots, X_r)$. Let $h_1(x) = E \, h(x, X_2, \ldots, X_r)$ and $\zeta_1 = \operatorname{Var} h_1(X_1)$. The data may also be vectors; the definition and the proofs stay the same.
 
 ::: theorem thm:dlth-u-statistics (The limit law of a U-statistic) {lean="none: not in Mathlib"}
 Let $X_1, X_2, \ldots$ be independent with one law, and let $E \, h(X_1, \ldots, X_r)^2 < \infty$. Then $U_n$ is asymptotically linear with the function $r (h_1 - \theta)$:

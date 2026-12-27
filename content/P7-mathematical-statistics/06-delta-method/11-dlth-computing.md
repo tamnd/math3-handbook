@@ -54,7 +54,7 @@ k := int(alpha / 2 * float64(B))
 return est - t[B-1-k]*se, est - t[k]*se
 ```
 
-::: example ex:dlth-three-intervals (Three intervals for one correlation)
+::: example ex:dlth-three-intervals (Four intervals for one correlation)
 For a correlation the rows are $(x, y, x^2, y^2, xy)$, with $\varphi$ from @ex:dlth-correlation. For normal pairs the best means and variances for a fixed $\rho$ can be found by hand, and $Q_n^L(\rho) = n \ln \frac{(1 - \rho r)^2}{(1 - \rho^2)(1 - r^2)}$. We simulate $50$ normal pairs and correct them by a linear map so that $r = 0.6$ exactly.
 
 | Method | Interval | Needs normal pairs |
@@ -67,7 +67,7 @@ For a correlation the rows are $(x, y, x^2, y^2, xy)$, with $\varphi$ from @ex:d
 The first interval is symmetric about $0.6$, but the law of $r$ is skew (@fig:dlth-correlation). The other three reach further to the left. The likelihood ratio comes close to Fisher's interval without a choice of scale. The bootstrap-t interval is the widest.
 :::
 
-A better scale, such as $z(\varphi)$, helps the first and the third method. The likelihood ratio does not need it (@exr:dlth-invariance).
+The first and the third method depend on the scale: they give other intervals if we start from $z(\varphi)$. The likelihood ratio does not depend on it (@exr:dlth-invariance).
 
 ::: check chk:dlth-computing
 1. What does @alg:dlth-delta return for $d = 1$ and $\varphi(x) = x$?

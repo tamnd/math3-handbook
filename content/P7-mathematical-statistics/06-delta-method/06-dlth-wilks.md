@@ -20,7 +20,7 @@ Let $u = h/\sqrt n$ and $\lvert u \rvert \le \delta$. For each datum Taylor's fo
 
 ## Three statistics
 
-The hypothesis is $\theta \in \Theta_0$ with $\Theta_0 \subseteq \Theta$. It *sets $r$ conditions* if after a smooth change of parameters it fixes $r$ of the $k$ parameters. More exactly, there is a map $g = (g_1, \ldots, g_k)$ of a neighbourhood of $\theta_0$ onto an open set of $\mathbb{R}^k$, with an inverse map, both twice continuously differentiable, such that $\Theta_0$ is near $\theta_0$ the set $g_1 = \cdots = g_r = 0$. Let $\gamma = (g_1, \ldots, g_r)$, with the $r \times k$ derivative $\dot\gamma$.
+The hypothesis is $\theta \in \Theta_0$ with $\Theta_0 \subseteq \Theta$. It *sets $r$ conditions* if after a smooth change of parameters it fixes $r$ of the $k$ parameters. More exactly, there is a map $g = (g_1, \ldots, g_k)$ of a neighbourhood of $\theta_0$ onto an open set of $\mathbb{R}^k$. It has an inverse map, both are twice continuously differentiable, and near $\theta_0$ the set $\Theta_0$ is the set $g_1 = \cdots = g_r = 0$. Let $\gamma = (g_1, \ldots, g_r)$, with the $r \times k$ derivative $\dot\gamma$.
 
 Let $\hat\theta$ and $\hat\theta^0$ be estimators with values in $\Theta$ and $\Theta_0$. We need two properties:
 
@@ -29,7 +29,7 @@ Let $\hat\theta$ and $\hat\theta^0$ be estimators with values in $\Theta$ and $\
 
 Consistent maximum likelihood estimators have both. The three statistics are
 $$ \begin{aligned} Q_n^{L} &= 2 \big( \ell_n(\hat\theta) - \ell_n(\hat\theta^0) \big) , \\ Q_n^{W} &= n \, \gamma(\hat\theta)^{\mathsf T} \big( \dot\gamma \, I^{-1} \dot\gamma^{\mathsf T} \big)^{-1} \gamma(\hat\theta) , \\ Q_n^{S} &= n \, \big( P_n s_{\hat\theta^0} \big)^{\mathsf T} I(\hat\theta^0)^{-1} \, P_n s_{\hat\theta^0} . \end{aligned} $$ {#eq:dlth-three}
-In the second line $\dot\gamma$ and $I$ are taken at $\hat\theta$. The first statistic belongs to the likelihood ratio test (@def:hyt-lrt). The **Wald test** rejects if $Q_n^W$ is large. It needs only the estimate in the full model, and the bracket estimates the covariance matrix of $\sqrt n \, \gamma(\hat\theta)$. The **score test** rejects if $Q_n^S$ is large. It needs only the estimate under the hypothesis.
+In the second line $\dot\gamma$ and $I$ are taken at $\hat\theta$. The map $\gamma$ is defined only near $\theta_0$. If $\hat\theta$ is elsewhere, give $Q_n^W$ any value; the chance of this goes to $0$. The first statistic belongs to the likelihood ratio test (@def:hyt-lrt). The **Wald test** rejects if $Q_n^W$ is large. It needs only the estimate in the full model, and the bracket estimates the covariance matrix of $\sqrt n \, \gamma(\hat\theta)$. The **score test** rejects if $Q_n^S$ is large. It needs only the estimate under the hypothesis.
 
 ::: theorem thm:dlth-wilks (Wilks, Wald, Rao) {lean="none: not in Mathlib"}
 Let the model satisfy the conditions of @cor:mzes-mle at $\theta_0$. Let the hypothesis be true, $\theta_0 \in \Theta_0$, and set $r$ conditions, $1 \le r \le k$. Let $\hat\theta$ and $\hat\theta^0$ be consistent near maxima as above. Then the three statistics in @eq:dlth-three differ from each other by $o_P(1)$, and each converges in law to $\chi^2_r$.
@@ -43,19 +43,19 @@ Let the model satisfy the conditions of @cor:mzes-mle at $\theta_0$. Let the hyp
 4. All three statistics are nearly the squared distance of $Z_n$ from the subspace.
 
 ::: figure fig:dlth-wilks-geometry {fig=p7-dlth-wilks-geometry width=0.95 panels=2}
-The geometry of the proof for $k = 2$ and $r = 1$. (a) The point $\hat h = \sqrt n \, (\hat\theta - \theta_0)$, the line of the hypothesis, and two level curves of the quadratic log-likelihood. One curve touches the line at the point $\hat h^0$. (b) The same picture in the coordinates $w = I^{1/2} h$. The level curves are circles, and $Q_n^L$ is nearly the square of the dashed segment.
+The geometry of the proof for $k = 2$ and $r = 1$. (a) The point $\hat h = \sqrt n \, (\hat\theta - \theta_0)$, the line of the hypothesis, and two level curves of the quadratic log-likelihood. One curve touches the line at the point $\hat h^0$. (b) The same picture in the coordinates $w = I^{1/2} h$. The level curves are circles with the center $Z_n$, and the larger one touches the line at $\Pi Z_n$. The statistic $Q_n^L$ is nearly the square of the dashed segment between these points.
 :::
 
 ::: proof
-*Step 1.* Let $\kappa$ be the inverse of $g$ with $\lambda = g(\theta)$; we may take $g(\theta_0) = 0$. By @prop:unbi-information-rules the model $P_{\kappa(\lambda)}$ has the score $\tilde s_\lambda = \dot\kappa^{\mathsf T} s_{\kappa(\lambda)}$ and the information $\tilde I = \dot\kappa^{\mathsf T} I \dot\kappa$. The derivative of $\tilde s_\lambda$ consists of $\dot\kappa^{\mathsf T} \dot s \, \dot\kappa$ and of second derivatives of $\kappa$ times entries of $s$. Near $0$ it is continuous in $\lambda$ and bounded by a constant times $M + \lvert s_{\theta_0} \rvert$, with the bound $M$ of $\lvert \dot s_\theta \rvert$. So the new model satisfies the conditions too. The value of $Q_n^L$ is the same. For $Q_n^S$ we have $s^{\mathsf T} \dot\kappa \, (\dot\kappa^{\mathsf T} I \dot\kappa)^{-1} \dot\kappa^{\mathsf T} s = s^{\mathsf T} I^{-1} s$. For $Q_n^W$ let $E = (\mathbf{1}_r \;\, 0)$ be the $r \times k$ matrix that takes the first $r$ coordinates. The conditions are now $E \lambda = 0$, and $E \tilde I^{-1} E^{\mathsf T} = E \dot g \, I^{-1} \dot g^{\mathsf T} E^{\mathsf T} = \dot\gamma \, I^{-1} \dot\gamma^{\mathsf T}$. So from now on $\theta_0 = 0$, and near $0$ the set $\Theta_0$ is the subspace $H = \{ h : Eh = 0 \}$ of the dimension $k - r$.
+*Step 1.* Let $\kappa$ be the inverse of $g$ with $\lambda = g(\theta)$; we may take $g(\theta_0) = 0$. By @prop:unbi-information-rules the model $P_{\kappa(\lambda)}$ has the score $\tilde s_\lambda = \dot\kappa^{\mathsf T} s_{\kappa(\lambda)}$ and the information $\tilde I = \dot\kappa^{\mathsf T} I \dot\kappa$. The derivative of $\tilde s_\lambda$ consists of $\dot\kappa^{\mathsf T} \dot s \, \dot\kappa$ and of second derivatives of $\kappa$ times entries of $s$. Near $0$ it is continuous in $\lambda$ and bounded by a constant times $M + \lvert s_{\theta_0} \rvert$, with the bound $M$ of $\lvert \dot s_\theta \rvert$. So the new model satisfies the conditions too. The value of $Q_n^L$ is the same. For $Q_n^S$ we have $s^{\mathsf T} \dot\kappa \, (\dot\kappa^{\mathsf T} I \dot\kappa)^{-1} \dot\kappa^{\mathsf T} s = s^{\mathsf T} I^{-1} s$. For $Q_n^W$ let $J = (\mathbf{1}_r \;\, 0)$ be the $r \times k$ matrix that takes the first $r$ coordinates. The conditions are now $J \lambda = 0$, and $J \tilde I^{-1} J^{\mathsf T} = J \dot g \, I^{-1} \dot g^{\mathsf T} J^{\mathsf T} = \dot\gamma \, I^{-1} \dot\gamma^{\mathsf T}$. So from now on $\theta_0 = 0$, and near $0$ the set $\Theta_0$ is the subspace $H = \{ h : Jh = 0 \}$ of the dimension $k - r$.
 
 *Step 2.* Let $\hat h = \sqrt n \, \hat\theta$ and $\hat h^0 = \sqrt n \, \hat\theta^0$, let $\Delta_n = G_n s_0 \Rightarrow N(0, I)$, and let $c > 0$ be the least eigenvalue of $I$. Since $\ell_n(\hat\theta) - \ell_n(0) \ge - o_P(1)$, @lem:dlth-quadratic gives $\frac12 ( c - o_P(1) ) \lvert \hat h \rvert^2 \le \lvert \hat h \rvert \, \lvert \Delta_n \rvert + o_P(1)$. With a chance that goes to $1$ this gives $\frac c4 \lvert \hat h \rvert^2 \le \lvert \hat h \rvert \lvert \Delta_n \rvert + 1$. Since $\Delta_n = O_P(1)$, we get $\hat h = O_P(1)$. The point $0$ is in $\Theta_0$, so the same argument gives $\hat h^0 = O_P(1)$.
 
 *Step 3.* Let $Z_n = I^{-1/2} \Delta_n$, so $Z_n \Rightarrow Z \sim N(0, \mathbf{1}_k)$. For $h_n = O_P(1)$ and $w_n = I^{1/2} h_n$ the expansion @eq:dlth-quadratic is
 $$ \ell_n \big( \tfrac{h_n}{\sqrt n} \big) - \ell_n(0) = \tfrac12 \lvert Z_n \rvert^2 - \tfrac12 \lvert Z_n - w_n \rvert^2 + o_P(1) . $$ {#eq:dlth-square}
-Let $\hat w = I^{1/2} \hat h$ and $\hat w^0 = I^{1/2} \hat h^0$. We compare $\hat w$ with the point $w_n = Z_n$. As $\hat\theta$ is a near maximum, $\lvert Z_n - \hat w \rvert^2 \le o_P(1)$. Now let $\Pi$ be the orthogonal projection onto $I^{1/2} H$. We compare $\hat w^0$, which lies in $I^{1/2} H$ with a chance that goes to $1$, with $\Pi Z_n$. So
+Let $\hat w = I^{1/2} \hat h$ and $\hat w^0 = I^{1/2} \hat h^0$. We compare $\hat w$ with the point $w_n = Z_n$. As $\hat\theta$ is a near maximum, $\lvert Z_n - \hat w \rvert^2 \le o_P(1)$. Now let $\Pi$ be the orthogonal projection onto $I^{1/2} H$. We compare $\hat w^0$, which lies in $I^{1/2} H$ with a chance that goes to $1$, with $\Pi Z_n$. The two comparison points belong to parameters $h_n/\sqrt n$ with $h_n = O_P(1)$. So with a chance that goes to $1$ these parameters lie in $B$, and the second one also in $\Theta_0$. Hence
 $$ \lvert Z_n - \Pi Z_n \rvert^2 + \lvert \Pi Z_n - \hat w^0 \rvert^2 = \lvert Z_n - \hat w^0 \rvert^2 \le \lvert Z_n - \Pi Z_n \rvert^2 + o_P(1) . $$
-Hence
+This gives
 $$ \hat w = Z_n + o_P(1) , \qquad \hat w^0 = \Pi Z_n + o_P(1) . $$ {#eq:dlth-argmax}
 
 *Step 4.* Let $\Pi' = \mathbf{1}_k - \Pi$. This matrix is symmetric and idempotent with the rank $r$. We show that each statistic is $\lvert \Pi' Z_n \rvert^2 + o_P(1)$. Then @thm:wconv-mapping and @thm:nlm-idempotent-chi-squared give the limit law $\chi^2_r$.
@@ -64,9 +64,9 @@ By @eq:dlth-square $Q_n^L = \lvert Z_n - \hat w^0 \rvert^2 - \lvert Z_n - \hat w
 
 By @eq:mzes-segment $\sqrt n \, P_n s_{\hat\theta^0} = \Delta_n - W_n \hat h^0$ with $W_n \to I$ in probability. This is $I^{1/2} (Z_n - \hat w^0) + o_P(1) = I^{1/2} \Pi' Z_n + o_P(1)$. The information is continuous, so $I(\hat\theta^0)^{-1} \to I^{-1}$. This is the claim for $Q_n^S$.
 
-Let $K = I^{-1/2} E^{\mathsf T}$, a $k \times r$ matrix of the rank $r$. Then $E \hat h = K^{\mathsf T} \hat w = K^{\mathsf T} Z_n + o_P(1)$, and
-$$ Q_n^W = (E \hat h)^{\mathsf T} \big( E I(\hat\theta)^{-1} E^{\mathsf T} \big)^{-1} E \hat h = Z_n^{\mathsf T} K (K^{\mathsf T} K)^{-1} K^{\mathsf T} Z_n + o_P(1) . $$
-The matrix $K (K^{\mathsf T} K)^{-1} K^{\mathsf T}$ is the orthogonal projection onto the range of $K$. This range has the dimension $r$, and it is orthogonal to $I^{1/2} H$, since $K^{\mathsf T} I^{1/2} h = E h = 0$ for $h \in H$. So the matrix is $\Pi'$.
+Let $K = I^{-1/2} J^{\mathsf T}$, a $k \times r$ matrix of the rank $r$. Then $J \hat h = K^{\mathsf T} \hat w = K^{\mathsf T} Z_n + o_P(1)$, and
+$$ Q_n^W = (J \hat h)^{\mathsf T} \big( J I(\hat\theta)^{-1} J^{\mathsf T} \big)^{-1} J \hat h = Z_n^{\mathsf T} K (K^{\mathsf T} K)^{-1} K^{\mathsf T} Z_n + o_P(1) . $$
+The matrix $K (K^{\mathsf T} K)^{-1} K^{\mathsf T}$ is the orthogonal projection onto the range of $K$. This range has the dimension $r$, and it is orthogonal to $I^{1/2} H$, since $K^{\mathsf T} I^{1/2} h = J h = 0$ for $h \in H$. So the matrix is $\Pi'$.
 :::
 
 The information may be estimated at any point that converges to $\theta_0$, and $- P_n \dot s$ at this point may replace $I$, by @eq:mzes-local-lln. The theorem speaks about the limit under the hypothesis; Section 10.7 treats alternatives. P2 describes the hypothesis by $r$ equations with independent gradients (@thm:hyt-wilks). @exr:dlth-equations shows that this is the same.
@@ -83,7 +83,7 @@ $$ \tfrac1n Q^L = 2 \big( \hat a \ln \hat a - \ln \Gamma(\hat a) - (\hat a - 1)(
 The information is a diagonal matrix with the entry $\psi'(a) - \frac1a$ for the shape. So $Q^W = n (\hat a - 1)^2 (\psi'(\hat a) - 1/\hat a)$. The score for the shape at $a = 1$ is $-\psi(1) - D$, where $-\psi(1) = 0.5772$ is Euler's constant, and $\psi'(1) = \frac{\pi^2}{6}$. So $Q^S = n (0.5772 - D)^2/(\frac{\pi^2}{6} - 1)$. For $n = 50$ and $D = 0.40$ we get $\hat a = 1.393$, $Q^L = 3.07$, $Q^W = 2.43$ and $Q^S = 2.43$. No test rejects at $5$ percent.
 :::
 
-*Confidence sets.* For each value $c$ test the hypothesis $\gamma(\theta) = c$ with $Q_n^L$. By @thm:hyt-duality the values $c$ that are not rejected form a confidence set for $\gamma(\theta)$, and its coverage goes to $1 - \alpha$.
+*Confidence sets.* For each value $c$ test the hypothesis $\gamma(\theta) = c$ with $Q_n^L$. As in @thm:hyt-duality the values $c$ that are not rejected form a confidence set for $\gamma(\theta)$. Its coverage is the chance that the true value is not rejected, and this goes to $1 - \alpha$.
 
 ::: check chk:dlth-wilks
 1. A hypothesis says that three of five means are equal. How many degrees of freedom are there?

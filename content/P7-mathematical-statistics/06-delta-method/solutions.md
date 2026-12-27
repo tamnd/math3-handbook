@@ -167,7 +167,7 @@ This map is twice continuously differentiable, and its derivative at $\theta_0$ 
 
 *Part 2.* Let $K = I^{-1/2} \dot\gamma^{\mathsf T}$. By @thm:dlth-delta $\sqrt n \, \gamma(\hat\theta) = \dot\gamma \hat h + o_P(1)$. As in step 4 of the proof of @thm:dlth-wilks
 $$ Q_n^W = \lvert \Pi_K Z_n \rvert^2 + o_P(1) , $$
-where $\Pi_K$ is the projection onto the range of $K$. This range is the orthogonal complement of $I^{1/2} \ker \dot\gamma$. So it is enough to show that $\gamma$ and $\gamma'$ have the same kernel of the derivative at $\theta_0$. Let $s \in \mathbb{R}^{k - r}$. For small $t$ the point $\kappa(0, ts)$ is a zero of $\gamma$, and so also of $\gamma'$. The derivative at $t = 0$ gives $\dot\gamma' \dot\kappa (0, s) = 0$. The vectors $\dot\kappa (0, s)$ fill the kernel of $\dot\gamma$. So this kernel is contained in the one of $\dot\gamma'$, and both have the dimension $k - r$.
+where $\Pi_K$ is the projection onto the range of $K$. This range is the orthogonal complement of $I^{1/2} \ker \dot\gamma$. So it is enough to show that $\gamma$ and $\delta$ have the same kernel of the derivative at $\theta_0$. Let $s \in \mathbb{R}^{k - r}$. For small $t$ the point $\kappa(0, ts)$ is a zero of $\gamma$, and so also of $\delta$. The derivative at $t = 0$ gives $\dot\delta \dot\kappa (0, s) = 0$. The vectors $\dot\kappa (0, s)$ fill the kernel of $\dot\gamma$. So this kernel is contained in the one of $\dot\delta$, and both have the dimension $k - r$.
 :::
 
 ::: solution exr:dlth-boot-square
@@ -199,7 +199,7 @@ The sum of the counts has a Poisson law with the mean $0.2 n$. We add its chance
 | --- | --- | --- | --- |
 | $20$ | $0.040$ | $0.094$ | $0.069$ |
 | $50$ | $0.056$ | $0.074$ | $0.037$ |
-| $100$ | $0.043$ | $0.053$ | $0.056$ |
+| $100$ | $0.043$ | $0.052$ | $0.056$ |
 | $200$ | $0.049$ | $0.057$ | $0.047$ |
 
 The likelihood ratio test is the closest one for $n = 20$, $50$ and $200$, and Wald's test for $n = 100$. For small $n$ Wald's test rejects too often: a small sum also makes the estimated variance small. The sizes jump up and down, because the sum is discrete. The program is `TestPoissonSizes` in `examples/P7/asymp/asymp_test.go`.

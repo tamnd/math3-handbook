@@ -50,7 +50,7 @@ Let $(X_i, Y_i)$ be independent pairs with one law, and let $X_1$ and $Y_1$ have
 Let $\gamma$ be a twice continuously differentiable map from a neighbourhood of $\theta_0$ to $\mathbb{R}^r$ with $\gamma(\theta_0) = 0$, whose derivative at $\theta_0$ has the rank $r$.
 
 1. Show that the hypothesis $\gamma(\theta) = 0$ sets $r$ conditions in the sense of Section 6.6.
-2. Let $\gamma'$ be a second such map with the same zeros near $\theta_0$. Show that Wald's statistics for $\gamma$ and $\gamma'$ differ by $o_P(1)$.
+2. Let $\delta$ be a second such map with the same zeros near $\theta_0$. Show that Wald's statistics for $\gamma$ and $\delta$ differ by $o_P(1)$.
 :::
 
 ::: exercise exr:dlth-boot-square {level=3}

@@ -118,6 +118,9 @@ func TestHorseKicks(t *testing.T) {
 	near(t, "X2 with the estimate from the cells", x2(lo), 0.324, 5e-4)
 	near(t, "p with two degrees of freedom", math.Exp(-x2(lo)/2), 0.850, 5e-4)
 	near(t, "X2 with the mean", x2(0.61), 0.324, 5e-4)
+	near(t, "p with the mean, two degrees of freedom", math.Exp(-x2(0.61)/2), 0.851, 5e-4)
+	x := x2(0.61)
+	near(t, "p with the mean, three degrees of freedom", Tail1(x)+2*math.Sqrt(x)*Density(math.Sqrt(x)), 0.956, 5e-4)
 }
 
 // TestBatches computes the chance that the estimate of the variance between six
@@ -237,7 +240,7 @@ func TestPoissonSizes(t *testing.T) {
 	want := map[int][3]float64{
 		20:  {0.040, 0.094, 0.069},
 		50:  {0.056, 0.074, 0.037},
-		100: {0.043, 0.053, 0.056},
+		100: {0.043, 0.052, 0.056},
 		200: {0.049, 0.057, 0.047},
 	}
 	for _, n := range []int{20, 50, 100, 200} {
@@ -253,7 +256,7 @@ func TestPoissonSizes(t *testing.T) {
 			p *= mu / float64(s+1)
 		}
 		for i := range size {
-			near(t, "size", size[i], want[n][i], 6e-4)
+			near(t, "size", size[i], want[n][i], 5e-4)
 		}
 	}
 	lr, w, s := PoissonTests(50, 40, 1)

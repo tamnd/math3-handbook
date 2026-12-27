@@ -10,9 +10,9 @@ Samuel Wilks published his theorem on the likelihood ratio in 1938 [@wilks1938].
 
 Section 7.6 extends the delta method to functions of a whole distribution function. Section 10.7 compares the power of these tests.
 
-## Other books
+## Another book
 
-The books of Van der Vaart [@vandervaart1998] and of Lehmann and Romano [@lehmannromano2022] treat most of these subjects.
+The book of Van der Vaart [@vandervaart1998] has chapters on the delta method, $U$-statistics, rank statistics, likelihood ratio tests, chi-square tests, quantiles and the bootstrap.
 
 ## Lean
 

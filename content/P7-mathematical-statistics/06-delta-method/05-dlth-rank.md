@@ -25,7 +25,7 @@ Let $d_i = c_i - \bar c$, so $\sum_i d_i = 0$. For any scores $b$ the sum $\sum_
 
 *The scores $a$.* By symmetry the ordered values are independent of the ranks. So $a(R_1) = E(\varphi(U_1) \mid R_1, \ldots, R_n)$, and this is the best approximation of $\varphi(U_1)$ by a function of the ranks. Let $\varepsilon > 0$ and let $\psi$ be continuous on $[0, 1]$ with $\int_0^1 (\varphi - \psi)^2 < \varepsilon$ (@thm:lsp-dense). With $V = \frac{R_1}{n + 1}$ we get $E D_1^2 \le E(\varphi(U_1) - \psi(V))^2 \le 2 \varepsilon + 2 E(\psi(U_1) - \psi(V))^2$. Given $R_1 = i$, the variable $U_1 = U_{(i)}$ has the mean $\frac{i}{n + 1}$ and a variance of at most $\frac{1}{4(n + 2)}$. Since $\psi$ is bounded and uniformly continuous, the last mean goes to $0$. This holds for every $\varepsilon$.
 
-*The scores $\varphi(\frac{i}{n+1})$.* If $\varphi$ is continuous on $[0, 1]$, take $\psi = \varphi$. Now let $\varphi$ be nondecreasing. For a function $g$ let $M_i(g)$ be its mean over the interval from $\frac{i - 1}{n + 1}$ to $\frac{i}{n + 1}$. Then $M_i(\varphi) \le \varphi(\frac{i}{n + 1}) \le M_{i+1}(\varphi)$ for $1 \le i \le n$. So it is enough that the scores $M_i(\varphi)$ and $M_{i+1}(\varphi)$ have $E D_1^2 \to 0$. For the continuous $\psi$ this holds as before. The change from $\psi$ to $\varphi$ costs little, because $\frac1n \sum_i M_i(\varphi - \psi)^2 \le \frac{n + 1}{n} \varepsilon$ over $1 \le i \le n + 1$.
+*The scores $\varphi(\frac{i}{n+1})$.* If $\varphi$ is continuous on $[0, 1]$, take $\psi = \varphi$. Now let $\varphi$ be nondecreasing; for a nonincreasing $\varphi$ use $-\varphi$. For a function $g$ let $M_i(g)$ be its mean over the interval from $\frac{i - 1}{n + 1}$ to $\frac{i}{n + 1}$. Then $M_i(\varphi) \le \varphi(\frac{i}{n + 1}) \le M_{i+1}(\varphi)$ for $1 \le i \le n$. So it is enough that the scores $M_i(\varphi)$ and $M_{i+1}(\varphi)$ have $E D_1^2 \to 0$. For the continuous $\psi$ this holds as before. The change from $\psi$ to $\varphi$ costs little, because $\frac1n \sum_i M_i(\varphi - \psi)^2 \le \frac{n + 1}{n} \varepsilon$ over $1 \le i \le n + 1$.
 
 *The limit.* Let $Y_i = (\varphi(U_i) - \bar\varphi)/\sigma_\varphi$. The variables $d_i Y_i/C_n$ are independent, and their variances have the sum $1$. Let $m_n = \max_i \lvert d_i \rvert / C_n$. Lindeberg's sum is at most $E \, Y_1^2 \mathbf{1}\{ m_n \lvert Y_1 \rvert > \varepsilon \}$. It goes to $0$ since $m_n \to 0$. So @thm:lind-lindeberg-feller applies.
 :::
@@ -44,7 +44,7 @@ Under two different laws the ranks lose their symmetry, but the projection still
 
 ::: proposition prop:dlth-wilcoxon-projection (The projection of Wilcoxon's statistic) {lean="none: not in Mathlib"}
 1. For any two laws
-$$ \hat\theta - \theta = \frac1n \sum_{j=1}^n \big( P^\circ(Y_j) - \theta \big) - \frac1m \sum_{i=1}^m \big( Q^\circ(X_i) - (1 - \theta) \big) + \rho_{mn} , $$ {#eq:dlth-wilcoxon}
+$$ \begin{aligned} \hat\theta - \theta &= \frac1n \sum_{j=1}^n \big( P^\circ(Y_j) - \theta \big) \\ &\quad - \frac1m \sum_{i=1}^m \big( Q^\circ(X_i) - (1 - \theta) \big) + \rho_{mn} , \end{aligned} $$ {#eq:dlth-wilcoxon}
 where $E \rho_{mn} = 0$ and $E \rho_{mn}^2 \le \frac{1}{4mn}$.
 2. Let $N = m + n \to \infty$ with $m/N \to \lambda \in (0, 1)$. Then
 $$ \sqrt N \, (\hat\theta - \theta) \Rightarrow N \Big( 0, \, \frac{\operatorname{Var} Q^\circ(X_1)}{\lambda} + \frac{\operatorname{Var} P^\circ(Y_1)}{1 - \lambda} \Big) . $$

@@ -56,7 +56,7 @@ This is the **Edgeworth expansion** with one term. We state it without a proof [
 For the exponential law $\gamma = 2$. The chance that the mean of $10$ values is at most the true mean is $0.54207$, by the gamma law. The normal law gives $0.5$, and @eq:dlth-edgeworth at $x = 0$ gives $0.5 + \frac{2 \cdot 0.39894}{6 \sqrt{10}} = 0.54205$.
 :::
 
-A studentized mean has a similar expansion with another polynomial, whose coefficients are moments. Its bootstrap law has the same expansion with the moments of the sample. So the term of the order $1/\sqrt n$ is right, up to an error of the order $1/n$. The [[bootstrap-t-interval|bootstrap-t interval]] uses this law. For smooth functions of means, with enough moments and Cramér's condition, the following is known [@hall1992; @dasgupta2008]. We state it without a proof.
+A studentized mean has a similar expansion with another polynomial, whose coefficients depend on moments. Its bootstrap law has the same expansion with the moments of the sample. So the term of the order $1/\sqrt n$ is right, up to an error of the order $1/n$. The [[bootstrap-t-interval|bootstrap-t interval]] uses this law. For smooth functions of means, with enough moments and Cramér's condition, the following is known [@hall1992]. We state it without a proof.
 
 - One-sided bounds have a coverage error of the order $1/n$ for the bootstrap-t method, and $1/\sqrt n$ for the percentile method and for the normal law.
 - Two-sided intervals with equal tails have an error of the order $1/n$ for all three.
