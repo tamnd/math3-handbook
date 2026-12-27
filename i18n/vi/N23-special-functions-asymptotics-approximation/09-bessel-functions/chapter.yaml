@@ -1,0 +1,9 @@
+title: "Các hàm Bessel"
+budget: 61
+concepts: [hankel-function, modified-bessel-function, spherical-bessel-function, fourier-bessel-series, mcmahon-expansion]
+figures: [n23-bsfn-drum, n23-bsfn-first, n23-bsfn-hankel, n23-bsfn-zeros, n23-bsfn-paths, n23-bsfn-modified, n23-bsfn-disc, n23-bsfn-star, n23-bsfn-regions]
+sources: [watson1922, andrewsaskeyroy1999, olver2026, hankel1869, mcmahon1894, filonovlevitinpolterovichsher2023, dimitrovlun2025, olver1974, mathlib2026]
+source: content/N23-special-functions-asymptotics-approximation/09-bessel-functions/chapter.yaml
+source_hash: "4e6fd70d"
+translator: agent
+reviewed_by: ""

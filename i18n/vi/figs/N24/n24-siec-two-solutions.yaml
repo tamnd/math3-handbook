@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-siec-two-solutions.py in Vietnamese.
+alt:
+  n24-siec-two-solutions: "Hai đường cong theo x từ -1 đến 1. Đường thứ nhất giảm từ các giá trị dương lớn ở đầu mút trái, qua giá trị 2 tại x = 0, đến 0 ở đầu mút phải. Đường thứ hai giảm từ các giá trị dương lớn ở đầu mút trái, qua giá trị 0 tại x = 0, đến các giá trị âm có môđun lớn ở đầu mút phải."

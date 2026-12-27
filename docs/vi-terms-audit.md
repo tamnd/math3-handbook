@@ -5454,6 +5454,8 @@ Words that need a choice:
 | true share (of the false results); marginal rate, tail rate, local rate; empirical null | tỉ phần thật; tỉ lệ biên, tỉ lệ ở đuôi, tỉ lệ địa phương; phân phối quy chiếu thực nghiệm |
 | simple selection rule; detection boundary; common factor | quy tắc chọn đơn giản; biên phát hiện; nhân tố chung |
 | e-value; online testing; knockoff method | giá trị e; kiểm định trực tuyến; phương pháp knockoff |
+| pooled variance; signed square root; compact support | phương sai gộp; căn bậc hai có dấu; giá compact |
+| shift (of a law); simulated sample; most powerful test | độ dịch chuyển; mẫu mô phỏng; kiểm định mạnh nhất |
 
 Terms that the plan homes, by chapter:
 
@@ -5762,6 +5764,8 @@ Words that need a choice:
 | dipole; quadrupole; Radau rule; step function | lưỡng cực; tứ cực; quy tắc Radau; hàm bậc thang |
 | choice of a diagonal sequence; square summable sequence; asymptotic form | cách chọn một dãy chéo; dãy bình phương khả tổng; dạng tiệm cận |
 | QR iteration, QL iteration; Mehler kernel; gap (of a support); resolution of the degree n | phép lặp QR, phép lặp QL; nhân Mehler; khe hở; độ phân giải của bậc $n$ |
+| overtone; mode (of a drum); nodal diameter | họa âm; dạng dao động; đường kính nút |
+| forward, backward recurrence; second of arc; eccentricity | truy hồi tiến, truy hồi lùi; giây cung; tâm sai |
 
 Terms that the plan homes, by chapter:
 
@@ -5881,6 +5885,9 @@ Words that need a choice:
 | upper left corner (of a matrix); the two neighboring diagonals; pivot | góc trên bên trái; hai đường chéo bên cạnh; phần tử trụ |
 | essential range (of a symbol); geometric mean; inner function; second difference | miền giá trị cốt yếu; trung bình nhân; hàm trong; sai phân cấp hai |
 | spontaneous magnetization (of the Ising model) | độ từ hóa tự phát |
+| wing flap; circulation; streamline; density (of a fluid) | cánh tà; lưu số; đường dòng; khối lượng riêng |
+| commutator; quasi-inverse; truncated integral | hoán tử; tựa nghịch đảo; tích phân cắt cụt |
+| crack (in a solid), crack opening; thin screen | vết nứt, độ mở của vết nứt; màn chắn mỏng |
 
 Terms that the plan homes, by chapter:
 
@@ -6697,6 +6704,9 @@ Words that need a choice:
 | tooth, comb (of infinitely many premises in a picture) | răng, cái lược |
 | value form; place of a code (in a tower) | dạng giá trị; chỗ |
 | repetition rule; name of a derivation; stuck | phép lặp; tên của phép suy dẫn; bị kẹt |
+| budget (of a sequence of codes); dominate (of functions); sum law | hạn mức; trội hơn; luật tổng |
+| slow-growing hierarchy; to diagonalize over a list | hệ thống phân cấp tăng chậm; lấy đường chéo của một danh sách |
+| false path | đường đi qua các công thức sai, in short "đường đi sai" |
 
 Terms that the plan homes, by chapter:
 
@@ -6841,6 +6851,12 @@ Words that need a choice:
 | logarithmic capacity | dung lượng lôgarit. Dung tích is the word of S7 for vessels |
 | sharp (constant) | tốt nhất: hằng số tốt nhất |
 | the planned volumes G15, G29 and N50 | các cuốn sách dự kiến G15, G29 và N50 |
+| bidisc; radii of a polydisc | song đĩa (bidisc at its first use); bộ bán kính |
+| slice; model domain; shear; iterate of a map | lát cắt; miền mẫu; phép trượt; ánh xạ lặp (giá trị lặp for the values) |
+| basis form; ∂̄-closed; zero of order m | dạng cơ sở; ∂̄-đóng; không điểm cấp m |
+| Cauchy's estimates; maximum principle | ước lượng Cauchy, as in N5; nguyên lý cực đại |
+| good polydisc; order of a germ; monodromy | đa đĩa tốt; cấp của mầm; đơn đạo |
+| convex polygonal line; truncated series; initial part | đường gấp khúc lồi; chuỗi cắt cụt; phần đầu |
 
 Terms that the plan homes, by chapter:
 

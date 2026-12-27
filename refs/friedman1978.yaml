@@ -1,0 +1,13 @@
+key: friedman1978
+type: incollection
+authors: [Harvey Friedman]
+title: Classically and intuitionistically provably recursive functions
+booktitle: Higher Set Theory
+series: Lecture Notes in Mathematics
+volume: 669
+publisher: Springer
+year: 1978
+pages: 21-27
+doi: 10.1007/BFb0103100
+open: false
+note: The translation that puts a formula in the place of falsity, with the conservation result for sentences of the form "for all, there is".

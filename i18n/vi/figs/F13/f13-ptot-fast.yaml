@@ -1,0 +1,5 @@
+# The labels of figs/F13/f13-ptot-fast.py in Vietnamese.
+'2 times': '2 lần'
+'8 times': '8 lần'
+alt:
+  f13-ptot-fast: "Hai hàng số có các mũi tên. Hàng trên có 1, 7 và 2047, hai mũi tên của hàng này là các lần áp dụng F 2. Hàng dưới có hai phần. Dưới mũi tên thứ nhất là 1, 3 và 7, với hai mũi tên của F 1. Dưới mũi tên thứ hai là 7, 15, 31, 63, 127, 255, 511, 1023 và 2047, với tám mũi tên của F 1. Các đường mảnh nối những số bằng nhau của hai hàng ở các đầu của mỗi phần."

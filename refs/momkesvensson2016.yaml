@@ -1,0 +1,12 @@
+key: momkesvensson2016
+type: article
+authors: [Tobias Mömke, Ola Svensson]
+title: "Removing and Adding Edges for the Traveling Salesman Problem"
+journal: "Journal of the ACM"
+volume: 63
+number: 1
+year: 2016
+pages: 1-28
+doi: 10.1145/2739008
+open: false
+note: "Tours in graphs with unit lengths by a tree and a matching whose edges are partly removed; the bound 4n/3 for cubic graphs without bridges is a special case."
