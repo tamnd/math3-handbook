@@ -5689,6 +5689,13 @@ Words that need a choice:
 | squarefree | không có ước chính phương, as in T1 |
 | zero-free region; free of poles | miền không chứa không điểm, as in T3; không chứa cực điểm |
 | jump (of a function); to put a function between two polynomials | bước nhảy; kẹp một hàm giữa hai đa thức |
+| dominant solution; recessive solution | nghiệm trội; nghiệm lặn |
+| Stokes line; Stokes multiplier; connection constant | đường Stokes; nhân tử Stokes; hằng số liên kết. The connection formula of Chapter 7 is công thức nối |
+| beyond all orders (of a scale) | nhỏ hơn mọi bậc của thang |
+| loop integral; opening (of a sector) | tích phân trên một vòng; độ mở |
+| unit disk with a cut; Riemann surface of the logarithm | đĩa đơn vị có vết cắt; mặt Riemann của lôgarit |
+| parabolic cylinder function; tangent function | hàm trụ parabol; hàm tang |
+| contraction; fixed point | phép co; điểm bất động, as in N2 |
 
 Terms that the plan homes, by chapter:
 
