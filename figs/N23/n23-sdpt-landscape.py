@@ -79,7 +79,7 @@ def landscape(c):
         c.path([(steep(b), s * b) for b in up if b <= 1.38], color="series2", width=1.6, arrow="->")
     c.point((0, 0), color="ink", r=2.0)
     for lev in (0.6, 0.8):
-        c.label((0, math.acos(math.exp(lev - 1))), str(lev), pos="center", size="scriptsize", halo=True)
+        c.label((-0.17, math.acos((lev - 0.17) * math.exp(0.17))), str(lev), pos="center", size="scriptsize", halo=True)
     for lev in (1.3, 1.7):
         c.label((solve(0, lev, 1), 0), str(lev), pos="center", size="scriptsize", halo=True)
     c.label((0, 0), "0", pos="left", size="footnotesize", gap=8)
