@@ -361,20 +361,31 @@ func TestLoopAgainstBlossom(t *testing.T) {
 
 // The table of Section 6.9 and the solution of the exercise with 40 points.
 func TestTables(t *testing.T) {
-	for _, n := range []int{10, 20, 30, 40, 50, 60} {
-		_, c := Points(n, 1)
-		rounds, p, err := Cheapest(Complete(n), c)
-		if err != nil {
-			t.Fatal(err)
-		}
-		for i, r := range rounds {
-			t.Log(n, i, r.Cost.RatString(), r.Cuts, Halves(r.X), p)
-		}
-		t.Log(blossomCost(t, Complete(n), c))
+	type run struct {
+		n           int
+		seed        uint64
+		first, last string
+		cuts        []int
+		halves      int
+		pivots      int
 	}
-	for seed := range uint64(12) {
-		_, c := Points(40, 10+seed)
-		rounds, p, err := Cheapest(Complete(40), c)
+	for _, w := range []run{
+		{10, 1, "1693", "1693", []int{0}, 0, 12},
+		{20, 1, "1814", "1814", []int{0}, 0, 20},
+		{30, 1, "1748", "1798", []int{2, 2, 0}, 6, 33},
+		{40, 1, "3891/2", "2060", []int{2, 2, 2, 2, 0}, 6, 53},
+		{60, 1, "4545/2", "2386", []int{4, 2, 2, 2, 0}, 12, 84},
+		{40, 10, "4203/2", "2238", []int{4, 2, 0}, 12, 51},
+		{40, 11, "3679/2", "2046", []int{4, 2, 2, 2, 0}, 12, 49},
+		{40, 12, "4433/2", "2254", []int{4, 0}, 12, 47},
+		{40, 13, "3947/2", "2029", []int{4, 1, 0}, 12, 51},
+		{40, 14, "1950", "1973", []int{2, 0}, 6, 44},
+		{40, 15, "4021/2", "2091", []int{2, 2, 2, 0}, 6, 54},
+		{40, 19, "2203", "2203", []int{0}, 0, 37},
+		{40, 20, "3657/2", "1945", []int{4, 3, 0}, 12, 55},
+	} {
+		_, c := Points(w.n, w.seed)
+		rounds, pivots, err := Cheapest(Complete(w.n), c)
 		if err != nil {
 			t.Fatal(err)
 		}
@@ -382,7 +393,14 @@ func TestTables(t *testing.T) {
 		for _, r := range rounds {
 			cuts = append(cuts, r.Cuts)
 		}
-		t.Log(10+seed, rounds[0].Cost.RatString(), rounds[len(rounds)-1].Cost.RatString(), cuts, Halves(rounds[0].X), p)
+		last := rounds[len(rounds)-1]
+		got := run{w.n, w.seed, rounds[0].Cost.RatString(), last.Cost.RatString(), cuts, Halves(rounds[0].X), pivots}
+		if !reflect.DeepEqual(got, w) || Halves(last.X) != 0 {
+			t.Error(got, w)
+		}
+		if last.Cost.Cmp(big.NewRat(blossomCost(t, Complete(w.n), c), 1)) != 0 {
+			t.Error("not the cost of Chapter 5", w.n, w.seed)
+		}
 	}
 }
 
@@ -408,11 +426,11 @@ func TestHexagon(t *testing.T) {
 			}
 		}
 	}
-	// The five sides of the roof at the corners.
+	// The five sides of the roof at the corners. All but the bottom have the unit 2.
 	for j, p := range corner {
 		z := 1 - max(p[0], -p[0])
-		if got := []int{z, 1 - p[0] - z, 1 + p[0] - z, 1 + z + p[1], 1 + z - p[1]}; !slices.Equal(got,
-			[]int{b[0][j], b[1][j], b[2][j], b[3][j], b[4][j]}) {
+		if got := []int{z, 1 + p[0] - z, 1 - p[0] - z, 1 + z + p[1], 1 + z - p[1]}; !slices.Equal(got,
+			[]int{b[0][j], 2 * b[1][j], 2 * b[2][j], 2 * b[3][j], 2 * b[4][j]}) {
 			t.Fatal(j, got)
 		}
 	}
