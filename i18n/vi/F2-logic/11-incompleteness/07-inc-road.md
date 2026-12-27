@@ -48,7 +48,7 @@ Các kết quả của chương này. Các hộp có viền nét đứt chỉ đ
 
 F5 định nghĩa các hàm tính được theo nhiều cách, bằng máy và bằng đệ quy, và chứng minh rằng các định nghĩa trùng nhau. Nó chứng minh rằng một tập quyết định được khi và chỉ khi cả tập đó và phần bù của nó đều liệt kê được, và rằng tập các chương trình dừng là liệt kê được nhưng không quyết định được. Nó chứng minh @prop:inc-representability bằng hàm $\beta$ của @sec:inc-beta.
 
-Trong các điều kiện suy dẫn được, F5 chứng minh D1. Nó giải thích ý tưởng của D2 và D3, còn chứng minh của chúng thì nó dẫn tới tài liệu [@hilbertbernays1939; @smith2013]. Theo kế hoạch, tập F13 Lý thuyết chứng minh sẽ chứng minh cả ba điều kiện cho số học đệ quy nguyên thủy, một lý thuyết yếu hơn $\mathsf{PA}$.
+Trong các điều kiện suy dẫn được, F5 chứng minh D1. Tập đó giải thích ý tưởng của D2 và D3, còn về chứng minh của chúng thì dẫn người đọc tới tài liệu [@hilbertbernays1939; @smith2013]. Theo kế hoạch, tập F13 Lý thuyết chứng minh sẽ chứng minh cả ba điều kiện cho số học đệ quy nguyên thủy, một lý thuyết yếu hơn $\mathsf{PA}$.
 
 F8 Lý thuyết mô hình quay lại các mô hình không chuẩn của $\mathsf{PA}$, nơi $\neg G_{\mathsf{PA}}$ đúng và phần tử chứng của $\mathrm{Prov}_{\mathsf{PA}}$ là một số không chuẩn. F13 Lý thuyết chứng minh đo sức mạnh của $\mathsf{PA}$ và chứng minh $\mathrm{Con}_{\mathsf{PA}}$ như đã mô tả ở trên.
 
