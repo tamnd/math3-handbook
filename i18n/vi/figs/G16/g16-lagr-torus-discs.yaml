@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-lagr-torus-discs.py in Vietnamese.
+'(a)~the plane of $z_1$': '(a)~mặt phẳng của $z_1$'
+'(b)~the plane of $z_2$': '(b)~mặt phẳng của $z_2$'
+alt:
+  g16-lagr-torus-discs: "Hai đĩa tô nền, và đĩa bên phải lớn hơn. Đĩa bên trái có số 1 và đĩa bên phải có số 2 ở gần tâm. Mỗi đường tròn biên có tám điểm được đánh dấu với một đoạn tiếp tuyến ngắn tại mỗi điểm, và một mũi tên chỉ chiều ngược chiều kim đồng hồ."

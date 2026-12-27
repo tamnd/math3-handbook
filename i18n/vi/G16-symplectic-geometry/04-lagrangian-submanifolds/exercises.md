@@ -38,7 +38,7 @@ Cho $C_1$ và $C_2$ là các đường tròn trên $S^2$ bao các chỏm có di�
 :::
 
 ::: exercise exr:lagr-antidiagonal {level=2}
-Trên $S^2 \times S^2$ lấy dạng $a\sigma \oplus b\sigma$ với $a, b > 0$. Với những $a$ và $b$ nào thì phản đường chéo $\{ (x, -x) \}$ là Lagrange? Với những $a$ và $b$ nào thì đường chéo là Lagrange? Trong các trường hợp mà bạn tìm được, hãy cho một phép đối hợp như trong @prop:lagr-involution.
+Trên $S^2 \times S^2$ lấy dạng $a\sigma \oplus b\sigma$ với $a, b > 0$. Với những $a$ và $b$ nào thì phản đường chéo $\{ (x, -x) \}$ là Lagrange? Với những giá trị nào thì đường chéo là Lagrange? Trong các trường hợp mà bạn tìm được, hãy cho một phép đối hợp như trong @prop:lagr-involution.
 :::
 
 ::: exercise exr:lagr-characteristics {level=2}
@@ -68,7 +68,7 @@ Với một đường cong nhúng $\gamma \subset \mathbb{C} \setminus \{ 0 \}$ 
 
 1. Giả sử $\gamma$ nằm trong một hình quạt có góc nhỏ hơn $\pi$. Chứng tỏ rằng $\Sigma_\gamma$ là một đa tạp con Lagrange, vi phôi với $\gamma \times S^1$.
 2. Cho một mặt Lagrange đóng được dìm có một điểm kép, và cho nó là $\mathbb{R}^2 \cup i\mathbb{R}^2$ ở gần điểm này trong các tọa độ chính tắc. Hãy loại bỏ điểm kép bằng một $\Sigma_\gamma$ thích hợp. Đặc trưng Euler thay đổi như thế nào?
-3. Đường cong $\gamma$ nào cho mặt cầu Whitney trong $\mathbb{C}^2$ không kể điểm kép của nó? Hãy thay đổi $\gamma$ ở gần $0$ để bạn được một mặt xuyến nhúng.
+3. Đường cong $\gamma$ nào cho mặt cầu Whitney trong $\mathbb{C}^2$ không kể điểm kép của nó? Hãy thay đổi $\gamma$ ở gần $0$ để được một mặt xuyến nhúng.
 :::
 
 ::: exercise exr:lagr-rotation-number {level=3}

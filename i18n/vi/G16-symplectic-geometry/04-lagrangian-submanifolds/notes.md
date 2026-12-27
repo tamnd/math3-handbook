@@ -12,7 +12,7 @@ Maslov tìm ra chỉ số của ông khi nghiên cứu các sóng ngắn. Năm 1
 
 ## Đi tiếp từ đây
 
-Chương 6 chia một đa tạp con đối đẳng hướng cho các hướng đặc trưng của nó. Chương 12 mô tả các ánh xạ ở xa ánh xạ đồng nhất bằng nhiều bước nhỏ, mỗi bước ở gần ánh xạ đồng nhất như trong @sec:lagr-near-identity. Chương đó chứng minh giả thuyết Arnold cho mặt xuyến, và nó cũng xét các ảnh của lát cắt không. G9 có lý thuyết giao mà ta đã dùng trong @sec:lagr-self-intersection. G36 có đồng điều Floer cho các đa tạp con Lagrange.
+Chương 6 lấy thương của một đa tạp con đối đẳng hướng theo các hướng đặc trưng của nó. Chương 12 mô tả các ánh xạ ở xa ánh xạ đồng nhất bằng nhiều bước nhỏ, mỗi bước ở gần ánh xạ đồng nhất như trong @sec:lagr-near-identity. Chương đó chứng minh giả thuyết Arnold cho mặt xuyến, và nó cũng xét các ảnh của lát cắt không. G9 có lý thuyết giao mà ta đã dùng trong @sec:lagr-self-intersection. G36 có đồng điều Floer cho các đa tạp con Lagrange.
 
 ## Sách khác
 

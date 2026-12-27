@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-lagr-graph.py in Vietnamese.
+'(a)~the graph of $\psi$ in $M \times M$': '(a)~đồ thị của $\psi$ trong $M \times M$'
+'(b)~the graph of $\alpha$ in $T^*M$': '(b)~đồ thị của $\alpha$ trong $T^*M$'
+alt:
+  g16-lagr-graph: "Bên trái là một hình vuông với đường chéo của nó từ góc dưới bên trái đến góc trên bên phải. Một đường cong màu xanh lam chạy gần đường chéo và cắt nó tại ba điểm được đánh dấu. Bên phải là một đường nằm ngang. Một đường cong màu xanh lam bắt đầu ở trên đường này, cắt nó tại ba điểm được đánh dấu và kết thúc ở dưới nó."
