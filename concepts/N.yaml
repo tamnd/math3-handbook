@@ -16212,3 +16212,103 @@
   home: N15/03-domains-of-holomorphy/08-dhol-polynomial
   prerequisites: [holomorphically-convex-hull]
   mathlib: none
+- id: plurisubharmonic-function
+  term:
+    en: plurisubharmonic function
+    vi: hàm đa điều hòa dưới
+  forms:
+    en: []
+    vi: []
+  home: N15/04-pseudoconvexity/04-plsh-functions
+  prerequisites: [subharmonic-function, holomorphic-function-several]
+  mathlib: none
+- id: levi-form
+  term:
+    en: Levi form
+    vi: dạng Levi
+  forms:
+    en: []
+    vi: []
+  home: N15/04-pseudoconvexity/04-plsh-functions
+  prerequisites: [plurisubharmonic-function, wirtinger-derivatives]
+  mathlib: none
+- id: hartogs-separate-analyticity
+  term:
+    en: Hartogs' theorem on separate analyticity
+    vi: định lý Hartogs về tính giải tích theo từng biến
+  forms:
+    en: []
+    vi: []
+  home: N15/04-pseudoconvexity/03-plsh-separate
+  prerequisites: [holomorphic-function-several, subharmonic-function]
+  mathlib: none
+- id: pseudoconvex-domain
+  term:
+    en: pseudoconvex domain
+    vi: miền giả lồi
+  forms:
+    en: []
+    vi: []
+  home: N15/04-pseudoconvexity/05-plsh-pseudoconvex
+  prerequisites: [plurisubharmonic-function, exhaustion-function]
+  mathlib: none
+- id: plurisubharmonic-hull
+  term:
+    en: plurisubharmonic hull
+    vi: bao đa điều hòa dưới
+  forms:
+    en: []
+    vi: []
+  home: N15/04-pseudoconvexity/05-plsh-pseudoconvex
+  prerequisites: [plurisubharmonic-function]
+  mathlib: none
+- id: continuity-principle-discs
+  term:
+    en: continuity principle for discs
+    vi: nguyên lý liên tục cho các đĩa
+  forms:
+    en: []
+    vi: []
+  home: N15/04-pseudoconvexity/05-plsh-pseudoconvex
+  prerequisites: [pseudoconvex-domain]
+  mathlib: none
+- id: defining-function-boundary
+  term:
+    en: defining function of a boundary
+    vi: hàm xác định của biên
+  forms:
+    en: [defining function of the boundary]
+    vi: []
+  home: N15/04-pseudoconvexity/07-plsh-levi
+  prerequisites: [boundary]
+  mathlib: none
+- id: strongly-pseudoconvex-domain
+  term:
+    en: strongly pseudoconvex domain
+    vi: miền giả lồi mạnh
+  forms:
+    en: []
+    vi: []
+  home: N15/04-pseudoconvexity/07-plsh-levi
+  prerequisites: [levi-form, defining-function-boundary]
+  mathlib: none
+- id: tube-domain
+  term:
+    en: tube domain
+    vi: miền ống
+  forms:
+    en: []
+    vi: []
+  home: N15/04-pseudoconvexity/08-plsh-tubes
+  prerequisites: [pseudoconvex-domain, convex-set]
+  mathlib: none
+- id: hartogs-domain-radius
+  term:
+    en: Hartogs domain of a function
+    vi: miền Hartogs của một hàm
+  forms:
+    en: [Hartogs domain of the function]
+    vi: []
+  home: N15/04-pseudoconvexity/08-plsh-tubes
+  prerequisites: [pseudoconvex-domain, reinhardt-domain]
+  mathlib: none

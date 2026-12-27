@@ -685,6 +685,8 @@ symbols:
         meaning: 'a continuous local martingale at the time t, as M_t'
       - scope: F13/04-gentzen
         meaning: 'the set of the numbers whose place in a well-founded order is below the ordinal \gamma, as M_\gamma'
+      - scope: N15/04-pseudoconvexity
+        meaning: 'the mean of a function v over the circle with center a and radius r, as M_v(a, r)'
   - latex: 'C_{.}'
     meaning: the cofactor (-1)^{i+j} M_{ij} of a square matrix
     concept: cofactor
@@ -3854,6 +3856,9 @@ symbols:
         meaning: 'the theory of the limit of a Fraisse class \mathcal{K}, as T_{\mathcal{K}}'
       - scope: N15/02-hartogs-extension
         meaning: 'the torus with the center 0 and the radii \rho_j > 0, as T_\rho'
+      - scope: N15/04-pseudoconvexity
+        meaning: 'the tube domain over \omega \subseteq \mathbb{R}^n, as T_\omega'
+        concept: tube-domain
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -4387,6 +4392,8 @@ symbols:
         meaning: 'the density of the normal law with the mean 0 and the variance N, as \varphi_N'
       - scope: N15/01-holomorphic-functions
         meaning: 'the automorphism of the unit ball that exchanges a and 0, as \varphi_a'
+      - scope: N15/04-pseudoconvexity
+        meaning: 'a disc of a continuous family of discs, as \varphi_t'
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -5469,6 +5476,8 @@ symbols:
         meaning: 'the source of a box f of a monoidal signature, a word, as s(f)'
       - scope: N23/04-tauberian-theorems
         meaning: 'the partial sum of \sum a_n over all n at most t, as s(t); with an index, s_n is the partial sum up to n'
+      - scope: N15/04-pseudoconvexity
+        meaning: 'the signed distance to the boundary, as s(z)'
   # D11 Olympiad Combinatorics, Chapter 10
   - latex: 'B'
     meaning: the number of lattice points on the boundary of a lattice polygon
@@ -6861,6 +6870,10 @@ symbols:
     meaning: the ideal of the leading coefficients of the polynomials of degree d in an ideal I of R[x], with 0, as L_d(I)
     concept: hilbert-basis-theorem
     volume: A4
+    local:
+      - scope: N15/04-pseudoconvexity
+        meaning: 'the Levi form of a function v at the point z and the vector w, as L_v(z; w)'
+        concept: levi-form
   # A4 Rings, Chapter 8
   - latex: '\operatorname{Hom}_{.}(., .)'
     meaning: the module of the homomorphisms of R-modules from M to N, as Hom_R(M, N)
@@ -8319,6 +8332,8 @@ symbols:
         meaning: 'the curvature of the closed curve \Gamma'
       - scope: N24/07-singular-equations
         meaning: 'a constant of the elastic material around a crack'
+      - scope: N15/04-pseudoconvexity
+        meaning: 'the mollifier'
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -8390,6 +8405,8 @@ symbols:
         meaning: the action rho_l of the absolute Galois group of Q on the Tate module, by 2 by 2 matrices over Z_l
       - scope: F14
         meaning: 'the right unit map of a monoidal category, from $A \otimes I$ to $A$'
+      - scope: N15/04-pseudoconvexity
+        meaning: 'the derivative \partial_j \rho of a defining function, as \rho_j'
   - latex: 'SO(.)'
     meaning: the special orthogonal group of n \times n matrices, as SO(2)
     concept: special-orthogonal-group
@@ -10730,6 +10747,9 @@ symbols:
         meaning: 'the least complete, logarithmically convex Reinhardt domain that contains \Omega, as \hat\Omega'
       - scope: N15/03-domains-of-holomorphy
         meaning: 'the holomorphically convex hull of a compact set K in \Omega, as \hat K_\Omega, and the polynomial hull of K, as \hat K'
+      - scope: N15/04-pseudoconvexity
+        meaning: 'the plurisubharmonic hull of a compact set K in \Omega, as \hat K_\Omega^{\mathrm{psh}}'
+        concept: plurisubharmonic-hull
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega
@@ -12168,6 +12188,9 @@ symbols:
         meaning: 'the coaction of a right comodule V over a coalgebra C, a linear map from V to V \otimes C'
       - scope: N24/03-hilbert-schmidt-kernels
         meaning: 'the largest eigenvalue of an integral operator with a positive kernel'
+      - scope: N15/04-pseudoconvexity
+        meaning: 'a defining function of the boundary'
+        concept: defining-function-boundary
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -12994,6 +13017,8 @@ symbols:
         meaning: the largest weight for which equal supports mean multiples, as v_0
       - scope: D7/08-linear-algebra-method
         meaning: the incidence vector v_S of a set S, with an entry 1 for each element of S and an entry 0 for the others
+      - scope: N15/04-pseudoconvexity
+        meaning: 'a mollified function v_\varepsilon, and with two indices the second derivative v_{j \bar k} = \partial_j \bar\partial_k v'
   # D4 Probabilistic Method, Chapter 12
   - latex: 'p_c(.)'
     meaning: the critical probability of an up-set F, the p with mu_p(F) = 1/2, as p_c(F)
@@ -17920,6 +17945,9 @@ symbols:
     meaning: 'the value d_{v, w}(X) of a string diagram d from the bracketed word v to the bracketed word w, for an assignment X'
     concept: string-diagram
     volume: F14
+    local:
+      - scope: N15/04-pseudoconvexity
+        meaning: 'the distance from z to the complement of \Omega, as d_\Omega(z)'
   - latex: '\sim_R'
     meaning: 'the relation between two string diagrams that differ by interchange moves and by the equations in a set R'
     concept: interchange-move
@@ -19918,4 +19946,13 @@ symbols:
   - latex: 'A_\delta'
     meaning: 'the part of an analytic set over the points at which the discriminant \delta is not 0'
     concept: local-parametrization-theorem
+    volume: N15
+  # N15 Several Complex Variables, Chapter 4
+  - latex: '\operatorname{PSH}(.)'
+    meaning: 'the plurisubharmonic functions on an open set, as \operatorname{PSH}(\Omega)'
+    concept: plurisubharmonic-function
+    volume: N15
+  - latex: 'G_v'
+    meaning: 'the Hartogs domain of a function v on G'
+    concept: hartogs-domain-radius
     volume: N15
