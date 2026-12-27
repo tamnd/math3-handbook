@@ -8,6 +8,9 @@ The QR algorithm for a symmetric matrix starts by reducing the matrix to tridiag
 A square matrix $B$ is **upper bidiagonal** if $b_{ij} = 0$ unless $j = i$ or $j = i + 1$. We write $d_i = b_{ii}$ for the diagonal and $f_i = b_{i, i + 1}$ for the superdiagonal. The matrix is unreduced if every $f_i$ is nonzero.
 :::
 
+::: lean def:svdc-bidiagonal
+:::
+
 A [[bidiagonal-matrix|bidiagonal matrix]] of order $n$ has $2n - 1$ numbers that may be nonzero, and its SVD has $n$ singular values. If some $f_i = 0$, then $B$ is block diagonal with two bidiagonal blocks, and the SVD splits into two smaller ones.
 
 ## Reflections from both sides

@@ -1,0 +1,3 @@
+# The alt text of figs/C9/c9-zkpf-coloring.py in Vietnamese.
+alt:
+  c9-zkpf-coloring: "Hai hình vẽ của đồ thị Petersen, gồm một chu trình năm đỉnh ở ngoài và một ngôi sao năm cánh ở trong. Hình bên trái: mỗi đỉnh cho thấy màu của nó, 1, 2 hoặc 3, và tên của nó, một cặp chữ số. Hình bên phải: mỗi đỉnh là một hộp đóng màu xám, trừ hai đầu của cạnh từ 12 tới 35, cạnh này được vẽ bằng nét đậm; hai hộp ở hai đầu này mở và cho thấy các màu đã đổi tên 2 và 1."

@@ -84,7 +84,7 @@ You can read the book in order. Chapters 1, 2, 3, 5, 7 and 8 are the core, and m
 - To the milestone: Chapters 1, 2, 3, 5 and 6.
 - To the kernel of Lean: the core, then Chapters 9, 10 and 12.
 - To univalence: the core, then Chapters 9, 10 and 11.
-- To F13 Proof Theory: Chapters 1 to 6, then 9, 10 and 13.
+- To F13 Proof Theory: Chapters 1 to 6 and Section 8.1 on System T, then Chapters 9, 10 and 13.
 - For programmers: the core, then Chapter 9.
 - A course of one semester: Chapters 1 to 3, 5, 7 to 10 and 12.
 

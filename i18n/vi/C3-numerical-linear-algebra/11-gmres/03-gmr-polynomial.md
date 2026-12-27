@@ -1,7 +1,7 @@
 ---
 title: GMRES như một bài toán xấp xỉ bằng đa thức
 source: content/C3-numerical-linear-algebra/11-gmres/03-gmr-polynomial.md
-source_hash: "ffe15b5b"
+source_hash: "608e1776"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Mỗi vectơ của $\mathcal{K}_k(A, r_0)$ có dạng $q(A) r_0$ với một đa
 
 ::: definition def:gmr-residual-polynomial (Đa thức phần dư)
 Cho $\mathcal{P}_k^0$ là tập các đa thức thực $p$ bậc không quá $k$ với $p(0) = 1$. **Đa thức phần dư** của bước $k$ của GMRES là $p_k \in \mathcal{P}_k^0$ với $r_k = p_k(A) r_0$.
+:::
+
+::: lean def:gmr-residual-polynomial
 :::
 
 Vậy GMRES giải một bài toán xấp xỉ,
@@ -22,6 +25,9 @@ Các chuẩn phần dư của GMRES không tăng. Nếu $d$ là bậc của đa 
 
 ::: proof
 $\mathcal{P}_{k - 1}^0 \subseteq \mathcal{P}_k^0$, nên cực tiểu trong @eq:gmr-minpoly không tăng theo $k$. Cho $\mu$ là đa thức monic bậc $d$ với $\mu(A) r_0 = 0$. Nếu $\mu(0) = 0$ thì $\mu(z) = z \nu(z)$, và $A \nu(A) r_0 = 0$ cho $\nu(A) r_0 = 0$ với $\deg \nu < d$, mâu thuẫn với cách chọn $d$. Vậy $p = \mu / \mu(0)$ nằm trong $\mathcal{P}_d^0$ và $p(A) r_0 = 0$.
+:::
+
+::: lean prop:gmr-finite
 :::
 
 ## Các cận bằng trị riêng

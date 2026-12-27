@@ -12,6 +12,9 @@ Row exchanges without the matching column exchanges destroy the symmetry. A symm
 An **LDLᵀ factorization** of a symmetric matrix $A$ is $P A P^{\mathsf T} = L D L^{\mathsf T}$, where $P$ is a permutation matrix, $L$ is unit lower triangular, and $D$ is symmetric and block diagonal with blocks of order 1 or 2. When $D$ has a block of order 2 in rows $k$ and $k + 1$, the entry $l_{k + 1, k}$ of $L$ is 0.
 :::
 
+::: lean def:luc-ldlt
+:::
+
 When all the blocks have order 1 and $P = I$, this is the factorization $A = L D L^{\mathsf T}$ of A1 (@eq:ldlt) with a diagonal $D$.
 
 ::: proposition prop:luc-ldlt-exists (LDLᵀ without pivoting) {lean="none: Mathlib has the LDL decomposition only for positive definite matrices, and the case of invertible leading blocks needs elimination without pivoting"}
@@ -40,6 +43,9 @@ At step $k$ of the LDLᵀ factorization of a symmetric matrix, let $\lambda$ be 
 2. else the pivot $a_{kk}$ of order 1 if $\lvert a_{kk} \rvert \sigma \ge \alpha \lambda^{2}$;
 3. else the pivot $a_{rr}$ of order 1, after the symmetric exchange of $k$ and $r$, if $\lvert a_{rr} \rvert \ge \alpha \sigma$;
 4. else the pivot $\begin{pmatrix} a_{kk} & a_{rk} \\ a_{rk} & a_{rr} \end{pmatrix}$ of order 2, after the symmetric exchange of $k + 1$ and $r$.
+:::
+
+::: lean def:luc-bunch-kaufman
 :::
 
 The function `BunchKaufman` makes this choice and then eliminates one or two columns.

@@ -1,7 +1,7 @@
 ---
 title: Giả phổ
 source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/06-ept-pseudospectra.md
-source_hash: "04b8bd72"
+source_hash: "bd3b0e37"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Ma trận $(z I - A)^{-1}$ là giải thức của $A$ tại $z$. Tại các tr�
 
 ::: definition def:ept-pseudospectrum (Giả phổ)
 Cho $\varepsilon > 0$. **Giả phổ** $\Lambda_\varepsilon(A)$, hay $\varepsilon$-giả phổ, là tập các $z \in \mathbb{C}$ với $\lVert (z I - A)^{-1} \rVert > 1 / \varepsilon$.
+:::
+
+::: lean def:ept-pseudospectrum
 :::
 
 ::: theorem thm:ept-pseudospectra (Ba định nghĩa tương đương) {lean="none: tập thứ hai cần giá trị kỳ dị nhỏ nhất của zI - A và tập thứ ba cần chuẩn 2 của nhiễu loạn, và Mathlib không có giá trị kỳ dị được sắp thứ tự"}

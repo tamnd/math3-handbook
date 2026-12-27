@@ -1,0 +1,4 @@
+# The labels of figs/C9/c9-eccp-joux.py in Vietnamese.
+'$\text{all three} = \hat{e}(P, P)^{165} = 130 + 960i$': '$\text{cả ba} = \hat{e}(P, P)^{165} = 130 + 960i$'
+alt:
+  c9-eccp-joux: "Ba bên A, B và C ở ba đỉnh của một tam giác. Bên A có số bí mật 3 và gửi 3P = (672, 683) cho hai bên kia. Bên B có số bí mật 5 và gửi 5P = (969, 555). Bên C có số bí mật 11 và gửi 11P = (824, 157). Cạnh tên mỗi bên có ghi cặp ghép mà bên đó tính, và cả ba bên đều được 130 + 960i."

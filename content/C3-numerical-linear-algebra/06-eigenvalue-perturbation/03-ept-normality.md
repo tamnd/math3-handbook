@@ -26,6 +26,9 @@ By Schur's theorem (@thm:spec-schur) every $A$ has a factorization $A = Q (D + N
 The **departure from normality** of $A$ is $\operatorname{dep}(A) = \lVert N \rVert_F$, where $A = Q (D + N) Q^{*}$ is a Schur form.
 :::
 
+::: lean def:ept-departure
+:::
+
 The Frobenius norm is unitarily invariant, and $D$ and $N$ have their nonzero entries in different places, so $\lVert A \rVert_F^{2} = \lVert D \rVert_F^{2} + \lVert N \rVert_F^{2}$. Hence
 $$ \operatorname{dep}(A)^{2} = \lVert A \rVert_F^{2} - \sum_{i = 1}^{n} \lvert \lambda_i \rvert^{2} , $$ {#eq:ept-dep}
 which does not depend on the Schur form. For the rows $(1, c)$ and $(0, 2)$ it gives $\lvert c \rvert$, and for $J_n$ it gives $\sqrt{n - 1}$.

@@ -79,7 +79,7 @@ On the right, $572^2 = 327184 \equiv 944$, $944^2 = 891136 \equiv 93$, and $572^
 ::: solution exr:dsig-lamport-two
 1. For $i \notin D$ both signatures hold $x_{i, m_i}$. For $i \in D$ the first holds $x_{i, m_i}$ and the second $x_{i, m'_i}$, the two values of column $i$. So for every $m''$ that agrees with $m$ outside $D$, the value $x_{i, m''_i}$ is known for every $i$, and $(x_{1, m''_1}, \ldots, x_{\ell, m''_\ell})$ is a valid signature on $m''$. There are $2^{|D|}$ such messages, and $2^{|D|} - 2$ of them differ from $m$ and $m'$.
 
-2. If $|D| \ge 2$, then $2^{|D|} - 2 \ge 2$, and each of these messages is a forgery, since it was not a query. If $|D| = 1$, the only messages of this form are $m$ and $m'$. The pairs of values then open no third message.
+2. If $|D| \ge 2$, then $2^{|D|} - 2 \ge 2$, and each of these messages, with its signature, is a forgery, since the message was not a query. If $|D| = 1$, the only messages of this form are $m$ and $m'$. The pairs of values then open no third message.
 
 3. Ask for the signatures on $0^\ell$ and $1^\ell$. They differ in all $\ell$ places, so the adversary knows the whole secret key. It outputs the signature on $1 0^{\ell - 1}$, which is neither query when $\ell \ge 2$.
 

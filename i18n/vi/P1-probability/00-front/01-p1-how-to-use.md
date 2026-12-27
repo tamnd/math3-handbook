@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/P1-probability/00-front/01-p1-how-to-use.md
-source_hash: "25eb45ad"
+source_hash: "a9f04ee9"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng đến.
 4. Các mục. Mỗi mục đưa ra các định nghĩa, các định lý với chứng minh đầy đủ, và các ví dụ giải sẵn với số liệu. Một định lý mà cuốn sách phát biểu không chứng minh thì nói rõ điều đó, và ghi tên cuốn sách chứng minh nó. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc, chẳng hạn đọc một mật độ như một xác suất.
 5. Thuật toán. Mười hai thuật toán được viết bằng mã giả, từ cây kim của Buffon ở Chương 1 đến bộ sinh RANDU ở Chương 13. Các chương trình nằm trong thư mục `examples/P1` của mã nguồn cuốn sách, trong mô-đun `github.com/tamnd/math3-handbook/examples`. Có mười bốn gói, một gói cho mỗi chương và hai gói cho Chương 13, từ `buffon` đến `randu`. Mỗi gói có các bài kiểm thử so các mô phỏng của nó với các giá trị chính xác hoặc với các cận của các định lý. Các mô phỏng dùng một hạt giống cố định, nên mỗi lần chạy in ra cùng các con số. Các chương trình chỉ dùng thư viện chuẩn của Go.
-6. Các khung có tên “Trong Lean”. Nhiều định lý của cuốn sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh, và 77 trong 91 mục có một khung như vậy. Thư viện của Lean phát biểu xác suất bằng ngôn ngữ của lý thuyết độ đo, nên các định lý của nó đúng cho mọi biến ngẫu nhiên. Khung ghi tên của định lý trong Lean và phát biểu của nó. Bạn có thể bỏ qua các khung này. Cuốn F1, Chương 12 dạy cách đọc chúng.
+6. Các khung có tên “Trong Lean”. Nhiều định lý của cuốn sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh, và phần lớn các mục có một khung như vậy. Thư viện của Lean phát biểu xác suất bằng ngôn ngữ của lý thuyết độ đo, nên các định lý của nó đúng cho mọi biến ngẫu nhiên. Khung ghi tên của định lý trong Lean và phát biểu của nó. Bạn có thể bỏ qua các khung này. Cuốn F1, Chương 12 dạy cách đọc chúng.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng và các sách khác.
 9. Một bản tóm tắt, với một bảng các ký hiệu của chương và mục nơi mỗi ký hiệu được định nghĩa.
