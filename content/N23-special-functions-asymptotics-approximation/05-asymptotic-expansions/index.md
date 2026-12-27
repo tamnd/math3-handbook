@@ -7,7 +7,7 @@ $$ S(x) = \int_0^\infty \frac{e^{-t}}{1 + xt} \, dt $$
 has the value $0.91563$ there. @fig:asxp-euler shows the function $S$ and four partial sums. Each partial sum is good near 0, and it is bad further away. A larger number of terms is better only on a shorter interval.
 
 ::: figure fig:asxp-euler {fig=n23-asxp-euler width=0.85}
-The function $S(x)$ on $[0, 0.5]$ (thick), and the sums of the first 2, 3, 6 and 9 terms of its series $1 - x + 2x^2 - 6x^3 + \cdots$. A dashed vertical line marks $x = 0.1$. The sums with 6 and 9 terms leave the picture at $x = 0.41$ and $x = 0.32$.
+The function $S(x)$ on $[0, 0.5]$ (thick), and the sums of the first 2, 3, 6 and 9 terms of its series $1 - x + 2x^2 - 6x^3 + \cdots$. A dashed vertical line marks $x = 0.1$. The sums with 6 and 9 terms leave the picture at $x = 0.35$ and $x = 0.25$.
 :::
 
 A series of this kind is an asymptotic expansion. It says how a function behaves near a point, or near infinity, and it does not claim that its terms have a sum. This chapter gives the notion its exact meaning, and says which operations of algebra and calculus are allowed. Every sequence of numbers is the sequence of coefficients of such an expansion, no matter how fast it grows.
