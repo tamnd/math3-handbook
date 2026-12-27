@@ -5434,6 +5434,9 @@ Words that need a choice:
 | highest point (of a criterion); zero (of a function); solution (of an equation) | điểm cao nhất; không điểm; nghiệm |
 | clipped; iteratively reweighted least squares; check function | bị cắt; bình phương tối thiểu có trọng số lặp; hàm kiểm tra, with the English at the first use of the last two |
 | heavy tails; price of protection; block | đuôi nặng; chi phí của sự bảo vệ; khối, for the median of means |
+| function that gives the rank scores; near maximizer; slope function | hàm tạo điểm số; điểm gần cực đại; hàm hệ số góc |
+| drop (of a statistic from one model to another); null space; divisor | mức giảm; không gian null; số chia |
+| coverage error; equal tails; Cramér's condition | sai số phủ; hai đuôi bằng nhau; điều kiện Cramér |
 
 Terms that the plan homes, by chapter:
 

@@ -1,0 +1,11 @@
+key: openai2026av
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "The Unique Games Theorem"
+series: "Preprint of September 23, 2026"
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/The-Unique-Games-Theorem-September-23-2026/paper.pdf
+open: true
+note: "Claims a proof of the unique games conjecture by a reduction from 3SAT. Not refereed."
