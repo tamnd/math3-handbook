@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N15-several-complex-variables/00-front/01-n15-how-to-use.md
-source_hash: "a51b68ac"
+source_hash: "9b6d0d27"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,14 +19,14 @@ Hãy thử cận này trên mặt phẳng với $f = 1$ và $\varphi = \lvert z 
 Định lý Hörmander, cùng với lời giải của bài toán Levi, là cột mốc của cuốn sách. @fig:n15-chapter-graph cho thấy con đường tới đó và những gì theo sau.
 
 ::: figure fig:n15-chapter-graph {fig=n15-front-chapter-graph width=0.95}
-Mười hai chương của cuốn sách này, với tên ngắn, trong các khung của bốn phần. Các Chương 1 đến 6, được tô nền, dẫn đến cột mốc. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng có thể dùng các chương mà từ đó có một đường đi theo các mũi tên tới nó. Hình chỉ vẽ những mũi tên không thể thay bằng một đường đi khác theo các mũi tên. Thường thì chỉ cần vài mục của chương trước. Chẳng hạn, trong Chương 12, chỉ Mục 12.7 và 12.8 cần đến Chương 7 đến 9.
+Mười hai chương của cuốn sách này, với tên ngắn, trong các khung của bốn phần. Các Chương 1 đến 6, được tô nền, dẫn đến cột mốc. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng có thể dùng các chương mà từ đó có một đường đi theo các mũi tên tới nó. Hình chỉ vẽ những mũi tên không thể thay bằng một đường đi khác theo các mũi tên. Thường thì chỉ cần vài mục của chương trước. Chẳng hạn, trong Chương 12, chỉ Mục 12.7 và 12.8 cần đến Chương 6 đến 9.
 :::
 
 ## Vì sao nên đọc
 
 Ở gần mỗi điểm, một đa tạp phức trông giống một mảnh của $\mathbb{C}^n$. Vì vậy các hàm của cuốn sách này là các hàm địa phương của hình học phức. Các bó của Phần III lúc đầu được nghiên cứu cho các hàm này, và hình học đại số đã tiếp nhận ngôn ngữ này.
 
-Phương pháp này cũng có ích cho những câu hỏi khác. Cũng ước lượng ấy cho ta hằng số tốt nhất trong một định lý thác triển, và hằng số này chứng minh một giả thuyết năm 1972 về các miền phẳng. Ước lượng còn chỉ ra rằng những điểm xấu nhất của một trọng kỳ dị là các không điểm chung của những hàm chỉnh hình. Một định lý về tích phân của các hàm lõm loga được suy ra từ mục cuối cùng.
+Phương pháp này cũng có ích cho những câu hỏi khác. Cũng ước lượng ấy cho ta hằng số tốt nhất trong một định lý thác triển, và hằng số này chứng minh một giả thuyết năm 1972 về các miền phẳng. Ước lượng còn chỉ ra rằng những điểm xấu nhất của một trọng kỳ dị là các không điểm chung của những hàm chỉnh hình. Một bài tập suy ra từ định lý thác triển một kết quả về tích phân của các hàm lõm loga.
 
 Cuốn sách cũng có một lời cảnh báo cho lý thuyết phương trình vi phân. Trên mặt cầu trong $\mathbb{C}^2$ có một phương trình tuyến tính cấp một với các hệ số trơn. Với một số vế phải trơn, phương trình này không có nghiệm ở gần một điểm cho trước. Chương 11 chứng minh điều này cho mặt cầu bỏ đi một điểm, trong các tọa độ đưa điểm này ra vô cực.
 
@@ -51,11 +51,11 @@ Cuốn sách dành cho học viên cao học, và cho người lớn tự học.
 
 Bạn cần những phần sau của các cuốn sách trước.
 
-- Từ N5 Giải tích phức: Mục 1.6 về các đạo hàm $\frac{\partial}{\partial z}$ và $\frac{\partial}{\partial \bar z}$, Mục 3.5 về công thức Green, và Chương 4 về công thức Cauchy cùng các hệ quả. Bạn cũng cần Mục 5.1 và 5.3 về chuỗi Laurent và điểm kỳ dị, và Chương 7 về nguyên lý acgumen. Từ các chương sau, bạn cần Mục 8.1 đến 8.4 và 8.6 về hàm điều hòa, Mục 9.5 về bổ đề Schwarz và Mục 10.2 về định lý Montel.
-- Từ N7 Giải tích hàm: Mục 2.3 và 2.4 về phép chiếu và định lý Riesz, Mục 5.5 về toán tử đóng, Mục 7.2 và 7.5 về giới hạn yếu. Bạn cũng cần Mục 12.3, 12.5 và 12.6 về không gian Fréchet và phân bố.
-- Từ G4 Đa tạp: Mục 4.1, 4.2 và 4.4 về hàm cắt, phân hoạch đơn vị và định lý Sard. Bạn cũng cần Mục 8.2, 8.4, 8.6 và 9.5 về dạng vi phân và định lý Stokes.
-- Từ A7 Đại số giao hoán: Mục 1.7 và 7.4 về số chiều, Mục 2.8 và 8.7 về vành địa phương, Mục 5.2 và 5.4 về mở rộng nguyên, và Mục 9.6 về định lý số chiều. Bạn cũng cần Mục 4.3 về iđêan nguyên tố tối tiểu, và Mục 11.2 và 11.3 về vành địa phương chính quy.
-- Từ A10 Đại số đồng điều: Mục 2.7 về đối giới hạn lọc, Mục 3.7, 5.2 và 5.6 về giải thức tự do, và Mục 4.4 đến 4.8 về đối đồng điều của bó. Mục 10.7 nói về các phủ mở. Các định nghĩa của bó và của thớ của bó nằm trong F6, Mục 12.3 đến 12.7.
+- Từ N5 Giải tích phức: Mục 1.6 về các đạo hàm $\frac{\partial}{\partial z}$ và $\frac{\partial}{\partial \bar z}$, Mục 3.5 về công thức Green, và Chương 4 về công thức Cauchy cùng các hệ quả. Bạn cũng cần Mục 5.1 và 5.3 về chuỗi Laurent và điểm kỳ dị, và Chương 7 về nguyên lý acgumen. Từ các chương sau, bạn cần Mục 8.1 đến 8.6 về hàm điều hòa, Mục 9.5 về bổ đề Schwarz và Mục 10.2 về định lý Montel. Một số chứng minh hoặc ví dụ riêng lẻ dùng Mục 10.4 về định lý ánh xạ Riemann, Mục 11.1 về tích vô hạn, Mục 12.2 về thác triển dọc theo đường và Mục 12.5 về tích phân beta.
+- Từ N7 Giải tích hàm: Mục 2.3 đến 2.5 về phép chiếu, định lý Riesz và cơ sở trực chuẩn, và Mục 4.6 về tách các tập lồi. Bạn cũng cần Mục 5.5 về toán tử đóng, Mục 7.2, 7.3 và 7.5 về giới hạn yếu, và Mục 12.3 đến 12.7 về không gian Fréchet và phân bố.
+- Từ G4 Đa tạp: Mục 2.3 về đạo hàm tại một điểm, Mục 3.4 về đa tạp con, và Mục 4.1 đến 4.4 về hàm cắt, phân hoạch đơn vị và định lý Sard. Bạn cũng cần Mục 8.4, 8.6 và 9.5 về dạng vi phân và định lý Stokes, và Mục 10.2 về công thức đồng luân. Về các dạng trên $\mathbb{R}^n$, hãy xem N2, Mục 16.3 đến 16.5.
+- Từ A7 Đại số giao hoán: Mục 1.7 và 7.4 về số chiều, Mục 2.8 và 8.7 về vành địa phương, Mục 4.3 về iđêan nguyên tố tối tiểu và Mục 5.2 đến 5.4 về mở rộng nguyên. Bạn cũng cần Mục 9.6 về định lý số chiều, và Mục 11.2, 11.3 và 11.6 về vành địa phương chính quy.
+- Từ A10 Đại số đồng điều: Mục 1.3 về bổ đề năm, Mục 2.7 về đối giới hạn lọc, và Mục 5.2 và 5.6 về Tor và phức Koszul. Bạn cũng cần Mục 4.4 đến 4.8 về giới hạn dẫn xuất và đối đồng điều của bó, và Mục 10.7 về các phủ mở. Các định nghĩa của bó và của thớ của bó nằm trong F6, Mục 12.3 đến 12.7.
 
 Chỉ có Chương 7 đến 10 và Mục 12.7, 12.8 cần A7 và A10. Nếu bạn muốn học tới cột mốc, nhân Bergman hoặc định lý thác triển của Chương 12, bạn có thể bắt đầu mà không cần hai cuốn này.
 
@@ -126,9 +126,9 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Thác triển không dùng ước lượng: Mục 1.2 đến 1.8, 2.2 đến 2.7, 2.9, 4.2 và 4.3.
 - Bài toán Levi và các bài toán Cousin: Mục 1.2 đến 1.7, 2.2, 2.4, 2.8, 2.9, 3.2 đến 3.6, 3.8, 4.2 và 4.4 đến 4.8. Sau đó hãy đọc Mục 5.2, 5.4 đến 5.7, 5.9 và 6.2 đến 6.7.
 - Tập giải tích và định lý Chow: Mục 1.2 đến 1.6, 2.2, 2.7, 7.2 đến 7.8 và 8.2 đến 8.8.
-- Các định lý A và B: Mục 1.2 đến 1.7, 2.2 đến 2.4, 2.7, 2.8 và 3.2 đến 3.5. Tiếp theo là Mục 4.2, 4.4 đến 4.6, 5.2 và 5.4 đến 5.9. Sau đó hãy đọc Mục 7.2 đến 7.8, 8.2, 8.4 đến 8.8, 9.2 đến 9.7 và 10.2 đến 10.8.
+- Các định lý A và B: Mục 1.2 đến 1.7, 2.2 đến 2.4, 2.7, 2.8 và 3.2 đến 3.5. Tiếp theo là Mục 4.2, 4.4 đến 4.6, 5.2 và 5.4 đến 5.9. Sau đó hãy đọc Mục 7.2 đến 7.8, 8.2, 8.4 đến 8.6, 9.2 đến 9.6 và 10.2 đến 10.8.
 - Nhân Bergman: Mục 1.2 đến 1.7, 2.2 đến 2.4, 2.8, 3.2 đến 3.5, 4.2 và 4.4 đến 4.7. Sau đó hãy đọc Mục 5.2, 5.4 đến 5.7, 5.9 và 11.2 đến 11.5.
 - Các hàm trên biên: Mục 1.2 đến 1.7, 2.4, 2.5, 3.2 đến 3.5, 4.2, 4.4, 4.5, 4.7 và 11.6 đến 11.9.
-- Định lý thác triển, giả thuyết Suita và các nhân thay đổi theo tham số: Mục 1.2 đến 1.7, 2.2 đến 2.4, 2.8, 2.9 và 3.2 đến 3.5. Tiếp theo là Mục 4.2 và 4.4 đến 4.7. Sau đó hãy đọc Mục 5.2, 5.4 đến 5.7, 5.9, 6.6, 11.2, 11.3, 12.2 đến 12.6 và 12.9.
+- Định lý thác triển, giả thuyết Suita và các nhân thay đổi theo tham số: Mục 1.2 đến 1.7, 2.2 đến 2.4, 2.8 và 3.2 đến 3.5. Tiếp theo là Mục 4.2 và 4.4 đến 4.7. Sau đó hãy đọc Mục 5.2, 5.4 đến 5.7, 5.9, 11.2, 11.3, 12.2 đến 12.6 và 12.9.
 - Trọng kỳ dị, với định lý Siu và các iđêan nhân tử: Mục 1.2 đến 1.7, 2.2, 2.4, 2.8, 2.9 và 3.2 đến 3.5. Tiếp theo là Mục 4.2 và 4.4 đến 4.6. Sau đó hãy đọc Mục 5.2, 5.4 đến 5.7, 5.9, 6.6, 7.2 đến 7.6, 8.2 và 9.2 đến 9.4. Phần cuối là Mục 11.2, 12.2 đến 12.5, 12.7 và 12.8.
 - Một khóa học một học kỳ: Mục 1.2 đến 1.8, 2.2 đến 2.6, 2.8, 2.9, 3.2 đến 3.6, 3.8 và 4.2 đến 4.7. Sau đó hãy đọc Mục 5.2, 5.4 đến 5.7, 5.9, 6.2, 6.3, 6.5, 6.6, 7.2 đến 7.5 và 11.2 đến 11.4.
