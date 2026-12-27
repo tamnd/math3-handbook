@@ -1,5 +1,6 @@
 """P7, Chapter 10, fig:cgla-slopes. The curves Phi(c h - z) at the level 5 percent for the t test, Wilcoxon's signed-rank test and the
-sign test. The slopes c for a shift h sigma/sqrt n are the roots of the efficiencies in the table of Section 10.7.
+sign test. For a shift h sigma/sqrt n the numbers c are sigma times the slopes. They are the roots of the efficiencies
+in the table of Section 10.7.
 """
 
 from math import pi, sqrt

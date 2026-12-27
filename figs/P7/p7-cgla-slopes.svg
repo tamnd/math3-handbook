@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.43pt" height="154.83pt" viewBox="0 0 373.43 154.83">
 <!-- figure p7-cgla-slopes from figs/P7/p7-cgla-slopes.py, function slopes; fig:cgla-slopes -->
-<metadata id="m3-figure">{"name": "p7-cgla-slopes", "source": "figs/P7/p7-cgla-slopes.py", "function": "slopes", "labels": ["fig:cgla-slopes"], "sha256": "41d5435a4ffc9e76d5722953a92c89e1746a8bca0ddfe7a2f6ffe7e616f93b1c", "alt": "Two panels, each with three rising curves from the height 0.05 over h from 0 to 4. (a) The solid curve is highest, the dashed one is very close below it, and the dotted one is lowest. (b) The dotted curve is highest, then the dashed one, and the solid one is lowest."}</metadata>
+<metadata id="m3-figure">{"name": "p7-cgla-slopes", "source": "figs/P7/p7-cgla-slopes.py", "function": "slopes", "labels": ["fig:cgla-slopes"], "sha256": "2061dfdf989bdc6488c7cbba07258f7b9bdb1d03f156b7df9a6da65e3ae3f34c", "alt": "Two panels, each with three rising curves from the height 0.05 over h from 0 to 4. (a) The solid curve is highest, the dashed one is very close below it, and the dotted one is lowest. (b) The dotted curve is highest, then the dashed one, and the solid one is lowest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
