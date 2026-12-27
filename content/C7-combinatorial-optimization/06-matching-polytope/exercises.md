@@ -76,7 +76,7 @@ The sums are over the neighbors $j$ of $i$ and of $k$. Show that this is an exte
 :::
 
 ::: exercise exr:mpol-general-facets {level=4 source=pulleyblankedmonds1974}
-Prove @thm:mpol-general-facets for a graph $G$ without loops and parallel edges. Use that $\operatorname{M}(G)$ has the dimension $\lvert E \rvert$. So a facet has only one inequality up to a factor, and if a valid inequality is the sum of two others that are not its multiples, it gives no facet.
+Prove @thm:mpol-general-facets for a graph $G$ without loops and parallel edges. Use that $\operatorname{M}(G)$ has the dimension $\lvert E \rvert$. So a facet has only one inequality up to a factor, and a sum of two valid inequalities that are not its multiples gives no facet.
 
 1. Show that $x_e \ge 0$ always gives a facet.
 2. Show that $x(\delta(v)) \le 1$ gives a facet exactly for the vertices and the edges in item 2 of the theorem.
@@ -96,6 +96,5 @@ Mathlib has the Birkhoff-von Neumann theorem. Use it in Lean to prove: if $M$ is
 ## Talk about it
 
 - *Teach it.* Draw two triangles on paper and give a friend twelve half pairs. Ask why six players cannot play like this, and find the missing inequality together.
-- A polytope with more than $10^{17}$ facets is easy to work with, and one with few unknowns can be hard. What makes a description useful?
 - A doubly stochastic matrix is a fair plan for a week. Which wishes of the people get lost when you split it into days?
-- Project: Make the timetable of a small club, in which each pair of players meets for a given part of the season. Find out if it is a mixture of rounds, and if not, find the odd set that shows it.
+- Project: In the timetable of a small club each pair of players meets for a given part of the season. Find out if it is a mixture of rounds, or find an odd set that forbids it.

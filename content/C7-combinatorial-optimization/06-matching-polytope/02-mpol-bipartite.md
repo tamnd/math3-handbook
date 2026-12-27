@@ -8,9 +8,7 @@ Each row has the sum 1, so each cook works all day. Each column has the sum 1, s
 
 At each moment the plan is a permutation: it gives cook $i$ the job $\pi(i)$. Cook 2 never does job 1, and cook 3 never does job 2. So only three permutations are possible, and their permutation matrices have the ones at the places
 $$ P_1: \ 11, 22, 33, \qquad P_2: \ 12, 23, 31, \qquad P_3: \ 13, 22, 31 . $$
-The entry $\frac36$ at the place 11 occurs only in $P_1$, the entry $\frac26$ at 12 only in $P_2$, and the entry $\frac16$ at 13 only in $P_3$. So the only candidate is
-$$ A = \tfrac12 P_1 + \tfrac13 P_2 + \tfrac16 P_3 , $$
-and it is right in all nine places. The cooks follow $P_1$ for half of the day, $P_2$ for a third and $P_3$ for a sixth. @fig:mpol-birkhoff shows the sum.
+The entry $\frac36$ at the place 11 occurs only in $P_1$, the entry $\frac26$ at 12 only in $P_2$, and the entry $\frac16$ at 13 only in $P_3$. So the only candidate is $A = \frac12 P_1 + \frac13 P_2 + \frac16 P_3$, and it is right in all nine places. The cooks follow $P_1$ for half of the day, $P_2$ for a third and $P_3$ for a sixth. @fig:mpol-birkhoff shows the sum.
 
 ::: figure fig:mpol-birkhoff {fig=c7-mpol-birkhoff width=0.95}
 The matrix of the cooks as a sum of three permutation matrices with the weights 1/2, 1/3 and 1/6. A filled square is an entry 1. On the left the squares have the size of the entries.
@@ -36,22 +34,34 @@ Let $n \ge 2$, and let $A$ be a corner. By @prop:cvxs-extreme-active there are $
 Each of the $n$ rows has a positive entry. If each row had two, there would be at least $2n$ of them. So some row $i$ has only one positive entry $a_{ij}$, and it is 1. The rest of the column $j$ is 0. Delete the row $i$ and the column $j$. This leaves a doubly stochastic matrix $A'$. It is a corner of $D_{n-1}$: if $A'$ were the midpoint of two other matrices of $D_{n-1}$, we could put the row and the column back into both and see that $A$ is no corner. By induction $A'$ is an integer matrix, and so is $A$.
 :::
 
-This is the **Birkhoff-von Neumann theorem**. In the language of plans it says that a table with the right sums always comes from a plan with one job at a time.
-
-The theorem also gives an algorithm. The program finds a permutation $\pi$ whose places all have positive entries. It takes the smallest of these entries as the weight, subtracts the weighted permutation matrix, and repeats this with what is left.
+This is the **Birkhoff-von Neumann theorem**. It also gives an algorithm. The program finds a permutation $\pi$ whose places all have positive entries. It subtracts the permutation matrix with the smallest of these entries as the weight, and repeats this with what is left.
 
 ```go file=examples/C7/matchpoly/birkhoff.go region=decompose
+for rest := big.NewRat(1, 1); rest.Sign() > 0; { // rest is the sum of each row of left
+    col := positive(left)
+    w := new(big.Rat).Set(rest)
+    for i, j := range col {
+        if left[i][j].Cmp(w) < 0 {
+            w.Set(left[i][j])
+        }
+    }
+    for i, j := range col { // at least one entry becomes 0
+        left[i][j].Sub(left[i][j], w)
+    }
+    rest.Sub(rest, w)
+    terms = append(terms, Term{w, col})
+}
 ```
 
-Why does it work? After some rounds all rows and columns of the matrix `left` have the same sum `rest`. If `rest` is positive, then `left` divided by `rest` is doubly stochastic. By the theorem it is a mixture of permutation matrices, and each one with a positive weight in this mixture has all its ones at positive entries. So `positive` finds a permutation. It is a perfect matching in a bipartite graph, and augmenting paths find it in $O(n^3)$ steps. Each round makes at least one entry 0. The last round makes $n$ entries 0 at the same time. So there are at most $n^2 - n + 1$ rounds, and $O(n^5)$ steps in all. In @exr:mpol-birkhoff-count you show that $(n-1)^2 + 1$ matrices are always enough.
+Why does it work? After some rounds all rows and columns of the matrix `left` have the same sum `rest`. If `rest` is positive, then `left` divided by `rest` is doubly stochastic. By the theorem it is a mixture of permutation matrices, and each one with a positive weight in this mixture has all its ones at positive entries. So `positive` finds a permutation. It is a perfect matching in a bipartite graph, and augmenting paths find it in $O(n^3)$ steps. Each round makes at least one entry 0, and the last one makes $n$ entries 0. So there are at most $n^2 - n + 1$ rounds, and $O(n^5)$ steps in all. In fact $(n-1)^2 + 1$ matrices are always enough (@exr:mpol-birkhoff-count).
 
 ::: pitfall pit:mpol-unique (The mixture is not unique)
-The $3 \times 3$ matrix with all entries $\frac13$ is the mixture of the three rotations $\operatorname{id}$, $1 \to 2 \to 3 \to 1$ and $1 \to 3 \to 2 \to 1$ with the weights $\frac13$. It is also the mixture of the three permutations that exchange two numbers. So the sum for the cooks was unique only because the matrix has zeros. A plan is not determined by its table.
+The $3 \times 3$ matrix with all entries $\frac13$ is the mixture of the three rotations $\operatorname{id}$, $1 \to 2 \to 3 \to 1$ and $1 \to 3 \to 2 \to 1$ with the weights $\frac13$. It is also the mixture of the three permutations that exchange two numbers. So a plan is not determined by its table.
 :::
 
 ## Matchings of a bipartite graph
 
-A permutation matrix is a perfect matching of the complete bipartite graph with the rows on one side and the columns on the other side. So the theorem describes the perfect matching polytope of this graph. No odd cut occurs in the description. The same is true for each bipartite graph, and also for matchings that are not perfect.
+A permutation matrix is a perfect matching of the complete bipartite graph with the rows on one side and the columns on the other side. So the theorem describes the perfect matching polytope of this graph without any odd cut. The same is true for each bipartite graph, and also for matchings that are not perfect.
 
 ::: definition def:mpol-matching (Matching polytope) {lean="none: Mathlib has matchings of simple graphs, but not the hull of their incidence vectors"}
 The **matching polytope** of a graph $G = (V, E)$ is the convex hull of the incidence vectors of all matchings of $G$ in $\mathbb{R}^E$. We write $\operatorname{M}(G)$ for it.
@@ -76,14 +86,10 @@ Let $F$ be the set of the edges with $0 < x_e < 1$, and suppose that $F$ is not 
 
 So $F$ is empty, and $x$ is an integer point.
 
-For the second claim let $x \ge 0$ satisfy the equations. By the first claim $x$ is a mixture of matchings. For each vertex $v$ the sum $x(\delta(v)) = 1$ is the average of the numbers $\lvert M \cap \delta(v) \rvert \le 1$. So each matching with a positive weight covers $v$, and it is perfect. The other inclusion is clear from the definition.
+For the second claim let $x \ge 0$ satisfy the equations. By the first claim $x$ is a mixture of matchings. For each vertex $v$ the sum $x(\delta(v)) = 1$ is the average of the numbers $\lvert M \cap \delta(v) \rvert \le 1$. So each matching with a positive weight covers $v$, and it is perfect.
 :::
 
-In the words of @def:pldy-integral-polyhedron, both polyhedra are integral. Bipartite graphs do not need odd sets. An odd set $U$ has more vertices on one side than on the other, and the equations already force the difference to cross the cut.
-
-::: pitfall pit:mpol-triangle (One odd cycle is enough to fail)
-For a triangle the system $x \ge 0$, $x(\delta(v)) \le 1$ allows the point $(\frac12, \frac12, \frac12)$ with the sum $\frac32$. A matching of a triangle has at most one edge. The proof breaks at the cycle: with three edges the signs $+, -, +$ do not cancel at one vertex.
-:::
+In the words of @def:pldy-integral-polyhedron, both polyhedra are integral. An odd set $U$ has more vertices on one side than on the other, and the equations already force the difference to cross the cut.
 
 ## The theorem of Kőnig from duality
 

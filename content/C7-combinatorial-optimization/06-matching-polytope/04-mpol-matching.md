@@ -14,14 +14,14 @@ Left: the points $x \ge 0$ with $x_i + x_j \le 1$ for a triangle. The corner wit
 
 Let $U$ be a set with an odd number of vertices. A matching has at most $(\lvert U \rvert - 1)/2$ edges with both ends in $U$. So each matching satisfies
 $$ x(E[U]) \le \frac{\lvert U \rvert - 1}{2} \qquad \text{for each odd set } U \subseteq V . $$ {#eq:mpol-blossom}
-This is the **blossom inequality** of $U$. For a set with one vertex it says $0 \le 0$. Half of the sum of the inequalities $x(\delta(v)) \le 1$ over $U$ gives only $x(E[U]) \le \lvert U \rvert / 2$. For an even set this is already the best bound. For an odd set the blossom inequality rounds the right side down. Chapter 7 makes a method of this step.
+This is the **blossom inequality** of $U$. For a set with one vertex it says $0 \le 0$. Half of the sum of the inequalities $x(\delta(v)) \le 1$ over $U$ gives only $x(E[U]) \le \lvert U \rvert / 2$. For an odd set the blossom inequality rounds the right side down. Chapter 7 makes a method of this step.
 
 ::: theorem thm:mpol-matching-polytope (Edmonds: the matching polytope) {lean="none: Mathlib has no polytopes of matchings in general graphs"}
 Let $G = (V, E)$ be a graph without loops. Then $\operatorname{M}(G)$ is the set of all $x \in \mathbb{R}^E$ with
 $$ x \ge 0, \qquad x(\delta(v)) \le 1 \ (v \in V), \qquad x(E[U]) \le \tfrac12 (\lvert U \rvert - 1) \ (U \subseteq V \text{ odd}) . $$ {#eq:mpol-matching-system}
 :::
 
-The idea is to give each free vertex a partner. Take a second copy of the graph, and join each vertex to its copy. A matching of $G$, the same matching in the copy and the edges between the free vertices and their copies form a perfect matching of the large graph.
+The idea is to give each free vertex a partner. Take a second copy of the graph, and join each vertex to its copy, as in @fig:mpol-two-copies.
 
 ::: figure fig:mpol-two-copies {fig=c7-mpol-two-copies width=0.8}
 Two copies of a graph with five vertices, and a dashed edge between each vertex and its copy. The thick edges are a matching of the graph, its copy, and the edge between the two copies of the free vertex. They form a perfect matching.
@@ -32,7 +32,7 @@ Each matching satisfies the system, and so does each mixture of matchings. Now l
 $$ \widehat x_e = \widehat x_{e'} = x_e, \qquad \widehat x_{vv'} = 1 - x(\delta(v)) . $$
 No value is negative, and the sum at each vertex of $\widehat G$ is 1. We check the odd cuts. An odd set of $\widehat G$ has the form $W = A \cup B'$ with $A, B \subseteq V$, where $\lvert A \rvert + \lvert B \rvert$ is odd. The edge $vv'$ is in its cut if $v$ is in exactly one of $A$ and $B$. So
 $$ \widehat x(\delta(W)) = x(\delta(A)) + x(\delta(B)) + \sum_{v \in A \mathbin{\triangle} B} \bigl( 1 - x(\delta(v)) \bigr) . $$ {#eq:mpol-two-cuts}
-One of the sets $A \setminus B$ and $B \setminus A$ is odd, since their sizes have an odd sum. Call it $C$. Each edge in $\delta(C)$ is in $\delta(A)$ or in $\delta(B)$. To see this, let $C = A \setminus B$, and let $pq$ be an edge with $p \in C$ and $q \notin C$. If $q \notin A$, the edge is in $\delta(A)$. If $q \in A$, then $q \in B$ and $p \notin B$, so the edge is in $\delta(B)$. The other case is the same with $A$ and $B$ exchanged. In @eq:mpol-two-cuts we keep only the terms of $C$ in the sum. This gives
+One of the sets $A \setminus B$ and $B \setminus A$ is odd, since their sizes have an odd sum. Call it $C$. Each edge in $\delta(C)$ is in $\delta(A)$ or in $\delta(B)$. To see this, let $C = A \setminus B$, and let $pq$ be an edge with $p \in C$ and $q \notin C$. If $q \notin A$, the edge is in $\delta(A)$. If $q \in A$, then $q \in B$ and $p \notin B$, so the edge is in $\delta(B)$. The case $C = B \setminus A$ is the same. In @eq:mpol-two-cuts we keep only the terms of $C$ in the sum. This gives
 $$ \widehat x(\delta(W)) \ge x(\delta(C)) + \lvert C \rvert - \sum_{v \in C} x(\delta(v)) = \lvert C \rvert - 2 x(E[C]) \ge 1 . $$
 Here the sum over $C$ counts each edge inside $C$ twice and each edge of $\delta(C)$ once, and the last step is the blossom inequality of $C$.
 
@@ -72,18 +72,16 @@ Add the two lines. Since $w = w' + 1$ on each edge, this gives $\lvert M_P \rver
 By @thm:pldy-tdi a totally dual integral system with an integer right side has only integer corners. So this proof gives @thm:mpol-matching-polytope a second time, without the two copies.
 
 ::: pitfall pit:mpol-which-system (The theorem is about one form)
-A different system for the same polytope can lack this property. For *perfect* matchings with the odd cuts of @eq:mpol-system integer costs can force halves in the dual. For the players the three edges of a triangle are all tight in an optimal dual solution, so each vertex has the number $\frac12$. Also not each optimal solution of @eq:mpol-matching-dual is an integer one. For a single edge with the weight 1 the algorithm of @cor:wmat-max-weight ends with $y = (\frac12, \frac12)$. The solutions $(1, 0)$ and $(0, 1)$ are optimal too.
+A different system for the same polytope can lack this property. For *perfect* matchings with the odd cuts of @eq:mpol-system integer costs can force halves in the dual. For the players the three edges of a triangle are all tight in an optimal dual solution, so each vertex has the number $\frac12$. Also not each optimal solution of @eq:mpol-matching-dual is an integer one: for a single edge with the weight 1, $y = (\frac12, \frac12)$ is optimal too.
 :::
 
 ## The formula of Tutte and Berge
 
 Give all edges the weight 1. Then $\nu(w)$ is the largest size $\nu(G)$ of a matching. What does an integer solution look like? Let $A$ be the set of the vertices with $y_v \ge 1$, and let $\mathcal{U}$ be the family of the sets with $z_U \ge 1$. Each edge without an end in $A$ lies inside a set of $\mathcal{U}$. The value is
 $$ \nu(G) \ge \lvert A \rvert + \sum_{U \in \mathcal{U}} \Bigl\lfloor \frac{\lvert U \rvert}{2} \Bigr\rfloor . $$ {#eq:mpol-berge-dual}
-Now replace two sets $X, Y$ of the family with a common vertex by their union, as often as possible. The union has at most $\lvert X \rvert + \lvert Y \rvert - 1$ vertices, and for all integers $a, b$
-$$ \Bigl\lfloor \frac{a + b - 1}{2} \Bigr\rfloor \le \Bigl\lfloor \frac a2 \Bigr\rfloor + \Bigl\lfloor \frac b2 \Bigr\rfloor . $$
-So the sum does not grow. In the end the sets have no common vertices, and each component $K$ of $G - A$ with an edge lies inside one of them. So the sum is at least $\sum_K \lfloor \lvert K \rvert / 2 \rfloor$ over all components of $G - A$. Let $\operatorname{odd}(G - A)$ be the number of the components with an odd number of vertices. Then
+Now replace two sets $X, Y$ of the family with a common vertex by their union, as often as possible. The union has at most $\lvert X \rvert + \lvert Y \rvert - 1$ vertices, and $\lfloor \frac{a + b - 1}{2} \rfloor \le \lfloor \frac a2 \rfloor + \lfloor \frac b2 \rfloor$ for all integers $a, b$. So the sum does not grow. In the end the sets have no common vertices, and each component $K$ of $G - A$ with an edge lies inside one of them. So the sum is at least $\sum_K \lfloor \lvert K \rvert / 2 \rfloor$ over all components of $G - A$. Let $\operatorname{odd}(G - A)$ be the number of the components with an odd number of vertices. Then
 $$ \nu(G) \ge \lvert A \rvert + \sum_K \Bigl\lfloor \frac{\lvert K \rvert}{2} \Bigr\rfloor = \frac{n + \lvert A \rvert - \operatorname{odd}(G - A)}{2} . $$
-On the other hand, a matching has at most $\lvert A \rvert$ edges with an end in $A$ and at most $\lfloor \lvert K \rvert / 2 \rfloor$ edges in $K$. So the right side is also an upper bound, for each set $A$. This is the Tutte-Berge formula (@thm:gmat-tutte-berge). In D3 the set comes from the structure of the graph. Here it comes from the vertices with $y_v \ge 1$.
+On the other hand, a matching has at most $\lvert A \rvert$ edges with an end in $A$ and at most $\lfloor \lvert K \rvert / 2 \rfloor$ edges in $K$. So the right side is also an upper bound, for each set $A$. This is the Tutte-Berge formula (@thm:gmat-tutte-berge).
 
 ::: check chk:mpol-matching
 1. Write the blossom inequality of a triangle with a fourth vertex that hangs on one of its vertices. Take $U$ as the triangle.

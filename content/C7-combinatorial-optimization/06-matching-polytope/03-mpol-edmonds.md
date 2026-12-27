@@ -4,9 +4,7 @@ title: The perfect matching polytope
 
 Put $\frac13$ on each of the nine edges of the prism, the graph of @sec:mpol-opening. Each vertex has the sum 1. The cut between the triangles $abc$ and $def$ has the value $3 \cdot \frac13 = 1$, so its inequality is tight. Can you write this point as a mixture of perfect matchings without solving equations?
 
-Shrink the triangle $def$ to one vertex $z$. What remains is a $K_4$ on $a, b, c, z$ with $\frac13$ on each edge. This is the mixture of its three perfect matchings
-$$ \{az, bc\}, \qquad \{bz, ac\}, \qquad \{cz, ab\} $$
-with equal weights. Now shrink the other triangle to a vertex $y$. The matchings on this side are $\{dy, ef\}$, $\{ey, df\}$ and $\{fy, de\}$. The edges $az$ and $dy$ are both the edge $ad$ of the prism. So the first matchings on both sides fit together to $\{ad, bc, ef\}$. The others fit in the same way, and the point is the mixture of three perfect matchings of the prism. @fig:mpol-tight-cut shows this.
+Shrink the triangle $def$ to one vertex $z$. What remains is a $K_4$ on $a, b, c, z$ with $\frac13$ on each edge. This is the mixture of its three perfect matchings $\{az, bc\}$, $\{bz, ac\}$ and $\{cz, ab\}$ with equal weights. Now shrink the other triangle to a vertex $y$. The matchings on this side are $\{dy, ef\}$, $\{ey, df\}$ and $\{fy, de\}$. The edges $az$ and $dy$ are both the edge $ad$ of the prism. So the first matchings on both sides fit together to $\{ad, bc, ef\}$. The others fit in the same way, and the point is the mixture of three perfect matchings of the prism. @fig:mpol-tight-cut shows this.
 
 ::: figure fig:mpol-tight-cut {fig=c7-mpol-tight-cut width=0.95}
 Top: the prism with the value 1/3 on each edge and the tight cut between the triangles, drawn as a dashed line. Bottom: the graphs that arise when one side is shrunk to a square vertex. In each of them one perfect matching is thick. The two matchings share the edge $ad$ of the cut, and together they are a perfect matching of the prism.
@@ -30,7 +28,7 @@ Let $x$ be a corner of $Q(G)$. The set $\{x\}$ is a face of $Q(G)$ by @thm:pldy-
 The minimum of $cx$ over $Q(G)$ is the matching program of @def:wmat-dual. (That program has no inequalities for sets with one vertex, but they follow from the equations.) It has a finite optimum, so the dual values are bounded by @prop:pldy-duality. Hence the algorithm does not give its second answer. It returns a perfect matching $M$ and a dual solution with the value $c(M)$. No point of $Q(G)$ has a smaller value than a dual solution. So $\chi^M$ is a point of $Q(G)$ with the smallest value, and $x = \chi^M$.
 :::
 
-The proof is short because Chapter 5 did the work. The algorithm finds for *each* cost $c$ a matching and a proof that the inequalities of $Q(G)$ allow nothing better. The next proof does not use any algorithm.
+The proof is short because Chapter 5 did the work. The next proof does not use any algorithm.
 
 ## Second proof: shrink both sides of a tight cut
 
@@ -54,15 +52,9 @@ So some vertex $v$ has only one edge $e = uv$, and $x_e = 1$. The sum at $u$ is 
 
 In Case 3 we used that $x$ is a corner. In Case 2 the points $x^1$ and $x^2$ are perhaps no corners. This does no harm, since the induction hypothesis is about all points of $Q(G_1)$ and $Q(G_2)$.
 
-::: example ex:mpol-glue (Weights that differ)
-Let a tight cut $\delta(U)$ have two edges $f$ and $g$ with $x_f = \frac34$ and $x_g = \frac14$. On one side there are the matchings $M_1, M_2$ with $f$ and the weights $\frac12, \frac14$, and $M_3$ with $g$ and the weight $\frac14$. On the other side there are $N_1$ with $f$ and the weight $\frac34$, and $N_2, N_3$ with $g$ and the weights $\frac18$. The rule @eq:mpol-glue gives $M_1 \cup N_1$ the weight $\frac12 \cdot \frac34 / \frac34 = \frac12$ and $M_2 \cup N_1$ the weight $\frac14$. The unions $M_3 \cup N_2$ and $M_3 \cup N_3$ get $\frac14 \cdot \frac18 / \frac14 = \frac18$ each. The sum is 1.
-:::
-
 ## What the theorem gives
 
-The theorem turns a question on the existence of a matching into the search for one point. Take a graph in which each vertex has $r$ edges, and suppose that $n$ is even and that each odd cut has at least $r$ edges. The point with $\frac1r$ on each edge satisfies the whole system. So the graph has a perfect matching, and in fact each edge is in one. In @exr:mpol-regular you write down this argument, and in @exr:mpol-cubic it proves a theorem of Petersen.
-
-The theorem also explains the moats of Chapter 5. The dual of the program $\min \{cx : x \in Q(G)\}$ has one unknown for each vertex and one for each odd cut. These are the circles and the moats.
+The theorem turns a question on the existence of a matching into the search for one point. For example, let each vertex have $r$ edges, let $n$ be even, and let each odd cut have at least $r$ edges. The point with $\frac1r$ on each edge satisfies the system. So the graph has a perfect matching, and in fact each edge is in one (@exr:mpol-regular). In @exr:mpol-cubic this proves a theorem of Petersen.
 
 ::: pitfall pit:mpol-even-sets (No inequality for even sets)
 The inequality $x(\delta(U)) \ge 1$ is false for sets with an even number of vertices. In $K_4$ the perfect matching $\{12, 34\}$ has no edge in the cut of $\{1, 2\}$. A program that adds violated cuts must therefore look at the parity of the side. A smallest cut among *all* cuts is often even, and it is then of no use.

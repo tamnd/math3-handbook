@@ -7,8 +7,7 @@ Six players may now form any pairs, so the graph is $K_6$. There are $5 \cdot 3 
 So the inequality $x_{12} \ge 0$ is tight at 12 corners of $\operatorname{PM}(K_6)$, and the odd cut inequality of $\{1, 2, 3\}$ is tight at 9 corners. Are these faces large enough to be facets? We need the dimension of the polytope first.
 
 ::: proposition prop:mpol-dimension (Dimension) {lean="none: Mathlib has no polytopes of matchings"}
-Let $n \ge 4$ be even. Then
-$$ \dim \operatorname{PM}(K_n) = \binom n2 - n . $$
+Let $n \ge 4$ be even. Then $\dim \operatorname{PM}(K_n) = \binom n2 - n$.
 :::
 
 ::: proof
@@ -53,14 +52,14 @@ Now let $r$ be the cut of $U$. We need perfect matchings with exactly one edge i
 :::
 
 ::: example ex:mpol-k6 (Six vertices)
-For $n = 6$ the theorem gives $15 + 10 = 25$ facets. The program of @sec:mpol-computing makes the list of the 15 perfect matchings and computes the dimension of the face of each inequality. Each of the 15 edges gives a face with 12 corners and the dimension 8. Each of the 10 splits into $3 + 3$ gives a face with 9 corners and the dimension 8. @fig:mpol-k6 shows one of each kind. The number of facets grows fast: it is 84 for $n = 8$ and 291 for $n = 10$. For $n = 20$ it is 262314.
+For $n = 6$ the theorem gives $15 + 10 = 25$ facets. The program of @sec:mpol-computing makes the list of the 15 perfect matchings and computes the dimension of the face of each inequality. Each of the 15 edges gives a face with 12 corners and the dimension 8. Each of the 10 splits into $3 + 3$ gives a face with 9 corners and the dimension 8. @fig:mpol-k6 shows both kinds. The number of facets grows fast: for $n = 20$ it is 262314. This does not make the problem hard. Chapter 5 solves it without the list, and Section 6.7 finds a violated inequality without it.
 :::
 
 ::: figure fig:mpol-k6 {fig=c7-mpol-k6 width=0.95}
 The two kinds of facets of $K_6$. Left: a matching without the dotted edge, one of the 12 on the facet of this edge. Middle: a matching with exactly one edge across the dashed line, one of the 9 on the facet of this cut. Right: a matching with three edges across the line. It is not on this facet.
 :::
 
-What happens for $n = 4$? There is no cut of the second kind. On the triangle $\operatorname{PM}(K_4)$ we have $x_{12} = x_{34}$, so the edges 12 and 34 give the same facet. There are three facets and not six.
+For $n = 4$ there is no cut of the second kind. On the triangle $\operatorname{PM}(K_4)$ we have $x_{12} = x_{34}$, so the edges 12 and 34 give the same facet. There are three facets and not six.
 
 ## The matching polytope of a graph
 
@@ -74,11 +73,7 @@ Let $G$ be a graph without loops and parallel edges. The facets of $\operatornam
 3. $x(E[U]) \le \frac12 (\lvert U \rvert - 1)$, for each set $U$ with $\lvert U \rvert \ge 3$ for which $G[U]$ is [[factor-critical-graph|factor-critical]] (@def:gmat-factor-critical) and stays connected when any one vertex is deleted.
 :::
 
-The result is from [@pulleyblankedmonds1974]. The sets of the third kind are natural: a blossom inequality can be tight on many matchings only if $U$ minus any vertex can be paired within $U$. If one vertex $p$ joins two parts of $U$, the inequality is the sum of the inequalities of the two parts. In @exr:mpol-general-facets you prove the theorem in steps. We use it nowhere else.
-
-::: pitfall pit:mpol-count (Many facets are no proof of a hard problem)
-$\operatorname{PM}(K_{60})$ has more than $10^{17}$ facets, too many to write them into a linear program. This does not make the problem hard. Chapter 5 solves it without the list, and Section 6.7 finds a violated inequality without it.
-:::
+The result is from [@pulleyblankedmonds1974]. In @exr:mpol-general-facets you prove the theorem in steps. We use it nowhere else.
 
 ::: check chk:mpol-facets
 1. How many perfect matchings of $K_8$ are on the facet $x_{12} = 0$?

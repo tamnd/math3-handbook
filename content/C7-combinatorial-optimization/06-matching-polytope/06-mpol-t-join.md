@@ -33,9 +33,7 @@ Let $R(G, T)$ be the set of the solutions of @eq:mpol-join-system. By @eq:mpol-j
 
 *Case 1: some $x_e = 0$.* Delete $e$, and use the induction hypothesis.
 
-*Case 2: all $x_e$ are positive, and $x(\delta(U)) = 1$ for some $T$-cut with at least two vertices on each side.* Shrink $V \setminus U$ to a vertex $z$, and put $z$ into the new set $T_1 = (T \cap U) \cup \{z\}$. As in the proof of @thm:mpol-edmonds, the values on $E[U] \cup \delta(U)$ form a point of $R(G_1, T_1)$. By induction it is above a mixture $\sum_J \lambda_J \chi^J$ of $T_1$-joins. Each $J$ has an odd number of edges at $z$, so at least one, and
-$$ 1 \le \sum_J \lambda_J \lvert J \cap \delta(U) \rvert \le x(\delta(U)) = 1 . $$
-So each $J$ with a positive weight has exactly one edge in $\delta(U)$, and the mixture has the value $x_f$ at each $f \in \delta(U)$. The same holds on the other side with sets $J'$ and weights $\mu_{J'}$. If $J$ and $J'$ share the edge $f \in \delta(U)$, then $J \cup J'$ is a $T$-join of $G$, because at each vertex it has the degree of $J$ or of $J'$. With the weights $\lambda_J \mu_{J'} / x_f$ these $T$-joins form a mixture below $x$, as in @eq:mpol-glue.
+*Case 2: all $x_e$ are positive, and $x(\delta(U)) = 1$ for some $T$-cut with at least two vertices on each side.* Shrink $V \setminus U$ to a vertex $z$, and put $z$ into the new set $T_1 = (T \cap U) \cup \{z\}$. As in the proof of @thm:mpol-edmonds, the values on $E[U] \cup \delta(U)$ form a point of $R(G_1, T_1)$. By induction it is above a mixture $\sum_J \lambda_J \chi^J$ of $T_1$-joins. Each $J$ has an odd number of edges at $z$, so at least one, and $1 \le \sum_J \lambda_J \lvert J \cap \delta(U) \rvert \le x(\delta(U)) = 1$. So each $J$ with a positive weight has exactly one edge in $\delta(U)$, and the mixture has the value $x_f$ at each $f \in \delta(U)$. The same holds on the other side with sets $J'$ and weights $\mu_{J'}$. If $J$ and $J'$ share the edge $f \in \delta(U)$, then $J \cup J'$ is a $T$-join of $G$, because at each vertex it has the degree of $J$ or of $J'$. With the weights $\lambda_J \mu_{J'} / x_f$ these $T$-joins form a mixture below $x$, as in @eq:mpol-glue.
 
 *Case 3: neither of the two.* Then each tight $T$-cut is the star of a vertex of $T$. Since $x$ is a corner, there are $\lvert E \rvert$ independent tight stars. Look at a component of $G$ with $k$ vertices and $l$ edges. It contains $l$ of these stars, so $k - 1 \le l \le k$.
 
@@ -47,13 +45,13 @@ For the last claim, $cx \ge cp$ because $c \ge 0$, and $cp$ is an average of the
 :::
 
 ::: example ex:mpol-join-k4 (A bound from stars)
-Let $G = K_4$, $T = V$, and let each edge cost 1. The point with $x_e = \frac13$ is in the polyhedron: the only $T$-cuts are the four stars, with the value 1. It costs 2. So some $T$-join has at most two edges, and a perfect matching is one. For a lower bound give each of the four stars the weight $\frac12$. Each edge is in two stars, so it carries 1. Each $T$-join meets each star, so it has at least $4 \cdot \frac12 = 2$ edges. This is the dual of the linear program: it packs $T$-cuts into the costs.
+Let $G = K_4$, $T = V$, and let each edge cost 1. The point with $x_e = \frac13$ is in the polyhedron: the only $T$-cuts are the four stars, with the value 1. It costs 2. So some $T$-join has at most two edges, and a perfect matching is one. For a lower bound give each of the four stars the weight $\frac12$. Each edge is in two stars, so it carries 1. Each $T$-join meets each star, so it has at least $4 \cdot \frac12 = 2$ edges.
 :::
 
-The last sentence of the theorem is the form in which Chapter 12 uses it. There a relaxation of the traveling salesman problem gives a point $x$. Half of this point satisfies all inequalities of the $T$-cuts. So some $T$-join costs at most half of $cx$, and nobody has to write down the mixture.
+The last sentence of the theorem is the form in which Chapter 12 uses it. There half of a point $x$ from a relaxation of the traveling salesman problem satisfies the system. So some $T$-join costs at most $\frac12 cx$, and nobody has to write down the mixture.
 
 ::: pitfall pit:mpol-join-hull (Two polyhedra)
-The $T$-join polyhedron is not the hull of the $T$-joins. It contains $\chi^J$ plus any nonnegative vector. For $c \ge 0$ the minimum is the same. If some $c_e$ is negative and the polyhedron is not empty, then $cx$ has no lower bound on it, but a cheapest $T$-join still exists. Section 5.8 shows how to remove the negative costs first.
+The $T$-join polyhedron is not the hull of the $T$-joins. It contains also all larger points. For $c \ge 0$ the minimum is the same. If some $c_e$ is negative and the polyhedron is not empty, then $cx$ has no lower bound on it, but a cheapest $T$-join still exists. Section 5.8 shows how to remove the negative costs first.
 :::
 
 ::: check chk:mpol-t-join

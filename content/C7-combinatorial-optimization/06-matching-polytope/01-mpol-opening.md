@@ -6,7 +6,7 @@ Take the six players once more. The graph has the triangles $abc$ and $def$ and 
 
 A perfect matching contains at least one edge between the triangles. If it contains $ad$, then $b$ is joined to $c$ or to $e$. In the first case $e$ goes with $f$, in the second case $c$ goes with $f$. So there are four perfect matchings:
 $$ \{ad, be, cf\}, \qquad \{ad, bc, ef\}, \qquad \{be, ac, df\}, \qquad \{cf, ab, de\} . $$
-The first one costs 30, the three others cost 12. In Chapter 5 the same numbers belonged to six villages in two valleys.
+The first one costs 30, the three others cost 12.
 
 ## The equations are not enough
 
@@ -23,15 +23,11 @@ Four of them are the four perfect matchings, in the order of the list above. The
 
 ## One cut removes the corner
 
-A single inequality separates $h$ from the matchings. Let $U = \{a, b, c\}$. The cut $\delta(U)$ consists of $ad$, $be$ and $cf$. Each perfect matching has an edge in it, because $U$ has an odd number of vertices. So each perfect matching satisfies
-$$ x(\delta(U)) = p + q + r \ge 1 . $$
-But $h(\delta(U)) = 0$. The plane $p + q + r = 1$ goes through the corners $(1, 0, 0)$, $(0, 1, 0)$ and $(0, 0, 1)$. It cuts the double pyramid into two pyramids, and it removes the one with the corner $h$. What remains is the pyramid with the four matchings as corners. So for this graph the new system describes the perfect matchings, and nothing else is missing.
+A single inequality separates $h$ from the matchings. Let $U = \{a, b, c\}$. The cut $\delta(U)$ consists of $ad$, $be$ and $cf$. Each perfect matching has an edge in it, because $U$ has an odd number of vertices. So each perfect matching satisfies $x(\delta(U)) = p + q + r \ge 1$. But $h(\delta(U)) = 0$. The plane $p + q + r = 1$ goes through the corners $(1, 0, 0)$, $(0, 1, 0)$ and $(0, 0, 1)$. It cuts the double pyramid into two pyramids, and it removes the one with the corner $h$. What remains is the pyramid with the four matchings as corners. So for this graph nothing else is missing.
 
 With the new inequality the best cost is 12. In fact the cost of $x$ is $10(p + q + r)$ plus the values on the six other edges. These have the sum $3 - (p + q + r)$, since all nine values together have half of the sum of the six equations. So the cost is $3 + 9(p + q + r) \ge 12$.
 
 ## The polytope and the system
-
-The rest of the chapter does for all graphs what we did here for one.
 
 ::: definition def:mpol-perfect (Perfect matching polytope) {lean="none: Mathlib has perfect matchings of simple graphs, but not the hull of their incidence vectors"}
 Let $G = (V, E)$ be a graph. The **perfect matching polytope** of $G$ is the convex hull of the incidence vectors of the perfect matchings of $G$ in $\mathbb{R}^E$. We write $\operatorname{PM}(G)$ for it.
@@ -54,7 +50,7 @@ The complete graph $K_4$ on 1, 2, 3, 4 has three perfect matchings, $\{12, 34\}$
 :::
 
 ::: pitfall pit:mpol-convex (A mixture is not a choice)
-The point $h$ gives each player one partner "on average". It is still no plan for the evening, and it is no lottery either. A lottery that draws one perfect matching has for each edge $e$ a probability $x_e$, and this $x$ lies in $\operatorname{PM}(G)$. No lottery has the probabilities $h$. In each evening some pair crosses between the towns, so the three crossing pairs have at least the sum 1 of probabilities.
+The point $h$ gives each player one partner "on average". Yet no lottery can use it. A lottery that draws one perfect matching has for each edge $e$ a probability $x_e$, and this $x$ lies in $\operatorname{PM}(G)$. In each evening some pair crosses between the towns, so the three crossing pairs have probabilities with at least the sum 1.
 :::
 
 ::: check chk:mpol-opening

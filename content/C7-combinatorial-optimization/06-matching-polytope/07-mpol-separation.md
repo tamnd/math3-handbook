@@ -10,7 +10,7 @@ A program gives the six vertices $0, \dots, 5$ the following values. All other e
 
 The sum at each vertex is 1. Does $x$ lie in $\operatorname{PM}(K_6)$? By @thm:mpol-edmonds we have to look at the ten splits into $3 + 3$. Try to find the violated one. The set $\{0, 1, 2\}$ has the cut $\{03, 24\}$ with the value $\frac{1 + 7}{10} = \frac{8}{10} < 1$. So $x$ is not a mixture of perfect matchings.
 
-For 60 vertices there are more than $10^{17}$ splits. We need a better way than to test them all. A smallest cut of any kind is easy to find, but it can have even sides.
+For 60 vertices there are more than $10^{17}$ splits. A smallest cut of any kind is easy to find, but it can have even sides.
 
 ## The smallest odd cut in the tree
 
@@ -36,6 +36,15 @@ Input: a graph $G$ with capacities $u \ge 0$, and a set $T$ of vertices with $\l
 The algorithm stops, since $H$ has $n - 1$ edges. The theorem says that its answer is right. It computes $n - 1$ largest flows, and steps 2 and 3 take $O(n^2)$ steps more, with one search through the tree for each edge.
 
 ```go file=examples/C7/matchpoly/oddcut.go region=odd-cut
+tree, _ := flows.CutTree(n, edges)
+best := -1
+splits := Splits(n, tree, inT)
+for i, s := range splits {
+    if s.Odd && (best < 0 || s.Edge.Cap < splits[best].Edge.Cap) {
+        best = i
+    }
+}
+return splits[best]
 ```
 
 ::: example ex:mpol-odd-cut (The tree of six vertices)
@@ -48,7 +57,7 @@ Left: the point of this section, with the values in tenths. The dashed line is t
 
 ## What it gives
 
-Let $y \in \mathbb{Q}^E$ be a point, and let $n$ be even. To separate $y$ from $\operatorname{PM}(G)$, first test $y \ge 0$ and the equations of the vertices. If they hold, run @alg:mpol-odd-cut with $u = y$ and $T = V$. If the smallest odd cut has at least the capacity 1, then $y$ is in the polytope. Otherwise we have a violated inequality. This solves the separation problem (@def:pldy-separation-problem) in polynomial time. All inequalities have the coefficients 0 and 1. So @thm:pldy-gls says that a cheapest perfect matching can be found in polynomial time from the theorem of Edmonds and flows. The algorithm of Chapter 5 is faster. But the way over separation also works when more inequalities join the program, as in Chapter 7.
+Let $y \in \mathbb{Q}^E$ be a point, and let $n$ be even. To separate $y$ from $\operatorname{PM}(G)$, first test $y \ge 0$ and the equations of the vertices. If they hold, run @alg:mpol-odd-cut with $u = y$ and $T = V$. If the smallest odd cut has at least the capacity 1, then $y$ is in the polytope. Otherwise we have a violated inequality. This solves the separation problem (@def:pldy-separation-problem) in polynomial time. All inequalities have the coefficients 0 and 1. So @thm:pldy-gls says that a cheapest perfect matching can be found in polynomial time from the theorem of Edmonds and flows. The algorithm of Chapter 5 is faster.
 
 The other two theorems have the same consequence.
 
