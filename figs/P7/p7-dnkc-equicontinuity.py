@@ -46,7 +46,9 @@ ALT = ("Two paths that start and end at 0. (a) A path of straight falling pieces
 def equicontinuity(a, b):
     for c, pts, at, n in ((a, SMALL, AT_10, 10), (b, LARGE, AT_1000, 1000)):
         lo, hi = at - DELTA / 2, at + DELTA / 2
-        c.region([(lo, -EDGE), (hi, -EDGE), (hi, EDGE), (lo, EDGE)], k=0.3)
-        c.axes(0, 1, -EDGE, EDGE, xlabel="t", ylabel="", xticks=[1], yticks=[-1, 1], over=0.05, zero="")
+        c.region([(lo, -EDGE), (hi, -EDGE), (hi, EDGE), (lo, EDGE)], k=0.8)
+        c.axes(0, 1, -EDGE, EDGE, xlabel="t", ylabel="", xticks=[0, 0.5, 1], yticks=[-1, 0, 1], over=0.05, zero="",
+               origin=(0, -EDGE))
+        c.segment((0, 0), (1, 0), color="muted", width=0.4)
         c.curve(pts, color="ink", width=0.8 if n == 10 else 0.5)
         c.caption = f"$n = {n}$"

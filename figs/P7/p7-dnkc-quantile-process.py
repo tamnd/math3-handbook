@@ -51,8 +51,9 @@ ALT = ("A path with small steps and a thin curve that stays near it, between 0.1
 
 @figure("p7-dnkc-quantile-process", size=(WIDE * 1.06, 2.3), aspect="auto", alt=ALT)
 def quantile_process(c):
-    c.axes(A, B, -EDGE, EDGE, xlabel="u", ylabel="", xticks=[0.3, 0.5, 0.7, 0.9], yticks=[-3, 3], over=0.03, zero="",
-           origin=(A, 0), halo=("x0.3", "x0.5", "x0.7", "x0.9"))
+    c.axes(A, B, -EDGE, EDGE, xlabel="u", ylabel="", xticks=[0.1, 0.3, 0.5, 0.7, 0.9], yticks=[-3, 0, 3], over=0.03, zero="",
+           origin=(A, -EDGE))
+    c.segment((A, 0), (B, 0), color="muted", width=0.4)
     for s in (-1.96, 1.96):
         c.curve([(u, s * deviation(u)) for u in US[::8]], color="ink", width=0.6, dash="dashed")
     c.curve(STEPS, width=1.1)

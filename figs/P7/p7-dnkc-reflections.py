@@ -26,7 +26,7 @@ ALT = ("A thick path starts at 0, touches the line at 3, then the line at -3, an
 @figure("p7-dnkc-reflections", size=(FULL * 0.95, 2.5), aspect="auto", alt=ALT)
 def reflections(c):
     for y in (K, -K, 3 * K):
-        c.helper((0, y), (24.6, y))
+        c.construction((0, y), (24.6, y))
     c.axes(0, 24, -4, 12, xlabel="", ylabel="", xticks=[], yticks=[-K, K, 2 * K, 3 * K, 4 * K],
            yticklabels=["-k", "k", "2k", "3k", "4k"], over=0.8, zero="")
     c.curve([(i, z) for i, z in enumerate(PATH)], width=1.6)

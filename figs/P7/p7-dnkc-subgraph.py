@@ -25,8 +25,9 @@ ALT = ("A wavy curve over an interval, and everything below it is shaded, also b
 @figure("p7-dnkc-subgraph", size=(WIDE, 2.1), aspect="auto", alt=ALT)
 def subgraph(c):
     c.region([(x, f(x)) for x in XS] + [(6, BOTTOM), (0, BOTTOM)])
-    c.axes(0, 6, BOTTOM, 1.7, xlabel="x", ylabel="t", xticks=[], yticks=[], over=0.12, zero="")
+    c.axes(0, 6, BOTTOM, 1.7, xlabel="", ylabel="t", xticks=[], yticks=[], over=0.12, zero="")
     c.curve([(x, f(x)) for x in XS])
+    c.label((6.12, 0), "x", pos="right", gap=2)
     for p in INSIDE:
         c.point(p, r=2.2)
     for p in OUTSIDE:

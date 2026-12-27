@@ -38,6 +38,8 @@ ALT = ("Four paths that start and end at 0, with the same vertical scale. With 1
 def process(*panels):
     names = ["$n = 10$", "$n = 100$", "$n = 1000$", "Brownian bridge"]
     for c, pts, name in zip(panels, PATHS, names):
-        c.axes(0, 1, -EDGE, EDGE, xlabel="t", ylabel="", xticks=[1], yticks=[-1, 1], over=0.05, zero="")
+        c.axes(0, 1, -EDGE, EDGE, xlabel="t", ylabel="", xticks=[0, 0.5, 1], yticks=[-1, 0, 1], over=0.05, zero="",
+               origin=(0, -EDGE))
+        c.segment((0, 0), (1, 0), color="muted", width=0.4)
         c.curve(pts, color="accent" if name == "Brownian bridge" else "ink", width=0.8 if len(pts) < 50 else 0.5)
         c.caption = name
