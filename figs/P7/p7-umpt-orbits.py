@@ -24,7 +24,7 @@ for f in STYLE:
                 assert abs((c * x) ** 2 / (c * y) ** 2 - f) < 1e-12
 
 ALT = ("The plane of Z1 and Z3. Three pairs of lines through 0, symmetric in both axes: steep dashed lines for F = 0.25, dotted "
-       "diagonals for F = 1, and flat solid lines for F = 4. The two sectors around the horizontal axis, outside the solid "
+       "diagonals for F = 1, and flat solid lines for F = 4. The two sectors around the horizontal axis, between the solid "
        "lines, are tinted. The point 0 is an open circle.")
 
 

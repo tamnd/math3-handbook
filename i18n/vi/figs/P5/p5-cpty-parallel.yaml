@@ -1,0 +1,5 @@
+# The labels of figs/P5/p5-cpty-parallel.py in Vietnamese.
+'(a)~side by side: $C(W) + C(V)$': '(a)~song song: $C(W) + C(V)$'
+'(b)~a choice: $\log (2^{C(W)} + 2^{C(V)})$': '(b)~một lựa chọn: $\log (2^{C(W)} + 2^{C(V)})$'
+alt:
+  p5-cpty-parallel: "Hai sơ đồ với một hộp W nằm trên một hộp V. Hình bên trái: đầu vào x đi vào W và cùng lúc đó đầu vào x' đi vào V, và các đầu ra y và y' đi ra ở bên phải. Hình bên phải: một đầu vào đi tới một công tắc đang chỉ về W. Đường đi qua V được vẽ bằng nét đứt. Hai đường gặp lại nhau ở một đầu ra chung."

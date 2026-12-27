@@ -4887,7 +4887,7 @@
 - id: zero-error-capacity
   term:
     en: zero-error capacity
-    vi: dung lượng với sai số không
+    vi: dung lượng không sai số
   forms:
     en: [zero-error capacities]
     vi: []
