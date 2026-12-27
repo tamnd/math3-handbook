@@ -56,6 +56,8 @@ func Ranks(n int, g []Vec, deg []int, max int) []int {
 	return ranks
 }
 
+// region quotient
+
 // Quotient is the dimension c_N of the germs in n variables modulo the ideal
 // of the polynomials g and modulo all monomials of degree N.
 func Quotient(n int, g []Vec, N int) int {
@@ -76,6 +78,8 @@ func Quotient(n int, g []Vec, N int) int {
 	}
 	return count - len(s.pivot)
 }
+
+// endregion
 
 // Dimension is the first c_N with c_N = c_(N+1), and N. It is the dimension of
 // the germs modulo the ideal of g. For N > limit the result is -1.

@@ -420,6 +420,8 @@ symbols:
         meaning: 'the free monoidal category on a set S, as \mathcal{F}(S)'
       - scope: G13/08-quasi-coherent-sheaves
         meaning: 'the twist of a sheaf of modules on a closed subscheme of projective space, its tensor product with the twisting sheaf, as \mathcal{F}(m)'
+      - scope: N15/09-coherent-sheaves
+        meaning: 'the fiber \mathcal{F}_x/\mathfrak{m}_x\mathcal{F}_x of the sheaf \mathcal{F} at x, as \mathcal{F}(x)'
   - latex: 'C(.)'
     meaning: the column space of a matrix, the span of its columns
     concept: column-space
@@ -2953,6 +2955,8 @@ symbols:
         meaning: 'the number of classes modulo p that a set misses, as \nu(p)'
       - scope: F14/09-representation-categories
         meaning: 'the Frobenius-Schur indicator \nu(\chi) of a character'
+      - scope: N15/09-coherent-sheaves
+        meaning: 'the number of the fiber over y, with multiplicities, as \nu(y)'
   - latex: '\beta(.)'
     meaning: the smallest size of a vertex cover of G
     concept: vertex-cover
@@ -3500,6 +3504,8 @@ symbols:
       - scope: P5/12-multiuser-channels
         meaning: 'the channel that makes the weak output from the strong one, as V(z \mid y)'
         concept: degraded-broadcast-channel
+      - scope: N15/09-coherent-sheaves
+        meaning: 'the zero set of the sheaf of ideals \mathcal{I}, as V(\mathcal{I})'
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -9192,6 +9198,8 @@ symbols:
         meaning: 'the ideal of the F with x_i^N F in I for some N, as (I : x_i^\infty)'
       - scope: G13/11-flat-morphisms
         meaning: 'the ideal of the F with \pi^N F in I for some N, as (I : \pi^\infty)'
+      - scope: N15/09-coherent-sheaves
+        meaning: 'the sheaf of the sections s with gs in \mathcal{F}, as (\mathcal{F} : g)'
   # F7 Type Theory, Chapter 10
   - latex: '\triangle'
     meaning: 'the third sort of the system λU⁻ of Hurkens, with the axiom □ : △'
@@ -9742,6 +9750,9 @@ symbols:
     meaning: the sheafification of a presheaf F
     concept: sheafification
     volume: F6
+    local:
+      - scope: N15/09-coherent-sheaves
+        meaning: 'the homomorphism \mathcal{O}_Y \to F_\ast\mathcal{O}_X of a holomorphic map F'
   - latex: '\underline{A}'
     meaning: the constant sheaf with the value A, the locally constant functions to A
     concept: constant-sheaf
@@ -9754,6 +9765,9 @@ symbols:
     meaning: the direct image of a sheaf F along a continuous map f, with the sections F(f^{-1}(V)) over V
     concept: direct-image-sheaf
     volume: F6
+    local:
+      - scope: N15/09-coherent-sheaves
+        meaning: 'the direct image of \mathcal{F} under F, as F_\ast\mathcal{F}'
   - latex: 'f^{-1} G'
     meaning: the inverse image of a sheaf G along a continuous map f
     concept: inverse-image-sheaf
@@ -14316,6 +14330,9 @@ symbols:
         meaning: the curvature term of the formula of Weitzenböck for k-forms
       - scope: G12/07-peter-weyl-theorem
         meaning: 'the algebra of the representative functions of a compact group G, as R(G)'
+      - scope: N15/09-coherent-sheaves
+        meaning: 'the sheaf of relations between the sections s_1, ..., s_p, as \mathcal{R}(s_1, \dots, s_p)'
+        concept: sheaf-of-relations
   - latex: '\mathcal{T}(.)'
     meaning: the space T(D) of the Laurent tail divisors for a divisor D on a compact Riemann surface
     concept: laurent-tail-divisor
@@ -15481,6 +15498,9 @@ symbols:
   - latex: 'R^if_\ast'
     meaning: 'the higher direct image functor of degree i of a continuous map f'
     volume: A10
+    local:
+      - scope: N15/09-coherent-sheaves
+        meaning: 'the sheaf of the cohomology over the sets F^{-1}(V), as R^qF_\ast\mathcal{F}'
   - latex: 'A_G'
     meaning: 'the coinvariants of a G-module A, its largest quotient on which G fixes every element'
     volume: A10
@@ -15858,6 +15878,9 @@ symbols:
     meaning: the sheaf of homomorphisms of two sheaves of modules
     concept: sheaf-hom
     volume: G13
+    local:
+      - scope: N15/09-coherent-sheaves
+        meaning: 'the sheaf of the homomorphisms from \mathcal{F} to \mathcal{G}, two sheaves of modules over the holomorphic functions'
   - latex: '\mathcal{I}_Z'
     meaning: the sheaf of ideals of a closed subscheme Z
     concept: sheaf-of-ideals
@@ -19912,4 +19935,12 @@ symbols:
   - latex: 'A_\delta'
     meaning: 'the part of an analytic set over the points at which the discriminant \delta is not 0'
     concept: local-parametrization-theorem
+    volume: N15
+  # N15 Several Complex Variables, Chapter 9
+  - latex: '\mathcal{I}_A'
+    meaning: the ideal sheaf of the analytic set A
+    concept: ideal-sheaf-analytic-set
+    volume: N15
+  - latex: '\operatorname{Ann} \mathcal{F}'
+    meaning: 'the sheaf of the functions that annihilate \mathcal{F}'
     volume: N15

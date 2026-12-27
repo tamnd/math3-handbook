@@ -16132,3 +16132,63 @@
   home: N15/08-analytic-sets/08-aset-chow
   prerequisites: [finite-holomorphic-map, dimension-analytic-set, complex-projective-space]
   mathlib: none
+- id: sheaf-of-relations
+  term:
+    en: sheaf of relations
+    vi: bó các quan hệ
+  forms:
+    en: []
+    vi: []
+  home: N15/09-coherent-sheaves/02-ochr-coherent
+  prerequisites: [sheaf, stalk]
+  mathlib: none
+- id: coherent-analytic-sheaf
+  term:
+    en: coherent analytic sheaf
+    vi: bó giải tích mạch lạc
+  forms:
+    en: []
+    vi: []
+  home: N15/09-coherent-sheaves/02-ochr-coherent
+  prerequisites: [sheaf-of-relations, holomorphic-function-several]
+  mathlib: none
+- id: oka-coherence-theorem
+  term:
+    en: Oka's coherence theorem
+    vi: định lý mạch lạc Oka
+  forms:
+    en: []
+    vi: []
+  home: N15/09-coherent-sheaves/03-ochr-oka
+  prerequisites: [coherent-analytic-sheaf, weierstrass-division-analytic, weierstrass-preparation-theorem]
+  mathlib: none
+- id: ideal-sheaf-analytic-set
+  term:
+    en: ideal sheaf of an analytic set
+    vi: bó iđêan của tập giải tích
+  forms:
+    en: []
+    vi: []
+  home: N15/09-coherent-sheaves/05-ochr-cartan
+  prerequisites: [complex-analytic-set, sheaf]
+  mathlib: none
+- id: cartan-coherence-theorem
+  term:
+    en: Cartan's coherence theorem
+    vi: định lý mạch lạc Cartan
+  forms:
+    en: []
+    vi: []
+  home: N15/09-coherent-sheaves/05-ochr-cartan
+  prerequisites: [ideal-sheaf-analytic-set, oka-coherence-theorem, local-parametrization-theorem]
+  mathlib: none
+- id: complex-space
+  term:
+    en: complex space
+    vi: không gian phức
+  forms:
+    en: []
+    vi: []
+  home: N15/09-coherent-sheaves/06-ochr-spaces
+  prerequisites: [ideal-sheaf-analytic-set, coherent-analytic-sheaf]
+  mathlib: none

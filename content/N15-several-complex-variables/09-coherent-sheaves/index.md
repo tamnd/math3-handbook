@@ -30,11 +30,11 @@ After this chapter you can:
 
 Chapter 1: @prop:hsev-equations, @thm:hsev-inverse, @thm:hsev-identity.
 
-Chapter 7: @lem:wprp-regular, @lem:wprp-good, @thm:wprp-preparation, @thm:wprp-division, @cor:wprp-polynomial-quotient, @thm:wprp-noetherian, @prop:wprp-free.
+Chapter 7: @lem:wprp-regular, @lem:wprp-good, @thm:wprp-preparation, @thm:wprp-division, @cor:wprp-polynomial-quotient, @thm:wprp-noetherian, @prop:wprp-free, @thm:wprp-puiseux.
 
-Chapter 8: @def:aset-analytic, @lem:aset-dictionary, @def:aset-regular, @lem:aset-identity, @thm:aset-hypersurface, @thm:aset-parametrization, @thm:aset-nullstellensatz, @thm:aset-dimension, @cor:aset-dimension, @def:aset-finite.
+Chapter 8: @def:aset-analytic, @lem:aset-identity, @thm:aset-hypersurface, @ex:aset-umbrella, @thm:aset-parametrization, @thm:aset-nullstellensatz, @thm:aset-dimension, @cor:aset-dimension, @thm:aset-riemann, @def:aset-finite, @thm:aset-finite.
 
-F6: @def:shv-sheaf, @def:shv-stalk, @prop:shv-germs-equal, @thm:shv-stalks-iso, @thm:shv-abelian, @def:shv-images. A4: @prop:noeth-fg-module. A6: @thm:jrad-nakayama, @cor:jrad-lift-generators.
+F6: @def:shv-sheaf, @def:shv-stalk, @thm:shv-abelian, @prop:shv-exponential, @def:shv-images. A4: @prop:noeth-pid, @prop:noeth-fg-module, @thm:snf-smith. A6: @thm:jrad-nakayama, @cor:jrad-lift-generators. A7: @thm:acmp-krull-intersection.
 
 A10: @thm:exto-tor-balance and @thm:exto-koszul-regular, for @sec:ochr-syzygies only, and @def:drvf-sheaf-cohomology for @sec:ochr-grauert. G4: @prop:tgt-hadamard, for one example.
 

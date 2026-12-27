@@ -2,7 +2,7 @@
 title: The ideal of an analytic set
 ---
 
-Let $A$ be an analytic set in a complex manifold $X$. The functions that vanish on $A$ form a sheaf of ideals, the **ideal sheaf of an analytic set**:
+Let $A$ be an analytic set in a complex manifold $X$ (@def:aset-analytic). The functions that vanish on $A$ form a sheaf of ideals, the **ideal sheaf of an analytic set**:
 
 $$ \mathcal{I}_A(U) = \{f \in \mathcal{O}(U) : f = 0 \text{ on } A \cap U\} . $$ {#eq:ochr-ideal-sheaf}
 
