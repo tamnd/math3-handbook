@@ -28,10 +28,10 @@ ALT = ("A region with the name C contains three points on the left, with the nam
 def classes(c):
     c.rounded_rect(0, 0, 10.6, 3.5, 0.5, color="muted", width=0.7, fill=tint("accent", 0.93))
     c.label((0.3, 3.15), r"\mathcal{C}", pos="right", size="small", gap=0)
-    n, m = (5.9, 1.6), (9.2, 1.6)
+    n, m = (6.1, 1.6), (9.5, 1.6)
     for y, name in ((2.75, r"\mathfrak{N}_{\Delta}"), (1.6, r"\mathfrak{N}_{\Delta'}"),
                     (0.45, r"\mathfrak{N}_{\Delta''}")):
-        p = (1.9, y)
+        p = (1.7, y)
         c.point(p, r=2.2)
         c.label(p, name, pos="left", size="footnotesize", gap=5)
         q = (n[0] - 0.17, n[1] + (y - n[1]) * 0.045)

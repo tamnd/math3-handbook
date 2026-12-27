@@ -43,7 +43,7 @@ def hyperreal(c):
     for s in (1, -1):
         u = (math.cos(base + s * off), math.sin(base + s * off))
         assert abs((x0 * u[0] + y * u[1]) + dr) < 1e-9
-        c.segment((-small * u[0], -small * u[1]), (x0 - big * u[0], y - big * u[1]), color="accent", width=0.6)
+        c.segment((small * u[0], small * u[1]), (x0 + big * u[0], y + big * u[1]), color="accent", width=0.6)
     c.path([(-5.6, 0), (5.6, 0)], color="ink", width=0.8, arrow="<->")
     c.label((5.6, 0), r"{}^*\mathbb{R}", pos="right", size="small", gap=4)
     for k, name in ((-1, "r - 1"), (0, "r"), (1, "r + 1")):

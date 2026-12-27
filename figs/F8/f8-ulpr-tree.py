@@ -43,15 +43,17 @@ def tree(c):
     for k in range(DEPTH):
         for s in LEVEL[k]:
             for d in "01":
+                if s + d in branch(F) or s + d in branch(G):
+                    continue
                 c.segment(at(s), at(s + d), color="muted", width=0.6)
     for k in range(DEPTH + 1):
         for s in LEVEL[k]:
             marked = s in branch(F) or s in branch(G)
             c.point(at(s), r=2.4 if marked else 1.5, color="accent" if marked else "ink")
         c.text((-0.25, -h * k), f"level {k}", pos="left", size="footnotesize", gap=2)
-    for s, dash, off in ((F, "solid", -0.05), (G, "dashed", 0.05)):
+    for s, dash, off in ((F, "solid", -0.07), (G, "dashed", 0.07)):
         pts = [at(v, off if len(v) <= 1 else 0) for v in branch(s)]
         c.polyline(pts, color="accent", width=1.5, dash=dash)
         c.label(at(s), "f" if s == F else "g", pos="below", size="small", color="accent", gap=5)
-    for x in (0.125, 0.55, 0.875):
+    for x in (1 / 32, 0.5, 31 / 32):
         c.label((x * W, -h * DEPTH - 0.38), r"\vdots", pos="center", size="footnotesize", color="muted")
