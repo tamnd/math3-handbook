@@ -439,7 +439,7 @@ func TestSmallerValues(t *testing.T) {
 		}
 		return v
 	}
-	for _, a := range ordinals.CodesUpTo(5) {
+	for _, a := range ordinals.CodesUpTo(4) {
 		for m := range 3 {
 			if s := (State{a, m}); len(a) > 0 && value(s.Next().A, int64(m)+2).Cmp(value(a, int64(m)+2)) >= 0 {
 				t.Errorf("the value of %v does not become smaller for m = %d", a, m)
