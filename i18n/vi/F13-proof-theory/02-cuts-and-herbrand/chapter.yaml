@@ -1,0 +1,9 @@
+title: "Khử cắt cho logic bậc nhất và định lý Herbrand"
+budget: 44
+concepts: [one-sided-sequent-calculus, negation-normal-form, cut-rank, herbrand-theorem, herbrand-normal-form, skolemization, midsequent-theorem]
+figures: [f13-focl-opening, f13-focl-rules, f13-focl-inversion, f13-focl-reduction, f13-focl-growth, f13-focl-herbrand, f13-focl-midsequent, f13-focl-interpolation, f13-focl-lower-bound]
+sources: [gentzen1935, gentzen1935b, herbrand1930, craig1957, tait1968, schwichtenberg1977, statman1979b, orevkov1982, takeuti1987, buss1995, buss1998, troelstra2000, avigad2022]
+source: content/F13-proof-theory/02-cuts-and-herbrand/chapter.yaml
+source_hash: "5cd0c9a0"
+translator: agent
+reviewed_by: ""

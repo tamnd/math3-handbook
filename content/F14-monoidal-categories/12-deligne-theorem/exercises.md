@@ -43,7 +43,7 @@ Let $S_3$ act on $V = K^3$, with $K$ of characteristic 0. Find the dimension of 
 :::
 
 ::: exercise exr:dlgn-lean {level=2 lean=true}
-Prove @eq:dlgn-cycles for the transposition of two factors of a vector space. The map `TensorProduct.comm K M M` is the swap.
+Prove @eq:dlgn-cycles for the transposition of the two factors of the tensor product of a vector space with itself. The map `TensorProduct.comm K M M` is the swap.
 
 ```lean
 import Mathlib.LinearAlgebra.Trace

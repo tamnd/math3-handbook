@@ -1,0 +1,12 @@
+key: jensenkorte1982
+type: article
+authors: [Per M. Jensen, Bernhard Korte]
+title: Complexity of Matroid Property Algorithms
+journal: SIAM Journal on Computing
+volume: 11
+number: 1
+year: 1982
+pages: 184-190
+doi: 10.1137/0211014
+open: false
+note: Shows for many questions about matroids that no algorithm answers them with polynomially many calls of an independence oracle.

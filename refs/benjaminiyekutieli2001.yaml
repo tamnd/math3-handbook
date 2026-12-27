@@ -1,0 +1,12 @@
+key: benjaminiyekutieli2001
+type: article
+authors: [Yoav Benjamini, Daniel Yekutieli]
+title: "The control of the false discovery rate in multiple testing under dependency"
+journal: The Annals of Statistics
+volume: 29
+number: 4
+year: 2001
+pages: 1165-1188
+doi: 10.1214/aos/1013699998
+open: true
+note: "Proves the bound for the rule of Benjamini and Hochberg under positive regression dependence on the true hypotheses, and gives a rule that is valid under every dependence."

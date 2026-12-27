@@ -1,0 +1,8 @@
+# The labels of figs/C7/c7-tuni-opening.py in Vietnamese.
+hour: 'giờ'
+pay: 'tiền công'
+people: 'số người'
+needed: 'cần'
+there: 'có mặt'
+alt:
+  c7-tuni-opening: 'Tám cột cho các giờ 1 đến 8. Sáu thanh ngang cho thấy các ca: A gồm các giờ 1 đến 4, B 3 đến 6, C 5 đến 8, D 1 đến 2, E 4 đến 5 và F 6 đến 8. Bên phải là tiền công 9, 8, 9, 5, 4, 7 và số người 2, 1, 1, 0, 2, 2. Thanh của D không tô màu. Hai hàng ở dưới cùng cho thấy số người cần, 2, 2, 3, 5, 4, 3, 3, 2, và số người có mặt, 2, 2, 3, 5, 4, 4, 3, 3.'
