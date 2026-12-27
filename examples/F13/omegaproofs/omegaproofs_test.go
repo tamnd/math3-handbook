@@ -58,7 +58,7 @@ func TestSmall(t *testing.T) {
 }
 
 // TestTwenty is the exercise on the first twenty names: the path for Small(n) has 2n + 4 names
-// for n from 1 to 9.
+// for n from 1 to 9, and the second premise of each step for ∧ on it is an axiom with the ordinal w.
 func TestTwenty(t *testing.T) {
 	for n := 1; n < 10; n++ {
 		want(t, len(Path(WithoutCuts(Small(n)), 100, first)), fmt.Sprint(2*n+4))
@@ -67,6 +67,15 @@ func TestTwenty(t *testing.T) {
 	want(t, p[3].Ord(), "w^(w^16)")
 	want(t, p[18].Ord(), "w^w")
 	want(t, p[19].Rule(), "axiom")
+
+	for n := 1; n < 10; n++ {
+		p := Path(WithoutCuts(Small(n)), 100, first)
+		for i := 4; i < len(p)-1; i += 2 {
+			q := p[i].Part(1)
+			want(t, q.Rule(), "axiom")
+			want(t, q.Ord(), "w")
+		}
+	}
 }
 
 // TestHeights has the heights of Section 4.4 for a formula A of rank r: 2r + 2n for the tooth n, w for the comb,
