@@ -19261,9 +19261,6 @@ symbols:
     concept: cross-validation
     volume: P7
   # C7 Combinatorial Optimization, Chapter 10
-  - latex: 'H_k'
-    meaning: 'the harmonic number 1 + 1/2 + ... + 1/k'
-    volume: C7
   - latex: '\mathbb{E}(.)'
     meaning: 'the expected weight of the true clauses for the probabilities p of the variables, as \mathbb{E}(p)'
     concept: maximum-satisfiability
@@ -19271,10 +19268,6 @@ symbols:
   - latex: 'y_U'
     meaning: 'the dual variable of the cut \delta(U), the width of a moat'
     concept: primal-dual-method
-    volume: C7
-  - latex: '\alpha_j'
-    meaning: 'the amount that a client j pays in a facility location problem'
-    concept: facility-location-problem
     volume: C7
   - latex: 'T^*'
     meaning: 'the smallest integer for which the program for jobs on machines has a solution'

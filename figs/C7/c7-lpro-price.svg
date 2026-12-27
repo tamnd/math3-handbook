@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.25pt" height="151.56pt" viewBox="0 0 320.25 151.56">
 <!-- figure c7-lpro-price from figs/C7/c7-lpro-price.py, function price; fig:lpro-price -->
-<metadata id="m3-figure">{"name": "c7-lpro-price", "source": "figs/C7/c7-lpro-price.py", "function": "price", "labels": ["fig:lpro-price"], "sha256": "f1d2f28d8e3375b09cc07bfbe743dbd8810ae15dd28daa7eaf9a47cfdb6b9bd1", "alt": "(a) A square with the towns a, b, c, d and the weights 3, 4, 2, 5. The road ab pays 3, bc pays 1, cd pays 1 and ad pays 0. The towns a, b, c are filled and d is empty. (b) Four columns of the heights 3, 4, 2 and 5. The column a is filled by ab with 3. The column b is filled by ab with 3 and bc with 1. The column c is filled by bc with 1 and cd with 1. The column d has only 1 from cd and is empty above."}</metadata>
+<metadata id="m3-figure">{"name": "c7-lpro-price", "source": "figs/C7/c7-lpro-price.py", "function": "price", "labels": ["fig:lpro-price"], "sha256": "3f74df80e9015cddab85c7ed8a6969af9ef8df4e850a0620a14283329f7b1d96", "alt": "(a) A square with the towns a, b, c, d and the weights 3, 4, 2, 5. The road ab pays 3, bc pays 1, cd pays 1 and ad pays 0. The towns a, b, c are filled and d is empty. (b) Four columns of the heights 3, 4, 2 and 5. The column a is filled by ab with 3. The column b is filled by ab with 3 and bc with 1. The column c is filled by bc with 1 and cd with 1. The column d has only 1 from cd and is empty above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -184,14 +184,14 @@
 <path fill="#c6c0df" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 313.83 -116.28 L 336 -116.28 L 336 -96.13 L 313.83 -96.13 Z M 313.83 -116.28 " transform="matrix(0.997, 0, 0, -0.997, -18.089, -1.668)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 313.83 -116.28 L 336 -116.28 L 336 -15.56 L 313.83 -15.56 Z M 313.83 -116.28 " transform="matrix(0.997, 0, 0, -0.997, -18.089, -1.668)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="205.595" y="86.87"/>
-<use xlink:href="#glyph-2-1" x="209.227" y="86.87"/>
+<use xlink:href="#glyph-2-0" x="207.14" y="86.87"/>
+<use xlink:href="#glyph-2-1" x="210.772" y="86.87"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="215.352" y="86.87"/>
+<use xlink:href="#glyph-3-0" x="214.69" y="86.87"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="221.742" y="86.87"/>
+<use xlink:href="#glyph-3-1" x="220.197" y="86.87"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="213.476" y="123.845"/>
@@ -200,24 +200,24 @@
 <use xlink:href="#glyph-0-0" x="213.44" y="49.268"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="235.697" y="86.87"/>
-<use xlink:href="#glyph-2-1" x="239.329" y="86.87"/>
+<use xlink:href="#glyph-2-0" x="237.242" y="86.87"/>
+<use xlink:href="#glyph-2-1" x="240.874" y="86.87"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="245.454" y="86.87"/>
+<use xlink:href="#glyph-3-0" x="244.792" y="86.87"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="251.844" y="86.87"/>
+<use xlink:href="#glyph-3-1" x="250.299" y="86.87"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="235.812" y="46.705"/>
-<use xlink:href="#glyph-2-2" x="239.73" y="46.705"/>
+<use xlink:href="#glyph-2-1" x="237.357" y="46.705"/>
+<use xlink:href="#glyph-2-2" x="241.275" y="46.705"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="245.339" y="46.705"/>
+<use xlink:href="#glyph-3-0" x="244.677" y="46.705"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-2" x="251.728" y="46.705"/>
+<use xlink:href="#glyph-3-2" x="250.184" y="46.705"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="243.417" y="126.16"/>
@@ -226,24 +226,24 @@
 <use xlink:href="#glyph-0-3" x="243.543" y="29.243"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="265.942" y="106.966"/>
-<use xlink:href="#glyph-2-2" x="269.86" y="106.966"/>
+<use xlink:href="#glyph-2-1" x="267.487" y="106.966"/>
+<use xlink:href="#glyph-2-2" x="271.405" y="106.966"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="275.469" y="106.966"/>
+<use xlink:href="#glyph-3-0" x="274.807" y="106.966"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-2" x="281.858" y="106.966"/>
+<use xlink:href="#glyph-3-2" x="280.314" y="106.966"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="265.89" y="86.866"/>
-<use xlink:href="#glyph-2-3" x="269.292" y="86.866"/>
+<use xlink:href="#glyph-2-2" x="267.436" y="86.866"/>
+<use xlink:href="#glyph-2-3" x="270.837" y="86.866"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="275.521" y="86.866"/>
+<use xlink:href="#glyph-3-0" x="274.858" y="86.866"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-2" x="281.91" y="86.866"/>
+<use xlink:href="#glyph-3-2" x="280.366" y="86.866"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="273.838" y="123.845"/>
@@ -252,14 +252,14 @@
 <use xlink:href="#glyph-0-4" x="273.673" y="69.407"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="296.021" y="106.962"/>
-<use xlink:href="#glyph-2-3" x="299.422" y="106.962"/>
+<use xlink:href="#glyph-2-2" x="297.566" y="106.962"/>
+<use xlink:href="#glyph-2-3" x="300.968" y="106.962"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="305.651" y="106.962"/>
+<use xlink:href="#glyph-3-0" x="304.989" y="106.962"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-2" x="312.041" y="106.962"/>
+<use xlink:href="#glyph-3-2" x="310.496" y="106.962"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="303.62" y="126.16"/>
