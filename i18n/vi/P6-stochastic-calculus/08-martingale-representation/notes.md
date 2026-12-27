@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/P6-stochastic-calculus/08-martingale-representation/notes.md
-source_hash: "7e9ec3ef"
+source_hash: "0ce581a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Wiener đưa ra khái niệm hỗn loạn thuần nhất, tức là các bao tuy
 
 ## Đi tiếp từ đây
 
-Chương 11 áp dụng @thm:mrep-martingale dưới một độ đo mới để chứng tỏ rằng mọi quyền lợi tài chính bình phương khả tích trong mô hình Black-Scholes đều có thể được phòng hộ. Quyển P8 Xác suất nhiều chiều phát triển các cận cho hỗn loạn Wiener được nêu trong Mục 8.4. Các tích của các hỗn loạn Wiener, tức là các tích Wick, thuộc về quyển P11 Phương trình đạo hàm riêng ngẫu nhiên, đang được lên kế hoạch. Mục 9.7 trở lại với phương trình Tanaka, ở đó không có nghiệm nào thích nghi với bộ lọc đầy đủ hóa của $B$. Bộ lọc của nghiệm lớn hơn bộ lọc của chuyển động Brown dẫn động nó, như trong Mục 8.6.
+Chương 11 áp dụng @thm:mrep-martingale dưới một độ đo mới để chứng tỏ rằng mọi quyền lợi tài chính bình phương khả tích trong mô hình Black-Scholes đều có thể được phòng hộ. Quyển P8 Xác suất nhiều chiều phát triển các cận cho hỗn loạn Wiener được nêu trong Mục 8.4. Các tích Wick của các hỗn loạn Wiener thuộc về quyển P11 Phương trình đạo hàm riêng ngẫu nhiên, đang được lên kế hoạch. Mục 9.7 trở lại với phương trình Tanaka, ở đó không có nghiệm nào thích nghi với bộ lọc đầy đủ hóa của $B$. Bộ lọc của nghiệm lớn hơn bộ lọc của chuyển động Brown dẫn động nó, như trong Mục 8.6.
 
 ## Sách khác
 

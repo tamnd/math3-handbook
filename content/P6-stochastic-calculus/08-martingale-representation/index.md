@@ -4,7 +4,7 @@ title: "Martingale representation"
 
 Chapter 2 built the integral $\int H \, dB$ from a process $H$. This chapter goes the other way. Take a variable $F$ that depends on the path of a Brownian motion $B$ up to a time $T$, such as $B_T^3$ or the sign of $B_T$. Is $F$ a constant plus an integral $\int_0^T H \, dB$, and which $H$? For the filtration of $B$ the answer is yes, for every square-integrable $F$, with one $H$. Section 8.1 finds it for $B_1^3$ by hand.
 
-Itô's theorem in Section 8.2 says this. Its proof is short: the represented variables form a closed subspace by the isometry, and the exponentials of Chapter 3 lie in it and are dense (@fig:mrep-dense).
+Itô's theorem in Section 8.2 says this. Its proof is short: the represented variables form a closed subspace by the isometry, and the exponentials of Chapter 3 lie in it and have a dense linear span (@fig:mrep-dense).
 
 ::: figure fig:mrep-dense {fig=p6-mrep-dense width=0.95 panels=2}
 (a) The represented variables $R$ form a closed subspace of $L^2(\mathcal{F}_T)$, here a plane, with the exponentials of step functions in it. A variable $Z$ orthogonal to $R$ stands at a right angle to the plane. (b) The steps of the proof: the exponentials lie in $R$ by Itô's formula, $R$ is closed by the isometry, and a $Z$ orthogonal to the exponentials is $0$.

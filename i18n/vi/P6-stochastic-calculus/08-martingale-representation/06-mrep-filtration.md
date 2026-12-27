@@ -1,7 +1,7 @@
 ---
 title: "Bộ lọc Brown"
 source: content/P6-stochastic-calculus/08-martingale-representation/06-mrep-filtration.md
-source_hash: "4f3c5478"
+source_hash: "fcfcee60"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Biến bên trong không âm, và dương ở nơi $\rho < \tau$, nên $\rho = \
 Đặt $\tau_n = \inf \{ t : Z_t \le 1/n \}$. Đây là các thời điểm dừng tăng theo $n$, và $\tau_n \le \log n$, vì $Z_t \le e^{-t}$. Nếu $\tau < \infty$ thì $Z_{\tau_n} \le 1/n$ trong khi $Z_0 = \mathbb{E} Y > 0$, nên với $1/n < Z_0$, tính liên tục của $Z$ cho $Z_{\tau_n} = 1/n > 0 = Z_\tau$ và $\tau_n < \rho = \tau$; các thời điểm $\tau_n$ còn lại, chỉ có hữu hạn, đều bằng $0 < \tau$. Nếu $\tau = \infty$ thì $\tau_n \le \log n < \tau$. Đặt $\tau_\infty = \lim_n \tau_n \le \tau$. Trên $\{ \tau_\infty < \infty \}$, tính liên tục cho $Z_{\tau_\infty} = \lim_n Z_{\tau_n} = 0$, nên $\tau_\infty \ge \rho = \tau$. Vậy $\tau_n \uparrow \tau$ hầu chắc chắn.
 :::
 
-Chứng minh không dùng gì về $B$ ngoài việc mọi martingale đối với bộ lọc là liên tục và mọi biến cố của $\mathcal{F}_0$ có xác suất $0$ hoặc $1$. Với một bộ lọc lớn hơn, điều đó không còn đúng, và sự biểu diễn cũng vậy.
+Chứng minh không dùng gì về $B$ ngoài việc mọi martingale đối với bộ lọc là liên tục và mọi biến cố của $\mathcal{F}_0$ có xác suất $0$ hoặc $1$. Với một bộ lọc lớn hơn, điều đó có thể không còn đúng, và sự biểu diễn cũng vậy.
 
 ::: example ex:mrep-larger (Một đồng xu bên cạnh quỹ đạo)
 Cho $\xi$ là một đồng xu cân đối, $\mathbb{P}(\xi = 1) = \mathbb{P}(\xi = -1) = \frac12$, độc lập với $B$. Đặt $\mathcal{G}_t = \mathcal{F}_t$ với $t < 1$ và $\mathcal{G}_t = \sigma(\mathcal{F}_t \cup \sigma(\xi))$ với $t \ge 1$. Đồng xu được tiết lộ tại thời điểm $1$ (@fig:mrep-filtration). Khi đó $B$ vẫn là một chuyển động Brown đối với $(\mathcal{G}_t)$. Lấy $s \ge 1$ và $t > s$. Số gia $B_t - B_s$ độc lập với $\mathcal{F}_s$, theo lập luận sau @def:mrep-brownian-filtration. Thật vậy, với một tập Borel $A$, $C \in \mathcal{F}_s$ và $e = \pm 1$, ta có $\mathbb{P}(B_t - B_s \in A, C, \xi = e) = \mathbb{P}(\xi = e) \mathbb{P}(B_t - B_s \in A) \mathbb{P}(C)$, vì $\xi$ độc lập với $\mathcal{F}_\infty$ và $B_t - B_s$ độc lập với $\mathcal{F}_s$; các tập $C \cap \{\xi = e\}$ lập thành một π-hệ sinh ra $\mathcal{G}_s$, nên @thm:salg-pi-lambda cho tính độc lập.

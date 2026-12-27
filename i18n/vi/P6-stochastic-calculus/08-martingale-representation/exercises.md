@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P6-stochastic-calculus/08-martingale-representation/exercises.md
-source_hash: "dcaa3481"
+source_hash: "617193b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Cho $0 < s < t$ và $f \in C^1(\mathbb{R}^2)$ với điều kiện tăng trưở
 :::
 
 ::: exercise exr:mrep-coin {level=2}
-Trong @ex:mrep-larger, hãy chứng tỏ rằng mọi $F \in L^2(\mathcal{G}_2)$ có dạng $F = F_1 + \xi F_2$ với $F_1, F_2 \in L^2(\mathcal{F}_2)$, và tìm biểu diễn của $F$ thành một hằng số cộng với một tích phân theo $B$ cộng với một bội của $\xi$. Hãy chứng tỏ rằng $\tau = 1$ trên $\{ \xi = 1 \}$ và $\tau = \infty$ trên $\{ \xi = -1 \}$ là một thời điểm dừng đối với $(\mathcal{G}_t)$ mà không khả đoán.
+Trong @ex:mrep-larger, hãy chứng tỏ rằng mọi $F \in L^2(\mathcal{G}_2)$ có dạng $F = F_1 + \xi F_2$ với $F_1, F_2 \in L^2(\mathcal{F}_2)$, và tìm biểu diễn của $F$ thành một hằng số cộng với một tích phân theo $B$ cộng với $\xi$ nhân với một biến của $L^2(\mathcal{F}_1)$. Hãy chứng tỏ rằng $\tau = 1$ trên $\{ \xi = 1 \}$ và $\tau = \infty$ trên $\{ \xi = -1 \}$ là một thời điểm dừng đối với $(\mathcal{G}_t)$ mà không khả đoán.
 :::
 
 ::: exercise exr:mrep-maximum {level=3}

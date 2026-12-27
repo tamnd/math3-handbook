@@ -1,7 +1,7 @@
 ---
 title: "Công thức Clark-Ocone"
 source: content/P6-stochastic-calculus/08-martingale-representation/05-mrep-clark-ocone.md
-source_hash: "b83c83ba"
+source_hash: "f43e10ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ trong đó $X_r = (B_{r \wedge t_1}, \dots, B_{r \wedge t_{n-1}}, B_r)$.
 
 Trên $[t_{n-1}, t]$, $n - 1$ tọa độ đầu của $X$ là hằng số và tọa độ cuối là $B$. Công thức Itô có biến thời gian (@cor:itof-time, cho $X$ trên $[0, t]$ với $t < t_n$, nơi $v$ thuộc lớp $C^{1,2}$; các tích phân theo $dX^i$, $i < n$, bằng $0$ trên $[t_{n-1}, t]$) và phương trình truyền nhiệt để lại
 $$ v(t, X_t) = v(t_{n-1}, X_{t_{n-1}}) + \int_{t_{n-1}}^t \partial_n v(r, X_r) \, dB_r \qquad (t_{n-1} \le t < t_n) . $$
-Với $r \in (t_{n-1}, t_n]$, chỉ còn số hạng cuối của @eq:mrep-malliavin, nên $\partial_n v(r, X_r) = \mathbb{E}[D_r F \mid \mathcal{F}_r]$, đây là một quá trình liên tục và thích nghi, thỏa mãn $\mathbb{E} (\partial_n v(r, X_r))^2 \le \mathbb{E} (\partial_n f)^2$. Cho $t \uparrow t_n$. Các tích phân hội tụ trong $L^2$ theo phép đẳng cự. Vì $v(t, \cdot) \to f$ đều địa phương và $\lvert v(t, X_t) \rvert \le C' e^{C' \sup_{r \le T} \lvert B_r \rvert}$, một biến thuộc $L^2$ theo @prop:ctm-doob, vế trái hội tụ tới $F$ trong $L^2$ theo hội tụ bị trội. Vậy
+Với $r \in (t_{n-1}, t_n)$, chỉ còn số hạng cuối của @eq:mrep-malliavin, nên $\partial_n v(r, X_r) = \mathbb{E}[D_r F \mid \mathcal{F}_r]$, đây là một quá trình liên tục và thích nghi, thỏa mãn $\mathbb{E} (\partial_n v(r, X_r))^2 \le \mathbb{E} (\partial_n f)^2$. Cho $t \uparrow t_n$. Các tích phân hội tụ trong $L^2$ theo phép đẳng cự. Vì $v(t, \cdot) \to f$ đều địa phương và $\lvert v(t, X_t) \rvert \le C' e^{C' \sup_{r \le T} \lvert B_r \rvert}$, một biến thuộc $L^2$ theo @prop:ctm-doob, vế trái hội tụ tới $F$ trong $L^2$ theo hội tụ bị trội. Vậy
 $$ F = G + \int_{t_{n-1}}^{t_n} \mathbb{E}[D_r F \mid \mathcal{F}_r] \, dB_r , \qquad G = \mathbb{E}[F \mid \mathcal{F}_{t_{n-1}}] = g(B_{t_1}, \dots, B_{t_{n-1}}) , $$
 với $g(x_1, \dots, x_{n-1}) = v(t_{n-1}, x_1, \dots, x_{n-1}, x_{n-1})$. Nếu $n = 1$ thì $G = v(0, 0) = \mathbb{E} F$, và @eq:mrep-clark-ocone đúng, vì $D_r F = 0$ với $r > t_1$.
 

@@ -5165,6 +5165,7 @@ Words that need a choice:
 | linear quadratic regulator; optimal stopping | bộ điều chỉnh tuyến tính bậc hai, as in Section 5.1 (N4); dừng tối ưu |
 | option; European call, European put | quyền chọn; quyền chọn mua kiểu châu Âu, quyền chọn bán kiểu châu Âu |
 | strike; maturity; payoff | giá thực hiện; ngày đáo hạn; khoản chi trả |
+| claim (contingent claim, in finance; Chapter 8, and Chapter 11 uses it) | quyền lợi tài chính |
 | portfolio; self-financing strategy; hedge | danh mục đầu tư; chiến lược tự tài trợ; phòng hộ |
 | arbitrage, arbitrage opportunity | kinh doanh chênh lệch giá, cơ hội kinh doanh chênh lệch giá |
 | complete market; equivalent martingale measure; market price of risk | thị trường đầy đủ; độ đo martingale tương đương; giá thị trường của rủi ro |

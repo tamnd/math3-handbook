@@ -49,7 +49,7 @@ Let $0 < s < t$ and $f \in C^1(\mathbb{R}^2)$ with the growth bound of @def:mrep
 :::
 
 ::: exercise exr:mrep-coin {level=2}
-In @ex:mrep-larger, show that every $F \in L^2(\mathcal{G}_2)$ is $F = F_1 + \xi F_2$ with $F_1, F_2 \in L^2(\mathcal{F}_2)$, and find the representation of $F$ as a constant plus an integral against $B$ plus a multiple of $\xi$. Show that $\tau = 1$ on $\{ \xi = 1 \}$ and $\tau = \infty$ on $\{ \xi = -1 \}$ is a stopping time of $(\mathcal{G}_t)$ that is not predictable.
+In @ex:mrep-larger, show that every $F \in L^2(\mathcal{G}_2)$ is $F = F_1 + \xi F_2$ with $F_1, F_2 \in L^2(\mathcal{F}_2)$, and find the representation of $F$ as a constant plus an integral against $B$ plus $\xi$ times a variable of $L^2(\mathcal{F}_1)$. Show that $\tau = 1$ on $\{ \xi = 1 \}$ and $\tau = \infty$ on $\{ \xi = -1 \}$ is a stopping time of $(\mathcal{G}_t)$ that is not predictable.
 :::
 
 ::: exercise exr:mrep-maximum {level=3}

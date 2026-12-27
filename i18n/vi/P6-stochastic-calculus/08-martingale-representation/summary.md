@@ -1,13 +1,13 @@
 ---
 title: Tóm tắt
 source: content/P6-stochastic-calculus/08-martingale-representation/summary.md
-source_hash: "48b0977a"
+source_hash: "a878d292"
 translator: agent
 reviewed_by: ""
 ---
 
 - Lập phương của $B_1$ là một tích phân: $B_1^3 = \int_0^1 3 (B_s^2 + 1 - s) \, dB_s$, vì $B_t^3 + 3 (1 - t) B_t$ là một martingale (@eq:mrep-cube). Trên một quỹ đạo với hạt giống $2028$, $B_1^3 = 1.5002$ và các tổng trái kết thúc tại $1.5335$ (@ex:mrep-cube).
-- Với bộ lọc Brown (@def:mrep-brownian-filtration), mọi $F \in L^2(\mathcal{F}_T)$ bằng $\mathbb{E} F + \int_0^T H \, dB$ với một $H \in L^2(B^T)$ duy nhất (@thm:mrep-ito). Chứng minh cho thấy các hàm mũ của quỹ đạo trù mật (@lem:mrep-dense). Với $F = e^{B_1}$, hàm dưới dấu tích phân là $e^{B_s + (1 - s)/2}$ (@ex:mrep-exp).
+- Với bộ lọc Brown (@def:mrep-brownian-filtration), mọi $F \in L^2(\mathcal{F}_T)$ bằng $\mathbb{E} F + \int_0^T H \, dB$ với một $H \in L^2(B^T)$ duy nhất (@thm:mrep-ito). Chứng minh cho thấy bao tuyến tính của các hàm mũ của quỹ đạo là trù mật (@lem:mrep-dense). Với $F = e^{B_1}$, hàm dưới dấu tích phân là $e^{B_s + (1 - s)/2}$ (@ex:mrep-exp).
 - Mọi martingale và mọi martingale địa phương liên tục của bộ lọc Brown đều liên tục và bằng $M_0 + \int H \, dB$ (@thm:mrep-martingale). Hàm dưới dấu tích phân của $\mathbf{1}_{\{B_1 > 0\}}$ là $\varphi(B_s/\sqrt{1 - s})/\sqrt{1 - s}$ (@ex:mrep-digital).
 - Các tích phân bội $I_n(f)$ của các hàm đối xứng $f \in L^2([0, T]^n)$ thỏa mãn $\mathbb{E} I_n(f) I_m(g) = \delta_{nm} \, n! \langle f, g \rangle$ (@def:mrep-multiple-integral). Các tích cho các đa thức Hermite, $I_n(\mathbf{1}_{[0, 1]^n}) = \mathrm{He}_n(B_1)$ (@prop:mrep-hermite), và $\mathrm{He}_3(B_1) = 3 \int_0^1 (B_s^2 - s) \, dB_s$ (@ex:mrep-hermite-three).
 - $L^2(\mathcal{F}_T)$ là tổng trực giao của các hỗn loạn Wiener, với $\mathbb{E} F^2 = \sum_n n! \lVert f_n \rVert^2$ (@thm:mrep-chaos). Với $e^{B_1 - 1/2} = \sum_n \mathrm{He}_n(B_1)/n!$, hỗn loạn Wiener bậc $n$ có mômen bậc hai $1/n!$, và việc cắt sau bậc $4$ để lại sai số $0.099742$ trong $L^2$ (@ex:mrep-exp-chaos).

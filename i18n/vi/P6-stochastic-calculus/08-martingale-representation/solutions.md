@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P6-stochastic-calculus/08-martingale-representation/solutions.md
-source_hash: "ce4ac68f"
+source_hash: "300245f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -117,7 +117,7 @@ Viết $F$ và $G$ thành các hàm $f$ và $g$ của các giá trị tại hợ
 ::: solution exr:mrep-ou
 Với $\sigma = \sqrt{1 - e^{-2u}}$, $\int e^{\theta (e^{-u} x + \sigma y) - \theta^2/2} \varphi(y) \, dy = e^{\theta e^{-u} x - \theta^2 e^{-2u}/2} = \sum_n (\theta e^{-u})^n \mathrm{He}_n(x)/n!$. So sánh các hệ số của $\theta^n$, ta được $P_u \mathrm{He}_n = e^{-n u} \mathrm{He}_n$; ta được phép lấy tích phân chuỗi theo từng số hạng, vì $\sum_n \lvert \theta \rvert^n \lvert \mathrm{He}_n(x) \rvert / n!$ bị chặn bởi một hằng số nhân với $e^{c \lvert x \rvert}$ với mỗi $\theta$.
 
-Với quỹ đạo, $X_T$ trở thành $e^{-u} X_T + \sigma X'_T$ với $X'_T = \int f \, dB'$ độc lập và có phân phối $N(0, V_T)$. Trung bình theo $B'$ là $\exp(e^{-u} X_T - e^{-2u} V_T/2)$. Hàm sinh @eq:itof-space-time với $\theta$ thay bằng $\lambda \theta$ cho $H_n(\lambda^2 V, \lambda X) = \lambda^n H_n(V, X)$, nên
+Với quỹ đạo, $X_T$ trở thành $e^{-u} X_T + \sigma X'_T$ với $X'_T = \int f \, dB'$ độc lập với $X_T$ và có phân phối $N(0, V_T)$. Trung bình theo $B'$ là $\exp(e^{-u} X_T - e^{-2u} V_T/2)$. Hàm sinh @eq:itof-space-time với $\theta$ thay bằng $\lambda \theta$ cho $H_n(\lambda^2 V, \lambda X) = \lambda^n H_n(V, X)$, nên
 $$ \sum_n e^{-n u} \frac{I_n(f^{\otimes n})}{n!} = \sum_n \frac{H_n(e^{-2u} V_T, e^{-u} X_T)}{n!} = \exp \big( e^{-u} X_T - e^{-2u} V_T/2 \big) , $$
 trong đó chuỗi hội tụ trong $L^2$ như trong chứng minh của @thm:mrep-chaos. Cả hai vế xác định các toán tử bị chặn trên $L^2(\mathcal{F}_T)$: toán tử ở vế trái nhân hỗn loạn Wiener bậc $n$ với $e^{-n u}$. Toán tử ở vế phải có chuẩn không quá $1$ theo bất đẳng thức Jensen, vì $e^{-u} B + \sigma B'$ lại là một chuyển động Brown. Chúng bằng nhau trên bao tuyến tính của các hàm mũ này. Bao tuyến tính đó trù mật theo @lem:mrep-dense và Bước 3 trong chứng minh của @thm:mrep-ito, nên chúng bằng nhau trên $L^2(\mathcal{F}_T)$.
 :::
