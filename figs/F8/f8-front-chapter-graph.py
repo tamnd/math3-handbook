@@ -13,7 +13,7 @@ from mhb.figlib import FULL, figure, tint
 
 TITLES = {1: "Models and maps", 2: "Compactness", 3: "Ultraproducts", 4: "Elimination", 5: "Closed fields",
           6: "Real fields", 7: "Types", 8: "Countable models", 9: "Random graph", 10: "Morley rank",
-          11: "Morley's theorem", 12: "Stability", 13: "O-minimality"}
+          11: "Categoricity", 12: "Stability", 13: "O-minimality"}
 PARTS = {"I": [1, 2, 3], "II": [4, 5, 6], "III": [7, 8, 9], "IV": [10, 11], "V": [12, 13]}
 MILESTONE = {11}  # the chapter that has the milestone
 # The chapters that each chapter uses, from the section plans of docs/plan/85_f8.md, Sections 3 and 4.
