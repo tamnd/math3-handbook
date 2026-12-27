@@ -26,7 +26,7 @@ title: Summary
 | $k_\Omega$ | the kernel on the diagonal, $k_\Omega(z) = K_\Omega(z, z)$ | @sec:berg-metric |
 | $g_{j\bar k}$, $\lvert v \rvert_z$ | the Bergman metric, and the length of $v$ at $z$ | @sec:berg-metric |
 | $d_\Omega(z, w)$ | the Bergman distance | @sec:berg-metric |
-| $G_\Omega$ | the invariant function $\det(g_{j\bar k}) / k_\Omega$ | @sec:berg-metric |
+| $G_\Omega$ | the determinant of $(g_{j\bar k})$ divided by $k_\Omega$, an invariant of biholomorphic maps | @sec:berg-metric |
 | $H_p$ | the complex tangent space of a hypersurface at $p$ | @sec:berg-hypersurface |
-| $L$, $\bar L$ | a tangential Cauchy-Riemann field and its conjugate | @sec:berg-hypersurface |
+| $L$ | a tangential Cauchy-Riemann field | @sec:berg-hypersurface |
 | $\bar\partial_b$ | the operator that $\bar\partial$ gives on a hypersurface | @sec:berg-lewy |
