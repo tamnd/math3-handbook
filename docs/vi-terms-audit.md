@@ -5999,6 +5999,11 @@ Words that the chapters added:
 | 7 | automorphism; doubly stochastic; dent | tự đẳng cấu; ngẫu nhiên kép; chỗ lõm |
 | 7 | toric variety; fan; sector (between two rays) | đa tạp đại số toric; quạt; miền góc, since hình quạt is a bounded sector |
 | 7 | Hirzebruch surface | mặt Hirzebruch |
+| 8 | skate; blade | giày trượt; lưỡi giày |
+| 8 | coorientable; circle bundle; plane field | đối định hướng được; phân thớ đường tròn; trường mặt phẳng |
+| 8 | strand (of a knot); branch (of a front); zigzag | sợi; nhánh; đoạn răng cưa |
+| 8 | loose (Legendrian knot); flexible; rigid | lỏng; mềm dẻo; cứng |
+| 8 | contact Hamiltonian; helix; heuristic argument | hàm Hamilton tiếp xúc; đường xoắn ốc; lập luận kinh nghiệm |
 
 Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
 

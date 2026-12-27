@@ -49,7 +49,7 @@ $$ p = \frac{dz}{dq} . $$ {#eq:cntc-front}
 - Ở nơi mà $q' = 0$ thì cũng có $z' = 0$, và khi đó $p' \ne 0$ với một đường cong có đạo hàm không bao giờ bằng $0$. Nếu $q'' \ne 0$ ở đó thì hình chiếu front có một *điểm lùi*. Mô hình là $q = t^2$, $p = t$, $z = \frac23t^3$. Hình chiếu front quay ngược lại theo $q$, và hai nhánh của nó có một tiếp tuyến chung.
 - Định hướng của $\mathbb{R}^3$ là định hướng của $\alpha_0 \wedge d\alpha_0 = dq \wedge dp \wedge dz$. Nếu ta vẽ $q$ sang phải và $z$ lên trên thì hướng về phía người đọc là $-p$. Vậy tại một điểm bắt chéo, sợi có độ dốc nhỏ hơn nằm ở phía trước.
 
-Ta chỉ vẽ các hình chiếu front có hữu hạn điểm lùi, tại đó $q'' \ne 0$, và có hữu hạn điểm bắt chéo, tại đó hai sợi có độ dốc khác nhau gặp nhau ở cách xa các điểm lùi. @fig:cntc-fronts cho thấy bốn hình chiếu như vậy. Một hình chiếu front không có chỗ ngắt tại các điểm bắt chéo cũng không mất gì: các độ dốc nói sợi nào nằm ở phía trước. Đường cong trong (a) là
+Ta chỉ vẽ các hình chiếu front có hữu hạn điểm lùi, tại đó $q'' \ne 0$, và có hữu hạn điểm bắt chéo, tại đó hai sợi có độ dốc khác nhau gặp nhau ở ngoài các điểm lùi. @fig:cntc-fronts cho thấy bốn hình chiếu như vậy. Một hình chiếu front không có chỗ ngắt tại các điểm bắt chéo cũng không mất gì: các độ dốc nói sợi nào nằm ở phía trước. Đường cong trong (a) là
 $$ q = \cos t , \qquad p = \sin 2t , \qquad z = -\tfrac23\sin^3t . $$ {#eq:cntc-unknot}
 
 ::: figure fig:cntc-fronts {fig=g16-cntc-fronts width=1.0}
@@ -115,7 +115,7 @@ Cho $L$ là một nút Legendre trong $(\mathbb{R}^3, \alpha_0)$ với một đ�
 2. *Chỉ số quay* $\operatorname{rot}(L)$ là số vòng quay của vectơ $(q', p')$ dọc theo $L$, với chiều ngược chiều kim đồng hồ là dương.
 :::
 
-Với $\varepsilon$ nhỏ, hai nút rời nhau, vì $R$ hoành với $L$ và $L$ được nhúng và compact. Vậy $\operatorname{tb}$ được định nghĩa tốt, và nó giữ nguyên dưới một phép đẳng luân qua các nút Legendre. Định hướng kia của $L$ đổi chiều cả hai sợi của mỗi điểm bắt chéo, và do đó nó không thay đổi $\operatorname{tb}$. Vectơ $(q', p')$ gồm các tọa độ của $L'$ trong cơ sở $\partial_q + p\partial_z$, $\partial_p$ của $\xi$, trên đó $d\alpha_0$ bằng $1$. Nó không bao giờ bằng $0$, nên $\operatorname{rot}$ là một số nguyên có cùng tính bất biến. Định hướng kia đổi dấu của nó.
+Với $\varepsilon$ nhỏ, hai nút rời nhau, vì $R$ hoành với $L$ và $L$ được nhúng và compact. Vậy $\operatorname{tb}$ được xác định tốt, và nó giữ nguyên dưới một phép đẳng luân qua các nút Legendre. Định hướng kia của $L$ đổi chiều cả hai sợi của mỗi điểm bắt chéo, và do đó nó không thay đổi $\operatorname{tb}$. Vectơ $(q', p')$ gồm các tọa độ của $L'$ trong cơ sở $\partial_q + p\partial_z$, $\partial_p$ của $\xi$, trên đó $d\alpha_0$ bằng $1$. Nó không bao giờ bằng $0$, nên $\operatorname{rot}$ là một số nguyên có cùng tính bất biến. Định hướng kia đổi dấu của nó.
 
 ::: proposition prop:cntc-tb-front (Hai số đọc từ một hình chiếu front) {lean="none: Mathlib has no linking numbers"}
 Cho hình chiếu front của $L$ có số vặn $w$ và $k$ điểm lùi. Cho $k_-$ là số các điểm lùi mà $L$ đi qua theo chiều xuống, và $k_+$ là số các điểm lùi mà nó đi qua theo chiều lên. Khi đó

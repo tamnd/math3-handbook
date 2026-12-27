@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:cntc-opening
-1. Ta có $\cos\theta \, dx + \sin\theta \, dy = 1$ trên $V$ và $0$ trên $S$, và $d\theta(S) = 1$, $d\theta(V) = 0$. Vậy $d\alpha(S, V) = 1$. Với công thức thứ hai, $\sin\theta \, dx \wedge \sin\theta \, d\theta \wedge dy = -\sin^2\theta \, dx \wedge dy \wedge d\theta$, và $-\cos\theta \, dy \wedge \cos\theta \, d\theta \wedge dx = -\cos^2\theta \, dy \wedge d\theta \wedge dx = -\cos^2\theta \, dx \wedge dy \wedge d\theta$. Hai hạng tử còn lại bằng $0$.
+1. Ta có $\cos\theta \, dx + \sin\theta \, dy = 1$ trên $V$ và $0$ trên $S$, và $d\theta(S) = 1$, $d\theta(V) = 0$. Vậy $d\alpha(S, V) = 1$. Với công thức thứ hai, $\sin\theta \, dx \wedge \sin\theta \, d\theta \wedge dy = -\sin^2\theta \, dx \wedge dy \wedge d\theta$, và $-\cos\theta \, dy \wedge \cos\theta \, d\theta \wedge dx = -\cos^2\theta \, dy \wedge d\theta \wedge dx = -\cos^2\theta \, dx \wedge dy \wedge d\theta$. Hai số hạng còn lại bằng $0$.
 2. Theo @eq:cntc-sideways, nó kết thúc tại $4i$. Mỗi cung có độ dài $\frac\pi2$, nên đường đi có độ dài $2\pi$.
 3. Chiếc giày luôn chuyển động theo hướng $\pm(\cos\theta, \sin\theta)$ của lưỡi giày, và $\theta$ liên tục. Vậy đường tiếp tuyến không nhảy. Chỉ dấu của vận tốc thay đổi, và điều này tạo ra một điểm lùi.
 :::
@@ -128,13 +128,13 @@ Một nút tầm thường Legendre với $\operatorname{rot} = 1$ có $\operato
 ::: solution exr:cntc-no-contact-type
 Hạn chế của $\omega$ lên $S = T^3$ với các tọa độ $x_1$, $x_2$, $x_3$ là $dx_1 \wedge dx_2$. Hạt nhân của nó được sinh bởi $\partial_{x_3}$. Vậy các đường đặc trưng là các đường tròn mà trên đó $x_1$ và $x_2$ là hằng số.
 
-Giả sử $S$ có kiểu tiếp xúc, với trường $Z$ ở gần $S$. Khi đó $\omega = d(i_Z\omega)$ ở gần $S$, nên $dx_1 \wedge dx_2$ khớp trên $S$. Theo @thm:stk-stokes, tích phân của nó trên mặt đóng $\{x_3 = 0\}$ trong $S$ bằng $0$. Nhưng tích phân này là $1$. Vậy không có trường nào như vậy. Mọi đường đặc trưng có thể là đóng mà không có kiểu tiếp xúc.
+Giả sử $S$ có kiểu tiếp xúc, với trường $Z$ ở gần $S$. Khi đó $\omega = d(i_Z\omega)$ ở gần $S$, nên $dx_1 \wedge dx_2$ khớp trên $S$. Theo @thm:stk-stokes, tích phân của nó trên mặt đóng $\{x_3 = 0\}$ trong $S$ bằng $0$. Nhưng tích phân này là $1$. Vậy không có trường nào như vậy. Mọi đường đặc trưng có thể đều đóng mà siêu mặt không có kiểu tiếp xúc.
 :::
 
 ::: solution exr:cntc-rational
 Theo @eq:cntc-ellipsoid-flow, dòng là $(e^{2\pi it}z_1, e^{\pi it}z_2)$. Tại thời gian $2$ nó là ánh xạ đồng nhất, nên mỗi quỹ đạo là đóng. Nếu $z_2 = 0$ thì chu kỳ nhỏ nhất là $1$, và đây là một đường tròn. Nếu $z_2 \ne 0$ thì $e^{\pi iT} = 1$ đúng lần đầu tại $T = 2$.
 
-Trên tập $z_2 \ne 0$, hàm $w = z_1/z_2^2$ là hằng số dọc theo các quỹ đạo. Cho $w \in \mathbb{C}$. Các điểm của $\partial E(1, 2)$ có giá trị này thỏa mãn $z_1 = wz_2^2$ và $\pi|w|^2|z_2|^4 + \frac\pi2|z_2|^2 = 1$. Vế trái tăng theo $|z_2|$ từ $0$ đến $\infty$, nên có đúng một giá trị $|z_2| > 0$. Argument của $z_2$ là tùy ý, và dòng chạy qua mọi giá trị của nó. Vậy các điểm có giá trị $w$ là đúng một quỹ đạo, và ánh xạ là một song ánh.
+Trên tập $z_2 \ne 0$, hàm $w = z_1/z_2^2$ là hằng số dọc theo các quỹ đạo. Cho $w \in \mathbb{C}$. Các điểm của $\partial E(1, 2)$ có giá trị này thỏa mãn $z_1 = wz_2^2$ và $\pi|w|^2|z_2|^4 + \frac\pi2|z_2|^2 = 1$. Vế trái tăng theo $|z_2|$ từ $0$ đến $\infty$, nên có đúng một giá trị $|z_2| > 0$. Acgumen của $z_2$ là tùy ý, và dòng chạy qua mọi giá trị của nó. Vậy các điểm có giá trị $w$ là đúng một quỹ đạo, và ánh xạ là một song ánh.
 
 Phần 2 của @thm:cntc-boothby-wang cần mọi quỹ đạo có cùng chu kỳ nhỏ nhất. Một thừa số hằng co giãn mọi chu kỳ theo cùng một cách, nên thương $2$ của các chu kỳ vẫn còn. Dòng là một tác động của $\mathbb{R}/2\mathbb{Z}$ không tự do, vì thời gian $1$ giữ cố định các điểm với $z_2 = 0$.
 :::
@@ -170,7 +170,7 @@ Các chênh lệch giảm theo một thừa số gần $4$ khi $\varepsilon$ gi�
 :::
 
 ::: solution exr:cntc-lean
-Giá trị của $\alpha \wedge d\alpha$ trên ba vectơ là $a(u)b(v, w) - a(v)b(u, w) + a(w)b(u, v)$. Các hạng tử có $p$ triệt tiêu, và phần còn lại là định thức của ma trận có các hàng $u$, $v$, $w$. Đây là công thức $\alpha \wedge d\alpha = dq \wedge dp \wedge dz$.
+Giá trị của $\alpha \wedge d\alpha$ trên ba vectơ là $a(u)b(v, w) - a(v)b(u, w) + a(w)b(u, v)$. Các số hạng có $p$ triệt tiêu, và phần còn lại là định thức của ma trận có các hàng $u$, $v$, $w$. Đây là công thức $\alpha \wedge d\alpha = dq \wedge dp \wedge dz$.
 
 ```lean
 example (p : ℝ) (u v w : Fin 3 → ℝ)

@@ -10,7 +10,7 @@ Vị trí của một chiếc giày trượt trên băng có ba tọa độ: đi
 
 ## Các mặt phẳng
 
-Phần nằm ngang của một vận tốc là tích của nó với vectơ đơn vị $(\sin\theta, -\cos\theta)$, vectơ này chỉ sang bên phải của lưỡi giày. Vậy các vận tốc được phép là hạt nhân của 1-dạng
+Thành phần theo hướng ngang của một vận tốc là tích của nó với vectơ đơn vị $(\sin\theta, -\cos\theta)$, vectơ này chỉ sang bên phải của lưỡi giày. Vậy các vận tốc được phép là hạt nhân của 1-dạng
 $$ \alpha = \sin\theta \, dx - \cos\theta \, dy . $$ {#eq:cntc-skate-form}
 Tại mỗi vị trí, hạt nhân $\xi$ là một mặt phẳng. Nó được sinh bởi $V = \cos\theta \, \partial_x + \sin\theta \, \partial_y$, tức là lướt với tốc độ $1$, và bởi phép xoay $S = \partial_\theta$.
 

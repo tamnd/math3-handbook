@@ -26,7 +26,7 @@ Trong các số chiều cao hơn, có các kết quả cho nhiều lớp đa t�
 
 Với hình cầu đơn vị $\{\pi(|z_1|^2 + |z_2|^2) \le 1\}$, mọi quỹ đạo Reeb trên biên là đóng với chu kỳ $1$. Những gì còn lại của chúng sau một thay đổi nhỏ? Lấy siêu mặt hình sao
 $$ S_\varepsilon = \{H = 1\} , \qquad H = \pi(|z_1|^2 + |z_2|^2) + \varepsilon\pi^2q_1^2q_2^2 . $$ {#eq:cntc-quartic}
-Theo hướng $u$, các điểm của nó gần $0$ hơn bởi một thừa số phụ thuộc vào $q_1$ và $q_2$. Theo @eq:cntc-period và @eq:cntc-sphere-forms, ta chờ đợi rằng chu kỳ của một quỹ đạo còn tồn tại là chu kỳ cũ của nó, trừ đi $\varepsilon$ lần giá trị trung bình của $\pi^2q_1^2q_2^2$ trên quỹ đạo cũ. Các quỹ đạo còn tồn tại phải là những quỹ đạo mà tại đó giá trị trung bình này là tới hạn trong số mọi quỹ đạo. Giá trị trung bình là
+Theo hướng $u$, các điểm của nó gần $0$ hơn bởi một thừa số phụ thuộc vào $q_1$ và $q_2$. Theo @eq:cntc-period và @eq:cntc-sphere-forms, ta chờ đợi rằng chu kỳ của một quỹ đạo còn tồn tại là chu kỳ cũ của nó, trừ đi $\varepsilon$ lần giá trị trung bình của $\pi^2q_1^2q_2^2$ trên quỹ đạo cũ. Các quỹ đạo còn tồn tại có lẽ là những quỹ đạo mà tại đó giá trị trung bình này là tới hạn trong số mọi quỹ đạo. Giá trị trung bình là
 $$ m = \frac{\pi^2}{4}|z_1|^2|z_2|^2\Big(1 + \frac12\cos 2\phi\Big) , $$ {#eq:cntc-mean}
 trong đó $\phi$ là góc giữa $z_1$ và $z_2$. Các quỹ đạo của hình cầu tạo thành mặt cầu $\mathbb{C}P^1$. Trên đó $m$ có sáu điểm tới hạn: $z_2 = 0$ và $z_1 = 0$ với $m = 0$, và bốn điểm với $\pi|z_1|^2 = \pi|z_2|^2 = \frac12$. Ở đó $\phi = 0, \pi$ cho $m = \frac{3}{32}$, và $\phi = \pm\frac\pi2$ cho $m = \frac{1}{32}$.
 
