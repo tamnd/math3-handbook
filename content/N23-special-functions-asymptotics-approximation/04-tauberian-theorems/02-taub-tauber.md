@@ -66,7 +66,7 @@ Now take the signs $a_n = \frac{(-1)^k}{k}$ at $n = 2^k$. The series converges t
 
 The condition of the second theorem is exact, but it is hard to check: we must know all the sums $\sum_{k \le n} k a_k$. We want a condition that we can read from the size of single terms. It is best to state it for functions. The variable is $u = \ln t$, as in @sec:taub-opening.
 
-::: definition def:taub-slowly-decreasing (Slowly decreasing function)
+::: definition def:taub-slowly-decreasing (Slowly decreasing function) {lean="none: Mathlib has no slowly decreasing functions"}
 A function $h \colon \mathbb{R} \to \mathbb{R}$ is a **slowly decreasing function** at $+\infty$ if for each $\varepsilon > 0$ there are $\delta > 0$ and $X$ such that
 $$ h(y) - h(x) \ge -\varepsilon \qquad \text{whenever } X \le x \le y \le x + \delta . $$
 :::
