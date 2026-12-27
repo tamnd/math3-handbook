@@ -68,7 +68,7 @@ Let $\alpha = \frac12$. One step gives 0.75 and 0.25. Two steps give 0.9375, 0.5
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | $Z_3(i)$ | 0.9961 | 0.8789 | 0.8086 | 0.3164 | 0.6836 | 0.1914 | 0.1211 | 0.0039 |
 
-The four best places are 8, 7, 6 and 4. With them the code sends 4 bits in 8 uses, and its error is at most 0.633. This is a poor code. For $N = 1024$ the picture is better: the 309 best places have the sum 0.00093. So 309 bits go through with an error below 0.001. The encoder needs 5120 additions, and the decoder needs at most 15,360 steps.
+The four best places are 8, 7, 6 and 4. With them the code sends 4 bits in 8 uses, and its error is at most 0.633. This is a poor code. For $N = 1024$ the picture is better: the 309 best places have the sum 0.00092. So 309 bits go through with an error below 0.001. The encoder needs 5120 additions, and the decoder needs at most 15,360 steps.
 :::
 
 @fig:ccth-polar shows how the numbers move toward 0 and 1.

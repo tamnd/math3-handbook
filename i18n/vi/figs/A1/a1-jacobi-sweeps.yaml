@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-jacobi-sweeps.py in Vietnamese.
 '$\mathrm{sweep}$': '$\text{vòng quét}$'
 '$\log_{10}\,\mathrm{off}$': '$\log_{10}\,\mathrm{off}$'
+alt:
+  a1-jacobi-sweeps: 'Hai đường đi xuống của log10 độ lớn phần ngoài đường chéo theo số vòng quét, với các cấp 10 và 50. Cả hai lúc đầu giảm chậm rồi giảm nhanh: cấp 10 ở gần 1e-6 sau 5 vòng quét và cấp 50 ở gần 1e-5 sau 6 vòng, và các mũi tên nét chấm cho thấy vòng quét tiếp theo xuống dưới 1e-8.'

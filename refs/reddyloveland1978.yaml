@@ -1,0 +1,11 @@
+key: reddyloveland1978
+type: inproceedings
+authors: [C. R. Reddy, D. W. Loveland]
+title: Presburger arithmetic with bounded quantifier alternation
+booktitle: "Proceedings of the Tenth Annual ACM Symposium on Theory of Computing (STOC 1978)"
+publisher: ACM
+year: 1978
+pages: 320-325
+doi: 10.1145/800133.804361
+open: false
+note: Improves Cooper's procedure for Presburger arithmetic and gives better upper bounds for sentences with a bounded number of quantifier alternations.

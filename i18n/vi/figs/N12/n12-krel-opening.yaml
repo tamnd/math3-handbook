@@ -2,3 +2,5 @@
 '$\text{density}$': '$\text{mật độ}$'
 '(a)~$V$, the level $-\tfrac14$ and the density': '(a)~$V$, mức $-\tfrac14$ và mật độ'
 '(b)~the two energies of a Gaussian': '(b)~hai năng lượng của một hàm Gauss'
+alt:
+  n12-krel-opening: 'Hai phần. Bên trái: theo r từ 0 đến 10, đường cong -1/r tăng từ -2 về phía 0, một mức nét đứt ở -1/4, và một bướu là mật độ theo bán kính có đỉnh 0.27 tại r = 2. Bên phải: theo độ rộng s từ 0.3 đến 3, động năng 3/(2 s^2) giảm dốc từ mép trên của khung, và thế năng -2/(sqrt(pi) s), âm và phẳng hơn nhiều.'

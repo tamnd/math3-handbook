@@ -1,2 +1,4 @@
 # The labels of figs/A1/a1-projection-line.py in Vietnamese.
 '$\text{line through } \mathbf{a}$': '$\text{đường thẳng qua } \mathbf{a}$'
+alt:
+  a1-projection-line: 'Một đường thẳng qua gốc tọa độ dọc theo vectơ a = (2, 1), và một mũi tên b = (1, 3) nằm ngoài đường thẳng. Một sai số e nét đứt hạ từ ngọn của b xuống điểm p trên đường thẳng và gặp đường thẳng dưới một góc vuông; ở đây p tình cờ bằng a.'

@@ -1,3 +1,5 @@
 # The labels of figs/P8/p8-sgv-opening.py in Vietnamese.
 '(a)~the law: $\mathbb{P}(H = k)$': '(a)~phân phối: $\mathbb{P}(H = k)$'
 '(b)~the tail: $\mathbb{P}(H \ge 500 + t)$': '(b)~đuôi: $\mathbb{P}(H \ge 500 + t)$'
+alt:
+  p8-sgv-opening: 'Hai phần. (a) Một đường cong hình chuông hẹp quanh 500 mặt ngửa, với một dấu tại 600 nằm rất xa bên phải hình chuông. (b) Ba đồ thị giảm trên thang lôgarit: các chấm là đuôi chính xác, một đường cong nét liền là cận Hoeffding nằm sát phía trên chúng, và một đường cong nét đứt là cận Chebyshev luôn ở gần mép trên.'

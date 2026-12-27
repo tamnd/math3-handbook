@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.71pt" height="140.71pt" viewBox="0 0 378.71 140.71">
 <!-- figure n12-mmax-coulomb from figs/N12/n12-mmax-coulomb.py, function coulomb; fig:mmax-coulomb -->
-<metadata id="m3-figure">{"name": "n12-mmax-coulomb", "source": "figs/N12/n12-mmax-coulomb.py", "function": "coulomb", "labels": ["fig:mmax-coulomb"], "sha256": "34e45640c4181fee56d1c325d73cf537481c4290894f03301f782932396741ab", "alt": "Two panels. Left: four bumps against r from 0 to 17, supported on (1, 2), (2, 4), (4, 8) and (8, 16), each lower and wider than the one before. Right: the curve R_0/(2R) - 1 against log2(R/R_0) from -2 to 4, falling from 1 through 0 at R = a/b towards -1, with four dots at R_0, R_1, R_2, R_3 at heights -1/2, -3/4, -7/8 and -15/16, all on or below a dashed line at -1/2."}</metadata>
+<metadata id="m3-figure">{"name": "n12-mmax-coulomb", "source": "figs/N12/n12-mmax-coulomb.py", "function": "coulomb", "labels": ["fig:mmax-coulomb"], "sha256": "34e45640c4181fee56d1c325d73cf537481c4290894f03301f782932396741ab", "alt": "Hai phần. Bên trái: bốn bướu theo r từ 0 đến 17, có giá trên (1, 2), (2, 4), (4, 8) và (8, 16), mỗi bướu thấp hơn và rộng hơn bướu trước. Bên phải: đường cong R_0/(2R) - 1 theo log2(R/R_0) từ -2 đến 4, giảm từ 1 qua 0 tại R = a/b về phía -1, với bốn chấm tại R_0, R_1, R_2, R_3 ở các độ cao -1/2, -3/4, -7/8 và -15/16, tất cả nằm trên hoặc dưới một đường nét đứt ở -1/2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

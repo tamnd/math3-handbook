@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.45pt" height="133.58pt" viewBox="0 0 357.45 133.58">
 <!-- figure p8-gcp-sudakov from figs/P8/p8-gcp-sudakov.py, function sudakov; fig:gcp-sudakov -->
-<metadata id="m3-figure">{"name": "p8-gcp-sudakov", "source": "figs/P8/p8-gcp-sudakov.py", "function": "sudakov", "labels": ["fig:gcp-sudakov"], "sha256": "3d230bb8407eea5ae512b520412e26dc5a501e4b71ecea9b6848a64090f2a848", "alt": "(a) An ellipse with 13 points in it and on it, and thin circles of radius 0.2 around them that do not overlap. (b) Dots over e from 0.1 to 2. They rise from about 0.2 at the left to about 0.8 at the right, with jumps down, the largest near 1.15, and stay below a dashed line at 0.966."}</metadata>
+<metadata id="m3-figure">{"name": "p8-gcp-sudakov", "source": "figs/P8/p8-gcp-sudakov.py", "function": "sudakov", "labels": ["fig:gcp-sudakov"], "sha256": "3d230bb8407eea5ae512b520412e26dc5a501e4b71ecea9b6848a64090f2a848", "alt": "(a) Một elip với 13 điểm bên trong và trên elip, và các đường tròn mảnh bán kính 0.2 quanh chúng không chồng lên nhau. (b) Các chấm theo epsilon từ 0.1 đến 2. Chúng tăng từ khoảng 0.2 ở bên trái đến khoảng 0.8 ở bên phải, với những bước nhảy xuống, lớn nhất ở gần 1.15, và luôn ở dưới một đường nét đứt ở 0.966."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

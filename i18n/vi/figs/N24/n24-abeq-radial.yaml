@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-abeq-radial.py in Vietnamese.
+alt:
+  n24-abeq-radial: "Bên trái: một hình tròn với các vành có độ đậm khác nhau. Vành đậm nhất nằm ở chưa đến một nửa bán kính, tâm sáng hơn một chút và mép gần như trắng. Một đường thẳng cắt hình tròn, và một đoạn ngắn có độ dài p đi từ tâm đến đường thẳng này và vuông góc với nó. Ở giữa: hàm f bắt đầu tại 1, tăng đến 1.16 rồi giảm xuống 0 tại r = 1. Bên phải: biến đổi F giảm từ 1.68 tại p = 0 xuống 0 tại p = 1, với một chấm tại p = 0.45, là khoảng cách của đường thẳng."

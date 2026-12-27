@@ -1,2 +1,4 @@
 # The labels of figs/N12/n12-krel-convergence.py in Vietnamese.
 '$\log_{10} \text{error}$': '$\log_{10} \text{sai số}$'
+alt:
+  n12-krel-convergence: 'Hai phần. Bên trái: bốn hàng chấm, với L = 1, 2, 4 và 8, trên trục từ -1.5 đến 10. Mỗi hàng có một chấm tại -1; các chấm khác, gồm 2, 4, 8 và 16 chấm cho tới 10, bắt đầu ở khoảng 2.5, 0.6, 0.15 và 0.04 và dày dần theo L. Bên phải: sai số trên thang lôgarit theo L từ 1 đến 16, giảm theo một đường thẳng từ khoảng 0.7 xuống khoảng 2e-5.'

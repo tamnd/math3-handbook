@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.78pt" height="165.17pt" viewBox="0 0 297.78 165.17">
 <!-- figure p8-sgv-tails from figs/P8/p8-sgv-tails.py, function tails; fig:sgv-tails -->
-<metadata id="m3-figure">{"name": "p8-sgv-tails", "source": "figs/P8/p8-sgv-tails.py", "function": "tails", "labels": ["fig:sgv-tails"], "sha256": "2e1c6b15153c401fd68481b2030b9dda21915411baaeb7b26280d3f23d021912", "alt": "Three falling curves on a logarithmic scale. The Gaussian tail bends down like a parabola and is the lowest. The exponential tail is a straight line. The Student tail bends up and is the highest on the right. A dashed parabola lies above the Gaussian tail."}</metadata>
+<metadata id="m3-figure">{"name": "p8-sgv-tails", "source": "figs/P8/p8-sgv-tails.py", "function": "tails", "labels": ["fig:sgv-tails"], "sha256": "2e1c6b15153c401fd68481b2030b9dda21915411baaeb7b26280d3f23d021912", "alt": "Ba đường cong giảm trên thang lôgarit. Đuôi Gauss cong xuống như một parabol và là đường thấp nhất. Đuôi mũ là một đường thẳng. Đuôi Student cong lên và là đường cao nhất ở bên phải. Một parabol nét đứt nằm trên đuôi Gauss."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

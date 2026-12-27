@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/C7-combinatorial-optimization/00-front/01-c7-how-to-use.md
-source_hash: "36739191"
+source_hash: "1655ab99"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng đến.
 4. Các mục. Một khái niệm tổng quát được gặp lần đầu trên một đồ thị nhỏ. Sau đó là các định nghĩa, các định lý với chứng minh đầy đủ, và thêm ví dụ. Một chứng minh dài bắt đầu bằng kế hoạch của nó, nói bằng lời. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Mỗi thuật toán đi kèm một chứng minh rằng nó dừng, một chứng minh rằng đáp án của nó đúng hoặc gần với đáp án tốt nhất, và một cận cho thời gian của nó. Mỗi chương có các chương trình viết bằng ngôn ngữ Go cho những thuật toán chính. Chúng nằm trong thư mục `examples/C7` của mã nguồn cuốn sách, cùng các phép thử kiểm tra các số của chúng.
-6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có matroid, cặp ghép, ma trận unimodular và định lý Birkhoff. Nó không có luồng, không có lý thuyết về hàm dưới môđun và không có thuật toán xấp xỉ, nên nhiều định lý của cuốn sách này vẫn đang chờ một chứng minh hình thức ở đó. Mỗi chương có một bài tập trong Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có matroid, cặp ghép, ma trận unimodular và định lý Birkhoff. Nó không có luồng, không có lý thuyết về hàm dưới môđun và không có thuật toán xấp xỉ, nên nhiều định lý của cuốn sách này vẫn đang chờ một chứng minh hình thức ở đó. Mỗi chương có một bài tập trong Lean. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 9. Một bản tóm tắt.

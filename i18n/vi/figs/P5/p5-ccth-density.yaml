@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-ccth-density.py in Vietnamese.
+alt:
+  p5-ccth-density: "Hai hình có mật độ trên mỗi chữ cái từ 0.15 đến 0.85 trên trục hoành và xác suất trên trục tung. Bên trái, với 100 chữ cái: một ngọn đồi rộng gồm các bậc quanh 0.5, từ khoảng 0.25 đến 0.75. Một đường nét đứt đứng tại 0.404, và phần bên trái của đường này được tô màu. Bên phải, với 1000 chữ cái: một ngọn đồi hẹp quanh 0.5, từ khoảng 0.4 đến 0.6, nằm gần như hoàn toàn ở bên phải đường nét đứt."

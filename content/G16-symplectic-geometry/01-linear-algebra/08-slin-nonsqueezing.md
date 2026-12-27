@@ -46,7 +46,7 @@ The proposition is false for other planes. The map $\operatorname{diag}(\frac13,
 
 How large a ball fits into a set, if we may move it by affine symplectic maps?
 
-::: definition def:slin-linear-width (Linear symplectic width)
+::: definition def:slin-linear-width (Linear symplectic width) {lean="none: Mathlib has no symplectic width"}
 The **linear symplectic width** of a set $A \subseteq \mathbb{R}^{2n}$ is
 $$ w_L(A) = \sup\{ \pi r^2 : \text{an affine symplectic map sends } B^{2n}(r) \text{ into } A \} . $$ {#eq:slin-width}
 It is $0$ if no ball fits, and it can be $\infty$.

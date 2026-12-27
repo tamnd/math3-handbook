@@ -2,3 +2,5 @@
 '(a)~half-plane': '(a)~nửa mặt phẳng'
 '(b)~strip': '(b)~dải'
 '(c)~two half-planes': '(c)~hai nửa mặt phẳng'
+alt:
+  p8-cms-isoperimetry: 'Ba hình vuông với các dải thẳng đứng. (a) Nửa bên trái đậm, và cạnh nó là một dải nhạt hơn. (b) Một dải đậm ở giữa có một dải nhạt hơn ở mỗi bên. (c) Phần bên trái và phần bên phải đậm, và chỉ một dải hẹp ở giữa là màu trắng. Mỗi hình vuông có hai trục và hai đường tròn nét đứt bán kính 1 và 2 quanh gốc tọa độ.'

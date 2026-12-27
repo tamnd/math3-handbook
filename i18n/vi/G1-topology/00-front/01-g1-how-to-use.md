@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/G1-topology/00-front/01-g1-how-to-use.md
-source_hash: "3190dcc3"
+source_hash: "2dec5440"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Mỗi chương có cùng các phần.
 1. Một hình và một bài toán mà chương giải quyết.
 2. Mục tiêu: những gì bạn làm được sau chương.
 3. Kiến thức cần có: các chương của cuốn sách này, của N3 và của F3 mà chương dùng đến.
-4. Các mục. Mỗi mục bắt đầu bằng một ví dụ nhỏ mà bạn kiểm tra được bằng tay: một tôpô trên ba điểm, một tập con của mặt phẳng, một hình vuông có các cạnh được dán lại. Sau đó mục đưa ra định nghĩa, định lý với chứng minh đầy đủ, và thêm ví dụ. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
+4. Các mục. Mỗi mục bắt đầu bằng một ví dụ nhỏ mà bạn kiểm tra được bằng tay: một tôpô trên ba điểm, một tập con của mặt phẳng, một hình vuông có các cạnh được dán lại. Sau đó mục đưa ra định nghĩa, định lý với chứng minh đầy đủ, và thêm ví dụ. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc. Một khung mang tên “Trong Lean” cho biết tên trong Lean của phát biểu ở phía trên nó và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua khung này. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh, và F1 dạy cách đọc nó, bắt đầu từ Mục 1.6.
 5. Thuật toán. Một số mục đưa ra một thuật toán, cùng một chương trình viết bằng ngôn ngữ Go. Các chương trình nằm trong thư mục `examples/G1` của mã nguồn cuốn sách, cùng các phép thử kiểm tra chúng. Chúng liệt kê mọi tôpô trên một tập hữu hạn, tìm quỹ đạo của một tập dưới phép lấy bao đóng và phần bù, phân loại các không gian hữu hạn theo các tiên đề tách, và tính một hàm Urysohn trên một lưới điểm.
 6. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 7. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.

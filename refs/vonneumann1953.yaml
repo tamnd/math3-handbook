@@ -1,0 +1,11 @@
+key: vonneumann1953
+type: incollection
+authors: [John von Neumann]
+title: A certain zero-sum two-person game equivalent to the optimal assignment problem
+booktitle: "Contributions to the Theory of Games (AM-28), Volume II"
+publisher: Princeton University Press
+year: 1953
+pages: 5-12
+doi: 10.1515/9781400881970-002
+open: false
+note: Turns the assignment problem into a game for two persons, with doubly stochastic matrices as a tool.

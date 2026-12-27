@@ -1,2 +1,4 @@
 # The labels of figs/P8/p8-lsi-maximum.py in Vietnamese.
 '$\text{variance}$': '$\text{phương sai}$'
+alt:
+  p8-lsi-maximum: 'Một đường cong theo n từ 1 đến một triệu trên thang lôgarit. Nó bắt đầu ở 1, giảm xuống 0.34 tại n = 10 rồi giảm chậm xuống 0.06 tại một triệu, với các chấm tại các lũy thừa của 10. Một đường ngang nét đứt ở độ cao 1.'

@@ -3,3 +3,5 @@
 (b)~reflection, $1$ and $-1$: (b)~phép đối xứng, $1$ và $-1$
 (c)~shear, $1$ only: (c)~phép trượt, chỉ $1$
 (d)~rotation, none: (d)~phép quay, không có
+alt:
+  a1-eigen-gallery: 'Bốn phần nhỏ: một phép chiếu lên một đường thẳng, một phép đối xứng qua đường thẳng đó, một phép trượt và một phép quay một phần tư vòng. Các mũi tên giữ nguyên đường thẳng của mình được tô màu; phép quay không có mũi tên nào như vậy.'

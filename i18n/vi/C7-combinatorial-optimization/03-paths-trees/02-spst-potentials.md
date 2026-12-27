@@ -100,7 +100,7 @@ $$ c_{-h}(a) = c(a) - h(v) + h(w) \ge 0 . $$
 4. Với mỗi cung $a = (u, w)$ có $d[u] + c(a) < d[w]$, trong đó $w$ chưa hoàn tất, đặt $d[w] = d[u] + c(a)$ và ghi $a$ là cung cuối của $w$. Quay lại bước 2.
 :::
 
-Phương pháp này được gọi là **tìm kiếm A\***. Với $h = 0$ và các chi phí không âm, nó là thuật toán Dijkstra dừng lại ở $t$.
+Phương pháp này được gọi là tìm kiếm A\*, đọc là **tìm kiếm A sao**. Với $h = 0$ và các chi phí không âm, nó là thuật toán Dijkstra dừng lại ở $t$.
 
 ::: theorem thm:spst-astar (Ước đoán làm cho việc tìm kiếm nhỏ lại) {lean="none: Mathlib không có thuật toán tìm kiếm trên đồ thị; được các phép thử Go kiểm tra"}
 Cho $D$ có $n$ đỉnh và $m$ cung, và cho $h$ thỏa @eq:spst-guess.

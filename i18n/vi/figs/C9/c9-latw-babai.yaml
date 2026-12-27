@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-latw-babai.py in Vietnamese.
+'(a)~good basis': '(a)~cơ sở tốt'
+'(b)~bad basis': '(b)~cơ sở xấu'
+alt:
+  c9-latw-babai: "Hai khung hình gồm các điểm của dàn, với một điểm đích đánh dấu bằng một dấu chữ thập tại (6, 4). Bên trái: các đường thẳng song song màu xám theo hướng (1, 3), và một hộp màu nhấn cỡ khoảng 3.2 nhân 3.5 quanh đầu ra (5, 4), là điểm ở ngay cạnh điểm đích. Bên phải: một hộp màu nhấn dài và mảnh, cỡ khoảng 27 nhân 0.4, theo hướng (23, 14), quanh đầu ra (14, 9), là điểm ở xa điểm đích."

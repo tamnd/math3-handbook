@@ -2,7 +2,7 @@
 title: "The strong Markov property"
 ---
 
-For a strong solution the Markov property came from the flow of solutions (@thm:ssde-markov). A weak solution has no flow, but a well-posed martingale problem has a replacement: after a stopping time the path again solves the martingale problem, now from its position at that time, and there is only one such law. Write $\theta_\tau X$ for the path $t \mapsto X_{\tau + t}$ on $\{\tau < \infty\}$.
+For a strong solution the Markov property came from the flow of solutions (@thm:ssde-markov). A weak solution has no flow, but a well-posed martingale problem has a replacement. After a stopping time the path again solves the martingale problem, now from its position at that time, and there is only one such law. Write $\theta_\tau X$ for the path $t \mapsto X_{\tau + t}$ on $\{\tau < \infty\}$.
 
 ::: theorem thm:wsol-strong-markov (The strong Markov property)
 Let $a$ and $b$ be bounded on compact sets, let the martingale problem for $(a, b)$ be well posed with the solutions $\mathbb{P}_x$, and let $x \mapsto \mathbb{P}_x(A)$ be Borel for each $A \in \mathcal{C}$. Let $\tau$ be a stopping time of $(\mathcal{C}_t)$. Then for every $A \in \mathcal{C}$,

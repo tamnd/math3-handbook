@@ -2,3 +2,5 @@
 'approximate': 'trị riêng'
 'eigenvalues': 'xấp xỉ'
 'eigenvalue': 'trị riêng'
+alt:
+  n12-ubd-multiplication: 'Hệ trục từ 0 đến 2 theo chiều ngang và từ 0 đến 2.3 theo chiều đứng. Đồ thị của g đi lên theo đường chéo từ (0, 0) đến (1, 1), nhảy lên, rồi nằm ngang ở độ cao 2 từ 1 đến 2. Trên trục đứng, một thanh đậm phủ [0, 1], các trị riêng xấp xỉ, và một chấm lớn tại 2 đánh dấu trị riêng 2.'

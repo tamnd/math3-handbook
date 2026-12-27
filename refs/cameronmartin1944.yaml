@@ -1,0 +1,12 @@
+key: cameronmartin1944
+type: article
+authors: [R. H. Cameron, W. T. Martin]
+title: Transformations of Wiener integrals under translations
+journal: Annals of Mathematics
+volume: 45
+number: 2
+year: 1944
+pages: 386-396
+doi: 10.2307/1969276
+open: false
+note: Shows that Wiener measure, shifted by a function with a square integrable derivative, has a density with respect to the unshifted measure, and computes the density.

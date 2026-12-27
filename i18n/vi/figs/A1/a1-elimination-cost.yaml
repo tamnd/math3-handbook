@@ -4,3 +4,5 @@ seconds: giây
 slope 3: hệ số góc 3
 (a) operations: (a) số phép tính
 (b) time of Solve: (b) thời gian của Solve
+alt:
+  a1-elimination-cost: 'Hai đồ thị trên thang lôgarit theo cỡ n. (a) Số phép tính là các chấm, từ khoảng 10 tại n = 2 đến gần 10 mũ 9 tại n = 1000, ở gần đường thẳng hai phần ba n lập phương. (b) Thời gian đo được của Solve là các chấm, từ khoảng 5 nhân 10 mũ -5 giây tại n = 25 đến khoảng 1 giây tại n = 800, ở gần một đường nét đứt có hệ số góc 3.'

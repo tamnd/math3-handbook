@@ -1,3 +1,6 @@
 # The labels of figs/A1/a1-singular-value-decay.py in Vietnamese.
 noise: nhiễu
 picture: bức ảnh
+'$\mathrm{rank}\ 66$': '$\text{hạng}\ 66$'
+alt:
+  a1-singular-value-decay: 'Hai dãy điểm đi xuống trên thang lôgarit theo k từ 1 đến 128. Các giá trị của bức ảnh xuống dưới 1e-2 lần giá trị đầu ở gần k = 30, dưới 1e-3 ở gần k = 60, và dừng tại k = 66. Các giá trị của nhiễu giảm một lần xuống 1e-1 lần giá trị đầu rồi giảm chậm, đến 1e-2 ở gần k = 110 và đến khoảng 1e-4 tại k = 128.'

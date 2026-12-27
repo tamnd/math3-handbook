@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.91pt" height="155.18pt" viewBox="0 0 377.91 155.18">
 <!-- figure p8-tcd-increasing from figs/P8/p8-tcd-increasing.py, function increasing; fig:tcd-increasing -->
-<metadata id="m3-figure">{"name": "p8-tcd-increasing", "source": "figs/P8/p8-tcd-increasing.py", "function": "increasing", "labels": ["fig:tcd-increasing"], "sha256": "2b81fdf634325430101a864cdae68a126511993df4da594d88ca6464477092e5", "alt": "Two panels. (a) 200 dots in a square and a rising chain of larger dots, joined by a line from the lower left to the upper right. (b) A narrow histogram around 192 on an axis from 120 to 270. A bar below the axis goes from 134 to 259 and has a dot at 192."}</metadata>
+<metadata id="m3-figure">{"name": "p8-tcd-increasing", "source": "figs/P8/p8-tcd-increasing.py", "function": "increasing", "labels": ["fig:tcd-increasing"], "sha256": "2b81fdf634325430101a864cdae68a126511993df4da594d88ca6464477092e5", "alt": "Hai phần. (a) 200 chấm trong một hình vuông và một xích tăng gồm các chấm lớn hơn, được nối bằng một đường gấp khúc từ dưới bên trái lên trên bên phải. (b) Một biểu đồ tần suất hẹp quanh 192 trên một trục từ 120 đến 270. Một thanh ở dưới trục đi từ 134 đến 259 và có một chấm tại 192."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

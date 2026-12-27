@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.45pt" height="162.8pt" viewBox="0 0 377.45 162.8">
 <!-- figure n12-qfrm-closed from figs/N12/n12-qfrm-closed.py, function closed; no label -->
-<metadata id="m3-figure">{"name": "n12-qfrm-closed", "source": "figs/N12/n12-qfrm-closed.py", "function": "closed", "labels": [], "sha256": "9920300216ca4752a0a8fb368419bbc50e83b767020b684ff67528b7757d041d", "alt": "Two panels with n from 2 to 12 across. (a) Dots at the height pi squared for every n, and at the right end a separate hollow mark at the lower height pi squared over 2, the value of the limit. (b) Dots at the height 0 for every n, and at the right end a hollow mark at the height 1, the value of the limit, above the dots."}</metadata>
+<metadata id="m3-figure">{"name": "n12-qfrm-closed", "source": "figs/N12/n12-qfrm-closed.py", "function": "closed", "labels": [], "sha256": "9920300216ca4752a0a8fb368419bbc50e83b767020b684ff67528b7757d041d", "alt": "Hai phần với n từ 2 đến 12 trên trục ngang. (a) Các chấm ở độ cao pi bình phương với mọi n, và ở đầu bên phải một dấu rỗng riêng ở độ cao thấp hơn, pi bình phương chia 2, là giá trị của giới hạn. (b) Các chấm ở độ cao 0 với mọi n, và ở đầu bên phải một dấu rỗng ở độ cao 1, là giá trị của giới hạn, nằm trên các chấm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

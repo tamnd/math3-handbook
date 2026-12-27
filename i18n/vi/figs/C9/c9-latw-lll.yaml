@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-latw-lll.py in Vietnamese.
+'before LLL': 'trước LLL'
+'after LLL': 'sau LLL'
+alt:
+  c9-latw-lll: "Mười giá trị trên thang lôgarit cho mỗi cơ sở trong hai cơ sở. Các điểm màu đậm, trước LLL, bắt đầu gần 10 mũ 11 và giảm, lúc lên lúc xuống, đến gần 10 mũ -10. Các điểm màu nhấn, sau LLL, nằm trên một đường gần như nằm ngang giữa 10 và 30."

@@ -1,0 +1,3 @@
+# The words of figs/G17/g17-bsth-graph.py in Vietnamese.
+alt:
+  g17-bsth-graph: 'Ba đỉnh với các nhóm có cấp 4, 6 và 3. Các mũi tên đậm dẫn từ đỉnh thứ nhất đến đỉnh thứ hai và từ đỉnh thứ hai đến đỉnh thứ ba. Một mũi tên mảnh dẫn từ đỉnh thứ nhất đến đỉnh thứ ba, và một khuyên mảnh bắt đầu và kết thúc tại đỉnh thứ nhất. Các cạnh cũng mang các nhóm: mũi tên đậm thứ nhất và khuyên có nhóm cấp 2, mũi tên đậm thứ hai có nhóm cấp 3, và mũi tên mảnh có nhóm tầm thường 1.'

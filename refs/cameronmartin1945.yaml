@@ -1,0 +1,12 @@
+key: cameronmartin1945
+type: article
+authors: [R. H. Cameron, W. T. Martin]
+title: Evaluation of various Wiener integrals by use of certain Sturm-Liouville differential equations
+journal: Bulletin of the American Mathematical Society
+volume: 51
+number: 2
+year: 1945
+pages: 73-90
+doi: 10.1090/S0002-9904-1945-08275-5
+open: true
+note: Computes Wiener integrals of exponentials of quadratic functionals by Sturm-Liouville equations, among them the mean of the exponential of a multiple of the integral of the squared Brownian path.

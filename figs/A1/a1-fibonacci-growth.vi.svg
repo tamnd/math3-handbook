@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.16pt" height="176.59pt" viewBox="0 0 376.16 176.59">
 <!-- figure a1-fibonacci-growth from figs/A1/a1-fibonacci-growth.py, function fibonacci; fig:fibonacci-growth -->
-<metadata id="m3-figure">{"name": "a1-fibonacci-growth", "source": "figs/A1/a1-fibonacci-growth.py", "function": "fibonacci", "labels": ["fig:fibonacci-growth"], "sha256": "a34717babe098e77351200f6528cdd8003016180c0d3b7000a55ee3bccf297aa", "alt": "Two panels. Left: eight points in the first quadrant that lie close to a line through the origin, on alternate sides of it. Right: twelve ratios that jump above and below a dashed level near 1.618 and settle on it."}</metadata>
+<metadata id="m3-figure">{"name": "a1-fibonacci-growth", "source": "figs/A1/a1-fibonacci-growth.py", "function": "fibonacci", "labels": ["fig:fibonacci-growth"], "sha256": "a34717babe098e77351200f6528cdd8003016180c0d3b7000a55ee3bccf297aa", "alt": "Hai phần. Bên trái: tám điểm trong góc phần tư thứ nhất nằm gần một đường thẳng qua gốc tọa độ, lần lượt ở hai phía của nó. Bên phải: mười hai tỉ số nhảy lên trên và xuống dưới một mức nét đứt gần 1.618 rồi ổn định ở mức đó."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

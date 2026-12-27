@@ -36,7 +36,7 @@ No covariance matrix is stored. The error of step 2 has the order $h^2$ from Tay
 
 ## Two more intervals
 
-*Likelihood ratio.* The set $\{ t : Q_n^L(t) \le 3.841 \}$ is an interval if $Q_n^L$ falls up to the estimate and rises after it. The function `Ends` finds its two ends by bisection.
+*Likelihood ratio.* The set $\{ t : Q_n^L(t) \le 3.841 \}$ is an interval if $Q_n^L$ falls before the estimate and rises after it. The function `Ends` finds its two ends by bisection.
 
 *Bootstrap-t.* Draw $B$ samples from the data, and compute for each one $t^* = (\varphi(\bar X^*) - \varphi(\bar X))/\mathrm{se}^*$ with its own standard error from @alg:dlth-delta. The quantiles of the $t^*$ replace $\pm 1.96$. The upper quantile gives the lower end.
 

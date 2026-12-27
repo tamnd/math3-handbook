@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="267.42pt" height="165.17pt" viewBox="0 0 267.42 165.17">
 <!-- figure n24-hske-jentzsch from figs/N24/n24-hske-jentzsch.py, function jentzsch; no label -->
-<metadata id="m3-figure">{"name": "n24-hske-jentzsch", "source": "figs/N24/n24-hske-jentzsch.py", "function": "jentzsch", "labels": [], "sha256": "131d3fd2cbe796d89fb5a8b806418c2a68f518bf2e38bd9d165ca506a8bd4906", "alt": "Five curves on the interval from 0 to 1, each with the maximum 1. The first start is a horizontal line at 1. The second start falls from 1 to almost 0. The positive eigenfunction u is a thick curve that rises from 0.56 at 0 to 1 at 1. The dashed curve after one step from the constant start is very close to u. The dashed curve after one step from the falling start rises from 0.78 to 1."}</metadata>
+<metadata id="m3-figure">{"name": "n24-hske-jentzsch", "source": "figs/N24/n24-hske-jentzsch.py", "function": "jentzsch", "labels": [], "sha256": "67c34db7cc0b7c40402c9096e440f8b78bce66672b948086298391fdb3eae4d3", "alt": "Five curves on the interval from 0 to 1, each with the maximum 1. The first start is a horizontal line at 1. The second start falls from 1 to almost 0. The positive eigenfunction u is a thick curve that rises from 0.56 at 0 to 1 at 1. The dashed curve after one step from the constant start is very close to u. The dashed curve after one step from the falling start rises from 0.77 to 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
