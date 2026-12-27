@@ -11,7 +11,7 @@ Let $\Gamma$ be a derivable finite set of prenex formulas. Then $\Gamma$ has a d
 2. below $\Delta$ there are only steps for $\forall$ and $\exists$.
 :::
 
-The sequent $\Delta$ is the *midsequent*. The steps for quantifiers have one premise, so below $\Delta$ the derivation is a chain. The [[midsequent-theorem]] holds with equality and with free variables. We start from any derivation without cuts, take its steps for quantifiers, and do them one after the other. The only danger is the condition on the eigenvariables, and so the order must be right.
+The sequent $\Delta$ is the *midsequent*. The steps for quantifiers have one premise, so below $\Delta$ the derivation is a chain. The **midsequent theorem** holds with equality and with free variables. For the proof we start from any derivation without cuts, take its steps for quantifiers, and do them one after the other. The only danger is the condition on the eigenvariables, and so the order must be right.
 
 ::: proof
 By @thm:focl-cut-elimination there is a derivation without cuts of $\Gamma$. First we make it *regular*: each step for $\forall$ has its own eigenvariable, and this variable is free only in sequents above the step. To do this, take one step for $\forall$ after the other. By part 2 of @lem:focl-inversion, a variable that occurs nowhere else can take the place of the eigenvariable in the derivation of the premise. The tree does not change its form.

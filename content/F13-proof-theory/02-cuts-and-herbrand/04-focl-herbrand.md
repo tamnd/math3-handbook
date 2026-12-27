@@ -53,7 +53,7 @@ The terms may have free variables. Put a constant for all of them; the set stays
 *From 2 to 1.* From $U$ we derive $B_1, \dots, B_n$ by ${\forall}\mathrm{E}$. The valid formula in 2 is derivable by completeness, and so $U \vdash A(\vec t_1) \vee \dots \vee A(\vec t_m)$. Each $A(\vec t_i)$ gives $\exists \vec x \, A$ by ${\exists}\mathrm{I}$, and ${\vee}\mathrm{E}$ joins the cases.
 :::
 
-[[herbrand-theorem]] turns a question about quantifiers into a question about finitely many formulas without them. The disjunction $A(\vec t_1) \vee \dots \vee A(\vec t_m)$ is called a *Herbrand disjunction*. If the derivation has height $h$, it has fewer than $2^h$ steps for $\exists$, and so there are fewer than $2^h$ instances in it, before a constant is added. If the language has no constant, we add one. Structures are not empty, so this does not change which sentences of the old language are derivable.
+The theorem is called **Herbrand's theorem**. It turns a question about quantifiers into a question about finitely many formulas without them. The disjunction $A(\vec t_1) \vee \dots \vee A(\vec t_m)$ is called a *Herbrand disjunction*. If the derivation has height $h$, it has fewer than $2^h$ steps for $\exists$, and so there are fewer than $2^h$ instances in it, before a constant is added. If the language has no constant, we add one. Structures are not empty, so this does not change which sentences of the old language are derivable.
 
 ::: example ex:focl-two-pairs (The opening question)
 Let $U$ consist of $\neg Q(s)$ and $Q(p(p(s, s), s))$; they have no quantifiers, and so they are universal sentences. In @sec:focl-opening we proved $\exists x \, \exists y \, E(x, y)$ from $U$. The formula
@@ -79,7 +79,7 @@ The theorem needs universal axioms. From $U = \{\exists x \, P(x)\}$ we get $\ex
 
 The theorem gives a method to find the list with no derivation in hand. List all closed terms, those of small depth first. For $k = 0, 1, 2, \dots$ take all instances of the matrices with terms of depth at most $k$, and test by @lem:focl-quantifier-free whether they are valid together. If $\exists \vec x \, A$ follows from finitely many universal sentences, then the search ends with a list. @sec:focl-computing has the program.
 
-If $\exists \vec x \, A$ does not follow, the search runs for ever, unless there are only finitely many closed terms. So for a language with constants and no other function symbols the search is a decision method. In general it is not, and @prop:focl-no-bound will show that no program can tell in advance how deep the terms must be. What we have is one half: a "yes" is found after finite time.
+If $\exists \vec x \, A$ does not follow, the search runs for ever, unless there are only finitely many closed terms. So for a language with constants and no other function symbols the search is a decision method. In general it is not, and @prop:focl-no-bound will show that no program can tell in advance how large the depth of the terms must be. What we have is one half: a "yes" is found after finite time.
 
 ::: check chk:focl-herbrand
 1. Let $c$ and $d$ be constants. Find a Herbrand disjunction for $\exists x \, (P(x) \to P(c) \wedge P(d))$. How many members does it need?

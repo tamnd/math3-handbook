@@ -7589,7 +7589,7 @@
   forms:
     en: [one-sided calculus, one-sided sequents]
     vi: [phép tính một phía, dãy suy diễn một phía]
-  home: F13/02-cut-elimination/02-focl-calculus
+  home: F13/02-cuts-and-herbrand/02-focl-calculus
   prerequisites: [sequent-calculus, negation-normal-form, eigenvariable-condition]
 - id: negation-normal-form
   term:
@@ -7598,7 +7598,7 @@
   forms:
     en: [negation normal forms]
     vi: [các dạng chuẩn phủ định]
-  home: F13/02-cut-elimination/02-focl-calculus
+  home: F13/02-cuts-and-herbrand/02-focl-calculus
   prerequisites: [first-order-formula, literal]
 - id: cut-rank
   term:
@@ -7607,7 +7607,7 @@
   forms:
     en: [cut ranks]
     vi: [các hạng cắt]
-  home: F13/02-cut-elimination/02-focl-calculus
+  home: F13/02-cuts-and-herbrand/02-focl-calculus
   prerequisites: [one-sided-sequent-calculus, cut-rule]
 - id: herbrand-theorem
   term:
@@ -7616,7 +7616,7 @@
   forms:
     en: [theorem of Herbrand, Herbrand disjunction, Herbrand disjunctions]
     vi: [phép tuyển Herbrand]
-  home: F13/02-cut-elimination/04-focl-herbrand
+  home: F13/02-cuts-and-herbrand/04-focl-herbrand
   prerequisites: [one-sided-sequent-calculus, cut-elimination, prenex-normal-form]
 - id: herbrand-normal-form
   term:
@@ -7625,7 +7625,7 @@
   forms:
     en: [Herbrand normal forms]
     vi: [các dạng chuẩn Herbrand]
-  home: F13/02-cut-elimination/05-focl-skolem
+  home: F13/02-cuts-and-herbrand/05-focl-skolem
   prerequisites: [prenex-normal-form, herbrand-theorem]
 - id: skolemization
   term:
@@ -7634,7 +7634,7 @@
   forms:
     en: [Skolem function symbol, Skolem function symbols, Skolem axiom, Skolem axioms]
     vi: [ký hiệu hàm Skolem, tiên đề Skolem]
-  home: F13/02-cut-elimination/05-focl-skolem
+  home: F13/02-cuts-and-herbrand/05-focl-skolem
   prerequisites: [skolem-function, prenex-normal-form]
 - id: midsequent-theorem
   term:
@@ -7643,5 +7643,5 @@
   forms:
     en: [midsequent, midsequents]
     vi: [dãy suy diễn giữa]
-  home: F13/02-cut-elimination/06-focl-midsequent
+  home: F13/02-cuts-and-herbrand/06-focl-midsequent
   prerequisites: [one-sided-sequent-calculus, cut-elimination, prenex-normal-form]

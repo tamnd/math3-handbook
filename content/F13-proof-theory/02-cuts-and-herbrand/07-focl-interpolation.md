@@ -37,7 +37,7 @@ We use induction on the derivation. If a main formula is in both $\Gamma$ and $\
 If $\neg A \vee B$ is derivable, then so is $\neg A, B$ by inversion, and it has a derivation without cuts. @lem:focl-maehara with $\Gamma = \{\neg A\}$ and $\Delta = \{B\}$ gives $C$ such that $\neg A, C$ and $\neg C, B$ are derivable. Steps for $\vee$ give $A \to C$ and $C \to B$. Each step of the proof of the lemma is a computation.
 :::
 
-So the quantifiers of the interpolant come from the steps for $\exists$. A variable that disappears on one side gets a quantifier, $\forall$ or $\exists$ by the side on which it disappears.
+So the quantifiers of the interpolant come from the steps for $\exists$. A variable that disappears on the left gets $\forall$, and one that disappears on the right gets $\exists$.
 
 ::: example ex:focl-order (Two sentences about an order)
 Let $A$ be $\exists x \, (P(x) \wedge \forall y \, x \leq y)$, which says that some least element has the property $P$. Let $B$ be $\forall y \, \exists x \, (x \leq y \vee Q(y))$. Here $\leq$ is a relation symbol without axioms. In one-sided form we derive $\neg A, B$ with $\neg A = \forall x \, (\neg P(x) \vee \exists y \, \neg (x \leq y))$. We read the derivation from the end up, and the interpolants from the axiom down.
@@ -58,7 +58,7 @@ In the last line the axiom has $L = \neg (a \leq b)$ on the left, so $C = \neg L
 The languages of the two sentences of @ex:focl-order. The formula $A$ uses $P$ and $\leq$, and $B$ uses $Q$ and $\leq$. The interpolants use only the common part. An arrow is an implication that is derivable.
 :::
 
-The conditions on the language can be made weaker. For equality, @exr:focl-interpolation-equality takes the laws of equality as axioms. Craig proved the theorem with equality and function symbols [@craig1957]. Function symbols need care, because a term with a symbol of one side can stand in the interpolant and must be replaced by a variable with a quantifier. Lyndon showed that the signs can be kept apart [@lyndon1959]: a relation symbol occurs in $C$ without negation only if it does so in both $A$ and $B$, and in the same way with negation. The proof above gives this as well, since a literal enters $C$ only in the last case of the axioms.
+For equality, @exr:focl-interpolation-equality takes the laws of equality as axioms. Craig proved the theorem with equality and function symbols [@craig1957]. Function symbols need care, because a term with a symbol of one side can stand in the interpolant and must be replaced by a variable with a quantifier. Lyndon showed that the signs can be kept apart [@lyndon1959]: a relation symbol occurs in $C$ without negation only if it does so in both $A$ and $B$, and in the same way with negation. The proof above gives this as well, since a literal enters $C$ only in the last case of the axioms.
 
 ::: check chk:focl-interpolation
 1. Let $A$ be $\forall x \, P(x)$ and let $B$ be $\exists x \, P(x) \vee R$. Derive $\neg A, B$ and find the interpolant.

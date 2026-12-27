@@ -20,7 +20,6 @@ title: Summary
 | $A[t/x]$ | the formula $A$ with the term $t$ for the free variable $x$ | @sec:focl-calculus |
 | $\operatorname{rk}(A)$ | the rank of $A$, the depth of its signs $\wedge$, $\vee$, $\forall$, $\exists$ | @sec:focl-calculus |
 | $\vdash^{a}_{\rho} \Gamma$ | $\Gamma$ has a derivation of height at most $a$ with cut formulas of rank less than $\rho$ | @sec:focl-calculus |
-| $2_k(d)$, $2_k$ | the tower of $k$ twos with $d$ on top, and $2_k(1)$ | @sec:focl-elimination |
-| $A^H$, $\Gamma^H$ | the Herbrand normal form of $A$, and of all sentences in $\Gamma$ | @sec:focl-skolem |
-| $f_\varphi$, $T^S$ | the Skolem function symbol for $\exists y \, \varphi$, and the Skolemization of $T$ | @sec:focl-skolem |
-| $\mathrm{Hyp}_1$, $\mathrm{Hyp}_2$, $C_k$, $G_k$ | the axioms, the sentences and the sequents of the lower bound | @sec:focl-lower-bound |
+| $2_k$ | the tower of $k$ twos; $2_k(d)$ has $d$ on top, and $2_k = 2_k(1)$ | @sec:focl-elimination |
+| $A^H$ | the Herbrand normal form of $A$; $\Gamma^H$ has the forms of all sentences in $\Gamma$ | @sec:focl-skolem |
+| $T^S$ | the Skolemization of $T$, with a symbol $f_\varphi$ for each formula $\exists y \, \varphi$ | @sec:focl-skolem |

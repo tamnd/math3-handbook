@@ -2,7 +2,7 @@
 title: The price
 ---
 
-The bound of @thm:focl-cut-elimination is a tower of exponentials whose number of levels grows with the rank of the cuts. Is this only a weakness of the method? This section shows that each method must pay. We give a sequence of sequents with short derivations that use one cut, and we show that a derivation without cuts needs at least $2_k$ instances of one axiom, a number that is itself a tower.
+The bound of @thm:focl-cut-elimination is a tower of exponentials whose number of levels grows with the rank of the cuts. Is this only a weakness of the method? This section shows that each method must pay. We give a sequence of sequents with short derivations that use one cut. A derivation of them without cuts needs at least $2_k$ instances of one axiom, and this number is itself a tower.
 
 ## Steps of length two to the power x
 
@@ -21,7 +21,7 @@ Let $k$ be a natural number.
 
 ## Without cuts
 
-We prove part 2 first, since its proof explains the axioms. By the theorem of Herbrand a derivation without cuts gives finitely many instances that are valid together. The instances of $\mathrm{Hyp}_1$ are single steps from $y$ to $y + 1$. To reach $2_k$ from $0$ we need all of them, for $y = 0, 1, \dots, 2_k - 1$.
+We prove part 2 first, since its proof explains the axioms. By the theorem of Herbrand a derivation without cuts gives finitely many instances that are valid together. The instances of $\mathrm{Hyp}_1$ are single steps from $y$ to $y + 1$. To reach $2_k$ from $0$ we need all of them, for $y = 0, 1, \dots, 2_k - 1$, as in @fig:focl-lower-bound.
 
 ::: proof {of=thm:focl-lower-bound}
 *Part 2.* Let a derivation of $G_k$ without cuts be given. The formulas $\neg \mathrm{Hyp}_1$, $\neg \mathrm{Hyp}_2$ and $C_k$ are prenex and have only the quantifier $\exists$. By @lem:focl-instances the minor formulas without quantifiers in the steps for $\exists$ are valid together. They are instances of the matrices of the three formulas.
@@ -43,7 +43,7 @@ The points that the instances of the first axiom must cover. An instance for $y$
 
 ## With one cut
 
-How can one reach $2_k$ without making all the steps? The idea is to prove a general lemma: "from each point a step of length $2^x$ is possible". Then prove that the numbers $x$ with this property are closed under $S$, and that the new number $2^x$ has a property of the same kind. Each level of this needs a formula with more quantifiers:
+How can one reach $2_k$ without making all the steps? We prove a general lemma: "from each point a step of length $2^x$ is possible". Then we prove that the numbers $x$ with this property are closed under $S$, and that the new number $2^x$ has a property of the same kind. Each level of this needs a formula with more quantifiers:
 $$ \begin{aligned} A_0(x) &= \forall y \, \exists z \, R(y, x, z), \\ A_{i+1}(x) &= \forall y \, \bigl( A_i(y) \to \exists z \, (A_i(z) \wedge R(y, x, z)) \bigr). \end{aligned} $$
 So $A_{i+1}(x)$ says: from each point with the property $A_i$, a step of length $2^x$ leads to a point with the property $A_i$. A level adds 4 to the rank, so $\operatorname{rk}(A_i(x)) = 4i + 2$. The one cut will be on $A_k(0)$.
 
@@ -95,7 +95,7 @@ The program of @sec:focl-computing builds the short derivation, checks each step
 | 3 | 33 | 195 | 16 | 16 | 104 | 186 |
 | 4 | 41 | 393 | 65536 | not run | not run | not run |
 
-The elimination finds exactly the $2_k$ instances that the theorem asks for. For $k \leq 2$ the derivation without cuts is even smaller than the one with the cut. For $k = 3$ it is higher, and for $k = 4$ it must have a height above 16 and at least 65536 steps for $\exists$, while the derivation with the cut still has 393 sequents. So with a cut one can prove in a short text what no computer could write down without it for $k = 5$. The upper bound of @thm:focl-cut-elimination has more levels than the lower one: the cut formula has rank $4k + 2$, and the bound for it is a tower of $4k + 3$ exponentials.
+The elimination finds exactly the $2_k$ instances that the theorem asks for. For $k \leq 2$ the derivation without cuts is smaller than the one with the cut. For $k = 4$ it has at least 65536 steps for $\exists$, while the derivation with the cut has 393 sequents. For $k = 5$ no computer can write it down. The upper bound of @thm:focl-cut-elimination has more levels, since the cut formula has rank $4k + 2$: it is a tower of $4k + 3$ exponentials.
 
 ::: check chk:focl-lower-bound
 1. What do the numbers $z_2, z_1, z_0$ in $C_2$ have to be under the reading $z = y + 2^x$?

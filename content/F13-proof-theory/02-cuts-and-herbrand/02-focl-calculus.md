@@ -37,7 +37,7 @@ A *derivation* is a finite tree of sequents in which each step is an instance of
 The six rules of the calculus. The premises stand above the bar and the conclusion below it. The axiom has no premise, and the rule for $\vee$ has two forms, one for each part.
 :::
 
-A sequent stands for the disjunction of its formulas, so a comma means "or". The [[one-sided-sequent-calculus]] has no rule that adds a formula and no rule that joins two copies. The first will be a lemma. The second is part of the definition, because sequents are sets. For the rule for $\exists$ with $\Gamma$ containing $\exists x \, A$ this gives the step
+A sequent stands for the disjunction of its formulas, so a comma means "or". @fig:focl-rules shows the rules. The [[one-sided-sequent-calculus]] has no rule that adds a formula and no rule that joins two copies. The first will be a lemma. The second is part of the definition, because sequents are sets. For the rule for $\exists$ with $\Gamma$ containing $\exists x \, A$ this gives the step
 $$ \dfrac{\Gamma, \exists x \, A, A[t/x]}{\Gamma, \exists x \, A} $$
 which keeps the main formula for later use with another term. We say that the main formula is *kept*. All rules with a main formula may keep it.
 
@@ -80,7 +80,7 @@ So a program can check an axiom: it computes $\sim$ by the method of congruence 
 - (c) If $=$ does not occur in $\Lambda$, then $\Lambda$ is valid only if it contains $\top$ or a pair $P(\vec t\,), \neg P(\vec t\,)$.
 - (d) If $\Lambda$ has an equation $t = t$, or literals $t \neq u$, $\neg L[t/x]$, $L[u/x]$, then $\Lambda$ is valid.
 
-For (b), take a structure and an assignment. One of $L$ and $\neg L$ is false, so a member of $\Lambda$ is true. Consequence (b) is a cut on a literal, already made inside the axioms. This is the reason for our wide definition. With the axioms $\Gamma, P, \neg P$ and $\Gamma, t = t$ only, the laws of equality would need axioms of their own, and cuts with these axioms could not be removed. Here all cuts will go, also with equality in the language.
+For (b), take a structure and an assignment. One of $L$ and $\neg L$ is false, so a member of $\Lambda$ is true. Consequence (b) is a cut on a literal, already made inside the axioms. This is the reason for our wide definition. With axioms $\Gamma, P, \neg P$ and $\Gamma, t = t$ only, the other laws of equality would need axioms too, and cuts with them could not be removed. Here all cuts will go.
 
 ## Height and cut rank
 
@@ -124,7 +124,7 @@ In the last case another rule infers $\Gamma, A \wedge B$. Each premise lies in 
 *Parts 4 and 5.* The induction is the same, and only the case of the main formula changes. For $\forall x \, A$ the premise lies in $\Gamma, \forall x \, A, A[y/x]$. The variable $y$ is not free in $\Gamma, \forall x \, A$. We substitute $t$ for $y$ and get $\vdash^{a-1}_{\rho} \Gamma, \forall x \, A, A[t/x]$, and the induction hypothesis removes $\forall x \, A$. For $A \vee B$ the premise has one of $A$ and $B$. We add the other one by part 1 and use the induction hypothesis for the context $\Gamma, A, B$.
 :::
 
-The proof shows how sets work. A rule may keep its main formula, and then the premise still has the formula that we want to remove. The induction hypothesis removes it, at no cost in height. This is why we state the lemma for all contexts $\Gamma$ at once.
+A rule may keep its main formula, and then the premise still has the formula that we want to remove. The induction hypothesis removes it, at no cost in height. This is why we prove the lemma for all contexts $\Gamma$ at once.
 
 ::: lemma lem:focl-identity (Each formula or its negation) {lean="none: the calculus is not in Mathlib"}
 For each formula $A$ and each sequent $\Gamma$, $\vdash^{2 \operatorname{rk}(A)}_{0} \Gamma, A, \neg A$.
@@ -138,7 +138,7 @@ If $A$ is $A_0 \wedge A_1$, the induction hypothesis gives $A_i, \neg A_i$ with 
 If $A$ is $\forall x \, B$, take a variable $y$ that is not free in $A$. The induction hypothesis gives $B[y/x], \neg B[y/x]$. The rule for $\exists$ with the term $y$ infers $B[y/x], \exists x \, \neg B$. The rule for $\forall$ infers $\forall x \, B, \exists x \, \neg B$, since $y$ is not free in the conclusion.
 :::
 
-The order of the last two steps matters. After the step for $\exists$ the variable $y$ is gone from the second formula, and only then may the step for $\forall$ be made.
+The step for $\exists$ must come first: only then is the variable $y$ gone from the second formula.
 
 ## The calculus and natural deduction
 
@@ -172,7 +172,7 @@ A sequent is derivable if and only if it is valid, which means that in each stru
 Let $\Gamma$ be the sequent $A_1, \dots, A_n$, and let $\varphi$ be the disjunction of its formulas, read in F2. If $\Gamma$ is derivable, then so is $\varphi^*$, by steps for $\vee$. By @prop:focl-equivalent $\vdash \varphi$, and $\varphi$ is valid by soundness (@thm:fnd-soundness). If $\Gamma$ is valid, then $\vdash \varphi$ by completeness (@prop:henk-any-language), and $\varphi^*$ is derivable. Part 5 of @lem:focl-inversion splits $\varphi^*$ into $\Gamma$. For the empty sequent take $\varphi = \bot$: it is not valid, so the empty sequent, which gives $\bot$ by weakening, is not derivable.
 :::
 
-F2 promised that its method gives completeness for other calculi too. Here we did not need the method again, since the translation of derivations carries the theorem over. The next section removes the cuts, and then the corollary holds for the calculus without cuts. @exr:focl-complete proves that directly, without the elimination of cuts.
+The next section removes the cuts, and then the corollary holds for the calculus without cuts. @exr:focl-complete proves that directly.
 
 ::: check chk:focl-calculus
 1. Write $\neg \exists x \, \forall y \, (R(x, y) \vee \neg P(y))$ in negation normal form. What is its rank?

@@ -35,7 +35,7 @@ type Derivation struct {
 }
 ```
 
-The function `Check` goes through the tree and tests each step against @def:focl-calculus. For a rule with the main formula $A$ and the minor formula $M$, the conclusion $\Gamma$ is given, and the premise may be $\Gamma, M$ with $A$ or without it. For $\forall$ it tests that the eigenvariable is not free in the conclusion. For an axiom it uses @lem:focl-axioms. Each derivation that the programs below return goes through `Check` in the tests, so an error in the elimination would be found.
+The function `Check` goes through the tree and tests each step against @def:focl-calculus. For a rule with the main formula $A$ and the minor formula $M$, the conclusion $\Gamma$ is given, and the premise may be $\Gamma, M$ with $A$ or without it. For $\forall$ it tests that the eigenvariable is not free in the conclusion. For an axiom it uses @lem:focl-axioms. In the tests each result of the programs below goes through `Check`.
 
 ## Removing the cuts
 
@@ -83,7 +83,7 @@ func Reduce(d, e *Derivation, c *Formula, s Sequent) *Derivation {
 }
 ```
 
-The first test is not in the proof: when the literals of the conclusion are valid already, nothing else needs to be done. The case in the middle, where the last step of `e` makes $\neg C$, is case 3 of the proof. There `up` has the old cut one step higher, and `CutOf` makes the new cut on the smaller formula. The other two functions go through the ranks:
+The first test is not in the proof; it saves work when the conclusion is an axiom. The case in the middle, where the last step of `e` makes $\neg C$, is case 3 of the proof. There `up` has the old cut one step higher, and `CutOf` makes the new cut on the smaller formula. The other two functions go through the ranks:
 
 ```go file=examples/F13/cutelim/eliminate.go region=eliminate
 // Lower removes the cuts of rank r from a derivation whose cuts all have a rank of at most r. A height h becomes at

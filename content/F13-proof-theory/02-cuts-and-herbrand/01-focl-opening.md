@@ -8,11 +8,7 @@ Here is a proof that there are such numbers. Look at $c = \sqrt 2^{\sqrt 2}$. If
 $$ a^b = \bigl(\sqrt 2^{\sqrt 2}\bigr)^{\sqrt 2} = \sqrt 2^{\sqrt 2 \cdot \sqrt 2} = \sqrt 2^{\,2} = 2. $$
 In both cases we have two irrational numbers with a rational power.
 
-The proof is correct, and it does not say which pair is right. But it does not leave us with nothing. It names two pairs, $(\sqrt 2, \sqrt 2)$ and $(\sqrt 2^{\sqrt 2}, \sqrt 2)$, and it shows that one of the two has the property. @fig:focl-opening shows the two cases.
-
-::: figure fig:focl-opening {fig=f13-focl-opening width=1.0}
-The two cases of the proof. The first case names the pair $(\sqrt 2, \sqrt 2)$ and the second the pair $(\sqrt 2^{\sqrt 2}, \sqrt 2)$. In the row of each case, the marked pair is a pair of irrational numbers with a rational power. In the first case the power of the second pair is rational too, but its first number is rational.
-:::
+The proof is correct, and it does not say which pair is right. But it names two pairs, $(\sqrt 2, \sqrt 2)$ and $(\sqrt 2^{\sqrt 2}, \sqrt 2)$, and it shows that one of the two has the property. @fig:focl-opening shows the two cases.
 
 ## What the proof uses
 
@@ -24,11 +20,11 @@ follows from the two facts by a truth table with one free entry. No quantifier i
 
 No single pair of terms can replace the two. To see this, build structures from the terms: the universe is the set of all terms made from $s$ and $p$, and each term stands for itself. In the first structure, $Q$ holds for $p(p(s, s), s)$ only. The two facts are true, and $E(t, u)$ is true only if $p(t, u)$ is the term $p(p(s, s), s)$, so only for the pair $(p(s, s), s)$. In the second structure, $Q$ holds for each term that begins with $p$. The two facts are true again, and $E(t, u)$ needs $\neg Q(t)$ and $\neg Q(u)$, so $t = u = s$. A pair that is right in both structures does not exist. The proof could not give one answer, since its two facts do not decide which answer is right.
 
-(For the real numbers the question is decided. A theorem of Gelfond and Schneider says that $\sqrt 2^{\sqrt 2}$ is irrational, and even transcendental [@gelfond1934]. So the second pair is right and the first is not. The proof of that theorem is much harder than the proof above.)
+(For the real numbers the question is decided. By a theorem of Gelfond and Schneider $\sqrt 2^{\sqrt 2}$ is irrational [@gelfond1934]. So the second pair is right and the first is not. The proof of that theorem is much harder.)
 
 ## The question of this chapter
 
-Does each proof of an existence statement leave a finite list of candidates? The proof above was short, and we could read the list from it. A longer proof can use lemmas. It may prove $\forall x \, B(x)$ first and use $B(t)$ for a term $t$ that comes from another part of the proof. Then the list is not visible.
+Does each proof of an existence statement leave a finite list of candidates? The proof above was short, and we could read the list from it. A longer proof may prove $\forall x \, B(x)$ first and use $B(t)$ for a term $t$ that comes from another part of the proof. Then the list is not visible.
 
 The plan is to remove such detours. In @sec:focl-calculus we choose a calculus in which a detour is one rule, the cut. In @sec:focl-elimination we remove the cuts and pay for it with a larger derivation. After that each term of the list stands in the derivation, and @sec:focl-herbrand reads it off. This is the theorem of Herbrand.
 

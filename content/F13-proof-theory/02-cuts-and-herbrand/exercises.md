@@ -83,7 +83,7 @@ is valid. So the sentence $A$ *determines* $P$. Show that there is a formula $C(
 ::: exercise exr:focl-complete {level=3}
 Let $\Gamma$ be a sequent without the sign $=$. Prove directly, with no cut elimination, that $\Gamma$ has a derivation without cuts if it is valid.
 
-1. Describe a search that builds a tree upwards from $\Gamma$. Each rule keeps its main formula. Each formula on a branch is treated again and again: for $\vee$ both parts are added, for $\wedge$ there are two branches, for $\forall$ a new variable is used, and for $\exists$ each term gets its turn.
+1. Describe a search that builds a tree upwards from $\Gamma$. Each rule keeps its main formula. Each formula on a branch is treated again and again. For $\vee$ both parts are added, and for $\wedge$ there are two branches. For $\forall$ a new variable is used, and for $\exists$ each term gets its turn.
 2. If the search does not end, use @thm:psc-konig to find an infinite branch.
 3. Build a structure from the terms in which each formula on this branch is false.
 :::
@@ -99,7 +99,7 @@ Two steps for quantifiers follow each other in a derivation without cuts.
 ::: exercise exr:focl-monadic {level=4 source=lowenheim1915}
 A formula is *monadic* if it has only relation symbols with one place, no function symbols, no constants and no equality. Löwenheim proved in 1915 that one can decide which monadic sentences are valid. Prove it by the theorem of Herbrand.
 
-1. Show that each monadic formula is equivalent to a formula built by $\wedge$ and $\vee$ from formulas without quantifiers and sentences $\forall x \, M$ and $\exists x \, M$, where $x$ is the only variable of $M$ and $M$ has no quantifiers.
+1. Show that each monadic formula is equivalent to one that is built by $\wedge$ and $\vee$ from formulas without quantifiers and sentences $\forall x \, M$ and $\exists x \, M$. Here $M$ has no quantifiers and only the variable $x$.
 2. Conclude that each monadic sentence is equivalent to a sentence $\forall y_1 \dots \forall y_m \, \exists x_1 \dots \exists x_n \, M$ with $M$ free of quantifiers.
 3. What is the Herbrand normal form of this sentence? How many closed terms are there?
 4. Describe the decision method.

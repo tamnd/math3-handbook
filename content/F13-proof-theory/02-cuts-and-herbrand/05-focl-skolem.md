@@ -36,7 +36,7 @@ For $j = n$ the sequent has the form $\neg B, B$, and @lem:focl-identity derives
 *From 3 to 1.* Suppose that $\Gamma$ is not derivable. By @cor:focl-complete there is a structure in which all $A$ in $\Gamma$ are false. Then $\neg A$ is true, and $\neg A$ has $\forall x_i$ where $A$ has $\exists x_i$, and $\exists x_j$ where $A$ has $\forall x_j$. So we can choose functions for the symbols $f_j$ that answer each choice of the earlier $x_i$: with these values $\neg M^H$ is true for all values of the $x_i$. In the structure with these functions each instance of the matrices of $\Gamma^H$ is false. This contradicts 3.
 :::
 
-The proof from 3 to 1 goes through a structure and chooses functions. (The language of $\Gamma$ is finite, so the completeness theorem of F2 gives a countable structure. Then one can always choose the first element of a list that works, and the axiom of choice is not needed.) It gives no derivation of $\Gamma$. The following proof does.
+The proof from 3 to 1 goes through a structure and chooses functions. It gives no derivation of $\Gamma$. The following proof does.
 
 ::: proposition prop:focl-herbrand-finite (Back by finite means) {lean="none: Herbrand's theorem is not in Mathlib"}
 Let $\Gamma$ be a finite set of prenex sentences without the sign $=$. From closed instances of the matrices of $\Gamma^H$ that are valid together, a program computes a derivation of $\Gamma$ without cuts.
@@ -78,7 +78,7 @@ With the sign $=$ the replacement of terms by variables can fail. For example, l
 ## The search has no computable bound
 
 ::: proposition prop:focl-no-bound (No computable bound on the terms) {lean="none: this undecidability result is not in Mathlib"}
-There is no program that halts for each sentence $\exists \vec x \, A$ with $A$ free of quantifiers, and gives a number $N$ with this property: if $\exists \vec x \, A$ is valid, then finitely many closed instances of $A$ with terms of depth at most $N$ are valid together.
+No program computes, for each sentence $\exists \vec x \, A$ with $A$ free of quantifiers, a number $N$ with this property: if $\exists \vec x \, A$ is valid, then finitely many closed instances of $A$ with terms of depth at most $N$ are valid together.
 :::
 
 ::: proof
@@ -114,10 +114,10 @@ For part 1, let $\exists y \, \varphi(\vec x, y)$ be the formula. For each tuple
 Now let the larger theory prove a sentence $\psi$ of $\mathcal{L}$. By soundness (@thm:fnd-soundness) $\psi$ is true in the larger structure, and so it is true in $\mathfrak{M}$, since $\psi$ has no new symbol. This holds for each model $\mathfrak{M}$ of $T$. By completeness (@prop:henk-any-language) $T$ proves $\psi$.
 :::
 
-This proof goes through models. It shows that a proof of $\psi$ in $T$ exists, and it does not change a given proof into one. That is a different theorem, and in an important case we have it. For a prenex sentence $A$ let the *Skolem form* $A^S$ be $\neg ((\neg A)^H)$. It replaces each $\exists$-variable by a function of the $\forall$-variables before it, and it is a universal sentence. Let $T$ be a theory with prenex axioms, let $\psi$ be prenex, and let $=$ not occur. Suppose that the Skolem forms of the axioms prove $\psi$. Then a sequent of formulas $(\neg A)^H$ and $\psi$ is derivable, and by the steps from 1 to 3 in @thm:focl-herbrand-general there are instances for the Herbrand normal forms of all of them. @prop:focl-herbrand-finite makes a derivation of the formulas $\neg A$ and $\psi$, which is a proof of $\psi$ from $T$. All steps are finite operations on derivations.
+This proof goes through models. It shows that a proof of $\psi$ in $T$ exists, and it does not change a given proof into one. In one case we can do this too. For a prenex sentence $A$ let the *Skolem form* $A^S$ be $\neg ((\neg A)^H)$. It replaces each $\exists$-variable by a function of the $\forall$-variables before it, and it is a universal sentence. Let $T$ be a theory with prenex axioms, let $\psi$ be prenex, and let $=$ not occur. Suppose that the Skolem forms of the axioms prove $\psi$. Then a sequent of formulas $(\neg A)^H$ and $\psi$ is derivable, and by the steps from 1 to 3 in @thm:focl-herbrand-general there are instances for the Herbrand normal forms of all of them. @prop:focl-herbrand-finite makes a derivation of the formulas $\neg A$ and $\psi$, which is a proof of $\psi$ from $T$. All steps are finite operations on derivations.
 
 ::: pitfall pit:focl-skolem-schema (Axiom schemes do not grow)
-In $T^S$ the axioms of $T$ stay as they were. If $T$ has a scheme, with one axiom for each formula of $\mathcal{L}$, then the formulas with Skolem symbols do not get axioms from the scheme. This makes a difference. ZF has the scheme of replacement. With replacement for formulas with Skolem symbols too, ZF proves the axiom of choice: for a set $u$ of nonempty sets, the symbol $f$ for $\exists y \, (y \in x)$ gives an element of each $x \in u$, and replacement makes the set of the pairs $(x, f(x))$. But by a theorem of Cohen ZF does not prove the axiom of choice, if ZF is consistent [@cohen1963]. So this larger theory is not conservative over ZF.
+In $T^S$ the axioms of $T$ stay as they were. If $T$ has a scheme, with one axiom for each formula of $\mathcal{L}$, then the formulas with Skolem symbols do not get axioms from the scheme. This makes a difference in ZF, which has the scheme of replacement. Suppose that replacement also holds for formulas with Skolem symbols. For a set $u$ of nonempty sets, the symbol $f$ for $\exists y \, (y \in x)$ gives an element of each $x \in u$, and replacement makes the set of the pairs $(x, f(x))$. This is the axiom of choice. But ZF does not prove it, if ZF is consistent [@cohen1963]. So this larger theory is not conservative over ZF.
 :::
 
 ::: check chk:focl-skolem
