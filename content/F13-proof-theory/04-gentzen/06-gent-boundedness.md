@@ -20,7 +20,7 @@ Which formulas can use that a set grows? A formula in negation normal form is *p
 
 We write $P$ for $\mathrm{Prog}_\sqsubset(X)$. By @eq:gent-prog-nnf
 $$ \neg P = \exists x \, \bigl( F(x) \wedge \neg X(x) \bigr) \quad \text{with} \quad F(x) = \forall y \, \bigl( \neg (y \sqsubset x) \vee X(y) \bigr) . $$ {#eq:gent-not-prog}
-The formula $F(n)$ is positive in $X$, although $y \sqsubset x$ may be a long formula with quantifiers. In $(\mathbb{N}, M)$ it says that all predecessors of $n$ are in $M$.
+The formula $F(n)$ is positive in $X$, although $y \sqsubset x$ may be a long formula with quantifiers. In $(\mathbb{N}, M)$ it says that all predecessors of $n$ are in $M$. The **boundedness theorem** says how far a derivation without cuts can reach.
 
 ::: theorem thm:gent-boundedness (Boundedness theorem) {lean="none: planned in math3-lean for a calculus as an inductive type"}
 Let $\Delta$ be a finite set of closed formulas that are positive in $X$, and let $s_1, \dots, s_k$ be numbers whose places are at most $\beta$. If
