@@ -1,0 +1,5 @@
+title: Real closed fields and Tarski's theorem
+budget: 38
+concepts: [formally-real-field, real-closed-field, real-closure, sturm-theorem, semialgebraic-set, tarski-seidenberg, hilbert-seventeenth]
+figures: [f8-rcfm-opening, f8-rcfm-quartic, f8-rcfm-orders, f8-rcfm-infinite, f8-rcfm-sturm, f8-rcfm-closure, f8-rcfm-shadow, f8-rcfm-motzkin, f8-rcfm-table]
+sources: [sturm1835, artinschreier1927, artin1927b, hilbert1888, tarski1951, seidenberg1954, cohen1969, collins1975, hormander1983, davenportheintz1988, pfister1967, wilkie1997, openai2026j, marker2002, bochnakcosteroy1998, basupollackroy2006, mathlib2026]

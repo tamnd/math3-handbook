@@ -1,0 +1,13 @@
+key: davenportheintz1988
+type: article
+authors: [James H. Davenport, Joos Heintz]
+last_names: [Davenport, Heintz]
+title: Real quantifier elimination is doubly exponential
+journal: Journal of Symbolic Computation
+volume: 5
+number: 1-2
+year: 1988
+pages: 29-35
+doi: 10.1016/S0747-7171(88)80004-X
+open: false
+note: The title states the result, a doubly exponential lower bound for quantifier elimination over the real numbers.
