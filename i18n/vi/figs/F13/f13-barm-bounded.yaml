@@ -1,0 +1,3 @@
+# The alt text of figs/F13/f13-barm-bounded.py in Vietnamese.
+alt:
+  f13-barm-bounded: "Một cái cây với bốn hàng hộp. Hàng một có z bằng 1, hàng hai có z bằng 2 và 3, hàng ba có z từ 4 đến 7, và hàng bốn có z từ 8 đến 15. Mỗi hộp cho thấy một giá trị, và số z của hộp đứng ở phía trên hộp. Hàng một: 1. Hàng hai: 3, 4. Hàng ba: 8, 10, 12, 13. Hàng bốn: 16, 18, 20, 22, 24, 26, 28, 30. Hộp của 4 và mọi hộp của hàng bốn có màu đậm, và bên dưới giá trị là giá trị bị gạch bỏ của bước đệ quy: 9 cho hộp của 4, và 24, 25, 30, 31, 36, 37, 39, 40 trong hàng bốn. Sáu hộp còn lại màu trắng và không có số nào bị gạch bỏ."

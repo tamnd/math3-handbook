@@ -1,0 +1,7 @@
+# The labels of figs/F13/f13-barm-opening.py in Vietnamese.
+'7 digits': '7 chữ số'
+'14 digits': '14 chữ số'
+'50 digits': '50 chữ số'
+'100 digits': '100 chữ số'
+alt:
+  f13-barm-opening: "Bốn thanh nằm ngang, thanh này ở dưới thanh kia, đều bắt đầu tại cùng một đường thẳng đứng. Từ trên xuống dưới, chúng ứng với x, với “x · x”, với “x # x” và với 2 lũy thừa x. Ở đầu bên phải của mỗi thanh là độ dài của nó: 7, 14, 50 và 100 chữ số. Ba thanh đầu có màu nhạt. Thanh cuối có màu đậm và dài gấp đôi thanh thứ ba."

@@ -13,11 +13,11 @@ assert [F[z] for z in range(1, 8)] == [1, 3, 4, 8, 10, 12, 13]
 assert [STEP[z] for z in range(8, 16)] == [24, 25, 30, 31, 36, 37, 39, 40]
 
 HI = 2.6
-ALT = ("A tree with four rows of boxes. Row one has z equal to 1, row two has 2 and 3, row three has 4 to 7, and row four has 8 to 15. Each box "
-       "shows a value and has its number z above it. Row one: 1. Row two: 3, 4. Row three: 8, 10, 12, 13. "
-       "Row four: 16, 18, 20, 22, 24, 26, 28, 30. The box of 4 and all boxes of row four are dark, and beside or below the value stands the crossed out "
-       "value of the step: 9 for the box of 4, and 24, 25, 30, 31, 36, 37, 39, 40 in row four. The other six boxes are white and have no "
-       "crossed out number.")
+ALT = ("A tree with four rows of boxes. Row one has z equal to 1, row two has 2 and 3, row three has 4 to 7, and "
+       "row four has 8 to 15. Each box shows a value and has its number z above it. Row one: 1. Row two: 3, 4. "
+       "Row three: 8, 10, 12, 13. Row four: 16, 18, 20, 22, 24, 26, 28, 30. The box of 4 and all boxes of row "
+       "four are dark, and below the value stands the crossed out value of the step: 9 for the box of 4, and 24, "
+       "25, 30, 31, 36, 37, 39, 40 in row four. The other six boxes are white and have no crossed out number.")
 
 
 @figure("f13-barm-bounded", size=(FULL, HI), alt=ALT)

@@ -1,0 +1,4 @@
+# The labels of figs/F13/f13-barm-parikh.py in Vietnamese.
+'$y \text{ with } \theta(c, y)$': '$y \text{ với } \theta(c, y)$'
+alt:
+  f13-barm-parikh: "Một đường nằm ngang có mũi tên ở đầu bên phải. Phần bên trái của đường nằm trong một dải màu nhạt, được đánh dấu I bằng một dấu ngoặc nhọn ở phía dưới. Trong dải có năm điểm, từ trái sang phải: 0, c, “c + c”, “c · c” và “c · c · c”, rồi đến ba dấu chấm. Mép phải của dải là nét đứt. Bên phải mép ấy là ba điểm đậm, và bên dưới chúng là dòng chữ “y với theta của c và y”. Một dấu ngoặc nhọn dài hơn ở phía trên toàn bộ đường được đánh dấu M."

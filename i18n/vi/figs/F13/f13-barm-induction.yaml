@@ -1,0 +1,5 @@
+# The labels of figs/F13/f13-barm-induction.py in Vietnamese.
+'37 steps, each one adds one': '37 bước, mỗi bước cộng thêm một'
+'6 steps, one for each digit': '6 bước, một bước cho mỗi chữ số'
+alt:
+  f13-barm-induction: "Hai đường nằm ngang, đường này ở trên đường kia, cả hai đi từ 0 đến 37 với cùng một tỉ lệ. Phía trên đường thứ nhất là 37 cung nhỏ rộng bằng nhau, mỗi cung cho một bước từ một số đến số tiếp theo. Phía trên đường thứ hai là sáu cung rộng dần về bên phải. Chúng nối các số 0, 1, 2, 4, 9, 18 và 37. Các chữ số 1, 0, 0, 1, 0 và 1 của sáu bước đứng phía trên các cung, từ trái sang phải."

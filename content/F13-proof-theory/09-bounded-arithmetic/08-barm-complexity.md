@@ -13,7 +13,7 @@ Let $A(x)$ be a $\Sigma^b_1$ formula and $B(x)$ a $\Pi^b_1$ formula, with no oth
 :::
 
 ::: proof
-The formula $A(x)$ is $\exists y \le t(x) \, D(x, y)$ and $\neg B(x)$ is $\exists y \le s(x) \, E(x, y)$, with open formulas $D$ and $E$. A quantifier can be missing, and then we add one that does nothing. For each $x$, $\mathsf{S}^1_2$ proves $A(x)$ or $\neg A(x)$, and with $\neg A(x)$ also $\neg B(x)$. So it proves
+The formula $A(x)$ is $\exists y \le t(x) \, D(x, y)$ and $\neg B(x)$ is $\exists y \le s(x) \, E(x, y)$, with open formulas $D$ and $E$. A quantifier can be missing, and then we add one that does nothing. $\mathsf{S}^1_2$ proves that for each $x$ one of $A(x)$ and $\neg A(x)$ holds, and that $\neg A(x)$ implies $\neg B(x)$. So it proves
 $$ \forall x \, \exists w \; \Bigl( \bigl( w \le t(x) \wedge D(x, w) \bigr) \vee \bigl( w \le s(x) \wedge E(x, w) \bigr) \Bigr) . $$
 The part after $\exists w$ is open. By @thm:barm-witnessing a function $f$ in $\mathsf{FP}$ finds such a $w$. To decide whether $A(x)$ is true, compute $w = f(x)$ and test the first part. If it is true, then $w$ is a witness for $A(x)$. If it is false, then the second part is true, so $\neg B(x)$ is true and $A(x)$ is false. Both the function and the test take polynomial time.
 :::
