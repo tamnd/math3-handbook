@@ -77,8 +77,8 @@ by the residue at $-\frac12$. The operator $I - T(a) T(c)$ is the projection ont
 :::
 
 For a symbol with both kinds of coefficients the two traces are not integers. Let
-$$ a(z) = z^2 \exp\Big( \frac{4}{5z} - \frac z2 \Big) . $$ {#eq:gkrn-trace-symbol-example}
-It has the winding number 2. The program finds $\operatorname{tr}(I - T(c)T(a)) = 0.0015301$ and $\operatorname{tr}(I - T(a)T(c)) = 2.0015301$. The difference is $-2$ up to rounding errors.
+$$ a(z) = z \, \exp\Big( \frac{4}{5z} - \frac{9z}{10} \Big) . $$ {#eq:gkrn-trace-symbol-example}
+It has the winding number 1. The program finds $\operatorname{tr}(I - T(c)T(a)) = 0.0944274$ and $\operatorname{tr}(I - T(a)T(c)) = 1.0944274$. The difference is $-1$ up to rounding errors. @fig:gkrn-trace shows the terms of the sums.
 
 ```go file=examples/N24/index/index.go region=traces
 ak := toeplitz.Coefficients(a, points)
@@ -91,10 +91,12 @@ return left, right
 ```
 
 ::: figure fig:gkrn-trace {fig=n24-gkrn-trace width=0.8}
-The terms $k \, a_k \, c_{-k}$ for $a(z) = z \exp\big( \frac{4}{5z} - \frac{9z}{10} \big)$ and $c = \frac1a$. No single term is an integer, but the sum of all bars is 1, the winding number of $a$. The bars with $k \ge 1$ add up to $\operatorname{tr}(I - T(a)T(c))$, and the bars with $k \le -1$ to $-\operatorname{tr}(I - T(c)T(a))$.
+The terms $k \, a_k \, c_{-k}$ for the symbol @eq:gkrn-trace-symbol-example and $c = \frac1a$. No single term is an integer, but the sum of all bars is 1, the winding number of $a$. The bars with $k \ge 1$ add up to $\operatorname{tr}(I - T(a)T(c))$, and the bars with $k \le -1$ to $-\operatorname{tr}(I - T(c)T(a))$.
 :::
 
-Joel Helton and Roger Howe studied the trace of the commutator $T(a) T(b) - T(b) T(a)$ for two smooth symbols. For $b = \frac1a$ it is the index, and for general $b$ it is $\frac{1}{2\pi i} \int a \, db$ (@exr:gkrn-commutator-trace). With more general operators this was one of the starting points of a theory in which integrals and traces give topological numbers [@heltonhowe1975].
+The same computation works for two continuously differentiable symbols $a$ and $b$. By @eq:tplz-product-trace
+$$ \operatorname{tr}\big( T(a) T(b) - T(b) T(a) \big) = \sum_{k \in \mathbb{Z}} k \, b_k \, a_{-k} = \frac{1}{2\pi i} \int_{\mathbb{T}} a(z) \, b'(z) \, dz . $$ {#eq:gkrn-commutator-trace}
+For $b = \frac1a$ the left side is the index of $T(a)$. William Helton and Roger Howe studied traces of commutators for more general operators [@heltonhowe1975].
 
 ::: check chk:gkrn-trace
 1. Compute the two traces for $a(z) = z^3$ and $c(z) = z^{-3}$.
