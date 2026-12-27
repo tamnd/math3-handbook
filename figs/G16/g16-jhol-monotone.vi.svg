@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.96pt" height="161.69pt" viewBox="0 0 352.96 161.69">
 <!-- figure g16-jhol-monotone from figs/G16/g16-jhol-monotone.py, function draw; fig:jhol-monotone -->
-<metadata id="m3-figure">{"name": "g16-jhol-monotone", "source": "figs/G16/g16-jhol-monotone.py", "function": "draw", "labels": ["fig:jhol-monotone"], "sha256": "b2dc342ffda9026fb0e23f1fa733b9f8d7560c15ed32d8ae2c2eb19480af188e", "alt": "Hai khung. Bên trái, ba đường tròn quanh gốc tọa độ và một parabol màu đen mở lên trên từ gốc tọa độ và ra khỏi đường tròn lớn nhất. Bên phải, một đường cong màu đen bắt đầu ở độ cao 1 và đi lên về phía độ cao 2, giữa hai đường đứt nét ở các độ cao này. Ba chấm trên đường cong có màu của các đường tròn."}</metadata>
+<metadata id="m3-figure">{"name": "g16-jhol-monotone", "source": "figs/G16/g16-jhol-monotone.py", "function": "draw", "labels": ["fig:jhol-monotone"], "sha256": "b2dc342ffda9026fb0e23f1fa733b9f8d7560c15ed32d8ae2c2eb19480af188e", "alt": "Hai khung. Bên trái, ba đường tròn quanh gốc tọa độ và một parabol màu đen mở lên trên từ gốc tọa độ và ra khỏi đường tròn lớn nhất. Bên phải, một đường cong màu đen bắt đầu ở độ cao 1 và đi lên về phía độ cao 2, giữa hai đường nét đứt ở các độ cao này. Ba chấm trên đường cong có màu của các đường tròn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

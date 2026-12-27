@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.9pt" height="183.67pt" viewBox="0 0 298.9 183.67">
 <!-- figure g16-jhol-structures from figs/G16/g16-jhol-structures.py, function draw; fig:jhol-structures -->
-<metadata id="m3-figure">{"name": "g16-jhol-structures", "source": "figs/G16/g16-jhol-structures.py", "function": "draw", "labels": ["fig:jhol-structures"], "sha256": "9118878e7fd383ca92f1c1ee4453df2f3830d70fffd903b828576113ef133a91", "alt": "Một hình chữ nhật xanh lam nhạt và trong đó một đường cong màu cam đi xuống từ phía trên bên trái đến phía dưới bên phải và cong về phía góc dưới bên trái. Một đoạn thẳng bắt đầu tại điểm g J trên đường cong và kết thúc tại điểm g 1 ở bên phải đường cong. Ba mũi tên đứt nét đi từ đoạn thẳng trở về đường cong."}</metadata>
+<metadata id="m3-figure">{"name": "g16-jhol-structures", "source": "figs/G16/g16-jhol-structures.py", "function": "draw", "labels": ["fig:jhol-structures"], "sha256": "9118878e7fd383ca92f1c1ee4453df2f3830d70fffd903b828576113ef133a91", "alt": "Một hình chữ nhật xanh lam nhạt và trong đó một đường cong màu cam đi xuống từ phía trên bên trái đến phía dưới bên phải và cong về phía góc dưới bên trái. Một đoạn thẳng bắt đầu tại điểm g J trên đường cong và kết thúc tại điểm g 1 ở bên phải đường cong. Ba mũi tên nét đứt đi từ đoạn thẳng trở về đường cong."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
