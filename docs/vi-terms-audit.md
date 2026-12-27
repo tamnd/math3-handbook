@@ -5527,6 +5527,9 @@ Words that need a choice:
 | idempotent; split; Karoubi envelope | lũy đẳng; chẻ ra; bao Karoubi |
 | characteristic; character | đặc số; đặc trưng |
 | stated without proof; conjecture; open; claimed, not refereed | được phát biểu mà không chứng minh; giả thuyết; mở; được công bố, chưa qua phản biện |
+| coefficient map; group algebra; adjugate | ánh xạ hệ số; đại số nhóm; ma trận phụ hợp |
+| symmetric fibre functor; twisted fibre functor | hàm tử thớ đối xứng; hàm tử thớ xoắn |
+| conjugate representation; minus part, plus part | biểu diễn liên hợp; phần trừ, phần cộng |
 
 Terms that the plan homes, by chapter:
 
