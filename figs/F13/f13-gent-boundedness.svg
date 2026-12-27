@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="104.47pt" viewBox="0 0 359 104.47">
 <!-- figure f13-gent-boundedness from figs/F13/f13-gent-boundedness.py, function boundedness; fig:gent-boundedness -->
-<metadata id="m3-figure">{"name": "f13-gent-boundedness", "source": "figs/F13/f13-gent-boundedness.py", "function": "boundedness", "labels": ["fig:gent-boundedness"], "sha256": "89fd99a4130d7f125a49ef0b311e252ef76ac48b54dc481dc8dd71e2534f003a", "alt": "A line of places from 0. A shaded strip lies on it from 0 to 2 to the alpha and is called the set M. It has a mark in the middle, at 2 to the alpha prime. Above the line two bows of equal length lead from 0 to the middle, with the words first part, and from the middle to the end of the second half, with the words second part. The place of s lies in the first half or at its end. A number n outside the strip is marked as not reached."}</metadata>
+<metadata id="m3-figure">{"name": "f13-gent-boundedness", "source": "figs/F13/f13-gent-boundedness.py", "function": "boundedness", "labels": ["fig:gent-boundedness"], "sha256": "b7fb37c6a4efb7fa88ef02a51e80ac8a11fdf377900729ca990c2b5cd1ad4819", "alt": "A line of places from 0. A shaded strip lies on it from 0 to 2 to the alpha and is called the set M. It has marks at 2 to the alpha prime and at twice this value, before the end of the strip. Above the line two bows of equal length lead from 0 to the first mark, with the words first part, and from there to the second mark, with the words second part. The place of s is at most the first mark. A number n outside the strip is marked as not reached."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
