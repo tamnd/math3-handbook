@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:pldy-facets
 1. $P$ có các góc $(0, 0)$, $(1, 0)$, $(1, 1)$ và $(0, 2)$. Các mặt tối đa đến từ $x_1 \ge 0$, $x_2 \ge 0$, $x_1 \le 1$ và $x_1 + x_2 \le 2$. Hàng $x_1 + 2x_2 \le 4$ là hàng thừa: nó bằng hai lần $x_1 + x_2 \le 2$ cộng với $-x_1 \le 0$. Nó chỉ chặt tại góc $(0, 2)$.
 2. Với $0 < k < n$, số chiều là $n - 1$. Mọi điểm đều thỏa mãn $x_1 + \dots + x_n = k$. Các hiệu $e_i - e_j$ của các vectơ liên thuộc của hai tập chấp nhận được chỉ khác nhau một lần đổi phần tử sinh ra một không gian có số chiều $n - 1$. Với $k = 0$ chỉ có một điểm, và số chiều là 0.
-3. Gồm $0$ và các $e_u$ với $u \ne v$, có $n$ điểm. Chúng nằm trong $P$, độc lập afin, và thỏa mãn $x_v = 0$.
+3. Lấy $n$ điểm, gồm $0$ và các $e_u$ với $u \ne v$. Chúng nằm trong $P$, độc lập afin, và thỏa mãn $x_v = 0$.
 :::
 
 ::: answer chk:pldy-integral

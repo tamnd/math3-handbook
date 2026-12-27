@@ -1,0 +1,6 @@
+# The labels of figs/C7/c7-pldy-cutting.py in Vietnamese.
+'(a)~value $61/5$': '(a)~giá trị $61/5$'
+'(b)~value $31/3$': '(b)~giá trị $31/3$'
+'(c)~value $10$': '(c)~giá trị $10$'
+alt:
+  c7-pldy-cutting: 'Ba hình, mỗi hình có một đa giác và một đường nét đứt có hệ số góc -2/3 đi qua góc tối ưu của nó. (a) Góc (11/5, 13/5) nằm phía trên đường chấm x_1 + x_2 = 4. (b) Đường này bây giờ là một cạnh; góc (5/3, 7/3) nằm phía trên đường chấm x_2 = 2. (c) Góc tối ưu là điểm nguyên (2, 2).'
