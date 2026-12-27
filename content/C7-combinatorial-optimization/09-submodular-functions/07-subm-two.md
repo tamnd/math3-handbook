@@ -45,7 +45,7 @@ If $f$ and $g$ have integer values, then $c$ and $x$ can be chosen integer.
 This is the **discrete separation theorem**. The word "discrete" refers to the last sentence: the separating function has integer values too.
 
 ::: proof
-Put $c = g(\emptyset)$, and change the value $f(\emptyset)$ to $c$. The value of $f$ does not grow, and $f$ stays submodular: if $S \cap T = \emptyset$, the left side of @eq:subm-submodular does not grow, and the right side changes only if $S$ or $T$ is empty, where there is equality. A solution for the new $f$ is a solution for the old one. Now subtract $c$ from both functions. So we may suppose $f(\emptyset) = g(\emptyset) = 0$, and we look for $x$ with $g(S) \le x(S) \le f(S)$.
+Put $c = g(\emptyset)$, and change the value $f(\emptyset)$ to $c$. The value of $f$ does not grow, and $f$ stays submodular. Indeed, the left side of @eq:subm-submodular does not grow. The right side changes only if $S$ or $T$ is empty, and then there is equality. A solution for the new $f$ is a solution for the old one. Now subtract $c$ from both functions. So we may suppose $f(\emptyset) = g(\emptyset) = 0$, and we look for $x$ with $g(S) \le x(S) \le f(S)$.
 
 Let $h(S) = g(E) - g(E \setminus S)$. The function $h$ is submodular, because $-g$ is and the complement exchanges union and intersection. Also $h(\emptyset) = 0$ and $h(E) = g(E)$. Apply @thm:subm-polymatroid-intersection to $f$ and $h$. For each $S$
 $$ f(S) + h(E \setminus S) = f(S) + g(E) - g(S) \ge g(E) , $$

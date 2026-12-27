@@ -55,7 +55,7 @@ How long is a certificate? A point of $B(f)$ is a mean of corners. The polytope 
 A certificate is one thing, and a fast way to find the set is another. The first polynomial algorithm came from the ellipsoid method [@grotschellovaszschrijver1981]. We derive it from @thm:pldy-gls, which Section 2.8 states without a proof.
 
 ::: proposition prop:subm-polynomial (A smallest set in polynomial time) {lean="none: rests on a theorem that is stated with its source"}
-Let $f$ be a submodular function with integer values on the subsets of $E$, with $f(\emptyset) = 0$. Let $F$ be a known integer with $\lvert f(S) \rvert \le F$ for all $S$. If one question counts as one step, then a set with the smallest value can be found in time polynomial in $\lvert E \rvert$ and in the number of digits of $F$.
+Let $f$ be a submodular function with integer values on the subsets of $E$, with $f(\emptyset) = 0$. Let $F \ge 1$ be a known integer with $\lvert f(S) \rvert \le F$ for all $S$. If one question counts as one step, then a set with the smallest value can be found in time polynomial in $\lvert E \rvert$ and in the number of digits of $F$.
 :::
 
 ::: proof
