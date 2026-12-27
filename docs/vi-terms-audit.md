@@ -5871,6 +5871,9 @@ Words that need a choice:
 | dispersion relation; bilinear pairing; maximal Hilbert transform | hệ thức tán sắc; phép ghép cặp song tuyến; biến đổi Hilbert cực đại |
 | left and right side of a curve (limits from the left and from the right) | bên trái và bên phải đường cong; giới hạn từ bên trái, từ bên phải |
 | trapezoidal rule | công thức hình thang, as in "công thức cầu phương" |
+| upper left corner (of a matrix); the two neighboring diagonals; pivot | góc trên bên trái; hai đường chéo bên cạnh; phần tử trụ |
+| essential range (of a symbol); geometric mean; inner function; second difference | miền giá trị cốt yếu; trung bình nhân; hàm trong; sai phân cấp hai |
+| spontaneous magnetization (of the Ising model) | độ từ hóa tự phát |
 
 Terms that the plan homes, by chapter:
 
