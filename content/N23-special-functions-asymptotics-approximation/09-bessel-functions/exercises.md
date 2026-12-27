@@ -39,7 +39,7 @@ Show that $|J_n(x)| < \frac{1}{\sqrt2}$ for each integer $n \ge 1$ and each real
 :::
 
 ::: exercise exr:bsfn-kepler {level=2}
-A planet moves on an ellipse with the half axis $a$ and the eccentricity $0 < e < 1$. Its distance from the sun is $r = a (1 - e \cos E)$, where the angle $E$ is given by Kepler's equation $M = E - e \sin E$, and $M$ is proportional to the time. N4 writes $E$ as a series (@exr:frob-watson-paper). Now we want the distance.
+A planet moves on an ellipse with the semi-major axis $a$ and the eccentricity $0 < e < 1$. Its distance from the sun is $r = a (1 - e \cos E)$, where the angle $E$ is given by Kepler's equation $M = E - e \sin E$, and $M$ is proportional to the time. N4 writes $E$ as a series (@exr:frob-watson-paper). Now we want the distance.
 
 1. Show that $\frac ar$ is an even function of $M$ of class $C^1$ with the period $2\pi$, and that
 $$ \frac ar = 1 + 2 \sum_{n=1}^{\infty} J_n(ne) \cos nM , $$

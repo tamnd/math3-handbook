@@ -71,7 +71,7 @@ Let $|G| = 60$, and let a Sylow 5-subgroup of $G$ be normal. Show without Burnsi
 :::
 
 ::: exercise exr:schz-permuting {level=3}
-Let $p_1, \dots, p_k$ be the primes that divide $|G|$. Suppose that $G$ has a Sylow $p_i$-subgroup $P_i$ for each $i$ such that $P_iP_j = P_jP_i$ for all $i$ and $j$. Show that $G$ is solvable. For which pairs of primes has $A_5$ two Sylow subgroups that permute?
+Let $p_1, \dots, p_k$ be the primes that divide $|G|$. Suppose that $G$ has a Sylow $p_i$-subgroup $P_i$ for each $i$ such that $P_iP_j = P_jP_i$ for all $i$ and $j$. Show that $G$ is solvable. For which pairs of primes has $A_5$ two Sylow subgroups $P$ and $Q$ with $PQ = QP$?
 :::
 
 ::: exercise exr:schz-nilpotent-numbers {level=4 source=pazderski1959 compute=true}

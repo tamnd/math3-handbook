@@ -1,0 +1,5 @@
+title: Domains of holomorphy and holomorphic convexity
+budget: 32
+concepts: [domain-of-holomorphy, domain-of-existence, holomorphically-convex-hull, holomorphically-convex-domain, cartan-thullen-theorem, analytic-polyhedron, hartogs-triangle, polynomially-convex-set]
+figures: [n15-dhol-gap, n15-dhol-definition, n15-dhol-hull, n15-dhol-radius, n15-dhol-polyhedron, n15-dhol-triangle, n15-dhol-reinhardt, n15-dhol-circles]
+sources: [hormander1990, range1986, krantz2001, cartanthullen1932, noguchi2018, merkerporten2006, mathlib2026]
