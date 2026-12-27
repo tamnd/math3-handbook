@@ -30,7 +30,7 @@ Let $G$ be a group that is definable in a model of an ω-stable theory.
 @fig:morr-groups shows a chain that stops. By part 4 the group $(\mathbb{Z}, +)$ is not ω-stable, since $x \mapsto 2x$ is injective and not onto.
 
 ::: figure fig:morr-groups {fig=f8-morr-groups width=0.8}
-A chain of definable subgroups in an ω-stable group. Each box is a subgroup of the box before. Each step lowers the rank, or it keeps the rank and lowers the degree. The numbers are those of one example, and other chains have other numbers.
+The chain $\mathbb{C}^* \times \mathbb{C}^* \supsetneq \mathbb{C}^* \times \mu_6 \supsetneq \mathbb{C}^* \times \mu_3 \supsetneq \mathbb{C}^* \times 1 \supsetneq 1 \times 1$ with its pairs of rank and degree. Each step lowers the rank, or it keeps the rank and lowers the degree. The areas have no meaning.
 :::
 
 ## The connected component
