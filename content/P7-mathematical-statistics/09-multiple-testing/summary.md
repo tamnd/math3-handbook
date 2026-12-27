@@ -7,7 +7,7 @@ title: Summary
 - The false discovery rate is the mean share of false results. For independent uniform true p-values the rule of Benjamini and Hochberg has exactly the rate $\frac{q m_0}{m}$ (@thm:mltp-bh). It keeps this bound under positive regression dependence (@thm:mltp-prds). For any dependence the level $\frac{q}{s_m}$ is enough (@thm:mltp-by).
 - An estimate of $\frac{m_0}{m}$ gives more results for independent p-values (@thm:mltp-storey), but not safely for others.
 - The local rate is the chance that one result is false. A cut of this rate finds the most effects for a given marginal rate (@thm:mltp-local-fdr).
-- One effect of the size $\sqrt{2 r \ln m}$ can be found for $r > 1$, and not for $r < 1$ (@prop:mltp-max-test). Higher criticism finds many weaker ones.
+- One effect of the size $\sqrt{2 r \ln m}$ at an unknown place can be found for $r > 1$, and not for $r < 1$ (@prop:mltp-max-test). Higher criticism detects many weaker ones.
 - After a simple rule of choice, intervals of the level $1 - \frac{q R}{m}$ have a false coverage rate of at most $q$ (@thm:mltp-fcr).
 
 ## Symbols

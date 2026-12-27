@@ -10,7 +10,7 @@ Fix a number $0 < \lambda < 1$. Above $\lambda$ most p-values belong to true hyp
 $$ \hat\pi = \frac{1 + \#\{i : p_i > \lambda\}}{m (1 - \lambda)} . $$ {#eq:mltp-share}
 The added $1$ keeps the estimate away from $0$.
 
-**Storey's procedure** is @alg:mltp-bh with the level $\frac{q}{\hat\pi}$ in place of $q$. If $\hat\pi \le q$, the last critical number is at least $1$, and the rule rejects everything. If $\hat\pi > 1$, it is stricter than @alg:mltp-bh.
+**Storey's procedure** is @alg:mltp-bh with the level $\frac{q}{\hat\pi}$ in place of $q$. If $\hat\pi \le q$, it rejects everything.
 
 For the fifteen p-values and $\lambda = \frac12$ four values are above $\frac12$. So $\hat\pi = \frac{5}{7.5} = 0.667$, and the level rises from $0.05$ to $0.075$. The rule compares $p_{(k)}$ with $\frac{0.075 k}{15} = 0.005 k$. Since $p_{(9)} = 0.0459 > 0.045$ and $p_{(8)} = 0.0344 \le 0.04$, it keeps eight results.
 
@@ -40,7 +40,7 @@ So the part of $H_i$ is at most $q \, (1 - \lambda) \cdot \frac{1 - \lambda^{m_0
 Storey, Taylor and Siegmund proved the control for a version that rejects only p-values up to $\lambda$, and others without this cut; the history is in [@blanchardroquain2009].
 
 ::: pitfall pit:mltp-storey (Independence matters more here)
-With one common factor many true p-values can be small together. Then few are above $\lambda$, the estimate $\hat\pi$ is too small, and the level rises exactly when it should not. In the simulation of Section 9.10 with the correlation $0.5$ and $q = 0.05$ the false discovery rate of Storey's procedure is $0.121$. So it has no theorem like @thm:mltp-prds.
+With one common factor many true p-values can be small together. Then $\hat\pi$ is too small, and the level rises exactly when it should not. In the simulation of Section 9.10 with the correlation $0.5$ and $q = 0.05$ the rate of Storey's procedure is $0.121$. So it has no theorem like @thm:mltp-prds.
 :::
 
 ::: check chk:mltp-storey

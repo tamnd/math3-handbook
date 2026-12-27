@@ -2,7 +2,7 @@
 title: The false discovery rate
 ---
 
-In a large study a few false results among many true ones do little harm. The rate of this section measures the mean share of false results, and a step-up procedure controls it.
+The rate of this section measures the mean share of false results, and a step-up procedure controls it.
 
 ## The share of false results
 
@@ -71,8 +71,6 @@ If $R \ge 1$, then $\tau = m + 1 - R$ and $u_\tau = \frac{q R}{m}$, by the defin
 $$ \frac{V}{\max(R, 1)} = \frac{q}{m} \cdot \frac{V(u_\tau)}{u_\tau} = \frac{q}{m} \, M_\tau . $$
 If $R = 0$, no p-value is at most $u_m = \frac{q}{m}$, and both sides are $0$. By @thm:mart-optional-stopping, part 1, $E M_\tau = E M_0 = m_0$.
 :::
-
-The decision to stop at a cut uses only what happens at this cut and above it. A fair game that stops by such a rule is still fair.
 
 ## What the rate does not say
 

@@ -12,7 +12,7 @@ Let $X \sim N(\theta, 1)$, and report the interval $X \pm 1.96$ only if $\lvert 
 | --- | --- | --- | --- | --- | --- | --- |
 | Chance | 0 | 0.596 | 0.844 | 0.951 | 0.971 | 0.970 |
 
-For $\theta = 0$ we report the interval exactly when it is wrong. We cannot promise a level for each reported interval, given its choice. But we can control the mean share of the wrong ones.
+For $\theta = 0$ we report the interval exactly when it is wrong. We cannot promise a level for each interval, given its choice, but we can control the mean share of the wrong ones.
 
 ::: definition def:mltp-fcr (False coverage rate)
 Let a rule choose $R$ of $m$ parameters and give an interval for each chosen one. Let $V$ be the number of the chosen parameters that lie outside their intervals. The **false coverage rate** is $E \big[ \frac{V}{\max(R, 1)} \big]$.
@@ -37,11 +37,11 @@ The theorem is from [@benjaminiyekutieli2005]. A fixed cut, like $\lvert T_i \rv
 Let $p_i$ be the p-value of $\theta_i = 0$, and let $C_i(T_i; a)$ be the set of the values that the test with the level $a$ does not reject (@thm:hyt-duality). If @alg:mltp-bh chooses $i$, then $p_i \le \frac{q R}{m}$, and the interval of @thm:mltp-fcr does not contain $0$. So the intervals agree with the tests.
 
 ::: figure fig:mltp-chosen-intervals {fig=p7-mltp-chosen-intervals width=0.9}
-Twenty estimates with the standard error $1$. @alg:mltp-bh with $q = 0.05$ chooses seven, with black intervals of the level $0.9825$; the other intervals are gray. Dots are the true values, filled for the chosen parameters. All seven intervals contain them. With the level $0.95$ those at the places $4$ and $9$ would not.
+Twenty estimates with the standard error $1$. @alg:mltp-bh with $q = 0.05$ chooses seven, with black intervals of the level $0.9825$; the others are gray. Dots are the true values, filled for the chosen parameters. All seven black intervals contain them. With the level $0.95$ those at $4$ and $9$ would not.
 :::
 
 ::: example ex:mltp-chosen (Seven and eight chosen parameters)
-In @fig:mltp-chosen-intervals the level is $1 - \frac{0.05 \cdot 7}{20} = 0.9825$ and the half width is $2.376$ in place of $1.960$. If a study with fifteen independent estimates and the p-values @eq:mltp-fifteen reports those with $p_i \le 0.04$, then eight are chosen, and the level is $1 - \frac{0.05 \cdot 8}{15} = 0.9733$. Bonferroni's intervals protect against every choice (@prop:cint-bonferroni), with the level $0.9967$.
+In @fig:mltp-chosen-intervals the level is $1 - \frac{0.05 \cdot 7}{20} = 0.9825$ and the half width is $2.376$ in place of $1.960$. If a study with fifteen independent estimates reports the eight with $p_i \le 0.04$, the level is $1 - \frac{0.05 \cdot 8}{15} = 0.9733$. Bonferroni's intervals protect against every choice (@prop:cint-bonferroni), with the level $0.9967$.
 :::
 
 ::: check chk:mltp-intervals

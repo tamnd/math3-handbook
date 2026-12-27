@@ -4,8 +4,6 @@ title: "Multiple testing and the Benjamini-Hochberg procedure"
 
 A trial reports fifteen p-values. If each is compared with $0.05$, nine differences are "significant", but fifteen tests also give fifteen chances of an error. @fig:mltp-fifteen shows three stricter rules, and they do not agree. This chapter proves what each of them promises, and under which dependence of the tests.
 
-First we control the chance of any false result. Then we control the mean share of false results among all results, first for independent tests and then for dependent ones. At the end we ask what can be said about one result, and how weak effects can be before no test sees them.
-
 ## Goals
 
 After this chapter you can:

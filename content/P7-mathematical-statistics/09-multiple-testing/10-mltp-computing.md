@@ -2,7 +2,7 @@
 title: The rules by machine
 ---
 
-Adjusted p-values contain the results of a rule for all levels, and then the rules can be compared in one table.
+Adjusted p-values contain the results of a rule for all levels.
 
 ## Adjusted p-values
 
@@ -56,7 +56,7 @@ We simulate $10{,}000$ studies with $100$ normal tests on one side, $80$ true hy
 | Benjamini-Yekutieli | 0.077 | 0.008 | 0.455 | 0.061 | 0.007 | 0.443 |
 | Storey | 0.536 | 0.049 | 0.748 | 0.314 | 0.121 | 0.677 |
 
-The standard error of each rate is at most $0.0025$. For independent statistics the rate of Benjamini and Hochberg agrees with $\frac{q m_0}{m} = 0.04$. Their rule finds almost twice as many effects as Bonferroni's. For $\rho = 0.5$ the condition of @prop:mltp-gaussian-prds holds, and only Storey's procedure loses its bound (@pit:mltp-storey).
+The standard error of each rate is at most $0.0025$. For independent statistics the rate of Benjamini and Hochberg agrees with $\frac{q m_0}{m} = 0.04$, and their rule finds almost twice as many effects as Bonferroni's. For $\rho = 0.5$ the condition of @prop:mltp-gaussian-prds holds, and only Storey's procedure loses its bound (@pit:mltp-storey).
 
 ## Before the program runs
 

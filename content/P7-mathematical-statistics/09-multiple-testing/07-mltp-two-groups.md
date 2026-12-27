@@ -2,7 +2,7 @@
 title: Two groups and the local rate
 ---
 
-A rate is a mean over a whole list. The chance that one result on it is false has a meaning if the truth of the hypotheses is random too.
+The chance that one result on a list is false has a meaning if the truth of the hypotheses is random too.
 
 ## The model
 
@@ -41,13 +41,11 @@ $$ (1 - \ell)(c - q) > (1 - c)(\ell - q) \iff c \, (1 - q) > \ell \, (1 - q) \if
 and the same holds with $<$ in place of $>$. Where $f = 0$ both functions are $0$.
 :::
 
-The best rule looks at each statistic alone, although all rules were allowed. If $q \ge \pi_0$, rejecting everything satisfies the condition and finds all effects. If $\ell \ge q$ almost everywhere, a rule with $E V \le q \, E R$ can reject only where $\ell = q$.
-
-In @ex:mltp-two-groups $\ell$ decreases in $t$, so the best rule is a cut of $T_i$. In general it need not be.
+The best rule looks at each statistic by itself, although all rules were allowed. If $q \ge \pi_0$, rejecting everything satisfies the condition and finds all effects. In @ex:mltp-two-groups $\ell$ decreases in $t$, so the best rule is a cut of $T_i$. In general it need not be.
 
 ## In practice
 
-We do not know $f$ and $\pi_0$. For large $m$ we can estimate $f$ from all statistics together, by a smooth curve through their histogram, and $\pi_0$ by @eq:mltp-share or by the bound $1$. The center of the histogram may not fit $N(0, 1)$. Then Bradley Efron proposes an *empirical null*: a law fitted to the central part takes the place of $f_0$ [@efron2004c]. This can correct for small common errors of all tests, but it can also hide many small effects.
+We do not know $f$ and $\pi_0$. For large $m$ we can estimate $f$ from all statistics together, by a smooth curve through their histogram, and $\pi_0$ by @eq:mltp-share or by the bound $1$. The center of the histogram may not fit $N(0, 1)$. Then Bradley Efron proposes an *empirical null*: a law fitted to the central part takes the place of $f_0$ [@efron2004c]. But it can also hide many small effects.
 
 ::: check chk:mltp-two-groups
 1. Show that $Q(z)$ is at least $\pi_0 \, (1 - F_0(z))$, where $F_0$ is the distribution function of $f_0$.

@@ -2,7 +2,7 @@
 title: Few and weak effects
 ---
 
-Before we ask *which* hypotheses are false, we may ask whether any of them is. For one effect we find the size from which this question has an answer.
+Before we ask *which* hypotheses are false, we may ask whether any of them is.
 
 ## One effect at an unknown place
 
@@ -36,7 +36,7 @@ Here $\frac{e^{a^2}}{m} = m^{2 r - 1}$. For $r \le \frac14$ the bound is at most
 $$ m^{2r - 1} \, \Phi(-y) \le \frac{m^{2r - 1} \, m^{-(2 \sqrt r - 1)^2}}{\sqrt{2 \pi} \, y} = \frac{m^{-2 (1 - \sqrt r)^2}}{\sqrt{2 \pi} \, y} \to 0 . $$
 :::
 
-Without the cut the variance of $L$ is near $m^{2r - 1}$, and the argument stops at $r = \frac12$. The least power over the places is at most the mean power, so for $r < 1$ no test has a power above $\alpha + \varepsilon_m$ at every place.
+The least power over the places is at most the mean power. So for $r < 1$ no test has a power above $\alpha + \varepsilon_m$ at every place.
 
 The limit is slow. For $\alpha = 0.05$ and $m = 10^6$ the power of the test on the maximum is $0.102$ for $r = 0.5$ and $0.874$ for $r = 1.5$.
 

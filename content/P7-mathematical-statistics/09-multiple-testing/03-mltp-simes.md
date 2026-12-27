@@ -35,7 +35,7 @@ The test of Simes for two p-values and $\alpha = 0.4$. Bonferroni's test rejects
 Let $0 \le c_1 \le \cdots \le c_m$ be the critical numbers. The **step-up procedure** with these numbers finds the largest $k$ with $p_{(k)} \le c_k$ and rejects the hypotheses of the $k$ smallest p-values. If there is no such $k$, it rejects nothing.
 :::
 
-We begin with the largest p-value and go on until one is small enough. Holm's procedure begins with the smallest one and stops at the first failure. Equal p-values cause no trouble: if $R \ge 1$ is the largest $k$, then the rejected hypotheses are exactly those with
+Holm's procedure begins with the smallest p-value and stops at the first failure; a step-up procedure begins with the largest. Equal p-values cause no trouble: if $R \ge 1$ is the largest $k$, then the rejected hypotheses are exactly those with
 $$ p_i \le c_R . $$ {#eq:mltp-cut}
 Indeed, if $k > R$ and $p_{(k)} \le c_R$, then $p_{(k)} \le c_k$, and $R$ would not be the largest index.
 
@@ -77,7 +77,7 @@ All coefficients are positive, so
 $$ E \, g(p_i) \le \sum_{j = 1}^{m - 1} \frac{\alpha}{m (j + 1)} + \frac{\alpha}{m} = \frac{\alpha s_m}{m} . $$ {#eq:mltp-weight-mean}
 If $p_{(k)} \le \frac{k \alpha}{m}$, then at least $k$ of the p-values have $g(p_i) \ge \frac1k$, and $\sum_i g(p_i) \ge 1$. So the chance is at most $E \sum_i g(p_i) \le \alpha s_m$.
 
-*Part 2.* For $m = 1$ take one uniform variable. Let $m \ge 2$, so that $\alpha < 1$. Choose a random number $K$ with $P(K = k) = \frac{\alpha}{k}$ for $1 \le k \le m$ and $P(K = 0) = 1 - \alpha s_m$. Given $K = k$, choose $k$ of the $m$ indices, each set with the same chance. Give them independent uniform values in $\big( \frac{(k - 1) \alpha}{m}, \frac{k \alpha}{m} \big]$, and give the other indices independent uniform values in $(\alpha, 1)$. For $K = k \ge 1$ exactly $k$ values are at most $\frac{k \alpha}{m}$, so the event happens. For $K = 0$ it does not. Its chance is $\alpha s_m$.
+*Part 2.* For $m = 1$ take one uniform variable. Let $m \ge 2$, so that $\alpha < 1$. Choose a random number $K$ with $P(K = k) = \frac{\alpha}{k}$ for $1 \le k \le m$ and $P(K = 0) = 1 - \alpha s_m$. Given $K = k$, choose $k$ of the $m$ indices, each set with the same chance. Give them independent uniform values in $\big( \frac{(k - 1) \alpha}{m}, \frac{k \alpha}{m} \big]$, and give the other indices independent uniform values in $(\alpha, 1)$. For $K = k \ge 1$ exactly $k$ values are at most $\frac{k \alpha}{m}$, so the event happens. For $K = 0$ it does not. So the event has the chance $\alpha s_m$.
 
 Each $p_i$ is uniform: it lies in the $k$-th cell with the chance $\frac{\alpha}{k} \cdot \frac{k}{m} = \frac{\alpha}{m}$, the length of the cell, so in $(\alpha, 1)$ with the chance $1 - \alpha$, and in each of these intervals its law is uniform.
 :::

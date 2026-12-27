@@ -27,9 +27,7 @@ Let the true p-values be valid, and let the p-values have positive regression de
 :::
 
 ::: proof
-Let $t_k = \frac{q k}{m}$ and $D_k = \{R \le k\}$ for $0 \le k \le m$. If a p-value increases, $R$ does not increase. So $D_k$ is an increasing set of values of $p$. Let $i \in I_0$. If $R = k$, then $H_i$ is rejected exactly when $p_i \le t_k$. So the part of $H_i$ in the rate is
-$$ e_i = \sum_{k = 1}^m \frac1k \, P(R = k, \, p_i \le t_k) . $$ {#eq:mltp-part}
-Let $k_0$ be the least $k$ with $P(p_i \le t_k) > 0$. If there is none, then $e_i = 0$. The terms with $k < k_0$ are $0$. For $k \ge k_0$ we have $P(p_i \le t_k) \le t_k = \frac{q k}{m}$, and therefore
+Let $t_k = \frac{q k}{m}$ and $D_k = \{R \le k\}$ for $0 \le k \le m$. If a p-value increases, $R$ does not increase. So $D_k$ is an increasing set of values of $p$. Let $i \in I_0$. If $R = k$, then $H_i$ is rejected exactly when $p_i \le t_k$. So the part of $H_i$ in the rate is $e_i = \sum_{k = 1}^m \frac1k \, P(R = k, \, p_i \le t_k)$. Let $k_0$ be the least $k$ with $P(p_i \le t_k) > 0$. If there is none, then $e_i = 0$. The terms with $k < k_0$ are $0$. For $k \ge k_0$ we have $P(p_i \le t_k) \le t_k = \frac{q k}{m}$, and therefore
 $$ e_i \le \frac{q}{m} \sum_{k = k_0}^m \Big( P(D_k \mid p_i \le t_k) - P(D_{k - 1} \mid p_i \le t_k) \Big) . $$
 By @lem:mltp-below we have $P(D_{k-1} \mid p_i \le t_k) \ge P(D_{k - 1} \mid p_i \le t_{k - 1})$ for $k > k_0$. After this replacement the sum telescopes. Its value is at most $P(D_m \mid p_i \le t_m) = 1$. So $e_i \le \frac{q}{m}$, and the sum over $I_0$ is at most $\frac{q m_0}{m}$.
 :::
@@ -48,13 +46,13 @@ $$ P \big( (\mu_j + \Sigma_{ij} (x - \mu_i) + W_j)_{j \le m} \in D' \big) . $$
 All coordinates are nondecreasing in $x$, because $\Sigma_{ij} \ge 0$. So this chance is nonincreasing in $x$. Since $p_i = 1 - \Phi(X_i)$ is decreasing in $X_i$, the chance is a nondecreasing function of $p_i$.
 :::
 
-An example is a trial that compares several new treatments with one control group of patients. A bad result of the control group makes all treatments look good at once, so the statistics have positive correlations.
+An example is a trial that compares several treatments with one control group. A bad result of this group makes all treatments look good at once, so the correlations are positive.
 
 ::: figure fig:mltp-dependence {fig=p7-mltp-dependence width=0.8}
 The chance that the false discovery proportion exceeds $x$, for $q = 0.05$ and $100$ tests on one side with $80$ true hypotheses, in $20{,}000$ simulated studies. Black: independent statistics. Colored: all correlations $0.5$.
 :::
 
-The theorem bounds only a mean. In @fig:mltp-dependence the two means are $0.040$ and $0.035$. But the proportion exceeds $0.2$ with the chance $0.005$ for independent statistics, and with the chance $0.053$ for the correlation $0.5$.
+The theorem bounds only a mean. In @fig:mltp-dependence the means are $0.040$ and $0.035$. But the proportion exceeds $0.2$ with the chance $0.005$ for independent statistics and $0.053$ for dependent ones.
 
 ## Any dependence
 
@@ -72,15 +70,13 @@ So @alg:mltp-bh with the level $q$ itself has the rate at most $\frac{q \, m_0 s
 
 ## Tests on two sides
 
-Let $X \sim N(\mu, \Sigma)$ as before, but let $H_i$ say that $\mu_i = 0$, with $p_i = 2 \Phi(-\lvert X_i \rvert)$. A large $X_i$ and a very negative one both give a small p-value. So @def:mltp-prds fails in general, even for positive correlations. Benjamini and Yekutieli left this case open [@benjaminiyekutieli2001]. In simulations the rate stayed below $q$, and for about twenty years it was a common conjecture that $q$ is a bound for all $\Sigma$ [@dobriban2026].
-
-In 2026 Edgar Dobriban showed that this conjecture is false. In his example $q = 0.01$, and the statistics have one common normal factor. For all large $m$ the false discovery rate is above $0.0104$. The program of @exr:mltp-factor computes its limit.
+Let $X \sim N(\mu, \Sigma)$ as before, but let $H_i$ say that $\mu_i = 0$, with $p_i = 2 \Phi(-\lvert X_i \rvert)$. Then @def:mltp-prds fails in general, even for positive correlations. For about twenty years it was a common conjecture that $q$ is still a bound for all $\Sigma$. In 2026 Edgar Dobriban showed that this is false [@dobriban2026]. In his example $q = 0.01$, and the statistics have one common normal factor. For all large $m$ the false discovery rate is above $0.0104$. The program of @exr:mltp-factor computes its limit.
 
 Two preprints of the same year measure the excess for small $q$. Lihua Lei constructs examples with one common factor [@lei2026]. Their rate is
 $$ \frac{q \sqrt{\ln (1 / q)}}{2 \sqrt{\pi}} + 0.649 \, q + o(q) \qquad (q \to 0) , $$ {#eq:mltp-lei}
 and the leading term is the largest possible one for a single common factor. Zijian Wei proves an upper bound of the order $q \ln \frac1q$ if the statistics of the true hypotheses are jointly normal [@wei2026]. This order is the right one if the other statistics have an arbitrary joint law. If all statistics are jointly normal, with a fixed number of common factors and independent rest terms, the worst rate has the leading term of @eq:mltp-lei.
 
-Lei conjectures that this leading term is right for all $\Sigma$. On 27 December 2026 this was open: Wei calls it open in the version of his preprint of 13 December [@wei2026], and we found no later paper that settles it.
+Lei conjectures that this leading term is right for all $\Sigma$. On 27 December 2026 this was open: the version of Wei's preprint of 13 December lists it as open, and we found no later paper that settles it.
 
 ::: check chk:mltp-dependence
 1. All $m$ p-values are equal to one uniform variable. Do they satisfy @def:mltp-prds if all hypotheses are true? What is the false discovery rate of @alg:mltp-bh?

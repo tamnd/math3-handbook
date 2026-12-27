@@ -18,7 +18,7 @@ Show that the false discovery rate and the family-wise error rate of a rule are 
 :::
 
 ::: exercise exr:mltp-coin {level=1}
-A rule does not look at the data. It rejects all $m$ hypotheses with the chance $q$, and otherwise nothing. Compute its false discovery rate and its family-wise error rate. What does this say about the two rates?
+A rule does not look at the data. It rejects all $m$ hypotheses with the chance $q$, and otherwise nothing. Compute its two error rates. What do they say about the rule?
 :::
 
 ::: exercise exr:mltp-closure-simes {level=2}
@@ -68,7 +68,7 @@ In the setting of @thm:mltp-boundary let $r > \rho(\beta)$ and $p_i = 1 - \Phi(X
 :::
 
 ::: exercise exr:mltp-factor {level=2 compute=true}
-Let $Z, \varepsilon_1, \ldots, \varepsilon_m$ be independent and $N(0, 1)$, and let $T_i = \mu_i + b_i Z + \sqrt{1 - b_i^2} \, \varepsilon_i$ with a two-sided test of $\mu_i = 0$. For $96$ percent of the tests $(\mu_i, b_i) = (0, 0.3)$, for $1$ percent $(2.4, -0.3)$, and for $3$ percent $(4.4, -0.72)$. This is the example of [@dobriban2026]. With `examples/P7/manytests` compute the false discovery rate of @alg:mltp-bh for $q = 0.01$, in the limit $m \to \infty$ and by simulation for $m = 1000$. Give the standard error. Is the excess visible?
+Let $Z, \varepsilon_1, \ldots, \varepsilon_m$ be independent and $N(0, 1)$, and let $T_i = \mu_i + b_i Z + \sqrt{1 - b_i^2} \, \varepsilon_i$ with a two-sided test of $\mu_i = 0$. For $96$ percent of the tests $(\mu_i, b_i) = (0, 0.3)$, for $1$ percent $(2.4, -0.3)$, and for $3$ percent $(4.4, -0.72)$, as in [@dobriban2026]. With `examples/P7/manytests` compute the false discovery rate of @alg:mltp-bh for $q = 0.01$, in the limit $m \to \infty$ and by simulation for $m = 1000$, with the standard error. Is the excess visible?
 :::
 
 ::: exercise exr:mltp-lean {level=2 lean=true}
