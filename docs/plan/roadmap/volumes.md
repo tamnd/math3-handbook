@@ -24,7 +24,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | T Number theory | 22 | 9,350 |
 | D Discrete mathematics | 26 | 10,268 |
 | P Probability and statistics | 19 | 7,946 |
-| C Computation and applications | 42 | 17,600 |
+| C Computation and applications | 42 | 17,729 |
 | X Frontiers | 15 | 6,250 |
 
 ## Elementary
@@ -124,7 +124,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [P4](P-probability.md#p4-stochastic-processes) | Stochastic Processes | 4 | P3 | 455 |
 | [C6](C-computation.md#c6-signal-processing) | Signal Processing | 4 | N8, C3, P1, C4 | 350 |
 | [C8](C-computation.md#c8-classical-mechanics) | Classical Mechanics | 4 | N4, G4 | 400 |
-| [C9](C-computation.md#c9-cryptography) | Cryptography | 4 | T4, P1 | 400 |
+| [C9](C-computation.md#c9-cryptography) | Cryptography | 4 | T4, P1 | 529 |
 
 ## Graduate
 
