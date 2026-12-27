@@ -1,0 +1,10 @@
+key: ito1951b
+type: book
+authors: [Kiyosi Itô]
+title: On stochastic differential equations
+publisher: American Mathematical Society
+series: Memoirs of the American Mathematical Society 4
+year: 1951
+doi: 10.1090/memo/0004
+open: false
+note: The memoir of 51 pages that builds the theory of stochastic differential equations driven by Brownian motion; existence and uniqueness under a Lipschitz condition, and the Markov property of the solution.
