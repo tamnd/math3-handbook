@@ -20,13 +20,13 @@ Each of the three estimates solves an equation in the unknown center $\theta$:
 - the median solves $\sum_i \operatorname{sgn}(x_i - \theta) = 0$, in the sense that the sum changes its sign at $\theta = 27$;
 - the third estimate solves $\sum_i w_i (x_i - \theta) = 0$ with the weight $w_i = 0$ for the two low values and $1$ for the others.
 
-The equations differ in the influence that they give to one value. In the first one the term of $-44$ is about $-70$, and a usual term is about $5$ in size. In the second one every term is $-1$, $0$ or $1$. The third one looks at the data first and then decides by hand.
+The equations differ in the influence of one value. In the first one the term of $-44$ is about $-70$, and a usual term is about $5$ in size. In the second one every term is $-1$, $0$ or $1$. The third one looks at the data first and then decides by hand.
 
-When does the solution of such an equation converge to the right value? What is the law of its error? And which equation is good if a share of the data is wrong?
+When does the solution of such an equation converge to the right value, and what is the law of its error? Which equation is good if a share of the data is wrong?
 
 ## What we know
 
-For one parameter and a smooth likelihood, P2 proves that a consistent zero of the derivative of the log-likelihood has a normal limit law with the variance $1/I(\theta_0)$ (@thm:mle-asymptotic-normal). It assumes that the model is right and that the logarithm of the density has three derivatives. For the linear model, P2 finds the variance of the estimate also when the variances of the errors differ, and estimates it with a [[sandwich-estimator|sandwich]] (@prop:nlm-sandwich).
+For one parameter and a right model with three derivatives of the log-density, P2 proves that a consistent zero of the score has a normal limit law with the variance $1/I(\theta_0)$ (@thm:mle-asymptotic-normal). For the linear model with errors of different variances, P2 estimates the variance of the estimate with a [[sandwich-estimator|sandwich]] (@prop:nlm-sandwich).
 
 Here the equation need not come from a likelihood, and the model may be wrong.
 

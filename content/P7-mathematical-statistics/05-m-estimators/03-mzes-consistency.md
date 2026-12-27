@@ -2,7 +2,7 @@
 title: Consistency
 ---
 
-The criterion converges at each point by the law of large numbers. Its highest point converges only under more conditions.
+The criterion converges at each point by the law of large numbers. For its highest point we need more.
 
 ## Uniform convergence
 
@@ -38,7 +38,7 @@ Let $\Theta$ be a compact metric space. Suppose:
 Then the set $\Theta_0$ of the maximum points of $\theta \mapsto P m_\theta$ is compact and not empty. If $P_n m_{\hat\theta_n} \ge P_n m_{\theta_0} - o_P(1)$ for some $\theta_0 \in \Theta_0$, then $d(\hat\theta_n, \Theta_0) \to 0$ in probability.
 :::
 
-This is **Wald's consistency theorem**. The value $P m_\theta = -\infty$ is allowed. The supremum in condition 2 is measurable if $\theta \mapsto m_\theta(x)$ is continuous for every $x$, since then a countable dense set of points gives the same supremum.
+This is **Wald's consistency theorem**. The supremum in condition 2 is measurable if $\theta \mapsto m_\theta(x)$ is continuous for every $x$, since then a countable dense set of points gives the same supremum.
 
 ::: proof
 *The limit function.* Let $M(\theta) = P m_\theta$. For $r \to 0$ the functions $m_\theta^r$ decrease to $m_\theta$ almost surely, by condition 1. They have a common integrable upper bound. So $P m_\theta^r \to M(\theta)$ by monotone convergence, also if the limit is $-\infty$. For $d(\theta', \theta) < r$ we have $M(\theta') \le P m_\theta^r$. So $M$ is upper semicontinuous, and it has a largest value $M_0$. It is finite by conditions 2 and 3. The set $\Theta_0 = \{M \ge M_0\}$ is closed.
@@ -48,9 +48,7 @@ This is **Wald's consistency theorem**. The value $P m_\theta = -\infty$ is allo
 *Conclusion.* The function $m_{\theta_0}$ is integrable, so $P_n m_{\theta_0} \to M_0$. Hence $P_n m_{\hat\theta_n} \ge M_0 - \eta$ with a chance that goes to $1$, and so $P(\hat\theta_n \in B) \to 0$.
 :::
 
-For maximum likelihood let $P = P_{\theta_0}$. The mean of $\ln p_\theta$ may not exist. So we take $m_\theta = \ln (p_\theta / p_{\theta_0})$, which has the same maximum points in $\theta$. Its positive part is at most $p_\theta / p_{\theta_0}$, so it has a finite mean, and
-$$ P_{\theta_0} m_\theta = - D(P_{\theta_0} \Vert P_\theta) \le 0 . $$ {#eq:mzes-likelihood-target}
-If this is $0$, then the two laws are equal, by @prop:umpt-affinity-bounds. In an identifiable model $\theta_0$ is therefore the only maximum point. So maximum likelihood estimators converge if $\Theta$ is compact and conditions 1 and 2 hold.
+For maximum likelihood let $P = P_{\theta_0}$. The mean of $\ln p_\theta$ may not exist. So we take $m_\theta = \ln (p_\theta / p_{\theta_0})$, which has the same maximum points in $\theta$. Its positive part is at most $p_\theta / p_{\theta_0}$, so it has a finite mean, and $P m_\theta = - D(P_{\theta_0} \Vert P_\theta) \le 0$. If this is $0$, then the two laws are equal, by @prop:umpt-affinity-bounds. In an identifiable model $\theta_0$ is therefore the only maximum point. So maximum likelihood estimators converge if $\Theta$ is compact and conditions 1 and 2 hold.
 
 ::: example ex:mzes-cauchy-consistent (The center of a Cauchy law on the whole line)
 Let $p_\theta(x) = \frac{1}{\pi (1 + (x - \theta)^2)}$ and $\theta_0 = 0$. The line is not compact, so we add the points $\pm\infty$, with the distance $\lvert \arctan \theta - \arctan \theta' \rvert$. Then $m_\theta(x) = \ln \frac{1 + x^2}{1 + (x - \theta)^2}$, with the value $-\infty$ for $\theta = \pm\infty$, is continuous in $\theta$. It is at most $\ln(1 + x^2)$, which has the mean $2 \ln 2$. The only maximum of $P m_\theta$ is at $0$, so the maximum likelihood estimator is consistent. For another $\theta_0$ shift the data.
@@ -71,7 +69,7 @@ The inequality of convexity for three points holds for $M_n$, and so for the lim
 
 *Bounds.* Finitely many cubes $Q_j'$ cover $C$, where $Q_j'$ has a center $c_j \in D$ and the rational half side $r_j$, and the cube $Q_j$ with the same center and the half side $2 r_j$ lies in $\Omega$. A point of $Q_j$ is a convex combination of the corners, and there the $f_n$ converge. So $f_n \le b$ on $Q_j$ with a number $b$ for all $n$. By convexity $f_n(\theta) \ge 2 f_n(c_j) - f_n(2 c_j - \theta) \ge 2 f_n(c_j) - b$. So $\lvert f_n \rvert \le b'$ on all $Q_j$ for all $n$.
 
-*Slopes.* Let $\theta \ne \theta'$ be in $Q_j'$. Extend the segment from $\theta$ to $\theta'$ beyond $\theta'$ by the length $r_j$. The end $\theta''$ lies in $Q_j$. The slopes of a convex function grow along the segment, so $f_n(\theta') - f_n(\theta) \le \frac{2 b'}{r_j} \lvert \theta' - \theta \rvert$. The points can change roles. So all $f_n$ have a common Lipschitz constant $L$ on all $Q_j'$. The same proof works for $M$, with a larger $L$ if necessary.
+*Slopes.* Let $\theta \ne \theta'$ be in $Q_j'$. Extend the segment from $\theta$ to $\theta'$ beyond $\theta'$ by the length $r_j$. It stays in $Q_j$. The slopes of a convex function grow along the segment, so $f_n(\theta') - f_n(\theta) \le \frac{2 b'}{r_j} \lvert \theta' - \theta \rvert$. The points can change roles. So all $f_n$ have a common Lipschitz constant $L$ on all $Q_j'$. The same proof works for $M$, with a larger $L$ if necessary.
 
 *Conclusion.* For $\varepsilon > 0$ choose a finite set $E \subset D$ such that each point of $Q_j'$ is within $\varepsilon$ of a point of $E$ in the same cube. Then $\sup_C \lvert f_n - M \rvert \le 2 L \varepsilon + \max_E \lvert f_n - M \rvert$, and the last term goes to $0$.
 :::

@@ -17,26 +17,22 @@ $$ \sqrt n \, (\hat\theta_n - \theta_0) \Rightarrow N \Big( 0, \frac{E \, \psi(X
 ::: proof
 *Part 1.* The functions $A_n(h) - U_n^{\mathsf T} h - C_n$ are convex, and they converge to $\frac12 h^{\mathsf T} V h$ at each point. By @lem:mzes-convexity $\Delta_n = \sup \{ \lvert r_n(h) \rvert : \lvert h \rvert \le K \} \to 0$ in probability for each $K$. Let $a_n = - V^{-1} U_n$. The quadratic part of $A_n$ is $\frac12 (h - a_n)^{\mathsf T} V (h - a_n)$ plus a term without $h$. Let $\lambda_1 > 0$ be the least eigenvalue of $V$ and $0 < \delta < 1$. If $\lvert a_n \rvert \le K - 1$, then each $h$ with $\lvert h - a_n \rvert = \delta$ has $A_n(h) - A_n(a_n) \ge \frac12 \lambda_1 \delta^2 - 2 \Delta_n$. If this bound is positive, then by convexity it holds for all $h$ with $\lvert h - a_n \rvert \ge \delta$, as in @eq:mzes-cone. So $\lvert \hat h_n - a_n \rvert < \delta$, except with a chance of at most $P(\lvert a_n \rvert > K - 1) + o(1)$. Since $a_n = O_P(1)$, this is as small as we like for large $K$ and all large $n$.
 
-*Part 2.* Let $Y_i = X_i - \theta_0$ and $h = \sqrt n (\theta - \theta_0)$. The function
-$$ A_n(h) = \sum_{i = 1}^n \Big( \rho \big( Y_i - \tfrac{h}{\sqrt n} \big) - \rho(Y_i) \Big) $$
-is convex, with the lowest points of the criterion. For $s = h/\sqrt n$ we have $\rho(Y - s) - \rho(Y) = - \int_0^s \psi(Y - u) \, du = - s \psi(Y) + R$ with
-$$ R = \int_0^s \big( \psi(Y) - \psi(Y - u) \big) \, du , \qquad 0 \le R \le \lvert s \rvert \, \lvert \psi(Y) - \psi(Y - s) \rvert , $$ {#eq:mzes-remainder}
-since $\psi$ is nondecreasing. We compute the mean and the variance of the sum of the remainders $R_i$. By Fubini's theorem $E R = - \int_0^s \lambda(u) \, du = \frac12 V s^2 + o(s^2)$, so $\sum_i E R_i \to \frac12 V h^2$. The variance of the sum is at most $n E R^2 \le h^2 E \lvert \psi(Y) - \psi(Y - s) \rvert^2$. For $s \downarrow 0$ the difference $\psi(Y) - \psi(Y - s) \ge 0$ decreases to a limit $J \ge 0$. Its mean $\lambda(0) - \lambda(s)$ goes to $0$, so $J = 0$ almost surely. By dominated convergence the mean of the square goes to $0$ too. The case $s \uparrow 0$ is the same. So $\sum_i R_i \to \frac12 V h^2$ in probability, and @eq:mzes-quadratic holds with $k = 1$, $C_n = 0$ and $U_n = - \frac{1}{\sqrt n} \sum_i \psi(Y_i)$. By part 1 and the central limit theorem $\sqrt n (\hat\theta_n - \theta_0) = - U_n / V + o_P(1)$ has the limit law @eq:mzes-location-law.
+*Part 2.* Let $Y_i = X_i - \theta_0$ and $h = \sqrt n (\theta - \theta_0)$. The function $A_n(h) = \sum_i \big( \rho(Y_i - \frac{h}{\sqrt n}) - \rho(Y_i) \big)$ is convex, with the lowest points of the criterion. For $s = h/\sqrt n$ we have $\rho(Y - s) - \rho(Y) = - \int_0^s \psi(Y - u) \, du = - s \psi(Y) + R$ with
+$$ R = \int_0^s \big( \psi(Y) - \psi(Y - u) \big) \, du , \qquad 0 \le R \le \lvert s \rvert \, \lvert \psi(Y) - \psi(Y - s) \rvert , $$
+since $\psi$ is nondecreasing. Let $R_i$ be the remainder for $Y_i$. By Fubini's theorem $E R = - \int_0^s \lambda(u) \, du = \frac12 V s^2 + o(s^2)$, so $\sum_i E R_i \to \frac12 V h^2$. The variance of the sum is at most $n E R^2 \le h^2 E \lvert \psi(Y) - \psi(Y - s) \rvert^2$. For $s \downarrow 0$ the difference $\psi(Y) - \psi(Y - s) \ge 0$ decreases to a limit $J \ge 0$. Its mean $\lambda(0) - \lambda(s)$ goes to $0$, so $J = 0$ almost surely. By dominated convergence the mean of the square goes to $0$ too. The case $s \uparrow 0$ is the same. So $\sum_i R_i \to \frac12 V h^2$ in probability, and @eq:mzes-quadratic holds with $k = 1$, $C_n = 0$ and $U_n = - \frac{1}{\sqrt n} \sum_i \psi(Y_i)$. By part 1 and the central limit theorem $\sqrt n (\hat\theta_n - \theta_0) = - U_n / V + o_P(1)$ has the limit law @eq:mzes-location-law.
 :::
 
-The function $\psi$ may jump. Only its mean $\lambda$ needs a derivative, and only at one point.
+Only the mean $\lambda$ of $\psi$ needs a derivative, and only at one point.
 
 ::: example ex:mzes-quantiles (Quantiles and Huber's estimator)
-*Quantiles.* Let $\psi(u) = \tau - \mathbf{1}\{u < 0\}$, and let the distribution function $F$ have a derivative $f(\xi) > 0$ at the $\tau$-quantile $\xi$. Then $\lambda(s) = \tau - P(X < \xi + s)$, $V = f(\xi)$ and $E \psi^2 = \tau (1 - \tau)$. So the sample quantile has
-$$ \sqrt n \, (\hat\xi_n - \xi) \Rightarrow N \Big( 0, \frac{\tau (1 - \tau)}{f(\xi)^2} \Big) . $$ {#eq:mzes-quantile-law}
-This is @prop:sdist-quantile-asymptotic, with a condition at one point only. The median has the variance $1/(4 f(\xi)^2)$. This is $\frac\pi2 = 1.571$ for $N(0, 1)$ and $\frac{\pi^2}{4} = 2.467$ for the Cauchy law.
+*Quantiles.* Let $\psi(u) = \tau - \mathbf{1}\{u < 0\}$, and let the distribution function $F$ have a derivative $f(\xi) > 0$ at the $\tau$-quantile $\xi$. Then $\lambda(s) = \tau - P(X < \xi + s)$, $V = f(\xi)$ and $E \psi^2 = \tau (1 - \tau)$. So the sample quantile has the variance $\tau (1 - \tau) / f(\xi)^2$ in the limit law. This is @prop:sdist-quantile-asymptotic, with a condition at one point only. The median has the variance $1/(4 f(\xi)^2)$. This is $\frac\pi2 = 1.571$ for $N(0, 1)$ and $\frac{\pi^2}{4} = 2.467$ for the Cauchy law.
 
 *Huber's estimator.* Let $\psi(u) = \max(-k, \min(k, u))$, and let the law of $Y = X - \theta_0$ be symmetric without mass at $\pm k$. Then $V = P(\lvert Y \rvert < k)$, and if $V > 0$, the variance of the limit law is $E \min(Y^2, k^2) / V^2$. For $N(0, 1)$ and $k = 1.345$ it is $1/0.950$. So for normal data Huber's estimator keeps $95$ percent of the efficiency of the mean.
 :::
 
 ## The least sum of absolute errors
 
-P2 shows that least squares is best among the linear unbiased estimators (@thm:nlm-gauss-markov), and asks for fits that resist outliers. The next estimator is not linear.
+Least squares is best only among the linear unbiased estimators (@thm:nlm-gauss-markov). The next estimator is not linear.
 
 ::: example ex:mzes-lad (Regression with absolute errors)
 Let $y_i = z_i^{\mathsf T} \beta_0 + e_i$ with fixed vectors $z_i \in \mathbb{R}^k$. The errors $e_i$ are independent with one distribution function $F$, with $F(0) = \frac12$ and a derivative $f(0) > 0$ at $0$. Let $\frac1n \sum_{i \le n} z_i z_i^{\mathsf T} \to Q$ with a positive definite $Q$, and $\max_{i \le n} \lvert z_i \rvert / \sqrt n \to 0$. Let $\hat\beta_n$ be a lowest point of $\sum_i \lvert y_i - z_i^{\mathsf T} \beta \rvert$. Then

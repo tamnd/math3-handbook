@@ -2,7 +2,6 @@
 title: Two ways to define an estimator
 ---
 
-
 ## Means under two laws
 
 Let $X_1, X_2, \ldots$ be independent with the law $P$ on a space $\mathcal{X}$. For a function $f$ on $\mathcal{X}$ with values in $\mathbb{R}$, $\mathbb{R}^k$ or a space of matrices we write
@@ -18,16 +17,14 @@ Let $\Theta$ be a metric space, often a subset of $\mathbb{R}^k$, and let $\hat\
 
 1. For each $\theta \in \Theta$ let $m_\theta \colon \mathcal{X} \to [-\infty, \infty)$ be measurable. The $\hat\theta_n$ are *M-estimators* for the criterion $m_\theta$ if
 $$ P_n m_{\hat\theta_n} \ge \sup_{\theta \in \Theta} P_n m_\theta - o_P(1) . $$ {#eq:mzes-near-max}
-2. For each $\theta \in \Theta$ let $\psi_\theta \colon \mathcal{X} \to \mathbb{R}^k$ be measurable. The $\hat\theta_n$ are **Z-estimators** for $\psi_\theta$ if they solve the **estimating equation**
-$$ P_n \psi_{\hat\theta_n} = 0 , $$ {#eq:mzes-equation}
-exactly, or up to a small error that each theorem states.
+2. For each $\theta \in \Theta$ let $\psi_\theta \colon \mathcal{X} \to \mathbb{R}^k$ be measurable. The $\hat\theta_n$ are **Z-estimators** for $\psi_\theta$ if they solve the **estimating equation** $P_n \psi_{\hat\theta_n} = 0$ exactly, or up to a small error that each theorem states.
 :::
 
-The letters stand for "maximum" and "zero". An M-estimator is a point where the mean of a criterion over the data is nearly largest. The supremum in @eq:mzes-near-max need not be measurable. Then the condition means that it exceeds the left side by at most a measurable variable that is $o_P(1)$. At a largest value in the interior the gradient of a smooth criterion is $0$. So with $\psi_\theta = \nabla_\theta m_\theta$ an M-estimator is a Z-estimator. The converse is false: a zero can be a lowest point.
+The letters stand for "maximum" and "zero". The supremum in @eq:mzes-near-max need not be measurable. Then it must exceed the left side by at most a measurable variable that is $o_P(1)$. At a largest value in the interior the gradient of a smooth criterion is $0$. So with $\psi_\theta = \nabla_\theta m_\theta$ an M-estimator is a Z-estimator. The converse is false: a zero can be a lowest point.
 
 ## A list of examples
 
-If a loss $\rho_\theta$ must be small, then $m_\theta = -\rho_\theta$. This $\rho$ is not the affinity of Section 4.9.
+If a loss $\rho_\theta$ must be small, then $m_\theta = -\rho_\theta$.
 
 | Estimator | Loss or criterion | $\psi_\theta(x)$ |
 | --- | --- | --- |
@@ -55,7 +52,7 @@ Three criteria for Newcomb's data as functions of the center $\theta$: the sum o
 
 By the law of large numbers $P_n m_\theta$ is near $P m_\theta$, and $P_n \psi_\theta$ is near $P \psi_\theta$. So the estimator should be near the point $\theta_0$ where $P m_\theta$ is largest, or where $P \psi_\theta = 0$. This point is the *target*. It depends on the criterion and on the law $P$. For a symmetric law the mean and the median have the same target, the center. For a skew law the targets differ, and then the choice of the equation is a choice of the question.
 
-We call the target *identified* if it is the only maximum point of $P m_\theta$, or the only zero of $P \psi_\theta$. Otherwise the data cannot say which one to take. The next section shows that maximum likelihood in a right model with an identifiable parameter has an identified target. It also shows that this alone is not enough: far away $P m_\theta$ must stay below its largest value.
+We call the target *identified* if it is the only maximum point of $P m_\theta$, or the only zero of $P \psi_\theta$. This is so for maximum likelihood in a right model with an identifiable parameter, as the next section shows. It also shows that this alone is not enough for consistency.
 
 ::: check chk:mzes-definition
 1. Which $\psi_\theta$ belongs to the pair (mean, variance) with $\theta = (\mu, v)$?

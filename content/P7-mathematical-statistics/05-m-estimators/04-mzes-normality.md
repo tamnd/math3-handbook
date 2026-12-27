@@ -15,7 +15,7 @@ Let $\Theta \subseteq \mathbb{R}^k$. The functions $\psi_\theta$ satisfy the *cl
 2. there are a ball $U$ around $\theta_0$ and a function $M$ with $P M < \infty$ such that for $P$-almost every $x$ the map $\theta \mapsto \psi_\theta(x)$ is continuously differentiable on $U$, with $\lvert \dot\psi_\theta(x) \rvert \le M(x)$;
 3. $P \lvert \psi_{\theta_0} \rvert^2 < \infty$, and the matrix $V = -P \dot\psi_{\theta_0}$ is invertible.
 
-We write $S = P \psi_{\theta_0} \psi_{\theta_0}^{\mathsf T}$.
+We write $S = P \psi_{\theta_0} \psi_{\theta_0}^{\mathsf T}$, and $V^{-\mathsf T}$ for the transpose of $V^{-1}$.
 :::
 
 The following fact is used several times. Let $f_\theta(x)$ be a number, a vector or a matrix that is continuous in $\theta \in U$, with $\lvert f_\theta \rvert \le M$ and $PM < \infty$. Then for measurable $\tilde\theta_n$
@@ -37,8 +37,6 @@ The proof of @eq:mzes-local-lln for $f = \dot\psi$ covers this mean along the se
 For $30$ simulated values from the Cauchy law with the center $\theta_0 = 0$, the curve is the mean score $P_n \psi_\theta$. The line starts at the height $P_n \psi_{\theta_0} = 0.186$ and has the slope $-V = -\frac12$. Its zero $0.371$ is $V^{-1} P_n \psi_{\theta_0}$, the first term of @eq:mzes-linear without the factor $\sqrt n$. The zero of the curve is $\hat\theta_n = 0.280$.
 :::
 
-The matrix $V$ need not be symmetric, so the transpose in $V^{-\mathsf T} = (V^{-1})^{\mathsf T}$ matters. It is symmetric if $\psi_\theta$ is the gradient of a criterion.
-
 ## Maximum likelihood
 
 ::: corollary cor:mzes-mle (The limit law of maximum likelihood) {lean="none: Mathlib has no differentiable statistical models"}
@@ -56,15 +54,12 @@ $$ D_t = - P l_t = \tfrac12 t^2 \, h^{\mathsf T} V h + o(t^2) , \qquad \lvert l_
 $$ P W = 2 \int_{\mathcal{X}_0} \sqrt{p_t p_0} \, d\mu - 2 = - \int_{\mathcal{X}_0} \big( \sqrt{p_t} - \sqrt{p_0} \big)^2 d\mu = - \tfrac14 P W^2 . $$
 Now $l_t = 2 \ln(1 + \frac W2) = W - \frac14 W^2 + R$. For $\lvert W \rvert \le 1$ the series of the logarithm gives $\lvert R \rvert \le \lvert W \rvert^3$. For $\lvert W \rvert > 1$ we have $\lvert R \rvert \le \lvert l_t \rvert + 2 W^2$. For $0 < \eta < 1$ we get
 $$ P \lvert R \rvert \le \eta P W^2 + 2 P W^2 \mathbf{1}\{\lvert W \rvert > \eta\} + P \lvert l_t \rvert \mathbf{1}\{\lvert W \rvert > 1\} . $$
-The second term is $o(t^2)$, since $W/t$ converges in $L^2(P)$ and $P(\lvert W \rvert > \eta) \to 0$. For the third term we need the bound in @eq:mzes-first-expansion, since the logarithm has no lower bound where $W < -1$. The part with $M$ is $o(t^2)$. By the Cauchy-Schwarz inequality the part with $h^{\mathsf T} s$ is at most
-$$ t \, \big( P (h^{\mathsf T} s)^2 \mathbf{1}\{\lvert W \rvert > 1\} \big)^{1/2} P(\lvert W \rvert > 1)^{1/2} = t \cdot o(1) \cdot O(t) , $$
-because $P(\lvert W \rvert > 1) \le P W^2 = O(t^2)$. Let $t \to 0$ and then $\eta \to 0$. We get $P \lvert R \rvert = o(t^2)$, so
-$$ D_t = - P W + \tfrac14 P W^2 + o(t^2) = \tfrac12 P W^2 + o(t^2) = \tfrac12 t^2 h^{\mathsf T} I(\theta_0) h + o(t^2) . $$
+The second term is $o(t^2)$, since $W/t$ converges in $L^2(P)$ and $P(\lvert W \rvert > \eta) \to 0$. For the third term we need the bound in @eq:mzes-first-expansion, since the logarithm has no lower bound where $W < -1$. The part with $M$ is $o(t^2)$. By the Cauchy-Schwarz inequality the part with $h^{\mathsf T} s$ is at most $t \, ( P (h^{\mathsf T} s)^2 \mathbf{1}\{\lvert W \rvert > 1\} )^{1/2} P(\lvert W \rvert > 1)^{1/2}$. This is $o(t^2)$ too, because $P(\lvert W \rvert > 1) \le P W^2 = O(t^2)$. Let $t \to 0$ and then $\eta \to 0$. We get $P \lvert R \rvert = o(t^2)$, so $D_t = - P W + \frac14 P W^2 + o(t^2) = \frac12 P W^2 + o(t^2) = \frac12 t^2 h^{\mathsf T} I(\theta_0) h + o(t^2)$.
 
 So $h^{\mathsf T} V h = h^{\mathsf T} I(\theta_0) h$ for every $h$. The matrix $V$ is symmetric, since $-\dot s_\theta$ is a matrix of second derivatives. Hence $V = I(\theta_0)$, and @thm:mzes-asymptotic-normal gives @eq:mzes-mle-law.
 :::
 
-@thm:mle-asymptotic-normal has the same conclusion for $k = 1$, but it needs a third derivative with an integrable bound $K$ near $\theta_0$. This is stronger, since it gives the integrable bound $\lvert \dot s_\theta \rvert \le \lvert \dot s_{\theta_0} \rvert + \delta K$ for $\lvert \theta - \theta_0 \rvert < \delta$.
+For $k = 1$ this is @thm:mle-asymptotic-normal without the third derivative of $\ln p_\theta$.
 
 ::: example ex:mzes-cauchy-law (The limit law for the Cauchy center)
 The score is $s_\theta(x) = \frac{2u}{1 + u^2}$ with $u = x - \theta$. Its derivative is bounded by $2$, and $I = \frac12$. So the maximum likelihood estimator, which is consistent by @ex:mzes-cauchy-consistent, has $\sqrt n \, (\hat\theta_n - \theta_0) \Rightarrow N(0, 2)$. The sample mean of these data does not converge at all.
@@ -84,7 +79,7 @@ Let $\psi_\theta$ satisfy the classical conditions at $\theta_0$. Then there is 
 Let $B$ be the closed ball around $\theta_0$ with the radius $\varepsilon$, and let $g_n(\theta) = \theta + V^{-1} P_n \psi_\theta$. The fixed points of $g_n$ are the solutions. With $q_\varepsilon$ as in the proof of @eq:mzes-local-lln for $f = \dot\psi$, the norm of the derivative $V^{-1} (V + P_n \dot\psi_\theta)$ of $g_n$ on $B$ is at most $\lvert V^{-1} \rvert \, \big( \lvert V + P_n \dot\psi_{\theta_0} \rvert + P_n q_\varepsilon \big)$. Choose $\varepsilon$ with $\lvert V^{-1} \rvert \, P q_\varepsilon < \frac14$. By the law of large numbers, with a chance that goes to $1$ this norm is at most $\frac12$ on $B$, and $\lvert V^{-1} P_n \psi_{\theta_0} \rvert \le \frac\varepsilon2$. Then $g_n$ is a contraction on $B$, and $\lvert g_n(\theta) - \theta_0 \rvert \le \frac12 \lvert \theta - \theta_0 \rvert + \lvert V^{-1} P_n \psi_{\theta_0} \rvert \le \varepsilon$. So $g_n$ maps $B$ into $B$, and by Banach's fixed point theorem (@thm:cmap-banach) it has exactly one fixed point. This is a limit of iterates from $\theta_0$, so it is measurable. The last inequality for $\theta = \hat\theta_n$ gives $\lvert \hat\theta_n - \theta_0 \rvert \le 2 \lvert V^{-1} P_n \psi_{\theta_0} \rvert \to 0$.
 :::
 
-The ball depends on the unknown $\theta_0$, so the proposition does not say which zero is the good one.
+But the ball depends on the unknown $\theta_0$.
 
 ::: pitfall pit:mzes-several-zeros (A zero of the likelihood equation need not be consistent)
 The six values $-5.1$, $-4.3$, $0.2$, $0.9$, $6.4$, $7.0$ from a Cauchy law have a log-likelihood with three local maxima, near $-4.21$, $0.51$ and $6.34$. Each is a zero of the score. More data do not cure this [@reeds1985]. Let $\theta_0 = 0$, and suppose that the largest value $X_{(n)}$ is above $3n + 1$ and all others are at most $n$. At $\theta = X_{(n)} - 1$ the largest value adds $1$ to the sum of the scores, and each other value adds more than $-\frac1n$. So the sum is positive there, and at $\theta = X_{(n)}$ it is negative. Between them is a zero beyond $3n$. The chance of this event is $n \, P(X > 3n + 1) \, P(X \le n)^{n - 1} \to \frac{1}{3 \pi} e^{-1/\pi} = 0.077$. So the largest zero is not consistent.

@@ -35,7 +35,7 @@ for range rounds {
 
 ::: proof
 *Part 1.* Huber's loss is $\rho(r) = g(r^2)$ with $g'(u) = \frac12 w(\sqrt u)$. This derivative does not grow, so $g$ is concave and lies below its tangents. With $r_i = x_i - \theta_j$ the tangent at $r_i^2$ gives
-$$ \rho(x_i - \theta) \le \rho(r_i) + \tfrac12 w_i \big( (x_i - \theta)^2 - r_i^2 \big) , $$ {#eq:mzes-majorizer}
+$$ \rho(x_i - \theta) \le \rho(r_i) + \tfrac12 w_i \big( (x_i - \theta)^2 - r_i^2 \big) , $$
 with equality for $\theta = \theta_j$. The sum over $i$ is a quadratic function $Q(\theta) \ge L(\theta)$ that touches $L$ at $\theta_j$. Its lowest point is $\theta_{j+1}$. With $w = \sum_i w_i > 0$
 $$ L(\theta_{j+1}) \le Q(\theta_{j+1}) = L(\theta_j) - \tfrac12 w \, (\theta_{j+1} - \theta_j)^2 . $$
 If $\theta_{j+1} = \theta_j$, then $\sum_i w_i r_i = \sum_i \psi(r_i) = 0$. This sum is $-L'(\theta_j)$, and $L$ is convex, so $\theta_j$ is a lowest point.

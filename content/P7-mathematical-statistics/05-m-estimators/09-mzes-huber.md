@@ -2,7 +2,7 @@
 title: Huber's theorem
 ---
 
-Which equation is best if a share $\varepsilon$ of the data is wrong? Peter Huber answered this in 1964 [@huber1964]. Again $k$ is a cut, not a dimension.
+Which equation is best if a share $\varepsilon$ of the data is wrong? Peter Huber answered this in 1964 [@huber1964].
 
 ## The game
 
@@ -10,7 +10,7 @@ Let $X_i = \theta_0 + Y_i$, where the $Y_i$ are independent with the law $F$. Th
 $$ \mathcal{P}_\varepsilon = \{ (1 - \varepsilon) \Phi + \varepsilon G : G \text{ a law on } \mathbb{R}, \text{ symmetric about } 0 \} . $$ {#eq:mzes-neighbourhood}
 We write $\Phi$ for the law $N(0, 1)$ too. The statistician chooses an odd measurable function $\psi$ and solves $\sum_i \psi(X_i - \theta) = 0$. Then nature chooses $G$. With $\lambda_F(s) = E_F \, \psi(Y - s)$ the price is
 $$ v(\psi, F) = \frac{E_F \, \psi(Y)^2}{\lambda_F'(0)^2} , $$ {#eq:mzes-price}
-and $v(\psi, F) = \infty$ if $E_F \psi^2 = \infty$, or if $\lambda_F'(0)$ does not exist or is $0$. This is the variance of the limit law whenever @thm:mzes-asymptotic-normal or part 2 of @thm:mzes-convex-normal applies. For a monotone $\psi$ that is bounded it always applies, if the derivative exists and is not $0$.
+and $v(\psi, F) = \infty$ if $E_F \psi^2 = \infty$, or if $\lambda_F'(0)$ does not exist or is $0$. This is the variance of the limit law whenever @thm:mzes-asymptotic-normal or part 2 of @thm:mzes-convex-normal applies.
 
 ::: theorem thm:mzes-huber-minimax (Huber) {lean="none: Mathlib has no asymptotic theory of estimators"}
 Let $\psi_k(y) = \max(-k, \min(k, y))$, where $k > 0$ is the only solution of
@@ -21,19 +21,17 @@ So $\psi_k$ has the least largest price $\sup_F v(\psi, F)$ among all odd $\psi$
 $$ f_0(y) = \begin{cases} (1 - \varepsilon) \varphi_0(y) , & \lvert y \rvert \le k , \\ (1 - \varepsilon) \varphi_0(k) \, e^{-k (\lvert y \rvert - k)} , & \lvert y \rvert > k . \end{cases} $$ {#eq:mzes-least-favorable}
 :::
 
-This is **Huber's minimax theorem**. The plan of the proof has four steps:
+This is **Huber's minimax theorem**. The proof has four steps:
 
-1. Show that $f_0$ is a density and that $F_0$ lies in the neighbourhood. Here the equation for $k$ comes in.
-2. Show that $\psi_k$ is the score of $F_0$, and compute its second moment $I_0$.
-3. At the fixed law $F_0$ no $\psi$ beats its score. This is the Cauchy-Schwarz inequality.
-4. With the fixed $\psi_k$ no law of the neighbourhood is worse than $F_0$.
+1. The equation for $k$ makes $f_0$ a density, and $F_0$ lies in the neighbourhood.
+2. The score of $F_0$ is $\psi_k$, with the second moment $I_0$.
+3. At $F_0$ no $\psi$ beats this score, by the Cauchy-Schwarz inequality.
+4. For $\psi_k$ no law of the neighbourhood is worse than $F_0$.
 
 ::: proof
 *Step 1.* The left side of @eq:mzes-huber-k has the derivative $-2 \varphi_0(k)/k^2 < 0$, and it falls from $\infty$ to $0$. So there is exactly one solution. The integral of $f_0$ is $(1 - \varepsilon) \big( 2 \Phi(k) - 1 + 2 \varphi_0(k)/k \big)$, and this is $1$ by @eq:mzes-huber-k. For $\lvert y \rvert > k$ the ratio of $f_0$ to $(1 - \varepsilon) \varphi_0$ is $\exp(\frac12 (\lvert y \rvert - k)^2) \ge 1$. So $f_0 = (1 - \varepsilon) \varphi_0 + \varepsilon g_0$, where $g_0 \ge 0$ is symmetric, has the integral $1$, and is $0$ on $[-k, k]$.
 
-*Step 2.* We have $-(\ln f_0)' = \psi_k$ for $\lvert y \rvert \ne k$. Integration by parts gives $E \min(Z^2, k^2) = 2 \Phi(k) - 1 - 2 k \varphi_0(k) + 2 k^2 \Phi(-k)$ for a standard normal $Z$. So
-$$ E_{F_0} \psi_k^2 = (1 - \varepsilon) E \min(Z^2, k^2) + \varepsilon k^2 = I_0 , $$ {#eq:mzes-huber-information}
-because the terms with $k^2$ cancel: $(1 - \varepsilon) (2 k \varphi_0(k) - 2 k^2 \Phi(-k)) = \varepsilon k^2$ is @eq:mzes-huber-k again.
+*Step 2.* We have $-(\ln f_0)' = \psi_k$ for $\lvert y \rvert \ne k$. Integration by parts gives $E \min(Z^2, k^2) = 2 \Phi(k) - 1 - 2 k \varphi_0(k) + 2 k^2 \Phi(-k)$ for a standard normal $Z$. So $E_{F_0} \psi_k^2 = (1 - \varepsilon) E \min(Z^2, k^2) + \varepsilon k^2 = I_0$, because the terms with $k^2$ cancel: $(1 - \varepsilon) (2 k \varphi_0(k) - 2 k^2 \Phi(-k)) = \varepsilon k^2$ is @eq:mzes-huber-k again.
 
 *Step 3.* Let $E_{F_0} \psi^2 < \infty$, since otherwise the price is $\infty$. We have $\lambda_{F_0}(s) = \int \psi(y) f_0(y + s) \, dy$. The function $\ln f_0$ has slopes between $-k$ and $k$, so $\lvert f_0(y + s) - f_0(y) \rvert \le (e^{k \lvert s \rvert} - 1) f_0(y)$. By dominated convergence $\lambda_{F_0}'(0) = \int \psi f_0' \, dy = - E_{F_0} (\psi \psi_k)$. By the Cauchy-Schwarz inequality $\lambda_{F_0}'(0)^2 \le E_{F_0} \psi^2 \cdot I_0$. So $v(\psi, F_0) \ge 1/I_0$, with equality for $\psi = \psi_k$.
 
@@ -42,7 +40,7 @@ because the terms with $k^2$ cancel: $(1 - \varepsilon) (2 k \varphi_0(k) - 2 k^
 *The conclusion.* For every $\psi$ we get $\sup_F v(\psi, F) \ge v(\psi, F_0) \ge 1/I_0 = \sup_F v(\psi_k, F)$.
 :::
 
-In step 4 both bounds are reached if $G([-k, k]) = 0$. So for Huber's estimator all contaminations outside $[-k, k]$ are equally bad, however far away the wrong values are.
+In step 4 both bounds are reached if $G([-k, k]) = 0$. So all contaminations outside $[-k, k]$ are equally bad for Huber's estimator, near or far.
 
 ::: figure fig:mzes-least-favorable {fig=p7-mzes-least-favorable width=0.8}
 The least favorable density $f_0$ for $\varepsilon = 0.1$ (solid) and the density of $N(0, 1)$ (dashed), with a logarithmic scale. Between the marks at $\pm k = \pm 1.140$ the solid curve is $0.9$ times the dashed one. Outside it is a straight line in this scale.

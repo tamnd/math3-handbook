@@ -2,7 +2,7 @@
 title: Robustness
 ---
 
-How much can a few wrong values change an estimate? In this section and the next one the parameter is one real number, and $k$ is the constant of Huber's estimator.
+How much can a few wrong values change an estimate? From here on $\theta$ is one real number, and $k$ is the constant of Huber's estimator.
 
 ## The influence of one value
 
@@ -10,9 +10,7 @@ Let $T$ be a map from laws to numbers, for example $T(P) = $ the median of $P$. 
 $$ \operatorname{IF}(x) = \lim_{t \downarrow 0} \frac{T((1 - t) P + t \delta_x) - T(P)}{t} , $$ {#eq:mzes-influence}
 where it exists, and $\delta_x$ is the law with all mass at $x$. Its largest size $\sup_x \lvert \operatorname{IF}(x) \rvert$ is the **gross error sensitivity**. Frank Hampel introduced this curve [@hampel1974].
 
-Let $T(P)$ be a zero $\theta_0$ of $P \psi_\theta$. We look for the zero $\theta(t)$ of $(1 - t) P \psi_\theta + t \psi_\theta(x)$. If $P \psi_\theta$ and $\psi_\theta(x)$ are continuously differentiable in $\theta$ near $\theta_0$, and $V \ne 0$, then the implicit function theorem (@thm:implicit-function) gives a differentiable $\theta(t)$ with $-V \theta'(0) + \psi_{\theta_0}(x) = 0$. So
-$$ \operatorname{IF}(x) = V^{-1} \psi_{\theta_0}(x) . $$ {#eq:mzes-influence-zero}
-This is the function in @eq:mzes-linear. So for the estimators of Sections 5.4 and 5.7 the variance of the limit law is $P \operatorname{IF}^2$. For a general map $T$ the influence function alone does not prove a limit law.
+Let $T(P)$ be a zero $\theta_0$ of $P \psi_\theta$. We look for the zero $\theta(t)$ of $(1 - t) P \psi_\theta + t \psi_\theta(x)$. If $P \psi_\theta$ and $\psi_\theta(x)$ are continuously differentiable in $\theta$ near $\theta_0$, and $V \ne 0$, then the implicit function theorem (@thm:implicit-function) gives a differentiable $\theta(t)$ with $-V \theta'(0) + \psi_{\theta_0}(x) = 0$. So $\operatorname{IF}(x) = V^{-1} \psi_{\theta_0}(x)$. This is the function in @eq:mzes-linear. So for the estimators of Sections 5.4 and 5.7 the variance of the limit law is $P \operatorname{IF}^2$. For a general map $T$ the influence function alone does not prove a limit law.
 
 ::: example ex:mzes-influence (Five influence functions at the standard normal law)
 Let $z = 0.6745$ be the upper quartile of $N(0, 1)$.
@@ -34,7 +32,7 @@ Influence functions at $N(0, 1)$. (a) Four estimators of the center: the mean (t
 
 ## The share of wrong data
 
-The breakdown point of an estimate for given data $x_1, \ldots, x_n$ is $\frac{m}{n}$, where $m$ is the least number with this property: if $m$ of the values are replaced by arbitrary numbers, the estimate can be as large as we like in absolute value, or undefined. Hampel studied this number for laws [@hampel1971]. P2 computes it for the mean and the median (@exr:desc-breakdown). Huber's estimate is here the center of the interval of all zeros of $\sum_i \max(-c, \min(c, x_i - \theta))$, for a fixed cut $c > 0$ or for $c = 1.4826 \, k \operatorname{MAD}$. If the MAD is $0$, we take the median.
+The breakdown point of an estimate for given data $x_1, \ldots, x_n$ is $\frac{m}{n}$, where $m$ is the least number with this property: if $m$ of the values are replaced by arbitrary numbers, the estimate can be as large as we like in absolute value, or undefined. Hampel studied this number for laws [@hampel1971]. Huber's estimate is here the center of the interval of all zeros of $\sum_i \max(-c, \min(c, x_i - \theta))$, for a fixed cut $c > 0$ or for $c = 1.4826 \, k \operatorname{MAD}$. If the MAD is $0$, we take the median.
 
 ::: proposition prop:mzes-breakdown (Breakdown points) {lean="none: Mathlib has the median of a law, but no breakdown points"}
 For every $n$ data the breakdown points are:
@@ -56,7 +54,7 @@ Let $a$ be the largest $\lvert x_i \rvert$. We call the replaced values bad and 
 Now let $\lceil \frac n2 \rceil$ values be equal to $t > 3a$. If the MAD is $0$, the estimate is the median, which grows with $t$. Otherwise let $c > 0$ be the cut and $\theta < \frac12 (t - a)$. Put each good $x$ in a pair with one value $t$. Since $t - \theta > \theta - x$, the two terms of a pair have a sum that is at least $0$, and it is $0$ only if $x - \theta \le -c$. So the sum over all data is at least $0$ for these $\theta$, and a zero $\theta < \frac12 (t - a)$ satisfies $\theta \ge x + c > -a$. The interval of the zeros therefore ends at $\frac12 (t - a)$ or later and begins after $-a$. Its center is at least $\frac14 (t - 3a)$, and this grows with $t$.
 :::
 
-So one wrong value can ruin the mean, and the median, the MAD and Huber's estimate bear almost one half of wrong data. For the MAD both directions matter: a scale $0$ is as useless as an infinite one, and in rounded data many values are equal.
+For the MAD both directions matter: a scale $0$ is as useless as an infinite one, and in rounded data many values are equal.
 
 ## Center and scale together
 

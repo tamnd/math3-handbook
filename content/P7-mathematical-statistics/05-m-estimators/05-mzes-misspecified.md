@@ -8,9 +8,7 @@ The law of the data need not belong to the model. What does maximum likelihood e
 
 A family $\{P_\theta : \theta \in \Theta\}$ is a **misspecified model** for the data if the true law $P$ is none of the $P_\theta$. Let $P$ have a density $p$, and let $P \ln p$ be finite. Then $P \ln p_\theta = P \ln p - D(P \Vert P_\theta)$. So the target of maximum likelihood is the law of the model with the least [[relative-entropy|relative entropy]] from the truth. If $\theta \mapsto P \ln p_\theta$ has exactly one maximum point $\theta_0$, we call it the **pseudo-true parameter**. Its existence and uniqueness are hypotheses.
 
-The theorems of the last two sections do not ask that the model is right. So under their conditions the estimator converges to $\theta_0$, and
-$$ \sqrt n \, (\hat\theta_n - \theta_0) \Rightarrow N \big( 0, V^{-1} S V^{-1} \big) , \quad V = - P \dot s_{\theta_0} , \quad S = P s_{\theta_0} s_{\theta_0}^{\mathsf T} . $$ {#eq:mzes-white}
-Both means are under $P$, and in general $V \ne S$. The usual standard errors use $V^{-1}$ or $S^{-1}$ alone, and they can be too small or too large. Halbert White studied the sandwich for linear regression [@white1980].
+The theorems above do not need a right model. Under their conditions the estimator converges to $\theta_0$, and $\sqrt n \, (\hat\theta_n - \theta_0) \Rightarrow N(0, V^{-1} S V^{-1})$ with $V = - P \dot s_{\theta_0}$ and $S = P s_{\theta_0} s_{\theta_0}^{\mathsf T}$. Both means are under $P$, and in general $V \ne S$. The usual standard errors use $V^{-1}$ or $S^{-1}$ alone, and they can be too small or too large. Halbert White studied the sandwich for linear regression [@white1980].
 
 ::: proposition prop:mzes-sandwich-consistent (A consistent estimate of the sandwich) {lean="none: Mathlib has no asymptotic theory of estimators"}
 Let $\psi_\theta$ satisfy the classical conditions at $\theta_0$, and let $P \sup \{ \lvert \psi_\theta \rvert^2 : \lvert \theta - \theta_0 \rvert \le \delta \} < \infty$ for some $\delta > 0$. Let $\hat\theta_n \to \theta_0$ in probability, and let
@@ -36,15 +34,13 @@ The nearest exponential law. (a) The density of the gamma law with the shape $2$
 
 In a generalized linear model the law of the answer $y$, given a vector $x \in \mathbb{R}^k$, belongs to an exponential family with $\eta = x^{\mathsf T} \beta$ and $T(y) = y$. Its mean is $A'(\eta)$ and its variance is $A''(\eta)$ (@thm:smod-cumulants). The score is
 $$ \psi_\beta(x, y) = \big( y - A'(x^{\mathsf T} \beta) \big) \, x . $$ {#eq:mzes-glm}
-Now forget the family and keep the equation. Let the pairs $(x_i, y_i)$ be independent with one law, and suppose only that the conditional mean is right: $E(y \mid x) = A'(x^{\mathsf T} \beta_0)$. Then $P \psi_{\beta_0} = 0$. Under the classical conditions the zeros near $\beta_0$ have a normal limit law with the sandwich of
-$$ V = E \, A''(x^{\mathsf T} \beta_0) \, x x^{\mathsf T} , \qquad S = E \operatorname{Var}(y \mid x) \, x x^{\mathsf T} . $$ {#eq:mzes-glm-matrices}
-The two matrices are equal if the variance of the model is right too. For Poisson regression $A(\eta) = e^\eta$, so the model claims that the variance equals the mean. Counts often vary more. The estimate stays consistent, but the usual standard error is too small.
+Now forget the family and keep the equation. Let the pairs $(x_i, y_i)$ be independent with one law, and suppose only that the conditional mean is right: $E(y \mid x) = A'(x^{\mathsf T} \beta_0)$. Then $P \psi_{\beta_0} = 0$. Under the classical conditions the zeros near $\beta_0$ have a normal limit law with the sandwich of $V = E \, A''(x^{\mathsf T} \beta_0) \, x x^{\mathsf T}$ and $S = E \operatorname{Var}(y \mid x) \, x x^{\mathsf T}$. The two matrices are equal if the variance of the model is right too. For Poisson regression $A(\eta) = e^\eta$, so the model claims that the variance equals the mean. Counts often vary more. The estimate stays consistent, but the usual standard error is too small.
 
 ::: example ex:mzes-breaks (Breaks of a warp thread)
 On $18$ looms with a low tension and $18$ looms with a high tension the breaks of the warp thread were counted [@tippett1950]. The means are $36.39$ and $21.67$, and the variances, $270.5$ and $69.8$, are far above them. Let $x = (1, z)$ with $z = 0$ for low and $z = 1$ for high tension. The second coefficient of the Poisson regression is $\hat\beta_2 = \ln \frac{21.67}{36.39} = -0.518$. The usual standard error is $0.064$, and the sandwich gives $0.136$. With the sandwich the interval for the ratio of the means is $e^{-0.518 \pm 1.96 \cdot 0.136}$, about $(0.456, 0.777)$.
 :::
 
-The theorem needs independent terms. If the data come in groups, for example several visits of one patient, then one group is one observation. Let $n$ be the number of groups, and let $\psi_\beta$ be the sum of @eq:mzes-glm over the members of the group. If the mean of each member is right, then still $P \psi_{\beta_0} = 0$. Now $S$ is the covariance matrix of a sum, so it contains all covariances inside a group, and nobody has to model them. The number of groups must be large.
+If the data come in groups, for example several visits of one patient, then one group is one observation. Let $n$ be the number of groups, and let $\psi_\beta$ be the sum of @eq:mzes-glm over the members of the group. If the mean of each member is right, then still $P \psi_{\beta_0} = 0$. The matrix $S$ contains all covariances inside a group, and nobody has to model them. The number of groups must be large.
 
 ::: check chk:mzes-misspecified
 1. Data from $N(\mu, 4)$ are fitted with the model $N(\theta, 1)$. Find $V$, $S$ and the sandwich.

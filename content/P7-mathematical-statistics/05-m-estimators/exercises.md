@@ -3,7 +3,7 @@ title: Exercises
 ---
 
 ::: exercise exr:mzes-three-zeros {level=1}
-Find the mean, the median and the trimmed mean at the level $\alpha = \frac15$ of the data $1, 2, 4, 5, 18$. Write each one as the zero of a sum $\sum_i w_i \, \psi(x_i - \theta)$. In which case do the weights $w_i$ depend on the data? What changes if $18$ becomes $180$?
+Find the mean, the median and the trimmed mean at the level $\alpha = \frac15$ of the data $1, 2, 4, 5, 18$. Write each one as the zero of a sum $\sum_i w_i \, \psi(x_i - \theta)$. Which weights $w_i$ depend on the data? What changes if $18$ becomes $180$?
 :::
 
 ::: exercise exr:mzes-variance-influence {level=1}
@@ -30,7 +30,7 @@ Let $p_\theta = \frac1\theta$ on $(0, \theta]$ and $0$ elsewhere, with $\Theta =
 :::
 
 ::: exercise exr:mzes-expectile {level=2}
-Let $0 < \tau < 1$. The $\tau$-expectile of a law is the lowest point $e$ of the mean of $\lvert \tau - \mathbf{1}\{x < \theta\} \rvert \, (x - \theta)^2$. Let the law have a finite variance $\sigma^2 > 0$ and no mass at $e$. Find the limit law of the expectile of the sample. Compute $e$ and the variance of this law for $\tau = 0.9$ and $N(0, 1)$.
+Let $0 < \tau < 1$. The $\tau$-expectile of a law is the lowest point $e$ of the mean of $\lvert \tau - \mathbf{1}\{x < \theta\} \rvert \, (x - \theta)^2$. Let the law have a finite variance $\sigma^2 > 0$ and no mass at $e$. Find the limit law of the expectile of the sample. Compute $e$ and the variance for $\tau = 0.9$ and $N(0, 1)$.
 :::
 
 ::: exercise exr:mzes-mom-breakdown {level=2}
@@ -51,16 +51,14 @@ Let the pairs $(z_i, e_i)$ be independent with one law, and $y_i = z_i^{\mathsf 
 :::
 
 ::: exercise exr:mzes-median-bias {level=3}
-Let $0 < \varepsilon < \frac12$, and let $\mathcal{Q}$ be the set of all laws $(1 - \varepsilon) \Phi + \varepsilon G$ with any law $G$. Let $b = \Phi^{-1} \big( \frac{1}{2(1 - \varepsilon)} \big)$.
+Let $\mathcal{Q}$ be the set of the laws $(1 - \varepsilon) \Phi + \varepsilon G$ with any law $G$, for a fixed $\varepsilon \in (0, \frac12)$. Let $b = \Phi^{-1} \big( \frac{1}{2(1 - \varepsilon)} \big)$.
 
 1. Show that each median of each law in $\mathcal{Q}$ lies in $[-b, b]$, and that $b$ is reached.
 2. Let $T$ be a map from laws to numbers that moves with the data: if $X$ has the law $F$ and $X + s$ the law $F_s$, then $T(F_s) = T(F) + s$. Show that $\sup_{F \in \mathcal{Q}} \lvert T(F) \rvert \ge b$. Hint: find one law that is $(1 - \varepsilon) N(b, 1) + \varepsilon G_1$ and also $(1 - \varepsilon) N(-b, 1) + \varepsilon G_2$.
 :::
 
 ::: exercise exr:mzes-huber-scale {level=3}
-Let $X_i = \theta_0 + Y_i$ with independent $Y_i$ of one law that is symmetric about $0$. Let $\psi(u) = \max(-k, \min(k, u))$, and let $\hat\sigma_n > 0$ be any estimator with $\hat\sigma_n - \sigma_0 = O_P(1/\sqrt n)$ for a number $\sigma_0 > 0$. Let $P(\lvert Y_1 \rvert = k \sigma_0) = 0$ and $p = P(\lvert Y_1 \rvert < k \sigma_0) > 0$. Show that zeros $\hat\theta_n$ of $\sum_i \psi \big( (X_i - \theta)/\hat\sigma_n \big)$ have the same limit law as for the known scale $\sigma_0$:
-$$ \sqrt n \, (\hat\theta_n - \theta_0) \Rightarrow N \big( 0, \, E \min(Y_1^2, k^2 \sigma_0^2) / p^2 \big) . $$
-Where do you use the symmetry?
+Let $X_i = \theta_0 + Y_i$ with independent $Y_i$ of one law that is symmetric about $0$. Let $\psi(u) = \max(-k, \min(k, u))$, and let $\hat\sigma_n > 0$ be any estimator with $\hat\sigma_n - \sigma_0 = O_P(1/\sqrt n)$ for a number $\sigma_0 > 0$. Let $P(\lvert Y_1 \rvert = k \sigma_0) = 0$ and $p = P(\lvert Y_1 \rvert < k \sigma_0) > 0$. Show that zeros $\hat\theta_n$ of $\sum_i \psi \big( (X_i - \theta)/\hat\sigma_n \big)$ have the same limit law as for the known scale $\sigma_0$, with the variance $E \min(Y_1^2, k^2 \sigma_0^2) / p^2$. Where do you use the symmetry?
 :::
 
 ::: exercise exr:mzes-mean-tail {level=4 source=catoni2012}
@@ -93,5 +91,5 @@ example {Ω Θ : Type*} [MeasurableSpace Ω] [PseudoMetricSpace Θ] {μ : Measur
 ## Talk about it
 
 - **Teach a classmate.** Explain with @fig:mzes-argmax why a separated maximum is enough.
-- **Discuss.** Two of $66$ measured values lie far from the rest. When may you leave them out, and what must you tell the reader?
-- **Project.** Take a data set with a skew law, for example incomes. Compute the mean, the median and Huber's estimate with their standard errors. What does each one estimate?
+- **Discuss.** When may you leave out two values far from the rest, and what must you tell the reader?
+- **Project.** Take skew data, for example incomes. Compute the mean, the median and Huber's estimate with their standard errors. What does each one estimate?
