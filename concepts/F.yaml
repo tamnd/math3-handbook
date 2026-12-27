@@ -7751,6 +7751,72 @@
     vi: [các dãy không phân biệt được]
   home: F8/02-compactness-uses/09-cpct-indiscernibles
   prerequisites: [first-order-structure, elementary-embedding, infinite-ramsey-theorem]
+- id: ultrapower
+  term:
+    en: ultrapower
+    vi: siêu lũy thừa
+  forms:
+    en: [ultrapowers]
+    vi: [các siêu lũy thừa]
+  home: F8/03-ultraproducts/02-ulpr-los
+  prerequisites: [ultraproduct]
+  mathlib: Filter.Germ
+- id: regular-ultrafilter
+  term:
+    en: regular ultrafilter
+    vi: siêu lọc chính quy
+  forms:
+    en: [regular ultrafilters]
+    vi: [các siêu lọc chính quy]
+  home: F8/03-ultraproducts/03-ulpr-size
+  prerequisites: [set-ultrafilter, cardinality]
+- id: countably-incomplete-ultrafilter
+  term:
+    en: countably incomplete ultrafilter
+    vi: siêu lọc không đầy đủ đếm được
+  forms:
+    en: [countably incomplete ultrafilters]
+    vi: [các siêu lọc không đầy đủ đếm được]
+  home: F8/03-ultraproducts/04-ulpr-saturation
+  prerequisites: [set-ultrafilter, countable-set]
+- id: pseudofinite-structure
+  term:
+    en: pseudofinite structure
+    vi: cấu trúc giả hữu hạn
+  forms:
+    en: [pseudofinite structures]
+    vi: [các cấu trúc giả hữu hạn]
+  home: F8/03-ultraproducts/07-ulpr-pseudofinite
+  prerequisites: [first-order-structure, elementary-equivalence]
+- id: pseudofinite-field
+  term:
+    en: pseudofinite field
+    vi: trường giả hữu hạn
+  forms:
+    en: [pseudofinite fields]
+    vi: [các trường giả hữu hạn]
+  home: F8/03-ultraproducts/07-ulpr-pseudofinite
+  prerequisites: [pseudofinite-structure, finite-field]
+- id: nonstandard-reals
+  term:
+    en: nonstandard real numbers
+    vi: số thực không chuẩn
+  forms:
+    en: [nonstandard real number]
+    vi: [các số thực không chuẩn]
+  home: F8/03-ultraproducts/09-ulpr-hyperreals
+  prerequisites: [ultrapower, real-number, ordered-field]
+  mathlib: Hyperreal
+- id: standard-part
+  term:
+    en: standard part
+    vi: phần chuẩn
+  forms:
+    en: [standard parts]
+    vi: [các phần chuẩn]
+  home: F8/03-ultraproducts/09-ulpr-hyperreals
+  prerequisites: [nonstandard-reals, supremum]
+  mathlib: ArchimedeanClass.stdPart
 - id: model-complete-theory
   term:
     en: model complete theory

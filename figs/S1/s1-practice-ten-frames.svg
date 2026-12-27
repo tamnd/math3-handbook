@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.39pt" height="103.84pt" viewBox="0 0 359.39 103.84">
-<!-- figure s1-practice-ten-frames from figs/S1/s1-practice-ten-frames.py; fig:practice-ten-frames -->
-<metadata id="m3-figure">{"name": "s1-practice-ten-frames", "source": "figs/S1/s1-practice-ten-frames.py", "function": "", "labels": ["fig:practice-ten-frames"], "sha256": "ee80ac38a0b07722be8a2d9d5e8d5e32c274c6526550a45772b0c30d6e988b8c"}</metadata>
+<!-- figure s1-practice-ten-frames from figs/S1/s1-practice-ten-frames.py, function tikz; fig:practice-ten-frames -->
+<metadata id="m3-figure">{"name": "s1-practice-ten-frames", "source": "figs/S1/s1-practice-ten-frames.py", "function": "tikz", "labels": ["fig:practice-ten-frames"], "sha256": "e9a3f7c58a893733c605a454b1f19428e0255f459d0781d3cd49e8585d9ecea9", "alt": "Five ten frames. (a) 3 counters in the top row. (b) A full top row and 4 counters in the bottom row. (c) A full top row and an empty bottom row. (d) No counters. (e) A full top row and 3 counters in the bottom row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

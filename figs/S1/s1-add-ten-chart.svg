@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="245.43pt" height="173.14pt" viewBox="0 0 245.43 173.14">
-<!-- figure s1-add-ten-chart from figs/S1/s1-add-ten-chart.py; fig:add-ten-chart -->
-<metadata id="m3-figure">{"name": "s1-add-ten-chart", "source": "figs/S1/s1-add-ten-chart.py", "function": "", "labels": ["fig:add-ten-chart"], "sha256": "a769c45cb2d09c412f5211db5249d59e1b7fa3d11f888396a014fd4aea416abb"}</metadata>
+<!-- figure s1-add-ten-chart from figs/S1/s1-add-ten-chart.py, function tikz; fig:add-ten-chart -->
+<metadata id="m3-figure">{"name": "s1-add-ten-chart", "source": "figs/S1/s1-add-ten-chart.py", "function": "tikz", "labels": ["fig:add-ten-chart"], "sha256": "05e722bb9bbf050236079dbb933fa3b1289bb01e75d0e24fe68696e300fc31ec", "alt": "The first seven rows of the hundred chart, from 1 to 70. The cells of 34, 44 and 54, one under the other, are tinted, and an arrow goes down from 34 to 44 and from 44 to 54."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="207.73pt" height="151.17pt" viewBox="0 0 207.73 151.17">
-<!-- figure s23-plane-points from figs/S23/s23-plane-points.py; fig:plane-points -->
-<metadata id="m3-figure">{"name": "s23-plane-points", "source": "figs/S23/s23-plane-points.py", "function": "", "labels": ["fig:plane-points"], "sha256": "b859880f9879e7482a0c47383db7ef4a73a7ace136ae95c17974a1db2d855ef8"}</metadata>
+<!-- figure s23-plane-points from figs/S23/s23-plane-points.py, function tikz; fig:plane-points -->
+<metadata id="m3-figure">{"name": "s23-plane-points", "source": "figs/S23/s23-plane-points.py", "function": "tikz", "labels": ["fig:plane-points"], "sha256": "f41da60aa391eb32262c8d6235da1d0b5046644276a5bc173db037fe2d0d5f89", "alt": "Một lưới ô vuông có trục thực và trục ảo cùng sáu điểm: 3 cộng 2i, 3i, âm 2 cộng i, âm 1, âm 3 trừ 2i và 2 trừ 2i. Từ 3 cộng 2i có các đường nét đứt đi đến 3 trên trục thực và đến 2i trên trục ảo."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

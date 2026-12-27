@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 
 APPLES = [(0.5, 0.4), (2.1, 0.2), (3.7, 0.6), (1.4, 1.75), (3.0, 2.0), (4.6, 1.8), (0.2, 2.9)]
 WORDS = [[1], [2], [3], [4, 5], [6], [7], [8]]   # the words that each apple got
@@ -17,7 +19,12 @@ TWICE = 3
 SCALE = 1.67  # drawn at print size: see the width in the text
 
 
-def tikz() -> str:
+ALT = ("Seven apples with the numbers from 1 to 8 beside them. One apple inside a circle has two numbers, 4 and 5; "
+       "each of the other apples has one number.")
+
+
+@figure("s1-apple-twice", alt=ALT)
+def tikz(_canvas) -> str:
     check_count("apples", len(APPLES), 7)
     assert sum(len(w) for w in WORDS) == 8
     o = ""

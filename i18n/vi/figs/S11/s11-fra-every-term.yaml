@@ -1,3 +1,5 @@
 # The labels of figs/S11/s11-fra-every-term.py in Vietnamese.
 '(a) one copy': '(a) một bản'
 '(b) two copies': '(b) hai bản'
+alt:
+  s11-fra-every-term: '(a) một bản: một thanh gồm x phần 2 và 3 bằng một thanh 5. (b) hai bản: một thanh gồm x phần 2, x phần 2, 3 và 3 bằng một thanh gồm 5 và 5. Dưới thanh bên trái là các số đo x và 6, dưới thanh bên phải là số đo 10.'

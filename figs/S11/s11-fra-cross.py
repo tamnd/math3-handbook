@@ -6,6 +6,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from fractions import Fraction
 
+from mhb.figlib import figure  # noqa: E402
+
 A, B, C, D = 4, 6, 10, 15
 
 
@@ -21,7 +23,13 @@ def frac_cross(a, b, c, d, w):
     return out
 
 
-def tikz() -> str:
+ALT = ("Left, (a): 4 over 6 equals 10 over 15. A solid arrow goes from 4 to 15 and a dashed arrow from 6 to 10; "
+       "beside them stands 4 times 15 equals 60 and 6 times 10 equals 60. Right, (b): a over b equals c over d, "
+       "with a solid arrow from a to d and a dashed arrow from b to c, and beside them ad equals bc.")
+
+
+@figure("s11-fra-cross", alt=ALT)
+def tikz(_canvas) -> str:
     assert Fraction(A, B) == Fraction(C, D) and A * D == B * C
     w = 2.4
     p1 = frac_cross(A, B, C, D, w)

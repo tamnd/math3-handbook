@@ -8,12 +8,19 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 N = 6
 
 
-def tikz() -> str:
+ALT = ("Seven rows of 6 counters, dark and then white, with the two parts beside each row: 6 and 0, 5 and 1, 4 and "
+       "2, 3 and 3, 2 and 4, 1 and 5, 0 and 6.")
+
+
+@figure("s1-split-six", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     for k in range(N + 1):
         y = -k * 0.72

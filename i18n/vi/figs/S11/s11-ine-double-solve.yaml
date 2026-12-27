@@ -1,3 +1,5 @@
 # The labels of figs/S11/s11-ine-double-solve.py in Vietnamese.
 'take away $3$': 'trừ $3$'
 'divide by $2$': 'chia cho $2$'
+alt:
+  s11-ine-double-solve: 'Ba trục số từ âm 3 đến 10, mỗi trục có một đoạn đậm với chấm đặc ở đầu bên trái và chấm rỗng ở đầu bên phải. Với 2x cộng 3, đoạn đi từ 1 đến 9. Sau ghi chú trừ 3, đoạn đi từ âm 2 đến 6, cho 2x. Sau ghi chú chia cho 2, đoạn đi từ âm 1 đến 3, cho x.'

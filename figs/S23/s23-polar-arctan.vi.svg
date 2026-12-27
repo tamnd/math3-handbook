@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="173.01pt" height="111.86pt" viewBox="0 0 173.01 111.86">
-<!-- figure s23-polar-arctan from figs/S23/s23-polar-arctan.py; fig:polar-arctan -->
-<metadata id="m3-figure">{"name": "s23-polar-arctan", "source": "figs/S23/s23-polar-arctan.py", "function": "", "labels": ["fig:polar-arctan"], "sha256": "c4321572580936aa678c5eeba1915118e553dd26b5fb55f063f0507f1a2d8210"}</metadata>
+<!-- figure s23-polar-arctan from figs/S23/s23-polar-arctan.py, function tikz; fig:polar-arctan -->
+<metadata id="m3-figure">{"name": "s23-polar-arctan", "source": "figs/S23/s23-polar-arctan.py", "function": "tikz", "labels": ["fig:polar-arctan"], "sha256": "5fa51f3fa07b5811f17f9ae96367be160aa9b1db463f9208084948e69865bb4c", "alt": "Một mặt phẳng phức có đường thẳng nét đứt với hệ số góc b trên a bằng 1 đi qua 0. Hai mũi tên nằm trên đó: một mũi tên đến 1 cộng i với góc pi trên 4, và một mũi tên ngược hướng đến âm 1 trừ i với góc âm 3 pi trên 4, quay theo chiều kim đồng hồ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

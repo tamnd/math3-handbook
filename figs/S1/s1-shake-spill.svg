@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.89pt" height="109.61pt" viewBox="0 0 283.89 109.61">
-<!-- figure s1-shake-spill from figs/S1/s1-shake-spill.py; fig:shake-spill -->
-<metadata id="m3-figure">{"name": "s1-shake-spill", "source": "figs/S1/s1-shake-spill.py", "function": "", "labels": ["fig:shake-spill"], "sha256": "7d4e72d003908dd38e21c3e6a0b4c57c292c33e6373c022d5dd9cdd4b29c88e8"}</metadata>
+<!-- figure s1-shake-spill from figs/S1/s1-shake-spill.py, function tikz; fig:shake-spill -->
+<metadata id="m3-figure">{"name": "s1-shake-spill", "source": "figs/S1/s1-shake-spill.py", "function": "tikz", "labels": ["fig:shake-spill"], "sha256": "df88e460a3ccf0baffb0e19a50081e22fec837c53e83b54187744619277ee8c5", "alt": "Left, (a): a cup with counters in it, and short lines beside it that show shaking. Right, (b): six counters on a table, 4 with the dark side up and 2 with the white side up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

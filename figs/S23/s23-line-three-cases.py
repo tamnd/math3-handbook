@@ -6,6 +6,8 @@ different values of x - 2y; (c) one line given twice. The script checks each cas
 d1 e2 - d2 e1 and by the value of x - 2y.
 """
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -44,7 +46,12 @@ S = 0.7
 SH = 4.4
 
 
-def tikz() -> str:
+ALT = ("Three panels with two lines each. (a), one point: the lines cross at a marked point. (b), no point: the "
+       "lines are parallel and apart. (c), every point: the two lines lie on each other.")
+
+
+@figure("s23-line-three-cases", alt=ALT)
+def tikz(_canvas) -> str:
     d, e = (2.0, 1.0), (-1.0, 2.0)
     cross = lambda u, v: u[0] * v[1] - u[1] * v[0]
     assert cross(d, e) != 0

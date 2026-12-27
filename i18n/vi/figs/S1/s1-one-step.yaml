@@ -1,3 +1,5 @@
 # The labels of figs/S1/s1-one-step.py in Vietnamese.
 'one more': 'thêm một'
 'one less': 'bớt một'
+alt:
+  s1-one-step: 'Tia số từ 0 đến 10 với một chấm ở 6. Một lần nhảy sang phải đến 7, ghi thêm một. Một lần nhảy sang trái đến 5, ghi bớt một.'
