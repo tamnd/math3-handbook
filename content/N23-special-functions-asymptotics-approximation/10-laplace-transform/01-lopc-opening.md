@@ -65,7 +65,7 @@ Suppose only that $\Phi$ in @eq:lopc-phi is bounded, for some $s_0$ at which the
 
 ## Two abscissas
 
-Let $\sigma_c$ be the infimum of all $\operatorname{Re} s$ for which the transform converges at $s$, with $\sigma_c = \infty$ if there is no such $s$. By the theorem the transform converges for $\operatorname{Re} s > \sigma_c$ and diverges for $\operatorname{Re} s < \sigma_c$. The number $\sigma_c \in [-\infty, \infty]$ is the **abscissa of convergence of a Laplace transform**. On the line $\operatorname{Re} s = \sigma_c$ everything can happen, as on the circle of convergence of a power series.
+Let $\sigma_c$ be the infimum of all $\operatorname{Re} s$ for which the transform converges at $s$, with $\sigma_c = \infty$ if there is no such $s$. By the theorem the transform converges for $\operatorname{Re} s > \sigma_c$ and diverges for $\operatorname{Re} s < \sigma_c$. The number $\sigma_c \in [-\infty, \infty]$ is the **abscissa of convergence of the transform**. On the line $\operatorname{Re} s = \sigma_c$ everything can happen, as on the circle of convergence of a power series.
 
 Absolute convergence depends only on $\operatorname{Re} s$, and it passes from $s_0$ to all $s$ with $\operatorname{Re} s \ge \operatorname{Re} s_0$. The *abscissa of absolute convergence* $\sigma_a$ is the infimum of the real parts of these $s$. So $\sigma_c \le \sigma_a$. For a power series the two numbers would be equal. For a Laplace integral they can differ.
 

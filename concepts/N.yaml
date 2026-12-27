@@ -15687,7 +15687,7 @@
     en: abscissa of convergence of a Laplace transform
     vi: hoành độ hội tụ của biến đổi Laplace
   forms:
-    en: [abscissas of convergence of Laplace transforms]
+    en: [abscissa of convergence of the transform, abscissas of convergence of Laplace transforms]
     vi: []
   home: N23/10-laplace-transform/01-lopc-opening
   prerequisites: [laplace-transform]

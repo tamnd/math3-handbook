@@ -5,7 +5,7 @@ title: "The Laplace transform and operational calculus"
 A bead slides down a curve without friction. If it starts higher, it has a longer way and it becomes faster. Is there a curve for which the time of the descent is the same from every height? Niels Henrik Abel asked the general question: the time is known for each height, and we look for the curve. This is an equation for a function under an integral. The Laplace transform turns it into a division, and one line gives the answer. @fig:lopc-abel shows the curve.
 
 ::: figure fig:lopc-abel {fig=n23-lopc-abel width=0.8}
-The curve of equal time of descent, $x = a(\varphi + \sin\varphi)$, $y = a(1 - \cos\varphi)$ for $0 \le \varphi \le \pi$, with $a = 1$. Four beads start from rest at the heights $2$, $1.4$, $0.8$ and $0.3$ (large points). The small points show each bead after $\frac14$, $\frac12$ and $\frac34$ of the time of descent. All four reach the lowest point at the same moment.
+The curve of equal time of descent, $x = a(\varphi + \sin\varphi)$, $y = a(1 - \cos\varphi)$ for $0 \le \varphi \le \pi$, with $a = 1$. Four beads start from rest at the heights $2$, $1.4$, $0.5$ and $0.1$ (large points). The small points show each bead after $\frac14$, $\frac12$ and $\frac34$ of the time of descent. All four reach the lowest point at the same moment.
 :::
 
 The [[laplace-transform]] of a function $f$ on $[0, \infty)$ is $F(s) = \int_0^\infty e^{-st} f(t) \, dt$. The first volume on differential equations uses it as a machine: a table turns a linear equation into algebra, and the same table turns the algebra back into a function. Two questions stay open there. Does $F$ determine $f$? And how do we get $f$ from an $F$ that is not in the table?
