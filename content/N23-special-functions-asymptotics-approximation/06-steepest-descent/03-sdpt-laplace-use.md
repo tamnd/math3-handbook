@@ -47,7 +47,7 @@ The two values of $r$ give the same integral, because $\theta \mapsto \pi - \the
 
 ## Several variables
 
-In $\mathbb{R}^d$ the peak becomes a Gaussian function of $d$ variables. We ask only for the leading term. In return the hypotheses on $\varphi$ and $g$ are weak. The Hessian matrix of $\varphi$ is the matrix of its second partial derivatives ([[hessian-matrix]]).
+In $\mathbb{R}^d$ the peak becomes a Gaussian function of $d$ variables. We ask only for the leading term. In return the hypotheses on $\varphi$ and $g$ are weak. The [[hessian-matrix|Hessian matrix]] of $\varphi$ is the matrix of its second partial derivatives.
 
 ::: theorem thm:sdpt-laplace-many (Laplace's method in several variables) {lean="none: Mathlib has the Gaussian integral of a quadratic form but no method of Laplace"}
 Let $\varphi \colon \mathbb{R}^d \to \mathbb{R}$ and $g \colon \mathbb{R}^d \to \mathbb{C}$ be measurable with $\int |g| \, e^{-x\varphi} \, dt < \infty$ for $x \ge x_0$, and let $c \in \mathbb{R}^d$. Suppose the following.
