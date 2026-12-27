@@ -14,7 +14,7 @@ Clive Chester, Bernard Friedman and Fritz Ursell treated two saddle points that 
 
 ## Where it goes
 
-Chapter 9 needs the behavior of Bessel functions for large arguments, and its integrals have the saddle points of this chapter. Chapter 10 of N13 has the stationary phase in several variables. In D2 the same method gives the size of the coefficients of a power series, and @sec:sdpt-link-bound shows this use.
+Chapter 9 needs the behavior of Bessel functions for large arguments, and its integrals have the saddle points of this chapter. Chapter 10 of N13 has the stationary phase in several variables. In D2 the same method gives the size of the coefficients of a power series, as the last section of this chapter shows.
 
 In physics the parameter is often $\frac1\hbar$. A sum over all paths $\int e^{iS/\hbar}$ is not an integral of this chapter, because the space of paths has infinite dimension. The leading term of the formal calculation comes from the paths with $S' = 0$, and these are the paths of classical mechanics.
 
