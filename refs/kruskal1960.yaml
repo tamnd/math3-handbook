@@ -1,0 +1,13 @@
+key: kruskal1960
+type: article
+authors: [J. B. Kruskal]
+last_names: [Kruskal]
+title: "Well-quasi-ordering, the tree theorem, and Vazsonyi's conjecture"
+venue: Transactions of the American Mathematical Society
+volume: 95
+number: 2
+pages: 210-225
+year: 1960
+doi: 10.1090/S0002-9947-1960-0111704-1
+open: false
+note: Proves that in each infinite sequence of finite trees some tree is embeddable in a later one.

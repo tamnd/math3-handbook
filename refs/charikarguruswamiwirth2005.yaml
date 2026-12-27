@@ -1,0 +1,12 @@
+key: charikarguruswamiwirth2005
+type: article
+authors: [Moses Charikar, Venkatesan Guruswami, Anthony Wirth]
+title: "Clustering with qualitative information"
+journal: Journal of Computer and System Sciences
+volume: 71
+number: 3
+year: 2005
+pages: 360-383
+doi: 10.1016/j.jcss.2004.10.012
+open: false
+note: "Correlation clustering: a constant ratio for few disagreements in complete graphs, and rounding of vectors with random planes for many agreements."

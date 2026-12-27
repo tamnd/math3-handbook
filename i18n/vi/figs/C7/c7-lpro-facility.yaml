@@ -1,0 +1,6 @@
+# The labels of figs/C7/c7-lpro-facility.py in Vietnamese.
+'cost 4': 'chi phí 4'
+'(a)~shares at the time 4': '(a)~các phần góp ở thời điểm 4'
+'(b)~the way of the shop 5': '(b)~đường đi của cửa hàng 5'
+alt:
+  c7-lpro-facility: '(a) Các địa điểm 1 và 3 là các hình vuông ở phía trên, và các cửa hàng 1 và 2 là các hình tròn ở phía dưới. Đoạn thẳng từ cửa hàng 1 đến địa điểm 1 có số 1, từ cửa hàng 1 đến địa điểm 3 có số 3, từ cửa hàng 2 đến địa điểm 1 có số 3, và từ cửa hàng 2 đến địa điểm 3 có số 1. (b) Các đoạn dày đi từ cửa hàng 5 đến địa điểm 3 với độ dài 5, từ đó đến cửa hàng 1 với độ dài 1, và từ đó đến địa điểm 1 với độ dài 3. Một đường nét đứt đi từ cửa hàng 5 đến địa điểm 1 với độ dài 9. Địa điểm 1 được tô, và địa điểm 3 để trống.'

@@ -1,0 +1,7 @@
+# The labels of figs/C7/c7-lpro-greedy.py in Vietnamese.
+'step': 'bước'
+'elements': 'các phần tử'
+'best single set': 'tập một phần tử tốt nhất'
+'large set, for each new one': 'tập lớn, cho mỗi phần tử mới'
+alt:
+  c7-lpro-greedy: 'Năm hàng, mỗi hàng cho một bước, với các phần tử từ 1 đến 5 là các hình tròn. Các cột bên phải cho chi phí của tập một phần tử tốt nhất và chi phí của tập lớn cho mỗi phần tử mới. Bước 1: cả năm phần tử còn mới, 12 so với 12.20, và phần tử 5 được lấy. Bước 2: bốn phần tử còn mới, 15 so với 15.25, và 4 được lấy. Bước 3: 20 so với 20.33, và 3 được lấy. Bước 4: 30 so với 30.50, và 2 được lấy. Bước 5: 60 so với 61, và 1 được lấy. Các phần tử đã được phủ là các chấm xám nhỏ, và phần tử được lấy ở một bước thì được tô.'

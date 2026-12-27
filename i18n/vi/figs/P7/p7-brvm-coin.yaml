@@ -1,0 +1,3 @@
+# The alt text of figs/P7/p7-brvm-coin.py in Vietnamese.
+alt:
+  p7-brvm-coin: "Ba khung, mỗi khung có một đường cong hình chuông nét liền và một nét đứt gần 0.3. (a) Với mười lần tung, đường nét liền bị lệch và khối lượng của nó nằm hơi về bên phải đường nét đứt. (b) Với 100 lần tung, hai đường cong gần như trùng nhau. (c) Với 1000 lần tung, không thấy khác biệt nào."

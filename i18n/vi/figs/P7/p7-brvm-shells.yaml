@@ -1,0 +1,7 @@
+# Labels and alt text of figs/P7/p7-brvm-shells.py in Vietnamese.
+'score': 'hàm điểm'
+'blocks': 'các khối'
+'(a)~the parts of the parameter set': '(a)~các phần của tập tham số'
+'(b)~logarithm of the error': '(b)~lôgarit của sai lầm'
+alt:
+  p7-brvm-shells: "(a) Một miền bo tròn với một đĩa tô màu quanh điểm theta 0 và một đường tròn nét đứt bán kính delta quanh đĩa. Vành khăn ở giữa có chữ hàm điểm, và phần bên ngoài có chữ các khối. (b) Một đường cong nét liền bắt đầu từ 0 và giảm ngày càng nhanh tới âm 30 ở gần 0.99. Một parabol nét đứt giảm tới âm 12.5 tại 1 rồi nằm ngang. Hai đường cắt nhau tại 0.286, và sau đó đường nét liền thấp hơn."
