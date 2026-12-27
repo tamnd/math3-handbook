@@ -1,0 +1,4 @@
+# The labels of figs/C7/c7-spst-potential.py in Vietnamese.
+'$\text{length}$': '$\text{độ dài}$'
+alt:
+  c7-spst-potential: 'Một hệ tọa độ có độ dài từ 0 đến 20 hướng sang phải và thế từ 0 đến 15 hướng lên trên. Ba đường gấp khúc xuất phát từ A = (0, 0). Đường nét liền của đường đi ACDG nằm trên đường chéo, qua C = (6, 6) và D = (11, 11) đến G = (15, 15). Đường nét đứt của ABEDG qua B = (5, 3), E = (9, 7) và D = (13, 11) đến G = (17, 15). Đường nét chấm của ABCDG qua B = (5, 3), C = (10, 6) và D = (15, 11) đến G = (19, 15).'
