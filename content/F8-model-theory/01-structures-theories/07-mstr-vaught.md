@@ -85,7 +85,7 @@ The entry $2^{\aleph_1}$ is the largest possible value for a countable language 
 :::
 
 ::: figure fig:mstr-spectra {fig=f8-mstr-spectra width=0.95}
-The four patterns for complete theories in a countable language. Columns: one or many models of size $\aleph_0$. Rows: one or many models of size $\aleph_1$. Each field has an example with the two numbers of models. The picture says nothing about the larger sizes.
+The four patterns for complete theories in a countable language. Columns: one or many models of size $\aleph_0$. Rows: one or many models of size $\aleph_1$. Each field has an example with the two numbers of models.
 :::
 
 ## The milestone
@@ -94,7 +94,7 @@ In the table each theory with one model of size $\aleph_1$ has one model of each
 
 *Morley's theorem.* Let $T$ be a complete theory in a countable language. If $T$ is $\kappa$-categorical for one uncountable $\kappa$, then it is $\kappa$-categorical for each uncountable $\kappa$.
 
-Chapter 11 proves this. Until then nothing uses it. The proof finds in each model a part that behaves like a vector space or a field: it has a dimension, and the dimension determines the model.
+Chapter 11 proves this. The proof finds in each model a part that behaves like a set without structure, a vector space or a field: it has a dimension, and the dimension determines the model.
 
 ::: check chk:mstr-vaught
 1. How many models of size $\aleph_2$ does $T_{\mathbb{Q}}$ have? And $T_{\mathbb{R}}$, if $\lvert \mathbb{R} \rvert = \aleph_2$?

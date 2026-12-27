@@ -13,7 +13,7 @@ Let $\mathfrak{M}$ be an $\mathcal{L}$-structure and $A \subseteq M$.
 2. An element $b \in M$ is *algebraic over* $A$ if it lies in a finite set that is definable over $A$. The set $\operatorname{acl}(A)$ of these elements is the algebraic closure of $A$ in $\mathfrak{M}$. The full name of this notion is **algebraic closure in a structure**, since fields have another algebraic closure.
 :::
 
-So $b \in \operatorname{acl}(A)$ if and only if there are a formula $\varphi(x, a)$ over $A$ and a number $k$ such that $\varphi(x, a)$ has exactly $k$ solutions in $\mathfrak{M}$ and $b$ is one of them. For $k = 1$ we get $\operatorname{dcl}(A)$. If two structures are under discussion, we write $\operatorname{dcl}^{\mathfrak{M}}$ and $\operatorname{acl}^{\mathfrak{M}}$.
+So $b \in \operatorname{acl}(A)$ if and only if there are a formula $\varphi(x, a)$ over $A$ and a number $k$ such that $\varphi(x, a)$ has exactly $k$ solutions in $\mathfrak{M}$ and $b$ is one of them. For $k = 1$ we get $\operatorname{dcl}(A)$. To name the structure, we write $\operatorname{dcl}^{\mathfrak{M}}$ and $\operatorname{acl}^{\mathfrak{M}}$.
 
 ::: example ex:mstr-closure-z (The successor function on the integers)
 Let $S(n) = n + 1$ and $\mathfrak{M} = (\mathbb{Z}, S)$. The number $n \geq 0$ is $S(S(\cdots S(0) \cdots))$ with $n$ letters $S$, and $-n$ is the only $x$ with $S(S(\cdots S(x) \cdots)) = 0$. So $\operatorname{dcl}(\{0\}) = \operatorname{acl}(\{0\}) = \mathbb{Z}$. But $\operatorname{acl}(\emptyset) = \emptyset$. Indeed, the shift by 1 is an automorphism, so a set that is definable without parameters is closed under both shifts. Such a set is empty or all of $\mathbb{Z}$, so it is not a finite set with an element.
@@ -24,7 +24,7 @@ In $(\mathbb{C}, +, \cdot)$ the number $i$ is a solution of $x^2 + 1 = 0$, which
 :::
 
 ::: pitfall pit:mstr-finite-acl (Finite structures)
-In a finite structure $\operatorname{acl}(\emptyset) = M$, since $M$ is a finite set that $x = x$ defines. So the algebraic closure is useful only in infinite structures. The definable closure can be small in a finite structure too.
+In a finite structure $\operatorname{acl}(\emptyset) = M$, since $M$ is a finite set that $x = x$ defines. So the algebraic closure is useful only in infinite structures.
 :::
 
 ## The rules
@@ -66,7 +66,7 @@ Rule 3 is called *finite character*. It lets us compute closures with automorphi
 @fig:mstr-closure shows the closure of two points in three structures.
 
 ::: figure fig:mstr-closure {fig=f8-mstr-closure width=0.95}
-The algebraic closure of the two filled points $a$ and $b$. Left: in an infinite set it has no other point. Middle: in a vector space over $\mathbb{F}_3$ it is the plane of the 9 vectors $\lambda a + \mu b$. Right: in $(\mathbb{Z}, S)$ it is the whole chain. In the first two parts the structure has infinitely many more points, and only some of them are drawn.
+The algebraic closure of the two filled points $a$ and $b$. Left: in an infinite set it has no other point. Middle: in a vector space over $\mathbb{F}_3$, for linearly independent $a$ and $b$, it is the plane of the 9 vectors $\lambda a + \mu b$. Right: in $(\mathbb{Z}, S)$ it is the whole chain. The first two structures are infinite, and only some points are drawn.
 :::
 
 ## Larger models

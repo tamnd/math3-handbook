@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:mstr-expansions
 1. No, because a reduct has the same universe. $(\mathbb{Q}, <)$ is a substructure of $(\mathbb{R}, <)$, and this order is the reduct.
-2. All of them. The formula $x = c_a$ defines $\{a\}$.
+2. All subsets with exactly one element. The formula $x = c_a$ defines $\{a\}$.
 3. No. The constant $c$ is new, so by @lem:mstr-new-constants the question is the same as $T \models \forall x \, (x \cdot x = 1)$. This sentence is false in the group with three elements.
 :::
 
@@ -126,7 +126,7 @@ Conversely, suppose $b \notin \operatorname{dcl}(A)$. Since $M$ is finite, only 
 :::
 
 ::: solution exr:mstr-finite-models
-1. Let $\lambda_n$ be a sentence that says that there are at least $n$ elements (@prop:fol-at-least-n), and let $T = \{ \lambda_2 \to \lambda_n : n \geq 2 \}$. The models of $T$ are the sets with one element and the infinite sets. For each infinite $\kappa$ there is one model of size $\kappa$ up to isomorphism. But $\lambda_2$ is true in the infinite models and false in the model with one element. So $T$ is not complete.
+1. Let $\lambda_n$ be the sentence of @prop:fol-at-least-n, which says that there are at least $n$ elements, and let $T = \{ \lambda_2 \to \lambda_n : n \geq 2 \}$. The models of $T$ are the sets with one element and the infinite sets. For each infinite $\kappa$ there is one model of size $\kappa$ up to isomorphism. But $\lambda_2$ is true in the infinite models and false in the model with one element. So $T$ is not complete.
 2. Let $T' = T \cup \{\lambda_n : n \geq 1\}$. The models of $T'$ are the infinite models of $T$. As $T$ has a model of size $\kappa$, $T'$ has a model, and it has no finite models. It is $\kappa$-categorical, because it has the same models of size $\kappa$ as $T$. By @thm:mstr-vaught, $T'$ is complete. Let $\sigma$ be a sentence. Then $T' \models \sigma$ or $T' \models \neg \sigma$. In the first case $T' \cup \{\neg \sigma\}$ has no model. By compactness a finite part of it has none, so there is an $n$ such that $T \cup \{\lambda_1, \dots, \lambda_n, \neg \sigma\}$ has no model. Hence $\sigma$ is true in all models of $T$ with at least $n$ elements. In the second case the same argument shows that $\sigma$ is false in all of them, for some $n$.
 :::
 
@@ -169,9 +169,9 @@ The theory is $\operatorname{DLO}$. By Cantor's theorem it has one countable mod
 
 *$L_S$ is a model of size $\aleph_1$.* The order $W$ is dense and has no endpoints, as in the proof of @prop:mstr-spectra, and so are $W^*$ and $\mathbb{Q}$. In $D_\alpha$ there are points between $w \in W$ and $p_\alpha$, since $W$ has no greatest point, and points between $p_\alpha$ and a point above it, since $W^*$ and $\mathbb{Q}$ have no least point. $D_\alpha$ has no endpoints. So the order $L_S$, which puts the $D_\alpha$ one after the other, is dense and has no endpoints. Its size is $\aleph_1 \cdot \aleph_1 = \aleph_1$.
 
-*Finding the points $p_\alpha$.* Say that a point $p$ is *far from the left* if each countable set of points below $p$ has an upper bound that is also below $p$. Each countable subset of $W$ has an upper bound in $W$: the first coordinates of its points are bounded by some $\beta < \omega_1$ (@ex:crd-omega-one-limit), and $(\beta + 1, 0)$ is an upper bound. So $p_\alpha$ is far from the left. No other point is. If $p = (\beta, q)$ lies in a copy of $W$, the points $(\beta, q - 1/n)$ for $n \geq 1$ have no upper bound below $p$. The same holds for $q - 1/n$ in a copy of $\mathbb{Q}$, and for $(\beta, q + 1/n)$ in a copy of $W^*$, where the order is reversed.
+*Finding the points $p_\alpha$.* Say that a point $p$ is *far from the left* if each countable set of points below $p$ has an upper bound that is also below $p$. Each countable subset of $W$ has an upper bound in $W$: the first coordinates of its points are bounded by some $\beta < \omega_1$ (@ex:crd-omega-one-limit), and $(\beta + 1, 0)$ is an upper bound. The points of the earlier $D_\beta$ lie below $W$. So $p_\alpha$ is far from the left. No other point is. If $p = (\beta, q)$ lies in a copy of $W$, the points $(\beta, q - 1/n)$ for $n \geq 1$ have no upper bound below $p$. The same holds for $q - 1/n$ in a copy of $\mathbb{Q}$, and for $(\beta, q + 1/n)$ in a copy of $W^*$, where the order is reversed.
 
-*Finding $S$.* Say that $p$ is *far from the right* if each countable set of points above $p$ has a lower bound above $p$. If $\alpha \in S$, the points above $p_\alpha$ start with a copy of $W^*$, and $p_\alpha$ is far from the right, by the argument above in the reversed order. If $\alpha \notin S$, the points above $p_\alpha$ start with a copy of $\mathbb{Q}$. The numbers $-1, -2, -3, \dots$ in it have no lower bound above $p_\alpha$. So $p_\alpha$ is not far from the right.
+*Finding $S$.* Say that $p$ is *far from the right* if each countable set of points above $p$ has a lower bound above $p$. If $\alpha \in S$, the points above $p_\alpha$ start with a copy of $W^*$, and the later $D_\beta$ lie above it. By the argument above in the reversed order, $p_\alpha$ is far from the right. If $\alpha \notin S$, the points above $p_\alpha$ start with a copy of $\mathbb{Q}$. The numbers $-1, -2, -3, \dots$ in it have no lower bound above $p_\alpha$. So $p_\alpha$ is not far from the right.
 
 *Different sets give different orders.* Let $h \colon L_S \to L_{S'}$ be an isomorphism. It maps the points that are far from the left onto the points that are far from the left. In both orders these points are $p_0 < p_1 < \cdots$, in the order type $\omega_1$. The only isomorphism of $\omega_1$ onto itself is the identity, so $h$ maps $p_\alpha$ to the point $p_\alpha$ of the other order. An isomorphism keeps the property "far from the right". So $\alpha \in S$ if and only if $\alpha \in S'$, and $S = S'$. There are $2^{\aleph_1}$ sets $S$, so there are at least $2^{\aleph_1}$ models of size $\aleph_1$.
 

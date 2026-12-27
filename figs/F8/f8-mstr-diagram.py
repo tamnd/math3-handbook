@@ -39,7 +39,6 @@ def diagram(c):
     for i in range(3):
         for j in range(3):
             c.label((s * (j + 1.5), -s * (i + 1.5)), str(TABLE[i, j]), pos="center", size="small")
-    c.polygon([(s, -s), (4 * s, -s), (4 * s, -4 * s), (s, -4 * s)], color="none", width=0)
     c.label((0.5 * s, -0.5 * s), "+", pos="center", size="small", color="accent")
     for i in range(3):
         c.label((s * (i + 1.5), -0.5 * s), str(i), pos="center", size="small", color="accent")

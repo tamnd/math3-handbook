@@ -54,7 +54,7 @@ Below $\lvert \mathcal{L} \rvert$ the result can fail. A language with one const
 We may choose $X$, but some elements are in $\mathfrak{N}$ in any case.
 
 ::: example ex:mstr-countable-reals (A countable part of the real field)
-Let $\mathfrak{M} = (\mathbb{R}, +, \cdot, <)$. By @thm:mstr-downward there is a countable $\mathfrak{K} \preccurlyeq \mathfrak{M}$, and we could put $\pi$ or any other countable set into it. We claim that each real algebraic number is in $K$.
+Let $\mathfrak{M} = (\mathbb{R}, +, \cdot, <)$. By @thm:mstr-downward there is a countable $\mathfrak{K} \preccurlyeq \mathfrak{M}$, and we could put $\pi$, or any countable set of real numbers, into it. We claim that each real algebraic number is in $K$.
 
 First, $0$ is the only $x$ with $x + x = x$, and $1$ is the only other $x$ with $x \cdot x = x$. So equations between polynomials with integer coefficients can be written as formulas without parameters: move the terms with negative coefficients to the other side, and write the coefficients as sums of ones. Now let $r$ be a real root of a polynomial $p \neq 0$ with integer coefficients, and let exactly $i$ real roots of $p$ be smaller than $r$. Let $\rho(y)$ be a formula that says: $p(y) = 0$, and there are exactly $i$ different elements $z < y$ with $p(z) = 0$. Then $r$ is the only element of $\mathbb{R}$ with $\mathfrak{M} \models \rho(r)$.
 

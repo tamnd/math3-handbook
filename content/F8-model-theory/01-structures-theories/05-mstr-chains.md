@@ -17,7 +17,7 @@ Let $\mathfrak{M}$ be the union of an elementary chain $(\mathfrak{M}_i)_{i \in 
 2. If $\mathfrak{N}$ is a structure with $\mathfrak{M}_i \preccurlyeq \mathfrak{N}$ for each $i \in I$, then $\mathfrak{M} \preccurlyeq \mathfrak{N}$.
 :::
 
-A natural attempt fixes $i$ and uses induction on the formula. It fails at a quantifier: the witness in $M$ can lie outside $M_i$, and then the hypothesis about $\mathfrak{M}_i$ says nothing. So we do the induction for all members of the chain at the same time.
+A natural attempt fixes $i$ and uses induction on the formula. It fails at a quantifier: the witness in $M$ can lie outside $M_i$, and then the hypothesis about $\mathfrak{M}_i$ says nothing. So the induction treats all members at the same time.
 
 ::: proof
 1. We show by induction on $\varphi(x)$: for all $i \in I$ and all tuples $a$ in $M_i$, $\mathfrak{M}_i \models \varphi(a)$ if and only if $\mathfrak{M} \models \varphi(a)$. For a formula without quantifiers this is @prop:fol-substructure-qf, since $\mathfrak{M}_i \subseteq \mathfrak{M}$. The steps for the connectives follow from the definition of truth. A universal quantifier is written as $\neg \exists \neg$. So let $\varphi(x)$ be $\exists y \, \psi(x, y)$, and suppose that the claim holds for $\psi$, for all members of the chain.
@@ -27,7 +27,7 @@ A natural attempt fixes $i$ and uses induction on the formula. It fails at a qua
 2. Let $a$ be a tuple in $M$, and choose $i$ such that $a$ lies in $M_i$. By part 1 and by the assumption on $\mathfrak{N}$, the formula $\varphi(a)$ has the same truth value in $\mathfrak{M}$, in $\mathfrak{M}_i$ and in $\mathfrak{N}$.
 :::
 
-The proof uses the linear order only to find one member that contains finitely many given elements. So the theorem holds for each family of structures in which two members always lie in a third one, as elementary substructures. @exr:mstr-lean-chain treats this case in Lean.
+The proof uses the linear order only to find one member that contains finitely many given elements. So the theorem holds for each nonempty family of structures in which two members always lie in a third one, as elementary substructures. @exr:mstr-lean-chain treats such a family inside one structure in Lean.
 
 ## Steps that are cut in half
 

@@ -28,7 +28,7 @@ ALT = ("Two horizontal rows of points. The upper row has the even integers from 
 def opening(c):
     top, low = 1.5, 0.0
     c.polygon([(0.18, low - 0.3), (1.82, low - 0.3), (1.82, top + 0.3), (0.18, top + 0.3)], fill=tint("accent", 0.88),
-              color="none", width=0)
+              color=tint("accent", 0.88), width=0)
     for y in (top, low):
         c.segment((LO - 0.7, y), (HI + 0.7, y), color="muted", width=0.7)
     for n in EVEN:

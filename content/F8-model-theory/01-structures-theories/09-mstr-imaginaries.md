@@ -18,7 +18,7 @@ Below: the 8 nonzero pairs over $\mathbb{F}_3$. The pairs of one line have the s
 
 ## A structure with all classes
 
-Let $T$ be a set of $\mathcal{L}$-sentences. Take all $\mathcal{L}$-formulas $\varepsilon(x, y)$ without parameters, with $n$-tuples $x$ and $y$ for some $n \geq 1$, that define an equivalence relation on the $n$-tuples in each model of $T$. Let $\mathcal{E}$ be the set of these formulas. We write $E$ for the relation of $\varepsilon$ and $a/E$ for the class of $a$. For one structure $\mathfrak{M}$, take $T = \operatorname{Th}(\mathfrak{M})$.
+Let $T$ be a set of $\mathcal{L}$-sentences. Take all $\mathcal{L}$-formulas $\varepsilon(x, y)$ without parameters, with $n$-tuples $x$ and $y$ for some $n \geq 1$, that define an equivalence relation on the $n$-tuples in each model of $T$. Let $\mathcal{E}$ be the set of these formulas. We write $E$ for the relation of $\varepsilon$ and $a/E$ for the class of $a$. For one structure $\mathfrak{M}$, take $T = \operatorname{Th}(\mathfrak{M})$. If $\mathfrak{M}$ is a model of $T$, both choices give the same relations $E$ on the tuples of $M$. If $\varepsilon$ defines an equivalence relation in $\mathfrak{M}$ but not in each model of $T$, replace it by the formula "$\varepsilon$ defines an equivalence relation and $\varepsilon(x, y)$, or it does not and $x = y$".
 
 The structures of F2 have one universe. So we put all classes into the same universe and mark each kind with a predicate, which we call a *sort*. Many books use structures with several universes instead.
 
@@ -67,7 +67,7 @@ The proposition has three consequences.
 - *If $T$ is complete, then $T^{\mathrm{eq}}$ is complete.* A sentence $\sigma$ is true in $\mathfrak{K}$ if and only if $\sigma^*$ is true in $\mathfrak{N}$, and $T$ decides $\sigma^*$.
 - *If $\mathfrak{M} \preccurlyeq \mathfrak{N}$, then $a / E \mapsto a / E$ is an elementary embedding of $\mathfrak{M}^{\mathrm{eq}}$ into $\mathfrak{N}^{\mathrm{eq}}$,* since $\varphi^*$ is the same for both.
 
-One class sort is an interpretation (@def:dfn-interpretation, @prop:dfn-interpretation-transfer), and $T^{\mathrm{eq}}$ puts all of them into one theory.
+An interpretation makes the same step from tuples to the classes of one relation $E$ (@def:dfn-interpretation, @prop:dfn-interpretation-transfer). $T^{\mathrm{eq}}$ makes it for all $E$ at the same time.
 
 Definable sets become elements too. Let $\varphi(x, w)$ be an $\mathcal{L}$-formula. The tuples $w$ and $w'$ are equivalent if $\varphi(x, w)$ and $\varphi(x, w')$ define the same set. This relation is in $\mathcal{E}$, and the class of $b$ stands for the set $\varphi(\mathfrak{M}, b)$.
 

@@ -47,11 +47,11 @@ By compactness (@thm:lsk-compactness) the set $\Sigma$ has a model $\mathfrak{N}
 The target must grow in general. The identity on $\mathbb{Q}$ is a partial elementary map from $(\mathbb{R}, <)$ to $(\mathbb{Q}, <)$, because $(\mathbb{Q}, <) \preccurlyeq (\mathbb{R}, <)$. No injective map sends all of $\mathbb{R}$ into $\mathbb{Q}$, so $\mathfrak{N}^*$ has to be larger than $\mathfrak{N} = (\mathbb{Q}, <)$. Chapter 7 finds structures $\mathfrak{N}$ that are rich enough, so that such maps extend without a change of the target.
 
 ::: corollary cor:mstr-common-extension (Common elementary extension)
-Two $\mathcal{L}$-structures $\mathfrak{M}$ and $\mathfrak{N}$ are elementarily equivalent if and only if there is an elementary extension $\mathfrak{N}^*$ of $\mathfrak{N}$ with an elementary embedding of $\mathfrak{M}$ into $\mathfrak{N}^*$. If moreover $\mathfrak{N}$ is finite, then $\mathfrak{M}$ and $\mathfrak{N}$ are isomorphic.
+Two $\mathcal{L}$-structures $\mathfrak{M}$ and $\mathfrak{N}$ are elementarily equivalent if and only if there is an elementary extension $\mathfrak{N}^*$ of $\mathfrak{N}$ with an elementary embedding of $\mathfrak{M}$ into $\mathfrak{N}^*$. If $\mathfrak{M} \equiv \mathfrak{N}$ and $\mathfrak{N}$ is finite, then $\mathfrak{M}$ and $\mathfrak{N}$ are isomorphic.
 :::
 
 ::: proof
-If $\mathfrak{M} \equiv \mathfrak{N}$, the empty map is partial elementary, and @thm:mstr-extend-map with $A = \emptyset$ gives $\mathfrak{N}^*$ and $g$. Conversely, if they exist, then $\mathfrak{M} \equiv \mathfrak{N}^* \equiv \mathfrak{N}$. Now let $\mathfrak{N}$ have exactly $n$ elements. One sentence says this (@prop:fol-at-least-n), and it is also true in $\mathfrak{N}^*$ and in $\mathfrak{M}$. So $N^* = N$, and $g$ is an injective map between two sets with $n$ elements. Hence $g$ is an elementary embedding onto $\mathfrak{N}$, and this is an isomorphism.
+If $\mathfrak{M} \equiv \mathfrak{N}$, the empty map is partial elementary, and @thm:mstr-extend-map with $A = \emptyset$ gives $\mathfrak{N}^*$ and $g$. Conversely, if they exist, then $\mathfrak{M} \equiv \mathfrak{N}^* \equiv \mathfrak{N}$. Now let $\mathfrak{M} \equiv \mathfrak{N}$, and let $\mathfrak{N}$ have exactly $n$ elements. One sentence says this (@prop:fol-at-least-n), and it is also true in $\mathfrak{N}^*$ and in $\mathfrak{M}$. So $N^* = N$, and $g$ is an injective map between two sets with $n$ elements. Hence $g$ is an elementary embedding onto $\mathfrak{N}$, and this is an isomorphism.
 :::
 
 ::: check chk:mstr-partial-maps
