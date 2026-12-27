@@ -1,0 +1,5 @@
+# Labels and alt text of figs/P7/p7-dnkc-brackets.py in Vietnamese.
+'(a)~half-lines': '(a)~các nửa đường thẳng'
+'(b)~shifts of the cosine': '(b)~các phép tịnh tiến của cosin'
+alt:
+  p7-dnkc-brackets: "(a) Một đường cong mảnh hình chuông trên trục ngang có ba vạch đánh dấu. Đoạn giữa vạch thứ hai và vạch thứ ba được vẽ đậm, và một đường thẳng đứng nét đứt đứng trong đoạn đó tại điểm t. (b) Ba đường cosin tịnh tiến nằm trong một dải tô màu uốn theo chúng."
