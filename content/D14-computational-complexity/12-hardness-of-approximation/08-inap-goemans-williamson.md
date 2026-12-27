@@ -66,7 +66,7 @@ The chance that an edge is cut, divided by its contribution to the program, as a
 
 The digits $0.878567$ are cut, not rounded: $\alpha = 0.8785672\dots$
 
-*From the mean to one run.* Let $Z$ be the weight of the cut divided by $\mathrm{maxcut}(G)$. Then $Z \leq 1$ and $\mathrm{E}[Z] \geq \alpha - \varepsilon$. Let $p$ be the probability of $Z \geq \alpha - 2\varepsilon$. We get $\alpha - \varepsilon \leq p + \alpha - 2\varepsilon$, so $p \geq \varepsilon$. Take the best cut of $\lceil s/\varepsilon \rceil$ independent runs. It has at least the part $\alpha - 2\varepsilon$ of the largest weight with a probability of at least $1 - (1 - \varepsilon)^{s/\varepsilon} \geq 1 - e^{-s}$.
+*From the mean to one run.* Let $Z$ be the weight of the cut divided by $\mathrm{maxcut}(G)$. Then $Z \leq 1$ and $\mathbb{E}[Z] \geq \alpha - \varepsilon$. Let $p$ be the probability of $Z \geq \alpha - 2\varepsilon$. We get $\alpha - \varepsilon \leq p + \alpha - 2\varepsilon$, so $p \geq \varepsilon$. Take the best cut of $\lceil s/\varepsilon \rceil$ independent runs. It has at least the part $\alpha - 2\varepsilon$ of the largest weight with a probability of at least $1 - (1 - \varepsilon)^{s/\varepsilon} \geq 1 - e^{-s}$.
 
 ## Five vertices
 
