@@ -1,7 +1,7 @@
 ---
 title: Lược đồ Euler-Maruyama
 source: content/P6-stochastic-calculus/05-strong-solutions/09-ssde-euler.md
-source_hash: "7900ccb3"
+source_hash: "9e83796b"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ for k, w := range dB {
 ```
 :::
 
-Hai kết quả nữa được phát biểu mà không chứng minh. Nếu $b$ và $\sigma$ có các đạo hàm cấp một và cấp hai liên tục và bị chặn, thì lược đồ Milstein có bậc mạnh $1$: vế trái của @eq:ssde-strong-order ứng với nó không lớn hơn $C h^2$ [@milstein1974], [@kloedenplaten1992, Chapter 10]. Với các hệ số trơn và $f$ trơn có các đạo hàm tăng không nhanh hơn đa thức, lược đồ Euler-Maruyama có bậc yếu $1$: $\lvert \mathbb{E} f(X_T) - \mathbb{E} f(X^h_T) \rvert \le C h$ [@kloedenplaten1992, Chapter 14].
+Hai kết quả nữa được phát biểu mà không chứng minh, với $\xi$ có mômen hữu hạn ở mọi bậc. Nếu $b$ và $\sigma$ có các đạo hàm cấp một và cấp hai liên tục và bị chặn, thì lược đồ Milstein có bậc mạnh $1$: vế trái của @eq:ssde-strong-order ứng với nó không lớn hơn $C h^2$ [@milstein1974], [@kloedenplaten1992, Chapter 10]. Với các hệ số trơn và $f$ trơn có các đạo hàm tăng không nhanh hơn đa thức, lược đồ Euler-Maruyama có bậc yếu $1$: $\lvert \mathbb{E} f(X_T) - \mathbb{E} f(X^h_T) \rvert \le C h$ [@kloedenplaten1992, Chapter 14].
 
 ::: example ex:ssde-em-gbm (Sai số mạnh cho chuyển động Brown hình học)
 Lấy @eq:ssde-gbm-equation với $\mu = 0.05$, $\sigma = 0.2$, $S_0 = 100$ và $T = 1$. Hàm `GBMErrors` trong `examples/P6/sde` ước lượng $(\mathbb{E} \lvert S_1 - S^h_1 \rvert^2)^{1/2}$ trên $4000$ quỹ đạo với hạt giống $5$. Với mỗi quỹ đạo, nó lấy các số gia trên lưới có bước $2^{-10}$ và cộng chúng lại trên các bước thô hơn, nên mọi lược đồ của một quỹ đạo đều dùng cùng một chuyển động Brown. `EulerGBMError` tính sai số chính xác của lược đồ Euler-Maruyama từ công thức tích của @exr:ssde-em-gbm-formula.
