@@ -1,7 +1,7 @@
 ---
 title: Hạng của một ánh xạ trơn
 source: content/G4-manifolds/03-submersions-immersions/01-sie-rank.md
-source_hash: "07c7ce62"
+source_hash: "10ec95ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,12 +78,15 @@ Hai đầu của khoảng chạy vào điểm $\beta(0) = (0, 0)$, vì $\beta(t)
 
 Hạng có thể giảm tại một điểm, như tại bốn điểm của mặt xuyến, nhưng nó không thể giảm ở gần một điểm.
 
-::: proposition prop:sie-rank-semicontinuous (Ở gần, hạng chỉ có thể tăng) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:sie-rank-semicontinuous (Ở gần, hạng chỉ có thể tăng)
 Cho $F \colon M \to N$ trơn và $\operatorname{rank}_p F = r$. Khi đó $p$ có một lân cận $U$ sao cho $\operatorname{rank}_q F \ge r$ với mọi $q \in U$. Nói riêng, nếu $F$ là một phép dìm hoặc một phép ngập tại $p$ thì nó cũng vậy trên một lân cận của $p$.
 :::
 
 ::: proof
 Trong các bản đồ tại $p$ và $F(p)$, hạng của $dF_q$ là hạng của ma trận Jacobi $D\hat{F}$ tại $\varphi(q)$. Hạng của một ma trận ít nhất là $r$ khi và chỉ khi có một định thức con cấp $r \times r$ khác không. Tại $p$ có một định thức con như vậy khác không. Nó là một đa thức theo các phần tử của $D\hat{F}$, nên nó là một hàm liên tục của $q$, và nó vẫn khác không trên một lân cận của $p$. Nếu $r = \dim M$ hoặc $r = \dim N$ thì hạng không thể vượt quá $r$, nên nó bằng $r$ trên lân cận này.
+:::
+
+::: lean prop:sie-rank-semicontinuous
 :::
 
 Vậy các điểm mà tại đó $F$ là một phép ngập tạo thành một tập mở, và các điểm mà tại đó $F$ là một phép dìm cũng vậy. Tập các điểm mà hạng nhỏ hơn giá trị lớn nhất của nó là tập đóng. Định lý hạng ở mục sau cần hạng không đổi, và mệnh đề này cung cấp điều đó cho phép dìm và phép ngập.

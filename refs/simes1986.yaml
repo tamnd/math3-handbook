@@ -1,0 +1,12 @@
+key: simes1986
+type: article
+authors: [R. J. Simes]
+title: "An improved Bonferroni procedure for multiple tests of significance"
+journal: Biometrika
+volume: 73
+number: 3
+year: 1986
+pages: 751-754
+doi: 10.1093/biomet/73.3.751
+open: false
+note: "Compares each ordered p-value with its own multiple of the level. For independent tests the chance of an error is equal to the level."

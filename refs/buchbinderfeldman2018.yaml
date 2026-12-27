@@ -1,0 +1,12 @@
+key: buchbinderfeldman2018
+type: article
+authors: [Niv Buchbinder, Moran Feldman]
+title: Deterministic algorithms for submodular maximization problems
+journal: ACM Transactions on Algorithms
+volume: 14
+number: 3
+year: 2018
+pages: 1-20
+doi: 10.1145/3184990
+open: false
+note: Among other results, a deterministic algorithm that reaches one half of the optimum of a nonnegative submodular function without constraints.

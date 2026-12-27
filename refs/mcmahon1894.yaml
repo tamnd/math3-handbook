@@ -1,0 +1,12 @@
+key: mcmahon1894
+type: article
+authors: [James McMahon]
+title: On the Roots of the Bessel and Certain Related Functions
+journal: The Annals of Mathematics
+volume: 9
+number: 1/6
+year: 1894
+pages: 23-30
+doi: 10.2307/1967501
+open: false
+note: Computes the first terms of the expansion of the zero number s of J_n in falling powers of β = π(2n - 1 + 4s)/4 from the asymptotic series and Lagrange's inversion, and the same for the derivative, the second solution and two equations with a parameter. No error bound is given (review JFM 25.0842.02).

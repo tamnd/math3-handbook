@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-mbch-pentagon.py in Vietnamese.
+alt:
+  p5-mbch-pentagon: "Các trục là các tốc độ của hai bên gửi. Một ngũ giác tô màu có các đỉnh (0, 0), (1, 0), (1, 1/2), (1/2, 1) và (0, 1). Các đỉnh (1, 1/2) và (1/2, 1) có chấm, và cạnh nối hai đỉnh này có nhãn R1 + R2 = 1.5. Một đường nét đứt bên trong ngũ giác nối (1, 0) và (0, 1)."

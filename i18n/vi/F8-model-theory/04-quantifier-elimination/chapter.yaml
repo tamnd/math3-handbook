@@ -1,0 +1,9 @@
+title: "Khử lượng từ"
+budget: 35
+concepts: [model-complete-theory, existentially-closed-structure, model-companion, ordered-divisible-abelian-group, primitive-formula]
+figures: [f8-qelm-opening, f8-qelm-three-fields, f8-qelm-test, f8-qelm-robinson, f8-qelm-interval, f8-qelm-divisibility, f8-qelm-periodic, f8-qelm-existential, f8-qelm-cooper]
+sources: [langford1926, presburger1929, tarski1951, robinson1955, eklofsabbagh1971, cooper1972, fischer1974, reddyloveland1978, haase2018, hodges1993, marker2000, marker2002, tentziegler2012, mathlib2026]
+source: content/F8-model-theory/04-quantifier-elimination/chapter.yaml
+source_hash: "06c76a91"
+translator: agent
+reviewed_by: ""

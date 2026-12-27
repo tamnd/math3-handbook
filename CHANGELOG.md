@@ -128,6 +128,8 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - 223 new `::: lean` boxes in N1, in English and Vietnamese: the definitions, statements and algorithms of N1 that math3-lean ties now have their box. One more gets its box with the next pin, because the Lean entry changes there.
 - 95 new `::: lean` boxes in T1, in English and Vietnamese: the definitions, statements and algorithms of T1 that math3-lean ties now have their box. 20 more get their box with the next pin, because the Lean entry changes there.
 - The page "How to use this book" of A4, A5, A6, C4, D2, D3, F2, F6, G2, G3, G4 and P2 no longer says that the book has no boxes with Lean code. It says what the boxes "In Lean" give, in English and Vietnamese.
+- `EDITION` pins math3-lean v0.2.34 (commit `702a094c022595442c6df7fdd23f76e876be8d36`), and `lean/book.json` is the `book.json` of that release.
+- New `::: lean` boxes for the labels that math3-lean ties: 1 in C1, 1 in P2, 4 in T1, 15 in G4, 3 in N3, 4 in G1, in English and as many in Vietnamese.
 - `EDITION` pins math3-agent v0.2.52, the mhb with the checks S015 (a letter that no font of the books has), S016 (a list, a heading, a table or a quote with no blank line before it), S017 (the numbers of an ordered list that do not run on), R012, R013 and the empty caption of a figure (P001). `docs/quality.md` lists the new rules. The CI installs pandoc 3.15, the pandoc of the rebuild (3.12 and 3.15 give the same books).
 - `EDITION` pins math3-lean v0.2.33 (commit `8907d77219d601b48ccf7c73dca3897daea807e3`), and `lean/book.json` is the `book.json` of that release.
 - New `::: lean` boxes for the labels that math3-lean ties: 97 in C3, 14 in G4, in English and as many in Vietnamese.
