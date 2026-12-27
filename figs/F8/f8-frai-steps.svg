@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.39pt" height="65.34pt" viewBox="0 0 357.39 65.34">
 <!-- figure f8-frai-steps from figs/F8/f8-frai-steps.py, function steps; fig:frai-steps -->
-<metadata id="m3-figure">{"name": "f8-frai-steps", "source": "figs/F8/f8-frai-steps.py", "function": "steps", "labels": ["fig:frai-steps"], "sha256": "80e0ed7e9bfe39d02fd79cbd023d0a1adeaafddf27c37b7184baed675570380b", "alt": "Four small graphs in a row, marked D_0, D_1, D_2 and D_3. D_0 is the vertex 0. D_1 adds the vertex 1 joined to 0. D_2 adds the vertex 2 with no edge. D_3 adds the vertex 3 joined to 1 and 2 and not to 0. In each graph the new vertex and its edges are in the accent colour."}</metadata>
+<metadata id="m3-figure">{"name": "f8-frai-steps", "source": "figs/F8/f8-frai-steps.py", "function": "steps", "labels": ["fig:frai-steps"], "sha256": "ac698c42b479228511ad3a5ebda348f8515f6ca389187921577c6203a2840ebb", "alt": "Four small graphs in a row, marked D_0, D_1, D_2 and D_3. D_0 is the vertex 0. D_1 adds the vertex 1 joined to 0. D_2 adds the vertex 2 with no edge. D_3 adds the vertex 3 joined to 1 and 2 and not to 0. In D_1, D_2 and D_3 the new vertex and its edges are in the accent colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -81,7 +81,7 @@ The class of finite forests, with induced subgraphs as substructures, does not h
 :::
 
 ::: proof
-Let $\mathfrak{A}$ have two vertices $a$ and $b$ and no edge. Let $\mathfrak{B}_1$ be the path $a x b$, and $\mathfrak{B}_2$ the path $a y z b$, as in @fig:frai-forest. Suppose that $g_1$ and $g_2$ embed them into a graph $\mathfrak{C}$ and agree on $A$. We write $a$ and $b$ for the images. The vertex $g_1(x)$ is joined to $b$. In $\mathfrak{B}_2$ the vertex $y$ is not joined to $b$, and embeddings keep non-edges, so $g_2(y)$ is not joined to $b$. Hence $g_1(x) \neq g_2(y)$, and in the same way $g_1(x) \neq g_2(z)$. So $a$, $g_1(x)$, $b$, $g_2(z)$, $g_2(y)$ are five different vertices, and each is joined to the next and the last to the first. This is a cycle of length $5$, and $\mathfrak{C}$ is not a forest.
+Let $\mathfrak{A}$ have two vertices $a$ and $b$ and no edge. Let $\mathfrak{B}_1$ be the path $a x b$, and $\mathfrak{B}_2$ the path $a y w b$, as in @fig:frai-forest. Suppose that $g_1$ and $g_2$ embed them into a graph $\mathfrak{C}$ and agree on $A$. We write $a$ and $b$ for the images. The vertex $g_1(x)$ is joined to $b$. In $\mathfrak{B}_2$ the vertex $y$ is not joined to $b$, and embeddings keep non-edges, so $g_2(y)$ is not joined to $b$. Hence $g_1(x) \neq g_2(y)$, and in the same way $g_1(x) \neq g_2(w)$. So $a$, $g_1(x)$, $b$, $g_2(w)$, $g_2(y)$ are five different vertices, and each is joined to the next and the last to the first. This is a cycle of length $5$, and $\mathfrak{C}$ is not a forest.
 :::
 
 ::: figure fig:frai-forest {fig=f8-frai-forest width=0.85}
