@@ -13306,3 +13306,57 @@
     vi: [giả thuyết của Weinstein]
   home: G16/08-contact-manifolds/08-cntc-weinstein
   prerequisites: [reeb-vector-field]
+- id: almost-complex-structure
+  term:
+    en: almost complex structure
+    vi: cấu trúc hầu phức
+  forms:
+    en: [almost complex structures, almost complex manifold, almost complex manifolds]
+    vi: [các cấu trúc hầu phức, đa tạp hầu phức]
+  home: G16/09-holomorphic-curves/02-jhol-compatible
+  prerequisites: [compatible-complex-structure]
+- id: nijenhuis-tensor
+  term:
+    en: Nijenhuis tensor
+    vi: tensor Nijenhuis
+  forms:
+    en: [Nijenhuis tensors, tensor of Nijenhuis]
+    vi: [các tensor Nijenhuis]
+  home: G16/09-holomorphic-curves/03-jhol-integrable
+  prerequisites: [almost-complex-structure, lie-bracket-vector-fields]
+- id: kahler-manifold
+  term:
+    en: Kähler manifold
+    vi: đa tạp Kähler
+  forms:
+    en: [Kähler manifolds, Kähler form, Kähler forms]
+    vi: [các đa tạp Kähler, dạng Kähler]
+  home: G16/09-holomorphic-curves/03-jhol-integrable
+  prerequisites: [almost-complex-structure, symplectic-form]
+- id: pseudoholomorphic-curve
+  term:
+    en: pseudoholomorphic curve
+    vi: đường cong giả chỉnh hình
+  forms:
+    en: [pseudoholomorphic curves, $J$-holomorphic curve, $J$-holomorphic curves]
+    vi: [các đường cong giả chỉnh hình]
+  home: G16/09-holomorphic-curves/04-jhol-equation
+  prerequisites: [almost-complex-structure]
+- id: bubbling
+  term:
+    en: bubbling
+    vi: hiện tượng tạo bong bóng
+  forms:
+    en: [bubbles, bubble]
+    vi: [bong bóng]
+  home: G16/09-holomorphic-curves/07-jhol-bubbling
+  prerequisites: [pseudoholomorphic-curve]
+- id: gromov-compactness-curves
+  term:
+    en: Gromov compactness theorem for holomorphic curves
+    vi: định lý compact Gromov cho đường cong chỉnh hình
+  forms:
+    en: [Gromov's compactness theorem]
+    vi: [định lý compact của Gromov]
+  home: G16/09-holomorphic-curves/07-jhol-bubbling
+  prerequisites: [pseudoholomorphic-curve, bubbling]
