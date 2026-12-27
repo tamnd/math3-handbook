@@ -47,7 +47,7 @@ assert np.allclose(flat(np.array([0.0, 1.0, 0.0])), [1, 0])
 ALT = ("Two spheres. On the left the equator is a black circle, and its hidden half is dashed. A blue curve leaves"
        " it on the front, runs below it on the left part and above it on the right part, and crosses it in the "
        "middle of the front. The two regions between the curves are shaded. On the right a black circle in the "
-       "upper half of the sphere, a blue circle in the lower half with its hidden part dashed, and a dashed "
+       "upper half of the sphere and a blue circle in the lower half, both with the hidden part dashed, and a dashed "
        "horizontal line through the center that sticks out on both sides.")
 
 

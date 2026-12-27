@@ -9,20 +9,20 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | elementary | 8 | 1,546 |
 | middle | 6 | 1,640 |
 | high | 11 | 3,610 |
-| undergraduate | 54 | 22,846 |
-| graduate | 86 | 37,539 |
+| undergraduate | 54 | 22,975 |
+| graduate | 86 | 37,630 |
 | research | 137 | 55,600 |
-| total | 302 | 122,781 |
+| total | 302 | 123,001 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
 | S School | 24 | 6,446 |
 | F Foundations | 25 | 10,289 |
 | A Algebra | 33 | 13,710 |
-| N Analysis | 52 | 22,133 |
+| N Analysis | 52 | 22,223 |
 | G Geometry and topology | 44 | 18,789 |
 | T Number theory | 22 | 9,350 |
-| D Discrete mathematics | 26 | 10,268 |
+| D Discrete mathematics | 26 | 10,269 |
 | P Probability and statistics | 19 | 7,946 |
 | C Computation and applications | 42 | 17,729 |
 | X Frontiers | 15 | 6,250 |
@@ -158,8 +158,8 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [N19](N-analysis.md#n19-microlocal-analysis) | Microlocal Analysis | N11, N13, G4 | 400 |
 | [N20](N-analysis.md#n20-geometric-measure-theory) | Geometric Measure Theory | N11, G4 | 530 |
 | [N22](N-analysis.md#n22-evolution-equations) | Evolution Equations | N11, N13 | 450 |
-| [N23](N-analysis.md#n23-special-functions,-asymptotics-and-approximation) | Special Functions, Asymptotics and Approximation | N4, N8 | 595 |
-| [N24](N-analysis.md#n24-integral-equations) | Integral Equations | N8 | 400 |
+| [N23](N-analysis.md#n23-special-functions,-asymptotics-and-approximation) | Special Functions, Asymptotics and Approximation | N4, N8 | 598 |
+| [N24](N-analysis.md#n24-integral-equations) | Integral Equations | N8 | 487 |
 | [N25](N-analysis.md#n25-differential-and-difference-equations-in-the-complex-domain) | Differential and Difference Equations in the Complex Domain | N23, N24, G5 | 400 |
 | [N26](N-analysis.md#n26-abstract-harmonic-analysis) | Abstract Harmonic Analysis | N14, G12 | 400 |
 | [N27](N-analysis.md#n27-smooth-dynamical-systems) | Smooth Dynamical Systems | N16, G4 | 450 |
@@ -195,7 +195,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [D8](D-discrete.md#d8-additive-combinatorics) | Additive Combinatorics | D7, N8, N16, A3, P5 | 400 |
 | [D9](D-discrete.md#d9-boolean-functions) | Boolean Functions | D4 | 350 |
 | [D13](D-discrete.md#d13-posets,-lattices-and-matroids) | Posets, Lattices and Matroids | D2, D3 | 400 |
-| [D14](D-discrete.md#d14-computational-complexity) | Computational Complexity | F5, D4, D12 | 450 |
+| [D14](D-discrete.md#d14-computational-complexity) | Computational Complexity | F5, D4, D12 | 451 |
 | [D15](D-discrete.md#d15-randomized-algorithms) | Randomized Algorithms | D4, D12, P4 | 400 |
 | [D16](D-discrete.md#d16-pseudorandomness) | Pseudorandomness | D5, D14 | 400 |
 | [P5](P-probability.md#p5-information-theory) | Information Theory | P1, N3 | 475 |

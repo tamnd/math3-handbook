@@ -12,7 +12,7 @@ Einar Hille and Jacob Tamarkin gave bounds for the eigenvalues of smooth kernels
 
 ## Where it goes
 
-Chapter 3 studies the size of the singular values and the eigenvalues of a kernel. It uses the alternative of @sec:fdet-alternative, and so does Chapter 5 for the integral equations of potential theory. Chapter 7 uses the same theorem for equations with a Cauchy kernel.
+Chapter 3 studies the size of the singular values and the eigenvalues of a kernel. Chapter 5 uses the alternative of @sec:fdet-alternative for the integral equations of potential theory. Chapter 7 uses the same theorem for equations with a Cauchy kernel.
 
 The rules of @sec:fdet-trace-class come back in Chapters 10 and 11. There the operator is a product of two Hankel operators or an operator on an interval that grows, and the determinant is a function of a parameter. Chapter 12 returns to @alg:fdet-matrix and finds the speed of its convergence.
 

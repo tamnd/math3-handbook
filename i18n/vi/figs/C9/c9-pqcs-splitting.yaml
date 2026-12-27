@@ -1,0 +1,4 @@
+# The labels of figs/C9/c9-pqcs-splitting.py in Vietnamese.
+'128 factors of degree 2, none splits': '128 nhân tử bậc 2, không nhân tử nào tách được'
+alt:
+  c9-pqcs-splitting: "Một cây nhị phân. Gốc là X mũ 256 cộng 1. Các con của gốc là X mũ 128 trừ 1729 và X mũ 128 cộng 1729. Các con của hai nút này là X mũ 64 trừ và cộng 2580, và X mũ 64 trừ và cộng 3289. Các nét chấm thay cho bốn tầng nữa. Hàng dưới cùng ghi X bình phương trừ và cộng 17, dấu ba chấm, và X bình phương trừ và cộng 17 mũ 127, với một dấu ngoặc nhọn: 128 nhân tử bậc 2, không nhân tử nào tách được. Bên trái là các bậc 256, 128, 64 và 2."

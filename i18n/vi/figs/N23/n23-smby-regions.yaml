@@ -1,0 +1,4 @@
+# The labels of figs/N23/n23-smby-regions.py in Vietnamese.
+'Borel': 'Borel'
+alt:
+  n23-smby-regions: "Hai đường tròn trong mặt phẳng tiếp xúc trong tại điểm 1: một đĩa nhỏ màu đậm có tâm 0 và bán kính 1, và một đĩa lớn màu nhạt có tâm -2 và bán kính 3. Một đường thẳng đứng qua điểm 1 tiếp xúc với cả hai đường tròn. Miền bên trái đường thẳng này được tô rất nhạt."

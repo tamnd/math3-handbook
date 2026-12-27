@@ -28,7 +28,7 @@ for base, s in ((TRI, UP), (HOUSE, ALONG)):
     assert abs(np.linalg.norm(np.cross(n, s))) < 1e-12
 
 
-@figure("s12-cyl-parts", size=(WIDE, 2.0), panels=2, share=False, alt="Two prisms. The first stands upright. Its two ends are equal triangles, the top one is marked B, and a dashed line beside it shows the height h. The second has the shape of a house lying on its side. Its front end, a pentagon, is marked B, and its length is marked h.")
+@figure("s12-cyl-parts", size=(WIDE, 2.0), panels=2, share=False, alt="Two prisms. The first stands upright. Its two ends are equal triangles, the top one is marked B, and its right edge is marked with the height h. The second has the shape of a house; as a prism it lies on its side. Its front end, a pentagon, is marked B, and its length is marked h.")
 def parts(a, b):
     lo, hi = prism(a, TRI, UP)
     a.label(sum(hi) / 3, "B", pos="center")

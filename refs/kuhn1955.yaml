@@ -1,0 +1,12 @@
+key: kuhn1955
+type: article
+authors: [Harold W. Kuhn]
+title: The Hungarian method for the assignment problem
+journal: Naval Research Logistics Quarterly
+volume: 2
+number: 1-2
+year: 1955
+pages: 83-97
+doi: 10.1002/nav.3800020109
+open: false
+note: Turns ideas of Kőnig and Egerváry into a method for the assignment problem and gives it its name.

@@ -17,7 +17,7 @@ assert round(q(1.5) * 1000) == 1414 and round(q(-0.5) * 1000) == 354
 assert abs(q(1.5) - 0.5 * 2 * math.sqrt(2)) < 1e-12
 
 
-@figure("s18-expf-bacteria", size=(FULL, 2.2), aspect="auto", alt="The curve Q of t = 500 times 2 to the t for t from -1 to 4 hours, with the counts in thousands. Dots at the whole hours show 500, 1000, 2000, 4000 and 8000. A marked point at t = 1.5 has the height about 1414, and one at t = -0.5 the height about 354.")
+@figure("s18-expf-bacteria", size=(FULL, 2.2), aspect="auto", alt="The curve Q of t = 500 times 2 to the t for t from -1 to 4 hours on a vertical axis up to 8000. Dots at the whole hours show 500, 1000, 2000, 4000 and 8000. A marked point at t = 1.5 has the height about 1414, and one at t = -0.5 the height about 354.")
 def bacteria(c):
     c.axes(-1.1, 4.3, 0, 8.6, xlabel="t", ylabel="Q", xticks=[-1, 1, 2, 3, 4], yticks=[1, 2, 4, 6, 8],
            yticklabels=["1000", "2000", "4000", "6000", "8000"])

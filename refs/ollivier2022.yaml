@@ -1,0 +1,13 @@
+key: ollivier2022
+type: article
+authors: [François Ollivier]
+title: "Jacobi's bound. Jacobi's results translated in Kőnig's, Egerváry's and Ritt's mathematical languages"
+journal: Applicable Algebra in Engineering, Communication and Computing
+volume: 34
+number: 5
+year: 2023
+pages: 793-885
+doi: 10.1007/s00200-022-00547-6
+arxiv: "2109.03620"
+open: true
+note: Explains the results of Jacobi on the order of a differential system. Jacobi gave an algorithm for the largest sum of one entry from each row and each column, similar to the Hungarian method.

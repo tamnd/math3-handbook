@@ -27,7 +27,7 @@ def rect(c, x0, y0, x1, y1, fill):
     c.rounded_rect(x0, y0, x1, y1, 0.25, fill=fill, color="muted", width=0.5)
 
 
-@figure("s12-irr-odd-square", size=(1.8, 1.8), alt="A square of 7 rows of 7 dots. Four shaded blocks of 3 by 3 dots fill the corners, four lighter strips of 3 dots lie between them, and one coloured dot is in the centre.")
+@figure("s12-irr-odd-square", size=(1.8, 1.8), alt="A square of 7 rows of 7 dots. Four shaded blocks of 3 by 3 dots fill the corners, four darker strips of 3 dots lie between them, and one coloured dot is in the centre.")
 def odd_square(c):
     lo, hi = -0.4, K - 0.6
     for x0 in (lo, K + 1 + lo):

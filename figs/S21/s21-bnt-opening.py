@@ -13,7 +13,7 @@ assert powers[4] == 14641 and powers[5] == 161051
 assert sum(comb(5, k) * 10 ** (5 - k) for k in range(6)) == 161051
 
 
-@figure("s21-bnt-opening", size=(WIDE, 2.2), alt="On the left, rows 0 to 5 of Pascal's triangle: 1; 1 1; 1 2 1; 1 3 3 1; 1 4 6 4 1; 1 5 10 10 5 1. On the right, the powers of 11 from 11 to the power 0 up to 11 to the power 5: 1, 11, 121, 1331, 14641 and 161051. The first five powers repeat the digits of the rows; the last one, in a lighter colour, does not.")
+@figure("s21-bnt-opening", size=(WIDE, 2.2), alt="On the left, rows 0 to 5 of Pascal's triangle: 1; 1 1; 1 2 1; 1 3 3 1; 1 4 6 4 1; 1 5 10 10 5 1. On the right, the powers of 11 from 11 to the power 0 up to 11 to the power 5: 1, 11, 121, 1331, 14641 and 161051. The first five powers repeat the digits of the rows; the last one does not, and row 5 and this number are in colour.")
 def opening(c):
     for n in range(ROWS):
         y = -n * 0.62

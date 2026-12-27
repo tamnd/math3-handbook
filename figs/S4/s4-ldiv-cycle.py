@@ -18,7 +18,7 @@ STEPS = ["divide", "multiply", "subtract", "bring down"]
 assert len(STEPS) == 4
 
 
-@figure("s4-ldiv-cycle", size=(FULL, 1.3), alt="Four boxes in a ring: divide, multiply, subtract, bring down. An arrow goes from bring down back to divide. Another arrow leaves the ring with the words no digit left: stop.")
+@figure("s4-ldiv-cycle", size=(FULL, 1.3), alt="Four boxes in a row with arrows from each to the next: divide, multiply, subtract, bring down. A long arrow under the row goes from bring down back to divide, with the words next digit. Another arrow goes up from bring down to the words no digit left: stop.")
 def cycle(c):
     kid(c)
     w, h, g = 1.25, 0.5, 0.45

@@ -17,7 +17,7 @@ from mhb.figlib import HALF, figure  # noqa: E402
 A, B = "7.35", 3
 
 
-@figure("s6-ddiv-long-735", size=(HALF, 2.4), alt="ddiv-long-735. The long division 7.35 / 3 = 2.45, written in columns: the quotient over the bar, each product and each remainder under the digits.:The long division of 7.35 by 3. The quotient 2.45 is above the bar, with the point above the point of 7.35.")
+@figure("s6-ddiv-long-735", size=(HALF, 2.4), alt="The long division of 7.35 by 3 in columns, with each product and each remainder under the digits. The quotient 2.45 is above the bar, with the point above the point of 7.35.")
 def long_735(c):
     kid(c)
     q = long_division(c, A, B, at=(0.0, 0.0), cw=0.42, rh=0.5)
