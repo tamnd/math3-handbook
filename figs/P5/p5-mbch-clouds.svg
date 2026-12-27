@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.53pt" height="175.51pt" viewBox="0 0 363.53 175.51">
 <!-- figure p5-mbch-clouds from figs/P5/p5-mbch-clouds.py, function clouds; fig:mbch-clouds -->
-<metadata id="m3-figure">{"name": "p5-mbch-clouds", "source": "figs/P5/p5-mbch-clouds.py", "function": "clouds", "labels": ["fig:mbch-clouds"], "sha256": "51aaff4421d58394e239adace45fd726fba2771d294a5fd344ef0b4374a47304", "alt": "Two panels. Left: four circles that do not meet, each with a cross in the centre and six dots around it. A thin line joins one cross to the label u(m2), and another one joins a dot to the label x(m1, m2). Right: one such cloud, larger. One dot is the sent word. A small disk around it holds no other dot and has the label Y. A large disk around it holds the cross and all six dots and has the label Z."}</metadata>
+<metadata id="m3-figure">{"name": "p5-mbch-clouds", "source": "figs/P5/p5-mbch-clouds.py", "function": "clouds", "labels": ["fig:mbch-clouds"], "sha256": "9bf23d7d03fa4aced7028b60308b2a5dd5a0000c2ff7cc60599aacb274f26f58", "alt": "Two panels. Left: four circles that do not meet, each with a cross in the centre and six dots around it. A thin line joins one cross to the label u^n(m2), and another one joins a dot to the label x^n(m1, m2). Right: one such cloud, larger. One dot is the sent word. A small disk around it holds no other dot and has the label Y^n. A large disk around it holds the cross and all six dots and has the label Z^n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -201,7 +201,7 @@ We multiply by 2. This is an equation $\psi - L\psi = 2g$ whose kernel $-2k(y, x
 :::
 
 ::: solution exr:layr-hole
-**Part 1.** The normal of $\Gamma_2$ that points out of the hole is $-n$. So Gauss's lemma for $\Gamma_2$ says that $D\varphi$ is $+1$ in the hole and 0 outside $\Gamma_2$. The limit from $\Omega$ is therefore 0 on $\Gamma_2$ and on $\Gamma_1$. On the other side this limit is $K\varphi - \frac12\varphi$ by the jump relation. So $(K - \frac12)\varphi = 0$.
+**Part 1.** The normal of $\Gamma_2$ that points out of the hole is $-n$. So Gauss's lemma for $\Gamma_2$ says that $D\varphi$ is $+1$ in the hole and 0 outside $\Gamma_2$. The limit from $\Omega$ is therefore 0 on $\Gamma_2$ and on $\Gamma_1$. On the other hand this limit is $K\varphi - \frac12\varphi$ by the jump relation. So $(K - \frac12)\varphi = 0$.
 
 **Part 2.** The kernel $k$ is continuous on $\Gamma \times \Gamma$: for $x$ and $y$ on the same curve by @lem:layr-kernel, and for different curves because $x \ne y$. By @thm:fdet-alternative the two null spaces have the same dimension. It is at least 1 by part 1.
 

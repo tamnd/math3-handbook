@@ -5155,7 +5155,7 @@ Words that need a choice:
 | martingale problem | bài toán martingale |
 | change of measure; density process; Novikov's criterion | phép đổi độ đo; quá trình mật độ; tiêu chuẩn Novikov |
 | Cameron-Martin space; inverse Gaussian distribution | không gian Cameron-Martin; phân phối Gauss nghịch đảo |
-| Brownian filtration; martingale representation theorem | bộ lọc Brown; định lý biểu diễn martingale |
+| Brownian filtration; martingale representation theorem; Itô representation theorem | bộ lọc Brown; định lý biểu diễn martingale; định lý biểu diễn Itô |
 | multiple Wiener-Itô integral; Wiener chaos expansion | tích phân Wiener-Itô bội; khai triển hỗn loạn Wiener. Hỗn loạn is also the chaos of dynamical systems in Section 5.1, and the word Wiener stays next to it |
 | Malliavin derivative; Clark-Ocone formula | đạo hàm Malliavin; công thức Clark-Ocone |
 | local time; occupation times formula | thời gian địa phương; công thức thời gian lưu trú |
@@ -5165,6 +5165,7 @@ Words that need a choice:
 | linear quadratic regulator; optimal stopping | bộ điều chỉnh tuyến tính bậc hai, as in Section 5.1 (N4); dừng tối ưu |
 | option; European call, European put | quyền chọn; quyền chọn mua kiểu châu Âu, quyền chọn bán kiểu châu Âu |
 | strike; maturity; payoff | giá thực hiện; ngày đáo hạn; khoản chi trả |
+| claim (contingent claim, in finance; Chapter 8, and Chapter 11 uses it) | quyền lợi tài chính |
 | portfolio; self-financing strategy; hedge | danh mục đầu tư; chiến lược tự tài trợ; phòng hộ |
 | arbitrage, arbitrage opportunity | kinh doanh chênh lệch giá, cơ hội kinh doanh chênh lệch giá |
 | complete market; equivalent martingale measure; market price of risk | thị trường đầy đủ; độ đo martingale tương đương; giá thị trường của rủi ro |
@@ -5312,6 +5313,10 @@ Words that need a choice:
 | band; water-filling; water level; dry, wet (of a channel) | dải tần; phép rót nước; mực nước; khô, ngập |
 | share of the power; fair signs; decibel | phần công suất; các dấu cân đối; đêxiben |
 | body (in space); entropy power; trapezoidal rule | vật thể; công suất entropy; công thức hình thang |
+| loss (of a quantizer); cell number; fidelity; slope (of a rate distortion function) | phần hao; số hiệu của ô; độ trung thực; độ dốc |
+| generator (of a linear code); excess of a rate; backward channel | từ sinh; phần vượt; kênh ngược |
+| adder (channel); clash (of two bits); relay channel; interference channel | kênh cộng; va chạm; kênh chuyển tiếp; kênh giao thoa |
+| marginal channel (of a broadcast channel); random bin | kênh biên; ngăn ngẫu nhiên |
 
 Terms that the plan homes, by chapter:
 
@@ -5437,6 +5442,10 @@ Words that need a choice:
 | function that gives the rank scores; near maximizer; slope function | hàm tạo điểm số; điểm gần cực đại; hàm hệ số góc |
 | drop (of a statistic from one model to another); null space; divisor | mức giảm; không gian null; số chia |
 | coverage error; equal tails; Cramér's condition | sai số phủ; hai đuôi bằng nhau; điều kiện Cramér |
+| supremum; VC dimension; to shatter | cận trên đúng; số chiều VC, as in P8; tách hoàn toàn |
+| maximal inequality; ends of a bracket; truncation | bất đẳng thức cực đại; hai đầu của ngoặc; phép cắt cụt, as in P3 |
+| shell (of a peeling argument); separated maximum | lớp vỏ; cực đại tách biệt |
+| differentiable tangentially to a subspace | khả vi theo phương tiếp xúc với một không gian con |
 
 Terms that the plan homes, by chapter:
 
@@ -5552,6 +5561,11 @@ Words that need a choice:
 | unipotent map; unipotent part; semisimple part | ánh xạ lũy đơn; phần lũy đơn; phần nửa đơn |
 | antisymmetrizer; exterior square; odd line | toán tử phản đối xứng hóa; bình phương ngoài; đường thẳng lẻ |
 | complex conjugation; complexification; trivial homomorphism | phép liên hợp phức; phức hóa; đồng cấu tầm thường |
+| partition diagram; coloring and pattern (of points) | biểu đồ phân hoạch; cách tô màu và mẫu |
+| strand (of a permutation diagram); to close a strand; closed loop | sợi; khép sợi; vòng khép kín |
+| content (of a box); hook length; Jucys-Murphy element | nội dung của ô; độ dài móc; phần tử Jucys-Murphy |
+| super space; super group; to kill (of a functor) | siêu không gian; siêu nhóm; triệt tiêu |
+| symmetric fusion category; Frobenius condition | phạm trù hợp nhất đối xứng; điều kiện Frobenius |
 
 Terms that the plan homes, by chapter:
 
@@ -5733,6 +5747,10 @@ Words that need a choice:
 | unit disk with a cut; Riemann surface of the logarithm | đĩa đơn vị có vết cắt; mặt Riemann của lôgarit |
 | parabolic cylinder function; tangent function | hàm trụ parabol; hàm tang |
 | contraction; fixed point | phép co; điểm bất động, as in N2 |
+| difference quotient | tỉ sai phân |
+| summation by parts | phép lấy tổng từng phần |
+| complementary modulus | môđun bù |
+| q-form (of an identity) | dạng q |
 
 Terms that the plan homes, by chapter:
 
@@ -5843,6 +5861,8 @@ Words that need a choice:
 | ring, outermost ring; onion peeling | vành, vành ngoài cùng; bóc củ hành |
 | interior problem; hole theorem (support theorem) | bài toán miền trong; định lý về lỗ (định lý về giá) |
 | center of mass; phantom (test object); sharp bound | khối tâm; vật thử (phantom); cận chặt |
+| outgoing solution; parallel curve; bounded rotation; cusp (of a curve) | nghiệm đi ra; đường song song; độ quay bị chặn; điểm lùi |
+| peak (of a kernel); quasiconformal reflection; half axes (of an ellipse) | đỉnh nhọn; phép phản xạ tựa bảo giác; các bán trục |
 
 Terms that the plan homes, by chapter:
 
@@ -6270,6 +6290,11 @@ Words that need a choice:
 | infinitely near (hyperreal numbers) | gần nhau vô hạn |
 | under the continuum hypothesis | dưới giả thuyết continuum |
 | coloured box (in a table) | ô được tô màu |
+| test point (Cooper's algorithm) | điểm thử |
+| gap (between intervals) | khe |
+| half-line | nửa đường thẳng |
+| model completion | bổ sung mô hình |
+| to lie strictly between | nằm hẳn giữa |
 
 Terms that the plan homes, by chapter:
 
@@ -6496,6 +6521,11 @@ Words that need a choice:
 | Herbrand disjunction; interpolant | tuyển Herbrand; công thức nội suy |
 | prenex; prefix | dạng tiền tố; tiền tố |
 | tower of twos; tower of exponentials | tháp gồm các số 2; tháp lũy thừa |
+| limit code; walk (along fundamental sequences) | mã giới hạn; đường đi |
+| move, play (of a game on codes) | nước đi, ván chơi |
+| partner (in the comparison of two trees) | đỉnh tương ứng |
+| descent principle; progressive (of a predicate) | nguyên lý giảm; lũy tiến |
+| computable in the limit; computable well-order | tính được theo giới hạn; thứ tự tốt tính được |
 
 Terms that the plan homes, by chapter:
 

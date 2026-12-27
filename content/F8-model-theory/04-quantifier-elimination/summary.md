@@ -9,7 +9,7 @@ title: Summary
 - Infinite sets, infinite vector spaces and ordered divisible abelian groups eliminate quantifiers (@thm:qelm-examples, @thm:qelm-doag). In the last case the definable subsets of the line are finite unions of points and intervals (@cor:qelm-doag-line).
 - The integers with $+$, $<$, $0$, $1$ and divisibility by each $n$ eliminate quantifiers (@thm:qelm-presburger). So this theory and Presburger arithmetic are complete and decidable (@cor:qelm-presburger-complete, @cor:qelm-pr-complete).
 - Each model of an inductive theory lies in an existentially closed model (@thm:qelm-existentially-closed). The theory has a model companion if and only if the existentially closed models have axioms (@thm:qelm-companion). Groups have no model companion (@thm:qelm-groups).
-- Cooper's algorithm replaces $\exists x$ by finitely many test points (@alg:qelm-cooper). Each algorithm for sums of natural numbers is slow on some sentences (@thm:qelm-fischer-rabin).
+- Cooper's algorithm replaces $\exists x$ by finitely many test points (@alg:qelm-cooper). Each algorithm that decides the sentences about the addition of natural numbers is slow on some of them (@thm:qelm-fischer-rabin).
 
 ## Symbols
 

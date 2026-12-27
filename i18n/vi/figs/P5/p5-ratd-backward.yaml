@@ -1,0 +1,5 @@
+# The labels of figs/P5/p5-ratd-backward.py in Vietnamese.
+'(a)~backward': '(a)~chiều ngược'
+'(b)~forward': '(b)~chiều thuận'
+alt:
+  p5-ratd-backward: "Hai sơ đồ, mỗi sơ đồ có bốn mũi tên. (a) Câu trả lời 0 có xác suất 0.875 và câu trả lời 1 có xác suất 0.125. Các mũi tên thẳng với xác suất 0.9 và các mũi tên chéo với xác suất 0.1 dẫn đến các chữ cái 0 và 1 có xác suất 0.8 và 0.2. (b) Cùng bức tranh đó, từ các chữ cái đến các câu trả lời. Mũi tên từ 0 đến 0 có xác suất 0.9844, từ 0 đến 1 là 0.0156, từ 1 đến 0 là 0.4375 và từ 1 đến 1 là 0.5625."

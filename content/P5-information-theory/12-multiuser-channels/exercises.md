@@ -102,7 +102,7 @@ The strong channel sends 0 to 0 always and 1 to 0 with the chance $e$. The weak 
 :::
 
 ::: exercise exr:mbch-lean-star {level=2 lean=true}
-Prove in Lean that two noisy steps can be joined in any order, and that $a * b$ lies between $\max(a, b)$ and $\frac12$:
+Three noisy steps in a row give the same result whether the first two or the last two are joined first. For $0 \le a, b \le \frac12$ the number $a * b$ lies between $\max(a, b)$ and $\frac12$. Prove both facts in Lean:
 
 ```lean
 import Mathlib.Basic.Real.Basic

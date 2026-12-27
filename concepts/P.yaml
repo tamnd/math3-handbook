@@ -6018,6 +6018,61 @@
     vi: định lý Stroock-Varadhan
   home: P6/06-martingale-problem/06-wsol-uniqueness
   prerequisites: [martingale-problem, kolmogorov-backward-equation]
+# P6 Stochastic Calculus, Chapter 8
+- id: brownian-filtration
+  term:
+    en: Brownian filtration
+    vi: bộ lọc Brown
+  forms:
+    en: [Brownian filtrations]
+    vi: []
+  home: P6/08-martingale-representation/02-mrep-ito-representation
+  prerequisites: [filtration, brownian-motion, usual-conditions]
+- id: ito-representation-theorem
+  term:
+    en: Itô representation theorem
+    vi: định lý biểu diễn Itô
+  home: P6/08-martingale-representation/02-mrep-ito-representation
+  prerequisites: [brownian-filtration, ito-integral, ito-isometry, stochastic-exponential, orthogonal-projection]
+- id: martingale-representation-theorem
+  term:
+    en: martingale representation theorem
+    vi: định lý biểu diễn martingale
+  home: P6/08-martingale-representation/03-mrep-martingales
+  prerequisites: [ito-representation-theorem, continuous-time-martingale, local-martingale]
+- id: multiple-wiener-ito-integral
+  term:
+    en: multiple Wiener-Itô integral
+    vi: tích phân Wiener-Itô bội
+  forms:
+    en: [multiple Wiener-Itô integrals]
+    vi: []
+  home: P6/08-martingale-representation/04-mrep-chaos
+  prerequisites: [brownian-motion, ito-integral, ito-isometry]
+- id: wiener-chaos-expansion
+  term:
+    en: Wiener chaos expansion
+    vi: khai triển hỗn loạn Wiener
+  forms:
+    en: [Wiener chaos expansions]
+    vi: []
+  home: P6/08-martingale-representation/04-mrep-chaos
+  prerequisites: [multiple-wiener-ito-integral, brownian-filtration, hilbert-space, orthogonal-projection]
+- id: malliavin-derivative
+  term:
+    en: Malliavin derivative
+    vi: đạo hàm Malliavin
+  forms:
+    en: [Malliavin derivatives]
+    vi: []
+  home: P6/08-martingale-representation/05-mrep-clark-ocone
+  prerequisites: [brownian-motion]
+- id: clark-ocone-formula
+  term:
+    en: Clark-Ocone formula
+    vi: công thức Clark-Ocone
+  home: P6/08-martingale-representation/05-mrep-clark-ocone
+  prerequisites: [malliavin-derivative, ito-representation-theorem, conditional-expectation, ito-formula]
 # P7 Mathematical Statistics, Chapter 5
 - id: z-estimator
   term:
