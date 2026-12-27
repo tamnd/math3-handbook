@@ -6191,6 +6191,13 @@ Words that need a choice:
 | linear extension of an order; invariant order; torsion-free | mở rộng tuyến tính của một thứ tự; thứ tự bất biến; không xoắn, as in A3 |
 | universal sentence; existential sentence; positive sentence | câu phổ dụng; câu tồn tại; câu dương |
 | interpolant | câu nội suy |
+| internal (set, element) | nội tại, as in F2 and F3 |
+| partner (in a back and forth) | phần tử tương ứng |
+| isomorphism class | lớp đẳng cấu |
+| transfer principle | nguyên lý chuyển |
+| infinitely near (hyperreal numbers) | gần nhau vô hạn |
+| under the continuum hypothesis | dưới giả thuyết continuum |
+| coloured box (in a table) | ô được tô màu |
 
 Terms that the plan homes, by chapter:
 
