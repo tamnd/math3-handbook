@@ -32,11 +32,11 @@ $$ \sum_{k=0}^{n} \frac{(-1)^k (c - a)_k}{(c)_k \, k! \, (n - k)!} = \frac{1}{n!
 Here we used $\frac{n!}{(n - k)!} = (-1)^k (-n)_k$ and then Vandermonde's sum (@cor:hygf-vandermonde) with $b = c - a$.
 :::
 
+For $a = -n$ with an integer $n \ge 0$, $M(a, c, z)$ is a polynomial. For $c = 1$ these are the polynomials of Laguerre, which Chapter 8 studies. @fig:hygf-confluent shows three of them, and one function that is not a polynomial.
+
 ::: figure fig:hygf-confluent {fig=n23-hygf-confluent width=0.8}
 The functions $M(a, 1, x)$ for $a = -1, -2, -3$ and $a = \frac12$. For $a = -n$ the function is a polynomial of degree $n$ with $n$ positive zeros. For $a = \frac12$ it grows like $e^x/\sqrt{\pi x}$.
 :::
-
-If $a = -n$ is an integer $\le 0$, then $M(a, c, z)$ is a polynomial. For $c = 1$ these are the polynomials of Laguerre, which Chapter 8 studies. @fig:hygf-confluent shows three of them, and one function that is not a polynomial.
 
 ## Large arguments
 

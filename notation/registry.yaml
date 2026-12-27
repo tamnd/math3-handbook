@@ -7150,7 +7150,7 @@ symbols:
       - scope: P8/12-generic-chaining
         meaning: 'the mean supremum of a process over a set H, or a functional with the growth condition, as F(H)'
       - scope: N23/07-hypergeometric-functions
-        meaning: 'the function with one changed parameter, as F(a + 1) for F(a + 1, b; c; z)'
+        meaning: 'the hypergeometric function and its continuation to the plane without [1, \infty), as F(a, b; c; z); also this function with one changed parameter, as F(a + 1) for F(a + 1, b; c; z)'
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -13278,6 +13278,8 @@ symbols:
     local:
       - scope: P4/01-kolmogorov-extension
         meaning: a countable set of coordinates on which an event depends
+      - scope: N23/07-hypergeometric-functions
+        meaning: 'the period of small swings of a pendulum'
   - latex: 'U_0'
     meaning: the matrix of the second derivatives of the potential energy at an equilibrium, in the quadratic part U_2(q) = q . U_0 q / 2
     concept: normal-mode
@@ -13676,6 +13678,9 @@ symbols:
     meaning: the root system of rank 2 with twelve roots
     concept: root-system
     volume: A9
+    local:
+      - scope: N23/07-hypergeometric-functions
+        meaning: 'with G_1, the two solutions of the hypergeometric equation with a simple behavior at 1'
   # P4 Stochastic Processes, Chapter 6, symbol tables
   - latex: '\zeta'
     meaning: the explosion time
@@ -14634,6 +14639,9 @@ symbols:
     meaning: the constant of the data error in the bound for stable recovery
     concept: restricted-isometry-constant
     volume: C6
+    local:
+      - scope: N23/07-hypergeometric-functions
+        meaning: 'with C_2, the coefficients of the solutions G_1 and G_2 in F'
   - latex: '\lVert w \rVert_A'
     meaning: the smallest 1-norm of a vector z with Az = w
     volume: C6
@@ -18566,15 +18574,14 @@ symbols:
     meaning: 'the two paths from -\infty to \infty e^{\pm i\pi/3} of the integral for the Airy function Bi'
     volume: N23
   # N23 Special Functions, Asymptotics and Approximation, Chapter 7
-  - latex: 'F(., .; .; .)'
-    meaning: 'the hypergeometric function, the sum of (a)_n (b)_n z^n/((c)_n n!), and its continuation to the plane without [1, \infty), as F(a, b; c; z)'
-    concept: hypergeometric-function
+  - latex: 'G_1'
+    meaning: 'with G_2, the two solutions of the hypergeometric equation with a simple behavior at 1'
     volume: N23
   - latex: '{}_pF_q'
     meaning: 'the generalized hypergeometric series with p parameters above and q parameters below'
     concept: generalized-hypergeometric-series
     volume: N23
-  - latex: '\vartheta_j(.)'
+  - latex: '\vartheta_{.}'
     meaning: 'the theta functions of q for j = 2, 3, 4: the sums of q^{(n + 1/2)^2}, of q^{n^2} and of (-1)^n q^{n^2} over all integers n'
     concept: theta-function
     volume: N23

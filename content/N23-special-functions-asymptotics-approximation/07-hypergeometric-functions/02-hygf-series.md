@@ -17,11 +17,7 @@ $$ u_n = \frac{\Gamma(c)}{\Gamma(a) \Gamma(b)} \cdot \frac{\Gamma(a + n) \, \Gam
 
 The functions of @sec:hygf-opening are
 $$ \begin{aligned} \operatorname{Log}(1 + z) &= z \, F(1, 1; 2; -z) , & \arcsin z &= z \, F \big( \tfrac12, \tfrac12; \tfrac32; z^2 \big) , \\ (1 - z)^{-a} &= F(a, b; b; z) , & K(k) &= \tfrac\pi2 \, F \big( \tfrac12, \tfrac12; 1; k^2 \big) . \end{aligned} $$ {#eq:hygf-members}
-@fig:hygf-members shows these and two more on the interval $(-1, 1)$.
-
-::: figure fig:hygf-members {fig=n23-hygf-members width=1}
-Six functions $F(a, b; c; x)$ for $-1 < x < 1$. Left: the parameters $(1, b; b)$, $(1, 1; 2)$ and $(\frac12, \frac12; 1)$. These functions tend to infinity at 1, the first like a power and the other two like a logarithm. Right: $(\frac12, \frac12; \frac32)$, $(-\frac12, b; b)$ and the polynomial $(-2, 3; 1)$. They have a limit at 1.
-:::
+These functions, with $a = 1$ and $a = -\frac12$ for the powers, and one polynomial are the six curves of @fig:hygf-members.
 
 ::: example ex:hygf-arcsin (A value of the inverse sine)
 From @eq:hygf-members with $z = \frac12$ we get $F(\frac12, \frac12; \frac32; \frac14) = 2 \arcsin \frac12 = \frac\pi3$. The series is

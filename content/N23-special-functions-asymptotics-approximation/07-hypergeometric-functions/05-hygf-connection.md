@@ -99,6 +99,7 @@ and this series converges.
 
 For $a = b = \frac12$ we have $\frac{\Gamma(1)}{\Gamma(1/2)^2} = \frac1\pi$ and $\psi(\frac12) = -\gamma - 2 \ln 2$. With $x = k^2$ and $k' = \sqrt{1 - k^2}$ the terms $n = 0$ and $n = 1$ give
 $$ K(k) = \ln \frac{4}{k'} + \frac{k'^2}{4} \Big( \ln \frac{4}{k'} - 1 \Big) + O \big( k'^4 |\ln k'| \big) \qquad (k \to 1^-) . $$ {#eq:hygf-k-logarithm}
+@fig:hygf-logarithm compares $K$ with the first term.
 
 ::: figure fig:hygf-logarithm {fig=n23-hygf-logarithm width=0.85}
 The function $K(k)$ (thick), the first term $\ln \frac{4}{k'}$, and the sum of six terms of the series @eq:hygf-k-series. The scale on the horizontal axis is $-\log_{10}(1 - k)$, so $k$ goes from $0.5$ to $0.99999$. In this scale $K$ is almost a line for $k$ near 1.

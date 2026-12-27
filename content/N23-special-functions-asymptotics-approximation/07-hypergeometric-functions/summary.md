@@ -19,7 +19,7 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $K(k)$ | the complete elliptic integral of the first kind with the modulus $k$ | @sec:hygf-opening |
-| $T_0$, $\theta_0$ | the period of small swings, and the amplitude | @sec:hygf-opening |
+| $T_0$ | the period of small swings of a pendulum | @sec:hygf-opening |
 | $F(a, b; c; z)$ | the hypergeometric function and its continuation to $\mathbb{C} \setminus [1, \infty)$ | @sec:hygf-series |
 | $u_n$ | the coefficient of $z^n$ in a hypergeometric series | @sec:hygf-series |
 | $\theta$ | the operator $z \frac{d}{dz}$ | @sec:hygf-ode |
@@ -32,5 +32,6 @@ title: Summary
 | $\vartheta_2$, $\vartheta_3$, $\vartheta_4$ | the theta functions of $q$ | @sec:hygf-quadratic |
 | $M(a, c, z)$ | Kummer's confluent function, with three arguments | @sec:hygf-confluent |
 | $U(a, c, z)$ | Tricomi's confluent function | @sec:hygf-confluent |
-| $\Phi(s)$, $L$ | the integrand of Barnes, and a path that separates its poles | @sec:hygf-barnes |
+| $\Phi(s)$ | the product of gamma functions and a power under the integral of Barnes | @sec:hygf-barnes |
+| $L$ | a path from $-i\infty$ to $i\infty$ that separates the poles of $\Phi$ | @sec:hygf-barnes |
 | ${}_pF_q$ | the generalized hypergeometric series | @sec:hygf-saalschutz |

@@ -2,7 +2,11 @@
 title: "Hypergeometric functions"
 ---
 
-Take the series of $\ln(1 + x)$, of $\arcsin x$, of $(1 - x)^{-a}$ and of the period of a pendulum. In each of them the quotient of two neighboring terms is a rational function of $n$. For the first three functions we know closed forms, and for the pendulum there is none. One series with three parameters contains all four, and @fig:hygf-members shows them. This is the hypergeometric function $F(a, b; c; z)$, the subject of this chapter.
+Take the series of $\ln(1 + x)$, of $\arcsin x$, of $(1 - x)^{-a}$ and of the period of a pendulum. In each of them the quotient of two neighboring terms is a rational function of $n$. For the first three functions we know closed forms, and for the pendulum there is none. One series with three parameters contains all four. This is the hypergeometric function $F(a, b; c; z)$, the subject of this chapter, and @fig:hygf-members shows six cases.
+
+::: figure fig:hygf-members {fig=n23-hygf-members width=1}
+Six functions $F(a, b; c; x)$ for $-1 < x < 1$. Left: the parameters $(1, b; b)$, $(1, 1; 2)$ and $(\frac12, \frac12; 1)$. These functions tend to infinity at 1, the first like a power and the other two like a logarithm. Right: $(\frac12, \frac12; \frac32)$, $(-\frac12, b; b)$ and the polynomial $(-2, 3; 1)$. They have a limit at 1.
+:::
 
 What do we gain from the general function? Its series converges only for $|z| < 1$, and its coefficients are elementary. Everything else about it needs a second description. We use three of them: an integral over $[0, 1]$, a differential equation with the singular points $0$, $1$ and $\infty$, and an integral of gamma functions along a vertical line. The first one gives the function on the whole plane with a cut, and its value at 1. The second one connects the behavior at 0 with the behavior at 1 and at infinity. The third one shows that the expansions at 0 and at infinity are two sides of one integral.
 

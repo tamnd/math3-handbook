@@ -2,7 +2,7 @@
 title: "Link: a q-form of Vandermonde's sum"
 ---
 
-## A q-form of Vandermonde's sum {#sec:hygf-link-q-vandermonde link=D2}
+## A q-form of Vandermonde's sum {#sec:hygf-link-subspaces link=D2}
 
 Vandermonde's sum with integers $m, n, k \ge 0$ is the well-known identity
 $$ \binom{m + n}{k} = \sum_{j=0}^{k} \binom mj \binom{n}{k - j} . $$ {#eq:hygf-binomial-vandermonde}
