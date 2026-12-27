@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/D3-graph-theory/02-general-matchings/notes.md
-source_hash: "e9255cf8"
+source_hash: "e1f5d4a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ I. Anderson đưa ra chứng minh định lý Tutte bằng định lý Hall năm
 
 ## Đi tiếp từ đây
 
-Chương 3 dùng định lý Tutte cho các $f$-nhân tử và các đồ thị chính quy. Chương 10 quay lại ma trận Tutte của @exr:gmat-tutte-matrix. D12 Thuật toán phân tích thời gian của thuật toán bông hoa và các thuật toán nhanh hơn. C7 Tối ưu tổ hợp trình bày cặp ghép có trọng số và đa diện cặp ghép, nơi các bông hoa xuất hiện dưới dạng các bất đẳng thức.
+Chương 3 dùng định lý Tutte cho các $f$-nhân tử và các đồ thị chính quy. Chương 10 quay lại ma trận Tutte của @exr:gmat-tutte-matrix. D12 Thuật toán, Chương 9 tìm các cặp ghép trong đồ thị hai phía nhờ các luồng trong mạng. C7 Tối ưu tổ hợp trình bày cặp ghép có trọng số và đa diện cặp ghép, nơi các bông hoa xuất hiện dưới dạng các bất đẳng thức.
 
 ## Sách khác
 

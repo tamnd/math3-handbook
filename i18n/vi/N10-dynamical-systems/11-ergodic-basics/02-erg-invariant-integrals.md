@@ -1,7 +1,7 @@
 ---
 title: Tích phân bất biến
 source: content/N10-dynamical-systems/11-ergodic-basics/02-erg-invariant-integrals.md
-source_hash: "da098072"
+source_hash: "06202fba"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,7 @@ Trong @fig:erg-two-integrals, quỹ đạo của $0.45$ cho $A_n \varphi(0.45) \
 
 ::: definition def:erg-invariant-integral (Tích phân bất biến)
 Một **tích phân bất biến** của $f$ là một ánh xạ tuyến tính $J \colon C(X) \to \mathbb{R}$ sao cho
+
 1. $J(\varphi) \ge 0$ mỗi khi $\varphi \ge 0$, và $J(1) = 1$;
 2. $J(\varphi \circ f) = J(\varphi)$ với mọi $\varphi \in C(X)$.
 :::

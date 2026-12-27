@@ -1,12 +1,12 @@
 ---
 title: Đối ngẫu của $L^p$ với $1 < p < \infty$
 source: content/N7-functional-analysis/06-lp-duals-reflexivity/02-refl-lp-dual.md
-source_hash: "86496214"
+source_hash: "2628646a"
 translator: agent
 reviewed_by: ""
 ---
 
-N3 đã chứng minh rằng $L^1[a, b]$ đầy đủ (@thm:leb-l1-complete), và N6 mở rộng điều này cho các không gian $L^p(\mu)$. Mục này tìm các đối ngẫu của chúng. N6 đã làm một trường hợp trong @exr:lsp-riesz-dual: với $1 < p \le 2$ trên $[0, 1]$, các phiếm hàm đến từ $L^2$ qua định lý Riesz-Fréchet, như trong bài báo năm 1910 của Riesz [@riesz1910]. Ở đây ta dùng định lý Radon-Nikodym, cho mọi $p$ và mọi độ đo.
+N3 đã phát biểu rằng $L^1[a, b]$ đầy đủ (@thm:leb-l1-complete), và N6 đã chứng minh điều này cho mọi không gian $L^p(\mu)$. Mục này tìm các đối ngẫu của chúng. N6 đã làm một trường hợp trong @exr:lsp-riesz-dual: với $1 < p \le 2$ trên $[0, 1]$, các phiếm hàm đến từ $L^2$ qua định lý Riesz-Fréchet, như trong bài báo năm 1910 của Riesz [@riesz1910]. Ở đây ta dùng định lý Radon-Nikodym, cho mọi $p$ và mọi độ đo.
 
 ::: theorem thm:refl-lp-dual (Đối ngẫu của $L^p$)
 Cho $\mu$ là một độ đo, và cho $1 < p < \infty$. Với mỗi $\varphi \in L^p(\mu)^*$ có đúng một $g \in L^q(\mu)$ với $\varphi = \varphi_g$, và $\lVert g \rVert_q = \lVert \varphi \rVert$. Vậy $g \mapsto \varphi_g$ là một đẳng cấu đẳng cự từ $L^q(\mu)$ lên $L^p(\mu)^*$.

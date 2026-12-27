@@ -174,6 +174,9 @@ theorem kappa_inf_H₂ :
 ```
 :::
 
+::: lean exr:cond-lean-hilbert
+:::
+
 ## Talk about it
 
 - A colleague says: "My matrix has determinant $10^{-20}$, so it is nearly singular." Discuss with $A = 10^{-1} I$ of order 20, @thm:cond-gastinel-kahan and @eq:cond-kappa.

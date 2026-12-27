@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/T8-diophantine-approximation/99-back/02-t8-where-next.md
-source_hash: "a13f30f8"
+source_hash: "3dea8c45"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Mục 11.3 tìm xem hầu mọi số được các phân số xấp xỉ tốt �
 
 ## T4 Đường cong eliptic
 
-Mục 10.9 chứng minh rằng một số đường cong $y^2 = f(x)$ có hữu hạn điểm nguyên. Nếu $f$ có bậc 3 và không có nghiệm kép, thì các điểm hữu tỉ cùng một điểm ở vô cực tạo thành một nhóm. T4 chứng minh rằng nhóm này có hữu hạn phần tử sinh, và chứng minh đó dùng một độ cao như cuốn sách này. Nó cần T1, A5 và N5, và không cần cuốn sách này.
+Mục 10.9 chứng minh rằng một số đường cong $y^2 = f(x)$ có hữu hạn điểm nguyên. Nếu $f$ có bậc 3 và không có nghiệm kép, thì các điểm hữu tỉ cùng một điểm ở vô cực tạo thành một nhóm. Nhóm này có hữu hạn phần tử sinh. T4 chứng minh đầy đủ điều này khi đường cong có một điểm hữu tỉ cấp 2, và trích dẫn một bước cho các đường cong còn lại. Chứng minh dùng một độ cao như cuốn sách này. Nó cần T1, A5 và N5, và không cần cuốn sách này.
 
 ## T13 Điểm hữu tỉ
 

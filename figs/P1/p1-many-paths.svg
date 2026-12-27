@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.52pt" height="157.97pt" viewBox="0 0 373.52 157.97">
 <!-- figure p1-many-paths from figs/P1/p1-many-paths.py, function many_paths; fig:lln-many-paths -->
-<metadata id="m3-figure">{"name": "p1-many-paths", "source": "figs/P1/p1-many-paths.py", "function": "many_paths", "labels": ["fig:lln-many-paths"], "sha256": "a455270814cbc9e8d4772239e29c35a84f221fa480b9e484ee1cd86094040afa", "alt": "Forty thin curves against n from 0 to 2000, with values between 0.2 and 0.8. They start spread out and come together near one half as n grows. Two grey curves, one above and one below one half, form a funnel that narrows like one over the square root of n, and nearly all paths stay inside it."}</metadata>
+<metadata id="m3-figure">{"name": "p1-many-paths", "source": "figs/P1/p1-many-paths.py", "function": "many_paths", "labels": ["fig:lln-many-paths"], "sha256": "f8f0b5d04c1b83d6cf6438742ac8d17161ae7cdc7479ca88ddb1772d445b8669", "alt": "Forty thin curves against n from 0 to 2000, with values between 0.3 and 0.7. They start spread out and come together near one half as n grows. Two grey curves, one above and one below one half, form a funnel that narrows like one over the square root of n, and nearly all paths stay inside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

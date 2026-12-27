@@ -1,0 +1,11 @@
+key: openai2026au
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "Exact quantum factoring over a fixed finite gate set"
+series: "Preprint of September 25, 2026"
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Exact-quantum-factoring-over-a-fixed-finite-gate-set-September-25-2026/main.pdf
+open: true
+note: Claims a uniform family of quantum circuits of polynomial size over a fixed finite set of gates that factors every integer with probability one. Not refereed.

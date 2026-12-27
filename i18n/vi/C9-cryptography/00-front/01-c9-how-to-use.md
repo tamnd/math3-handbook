@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/C9-cryptography/00-front/01-c9-how-to-use.md
-source_hash: "286a3ded"
+source_hash: "39a4db4c"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Khi học xong cuốn sách, bạn có thể:
 - nói một hàm một chiều là gì, chứng minh định lý Goldreich-Levin, và dựng các bộ sinh, các hàm và các hoán vị mà không kẻ tấn công hiệu quả nào phân biệt được với các đối tượng ngẫu nhiên;
 - chứng minh rằng chế độ bộ đếm an toàn trước tấn công bản rõ chọn trước, giải thích từng bước của AES, và phá một sơ đồ có trả lời về lỗi độn;
 - dựng các mã xác thực thông điệp từ các hàm và từ các đa thức, chứng minh định lý Merkle-Damgård, và kết hợp mã hóa với xác thực;
-- liệt kê những cách mà RSA thô thất bại, chứng minh định lý Wiener, và chứng minh rằng một dạng có độn hoặc có băm là an toàn trong mô hình tiên tri ngẫu nhiên;
+- liệt kê những cách mà RSA sách giáo khoa thất bại, chứng minh định lý Wiener, và chứng minh rằng một dạng có độn hoặc có băm là an toàn trong mô hình tiên tri ngẫu nhiên;
 - so sánh ba bài toán Diffie-Hellman, chứng minh rằng ElGamal an toàn dưới giả thiết của bài toán quyết định, và chứng minh cận dưới cho các thuật toán tổng quát;
 - chọn một đường cong eliptic an toàn, phá một đường cong dị thường và một đường cong có bậc nhúng nhỏ, và dựng từ một cặp ghép một phép mã hóa dùng tên làm khóa;
 - định nghĩa chữ ký số, chứng minh sự an toàn của chữ ký Lamport, chữ ký băm toàn miền và chữ ký Schnorr, và giải thích cuộc trao đổi mở đầu một kết nối web;
@@ -57,7 +57,7 @@ Mỗi chương có cùng các phần.
 6. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, với đáp án ở cuối chương.
 7. Ghi chú: lịch sử của các ý tưởng, chúng đi đến đâu trong toán học sau này, và các sách khác.
 8. Một bản tóm tắt.
-9. Mười tám bài tập trên một thang bốn bậc, và hai mươi bài trong Chương 10. Một sao (★) là một áp dụng trực tiếp của một mục. Hai sao (★★) cần một lựa chọn phương pháp hoặc hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo nghiên cứu. Một bài tập yêu cầu bạn tính toán bằng chương trình của chương, và một bài yêu cầu bạn viết một chứng minh bằng Lean. Mọi bài tập đều có lời giải hoặc gợi ý.
+9. Mười tám bài tập trên một thang bốn bậc, và hai mươi bài trong Chương 5 cũng như trong Chương 10. Một sao (★) là một áp dụng trực tiếp của một mục. Hai sao (★★) cần một lựa chọn phương pháp hoặc hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo nghiên cứu. Một bài tập yêu cầu bạn tính toán bằng chương trình của chương, và một bài yêu cầu bạn viết một chứng minh bằng Lean. Mọi bài tập đều có lời giải hoặc gợi ý.
 
 Một vài định lý được phát biểu mà không có chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Định lý Coppersmith về các nghiệm nhỏ trong Chương 5, định lý Minkowski và bước lượng tử của định lý Regev trong Chương 10 nằm trong số đó. Cuốn sách đánh dấu mỗi định lý như vậy và nói có thể tìm chứng minh của nó ở đâu.
 
@@ -72,7 +72,7 @@ Cuốn sách giữ bốn quy tắc.
 - Cùng một nhóm hệ nhỏ đi suốt cuốn sách, và một chương có dùng hệ nào thì gặp hệ đó trước khi gặp một định lý. Có năm hệ như vậy. Hai hệ đầu là một khóa RSA với môđun 1032247 và một nhóm có cấp 1019 modulo 2039. Các hệ còn lại là ba đường cong eliptic trên trường có 1019 phần tử, một dàn trong mặt phẳng, và một trường hợp nhỏ của sơ đồ Regev. @sec:c9-recall mô tả từng hệ.
 - Một cuộc tấn công hoặc một phép tính đến trước mỗi định nghĩa. Trước một định nghĩa về sự an toàn, bạn thấy một sơ đồ không đạt định nghĩa đó, và sau một định lý là một phép kiểm tra trên một trong các hệ nhỏ.
 - Mọi con số in trong sách đều được một chương trình Go tính lại, nên bạn cũng có thể tính lại nó.
-- Mỗi chương có 9 hoặc 10 hình, mỗi hình được một chương trình trong thư mục `figs/C9` vẽ ra. Một chương trình vẽ hình cho thấy một sự kiện tính được thì kiểm tra sự kiện đó, chẳng hạn một số điểm, một xác suất hay một kích thước.
+- Mỗi chương có từ 8 đến 10 hình, mỗi hình được một chương trình trong thư mục `figs/C9` vẽ ra. Một chương trình vẽ hình cho thấy một sự kiện tính được thì kiểm tra sự kiện đó, chẳng hạn một số điểm, một xác suất hay một kích thước.
 
 Bạn có thể kiểm tra một số con số của cuốn sách ngay bây giờ. Khóa RSA với $N = 1019 \cdot 1013 = 1032247$ và $e = 3$ đưa 2024 đến $2024^3 \bmod N = 461920$. Hai xâu chữ số 69235 và 95303 có các giá trị SHA-256 bắt đầu bằng cùng 32 bit. Đường cong $y^2 = x^3 + 5x + 33$ trên trường có 1019 phần tử có đúng 1019 điểm, và Chương 7 chỉ ra vì sao điều này là một thảm họa. Dàn gồm mọi tổ hợp nguyên của $(23, 14)$ và $(37, 23)$ chứa vectơ $(1, 3)$, và nó không có vectơ khác không nào ngắn hơn.
 
@@ -84,13 +84,13 @@ Tham số an toàn là $\lambda$, và một thuật toán hiệu quả chạy tr
 
 Một sơ đồ mã hóa là một bộ ba $(\mathrm{Gen}, \mathrm{Enc}, \mathrm{Dec})$. Một cơ chế đóng gói khóa là $(\mathrm{Gen}, \mathrm{Encaps}, \mathrm{Decaps})$, một mã xác thực là $(\mathrm{Gen}, \mathrm{Mac}, \mathrm{Vrfy})$, và một sơ đồ chữ ký là $(\mathrm{Gen}, \mathrm{Sign}, \mathrm{Vrfy})$. Khóa bí mật là $sk$ và khóa công khai là $pk$. $H$ là một hàm băm hoặc một tiên tri ngẫu nhiên.
 
-Trong Chương 5, $N = pq$ là một môđun RSA. Trong các Chương 6, 8 và 9, $G$ là một nhóm có cấp nguyên tố $q$ với phần tử sinh $g$, viết theo lối nhân. Nhóm các điểm của một đường cong được viết theo lối cộng, như trong T4. Trong các Chương 10 và 11, $q$ là môđun, $n$ là số chiều, và các vectơ được in đậm. Các hàng của một ma trận cơ sở là các vectơ cơ sở. Một phân phối Gauss rời rạc có độ rộng $s$ có các trọng số $e^{-\pi \|\mathbf{x}\|^2/s^2}$. Ở đây $\|\mathbf{x}\|$ là độ dài của vectơ $\mathbf{x}$, còn $\|$ giữa hai từ thì nối chúng. Với $s \ge 2$, độ lệch chuẩn trên $\mathbb{Z}$ gần với $s/\sqrt{2\pi}$. Lôgarit $\log_2$ được viết kèm cơ số, và $\log$ không kèm cơ số là lôgarit tự nhiên. Một tham chiếu như “T4, Định lý 6.9” chỉ đến một kết quả của T4.
+Trong Chương 5, $N = pq$ là một môđun RSA. Trong các Chương 6, 8 và 9, $\mathbb{G}$ là một nhóm có cấp nguyên tố $q$ với phần tử sinh $g$, viết theo lối nhân. Nhóm các điểm của một đường cong được viết theo lối cộng, như trong T4. Trong các Chương 10 và 11, $q$ là môđun và các vectơ là vectơ hàng. Chữ $n$ là số chiều trong Chương 10, và là bậc của $X^n + 1$ trong Chương 11. Các hàng của một ma trận cơ sở là các vectơ cơ sở. Một phân phối Gauss rời rạc có độ rộng $s$ có các trọng số $e^{-\pi \|x\|^2/s^2}$. Ở đây $\|x\|$ là độ dài của vectơ $x$, còn $\|$ giữa hai từ thì nối chúng. Với $s \ge 2$, độ lệch chuẩn trên $\mathbb{Z}$ gần với $s/\sqrt{2\pi}$. Lôgarit $\log_2$ được viết kèm cơ số, và $\log$ không kèm cơ số là lôgarit tự nhiên. Một tham chiếu như “T4, Định lý 6.9” chỉ đến một kết quả của T4.
 
 ## Bốn phần
 
 Phần I, các Chương 1 đến 4, nói về khóa bí mật. Chương 1 định nghĩa sự an toàn bằng các trò chơi, chứng minh định lý Shannon về đệm dùng một lần, và giới thiệu các chứng minh bằng quy dẫn. Chương 2 bắt đầu từ các hàm một chiều và dựng các bộ sinh, các hàm và các hoán vị giả ngẫu nhiên, cho đến định lý Luby-Rackoff. Chương 3 mã hóa nhiều thông điệp bằng một khóa, giải thích AES và các chế độ của nó, và trình bày các cuộc tấn công đầu tiên vào các giao thức có thật. Chương 4 xét các mã xác thực, hàm băm, cây Merkle và mô hình tiên tri ngẫu nhiên, và ghép mã hóa với xác thực.
 
-Phần II, các Chương 5 đến 7, nói về khóa công khai. Chương 5 định nghĩa mã hóa khóa công khai, chỉ ra RSA thô thất bại thế nào, và chứng minh sự an toàn của các dạng có độn và có băm. Chương 6 xét các bài toán Diffie-Hellman, phép mã hóa ElGamal và phép mã hóa Cramer-Shoup, và cận dưới cho các thuật toán tổng quát. Chương 7 chọn các đường cong eliptic, tấn công các đường cong yếu, và dùng cặp ghép để biến một cái tên thành một khóa công khai.
+Phần II, các Chương 5 đến 7, nói về khóa công khai. Chương 5 định nghĩa mã hóa khóa công khai, chỉ ra RSA sách giáo khoa thất bại thế nào, và chứng minh sự an toàn của các dạng có độn và có băm. Chương 6 xét các bài toán Diffie-Hellman, phép mã hóa ElGamal và phép mã hóa Cramer-Shoup, và cận dưới cho các thuật toán tổng quát. Chương 7 chọn các đường cong eliptic, tấn công các đường cong yếu, và dùng cặp ghép để biến một cái tên thành một khóa công khai.
 
 Phần III, các Chương 8 và 9, nói về chữ ký và chứng minh. Chương 8 dựng chữ ký từ hàm một chiều, từ RSA và từ lôgarit rời rạc, và giải thích các chứng chỉ. Chương 9 định nghĩa chứng minh không tiết lộ tri thức bằng một bộ mô phỏng, chứng minh rằng bài toán tô 3 màu có một chứng minh như vậy, và biến các cuộc đối thoại thành các chứng minh ngắn không cần đối thoại.
 

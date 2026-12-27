@@ -22,7 +22,8 @@ assert f(-1) == 2 and f(1) == -2 and s(-1) == 0 and s(1) == 0 and s(0) == -3
 ALT = ("Two panels, one above the other, with the same x-axis from -2 to 2. Above: the cubic y = x cubed minus 3x, "
        "rising to a peak at (-1, 2), falling to a valley at (1, -2), and rising again, with short level tangents at "
        "the peak and the valley. Below: the parabola y = 3x squared minus 3, positive outside -1 and 1, negative "
-       "between them, with its lowest point -3 at 0. Dashed upright lines at x = -1 and x = 1 join the panels.")
+       "between them, with its lowest point -3 at 0. In the upper panel, dotted upright segments at x = -1 and x = 1 "
+       "join the x-axis to the peak and the valley.")
 
 
 @figure("s24-sec-slope-function", size=(WIDE, 3.5), panels=2, cols=1, aspect="auto", alt=ALT)

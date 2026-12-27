@@ -1,6 +1,7 @@
 key: rand1955
 type: book
 authors: [RAND Corporation]
+last_names: [RAND Corporation]
 title: A Million Random Digits with 100,000 Normal Deviates
 publisher: The Free Press
 address: Glencoe, Illinois

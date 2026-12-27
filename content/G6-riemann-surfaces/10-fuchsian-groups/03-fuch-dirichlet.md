@@ -28,6 +28,7 @@ An automorphism moves the geodesic through $p$ and $q$ to the unit circle and th
 
 ::: theorem thm:fuch-dirichlet (Dirichlet domains) {lean="none: the sides of a Dirichlet domain are bisectors, which are geodesics, and Mathlib has no geodesics in the upper half-plane"}
 Let $\Gamma$ be a Fuchsian group and $D = D_p$ a Dirichlet domain.
+
 1. $D$ is closed and convex. In each closed disc round $p$ it is bounded by finitely many bisectors of $p$ and points $gp$.
 2. $D$ is a fundamental domain of $\Gamma$, and each compact set meets only finitely many of the sets $gD$.
 3. $D$ is compact if and only if $H/\Gamma$ is compact.

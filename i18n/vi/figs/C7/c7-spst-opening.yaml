@@ -1,0 +1,5 @@
+# The labels of figs/C7/c7-spst-opening.py in Vietnamese.
+'(a)~all knots hang down from A': '(a)~mọi nút treo từ A xuống'
+'(b)~A and G pulled apart': '(b)~A và G được kéo ra xa nhau'
+alt:
+  c7-spst-opening: 'Hai hình vẽ tấm lưới có tám nút, với một thang độ sâu từ 0 đến 15. (a) A ở 0, B và H ở 5, C ở 6, E ở 9, D và F ở 11, G ở 15. Các dây AB, AC, AH, BE, CD, CF, DG và EH được vẽ đậm, còn BC, BH, DE và FG là nét đứt mảnh. (b) A ở 0, B và H ở 3, C ở 6, E ở 7, F ở 9, D ở 11, G ở 15. Các dây AC, BE, CD, DE, DG, EH và FG được vẽ đậm, còn AB, AH, BC, BH và CF là nét đứt mảnh.'

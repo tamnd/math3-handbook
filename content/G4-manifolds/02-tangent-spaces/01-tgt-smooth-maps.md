@@ -83,12 +83,15 @@ Here are some first examples. The rotations of $S^2$ are diffeomorphisms of $S^2
 
 Chapter 1 left a question about the line. The charts $\varphi(t) = t$ and $\psi(t) = t^3$ give two different maximal atlases on the set $\mathbb{R}$ (@prop:smf-cube-root). Let $\mathbb{R}_\psi$ be the line with the atlas of $\psi$, and $\mathbb{R}$ the line with the usual atlas.
 
-::: proposition prop:tgt-cube-root (The two lines are diffeomorphic) {lean="none: this library has not stated it yet"}
+::: proposition prop:tgt-cube-root (The two lines are diffeomorphic)
 The map $F \colon \mathbb{R}_\psi \to \mathbb{R}$, $F(t) = t^3$, is a diffeomorphism. So two different smooth structures on one set can give diffeomorphic manifolds.
 :::
 
 ::: proof
 The map $F$ is a bijection with the inverse $F^{-1}(t) = t^{1/3}$. In the charts $\psi$ and $\mathrm{id}$, its local representative is $\mathrm{id} \circ F \circ \psi^{-1}(s) = (s^{1/3})^3 = s$. The local representative of $F^{-1}$ in the charts $\mathrm{id}$ and $\psi$ is $\psi \circ F^{-1}(t) = (t^{1/3})^3 = t$. Both are the identity of $\mathbb{R}$, which is smooth.
+:::
+
+::: lean prop:tgt-cube-root
 :::
 
 Note that $F$ is not the identity map of the set $\mathbb{R}$. The identity map $\mathbb{R}_\psi \to \mathbb{R}$ has the local representative $s \mapsto s^{1/3}$, which is not smooth at $0$. So the identity is a homeomorphism but not a diffeomorphism, while the map $t \mapsto t^3$ is a diffeomorphism. The two atlases are different, but the manifolds have the same properties.

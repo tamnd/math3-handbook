@@ -1,7 +1,7 @@
 ---
 title: "Không gian Fréchet"
 source: content/N7-functional-analysis/12-schwartz-distributions/03-lcvx-frechet.md
-source_hash: "b09a0271"
+source_hash: "bf3adf00"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,7 @@ G1 đã tìm một mêtric đầy đủ trên các hàm thực của $C(\mathbb{
 ::: theorem thm:lcvx-frechet-metric (Một họ đếm được cho một mêtric)
 Cho $X$ là một không gian lồi địa phương có họ là một dãy $p_1, p_2, \ldots$ các nửa chuẩn, và đặt
 $$ d(x, y) = \sum_{k \ge 1} 2^{-k} \min \big( 1, p_k(x - y) \big) . $$ {#eq:lcvx-metric}
+
 1. $d$ là một mêtric trên $X$ với $d(x + z, y + z) = d(x, y)$.
 2. Mêtric $d$ cho tôpô của họ này.
 3. Một dãy $(x_j)$ là dãy Cauchy đối với $d$ khi và chỉ khi $p_k(x_i - x_j) \to 0$ khi $i, j \to \infty$, với mỗi $k$.

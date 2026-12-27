@@ -1,7 +1,7 @@
 ---
 title: "Những gì C9 nhắc lại từ T4 và P1"
 source: content/C9-cryptography/00-front/03-c9-recall.md
-source_hash: "5f6737b1"
+source_hash: "32b6cd63"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Cuốn sách này không định nghĩa lại những gì T4, P1 và phần còn
 
 **Vectơ trực giao và thể tích.** Quá trình Gram-Schmidt làm cho một cơ sở trở thành trực giao, lần lượt từng vectơ một (@alg:gram-schmidt, @thm:gram-schmidt). Giá trị tuyệt đối của một định thức là thể tích của hình hộp dựng trên các hàng (@thm:det-volume). Chương 10 dựng thuật toán LLL trên cả hai điều này.
 
-**Phân phối chuẩn và hàm theta.** P1 đã nghiên cứu phân phối chuẩn (@def:normal-law). N5 đã định nghĩa hàm theta $\sum_n e^{-\pi n^2 t}$ và chứng minh phương trình hàm của nó (@def:gz-theta, @prop:gz-theta). Chương 10 đặt một phân phối chuẩn lên một dàn, và phương trình này cho biết nó trơn đến đâu trên $\mathbb{Z}$.
+**Phân phối chuẩn và hàm theta.** P1 đã nghiên cứu phân phối chuẩn (@def:normal-law). N5 đã định nghĩa hàm theta $\sum_n e^{-\pi n^2 t}$ và phát biểu phương trình hàm của nó, được chứng minh trong N8 (@def:gz-theta, @prop:gz-theta). Chương 10 đặt một phân phối chuẩn lên một dàn, và phương trình này cho biết nó trơn đến đâu trên $\mathbb{Z}$.
 
 ## Dùng từ Chương 11 trở đi
 

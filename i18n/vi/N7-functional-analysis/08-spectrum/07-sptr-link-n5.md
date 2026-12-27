@@ -1,7 +1,7 @@
 ---
 title: 'Liên kết: phép dịch trên không gian Hardy'
 source: content/N7-functional-analysis/08-spectrum/07-sptr-link-n5.md
-source_hash: "e2bc63e5"
+source_hash: "87291ace"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Với $E = E_w$, hàm $u$ là nhân tử $\frac{z - w}{1 - \overline{w} z}$ củ
 
 ## Hàm bị chặn và tích Blaschke
 
-N5 đã chứng minh rằng các không điểm $a_n$ của một hàm chỉnh hình bị chặn $h$ trên $\mathbb{D}$ thỏa $\sum_n (1 - |a_n|) < \infty$, và rằng tích Blaschke với các không điểm này hội tụ (@thm:ent-blaschke-condition). Chia cho tích đó, $h$ vẫn bị chặn.
+N5 đã phác thảo chứng minh rằng các không điểm $a_n$ của một hàm chỉnh hình bị chặn $h$ trên $\mathbb{D}$ thỏa $\sum_n (1 - |a_n|) < \infty$, và rằng tích Blaschke với các không điểm này hội tụ (@thm:ent-blaschke-condition). Chia cho tích đó, $h$ vẫn bị chặn.
 
 ::: proposition prop:sptr-blaschke-factorization (Phân tích Blaschke) {lean="none: Mathlib has no infinite Blaschke products and no Hardy space"}
 Cho $h$ chỉnh hình và bị chặn trên $\mathbb{D}$, không đồng nhất bằng $0$, và đặt $c = \sup_{\mathbb{D}} |h|$. Gọi $B$ là tích Blaschke @eq:ent-blaschke-infinite với các không điểm của $h$, mỗi không điểm được lặp lại theo cấp của nó. Khi đó $h = B u$, trong đó $u$ chỉnh hình trên $\mathbb{D}$, không có không điểm, và $\sup_{\mathbb{D}} |u| = c$.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.85pt" height="96.06pt" viewBox="0 0 341.85 96.06">
 <!-- figure s19-law-cosines from figs/S19/s19-law-figs.py, function cosines; fig:law-cosines -->
-<metadata id="m3-figure">{"name": "s19-law-cosines", "source": "figs/S19/s19-law-figs.py", "function": "cosines", "labels": ["fig:law-cosines"], "sha256": "c0ce4230a3dd2707f3c506697fdf9f82ee4fbe02a3229ff18352788a362aa1e8", "alt": "Two panels with coordinate axes. In each, the vertex C of a triangle is at the origin, the vertex B is at (a, 0) on the positive x-axis, and the vertex A is at (b cos C, b sin C). In the first panel the angle C is acute and A is to the right of the y-axis. In the second panel the angle C is obtuse and A is to the left of the y-axis, so its first coordinate b cos C is negative."}</metadata>
+<metadata id="m3-figure">{"name": "s19-law-cosines", "source": "figs/S19/s19-law-figs.py", "function": "cosines", "labels": ["fig:law-cosines"], "sha256": "feb282695900a0f4c741efc802e167dda06951e5253fa798680d6f2471577e8b", "alt": "Two panels with coordinate axes. In each, the vertex C of a triangle is at the origin, the vertex B is at (a, 0) on the positive x-axis, and the vertex A is at (b cos C, b sin C). In the first panel the angle C is acute and A is to the right of the y-axis. In the second panel the angle C is obtuse and A is to the left of the y-axis, so its first coordinate b cos C is negative."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

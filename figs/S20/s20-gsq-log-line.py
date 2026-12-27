@@ -13,7 +13,7 @@ assert all(abs(y - (L3 + (n - 1) * L2)) < 1e-12 for n, y in PTS)
 assert PTS[18][1] < 6 < PTS[19][1]
 
 
-@figure("s20-gsq-log-line", size=(FULL * 0.8, 2.3), aspect="auto", alt="Axes with n from 0 to 20 and log a n from 0 to 7. Twenty dots rise along a dashed straight line from about 0.48 at n equal to 1 to about 6.2 at n equal to 20. A horizontal dashed line at height 6 is crossed between n equal to 19 and 20.")
+@figure("s20-gsq-log-line", size=(FULL * 0.8, 2.3), aspect="auto", alt="Axes with n from 0 to 20 and log a n from 0 to 7. Twenty dots rise along a dashed straight line from about 0.48 at n equal to 1 to about 6.2 at n equal to 20. A horizontal dotted line at height 6 is crossed between n equal to 19 and 20.")
 def log_line(c):
     c.axes(0, 20.5, 0, 7, xlabel="n", ylabel="\\log a_n", xticks=[5, 10, 15, 20], yticks=[1, 2, 3, 4, 5, 6])
     c.function(lambda x: L3 + (x - 1) * L2, 0.5, 20.5, color="muted", dash="dashed", width=0.8)

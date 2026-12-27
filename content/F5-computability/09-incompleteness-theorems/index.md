@@ -8,7 +8,7 @@ F2 proved the incompleteness theorems with the diagonal lemma, a sentence that s
 Two routes to incompleteness. F2 goes through the $\beta$ function, representability and the diagonal lemma to a sentence that says "I am not provable". This chapter goes through the $\Sigma_1$ definition of c.e. sets and $\Sigma_1$-completeness to the inseparable sets of Chapter 8. Both end at Rosser's form of the first theorem.
 :::
 
-The same tools prove the representability theorem stated in F2, and they show that arithmetic, the integers and the rationals have undecidable theories. They also give Löb's theorem on provability and Tennenbaum's theorem that no nonstandard model of $\mathsf{PA}$ can be computed.
+The same tools prove the representability theorem stated in F2, and they show that arithmetic and the integers have undecidable theories. With a theorem of Julia Robinson, which we state without proof, the same is true for the rationals. The tools also give Löb's theorem on provability and Tennenbaum's theorem that no nonstandard model of $\mathsf{PA}$ can be computed.
 
 The Go package `examples/F5/arith` turns a register program into the $\Sigma_1$ formula of its graph, builds and checks a witness from a run, searches for witnesses of small $\Sigma_1$ sentences and runs Rosser's race.
 

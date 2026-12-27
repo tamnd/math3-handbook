@@ -88,11 +88,11 @@ For all $k, m, n \in \mathbb{N}$:
 ::: proof
 We prove parts 2 and 5. Part 1 is an induction on $n$ like the proof of @lem:nq-add-left. Part 3 is @exr:nq-mul-comm. Part 4 is an induction on $n$ that uses part 2.
 
-2. Fix $k$ and $m$, and use induction on $n$. For $n = 0$: $k(m + 0) = km = km + 0 = km + k \cdot 0$. Assume $k(m + j) = km + kj$. Then
+*Part 2.* Fix $k$ and $m$, and use induction on $n$. For $n = 0$: $k(m + 0) = km = km + 0 = km + k \cdot 0$. Assume $k(m + j) = km + kj$. Then
 $$ k(m + s(j)) = k \cdot s(m + j) = k(m + j) + k = km + kj + k = km + k \cdot s(j) . $$
 The steps use @eq:nq-add, @eq:nq-mul, the induction hypothesis, and @eq:nq-mul again.
 
-5. Suppose $m \neq 0$ and $n \neq 0$. By @lem:nq-zero-or-successor, $m = s(a)$ and $n = s(b)$ for some $a, b$. Then
+*Part 5.* Suppose $m \neq 0$ and $n \neq 0$. By @lem:nq-zero-or-successor, $m = s(a)$ and $n = s(b)$ for some $a, b$. Then
 $$ mn = m \cdot s(b) = mb + m = mb + s(a) = s(mb + a) \neq 0 . $$
 :::
 

@@ -1,0 +1,3 @@
+# The alt text of figs/C9/c9-rsac-convergents.py in Vietnamese.
+alt:
+  c9-rsac-convergents: "Tám chấm trên các giá trị i từ 0 đến 7, với trục tung theo thang lôgarit, cho khoảng cách từ e/N đến các phân số hội tụ của nó. Một đường nét đứt cho cận 1/(2 q_i bình phương). Các chấm giảm dần từ khoảng 10 mũ âm 0.2 xuống khoảng 10 mũ âm 6.4. Chấm ở i = 3, có nhãn 4/7, được đánh dấu."

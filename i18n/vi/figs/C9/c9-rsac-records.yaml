@@ -1,0 +1,10 @@
+# The labels of figs/C9/c9-rsac-records.py in Vietnamese.
+'$\text{year}$': '$\text{năm}$'
+'$\text{bits}$': '$\text{bit}$'
+'FIPS 186-5': 'FIPS 186-5'
+'RSA-129': 'RSA-129'
+'RSA-768': 'RSA-768'
+'RSA-240': 'RSA-240'
+'RSA-250': 'RSA-250'
+alt:
+  c9-rsac-records: "Bốn điểm cho độ dài tính bằng bit theo năm, từ 1990 đến 2030, với một đường nét đứt ở 2048 bit: RSA-129 với 426 bit năm 1994, RSA-768 với 768 bit năm 2009, RSA-240 với 795 bit năm 2019 và RSA-250 với 829 bit năm 2020. Mọi điểm đều nằm rất xa bên dưới đường nét đứt."

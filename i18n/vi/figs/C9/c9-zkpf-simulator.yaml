@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-zkpf-simulator.py in Vietnamese.
+'real': 'thật'
+'simulated': 'mô phỏng'
+alt:
+  c9-zkpf-simulator: "Một biểu đồ cột với 12 cặp cột, mỗi cặp cho một bản sao của đồ thị đường đi trên bốn đỉnh. Trong mỗi cặp, cột bên trái đếm các cuộc trao đổi thật và cột bên phải đếm các cuộc trao đổi mô phỏng, trong 10000 cuộc mỗi loại. Mọi cột đều gần một đường nét đứt ở 833. Sáu bản sao ở bên phải chứa cạnh 01, và với các bản sao này, bên kiểm chứng hỏi c = 1."

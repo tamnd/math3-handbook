@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-ssde-flow.py in Vietnamese.
+alt:
+  p6-ssde-flow: "Mười ba đường cong lởm chởm xuất phát từ các điểm cách đều nhau từ -3 đến 3 tại thời điểm 0. Các đường xuất phát từ điểm dương đi lên và tụ thành một bó hẹp gần đường nét đứt ở mức pi, các đường xuất phát từ điểm âm tụ lại gần đường nét đứt ở mức trừ pi, và đường xuất phát từ 0 lên chậm rồi nhập vào bó trên. Các đường cong đến gần nhau nhưng không bao giờ cắt nhau."

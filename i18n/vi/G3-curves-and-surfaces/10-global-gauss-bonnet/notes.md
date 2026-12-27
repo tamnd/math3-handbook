@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/notes.md
-source_hash: "798ab39e"
+source_hash: "200b8d92"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Poincaré, trong phần thứ ba của công trình về các đường cong xá
 
 ## Hướng phát triển
 
-Cuốn G5 (Tôpô đại số) chứng minh rằng đặc trưng Euler của một mặt compact không phụ thuộc vào cấu trúc trơn, và định nghĩa nó cho mọi phức ô hữu hạn. Nó cũng chứng minh sự phân loại các mặt compact mà chương này phát biểu. Cuốn G8 (Hình học Riemann) chứng minh định lý Gauss-Bonnet cho các mặt compact với một mêtric Riemann bất kỳ, không chỉ cho các mặt trong $\mathbb{R}^3$, và dùng nó trong các định lý so sánh. Cuốn G11 (Các lớp đặc trưng) chứng minh định lý Chern-Gauss-Bonnet. Trên một đa tạp Riemann định hướng compact có số chiều chẵn, tích phân của một đa thức theo độ cong là một bội của đặc trưng Euler. Cuốn D1, Chương 13, chứng minh công thức Euler cho đồ thị phẳng đã vẽ, và Cuốn D3, Chương 12, dùng đặc trưng Euler của một mặt để định nghĩa giống của một đồ thị. Trong xử lý hình học, định lý rời rạc của @sec:ggb-discrete được dùng để kiểm tra rằng một lưới là đóng và để tìm giống của nó.
+Cuốn G5 (Tôpô đại số) chứng minh rằng đặc trưng Euler của một mặt compact không phụ thuộc vào cấu trúc trơn, và định nghĩa nó cho mọi phức ô hữu hạn. Nó cũng chứng minh sự phân loại các mặt compact sai khác một phép đồng phôi. Cuốn G9 (Tôpô vi phân) chứng minh sự phân loại sai khác một vi phôi, như chương này phát biểu. Cuốn G8 (Hình học Riemann) chứng minh định lý Gauss-Bonnet cho các mặt compact với một mêtric Riemann bất kỳ, không chỉ cho các mặt trong $\mathbb{R}^3$, và dùng nó trong các định lý so sánh. Cuốn G11 (Các lớp đặc trưng) chứng minh định lý Chern-Gauss-Bonnet. Trên một đa tạp Riemann định hướng compact có số chiều chẵn, tích phân của một đa thức theo độ cong là một bội của đặc trưng Euler. Cuốn D1, Chương 13, chứng minh công thức Euler cho đồ thị phẳng đã vẽ, và Cuốn D3, Chương 12, dùng đặc trưng Euler của một mặt để định nghĩa giống của một đồ thị. Trong xử lý hình học, định lý rời rạc của @sec:ggb-discrete được dùng để kiểm tra rằng một lưới là đóng và để tìm giống của nó.
 
 ## Sách khác
 

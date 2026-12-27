@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.5pt" height="154.37pt" viewBox="0 0 377.5 154.37">
 <!-- figure p3-mconv-upcrossings from figs/P3/p3-mconv-upcrossings.py, function upcrossings; no label -->
-<metadata id="m3-figure">{"name": "p3-mconv-upcrossings", "source": "figs/P3/p3-mconv-upcrossings.py", "function": "upcrossings", "labels": [], "sha256": "1b1b00cb0785ad4e343cfb11f76e4d0a6c2b16dfefea42aee9f0d629d15ab45d", "alt": "Two panels. (a) A jagged walk with two dashed levels at -2 and 2. Shaded bands mark the stretches from a dip below -2 to the next rise to 2. (b) Two step curves that rise together. The thick gain curve stays above the thin bound curve."}</metadata>
+<metadata id="m3-figure">{"name": "p3-mconv-upcrossings", "source": "figs/P3/p3-mconv-upcrossings.py", "function": "upcrossings", "labels": [], "sha256": "173b72905a1b6b477a8cf753bc23d63e741d49c90422f9dae6112f1a30487fe9", "alt": "Two panels. (a) A jagged walk with two dashed levels at -2 and 2. Shaded bands mark the stretches from a fall to -2 to the next rise to 2. (b) Two step curves that rise together. The thick gain curve stays above the thin bound curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,5 @@
+title: Lagrangian submanifolds and Weinstein's neighborhood theorem
+budget: 35
+concepts: [lagrangian-submanifold, isotropic-submanifold, coisotropic-submanifold, conormal-bundle, weinstein-neighborhood-theorem, exact-lagrangian, whitney-sphere, maslov-class, product-torus-lagrangian]
+figures: [g16-lagr-four, g16-lagr-conormal, g16-lagr-neighborhood, g16-lagr-graph, g16-lagr-fixed-points, g16-lagr-whitney, g16-lagr-torus-discs, g16-lagr-equator]
+sources: [mcduffsalamon2017, cannasdasilva2001, weinstein1971, gromov1985, arnold1967, whitney1944, hind2012, dimitroglourizellgoodmanivrii2016, givental1986, chekanov1996, cieliebakmohnke2018, shevchishin2009, evans2022, gaowuyuan2026, openai2026ca]

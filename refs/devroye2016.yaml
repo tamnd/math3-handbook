@@ -1,0 +1,12 @@
+key: devroye2016
+type: article
+authors: [Luc Devroye, Matthieu Lerasle, Gábor Lugosi, Roberto I. Oliveira]
+title: "Sub-Gaussian mean estimators"
+journal: The Annals of Statistics
+volume: 44
+number: 6
+year: 2016
+pages: 2695-2725
+doi: 10.1214/16-AOS1440
+open: true
+note: Studies when a mean estimator can have errors as small as for normal data for one level or for many levels of confidence, for laws with a finite variance. arXiv 1509.05845.

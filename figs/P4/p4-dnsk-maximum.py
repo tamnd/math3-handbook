@@ -22,9 +22,9 @@ for i in range(1, 32):
     p = math.erf((i + 1) * BIN / math.sqrt(2)) - math.erf(i * BIN / math.sqrt(2))
     assert abs(HIST[1][i] * BIN - p) < 0.007
 
-ALT = ("Two histograms from 0 to 3.2, each with the falling half of a bell curve. In panel a the first bar goes out of "
-       "the panel at the top, and most of the next bars are lower than the curve. In panel b the first bar is a little "
-       "too high and the others follow the curve.")
+ALT = ("Two histograms from 0 to 3.2, each with the falling half of a bell curve. In panel a the first bar is much "
+       "higher than the curve, and most of the next bars are lower than the curve. In panel b the first bar is a "
+       "little too high and the others follow the curve.")
 
 
 @figure("p4-dnsk-maximum", size=(FULL, 2.0), panels=2, share=False, aspect="auto", alt=ALT)

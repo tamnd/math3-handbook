@@ -1,7 +1,7 @@
 ---
 title: Dạng đóng và dạng khớp
 source: content/G4-manifolds/08-forms-on-manifolds/06-dfm-closed-exact.md
-source_hash: "ece7de34"
+source_hash: "bbf1b61f"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ $\omega$ có khớp trên $S^2$ không? Nếu $\omega = d\eta$, thì định lý
 
 ## Bổ đề Poincaré {#sec:dfm-closed-exact-link-n2 link=N2}
 
-Trên một tập mở hình sao của $\mathbb{R}^n$, mỗi $k$-dạng đóng với $k \ge 1$ đều khớp (@thm:poincare-lemma-forms). N2 đã chứng minh điều này bằng một toán tử nón $K$ lấy tích phân dọc theo các tia xuất phát từ tâm. Vì mỗi điểm của một đa tạp có một bản đồ lên một quả cầu, một dạng đóng trên $M$ là khớp gần mỗi điểm. Vật cản đối với tính khớp trên toàn bộ $M$ mang tính toàn cục, như dạng góc và dạng diện tích cho thấy. Việc dán các nguyên hàm địa phương thất bại trong các ví dụ đó vì các nguyên hàm sai khác nhau những dạng đóng trên các phần giao, và các dạng này không nhất thiết khớp. Về các dạng của N2, xem [[closed-form|dạng đóng]] và [[exact-form|dạng khớp]].
+Trên một tập mở hình sao của $\mathbb{R}^n$, mỗi $k$-dạng đóng với $k \ge 1$ đều khớp (@thm:poincare-lemma-forms). N2 phát biểu điều này với một toán tử nón $K$ lấy tích phân dọc theo các tia xuất phát từ tâm, và chứng minh trường hợp $k = 1$. Chương 10 chứng minh nó với mọi $k$ (@thm:drc-poincare-lemma). Vì mỗi điểm của một đa tạp có một bản đồ lên một quả cầu, một dạng đóng trên $M$ là khớp gần mỗi điểm. Vật cản đối với tính khớp trên toàn bộ $M$ mang tính toàn cục, như dạng góc và dạng diện tích cho thấy. Việc dán các nguyên hàm địa phương thất bại trong các ví dụ đó vì các nguyên hàm sai khác nhau những dạng đóng trên các phần giao, và các dạng này không nhất thiết khớp. Về các dạng của N2, xem [[closed-form|dạng đóng]] và [[exact-form|dạng khớp]].
 
 ::: check chk:dfm-closed-exact
 1. $\eta = x \, dy - y \, dx$ có đóng trên $\mathbb{R}^2$ không? Kéo lùi của nó lên $S^1$ có khớp không?

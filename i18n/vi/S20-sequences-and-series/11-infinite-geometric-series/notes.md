@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S20-sequences-and-series/11-infinite-geometric-series/notes.md
-source_hash: "62079c5d"
+source_hash: "c71ca06e"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,4 +20,4 @@ Cuốn sách miễn phí của OpenStax [@abramson2021, section 11.4] có nhiề
 
 ## Kiến thức này dẫn tới đâu
 
-Các tập sách sau thường so sánh các chuỗi khác với chuỗi cấp số nhân. S21 Đếm và xác suất tìm các khả năng, và một số khả năng là tổng của các danh sách không có điểm kết thúc, như trong @exr:igs-dice. S23 Vectơ và số phức cộng các cấp số nhân của số phức, chẳng hạn các căn của đơn vị. F1 Chứng minh đưa các lập luận với $\varepsilon$ và $N$ về một dạng logic chặt chẽ. D1 Toán rời rạc dùng tổng các lũy thừa của một số để đếm. N1 Giải tích định nghĩa giới hạn của một dãy số nói chung và chứng minh rằng tập số thực là đầy đủ. Nó so sánh thêm nhiều chuỗi với chuỗi cấp số nhân, như @thm:inf-compare làm. Nó tìm diện tích bằng tổng của các mảnh mỏng như Archimedes đã làm, và nó nghiên cứu các chuỗi lũy thừa như $1 + x + x^2 + \dots = \frac{1}{1 - x}$.
+Các tập sách sau thường so sánh các chuỗi khác với chuỗi cấp số nhân. S21 Đếm và xác suất tìm các khả năng, và một số khả năng là tổng của các danh sách không có điểm kết thúc, như trong @exr:igs-dice. S23 Vectơ và số phức cộng các cấp số nhân của số phức, chẳng hạn các căn của đơn vị. F1 Chứng minh đưa các lập luận với $\varepsilon$ và $N$ về một dạng logic chặt chẽ. D1 Toán rời rạc dùng tổng các lũy thừa của một số để đếm. N1 Giải tích định nghĩa giới hạn của một dãy số nói chung và xuất phát từ tính đầy đủ của tập số thực. Nó so sánh thêm nhiều chuỗi với chuỗi cấp số nhân, như @thm:inf-compare làm. Nó tìm diện tích bằng tổng của các mảnh mỏng như Archimedes đã làm, và nó nghiên cứu các chuỗi lũy thừa như $1 + x + x^2 + \dots = \frac{1}{1 - x}$.

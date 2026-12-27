@@ -337,7 +337,7 @@ volumes:
     budget: 450
     prerequisites: [F2, F3, A5]
     msc: ["03C"]
-    status: planned
+    status: writing
   - code: F9
     title: Forcing
     slug: forcing
@@ -382,13 +382,13 @@ volumes:
     budget: 450
     prerequisites: [F3, F5, F7]
     msc: ["03F"]
-    status: planned
+    status: writing
   - code: F14
     title: Monoidal Categories
     slug: monoidal-categories
     shelf: F
     level: graduate
-    budget: 451
+    budget: 464
     prerequisites: [F6, A8]
     msc: ["18M", "18D", "16T"]
     status: writing
@@ -1010,7 +1010,7 @@ volumes:
     slug: special-functions-asymptotics-approximation
     shelf: N
     level: graduate
-    budget: 595
+    budget: 598
     prerequisites: [N4, N8]
     msc: ["33B", "33C", "40E", "40G", "41A", "44A", "42C"]
     status: writing
@@ -1019,7 +1019,7 @@ volumes:
     slug: integral-equations
     shelf: N
     level: graduate
-    budget: 400
+    budget: 487
     prerequisites: [N8]
     msc: ["45B", "45D", "45E", "47B", "47A", "30E"]
     status: writing
@@ -2009,7 +2009,7 @@ volumes:
     slug: computational-complexity
     shelf: D
     level: graduate
-    budget: 450
+    budget: 452
     prerequisites: [F5, D4, D12]
     msc: ["68Q", "03D"]
     status: writing
@@ -2371,7 +2371,7 @@ volumes:
     shelf: C
     level: undergraduate
     year: 4
-    budget: 400
+    budget: 529
     prerequisites: [T4, P1]
     msc: ["94A", "11T", "68P"]
     status: writing

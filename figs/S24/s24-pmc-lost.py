@@ -12,7 +12,7 @@ for t in (0.3, 1.0, 2.5):
     assert abs(math.sin(t) ** 2 + math.cos(t) ** 2 - 1) < 1e-12
 
 ALT = ("Two panels. Panel a: the dashed line x + y = 1 across the axes, with the thick segment from (0, 1) to (1, 0) "
-       "on it, marked with a double arrow. Panel b: the dashed parabola y = x squared, with its right half thick.")
+       "on it, with a dot at each end. Panel b: the dashed parabola y = x squared, with its right half thick.")
 
 
 @figure("s24-pmc-lost", size=(WIDE, 1.9), panels=2, aspect="equal", alt=ALT)

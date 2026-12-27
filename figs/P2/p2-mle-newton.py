@@ -52,7 +52,7 @@ ROOT = IT[-1]
 assert abs(ROOT - 2.65485) < 1e-5 and abs(g(ROOT)) < 1e-12
 assert all(u < v < ROOT + 1e-12 for u, v in zip(IT, IT[1:5]))
 
-ALT = ("The decreasing convex curve of the score of the gamma shape a, from a equal to 0.3 to 3.2, crossing 0 at 2.65. "
+ALT = ("The decreasing convex curve of the score of the gamma shape a, from a near 0.4 to 3.2, crossing 0 at 2.65. "
        "From a start at 0.5, four tangent lines lead down to the axis at 0.86, 1.41, 2.04 and 2.51, and dashed "
        "vertical lines go back up to the curve. The steps climb toward the root without passing it.")
 

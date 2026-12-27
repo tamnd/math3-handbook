@@ -1,0 +1,7 @@
+# The labels of figs/C9/c9-dsig-fdh.py in Vietnamese.
+'query': 'truy vấn'
+'answer': 'câu trả lời'
+'signature': 'chữ ký'
+'$\text{forgery } \sigma^* \text{ on } m_3 \text{ with } (\sigma^*)^e = y$': '$\text{chữ ký giả mạo } \sigma^* \text{ trên } m_3 \text{ với } (\sigma^*)^e = y$'
+alt:
+  c9-dsig-fdh: "Năm ô trên một hàng, được ghi m_1 đến m_5; ô thứ ba được tô đậm. Ở bên trái, các hàng có tên truy vấn, câu trả lời và chữ ký. Dưới mỗi ô là câu trả lời băm của nó: r_1^e, r_2^e, y, r_4^e, r_5^e. Dưới đó là chữ ký mà phép quy dẫn biết: r_1, r_2, một dấu hỏi, r_4, r_5. Một mũi tên đi xuống từ cột thứ ba đến chữ ký giả mạo sigma* với (sigma*)^e = y."

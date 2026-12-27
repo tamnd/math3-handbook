@@ -1,0 +1,7 @@
+# The labels of figs/C9/c9-dlgc-kangaroos.py in Vietnamese.
+'$\text{start } g^{1018}$': '$\text{xuất phát } g^{1018}$'
+'$\text{trap } 837$': '$\text{bẫy } 837$'
+'tame: 48 jumps': 'thuần: 48 bước'
+'wild: 54 jumps': 'hoang: 54 bước'
+alt:
+  c9-dlgc-kangaroos: "Hai đường tròn đồng tâm. Các vị trí từ 0 đến 1018 của số mũ chạy theo chiều kim đồng hồ từ điểm trên cùng. Trên đường tròn ngoài, con chuột túi thuần xuất phát ở 1018, ngay bên trái điểm trên cùng, và nhảy 48 bước theo chiều kim đồng hồ, gần trọn một vòng, tới bẫy ở 1007. Trên đường tròn trong, con chuột túi hoang xuất phát ở 123 và nhảy theo chiều kim đồng hồ. Sau 11 bước nhảy, con chuột túi hoang đáp ở 231, tại một vị trí của con chuột túi thuần, và từ đó đi theo đường của con chuột túi thuần tới bẫy."

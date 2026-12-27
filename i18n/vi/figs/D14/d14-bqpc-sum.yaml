@@ -1,0 +1,7 @@
+# The labels of figs/D14/d14-bqpc-sum.py in Vietnamese.
+'$H \text{ on qubit } 1$': '$H \text{ trên qubit } 1$'
+'$H \text{ on qubit } 2$': '$H \text{ trên qubit } 2$'
+'$\text{Toffoli}$': '$\text{Toffoli}$'
+sum of signs: tổng các dấu
+alt:
+  d14-bqpc-sum: "Năm cột các từ được nối bằng các đường từ trái sang phải. Cột thứ nhất có từ 000 và cột thứ hai có 000 và 100. Cột thứ ba có 000, 100, 010 và 110. Cột thứ tư có cùng các từ, nhưng cổng Toffoli đã đổi 110 thành 111. Trong cột thứ năm là các điểm cuối 000, 100, 010, 110, 011 và 111. Mỗi điểm cuối 000 và 100 có hai đường, từ 000 và từ 100, và mỗi điểm cuối khác có một đường. Các đường của bước cuối cùng từ 100 đến 100 và từ 111 đến 111 là nét đứt và có màu. Các chữ phía trên các bước là H trên qubit 1, H trên qubit 2, Toffoli, và H trên qubit 1. Ở bên phải là tổng các dấu cho mỗi điểm cuối: 2, 0, 1, 1, 1 và trừ 1. Tổng 0 của điểm cuối 100 có màu."

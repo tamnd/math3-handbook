@@ -17,7 +17,7 @@ assert round(float(EXACT), 4) == 0.0176
 FREQ = {k: S.count(k) / REPS for k in range(30, 71)}
 
 
-@figure("s22-tst-coins", size=(FULL, 2.0), aspect="auto", alt="A bar chart of the number of heads in 1000 simulated runs of 100 tosses of a fair coin, on a scale from 30 to 70. The bars form a bell centred at 50, with a top near 0.08. The bars at 61 and above are in colour; they are short, and together they count 18 runs of 1000. A dashed line marks 61.")
+@figure("s22-tst-coins", size=(FULL, 2.0), aspect="auto", alt="A bar chart of the number of heads in 1000 simulated runs of 100 tosses of a fair coin, on a scale from 30 to 70. The bars form a bell centred at 50, with a top a little above 0.08. The bars at 61 and above are in colour; they are short, and together they count 18 runs of 1000. A dashed line marks 61.")
 def coins(c):
     c.axes(30, 71, 0, 0.1, xticks=[30, 40, 50, 60, 70], yticks=[0, 0.04, 0.08], xlabel=r"\text{heads}", ylabel=r"\text{share of runs}",
            origin=(30, 0), zero="", over=0.004)

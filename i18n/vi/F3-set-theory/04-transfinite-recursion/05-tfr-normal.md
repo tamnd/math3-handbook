@@ -1,7 +1,7 @@
 ---
 title: Hàm chuẩn tắc và điểm bất động
 source: content/F3-set-theory/04-transfinite-recursion/05-tfr-normal.md
-source_hash: "9df2aa53"
+source_hash: "02a2a662"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,7 @@ Nhiều hàm trên các số thứ tự được định nghĩa bằng đệ quy
 
 ::: definition def:tfr-normal (Hàm chuẩn tắc)
 Một hàm lớp $f$ từ các số thứ tự vào các số thứ tự là một **hàm chuẩn tắc** nếu
+
 1. nó tăng ngặt: $\alpha < \beta$ kéo theo $f(\alpha) < f(\beta)$;
 2. nó liên tục: $f(\lambda) = \sup_{\beta < \lambda} f(\beta)$ với mọi số thứ tự giới hạn $\lambda$.
 :::
@@ -37,6 +38,7 @@ Theo @ex:tfr-increasing, một hàm chuẩn tắc $f$ có $\alpha \le f(\alpha)$
 
 ::: theorem thm:tfr-fixed-point (Điểm bất động của hàm chuẩn tắc)
 Cho $f$ là một hàm chuẩn tắc và $\alpha$ là một số thứ tự.
+
 1. Số thứ tự $\beta = \sup_{n < \omega} f^n(\alpha)$ là một điểm bất động của $f$, và nó là điểm bất động nhỏ nhất $\ge \alpha$.
 2. Cận trên nhỏ nhất của một tập khác rỗng các điểm bất động của $f$ là một điểm bất động.
 

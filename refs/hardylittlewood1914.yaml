@@ -1,0 +1,12 @@
+key: hardylittlewood1914
+type: article
+authors: [G. H. Hardy, J. E. Littlewood]
+title: Tauberian Theorems Concerning Power Series and Dirichlet's Series whose Coefficients are Positive
+journal: Proceedings of the London Mathematical Society
+volume: s2-13
+number: 1
+year: 1914
+pages: 174-191
+doi: 10.1112/plms/s2-13.1.174
+open: false
+note: Finds the size of the partial sums of a series with terms that are not negative from the size of its power series near 1.

@@ -1,7 +1,7 @@
 ---
 title: "Tính tự tương hợp"
 source: content/C4-optimization/09-interior-point/04-ipm-self-concordance.md
-source_hash: "630ee693"
+source_hash: "b8800a77"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,7 @@ Vậy $t \langle c, x \rangle - \sum_i \log (b_i - a_i^{\mathsf T} x)$ tự tư�
 ::: theorem thm:ipm-self-concordant-newton (Newton tắt dần trên một hàm tự tương hợp) {lean="none: Mathlib không có kết quả hội tụ cho phương pháp Newton trên các hàm tự tương hợp"}
 Cho $f$ lồi ngặt và tự tương hợp, với các tập mức dưới đóng và giá trị nhỏ nhất $p^*$. Chạy @alg:qnwt-damped-newton với $\alpha \in (0, \frac12)$ và $\beta \in (0, 1)$, và đặt
 $$ \eta = \frac{1 - 2\alpha}{4} , \qquad \gamma = \frac{\alpha \beta \eta^2}{1 + \eta} . $$
+
 1. Nếu $\lambda(x_k) > \eta$ thì $f(x_{k+1}) \le f(x_k) - \gamma$.
 2. Nếu $\lambda(x_k) \le \eta$ thì phép tìm kiếm theo đường lấy $t = 1$, và $2 \lambda(x_{k+1}) \le \big( 2 \lambda(x_k) \big)^2$.
 

@@ -76,6 +76,7 @@ The accessibility tree of 3 under `<` on ℕ. Each node $n$ has a branch to each
 
 ::: proposition prop:indt-acc (Recursion on accessibility)
 Let `r : α → α → Prop` and `C : α → Sort v`.
+
 1. If `Acc r x`, there is no sequence $x = x_0, x_1, x_2, \dots$ with $r\,x_{i+1}\,x_i$ for every $i$.
 2. Let $\mathit{wf} : \mathrm{WellFounded}\,r$ and $F : (x : \alpha) \to ((y : \alpha) \to r\,y\,x \to C\,y) \to C\,x$. Then the function $\mathit{fix}$, given by `Acc.rec` with the case $\lambda x\,h\,\mathit{ih}.\,F\,x\,\mathit{ih}$ applied to the proof $\mathit{wf}\,x$, satisfies
 $$ \mathit{fix}\,x = F\,x\,(\lambda y\,\_.\,\mathit{fix}\,y) $$

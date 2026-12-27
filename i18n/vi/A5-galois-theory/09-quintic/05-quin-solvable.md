@@ -1,7 +1,7 @@
 ---
 title: Các đa thức bậc năm giải được
 source: content/A5-galois-theory/09-quintic/05-quin-solvable.md
-source_hash: "b4001dfb"
+source_hash: "7a093879"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,6 +73,7 @@ Galois đưa ra một phép thử cho bậc nguyên tố không dùng đến tê
 
 ::: theorem thm:quin-galois-prime (Tiêu chuẩn của Galois cho bậc 5) {lean="none: phát biểu cần tiêu chuẩn Galois theo cả hai chiều, và Mathlib chỉ chứng minh một chiều"}
 Cho $f \in \mathbb{Q}[x]$ bất khả quy bậc 5, với trường phân rã $L$. Các mệnh đề sau tương đương.
+
 1. $f$ giải được bằng căn thức trên $\mathbb{Q}$.
 2. $L = \mathbb{Q}(\alpha, \beta)$ với hai nghiệm phân biệt bất kỳ $\alpha$ và $\beta$ của $f$.
 3. $L = \mathbb{Q}(\alpha, \beta)$ với hai nghiệm phân biệt $\alpha$ và $\beta$ nào đó của $f$.

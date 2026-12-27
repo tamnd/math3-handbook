@@ -1,0 +1,11 @@
+key: nistpqc2026
+type: web
+authors: [National Institute of Standards and Technology]
+last_names: [NIST]
+title: Post-Quantum Cryptography
+publisher: NIST Computer Security Resource Center
+year: 2026
+url: https://csrc.nist.gov/projects/post-quantum-cryptography
+accessed: 2026-12-25
+open: true
+note: The project page of NIST, updated on 14 December 2026. It lists FIPS 203, 204 and 205 of August 2024, says that Falcon and HQC are in standardization, and says that NIST will remove quantum-vulnerable algorithms from its standards by 2035.

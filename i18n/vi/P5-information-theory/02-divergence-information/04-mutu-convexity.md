@@ -42,7 +42,7 @@ cho thông tin giữa đầu vào và đầu ra.
 :::
 
 ::: example ex:mutu-mixtures (Hai hỗn hợp)
-Ta lấy các kênh đối xứng nhị phân và dùng @eq:mutu-noisy-bit.
+Ta lấy các kênh nhị phân đối xứng và dùng @eq:mutu-noisy-bit.
 
 Một bit đầu vào cân đối và nhiễu $0.1$ cho $0.531$ bit, còn nhiễu $0.3$ cho $0.119$ bit. Trung bình là $0.325$. Hỗn hợp với $\lambda = \frac12$ là kênh với nhiễu $0.2$, và kênh này cho $0.278$ bit. Phần chênh lệch là giá trị của việc biết kênh nào đã được dùng.
 

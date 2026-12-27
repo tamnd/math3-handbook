@@ -1,0 +1,12 @@
+key: gallager1965
+type: article
+authors: [Robert G. Gallager]
+title: A simple derivation of the coding theorem and some applications
+journal: IEEE Transactions on Information Theory
+volume: 11
+number: 1
+year: 1965
+pages: 3-18
+doi: 10.1109/tit.1965.1053730
+open: false
+note: The bound for the mean error of a random code with a free parameter between 0 and 1, and the random coding exponent.

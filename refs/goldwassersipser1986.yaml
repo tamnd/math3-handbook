@@ -1,0 +1,10 @@
+key: goldwassersipser1986
+type: article
+authors: [Shafi Goldwasser, Michael Sipser]
+title: "Private coins versus public coins in interactive proof systems"
+venue: "Proceedings of the 18th Annual ACM Symposium on Theory of Computing, STOC 1986"
+year: 1986
+pages: 59-68
+doi: 10.1145/12130.12137
+open: false
+note: Turns a protocol with private coins into a protocol with public coins, by a protocol that proves a lower bound for the size of a set.

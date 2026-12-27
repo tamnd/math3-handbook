@@ -1,7 +1,7 @@
 ---
 title: Độ đo và các định lý ergodic
 source: content/N10-dynamical-systems/11-ergodic-basics/07-erg-link-n6.md
-source_hash: "e4fd9a34"
+source_hash: "abfb3763"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,4 +20,4 @@ Sự hồi quy cũng có một dạng độ đo. Định lý hồi quy Poincaré
 (a)~Ánh xạ Gauss $G(x) = 1/x - \lfloor 1/x \rfloor$, với các nhánh của nó trên $(\frac1{k+1}, \frac1k]$ với $k \le 12$. (b)~Biểu đồ tần suất của $10^6$ điểm của một quỹ đạo dấu phẩy động của $\pi - 3$, trong $40$ ô và chuẩn hóa để có diện tích $1$, dưới mật độ $1/((1 + x) \log 2)$. Mỗi cột sai khác không quá $3$ phần trăm so với mật độ, và chữ số $1$ có tần suất cách $0.4150$ không quá $0.003$.
 :::
 
-Chứng minh của các định lý này, entropy của một độ đo và tính trộn có trong P3 và N16.
+N16 có chứng minh của các định lý này, và trình bày entropy của một độ đo cùng tính trộn.

@@ -12,7 +12,7 @@ In 1908 William Gosset, who wrote as Student, found the exact sampling distribut
 
 ## Where it goes
 
-Chapter 9 turns @prop:sdi-95 around. If $\hat{p}$ is within $1.96\operatorname{SE}$ of $p$ in 95% of all samples, then $p$ is within $1.96\operatorname{SE}$ of $\hat{p}$ in 95% of all samples. This gives the confidence interval. Chapter 10 asks whether a sample result is far from a claimed value, measured in standard errors. Both chapters need the standard error of this chapter. In P1 the variance of a sum, the law of large numbers and the central limit theorem come with complete proofs for general random variables.
+Chapter 9 turns @prop:sdi-95 around. If $\hat{p}$ is within $1.96\operatorname{SE}$ of $p$ in 95% of all samples, then $p$ is within $1.96\operatorname{SE}$ of $\hat{p}$ in 95% of all samples. This gives the confidence interval. Chapter 10 asks whether a sample result is far from a claimed value, measured in standard errors. Both chapters need the standard error of this chapter. P1 proves the rule for the variance of a sum and the law of large numbers for general random variables. It also derives the central limit theorem from two facts about moment generating functions, and P3 proves this theorem in full.
 
 ## Other books
 

@@ -130,6 +130,7 @@ If $N\mathbf{h} = \mathbf{0}$, then $\mathbf{h} = \mathbf{0}$, so $N$ is inverti
 | 6 | $1.446 \cdot 10^{-8}$ | |
 
 From $(2, 2, 0)$ the first step increases the error: the start is too far for @thm:newton-rn. From then on, the exponent of the error about doubles at each step, and the plot of $\log_{10} e_k$ bends down like the one in @fig:inv-newton-rn-steps.
+
 3. At $(1.5, 1.5, 1.5)$ the Jacobian matrix has the rows $(3, 3, 3)$, $(1, 1, 1)$ and $(1, 0, -6.75)$. The first two rows are proportional, so the matrix is singular, and the Go function returns the error of a zero pivot.
 :::
 

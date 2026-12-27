@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-ssde-euler-error.py in Vietnamese.
+alt:
+  p6-ssde-euler-error: "Một đồ thị trên hai trục lôgarit cơ số hai, trục ngang là bước h từ 2 mũ -10 đến 2 mũ -4, trục đứng là sai số. Bảy chấm đặc, là các sai số của lược đồ Euler-Maruyama, đi lên từ khoảng -3.4 đến khoảng -0.4 dọc theo một đường nét đứt có độ dốc một phần hai. Bảy chấm rỗng, là các sai số của lược đồ Milstein, đi lên từ khoảng -9.8 đến khoảng -3.8 dọc theo một đường nét đứt dốc hơn, có độ dốc 1, nên khoảng cách giữa hai hàng chấm rộng ra khi h nhỏ dần."

@@ -25,6 +25,7 @@ The equation is not linear, so the difference of two solutions does not solve th
 
 ::: theorem thm:eql-comparison (Comparison for quasilinear equations)
 Let $Q$ be as in @def:eql-quasilinear, and let $u, v \in C^2(U)$ satisfy $Qu \le Qv$ in $U$.
+
 1. If $u$ and $v$ are continuous on $\bar U$ and $u \le v$ on $\partial U$, then $u \le v$ in $U$.
 2. If $U$ is connected, $u \le v$ in $U$ and $u(x_1) = v(x_1)$ for some $x_1 \in U$, then $u = v$ in $U$.
 :::

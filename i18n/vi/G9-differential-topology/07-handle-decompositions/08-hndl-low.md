@@ -1,7 +1,7 @@
 ---
 title: "Các số chiều 3 và 4"
 source: content/G9-differential-topology/07-handle-decompositions/08-hndl-low.md
-source_hash: "cf9f0643"
+source_hash: "02070adc"
 translator: agent
 reviewed_by: ""
 ---
@@ -131,6 +131,7 @@ Một vòng móc có khung pháp với ba thành phần và ma trận móc nối
 
 Nếu $h_i$ trượt qua $h_j$ với dấu $m$ thì phần tử cơ sở $e_i$ của $H_2(W_L)$ được thay bằng $e_i + m e_j$. Vậy
 $$ Q_L' = P^{\mathsf{T}} Q_L P , \qquad n_i' = n_i + n_j + 2m \operatorname{lk}(K_i, K_j) . $$ {#eq:hndl-slide-form}
+
 ## Ví dụ
 
 ::: example ex:hndl-framed-unknot (Nút tầm thường với khung pháp $n$)

@@ -1,0 +1,5 @@
+title: "Strong solutions of stochastic differential equations"
+budget: 32
+concepts: [stochastic-differential-equation, strong-solution-sde, pathwise-uniqueness, stochastic-flow, geometric-brownian-motion, euler-maruyama-scheme]
+figures: [p6-ssde-gbm, p6-ssde-picard, p6-ssde-flow, p6-ssde-ou, p6-ssde-bridge, p6-ssde-explosion, p6-ssde-cir, p6-ssde-sqrt, p6-ssde-euler-error]
+sources: [ito1946, ito1951b, maruyama1955, yamadawatanabe1971, milstein1974, hasminskii1980, coxingersollross1985, kunita1990, karatzasshreve1991, revuzyor1999, oksendal2003, kloedenplaten1992, legall2016, mathlib2026]
