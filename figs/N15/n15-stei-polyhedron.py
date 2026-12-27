@@ -43,7 +43,7 @@ def draw(a, b):
     t = np.linspace(0, 2 * np.pi, 90)
     m = (1 + R3) / 2
     a.path(np.column_stack([m + 0.62 * np.cos(t), 0.5 * np.sin(t)]), color="accent", width=0.8, dash="dashed")
-    a.label((m, 0), "K", pos="below", size="footnotesize", gap=4)
+    a.label((1.1, 0), "K", pos="above", size="footnotesize", gap=3)
     a.label((m + 0.62 * np.cos(0.9), 0.5 * np.sin(0.9)), "U", pos="above right", size="footnotesize", gap=2)
     b.label((2.35, 0), "f_1", pos="right", gap=3)
     b.label((0, 2.25), "f_2", pos="right", gap=4)

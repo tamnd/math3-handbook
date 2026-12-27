@@ -44,7 +44,7 @@ def draw(a):
     a.path(np.column_stack([X2, new(X2)]), color="ink", width=1.2)
     a.path(np.column_stack([X1, old(X1)]), color="accent", width=1.4, dash="dashed")
     a.label((X2[-1], new(X2[-1])), r"v_{\nu + 1}", pos="right", gap=4)
-    a.label((-1.2, old(-1.2)), r"v_\nu - z_\nu", pos="below left", color="accent", gap=5)
+    a.label((-0.95, 0.76), r"v_\nu - z_\nu", pos="below", color="accent", gap=0)
     y = -1.55
     a.path([(-K1 - R, y), (K1 + R, y)], color="muted", width=0.6)
     a.path(np.column_stack([X1, y + small(X1)]), color="accent", width=1.2)
