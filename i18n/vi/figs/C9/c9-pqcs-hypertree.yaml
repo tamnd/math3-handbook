@@ -1,0 +1,8 @@
+# The labels of figs/C9/c9-pqcs-hypertree.py in Vietnamese.
+'layer 0': 'tầng 0'
+'layer 1': 'tầng 1'
+'layer 2': 'tầng 2'
+'$\text{public key}$': '$\text{khóa công khai}$'
+'a FORS key, here of 3 trees': 'một khóa FORS, ở đây gồm 3 cây'
+alt:
+  c9-pqcs-hypertree: "Ba hàng tam giác, mỗi tam giác là một cây có bốn lá. Hàng trên cùng có một cây, và gốc của cây này ở đỉnh là khóa công khai. Hàng giữa có bốn cây và hàng dưới cùng có mười sáu cây. Các đường mảnh nối mỗi lá của một cây với gốc của một cây ở hàng bên dưới. Một đường đi được vẽ bằng màu nhấn: lá thứ hai của cây trên cùng ký gốc của cây thứ hai ở hàng giữa, và lá thứ ba của cây đó ký gốc của cây thứ bảy ở hàng dưới cùng. Lá thứ hai của cây này ký khóa công khai của một khóa FORS, được vẽ ở bên dưới thành ba cây nhỏ mà các gốc được băm thành một giá trị."

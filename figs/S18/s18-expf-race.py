@@ -34,10 +34,10 @@ def race(a, b):
     a.caption = "the square"
     halo_axes(b, -0.3, 12.6, 0, 4300, ylabel="", xticks=[2, 4, 6, 8, 10, 12], yticks=[1000, 2000, 3000, 4000])
     b.function(lambda x: x * x, 0, 12, n=301, color="muted")
-    b.function(lambda x: x ** 3, 0, 4200 ** (1 / 3), n=301, color="ink")
+    b.function(lambda x: x ** 3, 0, 12, n=301, color="ink")
     b.function(lambda x: 2 ** x, 0, 12.0, n=301, color="accent")
     b.point((C2, C2 ** 3), color="ink", label=r"x \approx 9.94", pos="left")
     b.label((12, 144), "x^2", pos="above", color="muted")
-    b.label((4200 ** (1 / 3), 4200), "x^3", pos="left", color="ink")
+    b.label((12, 1728), "x^3", pos="right", color="ink")
     b.label((12, 4096), "2^x", pos="right", color="accent")
     b.caption = "the square and the cube"

@@ -28,7 +28,7 @@ assert abs(math.degrees(math.atan2(SQ[2][1], SQ[2][0])) - 45) < 1e-9
 assert abs(math.degrees(math.atan2(IM[2][1], IM[2][0])) - 45) > 15
 
 
-@figure("s12-mov-not-rigid", size=(WIDE, 1.7), panels=2, share=True, ratios=(1, 1.6), alt="Two pictures on squared paper. In the first a square ABCD with sides 2 and its diagonal AC. In the second the image under the rule x to 2x: a rectangle with sides 4 and 2, with a longer and flatter diagonal.")
+@figure("s12-mov-not-rigid", size=(WIDE, 1.7), panels=2, share=True, ratios=(1, 1.6), alt="Two pictures. In the first a square ABCD with sides 2 and its diagonal AC. In the second the image under the rule x to 2x: a rectangle with sides 4 and 2, with a longer and flatter diagonal.")
 def mov_not_rigid(a, b):
     for c, pts, img, names in ((a, SQ, False, "ABCD"), (b, IM, True, "ABCD")):
         c.grid(0, 4 if img else 2, 0, 2, 0.5)

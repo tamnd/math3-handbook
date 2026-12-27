@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.29pt" height="130.12pt" viewBox="0 0 374.29 130.12">
 <!-- figure s24-rfc-pieces from figs/S24/s24-rfc-pieces.py, function pieces; fig:rfc-pieces -->
-<metadata id="m3-figure">{"name": "s24-rfc-pieces", "source": "figs/S24/s24-rfc-pieces.py", "function": "pieces", "labels": ["fig:rfc-pieces"], "sha256": "47162770cb35fb980d194ffbb5bc7606af47693d514dadc283121252a00104d0", "alt": "Two panels with x from -1 to 8 and y from 0 to 1.6. Panel a: a shaded band below the x-axis, a dot at the origin, a short steep stroke at the upper left near the y-axis, and a short flat stroke near the x-axis on the right, with the words 'above the axis'. Panel b: dots at the table values, such as 0.41 at x = -0.5, 0.37 at x = 1, 0.54 at x = 2, 0.45 at x = 3 and 0.02 at x = 8, joined by a smooth curve with a hump at x = 2."}</metadata>
+<metadata id="m3-figure">{"name": "s24-rfc-pieces", "source": "figs/S24/s24-rfc-pieces.py", "function": "pieces", "labels": ["fig:rfc-pieces"], "sha256": "00b21a0307f48860e0c67e74f47e95444ae321a3d5320f7a9bc4fff3fb3e75be", "alt": "Two panels with x from -1 to 8 and y from 0 to 1.6. Panel a: a shaded band below the x-axis, a dot at the origin, a short steep stroke at the upper left near the y-axis, and a short flat stroke near the x-axis on the right, with the words 'positive for x not 0' above the axis and 'never below the axis' in the band. Panel b: dots at the table values, such as 0.41 at x = -0.5, 0.37 at x = 1, 0.54 at x = 2, 0.45 at x = 3 and 0.02 at x = 8, joined by a smooth curve with a hump at x = 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

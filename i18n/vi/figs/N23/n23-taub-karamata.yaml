@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-taub-karamata.py in Vietnamese.
+alt:
+  n23-taub-karamata: "Đồ thị nét đậm bằng 0 cho đến 1/e, tại đó nhảy lên độ cao e, rồi đi xuống đến 1 tại t = 1. Một đường cong ở phía trên có các sóng nhỏ trên phần mà đồ thị bằng 0, đi lên đến khoảng 2.86 ở gần bước nhảy, rồi nằm sát đồ thị. Một đường cong ở phía dưới cũng có các sóng nhỏ, một số sóng xuống dưới 0, và đi lên đến khoảng 1.7 sau bước nhảy."

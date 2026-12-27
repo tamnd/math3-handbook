@@ -24,7 +24,7 @@ assert dist(K[0], K[1]) == dist(K[0], K[3]) and abs(dist(K[2], K[1]) - dist(K[2]
 assert dist(mid(K[1], K[3]), P(1, 0)) < 1e-9
 
 
-@figure("s12-cng-special", size=(WIDE, 1.4), panels=3, alt="Three panels. First, a rectangle with four right angles and both diagonals, each diagonal with two strokes. Second, a rhombus with four equal sides and its diagonals crossing at a right angle. Third, a kite ABCD with AB equal to AD and CB equal to CD; the diagonal AC crosses BD at its midpoint at a right angle.")
+@figure("s12-cng-special", size=(WIDE, 1.4), panels=3, alt="Three panels. First, a rectangle with four right angles and both diagonals, with two strokes on each half. Second, a rhombus with four equal sides and its diagonals crossing at a right angle. Third, a kite ABCD with AB equal to AD and CB equal to CD; the diagonal AC crosses BD at its midpoint at a right angle.")
 def special(a, b, c):
     draw_tri(a, R)
     for i in range(4):

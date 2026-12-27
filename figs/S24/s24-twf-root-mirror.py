@@ -13,10 +13,10 @@ assert p[0] ** 2 == p[1] and math.isclose(math.sqrt(q[0]), q[1])
 mid = ((p[0] + q[0]) / 2, (p[1] + q[1]) / 2)
 assert mid[0] == mid[1]
 
-ALT = ("The right half of the parabola y = x squared, drawn in grey, and the curve y = square root of x, drawn in "
-       "colour, both starting at the origin and meeting again at (1, 1). The dashed line y = x lies between them. "
-       "A short segment joins the point (1.5, 2.25) on the parabola to the point (2.25, 1.5) on the root curve; "
-       "the dashed line cuts it in the middle at a right angle.")
+ALT = ("The right half of the parabola y = x squared, drawn in black, and the curve y = square root of x, drawn in "
+       "colour, both starting at the origin and meeting again at (1, 1). The dashed line y = x lies between them. A "
+       "short segment joins the point (1.5, 2.25) on the parabola to the point (2.25, 1.5) on the root curve; the "
+       "dashed line cuts it in the middle at a right angle.")
 
 
 @figure("s24-twf-root-mirror", size=(HALF, 2.6), alt=ALT)

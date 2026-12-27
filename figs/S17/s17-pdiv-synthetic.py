@@ -20,7 +20,7 @@ for x in range(-4, 5):
 W, H = 1.3, 0.8
 
 
-@figure("s17-pdiv-synthetic", size=(WIDE, 2.2), alt="A table of three rows. On the left stands 3. The top row reads 2, minus 5, 1, minus 4. The middle row reads 6, 3, 12, each under a coefficient. Below a line, the bottom row reads 2, 1, 4 and, in a box, 8. Slanted arrows go from each bottom number to the middle number of the next column, and down arrows go through each column.")
+@figure("s17-pdiv-synthetic", size=(WIDE, 2.2), alt="A table of three rows. On the left stands 3. The top row reads 2, minus 5, 1, minus 4. The middle row reads 6, 3, 12, each under a coefficient. Below a line, the bottom row reads 2, 1, 4 and, in a box, 8. Slanted arrows go from each bottom number to the middle number of the next column, and one down arrow goes through the first column.")
 def table(c):
     c.label((-0.75, 0), str(A), pos="center")
     c.segment((-0.4, 0.4), (-0.4, -1.3), width=0.6)
