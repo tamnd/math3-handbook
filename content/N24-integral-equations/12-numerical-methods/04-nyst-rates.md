@@ -102,7 +102,7 @@ The number $.17021742$ has a meaning. Scale a large random Hermitian matrix so t
 
 ## The lamps
 
-The equation @eq:volt-lamps for the lamps is $u(t) = g(t) + \int_0^t k(t, s) u(s) \, ds$. As an equation on $[0, T]$ it has the kernel $k(t, s)$ for $s \le t$ and 0 for $s > t$. In general this kernel has a jump on the diagonal, and the theorems of this section do not apply. The algorithm @alg:volt-trapezoid uses for each $t_i$ the trapezoid rule on $[0, t_i]$. For this method a direct proof is short.
+The equation @eq:volt-lamps for the lamps is $u(t) = g(t) + \int_0^t k(t, s) u(s) \, ds$. As an equation on $[0, T]$ it has the kernel $k(t, s)$ for $s \le t$ and 0 for $s > t$. In general this kernel has a jump on the diagonal, and the theorems of this section do not apply. For each $t_i$ @alg:volt-trapezoid uses the trapezoid rule on $[0, t_i]$. For this method a direct proof is short.
 
 ::: proposition prop:nyst-volterra (The trapezoid rule for a Volterra equation) {lean="none: the library has no Volterra equations"}
 Let $k$ have continuous derivatives up to the order 2 for $0 \le s \le t \le T$, with $|k| \le M$, and let $g \in C^2[0, T]$. Let $u = g + Ku$, let $h = \frac Tm$ with $hM \le 1$, let $u_0 = g(0)$, and for $i = 1, \dots, m$ let

@@ -66,7 +66,7 @@ return u
 The first step costs $n^2$ values of the kernel and about $\frac13 n^3$ multiplications. Each point of the second step costs $n$ values of the kernel.
 :::
 
-The matrix $I - A$ is also the matrix of @alg:fdet-matrix. So one elimination gives the solution and an approximation of the determinant $D$. The method is the algorithm @alg:fred-nystrom of N7, where it was used without a proof. Part 4 says that the system is as well conditioned as the equation: if $\lVert K_n \rVert$ and $\lVert (I - K_n)^{-1} \rVert$ stay bounded, then so do the condition numbers of the matrices. For the kernel of Section 1 and the trapezoid rule with 1 to 64 steps the condition numbers in the maximum norm are between 5.0 and 6.8.
+The matrix $I - A$ is also the matrix of @alg:fdet-matrix. So one elimination gives the solution and an approximation of the determinant $D$. The method is @alg:fred-nystrom, which N7 used without a proof. Part 4 says that the system is as well conditioned as the equation: if $\lVert K_n \rVert$ and $\lVert (I - K_n)^{-1} \rVert$ stay bounded, then so do the condition numbers of the matrices. For the kernel of Section 1 and the trapezoid rule with 1 to 64 steps the condition numbers in the maximum norm are between 5.0 and 6.8.
 
 The planned volume *Randomized Numerical Linear Algebra* uses the name of Nyström for another method. There a large matrix is replaced by one of low rank, made from a few of its columns.
 

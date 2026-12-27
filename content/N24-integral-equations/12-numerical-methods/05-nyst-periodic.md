@@ -34,7 +34,7 @@ The formula @eq:nyst-aliasing is the periodic form of @prop:cif-trapezoid-error,
 ::: example ex:nyst-strip (The kernel at one point)
 Let $f(t) = \frac{1}{5 - 3 \cos t}$. The denominator is 0 for $\cos t = \frac53$, that is for $e^{it} = 3$ or $e^{it} = \frac13$. So the poles nearest to the real axis are $\pm i \log 3$, and $a$ can be each number below $\log 3$. The geometric series gives
 $$ f(t) = \frac14 \sum_{m \in \mathbb{Z}} 3^{-|m|} e^{imt} , \qquad T_N f - \frac\pi2 = \frac\pi2 \cdot \frac{2}{3^N - 1} = \frac{\pi}{3^N - 1} . $$
-For $N = 20$ the error is $9.0 \cdot 10^{-10}$. Each new node divides the error by 3.
+For $N = 20$ the error is $9.0 \cdot 10^{-10}$. Each new node divides the error by 3. @fig:nyst-strip shows the strip with its poles.
 :::
 
 ::: figure fig:nyst-strip {fig=n24-nyst-strip width=0.95}
