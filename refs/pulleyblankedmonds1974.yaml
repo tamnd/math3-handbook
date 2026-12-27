@@ -1,0 +1,12 @@
+key: pulleyblankedmonds1974
+type: incollection
+authors: [W. Pulleyblank, Jack Edmonds]
+title: Facets of 1-matching polyhedra
+booktitle: "Hypergraph Seminar"
+series: Lecture Notes in Mathematics
+publisher: Springer
+year: 1974
+pages: 214-242
+doi: 10.1007/BFb0066196
+open: false
+note: Determines which inequalities of the matching polytope of a graph are facets.

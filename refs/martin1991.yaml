@@ -1,0 +1,12 @@
+key: martin1991
+type: article
+authors: [R. Kipp Martin]
+title: Using separation algorithms to generate mixed integer model reformulations
+journal: Operations Research Letters
+volume: 10
+number: 3
+year: 1991
+pages: 119-128
+doi: 10.1016/0167-6377(91)90028-N
+open: false
+note: Turns a linear program that separates into an extended formulation, with the spanning trees as an example.
