@@ -61,7 +61,7 @@ $$ f(A \cap B) + f(A \cup B) = \hat f(\chi^A + \chi^B) = 2 \hat f \bigl( \tfrac1
 So to minimize a submodular function on $2^n$ sets is to minimize a convex function on a cube, with the same value and with a rounding that loses nothing. The next section turns this into a theorem with a certificate. And the formula @eq:subm-support says more: the base polytope and the extension determine each other. A linear function on $B(f)$ is maximized by the greedy algorithm, and its best values are the values of $\hat f$.
 
 ::: pitfall pit:subm-extension-convex (The extension exists for each function)
-It is not correct that each function on sets gives a convex extension. Take $f(\{1\}) = f(\{2\}) = 1$ and $f(\{1, 2\}) = 3$. At $(\tfrac12, \tfrac12)$ the extension is $\tfrac32$. But the point is the mean of $(1, 0)$ and $(0, 1)$, where the values are 1. The largest $wx$ over $x_1 \le 1$, $x_2 \le 1$ and $x_1 + x_2 = 3$ does not exist, since no $x$ fits.
+It is not correct that each function on sets gives a convex extension. Take $f(\{1\}) = f(\{2\}) = 1$ and $f(\{1, 2\}) = 3$. At $(\tfrac12, \tfrac12)$ the extension is $\tfrac32$. But the point is the mean of $(1, 0)$ and $(0, 1)$, where the values are 1. The formula @eq:subm-support fails too: no $x$ satisfies $x_1 \le 1$, $x_2 \le 1$ and $x_1 + x_2 = 3$, so $B(f)$ is empty.
 :::
 
 ::: check chk:subm-lovasz-extension
