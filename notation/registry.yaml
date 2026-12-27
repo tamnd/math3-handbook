@@ -666,6 +666,8 @@ symbols:
         meaning: 'the hypersurface over a curve \gamma in the quarter plane, as M_\gamma'
       - scope: P6
         meaning: 'a continuous local martingale at the time t, as M_t'
+      - scope: F13/04-gentzen
+        meaning: 'the set of the numbers whose place in a well-founded order is below the ordinal \gamma, as M_\gamma'
   - latex: 'C_{.}'
     meaning: the cofactor (-1)^{i+j} M_{ij} of a square matrix
     concept: cofactor
@@ -1780,6 +1782,8 @@ symbols:
         meaning: 'the length of the second fundamental form of a hypersurface, the root of the sum of the squares of the principal curvatures, as \lvert A \rvert, and the length of its derivative, as \lvert \nabla A \rvert; for a vector the Euclidean length'
       - scope: F8/01-structures-theories
         meaning: 'the size of a set or of a structure; for a language \mathcal{L}, the number of its formulas, at least \aleph_0'
+      - scope: F13/04-gentzen
+        meaning: 'the place of a number n in a well-founded relation, an ordinal, as |n|'
   - latex: '\arg .'
     meaning: the principal argument of a nonzero complex number, in the interval -\pi < \arg z \le \pi
     concept: principal-argument
@@ -3634,6 +3638,8 @@ symbols:
         meaning: 'the error \{\mu_\xi, \mu_\zeta\} - \mu_{[\xi, \zeta]} of a moment map \mu, as c(\xi, \zeta)'
       - scope: N24/05-boundary-integral-equations
         meaning: 'the logarithmic capacity of a closed curve \Gamma, as c(\Gamma)'
+      - scope: F13/04-gentzen
+        meaning: 'a bound for the cut rank of the derivation with the name h, as c(h)'
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -3784,6 +3790,8 @@ symbols:
         meaning: the class of (u^2 - 1)/8 modulo 2 for a unit u of Z_2, as o(u)
       - scope: F13
         meaning: 'the ordinal that is the value of the expression a, as o(a)'
+      - scope: F13/04-gentzen
+        meaning: 'the ordinal of the derivation with the name h, a code, as o(h)'
   - latex: 'O(.)'
     meaning: a function that is at most a constant times g near a point, as f(x) = O(g(x)) for x \to a
     concept: little-o-at-point
@@ -4779,6 +4787,8 @@ symbols:
         meaning: the endomorphism ring of an elliptic curve E
       - scope: F14
         meaning: 'the endomorphisms of an object of a monoidal category; those of the unit object I are the scalars, as \operatorname{End}(I)'
+      - scope: F13/04-gentzen
+        meaning: 'the last sequent of an infinite derivation that is given by its name'
   - latex: '[. : .]'
     meaning: the degree of a field extension
     concept: extension-degree
@@ -5923,6 +5933,8 @@ symbols:
         meaning: 'the language \mathcal{L}_K of the vector spaces over a field K'
       - scope: F8/04-quantifier-elimination
         meaning: 'the language \mathcal{L}_K of the vector spaces over K, and the language \mathcal{L}_{\mathbb{Z}} with +, <, 0, 1 and D_n for n \geq 2'
+      - scope: F13/04-gentzen
+        meaning: 'the language \mathcal{L}_A of arithmetic, and \mathcal{L}_A(X) with a set variable X'
   - latex: '\operatorname{At}(.)'
     meaning: the set of the atoms of a Boolean algebra
     concept: boolean-atom
@@ -18877,6 +18889,40 @@ symbols:
     volume: F13
   - latex: '<_{\mathrm{m}}'
     meaning: 'the multiset order, one or more moves that replace an element by finitely many smaller elements'
+    volume: F13
+  # F13 Proof Theory, Chapter 4
+  - latex: '\mathsf{PA}(X)'
+    meaning: 'Peano arithmetic with one set variable X, a unary relation sign that may occur in the axioms of induction'
+    concept: peano-arithmetic
+    volume: F13
+  - latex: '\mathrm{Prog}_{.}(X)'
+    meaning: 'the formula that says that X contains each number whose predecessors in a relation \sqsubset it contains, as \mathrm{Prog}_\sqsubset(X)'
+    volume: F13
+  - latex: '\mathrm{TI}_{.}(X)'
+    meaning: 'transfinite induction for the set X along a relation \sqsubset on the numbers, as \mathrm{TI}_\sqsubset(X)'
+    volume: F13
+  - latex: '\prec_{.}'
+    meaning: 'the order of the codes below the code \alpha, a relation on all numbers, as \prec_\alpha'
+    volume: F13
+  - latex: 'A''(\xi)'
+    meaning: 'the Gentzen jump of a formula A: if A holds below \eta, then it holds below \eta + \omega^\xi, for all codes \eta'
+    concept: gentzen-jump
+    volume: F13
+  - latex: 'h[n]'
+    meaning: 'the name of the premise number n of the last rule of the infinite derivation with the name h'
+    concept: infinitary-derivation
+    volume: F13
+  - latex: '\mathsf{I}_C^k(h)'
+    meaning: 'the name of the derivation that inversion makes from h, with the part number k of the formula C in the place of C'
+    concept: infinitary-derivation
+    volume: F13
+  - latex: '\mathsf{R}_C(h_0, h_1)'
+    meaning: 'the name of the derivation that the reduction lemma makes from h_0 and h_1 in the place of a cut on C'
+    concept: infinitary-derivation
+    volume: F13
+  - latex: '\mathsf{E} h'
+    meaning: 'the name of the derivation that one step of cut elimination makes from h'
+    concept: infinitary-derivation
     volume: F13
   # F8 Model Theory, Chapter 2
   - latex: '[X]^k'
