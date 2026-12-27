@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="312.4pt" height="157.97pt" viewBox="0 0 312.4 157.97">
 <!-- figure n23-smby-grandi from figs/N23/n23-smby-grandi.py, function grandi; fig:smby-grandi -->
-<metadata id="m3-figure">{"name": "n23-smby-grandi", "source": "figs/N23/n23-smby-grandi.py", "function": "grandi", "labels": ["fig:smby-grandi"], "sha256": "278112c97277971dbeaa22e3208e842fe516ebe09066bf0548a223c70ebab038", "alt": "A picture over n from 0 to 20. Hollow circles jump between the heights 1 and 0. Dots start at 1 and come close to the height 1/2, on it for each odd n and a little above it for each even n. Squares lie on the height 1/2 from n = 1 on. A smooth curve falls from 1 toward 1/2."}</metadata>
+<metadata id="m3-figure">{"name": "n23-smby-grandi", "source": "figs/N23/n23-smby-grandi.py", "function": "grandi", "labels": ["fig:smby-grandi"], "sha256": "a53cab5afb480981d33a8dd84e1a65d0be6e79494e61c9b1e368a58ebca85448", "alt": "A picture over n from 0 to 20. Hollow circles jump between the heights 1 and 0. Dots from n = 1 on come close to the height 1/2, on it for each odd n and a little above it for each even n. Squares lie on the height 1/2 from n = 1 on. A smooth curve falls from 1 toward 1/2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
