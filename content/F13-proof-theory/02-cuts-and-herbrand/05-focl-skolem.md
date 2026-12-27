@@ -52,7 +52,7 @@ We first look at the drinker. The valid instances are $D(c) \to D(f(c))$ and $D(
 | $\forall y \, (D(c) \to D(y)), \ S$ | for all, with the eigenvariable $a$ |
 | $S$ | exists, with the term $c$ |
 
-The order matters. The variable $a$ occurs in the second formula, so the step for $a$ must wait. The variable $b$ stands for the larger term, and it can go first. This is the rule in general.
+The order matters. The variable $a$ occurs in the second formula, so the step for $a$ must wait. The variable $b$ stands for the larger term, and it can go first.
 
 ::: proof
 Let $I$ be the given set of instances. A *Herbrand term* is a closed term that begins with one of the new symbols $f_j$. Choose a different variable $v_s$ for each Herbrand term $s$. For a closed term $t$, let $t^\circ$ be $t$ with each largest Herbrand term $s$ in it replaced by $v_s$. Do the same in all formulas of $I$. The result $I^\circ$ is valid too: in formulas without the sign $=$ validity depends only on which atoms are equal, by consequence (c) of @lem:focl-axioms, and equal atoms stay equal.
@@ -95,7 +95,7 @@ $$ \forall \vec x \, \bigl( \exists y \, \varphi(\vec x, y) \to \varphi(\vec x, 
 Let $T$ be a theory in $\mathcal{L}$. Put $\mathcal{L}_0 = \mathcal{L}$, and let $\mathcal{L}_{i+1}$ be $\mathcal{L}_i$ with a Skolem function symbol for each formula $\exists y \, \varphi$ of $\mathcal{L}_i$ that has none yet. The **Skolemization** $T^S$ of $T$ is $T$ with the Skolem axioms of all these symbols, in the union of the languages $\mathcal{L}_i$.
 :::
 
-In F2 a Skolem function was a function on a structure (@def:lsk-skolem-function). Here $f_\varphi$ is a symbol, and an axiom says what it does. The languages $\mathcal{L}_i$ are needed because a formula with $f_\varphi$ can have existential quantifiers of its own. In $T^S$ each formula is equivalent to one without quantifiers: $\exists y \, \varphi$ is equivalent to $\varphi(\vec x, f_\varphi(\vec x))$, and one goes from the inside out. The price is a large language.
+In F2 a Skolem function was a function on a structure (@def:lsk-skolem-function). Here $f_\varphi$ is a symbol, and an axiom says what it does. The languages $\mathcal{L}_i$ are needed because a formula with $f_\varphi$ can have existential quantifiers of its own. In $T^S$ each formula is equivalent to one without quantifiers: $\exists y \, \varphi$ is equivalent to $\varphi(\vec x, f_\varphi(\vec x))$, and one goes from the inside out.
 
 ::: theorem thm:focl-skolem-conservative (Skolem functions are conservative) {lean="none: Mathlib has Skolem functions, but not this statement on theories"}
 Let $T$ be a theory in $\mathcal{L}$.

@@ -124,8 +124,6 @@ In the last case another rule infers $\Gamma, A \wedge B$. Each premise lies in 
 *Parts 4 and 5.* The induction is the same, and only the case of the main formula changes. For $\forall x \, A$ the premise lies in $\Gamma, \forall x \, A, A[y/x]$. The variable $y$ is not free in $\Gamma, \forall x \, A$. We substitute $t$ for $y$ and get $\vdash^{a-1}_{\rho} \Gamma, \forall x \, A, A[t/x]$, and the induction hypothesis removes $\forall x \, A$. For $A \vee B$ the premise has one of $A$ and $B$. We add the other one by part 1 and use the induction hypothesis for the context $\Gamma, A, B$.
 :::
 
-A rule may keep its main formula, and then the premise still has the formula that we want to remove. The induction hypothesis removes it, at no cost in height. This is why we prove the lemma for all contexts $\Gamma$ at once.
-
 ::: lemma lem:focl-identity (Each formula or its negation) {lean="none: the calculus is not in Mathlib"}
 For each formula $A$ and each sequent $\Gamma$, $\vdash^{2 \operatorname{rk}(A)}_{0} \Gamma, A, \neg A$.
 :::

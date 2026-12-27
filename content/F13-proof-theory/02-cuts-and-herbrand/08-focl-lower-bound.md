@@ -54,7 +54,7 @@ We show $\exists z_2 \, \exists z_1 \, \exists z_0 \, (R(0, 0, z_2) \wedge R(0, 
 2. Use $A_1(z_2)$ for $y = 0$. Since $A_0(0)$ holds, there is $z_1$ with $A_0(z_1)$ and $R(0, z_2, z_1)$.
 3. Use $A_0(z_1)$ for $y = 0$. There is $z_0$ with $R(0, z_1, z_0)$.
 
-No number is computed. The point $z_1$ comes with the property that the next step needs. In the calculus the whole derivation, with the proofs of $A_0(0)$, $A_1(0)$ and $A_2(0)$, has height 27 and 93 sequents. The derivation without cuts must use the instances $R(0, 0, S0)$, $R(S0, 0, SS0)$, $R(SS0, 0, SSS0)$ and $R(SSS0, 0, SSSS0)$ of the first axiom.
+The point $z_1$ comes with the property that the next step needs. In the calculus the whole derivation, with the proofs of $A_0(0)$, $A_1(0)$ and $A_2(0)$, has height 27 and 93 sequents. The derivation without cuts must use the instances $R(0, 0, S0)$, $R(S0, 0, SS0)$, $R(SS0, 0, SSS0)$ and $R(SSS0, 0, SSSS0)$ of the first axiom.
 :::
 
 ::: proof {of=thm:focl-lower-bound}
@@ -95,7 +95,7 @@ The program of @sec:focl-computing builds the short derivation, checks each step
 | 3 | 33 | 195 | 16 | 16 | 104 | 186 |
 | 4 | 41 | 393 | 65536 | not run | not run | not run |
 
-The elimination finds exactly the $2_k$ instances that the theorem asks for. For $k \leq 2$ the derivation without cuts is smaller than the one with the cut. For $k = 4$ it has at least 65536 steps for $\exists$, while the derivation with the cut has 393 sequents. For $k = 5$ no computer can write it down. The upper bound of @thm:focl-cut-elimination has more levels, since the cut formula has rank $4k + 2$: it is a tower of $4k + 3$ exponentials.
+The elimination finds exactly the $2_k$ instances that the theorem asks for. For $k \leq 2$ the derivation without cuts is smaller than the one with the cut. For $k = 4$ it has at least 65536 steps for $\exists$, while the derivation with the cut has 393 sequents. The upper bound of @thm:focl-cut-elimination has more levels, since the cut formula has rank $4k + 2$: it is a tower of $4k + 3$ exponentials.
 
 ::: check chk:focl-lower-bound
 1. What do the numbers $z_2, z_1, z_0$ in $C_2$ have to be under the reading $z = y + 2^x$?

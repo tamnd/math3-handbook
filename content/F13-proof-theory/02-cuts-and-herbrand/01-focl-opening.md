@@ -20,7 +20,7 @@ follows from the two facts by a truth table with one free entry. No quantifier i
 
 No single pair of terms can replace the two. To see this, build structures from the terms: the universe is the set of all terms made from $s$ and $p$, and each term stands for itself. In the first structure, $Q$ holds for $p(p(s, s), s)$ only. The two facts are true, and $E(t, u)$ is true only if $p(t, u)$ is the term $p(p(s, s), s)$, so only for the pair $(p(s, s), s)$. In the second structure, $Q$ holds for each term that begins with $p$. The two facts are true again, and $E(t, u)$ needs $\neg Q(t)$ and $\neg Q(u)$, so $t = u = s$. A pair that is right in both structures does not exist. The proof could not give one answer, since its two facts do not decide which answer is right.
 
-(For the real numbers the question is decided. By a theorem of Gelfond and Schneider $\sqrt 2^{\sqrt 2}$ is irrational [@gelfond1934]. So the second pair is right and the first is not. The proof of that theorem is much harder.)
+(For the real numbers the question is decided. By a theorem of Gelfond and Schneider $\sqrt 2^{\sqrt 2}$ is irrational [@gelfond1934]. So the second pair is right and the first is not.)
 
 ## The question of this chapter
 

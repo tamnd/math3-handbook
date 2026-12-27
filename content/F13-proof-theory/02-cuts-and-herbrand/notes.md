@@ -18,7 +18,7 @@ That the towers cannot be avoided was proved independently by Statman [@statman1
 
 Chapter 4 uses this calculus with one new rule for numbers, which has infinitely many premises. The heights are then ordinals, and the same reduction lemma bounds them by ordinal sums. Induction is no axiom there, and so the cuts can go again. In arithmetic with finite derivations they cannot all go: Chapter 8 keeps the cuts on a small class of formulas and reads bounds from what is left.
 
-The planned volume F22 takes terms and bounds out of proofs in analysis. Its first tool is the method of @sec:focl-herbrand. The search of @sec:focl-computing is the start of automated proof. Programs for this use resolution: they find the terms by solving equations between terms, and do not list all of them.
+The planned volume F22 takes terms and bounds out of proofs in analysis. Its first tool is the method of @sec:focl-herbrand. The search of @sec:focl-computing is the start of automated proof. Programs for this use resolution, which finds the terms by solving equations between terms.
 
 ## Other books
 

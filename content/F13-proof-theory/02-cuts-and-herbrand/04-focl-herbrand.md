@@ -64,7 +64,7 @@ is valid, by a truth table for the three atoms $Q(s)$, $Q(p(s, s))$ and $Q(p(p(s
 ::: example ex:focl-successor (One term is not enough)
 The derivation in @ex:focl-two-terms has two steps for $\exists$, with the terms $c$ and $f(c)$. So
 $$ (P(c) \to P(f(c))) \ \vee \ (P(f(c)) \to P(f(f(c)))) $$
-is valid. This is easy to check: if the first member is false, then $P(f(c))$ is false, and the second member is true. No single closed term $t$ is enough. Take the structure whose elements are the terms $c, f(c), f(f(c)), \dots$, each with itself as value, and let $P$ hold for $t$ only. Then $P(t) \to P(f(t))$ is false. @fig:focl-herbrand marks the two terms in the derivation.
+is valid. If the first member is false, then $P(f(c))$ is false, and the second member is true. No single closed term $t$ is enough. Take the structure whose elements are the terms $c, f(c), f(f(c)), \dots$, each with itself as value, and let $P$ hold for $t$ only. Then $P(t) \to P(f(t))$ is false. @fig:focl-herbrand marks the two terms in the derivation.
 :::
 
 ::: figure fig:focl-herbrand {fig=f13-focl-herbrand width=1.0}
@@ -79,7 +79,7 @@ The theorem needs universal axioms. From $U = \{\exists x \, P(x)\}$ we get $\ex
 
 The theorem gives a method to find the list with no derivation in hand. List all closed terms, those of small depth first. For $k = 0, 1, 2, \dots$ take all instances of the matrices with terms of depth at most $k$, and test by @lem:focl-quantifier-free whether they are valid together. If $\exists \vec x \, A$ follows from finitely many universal sentences, then the search ends with a list. @sec:focl-computing has the program.
 
-If $\exists \vec x \, A$ does not follow, the search runs for ever, unless there are only finitely many closed terms. So for a language with constants and no other function symbols the search is a decision method. In general it is not, and @prop:focl-no-bound will show that no program can tell in advance how large the depth of the terms must be. What we have is one half: a "yes" is found after finite time.
+If $\exists \vec x \, A$ does not follow, the search runs for ever, unless there are only finitely many closed terms. So for a language with constants and no other function symbols the search is a decision method. In general it is not, and @prop:focl-no-bound will show that no program can tell in advance how large the depth of the terms must be.
 
 ::: check chk:focl-herbrand
 1. Let $c$ and $d$ be constants. Find a Herbrand disjunction for $\exists x \, (P(x) \to P(c) \wedge P(d))$. How many members does it need?
