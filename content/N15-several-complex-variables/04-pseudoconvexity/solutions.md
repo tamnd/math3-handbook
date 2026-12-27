@@ -184,13 +184,13 @@ Let $a > 0$, and let $L_\rho = 0$ at a complex tangent vector $(s, t)$ at a boun
 ::: solution exr:plsh-removable
 *Part 1.* First, $V < \infty$, and $V$ is upper semicontinuous. At points outside the closed set $E$ this is clear. Let $a \in E$ and $c > V(a)$. There is a ball around $a$ with $v < c' < c$ on its points outside $E$, and then $V \le c' < c$ on the whole ball.
 
-We show the mean value inequality for small circles around $a$. Let $B$ be a ball around $a$ on which $\lvert g \rvert < 1$ and $V \le M$. We consider $w$ so small that $a + \tau w \in B$ for $\lvert \tau \rvert \le 1$.
+We show the mean value inequality for small circles. Outside $E$ it is clear. Let $a \in E$, and let $B$ be a ball around $a$ on which $g$ is bounded and $V \le M$. We multiply $g$ by a small constant, so that $\lvert g \rvert < 1$ on $B$.
 
 For $j \ge 1$ let $v_j = v + \frac1j \log \lvert g \rvert$ on $B \setminus E$ and $v_j = -\infty$ on $B \cap E$. Since $v \le M$ on $B \setminus E$, the function $v_j$ is upper semicontinuous. At points of $E$ the mean value inequality is trivial, and at the other points it holds for small circles. So $v_j \in \operatorname{PSH}(B)$, and $v_j \le V$.
 
-Let $a \notin E$. Then $v_j(a)$ is at most the mean of $v_j$, and so at most the mean of $V$ over the circle $a + e^{i\theta} w$. For $j \to \infty$ we have $v_j(a) \to v(a) = V(a)$.
+Let $b \in B \setminus E$, and let $b + \tau w \in B$ for $\lvert \tau \rvert \le 1$. Then $v_j(b)$ is at most the mean of $v_j$, and so at most the mean of $V$ over the circle $b + e^{i\theta} w$. For $j \to \infty$ we have $v_j(b) \to v(b) = V(b)$.
 
-Let $a \in E$. Choose $a_k \to a$ with $a_k \notin E$ and $v(a_k) \to V(a)$. For large $k$ the inequality holds for $a_k$ and $w$. The functions $M - V(a_k + e^{i\theta} w)$ are $\ge 0$, so Fatou's lemma gives
+Now let $a + \tau w \in B$ for $\lvert \tau \rvert \le 1$. Choose $a_k \to a$ with $a_k \notin E$ and $v(a_k) \to V(a)$. For large $k$ we can take $b = a_k$ with this $w$. The functions $M - V(a_k + e^{i\theta} w)$ are $\ge 0$, so Fatou's lemma gives
 $$ V(a) \le \limsup_{k \to \infty} \frac{1}{2\pi} \int_0^{2\pi} V(a_k + e^{i\theta} w) \, d\theta \le \frac{1}{2\pi} \int_0^{2\pi} \limsup_{k \to \infty} V(a_k + e^{i\theta} w) \, d\theta . $$
 Since $V$ is upper semicontinuous, the last integrand is at most $V(a + e^{i\theta} w)$.
 

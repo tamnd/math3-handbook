@@ -28,10 +28,10 @@ MID = T[(T > 0) & (T < 2 * np.pi)]
 MID = MID[v(0.5, MID) >= LOW]
 assert v(0.5, 1e-9) < -20 and 0.05 < MID[0] < 0.12
 
-ALT = ("Two charts. Left: three curves over the angle from 0 to 2 pi. The curve for the radius 0.3 is nearly flat. The "
-       "curve for 0.5 falls below the frame at 0 and at 2 pi. The curve for 0.8 has the value -1.2 at both ends and is "
-       "the highest in the middle. Right: the mean against r from 0 to 1.2. Dots lie on a line that is constant at "
-       "-0.69 up to r = 0.5 and then rises to 0.18.")
+ALT = ("Two charts. Left: three curves over the angle from 0 to 2 pi. The curve for the radius 0.3 rises from about "
+       "-1.6 at both ends to about -0.2 in the middle. The curve for 0.5 falls below the frame at 0 and at 2 pi. "
+       "The curve for 0.8 has the value -1.2 at both ends and is the highest in the middle. Right: the mean against "
+       "r from 0 to 1.2. Dots lie on a line that is constant at -0.69 up to r = 0.5 and then rises to 0.18.")
 
 
 @figure("n15-plsh-means", size=(WIDE, 2.2), panels=2, aspect="auto", share=False, alt=ALT)
