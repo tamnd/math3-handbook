@@ -13,7 +13,7 @@ reviewed_by: ""
 - $P = US$ với $U$ unita và $S$ xác định dương (@thm:slin-polar). Vậy $\pi_1(\operatorname{Sp}(2n)) \cong \mathbb{Z}$ qua định thức của $U$ (@thm:slin-pi1), và số nguyên của một vòng là chỉ số Maslov của nó (@def:slin-maslov-loop).
 - $\Lambda(n) = U(n)/O(n)$ có số chiều $n(n + 1)/2$ (@prop:slin-lagrangian-grassmannian). Bình phương của định thức cho chỉ số của một vòng các không gian con Lagrange (@thm:slin-maslov), và $\mu(PL) = \mu(L) + 2\mu(P)$ (@prop:slin-maslov-rules).
 - Một ánh xạ symplectic đưa một dạng xác định dương về $\sum_j |z_j|^2/r_j^2$ với các $r_j$ duy nhất (@thm:slin-williamson), và các $r_j$ tăng theo ellipsoid (@cor:slin-williamson-monotone).
-- Một ánh xạ symplectic affine chỉ đặt được $B^{2n}(r)$ vào trong $Z(R)$ nếu $r \le R$ (@thm:slin-nonsqueezing), và hình chiếu lên mặt phẳng của $q_1$ và $p_1$ có diện tích ít nhất là $\pi r^2$ (@prop:slin-shadow). Một ellipsoid có bề rộng tuyến tính $\pi r_1^2$ (@def:slin-linear-width, @thm:slin-width-ellipsoid).
+- Một ánh xạ symplectic afin chỉ đặt được $B^{2n}(r)$ vào trong $Z(R)$ nếu $r \le R$ (@thm:slin-nonsqueezing), và hình chiếu lên mặt phẳng của $q_1$ và $p_1$ có diện tích ít nhất là $\pi r^2$ (@prop:slin-shadow). Một ellipsoid có bề rộng tuyến tính $\pi r_1^2$ (@def:slin-linear-width, @thm:slin-width-ellipsoid).
 - Nếu $P$ và $P^{-1}$ không nén hình cầu tuyến tính nào vào trong một hình trụ tuyến tính mảnh hơn, thì $P^*\omega_0 = \pm\omega_0$ (@thm:slin-rigidity).
 
 ## Ký hiệu
@@ -32,4 +32,4 @@ reviewed_by: ""
 | $E(a_1, \dots, a_n)$ | ellipsoid mở với các diện tích $a_1, \dots, a_n$ | @sec:slin-williamson |
 | $B^{2n}(r)$ | hình cầu mở bán kính $r$ có tâm tại $0$ trong $\mathbb{R}^{2n}$ | @sec:slin-nonsqueezing |
 | $Z(R)$ | hình trụ mở bán kính $R$ trên một đĩa trong mặt phẳng của $q_1$ và $p_1$ | @sec:slin-nonsqueezing |
-| $w_L(A)$ | bề rộng symplectic tuyến tính của một tập $A$, supremum của $\pi r^2$ trên các hình cầu bán kính $r$ mà một ánh xạ symplectic affine đặt vào trong $A$ | @sec:slin-nonsqueezing |
+| $w_L(A)$ | bề rộng symplectic tuyến tính của một tập $A$, supremum của $\pi r^2$ trên các hình cầu bán kính $r$ mà một ánh xạ symplectic afin đặt vào trong $A$ | @sec:slin-nonsqueezing |

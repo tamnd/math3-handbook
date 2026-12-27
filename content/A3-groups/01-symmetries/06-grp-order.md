@@ -80,6 +80,9 @@ In particular $g^k$ has order $n$ exactly when $\gcd(n, k) = 1$.
 Let $d = \gcd(n, k)$, and write $n = d n'$ and $k = d k'$. Then $\gcd(n', k') = 1$. By @prop:grp-order-divides, $(g^k)^m = g^{km} = e$ exactly when $n \mid km$, that is, when $d n' \mid d k' m$, that is, when $n' \mid k' m$. Since $n'$ and $k'$ are coprime, this holds exactly when $n' \mid m$ (@lem:div-coprime-divides). So the smallest $m \geq 1$ with $(g^k)^m = e$ is $n' = n/d$.
 :::
 
+::: lean prop:grp-order-of-power
+:::
+
 In $\mathbb{Z}/12$ the element $1$ has order $12$. So the element $k$, which is $k$ times $1$, has order $12/\gcd(12, k)$:
 
 | $k$ | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |

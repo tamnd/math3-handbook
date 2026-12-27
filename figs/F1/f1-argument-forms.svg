@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="81.24pt" viewBox="0 0 377.57 81.24">
 <!-- figure f1-argument-forms from figs/F1/f1-argument-forms.py, function forms; fig:stmt-argument-forms -->
-<metadata id="m3-figure">{"name": "f1-argument-forms", "source": "figs/F1/f1-argument-forms.py", "function": "forms", "labels": ["fig:stmt-argument-forms"], "sha256": "9cbc3e0f360519b016e7b03af49d3f2998452759de21c48a18920f864705b9c1", "alt": "Two panels, each with a box p, an arrow to a box q. (a) The box p is marked given, and the box q is marked so. (b) The box q is crossed out and marked given false, and the box p is crossed out and marked so false."}</metadata>
+<metadata id="m3-figure">{"name": "f1-argument-forms", "source": "figs/F1/f1-argument-forms.py", "function": "forms", "labels": ["fig:stmt-argument-forms"], "sha256": "9ddc74c6be82a05a4b69280cf1075e7822be2893b1b4f6bf9c4f96e58857e87a", "alt": "Two panels, each with a box p, an arrow to a box q. (a) The box p is marked given, and the box q is marked so. (b) A box not p, with an arrow to a box not q. The box not q is marked given, and the box not p is marked so."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

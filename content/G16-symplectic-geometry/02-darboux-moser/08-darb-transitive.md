@@ -29,7 +29,7 @@ A chain of Darboux charts from $x$ to $y$. In each chart a Hamiltonian flow with
 The theorem holds for surfaces as well as in higher dimensions. Its proof uses the dimension only when it removes points. A circle without two points is not connected.
 
 ::: example ex:darb-two-points (Two points of the sphere)
-On $(S^2, \sigma)$ the rotations around the axis are the flow of the height $h$, up to the sign of the time. A rotation moves any point to any other point, but it keeps distances. So rotations cannot move a pair of near points to a pair of points at a large distance. By @thm:darb-transitive an area-preserving map can do this, for $k$ points at a time and for any $k$. So no function of finitely many points, except the test whether they are equal, is kept by all symplectomorphisms.
+On $(S^2, \sigma)$ the rotations around the axis are the flow of the height $h$, up to the sign of the time. A rotation around a suitable axis moves any point to any other point, but it keeps distances. So rotations cannot move a pair of near points to a pair of points at a large distance. By @thm:darb-transitive an area-preserving map can do this, for $k$ points at a time and for any $k$. So no function of finitely many points, except the test whether they are equal, is kept by all symplectomorphisms.
 :::
 
 What can be an invariant then? Not a point, not a finite set of points, not a neighborhood that may be as small as we like. The next candidates are sets of a given size, such as a ball of a given radius, and submanifolds. The orbits of a Hamiltonian system are another candidate. They are the subjects of the rest of the volume.

@@ -1,7 +1,7 @@
 ---
 title: "Tính toán"
 source: content/N13-harmonic-analysis/03-hilbert-transform/09-hht-computing.md
-source_hash: "2dfe83de"
+source_hash: "57a51797"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ Các cận ở phía ngoài là đúng: với $x \ge b_n + D$ mỗi hiệu $x - 
 
 ::: example ex:hht-level-set (Ba khoảng)
 Với $E = [0, 0.25] \cup [0.5, 0.75] \cup [2, 2.5]$, có độ đo $1$, và $\alpha = \frac12$ chương trình tìm được các khoảng
-$$ (-0.1387, 0.0734), \ (0.2306, 0.2709), \ (0.4636, 0.5322), \ (0.7028, 0.8167), \ (1.9126, 2.0666), \ (2.3945, 2.6749) . $$
+$$ \begin{aligned} &(-0.1387, 0.0734), \ (0.2306, 0.2709), \ (0.4636, 0.5322), \\ &(0.7028, 0.8167), \ (1.9126, 2.0666), \ (2.3945, 2.6749) . \end{aligned} $$
 Tổng độ dài của chúng là $0.86907$, như với một khoảng. Với hai mươi hợp ngẫu nhiên gồm không quá bảy khoảng và $\alpha = 0.1, 0.5, 1, 2$, độ đo khớp với @eq:hht-stein-weiss tới $10^{-9}$. Các phần ở trong và ở ngoài $E$ khớp với @ex:hht-law.
 :::
 

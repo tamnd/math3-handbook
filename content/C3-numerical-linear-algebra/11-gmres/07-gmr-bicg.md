@@ -56,7 +56,7 @@ BiCG needs $A^{\mathsf T}$, which may be unavailable. Its residual is $\varphi_k
 6. | $\beta \leftarrow (\hat{r}^{\mathsf T} r_{k + 1} / \hat{r}^{\mathsf T} r_k)(\alpha / \omega)$, $\ p_{k + 1} \leftarrow r_{k + 1} + \beta (p_k - \omega v)$
 :::
 
-@fig:gmr-bicg compares the four methods on one problem. To reduce the residual by $10^{-6}$, GMRES needs 46 products, BiCGSTAB 76, QMR 104 and BiCG 106. The BiCG residual rises above $300 \lVert b \rVert$ before it falls, and QMR follows the same trend smoothly. GMRES uses the fewest products, but its storage and work grow with $k$.
+@fig:gmr-bicg compares the four methods on one problem. To reduce the residual by $10^{-6}$, GMRES needs 46 products and BiCGSTAB 76. QMR and BiCG need between 100 and 110 each; the exact count depends on the rounding of the machine. The BiCG residual rises above $300 \lVert b \rVert$ before it falls, and QMR follows the same trend with far smaller jumps. GMRES uses the fewest products, but its storage and work grow with $k$.
 
 ::: figure fig:gmr-bicg {fig=c3-gmr-bicg width=0.85}
 BiCG, QMR, BiCGSTAB and full GMRES on the convection-diffusion matrix of the $20 \times 20$ grid with $w = 20$, against the number of products with $A$ or $A^{\mathsf T}$. For QMR the curve is the true residual.
@@ -75,7 +75,7 @@ The preconditioner matters more than the choice among these methods (C1, @sec:it
 
 With modified Gram-Schmidt the Arnoldi vectors lose their orthogonality, as the Lanczos vectors do (@sec:arn-finite). For GMRES this does no harm. Let $\varepsilon_{\mathrm{mach}}$ be the machine epsilon.
 
-::: theorem thm:gmr-mgs-stable (Paige, Rozložník and Strakoš)
+::: theorem thm:gmr-mgs-stable (Paige, Rozložník and Strakoš) {lean="none: a statement about rounding errors in floating point with an unspecified polynomial pi(n), and the book has no model of floating point in Lean"}
 Let $A$ be nonsingular with $\varepsilon_{\mathrm{mach}} \, \kappa(A) \, n^{c}$ small enough for a modest constant $c$. GMRES with modified Gram-Schmidt in floating point computes, at some step $k \le n$, an $x_k$ with normwise backward error
 $$ \frac{\lVert b - A x_k \rVert}{\lVert b \rVert + \lVert A \rVert \lVert x_k \rVert} \le \pi(n) \, \varepsilon_{\mathrm{mach}} , $$
 where $\pi(n)$ is a polynomial of low degree in $n$.

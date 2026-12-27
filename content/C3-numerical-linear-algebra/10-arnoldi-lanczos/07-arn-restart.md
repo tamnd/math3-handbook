@@ -10,7 +10,7 @@ With $k$ wanted eigenvalues it is better to restart with a basis of $k$ vectors 
 
 The Ritz values themselves tell where the unwanted part is. Sorensen [@sorensen1992] saw that the shifted QR steps of @thm:nla-qr-step, the steps of the QR algorithm of Chapter 7, apply such a filter to a whole Arnoldi factorization, with no new products with $A$.
 
-::: definition def:arn-implicit-restart (Implicit restart)
+::: definition def:arn-implicit-restart (Implicit restart) {lean="none: a definition of an algorithm by a sequence of shifted QR steps, and Mathlib has no QR factorization of a matrix"}
 Let $A V_m = V_m H_m + f_m e_m^{\mathsf T}$ be an Arnoldi factorization of length $m = k + p$, with $V_m^{\mathsf T} V_m = I$, $V_m^{\mathsf T} f_m = 0$ and $H_m$ unreduced upper Hessenberg. Choose shifts $\mu_1, \dots, \mu_p$. For $j = 1, \dots, p$, factor $H - \mu_j I = Q_j R_j$ and replace $H$ by $Q_j^{\mathsf T} H Q_j$, starting from $H = H_m$. Let $Q = Q_1 \cdots Q_p$ and $H^{+} = Q^{\mathsf T} H_m Q$. The **implicit restart** keeps
 $$ V_k^{+} = V_m Q \begin{bmatrix} I_k \\ 0 \end{bmatrix} , \qquad H_k^{+} = \text{the leading } k \times k \text{ block of } H^{+} , \qquad f_k^{+} = h^{+}_{k + 1, k} V_m Q e_{k + 1} + q_{mk} f_m , $$
 where $q_{mk}$ is the entry $(m, k)$ of $Q$. Then it runs $p$ more Arnoldi steps from this factorization of length $k$.
@@ -18,7 +18,7 @@ where $q_{mk}$ is the entry $(m, k)$ of $Q$. Then it runs $p$ more Arnoldi steps
 
 The exact shifts are the $p$ unwanted Ritz values, the eigenvalues of $H_m$ farthest from the wanted part of the spectrum. They are the usual choice.
 
-::: theorem thm:arn-implicit-restart (Implicit restart)
+::: theorem thm:arn-implicit-restart (Implicit restart) {lean="none: the statement is about the algorithm of def:arn-implicit-restart, which is also not stated, and it needs the QR factorization, which Mathlib does not have"}
 In the setting of @def:arn-implicit-restart, let $\psi(t) = (t - \mu_1) \cdots (t - \mu_p)$. Since $H_m$ is unreduced, $v_1, \dots, A^{m - 1} v_1$ are independent and $\psi(A) v_1 \ne 0$. Then
 
 1. $A V_k^{+} = V_k^{+} H_k^{+} + f_k^{+} e_k^{\mathsf T}$, with $(V_k^{+})^{\mathsf T} V_k^{+} = I$ and $(V_k^{+})^{\mathsf T} f_k^{+} = 0$, so this is an Arnoldi factorization of length $k$;

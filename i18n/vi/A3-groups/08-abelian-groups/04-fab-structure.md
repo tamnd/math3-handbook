@@ -1,7 +1,7 @@
 ---
 title: Định lý cấu trúc
 source: content/A3-groups/08-abelian-groups/04-fab-structure.md
-source_hash: "9a28c919"
+source_hash: "9f8af116"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ Sự tồn tại. Chọn các phần tử sinh và một ma trận quan hệ $A$
 Tính duy nhất. Trong tích, nhóm con xoắn là $\{0\} \times \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$, vì một phần tử có cấp hữu hạn khi và chỉ khi tọa độ của nó trong $\mathbb{Z}^s$ bằng $0$. Một đẳng cấu biến phần tử xoắn thành phần tử xoắn. Vậy $T(G)$ được xác định bởi $G$, sai khác đẳng cấu, và $G / T(G) \cong \mathbb{Z}^s$ cũng vậy. Theo @thm:fab-rank-invariant, $s$ được xác định. Nhóm hữu hạn $T(G) \cong \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$ xác định các $d_i$ theo @thm:fab-uniqueness của mục sau.
 :::
 
+::: lean thm:fab-structure
+:::
+
 ::: definition def:fab-invariant-factors (Các nhân tử bất biến)
 Các số $d_1, \dots, d_t$ của @thm:fab-structure là **các nhân tử bất biến** của $G$, và $s$ là *hạng* của $G$.
 :::
@@ -63,6 +66,9 @@ Cho $G$ là một nhóm abel hữu hạn sinh có hạng $s$.
 
 ::: proof
 Viết $G \cong \mathbb{Z}^s \times H$ với $H = \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$, như trong @thm:fab-structure. Chứng minh tính duy nhất cho thấy $T(G) \cong H$, là nhóm hữu hạn, và điều này cho phần 1. Nếu $G$ không xoắn, thì $H$ tầm thường, và $G \cong \mathbb{Z}^s$. Nếu $G$ hữu hạn, thì $\mathbb{Z}^s$ hữu hạn, nên $s = 0$, và $|G| = |H| = d_1 \cdots d_t$.
+:::
+
+::: lean cor:fab-torsion-free
 :::
 
 Phần thứ hai không còn đúng với các nhóm không hữu hạn sinh: $\mathbb{Q}$ không xoắn nhưng không tự do (@exr:fab-q-not-free).
@@ -93,6 +99,9 @@ Cho $A$ là một ma trận số nguyên $n \times n$. Nếu $\det A \neq 0$, th
 
 ::: proof
 Cho $D = PAQ$ là dạng Smith. Khi đó $\det D = \det P \det A \det Q = \pm \det A$. Nếu $\det A \neq 0$, mọi $d_i$ đều dương, và theo @eq:fab-quotient, nhóm thương có $d_1 \cdots d_n = |\det A|$ phần tử. Nếu $\det A = 0$, thì $d_n = 0$, và nhóm thương có một thừa số $\mathbb{Z}$.
+:::
+
+::: lean prop:fab-index-det
 :::
 
 Mệnh đề có một hình ảnh. Các hàng của $A$ căng một hình bình hành, hoặc một hình hộp trong các số chiều cao hơn, có thể tích $|\det A|$ theo @thm:det-volume. Lấy các điểm $s_1 a_1 + \dots + s_n a_n$ với $0 \leq s_i < 1$, trong đó $a_1, \dots, a_n$ là các hàng. Mọi lớp kề của $R(A)$ gặp hình hộp này tại đúng một điểm: trừ khỏi $v$ các phần nguyên của các tọa độ $s_i$ của nó. Vậy hình hộp chứa $|\det A|$ điểm của $\mathbb{Z}^n$, mỗi điểm ứng với một phần tử của $\mathbb{Z}^n / R(A)$. Trong @fig:fab-opening hình hộp chứa 5 điểm, và trong @fig:fab-torus nó chứa 12 điểm.

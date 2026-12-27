@@ -1,7 +1,7 @@
 ---
 title: Nghịch đảo Möbius
 source: content/T1-elementary-number-theory/05-arithmetic-functions/05-arf-mobius.md
-source_hash: "9d8ec056"
+source_hash: "1785e2d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ $$
 
 ::: proof
 @thm:ord-sum-phi nói $\mathrm{id} = \varphi * \mathbf{1}$, nên $\varphi = \mathrm{id} * \mu$ theo @thm:arf-mobius-inversion. Đây là tổng ở trên. Chỉ các ước không có ước chính phương được tính, và đó là tích các tập con của các số nguyên tố của $n$. Vậy tổng bằng $n$ nhân với khai triển của tích $\prod_{p \mid n} (1 - 1/p)$.
+:::
+
+::: lean prop:arf-phi-mobius
 :::
 
 ::: example ex:arf-mangoldt-inversion (Hàm von Mangoldt bằng nghịch đảo)

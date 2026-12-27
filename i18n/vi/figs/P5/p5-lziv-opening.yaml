@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-lziv-opening.py in Vietnamese.
+alt:
+  p5-lziv-opening: "Một hàng gồm 60 vị trí. Một dấu chấm đứng ở độ cao 1 cho mỗi số trong 14 số 1 và ở độ cao 0 cho mỗi số trong 46 số 0. Một đường bậc thang bắt đầu ở 0.5, giảm tới 0.06 trong tám số 0 đầu tiên, tăng tới 0.28 ở gần vị trí 27, nơi có nhiều số 1 đứng gần nhau, rồi luôn nằm giữa 0.21 và 0.29. Một đường nét đứt nằm ngang có độ cao 0.3."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="86.47pt" viewBox="0 0 378.1 86.47">
 <!-- figure f2-dfn-automorphism from figs/F2/f2-dfn-automorphism.py, function automorphism; fig:dfn-automorphism -->
-<metadata id="m3-figure">{"name": "f2-dfn-automorphism", "source": "figs/F2/f2-dfn-automorphism.py", "function": "automorphism", "labels": ["fig:dfn-automorphism"], "sha256": "d029fa4dcd7390b2af7acb489a33ed54455aef14612c25d51d31a64462a96d79", "alt": "A number line with the integers from minus 5 to 5. The points 0 to 5 are filled, the points minus 5 to minus 1 are hollow. Three arcs with arrows at both ends join 1 with minus 1, 2 with minus 2 and 3 with minus 3, and are labelled x maps to minus x. The point 0 is marked as fixed."}</metadata>
+<metadata id="m3-figure">{"name": "f2-dfn-automorphism", "source": "figs/F2/f2-dfn-automorphism.py", "function": "automorphism", "labels": ["fig:dfn-automorphism"], "sha256": "caddf01a882c7d04fbd8bb9c7ca8465ff6d0bb1a1909600e5d28afca20a8849b", "alt": "A number line with the integers from minus 5 to 5. The points 0 to 5 are filled, the points minus 5 to minus 1 are hollow. Three arcs with arrows at both ends join 1 with minus 1, 2 with minus 2 and 3 with minus 3, and are labelled x maps to minus x. No arc ends at the point 0, which is fixed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

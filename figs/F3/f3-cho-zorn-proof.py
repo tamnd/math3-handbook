@@ -15,8 +15,9 @@ xs = [x for _, x in STEPS]
 assert xs == sorted(xs)
 
 ALT = ("Points on a rising path from left to right: x_0, x_1, x_2, x_3, x_4 close together, a gap, then x_omega and "
-       "x_omega+1. Each point lies above the ones before it. A dashed line marks that x_omega is an upper bound of all "
-       "the x_n, and the caption under the path says each step picks a strict upper bound with the choice function.")
+       "x_omega+1. Each point lies above the ones before it. A dashed line marks that x_omega is an upper bound of "
+       "all the x_n, and the caption under the path says each step picks a strict upper bound of the points before "
+       "it.")
 
 
 def y(x):

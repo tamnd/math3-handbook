@@ -1,7 +1,7 @@
 ---
 title: Lanczos trong dấu phẩy động
 source: content/C3-numerical-linear-algebra/10-arnoldi-lanczos/06-arn-finite.md
-source_hash: "3389ca11"
+source_hash: "ff40c09b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Hệ thức truy hồi ba số hạng chỉ trực giao hóa mỗi vectơ mới 
 
 ## Sự mất tính trực giao
 
-@fig:arn-orthogonality chạy Lanczos thuần trên $A = \operatorname{diag}(1, \dots, 100)$ từ vectơ toàn số một. Độ mất trực giao $\max_{i \le k} \lvert v_i^{\mathsf T} v_{k + 1} \rvert$ bắt đầu gần $10^{-16}$, vượt $10^{-8}$ tại $k = 62$ và vượt $10^{-2}$ tại $k = 78$. Với trực giao hóa lại đầy đủ, nó luôn dưới $10^{-15}$. Sự mất này không phải là một sự trôi chậm của các sai số làm tròn. Nó bắt đầu khi giá trị Ritz lớn nhất đã hội tụ, và nó hướng theo vectơ Ritz của giá trị đó.
+@fig:arn-orthogonality chạy Lanczos thuần trên $A = \operatorname{diag}(1, \dots, 100)$ từ vectơ toàn số một. Độ mất trực giao $\max_{i \le k} \lvert v_i^{\mathsf T} v_{k + 1} \rvert$ bắt đầu ở dưới $10^{-14}$, vượt $10^{-8}$ ở gần $k = 62$ và vượt $10^{-2}$ ở gần $k = 78$. Với trực giao hóa lại đầy đủ, nó luôn dưới $10^{-15}$. Sự mất này không phải là một sự trôi chậm của các sai số làm tròn. Nó bắt đầu khi giá trị Ritz lớn nhất đã hội tụ, và nó hướng theo vectơ Ritz của giá trị đó.
 
 ::: figure fig:arn-orthogonality {fig=c3-arn-orthogonality width=0.85}
 Lanczos thuần trong dấu phẩy động với $A = \operatorname{diag}(1, \dots, 100)$ từ vectơ toàn số một, $k = 10, \dots, 80$, trên thang lôgarit. Phần dư $\beta_k \lvert s_{k1} \rvert$ của cặp Ritz lớn nhất $(\theta_1, y_1)$ giảm, và thành phần $\lvert y_1^{\mathsf T} v_{k + 1} \rvert$ tăng như ảnh gương của nó, với độ mất trực giao bám sát phía sau (nét đứt). Đường nét đứt nằm ngang là độ mất trực giao khi trực giao hóa lại đầy đủ.
@@ -20,7 +20,7 @@ Lanczos thuần trong dấu phẩy động với $A = \operatorname{diag}(1, \do
 
 Paige đã phân tích các đại lượng được tính. Hằng số $c$ dưới đây tăng chậm theo $n$ và $k$, và ta bỏ qua các số hạng cấp $\varepsilon_{\mathrm{mach}}^{2}$.
 
-::: theorem thm:arn-paige (Paige)
+::: theorem thm:arn-paige (Paige) {lean="none: một phát biểu về sai số làm tròn trong dấu phẩy động với một hằng số c không xác định, và cuốn sách không có mô hình dấu phẩy động trong Lean"}
 Cho quá trình Lanczos của @def:arn-lanczos chạy $k$ bước trong dấu phẩy động, và cho $\alpha_j$, $\beta_j$, $v_j$ và $T_k$ là các số, các vectơ và ma trận được tính. Khi đó
 
 1. $A V_k = V_k T_k + \beta_k v_{k + 1} e_k^{\mathsf T} + F_k$ với $\lVert F_k \rVert \le c \, \varepsilon_{\mathrm{mach}} \lVert A \rVert$;
@@ -41,7 +41,7 @@ với $G$ là ma trận tam giác trên. Các phần tử của $G$ đến từ 
 Theo @exr:arn-paige-identity, $s_i^{\mathsf T} X s_i = 0$. Nhân phương trình của $X$ với $s_i^{\mathsf T}$ bên trái và với $s_i$ bên phải. Điều này cho $0 = \beta_k (y_i^{\mathsf T} v_{k + 1}) s_{ki} + s_i^{\mathsf T} G s_i$, tức là @eq:arn-paige với $\gamma_{ii} = s_i^{\mathsf T} G s_i$.
 :::
 
-Theo @prop:arn-residual, $\beta_k \lvert s_{ki} \rvert$ là phần dư của cặp Ritz $(\theta_i, y_i)$, sai khác một lượng làm tròn. Vậy @eq:arn-paige nói rằng phần dư nhân với thành phần của $v_{k + 1}$ theo $y_i$ có cấp $\varepsilon_{\mathrm{mach}} \lVert A \rVert$. Vậy vectơ mới có thêm một thành phần theo một vectơ Ritz ngay khi phần dư của nó trở nên nhỏ. Trong @fig:arn-orthogonality, tích này nằm giữa $10^{-16}$ và $6 \cdot 10^{-16}$ với mọi $k$, dưới $\varepsilon_{\mathrm{mach}} \lVert A \rVert = 2.2 \cdot 10^{-14}$. Sự mất tính trực giao đi cùng sự hội tụ.
+Theo @prop:arn-residual, $\beta_k \lvert s_{ki} \rvert$ là phần dư của cặp Ritz $(\theta_i, y_i)$, sai khác một lượng làm tròn. Vậy @eq:arn-paige nói rằng phần dư nhân với thành phần của $v_{k + 1}$ theo $y_i$ có cấp $\varepsilon_{\mathrm{mach}} \lVert A \rVert$. Vậy vectơ mới có thêm một thành phần theo một vectơ Ritz ngay khi phần dư của nó trở nên nhỏ. Trong @fig:arn-orthogonality, tích này luôn dưới $5 \cdot 10^{-15}$ với mọi $k$, nhỏ hơn $\varepsilon_{\mathrm{mach}} \lVert A \rVert = 2.2 \cdot 10^{-14}$. Sự mất tính trực giao đi cùng sự hội tụ.
 
 ## Trị riêng ma
 

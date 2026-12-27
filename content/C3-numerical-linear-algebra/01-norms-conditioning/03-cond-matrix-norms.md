@@ -38,7 +38,7 @@ All norms on a space of finite dimension are equivalent (@def:equivalent-norms),
 $$ \lVert A \rVert_2 \le \lVert A \rVert_F \le \sqrt r \, \lVert A \rVert_2 . $$ {#eq:cond-two-frobenius}
 The 2-norm needs the singular values, while the 1 and $\infty$ norms cost one pass over the entries. The next result bounds the expensive norm by the cheap ones.
 
-::: proposition prop:cond-two-norm-bound (Bounds for the 2-norm)
+::: proposition prop:cond-two-norm-bound (Bounds for the 2-norm) {lean="none: Mathlib has the infinity and 2 operator norms of matrices only as separate instances, with no 1-norm and no comparison between them"}
 For an $m \times n$ matrix $A$,
 $$ \lVert A \rVert_2^2 \le \lVert A \rVert_1 \, \lVert A \rVert_\infty , \qquad \frac{1}{\sqrt n} \lVert A \rVert_\infty \le \lVert A \rVert_2 \le \sqrt m \, \lVert A \rVert_\infty . $$ {#eq:cond-two-norm-bound}
 :::

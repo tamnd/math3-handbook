@@ -1,0 +1,12 @@
+key: hoeffding1948
+type: article
+authors: [Wassily Hoeffding]
+title: A class of statistics with asymptotically normal distribution
+journal: The Annals of Mathematical Statistics
+volume: 19
+number: 3
+year: 1948
+pages: 293-325
+doi: 10.1214/aoms/1177730196
+open: true
+note: The paper on U-statistics, with their variance and their limit law.

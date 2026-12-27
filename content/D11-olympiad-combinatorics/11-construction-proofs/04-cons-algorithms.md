@@ -48,7 +48,7 @@ Left: the route from one coin in each box to $A$ coins in $B_6$; the boxes that 
 Start with a type 1 move on $B_5$, then type 2 moves on $B_4$, $B_3$, $B_2$ and $B_1$:
 
 $$
-(1, 1, 1, 1, 1, 1) \to (1, 1, 1, 1, 0, 3) \to (1, 1, 1, 0, 3, 0) \to (1, 1, 0, 3, 0, 0) \to (1, 0, 3, 0, 0, 0) \to (0, 3, 0, 0, 0, 0).
+\begin{aligned} (1, 1, 1, 1, 1, 1) &\to (1, 1, 1, 1, 0, 3) \to (1, 1, 1, 0, 3, 0) \\ &\to (1, 1, 0, 3, 0, 0) \to (1, 0, 3, 0, 0, 0) \to (0, 3, 0, 0, 0, 0). \end{aligned}
 $$
 
 @lem:cons-tower on $B_2, \dots, B_5$ gives $(0, 0, P_3, 0, 0, 0) = (0, 0, 16, 0, 0, 0)$. @lem:cons-tower on $B_3, \dots, B_6$ gives $(0, 0, 0, P_{16}, 0, 0)$.

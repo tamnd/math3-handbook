@@ -1,7 +1,7 @@
 ---
 title: CG cho bình phương tối thiểu
 source: content/C3-numerical-linear-algebra/12-conjugate-gradients/07-cgm-normal.md
-source_hash: "e221d251"
+source_hash: "54590e8b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cho $A$ là một ma trận thực cỡ $m \times n$ có hạng cột đầy đ�
 
 ## CGNR và CGNE
 
-::: definition def:cgm-cgnr (CGNR)
+::: definition def:cgm-cgnr (CGNR) {lean="none: một định nghĩa thuật toán bằng một thay đổi trong mã giả của alg:cgm-cg"}
 **CGNR**, còn gọi là **CGLS**, là @alg:cgm-cg áp dụng cho $A^{\mathsf T} A x = A^{\mathsf T} b$ từ $x_0 = 0$, với mỗi tích $A^{\mathsf T} A p$ được tính như $A^{\mathsf T} (A p)$ và phần dư $r_k = b - A x_k$ được cập nhật thay cho $A^{\mathsf T} r_k$.
 :::
 
@@ -28,7 +28,7 @@ nên CGNR cực tiểu hóa chuẩn phần dư trên không gian đó. CGNE áp 
 
 Cái giá phải trả là số điều kiện.
 
-::: proposition prop:cgm-cgnr-rate (Tốc độ của CGNR)
+::: proposition prop:cgm-cgnr-rate (Tốc độ của CGNR) {lean="none: kết quả suy ra từ cận Chebyshev cho CG, cor:cgm-kappa-bound, áp dụng cho A^T A, cũng chưa được phát biểu"}
 Đặt $\kappa = \kappa(A) = \sigma_{\max}(A)/\sigma_{\min}(A)$. Khi đó CGNR thỏa
 $$ \lVert A (x_k - x_{\mathrm{LS}}) \rVert \le 2 \Bigl( \frac{\kappa - 1}{\kappa + 1} \Bigr)^{k} \lVert A x_{\mathrm{LS}} \rVert . $$
 :::
@@ -49,13 +49,13 @@ với mỗi $\mu_j, \nu_j > 0$ được chọn để vectơ là vectơ đơn v�
 $$ A V_k = U_{k + 1} B_k , $$ {#eq:cgm-gkl-relation}
 trong đó $B_k$ là ma trận hai đường chéo dưới cỡ $(k + 1) \times k$ với đường chéo $\mu_1, \dots, \mu_k$ và các phần tử $\nu_2, \dots, \nu_{k + 1}$ ở ngay dưới nó (@exr:cgm-lsqr-cgls).
 
-::: definition def:cgm-lsqr (LSQR)
+::: definition def:cgm-lsqr (LSQR) {lean="none: một định nghĩa thuật toán bằng phép song chéo hóa Golub-Kahan và các phép quay Givens, và Mathlib không có cả hai"}
 **LSQR** lấy $x_k = V_k y_k$, trong đó $y_k$ cực tiểu hóa $\lVert \nu_1 e_1 - B_k y \rVert$. Nó giải bài toán nhỏ này bằng các phép quay Givens, được cập nhật ở mỗi bước, như GMRES làm trong Chương 11.
 :::
 
 Theo @eq:cgm-gkl-relation và $b = \nu_1 U_{k + 1} e_1$, ta có $\lVert b - A V_k y \rVert = \lVert \nu_1 e_1 - B_k y \rVert$. Vậy LSQR cực tiểu hóa phần dư trên bao tuyến tính của $V_k$.
 
-::: theorem thm:cgm-lsqr-cgls (LSQR và CGLS trùng nhau)
+::: theorem thm:cgm-lsqr-cgls (LSQR và CGLS trùng nhau) {lean="none: phát biểu so sánh LSQR và CGLS, def:cgm-lsqr và def:cgm-cgnr, là các thuật toán bằng mã giả và không được mô hình hóa trong Lean"}
 Cho $A$ có hạng cột đầy đủ, và giả sử không quá trình nào dừng trước bước $k$. Trong số học chính xác, các bước lặp thứ $k$ của LSQR và của CGLS bằng nhau: cả hai đều là điểm cực tiểu duy nhất của $\lVert b - A x \rVert$ trên $\mathcal{K}_k(A^{\mathsf T} A, A^{\mathsf T} b)$.
 :::
 
@@ -113,7 +113,7 @@ for k := 0; k < maxIter; k++ {
 }
 ```
 
-Trong dấu phẩy động, các phương pháp này khác nhau. @fig:cgm-lsqr giải một bài toán $100 \times 50$ với $\kappa(A) = 1000$ bằng LSQR, bằng CGLS, và bằng CG trên ma trận $A^{\mathsf T} A$ đã lập. Ba cách khớp nhau trong phạm vi 6 phần trăm cho đến bước 60. Sai số xuống dưới $10^{-6}$ tại bước 259 với LSQR, 300 với CGLS, và 314 khi lập $A^{\mathsf T} A$. Tại bước 400 các sai số là $8.6 \cdot 10^{-14}$, $2.7 \cdot 10^{-12}$ và $1.8 \cdot 10^{-11}$. Việc lập $A^{\mathsf T} A$ gây ra những sai số làm tròn mà bài toán theo $A$ không có, và LSQR, với các bước trực giao của nó, mất ít nhất.
+Trong dấu phẩy động, các phương pháp này khác nhau. @fig:cgm-lsqr giải một bài toán $100 \times 50$ với $\kappa(A) = 1000$ bằng LSQR, bằng CGLS, và bằng CG trên ma trận $A^{\mathsf T} A$ đã lập. Ba cách khớp nhau trong phạm vi 10 phần trăm cho đến bước 60. Sai số xuống dưới $10^{-6}$ ở gần bước 260 với LSQR, 300 với CGLS, và 310 khi lập $A^{\mathsf T} A$. Tại bước 400, sai số vào khoảng $10^{-13}$ với LSQR, và nằm giữa $10^{-12}$ và $10^{-10}$ với hai cách còn lại. Việc lập $A^{\mathsf T} A$ gây ra những sai số làm tròn mà bài toán theo $A$ không có, và LSQR, với các bước trực giao của nó, mất ít nhất.
 
 ::: figure fig:cgm-lsqr {fig=c3-cgm-lsqr width=0.85}
 Sai số tương đối $\lVert x_k - x_{\mathrm{LS}} \rVert / \lVert x_{\mathrm{LS}} \rVert$ của LSQR, CGLS (đứt nét) và CG trên $A^{\mathsf T} A$ đã lập, với một ma trận $100 \times 50$ có các giá trị kỳ dị $10^{-3j/49}$. Các đường cong khớp nhau cho đến bước 60 và tách ra sau đó.

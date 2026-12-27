@@ -1,7 +1,7 @@
 ---
 title: "Định lý Hilbert"
 source: content/G3-curves-and-surfaces/12-constant-curvature/05-ccs-hilbert.md
-source_hash: "37b47394"
+source_hash: "a6f1021e"
 translator: agent
 reviewed_by: ""
 ---
@@ -107,7 +107,7 @@ Trái: hai họ đường tiệm cận trên mặt giả cầu, với một tứ
 
 ## Diện tích của một tứ giác
 
-::: proposition prop:ccs-net-area (Các tứ giác của lưới)
+::: proposition prop:ccs-net-area (Các tứ giác của lưới) {lean="none: Lean chỉ chứng minh rằng phần tử diện tích là sin của góc và rằng bốn góc cho một tổng nhỏ hơn 2 pi, chứ không chứng minh công thức diện tích của tứ giác"}
 Cho $\mathbf{x}$ là một bản đồ như trong @thm:ccs-chebyshev, và cho $R = [u_1, u_2] \times [v_1, v_2]$ nằm trong miền xác định của nó. Khi đó diện tích của $\mathbf{x}(R)$ là
 $$ A = \theta(u_2, v_2) - \theta(u_1, v_2) - \theta(u_2, v_1) + \theta(u_1, v_1) , $$
 và $A < 2\pi$.
@@ -117,9 +117,6 @@ và $A < 2\pi$.
 Phần tử diện tích là $\sqrt{EG - F^2} = \sin\theta = \theta_{uv}$, theo @eq:ccs-sine-gordon. Vậy
 $$ A = \int_{v_1}^{v_2} \int_{u_1}^{u_2} \theta_{uv}\,du\,dv = \int_{v_1}^{v_2} \big( \theta_v(u_2, v) - \theta_v(u_1, v) \big)\,dv , $$
 chính là tổng đã cho. Mỗi giá trị của $\theta$ nằm trong $(0, \pi)$, nên $\theta(u_2, v_2) + \theta(u_1, v_1) < 2\pi$ và $\theta(u_1, v_2) + \theta(u_2, v_1) > 0$. Vậy $A < 2\pi$.
-:::
-
-::: lean prop:ccs-net-area
 :::
 
 Cận này không phụ thuộc vào kích thước của $R$. Một hình vuông lớn của lưới có diện tích nhỏ hơn $2\pi$, trong khi một đĩa bán kính $r$ trong mặt phẳng hyperbolic có diện tích $2\pi(\cosh r - 1)$, theo @eq:ccs-polar-metric. @fig:ccs-net-area so sánh hai diện tích này. Chứng minh của Hilbert biến điều này thành một mâu thuẫn.

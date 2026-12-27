@@ -16,8 +16,8 @@ assert not any(0 < z < 1 for z in Z)
 Q = [Fraction(k, 6) for k in range(-12, 13)]
 assert all(p < (p + q) / 2 < q for p in Q for q in Q if p < q)
 
-ALT = ("Three number lines, one above the other. The top line is the natural numbers 0 to 5, starting at 0 and "
-       "continuing to the right, with 0 marked as the least element. The middle line is the integers minus 2 to 3, "
+ALT = ("Three number lines, one above the other. The top line is the natural numbers 0 to 4, starting at 0 and "
+       "continuing to the right, with 0 marked as the least element. The middle line is the integers minus 2 to 4, "
        "continuing both ways, with the empty gap between 0 and 1 marked. The bottom line is the rational numbers, a "
        "full line with 0, one half and 1 marked. Between the top and middle lines: there exists x for all y not y "
        "less than x, true in N and false in Z. Between the middle and bottom lines: the density sentence delta, "

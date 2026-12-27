@@ -96,3 +96,6 @@ example : (Matrix.J (Fin 2) ℝ)ᵀ = -Matrix.J (Fin 2) ℝ := by
   sorry
 ```
 :::
+
+::: lean exr:cano-lean
+:::

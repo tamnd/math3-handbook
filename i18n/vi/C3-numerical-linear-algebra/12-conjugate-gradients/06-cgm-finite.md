@@ -1,7 +1,7 @@
 ---
 title: CG trong dấu phẩy động
 source: content/C3-numerical-linear-algebra/12-conjugate-gradients/06-cgm-finite.md
-source_hash: "534afc4f"
+source_hash: "edc4d84e"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,13 +22,13 @@ CG trong dấu phẩy động vẫn hội tụ, nhưng muộn hơn. Mỗi lần 
 
 A. Greenbaum đã tìm ra một mô hình giải thích định lượng sự chậm trễ này.
 
-::: theorem thm:cgm-greenbaum (Greenbaum)
+::: theorem thm:cgm-greenbaum (Greenbaum) {lean="none: một phát biểu về sai số làm tròn trong dấu phẩy động với các khoảng có độ rộng không xác định, và cuốn sách không có mô hình dấu phẩy động trong Lean"}
 Chạy $k$ bước CG trong dấu phẩy động trên $A x = b$. Khi đó có một ma trận đối xứng xác định dương $\hat A$, nói chung có cấp lớn hơn, với các trị riêng nằm trong những khoảng nhỏ quanh các trị riêng của $A$. Cũng có một vế phải $\hat b$ sao cho CG chính xác trên $\hat A \hat x = \hat b$ cho các chuẩn phần dư gần với các chuẩn được tính trong $k$ bước này. Độ rộng của các khoảng tiến tới 0 cùng với đơn vị làm tròn $u$.
 :::
 
 Ta không chứng minh định lý này; @exr:cgm-greenbaum phác thảo chứng minh của [@greenbaum1989]. Trong thực nghiệm, độ rộng là một bội vừa phải của $u \lVert A \rVert$. Nhiều trị riêng của $\hat A$ gần một trị riêng của $A$ tác động như một cụm hẹp. Một cụm hẹp chỉ tác động như một trị riêng khi sai số còn lớn so với $C\delta$ của @prop:cgm-cluster. Ở đây $C$ rất lớn, nên CG đặt một nghiệm gần mỗi bản sao, và mỗi bản sao tốn một bước. Đó là sự chậm trễ. Mô hình này cũng cho thấy các cận bằng min-max của @eq:cgm-minmax trên những khoảng nhỏ vẫn đúng trong dấu phẩy động, với các khoảng thay cho các điểm [@meurantstrakos2006].
 
-@fig:cgm-greenbaum xét các trị riêng của ma trận Lanczos $J_{120}$, được dựng theo @thm:cgm-lanczos-cg từ 120 bước CG trên ma trận Strakoš. Mỗi trị riêng của $A$ có ít nhất một bản sao trong số đó, cách nó không quá $10^{-8}$. 24 trị riêng nhỏ nhất có đúng một bản sao, và số bản sao tăng theo $\lambda_i$ tới 7 cho hai trị riêng lớn nhất. 7 bản sao của $\lambda_{48} = 100$ nằm cách nó không quá $3 \cdot 10^{-13}$, chưa tới 30 đơn vị $u \lVert A \rVert$. Mười một trong 120 trị riêng có khoảng cách lớn hơn $10^{-8}$ tới mọi $\lambda_i$.
+@fig:cgm-greenbaum xét các trị riêng của ma trận Lanczos $J_{120}$, được dựng theo @thm:cgm-lanczos-cg từ 120 bước CG trên ma trận Strakoš. Mỗi trị riêng của $A$ có ít nhất một bản sao trong số đó, cách nó không quá $10^{-8}$. 24 trị riêng nhỏ nhất có đúng một bản sao, và số bản sao tăng theo $\lambda_i$ tới 7 cho hai trị riêng lớn nhất. 7 bản sao của $\lambda_{48} = 100$ nằm cách nó không quá $5 \cdot 10^{-13}$, chưa tới 50 đơn vị $u \lVert A \rVert$. Khoảng mười trong 120 trị riêng có khoảng cách lớn hơn $10^{-8}$ tới mọi $\lambda_i$; con số chính xác phụ thuộc vào cách làm tròn của máy.
 
 ::: figure fig:cgm-greenbaum {fig=c3-cgm-greenbaum width=0.85}
 Các trị riêng của $J_{120}$ từ CG trên ma trận Strakoš. (a) Số trị riêng nằm trong phạm vi $10^{-8}$ của mỗi $\lambda_i$: một với $i \le 24$, tăng tới 7 với $i = 47, 48$. (b) 7 bản sao của $\lambda_{48} = 100$, biểu diễn bằng các hiệu $\theta - 100$ theo đơn vị $10^{-13}$.
@@ -38,7 +38,7 @@ Các trị riêng của $J_{120}$ từ CG trên ma trận Strakoš. (a) Số tr�
 
 Chuẩn phần dư thì rẻ, nhưng nó không phải là chuẩn năng lượng của sai số. Một đồng nhất thức ngắn cho ta một ước lượng.
 
-::: theorem thm:cgm-error-estimate (Sai số từ các hệ số)
+::: theorem thm:cgm-error-estimate (Sai số từ các hệ số) {lean="none: đẳng thức nói về các hệ số và phần dư của hệ thức truy hồi CG, và phép lặp CG không được mô hình hóa trong Lean"}
 Trong số học chính xác, với $k \ge 0$ và $d \ge 1$,
 $$ \lVert e_k \rVert_A^{2} - \lVert e_{k + d} \rVert_A^{2} = \sum_{j = k}^{k + d - 1} \alpha_j \lVert r_j \rVert^{2} . $$ {#eq:cgm-estimate}
 :::

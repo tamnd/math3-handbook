@@ -95,3 +95,6 @@ With the package of @alg:bsp-faber, find the Faber-Schauder coefficients of $x^2
 ::: exercise exr:bsp-lean {level=2 lean=true}
 In Lean with Mathlib, let `p : ℝ≥0∞` with `[Fact (1 ≤ p)]`. Prove `CompleteSpace (lp (fun _ : ℕ => ℝ) p)`, the case of real sequences in @thm:bsp-ellp-complete.
 :::
+
+::: lean exr:bsp-lean
+:::

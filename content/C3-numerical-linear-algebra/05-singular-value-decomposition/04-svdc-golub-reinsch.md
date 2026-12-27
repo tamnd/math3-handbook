@@ -12,7 +12,7 @@ A QR step on $T$ with the shift $\mu$ factors $T - \mu I = Q R$ and replaces $T$
 One implicit step on the $5 \times 5$ matrix with $d = (5, 4, 3, 2, 1)$ and all $f_i = 1$. Each frame shows the matrix after one rotation, of two columns or of two rows. The diagonal and the superdiagonal are grey, and the bulge is the accent cell marked $+$. After the eight rotations $B$ is bidiagonal again, and $f_4$ has dropped from 1 to 0.089.
 :::
 
-::: proposition prop:svdc-implicit-shift (The implicit step is a QR step)
+::: proposition prop:svdc-implicit-shift (The implicit step is a QR step) {lean="none: the proof rests on the implicit Q theorem, thm:qra-implicit-q, which is also not stated, and on the uniqueness of the QR factorization, which Mathlib does not have"}
 Let $B$ be an upper bidiagonal matrix of order $n$ with all $d_i$ and $f_i$ nonzero, let $T = B^{\mathsf T} B$, and let $\mu$ not be an eigenvalue of $T$. Let $T - \mu I = Q R$ be a QR factorization. Let $\bar B = \bar U^{\mathsf T} B \bar V$ be upper bidiagonal, with $\bar U$ and $\bar V$ orthogonal and $\bar V e_1 = \pm Q e_1$. Then
 $$ \bar B^{\mathsf T} \bar B = D Q^{\mathsf T} T Q D $$ {#eq:svdc-implicit}
 for a diagonal matrix $D$ with entries $\pm 1$.
@@ -54,7 +54,7 @@ By @thm:svdc-perturbation and the stability of rotations, the whole algorithm co
 
 For a bidiagonal matrix more is true. Its singular values are determined to high relative accuracy by its entries, small ones included.
 
-::: theorem thm:svdc-demmel-kahan (Demmel and Kahan)
+::: theorem thm:svdc-demmel-kahan (Demmel and Kahan) {lean="none: the proof uses the minimax characterization of the ordered singular values and a scaling of the entries one at a time, and Mathlib has no ordered singular values"}
 Let $B$ be upper bidiagonal with singular values $\sigma_1 \ge \dots \ge \sigma_n$. Let $\tilde B$ have the entries $\alpha_{ij} b_{ij}$ with $\alpha_{ij} \ne 0$, and let $\alpha = \prod \max(\lvert \alpha_{ij} \rvert, 1/\lvert \alpha_{ij} \rvert)$ over the $2n - 1$ entries. Then the singular values $\tilde \sigma_i$ of $\tilde B$ satisfy $\sigma_i / \alpha \le \tilde \sigma_i \le \alpha \sigma_i$.
 :::
 

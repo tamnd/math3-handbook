@@ -1,0 +1,12 @@
+key: mov1993
+type: article
+authors: [Alfred J. Menezes, Tatsuaki Okamoto, Scott A. Vanstone]
+title: "Reducing elliptic curve logarithms to logarithms in a finite field"
+journal: IEEE Transactions on Information Theory
+volume: 39
+number: 5
+year: 1993
+pages: 1639-1646
+doi: 10.1109/18.259647
+open: false
+note: Moves a discrete logarithm on a curve over F_q to the multiplicative group of an extension of F_q by the Weil pairing. The attack is fast for supersingular curves.

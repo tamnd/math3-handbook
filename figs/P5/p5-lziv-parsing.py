@@ -45,9 +45,10 @@ assert len(PHRASES) == 47 and sum(BITS) == 265 and PHRASES[-1] == (4, 6)
 assert LETTERS[:8] == [1, 2, 3, 4, 5, 6, 1, 4] and max(LETTERS) == 14
 assert sum(n > b for n, b in PHRASES) == 26 and sum(n < b for n, b in PHRASES) == 15
 
-ALT = ("A row of 47 blocks over the axis from n = 0 to n = 300. Each block is as high as it is wide. The first six have"
-       " the heights 1, 2, 3, 4, 5, 6. Later ones change between low blocks of 2 to 5 letters and high ones of up to "
-       "14 letters. A line rises in steps from 1 at the left to 7 at the right. The higher blocks are above it.")
+ALT = ("A row of 47 blocks over the axis from n = 0 to n = 300. Each block is as high as it is wide. The first six "
+       "have the heights 1, 2, 3, 4, 5, 6. Later ones change between low blocks of 1 to 5 letters and high ones of "
+       "up to 14 letters. A line rises in steps from 1 at the left to 7 near the right end, and falls to 6 at the "
+       "last block. The higher blocks are above it.")
 
 
 @figure("p5-lziv-parsing", size=(FULL, 2.2), aspect="auto", alt=ALT)

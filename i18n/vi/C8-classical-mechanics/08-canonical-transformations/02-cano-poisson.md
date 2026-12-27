@@ -1,7 +1,7 @@
 ---
 title: "Móc Poisson"
 source: content/C8-classical-mechanics/08-canonical-transformations/02-cano-poisson.md
-source_hash: "80ac6a9a"
+source_hash: "47df2f11"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cho $(N, \omega)$ là một đa tạp symplectic, chẳng hạn $T^*Q$. Mỗi h�
 
 ## Định nghĩa và các quy tắc
 
-::: definition def:cano-poisson-bracket (Móc Poisson)
+::: definition def:cano-poisson-bracket (Móc Poisson) {lean="none: math3-lean có định nghĩa này cho không gian pha là một tập mở của một không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Với hai hàm trơn $f$ và $g$ trên $N$, **móc Poisson** của chúng là hàm trơn
 $$ \{f, g\} = \omega(X_f, X_g) . $$ {#eq:cano-bracket}
 :::
@@ -23,7 +23,7 @@ Nói riêng, chính các tọa độ có các móc
 $$ \{q^i, q^j\} = 0 , \qquad \{p_i, p_j\} = 0 , \qquad \{q^i, p_j\} = \delta^i_j . $$ {#eq:cano-canonical-brackets}
 Một số sách, chẳng hạn [@landau1976, §42], dùng dấu ngược lại.
 
-::: proposition prop:cano-bracket-rules (Các quy tắc cho móc)
+::: proposition prop:cano-bracket-rules (Các quy tắc cho móc) {lean="none: math3-lean chứng minh điều này cho không gian pha là một tập mở của một không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Với các hàm trơn $f, g, h$ trên $N$:
 
 1. móc là song tuyến tính trên $\mathbb{R}$, và $\{g, f\} = -\{f, g\}$;
@@ -67,7 +67,7 @@ Với các hàm trơn, sai số là $O(d^2)$ trong số học chính xác, và p
 
 ## Móc của các trường
 
-::: proposition prop:cano-bracket-fields (Móc của các trường Hamilton)
+::: proposition prop:cano-bracket-fields (Móc của các trường Hamilton) {lean="none: math3-lean chứng minh điều này cho không gian pha là một tập mở của một không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Với các hàm trơn $f$ và $g$ trên $N$,
 $$ [X_f, X_g] = -X_{\{f, g\}} . $$ {#eq:cano-bracket-fields}
 :::
@@ -91,7 +91,7 @@ Khe hở của bốn dòng với $f = \frac12p^2$ và $g = -\cos q$ từ điểm
 
 ## Đồng nhất thức Jacobi
 
-::: theorem thm:cano-jacobi-identity (Đồng nhất thức Jacobi)
+::: theorem thm:cano-jacobi-identity (Đồng nhất thức Jacobi) {lean="none: math3-lean chứng minh điều này cho không gian pha là một tập mở của một không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Với các hàm trơn $f, g, h$ trên $N$,
 $$ \{f, \{g, h\}\} + \{g, \{h, f\}\} + \{h, \{f, g\}\} = 0 . $$ {#eq:cano-jacobi}
 :::

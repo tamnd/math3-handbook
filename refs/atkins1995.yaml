@@ -1,0 +1,12 @@
+key: atkins1995
+type: inproceedings
+authors: [Derek Atkins, Michael Graff, Arjen K. Lenstra, Paul C. Leyland]
+title: "The magic words are squeamish ossifrage"
+booktitle: Advances in Cryptology, ASIACRYPT '94
+series: Lecture Notes in Computer Science 917
+publisher: Springer
+year: 1995
+pages: 261-277
+doi: 10.1007/BFb0000440
+open: false
+note: Reports the factorization of RSA-129 in April 1994 with the quadratic sieve, on computers of about 600 volunteers.

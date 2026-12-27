@@ -1,7 +1,7 @@
 ---
 title: Các nhân tử hợp thành của các nhóm quen thuộc
 source: content/A3-groups/09-composition-series/04-jh-examples.md
-source_hash: "a260035c"
+source_hash: "2a1d3a39"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ của $G$ với $|G_i| = p^{n-i}$. Nói riêng, mọi nhân tử hợp thành c�
 
 ::: proof
 Ta dùng quy nạp theo $n$. Với $n = 0$, không có gì phải chứng minh. Cho $n \geq 1$. Tâm $Z(G)$ có nhiều hơn một phần tử (@prop:act-p-group-center), và cấp của nó là một lũy thừa của $p$, nên theo định lý Cauchy (@thm:act-cauchy) nó có một phần tử $z$ cấp $p$. Nhóm con $N = \langle z \rangle$ chuẩn tắc trong $G$, vì $z$ giao hoán với mọi phần tử. Nhóm thương $G/N$ có cấp $p^{n-1}$. Theo giả thiết quy nạp, nó có các nhóm con chuẩn tắc $G/N = Q_0 \supseteq \dots \supseteq Q_{n-1} = \{N\}$ với $|Q_i| = p^{n-1-i}$. Theo định lý tương ứng, $Q_i = G_i/N$ với một nhóm con chuẩn tắc $G_i$ của $G$ chứa $N$, và $|G_i| = p \cdot |Q_i| = p^{n-i}$. Đặt $G_n = \{e\}$. Mỗi nhân tử có cấp $p$, nên nó là $\mathbb{Z}/p$, một nhóm đơn.
+:::
+
+::: lean prop:jh-p-group-series
 :::
 
 Với $D_4$, cấp 8, chứng minh bắt đầu từ tâm $\langle r^2 \rangle$, và nó có thể cho dãy của @fig:jh-p-group-series. Cả ba bước đều chuẩn tắc trong $D_4$, chứ không chỉ trong số hạng đứng trước.

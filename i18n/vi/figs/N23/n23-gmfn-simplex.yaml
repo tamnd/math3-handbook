@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-gmfn-simplex.py in Vietnamese.
+alt:
+  n23-gmfn-simplex: "Một tứ diện có một đỉnh tại gốc tọa độ và một đỉnh trên mỗi trục trong ba trục tọa độ, ở khoảng cách 1. Một tam giác tô đặc song song với mặt phẳng đáy cắt tứ diện ở độ cao y = 0.4. Hai cạnh của tam giác nằm trên các mặt phẳng tọa độ thẳng đứng có độ dài 1 - y."

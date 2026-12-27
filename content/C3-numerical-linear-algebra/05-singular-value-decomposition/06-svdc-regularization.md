@@ -16,7 +16,7 @@ The Picard plot of the blurring problem: $\sigma_i$ (black line), $\lvert u_i^{\
 
 For small $i$ the coefficients $u_i^{\mathsf T} b$ fall faster than $\sigma_i$, and the ratios fall, smallest at $i = 17$. The values $\sigma_i$ cross the noise level at $i = 29$. From there on, $u_i^{\mathsf T} b$ is mostly noise, with the median $4.0 \cdot 10^{-4}$ over $i > 30$, and the ratios grow like $1/\sigma_i$. Hansen named the property of the exact data that makes the first part work [@hansen1990].
 
-::: definition def:svdc-picard (Discrete Picard condition)
+::: definition def:svdc-picard (Discrete Picard condition) {lean="none: an informal definition, since a decay on average above the noise level is not a mathematical condition"}
 Let $A = U \Sigma V^{\mathsf T}$, and let $b_{\mathrm{ex}} = A x_{\mathrm{ex}}$ be the exact right side. The data satisfy the **discrete Picard condition** if the coefficients $\lvert u_i^{\mathsf T} b_{\mathrm{ex}} \rvert$ decay faster than the singular values $\sigma_i$, on average, as long as $\sigma_i$ is above the noise level.
 :::
 
@@ -48,7 +48,7 @@ The square of the norm in @eq:svdc-stacked is $\lVert A x - b \rVert^{2} + \lVer
 
 So Householder QR of the $(m + n) \times n$ stacked matrix computes $x_\lambda$ without forming $A^{\mathsf T} A$ (@exr:svdc-stacked).
 
-::: theorem thm:svdc-filter (Tikhonov is a filter)
+::: theorem thm:svdc-filter (Tikhonov is a filter) {lean="none: the statement is written in the coefficients of a full SVD with its singular vectors, and Mathlib has no SVD of a rectangular matrix"}
 Let $A = U \Sigma V^{\mathsf T}$ be an SVD with singular values $\sigma_1, \dots, \sigma_n$, $m \ge n$, and $\lambda > 0$. Then $x_\lambda$ is the filtered solution @eq:svdc-filtered with
 $$ \varphi_i = \frac{\sigma_i^{2}}{\sigma_i^{2} + \lambda^{2}} , $$ {#eq:svdc-tik-filter}
 where the term is 0 when $\sigma_i = 0$. With $c_i = u_i^{\mathsf T} b$ and $b_\perp$ the part of $b$ outside the span of $u_1, \dots, u_n$,

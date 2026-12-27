@@ -1,7 +1,7 @@
 ---
 title: "Đối ngẫu Poincaré"
 source: content/G5-algebraic-topology/11-poincare-duality/05-pdual-duality.md
-source_hash: "8c538ee8"
+source_hash: "e9afa79a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $I$ là một [[directed-set|tập định hướng]].
 
 ::: definition def:pdual-direct-limit (Giới hạn thuận)
 Một **hệ thuận** các nhóm abel trên $I$ là một họ các nhóm $G_i$ và các đồng cấu $f_{ij} \colon G_i \to G_j$ với $i \le j$, sao cho $f_{ii} = \mathrm{id}$ và $f_{jk} f_{ij} = f_{ik}$. Ta gọi $\varinjlim G_i$ là **giới hạn thuận** của hệ đó; nó là thương của $\bigoplus_i G_i$ theo nhóm con sinh bởi các phần tử $a - f_{ij}(a)$. Ta viết $g_i \colon G_i \to \varinjlim G_i$ cho các ánh xạ cảm sinh.
+:::
+
+::: lean def:pdual-direct-limit
 :::
 
 ::: lemma lem:pdual-direct-limit (Giới hạn thuận) {lean="none: thư viện này chưa phát biểu kết quả này"}

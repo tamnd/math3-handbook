@@ -1,7 +1,7 @@
 ---
 title: "Từ môđun đến bó"
 source: content/G13-schemes/08-quasi-coherent-sheaves/03-qcoh-tilde.md
-source_hash: "99359347"
+source_hash: "fb6983c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ Cho $X = \operatorname{Spec} A$.
 1. Dãy các bó là khớp khi mọi dãy $M_{\mathfrak{p}} \to N_{\mathfrak{p}} \to P_{\mathfrak{p}}$ là khớp (@prop:qcoh-abelian). Nếu chúng khớp với mọi iđêan tối đại thì dãy các môđun là khớp, và khi đó tất cả chúng đều khớp (@prop:lclz-exact-local, @prop:injf-localization-exact).
 2. Theo @eq:qcoh-tilde-hom, một cấu xạ từ bó của $\bigoplus_i M_i$ đến $\mathcal{F}$ là một họ các cấu xạ $\widetilde{M_i} \to \mathcal{F}$. Đó là tính chất phổ dụng của tổng trực tiếp. Với tích tensor, $m \otimes n \mapsto m \otimes n$ là một ánh xạ tuyến tính từ $M \otimes_A N$ đến $\Gamma(X, \widetilde{M} \otimes \widetilde{N})$, nên nó cho một cấu xạ của các bó. Trên các thớ của bó, nó là ánh xạ $(M \otimes_A N)_{\mathfrak{p}} \to M_{\mathfrak{p}} \otimes_{A_{\mathfrak{p}}} N_{\mathfrak{p}}$. Ánh xạ này là song ánh: theo @thm:injf-localization-tensor, cả hai vế là $A_{\mathfrak{p}} \otimes_A M \otimes_A N$.
 3. Cho $a \in A$ có ảnh $b \in B$. Khi đó $f^{-1}(D(a)) = D(b)$, và $\Gamma(D(b), \widetilde{N}) = N_b = N_a$. Đó là khẳng định thứ nhất. Với mỗi $\mathcal{F}$ trên $\operatorname{Spec} B$ ta có
-   $$ \operatorname{Hom}(f^\ast\widetilde{M}, \mathcal{F}) = \operatorname{Hom}(\widetilde{M}, f_\ast\mathcal{F}) = \operatorname{Hom}_A(M, \Gamma(\operatorname{Spec} B, \mathcal{F})) = \operatorname{Hom}_B(B \otimes_A M, \Gamma(\operatorname{Spec} B, \mathcal{F})) , $$
+   $$ \begin{aligned} \operatorname{Hom}(f^\ast\widetilde{M}, \mathcal{F}) &= \operatorname{Hom}(\widetilde{M}, f_\ast\mathcal{F}) \\ &= \operatorname{Hom}_A(M, \Gamma(\operatorname{Spec} B, \mathcal{F})) = \operatorname{Hom}_B(B \otimes_A M, \Gamma(\operatorname{Spec} B, \mathcal{F})) , \end{aligned} $$
    theo @eq:qcoh-adjunction và @eq:qcoh-tilde-hom. Tập cuối cùng là $\operatorname{Hom}(\mathcal{F}', \mathcal{F})$ với bó $\mathcal{F}'$ của $B \otimes_A M$. Song ánh này tự nhiên theo $\mathcal{F}$, nên $f^\ast\widetilde{M} \cong \mathcal{F}'$.
 :::
 

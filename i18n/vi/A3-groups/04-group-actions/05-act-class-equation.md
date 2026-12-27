@@ -1,7 +1,7 @@
 ---
 title: Phép liên hợp và phương trình lớp
 source: content/A3-groups/04-group-actions/05-act-class-equation.md
-source_hash: "6203f567"
+source_hash: "4d0f98a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ Cho $G$ là một nhóm hữu hạn.
 
 ::: proof
 Áp dụng @thm:act-orbit-stabilizer cho $G$ tác động bằng phép liên hợp, lên $G$ cho phần 1 và lên tập các nhóm con cho phần 2.
+:::
+
+::: lean prop:act-class-size
 :::
 
 ::: example ex:act-classes (Các lớp liên hợp)

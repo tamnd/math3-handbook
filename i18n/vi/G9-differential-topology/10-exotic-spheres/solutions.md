@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G9-differential-topology/10-exotic-spheres/solutions.md
-source_hash: "090a386e"
+source_hash: "01950563"
 translator: agent
 reviewed_by: ""
 ---
@@ -201,7 +201,7 @@ Cho $f \colon D^n \to \Sigma$ là một phép nhúng với $f(\mathbf{0}) = p$. 
 Ta gọi `BoundaryOrders(25)`, vì $4 \cdot 25 - 1 = 99$. Danh sách có $24$ phần tử. Chín phần tử đầu tiên có trong bảng của @sec:exot-computing. Một số phần tử khác là:
 
 | $k$ | số chiều | cấp của $bP_{4k}$ | số chữ số |
-| --- | --- | --- | --- |
+| --- | ------- | ------------------------------------ | ----- |
 | 11 | 43 | 341653284209033216 | 18 |
 | 12 | 47 | 8316321134799694594048 | 22 |
 | 13 | 51 | 740764429532373450752 | 21 |
