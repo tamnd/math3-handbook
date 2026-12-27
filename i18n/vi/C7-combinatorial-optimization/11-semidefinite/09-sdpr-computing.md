@@ -13,7 +13,7 @@ Ma trận của một đồ thị có 1000 đỉnh có nửa triệu phần tử
 Giữ cố định mọi vectơ trừ $v_i$. Giá trị chỉ phụ thuộc $v_i$ qua số hạng $-\frac12 v_i \cdot s_i$ với $s_i = \sum_j w_{ij} v_j$. Theo bất đẳng thức Cauchy-Schwarz, vectơ đơn vị tốt nhất chỉ ngược hướng với $s_i$: ta có $-v_i \cdot s_i \le \lVert s_i \rVert$, với dấu bằng khi $v_i = -s_i / \lVert s_i \rVert$. Ta làm điều này cho lần lượt từng đỉnh.
 
 ::: algorithm alg:sdpr-low-rank (Bước theo hàng, chứng chỉ và làm tròn)
-**Đầu vào.** Một đồ thị có các trọng số nguyên $w \ge 0$, một số chiều $r$, một số $\tau > 0$, một số $N$ mặt phẳng, và một số nguyên $q \ge 1$.
+**Đầu vào.** Một đồ thị có các trọng số nguyên $w \ge 0$, một số chiều $r$, một số $\tau > 0$, số mặt phẳng $N$, và một số nguyên $q \ge 1$.
 
 **Đầu ra.** Một lát cắt, và một phân số là cận trên cho mọi lát cắt.
 

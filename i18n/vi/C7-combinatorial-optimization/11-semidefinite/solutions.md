@@ -146,7 +146,7 @@ Giả sử $X = (1 - t) Y + t Z$ với $0 < t < 1$. Cả $c^{\mathsf T} Y c$ và
 $$ \sum_{ij} w_{ij} \sqrt{q_{ij}} = W \sum_{ij} \frac{w_{ij}}{W} \sqrt{q_{ij}} \le W \sqrt x , $$
 vì hàm căn bậc hai lõm (@prop:jensen-finite). Vậy trọng số kỳ vọng của lát cắt ít nhất là $(1 - \sqrt x) W$.
 
-*Phần 3.* Với $n$ lẻ, bài toán quy hoạch mất $x = \frac12 (1 - \cos\frac\pi n) = \sin^2 \frac{\pi}{2n}$ số cạnh của $C_n$, và lát cắt lớn nhất mất $\frac1n$. Với $n$ lớn, ta có $\sqrt x \approx \frac{\pi}{2n}$, nên lát cắt mất khoảng $\frac2\pi \sqrt x$. Vậy căn bậc hai là cần thiết, và chỉ hệ số đứng trước nó có thể tốt hơn.
+*Phần 3.* Với $n$ lẻ, bài toán quy hoạch mất một phần $x = \frac12 (1 - \cos\frac\pi n) = \sin^2 \frac{\pi}{2n}$ của số cạnh của $C_n$, và lát cắt lớn nhất mất một phần $\frac1n$. Với $n$ lớn, ta có $\sqrt x \approx \frac{\pi}{2n}$, nên lát cắt mất khoảng $\frac2\pi \sqrt x$. Vậy căn bậc hai là cần thiết, và chỉ hệ số đứng trước nó có thể tốt hơn.
 :::
 
 ::: solution exr:sdpr-dimension

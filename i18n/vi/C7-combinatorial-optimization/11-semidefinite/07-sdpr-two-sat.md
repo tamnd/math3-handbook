@@ -46,7 +46,7 @@ $$ 1 - \frac\theta\pi \ge \alpha_{\mathrm{GW}} \, \frac{1 - \cos(\pi - \theta)}{
 *Tổng.* Mọi thừa số trong @eq:sdpr-split và mọi trọng số ít nhất là 0. Vậy trọng số kỳ vọng ít nhất là $\alpha_{\mathrm{GW}} \sum_l w_l p_l(v) = \alpha_{\mathrm{GW}} Z$. Câu cuối đúng vì các giá trị chân lý là một nghiệm chấp nhận được của bài toán quy hoạch với $v_i = \pm v_0$. Các mệnh đề tuyển luôn đúng cộng cùng một trọng số vào cả hai vế, và $\alpha_{\mathrm{GW}} < 1$.
 :::
 
-Đồng xu tốt hơn trong hai đồng xu ở Mục 10.4 đạt $\frac34$ với mọi mệnh đề tuyển (@thm:lpro-max-sat). Với các mệnh đề tuyển có nhiều nhất hai literal, bây giờ ta có $0.878$. Lát cắt lớn nhất là một trường hợp riêng: với một cạnh $ij$, lấy hai mệnh đề tuyển “$x_i$ hoặc $x_j$” và “$\neg x_i$ hoặc $\neg x_j$”. Nếu cạnh bị cắt, cả hai đều đúng, còn nếu không thì đúng một trong hai mệnh đề tuyển đúng. Vậy các mệnh đề tuyển tính tổng trọng số cộng với lát cắt, và một tỉ số cho các mệnh đề tuyển không phải là cùng một tỉ số cho lát cắt.
+Đồng xu tốt hơn trong hai đồng xu ở Mục 10.4 đạt $\frac34$ với mọi mệnh đề tuyển (@thm:lpro-max-sat). Với các mệnh đề tuyển có nhiều nhất hai literal, bây giờ ta có $0.878$. Lát cắt lớn nhất là một trường hợp riêng: với một cạnh $ij$, lấy hai mệnh đề tuyển “$x_i$ hoặc $x_j$” và “$\neg x_i$ hoặc $\neg x_j$”. Nếu cạnh bị cắt, cả hai đều đúng, còn nếu không thì đúng một trong hai mệnh đề tuyển đúng. Vậy số tính được từ các mệnh đề tuyển là tổng trọng số cộng với lát cắt, và một tỉ số cho các mệnh đề tuyển không phải là cùng một tỉ số cho lát cắt.
 
 ::: check chk:sdpr-two-sat
 1. Viết mệnh đề tuyển “$\neg x$ hoặc $\neg y$” với $v_0, v_1, v_2$. Kiểm tra bốn trường hợp với $v_i = \pm v_0$.

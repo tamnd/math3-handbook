@@ -16,4 +16,4 @@ Trong một chứng minh, các vectơ được biến đổi trước khi dùng 
 
 Tập về độ phức tạp tính toán (D14) giải thích phía bên kia: vì sao một bài toán có thể khó giải trong phạm vi một thừa số nào đó, và giả thuyết trò chơi duy nhất nói chính xác điều gì.
 
-Ta cũng có thể đòi hỏi rằng tích của bốn dấu, hoặc của sáu dấu, xử sự đúng như chúng phải thế, và mỗi bước cho một bài toán quy hoạch nửa xác định lớn hơn với một cận tốt hơn. Đó là các tổng bình phương. Một bài toán quy hoạch khác với các vectơ cho số theta, một cận cho các tập độc lập và các cách tô màu, và cận này chính xác với các đồ thị hoàn hảo. Tập về các bài toán quy hoạch nửa xác định (C32) đi tiếp từ đây.
+Ta cũng có thể đòi hỏi rằng tích của bốn dấu, hoặc của sáu dấu, hành xử đúng như chúng phải thế, và mỗi bước cho một bài toán quy hoạch nửa xác định lớn hơn với một cận tốt hơn. Đó là các tổng bình phương. Một bài toán quy hoạch khác với các vectơ cho số theta, một cận cho các tập độc lập và các cách tô màu, và cận này chính xác với các đồ thị hoàn hảo. Tập về các bài toán quy hoạch nửa xác định (C32) đi tiếp từ đây.

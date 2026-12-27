@@ -78,7 +78,7 @@ Cho $w \ge 0$ có tổng trọng số $W > 0$, và giả sử $\operatorname{sdp
 Mọi mệnh đề tuyển của một công thức có đúng hai literal, và các trọng số $w \ge 0$ có tổng $W$.
 
 1. Một đồng xu cân đối cho trọng số kỳ vọng nào? Mô tả một thuật toán không dùng đồng xu mà luôn đạt được nó.
-2. Đưa ra một công thức mà không giá trị chân lý nào làm tốt hơn.
+2. Đưa ra một công thức mà không cách chọn giá trị chân lý nào cho kết quả tốt hơn.
 :::
 
 ::: exercise exr:sdpr-derandomize {level=3 source=mahajanramesh1999}

@@ -82,7 +82,7 @@ $$ (L z_k)_j = 2 z_k(j) - z_k(j-1) - z_k(j+1) = \Bigl( 2 - 2 \cos \frac{2\pi k}{
 Hai vectơ $z_k$ khác nhau thì trực giao, theo tổng của một cấp số nhân. Vậy $n$ số này là tất cả các trị riêng của $L$. Trị riêng lớn nhất ứng với $k$ làm cho $\frac{2\pi k}{n}$ gần $\pi$ nhất. Đó là $k = \frac{n-1}{2}$, và $\lambda = 2 - 2\cos\varphi = 2 + 2\cos\frac\pi n$. Theo @prop:sdpr-eigenvalue-bound, giá trị nhiều nhất là $\frac{n\lambda}{4} = \frac n2 (1 + \cos\frac\pi n)$.
 :::
 
-Với $n$ lẻ, bài toán quy hoạch ở dưới $n$ một lượng $\frac n2 (1 - \cos\frac\pi n)$, và lượng này gần bằng $\frac{\pi^2}{4n}$. Lát cắt ở dưới $n$ một lượng 1. Thương của lát cắt và bài toán quy hoạch là $0.8889$ với $n = 3$, $0.8845$ với $n = 5$ và $0.9018$ với $n = 7$. Với $n$ lẻ lớn hơn, thương này ít nhất là $\frac{n-1}{n} \ge \frac89$, nên $n = 5$ là chu trình xấu nhất. @fig:sdpr-cycles so sánh hai tỉ lệ.
+Với $n$ lẻ, giá trị của bài toán quy hoạch nhỏ hơn $n$ một lượng $\frac n2 (1 - \cos\frac\pi n)$, và lượng này gần bằng $\frac{\pi^2}{4n}$. Lát cắt kém $n$ đúng 1. Thương của lát cắt và bài toán quy hoạch là $0.8889$ với $n = 3$, $0.8845$ với $n = 5$ và $0.9018$ với $n = 7$. Với $n$ lẻ lớn hơn, thương này ít nhất là $\frac{n-1}{n} \ge \frac89$, nên $n = 5$ là chu trình xấu nhất. @fig:sdpr-cycles so sánh hai tỉ lệ.
 
 ::: figure fig:sdpr-cycles {fig=c7-sdpr-cycles width=0.9}
 Tỉ lệ các cạnh mà bài toán quy hoạch tính (đường nét liền với các hình tròn) và tỉ lệ các cạnh mà một lát cắt lớn nhất có (đường nét đứt với các hình vuông), với các chu trình có từ 3 đến 15 đỉnh. Với các chu trình chẵn, cả hai bằng 1. Với các chu trình lẻ, hai tỉ lệ có một khoảng cách, và khoảng cách này thu hẹp khi chu trình dài ra.

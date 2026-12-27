@@ -12,7 +12,7 @@ Các vectơ tối ưu của chu trình có năm đỉnh có tọa độ $\cos 14
 
 Việc này mất bao lâu? Ta phát biểu kết quả đã biết mà không chứng minh. Cho các trọng số là các số hữu tỉ $w \ge 0$ có tổng $W$, và cho $\varepsilon > 0$ là số hữu tỉ. Khi đó có thể tính một ma trận đối xứng $\tilde X$ có các phần tử hữu tỉ và
 $$ \lvert \tilde x_{ii} - 1 \rvert \le \varepsilon \text{ với mọi } i , \qquad \tilde X + \varepsilon I \succeq 0 , \qquad \sum_{ij} w_{ij} \frac{1 - \tilde x_{ij}}{2} \ge \operatorname{sdp}(G, w) - \varepsilon W $$ {#eq:sdpr-inexact}
-trong thời gian đa thức theo độ dài của đầu vào và theo $\log\frac1\varepsilon$. Phương pháp ellipsoid làm được điều này [@grotschellovaszschrijver1981], và các phương pháp điểm trong cũng vậy [@nesterov1994; @vandenberghe1996], và chúng là lựa chọn trong thực tế. Mục 9.7 của tập về tối ưu lồi có ý tưởng của các phương pháp này cho các bài toán quy hoạch nón.
+trong thời gian đa thức theo độ dài của đầu vào và theo $\log\frac1\varepsilon$. Phương pháp ellipsoid làm được điều này [@grotschellovaszschrijver1981]. Các phương pháp điểm trong cũng làm được [@nesterov1994; @vandenberghe1996], và chúng là lựa chọn trong thực tế. Mục 9.7 của tập về tối ưu lồi có ý tưởng của các phương pháp này cho các bài toán quy hoạch nón.
 
 Ta sửa một ma trận như vậy. Trước hết cộng $\varepsilon$ vào đường chéo, và việc này làm cho nó nửa xác định dương. Sau đó co giãn các vectơ về độ dài 1.
 
