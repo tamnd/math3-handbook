@@ -1,0 +1,9 @@
+key: skorokhod1965
+type: book
+authors: [A. V. Skorokhod]
+title: Studies in the Theory of Random Processes
+publisher: Addison-Wesley
+year: 1965
+isbn: 978-0-201-07021-7
+open: false
+note: Translated by Scripta Technica from the Russian book of 1961 (Kiev University Press). Proves that a stochastic equation with bounded continuous coefficients has a solution on some probability space, by approximation, tightness and the representation of weak limits on one space.
