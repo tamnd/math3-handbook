@@ -1,0 +1,12 @@
+key: nakatsukasasetetrefethen2018
+type: article
+authors: [Yuji Nakatsukasa, Olivier Sète, Lloyd N. Trefethen]
+title: The AAA algorithm for rational approximation
+journal: SIAM Journal on Scientific Computing
+volume: 40
+number: 3
+year: 2018
+pages: A1494-A1522
+doi: 10.1137/16m1106122
+open: true
+note: Rational approximation in barycentric form, with support points that a greedy rule picks and weights from a least-squares problem. A preprint is on arXiv, 1612.00337.

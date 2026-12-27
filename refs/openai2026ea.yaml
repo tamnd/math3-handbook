@@ -1,0 +1,11 @@
+key: openai2026ea
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "Eventual categoricity for abstract elementary classes"
+series: "Preprint of September 24, 2026"
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Eventual-Categoricity-for-Abstract-Elementary-Classes-September-24-2026/paper.pdf
+open: true
+note: Claims Shelah's conjecture of eventual categoricity for abstract elementary classes. Not refereed. The second preprint of the same date is "A CH obstruction to a prescribed categoricity threshold", in the same repository.
