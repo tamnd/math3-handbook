@@ -56,10 +56,10 @@ For all $x$ there are $z_1, \dots, z_{2K}$ such that for all $y$ and $y'$ that a
 This is a sentence, so it holds in $\mathfrak{N}$. Let $b \in N^m$, and take $z_1, \dots, z_{2K} \in N$ for $x = b$. These points cut $N$ into finitely many intervals, and each interval lies in $\varphi(\mathfrak{N}, b)$ or misses it. So $\varphi(\mathfrak{N}, b)$ is a finite union of points and intervals.
 :::
 
-A complete theory with a dense order is called o-minimal if one model of it, and then each, is o-minimal. The theories $\operatorname{DLO}$, $\operatorname{DOAG}$ and $\operatorname{RCF}$ are examples. For these three we knew already that every model is o-minimal, by elimination of quantifiers. For a structure such as the real field with the exponential function the corollary is the only general way: o-minimality is proved for the real numbers and then holds in every structure with the same sentences.
+A complete theory with a dense order is called o-minimal if one model of it, and then each, is o-minimal. The theories $\operatorname{DLO}$, $\operatorname{DOAG}$ and $\operatorname{RCF}$ are examples. For these three we knew already that every model is o-minimal, by elimination of quantifiers. For the real field with the exponential function the corollary does the work: o-minimality is proved for the real numbers, and then it holds in every structure with the same sentences.
 
 ::: example ex:omin-nonstandard (A field with infinite elements)
-Let $R$ be a real closed field that contains $\mathbb{R}$ and an element larger than all real numbers. The set $\mathbb{R} \subseteq R$ has an upper bound and no supremum: if $s$ is an upper bound, so is $s - 1$. By @prop:omin-supremum the set $\mathbb{R}$ is not definable in $R$. The same argument shows that the set of the elements between two integers is not definable. Such sets show how much weaker definable connectedness is than connectedness, since $\mathbb{R}$ together with all $x \in R$ below some real number is open and closed in $R$.
+Let $R$ be a real closed field that contains $\mathbb{R}$ and an element larger than all real numbers. The set $\mathbb{R} \subseteq R$ has an upper bound and no supremum: if $s$ is an upper bound, so is $s - 1$. By @prop:omin-supremum the set $\mathbb{R}$ is not definable in $R$. The set of all $x \in R$ that lie below some real number has no supremum either. It is open and closed in $R$. So $R$ is definably connected, but it is not connected.
 :::
 
 ::: check chk:omin-consequences
