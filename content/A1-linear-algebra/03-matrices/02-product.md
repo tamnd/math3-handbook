@@ -14,6 +14,9 @@ $$ AB = \begin{bmatrix} A\mathbf{b}_1 & A\mathbf{b}_2 & \cdots & A\mathbf{b}_p \
 The product is defined only when the number of columns of $A$ is equal to the number of rows of $B$.
 :::
 
+::: lean def:matrix-product
+:::
+
 ::: theorem thm:product-composition (The product is the composition)
 Let $A$ be an $m \times n$ matrix and $B$ an $n \times p$ matrix. For each $\mathbf{x}$ in $\mathbb{R}^p$,
 $$ (AB)\mathbf{x} = A(B\mathbf{x}). $$
@@ -83,6 +86,9 @@ Some pairs commute. Every matrix commutes with itself, with the zero matrix and 
 The $n \times n$ **identity matrix** $I$, or $I_n$, has the entries 1 on the diagonal and 0 elsewhere. Its columns are $\mathbf{e}_1, \dots, \mathbf{e}_n$, so $I\mathbf{x} = \mathbf{x}$ for each $\mathbf{x}$ in $\mathbb{R}^n$.
 :::
 
+::: lean def:identity-matrix
+:::
+
 ::: proposition prop:product-rules (Rules of the product)
 Let $A$, $B$ and $C$ be matrices and $c$ a number. When the sizes make each side defined,
 
@@ -94,6 +100,9 @@ Let $A$, $B$ and $C$ be matrices and $c$ a number. When the sizes make each side
 
 ::: proof
 For rule 1, both sides are matrices whose map is $\mathbf{x} \mapsto A(B(C\mathbf{x}))$, by @thm:product-composition applied twice. A matrix is fixed by its map, because its columns are the images of $\mathbf{e}_1, \dots, \mathbf{e}_n$. So the two sides are equal. Rules 2 and 3 follow from @eq:product-entry, since $\sum_k a_{ik}(b_{kj} + c_{kj}) = \sum_k a_{ik}b_{kj} + \sum_k a_{ik}c_{kj}$, and the same for the other rules. For rule 4, column $j$ of $IA$ is $I\mathbf{a}_j = \mathbf{a}_j$, and column $j$ of $AI$ is $A\mathbf{e}_j = \mathbf{a}_j$.
+:::
+
+::: lean prop:product-rules
 :::
 
 Rule 1 lets us write $ABC$ with no brackets, and it lets us define powers of a square matrix: $A^2 = AA$, $A^3 = AAA$, and $A^0 = I$. The rotation $R$ by $90^\circ$ has $R^2 = -I$, a half turn, and $R^4 = I$, a full turn.

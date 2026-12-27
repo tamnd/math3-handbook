@@ -58,6 +58,9 @@ Some properties hold for no object at all. No real number has $x^2 = -1$, so the
 The **empty set** $\varnothing$ is the set with no elements: $x \notin \varnothing$ for each object $x$.
 :::
 
+::: lean def:sets-empty
+:::
+
 We say "the" empty set, because there is only one. The next section proves this. So $\{x \in \mathbb{R} \mid x^2 = -1\} = \varnothing$ and $\{n \in \mathbb{N} \mid n < 0\} = \varnothing$, and $\lvert \varnothing \rvert = 0$.
 
 ## Sets of sets

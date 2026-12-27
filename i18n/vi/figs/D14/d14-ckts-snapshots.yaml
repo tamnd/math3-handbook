@@ -1,0 +1,6 @@
+# The labels of figs/D14/d14-ckts-snapshots.py in Vietnamese.
+'state': 'trạng thái'
+'work symbol': 'ký hiệu làm việc'
+'answer': 'câu trả lời'
+alt:
+  d14-ckts-snapshots: "Ba hộp có góc tròn xếp thành một hàng, tên là K 1, K 2 và K 3. Các mũi tên từ bên dưới đưa các chữ cái x 1, x 2 và x 3 tới các hộp, mỗi hộp một chữ cái. Một mũi tên thẳng từ K 1 tới K 2 và một mũi tên thẳng từ K 2 tới K 3 có dòng chữ trạng thái. Một mũi tên gấp khúc được tô màu ở phía trên các hộp đi từ K 1 tới K 3 và có dòng chữ ký hiệu làm việc. Các dòng chữ phía trên mũi tên cho biết thông tin nào được chuyển đi. Một mũi tên đi từ K 3 tới dòng chữ câu trả lời ở bên phải."

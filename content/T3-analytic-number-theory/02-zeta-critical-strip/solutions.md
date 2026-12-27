@@ -156,7 +156,7 @@ The product of the factors $(1 - p^{-2\sigma})^{-4}$ is $\zeta(2\sigma)^4$, and 
 :::
 
 ::: hint exr:anzf-riemann-memoir
-Look for these statements first: the continuation, the functional equation with two proofs, and the function $\xi$ with its power series. Then look for the number of zeros up to height $T$, the sentence about their real parts, and the product over the zeros. Last come the formula for the number of primes with a sum over the zeros and the comparison of $\pi(x)$ with the logarithmic integral. Sort them into three lists: proved in the memoir, stated with a short reason, and called probable. For the proofs outside the memoir compare the functional equation with N5, Section 12.7, the product with @thm:anzf-product, and the count of zeros and the formula for the primes with Chapter 7. The sentence about the real parts is the Riemann hypothesis, and it is still open.
+Look for these statements first: the continuation, the functional equation with two proofs, and the function $\xi$ with its power series. Then look for the number of zeros up to height $T$, the sentence about their real parts, and the product over the zeros. Last come the formula for the number of primes with a sum over the zeros and the comparison of $\pi(x)$ with the logarithmic integral. Sort them into three lists: proved in the memoir, stated with a short reason, and called probable. For the proofs outside the memoir compare the functional equation with N5, Section 12.7, the product with @thm:anzf-product, and the count of zeros and the formula for the primes with Chapter 7. The sentence about the real parts is the Riemann hypothesis, and it has no refereed proof as of December 2026.
 :::
 
 ::: hint exr:anzf-siegel

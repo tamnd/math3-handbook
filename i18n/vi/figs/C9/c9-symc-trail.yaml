@@ -1,0 +1,7 @@
+# The labels of figs/C9/c9-symc-trail.py in Vietnamese.
+'round 1': 'vòng 1'
+'round 2': 'vòng 2'
+'round 3': 'vòng 3'
+'round 4': 'vòng 4'
+alt:
+  c9-symc-trail: "Bốn hàng, mỗi hàng có bốn hộp, với mười sáu dây đi chéo nhau giữa các hàng. Trong hàng thứ nhất, hộp thứ nhất và hộp thứ ba được tô màu, mỗi hộp có xác suất 1/2. Các dây được đánh dấu của hai hộp này dẫn đến hộp thứ ba của hàng thứ hai, với xác suất 3/8, rồi đến hộp thứ nhất của hàng thứ ba, với xác suất 3/8, và từ đó đến hộp thứ hai và hộp thứ tư của hàng cuối."

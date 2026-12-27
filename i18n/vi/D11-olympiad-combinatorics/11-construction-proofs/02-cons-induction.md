@@ -1,7 +1,7 @@
 ---
 title: Xây dựng bằng quy nạp
 source: content/D11-olympiad-combinatorics/11-construction-proofs/02-cons-induction.md
-source_hash: "0235446f"
+source_hash: "01d1f620"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Ta có thể liệt kê mọi từ nhị phân độ dài $d$ sao cho mỗi từ
 
 ::: definition def:cons-gray (Mã Gray phản chiếu)
 Mã Gray phản chiếu $G_d$ là một danh sách các từ nhị phân độ dài $d$. Danh sách $G_1$ là $0, 1$. Với $d \ge 1$, danh sách $G_{d+1}$ là danh sách $G_d$ với một chữ số 0 đặt trước mỗi từ, tiếp theo là danh sách $G_d$ theo thứ tự ngược lại với một chữ số 1 đặt trước mỗi từ.
+:::
+
+::: lean def:cons-gray
 :::
 
 Vậy $G_2$ là $00, 01, 11, 10$, và $G_3$ là $000, 001, 011, 010, 110, 111, 101, 100$. @fig:cons-gray cho thấy các danh sách và chu trình mà $G_3$ tạo ra trên hình lập phương.
@@ -53,6 +56,9 @@ Một danh sách thứ hai đòi hỏi nhiều hơn. Viết $2^k$ bit quanh mộ
 
 ::: definition def:cons-de-bruijn (Dãy de Bruijn)
 Cho $k \ge 1$. Một dãy de Bruijn bậc $k$ là một dãy bit $b_1, b_2, \dots, b_{2^k}$ sao cho $2^k$ từ $b_i b_{i+1} \dots b_{i+k-1}$, với $i = 1, \dots, 2^k$, đều khác nhau. Các chỉ số được lấy theo modulo $2^k$, nên dãy được đọc quanh một vòng tròn.
+:::
+
+::: lean def:cons-de-bruijn
 :::
 
 Thử từng bit một thì chậm, và một lựa chọn sớm có thể chặn phần cuối. Đồ thị có một mũi tên cho mỗi từ độ dài $k$, và một chu trình Euler dùng mỗi mũi tên một lần.

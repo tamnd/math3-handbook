@@ -1,0 +1,6 @@
+# The labels of figs/D14/d14-ckts-karp-lipton.py in Vietnamese.
+'guess': 'đoán'
+'compute': 'tính'
+'test': 'kiểm tra'
+alt:
+  d14-ckts-karp-lipton: "Hai hàng gồm các hộp. Hàng trên có hộp với mọi y, rồi đến một hộp được tô màu với chữ “có một z”, rồi đến một hộp kiểm tra. Các mũi tên đi từ hộp này sang hộp tiếp theo. Bên dưới mũi tên tới hộp có z là chữ đoán. Hàng dưới có một hộp được tô màu với chữ “có một C”, rồi đến hộp với mọi y, rồi đến một hộp z = C(x, y), rồi đến một hộp kiểm tra. Hộp có z ở hàng dưới màu trắng, vì z được tính ra. Bên dưới mũi tên tới hộp này là chữ tính. Hai hộp kiểm tra thẳng hàng theo chiều dọc. Ở bên trái là các tên Pi 2 cho hàng trên và Sigma 2 cho hàng dưới."

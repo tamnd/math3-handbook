@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T5-local-fields/10-positive-characteristic/summary.md
-source_hash: "0fca8cd0"
+source_hash: "fc4d06a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,6 @@ Trong chương này, $A = \mathbb{F}_q[t]$ và $F = \mathbb{F}_q(t)$.
 | các mở rộng bậc $p$ của trường địa phương | chỉ có hữu hạn mở rộng | có vô số mở rộng, và một trong số đó không tách được |
 | các điểm nhảy ở bậc $p$ | không vượt quá $\frac{p\,e_K}{p - 1}$ | mọi $m \geq 1$ với $p \nmid m$ |
 | các mở rộng không phân nhánh tại mọi phần tử nguyên tố | không có mở rộng nào bậc $n > 1$ | có một mở rộng hằng số với mỗi $n$ |
-| giả thuyết Riemann | chưa giải quyết | đã được Weil chứng minh |
+| giả thuyết Riemann | chưa có chứng minh đã được bình duyệt (tháng 12 năm 2026) | đã được Weil chứng minh |
 | nhóm $(R/P)^\times$ với vai trò nhóm Galois | các căn của đơn vị | các nghiệm của $C_P(x)$ |
 | các dạng bậc $4$ có $17$ biến | với $p = 2$, có thể chỉ có nghiệm tầm thường | luôn có một nghiệm không tầm thường |

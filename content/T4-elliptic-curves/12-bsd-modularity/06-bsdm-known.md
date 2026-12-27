@@ -2,7 +2,7 @@
 title: What is proved
 ---
 
-The conjecture is not proved in general, but parts of it are theorems. They need the modularity theorem, or for curves with complex multiplication the older theory of Hecke characters. This section lists them without proofs. A preprint of OpenAI, dated October 7, 2026, claims the strong form for each curve whose $q$-power Selmer group has corank $0$ or $1$ for some prime $q$ [@openai2026o]. If Ш$(E)$ is finite, this corank is the rank of $E(\mathbb{Q})$. The preprint claims nothing for a corank of 2 or more. It is not refereed at the time of writing, and this chapter does not use it.
+The conjecture is not proved in general, but parts of it are theorems. They need the modularity theorem, or for curves with complex multiplication the older theory of Hecke characters. This section lists them without proofs. A preprint of OpenAI, dated October 7, 2026, claims the strong form for each curve whose $q$-power Selmer group has corank $0$ or $1$ for some prime $q$ [@openai2026o]. If Ш$(E)$ is finite, this corank is the rank of $E(\mathbb{Q})$. The preprint claims nothing for a corank of 2 or more. Two later preprints of OpenAI are both dated December 19, 2026. One claims the weak form for every elliptic curve over $\mathbb{Q}$ [@openai2026dc]. The other claims that Ш is finite for every elliptic curve over a number field [@openai2026dd]. None of the three is refereed at the time of writing, and this chapter does not use them.
 
 ## Analytic rank 0 and 1
 
@@ -18,9 +18,9 @@ So the weak form holds when $r_{\mathrm{an}} \le 1$, as for 11a3 and 37a. Later 
 
 ## Analytic rank 2 and higher
 
-Here little is known in general. For 389a, descent gives rank 2, and $r_{\mathrm{an}} = 2$ by Section 12.3. For 5077a, descent gives rank 3, and $r_{\mathrm{an}} = 3$ by Buhler, Gross and Zagier. So the weak form holds for these two curves. But nobody knows that Ш$(E)$ is finite for even one curve with $r_{\mathrm{an}} \ge 2$. The strong form is then only a numerical statement, predicting $m = 1$ for 389a and 5077a.
+Here little is known in general. For 389a, descent gives rank 2, and $r_{\mathrm{an}} = 2$ by Section 12.3. For 5077a, descent gives rank 3, and $r_{\mathrm{an}} = 3$ by Buhler, Gross and Zagier. So the weak form holds for these two curves. But there is no refereed proof that Ш$(E)$ is finite for even one curve with $r_{\mathrm{an}} \ge 2$. The strong form is then only a numerical statement, predicting $m = 1$ for 389a and 5077a.
 
-Nor is it known in general that $r_{\mathrm{an}} \ge 2$ implies rank at least 2. Heegner points have height 0 when $L'(E/K, 1) = 0$, and no other general construction of points is known. @fig:bsdm-known sums up what is proved.
+Nor is there a refereed proof that in general $r_{\mathrm{an}} \ge 2$ implies rank at least 2. Heegner points have height 0 when $L'(E/K, 1) = 0$, and no other general construction of points has a refereed proof. @fig:bsdm-known sums up what is proved.
 
 ::: figure fig:bsdm-known {fig=t4-bsdm-known width=0.95}
 What is proved about the conjecture, by analytic rank. For $r_{\mathrm{an}} = 0$: rank 0 (Coates-Wiles 1977 for curves with complex multiplication) and, in general, rank 0 and Ш finite (Gross-Zagier and Kolyvagin). For $r_{\mathrm{an}} = 1$: rank 1 and Ш finite (Gross-Zagier and Kolyvagin). For $r_{\mathrm{an}} \ge 2$: the weak form checked for single curves such as 389a and 5077a; finiteness of Ш unknown for every curve.

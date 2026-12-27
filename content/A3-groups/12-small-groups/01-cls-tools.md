@@ -10,6 +10,9 @@ Compare $D_4$ and $Q_8$. Both have 8 elements, and neither is abelian. In $D_4$ 
 Let $G$ be a finite group. The **order profile** of $G$ is the function that sends each integer $d \geq 1$ to the number of elements of order $d$ in $G$. We write it as a list of pairs $d{:}c$, one for each $d$ with $c \neq 0$ elements of order $d$.
 :::
 
+::: lean def:cls-order-profile
+:::
+
 So $D_4$ has the profile $1{:}1 \ 2{:}5 \ 4{:}2$, and $Q_8$ has the profile $1{:}1 \ 2{:}1 \ 4{:}6$. In every profile the counts add up to $|G|$, the count for $d = 1$ is 1, and each $d$ that occurs divides $|G|$, by Lagrange's theorem (@thm:cos-lagrange).
 
 By @prop:grp-isomorphism-invariants, isomorphic groups have the same number of elements of each order. So isomorphic groups have the same [order profile]{.idx}, and two groups with different profiles are not isomorphic. The converse is false in general: @sec:cls-beyond shows two groups of order 16 with the same profile. Up to order 15 the converse is true, and @prop:cls-profiles-differ proves it.

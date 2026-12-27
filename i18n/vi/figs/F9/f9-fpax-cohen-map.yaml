@@ -1,0 +1,12 @@
+# The labels of figs/F9/f9-fpax-cohen-map.py in Vietnamese.
+'Δ-system lemma': 'bổ đề hệ Δ'
+'Fn has the ccc': 'Fn có ccc'
+'the algebra has the ccc': 'đại số có ccc'
+'cardinals keep the value 1': 'các bản số giữ giá trị 1'
+'many different reals': 'nhiều số thực khác nhau'
+'the axioms have the value 1': 'các tiên đề có giá trị 1'
+'soundness': 'tính đúng đắn'
+'CH has the value 0': 'CH có giá trị 0'
+'ZFC does not prove CH': 'ZFC không chứng minh được CH'
+alt:
+  f9-fpax-cohen-map: "Một đồ thị gồm chín hộp có số mục. Ở bên trái, một cột mũi tên đi xuống: “bổ đề hệ Δ”, 6.2, rồi “Fn có ccc”, 6.2, rồi “đại số có ccc”, 12.6, rồi “các bản số giữ giá trị 1”, 12.6, rồi “CH có giá trị 0”, 12.6. Hộp “nhiều số thực khác nhau”, 6.1 và 12.6, cũng có một mũi tên đến “CH có giá trị 0”. Ở bên phải, “các tiên đề có giá trị 1”, 12.5, có một mũi tên đến “tính đúng đắn”, 12.5. Hai hộp “tính đúng đắn” và “CH có giá trị 0” có mũi tên đến hộp cuối cùng, “ZFC không chứng minh được CH”, 12.6."

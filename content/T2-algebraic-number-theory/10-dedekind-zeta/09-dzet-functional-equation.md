@@ -35,7 +35,7 @@ Therefore $\zeta_K(2) = \frac{\pi^2}{6} \cdot \frac{4\pi^2}{25\sqrt5} = \frac{2\
 
 ## Zeros and the size of $h_KR_K$
 
-By the Euler product $\zeta_K$ has no zero with $\operatorname{Re} s > 1$. The *generalized Riemann hypothesis* is the conjecture that every zero $s$ of $\zeta_K$ with $0 < \operatorname{Re} s < 1$ has $\operatorname{Re} s = \frac12$, for each number field $K$. It is open even for $K = \mathbb{Q}$. Programs for class groups use it (Chapter 6).
+By the Euler product $\zeta_K$ has no zero with $\operatorname{Re} s > 1$. The *generalized Riemann hypothesis* is the conjecture that every zero $s$ of $\zeta_K$ with $0 < \operatorname{Re} s < 1$ has $\operatorname{Re} s = \frac12$, for each number field $K$. As of December 2026 it has no refereed proof, not even for $K = \mathbb{Q}$. A preprint of OpenAI, dated December 11, 2026, claims it for every number field [@openai2026da]. It is not refereed at the time of writing, and this chapter does not use it. Programs for class groups use the hypothesis (Chapter 6).
 
 The class number formula compares $h_KR_K$ with $\sqrt{\lvert d_K\rvert}$. The residue is the quotient, up to $w_K$ and powers of $2$ and $\pi$, and under the condition below its logarithm is small against $\log\sqrt{\lvert d_K\rvert}$ [@brauer1947a].
 

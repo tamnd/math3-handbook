@@ -39,7 +39,7 @@ assert sum(des(perm(f)) == 1 for f in P3) == 16
 ALT = ("Left: a 4 by 4 grid of points with the diagonal drawn; the points on and above the diagonal are filled dots, "
        "the points below it are hollow dots of a second colour. Right: a 3 by 3 by 3 cube of points drawn in a "
        "slanted view; ten points are filled dots of the first colour, sixteen are hollow dots of a second colour and "
-       "one point, the corner (3, 2, 1), is a square-like dot of a third colour.")
+       "one point, (3, 2, 1) on an edge of the cube, is a larger dot of a third colour.")
 
 STYLE = {0: ("series1", False, 2.0), 1: ("series2", True, 2.0), 2: ("series3", False, 3.0)}
 

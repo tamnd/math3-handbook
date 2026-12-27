@@ -1,7 +1,7 @@
 ---
 title: Định lý phổ
 source: content/A1-linear-algebra/12-symmetric/02-spectral-theorem.md
-source_hash: "c1ee97ec"
+source_hash: "ddb36d4f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Ma trận trực giao (@def:orthogonal-matrix) là một ma trận vuông $Q$ c�
 Một **phân tích phổ** của ma trận vuông $A$ là một phân tích
 $$ A = Q\Lambda Q^{\mathsf T} $$
 với $Q$ trực giao và $\Lambda$ đường chéo. Các phần tử trên đường chéo $\lambda_1, \dots, \lambda_n$ của $\Lambda$ là các trị riêng của $A$, và các cột $\mathbf{q}_1, \dots, \mathbf{q}_n$ của $Q$ là các vectơ riêng trực chuẩn: $A\mathbf{q}_k = \lambda_k\mathbf{q}_k$.
+:::
+
+::: lean def:spectral-decomposition
 :::
 
 Câu cuối suy ra từ $AQ = Q\Lambda Q^{\mathsf T}Q = Q\Lambda$: cột $k$ của $AQ$ là $A\mathbf{q}_k$, và cột $k$ của $Q\Lambda$ là $\lambda_k\mathbf{q}_k$. Ngược lại, đặt $n$ vectơ riêng trực chuẩn làm các cột của $Q$ thì ta được $AQ = Q\Lambda$, do đó $A = Q\Lambda Q^{\mathsf T}$. Một phân tích phổ là một phép chéo hóa $A = S\Lambda S^{-1}$ của Chương 8 trong đó ma trận các vectơ riêng là ma trận trực giao, nên nghịch đảo của nó là ma trận chuyển vị của nó.
@@ -65,6 +68,9 @@ Mỗi $P_k = \mathbf{q}_k\mathbf{q}_k^{\mathsf T}$ là ma trận đối xứng h
 
 ::: proof
 Theo dạng cột nhân hàng của tích ma trận ở Chương 3, tích của một ma trận cỡ $n \times n$ có các cột $\mathbf{c}_k$ với một ma trận cỡ $n \times n$ có các hàng $\mathbf{r}_k^{\mathsf T}$ là $\sum_k \mathbf{c}_k\mathbf{r}_k^{\mathsf T}$. Với $\mathbf{c}_k = \lambda_k\mathbf{q}_k$ và $\mathbf{r}_k = \mathbf{q}_k$, đó là công thức thứ nhất. Áp dụng công thức này cho $\mathbf{x}$, với $\mathbf{q}_k^{\mathsf T}\mathbf{x} = \mathbf{q}_k \cdot \mathbf{x}$, ta được công thức thứ hai. Tiếp theo, $P_jP_k = \mathbf{q}_j(\mathbf{q}_j^{\mathsf T}\mathbf{q}_k)\mathbf{q}_k^{\mathsf T}$, và $\mathbf{q}_j^{\mathsf T}\mathbf{q}_k$ bằng 1 khi $j = k$ và bằng 0 trong các trường hợp còn lại. Tổng các $P_k$ là $QIQ^{\mathsf T} = I$.
+:::
+
+::: lean prop:spectral-sum
 :::
 
 Ma trận $P_k$ biến $\mathbf{x}$ thành $(\mathbf{q}_k \cdot \mathbf{x})\mathbf{q}_k$, hình chiếu trực giao của $\mathbf{x}$ lên đường thẳng chứa $\mathbf{q}_k$ ở Chương 1. Vậy @eq:spectral-sum cho biết $A$ tác động thế nào: tách $\mathbf{x}$ thành các phần nằm trên các đường thẳng riêng, kéo giãn mỗi phần theo trị riêng của nó, rồi cộng lại. @fig:spectral-rank-one làm điều này cho ma trận $S$ của @fig:symmetric-opening.

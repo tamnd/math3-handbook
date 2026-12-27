@@ -47,7 +47,7 @@ title: Solutions
 :::
 
 ::: answer chk:symc-link-d5
-1. It is 2, since $u$ and $Mu = u$ have the same weight, and the least weight is 1.
+1. It is 2, since the identity matrix sends $u$ to $u$, so both parts have the same weight, and the least weight of a nonzero $u$ is 1.
 2. It is $(\texttt{01}, 0, 0, 0, \texttt{02}, \texttt{01}, \texttt{01}, \texttt{03})$, with the weight 5.
 3. No. Let $u$ have its only nonzero byte in the column of this entry. Then the image has at most 3 nonzero bytes, and the sum is at most 4.
 :::

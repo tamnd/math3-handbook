@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.36pt" height="92.9pt" viewBox="0 0 366.36 92.9">
 <!-- figure d12-str-automaton from figs/D12/d12-str-automaton.py, function automaton; fig:str-automaton -->
-<metadata id="m3-figure">{"name": "d12-str-automaton", "source": "figs/D12/d12-str-automaton.py", "function": "automaton", "labels": ["fig:str-automaton"], "sha256": "6fb5eac67d05712eb141429203bb2e6b45b4cc5b16a0080f1f536db82468d001", "alt": "Eight circles in a row, the states 0 to 7. Solid arrows go from each state q to q plus 1 and are labelled by the letters a, b, a, b, a, c, a of the pattern, written above the arrows. Dashed arcs below the row go back from each state q to pi of q: 1 to 0, 2 to 0, 3 to 1, 4 to 2, 5 to 3, 6 to 0, 7 to 1. State 7 is drawn in the accent colour: there the whole pattern has matched."}</metadata>
+<metadata id="m3-figure">{"name": "d12-str-automaton", "source": "figs/D12/d12-str-automaton.py", "function": "automaton", "labels": ["fig:str-automaton"], "sha256": "e01536ac0d2821e52722eb00ac33e97c31b36d42d9a13757f929e46d80c9e162", "alt": "Eight circles in a row, the states 0 to 7. Solid arrows go from each state q to q plus 1 and are labelled by the letters a, b, a, b, a, c, a of the pattern, written above the arrows. Dashed arcs go back from each state q to pi of q: 1 to 0, 2 to 0, 3 to 1, 4 to 2, 5 to 3 and 6 to 0 below the row, and 7 to 1 above it. State 7 is drawn in the accent colour: there the whole pattern has matched."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

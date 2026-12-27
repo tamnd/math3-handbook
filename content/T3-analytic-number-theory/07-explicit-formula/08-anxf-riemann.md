@@ -2,7 +2,7 @@
 title: What the Riemann hypothesis gives
 ---
 
-If all zeros have $\beta_\rho = \frac12$, then every wave has the size $\frac{\sqrt x}{|\rho|}$. The [[riemann-hypothesis|Riemann hypothesis]] is not proved. But we can prove what it is worth: it is equivalent to a statement about primes.
+If all zeros have $\beta_\rho = \frac12$, then every wave has the size $\frac{\sqrt x}{|\rho|}$. The [[riemann-hypothesis|Riemann hypothesis]] has no refereed proof as of December 2026. A preprint of OpenAI, dated December 11, 2026, claims a proof [@openai2026da]. It is not refereed at the time of writing, and this chapter does not use it. But we can prove what it is worth: it is equivalent to a statement about primes.
 
 ::: theorem thm:anxf-rh-error (The Riemann hypothesis and the error term)
 The following statements are equivalent.

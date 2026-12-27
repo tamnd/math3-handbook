@@ -1,7 +1,7 @@
 ---
 title: Chuỗi có số hạng không âm
 source: content/N1-calculus/04-series/03-series-nonnegative.md
-source_hash: "839a8da4"
+source_hash: "e4959ba3"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Cho $0 \le a_n \le b_n$ với mọi $n \ge N$.
 Theo @prop:ser-tail, ta có thể bỏ các số hạng đứng trước $N$ và giả sử $N = 1$. Các tổng riêng thỏa $a_1 + \dots + a_n \le b_1 + \dots + b_n \le B$, trong đó $B = \sum b_n$, vì mỗi số hạng của dãy tăng các tổng riêng của $\sum b_n$ nhiều nhất bằng giới hạn của dãy đó. Vậy các tổng riêng của $\sum a_n$ bị chặn bởi $B$, và $\sum a_n$ hội tụ theo @prop:ser-nonneg-bounded. Theo @prop:limit-preserves-le, tổng của nó nhiều nhất bằng $B$. Phần 2 là phần 1 đọc theo chiều ngược lại: nếu $\sum b_n$ hội tụ thì $\sum a_n$ sẽ hội tụ.
 :::
 
+::: lean thm:comparison-test
+:::
+
 Để dùng tiêu chuẩn này, bạn hãy đoán độ lớn của $a_n$ khi $n$ lớn, rồi so sánh với một chuỗi đã biết. Chuỗi hình học, chuỗi điều hòa và $\sum 1/n^2$ là những chuỗi nên thử trước tiên.
 
 ::: example ex:ser-comparison (Ba phép so sánh)
@@ -60,6 +63,9 @@ Cho $a_n > 0$ và $b_n > 0$, và $a_n / b_n \to c$ với $0 < c < \infty$. Khi �
 
 ::: proof
 Lấy $\varepsilon = c/2$ trong định nghĩa giới hạn. Có một $N$ sao cho $|a_n/b_n - c| < c/2$, tức là $\tfrac{c}{2} b_n < a_n < \tfrac{3c}{2} b_n$, với $n \ge N$. Nếu $\sum b_n$ hội tụ thì $\sum \tfrac{3c}{2} b_n$ cũng hội tụ (@prop:ser-linear), và bất đẳng thức bên phải cùng với @thm:comparison-test cho thấy $\sum a_n$ hội tụ. Nếu $\sum a_n$ hội tụ thì bất đẳng thức bên trái, theo cùng cách đó, cho thấy $\sum b_n$ hội tụ.
+:::
+
+::: lean prop:ser-limit-comparison
 :::
 
 ::: example ex:ser-limit-comparison (Số hạng trội quyết định)
@@ -86,6 +92,9 @@ $$ s_{2^k} \ge a_1 + \sum_{j=1}^{k} 2^{j-1} a_{2^j} \ge \frac12 t_k . $$
 Nếu $(t_k)$ bị chặn thì bất đẳng thức thứ nhất chặn $s_n$ với $n \le 2^{k+1} - 1$, do đó chặn $s_n$ với mọi $n$. Nếu $(s_n)$ bị chặn thì bất đẳng thức thứ hai chặn $(t_k)$. Theo @prop:ser-nonneg-bounded, hai chuỗi cùng hội tụ hoặc cùng phân kỳ.
 :::
 
+::: lean prop:ser-condensation
+:::
+
 Chuỗi cô đặc $\sum 2^j a_{2^j}$ chỉ lấy mẫu các số hạng tại các lũy thừa của 2, nhưng mỗi mẫu được tính $2^j$ lần. Với $a_n = 1/n$, chuỗi cô đặc là $\sum 1$, và chuỗi này phân kỳ: đó lại là chuỗi điều hòa. Với $a_n = 1/n^p$, chuỗi cô đặc là một chuỗi hình học.
 
 ::: proposition prop:p-series (Chuỗi p)
@@ -96,6 +105,9 @@ Cho $p$ là một số hữu tỉ. Chuỗi $\sum_{n=1}^\infty \frac{1}{n^p}$ h�
 Nếu $p \le 0$ thì $1/n^p = n^{-p} \ge 1$, nên các số hạng không dần tới 0 và chuỗi phân kỳ theo @prop:ser-terms-to-zero. Giả sử $p > 0$. Khi đó $n^p$ tăng theo $n$, nên $a_n = 1/n^p$ giảm, và ta áp dụng được tiêu chuẩn cô đặc. Chuỗi cô đặc là
 $$ \sum_{j=0}^\infty 2^j \frac{1}{(2^j)^p} = \sum_{j=0}^\infty \bigl(2^{1-p}\bigr)^j , $$
 một chuỗi hình học với công bội $r = 2^{1-p}$. Chuỗi này hội tụ khi và chỉ khi $r < 1$, tức là khi $1 - p < 0$. Theo @prop:ser-condensation, chuỗi $p$ hội tụ khi và chỉ khi $p > 1$.
+:::
+
+::: lean prop:p-series
 :::
 
 Mệnh đề chỉ xét $p$ hữu tỉ vì lũy thừa $x^p$ với số mũ thực chỉ có ở Chương 16. Chứng minh không thay đổi với $p$ thực. @fig:ser-p-series-map cho thấy ba trường hợp quan trọng nhất.

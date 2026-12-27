@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-symc-cbc-ctr.py in Vietnamese.
+'(a)~cipher block chaining': '(a)~chế độ xích các khối mã'
+'(b)~counter mode': '(b)~chế độ bộ đếm'
+alt:
+  c9-symc-cbc-ctr: "Hai sơ đồ, mỗi sơ đồ có ba cột. Ở bên trái, một xâu ngẫu nhiên đi vào một hình tròn có dấu cộng cùng với khối thứ nhất của thông điệp, tổng đi xuống qua một hộp E và đi ra thành một khối của bản mã, và một mũi tên đi từ khối này đến hình tròn của cột tiếp theo. Ở bên phải, số dùng một lần cùng với bộ đếm 0, 1, 2 đi qua một hộp E trong mỗi cột, và khối của thông điệp được cộng vào ở dưới hộp. Không có mũi tên nào nối các cột với nhau."

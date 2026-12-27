@@ -15,6 +15,9 @@ $$ |\mathrm{GL}_n(\mathbb{F}_p)| = (p^n - 1)(p^n - p)(p^n - p^2) \cdots (p^n - p
 A matrix is invertible exactly when its $n$ columns are linearly independent. We count the ways to choose them one at a time. Suppose that the first $i$ columns $\mathbf{v}_1, \dots, \mathbf{v}_i$ are independent. Then the combinations $c_1 \mathbf{v}_1 + \dots + c_i \mathbf{v}_i$ are distinct for distinct weights, so their span has exactly $p^i$ vectors. The columns $\mathbf{v}_1, \dots, \mathbf{v}_{i+1}$ are independent exactly when $\mathbf{v}_{i+1}$ lies outside this span. So there are $p^n - p^i$ choices for column $i + 1$, for each $i$ from 0 to $n - 1$.
 :::
 
+::: lean prop:syl-gl-order
+:::
+
 For example, $|\mathrm{GL}_2(\mathbb{F}_2)| = 3 \cdot 2 = 6$, as in Chapter 1, and
 $$ |\mathrm{GL}_2(\mathbb{F}_3)| = 8 \cdot 6 = 48, \qquad |\mathrm{GL}_3(\mathbb{F}_2)| = 7 \cdot 6 \cdot 4 = 168, \qquad |\mathrm{GL}_2(\mathbb{F}_5)| = 24 \cdot 20 = 480 . $$
 
@@ -26,6 +29,9 @@ This is the order of a Sylow $p$-subgroup. Look for a subgroup with this many el
 
 ::: definition def:syl-unitriangular (Unitriangular matrices)
 An $n \times n$ matrix is upper unitriangular when its entries below the diagonal are 0 and its entries on the diagonal are 1. The **unitriangular group** $U_n(\mathbb{F})$ is the set of the upper unitriangular $n \times n$ matrices over a field $\mathbb{F}$, with the matrix product.
+:::
+
+::: lean def:syl-unitriangular
 :::
 
 ::: proposition prop:syl-unitriangular (A Sylow subgroup of $\mathrm{GL}_n$)

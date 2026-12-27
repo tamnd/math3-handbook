@@ -25,7 +25,7 @@ $$ 0 \to \operatorname{Hom}_S(M \otimes N'', P) \xrightarrow{(1 \otimes b)^*} \o
 onto it, and by part 3 of that theorem, with $v = 1_P$, they turn $(1 \otimes b)^*$ into $b^*$ and $(1 \otimes a)^*$ into $a^*$. So this sequence is exact too, for every $P$. Part 1 gives the claim.
 
 4. Let $P$ be a left $S$-module and $H = \operatorname{Hom}_S(M, P)$. There are bijections
-$$ \operatorname{Hom}_S\bigl(M \otimes \textstyle\bigoplus_i N_i, P\bigr) \cong \operatorname{Hom}_R\bigl(\textstyle\bigoplus_i N_i, H\bigr) \cong \prod_i \operatorname{Hom}_R(N_i, H) \cong \prod_i \operatorname{Hom}_S(M \otimes N_i, P) \cong \operatorname{Hom}_S\bigl(\textstyle\bigoplus_i (M \otimes N_i), P\bigr) , $$
+$$ \begin{aligned} \operatorname{Hom}_S\bigl(M \otimes \textstyle\bigoplus_i N_i, P\bigr) &\cong \operatorname{Hom}_R\bigl(\textstyle\bigoplus_i N_i, H\bigr) \cong \textstyle\prod_i \operatorname{Hom}_R(N_i, H) \\ &\cong \textstyle\prod_i \operatorname{Hom}_S(M \otimes N_i, P) \cong \operatorname{Hom}_S\bigl(\textstyle\bigoplus_i (M \otimes N_i), P\bigr) , \end{aligned} $$
 by @thm:hadj-adjunction and @prop:hadj-sums-products. Follow $f$ through them. By part 3 of @thm:hadj-adjunction, it goes to $(\Phi(f)\iota_i)_i = (\Phi(f(1 \otimes \iota_i)))_i$, then to $(f(1 \otimes \iota_i))_i$, and last to $fu$. So the composite is $u^*$, and part 2 gives the claim.
 :::
 

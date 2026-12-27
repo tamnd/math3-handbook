@@ -31,10 +31,10 @@ LEAVES = leaves("", LETTERS)
 assert LEAVES == ["".join(p) for p in permutations(LETTERS)]
 assert len(LEAVES) == 3 * 2 * 1 and LEAVES == sorted(LEAVES)
 
-ALT = ("A tree drawn from left to right. The root has three branches to the first letters a, b, c. Each of these "
-       "has two branches to the letters that remain, and each of those one branch to the last letter. The six "
-       "leaves on the right read abc, acb, bac, bca, cab, cba from top to bottom. Under the levels: 3 options, "
-       "2 options, 1 option, 6 permutations.")
+ALT = ("A tree drawn from left to right. The root has three branches to the first letters a, b, c. Each of these has "
+       "two branches to the letters that remain, and each of those one branch to the last letter. The six leaves on "
+       "the right read abc, acb, bac, bca, cab, cba from top to bottom. Under the levels: 3 options, 2 options, 1 "
+       "option, 6 leaves.")
 
 GAP = 0.36          # between two leaves
 XS = [0.0, 1.0, 2.0, 3.0]

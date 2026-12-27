@@ -8,6 +8,9 @@ Over the real numbers, a polynomial of degree $d$ has at most $d$ roots. Modulo 
 Let $n \geq 2$ and let $f(x) = c_d x^d + \dots + c_1 x + c_0$ have integer coefficients. A **polynomial congruence** is a congruence $f(x) \equiv 0 \pmod n$. Its roots modulo $n$ are the classes $x$ of $\mathbb{Z}/n\mathbb{Z}$ with $f(x) = 0$. The degree of $f$ modulo $n$ is the largest $k$ with $n \nmid c_k$.
 :::
 
+::: lean def:zn-polynomial-congruence
+:::
+
 The degree modulo $n$ can be smaller than the degree: $6x^2 + x + 1$ has degree 1 modulo 3 and modulo 2. If $f(a) \equiv 0$ and $a \equiv a'$, then $f(a') \equiv 0$ by @prop:pc-congruence-arithmetic, so roots are classes, and we count them in $\mathbb{Z}/n\mathbb{Z}$.
 
 ## At most d roots modulo a prime
@@ -20,6 +23,9 @@ Let $p$ be a prime and let $f$ have integer coefficients and degree $d \geq 0$ m
 Drop the terms whose coefficients are multiples of $p$. This changes no value of $f$ modulo $p$, so we may take $p \nmid c_d$. We use induction on $d$. For $d = 0$, $f = c_0$ with $p \nmid c_0$ has no root. Let $d \geq 1$, and let $a$ be a root; if there is none, we are done. Long division by $x - a$ gives
 $$ f(x) = (x - a) g(x) + f(a) , $$
 where $g$ has integer coefficients and the leading coefficient $c_d$, so $g$ has degree $d - 1$ modulo $p$. Let $b$ be any root. Then $(b - a) g(b) \equiv f(b) - f(a) \equiv 0 \pmod p$. There are no zero divisors modulo $p$, so $b \equiv a$ or $g(b) \equiv 0$. By induction $g$ has at most $d - 1$ roots, and so $f$ has at most $d$.
+:::
+
+::: lean thm:zn-lagrange
 :::
 
 This is **Lagrange's theorem on polynomial congruences**. The proof used one fact about $p$: a product of two nonzero classes is not 0. That fails for composite $n$, and so does the theorem. Modulo 8 the congruence $x^2 \equiv 1$ has four roots, 1, 3, 5 and 7, since $(x - 1)(x + 1)$ is a product of two even numbers, one of them a multiple of 4. @fig:zn-squares-mod-8 compares this with $p = 7$.
@@ -52,6 +58,9 @@ An integer $n \geq 2$ is prime if and only if $(n - 1)! \equiv -1 \pmod n$.
 For a prime $n$ the theorem follows from @prop:zn-fermat-factor, as above. Here is a second proof, which @fig:zn-wilson-pairs shows for $p = 13$. Pair each unit modulo $p$ with its inverse. A unit is its own inverse when $a^2 \equiv 1$, that is, when $p \mid (a - 1)(a + 1)$, so only for $a \equiv 1$ and $a \equiv -1$. The other units fall into pairs with product 1. So the product of all units $1, \dots, p - 1$ is $1 \cdot (-1) = -1$.
 
 For the converse, let $n$ be composite, $n = ab$ with $1 < a < n$. Then $a \leq n - 1$, so $a$ divides $(n - 1)!$. If $(n - 1)! \equiv -1 \pmod n$, then $a$ would also divide $(n - 1)! + 1$, and so $a \mid 1$. This is false, so $(n - 1)! \not\equiv -1$.
+:::
+
+::: lean thm:zn-wilson
 :::
 
 ::: figure fig:zn-wilson-pairs {fig=t1-zn-wilson-pairs width=0.45}

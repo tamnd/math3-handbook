@@ -1,7 +1,7 @@
 ---
 title: "Độ tăng trong dải"
 source: content/T3-analytic-number-theory/02-zeta-critical-strip/05-anzf-growth.md
-source_hash: "75c57d8b"
+source_hash: "763958f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Số mũ $\frac14$ trên đường tới hạn được gọi là **cận theo t
 Các số mũ $a$ với $\zeta(\sigma + it) = O_\varepsilon(|t|^{a + \varepsilon})$. Với $\sigma \ge 1$ và $\sigma \le 0$, số mũ đã biết (nét liền). Ở giữa, cận theo tính lồi là đoạn thẳng (nét đứt). Giả thuyết Lindelöf cho đường cong thấp nhất có thể (chấm chấm). Điểm tại $\sigma = \frac12$ là giá trị $\frac{13}{84}$.
 :::
 
-Sau đây là ba sự kiện được nêu không kèm chứng minh. Số mũ $\frac16$ trên đường tới hạn là của Hardy, Littlewood và Weyl [@titchmarsh1986, Chương 5]. Số mũ tốt nhất đã biết vào năm 2026 là $\frac{13}{84} = 0.1547\ldots$ [@bourgain2017]. Giả thuyết Lindelöf nói rằng số mũ là $0$, tức là $\zeta(\frac12 + it) = O_\varepsilon(|t|^\varepsilon)$ [@lindelof1908]. Giả thuyết này chưa được chứng minh. Chương 12 cho thấy nó được suy ra từ giả thuyết Riemann. Giá trị lớn nhất của $|\zeta(\frac12 + it)|$ với $1 \le t \le T$ thì không bị chặn khi $T$ tăng, theo @exr:anzf-unbounded.
+Sau đây là ba sự kiện được nêu không kèm chứng minh. Số mũ $\frac16$ trên đường tới hạn là của Hardy, Littlewood và Weyl [@titchmarsh1986, Chương 5]. Số mũ tốt nhất đã biết vào năm 2026 là $\frac{13}{84} = 0.1547\ldots$ [@bourgain2017]. Giả thuyết Lindelöf nói rằng số mũ là $0$, tức là $\zeta(\frac12 + it) = O_\varepsilon(|t|^\varepsilon)$ [@lindelof1908]. Tính đến tháng 12 năm 2026, giả thuyết này chưa có chứng minh nào đã được bình duyệt. Chương 12 cho thấy nó được suy ra từ giả thuyết Riemann. Một bản thảo của OpenAI, đề ngày 11 tháng 12 năm 2026, tuyên bố giả thuyết Riemann [@openai2026da]. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó. Giá trị lớn nhất của $|\zeta(\frac12 + it)|$ với $1 \le t \le T$ thì không bị chặn khi $T$ tăng, theo @exr:anzf-unbounded.
 
 ## Gần đường thẳng 1
 

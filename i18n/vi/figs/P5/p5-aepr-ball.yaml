@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-aepr-ball.py in Vietnamese.
+alt:
+  p5-aepr-ball: "Một đồ thị với a từ 0 đến 1 trên trục hoành và số mũ từ 0 đến 1 trên trục tung. Đường cong trên cùng là h(a), tăng từ 0 đến 1 tại a = 0.5 và kết thúc tại đó. Một đường cong nét đứt cho n = 1000 nằm ngay dưới đường này, và một đường cong cho n = 100 thấp hơn một chút. Các bậc cho n = 20 nằm thấp nhất. Ở bên phải 0.5, các đường cong ở gần độ cao 1."

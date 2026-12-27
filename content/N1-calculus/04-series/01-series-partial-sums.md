@@ -17,13 +17,22 @@ Let $(a_n)_{n \ge 1}$ be a sequence of real numbers. The **series** with the ter
 $$ \sum_{n=1}^{\infty} a_n \quad\text{or}\quad a_1 + a_2 + a_3 + \cdots . $$
 :::
 
+::: lean def:series
+:::
+
 ::: definition def:partial-sum (Partial sum)
 The $n$-th **partial sum** of the series $\sum_{n=1}^\infty a_n$ is the finite sum
 $$ s_n = a_1 + a_2 + \dots + a_n = \sum_{k=1}^{n} a_k . $$
 :::
 
+::: lean def:partial-sum
+:::
+
 ::: definition def:series-converges (Convergent series, sum)
 The series $\sum_{n=1}^\infty a_n$ is a **convergent series**, or converges, when its sequence of partial sums $(s_n)$ converges. The limit $L = \lim_{n \to \infty} s_n$ is the sum of the series, and we write $\sum_{n=1}^\infty a_n = L$. A series that does not converge diverges. If $s_n \to \infty$ we say that the series diverges to $\infty$ and write $\sum_{n=1}^\infty a_n = \infty$.
+:::
+
+::: lean def:series-converges
 :::
 
 So a series is a sequence in another form. The terms give the partial sums by addition, $s_n = s_{n-1} + a_n$, and the partial sums give back the terms by subtraction, $a_n = s_n - s_{n-1}$ (with $s_0 = 0$). Each statement about series is a statement about the sequence $(s_n)$, and @def:sequence-limit says what its limit means: for each $\varepsilon > 0$ there is an $N$ such that $|s_n - L| < \varepsilon$ for all $n \ge N$.
@@ -83,6 +92,9 @@ $$ \sum_{n=1}^\infty (a_n + b_n) = A + B, \qquad \sum_{n=1}^\infty c\,a_n = cA .
 The partial sums of $\sum (a_n + b_n)$ are $\sum_{k=1}^n (a_k + b_k) = \sum_{k=1}^n a_k + \sum_{k=1}^n b_k$, the sum of the partial sums of the two series. By @thm:limit-algebra they tend to $A + B$. The partial sums of $\sum c\,a_n$ are $c$ times those of $\sum a_n$, and tend to $cA$.
 :::
 
+::: lean prop:ser-linear
+:::
+
 The first terms of a series change its sum but not its convergence. This lets us say "the terms satisfy this for $n \ge N$" in the tests that follow.
 
 ::: proposition prop:ser-tail (A series and its tails)
@@ -93,6 +105,9 @@ In particular, the tails $\sum_{n=N+1}^\infty a_n$ of a convergent series tend t
 
 ::: proof
 For $n > N$ the partial sum $t_n = a_{N+1} + \dots + a_n$ of the tail is $s_n - s_N$, where $s_N$ is a fixed number. So $(t_n)$ converges exactly when $(s_n)$ does, and $\lim t_n = \lim s_n - s_N$. If the sum is $L$, the tail after $N$ has the sum $L - s_N$, which tends to $L - L = 0$.
+:::
+
+::: lean prop:ser-tail
 :::
 
 ::: pitfall pit:ser-sequence-or-series

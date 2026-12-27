@@ -1,0 +1,11 @@
+key: openai2026dc
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "On the Birch and Swinnerton-Dyer Conjecture for Elliptic Curves over Q"
+series: Preprint of December 19, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf
+open: true
+note: Claims that the rank of every elliptic curve over the rationals is the order of vanishing of its L-function at 1. It does not claim the formula for the leading coefficient in general. Not refereed.

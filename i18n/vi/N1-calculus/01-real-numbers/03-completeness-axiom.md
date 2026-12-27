@@ -1,7 +1,7 @@
 ---
 title: Tiên đề đầy đủ
 source: content/N1-calculus/01-real-numbers/03-completeness-axiom.md
-source_hash: "32599ef6"
+source_hash: "58bcf1fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,14 +16,23 @@ F1, Chương 6 định nghĩa cận trên và cận trên nhỏ nhất trong m�
 Cho $A$ là một tập con của một trường sắp thứ tự $F$. Một số $b$ là một cận trên của $A$ nếu $a \le b$ với mỗi $a \in A$, và là một cận dưới của $A$ nếu $a \ge b$ với mỗi $a \in A$. Tập $A$ **bị chặn trên** nếu nó có một cận trên, **bị chặn dưới** nếu nó có một cận dưới, và là một **tập bị chặn** nếu nó có cả hai.
 :::
 
+::: lean def:reals-bounded
+:::
+
 ::: definition def:reals-supremum (Cận trên đúng)
 Cho $A$ là một tập con của một trường sắp thứ tự. Một số $s$ là **cận trên đúng** của $A$ nếu $s$ là một cận trên của $A$, và $s \le b$ với mỗi cận trên $b$ của $A$. Ta viết $s = \sup A$.
+:::
+
+::: lean def:reals-supremum
 :::
 
 Vậy cận trên đúng là cận trên nhỏ nhất. Một tập có nhiều nhất một cận trên đúng: nếu $s$ và $s'$ đều là cận trên đúng thì $s \le s'$ vì $s'$ là một cận trên, và $s' \le s$ với cùng lý do, nên $s = s'$. Khi cận trên đúng thuộc $A$, nó là phần tử lớn nhất của $A$, ký hiệu $\max A$.
 
 ::: definition def:reals-infimum (Cận dưới đúng)
 Một số $t$ là **cận dưới đúng** của $A$ nếu $t$ là một cận dưới của $A$, và $t \ge b$ với mỗi cận dưới $b$ của $A$. Ta viết $t = \inf A$. Khi $\inf A$ thuộc $A$, nó là phần tử nhỏ nhất $\min A$.
+:::
+
+::: lean def:reals-infimum
 :::
 
 ::: example ex:reals-sup-examples (Cận trên đúng và cận dưới đúng)
@@ -54,6 +63,9 @@ Theo @prop:reals-rationals-gap, $\mathbb{Q}$ không phải là một trường s
 Hệ thống **số thực** $\mathbb{R}$ là một trường sắp thứ tự đầy đủ. Các phần tử của nó là các số thực.
 :::
 
+::: lean def:reals-real-numbers
+:::
+
 Định nghĩa này đòi hỏi hai sự kiện mà ta không chứng minh trong chương này: một trường sắp thứ tự đầy đủ tồn tại, và hai trường sắp thứ tự đầy đủ bất kỳ là như nhau, sai khác một phép đổi tên các phần tử. @sec:constructions-of-r dựng một trường như vậy từ $\mathbb{Q}$ và phát biểu sự kiện thứ hai thành @prop:reals-unique-field. Từ đây trở đi, tất cả những gì ta dùng về $\mathbb{R}$ là danh sách tiên đề A1 đến O4 và tính đầy đủ. Mọi tính chất của số thực trong tập sách này là một định lý suy ra từ chúng.
 
 Tính đầy đủ được phát biểu cho cận trên, nhưng nó cho luôn cận dưới. Hãy lật đường thẳng quanh 0.
@@ -64,6 +76,9 @@ Mỗi tập con khác rỗng $A$ của $\mathbb{R}$ bị chặn dưới đều c
 
 ::: proof
 Theo phần 2 của @prop:reals-order-rules, $b$ là một cận dưới của $A$ khi và chỉ khi $-b$ là một cận trên của $-A$. Vậy $-A$ khác rỗng và bị chặn trên, nên nó có cận trên đúng $s$. Khi đó $-s$ là một cận dưới của $A$. Nếu $b$ là một cận dưới bất kỳ của $A$ thì $-b$ là một cận trên của $-A$, nên $s \le -b$, và $-s \ge b$. Vậy $-s$ là cận dưới lớn nhất.
+:::
+
+::: lean prop:reals-inf-exists
 :::
 
 ## Gần cận trên đúng
@@ -78,6 +93,9 @@ Cho $A$ là một tập con khác rỗng của $\mathbb{R}$ và $s$ là một c�
 Cho $s = \sup A$ và $\varepsilon > 0$. Số $s - \varepsilon$ nhỏ hơn $s$, nên nó không phải là một cận trên của $A$. Vậy có $a \in A$ với $a > s - \varepsilon$.
 
 Ngược lại, giả sử điều kiện được thỏa và cho $b$ là một cận trên của $A$. Nếu $b < s$, lấy $\varepsilon = s - b$. Có $a \in A$ với $a > s - \varepsilon = b$, mâu thuẫn với cách chọn $b$. Vậy $b \ge s$, và $s$ là cận trên nhỏ nhất.
+:::
+
+::: lean prop:reals-sup-approx
 :::
 
 ::: figure fig:reals-sup-approx {fig=n1-sup-approx width=1}

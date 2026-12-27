@@ -1,7 +1,7 @@
 ---
 title: Phép liên hợp và tự đẳng cấu
 source: content/A3-groups/03-homomorphisms-quotients/02-hom-automorphisms.md
-source_hash: "1235dbf9"
+source_hash: "ebcce3fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Một lục giác đều với các đỉnh từ 1 tới 6. Phép phản xạ $s
 Một **tự đẳng cấu** của một nhóm $G$ là một đẳng cấu từ $G$ tới $G$. Các tự đẳng cấu của $G$ lập thành một nhóm $\operatorname{Aut}(G)$ với phép hợp thành.
 :::
 
+::: lean def:hom-automorphism
+:::
+
 Hợp thành của hai tự đẳng cấu là một đồng cấu song ánh theo @prop:hom-basic, và ánh xạ ngược của một tự đẳng cấu lại là một đồng cấu. Phép hợp thành các ánh xạ có tính kết hợp, và ánh xạ đồng nhất là phần tử đơn vị. Vậy $\operatorname{Aut}(G)$ là một nhóm.
 
 Một tự đẳng cấu là một cách đặt lại tên các phần tử mà giữ nguyên bảng Cayley. Nó đưa mỗi phần tử tới một phần tử cùng cấp, theo phần 3 của @prop:hom-basic áp dụng cho tự đẳng cấu đó và cho nghịch đảo của nó. Nó được xác định bởi các giá trị của nó trên một tập sinh, vì nó đưa một từ theo các phần tử sinh tới cùng từ đó theo các ảnh của chúng.
@@ -32,12 +35,18 @@ Một tự đẳng cấu là một cách đặt lại tên các phần tử mà 
 Ánh xạ $k \mapsto \mu_k$ là một đẳng cấu từ nhóm các phần tử khả nghịch $U(n)$ (@def:grp-units-mod-n) tới $\operatorname{Aut}(\mathbb{Z}/n)$.
 :::
 
+::: lean prop:hom-aut-cyclic
+:::
+
 Chứng minh là @exr:hom-aut-cyclic-proof. Nó dùng hai sự kiện: một tự đẳng cấu $\varphi$ được xác định bởi $k = \varphi(1)$, và $\varphi(1)$ phải là một phần tử sinh, mà theo @cor:cos-generators điều đó nghĩa là $\gcd(k, n) = 1$. Vậy $\operatorname{Aut}(\mathbb{Z}/n)$ có $\varphi(n)$ phần tử, trong đó $\varphi$ này là hàm Euler.
 
 ## Phép liên hợp
 
 ::: definition def:hom-conjugation (Phép liên hợp)
 Cho $g$ là một phần tử của một nhóm $G$. **Phép liên hợp** bởi $g$ là ánh xạ $c_g : G \to G$, $c_g(x) = gxg^{-1}$. Hai phần tử $x$ và $y$ là **liên hợp** khi $y = gxg^{-1}$ với một $g$ nào đó trong $G$.
+:::
+
+::: lean def:hom-conjugation
 :::
 
 Phép liên hợp bởi $g$ là một đồng cấu: $c_g(x)c_g(y) = gxg^{-1}gyg^{-1} = gxyg^{-1} = c_g(xy)$. Nó là một song ánh, với ánh xạ ngược $c_{g^{-1}}$. Vậy $c_g$ là một tự đẳng cấu. Hơn nữa
@@ -60,6 +69,9 @@ Với hình vuông, với $r = (1\ 2\ 3\ 4)$ và $s = (2\ 4)$, điều này là 
 
 ::: definition def:hom-center (Tâm)
 **Tâm** của một nhóm $G$ là tập $Z(G) = \{ z \in G : zg = gz \text{ với mọi } g \in G \}$ gồm các phần tử giao hoán với mọi phần tử.
+:::
+
+::: lean def:hom-center
 :::
 
 Một phần tử $z$ nằm trong tâm khi và chỉ khi $gzg^{-1} = z$ với mọi $g$, tức là khi $c_z$ là ánh xạ đồng nhất. Vậy $Z(G)$ là hạt nhân của $g \mapsto c_g$, và nó là một nhóm con theo @prop:hom-kernel-image. Một nhóm là abel khi và chỉ khi $Z(G) = G$.

@@ -24,8 +24,14 @@ The first nonzero entry of a nonzero row, counted from the left, is the *leading
 A matrix is in **echelon form** if two things hold. Every zero row lies below every nonzero row. The leading entry of each nonzero row lies to the right of the leading entry of the row above it.
 :::
 
+::: lean def:echelon-form
+:::
+
 ::: definition def:pivot (Pivot)
 A **pivot** of a matrix in echelon form is the leading entry of one of its nonzero rows. A column that contains a pivot is a pivot column.
+:::
+
+::: lean def:pivot
 :::
 
 The leading entries step down one row at a time and to the right by one column or more, as in @fig:echelon-staircase. Below the staircase every entry is zero. The matrix at the end of the computation above is in echelon form, with pivots 1 and 1 in columns 1 and 3. The triangular matrix of @ex:elimination-three is in echelon form too, with pivots 1, $-1$ and 7 on the diagonal.
@@ -38,6 +44,9 @@ An echelon form is good enough for back substitution. If we go on and clean the 
 
 ::: definition def:reduced-echelon-form (Reduced echelon form)
 A matrix is in **reduced echelon form** if it is in echelon form, each pivot is 1, and each pivot is the only nonzero entry of its column.
+:::
+
+::: lean def:reduced-echelon-form
 :::
 
 Of the three matrices
@@ -124,6 +133,9 @@ Let $A$ be an $m \times n$ matrix and run @alg:gauss-jordan on it. It stops afte
 Suppose the claim holds after column $k$, and look at the pass for column $k + 1$. If the rows from $r$ down are zero in column $k + 1$, nothing changes. Then rows $r$ to $m$ are zero in columns $1$ to $k + 1$, and column $k + 1$ has no leading entry, so the first $k + 1$ columns are still in reduced echelon form. Otherwise the pass swaps two rows at or below $r$, scales row $r$, and subtracts multiples of row $r$ from the other rows. Rows $r$ to $m$ are zero in columns $1$ to $k$, so none of these steps changes the first $k$ columns. Afterwards row $r$ has its leading entry 1 in column $k + 1$, to the right of every earlier pivot. Column $k + 1$ is zero except for this 1, and rows $r + 1$ to $m$ are zero in columns $1$ to $k + 1$. So the claim holds after column $k + 1$, with $r + 1$ in place of $r$. After the pass for column $n$ the claim says that the whole matrix is in reduced echelon form.
 :::
 
+::: lean thm:rref-exists
+:::
+
 ## One reduced form for each matrix
 
 The order of the row operations is ours to choose, and different orders pass through different intermediate matrices. Even the echelon form depends on the order: the matrices $\left[\begin{smallmatrix} 1 & 1 \\ 0 & 1 \end{smallmatrix}\right]$ and $\left[\begin{smallmatrix} 1 & 2 \\ 0 & 1 \end{smallmatrix}\right]$ are both in echelon form, and $R_1 \to R_1 + R_2$ turns the first into the second. The reduced form is different. Whatever route we take, we arrive at the same matrix. The proof below is the hardest of the chapter; on a first reading you can take the theorem on trust, read on, and come back to the proof after @sec:homogeneous.
@@ -146,6 +158,9 @@ Now suppose column $n$ of $B$ had no pivot. Let the pivots of $B$ be in rows $1,
 Let $s$ be the number of nonzero rows of $B' = C'$. In $B$ the pivot of column $n$ is the leading entry of a row that is zero in $B'$, and it lies directly below the pivots of $B'$, so it is in row $s + 1$. Being a pivot of a reduced echelon form, it is a 1 and the rest of column $n$ is zero. The same holds for $C$. So the last columns of $B$ and $C$ are both the column with 1 in row $s + 1$ and zeros elsewhere, and $B = C$, against our assumption.
 :::
 
+::: lean thm:rref-unique
+:::
+
 The matrix in reduced echelon form that is row-equivalent to $A$ is the reduced echelon form of $A$, written $\operatorname{rref}(A)$. The pivots of $A$ and its pivot columns are those of $\operatorname{rref}(A)$. An echelon form of $A$ has its pivots in the same places, because the upward pass that turns it into $\operatorname{rref}(A)$ scales and clears entries without moving any leading entry.
 
 ## Pivot variables and free variables
@@ -158,6 +173,9 @@ Each pivot unknown, $x_1$ or $x_3$, appears in exactly one equation, because its
 
 ::: definition def:free-variable (Pivot and free variables)
 Let $A\mathbf{x} = \mathbf{b}$ be a linear system with $n$ unknowns. The unknown $x_j$ is a **pivot variable** if column $j$ of $A$ is a pivot column, and a **free variable** if it is not.
+:::
+
+::: lean def:free-variable
 :::
 
 In @eq:free-example the pivot variables are $x_1$ and $x_3$, and the free variables are $x_2$ and $x_4$. The pivots are those of $A$, not of $[A \mid \mathbf{b}]$; @sec:general-solution shows what a pivot in the last column of $[A \mid \mathbf{b}]$ means.
@@ -208,6 +226,9 @@ By @thm:rref-unique the number of pivots depends only on $A$, not on the route t
 
 ::: definition def:rank (Rank)
 The **rank** of a matrix $A$ is the number of pivots of its reduced echelon form.
+:::
+
+::: lean def:rank
 :::
 
 We write it $\operatorname{rank} A$. The matrix of @eq:free-example has rank 2, the matrix of the running example has rank 3, and the zero matrix has rank 0. An $m \times n$ matrix has at most one pivot in each row and at most one in each column, so its rank is at most $m$ and at most $n$. The rank counts the pivot variables, and $n$ minus the rank counts the free variables. The next theorem says that the free variables, through their special solutions, describe all solutions of the homogeneous system.

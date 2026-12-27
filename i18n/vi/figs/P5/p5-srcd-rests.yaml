@@ -1,0 +1,6 @@
+# The labels of figs/P5/p5-srcd-rests.py in Vietnamese.
+'first rest': 'phần dư đầu'
+'(a)~the code $\{0, 01, 11\}$': '(a)~mã $\{0, 01, 11\}$'
+'(b)~the code $\{0, 01, 10\}$': '(b)~mã $\{0, 01, 10\}$'
+alt:
+  p5-srcd-rests: "Hai hình với các vòng tròn và mũi tên. Hình bên trái: một vòng tròn với phần dư 1. Một mũi tên từ dòng chữ “phần dư đầu” chỉ vào vòng tròn này, và một khuyên tại vòng tròn mang từ mã 11. Hình bên phải: các vòng tròn 1 và 0, và một mũi tên từ dòng chữ “phần dư đầu” đến vòng tròn 1. Một mũi tên với từ mã 10 đi từ 1 đến 0, và một mũi tên với từ mã 01 đi ngược lại từ 0 đến 1. Vòng tròn 0 có đường viền kép."

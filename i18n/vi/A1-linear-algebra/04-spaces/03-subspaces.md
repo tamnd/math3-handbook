@@ -1,7 +1,7 @@
 ---
 title: Không gian con
 source: content/A1-linear-algebra/04-spaces/03-subspaces.md
-source_hash: "b680125c"
+source_hash: "069b775c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Các dãy tuân theo quy tắc Fibonacci nằm trong không gian mọi dãy số
 
 ::: definition def:subspace (Không gian con)
 Cho $V$ là một [[vector-space|không gian vectơ]]. Một **không gian con** của $V$ là một tập con $S$ của $V$ mà là một không gian vectơ với phép cộng và phép nhân vô hướng của $V$.
+:::
+
+::: lean def:subspace
 :::
 
 Để kiểm tra trực tiếp theo định nghĩa, ta phải kiểm tra rằng tổng và bội của các vectơ của $S$ vẫn nằm trong $S$, tìm vectơ không và các vectơ đối trong $S$, rồi kiểm tra tám quy tắc. Phần lớn công việc này đã được làm sẵn, vì các quy tắc đúng cho mọi vectơ của $V$, và các vectơ của $S$ nằm trong số đó. Định lý sau giữ lại phần việc còn lại.

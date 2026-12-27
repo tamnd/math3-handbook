@@ -1,7 +1,7 @@
 ---
 title: Nhóm Selmer và vật cản của nó
 source: content/T4-elliptic-curves/05-two-descent/06-tdsc-selmer.md
-source_hash: "a211d5a7"
+source_hash: "23bd883d"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Các điểm thực của đường bậc ba của Selmer $3x^3 + 4y^3 + 5 = 0$ 
 
 Phép xuống thang chặn trên hạng bởi $s$, và việc tìm kiếm chặn dưới bởi $f$. Khi $f = s$, hạng được biết. Khi $f < s$, hoặc là thiếu một điểm, hoặc là Ш$[2]$ không tầm thường, và phép xuống thang không phân biệt được trường hợp nào. Các phép xuống thang tinh hơn, theo 4 hoặc 8, có thể tách Ш$[2]$ thêm, nhưng mỗi phép có thể để lại một khoảng trống mới.
 
-Chưa có thuật toán nào được biết là tính được hạng của mọi đường cong eliptic trên $\mathbb{Q}$. Nếu Ш hữu hạn với mọi đường cong, điều vẫn là một giả thuyết, thì việc lần lượt tìm kiếm và xuống thang sâu hơn luôn kết thúc. Giả thuyết Birch và Swinnerton-Dyer ở Chương 12 dự đoán hạng và cấp của Ш từ hàm $L$ của $E$.
+Chưa có thuật toán nào được biết là tính được hạng của mọi đường cong eliptic trên $\mathbb{Q}$. Nếu Ш hữu hạn với mọi đường cong, điều vẫn là một giả thuyết, thì việc lần lượt tìm kiếm và xuống thang sâu hơn luôn kết thúc. Một bản thảo của OpenAI, đề ngày 19 tháng 12 năm 2026, tuyên bố rằng nhóm này hữu hạn với mọi đường cong eliptic trên một trường số [@openai2026dd]. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó. Giả thuyết Birch và Swinnerton-Dyer ở Chương 12 dự đoán hạng và cấp của Ш từ hàm $L$ của $E$.
 
 ::: check chk:tdsc-selmer
 1. Nếu $|S^{(2)}(E/\mathbb{Q})| = 32$ và một lần tìm kiếm tìm được một điểm $P$ với $\delta(P)$ nằm ngoài $\delta(E(\mathbb{Q})_{\mathrm{tors}})$, những hạng nào có thể xảy ra?

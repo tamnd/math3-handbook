@@ -14,6 +14,9 @@ $$ n = d_k b^k + d_{k-1} b^{k-1} + \dots + d_1 b + d_0 $$
 with integers $d_i$, the digits, such that $0 \leq d_i < b$ for each $i$ and $d_k \neq 0$. We write $n = (d_k d_{k-1} \dots d_0)_b$.
 :::
 
+::: lean def:base-representation
+:::
+
 The condition $d_k \neq 0$ excludes leading zeros, which would make the digits not unique. In base 10 we drop the subscript and write 2026. In base 2 the digits are 0 and 1, the bits. @fig:base-two-blocks shows 13 in base 2: as blocks of 8, 4, 2 and 1, it uses the 8, the 4 and the 1, so $13 = (1101)_2$.
 
 ::: figure fig:base-two-blocks {fig=f1-base-two-blocks width=0.6}
@@ -37,6 +40,9 @@ This is a division of $n$ by $b$, so by @thm:division-algorithm the last digit $
 3. while $n \neq 0$
 4. | set $i = i + 1$ and $d_i = n \bmod b$, and replace $n$ with the quotient of $n$ on division by $b$
 5. return the digits $d_i, d_{i-1}, \dots, d_0$
+:::
+
+::: lean alg:to-base
 :::
 
 The Go function `ToBase` follows the algorithm. It collects the digits from the right and reverses them at the end.

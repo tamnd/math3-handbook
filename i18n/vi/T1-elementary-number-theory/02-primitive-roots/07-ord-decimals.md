@@ -1,7 +1,7 @@
 ---
 title: Chu kỳ thập phân và giả thuyết Artin
 source: content/T1-elementary-number-theory/02-primitive-roots/07-ord-decimals.md
-source_hash: "4153d036"
+source_hash: "e82fd72a"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Cho $a$ là một số nguyên khác $-1$ và không phải là số chính phư
 
 Hai ngoại lệ là cần thiết. Phần tử khả nghịch $-1$ có cấp nhiều nhất là 2. Một số chính phương $a = b^2$ có $a^{(p-1)/2} = b^{p-1} \equiv 1$ với mọi số nguyên tố lẻ $p \nmid b$, nên cấp của nó nhiều nhất là $(p - 1)/2$. Emil Artin đề xuất **giả thuyết Artin** năm 1927. Ông cũng đưa ra một dự đoán cho tỉ lệ các số nguyên tố nhận $a$ làm căn nguyên thủy. Với $a = 2$ và với $a = 10$, dự đoán của ông là khoảng $0.3739558$, gần với các số đếm ở trên.
 
-Những gì đã biết thì ít hơn, và khó hơn mọi thứ trong cuốn sách này. Năm 1967, Christopher Hooley chứng minh giả thuyết, cùng với tỉ lệ của Artin, với giả thuyết Riemann tổng quát, một khẳng định chưa được chứng minh về các không điểm của những hàm gắn với các trường số [@hooley1967]. Năm 1986, Roger Heath-Brown chứng minh, không dùng giả thiết chưa được chứng minh nào, rằng có nhiều nhất hai số nguyên tố $a$ làm giả thuyết sai [@heathbrown1986]. Vậy ít nhất một trong các số 2, 3 và 5 là căn nguyên thủy modulo vô hạn số nguyên tố. Nhưng với từng số $a$ cụ thể, kể cả 2, tính đến tháng 12 năm 2026 chưa có chứng minh nào đã được bình duyệt. Một bản thảo của OpenAI, đề ngày 4 tháng 10 năm 2026, tuyên bố rằng mỗi số nguyên $a$ khác $-1$ và khác các số chính phương là căn nguyên thủy modulo vô hạn số nguyên tố [@openai2026l]. Bản này không tuyên bố tỉ lệ của Artin, và chương này không dùng đến nó.
+Những gì đã biết thì ít hơn, và khó hơn mọi thứ trong cuốn sách này. Năm 1967, Christopher Hooley chứng minh giả thuyết, cùng với tỉ lệ của Artin, với giả thuyết Riemann tổng quát, một khẳng định chưa được chứng minh về các không điểm của những hàm gắn với các trường số [@hooley1967]. Năm 1986, Roger Heath-Brown chứng minh, không dùng giả thiết chưa được chứng minh nào, rằng có nhiều nhất hai số nguyên tố $a$ làm giả thuyết sai [@heathbrown1986]. Vậy ít nhất một trong các số 2, 3 và 5 là căn nguyên thủy modulo vô hạn số nguyên tố. Nhưng với từng số $a$ cụ thể, kể cả 2, tính đến tháng 12 năm 2026 chưa có chứng minh nào đã được bình duyệt. Một bản thảo của OpenAI, đề ngày 4 tháng 10 năm 2026, tuyên bố rằng mỗi số nguyên $a$ khác $-1$ và khác các số chính phương là căn nguyên thủy modulo vô hạn số nguyên tố [@openai2026l]. Bản này không tuyên bố tỉ lệ của Artin. Một bản thảo thứ hai, đề ngày 11 tháng 12 năm 2026, tuyên bố giả thuyết mà Hooley đã dùng [@openai2026da]. Vào lúc viết sách, cả hai bản đều chưa được bình duyệt, và chương này không dùng đến chúng.
 
 ::: check chk:ord-decimals
 1. Hãy tìm chu kỳ thập phân của $1/21$ và $1/27$ bằng @prop:ord-decimal-period.

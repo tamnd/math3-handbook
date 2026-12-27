@@ -1,0 +1,6 @@
+# The labels of figs/C9/c9-symc-modes.py in Vietnamese.
+'(a)~the drawing': '(a)~bức vẽ'
+'(b)~block by block': '(b)~từng khối một'
+'(c)~counter mode': '(c)~chế độ bộ đếm'
+alt:
+  c9-symc-modes: "Ba lưới điểm ảnh tối và trắng. Lưới thứ nhất là bức vẽ một ngôi nhà và một cái cây. Trong lưới thứ hai, vẫn dễ thấy ngôi nhà và cái cây, dưới dạng các vùng có một mẫu đều đặn nằm trên một mẫu khác. Lưới thứ ba trông như nhiễu."

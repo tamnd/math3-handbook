@@ -1,7 +1,7 @@
 ---
 title: Thuật toán chia
 source: content/F1-proofs/08-integers/03-division-algorithm.md
-source_hash: "6a82e075"
+source_hash: "81b15da9"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ Cho $b > 0$. Khi đó $b \mid a$ khi và chỉ khi $a \bmod b = 0$.
 
 ::: proof
 Nếu $a \bmod b = 0$ thì $a = qb$, nên $b \mid a$. Ngược lại, nếu $a = kb$ thì $a = kb + 0$ với $0 \leq 0 < b$. Theo tính duy nhất trong @thm:division-algorithm, số dư bằng 0.
+:::
+
+::: lean cor:div-remainder-zero
 :::
 
 Hệ quả thứ hai phân loại các số nguyên theo số dư của chúng. Với $b = 2$, các số dư là 0 và 1, nên mỗi số nguyên có dạng $2k$ hoặc $2k + 1$, tức là chẵn hoặc lẻ, và không thể cả hai. Chương 3 đã dùng sự kiện này dưới tên @prop:even-or-odd mà không chứng minh; bây giờ nó đã được chứng minh. Với $b = 3$, mỗi số nguyên có đúng một trong các dạng $3k$, $3k + 1$ và $3k + 2$. Chứng minh chia trường hợp theo các dạng này là một phương pháp hay dùng.

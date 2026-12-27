@@ -1,7 +1,7 @@
 ---
 title: Xích Markov
 source: content/A1-linear-algebra/09-markov-graphs-odes/01-markov-chains.md
-source_hash: "2b20c473"
+source_hash: "5320d095"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Các phần tử trong mỗi cột của ma trận ở @eq:mk-city đều không
 
 ::: definition def:stochastic-matrix (Ma trận ngẫu nhiên)
 Một [vectơ xác suất]{.idx} là một vectơ trong $\mathbb{R}^n$ có các thành phần không âm và có tổng bằng 1. Một **ma trận ngẫu nhiên**, hay ma trận Markov, là một ma trận $P$ cỡ $n \times n$ có các cột là vectơ xác suất: $p_{ij} \ge 0$ với mọi $i, j$, và $p_{1j} + \dots + p_{nj} = 1$ với mỗi $j$.
+:::
+
+::: lean def:stochastic-matrix
 :::
 
 Hãy hình dung $n$ trạng thái, đánh số $1, \dots, n$: các địa điểm, các kiểu thời tiết, các trang web. Phần tử $p_{ij}$ là xác suất chuyển từ trạng thái $j$ sang trạng thái $i$ trong một bước. Một **xích Markov** là dãy các vectơ xác suất $\mathbf{x}_0, \mathbf{x}_1, \mathbf{x}_2, \dots$ với
@@ -57,10 +60,16 @@ $$ |\lambda|\,|v_i| = \Bigl| \sum_j p_{ij}v_j \Bigr| \le \sum_j p_{ij}|v_j| . $$
 Cộng các bất đẳng thức này theo $i$. Các tổng cột $\sum_i p_{ij}$ bằng 1, nên tổng các vế phải bằng $\sum_j |v_j|$, và $|\lambda| \sum_i |v_i| \le \sum_j |v_j|$. Tổng $\sum_j |v_j|$ dương, nên $|\lambda| \le 1$.
 :::
 
+::: lean thm:stochastic-eigenvalue
+:::
+
 Chứng minh phần đầu tìm ra trị riêng 1 mà không cần đến vectơ riêng của nó. Vectơ riêng của $P^{\mathsf T}$ thì dễ thấy: $P^{\mathsf T}\mathbf{1} = \mathbf{1}$. Vectơ riêng của chính $P$ mới là vectơ đáng quan tâm.
 
 ::: definition def:steady-state (Trạng thái dừng)
 Một **trạng thái dừng** của ma trận ngẫu nhiên $P$ là một vectơ xác suất $\mathbf{q}$ với $P\mathbf{q} = \mathbf{q}$.
+:::
+
+::: lean def:steady-state
 :::
 
 Một trạng thái dừng là một vectơ riêng ứng với trị riêng 1, được co giãn để các thành phần có tổng bằng 1. Nếu xích bắt đầu tại $\mathbf{q}$ thì nó ở yên tại đó. Để tìm $\mathbf{q}$, ta giải $(P - I)\mathbf{q} = \mathbf{0}$ rồi chia nghiệm cho tổng các thành phần của nó. Cách này dùng được khi các thành phần của nghiệm cùng dấu, và định lý Perron dưới đây cho biết khi nào điều đó xảy ra. Mỗi ma trận ngẫu nhiên có ít nhất một trạng thái dừng, nhưng chứng minh điều này cần nhiều hơn những gì chương này có, và tập A2 sẽ trình bày nó.
@@ -93,6 +102,9 @@ Cả hai xích đều có những số 0 không bao giờ mất đi: không có 
 Một ma trận ngẫu nhiên $P$ là chính quy nếu có một lũy thừa $P^m$ có mọi phần tử dương. Khi đó xích Markov của nó là một **xích chính quy**.
 :::
 
+::: lean def:regular-chain
+:::
+
 Trong một xích chính quy, từ mỗi trạng thái có thể đi tới mỗi trạng thái trong đúng $m$ bước với xác suất dương. Xích thời tiết chính quy với $m = 1$. Xích của $\begin{bmatrix} 0.5 & 1 \\ 0.5 & 0 \end{bmatrix}$ chính quy với $m = 2$, vì bình phương của nó, $\begin{bmatrix} 0.75 & 0.5 \\ 0.25 & 0.5 \end{bmatrix}$, có mọi phần tử dương.
 
 ::: theorem thm:perron-positive (Định lý Perron cho ma trận ngẫu nhiên)
@@ -101,6 +113,9 @@ Cho $P$ là một ma trận ngẫu nhiên có mọi phần tử dương. Khi đ�
 1. $P$ có đúng một trạng thái dừng $\mathbf{q}$, và mọi thành phần của $\mathbf{q}$ đều dương;
 2. mỗi trị riêng $\lambda \ne 1$ của $P$ thỏa $|\lambda| < 1$, và trị riêng 1 có bội đại số bằng 1;
 3. với mỗi vectơ xác suất $\mathbf{x}$, các vectơ $P^k\mathbf{x}$ hội tụ tới $\mathbf{q}$ khi $k \to \infty$.
+:::
+
+::: lean thm:perron-positive
 :::
 
 Oskar Perron đã chứng minh một định lý mạnh hơn cho mọi ma trận có các phần tử dương [@perron1907]. Ở đây ta phát biểu định lý và sử dụng nó; tập A2 chứng minh nó trong chương về ma trận không âm. Định lý cũng đúng cho một xích chính quy: chỉ cần áp dụng nó cho $P^m$, ma trận có các phần tử dương. Với $P$ chéo hóa được, ta có thể suy ra phần 3 từ phần 2, như trong @ex:mk-city. Viết $\mathbf{x} = c_1\mathbf{q} + c_2\mathbf{v}_2 + \dots + c_n\mathbf{v}_n$ trong một cơ sở gồm các vectơ riêng. Khi đó

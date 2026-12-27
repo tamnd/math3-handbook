@@ -9,9 +9,15 @@ The **sine** is the function $\sin : \mathbb{R} \to \mathbb{R}$ with
 $$ \sin x = \sum_{k=0}^\infty \frac{(-1)^k x^{2k+1}}{(2k + 1)!} = x - \frac{x^3}{6} + \frac{x^5}{120} - \frac{x^7}{5040} + \cdots . $$ {#eq:elem-sin-series}
 :::
 
+::: lean def:sin
+:::
+
 ::: definition def:cos (Cosine)
 The **cosine** is the function $\cos : \mathbb{R} \to \mathbb{R}$ with
 $$ \cos x = \sum_{k=0}^\infty \frac{(-1)^k x^{2k}}{(2k)!} = 1 - \frac{x^2}{2} + \frac{x^4}{24} - \frac{x^6}{720} + \cdots . $$ {#eq:elem-cos-series}
+:::
+
+::: lean def:cos
 :::
 
 Both series converge absolutely for every $x$: their terms are, up to sign, terms of the series of $\exp |x|$, so @thm:comparison-test applies. The sine has only odd powers, so $\sin(-x) = -\sin x$; the cosine has only even powers, so $\cos(-x) = \cos x$. At 0, $\sin 0 = 0$ and $\cos 0 = 1$. The series of $\exp$ splits into its even and its odd terms, and with alternating signs these become the series of $\cos$ and $\sin$. With complex numbers, which this volume does not use, this becomes Euler's formula $e^{ix} = \cos x + i \sin x$; the notes of the chapter say more.
@@ -44,6 +50,9 @@ For every real $x$, $\sin^2 x + \cos^2 x = 1$. In particular $|\sin x| \le 1$ an
 Let $f = \sin^2 + \cos^2$. By @thm:sin-cos-derivatives and the product rule, $f' = 2 \sin \cos + 2 \cos \cdot (-\sin) = 0$. By @prop:zero-derivative-constant, $f$ is constant, and $f(0) = 0 + 1 = 1$.
 :::
 
+::: lean prop:sin-sq-add-cos-sq
+:::
+
 The bound $|\sin x| \le 1$ is far from clear in the series. For $x = 10$ the terms grow to $10^9/9! = 2756$ before they fall, and they cancel to $\sin 10 = -0.544$.
 
 ## The addition formulas
@@ -57,6 +66,9 @@ $$ \sin(x + y) = \sin x \cos y + \cos x \sin y , \qquad \cos(x + y) = \cos x \co
 Fix $y$ and put
 $$ f(x) = \sin(x + y) - \sin x \cos y - \cos x \sin y , \qquad g(x) = \cos(x + y) - \cos x \cos y + \sin x \sin y . $$
 By @thm:sin-cos-derivatives and the chain rule, $f' = g$ and $g' = -f$. So $(f^2 + g^2)' = 2 f g - 2 g f = 0$, and $f^2 + g^2$ is constant. At $x = 0$, $f(0) = \sin y - \sin y = 0$ and $g(0) = \cos y - \cos y = 0$. So $f^2 + g^2 = 0$ everywhere, and $f = g = 0$.
+:::
+
+::: lean prop:elem-addition
 :::
 
 With $y = x$ we get the double angle formulas $\sin 2x = 2 \sin x \cos x$ and $\cos 2x = \cos^2 x - \sin^2 x = 1 - 2 \sin^2 x$. With $-y$ in place of $y$ we get $\cos(x - y) = \cos x \cos y + \sin x \sin y$. @exr:elem-addition-series asks for a second proof of @eq:elem-addition straight from the series, with the Cauchy product, as for $\exp$.

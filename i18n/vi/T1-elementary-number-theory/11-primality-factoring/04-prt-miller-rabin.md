@@ -1,7 +1,7 @@
 ---
 title: Phép thử Miller-Rabin
 source: content/T1-elementary-number-theory/11-primality-factoring/04-prt-miller-rabin.md
-source_hash: "376b3511"
+source_hash: "3fa8a071"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ là bình phương của số hạng trước nó. Nếu $n$ là số nguyên t�
 
 ::: definition def:prt-strong-pseudoprime (Số giả nguyên tố mạnh)
 Cho $n$ lẻ và là hợp số, với $n - 1 = 2^s d$ và $d$ lẻ, và cho $1 \leq a \leq n - 1$. Khi đó $n$ là một **số giả nguyên tố mạnh** cơ sở $a$, và $a$ là một cơ sở nói dối mạnh của $n$, nếu $a^d \equiv 1 \pmod n$ hoặc $a^{2^r d} \equiv -1 \pmod n$ với một $r$ nào đó thỏa $0 \leq r < s$.
+:::
+
+::: lean def:prt-strong-pseudoprime
 :::
 
 **Phép thử Miller-Rabin** kiểm tra điều này với các cơ sở ngẫu nhiên.

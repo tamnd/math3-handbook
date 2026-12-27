@@ -1,7 +1,7 @@
 ---
 title: Dãy và họ
 source: content/F1-proofs/05-functions/06-sequences-families.md
-source_hash: "9e2181db"
+source_hash: "b99d5bd4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Danh sách $1, \tfrac12, \tfrac13, \tfrac14, \dots$ kéo dài mãi không dứt.
 
 ::: definition def:sequence (Dãy)
 Một **dãy** trong một tập $A$ là một hàm $a \colon \mathbb{N} \to A$. Ta viết $a_n$ cho giá trị $a(n)$, tức số hạng có chỉ số $n$, và viết dãy là $(a_n)$ hoặc $(a_n)_{n \in \mathbb{N}}$.
+:::
+
+::: lean def:sequence
 :::
 
 Trong sách này, $\mathbb{N} = \{0, 1, 2, \dots\}$ bắt đầu từ 0. Có những dãy bắt đầu từ chỉ số 1, như $(\tfrac1n)_{n \geq 1}$. Một dãy như vậy là một hàm trên $\{1, 2, 3, \dots\}$, và mọi điều khác giữ nguyên.

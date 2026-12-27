@@ -8,6 +8,9 @@ How many divisors has $n$, what is their sum, how many numbers up to $n$ are cop
 An **arithmetic function** is a function $f$ from the positive integers to the complex numbers.
 :::
 
+::: lean def:arf-arithmetic-function
+:::
+
 Most of our functions take integer values. In this chapter $d \mid n$ under a sum or a product means that $d$ runs over the positive divisors of $n$, and $p$ always stands for a prime.
 
 ## The divisor functions
@@ -37,6 +40,9 @@ For a positive integer $n$ put
 $$
 \mu(n) = \begin{cases} 1 & \text{if } n = 1, \\ (-1)^r & \text{if } n = p_1 p_2 \cdots p_r \text{ with distinct primes } p_i, \\ 0 & \text{if } p^2 \mid n \text{ for some prime } p. \end{cases}
 $$
+:::
+
+::: lean def:arf-mobius
 :::
 
 This $\mu$ is the **Möbius function**. It is 0 on the numbers that are not squarefree, and on a squarefree $n$ it is $(-1)^{\omega(n)}$. So $\mu(2) = \mu(3) = -1$, $\mu(6) = 1$, $\mu(4) = 0$ and $\mu(30) = -1$. @fig:arf-mobius in @sec:arf-mobius shows its values up to 100.

@@ -1,0 +1,12 @@
+key: willems1995
+type: article
+authors: [Frans M. J. Willems, Yuri M. Shtarkov, Tjalling J. Tjalkens]
+title: 'The context-tree weighting method: basic properties'
+journal: IEEE Transactions on Information Theory
+volume: 41
+number: 3
+year: 1995
+pages: 653-664
+doi: 10.1109/18.382012
+open: false
+note: Gives a code that mixes estimators with contexts of many lengths.

@@ -122,6 +122,9 @@ example (p : Prop) (h₁ h₂ : p) : h₁ = h₂ := rfl
 ```
 :::
 
+::: lean prop:typ-proof-irrelevance
+:::
+
 The rule has a use. The terms of `Fin 3` are pairs of a number and a proof that it is less than 3. By proof irrelevance, two such pairs are equal when their numbers are equal, whatever the proofs. Without the rule, `Fin 3` could have more than three terms.
 
 ## A type checker

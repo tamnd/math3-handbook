@@ -1,7 +1,7 @@
 ---
 title: Cắt một nhóm thành các mảnh
 source: content/A3-groups/09-composition-series/01-jh-series.md
-source_hash: "95ef9109"
+source_hash: "dc1134af"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,8 +18,14 @@ $$ G = G_0 \supseteq G_1 \supseteq \dots \supseteq G_n = \{e\} $$
 trong đó mỗi $G_{i+1}$ là một nhóm con chuẩn tắc của $G_i$. Số $n$ là độ dài của dãy.
 :::
 
+::: lean def:jh-subnormal-series
+:::
+
 ::: definition def:jh-factors (Các nhân tử của một dãy)
 Các nhân tử của dãy á chuẩn tắc của @def:jh-subnormal-series là các nhóm thương $G_0/G_1, G_1/G_2, \dots, G_{n-1}/G_n$.
+:::
+
+::: lean def:jh-factors
 :::
 
 Nhân tử cuối là $G_{n-1}/\{e\} \cong G_{n-1}$. Định nghĩa cho phép $G_i = G_{i+1}$, và khi đó nhân tử $G_i/G_{i+1}$ là tầm thường. Với một nhóm hữu hạn, định lý Lagrange (@thm:cos-lagrange) cho $|G_i| = |G_i/G_{i+1}| \cdot |G_{i+1}|$ với mỗi $i$, và do đó
@@ -42,10 +48,16 @@ Cho $N$ là một nhóm con chuẩn tắc của $G$ với $N \neq G$. Nhóm thư
 Theo định lý tương ứng (@thm:hom-correspondence), $M \mapsto M/N$ là một song ánh từ các nhóm con chuẩn tắc $M$ của $G$ chứa $N$ lên các nhóm con chuẩn tắc của $G/N$. Các nhóm con $N$ và $G$ đi tới $\{N\}$ và $G/N$, và $G/N \neq \{N\}$ vì $N \neq G$. Vậy $G/N$ không có nhóm con chuẩn tắc nào ngoài hai nhóm này khi và chỉ khi $G$ không có nhóm con chuẩn tắc nào nằm thực sự giữa $N$ và $G$.
 :::
 
+::: lean lem:jh-maximal-simple
+:::
+
 Một nhóm con chuẩn tắc $N \neq G$ có tính chất này là một nhóm con chuẩn tắc tối đại của $G$. Trong $\mathbb{Z}/12$, các nhóm con chuẩn tắc tối đại là $\langle 2 \rangle$ và $\langle 3 \rangle$, có chỉ số nguyên tố.
 
 ::: definition def:jh-composition-series (Dãy hợp thành)
 Một **dãy hợp thành** của một nhóm $G$ là một dãy á chuẩn tắc mà mọi nhân tử của nó đều là nhóm đơn. Các nhân tử của nó là **các nhân tử hợp thành** của dãy.
+:::
+
+::: lean def:jh-composition-series
 :::
 
 Một nhóm đơn không tầm thường, nên các số hạng của một dãy hợp thành giảm thực sự. Theo @lem:jh-maximal-simple, mỗi $G_{i+1}$ là một nhóm con chuẩn tắc tối đại của $G_i$, và không thể chen nhóm con nào vào giữa hai số hạng. Ba chuỗi của $\mathbb{Z}/12$ ở đầu mục này là các dãy hợp thành, với các nhân tử có cấp nguyên tố. Chuỗi $\mathbb{Z}/12 \supseteq \langle 4 \rangle \supseteq \{0\}$ thì không. Một nhóm đơn $G$ có dãy hợp thành $G \supseteq \{e\}$ độ dài 1, và nhóm tầm thường có dãy hợp thành $\{e\}$ độ dài 0.

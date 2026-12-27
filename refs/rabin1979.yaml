@@ -1,0 +1,11 @@
+key: rabin1979
+type: report
+authors: [Michael O. Rabin]
+title: "Digitalized signatures and public-key functions as intractable as factorization"
+series: Technical Report MIT/LCS/TR-212
+publisher: Laboratory for Computer Science, Massachusetts Institute of Technology
+year: 1979
+url: https://dspace.mit.edu/handle/1721.1/149499
+accessed: 2026-12-25
+open: true
+note: The report of January 1979 that proposes squaring modulo N = pq and proves that inverting it, even for a small share of the values, gives the factors of N.

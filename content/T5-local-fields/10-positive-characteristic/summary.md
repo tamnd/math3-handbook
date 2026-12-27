@@ -35,6 +35,6 @@ In this chapter $A = \mathbb{F}_q[t]$ and $F = \mathbb{F}_q(t)$.
 | extensions of degree $p$ of the local field | finitely many | infinitely many, and one is inseparable |
 | breaks for degree $p$ | at most $\frac{p\,e_K}{p - 1}$ | all $m \geq 1$ with $p \nmid m$ |
 | extensions unramified at all primes | none of degree $n > 1$ | one by constants for each $n$ |
-| Riemann hypothesis | open | proved by Weil |
+| Riemann hypothesis | no refereed proof (December 2026) | proved by Weil |
 | the group $(R/P)^\times$ as a Galois group | roots of unity | zeros of $C_P(x)$ |
 | forms of degree $4$ in $17$ variables | may have only the trivial zero for $p = 2$ | always have a nontrivial zero |

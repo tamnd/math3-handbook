@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ tuyến tính
 source: content/A1-linear-algebra/06-linear-maps/01-maps-and-examples.md
-source_hash: "429c92bb"
+source_hash: "101955f2"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ T(c_1\mathbf{v}_1 + \dots + c_n\mathbf{v}_n) = c_1\,T\mathbf{v}_1 + \dots + c
 
 ::: proof
 Theo @prop:scalar-rules, $\mathbf{0} = 0\mathbf{0}$ trong $V$, nên $T\mathbf{0} = T(0\mathbf{0}) = 0\,T\mathbf{0} = \mathbf{0}$, lại theo @prop:scalar-rules trong $W$. Tương tự, $-\mathbf{v} = (-1)\mathbf{v}$, nên $T(-\mathbf{v}) = (-1)T\mathbf{v} = -T\mathbf{v}$. Để chứng minh @eq:linear-combination-map, ta quy nạp theo $n$. Với $n = 1$, đó chính là quy tắc thứ hai của tính tuyến tính. Với $n > 1$, quy tắc thứ nhất tách số hạng cuối ra: $T(\sum_{i<n} c_i\mathbf{v}_i + c_n\mathbf{v}_n) = T(\sum_{i<n} c_i\mathbf{v}_i) + T(c_n\mathbf{v}_n)$. Giả thiết quy nạp biến phần thứ nhất thành $\sum_{i<n} c_i\,T\mathbf{v}_i$, còn quy tắc thứ hai biến phần thứ hai thành $c_n\,T\mathbf{v}_n$.
+:::
+
+::: lean prop:linear-map-rules
 :::
 
 Vậy ánh xạ tuyến tính biến mỗi tổ hợp tuyến tính thành tổ hợp cùng hệ số của các ảnh. Cả chương sẽ dùng tính chất này. Phép thử $T\mathbf{0} = \mathbf{0}$ cũng là một cách nhanh để thấy một ánh xạ không tuyến tính.
@@ -77,6 +80,9 @@ Nếu $T \colon V \to W$ và $S \colon W \to U$ là tuyến tính thì $S \circ 
 Với $\mathbf{u}$, $\mathbf{v}$ thuộc $V$, ta có $S(T(\mathbf{u} + \mathbf{v})) = S(T\mathbf{u} + T\mathbf{v}) = S(T\mathbf{u}) + S(T\mathbf{v})$, nhờ tính tuyến tính của $T$ rồi của $S$. Tương tự, $S(T(c\mathbf{v})) = S(c\,T\mathbf{v}) = c\,S(T\mathbf{v})$.
 :::
 
+::: lean prop:composition-linear
+:::
+
 Với ánh xạ của ma trận, @thm:product-composition nói rằng $A \circ B$ là ánh xạ của $AB$. Với các không gian khác, phép hợp cho ta những ánh xạ mới. Ánh xạ hợp $DJ$ trên $\mathcal{P}_n$ là ánh xạ đồng nhất, vì đạo hàm của $\int_0^x p$ là $p$. Theo thứ tự ngược lại thì không: $JD$ biến $p$ thành $p - p(0)$, và $JD(1 + x) = x$. Phép hợp các ánh xạ tuyến tính có tính kết hợp, vì phép hợp mọi ánh xạ đều có tính chất ấy, nhưng nó không giao hoán.
 
 Ta cũng có thể cộng các ánh xạ tuyến tính và nhân chúng với số. Với $S, T \colon V \to W$, tổng $S + T$ là ánh xạ $\mathbf{v} \mapsto S\mathbf{v} + T\mathbf{v}$, và $cT$ là ánh xạ $\mathbf{v} \mapsto c\,T\mathbf{v}$. Cả hai đều tuyến tính, và với các phép toán này, các ánh xạ tuyến tính từ $V$ vào $W$ lập thành một không gian vectơ, ký hiệu là $\mathcal{L}(V, W)$. Vectơ không của nó là ánh xạ không. @exr:space-of-maps tìm số chiều của không gian này.
@@ -91,6 +97,9 @@ Cho $\mathbf{v}_1, \dots, \mathbf{v}_n$ là một cơ sở của $V$, và $\math
 
 ::: proof
 Theo @prop:unique-combination, mỗi $\mathbf{v}$ thuộc $V$ bằng $c_1\mathbf{v}_1 + \dots + c_n\mathbf{v}_n$ với đúng một danh sách số $c_i$. Đặt $T\mathbf{v} = c_1\mathbf{w}_1 + \dots + c_n\mathbf{w}_n$. Khi đó $T\mathbf{v}_i = \mathbf{w}_i$, vì $\mathbf{v}_i$ có hệ số 1 ở vị trí $i$ và 0 ở các vị trí khác. Nếu $\mathbf{u} = \sum a_i\mathbf{v}_i$ và $\mathbf{v} = \sum c_i\mathbf{v}_i$ thì $\mathbf{u} + \mathbf{v} = \sum (a_i + c_i)\mathbf{v}_i$, nên $T(\mathbf{u} + \mathbf{v}) = \sum (a_i + c_i)\mathbf{w}_i = T\mathbf{u} + T\mathbf{v}$. Tương tự, $T(c\mathbf{v}) = c\,T\mathbf{v}$, nên $T$ tuyến tính. Nếu $S$ là một ánh xạ tuyến tính thứ hai với $S\mathbf{v}_i = \mathbf{w}_i$ thì theo @eq:linear-combination-map, $S\mathbf{v} = \sum c_i\,S\mathbf{v}_i = \sum c_i\mathbf{w}_i = T\mathbf{v}$ với mọi $\mathbf{v}$, nên $S = T$.
+:::
+
+::: lean prop:map-from-basis
 :::
 
 Cả hai nửa của mệnh đề đều cần đến cơ sở. Nếu các $\mathbf{v}_i$ không sinh ra $V$ thì giá trị trên chúng không xác định được $T$. Nếu chúng phụ thuộc tuyến tính thì không thể chọn các giá trị tùy ý: với $\mathbf{v}_2 = 2\mathbf{v}_1$, một ánh xạ tuyến tính phải có $T\mathbf{v}_2 = 2\,T\mathbf{v}_1$.

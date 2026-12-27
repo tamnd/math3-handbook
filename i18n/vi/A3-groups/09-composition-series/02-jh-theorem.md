@@ -1,7 +1,7 @@
 ---
 title: Định lý Jordan-Hölder
 source: content/A3-groups/09-composition-series/02-jh-theorem.md
-source_hash: "670190f0"
+source_hash: "29869797"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Nhóm $\mathbb{Z}/60$ có 12 dãy hợp thành. @fig:jh-opening vẽ hai trong s
 ::: definition def:jh-equivalent-series (Dãy tương đương)
 Hai dãy á chuẩn tắc $G = G_0 \supseteq \dots \supseteq G_m = \{e\}$ và $G = H_0 \supseteq \dots \supseteq H_n = \{e\}$ của một nhóm $G$ là **tương đương** nếu $m = n$ và có một song ánh $\sigma$ của $\{0, 1, \dots, n - 1\}$ với
 $$ G_i / G_{i+1} \cong H_{\sigma(i)} / H_{\sigma(i)+1} \qquad \text{for } i = 0, 1, \dots, n - 1 . $$
+:::
+
+::: lean def:jh-equivalent-series
 :::
 
 Nói bằng lời, hai dãy là tương đương khi chúng có cùng các nhân tử, không kể thứ tự và sai khác đẳng cấu, mỗi nhân tử được đếm theo số lần nó xuất hiện. Sự tương đương của các dãy là một quan hệ tương đương: lấy $\sigma$ là ánh xạ đồng nhất, rồi $\sigma^{-1}$, rồi hợp của hai song ánh. Ba dãy hợp thành của $\mathbb{Z}/12$ trong @fig:jh-z12-paths tương đương với nhau.
@@ -68,6 +71,9 @@ Nếu $n = p_1 p_2 \cdots p_k = q_1 q_2 \cdots q_l$ với các số nguyên tố
 Trong $\mathbb{Z}/n$, nhóm con $\langle d \rangle$ với một ước $d$ của $n$ có cấp $n/d$. Vậy trong chuỗi
 $$ \mathbb{Z}/n \supseteq \langle p_1 \rangle \supseteq \langle p_1 p_2 \rangle \supseteq \dots \supseteq \langle p_1 \cdots p_k \rangle = \{0\} $$
 nhân tử $\langle p_1 \cdots p_{i-1} \rangle / \langle p_1 \cdots p_i \rangle$ có cấp $p_i$. Một nhóm cấp nguyên tố là cyclic và đơn, nên chuỗi này là một dãy hợp thành với các nhân tử $\mathbb{Z}/p_1, \dots, \mathbb{Z}/p_k$. Các $q_j$ cho một dãy hợp thành thứ hai, với các nhân tử $\mathbb{Z}/q_1, \dots, \mathbb{Z}/q_l$. Theo @thm:jh-jordan-holder, $k = l$ và hai danh sách trùng nhau, không kể thứ tự và sai khác đẳng cấu. Vì $\mathbb{Z}/p \cong \mathbb{Z}/q$ kéo theo $p = q$, các danh sách số nguyên tố trùng nhau, không kể thứ tự.
+:::
+
+::: lean cor:jh-fta
 :::
 
 ::: check chk:jh-theorem

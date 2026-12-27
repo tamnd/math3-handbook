@@ -1,7 +1,7 @@
 ---
 title: Tập hữu hạn
 source: content/F1-proofs/10-cardinality/02-finite-sets.md
-source_hash: "2170371c"
+source_hash: "9da07ba5"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Khi đếm các phần tử của một tập, bạn chỉ vào từng phần t�
 
 ::: definition def:finite-set (Tập hữu hạn)
 Một tập $A$ là **hữu hạn** nếu $A \approx \{1, 2, \dots, n\}$ với một $n \in \mathbb{N}$ nào đó. Với $n = 0$, tập $\{1, \dots, n\}$ là tập rỗng. Một tập không hữu hạn là **vô hạn**.
+:::
+
+::: lean def:finite-set
 :::
 
 Như vậy $\{a, e, i, o, u\}$ là hữu hạn, vì nó cùng lực lượng với $\{1, 2, 3, 4, 5\}$, và tập rỗng là hữu hạn. Để chỉ ra một tập là vô hạn, bạn phải chỉ ra rằng nó không cùng lực lượng với tập nào trong các tập $\{1, \dots, n\}$. Ta làm điều này cho $\mathbb{N}$ ở cuối mục.
@@ -49,6 +52,9 @@ Nếu $m > n$, thì không có hàm đơn ánh nào từ $\{1, \dots, m\}$ tới
 Nếu $f$ là một hàm như vậy, thì thu hẹp của $f$ lên $\{1, \dots, n + 1\}$ là đơn ánh, vì $n + 1 \leq m$. Điều này mâu thuẫn với @thm:no-injection-succ.
 :::
 
+::: lean cor:card-no-injection
+:::
+
 ## Số phần tử
 
 ::: corollary cor:card-well-defined (Cỡ của một tập hữu hạn được xác định tốt)
@@ -59,8 +65,14 @@ Nếu $A \approx \{1, \dots, m\}$ và $A \approx \{1, \dots, n\}$, thì $m = n$.
 Theo @prop:card-equinumerous-equivalence, $\{1, \dots, m\} \approx \{1, \dots, n\}$. Giả sử $m \neq n$, chẳng hạn $m > n$. Khi đó một song ánh từ $\{1, \dots, m\}$ tới $\{1, \dots, n\}$ là đơn ánh, trái với @cor:card-no-injection. Trường hợp $m < n$ cũng vậy, với song ánh ngược.
 :::
 
+::: lean cor:card-well-defined
+:::
+
 ::: definition def:cardinality-finite (Số phần tử của một tập hữu hạn)
 Cho $A$ là một tập hữu hạn. Số $n \in \mathbb{N}$ duy nhất với $A \approx \{1, \dots, n\}$ là số phần tử, hay **lực lượng**, của $A$. Ta viết $\lvert A \rvert = n$.
+:::
+
+::: lean def:cardinality-finite
 :::
 
 Đây là $\lvert A \rvert$ của Chương 4, giờ đã có định nghĩa. Đếm một tập là dựng một song ánh từ $\{1, \dots, n\}$ tới nó, và @cor:card-well-defined nói rằng mọi lần đếm cùng một tập đều cho cùng một $n$. Theo @prop:card-equinumerous-equivalence, hai tập hữu hạn cùng lực lượng khi và chỉ khi chúng có cùng số phần tử.
@@ -73,6 +85,9 @@ Cho $A$ và $B$ là các tập hữu hạn với $\lvert A \rvert > \lvert B \rv
 
 ::: proof
 Đặt $m = \lvert A \rvert$ và $n = \lvert B \rvert$, và lấy các song ánh $u \colon \{1, \dots, m\} \to A$ và $v \colon B \to \{1, \dots, n\}$. Nếu $f$ là đơn ánh, thì theo @prop:comp-injective, $v \circ f \circ u$ là một hàm đơn ánh từ $\{1, \dots, m\}$ tới $\{1, \dots, n\}$, với $m > n$. Điều này mâu thuẫn với @cor:card-no-injection.
+:::
+
+::: lean cor:card-pigeonhole
 :::
 
 Phát biểu trên là **nguyên lý chuồng bồ câu**. Đó là dạng của “không có đơn ánh từ một tập lớn hơn” cho các tập hữu hạn, và nó có nhiều ứng dụng trông rất bất ngờ.
@@ -105,6 +120,9 @@ Giả sử phát biểu đúng với $\{1, \dots, n\}$, và cho $S \subseteq \{1
 Bây giờ cho $A$ là một tập hữu hạn bất kỳ với $\lvert A \rvert = n$, và cho $u \colon A \to \{1, \dots, n\}$ là một song ánh. Khi đó $u$ cho một song ánh từ $S$ tới tập con $u(S)$ của $\{1, \dots, n\}$. Theo phần đầu, $u(S)$ hữu hạn với nhiều nhất $n$ phần tử, nên $S$ cũng vậy. Nếu $\lvert S \rvert = n$, thì $u(S) = \{1, \dots, n\}$, và vì $u$ là một song ánh, $S = A$.
 :::
 
+::: lean prop:card-subset-finite
+:::
+
 ::: proposition prop:card-finite-proper-subset (Một tập hữu hạn lớn hơn các tập con thực sự của nó)
 Một tập hữu hạn không cùng lực lượng với bất kỳ tập con thực sự nào của chính nó.
 :::
@@ -113,12 +131,18 @@ Một tập hữu hạn không cùng lực lượng với bất kỳ tập con t
 Cho $A$ hữu hạn và $S \subsetneq A$. Theo @prop:card-subset-finite, $S$ hữu hạn và $\lvert S \rvert \leq \lvert A \rvert$, và dấu bằng sẽ cho $S = A$. Vậy $\lvert S \rvert < \lvert A \rvert$, và $S \not\approx A$, theo @cor:card-well-defined.
 :::
 
+::: lean prop:card-finite-proper-subset
+:::
+
 ::: proposition prop:card-nat-infinite (Các số tự nhiên lập thành một tập vô hạn)
 Tập $\mathbb{N}$ là vô hạn. Tổng quát hơn, một tập $A$ là vô hạn nếu có một hàm đơn ánh $f \colon \mathbb{N} \to A$.
 :::
 
 ::: proof
 Hàm $n \mapsto n + 1$ là một song ánh từ $\mathbb{N}$ lên tập con thực sự $\mathbb{N} \setminus \{0\}$ của nó, như trong @ex:card-hilbert-hotel. Nếu $\mathbb{N}$ hữu hạn, điều này sẽ mâu thuẫn với @prop:card-finite-proper-subset. Với phát biểu thứ hai, $f$ là một song ánh từ $\mathbb{N}$ tới tập con $f(\mathbb{N})$ của $A$. Nếu $A$ hữu hạn, thì $f(\mathbb{N})$ hữu hạn theo @prop:card-subset-finite, và do đó $\mathbb{N}$ cũng hữu hạn.
+:::
+
+::: lean prop:card-nat-infinite
 :::
 
 Vậy $\mathbb{Z}$, $\mathbb{Q}$ và $\mathbb{R}$ là vô hạn, vì mỗi tập đều chứa $\mathbb{N}$. Năm 1888, Richard Dedekind lật ngược @prop:card-finite-proper-subset và dùng nó làm định nghĩa: một tập là vô hạn khi nó cùng lực lượng với một tập con thực sự của chính nó. Hai định nghĩa này trùng nhau, nhưng chứng minh rằng mỗi tập vô hạn theo nghĩa của ta đều chứa một bản sao của $\mathbb{N}$ cần đến một dạng của tiên đề chọn (@exr:card-infinite-countable-subset).

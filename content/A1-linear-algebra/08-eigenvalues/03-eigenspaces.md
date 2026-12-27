@@ -16,6 +16,9 @@ $$ E_\lambda(A) = N(A - \lambda I) = \{ \mathbf{v} \in \mathbb{R}^n : A\mathbf{v
 It is the set of the eigenvectors for $\lambda$ together with $\mathbf{0}$. When the matrix is clear, we write $E_\lambda$.
 :::
 
+::: lean def:eigenspace
+:::
+
 Since $E_\lambda$ is a null space, it is a subspace of $\mathbb{R}^n$, and the methods of Chapter 5 find a basis. Reduce $A - \lambda I$ to the reduced echelon form and read off one special solution for each free variable. Its dimension is the number of free variables, which is $n - \operatorname{rank}(A - \lambda I)$ by @thm:rank-nullity. Because $\lambda$ is an eigenvalue, the dimension is at least 1.
 
 ::: example ex:eig-eigenspaces-b (The eigenspaces of $B$)
@@ -77,6 +80,9 @@ $$ \mathbf{w}_1 + \mathbf{w}_2 + \dots + \mathbf{w}_k = \mathbf{0} . $$
 Suppose some $\mathbf{w}_i$ are not zero. Each of them is an eigenvector for $\lambda_i$, and their sum is $\mathbf{0}$. This is a dependence among eigenvectors for distinct eigenvalues, with all coefficients equal to 1, which @thm:eigenvectors-independent forbids. So every $\mathbf{w}_i = \mathbf{0}$. Now $\mathbf{w}_i$ is a combination of the basis $\mathcal{B}_i$ that equals $\mathbf{0}$, so its coefficients are 0. All the coefficients are 0.
 
 An independent list in $\mathbb{R}^n$ has at most $n$ vectors, which gives the inequality.
+:::
+
+::: lean prop:eig-union-independent
 :::
 
 For the matrix $B$ the bases $\{(-1, 1, 0), (-1, 0, 1)\}$ and $\{(1, 1, 1)\}$ combine into three independent vectors, a basis of $\mathbb{R}^3$. In the language of Chapter 5, the sum $E_{\lambda_1} + \dots + E_{\lambda_k}$ is a [[direct-sum|direct sum]]. When the dimensions add up to $n$, as for $B$, the matrix has a basis of eigenvectors, and @sec:diagonalization shows what this basis is good for.

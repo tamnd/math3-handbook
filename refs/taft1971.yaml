@@ -1,0 +1,12 @@
+key: taft1971
+type: article
+authors: [Earl J. Taft]
+title: The order of the antipode of finite-dimensional Hopf algebra
+journal: Proceedings of the National Academy of Sciences
+volume: 68
+number: 11
+year: 1971
+pages: 2631-2633
+doi: 10.1073/pnas.68.11.2631
+open: true
+note: Constructs finite-dimensional Hopf algebras, neither commutative nor cocommutative, whose antipodes have any given even order from 4 on.

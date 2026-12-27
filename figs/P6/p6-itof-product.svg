@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="220.37pt" height="157.21pt" viewBox="0 0 220.37 157.21">
 <!-- figure p6-itof-product from figs/P6/p6-itof-product.py, function product; fig:itof-product -->
-<metadata id="m3-figure">{"name": "p6-itof-product", "source": "figs/P6/p6-itof-product.py", "function": "product", "labels": ["fig:itof-product"], "sha256": "8f871188a7af6ad3426ec053019c5bbf574453d13ff62221bbb330a2ddfc24c8", "alt": "A rectangle in the corner of two axes, with the width x sub k and the height y sub k, labelled x sub k y sub k. A strip on its right side, of width delta x, is labelled y sub k delta x. A strip on its top, of height delta y, is labelled x sub k delta y. A small square sits in the upper right corner, labelled delta x delta y just outside it. The axes are marked x sub k, x sub k plus 1, y sub k and y sub k plus 1."}</metadata>
+<metadata id="m3-figure">{"name": "p6-itof-product", "source": "figs/P6/p6-itof-product.py", "function": "product", "labels": ["fig:itof-product"], "sha256": "7b12f8c61327c331e76376bd0fa025cd630bb72adaabc3af0615bac90ec1392e", "alt": "A rectangle in the corner of two axes, with the width x sub k and the height y sub k, labelled x sub k y sub k. A strip on its right side, of width delta x, is labelled y sub k delta x. A strip on its top, of height delta y, is labelled x sub k delta y. A small rectangle sits in the upper right corner, labelled delta x delta y just outside it. The axes are marked x sub k, x sub k plus 1, y sub k and y sub k plus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

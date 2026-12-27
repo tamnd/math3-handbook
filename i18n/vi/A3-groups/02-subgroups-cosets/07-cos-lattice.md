@@ -1,7 +1,7 @@
 ---
 title: Dàn các nhóm con
 source: content/A3-groups/02-subgroups-cosets/07-cos-lattice.md
-source_hash: "db5de8fa"
+source_hash: "c167b3e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các nhóm con của một nhóm được sắp thứ tự theo quan hệ bao h�
 
 ::: definition def:cos-subgroup-lattice (Dàn các nhóm con)
 **Dàn các nhóm con** của một nhóm $G$ là tập mọi nhóm con của $G$, được sắp thứ tự bộ phận theo quan hệ bao hàm. Hình vẽ của nó là biểu đồ Hasse của thứ tự này (@def:hasse-diagram): một nút cho mỗi nhóm con, và một đoạn thẳng đi lên từ $H$ tới $K$ khi $H < K$ và không có nhóm con nào nằm thực sự giữa chúng.
+:::
+
+::: lean def:cos-subgroup-lattice
 :::
 
 Hai nhóm con $H$ và $K$ có một cận dưới chung lớn nhất trong thứ tự này, đó là giao $H \cap K$ (@prop:cos-intersection), và một cận trên chung nhỏ nhất, đó là nhóm con $\langle H \cup K \rangle$ sinh bởi cả hai. Một thứ tự bộ phận trong đó hai phần tử bất kỳ đều có các cận như vậy được gọi là một dàn, điều này giải thích cái tên. Ta vẽ các nhóm con cùng cấp trên cùng một tầng, nên biểu đồ cũng cho thấy định lý Lagrange: mỗi tầng là một ước của $|G|$.

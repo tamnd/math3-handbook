@@ -23,9 +23,9 @@ def nodes(t):
 ALL = nodes(ROOT)
 assert len(ALL) == 25 and sum(1 for k, _ in ALL if k == 1) == 8 and sum(1 for k, _ in ALL if k == 2) == 5
 
-ALT = ("Two panels. Left: the call tree of fib(6), with 25 nodes labelled by the argument, 6 at the root, then 5 "
-       "and 4, and so on down to the leaves 1 and 0; the five nodes labelled 2 are in the accent colour. Right: "
-       "seven nodes labelled 6 down to 0 in a column, with an arc from each node k to k minus 1 and to k minus 2.")
+ALT = ("Two panels. Left: the call tree of fib(6), with 25 nodes labelled by the argument, 6 at the root, then 5 and "
+       "4, and so on down to the leaves 1 and 0; the five nodes labelled 2 are in the accent colour. Right: seven "
+       "nodes labelled 6 down to 0 in a column, with arcs from each of the nodes 6 to 2 to the two nodes below it.")
 
 LEAVES = []
 

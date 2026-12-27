@@ -14,6 +14,9 @@ $$ |f(x)| \le \varepsilon\, |g(x)| \quad \text{for all } x \in D \text{ with } 0
 We say that $f$ is **big O** of $g$ as $x \to a$, and write $f(x) = O(g(x))$, when there are $C > 0$ and $\delta > 0$ with $|f(x)| \le C |g(x)|$ for all $x \in D$ with $0 < |x - a| < \delta$.
 :::
 
+::: lean def:little-o-at-point
+:::
+
 If $g(x) \ne 0$ for $x \ne a$ near $a$, then $f(x) = o(g(x))$ means that $f(x)/g(x) \to 0$ as $x \to a$, and $f(x) = O(g(x))$ means that $f/g$ is bounded near $a$. The function $o(g(x))$ is not one fixed function. The sign $=$ here is a short way to say "is of the kind". We write $f(x) = h(x) + o(g(x))$ when $f(x) - h(x) = o(g(x))$. In this notation, $f$ is differentiable at $a$ if and only if $f(x) = f(a) + f'(a)(x - a) + o(x - a)$, by @prop:linear-approximation.
 
 ::: proposition prop:tay-o-rules (Rules for little o)
@@ -50,6 +53,9 @@ $$ |R_n(x)| \le \varepsilon |\xi - a|^{n-1} |x - a| \le \varepsilon |x - a|^n . 
 So $R_n(x) = o\big((x - a)^n\big)$.
 :::
 
+::: lean thm:taylor-peano
+:::
+
 The Peano form gives no bound for a given $x$. It only says how fast $R_n(x)$ tends to 0 as $x \to a$. In return it needs less: for $n = 2$ the function $f'$ need only be differentiable at $a$.
 
 A polynomial that approximates $f$ to the order $o\big((x - a)^n\big)$ is the Taylor polynomial. This lets us find Taylor polynomials without derivatives.
@@ -62,6 +68,9 @@ Let $p$ and $q$ be polynomials of degree at most $n$ with $p(x) - q(x) = o\big((
 Write $p(x) - q(x) = \sum_{k=0}^{n} c_k (x - a)^k$, and assume that some $c_k \ne 0$. Let $m$ be the smallest $k$ with $c_k \ne 0$. Then
 $$ \frac{p(x) - q(x)}{(x - a)^m} = c_m + c_{m+1}(x - a) + \dots + c_n (x - a)^{n-m} \to c_m \ne 0 $$
 as $x \to a$. But the left side is $(x - a)^{n-m} \big(p(x) - q(x)\big)/(x - a)^n$, which tends to 0. This is a contradiction, so $p = q$. For the second statement, $p - T_n = (f - T_n) - (f - p) = o\big((x - a)^n\big)$ by @thm:taylor-peano and @prop:tay-o-rules.
+:::
+
+::: lean prop:taylor-uniqueness
 :::
 
 ::: example ex:tay-uniqueness (Taylor polynomials without derivatives)

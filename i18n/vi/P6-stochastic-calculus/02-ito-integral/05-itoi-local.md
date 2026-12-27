@@ -1,7 +1,7 @@
 ---
 title: Các martingale địa phương và semimartingale
 source: content/P6-stochastic-calculus/02-ito-integral/05-itoi-local.md
-source_hash: "93bca203"
+source_hash: "ca32d0ab"
 translator: agent
 reviewed_by: ""
 ---

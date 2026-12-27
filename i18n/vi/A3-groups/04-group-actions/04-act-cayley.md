@@ -1,7 +1,7 @@
 ---
 title: Định lý Cayley
 source: content/A3-groups/04-group-actions/04-act-cayley.md
-source_hash: "4cb715e4"
+source_hash: "ee3871fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Mọi nhóm $G$ đều đẳng cấu với một nhóm con của nhóm đối x�
 
 ::: proof
 Cho $G$ tác động lên chính nó bằng phép nhân bên trái. Theo @prop:act-action-hom, điều này cho một đồng cấu $\lambda : G \to S_G$ với $\lambda(g)(x) = gx$. Hạt nhân của nó là tập các $g$ với $gx = x$ với mọi $x$; lấy $x = e$ cho $g = e$. Vậy $\lambda$ là đơn ánh (@prop:hom-injective-kernel), và $G$ đẳng cấu với ảnh của nó, một nhóm con của $S_G$. Nếu $|G| = n$, hãy đánh số các phần tử của $G$ từ 1 tới $n$; điều này đồng nhất $S_G$ với $S_n$.
+:::
+
+::: lean thm:act-cayley
 :::
 
 ::: example ex:act-cayley-examples (Các nhóm như các nhóm hoán vị)
@@ -44,10 +47,16 @@ một nhóm con chuẩn tắc của $G$ nằm trong $H$, và $[G : K]$ chia hế
 Hạt nhân của một tác động là giao của các nhóm con ổn định, và nhóm con ổn định của $aH$ là $aHa^{-1}$. Lấy $a = e$ cho thấy $K \subseteq H$. Hạt nhân của một đồng cấu là chuẩn tắc (@prop:hom-kernel-normal). Theo định lý đẳng cấu thứ nhất, $G/K$ đẳng cấu với một nhóm con của $S_n$, nên $[G : K]$ chia hết $|S_n| = n!$ theo định lý Lagrange.
 :::
 
+::: lean prop:act-coset-action
+:::
+
 Với $n = 2$, điều này cho $[G : K] \leq 2 = [G : H]$, nên $K = H$ và $H$ chuẩn tắc, như @prop:hom-index-two nói. Lập luận tương tự đúng với số nguyên tố nhỏ nhất chia hết cấp của nhóm.
 
 ::: corollary cor:act-smallest-prime-index (Chỉ số là số nguyên tố nhỏ nhất)
 Cho $G$ là một nhóm hữu hạn và $p$ là số nguyên tố nhỏ nhất chia hết $|G|$. Mọi nhóm con có chỉ số $p$ trong $G$ đều chuẩn tắc.
+:::
+
+::: lean cor:act-smallest-prime-index
 :::
 
 Chứng minh là @exr:act-smallest-prime-proof: hãy so sánh các số nguyên tố chia hết $[H : K]$ với các số nguyên tố chia hết $(p - 1)!$. Điều kiện về $p$ là cần thiết. Trong $S_4$, nhóm con $D_4$ gồm các phép đối xứng của một hình vuông có chỉ số 3, nhưng nó không chuẩn tắc. $S_4$ có ba nhóm con như vậy, mỗi nhóm con ứng với một cách ghép bốn đỉnh thành hai đường chéo. Ở đây số nguyên tố nhỏ nhất chia hết 24 là 2, không phải 3.

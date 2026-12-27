@@ -10,8 +10,14 @@ Each bracket is the $2 \times 2$ determinant that is left when row 1 and one col
 Let $A$ be an $n \times n$ matrix with $n \ge 2$. The **minor** $M_{ij}$ of $A$ is the determinant of the $(n - 1) \times (n - 1)$ matrix that is left when row $i$ and column $j$ of $A$ are deleted.
 :::
 
+::: lean def:minor
+:::
+
 ::: definition def:cofactor (Cofactor)
 The **cofactor** of the entry $(i, j)$ of $A$ is $C_{ij} = (-1)^{i + j} M_{ij}$.
+:::
+
+::: lean def:cofactor
 :::
 
 The sign $(-1)^{i + j}$ follows a checkerboard, with $+$ on the diagonal:
@@ -64,6 +70,9 @@ Expansion along the first row, applied again to each minor, is a complete method
 4. | let $M$ be $A$ without row 1 and column $j$
 5. | set $d = d + (-1)^{1 + j} a_{1j} \cdot \det M$, with $\det M$ by this method
 6. return $d$
+:::
+
+::: lean alg:det-cofactor
 :::
 
 The Go function skips the zero entries of the row, the one cheap gain that the method allows.

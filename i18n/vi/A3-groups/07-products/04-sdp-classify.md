@@ -1,7 +1,7 @@
 ---
 title: Những phép xoắn nào cho cùng một nhóm
 source: content/A3-groups/07-products/04-sdp-classify.md
-source_hash: "bfcc4f77"
+source_hash: "7180de00"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ F\big((n_1, h_1)(n_2, h_2)\big) = F(n_1 \varphi_{h_1}(n_2), h_1 h_2) = (\beta
 Trong $N \rtimes_\psi H$,
 $$ F(n_1, h_1) F(n_2, h_2) = (\beta(n_1) \, \psi_{\alpha(h_1)}(\beta(n_2)), \ \alpha(h_1) \alpha(h_2)) . $$
 Theo @eq:sdp-twist, $\psi_{\alpha(h_1)}(\beta(n_2)) = \beta(\varphi_{h_1}(n_2))$, nên hai kết quả bằng nhau.
+:::
+
+::: lean prop:sdp-isomorphic-twists
 :::
 
 Hai trường hợp được dùng nhiều nhất. Với $\beta$ là ánh xạ đồng nhất, $\psi = \varphi \circ \alpha^{-1}$: ta đổi tên các phần tử của $H$. Với $\alpha$ là ánh xạ đồng nhất, mỗi $\psi_h$ là liên hợp của $\varphi_h$ bởi $\beta$ trong $\operatorname{Aut}(N)$: ta đổi tên các phần tử của $N$.

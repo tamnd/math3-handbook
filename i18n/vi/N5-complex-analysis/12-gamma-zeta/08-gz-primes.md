@@ -1,7 +1,7 @@
 ---
 title: Không điểm và số nguyên tố
 source: content/N5-complex-analysis/12-gamma-zeta/08-gz-primes.md
-source_hash: "63d8bf4f"
+source_hash: "6b93f400"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Hadamard [@hadamard1896] và de la Vallée Poussin [@vallee1896] chứng minh đ
 
 ## Giả thuyết Riemann
 
-Riemann tính các không điểm đầu tiên trong dải và viết rằng nhiều khả năng tất cả chúng đều nằm trên đường tới hạn [@riemann1859]. Đây là **giả thuyết Riemann**: mọi không điểm của $\zeta$ trong dải tới hạn $0 < \operatorname{Re} s < 1$ có phần thực bằng $\frac12$. Chưa ai chứng minh hay bác bỏ được nó. Người ta biết rằng vô hạn không điểm nằm trên đường này, và các tính toán đã kiểm tra hơn $10^{12}$ không điểm đầu tiên nằm ở đó.
+Riemann tính các không điểm đầu tiên trong dải và viết rằng nhiều khả năng tất cả chúng đều nằm trên đường tới hạn [@riemann1859]. Đây là **giả thuyết Riemann**: mọi không điểm của $\zeta$ trong dải tới hạn $0 < \operatorname{Re} s < 1$ có phần thực bằng $\frac12$. Tính đến tháng 12 năm 2026, chưa có chứng minh hay phản chứng nào của nó đã được bình duyệt. Một bản thảo của OpenAI, đề ngày 11 tháng 12 năm 2026, tuyên bố giả thuyết này cho $\zeta$ và cho hàm zeta của mọi trường số [@openai2026da]. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó. Người ta biết rằng vô hạn không điểm nằm trên đường này, và các tính toán đã kiểm tra hơn $10^{12}$ không điểm đầu tiên nằm ở đó.
 
 Trên đường tới hạn, phương trình hàm cho một hàm thực. Đặt $s = \frac12 + it$ với $t$ thực. Theo @eq:gz-functional-equation, $\Lambda(\frac12 + it) = \Lambda(\frac12 - it) = \overline{\Lambda(\frac12 + it)}$, nên $\Lambda(\frac12 + it)$ thực. Chia cho môđun của thừa số gamma. Hàm Hardy
 $$ Z(t) = \frac{\pi^{1/4} \, \Lambda(\frac12 + it)}{|\Gamma(\frac14 + \frac{it}{2})|} = e^{i\vartheta(t)} \, \zeta\Big( \frac12 + it \Big) , \quad e^{i\vartheta(t)} = \frac{\pi^{-it/2} \, \Gamma(\frac14 + \frac{it}{2})}{|\Gamma(\frac14 + \frac{it}{2})|} , $$ {#eq:gz-hardy-z}

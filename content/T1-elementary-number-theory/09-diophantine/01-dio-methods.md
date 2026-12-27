@@ -6,6 +6,9 @@ title: Methods
 A **Diophantine equation** is an equation $f(x_1, \dots, x_n) = 0$, where $f$ is a polynomial with integer coefficients, together with the demand that the unknowns be integers. Sometimes the unknowns are asked to be rational numbers instead, and the text then says so.
 :::
 
+::: lean def:dio-diophantine
+:::
+
 The questions are always the same. Is there a solution? Are there finitely many or infinitely many? Can we list them all? A Diophantine equation over the integers can be hard even with two unknowns and degree 3, and in general no algorithm decides whether a solution exists. So we collect methods that work often.
 
 ## Linear equations

@@ -1,7 +1,7 @@
 ---
 title: Nhóm thay phiên
 source: content/A3-groups/06-symmetric-alternating/05-alt-alternating.md
-source_hash: "88f3a681"
+source_hash: "9fea4094"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Với $n \geq 3$, các 3-chu trình sinh ra $A_n$.
 Các 3-chu trình nằm trong $A_n$. Ngược lại, cho $\sigma \in A_n$. Theo @prop:alt-transpositions-generate và @prop:alt-sign-hom, $\sigma$ là một tích của một số chẵn chuyển vị. Gộp chúng thành từng cặp từ trái sang. Một cặp có hai thừa số bằng nhau là $e$, một cặp có đúng một điểm chung là một 3-chu trình, và một cặp chuyển vị rời nhau là một tích của hai 3-chu trình, theo hai quy tắc ở trên. Vậy $\sigma$ là một tích các 3-chu trình.
 :::
 
+::: lean prop:alt-three-cycles-generate
+:::
+
 @exr:alt-three-cycles-proof chỉ ra rằng ít 3-chu trình hơn cũng đủ: $n - 2$ chu trình $(1\ 2\ k)$ với $k = 3, \dots, n$ sinh ra $A_n$.
 
 ## Các lớp của nhóm thay phiên
@@ -42,6 +45,9 @@ Cho $n \geq 2$ và $\sigma \in A_n$, và cho $K$ là lớp của $\sigma$ trong 
 
 1. Nếu $C$ chứa một hoán vị lẻ, dấu ánh xạ $C$ lên $\{1, -1\}$ với hạt nhân $C \cap A_n$, nên $|C \cap A_n| = |C|/2$. Khi đó lớp của $\sigma$ trong $A_n$ có $(n!/2)/(|C|/2) = n!/|C| = |K|$ phần tử. Nó nằm trong $K$, nên nó chính là $K$.
 2. Nếu $C \subseteq A_n$, lớp của $\sigma$ trong $A_n$ có $(n!/2)/|C| = |K|/2$ phần tử. Đặt $t = (1\ 2)$. Mọi phần tử của $S_n$ có dạng $a$ hoặc $at$ với $a \in A_n$, nên mọi phần tử của $K$ có dạng $a\sigma a^{-1}$ hoặc $a(t\sigma t^{-1})a^{-1}$. Vậy $K$ là hợp của lớp của $\sigma$ và lớp của $t\sigma t^{-1}$ trong $A_n$. Cả hai đều có $|K|/2$ phần tử, vì phép liên hợp bởi $t$ là một tự đẳng cấu của $A_n$ biến lớp này thành lớp kia. Vì lớp của $\sigma$ không phải là toàn bộ $K$, hai lớp này khác nhau.
+:::
+
+::: lean prop:alt-class-split
 :::
 
 Tâm hóa tử dễ kiểm tra bằng kiểu chu trình. Nếu $\sigma$ có một chu trình độ dài chẵn, chu trình này giao hoán với $\sigma$ và là lẻ. Nếu $\sigma$ có hai chu trình cùng độ dài lẻ $k$, kể cả các điểm bất động, thì tích của $k$ chuyển vị đổi chỗ chúng từng điểm một giao hoán với $\sigma$, và nó là lẻ. Trong cả hai trường hợp lớp không tách đôi. Nếu các độ dài chu trình là lẻ và đôi một khác nhau, công thức của @prop:alt-class-size cho $|C_{S_n}(\sigma)| = \prod k$, tích của các độ dài. Các lũy thừa của các chu trình của $\sigma$ cho ngần ấy phần tử của tâm hóa tử, tất cả đều chẵn. Vậy lớp tách đôi khi và chỉ khi các độ dài chu trình của $\sigma$ là lẻ và đôi một khác nhau.

@@ -1,7 +1,7 @@
 ---
 title: Số nguyên tố trong cấp số cộng
 source: content/T1-elementary-number-theory/10-chebyshev-bertrand/07-cheb-progressions.md
-source_hash: "aedaa8ea"
+source_hash: "666439b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$
 \Phi_n(x) = \prod_{\zeta} (x - \zeta) ,
 $$
 trong đó $\zeta$ chạy qua các căn nguyên thủy bậc $n$ của đơn vị.
+:::
+
+::: lean def:cheb-cyclotomic
 :::
 
 Vậy $\Phi_1(x) = x - 1$, $\Phi_2(x) = x + 1$ và $\Phi_4(x) = x^2 + 1$. Với một số nguyên tố $p$, $\Phi_p(x) = 1 + x + \cdots + x^{p - 1}$, đa thức của @sec:rcp-gauss-sums. Mỗi căn bậc $n$ của đơn vị là một căn nguyên thủy bậc $d$ của đơn vị với đúng một ước $d$ của $n$, đó là cấp của nó. Nhóm $n$ nghiệm của $x^n - 1$ theo cấp của chúng cho
@@ -79,6 +82,9 @@ với một đa thức $g$ nào đó. Lấy đạo hàm: $n x^{n - 1} \equiv (x 
 Vậy $d = n$. Theo định lý Fermat nhỏ, $a^{q - 1} \equiv 1$, nên $n \mid q - 1$.
 :::
 
+::: lean prop:cheb-cyclotomic-divisors
+:::
+
 Chẳng hạn $\Phi_{12}(2) = 13$ và $\Phi_{12}(10) = 9901$, và cả hai đều là số nguyên tố và $\equiv 1 \pmod{12}$.
 
 ::: theorem thm:cheb-primes-one-mod-n (Các số nguyên tố đồng dư với 1)
@@ -89,6 +95,9 @@ Với mọi $n \geq 1$, có vô hạn số nguyên tố $p \equiv 1 \pmod n$.
 Cho $p_1, \dots, p_r$ là một danh sách hữu hạn bất kỳ các số nguyên tố $\equiv 1 \pmod n$, có thể rỗng. Ta tìm thêm một số nữa. Đặt $P = n p_1 \cdots p_r$. Với mọi số nguyên $k$, $\Phi_n(kP) \equiv \Phi_n(0) = \pm 1 \pmod P$. Vì $\Phi_n$ có hệ số cao nhất bằng 1 và bậc $\varphi(n) \geq 1$, nên $|\Phi_n(kP)| > 1$ với một $k$ nào đó. Cho $q$ là một ước nguyên tố của $\Phi_n(kP)$. Khi đó $q \nmid P$, nên $q \nmid n$ và $q$ không có trong danh sách. Theo @prop:cheb-cyclotomic-divisors, $q \equiv 1 \pmod n$.
 :::
 
+::: lean thm:cheb-primes-one-mod-n
+:::
+
 Với $n = 8 q_1 \cdots q_r$, điều này cung cấp các số nguyên tố mà @sec:qres-sums cần.
 
 ## Định lý Dirichlet
@@ -97,6 +106,9 @@ Với các lớp khác, các phương pháp sơ cấp chỉ cho các trường h
 
 ::: theorem thm:cheb-dirichlet (Định lý Dirichlet)
 Cho $n \geq 1$ và $a$ là các số nguyên với $\gcd(a, n) = 1$. Khi đó có vô hạn số nguyên tố $p \equiv a \pmod n$.
+:::
+
+::: lean thm:cheb-dirichlet
 :::
 
 Đây là **định lý Dirichlet** về số nguyên tố trong cấp số cộng, được chứng minh năm 1837 bằng các đặc trưng của nhóm $(\mathbb{Z}/n\mathbb{Z})^\times$ và chuỗi $\sum \chi(m) m^{-s}$ [@dirichlet1837]. Ta không chứng minh nó ở đây. T3 chứng minh nó. Năm 1896, de la Vallée Poussin chứng minh khẳng định mạnh hơn rằng $\varphi(n)$ lớp chia đều các số nguyên tố: số các số nguyên tố $p \leq x$ với $p \equiv a \pmod n$, chia cho $\pi(x)$, dần tới $1/\varphi(n)$ [@vallee1896]. @fig:cheb-progressions cho thấy bốn lớp modulo 10 dưới 1000.

@@ -20,10 +20,16 @@ $$ G = G_0 \supseteq G_1 \supseteq \dots \supseteq G_n = \{e\} $$
 with $[G, G_i] \subseteq G_{i+1}$ for each $i$.
 :::
 
+::: lean def:solv-central-series
+:::
+
 The condition says that $G_i/G_{i+1}$ lies in the center of $G/G_{i+1}$. Indeed, for $x \in G$ and $y \in G_i$ the cosets $xG_{i+1}$ and $yG_{i+1}$ commute exactly when $[x, y] \in G_{i+1}$. In particular each factor $G_i/G_{i+1}$ is abelian.
 
 ::: definition def:solv-nilpotent (Nilpotent group)
 A group $G$ is **nilpotent** when it has a central series.
+:::
+
+::: lean def:solv-nilpotent
 :::
 
 An abelian group $G$ is nilpotent, with the central series $G \supseteq \{e\}$. The chain above shows that $Q_8$ is nilpotent. The same works for $D_4$: its center and its commutator subgroup are both $\{e, r^2\}$, and $D_4 \supseteq \{e, r^2\} \supseteq \{e\}$ is a central series.
@@ -36,6 +42,9 @@ Every nilpotent group is solvable.
 A central series consists of normal subgroups of $G$, so each $G_{i+1}$ is normal in $G_i$, and it is a subnormal series. Its factors are abelian, as we saw above.
 :::
 
+::: lean prop:solv-nilpotent-solvable
+:::
+
 The converse fails. The center of $S_3$ is $\{e\}$, so no layer of a central series of $S_3$ can start at $\{e\}$: the last nontrivial term $G_{n-1}$ would satisfy $[G, G_{n-1}] = \{e\}$, and so it would lie in the center. Hence $S_3$ is solvable and not nilpotent.
 
 ## The lower and the upper central series
@@ -46,12 +55,18 @@ As for solvable groups, two series do the searching for you. One goes down from 
 Let $G$ be a group. Put $\gamma_1(G) = G$ and $\gamma_{i+1}(G) = [G, \gamma_i(G)]$. The chain $\gamma_1(G) \supseteq \gamma_2(G) \supseteq \dots$ is the **lower central series** of $G$.
 :::
 
+::: lean def:solv-lower-central
+:::
+
 We write $\gamma_i$ for $\gamma_i(G)$. So $\gamma_2 = G'$. Each $\gamma_i$ is normal in $G$, with the proof of @lem:solv-derived-normal: an automorphism maps $[x, y]$ with $y \in \gamma_i$ to $[\varphi(x), \varphi(y)]$ with $\varphi(y) \in \gamma_i$. The chain goes down, since for $x \in G$ and $y \in \gamma_i$ the commutator $[x, y] = (xyx^{-1})y^{-1}$ lies in $\gamma_i$.
 
 ::: definition def:solv-upper-central (Upper central series)
 Let $G$ be a group. Put $Z_0 = \{e\}$, and let
 $$ Z_{i+1} = \{ x \in G : [x, y] \in Z_i \text{ for all } y \in G \}. $$
 The chain $Z_0 \subseteq Z_1 \subseteq Z_2 \subseteq \dots$ is the **upper central series** of $G$.
+:::
+
+::: lean def:solv-upper-central
 :::
 
 So $Z_1 = Z(G)$, the center. In general $Z_{i+1}/Z_i$ is the center of $G/Z_i$, since $xZ_i$ commutes with every $yZ_i$ exactly when $[x, y] \in Z_i$ for all $y$. By the correspondence theorem (@thm:hom-correspondence), $Z_{i+1}$ is a normal subgroup of $G$. The lower series is the fastest way down, and the upper series is the fastest way up.
@@ -68,10 +83,16 @@ Next, $G_n = \{e\} = Z_0$. Suppose that $G_{n-i} \subseteq Z_i$, and let $x \in 
 Let $\gamma_{c+1} = \{e\}$. The chain $\gamma_1 \supseteq \dots \supseteq \gamma_{c+1}$ is a central series with $n = c$, since $[G, \gamma_i] = \gamma_{i+1}$. The second inclusion with $i = c$ gives $G = \gamma_1 \subseteq Z_c$. Conversely, let $Z_c = G$. The chain $G = Z_c \supseteq Z_{c-1} \supseteq \dots \supseteq Z_0 = \{e\}$ is a central series, since $[G, Z_{i+1}] \subseteq Z_i$ by the definition of $Z_{i+1}$. The first inclusion with $i = c$ gives $\gamma_{c+1} \subseteq Z_0 = \{e\}$.
 :::
 
+::: lean prop:solv-lower-upper
+:::
+
 So a group is nilpotent exactly when its lower central series reaches $\{e\}$, and exactly when its upper central series reaches $G$. Both take the same number of steps.
 
 ::: definition def:solv-class (Nilpotency class)
 The **nilpotency class** of a nilpotent group $G$ is the smallest $c \geq 0$ with $\gamma_{c+1} = \{e\}$, or equally with $Z_c = G$.
+:::
+
+::: lean def:solv-class
 :::
 
 The trivial group has class 0, and a nontrivial abelian group has class 1. The groups $Q_8$ and $D_4$ have class 2. The two series can have the same length and still differ term by term. @fig:solv-upper-lower compares them for two groups of order 16. In $D_8$, the symmetries of the regular octagon, they use the same subgroups. In $\mathbb{Z}/2 \times D_4$ the center $Z_1 = \mathbb{Z}/2 \times \{e, r^2\}$ has order 4, while $\gamma_2 = \{0\} \times \{e, r^2\}$ has order 2.
@@ -114,6 +135,9 @@ Every finite $p$-group is nilpotent.
 
 ::: proof
 Let $G$ be a group of order $p^n$. Suppose that $Z_i \neq G$. Then $G/Z_i$ is a $p$-group with more than one element, so its center $Z_{i+1}/Z_i$ is not trivial (@prop:act-p-group-center), and $Z_{i+1} \supsetneq Z_i$. The upper central series grows strictly until it reaches $G$, and $G$ is finite, so $Z_c = G$ for some $c$.
+:::
+
+::: lean prop:solv-p-group-nilpotent
 :::
 
 The proof also bounds the class. Let $|G| = p^n$ with $n \geq 2$, and let $G$ have class $c \geq 2$. The quotient $G/Z_{c-1}$ is the quotient of $G/Z_{c-2}$ by its center. If it were cyclic, then $G/Z_{c-2}$ would be abelian (@exr:hom-center-cyclic-quotient), and $Z_{c-1}$ would be all of $G$. So $G/Z_{c-1}$ has order at least $p^2$, and each of the $c - 1$ steps below it has index at least $p$. Hence $c \leq n - 1$.

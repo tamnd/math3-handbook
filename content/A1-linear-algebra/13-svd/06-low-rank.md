@@ -35,6 +35,9 @@ Let $X_{i-1}$ and $Y_{j-1}$ be the partial sums of the SVDs of $X$ and $Y$ with 
 $$ \sigma_{i+j-1}(X + Y) \le \lVert (X + Y) - (X_{i-1} + Y_{j-1}) \rVert \le \lVert X - X_{i-1} \rVert + \lVert Y - Y_{j-1} \rVert = \sigma_i(X) + \sigma_j(Y) . $$
 :::
 
+::: lean lem:weyl-singular
+:::
+
 For the running example and $k = 1$, the error matrix is the second piece $\begin{bmatrix} 1.5 & -1.5 \\ -0.5 & 0.5 \end{bmatrix}$ of @sec:reading-the-svd. It has rank one, so both of its norms are $\sigma_2 = \sqrt5$. No matrix of rank one comes closer to $A$ than $\sqrt5$ in either norm.
 
 The relative errors $\sigma_{k+1}/\sigma_1$ and $\lVert A - A_k \rVert_F/\lVert A \rVert_F$ tell how much of $A$ the approximation misses. @fig:eckart-young-error plots them for the $128 \times 128$ picture of the next section. The error falls fast at first and slowly later. Both curves reach zero at $k = 66$, the rank of the picture.

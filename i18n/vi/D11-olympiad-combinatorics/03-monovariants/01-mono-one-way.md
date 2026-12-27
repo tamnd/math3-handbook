@@ -1,7 +1,7 @@
 ---
 title: "Một đại lượng chỉ đi theo một chiều"
 source: content/D11-olympiad-combinatorics/03-monovariants/01-mono-one-way.md
-source_hash: "046a7637"
+source_hash: "e6022556"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Tổng $T$ không phải là một bất biến, vì mọi nước đi đều th
 
 ::: definition def:mono-monovariant (Đơn biến)
 Cho $f$ là một hàm từ các trạng thái của một quá trình vào các số thực. Khi đó $f$ là một **đơn biến** nếu mọi nước đi thay đổi $f$ theo cùng một chiều: hoặc $f(t) \le f(s)$ với mọi nước đi từ một trạng thái $s$ tới một trạng thái $t$, hoặc $f(t) \ge f(s)$ với mọi nước đi. Nó là ngặt nếu bất đẳng thức là ngặt với mọi nước đi.
+:::
+
+::: lean def:mono-monovariant
 :::
 
 Theo ngôn ngữ của @def:ivt-state-graph, một đơn biến ngặt giảm, hoặc tăng, dọc theo mọi cạnh của [[state-graph|đồ thị trạng thái]]. Nếu nó giảm, hãy thay $f$ bằng $-f$ để nó tăng, nên việc ta chọn chiều nào không quan trọng. Ta nói rằng $f$ giảm khi $f(t) \le f(s)$ với mọi nước đi, và giảm ngặt khi $f(t) < f(s)$.

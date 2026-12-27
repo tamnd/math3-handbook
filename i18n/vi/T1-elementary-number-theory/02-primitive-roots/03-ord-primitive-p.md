@@ -1,7 +1,7 @@
 ---
 title: Căn nguyên thủy modulo một số nguyên tố
 source: content/T1-elementary-number-theory/02-primitive-roots/03-ord-primitive-p.md
-source_hash: "3fb6f3e0"
+source_hash: "bd402ced"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một phần tử khả nghịch mà các lũy thừa của nó cho mọi phần
 Cho $n \geq 2$. Một số nguyên $g$ với $\gcd(g, n) = 1$ là một **căn nguyên thủy** modulo $n$ nếu $\operatorname{ord}_n(g) = \varphi(n)$.
 :::
 
+::: lean def:ord-primitive-root
+:::
+
 Nếu $g$ là một căn nguyên thủy modulo $n$, thì $\varphi(n)$ lũy thừa $1, g, \dots, g^{\varphi(n)-1}$ là các phần tử khả nghịch khác nhau theo @prop:ord-divides. Chỉ có $\varphi(n)$ phần tử khả nghịch, nên mọi phần tử khả nghịch là một lũy thừa của $g$. Modulo 11, 2 là một căn nguyên thủy, còn 3 thì không.
 
 ::: theorem thm:ord-primitive-p (Căn nguyên thủy modulo một số nguyên tố)
@@ -20,6 +23,9 @@ Mọi số nguyên tố $p$ đều có một căn nguyên thủy. Có đúng $\v
 
 ::: proof
 Lấy $d = p - 1$ trong @prop:ord-count-of-order-d: có $\varphi(p - 1) \geq 1$ phần tử khả nghịch cấp $p - 1$. Mỗi phần tử khả nghịch là một lũy thừa $g^k$ với $0 \leq k < p - 1$, và theo @prop:ord-order-of-power nó có cấp $p - 1$ khi và chỉ khi $\gcd(k, p - 1) = 1$.
+:::
+
+::: lean thm:ord-primitive-p
 :::
 
 Modulo 11 có $\varphi(10) = 4$ căn nguyên thủy: $2$, $2^3 = 8$, $2^7 \equiv 7$ và $2^9 \equiv 6$. Modulo 13 có $\varphi(12) = 4$ căn: 2, 6, 7 và 11. Chứng minh không cho ta biết cách tìm một căn. Nó đếm chúng, và phép đếm cho thấy chúng phổ biến. Chúng chiếm tỉ lệ $\varphi(p - 1)/(p - 1)$ của mọi phần tử khả nghịch, tỉ lệ này ít nhất là một phần tư khi $p - 1$ chỉ có các thừa số nguyên tố 2 và 3.

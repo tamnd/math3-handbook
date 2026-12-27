@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-ckts-barrington.py in Vietnamese.
+alt:
+  d14-ckts-barrington: "Hai sơ đồ đặt cạnh nhau. Mỗi sơ đồ có năm hàng cho các trạng thái từ 1 đến 5, với 1 ở trên cùng, và năm cột chấm, một cột trước bước đầu tiên và một cột sau mỗi bước trong bốn bước. Các đường cho thấy đường đi của năm quân cờ, và đường đi của quân cờ 1 được vẽ đậm và tô màu. Trong sơ đồ bên trái, với x = y = 1, các bước là alpha, beta, alpha nghịch đảo và beta nghịch đảo. Quân cờ 1 đi qua 1, 2, 1, 5, 3. Các quân cờ 2, 3, 4, 5 kết thúc ở 5, 2, 1, 4. Trong sơ đồ bên phải, với x = 1 và y = 0, các bước là alpha, e, alpha nghịch đảo và e. Quân cờ 1 đi qua 1, 2, 2, 1, 1, và mỗi quân cờ kết thúc ở chỗ bắt đầu. Các số của trạng thái nằm ở bên trái và bên phải."

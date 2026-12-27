@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: các đường cong eliptic"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/10-dzet-link-t4.md
-source_hash: "3e85b27c"
+source_hash: "c1558d1d"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,4 +25,4 @@ Birch và Swinnerton-Dyer đã so sánh các phép đếm modulo $p$ với hạn
 
 Ở phía đường cong có thêm hai nhân tử nữa, độ dài của một chu kỳ và một số nguyên cho mỗi số nguyên tố trong một tập hữu hạn.
 
-Với trường số, mỗi dòng là một định lý. Với đường cong, ngay cả tính hữu hạn ở dòng thứ năm cũng còn mở trong trường hợp tổng quát.
+Với trường số, mỗi dòng là một định lý. Với đường cong, tính đến tháng 12 năm 2026, ngay cả tính hữu hạn ở dòng thứ năm cũng chưa có chứng minh nào đã được bình duyệt trong trường hợp tổng quát. Một bản thảo của OpenAI, đề ngày 19 tháng 12 năm 2026, tuyên bố điều đó cho mọi đường cong eliptic trên một trường số [@openai2026dd]. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó.

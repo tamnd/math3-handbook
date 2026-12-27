@@ -1,0 +1,13 @@
+key: grotschellovaszschrijver1981
+type: article
+authors: [Martin Grötschel, László Lovász, Alexander Schrijver]
+last_names: [Grötschel, Lovász, Schrijver]
+title: The ellipsoid method and its consequences in combinatorial optimization
+journal: Combinatorica
+volume: 1
+number: 2
+year: 1981
+pages: 169-197
+doi: 10.1007/BF02579273
+open: false
+note: Uses the ellipsoid method to show that a class of optimization problems over convex sets and the separation problems for the same sets are solvable in polynomial time together.

@@ -1,7 +1,7 @@
 ---
 title: Các quy tắc tính đạo hàm
 source: content/N1-calculus/07-derivative/04-der-rules.md
-source_hash: "bb23ab9a"
+source_hash: "39e82218"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Quy nạp theo $n$. Với $n = 1$, $(x)' = 1 = 1 \cdot x^0$ theo @ex:der-from-de
 $$ (x^{n + 1})' = 1 \cdot x^n + x \cdot n x^{n - 1} = (n + 1) x^n . $$
 :::
 
+::: lean prop:power-rule
+:::
+
 Cùng với quy tắc tổng, mỗi đa thức khả vi trên $\mathbb{R}$, và đạo hàm của nó lại là một đa thức: với $p(x) = \sum_{k=0}^{n} c_k x^k$, ta có $p'(x) = \sum_{k=1}^{n} k c_k x^{k - 1}$. Cùng với quy tắc thương, mỗi hàm hữu tỉ $p/q$ khả vi tại mọi điểm mà $q \ne 0$. @exr:der-integer-powers mở rộng quy tắc lũy thừa cho mọi số nguyên $n$.
 
 ::: example ex:der-rules (Áp dụng các quy tắc)
@@ -74,6 +77,9 @@ $$ f(g(a + h)) - f(g(a)) = f'(b) \, k(h) + k(h) \, \varepsilon(k(h)) = \big( f'(
 Với $h \ne 0$, ta chia cho $h$:
 $$ \frac{f(g(a + h)) - f(g(a))}{h} = \big( f'(b) + \varepsilon(k(h)) \big) \, \frac{g(a + h) - g(a)}{h} . $$
 Khi $h \to 0$, tỉ sai phân cuối cùng dần tới $g'(a)$. Hàm $h \mapsto k(h)$ liên tục tại 0 với $k(0) = 0$, và $\varepsilon$ liên tục tại 0, nên theo @thm:composition-continuous, $\varepsilon(k(h)) \to \varepsilon(0) = 0$. Các quy tắc tính giới hạn cho giới hạn $f'(b) \, g'(a)$.
+:::
+
+::: lean thm:chain-rule
 :::
 
 Theo ký hiệu của Leibniz, với $y = f(u)$ và $u = g(x)$, quy tắc dây chuyền có dạng

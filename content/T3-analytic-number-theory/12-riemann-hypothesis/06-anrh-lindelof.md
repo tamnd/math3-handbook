@@ -40,7 +40,7 @@ If the Riemann hypothesis is true, then $\mu_\zeta(\sigma) = \max(0, \frac12 - \
 By @lem:anrh-log-zeta we have $\zeta(\sigma + it) = O_{\varepsilon,\sigma}(t^\varepsilon)$ for each $\sigma > \frac12$. So $\mu_\zeta(\sigma) = 0$ for $\sigma > \frac12$, and $\mu_\zeta(\frac12) = 0$ by the continuity. The formula in @prop:anrh-growth-exponent gives the values for $\sigma < \frac12$.
 :::
 
-Nobody knows whether the converse is true. The best exponent that is proved is $\frac{13}{84} = 0.1547\ldots$ [@bourgain2017]. Three facts show where the hypothesis stands.
+No refereed proof of the converse is known as of December 2026. The best exponent that is proved is $\frac{13}{84} = 0.1547\ldots$ [@bourgain2017]. Three facts show where the hypothesis stands.
 
 - *Zeros.* Backlund showed that the Lindelöf hypothesis is equivalent to this statement: for each $\delta > 0$ the number of zeros with $\beta_\rho \ge \frac12 + \delta$ and $T < \gamma_\rho \le T + 1$ is $o(\log T)$ as $T \to \infty$ [@backlund1919]. The Riemann hypothesis says that this number is 0, and the trivial bound is $O(\log T)$.
 - *Mean values.* It is also equivalent to $\int_1^T |\zeta(\frac12 + it)|^{2k} \, dt = O_{k,\varepsilon}(T^{1 + \varepsilon})$ for all $k \ge 1$ [@titchmarsh1986, Chapter 13]. For $k = 1$ this is @thm:anls-zeta-mean-square.

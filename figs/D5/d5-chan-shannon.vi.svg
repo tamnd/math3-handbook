@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.28pt" height="178.47pt" viewBox="0 0 377.28 178.47">
 <!-- figure d5-chan-shannon from figs/D5/d5-chan-shannon.py, function shannon; fig:chan-shannon -->
-<metadata id="m3-figure">{"name": "d5-chan-shannon", "source": "figs/D5/d5-chan-shannon.py", "function": "shannon", "labels": ["fig:chan-shannon"], "sha256": "f442b97856f49340aec8ffbceccc2eb81b9f8f23a106373983f2be8a228be97e", "alt": "A plot of the failure probability, on a logarithmic scale from 10^-7 to 1, against the rate R from 0 to 1. Open circles for the repetition codes of length 1, 3, 5 and 7 lie at the left: the lower the rate, the smaller the failure, down to about 3 in 10^7 at rate 1/7. Dots for the Hamming codes of length 3 to 127 rise from the lower left to the upper right, from 0.0003 at rate 1/3 to 0.36 at rate 0.94. A dashed vertical line at R = 0.919 marks the capacity."}</metadata>
+<metadata id="m3-figure">{"name": "d5-chan-shannon", "source": "figs/D5/d5-chan-shannon.py", "function": "shannon", "labels": ["fig:chan-shannon"], "sha256": "532271b9bb93733c6da6f3d3d4a0688808a03b341bff9c66a11a058e20c7ed08", "alt": "A plot of the failure probability, on a logarithmic scale from 10^-7 to 1, against the rate R from 0 to 1. Open circles mark the repetition codes of length 7, 5, 3 and 1 at the rates 1/7, 1/5, 1/3 and 1: the lower the rate, the smaller the failure, from 0.01 at rate 1 down to about 3 in 10^7 at rate 1/7. Dots for the Hamming codes of length 3 to 127 rise from the lower left to the upper right, from 0.0003 at rate 1/3 to 0.36 at rate 0.94. A dashed vertical line at R = 0.919 marks the capacity."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

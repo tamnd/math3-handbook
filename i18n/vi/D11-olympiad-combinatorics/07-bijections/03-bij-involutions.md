@@ -1,7 +1,7 @@
 ---
 title: "Phép đối hợp"
 source: content/D11-olympiad-combinatorics/07-bijections/03-bij-involutions.md
-source_hash: "fa62a4b5"
+source_hash: "d5122b6e"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ \sum_{x \in X} \varepsilon(x) = \sum_{x \in X, \ \varphi(x) = x} \varepsilon(
 
 ::: proof
 Cho $x$ là một phần tử với $\varphi(x) \ne x$, và đặt $y = \varphi(x)$. Khi đó $\varphi(y) = x \ne y$, nên $y$ cũng không phải là điểm bất động, và $\varphi$ ánh xạ tập $\{x, y\}$ vào chính nó. Vậy các phần tử không phải điểm bất động chia thành các cặp rời nhau $\{x, \varphi(x)\}$ gồm hai phần tử khác nhau. Hai phần tử của một cặp trái dấu, nên mỗi cặp góp 0 vào tổng. Chỉ còn lại các điểm bất động.
+:::
+
+::: lean lem:bij-involution
 :::
 
 Trong thực hành, phép đối hợp thay đổi một đặc điểm nhỏ của một đối tượng, và dấu ghi lại tính chẵn lẻ của một kích thước. Công việc là chọn đặc điểm sao cho phép thay đổi luôn làm được, trừ trên một tập nhỏ các đối tượng mà ta đếm được.

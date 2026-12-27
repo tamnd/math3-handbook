@@ -26,8 +26,14 @@ The element $b^{-1}nb$ lies in $N$ by normality, so $a'b' \in abN$ and $a'b'N = 
 2. The axioms come from those of $G$: $(aN)\big((bN)(cN)\big) = a(bc)N = (ab)cN = \big((aN)(bN)\big)(cN)$, $(eN)(aN) = aN = (aN)(eN)$, and $(aN)(a^{-1}N) = eN = (a^{-1}N)(aN)$. The order is the number of cosets, and Lagrange's theorem (@thm:cos-lagrange) gives $|G|/|N|$.
 :::
 
+::: lean prop:hom-quotient-group
+:::
+
 ::: definition def:hom-quotient-group (Quotient group)
 Let $N$ be a normal subgroup of $G$. The group $G/N$ of @prop:hom-quotient-group is the **quotient group** of $G$ by $N$, read "$G$ modulo $N$". The map $\pi : G \to G/N$, $\pi(a) = aN$, is the quotient map.
+:::
+
+::: lean def:hom-quotient-group
 :::
 
 The quotient map is a homomorphism, since $\pi(ab) = abN = (aN)(bN)$. It is onto, and its kernel is the set of $a$ with $aN = N$, which is $N$. With @prop:hom-kernel-normal this gives a second description of normal subgroups: they are exactly the kernels of homomorphisms.

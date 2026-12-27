@@ -1,7 +1,7 @@
 ---
 title: Cơ sở
 source: content/A1-linear-algebra/05-dimension/03-bases.md
-source_hash: "012b836c"
+source_hash: "c7d1894c"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Thứ tự các vectơ không ảnh hưởng tới định nghĩa, nhưng ta v�
 
 ::: definition def:standard-basis (Cơ sở chính tắc)
 Danh sách $\mathbf{e}_1, \dots, \mathbf{e}_n$, trong đó $\mathbf{e}_i$ có thành phần bằng 1 ở vị trí $i$ và bằng 0 ở các vị trí khác, là **cơ sở chính tắc** của $\mathbb{R}^n$.
+:::
+
+::: lean def:standard-basis
 :::
 
 Các vectơ $\mathbf{e}_i$ là các cột của ma trận đơn vị $I_n$. Tổ hợp $x_1\mathbf{e}_1 + \dots + x_n\mathbf{e}_n$ là vectơ $(x_1, \dots, x_n)$, nên nó bằng $\mathbf{0}$ chỉ khi mọi $x_i$ bằng 0, và mỗi vectơ của $\mathbb{R}^n$ là một tổ hợp như vậy. Vậy danh sách này là một cơ sở. Điều tương tự đúng với $\mathbb{F}^n$, trên một trường $\mathbb{F}$ bất kỳ.
@@ -39,12 +42,18 @@ Danh sách $\mathbf{v}_1, \dots, \mathbf{v}_n$ là một cơ sở của $V$ khi 
 Giả sử danh sách là một cơ sở. Mỗi $\mathbf{x}$ là một tổ hợp, vì danh sách sinh ra $V$. Nếu $\mathbf{x} = \sum c_i\mathbf{v}_i = \sum d_i\mathbf{v}_i$, thì trừ hai vế ta được $\sum (c_i - d_i)\mathbf{v}_i = \mathbf{0}$, và tính độc lập cho $c_i = d_i$ với mọi $i$. Ngược lại, nếu mỗi $\mathbf{x}$ là một tổ hợp theo đúng một cách, thì danh sách sinh ra $V$. Với $\mathbf{x} = \mathbf{0}$, cách duy nhất đó là tổ hợp tầm thường, nên danh sách độc lập.
 :::
 
+::: lean prop:unique-combination
+:::
+
 ## Không gian có cơ sở hữu hạn
 
 Không phải không gian vectơ nào cũng có một hệ sinh hữu hạn. Không gian $\mathcal{P}$ của mọi đa thức không có hệ sinh hữu hạn nào: phần ba của @ex:exchange-uses đã chỉ ra rằng không có $n$ đa thức nào sinh ra $\mathcal{P}$. Các không gian có một hệ sinh hữu hạn được đặt tên riêng.
 
 ::: definition def:finite-dimensional (Không gian hữu hạn chiều)
 Không gian vectơ $V$ là **hữu hạn chiều** khi có một danh sách hữu hạn các vectơ sinh ra $V$. Trái lại, $V$ là vô hạn chiều.
+:::
+
+::: lean def:finite-dimensional
 :::
 
 Các không gian $\mathbb{R}^n$, $\mathcal{P}_n$ và $\mathbb{R}^{m \times n}$ hữu hạn chiều. Các không gian $\mathcal{P}$ và $\mathcal{F}(\mathbb{R})$ vô hạn chiều. Với $\mathcal{F}(\mathbb{R})$, giả sử có $n$ hàm sinh ra nó. Khi đó $n + 1$ đơn thức $1, x, \dots, x^n$ là các hàm độc lập nằm trong bao tuyến tính của chúng, và điều này mâu thuẫn với bổ đề trao đổi. Cuốn sách này hầu như luôn làm việc trong các không gian hữu hạn chiều. Định lý sau cho mỗi không gian như vậy một cơ sở, theo hai cách.
@@ -60,6 +69,9 @@ Cho $V$ là một không gian vectơ hữu hạn chiều.
 Với phần 1, cho $\mathbf{w}_1, \dots, \mathbf{w}_n$ sinh ra $V$. Duyệt danh sách theo thứ tự. Giữ $\mathbf{w}_j$ khi nó không thuộc bao tuyến tính của các vectơ đã giữ trước nó, và bỏ nó khi nó thuộc. Ở mỗi bước, các vectơ đã giữ độc lập, theo @prop:add-vector. Một vectơ bị bỏ là tổ hợp của các vectơ đã giữ, nên theo @eq:span-extra các vectơ đã giữ sinh ra cùng không gian với mọi vectơ đã duyệt tới lúc đó. Cuối cùng, các vectơ đã giữ độc lập và sinh ra $V$.
 
 Với phần 2, cho $\mathbf{u}_1, \dots, \mathbf{u}_m$ độc lập, và cho $\mathbf{w}_1, \dots, \mathbf{w}_n$ sinh ra $V$. Danh sách $\mathbf{u}_1, \dots, \mathbf{u}_m, \mathbf{w}_1, \dots, \mathbf{w}_n$ sinh ra $V$. Áp dụng cách làm của phần 1 cho danh sách này. Theo @prop:independence-criterion, không $\mathbf{u}_j$ nào thuộc bao tuyến tính của $\mathbf{u}_1, \dots, \mathbf{u}_{j-1}$, nên mọi $\mathbf{u}_j$ đều được giữ. Kết quả là một cơ sở bắt đầu bằng $\mathbf{u}_1, \dots, \mathbf{u}_m$.
+:::
+
+::: lean thm:basis-exists
 :::
 
 Bổ đề trao đổi chặn độ dài các danh sách độc lập: khi $n$ vectơ sinh ra $V$, mỗi danh sách độc lập trong $V$ có không quá $n$ vectơ. Suy ra mỗi không gian con của một không gian hữu hạn chiều cũng hữu hạn chiều. Để thấy điều này, ta bổ sung một danh sách độc lập trong không gian con $W$ bằng một vectơ của $W$ nằm ngoài bao tuyến tính của nó, chừng nào còn có vectơ như vậy. Theo @prop:add-vector, danh sách vẫn độc lập, và theo bổ đề trao đổi, quá trình dừng sau không quá $n$ bước, với một danh sách sinh ra $W$.

@@ -1,0 +1,10 @@
+# The labels of figs/C9/c9-symc-chacha.py in Vietnamese.
+'const': 'hằng'
+'key': 'khóa'
+'block': 'khối'
+'nonce': 'số 1 lần'
+'(a)~start': '(a)~lúc bắt đầu'
+'(b)~column round': '(b)~vòng cột'
+'(c)~diagonal round': '(c)~vòng chéo'
+alt:
+  c9-symc-chacha: "Ba hình vuông, mỗi hình gồm bốn nhân bốn từ. Trong hình thứ nhất, hàng trên cùng ghi “hằng”, hai hàng tiếp theo ghi “khóa”, và hàng cuối ghi “khối”, “số 1 lần”, “số 1 lần”, “số 1 lần” (số dùng một lần). Trong hình thứ hai, các từ từ 0 đến 15 được tô màu theo cột. Trong hình thứ ba, các từ được tô màu theo đường chéo, nên các từ 0, 5, 10 và 15 có cùng màu đậm nhất."

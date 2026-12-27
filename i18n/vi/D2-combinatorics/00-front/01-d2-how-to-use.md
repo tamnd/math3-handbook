@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/D2-combinatorics/00-front/01-d2-how-to-use.md
-source_hash: "b5651ceb"
+source_hash: "45bda331"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Mỗi chương có cùng các phần.
 
 Một số mục mang dấu của một cuốn sách khác, như “Liên kết: N1”. Các mục Liên kết này dùng giải tích của N1 Giải tích hay xác suất của P1 Xác suất, những thứ mà cuốn sách này không cần. Chúng cho thấy một kết quả đi tới đâu khi các chuỗi là hàm của một biến phức hay biến thực. Chương 11 có ba mục như vậy, về bán kính hội tụ, điểm yên ngựa và các điểm kỳ dị, và Chương 12 có một mục về cây ngẫu nhiên. Bạn có thể bỏ qua một mục Liên kết, và không mục nào không mang dấu này phụ thuộc vào nó.
 
-Cuốn sách này không có khung chứa mã Lean. Nhiều định lý của sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh, trong thư viện Lean của bộ sách. F1, Chương 12 dạy cách đọc Lean.
+Sau nhiều phát biểu của cuốn sách này có một khung mang tên “Trong Lean”. Khung này cho biết tên của phát biểu trong Lean và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua nó. Nhiều định lý của sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh, trong thư viện Lean của bộ sách. F1, Chương 12 dạy cách đọc Lean.
 
 ## Cách đọc
 

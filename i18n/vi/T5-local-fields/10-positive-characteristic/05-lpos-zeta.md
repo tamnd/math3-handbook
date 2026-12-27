@@ -1,7 +1,7 @@
 ---
 title: "Một hàm zeta có dạng phân thức"
 source: content/T5-local-fields/10-positive-characteristic/05-lpos-zeta.md
-source_hash: "7033c083"
+source_hash: "19f3bfc6"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Việc cả bốn nghiệm nằm trên một đường tròn không phải là n
 
 *Phát biểu, không chứng minh ở đây* [@weil1948b]. *Cho $g$ là một đa thức không có nhân tử bình phương, có bậc $n \geq 1$. Mỗi nghiệm $u$ của $L(u, g)$ với $u \neq \pm1$ đều có $\lvert u \rvert = q^{-1/2}$.*
 
-Với $u = q^{-s}$, điều này nói rằng $\operatorname{Re}s = \frac12$. Vậy ở cột bên phải, giả thuyết Riemann là một định lý. Trong @fig:lpos-zeta có các nghiệm ứng với nhiều $g$. Chứng minh của Weil dùng hình học của đường cong $y^2 = g(x)$. Với các đa thức bậc $3$, @exr:lpos-weil-cubic rút ra bán kính chính xác từ một ước lượng yếu hơn. Cuốn [@rosen2002] có một chứng minh không cần đến hình học của các mặt.
+Với $u = q^{-s}$, điều này nói rằng $\operatorname{Re}s = \frac12$. Vậy ở cột bên phải, giả thuyết Riemann là một định lý. Với cột bên trái, một bản thảo của OpenAI, đề ngày 11 tháng 12 năm 2026, tuyên bố một chứng minh [@openai2026da]. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó. Trong @fig:lpos-zeta có các nghiệm ứng với nhiều $g$. Chứng minh của Weil dùng hình học của đường cong $y^2 = g(x)$. Với các đa thức bậc $3$, @exr:lpos-weil-cubic rút ra bán kính chính xác từ một ước lượng yếu hơn. Cuốn [@rosen2002] có một chứng minh không cần đến hình học của các mặt.
 
 ::: figure fig:lpos-zeta {fig=t5-lpos-zeta width=0.95}
 Các nghiệm của $L(u, g)$ với mọi đa thức monic $g$ không có nhân tử bình phương trên $\mathbb{F}_3$, có bậc $3$ (bên trái) và bậc $5$ (bên phải). Có lần lượt $18$ và $162$ đa thức, và nhiều đa thức có cùng một hàm L. Mọi nghiệm đều nằm trên đường tròn bán kính $3^{-1/2}$. Đường tròn nét chấm có bán kính $1$.

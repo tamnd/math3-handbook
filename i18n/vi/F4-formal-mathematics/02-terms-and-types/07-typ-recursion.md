@@ -1,7 +1,7 @@
 ---
 title: Đệ quy và quy nạp
 source: content/F4-formal-mathematics/02-terms-and-types/07-typ-recursion.md
-source_hash: "57527801"
+source_hash: "a3e41b5d"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,6 +66,9 @@ theorem F4.nat_rec_unique {α : Type} (z : α) (s : ℕ → α → α)
   | zero => exact h0
   | succ k ih => exact (hs k).trans (congrArg (s k) ih)
 ```
+:::
+
+::: lean thm:typ-nat-rec
 :::
 
 Hàm giai thừa là `Nat.rec 1 (fun n r => (n + 1) * r)`. Lean dựng định nghĩa của `F4.fact` từ hai trường hợp, bằng hàm đệ quy nguyên thủy, qua vài bước trung gian. Một định nghĩa bằng hàm đệ quy nguyên thủy thì ngắn để phát biểu nhưng khó đọc; các phương trình thì dễ đọc. Vì vậy bạn viết các trường hợp, còn Lean viết hàm đệ quy nguyên thủy.

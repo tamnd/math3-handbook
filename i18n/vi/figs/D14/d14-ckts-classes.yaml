@@ -1,0 +1,14 @@
+# The labels of figs/D14/d14-ckts-classes.py in Vietnamese.
+'this book does not decide which are strict': 'cuốn sách này không khẳng định bao hàm nào là thực sự'
+'$\mathrm{AC}^0$': '$\mathrm{AC}^0$'
+'$\mathrm{NC}^1$': '$\mathrm{NC}^1$'
+'$\mathrm{L}$': '$\mathrm{L}$'
+'$\mathrm{NL}$': '$\mathrm{NL}$'
+'$\mathrm{AC}^1$': '$\mathrm{AC}^1$'
+'$\mathrm{NC}^2$': '$\mathrm{NC}^2$'
+'$\mathrm{NC}$': '$\mathrm{NC}$'
+'$\mathrm{P}$': '$\mathrm{P}$'
+'$\mathrm{BPP}$': '$\mathrm{BPP}$'
+'$\mathrm{P/poly}$': '$\mathrm{P/poly}$'
+alt:
+  d14-ckts-classes: "Một hàng gồm mười hộp từ trái sang phải, được nối bằng các đường thẳng: AC 0, NC 1, L, NL, AC 1, NC 2, NC, P, BPP và P/poly. Mỗi lớp nằm trong lớp tiếp theo. Các dấu khác được tô màu nằm phía trên đường nối đầu tiên, giữa AC 0 và NC 1, và phía trên đường nối cuối cùng, giữa BPP và P/poly. Một dấu ngoặc bên dưới các hộp từ NC 1 đến BPP có dòng chữ cuốn sách này không khẳng định bao hàm nào là thực sự. Hộp đầu tiên và hộp cuối cùng được tô màu."

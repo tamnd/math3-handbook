@@ -1,7 +1,7 @@
 ---
 title: Hệ phương trình chuẩn
 source: content/A1-linear-algebra/11-least-squares/02-normal-equations.md
-source_hash: "4862cc6c"
+source_hash: "cc8aead1"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Theo @prop:lsq-projection, $\hat{\mathbf{x}}$ là nghiệm bình phương tối 
 
 ::: definition def:normal-equations (Hệ phương trình chuẩn)
 Với ma trận $A$ cỡ $m \times n$ và vectơ $\mathbf{b}$ của $\mathbb{R}^m$, hệ $n \times n$ gồm các phương trình $A^{\mathsf T}A\mathbf{x} = A^{\mathsf T}\mathbf{b}$ được gọi là **hệ phương trình chuẩn** của $A\mathbf{x} = \mathbf{b}$.
+:::
+
+::: lean def:normal-equations
 :::
 
 Tên tiếng Anh “normal equations” nói rằng phần dư “normal”, tức là trực giao, với không gian cột. Các phương trình này đã xuất hiện trong @eq:orth-normal-equations như các phương trình cho các hệ số của một hình chiếu. Để có chúng từ $A\mathbf{x} = \mathbf{b}$, nhân bên trái cả hai vế với $A^{\mathsf T}$. Hệ mới là hệ vuông, và @thm:least-squares-unique dưới đây chứng minh rằng nó luôn có nghiệm, kể cả khi $A\mathbf{x} = \mathbf{b}$ không có nghiệm nào.
@@ -58,6 +61,9 @@ $$ 0 = \mathbf{x}^{\mathsf T}A^{\mathsf T}A\mathbf{x} = (A\mathbf{x})^{\mathsf T
 nên $A\mathbf{x} = \mathbf{0}$. Do đó $N(A^{\mathsf T}A) = N(A)$, như trong @prop:orth-gram-invertible. Cả hai ma trận đều có $n$ cột, nên theo @thm:rank-nullity, hạng của chúng đều bằng $n$ trừ đi cùng một số khuyết. Ma trận vuông $A^{\mathsf T}A$ khả nghịch khi và chỉ khi không gian null của nó là $\{\mathbf{0}\}$, tức là khi $N(A) = \{\mathbf{0}\}$, và theo @prop:independence-test, điều này nói rằng các cột của $A$ độc lập tuyến tính.
 :::
 
+::: lean thm:ata-invertible
+:::
+
 ::: theorem thm:least-squares-unique (Tập các nghiệm bình phương tối thiểu)
 Cho $A$ là ma trận cỡ $m \times n$ và $\mathbf{b}$ là một vectơ của $\mathbb{R}^m$. Hệ phương trình chuẩn luôn có nghiệm. Nếu $\hat{\mathbf{x}}$ là một nghiệm thì tập mọi nghiệm bình phương tối thiểu là $\hat{\mathbf{x}} + N(A)$. Nếu các cột của $A$ độc lập tuyến tính thì nghiệm bình phương tối thiểu là duy nhất:
 $$ \hat{\mathbf{x}} = (A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf{b}, \qquad A\hat{\mathbf{x}} = A(A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf{b} = \mathbf{p} . $$
@@ -65,6 +71,9 @@ $$ \hat{\mathbf{x}} = (A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf{b}, \qquad A\hat
 
 ::: proof
 Theo @prop:lsq-projection, nghiệm bình phương tối thiểu tồn tại, và theo @thm:normal-equations, nó là nghiệm của hệ phương trình chuẩn. Giờ cho $\hat{\mathbf{x}}$ là một nghiệm. Một vectơ $\mathbf{x}$ là một nghiệm khác khi và chỉ khi $A^{\mathsf T}A(\mathbf{x} - \hat{\mathbf{x}}) = \mathbf{0}$, tức là khi $\mathbf{x} - \hat{\mathbf{x}}$ nằm trong $N(A^{\mathsf T}A) = N(A)$ theo @thm:ata-invertible. Nếu các cột độc lập tuyến tính thì $N(A) = \{\mathbf{0}\}$ và $A^{\mathsf T}A$ khả nghịch, từ đó có công thức. Đẳng thức cuối cùng là @eq:orth-projection-matrix.
+:::
+
+::: lean thm:least-squares-unique
 :::
 
 Ma trận $P = A(A^{\mathsf T}A)^{-1}A^{\mathsf T}$ là ma trận chiếu của @prop:orth-projection-matrix. Định lý nói rằng giá trị khớp bình phương tối thiểu $A\hat{\mathbf{x}}$ là $P\mathbf{b}$, và phần dư là $(I - P)\mathbf{b}$.
@@ -95,6 +104,9 @@ Cho $A$ là ma trận cỡ $m \times n$ có các cột độc lập tuyến tín
 Viết $A = QR$ như trong @thm:qr. Các cột của $Q$ trực chuẩn, nên $Q^{\mathsf T}Q = I$ và
 $$ A^{\mathsf T}A = R^{\mathsf T}Q^{\mathsf T}QR = R^{\mathsf T}R . $$
 Theo @thm:det-product và @prop:det-transpose, $\det(A^{\mathsf T}A) = (\det R)^2$. Ma trận $R$ là ma trận tam giác trên, nên $\det R = r_{11} \cdots r_{nn} > 0$. Khi $m = n$, $\det(A^{\mathsf T}A) = \det(A^{\mathsf T})\det A = (\det A)^2$.
+:::
+
+::: lean prop:lsq-gram-determinant
 :::
 
 Với hai vectơ, định thức bằng $\lVert \mathbf{a}_1 \rVert^2 \lVert \mathbf{a}_2 \rVert^2 - (\mathbf{a}_1 \cdot \mathbf{a}_2)^2 = \lVert \mathbf{a}_1 \rVert^2 \lVert \mathbf{a}_2 \rVert^2 \sin^2\theta$, bình phương của đáy $\lVert \mathbf{a}_1 \rVert$ nhân chiều cao $\lVert \mathbf{a}_2 \rVert \sin\theta$.

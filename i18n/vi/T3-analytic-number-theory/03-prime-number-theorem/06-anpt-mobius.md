@@ -1,7 +1,7 @@
 ---
 title: "Hàm Möbius"
 source: content/T3-analytic-number-theory/03-prime-number-theorem/06-anpt-mobius.md
-source_hash: "2e7a6178"
+source_hash: "03ef048e"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Bảng có sáu giá trị của $M(x)$, còn @fig:anpt-mobius có mọi giá tr
 Hàm Mertens $M(x)$ với $x \le 10^6$, và các đường cong $\sqrt x$ và $-\sqrt x$ (nét đứt). Trong phạm vi này, $\lvert M(x) \rvert < \sqrt x$ với mọi $x > 1$.
 :::
 
-Hình vẽ cho thấy nhiều hơn hẳn $M(x) = o(x)$. Ta có thể kết luận gì? Một cận $M(x) = O_\varepsilon(x^{1/2 + \varepsilon})$ với mọi $\varepsilon > 0$ sẽ chứng tỏ rằng tích phân $\frac{1}{\zeta(s)} = s \int_1^\infty M(x)\, x^{-s - 1}\, dx$ hội tụ với $\sigma > \frac12$. Khi đó $\zeta(s)$ sẽ không có không điểm nào ở đó. Đây là giả thuyết Riemann, và chưa ai có chứng minh. Chương 12 trở lại với $M(x)$, và cho thấy một bảng tới $10^6$ là bằng chứng yếu.
+Hình vẽ cho thấy nhiều hơn hẳn $M(x) = o(x)$. Ta có thể kết luận gì? Một cận $M(x) = O_\varepsilon(x^{1/2 + \varepsilon})$ với mọi $\varepsilon > 0$ sẽ chứng tỏ rằng tích phân $\frac{1}{\zeta(s)} = s \int_1^\infty M(x)\, x^{-s - 1}\, dx$ hội tụ với $\sigma > \frac12$. Khi đó $\zeta(s)$ sẽ không có không điểm nào ở đó. Đây là giả thuyết Riemann, và tính đến tháng 12 năm 2026 nó chưa có chứng minh nào đã được bình duyệt. Một bản thảo của OpenAI, đề ngày 11 tháng 12 năm 2026, tuyên bố một chứng minh [@openai2026da]. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó. Chương 12 trở lại với $M(x)$, và cho thấy một bảng tới $10^6$ là bằng chứng yếu.
 
 ::: check chk:anpt-mobius
 1. Tính $M(10)$ và $\sum_{n \le 10} \frac{\mu(n)}{n}$ bằng tay.

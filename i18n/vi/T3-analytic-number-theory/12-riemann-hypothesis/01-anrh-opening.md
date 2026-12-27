@@ -1,12 +1,12 @@
 ---
 title: "Giả thuyết và những bằng chứng"
 source: content/T3-analytic-number-theory/12-riemann-hypothesis/01-anrh-opening.md
-source_hash: "65b839f6"
+source_hash: "bf15b60d"
 translator: agent
 reviewed_by: ""
 ---
 
-Các không điểm đầu tiên trong dải tới hạn có độ cao 14.1347, 21.0220 và 25.0109, và cả ba đều có phần thực $\frac12$. [[riemann-hypothesis|Giả thuyết Riemann]] nói rằng mọi không điểm không tầm thường $\rho = \beta_\rho + i\gamma_\rho$ của $\zeta(s)$ đều có $\beta_\rho = \frac12$. [[generalized-riemann-hypothesis|Giả thuyết Riemann tổng quát]] nói điều tương tự về các hàm $L(s, \chi)$ của mọi đặc trưng $\chi$ (@def:anzr-grh). Cả hai đều chưa được chứng minh hay bác bỏ.
+Các không điểm đầu tiên trong dải tới hạn có độ cao 14.1347, 21.0220 và 25.0109, và cả ba đều có phần thực $\frac12$. [[riemann-hypothesis|Giả thuyết Riemann]] nói rằng mọi không điểm không tầm thường $\rho = \beta_\rho + i\gamma_\rho$ của $\zeta(s)$ đều có $\beta_\rho = \frac12$. [[generalized-riemann-hypothesis|Giả thuyết Riemann tổng quát]] nói điều tương tự về các hàm $L(s, \chi)$ của mọi đặc trưng $\chi$ (@def:anzr-grh). Tính đến tháng 12 năm 2026, cả hai đều chưa có chứng minh hay phản chứng nào đã được bình duyệt. Một bản thảo của OpenAI, đề ngày 11 tháng 12 năm 2026, tuyên bố cả hai giả thuyết, cùng với khẳng định tương tự cho hàm zeta của mọi trường số [@openai2026da]. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó.
 
 ## Bốn điểm hay hai điểm
 

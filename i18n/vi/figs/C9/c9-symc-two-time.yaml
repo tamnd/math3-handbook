@@ -1,0 +1,6 @@
+# The labels of figs/C9/c9-symc-two-time.py in Vietnamese.
+'(a)~first ciphertext': '(a)~bản mã thứ nhất'
+'(b)~second ciphertext': '(b)~bản mã thứ hai'
+'(c)~their xor': '(c)~xor của hai bản mã'
+alt:
+  c9-symc-two-time: "Ba lưới điểm ảnh. Trong hai lưới đầu, các điểm ảnh tối và trắng trông như nhiễu ngẫu nhiên. Trong lưới thứ ba, hình một ngôi nhà và hình một chiếc chìa khóa được tô màu và nằm chồng lên nhau, và các điểm ảnh mà cả hai hình đều tô màu đã trở thành trắng."

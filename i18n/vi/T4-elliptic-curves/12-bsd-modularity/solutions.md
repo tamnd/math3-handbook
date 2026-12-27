@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T4-elliptic-curves/12-bsd-modularity/solutions.md
-source_hash: "8daeb530"
+source_hash: "0c1c0f33"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:bsdm-known
-1. @thm:bsdm-gross-zagier-kolyvagin. Số gốc là $-1$ và $L'(E, 1) = 0.306 \ne 0$, với cận sai số của @prop:bsdm-37-check, nên $r_{\mathrm{an}} = 1$. 2. Hạng giải tích của nó chẵn và khác 0, nên ít nhất là 2. Định lý không nói gì về nó. 3. Dạng mạnh giả thiết rằng Ш$(E)$ hữu hạn, điều chưa được biết với bất kỳ đường cong nào có $r_{\mathrm{an}} \ge 2$. Vậy chưa biết $m$ có tồn tại hay không, và công thức chỉ dự đoán nó.
+1. @thm:bsdm-gross-zagier-kolyvagin. Số gốc là $-1$ và $L'(E, 1) = 0.306 \ne 0$, với cận sai số của @prop:bsdm-37-check, nên $r_{\mathrm{an}} = 1$. 2. Hạng giải tích của nó chẵn và khác 0, nên ít nhất là 2. Định lý không nói gì về nó. 3. Dạng mạnh giả thiết rằng Ш$(E)$ hữu hạn, điều chưa có chứng minh nào đã được bình duyệt với bất kỳ đường cong nào có $r_{\mathrm{an}} \ge 2$. Vậy sự tồn tại của $m$ chưa được chứng minh ở đây, và công thức chỉ dự đoán nó.
 :::
 
 ## Bài tập

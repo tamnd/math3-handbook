@@ -17,8 +17,14 @@ Let $A$ be an $n \times n$ matrix. A vector $\mathbf{v}$ in $\mathbb{R}^n$ is an
 $$ A\mathbf{v} = \lambda \mathbf{v} . $$ {#eq:eig-equation}
 :::
 
+::: lean def:eigenvector
+:::
+
 ::: definition def:eigenvalue (Eigenvalue)
 Let $A$ be an $n \times n$ matrix. A number $\lambda$ is an **eigenvalue** of $A$ if there is a vector $\mathbf{v} \neq \mathbf{0}$ with $A\mathbf{v} = \lambda\mathbf{v}$. Each such $\mathbf{v}$ is an eigenvector of $A$ for the eigenvalue $\lambda$, and the pair $\lambda$, $\mathbf{v}$ is an [eigenpair]{.idx}.
+:::
+
+::: lean def:eigenvalue
 :::
 
 The word "eigen" is German for "own": an eigenvector is a vector that keeps its own line, and its eigenvalue is the factor of the stretch along that line. A negative eigenvalue turns the vector round on its line, and the eigenvalue 0 sends it to $\mathbf{0}$. For the matrix $A$ above, $5$ and $2$ are eigenvalues, with the eigenvectors $(1, 1)$ and $(1, -2)$.
@@ -64,6 +70,9 @@ A square matrix $A$ has the eigenvalue 0 exactly when $A$ is not invertible.
 
 ::: proof
 The number 0 is an eigenvalue exactly when $A\mathbf{v} = 0\mathbf{v} = \mathbf{0}$ has a solution $\mathbf{v} \neq \mathbf{0}$. By @thm:invertible-elementary this happens exactly when $A$ is not invertible.
+:::
+
+::: lean prop:eig-zero-singular
 :::
 
 So "0 is not an eigenvalue of $A$" joins the list of statements that say that $A$ is invertible.

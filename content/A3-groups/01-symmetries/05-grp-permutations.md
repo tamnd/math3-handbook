@@ -10,6 +10,9 @@ Each symmetry of the square moves the four corners among the four places, so it 
 Let $X$ be a set. The **symmetric group** $S_X$ is the set of all [[bijective|bijections]] $X \to X$, with composition as the operation. Its elements are the [permutations]{.idx} of $X$. For $X = \{1, 2, \dots, n\}$ we write $S_n$.
 :::
 
+::: lean def:grp-symmetric-group
+:::
+
 This is a group. The composite of two bijections is a bijection (@cor:fun-comp-bijective), and composition is associative (@prop:fun-comp-assoc). The [[identity-function|identity map]] of $X$ is the identity of the group. Each bijection has an [[inverse-function|inverse function]], which is a bijection (@thm:bijective-iff-inverse). As for symmetries, the product $\sigma\tau$ is $\sigma \circ \tau$: first $\tau$, then $\sigma$.
 
 ::: proposition prop:grp-symmetric-order (The order of $S_n$)
@@ -18,6 +21,9 @@ The group $S_n$ has $n!$ elements.
 
 ::: proof
 A permutation $\sigma$ of $\{1, \dots, n\}$ is fixed by the list $\sigma(1), \sigma(2), \dots, \sigma(n)$ of distinct numbers. There are $n$ choices for $\sigma(1)$, then $n - 1$ for $\sigma(2)$, since it must differ from $\sigma(1)$, and so on down to $1$ choice for $\sigma(n)$. So there are $n(n - 1) \cdots 1 = n!$ permutations.
+:::
+
+::: lean prop:grp-symmetric-order
 :::
 
 The orders grow fast: $|S_3| = 6$, $|S_4| = 24$, $|S_5| = 120$, and $|S_{10}| = 3\,628\,800$.

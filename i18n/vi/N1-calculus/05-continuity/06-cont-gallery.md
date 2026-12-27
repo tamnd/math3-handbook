@@ -1,7 +1,7 @@
 ---
 title: Một bộ sưu tập các hàm
 source: content/N1-calculus/05-continuity/06-cont-gallery.md
-source_hash: "cf020d27"
+source_hash: "ca6719c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Với mọi số thực $a$, $\lim_{x \to a} T(x) = 0$. Do đó $T$ liên tục 
 Hàm có chu kỳ 1, vì $p/q$ và $p/q + 1 = (p + q)/q$ có cùng mẫu số khi viết dưới dạng tối giản. Vậy chỉ cần xét $a$ với $0 < a < 1$; các điểm khác chỉ cần thay đổi nhỏ. Cho $\varepsilon > 0$, và chọn một số nguyên $m$ với $1/m < \varepsilon$. Các phân số trong $[0, 1]$ có mẫu số $q \le m$ chỉ có hữu hạn, nhiều nhất là $2 + 3 + \dots + (m + 1)$. Vậy trong các phân số đó mà khác $a$, có một phân số gần $a$ nhất, ở khoảng cách $\delta > 0$. Khi đó mỗi $x \ne a$ với $|x - a| < \delta$ hoặc là số vô tỉ, với $T(x) = 0$, hoặc là một phân số có mẫu số $q > m$, với $T(x) = 1/q < 1/m < \varepsilon$. Vậy $|T(x) - 0| < \varepsilon$, và giới hạn bằng 0.
 
 Nếu $a$ vô tỉ thì $T(a) = 0$ bằng giới hạn, và $T$ liên tục tại $a$. Nếu $a = p/q$ hữu tỉ thì $T(a) = 1/q > 0$ khác giới hạn, và $T$ có một gián đoạn bỏ được tại $a$.
+:::
+
+::: lean prop:cont-thomae
 :::
 
 Hàm Thomae liên tục tại các số vô tỉ và chỉ tại đó. Điều ngược lại là không thể: không có hàm nào liên tục tại các số hữu tỉ và gián đoạn tại các số vô tỉ. Đây là nội dung của @exr:cont-thomae-volterra, ở mức 4.

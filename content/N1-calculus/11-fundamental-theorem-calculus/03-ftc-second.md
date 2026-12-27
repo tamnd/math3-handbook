@@ -8,6 +8,9 @@ The first form produces a function with a given derivative. Such functions have 
 Let $f$ be a function on an interval $I$. A function $G$ on $I$ is an **antiderivative** of $f$ on $I$ when $G$ is differentiable on $I$ and $G'(x) = f(x)$ for all $x \in I$. If $I$ contains an end point, the derivative there is one-sided, as in @def:differentiable-on.
 :::
 
+::: lean def:antiderivative
+:::
+
 For example, $x^3/3$ and $x^3/3 + 7$ are antiderivatives of $x^2$ on $\mathbb{R}$, by the power rule (@prop:power-rule). The first form gives antiderivatives of each continuous function.
 
 ::: corollary cor:ftc-antiderivative-exists (Continuous functions have antiderivatives)
@@ -39,6 +42,9 @@ $$ D(y) - D(x) = D'(c) (y - x) = 0 . $$
 So $D$ takes the same value $C$ at all points of $I$. This is @prop:zero-derivative-constant for the function $D$.
 :::
 
+::: lean prop:antiderivatives-differ-by-constant
+:::
+
 ::: pitfall pit:ftc-not-an-interval
 The proposition needs an interval. The function $D(x) = 0$ for $x < 0$ and $D(x) = 1$ for $x > 0$ has the derivative 0 at each point of its domain $\mathbb{R} \setminus \{0\}$, but it is not constant. So on a domain with a gap, two antiderivatives can differ by one constant on one side of the gap and by another constant on the other side. For $1/x^2$ on $\mathbb{R} \setminus \{0\}$, each function equal to $-1/x + C_1$ for $x < 0$ and to $-1/x + C_2$ for $x > 0$ is an antiderivative.
 :::
@@ -58,6 +64,9 @@ $$ G(x_k) - G(x_{k-1}) = G'(c_k) \, \Delta x_k . $$
 The value $G'(c_k)$ lies between the infimum $m_k$ and the supremum $M_k$ of $G'$ on the piece. We multiply by $\Delta x_k > 0$ and add over $k$. The middle sum telescopes:
 $$ L(G', P) \le \sum_{k=1}^{n} \big( G(x_k) - G(x_{k-1}) \big) = G(b) - G(a) \le U(G', P) . $$
 So the number $G(b) - G(a)$ lies between the lower sum and the upper sum of $G'$ for each partition $P$. Since $G'$ is integrable, its integral is the only number with this property (@def:riemann-integral). So $\int_a^b G' = G(b) - G(a)$.
+:::
+
+::: lean thm:ftc-second
 :::
 
 The proof uses no limit of sums. For each partition, the mean value theorem picks one tag in each piece so that the Riemann sum (@def:riemann-sum) is exactly $G(b) - G(a)$. The difference $G(b) - G(a)$ is a sum of small changes, and each small change is a slope times a width.

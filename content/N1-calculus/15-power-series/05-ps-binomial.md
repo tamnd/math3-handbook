@@ -12,6 +12,9 @@ $$ \binom{\alpha}{n} = \frac{\alpha(\alpha - 1) \cdots (\alpha - n + 1)}{n!} , \
 The **binomial series** with the exponent $\alpha$ is the power series $\sum_{n=0}^\infty \binom{\alpha}{n} x^n$.
 :::
 
+::: lean def:ps-binomial-series
+:::
+
 For $\alpha = \frac12$ the coefficients are $1, \frac12, -\frac18, \frac{1}{16}, -\frac{5}{128}, \frac{7}{256}, \dots$, and for $\alpha = -\frac12$ they are $\binom{-1/2}{n} = (-1)^n \binom{2n}{n}/4^n$, that is $1, -\frac12, \frac38, -\frac{5}{16}, \dots$. For a natural number $\alpha = m$ the factor $m - m$ makes all coefficients with $n > m$ zero, and the series is the polynomial of the binomial theorem.
 
 ::: lemma lem:ps-binomial-radius (The radius of the binomial series)
@@ -46,6 +49,9 @@ $$ u'(x) = B(x)^{q-1} (1 + x)^{-p-1} \bigl( q (1 + x) B'(x) - p B(x) \bigr) = B(
 since $q\alpha = p$. By @prop:zero-derivative-constant, $u$ is constant on $(-1, 1)$, and $u(0) = B(0)^q = 1$. So $B(x)^q = (1 + x)^p$.
 
 Step 3: $B(x) > 0$. Since $(1 + x)^p > 0$, Step 2 gives $B(x) \ne 0$ on $(-1, 1)$. The function $B$ is continuous by @thm:ps-uniform, and $B(0) = 1 > 0$. If $B(x) < 0$ at some $x$, @thm:intermediate-value would give a zero of $B$ between 0 and $x$. So $B(x) > 0$, and $B(x)$ is the positive $q$-th root of $(1 + x)^p$.
+:::
+
+::: lean thm:binomial-series
 :::
 
 The theorem holds for every real $\alpha$, with $(1 + x)^\alpha$ the real power of Chapter 16, and the same proof works there with $u(x) = B(x)(1 + x)^{-\alpha}$. @fig:ps-binomial draws the partial sums for $\alpha = \frac12$.
