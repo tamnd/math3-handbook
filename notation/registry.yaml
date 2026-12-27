@@ -2672,6 +2672,8 @@ symbols:
         meaning: the Stirling number of the second kind, the number of partitions of an n-set into k blocks, as S(n, k)
       - meaning: the successor x \cup \{x\} of a set x, as S(x)
         scope: F3
+      - scope: F8/08-omitting-types
+        meaning: the Stirling number of the second kind, as S(n, k)
       - scope: A5
         meaning: the Sylvester matrix of two polynomials f and g, as S(f, g)
       - meaning: the sine integral \int_0^T \frac{\sin x}{x} \, dx
@@ -9550,6 +9552,9 @@ symbols:
     meaning: the most ones that a machine with n states leaves on halting
     concept: busy-beaver-function
     volume: F5
+    local:
+      - scope: F8/08-omitting-types
+        meaning: a partial type in the variables x, as \Sigma(x)
   # G4 Manifolds, Chapter 3
   - latex: '\operatorname{rank}_{p} F'
     meaning: the rank of a smooth map F at a point p, the rank of its differential dF_p
@@ -12185,6 +12190,8 @@ symbols:
         meaning: 'a square matrix of independent N(0, 1) entries'
       - scope: C9/02-pseudorandomness
         meaning: 'a pseudorandom generator, which stretches a seed of lambda bits to l(lambda) bits'
+      - scope: F8/08-omitting-types
+        meaning: 'the Gödel sentence of PA'
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
