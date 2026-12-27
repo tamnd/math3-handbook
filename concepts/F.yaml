@@ -8056,6 +8056,36 @@
     vi: phương pháp nhân chứng
   home: F13/08-fragments/05-frag-parsons
   prerequisites: [free-cut, primitive-recursive-function]
+- id: bounded-arithmetic
+  term:
+    en: bounded arithmetic
+    vi: số học bị chặn
+  home: F13/09-bounded-arithmetic/01-barm-opening
+  prerequisites: [peano-arithmetic, delta-zero-formula]
+- id: parikh-theorem
+  term:
+    en: "Parikh's theorem"
+    vi: định lý Parikh
+  home: F13/09-bounded-arithmetic/02-barm-parikh
+  prerequisites: [bounded-arithmetic, compactness-theorem]
+- id: smash-function
+  term:
+    en: smash function
+    vi: hàm thăng
+  home: F13/09-bounded-arithmetic/03-barm-smash
+  prerequisites: [bounded-arithmetic]
+- id: bounded-recursion-on-notation
+  term:
+    en: bounded recursion on notation
+    vi: đệ quy bị chặn theo ký hiệu
+  home: F13/09-bounded-arithmetic/04-barm-cobham
+  prerequisites: [smash-function, polynomial-time, primitive-recursive-function]
+- id: polynomial-induction
+  term:
+    en: polynomial induction
+    vi: quy nạp đa thức
+  home: F13/09-bounded-arithmetic/06-barm-theories
+  prerequisites: [bounded-arithmetic, bounded-recursion-on-notation]
 - id: orderable-group
   term:
     en: orderable group

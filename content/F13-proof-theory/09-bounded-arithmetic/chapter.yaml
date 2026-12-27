@@ -1,0 +1,5 @@
+title: Bounded arithmetic and polynomial time
+budget: 36
+concepts: [bounded-arithmetic, parikh-theorem, smash-function, bounded-recursion-on-notation, polynomial-induction]
+figures: [f13-barm-opening, f13-barm-parikh, f13-barm-smash, f13-barm-cobham, f13-barm-bounded, f13-barm-formulas, f13-barm-induction, f13-barm-theories, f13-barm-witness]
+sources: [buss1986, buss1998fragments, krajicek1995, hajekpudlak1993]
