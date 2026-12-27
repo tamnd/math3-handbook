@@ -1,7 +1,7 @@
 ---
 title: Tính điều kiện theo thành phần
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/06-cond-componentwise.md
-source_hash: "24993cd3"
+source_hash: "ac8cab2d"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Cho $A$ khả nghịch và $x \ne 0$. **Số điều kiện theo thành phần**
 $$ \operatorname{cond}(A, x) = \frac{\lVert\, |A^{-1}| \, |A| \, |x| \,\rVert_\infty}{\lVert x \rVert_\infty} , $$ {#eq:cond-componentwise}
 và **số điều kiện Skeel** của $A$ là
 $$ \operatorname{cond}(A) = \lVert\, |A^{-1}| \, |A| \,\rVert_\infty . $$ {#eq:cond-skeel}
+:::
+
+::: lean def:cond-skeel
 :::
 
 Với các số này, bất đẳng thức trên cho $\lVert \Delta x \rVert_\infty \le \varepsilon ( 2 \operatorname{cond}(A, x) \lVert x \rVert_\infty + \operatorname{cond}(A) \lVert \Delta x \rVert_\infty )$, nên với $\varepsilon \operatorname{cond}(A) < 1$

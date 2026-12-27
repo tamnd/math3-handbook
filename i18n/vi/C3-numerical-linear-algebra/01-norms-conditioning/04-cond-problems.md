@@ -1,7 +1,7 @@
 ---
 title: Tính điều kiện của một bài toán
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/04-cond-problems.md
-source_hash: "2822ff83"
+source_hash: "22671be6"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Trong cả hai trường hợp, cận $\kappa(A)$ đạt được với một d�
 Ánh xạ $f(x) = Ax$ là tuyến tính, nên $f(x + \Delta x) - f(x) = A \Delta x$, và thương trong @eq:flp-kappa là
 $$ \frac{\lVert A \Delta x \rVert / \lVert Ax \rVert}{\lVert \Delta x \rVert / \lVert x \rVert} . $$
 Cận trên đúng của nó trên $\Delta x \ne 0$ là $\lVert A \rVert \, \lVert x \rVert / \lVert Ax \rVert$, với các thay đổi ở mọi độ lớn, nên giới hạn trong @eq:flp-kappa là giá trị này. Vì $\lVert x \rVert = \lVert A^{-1} A x \rVert \le \lVert A^{-1} \rVert \, \lVert Ax \rVert$, nó không quá $\kappa(A)$. Đẳng thức xảy ra khi $\lVert A^{-1} w \rVert = \lVert A^{-1} \rVert \, \lVert w \rVert$ với $w = Ax$, và một $w \ne 0$ như vậy tồn tại vì giá trị lớn nhất trong @eq:cond-operator-norm đạt được. Phần 2 là phần 1 cho ma trận $A^{-1}$, vì $\kappa(A^{-1}) = \kappa(A)$.
+:::
+
+::: lean prop:cond-matvec
 :::
 
 Vậy cùng một số $\kappa(A)$ chặn tính điều kiện của tích và của nghiệm, nhưng với một $x$ hay $b$ cho trước, bài toán có thể có điều kiện tốt hơn nhiều. Với ma trận của @fig:cond-opening và $b = (1, 1)$, nghiệm là $x = (1, 0)$, và số điều kiện của phần 2 là $\lVert A^{-1} \rVert_\infty = (2 + \delta)/\delta$, một nửa của $\kappa_\infty(A)$, như ta đã thấy ở đó.
@@ -73,6 +76,9 @@ $$ (A + \Delta A)(cx) = c \big( w - \varepsilon \lVert A \rVert \, w \, y^* x \b
 Biểu thức này bằng $b + \Delta b = (1 + \varepsilon) w$ với $c = (1 + \varepsilon)/(1 - \varepsilon \kappa(A))$. Vậy $\Delta x = (c - 1) x$, và
 $$ \frac{\lVert \Delta x \rVert}{\lVert x \rVert} = c - 1 = \frac{\varepsilon (\kappa(A) + 1)}{1 - \varepsilon \kappa(A)} . $$
 Ở đây $\lVert A^{-1} \rVert \, \lVert b \rVert / \lVert x \rVert = 1$, nên đây là cận thứ nhất của @eq:cond-perturbation.
+:::
+
+::: lean thm:cond-perturbation
 :::
 
 Cận thứ hai là cận của A2 với $\lVert E \rVert / \lVert A \rVert$ và $\lVert e \rVert / \lVert b \rVert$ đều không quá $\varepsilon$. Cận thứ nhất sắc hơn. Hai số hạng của nó tách hai nguồn sai số: $\kappa(A)$ đến từ thay đổi của $A$, còn $\lVert A^{-1} \rVert \, \lVert b \rVert / \lVert x \rVert$, số điều kiện của phần 2 của @prop:cond-matvec, đến từ thay đổi của $b$. Khi chỉ có $b$ thay đổi, số hạng thứ nhất không có mặt.

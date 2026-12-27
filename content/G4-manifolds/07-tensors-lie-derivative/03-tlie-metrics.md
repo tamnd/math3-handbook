@@ -37,7 +37,7 @@ The tensor field $F^*h$ is smooth and symmetric, by @eq:tlie-pullback-tensor. Fo
 
 The metric $\iota^*\bar{g}$ is the **induced metric** of the submanifold. The **round metric** of the sphere $S^n$ is the metric induced from $\mathbb{R}^{n + 1}$. In longitude and latitude $(\theta, \varphi)$ it is $\cos^2\varphi \, d\theta^2 + d\varphi^2$, by @eq:tlie-induced-components, which is @eq:ffm-sphere of G3. In the stereographic chart it has a simple form.
 
-::: proposition prop:tlie-round-metric (The round metric in the stereographic chart) {lean="none: this library has not stated it yet"}
+::: proposition prop:tlie-round-metric (The round metric in the stereographic chart)
 In the stereographic chart $\varphi_N$ of @eq:smf-stereographic, with the coordinates $(u, v)$, the round metric of $S^2$ is
 $$ g = \frac{4 \, (du^2 + dv^2)}{(1 + u^2 + v^2)^2} . $$ {#eq:tlie-round-metric}
 :::
@@ -50,6 +50,9 @@ $$ \frac{\partial\psi}{\partial u} = \frac{1}{D^2} \big( 2D - 4u^2, \ -4uv, \ 4u
 Then $D^4 g_{11} = (2D - 4u^2)^2 + 16u^2v^2 + 16u^2 = 4D^2 - 16u^2 D + 16u^2(u^2 + v^2 + 1) = 4D^2$. In the same way $D^4 g_{22} = 4D^2$, and
 $$ D^4 g_{12} = -4uv(2D - 4u^2) - 4uv(2D - 4v^2) + 16uv = -16uvD + 16uv(u^2 + v^2 + 1) = 0 . $$
 So $g_{11} = g_{22} = 4/D^2$ and $g_{12} = 0$, by @eq:tlie-induced-components.
+:::
+
+::: lean prop:tlie-round-metric
 :::
 
 The matrix of @eq:tlie-round-metric is a multiple of the identity, so the chart keeps angles: it is the conformal map of @prop:ffm-stereographic-conformal. It does not keep lengths. A vector at the point $(u, v)$ with the Euclidean length $\ell$ has the length $2\ell/D$ on the sphere. Near $0$ the sphere measures twice as much as the plane, and far from $0$ it measures much less. @fig:tlie-round-metric shows the effect on circles: circles of one radius on $S^2$ become circles in the plane that grow as their centres move away from $0$.

@@ -1,6 +1,7 @@
 key: kleinjung2010
 type: inproceedings
 authors: [Thorsten Kleinjung, Kazumaro Aoki, Jens Franke, Arjen K. Lenstra, Emmanuel Thomé, Joppe W. Bos, Pierrick Gaudry, Alexander Kruppa, Peter L. Montgomery, Dag Arne Osvik, Herman te Riele, Andrey Timofeev, Paul Zimmermann]
+last_names: [Kleinjung, Aoki, Franke, Lenstra, Thomé, Bos, Gaudry, Kruppa, Montgomery, Osvik, te Riele, Timofeev, Zimmermann]
 title: "Factorization of a 768-bit RSA modulus"
 booktitle: Advances in Cryptology, CRYPTO 2010
 series: Lecture Notes in Computer Science 6223

@@ -1,7 +1,7 @@
 ---
 title: Chia cắt lồng nhau
 source: content/C3-numerical-linear-algebra/08-sparse-direct/07-spm-nested-dissection.md
-source_hash: "03c50df8"
+source_hash: "769d345f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Chia cắt lồng nhau cắt đồ thị thành hai mảnh bằng một tập nh
 Cho $G$ là một đồ thị với tập đỉnh $V$. Một **tập tách đỉnh** của $G$ là một tập $S \subseteq V$ sao cho $V \setminus S$ là hợp của hai tập rời nhau $V_1$ và $V_2$ không có cạnh nào giữa $V_1$ và $V_2$.
 :::
 
+::: lean def:spm-separator
+:::
+
 Cột giữa của lưới $k \times k$ là một tập tách gồm $k$ đỉnh với hai phần, mỗi phần gần $k^{2}/2$ đỉnh.
 
 Đánh số $V_1$ trước, rồi $V_2$, rồi $S$. Khi đó ma trận và nhân tử của nó có các dạng khối
@@ -24,6 +27,9 @@ Với $i \in V_2$ và $j \in V_1$, mọi đường đi từ $i$ tới $j$ đều
 
 ::: definition def:spm-nested-dissection (Chia cắt lồng nhau)
 **Chia cắt lồng nhau** sắp thứ tự một đồ thị như sau. Tìm một tập tách $S$ với các phần $V_1$ và $V_2$. Sắp thứ tự $V_1$ rồi $V_2$ bằng chia cắt lồng nhau, và cho các đỉnh của $S$ các số cuối cùng. Một đồ thị không có cạnh nào được sắp thứ tự theo cách bất kỳ.
+:::
+
+::: lean def:spm-nested-dissection
 :::
 
 A. George đưa ra phương pháp này năm 1973 [@george1973]. Quy tắc của ta cắt một hình chữ nhật của lưới bằng cột giữa của nó khi nó rộng ít nhất bằng chiều cao, và bằng hàng giữa của nó trong trường hợp còn lại.

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C3-numerical-linear-algebra/04-qr-least-squares/exercises.md
-source_hash: "4d14cb68"
+source_hash: "774de3c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,6 +73,9 @@ theorem rotation_mem_orthogonalGroup (c s : ℝ) (h : c ^ 2 + s ^ 2 = 1) :
     !![c, -s; s, c] ∈ Matrix.orthogonalGroup (Fin 2) ℝ := by
   sorry
 ```
+:::
+
+::: lean exr:qrl-lean-rotation
 :::
 
 ::: exercise exr:qrl-wy-two {level=2}

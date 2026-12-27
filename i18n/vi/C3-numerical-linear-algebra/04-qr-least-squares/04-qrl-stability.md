@@ -1,7 +1,7 @@
 ---
 title: QR Householder ổn định ngược
 source: content/C3-numerical-linear-algebra/04-qr-least-squares/04-qrl-stability.md
-source_hash: "10c0c147"
+source_hash: "84e42610"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ $$ \hat{b}_r = P_r \cdots P_1 (b + \Delta b) , \qquad \lVert \Delta b \rVert_2 \
 Vì $P_k$ trực giao nên $\lVert \hat{b}_k \rVert_2 \le (1 + \tilde{\gamma}_m) \lVert \hat{b}_{k - 1} \rVert_2$, do đó $\lVert \hat{b}_{k - 1} \rVert_2 \le (1 + \tilde{\gamma}_m)^{k - 1} \lVert b \rVert_2$. Khai triển hệ thức truy hồi cho
 $$ \hat{b}_r = P_r \cdots P_1 b + \sum_{k = 1}^{r} P_r \cdots P_{k + 1} f_k = P_r \cdots P_1 \Bigl( b + \sum_{k = 1}^{r} P_1 \cdots P_k f_k \Bigr) , $$
 vì mỗi $P_i$ là nghịch đảo của chính nó. Tổng này là $\Delta b$. Chuẩn của nó không quá $\sum_{k} \tilde{\gamma}_m (1 + \tilde{\gamma}_m)^{k - 1} \lVert b \rVert_2 = ((1 + \tilde{\gamma}_m)^{r} - 1) \lVert b \rVert_2$, và $(1 + \tilde{\gamma}_m)^{r} \le 1 + \tilde{\gamma}_{rm}$ theo quy tắc tích cho $\tilde{\gamma}$, áp dụng $r - 1$ lần.
+:::
+
+::: lean lem:qrl-sequence
 :::
 
 Thừa số trực giao trong @eq:qrl-sequence không phụ thuộc vào $b$. Đây là điều làm cho cận trong định lý có tính theo cột.

@@ -8,6 +8,9 @@ A splitting $A = M - N$ gives the iteration $M x_{k+1} = N x_k + b$ with the mat
 A splitting $A = M - N$ is a **regular splitting** if $M$ is invertible, $M^{-1} \ge 0$ and $N \ge 0$.
 :::
 
+::: lean def:cit-regular-splitting
+:::
+
 If $A = D - L - U$ with $D > 0$ diagonal and $L, U \ge 0$, then Jacobi ($M = D$, $N = L + U$) and Gauss-Seidel ($M = D - L$, $N = U$) are regular. For Gauss-Seidel, $D^{-1} L$ is strictly lower triangular, so $(D^{-1} L)^{n} = 0$ and
 $$ (D - L)^{-1} = \Bigl( \sum_{k=0}^{n-1} (D^{-1} L)^{k} \Bigr) D^{-1} \ge 0 . $$
 

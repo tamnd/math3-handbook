@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C3-numerical-linear-algebra/13-preconditioning/exercises.md
-source_hash: "fea6fded"
+source_hash: "e27d8756"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,6 +80,9 @@ Dùng `examples/C3/precond` hoặc chương trình của riêng bạn. Với bà
 
 ::: exercise exr:pcd-lean {level=2 lean=true}
 Trong Lean với Mathlib, chứng minh rằng $\varphi = (1 + \sqrt{5})/2$ thỏa mãn $\varphi^{2} - \varphi - 1 = 0$, nên nó là một trị riêng trong @thm:pcd-saddle-three. Dùng `Real.sq_sqrt` và `ring`.
+:::
+
+::: lean exr:pcd-lean
 :::
 
 ## Cùng trao đổi

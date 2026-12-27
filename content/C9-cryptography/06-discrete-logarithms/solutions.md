@@ -176,7 +176,7 @@ where $f_3 = \log v^*$ enters only after the challenge. Given the view, the four
 - A query before the challenge. The forms $f_1, f_2, f_4$ are independent, since the minor in $x_1, x_2, y_1$ is $w t - t_2 \ne 0$. So the query passes with probability $1/q$.
 - A query after the challenge with $(u_1, u_2, e) = (u_1^*, u_2^*, e^*)$. Then $v \ne v^*$, while the test value is $v^*$, so it never passes.
 - A query after the challenge with another triple and $\alpha = \alpha^*$. Call this event $C$.
-- A query after the challenge with $\alpha \ne \alpha^*$. The matrix of $f_1, f_2, f_3, f_4$ has the determinant $(c' - wr)(t_2 - wt)(\alpha - \alpha^*) \ne 0$, so the query passes with probability $1/q$.
+- A query after the challenge with $\alpha \ne \alpha^*$. The matrix of $f_1, f_2, f_3, f_4$ has the determinant $-(c' - wr)(t_2 - wt)(\alpha - \alpha^*) \ne 0$, so the query passes with probability $1/q$.
 
 The union bound gives $\Pr[F \wedge \text{not } E] \le \Pr[C \text{ in Game 2}] + Q/q$. The collision finder $\mathcal{B}_2$ gets $s$, draws everything else itself, including $w$, and runs Game 2; it can tell honest queries by the test $u_2 = u_1^w$. When $C$ happens it returns the two triples with the same hash. So $\Pr[C \text{ in Game 2}] \le \mathrm{Adv}_{\mathrm{CR}}(\mathcal{B}_2)$.
 

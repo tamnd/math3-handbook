@@ -31,12 +31,15 @@ lies on $S^2$ and has the velocity $(-r\sin(\alpha + t), r\cos(\alpha + t), 0) =
 
 The theorems of N3 give the solutions of @eq:vff-ode. They need a Lipschitz condition on all of $\mathbb{R}^n$, so we first cut the field off.
 
-::: lemma lem:vff-cutoff (Cutting off a field) {lean="none: this library has not stated it yet"}
+::: lemma lem:vff-cutoff (Cutting off a field)
 Let $F \colon W \to \mathbb{R}^n$ be smooth on an open set $W \subseteq \mathbb{R}^n$, and let $\bar{B}$ be a closed ball in $W$. There is a smooth map $\tilde{F} \colon \mathbb{R}^n \to \mathbb{R}^n$ that equals $F$ on $\bar{B}$, vanishes outside a compact subset of $W$, and is [[lipschitz-map|Lipschitz]] on $\mathbb{R}^n$.
 :::
 
 ::: proof
 Take a larger closed ball $\bar{B}'$ in $W$ with the same centre, and a smooth $\beta$ that is $1$ on $\bar{B}$ and $0$ outside $\bar{B}'$, as in the proof of @lem:tgt-bump. Put $\tilde{F} = \beta F$ on $W$ and $\tilde{F} = 0$ outside $W$. Its derivative is continuous and vanishes outside $\bar{B}'$, so it is bounded by some $L$. By the mean value inequality of N2, $|\tilde{F}(\mathbf{x}) - \tilde{F}(\mathbf{y})| \le L |\mathbf{x} - \mathbf{y}|$.
+:::
+
+::: lean lem:vff-cutoff
 :::
 
 ::: theorem thm:vff-integral-curves (Integral curves)

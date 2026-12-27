@@ -382,7 +382,7 @@ volumes:
     budget: 450
     prerequisites: [F3, F5, F7]
     msc: ["03F"]
-    status: planned
+    status: writing
   - code: F14
     title: Monoidal Categories
     slug: monoidal-categories

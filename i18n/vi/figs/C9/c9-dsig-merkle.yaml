@@ -1,0 +1,4 @@
+# The labels of figs/C9/c9-dsig-merkle.py in Vietnamese.
+'root': 'gốc'
+alt:
+  c9-dsig-merkle: "Một cây nhị phân với tám lá pk 1 đến pk 8 ở dưới cùng và gốc ở trên cùng. Đường đi từ pk 6 lên gốc được vẽ bằng màu nhấn. Ba nút ở cạnh đường đi được tô đậm: lá pk 5, nút phía trên các lá 7 và 8, và nút phía trên các lá 1 đến 4."

@@ -1,7 +1,7 @@
 ---
 title: CG từ Lanczos
 source: content/C3-numerical-linear-algebra/12-conjugate-gradients/02-cgm-derivation.md
-source_hash: "d4bd7d54"
+source_hash: "b8efcd77"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ C1 đã giới thiệu phương pháp gradient liên hợp như một phiên b�
 Cho $A$ đối xứng xác định dương. **Chuẩn năng lượng** hay chuẩn A của một vectơ $x$ là $\lVert x \rVert_A = (x^{\mathsf T} A x)^{1/2}$. Nó sinh ra từ tích trong $\langle x, y \rangle_A = x^{\mathsf T} A y$.
 :::
 
+::: lean def:cgm-energy-norm
+:::
+
 Cái tên này đến từ cơ học. Với $f(x) = \tfrac12 x^{\mathsf T} A x - b^{\mathsf T} x$, là năng lượng của một hệ đàn hồi rời rạc, ta có $2(f(x) - f(x^{*})) = \lVert x - x^{*} \rVert_A^{2}$. Vậy làm cho $\lVert x - x^{*} \rVert_A$ nhỏ cũng là làm cho năng lượng nhỏ, và ta làm được điều đó mà không cần biết $x^{*}$.
 
 ::: definition def:cgm-conjugate (Các hướng liên hợp)
 Hai vectơ $p$ và $q$ là liên hợp theo A khi $p^{\mathsf T} A q = 0$, nghĩa là khi chúng trực giao theo $\langle \cdot , \cdot \rangle_A$. Các vectơ khác không $p_0, \dots, p_{k - 1}$ đôi một liên hợp theo A là **các hướng liên hợp**.
+:::
+
+::: lean def:cgm-conjugate
 :::
 
 Các hướng liên hợp độc lập tuyến tính, như mọi tập trực giao. Chúng biến việc cực tiểu hóa theo chuẩn năng lượng thành một tổng các bài toán một chiều.

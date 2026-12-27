@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/F7-type-theory/00-front/01-f7-how-to-use.md
-source_hash: "dd9586f6"
+source_hash: "899eb41d"
 translator: agent
 reviewed_by: ""
 ---
@@ -88,7 +88,7 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các Chương 1, 2, 3, 5, 7
 - Tới cột mốc: các Chương 1, 2, 3, 5 và 6.
 - Tới nhân kiểm tra của Lean: phần cốt lõi, rồi các Chương 9, 10 và 12.
 - Tới tính đơn trị: phần cốt lõi, rồi các Chương 9, 10 và 11.
-- Tới F13 Lý thuyết chứng minh: các Chương 1 tới 6, rồi 9, 10 và 13.
+- Tới F13 Lý thuyết chứng minh: các Chương 1 tới 6 và Mục 8.1 về Hệ T, rồi các Chương 9, 10 và 13.
 - Cho lập trình viên: phần cốt lõi, rồi Chương 9.
 - Một khóa học một học kỳ: các Chương 1 tới 3, 5, 7 tới 10 và 12.
 

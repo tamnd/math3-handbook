@@ -41,7 +41,7 @@ Compare this with the chain rule of N2, where the proof needed estimates of rema
 
 The differential also respects open subsets. If $U \subseteq M$ is open, then $F|_U = F \circ \iota$, and $d(F|_U)_p = dF_p \circ d\iota_p$. Under the identification of @prop:tgt-open-subset, $d\iota_p$ is the identity, so $d(F|_U)_p = dF_p$. We may compute a differential in any open set about $p$.
 
-::: corollary cor:tgt-dimension (The dimension of the tangent space) {lean="none: the proof needs the theorem on the tangent space of Euclidean space, which this library has not stated yet"}
+::: corollary cor:tgt-dimension (The dimension of the tangent space)
 Let $M$ be a smooth $n$-manifold and $p \in M$. Then $\dim T_pM = n$.
 :::
 
@@ -49,11 +49,14 @@ Let $M$ be a smooth $n$-manifold and $p \in M$. Then $\dim T_pM = n$.
 Let $(U, \varphi)$ be a smooth chart at $p$. By @prop:tgt-composition, $\varphi \colon U \to \varphi(U)$ is a diffeomorphism, so $d\varphi_p \colon T_pU \to T_{\varphi(p)}\varphi(U)$ is an isomorphism by @thm:tgt-chain-rule. The first space is $T_pM$, by @prop:tgt-open-subset, and the second has dimension $n$, by @thm:tgt-basis.
 :::
 
+::: lean cor:tgt-dimension
+:::
+
 ## Differentials between Euclidean spaces
 
 For an open set $U \subseteq \mathbb{R}^n$ we identify $T_{\mathbf{a}}U$ with $\mathbb{R}^n$ by @thm:tgt-basis: the vector $\mathbf{v}$ stands for the derivation $D_{\mathbf{v}}|_{\mathbf{a}}$. What is $dF_{\mathbf{a}}$ under this identification?
 
-::: proposition prop:tgt-jacobian (The differential is the Jacobian) {lean="none: this library has the tangent space as the space of derivations at a point, but not this result"}
+::: proposition prop:tgt-jacobian (The differential is the Jacobian)
 Let $U \subseteq \mathbb{R}^n$ and $V \subseteq \mathbb{R}^m$ be open, and let $F \colon U \to V$ be smooth. Then
 $$ dF_{\mathbf{a}}\Big( \frac{\partial}{\partial x^j}\Big|_{\mathbf{a}} \Big) = \sum_{i=1}^m \frac{\partial F^i}{\partial x^j}(\mathbf{a}) \, \frac{\partial}{\partial y^i}\Big|_{F(\mathbf{a})} . $$ {#eq:tgt-jacobian}
 So in the bases of coordinate derivations, $dF_{\mathbf{a}}$ has the [[jacobian-matrix|Jacobian matrix]] $\big( \partial F^i/\partial x^j(\mathbf{a}) \big)$, and $dF_{\mathbf{a}}(D_{\mathbf{v}}) = D_{\mathbf{w}}$ with $\mathbf{w} = DF(\mathbf{a})\mathbf{v}$, the [[total-derivative|total derivative]] of N2.
@@ -61,6 +64,9 @@ So in the bases of coordinate derivations, $dF_{\mathbf{a}}$ has the [[jacobian-
 
 ::: proof
 By @eq:tgt-basis, the coefficient of $\partial/\partial y^i$ in $dF_{\mathbf{a}}(\partial/\partial x^j|_{\mathbf{a}})$ is its value on the coordinate function $y^i$. This value is $\partial/\partial x^j|_{\mathbf{a}} (y^i \circ F) = \partial F^i/\partial x^j(\mathbf{a})$.
+:::
+
+::: lean prop:tgt-jacobian
 :::
 
 So for open sets of Euclidean spaces nothing is new: the differential is the total derivative. The difference is that $dF_p$ now makes sense on every manifold.
