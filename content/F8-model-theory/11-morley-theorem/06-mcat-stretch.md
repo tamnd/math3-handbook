@@ -28,7 +28,7 @@ $$ \exists w \, \theta(w, x) \quad\text{and}\quad \forall w \, (\theta(w, x) \to
 These are countably many. By (+) some $c' \in M$ satisfies all of them. By the first formula there is a tuple $b'$ in $M$ with $\mathfrak{M} \models \theta(b', c')$. By the others $b'$ satisfies each $\gamma \in \Gamma$ in $\mathfrak{M}$.
 :::
 
-The number $\aleph_0$ enters twice. The set $\Gamma$ is countable, and the exceptions of each formula in $p$ are countable. For the two classes of @ex:mcat-pair-classes with $\lvert C_0 \rvert = \aleph_0$ and $\lvert C_1 \rvert = \aleph_1$, a large formula holds for all but countably many elements of $C_1$. The new element $c$ goes into the class $C_1$, as it must.
+The number $\aleph_0$ enters twice. The set $\Gamma$ is countable, and the exceptions of each formula in $p$ are countable. For the two classes of @ex:mcat-pair-classes with $\lvert C_0 \rvert = \aleph_0$ and $\lvert C_1 \rvert = \aleph_1$, a formula is large if and only if it holds for all but finitely many elements of $C_1$. The new element $c$ goes into the class $C_1$, as it must.
 
 ::: theorem thm:mcat-stretch (Stretching a model)
 Let $T$ be an ω-stable theory in a countable language. Let $\mathfrak{M}$ be an uncountable model of $T$ and $\varphi(x)$ an $\mathcal{L}(M)$-formula such that $\varphi(\mathfrak{M})$ is countably infinite. Then for each cardinal $\kappa \geq \lvert M \rvert$ there is an elementary extension $\mathfrak{K}$ of $\mathfrak{M}$ of size $\kappa$ with $\varphi(\mathfrak{K}) = \varphi(\mathfrak{M})$.
