@@ -28,7 +28,7 @@ Let $G = (V, E)$ be a finite graph without loops, and let $P$ be the set of the 
 
 An entry with $z_v \ne 0$ is positive, so it stays positive if $\varepsilon$ is small. An edge with $x_u + x_v > 1$ stays satisfied if $\varepsilon$ is small. Now let $x_u + x_v = 1$. If one of the two entries is in $\{0, \frac12, 1\}$, then the other one is too, and nothing changes. If not, one entry is above $\frac12$ and the other one is below. Then $z_u + z_v = 0$, and the sum stays 1. There are finitely many conditions, so one $\varepsilon$ is good for all of them. Since $z \ne 0$, the point $x$ is the middle of two other points of $P$, and it is no corner.
 
-*The second part.* The set $P$ is not empty, because it contains the vector with all entries 1. It contains no line, because of $x \ge 0$, so it has a corner (@prop:cvxs-pointed). The value is at least 0, so the program has a finite minimum. Then the minimum is attained at a corner (@thm:lpsx-fundamental). If $x_u + x_v \ge 1$, then one of the two entries is at least $\frac12$. So $S$ is a cover. For $v \in S$ we have $1 \le 2 x_v$, hence $w(S) \le \sum_{v \in S} 2 w_v x_v \le 2 L$.
+*The second part.* The set $P$ is not empty, because it contains the vector with all entries 1. It contains no line, because of $x \ge 0$, so it has a corner (@prop:cvxs-pointed). The value is at least 0, so the program has a finite minimum. The optimal points form a face, and this face has a corner of $P$ (@thm:pldy-faces). If $x_u + x_v \ge 1$, then one of the two entries is at least $\frac12$. So $S$ is a cover. For $v \in S$ we have $1 \le 2 x_v$, hence $w(S) \le \sum_{v \in S} 2 w_v x_v \le 2 L$.
 :::
 
 The set $S$ needs only an optimal solution, not a corner. For every optimal $x$ the last two sentences are true. A linear program of this size is solved in polynomial time by the ellipsoid method (Section 2.8), and in practice by the simplex method. So we have an algorithm with the ratio 2 for all weights (@def:gopt-ratio). In Section 1.6 the pairs of guards had this ratio for equal weights only.
@@ -63,7 +63,7 @@ Now let the weights be 1. If the program for $H$ had a solution $z$ with a value
 So we may take $V_1$, throw away $V_0$, and work on $H$. The part with halves is the hard core of the problem. In the second part with weights 1, a large core tells us that every cover is large. If we ask for a cover with at most $k$ vertices, then $H$ has at most $2(k - \lvert V_1 \rvert)$ vertices, or the answer is no. The size of $G$ does not matter after this step. With general weights the bound for the number of vertices fails, because many vertices of the weight 0 can be in $H$.
 
 ::: pitfall pit:lpro-three (Halves are special)
-The theorem is false for inequalities with three unknowns. If the rows have the form $x_u + x_v + x_w \ge 1$, thirds occur, as in Section 10.1. The halves come from the two ends of an edge.
+The theorem is false for inequalities with three unknowns. If a row has the form $x_u + x_v + x_w \ge 1$, thirds can occur, as in Section 10.1. The halves come from the two ends of an edge.
 :::
 
 ::: check chk:lpro-half-integral

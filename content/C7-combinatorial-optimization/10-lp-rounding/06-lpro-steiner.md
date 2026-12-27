@@ -10,7 +10,7 @@ Let $G = (V, E)$ be a graph with costs $c_e \ge 0$, and let $(s_1, t_1), \dots, 
 For a set $R \subseteq V$ of vertices, a **Steiner tree** is a tree in $G$ that contains all vertices of $R$. To find a cheapest one is the special case with the pairs $(r, v)$, where $r$ is one fixed vertex of $R$ and $v$ goes through the others.
 :::
 
-No cost is negative. So if we remove an edge of a cycle, the solution does not get worse, and some cheapest solution is a forest. The vertices outside $R$ can help: in a star, all leaves are connected through the center (@exr:lpro-steiner-cheaper). For $R = V$ the Steiner tree is a spanning tree and easy to find. For two vertices it is a shortest path. In general the problem is NP-hard, already for trees.
+No cost is negative. So if we remove an edge of a cycle, the solution does not get worse, and some cheapest solution is a forest. The vertices outside $R$ can help: in a star, all leaves are connected through the center (@exr:lpro-steiner-cheaper). For $R = V$ the Steiner tree is a spanning tree and easy to find. For two vertices it is a shortest path. In general the problem is NP-hard, already for Steiner trees.
 
 ## Many moats
 
@@ -92,11 +92,11 @@ A graph $H$ from the proof. The filled circles are the active components, and th
 ::: theorem thm:lpro-steiner-forest (Agrawal, Klein and Ravi; Goemans and Williamson) {lean="none: the statement is about an algorithm; checked by the Go tests"}
 Let $c \ge 0$, let each pair be connected in $G$, and let $k \ge 2$ be the number of different ends. Then @alg:lpro-steiner-forest stops after at most $n - 1$ rounds with a Steiner forest $F'$ and a feasible solution $y$ of @eq:lpro-forest-dual, and
 $$ c(F') \le \Bigl( 2 - \frac2k \Bigr) \sum_U y_U \le \Bigl( 2 - \frac2k \Bigr) L \le \Bigl( 2 - \frac2k \Bigr) \operatorname{opt} , $$
-where $L$ is the value of @eq:lpro-forest-program. For $n$ vertices and $m$ edges, $O(n(n + m))$ operations on numbers are enough.
+where $L$ is the value of @eq:lpro-forest-program. For $n$ vertices, $m$ edges and $r$ pairs, $O(n(n + m + r))$ operations are enough.
 :::
 
 ::: proof
-*It stops.* Let $U$ be active, and let it separate the pair $(s_i, t_i)$. These two vertices are connected in $G$, so $\delta(U)$ has an edge. Its amount grows, so after a finite time some edge between two components is paid. Each round joins two components by one edge. So $F$ is always a forest, and there are at most $n - 1$ rounds. In one round we go through all vertices and edges once.
+*It stops.* Let $U$ be active, and let it separate the pair $(s_i, t_i)$. These two vertices are connected in $G$, so $\delta(U)$ has an edge. Its amount grows, so after a finite time some edge between two components is paid. Each round joins two components by one edge. So $F$ is always a forest, and there are at most $n - 1$ rounds. In one round we go through all vertices, edges and pairs once. In step 4 each of the $r$ paths takes $O(n)$ steps.
 
 *The solutions.* The amount of an edge grows only while its ends are in different components. When it is paid, the time stops until the edge is in $F$ or its ends are joined in another way. After that no moat crosses it. So $y$ is feasible. At the end no component separates a pair. So for each pair $F$ has a path between its vertices, and it is unique because $F$ is a forest. The set $F'$ contains all these paths.
 
