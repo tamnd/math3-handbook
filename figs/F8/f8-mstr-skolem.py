@@ -29,7 +29,7 @@ for _ in range(4):
     level = nxt
 
 ALT = ("Five frames inside each other, labelled from the inside to the outside X_0, X_1, X_2, N and M. The frame of N "
-       "is dashed. An arrow goes from a point in X_0 to a point in X_1 outside X_0, a second arrow goes on to a point "
+       "is colored. An arrow goes from a point in X_0 to a point in X_1 outside X_0, a second arrow goes on to a point "
        "in X_2 outside X_1, and a third arrow leads to three dots in N outside X_2.")
 
 

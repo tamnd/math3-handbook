@@ -45,7 +45,7 @@ def spectra(c):
     for (i, j), (name, n0, n1) in cell.items():
         x, y = x0 + i * w, -j * h
         c.rounded_rect(x + 0.06, y - h + 0.06, x + w - 0.06, y - 0.06, 0.1, color="ink", width=0.7,
-                       fill=tint("accent", 0.94 if (i, j) != (0, 0) else 0.84))
+                       fill=tint("accent", 0.94))
         c.text((x + w / 2, y - 0.42), name, pos="center", size="small")
         c.label((x + w / 2, y - 0.93), rf"{n0} \quad\text{{and}}\quad {n1}", pos="center", size="footnotesize",
                 color="accent")

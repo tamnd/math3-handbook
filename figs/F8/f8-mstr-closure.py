@@ -24,8 +24,8 @@ for _ in CHAIN:
 assert set(CHAIN) <= reached
 
 ALT = ("Three panels with two filled points a and b each. Left: a cloud of eight points, of which only a and b are "
-       "colored. Middle: a tilted square with nine colored points in three rows of three, among them 0, a and b, and "
-       "three plain points outside the square. Right: a vertical chain of six points with arrows upward, all colored, "
+       "colored. Middle: a parallelogram with nine colored points in three rows of three, among them 0, a and b, and "
+       "three plain points outside it. Right: a vertical chain of six points with arrows upward, all colored, "
        "with a and b among them and dots above and below.")
 
 
