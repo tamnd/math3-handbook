@@ -37,7 +37,7 @@ This table sorts the four proofs.
 
 We count something in a proof, and not in the theorem. A theorem can have many proofs, and a clever proof may use a simpler formula than the first one that comes to mind. The proof that addition is commutative in @prop:pa-add-commutative can be read with a quantifier $\forall x$ in the induction formula, and it does not need this quantifier.
 
-So the interesting claim is one about all proofs: each proof of this theorem uses induction for a formula with so many quantifiers. In the last two rows of the table such a claim is true. No proof with induction for bounded formulas only shows that $2^x$ exists for all $x$. Chapter 9 proves this. And no proof with induction for formulas with one $\exists$ shows that the function of Ackermann has all its values. We prove this in @sec:frag-parsons, by a look at what such proofs can compute. The number of quantifiers in the inductions is a measure of strength.
+So the interesting claim is one about all proofs: each proof of this theorem uses induction for a formula with so many quantifiers. In the last two rows of the table such a claim is true. No proof with induction for bounded formulas only shows that $2^x$ exists for all $x$. Chapter 9 proves this. And no proof with induction only for formulas with one $\exists$ shows that the function of Ackermann has all its values. We prove this in @sec:frag-parsons, by a look at what such proofs can compute. The number of quantifiers in the inductions is a measure of strength.
 
 ## The theories of this chapter
 

@@ -17,10 +17,11 @@ STEPS = [("I", LEVELS)] + [s for n in range(LEVELS, 0, -1) for s in (("B", n), (
 assert STEPS == [("I", 2), ("B", 2), ("I", 1), ("B", 1), ("I", 0)]
 
 HI = 2.75
-ALT = ("Two columns of boxes. The left column has the title induction and three boxes, each with four theories, for the numbers two, one and "
-       "zero from the top down. The right column has the title collection and two boxes, each with two theories, at heights between the left "
-       "ones. Arrows go from the top box on the left to the upper box on the right, back to the middle box on the left, to the lower box on "
-       "the right, and to the last box on the left. Dots above the top box show that the ladder goes on.")
+ALT = ("Two columns of boxes. The left column has the title induction, least number, and three boxes, each with "
+       "four theories, for the numbers two, one and zero from the top down. The right column has the title "
+       "collection and two boxes, each with two theories, at heights between the left ones. Arrows go from the "
+       "top box on the left to the upper box on the right, back to the middle box on the left, to the lower box "
+       "on the right, and to the last box on the left. Dots above the top box show that the ladder goes on.")
 
 
 @figure("f13-frag-ladder", size=(FULL, HI), alt=ALT)

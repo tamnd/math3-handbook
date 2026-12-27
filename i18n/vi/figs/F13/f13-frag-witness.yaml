@@ -1,0 +1,7 @@
+# The labels of figs/F13/f13-frag-witness.py in Vietnamese.
+'line 6': 'dòng 6'
+'$\text{line 4: } \ \forall v \, \neg P(0, v), \ \exists w \, P(x, w)$': '$\text{dòng 4: } \ \forall v \, \neg P(0, v), \ \exists w \, P(x, w)$'
+'line 3, the step': 'dòng 3, bước quy nạp'
+'$x \text{ times}$': '$x \text{ lần}$'
+alt:
+  f13-frag-witness: "Từ trái sang phải: một hộp nhỏ cho chỗ bắt đầu, có nhãn “dòng 6”, với dãy suy diễn nói rằng tồn tại w với P(0, w). Một mũi tên mang số 1 dẫn từ hộp này vào một hộp lớn cho phép quy nạp, có dãy suy diễn của dòng 4 ở phía trên. Bên trong hộp lớn là một hộp nhỏ hơn cho bước quy nạp, có nhãn “dòng 3, bước quy nạp”. Hộp này nhận v ở bên trái và cho ra v + v ở bên phải. Một mũi tên gấp khúc dẫn từ bên phải của hộp này, đi vòng ở phía dưới, trở lại bên trái của nó, với dòng chữ “x lần”. Một mũi tên mang 2 lũy thừa x rời hộp lớn ở bên phải. Ở dưới cùng là các số cho x = 5: 1, 2, 4, 8, 16, 32."
