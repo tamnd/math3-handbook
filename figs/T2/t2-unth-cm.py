@@ -19,9 +19,9 @@ for (l, m), u in UNITS.items():
     assert min(abs(u / abs(u) - cmath.exp(1j * math.pi * k / 5)) for k in range(10)) < 1e-9
 assert min(abs(u - (1 + Z)) for u in UNITS.values()) < 1e-9
 assert min(abs(u - (1 + Z * Z)) for u in UNITS.values()) < 1e-9
-ALT = ("Four circles around the origin of the complex plane, with radii 0.61, 1, 1.61 and 2.61. Each carries ten points at "
-       "multiples of 36 degrees. The points on the positive real axis are marked, and an arc shows one turn by 36 degrees "
-       "from the golden ratio to the unit 1 + zeta.")
+ALT = ("Four circles around the origin of the complex plane, with radii 0.62, 1, 1.62 and 2.62. Each carries ten "
+       "points at multiples of 36 degrees. The points on the positive real axis are marked, and an arc shows one "
+       "turn by 36 degrees from the golden ratio to the unit 1 + zeta.")
 
 
 @figure("t2-unth-cm", size=(WIDE * 0.68, 3.4), alt=ALT)
