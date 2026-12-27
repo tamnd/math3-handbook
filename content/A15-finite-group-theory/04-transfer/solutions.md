@@ -29,7 +29,7 @@ title: Solutions
 :::
 
 ::: answer chk:tnsf-cyclic-sylow
-1. For $D_{15}$ we have $m = 15$, $n = 2$ and $r = 14$. For the cyclic group $m = 1$, $n = 12$ and $r = 1$. For the last group $m = 3$, $n = 4$ and $r = 2$.
+1. For $D_{15}$ we have $m = 15$, $n = 2$ and $r = 14$. For the cyclic group $m = 1$ and $n = 12$, and we can take $r = 1$, since all numbers are equal modulo 1. For the last group $m = 3$, $n = 4$ and $r = 2$.
 2. There are 6. The terms other than 0 are 1 for $d = 42$, $(2^2 - 1)/(2 - 1) = 3$ for $d = 21$, 1 for $d = 14$, and 1 for $d = 7$.
 3. Only for 15, 33 and 35. If $n$ is even and not prime, then $D_{n/2}$ is a second group. The other odd squarefree numbers below 40 that are not prime are 21 and 39. For them 3 divides $7 - 1$ and $13 - 1$, so there is a second group.
 :::
@@ -154,13 +154,13 @@ This is $xy$ only for $x = 1$. So $u$ has two fixed points and 5 transpositions,
 :::
 
 ::: solution exr:tnsf-756
-Suppose that $G$ is simple of order 756. The plan is to show that two Sylow 3-subgroups have a small intersection, and that each such intersection produces enough elements of order 6. Then there are too many elements. As in Section 4.7, $|G|$ divides $d!/2$ if $G$ has a subgroup of index $d > 1$. So there are no subgroups of index 4 or 7, because $4!/2 = 12$ and $7!/2 = 2520$.
+Suppose that $G$ is simple of order 756. The plan is to show that two Sylow 3-subgroups have a small intersection, and that each such intersection produces enough elements of order 6. Then there are too many elements. As in Section 4.7, $|G|$ divides $d!/2$ if $G$ has a subgroup of index $d > 1$. So there are no subgroups of index 2, 4 or 7, because $2!/2 = 1$, $4!/2 = 12$ and $7!/2 = 2520$.
 
 *Elements of order 7.* The divisors of 108 that are 1 modulo 7 are 1 and 36. So there are 36 Sylow 7-subgroups, and they contain $36 \cdot 6 = 216$ elements of order 7. For one of them, $S$, we have $|N_G(S)| = 21$. By @thm:tnsf-burnside $N_G(S) \ne C_G(S)$, so $C_G(S) = S$. In particular no element of order 3 commutes with an element of order 7.
 
 *Sylow 3-subgroups.* Their number divides 28 and is 1 modulo 3, so it is 4, 7 or 28. It is the index of a normalizer, so it is 28. Let $P$ and $Q$ be two different Sylow 3-subgroups, and let $D = P \cap Q$.
 
-*$D$ does not have order 9.* Suppose it does. Then $D$ has index 3 in $P$ and in $Q$, so it is normal in both by @prop:solv-normalizers-grow. The group $H = N_G(D)$ contains $P$ and $Q$. Its order is $27j$ with $j \mid 28$. The number of its Sylow 3-subgroups is 4, 7 or 28, and it divides $j$. So $j$ is 4, 7 or 28, and the index of $H$ is 7, 4 or 1. The first two are impossible. In the last case $D$ is normal in $G$, and this is impossible too.
+*$D$ does not have order 9.* Suppose it does. Then $D$ has index 3 in $P$ and in $Q$, so it is normal in both by @prop:solv-normalizers-grow. The group $H = N_G(D)$ contains $P$ and $Q$. Its order is $27j$ with $j \mid 28$. The number of its Sylow 3-subgroups is 4, 7 or 28, and it divides $j$. So $j$ is 4, 7, 14 or 28, and the index of $H$ is 7, 4, 2 or 1. The first three are impossible. In the last case $D$ is normal in $G$, and this is impossible too.
 
 *The normalizer of $D$ for $|D| = 3$.* Let $H = N_G(D)$. By @prop:solv-normalizers-grow the groups $N_P(D)$ and $N_Q(D)$ have at least order 9. If $H$ had only one Sylow 3-subgroup $R$, then $R$ would contain both. If $|R| = 27$, then $R$ meets $P$ and $Q$ in at least 9 elements, and so $P = R = Q$ by the last step. If $|R| = 9$, then $R = N_P(D) = N_Q(D)$ lies in $P \cap Q$. Both cases are impossible.
 

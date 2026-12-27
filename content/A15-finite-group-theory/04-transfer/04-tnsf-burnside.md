@@ -52,7 +52,7 @@ The number $|G : P|$ is prime to $p$, so the power map is bijective on $P$.
 Let $K$ be the kernel of $V$. Then $V(G) = P$ and $|G : K| = |P|$. So $|K| = |G : P|$ is prime to $p$, and $K$ is a normal $p$-complement.
 :::
 
-The assumption on $P$ says two things: $P$ is abelian, and $N_G(P) = C_G(P)$. Both are needed. In $S_4$ the Sylow 2-subgroup is its own normalizer but not abelian, and in $A_5$ it is abelian with the normalizer $A_4$. Neither group has a normal 2-complement.
+The assumption on $P$ is the same as $N_G(P) = C_G(P)$. It contains that $P$ is abelian, because $P \le N_G(P)$. It is not enough that $P$ is its own normalizer, as a Sylow 2-subgroup of $S_4$ shows. It is not enough that $P$ is abelian, as $A_5$ shows for $p = 2$, where $N_G(P) \cong A_4$. Neither group has a normal 2-complement.
 
 ## The smallest prime
 
@@ -66,7 +66,7 @@ Let $p$ be the smallest prime divisor of $|G|$, and let the Sylow $p$-subgroups 
 Let $P$ be a Sylow $p$-subgroup of order $p^e$. By @prop:hom-aut-cyclic the group $\operatorname{Aut}(P)$ has order $p^{e-1}(p-1)$. The index $|N_G(P) : C_G(P)|$ divides this number and is prime to $p$, so it divides $p - 1$. It also divides $|G|$, and all prime divisors of $|G|$ are at least $p$. So the index is 1, and @thm:tnsf-burnside applies.
 :::
 
-For $p = 2$ this contains @prop:tnsf-regular-sign, and more: the kernel now has odd order. The next corollary uses Sylow subgroups that are not cyclic.
+For $p = 2$ this gives again the normal subgroup of index 2 from @prop:tnsf-regular-sign, and more: there is a normal subgroup of odd order $|G : P|$. The next corollary uses Sylow subgroups that are not cyclic.
 
 ::: corollary cor:tnsf-eight-or-twelve (Eight or twelve) {lean="none: not in Mathlib"}
 Let $G$ be a finite nonabelian simple group, and let $p$ be the smallest prime divisor of $|G|$. Then $p^3$ divides $|G|$, or $p = 2$ and 12 divides $|G|$. In particular, if $|G|$ is even, then it is divisible by 8 or by 12.
@@ -83,7 +83,7 @@ By @thm:tnsf-burnside $N_G(P) \ne C_G(P)$. So there is a prime $q$ that divides 
 The order of $A_5$ is $60 = 4 \cdot 15$, not divisible by 8. The order of $\mathrm{GL}_3(2)$ is $168 = 8 \cdot 21$. By the odd order theorem the order of a nonabelian simple group is always even [@feitthompson1963], but we do not use this here.
 
 ::: example ex:tnsf-order-495 (The order 495)
-Let $|G| = 495 = 9 \cdot 5 \cdot 11$. The number of Sylow 11-subgroups divides 45 and is 1 modulo 11, so it is 1 or 45. In the second case a Sylow 11-subgroup $P$ has $|N_G(P)| = 11$, so $N_G(P) = P$ is abelian. By @thm:tnsf-burnside there is a normal subgroup of order 45. In both cases $G$ is not simple. Without Burnside's theorem one has to count: 45 subgroups of order 11 contain 450 elements of order 11, and only 45 elements are left. They do not yet form a subgroup. That they do is the statement of the theorem.
+Let $|G| = 495 = 9 \cdot 5 \cdot 11$. The number of Sylow 11-subgroups divides 45 and is 1 modulo 11, so it is 1 or 45. In the second case a Sylow 11-subgroup $P$ has $|N_G(P)| = 11$, so $N_G(P) = P$ is abelian. By @thm:tnsf-burnside there is a normal subgroup of order 45. In both cases $G$ is not simple. Without Burnside's theorem one has to count: 45 subgroups of order 11 contain 450 elements of order 11, and only 45 elements are left. The count does not show that they form a subgroup. The theorem shows it.
 :::
 
 ::: check chk:tnsf-burnside

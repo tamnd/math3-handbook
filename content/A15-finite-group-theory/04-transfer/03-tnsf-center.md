@@ -88,7 +88,7 @@ One of the three corrections is $-1$, see @fig:tnsf-gauss. So $m = 1$, and 3 is 
 The six units modulo 7 as three pairs $\{s, -s\}$. The upper number of each pair is the representative. The arrows show the multiplication by 3 on the representatives. Two arrows end on a representative, and the dashed one ends on the lower number 6, with correction $-1$.
 :::
 
-The method also works for a general prime. For $a = 2$ the number $m$ counts the $s \in S$ with $2s > (p-1)/2$. This number is even if and only if $p$ is 1 or 7 modulo 8. So 2 is a square modulo $p$ for exactly these odd primes $p$.
+The method also works for a general prime. For $a = 2$ the number $m$ counts the $s \in S$ with $2s > (p-1)/2$. For $p = 8k + 1$, $8k + 3$, $8k + 5$ and $8k + 7$ it is $2k$, $2k + 1$, $2k + 1$ and $2k + 2$. Hence it is even if and only if $p$ is 1 or 7 modulo 8. So 2 is a square modulo $p$ for exactly these odd primes $p$.
 
 ::: check chk:tnsf-center
 1. The center of $D_4$ has order 2. Which homomorphism from $D_4$ to its center does @thm:tnsf-center give? Is $g \mapsto g^2$ a homomorphism too?

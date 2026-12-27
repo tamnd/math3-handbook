@@ -2,7 +2,7 @@
 title: The transfer
 ---
 
-Let $H$ be a subgroup of $G$. If we replace each element of $G$ by a representative of its coset, we make an error in $H$. The transfer is the product of these errors. One coset gives a number that depends on a choice, but over all cosets the choices cancel. For this the errors must commute, so we compute in the abelian group $H/H'$.
+Let $H$ be a subgroup of $G$. If we replace each element of $G$ by a representative of its coset, we make an error in $H$. The transfer is the product of these errors. One coset gives an element of $H$ that depends on a choice, but over all cosets the choices cancel. For this the errors must commute, so we compute in the abelian group $H/H'$.
 
 In this section $G$ may be infinite. Only the index of $H$ must be finite.
 
