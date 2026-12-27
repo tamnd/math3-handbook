@@ -38,7 +38,7 @@ def opening(a, b):
     a.view(-1.35, 1.35, -1.3, 1.35)
     P = [at(90 - 72 * i) for i in range(5)]
     for i, j in PAIRS:
-        a.segment(P[i], P[j], color="accent" if (i, j) in CUT else "ink", width=1.1,
+        a.segment(P[i], P[j], color="series1" if (i, j) in CUT else "ink", width=1.1,
                   dash="solid" if (i, j) in CUT else "dashed")
     for i, p in enumerate(P):
         if SPLIT[i] == 0:

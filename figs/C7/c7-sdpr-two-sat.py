@@ -38,7 +38,7 @@ ALT = ("Two panels. (a) A circle with three arrows from its center. The arrow v_
 def two_sat(a, b):
     for c in (a, b):
         c.view(-1.4, 1.4, -1.2, 1.35)
-    a.region([at(LINE + k) for k in range(181)], color="accent", k=0.8)
+    a.region([at(LINE + k) for k in range(181)], color="series1", k=0.8)
     a.circle((0, 0), 1, color="muted", width=0.5)
     a.segment(at(LINE, 1.25), at(LINE + 180, 1.25), color="ink", width=0.9, dash="dashed")
     for c, x, y in ((a, A, B), (b, 150, 30)):

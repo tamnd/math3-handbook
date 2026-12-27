@@ -74,7 +74,7 @@ def low_rank(a, b):
         for q in cube:
             if p < q and sum(s != t for s, t in zip(p, q)) == 1:
                 a.segment(flat(p), flat(q), color="light", width=0.6)
-    a.polygon(hull([flat(p) for p in SURFACE]), fill="accent!14", color="muted", width=0.8)
+    a.polygon(hull([flat(p) for p in SURFACE]), fill="series1!14", color="muted", width=0.8)
     for i in range(4):
         for j in range(i):
             p, q = np.array(CORNERS[i], float), np.array(CORNERS[j], float)

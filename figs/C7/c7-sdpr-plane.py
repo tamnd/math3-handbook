@@ -45,7 +45,7 @@ ALT = ("Two panels. (a) A shaded plane in space through the common start of thre
 
 @figure("c7-sdpr-plane", size=(WIDE, 2.4), panels=2, share=False, view=(-60, 16), alt=ALT)
 def plane(a, b):
-    a.polygon3(plane_patch(G, 0, (0, 0, 0), 1.05), fill="accent", k=0.75, opacity=0.7, edge="muted")
+    a.polygon3(plane_patch(G, 0, (0, 0, 0), 1.05), fill="series3", k=0.75, opacity=0.7, edge="muted")
     a.arrow3((0, 0, 0), tuple(G), color="ink", width=1.1, label="g", pos="above")
     a.arrow3((0, 0, 0), tuple(U), color="series1", width=1.2, label="u", pos="right")
     a.arrow3((0, 0, 0), tuple(V), color="series2", width=1.2, label="v", pos="right")

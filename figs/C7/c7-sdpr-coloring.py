@@ -52,4 +52,4 @@ def coloring(a, b):
     for d in DEG:
         b.point(at(d), color="ink", r=2.3)
     for k, d in MIDDLE.items():
-        b.label(at(d, 1.17 if k in (2, 4) else 0.62 if k == 1 else 0.7), str(k), pos="center", color="accent")
+        b.label(at(d, 1.17 if k in (2, 4) else 0.62 if k == 1 else 0.7), str(k), pos="center", color="ink")
