@@ -1094,6 +1094,8 @@ symbols:
         meaning: the exponent of a bound on increments, such as the index of fractional Brownian motion
       - scope: P4/09-gaussian-processes
         meaning: the Hurst index of fractional Brownian motion
+      - scope: P6/07-girsanov
+        meaning: 'the Cameron-Martin space of absolutely continuous h with h(0) = 0 and h'' in L^2[0, 1]'
       - scope: N9/09-hamilton-jacobi-equation
         meaning: the Hamiltonian, a function of the slope p
       - scope: T2/07-unit-theorem
@@ -11135,6 +11137,9 @@ symbols:
     meaning: the Wiener measure on the space of continuous paths
     concept: wiener-measure
     volume: P3
+  - latex: '\mathbb{W}_h'
+    meaning: 'the law of B + h on C[0, 1] for a function h of the Cameron-Martin space'
+    volume: P6
   # P3 Probability Theory, Chapter 1, symbol tables
   - latex: 'F^{-1}(.)'
     meaning: the quantile function, the least x with F(x) \ge u

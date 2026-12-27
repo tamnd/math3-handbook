@@ -59,7 +59,7 @@ with respect to the law of $(B_s)_{s \le t}$. Show that this density process is 
 :::
 
 ::: exercise exr:girs-uniqueness-time {level=3}
-Let $b \colon [0, \infty) \times \mathbb{R}^d \to \mathbb{R}^d$ be Borel and bounded. Adapt the proof of @thm:girs-weak-existence to show that $dX_t = b(t, X_t) \, dt + dB_t$ has a weak solution from each $x$, with uniqueness in law. Which step needs @lem:wsol-law with a time-dependent integrand, and how can it be avoided by adding the time as a coordinate?
+Let $b \colon [0, \infty) \times \mathbb{R}^d \to \mathbb{R}^d$ be Borel and bounded. Adapt the proof of @thm:girs-weak-existence to show that $dX_t = b(t, X_t) \, dt + dB_t$ has a weak solution from each $x$, with uniqueness in law. Two steps of the proof use that $b$ does not depend on $t$. Replace the step through @thm:wsol-equivalence by a direct check that $X_t - x - \int_0^t b(s, X_s) \, ds$ is a Brownian motion under $\mathbb{Q}$, and apply @lem:wsol-law to the process $(t, X_t)$ in $\mathbb{R}^{1 + d}$.
 :::
 
 ::: exercise exr:girs-entropy {level=3}
@@ -69,7 +69,7 @@ Use that $I_h$ has the law $N(\lVert h \rVert_H^2, \lVert h \rVert_H^2)$ under $
 :::
 
 ::: exercise exr:girs-benes {level=4}
-Let $b \colon [0, T] \times \mathbb{R} \to \mathbb{R}$ be Borel with $\lvert b(t, x) \rvert \le K (1 + \lvert x \rvert)$. Show that $\mathcal{E}(\int b(s, B_s) \, dB_s)$ is a martingale on $[0, T]$. Cut $[0, T]$ into intervals of length $\delta$ so small that Novikov's condition holds on each, conditionally on the start, with the bound $\mathbb{E} \, e^{c \sup_{s \le T} B_s^2} < \infty$ for small $c$, and join the pieces with the tower rule. This is Beneš's criterion [@benes1971].
+Let $b \colon [0, T] \times \mathbb{R} \to \mathbb{R}$ be Borel with $\lvert b(t, x) \rvert \le K (1 + \lvert x \rvert)$. Show that $\mathcal{E}(\int b(s, B_s) \, dB_s)$ is a martingale on $[0, T]$. Cut $[0, T]$ into intervals of length $\delta$ so small that Novikov's condition holds for the increments of the integral on each, with the bound $\mathbb{E} \, e^{c \sup_{s \le T} B_s^2} < \infty$ for $c < 1/(2T)$, and join the pieces with the tower rule. This is Beneš's criterion [@benes1971].
 :::
 
 ::: exercise exr:girs-compute {level=2 compute=true}
