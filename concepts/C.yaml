@@ -6652,6 +6652,12 @@
     vi: phép biến đổi Fujisaki-Okamoto
   home: C9/11-post-quantum/05-pqcs-fo
   prerequisites: [security-game, hash-function]
+- id: ml-kem
+  term:
+    en: ML-KEM
+    vi: ML-KEM
+  home: C9/11-post-quantum/04-pqcs-ml-kem
+  prerequisites: [module-lwe, key-encapsulation-mechanism]
 - id: fiat-shamir-with-aborts
   term:
     en: Fiat-Shamir with aborts

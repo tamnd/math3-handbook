@@ -24,6 +24,12 @@ $$ M_a = \begin{pmatrix} 1 & 0 & 0 & -2 \\ 2 & 1 & 0 & 0 \\ 0 & 2 & 1 & 0 \\ 0 &
 3. For $j = 3$ the powers $\psi^{-6i}$ are $1, 4, 16, 13$. The sum is $4 \cdot 1 + 0 \cdot 4 + 15 \cdot 16 + 2 \cdot 13 = 270 \equiv 15$. The factor is $n^{-1} \psi^{-3} = 13 \cdot 9^3 \equiv 8$, and $8 \cdot 15 = 120 \equiv 1$. This is the coefficient of $X^3$ in $1 + 6X + X^3$.
 :::
 
+::: answer chk:pqcs-ml-kem
+1. For ML-KEM-512, $k = 2$, $d_u = 10$ and $d_v = 4$. The part $c_1$ has $2 \cdot 256 = 512$ numbers of 10 bits, so 640 bytes, and $c_2$ has 256 numbers of 4 bits, so 128 bytes. The ciphertext has $768 = 32(10 \cdot 2 + 4)$ bytes.
+2. $\mathrm{Compress}_1(24) = \lfloor 48/97 + \frac12 \rfloor \bmod 2 = 0$, since $48/97 + \frac12 < 1$. And $\mathrm{Compress}_1(25) = 1$, since $1 \le 50/97 + \frac12 < 2$. This agrees with the range from 25 to 72 in the example.
+3. The instance gives $\mathcal{B}_1$ the values $u$ and $v_0$, and these already contain $y$. It only adds $\lceil q/2 \rfloor m_\beta$ and compresses, and both steps are public functions that need no secret.
+:::
+
 ::: answer chk:pqcs-fo
 1. The term $2Q\delta$ is there because the scheme may fail, and the term $Q/(\lvert \mathcal{M} \rvert - 1)$ because the set of messages may be small.
 2. The pair is $(1925, 1150)$, the ciphertext of $530$ with the coins $458$. It decrypts to $1150 \cdot 1925^{-123} \equiv 530$. The second encryption gives $(1777, 930)$, which is different, so the decapsulation returns $H'(s, (1925, 1150))$.
