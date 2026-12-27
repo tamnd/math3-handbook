@@ -112,7 +112,7 @@ The set of all pairs $\langle \varphi, c \rangle$ of a 3-CNF $\varphi$ and its e
 :::
 
 ::: proof
-Let $N$ be the length of the input, and let $\varphi$ have $n \geq 1$ variables and $m$ clauses. Remove repeated literals in a clause, and each clause that contains a variable and its negation. This changes no value. Now $n, m \leq N$, and $\hat\varphi$ has degree at most $m \leq N$ in each variable. If $c > 2^n$, the verifier rejects.
+Let $N$ be the length of the input, and let $\varphi$ have $n \geq 1$ variables and $m$ clauses. Remove repeated literals in a clause, and each clause that contains a variable and its negation. This changes no value. Now $n, m \leq N$, and $\hat\varphi$ has degree at most $N$ in each variable. If $c > 2^n$, the verifier rejects.
 
 *The primes.* The verifier finds the $n$ smallest primes above $6 N^2$ by trial division. By @lem:spcx-primes with $64 N^3$, there are at least
 $$ \frac{64 N^3}{\log (128 N^3)} = \frac{64 N^3}{7 + 3 \log N} \geq 7 N^2 $$
@@ -123,7 +123,7 @@ primes up to $128 N^3$. At most $6N^2$ of them are not above $6N^2$, and $7N^2 -
 *Completeness.* If $c$ is right, then it is right modulo each prime.
 
 *Soundness.* Let $c$ be wrong and let $c'$ be the right number. Then $0 < |c - c'| \leq 2^n$. The product of the $n$ primes is more than $2^n$, so it does not divide $c - c'$. The primes are different, so one of them does not divide $c - c'$. For this prime the claim is false, and by @thm:ipsp-sum-check its run accepts with probability at most
-$$ 2 \cdot \frac{n m}{p} \leq \frac{2 N^2}{6 N^2} = \frac13 , $$
+$$ 2 \cdot \frac{n N}{p} \leq \frac{2 N^2}{6 N^2} = \frac13 , $$
 with the factor $2$ for random points from coins.
 :::
 
@@ -132,15 +132,15 @@ The bound $\frac{nd}{p}$ is worth nothing if $p \leq nd$. A formula with many cl
 :::
 
 ::: corollary cor:ipsp-ph (The hierarchy has interactive proofs) {lean="none: Mathlib has no such classes"}
-$\mathrm{P}^{\#\mathrm{P}} \subseteq \mathrm{IP}$. So $\mathrm{PH} \subseteq \mathrm{IP}$, and each set in $\mathrm{coNP}$ has an interactive proof.
+$\mathrm{P}^{\mathrm{\#P}} \subseteq \mathrm{IP}$. So $\mathrm{PH} \subseteq \mathrm{IP}$, and each set in $\mathrm{coNP}$ has an interactive proof.
 :::
 
 ::: proof
-Let a machine $M$ decide $A$ in polynomial time with questions to a function $g \in \#\mathrm{P}$ (@def:shrp-reductions). On inputs of length $n$ it asks at most $t = t(n)$ questions, $t \geq 1$, and later questions may depend on earlier answers. The verifier runs $M$ itself. When $M$ asks for $g(w)$, the verifier computes a 3-CNF $\varphi_w$ with exactly $g(w)$ satisfying assignments (@thm:shrp-sharp-sat). The prover sends a number $c$ and proves $\langle \varphi_w, c \rangle$ with the protocol of @thm:ipsp-sharp-sat. They repeat this proof for the same $c$ with new coins, $\lceil \log 3t \rceil$ times. The verifier rejects if a run fails. Otherwise it gives $c$ to $M$ as the answer and goes on. At the end it accepts if $M$ accepts.
+Let a machine $M$ decide $A$ in polynomial time with questions to a function $g \in \mathrm{\#P}$ (@def:shrp-reductions). On inputs of length $n$ it asks at most $t = t(n)$ questions, $t \geq 1$, and later questions may depend on earlier answers. The verifier runs $M$ itself. When $M$ asks for $g(w)$, the verifier computes a 3-CNF $\varphi_w$ with exactly $g(w)$ satisfying assignments (@thm:shrp-sharp-sat). The prover sends a number $c$ and proves $\langle \varphi_w, c \rangle$ with the protocol of @thm:ipsp-sharp-sat. They repeat this proof for the same $c$ with new coins, $\lceil \log 3t \rceil$ times. The verifier rejects if a run fails. Otherwise it gives $c$ to $M$ as the answer and goes on. At the end it accepts if $M$ accepts.
 
 The honest prover always convinces the verifier for $x \in A$. Let $x \notin A$. If each accepted number $c$ is right, then $M$ gets the true answers and rejects. For each question, whatever happened before, a wrong $c$ is accepted with probability at most $3^{-\lceil \log 3t \rceil} \leq \frac{1}{3t}$. So a wrong number is accepted at some question with probability at most $\frac13$.
 
-By @thm:shrp-toda, $\mathrm{PH} \subseteq \mathrm{P}^{\#\mathrm{P}}$, and $\mathrm{coNP} \subseteq \mathrm{PH}$.
+By @thm:shrp-toda, $\mathrm{PH} \subseteq \mathrm{P}^{\mathrm{\#P}}$, and $\mathrm{coNP} \subseteq \mathrm{PH}$.
 :::
 
 For a set in $\mathrm{coNP}$ no theorem of Toda is needed: a formula is not satisfiable exactly if its count is $0$. The steps of this section do not relativize as they stand. The verifier needs $\hat\varphi$ at a point outside $\{0, 1\}^n$, and an oracle answers only questions about words. The next two sections return to this.

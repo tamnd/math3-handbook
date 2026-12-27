@@ -23,4 +23,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-You need quantified formulas and $\mathrm{PSPACE}$ (@sec:spcx-tqbf), the polynomial hierarchy and its oracles (@sec:phie-levels), classes with coins (@sec:bppr-classes), small circuits (@sec:ckts-advice), and from Chapter 7 the class $\#\mathrm{P}$ (@sec:shrp-class) and random equations (@sec:shrp-unique). From P1 and P3 you need independent events, the expectation, and the inequality of Hoeffding.
+You need quantified formulas and $\mathrm{PSPACE}$ (@sec:spcx-tqbf), the polynomial hierarchy and its oracles (@sec:phie-levels), classes with coins (@sec:bppr-classes), small circuits (@sec:ckts-advice), and from Chapter 7 the class $\mathrm{\#P}$ (@sec:shrp-class) and random equations (@sec:shrp-unique). From P1 and P3 you need independent events, the expectation, and the inequality of Hoeffding.
