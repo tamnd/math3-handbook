@@ -19,9 +19,7 @@ $$ f_l = \sum_i c_{li}g_i \qquad (l = 1, \dots, s) . $$ {#eq:ochr-transfer}
 
 Then $\beta f_l = 0$, so $f_l$ is a section of $\mathcal{F}$. An element of $\mathcal{F}_x$ is a sum $\sum_i a_ig_i$ with $\sum_i a_i \, \beta g_i = 0$. So $a = \sum_l b_lc_l$ with $b_l \in \mathcal{A}_x$, and the element is $\sum_l b_lf_l$. Hence $\mathcal{F}$ is of finite type. Sections of $\mathcal{F}$ over $U$ are also sections of $\mathcal{G}$, with the same relations. So their sheaf of relations is of finite type.
 
-*(b) Let $\mathcal{F}$ and $\mathcal{G}$ be coherent.* The images of generators of $\mathcal{G}$ generate $\mathcal{H}$. Let $h_1, \dots, h_p$ be sections of $\mathcal{H}$ near $a$. On a smaller neighborhood $h_i = \beta g_i$ with sections $g_i$ of $\mathcal{G}$. Let $f_1, \dots, f_q$ generate $\mathcal{F}$ near $a$. For $a_i \in \mathcal{A}_x$ we have $\sum_i a_ih_i = 0$ exactly if $\sum_i a_ig_i \in \mathcal{F}_x$, that is, exactly if there are $b_j \in \mathcal{A}_x$ with
-
-$$ \sum_i a_ig_i + \sum_j b_jf_j = 0 . $$ {#eq:ochr-lift}
+*(b) Let $\mathcal{F}$ and $\mathcal{G}$ be coherent.* The images of generators of $\mathcal{G}$ generate $\mathcal{H}$. Let $h_1, \dots, h_p$ be sections of $\mathcal{H}$ near $a$. On a smaller neighborhood $h_i = \beta g_i$ with sections $g_i$ of $\mathcal{G}$. Let $f_1, \dots, f_q$ generate $\mathcal{F}$ near $a$. For $a_i \in \mathcal{A}_x$ we have $\sum_i a_ih_i = 0$ exactly if $\sum_i a_ig_i \in \mathcal{F}_x$, that is, exactly if there are $b_j \in \mathcal{A}_x$ with $\sum_i a_ig_i + \sum_j b_jf_j = 0$.
 
 So $\mathcal{R}(h_1, \dots, h_p)$ is the image of $\mathcal{R}(g_1, \dots, g_p, f_1, \dots, f_q)$ under the projection to the first $p$ components. The second sheaf is of finite type, and so is its image.
 
@@ -57,8 +55,6 @@ Let $\mathcal{F}$ and $\mathcal{G}$ be coherent sheaves on $X$.
 6. With generators $s_1, \dots, s_p$ near a point, $\operatorname{Ann} \mathcal{F}$ is the kernel of $\mathcal{O} \to \mathcal{F}^p$, $h \mapsto (hs_1, \dots, hs_p)$. Its stalk consists of the germs that annihilate the generators of $\mathcal{F}_x$. The sheaf $(\mathcal{F} : g)$ is the kernel of $\mathcal{G} \to \mathcal{G}/\mathcal{F}$, $s \mapsto gs$.
 7. The sheaves $(\mathcal{F} : g^N)$ increase with $N$. The module $\mathcal{G}_a$ is finitely generated over the Noetherian ring $\mathcal{O}_a$, so the chain of the stalks at $a$ becomes constant, say from $N_0$ on. By part 3 of @lem:ochr-near $(\mathcal{F} : g^{N_0}) = (\mathcal{F} : g^{N_0 + 1})$ on a neighborhood $U$ of $a$. Since $(\mathcal{F} : g^{N + 1}) = \bigl((\mathcal{F} : g^N) : g\bigr)$, the chain is constant on $U$ from $N_0$ on.
 :::
-
-Part 7 contains a finiteness that the stalks do not give: one number $N_0$ serves for all points of $U$.
 
 A coherent sheaf has a number at each point. The *fiber* of $\mathcal{F}$ at $x$ is the vector space $\mathcal{F}(x) = \mathcal{F}_x/\mathfrak{m}_x\mathcal{F}_x$. By Nakayama's lemma (@thm:jrad-nakayama, @cor:jrad-lift-generators) its dimension is the least number of generators of $\mathcal{F}_x$. The *support* of $\mathcal{F}$ is the set of the points $x$ with $\mathcal{F}_x \ne 0$.
 

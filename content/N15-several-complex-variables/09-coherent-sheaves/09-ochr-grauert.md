@@ -2,11 +2,7 @@
 title: Proper maps
 ---
 
-For a finite map the direct image of a coherent sheaf is coherent. For a proper map with fibers of positive dimension this is still true, and it holds for more sheaves. Let $F : X \to Y$ be a holomorphic map and $\mathcal{F}$ a coherent sheaf on $X$. For $q \ge 0$ let $R^qF_\ast\mathcal{F}$ be the sheaf on $Y$ that is associated with
-
-$$ V \mapsto H^q(F^{-1}(V), \mathcal{F}) , $$ {#eq:ochr-higher}
-
-the [[sheaf-cohomology|cohomology]] of $\mathcal{F}$ over $F^{-1}(V)$ (@def:drvf-sheaf-cohomology). For $q = 0$ this is $F_\ast\mathcal{F}$.
+For a finite map the direct image of a coherent sheaf is coherent. For a proper map with fibers of positive dimension this is still true, and it holds for more sheaves. Let $F : X \to Y$ be a holomorphic map and $\mathcal{F}$ a coherent sheaf on $X$. For $q \ge 0$ let $R^qF_\ast\mathcal{F}$ be the sheaf on $Y$ that is associated with $V \mapsto H^q(F^{-1}(V), \mathcal{F})$, the [[sheaf-cohomology|cohomology]] of $\mathcal{F}$ over $F^{-1}(V)$ (@def:drvf-sheaf-cohomology). For $q = 0$ this is $F_\ast\mathcal{F}$.
 
 ::: theorem thm:ochr-grauert (Direct images under proper maps) {lean="none: stated without proof, Mathlib has no coherent analytic sheaves"}
 Let $F : X \to Y$ be a proper holomorphic map of complex spaces, and let $\mathcal{F}$ be a coherent sheaf on $X$. Then all sheaves $R^qF_\ast\mathcal{F}$ with $q \ge 0$ are coherent on $Y$.

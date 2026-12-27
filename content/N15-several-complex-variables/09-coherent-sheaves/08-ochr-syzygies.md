@@ -2,17 +2,15 @@
 title: Resolutions
 ---
 
-A finitely generated module $M$ over $\mathcal{O}_n$ has generators, the generators have relations, and the relations are again a finitely generated module. We can continue: relations between the relations, and so on. This gives an exact sequence
+A finitely generated module $M$ over $\mathcal{O}_n$ has generators, the generators have relations, and the relations are again a finitely generated module. We can continue, and this gives an exact sequence
 
 $$ \cdots \longrightarrow F_2 \xrightarrow{\ d_2\ } F_1 \xrightarrow{\ d_1\ } F_0 \longrightarrow M \longrightarrow 0 , \qquad F_i = \mathcal{O}_n^{p_i} , $$ {#eq:ochr-free-resolution}
 
-a [[free-resolution|free resolution]] of $M$. We show that it stops after $n$ steps if each list of generators is as short as possible. The reason is a second way to compute the numbers $p_i$, with a resolution of $\mathbb{C}$ in place of $M$.
+a *free resolution* of $M$. We show that it stops after $n$ steps if each list of generators is as short as possible. The reason is a second way to compute the numbers $p_i$, with a resolution of $\mathbb{C}$ in place of $M$.
 
-*The resolution of $\mathbb{C}$.* We regard $\mathbb{C} = \mathcal{O}_n/\mathfrak{m}_n$ as a module. The ring $\mathcal{O}_n/(z_1, \dots, z_i) \cong \mathcal{O}_{n - i}$ has no zero divisors, and $z_{i + 1}$ is not $0$ in it. So $z_1, \dots, z_n$ is a [[regular-sequence|regular sequence]]. By @thm:exto-koszul-regular the [[koszul-complex|Koszul complex]] $K(z_1, \dots, z_n)$ is a free resolution of $\mathbb{C}$. Its module in degree $i$ has rank $\binom{n}{i}$, so its length is $n$. For $n = 2$ it is
+*The resolution of $\mathbb{C}$.* We regard $\mathbb{C} = \mathcal{O}_n/\mathfrak{m}_n$ as a module. The ring $\mathcal{O}_n/(z_1, \dots, z_i) \cong \mathcal{O}_{n - i}$ has no zero divisors, and $z_{i + 1}$ is not $0$ in it. So multiplication by $z_{i + 1}$ is injective on it for $i = 0, \dots, n - 1$: the coordinates form a *regular sequence*. By @thm:exto-koszul-regular the [[koszul-complex|Koszul complex]] $K(z_1, \dots, z_n)$ is a free resolution of $\mathbb{C}$. Its module in degree $i$ has rank $\binom{n}{i}$, so its length is $n$. For $n = 2$ it is
 
 $$ 0 \longrightarrow \mathcal{O}_2 \xrightarrow{\ \binom{-w}{z}\ } \mathcal{O}_2^2 \xrightarrow{\ (z, \, w)\ } \mathcal{O}_2 \longrightarrow \mathbb{C} \longrightarrow 0 . $$ {#eq:ochr-koszul-two}
-
-This is @eq:ochr-pair with a new name: the relations of $(z, w)$ are the multiples of one vector.
 
 ::: figure fig:ochr-koszul {fig=n15-ochr-koszul width=1.0 panels=2}
 The Koszul complex for $n = 2$. Left: the monomials $z^iw^j$. The multiples of $z$ and the multiples of $w$ overlap in the multiples of $zw$. Right: the numbers of monomials of degree $m$ in the three modules, for $m = 3$.

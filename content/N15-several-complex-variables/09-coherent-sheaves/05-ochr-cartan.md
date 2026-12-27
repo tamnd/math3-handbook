@@ -59,16 +59,12 @@ So $H$ vanishes at all points of $A \cap P$ over $V'$. Let $z' \in V'$ with $\de
 It follows that $\delta^NEf \in \mathcal{F}_x$. Since $E$ is a unit, $\delta^Nf \in \mathcal{F}_x$.
 :::
 
-The curve in the next example shows all parts of the proof.
-
 ::: example ex:ochr-cartan (A space curve)
 Let $A \subseteq \mathbb{C}^3$ be the image of $t \mapsto (t^2, t^3, t^5)$. Here $d = 1$ and $z' = z_1$. The equations of the parametrization theorem are
 
 $$ W_2 = z_2^2 - z_1^3 , \quad W_3 = z_3^2 - z_1^5 , \quad \delta = 4z_1^3 , \quad \delta z_3 - Q_3 = 4z_1^3z_3 - 4z_1^4z_2 . $$ {#eq:ochr-curve-equations}
 
-For the last one note $4t^6 \cdot t^5 = 4t^8 \cdot t^3$. The proof gives $N = k_3 - 1 = 1$. On the curve also $z_3 = z_1z_2$. We claim
-
-$$ \mathcal{I}_A = (z_2^2 - z_1^3, \; z_3 - z_1z_2) . $$ {#eq:ochr-curve-ideal}
+For the last one note $4t^6 \cdot t^5 = 4t^8 \cdot t^3$. The proof gives $N = k_3 - 1 = 1$. On the curve also $z_3 = z_1z_2$. We claim $\mathcal{I}_A = (z_2^2 - z_1^3, \; z_3 - z_1z_2)$.
 
 Indeed, modulo $z_3 - z_1z_2$ each germ is a germ in $z_1, z_2$. It must vanish on the cusp $z_2^2 = z_1^3$, so it is a multiple of $z_2^2 - z_1^3$ by @thm:aset-hypersurface. This argument holds at each point.
 

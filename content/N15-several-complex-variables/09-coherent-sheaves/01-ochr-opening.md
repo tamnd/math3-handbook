@@ -2,9 +2,7 @@
 title: Relations
 ---
 
-Let $f_1, \dots, f_q$ be holomorphic functions on an open set $\Omega \subseteq \mathbb{C}^n$. A *relation* between them on an open set $U \subseteq \Omega$ is a vector $(a_1, \dots, a_q)$ of holomorphic functions on $U$ with
-
-$$ a_1f_1 + a_2f_2 + \dots + a_qf_q = 0 \quad \text{on } U . $$ {#eq:ochr-relation}
+Let $f_1, \dots, f_q$ be holomorphic functions on an open set $\Omega \subseteq \mathbb{C}^n$. A *relation* between them on an open set $U \subseteq \Omega$ is a vector $(a_1, \dots, a_q)$ of holomorphic functions on $U$ with $a_1f_1 + a_2f_2 + \dots + a_qf_q = 0$.
 
 If $a$ and $b$ are relations and $h$ is holomorphic on $U$, then $a + b$ and $ha$ are relations. So the relations on $U$ form a module over the ring $\mathcal{O}(U)$. In the same way the relations between the germs of the $f_i$ at a point $c$ form a module over $\mathcal{O}_{n, c}$.
 
@@ -30,18 +28,12 @@ For the pair and the triple the answer is yes, by a direct computation. For $n =
 Smooth functions show that there is something to prove.
 
 ::: example ex:ochr-smooth (A smooth function with too many relations)
-Let $\varphi(x) = e^{-1/x}$ for $x > 0$ and $\varphi(x) = 0$ for $x \le 0$. This is a smooth function on $\mathbb{R}$. Let $\mathcal{E}_0$ be the ring of germs of smooth functions at $0$, and let
-
-$$ J = \{\psi \in \mathcal{E}_0 : \psi\varphi = 0\} $$ {#eq:ochr-smooth-ideal}
-
-be the relations of the one function $\varphi$. For $x > 0$ we have $\varphi(x) \ne 0$. So $J$ consists of the germs that are $0$ for all small $x > 0$. For example $\varphi(-x) \in J$, so $J \ne 0$.
+Let $\varphi(x) = e^{-1/x}$ for $x > 0$ and $\varphi(x) = 0$ for $x \le 0$. This is a smooth function on $\mathbb{R}$. Let $\mathcal{E}_0$ be the ring of germs of smooth functions at $0$, and let $J = \{\psi \in \mathcal{E}_0 : \psi\varphi = 0\}$ be the relations of the one function $\varphi$. For $x > 0$ we have $\varphi(x) \ne 0$. So $J$ consists of the germs that are $0$ for all small $x > 0$. For example $\varphi(-x) \in J$, so $J \ne 0$.
 
 Let $\psi \in J$. By continuity $\psi(0) = 0$, so $\psi = xg$ with a smooth $g$ by @prop:tgt-hadamard. For small $x > 0$ also $g(x) = 0$, so $g \in J$. Hence $J = xJ$. The germ $x$ is in the maximal ideal of the local ring $\mathcal{E}_0$. If $J$ had finitely many generators, then $J = 0$ by Nakayama's lemma (@thm:jrad-nakayama). So $J$ is not finitely generated.
 :::
 
 The curves on the right of @fig:ochr-relations are $\varphi$ and $\varphi(-x)$. From $\psi$ we get the relations $\psi/x, \psi/x^2, \dots$, and none of them is a multiple of the ones before.
-
-The next section gives names to these notions, for functions and for more general objects. Then we answer question 2.
 
 ::: check chk:ochr-opening
 1. Find two relations that generate all relations of the triple $(z, w, z + w)$ at each point of $\mathbb{C}^2$.

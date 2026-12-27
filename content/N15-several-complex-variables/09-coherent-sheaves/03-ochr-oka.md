@@ -13,17 +13,13 @@ This is **Oka's coherence theorem**. The case $p = 1$, for functions, is the sta
 We start with two functions of two variables, in the way in which the proof treats all cases.
 
 ::: example ex:ochr-oka (Relations of two polynomials in w)
-Let $W_1 = w^2 - z^2$ and $W_2 = w^2 - zw$ on $\mathbb{C}^2$. Both are Weierstrass polynomials in $w$ of degree $k = 2$. One relation is always there, the trivial relation
-
-$$ T = (W_2, -W_1) = (w^2 - zw, \; z^2 - w^2) . $$ {#eq:ochr-example-trivial}
+Let $W_1 = w^2 - z^2$ and $W_2 = w^2 - zw$ on $\mathbb{C}^2$. Both are Weierstrass polynomials in $w$ of degree $k = 2$. One relation is always there, the trivial relation $T = (W_2, -W_1)$.
 
 *Relations of degree less than 2.* Let $a_1 = \alpha + \beta w$ and $a_2 = \gamma + \varepsilon w$, where $\alpha, \beta, \gamma, \varepsilon$ are functions of $z$. In $a_1W_1 + a_2W_2 = 0$ we compare the coefficients of $w^3, w^2, w, 1$:
 
 $$ \beta + \varepsilon = 0 , \quad \alpha + \gamma - z\varepsilon = 0 , \quad -z^2\beta - z\gamma = 0 , \quad -z^2\alpha = 0 . $$ {#eq:ochr-example-system}
 
-This is a system of $2k = 4$ linear equations with coefficients in the functions of *one* variable. The last equation gives $\alpha = 0$. Then $\varepsilon = -\beta$ and $\gamma = -z\beta$, and the third equation holds. So the solutions are the multiples of
-
-$$ B = (w, \; -z - w) . $$ {#eq:ochr-example-small}
+This is a system of $2k = 4$ linear equations with coefficients in the functions of *one* variable. The last equation gives $\alpha = 0$. Then $\varepsilon = -\beta$ and $\gamma = -z\beta$, and the third equation holds. So the solutions are the multiples of $B = (w, -z - w)$.
 
 *All relations.* The proof below shows that $T$ and $B$ generate the relations at each point. Here even $T = (w - z) \cdot B$, since $W_1 = (w - z)(w + z)$ and $W_2 = (w - z)w$. So $B$ is enough.
 :::
@@ -50,11 +46,7 @@ A linear change of coordinates carries relations to relations. So by @lem:wprp-r
 
 $$ T_i = W_qe_i - W_ie_q \qquad (i = 1, \dots, q - 1) . $$ {#eq:ochr-trivial}
 
-*Step 3. Division at a point.* Let $c = (c', c_n) \in P$, and let $a = (a_1, \dots, a_q)$ be a relation of the $W_i$ at $c$. We write $R = \mathcal{O}_{n - 1, c'}$. Let $k'$ be the order of the zero of $W_q(c', \cdot)$ at $c_n$, with $k' = 0$ if there is no zero. By @thm:wprp-preparation at the point $c$ we have
-
-$$ W_q = W'W'' , $$ {#eq:ochr-split}
-
-where $W'$ is a Weierstrass polynomial of degree $k'$ in $z_n - c_n$ over $R$, and $W''$ is a unit of $\mathcal{O}_{n, c}$. By @cor:wprp-polynomial-quotient $W''$ is a polynomial in $z_n$ over $R$. Since $W_q$ and $W'$ are monic, $W''$ is monic of degree $k - k'$.
+*Step 3. Division at a point.* Let $c = (c', c_n) \in P$, and let $a = (a_1, \dots, a_q)$ be a relation of the $W_i$ at $c$. We write $R = \mathcal{O}_{n - 1, c'}$. Let $k'$ be the order of the zero of $W_q(c', \cdot)$ at $c_n$, with $k' = 0$ if there is no zero. By @thm:wprp-preparation at the point $c$ we have $W_q = W'W''$, where $W'$ is a Weierstrass polynomial of degree $k'$ in $z_n - c_n$ over $R$, and $W''$ is a unit of $\mathcal{O}_{n, c}$. By @cor:wprp-polynomial-quotient $W''$ is a polynomial in $z_n$ over $R$. Since $W_q$ and $W'$ are monic, $W''$ is monic of degree $k - k'$.
 
 For $i < q$ we divide by $W'$ (@thm:wprp-division): $a_i = q_iW' + r_i$, where $r_i \in R[z_n]$ has a degree less than $k'$. Since $W''$ is a unit at $c$, we can form
 
@@ -83,7 +75,7 @@ So $(x_{ij})$ is a relation between $kq$ vectors in $\mathcal{O}(P')^{2k}$. The 
 Step 3 for $k = 5$ and $k' = 2$. Left: the zeros of $W_q(c', \cdot)$ in the disc $D$. Two of them are at $c_n$ and belong to $W'$, the other three belong to $W''$. Right: the bounds for the degrees in $z_n$.
 :::
 
-The number of the generators and the neighborhood $Q'$ come from the functions $W_i$ on the whole polydisc $P$. The splitting $W_q = W'W''$ depends on the point $c$, and so do the quotients $q_i$. The generators do not depend on $c$. This is why one list serves for all points.
+The splitting $W_q = W'W''$ depends on the point $c$, and so do the quotients $q_i$. The generators do not depend on $c$. This is why one list serves for all points.
 
 In @ex:ochr-oka take $c = (1, 1)$. The trivial relation has $W_q = W_2 = w(w - z)$. Near $c$ the factor $W' = w - z$ is the Weierstrass polynomial, and $W'' = w$ is a unit. So $k' = 1$ and $k - k' = 1$.
 

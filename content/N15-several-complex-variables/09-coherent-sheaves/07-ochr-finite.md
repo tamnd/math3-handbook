@@ -35,9 +35,7 @@ For part 2 we need two facts on projections. We write $(y, t) \in E \times D$ wi
 ::: proof
 *1.* Let $K \subseteq E$ be compact. The zeros of $W(y, \cdot)$ with $y \in K$ are bounded, since the coefficients of $W$ are bounded on $K$. So the set $\{(y, t) : y \in K, \; W(y, t) = 0\}$ is compact, and it is in $K \times D$. Hence $\{W = 0\} \to E$ is proper, with at most $k$ points in each fiber.
 
-The sums $\sum_{j < k} b_jt^j$ give a homomorphism $\theta : \mathcal{O}_E^k \to p_\ast\mathcal{Q}$. Let $c \in E$, and let $t_1, \dots, t_l$ be the different zeros of $W(c, \cdot)$, with the orders $k_1, \dots, k_l$. Then $k_1 + \dots + k_l = k$. By @eq:ochr-finite-stalk
-
-$$ (p_\ast\mathcal{Q})_c = \prod_{i = 1}^{l} \mathcal{O}_{(c, t_i)}/(W) . $$ {#eq:ochr-fiber-product}
+The sums $\sum_{j < k} b_jt^j$ give a homomorphism $\theta : \mathcal{O}_E^k \to p_\ast\mathcal{Q}$. Let $c \in E$, and let $t_1, \dots, t_l$ be the different zeros of $W(c, \cdot)$, with the orders $k_1, \dots, k_l$. Then $k_1 + \dots + k_l = k$. By @eq:ochr-finite-stalk $(p_\ast\mathcal{Q})_c$ is the product of the rings $\mathcal{O}_{(c, t_i)}/(W)$.
 
 By @prop:wprp-free the factor with the number $i$ is a free module of rank $k_i$ over $R = \mathcal{O}_{E, c}$. So $\theta_c$ is a homomorphism between free modules of the same rank $k$. It is an isomorphism exactly if its determinant is a unit in $R$, that is, if $\theta_c$ is an isomorphism modulo $\mathfrak{m}_c$. Modulo $\mathfrak{m}_c$ it is the map
 
@@ -47,9 +45,7 @@ A polynomial in the kernel is divisible by $\prod_i (t - t_i)^{k_i}$, which has 
 
 *2. One variable.* Let $n = 1$ and write $t$ for $x$. By @prop:ochr-support the support is the set of the common zeros of the functions in $\operatorname{Ann} \mathcal{G}$. If all germs $h \in (\operatorname{Ann} \mathcal{G})_0$ had $h(0, t) = 0$ for all small $t$, then finitely many generators of $\operatorname{Ann} \mathcal{G}$ near $0$ would vanish at $(0, t)$ for all small $t$. These points would be in the support, against the hypothesis. So some $h \in (\operatorname{Ann} \mathcal{G})_0$ is regular in $t$. Let $W$ be its Weierstrass polynomial, of degree $k \ge 0$. Then $W \in (\operatorname{Ann} \mathcal{G})_0$ too.
 
-We choose a small polydisc $E \times B$, good for $W$, on which $W \cdot \mathcal{G} = 0$. Let $\mathcal{Q} = \mathcal{O}/(W)$ there. Then $\mathcal{G}$ is a sheaf of $\mathcal{Q}$-modules. By @lem:ochr-quotient it is coherent over $\mathcal{Q}$. So for small $E \times B$ there is an exact sequence as in @eq:ochr-presentation:
-
-$$ \mathcal{Q}^r \longrightarrow \mathcal{Q}^s \longrightarrow \mathcal{G} \longrightarrow 0 . $$ {#eq:ochr-q-presentation}
+We choose a small polydisc $E \times B$, good for $W$, on which $W \cdot \mathcal{G} = 0$. Let $\mathcal{Q} = \mathcal{O}/(W)$ there. Then $\mathcal{G}$ is a sheaf of $\mathcal{Q}$-modules. By @lem:ochr-quotient it is coherent over $\mathcal{Q}$. So for small $E \times B$ there is an exact sequence $\mathcal{Q}^r \to \mathcal{Q}^s \to \mathcal{G} \to 0$ as in @eq:ochr-presentation.
 
 All three sheaves live on the set $\{W = 0\}$, which is finite over $E$. By part 1 of @thm:ochr-finite the direct images form an exact sequence $p_\ast\mathcal{Q}^r \to p_\ast\mathcal{Q}^s \to p_\ast\mathcal{G} \to 0$. By part 1 of the lemma the first two sheaves are $\mathcal{O}_E^{kr}$ and $\mathcal{O}_E^{ks}$. So $p_\ast\mathcal{G}$ is coherent by @cor:ochr-calculus.
 
@@ -84,9 +80,7 @@ By @eq:ochr-finite-stalk the stalk of $F_\ast\mathcal{O}_X$ at $y$ is the produc
 :::
 
 ::: example ex:ochr-fibers (Three finite maps)
-*The square.* For $F(z) = z^2$ the graph is the set $W = t^2 - y = 0$. By part 1 of @lem:ochr-projection with $D = \mathbb{C}$
-$$ F_\ast\mathcal{O} = \mathcal{O} \oplus z\mathcal{O} , \qquad f(z) = g(z^2) + z \, h(z^2) , $$ {#eq:ochr-square}
-the parts of $f$ of even and odd degree. For $F(z, w) = (z^2, w^2)$ we use this twice, first for $z$ and then for $w$. The direct image is free with the basis $1, z, w, zw$. So $\nu = 4$ at each point. Over $(0, 0)$ there is one point with the ring $\mathbb{C}\{z, w\}/(z^2, w^2)$ of dimension 4.
+*The square.* For $F(z) = z^2$ the graph is the set $W = t^2 - y = 0$. By part 1 of @lem:ochr-projection with $D = \mathbb{C}$ we have $F_\ast\mathcal{O} = \mathcal{O} \oplus z\mathcal{O}$. On discs with center $0$ this is $f(z) = g(z^2) + z \, h(z^2)$, the parts of $f$ of even and odd degree. For $F(z, w) = (z^2, w^2)$ we use this twice, first for $z$ and then for $w$. The direct image is free with the basis $1, z, w, zw$. So $\nu = 4$ at each point. Over $(0, 0)$ there is one point with the ring $\mathbb{C}\{z, w\}/(z^2, w^2)$ of dimension 4.
 
 *A map of degree 4.* Let $F(z, w) = (z^2 - w, w^2 - z) = (a, b)$. We eliminate $w = z^2 - a$ and get
 
@@ -98,18 +92,12 @@ $$ z^4 + \tfrac12 z^2 - z + \tfrac{5}{16} = (z - \tfrac12)^2 (z^2 + z + \tfrac54
 
 So there are three points: $z = \frac12$ counts twice, and $z = -\frac12 \pm i$ count once. @fig:ochr-fiber shows the two fibers.
 
-*A map with a jump.* Let $X \subseteq \mathbb{C}^4$ be the union of the planes $z = w = 0$ and $u = v = 0$, with the reduced structure, and $F(z, w, u, v) = (z + u, w + v)$. Each plane goes to $\mathbb{C}^2$ bijectively. So $F$ is finite, and $\nu(y) = 2$ for $y \ne 0$. At $0$ the ideal of $X$ is $(zu, zv, wu, wv)$: a power series vanishes on both planes exactly if each of its monomials contains one of $z, w$ and one of $u, v$. In the fiber $u = -z$ and $v = -w$, so its ring is $\mathbb{C}\{z, w\}/(z^2, zw, w^2)$ and $\nu(0) = 3$. A function on $X$ near $0$ is a pair of functions $f, g$ on the two planes with the same value at $0$:
-
-$$ F_\ast\mathcal{O}_X = \{(f, g) \in \mathcal{O}^2 : f(0) = g(0)\} . $$ {#eq:ochr-two-planes}
-
-This sheaf is not free at $0$, and it needs the three generators $(1, 1)$, $(y_1, 0)$ and $(y_2, 0)$.
+*A map with a jump.* Let $X \subseteq \mathbb{C}^4$ be the union of the planes $z = w = 0$ and $u = v = 0$, with the reduced structure, and $F(z, w, u, v) = (z + u, w + v)$. Each plane goes to $\mathbb{C}^2$ bijectively. So $F$ is finite, and $\nu(y) = 2$ for $y \ne 0$. At $0$ the ideal of $X$ is $(zu, zv, wu, wv)$: a power series vanishes on both planes exactly if each of its monomials contains one of $z, w$ and one of $u, v$. In the fiber $u = -z$ and $v = -w$, so its ring is $\mathbb{C}\{z, w\}/(z^2, zw, w^2)$ and $\nu(0) = 3$. A function on $X$ near $0$ is a pair of functions $f, g$ on the two planes with $f(0) = g(0)$. So $F_\ast\mathcal{O}_X$ is not free at $0$, and it needs the three generators $(1, 1)$, $(y_1, 0)$ and $(y_2, 0)$.
 :::
 
 ::: figure fig:ochr-fiber {fig=n15-ochr-fiber width=1.0 panels=2}
 Fibers of $(z, w) \mapsto (z^2 - w, w^2 - z)$, drawn in the $z$-plane. Left: over $(0, 0)$ there are four simple points. Right: over $(-\frac14, -\frac14)$ one of the three points counts twice.
 :::
-
-The jump occurs although $F$ has two points over each $y \ne 0$ and the fiber over $0$ is one point. The number at $0$ is larger than the number of the points that come together there.
 
 ::: check chk:ochr-finite
 1. Why is the inclusion of the disc $\Delta = \{|z| < 1\}$ into $\mathbb{C}$ not finite? Find the stalk of the direct image of $\mathcal{O}_\Delta$ at $1$ and show that it is not finitely generated.
