@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-gmfn-digamma.py in Vietnamese.
+alt:
+  n23-gmfn-digamma: "Đồ thị của hàm digamma giữa -4 và 4. Các đường thẳng đứng nét đứt nằm tại 0, -1, -2 và -3 và tại hai đầu. Giữa hai đường kề nhau ở bên trái, đường cong đi lên từ dưới lên trên mà không bị chặn. Với x dương, đường cong đi lên từ phía dưới tại 0, qua một hình vuông nhỏ tại x = 1 nằm dưới trục, cắt độ cao 0 tại một chấm ở gần 1.46 rồi tăng chậm."

@@ -1,0 +1,3 @@
+# The labels of figs/F14/f14-hpfm-shear.py in Vietnamese.
+alt:
+  f14-hpfm-shear: "Hai hình vuông gồm 5 x 5 ô, với một mũi tên beta từ hình bên trái đến hình bên phải. Trong hình vuông bên trái, hàng y có một màu và có số y trong mỗi ô, từ 0 ở dưới cùng đến 4 ở trên cùng. Trong hình vuông bên phải, cột x được dời lên x ô, và phần ra khỏi phía trên quay lại ở phía dưới: đọc từ dưới lên, các cột là 0 1 2 3 4, rồi 4 0 1 2 3, rồi 3 4 0 1 2, rồi 2 3 4 0 1, rồi 1 2 3 4 0."
