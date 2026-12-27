@@ -20095,3 +20095,8 @@ symbols:
   - latex: 'X^{\mathrm{alg}}'
     meaning: 'the algebraic part of X, the union of all infinite connected semialgebraic subsets of X'
     volume: F8
+  # F8 Model Theory, Chapter 11
+  - latex: '\mathcal{L}^{\mathrm{Sk}}'
+    meaning: 'the language with a Skolem function for each formula'
+    concept: skolem-expansion
+    volume: F8
