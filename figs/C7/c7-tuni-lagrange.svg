@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure c7-tuni-lagrange from figs/C7/c7-tuni-lagrange.py, function lagrange; no label -->
-<metadata id="m3-figure">{"name": "c7-tuni-lagrange", "source": "figs/C7/c7-tuni-lagrange.py", "function": "lagrange", "labels": [], "sha256": "f89b789593f1d93d29d6c5c5d0f7ee98284641e1e69ba6f8a4e7e8a9592e61cd", "alt": "A plane with the price from 0 to 5 and the bound from 55 to 85. Nineteen thin lines. The thick upper border goes from (0, 78) to (1/4, 76.75), then down to a filled dot at (3, 74), then up to (5, 80). A dashed horizontal line at 78.8 has the label relaxation, and a dotted horizontal line at 65 has the label best."}</metadata>
+<!-- figure c7-tuni-lagrange from figs/C7/c7-tuni-lagrange.py, function lagrange; fig:tuni-lagrange -->
+<metadata id="m3-figure">{"name": "c7-tuni-lagrange", "source": "figs/C7/c7-tuni-lagrange.py", "function": "lagrange", "labels": ["fig:tuni-lagrange"], "sha256": "54309c4b22f65282d1abe9b930d1bdae189fbc67cda649886317a9bcdd88bc31", "alt": "A plane with the price from 0 to 5 and the bound from 55 to 85. Eleven thin lines. The thick upper border goes from (0, 78) to (1/4, 76.75), then down to a filled dot at (3, 74), then up to (5, 80). A dashed horizontal line at 78.8 has the label relaxation, and a dotted horizontal line at 65 has the label best."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
