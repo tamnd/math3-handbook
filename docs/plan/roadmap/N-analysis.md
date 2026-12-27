@@ -415,7 +415,7 @@ level: graduate
 prereqs: [N5, N7, G4, A7, A10]
 pages: 522
 msc: [32A, 32B, 32C, 32D, 32E, 32T, 32U, 32W]
-status: writing
+status: released
 ```
 
 **Why read it.** In two or more complex variables, new things happen: a function holomorphic on a shell extends to the whole ball, and only special domains carry functions that cannot extend. This volume explains which domains these are and gives the L^2 method for the ∂̄-equation, a main tool of complex geometry.
