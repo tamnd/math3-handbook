@@ -23,7 +23,7 @@ title: Summary
 | $U_\theta$ | the set of the vertices below the height $\theta$ | @sec:fcut-program |
 | $h(v)$ | the height of the vertex $v$ | @sec:fcut-push-relabel |
 | $b(v)$ | the supply of the vertex $v$ | @sec:fcut-costs |
-| $c(f)$ | the cost of the flow $f$ | @sec:fcut-costs |
+| $c(f)$ | the cost of a flow $f$, the sum of the costs $c(a) f(a)$ | @sec:fcut-costs |
 | $\gamma(k)$ | the smallest cost of a flow of value $k$ | @sec:fcut-successive |
 | $\varepsilon(f)$ | the smallest $\varepsilon$ with reduced costs of at least $-\varepsilon$ in $D_f$ | @sec:fcut-mean-cycle |
 | $\lambda(x, y)$ | the capacity of a smallest cut between $x$ and $y$ | @sec:fcut-gomory-hu |

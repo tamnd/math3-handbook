@@ -3413,6 +3413,8 @@ symbols:
         concept: lempel-ziv-parsing
       - scope: C7
         meaning: 'the sum of the costs c(e) of the elements e of a set F, as c(F)'
+      - scope: C7/04-flows-cuts
+        meaning: 'the cost of a flow f, the sum of the costs c(a) f(a), as c(f)'
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -17550,8 +17552,4 @@ symbols:
     volume: C7
   - latex: 'U_\theta'
     meaning: 'the set of the vertices below the height \theta'
-    volume: C7
-  - latex: 'c(f)'
-    meaning: 'the cost of the flow f'
-    concept: minimum-cost-flow
     volume: C7
