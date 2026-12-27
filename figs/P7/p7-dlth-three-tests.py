@@ -53,4 +53,4 @@ def three_tests(c):
     c.arrow((0, 0.3), (BEST, 0.3), width=0.8, both=True)
     c.label((BEST / 2, 0.3), "1.504", pos="above", size="footnotesize")
     c.label((BEST, LOW), "\\hat\\beta", pos="above right", size="footnotesize")
-    c.label((0.62, -DROP + 0.62 * SLOPE - 0.1), "3.5", pos="left", size="footnotesize")
+    c.label((0.55, -DROP + 0.62 * SLOPE - 0.1), "3.5", pos="left", size="footnotesize")
