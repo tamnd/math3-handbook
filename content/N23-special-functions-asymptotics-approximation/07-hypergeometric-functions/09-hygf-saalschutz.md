@@ -94,6 +94,6 @@ The formula gives no warning. Use another argument, or the limit formula @eq:hyg
 
 ::: check chk:hygf-saalschutz
 1. Write $\sum_{n \ge 1} \frac{1}{n^2}$ as a ${}_3F_2$ at 1.
-2. Which argument does @alg:hygf-choice take for $z = -4$, for $z = 3i$, and for $z = 0.9 + 0.1i$, if all conditions hold?
+2. Which argument does @alg:hygf-choice take for $z = -4$, for $z = 2 + i$, and for $z = 0.9 + 0.1i$, if all conditions hold?
 3. Show that ${}_3F_2(-n, a, b; c, 1 + a + b - c - n; 1)$ tends to $F(a, b; c; 1)$ as $n \to \infty$ in each term. Is the limit of the right side of @eq:hygf-saalschutz the value of Gauss's theorem?
 :::
