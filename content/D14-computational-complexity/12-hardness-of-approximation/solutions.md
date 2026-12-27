@@ -166,7 +166,7 @@ If each part has a labelling that satisfies all its edges, then together they sa
 ::: solution exr:inap-steiner
 We give an L-reduction from the vertex cover problem of @thm:inap-apx-hard with the bound $d = 194$ for the degrees. By @exr:inap-compose this is enough. Let $G = (V, E)$ have $m$ edges, and let $\tau$ be the least size of a vertex cover.
 
-If $m \leq 1$, output a graph with one vertex that is a terminal, with the optimum $0$, and let $g$ return a best cover of $G$: the empty set or one end of the edge. Now let $m \geq 2$. The new graph has the vertices $V \cup E$. All pairs of vertices of $V$ are joined, and each $e \in E$ is joined with its two ends. All lengths are $1$, and the terminals are the elements of $E$. The graph has a tree that contains all terminals, since it is connected on $E$ and the ends of the edges.
+If $m \leq 1$, output a graph with one vertex that is a terminal, with the optimum $0$, and let $g$ return a best cover of $G$: the empty set or one end of the edge. Now let $m \geq 2$. The new graph has the vertices $V \cup E$. All pairs of vertices of $V$ are joined, and each $e \in E$ is joined with its two ends. All lengths are $1$, and the terminals are the elements of $E$.
 
 *From a cover to a tree.* Let $C$ be a vertex cover. Join its vertices by a path with $|C| - 1$ edges, and join each $e \in E$ with one of its ends in $C$. The tree has $m + |C| - 1$ edges.
 

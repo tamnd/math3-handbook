@@ -41,7 +41,7 @@ Two unit vectors with the angle $\theta$, seen in their own plane. The random pl
 $$
 \sum_{ij \in E} \frac{w_{ij}}{2} \Bigl( 1 - \frac{X'_{ij}}{1 + \eta} \Bigr) \geq \frac{1}{1 + \eta} \sum_{ij \in E} w_{ij} \frac{1 - X'_{ij}}{2} \geq (1 - \eta) \bigl( \mathrm{sdp}(G) - \eta\, w(E) \bigr) .
 $$
-Some cut has at least half of the weight (@thm:drnd-max-cut), so $w(E) \leq 2\, \mathrm{maxcut}(G) \leq 2\, \mathrm{sdp}(G)$. Hence the value is at least $(1 - \eta)(1 - 2\eta)\, \mathrm{sdp}(G) \geq (1 - \varepsilon)\, \mathrm{sdp}(G)$. Write $X = V^{\mathsf{T}} V$ with the algorithm of Cholesky. The columns of $V$ are unit vectors $v_1, \dots, v_n$ with $\langle v_i, v_j \rangle = X_{ij}$.
+A random cut has half of the weight on average, as in @thm:drnd-max-cut, so $w(E) \leq 2\, \mathrm{maxcut}(G) \leq 2\, \mathrm{sdp}(G)$. Hence the value is at least $(1 - \eta)(1 - 2\eta)\, \mathrm{sdp}(G) \geq (1 - \varepsilon)\, \mathrm{sdp}(G)$. Write $X = V^{\mathsf{T}} V$ with the algorithm of Cholesky. The columns of $V$ are unit vectors $v_1, \dots, v_n$ with $\langle v_i, v_j \rangle = X_{ij}$.
 
 *The plane.* Choose a vector $r \in \mathbb{R}^n$ with independent standard normal entries. The vertex $i$ goes to the first side if $\langle v_i, r \rangle \geq 0$, and to the second side if not. The density of $r$ is $(2\pi)^{-n/2} e^{-\|r\|^2/2}$. It depends only on the length of $r$, so it is the same in each orthonormal basis.
 
@@ -82,7 +82,7 @@ So $\mathrm{maxcut}/\mathrm{sdp} = 4/4.5225 = 0.88446$, near to $\alpha$. Each e
 
 For a maximization problem the [[integrality-gap|**integrality gap**]] of a relaxation is the greatest lower bound, over all instances with a positive optimum, of the optimum divided by the optimum of the relaxation. For a minimization problem it is the least upper bound of this quotient. For @eq:inap-vector-program the theorem shows that the integrality gap is at least $\alpha$. The cycle shows that it is at most $0.88446$. An algorithm that compares its cut only with $\mathrm{sdp}(G)$ cannot prove a ratio above this number.
 
-If the weights can have both signs, the comparison for each edge fails. For sums $\sum_{i,j} a_{ij} \langle u_i, v_j \rangle$ with arbitrary real numbers $a_{ij}$, the inequality of Grothendieck compares vectors with signs up to a constant.
+If the weights can have both signs, the comparison for each edge fails. For sums $\sum_{i,j} a_{ij} \langle u_i, v_j \rangle$ with arbitrary real numbers $a_{ij}$, the inequality of Grothendieck compares the best value for unit vectors with the best value for signs, up to a constant.
 
 A small program does not need the ellipsoid method. The function `Vectors` starts with random unit vectors. If all other vectors are fixed, then the best $v_i$ is the opposite direction of $\sum_j w_{ij} v_j$. The function takes the vertices in turn, `rounds` times. The value never falls, but this descent has no guarantee in this book. The type `Graph` has the number `N` of vertices and the list `Edges` of edges with the ends `U` and `V` and the weight `W`. The helper `Direction` returns a random unit vector, and `dot` is the inner product. `Round` cuts with the plane whose normal vector is `normal`.
 
