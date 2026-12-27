@@ -4902,6 +4902,78 @@
     vi: []
   home: P5/07-channel-capacity/08-cpty-redundancy
   prerequisites: [channel-capacity, divergence-finite-laws]
+- id: fano-inequality
+  term:
+    en: Fano's inequality
+    vi: bất đẳng thức Fano
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/02-cnvs-inequality
+  prerequisites: [conditional-entropy-variable, information-markov-triple]
+- id: channel-code
+  term:
+    en: channel code
+    vi: mã cho kênh
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/03-cnvs-codes
+  prerequisites: [discrete-memoryless-channel]
+- id: maximal-error-code
+  term:
+    en: maximal error of a code
+    vi: sai số lớn nhất của một mã
+  forms:
+    en: [maximal error of the code]
+    vi: []
+  home: P5/08-fano-converse/03-cnvs-codes
+  prerequisites: [channel-code]
+- id: achievable-rate
+  term:
+    en: achievable rate
+    vi: tốc độ đạt được
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/03-cnvs-codes
+  prerequisites: [channel-code, maximal-error-code]
+- id: weak-converse
+  term:
+    en: weak converse
+    vi: phần đảo yếu
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/04-cnvs-converse
+  prerequisites: [fano-inequality, channel-code, channel-capacity]
+- id: feedback-code
+  term:
+    en: feedback code
+    vi: mã có phản hồi
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/05-cnvs-feedback
+  prerequisites: [channel-code]
+- id: strong-converse
+  term:
+    en: strong converse
+    vi: phần đảo mạnh
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/06-cnvs-strong-converse
+  prerequisites: [channel-code, channel-capacity]
+- id: fano-method
+  term:
+    en: Fano's method
+    vi: phương pháp Fano
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/07-cnvs-minimax
+  prerequisites: [fano-inequality]
 
 # P6 Stochastic Calculus, Chapter 1
 - id: finite-variation-process
@@ -5469,6 +5541,60 @@
     vi: []
   home: P7/03-unbiased-estimation/09-unbi-random-effects
   prerequisites: [random-effects-model]
+- id: stochastic-differential-equation
+  term:
+    en: stochastic differential equation
+    vi: phương trình vi phân ngẫu nhiên
+  forms:
+    en: [stochastic differential equations, SDE]
+    vi: []
+  home: P6/05-strong-solutions/02-ssde-definitions
+  prerequisites: [ito-integral, differential-equation, brownian-motion]
+- id: strong-solution-sde
+  term:
+    en: strong solution
+    vi: nghiệm mạnh
+  forms:
+    en: [strong solutions]
+    vi: []
+  home: P6/05-strong-solutions/02-ssde-definitions
+  prerequisites: [stochastic-differential-equation, filtration]
+- id: pathwise-uniqueness
+  term:
+    en: pathwise uniqueness
+    vi: tính duy nhất theo quỹ đạo
+  forms:
+    en: []
+    vi: []
+  home: P6/05-strong-solutions/02-ssde-definitions
+  prerequisites: [strong-solution-sde]
+- id: stochastic-flow
+  term:
+    en: stochastic flow
+    vi: luồng ngẫu nhiên
+  forms:
+    en: [stochastic flows]
+    vi: []
+  home: P6/05-strong-solutions/04-ssde-flows
+  prerequisites: [strong-solution-sde, kolmogorov-chentsov-theorem]
+- id: geometric-brownian-motion
+  term:
+    en: geometric Brownian motion
+    vi: chuyển động Brown hình học
+  forms:
+    en: []
+    vi: []
+  home: P6/05-strong-solutions/06-ssde-linear
+  prerequisites: [stochastic-differential-equation, stochastic-exponential]
+- id: euler-maruyama-scheme
+  term:
+    en: Euler-Maruyama scheme
+    vi: lược đồ Euler-Maruyama
+  forms:
+    en: [scheme of Euler and Maruyama]
+    vi: []
+  home: P6/05-strong-solutions/09-ssde-euler
+  prerequisites: [stochastic-differential-equation, euler-method]
 # P7 Mathematical Statistics, Chapter 4
 - id: generalized-neyman-pearson-lemma
   term:

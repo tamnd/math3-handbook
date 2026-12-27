@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/A8-representations-of-finite-groups/99-back/02-a8-where-next.md
-source_hash: "30caf3b9"
+source_hash: "d9454bab"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Nhóm đơn sporadic lớn nhất, nhóm Quái vật, có một biểu diễn b�
 
 ## Song song với cuốn sách này
 
-A5 Lý thuyết Galois xử lý các trường hữu hạn, các trường chia đường tròn và các đặc trưng trong định lý độc lập của Artin, những thứ mà các mục liên kết của các Chương 3, 6 và 7 đã nêu tên. Các nhóm Galois của nó cho chứng minh thông thường của bổ đề về trung bình của các căn của đơn vị ở Mục 7.4. D2 Tổ hợp xử lý các bảng Young nửa chuẩn và tương ứng RSK, những thứ cho một chứng minh thứ hai của $\sum (f^\lambda)^2 = n!$ ở Chương 9. Về sau, A26 Biểu diễn của nhóm hữu hạn kiểu Lie tiếp tục các đặc trưng của $\mathrm{GL}_2$ trên một trường hữu hạn ở Chương 6 cho mọi nhóm kiểu Lie, bằng phương pháp của Deligne và Lusztig.
+A5 Lý thuyết Galois xử lý các trường hữu hạn, các trường chia đường tròn và các đặc trưng trong định lý độc lập của Artin, những thứ mà các mục liên kết của các Chương 3, 6 và 7 đã nêu tên. Các nhóm Galois của nó cho chứng minh thông thường của bổ đề về trung bình của các căn của đơn vị ở Mục 7.4. D2 Tổ hợp đếm các bảng Young nửa chuẩn của Mục 9.8 bằng một định thức. Tương ứng RSK của D6 cho một chứng minh thứ hai của $\sum (f^\lambda)^2 = n!$ ở Chương 9. Về sau, A26 Biểu diễn của nhóm hữu hạn kiểu Lie tiếp tục các đặc trưng của $\mathrm{GL}_2$ trên một trường hữu hạn ở Chương 6 cho mọi nhóm kiểu Lie, bằng phương pháp của Deligne và Lusztig.
 
 ## Sách
 

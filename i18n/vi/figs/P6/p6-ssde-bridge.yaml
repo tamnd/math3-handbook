@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-ssde-bridge.py in Vietnamese.
+alt:
+  p6-ssde-bridge: "Tám quỹ đạo lởm chởm xuất phát từ 0 tại thời điểm 0, tỏa ra tới các giá trị từ khoảng -0.7 đến 1.1, rồi bị kéo về 0 tại thời điểm 1. Hai cung nét đứt, đối xứng nhau qua mức 0, đạt tới 1 và -1 tại thời điểm một phần hai và khép lại ở hai đầu; phần lớn thời gian các quỹ đạo nằm giữa hai cung này."

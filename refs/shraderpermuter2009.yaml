@@ -1,0 +1,13 @@
+key: shraderpermuter2009
+type: article
+authors: [Brooke Shrader, Haim Permuter]
+title: Feedback capacity of the compound channel
+journal: IEEE Transactions on Information Theory
+volume: 55
+number: 8
+year: 2009
+pages: 3629-3644
+doi: 10.1109/TIT.2009.2023727
+url: https://arxiv.org/abs/0711.0705
+open: true
+note: The capacity of a channel whose law is fixed but unknown to sender and receiver. For a finite family of memoryless channels, the capacity with feedback is the smallest capacity in the family. The preprint of 2007 is open.

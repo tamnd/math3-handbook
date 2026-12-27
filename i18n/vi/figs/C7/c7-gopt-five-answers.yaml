@@ -1,0 +1,8 @@
+# The labels of figs/C7/c7-gopt-five-answers.py in Vietnamese.
+'route: 15 km': 'đường đi: 15 km'
+'network: 31 km': 'mạng đường: 31 km'
+'pairs: 18 km': 'ghép cặp: 18 km'
+'tour: 38 km': 'lộ trình: 38 km'
+'split: 48 km': 'chia nhóm: 48 km'
+alt:
+  c7-gopt-five-answers: 'Năm bản sao của bản đồ tám thị trấn, mỗi bản có một số con đường vẽ đậm. Đường đi: AC, CD và DG, 15 km. Mạng đường: BE, BH, DE, DG, AB, BC và CF, 31 km. Ghép cặp: AB, CF, DG và EH, 18 km. Lộ trình: AB, BC, CF, FG, DG, DE, EH và AH, 38 km. Chia nhóm: các thị trấn C, E, G và H là hình vuông, bốn thị trấn kia là chấm, và mười con đường nối hai nhóm vẽ đậm, 48 km; hai con đường mảnh là EH và AB.'

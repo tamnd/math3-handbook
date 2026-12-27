@@ -28,11 +28,7 @@ Then $J(f, g, k)(x)$ depends only on $df_x$, $dg_x$ and $dk_x$. So $J = 0$ if at
 
 ::: proof
 The function $J$ changes its sign if two arguments are exchanged. So it is enough to show that $J$ is a derivation in $k$. We expand $J(f, g, hk)$ by the rule of Leibniz:
-$$ \begin{aligned}
-\{f, \{g, hk\}\} &= h\{f, \{g, k\}\} + \{f, h\}\{g, k\} + k\{f, \{g, h\}\} + \{f, k\}\{g, h\} , \\
-\{g, \{hk, f\}\} &= h\{g, \{k, f\}\} + \{g, h\}\{k, f\} + k\{g, \{h, f\}\} + \{g, k\}\{h, f\} , \\
-\{hk, \{f, g\}\} &= h\{k, \{f, g\}\} + k\{h, \{f, g\}\} .
-\end{aligned} $$
+$$ \begin{aligned} \{f, \{g, hk\}\} &= h\{f, \{g, k\}\} + \{f, h\}\{g, k\} + k\{f, \{g, h\}\} + \{f, k\}\{g, h\} , \\ \{g, \{hk, f\}\} &= h\{g, \{k, f\}\} + \{g, h\}\{k, f\} + k\{g, \{h, f\}\} + \{g, k\}\{h, f\} , \\ \{hk, \{f, g\}\} &= h\{k, \{f, g\}\} + k\{h, \{f, g\}\} . \end{aligned} $$
 The four products of two brackets cancel in pairs, because $\{f, h\} = -\{h, f\}$ and $\{k, f\} = -\{f, k\}$. So $J(f, g, hk) = hJ(f, g, k) + kJ(f, g, h)$. A derivation is a vector field, so its value at $x$ depends only on the differential at $x$. Thus $J(\cdot, \cdot, \cdot)(x)$ is a trilinear form on $T_x^*P$, and it is $0$ if it is $0$ on a spanning set.
 :::
 
@@ -56,7 +52,7 @@ The Lie algebra of the rotation group $SO(3)$ is $\mathbb{R}^3$ with the cross p
 $$ \{f, g\}(\eta) = \eta \cdot (\nabla f \times \nabla g) , \qquad X_H(\eta) = \nabla H(\eta) \times \eta . $$ {#eq:hflw-so3}
 The second formula follows from $\eta \cdot (\nabla f \times \nabla H) = \nabla f \cdot (\nabla H \times \eta)$. The field $X_H$ is orthogonal to $\eta$, so it is tangent to the spheres $|\eta| = r$. This holds for every function $H$, and $|\eta|^2$ is a Casimir function. The rank is $2$ at $\eta \ne 0$ and $0$ at the origin.
 
-On the unit sphere $X_H$ is the field that we know from @ex:hflw-sphere-height, where $H = h$ gives $\mathbf{e}_3 \times u$. A bracket on $\mathbb{R}^3$ thus collects the symplectic brackets of all spheres in one formula.
+On the unit sphere $X_H$ is the field that we know from @ex:hflw-sphere-height, where $H = h$ gives $\mathbf{e}_3 \times u$. On the sphere $|\eta| = r$ the bracket is that of the area form divided by $r$. A bracket on $\mathbb{R}^3$ thus collects the symplectic brackets of all spheres in one formula.
 
 ::: example ex:hflw-rigid-body (The free rigid body)
 Let a body have the principal moments $I_1, I_2, I_3 > 0$. By @thm:rigb-euler-equations its angular momentum in the body satisfies $\mathbf{M}' = \mathbf{M} \times \boldsymbol{\Omega}$ with $\Omega_j = M_j/I_j$. Let

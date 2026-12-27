@@ -22,8 +22,8 @@ MEAN = sum(math.comb(2 * m, m) / 4 ** m for m in range(1, STEPS // 2 + 1))
 assert round(MEAN, 1) == 24.3 and round(math.comb(STEPS, STEPS // 2) / 2 ** STEPS, 4) == 0.0252
 assert np.abs(S).max() < 3.5 * math.sqrt(STEPS)
 COLORS = ["series1", "series2", "series3", "series4", "muted"]
-ALT = ("Five jagged paths that start at 0 and wander up and down over 1000 steps, crossing 0 several times, inside "
-       "two dashed curves that open like a sideways parabola.")
+ALT = ("Five jagged paths that start at 0 and wander up and down over 1000 steps, some of them crossing 0 several "
+       "times. They stay mostly inside two dashed curves that open like a sideways parabola.")
 
 
 @figure("p1-random-walk-1d", size=(FULL, 2.3), aspect="auto", alt=ALT)

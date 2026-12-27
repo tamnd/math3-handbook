@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F2-logic/11-incompleteness/notes.md
-source_hash: "7ba3b62a"
+source_hash: "6a56afb4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ K. Gödel chứng minh định lý bất toàn thứ nhất năm 1931, cho một
 
 ## Đi tiếp từ đây
 
-Chương này kết thúc tập sách. F5, Tính toán được, cho chương trình một định nghĩa chính xác, chứng minh @prop:inc-representability, và nghiên cứu các tập quyết định được và liệt kê được. Đó cũng là nơi các điều kiện suy dẫn được của @prop:inc-derivability-conditions được chứng minh. F8, Lý thuyết mô hình, quay lại các mô hình không chuẩn của $\mathsf{PA}$, trong đó có các mô hình của $\neg G_{\mathsf{PA}}$. F13, Lý thuyết chứng minh, so sánh các lý thuyết qua các câu $\mathrm{Con}_T$ mà chúng chứng minh được, và chứng minh $\mathrm{Con}_{\mathsf{PA}}$ bằng phép quy nạp dọc theo $\varepsilon_0$.
+Chương này kết thúc tập sách. F5, Tính toán được, cho chương trình một định nghĩa chính xác, chứng minh @prop:inc-representability, và nghiên cứu các tập quyết định được và liệt kê được. Nó cũng chứng minh điều kiện D1 của @prop:inc-derivability-conditions, và giải thích ý tưởng của D2 và D3 kèm tài liệu có chứng minh của chúng. F8, Lý thuyết mô hình, quay lại các mô hình không chuẩn của $\mathsf{PA}$, trong đó có các mô hình của $\neg G_{\mathsf{PA}}$. F13, Lý thuyết chứng minh, so sánh các lý thuyết qua các câu $\mathrm{Con}_T$ mà chúng chứng minh được, và chứng minh $\mathrm{Con}_{\mathsf{PA}}$ bằng phép quy nạp dọc theo $\varepsilon_0$.
 
 ## Sách khác
 

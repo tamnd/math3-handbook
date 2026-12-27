@@ -18,7 +18,7 @@ assert W == 252 and U == 132
 SCALE = 6.5 / 27
 
 ALT = ("Two rows. The top row is a scale of waits from 0 to 6.5 with 27 dots, hollow for Lan and filled for Minh; "
-       "most dots crowd below 1.5, and the far right holds only filled dots at 2.16, 3.20, 3.66 and 6.39, with Lan's "
+       "most dots crowd below 1.5, and the far right holds filled dots at 2.16, 3.20, 3.66 and 6.39, with Lan's "
        "hollow 2.66 among them. The bottom row places the ranks 1 to 27 at equal steps, joined to the values by thin "
        "lines. The hollow dots fill most of the low ranks and the filled dots most of the high ranks.")
 

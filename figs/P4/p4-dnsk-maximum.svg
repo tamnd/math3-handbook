@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.84pt" height="140.43pt" viewBox="0 0 375.84 140.43">
 <!-- figure p4-dnsk-maximum from figs/P4/p4-dnsk-maximum.py, function maximum; fig:dnsk-maximum -->
-<metadata id="m3-figure">{"name": "p4-dnsk-maximum", "source": "figs/P4/p4-dnsk-maximum.py", "function": "maximum", "labels": ["fig:dnsk-maximum"], "sha256": "3e4a942e81265c0a02242087bbb728e3cea9521dc421dbc1c8f925a65c9a24b4", "alt": "Two histograms from 0 to 3.2, each with the falling half of a bell curve. In panel a the first bar goes out of the panel at the top, and most of the next bars are lower than the curve. In panel b the first bar is a little too high and the others follow the curve."}</metadata>
+<metadata id="m3-figure">{"name": "p4-dnsk-maximum", "source": "figs/P4/p4-dnsk-maximum.py", "function": "maximum", "labels": ["fig:dnsk-maximum"], "sha256": "3c362ba881eee95617951393ca51228e5ab970180543ff36590b111b8aaa446c", "alt": "Two histograms from 0 to 3.2, each with the falling half of a bell curve. In panel a the first bar is much higher than the curve, and most of the next bars are lower than the curve. In panel b the first bar is a little too high and the others follow the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

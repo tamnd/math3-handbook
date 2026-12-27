@@ -10,13 +10,13 @@ A *hypersurface* $S$ in $(M, \omega)$ is an embedded submanifold of dimension $2
 Let $S$ be a hypersurface in $(M, \omega)$. The line $\ell_x = (T_xS)^\omega \subseteq T_xS$ is the kernel of $\omega|_S$ at $x$. The maximal connected curves in $S$ that are tangent to these lines are the characteristics of $S$. Together they form the **characteristic foliation of a hypersurface**.
 :::
 
-By @thm:sie-regular-level-set the level $\{ H = c \}$ of a regular value $c$ is a hypersurface, and we call it a *regular level*. Each hypersurface is locally of this form.
+Let $c$ be a regular value of $H$ whose level $\{ H = c \}$ is not empty. By @thm:sie-regular-level-set this level is a hypersurface, and we call it a *regular level*. Each hypersurface is locally of this form.
 
 ::: proposition prop:hflw-characteristics (Orbits of a level) {lean="none: Mathlib has no foliations and no symplectic manifolds"}
 Let $S$ be a regular level of $H$.
 
 1. $X_H$ is tangent to $S$, has no zero on $S$, and spans $\ell_x$ at each $x \in S$. So the orbits of $X_H$ on $S$ are the characteristics.
-2. Let $K$ be another function that is constant on $S$ and has $dK \ne 0$ at each point of $S$. Then $X_K = gX_H$ on $S$ for a smooth function $g$ without zeros. The orbits of $K$ on $S$ are the same curves. The function $g$ gives the ratio of the speeds.
+2. Let $K$ be another function that is constant on $S$ and has $dK \ne 0$ at each point of $S$. Then $X_K = gX_H$ on $S$ for a smooth function $g$ without zeros. The orbits of $K$ on $S$ are the same curves. The number $|g|$ is the ratio of the speeds, and the sign of $g$ says if the directions agree.
 :::
 
 ::: proof
@@ -69,7 +69,7 @@ The coefficients are constant, so $\omega$ is closed. Moreover $\omega^2 = 2\,dx
 Let $H = \frac{1}{2\pi}\sin 2\pi x_1$. Then $X_H = \cos(2\pi x_1)\,v$. The level $H = 0$ consists of two tori $T^3$, given by $x_1 = 0$ and $x_1 = \frac12$, and on them $X_H$ is $v$ and $-v$. A closed orbit with the period $T > 0$ would give $Tv \in \mathbb{Z}^4$. Then $T$ and $\sqrt2\,T$ are integers, which is impossible because $\sqrt2$ is irrational. So this compact regular level has no closed orbit. In fact each orbit is dense in its torus, by @prop:larn-weyl.
 :::
 
-For $\omega_0$ and the same function the orbits on the level are closed: $X_H$ is then a multiple of the coordinate field of the partner of $x_1$. So the symplectic form matters, and not only the level. In $\mathbb{R}^{2n}$ all closed forms are exact and this construction is not possible. There the question is more difficult. In 2003 Ginzburg and Gürel gave a proper function of class $C^2$ on $\mathbb{R}^4$ with a regular level that has no closed orbit [@ginzburggurel2003]. So a condition on $S$ is needed. Chapter 8 studies the hypersurfaces with a contact form, and Chapter 11 shows for smooth functions on $\mathbb{R}^{2n}$ that many levels near a compact regular level have a closed orbit.
+For $\omega_0$ and the same function the orbits on the level are closed: $X_H$ is then a multiple of the coordinate field of the partner of $x_1$. So the symplectic form matters, and not only the level. In $\mathbb{R}^{2n}$ all closed forms are exact and this construction is not possible. There the question is more difficult. In 2003 Ginzburg and Gürel gave a proper function of class $C^2$ on $\mathbb{R}^4$ with a regular level that has no closed orbit [@ginzburggurel2003]. So for functions of class $C^2$ a condition on $S$ is needed. Chapter 8 studies the hypersurfaces with a contact form, and Chapter 11 shows for smooth functions on $\mathbb{R}^{2n}$ that many levels near a compact regular level have a closed orbit.
 
 ::: check chk:hflw-levels
 1. Let $H = \pi|z|^2$ on $\mathbb{R}^{2n}$. What are the characteristics of the sphere $|z| = r$, and what are the periods for $H$ and for $H^2$?

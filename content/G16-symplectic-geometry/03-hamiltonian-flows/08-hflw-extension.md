@@ -14,7 +14,7 @@ $$ \varphi_H^t(x) = \varphi_t(x) \qquad (0 \le t \le 1,\; x \in V) . $$ {#eq:hfl
 
 *The function on the moving set.* The forms $\alpha_t = \varphi_t^*(i_{X_t}\omega)$ on $U$ are exact and smooth in $(t, x)$. By @lem:hflw-primitive there are functions $G_t$ on $U$ with $dG_t = \alpha_t$, smooth in $(t, x)$. Let $\tilde H(t, \varphi_t(x)) = G_t(x)$. This is a smooth function on $W$, and $d\tilde H_t = i_{X_t}\omega$ on $\varphi_t(U)$.
 
-*The cutoff.* Choose an open set $W' \subseteq W$ that contains $C$ and has a compact closure in $W$. By @prop:pou-cutoff there is a smooth function $\chi$ on $[0, 1] \times M$ with $0 \le \chi \le 1$ that is $1$ on $W'$ and has a compact support in $W$. Let $H = \chi\tilde H$ on $W$ and $H = 0$ outside $W$. This function is smooth and has compact support.
+*The cutoff.* Choose an open set $W' \subseteq W$ that contains $C$ and has a compact closure in $W$. There is an open set $O$ in $\mathbb{R} \times M$ with a compact closure that contains the closure of $W'$ and meets $[0, 1] \times M$ in a set whose closure is in $W$. By @prop:pou-cutoff on the manifold $\mathbb{R} \times M$ there is a smooth function with values in $[0, 1]$ that is $1$ on the closure of $W'$ and has its support in $O$. Let $\chi$ be its restriction to $[0, 1] \times M$. It is $1$ on $W'$ and has a compact support in $W$. Let $H = \chi\tilde H$ on $W$ and $H = 0$ outside $W$. This function is smooth and has compact support.
 
 *The flow.* The open set $\Phi^{-1}(W')$ contains $[0, 1] \times K$. The interval is compact, so there is an open set $V \supseteq K$ in $U$ with $[0, 1] \times V \subseteq \Phi^{-1}(W')$. For $x \in V$ the curve $t \mapsto \varphi_t(x)$ stays in the set where $\chi = 1$. There $X_{H_t} = X_t$, so the curve solves the equation $y' = X_{H_t}(y)$. The solution with the initial value $x$ is unique, and this is @eq:hflw-extension.
 :::
@@ -36,18 +36,18 @@ Let $B \subset \mathbb{R}^{2n}$ be a closed ball with center $0$. Let $\varphi$ 
 :::
 
 ::: proof
-It is enough to find for each $\varphi$ a Hamiltonian $H$ with compact support such that $\varphi_H = \varphi$ near $B$. For then $\varphi_K = \psi$ near $B$ for some $K$, and $\varphi_K \circ \varphi_H^{-1}$ is the map that we want, by @prop:hflw-group-rules.
+It is enough to find for each $\varphi$ a Hamiltonian $H$ with compact support such that $\varphi_H = \varphi$ near $B$. For then $\varphi_F = \psi$ near $B$ for some $F$, and $\varphi_F \circ \varphi_H^{-1}$ is the map that we want, by @prop:hflw-group-rules.
 
-Let $\varphi$ be defined on an open ball $U$ with center $0$ that contains $B$. Let $a = \varphi(0)$ and $A = d\varphi_0 \in \operatorname{Sp}(2n)$, and let $\chi(z) = A^{-1}(\varphi(z) - a)$. So $\chi(0) = 0$ and $d\chi_0 = I$. For $0 \le t \le 1$ and $z \in U$ let
-$$ \chi_t(z) = \int_0^1 d\chi_{utz}(z)\,du . $$ {#eq:hflw-alexander}
-This is smooth in $(t, z)$. For $t > 0$ it is $\frac1t\chi(tz)$, by the fundamental theorem of calculus, and $\chi_0 = \mathrm{id}$. For $t > 0$ the map $\chi_t$ is one to one, and its differential at $z$ is $d\chi_{tz} \in \operatorname{Sp}(2n)$. So each $\chi_t$ is a symplectic embedding.
+Let $\varphi$ be defined on an open ball $U$ with center $0$ that contains $B$. Let $a = \varphi(0)$ and $A = d\varphi_0 \in \operatorname{Sp}(2n)$, and let $\kappa(z) = A^{-1}(\varphi(z) - a)$. So $\kappa(0) = 0$ and $d\kappa_0 = I$. For $0 \le t \le 1$ and $z \in U$ let
+$$ \kappa_t(z) = \int_0^1 d\kappa_{utz}(z)\,du . $$ {#eq:hflw-alexander}
+This is smooth in $(t, z)$. For $t > 0$ it is $\frac1t\kappa(tz)$, by the fundamental theorem of calculus, and $\kappa_0 = \mathrm{id}$. For $t > 0$ the map $\kappa_t$ is one to one, and its differential at $z$ is $d\kappa_{tz} \in \operatorname{Sp}(2n)$. So each $\kappa_t$ is a symplectic embedding.
 
 The group $\operatorname{Sp}(2n)$ is a connected manifold (@thm:slin-pi1), so there is a smooth path $A_t$ in it from $A_0 = I$ to $A_1 = A$. Now let
-$$ \varphi_t(z) = ta + A_t\chi_t(z) . $$
+$$ \varphi_t(z) = ta + A_t\kappa_t(z) . $$
 These are symplectic embeddings of $U$, with $\varphi_0(z) = z$ and $\varphi_1 = \varphi$. The set $\varphi_t(U)$ is diffeomorphic to a ball, so the closed form $i_{X_t}\omega_0$ is exact on it (@thm:drc-poincare-lemma). The theorem gives $H$.
 :::
 
-The formula $\frac1t\chi(tz)$ looks at $\chi$ through a lens, because near $0$ a smooth map looks linear. This step is often called the Alexander trick. @fig:hflw-alexander shows it for a map of the plane.
+The formula $\frac1t\kappa(tz)$ looks at $\kappa$ through a lens, because near $0$ a smooth map looks linear. This step is often called the Alexander trick. @fig:hflw-alexander shows it for a map of the plane.
 
 ::: figure fig:hflw-alexander {fig=g16-hflw-alexander width=0.98}
 The maps $\frac1t\varphi(tz)$ for $\varphi(q, p) = (q + \frac12P, P)$ with $P = p + \frac12q^2$, at four values of $t$. Each picture shows the image of the unit disc with its circles and rays. All four images have the area $\pi$. At $t = 0$ the map is the linear map $d\varphi_0$.

@@ -1,0 +1,12 @@
+key: aaronsonambainis2018
+type: article
+authors: [Scott Aaronson, Andris Ambainis]
+title: "Forrelation: a problem that optimally separates quantum from classical computing"
+journal: SIAM Journal on Computing
+volume: 47
+number: 3
+year: 2018
+pages: 982-1038
+doi: 10.1137/15M1050902
+open: false
+note: One quantum query solves Forrelation, and a randomized algorithm needs a number of queries of order at least sqrt(N)/log N.
