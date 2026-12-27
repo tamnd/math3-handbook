@@ -80,7 +80,7 @@ Hãy tính $s_1 s_2 s_1 - s_2 s_1 s_2$ trong $\mathrm{TL}_3(\delta)$ cho mười
 :::
 
 ::: exercise exr:rgpv-lean {level=2 lean=true}
-Với $A = F(X)$, $B = G(X)$, $f = \theta_X$ và $f' = \theta_{X^*}$, hai giả thiết dưới đây là @eq:rgpv-theta-duals. Hãy chứng minh phần cốt lõi của @thm:rgpv-transformation-iso trong Lean. Trong Mathlib, `η_` là phép đối lấy giá trị và `ε_` là phép lấy giá trị của một ghép cặp chính xác.
+Với $A = F(X)$, $B = G(X)$, $f = \theta_X$ và $f' = \theta_{X^*}$, hai giả thiết dưới đây là @eq:rgpv-theta-duals. Hãy chứng minh phần cốt lõi của @thm:rgpv-transformation-iso trong Lean. Trong Mathlib, `η_` là phép đối lấy giá trị và `ε_` là phép lấy giá trị của một ghép cặp chính xác (exact pairing).
 
 ```lean
 import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
