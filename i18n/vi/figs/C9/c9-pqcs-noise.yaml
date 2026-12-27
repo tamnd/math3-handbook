@@ -1,0 +1,4 @@
+# The labels of figs/C9/c9-pqcs-noise.py in Vietnamese.
+'ML-KEM-768': 'ML-KEM-768'
+alt:
+  c9-pqcs-noise: "Một đường cong trên các giá trị của nhiễu từ -1100 đến 1100, với lôgarit cơ số 2 của xác suất trên trục tung từ -300 đến 0. Đường cong cao nhất tại 0, gần -7.7, và giảm như một parabol ở cả hai phía. Hai dải tô màu bắt đầu tại -832 và 832, nơi đường cong ở gần -176, và chỉ ra các giá trị có thể làm cho phép giải mã thất bại."
