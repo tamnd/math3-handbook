@@ -1,0 +1,10 @@
+# The labels of figs/P6/p6-mrep-dense.py in Vietnamese.
+'exponentials': 'các hàm mũ'
+'$\mathcal{E}(\int f\,dB)_T$ lies in $R$': '$\mathcal{E}(\int f\,dB)_T$ nằm trong $R$'
+'(Itô''s formula)': '(công thức Itô)'
+'$R$ is closed': '$R$ đóng'
+'(the isometry)': '(phép đẳng cự)'
+'$Z \perp$ exponentials gives': '$Z \perp$ các hàm mũ cho'
+'so $Z = 0$ and': 'vậy $Z = 0$ và'
+alt:
+  p6-mrep-dense: "Hai khung. Khung thứ nhất vẽ một mặt phẳng nghiêng, có nhãn R, bên trong một không gian lớn hơn có nhãn L bình phương của F chỉ số T. Bảy chấm trên mặt phẳng là các hàm mũ của các hàm bậc thang. Một mũi tên Z đi lên từ mặt phẳng, với dấu góc vuông ở chân. Khung thứ hai vẽ bốn ô nối với nhau bằng các mũi tên đi xuống: các hàm mũ nằm trong R theo công thức Itô; R đóng nhờ phép đẳng cự; một Z trực giao với các hàm mũ có trung bình của Z nhân e mũ lambda chấm Y bằng 0; vậy Z bằng 0 và R là toàn bộ L bình phương."

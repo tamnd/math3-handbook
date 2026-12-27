@@ -69,7 +69,7 @@ Chương trình kiểm tra đọc mỗi dòng một lần và so sánh một s�
 
 Kiểm tra thì dễ, còn tìm ra thì khó hơn. Chương trình có hai cách tìm phép suy dẫn. Hàm `Derive` làm theo đoạn văn sau @prop:hilp-toy-consistent và suy dẫn $t = \bar{n}$ với $n$ là số ký hiệu $S$ trong $t$. Với $SS0 + SS0$, nó cần 17 dòng, trong khi phép suy dẫn làm bằng tay có 7 dòng. Phương pháp này tổng quát, và nó không nhìn ra các lối tắt.
 
-Hàm `Search` làm việc mà không cần ý tưởng nào. Nó liệt kê mọi hạng thức với nhiều nhất $n$ ký hiệu, viết ra các trường hợp riêng của ba quy tắc không có tiền đề, và áp dụng các quy tắc còn lại cho đến khi không có gì mới xuất hiện. Với $n = 5$, nó tìm được 83 trong 289 đẳng thức, đúng bằng số lượng mà @prop:hilp-toy-consistent cho phép. Với $n = 6$, nó tìm được 384 trong 1444 đẳng thức. @exr:hilp-seven-signs hỏi về trường hợp tiếp theo. Với các kích thước này, phép tìm kiếm tìm được mọi đẳng thức đúng, dù nó chỉ dùng các hạng thức trong phạm vi của cận. Chúng tôi nêu điều này như một kết quả của các lần chạy, chứ không phải như một định lý cho mọi $n$.
+Hàm `Search` làm việc mà không cần ý tưởng nào. Nó liệt kê mọi hạng thức với nhiều nhất $n$ ký hiệu, viết ra các trường hợp riêng của ba quy tắc không có tiền đề, và áp dụng các quy tắc còn lại cho đến khi không có gì mới xuất hiện. Với $n = 5$, nó tìm được 83 trong 289 đẳng thức, đúng bằng số lượng mà @prop:hilp-toy-consistent cho phép. Với $n = 6$, nó tìm được 384 trong 1444 đẳng thức. @exr:hilp-seven-signs hỏi về trường hợp tiếp theo. Với các kích thước này, phép tìm kiếm tìm được mọi đẳng thức đúng, dù nó chỉ dùng các hạng thức trong phạm vi của cận. Ta nêu điều này như một kết quả của các lần chạy, chứ không phải như một định lý cho mọi $n$.
 
 ## Chứng minh cho các giá trị
 
