@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Saavedra Rivano's book of 1972 [@saavedra1972] built the theory of Tannakian categories. Deligne and Milne [@delignemilne1982] give a direct proof of @thm:tnag-deligne-milne, their Theorem 2.11. They also show that a definition in the book needs one more condition: $\operatorname{End}(I)$ must be the field $K$. The spaces over a larger field $K'$, seen as a category over $K$, are their counterexample. Deligne's paper of 1990 [@deligne1990] proves the general theorem on gerbes and @thm:tnag-exterior.
+Saavedra Rivano's book of 1972 [@saavedra1972] built the theory of Tannakian categories. Deligne and Milne [@delignemilne1982] give a direct proof of @thm:tnag-deligne-milne, their Theorem 2.11. They also show that a definition in the book needs one more condition: $\operatorname{End}(I)$ must be the field $K$. Deligne's paper of 1990 [@deligne1990] proves the general theorem on gerbes and @thm:tnag-exterior.
 
 In [@delignemilne1982] the object $P_X$ of @sec:tnag-coalgebra is the largest subobject whose elements respect all subobjects of the powers of $X$. Lemma 2.12 there says that it is the smallest one that contains the identity, and we start from this.
 

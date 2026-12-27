@@ -82,9 +82,7 @@ $$ \rho(v) = \sum_i N^i v \otimes d_i . $$ {#eq:tnag-nilpotent-coaction}
 The pieces of the category of nilpotent maps. Left: $\langle X_1 \rangle \subset \langle X_2 \rangle \subset \langle X_3 \rangle$, with $N$ drawn as arrows between basis vectors. Middle: the algebras get larger and the restrictions are surjective. Right: the dual coalgebras are contained in each other.
 :::
 
-
 ::: check chk:tnag-coalgebra
 1. Let $\mathcal{C}$ be the category of finite-dimensional spaces and $\omega(V) = V \otimes K^2$. Which coalgebra $B$ do you get? What is $P_X$ for $X = K$?
-2. Where does the proof use that $\omega$ is faithful, and where that it is exact?
-3. Which coalgebra belongs to the category of $\mathbb{Z}$-graded spaces of finite dimension?
+2. Which coalgebra belongs to the category of $\mathbb{Z}$-graded spaces of finite dimension?
 :::

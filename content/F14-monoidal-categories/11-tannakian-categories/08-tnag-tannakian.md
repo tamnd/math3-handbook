@@ -43,7 +43,7 @@ The vector $e_1 \otimes e_2 - e_2 \otimes e_1$ of $X \otimes X$ is fixed by $J$.
 
 ## All fibre functors together
 
-Without a fibre functor over $K$ one takes all fibre functors at once: for each commutative algebra $R \neq 0$ over $K$ the exact symmetric functors to finitely generated projective $R$-modules. Two of them become isomorphic after a faithfully flat extension of $R$. Such a system is an *affine gerbe*, and the Tannakian category is the category of its representations [@deligne1990] (see also Section 3 of [@delignemilne1982]). We do not use this.
+Without a fibre functor over $K$ one takes all fibre functors at once: for each commutative algebra $R \neq 0$ over $K$ the exact symmetric functors to finitely generated projective $R$-modules. Two of them become isomorphic after a faithfully flat extension of $R$. Such a system is an *affine gerbe*, and the Tannakian category is the category of its representations [@deligne1990].
 
 ## When is there a fibre functor?
 

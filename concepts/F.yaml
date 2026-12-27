@@ -7560,6 +7560,51 @@
     en: []
   home: F13/01-hilberts-program/07-hilp-speedup
   prerequisites: [godel-numbering, peano-arithmetic]
+- id: affine-group-scheme
+  term:
+    en: affine group scheme
+    vi: lược đồ nhóm afin
+  forms:
+    en: [affine group schemes]
+    vi: [các lược đồ nhóm afin]
+  home: F14/11-tannakian-categories/02-tnag-group-schemes
+  prerequisites: [hopf-algebra, representable-functor]
+- id: diagonalizable-group-scheme
+  term:
+    en: diagonalizable group scheme
+    vi: lược đồ nhóm chéo hóa được
+  forms:
+    en: [diagonalizable group schemes]
+    vi: [các lược đồ nhóm chéo hóa được]
+  home: F14/11-tannakian-categories/02-tnag-group-schemes
+  prerequisites: [affine-group-scheme, grouplike-element]
+- id: neutral-tannakian-category
+  term:
+    en: neutral Tannakian category
+    vi: phạm trù Tannaka trung hòa
+  forms:
+    en: [neutral Tannakian categories]
+    vi: [các phạm trù Tannaka trung hòa]
+  home: F14/11-tannakian-categories/05-tnag-main-theorem
+  prerequisites: [fibre-functor, affine-group-scheme]
+- id: tensor-generator
+  term:
+    en: tensor generator
+    vi: vật sinh tensor
+  forms:
+    en: [tensor generators]
+    vi: [các vật sinh tensor]
+  home: F14/11-tannakian-categories/06-tnag-dictionary
+  prerequisites: [neutral-tannakian-category]
+- id: tannakian-category
+  term:
+    en: Tannakian category
+    vi: phạm trù Tannaka
+  forms:
+    en: [Tannakian categories]
+    vi: [các phạm trù Tannaka]
+  home: F14/11-tannakian-categories/08-tnag-tannakian
+  prerequisites: [neutral-tannakian-category]
 - id: expansion-of-structure
   term:
     en: expansion of a structure

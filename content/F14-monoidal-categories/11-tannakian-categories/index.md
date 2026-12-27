@@ -20,7 +20,6 @@ After this chapter you can:
 - write a representation as a comodule, and decide if it is faithful;
 - compute the coalgebra of a category with an exact faithful functor to spaces;
 - prove the main theorem, and say which hypothesis gives which part of the group;
-- read from the category if the group is finite or algebraic;
 - give a category over $\mathbb{R}$ that has a fibre functor over $\mathbb{C}$ and none over $\mathbb{R}$.
 
 ## Prerequisites

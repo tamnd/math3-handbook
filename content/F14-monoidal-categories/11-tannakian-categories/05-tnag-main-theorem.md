@@ -93,5 +93,5 @@ So affine group schemes over $K$ and neutral Tannakian categories over $K$ with 
 
 ::: check chk:tnag-main-theorem
 1. In characteristic $p$ the product at the start of this section gives $d_1^p = 0$. Show this. Why is the group in this case not $\mathbb{G}_a$?
-2. Which step of the proof fails if $\omega$ is strong monoidal but not symmetric? Which one if objects have no duals?
+2. Which step of the proof uses the duals?
 :::

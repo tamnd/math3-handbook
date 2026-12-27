@@ -81,5 +81,4 @@ Such a $G$ is called *unipotent*. Find the $C_r$ for $\mathbb{G}_a$ in character
 ## Talk about it
 
 - Teach it: explain with $\mu_3$ why a group scheme is more than its points over fields.
-- A friend says: a group with one point over each field is trivial. What do you answer?
 - Project: use the package `groupschemes` to count the points of $\mu_n$ over $\mathbb{F}_p$ for many $n$ and $p$. Guess a formula and prove it.

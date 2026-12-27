@@ -7,7 +7,7 @@ title: Solutions
 ::: answer chk:tnag-opening
 1. $\Delta(b) = a \otimes b + b \otimes d$, so the sum is $S(a) b + S(b) d = db - bd = 0 = \varepsilon(b)$.
 2. There are six: a matrix over $\mathbb{F}_2$ with determinant 1 is an invertible one, and there are $3 \cdot 2$ of these. The determinant of $1 + eN$ is $1 + e \operatorname{tr}(N)$, since $e^2 = 0$. So the condition is $\operatorname{tr}(N) = 0$.
-3. $t = 1$ and $t = -1$. The family of $t = -1$ is $(-1)^n$ on $V_n$. It is the identity exactly on the $V$ with only even degrees.
+3. $t = 1$ and $t = -1$. The family of $t = -1$ is $(-1)^n$ on $V_n$.
 :::
 
 ::: answer chk:tnag-group-schemes
@@ -23,19 +23,17 @@ title: Solutions
 
 ::: answer chk:tnag-coalgebra
 1. For $P \subseteq K^2$ the identity of $K^2$ lies in $\omega(P) = P \otimes K^2$ only if $P = K^2$. So $P_K = K^2$, and $A_K = M_2(K)$. Since $\langle K \rangle$ is the whole category, $B$ is the coalgebra of dimension 4 that is dual to $M_2(K)$, with $\Delta(c_{ij}) = \sum_k c_{ik} \otimes c_{kj}$.
-2. Faithful: for the finite dimension of the spaces $\operatorname{Hom}(X, Y)$, for the finite length, for the step from $\omega(P) = \omega(Z)$ to $P = Z$, and at the end, where the functor to comodules is faithful. Exact: for the kernels and intersections in @lem:tnag-generator, and there again for $P_X$ projective.
-3. The group algebra $K[\mathbb{Z}]$ as a coalgebra, with a group-like basis element for each degree.
+2. The group algebra $K[\mathbb{Z}]$ as a coalgebra, with a group-like basis element for each degree.
 :::
 
 ::: answer chk:tnag-main-theorem
 1. From $d_i d_j = \binom{i + j}{i} d_{i + j}$ we get $d_1^p = p! \, d_p = 0$. But $d_1 \neq 0$, and $\mathcal{O}(\mathbb{G}_a) = K[x]$ has no nilpotent element except 0.
-2. Without the symmetry $\omega(\sigma_{X, Y})$ is not the flip, and the commutative law in step 2 fails. Then step 3 for commutative $R$ does not see all of $B$. Without duals step 4 fails: a monoidal family need not be invertible.
+2. Only step 4. Without duals a monoidal family need not be invertible, and $B$ is a commutative bialgebra.
 :::
 
 ::: answer chk:tnag-dictionary
 1. The map $\varphi$ is $\varepsilon \colon \mathcal{O}(G) \to K$. It is surjective, so $f$ is a closed embedding, and by part 2 each vector space is a subquotient of the space of a representation. It is injective only if $\mathcal{O}(G) = K$, that is, $G = 1$. For all other $G$ there is by part 3 a representation with a subspace that is not a subrepresentation.
-2. No. All objects of $\langle K \rangle$ are trivial representations, since $C(W) \subseteq K \cdot 1$ for them.
-3. For $n$ prime to 6. The coefficient is $x^n$, and $x^n$ and $x^{-n}$ generate $K[\mathbb{Z}/6]$ exactly if $n$ generates $\mathbb{Z}/6$.
+2. For $n$ prime to 6. The coefficient is $x^n$, and $x^n$ and $x^{-n}$ generate $K[\mathbb{Z}/6]$ exactly if $n$ generates $\mathbb{Z}/6$.
 :::
 
 ::: answer chk:tnag-examples

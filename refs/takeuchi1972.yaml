@@ -1,0 +1,12 @@
+key: takeuchi1972
+type: article
+authors: [Mitsuhiro Takeuchi]
+title: A correspondence between Hopf ideals and sub-Hopf algebras
+journal: Manuscripta Mathematica
+volume: 7
+number: 3
+year: 1972
+pages: 251-270
+doi: 10.1007/bf01579722
+open: false
+note: Milne refers to it for the theorem that a commutative Hopf algebra over a field is faithfully flat over each Hopf subalgebra. No proof depends on it.

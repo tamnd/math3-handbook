@@ -63,7 +63,7 @@ is nilpotent, it respects the grading because $T_u$ commutes with $T_s$, and $\e
 *Step 4: morphisms.* Let $h \colon V \to W$ be linear with $hT = T'h$. Then $h$ maps $V_\lambda$ to $W_\lambda$, since $(T' - \lambda)^n h = h (T - \lambda)^n$. So $h T_s = T'_s h$, hence $h T_u = T'_u h$, and $h$ commutes with $M$ and $M'$, which are polynomials in $T_u$ and $T'_u$. Conversely a map that respects the gradings and commutes with $M$ and $M'$ satisfies $hT = T'h$. So the functor is an isomorphism of categories. By @thm:tnag-recover the group of $\mathcal{C}$ is $G$.
 :::
 
-The group $\mathbb{Z}$ has one generator, but $G(K)$ is large: each homomorphism $\chi \colon K^\times \to K^\times$ gives a natural family that is $\chi(\lambda)$ on $V_\lambda$. For the field $\mathbb{R}$ see @exr:tnag-integers-real.
+The group $\mathbb{Z}$ has one generator, but $G(K)$ is large: each homomorphism $\chi \colon K^\times \to K^\times$ gives a natural family that is $\chi(\lambda)$ on $V_\lambda$.
 
 ## Finite groups
 

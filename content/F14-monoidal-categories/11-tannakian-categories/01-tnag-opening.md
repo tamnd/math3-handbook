@@ -29,5 +29,5 @@ The groups that we need are given by polynomial equations, as $\operatorname{SL}
 ::: check chk:tnag-opening
 1. Check $\sum S(b_1) b_2 = \varepsilon(b)$ in $H$.
 2. How many elements has $\operatorname{SL}_2(\mathbb{F}_2)$? Which matrices $1 + eN$ lie in $\operatorname{SL}_2(\mathbb{F}_2[e])$, where $e^2 = 0$?
-3. Find the families $\theta$ of this section for $K = \mathbb{F}_3$. On which $V$ is each of them the identity?
+3. Find the families $\theta$ of this section for $K = \mathbb{F}_3$.
 :::

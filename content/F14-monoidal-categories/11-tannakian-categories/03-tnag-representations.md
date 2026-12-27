@@ -57,7 +57,7 @@ The map sends $x_{ij}$ to $c_{ij}$, and it is a homomorphism of Hopf algebras, s
 :::
 
 ::: pitfall pit:tnag-kernel (A trivial kernel)
-Many books call a representation faithful if $G(R) \to \operatorname{GL}_V(R)$ is injective for all $R$. A closed embedding has this property. The converse is also true, but its proof needs a theorem on faithful flatness that this volume does not have. The points over fields are not enough: the representation of $\mathbb{G}_a$ by $x^p$ in @ex:tnag-additive-rep is injective on them. Its kernel is $\alpha_p$, and its coefficients generate only $K[x^p]$. So it is not faithful.
+Many books call a representation faithful if $G(R) \to \operatorname{GL}_V(R)$ is injective for all $R$. A closed embedding has this property, and the converse needs a theorem on faithful flatness. The points over fields are not enough: the representation of $\mathbb{G}_a$ by $x^p$ in @ex:tnag-additive-rep is injective on them. Its kernel is $\alpha_p$, and its coefficients generate only $K[x^p]$. So it is not faithful.
 :::
 
 ::: theorem thm:tnag-algebraic (Algebraic groups and limits)

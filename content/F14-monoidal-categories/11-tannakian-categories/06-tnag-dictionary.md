@@ -74,10 +74,9 @@ Let $\omega$ and $\omega'$ be the forgetful functors of $\operatorname{Rep}_K(G)
 Conversely assume the condition on subrepresentations, and let $b \in \ker \varphi$. Let $D \subseteq A'$ be a subcomodule of finite dimension with $b \in D$. The map $\varphi \colon f^* D \to A$ is a map of representations of $G$ to the regular one, because $\Delta \circ \varphi = (\varphi \otimes 1)(1 \otimes \varphi) \Delta$. So its kernel $J$ is a subrepresentation of $f^* D$. By the condition $\Delta(J) \subseteq J \otimes A'$. Since $\varepsilon = \varepsilon \circ \varphi$ is $0$ on $J$, we get $b = (\varepsilon \otimes 1) \Delta(b) = 0$.
 :::
 
-What does an injective $\varphi$ mean for the groups? Then $A$ is faithfully flat over $A'$; see [@milne2017], which refers to Takeuchi [@takeuchi1972]. So $f$ is a *quotient map*: for each $g' \in G'(R)$ there are a faithfully flat algebra $R'$ over $R$ and an element of $G(R')$ that goes to the image of $g'$ in $G'(R')$. We state this without proof, and no proof in this chapter uses it. For $\mathbb{G}_m \to \mathbb{G}_m$, $t \mapsto t^2$, the map $\varphi(x) = x^2$ is injective. The point $2 \in \mathbb{Q}^\times$ is no square in $\mathbb{Q}$, and it is one in $R' = \mathbb{Q}(\sqrt{2})$.
+What does an injective $\varphi$ mean for the groups? Then $A$ is faithfully flat over $A'$; see [@milne2017], which refers to Takeuchi [@takeuchi1972]. So $f$ is a *quotient map*: for each $g' \in G'(R)$ there are a faithfully flat algebra $R'$ over $R$ and an element of $G(R')$ that goes to the image of $g'$ in $G'(R')$. We state this without proof and do not use it. For $\mathbb{G}_m \to \mathbb{G}_m$, $t \mapsto t^2$, the map $\varphi(x) = x^2$ is injective. The point $2 \in \mathbb{Q}^\times$ is no square in $\mathbb{Q}$, and it is one in $R' = \mathbb{Q}(\sqrt{2})$.
 
 ::: check chk:tnag-dictionary
 1. Let $f \colon 1 \to G$ be the homomorphism from the trivial group. What do parts 2 and 3 of @prop:tnag-homomorphisms say about it?
-2. Is the plane of $\operatorname{SL}_2$ with $\rho(e_j) = \sum_i e_i \otimes c_{ij}$ an object of $\langle W \rangle$ for the trivial representation $W = K$?
-3. For which $n$ is the line of degree $n$ a tensor generator for $\mu_6$?
+2. For which $n$ is the line of degree $n$ a tensor generator for $\mu_6$?
 :::
