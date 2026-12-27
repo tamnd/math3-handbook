@@ -26,7 +26,7 @@ Thuật toán tham lam của Chương 7 tối ưu trên mọi matroid có trọn
 
 ## F5 Tính toán được
 
-Chương 11 đã dùng máy Turing để định nghĩa thời gian, và Chương 5 đã gặp hàm Ackermann. F5 hỏi một máy có thể tính được những hàm nào. Nó chứng minh rằng bài toán dừng là không quyết định được, nghiên cứu các hàm đệ quy nguyên thủy mà hàm Ackermann thoát ra khỏi, và chứng minh định lý bất toàn thứ nhất của Gödel. Với định lý thứ hai, nó lấy hai điều kiện về tính chứng minh được từ tài liệu. Nó cần F2.
+Chương 11 đã dùng máy Turing để định nghĩa thời gian, và Chương 5 đã gặp hàm Ackermann. F5 hỏi một máy có thể tính được những hàm nào. Nó chứng minh rằng bài toán dừng là không quyết định được, nghiên cứu các hàm đệ quy nguyên thủy mà hàm Ackermann thoát ra khỏi, và chứng minh định lý bất toàn thứ nhất của Gödel. Với định lý thứ hai, nó lấy từ tài liệu hai điều kiện về tính chứng minh được. Nó cần F2.
 
 ## Về sau
 
