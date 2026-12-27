@@ -111,8 +111,6 @@ func opened(d *Deriv, c Context) (Context, *Term) {
 	return c.with(d.L, Subst(f.A, f.X.Name, d.X), w[1:]), w[0]
 }
 
-// region challenges
-
 // Challenges turns a challenge y to the conclusion of d into challenges to
 // the assumptions of d.
 func Challenges(d *Deriv, c Context, y []*Term) map[string][]*Term {
@@ -144,6 +142,8 @@ func Challenges(d *Deriv, c Context, y []*Term) map[string][]*Term {
 	}
 	return otherChallenges(d, c, y)
 }
+
+// region merge
 
 // merge makes one challenge of two to the same assumption: s if the
 // assumption fails at s, and t if not.
