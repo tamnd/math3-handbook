@@ -23,7 +23,7 @@ Let $\mathcal{F} = \{f_1, \ldots, f_m\}$ with $P f_i^2 < \infty$. Show that $\ma
 :::
 
 ::: exercise exr:dnkc-union {level=2}
-Show that the union of two Donsker classes $\mathcal{F}$ and $\mathcal{G}$ for $P$ is a Donsker class for $P$. Hint: give a function of $\mathcal{F}$ and one of $\mathcal{G} \setminus \mathcal{F}$ the distance $1$.
+Show that the union of two Donsker classes $\mathcal{F}$ and $\mathcal{G}$ for $P$ is a Donsker class for $P$.
 :::
 
 ::: exercise exr:dnkc-one-side {level=2}
@@ -44,11 +44,11 @@ Let $0 < \alpha < \frac12$ and $T(F) = \frac{1}{1 - 2\alpha} \int_\alpha^{1-\alp
 :::
 
 ::: exercise exr:dnkc-lipschitz-functions {level=3}
-Let $\mathcal{F}$ hold all $f : [0, 1] \to \mathbb{R}$ with $f(0) = 0$ and $\lvert f(s) - f(t) \rvert \le \lvert s - t \rvert$. Show that finitely many balls of radius $3 \varepsilon$ in the supremum distance cover $\mathcal{F}$, at most $3^{1/\varepsilon}$, and that $\mathcal{F}$ is a Donsker class for every $P$ on $[0, 1]$.
+Let $\mathcal{F}$ hold all $f : [0, 1] \to \mathbb{R}$ with $f(0) = 0$ and $\lvert f(s) - f(t) \rvert \le \lvert s - t \rvert$. Show that $3^{1/\varepsilon}$ balls of radius $3 \varepsilon$ in the supremum distance cover $\mathcal{F}$ for $\varepsilon \le 1$, and that $\mathcal{F}$ is a Donsker class for every $P$ on $[0, 1]$.
 :::
 
 ::: exercise exr:dnkc-jump {level=3}
-Let $X = 0$ with the chance $\frac12$, and let $X$ be uniform on $[0, 1]$ otherwise. Find the limit law of $S_n = \sqrt n \, \sup_t (F_n(t) - F(t))$: show that for $x > 0$ its distribution function is $\Phi(2x) - \frac12 e^{-2x^2}$. Compare the chances above $x = 1.2239$ with those for a continuous $F$. Hint: $(1 - t) \, W(t/(1-t))$ is a bridge on $[0, 1)$.
+Let $X = 0$ with the chance $\frac12$, and let $X$ be uniform on $[0, 1]$ otherwise. Show that the limit law of $\sqrt n \, \sup_t (F_n(t) - F(t))$ has the distribution function $\Phi(2x) - \frac12 e^{-2x^2}$ for $x > 0$. Compare the chances above $x = 1.2239$ with those for a continuous $F$. Hint: $(1 - t) \, W(t/(1-t))$ is a bridge on $[0, 1)$.
 :::
 
 ::: exercise exr:dnkc-regression-jump {level=3}
@@ -66,7 +66,7 @@ Extend @ex:dnkc-normality: find the 10, 5 and 1 percent points of $\hat D$ for $
 :::
 
 ::: exercise exr:dnkc-lean {level=2 lean=true}
-Prove @thm:dnkc-gc-bracketing in Lean from the strong law for the ends of the brackets. Here `E n f` is the mean of `f` over the first $n$ data, for one sequence of data. The proof needs only that it is monotone.
+Prove @thm:dnkc-gc-bracketing in Lean from the strong law for the ends of the brackets. Here `E n f` is the mean of `f` over the first $n$ data, a monotone function of `f`.
 
 ```lean
 open MeasureTheory Filter Topology
@@ -87,4 +87,4 @@ example {S : Type*} [MeasurableSpace S] {P : Measure S} (E : ℕ → (S → ℝ)
 
 - **Teach a classmate.** Explain with @fig:dnkc-equicontinuity what equicontinuity forbids.
 - **Discuss.** Why does the bootstrap work for the median and not for the best interval?
-- **Project.** Take two samples that interest you. Find their largest distance and its exact chance. What do ties change?
+- **Project.** Find the largest distance of two samples that interest you, and its exact chance.

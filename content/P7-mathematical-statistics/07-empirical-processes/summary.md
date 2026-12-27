@@ -17,6 +17,7 @@ title: Summary
 | $\lVert z \rVert_{\mathcal{F}}$, $\lVert f \rVert_{Q,2}$ | $\sup_f \lvert z(f) \rvert$, norm in $L_2(Q)$ | @sec:dnkc-glivenko |
 | $N(\mathcal{F}, L_2(Q), \varepsilon)$, $N_{[\,]}(\mathcal{F}, L_1(P), \varepsilon)$ | covering and bracketing number | @sec:dnkc-glivenko |
 | $\ell^\infty(T)$, $E^*$, $P^*$ | bounded functions, outer expectation and probability | @sec:dnkc-weak |
-| $G_P$, $J(a)$ | $P$-bridge, entropy integral up to $a$ | @sec:dnkc-donsker |
-| $B$, $K(x)$ | Brownian bridge, $P(\sup \lvert B \rvert \le x)$ | @sec:dnkc-kolmogorov |
+| $G_P$ | the $P$-bridge, a Gaussian process with the covariance $P f g - P f \, P g$ | @sec:dnkc-donsker |
+| $J(a)$ | entropy integral up to $a$ | @sec:dnkc-donsker |
+| $K(x)$ | $P(\sup \lvert B \rvert \le x)$ for a Brownian bridge $B$ | @sec:dnkc-kolmogorov |
 | $\varphi_\theta'$ | Hadamard derivative | @sec:dnkc-functional-delta |

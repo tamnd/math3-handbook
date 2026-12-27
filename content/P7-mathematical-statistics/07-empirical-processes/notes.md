@@ -12,7 +12,7 @@ Section 8.8 treats the largest of many errors of a curve estimate. The volumes P
 
 ## Other books
 
-Chapters 18 to 21 of Van der Vaart's book are close to this chapter [@vandervaart1998]. The book of Van der Vaart and Wellner has the full theory [@vandervaartwellner1996], and Pollard's notes have the proofs with covering numbers [@pollard1990].
+Chapters 18 to 21 of Van der Vaart's book are close to this chapter [@vandervaart1998]. The book of Van der Vaart and Wellner treats the theory at length [@vandervaartwellner1996], and Pollard's lecture notes treat the same subject [@pollard1990].
 
 ## Lean
 
