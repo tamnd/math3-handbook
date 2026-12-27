@@ -2,7 +2,7 @@
 title: Groups with an order
 ---
 
-The order of the integers fits to the addition: from $x < y$ follows $u + x < u + y$. Which groups have such an order? Compactness reduces the question to finitely generated subgroups.
+Addition respects the order of the integers: from $x < y$ follows $u + x < u + y$. Which groups have such an order? Compactness reduces the question to finitely generated subgroups.
 
 ## Orders and positive elements
 
@@ -67,7 +67,7 @@ An abelian group is orderable if and only if it is torsion-free.
 Each orderable group is torsion-free. Let $G$ be abelian and torsion-free. By @prop:cpct-order-local it is enough to order a finitely generated subgroup $H$. By @cor:fab-torsion-free, $H$ is isomorphic to $\mathbb{Z}^n$ for some $n$. Let $P$ be the set of the elements of $\mathbb{Z}^n$ that are not $0$ and whose first coordinate different from $0$ is positive. This is the lexicographic order. The sum of two elements of $P$ is in $P$: look at the first place where one of them is not $0$. Property 2 of @lem:cpct-cone is clear, and property 3 holds because the group is abelian.
 :::
 
-For example, the additive group of $\mathbb{C}$ is orderable, and so is each vector space over $\mathbb{Q}$. The theorem says nothing about a multiplication on these groups. The field $\mathbb{C}$ has no order that fits to both operations, since $-1$ is a square.
+For example, the additive group of $\mathbb{C}$ is orderable, and so is each vector space over $\mathbb{Q}$. The theorem says nothing about a multiplication on these groups. The field $\mathbb{C}$ has no order that both operations respect, since $-1$ is a square.
 
 ## A torsion-free group without an order
 
