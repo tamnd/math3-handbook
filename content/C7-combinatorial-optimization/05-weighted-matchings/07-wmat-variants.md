@@ -2,7 +2,7 @@
 title: Largest weights and edge covers
 ---
 
-A matching does not have to cover all vertices. Suppose that each edge has a weight, for example the profit of a pair, and that we may leave vertices alone if this is better. Which matching has the largest weight? We do not need a new algorithm. We run the old one and stop it at the right moment.
+A matching does not have to cover all vertices. Suppose that each edge has a weight, for example the profit of a pair, and that some vertices may stay without a partner. Which matching has the largest weight? We do not need a new algorithm. We run the old one and stop it at the right moment.
 
 ## The largest weight
 

@@ -7114,14 +7114,14 @@
   forms:
     en: [minimum cost perfect matchings]
     vi: [các cặp ghép hoàn hảo có chi phí nhỏ nhất]
-  home: C7/05-matchings/01-wmat-opening
+  home: C7/05-weighted-matchings/01-wmat-opening
   prerequisites: [perfect-matching]
   mathlib: none
 - id: hungarian-method
   term:
     en: Hungarian method
     vi: phương pháp Hungary
-  home: C7/05-matchings/02-wmat-hungarian
+  home: C7/05-weighted-matchings/02-wmat-hungarian
   prerequisites: [bipartite-graph, augmenting-path, linear-program]
   mathlib: none
 - id: odd-cut
@@ -7131,14 +7131,14 @@
   forms:
     en: [odd cuts]
     vi: [các lát cắt lẻ]
-  home: C7/05-matchings/04-wmat-dual
+  home: C7/05-weighted-matchings/04-wmat-dual
   prerequisites: [perfect-matching]
   mathlib: none
 - id: weighted-blossom-algorithm
   term:
     en: weighted blossom algorithm
     vi: thuật toán bông hoa có trọng số
-  home: C7/05-matchings/05-wmat-blossom
+  home: C7/05-weighted-matchings/05-wmat-blossom
   prerequisites: [blossom, hungarian-method, odd-cut]
   mathlib: none
 - id: t-join
@@ -7148,13 +7148,13 @@
   forms:
     en: [T-joins]
     vi: [các T-nối]
-  home: C7/05-matchings/08-wmat-t-join
+  home: C7/05-weighted-matchings/08-wmat-t-join
   prerequisites: [minimum-cost-perfect-matching]
   mathlib: none
 - id: chinese-postman-problem
   term:
     en: Chinese postman problem
     vi: bài toán người đưa thư Trung Hoa
-  home: C7/05-matchings/08-wmat-t-join
+  home: C7/05-weighted-matchings/08-wmat-t-join
   prerequisites: [t-join, eulerian-trail]
   mathlib: none

@@ -19,13 +19,13 @@ This is a cheapest perfect matching in a [[bipartite-graph|bipartite graph]]: th
 
 Imagine an agency that offers to do all the work. It asks the price $u_i$ for the time of person $i$ and the price $v_j$ for job $j$, and both prices are in hours. Person $i$ and job $j$ would leave the agency if they could do better together. So the agency needs
 $$ u_i + v_j \le c_{ij} \qquad \text{for each allowed pair } ij . $$ {#eq:wmat-prices}
-Add this over the pairs of an assignment. Each person and each job is there once. So each assignment costs at least $\sum_i u_i + \sum_j v_j$. This is the argument with the circles again, only with two sorts of points.
+Add this over the pairs of an assignment. Each person and each job is there once. So each assignment costs at least $\sum_i u_i + \sum_j v_j$. This is the argument with the circles again, with two sorts of points. @fig:wmat-prices has an example.
 
 ::: figure fig:wmat-prices {fig=c7-wmat-prices width=0.75}
 The table of hours with a price at each row and at each column. A place has a frame when the two prices give exactly the number in it. The filled places form an assignment.
 :::
 
-@fig:wmat-prices has prices with the sum $3 + 1 + 2 + 3 + 0 - 2 + 0 - 1 = 6$. For example, the pair 3b has $2 - 2 = 0 \le 2$. The filled places are 1a, 2c, 3d and 4b, with the cost $3 + 1 + 1 + 1 = 6$. So 6 hours is the least cost.
+The prices in the figure have the sum $3 + 1 + 2 + 3 + 0 - 2 + 0 - 1 = 6$. For example, the pair 3b has $2 - 2 = 0 \le 2$. The filled places are 1a, 2c, 3d and 4b, with the cost $3 + 1 + 1 + 1 = 6$. So 6 hours is the least cost.
 
 Again we call a pair *tight* if @eq:wmat-prices is an equality for it. The number $c_{ij} - u_i - v_j$ is the *slack* of the pair. An assignment of tight pairs has the cost of all prices together, so it is a cheapest one. This gives a plan: keep prices that fulfill @eq:wmat-prices, keep a matching of tight pairs, and make the matching larger. If the tight pairs do not suffice, change the prices so that a new pair becomes tight.
 

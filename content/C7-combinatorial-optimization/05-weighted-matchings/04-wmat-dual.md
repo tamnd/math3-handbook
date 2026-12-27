@@ -61,13 +61,13 @@ So a perfect matching with a dual solution of the same value is a complete proof
 
 ## In the plane
 
-Let the vertices be points in the plane, and let the cost of a pair be its distance along a straight line. Suppose that no $y_v$ is negative, and that of any two sets with moats one contains the other or they have no common point. Then the dual solution is a real picture. The circles do not overlap, and a moat goes around the circles of the points in $S$ at a constant width. If one moat lies inside another one, the outer one goes around the inner one.
+Let the vertices be points in the plane, and let the cost of a pair be its distance along a straight line. Suppose that no $y_v$ is negative, and that of any two sets with moats one contains the other or they have no common point. Then the dual solution is a real picture. The circles do not overlap, and a moat goes around the circles of the points in $S$ at a constant width. If one moat lies inside another one, the outer one goes around the inner one. @fig:wmat-moats has one moat.
 
 ::: figure fig:wmat-moats {fig=c7-wmat-moats width=0.9}
 Eight points in the plane, with a disk around each point and one moat, the light region with the dashed border, around three of the disks. The thick lines are the cheapest matching. Each thick line runs only through disks and through the moat, and the moat is crossed once.
 :::
 
-In @fig:wmat-moats no two regions overlap. So each line between two points must be at least as long as the parts that it cuts out of the regions around its ends. The lines of the matching have no free part between the regions, since they are tight. So this matching is the best one.
+No two regions overlap. So each line between two points must be at least as long as the parts that it cuts out of the regions around its ends. The lines of the matching have no free part between the regions, since they are tight. So this matching is the best one.
 
 ::: example ex:wmat-unbounded (No perfect matching)
 Let a vertex $z$ have three neighbors $a, b, c$, and let there be no other edges. All costs are 1. Only one of the three neighbors can be the partner of $z$. In the dual put $y_z = 1 - t$ and $y_a = y_b = y_c = t$ with a number $t \ge 0$. Each edge is tight for each $t$. The value is $1 - t + 3t = 1 + 2t$, and this has no upper bound. A dual program with this property says that the primal program has no solution.

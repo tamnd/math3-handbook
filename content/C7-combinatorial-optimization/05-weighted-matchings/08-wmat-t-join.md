@@ -14,7 +14,7 @@ Let $J$ be the set of the roads that she uses twice. If we draw each of these ro
 Let $G = (V, E)$ be a graph and $T \subseteq V$. A set $J \subseteq E$ is a **T-join** if $T$ is the set of all vertices of odd degree in the graph $(V, J)$.
 :::
 
-Two examples are already known. The edges of a path from $s$ to $t \ne s$ are a $T$-join for $T = \{s, t\}$. A perfect matching is a $T$-join for $T = V$. The empty set is a $T$-join for $T = \emptyset$, and so is each cycle.
+Two examples are already known. The edges of a path from $s$ to $t \ne s$ are a $T$-join for $T = \{s, t\}$. A perfect matching is a $T$-join for $T = V$. The empty set is a $T$-join for $T = \emptyset$, and so is each cycle. A larger one is in @fig:wmat-t-join.
 
 ::: figure fig:wmat-t-join {fig=c7-wmat-t-join width=0.8}
 A $T$-join in a grid, drawn thick. The four filled squares are the vertices of $T$. The $T$-join consists of a solid path, a dashed path and a dotted cycle, without common edges.
@@ -55,7 +55,7 @@ $$ c(J) = c(N) + \sum_{e \in J \triangle N} \lvert c_e \rvert . $$ {#eq:wmat-joi
 You can check this for each edge: a negative edge that is missing in $J$ is counted in $c(N)$, and the sum takes it back. So we solve the problem for the set $T \mathbin{\triangle} T_N$ with the costs $\lvert c_e \rvert$, and take the symmetric difference of the answer with $N$. In @exr:wmat-negative-join you find a test for optimal $T$-joins that works for costs of any sign.
 
 ::: pitfall pit:wmat-negative-path (Negative edges without a direction)
-The distances of @thm:gra-floyd-warshall do not work for undirected edges of negative cost. A program can go back and forth along such an edge and get as low as it likes. The way through $T \mathbin{\triangle} T_N$ avoids this. It is a real use of matchings: a shortest path in an undirected graph with negative edges, but without negative cycles, is a cheapest $T$-join.
+The distances of @thm:gra-floyd-warshall do not work for undirected edges of negative cost. A program can go back and forth along such an edge and get as low as it likes. The way through $T \mathbin{\triangle} T_N$ avoids this. A shortest path in an undirected graph with negative edges, but without negative cycles, is a cheapest $T$-join.
 :::
 
 ## The walk

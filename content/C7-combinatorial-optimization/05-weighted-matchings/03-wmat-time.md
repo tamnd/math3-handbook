@@ -15,7 +15,7 @@ It would be slow to build a new graph for each shrink. The program keeps the gra
 - `base`, a name of the shrunk vertex that contains $v$: two vertices are in the same one if they have the same base;
 - `bridge`, for each vertex that was inner and became outer in a shrink.
 
-The base of a blossom is the vertex where the tree enters it, so the partner of the base is outside. A vertex in no blossom is its own base. When the edge $uv$ joins two outer vertices of the same tree with different bases, the program goes from $u$ and from $v$ toward the root, from base to base, until both ways meet at a base $b$. All vertices on the way before $b$ get the base $b$. This is the shrink.
+The base of a blossom is the vertex where the tree enters it, so the partner of the base is outside. A vertex in no blossom is its own base. Let the edge $uv$ join two outer vertices of the same tree with different bases. The program goes from $u$ and from $v$ toward the root, from base to base, until both ways meet at a base $b$. All vertices on the way before $b$ get the base $b$. This is the shrink.
 
 The table `bridge` solves another problem. Suppose that a later search needs an augmenting path that ends at a vertex $z$ inside the blossom. How do we find the way out of the blossom? If $z$ was outer in the tree, we go to its partner and then to the parent, as before. If $z$ was inner, we must go around the cycle the other way. The way leads over the edge $uv$ that closed the cycle. So we write this edge at $z$, with the end first that is on the side of $z$.
 

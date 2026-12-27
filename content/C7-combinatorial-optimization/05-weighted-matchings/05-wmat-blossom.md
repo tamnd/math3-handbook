@@ -22,7 +22,7 @@ At the start there are no blossoms, $M$ is empty, and all $y_v$ are equal to hal
 
 A phase grows trees from all free outermost nodes. All edges of the trees are tight. As in Section 5.3 the nodes of the trees are outer or inner, the roots are outer, and each inner node has exactly one child, its partner. We call a node *away* if it is in no tree.
 
-When no tight edge helps, we take a number $\varepsilon \ge 0$ and change the variables of the outermost nodes: $+\varepsilon$ for each outer node, and $-\varepsilon$ for each inner node. For a single vertex $v$ this is the variable $y_v$, and for a blossom $B$ it is $y_B$. All variables inside of blossoms stay as they are.
+When no tight edge helps, we take a number $\varepsilon \ge 0$ and change the variables of the outermost nodes: $+\varepsilon$ for each outer node, and $-\varepsilon$ for each inner node. For a single vertex $v$ this is the variable $y_v$, and for a blossom $B$ it is $y_B$. All variables inside of blossoms stay as they are. See @fig:wmat-dual-change.
 
 ::: figure fig:wmat-dual-change {fig=c7-wmat-dual-change width=0.95}
 Two trees with the signs of the change. Outer nodes are filled, inner nodes are white, thick edges are in the matching, and the large node is an inner blossom. The dashed edges can limit $\varepsilon$: the edge 1 to a node outside the trees, the edge 2 between two outer nodes. The third limit is the width of the moat of the inner blossom.
