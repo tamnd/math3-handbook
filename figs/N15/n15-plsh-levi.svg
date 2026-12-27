@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="269.53pt" height="162.35pt" viewBox="0 0 269.53 162.35">
 <!-- figure n15-plsh-levi from figs/N15/n15-plsh-levi.py, function levi; fig:plsh-levi -->
-<metadata id="m3-figure">{"name": "n15-plsh-levi", "source": "figs/N15/n15-plsh-levi.py", "function": "levi", "labels": ["fig:plsh-levi"], "sha256": "b31145ff0bd33b556b724bbf939682a554a68add4480ac780157b92e9c472dcd", "alt": "Two charts with the axes |z| and Re w. Left: the region below a curve that starts at 0 and falls is shaded. A horizontal segment from the point 0 to a dot at 0.75 lies above it. Right: the region below a curve that starts at 0 and rises is shaded. Four horizontal segments, one above the other, go from the vertical axis to dots at 0.75. The highest one starts at the point 0, and all dots lie in the shaded region."}</metadata>
+<metadata id="m3-figure">{"name": "n15-plsh-levi", "source": "figs/N15/n15-plsh-levi.py", "function": "levi", "labels": ["fig:plsh-levi"], "sha256": "7d6fb28427c19dd5e0da90952f44580c3888e46e2980d8be6b6c9132b7e79a38", "alt": "Two charts with the axes |z| and Re w. Left: the region below a curve that starts at 0 and falls is shaded. A horizontal segment from the point 0 to a dot at 0.75 lies above it. Right: the region below a curve that starts at 0 and rises is shaded. Four horizontal segments, one above the other, go from the vertical axis to dots at 0.75. The highest one starts at the point 0, and all dots lie in the shaded region."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

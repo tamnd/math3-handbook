@@ -11,7 +11,7 @@ If there is one for each $p \in \partial\Omega$, then $\Omega$ has a *boundary o
 $$ \sum_{j=1}^n \rho_j(p) \, w_j = 0 . $$ {#eq:plsh-tangent}
 :::
 
-Since $d\rho \ne 0$, we have $\partial\Omega \cap U = \{ \rho = 0 \}$. The complex tangent vectors form a complex subspace of dimension $n - 1$. The real tangent space of $\partial\Omega$ at $p$ has dimension $2n - 1$, and these are the $w$ for which $w$ and $iw$ both lie in it.
+Since $d\rho \ne 0$, we have $\partial\Omega \cap U = \{ \rho = 0 \}$. The complex tangent vectors form a complex subspace of dimension $n - 1$. The real tangent space of $\partial\Omega$ at $p$ has dimension $2n - 1$, and the complex tangent vectors are the $w$ for which $w$ and $iw$ both lie in it.
 
 ::: lemma lem:plsh-change (Change of the defining function) {lean="none: not in Mathlib"}
 Let $\rho$ and $\tilde\rho$ be defining functions of the boundary near $p$. Then there is a number $h > 0$ with $\tilde\rho_j(p) = h \rho_j(p)$ for all $j$, and

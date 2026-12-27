@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.1pt" height="149.49pt" viewBox="0 0 292.1 149.49">
 <!-- figure n15-plsh-discs from figs/N15/n15-plsh-discs.py, function discs; fig:plsh-discs -->
-<metadata id="m3-figure">{"name": "n15-plsh-discs", "source": "figs/N15/n15-plsh-discs.py", "function": "discs", "labels": ["fig:plsh-discs"], "sha256": "a122c45f3d81e47a27c805a6d626d655855a578dd3e9426ae25083a8146ecfca", "alt": "Two charts with the axes |z| and |w|. Left: an L-shaped region is filled, the part left of 0.4 and the part above 0.6. Four vertical segments go from the horizontal axis up to the height 0.8, where they end in dots. The last two cross the empty rectangle. Right: the region outside a quarter circle of radius 0.5 is filled. Three segments of height 0.5 stand at 0.6, 0.55 and 0.5. The last one starts at the end of the quarter circle."}</metadata>
+<metadata id="m3-figure">{"name": "n15-plsh-discs", "source": "figs/N15/n15-plsh-discs.py", "function": "discs", "labels": ["fig:plsh-discs"], "sha256": "f55a6de1f02dc5f0e26d4ca1b931a75efce82a1676db7ef64480352186faf2bb", "alt": "Two charts with the axes |z| and |w|. Left: an L-shaped region is filled, the part left of 0.4 and the part above 0.6. Four vertical segments go from the horizontal axis up to the height 0.8, where they end in dots. The last two cross the empty rectangle. Right: the region outside a quarter circle of radius 0.5 is filled. Three segments of height 0.5 stand at 0.6, 0.55 and 0.5. The last one starts at the end of the quarter circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
