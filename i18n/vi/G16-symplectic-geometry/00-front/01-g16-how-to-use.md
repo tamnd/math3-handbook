@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G16-symplectic-geometry/00-front/01-g16-how-to-use.md
-source_hash: "6d8c7fb9"
+source_hash: "88160ecf"
 translator: agent
 reviewed_by: ""
 ---
