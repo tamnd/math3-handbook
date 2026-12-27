@@ -46,7 +46,8 @@ ALT = ("Four curves for x from 0 to 5 that all start at 1. The curve 0 is a bell
 
 @figure("n23-melh-eigen", size=(FULL * 0.85, 2.5), aspect="auto", alt=ALT)
 def eigen(c):
-    c.axes(0, 5.25, -0.65, 1.1, xlabel="", ylabel="", xticks=[1, 2, 3, 4, 5], yticks=[-0.5, 0.5, 1], over=0.12)
+    c.axes(0, 5.25, -0.65, 1.1, xlabel="", ylabel="", xticks=[1, 2, 3, 4, 5], yticks=[-0.5, 0.5, 1],
+           over=0.12, halo=[f"x{k}" for k in range(1, 6)])
     c.label((5.37, 0), "x", pos="below", size="small", gap=4)
     spots = ((0.85, "above right"), (1.55, "below"), (2.9, "above right"), (3.15, "below right"))
     for n, (x, pos) in enumerate(spots):

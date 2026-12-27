@@ -12,7 +12,7 @@ chapters:
   - 03-ordinal-notations
   - 04-gentzen
   - 05-provably-total
-  - 06-independence
+  - 06-indp-unprovable
   - 07-dialectica
   - 08-fragments
   - 09-bounded-arithmetic

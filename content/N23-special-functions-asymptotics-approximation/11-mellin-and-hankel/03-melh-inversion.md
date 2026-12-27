@@ -17,7 +17,7 @@ $$ f(e^{-u}) \, e^{-cu} = \int_{-\infty}^\infty f^*(c + 2\pi i\xi) \, e^{2\pi i 
 We multiply by $e^{cu} = x^{-c}$ and use $e^{iut} = x^{-it}$. With $s = c + it$, $ds = i \, dt$ this is @eq:melh-inversion.
 :::
 
-The name **Mellin inversion theorem** is used for this statement and for its versions with weaker conditions. If $f^*$ is not integrable on the line, one can take the limit of the integrals over $|t| \le T$ at points where $f$ has bounded variation, as in @thm:lopc-bromwich. One consequence of the theorem is that two continuous functions with the same transform on one line $\operatorname{Re} s = c$ are equal. Their difference has the transform 0, which is integrable.
+The name **Mellin inversion theorem** is used for this statement and for its versions with weaker conditions. If $f^*$ is not integrable on the line, one can take the limit of the integrals over $|t| \le T$ at points near which $f$ has bounded variation, as in @thm:lopc-bromwich. One consequence of the theorem is that two continuous functions with the same transform on one line $\operatorname{Re} s = c$ are equal. Their difference has the transform 0, which is integrable.
 
 ::: example ex:melh-gamma-inversion (The exponential function as an integral over a line)
 Let $f(x) = e^{-x}$ and $c > 0$. By @cor:eums-vertical, $\Gamma(c + it)$ decays like $|t|^{c - 1/2} e^{-\pi|t|/2}$, so it is integrable, and

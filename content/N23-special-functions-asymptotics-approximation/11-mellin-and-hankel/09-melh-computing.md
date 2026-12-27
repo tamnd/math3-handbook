@@ -91,7 +91,7 @@ Let $f(x) = x^{-1/2}$. The integral $\mathcal{H}_0 f(1) = \int_0^\infty \sqrt x 
 
 | $R$ | 50 | 51 | 52 | 53 |
 | --- | --- | --- | --- | --- |
-| $\int_0^R \sqrt x \, J_0(x) \, dx$ | $-0.215$ | $0.436$ | $1.125$ | $1.220$ |
+| $\int_0^R \sqrt x \, J_0(x) \, dx$ | $-0.215$ | $0.435$ | $1.125$ | $1.220$ |
 
 The value goes up and down with the amplitude $\sqrt{2/\pi} = 0.798$ for every $R$, however large. The grid in $\ln x$ hides this, because its cutoff is far away and its step there is larger than a period of $J_0$. With a factor $e^{-\delta x}$ the integral converges. For $\delta = 0.1$, $0.01$ and $0.001$ it is $0.5244$, $0.4832$ and $0.4785$. The limit for $\delta \to 0+$ is $\frac{\sqrt2 \, \Gamma(3/4)}{\Gamma(1/4)} = 0.4780$, as the solution of @exr:melh-bessel shows. Before one computes, one must say which of these numbers is meant.
 :::

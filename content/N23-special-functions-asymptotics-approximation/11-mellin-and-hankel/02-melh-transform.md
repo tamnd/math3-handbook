@@ -9,7 +9,7 @@ A function $f \colon (0, \infty) \to \mathbb{C}$ is *locally integrable* if it i
 ::: definition def:melh-transform (Mellin transform) {lean="none: Mathlib has the transform as mellin and its convergence as MellinConvergent; the tie comes with the Lean file of the volume"}
 Let $f$ be locally integrable on $(0, \infty)$. Its **Mellin transform** is
 $$ f^*(s) = \int_0^\infty f(x) \, x^{s-1} \, dx $$ {#eq:melh-transform}
-at each $s \in \mathbb{C}$ where the integral converges absolutely. If there are such points in an open strip $a < \operatorname{Re} s < b$, with $-\infty \le a < b \le \infty$, then the largest such strip is the **fundamental strip** of $f$.
+at each $s \in \mathbb{C}$ where the integral converges absolutely. If all points of an open strip $a < \operatorname{Re} s < b$ are of this kind, with $-\infty \le a < b \le \infty$, then the largest such strip is the **fundamental strip** of $f$.
 :::
 
 Here the star is part of the name of the transform. It is not a conjugate and not an adjoint. Since $|x^{s-1}| = x^{\operatorname{Re} s - 1}$, absolute convergence depends only on $\sigma = \operatorname{Re} s$. For $\sigma_1 \le \sigma \le \sigma_2$ we have
@@ -79,7 +79,7 @@ Here $g = f - 1$. One can say that the constant $1$ "has the transform 0", since
 
 With $x = e^{-u}$, $dx = -x \, du$, a multiplication of $x$ becomes a translation of $u$. For $s = c + it$ we get
 $$ f^*(c + it) = \int_{-\infty}^\infty f(e^{-u}) \, e^{-cu} \, e^{-itu} \, du = \hat h_c \Big( \frac{t}{2\pi} \Big) , \qquad h_c(u) = f(e^{-u}) \, e^{-cu} . $$ {#eq:melh-fourier}
-So on each vertical line the Mellin transform is a [[fourier-transform]]. The factor $e^{-cu}$ is the price for a function that is not small at both ends, and the strip contains the $c$ for which $h_c$ is integrable. In the variable $u$ the transform is $\int_{-\infty}^\infty e^{-su} f(e^{-u}) \, du$, the Laplace integral over the whole line instead of $[0, \infty)$.
+So on each vertical line the Mellin transform is a [[fourier-transform]]. The factor $e^{-cu}$ is the price for a function that is not small at both ends, and the strip contains the $c$ for which $h_c$ is integrable, apart from its two edges. In the variable $u$ the transform is $\int_{-\infty}^\infty e^{-su} f(e^{-u}) \, du$, the Laplace integral over the whole line instead of $[0, \infty)$.
 
 By the lemma of Riemann and Lebesgue (@thm:ftr-riemann-lebesgue), $f^*(c + it) \to 0$ as $|t| \to \infty$ for each $c$ in the strip.
 
