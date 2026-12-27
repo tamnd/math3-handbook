@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.36pt" viewBox="0 0 378.1 144.36">
 <!-- figure d14-shrp-toda from figs/D14/d14-shrp-toda.py, function toda; fig:shrp-toda -->
-<metadata id="m3-figure">{"name": "d14-shrp-toda", "source": "figs/D14/d14-shrp-toda.py", "function": "toda", "labels": ["fig:shrp-toda"], "sha256": "16847b4ff53849cea10cbdc0d9dd13dbe9a595417350dd89d2c8e0746e89d1d5", "alt": "Three rows with eight boxes, one box for each coin word 000 to 111. The first row has the counts 5, 3, 4, 7, 1, 9, 2, 3. Six of them are odd, and their boxes are shaded. Arrows with the letter g lead down to the second row, with 3 in the shaded boxes and 0 in the others, modulo 4. Arrows lead to the third row, with 15 in the shaded boxes and 0 in the others, modulo 16. At the right of the third row stands the sum, 10 modulo 16, which is minus 6."}</metadata>
+<metadata id="m3-figure">{"name": "d14-shrp-toda", "source": "figs/D14/d14-shrp-toda.py", "function": "toda", "labels": ["fig:shrp-toda"], "sha256": "983262dfcab67e665606dd93840364a11a534aa09dee0a324f533f76dd582ec7", "alt": "Three rows with eight boxes, one box for each coin word 000 to 111. The first row has the counts 5, 3, 4, 7, 1, 9, 2, 3. Six of them are odd, and their boxes are shaded. At the right of this row stands N = 6. Arrows with the letter g lead down to the second row, with 3 in the shaded boxes and 0 in the others, modulo 4. Arrows lead to the third row, with 15 in the shaded boxes and 0 in the others, modulo 16. A note at the right of the third row says that the sum is congruent to minus 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
