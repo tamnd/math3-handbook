@@ -40,7 +40,7 @@ Each chapter has the same parts.
 1. A figure and a problem that the chapter solves.
 2. Goals: what you can do after the chapter.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
-4. The sections. Each section starts with a small run of an algorithm that you can do by hand: eight numbers to sort, a graph with six vertices, a network with five nodes. Then it gives definitions, algorithms, theorems with full proofs, and more examples. A box with the name "Pitfall" names an error that is easy to make.
+4. The sections. Each section starts with a small run of an algorithm that you can do by hand: eight numbers to sort, a graph with six vertices, a network with five nodes. Then it gives definitions, algorithms, theorems with full proofs, and more examples. A box with the name "Pitfall" names an error that is easy to make. A box with the name "In Lean" gives the Lean name of the statement above it and the statement as Lean reads it, and you can skip it. Lean is a computer program that checks every step of a proof, and F1 teaches how to read it, from Section 1.6 on.
 5. Algorithms. Each algorithm is written in pseudocode, and most of them also as a program in the language Go. The programs are in the folder `examples/D12` of the source of the book, with tests that check them against slower methods on many random inputs.
 6. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 7. A section in Lean at the end of the chapter. It shows how Mathlib states some results of the chapter, and the text explains each line. You can read it without running Lean, and you can skip it with no loss for the rest of the book. Each listing was checked with Lean 4 and Mathlib.

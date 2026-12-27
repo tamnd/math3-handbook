@@ -26,7 +26,7 @@ The zeros of $\alpha$ are the points with $Y = 0$. These are the fixed points of
 
 ## What "near" means
 
-::: definition def:lagr-c1-close (Close with the first derivatives)
+::: definition def:lagr-c1-close (Close with the first derivatives) {lean="none: Mathlib has no convergence with first derivatives for smooth maps between manifolds"}
 Let $M$ be a compact manifold and $P$ a manifold. A sequence of smooth maps $f_k \colon M \to P$ *converges to $f$ in the $C^1$ sense* if $df_k(u_k) \to df(u)$ in $TP$ for each convergent sequence $u_k \to u$ in $TM$. A set $\mathcal{N}$ of smooth maps is a *$C^1$-neighborhood* of $f$ if each sequence that converges to $f$ in the $C^1$ sense lies in $\mathcal{N}$ from some index on. For $1$-forms on $M$ we use the maps $s_\alpha \colon M \to T^*M$.
 :::
 

@@ -31,7 +31,7 @@ The triangle rule in three steps. (a) Two vectors $\mathbf{u}$ and $\mathbf{v}$,
 ::: lean thm:triangle-rule
 :::
 
-The box above shows the triangle rule as the proof assistant Lean states it, in the library of this book that a computer has checked. You do not need it to read on; the appendix "How to read Lean" explains the notation if you want to try.
+The box above shows the triangle rule as the proof assistant Lean states it, in the library of this book that a computer has checked. You do not need it to read on; if you want to try, Section 1.6 of F1 Proofs explains the parts of such a statement.
 
 ## The parallelogram rule
 

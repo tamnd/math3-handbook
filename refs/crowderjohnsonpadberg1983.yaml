@@ -1,0 +1,12 @@
+key: crowderjohnsonpadberg1983
+type: article
+authors: [Harlan Crowder, Ellis L. Johnson, Manfred Padberg]
+title: Solving large-scale zero-one linear programming problems
+journal: Operations Research
+volume: 31
+number: 5
+year: 1983
+pages: 803-834
+doi: 10.1287/opre.31.5.803
+open: false
+note: Solves large sparse 0/1 programs by preprocessing, lifted cover inequalities from single rows, and branch and bound.

@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/A10-homological-algebra/00-front/01-a10-how-to-use.md
-source_hash: "144f06fb"
+source_hash: "c56b7966"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn trước mà chương dùng.
 4. Các mục. Một ý tưởng mới được thấy lần đầu trên một ví dụ viết vừa trong một dòng. Sau đó là các định nghĩa, các định lý với chứng minh đầy đủ, và thêm ví dụ. Một chứng minh dài bắt đầu bằng kế hoạch của nó theo các bước đánh số, và chứng minh đi theo kế hoạch đó. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc, và nhiều lỗi trong số đó là lỗi về dấu.
 5. Thuật toán. Mỗi chương đưa ra các thuật toán với chương trình trong ngôn ngữ Go. Ví dụ là đối đồng điều của một phức các ma trận nguyên, một giải thức tối tiểu, mọi trang của một dãy phổ, và nhóm ứng với một đối chu trình. Các chương trình nằm trong thư mục `examples/A10` của mã nguồn cuốn sách, với các phép kiểm thử đối chiếu các con số của chúng.
-6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có các hàm tử dẫn xuất, đối đồng điều của nhóm, phạm trù tam giác và phạm trù dẫn xuất. Nó không có chiều toàn cục và không có đối đồng điều Hochschild, nên một số định lý của cuốn sách này vẫn chờ một chứng minh hình thức. Mỗi chương có một bài tập bằng Lean. F1, Chương 12 dạy cách đọc Lean, và F6, Chương 13 cho thấy các phạm trù trong Mathlib.
+6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có các hàm tử dẫn xuất, đối đồng điều của nhóm, phạm trù tam giác và phạm trù dẫn xuất. Nó không có chiều toàn cục và không có đối đồng điều Hochschild, nên một số định lý của cuốn sách này vẫn chờ một chứng minh hình thức. Mỗi chương có một bài tập bằng Lean. Một khung mang tên “Trong Lean” cho biết tên trong Lean của phát biểu ở phía trên nó và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua khung này. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6, và F6, Chương 13 cho thấy các phạm trù trong Mathlib.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, với đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, chúng đi đến đâu trong toán học sau này, và các sách khác.
 9. Một bản tóm tắt.

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N24-integral-equations/03-hilbert-schmidt-kernels/solutions.md
-source_hash: "2ed03d7c"
+source_hash: "f5c50f94"
 translator: agent
 reviewed_by: ""
 ---
@@ -197,6 +197,7 @@ Còn phải chỉ ra rằng $T = 0$ trên không gian $Z$ gồm mọi vectơ tr�
 *Khẳng định 2.* Cho $K w = \mu w$ với $w \ne 0$. Khi đó $K^p w = \mu^p w$, và $|\mu|^p \le \rho^p$. Nếu $|\mu| = \rho$, thì $\mu^p$ là một trị riêng của $K^p$ có môđun $\rho_p$. Vậy $\mu^p = \rho_p$, và $w$ là một bội của $u$. Khi đó $\mu = \rho$.
 
 *Khẳng định 3.* Nếu $w \ge 0$ và $w \ne 0$, thì $K^p w = \mu^p w$ cho $\mu^p = \rho_p$ và $w = tu$. Vậy $\mu = \rho$.
+
 2. Ta có $k_2(x, y) = \int_{-1}^1 |x - z| \, |z - y| \, dz > 0$, vì hàm dưới dấu tích phân liên tục, không âm, và chỉ bằng 0 tại nhiều nhất hai giá trị của $z$. Vậy áp dụng được phần 1 với $p = 2$.
 
 Nếu $\rho u = \int_{-1}^1 |x - y| u(y) \, dy$, thì $\rho u'' = 2u$. Vậy ta thử $u(x) = \cosh \kappa x$ với $\kappa^2 = \frac2\rho$. Đặt $w = K u$. Hàm này là hàm chẵn, và $w'' = 2 \cosh \kappa x$. Vậy $w = \frac{2}{\kappa^2} \cosh \kappa x + C$, và $K u = \rho u$ khi và chỉ khi $C = 0$. Tại $x = 1$, ta có $w(1) = \int_{-1}^1 (1 - y) \cosh \kappa y \, dy = \frac{2 \sinh \kappa}{\kappa}$. Vậy $C = 0$ có nghĩa là $\kappa \tanh \kappa = 1$. Vế trái tăng từ 0 đến $\infty$, nên có đúng một nghiệm $\kappa = 1.19968$, và $\rho = \frac{2}{\kappa^2} = 1.3896$. Hàm $u = \cosh \kappa x$ dương. Theo khẳng định 3, trị riêng của nó là trị riêng lớn nhất.

@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/P4-stochastic-processes/00-front/01-p4-how-to-use.md
-source_hash: "58c00f79"
+source_hash: "97c56df5"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng đến.
 4. Các mục. Mỗi mục mở đầu bằng dữ liệu hoặc một mô phỏng, rồi đưa ra các định nghĩa, các định lý với chứng minh đầy đủ, và các ví dụ giải sẵn. Một chứng minh dài bắt đầu bằng kế hoạch của nó trong các bước đánh số. Một định lý mà cuốn sách phát biểu không chứng minh thì nói rõ điều đó, và ghi tên một nguồn.
 5. Chương trình. Mỗi chương có một gói viết bằng ngôn ngữ Go, trong thư mục `examples/P4` của mã nguồn cuốn sách, với các phép thử kiểm tra các số của nó. Mỗi chương cũng có 10 hình, mỗi hình được vẽ bởi một chương trình trong thư mục `figs/P4`.
-6. Các khung có tên “Trong Lean”. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh, và F1, Chương 12 dạy cách đọc nó. Khung ghi tên của một định lý trong Lean và phát biểu của nó theo cách Lean đọc. Bạn có thể bỏ qua các khung này.
+6. Các khung có tên “Trong Lean”. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh, và F1 dạy cách đọc nó, bắt đầu từ Mục 1.6. Khung ghi tên của một định lý trong Lean và phát biểu của nó theo cách Lean đọc. Bạn có thể bỏ qua các khung này.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 9. Một bản tóm tắt.
