@@ -4,7 +4,7 @@ title: Public coins
 
 ## Arthur and Merlin
 
-L. Babai gave names to the two players when the coins are open [@babai1985]. King Arthur tosses coins and has polynomial time. The wizard Merlin can compute everything, and can lie. In a [[public-coin-protocol|**protocol with public coins**]] each message of Arthur consists of all the coins that he has just tossed. After the last message a deterministic machine reads the input and all messages and decides in polynomial time. So Merlin knows all of Arthur's coins of the past, and none of the future.
+L. Babai gave names to the two players when the coins are open [@babai1985]. King Arthur tosses coins and has polynomial time. The wizard Merlin can compute everything, and can lie. In a [[public-coin-protocol|**protocol with public coins**]] each message of Arthur consists of all the coins that he has tossed since his last message. After the last message a deterministic machine reads the input and all messages and decides in polynomial time. So Merlin knows all of Arthur's coins of the past, and none of the future.
 
 Two orders of two messages give two classes.
 

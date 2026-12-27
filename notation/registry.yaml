@@ -428,6 +428,8 @@ symbols:
     concept: null-space
     volume: A1
     local:
+      - scope: D14/10-interactive-proofs
+        meaning: 'the number of coin words that the best prover wins after a history h, as N(h)'
       - scope: P5/03-entropy-inequalities
         meaning: 'the set of the neighbours of a vertex v, as N(v)'
       - scope: T3/12-riemann-hypothesis
@@ -17127,6 +17129,31 @@ symbols:
     meaning: the class \mathrm{BQP} for circuits with questions to A
     concept: quantum-query
     volume: D14
+  # D14 Computational Complexity, Chapter 10
+  - latex: '\mathrm{IP}'
+    meaning: the sets with interactive proofs
+    concept: complexity-class-ip
+    volume: D14
+  - latex: '\mathrm{GI}'
+    meaning: the pairs of isomorphic graphs
+    concept: graph-isomorphism
+    volume: D14
+  - latex: '\mathrm{GNI}'
+    meaning: the pairs of graphs that are not isomorphic
+    concept: graph-non-isomorphism-problem
+    volume: D14
+  - latex: '\mathrm{AM}'
+    meaning: the sets with a protocol in which Arthur sends coins and Merlin answers
+    concept: arthur-merlin-class
+    volume: D14
+  - latex: '\tilde{A}'
+    meaning: an extension of the set A by polynomials of low degree
+    concept: oracle-complexity-class
+    volume: D14
+  - latex: '\mathrm{MIP}'
+    meaning: the sets with interactive proofs with several provers
+    concept: multi-prover-interactive-proof
+    volume: D14
   # D7 Extremal Combinatorics, Chapter 12
   - latex: 'd_{\mathcal{H}}(.)'
     meaning: 'the number of edges of a hypergraph \mathcal{H} that contain a set T of vertices, as d_{\mathcal{H}}(T)'
@@ -17298,6 +17325,9 @@ symbols:
     meaning: 'Martin''s axiom for all \kappa below the continuum'
     concept: martins-axiom
     volume: F9
+    local:
+      - scope: D14/10-interactive-proofs
+        meaning: 'the sets with a protocol in which Merlin writes and Arthur tests with coins'
   - latex: '\dot{\mathbb{Q}}'
     meaning: 'a name for a forcing poset'
     concept: two-step-iteration

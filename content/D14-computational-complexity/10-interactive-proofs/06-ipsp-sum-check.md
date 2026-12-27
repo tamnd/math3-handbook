@@ -17,7 +17,7 @@ The values of a polynomial at the corners of a cube for @ex:ipsp-sum, summed in 
 :::
 
 ::: theorem thm:ipsp-sum-check (Sum-check) {lean="none: Mathlib has the bound for the roots of a polynomial, but no protocols"}
-Let $g$ be a polynomial over $\mathbb{F}_p$ in $n$ variables with degree at most $d$ in each of them, $d \geq 1$, and let $c \in \mathbb{F}_p$. There is a protocol with $n$ rounds and public coins. The verifier chooses $n$ random elements of $\mathbb{F}_p$, computes $g$ at one point, and makes besides this a number of steps that is polynomial in $n$, $d$ and $\log p$.
+Let $g$ be a polynomial over $\mathbb{F}_p$ in $n$ variables with degree at most $d$ in each of them, $d \geq 1$, and let $c \in \mathbb{F}_p$. There is a protocol with $n$ rounds and public coins. The verifier chooses $n$ random elements of $\mathbb{F}_p$, computes $g$ at one point, and makes besides this only polynomially many steps in $n$, $d$ and $\log p$.
 
 1. If the sum @eq:ipsp-sum is $c$, the honest prover makes the verifier accept with probability $1$.
 2. If the sum is not $c$, then for each prover the verifier accepts with probability at most $\frac{nd}{p}$.

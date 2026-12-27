@@ -13,7 +13,7 @@ If $\mathrm{PSPACE} \subseteq \mathrm{P/poly}$, then $\mathrm{PSPACE} = \mathrm{
 ::: proof
 *MA is in PSPACE.* Merlin's message is an answer to an empty question. So $\mathrm{MA} \subseteq \mathrm{IP}$, and @prop:ipsp-in-pspace applies.
 
-*PSPACE is in MA.* Let $A \in \mathrm{PSPACE}$. By @thm:ipsp-shamir there is a verifier $V$ for $A$ with a bound $p$ and with completeness $1$. Let $P$ be a best prover for $V$ that works in polynomial space. Consider the set $B$ of all tuples of an input $x$, a list $h$ of questions, a number $i \leq p(|x|)$ and a sign $\sigma \in \{0, 1\}$ with this property: the answer of $P$ to $h$ has at least $i$ letters, and if $\sigma = 1$, its letter number $i$ is $1$. Then $B \in \mathrm{PSPACE}$. For inputs $x$ of length $n$ we write all these tuples as words of the same length $\ell(n)$, a polynomial in $n$.
+*PSPACE is in MA.* Let $A \in \mathrm{PSPACE}$. By @thm:ipsp-shamir there is a verifier $V$ for $A$ with a bound $p$ and with completeness $1$. Let $P$ be a best prover for $V$ that works in polynomial space. Consider the set $B$ of all tuples of an input $x$, a list $h$ of questions, a number $i \leq p(|x|)$ and a sign $\sigma \in \{0, 1\}$ with this property. The answer of $P$ to $h$ has at least $i$ letters, and if $\sigma = 1$, its letter number $i$ is $1$. Then $B \in \mathrm{PSPACE}$. For inputs $x$ of length $n$ we write all these tuples as words of the same length $\ell(n)$, a polynomial in $n$.
 
 By assumption $B$ has circuits of polynomial size. Merlin sends a circuit $C$ for the length $\ell(n)$. Arthur tosses the coins of $V$ and plays both sides: he runs $V$, and he finds the letters of each answer with $C$. He accepts if $V$ accepts.
 

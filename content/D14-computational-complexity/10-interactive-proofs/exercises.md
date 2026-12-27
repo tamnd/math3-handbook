@@ -75,7 +75,7 @@ Take the sum of @ex:ipsp-sum with $p = 101$ and the false claim $5$. The degrees
 :::
 
 ::: exercise exr:ipsp-lean {level=2 lean=true}
-Prove in Lean that one round of the sum-check protocol is sound: if the message $t$ and the true polynomial $s$ have degree at most $d$ and different sums of their values at $0$ and $1$, then they agree at no more than $d$ points of the finite field $F$.
+Prove in Lean that one round of the sum-check protocol is sound. Let the message $t$ and the true polynomial $s$ have degree at most $d$ and different sums of their values at $0$ and $1$. Then they agree at no more than $d$ points of the finite field $F$.
 
 ```lean
 import Mathlib.Algebra.Polynomial.Roots

@@ -23,7 +23,7 @@ title: Solutions
 :::
 
 ::: answer chk:ipsp-public-coins
-1. Vote $i$ can be "yes" only if a good word for $r_i$ exists, and this depends on $r_i$ alone. Merlin cannot use $r_2$ to find a good word for $r_1$.
+1. Vote $i$ can be "yes" only if a good word for $r_i$ exists, and this depends only on $r_i$. Merlin cannot use $r_2$ to find a good word for $r_1$.
 2. The union bound. With error $\frac13$ it gives $\frac13 \cdot 2^q$, which is not less than $1$ for $q \geq 2$.
 3. With empty messages the order is A MA MA M, or AMAMAM. The exchange of the messages $2$ and $3$ gives AMAM, where the first message of Merlin contains his first message of the game and the $l$ copies of his second.
 :::
