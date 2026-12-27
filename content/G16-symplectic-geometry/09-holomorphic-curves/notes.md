@@ -12,4 +12,4 @@ Chapter 10 uses @thm:jhol-spheres-exist and @thm:jhol-monotonicity for the embed
 
 ## Other books
 
-McDuff and Salamon treat compatible structures and first applications of holomorphic curves in [@mcduffsalamon2017]. Their monograph [@mcduffsalamon2004] is the standard reference for spheres, with full proofs of the theorems that we state. The lecture notes of Wendl [@wendl2010] are free and go through the analysis step by step. Cannas da Silva [@cannasdasilva2001] is a short introduction to almost complex and Kähler structures.
+McDuff and Salamon treat compatible structures and first applications of holomorphic curves in [@mcduffsalamon2017]. Their monograph [@mcduffsalamon2004] is the standard reference for spheres, and it proves the theorems on spheres that we state. The lecture notes of Wendl [@wendl2010] are free and go through the analysis step by step. Cannas da Silva [@cannasdasilva2001] is a short introduction to almost complex and Kähler structures.

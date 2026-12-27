@@ -15,7 +15,7 @@ Let $n \ge 1$. Through two different points of $\mathbb{C}P^n$ goes exactly one 
 ::: proof
 Let $[a] \ne [b]$. Then $a$ and $b$ are independent over $\mathbb{C}$, so exactly one complex subspace of dimension $2$ contains both. This subspace is their span.
 
-The sphere is $u(\zeta) = [\zeta a + b]$ with $u(\infty) = [a]$. It is holomorphic, and it is injective, because $[\zeta a + b]$ determines the quotient $\zeta$ of the two coefficients. Its image is the line. A unitary matrix maps the span of $a$ and $b$ to that of the first two basis vectors. It keeps $\omega_{\mathrm{FS}}$ and $J$, so it keeps the energy and $c_1$. The line of the first two coordinates has the area $\pi$ (@prop:darb-fubini-study) and $c_1 = n + 1$ (@ex:jhol-chern-numbers).
+The sphere is $u(\zeta) = [\zeta a + b]$ with $u(\infty) = [a]$. It is holomorphic, and it is injective, because $[\zeta a + b]$ determines the quotient $\zeta$ of the two coefficients. Its image is the line. A unitary matrix maps the span of $a$ and $b$ to that of the first two basis vectors. It keeps $\omega_{\mathrm{FS}}$ and $J$, so it keeps the energy and $c_1$. The new sphere is the line of the first two coordinates up to a Möbius map. A Möbius map changes neither number, since it can be joined to the identity. That line has the area $\pi$ (@prop:darb-fubini-study) and $c_1 = n + 1$ (@ex:jhol-chern-numbers).
 :::
 
 A conic in $\mathbb{C}P^2$ has more freedom. The sphere $u(\zeta) = [\zeta^2 : 1 : \zeta]$ lies on the curve $xy = z^2$. To find its energy we use the closed form $\omega_{\mathrm{FS}}$ and a homotopy. The maps $[\zeta^2 : 1 : \lambda\zeta]$ with $0 \le \lambda \le 1$ join $u$ to a line that $\zeta \mapsto \zeta^2$ covers twice. By @ex:jhol-rational the energy of this map is $2\pi$, and so $E(u) = 2\pi$. In the same way $c_1(u)$ is twice the number of the line, that is, $6$.
@@ -44,7 +44,7 @@ The product of a sphere with a torus. The torus of dimension $2$ is drawn as a p
 
 ## Counting intersections
 
-In a manifold of dimension $4$ two surfaces meet in points. For closed oriented surfaces a count of these points with signs depends only on the two classes. It is the product of the intersection form (@def:pdual-intersection-form). For holomorphic curves the signs are positive.
+In a manifold of dimension $4$ two surfaces in general position meet in points. For closed oriented surfaces a count of these points with signs depends only on the two classes. It is the product of the intersection form (@def:pdual-intersection-form). For holomorphic curves the signs are positive.
 
 *Positivity of intersections, stated.* Let $(M, J)$ be an almost complex manifold of dimension $4$. Let $u$ and $v$ be nonconstant $J$-holomorphic curves with $u(p) = v(q)$, and suppose that this intersection is isolated. Then its contribution to the count is at least $1$, and it is $1$ exactly if the two curves are transversal there [@wendl2010, Theorem 2.123].
 

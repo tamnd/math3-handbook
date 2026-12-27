@@ -15,7 +15,7 @@ This is no accident. We have $\omega_0(u_s, u_t) = \omega_0(u_s, iu_s) = |u_s|^2
 
 **Third.** The form $\omega_0$ is the derivative of $\alpha = \frac12\sum_k (q_k \, dp_k - p_k \, dq_k)$. By the theorem of Stokes the integral is that of $\alpha$ over the boundary curve $\theta \mapsto (e^{i\theta}, e^{2i\theta})$. On a circle $re^{ik\theta}$ the form $\frac12(q \, dp - p \, dq)$ is $\frac12kr^2 \, d\theta$. So the integral is $\int_0^{2\pi} \frac12(1 + 2) \, d\theta = 3\pi$.
 
-The third computation says more than the first two. The boundary curve determines $\int \omega_0$, so *each* surface with this boundary curve has $\int \omega_0 = 3\pi$. For $S$ this number is the area. We prove in @sec:jhol-minimal that for an arbitrary surface it is at most the area. This gives the promise of the introduction: each other surface with the same boundary has at least the area $3\pi$.
+The third computation says more than the first two. The boundary curve determines $\int \omega_0$, so *each* compact oriented surface with this boundary curve has $\int \omega_0 = 3\pi$. For $S$ this number is the area. We prove in @sec:jhol-minimal that for an arbitrary surface it is at most the area. This gives the promise of the introduction: each other compact oriented surface with the same boundary has at least the area $3\pi$.
 
 The same computations work for the graph of $z^k$ over the unit disc, for each integer $k \ge 1$. The area is
 $$ \int_{|z| < 1} (1 + k^2|z|^{2k - 2}) \, ds \, dt = (1 + k)\pi . $$ {#eq:jhol-graph-area}
@@ -38,7 +38,7 @@ func Area(u Curve, a, b float64) float64 {
 
 ## What was used
 
-A soap film has least area too, but only among the surfaces close to it. Another surface with the same boundary, far from the film, can have less area. For $S$ no surface does better, near or far. Which property of $z^2$ is responsible?
+A soap film has least area too, but only among the surfaces close to it. Another surface with the same boundary, far from the film, can have less area. For $S$ no compact oriented surface does better, near or far. Which property of $z^2$ is responsible?
 
 We did not use that $z^2$ is a polynomial, and not even that $z$ and $w$ are complex coordinates. We used that each tangent plane of $S$ contains with a vector $v$ also the vector $iv$, and that $\omega_0(v, iv) = |v|^2$. These two facts speak of one point at a time. So they make sense on a manifold $M$ with a symplectic form $\omega$ if each tangent space has a linear map $J$ with $J^2 = -1$ and if $\omega(v, Jv)$ is the square of a length. We need such a $J$ in each tangent space, and it must depend smoothly on the point. We do not need complex coordinates on $M$.
 

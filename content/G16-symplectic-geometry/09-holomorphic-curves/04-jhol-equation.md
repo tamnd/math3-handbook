@@ -6,7 +6,7 @@ A holomorphic function $f$ on an almost complex manifold $M$ of dimension $2n$ w
 
 ## Holomorphic curves
 
-A *Riemann surface* $\Sigma$ is a complex manifold of the real dimension $2$. We write $j$ for its almost complex structure and $\zeta = s + it$ for a complex chart, so $j\partial_s = \partial_t$. The bases $(v, jv)$ orient $\Sigma$. The sphere $S^2 = \mathbb{C} \cup \{\infty\}$ is a Riemann surface with the charts $\zeta$ and $1/\zeta$. A Riemann surface with boundary is a part of a Riemann surface that is bounded by smooth curves.
+A map between open sets of $\mathbb{C}$ is *holomorphic* if it is smooth and its derivative at each point commutes with $i$. A *Riemann surface* $\Sigma$ is a surface with an atlas of charts into $\mathbb{C}$ whose changes of charts are holomorphic. So it is a complex manifold of the real dimension $2$. We write $j$ for its almost complex structure and $\zeta = s + it$ for a complex chart, so $j\partial_s = \partial_t$. The bases $(v, jv)$ orient $\Sigma$. The sphere $S^2 = \mathbb{C} \cup \{\infty\}$ is a Riemann surface with the charts $\zeta$ and $1/\zeta$. A Riemann surface with boundary is a part of a Riemann surface that is bounded by smooth curves.
 
 ::: definition def:jhol-curve (Pseudoholomorphic curve) {lean="none: Mathlib has no almost complex structures on manifolds"}
 Let $(M, J)$ be an almost complex manifold. A **pseudoholomorphic curve** in $M$ is a smooth map $u \colon \Sigma \to M$ from a Riemann surface with
