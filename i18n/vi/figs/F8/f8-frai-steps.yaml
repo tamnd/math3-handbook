@@ -1,0 +1,3 @@
+# The alt text of figs/F8/f8-frai-steps.py in Vietnamese.
+alt:
+  f8-frai-steps: "Bốn đồ thị nhỏ trên một hàng, được ghi là D_0, D_1, D_2 và D_3. D_0 là đỉnh 0. D_1 thêm đỉnh 1 được nối với 0. D_2 thêm đỉnh 2 không có cạnh nào. D_3 thêm đỉnh 3 được nối với 1 và 2 và không được nối với 0. Trong D_1, D_2 và D_3, đỉnh mới và các cạnh của nó được tô màu."

@@ -1,0 +1,9 @@
+title: "Hạng Morley và lý thuyết siêu việt hoàn toàn"
+budget: 38
+concepts: [morley-rank, morley-degree, omega-stable-theory, totally-transcendental-theory, minimal-definable-set, strongly-minimal-set, pregeometry, connected-component-of-definable-group]
+figures: [f8-morr-opening, f8-morr-rank, f8-morr-degree, f8-morr-tree, f8-morr-exchange, f8-morr-dimension, f8-morr-fibers, f8-morr-groups, f8-morr-fields]
+sources: [morley1965, baldwinlachlan1971, macintyre1971, reineke1975, cherlin1979, cherlinshelah1980, marker2000, marker2002, poizat2001, altinelborovikcherlin2008, tentziegler2012, chernikov2017, frecon2018, kruckman2022, conantfreitagterry2026, tent2026]
+source: content/F8-model-theory/10-morley-rank/chapter.yaml
+source_hash: "c8c41e65"
+translator: agent
+reviewed_by: ""

@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-dhol-radius.py in Vietnamese.
+'(a)~a point of the circle': '(a)~một điểm của đường tròn'
+'(b)~a point of the hull': '(b)~một điểm của bao'
+alt:
+  n15-dhol-radius: "Hai đồ thị với các trục |z| và |w|. Trong cả hai, một vùng hình chữ L được tô màu, gồm phần ở bên trái 0.4 và phần ở phía trên 0.6. Bên trái: chấm K tại (0.7, 0.8) là tâm của một hình vuông có nửa cạnh 0.2, và hình vuông này chạm mép dưới của phần trên. Bên phải: chấm a tại (0.7, 0.65) nằm trên một đoạn thẳng ngắn ở phía dưới K. Hình vuông cùng cỡ quanh chấm này vượt ra khỏi vùng ở phía dưới."

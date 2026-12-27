@@ -7249,10 +7249,10 @@
 - id: integrality-gap
   term:
     en: integrality gap
-    vi: khoảng cách nguyên
+    vi: khe nguyên
   forms:
     en: [integrality gaps]
-    vi: [các khoảng cách nguyên]
+    vi: [các khe nguyên]
   home: D14/12-hardness-of-approximation/08-inap-goemans-williamson
   prerequisites: [approximation-ratio]
 - id: unique-games-conjecture

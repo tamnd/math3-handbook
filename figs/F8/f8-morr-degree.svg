@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="267.67pt" height="111.47pt" viewBox="0 0 267.67 111.47">
 <!-- figure f8-morr-degree from figs/F8/f8-morr-degree.py, function degree; fig:morr-degree -->
-<metadata id="m3-figure">{"name": "f8-morr-degree", "source": "figs/F8/f8-morr-degree.py", "function": "degree", "labels": ["fig:morr-degree"], "sha256": "e6d6141dc98ccc1e1e8bccfc4e2e283adba0917cdde84cde879bf11b8e137bae", "alt": "A rectangle X that two vertical lines cut into three shaded parts X1, X2 and X3. In the middle part a thin wavy curve, named Y, runs from the bottom to the top."}</metadata>
+<metadata id="m3-figure">{"name": "f8-morr-degree", "source": "figs/F8/f8-morr-degree.py", "function": "degree", "labels": ["fig:morr-degree"], "sha256": "fcf20ddbaad4ec452cf46b19bf36216deb6dd28e792ebd0b591caa2701683f89", "alt": "A rectangle X that two vertical lines cut into three shaded parts X1, X2 and X3. In the middle part a thin wavy curve, named Y, runs from near the bottom to near the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

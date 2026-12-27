@@ -1,0 +1,7 @@
+# The labels of figs/N15/n15-aset-dimension.py in Vietnamese.
+'(a)~prime ideals': '(a)~iđêan nguyên tố'
+'(b)~two sheets': '(b)~hai tờ'
+'(c)~regular point': '(c)~điểm chính quy'
+'(d)~two equations': '(d)~hai phương trình'
+alt:
+  n15-aset-dimension: "Bốn hình. Hình thứ nhất: ba iđêan của một vành xếp chồng lên nhau theo chiều đứng, với các đoạn thẳng nối chúng. Hình thứ hai: một hình vuông trong một mặt phẳng với một tờ ở phía trên và một tờ ở phía dưới, và một đường thẳng đứng gặp mỗi tờ tại một điểm. Hình thứ ba: một nón kép với một điểm trên nón và một mảnh phẳng nhỏ của một mặt phẳng tại điểm đó. Hình thứ tư: nón kép với hai đường thẳng nằm trên nón, gặp nhau tại 0."

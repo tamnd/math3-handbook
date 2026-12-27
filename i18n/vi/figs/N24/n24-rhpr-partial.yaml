@@ -1,0 +1,5 @@
+# The labels of figs/N24/n24-rhpr-partial.py in Vietnamese.
+'(a)~$\kappa_1$ and $\kappa_2$': '(a)~$\kappa_1$ và $\kappa_2$'
+'(b)~the largest entry of $X^-$': '(b)~phần tử lớn nhất của $X^-$'
+alt:
+  n24-rhpr-partial: "Hai hình theo epsilon từ -2 đến 2. Bên trái: các chấm cho các chỉ số riêng tại 17 giá trị của epsilon. Mọi chấm nằm ở độ cao 0, trừ tại epsilon = 0, ở đó có một chấm ở độ cao 1 và một chấm ở độ cao -1. Bên phải: một đường cong tiến ra vô cực ở cả hai phía của epsilon = 0. Đường cong này có giá trị 1 khi epsilon không quá -1 và khi epsilon không nhỏ hơn 1."

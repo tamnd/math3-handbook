@@ -1,0 +1,5 @@
+# The labels of figs/F8/f8-morr-rank.py in Vietnamese.
+'the set, rank 2': 'cả tập, hạng 2'
+'a class, rank 1': 'một lớp, hạng 1'
+alt:
+  f8-morr-rank: "Năm hàng tô màu, mỗi hàng có chín chấm, hàng này nằm trên hàng kia. Mỗi hàng kết thúc bằng ba chấm nhỏ ở bên phải, và ba chấm nhỏ dưới hàng cuối cho thấy các hàng còn tiếp tục. Một nhãn gọi hàng đầu tiên là một lớp có hạng 1, và một dấu ngoặc nhọn ở đầu bên phải gộp tất cả các hàng thành cả tập, có hạng 2."
