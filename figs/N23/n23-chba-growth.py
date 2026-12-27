@@ -29,8 +29,8 @@ ALT = ("Four curves over x from minus 1.1 to 1.1. Between minus 1 and 1 they all
 
 @figure("n23-chba-growth", size=(4.77, 2.7), aspect="auto", alt=ALT)
 def growth(c):
-    c.axes(-1.16, 1.12, -5, 4.9, xlabel="x", ylabel="", xticks=[-1, -0.5, 0, 0.5, 1], yticks=[-4, -2, 0, 2, 4],
-           over=0.3, zero="", origin=(-1.16, -5))
+    c.axes(-1.16, 1.12, -5, 5.08, xlabel="x", ylabel="", xticks=[-1, -0.5, 0, 0.5, 1], yticks=[-4, -2, 0, 2, 4],
+           over=0.12, zero="", origin=(-1.16, -5))
     c.segment((-1.16, 0), (1.12, 0), color="muted", width=0.4)
     grid = [1 + 0.1 * k / 40 for k in range(41)]
     for s in (-1, 1):

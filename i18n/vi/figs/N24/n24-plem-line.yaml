@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-plem-line.py in Vietnamese.
+alt:
+  n24-plem-line: "Hai hình theo x từ -2 đến 2, mỗi hình có ba đường cong. Bên trái: các đồ thị của hàm lẻ đi qua 0, mỗi đồ thị có một điểm thấp nhất và một điểm cao nhất. Khi epsilon giảm, các điểm này tiến lại gần 0 theo chiều ngang và xa trục nằm ngang hơn. Ở xa 0, các đường cong gần như trùng nhau. Bên phải: các đỉnh nhọn tại 0 có chiều cao 2.5, 5 và 10, càng cao thì càng hẹp."

@@ -26,7 +26,7 @@ For $f = e^x$ the numbers are as follows.
 
 If the coefficients fall fast, the first coefficient that is left out is almost the best error. This is the usual rule for the choice of a degree: compute the coefficients for some $N$, look where they fall below the tolerance, and cut the sum there. By @eq:chba-link-coefficients no other polynomial of the same degree does much better.
 
-*The limits of the rule.* The bound @eq:chba-link-last can be useless. For an even function and even $n$ the number $c_{n+1}$ is 0. For $\frac{1}{1 + 25x^2}$ and $n = 10$ one has to use $E_{10} = E_{11}$ and $|c_{12}| = 0.0364558$, and the true value is $0.0659229$ (@ex:chba-pole). If the coefficients fall slowly, the two sides of @eq:chba-link-coefficients are far apart. For $|x|$ the left side has the size $n^{-2}$ and the right side has the size $n^{-1}$.
+*The limits of the rule.* The bound @eq:chba-link-last can be useless. For an even function and even $n$ the number $c_{n+1}$ is 0. For $\frac{1}{1 + 25x^2}$ and $n = 10$ one has to use $E_{10} = E_{11}$ and $|c_{12}| = 0.0364558$, and the true value is $0.0659229$ (@ex:chba-pole). If the coefficients fall slowly, the two sides of @eq:chba-link-coefficients are far apart. For $|x|$ and odd $n$ the left side has the size $n^{-2}$ and the right side has the size $n^{-1}$.
 
 The [[remez-algorithm|Remez algorithm]] of C1 is the form of @alg:chba-exchange that exchanges all points at once. The number $\Lambda$ of @eq:chba-near-best is the [[lebesgue-constant|Lebesgue constant]] of the points, and @prop:bap-near-best has a bound for it that grows like $\ln n$. The [[minimax-approximation|minimax approximation]] of C1 is our best polynomial.
 

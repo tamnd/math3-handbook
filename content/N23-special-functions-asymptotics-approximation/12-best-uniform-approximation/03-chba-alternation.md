@@ -111,7 +111,7 @@ $$ f(x_i) - p(x_i) = \sigma \, (-1)^i \, \lVert f - p \rVert \qquad (0 \le i \le
 If the points exist, then @prop:chba-lower-bound with $q = p$ gives $\lVert f - p \rVert \le \operatorname{dist}(f, V)$. So $p$ is best. Now let $p$ be best. By @prop:chba-certificate there are $n + 1$ points with $|e(x_i)| = \lVert e \rVert$ for $e = f - p$, and numbers $\lambda_i > 0$, such that $c_i = \lambda_i \operatorname{sgn} e(x_i)$ solves @eq:chba-weights. We number the points in order. By @lem:chba-weights the signs of the $c_i$ alternate, so the signs of $e(x_i)$ do.
 :::
 
-This is the **alternation theorem for Haar spaces**. For $V = \mathcal{P}_n$ it has $n + 2$ points and is the theorem of N3. Points as in @eq:chba-alternation are called an *alternation* of $p$. For the trigonometric polynomials of degree at most $m$ an alternation has $2m + 2$ points. @fig:chba-alternation shows an alternation for $n = 5$.
+This is the **alternation theorem for Haar spaces**. For $V = \mathcal{P}_n$ it has $n + 2$ points and is the theorem of N3. Points as in @eq:chba-alternation are called an *alternation* of $p$. For the trigonometric polynomials of degree at most $m$ an alternation has $2m + 2$ points. @fig:chba-alternation shows an alternation for $V = \mathcal{P}_5$.
 
 ::: figure fig:chba-alternation {fig=n23-chba-alternation width=0.9}
 The error of the best polynomial of degree 5 for $e^x$ on $[-1, 1]$. It takes the values $\pm 4.5206 \cdot 10^{-5}$ with alternate signs at seven points: $-1$, $-0.8602$, $-0.4824$, $0.0237$, $0.5179$, $0.8720$ and $1$.
@@ -120,7 +120,7 @@ The error of the best polynomial of degree 5 for $e^x$ on $[-1, 1]$. It takes th
 For polynomials there is a direct picture of the theorem. Suppose that the extreme values of the error change their sign only $m \le n$ times, with the changes at $z_1 < \dots < z_m$. Then $q(x) = \pm (z_1 - x) \cdots (z_m - x)$ is in $\mathcal{P}_n$ and has the sign of the error at all extreme points. So the error is not yet the smallest. Only with $n + 1$ changes of sign the degree of $q$ is too large.
 
 ::: example ex:chba-exponential-space (A best approximation that is no polynomial)
-Let $V$ be the span of $1$ and $e^x$ on $[0, 1]$, a Haar space of dimension 2, and let $f(x) = x$. The error $e(x) = x - \alpha - \beta e^x$ with $\beta > 0$ is concave. We look for three points $0$, $t$, $1$ with the signs $-$, $+$, $-$. From $e(0) = e(1)$ we get $\beta = \frac{1}{e - 1}$, and $e'(t) = 0$ gives $t = \ln(e - 1) = 0.541325$. The condition $e(t) = -e(0)$ then gives $\alpha = \frac12 (t - 1 - \beta) = -0.520326$ and
+Let $V$ be the span of $1$ and $e^x$ on $[0, 1]$, a Haar space of dimension 2, and let $f(x) = x$. The error $g(x) = x - \alpha - \beta e^x$ with $\beta > 0$ is concave. We look for three points $0$, $t$, $1$ with the signs $-$, $+$, $-$. From $g(0) = g(1)$ we get $\beta = \frac{1}{e - 1}$, and $g'(t) = 0$ gives $t = \ln(e - 1) = 0.541325$. The condition $g(t) = -g(0)$ then gives $\alpha = \frac12 (t - 1 - \beta) = -0.520326$ and
 $$ \operatorname{dist}(x, V) = \tfrac12 \Big( \ln (e - 1) - 1 + \frac{1}{e - 1} \Big) = 0.0616508 . $$
 By @thm:chba-alternation this is the best approximation, and by @thm:chba-haar it is the only one.
 :::

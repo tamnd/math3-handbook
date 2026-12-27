@@ -32,8 +32,8 @@ ALT = ("Left: a solid curve with the value 5 at both ends, two valleys of depth 
 
 @figure("n23-chba-mean", size=(FULL, 2.4), panels=2, share=False, aspect="auto", alt=ALT)
 def mean(left, right):
-    left.axes(-1.08, 1.02, -1.5, 5.1, xlabel="x", ylabel="", xticks=[-1, -0.5, 0, 0.5, 1], yticks=[-1, 0, 1, 3, 5],
-           over=0.3, zero="", origin=(-1.08, -1.5))
+    left.axes(-1.08, 1.02, -1.5, 5.28, xlabel="x", ylabel="", xticks=[-1, -0.5, 0, 0.5, 1], yticks=[-1, 0, 1, 3, 5],
+           over=0.12, zero="", origin=(-1.08, -1.5))
     left.segment((-1.08, 0), (1.02, 0), color="muted", width=0.4)
     step = []
     for i, (a, b) in enumerate(zip(CUTS, CUTS[1:])):

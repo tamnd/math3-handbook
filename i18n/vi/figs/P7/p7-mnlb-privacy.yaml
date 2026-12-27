@@ -1,3 +1,3 @@
 # The alt text of figs/P7/p7-mnlb-privacy.py in Vietnamese.
 alt:
-  p7-mnlb-privacy: "Hai đường cong đi xuống theo mức riêng tư từ 0.1 đến 5, với trục tung logarit. Đường liền nét bắt đầu ở 100 và xuống sát đường chấm ở độ cao một phần tư khi mức lớn hơn 4. Đường nét đứt bắt đầu thấp hơn, ở 13, có độ cao 0.05 tại mức 1 và tiếp tục giảm xuống dưới đường chấm."
+  p7-mnlb-privacy: "Hai đường cong đi xuống theo mức riêng tư từ 0.1 đến 5, với trục tung lôgarit. Đường liền nét bắt đầu ở 100 và xuống sát đường chấm ở độ cao một phần tư khi mức lớn hơn 4. Đường nét đứt bắt đầu thấp hơn, ở 13, có độ cao 0.05 tại mức 1 và tiếp tục giảm xuống dưới đường chấm."
