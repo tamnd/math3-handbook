@@ -1,0 +1,5 @@
+# The labels of figs/D14/d14-barr-worlds.py in Vietnamese.
+'oracle TQBF': 'lời sấm TQBF'
+'oracle B': 'lời sấm B'
+alt:
+  d14-barr-worlds: "Hai khung. Bên trái, với tiêu đề lời sấm TQBF: một hình chữ nhật được tô màu với dòng chữ P với lời sấm TQBF = NP với lời sấm TQBF = PSPACE. Bên phải, với tiêu đề lời sấm B: một hình chữ nhật nhỏ được tô màu cho lớp P với lời sấm B nằm bên trong một hình chữ nhật lớn hơn cho lớp NP với lời sấm B. Một điểm có tên L B nằm trong hình chữ nhật lớn hơn và ở ngoài hình chữ nhật nhỏ hơn."

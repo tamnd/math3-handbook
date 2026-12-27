@@ -1,7 +1,7 @@
 ---
 title: "Các ánh xạ ở gần ánh xạ đồng nhất"
 source: content/G16-symplectic-geometry/04-lagrangian-submanifolds/05-lagr-near-identity.md
-source_hash: "aacc2456"
+source_hash: "dd62c048"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Các không điểm của $\alpha$ là các điểm có $Y = 0$. Đây là các 
 
 ## "Ở gần" có nghĩa gì
 
-::: definition def:lagr-c1-close (Gần nhau cùng với các đạo hàm bậc nhất)
+::: definition def:lagr-c1-close (Gần nhau cùng với các đạo hàm bậc nhất) {lean="none: Mathlib has no convergence with first derivatives for smooth maps between manifolds"}
 Cho $M$ là một đa tạp compact và $P$ là một đa tạp. Một dãy các ánh xạ trơn $f_k \colon M \to P$ *hội tụ đến $f$ theo nghĩa $C^1$* nếu $df_k(u_k) \to df(u)$ trong $TP$ với mỗi dãy hội tụ $u_k \to u$ trong $TM$. Một tập $\mathcal{N}$ các ánh xạ trơn là một *lân cận $C^1$* của $f$ nếu mỗi dãy hội tụ đến $f$ theo nghĩa $C^1$ đều nằm trong $\mathcal{N}$ kể từ một chỉ số nào đó. Với các $1$-dạng trên $M$ ta dùng các ánh xạ $s_\alpha \colon M \to T^*M$.
 :::
 

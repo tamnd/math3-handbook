@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/N1-calculus/00-front/01-n1-how-to-use.md
-source_hash: "c1c32f38"
+source_hash: "86589480"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của F1 mà chương dùng đến.
 4. Các mục. Mỗi mục đưa ra định nghĩa, định lý với chứng minh đầy đủ, và ví dụ bằng số. Một chứng minh dài bắt đầu bằng kế hoạch của nó. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc, chẳng hạn giản ước một giới hạn không tồn tại hay đổi chỗ hai giới hạn mà không có định lý nào cho phép.
 5. Thuật toán. Mười sáu thuật toán được viết bằng mã giả và thành chương trình bằng ngôn ngữ Go. Các chương trình nằm trong thư mục `examples/N1` của mã nguồn cuốn sách, trong mô-đun `github.com/tamnd/math3-handbook/examples`. Có mười bốn gói, mỗi gói cho một chủ đề, từ `bisection` ở Chương 1 và 6 tới `euler` ở Chương 17. Mỗi gói có các phép thử kiểm tra các chương trình theo các cận của các định lý. Các chương trình chỉ dùng thư viện chuẩn của Go, nên bạn không cần gì khác để chạy chúng.
-6. Các khung có tên “Trong Lean”. Phần lớn các định lý của cuốn sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh, và phần lớn các mục có một khung như vậy. Khung này cho biết tên của định lý trong Lean và phát biểu của nó theo cách Lean đọc. Bạn có thể bỏ qua các khung này. F1, Chương 12 dạy cách đọc chúng.
+6. Các khung có tên “Trong Lean”. Phần lớn các định lý của cuốn sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh, và phần lớn các mục có một khung như vậy. Khung này cho biết tên của định lý trong Lean và phát biểu của nó theo cách Lean đọc. Bạn có thể bỏ qua các khung này. F1 dạy cách đọc chúng, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 9. Một bản tóm tắt, với một bảng các ký hiệu của chương và mục nơi mỗi ký hiệu được định nghĩa.

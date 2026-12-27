@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/P8-high-dimensional-probability/00-front/01-p8-how-to-use.md
-source_hash: "e92a9c52"
+source_hash: "1f8d1aae"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng.
 4. Các mục. Chúng có các định nghĩa, các định lý với chứng minh đầy đủ, và các ví dụ giải sẵn. Văn bản so sánh mỗi cận với giá trị thật. Văn bản cũng nói khi nào cận là chặt, sai khác một hằng số, và đưa ra một trường hợp trong đó cận không chặt. Một chứng minh dài bắt đầu bằng kế hoạch của nó, viết bằng lời. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Mỗi chương đưa ra các thuật toán với chương trình bằng ngôn ngữ Go. Ví dụ là đuôi chính xác của một phân phối nhị thức, số chiều VC của một lớp hữu hạn và một dãy phân hoạch dựng theo cách tham lam. Các chương trình nằm trong thư mục `examples/P8` của mã nguồn cuốn sách, với các phép thử so các con số của chúng với các giá trị chính xác.
-6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có các hàm sinh mômen dưới Gauss, entropy tương đối, số phủ và bổ đề của Sauer và Shelah. Mathlib không có phương pháp xâu chuỗi và không có các định lý so sánh các quá trình Gauss, nên phần lớn các định lý của cuốn sách này vẫn chờ một chứng minh hình thức. Mỗi chương có một bài tập bằng Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có các hàm sinh mômen dưới Gauss, entropy tương đối, số phủ và bổ đề của Sauer và Shelah. Mathlib không có phương pháp xâu chuỗi và không có các định lý so sánh các quá trình Gauss, nên phần lớn các định lý của cuốn sách này vẫn chờ một chứng minh hình thức. Mỗi chương có một bài tập bằng Lean. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, với đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, chúng đi đến đâu trong toán học về sau, và các sách khác.
 9. Một bản tóm tắt.

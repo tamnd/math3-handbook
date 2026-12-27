@@ -1,0 +1,6 @@
+# The labels of figs/D14/d14-barr-mcsp.py in Vietnamese.
+'yes, 152': 'có, 152'
+'no, 104': 'không, 104'
+'least number of gates': 'số cổng ít nhất'
+alt:
+  d14-barr-mcsp: "Năm cột cho các cỡ từ 0 đến 4, với các chiều cao 5, 33, 114, 80 và 24. Một đường thẳng đứng nét đứt nằm giữa các cỡ 2 và 3 và có nhãn s = 2. Các cột ở bên trái đường đó được tô màu, với chữ có, 152 ở phía trên; bên phải đường đó là chữ không, 104."

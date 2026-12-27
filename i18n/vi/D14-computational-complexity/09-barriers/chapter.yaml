@@ -1,0 +1,9 @@
+title: "Các rào cản: tương đối hóa, chứng minh tự nhiên và đại số hóa lời sấm"
+budget: 27
+concepts: [relativizing-proof, relativization-barrier, random-oracle-set, natural-proof, pseudorandom-circuit-family, circuit-minimization-problem, low-degree-extension, algebrization]
+figures: [d14-barr-worlds, d14-barr-random, d14-barr-natural, d14-barr-distinguish, d14-barr-mcsp, d14-barr-extension, d14-barr-table, d14-barr-tests]
+sources: [arora2009, baker1975, hartmanis1976, bennettgill1981, goldreichgoldwassermicali1986, razborovrudich1997, buhrmanfortnowthierauf1998, kabanetscai2000, aaronsonwigderson2009, williams2014, hirahara2022]
+source: content/D14-computational-complexity/09-barriers/chapter.yaml
+source_hash: "42fa53bb"
+translator: agent
+reviewed_by: ""

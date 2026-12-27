@@ -23,7 +23,7 @@ This is the smooth form of Urysohn's lemma of G1. In Mathlib it is `exists_contM
 
 A function on a closed set $A \subseteq M$ is smooth on $A$ when each point $p \in A$ has an open neighbourhood $W_p$ in $M$ and a smooth function on $W_p$ that agrees with $f$ on $A \cap W_p$. For a closed submanifold this is the same as smoothness of $f$ as a map of manifolds, by the slice charts of Chapter 3.
 
-::: proposition prop:pou-extension (Extension of smooth functions) {lean="none: this library has smooth partitions of unity, but not this result"}
+::: proposition prop:pou-extension (Extension of smooth functions)
 Let $A \subseteq M$ be closed, let $f \colon A \to \mathbb{R}^k$ be smooth on $A$, and let $U \supseteq A$ be open. Then there is a smooth $F \colon M \to \mathbb{R}^k$ with $F = f$ on $A$ and $\operatorname{supp} F \subseteq U$.
 :::
 
@@ -31,6 +31,9 @@ Let $A \subseteq M$ be closed, let $f \colon A \to \mathbb{R}^k$ be smooth on $A
 For each $p \in A$ choose $W_p$ and a smooth $\tilde{f}_p$ on $W_p$ that agrees with $f$ on $A \cap W_p$. We may replace $W_p$ by $W_p \cap U$. The sets $W_p$, $p \in A$, and $M \setminus A$ form an open cover of $M$. Take a smooth partition of unity $(\psi_p)_{p \in A}$, $\psi_0$ subordinate to it, and let
 $$ F = \sum_{p \in A} \psi_p \tilde{f}_p , $$
 where each term is $0$ outside $W_p$. Each term is smooth on $M$ by the gluing rule for supports, and the sum is locally finite, so $F$ is smooth. For $x \in A$, $\psi_0(x) = 0$ and $\tilde{f}_p(x) = f(x)$ whenever $\psi_p(x) \ne 0$, so $F(x) = \sum_p \psi_p(x) f(x) = f(x)$. The support of $F$ lies in the union of the supports of the $\psi_p$, which is closed by local finiteness and lies in $U$.
+:::
+
+::: lean prop:pou-extension
 :::
 
 The set $A$ must be closed. On $A = (0, \infty) \subseteq \mathbb{R}$, which is not closed, the smooth function $f(x) = 1/x$ has no continuous extension to $\mathbb{R}$.
@@ -48,7 +51,7 @@ On a compact manifold every continuous function is an exhaustion function. On $\
 
 An exhaustion function is a proper map in the sense of G1 (@def:tcpt-proper). A compact set $K \subseteq \mathbb{R}$ lies in some $(-\infty, c]$, so $f^{-1}(K)$ is a closed subset of the compact set $f^{-1}\big( (-\infty, c] \big)$, and it is compact. The converse needs a lower bound: a proper function that is bounded below is an exhaustion function. The function $x \mapsto x$ on $\mathbb{R}$ is proper but not an exhaustion function, since $(-\infty, 0]$ is not compact. The function $x \mapsto e^x$ is not proper, since the preimage of $[0, 1]$ is $(-\infty, 0]$.
 
-::: proposition prop:pou-exhaustion (Exhaustion functions exist) {lean="none: this library has smooth partitions of unity, but not this result"}
+::: proposition prop:pou-exhaustion (Exhaustion functions exist)
 Each smooth manifold $M$ has a smooth exhaustion function $f \colon M \to [1, \infty)$.
 :::
 
@@ -56,6 +59,9 @@ Each smooth manifold $M$ has a smooth exhaustion function $f \colon M \to [1, \i
 As in the proof of @lem:pou-compact-exhaustion, there are countably many open sets $V_1, V_2, \dots$ with compact closures that cover $M$. Take a smooth partition of unity $(\psi_j)$ subordinate to $(V_j)$, and let
 $$ f = \sum_{j \ge 1} j \, \psi_j . $$
 The sum is locally finite, so $f$ is smooth, and $f \ge \sum_j \psi_j = 1$. Let $c \in \mathbb{R}$, and take an integer $N \ge c$. If $p \notin \bar{V}_1 \cup \dots \cup \bar{V}_N$, then $\psi_j(p) = 0$ for $j \le N$, so $f(p) = \sum_{j > N} j \psi_j(p) \ge (N + 1) \sum_{j > N} \psi_j(p) = N + 1 > c$. So the sublevel set $f^{-1}\big( (-\infty, c] \big)$ lies in the compact set $\bar{V}_1 \cup \dots \cup \bar{V}_N$. It is closed, since $f$ is continuous, so it is compact.
+:::
+
+::: lean prop:pou-exhaustion
 :::
 
 The sublevel sets $f^{-1}\big( (-\infty, j] \big)$ of a smooth exhaustion function form a compact exhaustion, and Sard's theorem of @sec:pou-sard will make their boundaries smooth for almost all levels. @sec:pou-whitney uses an exhaustion function to embed a manifold that is not compact as a closed subset of $\mathbb{R}^N$.

@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-redu-quadrilateral.py in Vietnamese.
+'(a)~four shapes with $d = 2$': '(a)~bốn hình dạng với $d = 2$'
+'(b)~the space of all shapes': '(b)~không gian mọi hình dạng'
+alt:
+  g16-redu-quadrilateral: "Hai khung. Khung bên trái cho thấy bốn tứ giác trong không gian với một đường chéo nét đứt. Một tam giác được tô trên đường chéo được quay thêm từ hình này sang hình kế tiếp, theo các màu xanh lam, cam, đỏ và tím. Khung bên phải cho thấy một mặt cầu giữa các độ cao 1 và 3 với một đường tròn nằm ngang ở độ cao 2 và bốn chấm có cùng các màu đó trên đường tròn."

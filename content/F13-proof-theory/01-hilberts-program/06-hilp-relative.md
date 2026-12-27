@@ -12,7 +12,7 @@ F2 defined an interpretation of one structure in another one (@def:dfn-interpret
 Let $S$ and $T$ be theories, and let the language of $S$ have finitely many signs. An *interpretation* $\iota$ of $S$ in $T$ consists of formulas of $T$. There is a formula $\delta(x)$ for the *domain*. There is a formula $R^{\iota}(\vec{x})$ for each relation sign $R$ of $S$, and a formula $f^{\iota}(\vec{x}, y)$ for each function sign or constant $f$ of $S$. The translation $A^{\iota}$ of a formula $A$ replaces the signs of $S$ by these formulas and restricts all quantifiers to $\delta$. Equality stays equality. The theory $T$ must prove:
 
 1. $\exists x \, \delta(x)$;
-2. for each $f$: if $\delta$ holds for all $\vec{x}$, then exactly one $y$ satisfies $\delta(y)$ and $f^{\iota}(\vec{x}, y)$;
+2. for each $f$: if $\delta$ holds for each component of $\vec{x}$, then exactly one $y$ satisfies $\delta(y)$ and $f^{\iota}(\vec{x}, y)$;
 3. $A^{\iota}$ for each axiom $A$ of $S$.
 :::
 

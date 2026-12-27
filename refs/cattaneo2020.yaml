@@ -1,0 +1,12 @@
+key: cattaneo2020
+type: article
+authors: [Matias D. Cattaneo, Michael Jansson, Kenichi Nagasawa]
+title: Bootstrap-Based Inference for Cube Root Asymptotics
+journal: Econometrica
+volume: 88
+number: 5
+year: 2020
+pages: 2203-2219
+doi: 10.3982/ECTA17950
+open: true
+note: Shows a bootstrap that works for estimators with the rate of the cube root of n, where the usual bootstrap is not consistent.
