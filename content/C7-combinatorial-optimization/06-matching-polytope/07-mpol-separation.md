@@ -28,6 +28,7 @@ Now let $\delta(U)$ be any cut of $G$ with $\lvert U \cap T \rvert$ odd. Add the
 
 ::: algorithm alg:mpol-odd-cut (Smallest odd cut) {lean="none: checked by the Go tests"}
 Input: a graph $G$ with capacities $u \ge 0$, and a set $T$ of vertices with $\lvert T \rvert \ge 2$ even.
+
 1. Find a Gomory-Hu tree $H$ of $G$ with @alg:fcut-gomory-hu.
 2. For each edge $e$ of $H$ find one of the two parts of $H$ without $e$, and count its vertices in $T$.
 3. Among the edges with an odd count choose one with the smallest label. Return its part $U$ and its label.

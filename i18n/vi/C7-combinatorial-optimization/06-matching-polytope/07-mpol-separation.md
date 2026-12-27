@@ -1,7 +1,7 @@
 ---
 title: "Tìm một lát cắt lẻ bị vi phạm"
 source: content/C7-combinatorial-optimization/06-matching-polytope/07-mpol-separation.md
-source_hash: "1be25ba0"
+source_hash: "d8006363"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,7 @@ Bây giờ xét một lát cắt $\delta(U)$ bất kỳ của $G$ có $\lvert U 
 
 ::: algorithm alg:mpol-odd-cut (Lát cắt lẻ nhỏ nhất) {lean="none: được các phép thử Go kiểm tra"}
 Đầu vào: một đồ thị $G$ với các khả năng thông qua $u \ge 0$, và một tập đỉnh $T$ có $\lvert T \rvert \ge 2$ chẵn.
+
 1. Tìm một cây Gomory-Hu $H$ của $G$ bằng @alg:fcut-gomory-hu.
 2. Với mỗi cạnh $e$ của $H$, tìm một trong hai phần của $H$ khi không có $e$, và đếm số đỉnh của phần này trong $T$.
 3. Trong các cạnh có số đếm lẻ, chọn một cạnh có nhãn nhỏ nhất. Trả về phần $U$ của nó và nhãn của nó.
