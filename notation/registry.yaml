@@ -18381,7 +18381,7 @@ symbols:
     meaning: 'the field of the formal Laurent series over \mathbb{F}_p'
     volume: F8
   - latex: '{}^*\mathbb{R}'
-    meaning: 'the field of the nonstandard real numbers, an ultrapower of the real field'
+    meaning: 'the field of the nonstandard real numbers'
     concept: nonstandard-reals
     volume: F8
   - latex: '\operatorname{st}(.)'
