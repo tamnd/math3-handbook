@@ -3394,6 +3394,8 @@ symbols:
       - scope: C7
         meaning: 'a feasible potential, a function on the vertices of a digraph with \pi(w) - \pi(v) \le c(a) for each arc a = (v, w)'
         concept: feasible-potential
+      - scope: A15/03-schur-zassenhaus-hall
+        meaning: 'a set of primes; \pi'' is the set of all other primes'
   - latex: '\tan .'
     meaning: the tangent, sin x / cos x
     concept: tangent-function
@@ -4442,6 +4444,8 @@ symbols:
       - scope: G16/11-capacities-hofer
         meaning: 'the Hofer distance of two Hamiltonian maps, d(\varphi, \psi) = \lVert \varphi^{-1}\psi \rVert'
         concept: hofer-metric
+      - scope: A15/03-schur-zassenhaus-hall
+        meaning: 'the product of the quotients st^{-1} for two transversals S and T of a normal abelian subgroup, as d(S, T)'
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -5453,6 +5457,9 @@ symbols:
     meaning: the centralizer of an element x in G
     concept: centralizer
     volume: A3
+    local:
+      - scope: A15/03-schur-zassenhaus-hall
+        meaning: 'the subgroup C_G(A) of the elements of G that a group A of automorphisms fixes'
   - latex: 'N_G(.)'
     meaning: the normalizer of a subgroup H in G
     concept: normalizer
@@ -12677,6 +12684,8 @@ symbols:
         meaning: 'the diffusion matrix \sigma\sigma^{\mathsf T} of a stochastic differential equation, as a(x)'
       - scope: N23/03-summability
         meaning: 'the entire function \sum a_n t^n/n! of Borel''s method for a series with the terms a_n, as a(t)'
+      - scope: A15/03-schur-zassenhaus-hall
+        meaning: 'the image a(g) of g in G under the automorphism that belongs to a in A'
   - latex: '\langle ., . \rangle_\pi'
     meaning: the inner product of functions with the weights \pi
     volume: P4
@@ -20444,3 +20453,8 @@ symbols:
   - latex: 'P_{t,g}'
     meaning: 'the law (1 + t g) dP on a curve through P with the score g'
     volume: P7
+  # A15 Finite Group Theory, Chapter 3
+  - latex: '\mathcal{X}_i'
+    meaning: 'the set of the p_i-complements of a solvable group'
+    concept: hall-subgroup
+    volume: A15

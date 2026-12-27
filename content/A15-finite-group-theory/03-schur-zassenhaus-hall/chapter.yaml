@@ -1,0 +1,5 @@
+title: The Schur-Zassenhaus theorem and Hall subgroups
+budget: 36
+concepts: [schur-zassenhaus-theorem, coprime-action, glauberman-lemma, hall-subgroup, sylow-system, carter-subgroup, chief-series, supersolvable-group]
+figures: [a15-schz-opening, a15-schz-averaging, a15-schz-complements, a15-schz-induction, a15-schz-coprime, a15-schz-hall, a15-schz-two-classes, a15-schz-system, a15-schz-supersolvable]
+sources: [isaacs2008, kurzweil2004, huppert1967, aschbacher2000, holt2005, schur1904, zassenhaus1937, hall1928, hall1937, hall1938, gaschutz1952, huppert1954, carter1961, glauberman1964, wielandt1960, feitthompson1963, pazderski1959, oeisa056867, mathlib2026]

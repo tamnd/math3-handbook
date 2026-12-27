@@ -1,0 +1,9 @@
+title: "Định lý bỏ qua kiểu và các mô hình đếm được"
+budget: 36
+concepts: [isolated-type, omitted-type, omitting-types-theorem, prime-model, atomic-model, small-theory, ryll-nardzewski-theorem, vaught-conjecture, end-extension]
+figures: [f8-omty-opening, f8-omty-isolated, f8-omty-witnesses, f8-omty-tree, f8-omty-prime, f8-omty-counts, f8-omty-ehrenfeucht, f8-omty-never-two, f8-omty-end-extension]
+sources: [vaught1961, ryllnardzewski1959, engeler1959, svenonius1959, morley1970, harringtonmakkaishelah1984, macdowellspecker1961, gaifman1976, kaye1991, marker2002, tentziegler2012, ackermanfreerknight2026b, baldwinconantfreitag2026, ackermanfreerknight2026]
+source: content/F8-model-theory/08-omitting-types/chapter.yaml
+source_hash: "05d95178"
+translator: agent
+reviewed_by: ""
