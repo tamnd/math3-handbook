@@ -79,7 +79,7 @@ def draw(a, c):
     a.path(np.column_stack([t, g(t)]), color="ink", width=1.0)
     a.label((0.85, h(0.85)), "h", pos="above right", color="accent", gap=3)
     a.label((0.78, g(0.78)), "g", pos="below left", gap=2)
-    c.view(1.55, 5.75, -1.62, 0.12)
+    c.view(1.55, 5.75, -1.62, 0.3)
     c.axes(1.9, 5, -1.45, 0, xlabel="", ylabel="", xticks=(2, 3, 4, 5), yticks=(-0.5, -1), zero="", over=0.2,
            origin=(1.9, -1.45))
     c.label((5.2, -1.45), "t", pos="right", gap=2)
