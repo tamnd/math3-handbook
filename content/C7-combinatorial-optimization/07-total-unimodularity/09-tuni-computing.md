@@ -28,7 +28,7 @@ The solution at a node satisfies all inequalities that were added to it and to t
 If the algorithm returns a solution, it is whole and satisfies $Ax \le b$. Let $x^*$ be an optimal solution. The first node contains it. A cut does not remove it, and if a node with $x^*$ branches, one of the two new nodes contains it. So there is a node with $x^*$ that does not branch. There the linear program has a solution with $v \ge cx^*$, and at the end the best value is at least $\lfloor v \rfloor \ge cx^*$, by step 4 or by step 5.
 :::
 
-Each step is a linear program and a search, and the dual simplex method goes on from the last tableau. The number of nodes can be exponential in $n$. If P is not NP, no choice of the cuts and the unknowns avoids this for all programs (@prop:tuni-binary-np-complete).
+Each step is a linear program and a search, and the dual simplex method goes on from the last tableau. The number of nodes can be exponential in $n$. If P is not NP, no polynomial rule for the cuts and the unknowns keeps the numbers of nodes and cuts polynomial for all programs (@prop:tuni-binary-np-complete).
 
 ::: figure fig:tuni-tree {fig=c7-tuni-tree width=0.98}
 Two runs for the knapsack. Left: without cuts there are seven nodes. Right: with three cover inequalities at the first node there are five. The number in a node is the value of its last linear program. The nodes with a thick border have the optimal value 78.
@@ -60,5 +60,5 @@ In @alg:tuni-branch-and-cut each cut holds for all solutions, so we may use it e
 1. Why does step 4 compare $\lfloor v \rfloor$ and not $v$ with the best value?
 2. What does the algorithm do for $n = 1$ and the condition $2x_1 = 1$, written as two rows?
 3. In the left tree of @fig:tuni-tree the node with the value $75.75$ has no nodes below it. Why?
-4. Could step 3 stop before all violated inequalities are found? Which claim of @prop:tuni-branch-correct needs a search that finds every violated inequality?
+4. Could step 3 stop before all violated inequalities are found? Does @prop:tuni-branch-correct need a search that finds every violated inequality?
 :::

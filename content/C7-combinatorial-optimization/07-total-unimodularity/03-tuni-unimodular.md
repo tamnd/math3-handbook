@@ -10,7 +10,7 @@ In @ex:tuni-by-hand the corner was whole because the determinant was $-1$. The r
 A **totally unimodular matrix** is a matrix for which the determinant of each square submatrix is $0$, $1$ or $-1$.
 :::
 
-A square submatrix is given by some rows and as many columns, which need not be next to each other. The submatrices with one row are the entries. So all entries of a totally unimodular matrix are $0$, $1$ or $-1$. In other books, an integer matrix is called *unimodular* if it is square with determinant $\pm 1$.
+A square submatrix is given by some rows and as many columns, which need not be next to each other. The submatrices with one row are the entries. So all entries of a totally unimodular matrix are $0$, $1$ or $-1$.
 
 ::: figure fig:tuni-minors {fig=c7-tuni-minors width=0.95}
 Three submatrices of the same matrix. On the left, the rows and columns 1, 2, 3 have the determinant $-2$, so the matrix is not totally unimodular. In the middle and on the right there are submatrices with the determinants $1$ and $0$.

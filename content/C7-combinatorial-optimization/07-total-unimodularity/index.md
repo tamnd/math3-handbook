@@ -14,8 +14,6 @@ The reason is in the table of zeros and ones that says which shift covers which 
 
 Most problems are not so kind. What can we do when the linear program answers with fractions? Then the whole numbers have to be forced. One way is to round inequalities instead of solutions. Another way is to look for better inequalities by hand, and a third one puts a price on the condition that makes the problem hard. At the end a program combines the first two ways with a search tree.
 
-Section 7.1 has two programs, one with a whole corner and one without. Section 7.2 defines the integer hull and shows that integer programs are hard. Sections 7.3 to 7.5 are about total unimodularity: the theorem of Hoffman and Kruskal, a test with two colors, and the matrices of networks. Section 7.6 rounds inequalities. Section 7.7 finds good inequalities for a knapsack and for independent sets. Section 7.8 has the bound of Lagrange with prices, and Section 7.9 puts cuts into a branching tree.
-
 ## Goals
 
 After this chapter you can:

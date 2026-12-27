@@ -25,7 +25,7 @@ The two values can be far apart: @exr:tuni-ratio asks for a program whose ratio 
 ## The integer hull
 
 ::: definition def:tuni-integer-hull (Integer hull) {lean="none: Mathlib has convex hulls, but no integer hull of a polyhedron"}
-Let $P \subseteq \mathbb{R}^n$ be a [[polyhedron]]. The **integer hull** of $P$ is the convex hull of its integer points,
+Let $P \subseteq \mathbb{R}^n$ be a [[polyhedron-convex|polyhedron]]. The **integer hull** of $P$ is the convex hull of its integer points,
 $$ P_I = \operatorname{conv} (P \cap \mathbb{Z}^n) . $$
 :::
 

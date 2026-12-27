@@ -42,7 +42,7 @@ Let $G = (V, E)$ be a graph without loops, and let $P$ be given by $x(\delta(v))
 Give the weight $\frac12$ to the rows of the vertices in $U$ and the weight 0 to the others. An edge with both ends in $U$ gets the coefficient $\frac12 + \frac12 = 1$. An edge with one end in $U$ gets $\frac12$, which is rounded down to 0. The right side $\frac12 \lvert U \rvert$ is rounded down to $\frac12 (\lvert U \rvert - 1)$. By @thm:mpol-matching-polytope these inequalities and those of $P$ describe the matching polytope. So $P'$ is contained in it, and by @prop:tuni-closure it contains it.
 :::
 
-One round is enough here, although a graph can have a very large number of odd sets. But we still have to *find* the right weights.
+One round is enough here, although the number of odd sets is exponential in $\lvert V \rvert$. But we still have to *find* the right weights.
 
 ## Weights from the tableau
 

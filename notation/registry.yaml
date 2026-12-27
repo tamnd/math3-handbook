@@ -2555,6 +2555,9 @@ symbols:
         meaning: 'the length of the Lempel-Ziv code word in bits'
       - scope: C7/01-graph-problems
         meaning: 'the least weight of a set of the first i things of a knapsack with the value p, as L(i, p)'
+      - scope: C7/07-total-unimodularity
+        meaning: 'the value of the Lagrangian relaxation with the prices \lambda, as L(\lambda)'
+        concept: lagrangian-relaxation
       - scope: C9/05-rsa-encryption
         meaning: 'the function exp(sqrt(ln N ln ln N)) in the cost of factoring N, as L(N)'
   - latex: 'U(.)'
@@ -18471,4 +18474,20 @@ symbols:
     volume: C7
   - latex: '\operatorname{rk}_+(.)'
     meaning: 'the nonnegative rank of a matrix S with no negative entry, as \operatorname{rk}_+(S)'
+    volume: C7
+
+  # C7 Combinatorial Optimization, Chapter 7
+  - latex: '\operatorname{lp}'
+    meaning: 'the value of the linear relaxation of an integer program'
+    concept: integer-linear-program
+    volume: C7
+  - latex: 'P'''
+    meaning: 'the first closure of a polyhedron P, given by its Chvátal-Gomory cuts'
+    concept: chvatal-gomory-cut
+    volume: C7
+  - latex: 'N_B'
+    meaning: 'the matrix with a row for each vertex and a column for each arc in B'
+    volume: C7
+  - latex: 'K_J'
+    meaning: 'the 0/1 points of a knapsack with zeros outside J'
     volume: C7

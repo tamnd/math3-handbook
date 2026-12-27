@@ -64,7 +64,7 @@ title: Solutions
 1. The values of whole solutions are integers. So no solution below this node is better than $\lfloor v \rfloor$.
 2. The first linear program has the solution $x_1 = \frac12$. The two new nodes have $x_1 = 0$ and $x_1 = 1$, and both have no solution. So the list becomes empty, and the answer is that there is no solution.
 3. The best value was 77 already, from the node with $x_1 = 1$. Since $\lfloor 75.75 \rfloor = 75 \le 77$, step 4 ends this node.
-4. Yes. The proof uses only that each cut is valid and new. The program is correct even if the search finds nothing at all; then it is branch and bound.
+4. Yes, it could, and no claim needs such a search. The proof uses only that each cut is valid and new. The program is correct even if the search finds nothing at all; then it is branch and bound.
 :::
 
 ## Exercises
@@ -124,7 +124,7 @@ In the relaxation put $x_{vi} = \frac1k$ and $y_i = \frac2k \le 1$. All conditio
 :::
 
 ::: solution exr:tuni-two-parts
-Let $Z = X \times Y$, and write the problem as $\max \{cx : x - y = 0, \ (x, y) \in Z\}$. The set $Z$ is finite, and its hull is $\operatorname{conv} X \times \operatorname{conv} Y$. For if $x = \sum_i \alpha_i x_i$ and $y = \sum_j \beta_j y_j$, then $(x, y) = \sum_{i, j} \alpha_i \beta_j (x_i, y_j)$. The system of this hull is a polyhedron $Q$ with the integer points in question, up to more integer points in the hull, which do not change $L$. So @thm:tuni-geoffrion for equations gives
+Let $Z = X \times Y$, and write the problem as $\max \{cx : x - y = 0, \ (x, y) \in Z\}$. The set $Z$ is finite, and its hull is $\operatorname{conv} X \times \operatorname{conv} Y$. For if $x = \sum_i \alpha_i x_i$ and $y = \sum_j \beta_j y_j$, then $(x, y) = \sum_{i, j} \alpha_i \beta_j (x_i, y_j)$. This hull is a rational polyhedron $Q$ with integer corners, so $Q_I = Q$. It can contain more integer points than $Z$, but they do not change the maximum $L(\lambda)$ of a linear function. So @thm:tuni-geoffrion for equations gives
 $$ \min_\lambda L(\lambda) = \max \{cx : x = y, \ x \in \operatorname{conv} X, \ y \in \operatorname{conv} Y\} , $$
 and this is the claim. Here $L(\lambda) = \max_{x \in X} (c - \lambda)x + \max_{y \in Y} \lambda y$: two easy problems.
 :::

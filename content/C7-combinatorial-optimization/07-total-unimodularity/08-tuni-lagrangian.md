@@ -54,8 +54,6 @@ The function $L$ is a maximum of linear functions, so it is convex. Let $\hat x$
 $$ L(\mu) \ge c\hat x + \mu (b - A\hat x) = L(\lambda) + (\mu - \lambda)(b - A\hat x) . $$
 So $b - A\hat x$ is a subgradient of $L$ at $\lambda$. It says what to do: if a condition is violated, raise its price, and if there is room, lower it. The *subgradient method* takes steps $\lambda \leftarrow \max(0, \lambda - \tau (b - A\hat x))$ with step lengths $\tau$ that become small. It needs only an algorithm for the easy problem.
 
-With one price there is an exact way. Take one line that falls and one line that rises, and go to the price where they cross. If a line is higher there, it replaces one of the two. The example needs two crossings: first $\{2, 4, 5\}$ and $\{1, 3\}$ at $\frac{13}{8}$, then $\{1, 5\}$ and $\{1, 3\}$ at 3.
-
 ::: pitfall pit:tuni-lagrange (The best price does not give the best solution)
 At the best price an optimal set of the easy problem can violate the hard condition, as $\{1, 5\}$ does. And if it satisfies the condition, it need not be optimal. It is certainly optimal only if also $\lambda (b - A\hat x) = 0$. Then $L(\lambda) = c\hat x$, and the bound is reached.
 :::

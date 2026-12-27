@@ -9,7 +9,7 @@ A directed tree with the arcs $a_1, \dots, a_5$ and an arc $b$ outside it. The p
 :::
 
 ::: definition def:tuni-network-matrix (Network matrix) {lean="none: Mathlib has no network matrices"}
-Let $V$ be a finite set, let $T$ be the arc set of a directed graph on $V$ that is a tree if we forget the directions, and let $A$ be a finite set of arcs on $V$. The **network matrix** of $T$ and $A$ has a row for each arc in $T$ and a column for each arc in $A$. For $b = (v, w)$ in $A$ and $a \in T$ its entry is $1$ if the path in $T$ from $v$ to $w$ goes through $a$ from tail to head, $-1$ if it goes through $a$ from head to tail, and $0$ if it does not use $a$.
+Let $T$ be the arc set of a directed graph on a finite set $V$ that is a tree if we forget the directions. Let $A$ be a finite set of arcs on $V$. The **network matrix** of $T$ and $A$ has a row for each arc in $T$ and a column for each arc in $A$. For $b = (v, w)$ in $A$ and $a \in T$, look at the path in $T$ from $v$ to $w$. The entry is $1$ if the path goes through $a$ from tail to head, $-1$ if it goes from head to tail, and $0$ if it does not use $a$.
 :::
 
 Parallel arcs in $A$ give equal columns, and a loop gives the column 0, since its path has no arc.
@@ -23,7 +23,7 @@ Each network matrix is totally unimodular.
 ::: proof
 Let $M$ be the network matrix of $T$ and $A$ on the vertex set $V$ with $n$ vertices. So $M$ has $n - 1$ rows.
 
-*Submatrices with all rows.* For a set $B$ of arcs on $V$ let $N_B$ be the matrix with a row for each vertex and a column for each arc of $B$, with $-1$ at the tail, $1$ at the head, and a zero column for each loop. Take an arc $b = (v, w)$. Go along the path of $T$ from $v$ to $w$, and add up the columns of $N_T$ of its arcs, with a minus sign for the arcs that we use backward. Each step from $p$ to $q$ adds $1$ in the row $q$ and $-1$ in the row $p$. Everything cancels except for $1$ in the row $w$ and $-1$ in the row $v$. This is the column of $b$ in $N_A$. In matrices this says
+*Submatrices with all rows.* For a set $B$ of arcs on $V$ let $N_B$ be the matrix with a row for each vertex and a column for each arc of $B$. The column has $-1$ at the tail and $1$ at the head, and it is zero for a loop. Take an arc $b = (v, w)$. Go along the path of $T$ from $v$ to $w$, and add up the columns of $N_T$ of its arcs, with a minus sign for the arcs that we use backward. Each step from $p$ to $q$ adds $1$ in the row $q$ and $-1$ in the row $p$. Everything cancels except for $1$ in the row $w$ and $-1$ in the row $v$. This is the column of $b$ in $N_A$. In matrices this says
 $$ N_T M = N_A . $$ {#eq:tuni-basis}
 Let $B \subseteq A$ have $n - 1$ arcs, let $M_B$ be the submatrix of $M$ with these columns and all rows, and choose a vertex $r$. Delete the row of $r$ on both sides of @eq:tuni-basis. We get $N_T' M_B = N_B'$ with three square matrices. By @prop:gmx-incidence-minors we have $\det N_T' = \pm 1$, and $\det N_B'$ is $\pm 1$ or $0$. If $B$ has a loop, it is 0 because of the zero column. By @thm:det-product the determinant of $M_B$ is $0$, $1$ or $-1$.
 
