@@ -1,7 +1,7 @@
 ---
 title: "Độ cao trên một mặt cầu quay"
 source: content/G16-symplectic-geometry/05-moment-maps/01-momt-opening.md
-source_hash: "83a36805"
+source_hash: "1d4d831f"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Nhóm $SO(3)$ có đại số Lie $\mathbb{R}^3$ với tích có hướng (@prop
 Cho $T^2$ tác động lên $S^2 \times S^2$ với dạng $\sigma \oplus \sigma$, sao cho mỗi đường tròn quay một mặt cầu như trong @ex:momt-sphere. Hai hàm là $2\pi h_1$ và $2\pi h_2$. Ảnh của $(2\pi h_1, 2\pi h_2)$ là một hình vuông có cạnh $4\pi$. Diện tích $16\pi^2$ của nó là thể tích của $S^2 \times S^2$. Bốn đỉnh là các giá trị tại bốn điểm bất động. Bây giờ cho một đường tròn quay cả hai mặt cầu với cùng tốc độ. Hàm của nó là $2\pi(h_1 + h_2)$, và ảnh là khoảng $[-4\pi, 4\pi]$. Giá trị $0$ thuộc về hai điểm bất động mà ở đó một mặt cầu ở đỉnh của nó và mặt cầu kia ở đáy của nó.
 :::
 
-Trong trường hợp thứ nhất ảnh là một hình vuông, và trong trường hợp thứ hai nó là bóng của hình vuông đó trên một đường chéo. Trong cả hai trường hợp, nó là bao lồi của các giá trị tại các điểm bất động. Đây có phải là tình cờ không? Ta đặt lại câu hỏi này trong @sec:momt-image, với một đám mây điểm mà với nó câu trả lời không thấy được trong một công thức.
+Trong trường hợp thứ nhất ảnh là một hình vuông, và trong trường hợp thứ hai, sai khác một hệ số, nó là bóng của hình vuông đó trên một đường chéo. Trong cả hai trường hợp, nó là bao lồi của các giá trị tại các điểm bất động. Đây có phải là tình cờ không? Ta đặt lại câu hỏi này trong @sec:momt-image, với một đám mây điểm mà với nó câu trả lời không thấy được trong một công thức.
 
 ::: check chk:momt-opening
 1. Một mặt phẳng nằm ngang chia mặt cầu đơn vị thành hai phần, và một phần có diện tích gấp đôi phần kia. Mặt phẳng có thể ở các độ cao nào?

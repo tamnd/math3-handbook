@@ -40,7 +40,7 @@ theo @prop:slin-complement, và đây là số chiều của tập ở vế ph�
 (a) Tập mức của $\mu = \pi\lvert z_1\rvert^2$ qua $x$, trong không gian $p_2 = 0$ với các tọa độ $(q_1, p_1, q_2)$. Nó là một mặt trụ chứa quỹ đạo của $x$. Một vectơ $v$ cắt ngang tập mức làm thay đổi $\mu$. (b) Không gian đối ngẫu của đại số Lie, một đường thẳng, với ảnh của $v$.
 :::
 
-Nếu nhóm con ổn định của $x$ là rời rạc, thì $\mu$ phủ một lân cận của $\mu(x)$. Vậy một điểm biên của ảnh chỉ có thể đến từ các điểm có nhóm con ổn định với số chiều dương. Trong @fig:momt-simplex, đó là các điểm trên các cạnh và trên các đỉnh.
+Nếu nhóm con ổn định của $x$ là rời rạc, thì $\mu$ phủ một lân cận của $\mu(x)$. Vậy một điểm biên của ảnh chỉ có thể đến từ các điểm có nhóm con ổn định với số chiều dương. Trong @fig:momt-simplex, đó là các điểm nằm phía trên các cạnh và các đỉnh.
 
 ## Các xuyến
 
@@ -70,7 +70,7 @@ Cho $k = \dim T$, $T = \mathbb{R}^k/\mathbb{Z}^k$. Nếu nhóm con ổn định 
 *Bước 3: đường tròn này giữ cố định $M$.* Cho $W \ne \emptyset$ là phần trong của $M^v$, và cho $y$ thuộc bao đóng của nó. Khi đó $S_v$ giữ cố định $y$, và theo tính liên tục, $d(\theta_g)_y = \mathrm{id}$ với mỗi $g \in S_v$, vì điều này đúng trên $W$. Lấy một mêtric mà $S_v$ giữ nguyên, một trung bình như trong @eq:darb-mean. Ánh xạ mũ @eq:darb-exp của nó tại $y$ thỏa mãn $\theta_g \circ \exp_y = \exp_y \circ\, d(\theta_g)_y$. Vậy $\theta_g$ là ánh xạ đồng nhất ở gần $y$, và $y \in W$. Vậy $W$ vừa mở vừa đóng, và $W = M$. Khi đó $S_v$ tác động như ánh xạ đồng nhất, và tác động không trung thành.
 :::
 
-Trong @ex:momt-torus và @ex:momt-cpn-simplex, cận này đạt được. Khi đó các quỹ đạo trên các điểm trong của ảnh là các xuyến Lagrange. Chương 7 nghiên cứu trường hợp này. Ánh xạ mômen là cần thiết: $T^2$ tác động trung thành lên mặt $T^2$ bởi các phép tịnh tiến.
+Trong @ex:momt-torus và @ex:momt-cpn-simplex, cận này đạt được. Khi đó các quỹ đạo nằm phía trên các điểm trong của ảnh là các xuyến Lagrange. Chương 7 nghiên cứu trường hợp này. Ánh xạ mômen là cần thiết: $T^2$ tác động trung thành lên mặt $T^2$ bởi các phép tịnh tiến.
 
 ## Một đám mây các đường chéo
 

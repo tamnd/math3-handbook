@@ -20,7 +20,7 @@ reviewed_by: ""
 
 ::: answer chk:momt-linear
 1. Tác động này là tác động của @ex:momt-torus với thời gian được nhân với $-k$. Vậy $\mu(z) = -\pi k\lvert z\rvert^2$.
-2. Trung điểm là $(\frac\pi2, \frac\pi2)$. Các điểm trên nó là $[0 : z_1 : z_2]$ với $\lvert z_1\rvert = \lvert z_2\rvert$. Đó là các điểm $[0 : 1 : e^{i\theta}]$, một đường tròn trong đường thẳng $z_0 = 0$.
+2. Trung điểm là $(\frac\pi2, \frac\pi2)$. Các điểm nằm phía trên nó là $[0 : z_1 : z_2]$ với $\lvert z_1\rvert = \lvert z_2\rvert$. Đó là các điểm $[0 : 1 : e^{i\theta}]$, một đường tròn trong đường thẳng $z_0 = 0$.
 :::
 
 ::: answer chk:momt-coadjoint
@@ -70,7 +70,7 @@ Ta có $(\mu + \eta)(g \cdot x) = g \cdot \mu(x) + \eta$ và $g \cdot (\mu + \et
 
 ::: solution exr:momt-subgroup
 1. Với $\xi \in \mathfrak{h}$ hàm $(\rho \circ \mu)_\xi$ là $\mu_\xi$, và vi phân của nó là $\omega(\xi_M, \cdot)$. Với $h \in H$ và $\xi \in \mathfrak{h}$, vectơ $\operatorname{Ad}_{h^{-1}}\xi$ là như nhau trong $H$ và trong $G$. Vậy $\rho(h \cdot \eta) = h \cdot \rho(\eta)$, và $\rho \circ \mu$ đẳng biến.
-2. Phần tử $1$ của đại số Lie của đường tròn là $(1, 2)$. Vậy ánh xạ mômen là $a_1 + 2a_2$ với $(a_1, a_2)$ lấy từ @eq:momt-simplex. Trên tam giác có các đỉnh $(0, 0)$, $(\pi, 0)$ và $(0, \pi)$, các giá trị của nó lấp đầy $[0, 2\pi]$. Đường tròn nhân các tọa độ với $1$, $e^{-2\pi is}$ và $e^{-4\pi is}$. Đây là ba nhân tử khác nhau, nên một điểm bất động chỉ có một tọa độ khác $0$. Các điểm bất động là ba điểm trên các đỉnh, với các giá trị $0$, $\pi$ và $2\pi$.
+2. Phần tử $1$ của đại số Lie của đường tròn là $(1, 2)$. Vậy ánh xạ mômen là $a_1 + 2a_2$ với $(a_1, a_2)$ lấy từ @eq:momt-simplex. Trên tam giác có các đỉnh $(0, 0)$, $(\pi, 0)$ và $(0, \pi)$, các giá trị của nó lấp đầy $[0, 2\pi]$. Đường tròn nhân các tọa độ với $1$, $e^{-2\pi is}$ và $e^{-4\pi is}$. Đây là ba nhân tử khác nhau, nên một điểm bất động chỉ có một tọa độ khác $0$. Các điểm bất động là ba điểm nằm phía trên các đỉnh, với các giá trị $0$, $\pi$ và $2\pi$.
 :::
 
 ::: solution exr:momt-products
@@ -103,7 +103,7 @@ Tất cả có ba quỹ đạo có $\det A = 0$: đỉnh và hai nửa mặt nó
 :::
 
 ::: solution exr:momt-spectrum-two-ones
-Ma trận $P = I - A$ có các trị riêng $0$, $0$ và $1$. Vậy nó là phép chiếu lên một đường thẳng, và các ma trận này lập thành quỹ đạo $\mathcal{O}'$ của $\operatorname{diag}(1, 0, 0)$. Theo @eq:momt-fs-orbit, quỹ đạo này là $\mathbb{C}P^2$ với $\omega_{\mathrm{FS}}$. Ánh xạ này là hạn chế của một ánh xạ affine của các ma trận Hermite, và nó là nghịch đảo của chính nó. Vậy nó là một vi phôi.
+Ma trận $P = I - A$ có các trị riêng $0$, $0$ và $1$. Vậy nó là phép chiếu lên một đường thẳng, và các ma trận này lập thành quỹ đạo $\mathcal{O}'$ của $\operatorname{diag}(1, 0, 0)$. Theo @eq:momt-fs-orbit, quỹ đạo này là $\mathbb{C}P^2$ với $\omega_{\mathrm{FS}}$. Ánh xạ này là hạn chế của một ánh xạ afin của các ma trận Hermite, và nó là nghịch đảo của chính nó. Vậy nó là một vi phôi.
 
 Nó giao hoán với $U(3)$, nên nó đưa $\xi \cdot A$ đến $\xi \cdot P$. Vì $\operatorname{tr}[\xi, \zeta] = 0$, ta có $\langle I - A, [\xi, \zeta]\rangle = -\langle A, [\xi, \zeta]\rangle$. Vậy dạng kéo lùi của $\omega_{\mathrm{FS}}$ là $-\omega_{\mathcal{O}}$: ánh xạ này đổi dấu của dạng.
 

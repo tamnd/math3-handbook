@@ -5937,6 +5937,12 @@ Words that the chapters added:
 | 4 | section (of a surface by a plane); section (of a bundle) | mặt cắt; lát cắt |
 | 4 | area class; rotation number; slogan | lớp diện tích; chỉ số quay; khẩu hiệu |
 | 4 | nearby Lagrangian conjecture | giả thuyết về các đa tạp con Lagrange ở gần |
+| 5 | effective action; error (of a moment map); cocycle | tác động trung thành; sai lệch; đối chu trình |
+| 5 | sheet (of a covering); sheet (of a hyperboloid) | lá; tầng |
+| 5 | motion (of the plane); scaling; Heisenberg group | phép dời hình; phép co giãn; nhóm Heisenberg |
+| 5 | zone (of a sphere); band; orthant; half-cone | đới cầu; dải; góc tọa độ; nửa mặt nón |
+| 5 | homogeneous Hamiltonian space; points over an edge | không gian Hamilton thuần nhất; các điểm nằm phía trên một cạnh |
+| 5 | spectrum; flag; quantization | phổ; cờ; lượng tử hóa |
 
 Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
 

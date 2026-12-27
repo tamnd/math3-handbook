@@ -61,7 +61,7 @@ Cho $G$ tác động symplectic lên $(M, \omega)$.
 Trong phần 1, mỗi $1$-dạng đóng là khớp. Với phần 2, viết một phần tử của một cơ sở của $\mathfrak{g}$ thành $\sum_k [\zeta_k, \chi_k]$. Theo @lem:momt-fields, trường của nó là $-\sum_k [(\zeta_k)_M, (\chi_k)_M]$. Theo @prop:hflw-commutator, đây là trường Hamilton của hàm $\sum_k \omega\bigl((\zeta_k)_M, (\chi_k)_M\bigr)$. Với phần 3, hiệu của hai ánh xạ mômen có vi phân $0$ trong mỗi thành phần, và $M$ liên thông.
 :::
 
-Điều kiện $\mathfrak{g} = [\mathfrak{g}, \mathfrak{g}]$ đúng với $SU(2)$, $SO(3)$ và $SL(2, \mathbb{R})$, như @eq:lgp-so3-brackets và @eq:lgp-sl2-brackets cho thấy. Nó không đúng với mỗi xuyến có số chiều dương, vì móc của xuyến là $0$.
+Điều kiện $\mathfrak{g} = [\mathfrak{g}, \mathfrak{g}]$ đúng với $SU(2)$, $SO(3)$ và $SL(2, \mathbb{R})$, như @eq:lgp-so3-brackets và @eq:lgp-sl2-brackets cho thấy. Nó sai với mỗi xuyến có số chiều dương, vì móc của xuyến là $0$.
 
 ::: theorem thm:momt-equivariant (Các nhóm compact) {lean="none: Mathlib has no symplectic manifolds"}
 Cho $G$ compact, và cho $\mu$ là một ánh xạ mômen của một tác động symplectic của $G$ lên $(M, \omega)$. Khi đó tác động có một ánh xạ mômen đẳng biến $\bar\mu$. Nếu $M$ liên thông, thì các ánh xạ mômen đẳng biến là các ánh xạ $\bar\mu + \eta$ với $\eta \in \mathfrak{g}^*$ được tác động đối phụ hợp giữ cố định.

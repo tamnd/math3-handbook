@@ -47,7 +47,7 @@ xác định một dạng symplectic trên $\mathcal{O}$ mà $G$ giữ nguyên. 
 *Đóng.* Dòng của $\xi_{\mathcal{O}}$ giữ nguyên $\omega$. Vậy $0 = d\,i_{\xi_{\mathcal{O}}}\omega + i_{\xi_{\mathcal{O}}}d\omega = i_{\xi_{\mathcal{O}}}d\omega$, vì $i_{\xi_{\mathcal{O}}}\omega = d\mu_\xi$. Các trường $\xi_{\mathcal{O}}$ sinh ra mỗi không gian tiếp xúc, nên $d\omega = 0$.
 :::
 
-Dạng này là **dạng Kirillov-Kostant-Souriau**. Đồng nhất thức Jacobi ẩn trong từ *bất biến*, phần dùng việc $\operatorname{Ad}_g$ giữ nguyên các móc. Một đa tạp symplectic có số chiều chẵn, nên mỗi quỹ đạo đối phụ hợp có số chiều chẵn. Hạng của ma trận $\langle\eta, [\xi_i, \xi_j]\rangle$ trong một cơ sở của $\mathfrak{g}$ là số chiều của quỹ đạo qua $\eta$.
+Dạng này là **dạng Kirillov-Kostant-Souriau**. Đồng nhất thức Jacobi ẩn trong từ *bất biến*, vì tính chất này dùng việc $\operatorname{Ad}_g$ giữ nguyên các móc. Một đa tạp symplectic có số chiều chẵn, nên mỗi quỹ đạo đối phụ hợp có số chiều chẵn. Hạng của ma trận $\langle\eta, [\xi_i, \xi_j]\rangle$ trong một cơ sở của $\mathfrak{g}$ là số chiều của quỹ đạo qua $\eta$.
 
 ::: example ex:momt-so3 (Các mặt cầu)
 Với $SO(3)$, đồng nhất $\mathfrak{g}$ và $\mathfrak{g}^*$ với $\mathbb{R}^3$, với tích có hướng là móc và tích vô hướng là phép ghép cặp. Một phép quay $R$ tác động lên $\mathfrak{g}^*$ bởi $\eta \mapsto R\eta$. Các quỹ đạo là gốc tọa độ và các mặt cầu $\lvert\eta\rvert = r$. Dạng là
