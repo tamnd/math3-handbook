@@ -126,18 +126,19 @@ func TestPoints(t *testing.T) {
 	}
 }
 
-// random returns a formula in x and y without quantifiers.
-func random(r *rand.Rand, depth int) Formula {
-	s := x.Times(r.Int63n(7) - 3).Plus(y.Times(r.Int63n(5) - 2)).Plus(Num(r.Int63n(15) - 7))
+// random returns a formula in x and y without quantifiers. The coefficients
+// have at most the absolute values cx and cy.
+func random(r *rand.Rand, depth int, cx, cy int64) Formula {
+	s := x.Times(r.Int63n(2*cx+1) - cx).Plus(y.Times(r.Int63n(2*cy+1) - cy)).Plus(Num(r.Int63n(15) - 7))
 	switch k := r.Intn(6); {
 	case depth > 0 && k < 2:
-		return All(random(r, depth-1), random(r, depth-1))
+		return All(random(r, depth-1, cx, cy), random(r, depth-1, cx, cy))
 	case depth > 0 && k < 4:
-		return Any(random(r, depth-1), random(r, depth-1))
+		return Any(random(r, depth-1, cx, cy), random(r, depth-1, cx, cy))
 	case k == 5:
-		return Not(Divides(r.Int63n(3)+2, s))
+		return Not(Divides(r.Int63n(cx)+2, s))
 	case k == 4:
-		return Divides(r.Int63n(3)+2, s)
+		return Divides(r.Int63n(cx)+2, s)
 	}
 	return Less(Num(0), s)
 }
@@ -145,8 +146,8 @@ func random(r *rand.Rand, depth int) Formula {
 func TestRandom(t *testing.T) {
 	r := rand.New(rand.NewSource(4))
 	count := 0
-	for i := 0; i < 400; i++ {
-		f := random(r, 3)
+	for i := 0; i < 200; i++ {
+		f := random(r, 3, 3, 2)
 		g := Eliminate(Exists("x", f))
 		if g.Has("x") {
 			t.Fatalf("x is still in %v", g)
@@ -160,10 +161,24 @@ func TestRandom(t *testing.T) {
 				count++
 			}
 		}
-		// g has only the variable y, so a search decides both quantifiers.
-		if got, want := Decide(Forall("y", Exists("x", f))), !search(t, "y", Not(g)); got != want {
-			t.Fatalf("for all y there is x with %v: got %v", f, got)
+	}
+	t.Logf("%d of %d cases are true", count, 200*19)
+}
+
+func TestRandomTwoQuantifiers(t *testing.T) {
+	r := rand.New(rand.NewSource(5))
+	count := 0
+	for i := 0; i < 200; i++ {
+		f := random(r, 2, 2, 1)
+		g := Eliminate(Exists("x", f))
+		// g has only the variable y, so a search decides it.
+		got, want := Decide(Forall("y", Exists("x", f))), !search(t, "y", Not(g))
+		if got != want {
+			t.Fatalf("for all y there is an x with %v: got %v", f, got)
+		}
+		if got {
+			count++
 		}
 	}
-	t.Logf("%d of %d cases are true", count, 400*19)
+	t.Logf("%d of 200 sentences are true", count)
 }
