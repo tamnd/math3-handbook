@@ -15,11 +15,11 @@ $$ AF + GH = 11 + 12 = 23, \qquad AG + FH = 15 + 14 = 29, \qquad AH + FG = 5 + 6
 Vậy ta thêm AH và FG. Cây và hai cặp này có độ dài $31 + 11 = 42$, và bây giờ mỗi bậc đều chẵn. Một chu trình Euler từ A là A, B, E, D, G, F, C, B, H, A. Các lối tắt bỏ lần ghé B thứ hai, và lộ trình là A, B, E, D, G, F, C, H.
 
 ::: algorithm alg:trsp-christofides (Christofides và Serdyukov) {lean="none: phát biểu nói về một thuật toán; được kiểm tra bằng các phép thử Go"}
-Đầu vào: một tập $V$ với $n \ge 3$ đỉnh và các chi phí $c \ge 0$ có bất đẳng thức tam giác.
+Đầu vào: một tập $V$ với $n \ge 3$ đỉnh và các chi phí $c \ge 0$ thỏa mãn bất đẳng thức tam giác.
 
 1. Tìm một cây khung rẻ nhất $T$.
 2. Gọi $S$ là tập các đỉnh có bậc lẻ trong $T$. Tìm một [[perfect-matching|cặp ghép hoàn hảo]] rẻ nhất $M$ của đồ thị đầy đủ trên $S$.
-3. Đặt các cạnh của $T$ và của $M$ cùng nhau. Một cạnh nằm trong cả hai được tính hai lần. Tìm một chu trình Euler $W$ của đa đồ thị này.
+3. Gộp các cạnh của $T$ và của $M$ lại. Một cạnh nằm trong cả hai được tính hai lần. Tìm một chu trình Euler $W$ của đa đồ thị này.
 4. Trả về các đỉnh theo thứ tự các lần ghé đầu tiên trong $W$.
 :::
 
@@ -31,7 +31,7 @@ Thuật toán trên tám thị trấn. (a) Cây khung rẻ nhất. Các hình vu
 
 ## Một nửa của một lộ trình
 
-Chi phí của cặp ghép là điều mới duy nhất trong phân tích. Nó nhiều nhất bằng một nửa của một lộ trình tốt nhất. Bạn có thấy vì sao không? Hãy lấy một lộ trình tốt nhất và chỉ nhìn các thị trấn của $S$, như trong @fig:trsp-matching-half.
+Chi phí của cặp ghép là điều mới duy nhất trong phân tích. Nó nhiều nhất bằng một nửa chi phí của một lộ trình tốt nhất. Bạn có thấy vì sao không? Hãy lấy một lộ trình tốt nhất và chỉ nhìn các thị trấn của $S$, như trong @fig:trsp-matching-half.
 
 ::: theorem thm:trsp-christofides (Christofides 1976, Serdyukov 1978) {lean="none: Mathlib không có cây khung nhỏ nhất hay cặp ghép với chi phí; được kiểm tra bằng các phép thử Go"}
 @alg:trsp-christofides trả về một lộ trình có chi phí nhiều nhất là
@@ -63,7 +63,7 @@ Chứng minh dùng bất đẳng thức này ở hai chỗ, và mỗi chỗ là 
 
 Nếu các chi phí đến từ một đồ thị thiếu một số con đường, có một cách thứ hai để nói $M$ làm gì. Hai cặp AH và FG tương ứng với các đường đi ngắn nhất, và các cạnh của những đường đi này lập thành một $T$-nối rẻ nhất cho tập $S$ (@thm:wmat-t-join). Ta sẽ trở lại điều này trong Mục 12.5. Ở đó một cặp ghép được so với một bài toán quy hoạch tuyến tính, và chính các $T$-nối làm cho việc này thực hiện được.
 
-::: pitfall pit:trsp-matching-all (Cặp ghép không dành cho mọi thị trấn)
+::: pitfall pit:trsp-matching-all (Cặp ghép không phải cho tất cả các thị trấn)
 Một cặp ghép hoàn hảo rẻ nhất trên cả tám thị trấn có các con đường AH, BE, CF và DG với 18 km. Nó không giúp gì. Cùng với cây, nó cho các bậc 2, 5, 3, 3, 3, 2, 2, 2, và không có chu trình Euler. Chỉ các thị trấn bậc lẻ được thêm một cạnh, và số thị trấn đó là chẵn cả khi $n$ lẻ.
 :::
 

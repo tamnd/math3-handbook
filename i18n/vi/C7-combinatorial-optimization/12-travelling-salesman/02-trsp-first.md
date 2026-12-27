@@ -16,7 +16,7 @@ Bốn thị trấn nằm trên một hàng. Các chi phí là $AB = BC = CD = 1$
 
 Con đường tồi không chỉ là một ví dụ xấu. Nó loại bỏ mọi thuật toán nhanh muốn bảo đảm một tỉ số.
 
-::: proposition prop:trsp-no-ratio (Không có tỉ số cho mọi chi phí) {lean="none: Mathlib không có tính NP-khó của các bài toán cụ thể"}
+::: proposition prop:trsp-no-ratio (Không có tỉ số nào cho các chi phí tùy ý) {lean="none: Mathlib không có tính NP-khó của các bài toán cụ thể"}
 Cho $\rho$ là một hàm cho một số nguyên $\rho(n) \ge 1$ với mỗi $n$ và tính được trong thời gian đa thức theo $n$, chẳng hạn $\rho(n) = 2^n$. Nếu P $\neq$ NP, thì không có thuật toán đa thức nào trả về, với mỗi đồ thị đầy đủ có $n \ge 3$ đỉnh và các chi phí $c \ge 0$, một lộ trình có chi phí nhiều nhất là $\rho(n) \cdot \operatorname{opt}$.
 :::
 
@@ -100,7 +100,7 @@ Người lái xe của ta dùng quy tắc *láng giềng gần nhất*. Trên b�
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Độ dài của lộ trình | 42 | 38 | 48 | 38 | 48 | 50 | 38 | 38 |
 
-Bốn điểm xuất phát tìm được một lộ trình ngắn nhất. Nhưng quy tắc này không cho một tỉ số không đổi. Trong trường hợp xấu nhất, lộ trình của nó dài hơn lộ trình tốt nhất một thừa số lớn dần như $\log n$, và không bao giờ hơn thế [@rosenkrantzstearnslewis1977]. Nguyên nhân là các bước cuối. Quy tắc này bỏ lại một số thị trấn phía sau, và cuối cùng nó phải đi gom chúng.
+Bốn điểm xuất phát tìm được một lộ trình ngắn nhất. Nhưng quy tắc này không cho một tỉ số không đổi. Trong trường hợp xấu nhất, lộ trình của nó dài gấp nhiều lần lộ trình tốt nhất, và số lần này lớn dần như $\log n$, và không bao giờ hơn thế [@rosenkrantzstearnslewis1977]. Nguyên nhân là các bước cuối. Quy tắc này bỏ lại một số thị trấn phía sau, và cuối cùng nó phải đi gom chúng.
 
 Quy tắc *chèn gần nhất* bắt đầu với một thị trấn. Nó luôn lấy một thị trấn gần các thị trấn của chuyến đi vòng hiện có nhất, và chèn vào chỗ làm độ dài tăng ít nhất. Từ A, nó lấy B, E, D, G, H, C và F, và chuyến đi vòng dài dần lên: 10, 18, 24, 32, 34, 40, 42. Quy tắc này có tỉ số 2, vì lộ trình của nó có chi phí nhiều nhất bằng hai lần một cây khung rẻ nhất (@exr:trsp-insertion).
 

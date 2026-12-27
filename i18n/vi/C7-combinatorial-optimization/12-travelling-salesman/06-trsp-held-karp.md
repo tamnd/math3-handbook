@@ -13,7 +13,7 @@ Một bài toán quy hoạch tuyến tính với các lát cắt là một công
 Bỏ ra một thị trấn, chẳng hạn A. Bảy thị trấn còn lại nằm trên một đường đi của lộ trình, và đường đi này có chi phí ít nhất bằng một cây khung rẻ nhất trên chúng. Trên bản đồ, cây này có các con đường BE, BH, DE, DG, BC và CF với 26 km. Thị trấn A cần hai cạnh, và hai cạnh rẻ nhất là AB và AH với 10 km. Vậy mỗi lộ trình dài ít nhất 36 km. Cận này tốt bằng các hình tròn không có hào.
 
 ::: definition def:trsp-one-tree (1-cây) {lean="none: Mathlib không có 1-cây"}
-Cho $V$ là một tập $n \ge 3$ đỉnh, và cho $s \in V$ là một đỉnh được chọn, gọi là *đỉnh đặc biệt*. Một **1-cây** là một tập $n$ cặp của $V$: các cạnh của một cây khung trên $V \setminus \{s\}$, và hai cạnh tại $s$.
+Cho $V$ là một tập $n \ge 3$ đỉnh, và cho $s \in V$ là một đỉnh được chọn, gọi là *đỉnh đặc biệt*. Một **1-cây** (one-tree) là một tập $n$ cặp của $V$: các cạnh của một cây khung trên $V \setminus \{s\}$, và hai cạnh tại $s$.
 :::
 
 Một 1-cây rẻ nhất là một cây khung rẻ nhất trên $V \setminus \{s\}$ cùng với hai cạnh rẻ nhất tại $s$. Tìm nó cần $O(n^2)$ bước. Một lộ trình là một 1-cây có bậc 2 tại mỗi đỉnh, với mọi cách chọn $s$. Vậy chi phí của một 1-cây rẻ nhất nhiều nhất là $\operatorname{opt}$. Trên bản đồ, các thị trấn đặc biệt từ A đến H cho các cận 36, 35, 37, 37, 36, 37, 37 và 35.
@@ -24,7 +24,7 @@ Trong 1-cây của A, các thị trấn từ A đến H có các bậc 2, 4, 2, 
 $$ c^p(uv) = c(uv) + p_u + p_v . $$
 Điều gì xảy ra với một lộ trình? Nó có hai cạnh tại mỗi đỉnh, nên chi phí của nó tăng thêm $2 \sum_v p_v$. Số này như nhau với mọi lộ trình. *Các lộ trình tốt nhất vẫn là các lộ trình tốt nhất.* Nhưng chi phí của một 1-cây có bậc $\deg(v)$ tại $v$ thay đổi một lượng $\sum_v p_v \deg(v)$, nên một 1-cây khác có thể trở thành rẻ nhất. Chi phí của nó, trừ đi phần ta đã cộng vào các lộ trình, là một cận mới:
 $$ L(p) = \min_{B} \Bigl( c(B) + \sum_{v} p_v \bigl( \deg_B(v) - 2 \bigr) \Bigr) \ \le \ \operatorname{opt} \qquad \text{với mọi } p \in \mathbb{R}^V . $$ {#eq:trsp-one-tree-bound}
-Ở đây $B$ chạy qua mọi 1-cây có đỉnh đặc biệt $s$. Bất đẳng thức đúng vì mỗi lộ trình là một trong các $B$, và mọi dấu ngoặc $\deg_B(v) - 2$ của nó bằng 0.
+Ở đây $B$ chạy qua mọi 1-cây có đỉnh đặc biệt $s$. Bất đẳng thức đúng vì mỗi lộ trình là một trong các $B$, và với nó mọi hiệu $\deg_B(v) - 2$ bằng 0.
 
 ::: example ex:trsp-six-towns (Ba vòng cho sáu thị trấn)
 Chỉ lấy các thị trấn C, D, E, F, G, H, với các khoảng cách của chúng từ Mục 12.1, và thị trấn đặc biệt G. Vòng đầu và vòng cuối ở trong @fig:trsp-one-tree.
@@ -56,7 +56,7 @@ Vậy cận Held-Karp bằng giá trị của bài toán nới lỏng theo lộ 
 - $x(\delta(s)) = 2$, và $0 \le x_e \le 1$ với mỗi cạnh $e$ tại $s$;
 - các tọa độ của $x$ trên các cặp của $V \setminus \{s\}$ lập thành một điểm của đa diện cây khung của đồ thị đầy đủ trên $V \setminus \{s\}$.
 
-Hai điều kiện nói về các tọa độ khác nhau, nên $x$ là một góc của $Q$ khi và chỉ khi cả hai phần đều là góc. Phần thứ hai có các góc với tọa độ 0 và 1 theo @thm:spst-tree-polytope. Trong phần thứ nhất, giả sử có một tọa độ không nguyên. Tổng là 2, nên có hai tọa độ nằm hẳn giữa 0 và 1. Tăng một tọa độ và giảm tọa độ kia cùng một lượng nhỏ, và cũng làm theo chiều ngược lại. Khi đó điểm này là trung điểm của hai điểm khác nên không phải là góc. Vậy mọi góc của $Q$ là nguyên, và tập đa diện bị chặn $Q$ là nguyên. Các điểm nguyên của nó có các tọa độ 0 và 1. Trong phần thứ hai, một điểm như vậy là một tổ hợp lồi của các cây, và một vectơ gồm các số 0 và 1 chỉ là tổ hợp lồi của những vectơ như vậy nếu tất cả chúng đều bằng nó. Vậy các điểm nguyên của $Q$ chính là các 1-cây.
+Hai điều kiện nói về các tọa độ khác nhau, nên $x$ là một góc của $Q$ khi và chỉ khi cả hai phần đều là góc. Phần thứ hai có các góc với tọa độ 0 và 1 theo @thm:spst-tree-polytope. Trong phần thứ nhất, giả sử có một tọa độ không nguyên. Tổng là 2, nên có hai tọa độ nằm hẳn giữa 0 và 1. Tăng một tọa độ và giảm tọa độ kia cùng một lượng nhỏ, và cũng làm theo chiều ngược lại. Khi đó điểm này là trung điểm của hai điểm khác nên không phải là góc. Vậy mọi góc của $Q$ là nguyên, và tập đa diện bị chặn $Q$ là nguyên. Các điểm nguyên của nó có các tọa độ 0 và 1. Trong phần thứ hai, một điểm như vậy là một tổ hợp lồi của các cây, và một vectơ gồm các số 0 và 1 chỉ có thể là tổ hợp lồi của những vectơ như vậy nếu tất cả chúng đều bằng nó. Vậy các điểm nguyên của $Q$ chính là các 1-cây.
 
 *Các giá cho các bậc còn lại.* Ta áp dụng @thm:tuni-geoffrion với giá trị lớn nhất của $-cx$, với tập $Q$ này, và với các phương trình $x(\delta(v)) = 2$ cho $v \neq s$. Một lộ trình thỏa mãn tất cả, nên giả thiết của định lý được thỏa mãn, và các giá trị là hữu hạn. Các ràng buộc là phương trình, nên các giá là tự do. Hàm của định lý là
 $$ \max_{B} \Bigl( - c(B) + \sum_{v \neq s} p_v \bigl( 2 - \deg_B(v) \bigr) \Bigr) = - L(p) . $$
@@ -106,7 +106,7 @@ Vậy $\ell$ tiến tới $\operatorname{sub}$ nếu các bước tiến tới 0
 
 Nếu thuật toán dừng ở bước 4, thì $\ell = \operatorname{opt} = \operatorname{sub}$. Nếu không, ta lập luận như với @thm:prox-subgradient-rate trong C4. Gọi $p_j$ là các giá trong vòng $j$ và $g_j$ là dưới gradient ở đó. Theo @eq:trsp-ascent-direction với $q = p^*$, ta có $g_j \cdot (p_j - p^*) \ge \operatorname{sub} - L(p_j) \ge \operatorname{sub} - \ell$, nên
 $$ \lVert p_{j+1} - p^* \rVert^2 = \lVert p_j - p^* \rVert^2 - 2 \alpha_j \, g_j \cdot (p_j - p^*) + \alpha_j^2 \lVert g_j \rVert^2 \le \lVert p_j - p^* \rVert^2 - 2 \alpha_j (\operatorname{sub} - \ell) + 4 n^2 \alpha_j^2 . $$
-Cộng bất đẳng thức này với $j = 1, \dots, N$. Điểm đầu là $p_1 = 0$ với $\lVert p_1 - p^* \rVert^2 = \lVert p^* \rVert^2$, và bình phương cuối cùng ít nhất là 0. Điều này cho cận.
+Cộng bất đẳng thức này với $j = 1, \dots, N$. Điểm đầu là $p_1 = 0$ với $\lVert p_1 - p^* \rVert^2 = \lVert p^* \rVert^2$, và bình phương cuối cùng ít nhất là 0. Từ đó ta được cận.
 
 Cho $\alpha_j \to 0$ với tổng vô hạn. Thương $\sum \alpha_j^2 / \sum \alpha_j$ là một trung bình của các $\alpha_j$ với các trọng số $\alpha_j$, và tổng trọng số tiến tới vô hạn. Vậy nó tiến tới 0 cùng với các $\alpha_j$.
 :::
@@ -133,7 +133,7 @@ for k := 1; k <= rounds; k++ {
 return log, best
 ```
 
-Các giá là các phân số, nên mỗi cận là chính xác. Chọn các bước tốt là cả một nghệ thuật. Các phép thử bắt đầu với các bước dài 16 và giảm chúng theo thừa số $\frac45$ sau mỗi mười vòng. Tổng các bước này hữu hạn, nên phần 3 không bảo đảm gì, nhưng kết quả thì tốt. Với 40 thị trấn ngẫu nhiên của Mục 12.9, ta được 5075.14 sau 150 vòng, và $\operatorname{sub} = 5075.5$.
+Các giá là các phân số, nên mỗi cận là chính xác. Chọn các bước tốt là cả một nghệ thuật. Các phép thử bắt đầu với các bước dài 16 và nhân chúng với $\frac45$ sau mỗi mười vòng. Tổng các bước này hữu hạn, nên phần 3 không bảo đảm gì, nhưng kết quả thì tốt. Với 40 thị trấn ngẫu nhiên của Mục 12.9, ta được 5075.14 sau 150 vòng, và $\operatorname{sub} = 5075.5$.
 
 ::: check chk:trsp-held-karp
 1. Tìm một 1-cây rẻ nhất của tám thị trấn với thị trấn đặc biệt G. Chi phí của nó là bao nhiêu?

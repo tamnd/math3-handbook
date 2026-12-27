@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/C7-combinatorial-optimization/12-travelling-salesman/notes.md
-source_hash: "fca3ff48"
+source_hash: "686071fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Năm 1980, Wolsey so sánh thuật toán với bài toán nới lỏng theo lộ
 
 ## Đi tiếp từ đây
 
-Tập C33 nghiên cứu quy hoạch nguyên, và nhánh và cắt là một trong những phương pháp chính của tập đó. D14 có lý thuyết về các giới hạn của việc xấp xỉ, và D15 nghiên cứu các thuật toán dùng ngẫu nhiên, như các thuật toán trong Mục 12.9. Câu hỏi về khe nguyên vẫn còn mở. Cook, Hougardy và Petrich tuyên bố các giá trị chính xác của nó cho đến 16 thị trấn trong một bản thảo năm 2026 [@cookhougardypetrich2026]. Chúng tôi đã xem trang của bản thảo này ngày 27 tháng 12 năm 2026. Khi đó nó chưa qua người phản biện nào, và không có gì trong chương này dùng nó.
+Tập C33 nghiên cứu quy hoạch nguyên, và nhánh và cắt là một trong những phương pháp chính của tập đó. D14 có lý thuyết về các giới hạn của việc xấp xỉ, và D15 nghiên cứu các thuật toán dùng ngẫu nhiên, như các thuật toán trong Mục 12.9. Câu hỏi về khe nguyên vẫn còn mở. Cook, Hougardy và Petrich tuyên bố các giá trị chính xác của nó với nhiều nhất 16 thị trấn trong một bản thảo năm 2026 [@cookhougardypetrich2026]. Chúng tôi đã xem trang của bản thảo này ngày 27 tháng 12 năm 2026. Khi đó nó chưa qua bình duyệt, và không có gì trong chương này dùng nó.
 
 ## Sách khác
 

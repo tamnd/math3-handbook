@@ -1,7 +1,7 @@
 ---
 title: "Các lộ trình khác"
 source: content/C7-combinatorial-optimization/12-travelling-salesman/08-trsp-variants.md
-source_hash: "0db324da"
+source_hash: "c20aadf9"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cây vẫn là cây trước đây. Nhưng bây giờ các bậc đúng thì kh�
 $$ A, B, H, F, C, B, E, D, G \qquad \text{với } 31 + 14 = 45 \text{ km}. $$
 Lối tắt bỏ lần ghé B thứ hai. Đường đi A, B, H, F, C, E, D, G vẫn dài 45 km, vì đường từ C đến E đằng nào cũng qua B. Đường đi tốt nhất dài 33 km. Nếu kết thúc ở H thay cho G, các thị trấn sai là F và G. Hành trình tốn $31 + 6 = 37$, và đường đi tốt nhất lại tốn 33.
 
-Đây là thuật toán của Hoogeveen [@hoogeveen1991]. Tỉ số của nó kém hơn $\frac32$. Nguyên nhân là cặp ghép. Các đỉnh của $W$ cắt một chuyến đi vòng thành hai cặp ghép, nhưng chúng cắt một đường đi thành một cặp ghép và một phần còn lại không chạm đến hết các đỉnh của $W$.
+Đây là thuật toán của Hoogeveen [@hoogeveen1991]. Tỉ số của nó kém hơn $\frac32$. Nguyên nhân là cặp ghép. Các đỉnh sai cắt một chuyến đi vòng thành hai cặp ghép, nhưng chúng cắt một đường đi thành một cặp ghép và một phần còn lại không chạm đến hết các đỉnh đó.
 
 ::: theorem thm:trsp-path (Hoogeveen 1991) {lean="none: Mathlib không có cây khung nhỏ nhất hay cặp ghép với chi phí; được kiểm tra bằng các phép thử Go"}
 Cho $c$ là các chi phí của một thể hiện mêtric trên $V$, và cho $s \neq t$ là hai đỉnh. Tìm một cây khung rẻ nhất $T$. Gọi $W$ là tập các đỉnh mà bậc trong $T$ có tính chẵn lẻ sai: bậc chẵn đối với $s$ và $t$, bậc lẻ đối với các đỉnh khác. Thêm một cặp ghép hoàn hảo rẻ nhất $M$ trên $W$, đi theo một đường đi Euler từ $s$ đến $t$, và dùng các lối tắt. Kết quả là một đường đi từ $s$ đến $t$ qua mọi đỉnh. Chi phí của nó nhiều nhất bằng $\frac53$ lần chi phí nhỏ nhất của một đường đi như vậy.
@@ -53,10 +53,10 @@ Một lộ trình là một chu trình có hướng qua mọi đỉnh, hoặc kh
 Bây giờ một cây không giúp được gì, vì ta không thể quay lại với cùng chi phí. Còn thứ gì khác dễ tìm? Mỗi thị trấn cần một thị trấn đến ngay sau nó. Vậy với mỗi hàng, hãy chọn một cột, các hàng khác nhau có các cột khác nhau, và không bao giờ chọn phần tử trên đường chéo. Đây là một bài toán phân công, và phương pháp Hungary giải nó (@alg:wmat-hungarian). Câu trả lời là một tập các chu trình có hướng chứa mỗi thị trấn một lần, gọi là một *phủ chu trình*. Trong một phủ, một chu trình có thể chỉ có hai thị trấn.
 
 ::: example ex:trsp-five-directed (Hai vòng)
-Phủ rẻ nhất của năm thị trấn có các chu trình 1, 2, 1 và 3, 4, 5, 3. Nó có chi phí $4 + 6 = 10$. Giữ lại một thị trấn của mỗi chu trình, 1 và 3, và tạm quên các thị trấn khác. Phủ rẻ nhất của hai thị trấn này là chu trình 1, 3, 1 với $7 + 6 = 13$. Đặt mọi cung cùng nhau. Thị trấn 1 nằm trên cả hai chu trình 1, 2, 1 và 1, 3, 1, và thị trấn 3 nối phần còn lại. Chu trình Euler là 1, 2, 1, 3, 4, 5, 3, 1 với chi phí 23. Các lối tắt cho lộ trình 1, 2, 3, 4, 5, 1 với $2 + 5 + 2 + 2 + 8 = 19$. Đây là một lộ trình tốt nhất.
+Phủ rẻ nhất của năm thị trấn có các chu trình 1, 2, 1 và 3, 4, 5, 3. Nó có chi phí $4 + 6 = 10$. Giữ lại một thị trấn của mỗi chu trình, 1 và 3, và tạm quên các thị trấn khác. Phủ rẻ nhất của hai thị trấn này là chu trình 1, 3, 1 với $7 + 6 = 13$. Gộp mọi cung lại. Thị trấn 1 nằm trên cả hai chu trình 1, 2, 1 và 1, 3, 1, và thị trấn 3 nối phần còn lại. Chu trình Euler là 1, 2, 1, 3, 4, 5, 3, 1 với chi phí 23. Các lối tắt cho lộ trình 1, 2, 3, 4, 5, 1 với $2 + 5 + 2 + 2 + 8 = 19$. Đây là một lộ trình tốt nhất.
 :::
 
-Phương pháp tổng quát là của Frieze, Galbiati và Maffioli [@friezegalbiatimaffioli1982]. Nó lặp lại việc này cho đến khi còn một thị trấn.
+Phương pháp tổng quát là của Frieze, Galbiati và Maffioli [@friezegalbiatimaffioli1982]. Nó lặp lại việc này cho đến khi chỉ còn một thị trấn.
 
 ::: theorem thm:trsp-asymmetric (Frieze, Galbiati và Maffioli 1982) {lean="none: Mathlib không có bài toán phân công với chi phí; được kiểm tra bằng các phép thử Go"}
 Cho $n \ge 2$, và cho $c$ thỏa mãn @eq:trsp-directed-triangle. Bắt đầu với $V_1 = V$. Chừng nào $\lvert V_i \rvert \ge 2$, tìm một phủ chu trình rẻ nhất của $V_i$, và cho $V_{i+1}$ chứa một đỉnh của mỗi chu trình của phủ đó. Lấy một chu trình Euler của tất cả các cung của mọi phủ, và dùng các lối tắt. Cách này cho một lộ trình có chi phí nhiều nhất là $\lfloor \log_2 n \rfloor \cdot \operatorname{opt}$ với $O(n^3)$ bước.
@@ -99,7 +99,7 @@ Tỉ số $\log_2 n$ tăng chậm nhưng không có giới hạn. Trong gần b�
 | chi phí có chiều | $17 + \varepsilon$ | [@traubvygen2024] |
 | các điểm trong mặt phẳng với khoảng cách theo đường thẳng | $1 + \varepsilon$ | [@arora1998] |
 
-Hàng cuối là một định lý của Arora. Với mỗi $\varepsilon > 0$ cố định, có một thuật toán đa thức cho các điểm trong mặt phẳng, nhưng thời gian của nó tăng nhanh khi $\varepsilon$ nhỏ dần. Hai bản thảo năm 2026 tuyên bố các hằng số nhỏ hơn cho chi phí có chiều: một tỉ số dưới 15 [@vygen2026] và một tỉ số khoảng 12.26 [@hajiaghayiyun2026]. Chúng tôi đã xem lại chúng ngày 27 tháng 12 năm 2026. Khi đó chúng chưa qua người phản biện nào, và không có gì trong chương này dùng chúng.
+Hàng cuối là một định lý của Arora. Với mỗi $\varepsilon > 0$ cố định, có một thuật toán đa thức cho các điểm trong mặt phẳng, nhưng thời gian của nó tăng nhanh khi $\varepsilon$ nhỏ dần. Hai bản thảo năm 2026 tuyên bố các hằng số nhỏ hơn cho chi phí có chiều: một tỉ số dưới 15 [@vygen2026] và một tỉ số khoảng 12.26 [@hajiaghayiyun2026]. Chúng tôi đã xem lại chúng ngày 27 tháng 12 năm 2026. Khi đó chúng chưa qua bình duyệt, và không có gì trong chương này dùng chúng.
 
 ::: check chk:trsp-variants
 1. Một người lái xe xuất phát ở A và kết thúc ở F. Những thị trấn nào của bản đồ là sai đối với cây dài 31 km?

@@ -246,7 +246,7 @@ Dùng gói `examples/C7/tour` với hạt giống 1. Phép thử của gói có 
 | cây khung rẻ nhất | 5315 |
 | phép leo với các 1-cây, 150 vòng | 6167.92 |
 | bài toán nới lỏng theo lộ trình con | 6168.5 |
-| lộ trình sau các thay đổi hai cặp | 6317 |
+| lộ trình sau các phép đổi hai cặp | 6317 |
 | lộ trình của @alg:trsp-christofides | 6683 |
 
 Ba cận đứng theo đúng thứ tự mà lý thuyết đòi hỏi: một lộ trình bỏ đi một cạnh là một cây khung, và phép leo không bao giờ ở trên bài toán nới lỏng. Phép leo kém bài toán nới lỏng chưa đến 1.

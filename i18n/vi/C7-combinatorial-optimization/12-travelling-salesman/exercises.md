@@ -78,7 +78,7 @@ Chứng tỏ rằng lộ trình của quy tắc chèn gần nhất có chi phí 
 :::
 
 ::: exercise exr:trsp-comb {level=3}
-Một *cái lược* có một tập $H \subset V$, gọi là cán, và một số lẻ $s \ge 3$ các tập rời nhau $T_1, \dots, T_s \subset V$, gọi là các răng. Mỗi răng có các đỉnh ở trong $H$ và các đỉnh ở ngoài $H$.
+Một *cái lược* có một tập $H \subset V$, gọi là cán, và một số lẻ $s \ge 3$ các tập đôi một rời nhau $T_1, \dots, T_s \subset V$, gọi là các răng. Mỗi răng có các đỉnh ở trong $H$ và các đỉnh ở ngoài $H$.
 
 1. Chứng tỏ rằng mỗi lộ trình thỏa mãn bất đẳng thức cái lược
 $$ x(\delta(H)) + \sum_{i=1}^{s} x(\delta(T_i)) \ \ge \ 3s + 1 . $$
@@ -112,7 +112,7 @@ Cho $G$ là một đồ thị đơn liên thông có $n$ đỉnh, trong đó m�
 :::
 
 ::: exercise exr:trsp-random {level=2 compute=true}
-Lấy 60 điểm ngẫu nhiên trong một hình vuông cạnh 1000. Tính ba cận dưới cho lộ trình tốt nhất: cây khung rẻ nhất, phép leo với các 1-cây, và bài toán nới lỏng theo lộ trình con. So sánh chúng với lộ trình của @alg:trsp-christofides trước và sau các thay đổi hai cặp. Bạn nói được gì về lộ trình tốt nhất mà không cần tìm ra nó?
+Lấy 60 điểm ngẫu nhiên trong một hình vuông cạnh 1000. Tính ba cận dưới cho lộ trình tốt nhất: cây khung rẻ nhất, phép leo với các 1-cây, và bài toán nới lỏng theo lộ trình con. So sánh chúng với lộ trình của @alg:trsp-christofides trước và sau các phép đổi hai cặp. Bạn nói được gì về lộ trình tốt nhất mà không cần tìm ra nó?
 :::
 
 ::: exercise exr:trsp-lean-shortcut {level=2 lean=true}

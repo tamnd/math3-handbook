@@ -69,7 +69,7 @@ Lộ trình cũng có chi phí ít nhất là $\operatorname{opt}$. Điều này
 
 ## Một con số cho mỗi lần chạy
 
-Định lý cho $\operatorname{opt} / \operatorname{sub} \le \frac32 - \frac1n$ với mỗi thể hiện. Cận trên nhỏ nhất của các thương này là *khe nguyên* của bài toán nới lỏng, nên khe này nhiều nhất là $\frac32$. Có một cách dùng thứ hai thực tế hơn. Sau một lần chạy, bạn có một lộ trình $C$ và số $\operatorname{sub}$, và $c(C) / \operatorname{sub}$ là một tỉ số cho riêng thể hiện này. Trên bản đồ, nó là $\frac{42}{38} \approx 1.105$, và định lý bảo đảm $\frac{11}{8} = 1.375$. Với 40 thị trấn ngẫu nhiên của Mục 12.9, chương trình tìm được $5469 : 5075.5 \approx 1.078$.
+Định lý cho $\operatorname{opt} / \operatorname{sub} \le \frac32 - \frac1n$ với mỗi thể hiện. Cận trên nhỏ nhất của các thương này là *khe nguyên* (integrality gap) của bài toán nới lỏng, nên khe này nhiều nhất là $\frac32$. Có một cách dùng thứ hai thực tế hơn. Sau một lần chạy, bạn có một lộ trình $C$ và số $\operatorname{sub}$, và $c(C) / \operatorname{sub}$ là một tỉ số cho riêng thể hiện này. Trên bản đồ, nó là $\frac{42}{38} \approx 1.105$, và định lý bảo đảm $\frac{11}{8} = 1.375$. Với 40 thị trấn ngẫu nhiên của Mục 12.9, chương trình tìm được $5469 : 5075.5 \approx 1.078$.
 
 ::: check chk:trsp-milestone
 1. Với một lộ trình $x$ qua năm đỉnh, hãy viết $\frac45 x$ thành một tổ hợp lồi của các cây khung.

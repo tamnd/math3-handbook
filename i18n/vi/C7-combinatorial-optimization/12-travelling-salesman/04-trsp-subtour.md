@@ -65,7 +65,7 @@ Cho $n \ge 3$ và $x \in \mathbb{Q}^E$.
 
 Mục 2.8 phát biểu @thm:pldy-gls kèm nguồn và không chứng minh nó. Vậy cụm từ “trong thời gian đa thức” trong phần 2 dựa vào định lý này. Không chứng minh nào khác của chương này dùng phần 2.
 
-Trong thực tế, người ta dùng vòng lặp của Mục 2.9. Bắt đầu với các phương trình bậc, giải bài toán quy hoạch, và hỏi một lát cắt nhỏ nhất. Nếu giá trị của nó dưới 2, hãy thêm bất đẳng thức của nó và giải lại. Theo @prop:pldy-loop-correct, vòng lặp dừng với giá trị đúng, vì có hữu hạn bất đẳng thức. Không ai có một cận đa thức cho số vòng của nó, nhưng trên các bản đồ thật thì số đó nhỏ.
+Trong thực tế, người ta dùng vòng lặp của Mục 2.9. Bắt đầu với các phương trình bậc, giải bài toán quy hoạch, và tìm một lát cắt nhỏ nhất. Nếu giá trị của nó dưới 2, hãy thêm bất đẳng thức của nó và giải lại. Theo @prop:pldy-loop-correct, vòng lặp dừng với giá trị đúng, vì có hữu hạn bất đẳng thức. Không ai có một cận đa thức cho số vòng của nó, nhưng trên các bản đồ thật thì số đó nhỏ.
 
 ```go file=examples/C7/tour/relax.go region=separation
 q := big.NewInt(1) // a common denominator

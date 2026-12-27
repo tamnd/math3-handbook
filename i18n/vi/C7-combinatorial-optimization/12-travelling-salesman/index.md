@@ -1,7 +1,7 @@
 ---
 title: "Bài toán người du lịch"
 source: content/C7-combinatorial-optimization/12-travelling-salesman/index.md
-source_hash: "5255d4e5"
+source_hash: "0fd2b5e1"
 translator: agent
 reviewed_by: ""
 ---

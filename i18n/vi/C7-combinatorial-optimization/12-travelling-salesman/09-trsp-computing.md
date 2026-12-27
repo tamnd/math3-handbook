@@ -12,10 +12,10 @@ Từ năm 1976 đến năm 2020, không ai có một thuật toán cho mọi th�
 
 Thuật toán chỉ thay đổi một thứ trong @alg:trsp-christofides: cái cây. Trong Mục 12.5 ta đã thấy rằng $\frac{n-1}{n} x$ là một tổ hợp lồi của các cây khung. Vậy hãy coi tổ hợp lồi này là một quy tắc ngẫu nhiên, và chọn ngẫu nhiên một cây theo các trọng số này. Chi phí kỳ vọng của nó nhiều nhất là $\operatorname{sub}$, tốt gần như trước. Bây giờ hãy nhớ lại bước hào phóng trong chứng minh. Điểm $\frac12 x$ có giá trị 1 trên mỗi lát cắt với $x(\delta(U)) = 2$, nhưng một tập nối chỉ cần điều này nếu mỗi phía của lát cắt có một số lẻ đỉnh lẻ. Với một cây ngẫu nhiên, nhiều lát cắt trong số này là chẵn với một xác suất nào đó. Khi đó ta có thể giảm $\frac12 x$ một chút ở đấy. Phần khó là làm điều này cho mọi lát cắt cùng một lúc, và phải chọn tổ hợp lồi thật cẩn thận. Cận này là cận cho chi phí kỳ vọng của lộ trình.
 
-Các bài báo sau đó đi thêm ba bước. Cũng các tác giả ấy chứng minh rằng chi phí kỳ vọng nhiều nhất bằng $\frac32 - \varepsilon$ lần $\operatorname{sub}$, nên khe nguyên cũng nhỏ hơn $\frac32$ [@karlinkleinoveisgharan2022]. Họ loại bỏ yếu tố ngẫu nhiên khỏi thuật toán [@karlinkleinoveisgharan2023]. Gurvits, Klein và Leake đưa ra một phân tích ngắn hơn với số lớn hơn $\varepsilon = 2.18 \cdot 10^{-34}$ [@gurvitskleinleake2024]. Ta phát biểu tất cả các kết quả này mà không chứng minh. Một bản thảo ngày 28 tháng 9 năm 2026 tuyên bố một phần lợi trên $2.78 \cdot 10^{-18}$ cho một thuật toán ngẫu nhiên và cho khe nguyên [@song2026]. Ngày 27 tháng 12 năm 2026, nó chưa qua người phản biện nào, và không có gì trong chương này dùng nó.
+Các bài báo sau đó đi thêm ba bước. Cũng các tác giả ấy chứng minh rằng chi phí kỳ vọng nhiều nhất bằng $\frac32 - \varepsilon$ lần $\operatorname{sub}$, nên khe nguyên cũng nhỏ hơn $\frac32$ [@karlinkleinoveisgharan2022]. Họ loại bỏ yếu tố ngẫu nhiên khỏi thuật toán [@karlinkleinoveisgharan2023]. Gurvits, Klein và Leake đưa ra một phân tích ngắn hơn với số $\varepsilon = 2.18 \cdot 10^{-34}$ lớn hơn [@gurvitskleinleake2024]. Ta phát biểu tất cả các kết quả này mà không chứng minh. Một bản thảo ngày 28 tháng 9 năm 2026 tuyên bố một phần lợi trên $2.78 \cdot 10^{-18}$ cho một thuật toán ngẫu nhiên và cho khe nguyên [@song2026]. Ngày 27 tháng 12 năm 2026, nó chưa qua bình duyệt, và không có gì trong chương này dùng nó.
 
 ::: figure fig:trsp-history {fig=c7-trsp-history width=0.95}
-Số $\varepsilon$ trong tỉ số tốt nhất đã biết $\frac32 - \varepsilon$ cho mọi thể hiện mêtric, trên thang lôgarit. Trước năm 2020 chỉ có chính tỉ số $\frac32$, vẽ thành đường nét đứt ở dưới cùng. Các hình vuông đặc là các kết quả đã qua bình duyệt. Hình tròn rỗng là tuyên bố năm 2026 chưa qua người phản biện, cho một thuật toán và cho bài toán nới lỏng. Đường ở trên cùng là phần lợi $\frac16$ ứng với giả thuyết $\frac43$.
+Số $\varepsilon$ trong tỉ số tốt nhất đã biết $\frac32 - \varepsilon$ cho mọi thể hiện mêtric, trên thang lôgarit. Trước năm 2020 chỉ có chính tỉ số $\frac32$, vẽ thành đường nét đứt ở dưới cùng. Các hình vuông đặc là các kết quả đã qua bình duyệt. Hình tròn rỗng là tuyên bố năm 2026 chưa qua bình duyệt, cho một thuật toán và cho bài toán nới lỏng. Đường ở trên cùng là phần lợi $\frac16$ ứng với giả thuyết $\frac43$.
 :::
 
 Cũng có một giới hạn từ phía bên kia. Nếu P $\neq$ NP, không thuật toán đa thức nào cho bài toán mêtric có tỉ số dưới $\frac{123}{122}$, và với chi phí có chiều thì không thuật toán nào có tỉ số dưới $\frac{75}{74}$ [@karpinskilampisschmied2015]. Vậy trong khoảng từ $1.008$ đến gần $1.5$, không ai biết tỉ số tốt nhất có thể là bao nhiêu.
@@ -105,7 +105,7 @@ Ta lấy 40 điểm ngẫu nhiên trong một hình vuông cạnh 1000. Các kho
 | --- | --- |
 | cây khung rẻ nhất | 4259 |
 | lộ trình của @alg:trsp-christofides | 5469 |
-| sau các thay đổi hai cặp | 5339 |
+| sau các phép đổi hai cặp | 5339 |
 | cận của phép leo, 150 vòng | 5075.14 |
 | giá trị của bài toán nới lỏng theo lộ trình con | 5075.5 |
 | lộ trình tốt nhất | 5127 |

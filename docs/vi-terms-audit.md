@@ -6382,9 +6382,9 @@ Words from the pages of Chapter 12:
 | costs with a direction; one-way road | chi phí có chiều; đường một chiều |
 | cycle cover; round (of the method) | phủ chu trình; vòng |
 | gain (below 3/2) | phần lợi |
-| claim (in a preprint); preprint; refereed; without a referee | tuyên bố; bản thảo; đã qua bình duyệt; chưa qua người phản biện |
+| claim (in a preprint); preprint; refereed; without a referee | tuyên bố; bản thảo; đã qua bình duyệt; chưa qua bình duyệt |
 | node; to close a node; best tour so far | nút; đóng một nút; lộ trình đang có |
-| changes of two pairs | các thay đổi hai cặp |
+| changes of two pairs | các phép đổi hai cặp |
 | comb; handle; tooth | cái lược; cán; răng |
 | depth-first search; back edge; upper end | phép tìm kiếm theo chiều sâu; cạnh ngược; đầu trên |
 | crossing (of two segments); piece of a line; double piece | chỗ cắt nhau; đoạn; đoạn kép |
