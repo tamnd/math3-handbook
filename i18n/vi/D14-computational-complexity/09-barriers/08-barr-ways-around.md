@@ -1,7 +1,7 @@
 ---
 title: "Những con đường vòng"
 source: content/D14-computational-complexity/09-barriers/08-barr-ways-around.md
-source_hash: "5b616914"
+source_hash: "8f0e955b"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Một chứng minh của $\mathrm{P} = \mathrm{NP}$ cũng có các phép thử. 
 Một chứng minh vượt qua mọi phép thử vẫn có thể sai. Các phép thử chỉ tìm ra một số chỗ sai, nhưng chúng tìm ra nhanh.
 
 ::: check chk:barr-ways-around
-1. Chứng minh của @cor:ckts-meyer chỉ ra: nếu $\mathrm{P} = \mathrm{NP}$, thì $\mathrm{EXP} \not\subseteq \mathrm{P/poly}$. Phát biểu này có đúng với mọi lời sấm không?
+1. Phép thử lời sấm có thể dùng tập $B$ của @thm:phie-baker-gill-solovay thay cho $\mathrm{TQBF}$ không?
 2. Có người chứng minh $\mathrm{P} \neq \mathrm{NP}$ bằng một tính chất mà chỉ một hàm trong $2^{2^{n/2}}$ hàm có. Chứng minh đó tránh được rào cản nào?
 3. Vì sao phép thử thứ hai dùng $\mathrm{TQBF}$ chứ không dùng một lời sấm ngẫu nhiên?
 :::
