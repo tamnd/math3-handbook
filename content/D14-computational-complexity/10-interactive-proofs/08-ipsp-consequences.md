@@ -24,7 +24,7 @@ By @thm:ckts-karp-lipton the assumption already gives $\mathrm{PH} = \Sigma_2^p$
 
 ## An oracle without interactive proofs
 
-Three years after interactive proofs were defined, L. Fortnow and M. Sipser gave an oracle for which $\mathrm{coNP}$ has none [@fortnowsipser1988]. For an oracle $A$ the verifiers for $\mathrm{IP}^A$ are the machines of @def:ipsp-protocol with a query tape for $A$. A prover is any function, so it may know all of $A$.
+In 1988 L. Fortnow and M. Sipser published an oracle for which $\mathrm{coNP}$ has no interactive proofs [@fortnowsipser1988]. For an oracle $A$ the verifiers for $\mathrm{IP}^A$ are the machines of @def:ipsp-protocol with a query tape for $A$. A prover is any function, so it may know all of $A$.
 
 ::: theorem thm:ipsp-fortnow-sipser (Fortnow, Sipser) {lean="none: Mathlib has no oracle machines with clocks"}
 There is a set $A$ with $\mathrm{coNP}^A \not\subseteq \mathrm{IP}^A$.
@@ -54,7 +54,7 @@ In case 2, $A$ has the word $w$, so $1^{n_i} \notin L_A$. Take the same prover $
 No verifier with the oracle $A$ is right for $L_A$, so $L_A \notin \mathrm{IP}^A$.
 :::
 
-A proof of $\mathrm{coNP} \subseteq \mathrm{IP}$ that relativizes would hold for this $A$ too. So the proofs in @sec:ipsp-sum-check and @sec:ipsp-shamir do not relativize, and no change of wording will make them do so. There is no contradiction to @prop:ipsp-algebrizes. For this $A$ and an extension $\tilde{A}$, a verifier with $\tilde{A}$ has a protocol for $L_A$. One question at a random point of a large field depends on all $2^n$ words of the length $n$ at once.
+A proof of $\mathrm{coNP} \subseteq \mathrm{IP}$ that relativizes would hold for this $A$ too. So the proofs in @sec:ipsp-sum-check and @sec:ipsp-shamir do not relativize, and no change of wording will make them do so. There is no contradiction to @prop:ipsp-algebrizes. For this $A$ and an extension $\tilde{A}$, a verifier with $\tilde{A}$ has a protocol for $L_A$. The value of $\tilde{A}$ at one point outside $\{0, 1\}^n$ can depend on all $2^n$ words of the length $n$.
 
 ::: check chk:ipsp-consequences
 1. In the proof of @thm:ipsp-pspace-ma, why must Merlin send the circuit before the coins are tossed?

@@ -101,7 +101,7 @@ func SumCheck(p Field, g Poly, c int64, prove Prover, rng *rand.Rand) (ok bool, 
 }
 ```
 
-The result has the answer of the verifier, its points and all claims. The function `Honest` in the same package makes the honest prover, which adds up the $2^{n-i}$ terms of @eq:ipsp-partial. The function `Liar` makes a prover whose messages pass each check and agree with the true polynomial at as many points as possible. In $100$ runs with the claim $5$ and a fixed seed, the liar was found $95$ times. The theorem allows it to win with probability at most $\frac{3 \cdot 2}{101} < 0.06$. In @exr:ipsp-liar you compute the exact chance.
+The result has the answer of the verifier, its points and all claims. The function `Honest` in the same package makes the honest prover, which adds up the $2^{n-i}$ terms of @eq:ipsp-partial. The function `Liar` makes a prover whose messages pass each check and agree with the true polynomial at as many points as possible. In $100$ runs with the claim $5$ and a fixed seed, the liar was found $95$ times. The theorem allows it to win with probability at most $\frac{3 \cdot 2}{101} < 0.06$. In @exr:ipsp-liar you compute the largest chance of a liar.
 
 ## Counting assignments
 

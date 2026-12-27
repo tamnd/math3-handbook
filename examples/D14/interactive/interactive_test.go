@@ -247,3 +247,23 @@ func TestHexagon(t *testing.T) {
 		t.Fatal(a, b)
 	}
 }
+
+// The exercise on the liar: 100000 runs with the claim 5, and the largest chance of any liar.
+func TestLiar(t *testing.T) {
+	g := formula(p101)
+	r := rand.New(rand.NewPCG(10, 7))
+	won := 0
+	for range 100000 {
+		if ok, _, _ := SumCheck(p101, g, 5, Liar(p101, g, r), r); ok {
+			won++
+		}
+	}
+	best := 40301.0 / 1030301
+	if d := 1 - 99.0*100*100/(101*101*101); math.Abs(d-best) > 1e-12 || math.Abs(best-0.03912) > 5e-6 {
+		t.Fatal(d)
+	}
+	t.Log("won", won)
+	if !slices.Equal(g.Deg, []int{2, 1, 1}) || math.Abs(float64(won)/100000-best) > 0.002 {
+		t.Fatal(won)
+	}
+}

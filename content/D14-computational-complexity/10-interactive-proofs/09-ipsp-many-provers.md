@@ -12,7 +12,7 @@ One prover can change its later answers as it likes, as long as they fit the ear
 $\mathrm{MIP} = \mathrm{NEXP}$.
 :::
 
-The proof is in [@babaifortnowlund1991]. It uses the sum-check protocol for a formula of exponential size, and a test that a function is close to a polynomial of small degree in each variable.
+The proof is in [@babaifortnowlund1991]. It uses the technique of @sec:ipsp-sum-check.
 
 ## Proofs for the work of another computer
 
