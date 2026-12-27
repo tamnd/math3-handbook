@@ -13162,3 +13162,57 @@
     vi: [các phép nổ symplectic]
   home: G16/06-reduction/08-redu-cuts
   prerequisites: [symplectic-cut]
+- id: moment-polytope
+  term:
+    en: moment polytope
+    vi: đa diện mômen
+  forms:
+    en: [moment polytopes]
+    vi: [các đa diện mômen]
+  home: G16/07-convexity-toric/04-delz-convexity
+  prerequisites: [moment-map, convex-set]
+- id: atiyah-guillemin-sternberg-theorem
+  term:
+    en: Atiyah-Guillemin-Sternberg convexity theorem
+    vi: định lý lồi Atiyah-Guillemin-Sternberg
+  forms:
+    en: [Atiyah-Guillemin-Sternberg theorem]
+    vi: [định lý Atiyah-Guillemin-Sternberg]
+  home: G16/07-convexity-toric/04-delz-convexity
+  prerequisites: [moment-polytope, hamiltonian-group-action]
+- id: schur-horn-theorem
+  term:
+    en: Schur-Horn theorem
+    vi: định lý Schur-Horn
+  forms:
+    en: [theorem of Schur and Horn]
+    vi: [định lý của Schur và Horn]
+  home: G16/07-convexity-toric/05-delz-schur-horn
+  prerequisites: [atiyah-guillemin-sternberg-theorem, coadjoint-orbit]
+- id: symplectic-toric-manifold
+  term:
+    en: symplectic toric manifold
+    vi: đa tạp symplectic toric
+  forms:
+    en: [symplectic toric manifolds]
+    vi: [các đa tạp symplectic toric]
+  home: G16/07-convexity-toric/06-delz-construction
+  prerequisites: [hamiltonian-group-action, moment-polytope]
+- id: delzant-polytope
+  term:
+    en: Delzant polytope
+    vi: đa diện Delzant
+  forms:
+    en: [Delzant polytopes]
+    vi: [các đa diện Delzant]
+  home: G16/07-convexity-toric/06-delz-construction
+  prerequisites: [symplectic-toric-manifold]
+- id: hirzebruch-trapezoid
+  term:
+    en: Hirzebruch trapezoid
+    vi: hình thang Hirzebruch
+  forms:
+    en: [Hirzebruch trapezoids]
+    vi: [các hình thang Hirzebruch]
+  home: G16/07-convexity-toric/08-delz-reading
+  prerequisites: [delzant-polytope]
