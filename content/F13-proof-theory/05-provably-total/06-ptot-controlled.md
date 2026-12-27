@@ -74,7 +74,7 @@ From now on we do not compute such codes. We say "has a bound below $\varepsilon
 ## The theorem
 
 ::: theorem thm:ptot-controlled (The length of controlled sequences) {lean="none: planned in math3-lean on the codes of Chapter 3"}
-Let $g$ be primitive recursive and $\alpha$ a code below $\varepsilon_0$. There is a code $\beta$ below $\varepsilon_0$, which depends only on $\alpha$ and $g$, such that for each $n$ all controlled descending sequences from $\alpha$ for $g$ and $n$ have a length of at most $F_\beta(n + 1)$.
+Let $g$ be primitive recursive and $\alpha$ a code below $\varepsilon_0$. There is a code $\beta$ below $\varepsilon_0$, which depends only on $\alpha$ and $g$, with the following property. For each $n$ all controlled descending sequences from $\alpha$ for $g$ and $n$ have a length of at most $F_\beta(n + 1)$.
 :::
 
 The idea is to let a walk of Hardy run beside the given sequence. The walk is a machine with a counter that grows. We want the counter to be always larger than the norm of the next member $\alpha_{i + 1}$. Then $H_{\alpha_{i + 1}}$ is below $H_{\alpha_i}$ at the counter, by @lem:ptot-hardy-monotone, and each member costs a part of the value $H_\alpha$. But between two members the budget grows by $g$, so the counter has to grow by $g$ too. For this it needs some free steps. We make room for them: in the place of each term $\omega^\eta$ of a code we put $\omega^{\eta + k}$. Then between two codes there is always a term $\omega^k$ to spend, and $H_{\omega^k} = F_k$ grows faster than $g$ if $k$ is large enough.

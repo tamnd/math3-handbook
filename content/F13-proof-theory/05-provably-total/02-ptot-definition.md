@@ -99,11 +99,13 @@ The function $d$ is computable: compute $e_n$, run it on $n$, and add 1. It is t
 Suppose that $d$ is provably total in $T$. Then it has a program $e$ with $T \vdash \mathrm{Tot}(\bar{e})$. This program is in the list, say $e = e_n$. On the input $n$ it has the output $d(n)$, and by @eq:ptot-diagonal it has the output $d(n) - 1$. This is a contradiction.
 :::
 
+@fig:ptot-diagonal shows the argument.
+
 ::: figure fig:ptot-diagonal {fig=f13-ptot-diagonal width=0.9}
 A table with one row for each program that $T$ proves to be total, here with programs for $0$, $n + 1$, $2n$, $n^2$ and $2^n$ in the first rows. The function $d$ takes the numbers on the diagonal and adds 1. So it differs from the row number $n$ at the argument $n$.
 :::
 
-@fig:ptot-diagonal shows the argument. For $T = \mathsf{PA}$ the hypothesis holds, because all axioms of $\mathsf{PA}$ are true in $\mathbb{N}$, and so are all theorems. We used less than this: only the theorems of the form $\mathrm{Tot}(\bar{e})$ have to be true. But this much is needed.
+For $T = \mathsf{PA}$ the hypothesis holds, because all axioms of $\mathsf{PA}$ are true in $\mathbb{N}$, and so are all theorems. We used less than this: only the theorems of the form $\mathrm{Tot}(\bar{e})$ have to be true. But this much is needed.
 
 ::: example ex:ptot-unsound (A theory that proves too much)
 Let $T$ be $\mathsf{PA}$ with the axiom $\neg \mathrm{Con}_{\mathsf{PA}}$. By @thm:hilp-second it is consistent, if $\mathsf{PA}$ is. Its new axiom is false. $T$ proves that program B of @ex:ptot-three-programs stops for each input, and this is false too.

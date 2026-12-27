@@ -89,7 +89,7 @@ func fit(v *big.Int, bits int) (*big.Int, error) {
 
 What do the tests cover? For the codes with a norm of at most 5 they compare three ways to compute $F_\alpha(n)$: the function `Fast`, the three equations of the definition, and the walk of Hardy from $\omega^\alpha$. With 5000 equations as the limit there are 73 pairs $(\alpha, n)$ to compare, and all three ways agree on them. For $\alpha \ge 3$ and a norm of at most 6 only four values with $1 \le n \le 2$ have at most $2^{30}$ binary digits: $F_3(1)$, $F_3(2)$, $F_\omega(1)$ and $F_\omega(2)$. The program computes $F_3(2)$ with all its digits and compares it with @eq:ptot-f3-of-2.
 
-This is a very small part of the hierarchy. The test of @thm:ptot-domination has 28 pairs of values that fit into the memory. For $\alpha \ge \omega + 1$ and $n \ge 1$ no test touches a value of $F_\alpha$. The table of $F_\alpha$ is not where a computer helps. It helps with the walks.
+This is a tiny part of the hierarchy. The test of @thm:ptot-domination has 28 pairs of values that fit into the memory. For $\alpha \ge \omega + 1$ and $n \ge 1$ no test touches a value of $F_\alpha$. The table of $F_\alpha$ is not where a computer helps. It helps with the walks.
 
 ## The longest walks
 

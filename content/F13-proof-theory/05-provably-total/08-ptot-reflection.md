@@ -33,7 +33,7 @@ For $\mathsf{PA}$ the principle is true. But it is more than consistency, and th
 
 ::: proof
 
-1. We work in $\mathsf{PRA}$ with the principle. Let $e$ be a program that runs in a loop for ever on each input. $\mathsf{PRA}$ proves that it has no halting run, by induction on the place in the run. Suppose that $\mathsf{PA}$ proves $0 = 1$. Then it proves every sentence, and also that $e$ stops on the input 0. By reflection $e$ stops, and this is false. So $\mathrm{Con}_{\mathsf{PA}}$ holds. Now suppose that $S$ proves $0 = 1$. Then $\mathsf{PA}$ proves $\neg \mathrm{Con}_{\mathsf{PA}}$, which says that the search for a proof of $0 = 1$ in $\mathsf{PA}$ stops. By reflection it stops. So $\mathsf{PA}$ proves $0 = 1$, and we have just excluded this.
+1. We work in $\mathsf{PRA}$ with the principle. Let $e$ be a program that runs in a loop for ever on each input. $\mathsf{PRA}$ proves that it has no halting run, by induction on the place in the run. Suppose that $\mathsf{PA}$ proves $0 = 1$. Then it proves every sentence, and also that $e$ stops on the input 0. By reflection $e$ stops, and this is false. So $\mathrm{Con}_{\mathsf{PA}}$ holds. Now suppose that $S$ proves $0 = 1$. Then $\mathsf{PA}$ proves $\neg \mathrm{Con}_{\mathsf{PA}}$, which says that the search for a proof of $0 = 1$ in $\mathsf{PA}$ stops. By reflection it stops. So $\mathsf{PA}$ proves $0 = 1$, and we have excluded this already.
 2. The axioms of $S$ are true, so $S$ is consistent. Suppose that $\mathsf{PRA}$ with $\mathrm{Con}_{\mathsf{PA}}$ proves $\mathrm{Rfn}_{\mathsf{PA}}$. By part 1 it proves $\mathrm{Con}_S$. Everything that it proves is provable in $S$, so $S$ proves $\mathrm{Con}_S$. This contradicts @thm:hilp-second.
 3. If $\mathsf{PA}$ proved the principle, then it would prove $\mathrm{Con}_{\mathsf{PA}}$ by part 1. This contradicts @thm:hilp-second again.
 :::
@@ -80,13 +80,13 @@ Let $T$ be $\mathsf{PRA}$ with induction for $\Sigma_1$ formulas. $T$ proves tha
 3. the descent principle for the function $f$ of part 3 of @prop:ptot-reflection.
 :::
 
-We do not prove that 2 implies 1 in $T$. The rest is @prop:ptot-reflection. A. Freund wrote out a proof of the missing direction for the theories with induction for $\Sigma_n$ formulas, for all $n \ge 2$ at the same time [@freund2021]. He names earlier proofs for single $n$, by J. Paris with models and by R. Sommer. Since each proof in $\mathsf{PA}$ uses induction for $\Sigma_n$ formulas with some $n$, this gives the result for $\mathsf{PA}$. These papers define the fast-growing functions with small differences, which change the indices and not the theorem. In @exr:ptot-totality-consistency you prove the direction from 2 to 1 yourself, with $\mathsf{PA}$ in the place of $T$.
+We do not prove that 2 implies 1 in $T$. The rest is @prop:ptot-reflection. A. Freund wrote out a proof of the missing direction for the theories with induction for $\Sigma_n$ formulas, for all $n \ge 2$ at the same time [@freund2021]. He names earlier proofs for single $n$, by J. Paris with models and by R. Sommer. Since each proof in $\mathsf{PA}$ uses induction for $\Sigma_n$ formulas with some $n$, this gives the result for $\mathsf{PA}$. These papers define the fast-growing functions with small differences, which change the indices and not the theorem. In @exr:ptot-totality-consistency you prove the direction from 2 to 1 yourself, with $\mathsf{PA}$ in the place of $T$. @fig:ptot-reflection collects the results.
 
 ::: figure fig:ptot-reflection {fig=f13-ptot-reflection width=0.95}
 Four sentences that $\mathsf{PA}$ does not prove. The three boxes on the left are equivalent: the reflection principle, the descent principle for one sequence of codes, and the totality of the function with the index epsilon zero. An arrow leads from them to the box on the right, the consistency of $\mathsf{PA}$. The arrow back is crossed out.
 :::
 
-@fig:ptot-reflection collects the results. The box of consistency has a different kind of content. It is a $\Pi_1$ sentence: it says that something never happens. The three others are $\Pi_2$ sentences, and they say that something always happens at last. New axioms that are true $\Pi_1$ sentences do not give any new provably total function (@exr:ptot-pi-one). For growth one needs a promise that programs stop.
+The box of consistency is different from the others. It holds a $\Pi_1$ sentence: it says that something never happens. The three others are $\Pi_2$ sentences, and they say that something always happens at last. New axioms that are true $\Pi_1$ sentences do not give any new provably total function (@exr:ptot-pi-one). For growth one needs a promise that programs stop.
 
 ::: check chk:ptot-reflection
 

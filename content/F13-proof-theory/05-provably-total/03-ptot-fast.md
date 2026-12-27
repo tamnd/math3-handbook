@@ -2,7 +2,7 @@
 title: The fast-growing hierarchy
 ---
 
-The row $F_0, F_1, F_2, \dots$ of @sec:ptot-opening has two rules: add 1, and repeat. The third rule comes in at the limits. For a limit $\lambda$ we have no function just before $F_\lambda$. But $\lambda$ has a fundamental sequence $\lambda[0] < \lambda[1] < \dots$ (@def:onot-fundamental-sequence), and we let the input $n$ choose the member $\lambda[n]$.
+The row $F_0, F_1, F_2, \dots$ of @sec:ptot-opening has two rules: add 1, and repeat. The third rule comes in at the limits. For a limit $\lambda$ no function stands directly before $F_\lambda$. But $\lambda$ has a fundamental sequence $\lambda[0] < \lambda[1] < \dots$ (@def:onot-fundamental-sequence), and we let the input $n$ choose the member $\lambda[n]$.
 
 ::: definition def:ptot-fast-growing (Fast-growing hierarchy) {lean="none: planned in math3-lean on the codes of Chapter 3, because the function of Mathlib repeats n times"}
 The **fast-growing hierarchy** is the family of functions $F_\alpha \colon \mathbb{N} \to \mathbb{N}$, one for each code $\alpha$ below $\varepsilon_0$, with

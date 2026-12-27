@@ -110,7 +110,7 @@ Let $B = \forall z \, C(z)$ be a true sentence, where $C(z)$ is a formula of $\m
 Let $T$ be $\mathsf{PA}$ with the axiom $\forall n \, \exists i \; \operatorname{cd}(\hat{\omega}^{e_n}, n, i) = 0$, which says that $F_{\varepsilon_0}$ is total. The goal is $T \vdash \mathrm{Rfn}_{\mathsf{PA}}$, and so $T \vdash \mathrm{Con}_{\mathsf{PA}}$. In this exercise each induction must be one of $\mathsf{PA}$. There is no induction on ordinals.
 
 1. Show for limits $\lambda$ and all numbers $p$ and $k \le m$: $\lambda[m] \to_p \lambda[k]$.
-2. Show by induction on $i$: *if the walk of Hardy from $(a, m)$ reaches the code 0 within $i$ steps with the value $y$, if $k \le m$ and $a \to_k b$, then the walk from $(b, k)$ reaches 0 within $i$ steps, and its value is at most $y$.*
+2. Let $k \le m$ and $a \to_k b$, and let the walk of Hardy from $(a, m)$ reach the code 0 within $i$ steps with the value $y$. Show by induction on $i$: *the walk from $(b, k)$ reaches 0 within $i$ steps, and its value is at most $y$.*
 3. Conclude that $T$ proves $D(a)$ for all codes $a$, with one proof. The formula $D$ is the one of @eq:ptot-ends.
 4. Read the proof of @thm:ptot-controlled in $T$, for one fixed $g$ and a sequence of codes that a function sign $f$ describes. Which induction shows that the length is at most $H_{\hat{\alpha}}(q(n))$? You can use that $\mathsf{PA}$ proves @eq:ptot-choice-of-k for one fixed $g$ and a suitable $k$.
 5. Apply this to the false path of part 3 of @prop:ptot-reflection.
