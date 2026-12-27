@@ -55,7 +55,7 @@ ALT = ("Three copies of the map with the capacities of the roads: AB 2, AC 4, AH
        "crosses both curves. Middle: a solid curve around B and a dashed one around A, B, E and H. The road AH is thick, lies "
        "inside of the dashed curve and does not enter the solid one. Right: a solid curve around E and H and a dashed one around "
        "A. The road BC is thick and crosses no curve.")
-POS = {"A": "below left", "B": "right", "C": "below", "D": "right", "E": "above", "F": "below", "G": "above", "H": "above"}
+POS = {"A": "left", "B": "right", "C": "below", "D": "right", "E": "above", "F": "below", "G": "above", "H": "above"}
 
 
 def draw(c, solid, dashed, thick, r0, r1):
@@ -76,7 +76,7 @@ def draw(c, solid, dashed, thick, r0, r1):
 def uncross(a, b, c):
     draw(a, U, W, "AH", 1.3, 1.05)
     a.caption = "7 solid, 18 dashed"
-    draw(b, MEET, JOIN, "AH", 1.0, 1.35)
+    draw(b, MEET, JOIN, "AH", 1.1, 1.35)
     b.caption = "13 solid, 6 dashed"
     draw(c, LEFT, RIGHT, "BC", 1.2, 1.1)
     c.caption = "14 solid, 9 dashed"
