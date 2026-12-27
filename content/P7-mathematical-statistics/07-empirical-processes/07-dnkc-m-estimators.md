@@ -7,7 +7,7 @@ Section 5.7 used the convexity of a criterion. A bound for the empirical process
 ::: theorem thm:dnkc-lipschitz (Limit laws for Lipschitz criteria) {lean="none: it rests on chaining"}
 Let $\Theta \subseteq \mathbb{R}^k$ contain the ball $\lvert \theta - \theta_0 \rvert \le \delta_0$ with $\delta_0 > 0$, and let $m_\theta$ be measurable functions with $P \lvert m_\theta \rvert < \infty$ for $\theta$ in this ball. Suppose the following.
 
-1. There is $L \ge 0$ with $P L^2 < \infty$ and $\lvert m_\theta - m_{\theta'} \rvert \le L \, \lvert \theta - \theta' \rvert$ for all $\theta, \theta'$ in the ball.
+1. There is a measurable $L : S \to [0, \infty)$ with $P L^2 < \infty$ and $\lvert m_\theta - m_{\theta'} \rvert \le L \, \lvert \theta - \theta' \rvert$ for all $\theta, \theta'$ in the ball.
 2. There is $\dot m : S \to \mathbb{R}^k$ with $P \lvert \dot m \rvert^2 < \infty$ and $\lVert m_\theta - m_{\theta_0} - (\theta - \theta_0)^{\mathsf T} \dot m \rVert_{P,2} = o(\lvert \theta - \theta_0 \rvert)$ for $\theta \to \theta_0$.
 3. There is a symmetric positive definite matrix $V$ with $P m_\theta = P m_{\theta_0} - \frac12 (\theta - \theta_0)^{\mathsf T} V (\theta - \theta_0) + o(\lvert \theta - \theta_0 \rvert^2)$.
 4. $\hat\theta_n \to \theta_0$ in probability, and $P_n m_{\hat\theta_n} \ge \sup_\theta P_n m_\theta - o_P(1/n)$ with the supremum over the ball.
@@ -47,11 +47,11 @@ The right side without the error is $\frac12 h_n^{\mathsf T} V h_n - \frac12 (h 
 Condition 2 holds by dominated convergence if $\theta \mapsto m_\theta(x)$ has the derivative $\dot m(x)$ at $\theta_0$ for almost all $x$.
 
 1. *Median.* Let $m_\theta(x) = \lvert x \rvert - \lvert x - \theta \rvert$, and let the distribution function of the data have a derivative $f(\theta_0) > 0$ at the median $\theta_0$. Then $L = 1$, $\dot m = \operatorname{sgn}(x - \theta_0)$ and $V = 2 f(\theta_0)$.
-2. *Huber's criterion* with the cut $k$. Here $L = k$, and $\dot m$ is $x - \theta_0$ clipped at $-k$ and $k$. If the points $\theta_0 \pm k$ have no mass, then $V = P(\lvert X - \theta_0 \rvert < k)$, which must be positive.
+2. *Huber's criterion* with the cut $b$. Let $h(u) = \frac12 u^2$ for $\lvert u \rvert \le b$ and $h(u) = b \lvert u \rvert - \frac12 b^2$ elsewhere. Let $m_\theta(x) = h(x) - h(x - \theta)$, and let $\theta_0$ maximize $P m_\theta$. Then $L = b$, and $\dot m$ is $x - \theta_0$ clipped at $-b$ and $b$. If the points $\theta_0 \pm b$ have no mass, then $V = P(\lvert X - \theta_0 \rvert < b)$, which must be positive.
 3. *Absolute errors.* Let $Y = z^{\mathsf T} \beta_0 + e$ with independent random $z$ and $e$, where $E \lvert z \rvert^2 < \infty$ and $E z z^{\mathsf T}$ is invertible. Let the law of $e$ have the median $0$ and a distribution function with a derivative $f(0) > 0$ at $0$. For $m_\beta = \lvert Y \rvert - \lvert Y - z^{\mathsf T} \beta \rvert$ we get $L = \lvert z \rvert$, $\dot m = z \operatorname{sgn}(e)$ and $V = 2 f(0) \, E z z^{\mathsf T}$. Condition 3 follows by dominated convergence, since $E( \lvert e - s \rvert - \lvert e \rvert ) \le C s^2$ for all $s$.
 :::
 
-These criteria are concave, so Section 5.7 covers them too. The next one is not concave.
+These criteria are concave, so the method of Section 5.7 works for them too. The next one is not concave.
 
 ::: example ex:dnkc-cut-criterion (A distance with a cut)
 Let $m_\theta(x) = - \min(\lvert x - \theta \rvert, c)$. Let the data have a continuous density $f$ that is symmetric about $0$ and falls strictly on $[0, \infty)$. Then $P m_\theta = - \int_0^c P(\lvert X - \theta \rvert > t) \, dt$ has its unique maximum at $0$. Let $\hat\theta_n$ maximize $P_n m_\theta$ over $[-A, A]$. By @ex:dnkc-criteria and @thm:mzes-argmax it is consistent. Conditions 1 to 3 hold with $L = 1$, $\dot m = \operatorname{sgn}(x) \mathbf{1}\{\lvert x \rvert < c\}$ and $V = 2 (f(0) - f(c))$. The variance of the limit law is

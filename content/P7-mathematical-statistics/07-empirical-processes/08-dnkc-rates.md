@@ -30,10 +30,10 @@ Since $\alpha < 2$, the sum over $j > j_0$ goes to $0$ for $j_0 \to \infty$, uni
 :::
 
 ::: figure fig:dnkc-shells {fig=p7-dnkc-shells width=0.85}
-Shells for $d(\theta) = \lvert \theta - \theta_0 \rvert$, with vertical lines at the distances $1/r_n$, $2/r_n$, $4/r_n$ and $8/r_n$. The solid curve is the loss $c \, d^2$ of the mean, and the dashed curve is the noise $\omega_n(d)/\sqrt n$ for $\omega_n(\delta) = \sqrt\delta$. From the first line on the loss is larger.
+Shells for $d(\theta) = \lvert \theta - \theta_0 \rvert$, with vertical lines at the distances $1/r_n$, $2/r_n$, $4/r_n$ and $8/r_n$. The solid curve is the loss $c \, d^2$ of the mean, and the dashed curve is the noise $\omega_n(d)/\sqrt n$ for $\omega_n(\delta) = \sqrt\delta$. Beyond the first line the loss is larger.
 :::
 
-This cut into shells is a **peeling argument**. Balance the loss $\delta^2$ with the noise $\omega_n(\delta)/\sqrt n$ to find the rate. If $\omega_n(\delta) = C \delta^\beta$ with $\beta < 2$, then up to a constant $r_n = n^{1/(4 - 2\beta)}$. For $\beta = 1$ this is $\sqrt n$, and for $\beta = \frac12$ it is $n^{1/3}$. Birgé and Massart get rates from the entropy of models in this way [@birgemassart1993].
+This cut into shells is a **peeling argument**. Balance the loss $\delta^2$ with the noise $\omega_n(\delta)/\sqrt n$ to find the rate. If $\omega_n(\delta) = C \delta^\beta$ with $\beta < 2$, then up to a constant $r_n = n^{1/(4 - 2\beta)}$. For $\beta = 1$ this is $\sqrt n$, and for $\beta = \frac12$ it is $n^{1/3}$. Birgé and Massart get rates from the entropy of models [@birgemassart1993].
 
 ## The best interval
 
@@ -60,7 +60,7 @@ and for $\theta < \theta_0$ it is a difference of the same form. So these functi
 The process on small balls is larger here because $m_\theta$ jumps: it changes by $1$ on a set with a mass of order $\delta$.
 
 ::: theorem thm:dnkc-kim-pollard (The limit law of the best interval, stated) {lean="none: no such weak convergence"}
-In @prop:dnkc-cube-root let $P_n m_{\hat\theta_n} \ge \sup_\theta P_n m_\theta - o_P(n^{-2/3})$, and let $a = p(\theta_0 - 1) + p(\theta_0 + 1) > 0$. Let $W$ be a Brownian motion on $\mathbb{R}$ with $W(0) = 0$, one independent copy for each side. Then
+In @prop:dnkc-cube-root let $P_n m_{\hat\theta_n} \ge \sup_\theta P_n m_\theta - o_P(n^{-2/3})$, and let $a = p(\theta_0 - 1) + p(\theta_0 + 1) > 0$. Let $W(t)$ and $W(-t)$ for $t \ge 0$ be two independent Brownian motions with $W(0) = 0$. Then
 $$ n^{1/3} (\hat\theta_n - \theta_0) \Rightarrow \operatorname*{arg\,max}_{t \in \mathbb{R}} \Big( \sqrt a \, W(t) - \tfrac12 V t^2 \Big) . $$ {#eq:dnkc-chernoff}
 :::
 

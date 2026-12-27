@@ -70,7 +70,7 @@ By @eq:dnkc-donsker-line $\sqrt n \, (F_n - F) \Rightarrow B \circ F$. The funct
 The process on the left is the **quantile process** (@fig:dnkc-quantile-process).
 
 ::: figure fig:dnkc-quantile-process {fig=p7-dnkc-quantile-process width=0.85}
-The quantile process of $200$ simulated values from $N(0, 1)$ on $[0.1, 0.9]$ (steps), and the linear term $-\sqrt n \, (F_n - F)(F^{-1}(u)) / f(F^{-1}(u))$ for the same data (thin curve). The dashed curves are at $\pm 1.96$ times the standard deviation of the limit.
+The quantile process of $200$ simulated values from $N(0, 1)$ on $[0.1, 0.9]$ (thick curve), and the linear term $-\sqrt n \, (F_n - F)(F^{-1}(u)) / f(F^{-1}(u))$ for the same data (thin curve). The dashed curves are at $\pm 1.96$ times the standard deviation of the limit.
 :::
 
 ::: example ex:dnkc-median (The median as a map)
@@ -82,7 +82,7 @@ A trimmed mean is a continuous linear map of the quantile function, so its limit
 ::: example ex:dnkc-roc (The area under a ROC curve)
 Let the scores $X_1, \ldots, X_n$ and $Y_1, \ldots, Y_m$ of two groups be independent, with continuous distribution functions $F$ and $G$. The area under the ROC curve is $\theta = P(X < Y) = \int F \, dG$. Its estimate $\hat\theta = \int F_n \, dG_m$ is the share of the pairs with $X_i \le Y_j$. Since $\int F \, d(G_m - G) = - \int (G_m - G) \, dF$, we have
 $$ \hat\theta - \theta = \int (F_n - F) \, dG - \int (G_m - G) \, dF + R , \quad R = \int (F_n - F) \, d(G_m - G) . $$
-$R$ is the mean of the $nm$ variables $\mathbf{1}\{X_i \le Y_j\} - F(Y_j) + G(X_i) - 1 + \theta$. Each has the mean $0$ given $X_i$ and also given $Y_j$, so they are uncorrelated. Their absolute values are at most $2$, so $E R^2 \le \frac{4}{nm}$. Let $n, m \to \infty$ with $\frac{n}{n+m} \to \lambda$. The other two terms are continuous linear maps of the two independent processes, so by @cor:dnkc-slutsky and @prop:dnkc-mapping
+$R$ is the mean of the $nm$ variables $\mathbf{1}\{X_i \le Y_j\} - F(Y_j) + G(X_i) - 1 + \theta$. Each has the mean $0$ given $X_i$ and also given $Y_j$, so they are uncorrelated. Their absolute values are at most $2$, so $E R^2 \le \frac{4}{nm}$. Let $n, m \to \infty$ with $\frac{n}{n+m} \to \lambda$. The other two terms are continuous linear maps of the two independent processes. Here the space is the closed subspace of the bounded measurable functions, as in the solution of @exr:dnkc-cramer-mises. So by @cor:dnkc-slutsky and @prop:dnkc-mapping
 $$ \sqrt{\tfrac{nm}{n+m}} \, ( \hat\theta - \theta ) \Rightarrow \sqrt{1 - \lambda} \int B(F) \, dG - \sqrt\lambda \int B'(G) \, dF $$
 with independent bridges $B$ and $B'$. Since $\int F_n \, dG$ is the mean of the $1 - G(X_i)$ and $\int G_m \, dF$ that of the $1 - F(Y_j)$, the limit has the variance $(1 - \lambda) \operatorname{Var} G(X) + \lambda \operatorname{Var} F(Y)$, as in Section 6.5.
 :::

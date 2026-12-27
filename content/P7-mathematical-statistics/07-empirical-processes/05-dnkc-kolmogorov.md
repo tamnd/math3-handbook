@@ -44,11 +44,11 @@ the second one if $n \to \infty$ and $m \to \infty$ in any way.
 :::
 
 ::: proof
-*A bound for the terms.* For $1 \le m \le n$
-$$ \frac{\binom{2n}{n+m}}{\binom{2n}{n}} = \prod_{i=1}^m \Big( 1 - \frac{m}{n + i} \Big) \le \exp \Big( - \sum_{i=1}^m \frac{m}{n+i} \Big) \le e^{-m^2/(2n)} , $$ {#eq:dnkc-ratio}
-since $n + i \le 2n$. If $m^2/n \to c$, then the logarithm of the product is $-\frac{m^2}{n} + O(m^3/n^2)$, so the quotient goes to $e^{-c}$.
+*A bound for the terms.* For $1 \le l \le n$
+$$ \frac{\binom{2n}{n+l}}{\binom{2n}{n}} = \prod_{i=1}^l \Big( 1 - \frac{l}{n + i} \Big) \le \exp \Big( - \sum_{i=1}^l \frac{l}{n+i} \Big) \le e^{-l^2/(2n)} , $$ {#eq:dnkc-ratio}
+since $n + i \le 2n$. If $l^2/n \to c$, then the logarithm of the product is $-\frac{l^2}{n} + O(l^3/n^2)$, so the quotient goes to $e^{-c}$.
 
-*Equal samples.* Let $m = n$ and $D = \sup_t \lvert F_n(t) - F_n'(t) \rvert$. For $x > 0$ we have $\sqrt{n/2} \, D \ge x$ exactly if $n D \ge k$ for $k = \lceil x \sqrt{2n} \rceil$. In @eq:dnkc-two-samples the quotient with $m = jk$ goes to $e^{-2 j^2 x^2}$, since $k^2/n \to 2x^2$, and by @eq:dnkc-ratio it is at most $e^{-j^2 x^2}$. So by dominated convergence $P(\sqrt{n/2} \, D \ge x)$ goes to the series in @eq:dnkc-kolmogorov.
+*Equal samples.* Let $m = n$ and $D = \sup_t \lvert F_n(t) - F_n'(t) \rvert$. For $x > 0$ we have $\sqrt{n/2} \, D \ge x$ exactly if $n D \ge k$ for $k = \lceil x \sqrt{2n} \rceil$. In @eq:dnkc-two-samples the quotient with $l = jk$ goes to $e^{-2 j^2 x^2}$, since $k^2/n \to 2x^2$, and by @eq:dnkc-ratio it is at most $e^{-j^2 x^2}$. So by dominated convergence $P(\sqrt{n/2} \, D \ge x)$ goes to the series in @eq:dnkc-kolmogorov.
 
 *The bridge.* Take uniform data. Then
 $$ \sqrt{n/2} \, (F_n - F_n') = \tfrac1{\sqrt2} \sqrt n \, (F_n - F) - \tfrac1{\sqrt2} \sqrt n \, (F_n' - F) . $$
@@ -79,7 +79,7 @@ The distribution function of $\sqrt{n/2} \, D$ for two samples of the size $n = 
 
 ::: example ex:dnkc-mean (The mean)
 The partial sums of the series lie between $0$ and $2 e^{-2x^2}$, since the terms decrease and change their signs. So we may integrate term by term:
-$$ E \sup \lvert B \rvert = \int_0^\infty P(\sup \lvert B \rvert > x) \, dx = 2 \sum_{j=1}^\infty (-1)^{j+1} \frac{\sqrt{\pi/2}}{2j} = \sqrt{\frac\pi2} \, \ln 2 = 0.8687 . $$
+$$ \begin{aligned} E \sup \lvert B \rvert &= \int_0^\infty P(\sup \lvert B \rvert > x) \, dx \\ &= 2 \sum_{j=1}^\infty (-1)^{j+1} \frac{\sqrt{\pi/2}}{2j} = \sqrt{\frac\pi2} \, \ln 2 = 0.8687 . \end{aligned} $$
 :::
 
 On one side one reflection is enough: $P(\sup B > x) = e^{-2x^2}$ (@exr:dnkc-one-side).

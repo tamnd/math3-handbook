@@ -8,7 +8,7 @@ By the strong law $P_n f \to P f$ almost surely for each $f$ with $P \lvert f \r
 
 Let $\mathcal{F}$ be a nonempty class of measurable functions on the sample space $S$. An **envelope of a class** $\mathcal{F}$ is a measurable $F : S \to [0, \infty)$ with $\lvert f \rvert \le F$ for all $f \in \mathcal{F}$. For a function $z$ on $\mathcal{F}$ we write $\lVert z \rVert_{\mathcal{F}} = \sup_{f \in \mathcal{F}} \lvert z(f) \rvert$, so $\lVert P_n - P \rVert_{\mathcal{F}} = \sup_f \lvert P_n f - P f \rvert$.
 
-A supremum of uncountably many variables need not be measurable. As in Section 9.1 of P8 we use the *rule for suprema*. First, there is a countable $\mathcal{F}_0 \subseteq \mathcal{F}$ such that each $f \in \mathcal{F}$ is the limit at every point of a sequence from $\mathcal{F}_0$. Second, there is an envelope $F$ with $P F < \infty$. Then every supremum over $\mathcal{F}$ is one over $\mathcal{F}_0$. The new classes in our proofs follow the rule too:
+A supremum of uncountably many variables need not be measurable. As in Section 9.1 of P8 we use the *rule for suprema*. First, there is a countable $\mathcal{F}_0 \subseteq \mathcal{F}$ such that each $f \in \mathcal{F}$ is the limit at every point of a sequence from $\mathcal{F}_0$. Second, there is an envelope $F$ with $P F < \infty$. Along such a sequence $P_n f$, signed sums and, by dominated convergence, $P f$ converge too. So the suprema of $\lvert P_n f - P f \rvert$ and of signed sums over $\mathcal{F}$ are suprema over $\mathcal{F}_0$. The new classes in our proofs follow the rule too:
 
 - The functions $f \mathbf{1}\{F \le M\}$, the differences $f - g$, and, if $P F^2 < \infty$, the squares $(f - g)^2$ with the envelope $4F^2$: take $f$ and $g$ from $\mathcal{F}_0$.
 - The differences with $P (f - g)^2 < \delta^2$, if $P F^2 < \infty$: let $f_k \to f$ and $g_k \to g$ with $f_k, g_k \in \mathcal{F}_0$. By dominated convergence the strict inequality holds for $f_k - g_k$ too, for all large $k$.
@@ -29,11 +29,11 @@ Let $\mathcal{F}$ follow the rule for suprema. If $N_{[\,]}(\mathcal{F}, L_1(P),
 ::: proof
 Let $[l_1, u_1], \ldots, [l_J, u_J]$ be brackets for $\varepsilon > 0$. For $f \in [l_j, u_j]$ we have
 $$ P_n f - P f \le P_n u_j - P l_j \le (P_n - P) u_j + \varepsilon , \qquad P_n f - P f \ge (P_n - P) l_j - \varepsilon . $$
-So $\lVert P_n - P \rVert_{\mathcal{F}}$ is at most $\varepsilon$ plus the largest of the $2J$ numbers $\lvert (P_n - P) u_j \rvert$ and $\lvert (P_n - P) l_j \rvert$. By the strong law (@thm:slaw-kolmogorov) these go to $0$ almost surely, and so $\limsup_n \lVert P_n - P \rVert_{\mathcal{F}} \le \varepsilon$. Take $\varepsilon = \frac1m$ for all $m \ge 1$.
+So $\lVert P_n - P \rVert_{\mathcal{F}}$ is at most $\varepsilon$ plus the largest of the $2J$ numbers $\lvert (P_n - P) u_j \rvert$ and $\lvert (P_n - P) l_j \rvert$. By the strong law (@prop:slaw-iid-truncation) these go to $0$ almost surely, and so $\limsup_n \lVert P_n - P \rVert_{\mathcal{F}} \le \varepsilon$. Take $\varepsilon = \frac1m$ for all $m \ge 1$.
 :::
 
 ::: example ex:dnkc-half-line-brackets (Brackets for half-lines)
-Let $F$ be the distribution function of any law $P$ on $\mathbb{R}$, and let $\mathcal{F}$ hold the functions $\mathbf{1}_{(-\infty, t]}$. For a whole $m > 1/\varepsilon$ let $q_0 = -\infty$, $q_m = \infty$ and $q_i = F^{-1}(i/m)$ between them (@fig:dnkc-brackets). For $q_{i-1} \le t < q_i$
+Let $F$ be the distribution function of any law $P$ on $\mathbb{R}$, and let $\mathcal{F}$ hold the functions $\mathbf{1}_{(-\infty, t]}$. For a whole $m > 1/\varepsilon$ let $q_0 = -\infty$, $q_m = \infty$ and $q_i = F^{-1}(i/m) = \inf \{ y : F(y) \ge \frac im \}$ between them (@fig:dnkc-brackets). For $q_{i-1} \le t < q_i$
 $$ \mathbf{1}_{(-\infty, q_{i-1}]} \le \mathbf{1}_{(-\infty, t]} \le \mathbf{1}_{(-\infty, q_i)} , \qquad P(X < q_i) - P(X \le q_{i-1}) \le \tfrac im - \tfrac{i-1}m = \tfrac1m . $$
 So $m$ brackets are enough, and the [[glivenko-cantelli-theorem|theorem of Glivenko and Cantelli]] (@thm:desc-glivenko-cantelli) follows for every law.
 :::
@@ -65,7 +65,7 @@ By the strong law the last two terms go to $2 P F \mathbf{1}\{F > M\}$ almost su
 
 *The mean goes to $0$.* Let $\varepsilon_1, \varepsilon_2, \ldots$ be independent random signs that do not depend on the data. By symmetrization (@thm:vcu-symmetrization)
 $$ E \lVert P_n - P \rVert_{\mathcal{F}_M} \le 2 \, E \sup_{f \in \mathcal{F}} \Big\lvert \frac1n \sum_{i=1}^n \varepsilon_i f_M(X_i) \Big\rvert . $$
-Hold the sample fixed. If all $F(X_i)$ with $F(X_i) \le M$ are $0$, or if there are none, then the supremum is $0$. Otherwise let $Q$ be the uniform law on the sample points with $F(X_i) \le M$. Then $0 < \lVert F \rVert_{Q,2} \le M$, and
+Hold the sample fixed. If all $F(X_i)$ with $F(X_i) \le M$ are $0$, or if there are none, then the supremum is $0$. Otherwise let $I$ be the set of the $i \le n$ with $F(X_i) \le M$, and let $Q$ be the law that gives the mass $1/\lvert I \rvert$ to $X_i$ for each $i \in I$ (equal points add their masses). Then $0 < \lVert F \rVert_{Q,2} \le M$, and
 $$ \frac1n \sum_{i=1}^n h_M(X_i)^2 \le Q h^2 \qquad \text{for every } h . $$
 By @eq:dnkc-uniform-covering there are $f_1, \ldots, f_J \in \mathcal{F}$ with $J \le N_\varepsilon$ such that each $f \in \mathcal{F}$ has a distance below $\varepsilon M$ in $L_2(Q)$ from one $f_j$. By the Cauchy-Schwarz inequality the signed means of $f_M$ and of $f_{j,M}$ then differ by at most $\varepsilon M$. For fixed $f_j$ the signed mean has the mean square $\frac1{n^2} \sum_i f_{j,M}(X_i)^2 \le M^2/n$. So the mean of the largest of the $J$ absolute values is at most $(J M^2/n)^{1/2}$, and
 $$ E \lVert P_n - P \rVert_{\mathcal{F}_M} \le 2 M \big( \varepsilon + \sqrt{N_\varepsilon / n} \big) . $$

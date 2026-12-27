@@ -15,7 +15,7 @@ Let $\mathcal{F}$ follow the rule for suprema, with an envelope $F$ such that $P
 
 If $P$ is uniform on $[0, 1]$ and $\mathcal{F}$ holds the half-lines $\mathbf{1}_{(-\infty, t]}$, then the $P$-bridge is the Brownian bridge $B$ on $[0, 1]$ (@exr:dnkc-bridge-covariance).
 
-Let $H(\varepsilon) = \sup_Q \ln N(\mathcal{F}, L_2(Q), \varepsilon \lVert F \rVert_{Q,2})$, where $Q$ goes through the laws with finite support and $\lVert F \rVert_{Q,2} > 0$, and let $J(a) = \int_0^a \sqrt{H(\varepsilon)} \, d\varepsilon$. The class satisfies the **uniform entropy condition** if
+Let $H(\varepsilon) = \sup_Q \ln N(\mathcal{F}, L_2(Q), \varepsilon \lVert F \rVert_{Q,2})$, where $Q$ goes through the laws with finite support and $\lVert F \rVert_{Q,2} > 0$ (if there is no such $Q$, let $H = 0$). Let $J(a) = \int_0^a \sqrt{H(\varepsilon)} \, d\varepsilon$. The class satisfies the **uniform entropy condition** if
 $$ J(1) = \int_0^1 \sqrt{H(\varepsilon)} \, d\varepsilon < \infty . $$ {#eq:dnkc-entropy}
 Since $H$ does not increase, it is then finite for every $\varepsilon > 0$. Two members differ by at most $2F$, so $H(\varepsilon) = 0$ for $\varepsilon > 2$. Hence $J(a) \le J(1) + \sqrt{H(1)} \le 2 J(1)$ for all $a$: the integral to infinity is finite too.
 
@@ -55,7 +55,7 @@ If $P F^2 = 0$, then $G_n = 0$ almost surely. So let $P F^2 > 0$.
 *Step 1.* Let $f_1, \ldots, f_m \in \mathcal{F}$ have distances $\rho(f_i, f_j) \ge 3 \varepsilon \lVert F \rVert_{P,2}$ for $i \ne j$. By the strong law for the finitely many functions $(f_i - f_j)^2$ and $F^2$ there are an $n$ and a sample with $\lVert f_i - f_j \rVert_{P_n, 2} \ge 2 \varepsilon \lVert F \rVert_{P_n, 2} > 0$ for all $i \ne j$. By @prop:rmn-packing $m \le N(\mathcal{F}, L_2(P_n), \varepsilon \lVert F \rVert_{P_n, 2}) \le e^{H(\varepsilon)}$. By the same proposition for $\rho$
 $$ N \big( \mathcal{F}, L_2(P), 3 \varepsilon \lVert F \rVert_{P,2} \big) \le e^{H(\varepsilon)} < \infty . $$ {#eq:dnkc-total}
 
-*Step 2.* For $\delta > 0$ let $\mathcal{A}_\delta$ hold the pairs with $\rho(f, g) < \delta$. Their differences follow the rule for suprema, as Section 7.2 showed. Let $a_n = \theta_n / \lVert F \rVert_{P_n, 2}$. By @lem:dnkc-maximal and the Cauchy-Schwarz inequality
+*Step 2.* For $\delta > 0$ let $\mathcal{A}_\delta$ hold the pairs with $\rho(f, g) < \delta$. Their differences follow the rule for suprema, as Section 7.2 showed. Let $a_n = \theta_n / \lVert F \rVert_{P_n, 2}$, and $a_n = 0$ if $\lVert F \rVert_{P_n, 2} = 0$; then the supremum is $0$. By @lem:dnkc-maximal and the Cauchy-Schwarz inequality
 $$ E \sup_{\mathcal{A}_\delta} \lvert G_n (f - g) \rvert \le 52 \, \lVert F \rVert_{P, 2} \, \big( E J(a_n)^2 \big)^{1/2} . $$
 
 *Step 3.* Let $\mathcal{H}$ be the class of all $(f - g)^2$ with $f, g \in \mathcal{F}$. Its envelope $4 F^2$ has a finite mean. For $f, g, f', g' \in \mathcal{F}$
@@ -79,7 +79,7 @@ For the dimension $d \ge 1$ @prop:dnkc-vc-subgraph gives $H(\varepsilon) \le 7 d
 :::
 
 ::: example ex:dnkc-empirical-df (The empirical distribution function)
-Half-lines have the VC dimension $1$ and the envelope $1$. For uniform data on $[0, 1]$ with the empirical distribution function $U_n$ the corollary gives $\sqrt n \, (U_n(t) - t) \Rightarrow B$ in $\ell^\infty([0, 1])$. The paths of $B$ are continuous, since $\rho(s, t) = \sqrt{\lvert s - t \rvert}$ here. Now let $F$ be any distribution function. The data $X_i = F^{-1}(U_i)$ have the law of $F$, and $X_i \le t$ holds exactly if $U_i \le F(t)$. So $F_n(t) = U_n(F(t))$. The map $z \mapsto z \circ F$ does not increase the norm, and by @prop:dnkc-mapping
+Half-lines have the VC dimension $1$ and the envelope $1$. For uniform data on $[0, 1]$ with the empirical distribution function $U_n$ the corollary gives $\sqrt n \, (U_n(t) - t) \Rightarrow B$ in $\ell^\infty([0, 1])$. The paths of $B$ are continuous, since $\rho(s, t) = \sqrt{\lvert s - t \rvert}$ here. Now let $F$ be any distribution function. The corollary holds for its law $P$ too, so $\sqrt n \, (F_n - F) \Rightarrow G_P$ in $\ell^\infty(\mathbb{R})$. The covariance of $G_P$ is $F(\min(s, t)) - F(s) F(t)$, and this is also the covariance of $B \circ F$. Both have uniformly continuous paths for the distance $\rho(s, t) = \lvert F(s) - F(t) \rvert^{1/2}$, so they have the same law. Hence
 $$ \sqrt n \, (F_n - F) \Rightarrow B \circ F \quad \text{in } \ell^\infty(\mathbb{R}) \text{ for every } F . $$ {#eq:dnkc-donsker-line}
 @fig:dnkc-process shows paths.
 :::

@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:dnkc-glivenko
 1. The largest of finitely many sequences that go to $0$ goes to $0$. For infinitely many brackets this can fail.
-2. The uniform law on the sample points with $F(X_i) \le M$. Under this law $\lVert F \rVert_{Q,2} \le M$, so the radius $\varepsilon \lVert F \rVert_{Q,2}$ is at most $\varepsilon M$. Under $P_n$ one large value of $F$ can make the radius large.
+2. The law that gives equal masses to the $X_i$ with $F(X_i) \le M$, where equal points add their masses. Under this law $\lVert F \rVert_{Q,2} \le M$, so the radius $\varepsilon \lVert F \rVert_{Q,2}$ is at most $\varepsilon M$. Under $P_n$ one large value of $F$ can make the radius large.
 3. Yes. The set $[0, 2\pi]$ is compact, the function is continuous in $\theta$, and its absolute value is at most $1$. @ex:dnkc-criteria applies.
 :::
 
@@ -76,7 +76,7 @@ Both processes are Gaussian with the mean $0$, so all their vectors have the sam
 
 ::: solution exr:dnkc-size-three
 With $\binom63 = 20$, $\binom64 = 15$, $\binom65 = 6$ and $\binom66 = 1$ we get
-$$ P(D \ge \tfrac13) = \tfrac{2}{20} (15 - 6 + 1) = 1 , \quad P(D \ge \tfrac23) = \tfrac{2}{20} \cdot 6 = 0.6 , \quad P(D \ge 1) = \tfrac2{20} = 0.1 . $$
+$$ \begin{aligned} P(D \ge \tfrac13) &= \tfrac{2}{20} (15 - 6 + 1) = 1 , \\ P(D \ge \tfrac23) &= \tfrac{2}{20} \cdot 6 = 0.6 , \\ P(D \ge 1) &= \tfrac2{20} = 0.1 . \end{aligned} $$
 So $D$ is $\frac13$, $\frac23$ and $1$ with the chances $0.4$, $0.5$ and $0.1$. The distance is $1$ for the two orders $XXXYYY$ and $YYYXXX$.
 :::
 
@@ -116,7 +116,7 @@ The envelope is $1$. @cor:dnkc-vc-donsker gives the claim.
 :::
 
 ::: solution exr:dnkc-cramer-mises
-As in @ex:dnkc-empirical-df let $F_n = U_n \circ F$. Since $F$ is continuous, $F(X)$ is uniform for $X$ with the distribution function $F$. So $C_n = \int_0^1 Z_n(t)^2 \, dt$ with $Z_n(t) = \sqrt n \, (U_n(t) - t)$. The bounded measurable functions form a closed subspace $\mathbb{D}$ of $\ell^\infty([0, 1])$ that contains all paths of $Z_n$ and $B$. The convergence $Z_n \Rightarrow B$ holds in $\mathbb{D}$ too, by part 3 of @lem:dnkc-portmanteau. On $\mathbb{D}$ the map $z \mapsto \int_0^1 z(t)^2 \, dt$ is continuous, since
+Since $F$ is continuous, the variables $F(X_i)$ are uniform on $[0, 1]$. Let $U_n$ be their empirical distribution function. Almost surely $F_n = U_n \circ F$. So $C_n = \int_0^1 Z_n(t)^2 \, dt$ with $Z_n(t) = \sqrt n \, (U_n(t) - t)$. The bounded measurable functions form a closed subspace $\mathbb{D}$ of $\ell^\infty([0, 1])$ that contains all paths of $Z_n$ and $B$. The convergence $Z_n \Rightarrow B$ holds in $\mathbb{D}$ too, by part 3 of @lem:dnkc-portmanteau. On $\mathbb{D}$ the map $z \mapsto \int_0^1 z(t)^2 \, dt$ is continuous, since
 $$ \Big\lvert \int_0^1 (y^2 - z^2) \, dt \Big\rvert \le \lVert y - z \rVert \, ( \lVert y \rVert + \lVert z \rVert ) . $$
 @prop:dnkc-mapping gives the limit. For each $t$ the variable $n U_n(t)$ is binomial, so $E Z_n(t)^2 = t (1 - t)$. By Tonelli's theorem $E \, C_n = \int_0^1 t (1 - t) \, dt = \frac12 - \frac13 = \frac16$ for every $n$. The limit has the same mean, since $E B(t)^2 = t (1 - t)$.
 :::
@@ -152,10 +152,10 @@ Here $F(t) = 0$ for $t < 0$ and $F(t) = \frac{1 + t}{2}$ for $0 \le t \le 1$. By
 $$ \begin{aligned} P(S \le x) &= P \big( W(r) \le x (1 + r) \text{ for all } r \ge 1 \big) , \\ P(\sup B > x) &= P \big( W(r) > x (1 + r) \text{ for some } r \ge 0 \big) . \end{aligned} $$
 
 *A line.* For $a, x > 0$ the process $W(a r / x) \sqrt{x/a}$ is a Brownian motion too. So with $r = a r'/x$ and @exr:dnkc-one-side
-$$ P \big( W(r) > a + x r \text{ for some } r \ge 0 \big) = P \big( W(r') > \sqrt{a x} \, (1 + r') \text{ for some } r' \ge 0 \big) = e^{-2 a x} . $$
+$$ \begin{aligned} & P \big( W(r) > a + x r \text{ for some } r \ge 0 \big) \\ & \quad = P \big( W(r') > \sqrt{a x} \, (1 + r') \text{ for some } r' \ge 0 \big) = e^{-2 a x} . \end{aligned} $$
 
 *The law.* Let $w = W(1)$, with the law $N(0, 1)$. After the time $1$ the process $W(1 + r) - w$ is a Brownian motion that does not depend on $w$. It must stay below $x (2 + r) - w = (2x - w) + x r$. For $w < 2x$ the chance is $1 - e^{-2x(2x - w)}$, and for $w \ge 2x$ it is $0$. With the density $\varphi_0$ of $N(0, 1)$
-$$ P(S \le x) = \int_{-\infty}^{2x} \varphi_0(w) \big( 1 - e^{-4x^2 + 2xw} \big) \, dw = \Phi(2x) - e^{-2x^2} \int_{-\infty}^{2x} \varphi_0(w - 2x) \, dw , $$
+$$ \begin{aligned} P(S \le x) &= \int_{-\infty}^{2x} \varphi_0(w) \big( 1 - e^{-4x^2 + 2xw} \big) \, dw \\ &= \Phi(2x) - e^{-2x^2} \int_{-\infty}^{2x} \varphi_0(w - 2x) \, dw , \end{aligned} $$
 since $\varphi_0(w) e^{2xw} = \varphi_0(w - 2x) e^{2x^2}$. The last integral is $\frac12$. So $P(S \le x) = \Phi(2x) - \frac12 e^{-2x^2}$.
 
 For a continuous $F$ the chance above $x = 1.2239$ is $e^{-2x^2} = 0.05$. Here it is $1 - \Phi(2x) + \frac12 e^{-2x^2} = 0.0322$. The table for continuous laws gives a chance that is too large.
@@ -196,7 +196,7 @@ Take $N(0, 1)$ data, as in @ex:dnkc-normality. In $100{,}000$ simulated samples 
 | simulation | $0.1765$ | $0.1920$ | $0.2225$ |
 | published | $0.1764$ | $0.1920$ | $0.2226$ |
 
-With the cut $0.1918$ of the text the test rejects $58.3$ percent of the samples from an exponential law.
+The exercise draws other samples than the example, so its 5 percent point differs from $0.1918$ by less than one standard error. With the cut $0.1918$ of the text the test rejects $58.3$ percent of the samples from an exponential law.
 :::
 
 ::: solution exr:dnkc-lean

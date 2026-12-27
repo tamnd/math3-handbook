@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Kolmogorov gave the limit law of the largest distance in 1933 [@kolmogorov1933b], and Smirnov printed its table in 1948 [@smirnov1948]. Donsker's paper of 1952 has the theorem for the empirical distribution function [@donsker1952]. Dudley treated general classes of sets in 1978 [@dudley1978]. Gill's paper of 1989 is on the delta method with derivatives along converging directions [@gill1989].
+Kolmogorov gave the limit law of the largest distance in 1933 [@kolmogorov1933b], and Smirnov printed a table of it in 1948 [@smirnov1948]. Donsker's paper of 1952 has the theorem for the empirical distribution function [@donsker1952]. Dudley treated general classes of sets in 1978 [@dudley1978]. Gill's paper of 1989 is on the delta method with derivatives along converging directions [@gill1989].
 
 ## Where it goes
 
