@@ -28,7 +28,7 @@ title: Solutions
 
 ::: answer chk:tnag-main-theorem
 1. From $d_i d_j = \binom{i + j}{i} d_{i + j}$ we get $d_1^p = p! \, d_p = 0$. But $d_1 \neq 0$, and $\mathcal{O}(\mathbb{G}_a) = K[x]$ has no nilpotent element except 0.
-2. Only step 4. Without duals a monoidal family need not be invertible, and $B$ is a commutative bialgebra.
+2. Only step 4. Without duals a monoidal family need not be invertible, and $B$ is a commutative bialgebra. Before the proof the duals also give that the values of $\omega$ have finite dimension, and @thm:tnag-coalgebra needs this.
 :::
 
 ::: answer chk:tnag-dictionary

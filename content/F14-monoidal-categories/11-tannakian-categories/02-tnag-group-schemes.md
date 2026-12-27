@@ -22,7 +22,7 @@ $$ gh = [g, h] \circ \Delta , \qquad 1 = \eta_R \circ \varepsilon , \qquad g^{-1
 ::: proof
 *Part 1.* The product $gh$ is the [[convolution-of-linear-maps|convolution]] of $g$ and $h$. It is a homomorphism of algebras because $R$ is commutative. By @prop:hpfm-convolution it is associative with the unit $\eta_R \circ \varepsilon$. Since $H$ is commutative, $S$ is a homomorphism of algebras by @thm:hpfm-antipode, and so is $g \circ S$. By part 2 of @prop:hpfm-convolution, $g^{-1} g = g \circ (S * 1_H) = 1$ and $g g^{-1} = g \circ (1_H * S) = 1$. For a homomorphism $u \colon R \to R'$ that proposition gives $u \circ (gh) = (u \circ g)(u \circ h)$.
 
-*Part 2.* Put $A = \mathcal{O}(G)$. The group $G(A \otimes A)$ has the two elements $i_1(f) = f \otimes 1$ and $i_2(f) = 1 \otimes f$. Let $\Delta$ be their product $i_1 i_2$. For $g, h \in G(R)$ we have $[g, h] \circ i_1 = g$ and $[g, h] \circ i_2 = h$. Since $G$ is a functor to groups, $G([g, h])$ sends the product $i_1 i_2$ to $gh$. So $gh = [g, h] \circ \Delta$. Let $\varepsilon$ be the neutral element of $G(K)$. Then $\eta_R \circ \varepsilon$ is the neutral element of $G(R)$. Let $S$ be the inverse of $1_A$ in the group $G(A)$.
+*Part 2.* Put $A = \mathcal{O}(G)$. The group $G(A \otimes A)$ has the two elements $i_1(f) = f \otimes 1$ and $i_2(f) = 1 \otimes f$. Let $\Delta$ be their product $i_1 i_2$. For $g, h \in G(R)$ we have $[g, h] \circ i_1 = g$ and $[g, h] \circ i_2 = h$. Since $G$ is a functor to groups, $G([g, h])$ sends the product $i_1 i_2$ to $gh$. So $gh = [g, h] \circ \Delta$. Let $\varepsilon$ be the neutral element of $G(K)$. Then $\eta_R \circ \varepsilon$ is the neutral element of $G(R)$. Let $S$ be the inverse of $1_A$ in the group $G(A)$. The homomorphism $G(g) \colon G(A) \to G(R)$ sends $1_A$ to $g$, so it sends $S$ to $g^{-1}$. This is $g^{-1} = g \circ S$.
 
 In $G(A \otimes A \otimes A)$ let $j_1, j_2, j_3$ be the three inclusions of $A$. By the formula for products $(j_1 j_2) j_3 = (\Delta \otimes 1) \circ \Delta$ and $j_1 (j_2 j_3) = (1 \otimes \Delta) \circ \Delta$, so $\Delta$ is coassociative. In $G(A)$ the equation $1_A \cdot 1 = 1_A$ is $(1 \otimes \varepsilon) \circ \Delta = 1_A$, and $1 \cdot 1_A = 1_A$ is the other counit law. The equations $S \cdot 1_A = 1 = 1_A \cdot S$ in $G(A)$ are the two equations @eq:hpfm-antipode. So $A$ is a Hopf algebra. The structure is unique, since @eq:tnag-group-law forces $\Delta = i_1 i_2$, and then $\varepsilon$ and $S$ are determined.
 
@@ -42,7 +42,7 @@ In each case the coproduct comes from the group law.
 
 1. The *additive group* $\mathbb{G}_a$ has $\mathbb{G}_a(R) = R$ with addition. Here $\mathcal{O}(\mathbb{G}_a) = K[x]$ and $\Delta(x) = x \otimes 1 + 1 \otimes x$.
 2. The *multiplicative group* $\mathbb{G}_m$ has $\mathbb{G}_m(R) = R^\times$. Here $\mathcal{O}(\mathbb{G}_m) = K[x, x^{-1}]$ and $\Delta(x) = x \otimes x$.
-3. The *roots of unity* $\mu_n(R) = \{ r \in R : r^n = 1 \}$ have $\mathcal{O}(\mu_n) = K[x]/(x^n - 1)$ with $\Delta(x) = x \otimes x$.
+3. For $n \geq 1$ the *roots of unity* $\mu_n(R) = \{ r \in R : r^n = 1 \}$ have $\mathcal{O}(\mu_n) = K[x]/(x^n - 1)$ with $\Delta(x) = x \otimes x$.
 4. The group $\operatorname{GL}_n(R)$ has $\mathcal{O}(\operatorname{GL}_n) = K[x_{ij}, 1/\det]$ with $\Delta(x_{ij}) = \sum_k x_{ik} \otimes x_{kj}$. For a space $V$ of finite dimension $\operatorname{GL}_V(R)$ is the group of the automorphisms of the $R$-module $V \otimes R$.
 5. Let $K$ have the characteristic $p > 0$. Then $\alpha_p(R) = \{ r \in R : r^p = 0 \}$ is a group under addition, since $(r + s)^p = r^p + s^p$. Here $\mathcal{O}(\alpha_p) = K[x]/(x^p)$ with $\Delta(x) = x \otimes 1 + 1 \otimes x$.
 6. A finite group $\Gamma$ gives the *constant group* with $\mathcal{O} = K^\Gamma$, the algebra of functions on $\Gamma$. A point over $R$ is a choice of idempotents $e_g \in R$ with $e_g e_h = 0$ for $g \neq h$ and $\sum_g e_g = 1$. If $R \neq 0$ has only the idempotents $0$ and $1$, then exactly one $e_g$ is $1$, and the group of points is $\Gamma$.
@@ -68,7 +68,7 @@ So $\mathbb{G}_m = D(\mathbb{Z})$ and $\mu_n = D(\mathbb{Z}/n)$. The group $\mat
 An affine group scheme $G$ is *algebraic* if $\mathcal{O}(G)$ is a finitely generated algebra. It is *finite* if $\mathcal{O}(G)$ has finite dimension. A homomorphism $f \colon N \to G$ is a *closed embedding* if $\mathcal{O}(G) \to \mathcal{O}(N)$ is surjective.
 :::
 
-The groups in @ex:tnag-groups are algebraic, and items 3, 5 and 6 are finite. The group $D(\Gamma)$ is algebraic exactly if $\Gamma$ is finitely generated: finitely many elements of $K[\Gamma]$ lie in $K[\Gamma']$ for a finitely generated subgroup $\Gamma'$.
+The groups in @ex:tnag-groups are algebraic, and items 3, 5 and 6 are finite. The group $D(\Gamma)$ is algebraic exactly if $\Gamma$ is finitely generated: finitely many elements of $K[\Gamma]$ lie in $K[\Gamma']$ for a finitely generated subgroup $\Gamma'$, and generators of $\Gamma$ with their inverses generate the algebra $K[\Gamma]$.
 
 A *Hopf ideal* of a commutative Hopf algebra $A$ is an ideal $J$ with $\Delta(J) \subseteq J \otimes A + A \otimes J$, $\varepsilon(J) = 0$ and $S(J) \subseteq J$.
 

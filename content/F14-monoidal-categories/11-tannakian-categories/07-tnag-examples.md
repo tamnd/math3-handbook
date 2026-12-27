@@ -24,6 +24,8 @@ A representation of the abstract group $\mathbb{Z}$ is a space with one invertib
 Let $K$ be an algebraically closed field and $T$ an invertible linear map of a space $V$ of finite dimension over $K$. There is exactly one pair $(T_s, T_u)$ of linear maps such that $T = T_s T_u = T_u T_s$, $T_s$ is diagonalizable and $T_u - 1$ is nilpotent. On $V_\lambda = \{ v : (T - \lambda)^n v = 0 \text{ for some } n \}$ the map $T_s$ is the scalar $\lambda$.
 :::
 
+A linear map $U$ is *unipotent* if $U - 1$ is nilpotent. So $T_u$ is the *unipotent part* of $T$, and $T_s$ is the *semisimple part*.
+
 ::: proof
 By @thm:minp-jordan-chevalley there is exactly one pair $(D, M)$ with $T = D + M$, $DM = MD$, $D$ diagonalizable and $M$ nilpotent. The space $V$ is the direct sum of the $V_\lambda$. The map $D'$ that is $\lambda$ on each $V_\lambda$ and the map $T - D'$ have these properties, so $D = D'$. Since $T$ is invertible, all $\lambda$ with $V_\lambda \neq 0$ are different from $0$, and $D$ is invertible. Put $T_s = D$ and $T_u = 1 + D^{-1} M$. Then $T_s T_u = D + M = T$, and $D^{-1} M$ is nilpotent since $D^{-1}$ and $M$ commute. Conversely let $(T_s, T_u)$ be as in the lemma. Then $T = T_s + T_s (T_u - 1)$, and the second term is nilpotent and commutes with $T_s$. So $T_s = D$ and $T_u = D^{-1} T$.
 :::

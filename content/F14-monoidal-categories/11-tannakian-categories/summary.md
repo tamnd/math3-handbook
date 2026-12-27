@@ -6,8 +6,8 @@ title: Summary
 - Representations are right comodules (@thm:tnag-comodules). A group is algebraic exactly if it has a faithful representation of finite dimension, and each group is a limit of algebraic ones (@thm:tnag-algebraic).
 - An exact faithful functor to finite-dimensional spaces makes an abelian category the category of comodules over one coalgebra (@thm:tnag-coalgebra).
 - With tensor products, a symmetry and duals the coalgebra is a commutative Hopf algebra, and the category is $\operatorname{Rep}_K(G)$ (@thm:tnag-deligne-milne). The group is recovered from its representations (@thm:tnag-recover).
-- $G$ is finite if one object gives all by subquotients of sums (@prop:tnag-finite), and algebraic if there is a tensor generator (@prop:tnag-algebraic).
-- Graded spaces belong to $D(\Gamma)$ (@prop:tnag-graded). Representations of $\mathbb{Z}$ belong to $\mathbb{G}_a \times D(K^\times)$ (@thm:tnag-integers).
+- $G$ is finite exactly if one object gives all by subquotients of sums (@prop:tnag-finite), and algebraic exactly if there is a tensor generator (@prop:tnag-algebraic).
+- Graded spaces belong to $D(\Gamma)$ (@prop:tnag-graded). Over an algebraically closed field of characteristic 0 the representations of $\mathbb{Z}$ belong to $\mathbb{G}_a \times D(K^\times)$ (@thm:tnag-integers).
 - Some categories have a fibre functor only over a larger field (@prop:tnag-real).
 
 ## Symbols

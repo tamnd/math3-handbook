@@ -65,7 +65,7 @@ By @lem:tnag-two-variables these are equal for all $X$ and $Y$ exactly if $u(ab)
 
 *Step 5: the equivalence.* By @thm:tnag-comodules the $B$-comodules of finite dimension are the objects of $\operatorname{Rep}_K(G)$, and by step 3 the action of $G(R)$ on $\omega(X) \otimes R$ is the given one. So @thm:tnag-coalgebra says that $\omega$ gives an equivalence $\mathcal{C} \to \operatorname{Rep}_K(G)$. By @eq:tnag-product and $\rho_I(1) = 1 \otimes 1$ the maps $\varphi$ and $\varphi_0$ are isomorphisms of representations. So the equivalence is strong monoidal, and it is symmetric because $\omega$ is. By @thm:mnct-equivalence a quasi-inverse is also strong monoidal.
 
-Without the symmetry we still get a bialgebra $B$, and it need not be commutative. Without duals $\operatorname{Hom}(B, R)$ is only a monoid. For example, the spaces that are graded by the degrees $0, 1, 2, \dots$ give $B = K[x]$ with $\Delta(x) = x \otimes x$. Here $\operatorname{Hom}(B, R)$ is the set $R$ with its multiplication, and a line of degree 1 has no dual in the category.
+Without the symmetry we still get a bialgebra $B$, and it need not be commutative. If there are objects without duals, but all values of $\omega$ have finite dimension, then $\operatorname{Hom}(B, R)$ is in general only a monoid. For example, the spaces that are graded by the degrees $0, 1, 2, \dots$ give $B = K[x]$ with $\Delta(x) = x \otimes x$. Here $\operatorname{Hom}(B, R)$ is the set $R$ with its multiplication, and a line of degree 1 has no dual in the category.
 
 ## The other direction
 

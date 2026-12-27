@@ -2,7 +2,7 @@
 title: Without a fibre functor over the field
 ---
 
-The quaternions $\mathbb{H}$ are a division algebra over $\mathbb{R}$ of dimension 4. Suppose that an object $X$ of a category over $\mathbb{R}$ has $\operatorname{End}(X) = \mathbb{H}$. Then $\mathbb{H}$ acts on $\omega(X)$ for each functor $\omega$ to real spaces, so $\dim \omega(X)$ is a multiple of 4. What if the category says that $X$ has dimension 2?
+The quaternions $\mathbb{H}$ are a division algebra over $\mathbb{R}$ of dimension 4. Suppose that an object $X$ of a category over $\mathbb{R}$ has $\operatorname{End}(X) = \mathbb{H}$. Then $\mathbb{H}$ acts on $\omega(X)$ for each $\mathbb{R}$-linear functor $\omega$ to real spaces, so $\dim \omega(X)$ is a multiple of 4. What if the category says that $X$ has dimension 2?
 
 ## A real category
 
@@ -43,13 +43,13 @@ The vector $e_1 \otimes e_2 - e_2 \otimes e_1$ of $X \otimes X$ is fixed by $J$.
 
 ## All fibre functors together
 
-Without a fibre functor over $K$ one takes all fibre functors at once: for each commutative algebra $R \neq 0$ over $K$ the exact symmetric functors to finitely generated projective $R$-modules. Two of them become isomorphic after a faithfully flat extension of $R$. Such a system is an *affine gerbe*, and the Tannakian category is the category of its representations [@deligne1990].
+Without a fibre functor over $K$ one takes all fibre functors at once: for each commutative algebra $R \neq 0$ over $K$ the exact, $K$-linear, strong monoidal and symmetric functors to finitely generated projective $R$-modules. Two of them become isomorphic after a faithfully flat extension of $R$. Such a system is an *affine gerbe*, and the Tannakian category is the category of its representations. See Theorem 1.12 in [@deligne1990] and Section 3 of [@delignemilne1982].
 
 ## When is there a fibre functor?
 
 Let $K$ have characteristic 0, and let $\mathcal{C}$ be as in the first item of @def:tnag-neutral, with no functor given. The symmetry gives an action of $S_n$ on $X^{\otimes n}$. The *exterior power* $\Lambda^n X$ is the image of the antisymmetrizer
 $$ \frac{1}{n!} \sum_{w \in S_n} \operatorname{sgn}(w) \, w \colon X^{\otimes n} \to X^{\otimes n} . $$ {#eq:tnag-antisymmetrizer}
-A fibre functor $\omega$ over a field $L$ gives $\omega(\Lambda^n X) = \Lambda^n \omega(X)$, and this is $0$ for $n > \dim \omega(X)$. So in a Tannakian category some exterior power of each object is $0$. Deligne proved the converse [@deligne1990].
+A fibre functor $\omega$ over a field $L$ gives $\omega(\Lambda^n X) = \Lambda^n \omega(X)$, and this is $0$ for $n > \dim \omega(X)$. So in a Tannakian category some exterior power of each object is $0$. Deligne proved the converse (Theorem 7.1 in [@deligne1990]).
 
 ::: theorem thm:tnag-exterior (Deligne's criterion)
 Let $K$ be a field of characteristic 0. Let $\mathcal{C}$ be a $K$-linear abelian category with a rigid symmetric monoidal structure that satisfies the first item of @def:tnag-neutral. Then $\mathcal{C}$ is Tannakian if and only if for each object $X$ there is an $n \geq 1$ with $\Lambda^n X = 0$.
