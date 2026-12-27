@@ -1157,6 +1157,8 @@ symbols:
         meaning: 'a Hopf algebra or a bialgebra'
       - scope: D14/08-quantum
         meaning: the Hadamard gate
+      - scope: N23/06-steepest-descent
+        meaning: 'the Hessian matrix of the exponent at its minimum'
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -1776,6 +1778,8 @@ symbols:
         meaning: the direction x/|x| of a point x
       - scope: G17/03-growth
         meaning: 'the rate of growth of a group, the limit of b(n)^{1/n}'
+      - scope: N23/06-steepest-descent
+        meaning: 'the unit direction of a path at a saddle point'
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -3809,6 +3813,8 @@ symbols:
         meaning: 'an encoding of Z/qZ by strings in the generic group model'
       - scope: C9/08-digital-signatures
         meaning: 'a signature'
+      - scope: N23/06-steepest-descent
+        meaning: 'the sign of the second derivative of the phase at a stationary point'
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -5656,6 +5662,8 @@ symbols:
         meaning: 'a Cantor set of length 0 in [0, 1] whose intervals of step n have the length 2^{-n}/(n + 1)'
       - scope: F14/04-hopf-algebras
         meaning: 'a coalgebra or a comonoid object'
+      - scope: N23/06-steepest-descent
+        meaning: 'the path of the integral for the Airy function Ai'
   # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
@@ -10788,6 +10796,8 @@ symbols:
         meaning: 'the standard normal density; in Section 10.8 a test function'
       - scope: N23/03-summability
         meaning: 'a cutoff function on [0, \infty) with \varphi(0) = 1, of bounded variation and with the limit 0 at infinity'
+      - scope: N23/06-steepest-descent
+        meaning: 'the real exponent or the phase, in e^{-x\varphi} or e^{ix\varphi}'
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -10886,6 +10896,8 @@ symbols:
         meaning: 'the connected subgroup with the Lie algebra \mathfrak{n}'
       - scope: F9/06-independence-of-ch
         meaning: 'the symmetric submodel \{\tau_G : \tau \in \mathrm{HS}\}'
+      - scope: N23/06-steepest-descent
+        meaning: 'the number of values in the trapezoidal rule'
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -13656,6 +13668,8 @@ symbols:
         meaning: 'a substitution on words over a finite set of letters'
       - scope: N16/08-entropy
         meaning: 'a finite or countable partition'
+      - scope: N23/06-steepest-descent
+        meaning: 'the variable \frac23 x^{3/2} of the Airy functions'
   - latex: '\partial'
     meaning: the point outside S where the minimal chain is after \zeta
     concept: minimal-chain
@@ -16318,6 +16332,8 @@ symbols:
         meaning: 'the second fundamental form of a hypersurface, as A(\sigma, \tau) for tangent vectors and as A_{ij} in the coordinates of the space'
       - scope: F14/04-hopf-algebras
         meaning: 'an algebra; in Section 7 one of two elements with BA = q AB'
+      - scope: N23/06-steepest-descent
+        meaning: 'the coefficient of the first correction of an integral at an interior minimum'
   - latex: 'g_t'
     meaning: 'the matrix diag(e^t, e^{-t})'
     volume: G12
@@ -18524,3 +18540,6 @@ symbols:
   - latex: '\mathfrak{g}_x'
     meaning: 'the Lie algebra of the stabilizer of a point x, the \xi with \xi_M(x) = 0'
     volume: G16
+  - latex: 'D_\pm'
+    meaning: 'the two paths from -\infty to \infty e^{\pm i\pi/3} of the integral for the Airy function Bi'
+    volume: N23

@@ -6120,6 +6120,12 @@ Words that need a choice:
 | cell; cell decomposition | ô, as in dán một ô of G5; phân tích ô |
 | sentence; formula without quantifiers; witness; parameter | câu; công thức không có lượng từ; nhân chứng; tham số |
 | claim (a result that is only a preprint) | tuyên bố |
+| spectrum (of a theory) | phổ. Phổ of an operator or of a ring never occurs near it |
+| closure operator; finite character | toán tử bao đóng; tính hữu hạn |
+| sort; real element; code | loại; phần tử thực, and the text says once that it has no link with số thực; mã |
+| next element (in a discrete order); neighbors | điểm kề sau; hai điểm kề nhau |
+| dyadic rational number; end point | số nhị phân hữu hạn; điểm biên |
+| suborder; directed family; extension of arithmetic | thứ tự con; họ có hướng; mở rộng số học |
 
 Terms that the plan homes, by chapter:
 
