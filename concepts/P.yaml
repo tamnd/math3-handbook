@@ -5767,6 +5767,43 @@
     vi: []
   home: P7/04-optimal-tests/09-umpt-hellinger
   prerequisites: [hellinger-affinity, total-variation-distance]
+# P6 Stochastic Calculus, Chapter 6
+- id: weak-solution-sde
+  term:
+    en: weak solution
+    vi: nghiệm yếu
+  forms:
+    en: [weak solutions]
+    vi: []
+  home: P6/06-martingale-problem/02-wsol-weak
+  prerequisites: [ito-integral, brownian-motion, filtration]
+- id: uniqueness-in-law
+  term:
+    en: uniqueness in law
+    vi: tính duy nhất theo phân phối
+  home: P6/06-martingale-problem/02-wsol-weak
+  prerequisites: [weak-solution-sde, wiener-measure]
+- id: yamada-watanabe-theorem
+  term:
+    en: Yamada-Watanabe theorem
+    vi: định lý Yamada-Watanabe
+  home: P6/06-martingale-problem/03-wsol-yamada-watanabe
+  prerequisites: [weak-solution-sde, uniqueness-in-law, regular-conditional-distribution]
+- id: martingale-problem
+  term:
+    en: martingale problem
+    vi: bài toán martingale
+  forms:
+    en: [martingale problems]
+    vi: []
+  home: P6/06-martingale-problem/04-wsol-martingale-problem
+  prerequisites: [weak-solution-sde, continuous-time-martingale, ito-formula, levy-characterization]
+- id: stroock-varadhan-theorem
+  term:
+    en: Stroock-Varadhan theorem
+    vi: định lý Stroock-Varadhan
+  home: P6/06-martingale-problem/06-wsol-uniqueness
+  prerequisites: [martingale-problem, kolmogorov-backward-equation]
 # P7 Mathematical Statistics, Chapter 5
 - id: z-estimator
   term:

@@ -1,0 +1,12 @@
+key: duanpettiesu2018
+type: article
+authors: [Ran Duan, Seth Pettie, Hsin-Hao Su]
+title: Scaling algorithms for weighted matching in general graphs
+journal: ACM Transactions on Algorithms
+volume: 14
+number: 1
+year: 2018
+pages: 1-35
+doi: 10.1145/3155301
+open: false
+note: A scaling algorithm for perfect matchings of largest or smallest weight in time O(m √n log(nN)), where N bounds the size of the integer weights.

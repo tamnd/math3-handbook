@@ -24,8 +24,8 @@ def add_heights(c):
     c.function(s, 0.21, 4.6, n=300)
     w = 0.09
     for x in (0.5, 1, 3):
-        c.region([(x - w, 0), (x + w, 0), (x + w, x), (x - w, x)], color="muted", k=0.55)
-        c.region([(x - w, x), (x + w, x), (x + w, s(x)), (x - w, s(x))], color="accent", k=0.3)
+        c.region([(x - w, 0), (x + w, 0), (x + w, x), (x - w, x)], color="muted", k=0.15)
+        c.region([(x - w, x), (x + w, x), (x + w, s(x)), (x - w, s(x))], color="accent", k=0.78)
     c.point((1, 2), color="accent")
     c.label((1, 2), "(1, 2)", pos="below right", gap=8, color="accent", size="footnotesize")   # clear of the bar
     c.label((4.4, 4.4 + 1 / 4.4), r"y = x + \tfrac{1}{x}", pos="above left", size="footnotesize")

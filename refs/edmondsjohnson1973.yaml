@@ -1,0 +1,12 @@
+key: edmondsjohnson1973
+type: article
+authors: [Jack Edmonds, Ellis L. Johnson]
+title: Matching, Euler tours and the Chinese postman
+journal: Mathematical Programming
+volume: 5
+number: 1
+year: 1973
+pages: 88-124
+doi: 10.1007/BF01580113
+open: false
+note: Treats matchings, Euler tours and the problem of the postman together.

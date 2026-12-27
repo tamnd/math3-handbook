@@ -85,7 +85,7 @@ def converse(a, b):
 
 
 ALT_ISO_LARGER_SIDE = ("Triangle ABC: A at the top left, B at the bottom left, C at the bottom right. D is on AC, "
-                       "near C; AB and AD carry one tick each. A dashed segment BD. Matching arcs mark angle ABD "
+                       "nearer C; AB and AD carry one tick each. A dashed segment BD. Matching arcs mark angle ABD "
                        "and angle ADB; another arc marks the angle at C.")
 
 

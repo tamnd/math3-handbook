@@ -14,7 +14,7 @@ assert all(abs(s(x) - 5 * math.sin(x + phi)) < 1e-12 for x in (0, 1, 2, 3, 4, 5,
 assert abs(s(top) - 5) < 1e-12 and abs(top - 0.6435) < 1e-4
 
 
-@figure("s19-afm-waves", size=(FULL, 2.5), aspect="auto", alt="Three waves over two periods. The dotted waves y = 3 sin x and y = 4 cos x reach 3 and 4. The solid wave, their sum, reaches 5 at x about 0.64 and -5 half a period later.")
+@figure("s19-afm-waves", size=(FULL, 2.5), aspect="auto", alt="Three waves over one period, from 0 to 2 pi. The dotted waves y = 3 sin x and y = 4 cos x reach 3 and 4. The solid wave, their sum, reaches 5 at x about 0.64 and -5 half a period later.")
 def waves(c):
     c.axes(-0.3, 2 * math.pi + 0.5, -5.6, 5.6, xticks=[math.pi / 2, math.pi, 3 * math.pi / 2, 2 * math.pi],
            xticklabels=["\\tfrac{\\pi}{2}", "\\pi", "\\tfrac{3\\pi}{2}", "2\\pi"], yticks=[-5, -3, 3, 4, 5])

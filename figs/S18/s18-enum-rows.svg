@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.4pt" height="157.97pt" viewBox="0 0 316.4 157.97">
 <!-- figure s18-enum-rows from figs/S18/s18-enum-rows.py, function fig; fig:enum-rows -->
-<metadata id="m3-figure">{"name": "s18-enum-rows", "source": "figs/S18/s18-enum-rows.py", "function": "fig", "labels": ["fig:enum-rows"], "sha256": "675e0fb45e5646465c3adfa3d6378a35c62745c5fb3736611d26809998a53762", "alt": "Twenty points of a lower row that rise from 2 towards 2.66, and twenty points of an upper row that fall from 4 towards 2.83. A dashed horizontal line at e lies between the two rows."}</metadata>
+<metadata id="m3-figure">{"name": "s18-enum-rows", "source": "figs/S18/s18-enum-rows.py", "function": "fig", "labels": ["fig:enum-rows"], "sha256": "eaa10df6b52f4ee5af92c23a51f0e63e13d14e3e8665348dc24e7c36642e94cf", "alt": "Twenty points of a lower row that rise from 2 to about 2.65, and twenty points of an upper row that fall from 4 to about 2.79. A dashed horizontal line at e lies between the two rows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

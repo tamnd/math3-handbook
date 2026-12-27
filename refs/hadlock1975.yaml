@@ -1,0 +1,12 @@
+key: hadlock1975
+type: article
+authors: [Frank Hadlock]
+title: Finding a maximum cut of a planar graph in polynomial time
+journal: SIAM Journal on Computing
+volume: 4
+number: 3
+year: 1975
+pages: 221-225
+doi: 10.1137/0204019
+open: false
+note: Reduces the largest cut of a planar graph to a matching problem with weights.

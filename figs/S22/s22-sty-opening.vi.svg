@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="383.68pt" height="65.05pt" viewBox="0 0 383.68 65.05">
 <!-- figure s22-sty-opening from figs/S22/s22-sty-opening.py, function opening; fig:sty-opening -->
-<metadata id="m3-figure">{"name": "s22-sty-opening", "source": "figs/S22/s22-sty-opening.py", "function": "opening", "labels": ["fig:sty-opening"], "sha256": "b418d991f078b0e65a5900905321fe3ea635c2548f7c27fe81ca80fae3819852", "alt": "Two bars of length 100 percent. The top bar, the poll of the Literary Digest, gives 41 percent to Roosevelt and 54 percent to Landon. The bottom bar, the election, gives 61 percent to Roosevelt and 36.5 percent to Landon. The rest of each bar is other candidates."}</metadata>
+<metadata id="m3-figure">{"name": "s22-sty-opening", "source": "figs/S22/s22-sty-opening.py", "function": "opening", "labels": ["fig:sty-opening"], "sha256": "879380ad90fc52d7fe320737a28a93753bc245361c92994f91fa258375fd204f", "alt": "Two bars of length 100 percent. The top bar, the poll of the Literary Digest, gives 41 percent to Roosevelt and 54 percent to Landon. The bottom bar, the election, gives 60.8 percent to Roosevelt and 36.5 percent to Landon. The rest of each bar is other candidates."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

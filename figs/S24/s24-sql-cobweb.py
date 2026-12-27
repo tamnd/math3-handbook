@@ -25,10 +25,10 @@ for _ in range(3):
 assert abs(H[1] - 11 / 6) < 1e-12 and abs(H[3] - math.sqrt(2)) < 1e-3
 
 ALT = ("Two panels, each with the line y = x and the graph of a function. Panel a: the graph of cos x for x from 0 "
-       "to 1.1, with a path that starts at x = 1, goes down to the graph, across to the line, up to the graph, and so "
-       "on, winding inwards in a square spiral to the crossing near 0.74. Panel b: the graph of (x + 2/x)/2 for x from "
-       "0.8 to 3.2, with a path from x = 3 that steps down like a staircase between the graph and the line to the "
-       "crossing at about 1.41.")
+       "to 1.1, with a path that starts at x = 1 on the x-axis, goes up to the graph, across to the line, up to the "
+       "graph, and so on, winding inwards in a square spiral to the crossing near 0.74. Panel b: the graph of (x + "
+       "2/x)/2 for x from 0.8 to 3.2, with a path from x = 3 that steps down like a staircase between the graph and "
+       "the line to the crossing at about 1.41.")
 
 
 @figure("s24-sql-cobweb", size=(WIDE, 2.4), panels=2, aspect="equal", share=False, alt=ALT)

@@ -13,7 +13,7 @@ assert all(abs(-x) == abs(x) for x in (0.5, 2.0, 3.0))
 ALT = ("Two panels. Left: the graph of y = |x|, two straight half-lines meeting at a corner at the origin, one with "
        "slope -1 on the left and one with slope 1 on the right. Right: the graph of the floor function, a staircase "
        "of horizontal unit steps at heights -3 to 2. Each step has a filled dot at its left end and an open dot at "
-       "its right end; the point (-2.3, -3) is marked on the lowest step but one.")
+       "its right end; the point (-2.3, -3) is marked on the lowest step.")
 
 
 @figure("s24-twf-abs-floor", size=(FULL, 2.4), panels=2, share=False, aspect="auto", alt=ALT)

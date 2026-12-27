@@ -9,7 +9,7 @@ SIDES = [(9, 1), (8, 2), (7, 3), (6, 4), (5, 5)]
 assert all(u + v == 10 for u, v in SIDES)
 
 
-@figure("s15-vieta-rectangles", size=(WIDE, 1.5), alt="Five rectangles in a row, from a long thin one 9 by 1 to the square 5 by 5. Each has its area written inside: 9, 16, 21, 24, 25. The rectangle 7 by 3 is highlighted.")
+@figure("s15-vieta-rectangles", size=(WIDE, 1.5), alt="Five rectangles in a row, from a long thin one 9 by 1 to the square 5 by 5. Each has its area written above it: 9, 16, 21, 24, 25. The rectangle 7 by 3 is highlighted.")
 def rectangles(c):
     x = 0.0
     for u, v in SIDES:

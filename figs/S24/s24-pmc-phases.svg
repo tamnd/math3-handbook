@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.73pt" height="109.04pt" viewBox="0 0 302.73 109.04">
 <!-- figure s24-pmc-phases from figs/S24/s24-pmc-phases.py, function phases; fig:pmc-phases -->
-<metadata id="m3-figure">{"name": "s24-pmc-phases", "source": "figs/S24/s24-pmc-phases.py", "function": "phases", "labels": ["fig:pmc-phases"], "sha256": "023bddfdda94787be70225390539753bd6a3f7ebb4980145a65bd9e1dfd7599f", "alt": "Three panels in dashed squares. Panel a: an arc of an upward parabola from (-1, 1) down to (0, -1) and up to (1, 1). Panel b: a closed curve shaped like a bent loop. Panel c: a figure eight lying on its side."}</metadata>
+<metadata id="m3-figure">{"name": "s24-pmc-phases", "source": "figs/S24/s24-pmc-phases.py", "function": "phases", "labels": ["fig:pmc-phases"], "sha256": "97c553d0f566864b5c1b55bbdfa7098312f7c6b0b9be3ece629a35ff7363b300", "alt": "Three panels in dashed squares. Panel a: an arc of an upward parabola from (-1, 1) down to (0, -1) and up to (1, 1). Panel b: a closed curve like a bent figure eight, which crosses itself once below the middle of the square. Panel c: a figure eight lying on its side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

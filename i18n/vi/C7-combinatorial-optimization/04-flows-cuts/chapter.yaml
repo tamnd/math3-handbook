@@ -1,0 +1,9 @@
+title: "Luồng và lát cắt"
+budget: 38
+concepts: [flow-decomposition, push-relabel-algorithm, minimum-cost-flow, gomory-hu-tree, global-minimum-cut, random-contraction-algorithm]
+figures: [c7-fcut-opening, c7-fcut-threshold, c7-fcut-decomposition, c7-fcut-preflow, c7-fcut-residual, c7-fcut-successive, c7-fcut-uncross, c7-fcut-tree, c7-fcut-contraction]
+sources: [schrijver2003, kortevygen2018, ahuja1993, ford1962, gomoryhu1961, hu1963, edmonds1972, tardos1985, goldberg1988, goldbergtarjan1989, cheriyan1989, gusfield1990, karger1993, kargerstein1996, stoerwagner1997, chen2022, chen2025, vandenbrand2023, mathlib2026]
+source: content/C7-combinatorial-optimization/04-flows-cuts/chapter.yaml
+source_hash: "79aa0c8a"
+translator: agent
+reviewed_by: ""

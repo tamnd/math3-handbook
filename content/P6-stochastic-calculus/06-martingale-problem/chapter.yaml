@@ -1,0 +1,5 @@
+title: "Weak solutions and the martingale problem"
+budget: 30
+concepts: [weak-solution-sde, uniqueness-in-law, yamada-watanabe-theorem, martingale-problem, stroock-varadhan-theorem]
+figures: [p6-wsol-tanaka, p6-wsol-weak-strong, p6-wsol-gluing, p6-wsol-generator, p6-wsol-tightness, p6-wsol-modulus, p6-wsol-marginals, p6-wsol-markov, p6-wsol-reflection]
+sources: [skorokhod1961, skorokhod1965, tanaka1963, stroockvaradhan1969, yamadawatanabe1971, zvonkin1974, engelbertschmidt1985, karatzasshreve1991, revuzyor1999, stroockvaradhan1979, ethierkurtz1986, ikedawatanabe1989, mathlib2026]

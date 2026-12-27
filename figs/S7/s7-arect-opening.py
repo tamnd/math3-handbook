@@ -20,7 +20,7 @@ assert (NX, NY) == (6, 5) and NX * NY == 30
 assert NX * NY * T * T == L * W == 7.5
 
 
-@figure("s7-arect-opening", size=(FULL, 1.75), panels=2, ratios=(1.4, 1), share=False, alt="(a) The floor plan of a room 3 m long and 2.5 m wide, covered by 6 rows of 5 square carpet tiles, with a door in the bottom wall and one tile shaded. (b) Four carpet tiles of 50 cm put together make a square of 1 m by 1 m.")
+@figure("s7-arect-opening", size=(FULL, 1.75), panels=2, ratios=(1.4, 1), share=False, alt="(a) The floor plan of a room 3 m long and 2.5 m wide, covered by 5 rows of 6 square carpet tiles, with a door in the bottom wall and one tile shaded. (b) Four carpet tiles of 50 cm put together make a square of 1 m by 1 m.")
 def arect_opening(a, b):
     kid(a)
     kid(b)
