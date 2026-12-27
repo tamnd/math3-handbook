@@ -46,10 +46,10 @@ $$ (a, s)(b, t) = \bigl( a + b,\; s + t + \tfrac12\omega_0(a, b) \bigr) . $$ {#e
 It is associative, the neutral element is $(0, 0)$, and the inverse of $(a, s)$ is $(-a, -s)$. This Lie group of dimension $2n + 1$ is called the *Heisenberg group*, and we write $\mathcal{H}$ for it. The lift $T_a$ is the left multiplication with $(a, 0)$. The commutator of $(a, s)$ and $(b, t)$ is $(0, \omega_0(a, b))$. So the bracket of the Lie algebra $\mathbb{R}^{2n} \times \mathbb{R}$ is
 $$ [(a, s), (b, t)] = \bigl( 0, \omega_0(a, b) \bigr) . $$ {#eq:momt-heisenberg-bracket}
 
-@fig:momt-translations shows the commutator. The path along $a$, $b$, $-a$ and $-b$ is closed in the plane, but its lift ends at another height, and the difference is the area of the square.
+@fig:momt-translations shows the commutator for $n = 1$. The corners of the path in the group are the partial products of $(a, 0)(b, 0)(-a, 0)(-b, 0)$. In the plane the path along $a$, $b$, $-a$ and $-b$ is closed. In the group it ends at another height, and the difference is the area of the square.
 
 ::: figure fig:momt-translations {fig=g16-momt-translations width=0.95}
-(a) Four translations by $a$, $b$, $-a$ and $-b$ bring a point of the plane back to its start. (b) The lifts of the same translations to the Heisenberg group. The last point lies above the first one, and the height is the area of the square.
+(a) Four translations by $a$, $b$, $-a$ and $-b$ bring a point of the plane back to its start. (b) The same steps in the Heisenberg group, as multiplications with $(a, 0)$, $(b, 0)$, $(-a, 0)$ and $(-b, 0)$ from the right. The last point lies above the first one, and the height is the area of the square.
 :::
 
 ::: example ex:momt-heisenberg-action (An equivariant moment map)
