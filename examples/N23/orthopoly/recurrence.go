@@ -81,10 +81,9 @@ func (r Recurrence) Christoffel(n int, x float64) float64 {
 	return 1 / sum
 }
 
+// region gauss
 // Gauss returns the nodes and the weights of the Gauss rule with n nodes. The
 // nodes are not sorted.
-//
-// region gauss
 func (r Recurrence) Gauss(n int) (x, w []float64, err error) {
 	d := append([]float64(nil), r.B[:n]...)              // the diagonal
 	e := append(append([]float64(nil), r.A[:n-1]...), 0) // beside the diagonal
