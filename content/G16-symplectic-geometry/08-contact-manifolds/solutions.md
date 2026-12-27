@@ -69,7 +69,9 @@ The kernel $\xi$ stays the same. The field $\frac1fR$ has $f\alpha(\frac1fR) = 1
 :::
 
 ::: solution exr:cntc-two-points
-Let the points be $(q_0, p_0, z_0)$ and $(q_1, p_1, z_1)$. There is exactly one polynomial $g$ of degree at most $3$ with $g(q_i) = z_i$ and $g'(q_i) = p_i$ for $i = 0, 1$. The map that takes a polynomial of degree at most $3$ to these four numbers is linear between spaces of dimension $4$. It is injective, since a polynomial of degree at most $3$ with two double zeros is $0$. The curve $(q, g'(q), g(q))$ is Legendrian and joins the points. If $q_0 = q_1$, choose a third point with another $q$ and use two such curves.
+Let the points be $(q_0, p_0, z_0)$ and $(q_1, p_1, z_1)$. There is exactly one polynomial $g$ of degree at most $3$ with $g(q_i) = z_i$ and $g'(q_i) = p_i$ for $i = 0, 1$. The map that takes a polynomial of degree at most $3$ to these four numbers is linear between spaces of dimension $4$. It is injective, since a polynomial of degree at most $3$ with two double zeros is $0$. The curve $(q, g'(q), g(q))$ is Legendrian and joins the points. If $q_0 = q_1$, the front must turn back. For $0 \le t \le 1$ and $s = 1$ or $s = -1$ put
+$$ q = q_0 + st(1 - t) , \qquad p = p_0 + (p_1 - p_0)t + ct(1 - t)(1 - 2t) , $$
+and let $z$ be the integral of $pq'$ from $z_0$ on. Its last value is $z_0 + s\big(\frac{c}{30} - \frac{p_1 - p_0}{6}\big)$, so for one $c$ it is $z_1$. The derivative of $q$ is $0$ only at $t = \frac12$. There $p' = -\frac32(p_1 - p_0) - 15s(z_1 - z_0)$. If the points are different, this is not $0$ for at least one sign $s$. So the curve is Legendrian, and its front has one cusp.
 :::
 
 ::: solution exr:cntc-orientable

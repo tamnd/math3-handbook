@@ -2,7 +2,7 @@
 title: Two kinds of contact structures
 ---
 
-By Darboux's theorem all contact structures look the same near a point. Do they look the same on all of $\mathbb{R}^3$? The bound of Bennequin gives the answer no. We need a second structure to which the bound does not apply.
+By Darboux's theorem all contact structures look the same near a point. Do they look the same on all of $\mathbb{R}^3$? Bennequin's inequality, which is stated without proof, gives the answer no. We need a second structure for which the inequality fails.
 
 In cylindrical coordinates the standard structure can be written as the kernel of $dz + r^2 \, d\theta$, by the coordinate $v$ in the proof of @prop:cntc-legendrian-approximation and a scaling. On the axis the plane is horizontal. Along a ray from the axis it turns about this ray, and at the distance $r$ it has turned by the angle $\arctan r$. So it never reaches a quarter turn. The new structure turns without end. It is the kernel of
 $$ \eta = \cos r \, dz + r\sin r \, d\theta , $$ {#eq:cntc-overtwisted}
@@ -18,7 +18,7 @@ The boundary of an overtwisted disc is a Legendrian knot. Along this knot the pl
 1. The form $\eta$ is a contact form on $\mathbb{R}^3$, and $D = \{z = 0, \, r \le \pi\}$ is an overtwisted disc for $\ker\eta$.
 2. If Bennequin's inequality @eq:cntc-bennequin is granted, there is no overtwisted disc for the standard structure $\ker\alpha_0$.
 
-So there is no contactomorphism between the two structures.
+So, if the inequality is granted, there is no contactomorphism between the two structures.
 :::
 
 ::: proof
@@ -38,7 +38,7 @@ The structure $\ker\eta$. (a) The planes along a ray, seen from far out on the r
 Both kinds exist in great number on closed manifolds. The following facts are stated without proof.
 
 - *Existence.* Martinet proved in 1971 that each closed orientable manifold of dimension $3$ has a contact structure [@martinet1971]. With a method of Lutz one finds a contact structure in each homotopy class of plane fields [@geiges2006].
-- *Overtwisted structures.* In 1989 Eliashberg classified them on closed manifolds of dimension $3$ [@eliashberg1989]. Each homotopy class of plane fields contains exactly one overtwisted structure, up to isotopy. So these structures carry no more information than the topology of plane fields.
+- *Overtwisted structures.* In 1989 Eliashberg classified them on closed manifolds of dimension $3$ [@eliashberg1989]. Take a closed connected manifold with an orientation. Each homotopy class of oriented plane fields contains exactly one overtwisted structure with $\alpha \wedge d\alpha > 0$, up to isotopy. So these structures carry no more information than the topology of plane fields.
 - *Higher dimensions.* Borman, Eliashberg and Murphy defined overtwisted structures in all odd dimensions and proved a theorem of the same kind [@bormaneliashbergmurphy2015]. As a result, a closed manifold of odd dimension has a contact structure as soon as it passes a condition of topology. Its tangent bundle must split into a trivial line bundle and a symplectic vector bundle.
 - *Loose Legendrian submanifolds.* In dimension at least $5$ Murphy found a class of Legendrian submanifolds, called loose, whose isotopy classes are also determined by topology only [@murphy2012].
 

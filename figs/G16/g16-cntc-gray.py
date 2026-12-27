@@ -42,7 +42,7 @@ ALT = ("Two panels. On the left small upright rectangles sit on a vertical line 
        "along each of them.")
 
 
-@figure("g16-cntc-gray", size=(4.6, 3.1), panels=2, view=(-62, 16), target=(0, 0, 0.5), alt=ALT)
+@figure("g16-cntc-gray", size=(4.6, 3.1), panels=2, view=(-67.5, 10), target=(0, 0, 0.5), alt=ALT)
 def draw(a, b):
     zz = np.linspace(-0.12, 1.12, 90)
     for c, t in ((a, 0.0), (b, T)):

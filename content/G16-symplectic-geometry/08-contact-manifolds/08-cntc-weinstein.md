@@ -4,7 +4,7 @@ title: Weinstein's conjecture
 
 All our examples of Reeb flows on closed manifolds had closed orbits. The ellipsoid has at least two. On the torus $T^3$ there are infinitely many. Is there always one?
 
-This is not a property of flows in general. In @ex:hflw-linear-flow a Hamiltonian flow on a closed level of $T^4$ has no closed orbit at all. But on that level the symplectic form is not exact, so the level does not have contact type. Rabinowitz had found periodic orbits on special hypersurfaces of $\mathbb{R}^{2n}$. Weinstein looked for the geometric content of the hypotheses, and in 1979 he formulated the conjecture with the contact condition [@weinstein1979].
+This is not a property of flows in general. In @ex:hflw-linear-flow a Hamiltonian flow on a closed level of $T^4$ has no closed orbit at all. But on that level the symplectic form is not exact, so the level does not have contact type. Rabinowitz had found periodic orbits on special hypersurfaces of $\mathbb{R}^{2n}$. Weinstein looked for the geometric content of the hypotheses, and in 1979 he formulated a conjecture with the contact condition [@weinstein1979]. Today it is stated for all contact forms.
 
 The **Weinstein conjecture** says: *for each contact form on a closed manifold, the Reeb field has a closed orbit.* It speaks of every form, not of one form for each structure. This is a strong claim, since by @ex:cntc-forms-differ the closed orbits change with the form.
 
@@ -16,7 +16,7 @@ The following cases are theorems, which we state without proof.
 - *Overtwisted structures and the sphere.* In 1993 Hofer proved it in dimension $3$ for overtwisted structures and for all contact forms on $S^3$ [@hofer1993]. He used holomorphic curves in the symplectization.
 - *Dimension three.* In 2007 Taubes proved it for all closed manifolds of dimension $3$, with the equations of Seiberg and Witten [@taubes2007].
 
-In higher dimensions there are results for many classes of manifolds. A preprint of Oh, first posted in December 2024, announces a proof of the general case [@oh2024]. Its record, as of December 2026, carries a comment of the author that one possibility in the argument is not yet ruled out. So we call the general case open.
+In higher dimensions there are results for many classes of manifolds. A preprint of Oh, posted in December 2024, announced a proof of the general case [@oh2024]. The author withdrew it in September 2025, because he could not rule out one possibility in the argument. As of December 2026 we know of no proof, so we call the general case open.
 
 ## A test by a program
 
