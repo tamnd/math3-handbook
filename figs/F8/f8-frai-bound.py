@@ -38,7 +38,8 @@ for m, pts in LOGS.items():
 
 ALT = ("A graph with n from 0 to 500 across and a scale of logarithms from 10^-4 to 10^6 up. Four curves, each "
        "marked with its value 1, 2, 3 or 4 of m. The curves for m = 2, 3, 4 rise first, and all four fall. A "
-       "dotted line marks the value 1. The curves cross it near n = 5, 28, 111 and 363, and the curve for m = 4 is still above 10^-4 at n = 500.")
+       "dotted line marks the value 1. The curves cross it near n = 5, 28, 111 and 363, and the curve for m = 4 "
+       "is still above 10^-4 at n = 500.")
 
 
 @figure("f8-frai-bound", size=(FULL * 0.85, 2.6), aspect="auto", alt=ALT)
