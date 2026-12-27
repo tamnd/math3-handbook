@@ -2,7 +2,7 @@
 title: Three categories and their groups
 ---
 
-Here are three categories: the graded spaces, the representations of the abstract group $\mathbb{Z}$, and the representations of a finite group. Each one has a forgetful functor, so each one has a group scheme. Which one is it?
+The graded spaces, the representations of the abstract group $\mathbb{Z}$ and the representations of a finite group have forgetful functors. So each of these categories has a group scheme. Which one is it?
 
 ## Graded spaces
 
@@ -14,11 +14,11 @@ Let $\Gamma$ be an abelian group and $K$ any field. Let $\mathcal{C}$ be the cat
 By item 2 of @ex:rphf-comodules a comodule over $K[\Gamma]$ is a $\Gamma$-graded space, with $\rho(v) = v \otimes \gamma$ for $v \in V_\gamma$. The coaction @eq:rphf-comodule-tensor on $V \otimes W$ sends $v \otimes w$ to $v \otimes w \otimes \alpha \beta$ for $v \in V_\alpha$ and $w \in W_\beta$. So $\mathcal{C} = \operatorname{Rep}_K(D(\Gamma))$ with the same tensor product, flip and forgetful functor, and @thm:tnag-recover gives the group. The action is @eq:tnag-action.
 :::
 
-For $\Gamma = \mathbb{Z}$ the group is $\mathbb{G}_m$, and $t \in R^\times$ acts on $V_n$ by $t^n$. This is the family of @sec:tnag-opening. The flip matters. With the sign rule for odd degrees, in characteristic different from 2, the forgetful functor is not symmetric.
+For $\Gamma = \mathbb{Z}$ the group is $\mathbb{G}_m$, and $t \in R^\times$ acts on $V_n$ by $t^n$, as in @sec:tnag-opening.
 
 ## Representations of the integers
 
-A representation of the abstract group $\mathbb{Z}$ is a space with one invertible map $T$. How do we find a grading and a nilpotent map in $T$?
+A representation of the abstract group $\mathbb{Z}$ is a space with one invertible map $T$.
 
 ::: lemma lem:tnag-jordan (Multiplicative Jordan decomposition)
 Let $K$ be an algebraically closed field and $T$ an invertible linear map of a space $V$ of finite dimension over $K$. There is exactly one pair $(T_s, T_u)$ of linear maps such that $T = T_s T_u = T_u T_s$, $T_s$ is diagonalizable and $T_u - 1$ is nilpotent. On $V_\lambda = \{ v : (T - \lambda)^n v = 0 \text{ for some } n \}$ the map $T_s$ is the scalar $\lambda$.
@@ -31,7 +31,7 @@ By @thm:minp-jordan-chevalley there is exactly one pair $(D, M)$ with $T = D + M
 ::: example ex:tnag-jordan (One matrix)
 Let $T = \begin{pmatrix} 2 & 1 \\ 0 & 2 \end{pmatrix}$. The only eigenvalue is 2, so
 $$ T_s = \begin{pmatrix} 2 & 0 \\ 0 & 2 \end{pmatrix} , \qquad T_u = \begin{pmatrix} 1 & \frac{1}{2} \\ 0 & 1 \end{pmatrix} , \qquad \log T_u = \begin{pmatrix} 0 & \frac{1}{2} \\ 0 & 0 \end{pmatrix} . $$
-In @fig:tnag-jordan the map $T_u$ shears the unit square, and $T_s$ makes it larger.
+See @fig:tnag-jordan.
 :::
 
 ::: figure fig:tnag-jordan {fig=f14-tnag-jordan width=0.95}
@@ -50,7 +50,7 @@ Let $K$ be an algebraically closed field of characteristic 0, and let $G = \math
 
 For the first one write the coaction of $K[x]$ as $\rho(v) = \sum_i M_i(v) \otimes x^i$. For each $v$ the sum is finite, and $V$ has finite dimension, so $M_i = 0$ for large $i$. The laws of a comodule are
 $$ M_0 = 1 , \qquad M_i M_j = \tbinom{i + j}{i} M_{i + j} . $$ {#eq:tnag-additive-comodule}
-In characteristic 0 this says $M_i = M^i / i!$ for $M = M_1$, and $M$ is nilpotent. Conversely each nilpotent $M$ gives a coaction, by the binomial formula. So $r \in R$ acts as $\exp(rM)$. The two actions commute over all $R$ exactly if $M$ respects the grading. To see this take $R = K[x] \otimes K[K^\times]$, the point $x$ of $\mathbb{G}_a$ and the point $\lambda \mapsto \lambda$ of $D(K^\times)$. For $v \in V_\lambda$ and $M_i(v) = \sum_\mu w_\mu$ with $w_\mu \in V_\mu$ we compare $\sum_\mu w_\mu \otimes x^i \otimes \mu$ with $\sum_\mu w_\mu \otimes x^i \otimes \lambda$.
+In characteristic 0 this says $M_i = M^i / i!$ for $M = M_1$, and $M$ is nilpotent. Conversely each nilpotent $M$ gives a coaction. So $r \in R$ acts as $\exp(rM)$. The two actions commute over all $R$ exactly if $M$ respects the grading. To see this take $R = K[x] \otimes K[K^\times]$, the point $x$ of $\mathbb{G}_a$ and the point $\lambda \mapsto \lambda$ of $D(K^\times)$. For $v \in V_\lambda$ and $M_i(v) = \sum_\mu w_\mu$ with $w_\mu \in V_\mu$ we compare $\sum_\mu w_\mu \otimes x^i \otimes \mu$ with $\sum_\mu w_\mu \otimes x^i \otimes \lambda$.
 
 So a representation of $G$ is a graded space $V = \bigoplus_\lambda V_\lambda$ with a nilpotent map $M$ of degree $0$, and the maps of representations are the linear maps that respect the grading and commute with $M$.
 
@@ -63,7 +63,7 @@ is nilpotent, it respects the grading because $T_u$ commutes with $T_s$, and $\e
 *Step 4: morphisms.* Let $h \colon V \to W$ be linear with $hT = T'h$. Then $h$ maps $V_\lambda$ to $W_\lambda$, since $(T' - \lambda)^n h = h (T - \lambda)^n$. So $h T_s = T'_s h$, hence $h T_u = T'_u h$, and $h$ commutes with $M$ and $M'$, which are polynomials in $T_u$ and $T'_u$. Conversely a map that respects the gradings and commutes with $M$ and $M'$ satisfies $hT = T'h$. So the functor is an isomorphism of categories. By @thm:tnag-recover the group of $\mathcal{C}$ is $G$.
 :::
 
-The abstract group $\mathbb{Z}$ has one generator, and $G$ has a large algebra of functions $K[x] \otimes K[K^\times]$. The finite-dimensional representations of $\mathbb{Z}$ see all eigenvalues at once, and each homomorphism $\chi \colon K^\times \to K^\times$ gives a natural family that is $\chi(\lambda)$ on $V_\lambda$. Over a field that is not algebraically closed the group is different (@exr:tnag-integers-real).
+The group $\mathbb{Z}$ has one generator, but $G(K)$ is large: each homomorphism $\chi \colon K^\times \to K^\times$ gives a natural family that is $\chi(\lambda)$ on $V_\lambda$. For the field $\mathbb{R}$ see @exr:tnag-integers-real.
 
 ## Finite groups
 
