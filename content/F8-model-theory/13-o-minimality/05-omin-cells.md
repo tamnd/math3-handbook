@@ -2,7 +2,7 @@
 title: Cells
 ---
 
-The pieces of the circle in Section 13.1 stand over points and intervals of the first axis, and each is a graph or lies between two graphs. In higher dimension we build such pieces one coordinate at a time. Let $M^0$ be a set with one point. For a function $f \colon C \to M$ let $\Gamma(f) = \{(x, f(x)) : x \in C\}$ be its graph.
+The pieces of the circle in Section 13.1 stand over points and intervals of the first axis, and each is a graph or lies between two graphs. We build such pieces one coordinate at a time. Let $M^0$ be a set with one point. For a function $f \colon C \to M$ let $\Gamma(f) = \{(x, f(x)) : x \in C\}$ be its graph.
 
 ::: definition def:omin-cell (Cell)
 The set $M^0$ is the only cell in $M^0$, and its dimension is $0$. Let $C \subseteq M^n$ be a cell of dimension $d$.

@@ -22,7 +22,7 @@ After this chapter you can:
 2. choose a point from each set of a definable family by a definable rule;
 3. prove that a definable function of one variable has only finitely many changes of behavior;
 4. cut the space $M^n$ into cells that fit to given definable sets, and prove that this is always possible;
-5. bound the number of components in a definable family, and pass o-minimality to structures with the same sentences;
+5. bound the number of components in a definable family;
 6. compute the dimension and the Euler characteristic of a definable set, and use them to show that no definable bijection exists;
 7. compute a cell decomposition of the plane for polynomials, by hand and by a program.
 
