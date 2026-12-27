@@ -5664,6 +5664,12 @@ Words that need a choice:
 | bound (noun); lower bound, upper bound; to bound | cận; cận dưới, cận trên; chặn. Bound is never giới hạn, and chặn is only the verb |
 | stated without proof; conjecture; claimed, not refereed; preprint | được phát biểu mà không chứng minh; giả thuyết; được công bố, chưa qua phản biện; bản thảo |
 | milestone (of the volume) | cột mốc |
+| transformed sequence (of a method); null sequence | dãy biến đổi; dãy hội tụ về 0 |
+| matrix with finite rows; absolute row sum | ma trận có hàng hữu hạn; tổng tuyệt đối của hàng |
+| summation by parts; to telescope | phép lấy tổng từng phần; rút gọn liên tiếp |
+| integral form, exponential form (of Borel's method); Euler transform | dạng tích phân, dạng mũ; biến đổi Euler |
+| logarithmic mean; time average; weighted mean | trung bình lôgarit; trung bình theo thời gian; trung bình có trọng số |
+| two methods agree (on a series) | hai phương pháp cho cùng một tổng |
 
 Terms that the plan homes, by chapter:
 
