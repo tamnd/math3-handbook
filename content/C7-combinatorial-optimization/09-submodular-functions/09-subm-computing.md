@@ -7,8 +7,8 @@ How do we give a function with $2^n$ values to a program? We give it a routine t
 ```go file=examples/C7/submodular/function.go region=function
 // Function gives an integer for each set of the elements 0, ..., N-1. The set has the elements e with in[e] = true.
 type Function struct {
-	N     int
-	Value func(in []bool) int
+    N     int
+    Value func(in []bool) int
 }
 ```
 
@@ -17,14 +17,14 @@ The greedy vector of an order needs one question per element, besides the one fo
 ```go file=examples/C7/submodular/base.go region=corner
 // Corner gives each element of the order its extra value: the greedy vector of f.
 func Corner(f Function, order []int) []int {
-	in, x := make([]bool, f.N), make([]int, f.N)
-	before := f.Value(in)
-	for _, e := range order {
-		in[e] = true
-		after := f.Value(in)
-		x[e], before = after-before, after
-	}
-	return x
+    in, x := make([]bool, f.N), make([]int, f.N)
+    before := f.Value(in)
+    for _, e := range order {
+        in[e] = true
+        after := f.Value(in)
+        x[e], before = after-before, after
+    }
+    return x
 }
 ```
 
@@ -38,6 +38,7 @@ So we keep the integer vector $z$ and the integer $T$, and compute without error
 
 ::: algorithm alg:subm-minimum-norm (Smallest set with a certificate) {lean="none: checked by the Go tests"}
 Input: a submodular $f$ with integer values on the subsets of $E$, with $f(\emptyset) = 0$ and $\lvert E \rvert = n \ge 1$, and a limit $N$.
+
 Output: a set $S$ with the smallest value and a point $z/T$ of $B(f)$ that proves it, or "not finished".
 
 1. set $z = 0$, $T = 0$ and $S = \emptyset$, and take any order of $E$
@@ -76,27 +77,27 @@ The bound grows with $F^2$ and not with the number of digits of $F$. So the meth
 // Minimize finds a set with the smallest value of a submodular f with f(empty) = 0. It stops when the certificate is
 // complete, or after the given number of rounds.
 func Minimize(f Function, limit int) (a Answer, proved bool) {
-	order := Falling(make([]int, f.N))
-	a = Answer{Set: make([]bool, f.N), Sum: make([]int, f.N)}
-	for a.Rounds < limit {
-		a.Rounds++
-		a.Weight += a.Rounds
-		in, before := make([]bool, f.N), 0
-		for _, e := range order {
-			in[e] = true
-			after := f.Value(in)
-			if after < a.Value {
-				a.Value, a.Set = after, slices.Clone(in)
-			}
-			a.Sum[e] += a.Rounds * (after - before)
-			before = after
-		}
-		if a.Value*a.Weight-Negative(a.Sum) < a.Weight {
-			return a, true
-		}
-		slices.SortStableFunc(order, func(d, e int) int { return a.Sum[d] - a.Sum[e] })
-	}
-	return a, false
+    order := Falling(make([]int, f.N))
+    a = Answer{Set: make([]bool, f.N), Sum: make([]int, f.N)}
+    for a.Rounds < limit {
+        a.Rounds++
+        a.Weight += a.Rounds
+        in, before := make([]bool, f.N), 0
+        for _, e := range order {
+            in[e] = true
+            after := f.Value(in)
+            if after < a.Value {
+                a.Value, a.Set = after, slices.Clone(in)
+            }
+            a.Sum[e] += a.Rounds * (after - before)
+            before = after
+        }
+        if a.Value*a.Weight-Negative(a.Sum) < a.Weight {
+            return a, true
+        }
+        slices.SortStableFunc(order, func(d, e int) int { return a.Sum[d] - a.Sum[e] })
+    }
+    return a, false
 }
 ```
 
@@ -116,23 +117,23 @@ Which places serve the most blocks? The greedy choice is short.
 ```go file=examples/C7/submodular/maximize.go region=choose
 // Choose takes k times an element with the largest extra value. It returns the elements and the value after each step.
 func Choose(f Function, k int) (chosen, values []int) {
-	in, value := make([]bool, f.N), 0
-	for range min(k, f.N) {
-		best, top := -1, 0
-		for e := range f.N {
-			if in[e] {
-				continue
-			}
-			in[e] = true
-			if v := f.Value(in); best < 0 || v > top {
-				best, top = e, v
-			}
-			in[e] = false
-		}
-		in[best], value = true, top
-		chosen, values = append(chosen, best), append(values, value)
-	}
-	return chosen, values
+    in, value := make([]bool, f.N), 0
+    for range min(k, f.N) {
+        best, top := -1, 0
+        for e := range f.N {
+            if in[e] {
+                continue
+            }
+            in[e] = true
+            if v := f.Value(in); best < 0 || v > top {
+                best, top = e, v
+            }
+            in[e] = false
+        }
+        in[best], value = true, top
+        chosen, values = append(chosen, best), append(values, value)
+    }
+    return chosen, values
 }
 ```
 
