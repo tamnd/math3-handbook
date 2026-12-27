@@ -55,7 +55,7 @@ The *left translations* $\lambda_a$ form the permutation group $\lambda(G)$, and
 The group $S_3$ as a Cayley graph for $a = (1\ 2\ 3)$, solid arrows from $x$ to $xa$, and $b = (1\ 2)$, dashed lines from $x$ to $xb$. Left: the thick arrows show the left translation $x \mapsto bx$. It carries the whole graph to itself and exchanges the two triangles. Right: the thick arrows show the right translation $x \mapsto xb$. It moves each point along its dashed line, and it turns the solid arrows of a triangle round.
 :::
 
-A left translation $\lambda_g$ respects the arrows of the Cayley graph (@def:cos-cayley-graph), because it sends the arrow from $x$ to $xs$ to the arrow from $gx$ to $gxs$. The arrows are right translations drawn on paper. The next theorem finds all of them for any transitive group.
+A left translation $\lambda_g$ respects the arrows of the Cayley graph (@def:cos-cayley-graph), because it sends the arrow from $x$ to $xs$ to the arrow from $gx$ to $gxs$. The arrows are right translations drawn on paper. The next theorem finds all permutations that commute with a given transitive group.
 
 ## The permutations that commute with a transitive group
 

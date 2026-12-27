@@ -27,7 +27,7 @@ For 2, $G$ acts transitively on the $n(n - 1) \cdots (n - k + 1)$ sequences of $
 
 The group $S_n$ is sharply $n$-transitive on $n$ points. It is also sharply $(n - 1)$-transitive, because the image of the last point is no choice. The group $A_n$ with $n \ge 3$ is sharply $(n - 2)$-transitive. Among the two permutations of $n$ points that send $n - 2$ given points to given images, one is even and the other one is odd. By Section 1.1 the group of the two shuffles $r$ and $s$ is sharply 5-transitive on 12 points.
 
-These are strong demands, and examples are rare. Jordan proved in the 1870s that for $k \ge 4$ a sharply $k$-transitive group is $S_k$, $S_{k+1}$ or $A_{k+2}$, or $k = 4$ and $n = 11$, or $k = 5$ and $n = 12$ [@dixon1996, Chapter 7]. The classification of the finite simple groups gives more: a 6-transitive group on $n$ points contains $A_n$. No proof without the classification is known. We do not use these results. @exr:prim-sharply-four treats the first step of Jordan's theorem.
+These are strong demands, and examples are rare. Jordan proved in the 1870s that for $k \ge 4$ a sharply $k$-transitive group is $S_k$, $S_{k+1}$ or $A_{k+2}$, or $k = 4$ and $n = 11$, or $k = 5$ and $n = 12$ [@dixon1996, Chapter 7]. The classification of the finite simple groups gives more: a 6-transitive group on $n$ points contains $A_n$ [@dixon1996, Chapter 7]. No proof without the classification is known. Both results are only stated here, and we do not use them. @exr:prim-sharply-four treats the first step of Jordan's theorem.
 
 ## Fractional linear maps
 
@@ -54,7 +54,7 @@ For small $q$ we find groups that we know. For $q = 2$ and $q = 3$ the orders ar
 ::: example ex:prim-pgl-five (Six points and 120 elements)
 The group $\mathrm{PGL}_2(5)$ acts on $0, 1, 2, 3, 4, \infty$ and has $6 \cdot 5 \cdot 4 = 120$ elements. We look for the one with $0 \mapsto 1$, $1 \mapsto 3$ and $\infty \mapsto 0$. As $\infty$ goes to $0$, the map is $x \mapsto b/(cx + d)$, and we can take $b = 1$. From $0 \mapsto 1$ we get $d = 1$, and from $1 \mapsto 3$ we get $c + 1 = 1/3 = 2$. So it is $x \mapsto 1/(x + 1)$. The other images are now forced: $2 \mapsto 2$, $3 \mapsto 4$ and $4 \mapsto \infty$, see @fig:prim-projective-line.
 
-The map $x \mapsto x + 1$ is a 5-cycle that fixes $\infty$. The map $x \mapsto 2x$ is a 4-cycle that fixes $0$ and $\infty$. No element other than 1 fixes three points. In particular the group contains no transposition and no 3-cycle. So it has index 6 in $S_6$ and is not one of the six point stabilizers, because it is transitive. @exr:prim-s5-in-s6 shows that it is isomorphic to $S_5$.
+The map $x \mapsto x + 1$ is a 5-cycle that fixes $\infty$. The map $x \mapsto 2x$ is a 4-cycle that fixes $0$ and $\infty$. No element other than 1 fixes three points. In particular the group contains no transposition and no 3-cycle. By its order it has index 6 in $S_6$. It is not one of the six point stabilizers, because it is transitive. @exr:prim-s5-in-s6 shows that it is isomorphic to $S_5$.
 :::
 
 ::: figure fig:prim-projective-line {fig=a15-prim-projective-line width=0.85}
@@ -80,7 +80,7 @@ Let $G$ be a $k$-transitive permutation group on $X$ with $k \ge 2$, and let $N$
 ::: proof
 Fix a point $x$ and name the point $ux$ by $u \in N$. As in the proof of @thm:prim-affine, an element $g \in G_x$ sends $ux$ to $(gug^{-1})x$. So in the new names $G_x$ acts on $N$ by automorphisms. By @lem:prim-one-point-more it is $(k - 1)$-transitive on the set $N \setminus \{1\}$. An automorphism respects equations, and this gives the restrictions.
 
-For 1, any two elements of $N \setminus \{1\}$ are related by an automorphism, so they have the same order. This order is a prime $p$, since a power of an element of composite order has a smaller order. So $N$ is a $p$-group, and $Z(N) \ne 1$ by @prop:act-p-group-center. The center is characteristic, so it contains all elements of $N \setminus \{1\}$ together with one of them. Hence $N$ is abelian.
+For 1, any two elements of $N \setminus \{1\}$ are related by an automorphism, so they have the same order. This order is a prime $p$, since an element of composite order has a power of smaller order that is not 1. So $N$ is a $p$-group, and $Z(N) \ne 1$ by @prop:act-p-group-center. The center is characteristic, so it contains all elements of $N \setminus \{1\}$ together with one of them. Hence $N$ is abelian.
 
 For 2, let $u \ne 1$ and $p \ne 2$. Then $u^{-1} \ne u$. An element of $G_x$ that fixes $u$ also fixes $u^{-1}$. But the stabilizer of $u$ in $G_x$ is transitive on $N \setminus \{1, u\}$. So this set is $\{u^{-1}\}$, and $|N| = 3$.
 

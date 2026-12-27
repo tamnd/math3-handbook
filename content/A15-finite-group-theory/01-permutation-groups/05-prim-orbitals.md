@@ -55,7 +55,7 @@ For $S_5$ on ten pairs both graphs of @fig:prim-orbitals are connected. So the a
 In a directed graph it can happen that you can go from $x$ to $y$ along the arrows and not back. In an orbital graph of a finite group this is impossible.
 
 ::: proposition prop:prim-strongly-connected (Connected implies strongly connected) {lean="none: not in Mathlib"}
-Let $G$ be finite and transitive on $X$. If an orbital graph of $G$ is connected, then for any two points $x$ and $y$ there is a path from $x$ to $y$ that follows the directions of the arcs.
+Let $G$ be finite and transitive on $X$. If an orbital graph of $G$ is connected, then any point $x$ has a path to any point $y$ that follows the directions of the arcs.
 :::
 
 ::: proof

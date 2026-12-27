@@ -52,7 +52,7 @@ Left: the subgroups of $D_6$ that contain the stabilizer $\langle \sigma \rangle
 Let $G$ act transitively on a set $X$ with $|X| \ge 2$. The action is *primitive* if it has only the trivial blocks, and *imprimitive* otherwise. A **primitive permutation group** is a subgroup of $\operatorname{Sym}(X)$ whose action on $X$ is primitive.
 :::
 
-The word primitive is used only for transitive actions. A group that acts on two points and fixes both has no block that we could forbid, and we do not call it primitive.
+The word primitive is used only for transitive actions. A group that fixes both of two points respects only the trivial divisions, and still we do not call it primitive.
 
 ::: corollary cor:prim-maximal (Maximal stabilizers) {lean="none: Mathlib has this for its primitive actions, and the tie is not made yet"}
 Let $G$ act transitively on $X$ with $|X| \ge 2$. The action is primitive if and only if $G_x$ is a maximal subgroup of $G$.
@@ -65,7 +65,7 @@ By @thm:prim-blocks the blocks that contain $x$ correspond to the subgroups betw
 So to classify primitive actions is to classify maximal subgroups. This is the reason why primitive groups matter for the structure of any finite group.
 
 ::: proposition prop:prim-two-transitive (Two sources of primitive groups) {lean="none: Mathlib has the first part, and the tie is not made yet"}
-1. A 2-transitive action on at least two points is primitive.
+1. A 2-transitive action (@def:indr-doubly-transitive) is primitive.
 2. A transitive action on a prime number of points is primitive.
 :::
 
@@ -95,7 +95,7 @@ This theorem is the main tool of the chapter. It says that a primitive group has
 It can happen that every normal subgroup other than 1 is transitive and the group is still imprimitive. Let $A_5$ act on the cosets of a subgroup $H$ of order 5. The degree is 12, and the action is faithful since $A_5$ is simple. The only normal subgroup other than 1 is $A_5$ itself, which is transitive. But $H$ lies in a dihedral subgroup of order 10, so $H$ is not maximal and there are blocks with two points. You can see this action on the twelve corners of an icosahedron, and the blocks are the six pairs of opposite corners.
 :::
 
-The smallest case of the theorem is a regular group.
+The smallest transitive groups are the regular ones.
 
 ::: corollary cor:prim-regular-primitive (Regular and primitive) {lean="none: a short consequence that no later library uses"}
 A regular action of $G \ne 1$ is primitive if and only if $|G|$ is a prime.

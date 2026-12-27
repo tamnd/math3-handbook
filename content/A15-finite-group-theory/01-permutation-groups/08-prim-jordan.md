@@ -46,7 +46,7 @@ Let $c \in G$ be a cycle of length $p$ with $p = 2$ or $p = 3$, let $Z$ be the s
 If $p = 2$, then $G$ is $(n - 1)$-transitive, and @lem:prim-one-point-more gives $|G| \ge n(n - 1) \cdots 2 = n!$. If $p = 3$, then $G$ is $(n - 2)$-transitive and $|G| \ge n!/2$. So $G$ has index 1 or 2 in $S_n$, and it is normal. In the group $S_n/G$ of order at most 2 every 3-cycle $a = (a^{2})^{2}$ becomes a square and hence 1. So $G$ contains all 3-cycles, and these generate $A_n$ by @prop:alt-three-cycles-generate.
 :::
 
-The theorem explains why large primitive groups other than $A_n$ and $S_n$ move many points with each element. In the shuffle group of order 95040 every element other than 1 moves at least 8 of the 12 places. In $\mathrm{PGL}_2(5)$ every element other than 1 moves at least 4 of the 6 points.
+By the theorem, in a primitive group that does not contain $A_n$ every element other than 1 moves at least 4 points. Often it moves more. In the shuffle group of order 95040 every element other than 1 moves at least 8 of the 12 places. In $\mathrm{PGL}_2(5)$ every element other than 1 moves at least 4 of the 6 points.
 
 ## Cycles of prime length
 

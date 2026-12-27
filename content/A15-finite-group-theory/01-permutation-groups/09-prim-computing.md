@@ -2,7 +2,7 @@
 title: Recognizing the giants
 ---
 
-Give a computer two permutations of 1000 points. Do they generate $A_{1000}$ or $S_{1000}$? A stabilizer chain answers the question, but its orbits have up to 1000 points on each of about 1000 levels. There is a much faster way. The theorem of Jordan says that one element of the right shape proves the answer. And in $A_n$ and $S_n$ such elements are not rare.
+Give a computer two permutations of 1000 points. Do they generate $A_{1000}$ or $S_{1000}$? The groups $A_n$ and $S_n$ are called the *giants*. A stabilizer chain answers the question, but its orbits have up to 1000 points on each of about 1000 levels. There is a much faster way. The theorem of Jordan says that one element of the right shape proves the answer. And in $A_n$ and $S_n$ such elements are not rare.
 
 ## Long prime cycles
 
@@ -27,7 +27,7 @@ A permutation cannot have two cycles of length $p$, because $2p > n$. So choose 
 $$
 \binom{n}{p} (p - 1)! \, (n - p)! = \frac{n!}{p} .
 $$
-There are at least two other points. Fix two of them, $u$ and $v$ for each choice of the $p$ points. Multiplication by $(u\ v)$ changes the permutation of the $n - p$ other points and exchanges the even and the odd permutations of our set. So half of them are even, and this is the share $1/p$ of $A_n$.
+There are at least two other points. For each choice of the $p$ points, fix two of the others, $u$ and $v$. Multiplication by $(u\ v)$ changes the permutation of the $n - p$ other points and exchanges the even and the odd permutations of our set. So half of them are even, and this is the share $1/p$ of $A_n$.
 :::
 
 For two different primes above $n/2$ the events exclude each other. So the share $\beta(n)$ of the elements with a cycle of a prime length $p$ with $n/2 < p \le n - 3$ is the sum of $1/p$ over these primes. Such primes exist for every $n \ge 8$. This follows from the postulate of Bertrand, which Chebyshev proved: for each integer $m > 3$ there is a prime $p$ with $m < p < 2m - 2$. Take $m = \lfloor n/2 \rfloor$. @fig:prim-giant and the table show the size of $\beta(n)$.
@@ -52,12 +52,12 @@ The share $\beta(n)$ of the elements of $S_n$ or $A_n$ that have a cycle of prim
 ::: algorithm alg:prim-giant (A random test for the alternating and the symmetric group) {lean="none: checked by the Go tests"}
 Input: a transitive permutation group $G$ of degree $n \ge 8$, a source of random elements of $G$, and a number $\varepsilon > 0$. Output: "yes, $G \ge A_n$", or "probably not".
 
-1. Compute $\beta(n)$, the sum of $1/p$ over the primes with $n/2 < p \le n - 3$. Let $t$ be the smallest integer with $(1 - \beta(n))^t \le \varepsilon$.
+1. Compute $\beta(n)$, the sum of $1/p$ over the primes with $n/2 < p \le n - 3$. Let $t$ be the smallest integer with $t \ge \log(1/\varepsilon)/\beta(n)$.
 2. Take a random element $g$ of $G$ and find the lengths of its cycles. If one of them is a prime $p$ with $n/2 < p \le n - 3$, stop with the answer "yes".
 3. Repeat step 2 until $t$ elements are tested. Then stop with the answer "probably not".
 :::
 
-The answer "yes" is a proof, by @lem:prim-long-cycle. The answer "probably not" can be wrong. If $G \ge A_n$ and the elements are independent and uniform, then each trial misses with the probability $1 - \beta(n)$. So the wrong answer has at most the probability $\varepsilon$. The errors are on one side only. The cost is small: a trial reads one permutation, and $t$ is about $\log(1/\varepsilon)/\beta(n)$.
+The answer "yes" is a proof, by @lem:prim-long-cycle. The answer "probably not" can be wrong. If $G \ge A_n$ and the elements are independent and uniform, then each trial misses with the probability $1 - \beta(n) \le e^{-\beta(n)}$. So the wrong answer has at most the probability $e^{-t\beta(n)} \le \varepsilon$. The errors are on one side only. The cost is small, since a trial only reads one permutation.
 
 ```go file=examples/A15/permgroup/giant.go region=giant
 for t := Trials(n, eps); t > 0; t-- {
@@ -82,7 +82,7 @@ Every degree $n \ge 3$ has the primitive groups $A_n$ and $S_n$. This table coun
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | groups | 1 | 2 | 2 | 5 | 4 | 7 | 7 | 11 | 9 | 8 | 6 |
 
-The numbers are from the online encyclopedia of integer sequences [@oeisa000019]. All primitive groups of degree less than 4096 are known [@coutts2011]. For most degrees there are only two, by a theorem of Cameron, Neumann and Teague that uses the classification [@cameron1982]. The four groups of degree 6 are $A_6$, $S_6$, $\mathrm{PGL}_2(5)$ and its subgroup of index 2.
+The numbers are from the online encyclopedia of integer sequences [@oeisa000019]. All primitive groups of degree less than 4096 are listed in [@coutts2011], and later work goes further. For most degrees there are only two, by a theorem of Cameron, Neumann and Teague that uses the classification [@cameron1982]. The four groups of degree 6 are $A_6$, $S_6$, $\mathrm{PGL}_2(5)$ and its subgroup of index 2.
 
 One of the oldest bounds for the other groups is this one.
 
@@ -96,7 +96,7 @@ $$ {#eq:prim-maroti}
 
 with two kinds of exceptions [@maroti2002]. The first kind consists of the groups between $(A_m)^r$ and $S_m \wr S_r$ that act on the sequences of $r$ subsets of $\{1, \dots, m\}$ with $k$ elements each. For $r = k = 1$ they are the giants themselves. The second kind has four 4-transitive groups, of the degrees 11, 12, 23 and 24. The one of degree 12 is our shuffle group. The bound for $n = 12$ is $12 \cdot 11 \cdot 10 \cdot 8 = 10560$, and $95040$ is nine times as large.
 
-This answers the question of the opening in a general form. A transitive group of twelve cards either respects a division of the cards, or it contains all even permutations, or it is one of four small groups. The shuffle group is the largest of these four.
+This answers the question of the opening in a general form. A transitive group of twelve cards either respects a division of the cards, or it contains all even permutations, or it is, up to the names of the cards, one of four small groups. The shuffle group is the largest of these four.
 
 ::: check chk:prim-computing
 1. A transitive group of degree 20 contains an element of the cycle type $13 \cdot 4 \cdot 2 \cdot 1$. What do you know about the group? What if the type is $13 \cdot 6 \cdot 1$?

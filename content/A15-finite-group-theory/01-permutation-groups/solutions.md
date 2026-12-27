@@ -54,7 +54,7 @@ title: Solutions
 
 ::: answer chk:prim-computing
 1. We have $10 < 13 \le 17$. So the group contains $A_{20}$ in both cases. The type $13 \cdot 4 \cdot 2 \cdot 1$ is even, so this element does not decide between $A_{20}$ and $S_{20}$. The type $13 \cdot 6 \cdot 1$ is odd, so then the group is $S_{20}$.
-2. The primes $p$ with $4.5 < p \le 6$ are only 5, so $\beta(9) = 0.2$. The number of trials is the smallest $t$ with $0.8^t \le 0.01$, and this is 21.
+2. The primes $p$ with $4.5 < p \le 6$ are only 5, so $\beta(9) = 0.2$. Since $\log(100)/0.2 = 23.03$, the number of trials is 24.
 3. Only that none of the tested elements has a cycle of a prime length $p$ with $15 < p \le 27$. If $G \ge A_{30}$, then this result had at most the probability $\varepsilon$. It is no proof that $G$ is small.
 :::
 
@@ -91,7 +91,7 @@ Since $G$ is not abelian, $G' \ne 1$, and $G'$ is normal. So it is transitive by
 :::
 
 ::: solution exr:prim-wreath-maximal
-Let $B$ be a block of $W$ with at least two points, let $x \in B$, and let $P$ be the part that contains $x$. The stabilizer of $x$ in $W$ is transitive on $P \setminus \{x\}$ and also on $X \setminus P$, because $W$ contains all permutations that keep every part and can exchange any two parts other than $P$. If $B$ has a point outside $P$, then it contains $X \setminus P$ and $x$. This is more than half of $X$, since $|X \setminus P| = m(k - 1) \ge mk/2$. The size of a block divides $|X|$, so $B = X$. If $B$ has no point outside $P$, then it contains a second point of $P$ and hence $B = P$.
+Let $B$ be a block of $W$ with at least two points, let $x \in B$, and let $P$ be the part that contains $x$. The stabilizer of $x$ in $W$ is transitive on $P \setminus \{x\}$ and also on $X \setminus P$. The reason is that $W$ contains all permutations that keep every part and can exchange any two parts other than $P$. If $B$ has a point outside $P$, then it contains $X \setminus P$ and $x$. This is more than half of $X$, since $|X \setminus P| = m(k - 1) \ge mk/2$. The size of a block divides $|X|$, so $B = X$. If $B$ has no point outside $P$, then it contains a second point of $P$ and hence $B = P$.
 
 Let $W < M \le \operatorname{Sym}(X)$. A block of $M$ is also a block of $W$. If $P$ were a block of $M$, then $M$ would permute the images of $P$, which are the parts, and $M \le W$. So $M$ has only trivial blocks and is primitive. It contains a transposition of two points of one part. By @thm:prim-jordan-three $M = \operatorname{Sym}(X)$. Also $W \ne \operatorname{Sym}(X)$, since the parts are nontrivial blocks. So $W$ is maximal.
 :::
@@ -149,7 +149,7 @@ For $S_6$ we get $N = A_6$ by @cor:alt-normal-sn. The group $\mathrm{PGL}_2(5)$ 
 :::
 
 ::: solution exr:prim-random-pairs
-The test `TestTwoRandom` of the package `examples/A15/permgroup` does the count. For each pair it computes the orbits, then the blocks with @alg:prim-minimal-block. If the group is primitive, it uses @alg:prim-giant and a stabilizer chain in the remaining cases. A run with 100000 pairs gave these numbers.
+The test `TestTwoRandom` of the package `examples/A15/permgroup` does the count. For each pair it computes the orbits, then the blocks with @alg:prim-minimal-block. If the group is primitive, it uses @alg:prim-giant and a stabilizer chain in the remaining cases. A run with 100000 pairs (`PAIRS=100000`) gave these numbers.
 
 | Group | Pairs |
 | --- | --- |

@@ -8776,7 +8776,7 @@
   forms:
     en: [elementary abelian groups]
   home: A15/01-permutation-groups/06-prim-minimal-normal
-  prerequisites: [normal-subgroup]
+  prerequisites: [abelian-group]
 - id: socle-of-group
   term:
     en: socle of a group

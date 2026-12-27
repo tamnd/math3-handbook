@@ -67,7 +67,8 @@ func TestTwoShuffles(t *testing.T) {
 	if !Primitive(g.Gens) {
 		t.Error("the group of the two shuffles is not primitive")
 	}
-	if Giant(12, func() perm.Perm { return g.Random(rand.New(rand.NewPCG(1, 1))) }, 1e-6) {
+	r := rand.New(rand.NewPCG(1, 1))
+	if Giant(12, func() perm.Perm { return g.Random(r) }, 1e-6) {
 		t.Error("the test says that the group contains A_12")
 	}
 }
