@@ -2,11 +2,11 @@
 title: "Link: numerical integration"
 ---
 
-C1 builds quadrature rules for programs, and it uses [[orthogonal-polynomial|orthogonal polynomials]] as a tool. This section compares its view with ours, and it looks at one practical question: how do we know the error?
+Numerical analysis builds quadrature rules for programs. This section compares its view with ours, and it looks at one practical question: how do we know the error?
 
 ## Weights and measures {#sec:opol-link-weights link=C1}
 
-C1 defines orthogonal polynomials for a continuous weight on an interval (@def:bap-orthogonal-polynomials). Its recurrence is for the polynomials with the first coefficient 1. So the [[three-term-recurrence]] (@thm:bap-three-term) is our @eq:opol-monic, with $\alpha_k = b_k$ and $\beta_k = a_k^2$. Its proof that the Gauss rule is exact (@thm:qdr-gauss-exact) is the division of @sec:opol-opening. The nodes come from the same matrix (@prop:qdr-golub-welsch).
+C1 uses [[orthogonal-polynomial|orthogonal polynomials]] as a tool. It defines them for a continuous weight on an interval (@def:bap-orthogonal-polynomials). Its recurrence is for the polynomials with the first coefficient 1. So the [[three-term-recurrence]] (@thm:bap-three-term) is our @eq:opol-monic, with $\alpha_k = b_k$ and $\beta_k = a_k^2$. Its proof that the Gauss rule is exact (@thm:qdr-gauss-exact) is the division of @sec:opol-opening. The nodes come from the same matrix (@prop:qdr-golub-welsch).
 
 A measure is more general in two ways. It allows a singular weight, as in @ex:opol-singular, and it allows sums. If $\mu$ has a mass at each integer $0, 1, 2, \dots$, then a Gauss rule replaces an infinite series by a few terms of the function at points that need not be integers. The proofs do not change, and Favard's theorem says that nothing more general is possible.
 
