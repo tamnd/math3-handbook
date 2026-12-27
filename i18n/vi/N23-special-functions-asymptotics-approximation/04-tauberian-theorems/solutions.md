@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N23-special-functions-asymptotics-approximation/04-tauberian-theorems/solutions.md
-source_hash: "d4bce6e2"
+source_hash: "44784e50"
 translator: agent
 reviewed_by: ""
 ---
@@ -244,6 +244,7 @@ return steps, true
 ```
 
 Với $m = 4.99 \cdot 10^{-5}$, chương trình cần 76486 bước để đi từ 0 đến 20. Với $m = 5.01 \cdot 10^{-5}$, chương trình dừng ở gần $12.012$. Đoạn $[-20, 0]$ không cần phép tính mới, vì $K$ nhận giá trị thực, nên $|\hat K(-\xi)| = |\hat K(\xi)|$. Công thức với $\zeta$ và các phép cộng có các sai số làm tròn vào cỡ $10^{-13}$, nên đây là một phép tính cẩn thận chứ không phải là một chứng minh.
+
 4. Giá trị nhỏ nhất là $6.529 \cdot 10^{-6}$, tại $\xi = 28.99495$. Ở đó $\sqrt2 \, \xi = 41.0050$, nên cả $\xi$ lẫn $\sqrt2 \, \xi$ đều gần các số nguyên.
 :::
 

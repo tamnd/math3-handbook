@@ -76,7 +76,7 @@ def karp(c):
             c.label((X0 + i * CW, y), show(row[v]), pos="center", size="footnotesize")
     y = Y0 - 7.1 * RH
     c.segment((X0 - 1.0, y + 0.55 * RH), (X0 + 4.5 * CW, y + 0.55 * RH), width=style.AXIS)
-    c.text((X0 - 0.75, y), "max", size="footnotesize")
+    c.label((X0 - 0.75, y), r"\max", pos="center", size="footnotesize")
     c.region([(X0 + 2.55 * CW, y - 0.5 * RH), (X0 + 3.45 * CW, y - 0.5 * RH), (X0 + 3.45 * CW, y + 0.5 * RH),
               (X0 + 2.55 * CW, y + 0.5 * RH)], k=0.75)
     for i, t in enumerate(["-", "5", "5/3", "3/2", "5"]):

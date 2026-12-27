@@ -6018,6 +6018,61 @@
     vi: định lý Stroock-Varadhan
   home: P6/06-martingale-problem/06-wsol-uniqueness
   prerequisites: [martingale-problem, kolmogorov-backward-equation]
+# P6 Stochastic Calculus, Chapter 8
+- id: brownian-filtration
+  term:
+    en: Brownian filtration
+    vi: bộ lọc Brown
+  forms:
+    en: [Brownian filtrations]
+    vi: []
+  home: P6/08-martingale-representation/02-mrep-ito-representation
+  prerequisites: [filtration, brownian-motion, usual-conditions]
+- id: ito-representation-theorem
+  term:
+    en: Itô representation theorem
+    vi: định lý biểu diễn Itô
+  home: P6/08-martingale-representation/02-mrep-ito-representation
+  prerequisites: [brownian-filtration, ito-integral, ito-isometry, stochastic-exponential, orthogonal-projection]
+- id: martingale-representation-theorem
+  term:
+    en: martingale representation theorem
+    vi: định lý biểu diễn martingale
+  home: P6/08-martingale-representation/03-mrep-martingales
+  prerequisites: [ito-representation-theorem, continuous-time-martingale, local-martingale]
+- id: multiple-wiener-ito-integral
+  term:
+    en: multiple Wiener-Itô integral
+    vi: tích phân Wiener-Itô bội
+  forms:
+    en: [multiple Wiener-Itô integrals]
+    vi: []
+  home: P6/08-martingale-representation/04-mrep-chaos
+  prerequisites: [brownian-motion, ito-integral, ito-isometry]
+- id: wiener-chaos-expansion
+  term:
+    en: Wiener chaos expansion
+    vi: khai triển hỗn loạn Wiener
+  forms:
+    en: [Wiener chaos expansions]
+    vi: []
+  home: P6/08-martingale-representation/04-mrep-chaos
+  prerequisites: [multiple-wiener-ito-integral, brownian-filtration, hilbert-space, orthogonal-projection]
+- id: malliavin-derivative
+  term:
+    en: Malliavin derivative
+    vi: đạo hàm Malliavin
+  forms:
+    en: [Malliavin derivatives]
+    vi: []
+  home: P6/08-martingale-representation/05-mrep-clark-ocone
+  prerequisites: [brownian-motion]
+- id: clark-ocone-formula
+  term:
+    en: Clark-Ocone formula
+    vi: công thức Clark-Ocone
+  home: P6/08-martingale-representation/05-mrep-clark-ocone
+  prerequisites: [malliavin-derivative, ito-representation-theorem, conditional-expectation, ito-formula]
 # P7 Mathematical Statistics, Chapter 5
 - id: z-estimator
   term:
@@ -6354,6 +6409,142 @@
     vi: []
   home: P7/07-empirical-processes/08-dnkc-rates
   prerequisites: [m-estimator, brownian-motion]
+# P7 Mathematical Statistics, Chapter 8
+- id: minimax-risk
+  term:
+    en: minimax risk
+    vi: rủi ro minimax
+  forms:
+    en: []
+    vi: []
+  home: P7/08-minimax-bounds/04-mnlb-two-points
+  prerequisites: [minimax-rule]
+- id: rate-of-convergence-minimax
+  term:
+    en: minimax rate
+    vi: tốc độ minimax
+  forms:
+    en: [minimax rates]
+    vi: []
+  home: P7/08-minimax-bounds/04-mnlb-two-points
+  prerequisites: [minimax-risk]
+- id: holder-class
+  term:
+    en: Hölder class
+    vi: lớp Hölder
+  forms:
+    en: [Hölder classes]
+    vi: []
+  home: P7/08-minimax-bounds/02-mnlb-kernel
+  prerequisites: []
+- id: higher-order-kernel
+  term:
+    en: kernel of order $m$
+    vi: hạch bậc $m$
+  forms:
+    en: [kernels of order $m$]
+    vi: []
+  home: P7/08-minimax-bounds/02-mnlb-kernel
+  prerequisites: [kernel-density-estimate]
+- id: local-polynomial-estimator
+  term:
+    en: local polynomial estimator
+    vi: ước lượng đa thức địa phương
+  forms:
+    en: [local polynomial estimators]
+    vi: []
+  home: P7/08-minimax-bounds/03-mnlb-regression
+  prerequisites: [holder-class]
+- id: le-cam-two-point-method
+  term:
+    en: "Le Cam's two-point method"
+    vi: phương pháp hai điểm của Le Cam
+  forms:
+    en: []
+    vi: []
+  home: P7/08-minimax-bounds/04-mnlb-two-points
+  prerequisites: [minimax-risk]
+- id: varshamov-gilbert-lemma
+  term:
+    en: Varshamov-Gilbert lemma
+    vi: bổ đề Varshamov-Gilbert
+  forms:
+    en: []
+    vi: []
+  home: P7/08-minimax-bounds/05-mnlb-fano
+  prerequisites: [hamming-distance]
+- id: assouad-lemma
+  term:
+    en: "Assouad's lemma"
+    vi: bổ đề Assouad
+  forms:
+    en: []
+    vi: []
+  home: P7/08-minimax-bounds/06-mnlb-assouad
+  prerequisites: [minimax-risk, hamming-distance]
+- id: sobolev-ellipsoid
+  term:
+    en: Sobolev ellipsoid
+    vi: ellipsoid Sobolev
+  forms:
+    en: [Sobolev ellipsoids]
+    vi: []
+  home: P7/08-minimax-bounds/07-mnlb-series
+  prerequisites: []
+- id: orthogonal-series-estimator
+  term:
+    en: orthogonal series estimator
+    vi: ước lượng bằng chuỗi trực giao
+  forms:
+    en: [orthogonal series estimators]
+    vi: []
+  home: P7/08-minimax-bounds/07-mnlb-series
+  prerequisites: []
+- id: pinsker-constant
+  term:
+    en: "Pinsker's constant"
+    vi: hằng số Pinsker
+  forms:
+    en: []
+    vi: []
+  home: P7/08-minimax-bounds/07-mnlb-series
+  prerequisites: [sobolev-ellipsoid, minimax-risk]
+- id: oracle-inequality
+  term:
+    en: oracle inequality
+    vi: bất đẳng thức oracle
+  forms:
+    en: [oracle inequalities]
+    vi: []
+  home: P7/08-minimax-bounds/08-mnlb-adaptation
+  prerequisites: []
+- id: adaptive-estimator
+  term:
+    en: adaptive estimator
+    vi: ước lượng thích nghi
+  forms:
+    en: [adaptive estimators]
+    vi: []
+  home: P7/08-minimax-bounds/08-mnlb-adaptation
+  prerequisites: [rate-of-convergence-minimax]
+- id: local-differential-privacy
+  term:
+    en: local differential privacy
+    vi: tính riêng tư vi phân địa phương
+  forms:
+    en: []
+    vi: []
+  home: P7/08-minimax-bounds/09-mnlb-privacy
+  prerequisites: []
+- id: randomized-response
+  term:
+    en: randomized response
+    vi: trả lời ngẫu nhiên hóa
+  forms:
+    en: []
+    vi: []
+  home: P7/08-minimax-bounds/09-mnlb-privacy
+  prerequisites: [local-differential-privacy]
 # P7 Mathematical Statistics, Chapter 9
 - id: closed-testing-principle
   term:

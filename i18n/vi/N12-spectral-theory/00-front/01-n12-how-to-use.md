@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N12-spectral-theory/00-front/01-n12-how-to-use.md
-source_hash: "e9ec13c6"
+source_hash: "34ed43bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng.
 4. Các mục. Mỗi khẳng định trừu tượng trước hết được thấy trên một toán tử mà bạn có thể viết ra: một toán tử nhân, đạo hàm trên một khoảng, hoặc $-\Delta$ qua biến đổi Fourier. Sau đó đến các định nghĩa, các định lý với chứng minh đầy đủ, và thêm các ví dụ. Một chứng minh dài bắt đầu bằng phần tóm tắt các bước bằng lời. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Mỗi chương đưa ra các thuật toán với chương trình bằng ngôn ngữ Go. Ví dụ là quá trình Lanczos cho một độ đo phổ, phương pháp tách bước cho phương trình Schrödinger, các phần tử hữu hạn cho các trị riêng của một cái trống, và các ma trận truyền cho sự tán xạ trên đường thẳng. Các chương trình nằm trong thư mục `examples/N12` của mã nguồn cuốn sách, mỗi chương một gói, với các phép kiểm thử đối chiếu các con số của chúng với các giá trị chính xác. Các gói là `unbounded`, `extensions`, `spectralmeasure`, `functionalcalculus`, `stone`, `forms`, `perturbation`, `essential`, `minmax`, `schrodinger`, `heattrace` và `scattering`, theo thứ tự này cho các Chương 1 đến 12.
-6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có các ánh xạ tuyến tính bộ phận cùng toán tử liên hợp của chúng, phổ trong một C*-đại số, phép tính hàm liên tục và định lý phổ trong không gian hữu hạn chiều. Nó không có định lý phổ nào cho các toán tử không bị chặn, nên phần lớn các định lý của cuốn sách này vẫn chờ một chứng minh hình thức. Mỗi chương có một bài tập bằng Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có các ánh xạ tuyến tính bộ phận cùng toán tử liên hợp của chúng, phổ trong một C*-đại số, phép tính hàm liên tục và định lý phổ trong không gian hữu hạn chiều. Nó không có định lý phổ nào cho các toán tử không bị chặn, nên phần lớn các định lý của cuốn sách này vẫn chờ một chứng minh hình thức. Mỗi chương có một bài tập bằng Lean. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, với đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, chúng đi đến đâu trong toán học sau này, và các sách khác.
 9. Một bản tóm tắt.

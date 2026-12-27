@@ -1,0 +1,6 @@
+# The labels of figs/F14/f14-tnag-hopf-dictionary.py in Vietnamese.
+'group': 'nhóm'
+'formula': 'công thức'
+'algebra of functions': 'đại số các hàm'
+alt:
+  f14-tnag-hopf-dictionary: "Một bảng có ba cột và bốn hàng. Cột bên trái, các ánh xạ của nhóm G: phép nhân từ G nhân G đến G, phần tử trung hòa từ 1 đến G, phép lấy nghịch đảo từ G đến G, và luật kết hợp (gh)k = g(hk). Cột bên phải, với các mũi tên đi sang trái: Delta từ O(G) đến O(G) tensor O(G), epsilon từ O(G) đến K, S từ O(G) đến O(G), và luật nói rằng Delta tensor 1 sau Delta bằng 1 tensor Delta sau Delta. Cột ở giữa: Delta(f)(g, h) = f(gh), epsilon(f) = f(1), S(f)(g) = f của nghịch đảo của g, và f((gh)k) = f(g(hk))."

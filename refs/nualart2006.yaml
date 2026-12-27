@@ -1,0 +1,12 @@
+key: nualart2006
+type: book
+authors: [David Nualart]
+title: The Malliavin Calculus and Related Topics
+edition: 2
+publisher: Springer
+series: Probability and Its Applications
+year: 2006
+isbn: 3-540-28328-5
+doi: 10.1007/3-540-28329-3
+open: false
+note: The standard text on the Malliavin calculus; Chapter 1 treats the Wiener chaos, the derivative operator and its closure, the divergence, and the formula of Clark and Ocone.

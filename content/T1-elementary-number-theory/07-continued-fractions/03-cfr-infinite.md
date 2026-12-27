@@ -6,7 +6,7 @@ Let $x$ be irrational. By @prop:cfr-rational-finite its expansion never stops, s
 
 ## The error of a convergent
 
-::: theorem thm:cfr-error (The error of a convergent) {lean="none: this library has a non-strict upper bound for the error of a convergent, but not the exact formula for the error or the strict lower and upper bounds"}
+::: theorem thm:cfr-error (The error of a convergent)
 Let $x$ be irrational with convergents $p_n/q_n$. Then for $n \geq 0$
 $$
 x - \frac{p_n}{q_n} = \frac{(-1)^n}{q_n (x_{n+1} q_n + q_{n-1})}, \qquad\text{so}\qquad \frac{1}{q_n (q_n + q_{n+1})} < \left| x - \frac{p_n}{q_n} \right| < \frac{1}{q_n q_{n+1}} \leq \frac{1}{q_n^2} .
@@ -19,6 +19,9 @@ $$
 x - \frac{p_n}{q_n} = \frac{p_{n-1} q_n - p_n q_{n-1}}{q_n (x_{n+1} q_n + q_{n-1})} = \frac{(-1)^n}{q_n (x_{n+1} q_n + q_{n-1})}
 $$
 by @prop:cfr-determinant. Since $a_{n+1} < x_{n+1} < a_{n+1} + 1$, the number $x_{n+1} q_n + q_{n-1}$ lies strictly between $q_{n+1}$ and $q_{n+1} + q_n$. Last, $q_{n+1} \geq q_n$.
+:::
+
+::: lean thm:cfr-error
 :::
 
 So $p_n/q_n \to x$, and we write $x = [a_0; a_1, a_2, \dots]$. The sign $(-1)^n$ says that the convergents lie alternately below and above $x$. @fig:cfr-convergents-line shows this for $\sqrt 2$, and @fig:cfr-error shows the error for $\pi$.

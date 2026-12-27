@@ -139,7 +139,7 @@ The first arrow is $R_2 \to 3R_2 - 2R_1$ and $R_3 \to 3R_3 - R_1$; for example $
 ::: lean thm:row-operations-preserve
 :::
 
-This is the first formal statement of the volume. The box shows the theorem as it is stated and proved in math3-lean, the Lean library that goes with this book; the appendix "How to read Lean" explains how to read it. You can skip every Lean box: the text never depends on one.
+The box shows the theorem as it is stated and proved in math3-lean, the Lean library that goes with this book; F1, Section 1.6 explains the parts of such a statement. You can skip every Lean box: the text never depends on one.
 
 ::: pitfall pit:right-side
 A row operation acts on the whole row, the right side included. From $x - 2y = 1$ and $3x + 2y = 11$, the step $R_2 \to R_2 - 3R_1$ gives $8y = 8$. If you forget the last column you get $8y = 11$ and the wrong answer $y = 11/8$.

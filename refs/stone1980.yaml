@@ -1,0 +1,12 @@
+key: stone1980
+type: article
+authors: [Charles J. Stone]
+title: Optimal rates of convergence for nonparametric estimators
+journal: Annals of Statistics
+volume: 8
+number: 6
+year: 1980
+pages: 1348-1360
+doi: 10.1214/aos/1176345206
+open: true
+note: The best rate at a point for densities and regression functions with a given smoothness.

@@ -1,0 +1,13 @@
+key: hellertompkins1956
+type: inproceedings
+authors: [I. Heller, C. B. Tompkins]
+title: An extension of a theorem of Dantzig's
+booktitle: Linear Inequalities and Related Systems
+series: Annals of Mathematics Studies
+volume: 38
+publisher: Princeton University Press
+year: 1956
+pages: 247-254
+doi: 10.1515/9781400881987-015
+open: false
+note: Gives a condition with two classes of rows for matrices with at most two nonzero entries in each column.

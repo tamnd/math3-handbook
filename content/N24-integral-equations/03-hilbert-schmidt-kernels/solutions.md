@@ -193,6 +193,7 @@ It remains to show that $T = 0$ on the space $Z$ of all vectors that are orthogo
 *Statement 2.* Let $K w = \mu w$ with $w \ne 0$. Then $K^p w = \mu^p w$, and $|\mu|^p \le \rho^p$. If $|\mu| = \rho$, then $\mu^p$ is an eigenvalue of $K^p$ with the modulus $\rho_p$. So $\mu^p = \rho_p$, and $w$ is a multiple of $u$. Then $\mu = \rho$.
 
 *Statement 3.* If $w \ge 0$ and $w \ne 0$, then $K^p w = \mu^p w$ gives $\mu^p = \rho_p$ and $w = tu$. So $\mu = \rho$.
+
 2. $k_2(x, y) = \int_{-1}^1 |x - z| \, |z - y| \, dz > 0$, because the function under the integral is continuous, not negative, and 0 for at most two values of $z$. So part 1 applies with $p = 2$.
 
 If $\rho u = \int_{-1}^1 |x - y| u(y) \, dy$, then $\rho u'' = 2u$. So we try $u(x) = \cosh \kappa x$ with $\kappa^2 = \frac2\rho$. Let $w = K u$. This function is even, and $w'' = 2 \cosh \kappa x$. So $w = \frac{2}{\kappa^2} \cosh \kappa x + C$, and $K u = \rho u$ holds exactly for $C = 0$. At $x = 1$ we have $w(1) = \int_{-1}^1 (1 - y) \cosh \kappa y \, dy = \frac{2 \sinh \kappa}{\kappa}$. So $C = 0$ means $\kappa \tanh \kappa = 1$. The left side grows from 0 to $\infty$, so there is one solution $\kappa = 1.19968$, and $\rho = \frac{2}{\kappa^2} = 1.3896$. The function $u = \cosh \kappa x$ is positive. By statement 3 its eigenvalue is the largest one.

@@ -240,6 +240,7 @@ return steps, true
 ```
 
 With $m = 4.99 \cdot 10^{-5}$ the walk from 0 to 20 needs 76486 steps. With $m = 5.01 \cdot 10^{-5}$ it stops near $12.012$. The interval $[-20, 0]$ needs no new computation, because $K$ is real and so $|\hat K(-\xi)| = |\hat K(\xi)|$. The formula with $\zeta$ and the additions have rounding errors near $10^{-13}$, so this is a careful computation and not a proof.
+
 4. It is $6.529 \cdot 10^{-6}$, at $\xi = 28.99495$. There $\sqrt2 \, \xi = 41.0050$, so both $\xi$ and $\sqrt2 \, \xi$ are close to integers.
 :::
 

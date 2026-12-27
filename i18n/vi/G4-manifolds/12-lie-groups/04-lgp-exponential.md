@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ mũ
 source: content/G4-manifolds/12-lie-groups/04-lgp-exponential.md
-source_hash: "2a0072e8"
+source_hash: "5862ffd7"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Ta viết $\log$ cho nghịch đảo của $\exp$ gần $e$, xác định trên 
 
 Trong $SO(3)$, ánh xạ mũ có một công thức tường minh.
 
-::: proposition prop:lgp-rodrigues (Công thức Rodrigues) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:lgp-rodrigues (Công thức Rodrigues)
 Với một vectơ đơn vị $\mathbf{n}$ và $t \in \mathbb{R}$, với $K = \hat{\mathbf{n}}$,
 $$ \exp(tK) = e^{tK} = I + \sin t \, K + (1 - \cos t) \, K^2 = R(\mathbf{n}, t) . $$ {#eq:lgp-rodrigues}
 Vậy $\exp \colon \mathfrak{so}(3) \to SO(3)$ là toàn ánh, và các nhóm con một tham số của $SO(3)$ là các phép quay $t \mapsto R(\mathbf{n}, ct)$ quanh một trục cố định với tốc độ không đổi $c$.
@@ -63,6 +63,9 @@ Vậy $\exp \colon \mathfrak{so}(3) \to SO(3)$ là toàn ánh, và các nhóm co
 Với $\mathbf{x} \in \mathbb{R}^3$, $K^2 \mathbf{x} = \mathbf{n} \times (\mathbf{n} \times \mathbf{x}) = (\mathbf{n} \cdot \mathbf{x}) \mathbf{n} - \mathbf{x}$. Vậy $K^2 = \mathbf{n}\mathbf{n}^{\mathsf{T}} - I$, và $K^3 = K\mathbf{n}\mathbf{n}^{\mathsf{T}} - K = -K$, vì $K\mathbf{n} = \mathbf{0}$. Khi đó $K^{2m+1} = (-1)^m K$ và $K^{2m+2} = (-1)^m K^2$, và chuỗi của @def:matrix-exponential tách thành:
 $$ e^{tK} = I + \Big( t - \frac{t^3}{3!} + \frac{t^5}{5!} - \cdots \Big) K + \Big( \frac{t^2}{2!} - \frac{t^4}{4!} + \cdots \Big) K^2 = I + \sin t \, K + (1 - \cos t) \, K^2 . $$
 Đây là $R(\mathbf{n}, t)$ của @eq:smf-rodrigues, phép quay một góc $t$ quanh $\mathbf{n}$. Mỗi phép quay là một $R(\mathbf{n}, \theta)$ nào đó theo @lem:smf-axis, nên $\exp$ là toàn ánh. Mỗi phần tử của $\mathfrak{so}(3)$ là $cK$ với một $\mathbf{n}$ đơn vị, và $\exp(t cK) = R(\mathbf{n}, ct)$.
+:::
+
+::: lean prop:lgp-rodrigues
 :::
 
 Chương 1 đã gặp công thức này dưới dạng @eq:smf-rodrigues, một phép quay với trục và góc cho trước. Giờ đây nó là hàm mũ của ma trận phản đối xứng $\theta \hat{\mathbf{n}}$, nên mỗi phép quay nằm trên một nhóm con một tham số. Công thức này là **công thức Rodrigues** [@rodrigues1840]. Trong quả cầu của @prop:smf-so3-ball, điểm $\mathbf{v}$ đại diện cho $R(\mathbf{v}/\lVert \mathbf{v} \rVert, \lVert \mathbf{v} \rVert) = \exp(\hat{\mathbf{v}})$, nên quả cầu là ảnh của $\exp$ trên các vectơ có độ dài không quá $\pi$. Một nhóm con một tham số chạy dọc một đường kính, rời quả cầu tại một điểm biên và quay lại tại điểm đối diện, điểm này đại diện cho cùng một phép quay (@fig:lgp-exponential).
@@ -77,7 +80,7 @@ Các nhóm con một tham số của $SO(3)$ trong quả cầu bán kính $\pi$ 
 
 Với các nhóm không compact, $\exp$ có thể bỏ sót các phần tử, ngay cả trong một nhóm liên thông.
 
-::: proposition prop:lgp-sl2-not-onto (Ánh xạ mũ của SL(2, R) không là toàn ánh) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:lgp-sl2-not-onto (Ánh xạ mũ của SL(2, R) không là toàn ánh)
 Với mỗi $X \in \mathfrak{sl}(2, \mathbb{R})$, $\operatorname{tr} e^X \ge -2$, và dấu bằng chỉ xảy ra khi $e^X = -I$. Vậy ma trận
 $$ g = \begin{pmatrix} -2 & 0 \\ 0 & -1/2 \end{pmatrix} \in SL(2, \mathbb{R}) $$
 không là $\exp(X)$ với bất kỳ $X \in \mathfrak{sl}(2, \mathbb{R})$ nào.
@@ -85,6 +88,9 @@ không là $\exp(X)$ với bất kỳ $X \in \mathfrak{sl}(2, \mathbb{R})$ nào.
 
 ::: proof
 Một ma trận $2 \times 2$ có vết $0$ thỏa mãn $X^2 = -\det(X) I$ theo định lý Cayley-Hamilton. Đặt $\delta = -\det X$, nên $X^2 = \delta I$, và tính tổng chuỗi trong ba trường hợp. Nếu $\delta = \mu^2 > 0$, các lũy thừa chẵn và lẻ cho $e^X = \cosh\mu \, I + \frac{\sinh\mu}{\mu} X$, có vết $2\cosh\mu \ge 2$. Nếu $\delta = 0$, thì $e^X = I + X$, có vết $2$. Nếu $\delta = -\omega^2 < 0$, thì $e^X = \cos\omega \, I + \frac{\sin\omega}{\omega} X$, có vết $2\cos\omega \ge -2$. Dấu bằng cần $\cos\omega = -1$, nên $\sin\omega = 0$ và $e^X = -I$. Ma trận $g$ có vết $-5/2 < -2$.
+:::
+
+::: lean prop:lgp-sl2-not-onto
 :::
 
 Nhóm $SL(2, \mathbb{R})$ liên thông, nên theo @lem:lgp-generated, ảnh của $\exp$ vẫn sinh ra nó. Ở đây $g = (-I) \operatorname{diag}(2, 1/2) = \exp(\pi F') \exp\big( (\ln 2) H \big)$ với $F' = E - F$ và $H$ của @eq:lgp-sl2-brackets, một tích của hai giá trị của hàm mũ. @fig:lgp-sl2 cho thấy khoảng trống.

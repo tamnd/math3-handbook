@@ -74,12 +74,15 @@ The ends of the interval run into the point $\beta(0) = (0, 0)$, since $\beta(t)
 
 The rank can drop at a point, as at the four points of the torus, but it cannot drop near a point.
 
-::: proposition prop:sie-rank-semicontinuous (The rank can only go up nearby) {lean="none: this library has not stated it yet"}
+::: proposition prop:sie-rank-semicontinuous (The rank can only go up nearby)
 Let $F \colon M \to N$ be smooth and $\operatorname{rank}_p F = r$. Then $p$ has a neighbourhood $U$ with $\operatorname{rank}_q F \ge r$ for all $q \in U$. In particular, if $F$ is an immersion or a submersion at $p$, then it is one on a neighbourhood of $p$.
 :::
 
 ::: proof
 In charts at $p$ and $F(p)$, the rank of $dF_q$ is the rank of the Jacobian matrix $D\hat{F}$ at $\varphi(q)$. The rank of a matrix is at least $r$ exactly when some $r \times r$ minor is not zero. At $p$ one such minor is not zero. It is a polynomial in the entries of $D\hat{F}$, so it is a continuous function of $q$, and it stays nonzero on a neighbourhood of $p$. If $r = \dim M$ or $r = \dim N$, the rank cannot go above $r$, so it equals $r$ on this neighbourhood.
+:::
+
+::: lean prop:sie-rank-semicontinuous
 :::
 
 So the points where $F$ is a submersion form an open set, and so do the points where $F$ is an immersion. The set where the rank is smaller than its largest value is closed. The rank theorem of the next section needs constant rank, and this proposition supplies it for immersions and submersions.

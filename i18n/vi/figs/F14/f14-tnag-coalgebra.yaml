@@ -1,0 +1,3 @@
+# The alt text of figs/F14/f14-tnag-coalgebra.py in Vietnamese.
+alt:
+  f14-tnag-coalgebra: "Ba cột. Bên trái: ba hộp lồng vào nhau cho các phạm trù con của X_1, X_2 và X_3. Trong các hộp có một chấm, một dãy hai chấm với một mũi tên N, và một dãy ba chấm với hai mũi tên N. Ở giữa: một cột các đại số, với K ở trên, K[N]/(N^2) ở giữa và K[N]/(N^3) ở dưới, cùng các mũi tên đi lên. Bên phải: ba hộp lồng vào nhau cho các đối đại số. Hộp nhỏ nhất chứa d_0, hộp tiếp theo chứa thêm d_1, và hộp lớn nhất chứa thêm d_2."

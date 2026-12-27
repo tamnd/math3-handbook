@@ -219,7 +219,7 @@ Here $\varepsilon_n \to 0$. The sequence $r_n$ is bounded, so the upper limit $q
 | $120^\circ$ | $0.9260538649 + 0.0735413682 \, i$ |
 | $180^\circ$ | $0.9045815178$ |
 
-3. By @eq:hygf-coefficient-size the coefficients are $u_n \approx 0.191 \, n^{-17/12}$. The terms $u_n z^n$ turn, and summation by parts shows that the error after $n$ terms is about $\frac{u_n}{|1 - z|}$. This is $10^{-10}$ for $n$ between 2 and 10 million at the five angles.
+3. By @eq:hygf-coefficient-size the coefficients are $u_n \approx 0.191 \, n^{-17/12}$. The terms $u_n z^n$ turn, and summation by parts shows that the error after $n$ terms is about $\frac{u_n}{|1 - z|}$. At the five angles this is $10^{-10}$ for a value of $n$ between 2 million and 10 million, which depends on the angle.
 :::
 
 ::: solution exr:hygf-lean

@@ -1,0 +1,5 @@
+# The labels of figs/C7/c7-tuni-tree.py in Vietnamese.
+no cuts: 'không có nhát cắt'
+three covers: 'ba phủ'
+alt:
+  c7-tuni-tree: 'Hai cây gồm các nút với giá trị của các bài toán nới lỏng. Bên trái, không có nhát cắt, có bảy nút: gốc 79.5; với x5 = 1 là nút 79.43 và với x5 = 0 là nút 78.33. Dưới 79.43 là 77 với x1 = 1 và 78.5 với x1 = 0. Dưới 78.5 là 75.75 với x3 = 1 và 78 với x3 = 0. Các nút 77 và 78 là nguyên. Bên phải, với ba phủ, có năm nút: gốc 78.33; với x1 = 1 là nút 77.8 và với x1 = 0 là nút nguyên 78. Dưới 77.8 là các nút nguyên 73 với x2 = 1 và 77 với x2 = 0. Các nút 78 là tốt nhất và có viền đậm.'

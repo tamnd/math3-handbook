@@ -81,7 +81,7 @@ The dual $A = H^*$ is a commutative Hopf algebra (@thm:hpfm-dual) with the unit 
 
 *Step 1: $I = I^2$.* Let $D$ be a linear form on $A$ with $D(1) = 0$ and $D(I^2) = 0$. Then $D(b b') = D(b) \varepsilon_A(b') + \varepsilon_A(b) D(b')$, since this holds for $b, b' \in I$ and if $b$ or $b'$ is 1. As an element of $H$ it satisfies $\Delta(D) = D \otimes 1 + 1 \otimes D$. So $D = 0$ by @lem:tnfg-primitive, and $I = I^2$.
 
-*Step 2: a factor at the neutral element.* Let $x_1, \dots, x_n$ be a basis of $I$. Since $I = I \cdot I$, we have $x_i = \sum_j a_{ij} x_j$ with $a_{ij} \in I$. Multiply the matrix $1 - (a_{ij})$ by its adjugate: its determinant $u$ satisfies $u x_j = 0$ for all $j$, and $\varepsilon_A(u) = 1$. Since $b - \varepsilon_A(b) 1 \in I$, we get $b u = \varepsilon_A(b) u$ for all $b \in A$.
+*Step 2: a factor at the neutral element.* Let $x_1, \dots, x_n$ be a basis of $I$. Since $I = I \cdot I$, we have $x_i = \sum_j a_{ij} x_j$ with $a_{ij} \in I$. Multiply the matrix $1 - (a_{ij})$ by its adjugate: the determinant $u$ of $1 - (a_{ij})$ satisfies $u x_j = 0$ for all $j$, and $\varepsilon_A(u) = 1$. Since $b - \varepsilon_A(b) 1 \in I$, we get $b u = \varepsilon_A(b) u$ for all $b \in A$.
 
 *Step 3: translation.* The group-like elements form a group, with $g^{-1} = S(g)$ (@sec:hpfm-antipode). For $g \in G$ the map $T_g(b) = \sum b_1 g(b_2)$ is a homomorphism of algebras $A \to A$ with $\varepsilon_A \circ T_g = g$, and its inverse is $T_{g^{-1}}$. Let $u_g = T_g^{-1}(u)$. Then
 $$ b u_g = T_g^{-1} \bigl( T_g(b) u \bigr) = g(b) u_g , \qquad g(u_g) = \varepsilon_A(u) = 1 . $$ {#eq:tnfg-points-idempotents}
@@ -90,7 +90,7 @@ So $u_g^2 = u_g$. For $g \neq h$ choose $b$ with $g(b) \neq h(b)$. Then $g(b) u_
 *Step 4: nothing is left.* Let $e = 1 - \sum_g u_g$. This is an idempotent with $h(e) = 1 - 1 = 0$ for each $h \in G$. Suppose $e \neq 0$. Then $eA$ is a nonzero commutative algebra with the unit $e$. Its quotient by a maximal ideal is a finite extension field of $K$, so it is $K$. The composite $b \mapsto eb$, $A \to eA \to K$, is a homomorphism $h$ with $h(e) = 1$, a contradiction. So $\sum_g u_g = 1$, and $b = \sum_g g(b) u_g$ for each $b \in A$. Hence $\dim H = \dim A = \lvert G \rvert$. The elements of $G$ are linearly independent in $H$ (@prop:hpfm-grouplike), so they are a basis, and $H = K[G]$.
 :::
 
-::: corollary cor:tnfg-finite-groups (Categories of finite groups)
+::: corollary cor:tnfg-finite-groups (Representation categories of finite groups)
 Let $K$ be algebraically closed of characteristic 0, and let $\mathcal{C}$ and $\omega$ be as in @thm:tnfg-recognition. If $\mathcal{C}$ is symmetric and $\omega$ satisfies @eq:tnfg-symmetric, then $G = \operatorname{Aut}^{\otimes}(\omega)$ is a finite group, and $X \mapsto \omega(X)$ is a braided equivalence $\mathcal{C} \to \operatorname{Rep}_K(G)$ for the flip on $\operatorname{Rep}_K(G)$.
 :::
 

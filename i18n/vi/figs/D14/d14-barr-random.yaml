@@ -1,0 +1,4 @@
+# The labels of figs/D14/d14-barr-random.py in Vietnamese.
+'witness': '\enspace chứng cứ'
+alt:
+  d14-barr-random: "Một lưới có tám hàng cho các từ x từ 000 đến 111 và ba cột với các phần cuối 100, 110 và 111. Các ô tô đặc thuộc A. Hàng 000 có 2 ô tô đặc. Hàng 001 có 1 ô. Hàng 010 có 2 ô. Hàng 011 có 1 ô. Hàng 100 có 3 ô. Hàng 101 có 1 ô. Hàng 110 có 2 ô. Hàng 111 có 0 ô. Hàng 100 có khung và có chữ chứng cứ ở bên phải."
