@@ -1,7 +1,7 @@
 ---
 title: "Dòng Hamilton và móc Poisson"
 source: content/G16-symplectic-geometry/03-hamiltonian-flows/index.md
-source_hash: "00000000"
+source_hash: "20e5f5bf"
 translator: agent
 reviewed_by: ""
 ---

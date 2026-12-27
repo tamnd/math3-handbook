@@ -1,7 +1,7 @@
 ---
 title: "Hai ánh xạ của một mặt xuyến"
 source: content/G16-symplectic-geometry/03-hamiltonian-flows/01-hflw-opening.md
-source_hash: "00000000"
+source_hash: "3b67f10c"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Mở rộng các phép đẳng luân"
 source: content/G16-symplectic-geometry/03-hamiltonian-flows/08-hflw-extension.md
-source_hash: "00000000"
+source_hash: "8db2178a"
 translator: agent
 reviewed_by: ""
 ---

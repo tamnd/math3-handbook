@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G16-symplectic-geometry/03-hamiltonian-flows/exercises.md
-source_hash: "00000000"
+source_hash: "013acf4c"
 translator: agent
 reviewed_by: ""
 ---

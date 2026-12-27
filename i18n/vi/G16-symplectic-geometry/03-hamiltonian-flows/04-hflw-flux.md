@@ -1,7 +1,7 @@
 ---
 title: "Thông lượng"
 source: content/G16-symplectic-geometry/03-hamiltonian-flows/04-hflw-flux.md
-source_hash: "00000000"
+source_hash: "80d8150d"
 translator: agent
 reviewed_by: ""
 ---

@@ -4,6 +4,6 @@ concepts: [symplectic-vector-field, hamiltonian-diffeomorphism, hamiltonian-diff
 figures: [g16-hflw-torus-maps, g16-hflw-sphere-height, g16-hflw-swept, g16-hflw-levels, g16-hflw-rigid-body, g16-hflw-cutoff, g16-hflw-alexander]
 sources: [mcduffsalamon2017, marsdenratiu1999, polterovich2001, banyaga1978, ono2006, weinstein1983, ginzburggurel2003, busenbergfishermartelli1986, poisson1809, jacobi1862, lie1888]
 source: content/G16-symplectic-geometry/03-hamiltonian-flows/chapter.yaml
-source_hash: "00000000"
+source_hash: "65bd9369"
 translator: agent
 reviewed_by: ""

@@ -1,7 +1,7 @@
 ---
 title: "Trường symplectic và trường Hamilton"
 source: content/G16-symplectic-geometry/03-hamiltonian-flows/02-hflw-fields.md
-source_hash: "00000000"
+source_hash: "4f83cc08"
 translator: agent
 reviewed_by: ""
 ---

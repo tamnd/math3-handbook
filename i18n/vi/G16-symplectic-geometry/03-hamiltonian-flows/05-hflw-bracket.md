@@ -1,7 +1,7 @@
 ---
 title: "Móc Poisson trên một đa tạp"
 source: content/G16-symplectic-geometry/03-hamiltonian-flows/05-hflw-bracket.md
-source_hash: "00000000"
+source_hash: "12dd27b1"
 translator: agent
 reviewed_by: ""
 ---

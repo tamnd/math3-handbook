@@ -1,7 +1,7 @@
 ---
 title: "Các hàm Hamilton phụ thuộc vào thời gian"
 source: content/G16-symplectic-geometry/03-hamiltonian-flows/03-hflw-time.md
-source_hash: "00000000"
+source_hash: "20434d9d"
 translator: agent
 reviewed_by: ""
 ---

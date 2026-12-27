@@ -1,7 +1,7 @@
 ---
 title: "Các mức năng lượng"
 source: content/G16-symplectic-geometry/03-hamiltonian-flows/06-hflw-levels.md
-source_hash: "00000000"
+source_hash: "18bb98cd"
 translator: agent
 reviewed_by: ""
 ---
