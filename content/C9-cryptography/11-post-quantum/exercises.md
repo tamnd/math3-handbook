@@ -14,6 +14,20 @@ Let $n = 4$ and $q = 17$, and let $a = 3 + X + 2X^3$ and $b = 1 + 4X^2 + X^3$ in
 Take $n = 4$, $q = 17$ and $\psi = 2$, as in @ex:pqcs-ntt-small. Compute $\mathrm{NTT}(1 + X)$ and $\mathrm{NTT}(X)$. Use @thm:pqcs-ntt to find $\mathrm{NTT}(X + X^2)$ without evaluating $X + X^2$, and get the coefficients back by @eq:pqcs-intt.
 :::
 
+::: exercise exr:pqcs-ml-kem-1024-bytes {level=1}
+For ML-KEM-1024, $k = 4$, $d_u = 11$ and $d_v = 5$. Count the bytes of the encapsulation key, the ciphertext and the decapsulation key, as in @ex:pqcs-ml-kem-768-bytes. How many bytes would the ciphertext have if $u$ and $v$ were sent with 12 bits a coefficient?
+:::
+
+::: exercise exr:pqcs-evaluation-at-one {level=2}
+This exercise shows why the rings of the standards use $X^n + 1$ and not $X^n - 1$. Let $S_q = \mathbb{Z}_q[X]/(X^n - 1)$ with $q$ prime. Draw $a \in S_q$ uniformly, and draw $s$ and $e$ with independent coefficients, uniform on $\{-1, 0, 1\}$. Put $b = s a + e$.
+
+1. Show that $a \mapsto a(1)$ is a well defined ring homomorphism from $S_q$ onto $\mathbb{Z}_q$.
+2. Show that $b(1) = s(1) a(1) + e(1)$ with $\lvert s(1) \rvert \le n$ and $\lvert e(1) \rvert \le n$.
+3. A test accepts $(a, b)$ if some integer $\sigma$ with $\lvert \sigma \rvert \le n$ gives $\lvert b(1) - \sigma a(1) \rvert \le n$, with the absolute value of @sec:pqcs-ml-dsa. Show that it accepts every pair $(a, sa + e)$, and that it accepts a pair $(a, u)$ with uniform $u$ with a probability of at most $(2n + 1)^2 / q$.
+4. Evaluate the advantage for $n = 256$ and $q = 8380417$.
+5. In $R_q$ with $q \equiv 1 \pmod{2n}$, evaluation at a root $\psi$ of $X^n + 1$ is also a homomorphism onto $\mathbb{Z}_q$, by @sec:pqcs-ntt. Why does the same test fail there?
+:::
+
 ::: exercise exr:pqcs-no-512 {level=2}
 1. Show that no element of $\mathbb{Z}_{3329}^\times$ has order 512.
 2. Show that $X^2 - 17$ has no root modulo 3329.
@@ -22,6 +36,14 @@ Take $n = 4$, $q = 17$ and $\psi = 2$, as in @ex:pqcs-ntt-small. Compute $\mathr
 
 ::: exercise exr:pqcs-kyber-split {level=2}
 Prove @prop:pqcs-kyber-split. Put $\zeta = 17$ and $Y = X^2$, and first factor $Y^{128} + 1$.
+:::
+
+::: exercise exr:pqcs-tries-one-coefficient {level=2}
+This exercise derives the numbers of tries of @sec:pqcs-ml-dsa from one coefficient.
+
+1. Let $y$ be uniform on $\{-\gamma_1 + 1, \dots, \gamma_1\}$, and let $v$ be an integer with $\lvert v \rvert \le \beta < \gamma_1$. Show that $\lvert y + v \rvert < \gamma_1 - \beta$ holds with the probability $(2(\gamma_1 - \beta) - 1)/(2\gamma_1)$, for every such $v$.
+2. Deduce $p_z$. Compute the mean number of tries $1/p_z$ of the check on $z$ by itself, and $1/p_r$ under the model of the text, for the three sets of ML-DSA. Which check costs more tries?
+3. Show that $(1 - x)^m \le e^{-mx}$ for $0 \le x \le 1$ and $m \ge 1$. Deduce that $1/(p_z p_r) \ge e^{n \beta (\ell / \gamma_1 + k / \gamma_2)}$, so that @eq:pqcs-tries can only give too few tries.
 :::
 
 ::: exercise exr:pqcs-slh-sizes {level=2}
@@ -97,6 +119,15 @@ A quantum adversary may send a superposition of inputs to a random oracle, and i
 1. List the steps of the proof that use the points at which $\mathcal{A}$ queries an oracle, and say what each step does with them.
 2. Explain why these steps fail for a quantum adversary.
 3. Which steps hold for a quantum adversary without change, and why?
+:::
+
+::: exercise exr:pqcs-failure-convolution {level=2 compute=true}
+Compute the bound of @prop:pqcs-correctness for ML-KEM-768 by the convolution of @sec:pqcs-ml-kem.
+
+1. For $d = 10$ and $d = 4$, compute the law of $\mathrm{Decompress}_d(\mathrm{Compress}_d(x)) - x$ for uniform $x \in \mathbb{Z}_q$, taken in $\{-1664, \dots, 1664\}$. Give its range and its variance.
+2. Compute the law of one coefficient of $N$ as a convolution of three parts. The first part is a sum of $kn$ products of two values of $B_{\eta_1}$. The second part is a sum of $kn$ products of a value of $B_{\eta_1}$ with the sum of a value of $B_{\eta_2}$ and a rounding error for $d_u$. The third part is one value of $B_{\eta_2}$ plus a rounding error for $d_v$. Check that the variance is the sum of the variances of the parts.
+3. Compute $\log_2 (256 \Pr[\lvert N_i \rvert \ge 832])$ and compare it with $-164.8$. Do the same for ML-KEM-512 and ML-KEM-1024.
+4. Find the set of $N_i$ for which a bit $0$ and a bit $1$ both decode correctly, and explain the threshold 832.
 :::
 
 ::: exercise exr:pqcs-lean {level=2 lean=true}
