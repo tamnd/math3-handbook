@@ -103,15 +103,15 @@ Let $K$ be an ordered field, and let $p = x^n + c_{n-1} x^{n-1} + \dots + c_0$ w
 :::
 
 ::: exercise exr:rcfm-artin-schreier {level=4}
-Let $C$ be an algebraically closed field of characteristic $0$, and let $K \subseteq C$ be a subfield with $2 \leq [C : K] < \infty$. We prove that $K$ is real closed and that $C = K(i)$ for a root $i$ of $x^2 + 1$.
+Let $C$ be an algebraically closed field, and let $K \subseteq C$ be a subfield with $2 \leq [C : K] < \infty$. We prove that $K$ is real closed and that $C = K(i)$ for a root $i$ of $x^2 + 1$. In particular the characteristic is $0$.
 
-1. Show that $C / K$ is a Galois extension.
-2. Let $K' = K(i)$, and suppose that $K' \neq C$. Let $q$ be a prime that divides the order of $\operatorname{Gal}(C / K')$. Find a field $F$ with $K' \subseteq F \subseteq C$ and $[C : F] = q$. Show that $C / F$ is cyclic, and that $F$ contains a primitive $q$-th root of unity.
-3. By @thm:kumm-cyclic, $C = F(\beta)$ with $a = \beta^q \in F$. Let $N$ be the norm of $C / F$ (@def:fext-norm-trace). Choose $\gamma \in C$ with $\gamma^q = \beta$. Show that $N(\beta) = \pm a$, and derive that $a$ is a $q$-th power in $F$. This is a contradiction, so $C = K(i)$ and $i \notin K$.
-4. Show that each sum of two squares in $K$ is a square in $K$, and that $K$ is formally real.
+1. Show that $C / K$ is a Galois extension. Hint: in characteristic $p > 0$, compare $[C : K]$ with $[C^p : K^p]$, where $C^p$ and $K^p$ are the sets of the $p$-th powers.
+2. Let $K' = K(i)$, and suppose that $K' \neq C$. Let $q$ be a prime that divides the order of $\operatorname{Gal}(C / K')$. Find a field $F$ with $K' \subseteq F \subseteq C$ and $[C : F] = q$. Show that $C / F$ is cyclic, that $q$ is not the characteristic, and that $F$ contains a primitive $q$-th root of unity. Hint: if $q$ is the characteristic, use @prop:kumm-artin-schreier to write $C = F(\beta)$ with $a = \beta^q - \beta \in F$, and look at a root $\gamma \in C$ of $x^q - x - a \beta^{q-1}$.
+3. Use @thm:kumm-hilbert90 to show that $C = F(\beta)$ with $a = \beta^q \in F$. Let $N$ be the norm of $C / F$ (@def:fext-norm-trace). Choose $\gamma \in C$ with $\gamma^q = \beta$. Show that $N(\beta) = \pm a$, and derive that $a$ is a $q$-th power in $F$. This is a contradiction, so $C = K(i)$ and $i \notin K$.
+4. Show that each sum of two squares in $K$ is a square in $K$, and that $K$ is formally real. Why is the characteristic $0$?
 5. Conclude with @thm:rcfm-equivalents that $K$ is real closed.
 
-The hypothesis on the characteristic makes part 1 easy and is needed for @thm:kumm-cyclic in part 3. The title of [@artinschreier1927b] names a characterization of the real closed fields.
+The title of [@artinschreier1927b] names a characterization of the real closed fields.
 :::
 
 ::: exercise exr:rcfm-quintic {level=2 compute=true}

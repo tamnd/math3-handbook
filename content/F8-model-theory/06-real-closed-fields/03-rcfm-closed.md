@@ -10,7 +10,7 @@ A field $R$ is **real closed** if it is formally real and no algebraic extension
 
 We write $R(i)$ for the field $R[x] / (x^2 + 1)$ when $-1$ is not a square in $R$, and $i$ for the class of $x$. Its elements are $u + v i$ with $u, v \in R$. In an ordered field the interval $(a, b)$ is the set of the $x$ with $a < x < b$, and $\lvert x \rvert$ is the larger of $x$ and $-x$.
 
-The proof below uses one estimate twice, so we prove it first.
+The proof below uses one estimate, so we prove it first.
 
 ::: lemma lem:rcfm-root-bound (Large arguments)
 Let $K$ be an ordered field, and let $p = x^n + c_{n-1} x^{n-1} + \dots + c_0$ with $n \geq 1$ and $c_j \in K$. Put $M = 1 + \lvert c_0 \rvert + \dots + \lvert c_{n-1} \rvert$. If $\lvert x \rvert \geq M$, then $p(x)$ has the sign of $x^n$. In particular all roots of $p$ in $K$ lie in $(-M, M)$.

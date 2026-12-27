@@ -46,7 +46,7 @@ $$ q(x_0) = x_0 (x_0^3 + a) + b = \tfrac{3}{4} a x_0 + b . $$
 The numbers $x_0$ and $a$ have opposite signs, so $\tfrac{3}{4} a x_0 = -\tfrac{3}{4} \lvert a \rvert \lvert x_0 \rvert$. Thus 1 holds if and only if $b \geq \tfrac{3}{4} \lvert a \rvert \lvert x_0 \rvert$. Both sides of this inequality are $\geq 0$ when it holds, and cubing keeps the order of numbers $\geq 0$. With $\lvert x_0 \rvert^3 = \lvert a \rvert / 4$ the cube of the right side is $\tfrac{27}{64} \lvert a \rvert^3 \cdot \tfrac{\lvert a \rvert}{4} = \tfrac{27}{256} a^4$. So 1 holds if and only if $b \geq 0$ and $b^3 \geq \tfrac{27}{256} a^4$.
 :::
 
-The number $256 b^3 - 27 a^4$ is the discriminant of $x^4 + ax + b$. On the boundary of the region the polynomial has a double root. For example $x^4 - 4x + 3 = (x - 1)^2 (x^2 + 2x + 3)$, and indeed $256 \cdot 3^3 = 27 \cdot 4^4$. @fig:rcfm-quartic shows the region.
+The number $256 b^3 - 27 a^4$ is the discriminant of $x^4 + ax + b$. On the boundary of the region the polynomial has a multiple root. For example $x^4 - 4x + 3 = (x - 1)^2 (x^2 + 2x + 3)$, and indeed $256 \cdot 3^3 = 27 \cdot 4^4$. @fig:rcfm-quartic shows the region.
 
 ::: figure fig:rcfm-quartic {fig=f8-rcfm-quartic width=0.62}
 The points $(a, b)$ with $-4 \leq a \leq 4$ for which $x^4 + ax + b \geq 0$ for all real $x$. The boundary is the curve $256 b^3 = 27 a^4$ with $b \geq 0$. At the marked point $(-4, 3)$ the polynomial has the double root $1$. The region continues upward and to both sides outside the picture.

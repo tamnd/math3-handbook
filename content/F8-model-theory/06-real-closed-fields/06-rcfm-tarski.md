@@ -48,7 +48,7 @@ The proof found the solution in $\mathfrak{N}$ itself, so we did not need an ele
 
 2. This is part 2 of @prop:qelm-elementary.
 
-3. A quantifier-free sentence of $\mathcal{L}_{\mathrm{or}}$ compares two integers built from $0$ and $1$, and a program can compute them. Section 6.9 gives a program that eliminates the quantifiers. By @rem:qelm-decision the two programs decide $\operatorname{RCF} \models \sigma$, and by part 1 this is the truth of $\sigma$ in $\mathbb{R}$.
+3. A quantifier-free sentence of $\mathcal{L}_{\mathrm{or}}$ compares two integers built from $0$ and $1$, and a program can compute them. Section 6.9 gives an algorithm that eliminates the quantifiers. By @rem:qelm-decision the two together decide $\operatorname{RCF} \models \sigma$, and by part 1 this is the truth of $\sigma$ in $\mathbb{R}$.
 :::
 
 This keeps the promise of @ex:qelm-real-field. There the theory of the field $\mathbb{R}$, without a symbol for the order, was shown to be model complete if the ordered field $\mathbb{R}$ eliminates quantifiers. Now it does. Since $\mathbb{R}$ is a model, part 1 also proves the condition of Section 6.1 for the quartic in each real closed field: the equivalence of the two parts is a sentence of $\mathcal{L}_{\mathrm{or}}$.
@@ -79,10 +79,10 @@ This is the **Tarski-Seidenberg theorem** in its geometric form. Over $\mathbb{R
 2. Let $B$ be the closed ball $x^2 + y^2 + z^2 \leq 1$ without the point $(1, 0, 0)$. If $x^2 + y^2 < 1$, then $(x, y, 0) \in B$. If $x^2 + y^2 = 1$, the only point of the ball above $(x, y)$ is $(x, y, 0)$, and it is in $B$ unless $(x, y) = (1, 0)$. So the shadow of $B$ is the closed disc without the point $(1, 0)$, the set defined by $x^2 + y^2 \leq 1 \wedge (x \neq 1 \vee y \neq 0)$.
 :::
 
-The shadow in part 2 is neither open nor closed. It is semialgebraic, as part 2 of the corollary promises, but its description needs $\neq$ as well as $\leq$. @fig:rcfm-shadow shows it. The same computation holds in each real closed field.
+The shadow in part 2 is neither open nor closed. It is semialgebraic, as part 2 of the corollary promises, but its description uses $\neq$ as well as $\leq$. @fig:rcfm-shadow shows it. The same computation holds in each real closed field.
 
 ::: figure fig:rcfm-shadow {fig=f8-rcfm-shadow width=0.72}
-The ball $x^2 + y^2 + z^2 \leq 1$ without the point $(1, 0, 0)$, drawn as its outline, and its shadow on the plane $z = 0$. The shadow is the closed disc without the point $(1, 0)$, shown as a hollow point on the boundary circle. The picture leaves out the inner points of the ball.
+The ball $x^2 + y^2 + z^2 \leq 1$ without the point $(1, 0, 0)$, drawn as its outline, and its shadow on the plane $z = 0$. The shadow is the closed disc without the point $(1, 0)$, shown as a hollow point on the boundary circle. Dashed lines join two points of the ball to their shadows. The picture leaves out the inner points of the ball.
 :::
 
 ::: check chk:rcfm-tarski

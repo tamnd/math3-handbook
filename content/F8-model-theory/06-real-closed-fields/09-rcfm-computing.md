@@ -2,7 +2,7 @@
 title: Computing with signs
 ---
 
-The proof of @thm:rcfm-tarski uses real closures, which a program can not build. The method of this section goes back to Cohen [@cohen1969], and it uses only the coefficients. It makes a table of the signs of a list of polynomials on the whole line, and it needs no roots in numbers.
+The proof of @thm:rcfm-tarski shows that a formula without quantifiers exists, but it does not say how to find it. The method of this section goes back to Cohen [@cohen1969], and it uses only the coefficients. It makes a table of the signs of a list of polynomials on the whole line, and it needs no roots in numbers.
 
 ## Sign tables
 
@@ -40,8 +40,8 @@ Input: a list $L$ of polynomials in $R[x]$. Output: the sign table of $L$.
 1. If each member of $L$ is constant, return one cell, the line, with the signs of the constants.
 2. Let $p$ be a member of $L$ of the largest degree $d \geq 1$. Let $L'$ be the list of the other members of $L$ and $p'$. Add to $L'$ the remainder of $p$ after division by each of these polynomials that is not constant.
 3. Compute the sign table of $L'$ with this algorithm.
-4. Call a point of this table *known* if a member $q \neq p$ of $L$, or $q = p'$, that is not constant vanishes there. At a known point, $p = sq + r$ with the remainder $r$ in $L'$, so $\operatorname{sgn} p = \operatorname{sgn} r$ there, and this sign is in the table.
-5. At $-\infty$ the sign of $p$ is $(-1)^d \operatorname{sgn} c$, where $c$ is the leading coefficient, and at $\infty$ it is $\operatorname{sgn} c$. Between two neighboring known points, or a known point and $\pm \infty$, put a new point if the signs of $p$ at the two ends are opposite and not $0$.
+4. Call a point of this table *known* if another member $q$ of $L$, or $q = p'$, that is not constant vanishes there. At a known point, $p = sq + r$ with the remainder $r$ in $L'$, so $\operatorname{sgn} p = \operatorname{sgn} r$ there, and this sign is in the table.
+5. At $-\infty$ the sign of $p$ is $(-1)^d \operatorname{sgn} c$, where $c$ is the leading coefficient, and at $\infty$ it is $\operatorname{sgn} c$. Between two neighboring known points, or a known point and $\pm \infty$, put a new point if the signs of $p$ at the two ends are opposite and not $0$. Then $p$ has the sign of the left end before the new point, $0$ at it, and the sign of the right end after it. If there is no new point, $p$ has on the interval the sign of an end where it is not $0$.
 6. Leave out the points of the table of $L'$ that are not roots of a member of $L$ that is not constant, and join the intervals around them. Read the signs of the other members of $L$ from the table of $L'$, and return the result.
 :::
 
@@ -52,7 +52,7 @@ The algorithm stops, and it returns the sign table of $L$. Each step uses only f
 ::: proof
 *It stops.* For a list $L$ let $n_j$ be the number of its members of degree $j$. Fix $D$ at least the largest degree, and compare the words $(n_D, \dots, n_1)$ in the order of a dictionary. In step 2, the member $p$ of degree $d$ is replaced by $p'$ and by remainders. Each remainder has a degree smaller than the degree of its divisor, which is at most $d$. So $n_d$ goes down by $1$, and only the $n_j$ with $j < d$ change. There is no infinite decreasing sequence of such words, since $n_D$ can go down only finitely often, then $n_{D-1}$, and so on.
 
-*It is correct.* We use induction along the same order. All roots of the members of $L'$ are points of its table. The known points include all roots of $p'$ and of the other members of $L$ that are not constant. Let $a < b$ be neighboring known points, where $a$ can be $-\infty$ and $b$ can be $\infty$. Then $p'$ has no root in $(a, b)$. So it has one sign there by @cor:rcfm-intermediate, part 3. By the mean value theorem $p$ is strictly monotone on $(a, b)$, and also on $[a, b]$ if $a$ and $b$ are points. So $p$ has at most one root in $(a, b)$, and none if it is $0$ at $a$ or $b$. At $\infty$ the sign of $p(x)$ is the sign of $c$ for all large $x$, by @lem:rcfm-root-bound, and at $-\infty$ it is $(-1)^d \operatorname{sgn} c$. If the signs at the two ends are opposite and not $0$, then $p$ has a root by @cor:rcfm-intermediate part 2. If they are not, $p$ has no root there. The other members of $L$ have no root in $(a, b)$, so they have the sign that the table of $L'$ gives on the first interval after $a$. So steps 5 and 6 give all roots of the members of $L$ in their order, with all signs. In each step we divide only by leading coefficients, which are not $0$.
+*It is correct.* We use induction along the same order. All roots of the members of $L'$ are points of its table. The known points include all roots of $p'$ and of the other members of $L$ that are not constant. Let $a < b$ be neighboring known points, where $a$ can be $-\infty$ and $b$ can be $\infty$. Then $p'$ has no root in $(a, b)$. So it has one sign there by @cor:rcfm-intermediate, part 3. By the mean value theorem $p$ is strictly monotone on $(a, b)$, and also on $[a, b]$ if $a$ and $b$ are points. So $p$ has at most one root in $(a, b)$, and none if it is $0$ at $a$ or $b$. It is not $0$ at both ends. At $\infty$ the sign of $p(x)$ is the sign of $c$ for all large $x$, by @lem:rcfm-root-bound, and at $-\infty$ it is $(-1)^d \operatorname{sgn} c$. If the signs at the two ends are opposite and not $0$, then $p$ has a root by @cor:rcfm-intermediate part 2. If they are not, $p$ has no root there. The other members of $L$ have no root in $(a, b)$, so they have the sign that the table of $L'$ gives on the first interval after $a$. So steps 5 and 6 give all roots of the members of $L$ in their order, with all signs. In each step we divide only by leading coefficients, which are not $0$.
 :::
 
 The proof gives more. The result depends only on the signs of finitely many rational expressions in the coefficients of $L$. The table that the algorithm returns for $\mathbb{Q}$ is the same in each real closed field, as @cor:rcfm-sturm-line says for one polynomial.
@@ -87,19 +87,19 @@ The package `rcf` also has the Sturm chain, the number of roots in an interval a
 
 ## Parameters
 
-Now let the coefficients be polynomials in $y = (y_1, \dots, y_n)$ over $\mathbb{Q}$. The algorithm needs the degree of each member and the signs of the expressions in step 4 and 5. Before each division, split into cases by the sign of the leading coefficient, a polynomial in $y$. If it is $0$, remove that term and go on with a smaller degree. The cases form a finite tree: each branch is a run of the algorithm, and it stops. Each expression is a fraction whose denominator is a product of leading coefficients that are not $0$ on the branch. Multiply by the square of the denominator, so each test is the sign of a polynomial in $y$.
+Now let the coefficients be polynomials in $y = (y_1, \dots, y_n)$ over $\mathbb{Q}$. The algorithm needs the degree of each member and the signs of the expressions in steps 4 and 5. Before each division, split into cases by the sign of the leading coefficient, a polynomial in $y$. If it is $0$, remove that term and go on with a smaller degree. The cases form a finite tree: each branch is a run of the algorithm, and it stops. Each expression is a fraction whose denominator is a product of leading coefficients that are not $0$ on the branch. Multiply by the square of the denominator, so each test is the sign of a polynomial in $y$.
 
-So a branch is a conjunction $\beta(y)$ of sign conditions, and on it the table is fixed. Then $\exists x \, \varphi(x, y)$, with $\varphi$ quantifier-free, is equivalent in each real closed field to the disjunction of the $\beta$ whose table has a cell that satisfies $\varphi$. This is a new proof of @thm:rcfm-tarski, and a program.
+So a branch is a conjunction $\beta(y)$ of sign conditions, and on it the table is fixed. Then $\exists x \, \varphi(x, y)$, with $\varphi$ quantifier-free, is equivalent in each real closed field to the disjunction of the $\beta$ whose table has a cell that satisfies $\varphi$. This is a new proof of @thm:rcfm-tarski, and an algorithm. For nested quantifiers, start with the innermost one and write $\forall$ as $\neg \exists \neg$. The package `rcf` has only the case without parameters.
 
 ## How long it takes
 
 The tree of cases grows fast. A better method, the cylindrical algebraic decomposition of Collins [@collins1975], is the subject of Chapter 13. Even so, no method can be fast in the worst case.
 
 ::: theorem thm:rcfm-doubly-exponential (Davenport and Heintz, stated)
-Real quantifier elimination is doubly exponential.
+There is a sequence of formulas of $\mathcal{L}_{\mathrm{or}}$ with this property: in each sequence of quantifier-free formulas that are equivalent to them, the size grows doubly exponentially.
 :::
 
-This is the title of the paper [@davenportheintz1988], and we give no more than the title says. The exact family of formulas, the measure of size and the constants are in the paper.
+This is the result of [@davenportheintz1988] as the survey [@basu2014, Section 2.1.3] describes it. The number of alternations of quantifiers in these formulas is linear in the number of variables. The formulas, the measure of size and the constants are in the paper.
 
 ::: check chk:rcfm-computing
 

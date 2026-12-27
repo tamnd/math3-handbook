@@ -36,7 +36,7 @@ The roots of $q_0$ are the roots of $p$, and they are simple. Let $r$ be a root 
 $$ p' = (x - r)^{m-1} \bigl( m u + (x - r) u' \bigr) , $$
 and $m u(r) \neq 0$ in characteristic $0$. So $(x - r)^{m-1}$ divides $g$ and $(x - r)^m$ does not, and $g = (x - r)^{m-1} w$ with $w(r) \neq 0$. Put $v = u / w$, a polynomial since $g$ divides $p$. Then
 $$ q_0 = (x - r) \, v , \qquad q_1 = \frac{m u + (x - r) u'}{w} , \qquad q_1(r) = m \, v(r) . \tag{*} $$
-So $v(r) \neq 0$, and $q_1(r)$ has the sign of $v(r)$, since $m > 0$. In words, $(x - r) p' / p = (x - r) q_1 / q_0$ has the value $m > 0$ at $r$.
+Since $u(r) \neq 0$ and $w(r) \neq 0$, also $v(r) \neq 0$, and $q_1(r)$ has the sign of $v(r)$, since $m > 0$. In words, $(x - r) p' / p = (x - r) q_1 / q_0$ has the value $m > 0$ at $r$.
 
 Let $Z$ be the finite set of the roots in $[a, b]$ of all $q_i$, together with $a$ and $b$. By part 3 of @cor:rcfm-intermediate, each $q_i$ has a constant sign on each interval between two neighboring points of $Z$. So $W$ is constant there. We compare its value at a point $c \in Z$ with its values on the two neighboring intervals.
 
@@ -67,7 +67,7 @@ Let $p \in R[x]$ have degree $\geq 1$, where $R$ is real closed.
 2. The chain of $p$ has its coefficients in $K$, and so do the numbers $p_i(a)$, $p_i(b)$ and the leading coefficients. Their signs are given by the order of $K$. So $V(a)$, $V(b)$, $V(\pm \infty)$ are the same in $R$ and in $R'$.
 :::
 
-Part 2 says that the count does not depend on the real closed field in which we look for the roots. Section 6.5 uses this to compare two real closures. For $x^3 - 3x + 1$, Section 6.1 found $V(-\infty) = 3$ and $V(+\infty) = 0$: three roots in each real closed field that contains $\mathbb{Q}$. Volume C1 uses the same chain to count the roots of a real polynomial in numerical work.
+Part 2 says that the count does not depend on the real closed field in which we look for the roots. Section 6.5 uses this to compare two real closures. For $x^3 - 3x + 1$, Section 6.1 found $V(-\infty) = 3$ and $V(+\infty) = 0$: three roots in each real closed field that contains $\mathbb{Q}$. Volume C1 has a count of the same kind for the eigenvalues of a symmetric tridiagonal matrix (@thm:evc-sturm-count).
 
 ::: check chk:rcfm-sturm
 

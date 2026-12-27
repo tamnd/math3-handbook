@@ -41,7 +41,7 @@ Let $P_0$ be a cone of a field $K$. Then there is an order $<$ of $K$ such that 
 :::
 
 ::: proof
-Let $\mathcal{C}$ be the set of the cones that contain $P_0$, ordered by inclusion. The union of a chain in $\mathcal{C}$ is again a cone, since each of the three properties concerns at most two elements at a time. So each chain has an upper bound, and by Zorn's lemma (@thm:cho-zorn) there is a maximal $P \in \mathcal{C}$.
+Let $\mathcal{C}$ be the set of the cones that contain $P_0$, ordered by inclusion. The union of a nonempty chain in $\mathcal{C}$ is again a cone, since each of the three properties concerns at most two elements at a time. So each chain has an upper bound, and by Zorn's lemma (@thm:cho-zorn) there is a maximal $P \in \mathcal{C}$.
 
 Let $a \in K$. If $a \notin P$, then $P - aP$ is a cone in $\mathcal{C}$ by @lem:rcfm-cone-step, so it equals $P$ by maximality, and $-a \in P$. Thus $a \in P$ or $-a \in P$. If both hold and $a \neq 0$, then $-1 = (-a) \cdot a \cdot (1/a)^2 \in P$, which is false. So $P \cap (-P) = \{0\}$.
 
@@ -107,7 +107,7 @@ For each real $r$ the polynomial $t - r$ has the leading coefficient $1$, so $t 
 The order of $\mathbb{R}(t)$ of @ex:rcfm-infinite. The real numbers form the left part of the line, with $1/t$ above $0$ and below every positive real. The elements $t$, $t + 1$, $2t$ and $t^2$ lie to the right of all real numbers. The gap between the two parts contains no real number, and the picture shows it shorter than it is.
 :::
 
-So $\mathbb{R}(t)$ is an ordered field that contains $\mathbb{R}$ and is not archimedean: the integers are bounded by $t$. The completeness axiom of N1 fails in it. The set $\mathbb{N}$ is bounded by $t$, but if $s$ is an upper bound, then so is $s - 1$, since $n + 1 \leq s$ for each $n$. So there is no least upper bound. This is the kind of field that Tarski's theorem covers.
+So $\mathbb{R}(t)$ is an ordered field that contains $\mathbb{R}$ and is not archimedean: the integers are bounded by $t$. The completeness axiom of N1 fails in it. The set $\mathbb{N}$ is bounded by $t$, but if $s$ is an upper bound, then so is $s - 1$, since $n + 1 \leq s$ for each $n$. So there is no least upper bound. Its real closure (Section 6.5) is a field that Tarski's theorem covers.
 
 ::: check chk:rcfm-formally-real
 
