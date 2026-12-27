@@ -7,9 +7,7 @@ We reduce spaces of matrices, a cotangent bundle and a product of spheres. The l
 ## Grassmannians
 
 ::: example ex:redu-grassmannian (Planes as a reduced space)
-The group $U(k)$ acts on the space $\mathbb{C}^{n \times k}$ of the $n \times k$ matrices by $g \cdot Z = Zg^{-1}$, with the moment map $\mu(Z) = -Z^*Z$ (@ex:momt-unitary). The coadjoint action is the conjugation of Hermitian matrices, so $-I$ is a central value. Its level is
-$$ \mu^{-1}(-I) = \{ Z : Z^*Z = I \} , $$ {#eq:redu-stiefel}
-the set of the matrices with orthonormal columns. If $Zg^{-1} = Z$, then multiplication by $Z^*$ gives $g = I$. So the action on the level is free. Two such matrices have the same column space exactly if they lie in one orbit. So the reduced space is the set of the complex $k$-planes in $\mathbb{C}^n$, the [[grassmannian|Grassmannian]] $\operatorname{Gr}(k, n)$. Its dimension is $2nk - 2k^2 = 2k(n - k)$. For $k = 1$ this is $\mathbb{C}P^{n-1}$ with $\omega_{\mathrm{FS}}$, since the level is the unit sphere.
+The group $U(k)$ acts on the space $\mathbb{C}^{n \times k}$ of the $n \times k$ matrices by $g \cdot Z = Zg^{-1}$, with the moment map $\mu(Z) = -Z^*Z$ (@ex:momt-unitary). The coadjoint action is the conjugation of Hermitian matrices, so $-I$ is a central value. Its level is $\{ Z : Z^*Z = I \}$, the set of the matrices with orthonormal columns. If $Zg^{-1} = Z$, then multiplication by $Z^*$ gives $g = I$. So the action on the level is free. Two such matrices have the same column space exactly if they lie in one orbit. So the reduced space is the set of the complex $k$-planes in $\mathbb{C}^n$, the [[grassmannian|Grassmannian]] $\operatorname{Gr}(k, n)$. Its dimension is $2nk - 2k^2 = 2k(n - k)$. For $k = 1$ this is $\mathbb{C}P^{n-1}$ with $\omega_{\mathrm{FS}}$, since the level is the unit sphere.
 :::
 
 ## Cotangent bundles

@@ -35,9 +35,7 @@ The volume $v(t) = \int_{M_t} \omega_t^m/m!$ is a polynomial in $t$ of degree at
 :::
 
 ::: proof
-*The diffeomorphisms.* The circle acts freely, so $d\mu \ne 0$ on $U$. For an invariant metric let $Y = \nabla\mu/\lvert\nabla\mu\rvert^2$. This is an invariant field on $U$ with $d\mu(Y) = 1$. So $\mu$ grows with speed $1$ along its flow. A curve of the flow stays in a compact set $\mu^{-1}([a, b])$ as long as $\mu$ stays in $[a, b] \subset I$. By @prop:vff-escape it exists until $\mu$ reaches the ends of $I$. So the flow gives an equivariant diffeomorphism
-$$ F \colon Q \times I \to U , \quad \mu(F(x, t)) = t , \quad F(x, c) = x . $$
-In particular all levels are nonempty. Let $f_t$ be the map of the quotients that $F(\cdot, t)$ induces.
+*The diffeomorphisms.* The circle acts freely, so $d\mu \ne 0$ on $U$. For an invariant metric let $Y = \nabla\mu/\lvert\nabla\mu\rvert^2$. This is an invariant field on $U$ with $d\mu(Y) = 1$. So $\mu$ grows with speed $1$ along its flow. A curve of the flow stays in a compact set $\mu^{-1}([a, b])$ as long as $\mu$ stays in $[a, b] \subset I$. By @prop:vff-escape it exists until $\mu$ reaches the ends of $I$. So the flow gives an equivariant diffeomorphism $F \colon Q \times I \to U$ with $\mu(F(x, t)) = t$ and $F(x, c) = x$. In particular all levels are nonempty. Let $f_t$ be the map of the quotients that $F(\cdot, t)$ induces.
 
 *The classes.* Let $\Omega = F^*\omega$. Then $\Omega(\xi, \cdot) = dt$. The closed form
 $$ \Omega + d\bigl( (t - c)\,\alpha \bigr) = \Omega + dt \wedge \alpha + (t - c)\,\pi^*\beta $$ {#eq:redu-corrected-form}

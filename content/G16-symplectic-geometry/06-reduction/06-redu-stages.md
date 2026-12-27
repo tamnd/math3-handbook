@@ -10,9 +10,7 @@ Let the compact group $G$ act on $(M, \omega)$ with the equivariant moment map $
 $$ \nu(x, \zeta) = \mu(x) - \zeta . $$ {#eq:redu-shifted}
 
 ::: proposition prop:redu-shifting (The shifting trick) {lean="none: Mathlib has no moment maps and no coadjoint orbits"}
-Let $\mu^{-1}(\eta)$ be nonempty. The group $G_\eta$ acts freely on $\mu^{-1}(\eta)$ exactly if $G$ acts freely on $\nu^{-1}(0)$. In this case $\mu^{-1}(\eta)/G_\eta$ is a manifold of the dimension
-$$ \dim M - \dim G - \dim G_\eta , $$ {#eq:redu-shifted-dimension}
-and it has exactly one form $\omega_\eta$ whose pullback to $\mu^{-1}(\eta)$ is the restriction of $\omega$. The map $x \mapsto (x, \eta)$ induces a symplectomorphism from $(\mu^{-1}(\eta)/G_\eta, \omega_\eta)$ to $(M \times \mathcal{O}^-)//G$.
+Let $\mu^{-1}(\eta)$ be nonempty. The group $G_\eta$ acts freely on $\mu^{-1}(\eta)$ exactly if $G$ acts freely on $\nu^{-1}(0)$. In this case $\mu^{-1}(\eta)/G_\eta$ is a manifold of the dimension $\dim M - \dim G - \dim G_\eta$, and it has exactly one form $\omega_\eta$ whose pullback to $\mu^{-1}(\eta)$ is the restriction of $\omega$. The map $x \mapsto (x, \eta)$ induces a symplectomorphism from $(\mu^{-1}(\eta)/G_\eta, \omega_\eta)$ to $(M \times \mathcal{O}^-)//G$.
 :::
 
 ::: proof
