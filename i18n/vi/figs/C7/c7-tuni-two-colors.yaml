@@ -1,0 +1,5 @@
+# The labels of figs/C7/c7-tuni-two-colors.py in Vietnamese.
+hour: 'giờ'
+difference: 'hiệu'
+alt:
+  c7-tuni-two-colors: 'Năm hàng của ma trận với các cột A đến F. Các hàng của các giờ 1, 4 và 7 có dấu cộng và các ô vuông đặc cho các số 1. Các hàng của các giờ 3 và 6 có dấu trừ và các ô vuông rỗng có viền đậm cho các số 1. Trong mỗi cột, hai loại này xen kẽ nhau. Dòng cuối cùng có các hiệu 1, -1, 0, 1, 1, 0.'

@@ -1,0 +1,12 @@
+key: iwatakobayashi2021
+type: article
+authors: [Satoru Iwata, Yusuke Kobayashi]
+title: A Weighted Linear Matroid Parity Algorithm
+journal: SIAM Journal on Computing
+volume: 51
+number: 2
+year: 2021
+pages: STOC17-238-STOC17-280
+doi: 10.1137/17m1141709
+open: false
+note: A combinatorial algorithm in polynomial time for matroid parity with weights when the matroid is given by vectors.

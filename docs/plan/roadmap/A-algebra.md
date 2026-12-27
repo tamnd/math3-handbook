@@ -372,7 +372,7 @@ level: graduate
 prereqs: [A8]
 pages: 400
 msc: [20D, 20E, 20B]
-status: planned
+status: writing
 ```
 
 **Why read it.** A3 classifies the groups of order at most 15. This volume gives you the tools with which group theorists took apart all finite groups: transfer, fusion, Frobenius groups, the generalized Fitting subgroup and the structure of primitive permutation groups. It ends with the classification of the finite simple groups and how it is used.
