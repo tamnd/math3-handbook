@@ -19,7 +19,9 @@ $$ \int_{\partial D} \frac{f(\zeta)}{\zeta - z} \, d\zeta - \int_{\lvert \zeta -
 Let $\varepsilon \to 0$. The integral over the small circle is $i \int_0^{2\pi} f(z + \varepsilon e^{i\theta}) \, d\theta$. It tends to $2\pi i f(z)$, because $f$ is continuous at $z$. The right side tends to the integral over $D$ by @thm:mct-dominated. Divide by $2\pi i$ and solve for $f(z)$.
 :::
 
-If $f$ is holomorphic, the second integral is 0 and Cauchy's formula is left. If $f$ has compact support, take a disc $D$ that contains the support. Then the first integral is 0, and
+We use the formula only for discs. In the proof Green's theorem is then needed only for a disc without a smaller disc.
+
+If $f$ is holomorphic, the second integral is 0 and Cauchy's formula is left. If $f$ has compact support, take a disc $D$ that contains the support and the point $z$. Then the first integral is 0, and
 $$ f(z) = \frac1\pi \int_{\mathbb{C}} \frac{\partial f}{\partial \bar\zeta}(\zeta) \, \frac{1}{z - \zeta} \, d\lambda(\zeta) \qquad \text{for } z \in \mathbb{C} , \ f \in C^1_c(\mathbb{C}) . $$ {#eq:hart-pompeiu-compact}
 So $f$ can be recovered from its $\bar\partial$-derivative. The same integral with a given function in place of $\partial f / \partial \bar\zeta$ solves the equation.
 
@@ -33,7 +35,11 @@ Let $f = 1$ on the unit disc and $f = 0$ outside. Take @eq:hart-pompeiu for the 
 $$ \bar z = \frac{1}{2\pi i} \int_{\lvert \zeta \rvert = 1} \frac{d\zeta}{\zeta (\zeta - z)} + u(z) . $$
 The integral does not change on circles $\lvert \zeta \rvert = \rho \ge 1$, and it tends to 0 for $\rho \to \infty$. So it is 0, and $u(z) = \bar z$ on $\Delta$.
 
-For $\lvert z \rvert > 1$ the function $\zeta \mapsto \frac{1}{z - \zeta}$ is holomorphic near the closed disc. The mean over each circle with center 0 is its value $\frac1z$ at 0, by @prop:cif-mean-value. So $u(z) = \frac1\pi \cdot \pi \cdot \frac1z = \frac1z$. Both formulas agree on the unit circle, and $u$ is continuous. @fig:hart-transform shows $\lvert u \rvert$.
+For $\lvert z \rvert > 1$ the function $\zeta \mapsto \frac{1}{z - \zeta}$ is holomorphic near the closed disc. The mean over each circle with center 0 is its value $\frac1z$ at 0, by @prop:cif-mean-value. So $u(z) = \frac1\pi \cdot \pi \cdot \frac1z = \frac1z$.
+
+On the unit circle we use that $u$ is continuous on $\mathbb{C}$. Let $z_k \to z$ and $\lvert z_k \rvert \le S$ for all $k$. In the shifted integral
+$$ u(z_k) = \frac1\pi \int_{\mathbb{C}} \frac{f(z_k - \zeta)}{\zeta} \, d\lambda(\zeta) $$
+the integrand has at most the size $\frac{1}{\lvert \zeta \rvert}$, and it is 0 for $\lvert \zeta \rvert > S + 1$. For $k \to \infty$ the values $f(z_k - \zeta)$ tend to $f(z - \zeta)$, except perhaps on the circle $\lvert z - \zeta \rvert = 1$, which has measure 0. So $u(z_k) \to u(z)$ by @thm:mct-dominated. Both formulas agree on the unit circle, and there they give $u$. @fig:hart-transform shows $\lvert u \rvert$.
 :::
 
 ::: figure fig:hart-transform {fig=n15-hart-transform width=0.65}
@@ -68,7 +74,7 @@ by @eq:hart-pompeiu-compact.
 
 The derivative must go to $f$ and not to the kernel: the derivative of $\frac{1}{z - \zeta}$ has the size $\lvert z - \zeta \rvert^{-2}$, and this is not integrable in the plane.
 
-The numbers $m_j$ are the *moments* of $f$. The first term of @eq:hart-moments says that $u(z)$ is close to $\frac{1}{\pi z} \int f \, d\lambda$ for large $\lvert z \rvert$. In @ex:hart-disc this term is all of $u$.
+The numbers $m_j$ are the *moments* of $f$. The first term of @eq:hart-moments says that $u(z)$ is close to $\frac{1}{\pi z} \int f \, d\lambda$ for large $\lvert z \rvert$. In @ex:hart-disc this term is all of $u$ for $\lvert z \rvert > 1$.
 
 ::: corollary cor:hart-moments (Solutions with compact support) {lean="none: not in Mathlib"}
 Let $f \in C^1_c(\mathbb{C})$. The equation $\frac{\partial v}{\partial \bar z} = f$ has a solution $v \in C^1_c(\mathbb{C})$ exactly if all moments $\int \zeta^j f \, d\lambda$ with $j \ge 0$ are 0. Then $v$ is the transform $u$ of $f$, and $v = 0$ on the unbounded component of $\mathbb{C} \setminus \operatorname{supp} f$.

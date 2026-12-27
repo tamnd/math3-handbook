@@ -41,9 +41,9 @@ Leon Ehrenpreis gave this kind of proof in 1961. The function $u$ need not be 0 
 *The hole is compact.* A hole that reaches the boundary of $\Omega$ can stay.
 
 ::: example ex:hart-line (A shell without a line)
-Let $\Omega = \{ (z, w) \in B(0, 2) : z \ne 0 \}$ and $K = \{ (z, w) \in \Omega : \lvert (z, w) \rvert \le 1 \}$. The set $\Omega \setminus K$ is a shell from which the line $z = 0$ is removed. The function $f = \frac1z$ is holomorphic on it and extends to $\Omega$.
+Let $\Omega = \{ (z, w) \in B(0, 2) : z \ne 0 \}$ and $K = \{ (z, w) \in \Omega : \lvert (z, w) \rvert \le 1 \}$. The set $\Omega \setminus K$ is a shell from which the line $z = 0$ is removed. The function $f = \frac1z$ is holomorphic on it and extends to $\Omega$. But $K$ is not compact: it contains the points $(\frac1m, 0)$, and their limit is not in $\Omega$. So the theorem says nothing here.
 
-Now ask for the ball $B(0, 2)$ in place of $\Omega$. The shell without the line is $B(0, 2) \setminus K_1$ with $K_1 = \overline{B}(0, 1) \cup \{ z = 0 \}$. This set is closed in $B(0, 2)$, but it is not compact: it reaches the sphere $\lvert (z, w) \rvert = 2$. The function $\frac1z$ has no extension to the ball.
+Now ask for the ball $B(0, 2)$ in place of $\Omega$. The shell without the line is $B(0, 2) \setminus K_1$ with $K_1 = \overline{B}(0, 1) \cup \{ z = 0 \}$. This set is closed in $B(0, 2)$, but it is not compact either: it reaches the sphere $\lvert (z, w) \rvert = 2$. The function $\frac1z$ has no extension to the ball.
 
 A bounded function on the shell without the line does extend to the ball. Section 2.7 closes the line, and then @cor:hart-isolated closes the hole.
 :::

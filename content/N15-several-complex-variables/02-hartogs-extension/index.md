@@ -10,7 +10,7 @@ Try the same with two variables $z$ and $w$. You want a function that is holomor
 Left: in the plane one pole fits into a hole. Right: the real part of $\mathbb{C}^2$ with the poles of $\frac1z$, of $\frac{1}{z - w^2}$ and of $\frac{1}{z - w}$. Each of these curves runs through the hole and leaves it.
 :::
 
-Maybe we have not found the right formula yet. Or maybe there is none. This chapter proves that there is none. If a function of two or more variables is holomorphic around a hole, then it is holomorphic in the hole too: the values around it fix a unique extension. Hartogs proved the basic case of this in 1906.
+Maybe we have not found the right formula yet. Or maybe there is none. This chapter proves that there is none. If a function of two or more variables is holomorphic around a hole, then it is holomorphic in the hole too: the values around it fix a unique extension. Hurwitz showed this for $\mathbb{C}^2 \setminus \{0\}$ in 1897, and Hartogs generalized it in 1906.
 
 The first proof uses Cauchy's formula on circles that go around the hole. The second one uses the equation $\bar\partial u = f$. In the plane a solution with compact support is rare. In two or more variables there is one whenever $f$ has compact support and satisfies the condition $\bar\partial f = 0$. This difference closes the hole.
 

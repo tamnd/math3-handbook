@@ -44,7 +44,7 @@ $$ \bar\partial G = \sum_{J, K} \sum_{j \le k} \bar\partial_j G_{JK} \, d\bar z_
 where $h_1$ collects the terms with $j < k$ and contains only $d\bar z_1, \ldots, d\bar z_{k-1}$. So $f - \bar\partial G = h - h_1$ on $D'$. This form contains only $d\bar z_1, \ldots, d\bar z_{k-1}$ and is $\bar\partial$-closed. The open set $D'$ contains $\overline D$. By $S_{k-1}$ there is a smooth form $v$ near $\overline D$ with $\bar\partial v = f - \bar\partial G$. Then $u = v + G$ satisfies $\bar\partial u = f$ near $\overline D$, and $S_k$ is proved.
 :::
 
-For $p = 0$, $q = 0$ and $n = 2$ the proof reads as follows. Let $f = f_1 \, d\bar z + f_2 \, d\bar w$. Solve $\frac{\partial G}{\partial \bar w} = f_2$ by the transform in $w$. Then $f - \bar\partial G = h \, d\bar z$, and $h$ is holomorphic in $w$ because this form is closed. Solve $\frac{\partial v}{\partial \bar z} = h$ by the transform in $z$. It keeps $\frac{\partial v}{\partial \bar w} = 0$, so $u = G + v$.
+For $p = 0$, $q = 0$ and $n = 2$ the proof reads as follows. Let $f = f_1 \, d\bar z + f_2 \, d\bar w$. Before each transform we multiply by a cut-off function, so the equations hold on a smaller product. Solve $\frac{\partial G}{\partial \bar w} = f_2$ by the transform in $w$. Then $f - \bar\partial G = h \, d\bar z$, and $h$ is holomorphic in $w$ because this form is closed. Solve $\frac{\partial v}{\partial \bar z} = h$ by the transform in $z$. It keeps $\frac{\partial v}{\partial \bar w} = 0$, so $u = G + v$.
 
 ## All of the polydisc
 
@@ -68,7 +68,7 @@ Fix $l \ge 2$. For $m \ge l$ the coefficients of $u_m - u_l$ are holomorphic on 
 
 The two cases are different. For $q \ge 1$ the difference of two solutions is itself of the form $\bar\partial w$, and we can remove it. For $q = 0$ it is holomorphic. It can only be made small, and for this one needs that a holomorphic function on $P_m$ is close to a function that is holomorphic on all of $P$. On other sets this can fail: on the annulus $1 < \lvert z \rvert < 2$ in the plane $\frac1z$ is not close to an entire function, by integration over a circle. Chapter 3 studies the sets where it holds.
 
-In the language of G6 the corollary says that the Dolbeault groups of a polydisc of all types $(p, q)$ with $q \ge 1$ are 0.
+The $\bar\partial$-closed smooth forms of type $(p, q)$ on an open set, modulo the forms $\bar\partial u$ with smooth $u$, are a vector space, a *Dolbeault group*. The corollary says that these spaces are 0 for a polydisc and all $q \ge 1$. Chapter 10 studies them.
 
 ::: check chk:hart-dolbeault
 1. Let $n = 1$. For which $p$ and $q$ can the form $f$ in @thm:hart-dolbeault be different from 0? Which formula solves the equation then?

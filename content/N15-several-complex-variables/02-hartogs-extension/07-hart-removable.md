@@ -37,7 +37,7 @@ Let $n \ge 1$, let $\Omega \subseteq \mathbb{C}^n$ be a domain and let $g \in \m
 Let $\Omega \setminus Z = A \cup B$ with disjoint open sets $A$ and $B$. Let $f = 1$ on $A$ and $f = 0$ on $B$. This function is holomorphic and bounded on $\Omega \setminus Z$, so by @thm:hart-riemann it has an extension $F \in \mathcal{O}(\Omega)$. The function $F(F - 1)$ is 0 on the dense set $\Omega \setminus Z$, and so on $\Omega$. So the continuous function $F$ takes only the values 0 and 1 on the connected set $\Omega$. It is constant, and $A$ or $B$ is empty.
 :::
 
-A real curve cuts the plane into parts. The zero set of a holomorphic function has two real dimensions less than the space, and there is a way around it.
+A real line cuts the plane into two parts. The zero set of a holomorphic function has two real dimensions less than the space, and there is a way around it.
 
 ::: example ex:hart-bounds (How much growth is allowed)
 Let $f$ be holomorphic on $\Delta^2$ without the line $z = 0$. If $f$ is bounded, it extends. If $\lvert z f \rvert$ is bounded, then $zf$ extends to a function $h$, and $f = \frac hz$ with $h \in \mathcal{O}(\Delta^2)$. So $f$ extends exactly if $h(0, w) = 0$ for all $w$. This happens if $\lvert f \rvert \le \lvert z \rvert^{-1/2}$, see @exr:hart-root-bound. The bound $\lvert f \rvert \le \lvert z \rvert^{-1}$ is not enough: $\frac1z$ satisfies it.

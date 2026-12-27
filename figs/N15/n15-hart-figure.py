@@ -48,5 +48,5 @@ def hartogs(a, b):
     u = np.array([np.cos(np.radians(-38)), np.sin(np.radians(-38))])
     b.point(C * u, r=2.2)
     b.segment(C * u, W0, color="muted", width=0.6)
-    b.label(C * u, r"\zeta", pos="below", size="footnotesize")
+    b.label(0.885 * u, r"\zeta", pos="center", size="footnotesize")
     a.caption, b.caption = "the figure", "the circle of integration"

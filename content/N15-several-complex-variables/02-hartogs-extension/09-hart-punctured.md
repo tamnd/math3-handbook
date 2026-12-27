@@ -25,6 +25,8 @@ and this is not bounded for $w \to 0$.
 
 For $z \ne 0$ the function $\frac{\bar w}{zN}$ is a solution, by @eq:hart-first. For $w \ne 0$ the function $- \frac{\bar z}{wN}$ is one, by @eq:hart-second. These two sets cover $\Omega$, so the equation has a solution near each point. What fails is to glue the two.
 
+The next example needs @sec:hart-reinhardt.
+
 ::: example ex:hart-one-over-zw (The function that measures the failure)
 Where $zw \ne 0$ the difference of the two solutions is
 $$ \frac{\bar w}{zN} + \frac{\bar z}{wN} = \frac{\lvert w \rvert^2 + \lvert z \rvert^2}{zwN} = \frac{1}{zw} . $$ {#eq:hart-difference}

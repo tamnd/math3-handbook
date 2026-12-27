@@ -8,7 +8,7 @@ The set in @fig:hart-figure depends only on $\lvert z \rvert$ and $\lvert w \rve
 A **Reinhardt domain** is a domain $\Omega \subseteq \mathbb{C}^n$ such that $z \in \Omega$ implies $(e^{i\theta_1} z_1, \ldots, e^{i\theta_n} z_n) \in \Omega$ for all real $\theta_1, \ldots, \theta_n$. It is *complete* if $z \in \Omega$ and $\lvert w_j \rvert \le \lvert z_j \rvert$ for all $j$ imply $w \in \Omega$.
 :::
 
-Polydiscs and balls with center 0 are complete Reinhardt domains. The Hartogs figure is a Reinhardt domain that is not complete. For $n = 1$ the Reinhardt domains are the discs and the annuli with center 0, the plane, and these sets without the point 0.
+Polydiscs and balls with center 0 are complete Reinhardt domains. The Hartogs figure is a Reinhardt domain that is not complete. For $n = 1$ the Reinhardt domains are the discs with center 0, the plane, and the annuli with center 0. Here the inner radius 0 and the outer radius $\infty$ are allowed.
 
 Write $\lvert \Omega \rvert$ for the set of all $(\lvert z_1 \rvert, \ldots, \lvert z_n \rvert)$ with $z \in \Omega$. For $\rho$ with all $\rho_j > 0$ let $T_\rho = \mathbb{T}(0, \rho)$. This torus lies in $\Omega$ exactly if $\rho \in \lvert \Omega \rvert$.
 
@@ -38,7 +38,7 @@ is the same for all $\rho \in \lvert \Omega \rvert^*$.
 :::
 
 ::: proof
-*Part 1.* Let $\rho \in \lvert \Omega \rvert^*$, and choose a closed box $Q \subset \lvert \Omega \rvert^*$ with $\rho$ inside. Change one radius $\rho_j$ within $Q$ and keep the other radii. For fixed $\zeta_k$ with $k \ne j$ the integrand is a holomorphic function of $\zeta_j$ on an annulus. By @thm:laur-laurent its integral over $\lvert \zeta_j \rvert = \rho_j$ does not change. So $c_\nu$ is constant on $Q$, one radius after the other. A function that is locally constant on a connected set is constant, and $\lvert \Omega \rvert^*$ is connected by @lem:hart-tori.
+*Part 1.* Let $\rho \in \lvert \Omega \rvert^*$, and choose a closed box $Q \subset \lvert \Omega \rvert^*$ with $\rho$ inside. Change one radius $\rho_j$ within $Q$ and keep the other radii. The integral over the torus is an iterated integral in any order (@thm:fub-fubini), so we can integrate over $\zeta_j$ first. For fixed $\zeta_k$ with $k \ne j$ the integrand is a holomorphic function of $\zeta_j$ on an annulus. By @thm:laur-laurent its integral over $\lvert \zeta_j \rvert = \rho_j$ does not change. So $c_\nu$ is constant on $Q$, one radius after the other. A function that is locally constant on a connected set is constant, and $\lvert \Omega \rvert^*$ is connected by @lem:hart-tori.
 
 *Part 2.* Let $a \in \Omega$ with $a_j = 0$ and $\nu_j < 0$. By the proof of @lem:hart-tori there are $\varepsilon > 0$ and numbers $\rho_k > 0$ for $k \ne j$ such that $\lvert \Omega \rvert$ contains all points with these $\rho_k$ and $0 \le \rho_j \le \varepsilon$. These tori lie in a compact subset of $\Omega$. Let $M$ be the maximum of $\lvert f \rvert$ on it. Then @eq:hart-laurent gives
 $$ \lvert c_\nu \rvert \le M \rho_1^{-\nu_1} \cdots \rho_n^{-\nu_n} . $$ {#eq:hart-laurent-estimate}
@@ -59,7 +59,7 @@ $$ g(z', w) = \sum_{k \in \mathbb{Z}} g_k(z') w^k , \qquad g_k(z') = \frac{1}{2\
 As in the proof of @thm:hart-figure each $g_k$ is holomorphic. Its Laurent coefficients are the coefficients @eq:hart-laurent of $g$ with $\nu_n = k$, so they are 0. By induction $g_k = 0$ for all $k$, and $g = 0$ on $A'$.
 :::
 
-Part 2 already extends functions. If $\Omega$ meets each plane $z_j = 0$, then the Laurent series is a power series. A power series that converges at a point converges on a polydisc.
+Part 2 already extends functions. If $\Omega$ meets each plane $z_j = 0$, then the Laurent series is a power series. A power series that converges at a point with all coordinates different from 0 converges on a polydisc, by @lem:hart-abel below.
 
 ## Where a power series converges
 
@@ -119,7 +119,7 @@ Let $\Omega = \{ \lvert z \rvert < 1, \lvert w \rvert < 2 \} \cup \{ \lvert z \r
 $$ \hat\Omega = \{ \lvert z \rvert < 2 , \ \lvert w \rvert < 2 , \ \lvert zw \rvert < 2 \} . $$
 @fig:hart-log shows both pictures. The volume of $\Omega$ is $4\pi^2 + 4\pi^2 - \pi^2 = 7\pi^2 \approx 69.09$. For $\hat\Omega$ the limit for $\lvert w \rvert$ is 2 if $\lvert z \rvert \le 1$, and $\frac{2}{\lvert z \rvert}$ after that. By @eq:hsev-volume
 $$ \lambda(\hat\Omega) = 4\pi^2 \Bigl( \int_0^1 \rho \cdot \frac{2^2}{2} \, d\rho + \int_1^2 \rho \cdot \frac{4}{2 \rho^2} \, d\rho \Bigr) = 4\pi^2 (1 + 2 \log 2) \approx 94.21 . $$
-So each function on $\Omega$ is given on a set that is 36 percent larger.
+So each holomorphic function on $\Omega$ extends to a set whose volume is 36 percent larger.
 :::
 
 ::: figure fig:hart-log {fig=n15-hart-log width=0.95 panels=2}

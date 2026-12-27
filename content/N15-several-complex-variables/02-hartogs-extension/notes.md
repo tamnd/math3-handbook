@@ -18,7 +18,7 @@ Section 2.9 shows a domain on which the $\bar\partial$-equation is not always so
 
 ## Link: one complex dimension
 
-G6 proves the case $n = 1$ of the lemma of Section 2.8 on surfaces. There the equation $\bar\partial u = f$ on a compact surface has finitely many conditions, and their number is the genus. On an open set of the plane there is no condition.
+The lemma of Section 2.8 solves $\bar\partial u = f$ on discs with no condition on $f$. On a compact surface there can be conditions: Section 4.5 of G6 finds them in @cor:hodg-dbar, and their number is the genus. So the equation can be solved near each point, but not always on the whole surface.
 
 ## Other books
 

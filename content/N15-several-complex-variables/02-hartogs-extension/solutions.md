@@ -47,7 +47,7 @@ title: Solutions
 :::
 
 ::: answer chk:hart-dolbeault
-1. The type is $(p, q + 1)$ with $q + 1 \le 1$. So $q = 0$, and $p = 0$ or $p = 1$. The transform @eq:hart-transform of $\psi g$ solves the equation, where $g$ is the coefficient of $f$ and $\psi$ is a cut-off function.
+1. The type is $(p, q + 1)$ with $q + 1 \le 1$. So $q = 0$, and $p = 0$ or $p = 1$. Write $f = g \, d\bar z$ or $f = g \, d\bar z \wedge dz$, and let $G$ be the transform @eq:hart-transform of $\psi g$ with a cut-off function $\psi$. Then $u = G$ or $u = G \, dz$ solves the equation.
 2. The last differential is $d\bar w$, and $f = d\bar w \wedge (- \bar w \, d\bar z)$, so $g = - \bar w \, d\bar z$ and $h = 0$. We need $G$ with $\frac{\partial G}{\partial \bar w} = - \bar w$ for the coefficient. Take $u = - \frac12 \bar w^2 \, d\bar z$. Then $\bar\partial u = - \bar w \, d\bar w \wedge d\bar z = \bar w \, d\bar z \wedge d\bar w = f$. The transform would give another $G$, which differs by a function that is holomorphic in $w$.
 3. Each $v_m$ is one of many solutions. Two of them differ by a form with $\bar\partial$ equal to 0, and this form can be large. So the $v_m$ need not converge.
 :::
@@ -120,7 +120,7 @@ The set $\lvert T \rvert$ is given by $0 \le \rho_1 < \rho_2 < 1$, and it is con
 2. Let $\lvert f \rvert \le M$. For $j \ge 0$ take @eq:hart-laurent with the radii $\frac{\rho}{2}$ and $\rho$, where $0 < \rho < 1$. We get
 $$ \lvert c_{jk} \rvert \le M \Bigl( \frac\rho2 \Bigr)^{-j} \rho^{-k} = 2^j M \rho^{-(j + k)} . $$
 For $j + k < 0$ the right side goes to 0 for $\rho \to 0$. So $c_{jk} = 0$.
-3. On $T$ we have $\lvert \frac{z^2}{w} \rvert = \lvert z \rvert \frac{\lvert z \rvert}{\lvert w \rvert} < \lvert z \rvert$. So the function is bounded by 1 and tends to 0 at the origin. Suppose that it has an extension $F \in \mathcal{O}(\Delta^2)$. The Taylor series of $F$ converges normally on each torus $T_\rho \subset T$, so by part 4 of @thm:hart-laurent it is the Laurent series on $T$. But this series is the one term $z^2 w^{-1}$, and it is not a Taylor series. So there is no extension.
+3. On $T$ we have $\lvert \frac{z^2}{w} \rvert = \lvert z \rvert \frac{\lvert z \rvert}{\lvert w \rvert} \le \lvert z \rvert$. So the function is bounded by 1 and tends to 0 at the origin. Suppose that it has an extension $F \in \mathcal{O}(\Delta^2)$. The Taylor series of $F$ converges normally on each torus $T_\rho \subset T$, so by part 4 of @thm:hart-laurent it is the Laurent series on $T$. But this series is the one term $z^2 w^{-1}$, and it is not a Taylor series. So there is no extension.
 :::
 
 ::: solution exr:hart-three

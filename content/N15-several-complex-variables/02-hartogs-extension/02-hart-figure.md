@@ -22,7 +22,7 @@ For fixed $z$ a circle $\lvert \zeta \rvert = c$ with $b < c < 1$ lies in the sl
 
 ::: theorem thm:hart-figure (Extension from a Hartogs figure) {lean="none: not in Mathlib; the Lean exercise of this chapter has the first step"}
 Let $n \ge 2$, let $D \subseteq \mathbb{C}^{n-1}$ be a domain, $D_0 \subseteq D$ open and not empty, and $0 \le b < R \le \infty$. Put
-$$ H = \{ (z', w) \in D \times \mathbb{C} : \lvert w \rvert < R , \ z' \in D_0 \text{ or } \lvert w \rvert > b \} . $$ {#eq:hart-general}
+$$ H = \{ (z', w) \in D \times \mathbb{C} : \lvert w \rvert < R \text{ and } ( z' \in D_0 \text{ or } \lvert w \rvert > b ) \} . $$ {#eq:hart-general}
 Each $f \in \mathcal{O}(H)$ has exactly one extension $F \in \mathcal{O}(D \times D(0, R))$, where $D(0, \infty) = \mathbb{C}$. For $z' \in D$ and $\lvert w \rvert < c$ with $b < c < R$ it is
 $$ F(z', w) = \frac{1}{2\pi i} \int_{\lvert \zeta \rvert = c} \frac{f(z', \zeta)}{\zeta - w} \, d\zeta . $$ {#eq:hart-integral}
 In particular, each holomorphic function on the Hartogs figure in $\Delta^n$ extends to $\Delta^n$.
