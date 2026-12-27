@@ -796,6 +796,8 @@ symbols:
         meaning: 'Liouville''s constant, the sum of 10^(-k!) over k from 1 on'
       - scope: C9/10-learning-with-errors
         meaning: 'a lattice, the integer combinations of the rows of a basis B'
+      - scope: C9/06-discrete-logarithms
+        meaning: 'the period lattice of the pairs (s, t) with s = tx modulo q'
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -3653,6 +3655,8 @@ symbols:
         meaning: 'the number of blocks of all messages together'
       - scope: F14/04-hopf-algebras
         meaning: 'the symmetry of a symmetric monoidal category, the exchange of two tensor factors'
+      - scope: C9/06-discrete-logarithms
+        meaning: 'an encoding of Z/qZ by strings in the generic group model'
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -12489,6 +12493,8 @@ symbols:
         meaning: 'the universal derivation B -> \Omega_{B/A}'
       - scope: S7/08-around-a-circle
         meaning: the diameter of a circle
+      - scope: C9/06-discrete-logarithms
+        meaning: 'the defect z - xy of a triple (g^x, g^y, g^z)'
   # P4 Stochastic Processes, Chapter 3, symbol tables
   - latex: 'h_N'
     meaning: the hitting probability on the state space cut at the state N
@@ -17508,4 +17514,13 @@ symbols:
   - latex: 'QR_N'
     meaning: the set of squares among the units modulo N
     concept: quadratic-residuosity-assumption
+    volume: C9
+  # C9 Cryptography, Chapter 6
+  - latex: '\mathrm{Adv}_{\mathrm{CDH}}'
+    meaning: 'the advantage of an adversary for the computational Diffie-Hellman problem'
+    concept: computational-diffie-hellman
+    volume: C9
+  - latex: '\mathrm{Adv}_{\mathrm{DDH}}'
+    meaning: 'the advantage of a distinguisher for the decisional Diffie-Hellman problem'
+    concept: decisional-diffie-hellman
     volume: C9

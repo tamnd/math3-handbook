@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-eums-zeta.py in Vietnamese.
+alt:
+  n23-eums-zeta: "Đường cong nét liền |zeta(1/2 + it)| với t từ 0 đến 30 bắt đầu gần 1.46, đi xuống đến khoảng 0.5, rồi tạo thành các sóng có độ cao khác nhau, với các không điểm tại 14.13, 21.02 và 25.01. Đường cong nét đứt ứng với N = 2 đi theo đường cong này đến khoảng t = 11, rồi đi lên và ra khỏi hình. Đường cong nét chấm gạch ứng với N = 4 đi theo đường cong nét liền đến khoảng t = 23. Sóng cuối của đường cong ứng với N = 4 đến quá muộn và quá cao. Đường cong nét chấm ứng với N = 6 gần như nằm trên đường cong nét liền."
