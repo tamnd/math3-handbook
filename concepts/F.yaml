@@ -8359,3 +8359,103 @@
     vi: [các mở rộng cuối]
   home: F8/08-omitting-types/09-omty-arithmetic
   prerequisites: [elementary-substructure, peano-arithmetic, nonstandard-model]
+# F8 Model Theory, Chapter 9
+- id: age-of-structure
+  term:
+    en: age of a structure
+    vi: tuổi của một cấu trúc
+  forms:
+    en: [age, ages of structures]
+    vi: [tuổi, tuổi của các cấu trúc]
+  home: F8/09-fraisse-limits/02-frai-age
+  prerequisites: [first-order-substructure, structure-isomorphism]
+- id: hereditary-property
+  term:
+    en: hereditary property
+    vi: tính chất di truyền
+  forms:
+    en: [hereditary properties]
+    vi: [các tính chất di truyền]
+  home: F8/09-fraisse-limits/02-frai-age
+  prerequisites: [age-of-structure]
+- id: joint-embedding-property
+  term:
+    en: joint embedding property
+    vi: tính chất nhúng chung
+  forms:
+    en: [joint embedding]
+    vi: [nhúng chung]
+  home: F8/09-fraisse-limits/02-frai-age
+  prerequisites: [age-of-structure]
+- id: amalgamation-property
+  term:
+    en: amalgamation property
+    vi: tính chất hợp nhất
+  forms:
+    en: [amalgamation, amalgam]
+    vi: [sự hợp nhất]
+  home: F8/09-fraisse-limits/03-frai-theorem
+  prerequisites: [first-order-substructure, structure-isomorphism]
+- id: ultrahomogeneous-structure
+  term:
+    en: ultrahomogeneous structure
+    vi: cấu trúc siêu thuần nhất
+  forms:
+    en: [ultrahomogeneous structures, ultrahomogeneous]
+    vi: [các cấu trúc siêu thuần nhất, siêu thuần nhất]
+  home: F8/09-fraisse-limits/03-frai-theorem
+  prerequisites: [first-order-substructure, structure-isomorphism]
+- id: fraisse-class
+  term:
+    en: Fraïssé class
+    vi: lớp Fraïssé
+  forms:
+    en: [Fraïssé classes]
+    vi: [các lớp Fraïssé]
+  home: F8/09-fraisse-limits/03-frai-theorem
+  prerequisites: [hereditary-property, joint-embedding-property, amalgamation-property]
+- id: fraisse-limit
+  term:
+    en: Fraïssé limit
+    vi: giới hạn Fraïssé
+  forms:
+    en: [Fraïssé limits]
+    vi: [các giới hạn Fraïssé]
+  home: F8/09-fraisse-limits/03-frai-theorem
+  prerequisites: [fraisse-class, ultrahomogeneous-structure, age-of-structure, countable-set]
+- id: henson-graph
+  term:
+    en: Henson graph
+    vi: đồ thị Henson
+  forms:
+    en: [Henson graphs]
+    vi: [các đồ thị Henson]
+  home: F8/09-fraisse-limits/04-frai-examples
+  prerequisites: [fraisse-limit]
+- id: extension-axiom
+  term:
+    en: extension axiom
+    vi: tiên đề mở rộng
+  forms:
+    en: [extension axioms]
+    vi: [các tiên đề mở rộng]
+  home: F8/09-fraisse-limits/06-frai-random-graph
+  prerequisites: [first-order-sentence]
+- id: countable-random-graph
+  term:
+    en: random graph
+    vi: đồ thị ngẫu nhiên
+  forms:
+    en: [the random graph]
+    vi: [đồ thị ngẫu nhiên đếm được]
+  home: F8/09-fraisse-limits/06-frai-random-graph
+  prerequisites: [extension-axiom, countable-set, fraisse-limit]
+- id: first-order-zero-one-law
+  term:
+    en: zero-one law for first-order logic
+    vi: luật 0-1 của logic bậc nhất
+  forms:
+    en: [zero-one law]
+    vi: [luật 0-1]
+  home: F8/09-fraisse-limits/07-frai-zero-one
+  prerequisites: [first-order-sentence, countable-random-graph, complete-theory]
