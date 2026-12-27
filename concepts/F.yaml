@@ -7805,6 +7805,46 @@
     en: [multiset orders]
   home: F13/03-ordinal-notations/08-onot-multisets
   prerequisites: [well-founded-relation]
+- id: omega-rule
+  term:
+    en: ω-rule
+    vi: quy tắc ω
+  forms:
+    en: [ω-rules]
+  home: F13/04-gentzen/03-gent-omega-rule
+  prerequisites: [one-sided-sequent-calculus]
+- id: infinitary-derivation
+  term:
+    en: infinitary derivation
+    vi: phép suy dẫn vô hạn
+  forms:
+    en: [infinitary derivations]
+  home: F13/04-gentzen/03-gent-omega-rule
+  prerequisites: [omega-rule, transfinite-induction]
+- id: boundedness-theorem
+  term:
+    en: boundedness theorem
+    vi: định lý về tính bị chặn
+  forms:
+    en: [boundedness theorems]
+  home: F13/04-gentzen/06-gent-boundedness
+  prerequisites: [infinitary-derivation, cut-elimination]
+- id: proof-theoretic-ordinal
+  term:
+    en: proof-theoretic ordinal
+    vi: số thứ tự chứng minh
+  forms:
+    en: [proof-theoretic ordinals]
+  home: F13/04-gentzen/06-gent-boundedness
+  prerequisites: [peano-arithmetic, epsilon-number, well-order]
+- id: gentzen-jump
+  term:
+    en: Gentzen jump
+    vi: bước nhảy Gentzen
+  forms:
+    en: [Gentzen jumps]
+  home: F13/04-gentzen/07-gent-jump
+  prerequisites: [transfinite-induction-schema]
 - id: orderable-group
   term:
     en: orderable group
