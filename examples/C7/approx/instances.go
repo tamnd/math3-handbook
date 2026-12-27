@@ -63,7 +63,7 @@ func Streets(open []int, places, clients [][2]int) Stores {
 func SixShops() Stores { return Streets([]int{4, 2, 4}, Places, Shops) }
 
 // FourJobs is the instance of Section 10.8.
-func FourJobs() Jobs { return Jobs{{4, 6, 2, 6}, {7, 5, 7, 7}} }
+func FourJobs() Jobs { return Jobs{{4, 6, 2, 6}, {7, 7, 7, 5}} }
 
 // FourClauses are the clauses of Section 10.4: x or y, x or not y, not x or y, not x or not y.
 func FourClauses() []Clause {

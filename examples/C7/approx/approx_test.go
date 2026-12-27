@@ -507,7 +507,7 @@ func TestJobs(t *testing.T) {
 	p := FourJobs()
 	T, x := p.Limit()
 	machine := p.Assign(x)
-	want(t, "four jobs", fmt.Sprint(T, " ", text(x[0]), " ", text(x[1]), " ", machine, p.Makespan(machine), p.Best()), "")
+	want(t, "four jobs", fmt.Sprint(T, " ", text(x[0]), " ", text(x[1]), " ", machine, p.Makespan(machine), p.Best()), "9 1 1/4 1 1/4 0 3/4 0 3/4 [0 1 0 0] 12 12")
 	check := func(p Jobs) {
 		T, x := p.Limit()
 		positive := 0
@@ -548,11 +548,11 @@ func TestTables(t *testing.T) {
 		r := MeasureForests(n, 20, 10)
 		table += fmt.Sprintf("%d %d %.3f %.3f %.3f %.3f\n", r.N, r.K, 2-2/float64(r.K), r.All, r.Mean, r.Max)
 	}
-	want(t, "forests", table, "")
+	want(t, "forests", table, "8 4 1.500 1.672 1.268 1.449\n16 8 1.750 2.167 1.566 1.680\n32 16 1.875 2.454 1.755 1.819\n64 32 1.938 2.814 1.858 1.895\n")
 	table = ""
 	for _, n := range []int{5, 10, 20} {
 		a, b := MeasureSets(n, 30, 10)
 		table += fmt.Sprintf("%d %.3f %.3f\n", n, a, b)
 	}
-	want(t, "sets", table, "")
+	want(t, "sets", table, "5 1.065 1.000\n10 1.100 1.029\n20 1.160 1.682\n")
 }
