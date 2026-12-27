@@ -1,0 +1,5 @@
+# The labels of figs/A15/a15-prim-orbitals.py in Vietnamese.
+'(a)~disjoint pairs': '(a)~các cặp rời nhau'
+'(b)~pairs with one element in common': '(b)~các cặp có đúng một phần tử chung'
+alt:
+  a15-prim-orbitals: 'Hai đồ thị trên cùng mười điểm. Các điểm là những hình tròn mang tên 12, 34, 15, 23, 45 trên một đường tròn ngoài và 35, 25, 24, 14, 13 trên một đường tròn trong. Bên trái: đồ thị Petersen, gồm một ngũ giác ở ngoài, một ngôi sao năm cánh ở trong và năm đoạn thẳng nối hai phần. Ba đỉnh kề 34, 45 và 35 của 12 được tô màu. Bên phải: 30 đoạn thẳng còn lại. Sáu đỉnh kề 15, 23, 25, 24, 14 và 13 của 12 được tô màu. Các đoạn thẳng tại 12 được vẽ đậm, và 12 có đường viền đậm.'

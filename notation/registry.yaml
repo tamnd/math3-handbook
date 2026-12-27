@@ -2933,6 +2933,8 @@ symbols:
         meaning: the fraction of the vertices in the giant component of G(n, c/n), the root in (0, 1) of 1 - beta = exp(-c beta), as beta(c)
       - scope: G12/02-exponential-map
         meaning: 'the power series of (1 - e^(-z))/z, also at a linear map'
+      - scope: A15/01-permutation-groups
+        meaning: 'the share of the elements with a cycle of prime length p, n/2 < p <= n - 3, as \beta(n)'
   - latex: '\operatorname{odd}(.)'
     meaning: the number of components of H with an odd number of vertices
     concept: perfect-matching
@@ -4645,6 +4647,8 @@ symbols:
         meaning: 'the unit disc'
       - scope: N15/07-weierstrass-preparation
         meaning: 'the discriminant of a Weierstrass polynomial, a holomorphic function of z'''
+      - scope: A15/01-permutation-groups
+        meaning: 'an orbital, an orbit of a permutation group on the ordered pairs of points'
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -19672,6 +19676,31 @@ symbols:
   - latex: '\lvert v \wedge w\rvert'
     meaning: 'the area of the parallelogram of two vectors v and w'
     volume: G16
+  # A15 Finite Group Theory, Chapter 1
+  - latex: '\operatorname{Sym}(.)'
+    meaning: 'the group of all permutations of the set X'
+    concept: symmetric-group
+    volume: A15
+  - latex: 'G_{(Y)}'
+    meaning: 'the pointwise stabilizer of a set Y of points, the elements of G that fix each point of Y'
+    volume: A15
+  - latex: 'G_{\{Y\}}'
+    meaning: 'the setwise stabilizer of Y, the elements of G that map the set Y to itself'
+    volume: A15
+  - latex: '\operatorname{Hol}(.)'
+    meaning: 'the holomorph of the group G'
+    concept: holomorph
+    volume: A15
+  - latex: '\operatorname{Soc}(.)'
+    meaning: 'the socle of the group G'
+    concept: socle-of-group
+    volume: A15
+  - latex: '\mathrm{AGL}(.)'
+    meaning: 'the group of the invertible affine maps v \mapsto Av + b of a vector space V'
+    volume: A15
+  - latex: '\mathrm{PGL}_2(.)'
+    meaning: 'the group of the fractional linear maps over the field with q elements, as \mathrm{PGL}_2(q)'
+    volume: A15
   # F8 Model Theory, Chapter 8
   - latex: '\mathfrak{M}_{\mathrm{pr}}'
     meaning: 'the prime model of a complete theory, unique up to isomorphism'

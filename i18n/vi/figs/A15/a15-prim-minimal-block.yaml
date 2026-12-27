@@ -1,0 +1,7 @@
+# The labels of figs/A15/a15-prim-minimal-block.py in Vietnamese.
+'1 pair': '1 cặp'
+'2 pairs': '2 cặp'
+'4 pairs': '4 cặp'
+'6 pairs': '6 cặp'
+alt:
+  a15-prim-minimal-block: 'Bốn hàng, mỗi hàng có các điểm 0 đến 11. Các cung phía trên các điểm nối những cặp điểm. Hàng một: một cung đậm từ 0 đến 11. Hàng hai: cung này mảnh, và một cung đậm nối 1 và 10. Hàng ba: các cung đậm nối 2 và 9, 3 và 8. Hàng bốn: các cung đậm nối 4 và 7, 5 và 6, nên sáu cung lồng nhau nối mỗi t với 11 trừ t.'
