@@ -5901,7 +5901,7 @@ Words that need a choice:
 | reduced space | không gian rút gọn |
 | blow-up (symplectic); blow-up (of a solution) | phép nổ, as in G7; bùng nổ, as in N9 |
 | cut (symplectic); cut-off function | phép cắt symplectic; hàm cắt |
-| polytope; facet; edge; vertex | đa diện lồi, as in C4; mặt đối chiều một; cạnh; đỉnh |
+| polytope; facet; edge; vertex | đa diện lồi, as in C4; mặt tối đa, as in C7; cạnh; đỉnh |
 | weight (of a torus action); lattice | trọng, as in A9; dàn. Trọng số is the weight of an edge or of a sum |
 | flow; isotopy; path of maps | dòng; phép đẳng luân; đường các ánh xạ |
 | Hamiltonian; Hamiltonian vector field; Hamiltonian flow | hàm Hamilton; trường vectơ Hamilton; dòng Hamilton |
@@ -5994,6 +5994,11 @@ Words that the chapters added:
 | 6 | bending flow; flat triangle | dòng uốn; tam giác dẹt |
 | 6 | connection form; magnetic term; density | dạng liên thông; số hạng từ; mật độ |
 | 6 | cone point; shell; to blow up a point | đỉnh nón; lớp vỏ; nổ một điểm |
+| 7 | inward normal; corner chart; corner ball | pháp tuyến trong; bản đồ tại đỉnh; hình cầu tại đỉnh |
+| 7 | side (of a polytope); to cut a corner; lattice length | mặt bên, and cạnh in the plane; cắt một góc; độ dài theo dàn |
+| 7 | automorphism; doubly stochastic; dent | tự đẳng cấu; ngẫu nhiên kép; chỗ lõm |
+| 7 | toric variety; fan; sector (between two rays) | đa tạp đại số toric; quạt; miền góc, since hình quạt is a bounded sector |
+| 7 | Hirzebruch surface | mặt Hirzebruch |
 
 Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
 
