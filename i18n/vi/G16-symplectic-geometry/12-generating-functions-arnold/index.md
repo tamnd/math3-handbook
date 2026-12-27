@@ -1,7 +1,7 @@
 ---
 title: "Hàm sinh và giả thuyết Arnold cho xuyến"
 source: content/G16-symplectic-geometry/12-generating-functions-arnold/index.md
-source_hash: "00000000"
+source_hash: "e46e059a"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Trường hợp không suy biến"
 source: content/G16-symplectic-geometry/12-generating-functions-arnold/05-genf-morse.md
-source_hash: "00000000"
+source_hash: "0883d659"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Giả thuyết của Arnold"
 source: content/G16-symplectic-geometry/12-generating-functions-arnold/02-genf-arnold.md
-source_hash: "00000000"
+source_hash: "8e00ee34"
 translator: agent
 reviewed_by: ""
 ---

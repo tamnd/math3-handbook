@@ -1,7 +1,7 @@
 ---
 title: "Trộn một hình vuông có chu kỳ"
 source: content/G16-symplectic-geometry/12-generating-functions-arnold/01-genf-opening.md
-source_hash: "00000000"
+source_hash: "f110240b"
 translator: agent
 reviewed_by: ""
 ---

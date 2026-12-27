@@ -1,7 +1,7 @@
 ---
 title: "Liên hệ: các ánh xạ xoắn và các quỹ đạo tuần hoàn"
 source: content/G16-symplectic-geometry/12-generating-functions-arnold/09-genf-link-dynamics.md
-source_hash: "00000000"
+source_hash: "bc3d2b37"
 translator: agent
 reviewed_by: ""
 ---

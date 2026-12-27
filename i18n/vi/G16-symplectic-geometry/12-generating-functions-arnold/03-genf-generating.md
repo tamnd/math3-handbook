@@ -1,7 +1,7 @@
 ---
 title: "Từ một dòng đến một hàm"
 source: content/G16-symplectic-geometry/12-generating-functions-arnold/03-genf-generating.md
-source_hash: "00000000"
+source_hash: "e9f174d9"
 translator: agent
 reviewed_by: ""
 ---

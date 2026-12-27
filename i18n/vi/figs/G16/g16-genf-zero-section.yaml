@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-genf-zero-section.py in Vietnamese.
+'(a)~a short time': '(a)~một thời gian ngắn'
+'(b)~a longer time': '(b)~một thời gian dài hơn'
+alt:
+  g16-genf-zero-section: "Hai hình của một hình trụ được cắt mở ra, với một đường nằm ngang màu đen O và các cạnh màu xám. (a) Một đường cong màu xanh lam là một đồ thị trên đường nằm ngang. Nó đi lên thành một bướu cao, rồi ở phía dưới đường nằm ngang, và nó gặp đường này tại hai chấm đen. (b) Một đường cong dài màu xanh lam quay ngược lại nhiều lần. Nó gặp đường nằm ngang tại bốn chấm đen."

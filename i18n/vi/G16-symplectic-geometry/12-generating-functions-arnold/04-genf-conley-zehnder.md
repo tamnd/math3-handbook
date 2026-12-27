@@ -1,7 +1,7 @@
 ---
 title: "Định lý của Conley và Zehnder"
 source: content/G16-symplectic-geometry/12-generating-functions-arnold/04-genf-conley-zehnder.md
-source_hash: "00000000"
+source_hash: "91a69ae7"
 translator: agent
 reviewed_by: ""
 ---
