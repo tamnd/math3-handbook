@@ -1,0 +1,5 @@
+title: Braided and symmetric monoidal categories and the braid group
+budget: 37
+concepts: [yang-baxter-equation, braided-monoidal-functor, bicharacter, braid-group, braid-category, super-vector-space, commutative-monoid-object, markov-category, drinfeld-center]
+figures: [f14-brcr-double-swap, f14-brcr-hexagon, f14-brcr-yang-baxter, f14-brcr-generators, f14-brcr-full-twist, f14-brcr-artin-action, f14-brcr-cosets, f14-brcr-copy, f14-brcr-half-braiding]
+sources: [joyalstreet1993, kasselturaev2008, etingof2015, fritz2020, joyalstreet1991c, artin1925, artin1947, maclane1963natural, moore1897, yang1967, baxter1972, fox1976, mathlib2026]
