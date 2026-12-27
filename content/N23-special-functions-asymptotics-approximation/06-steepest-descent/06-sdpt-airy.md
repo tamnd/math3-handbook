@@ -81,7 +81,7 @@ $$ \mathrm{Ai}(-x) = \frac{1}{\sqrt\pi \, x^{1/4}} \Big( \cos\eta + \frac{5}{72\
 
 The error in @eq:sdpt-airy-minus has an explicit bound. For real $v$ we have $|\cos v - 1| \le \frac{v^2}2$. We use this in @eq:sdpt-airy-watson at $x e^{i\pi/3}$, where $\operatorname{Re} \sqrt{x e^{i\pi/3}} = \frac{\sqrt3}{2} \sqrt x$. With @eq:sdpt-airy-negative we get for all $x > 0$
 $$ \big| \sqrt\pi \, x^{1/4} \, \mathrm{Ai}(-x) - \cos\eta \big| \le \frac{x^{1/4}}{\sqrt\pi} \int_0^\infty e^{-\frac{\sqrt3}2 \sqrt x \, u} \, \frac{u^{5/2}}{18} \, du = \frac{5}{72 \zeta} \Big( \frac{2}{\sqrt3} \Big)^{7/2} < \frac{0.115}{\zeta} . $$ {#eq:sdpt-airy-bound}
-The same bound holds for $\mathrm{Bi}(-x)$ and $-\sin\eta$.
+The same bound holds for $\mathrm{Bi}(-x)$ and $-\sin\eta$. @fig:sdpt-airy compares the functions and their leading terms.
 
 ::: figure fig:sdpt-airy {fig=n23-sdpt-airy width=0.95}
 $\mathrm{Ai}$ and $\mathrm{Bi}$ on $[-8, 3]$ (solid), and the leading terms of @thm:sdpt-airy (dashed). The dashed curves leave the solid ones only near 0, where $x^{-1/4}$ is infinite.

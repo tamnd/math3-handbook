@@ -73,7 +73,7 @@ func Trace(f func(complex128) (w, d1, d2 complex128),
 
 1. Between the old and the new path there is no singularity of $f$ or $g$, and no branch cut is crossed.
 2. The new path ends in the same valleys as the old one. If an end is at infinity, show that the arcs between the two paths contribute nothing in the limit, as in the proof of @thm:sdpt-airy.
-3. The highest saddle point of the new path is really necessary. If the path can pass below it, then its term does not belong to the integral.
+3. The highest saddle point of the new path is necessary. If the path can pass below it, then its term does not belong to the integral.
 
 As a numerical check, compute the integral on two different paths with a moderate $x$, for instance a polygon and the path of the program.
 

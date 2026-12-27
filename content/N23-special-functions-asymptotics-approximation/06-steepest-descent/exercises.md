@@ -28,7 +28,7 @@ Let $f(z) = z - \frac{z^3}3$.
 ::: exercise exr:sdpt-gamma-forms {level=2}
 1. Put $t = xe^w$ in Euler's integral, and show that for $x > 0$
 $$ \Gamma(x + 1) = x^{x+1} \int_{-\infty}^\infty e^w e^{-x(e^w - w)} \, dw , \qquad \Gamma(x) = x^x \int_{-\infty}^\infty e^{-x(e^w - w)} \, dw . $$
-2. Compute the number $A$ of @eq:sdpt-A for both integrals. Compute it also for $\Gamma(x) = x^x \int_0^\infty \frac1s \, e^{-x(s - \ln s)} \, ds$.
+2. Compute the number $A$ of @eq:sdpt-correction for both integrals. Compute it also for $\Gamma(x) = x^x \int_0^\infty \frac1s \, e^{-x(s - \ln s)} \, ds$.
 3. Explain why the three numbers agree.
 :::
 

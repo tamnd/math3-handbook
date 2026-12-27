@@ -75,7 +75,7 @@ with a full expansion in the bracket.
 *The root.* The number $\sqrt{\frac\pi x} \, \frac{1}{w'(z_0)}$ has the square $\frac{2\pi}{-xf''(z_0)}$. Its argument is $\arg \omega - \arg (w'(z_0) \, \omega)$, and by @eq:sdpt-sign it differs from $\arg \omega$ by less than $\frac\pi4$.
 :::
 
-If $\Gamma$ runs the other way, then $\omega$ becomes $-\omega$, and the root changes its sign, as it must. The first correction is $\frac Ax$ with the number $A$ of @eq:sdpt-A for $\varphi = -f$ at $c = z_0$. Indeed for a real $\varphi$ this formula is an identity between Taylor coefficients at $c$: $A = \frac12 \sqrt{\varphi_2} \, h''(0)$ with the function $h$ of @eq:sdpt-h. Up to a power of $\sqrt{\varphi_2}$ both sides are polynomials in the coefficients, so it holds for complex coefficients too.
+If $\Gamma$ runs the other way, then $\omega$ becomes $-\omega$, and the root changes its sign, as it must. The first correction is $\frac Ax$ with the number $A$ of @eq:sdpt-correction for $\varphi = -f$ at $c = z_0$. Indeed for a real $\varphi$ this formula is an identity between Taylor coefficients at $c$: $A = \frac12 \sqrt{\varphi_2} \, h''(0)$ with the function $h$ of @eq:sdpt-h. Up to a power of $\sqrt{\varphi_2}$ both sides are polynomials in the coefficients, so it holds for complex coefficients too.
 
 To use the theorem we need four steps.
 

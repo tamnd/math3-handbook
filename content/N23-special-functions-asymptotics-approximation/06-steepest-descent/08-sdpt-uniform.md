@@ -24,7 +24,7 @@ by integration by parts, since $h(t) \, e^{-xt^2} \to 0$ for $t \to \infty$. The
 $$ |E| \le \frac{M}{4x} \int_a^\infty e^{-xt^2} \, dt \le \frac{M}{4x} \, e^{-xa^2} \int_0^\infty e^{-xs^2} \, ds = \frac{\sqrt\pi \, M}{8} \, x^{-3/2} \, e^{-xa^2} . $$
 :::
 
-The bound for $E$ holds for all $a \ge 0$ at the same time, and there is no condition on $a\sqrt x$. If $a \sqrt x$ is large, then $\operatorname{erfc}(a\sqrt x) \approx \frac{e^{-xa^2}}{a\sqrt{\pi x}}$ (@prop:gmfn-erfc-bounds). The first two terms then have the sum of @eq:sdpt-simple. If we repeat the step with $h'$ in place of $g$, we get further terms with $\operatorname{erfc}$ and $e^{-xa^2}$.
+The bound for $E$ holds for all $a \ge 0$ at the same time, and there is no condition on $a\sqrt x$. If $a \sqrt x$ is large, then $\operatorname{erfc}(a\sqrt x) \approx \frac{e^{-xa^2}}{a\sqrt{\pi x}}$ (@prop:gmfn-erfc-bounds). The first two terms then have the sum of @eq:sdpt-simple. If we repeat the step with $h'$ in place of $g$, we get further terms with $\operatorname{erfc}$ and $e^{-xa^2}$. @fig:sdpt-uniform compares the formulas for one $x$.
 
 ::: figure fig:sdpt-uniform {fig=n23-sdpt-uniform width=0.8}
 The integral $I(a, 20)$ for $g(t) = \frac{1}{1+t}$, multiplied by $e^{20a^2}$, for $0 \le a \le 1$ (solid). The values of @eq:sdpt-uniform-erfc (dashed) are close to it for all $a$. The simple formula @eq:sdpt-simple (dotted) goes to infinity at 0.

@@ -4,7 +4,7 @@ title: "Link: coefficients of power series"
 
 The coefficient of $z^n$ in a power series is an integral over a circle. D2 estimates such integrals in combinatorics, and the saddle points of this chapter come back there.
 
-## Coefficients of power series {#sec:sdpt-link-coefficients link=D2}
+## The saddle point bound {#sec:sdpt-link-bound link=D2}
 
 Let $f(z) = \sum a_n z^n$ have coefficients $a_n \ge 0$ and the radius of convergence $\rho$. For each $r \in (0, \rho)$ the sum $f(r) = \sum a_k r^k$ is at least its term $a_n r^n$. So
 $$ a_n \le \min_{0 < r < \rho} \frac{f(r)}{r^n} . $$ {#eq:sdpt-saddle-bound}

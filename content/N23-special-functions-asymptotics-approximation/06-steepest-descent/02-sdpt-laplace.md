@@ -75,7 +75,7 @@ At an interior minimum both sides contribute. The terms of order $\frac1x$ of th
 Let $-\infty \le a < c < b \le \infty$. Let $\varphi \colon (a, b) \to \mathbb{R}$ be measurable, let $g \colon (a, b) \to \mathbb{C}$, and let $\int_a^b |g| \, e^{-x\varphi} \, dt < \infty$ for $x \ge x_0$. Let $\varphi$ and $g$ be smooth near $c$ with $\varphi''(c) > 0$. For each $\delta > 0$ let the infimum of $\varphi$ over the points with $|t - c| \ge \delta$ be larger than $\varphi(c)$. Then as $x \to \infty$
 $$ \int_a^b g \, e^{-x\varphi} \, dt = e^{-x\varphi(c)} \sqrt{\frac{2\pi}{x \varphi''(c)}} \Big( g(c) + \frac Ax + O \Big( \frac{1}{x^2} \Big) \Big) , $$ {#eq:sdpt-interior}
 where, with $\varphi_k = \varphi^{(k)}(c)$,
-$$ A = \frac{g''(c)}{2\varphi_2} - \frac{g'(c) \, \varphi_3}{2\varphi_2^2} - \frac{g(c) \, \varphi_4}{8\varphi_2^2} + \frac{5 \, g(c) \, \varphi_3^2}{24 \varphi_2^3} . $$ {#eq:sdpt-A}
+$$ A = \frac{g''(c)}{2\varphi_2} - \frac{g'(c) \, \varphi_3}{2\varphi_2^2} - \frac{g(c) \, \varphi_4}{8\varphi_2^2} + \frac{5 \, g(c) \, \varphi_3^2}{24 \varphi_2^3} . $$ {#eq:sdpt-correction}
 The bracket has a full expansion in powers of $\frac1x$.
 :::
 
@@ -84,10 +84,10 @@ Since $\varphi$ is smallest at $c$, $\varphi'(c) = 0$. We use @thm:sdpt-laplace 
 $$ 2 \, e^{-x\varphi(c)} \sum_{k=0}^\infty \Gamma \big( k + \tfrac12 \big) \, c_{2k} \, x^{-k - 1/2} . $$ {#eq:sdpt-even}
 Here $c_0 = \frac{g(c)}{2\sqrt{p_0}}$ with $p_0 = \frac{\varphi_2}2$, and $2 \, \Gamma(\frac12) \, c_0 = \sqrt{2\pi/\varphi_2} \; g(c)$. The second term is $2 \, \Gamma(\frac32) \, c_2 = \sqrt\pi \, c_2$, and we divide it by $\sqrt{2\pi/\varphi_2} = \sqrt{\pi/p_0}$. By @eq:sdpt-c2
 $$ A = \sqrt{p_0} \, c_2 = \frac{1}{2p_0} \Big( q_2 - \frac32 \cdot \frac{p_1 q_1 + p_2 q_0}{p_0} + \frac{15}{8} \cdot \frac{p_1^2 q_0}{p_0^2} \Big) . $$
-With $q_2 = \frac{g''(c)}2$, $q_1 = g'(c)$, $p_1 = \frac{\varphi_3}{6}$ and $p_2 = \frac{\varphi_4}{24}$ this is @eq:sdpt-A.
+With $q_2 = \frac{g''(c)}2$, $q_1 = g'(c)$, $p_1 = \frac{\varphi_3}{6}$ and $p_2 = \frac{\varphi_4}{24}$ this is @eq:sdpt-correction.
 :::
 
-The number $A$ has a simple check. If we multiply $\varphi$ by a constant $\lambda > 0$, then $A$ must be divided by $\lambda$, because only $x\varphi$ enters the integral. Each of the four terms has this property. More generally, @eq:sdpt-A satisfies $A(-\varphi) = -A(\varphi)$, and @sec:sdpt-stationary uses this.
+The number $A$ has a simple check. If we multiply $\varphi$ by a constant $\lambda > 0$, then $A$ must be divided by $\lambda$, because only $x\varphi$ enters the integral. Each of the four terms has this property. More generally, @eq:sdpt-correction satisfies $A(-\varphi) = -A(\varphi)$, and @sec:sdpt-stationary uses this.
 
 The leading term needs less. If $\varphi$ is twice continuously differentiable near $c$ and $g$ is continuous at $c$, then the integral divided by the leading term still tends to 1 for $g(c) \ne 0$. This is the case $d = 1$ of @thm:sdpt-laplace-many.
 

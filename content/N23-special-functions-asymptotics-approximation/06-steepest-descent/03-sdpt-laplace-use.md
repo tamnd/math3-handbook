@@ -7,7 +7,7 @@ title: Uses, and several variables
 ::: example ex:sdpt-stirling (Stirling's formula again)
 For $x > 0$ we put $t = xs$ in Euler's integral:
 $$ \Gamma(x + 1) = \int_0^\infty t^x e^{-t} \, dt = x^{x+1} \int_0^\infty e^{-x(s - \ln s)} \, ds . $$ {#eq:sdpt-gamma}
-The function $\varphi(s) = s - \ln s$ has its minimum at $s = 1$, with $\varphi(1) = 1$, $\varphi_2 = 1$, $\varphi_3 = -2$ and $\varphi_4 = 6$. By @eq:sdpt-A with $g = 1$, $A = -\frac68 + \frac{20}{24} = \frac1{12}$. So @cor:sdpt-interior gives
+The function $\varphi(s) = s - \ln s$ has its minimum at $s = 1$, with $\varphi(1) = 1$, $\varphi_2 = 1$, $\varphi_3 = -2$ and $\varphi_4 = 6$. By @eq:sdpt-correction with $g = 1$, $A = -\frac68 + \frac{20}{24} = \frac1{12}$. So @cor:sdpt-interior gives
 $$ \Gamma(x + 1) = \sqrt{2\pi x} \; x^x e^{-x} \Big( 1 + \frac{1}{12x} + O \Big( \frac1{x^2} \Big) \Big) \qquad (x \to \infty) . $$ {#eq:sdpt-stirling}
 This agrees with the first terms of Stirling's series (@thm:eums-stirling). For $x = 10$ the quotient of $10!$ and $\sqrt{20\pi} \, 10^{10} e^{-10}$ is $1.00836536$, and $1 + \frac{1}{120} = 1.00833333$.
 :::
