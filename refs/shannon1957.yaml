@@ -1,0 +1,12 @@
+key: shannon1957
+type: article
+authors: [Claude E. Shannon]
+title: Certain results in coding theory for noisy channels
+journal: Information and Control
+volume: 1
+number: 1
+year: 1957
+pages: 6-25
+doi: 10.1016/s0019-9958(57)90039-6
+open: false
+note: Returns to the coding theorem for channels with noise, with a bound for the average error of a random code in terms of the information density.
