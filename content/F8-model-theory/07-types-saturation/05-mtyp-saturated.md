@@ -2,7 +2,7 @@
 title: Saturated models
 ---
 
-The rational line omits the cut at $\sqrt{2}$, and the real line realizes it. A saturated model is one that realizes every type over every set that is small compared with the model. This section defines these models, reduces their study to types in one variable, and builds models that realize all types over sets of a given size.
+The rational line omits the cut at $\sqrt{2}$, and the real line realizes it. A saturated model is one that realizes every type over every set that is small compared with the model.
 
 ## The definition
 
@@ -57,7 +57,7 @@ $$ \lvert M'' \rvert \leq \lvert M' \rvert + \lvert \mathcal{L} \rvert + \lvert 
 *Saturation.* Let $A \subseteq N$ with $\lvert A \rvert \leq \kappa$, and $p \in S_1^{\mathfrak{N}}(A)$. Each $a \in A$ lies in some $M_{\alpha_a}$. The set of the $\alpha_a$ has size at most $\kappa$, and $\kappa^+$ is regular (@thm:cof-successor-regular). So the set is bounded by some $\alpha < \kappa^+$, and $A \subseteq M_\alpha$. By @rem:mtyp-extension-types, $p \in S_1^{\mathfrak{M}_\alpha}(A)$. So $\mathfrak{M}_{\alpha + 1}$ realizes $p$, and so does $\mathfrak{N}$.
 :::
 
-The step and the chain choose many structures, so the proof uses the axiom of choice, as the whole volume does. If the chain had length $\omega$ only, a countable set $A$ could take one element from each $M_m$, and no $M_m$ would contain $A$. The regularity of $\kappa^+$ prevents this.
+If the chain had length $\omega$ only, a countable set $A$ could take one element from each $M_m$, and no $M_m$ would contain $A$. The regularity of $\kappa^+$ prevents this.
 
 ::: corollary cor:mtyp-saturated-size (Two consequences)
 
@@ -71,7 +71,7 @@ The step and the chain choose many structures, so the proof uses the axiom of ch
 2. The theorem gives a $\kappa^+$-saturated $\mathfrak{N} \succcurlyeq \mathfrak{M}$ with $\lvert N \rvert \leq 2^\kappa = \kappa^+$. Suppose $\lvert N \rvert \leq \kappa$. The set $\{x \neq a : a \in N\}$ is a partial type over $N$, since $N$ is infinite, and $\lvert N \rvert < \kappa^+$. By @lem:mtyp-one-variable it is realized in $\mathfrak{N}$, which is absurd. So $\lvert N \rvert = \kappa^+$, and $\mathfrak{N}$ is $\lvert N \rvert$-saturated.
 :::
 
-The continuum hypothesis is the case $\kappa = \aleph_0$ of $2^\kappa = \kappa^+$. So under CH each infinite structure of size at most $\aleph_1$ in a countable language has a saturated elementary extension of size $\aleph_1$. Without such a hypothesis the theorem gives no saturated model of a given size. Chapter 8 shows that a countable saturated model of a complete theory exists exactly when each $S_n(T)$ is countable. Chapter 11 gives saturated models in each regular uncountable size for the theories it studies, and Section 7.8 finds the saturated algebraically closed fields.
+The continuum hypothesis is the case $\kappa = \aleph_0$ of $2^\kappa = \kappa^+$. So under CH each infinite structure of size at most $\aleph_1$ in a countable language has a saturated elementary extension of size $\aleph_1$. Chapter 8 shows that a countable saturated model of a complete theory exists exactly when each $S_n(T)$ is countable. Chapter 11 gives saturated models in each regular uncountable size for the theories it studies, and Section 7.8 finds the saturated algebraically closed fields.
 
 @fig:mtyp-chain shows the chain of the proof.
 

@@ -63,7 +63,7 @@ The space $S_1(K)$ for an algebraically closed field $K$. Each element of $K$ gi
 
 Let $B_n(A)$ be the set of the $\mathcal{L}(A)$-formulas in $x$ modulo the relation $\mathfrak{M}_A \models \forall x \, (\varphi \leftrightarrow \psi)$. With $\wedge$, $\vee$ and $\neg$ it is a Boolean algebra, the *Lindenbaum algebra* of $\operatorname{Th}(\mathfrak{M}_A)$ in $n$ variables. A complete type $p$ gives the set of the classes of its members. This set is an ultrafilter of $B_n(A)$, since $p$ is closed under $\wedge$ and under consequence and contains exactly one of $\varphi$ and $\neg \varphi$. Conversely the members of the classes in an ultrafilter form a complete type. So $S_n(A)$ is the set of the ultrafilters of $B_n(A)$, and by part 1 of @thm:mtyp-space the map $\varphi \mapsto [\varphi]$ is the map $s$ of Stone's theorem @thm:bool-stone.
 
-Each proper filter $F$ of $B_n(A)$ lies in an ultrafilter: the members of its classes form a partial type, and a complete type that contains it gives the ultrafilter. Here compactness has the role of the axiom of choice in @thm:club-ultrafilter-exists. By part 3 of @thm:mtyp-space the image of $s$ is the set of all the clopen sets, so $B_n(A)$ is isomorphic to the algebra of the clopen subsets of its space of ultrafilters.
+Each proper filter $F$ of $B_n(A)$ lies in an ultrafilter: the members of its classes form a partial type, and a complete type that contains it gives the ultrafilter. Compactness has here the role that the axiom of choice has for filters on a set (@thm:club-ultrafilter-exists). By part 3 of @thm:mtyp-space the image of $s$ is the set of all the clopen sets, so $B_n(A)$ is isomorphic to the algebra of the clopen subsets of its space of ultrafilters.
 
 ::: check chk:mtyp-space
 

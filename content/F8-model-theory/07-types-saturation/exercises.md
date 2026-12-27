@@ -7,7 +7,7 @@ Find all 1-types over $\emptyset$ of an infinite set and of $(\mathbb{Q}, <)$.
 :::
 
 ::: exercise exr:mtyp-naturals {level=1}
-Show that $\{\underline{n} < x : n \in \mathbb{N}\}$ is a partial type over $\mathbb{N}$ in $(\mathbb{N}, <)$ that $\mathbb{N}$ omits. Show that each infinite structure $\mathfrak{M}$ omits a partial type over $M$.
+Show that $\{\underline{n} < x : n \in \mathbb{N}\}$ is a partial type over $\mathbb{N}$ in $(\mathbb{N}, <)$ that $\mathbb{N}$ omits.
 :::
 
 ::: exercise exr:mtyp-successor {level=1}
@@ -55,7 +55,7 @@ Show that $\overline{\mathbb{Q}}$ is homogeneous and not saturated. (Extend a pa
 :::
 
 ::: exercise exr:mtyp-dense-aleph-one {level=3}
-Let $\mathfrak{M}$ be an $\aleph_1$-saturated dense order without endpoints. Show that each countable subset is bounded above, and that for countable $A < B$ some element lies between $A$ and $B$. Deduce again that $(\mathbb{R}, <)$ is not $\aleph_1$-saturated.
+Let $\mathfrak{M}$ be an $\aleph_1$-saturated dense order without endpoints. Show that each countable subset is bounded above, and that for countable $A < B$ some element lies between $A$ and $B$.
 :::
 
 ::: exercise exr:mtyp-definable-size {level=3}
