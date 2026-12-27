@@ -374,6 +374,9 @@ symbols:
         scope: A1/08-eigenvalues
       - scope: N24/01-volterra-equations
         meaning: 'the Mittag-Leffler function, the sum of z^n / \Gamma(n\beta + 1), as E_\beta(z)'
+      - scope: N23/12-best-approximation
+        meaning: 'the distance from f to the polynomials of degree at most n, as E_n(f)'
+        concept: best-uniform-approximation
   - latex: '.^{\mathsf T}'
     meaning: the transpose of a matrix
     concept: transpose
@@ -949,6 +952,8 @@ symbols:
         meaning: 'a lattice in R^n; in Chapter 6, a linear form in logarithms'
       - scope: C9/07-elliptic-curves
         meaning: 'the lattice of the pairs (a, b) with a + b\lambda \equiv 0 \pmod n'
+      - scope: N23/12-best-approximation
+        meaning: 'the norm of an interpolation map, a Lebesgue constant'
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -2831,6 +2836,9 @@ symbols:
         meaning: 'the map whose zeros are the hypothesis, or the skewness of a law'
       - scope: N24/06-cauchy-plemelj
         meaning: 'the parametrization of the closed curve \Gamma, with the period 2\pi'
+      - scope: N23/12-best-approximation
+        meaning: 'the number in strong uniqueness'
+        concept: strong-uniqueness
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -3846,6 +3854,9 @@ symbols:
         meaning: 'the theory of a structure with new constants for a tuple a, as T_a'
       - scope: F8/09-fraisse-limits
         meaning: 'the theory of the limit of a Fraisse class \mathcal{K}, as T_{\mathcal{K}}'
+      - scope: N23/12-best-approximation
+        meaning: 'the Chebyshev polynomial of degree n, as T_n'
+        concept: chebyshev-polynomial
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -4442,6 +4453,9 @@ symbols:
         meaning: 'a contact Hamiltonian, the function \alpha(X) of a field X that keeps the contact structure'
       - scope: N24/07-singular-equations
         meaning: 'the half length of an interval'
+      - scope: N23/12-best-approximation
+        meaning: 'the leveled error at the points of the exchange method, with its sign'
+        concept: exchange-method
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -9983,6 +9997,9 @@ symbols:
         meaning: 'a monoid object, or a monoid'
       - scope: N24/07-singular-equations
         meaning: 'the mean of a function over a period'
+      - scope: N23/12-best-approximation
+        meaning: 'the largest error of the current approximation in the exchange method'
+        concept: exchange-method
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -10580,6 +10597,8 @@ symbols:
       - scope: N24/07-singular-equations
         meaning: 'an integral operator with a weakly singular kernel k on a closed curve'
         concept: weakly-singular-kernel
+      - scope: N23/12-best-approximation
+        meaning: 'a compact metric space, the domain of the continuous functions'
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -11517,6 +11536,9 @@ symbols:
         meaning: 'the constant value of the potential of the equilibrium density inside a curve'
       - scope: P7/09-multiple-testing
         meaning: 'the number of the true hypotheses that a rule rejects'
+      - scope: N23/12-best-approximation
+        meaning: 'a linear space of continuous functions of finite dimension n'
+        concept: haar-space
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator
@@ -12176,6 +12198,8 @@ symbols:
         meaning: 'the coaction of a right comodule V over a coalgebra C, a linear map from V to V \otimes C'
       - scope: N24/03-hilbert-schmidt-kernels
         meaning: 'the largest eigenvalue of an integral operator with a positive kernel'
+      - scope: N23/12-best-approximation
+        meaning: 'a - sqrt(a^2 - 1) for a pole at a > 1'
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -12247,6 +12271,8 @@ symbols:
         meaning: 'the integral of f with respect to the law P'
       - scope: P4/03-harmonic-drift
         meaning: the mean of a function after one step of a chain
+      - scope: N23/12-best-approximation
+        meaning: 'the best approximation of f in a Haar space'
   - latex: '\mu P'
     meaning: the law B \mapsto \int P(x, B) \, \mu(dx)
     volume: P3
@@ -12941,6 +12967,8 @@ symbols:
         meaning: 'the union of the intervals with the radius q^(-n) around the fractions p/q with q from 2 on, without their centers, as U_n'
       - scope: P7/03-unbiased-estimation
         meaning: 'the U-statistic of n data, as U_n'
+      - scope: N23/12-best-approximation
+        meaning: 'the Chebyshev polynomial of the second kind of degree n, as U_n'
   # A8 Representations of Finite Groups, Chapter 5
   - latex: '\operatorname{Ind}_H^G'
     meaning: induction from a subgroup H to G, of a representation or of a class function
@@ -13996,6 +14024,9 @@ symbols:
       - scope: G16/08-contact-manifolds
         meaning: 'the contact structure of a contact form \alpha, the field of the hyperplanes \ker\alpha'
         concept: contact-structure
+      - scope: N23/12-best-approximation
+        meaning: 'the quotient e^{-1/sqrt n} of the points in the function of Newman'
+        concept: newman-rational-theorem
   # C8 Classical Mechanics, Chapter 10
   - latex: 'g^\tau'
     meaning: the action of tau in R^n by the flows of n commuting fields, one after the other

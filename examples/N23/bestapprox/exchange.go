@@ -115,41 +115,38 @@ func Best(f func(float64) float64, x, grid []float64, tol float64, steps int) []
 	}
 }
 
-// largest finds the largest value of e on the increasing points of grid, and then between the two neighbors.
+// largest finds the largest value of e. It looks at each local maximum of e on the increasing points of grid, and
+// then for a larger value between the two neighbors of that point.
 func largest(e func(float64) float64, grid []float64) (at, max float64) {
-	k := 0
+	n := len(grid)
+	v := make([]float64, n)
 	for i, t := range grid {
-		if v := e(t); v > max {
-			k, at, max = i, t, v
-		}
+		v[i] = e(t)
 	}
-	l, r := grid[maxInt(k-1, 0)], grid[minInt(k+1, len(grid)-1)]
-	for i := 0; i < 80; i++ {
-		s, t := l+(r-l)/3, r-(r-l)/3
-		if e(s) > e(t) {
-			r = t
-		} else {
-			l = s
+	for i, t := range grid {
+		if i > 0 && v[i-1] > v[i] || i < n-1 && v[i+1] > v[i] {
+			continue
 		}
-	}
-	if v := e((l + r) / 2); v > max {
-		at, max = (l+r)/2, v
+		if v[i] > max {
+			at, max = t, v[i]
+		}
+		if i == 0 || i == n-1 {
+			continue
+		}
+		l, r := grid[i-1], grid[i+1]
+		for r-l > 1e-9*(1+math.Abs(l)) {
+			s, t := l+(r-l)/3, r-(r-l)/3
+			if e(s) > e(t) {
+				r = t
+			} else {
+				l = s
+			}
+		}
+		if w := e((l + r) / 2); w > max {
+			at, max = (l+r)/2, w
+		}
 	}
 	return at, max
-}
-
-func maxInt(a, b int) int {
-	if a > b {
-		return a
-	}
-	return b
-}
-
-func minInt(a, b int) int {
-	if a < b {
-		return a
-	}
-	return b
 }
 
 // Extreme returns the n+1 points of [a, b] where the Chebyshev polynomial of degree n for this interval is 1 or -1,
