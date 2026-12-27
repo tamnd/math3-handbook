@@ -52,7 +52,7 @@ The translation $\Phi(x, y) = (x + \frac13, y)$ of $\mathbb{R}^2$ is a small map
 ::: example ex:genf-standard (The standard map with a small parameter)
 Let $\tau, \kappa > 0$. A wheel turns freely for a time $\tau$ and then gets a kick:
 $$ x' = x + \tau y , \qquad y' = y - \kappa\sin 2\pi x' , \qquad V(x', y) = \frac{\tau}{2}y^2 - \frac{\kappa}{2\pi}\cos 2\pi x' . $$ {#eq:genf-standard}
-This is a form of the [[standard-map|standard map]]. The function $V$ is periodic in $x'$ but not in $y$. So this is a map of the cylinder $T^*S^1$, and such maps return in @sec:genf-link-dynamics. With $x' = x + a\sin 2\pi y$ in the first step we get the two shears of @ex:genf-two-shears, and $V$ is @eq:genf-two-shears-v. In both cases @eq:genf-step defines the map for all values of the parameters.
+This is a form of the standard map. The function $V$ is periodic in $x'$ but not in $y$. So this is a map of the cylinder $T^*S^1$, and such maps return in @sec:genf-link-dynamics. With $x' = x + a\sin 2\pi y$ in the first step we get the two shears of @ex:genf-two-shears, and $V$ is @eq:genf-two-shears-v. In both cases @eq:genf-step defines the map for all values of the parameters.
 :::
 
 ## The function of a short flow
