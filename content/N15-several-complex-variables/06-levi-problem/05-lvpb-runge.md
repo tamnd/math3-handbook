@@ -10,6 +10,8 @@ $$ 2\pi = \Bigl\lvert \int_{\lvert z \rvert = 1} \Bigl( \frac1z - P(z) \Bigr) \,
 So the distance from $\frac1z$ to the polynomials on $K$ is at least 1. It is exactly 1, since $P = 0$ gives this value.
 :::
 
+The circle $\lvert z \rvert = \frac32$ gives the same bound for the annulus $1 < \lvert z \rvert < 2$. At the end of @sec:hart-dolbeault this annulus showed that approximation can fail.
+
 The hull of the circle is the closed disc, and $f$ is not holomorphic near the hull. This is the only obstacle, also for $n > 1$.
 
 ::: theorem thm:lvpb-runge (Approximation) {lean="none: not in Mathlib"}
