@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="100.87pt" viewBox="0 0 378.1 100.87">
-<!-- figure f2-lsk-skolem-hull from figs/F2/f2-lsk-skolem-hull.py, function hull; fig:lsk-skolem-hull -->
-<metadata id="m3-figure">{"name": "f2-lsk-skolem-hull", "source": "figs/F2/f2-lsk-skolem-hull.py", "function": "hull", "labels": ["fig:lsk-skolem-hull"], "sha256": "c5000e7892005be671f681fa188112f9992a489c622bd54be8534317bd4cce67", "alt": "A large box B. Inside it, three nested boxes: A 0, A 1 and A 2, each larger than the one before. Points in A 0 send arrows labelled f phi to points in A 1 outside A 0, and points in A 1 send arrows to points in A 2 outside A 1. Dots to the right of A 2 stand for the later stages. A note says that A is the union of the stages, a countable elementary substructure."}</metadata>
+<!-- figure f2-lsk-skolem-hull from figs/F2/f2-lsk-skolem-hull.py, function hull; no label -->
+<metadata id="m3-figure">{"name": "f2-lsk-skolem-hull", "source": "figs/F2/f2-lsk-skolem-hull.py", "function": "hull", "labels": [], "sha256": "bf4a83b3808e1a47d6f13fa961e4b6b2c7478c0fd8fb796b601abf6819c82976", "alt": "A large box B. Inside it, three nested boxes: A 0, A 1 and A 2, each larger than the one before. Points in A 0 send arrows labelled f phi to points in A 1 outside A 0, and points in A 1 send arrows to points in A 2 outside A 1. Dots to the right of A 2 stand for the later stages. A note says that A is the union of the stages, a countable elementary substructure."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -98,15 +98,15 @@
 <path fill="#6b7280" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 3.36 0 L 0.66 0.97 L 1.55 0 L 0.66 -0.98 Z M 3.36 0 " transform="matrix(0.997, 0.042, 0.042, -0.997, 94.771, 59.792)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 103.52 -36.23 L 163.41 -44.4 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.605)"/>
 <path fill="#6b7280" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 3.36 0 L 0.66 0.98 L 1.55 0 L 0.66 -0.98 Z M 3.36 0 " transform="matrix(0.988, 0.135, 0.135, -0.988, 159.847, 46.698)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 52.5 -46.15 L 166.28 -69.74 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.605)"/>
-<path fill="#6b7280" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 3.36 0 L 0.66 0.98 L 1.55 0 L 0.66 -0.97 Z M 3.36 0 " transform="matrix(0.977, 0.203, 0.203, -0.977, 162.72, 71.883)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 100.69 -57.49 L 166.27 -69.78 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.605)"/>
+<path fill="#6b7280" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 3.36 0 L 0.66 0.98 L 1.55 0 L 0.66 -0.98 Z M 3.36 0 " transform="matrix(0.98, 0.184, 0.184, -0.98, 162.706, 71.957)"/>
 <path fill="#962c8d" d="M 32.52 41.57 C 32.52 40.64 31.77 39.88 30.83 39.88 C 29.9 39.88 29.14 40.64 29.14 41.57 C 29.14 42.51 29.9 43.27 30.83 43.27 C 31.77 43.27 32.52 42.51 32.52 41.57 Z M 32.52 41.57 "/>
 <path fill="#1f2328" d="M 103.22 38.75 C 103.22 37.81 102.46 37.05 101.53 37.05 C 100.6 37.05 99.84 37.81 99.84 38.75 C 99.84 39.68 100.6 40.44 101.53 40.44 C 102.46 40.44 103.22 39.68 103.22 38.75 Z M 103.22 38.75 "/>
 <path fill="#962c8d" d="M 32.52 57.13 C 32.52 56.2 31.77 55.44 30.83 55.44 C 29.9 55.44 29.14 56.2 29.14 57.13 C 29.14 58.06 29.9 58.82 30.83 58.82 C 31.77 58.82 32.52 58.06 32.52 57.13 Z M 32.52 57.13 "/>
 <path fill="#1f2328" d="M 100.39 59.96 C 100.39 59.02 99.64 58.27 98.7 58.27 C 97.77 58.27 97.02 59.02 97.02 59.96 C 97.02 60.89 97.77 61.64 98.7 61.64 C 99.64 61.64 100.39 60.89 100.39 59.96 Z M 100.39 59.96 "/>
 <path fill="#1f2328" d="M 103.22 38.75 C 103.22 37.81 102.46 37.05 101.53 37.05 C 100.6 37.05 99.84 37.81 99.84 38.75 C 99.84 39.68 100.6 40.44 101.53 40.44 C 102.46 40.44 103.22 39.68 103.22 38.75 Z M 103.22 38.75 "/>
 <path fill="#1f2328" d="M 165.44 47.23 C 165.44 46.3 164.68 45.54 163.75 45.54 C 162.81 45.54 162.06 46.3 162.06 47.23 C 162.06 48.16 162.81 48.92 163.75 48.92 C 164.68 48.92 165.44 48.16 165.44 47.23 Z M 165.44 47.23 "/>
-<path fill="#1f2328" d="M 52.32 48.64 C 52.32 47.71 51.56 46.95 50.63 46.95 C 49.7 46.95 48.94 47.71 48.94 48.64 C 48.94 49.58 49.7 50.33 50.63 50.33 C 51.56 50.33 52.32 49.58 52.32 48.64 Z M 52.32 48.64 "/>
+<path fill="#1f2328" d="M 100.39 59.96 C 100.39 59.02 99.64 58.27 98.7 58.27 C 97.77 58.27 97.02 59.02 97.02 59.96 C 97.02 60.89 97.77 61.64 98.7 61.64 C 99.64 61.64 100.39 60.89 100.39 59.96 Z M 100.39 59.96 "/>
 <path fill="#1f2328" d="M 168.27 72.68 C 168.27 71.75 167.51 70.99 166.57 70.99 C 165.64 70.99 164.88 71.75 164.88 72.68 C 164.88 73.61 165.64 74.37 166.57 74.37 C 167.51 74.37 168.27 73.61 168.27 72.68 Z M 168.27 72.68 "/>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-0" x="359.269" y="16.146"/>

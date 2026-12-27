@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="67.28pt" viewBox="0 0 378.1 67.28">
 <!-- figure f5-ginc-derivability from figs/F5/f5-ginc-derivability.py, function derivability; fig:ginc-derivability -->
-<metadata id="m3-figure">{"name": "f5-ginc-derivability", "source": "figs/F5/f5-ginc-derivability.py", "function": "derivability", "labels": ["fig:ginc-derivability"], "sha256": "e8ffc503b96ddddf70101a56ce84846e72c25158324e4659f2ae1cc741b07998", "alt": "Three panels side by side. D1: from T proves phi, an arrow to T proves Box phi, marked a theorem about T. D2: from Box of phi implies psi and Box phi, an arrow to Box psi, marked modus ponens inside T. D3: from Box phi, an arrow to Box Box phi, marked D1 inside T, since Box phi is Sigma_1 in PA."}</metadata>
+<metadata id="m3-figure">{"name": "f5-ginc-derivability", "source": "figs/F5/f5-ginc-derivability.py", "function": "derivability", "labels": ["fig:ginc-derivability"], "sha256": "011e197354d918b68e2effccbf5e01d88b4bae020fe2a0651b6a8a77a55e5b54", "alt": "Three panels side by side. D1: from T proves phi, an arrow to T proves Box phi, marked a theorem about T. D2: from Box of phi implies psi and Box phi, an arrow to Box psi, marked modus ponens inside T. D3: from Box phi, an arrow to Box Box phi, marked Box phi is Sigma_1 in PA."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

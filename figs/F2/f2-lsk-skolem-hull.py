@@ -8,14 +8,14 @@ from mhb.figlib import FULL, figure
 
 STAGES = [(0.6, 0.85, 2.2, 2.3), (0.4, 0.55, 4.6, 2.6), (0.2, 0.25, 6.8, 2.9)]
 ARROWS = [((1.0, 2.0), (3.5, 2.1), 0), ((1.0, 1.45), (3.4, 1.35), 0), ((3.5, 2.1), (5.7, 1.8), 1),
-          ((1.7, 1.75), (5.8, 0.9), 1)]
+          ((3.4, 1.35), (5.8, 0.9), 1)]
 
 
 def stage(p):
     return min(k for k, (x0, y0, x1, y1) in enumerate(STAGES) if x0 < p[0] < x1 and y0 < p[1] < y1)
 
 
-assert all(stage(p) <= k and stage(q) == k + 1 for p, q, k in ARROWS)
+assert all(stage(p) == k and stage(q) == k + 1 for p, q, k in ARROWS)
 
 ALT = ("A large box B. Inside it, three nested boxes: A 0, A 1 and A 2, each larger than the "
        "one before. Points in A 0 send arrows labelled f phi to points in A 1 outside A 0, and points in A 1 send arrows "

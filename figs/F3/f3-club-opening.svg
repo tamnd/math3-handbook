@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="263.8pt" height="179.34pt" viewBox="0 0 263.8 179.34">
 <!-- figure f3-club-opening from figs/F3/f3-club-opening.py, function opening; fig:club-opening -->
-<metadata id="m3-figure">{"name": "f3-club-opening", "source": "figs/F3/f3-club-opening.py", "function": "opening", "labels": ["fig:club-opening"], "sha256": "9a2f0cb0e389c10f0f170db972fd6f8f537137fad4681df81100f2c2e3abb71c", "alt": "A plot with alpha from 1 to 14 on the horizontal axis and the diagonal line f(alpha) = alpha dashed. From each point of the diagonal an arrow goes down to the value f(alpha), which is below the diagonal. Six of the values equal gamma = 2; these points and the dashed level line at height 2 are in colour."}</metadata>
+<metadata id="m3-figure">{"name": "f3-club-opening", "source": "figs/F3/f3-club-opening.py", "function": "opening", "labels": ["fig:club-opening"], "sha256": "6a48fb164e35b98a181d6090d7b4d246bc7d7a06ddc6b189601e7e711d36531e", "alt": "A plot with alpha from 1 to 14 on the horizontal axis and the diagonal line f(alpha) = alpha dashed. Over each alpha an arrow goes down from the diagonal, or for the last five from the top edge of the plot, to the value f(alpha), which is below the diagonal. Six of the values equal gamma = 2; these points and the dashed level line at height 2 are in colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

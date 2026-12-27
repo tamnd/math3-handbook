@@ -49,10 +49,10 @@ assert {p(y) for y in kerB} == {z for z in kerC if d[z] == cls(0, imA, A)}      
 assert set(d.values()) == {cls(x, imA, A) for x in range(A) if i(x) in imB}          # exact at coker a
 assert {cls(i(x), imB, B) for x in range(A)} == {cls(y, imB, B) for y in range(B) if p(y) in imC}  # at coker b
 
-ALT = ("Left: a grid with the kernels of a, b, c on top, the rows A, B, C, 0 and 0, A', B', C' in the middle, and the "
-       "cokernels of a, b, c at the bottom, with a long curved arrow delta from ker c around the right side and the "
-       "bottom to coker a. Right: the same grid for the rows 0, Z/2, Z/4, Z/2, 0 and the vertical maps 0, 2, 0, with "
-       "every kernel and cokernel a group of order 2 and delta an isomorphism.")
+ALT = ("Left: a grid with the kernels of a, b, c on top, the rows A, B, C, 0 and 0, A', B', C' in the middle, and "
+       "the cokernels of a, b, c at the bottom, with a long arrow delta that bends in straight pieces from ker c "
+       "around the right side and the bottom to coker a. Right: the same grid for the rows 0, Z/2, Z/4, Z/2, 0 and "
+       "the vertical maps 0, 2, 0, with every kernel and cokernel a group of order 2 and delta an isomorphism.")
 
 
 def grid(c, names, verts, dtex):

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure f7-ulc-triangle from figs/F7/f7-ulc-triangle.py, function triangle; fig:ulc-triangle -->
-<metadata id="m3-figure">{"name": "f7-ulc-triangle", "source": "figs/F7/f7-ulc-triangle.py", "function": "triangle", "labels": ["fig:ulc-triangle"], "sha256": "b3bc6b5b4bc3af2f3a3215fdfb6c271f343dd62e8a92e798a37c6c71affafedb", "alt": "Left, a triangle of three points: M at the top left, N at the top right and M star at the bottom. A double arrow goes from M to N, a dashed double arrow from N to M star, and a double arrow from M to M star. Right, (λx.xx)((λy.y)z) at the top, with double arrows to (λy.y)z((λy.y)z) and (λx.xx)z, and from it and from them dashed double arrows to zz at the bottom, which is M star."}</metadata>
+<metadata id="m3-figure">{"name": "f7-ulc-triangle", "source": "figs/F7/f7-ulc-triangle.py", "function": "triangle", "labels": ["fig:ulc-triangle"], "sha256": "61f06827c39ec62f16bf6ecde166d50eec369eebd0bfbb78dd1ab34f5717c2b8", "alt": "Left, a triangle of three points: M at the top left, N at the top right and M star at the bottom. A double arrow goes from M to N, a dashed double arrow from N to M star, and a double arrow from M to M star. Right, (λx.xx)((λy.y)z) at the top, with arrows to (λy.y)z((λy.y)z), to (λx.xx)z and straight down to zz at the bottom, which is M star. Dashed arrows go from the two middle terms to zz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

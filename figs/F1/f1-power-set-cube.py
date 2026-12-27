@@ -30,7 +30,7 @@ POS = {(0, 0, 0): "below left", (1, 0, 0): "below", (0, 1, 0): "below", (0, 0, 1
        (1, 1, 0): "below right", (1, 0, 1): "below left", (0, 1, 1): "above right", (1, 1, 1): "above right"}
 
 ALT = ("A cube drawn in perspective. Its eight corners are labelled with the subsets of 1, 2, 3: the empty set at "
-       "the front bottom corner, the whole set at the opposite corner. A path along three edges goes from the empty "
+       "the left bottom corner, the whole set at the opposite corner. A path along three edges goes from the empty "
        "set through {1} and {1, 2} to {1, 2, 3}.")
 
 

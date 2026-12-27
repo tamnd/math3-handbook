@@ -34,9 +34,9 @@ for a in (False, True):
         if a or b:
             assert (a and c_) or (b and c_)
 
-ALT = ("On the left, a box h : a ∨ b splits into two boxes: Or.inl ha, with ha : a, and Or.inr hb, with hb : b. "
-       "From each box an arrow goes to the right, labelled f : a → c and g : b → c. The two arrows meet at the "
-       "box c. Below: Or.elim h f g : c.")
+ALT = ("On the left, a box h : a ∨ b splits into two boxes: Or.inl ha, with ha : a, and Or.inr hb, with hb : b. From "
+       "each box an arrow goes to the right, labelled f : a → c and g : b → c. The two arrows meet at the box c. "
+       "Under the box c: Or.elim h f g.")
 
 
 def box(c, x, y, w, s, accent=False):

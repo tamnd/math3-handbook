@@ -29,8 +29,8 @@ assert abs((D[0] - E[0]) * u[0] + (D[1] - E[1]) * u[1]) < 1e-9     # DE is perpe
 
 ALT = ("A large isosceles right triangle with the right angle at the bottom left, legs a and hypotenuse c. A smaller "
        "shaded isosceles right triangle sits in the bottom right corner, with the right angle on the hypotenuse; its "
-       "legs are c minus a and its hypotenuse, on the bottom side, is 2a minus c. A dashed segment from the top "
-       "corner marks the part a of the hypotenuse.")
+       "legs are c minus a and its hypotenuse, on the bottom side, is 2a minus c. The rest of the long hypotenuse "
+       "has length a, and a dashed segment joins the top corner to the left corner of the smaller triangle.")
 
 
 @figure("f1-sqrt2-descent", size=(WIDE, 2.2), alt=ALT)
