@@ -53,7 +53,7 @@ def residual(a, b):
     for e, (p, q) in lines.items():
         a.arrow(p, q, width=0.9, dash="solid" if FLOW[e] else "dashed")
     for e, (p, q) in lines.items():
-        number(a, p, q, 0.24, str(FLOW[e]))
+        number(a, p, q, 0.25, str(FLOW[e]))
     vertices(a)
     a.caption = "the flow"
     lines = {}
