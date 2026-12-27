@@ -6,7 +6,7 @@ title: Notes
 
 The transform has its name from the Finnish mathematician Hjalmar Mellin, who lived from 1854 to 1933. Riemann had used it before in his memoir on the zeta function [@flajoletgourdondumas1995]. Mellin gave a summary of his work in 1910, with gamma functions and hypergeometric functions as the main examples [@mellin1910; @watson1922, Section 6.5].
 
-De Bruijn and Knuth brought the method into the analysis of algorithms. The mean height of a plane tree leads to a sum with the divisor function $d(n)$ and the base function $e^{-x^2}$, and the cost of a method of sorting leads to sums like $B(x)$ of @ex:melh-binary. The sum $B(x)$ belongs to the longest run of ones in a random sequence of bits. Flajolet, Gourdon and Dumas collected such examples in 1995 and gave the general method with the dictionary between terms and poles [@flajoletgourdondumas1995].
+De Bruijn and Knuth brought the method into the analysis of algorithms. The mean height of a plane tree leads to a sum with the divisor function $d(n)$ and the base function $e^{-x^2}$. The cost of a method of sorting leads to sums like $B(x)$ of @ex:melh-binary. The sum $B(x)$ belongs to the longest run of ones in a random sequence of bits. Flajolet, Gourdon and Dumas collected such examples in 1995 and gave the general method with the dictionary between terms and poles [@flajoletgourdondumas1995].
 
 Ramanujan wrote his master theorem in 1913, in his first quarterly report to the University of Madras. The report was not published. Hardy presented the theorem in his lectures on Ramanujan and proved it with residues, for functions with the bound @eq:melh-ramanujan-bound. He also saw the relation to the theorem of Carlson [@olafssonpasquale2012].
 
@@ -14,7 +14,7 @@ Hankel wrote his memoir on Fourier integrals with Bessel functions in 1869, and 
 
 ## Where it goes
 
-Volume T3 studies Dirichlet series with a [[functional-equation]]. As in @exr:melh-eta, a symmetry of the transform and a symmetry of the function are the same fact there. The inverse transform over a vertical line is also the usual first step in the study of sums $\sum_{n \le x} a_n$.
+Volume T3 studies Dirichlet series with a functional equation. As in @exr:melh-eta, a symmetry of the transform and a symmetry of the function are the same fact there. The inverse transform over a vertical line is also the usual first step in the study of sums $\sum_{n \le x} a_n$.
 
 In a wedge the harmonic functions $r^s \cos s\theta$ are the elementary solutions of Laplace's equation, with the distance $r$ from the edge. So the Mellin transform in $r$ solves problems in a wedge, as the Fourier transform solves them in a strip. The Hankel transform does the same for problems with symmetry around an axis, such as @ex:melh-layers. In optics the wave far behind a round lens is the Hankel transform of order 0 of the wave in the lens.
 

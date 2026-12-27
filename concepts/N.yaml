@@ -15863,6 +15863,66 @@
   home: N23/10-laplace-transform/09-lopc-talbot
   prerequisites: [bromwich-integral]
   mathlib: none
+- id: mellin-transform
+  term:
+    en: Mellin transform
+    vi: biến đổi Mellin
+  forms:
+    en: [Mellin transforms, transform of Mellin]
+    vi: [các biến đổi Mellin]
+  home: N23/11-mellin-and-hankel/02-melh-transform
+  prerequisites: [fourier-transform]
+  mathlib: mellin
+- id: fundamental-strip
+  term:
+    en: fundamental strip
+    vi: dải cơ bản
+  forms:
+    en: [fundamental strips]
+    vi: [các dải cơ bản]
+  home: N23/11-mellin-and-hankel/02-melh-transform
+  prerequisites: [mellin-transform]
+  mathlib: none
+- id: mellin-inversion-theorem
+  term:
+    en: Mellin inversion theorem
+    vi: định lý nghịch đảo Mellin
+  forms:
+    en: [inversion theorem of Mellin, inversion theorem for the Mellin transform]
+    vi: []
+  home: N23/11-mellin-and-hankel/03-melh-inversion
+  prerequisites: [mellin-transform]
+  mathlib: mellinInv_mellin_eq
+- id: harmonic-sum-mellin
+  term:
+    en: harmonic sum
+    vi: tổng điều hòa
+  forms:
+    en: [harmonic sums]
+    vi: [các tổng điều hòa]
+  home: N23/11-mellin-and-hankel/05-melh-sums
+  prerequisites: [mellin-transform]
+  mathlib: none
+- id: ramanujan-master-theorem
+  term:
+    en: "Ramanujan's master theorem"
+    vi: định lý bậc thầy Ramanujan
+  forms:
+    en: [master theorem of Ramanujan]
+    vi: []
+  home: N23/11-mellin-and-hankel/06-melh-ramanujan
+  prerequisites: [mellin-transform, residue-theorem]
+  mathlib: none
+- id: hankel-transform
+  term:
+    en: Hankel transform
+    vi: biến đổi Hankel
+  forms:
+    en: [Hankel transforms, transform of Hankel]
+    vi: [các biến đổi Hankel]
+  home: N23/11-mellin-and-hankel/07-melh-hankel
+  prerequisites: [bessel-function, plancherel-theorem]
+  mathlib: none
 # N24 Integral Equations, Chapter 5
 - id: double-layer-potential
   term:

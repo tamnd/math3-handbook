@@ -4328,6 +4328,8 @@ symbols:
       - scope: P5/11-rate-distortion
         meaning: 'the distortion of the answer \hat x for the source letter x, as d(x, \hat x); d(p, W) is the mean distortion of the test channel W'
         concept: distortion-function
+      - scope: N23/11-mellin-and-hankel
+        meaning: 'the number of divisors of n, as d(n)'
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -4471,6 +4473,8 @@ symbols:
         meaning: 'the closed ball of radius r around a point x of a metric space, as B(x, r)'
       - scope: C7/09-submodular-functions
         meaning: 'the base polytope of f, as B(f)'
+      - scope: N23/11-mellin-and-hankel
+        meaning: 'the sum of 1 - e^{-x/2^k} over k >= 0, as B(x)'
   - latex: '\overline{B}(\mathbf{a}, r)'
     meaning: the closed ball of radius r around a point a of R^n
     concept: closed-ball
@@ -5757,6 +5761,8 @@ symbols:
         meaning: the completed L-function \Lambda(E, s) = (sqrt(N)/(2 pi))^s Gamma(s) L(E, s)
       - scope: G16
         meaning: 'the space of the Lagrangian subspaces of R^{2n}, as \Lambda(n)'
+      - scope: N23/11-mellin-and-hankel
+        meaning: 'the Dirichlet series of a harmonic sum, the sum of \lambda_k \mu_k^{-s}'
   # T1 Elementary Number Theory, Chapter 6
   - latex: 'r_2(.)'
     meaning: the number of pairs of integers (x, y) with x^2 + y^2 = n
@@ -7152,6 +7158,8 @@ symbols:
         meaning: 'the capacity of a sponge'
       - scope: F14/04-hopf-algebras
         meaning: 'the coefficient c(m, k) of A^k B^{m - k} in (A + B)^m for BA = q AB, and in the last section the element \Delta(1) of a Frobenius algebra'
+      - scope: N23/11-mellin-and-hankel
+        meaning: 'the real part of the line of integration in the inversion of a Mellin transform'
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -7651,6 +7659,8 @@ symbols:
         meaning: 'the diagonalizable group scheme of an abelian group \Gamma, as D(\Gamma), with the points \operatorname{Hom}(\Gamma, R^\times)'
       - scope: F13/05-provably-total
         meaning: 'the formula that says that the walk of Hardy from the code a ends for each number, as D(a)'
+      - scope: N23/11-mellin-and-hankel
+        meaning: 'the sum of d(n) e^{-nx} over n >= 1'
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -10787,6 +10797,8 @@ symbols:
         meaning: 'the mate of a morphism f between objects with left duals, a morphism from Y^* to X^*'
       - scope: F14/10-tannaka-finite-groups
         meaning: 'the functor from the representations of G to those of H that a homomorphism f from H to G gives'
+      - scope: N23/11-mellin-and-hankel
+        meaning: 'the Mellin transform of f, the integral of f(x) x^{s - 1} over (0, \infty)'
   - latex: 'f^{**}'
     meaning: the biconjugate of a function f, the conjugate of f^*
     concept: convex-conjugate
@@ -11229,6 +11241,8 @@ symbols:
         meaning: 'the real exponent or the phase, in e^{-x\varphi} or e^{ix\varphi}'
       - scope: P7/06-delta-method
         meaning: 'the map in the delta method, or the function of the scores of a rank statistic'
+      - scope: N23/11-mellin-and-hankel
+        meaning: 'the function of Ramanujan''s master theorem, with the values \varphi(k) in the coefficients'
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -12476,6 +12490,8 @@ symbols:
         concept: strong-szego-limit-theorem
       - scope: F8/08-omitting-types
         meaning: 'the Gödel sentence of PA'
+      - scope: N23/11-mellin-and-hankel
+        meaning: 'the harmonic sum with the base function g'
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
@@ -13059,6 +13075,8 @@ symbols:
         meaning: 'the harmonic polynomials of degree l on R^3, as \mathcal{H}_l'
       - scope: P6/08-martingale-representation
         meaning: 'the Wiener chaos of order n, the space of the multiple integrals I_n(f), as \mathcal{H}_n'
+      - scope: N23/11-mellin-and-hankel
+        meaning: 'the Hankel transform of order \nu > -1, as \mathcal{H}_\nu'
   - latex: 'z(.)'
     meaning: the random Fourier features of a point x, a vector in R^D whose inner products approximate the Gaussian kernel
     concept: random-fourier-features
@@ -13491,6 +13509,8 @@ symbols:
         meaning: the high-pass filter of the wavelet
       - scope: G9/01-sard-theorem
         meaning: 'the function of class C^1 with g(C) = K and g'' = 0 on C'
+      - scope: N23/11-mellin-and-hankel
+        meaning: 'the base function of a harmonic sum'
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx

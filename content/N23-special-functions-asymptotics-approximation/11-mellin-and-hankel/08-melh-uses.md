@@ -23,7 +23,7 @@ We use units in which a charge $q$ in empty space has the potential $\frac{q}{\t
 $$ \frac{1}{\sqrt{r^2 + (z - h)^2}} = \int_0^\infty e^{-k|z - h|} J_0(kr) \, dk \qquad (z \ne h) . $$ {#eq:melh-charge}
 So it is a sum of the modes $e^{\pm kz} J_0(kr)$. Each mode solves Laplace's equation, since $J_0(kr)$ satisfies $u_{xx} + u_{yy} = -k^2 u$ by Bessel's equation.
 
-Let the space $z > 0$ be empty, let $-d < z < 0$ be a layer with the dielectric constant $\varepsilon \ge 1$, and let the plane $z = -d$ be a conductor with the potential 0. We need a potential that is continuous, is 0 at $z = -d$, and has the same value of $V_z$ just above $z = 0$ as of $\varepsilon V_z$ just below. For one $k$ we try $e^{-k|z-h|} + A \, e^{-k(z+h)}$ above and $S \, e^{-kh} \, \frac{\sinh k(z + d)}{\sinh kd}$ in the layer. The conditions at $z = 0$ are $1 + A = S$ and $1 - A = \varepsilon S \coth kd$. So
+Let the space $z > 0$ be empty, let $-d < z < 0$ be a layer with the dielectric constant $\varepsilon \ge 1$, and let the plane $z = -d$ be a conductor with the potential 0. We need a potential that is continuous, is 0 at $z = -d$, and has a jump of $V_z$ at $z = 0$: the limit from above is $\varepsilon$ times the limit from below. For one $k$ we try $e^{-k|z-h|} + A \, e^{-k(z+h)}$ above and $S \, e^{-kh} \, \frac{\sinh k(z + d)}{\sinh kd}$ in the layer. The conditions at $z = 0$ are $1 + A = S$ and $1 - A = \varepsilon S \coth kd$. So
 $$ V = \int_0^\infty \Big( e^{-k|z-h|} + A(k) \, e^{-k(z+h)} \Big) J_0(kr) \, dk \quad (z > 0) , \qquad A(k) = \frac{1 - \varepsilon \coth kd}{1 + \varepsilon \coth kd} . $$ {#eq:melh-layer}
 Since $-1 < A(k) \le 0$, the integral converges absolutely for $z > 0$. For $\varepsilon = 1$ we have $A(k) = -e^{-2kd}$, and by @eq:melh-charge the second part is the potential of a charge $-1$ at $z = -h - 2d$. This is the image of the charge in the conductor. For $d \to \infty$ we get $A = \frac{1 - \varepsilon}{1 + \varepsilon}$, which is an image too, at $z = -h$. For other values there is no closed form, and @eq:melh-layer is a Hankel transform that one computes.
 :::
@@ -49,11 +49,13 @@ $$ \big| (a - it)^2 + r^2 \big| = \big| a - i(t - r) \big| \cdot \big| a - i(t +
 so the integrand is at most $\big( r |t - r| \big)^{-1/2}$, which is integrable on $(0, 1)$ and does not depend on $a$. By dominated convergence $I_a \to \int_0^{\min(1, r)} \frac{dt}{\sqrt{r^2 - t^2}} = \arcsin \frac{\min(1, r)}{r}$.
 :::
 
+@fig:melh-disc shows this function of $r$.
+
 ::: figure fig:melh-disc {fig=n23-melh-disc width=0.85}
 The function of @prop:melh-disc for $0 \le r \le 4$. It is $\frac\pi2$ up to $r = 1$ and then $\arcsin \frac1r$. At $r = 1$ it is continuous, and the graph on the right side starts with a vertical tangent. The dotted curve is $\frac1r$.
 :::
 
-The function in @fig:melh-disc is constant on one part of the axis and not on the other, although the integrand is analytic in $r$. A problem needs this if it gives the potential on the disc and another condition on the rest of the plane.
+The function is constant on one part of the axis and not on the other, although the integrand is analytic in $r$. A problem needs this if it gives the potential on the disc and another condition on the rest of the plane.
 
 ::: example ex:melh-charged-disc (A charged disc)
 A thin conducting disc of radius 1 lies in the plane $z = 0$ in empty space, with its center at the origin. It has the potential $V_0$. We look for a function $V$ that is continuous in $\mathbb{R}^3$, is [[harmonic-function|harmonic]] outside the disc, tends to 0 at infinity and is $V_0$ on the disc. By the maximum principle there is at most one. We claim that it is

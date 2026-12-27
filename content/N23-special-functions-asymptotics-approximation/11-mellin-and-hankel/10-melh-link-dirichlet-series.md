@@ -4,7 +4,7 @@ title: "Link: Dirichlet series and sums"
 
 Analytic number theory reads the size of a sum $\sum_{n \le x} a_n$ from the poles of the series $\sum a_n n^{-s}$. We compare this with the harmonic sums of this chapter.
 
-## Perron's formula as an inversion {#sec:melh-link-dirichlet-series link=T3}
+## Perron's formula as an inversion {#sec:melh-link-perron link=T3}
 
 Let $a_n \in \mathbb{C}$, and let $\Lambda(s) = \sum_{n \ge 1} a_n n^{-s}$ converge absolutely for $\operatorname{Re} s = c > 0$. Let $g$ be the indicator of $(0, 1)$, so $g^*(s) = \frac1s$ for $\operatorname{Re} s > 0$. The harmonic sum is
 $$ G(u) = \sum_{n=1}^\infty a_n \, g(nu) = \sum_{n < 1/u} a_n , \qquad G^*(s) = \frac{\Lambda(s)}{s} , $$ {#eq:melh-cutoff-sum}

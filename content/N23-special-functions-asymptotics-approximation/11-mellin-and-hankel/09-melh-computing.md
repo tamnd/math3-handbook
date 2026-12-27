@@ -28,11 +28,11 @@ Let $f(x) = e^{-x}$ and $s = \frac12$. In the sector with $\alpha < \frac\pi2$ w
 The sum must be cut off. At the right end $e^{-e^u}$ is below $10^{-23}$ for $u \ge 4$. At the left end $F$ decays only like $e^{u/2}$, and the part below $u = -U$ is about $2 e^{-U/2}$. For $U = 64$ this is $2.5 \cdot 10^{-14}$, and with $h = \frac12$ we need 137 nodes on $[-64, 4]$. A left end with slow decay costs more nodes than the accuracy in the middle. One can improve it by @thm:melh-direct: subtract the first terms of $f$ at 0, whose integrals over $(0, e^{-U})$ are known.
 :::
 
+@fig:melh-grid (a) shows the function $F$ of the example with the nodes. Part (b) compares the rule with a rule in $x$. There the singular factor $x^{-1/2}$ limits the order, and the error decreases only like the square root of the step.
+
 ::: figure fig:melh-grid {fig=n23-melh-grid width=1}
 The transform of $e^{-x}$ at $s = \frac12$. (a) The function $F(u) = e^{u/2} e^{-e^u}$ for $-8 \le u \le 3$ and the nodes with $h = \frac12$. (b) The modulus of the error against the number of nodes. Dots: the trapezoidal rule in $u = \ln x$ on $[-64, 4]$. Squares: the midpoint rule in $x$ for $e^{-x} x^{-1/2}$ on $[0, 50]$.
 :::
-
-@fig:melh-grid (b) compares this with a rule in $x$. There the singular factor $x^{-1/2}$ limits the order, and the error decreases only like the square root of the step.
 
 *Many values at once.* For $s = c + \frac{2\pi i k}{Nh}$ and $N$ nodes $u_j = u_0 + jh$ the sum is
 $$ h \, e^{2\pi i k u_0/(Nh)} \sum_{j=0}^{N-1} f(e^{u_j}) \, e^{c u_j} \, e^{2\pi i jk/N} . $$
