@@ -1,7 +1,7 @@
 ---
 title: "Các công thức có nhiều lượng từ hơn"
 source: content/F13-proof-theory/02-cuts-and-herbrand/05-focl-skolem.md
-source_hash: "0f9f2d32"
+source_hash: "32fded72"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ và @thm:focl-herbrand không nói gì về nó, vì có một lượng từ ph�
 
 Hãy đọc câu này như một trò chơi. Bạn nêu tên một người $x$. Sau đó một đối thủ nêu tên một người $y$, và đối thủ thắng nếu $x$ uống rượu còn $y$ thì không. Câu trả lời của đối thủ có thể phụ thuộc vào lựa chọn của bạn, nên nó là một hàm $f$ của $x$. Câu đã cho đúng nếu không có hàm $f$ nào thắng được mọi lựa chọn của bạn, nghĩa là nếu $\exists x \, (D(x) \to D(f(x)))$ đúng với mỗi $f$. Câu cuối cùng này chỉ có lượng từ tồn tại.
 
-::: definition def:focl-herbrand-form (Dạng chuẩn Herbrand)
+::: definition def:focl-herbrand-form (Dạng chuẩn Herbrand) {lean="none: Mathlib chưa có dạng chuẩn Herbrand"}
 Cho $A$ là một câu dạng tiền tố $Q_1 x_1 \dots Q_n x_n \, M$ với ma trận $M$. Với mỗi $j$ mà $Q_j = \forall$, lấy một ký hiệu hàm mới $f_j$ có các đối số là các biến $x_i$ với $i < j$ và $Q_i = \exists$. Nếu không có biến nào như vậy thì $f_j$ là một hằng mới. Trong $M$, thay mỗi biến $x_j$ như vậy bằng $f_j$ với các đối số của nó, và gọi kết quả là $M^H$. **Dạng chuẩn Herbrand** $A^H$ của $A$ là câu $M^H$ với các lượng từ $\exists x_i$ của $A$ đứng ở phía trước. Với một tập $\Gamma$ gồm các câu dạng tiền tố, $\Gamma^H$ là tập các dạng chuẩn Herbrand của chúng, trong đó các câu khác nhau có các ký hiệu mới khác nhau.
 :::
 
@@ -93,7 +93,7 @@ Giả sử có một chương trình như vậy. Cho $\varphi$ là một câu c�
 
 Dạng chuẩn Herbrand được đặt ra cho một câu mà ta muốn chứng minh. Đối với một tiên đề, cùng ý tưởng ấy có chiều ngược lại. Một tiên đề $\forall x \, \exists y \, R(x, y)$ hứa hẹn một đối tượng $y$ cho mỗi $x$. Ta có thể đặt tên cho đối tượng này là $f(x)$ và dùng $\forall x \, R(x, f(x))$ thay cho tiên đề cũ. Tiên đề mới là phổ dụng, nên @thm:focl-herbrand áp dụng được. Nhưng tiên đề mới nói nhiều hơn tiên đề cũ. Nó có chứng minh được nhiều điều hơn về $R$ hay không?
 
-::: definition def:focl-skolemization (Phép Skolem hóa)
+::: definition def:focl-skolemization (Phép Skolem hóa) {lean="none: Mathlib có các hàm Skolem cho mọi công thức của một ngôn ngữ cùng một lúc, nhưng chưa có cho riêng một công thức"}
 Cho $\exists y \, \varphi$ là một công thức của một ngôn ngữ $\mathcal{L}$ với các biến tự do là $\vec x$. Một *ký hiệu hàm Skolem* cho công thức này là một ký hiệu hàm mới $f_\varphi$ với các đối số $\vec x$. *Tiên đề Skolem* của ký hiệu này là câu
 $$ \forall \vec x \, \bigl( \exists y \, \varphi(\vec x, y) \to \varphi(\vec x, f_\varphi(\vec x)) \bigr). $$
 Cho $T$ là một lý thuyết trong $\mathcal{L}$. Đặt $\mathcal{L}_0 = \mathcal{L}$, và đặt $\mathcal{L}_{i+1}$ là $\mathcal{L}_i$ cùng với một ký hiệu hàm Skolem cho mỗi công thức $\exists y \, \varphi$ của $\mathcal{L}_i$ chưa có ký hiệu nào như vậy. **Phép Skolem hóa** biến $T$ thành lý thuyết $T^S$, gồm $T$ cùng với các tiên đề Skolem của mọi ký hiệu này, trong hợp của các ngôn ngữ $\mathcal{L}_i$.

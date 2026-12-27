@@ -1,0 +1,12 @@
+key: bach2013
+type: article
+authors: [Francis Bach]
+title: 'Learning with Submodular Functions: A Convex Optimization Perspective'
+journal: Foundations and Trends in Machine Learning
+volume: 6
+number: 2-3
+year: 2013
+pages: 145-373
+doi: 10.1561/2200000039
+open: false
+note: Submodular functions from the side of convex analysis, with the minimum norm point, the Lovász extension and many examples.

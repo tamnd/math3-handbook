@@ -1,0 +1,8 @@
+key: katsevich2023
+type: preprint
+authors: [Anya Katsevich]
+title: "The Laplace approximation accuracy in high dimensions: a refined analysis and new skew correction"
+year: 2023
+arxiv: "2306.07262"
+open: true
+note: First version of 12 June 2023, version 4 of 29 November 2026. Accepted by the Annals of Statistics. Shows that a number of data much larger than the square of the dimension is in general necessary for the normal approximation of Laplace.

@@ -1,0 +1,12 @@
+key: newlandernirenberg1957
+type: article
+authors: [A. Newlander, L. Nirenberg]
+title: Complex analytic coordinates in almost complex manifolds
+journal: Annals of Mathematics
+volume: 65
+number: 3
+year: 1957
+pages: 391-404
+doi: 10.2307/1970051
+open: false
+note: Proves that an almost complex structure comes from complex coordinates if its Nijenhuis tensor is zero.

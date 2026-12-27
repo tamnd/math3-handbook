@@ -1,0 +1,5 @@
+title: Contact manifolds and Gray's theorem
+budget: 38
+concepts: [reeb-vector-field, symplectization, liouville-vector-field, contact-type-hypersurface, contactomorphism, legendrian-submanifold, front-projection, thurston-bennequin-number, overtwisted-disk, weinstein-conjecture]
+figures: [g16-cntc-skate, g16-cntc-planes, g16-cntc-torus, g16-cntc-liouville, g16-cntc-ellipsoid, g16-cntc-gray, g16-cntc-fronts, g16-cntc-zigzag, g16-cntc-overtwisted]
+sources: [mcduffsalamon2017, cannasdasilva2001, geiges2006, geiges2008, etnyre2005, bennequin1983, grayjw1959, boothbywang1958, martinet1971, lutz1977, eliashberg1989, bormaneliashbergmurphy2015, weinstein1979, viterbo1987, hofer1993, taubes2007, murphy2012, oh2024, reeb1952, lie1888]

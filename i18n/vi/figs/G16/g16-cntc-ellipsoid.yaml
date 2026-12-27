@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-cntc-ellipsoid.py in Vietnamese.
+'(a)~a torus': '(a)~một mặt xuyến'
+'(b)~the two closed orbits': '(b)~hai quỹ đạo đóng'
+alt:
+  g16-cntc-ellipsoid: "Hai khung. Bên trái là một hình vuông với các cạnh theta 1 và theta 2, được lấp đầy bởi các đoạn thẳng song song đi lên về bên phải với độ dốc nhỏ hơn 1. Bên phải là hai đĩa được tô với các mũi tên chạy ngược chiều kim đồng hồ trên biên của chúng, đĩa nhỏ hơn có diện tích 1 và đĩa lớn hơn có diện tích căn bậc hai của 2."

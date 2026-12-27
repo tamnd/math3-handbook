@@ -15,7 +15,7 @@ TITLES = {1: "Linear algebra", 2: "Moser's method", 3: "Flows", 4: "Lagrangians"
 PARTS = {"I": [1, 2, 3, 4], "II": [5, 6, 7], "III": [8, 9], "IV": [10, 11, 12]}
 MILESTONE = {1, 2, 3, 10}   # the chapters with sections on the shortest path to the milestone
 # The chapters that each chapter uses, from docs/plan/83_g16.md, Section 4.
-USES = {2: [1], 3: [1, 2], 4: [1, 2, 3], 5: [1, 2, 3], 6: [1, 2, 3, 4, 5], 7: [1, 2, 5, 6], 8: [2, 3], 9: [1, 2],
+USES = {2: [1], 3: [1, 2], 4: [1, 2, 3], 5: [1, 2, 3], 6: [1, 2, 3, 4, 5], 7: [1, 2, 5, 6], 8: [2, 3, 4, 6], 9: [1, 2],
         10: [1, 2, 3, 9], 11: [1, 2, 3, 8, 10], 12: [2, 3, 4]}
 assert all(u < c for c, us in USES.items() for u in us)   # no cycle: every use goes back
 
@@ -31,7 +31,7 @@ def reach(edges):
 USED = {(u, c) for c, us in USES.items() for u in us}
 FULL_REACH = reach(USED)
 ARROWS = sorted((a, b) for a, b in USED if not any((a, m) in FULL_REACH and (m, b) in FULL_REACH for m in TITLES))
-assert ARROWS == [(1, 2), (2, 3), (2, 9), (3, 4), (3, 5), (3, 8), (3, 10), (4, 6), (4, 12), (5, 6), (6, 7), (8, 11),
+assert ARROWS == [(1, 2), (2, 3), (2, 9), (3, 4), (3, 5), (3, 10), (4, 6), (4, 12), (5, 6), (6, 7), (6, 8), (8, 11),
                   (9, 10), (10, 11)]
 assert USED <= reach(ARROWS)   # every use is an arrow or a chain of arrows
 
@@ -59,13 +59,15 @@ SEC_USES = {
     (7, 1): [], (7, 2): [(1, 3), (1, 4), (2, 7), (5, 2), (5, 3), (5, 8)], (7, 3): [], (7, 4): [(7, 2), (7, 3)],
     (7, 5): [(5, 4), (5, 5), (7, 4)], (7, 6): [(5, 3), (6, 4), (7, 2), (7, 4)], (7, 7): [(7, 2), (7, 4), (7, 6)],
     (7, 8): [(6, 8), (7, 6), (7, 7)], (7, 9): [],
-    (8, 1): [], (8, 2): [], (8, 3): [(3, 6), (8, 2)], (8, 4): [(2, 5), (8, 2)], (8, 5): [(2, 4), (8, 2), (8, 4)],
-    (8, 6): [(2, 7), (8, 4), (8, 5)], (8, 7): [(8, 6)], (8, 8): [(8, 3)],
-    (9, 1): [], (9, 2): [(1, 4), (1, 5), (2, 2)], (9, 3): [(2, 2), (2, 3), (9, 2)], (9, 4): [(9, 2)],
-    (9, 5): [(9, 4)], (9, 6): [(2, 2), (9, 4)], (9, 7): [(9, 4), (9, 6)], (9, 8): [(9, 4), (9, 7)],
-    (10, 1): [], (10, 2): [(1, 8), (2, 2)], (10, 3): [(9, 2), (9, 5), (9, 8), (10, 2)], (10, 4): [(3, 2), (10, 2)],
-    (10, 5): [(10, 4)], (10, 6): [(2, 8), (10, 4), (10, 5)], (10, 7): [(10, 5), (10, 6)], (10, 8): [(10, 4),
-    (10, 5), (10, 6), (10, 7)], (10, 9): [(10, 2)],
+    (8, 1): [], (8, 2): [(3, 6)], (8, 3): [(2, 2), (3, 6), (6, 2), (8, 2)], (8, 4): [(2, 5), (8, 2)],
+    (8, 5): [(2, 4), (8, 2), (8, 3)], (8, 6): [(2, 5), (2, 7), (4, 2), (4, 4), (8, 2), (8, 3)],
+    (8, 7): [(8, 2), (8, 4), (8, 6)], (8, 8): [(8, 2), (8, 3), (8, 5)],
+    (9, 1): [], (9, 2): [(1, 3), (1, 4), (1, 5), (2, 2)], (9, 3): [(2, 2), (2, 3), (9, 2)], (9, 4): [(2, 2), (9, 2)],
+    (9, 5): [(9, 2), (9, 4)], (9, 6): [(2, 2), (9, 2), (9, 4)],
+    (9, 7): [(2, 2), (9, 2), (9, 4), (9, 6)], (9, 8): [(9, 2), (9, 4), (9, 6), (9, 7)],
+    (10, 1): [], (10, 2): [(2, 2)], (10, 3): [(9, 2), (9, 5), (9, 6), (9, 8), (10, 2)], (10, 4): [(3, 2), (10, 2)],
+    (10, 5): [(10, 4)], (10, 6): [(1, 7), (2, 8), (10, 4), (10, 5)], (10, 7): [(10, 5), (10, 6)],
+    (10, 8): [(10, 2), (10, 4), (10, 5), (10, 6), (10, 7)], (10, 9): [(10, 2)],
     (11, 1): [], (11, 2): [(1, 7), (2, 2), (10, 2), (10, 8)], (11, 3): [(3, 2), (10, 4), (10, 8), (11, 2)],
     (11, 4): [(3, 6), (8, 3), (11, 3)], (11, 5): [(1, 9), (11, 2)], (11, 6): [(3, 3)], (11, 7): [(3, 3),
     (10, 8), (11, 2), (11, 6)], (11, 8): [(11, 2)], (11, 9): [(11, 2)],
@@ -77,7 +79,9 @@ SEC_USES = {
 # names.
 NAMED = {(1, 2): [(6, 4)], (1, 4): [(9, 2)], (1, 9): [(11, 5)], (2, 3): [(9, 3)], (2, 4): [(8, 4)], (2, 5): [(8, 4)],
          (3, 3): [(2, 8)], (3, 5): [(5, 7)], (3, 6): [(8, 8), (11, 4)], (3, 7): [(5, 4)], (4, 5): [(12, 4)],
-         (8, 8): [(11, 4)], (9, 8): [(10, 3)], (10, 9): [(11, 8)]}
+         (8, 2): [(2, 7)], (8, 3): [(6, 6)], (8, 8): [(3, 6), (11, 4)], (9, 2): [(2, 3)], (9, 4): [(9, 3)],
+         (9, 5): [(9, 3)], (9, 8): [(9, 5), (10, 3)],
+         (10, 9): [(11, 8)]}
 LINKS = {(7, 9), (12, 9)}
 assert set(SEC_USES) == {(c, s) for c in SECTIONS for s in range(1, SECTIONS[c] + 1)}
 assert not any(x in LINKS for us in SEC_USES.values() for x in us)   # no section names a Link section
@@ -110,18 +114,19 @@ PATHS = {
                           (5, 2, 8), (6, 2, 2), (6, 4, 8)),
     "toric manifolds": sections((1, 2, 4), (2, 2, 2), (2, 4, 5), (2, 7, 7), (3, 2, 3), (3, 5, 5), (3, 7, 7), (5, 2, 5),
                                  (5, 8, 8), (6, 2, 2), (6, 4, 4), (6, 8, 8), (7, 2, 8)),
-    "contact geometry": sections((1, 2, 4), (2, 2, 2), (2, 4, 5), (2, 7, 7), (3, 2, 2), (3, 6, 6), (8, 2, 8)),
+    "contact geometry": sections((1, 2, 4), (2, 2, 2), (2, 4, 5), (2, 7, 7), (3, 2, 2), (3, 6, 6), (4, 2, 4),
+                                  (6, 2, 2), (8, 2, 8)),
     "mechanics": sections((1, 2, 5), (2, 2, 2), (2, 4, 5), (2, 7, 7), (3, 2, 3), (3, 5, 8), (4, 2, 4), (5, 2, 5),
-                           (5, 8, 8), (6, 2, 2), (6, 4, 5), (8, 2, 3), (8, 8, 8)),
+                           (5, 8, 8), (6, 2, 2), (6, 4, 5), (8, 2, 3), (8, 5, 5), (8, 8, 8)),
     "fixed points": sections((1, 2, 4), (2, 2, 2), (2, 4, 5), (2, 7, 7), (3, 2, 4), (4, 2, 5), (12, 2, 8)),
-    "capacities": sections((1, 2, 4), (1, 7, 9), (2, 2, 2), (2, 4, 5), (2, 8, 8), (3, 2, 3), (3, 6, 6), (8, 2, 3),
-                            (10, 2, 2), (10, 4, 8), (11, 2, 9)),
-    "one semester": sections((1, 2, 4), (1, 7, 8), (2, 2, 8), (3, 2, 5), (3, 7, 7), (4, 2, 4), (5, 2, 5), (5, 8, 8),
-                              (6, 2, 2), (6, 4, 5), (7, 2, 5), (8, 2, 2), (8, 4, 5), (10, 2, 2), (10, 4, 8),
+    "capacities": sections((1, 2, 4), (1, 7, 9), (2, 2, 2), (2, 4, 5), (2, 8, 8), (3, 2, 3), (3, 6, 6), (6, 2, 2),
+                            (8, 2, 3), (10, 2, 2), (10, 4, 8), (11, 2, 9)),
+    "one semester": sections((1, 2, 4), (1, 7, 8), (2, 2, 8), (3, 2, 7), (4, 2, 4), (5, 2, 5), (5, 8, 8),
+                              (6, 2, 2), (6, 4, 5), (7, 2, 5), (8, 2, 5), (10, 2, 2), (10, 4, 8),
                               (11, 2, 2)),
-    "G36": sections((1, 2, 8), (2, 2, 2), (2, 4, 5), (2, 8, 8), (3, 2, 4), (3, 6, 6), (4, 2, 3), (4, 7, 8), (8, 2, 3),
-                     (9, 2, 2), (9, 4, 4), (9, 6, 8), (10, 2, 2), (10, 4, 8), (11, 2, 2), (11, 6, 7), (12, 2, 5),
-                     (12, 7, 8)),
+    "G36": sections((1, 2, 8), (2, 2, 2), (2, 4, 5), (2, 8, 8), (3, 2, 4), (3, 6, 6), (4, 2, 3), (4, 7, 8), (6, 2, 2),
+                     (8, 2, 3), (9, 2, 2), (9, 4, 4), (9, 6, 8), (10, 2, 2), (10, 4, 8), (11, 2, 2), (11, 6, 7),
+                     (12, 2, 5), (12, 7, 8)),
     "G15": sections((1, 2, 5), (2, 2, 5), (2, 7, 7), (3, 2, 3), (3, 5, 5), (3, 7, 7), (4, 2, 3), (5, 2, 5), (5, 8, 8),
                      (6, 2, 2), (6, 4, 5), (6, 8, 8), (7, 2, 4), (7, 6, 8), (9, 2, 4), (9, 6, 6)),
 }
@@ -138,7 +143,7 @@ XS = [2.25, 7.0, 12.15, 16.9, 22.05]
 XM = (XS[2] + XS[3]) / 2
 YS = [0.6, 2.2, 4.75, 6.35]
 AT = {1: (XS[0], YS[3]), 2: (XS[0], YS[2]), 3: (XS[1], YS[2]), 4: (XS[1], YS[3]), 5: (XS[2], YS[2]), 6: (XS[2], YS[3]),
-      7: (XS[3], YS[3]), 8: (XM, YS[1]), 9: (XM, YS[0]), 10: (XS[4], YS[2]), 11: (XS[4], YS[1]), 12: (XS[4], YS[3])}
+      7: (XS[3], YS[3]), 8: (XM, YS[1]), 9: (XM, YS[0]), 10: (XS[4], YS[0]), 11: (XS[4], YS[1]), 12: (XS[4], YS[3])}
 BOX = {n: (x - W / 2, y - H / 2, x + W / 2, y + H / 2) for n, (x, y) in AT.items()}
 for a in BOX:   # no two boxes overlap
     for b in BOX:
@@ -146,24 +151,25 @@ for a in BOX:   # no two boxes overlap
             p, q = BOX[a], BOX[b]
             assert p[2] < q[0] or q[2] < p[0] or p[3] < q[1] or q[3] < p[1], (a, b)
 FRAME = {"I": (0.0, 4.0, 9.25, 7.85), "II": (9.9, 4.0, 19.15, 7.85), "III": (9.9, -0.15, 19.15, 3.35),
-         "IV": (19.8, 1.45, 24.3, 7.85)}
+         "IV": (19.8, -0.15, 24.3, 7.85)}
 for p, chs in PARTS.items():   # each part frame holds the boxes of its chapters
     f = FRAME[p]
     assert all(f[0] < BOX[n][0] and BOX[n][2] < f[2] and f[1] < BOX[n][1] and BOX[n][3] < f[3] for n in chs), p
 
 # The path of each arrow, from the edge of one box to the edge of the other, a gap g away.
 g = 0.08
-GAP1, GAP2 = 9.575, 19.475   # the places of the arrow from 3 to 10 between the columns of parts
-MID = 3.675                  # the height of the arrow from 3 to 10, between Parts II and III
+GAP = 19.475                 # the place where the arrow from 3 to 10 goes down, between Parts III and IV
+MID = 1.4                    # the height of the arrow from 3 to 10, between the boxes of 8 and 9
 TOP = 8.15                   # the height of the arrow from 4 to 12, above the frames
-RIGHT = 24.6                 # the place of the arrow from 9 to 10, to the right of Part IV
+IN8 = 15.6                   # where the arrow from 6 goes down to 8, to the right of the box of 5
 IN12 = AT[12][0] + 1.2       # where the arrow from 4 comes into the box of 12, to the right of the label of Part IV
+OUT6, LOW6 = AT[6][0] + 1.4, (YS[2] + YS[3]) / 2   # where the arrow from 6 to 8 leaves 6, and where it turns right
+UP10, LOW10 = YS[0] + 0.22, YS[0] - 0.22           # where the arrows from 3 and 9 come into the box of 10
 ROUTE = {(2, 9): [(AT[2][0], BOX[2][1] - g), (AT[2][0], YS[0]), (BOX[9][0] - g, YS[0])],
-         (3, 8): [(AT[3][0], BOX[3][1] - g), (AT[3][0], YS[1]), (BOX[8][0] - g, YS[1])],
-         (3, 10): [(BOX[3][2] + g, YS[2] - 0.3), (GAP1, YS[2] - 0.3), (GAP1, MID), (GAP2, MID), (GAP2, YS[2]),
-                   (BOX[10][0] - g, YS[2])],
+         (3, 10): [(AT[3][0], BOX[3][1] - g), (AT[3][0], MID), (GAP, MID), (GAP, UP10), (BOX[10][0] - g, UP10)],
          (4, 12): [(AT[4][0], BOX[4][3] + g), (AT[4][0], TOP), (IN12, TOP), (IN12, BOX[12][3] + g)],
-         (9, 10): [(BOX[9][2] + g, YS[0]), (RIGHT, YS[0]), (RIGHT, YS[2]), (BOX[10][2] + g, YS[2])]}
+         (6, 8): [(OUT6, BOX[6][1] - g), (OUT6, LOW6), (IN8, LOW6), (IN8, BOX[8][3] + g)],
+         (9, 10): [(BOX[9][2] + g, LOW10), (BOX[10][0] - g, LOW10)]}
 for a, b in ARROWS:
     if (a, b) in ROUTE:
         continue
@@ -201,12 +207,12 @@ ALT = ("Twelve small boxes, one for each chapter of the book, with its number an
        "the milestone, are shaded. Part I, at the top left, has Chapters 1 and 4 in its upper row and Chapters 2 and "
        "3 in its lower row. Part II, at the top in the middle, has Chapters 6 and 7 in its upper row and Chapter 5 in "
        "its lower row, on the left. Part III, below Part II, is a column with Chapter 8 above Chapter 9. Part IV, on "
-       "the right, is a column with Chapters 12, 10 and 11 from top to bottom. An arrow goes down from 1 to 2, one "
+       "the right, is a column with Chapters 12, 11 and 10 from top to bottom. An arrow goes down from 1 to 2, one "
        "goes right from 2 to 3, and one goes up from 3 to 4. Arrows go right from 3 to 5, from 4 to 6 and from 6 to "
-       "7, and one goes up from 5 to 6. An arrow from 2 runs down and right to 9, and one from 3 runs down and right "
-       "to 8. An arrow from 3 runs between Parts II and III to 10. An arrow from 4 runs above the frames to 12. An "
-       "arrow goes right from 8 to 11, and one goes down from 10 to 11. An arrow from 9 runs below and to the right "
-       "of Part IV up to 10.")
+       "7, and one goes up from 5 to 6. An arrow runs from 6 past the right side of 5 down to 8. An arrow from 2 "
+       "runs down and right to 9. An arrow from 3 runs down and right, between the boxes of 8 and 9, to 10. An arrow "
+       "from 4 runs above the frames to 12. Arrows go right from 8 to 11 and from 9 to 10, and one goes up from 10 "
+       "to 11.")
 
 
 @figure("g16-front-chapter-graph", size=(FULL, 2.5), alt=ALT)

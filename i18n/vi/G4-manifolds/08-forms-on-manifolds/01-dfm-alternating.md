@@ -1,7 +1,7 @@
 ---
 title: Tensor thay phiên
 source: content/G4-manifolds/08-forms-on-manifolds/01-dfm-alternating.md
-source_hash: "80838d58"
+source_hash: "38cf614e"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Cho $e_1, \dots, e_n$ là một cơ sở của $V$, với cơ sở đối ngẫu
 $$ \varepsilon^I = \varepsilon^{i_1} \wedge \dots \wedge \varepsilon^{i_k} . $$
 Theo @eq:dfm-wedge-det, $\varepsilon^I(e_{j_1}, \dots, e_{j_k})$ bằng $1$ khi $(j_1, \dots, j_k) = I$, và bằng $0$ với mọi bộ tăng dần $J$ khác, vì khi đó có một hàng của ma trận $\big( \varepsilon^{i_a}(e_{j_b}) \big)$ bằng $0$.
 
-::: proposition prop:dfm-wedge-basis (Một cơ sở của các tensor thay phiên) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:dfm-wedge-basis (Một cơ sở của các tensor thay phiên)
 Các tensor $\varepsilon^I$, với $I$ chạy qua các bộ $k$ tăng dần của $\{1, \dots, n\}$, tạo thành một cơ sở của $\Lambda^k(V^*)$. Mỗi $\alpha \in \Lambda^k(V^*)$ có dạng
 $$ \alpha = \sum_{I} \alpha(e_{i_1}, \dots, e_{i_k}) \, \varepsilon^I , $$ {#eq:dfm-basis-expansion}
 nên $\dim \Lambda^k(V^*) = \binom{n}{k}$. Khi $k = n$, có một phần tử cơ sở, và $\varepsilon^1 \wedge \dots \wedge \varepsilon^n (v_1, \dots, v_n)$ là định thức của ma trận tọa độ của $v_1, \dots, v_n$.
@@ -70,6 +70,9 @@ nên $\dim \Lambda^k(V^*) = \binom{n}{k}$. Khi $k = n$, có một phần tử c�
 
 ::: proof
 Cho $\beta$ là vế phải của @eq:dfm-basis-expansion. Khi đó $\beta$ và $\alpha$ trùng nhau trên mỗi bộ tăng dần gồm các vectơ cơ sở, theo các giá trị của $\varepsilon^I$ ở trên. Theo @eq:dfm-alt-permutation, chúng trùng nhau trên mỗi bộ gồm các vectơ cơ sở phân biệt, và cả hai đều bằng $0$ trên các bộ có phần tử lặp. Hai ánh xạ $k$-tuyến tính trùng nhau trên mọi bộ gồm các vectơ cơ sở thì bằng nhau, nên $\alpha = \beta$, và các $\varepsilon^I$ sinh ra không gian. Nếu $\sum_I c_I \varepsilon^I = 0$, hãy tính giá trị trên $(e_{j_1}, \dots, e_{j_k})$ với một $J$ tăng dần. Điều này cho $c_J = 0$, nên các $\varepsilon^I$ độc lập tuyến tính. Khi $k = n$, @eq:dfm-wedge-det cho định thức của ma trận tọa độ $\big( \varepsilon^i(v_j) \big)$.
+:::
+
+::: lean prop:dfm-wedge-basis
 :::
 
 Trong các tọa độ $x^1, \dots, x^n$ của $\mathbb{R}^n$, ta viết $dx^i$ cho cơ sở đối ngẫu, như trong Chương 7, và $dx^I$ cho $\varepsilon^I$. Khi đó $dx^I(v_1, \dots, v_k)$ là định thức con của ma trận $(v_1 \cdots v_k)$ trên các hàng $I$. Một tích ngoài các $dx^i$ theo thứ tự bất kỳ bằng $0$ hoặc $\pm dx^I$: sắp xếp các chỉ số và đếm số phép đổi chỗ. Chẳng hạn $dx^3 \wedge dx^1 \wedge dx^2 = dx^1 \wedge dx^2 \wedge dx^3$, một phép dịch vòng của ba thừa số.

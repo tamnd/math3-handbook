@@ -1,0 +1,12 @@
+key: wolfe1976
+type: article
+authors: [Philip Wolfe]
+title: Finding the nearest point in a polytope
+journal: Mathematical Programming
+volume: 11
+number: 1
+year: 1976
+pages: 128-149
+doi: 10.1007/BF01580381
+open: false
+note: An algorithm for the point of a polytope, given by its corners, that is nearest to the origin.

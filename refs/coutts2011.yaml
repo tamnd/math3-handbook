@@ -1,0 +1,12 @@
+key: coutts2011
+type: article
+authors: [Hannah J. Coutts, Martyn Quick, Colva M. Roney-Dougal]
+title: The primitive permutation groups of degree less than 4096
+journal: Communications in Algebra
+volume: 39
+number: 10
+year: 2011
+pages: 3526-3546
+doi: 10.1080/00927872.2010.515521
+open: false
+note: The classification of the primitive groups up to degree 4095, made with a computer.

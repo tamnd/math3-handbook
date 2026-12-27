@@ -37,7 +37,7 @@ The properties of the gradient in N2 come from @eq:tlie-gradient and hold on eac
 
 The gradient depends on the metric, while the differential does not. On a submanifold of $\mathbb{R}^N$ with the induced metric it is a projection.
 
-::: proposition prop:tlie-gradient-height (The gradient of the height on the sphere) {lean="none: this library has not stated it yet"}
+::: proposition prop:tlie-gradient-height (The gradient of the height on the sphere)
 Let $M \subseteq \mathbb{R}^N$ be an embedded submanifold with the induced metric, and let $f = F|_M$ for a smooth function $F$ on an open set of $\mathbb{R}^N$ that contains $M$. Then $\operatorname{grad} f(p)$ is the orthogonal projection of $\nabla F(p)$ onto $T_pM$. For the height $h(x, y, z) = z$ on the round $S^2$,
 $$ \operatorname{grad} h(p) = \mathbf{e}_3 - z \, p , \qquad p = (x, y, z) . $$ {#eq:tlie-gradient-height}
 This field is $0$ only at the poles. At every other point it is tangent to the meridian through $p$, it points to the north pole, and it has the length $\sqrt{1 - z^2}$.
@@ -45,6 +45,9 @@ This field is $0$ only at the poles. At every other point it is tangent to the m
 
 ::: proof
 Let $P \nabla F(p)$ be the projection. For $v \in T_pM$, $\langle P\nabla F(p), v \rangle = \nabla F(p) \cdot v = dF_p(v) = df_p(v)$, since $\nabla F(p) - P\nabla F(p)$ is orthogonal to $T_pM$. By @eq:tlie-gradient, $P\nabla F(p) = \operatorname{grad} f(p)$. On $S^2$, $T_pS^2 = p^\perp$, and the projection of $\nabla h = \mathbf{e}_3$ is $\mathbf{e}_3 - (\mathbf{e}_3 \cdot p) \, p = \mathbf{e}_3 - zp$. Its squared length is $1 - 2z^2 + z^2 = 1 - z^2$, which is $0$ only for $z = \pm 1$. At other points, the vector lies in the plane through $0$, $p$ and $\mathbf{e}_3$, which cuts $S^2$ in the meridian through $p$. It is tangent to $S^2$, so it is tangent to this great circle. Its product with $\mathbf{e}_3$ is $1 - z^2 > 0$, so it points north.
+:::
+
+::: lean prop:tlie-gradient-height
 :::
 
 So the integral curves of $\operatorname{grad} h$ are the meridians, run from the south pole to the north pole. Each curve tends to the minimum of $h$ as $t \to -\infty$ and to the maximum as $t \to +\infty$. It never reaches a pole, since the field is $0$ there. In the stereographic chart $\varphi_N$ from the north pole, the gradient is the radial field $u \, \partial_u + v \, \partial_v$ (@exr:tlie-sphere-gradient). Its integral curves are the rays $t \mapsto e^t (u_0, v_0)$, which leave the origin and go to infinity.
