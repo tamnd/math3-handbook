@@ -11,7 +11,7 @@ TOP = 2.35
 
 
 def phi(x, k):
-    return (x ** 2, 2 * x ** 2, x ** 2 + np.log(x ** 2))[k]
+    return (1, 2, 1)[k] * x ** 2 + (np.log(x ** 2) if k == 2 else 0)
 
 
 r = np.linspace(1e-6, 8, 80001)

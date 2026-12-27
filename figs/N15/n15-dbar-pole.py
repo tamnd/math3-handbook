@@ -54,7 +54,7 @@ def pole(a, b):
     b.path(np.column_stack([t, t ** 2 / 2 + 0.25]), color="accent", width=1.4)
     b.point((0, 0), r=1.9)
     b.point((0, 0.25), hollow=True, r=2.2, color="accent")
-    b.label((0, 0.27), "0.25", pos="above right", size="footnotesize", gap=3)
+    b.label((0, 0.39), "0.25", pos="right", size="footnotesize", gap=3)
     b.label((1, 0.5), r"\frac12 \bar z^2", pos="right", size="footnotesize", gap=3)
     b.label((1, 0.75), r"\frac12 \bar z^2 + \frac14", pos="above", size="footnotesize", color="accent", gap=3)
     a.caption, b.caption = "a weight with a pole", "two solutions"

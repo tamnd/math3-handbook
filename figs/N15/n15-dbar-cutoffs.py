@@ -23,8 +23,7 @@ def slope(x, a, b):
 
 
 def common(x):
-    return 1 + 24 * step(x, KEND, 0.4) + 11 * step(x, 0.45, 0.66) + 24 * step(x, 0.64, 0.84) + 400 * np.maximum(
-        x - 0.86, 0) ** 2 / (1 - x)
+    return 1 + 24 * step(x, KEND, 0.42) + 11 * step(x, 0.36, 0.68) + 36 * step(x, 0.62, 0.96)
 
 
 X = np.linspace(0, 0.999, 4000)
@@ -38,7 +37,7 @@ END = X[np.argmax(E > TOP)]
 ALT = ("Two charts over the interval from 0 to 1, with a dashed line at 1. Left: three curves start at the height 1 and "
        "fall to 0 one after the other. The later a curve falls, the steeper it is. Right: three humps, higher and "
        "narrower from left to right. One curve lies above all of them. It is low and constant on a marked "
-       "segment K next to 0, and then it goes up to the top near 1.")
+       "segment K next to 0, and then it goes up to the top of the chart.")
 
 
 @figure("n15-dbar-cutoffs", size=(WIDE, 2.5), panels=2, aspect="auto", share=False, alt=ALT)
@@ -59,7 +58,7 @@ def cutoffs(a, b):
         b.label((m, y.max()), rf"\eta_{k + 1}'^2", pos="above", size="footnotesize", gap=2)
     x = np.linspace(0, END, 160)
     b.path(np.column_stack([x, common(x)]), color="accent", width=1.4)
-    b.label((0.42, 27), r"e^\psi", pos="above left", color="accent", gap=2)
+    b.label((0.34, 21), r"e^\psi", pos="above left", color="accent", gap=2)
     b.path([(0, 0), (KEND, 0)], color="ink", width=2.2)
     b.label((KEND / 2 + 0.03, 0), "K", pos="below", size="footnotesize", gap=4)
     a.caption, b.caption = "the functions", "their slopes and a bound"

@@ -42,8 +42,9 @@ def limit(c):
         keep = X[np.abs(v) <= TOP]
         x = np.linspace(keep.min(), keep.max(), 160)
         c.path(np.column_stack([x, u(m, x)]), color=color, width=1.2, dash=dash)
-        c.label((x[-1], u(m, x[-1])), f"u_{m + 1}", pos="below" if SIGN[m] < 0 else "above", color=color,
-                size="footnotesize", gap=3)
+        at = x[int(np.argmax((x > ENDS[0]) & (u(m, x) > 1.7)))] if m == 0 else x[-1]
+        c.label((at, u(m, at)), f"u_{m + 1}", pos=("left", "below", "above")[m], color=color, size="footnotesize",
+                gap=4)
         y = -3.7 - 0.55 * m
         c.path([(-ENDS[m], y), (ENDS[m], y)], color=color, width=1.4, dash=dash)
         c.label((ENDS[m], y), rf"\Omega_{m + 1}", pos="right", size="footnotesize", gap=3)

@@ -28,7 +28,7 @@ ALT = ("A chart over t from 0 to 4. A curve comes down from the upper left, has 
 
 @figure("n15-dbar-constant", size=(WIDE * 0.7, 2.3), aspect="auto", alt=ALT)
 def constant(c):
-    c.view(-0.75, 4.6, -1.5, 14.2)
+    c.view(-0.75, 4.6, -1.5, 13.0)
     c.axes(0, 4, 0, 12.2, xlabel="t", ylabel="", xticks=(T0, 3), yticks=(np.pi / 2, B0, 10),
            xticklabels=("1.594", "3"), yticklabels=(r"$\pi/2$", "4.851", "10"), zero="0", over=0.25)
     x = np.concatenate([np.linspace(0.3, 1, 60), np.linspace(1.02, 4, 90)])
