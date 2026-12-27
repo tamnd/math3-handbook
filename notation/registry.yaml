@@ -1261,6 +1261,8 @@ symbols:
     concept: condition-number
     volume: A1
     local:
+      - scope: P7/10-contiguity
+        meaning: 'the kernel of a randomized rule for one observation x of the limit experiment, as \kappa(x, \cdot)'
       - scope: P7
         meaning: 'the kernel of a sufficient statistic, the law of X given T = t, as \kappa(t, B)'
       - scope: N2/03-curves
@@ -2261,6 +2263,8 @@ symbols:
     concept: relation
     volume: F1
     local:
+      - scope: P7/10-contiguity
+        meaning: 'the score of a sample divided by \sqrt n, as \Delta_n'
       - meaning: the standard simplex of R^n, the points x >= 0 with x_1 + ... + x_n = 1
         scope: C4
       - scope: F5/10-arithmetical-hierarchy
@@ -15688,6 +15692,9 @@ symbols:
     meaning: the matrix of a difference scheme with the step h, as L_h
     concept: nondivergence-form-operator
     volume: N11
+    local:
+      - scope: P7/10-contiguity
+        meaning: 'the limit law of a statistic under the local alternative h, as L_h'
   # N13 Harmonic Analysis, Chapter 3
   - latex: 'N_p'
     meaning: the norm of the Hilbert transform on the space with exponent p

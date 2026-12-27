@@ -61,7 +61,7 @@ Let $b^* = (z_\alpha + \Phi^{-1}(\beta)) \, \tau(0)/\mu'(0)$. Since $\beta > \al
 *Lower bound.* For each fixed $n$ the power at $\theta$ goes to the power at $0$ by condition 1, and this is at most $\alpha < \beta$. So $n(\theta) \to \infty$ for $\theta \downarrow 0$. Let $n_j = n(\theta_j)$. After passing to a subsequence these sizes are strictly increasing and $\sqrt{n_j} \, \theta_j \to b \in [0, b^*]$. The power for $n_j$ at $\theta_j$ is at least $\beta$, so $G(b) \ge \beta$ and $b \ge b^*$.
 :::
 
-So two such tests with the functions $\mu_1, \tau_1$ and $\mu_2, \tau_2$ have an efficiency in the sense of @def:perm-are, where the tests of the level $\alpha$ are those with the least critical value that keeps the level. The efficiency of test 2 with respect to test 1 is
+So two such tests with the functions $\mu_1, \tau_1$ and $\mu_2, \tau_2$ have an efficiency in the sense of @def:perm-are, if each test takes the least critical value that keeps the level. The efficiency of test 2 with respect to test 1 is
 $$ \lim_{\theta \downarrow 0} \frac{n_1(\theta)}{n_2(\theta)} = \frac{\mu_2'(0)^2 / \tau_2(0)^2}{\mu_1'(0)^2 / \tau_1(0)^2} , $$ {#eq:cgla-efficiency}
 for all $\alpha < \beta$ and along every sequence $\theta \downarrow 0$. If @thm:cgla-slope holds for the same statistic with $\tau = \tau(0)$, both results describe the same limit law of $\sqrt n \, (T_n - \mu(0))$ under $h/\sqrt n$. So then the slope is $c = \mu'(0)/\tau(0)$.
 
@@ -75,7 +75,7 @@ Let $f$ be a density on $\mathbb{R}$ with a finite variance $\sigma^2 > 0$. The 
 3. For the rank-sum test against the t test for two samples: the same number as in part 2, if $\int f^2 < \infty$. Here $m$ values have the density $f(x)$ and $n$ have the density $f(x - \theta)$, with $N = m + n \to \infty$ and $m/N \to \lambda \in (0, 1)$. No symmetry is needed.
 :::
 
-Part 1 proves @prop:perm-are-sign, and part 2 proves @eq:perm-are-wilcoxon. The model need not have local asymptotic normality, since $f$ may be uniform. So the proof uses @lem:cgla-sample-sizes directly.
+Part 1 proves @prop:perm-are-sign, and part 2 proves @eq:perm-are-wilcoxon. The model need not have local asymptotic normality, since $f$ may be uniform.
 
 ::: proof
 *Condition 1.* Translations are continuous in $L^1(\mathbb{R})$, since continuous functions with a compact support are dense. So the law of one observation is continuous in $\theta$ in total variation, and so is the product law for each fixed $n$.
@@ -99,7 +99,7 @@ $$ \hat\theta - \mu(\theta) = \frac1n \sum_{j=1}^n \big( F(e'_j + \theta) - \mu(
 where $e_i$ and $e'_j$ are the errors and $E \rho_{mn}^2 \le \frac{1}{4mn}$ for every $\theta$. As before, all variances go to $\frac1{12}$ under $\theta_N \to 0$. So we can take the constants $\tau(\theta)^2 = \hat\tau_N^2 = 1/(12 \lambda (1 - \lambda))$. The difference $e'_1 - e_1$ has the density $\int f(x + u) f(x) \, dx$ at $u$. It is symmetric, continuous, and $\int f^2$ at $u = 0$. So $\mu(\theta) = P_\theta(X_1 < Y_1)$ has the derivative $\int f^2$. The quotient of $(\int f^2)^2 \cdot 12 \lambda (1 - \lambda)$ and $\lambda (1 - \lambda)/\sigma^2$ is $12 \sigma^2 (\int f^2)^2$.
 :::
 
-The efficiency of Wilcoxon's test is at least $0.864$ for every $f$ (@thm:perm-hodges-lehmann-bound). Four laws give:
+The efficiency of Wilcoxon's test is at least $0.864$ for every $f$ (@thm:perm-hodges-lehmann-bound). Four laws give the values below, and @fig:cgla-slopes shows two of them:
 
 | law | sign test | Wilcoxon's test |
 | --- | --- | --- |

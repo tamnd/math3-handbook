@@ -39,9 +39,9 @@ The weights use the exact likelihood ratio, so the estimate has no error from a 
 | $2$ | $0.451$ | $0.040$ | $0.4559$ | $0.4804$ |
 | $3$ | $0.695$ | $0.137$ | $0.7522$ | $0.7730$ |
 
-At $h = 3$ the variance of the weight is about $e^9 - 1 = 8102$, and the estimate is of little use. The size of this test is $0.0443$ and not $0.05$, so its exact power is below the limit.
+At $h = 3$ the variance of the weight is about $e^9 - 1 = 8102$. The size of this test is $0.0443$ and not $0.05$, so its exact power is below the limit.
 
-*Sample sizes.* By @eq:cgla-sample-size and the slope $c$ of a test the number of data for the power $\beta$ at the shift $\theta$ is about $(z_\alpha + \Phi^{-1}(\beta))^2/(c \theta)^2$. For normal data, $\alpha = 0.05$, $\beta = 0.8$ and $\theta = 0.2 \sigma$ the formula gives $154.6$ for the t test, $161.9$ for Wilcoxon's signed-rank test and $242.8$ for the sign test. So one needs about $155$, $162$ and $243$ data. These are not exact sample sizes.
+*Sample sizes.* By @eq:cgla-sample-size and the slope $c$ of a test the number of data for the power $\beta$ at the shift $\theta$ is about $(z_\alpha + \Phi^{-1}(\beta))^2/(c \theta)^2$. For normal data, $\alpha = 0.05$, $\beta = 0.8$ and $\theta = 0.2 \sigma$ the formula gives $154.6$ for the t test, $161.9$ for Wilcoxon's signed-rank test and $242.8$ for the sign test. These are not exact sample sizes.
 
 ::: check chk:cgla-computing
 1. In the Gaussian shift experiment with $k = 1$ and $I = 1$ compute the mean and the second moment of the weight $e^{hX - h^2/2}$ under $h = 0$.

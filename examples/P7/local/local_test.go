@@ -8,23 +8,43 @@ import (
 
 func near(t *testing.T, name string, got, want, tol float64) {
 	t.Helper()
-	if math.Abs(got-want) > tol {
-		t.Errorf("%s: got %.6f, want %.6f", name, got, want)
+	if !(math.Abs(got-want) <= tol) {
+		t.Errorf("%s: got %.6f, want %g", name, got, want)
 	}
 }
 
-func TestNumbers(t *testing.T) {
-	for _, n := range []int{25, 100, 400, 2500, 10000} {
-		c := NewCoin(n, 0.05)
-		p := 0.5 + 1/math.Sqrt(float64(n))
-		t.Logf("n=%d K=%d size=%.4f gamma=%.4f nonrand(.6)=%.4f rand(.6)=%.4f moving nonrand=%.4f rand=%.4f", n, c.K, Tail(n, c.K, 0.5), c.Gamma, Tail(n, c.K, .6), c.Power(.6), Tail(n, c.K, p), c.Power(p))
-	}
-	for _, n := range []int{25, 100, 400} {
-		c := NewCoin(n, 0.05)
-		for _, h := range []float64{0.5, 1, 1.5} {
-			t.Logf("n=%d h=%g %.4f lim %.4f", n, h, c.Power(0.5+h/math.Sqrt(float64(n))), LimitPower(2, h, 0.05))
+const four = 0.00005 // half a unit of the fourth decimal place
+
+// The table and the numbers of Section 10.1.
+func TestCoin(t *testing.T) {
+	for _, c := range []struct {
+		n, k          int
+		fixed, moving float64
+	}{
+		{25, 18, 0.2591, 0.6571},
+		{100, 59, 0.6415, 0.6415},
+		{400, 217, 0.9916, 0.6400},
+		{10000, 5083, 1, 0.6388},
+	} {
+		coin := NewCoin(c.n, 0.05)
+		if coin.K != c.k {
+			t.Errorf("n = %d: rejects from %d, want %d", c.n, coin.K, c.k)
 		}
+		near(t, "size", coin.Power(0.5), 0.05, 1e-9)
+		near(t, "power at 0.6", coin.Power(0.6), c.fixed, four)
+		near(t, "power at 1/2 + 1/sqrt n", coin.Power(0.5+1/math.Sqrt(float64(c.n))), c.moving, four)
 	}
+	coin := NewCoin(100, 0.05)
+	near(t, "size without a random choice", Tail(100, 59, 0.5), 0.0443, four)
+	near(t, "power without a random choice", Tail(100, 59, 0.6), 0.6225, four)
+	near(t, "chance for 58 heads", coin.Gamma, 0.2551, four)
+	near(t, "limit", LimitPower(2, 1, 0.05), 0.6388, four)
+	near(t, "z", Quantile(0.95), 1.6449, four)
+}
+
+// The logarithm of the likelihood ratio of 100 tosses for p = 0.6 has nearly
+// the mean -2 and the standard deviation 2 of the limit law.
+func TestLogRatio(t *testing.T) {
 	m, v := 0.0, 0.0
 	for s := 0; s <= 100; s++ {
 		l := float64(s)*math.Log(1.2) + float64(100-s)*math.Log(0.8)
@@ -32,50 +52,101 @@ func TestNumbers(t *testing.T) {
 		m += q * l
 		v += q * l * l
 	}
-	t.Logf("log ratio %.4f %.4f", m, math.Sqrt(v-m*m))
-	fs := map[string]func(float64) float64{
-		"normal":   func(x float64) float64 { return math.Exp(-x*x/2) / math.Sqrt(2*math.Pi) },
-		"logistic": func(x float64) float64 { return 1 / math.Pow(2*math.Cosh(x/2), 2) },
-		"laplace":  func(x float64) float64 { return math.Exp(-x) / 2 },
-		"uniform":  func(x float64) float64 { return 0.5 },
-		"t3":       func(x float64) float64 { return 2 / (math.Pi * math.Sqrt(3) * math.Pow(1+x*x/3, 2)) },
+	near(t, "mean", m, -2.041, 0.0005)
+	near(t, "standard deviation", math.Sqrt(v-m*m), 2.027, 0.0005)
+}
+
+func normal(x float64) float64 { return math.Exp(-x*x/2) / math.Sqrt(2*math.Pi) }
+
+// The slopes and efficiencies of Sections 10.7 and 10.9.
+func TestSlopes(t *testing.T) {
+	for _, c := range []struct {
+		name             string
+		f                func(float64) float64
+		end              float64
+		mean, sign, w    float64
+		signE, wilcoxonE float64
+	}{
+		{"normal", normal, 60, 1, 0.7979, 0.9772, 2 / math.Pi, 3 / math.Pi},
+		{"logistic", func(x float64) float64 { return 1 / math.Pow(2*math.Cosh(x/2), 2) }, 60,
+			0.5513, 0.5, 0.5774, math.Pi * math.Pi / 12, math.Pi * math.Pi / 9},
+		{"Laplace", func(x float64) float64 { return math.Exp(-x) / 2 }, 60, 0.7071, 1, 0.8660, 2, 1.5},
+		{"uniform", func(float64) float64 { return 0.5 }, 1, 1.7321, 1, 1.7321, 1. / 3, 1},
+	} {
+		m, s, w := Slopes(c.f, c.end)
+		near(t, c.name+" t test", m, c.mean, four)
+		near(t, c.name+" sign test", s, c.sign, four)
+		near(t, c.name+" Wilcoxon", w, c.w, four)
+		near(t, c.name+" efficiency of the sign test", s*s/m/m, c.signE, 1e-5)
+		near(t, c.name+" efficiency of Wilcoxon's test", w*w/m/m, c.wilcoxonE, 1e-5)
 	}
-	for k, f := range fs {
-		end := 60.0
-		if k == "uniform" {
-			end = 1
-		}
-		if k == "t3" {
-			end = 20000
-		}
-		a, b, c := Slopes(f, end)
-		t.Logf("%s slopes %.4f %.4f %.4f eff %.4f %.4f sizes %.2f %.2f %.2f", k, a, b, c, b*b/a/a, c*c/a/a, SampleSize(a, .2, .05, .8), SampleSize(b, .2, .05, .8), SampleSize(c, .2, .05, .8))
-	}
-	draw := func(r *rand.Rand) float64 { return r.NormFloat64() }
-	lr := func(x, t float64) float64 { return x*t - t*t/2 }
-	for _, h := range []float64{1, 2, 3} {
-		rng := rand.New(rand.NewPCG(10, 1))
-		sg := NewCoin(100, 0.05)
-		p, se := Weighted(rng, draw, lr, func(x []float64) bool {
-			k := 0
-			for _, v := range x {
-				if v > 0 {
-					k++
-				}
+	_, s, w := Slopes(func(x float64) float64 {
+		return 2 / (math.Pi * math.Sqrt(3) * math.Pow(1+x*x/3, 2))
+	}, 200)
+	near(t, "t law, sign test", s, 0.735, 0.0005)
+	near(t, "t law, Wilcoxon", w, 0.796, 0.0005)
+}
+
+// The sample sizes of Section 10.10.
+func TestSampleSize(t *testing.T) {
+	m, s, w := Slopes(normal, 60)
+	near(t, "t test", SampleSize(m, 0.2, 0.05, 0.8), 154.6, 0.05)
+	near(t, "Wilcoxon", SampleSize(w, 0.2, 0.05, 0.8), 161.9, 0.05)
+	near(t, "sign test", SampleSize(s, 0.2, 0.05, 0.8), 242.8, 0.05)
+}
+
+func drawNormal(r *rand.Rand) float64 { return r.NormFloat64() }
+
+func logNormal(x, t float64) float64 { return x*t - t*t/2 }
+
+// The table of Section 10.10: the sign test for 100 normal values.
+func TestWeightedSign(t *testing.T) {
+	k := NewCoin(100, 0.05).K
+	reject := func(x []float64) bool {
+		s := 0
+		for _, v := range x {
+			if v > 0 {
+				s++
 			}
-			return k >= sg.K
-		}, 100, 20000, h)
-		t.Logf("sign n=100 h=%g est %.4f se %.4f exact %.4f limit %.4f", h, p, se, Tail(100, sg.K, Phi(h/10)), LimitPower(2/math.Sqrt(2*math.Pi), h, .05))
-	}
-	for _, n := range []int{10, 20, 40} {
-		w, size := SignedRankCritical(n, .05)
-		for _, h := range []float64{0, 1, 2} {
-			rng := rand.New(rand.NewPCG(10, 1))
-			p, se := Weighted(rng, draw, lr, func(x []float64) bool { return SignedRank(x) >= w }, n, 100000, h)
-			t.Logf("wilcoxon n=%d w=%d size=%.4f h=%g est %.4f se %.4f limit %.4f", n, w, size, h, p, se, LimitPower(math.Sqrt(3/math.Pi), h, .05))
 		}
+		return s >= k
 	}
-	for _, n := range []int{20, 200} {
-		_ = n
+	for _, c := range []struct{ h, power, se, exact, limit float64 }{
+		{1, 0.180, 0.008, 0.1825, 0.1985},
+		{2, 0.451, 0.040, 0.4559, 0.4804},
+		{3, 0.695, 0.137, 0.7522, 0.7730},
+	} {
+		p, se := Weighted(rand.New(rand.NewPCG(10, 1)), drawNormal, logNormal, reject, 100, 20000, c.h)
+		near(t, "estimate", p, c.power, 0.0005)
+		near(t, "standard error", se, c.se, 0.0005)
+		near(t, "exact", Tail(100, k, Phi(c.h/10)), c.exact, four)
+		near(t, "limit", LimitPower(math.Sqrt(2/math.Pi), c.h, 0.05), c.limit, four)
 	}
+}
+
+// The solution of the exercise on weights for the signed-rank test.
+func TestWeightedSignedRank(t *testing.T) {
+	for _, c := range []struct {
+		n, w                 int
+		size, p1, s1, p2, s2 float64
+	}{
+		{10, 45, 0.0420, 0.2063, 0.0038, 0.5451, 0.0285},
+		{20, 150, 0.0487, 0.2381, 0.0039, 0.5926, 0.0182},
+		{40, 534, 0.0486, 0.2427, 0.0039, 0.5934, 0.0204},
+	} {
+		w, size := SignedRankCritical(c.n, 0.05)
+		if w != c.w {
+			t.Errorf("n = %d: critical value %d, want %d", c.n, w, c.w)
+		}
+		near(t, "size", size, c.size, four)
+		reject := func(x []float64) bool { return SignedRank(x) >= w }
+		p, se := Weighted(rand.New(rand.NewPCG(10, 1)), drawNormal, logNormal, reject, c.n, 100000, 1)
+		near(t, "estimate for h = 1", p, c.p1, four)
+		near(t, "standard error for h = 1", se, c.s1, four)
+		p, se = Weighted(rand.New(rand.NewPCG(10, 1)), drawNormal, logNormal, reject, c.n, 100000, 2)
+		near(t, "estimate for h = 2", p, c.p2, four)
+		near(t, "standard error for h = 2", se, c.s2, four)
+	}
+	near(t, "limit for h = 1", LimitPower(math.Sqrt(3/math.Pi), 1, 0.05), 0.2522, four)
+	near(t, "limit for h = 2", LimitPower(math.Sqrt(3/math.Pi), 2, 0.05), 0.6216, four)
 }

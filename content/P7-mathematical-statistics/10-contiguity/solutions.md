@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:cgla-power
 1. $1/(\frac12)^2 = 4$ times.
 2. For the Laplace law $1.5/2 = 0.75$, and for the uniform law $1/\frac13 = 3$.
-3. Condition 2 of @lem:cgla-sample-sizes speaks about parameters $\theta_n$ that change with $n$. A bound for each fixed $\theta$ alone says nothing about $R_n$ under $\theta_n$.
+3. Condition 2 of @lem:cgla-sample-sizes speaks about parameters $\theta_n$ that change with $n$. A separate bound for each fixed $\theta$ says nothing about $R_n$ under $\theta_n$.
 :::
 
 ::: answer chk:cgla-representation
@@ -253,7 +253,7 @@ example {Ω : ℕ → Type*} [∀ n, MeasurableSpace (Ω n)] (P Q : ∀ n, Measu
     · simpa only [key] using this
     · intro ε hε
       refine tendsto_of_tendsto_of_tendsto_of_le_of_le tendsto_const_nhds h
-        (fun _ => zero_le _) (fun n => measure_mono fun ω hω => ?_)
+        (fun _ => zero_le) (fun n => measure_mono fun ω hω => ?_)
       by_contra hn
       simp [hn, hε.not_gt] at hω
 ```

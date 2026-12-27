@@ -49,7 +49,7 @@ Let $P_n(A_n) \to 0$, and then $M \to \infty$. Since $E V$ is finite, $Q_n(A_n) 
 1. Let $P_n = N(0, 1)$ and $Q_n = N(1, \frac1n)$. For each $n$ both laws have the same null sets. Let $A_n$ be the interval of the radius $n^{-1/4}$ around $1$. Then $P_n(A_n) \to 0$ and $Q_n(A_n) \to 1$. So $Q_n$ is not contiguous to $P_n$, and the complements of $A_n$ show that $P_n$ is not contiguous to $Q_n$.
 2. Let $P_n$ and $Q_n$ be the laws of $n$ independent values that are uniform on $(0, 1)$ and on $(0, 1 + \frac hn)$ with $h > 0$. Let $A_n$ be the event $\max_i X_i > 1$. Then $P_n(A_n) = 0$ and
 $$ Q_n(A_n) = 1 - \big( 1 + \tfrac hn \big)^{-n} \to 1 - e^{-h} > 0 . $$
-So $Q_n$ is not contiguous to $P_n$. The other direction is true, since $P_n(A) \le (1 + \frac hn)^n Q_n(A) \le e^h Q_n(A)$ for every $A$.
+So $Q_n$ is not contiguous to $P_n$. As @fig:cgla-contiguity (c) shows, the other direction is true: $P_n(A) \le (1 + \frac hn)^n Q_n(A) \le e^h Q_n(A)$ for every $A$.
 :::
 
 ::: figure fig:cgla-contiguity {fig=p7-cgla-contiguity width=0.98 panels=3}
