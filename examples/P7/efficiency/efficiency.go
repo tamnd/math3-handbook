@@ -21,10 +21,10 @@ func Dens(x float64) float64 { return math.Exp(-x*x/2) / math.Sqrt(2*math.Pi) }
 
 // region risk
 
-// CutRisk is the mean of (Y - mu)^2 for the law N(mu, 1) of Z,
-// where Y = Z if |Z| >= c, and Y = 0 if not.
+// CutRisk is the mean of (Z - mu)^2, where Y has the law N(mu, 1),
+// Z = Y if |Y| >= c, and Z = 0 if not.
 func CutRisk(mu, c float64) float64 {
-	zero := Phi(c-mu) - Phi(-c-mu) // the chance of Y = 0
+	zero := Phi(c-mu) - Phi(-c-mu) // the chance of Z = 0
 	return 1 + (mu*mu-1)*zero + (c-mu)*Dens(c-mu) + (c+mu)*Dens(c+mu)
 }
 
