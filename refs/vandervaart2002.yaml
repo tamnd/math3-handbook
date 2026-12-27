@@ -1,0 +1,13 @@
+key: vandervaart2002
+type: article
+authors: [Aad van der Vaart]
+last_names: [Van der Vaart]
+title: The statistical work of Lucien Le Cam
+journal: Annals of Statistics
+volume: 30
+number: 3
+year: 2002
+pages: 631-682
+doi: 10.1214/aos/1028674836
+open: true
+note: A survey with the origin of local asymptotic normality, contiguity, the three lemmas and limits of experiments.

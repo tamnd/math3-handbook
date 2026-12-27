@@ -1,0 +1,12 @@
+key: noo2004
+type: article
+authors: [Frédéric Noo, Rolf Clackdoyle, Jed D. Pack]
+title: A two-step Hilbert transform method for 2D image reconstruction
+journal: Physics in Medicine and Biology
+volume: 49
+number: 17
+year: 2004
+pages: 3903-3923
+doi: 10.1088/0031-9155/49/17/006
+open: false
+note: Reconstructs a region of an image from truncated X-ray data by a Hilbert transform along lines.
