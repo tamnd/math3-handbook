@@ -65,7 +65,7 @@ Each chapter has the same parts.
 9. A summary.
 10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea. Four stars (★★★★) are harder problems, and each of them comes from a paper, a book or lecture notes that it names. Not every chapter has one. Every exercise has a solution at the end of its chapter.
 
-Some theorems are stated without proof, because their proofs need tools that this book does not have. Two of them are the compactness theorem for holomorphic curves and the theorem that a holomorphic sphere passes through each point of certain manifolds. For nearly all of them the text names the source, and in most cases it says that the theorem is only stated. A few results rest on a stated theorem, for example Gromov's own proof in Section 10.3. Each of them names the stated theorem in its first words. No other proof rests on one.
+Some theorems are stated without proof, because their proofs need tools that this book does not have. Two of them are the compactness theorem for holomorphic curves and the theorem that a holomorphic sphere passes through each point of certain manifolds. For nearly all of them the text names the source, and in most cases it says that the theorem is only stated. A few results rest on a stated theorem, for example Gromov's own proof in Section 10.3. Each of them says that it rests on a stated theorem. No other theorem of this book rests on one.
 
 When the text says that a question is open, it gives a date. In 2026 several preprints claimed answers to questions of this field. A preprint that no referee has read is named with its date, and no proof of the book uses it.
 
