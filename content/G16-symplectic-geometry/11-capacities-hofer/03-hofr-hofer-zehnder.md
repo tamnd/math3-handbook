@@ -6,7 +6,7 @@ At the end of Chapter 10 we met a number that belongs to an open set: the suprem
 
 ## Admissible functions
 
-Let $(M, \omega)$ be a symplectic manifold of dimension $2n$, and let $X_H$ be the field of a smooth function $H \colon M \to \mathbb{R}$, with $\iota_{X_H}\omega = dH$.
+Let $(M, \omega)$ be a symplectic manifold of dimension $2n$, and let $X_H$ be the field of a smooth function $H \colon M \to \mathbb{R}$, with $i_{X_H}\omega = dH$.
 
 ::: definition def:hofr-hz-capacity (Capacity of Hofer and Zehnder) {lean="none: Mathlib has no flows of Hamiltonian fields on manifolds"}
 Let $U \subseteq M$ be open. A smooth function $H \colon M \to \mathbb{R}$ is *admissible* for $U$ if the following holds.

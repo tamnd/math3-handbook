@@ -2,7 +2,7 @@
 title: Computing complements and Hall subgroups
 ---
 
-The proof of @thm:schz-abelian takes a sum over all cosets. For a quotient of order one million this is a long sum. The proof of @thm:schz-hall uses the normalizers of Sylow subgroups. A program can avoid both. It turns the search for a complement into a small system of linear equations.
+The proof of @thm:schz-abelian takes a sum over all cosets. For a quotient of order one million this is a long sum. The proof of @thm:schz-hall needs such a complement at many steps. A program can avoid the long sums. It turns the search for a complement into a small system of linear equations.
 
 ## Complements from linear equations
 
@@ -54,7 +54,7 @@ Input: a finite solvable group $G$ and a set $\pi$ of primes. Output: a Hall $\p
 
 Why does it work? We claim that before each step $G_i \le K$, and that $K/G_i$ is a Hall $\pi$-subgroup of $G/G_i$. At the start both groups are trivial. Let the claim hold for $i$. If $p \in \pi$, then $|K/G_{i-1}| = |K/G_i|\,|G_i/G_{i-1}|$ is a $\pi$-number, and the index $|G : K|$ has not changed. If $p \notin \pi$, then $p$ does not divide $|K/G_i|$. So @thm:schz-abelian gives the complement $H/G_{i-1}$, and its order $|K/G_i|$ is a $\pi$-number. Its index in $G/G_{i-1}$ is $|G : K|\,|G_i/G_{i-1}|$, a $\pi'$-number. In both cases the claim holds for $i - 1$. For $i = 0$ it says that $K$ is a Hall $\pi$-subgroup of $G$. This is also a second proof that Hall subgroups exist.
 
-Here is the loop in Go. The function `Complement` returns a solution of the linear system and the number of all solutions, and `pi` is the list of the primes in $\pi$.
+Here is the loop in Go. The function `Complement` returns the complement that belongs to one solution of the linear system, and the number of all solutions. The list `pi` holds the primes in $\pi$.
 
 ```go file=examples/A15/hall/hall.go region=hall
 k := series[len(series)-1] // the whole group

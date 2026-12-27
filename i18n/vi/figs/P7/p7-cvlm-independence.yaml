@@ -1,0 +1,5 @@
+# The labels of figs/P7/p7-cvlm-independence.py in Vietnamese.
+'(a)~the error': '(a)~sai số'
+'(b)~the rest': '(b)~phần còn lại'
+alt:
+  p7-cvlm-independence: "Hai đám mây gồm 400 điểm. (a) Các điểm nằm dọc theo một đường thẳng đi lên qua 0 và phân tán khoảng 0.75 về mỗi phía của nó. (b) Các điểm tạo thành một đám mây dẹt quanh trục hoành, với độ phân tán như nhau cho mọi giá trị của Delta."

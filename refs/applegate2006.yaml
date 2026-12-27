@@ -1,0 +1,9 @@
+key: applegate2006
+type: book
+authors: [David L. Applegate, Robert E. Bixby, Vašek Chvátal, William J. Cook]
+title: "The Traveling Salesman Problem: A Computational Study"
+publisher: Princeton University Press
+year: 2006
+isbn: 978-0-691-12993-8
+open: false
+note: "The methods and the history of the program Concorde: branch and cut with many families of inequalities, up to an instance with 85,900 places."

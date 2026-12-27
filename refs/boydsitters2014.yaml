@@ -1,0 +1,12 @@
+key: boydsitters2014
+type: article
+authors: [Sylvia Boyd, René Sitters, Suzanne van der Ster, Leen Stougie]
+title: "The traveling salesman problem on cubic and subcubic graphs"
+journal: "Mathematical Programming"
+volume: 144
+number: 1-2
+year: 2014
+pages: 227-245
+doi: 10.1007/s10107-012-0620-1
+open: false
+note: "Tours of length at most 4n/3 for cubic graphs without bridges."

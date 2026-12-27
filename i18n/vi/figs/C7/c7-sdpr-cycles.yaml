@@ -1,0 +1,5 @@
+# The labels of figs/C7/c7-sdpr-cycles.py in Vietnamese.
+'program': 'bài toán quy hoạch'
+'largest cut': 'lát cắt lớn nhất'
+alt:
+  c7-sdpr-cycles: 'Một đồ thị cho các chu trình có từ 3 đến 15 đỉnh, với các giá trị từ 0.6 đến 1. Đường nét liền có các hình tròn có giá trị 0.75 với 3 đỉnh, 0.905 với 5 đỉnh, 0.950 với 7 đỉnh và 0.989 với 15 đỉnh, và 1 với mọi số chẵn. Đường nét đứt có các hình vuông có giá trị 0.667 với 3 đỉnh, 0.8 với 5 đỉnh, 0.857 với 7 đỉnh và 0.933 với 15 đỉnh, và 1 với mọi số chẵn.'

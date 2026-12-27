@@ -1,0 +1,5 @@
+# The labels of figs/F8/f8-acfm-test.py in Vietnamese.
+'a solution': 'một nghiệm'
+'another one': 'một nghiệm khác'
+alt:
+  f8-acfm-test: "Hai khung lớn chồng lên nhau một phần, M ở bên trái và N ở bên phải. Trong phần chung có ba khung lồng nhau: A nằm trong k, và k nằm trong C. Một điểm đặc b nằm trong C và ngoài k. Một vòng tròn rỗng nằm trong M và ngoài N, và một vòng tròn rỗng khác nằm trong N và ngoài M: đó là các nghiệm của một hệ không có phương trình."

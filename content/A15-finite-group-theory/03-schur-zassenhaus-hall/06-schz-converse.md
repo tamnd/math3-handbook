@@ -53,7 +53,7 @@ Part 1 implies part 2 by @thm:schz-hall. Part 3 is a case of part 2. By @thm:sch
 The definition of a solvable group speaks about normal subgroups and commutators. Part 3 speaks only about the orders of subgroups.
 
 ::: example ex:schz-a5-gl32 (Which complements are missing)
-The group $A_5$ has a 5-complement $A_4$, but no 2-complement and no 3-complement, since these would have the orders 15 and 20. The group $\mathrm{GL}_3(2)$ of order $168 = 8 \cdot 3 \cdot 7$ has a 7-complement of order 24 and a 2-complement of order 21, the normalizer of a Sylow 7-subgroup. By @thm:schz-converse the 3-complement of order 56 must be missing, because $\mathrm{GL}_3(2)$ is not solvable.
+The group $A_5$ has a 5-complement $A_4$, but no 2-complement and no 3-complement, since these would have the orders 15 and 20. The group $\mathrm{GL}_3(2)$ of order $168 = 8 \cdot 3 \cdot 7$ has a 7-complement of order 24 and a 2-complement of order 21, the normalizer of a Sylow 7-subgroup. By @ex:schz-two-classes two Hall subgroups for $\{2, 3\}$ are not conjugate, so $\mathrm{GL}_3(2)$ is not solvable by @thm:schz-hall. By @thm:schz-converse the 3-complement of order 56 must be missing.
 :::
 
 Can one do without Burnside's theorem? For $k = 2$ the assumption of @thm:schz-converse says only that the Sylow subgroups exist, which is always true. So the theorem contains Burnside's theorem as a special case, and any proof must prove it on the way.
@@ -61,5 +61,5 @@ Can one do without Burnside's theorem? For $k = 2$ the assumption of @thm:schz-c
 ::: check chk:schz-converse
 1. Why does the proof of @thm:schz-converse need $k \ge 3$ in its second part?
 2. A group of order $4 \cdot 9 \cdot 25 = 900$ has subgroups of the orders 36, 100 and 225. Show that it is solvable.
-3. Show that $S_5$ has a 5-complement, and find a prime $p$ for which it has no $p$-complement.
+3. Show that $S_5$ has a 5-complement, and find all primes $p$ for which it has no $p$-complement.
 :::

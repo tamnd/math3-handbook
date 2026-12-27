@@ -26,7 +26,7 @@ for each rational $\eta > 0$ that we name. The repair in @prop:sdpr-accuracy wit
 
 ## Several planes at once
 
-One random plane separates two neighbors with a probability of at least about $\frac{120}{180} = \frac23$. With probability $\frac13$ they stay together. Now take $t$ independent random planes. They cut the space into at most $2^t$ regions, and each region is a color. Two neighbors have the same color only if no plane separates them, and this has the probability $3^{-t}$. With each plane the number of colors grows by the factor 2, and the number of bad edges falls by the factor 3. @fig:sdpr-coloring shows two lines in the plane.
+One random plane separates two neighbors with a probability of at least about $\frac{120}{180} = \frac23$. With a probability of at most about $\frac13$ they stay together. Now take $t$ independent random planes. They cut the space into at most $2^t$ regions, and each region is a color. Two neighbors have the same color only if no plane separates them, and this has a probability of at most about $3^{-t}$. With each plane the number of colors grows by the factor 2, and the number of bad edges falls by the factor 3. @fig:sdpr-coloring shows two lines in the plane.
 
 ::: figure fig:sdpr-coloring {fig=c7-sdpr-coloring width=0.95}
 (a) The three directions of a coloring with three colors, with angles of 120 degrees. (b) Vectors of a vector coloring in the plane and two random lines, one dashed and one dotted. They make four regions with the colors 1 to 4. The thick line joins two neighbors in the same region, so this edge is bad.

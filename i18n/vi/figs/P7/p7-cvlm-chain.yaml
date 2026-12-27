@@ -1,0 +1,11 @@
+# The labels of figs/P7/p7-cvlm-chain.py in Vietnamese.
+'third lemma of Le Cam': 'bổ đề thứ ba Le Cam'
+'local normality': 'tính chuẩn địa phương'
+'convolution theorem': 'định lý tích chập'
+'inequality for integrals': 'bất đẳng thức tích phân'
+'Anderson''s lemma': 'bổ đề Anderson'
+'minimax, normal shift': 'minimax, dịch chuẩn'
+'limit of Bayes risks': 'giới hạn rủi ro Bayes'
+'minimax theorem': 'định lý minimax'
+alt:
+  p7-cvlm-chain: "Tám ô trong ba hàng. Hàng trên: 10.4 bổ đề thứ ba của Le Cam, được tô màu, có mũi tên đến 12.3 định lý tích chập, ô này có khung đậm. Hàng giữa: 10.6 tính chuẩn địa phương, được tô màu, có một mũi tên lên 12.3 và một mũi tên đến 12.6 giới hạn của các rủi ro Bayes, và từ đó một mũi tên đến 12.6 định lý minimax, ô này có khung đậm. Hàng dưới: một mũi tên từ 12.4 bất đẳng thức tích phân đến 12.4 bổ đề Anderson, từ đó một mũi tên đến 12.5 minimax cho phép dịch chuẩn, và từ đó một mũi tên lên 12.6 định lý minimax."

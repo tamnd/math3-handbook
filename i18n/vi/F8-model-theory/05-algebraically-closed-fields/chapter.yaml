@@ -1,0 +1,9 @@
+title: "Trường đóng đại số, nguyên lý Lefschetz và định lý Ax-Grothendieck"
+budget: 34
+concepts: [lefschetz-principle, ax-grothendieck-theorem]
+figures: [f8-acfm-opening, f8-acfm-test, f8-acfm-hyperbola, f8-acfm-cases, f8-acfm-nullstellensatz, f8-acfm-closures, f8-acfm-code, f8-acfm-bridge, f8-acfm-cubes]
+sources: [hilbert1893, rabinowitsch1930, tarski1951, ax1968, ax1969, grothendieck1966, poizat1983, kollar1988, poizat2000, marker2000, marker2002, serre2009, tentziegler2012, stevens2023, mathlib2026]
+source: content/F8-model-theory/05-algebraically-closed-fields/chapter.yaml
+source_hash: "3b5314ab"
+translator: agent
+reviewed_by: ""

@@ -1,0 +1,4 @@
+# The labels of figs/F13/f13-ptot-table.py in Vietnamese.
+'digits': 'chữ số'
+alt:
+  f13-ptot-table: "Một bảng có bảy hàng cho các hàm với chỉ số 0, 1, 2, 3, 4, omega và omega + 1, và sáu cột cho các đối số từ 0 đến 5. Ba hàng đầu sáng ở mọi cột. Mỗi hàng có giá trị 1 tại đối số 0. Hàng 3 có 2047 tại đối số 1, còn hàng omega có 7 tại đó. Cả hai hàng này đều có một ô tô đậm với dòng chữ 121 210 695 chữ số tại đối số 2. Mọi ô khác kể từ hàng 3 trở xuống đều tối: ở hàng 3 và hàng omega là từ đối số 3 trở đi, ở hàng 4 và hàng omega + 1 là từ đối số 1 trở đi."

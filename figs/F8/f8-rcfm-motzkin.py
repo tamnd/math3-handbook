@@ -73,9 +73,9 @@ def shade(poly):
 
 ALT = ("A surface over the square from -1.5 to 1.5 in x and y. It has the height 1 over the origin, rises toward "
        "the four corners of the square, where it is cut off at the height 2.5, and touches the floor z = 0 at the "
-       "four points (1, 1), (1, -1), (-1, 1) and (-1, -1). Dots mark three of them. The point (1, -1) is hidden "
-       "behind the front corner. Along the axes x = 0 and y = 0 it stays at the "
-       "height 1.")
+       "four points (1, 1), (1, -1), (-1, 1) and (-1, -1). Dots mark three of them and the point of height 1 over "
+       "the origin. The point (1, -1) is hidden behind the front corner. Along the axes x = 0 and y = 0 it stays at "
+       "the height 1.")
 
 
 @figure("f8-rcfm-motzkin", size=(FULL * 0.7, 2.9), view=(AZ, EL), alt=ALT)

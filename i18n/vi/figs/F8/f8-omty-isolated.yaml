@@ -1,0 +1,3 @@
+# The alt text of figs/F8/f8-omty-isolated.py in Vietnamese.
+alt:
+  f8-omty-isolated: "Các chấm trên một đường biểu diễn các kiểu của các số nguyên. Các kiểu của 0, 1, 2 và các số tiếp theo đi từ bên trái, các kiểu của -1, -2 và các số nhỏ hơn đi từ bên phải, và cả hai hàng tiến gần đến một chấm tô màu lớn hơn ở giữa, là kiểu p_vô cùng. Một khung tô màu quanh p_vô cùng chứa mọi chấm trừ các chấm của các số từ -2 đến 2."

@@ -1,0 +1,5 @@
+title: "The convolution theorem and local asymptotic minimax"
+budget: 33
+concepts: [superefficient-estimator, hodges-estimator, regular-estimator, hajek-convolution-theorem, bowl-shaped-loss, anderson-lemma, local-asymptotic-minimax-theorem, efficient-influence-function, efficient-score, asymptotically-efficient-estimator]
+figures: [p7-cvlm-hodges, p7-cvlm-chain, p7-cvlm-regular, p7-cvlm-independence, p7-cvlm-convolution, p7-cvlm-prekopa, p7-cvlm-anderson, p7-cvlm-minimax, p7-cvlm-submodels]
+sources: [vandervaart1998, vandervaart1997, stigler2007, lecam1953, lecam1972, hajek1970, hajek1972, inagaki1970, beran1995, anderson1955, prekopa1971, leindler1972, mathlib2026]

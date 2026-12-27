@@ -1,0 +1,12 @@
+key: karlinkleinoveisgharan2022
+type: inproceedings
+authors: [Anna R. Karlin, Nathan Klein, Shayan Oveis Gharan]
+title: "A (Slightly) Improved Bound on the Integrality Gap of the Subtour LP for TSP"
+venue: "2022 IEEE 63rd Annual Symposium on Foundations of Computer Science (FOCS)"
+publisher: IEEE
+year: 2022
+pages: "832-843"
+doi: 10.1109/FOCS54457.2022.00084
+arxiv: "2105.10043"
+open: true
+note: "The expected cost of the algorithm of 2021 is below 3/2 times the value of the subtour relaxation."

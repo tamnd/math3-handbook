@@ -1,0 +1,13 @@
+key: traubvygen2022
+type: article
+authors: [Vera Traub, Jens Vygen]
+title: "An Improved Approximation Algorithm for The Asymmetric Traveling Salesman Problem"
+journal: "SIAM Journal on Computing"
+volume: 51
+number: 1
+year: 2022
+pages: 139-173
+doi: 10.1137/20M1339313
+arxiv: "1912.00670"
+open: true
+note: "The ratio 22 + ε for costs with a direction, instead of 506."

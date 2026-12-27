@@ -6,7 +6,7 @@ The map $z \mapsto \frac{\lvert z \rvert}{\lvert z \rvert_\infty} z$, with $0 \m
 
 ## Cartan's uniqueness theorem
 
-The $m$-th iterate of $F(x) = x + x^2$ is $x + m x^2 + \cdots$. @fig:hsev-iterates shows how the iterates leave each bounded interval.
+The $m$-th iterate of $F(x) = x + x^2$ is $x + m x^2 + \cdots$. @fig:hsev-iterates shows how, for $x > 0$, the iterates leave each bounded interval.
 
 ::: figure fig:hsev-iterates {fig=n15-hsev-iterates width=0.72}
 The iterates $F^m$ of $F(x) = x + x^2$ for $m = 1, 2, 4, 8$. All graphs touch the diagonal at the fixed point 0. The second derivative at 0 is $2m$. Each $x > 0$ passes the bound 1 after enough steps, because each step adds at least $x^2$.

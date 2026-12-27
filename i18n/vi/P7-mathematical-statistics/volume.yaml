@@ -3,7 +3,7 @@ title: Thống kê toán học
 slug: mathematical-statistics
 level: graduate
 year: 5
-budget: 450
+budget: 452
 prerequisites: [P2, P8]
 lean_lib: P7
 chapters:
@@ -20,6 +20,6 @@ chapters:
   - 11-bernstein-von-mises
   - 12-convolution-theorem
 source: content/P7-mathematical-statistics/volume.yaml
-source_hash: "b33f781b"
+source_hash: "741ee2a6"
 translator: agent
 reviewed_by: ""

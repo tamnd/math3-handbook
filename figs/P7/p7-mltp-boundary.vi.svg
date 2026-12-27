@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.49pt" height="181.38pt" viewBox="0 0 298.49 181.38">
-<!-- figure p7-mltp-boundary from figs/P7/p7-mltp-boundary.py, function boundary; no label -->
-<metadata id="m3-figure">{"name": "p7-mltp-boundary", "source": "figs/P7/p7-mltp-boundary.py", "function": "boundary", "labels": [], "sha256": "6e99124854e28d242d8ae8b2560bac443513628430924ea1f35a3c5736ccd3d4", "alt": "Một hình vuông với beta từ 0.5 đến 1 và r từ 0 đến 1. Một đường liền nét là đoạn thẳng từ (0.5, 0) đến (0.75, 0.25), sau đó cong lên đến (1, 1). Miền dưới nó được tô màu. Một đường đứt nét bắt đầu ở (0.5, 0.086), nằm hơi cao hơn đoạn thẳng, và nhập vào đường liền nét tại (0.75, 0.25)."}</metadata>
+<!-- figure p7-mltp-boundary from figs/P7/p7-mltp-boundary.py, function boundary; fig:mltp-boundary -->
+<metadata id="m3-figure">{"name": "p7-mltp-boundary", "source": "figs/P7/p7-mltp-boundary.py", "function": "boundary", "labels": ["fig:mltp-boundary"], "sha256": "6e99124854e28d242d8ae8b2560bac443513628430924ea1f35a3c5736ccd3d4", "alt": "Một hình vuông với beta từ 0.5 đến 1 và r từ 0 đến 1. Một đường liền nét là đoạn thẳng từ (0.5, 0) đến (0.75, 0.25), sau đó cong lên đến (1, 1). Miền dưới nó được tô màu. Một đường đứt nét bắt đầu ở (0.5, 0.086), nằm hơi cao hơn đoạn thẳng, và nhập vào đường liền nét tại (0.75, 0.25)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

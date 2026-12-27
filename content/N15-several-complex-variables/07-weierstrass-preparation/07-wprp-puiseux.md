@@ -89,18 +89,18 @@ Let $W = \sum_{i = 0}^{k} b_i(z)w^i$ be a Weierstrass polynomial in $\mathcal{O}
 ::: proof
 Order the zeros such that $\lambda_1 \le \dots \le \lambda_k$ for their orders, and let $c_1, \dots, c_k$ be their first coefficients. Up to sign $b_{k - j}$ is the elementary symmetric function $e_j$ of the zeros. Each of its terms has order at least $m_j = \lambda_1 + \dots + \lambda_j$. If $j = k$ or $\lambda_j < \lambda_{j + 1}$, exactly one term has this order, so $\operatorname{ord} b_{k - j} = m_j$. For $j = 0$ we have $b_k = 1$ and $m_0 = 0$. Join the points $(k - j, m_j)$ for $j = 0, \dots, k$. This gives a convex polygonal line, since the $\lambda_j$ do not decrease. Its corners are among the points with $j = 0$, $j = k$ or $\lambda_j < \lambda_{j + 1}$. The length of its edge of slope $-\lambda$ is the number of $j$ with $\lambda_j = \lambda$. All points $(i, \operatorname{ord} b_i)$ lie on the line or above it, and its corners are among them. So it is the Newton polygon.
 
-For part 2 let $\lambda_{q + 1} = \dots = \lambda_{q + l} = \lambda$ be the zeros of order $\lambda$. For $0 \le j \le l$ the coefficient of the order $m_{q + j}$ in $e_{q + j}$ is $c_1 \cdots c_q$ times the elementary symmetric function $e_j(c_{q + 1}, \dots, c_{q + l})$. With the signs, the sum in part 2 is a constant times $\prod_{j = 1}^{l} (X - c_{q + j})$.
+For part 2 let $\lambda_{q + 1} = \dots = \lambda_{q + l} = \lambda$ be the orders that are equal to $\lambda$. For $0 \le j \le l$ the coefficient of the order $m_{q + j}$ in $e_{q + j}$ is $c_1 \cdots c_q$ times the elementary symmetric function $e_j(c_{q + 1}, \dots, c_{q + l})$. With the signs, the sum in part 2 is a constant times $\prod_{j = 1}^{l} (X - c_{q + j})$.
 :::
 
 ::: example ex:wprp-cubic (Two terms of each zero)
 For $w^3 - 3zw + z^2$ the edge of slope $-\frac12$ gives $X^2 - 3 = 0$, and the edge of slope $-1$ gives $-3X + 1 = 0$. So the zeros begin with $\pm\sqrt3 \, z^{1/2}$ and $\frac13z$. We write the equation as $w = \frac{z}{3} + \frac{w^3}{3z}$ and put the first term of the small zero into the right side:
 $$ w_1 = \frac{z}{3} + \frac{z^2}{81} + \cdots . $$
-There is one zero of this kind, so $w - w_1$ is a factor of $W$. For the other zeros put $w = \pm\sqrt3 \, z^{1/2} + bz + \cdots$. The coefficient of $z^2$ in $W$ is $3 \cdot 3b - 3b + 1$, so $b = -\frac16$ and
+There is exactly one zero of this kind, so $w - w_1$ is a factor of $W$. For the other zeros put $w = \pm\sqrt3 \, z^{1/2} + bz + \cdots$. The coefficient of $z^2$ in $W$ is $3 \cdot 3b - 3b + 1$, so $b = -\frac16$ and
 $$ w_{2, 3} = \pm\sqrt3 \, z^{1/2} - \frac{z}{6} + \cdots . $$
 The sum of the three zeros has to be $0$, and $\frac13 - \frac16 - \frac16 = 0$. For $z = 0.001$ the two terms give $0.054606$, $-0.054939$ and $0.000333346$. A numerical solution gives $0.054605$, $-0.054938$ and $0.000333346$.
 :::
 
-The next listing finds the edges. It starts at the right end $(k, 0)$ and looks for the point that the line of smallest slope to the left hits.
+The next listing finds the edges. It starts at the right end $(k, 0)$. Among the lines from this point to the points on its left, it takes the one that rises least per step to the left. It goes on from the farthest point on this line.
 
 ```go file=examples/N15/weierstrass/weierstrass.go region=polygon
 // Polygon returns the edges of the lower boundary of the convex hull of the

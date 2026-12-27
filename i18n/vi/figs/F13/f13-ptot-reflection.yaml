@@ -1,0 +1,6 @@
+# The labels of figs/F13/f13-ptot-reflection.py in Vietnamese.
+'reflection: $\mathrm{Rfn}_{\mathsf{PA}}$': 'phản xạ: $\mathrm{Rfn}_{\mathsf{PA}}$'
+'descent principle for $f$': 'nguyên lý giảm cho $f$'
+'$F_{\varepsilon_0}$ is total': '$F_{\varepsilon_0}$ là toàn phần'
+alt:
+  f13-ptot-reflection: "Ba hộp tô đậm ở bên trái, hộp này trên hộp kia, giữa chúng có các mũi tên hai chiều: phản xạ cho PA ở trên cùng, nguyên lý giảm cho f ở giữa, F epsilon không là toàn phần ở dưới cùng. Một khung bao quanh cả ba hộp. Một mũi tên đi từ khung đến một hộp ở bên phải, là tính phi mâu thuẫn của PA. Dưới mũi tên ấy có một mũi tên nét đứt đi ngược lại, trên đó có một dấu gạch chéo."

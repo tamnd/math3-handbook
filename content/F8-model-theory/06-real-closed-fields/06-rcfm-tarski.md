@@ -82,7 +82,7 @@ This is the **Tarski-Seidenberg theorem** in its geometric form. Over $\mathbb{R
 The shadow in part 2 is neither open nor closed. It is semialgebraic, as part 2 of the corollary promises, but its description uses $\neq$ as well as $\leq$. @fig:rcfm-shadow shows it. The same computation holds in each real closed field.
 
 ::: figure fig:rcfm-shadow {fig=f8-rcfm-shadow width=0.72}
-The ball $x^2 + y^2 + z^2 \leq 1$ without the point $(1, 0, 0)$, drawn as its outline, and its shadow on the plane $z = 0$. The shadow is the closed disc without the point $(1, 0)$, shown as a hollow point on the boundary circle. Dashed lines join two points of the ball to their shadows. The picture leaves out the inner points of the ball.
+The ball $x^2 + y^2 + z^2 \leq 1$ without the point $(1, 0, 0)$, drawn as its outline, and its shadow on the plane $z = 0$. The shadow is the closed disc without the point $(1, 0)$, shown as a hollow point on the boundary circle. The dashed line joins a point of the ball to its shadow. The shadow of the top point $(0, 0, 1)$ is the center of the disc. The picture leaves out the inner points of the ball.
 :::
 
 ::: check chk:rcfm-tarski
