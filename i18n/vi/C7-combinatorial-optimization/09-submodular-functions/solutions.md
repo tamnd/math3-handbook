@@ -131,7 +131,7 @@ Phần tử đơn lẻ là cần thiết: cho $f$ môđun với các giá trị 
 :::
 
 ::: hint exr:subm-lattice
-Lấy chung các phân hoạch tốt nhất của $S$ và $T$. Nếu hai tập cắt nhau mà không tập nào chứa tập kia, hãy thay chúng bằng hợp và giao của chúng. Ở cuối, các tập lớn nhất phủ những gì?
+Lấy chung các phân hoạch tốt nhất của $S$ và $T$. Nếu hai tập chồng chéo nhau, hãy thay chúng bằng hợp và giao của chúng. Ở cuối, các tập lớn nhất phủ những gì?
 :::
 
 ::: solution exr:subm-lattice
