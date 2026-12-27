@@ -49,7 +49,8 @@ def opening(c):
     lake = []
     for i in range(72):
         u = 2 * math.pi * i / 72
-        x, y = half * math.cos(u), 0.55 * math.sin(u)
+        # Pointed ends: the sides CA and CB stay on the land.
+        x, y = half * math.cos(u), 0.65 * math.sin(u) * abs(math.sin(u))
         lake.append((M[0] + x * math.cos(t) - y * math.sin(t), M[1] + x * math.sin(t) + y * math.cos(t)))
     c.region(lake, color="accent", edge="muted")
     c.text((M[0], M[1] + 0.15), "lake", pos="center", color="muted")
