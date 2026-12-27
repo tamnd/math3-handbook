@@ -78,7 +78,8 @@ SEC_USES = {
 # statement, so a reading path need not hold the section that it names.
 NAMED = {(1, 3): [(3, 6)], (2, 1): [(2, 7)], (3, 6): [(4, 2)], (4, 2): [(1, 8)], (5, 3): [(5, 9)],
          (6, 1): [(6, 2), (6, 8), (9, 7)], (6, 3): [(5, 8)], (6, 8): [(9, 7)], (7, 1): [(7, 3)],
-         (7, 3): [(7, 1)], (7, 5): [(7, 1)], (7, 6): [(6, 5), (6, 8)], (7, 7): [(7, 1)], (8, 6): [(9, 7)]}
+         (7, 3): [(7, 1)], (7, 5): [(7, 1)], (7, 6): [(6, 5), (6, 8)], (7, 7): [(7, 1)], (8, 6): [(9, 7)],
+         (9, 1): [(9, 2)], (9, 2): [(9, 5)], (9, 3): [(9, 4), (9, 5)], (9, 4): [(9, 5)]}
 LINKS = {(5, 10), (7, 8), (10, 9), (11, 8), (12, 9)}
 assert set(SEC_USES) == {(c, s) for c in SECTIONS for s in range(1, SECTIONS[c] + 1)}
 assert not any(x in LINKS for us in SEC_USES.values() for x in us)   # no section names a Link section

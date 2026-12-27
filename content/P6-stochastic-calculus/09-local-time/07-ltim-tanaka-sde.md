@@ -33,7 +33,7 @@ This extends to $A \in \mathcal{G}_t$, which differs from such a set by a null s
 Part 1 holds for any solution, so the pair $(-X, B)$ gives the same $B$ from the same $\lvert X \rvert$: the driving motion cannot tell $X$ from $-X$. @fig:ltim-tanaka-sde shows this on one path. In fact the two filtrations are equal: Skorokhod's lemma applied to part 1 gives $\lvert X_t \rvert = B_t + \max_{s \le t} (-B_s)$, so $\mathcal{G}_t \subseteq \mathcal{F}^B_t$ (@exr:ltim-filtration). The sign of $X$ on each excursion away from $0$ is randomness that $B$ does not contain. Section 6.8 announced this argument.
 
 ::: figure fig:ltim-tanaka-sde {fig=p6-ltim-tanaka-sde width=0.95 panels=2}
-(a) A solution $X$ of Tanaka's equation on $[0, 1]$ (solid) and the solution $-X$ (dashed), with $2^{14}$ steps. (b) The pieces of part 1 of @thm:ltim-no-strong: $\lvert X \rvert$ (solid), $L^0(X)$ (dashed) and $B = \lvert X \rvert - L^0(X)$ (dotted). Both curves of (a) give this $B$, since it depends on $X$ only through $\lvert X \rvert$. At $t = 1$, $L^0_1(X) = 0.871$.
+(a) A solution $X$ of Tanaka's equation on $[0, 1]$ (solid) and the solution $-X$ (dashed), with $n = 2^{14}$ steps. (b) The pieces of part 1 of @thm:ltim-no-strong: $\lvert X \rvert$ (solid), $L^0(X)$ (dashed) and $B = \lvert X \rvert - L^0(X)$ (dotted). Both curves of (a) give this $B$, on the grid up to the constant $2X_{1/n}$ of the first step. At $t = 1$, $L^0_1(X) = 0.871$.
 :::
 
 ::: check chk:ltim-tanaka-sde

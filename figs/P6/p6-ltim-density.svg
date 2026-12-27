@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.91pt" height="143.57pt" viewBox="0 0 280.91 143.57">
 <!-- figure p6-ltim-density from figs/P6/p6-ltim-density.py, function density; fig:ltim-density -->
-<metadata id="m3-figure">{"name": "p6-ltim-density", "source": "figs/P6/p6-ltim-density.py", "function": "density", "labels": ["fig:ltim-density"], "sha256": "36dff15eb2795ff23e106bde332ae24f0af5c51c6f08249bb8322382395a295d", "alt": "A ragged solid curve over the levels from -1.2 to 0.6, at 0 near both ends. Its highest peak, about 2, is near -0.15; two smaller peaks of about 1.1 lie near -0.95 and -0.8, one of about 0.8 near 0.3, and the curve is low near -0.6. A staircase outline of bars of width 0.05 follows the curve closely; its highest bar is near 1.8."}</metadata>
+<metadata id="m3-figure">{"name": "p6-ltim-density", "source": "figs/P6/p6-ltim-density.py", "function": "density", "labels": ["fig:ltim-density"], "sha256": "34dcaacd846d012698b8d74c2fad491be45c95f143f1c263a71b6d49e7334dcb", "alt": "A ragged solid curve over the levels from -1.2 to 0.6, at 0 near both ends. Its highest peak, about 2, is near -0.15; two smaller peaks of about 1.1 lie near -0.9 and -0.8, one of about 0.95 near 0.3, and the curve is low near -0.6. A staircase outline of bars of width 0.05 follows the curve closely; its highest bar is near 1.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

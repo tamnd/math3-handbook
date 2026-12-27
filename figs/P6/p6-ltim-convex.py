@@ -48,4 +48,4 @@ def convex(a, b):
     b.point((0, -1), color="series1")
     b.point((0, 1), color="series1", hollow=True)
     b.arrow((0.25, -0.95), (0.25, 0.95), color="series2", both=True, label="2", at=0.5, pos="right")
-    b.label((1.0, 2.0), "f'_-", pos="left")
+    b.label((0.6, 2.2), "f'_-", pos="left")

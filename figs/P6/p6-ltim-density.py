@@ -22,7 +22,7 @@ assert abs(PROFILE.sum() * 0.01 - 0.9970) < 1e-4 and PROFILE[0] < 1e-12 and PROF
 assert abs(HIST.max() - 1.774) < 1e-3 and abs(HIST.sum() * 0.05 - 1) < 1e-9
 
 ALT = ("A ragged solid curve over the levels from -1.2 to 0.6, at 0 near both ends. Its highest peak, about 2, is "
-       "near -0.15; two smaller peaks of about 1.1 lie near -0.95 and -0.8, one of about 0.8 near 0.3, and the curve "
+       "near -0.15; two smaller peaks of about 1.1 lie near -0.9 and -0.8, one of about 0.95 near 0.3, and the curve "
        "is low near -0.6. A staircase outline of bars of width 0.05 follows the curve closely; its highest bar is "
        "near 1.8.")
 

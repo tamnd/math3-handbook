@@ -25,8 +25,8 @@ assert np.all(np.diff(PROFILES, axis=0) > -1e-12) and PROFILES.max() < 2.1
 
 ALT = ("Four ragged curves over the levels from -1.2 to 0.6, each at 0 near both ends. They lie one above the "
        "other in the order solid, dashed, dotted, dash-dot, and they coincide over stretches of levels. The solid "
-       "curve is 0 left of about -0.4 and peaks at about 1.3 near -0.15. The dash-dot curve is the highest; it peaks "
-       "at about 2 near -0.15 and has smaller peaks of about 1.1 near -0.95 and -0.8.")
+       "curve is 0 outside about -0.27 to 0.36 and peaks at about 1.3 near -0.15. The dash-dot curve is the highest; "
+       "it peaks at about 2 near -0.15 and has smaller peaks of about 1.1 near -0.9 and -0.8.")
 
 
 @figure("p6-ltim-surface", size=(FULL * 0.75, 2.1), aspect="auto", alt=ALT)
