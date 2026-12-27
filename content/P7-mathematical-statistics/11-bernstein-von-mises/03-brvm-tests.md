@@ -17,7 +17,7 @@ $$ E_\theta (1 - \phi_n) \le \exp ( {-c} \, n \min ( r^2, 1 ) ) \quad \text{if }
 Far from $\theta_0$ we use one fixed test on many blocks of data, and near $\theta_0$ the mean of the score (@fig:brvm-shells).
 
 ::: figure fig:brvm-shells {fig=p7-brvm-shells width=0.98 panels=2}
-The mean $\theta$ of a normal law with the variance $1$, $\theta_0 = 0$ and $n = 100$. (a) A parameter set in the plane. The ball with the radius $M_n/\sqrt n$ is shaded. In the ring the test uses the score, and outside the radius $\delta$ it uses blocks. (b) The logarithm of the error of the second kind for one coordinate: the exact value for the test that rejects for $\lvert \bar X \rvert \ge 0.25$ (solid) and the bound $-c \, n \min(\theta^2, 1)$ with $c = \frac18$ (dashed).
+The mean $\theta$ of a normal law with the variance $1$, $\theta_0 = 0$ and $n = 100$. (a) A parameter set in the plane. The ball with the radius $M_n/\sqrt n$ is shaded. In the ring the test uses the score, and outside the radius $\delta$ it uses blocks. (b) The logarithm of the error of the second kind in one dimension: exact for the test that rejects for $\lvert \bar X \rvert \ge 0.25$ (solid) and the bound $-c \, n \min(\theta^2, 1)$ with $c = \frac18$ (dashed). The bound holds from $0.29$ on.
 :::
 
 ::: proof

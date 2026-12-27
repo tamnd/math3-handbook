@@ -195,7 +195,7 @@ func Walk(logDensity func([2]float64) float64, start [2]float64, l [3]float64, c
 	for range burn + steps {
 		u, v := rng.NormFloat64(), rng.NormFloat64()
 		y := [2]float64{x[0] + c*l[0]*u, x[1] + c*(l[1]*u+l[2]*v)}
-		// region: metropolis
+		// region metropolis
 		next := logDensity(y)
 		if math.Log(rng.Float64()) < next-now {
 			x, now = y, next
