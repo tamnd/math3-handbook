@@ -6,7 +6,7 @@ from _s13 import axis, boxplot, dotplot, five
 from box_data import BOOKS
 
 
-@figure("s13-box-build", size=(FULL, 1.95), alt="A dot plot of 11 values from 2 to 21 books. Below it, on the same scale, a box plot: a whisker from 2 to 5, a box from 5 to 12 with a thick line at the median 8, and a whisker from 12 to 21. Words name the five parts: least value, lower quartile, median, upper quartile and greatest value.")
+@figure("s13-box-build", size=(FULL, 1.95), alt="A dot plot of 11 values from 2 to 21 books. Above it, on the same scale, a box plot: a whisker from 2 to 5, a box from 5 to 12 with a thick line at the median 8, and a whisker from 12 to 21. Labels name the five parts: least value, Q1, median, Q3 and greatest value. Dashed lines join them to the scale.")
 def build(c):
     fiv = five(BOOKS)
     assert fiv == (2, 5, 8, 12, 21)

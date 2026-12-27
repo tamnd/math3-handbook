@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.3pt" height="124.96pt" viewBox="0 0 350.3 124.96">
 <!-- figure s9-dnl-steps from figs/S9/s9-dnl-steps.py, function steps; fig:dnl-steps -->
-<metadata id="m3-figure">{"name": "s9-dnl-steps", "source": "figs/S9/s9-dnl-steps.py", "function": "steps", "labels": ["fig:dnl-steps"], "sha256": "7ff87962a79bd88586322ca32c76a5b3db3fc1228053a4328835e10cac46366b", "alt": "A double number line from 0 to 9 kg and 0 to 24, with three equal hops of 3 kg on top and three equal hops of 8 below, and half a hop at the start."}</metadata>
+<metadata id="m3-figure">{"name": "s9-dnl-steps", "source": "figs/S9/s9-dnl-steps.py", "function": "steps", "labels": ["fig:dnl-steps"], "sha256": "65a7480925032e629dd897a947817240cc56435de71368246a3534d3b51b87be", "alt": "A double number line from 0 to 9 kg and 0 to 24, with three equal hops of 3 kg on top and three equal hops of 8 below, and a tick at 1.5 kg and 4, half a hop from the start."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

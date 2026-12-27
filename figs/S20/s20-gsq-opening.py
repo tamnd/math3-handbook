@@ -28,5 +28,5 @@ def opening(c):
         c.function(lambda t, x0=x0, x1=x1, h=h: h * 4 * (t - x0) * (x1 - t) / (x1 - x0) ** 2, x0, x1,
                    color="accent", width=1.0)
         c.segment((m, 0), (m, h), color="muted", dash="dotted", width=0.5)
-        c.label((m, h), f"{h:.3g}".rstrip("0") + " \\text{ m}", pos="above", size="footnotesize")
+        c.label((m, h), (f"{h:g}" if h > 1 else f"{h:.2f}") + " \\text{ m}", pos="above", size="footnotesize")
     c.text((x + 0.3, -0.12), "ground", pos="below left", size="footnotesize", color="muted")

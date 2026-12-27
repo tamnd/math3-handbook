@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="198.33pt" viewBox="0 0 377.47 198.33">
 <!-- figure s17-pdiv-graphs from figs/S17/s17-pdiv-graphs.py, function graphs; fig:pdiv-graphs -->
-<metadata id="m3-figure">{"name": "s17-pdiv-graphs", "source": "figs/S17/s17-pdiv-graphs.py", "function": "graphs", "labels": ["fig:pdiv-graphs"], "sha256": "5728c45d307ec5b42d77edb810fcd31b6ef2a50bd00502f56f40ac5fc162049c", "alt": "Two panels. On the left, two cubic graphs of the same shape, one exactly 4 units below the other; short vertical marks of length 4 join them. On the right, two cubic graphs whose vertical gap changes along the x-axis: it is 7 minus 2x, large on the left and negative on the right."}</metadata>
+<metadata id="m3-figure">{"name": "s17-pdiv-graphs", "source": "figs/S17/s17-pdiv-graphs.py", "function": "graphs", "labels": ["fig:pdiv-graphs"], "sha256": "c768d089e2d757deb864d7f606f4e9d202a7615fa55d425693f93d0de2c4cb4d", "alt": "Two panels. On the left, two cubic graphs of the same shape, one exactly 4 units below the other; short vertical marks of length 4 join them. On the right, two cubic graphs whose vertical gap changes along the x-axis: it is 7 minus 2x, and four marks show the lengths 8, 6, 4 and 3 from left to right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

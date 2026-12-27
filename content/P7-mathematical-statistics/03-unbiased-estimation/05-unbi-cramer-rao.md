@@ -59,7 +59,7 @@ For $N(\mu, \sigma^2)$ the score in $\mu$ is an odd function of $x - \mu$, and t
 
 ::: example ex:unbi-gamma (Shape and scale of a gamma law)
 The gamma law with the shape $a > 0$ and the scale $b > 0$ has the density $\frac{x^{a - 1} e^{-x/b}}{\Gamma(a) \, b^a}$ for $x > 0$. The model is an exponential family in the parameters $a$ and $-\frac1b$, so it satisfies the information conditions (@ex:unbi-expfam-information and @prop:unbi-information-rules). The scores are $s_a = \ln \frac xb - (\ln \Gamma)'(a)$ and $s_b = \frac{x}{b^2} - \frac ab$. With $v = (\ln \Gamma)''$, the trigamma function,
-$$ I(a, b) = \begin{pmatrix} v(a) & \frac1b \\ \frac1b & \frac{a}{b^2} \end{pmatrix} , \qquad I_{11 \cdot 2} = v(a) - \frac{1}{b} \cdot \frac{b^2}{a} \cdot \frac1b = v(a) - \frac1a . $$ {#eq:unbi-gamma}
+$$ I(a, b) = \begin{pmatrix} v(a) & \frac1b \\ \frac1b & \frac{a}{b^2} \end{pmatrix} , \quad I_{11 \cdot 2} = v(a) - \frac{1}{b} \cdot \frac{b^2}{a} \cdot \frac1b = v(a) - \frac1a . $$ {#eq:unbi-gamma}
 Here $\operatorname{Var} s_a$ is the second derivative of $A$ in $a$, and $\operatorname{Var} s_b = \frac{ab^2}{b^4}$. By @lem:unbi-interchange the derivative $b$ of $E \, X = ab$ in $a$ is $E(X s_a)$, so $E \, s_a s_b = \frac{b}{b^2}$.
 
 | $a$ | $v(a)$ | $v(a) - \frac1a$ | factor for the variance |

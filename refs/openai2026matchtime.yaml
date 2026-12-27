@@ -1,0 +1,11 @@
+key: openai2026matchtime
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "Almost-Linear-Time Maximum-Cardinality Matching in General Graphs"
+series: "Preprint of September 24, 2026"
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Almost-Linear-Time-Maximum-Cardinality-Matching-in-Sparse-General-Graphs-September-24-2026/main.pdf
+open: true
+note: Claims a randomized algorithm for a largest matching of a simple graph in time (n+m)^(1+o(1)). Not refereed.

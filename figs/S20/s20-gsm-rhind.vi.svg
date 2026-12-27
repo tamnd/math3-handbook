@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.27pt" height="174.87pt" viewBox="0 0 350.27 174.87">
 <!-- figure s20-gsm-rhind from figs/S20/s20-gsm-rhind.py, function rhind; fig:gsm-rhind -->
-<metadata id="m3-figure">{"name": "s20-gsm-rhind", "source": "figs/S20/s20-gsm-rhind.py", "function": "rhind", "labels": ["fig:gsm-rhind"], "sha256": "371d957f37698895fca16d40f86d3f5c9ce5b86cd9acea73ce2925ebeedd0c1e", "alt": "Five rows of seven small squares, labelled from the top: houses, cats, mice, spelt, hekat. In each row one square is dark, and lines join it to the seven squares of the row below. On the right the totals 7, 49, 343, 2401 and 16807 are written, and below them the sum 19607."}</metadata>
+<metadata id="m3-figure">{"name": "s20-gsm-rhind", "source": "figs/S20/s20-gsm-rhind.py", "function": "rhind", "labels": ["fig:gsm-rhind"], "sha256": "55e43c32d92821cdbd8bd4ebe1d3c70917833ddb61f71ee162c6b92c0a19d573", "alt": "Five rows of seven small squares, labelled from the top: houses, cats, mice, spelt, hekat. In each of the first four rows one square is dark, and lines join it to the seven squares of the row below. On the right the totals 7, 49, 343, 2401 and 16807 are written, and below them the sum 19607."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

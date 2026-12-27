@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.58pt" height="103.51pt" viewBox="0 0 382.58 103.51">
 <!-- figure s9-scl-fit from figs/S9/s9-scl-fit.py, function fit; fig:scl-fit -->
-<metadata id="m3-figure">{"name": "s9-scl-fit", "source": "figs/S9/s9-scl-fit.py", "function": "fit", "labels": ["fig:scl-fit"], "sha256": "6e6674b37f62c9b30d1dca68d3fbe1ef42c9bb05dd94af337261051f02a4719d", "alt": "Three copies of a space 20 cm by 15 cm. Left: a garden of 24 cm by 16 cm at 1 to 50 sticks out of the space. Middle: a garden of 12 cm by 8 cm at 1 to 100 fits. Right: a garden of 6 cm by 4 cm at 1 to 200 fits but is small."}</metadata>
+<metadata id="m3-figure">{"name": "s9-scl-fit", "source": "figs/S9/s9-scl-fit.py", "function": "fit", "labels": ["fig:scl-fit"], "sha256": "3496fa36fd7819deb375c68dedbce1705d90f5e93c74f082cf0c31fbcba9cb4f", "alt": "Three copies of a space 20 cm by 15 cm. Left: a garden of 24 cm by 16 cm at 1 to 50 sticks out of the space. Middle: a garden of 12 cm by 8 cm at 1 to 100 fits. Right: a garden of 6 cm by 4 cm at 1 to 200 fits but is small."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -129,8 +129,8 @@
 </g>
 </g>
 </defs>
-<path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 31.61 -65.73 L 99.67 -65.73 L 99.67 -14.69 L 31.61 -14.69 Z M 31.61 -65.73 " transform="matrix(0.995, 0, 0, -0.995, -0.682, 1.407)"/>
 <path fill="#eddfef" stroke-width="0.797" stroke="#892c96" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 31.61 -65.73 L 113.27 -65.73 L 113.27 -11.28 L 31.61 -11.28 Z M 31.61 -65.73 " transform="matrix(0.995, 0, 0, -0.995, -0.682, 1.407)"/>
+<path fill="none" stroke-width="0.897" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 31.61 -65.73 L 99.67 -65.73 L 99.67 -14.69 L 31.61 -14.69 Z M 31.61 -65.73 " transform="matrix(0.995, 0, 0, -0.995, -0.682, 1.407)"/>
 <g fill="#892c96">
 <use xlink:href="#glyph-0-0" x="60.73" y="77.49"/>
 <use xlink:href="#glyph-0-1" x="64.88" y="77.49"/>

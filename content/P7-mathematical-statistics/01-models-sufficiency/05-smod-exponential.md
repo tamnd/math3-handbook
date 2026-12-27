@@ -6,7 +6,7 @@ Here the parameter of an [[exponential-family|exponential family]] is a vector i
 
 ::: definition def:smod-exponential (Exponential family in natural form)
 Let $\mu$ be a σ-finite measure on $\mathcal{X}$, let $T \colon \mathcal{X} \to \mathbb{R}^k$ and $h \colon \mathcal{X} \to [0, \infty)$ be measurable, and let $\int h \, d\mu > 0$. The **natural parameter space** is
-$$ \Xi = \Big\{ \eta \in \mathbb{R}^k : \int e^{\langle \eta, T \rangle} h \, d\mu < \infty \Big\} , \qquad A(\eta) = \ln \int e^{\langle \eta, T \rangle} h \, d\mu . $$ {#eq:smod-natural}
+$$ \begin{aligned} \Xi &= \Big\{ \eta \in \mathbb{R}^k : \int e^{\langle \eta, T \rangle} h \, d\mu < \infty \Big\} , \\ A(\eta) &= \ln \int e^{\langle \eta, T \rangle} h \, d\mu . \end{aligned} $$ {#eq:smod-natural}
 For $\eta \in \Xi$ let $P_\eta$ be the law with the density $p_\eta(x) = \exp(\langle \eta, T(x) \rangle - A(\eta)) \, h(x)$. An exponential family is a model $\{P_\eta : \eta \in \Xi_0\}$ with $\emptyset \ne \Xi_0 \subseteq \Xi$.
 
 1. It is an **exponential family of full rank** if $\Xi_0$ has an interior point and no $\langle a, T \rangle$ with $a \ne 0$ is almost surely constant.
@@ -35,7 +35,7 @@ The set $\Xi$ and the function $A$ on it are convex. Let $\eta \ne \eta'$ be in 
 
 ::: proof
 Let $u = e^{\langle \eta, T \rangle} h$ and $v = e^{\langle \eta', T \rangle} h$. Hölder's inequality (@thm:lsp-holder) with the exponents $\frac1s$ and $\frac{1}{1 - s}$ gives
-$$ \int e^{\langle s\eta + (1 - s)\eta', T \rangle} h \, d\mu = \int u^s v^{1 - s} \, d\mu \le \Big( \int u \, d\mu \Big)^s \Big( \int v \, d\mu \Big)^{1 - s} < \infty . $$ {#eq:smod-holder}
+$$ \begin{aligned} \int e^{\langle s\eta + (1 - s)\eta', T \rangle} h \, d\mu &= \int u^s v^{1 - s} \, d\mu \\ &\le \Big( \int u \, d\mu \Big)^s \Big( \int v \, d\mu \Big)^{1 - s} < \infty . \end{aligned} $$ {#eq:smod-holder}
 Take logarithms. Equality holds if and only if $u = c v$ almost everywhere for a constant $c > 0$. Where $h > 0$ this says that $\langle \eta - \eta', T \rangle = \ln c$, and it also says that the normalized densities $p_\eta$ and $p_{\eta'}$ agree.
 :::
 
@@ -71,12 +71,12 @@ and the mean map is one-to-one. Its derivative is $\operatorname{Cov}_\eta T$. F
 
 ::: example ex:smod-gamma (The gamma family)
 From the table $A(\eta) = \ln \Gamma(\eta_1) - \eta_1 \ln(-\eta_2)$. So
-$$ E X = \partial_2 A = -\frac{\eta_1}{\eta_2} = \frac{a}{b} , \quad \operatorname{Var} X = \partial_2^2 A = \frac{\eta_1}{\eta_2^2} = \frac{a}{b^2} , \quad \operatorname{Cov}(\ln X, X) = \partial_1 \partial_2 A = -\frac{1}{\eta_2} = \frac1b . $$
+$$ \begin{aligned} E X &= \partial_2 A = -\frac{\eta_1}{\eta_2} = \frac{a}{b} , \\ \operatorname{Var} X &= \partial_2^2 A = \frac{\eta_1}{\eta_2^2} = \frac{a}{b^2} , \\ \operatorname{Cov}(\ln X, X) &= \partial_1 \partial_2 A = -\frac{1}{\eta_2} = \frac1b . \end{aligned} $$
 :::
 
 ::: example ex:smod-truncated (Poisson without the value 0)
 A detector that records only seconds with at least one particle gives counts with $P(x) = \frac{1}{e^\lambda - 1} \frac{\lambda^x}{x!}$ for $x \ge 1$. With $\eta = \ln \lambda$ this is an exponential family with $T(x) = x$, $\Xi = \mathbb{R}$ and
-$$ A(\eta) = \ln\big( e^{e^\eta} - 1 \big) , \qquad A'(\eta) = \frac{\lambda}{1 - e^{-\lambda}} , \qquad A''(\eta) = A'(\eta) \, \big( 1 + \lambda - A'(\eta) \big) . $$ {#eq:smod-truncated}
+$$ \begin{aligned} A(\eta) &= \ln\big( e^{e^\eta} - 1 \big) , \\ A'(\eta) &= \frac{\lambda}{1 - e^{-\lambda}} , \\ A''(\eta) &= A'(\eta) \, \big( 1 + \lambda - A'(\eta) \big) . \end{aligned} $$ {#eq:smod-truncated}
 @fig:smod-mean-map shows $A$ and the mean map. The image of the mean map is $(1, \infty)$.
 :::
 

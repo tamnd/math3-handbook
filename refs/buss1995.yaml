@@ -1,0 +1,12 @@
+key: buss1995
+type: incollection
+authors: [Samuel R. Buss]
+title: "On Herbrand's theorem"
+booktitle: Logic and Computational Complexity
+series: Lecture Notes in Computer Science
+publisher: Springer
+year: 1995
+pages: 195-209
+doi: 10.1007/3-540-60178-3_85
+open: false
+note: Surveys several forms of the theorem of Herbrand, proves by cut elimination the form for all formulas, and discusses the thesis of 1930.

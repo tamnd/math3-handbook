@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.5pt" height="196.89pt" viewBox="0 0 301.5 196.89">
 <!-- figure s24-nfo-add-heights from figs/S24/s24-nfo-add-heights.py, function add_heights; fig:nfo-add-heights -->
-<metadata id="m3-figure">{"name": "s24-nfo-add-heights", "source": "figs/S24/s24-nfo-add-heights.py", "function": "add_heights", "labels": ["fig:nfo-add-heights"], "sha256": "638fa63319595eb9cb92087be4273f2f391a03cf27814cd4c0c8e4310b7c2d88", "alt": "Axes with x from 0 to 4.5 and y from 0 to 5. The dashed line y = x and the dashed curve y = 1/x cross at (1, 1). The solid curve y = x + 1/x comes down from high up near the y-axis, reaches its lowest point (1, 2), and then rises close above the line y = x. At x = 1/2, 1 and 3, a dark bar from the axis up to the line y = x carries a light bar of height 1/x, and the top of the light bar touches the solid curve."}</metadata>
+<metadata id="m3-figure">{"name": "s24-nfo-add-heights", "source": "figs/S24/s24-nfo-add-heights.py", "function": "add_heights", "labels": ["fig:nfo-add-heights"], "sha256": "52b56ea130569ca74b9047acdfa81af5087679e993118a38167d18b78fab43ec", "alt": "Axes with x from 0 to 4.5 and y from 0 to 5. The dashed line y = x and the dashed curve y = 1/x cross at (1, 1). The solid curve y = x + 1/x comes down from high up near the y-axis, reaches its lowest point (1, 2), and then rises close above the line y = x. At x = 1/2, 1 and 3, a dark bar from the axis up to the line y = x carries a light bar of height 1/x, and the top of the light bar touches the solid curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -57,16 +57,16 @@
 </g>
 </g>
 </defs>
+<path fill="#818793" d="M 34.45 177.65 L 44.53 177.65 L 44.53 162.85 L 34.45 162.85 Z M 34.45 177.65 "/>
+<path fill="#e5d1e8" d="M 34.45 162.85 L 44.53 162.85 L 44.53 103.61 L 34.45 103.61 Z M 34.45 162.85 "/>
+<path fill="#818793" d="M 62.47 177.65 L 72.57 177.65 L 72.57 148.05 L 62.47 148.05 Z M 62.47 177.65 "/>
+<path fill="#e5d1e8" d="M 62.47 148.05 L 72.57 148.05 L 72.57 118.41 L 62.47 118.41 Z M 62.47 148.05 "/>
+<path fill="#818793" d="M 174.62 177.65 L 184.7 177.65 L 184.7 88.81 L 174.62 88.81 Z M 174.62 177.65 "/>
+<path fill="#e5d1e8" d="M 174.62 88.81 L 184.7 88.81 L 184.7 78.94 L 174.62 78.94 Z M 174.62 88.81 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 14.03 -179.01 L 289.45 -179.01 " transform="matrix(0.998, 0, 0, -0.998, -2.561, -1.066)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.93 L 1.68 0 L 0.82 -0.94 Z M 3.4 0 " transform="matrix(0.998, 0, 0, -0.998, 284.856, 177.647)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 14.03 -179.01 L 14.03 -16.98 " transform="matrix(0.998, 0, 0, -0.998, -2.561, -1.066)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.93 Z M 3.4 0 " transform="matrix(0, -0.998, -0.998, 0, 11.447, 17.438)"/>
-<path fill="#bcc0c6" d="M 34.45 177.65 L 44.53 177.65 L 44.53 162.85 L 34.45 162.85 Z M 34.45 177.65 "/>
-<path fill="#ac6bb5" d="M 34.45 162.85 L 44.53 162.85 L 44.53 103.61 L 34.45 103.61 Z M 34.45 162.85 "/>
-<path fill="#bcc0c6" d="M 62.47 177.65 L 72.57 177.65 L 72.57 148.05 L 62.47 148.05 Z M 62.47 177.65 "/>
-<path fill="#ac6bb5" d="M 62.47 148.05 L 72.57 148.05 L 72.57 118.41 L 62.47 118.41 Z M 62.47 148.05 "/>
-<path fill="#bcc0c6" d="M 174.62 177.65 L 184.7 177.65 L 184.7 88.81 L 174.62 88.81 Z M 174.62 177.65 "/>
-<path fill="#ac6bb5" d="M 174.62 88.81 L 184.7 88.81 L 184.7 78.94 L 174.62 78.94 Z M 174.62 88.81 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 42.12 -180.51 L 42.12 -177.51 " transform="matrix(0.998, 0, 0, -0.998, -2.561, -1.066)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 70.22 -180.51 L 70.22 -177.51 " transform="matrix(0.998, 0, 0, -0.998, -2.561, -1.066)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 126.37 -180.51 L 126.37 -177.51 " transform="matrix(0.998, 0, 0, -0.998, -2.561, -1.066)"/>

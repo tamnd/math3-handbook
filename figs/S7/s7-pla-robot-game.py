@@ -10,7 +10,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from s7_pla import LIGHT, SHADE, grid, kid, rect, robot, star  # noqa: E402
+from s7_pla import LIGHT, SHADE, grid, kid, rect, robot  # noqa: E402
 
 from mhb.figlib import WIDE, figure  # noqa: E402
 
@@ -48,7 +48,9 @@ def pla_robot_game(c):
         rect(c, s[0], s[1], s[0] + 1, s[1] + 1, fill=SHADE, width=0.1, color=SHADE)
     grid(c, 0, 0, W, H, color="ink", width=0.5)
     c.path([mid(s) for s in PATH], color="accent", width=1.6, arrow="->")
-    star(c, mid(FLAG), r=0.3, fill=LIGHT)
+    x, y = mid(FLAG)
+    c.segment((x, y), (x, y + 0.44), width=1.0)
+    c.polygon([(x, y + 0.44), (x + 0.38, y + 0.3), (x, y + 0.16)], fill=LIGHT, color="ink", width=0.6)
     robot(c, mid(START), 90)
     for k, ch in enumerate(CARDS):
         x = 0.1 + 0.73 * k

@@ -20,8 +20,8 @@ def blocks(c, x0, nx, ny, step=1.0):
 def fig(c):
     blocks(c, 0, 1, 1)
     c.text((0.5, 0), "$M$: 1", pos="below", size="scriptsize")
-    blocks(c, 8, 4, 8)
-    c.text((10, 0), "$M+1$: 32", pos="below", size="scriptsize")
-    blocks(c, 20, 32, 32)
-    c.text((36, 0), "$M+2$: $32 \\cdot 32 = 1024$", pos="below", size="scriptsize")
-    c.view(-3, 54, -4, 33)
+    blocks(c, 12, 4, 8)
+    c.text((14, 0), "$M+1$: 32", pos="below", size="scriptsize")
+    blocks(c, 25, 32, 32)
+    c.text((41, 0), "$M+2$: $32 \\cdot 32 = 1024$", pos="below", size="scriptsize")
+    c.view(-3, 59, -4, 33)

@@ -29,9 +29,9 @@ disc = -b2 * b2 * b8 - 8 * b4 ** 3 - 27 * b6 * b6 + 9 * b2 * b4 * b6
 assert disc == 16 * (A * B * C) ** 2 == 230400
 assert cubic(-3) == 36 and cubic(Fraction(5, 3)) == Fraction(-400, 27)
 
-ALT = ("The graph of a cubic over x from -6.5 to 4.3. It rises from below, crosses the x-axis at -5, peaks at "
-       "36 near x = -3, falls through 0 to a dip near x = 1.7, and rises through 3. Below the axis, braces "
-       "mark the gap B from -5 to 0, the gap A from 0 to 3, and a longer brace the gap A + B = C from -5 to 3.")
+ALT = ("The graph of a cubic over x from about -5.8 to 4.1. It rises from below, crosses the x-axis at -5, peaks at "
+       "36 near x = -3, falls through 0 to a dip near x = 1.7, and rises through 3. Below the axis, braces mark the "
+       "gap B from -5 to 0, the gap A from 0 to 3, and a longer brace the gap A + B = C from -5 to 3.")
 
 
 @figure("t4-bsdm-frey", size=(FULL, 2.6), aspect="auto", alt=ALT)

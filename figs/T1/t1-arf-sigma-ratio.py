@@ -14,9 +14,9 @@ AB = [n for n in range(1, N + 1) if SIG[n] > 2 * n]
 assert PERF == [6, 28] and len(AB) == 46 and AB[0] == 12 and all(n % 2 == 0 for n in AB)
 assert 945 > N  # the least odd abundant number is beyond the plot
 
-ALT = ("Dots for n from 1 to 200 at height sigma(n) divided by n, between 1 and about 3.2. A horizontal line at "
-       "height 2 is labelled perfect. The dots at 6 and 28 lie on the line and are marked. Dots above the line are "
-       "orange (abundant numbers, all even here), dots below are blue. The primes form a low band just above 1.")
+ALT = ("Dots for n from 1 to 200 at height sigma(n) divided by n, between 1 and about 3. A horizontal line at height "
+       "2 is labelled perfect. The dots at 6 and 28 lie on the line and are marked. Dots above the line are orange "
+       "(abundant numbers, all even here), dots below are blue. The primes form a low band just above 1.")
 
 
 @figure("t1-arf-sigma-ratio", size=(FULL, 2.1), alt=ALT, aspect="auto")
