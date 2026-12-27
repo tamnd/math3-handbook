@@ -118,7 +118,7 @@ $\mathrm{NP} \subseteq \mathrm{PCP}(\mathrm{poly}(n), O(1))$. Here $112$ questio
 ::: proof
 Let $A \in \mathrm{NP}$. By @prop:pcpg-quadratic there is a reduction from $A$ to systems of quadratic equations. For an input of length $n$ let the system have $s$ variables and $m$ equations. The proof is a pair of tables for this system. The place $(y, \text{table } f)$ or $(B, \text{table } g)$ is a number with at most $s^2 + 1$ binary digits, so the verifier can write it down in polynomial time.
 
-The verifier makes $14$ runs. By @lem:pcpg-long-proof each run rejects a false claim with probability at least $\frac{1}{20}$, and $\bigl( \frac{19}{20} \bigr)^{14} < 0.49 < \frac12$. It reads $14 \cdot 8 = 112$ bits. One run needs $2s + 2s^2 + m$ coins. This number is at most $n^c + c$ for some constant $c$, and the verifier ignores the coins that it does not need.
+The verifier makes $14$ runs. By @lem:pcpg-long-proof each run rejects a false claim with probability at least $\frac{1}{20}$, and $\bigl( \frac{19}{20} \bigr)^{14} < 0.49 < \frac12$. It reads $14 \cdot 8 = 112$ bits. One run needs $2s + 2s^2 + m$ coins, and all runs together need $14$ times as many. This number is at most $n^c + c$ for some constant $c$, and the verifier ignores the coins that it does not need.
 :::
 
 This theorem says less than the PCP theorem, since $\mathrm{poly}(n)$ coins allow a proof of exponential length. But the number of questions does not depend on the system. For a system of constant size the length is a constant too.
