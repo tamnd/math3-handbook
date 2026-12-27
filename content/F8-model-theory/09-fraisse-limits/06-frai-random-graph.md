@@ -12,7 +12,7 @@ $$ \forall u_1 \cdots \forall u_k \, \forall v_1 \cdots \forall v_l \, \Big( \bi
 where "distinct" stands for the formulas $w \neq w'$ for any two different variables $w, w'$ among the $u_i$ and $v_j$. A graph has the *extension property* if it satisfies the extension axioms for all $k$ and $l$. In other words, for any disjoint finite sets $U$ and $V$ of vertices there is a vertex $z \notin U \cup V$ joined to each vertex of $U$ and to no vertex of $V$.
 :::
 
-@fig:frai-extension shows one case. The vertex $z$ is required to lie outside $U \cup V$. For a vertex in $V$ this follows from the rest, since a vertex is not joined to itself, but a vertex of $U$ could otherwise serve as its own witness. The proof of @prop:frai-pieces needs a witness outside the sets.
+@fig:frai-extension shows one case. The vertex $z$ is required to lie outside $U \cup V$. For a vertex of $U$ this follows from the rest, since a vertex is not joined to itself, but a vertex of $V$ could otherwise serve as its own witness. The proof of @prop:frai-pieces needs a witness outside the sets.
 
 ::: figure fig:frai-extension {fig=f8-frai-extension width=0.7}
 A set $U$ of three vertices, a set $V$ of two vertices, and a vertex $z$ that the extension axiom for $k = 3$ and $l = 2$ gives. It is joined to each vertex of $U$ and to no vertex of $V$. The picture leaves out the edges inside $U \cup V$, which play no part.
@@ -61,7 +61,7 @@ First let there be two parts $P_1$ and $P_2$. If one part is empty, the other is
 For $r > 2$ parts, cut into $P_1$ and the union of the others. If $P_1$ is not a copy of $\mathfrak{R}$, then the union of the others is one, and it is cut into $r - 1$ parts. Induction on $r$ finishes the proof.
 :::
 
-The proof uses only the extension property, and not the way the parts are chosen. The complement of a coin graph is again a coin graph, and the same holds for $\mathfrak{R}$. Exchange edges and non-edges; then the extension property for $U$ and $V$ becomes the one for $V$ and $U$.
+The proof uses only the extension property, and not the way the parts are chosen. The complement of $\mathfrak{R}$ is isomorphic to $\mathfrak{R}$: exchange edges and non-edges, and the extension property for $U$ and $V$ becomes the one for $V$ and $U$.
 
 ::: check chk:frai-random-graph
 

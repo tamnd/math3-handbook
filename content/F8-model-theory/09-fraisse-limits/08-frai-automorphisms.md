@@ -18,7 +18,7 @@ An automorphism keeps all formulas, so tuples in one orbit have the same type. C
 A quantifier-free type is fixed by the atomic formulas in $x_1, \dots, x_n$ that it contains. In a finite language of relations there are finitely many atomic formulas in these variables, so there are finitely many types and finitely many orbits.
 :::
 
-For a Fraïssé limit $\mathfrak{M}$ in a finite language of relations, the theorem of Ryll-Nardzewski of Chapter 8 now gives a second proof that the theory of $\mathfrak{M}$ is $\aleph_0$-categorical. For $\mathfrak{R}$ the orbits on pairs of different vertices are two: the edges and the non-edges, each with both orders.
+For an infinite Fraïssé limit $\mathfrak{M}$ in a finite language of relations, the theorem of Ryll-Nardzewski (@thm:omty-ryll-nardzewski) now gives a second proof that the theory of $\mathfrak{M}$ is $\aleph_0$-categorical. For $\mathfrak{R}$ the orbits on pairs of different vertices are two: the edges and the non-edges, each with both orders.
 
 For some limits we can write the automorphisms down.
 

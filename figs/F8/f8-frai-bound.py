@@ -49,7 +49,7 @@ def bound(c):
            xticklabels=["0", "100", "200", "300", "400", "500"], yticks=list(range(YMIN, YMAX + 1, 2)),
            yticklabels=[rf"10^{{{k}}}" for k in range(YMIN, YMAX + 1, 2)], origin=(0, YMIN), zero="")
     c.path([(0, 0), (NMAX * sx, 0)], color="muted", width=0.6, dash="dotted")
-    ends = {1: (0.19, -3.0), 2: (0.45, -1.0), 3: (0.88, 1.0), 4: (1.0, 5.65)}
+    ends = {1: (0.19, -3.0), 2: (0.45, -1.0), 3: (0.98, 1.0), 4: (1.0, 5.65)}
     for m, pts in LOGS.items():
         kept = [(n * sx, y) for n, y in pts if y >= YMIN]
         c.curve(kept, color=f"series{m}", width=1.1)

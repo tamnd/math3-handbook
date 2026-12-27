@@ -14,9 +14,9 @@ Lachlan and Woodrow found all countable homogeneous graphs in 1980 [@lachlanwood
 
 ## Where it goes
 
-Chapter 12 shows that the random graph is not stable. The planned volume F19 treats simple theories, a class that contains the theory of the random graph. The volume D4 of the shelf D treats limits of dense graphs, a different notion of limit.
+Chapter 12 shows that the random graph is not stable. The planned volume F19 treats simple theories, a class that contains the theory of the random graph. Chapter 11 of the volume D7 treats limits of dense graphs, a different notion of limit.
 
-Recent work on the question of Section 9.7 is not yet refereed, and no argument of this chapter uses it. On 28 November 2026, Carter posted a preprint with a construction, for each $k$, of a finite triangle-free graph that satisfies the extension axioms of the triangle-free graphs for $k$ vertices [@carter2026]. On 16 December 2026, Martinez Lockhart posted a preprint that claims that each Fraïssé limit of a class with free amalgamation in a finite language of relations is pseudofinite [@martinezlockhart2026].
+Recent work on the question of Section 9.7 is not yet refereed, and no argument of this chapter uses it. On 28 November 2026, Carter posted a preprint that claims to construct, for each $k$, a finite triangle-free graph that satisfies the extension axioms of the triangle-free graphs for $k$ vertices [@carter2026]. On 16 December 2026, Martinez Lockhart posted a preprint that claims that each Fraïssé limit of a class with free amalgamation in a finite language of relations is pseudofinite [@martinezlockhart2026].
 
 ## Other books
 

@@ -2,7 +2,7 @@
 title: The zero-one law
 ---
 
-Section 9.1 counted the coin graphs on $n$ vertices that fail property (*). Here we finish that count, and we combine it with the completeness of the theory of $\mathfrak{R}$. The result is a law about all finite graphs: each first-order property is true in almost all of them or false in almost all of them.
+Section 9.1 counted the graphs on $n$ vertices in which one pair $(U, V)$ has no witness. Here we count all pairs, and we combine the count with the completeness of the theory of $\mathfrak{R}$. The result is a law about all finite graphs: each first-order property is true in almost all of them or false in almost all of them.
 
 ## Counting graphs
 
@@ -35,7 +35,7 @@ Let $\sigma$ be a sentence in the language of graphs. Then $\mu_n(\sigma)$ tends
 :::
 
 ::: proof
-Let $\mathcal{K}$ be the class of finite graphs, and suppose first that $\mathfrak{R} \models \sigma$. The theory $T_{\mathcal{K}}$ is complete, and it is the theory of $\mathfrak{R}$ by @thm:frai-random-graph and @thm:frai-theory. So $T_{\mathcal{K}} \models \sigma$. By @cor:lsk-compactness-consequence, a finite set $T_0$ of axioms of $T_{\mathcal{K}}$ also gives $\sigma$. The axioms of the first kind hold in each graph. The extension axioms in $T_0$ are the ones for $k$ and $l$ with $k + l \leq M$, for some $M$. The axiom for $k = l = 0$ holds in each graph with a vertex. By @lem:frai-count, for $n \geq M$ the fraction of graphs that fail an axiom of $T_0$ is at most $f(n, 1) + \cdots + f(n, M)$, which tends to $0$. Each other graph satisfies $T_0$, and so it satisfies $\sigma$. So $\mu_n(\sigma) \to 1$.
+Let $\mathcal{K}$ be the class of finite graphs, and suppose first that $\mathfrak{R} \models \sigma$. The theory $T_{\mathcal{K}}$ is complete, and it is the theory of $\mathfrak{R}$ by @thm:frai-random-graph and @thm:frai-theory. So $T_{\mathcal{K}} \models \sigma$. By @cor:lsk-compactness-consequence, a finite set $T_0$ of axioms of $T_{\mathcal{K}}$ also gives $\sigma$. The axioms of the first kind hold in each graph. Each extension axiom in $T_0$ follows, for graphs, from the extension axioms of @def:frai-extension-property, since we can add the new vertices one at a time. So there is a number $M$ such that $T_0$ holds in each graph that satisfies those axioms for all $k$ and $l$ with $k + l \leq M$. The axiom for $k = l = 0$ holds in each graph with a vertex. By @lem:frai-count, for $n \geq M$ the fraction of graphs that fail one of these axioms is at most $f(n, 1) + \cdots + f(n, M)$, which tends to $0$. Each other graph satisfies $T_0$, and so it satisfies $\sigma$. So $\mu_n(\sigma) \to 1$.
 
 If $\mathfrak{R} \not\models \sigma$, then $\mathfrak{R} \models \neg \sigma$, so $\mu_n(\neg \sigma) \to 1$ and $\mu_n(\sigma) = 1 - \mu_n(\neg \sigma) \to 0$.
 :::
@@ -64,12 +64,12 @@ The graph $\mathfrak{R}$ is infinite. Let $\mathfrak{R} \models \sigma$. By @thm
 
 For the Henson graph $\mathfrak{H}_3$ the count does not help. Its age is the class of finite graphs without a triangle, and almost no finite graph is in it. Indeed, cut $\{1, \dots, n\}$ into $\lfloor n/3 \rfloor$ disjoint triples and maybe a rest. Each triple is a triangle in $1/8$ of the graphs. The pairs inside different triples are disjoint groups, so the fraction of graphs without a triangle is at most $(7/8)^{\lfloor n/3 \rfloor}$, which tends to $0$.
 
-The question for $\mathfrak{H}_3$ is the following. Let $\mathcal{K}$ be the class of finite graphs without a triangle. Then $\mathfrak{H}_3$ is pseudofinite if and only if for each $k$ there is a finite graph without a triangle that satisfies each extension axiom of $T_{\mathcal{K}}$ with at most $k$ free variables. One direction holds because these axioms, with the axioms of the first kind for $n \leq 3$, are finitely many sentences that are true in $\mathfrak{H}_3$. For the other direction, a sentence true in $\mathfrak{H}_3$ follows from finitely many axioms of $T_{\mathcal{K}}$, by @thm:frai-theory and compactness. The axioms of the first kind for $n \leq 3$ give all the others, since a subgraph of a graph without a triangle has no triangle. The notes at the end of the chapter tell what is known about these finite graphs.
+The question for $\mathfrak{H}_3$ is the following. Let $\mathcal{K}$ be the class of finite graphs without a triangle. Then $\mathfrak{H}_3$ is pseudofinite if and only if for each $k$ there is a finite graph without a triangle that satisfies each extension axiom of $T_{\mathcal{K}}$ for structures with at most $k$ elements. One direction holds because these axioms, with the axioms of the first kind for $n \leq 3$, are finitely many sentences that are true in $\mathfrak{H}_3$. For the other direction, a sentence true in $\mathfrak{H}_3$ follows from finitely many axioms of $T_{\mathcal{K}}$, by @thm:frai-theory and compactness. The axioms of the first kind for $n \leq 3$ give all the others, since a subgraph of a graph without a triangle has no triangle. The notes at the end of the chapter tell what is known about these finite graphs.
 
 ::: check chk:frai-zero-one
 
 1. What is $\mu_3(\sigma)$ for the sentence $\sigma$ that says that there is a triangle?
 2. Does $\mu_n(\sigma)$ tend to $0$ or to $1$ for the sentence $\sigma$ that says that there are five vertices without an edge between any two of them?
-3. Is the countable graph without edges pseudofinite?
+3. Is the countably infinite graph without edges pseudofinite?
 
 :::

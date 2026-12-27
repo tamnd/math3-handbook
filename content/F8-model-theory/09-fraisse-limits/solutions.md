@@ -61,7 +61,7 @@ title: Solutions
 ## Exercises
 
 ::: solution exr:frai-integers
-A substructure of $(\mathbb{Z}, <)$ is a set with the order of $\mathbb{Z}$, so it is a linear order. Each finite linear order with $n$ elements is isomorphic to $\{1, \dots, n\} \subseteq \mathbb{Z}$. So the age is the class of finite linear orders, together with the empty order.
+A substructure of $(\mathbb{Z}, <)$ is a set with the order of $\mathbb{Z}$, so it is a linear order. Each finite linear order with $n$ elements is isomorphic to $\{1, \dots, n\} \subseteq \mathbb{Z}$. So the age is the class of all finite linear orders.
 
 It is not the limit. The limit of this class is $(\mathbb{Q}, <)$ by @ex:frai-orders, and the extension property fails in $\mathbb{Z}$. Let $\mathfrak{A} = \{a < c\}$, let $\mathfrak{B} = \{a < b < c\}$, and let $f(a) = 0$ and $f(c) = 1$. An extension would send $b$ to an integer strictly between $0$ and $1$.
 :::

@@ -13,7 +13,7 @@ Input: disjoint finite sets $U$ and $V$ of natural numbers. Output: the smallest
 
 :::
 
-The search ends, since the proof of @prop:frai-digits gives the witness $2^m + \sum_{u \in U} 2^u$. So the search tests at most this many numbers.
+The search ends, since the proof of @prop:frai-digits gives the witness $2^m + \sum_{u \in U} 2^u$. So the smallest witness is at most this number, and the search tests no number above it.
 
 ```go file=examples/F8/randomgraph/frai_graph.go region=witness
 for z := 0; z < limit; z++ {
@@ -33,7 +33,7 @@ The table compares the smallest witness with the witness of the formula.
 | $\{1, 2\}$ | $\{0, 3\}$ | $6$ | $22$ |
 | $\{3, 5\}$ | $\{0, 1\}$ | $40$ | $104$ |
 
-For the last row, $40 = 2^3 + 2^5$, and no smaller number has both of these digits. So the smallest witness can be far from $U \cup V$, but it is never larger than the formula.
+For the last row, a witness $z > 5$ has the digit $1$ at the places of $2^3$ and $2^5$, so $z \geq 2^3 + 2^5 = 40$. Below $5$ only $0$ and $2$ are joined to $5$, but $0$ lies in $V$, and $2$ is not joined to $3$. So the smallest witness can be far from $U \cup V$, but it is never larger than the formula.
 
 ## Finite graphs with the extension axioms
 

@@ -14,7 +14,7 @@ Why should a graph from coins have (*)? We count instead of speaking of chance. 
 $$ 2^{\binom{n}{2}} \left( 1 - 2^{-k} \right)^{n - k} . $$
 The part of all graphs is $(1 - 2^{-k})^{n - k}$, and it goes to $0$ as $n$ grows. So in almost all large finite graphs this one pair $(U, V)$ has a witness. Section 9.7 counts all pairs at the same time.
 
-In the language of probability, a graph from coins has (*) with probability 1; this book does not use that language, and no proof of this chapter needs it.
+In the language of probability, a graph from coins has (*) with probability 1; this volume does not use that language, and no proof of this chapter needs it.
 
 A finite graph never has (*): take $U$ to be the set of all vertices and $V$ empty. There is no vertex outside $U$. So the property speaks about infinite graphs, and the count says that large finite graphs come close to it.
 

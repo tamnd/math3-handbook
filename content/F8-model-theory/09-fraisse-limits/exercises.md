@@ -62,8 +62,8 @@ Let $G = \operatorname{Aut}(\mathbb{Q}, <)$. Let $L$ be the set of $g \in G$ wit
 
 :::
 
-::: exercise exr:frai-metric {level=3}
-Let $\mathcal{L}$ have a binary relation symbol $D_q$ for each rational $q > 0$. A finite metric space with rational distances is an $\mathcal{L}$-structure in which $D_q(x, y)$ means $d(x, y) = q$. Show that these structures form a Fraïssé class. For the amalgamation of $\mathfrak{B}_1$ and $\mathfrak{B}_2$ over $\mathfrak{A}$, try $d(b_1, b_2) = \min_{a \in A} \big( d(b_1, a) + d(a, b_2) \big)$. If $A$ is empty, give all new pairs one distance that is at least the diameters of $\mathfrak{B}_1$ and $\mathfrak{B}_2$. The language is infinite, so Section 9.5 does not apply to this class.
+::: exercise exr:frai-metric {level=2}
+Let $\mathcal{L}$ have a binary relation symbol $D_q$ for each rational $q > 0$. A finite metric space with rational distances is an $\mathcal{L}$-structure in which $D_q(x, y)$ means $d(x, y) = q$. Show that these structures form a Fraïssé class. For the amalgamation of $\mathfrak{B}_1$ and $\mathfrak{B}_2$ over $\mathfrak{A}$, try $d(b_1, b_2) = \min_{a \in A} \big( d(b_1, a) + d(a, b_2) \big)$. If $A$ is empty, give all new pairs one positive distance that is at least the diameters of $\mathfrak{B}_1$ and $\mathfrak{B}_2$. The language is infinite, so Section 9.5 does not apply to this class.
 :::
 
 ::: exercise exr:frai-hrushovski {level=4}
