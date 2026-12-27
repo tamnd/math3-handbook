@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="242.59pt" height="121.4pt" viewBox="0 0 242.59 121.4">
-<!-- figure s11-und-bar-times from figs/S11/s11-und-bar-times.py; fig:und-bar-times -->
-<metadata id="m3-figure">{"name": "s11-und-bar-times", "source": "figs/S11/s11-und-bar-times.py", "function": "", "labels": ["fig:und-bar-times"], "sha256": "7b9c227b68a4c1a6c177a329f2c0e4121fb2dd5eb6a7d9367c649a8252f1ea8c"}</metadata>
+<!-- figure s11-und-bar-times from figs/S11/s11-und-bar-times.py, function tikz; fig:und-bar-times -->
+<metadata id="m3-figure">{"name": "s11-und-bar-times", "source": "figs/S11/s11-und-bar-times.py", "function": "tikz", "labels": ["fig:und-bar-times"], "sha256": "a073277b2102cb46d7f7affbf41e2d7b01fa86c67274c2e1ed441351b26c3f19", "alt": "Two bars of length 28. (a), 4x equals 28: the bar is made of 4 equal parts x. (b), x equals 28 divided by 4 equals 7: the bar is cut into 4 equal parts; the first is grey and marked 7, and the other three are dashed and empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

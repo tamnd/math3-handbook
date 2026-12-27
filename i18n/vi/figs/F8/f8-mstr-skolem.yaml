@@ -1,0 +1,3 @@
+# The alt text of figs/F8/f8-mstr-skolem.py in Vietnamese.
+alt:
+  f8-mstr-skolem: "Năm khung lồng vào nhau, từ trong ra ngoài ghi X_0, X_1, X_2, N và M. Khung của N được tô màu. Một mũi tên đi từ một điểm trong X_0 tới một điểm thuộc X_1 và ở ngoài X_0, mũi tên thứ hai đi tiếp tới một điểm thuộc X_2 và ở ngoài X_1, và mũi tên thứ ba dẫn tới ba dấu chấm thuộc N và ở ngoài X_2."

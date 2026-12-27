@@ -4,6 +4,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 N = 3
 S = 0.32
 
@@ -14,7 +16,12 @@ def sq(x, y, n, fill):
             f"\\draw[ink, line width={VECTOR}pt] ({x:.2f},{y:.2f}) rectangle ({x + n * S:.2f},{y + n * S:.2f});\n")
 
 
-def tikz() -> str:
+ALT = ("Left, (a): two squares of 3 rows of 3 small squares, with 2 n squared equals 2 times 3 squared equals 18. "
+       "Right, (b): one square of 6 rows of 6 small squares, with 2n, squared, equals 6 squared equals 36.")
+
+
+@figure("s11-let-powers", alt=ALT)
+def tikz(_canvas) -> str:
     a, b = 2 * N * N, (2 * N) ** 2
     assert (a, b) == (18, 36)
     left = sq(0, 0, N, "accent!18") + sq(N * S + 0.25, 0, N, "accent!18")

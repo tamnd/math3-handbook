@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208.79pt" height="160.34pt" viewBox="0 0 208.79 160.34">
-<!-- figure s11-bot-graph from figs/S11/s11-bot-graph.py; fig:bot-graph -->
-<metadata id="m3-figure">{"name": "s11-bot-graph", "source": "figs/S11/s11-bot-graph.py", "function": "", "labels": ["fig:bot-graph"], "sha256": "db1da998e16d13b30076fbf30f6f82ef9947fbe7be66c2d0606422f2f45dc778"}</metadata>
+<!-- figure s11-bot-graph from figs/S11/s11-bot-graph.py, function tikz; fig:bot-graph -->
+<metadata id="m3-figure">{"name": "s11-bot-graph", "source": "figs/S11/s11-bot-graph.py", "function": "tikz", "labels": ["fig:bot-graph"], "sha256": "8c540ba66c87cb2fd7dd8c1258221f6ad67c4904bf7b63026d265b4012ae964a", "alt": "Two rising lines on a grid for x from 0 to 6. The steeper line y equals 3x plus 4 starts at height 4, and the line y equals x plus 10 starts at height 10. They cross at a dot with the label (3, 13), and dashed lines go from the dot to both axes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

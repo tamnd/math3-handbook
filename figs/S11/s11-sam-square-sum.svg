@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.43pt" height="102.64pt" viewBox="0 0 183.43 102.64">
-<!-- figure s11-sam-square-sum from figs/S11/s11-sam-square-sum.py; fig:sam-square-sum -->
-<metadata id="m3-figure">{"name": "s11-sam-square-sum", "source": "figs/S11/s11-sam-square-sum.py", "function": "", "labels": ["fig:sam-square-sum"], "sha256": "d7d1faf50d535aa07889f4f64921a24044497e3fd441a9d389a2a95c2c2d6b36"}</metadata>
+<!-- figure s11-sam-square-sum from figs/S11/s11-sam-square-sum.py, function tikz; fig:sam-square-sum -->
+<metadata id="m3-figure">{"name": "s11-sam-square-sum", "source": "figs/S11/s11-sam-square-sum.py", "function": "tikz", "labels": ["fig:sam-square-sum"], "sha256": "b9775cc1c1e303330e2d7083fe47aedb2152d72f66716f829198bf9eed729bce", "alt": "Left, (a), a plus b, squared, equals 25: a square of 5 rows of 5 small squares, cut into a tinted square of side a, 3 squares, a tinted square of side b, 2 squares, and two grey rectangles. Right, (b), a squared plus b squared equals 13: only the two tinted squares, with 9 and 4 small squares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -20,9 +20,9 @@ v = 2 * (3 * 4 + 1)
 w = 4 * (8 + 2 + 1) + 2 * v
 assert ((1 - 5 * v) % PR, (1 - 7 * w) % PR) == (1, 4)
 
-ALT = ("Two boxes, E on the left and E' on the right. An arrow phi goes from E to E' along the top, and an arrow "
-       "phi hat comes back along the bottom. A loop on E is labelled [3] = phi hat phi, and a loop on E' is "
-       "labelled [3] = phi phi hat. Small labels give the kernel orders 3, 3, 9 and 9.")
+ALT = ("Two boxes, E on the left and E' on the right. An arrow phi goes from E to E' along the top, and an arrow phi "
+       "hat comes back along the bottom. A loop on E is labelled [3] = phi hat phi, and a loop on E' is labelled [3] "
+       "= phi phi hat. The labels of phi and phi hat give the kernel order 3.")
 
 
 @figure("t4-isog-dual", size=(4.2, 1.7), aspect="equal", alt=ALT)

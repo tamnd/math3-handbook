@@ -5,6 +5,8 @@ P is off the line, and no multiple of AB reaches it. Method: C and D are A + t (
 that P is off the line by a nonzero cross product.
 """
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -17,7 +19,12 @@ TS = {"B": 1.0, "C": 2.5, "D": -1.0}
 P = (2.2, 1.9)
 
 
-def tikz() -> str:
+ALT = ("A slanted line with the points D, A, B and C in this order. Arrows go along the line from A to B, from A "
+       "on to C, and from A back to D. A dashed arrow goes from A to a point P that does not lie on the line.")
+
+
+@figure("s23-collinear", alt=ALT)
+def tikz(_canvas) -> str:
     pt = {k: (A[0] + t * D_AB[0], A[1] + t * D_AB[1]) for k, t in TS.items()}
     assert abs((P[0] - A[0]) * D_AB[1] - (P[1] - A[1]) * D_AB[0]) > 0.5
     lo, hi = -1.6, 3.1

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.59pt" height="103.3pt" viewBox="0 0 354.59 103.3">
-<!-- figure s1-solids from figs/S1/s1-solids.py; fig:solids -->
-<metadata id="m3-figure">{"name": "s1-solids", "source": "figs/S1/s1-solids.py", "function": "", "labels": ["fig:solids"], "sha256": "955326e12da77348490470f9d7215d3d01adc791e1ec023c7842bbbe85bdfdc9"}</metadata>
+<!-- figure s1-solids from figs/S1/s1-solids.py, function tikz; fig:solids -->
+<metadata id="m3-figure">{"name": "s1-solids", "source": "figs/S1/s1-solids.py", "function": "tikz", "labels": ["fig:solids"], "sha256": "1b9c61d9fac3ea9649f1856de76ed9f53e1b02885fbe94bb2157061548cf3e4e", "alt": "Bốn khối hình với tên của chúng: khối lập phương như một cái hộp có các mặt vuông, khối cầu như một quả bóng, khối trụ như một lon thiếc và khối nón có một mặt tròn và một đỉnh nhọn ở trên."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

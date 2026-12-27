@@ -3,3 +3,5 @@
 'sphere': 'khối cầu'
 'cylinder': 'khối trụ'
 'cone': 'khối nón'
+alt:
+  s1-solids: 'Bốn khối hình với tên của chúng: khối lập phương như một cái hộp có các mặt vuông, khối cầu như một quả bóng, khối trụ như một lon thiếc và khối nón có một mặt tròn và một đỉnh nhọn ở trên.'

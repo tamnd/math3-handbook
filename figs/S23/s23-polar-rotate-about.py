@@ -7,6 +7,8 @@ Method: the script checks the three steps and that the image is as far from c as
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -97,7 +99,14 @@ S = 0.55
 SHIFT = 7.4
 
 
-def tikz() -> str:
+ALT = ("Three panels in the complex plane. (a), move c to 0: the arrow from c to z is moved to 0 and ends at z "
+       "minus c. (b), turn about 0: this arrow turns through pi over 2 to i times the bracket z minus c. (c), move "
+       "0 back to c: the turned arrow starts at c and ends at c plus i times the bracket z minus c, at a right "
+       "angle to the arrow from c to z.")
+
+
+@figure("s23-polar-rotate-about", alt=ALT)
+def tikz(_canvas) -> str:
     c, z = 3 + 2j, 5 + 3j
     m = z - c
     t = 1j * m

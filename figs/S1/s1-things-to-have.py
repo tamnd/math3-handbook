@@ -12,8 +12,15 @@ SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 import math  # noqa: E402
 
+from mhb.figlib import figure  # noqa: E402
 
-def tikz() -> str:
+
+ALT = ("Six kinds of things with their names: counters in a dish, sticks with one bundle of ten, an empty ten "
+       "frame, a die, paper clips, and a pencil and paper.")
+
+
+@figure("s1-things-to-have", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     # the top row: counters, sticks, ten frame
     o += dish(1.5, 1.0, 1.55, 1.0)

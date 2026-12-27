@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="384.06pt" height="80.02pt" viewBox="0 0 384.06 80.02">
-<!-- figure s1-triangles-circles from figs/S1/s1-triangles-circles.py; fig:triangles-circles -->
-<metadata id="m3-figure">{"name": "s1-triangles-circles", "source": "figs/S1/s1-triangles-circles.py", "function": "", "labels": ["fig:triangles-circles"], "sha256": "2eaebb327bcca90ec39e29097af437377a3618a0aef3e9f8ae926848709c09be"}</metadata>
+<!-- figure s1-triangles-circles from figs/S1/s1-triangles-circles.py, function tikz; fig:triangles-circles -->
+<metadata id="m3-figure">{"name": "s1-triangles-circles", "source": "figs/S1/s1-triangles-circles.py", "function": "tikz", "labels": ["fig:triangles-circles"], "sha256": "1ad1797d0a64ac5c0beb18e33af757b6576b5c6e12e61fa399eb082534dc2178", "alt": "Left, (a): four triangles with a dot at each corner. One stands on a side, one points down, one has a square corner and one is tilted. Right, (b): a small, a middle and a large circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

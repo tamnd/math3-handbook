@@ -4,10 +4,17 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 B = 4
 
 
-def tikz() -> str:
+ALT = ("Left, (a), x minus 4: one long tile x and four dashed tiles minus 1. Right, (b), the opposite, minus x "
+       "plus 4: one long dashed tile minus x and four unit tiles.")
+
+
+@figure("s11-lik-minus-bracket", alt=ALT)
+def tikz(_canvas) -> str:
     a, wa, _ = tiles(0, 0, ["x"] + ["-1"] * B, per_row=1, vertical=False)
     b, wb, _ = tiles(0, 0, ["-x"] + ["1"] * B, per_row=1, vertical=False)
     assert abs(wa - wb) < 1e-9

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="217.1pt" height="56.51pt" viewBox="0 0 217.1 56.51">
-<!-- figure s11-fra-times10 from figs/S11/s11-fra-times10.py; fig:fra-times10 -->
-<metadata id="m3-figure">{"name": "s11-fra-times10", "source": "figs/S11/s11-fra-times10.py", "function": "", "labels": ["fig:fra-times10"], "sha256": "cf4006939af93829d0b2fc90a51c3fac832c18fca437b7ba499be55d9f27fadf"}</metadata>
+<!-- figure s11-fra-times10 from figs/S11/s11-fra-times10.py, function tikz; fig:fra-times10 -->
+<metadata id="m3-figure">{"name": "s11-fra-times10", "source": "figs/S11/s11-fra-times10.py", "function": "tikz", "labels": ["fig:fra-times10"], "sha256": "ff7fe733eb29a3a5fa471a77cbdf74937a7397fe5aa366d1045de6d77eca11af", "alt": "The equation 0.4x plus 1.5 equals 3.1, and under it the equation 4x plus 15 equals 31. Three arrows marked times 10 go down, from each term to the term below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

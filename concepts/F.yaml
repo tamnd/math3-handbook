@@ -7493,6 +7493,33 @@
     vi: [các R-ma trận phổ dụng]
   home: F14/09-representation-categories/07-rphf-r-matrices
   prerequisites: [bialgebra, braided-monoidal-category]
+- id: tensor-automorphism
+  term:
+    en: tensor automorphism
+    vi: tự đẳng cấu tensor
+  forms:
+    en: [tensor automorphisms]
+    vi: [các tự đẳng cấu tensor]
+  home: F14/10-tannaka-finite-groups/03-tnfg-theorem
+  prerequisites: [monoidal-functor, monoidal-natural-transformation]
+- id: tannaka-reconstruction
+  term:
+    en: Tannaka reconstruction
+    vi: phép dựng lại Tannaka
+  forms:
+    en: [Tannaka reconstructions]
+    vi: [các phép dựng lại Tannaka]
+  home: F14/10-tannaka-finite-groups/03-tnfg-theorem
+  prerequisites: [tensor-automorphism, grouplike-element]
+- id: fibre-functor
+  term:
+    en: fibre functor
+    vi: hàm tử thớ
+  forms:
+    en: [fibre functors]
+    vi: [các hàm tử thớ]
+  home: F14/10-tannaka-finite-groups/06-tnfg-fibre-functors
+  prerequisites: [tensor-category, monoidal-functor]
 - id: hilberts-program
   term:
     en: Hilbert's program
@@ -7539,7 +7566,7 @@
     vi: mở rộng ngôn ngữ của một cấu trúc
   forms:
     en: [expansion, expansions, expansions of a structure]
-    vi: [các mở rộng ngôn ngữ của một cấu trúc]
+    vi: [mở rộng ngôn ngữ, các mở rộng ngôn ngữ của một cấu trúc]
   home: F8/01-structures-theories/02-mstr-expansions
   prerequisites: [first-order-structure, constant-symbol]
   mathlib: FirstOrder.Language.withConstants
@@ -7549,7 +7576,7 @@
     vi: thu hẹp của một cấu trúc
   forms:
     en: [reduct, reducts, reducts of a structure]
-    vi: [các thu hẹp của một cấu trúc]
+    vi: [thu hẹp, các thu hẹp của một cấu trúc]
   home: F8/01-structures-theories/02-mstr-expansions
   prerequisites: [first-order-structure, expansion-of-structure]
 - id: atomic-diagram
@@ -7622,6 +7649,117 @@
     vi: khử phần tử ảo
   home: F8/01-structures-theories/09-mstr-imaginaries
   prerequisites: [imaginary-element, definable-closure]
+- id: one-sided-sequent-calculus
+  term:
+    en: one-sided sequent calculus
+    vi: phép tính dãy suy diễn một phía
+  forms:
+    en: [one-sided calculus, one-sided sequents]
+    vi: [phép tính một phía, dãy suy diễn một phía]
+  home: F13/02-cuts-and-herbrand/02-focl-calculus
+  prerequisites: [sequent-calculus, negation-normal-form, eigenvariable-condition]
+- id: negation-normal-form
+  term:
+    en: negation normal form
+    vi: dạng chuẩn phủ định
+  forms:
+    en: [negation normal forms]
+    vi: [các dạng chuẩn phủ định]
+  home: F13/02-cuts-and-herbrand/02-focl-calculus
+  prerequisites: [first-order-formula, literal]
+- id: cut-rank
+  term:
+    en: cut rank
+    vi: hạng cắt
+  forms:
+    en: [cut ranks]
+    vi: [các hạng cắt]
+  home: F13/02-cuts-and-herbrand/02-focl-calculus
+  prerequisites: [one-sided-sequent-calculus, cut-rule]
+- id: herbrand-theorem
+  term:
+    en: Herbrand's theorem
+    vi: định lý Herbrand
+  forms:
+    en: [theorem of Herbrand, Herbrand disjunction, Herbrand disjunctions]
+    vi: [phép tuyển Herbrand]
+  home: F13/02-cuts-and-herbrand/04-focl-herbrand
+  prerequisites: [one-sided-sequent-calculus, cut-elimination, prenex-normal-form]
+- id: herbrand-normal-form
+  term:
+    en: Herbrand normal form
+    vi: dạng chuẩn Herbrand
+  forms:
+    en: [Herbrand normal forms]
+    vi: [các dạng chuẩn Herbrand]
+  home: F13/02-cuts-and-herbrand/05-focl-skolem
+  prerequisites: [prenex-normal-form, herbrand-theorem]
+- id: skolemization
+  term:
+    en: Skolemization
+    vi: phép Skolem hóa
+  forms:
+    en: [Skolem function symbol, Skolem function symbols, Skolem axiom, Skolem axioms]
+    vi: [ký hiệu hàm Skolem, tiên đề Skolem]
+  home: F13/02-cuts-and-herbrand/05-focl-skolem
+  prerequisites: [skolem-function, prenex-normal-form]
+- id: midsequent-theorem
+  term:
+    en: midsequent theorem
+    vi: định lý dãy suy diễn giữa
+  forms:
+    en: [midsequent, midsequents]
+    vi: [dãy suy diễn giữa]
+  home: F13/02-cuts-and-herbrand/06-focl-midsequent
+  prerequisites: [one-sided-sequent-calculus, cut-elimination, prenex-normal-form]
+- id: ordinal-notation
+  term:
+    en: ordinal notation
+    vi: hệ ký hiệu số thứ tự
+  forms:
+    en: [ordinal notations]
+  home: F13/03-ordinal-notations/02-onot-codes
+  prerequisites: [cantor-normal-form]
+- id: natural-sum
+  term:
+    en: natural sum
+    vi: tổng tự nhiên
+  forms:
+    en: [natural sums]
+  home: F13/03-ordinal-notations/03-onot-natural-sum
+  prerequisites: [ordinal-notation]
+- id: norm-of-an-ordinal-notation
+  term:
+    en: norm of an ordinal notation
+    vi: chuẩn của một ký hiệu số thứ tự
+  forms:
+    en: [norms of ordinal notations]
+  home: F13/03-ordinal-notations/04-onot-norm
+  prerequisites: [ordinal-notation]
+- id: fundamental-sequence
+  term:
+    en: fundamental sequence
+    vi: dãy cơ bản
+  forms:
+    en: [fundamental sequences]
+  home: F13/03-ordinal-notations/05-onot-fundamental
+  prerequisites: [ordinal-notation]
+- id: transfinite-induction-schema
+  term:
+    en: schema of transfinite induction
+    vi: lược đồ quy nạp siêu hạn
+  forms:
+    en: [transfinite induction schema]
+  home: F13/03-ordinal-notations/06-onot-arithmetic
+  prerequisites: [ordinal-notation, primitive-recursive-arithmetic]
+- id: multiset-order
+  term:
+    en: multiset order
+    vi: thứ tự trên các đa tập
+  forms:
+    en: [multiset orders]
+  home: F13/03-ordinal-notations/08-onot-multisets
+  prerequisites: [well-founded-relation]
 - id: orderable-group
   term:
     en: orderable group
@@ -7688,6 +7826,117 @@
     vi: [các dãy không phân biệt được]
   home: F8/02-compactness-uses/09-cpct-indiscernibles
   prerequisites: [first-order-structure, elementary-embedding, infinite-ramsey-theorem]
+- id: ultrapower
+  term:
+    en: ultrapower
+    vi: siêu lũy thừa
+  forms:
+    en: [ultrapowers]
+    vi: [các siêu lũy thừa]
+  home: F8/03-ultraproducts/02-ulpr-los
+  prerequisites: [ultraproduct]
+  mathlib: Filter.Germ
+- id: regular-ultrafilter
+  term:
+    en: regular ultrafilter
+    vi: siêu lọc chính quy
+  forms:
+    en: [regular ultrafilters]
+    vi: [các siêu lọc chính quy]
+  home: F8/03-ultraproducts/03-ulpr-size
+  prerequisites: [set-ultrafilter, cardinality]
+- id: countably-incomplete-ultrafilter
+  term:
+    en: countably incomplete ultrafilter
+    vi: siêu lọc không đầy đủ đếm được
+  forms:
+    en: [countably incomplete ultrafilters]
+    vi: [các siêu lọc không đầy đủ đếm được]
+  home: F8/03-ultraproducts/04-ulpr-saturation
+  prerequisites: [set-ultrafilter, countable-set]
+- id: pseudofinite-structure
+  term:
+    en: pseudofinite structure
+    vi: cấu trúc giả hữu hạn
+  forms:
+    en: [pseudofinite structures]
+    vi: [các cấu trúc giả hữu hạn]
+  home: F8/03-ultraproducts/07-ulpr-pseudofinite
+  prerequisites: [first-order-structure, elementary-equivalence]
+- id: pseudofinite-field
+  term:
+    en: pseudofinite field
+    vi: trường giả hữu hạn
+  forms:
+    en: [pseudofinite fields]
+    vi: [các trường giả hữu hạn]
+  home: F8/03-ultraproducts/07-ulpr-pseudofinite
+  prerequisites: [pseudofinite-structure, finite-field]
+- id: nonstandard-reals
+  term:
+    en: nonstandard real numbers
+    vi: số thực không chuẩn
+  forms:
+    en: [nonstandard real number]
+    vi: [các số thực không chuẩn]
+  home: F8/03-ultraproducts/09-ulpr-hyperreals
+  prerequisites: [ultrapower, real-number, ordered-field]
+  mathlib: Hyperreal
+- id: standard-part
+  term:
+    en: standard part
+    vi: phần chuẩn
+  forms:
+    en: [standard parts]
+    vi: [các phần chuẩn]
+  home: F8/03-ultraproducts/09-ulpr-hyperreals
+  prerequisites: [nonstandard-reals, supremum]
+  mathlib: ArchimedeanClass.stdPart
+- id: model-complete-theory
+  term:
+    en: model complete theory
+    vi: lý thuyết đầy đủ theo mô hình
+  forms:
+    en: [model complete theories]
+    vi: [các lý thuyết đầy đủ theo mô hình]
+  home: F8/04-quantifier-elimination/04-qelm-model-complete
+  prerequisites: [elementary-embedding, elementary-substructure, model-of-theory]
+- id: primitive-formula
+  term:
+    en: primitive formula
+    vi: công thức nguyên thủy
+  forms:
+    en: [primitive formulas]
+    vi: [các công thức nguyên thủy]
+  home: F8/04-quantifier-elimination/04-qelm-model-complete
+  prerequisites: [quantifier-elimination]
+- id: existentially-closed-structure
+  term:
+    en: existentially closed structure
+    vi: cấu trúc đóng tồn tại
+  forms:
+    en: [existentially closed structures]
+    vi: [các cấu trúc đóng tồn tại]
+  home: F8/04-quantifier-elimination/04-qelm-model-complete
+  prerequisites: [primitive-formula, first-order-substructure, model-of-theory]
+- id: ordered-divisible-abelian-group
+  term:
+    en: ordered divisible abelian group
+    vi: nhóm abel chia được có thứ tự
+  forms:
+    en: [ordered divisible abelian groups]
+    vi: [các nhóm abel chia được có thứ tự]
+  home: F8/04-quantifier-elimination/05-qelm-examples
+  prerequisites: [group, total-order]
+- id: model-companion
+  term:
+    en: model companion
+    vi: bạn mô hình
+  forms:
+    en: [model companions]
+    vi: [các bạn mô hình]
+  home: F8/04-quantifier-elimination/08-qelm-companions
+  prerequisites: [model-complete-theory, existentially-closed-structure, inductive-theory]
 - id: lefschetz-principle
   term:
     en: Lefschetz principle

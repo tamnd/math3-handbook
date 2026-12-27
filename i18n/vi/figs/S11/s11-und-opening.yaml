@@ -2,3 +2,5 @@
 '(a) forward': '(a) đi tới'
 '(b) back': '(b) đi lùi'
 '(c) the work': '(c) cách làm'
+alt:
+  s11-und-opening: '(a), đi tới: một dấu hỏi vào máy nhân 2, rồi vào máy trừ 3, và 11 đi ra. (b), đi lùi, từ phải sang trái: 11 vào máy cộng 3, rồi 14 vào máy chia cho 2, và 7 đi ra. (c), cách làm: 11 cộng 3 bằng 14, và 14 chia cho 2 bằng 7.'

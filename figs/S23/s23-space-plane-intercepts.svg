@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208.64pt" height="128.39pt" viewBox="0 0 208.64 128.39">
-<!-- figure s23-space-plane-intercepts from figs/S23/s23-space-plane-intercepts.py; fig:space-plane-intercepts -->
-<metadata id="m3-figure">{"name": "s23-space-plane-intercepts", "source": "figs/S23/s23-space-plane-intercepts.py", "function": "", "labels": ["fig:space-plane-intercepts"], "sha256": "43c5b91f490b3a5eb1ff59e5f204829d44ac83322d7f88e9b04222d2477c42ab"}</metadata>
+<!-- figure s23-space-plane-intercepts from figs/S23/s23-space-plane-intercepts.py, function tikz; fig:space-plane-intercepts -->
+<metadata id="m3-figure">{"name": "s23-space-plane-intercepts", "source": "figs/S23/s23-space-plane-intercepts.py", "function": "tikz", "labels": ["fig:space-plane-intercepts"], "sha256": "798f71139ff9cc250ac1f14ed3986ebc8919c35897dffd175e3f235384afbd47", "alt": "Axes x, y and z in space and a tinted triangle whose corners lie on the axes at (6, 0, 0), (0, 4, 0) and (0, 0, 2). The parts of the axes between the origin O and these corners are dashed, since they lie behind the triangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

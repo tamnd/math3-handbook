@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 N, K = 13, 5
@@ -15,7 +17,13 @@ CELL = 0.6
 STEP = 0.58
 
 
-def tikz() -> str:
+ALT = ("Top, (a): a full ten frame with its bottom 5 counters crossed out, beside it 10 minus 5 equals 5; under it "
+       "a ten frame with 3 counters, beside it 5 plus 3 equals 8. Bottom, (b): a number line from 0 to 20 with a "
+       "jump of 3 back from 13 to 10 and a jump of 2 back from 10 to 8.")
+
+
+@figure("s1-break-ten", alt=ALT)
+def tikz(_canvas) -> str:
     o = take_away_frame(0, 1.6, 10, K, CELL) + ten_frame(0, 0, N - 10, 0, CELL)
     check_count("counters that stay", 10 - K + N - 10, N - K)
     o += text(-0.3, 3.0, "(a)", anchor="east")

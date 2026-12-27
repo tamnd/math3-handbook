@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="141.76pt" height="154.7pt" viewBox="0 0 141.76 154.7">
-<!-- figure s23-polar-equilateral from figs/S23/s23-polar-equilateral.py; fig:polar-equilateral -->
-<metadata id="m3-figure">{"name": "s23-polar-equilateral", "source": "figs/S23/s23-polar-equilateral.py", "function": "", "labels": ["fig:polar-equilateral"], "sha256": "df6589f9ec184c7868198b6178394a96460ece33ec9600a2c378deb47f252f3d"}</metadata>
+<!-- figure s23-polar-equilateral from figs/S23/s23-polar-equilateral.py, function tikz; fig:polar-equilateral -->
+<metadata id="m3-figure">{"name": "s23-polar-equilateral", "source": "figs/S23/s23-polar-equilateral.py", "function": "tikz", "labels": ["fig:polar-equilateral"], "sha256": "8a2a6cc6a600db65190912e63c8a251b903e9d7940ded3d24487556a00407020", "alt": "A tinted equilateral triangle with the corners a, b and c in the complex plane. The angle at a from b to c is pi over 3, and c equals a plus u times the bracket b minus a. On the other side of ab dashed lines lead to a second corner c prime equals a plus u bar times the bracket b minus a."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

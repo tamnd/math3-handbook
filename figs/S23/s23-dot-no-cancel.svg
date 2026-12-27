@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="122.24pt" height="128.23pt" viewBox="0 0 122.24 128.23">
-<!-- figure s23-dot-no-cancel from figs/S23/s23-dot-no-cancel.py; fig:dot-no-cancel -->
-<metadata id="m3-figure">{"name": "s23-dot-no-cancel", "source": "figs/S23/s23-dot-no-cancel.py", "function": "", "labels": ["fig:dot-no-cancel"], "sha256": "41a9869392f35689a1aa00c59258d2ae59b073c5c20b9e038769df08b4f991fc"}</metadata>
+<!-- figure s23-dot-no-cancel from figs/S23/s23-dot-no-cancel.py, function tikz; fig:dot-no-cancel -->
+<metadata id="m3-figure">{"name": "s23-dot-no-cancel", "source": "figs/S23/s23-dot-no-cancel.py", "function": "tikz", "labels": ["fig:dot-no-cancel"], "sha256": "930940e954d0246c358b2e69dd38880fb75c084908e87feccbd7b41d96a9c1dc", "alt": "Three arrows from O on a grid: v to the right, w steeply up, and u between them. The ends of v and w lie on one slanted line, marked u dot x equals 6. The direction of u meets this line at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

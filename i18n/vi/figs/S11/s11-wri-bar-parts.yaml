@@ -3,3 +3,5 @@
 'Ben': 'Ben'
 'Cara': 'Cara'
 'together: $n + 3n + n + 5 = 5n + 5$': 'gộp lại: $n + 3n + n + 5 = 5n + 5$'
+alt:
+  s11-wri-bar-parts: 'Ba thanh. Thanh của Ana là một phần n. Thanh của Ben là ba phần n, 3n. Thanh của Cara là một phần n và một phần 5 màu xám, n cộng 5. Phía dưới ghi gộp lại: n cộng 3n cộng n cộng 5 bằng 5n cộng 5.'

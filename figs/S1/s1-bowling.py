@@ -8,13 +8,20 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 ALL, DOWN = 10, 4
 P, ROW, S = 1.3, 0.9, 1.5
 
 
-def tikz() -> str:
+ALT = ("A bowling lane. Six pins stand, 4 in the back row and 2 in the next row. Four dotted rings mark empty "
+       "places, and 4 pins lie on the floor beside the ball.")
+
+
+@figure("s1-bowling", alt=ALT)
+def tikz(_canvas) -> str:
     places = []
     for r, n in enumerate((4, 3, 2, 1)):
         for c in range(n):

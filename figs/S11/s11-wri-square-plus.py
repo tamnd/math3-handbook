@@ -4,6 +4,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 N = 3
 S = 0.4
 
@@ -14,7 +16,13 @@ def sq(x, n, fill):
             f"\\draw[ink, line width={VECTOR}pt] ({x:.2f},0) rectangle ({x + n * S:.2f},{n * S:.2f});\n")
 
 
-def tikz() -> str:
+ALT = ("Left: a square of 4 rows of 4 small squares, marked n plus 1, squared, equals 4 squared equals 16. Right: "
+       "a square of 3 rows of 3 small squares and one more grey square beside it, marked n squared plus 1 equals 3 "
+       "squared plus 1 equals 10.")
+
+
+@figure("s11-wri-square-plus", alt=ALT)
+def tikz(_canvas) -> str:
     assert (N + 1) ** 2 == 16 and N * N + 1 == 10
     out = sq(0, N + 1, "accent!15")
     out += text((N + 1) * S / 2, -0.35, f"$(n + 1)^2 = {N + 1}^2 = {(N + 1) ** 2}$")

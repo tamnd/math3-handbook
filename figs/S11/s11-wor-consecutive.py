@@ -4,12 +4,19 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 SUM = 72
 N = (SUM - 3) // 3
 LO, HI, U = 20, 28, 0.8
 
 
-def tikz() -> str:
+ALT = ("A number line from 20 to 28 with dots at 23, 24 and 25, marked n, n plus 1 and n plus 2. Below stands 23 "
+       "plus 24 plus 25 equals 72.")
+
+
+@figure("s11-wor-consecutive", alt=ALT)
+def tikz(_canvas) -> str:
     assert N + (N + 1) + (N + 2) == SUM
     out = numberline(LO, HI, 0, unit_cm=U)
     for k, lab in enumerate(["n", "n + 1", "n + 2"]):

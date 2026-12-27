@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.48pt" height="103.35pt" viewBox="0 0 316.48 103.35">
-<!-- figure s23-dot-projection from figs/S23/s23-dot-projection.py; fig:dot-projection -->
-<metadata id="m3-figure">{"name": "s23-dot-projection", "source": "figs/S23/s23-dot-projection.py", "function": "", "labels": ["fig:dot-projection"], "sha256": "528e5e41d0919121860c86890e00b60d8606f8eb61e0cc57192dc0e844597cb1"}</metadata>
+<!-- figure s23-dot-projection from figs/S23/s23-dot-projection.py, function tikz; fig:dot-projection -->
+<metadata id="m3-figure">{"name": "s23-dot-projection", "source": "figs/S23/s23-dot-projection.py", "function": "tikz", "labels": ["fig:dot-projection"], "sha256": "b4c450f146ae66c3f813b62a9fd117b49a9f2697f5aee0ac6df69d7ac3882244", "alt": "Ba hình nhỏ với các mũi tên u và v từ O và đường thẳng của v. (a), u và v. (b), hạ đường vuông góc: một đường nét đứt đi từ điểm cuối của u đến đường thẳng của v và vuông góc với nó. (c), p bằng proj v u: mũi tên p đi từ O dọc theo đường thẳng đến chân đường vuông góc, và mũi tên u trừ p đi từ đó đến điểm cuối của u."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

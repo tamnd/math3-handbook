@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.51pt" height="50.63pt" viewBox="0 0 357.51 50.63">
-<!-- figure s1-count-on-line from figs/S1/s1-count-on-line.py; fig:count-on-line -->
-<metadata id="m3-figure">{"name": "s1-count-on-line", "source": "figs/S1/s1-count-on-line.py", "function": "", "labels": ["fig:count-on-line"], "sha256": "b9290c96942cf5a0ed3c52185bf535866460b2d7c5b259bc61990749d8108a9b"}</metadata>
+<!-- figure s1-count-on-line from figs/S1/s1-count-on-line.py, function tikz; fig:count-on-line -->
+<metadata id="m3-figure">{"name": "s1-count-on-line", "source": "figs/S1/s1-count-on-line.py", "function": "tikz", "labels": ["fig:count-on-line"], "sha256": "5b67f33b55207a4176318936982f2d2edde3a07cadc6c04ed04efe8043cf1782", "alt": "A number line from 0 to 10 with dots at 5 and 8. Three jumps of one step, numbered 1, 2 and 3, go to the right from 5 to 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

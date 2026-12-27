@@ -1,2 +1,4 @@
 # The labels of figs/S11/s11-let-border.py in Vietnamese.
 'pond': 'ao'
+alt:
+  s11-let-border: 'Một cái ao hình vuông có viền gạch vuông màu xám, mỗi cạnh có 6 viên kể cả các viên ở góc. Cạnh của ao dài bằng 4 viên gạch và ghi n bằng 4.'

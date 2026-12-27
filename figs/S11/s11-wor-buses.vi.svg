@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="224.06pt" height="92.42pt" viewBox="0 0 224.06 92.42">
-<!-- figure s11-wor-buses from figs/S11/s11-wor-buses.py; fig:wor-buses -->
-<metadata id="m3-figure">{"name": "s11-wor-buses", "source": "figs/S11/s11-wor-buses.py", "function": "", "labels": ["fig:wor-buses"], "sha256": "08b6e97eff6d7ced6b3564fcfd0233a27eab948d47dca4247631bd53bf1786de"}</metadata>
+<!-- figure s11-wor-buses from figs/S11/s11-wor-buses.py, function tikz; fig:wor-buses -->
+<metadata id="m3-figure">{"name": "s11-wor-buses", "source": "figs/S11/s11-wor-buses.py", "function": "tikz", "labels": ["fig:wor-buses"], "sha256": "9a21857d93795d4249e987443c9c272bea0720ebb958a2d7ed28bc320bda2d4c", "alt": "Năm thanh dài bằng nhau cho xe 1 đến xe 5. Bốn thanh đầu đầy và ghi 50. Thanh của xe 5 chỉ được tô đến 30, phần còn lại vẽ nét đứt và ghi chỗ trống."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

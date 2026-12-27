@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="136.96pt" height="144.54pt" viewBox="0 0 136.96 144.54">
-<!-- figure s23-plane-root-pairs from figs/S23/s23-plane-root-pairs.py; fig:plane-root-pairs -->
-<metadata id="m3-figure">{"name": "s23-plane-root-pairs", "source": "figs/S23/s23-plane-root-pairs.py", "function": "", "labels": ["fig:plane-root-pairs"], "sha256": "2558dd281a76a3a350f17caf75a586beb1700321d8293df8328c9ab4386d53ed"}</metadata>
+<!-- figure s23-plane-root-pairs from figs/S23/s23-plane-root-pairs.py, function tikz; fig:plane-root-pairs -->
+<metadata id="m3-figure">{"name": "s23-plane-root-pairs", "source": "figs/S23/s23-plane-root-pairs.py", "function": "tikz", "labels": ["fig:plane-root-pairs"], "sha256": "a277cf6c4667c7b59c88368986b34f51431215a770341aa45eb89a28f34bbf68", "alt": "Dots on a cross in the complex plane. On the real axis the dots marked c equals minus 3 lie at minus 1 and 3, the dots marked c equals 0 lie at 0 and 2, and the single dot c equals 1 lies at 1. On the vertical line through 1 the dots for c equals 2, 5 and 10 lie 1, 2 and 3 above the axis, and three more dots lie 1, 2 and 3 below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

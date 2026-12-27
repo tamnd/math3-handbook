@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.69pt" height="105.95pt" viewBox="0 0 289.69 105.95">
-<!-- figure s23-plane-regions from figs/S23/s23-plane-regions.py; fig:plane-regions -->
-<metadata id="m3-figure">{"name": "s23-plane-regions", "source": "figs/S23/s23-plane-regions.py", "function": "", "labels": ["fig:plane-regions"], "sha256": "73e4a5bfd77cf40a5a259bd1c93351033b6eec6397b55927b370b5261edd2c97"}</metadata>
+<!-- figure s23-plane-regions from figs/S23/s23-plane-regions.py, function tikz; fig:plane-regions -->
+<metadata id="m3-figure">{"name": "s23-plane-regions", "source": "figs/S23/s23-plane-regions.py", "function": "tikz", "labels": ["fig:plane-regions"], "sha256": "2b14d1b3f7d1ef333b0e69cedc3710aa430c3d34292b7f2b042db0143f104f0c", "alt": "Three tinted regions of the complex plane. (a), the modulus of z minus 1 minus i is at most 1: a disc with the centre 1 plus i and a solid edge. (b), the modulus of z is from 1 to 2: a ring about 0 with solid edges. (c), the real part of z is greater than 1: the half-plane to the right of a dashed vertical line at 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
