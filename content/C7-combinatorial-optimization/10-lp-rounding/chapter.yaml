@@ -1,0 +1,5 @@
+title: LP rounding and the primal-dual method
+budget: 38
+concepts: [half-integrality, set-cover-problem, dual-fitting, randomized-rounding, maximum-satisfiability, primal-dual-method, steiner-tree, steiner-forest, facility-location-problem]
+figures: [c7-lpro-opening, c7-lpro-halves, c7-lpro-greedy, c7-lpro-coins, c7-lpro-price, c7-lpro-moats, c7-lpro-degrees, c7-lpro-facility, c7-lpro-jobs]
+sources: [agrawalkleinravi1995, ahmadi2025]
