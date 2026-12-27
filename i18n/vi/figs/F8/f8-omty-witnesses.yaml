@@ -1,0 +1,6 @@
+# The labels of figs/F8/f8-omty-witnesses.py in Vietnamese.
+'decide': '\shortstack{quyết\\định}'
+'witness': '\shortstack{nhân\\chứng}'
+'omit': '\shortstack{bỏ\\qua}'
+alt:
+  f8-omty-witnesses: "Một hàng gồm chín khung được đánh số từ 0 đến 8, chia thành ba nhóm ba khung, và ba chấm sau các khung ấy. Trong mỗi nhóm, khung thứ nhất quyết định một câu sigma_k, khung thứ hai thêm một hằng nhân chứng, và khung thứ ba làm cho bộ e_k không thực hiện kiểu Sigma_(j_k)."

@@ -1,0 +1,6 @@
+# The labels of figs/N15/n15-hsev-boundary.py in Vietnamese.
+'flat discs': 'đĩa phẳng'
+'(a)~bidisc': '(a)~song đĩa'
+'(b)~ball': '(b)~hình cầu'
+alt:
+  n15-hsev-boundary: "Hai hình với các trục |z| và |w|. Bên trái: một hình vuông được tô màu có đỉnh (1, 1). Cạnh bên phải được vẽ bằng nét đậm và có nhãn “đĩa phẳng”. Cạnh trên được vẽ bằng nét thường. Bên phải: một phần tư của một đĩa bán kính 1 được tô màu. Biên của nó là một cung cong ở mọi nơi. Một dây cung nét đứt nối hai điểm của cung và nằm ở bên trong."

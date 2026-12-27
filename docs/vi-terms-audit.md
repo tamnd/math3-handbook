@@ -6460,6 +6460,9 @@ Words that need a choice:
 | ultrahomogeneous; partial elementary map | siêu thuần nhất; ánh xạ sơ cấp bộ phận |
 | small set; orbit; cofinality | tập nhỏ; quỹ đạo; độ đồng cuối |
 | discrete order; prime cone; back and forth | thứ tự rời rạc; nón nguyên tố; phép tiến lùi |
+| pattern, order pattern; piece (of a model); perfect set | mẫu, mẫu thứ tự; mảnh; tập hoàn hảo |
+| infinitary logic; descriptive set theory; inclusion-exclusion principle | logic vô hạn; lý thuyết tập hợp mô tả; nguyên lý bù trừ |
+| proper elementary end extension; standard part; level (of a tree) | mở rộng sơ cấp về cuối thực sự; phần chuẩn; mức |
 
 Terms that the plan homes, by chapter:
 
@@ -6841,6 +6844,10 @@ Words that need a choice:
 | logarithmic capacity | dung lượng lôgarit. Dung tích is the word of S7 for vessels |
 | sharp (constant) | tốt nhất: hằng số tốt nhất |
 | the planned volumes G15, G29 and N50 | các cuốn sách dự kiến G15, G29 và N50 |
+| bidisc; radii of a polydisc | song đĩa (bidisc at its first use); bộ bán kính |
+| slice; model domain; shear; iterate of a map | lát cắt; miền mẫu; phép trượt; ánh xạ lặp (giá trị lặp for the values) |
+| basis form; ∂̄-closed; zero of order m | dạng cơ sở; ∂̄-đóng; không điểm cấp m |
+| Cauchy's estimates; maximum principle | ước lượng Cauchy, as in N5; nguyên lý cực đại |
 
 Terms that the plan homes, by chapter:
 
