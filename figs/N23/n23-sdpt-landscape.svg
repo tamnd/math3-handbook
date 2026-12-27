@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.24pt" height="225.6pt" viewBox="0 0 271.24 225.6">
 <!-- figure n23-sdpt-landscape from figs/N23/n23-sdpt-landscape.py, function landscape; fig:sdpt-landscape -->
-<metadata id="m3-figure">{"name": "n23-sdpt-landscape", "source": "figs/N23/n23-sdpt-landscape.py", "function": "landscape", "labels": ["fig:sdpt-landscape"], "sha256": "3a11de0687c73128e8592e382662c55f7f3b895241d674a6dee2e40ee4675ae1", "alt": "A square with thin level lines around a saddle point in its center. Two thick lines cross there at a right angle. The shaded sectors between them are above and below the center. A curve with two arrows leaves the center up and down inside the shaded sectors and bends slowly to the right. The levels 0.6 and 0.8 are written in the upper sector and 1.3 and 1.7 on the right."}</metadata>
+<metadata id="m3-figure">{"name": "n23-sdpt-landscape", "source": "figs/N23/n23-sdpt-landscape.py", "function": "landscape", "labels": ["fig:sdpt-landscape"], "sha256": "7b55cb59d842756ab21666e42572bb641c647b3af4719a351c2470297de51596", "alt": "A square with thin level lines around a saddle point in its center. Two thick lines cross there at a right angle. The shaded sectors between them are above and below the center. A curve with two arrows leaves the center up and down inside the shaded sectors and bends slowly to the right. The levels 0.6 and 0.8 are written in the upper sector and 1.3 and 1.7 on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -196,17 +196,17 @@
 <path fill="none" stroke-width="1.049" stroke="#b45309" stroke-miterlimit="10" d="M 4.67 0 L 1.74 1.07 L 2.73 0 L 1.74 -1.07 Z" transform="matrix(0.489, 0.869, 0.869, -0.489, 157.812, 211.423)"/>
 </g>
 <path fill="#1f2328" d="M 137.23 112.6 C 137.23 111.5 136.34 110.62 135.24 110.62 C 134.14 110.62 133.25 111.5 133.25 112.6 C 133.25 113.7 134.14 114.59 135.24 114.59 C 136.34 114.59 137.23 113.7 137.23 112.6 Z"/>
-<path fill="#ffffff" fill-opacity="0.85" d="M 139.73 45.55 L 130.75 45.55 C 130.2 45.55 129.75 45.99 129.75 46.54 L 129.75 51.86 C 129.75 52.41 130.2 52.85 130.75 52.85 L 139.73 52.85 C 140.29 52.85 140.73 52.41 140.73 51.86 L 140.73 46.54 C 140.73 45.99 140.29 45.55 139.73 45.55 Z"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 126.85 30.39 L 117.86 30.39 C 117.3 30.39 116.86 30.84 116.86 31.39 L 116.86 36.71 C 116.86 37.25 117.3 37.7 117.86 37.7 L 126.85 37.7 C 127.39 37.7 127.84 37.25 127.84 36.71 L 127.84 31.39 C 127.84 30.84 127.39 30.39 126.85 30.39 Z"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="131.241" y="51.285"/>
-<use xlink:href="#glyph-0-1" x="134.475" y="51.285"/>
-<use xlink:href="#glyph-0-2" x="136.005" y="51.285"/>
+<use xlink:href="#glyph-0-0" x="118.352" y="36.134"/>
+<use xlink:href="#glyph-0-1" x="121.585" y="36.134"/>
+<use xlink:href="#glyph-0-2" x="123.115" y="36.134"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 139.73 62.57 L 130.75 62.57 C 130.2 62.57 129.75 63.02 129.75 63.56 L 129.75 68.87 C 129.75 69.42 130.2 69.86 130.75 69.86 L 139.73 69.86 C 140.29 69.86 140.73 69.42 140.73 68.87 L 140.73 63.56 C 140.73 63.02 140.29 62.57 139.73 62.57 Z"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 126.85 53.78 L 117.86 53.78 C 117.3 53.78 116.86 54.22 116.86 54.77 L 116.86 60.08 C 116.86 60.62 117.3 61.07 117.86 61.07 L 126.85 61.07 C 127.39 61.07 127.84 60.62 127.84 60.08 L 127.84 54.77 C 127.84 54.22 127.39 53.78 126.85 53.78 Z"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="131.241" y="68.302"/>
-<use xlink:href="#glyph-0-1" x="134.475" y="68.302"/>
-<use xlink:href="#glyph-0-3" x="136.005" y="68.302"/>
+<use xlink:href="#glyph-0-0" x="118.352" y="59.511"/>
+<use xlink:href="#glyph-0-1" x="121.585" y="59.511"/>
+<use xlink:href="#glyph-0-3" x="123.115" y="59.511"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 191.78 108.96 L 182.79 108.96 C 182.24 108.96 181.79 109.4 181.79 109.95 L 181.79 115.25 C 181.79 115.8 182.24 116.25 182.79 116.25 L 191.78 116.25 C 192.32 116.25 192.77 115.8 192.77 115.25 L 192.77 109.95 C 192.77 109.4 192.32 108.96 191.78 108.96 Z"/>
 <g fill="#1f2328">
