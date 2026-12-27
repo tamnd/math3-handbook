@@ -86,7 +86,7 @@ Nếu $H$ kiểm soát fusion trong $P$, thì $P \cap G' = P \cap H'$. Nói riê
 Nhóm $P$ là một $p$-nhóm con Sylow của $H$. Hai phần tử của $P$ fusion với nhau trong $G$ khi và chỉ khi chúng fusion với nhau trong $H$. Vậy $\operatorname{Foc}_G(P) = \operatorname{Foc}_H(P)$, và @thm:fusn-focal cho $G$ và cho $H$ cho ta khẳng định. Hai trường hợp là @thm:fusn-abelian và @thm:fusn-grun.
 :::
 
-Phát biểu 1 là một phần của @thm:tnsf-abelian-sylow. Phần còn lại của định lý ấy, tức là phân tích $P = (P \cap G') \times (P \cap Z(N))$, không đúng với mọi $P$. Trong $S_4$, ta có $N = P$, và $P \cap Z(N) = \{1, r^2\}$ nằm bên trong $P \cap G' = V$.
+Mệnh đề 1 là một phần của @thm:tnsf-abelian-sylow. Phần còn lại của định lý ấy, tức là phân tích $P = (P \cap G') \times (P \cap Z(N))$, không đúng với mọi $P$. Trong $S_4$, ta có $N = P$, và $P \cap Z(N) = \{1, r^2\}$ nằm bên trong $P \cap G' = V$.
 
 ::: example ex:fusn-focal-quaternion (Nhóm con tiêu điểm tính từ một nhóm con nhỏ)
 Cho $G = \mathbb{F}_5^2 \rtimes \mathrm{SL}_2(3)$ và $p = 2$, như trong @ex:fusn-quaternion. Nhóm con $H = \mathrm{SL}_2(3)$ kiểm soát fusion trong $P = Q_8$. Một phần tử cấp 3 hoán vị ba nhóm con cấp 4 của $P$ theo một chu trình. Vậy $H'$ chứa các phần tử của hai nhóm con khác nhau cấp 4, và $H' \ge Q_8$. Thương $H/Q_8$ có cấp 3, nên $H' = Q_8$, và $P \cap G' = P \cap H' = P$. Do đó $G$ không có nhóm con chuẩn tắc nào chỉ số 2.

@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:fusn-essential
 1. Trong cả bốn nhóm, cấp chia hết cho 3 nhưng không chia hết cho $3^2$. Vậy có một nhóm con 3-nhúng mạnh khi và chỉ khi 3-nhóm con Sylow không chuẩn tắc. Điều này đúng với $A_4$, $A_5$ và $S_4$, và sai với $S_3$.
-2. Không có nhóm nào, vì $P$ là abel. Theo 2 của @def:fusn-essential, một nhóm con cốt yếu $Q$ sẽ chứa $C_P(Q) = P$.
+2. Không có nhóm nào, vì $P$ là abel. Theo tính chất 2 của @def:fusn-essential, một nhóm con cốt yếu $Q$ sẽ chứa $C_P(Q) = P$.
 3. Nhóm tự đẳng cấu của một 2-nhóm cyclic là một 2-nhóm. Vậy $N_G(Q)/QC_G(Q)$ là một 2-nhóm, và nó không có nhóm con 2-nhúng mạnh nào.
 :::
 
@@ -90,7 +90,7 @@ Ta có $N_G(P) = G$, và $G$ kiểm soát fusion. Nếu $W \trianglelefteq G$, t
 :::
 
 ::: solution exr:fusn-dihedral
-Cho $P = \langle r, s \rangle$ với $r$ có cấp $2^{n-1} \ge 4$ và $srs = r^{-1}$. Khi đó $P' = \langle r^2 \rangle$. Các phần tử cấp 2 là $z = r^{2^{n-2}}$, các phần tử $r^{2i}s$, và các phần tử $r^{2i+1}s$. Hai tập sau là các lớp của $P$. Vì $n \ge 3$, $z \in P'$.
+Cho $P = \langle r, s \rangle$ với $r$ có cấp $2^{n-1} \ge 4$ và $srs = r^{-1}$. Khi đó $P' = \langle r^2 \rangle$. Các phần tử cấp 2 là $z = r^{2^{n-2}}$, các phần tử $r^{2i}s$, và các phần tử $r^{2i+1}s$. Hai tập cuối là các lớp của $P$. Vì $n \ge 3$, $z \in P'$.
 
 Theo @cor:fusn-abelian-quotient, ta có $\operatorname{Foc}_G(P) = P$. Ta xét các phần tử sinh $x^{-1}y$ modulo $P'$. Nếu $x$ và $y$ có cấp lớn hơn 2, thì chúng là các lũy thừa của $r$ và sinh ra cùng một nhóm con. Vậy các số mũ của chúng cùng chẵn hoặc cùng lẻ, và $x^{-1}y \in P'$. Giả sử $s$ không fusion với $z$. Khi đó chỉ $z$ có thể fusion với $rs$, hoặc chỉ $s$ có thể fusion với $rs$. Vậy các phần tử sinh đến từ các phần tử cấp 2, xét modulo $P'$, nằm trong $\{1, rs\}$ hoặc trong $\{1, r\}$. Do đó nhóm con tiêu điểm nằm trong một nhóm con chỉ số 2, mâu thuẫn. Tương tự, $rs$ fusion với $z$. Vậy mọi phần tử cấp 2 của $P$ fusion với nhau, và mỗi phần tử cấp 2 của $G$ liên hợp với một trong số chúng.
 :::
@@ -114,17 +114,17 @@ Nếu $G$ là lũy linh, thì nó là tích trực tiếp của các nhóm con S
 :::
 
 ::: solution exr:fusn-cyclic-two
-Cho $Q$ là một 2-nhóm con. Nó là cyclic, cấp $2^k$. Nhóm $N_G(Q)/C_G(Q)$ đẳng cấu với một nhóm con của $\operatorname{Aut}(Q)$. Nhóm này có cấp $2^{k-1}$ nếu $k \ge 1$, và cấp 1 nếu $k = 0$ (@prop:hom-aut-cyclic). Vậy 3 của @thm:fusn-frobenius đúng. Với $p = 3$, nhóm $\operatorname{Aut}(\mathbb{Z}/3^k)$ có cấp $2 \cdot 3^{k-1}$, và số này không phải là một lũy thừa của 3. Nhóm $S_3$ là một ví dụ.
+Cho $Q$ là một 2-nhóm con. Nó là cyclic, cấp $2^k$. Nhóm $N_G(Q)/C_G(Q)$ đẳng cấu với một nhóm con của $\operatorname{Aut}(Q)$. Nhóm này có cấp $2^{k-1}$ nếu $k \ge 1$, và cấp 1 nếu $k = 0$ (@prop:hom-aut-cyclic). Vậy mệnh đề 3 của @thm:fusn-frobenius đúng. Với $p = 3$, nhóm $\operatorname{Aut}(\mathbb{Z}/3^k)$ có cấp $2 \cdot 3^{k-1}$, và số này không phải là một lũy thừa của 3. Nhóm $S_3$ là một ví dụ.
 :::
 
 ::: solution exr:fusn-embedded-normalizers
 1. Cho $n \in N_H(Q)$. Khi đó $Q = nQn^{-1}$ nằm trong $M \cap nMn^{-1}$, nên $p$ là ước của cấp của nhóm này. Do đó $n \in M$.
-2. Cho $x \in M$ có cấp $p$. Khi đó $C_H(x) \le N_H(\langle x \rangle) \le M$ theo 1.
-3. Đặt $O = O_p(H)$, và cho $T$ là một $p$-nhóm con Sylow của $M$, nên $T \ne 1$. Theo 1 và chứng minh của @lem:fusn-embedded, $T$ là một $p$-nhóm con Sylow của $H$. Vậy $O \le T \le M$. Nếu $O \ne 1$, thì $H = N_H(O) \le M$ theo 1, mâu thuẫn.
+2. Cho $x \in M$ có cấp $p$. Khi đó $C_H(x) \le N_H(\langle x \rangle) \le M$ theo phần 1.
+3. Đặt $O = O_p(H)$, và cho $T$ là một $p$-nhóm con Sylow của $M$, nên $T \ne 1$. Theo phần 1 và chứng minh của @lem:fusn-embedded, $T$ là một $p$-nhóm con Sylow của $H$. Vậy $O \le T \le M$. Nếu $O \ne 1$, thì $H = N_H(O) \le M$ theo phần 1, mâu thuẫn.
 :::
 
 ::: solution exr:fusn-minimal
-Theo 3 của @thm:fusn-frobenius, có một $p$-nhóm con $R$ sao cho $N_G(R)/C_G(R)$ không phải là một $p$-nhóm. Nếu $N_G(R) < G$, thì $N_G(R)$ là $p$-lũy linh. Theo định lý ấy cho nhóm này và nhóm con chuẩn tắc $R$ của nó, thương là một $p$-nhóm, mâu thuẫn. Vậy $R \trianglelefteq G$.
+Theo mệnh đề 3 của @thm:fusn-frobenius, có một $p$-nhóm con $R$ sao cho $N_G(R)/C_G(R)$ không phải là một $p$-nhóm. Nếu $N_G(R) < G$, thì $N_G(R)$ là $p$-lũy linh. Theo định lý ấy cho nhóm này và nhóm con chuẩn tắc $R$ của nó, thương là một $p$-nhóm, mâu thuẫn. Vậy $R \trianglelefteq G$.
 
 Cấp của $G/C_G(R)$ chia hết cho một số nguyên tố $q \ne p$. Vậy có một phần tử $y \in G$ có cấp là một lũy thừa của $q$ và không nằm trong $C_G(R)$. Nếu $R\langle y \rangle < G$, thì nhóm này là $p$-lũy linh. $p$-phần bù chuẩn tắc của nó có cấp bằng cấp của $\langle y \rangle$ và chứa $y$, nên nó là $\langle y \rangle$. Cả $R$ và $\langle y \rangle$ chuẩn tắc và chỉ giao nhau ở 1, nên $y$ giao hoán với mọi phần tử của $R$, mâu thuẫn. Vậy $G = R\langle y \rangle$, và ta lấy $P = R$ và $Q = \langle y \rangle$.
 
@@ -153,7 +153,7 @@ Cho $p$ lẻ, và cho $P$ gồm các ma trận $u_t$ có các số 1 trên đư�
 
 ::: solution exr:fusn-burnside
 1. Theo @thm:fusn-abelian, nhóm con $N_G(P)$ kiểm soát fusion trong $P$. Các phần tử của $N_G(P) = C_G(P)$ tác động trên $P$ như phép đồng nhất. Vậy mỗi ánh xạ trong fusion là một phép bao hàm, và $P$ kiểm soát fusion. Theo @thm:fusn-frobenius, $G$ là $p$-lũy linh.
-2. Nhóm $N_G(P)/C_G(P)$ đẳng cấu với một nhóm con của $\mathrm{GL}_2(p)$, có cấp $p(p-1)^2(p+1)$ (@prop:syl-gl-order). Cấp của $N_G(P)/C_G(P)$ nguyên tố cùng nhau với $p$, vì $P \le C_G(P)$. Cho $\ell$ là một ước nguyên tố của cấp này. Khi đó $\ell > p$, nên $\ell$ là ước của $p + 1$ và $\ell = p + 1$. Với $p$ lẻ, số này là chẵn và lớn hơn 2, mâu thuẫn. Vậy $N_G(P) = C_G(P)$, và ta dùng 1. Với $p = 2$, nhóm $A_4$ là một phản ví dụ.
+2. Nhóm $N_G(P)/C_G(P)$ đẳng cấu với một nhóm con của $\mathrm{GL}_2(p)$, có cấp $p(p-1)^2(p+1)$ (@prop:syl-gl-order). Cấp của $N_G(P)/C_G(P)$ nguyên tố cùng nhau với $p$, vì $P \le C_G(P)$. Cho $\ell$ là một ước nguyên tố của cấp này. Khi đó $\ell > p$, nên $\ell$ là ước của $p + 1$ và $\ell = p + 1$. Với $p$ lẻ, số này là chẵn và lớn hơn 2, mâu thuẫn. Vậy $N_G(P) = C_G(P)$, và ta dùng phần 1. Với $p = 2$, nhóm $A_4$ là một phản ví dụ.
 :::
 
 ::: solution exr:fusn-patterns

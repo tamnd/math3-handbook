@@ -55,13 +55,13 @@ Năm mệnh đề của @thm:fusn-frobenius và các bước của chứng minh.
 
 Trước hết, $K$ không có nhóm con chuẩn tắc nào chỉ số $p$. Nếu có, thì $O^p(K) < K$. Nhóm $O^p(K)$ là nhóm con đặc trưng của $K$, nên nó chuẩn tắc trong $G$ (@lem:prim-characteristic). Chỉ số $|G : O^p(K)|$ là một lũy thừa của $p$, và điều này mâu thuẫn với cách chọn $K$. Áp dụng @cor:fusn-abelian-quotient cho nhóm $K$ và nhóm con Sylow $R$ của nó, ta được $\operatorname{Foc}_K(R) = R$.
 
-Bây giờ cho $x$ và $y = kxk^{-1}$ là các phần tử của $R$ với $k \in K$. Theo 5, có một $u \in P$ với $y = uxu^{-1}$. Vậy $x^{-1}y = [x^{-1}, u] \in [R, P]$. Các phần tử này sinh ra $\operatorname{Foc}_K(R)$. Do đó $R \le [R, P]$.
+Bây giờ cho $x$ và $y = kxk^{-1}$ là các phần tử của $R$ với $k \in K$. Theo mệnh đề 5, có một $u \in P$ với $y = uxu^{-1}$. Vậy $x^{-1}y = [x^{-1}, u] \in [R, P]$. Các phần tử này sinh ra $\operatorname{Foc}_K(R)$. Do đó $R \le [R, P]$.
 
 Nhóm $R$ chuẩn tắc trong $P$. Nếu $R \ne 1$, thì theo @lem:pgrp-basic, có một nhóm con chuẩn tắc $R_1 < R$ của $P$ sao cho $P$ tác động trên $R/R_1$ như phép đồng nhất. Vậy $[R, P] \le R_1 < R$, mâu thuẫn. Do đó $R = 1$.
 :::
 
 ::: example ex:fusn-not-nilpotent (Điều kiện sai ở đâu)
-Trong $S_4$, nhóm con $V$ chuẩn tắc, và $N_G(V)/C_G(V) \cong S_3$ không phải là một 2-nhóm. Trong $\mathrm{SL}_2(3)$, nhóm con Sylow $Q_8$ chuẩn tắc. Tâm hóa tử của $Q_8$ là $\{I, -I\}$, và thương có cấp 12. Vậy cả hai nhóm đều không phải là 2-lũy linh. Trong cả hai trường hợp, một nhóm con vi phạm 3, và mọi nhóm con khác thỏa mãn nó. Trong $S_4$, mỗi 2-nhóm con khác $Q \ne 1$ có chuẩn hóa tử là một 2-nhóm, tức là một liên hợp của $P$ hoặc của $U$. Với $\mathrm{SL}_2(3)$, một nhóm con cyclic cấp 4 có chuẩn hóa tử là $Q_8$. Vậy chỉ kiểm tra điều kiện 3 cho các nhóm con nhỏ $Q$ thì không đủ.
+Trong $S_4$, nhóm con $V$ chuẩn tắc, và $N_G(V)/C_G(V) \cong S_3$ không phải là một 2-nhóm. Trong $\mathrm{SL}_2(3)$, nhóm con Sylow $Q_8$ chuẩn tắc. Tâm hóa tử của $Q_8$ là $\{I, -I\}$, và thương có cấp 12. Vậy cả hai nhóm đều không phải là 2-lũy linh. Trong cả hai trường hợp, một nhóm con vi phạm điều kiện 3, và mọi nhóm con khác đều thỏa mãn nó. Trong $S_4$, mỗi 2-nhóm con khác $Q \ne 1$ có chuẩn hóa tử là một 2-nhóm, tức là một liên hợp của $P$ hoặc của $U$. Với $\mathrm{SL}_2(3)$, một nhóm con cyclic cấp 4 có chuẩn hóa tử là $Q_8$. Vậy chỉ kiểm tra điều kiện 3 cho các nhóm con nhỏ $Q$ thì không đủ.
 
 Nhóm $\mathrm{SL}_2(3)$ còn cho thấy một điều nữa. 2-nhóm con Sylow của nó chỉ có một phần tử cấp 2 là $-I$, và phần tử này không fusion với phần tử nào khác. Fusion diễn ra giữa các phần tử cấp 4: cả sáu phần tử ấy liên hợp với nhau.
 :::
@@ -75,7 +75,7 @@ Nhóm $G$ là $p$-lũy linh khi và chỉ khi $N_G(P) = PC_G(P)$ và không có 
 :::
 
 ::: proof
-Cho $G$ là $p$-lũy linh. Theo 3 của định lý, $N_G(P)/PC_G(P)$ là một $p$-nhóm. Cấp của nó nguyên tố cùng nhau với $p$, nên nó là 1. Với mỗi $Q \le P$, thương $N_G(Q)/QC_G(Q)$ là một $p$-nhóm. Nếu nó là 1, thì theo định nghĩa nó không có nhóm con $p$-nhúng mạnh nào. Nếu không, thì theo @lem:fusn-embedded nó cũng không có, vì một $p$-nhóm chỉ có một $p$-nhóm con Sylow. Vậy $Q$ không cốt yếu.
+Cho $G$ là $p$-lũy linh. Theo mệnh đề 3 của định lý, $N_G(P)/PC_G(P)$ là một $p$-nhóm. Cấp của nó nguyên tố cùng nhau với $p$, nên nó là 1. Với mỗi $Q \le P$, thương $N_G(Q)/QC_G(Q)$ là một $p$-nhóm. Nếu nó là 1, thì theo định nghĩa nó không có nhóm con $p$-nhúng mạnh nào. Nếu không, thì theo @lem:fusn-embedded nó cũng không có, vì một $p$-nhóm chỉ có một $p$-nhóm con Sylow. Vậy $Q$ không cốt yếu.
 
 Ngược lại, cho hai điều kiện đúng. Theo @thm:fusn-essential, mỗi ánh xạ $c_g : A \to P$ là một tích của các ánh xạ đến từ $N_G(P) = PC_G(P)$, và đó là các ánh xạ đến từ $P$. Vậy $P$ kiểm soát fusion, và $G$ là $p$-lũy linh.
 :::
@@ -87,5 +87,5 @@ Cho 2-nhóm con Sylow của $G$ đẳng cấu với $D_4$, và cho 3 không là 
 ::: check chk:fusn-frobenius
 1. Những nhóm nào trong năm nhóm của Mục 5.1 là 2-lũy linh?
 2. Cho $P$ là một $p$-nhóm con Sylow chuẩn tắc của $G$. Chứng minh rằng $G$ là $p$-lũy linh khi và chỉ khi $G = P \times K$ với một nhóm con $K$ nào đó.
-3. Bước nào trong chứng minh của @thm:fusn-frobenius dùng việc 3 cho phép mọi nhóm con $Q$?
+3. Bước nào trong chứng minh của @thm:fusn-frobenius dùng việc mệnh đề 3 cho phép lấy mọi nhóm con $Q$?
 :::

@@ -25,7 +25,7 @@ Cho $p$ là ước của $|H|$, cho $S$ là một $p$-nhóm con Sylow của $H$,
 $$
 K = \langle h \in H : S \cap hSh^{-1} \ne 1 \rangle .
 $$ {#eq:fusn-generated}
-Khi đó phần của $S$ trong đồ thị là $\{kSk^{-1} : k \in K\}$. Các phát biểu sau tương đương.
+Khi đó phần của $S$ trong đồ thị là $\{kSk^{-1} : k \in K\}$. Các mệnh đề sau tương đương.
 
 1. $H$ có một nhóm con $p$-nhúng mạnh.
 2. $K \ne H$.

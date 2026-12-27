@@ -81,7 +81,7 @@ Nhóm $P$ giao hoán với mọi phần tử của $W$, nên $P \le N_G(W)$. Cho
 
 Cho $S$ là một $p$-nhóm con Sylow của $C$ chứa $W$. Theo @thm:syl-second, có một $c \in C$ với $cgWg^{-1}c^{-1} \le S$. Đặt $n = cg$. Như trước, $nan^{-1} = gag^{-1}$ với mọi $a \in A$. Còn phải chứng minh $n \in N_G(W)$.
 
-$p$-nhóm $S$ nằm trong $hPh^{-1}$ với một $h \in G$ nào đó. Vậy $h^{-1}Wh$ và $h^{-1}nWn^{-1}h$ là các liên hợp của $W$ nằm trong $P$. Vì $W$ đóng yếu, cả hai đều bằng $W$. Do đó $nWn^{-1} = hWh^{-1} = W$.
+Vì $S$ là một $p$-nhóm, nó nằm trong $hPh^{-1}$ với một $h \in G$ nào đó. Vậy $h^{-1}Wh$ và $h^{-1}nWn^{-1}h$ là các liên hợp của $W$ nằm trong $P$. Vì $W$ đóng yếu, cả hai đều bằng $W$. Do đó $nWn^{-1} = hWh^{-1} = W$.
 :::
 
 Với $P$ abel và $W = P$, đây là @thm:fusn-abelian. Với $W = 1$, định lý không nói gì.

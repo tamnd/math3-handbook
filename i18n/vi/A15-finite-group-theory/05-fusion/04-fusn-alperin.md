@@ -51,7 +51,7 @@ Cho $A \le P$.
 ::: proof
 1. Cho $S$ là một $p$-nhóm con Sylow của $N_G(A)$. Vì $A$ là một $p$-nhóm con chuẩn tắc của $N_G(A)$, tích $AS$ là một $p$-nhóm, và do đó $A \le S$. Chọn $k \in G$ với $S \le kPk^{-1}$, và đặt $C = k^{-1}Ak$. Khi đó $C \le k^{-1}Sk \le P$. Nhóm $k^{-1}Sk$ là một $p$-nhóm con Sylow của $N_G(C)$, và nó nằm trong $N_P(C)$. Vậy nó bằng $N_P(C)$.
 
-2. Chọn $t \in G$ với $tA_1t^{-1} = C$. $p$-nhóm $tN_P(A_1)t^{-1}$ chuẩn hóa $C$. Vì $N_P(C)$ là một nhóm con Sylow của $N_G(C)$, có một $n \in N_G(C)$ với $n\,tN_P(A_1)t^{-1}n^{-1} \le N_P(C)$. Đặt $u = nt$.
+2. Chọn $t \in G$ với $tA_1t^{-1} = C$. Nhóm $tN_P(A_1)t^{-1}$ là một $p$-nhóm và chuẩn hóa $C$. Vì $N_P(C)$ là một nhóm con Sylow của $N_G(C)$, có một $n \in N_G(C)$ với $n\,tN_P(A_1)t^{-1}n^{-1} \le N_P(C)$. Đặt $u = nt$.
 :::
 
 ## Định lý

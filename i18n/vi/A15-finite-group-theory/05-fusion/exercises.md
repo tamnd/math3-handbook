@@ -18,7 +18,7 @@ Cho $P = \langle (1\ 2\ 3\ 4), (1\ 3) \rangle \le S_5$.
 :::
 
 ::: exercise exr:fusn-normal-sylow {level=1}
-Cho $p$-nhóm con Sylow $P$ chuẩn tắc trong $G$. Chứng minh rằng $N_G(P)$ kiểm soát fusion trong $P$. Cũng chứng minh rằng một nhóm con $W \le P$ đóng yếu trong $P$ khi và chỉ khi $W \trianglelefteq G$.
+Cho $p$-nhóm con Sylow $P$ chuẩn tắc trong $G$. Chứng minh rằng $N_G(P)$ kiểm soát fusion trong $P$. Chứng minh thêm rằng một nhóm con $W \le P$ đóng yếu trong $P$ khi và chỉ khi $W \trianglelefteq G$.
 :::
 
 ::: exercise exr:fusn-semidihedral {level=1}
@@ -32,7 +32,7 @@ Cho $P = \langle r, s : r^8 = s^2 = 1,\ srs = r^3 \rangle$ là nhóm nửa nhị
 ::: exercise exr:fusn-index-p {level=2}
 Cho $P$ là một $p$-nhóm con Sylow của $G$, và đặt $R = P \cap O^p(G)$.
 
-1. Chứng minh rằng các phát biểu sau tương đương: $G$ có một nhóm con chuẩn tắc chỉ số $p$, $O^p(G) \ne G$, $\operatorname{Foc}_G(P) \ne P$.
+1. Chứng minh rằng các mệnh đề sau tương đương: $G$ có một nhóm con chuẩn tắc chỉ số $p$, $O^p(G) \ne G$, $\operatorname{Foc}_G(P) \ne P$.
 2. Chứng minh rằng $\operatorname{Foc}_G(P) = P'R$.
 3. Tìm ba nhóm $R$, $P'$ và $\operatorname{Foc}_G(P)$ với $p = 2$ và $G = D_4$, $S_4$, $\mathrm{GL}_3(2)$.
 :::

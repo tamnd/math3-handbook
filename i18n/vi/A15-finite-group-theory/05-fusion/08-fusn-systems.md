@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các nhóm $S_4$ và $S_5$ có cùng fusion trong $D_4$. Với $\mathrm{GL}_3(2)$ và $A_6$ cũng vậy. Trong mọi định lý của chương này, chỉ các nhóm con của $P$ và các ánh xạ giữa chúng là quan trọng. Bây giờ ta biến chúng thành một đối tượng riêng. Khi đó ta có thể hỏi những hệ ánh xạ nào đến từ một nhóm.
+Các nhóm $S_4$ và $S_5$ có cùng fusion trong $D_4$. Các nhóm $\mathrm{GL}_3(2)$ và $A_6$ cũng có cùng fusion với nhau. Trong mọi định lý của chương này, chỉ các nhóm con của $P$ và các ánh xạ giữa chúng là quan trọng. Bây giờ ta biến chúng thành một đối tượng riêng. Khi đó ta có thể hỏi những hệ ánh xạ nào đến từ một nhóm.
 
 ## Phạm trù
 
@@ -19,12 +19,12 @@ Cho $P$ là một $p$-nhóm hữu hạn. Một **hệ fusion** $\mathcal{F}$ tr�
 Hai nhóm con là *$\mathcal{F}$-liên hợp* nếu có một đẳng cấu giữa chúng trong $\mathcal{F}$.
 :::
 
-Theo 1 với $u = 1$, mọi phép bao hàm là cấu xạ. Vậy ta có thể hạn chế một cấu xạ lên một nhóm con nhỏ hơn.
+Theo điều kiện 1 với $u = 1$, mọi phép bao hàm là cấu xạ. Vậy ta có thể hạn chế một cấu xạ lên một nhóm con nhỏ hơn.
 
 Cho $G$ là một nhóm hữu hạn với $p$-nhóm con Sylow $P$. Hệ fusion $\mathcal{F}_P(G)$ có các cấu xạ $A \to B$ là tất cả các ánh xạ $c_g$ với $g \in G$ và $gAg^{-1} \le B$. Đây là tập hợp trong @eq:fusn-maps, bây giờ cùng với phép hợp thành. Ta viết $\operatorname{Aut}_{\mathcal{F}}(A)$ cho nhóm $\operatorname{Hom}_{\mathcal{F}}(A, A)$. Với $\mathcal{F} = \mathcal{F}_P(G)$, nó đẳng cấu với $N_G(A)/C_G(A)$. Cho $\operatorname{Aut}_P(A)$ là nhóm các ánh xạ $c_u$ trên $A$ với $u \in N_P(A)$. @fig:fusn-category cho thấy một ví dụ.
 
 ::: figure fig:fusn-category {fig=a15-fusn-category width=0.9}
-Hệ fusion của $S_4$ trên $P = D_4$. Mỗi ô là một lớp các nhóm con $\mathcal{F}$-liên hợp $A$, với cấp của $\operatorname{Aut}_{\mathcal{F}}(A)$ ở bên phải. Các đoạn thẳng là các quan hệ bao hàm, sai khác phép liên hợp. Số 3 chỉ là ước của cấp ở $V$.
+Hệ fusion của $S_4$ trên $P = D_4$. Mỗi ô là một lớp các nhóm con $\mathcal{F}$-liên hợp $A$, với cấp của $\operatorname{Aut}_{\mathcal{F}}(A)$ ở bên phải. Các đoạn thẳng là các quan hệ bao hàm, sai khác phép liên hợp. Chỉ ở $V$, cấp mới chia hết cho 3.
 :::
 
 ::: example ex:fusn-system-s4 (Hệ fusion của $S_4$)
@@ -46,7 +46,7 @@ $$ {#eq:fusn-extension}
 Khi đó $\varphi$ là hạn chế của một cấu xạ $N_\varphi \to P$ của $\mathcal{F}$.
 :::
 
-Nhóm $N_\varphi$ chứa $A$. Nó là nhóm con lớn nhất của $N_P(A)$ mà $\varphi$ có thể mở rộng lên. Thật vậy, nếu $\psi : D \to P$ mở rộng $\varphi$ và $u \in D \cap N_P(A)$, thì $\varphi c_u\varphi^{-1}$ là phép liên hợp bởi $\psi(u)$. Vậy 2 nói rằng mỗi phép mở rộng không bị loại trừ vì lý do này đều tồn tại. Broto, Levi và Oliver dùng một định nghĩa dài hơn [@broto2003], và hai định nghĩa tương đương [@aschbacher2011, Part I].
+Nhóm $N_\varphi$ chứa $A$. Nó là nhóm con lớn nhất của $N_P(A)$ mà $\varphi$ có thể mở rộng lên. Thật vậy, nếu $\psi : D \to P$ mở rộng $\varphi$ và $u \in D \cap N_P(A)$, thì $\varphi c_u\varphi^{-1}$ là phép liên hợp bởi $\psi(u)$. Vậy tính chất 2 nói rằng mỗi phép mở rộng không bị loại trừ vì lý do này đều tồn tại. Broto, Levi và Oliver dùng một định nghĩa dài hơn [@broto2003], và hai định nghĩa tương đương [@aschbacher2011, Part I].
 
 ::: theorem thm:fusn-saturated (Các nhóm cho các hệ bão hòa) {lean="none: không có trong Mathlib"}
 Nếu $P$ là một $p$-nhóm con Sylow của một nhóm hữu hạn $G$, thì $\mathcal{F}_P(G)$ là bão hòa.
