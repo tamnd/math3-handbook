@@ -139,9 +139,9 @@ The smallest value for $\lvert w \rvert = 1$ is the one at $w = p$ if $A < 0$, a
 :::
 
 ::: solution exr:plsh-convex
-1. Choose $n$ with $d\rho(p) n = -1$. Suppose that $H(v) < 0$, and let $\kappa = \frac14 H(v) < 0$. Taylor's formula gives
-$$ \rho(p \pm tv + \kappa t^2 n) = -\kappa t^2 + \tfrac12 t^2 H(v) + o(t^2) = \tfrac14 H(v) \, t^2 + o(t^2) . $$
-This is negative for small $t > 0$. So both points lie in $\Omega$, and so does their midpoint $p + \kappa t^2 n$. But $\rho(p + \kappa t^2 n) = -\kappa t^2 + o(t^2) > 0$, a contradiction.
+1. Choose a vector $b$ with $d\rho(p) b = -1$. Suppose that $H(v) < 0$, and let $\kappa = \frac14 H(v) < 0$. Taylor's formula gives
+$$ \rho(p \pm tv + \kappa t^2 b) = -\kappa t^2 + \tfrac12 t^2 H(v) + o(t^2) = \tfrac14 H(v) \, t^2 + o(t^2) . $$
+This is negative for small $t > 0$. So both points lie in $\Omega$, and so does their midpoint $p + \kappa t^2 b$. But $\rho(p + \kappa t^2 b) = -\kappa t^2 + o(t^2) > 0$, a contradiction.
 
 2. The number $L_\rho(p; w)$ is $\partial_\tau \bar\partial_\tau \rho(p + \tau w)$ at $\tau = 0$, by @eq:plsh-levi-map. With $\tau = \sigma + i\eta$ this is $\frac14$ of the sum of the second derivatives in $\sigma$ and $\eta$, which are $H(w)$ and $H(iw)$. If $w$ is a complex tangent vector, then $w$ and $iw$ are real tangent vectors. By part 1 both numbers are $\ge 0$.
 
@@ -155,7 +155,7 @@ By @lem:hart-tori the set $\omega$ is open, connected and not empty. By @thm:pls
 
 *Part 2.* Let $z \in \Omega$, and let $p$ satisfy $\lvert p_j \rvert \le \lvert z_j \rvert$ for all $j$. By @lem:hart-tori we may make the $\lvert z_j \rvert$ larger, so that $\lvert z_j \rvert > 0$ for all $j$. Let $s \in \omega$ be the point $s_j = \log \lvert z_j \rvert$.
 
-First, $s - h \in \omega$ for all $h \in [0, \infty)^n$. For $\Omega$ contains a polydisc with center 0, so there is a $q$ such that $\omega$ contains all points that are at most $q$ in each coordinate. Since $\omega$ is open, there are a small $\varepsilon > 0$ and an $s' \in \omega$ with $s = (1 - \varepsilon) s' + \varepsilon q$. So $s - h = (1 - \varepsilon) s' + \varepsilon (q - \frac1\varepsilon h)$ lies in the convex set $\omega$. So $\Omega$ contains each $p$ as above with $p_1 \cdots p_n \ne 0$.
+First, $s - h \in \omega$ for all $h \in [0, \infty)^n$. For $\Omega$ contains a polydisc with center 0, so there is a $q \in \mathbb{R}^n$ such that $\omega$ contains $q - h$ for all $h \in [0, \infty)^n$. Since $\omega$ is open, there are a small $\varepsilon > 0$ and an $s' \in \omega$ with $s = (1 - \varepsilon) s' + \varepsilon q$. So $s - h = (1 - \varepsilon) s' + \varepsilon (q - \frac1\varepsilon h)$ lies in the convex set $\omega$. So $\Omega$ contains each $p$ as above with $p_1 \cdots p_n \ne 0$.
 
 Now let $p_j = 0$ exactly for $j$ in a set $J \ne \emptyset$. Consider the discs
 $$ \varphi_\sigma(\zeta) , \qquad \text{with the coordinates } \sigma p_j \ (j \notin J) \ \text{ and } \ \sigma \zeta \lvert z_j \rvert \ (j \in J) , \qquad \sigma_0 \le \sigma \le 1 . $$
