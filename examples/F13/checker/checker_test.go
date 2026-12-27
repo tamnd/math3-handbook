@@ -108,10 +108,10 @@ func TestDerive(t *testing.T) {
 
 func TestProve(t *testing.T) {
 	for _, c := range []struct {
-		name string
-		f    *Fun
-		x, y int
-		want int
+		name  string
+		f     *Fun
+		x, y  int
+		want  int
 		lines int
 	}{{"add", Plus, 2, 2, 4, 10}, {"add", Plus, 20, 30, 50, 122}, {"mul", Times, 3, 4, 12, 74}, {"mul", Times, 6, 7, 42, 212},
 		{"pow", Pow, 2, 5, 32, 342}, {"pow", Pow, 2, 10, 1024, 8368}} {
