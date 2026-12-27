@@ -6894,6 +6894,7 @@ Words that need a choice:
 | good polydisc; order of a germ; monodromy | đa đĩa tốt; cấp của mầm; đơn đạo |
 | convex polygonal line; truncated series; initial part | đường gấp khúc lồi; chuỗi cắt cụt; phần đầu |
 | spherical shell; compact support; gluing of two solutions | vỏ cầu; giá compact; dán hai nghiệm |
+| compact exhaustion; affine function; spherical shell; slit disc; chronicle | phép vét cạn bằng các bao; hàm affine; vỏ cầu; đĩa bị rạch; bài biên niên sử |
 
 Terms that the plan homes, by chapter:
 
