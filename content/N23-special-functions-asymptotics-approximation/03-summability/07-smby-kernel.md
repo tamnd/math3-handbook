@@ -40,7 +40,7 @@ Four functions $\varphi$ on $[0, 7]$: Abel's $e^{-t}$, the function $\max(0, 1 -
 
 The third method has its own name. If $\sum_{n \ge 1} a_n \frac{n \varepsilon}{e^{n \varepsilon} - 1}$ converges for each $\varepsilon > 0$ and tends to $s$ as $\varepsilon \to 0+$, then $\sum_{n \ge 1} a_n$ is summable to $s$ by **Lambert summability**. With $x = e^{-\varepsilon}$ the factor is $\varepsilon \frac{n x^n}{1 - x^n}$, so a Lambert series appears:
 $$ \sum_{n=1}^{\infty} n a_n \frac{x^n}{1 - x^n} = \sum_{m=1}^{\infty} \Big( \sum_{d | m} d \, a_d \Big) x^m . $$ {#eq:smby-lambert-series}
-The inner sum is over the divisors of $m$, and this is why the method belongs to number theory. In @exr:smby-lambert it sums $\sum \frac{\mu(n)}{n}$, and Chapter 4 uses it for a proof of the prime number theorem. Riemann's function comes from the second difference quotient of a trigonometric series that is integrated twice.
+If the left side converges for each $x \in (0, 1)$, then $n a_n x^n \to 0$ for each such $x$, so the double series converges absolutely. The inner sum is over the divisors of $m$, and this is why the method belongs to number theory. In @exr:smby-lambert it sums $\sum \frac{\mu(n)}{n}$, and Chapter 4 uses it for a proof of the prime number theorem. Riemann's function comes from the second difference quotient of a trigonometric series that is integrated twice.
 
 ::: pitfall pit:smby-sinc (One power of sin t/t is not enough)
 The function $\varphi(t) = \frac{\sin t}{t}$ does not have bounded variation. On $[m \pi, (m + 1) \pi]$ with $m \ge 1$ it starts and ends with 0, and at the middle $|\varphi| = \frac{1}{(m + 1/2) \pi}$. So the variation is at least $\sum_m \frac{2}{(m + 1/2) \pi} = \infty$.
@@ -61,7 +61,7 @@ the mean of the one-sided limits $0$ and $1$. The table has the partial sum up t
 | 100 | $0.49670$ | $0.49852$ | $0.49710$ | $0.49417$ |
 | 1000 | $0.49997$ | $0.49984$ | $0.49971$ | $0.49942$ |
 
-All columns tend to $\frac12$, as @thm:smby-cutoff-regular says. The errors of the means are close to $0.29 \, \frac kN$. So for a convergent series a mean is often less exact than the partial sum. Its value is that it converges also where the partial sums do not. For each bounded $f$ with one-sided limits at $\theta$, Fejér's theorem gives the limit of the means with $k = 1$ (@thm:fejr-fejer). The partial sums can diverge there, even for a continuous $f$.
+All columns tend to $\frac12$, as @thm:smby-cutoff-regular says. For $k = 1$ and $k = 2$ the errors of the means are close to $0.29 \, \frac kN$. So for a convergent series a mean is often less exact than the partial sum. Its value is that it converges also where the partial sums do not. For each bounded integrable $f$ of period $2\pi$ with one-sided limits at $\theta$, Fejér's theorem gives the limit of the means with $k = 1$ (@thm:fejr-fejer). The partial sums can diverge there, even for a continuous $f$.
 :::
 
 ::: check chk:smby-kernel

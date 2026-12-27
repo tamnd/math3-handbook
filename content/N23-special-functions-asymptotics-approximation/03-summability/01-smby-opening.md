@@ -48,6 +48,6 @@ Why should we care about such sums at all? A convergent method can produce a div
 
 ::: check chk:smby-opening
 1. Find the sum of $1 - 2 + 4 - 8 + \cdots$ from the demands "linear" and "stable".
-2. Show that no regular, linear and stable rule gives a sum to $1 + 1 + 1 + \cdots$.
+2. Show that no linear and stable rule gives a sum to $1 + 1 + 1 + \cdots$.
 3. Compute the limit of the Cesàro means of $1 - 1 + 0 + 1 - 1 + 0 + \cdots$, and compare it with $\frac12$ and with $\frac23$.
 :::

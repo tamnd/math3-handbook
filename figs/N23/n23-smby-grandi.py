@@ -29,9 +29,9 @@ for _n in (1, 5, 20):
     _x = _n / (_n + 1)
     assert abs(math.fsum((-_x) ** k for k in range(2000)) - power(_n)) < 1e-12
 
-ALT = ("A picture over n from 0 to 20. Hollow circles jump between the heights 1 and 0. Dots start at 1 and come close "
-       "to the height 1/2, on it for each odd n and a little above it for each even n. Squares lie on the height 1/2 from "
-       "n = 1 on. A smooth curve falls from 1 toward 1/2.")
+ALT = ("A picture over n from 0 to 20. Hollow circles jump between the heights 1 and 0. Dots from n = 1 on come close "
+       "to the height 1/2, on it for each odd n and a little above it for each even n. Squares lie on the height 1/2 "
+       "from n = 1 on. A smooth curve falls from 1 toward 1/2.")
 
 
 @figure("n23-smby-grandi", size=(FULL * 0.85, 2.3), aspect="auto", alt=ALT)

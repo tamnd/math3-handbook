@@ -59,7 +59,7 @@ The methods of $A$ and $B$ are not stable. Without its first term the series is 
 
 | Arrow | Reason |
 | --- | --- |
-| convergence to $(C, k)$ and to $(C, l)$, $0 < k < l$ | @thm:smby-cesaro-inclusion |
+| convergence to $(C, k)$, and $(C, k)$ to $(C, l)$, $0 < k < l$ | @thm:smby-cesaro-inclusion |
 | $(C, l)$ to Abel | @thm:smby-cesaro-abel |
 | convergence to $(E, q)$ | @thm:smby-silverman-toeplitz |
 | $(E, q)$ to $(E, r)$, $0 < q < r$ | @exr:smby-euler-composition |

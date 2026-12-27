@@ -6,9 +6,9 @@ title: The number -1/12
 
 No method of this chapter sums $1 + 2 + 3 + \cdots$ so far. Still the number $-\frac{1}{12}$ is attached to this series in many places. In this section we say exactly what is true.
 
-The partial sum $\sum_{n \le N} n = \frac{N^2}{2} + \frac N2$ ends suddenly at $n = N$. We replace the sharp end by a smooth one. Let $\eta \colon [0, \infty) \to \mathbb{C}$ be a function with $\eta(0) = 1$ and with *compact support*: there is an $L$ with $\eta(x) = 0$ for $x \ge L$. For $N > 0$ the finite sum
+The partial sum $\sum_{n \le N} n = \frac{N^2}{2} + \frac N2$ ends suddenly at $n = N$. We replace the sharp end by a smooth one. Let $\eta \colon [0, \infty) \to \mathbb{C}$ be a function with a continuous derivative (one-sided at 0), with $\eta(0) = 1$ and with *compact support*: there is an $L$ with $\eta(x) = 0$ for $x \ge L$. For $N > 0$ the finite sum
 $$ \sum_{n=1}^{\infty} a_n \, \eta \Big( \frac nN \Big) $$ {#eq:smby-smooth-sum}
-is a **smooth cutoff sum** of the series. This is the mean of the last section with $\varepsilon = \frac1N$. For a convergent series it tends to the sum. For a divergent series it need not have a limit, but we can ask how it grows.
+is a **smooth cutoff sum** of the series. This is the mean of @sec:smby-kernel with $\varepsilon = \frac1N$. For a convergent series it tends to the sum: we apply @thm:smby-cutoff-regular to the real functions $\operatorname{Re} \eta$ and $\operatorname{Re} \eta + \operatorname{Im} \eta$. Both have the value 1 at 0, and they have bounded variation, since $\eta'$ is bounded and $\eta$ has compact support. For a divergent series it need not have a limit, but we can ask how it grows.
 
 ::: theorem thm:smby-smooth-cutoff (Smooth cutoff of the sum of all n) {lean="none: Mathlib has no Euler-Maclaurin formula with a remainder of order m"}
 Let $\eta \colon [0, \infty) \to \mathbb{C}$ have compact support, four continuous derivatives (one-sided at 0) and $\eta(0) = 1$. Then
@@ -52,7 +52,7 @@ $$ \sum_{n=1}^{\infty} n e^{-n/N} = \frac{1}{4 \sinh^2 \frac{1}{2N}} = N^2 - \fr
 For $N = 10$ and $N = 100$ the sum minus $N^2$ is $-0.0832917$ and $-0.0833329$. So $\sum n x^n$ tends to infinity as $x \to 1-$, in agreement with @pit:smby-abel-positive, and $-\frac{1}{12}$ is the constant term of its expansion in powers of $N$.
 
 ::: pitfall pit:smby-shift (The constant belongs to the function n, not to the list 1, 2, 3, ...)
-Start the numbering at 0 and write the same numbers as $\sum_{n \ge 0} (n + 1)$. The cutoff is now $\eta(\frac nN)$ at the number $n + 1$. By the Euler-Maclaurin formula
+Let $\eta$ be as in @thm:smby-smooth-cutoff. Start the numbering at 0 and write the same numbers as $\sum_{n \ge 0} (n + 1)$. The cutoff is now $\eta(\frac nN)$ at the number $n + 1$. By the Euler-Maclaurin formula
 $$ \sum_{n=0}^{\infty} (n + 1) \, \eta \Big( \frac nN \Big) = N^2 \int_0^\infty x \, \eta(x) \, dx + N \int_0^\infty \eta(x) \, dx + \frac{5}{12} + O \Big( \frac1N \Big) , $$
 because $\sum_{n \ge 0} \eta(\frac nN) = N \int_0^\infty \eta \, dx + \frac12 + O(\frac1N)$, and $\frac12 - \frac1{12} = \frac{5}{12}$. For $\eta = e^{-x}$ and $N = 100$ the sum is $10100.4175$. So the constant term changes when we move the series by one place. A sum of a convergent series does not do that.
 :::
@@ -73,7 +73,7 @@ Suppose that $1 + 1 + 1 + \cdots$ has the sum $t$. Without its first term it is 
 Suppose that $1 + 2 + 3 + \cdots$ has the sum $s$. By stability $2 + 3 + 4 + \cdots$ has the sum $s - 1$. The difference of the two series, term by term, is $1 + 1 + 1 + \cdots$, and by linearity it has the sum $-1$. But we saw that it has no sum.
 :::
 
-The proposition does not need that $M$ is regular. It covers Abel's method, the methods of Cesàro and Euler and every other method with these two properties, known or unknown. So the equation "$1 + 2 + 3 + \cdots = -\frac{1}{12}$" is false for every such notion of a sum. What is true are two other statements: $\zeta(-1) = -\frac{1}{12}$, where $\zeta$ is a holomorphic function that is not given by $\sum n^{-s}$ at $s = -1$, and @eq:smby-smooth-cutoff.
+The proposition does not need that $M$ is regular. It covers Abel's method, the methods of Cesàro and Euler and every other method with these two properties. The methods $(C, k)$ are stable because $A_{n+1}^k / A_n^k \to 1$. So the equation "$1 + 2 + 3 + \cdots = -\frac{1}{12}$" is false for every such notion of a sum. What is true are two other statements: $\zeta(-1) = -\frac{1}{12}$, where $\zeta$ is a holomorphic function that is not given by $\sum n^{-s}$ at $s = -1$, and @eq:smby-smooth-cutoff.
 
 There is a well-known calculation: let $S = 1 + 2 + 3 + \cdots$, subtract $4S = 0 + 4 + 0 + 8 + \cdots$, and find $1 - 2 + 3 - 4 + \cdots = -3S$, so $S = -\frac13 \cdot \frac14 = -\frac{1}{12}$. The step with the zeros is not allowed, as in @pit:smby-zeros. For the zeta function the step is right, because $2 \cdot 2^{-s} \zeta(s) = 2 \sum (2n)^{-s}$ holds for $\operatorname{Re} s > 1$ and continues to the whole plane. At $s = -1$ it says $(1 - 4) \, \zeta(-1) = \frac14$.
 

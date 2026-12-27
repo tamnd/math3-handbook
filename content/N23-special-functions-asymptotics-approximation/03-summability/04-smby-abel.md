@@ -10,7 +10,7 @@ and the weights $(1 - x) x^n$ on the right are positive with the sum 1 for $0 < 
 
 Abel's method is regular. This is Abel's theorem (@thm:abel). N1 proves it for real series, and we apply it to $\sum \operatorname{Re} a_n$ and $\sum \operatorname{Im} a_n$. It also follows from @eq:smby-abel-partial with the first half of @thm:smby-silverman-toeplitz.
 
-There is a simple reason why Abel's method often gives a natural number. If $f(x) = \sum a_n x^n$ has a holomorphic continuation to a neighborhood of $x = 1$, then the Abel sum exists, and it is $f(1)$. For $\sum (-1)^n x^n$ the continuation is $\frac{1}{1 + x}$. It has a pole at $-1$, so the series diverges at $x = 1$. But the function is not disturbed at 1. The next theorem uses this for a large family.
+There is a simple reason why Abel's method often gives a natural number. If $f(x) = \sum a_n x^n$ converges for $|x| < 1$ and has a holomorphic continuation to a neighborhood of $x = 1$, then the Abel sum exists, and it is the value of the continuation at 1. For $\sum (-1)^n x^n$ the continuation is $\frac{1}{1 + x}$. It has a pole at $-1$, so the series diverges at $x = 1$. But the function is not disturbed at 1. The next theorem uses this for a large family.
 
 ## The alternating zeta series
 

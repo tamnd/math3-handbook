@@ -5,7 +5,7 @@ title: Summability methods
 The series $1 - 1 + 1 - 1 + \cdots$ has the partial sums $1, 0, 1, 0, \dots$, so it has no sum. But a calculation that uses it often gives the right answer if we put the value $\frac12$ in its place. @fig:smby-grandi shows three reasons for this number. The means of the first partial sums tend to $\frac12$. The means with binomial weights are equal to $\frac12$ from the second one on. And the sums of the power series $1 - x + x^2 - \cdots$ tend to $\frac12$ when $x$ tends to 1 from the left.
 
 ::: figure fig:smby-grandi {fig=n23-smby-grandi width=0.85}
-The series $1 - 1 + 1 - 1 + \cdots$. Hollow circles: the partial sums $s_n$ for $0 \le n \le 20$. Dots: the means $\frac{1}{n + 1}(s_0 + \dots + s_n)$. Squares: the means $2^{-n} \sum_k \binom nk s_k$, which are $\frac12$ for $n \ge 1$. Solid curve: the power series $\frac{1}{1 + x}$ at $x = 1 - \frac{1}{n + 1}$.
+The series $1 - 1 + 1 - 1 + \cdots$. Hollow circles: the partial sums $s_n$ for $0 \le n \le 20$. Dots: the means $\frac{1}{n + 1}(s_0 + \dots + s_n)$; at $n = 0$ the circle covers the dot. Squares: the means $2^{-n} \sum_k \binom nk s_k$, which are $\frac12$ for $n \ge 1$. Solid curve: the power series $\frac{1}{1 + x}$ at $x = 1 - \frac{1}{n + 1}$.
 :::
 
 This chapter studies such rules. A good rule must give each convergent series its old sum. For rules that take means with the entries of a matrix, a theorem of Silverman and Toeplitz says exactly when this is true, and its proof needs the theorem of Banach and Steinhaus.
