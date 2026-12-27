@@ -1,7 +1,7 @@
 ---
 title: Giống và sự phân loại các mặt
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/05-ggb-genus.md
-source_hash: "6066668b"
+source_hash: "5e159302"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Các phép đếm trên các mặt voxel trong @sec:ggb-discrete cho thấy cùn
 
 ## Sự phân loại
 
-Có phải mọi mặt compact là một mặt cầu có gắn quai? Đúng vậy, và khẳng định này là **định lý phân loại mặt compact**. Nó được tìm ra vào thế kỷ mười chín, bởi Möbius [@mobius1863] cùng những người khác. Ta phát biểu nó, và chứng minh nằm trong Cuốn G5.
+Có phải mọi mặt compact là một mặt cầu có gắn quai? Đúng vậy, và khẳng định này là **định lý phân loại mặt compact**. Nó được tìm ra vào thế kỷ mười chín, bởi Möbius [@mobius1863] cùng những người khác. Ta phát biểu nó không kèm chứng minh. Cuốn G5 chứng minh rằng các mặt như vậy đồng phôi với nhau (@cor:cw-distinct-surfaces). Cuốn G9 chứng minh rằng chúng vi phôi với nhau (@thm:hndl-surfaces).
 
 ::: theorem thm:ggb-classification (Phân loại các mặt compact)
 Mọi mặt compact liên thông trong $\mathbb{R}^3$ có một giống $g \ge 0$. Hai mặt compact liên thông trong $\mathbb{R}^3$ vi phôi với nhau khi và chỉ khi chúng có cùng giống, hay tương đương, cùng đặc trưng Euler.

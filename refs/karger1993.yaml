@@ -1,0 +1,11 @@
+key: karger1993
+type: inproceedings
+authors: [David R. Karger]
+title: Global min-cuts in RNC, and other ramifications of a simple min-cut algorithm
+booktitle: Proceedings of the Fourth Annual ACM-SIAM Symposium on Discrete Algorithms (SODA)
+publisher: SIAM
+year: 1993
+pages: 21-30
+url: https://zbmath.org/0801.68124
+open: false
+note: A randomized algorithm that finds all minimum cuts of an undirected graph with weights, with results on the number of cuts and on approximate minimum cuts.

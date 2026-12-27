@@ -34,6 +34,6 @@ Chương 1: @def:entr-entropy, @lem:entr-gibbs, @thm:entr-bounds, @def:entr-cond
 
 Như trong Chương 1, mọi tập $\mathcal{X}, \mathcal{Y}, \mathcal{Z}, \mathcal{U}$ đều hữu hạn và không rỗng, một phân phối trên $\mathcal{X}$ là một hàm $p \ge 0$ với $\sum_x p(x) = 1$, và $\log$ là lôgarit cơ số $2$. Ta viết $\ln$ cho lôgarit tự nhiên. Giá của $p$ là tập tất cả các $x$ với $p(x) > 0$. Phân phối đồng thời của $(X, Y)$ là $P_{XY}$, còn $P_X$ và $P_Y$ là các phân phối biên của nó. Từ $(x_1, \ldots, x_n)$ được viết là $x^n$, và $p^n$ là phân phối của $n$ mẫu độc lập lấy từ $p$.
 
-Một kênh $W$ từ $\mathcal{X}$ đến $\mathcal{Y}$ cho mỗi đầu vào $x$ một phân phối $W_x$ trên $\mathcal{Y}$, với $W_x(y) = W(y \mid x)$. Nếu đầu vào có phân phối $p$, thì đầu ra có phân phối $pW$ với $(pW)(y) = \sum_x p(x) W_x(y)$. Kênh đối xứng nhị phân với nhiễu $p$ đảo một bit với xác suất $p$. Với hai xác suất $a$ và $b$ ta viết $a * b = a(1 - b) + b(1 - a)$. Đây là xác suất để đúng một trong hai biến cố độc lập có các xác suất này xảy ra.
+Một kênh $W$ từ $\mathcal{X}$ đến $\mathcal{Y}$ cho mỗi đầu vào $x$ một phân phối $W_x$ trên $\mathcal{Y}$, với $W_x(y) = W(y \mid x)$. Nếu đầu vào có phân phối $p$, thì đầu ra có phân phối $pW$ với $(pW)(y) = \sum_x p(x) W_x(y)$. Kênh nhị phân đối xứng với nhiễu $p$ đảo một bit với xác suất $p$. Với hai xác suất $a$ và $b$ ta viết $a * b = a(1 - b) + b(1 - a)$. Đây là xác suất để đúng một trong hai biến cố độc lập có các xác suất này xảy ra.
 
 Các chương trình của chương nằm trong `examples/P5/divergence/`.

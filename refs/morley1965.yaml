@@ -1,0 +1,13 @@
+key: morley1965
+type: article
+authors: [Michael Morley]
+last_names: [Morley]
+title: Categoricity in power
+venue: Transactions of the American Mathematical Society
+volume: 114
+issue: 2
+pages: 514-538
+year: 1965
+doi: 10.1090/S0002-9947-1965-0175782-0
+open: true
+note: Proves that a complete theory in a countable language that is categorical in one uncountable power is categorical in every uncountable power.

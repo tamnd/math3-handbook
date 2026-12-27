@@ -1,0 +1,6 @@
+# The labels of figs/D14/d14-bqpc-grover.py in Vietnamese.
+after the question: sau câu hỏi
+after one step: sau một bước
+probability: xác suất
+alt:
+  d14-bqpc-grover: "Bên trái, một cung tròn màu xám với một trục ngang và một trục đứng, đầu trục đứng có nhãn w. Ba mũi tên bắt đầu ở tâm và kết thúc trên cung. Mũi tên màu đen u tạo một góc nhỏ theta phía trên trục ngang. Mũi tên thứ hai, cũng màu đen, là ảnh đối xứng của nó phía dưới trục, với chữ sau câu hỏi. Mũi tên thứ ba có màu, tạo góc 3 theta phía trên trục, và có chữ sau một bước. Góc giữa mũi tên u và mũi tên có màu được ghi là 2 theta. Bên phải, các chấm có màu cho các bước t = 0 đến 50 với xác suất từ 0 đến 1. Các chấm đi lên từ gần 0 tại t = 0 đến gần 1 tại t = 25, ở đó có một đường nét đứt đi xuống trục, và lại đi xuống gần 0 tại t = 50."

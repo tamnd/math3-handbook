@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/D1-discrete-mathematics/16-asymptotics/notes.md
-source_hash: "13afb7db"
+source_hash: "5302b9c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ S. Cook định nghĩa tính NP-đầy đủ năm 1971 [@cook1971], và L. Levin
 
 ## Đi tiếp từ đây
 
-C2 Thuật toán tiếp nối chương này. Nó trình bày thêm các phương pháp sắp xếp, đống và các cấu trúc dữ liệu khác, các thuật toán đồ thị như cây khung nhỏ nhất và luồng, quy hoạch động, và các lớp P và NP với các phép quy dẫn giữa các bài toán. N1 Giải tích định nghĩa giới hạn một cách tổng quát, các ký hiệu $o$ và $O$ gần một điểm, và chứng minh công thức Stirling.
+D12 Thuật toán tiếp nối chương này. Nó trình bày thêm các phương pháp sắp xếp, đống và các cấu trúc dữ liệu khác, các thuật toán đồ thị như cây khung nhỏ nhất và luồng, quy hoạch động, và các lớp P và NP với các phép quy dẫn giữa các bài toán. N1 Giải tích định nghĩa giới hạn một cách tổng quát, các ký hiệu $o$ và $O$ gần một điểm, và chứng minh công thức Stirling.
 
 ## Sách khác
 
