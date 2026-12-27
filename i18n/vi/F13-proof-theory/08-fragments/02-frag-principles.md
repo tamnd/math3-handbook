@@ -33,7 +33,7 @@ $$ A(0) \wedge \forall x \, \bigl( A(x) \rightarrow A(S(x)) \bigr) \rightarrow \
 cho mỗi công thức bị chặn $A(x)$, và công thức này có thể có thêm các biến tự do khác. Đối với một lớp công thức $\Gamma$:
 
 1. **Quy nạp Σₙ** là lược đồ @eq:frag-induction cho mọi $A$ thuộc $\Sigma_n$. Lý thuyết $\mathsf{I}\Sigma_n$ là $\mathsf{I}\Sigma_0$ cùng với lược đồ này, và $\mathsf{I}\Pi_n$ là $\mathsf{I}\Sigma_0$ cùng với lược đồ cho $\Pi_n$.
-2. **Nguyên lý số nhỏ nhất cho một lớp công thức** $\Gamma$ là lược đồ
+2. **Nguyên lý số nhỏ nhất** cho một lớp công thức $\Gamma$ là lược đồ
 $$ \exists x \, A(x) \rightarrow \exists x \, \bigl( A(x) \wedge \forall y < x \; \neg A(y) \bigr) $$ {#eq:frag-least}
 cho mọi $A$ thuộc $\Gamma$. Các lý thuyết $\mathsf{L}\Sigma_n$ và $\mathsf{L}\Pi_n$ là $\mathsf{I}\Sigma_0$ cùng với lược đồ này cho $\Sigma_n$ và cho $\Pi_n$.
 :::
