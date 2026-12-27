@@ -73,6 +73,16 @@ In @ex:momt-torus and @ex:momt-cpn-simplex the bound is reached. Then the orbits
 Let $\mathcal{O}$ be the orbit of $\operatorname{diag}(3, 1, 0)$, a manifold of dimension $6$. Its matrices are $A = U\operatorname{diag}(3, 1, 0)\,U^*$ with $U \in U(3)$. The entry $a_{jj} = \sum_k \lvert u_{jk}\rvert^2\lambda_k$ is a mean of the eigenvalues, with weights from the row $j$ of $U$. This Go function computes the diagonal:
 
 ```go file=examples/G16/moment/moment.go region=diagonal
+// Diagonal returns the diagonal of u diag(spec) u* for a unitary matrix u.
+func Diagonal(u [][]complex128, spec []float64) []float64 {
+    d := make([]float64, len(u))
+    for j, row := range u {
+        for k, z := range row {
+            d[j] += (real(z)*real(z) + imag(z)*imag(z)) * spec[k]
+        }
+    }
+    return d
+}
 ```
 
 By @prop:momt-diagonal the diagonal is $\frac1\pi$ times the moment map of a torus. It lies in the plane $a_{11} + a_{22} + a_{33} = 4$. @fig:momt-cloud shows the diagonals of 2000 random matrices. The six fixed points have as diagonals the permutations of $(3, 1, 0)$, and these are the corners of a hexagon.
