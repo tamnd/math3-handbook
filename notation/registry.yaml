@@ -3543,6 +3543,8 @@ symbols:
         meaning: 'the Dehn function of a finite presentation'
       - scope: C7
         meaning: 'the set of the edges with exactly one end in a set U of vertices, as \delta(U)'
+      - scope: F13/06-independence
+        meaning: 'the largest exponent whose coefficients in two codes of ordinals differ, as \delta(\alpha, \beta)'
       - scope: C7/03-paths-trees
         meaning: 'the distance from the vertex s to the vertex v, as \delta(s, v); the set of the edges between different classes of a partition, as \delta(\mathcal{P}); the set of the edges with exactly one end in U, as \delta(U)'
   - latex: '\Delta(.)'
@@ -5558,6 +5560,9 @@ symbols:
   - latex: '\operatorname{inv}(.)'
     meaning: the number of inversions of a permutation p, as inv(p)
     volume: D11
+    local:
+      - scope: F13/06-independence
+        meaning: 'the least h for which the binary length taken h times gives at most 2, as \operatorname{inv}(i)'
   # T1 Elementary Number Theory, Chapter 1
   - latex: '\mathbb{Z}/n\mathbb{Z}'
     meaning: the integers modulo n, the residue classes modulo n with their sum and product
@@ -19209,6 +19214,29 @@ symbols:
   - latex: '\mathrm{Rfn}_T'
     meaning: 'the reflection principle for a theory T: a program that stops by a proof in T stops'
     concept: arithmetic-reflection-principle
+    volume: F13
+  # F13 Proof Theory, Chapter 6
+  - latex: 'o_b(m)'
+    meaning: 'the ordinal that comes out if the hereditary form of m in base b has \omega in the place of b'
+    concept: goodstein-sequence
+    volume: F13
+  - latex: 'B_b(m)'
+    meaning: 'the number that comes out if the hereditary form of m in base b has b + 1 in the place of b'
+    concept: goodstein-sequence
+    volume: F13
+  - latex: 'v_c(\alpha)'
+    meaning: 'the number that comes out if c stands in the place of \omega in the Cantor normal form of \alpha'
+    volume: F13
+  - latex: 'K(\alpha)'
+    meaning: 'the largest coefficient in the Cantor normal form of \alpha, also inside the exponents'
+    volume: F13
+  - latex: 'B_\alpha(n)'
+    meaning: 'the stage at which the hydra battle ends that starts at stage n with the ordered hydra of \alpha, if the head on the right is always cut'
+    concept: hydra-game
+    volume: F13
+  - latex: '[n, N] \to_* (m)^k_c'
+    meaning: 'each colouring of the subsets of size k of the numbers from n to N with c colours has a relatively large homogeneous set with at least m members'
+    concept: paris-harrington-principle
     volume: F13
   # F8 Model Theory, Chapter 2
   - latex: '[X]^k'
