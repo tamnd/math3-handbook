@@ -26,9 +26,9 @@ ALT = ("A zigzag line over t from 0 to 2 pi with three periods. It rises and fal
 
 @figure("n23-jkbn-favard", size=(4.77, 1.9), aspect="auto", alt=ALT)
 def favard(c):
-    c.axes(0, 6.4, -0.72, 0.68, xlabel="t", ylabel="", xticks=[(0, "0"), (2 * math.pi / 3, r"\frac{2\pi}{3}"), (4 * math.pi / 3,
-           r"\frac{4\pi}{3}"), (2 * math.pi, r"2\pi")], yticks=[(-H, r"-\frac{\pi}{6}"), (0, "0"), (H, r"\frac{\pi}{6}")],
-           over=0.06, zero="", origin=(0, -0.72))
+    c.axes(0, 6.4, -0.72, 0.68, xlabel="t", ylabel="", xticks=[0, 4 * H, 8 * H, 12 * H],
+           xticklabels=["0", r"\tfrac{2\pi}{3}", r"\tfrac{4\pi}{3}", r"2\pi"], yticks=[-H, 0, H],
+           yticklabels=[r"-\tfrac{\pi}{6}", "0", r"\tfrac{\pi}{6}"], over=0.06, zero="", origin=(0, -0.72))
     c.segment((0, 0), (6.4, 0), color="muted", width=0.4)
     for s in (-1, 1):
         c.segment((0, s * H), (2 * math.pi, s * H), color="muted", width=0.4)

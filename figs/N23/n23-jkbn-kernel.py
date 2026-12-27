@@ -45,7 +45,7 @@ def kernel(left, right):
     P = math.pi
     for c in (left, right):
         c.axes(0, 6.4, -1.68, 1.62, xlabel="t", ylabel="", yticks=[-1, 0, 1], over=0.12, zero="", origin=(0, -1.68),
-               xticks=[(0, "0"), (P / 2, r"\frac{\pi}{2}"), (P, r"\pi"), (3 * P / 2, r"\frac{3\pi}{2}"), (2 * P, r"2\pi")])
+               xticks=[0, P / 2, P, 3 * P / 2, 2 * P], xticklabels=["0", r"\tfrac{\pi}{2}", r"\pi", r"\tfrac{3\pi}{2}", r"2\pi"])
         c.segment((0, 0), (6.4, 0), color="muted", width=0.4)
     left.segment((0, P / 2), (2 * P, -P / 2), color="ink", width=0.6)
     left.function(tau, 0, 2 * P, n=300, color="series1", width=1.6)

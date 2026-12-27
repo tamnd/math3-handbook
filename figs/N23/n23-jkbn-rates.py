@@ -38,7 +38,7 @@ ALT = ("The logarithm of the error over the logarithm of n, for n from 2 to 32. 
 @figure("n23-jkbn-rates", size=(4.77, 2.9), aspect="auto", alt=ALT)
 def rates(c):
     L = math.log10
-    c.axes(0.2, 1.56, -5, 0, xlabel="n", ylabel=r"\log_{10}", xticks=[(L(n), str(n)) for n in (2, 4, 8, 16, 32)],
+    c.axes(0.2, 1.56, -5, 0, xlabel="n", ylabel=r"\log_{10}", xticks=[L(n) for n in (2, 4, 8, 16, 32)], xticklabels=["2", "4", "8", "16", "32"],
            yticks=[-4, -3, -2, -1, 0], over=0.12, zero="", origin=(0.2, -5))
     for data, color in ((ABS, "series1"), (ROOT, "series3"), (CUBE, "series1")):
         pts = [(L(n), L(e)) for n, e in sorted(data.items()) if n <= 32]

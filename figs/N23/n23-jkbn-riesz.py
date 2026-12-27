@@ -28,7 +28,7 @@ ALT = ("Eight vertical bars with dots at their ends over the distance from 0 to 
 def riesz(c):
     P = math.pi
     c.axes(0, 6.4, -1.9, 1.85, xlabel="", ylabel="", yticks=[-1, 0, 1], over=0.12, zero="", origin=(0, -1.9),
-           xticks=[(0, "0"), (P / 2, r"\frac{\pi}{2}"), (P, r"\pi"), (3 * P / 2, r"\frac{3\pi}{2}"), (2 * P, r"2\pi")])
+           xticks=[0, P / 2, P, 3 * P / 2, 2 * P], xticklabels=["0", r"\tfrac{\pi}{2}", r"\pi", r"\tfrac{3\pi}{2}", r"2\pi"])
     c.segment((0, 0), (6.4, 0), color="muted", width=0.4)
     for t, y in zip(TS, CS):
         c.segment((t, 0), (t, y), color="series1", width=1.3)
