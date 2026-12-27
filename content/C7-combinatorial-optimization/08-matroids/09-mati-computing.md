@@ -72,7 +72,7 @@ A Hamiltonian path of $G$, with one of its two directions, gives $n - 1$ arcs th
 
 The new problem is still in the class of @def:gopt-problem, and we can use the bound of any two of the three matroids. A round trip through all vertices, without one of its arcs, is a common independent set of the three matroids in the proof. Take any two of them. If no cost is negative, the cost of a cheapest common independent set of $n - 1$ arcs is a lower bound for the travelling salesman problem. But an exact answer for all three in polynomial time would give P = NP.
 
-The border also shows in the numbers. If no weight is negative and we always add a heaviest possible element, we get at least half of the optimum for two matroids (@exr:mati-greedy-half), and in the same way at least one third for three.
+The border also shows in the numbers. Let no weight be negative. If we always add a heaviest possible element, we get at least half of the optimum for two matroids (@exr:mati-greedy-half), and in the same way at least one third for three.
 
 ## Matroid parity
 
