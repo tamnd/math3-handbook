@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/F8-model-theory/02-compactness-uses/notes.md
-source_hash: "c9c35d63"
+source_hash: "07d21084"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,6 @@ Chương 11 dựng các mô hình từ các dãy không phân biệt được. F
 
 ## Sách khác
 
-- [@marker2002, Mục 2.1 đến 2.4]: tính compact, các xích và những ví dụ đầu tiên; Mục 5.1 và 5.2 có các định lý về phân hoạch và các dãy không phân biệt được.
-- [@tentziegler2012, Chương 2 và 3]: tính compact và các định lý bảo toàn, trình bày ngắn gọn; Mục 5.1 có các dãy không phân biệt được.
-- [@hodges1993, Chương 6]: phép hợp nhất, sự bảo toàn và phép nội suy; Chương 11 có các dãy không phân biệt được.
+- Tính compact, các xích và những ví dụ đầu tiên [@marker2002, Mục 2.1 đến 2.4]; Mục 5.1 và 5.2 có các định lý về phân hoạch và các dãy không phân biệt được.
+- Tính compact và các định lý bảo toàn, trình bày ngắn gọn [@tentziegler2012, Chương 2 và 3]; Mục 5.1 có các dãy không phân biệt được.
+- Phép hợp nhất, sự bảo toàn và phép nội suy [@hodges1993, Chương 6]; Chương 11 có các dãy không phân biệt được.

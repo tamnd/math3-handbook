@@ -1,0 +1,12 @@
+key: kac1954
+type: article
+authors: [Mark Kac]
+title: Toeplitz matrices, translation kernels and a related problem in probability theory
+journal: Duke Mathematical Journal
+volume: 21
+number: 3
+year: 1954
+pages: 501-509
+doi: 10.1215/s0012-7094-54-02149-3
+open: false
+note: Proves the strong limit theorem with a counting argument from probability, and the analogue for the determinants of integral equations with a kernel k(x - y) on long intervals.
