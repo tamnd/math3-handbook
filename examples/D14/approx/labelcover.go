@@ -17,7 +17,7 @@ type Game struct {
 // region labels
 
 // Best returns the largest number of satisfied edges and labels that reach it. It tries all labels
-// of the right side. For fixed labels there, each left vertex can take its best label alone.
+// of the right side. For fixed labels there, each left vertex takes its own best label.
 func (g Game) Best() (most int, left, right []int) {
 	most = -1
 	r := make([]int, g.Right)
