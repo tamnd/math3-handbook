@@ -1,0 +1,22 @@
+code: F8
+title: Model Theory
+slug: model-theory
+level: graduate
+year: 5
+budget: 540
+prerequisites: [F2, F3, A5]
+lean_lib: F8
+chapters:
+  - 01-structures-theories
+  - 02-compactness-uses
+  - 03-ultraproducts
+  - 04-quantifier-elimination
+  - 05-algebraically-closed-fields
+  - 06-real-closed-fields
+  - 07-types-saturation
+  - 08-omitting-types
+  - 09-fraisse-limits
+  - 10-morley-rank
+  - 11-morley-theorem
+  - 12-stability-forking
+  - 13-o-minimality
