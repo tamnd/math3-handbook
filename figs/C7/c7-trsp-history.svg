@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.32pt" height="186.86pt" viewBox="0 0 375.32 186.86">
 <!-- figure c7-trsp-history from figs/C7/c7-trsp-history.py, function history; fig:trsp-history -->
-<metadata id="m3-figure">{"name": "c7-trsp-history", "source": "figs/C7/c7-trsp-history.py", "function": "history", "labels": ["fig:trsp-history"], "sha256": "268fd3bac399c5c4eb8a9e4a6ecf4af41d83af17adcc13269d0a22e475dd2ab9", "alt": "A diagram with the years 1976 to 2026 on the horizontal axis and the gain on a logarithmic vertical axis with the marks 10^-36, 10^-24, 10^-12 and 1. A dashed line at the bottom, marked 3/2, goes from 1976 to 2021. Two filled squares are at 10^-36 in 2021 and at 2.18 times 10^-34 in 2024. A hollow circle is at 2.78 times 10^-18 in 2026. A dotted horizontal line at the top is at 1/6."}</metadata>
+<metadata id="m3-figure">{"name": "c7-trsp-history", "source": "figs/C7/c7-trsp-history.py", "function": "history", "labels": ["fig:trsp-history"], "sha256": "861bbe6040c133da7ac07b58c81181594cb7a9bb860bd9a86ac8fa4b195044f2", "alt": "A diagram with the years 1976 to 2026 on the horizontal axis and the gain on a logarithmic vertical axis with the marks 10^-36, 10^-24, 10^-12 and 1. A dashed line at the bottom, marked 3/2, goes from 1976 to 2021. Two filled squares are at 10^-36 in 2021 and at 2.18 times 10^-34 in 2024. A hollow circle is at 2.78 times 10^-18 in 2026. A dotted horizontal line at the top is at 1/6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
