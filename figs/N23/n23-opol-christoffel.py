@@ -34,7 +34,6 @@ ALT = ("Three wavy curves over the interval from -1 to 1 that follow a dashed ha
 @figure("n23-opol-christoffel", size=(FULL * 0.8, 2.5), aspect="auto", alt=ALT)
 def christoffel(c):
     c.axes(-1, 1, 0, 3.5, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[1, 2], over=0.1, zero="0")
-    c.label((0, math.pi), r"\pi", pos="above left", size="footnotesize", gap=8)
     pts = [(math.cos(math.pi * k / 200), limit(math.cos(math.pi * k / 200))) for k in range(201)]
     c.curve(pts, color="ink", width=0.9, dash="dashed")
     for n, col, x, at in ((5, "series1", 0.28, (0.34, 3.5)), (10, "series2", 0.57, (0.68, 3.1)), (20, "series3", -0.7, (-0.8, 2.9))):

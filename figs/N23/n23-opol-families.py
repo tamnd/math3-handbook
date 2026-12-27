@@ -56,9 +56,10 @@ ALT = ("Three panels. Left: a wave from -1 to 1 with five zeros, and a dashed ho
 
 @figure("n23-opol-families", size=(FULL, 2.2), aspect="auto", alt=ALT, panels=3)
 def families(a, b, c):
-    a.axes(-1, 1, -1.1, 1.25, xlabel="x", ylabel="", xticks=[-1, 1], xticklabels=["", ""], yticks=[], over=0.3, zero="")
+    a.axes(-1, 1, -1.1, 1.25, xlabel="", ylabel="", xticks=[-1, 1], xticklabels=["", ""], yticks=[], over=0.3, zero="")
     a.label((-1, 0), "-1", pos="above left", size="footnotesize")
     a.label((1, 0), "1", pos="below right", size="footnotesize")
+    a.label((1.3, 0), "x", pos="right", gap=2)
     a.segment((-1, 1), (1, 1), color="series2", width=0.9, dash="dashed")
     a.function(p5, -1, 1, n=160, color="series1", width=1.2)
     a.points([(x, 0) for x in ZP], color="ink", r=1.6)

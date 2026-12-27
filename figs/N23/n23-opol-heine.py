@@ -35,7 +35,7 @@ ALT = ("Four waves that start with the value 1 at 0 and go down to a first minim
 
 @figure("n23-opol-heine", size=(FULL * 0.85, 2.4), aspect="auto", alt=ALT)
 def heine(c):
-    c.axes(0, 10, -0.5, 1, xlabel="", ylabel="", xticks=[2, 4, 6, 8, 10], yticks=[-0.4, 0.4, 1], over=0.1, zero="", halo="x8")
+    c.axes(0, 10, -0.5, 1, xlabel="", ylabel="", xticks=[2, 4, 6, 8, 10], yticks=[-0.4, 0.4, 1], over=0.1, zero="", bare="x8")
     c.label((10.1, 0), "z", pos="right", gap=2)
     for n, col in ((5, "series1"), (10, "series2"), (40, "series3")):
         c.function(lambda z, n=n: f(n, z), 0, 10, n=250, color=col, width=1.2)
