@@ -1,0 +1,12 @@
+key: prooszalka2003
+type: article
+authors: [John Proos, Christof Zalka]
+title: "Shor's discrete logarithm quantum algorithm for elliptic curves"
+journal: Quantum Information and Computation
+volume: 3
+number: 4
+year: 2003
+pages: 317-344
+url: https://arxiv.org/abs/quant-ph/0301141
+open: true
+note: Works out the steps and the number of qubits of Shor's algorithm for the group of an elliptic curve over a prime field.

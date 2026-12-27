@@ -1,7 +1,7 @@
 ---
 title: Hàm ngược
 source: content/F1-proofs/05-functions/05-inverse-functions.md
-source_hash: "d90e3c46"
+source_hash: "edce2110"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Hàm $f(x) = 3x + 2$ nhân với 3 rồi cộng thêm 2. Để đảo ngược n
 Cho $f \colon A \to B$. Một hàm $g \colon B \to A$ là một **hàm ngược** của $f$ nếu
 $$ g \circ f = \operatorname{id}_A \qquad\text{và}\qquad f \circ g = \operatorname{id}_B , $$
 tức là $g(f(a)) = a$ với mỗi $a \in A$ và $f(g(b)) = b$ với mỗi $b \in B$. Một hàm có hàm ngược được gọi là khả nghịch.
+:::
+
+::: lean def:inverse-function
 :::
 
 Cần cả hai đẳng thức. Đẳng thức thứ nhất nói rằng $g$ đảo ngược $f$. Đẳng thức thứ hai nói rằng $f$ đảo ngược $g$. Với $f(x) = 3x + 2$ và $g(y) = \tfrac{y - 2}{3}$, ta kiểm tra cả hai:
@@ -60,6 +63,9 @@ $$ (f^{-1} \circ g^{-1}) \circ (g \circ f) = f^{-1} \circ (g^{-1} \circ g) \circ
 và tương tự $(g \circ f) \circ (f^{-1} \circ g^{-1}) = \operatorname{id}_C$. Vì hàm ngược là duy nhất, nó bằng $f^{-1} \circ g^{-1}$.
 :::
 
+::: lean prop:fun-inverse-composite
+:::
+
 Bạn đi tất rồi đi giày. Để làm ngược lại, bạn cởi giày trước rồi mới cởi tất. Thứ tự bị đảo lại, như trong mệnh đề.
 
 ## Nghịch đảo trái và nghịch đảo phải
@@ -68,6 +74,9 @@ Một hàm không phải là song ánh thì không có hàm ngược. Nhưng nó
 
 ::: definition def:left-inverse (Nghịch đảo trái và nghịch đảo phải)
 Cho $f \colon A \to B$. Một hàm $g \colon B \to A$ là một **nghịch đảo trái** của $f$ nếu $g \circ f = \operatorname{id}_A$. Một hàm $h \colon B \to A$ là một **nghịch đảo phải** của $f$ nếu $f \circ h = \operatorname{id}_B$.
+:::
+
+::: lean def:left-inverse
 :::
 
 Chữ “trái” chỉ vị trí của $g$ trong $g \circ f$. Một hàm ngược vừa là nghịch đảo trái vừa là nghịch đảo phải.
@@ -82,6 +91,9 @@ Cho $f \colon A \to B$.
 ::: proof
 1. Gọi $g$ là một nghịch đảo trái, và cho $f(a) = f(a')$. Khi đó $a = g(f(a)) = g(f(a')) = a'$.
 2. Gọi $h$ là một nghịch đảo phải, và lấy $b \in B$. Khi đó $a = h(b)$ thỏa mãn $f(a) = f(h(b)) = b$.
+:::
+
+::: lean prop:left-inverse-injective
 :::
 
 Đây là hai nửa của phần đầu trong chứng minh của @thm:bijective-iff-inverse. Các mệnh đề đảo cũng đúng, với một điều kiện và một ý tưởng mới. @fig:left-right-inverse vẽ cả hai.

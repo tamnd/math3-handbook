@@ -1,7 +1,7 @@
 ---
 title: Thứ tự bộ phận và thứ tự toàn phần
 source: content/F1-proofs/06-relations/06-orders-hasse.md
-source_hash: "aee87515"
+source_hash: "ffb857ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Hai phần tử $a$ và $b$ của một tập sắp thứ tự bộ phận là s
 Một **thứ tự toàn phần** trên $A$ là một thứ tự bộ phận trong đó hai phần tử bất kỳ đều so sánh được: với mọi $a, b \in A$, $a \preceq b$ hoặc $b \preceq a$. Một thứ tự toàn phần còn được gọi là một thứ tự tuyến tính.
 :::
 
+::: lean def:total-order
+:::
+
 Các thứ tự $\leq$ trên các tập số và thứ tự từ điển là toàn phần. Quan hệ bao hàm trên $\mathcal{P}(X)$ không toàn phần khi $X$ có ít nhất hai phần tử. Quan hệ chia hết trên các số nguyên dương không toàn phần, vì 2 và 3 không so sánh được. Trong một cây phả hệ, hai anh em họ không so sánh được.
 
 ## Biểu đồ Hasse
@@ -43,6 +46,9 @@ Các thứ tự $\leq$ trên các tập số và thứ tự từ điển là to�
 
 ::: definition def:hasse-diagram (Biểu đồ Hasse)
 Cho $\preceq$ là một thứ tự bộ phận trên một tập hữu hạn $A$. Một phần tử $b$ phủ $a$ nếu $a \prec b$ và không có $c$ nào với $a \prec c \prec b$. **Biểu đồ Hasse** của $\preceq$ vẽ mỗi phần tử thành một chấm, đặt $b$ cao hơn $a$ hễ $a \prec b$, và nối $a$ với $b$ bằng một đoạn thẳng hễ $b$ phủ $a$.
+:::
+
+::: lean def:hasse-diagram
 :::
 
 Để đọc một biểu đồ Hasse, hãy dùng quy tắc: $a \preceq b$ đúng khi và chỉ khi bạn có thể đi từ $a$ đến $b$ theo các đoạn thẳng luôn đi lên. Đường đi có độ dài bằng không được phép, và nó cho $a \preceq a$. Thứ tự có tính phản đối xứng, nên không có đường đi nào đi lên rồi quay về, và hình vẽ không cần mũi tên: chiều “lên” chính là hướng.

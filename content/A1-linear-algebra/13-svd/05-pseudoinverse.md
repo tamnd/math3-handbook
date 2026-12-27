@@ -10,6 +10,9 @@ $$ A^{+} = V\Sigma^{+}U^{\mathsf T} = \frac{1}{\sigma_1}\mathbf{v}_1\mathbf{u}_1
 where $\Sigma^{+}$ is the $n \times m$ matrix with $1/\sigma_1, \dots, 1/\sigma_r$ on the diagonal and zeros elsewhere.
 :::
 
+::: lean def:pseudoinverse
+:::
+
 The pseudoinverse undoes $A$ where it can. It sends $\mathbf{u}_i$ back to $\mathbf{v}_i/\sigma_i$ for $i \le r$, and it sends the left null space to zero. So $A^{+}A\mathbf{v}_i = \mathbf{v}_i$ for $i \le r$ and $A^{+}A\mathbf{v}_i = \mathbf{0}$ for $i > r$. In words, $A^{+}A$ is the orthogonal projection onto the row space, and in the same way $AA^{+}$ is the orthogonal projection onto the column space. On the row space and the column space, $A$ and $A^{+}$ are inverse to each other.
 
 The definition seems to depend on the choice of $U$ and $V$, which is not unique. It does not: @thm:pseudoinverse describes $A^{+}\mathbf{b}$ without the decomposition, so all choices give the same matrix.

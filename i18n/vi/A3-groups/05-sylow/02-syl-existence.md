@@ -1,7 +1,7 @@
 ---
 title: Sự tồn tại
 source: content/A3-groups/05-sylow/02-syl-existence.md
-source_hash: "c8a84f32"
+source_hash: "6de5f5ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ $$ (1 + x)^{p^k m} \equiv (1 + x^{p^k})^m \pmod p . $$
 So sánh các hệ số của $x^{p^k}$. Ở vế trái, hệ số đó là $\binom{p^k m}{p^k}$. Ở vế phải, $x^{p^k}$ chỉ xuất hiện trong số hạng $m \, x^{p^k}$, nên hệ số là $m$.
 :::
 
+::: lean lem:syl-binomial-mod-p
+:::
+
 Khi $p \nmid m$, bổ đề nói rằng $p$ không chia hết $\binom{p^k m}{p^k}$. Đây là sự kiện duy nhất về số mà chứng minh sự tồn tại cần đến.
 
 ## Định lý thứ nhất
@@ -47,6 +50,9 @@ Theo @lem:syl-binomial-mod-p, $|X| = \binom{p^k m}{p^k} \equiv m \not\equiv 0 \p
 Theo định lý quỹ đạo-nhóm con ổn định (@thm:act-orbit-stabilizer), $|G| = |G \cdot A| \cdot |H|$. Ở đây $p^k$ chia hết $|G|$ và $p$ không chia hết $|G \cdot A|$, nên theo bổ đề Euclid, $p^k$ chia hết $|H|$. Nói riêng, $|H| \geq p^k$.
 
 Mặt khác, chọn $a \in A$. Với $h \in H$ ta có $ha \in hA = A$, và $h \mapsto ha$ là đơn ánh. Vậy $|H| \leq |A| = p^k$. Do đó $|H| = p^k$.
+:::
+
+::: lean thm:syl-first
 :::
 
 ::: example ex:syl-first-s3 (Chứng minh cho S3 và p = 2)

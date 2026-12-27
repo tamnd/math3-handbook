@@ -57,6 +57,9 @@ In particular $\int_a^b f(x + d) \, dx = \int_{a + d}^{b + d} f(u) \, du$ (a shi
 Apply @thm:substitution to $g(x) = c x + d$, which has $g'(x) = c$, and to the function $f/c$.
 :::
 
+::: lean cor:ftc-linear-substitution
+:::
+
 ## Using the rule from right to left
 
 In the second use, you start with $\int_\alpha^\beta f(u) \, du$ and put $u = g(x)$ for a function $g$ that you choose. You need $a$ and $b$ with $g(a) = \alpha$ and $g(b) = \beta$, and then @eq:ftc-substitution from right to left gives $\int_a^b f(g(x)) g'(x) \, dx$.

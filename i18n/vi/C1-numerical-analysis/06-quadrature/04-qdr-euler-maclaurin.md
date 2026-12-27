@@ -1,7 +1,7 @@
 ---
 title: Các công thức ghép và công thức Euler-Maclaurin
 source: content/C1-numerical-analysis/06-quadrature/04-qdr-euler-maclaurin.md
-source_hash: "c6a48cf3"
+source_hash: "b14eced9"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Công thức hình thang ghép $T_n$ của N1 có sai số $c_1 h^{2} + O(h^{4})
 ## Các đa thức Bernoulli
 
 ::: definition def:qdr-bernoulli (Các đa thức và số Bernoulli)
-Các **đa thức Bernoulli** $B_0, B_1, B_2, \dots$ được định nghĩa bởi $B_0(x) = 1$ và, với $k \ge 1$,
+Các đa thức Bernoulli $B_0, B_1, B_2, \dots$ được định nghĩa bởi $B_0(x) = 1$ và, với $k \ge 1$,
 $$ B_k'(x) = k \, B_{k - 1}(x) , \qquad \int_0^1 B_k(x) \, dx = 0 . $$
 Các **số Bernoulli** là $B_k = B_k(0)$.
 :::

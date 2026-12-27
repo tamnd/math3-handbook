@@ -1,7 +1,7 @@
 ---
 title: Phép cộng, phép nhân và thứ tự trên ℕ
 source: content/F1-proofs/11-n-to-q/02-nat-arithmetic.md
-source_hash: "6b8fd167"
+source_hash: "7dbbb3ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ $$ m + s(k) = s(m + k) = s(k + m) = s(k) + m , $$
 theo @eq:nq-add, giả thiết quy nạp, và phần 2 của @lem:nq-add-left.
 :::
 
+::: lean prop:nat-add-comm
+:::
+
 Phép cộng cũng có tính kết hợp: $(k + m) + n = k + (m + n)$. Chứng minh là một phép quy nạp ngắn theo $n$, và nó là @exr:nq-add-assoc. Từ đây trở đi, ta tự do dùng tính kết hợp và tính giao hoán, và bỏ dấu ngoặc trong các tổng.
 
 ::: proposition prop:nq-add-cancel (Luật giản ước)
@@ -63,6 +66,9 @@ Với mọi $k, m, n \in \mathbb{N}$:
 1. Quy nạp theo $k$. Với $k = 0$, khẳng định là $m = n$, theo phần 1 của @lem:nq-add-left. Giả sử khẳng định đúng với $k$, và cho $s(k) + m = s(k) + n$. Theo @lem:nq-add-left, $s(k + m) = s(k + n)$. Vì $s$ là đơn ánh nên $k + m = k + n$, và giả thiết quy nạp cho $m = n$.
 
 2. Giả sử $n \neq 0$. Theo @lem:nq-zero-or-successor, $n = s(j)$ với một $j$ nào đó, và khi đó $m + n = s(m + j) \neq 0$, vì 0 không là một số liền sau. Vậy $n = 0$, và khi đó $m = m + 0 = 0$.
+:::
+
+::: lean prop:nq-add-cancel
 :::
 
 Luật giản ước chính là sự kiện mà Chương 6 đã dùng để chứng minh rằng quan hệ của @def:int-pair có tính bắc cầu. Giờ đây nó được chứng minh từ các tiên đề.
@@ -94,10 +100,16 @@ Các bước dùng @eq:nq-add, @eq:nq-mul, giả thiết quy nạp, và lại @e
 $$ mn = m \cdot s(b) = mb + m = mb + s(a) = s(mb + a) \neq 0 . $$
 :::
 
+::: lean prop:nq-mul-rules
+:::
+
 ## Thứ tự
 
 ::: definition def:nq-nat-order (Thứ tự trên ℕ)
 Với $m, n \in \mathbb{N}$, $m \leq n$ nghĩa là $n = m + k$ với một $k \in \mathbb{N}$ nào đó. Ta viết $m < n$ khi $m \leq n$ và $m \neq n$.
+:::
+
+::: lean def:nq-nat-order
 :::
 
 Đây là định nghĩa mà Chương 7 đã nêu bằng lời. Bây giờ ta chứng minh rằng nó có các tính chất mà bạn chờ đợi.
@@ -121,6 +133,9 @@ Toàn phần: cố định $m$, và chứng minh bằng quy nạp theo $n$ rằn
 1. Nếu $m < n$ thì $n = m + k$ với $k \neq 0$, nên $k = s(j)$ và $n = s(m) + j$, như trong trường hợp thứ ba. Ngược lại, nếu $n = s(m) + j$ thì $n = m + s(j)$, nên $m \leq n$. Và $n \neq m$, vì $m + s(j) = m + 0$ sẽ cho $s(j) = 0$ theo luật giản ước.
 
 2. Nếu $n = m + j$ thì $n + k = (m + k) + j$ và $nk = mk + jk$, theo phần 2 của @prop:nq-mul-rules.
+:::
+
+::: lean prop:nq-nat-order
 :::
 
 Phần 1 nói rằng không có số tự nhiên nào nằm thực sự giữa $m$ và $s(m)$. Trong @sec:rationals, ta gặp một thứ tự mà điều ngược lại đúng: giữa hai số bất kỳ luôn có một số thứ ba.

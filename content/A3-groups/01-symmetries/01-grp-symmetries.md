@@ -12,6 +12,9 @@ Cut a square out of paper and lay it in a square hole of the same size. In how m
 Let $F$ be a set of points in the plane. A **symmetry** of $F$ is a bijection $g$ of the plane onto itself that keeps all distances, $|g(P) - g(Q)| = |P - Q|$ for all points $P$ and $Q$, and that maps $F$ onto $F$.
 :::
 
+::: lean def:grp-symmetry
+:::
+
 The bijections of the plane are the functions with an inverse in the sense of F1 (@thm:bijective-iff-inverse). A symmetry moves the whole plane, not only the figure. A turn of the square by $90$ degrees about its centre is a symmetry, and so is the reflection in one of its diagonals. A shift of the plane moves the square off itself, so it is not a symmetry of the square.
 
 The figure at the start of the chapter, @fig:grp-opening, draws the eight symmetries of the square. We call the turn by $90$ degrees counterclockwise $r$, and the reflection in the diagonal through the place 1 $s$. Read the names below the squares as instructions: $rs$ means first $s$, then $r$. This order is the order of the composition $f \circ g$ of functions in F1 (@def:composition), where $g$ acts first.

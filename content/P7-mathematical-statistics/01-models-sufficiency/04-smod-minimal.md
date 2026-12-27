@@ -28,11 +28,11 @@ Let $\mathcal{X}$ be a Borel subset of $\mathbb{R}^m$.
 A finite family is the case in which members of the sequence repeat.
 
 ::: corollary cor:smod-ratio-test (A test for minimality) {lean="none: Mathlib has no sufficient statistics"}
-Let $T$ be sufficient, with values in $\mathbb{R}^k$, for a dominated model on a Borel subset of $\mathbb{R}^m$, and let $\theta_1, \theta_2, \ldots$ be parameters whose laws together have the null sets of the model. Put $P^* = \sum_j 2^{-j} P_{\theta_j}$. If $T$ is a measurable function of the sequence $\big( \frac{dP_{\theta_j}}{dP^*} \big)_j$, up to a null set, then $T$ is minimal sufficient. If all laws of the model have the same null sets, it is enough that $T$ is a measurable function of finitely many ratios $p_{\theta_1}/p_{\theta_0}, \ldots, p_{\theta_k}/p_{\theta_0}$.
+Let $T$ be sufficient, with values in $\mathbb{R}^k$, for a dominated model on a Borel subset of $\mathbb{R}^m$, and let $\theta_1, \theta_2, \ldots$ be parameters whose laws together have the null sets of the model. Put $P^* = \sum_j 2^{-j} P_{\theta_j}$. If $T$ is a measurable function of the sequence $\big( \frac{dP_{\theta_j}}{dP^*} \big)_j$, up to a null set, then $T$ is minimal sufficient. If all laws of the model have the same null sets, it is enough that $T$ is a measurable function of finitely many ratios $p_{\theta_1}/p_{\theta_0}, \ldots, p_{\theta_J}/p_{\theta_0}$.
 :::
 
 ::: proof
-Let $S$ be the sequence. For a sufficient $T'$ we have $S = H(T')$ by @thm:smod-minimal-ratio, so $T = G(S) = G(H(T'))$ up to null sets. For the second part use the family $P_{\theta_0}, \ldots, P_{\theta_k}$. The ratio $p_{\theta_j}/p_{\theta_0}$ is the quotient of the densities of $P_{\theta_j}$ and $P_{\theta_0}$ with respect to $P^*$, and the second one is positive outside a null set.
+Let $S$ be the sequence. For a sufficient $T'$ we have $S = H(T')$ by @thm:smod-minimal-ratio, so $T = G(S) = G(H(T'))$ up to null sets. For the second part use the family $P_{\theta_0}, \ldots, P_{\theta_J}$. The ratio $p_{\theta_j}/p_{\theta_0}$ is the quotient of the densities of $P_{\theta_j}$ and $P_{\theta_0}$ with respect to $P^*$, and the second one is positive outside a null set.
 :::
 
 ::: example ex:smod-normal-curve (The family $N(\theta, \theta^2)$)

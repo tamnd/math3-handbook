@@ -1,7 +1,7 @@
 ---
 title: Số hạng dần tới không
 source: content/N1-calculus/04-series/02-series-terms-to-zero.md
-source_hash: "e2a277c2"
+source_hash: "a8030383"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ Khối kết thúc tại $2^j$ có $2^{j-1}$ số hạng, và số hạng nhỏ 
 Các tổng riêng tăng, vì mọi số hạng đều dương. Cho trước một cận $M$ bất kỳ, chọn $k$ sao cho $1 + k/2 > M$; khi đó $s_n \ge s_{2^k} > M$ với mọi $n \ge 2^k$. Vậy $s_n \to \infty$.
 :::
 
+::: lean prop:harmonic-diverges
+:::
+
 Chứng minh cho một cận dưới tăng theo số lần nhân đôi của $n$. Cũng cách nhóm đó, đánh giá từ phía trên, cho một cận trên: khối bắt đầu tại $2^{j-1}$ có $2^{j-1}$ số hạng, mỗi số hạng nhiều nhất bằng $1/2^{j-1}$, nên mỗi khối như vậy nhiều nhất bằng 1. Gộp lại, $s_n$ tăng như $\log_2 n$, sai khác một hệ số nằm giữa $\tfrac12$ và 1.
 
 @fig:ser-harmonic-integral cho một phép so sánh chặt hơn. Nó dùng lôgarit tự nhiên, hàm mà cuốn sách này định nghĩa ở Chương 16; ở đây nó chỉ đóng vai trò một ví dụ.
@@ -70,6 +73,9 @@ $$ |a_{n+1} + a_{n+2} + \dots + a_m| < \varepsilon \quad\text{với mọi } m > 
 
 ::: proof
 Tổng nằm giữa hai dấu giá trị tuyệt đối là $s_m - s_n$. Vậy điều kiện này nói rằng $(s_n)$ là một dãy Cauchy (@def:cauchy-sequence), và theo @thm:cauchy-criterion, điều đó xảy ra khi và chỉ khi $(s_n)$ hội tụ.
+:::
+
+::: lean prop:ser-cauchy
 :::
 
 Tiêu chuẩn này nói rằng một chuỗi hội tụ có các khối nhỏ ở xa, với độ dài bất kỳ. Chuỗi điều hòa không thỏa điều đó: khối từ $n + 1$ đến $2n$ có $n$ số hạng, mỗi số hạng ít nhất bằng $1/(2n)$, nên khối đó ít nhất bằng $\tfrac12$ với mọi $n$. Đây là chứng minh của @prop:harmonic-diverges trong một dòng. Với $m = n + 1$, tiêu chuẩn cho $|a_{n+1}| < \varepsilon$ khi $n \ge N$, và đó lại chính là @prop:ser-terms-to-zero.

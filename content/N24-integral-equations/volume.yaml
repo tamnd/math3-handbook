@@ -1,0 +1,21 @@
+code: N24
+title: Integral Equations
+slug: integral-equations
+level: graduate
+year: 5
+budget: 480
+prerequisites: [N8]
+lean_lib: N24
+chapters:
+  - 01-volterra-equations
+  - 02-fredholm-determinant
+  - 03-hilbert-schmidt-kernels
+  - 04-abel-radon
+  - 05-boundary-integral-equations
+  - 06-cauchy-plemelj
+  - 07-singular-equations
+  - 08-riemann-hilbert
+  - 09-wiener-hopf
+  - 10-toeplitz-szego
+  - 11-index-theorems
+  - 12-numerical-methods

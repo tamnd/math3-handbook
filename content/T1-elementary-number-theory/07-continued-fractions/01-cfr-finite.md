@@ -16,10 +16,16 @@ $$
 It is a simple continued fraction if all the $a_i$ are integers.
 :::
 
+::: lean def:cfr-continued-fraction
+:::
+
 The recursion also gives $[a_0; a_1, \dots, a_n] = [a_0; \dots, a_{n-2}, a_{n-1} + 1/a_n]$, by induction on $n$. So $67/29 = [2; 3, 4, 2]$. A continued fraction with integer entries is a rational number. Conversely, each real number has an expansion, found by taking the integer part and turning the rest upside down.
 
 ::: definition def:cfr-partial-quotient (Partial quotients)
 Let $x$ be a real number. Put $x_0 = x$. For $k \geq 0$, let $a_k = \lfloor x_k \rfloor$, and if $x_k \neq a_k$, let $x_{k+1} = 1/(x_k - a_k)$. The integers $a_k$ are the **partial quotients** of $x$, and the numbers $x_k$ are its complete quotients. If some $x_n$ is an integer, the process stops there.
+:::
+
+::: lean def:cfr-partial-quotient
 :::
 
 Since $0 < x_k - a_k < 1$, each $x_{k+1} > 1$, so $a_k \geq 1$ for $k \geq 1$. The definition gives $x_k = a_k + 1/x_{k+1}$, so

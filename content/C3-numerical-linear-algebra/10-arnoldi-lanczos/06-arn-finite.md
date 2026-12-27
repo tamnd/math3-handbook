@@ -6,7 +6,7 @@ The three-term recurrence orthogonalizes each new vector against two vectors onl
 
 ## The loss of orthogonality
 
-@fig:arn-orthogonality runs plain Lanczos on $A = \operatorname{diag}(1, \dots, 100)$ from the vector of ones. The loss of orthogonality $\max_{i \le k} \lvert v_i^{\mathsf T} v_{k + 1} \rvert$ starts near $10^{-16}$, passes $10^{-8}$ at $k = 62$ and passes $10^{-2}$ at $k = 78$. With full reorthogonalization it stays below $10^{-15}$. The loss is not a slow drift of rounding errors. It starts when the largest Ritz value has converged, and it points along its Ritz vector.
+@fig:arn-orthogonality runs plain Lanczos on $A = \operatorname{diag}(1, \dots, 100)$ from the vector of ones. The loss of orthogonality $\max_{i \le k} \lvert v_i^{\mathsf T} v_{k + 1} \rvert$ starts below $10^{-14}$, passes $10^{-8}$ near $k = 62$ and passes $10^{-2}$ near $k = 78$. With full reorthogonalization it stays below $10^{-15}$. The loss is not a slow drift of rounding errors. It starts when the largest Ritz value has converged, and it points along its Ritz vector.
 
 ::: figure fig:arn-orthogonality {fig=c3-arn-orthogonality width=0.85}
 Plain Lanczos in floating point for $A = \operatorname{diag}(1, \dots, 100)$ from the vector of ones, $k = 10, \dots, 80$, on a log scale. The residual $\beta_k \lvert s_{k1} \rvert$ of the largest Ritz pair $(\theta_1, y_1)$ falls, and the component $\lvert y_1^{\mathsf T} v_{k + 1} \rvert$ rises as its mirror image, with the loss of orthogonality close behind (dashed). The flat dashed line is the loss with full reorthogonalization.
@@ -37,7 +37,7 @@ with $G$ upper triangular. The entries of $G$ come from $F_k$, $E$ and the numbe
 By @exr:arn-paige-identity, $s_i^{\mathsf T} X s_i = 0$. Multiply the equation for $X$ by $s_i^{\mathsf T}$ on the left and by $s_i$ on the right. This gives $0 = \beta_k (y_i^{\mathsf T} v_{k + 1}) s_{ki} + s_i^{\mathsf T} G s_i$, which is @eq:arn-paige with $\gamma_{ii} = s_i^{\mathsf T} G s_i$.
 :::
 
-By @prop:arn-residual, $\beta_k \lvert s_{ki} \rvert$ is the residual of the Ritz pair $(\theta_i, y_i)$, up to rounding. So @eq:arn-paige says that the residual times the component of $v_{k + 1}$ along $y_i$ is of the order of $\varepsilon_{\mathrm{mach}} \lVert A \rVert$. So the new vector gains a component along a Ritz vector as soon as its residual becomes small. In @fig:arn-orthogonality the product stays between $10^{-16}$ and $6 \cdot 10^{-16}$ for every $k$, below $\varepsilon_{\mathrm{mach}} \lVert A \rVert = 2.2 \cdot 10^{-14}$. Loss of orthogonality goes with convergence.
+By @prop:arn-residual, $\beta_k \lvert s_{ki} \rvert$ is the residual of the Ritz pair $(\theta_i, y_i)$, up to rounding. So @eq:arn-paige says that the residual times the component of $v_{k + 1}$ along $y_i$ is of the order of $\varepsilon_{\mathrm{mach}} \lVert A \rVert$. So the new vector gains a component along a Ritz vector as soon as its residual becomes small. In @fig:arn-orthogonality the product stays below $5 \cdot 10^{-15}$ for every $k$, less than $\varepsilon_{\mathrm{mach}} \lVert A \rVert = 2.2 \cdot 10^{-14}$. Loss of orthogonality goes with convergence.
 
 ## Ghost eigenvalues
 

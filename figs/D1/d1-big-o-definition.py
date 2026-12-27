@@ -28,7 +28,7 @@ assert all(f(n) > g(n) for n in range(1, NMAX + 1))
 assert all(abs(f(n)) <= C * g(n) for n in range(N0, 1001))
 
 ALT = ("A plot over n from 1 to 24. A grey line g rises slowly, and a dashed line C g rises twice as fast. Dots for "
-       "the sequence f start near 11, above both lines, and rise slowly. The dashed line overtakes the dots, and "
+       "the sequence f start near 12, above both lines, and rise slowly. The dashed line overtakes the dots, and "
        "from the marked place n_0 = 12 on all dots lie below the dashed line, though still above g.")
 
 

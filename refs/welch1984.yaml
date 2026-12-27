@@ -1,0 +1,12 @@
+key: welch1984
+type: article
+authors: [Terry A. Welch]
+title: A technique for high-performance data compression
+journal: Computer
+volume: 17
+number: 6
+year: 1984
+pages: 8-19
+doi: 10.1109/MC.1984.1659158
+open: false
+note: Changes the parsing method of Ziv and Lempel so that the code contains pointers only.

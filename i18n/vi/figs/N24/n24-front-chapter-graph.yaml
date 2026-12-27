@@ -1,0 +1,20 @@
+# The labels of figs/N24/n24-front-chapter-graph.py in Vietnamese.
+'Part I': 'Phần I'
+'Part II': 'Phần II'
+'Part III': 'Phần III'
+'Part IV': 'Phần IV'
+'Part V': 'Phần V'
+'1 Volterra': '1 Volterra'
+'2 Fredholm': '2 Fredholm'
+'3 Singular values': '3 Giá trị kỳ dị'
+'4 Abel, Radon': '4 Abel, Radon'
+'5 Potentials': '5 Thế vị'
+'6 Cauchy integral': '6 Cauchy'
+'7 Singular kernel': '7 Nhân kỳ dị'
+'8 Jump problems': '8 Bước nhảy'
+'9 Half-line': '9 Nửa đường thẳng'
+'10 Toeplitz': '10 Toeplitz'
+'11 Index': '11 Chỉ số'
+'12 Programs': '12 Chương trình'
+alt:
+  n24-front-chapter-graph: "Mười hai hộp nhỏ, mỗi hộp cho một chương của cuốn sách, ghi số chương và một tên ngắn, nằm trong năm khung có nhãn ứng với năm phần. Các hộp của Chương 8, 10 và 11, tức là các chương có mục nằm trên đường ngắn nhất đến cột mốc, được tô nền. Các khung đứng cạnh nhau theo thứ tự Phần I, II, III, V và IV. Phần I là một cột gồm Chương 1, 3 và 2 từ trên xuống dưới. Phần II có Chương 4 ở trên và Chương 5 ở dưới. Phần III gồm Chương 8, 6 và 7 từ trên xuống dưới. Phần V là một khung thấp chứa Chương 12 ở phía dưới. Phần IV gồm Chương 9, 11 và 10 từ trên xuống dưới. Ở hàng trên có các mũi tên đi sang phải từ 1 đến 4 và từ 8 đến 9, ở hàng dưới có các mũi tên từ 2 đến 5, từ 5 đến 7 và từ 7 đến 12. Một mũi tên đi lên từ 2 đến 3, và một mũi tên từ 3 đi sang phải rồi đi lên đến 4. Từ 6 có một mũi tên đi lên đến 8 và một mũi tên đi xuống đến 7. Từ 1 có một mũi tên chạy phía trên mọi khung đến 9, và từ 2 có một mũi tên chạy phía dưới mọi khung đến 10. Có mũi tên đi xuống từ 9 đến 11 và mũi tên đi lên từ 10 đến 11."

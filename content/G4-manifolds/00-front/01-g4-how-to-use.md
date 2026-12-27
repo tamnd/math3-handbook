@@ -52,7 +52,7 @@ Each chapter has the same parts.
 8. Notes, a summary and exercises. The notes give the history of the ideas, where they go in later mathematics, and other books.
 9. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems. Every exercise has a solution or a hint at the end of its chapter.
 
-This book has no boxes with Lean code. The Lean library Mathlib has smooth manifolds, tangent spaces, Lie groups and the exterior derivative on open sets of a vector space, so many definitions of this book have a formal version. Each chapter has one exercise in Lean, a computer program that checks every step of a proof. F1, Chapter 12 teaches how to read Lean.
+Boxes with the name "In Lean" stand after many statements of this book. Such a box gives the name of the statement in Lean and the statement as Lean reads it, and you can skip it. The Lean library Mathlib has smooth manifolds, tangent spaces, Lie groups and the exterior derivative on open sets of a vector space, so many definitions of this book have a formal version. Each chapter has one exercise in Lean, a computer program that checks every step of a proof. F1, Chapter 12 teaches how to read Lean.
 
 ## How to read
 

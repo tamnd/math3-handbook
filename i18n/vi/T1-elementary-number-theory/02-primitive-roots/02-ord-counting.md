@@ -1,7 +1,7 @@
 ---
 title: Đếm theo cấp
 source: content/T1-elementary-number-theory/02-primitive-roots/02-ord-counting.md
-source_hash: "ce2253b2"
+source_hash: "8f3d7bc3"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ trong đó tổng chạy theo các ước dương $d$ của $n$.
 
 ::: proof
 Viết mỗi phân số trong $n$ phân số $\frac{1}{n}, \frac{2}{n}, \dots, \frac{n}{n}$ dưới dạng tối giản $\frac{j}{d}$. Mẫu số $d$ của nó chia hết $n$, và $1 \leq j \leq d$ với $\gcd(j, d) = 1$. Ngược lại, mỗi cặp $(d, j)$ như vậy đến từ đúng một phân số, cụ thể là $\frac{k}{n}$ với $k = jn/d$. Vậy $n$ phân số được đếm lại khi ta đếm, với mỗi ước $d$ của $n$, $\varphi(d)$ số $j$ nguyên tố cùng nhau với $d$.
+:::
+
+::: lean thm:ord-sum-phi
 :::
 
 @fig:ord-sum-phi cho thấy chứng minh với $n = 12$: $1 + 1 + 2 + 2 + 2 + 4 = 12$.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.44pt" height="84.62pt" viewBox="0 0 377.44 84.62">
 <!-- figure d11-cgt-chomp from figs/D11/d11-cgt-chomp.py, function chomp; fig:cgt-chomp -->
-<metadata id="m3-figure">{"name": "d11-cgt-chomp", "source": "figs/D11/d11-cgt-chomp.py", "function": "chomp", "labels": ["fig:cgt-chomp"], "sha256": "0f179cd23266c7fed827e45943ed519a399ac31043cd20b42c74abeb8da0d347", "alt": "Three boards of 4 rows and 7 columns with a cross in the bottom left cell. Left: the block of cells from column 4 and row 2 up to the top right corner is shaded. Middle: only the top right cell is shaded. Right: the top right cell is hatched as already gone, and the same block as on the left is shaded."}</metadata>
+<metadata id="m3-figure">{"name": "d11-cgt-chomp", "source": "figs/D11/d11-cgt-chomp.py", "function": "chomp", "labels": ["fig:cgt-chomp"], "sha256": "35819155aadbd7443f3f7df840386ea8a8347767cb459ae5a1a43dcc11294bc2", "alt": "Three boards of 4 rows and 7 columns with a cross in the bottom left cell. Left: the block of cells from column 4 and row 2 up to the top right corner is shaded. Middle: only the top right cell is shaded. Right: the top right cell is gray as already gone, and the same block as on the left is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Phương trình vi phân và trường hướng
 source: content/N1-calculus/17-differential-equations/01-ode-intro.md
-source_hash: "d69dfef9"
+source_hash: "5cf6b95c"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Một phương trình có nhiều nghiệm, như một tích phân có nhiều n
 Cho $f : D \to \mathbb{R}$ và $(x_0, y_0) \in D$. **Bài toán giá trị ban đầu**
 $$ y' = f(x, y), \qquad y(x_0) = y_0 $$ {#eq:ode-ivp}
 tìm một nghiệm $y$ của $y' = f(x, y)$ trên một khoảng $I$ chứa $x_0$, với $y(x_0) = y_0$. Điều kiện $y(x_0) = y_0$ là điều kiện ban đầu.
+:::
+
+::: lean def:solution-ivp
 :::
 
 ::: example ex:ode-antiderivative (Một phương trình không có y ở vế phải)

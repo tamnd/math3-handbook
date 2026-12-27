@@ -53,8 +53,8 @@ POS = dict(enumerate(ring(5, 1.0) + ring(5, 0.5)))
 NAMES = {v: (f"u_{v}" if v < 5 else f"v_{v - 5}") for v in range(10)}
 
 ALT = ("The Petersen graph: an outer pentagon u0 to u4, an inner five-pointed star v0 to v4 and five spokes. The "
-       "spoke from u0 to v0 is dashed. Colored edges form a cycle of five edges through u0, u1, v1, v4 and u4, and "
-       "the other forced edges are colored too.")
+       "spoke from u0 to v0 and four more edges are dashed. Colored edges form a cycle of five edges through u0, u1, "
+       "v1, v4 and u4, and thick black edges form a second one through v0, v2, u2, u3 and v3.")
 
 
 @figure("d3-ham-petersen", size=(WIDE * 0.45, 2.0), alt=ALT)

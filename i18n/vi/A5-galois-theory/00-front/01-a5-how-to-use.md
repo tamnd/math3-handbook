@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/A5-galois-theory/00-front/01-a5-how-to-use.md
-source_hash: "9d9f1ffc"
+source_hash: "23ebffcb"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Mỗi chương có cùng các phần.
 8. Một bản tóm tắt.
 9. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo và các cuốn sách kinh điển. Mỗi bài tập có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Cuốn sách này không có khung nào chứa mã Lean. Nhiều định lý của sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh, trong thư viện Lean của bộ sách, và mỗi chương có một bài tập trong Lean. F1, Chương 12 dạy cách đọc Lean. Thư viện Lean Mathlib có phần lớn lý thuyết Galois, nhưng không có các phép dựng hình bằng thước và compa, định lý Dedekind về các nhân tử modulo các số nguyên tố hay định lý Chebotarev, nên các định lý về những điều này chưa có chứng minh trong Lean.
+Sau nhiều phát biểu của cuốn sách này có một khung mang tên “Trong Lean”. Khung này cho biết tên của phát biểu trong Lean và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua nó. Nhiều định lý của sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh, trong thư viện Lean của bộ sách, và mỗi chương có một bài tập trong Lean. F1, Chương 12 dạy cách đọc Lean. Thư viện Lean Mathlib có phần lớn lý thuyết Galois, nhưng không có các phép dựng hình bằng thước và compa, định lý Dedekind về các nhân tử modulo các số nguyên tố hay định lý Chebotarev, nên các định lý về những điều này chưa có chứng minh trong Lean.
 
 ## Cách đọc
 

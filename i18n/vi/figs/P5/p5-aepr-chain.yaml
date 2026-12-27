@@ -1,0 +1,5 @@
+# The labels of figs/P5/p5-aepr-chain.py in Vietnamese.
+'(a)~letters': '(a)~chữ cái'
+'(b)~pairs of neighbours': '(b)~cặp chữ cái kề nhau'
+alt:
+  p5-aepr-chain: "Hai hình với các vòng tròn và mũi tên. Hình bên trái: các vòng tròn 0 và 1. Khuyên tại 0 ghi số 0.9 và khuyên tại 1 ghi 0.6. Mũi tên từ 0 đến 1 ghi 0.1, và mũi tên từ 1 đến 0 ghi 0.4. Hình bên phải: các vòng tròn 00 ở bên trái, 01 ở trên, 10 ở dưới và 11 ở bên phải. Các khuyên: tại 00 với 0.9 và tại 11 với 0.6. Các mũi tên: 00 đến 01 với 0.1, 01 đến 11 với 0.6, 11 đến 10 với 0.4, 10 đến 00 với 0.9, 01 đến 10 với 0.4 và 10 đến 01 với 0.1."

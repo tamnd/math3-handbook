@@ -1,7 +1,7 @@
 ---
 title: Ngoại suy Richardson và phương pháp Romberg
 source: content/N1-calculus/13-numerical/06-num-richardson.md
-source_hash: "0bee5c19"
+source_hash: "af2f008c"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Cột $j = 1$ là công thức Simpson, và cột $j$ loại bỏ số hạng $c
 5. | với $j = 1, \ldots, k$
 6. | | đặt $R(k, j) = R(k, j-1) + (R(k, j-1) - R(k-1, j-1))/(4^j - 1)$
 7. trả về bảng $R$
+:::
+
+::: lean alg:romberg
 :::
 
 Dòng 4 dùng lại các giá trị của $T_{2^{k-1}}$, nên mỗi dòng của bảng chỉ tốn các giá trị mới của $f$ tại các trung điểm.

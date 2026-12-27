@@ -37,7 +37,7 @@ The function $e^{\theta x - \theta^2 t/2}$ solves @eq:itof-backward-heat for eac
 $$ e^{\theta x - \theta^2 t/2} = \sum_{n \ge 0} \frac{\theta^n}{n!} H_n(t, x) . $$ {#eq:itof-space-time}
 The series converges with all its derivatives, locally uniformly in $(t, x, \theta)$, so each coefficient $H_n$ solves @eq:itof-backward-heat too. Multiplying the series of $e^{\theta x}$ and $e^{-\theta^2 t/2}$ gives the first four:
 $$ H_1 = x , \quad H_2 = x^2 - t , \quad H_3 = x^3 - 3tx , \quad H_4 = x^4 - 6tx^2 + 3t^2 . $$
-By @prop:itof-heat, $B_t$, $B_t^2 - t$, $B_t^3 - 3t B_t$ and $B_t^4 - 6t B_t^2 + 3t^2$ are continuous local martingales; they are martingales by @exr:itof-hermite-four and @sec:itof-moments. These are the space-time polynomials. At $t = 1$, $H_n(1, x)$ is the Hermite polynomial of probabilists, $x^n$ minus lower terms, which Mathlib has as `Polynomial.hermite`, and $H_n(t, x) = t^{n/2} H_n(1, x/\sqrt t)$ for $t > 0$ by scaling. @fig:itof-hermite shows two of these martingales on one path.
+By @prop:itof-heat, $B_t$, $B_t^2 - t$, $B_t^3 - 3t B_t$ and $B_t^4 - 6t B_t^2 + 3t^2$ are continuous local martingales; they are martingales by @exr:itof-hermite-four and @sec:itof-moments. These are the space-time polynomials. At $t = 1$, $H_n(1, x)$ is the Hermite polynomial of probabilists, $x^n$ minus lower terms, which Mathlib has as `Polynomial.hermite`, and $H_n(t, x) = t^{n/2} H_n(1, x/\sqrt t)$ for $t > 0$ by scaling. @fig:itof-hermite shows two of these martingales on four paths.
 :::
 
 ::: figure fig:itof-hermite {fig=p6-itof-hermite width=0.95}

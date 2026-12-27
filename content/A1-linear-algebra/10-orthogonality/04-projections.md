@@ -27,6 +27,9 @@ The projection of $\mathbf{b} = (1, 3)$ on the line through $\mathbf{a} = (2, 1)
 Let $W$ be a subspace of an inner product space $V$, and let $\mathbf{b}$ be in $V$. A vector $\mathbf{p}$ is the **orthogonal projection** of $\mathbf{b}$ on $W$ when $\mathbf{p}$ lies in $W$ and $\mathbf{b} - \mathbf{p}$ lies in $W^{\perp}$.
 :::
 
+::: lean def:orthogonal-projection
+:::
+
 There is at most one such $\mathbf{p}$. If $\mathbf{p}$ and $\mathbf{p}'$ both qualify, then $\mathbf{p} - \mathbf{p}' = (\mathbf{b} - \mathbf{p}') - (\mathbf{b} - \mathbf{p})$ lies in $W$ and in $W^{\perp}$, so it is $\mathbf{0}$ by @prop:orth-complement-subspace. When $W$ has an orthonormal basis, the projection exists, and a formula gives it.
 
 ::: proposition prop:orth-projection-formula (Projection by an orthonormal basis)
@@ -38,6 +41,9 @@ $$ \mathbf{p} = \langle \mathbf{b}, \mathbf{q}_1 \rangle \mathbf{q}_1 + \dots + 
 The vector $\mathbf{p}$ is a combination of the $\mathbf{q}_i$, so it lies in $W$. For each $j$,
 $$ \langle \mathbf{b} - \mathbf{p}, \mathbf{q}_j \rangle = \langle \mathbf{b}, \mathbf{q}_j \rangle - \sum_{i=1}^{k} \langle \mathbf{b}, \mathbf{q}_i \rangle \langle \mathbf{q}_i, \mathbf{q}_j \rangle = \langle \mathbf{b}, \mathbf{q}_j \rangle - \langle \mathbf{b}, \mathbf{q}_j \rangle = 0 , $$
 since only the term with $i = j$ is left. So $\mathbf{b} - \mathbf{p}$ is orthogonal to each $\mathbf{q}_j$, and it lies in $W^{\perp}$ by part 2 of @prop:orth-complement-subspace.
+:::
+
+::: lean prop:orth-projection-formula
 :::
 
 Each term of @eq:orth-projection is the projection of $\mathbf{b}$ on the line of one $\mathbf{q}_i$. For an orthonormal basis the projections on the lines add up to the projection on the subspace. If $\mathbf{b}$ lies in $W$, then $\mathbf{p} = \mathbf{b}$, and @eq:orth-projection is @eq:orth-coordinates again. @sec:gram-schmidt shows that each finite-dimensional subspace has an orthonormal basis, so the projection always exists there.
@@ -59,6 +65,9 @@ $$ 0 = \mathbf{x}^{\mathsf T}A^{\mathsf T}A\mathbf{x} = (A\mathbf{x})^{\mathsf T
 so $A\mathbf{x} = \mathbf{0}$. If the columns of $A$ are independent, $N(A) = \{\mathbf{0}\}$ by @prop:independence-test, so the square matrix $A^{\mathsf T}A$ has only the zero solution and is invertible. Then $\hat{\mathbf{x}} = (A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf{b}$ solves @eq:orth-normal-equations, and $A\hat{\mathbf{x}}$ lies in $C(A)$ with $\mathbf{b} - A\hat{\mathbf{x}}$ in $C(A)^{\perp}$.
 :::
 
+::: lean prop:orth-gram-invertible
+:::
+
 The matrix $P = A(A^{\mathsf T}A)^{-1}A^{\mathsf T}$ is the **projection matrix** on $C(A)$. For one column $\mathbf{a}$ it is @eq:orth-line-matrix. If the columns of $A = Q$ are orthonormal, $Q^{\mathsf T}Q = I$ and the formula becomes $P = QQ^{\mathsf T}$, which is @eq:orth-projection in matrix form: $QQ^{\mathsf T}\mathbf{b} = \sum \mathbf{q}_i(\mathbf{q}_i^{\mathsf T}\mathbf{b})$.
 
 ::: proposition prop:orth-projection-matrix (Projection matrices)
@@ -67,6 +76,9 @@ Let $P$ be the projection matrix on a subspace $W = C(A)$ of $\mathbb{R}^m$. The
 
 ::: proof
 With $G = A^{\mathsf T}A$, which is symmetric, $P^2 = AG^{-1}(A^{\mathsf T}A)G^{-1}A^{\mathsf T} = AG^{-1}A^{\mathsf T} = P$. By @prop:transpose-product, $P^{\mathsf T} = (A^{\mathsf T})^{\mathsf T}(G^{-1})^{\mathsf T}A^{\mathsf T} = AG^{-1}A^{\mathsf T}$, because the inverse of a symmetric matrix is symmetric. For the last claims, $(I - P)\mathbf{b} = \mathbf{b} - P\mathbf{b}$ lies in $W^{\perp}$, and $\mathbf{b} - (I - P)\mathbf{b} = P\mathbf{b}$ lies in $W \subseteq (W^{\perp})^{\perp}$. So $(I - P)\mathbf{b}$ is the projection of $\mathbf{b}$ on $W^{\perp}$.
+:::
+
+::: lean prop:orth-projection-matrix
 :::
 
 $P^2 = P$ says that a second projection changes nothing, since $P\mathbf{b}$ already lies in $W$.

@@ -18,7 +18,7 @@ assert value(LEFT) == value(RIGHT) == frozenset({frozenset(), frozenset({frozens
 ALT = ("Two trees. The left tree has two branches at the root, with the labels false and true. The branch false ends "
        "at once. The branch true goes to a point with one more branch below it. The right tree has infinitely many "
        "branches at the root, with the labels 0, 1, 2, 3 and dots. The branch 0 ends at once. Each other branch goes "
-       "to a point with one more branch below it. Below both trees is the same set, {0, {0}}.")
+       "to a point with one more branch below it. Below both trees is the same set, {∅, {∅}}.")
 
 
 @figure("f9-fpax-tree-set", size=(FULL * 0.9, 2.1), alt=ALT)

@@ -24,9 +24,9 @@ assert all(2 ** n > n * n for n in range(5, 41))
 assert 1.0e12 < 2 ** 40 < 1.2e12
 
 ALT = ("Two plots of five functions of n. Left, with linear scales for n from 1 to 8: the curves log2 n, n, n log2 n "
-       "and n^2 rise more and more steeply, and 2^n starts below n^2 at n = 3 but leaves the top of the picture near "
-       "n = 6. Right, with a logarithmic vertical scale for n up to 40: 2^n is a straight line that rises to 10^12, "
-       "far above n^2, which stays below 2000.")
+       "and n^2 rise more and more steeply, and 2^n lies above n^2 at n = 1 and below it at n = 3, and leaves the "
+       "top of the picture near n = 6. Right, with a logarithmic vertical scale for n up to 40: 2^n is a straight "
+       "line that rises to 10^12, far above n^2, which stays below 2000.")
 
 
 def sample(f, a, b, ymax=None, k=200):

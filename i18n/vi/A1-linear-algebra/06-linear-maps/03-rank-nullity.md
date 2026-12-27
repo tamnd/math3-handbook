@@ -1,7 +1,7 @@
 ---
 title: Định lý hạng và số khuyết
 source: content/A1-linear-algebra/06-linear-maps/03-rank-nullity.md
-source_hash: "1dc024b6"
+source_hash: "f2a4f672"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Một ánh xạ tuyến tính có thể làm mất thông tin, và có thể b�
 Cho $T \colon V \to W$ là ánh xạ tuyến tính, với $\operatorname{im} T$ hữu hạn chiều. **Hạng của ánh xạ tuyến tính** $T$ là số chiều của ảnh của nó, $\operatorname{rank} T = \dim \operatorname{im} T$.
 :::
 
+::: lean def:rank-of-map
+:::
+
 ::: definition def:nullity (Số khuyết)
 Cho $T \colon V \to W$ là ánh xạ tuyến tính, với $\ker T$ hữu hạn chiều. **Số khuyết** của $T$ là số chiều của hạt nhân của nó, $\dim \ker T$.
+:::
+
+::: lean def:nullity
 :::
 
 Với ánh xạ của ma trận $A$, ảnh là không gian cột, và theo @alg:pivot-columns-basis, số chiều của nó là số phần tử trụ. Vậy hạng của ánh xạ chính là hạng của ma trận theo @def:rank, và ký hiệu $\operatorname{rank} A$ mang cùng một nghĩa theo cả hai cách hiểu. Hạt nhân là không gian null, và theo @thm:rank-nullity của Chương 2, số chiều của nó là số $n - r$ các nghiệm đặc biệt.
@@ -63,6 +69,9 @@ Cho $V$ và $W$ hữu hạn chiều, và $T \colon V \to W$ là ánh xạ tuyế
 Nếu $T$ là đơn ánh thì theo @prop:kernel-injective, hạt nhân là $\{\mathbf{0}\}$, nên theo @prop:subspace-dimension, $\dim V = \dim \operatorname{im} T \le \dim W$. Nếu $T$ là toàn ánh thì ảnh là $W$, nên $\dim V = \dim \ker T + \dim W \ge \dim W$.
 :::
 
+::: lean cor:dimension-bounds
+:::
+
 Vậy một ánh xạ tuyến tính không thể biến $\mathbb{R}^3$ vào $\mathbb{R}^2$ mà không mất mát, và không thể phủ kín $\mathbb{R}^3$ từ $\mathbb{R}^2$. Với ma trận, khẳng định thứ nhất là @cor:more-unknowns của Chương 2: một ma trận cỡ $m \times n$ với $n > m$ có hạt nhân khác $\{\mathbf{0}\}$, nên $A\mathbf{x} = \mathbf{0}$ có nghiệm khác $\mathbf{0}$. Khẳng định thứ hai nói rằng một hệ $A\mathbf{x} = \mathbf{b}$ có nhiều phương trình hơn số ẩn sẽ vô nghiệm với một $\mathbf{b}$ nào đó.
 
 Khi hai số chiều bằng nhau, hai tính chất trở thành một.
@@ -73,6 +82,9 @@ Cho $V$ và $W$ có cùng số chiều hữu hạn $n$, và $T \colon V \to W$ l
 
 ::: proof
 Theo @prop:kernel-injective, $T$ là đơn ánh khi và chỉ khi $\dim \ker T = 0$. Theo @eq:rank-nullity-maps, điều này xảy ra khi và chỉ khi $\dim \operatorname{im} T = n$. Theo @prop:subspace-dimension, một không gian con của $W$ có số chiều $n = \dim W$ là toàn bộ $W$, nên điều này xảy ra khi và chỉ khi $T$ là toàn ánh.
+:::
+
+::: lean cor:injective-iff-surjective
 :::
 
 Với một ma trận vuông, điều này nói rằng $A\mathbf{x} = \mathbf{b}$ có nghiệm với mọi $\mathbf{b}$ khi và chỉ khi $A\mathbf{x} = \mathbf{0}$ chỉ có nghiệm $\mathbf{0}$. Sự tồn tại nghiệm với mọi vế phải và tính duy nhất là cùng một tính chất. @thm:invertible-matrix tập hợp điều này cùng các dạng khác của tính khả nghịch.

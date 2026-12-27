@@ -14,6 +14,9 @@ Give each edge a direction, from one end to the other, and number the edges $1, 
 Let a graph have $n$ vertices and $m$ edges, each with a direction. Its **incidence matrix** is the $m \times n$ matrix $B$ with one row for each edge. Row $k$ has the entry $-1$ in the column of the start of edge $k$, the entry $1$ in the column of its end, and 0 elsewhere.
 :::
 
+::: lean def:lap-incidence
+:::
+
 For a vector $\mathbf{x}$ of numbers on the vertices, entry $k$ of $B\mathbf{x}$ is $x_j - x_i$ when edge $k$ runs from $i$ to $j$. So $B\mathbf{x}$ lists the differences of $\mathbf{x}$ along the edges. In an electric network these are the voltage drops along the wires.
 
 ::: example ex:lap-square (The square with a diagonal)
@@ -26,6 +29,9 @@ The diagonal of $B^{\mathsf T}B$ holds the degrees 3, 2, 3, 2, and off the diago
 
 ::: definition def:graph-laplacian (Laplacian matrix)
 Let a graph have the adjacency matrix $A$ and the degrees $d_1, \dots, d_n$, and let $D = \operatorname{diag}(d_1, \dots, d_n)$. The **Laplacian matrix** of the graph is $L = D - A$.
+:::
+
+::: lean def:graph-laplacian
 :::
 
 Each row of $L$ has the degree $d_i$ on the diagonal and $d_i$ entries $-1$, so it adds up to 0: $L\mathbf{1} = \mathbf{0}$. The matrix $L$ is symmetric, since $A$ is. Entry $i$ of $L\mathbf{x}$ is
@@ -50,6 +56,9 @@ $$ \mathbf{x}^{\mathsf T}L\mathbf{x} = \sum_{\text{edges } \{i, j\}} (x_i - x_j)
 
 ::: proof
 By @prop:lap-incidence, $\mathbf{x}^{\mathsf T}L\mathbf{x} = \mathbf{x}^{\mathsf T}B^{\mathsf T}B\mathbf{x} = (B\mathbf{x}) \cdot (B\mathbf{x})$. The entries of $B\mathbf{x}$ are the differences $x_j - x_i$ along the edges, and the dot product adds their squares.
+:::
+
+::: lean prop:laplacian-form
 :::
 
 So $\mathbf{x}^{\mathsf T}L\mathbf{x} \ge 0$ for each $\mathbf{x}$, and $L$ is positive semidefinite, a property that Chapter 12 studies. Its eigenvalues are real by @thm:symmetric-real-eigenvalues, and they are at least 0: if $L\mathbf{x} = \lambda\mathbf{x}$ with a real $\mathbf{x} \ne \mathbf{0}$, then $\lambda\,\mathbf{x} \cdot \mathbf{x} = \mathbf{x}^{\mathsf T}L\mathbf{x} \ge 0$. We list them as $0 = \lambda_1 \le \lambda_2 \le \dots \le \lambda_n$; the first is 0 because $L\mathbf{1} = \mathbf{0}$. The form is small when $\mathbf{x}$ changes little along the edges, and it is 0 for a constant $\mathbf{x}$.
@@ -95,6 +104,9 @@ The null space of the Laplacian $L$ of a graph has the indicator vectors of the 
 Let $L\mathbf{x} = \mathbf{0}$. Then $\mathbf{x}^{\mathsf T}L\mathbf{x} = 0$, and by @prop:laplacian-form each square $(x_i - x_j)^2$ over an edge is 0. So $x_i = x_j$ for each edge $\{i, j\}$, and along a walk the entry of $\mathbf{x}$ does not change. So $\mathbf{x}$ is constant on each component, with the value $c_C$ on the component $C$, and $\mathbf{x} = \sum_C c_C\mathbf{1}_C$. The indicator vectors span $N(L)$.
 
 Each indicator vector is in $N(L)$: each edge has both ends in $C$ or none in $C$, so $B\mathbf{1}_C = \mathbf{0}$ and $L\mathbf{1}_C = B^{\mathsf T}B\mathbf{1}_C = \mathbf{0}$. The indicator vectors of distinct components have their 1s in distinct places, so they are independent. They are a basis, and $\dim N(L)$ is their number. The symmetric matrix $L$ is diagonalizable by @thm:spectral-real, so the algebraic multiplicity of its eigenvalue 0 is $\dim N(L)$, and $\lambda_2 > 0$ exactly when $\dim N(L) = 1$.
+:::
+
+::: lean thm:laplacian-components
 :::
 
 ::: example ex:lap-two-pieces (A graph in two pieces)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.79pt" height="154.98pt" viewBox="0 0 329.79 154.98">
 <!-- figure d2-qan-box-paths from figs/D2/d2-qan-box-paths.py, function box; fig:qan-box-paths -->
-<metadata id="m3-figure">{"name": "d2-qan-box-paths", "source": "figs/D2/d2-qan-box-paths.py", "function": "box", "labels": ["fig:qan-box-paths"], "sha256": "a974b28dcc9395d0e3769a83e4bbe52f2dd97dcaed680182dd98eb109de02851", "alt": "Two panels. Left: a grid 4 cells wide and 5 high with a staircase path from the bottom left to the top right corner, labelled by the word 010011010. The 9 cells above the path are shaded; their rows have 4, 3, 1 and 1 cells. Right: a grid with its top right corner marked; one path arrives by a last step E from the left, another by a last step N from below, where the whole top row lies above the path."}</metadata>
+<metadata id="m3-figure">{"name": "d2-qan-box-paths", "source": "figs/D2/d2-qan-box-paths.py", "function": "box", "labels": ["fig:qan-box-paths"], "sha256": "e15e3adba24e58a13aaf86e4167016409cad94c8acdb0d023a300d24d3a8c369", "alt": "Two panels. Left: a grid 4 cells wide and 5 high with a staircase path from the bottom left to the top right corner, labelled by the word 010011010. The 9 cells above the path are shaded; their rows have 4, 3, 1 and 1 cells. Right: two 3 by 3 grids with the top right corner marked; in the first the path arrives by a last step E from the left, in the second by a last step N from below, where the whole top row lies above the path."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

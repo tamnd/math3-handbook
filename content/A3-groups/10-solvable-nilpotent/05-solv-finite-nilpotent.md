@@ -20,6 +20,9 @@ Let $G$ be a nilpotent group, and let $H$ be a subgroup of $G$ with $H \neq G$. 
 Let $Z_0 \subseteq Z_1 \subseteq \dots \subseteq Z_c = G$ be the upper central series. Since $Z_0 = \{e\} \subseteq H$ and $Z_c = G \not\subseteq H$, there is a largest $i < c$ with $Z_i \subseteq H$. Choose $x \in Z_{i+1}$ with $x \notin H$. For every $h \in H$ we have $[x, h] \in Z_i \subseteq H$, and so $x h x^{-1} = [x, h] \, h \in H$. Hence $x$ normalizes $H$ (@def:act-centralizer), and $x \in N_G(H)$ but $x \notin H$.
 :::
 
+::: lean prop:solv-normalizers-grow
+:::
+
 ## The Sylow subgroups of a nilpotent group
 
 ::: theorem thm:solv-finite-nilpotent (Finite nilpotent groups)
@@ -41,12 +44,18 @@ Let $G$ be a finite group, and let $p_1, \dots, p_k$ be the distinct primes that
 *4 implies 1.* Each $P_j$ is nilpotent by @prop:solv-p-group-nilpotent. It remains to show that a direct product $H \times K$ of nilpotent groups is nilpotent. Commutators in $H \times K$ are computed in each coordinate: $[(h, k), (h', k')] = ([h, h'], [k, k'])$. By induction on $i$ this gives $\gamma_i(H \times K) \subseteq \gamma_i(H) \times \gamma_i(K)$. If $\gamma_{c+1}(H)$ and $\gamma_{c+1}(K)$ are trivial, so is $\gamma_{c+1}(H \times K)$.
 :::
 
+::: lean thm:solv-finite-nilpotent
+:::
+
 ::: corollary cor:solv-coprime-commute (Elements of coprime orders)
 In a finite nilpotent group, two elements whose orders are coprime commute.
 :::
 
 ::: proof
 Write $G = P_1 \times \dots \times P_k$ as in @thm:solv-finite-nilpotent. Let $x$ have order $m$. The coordinate of $x$ in $P_j$ has an order that divides $m$ and is a power of $p_j$, so it is $e$ unless $p_j$ divides $m$. If $y$ has an order prime to $m$, the coordinates where $x$ and $y$ differ from $e$ lie in different factors. Elements of different factors commute, so $xy = yx$.
+:::
+
+::: lean cor:solv-coprime-commute
 :::
 
 The theorem gives a quick test. In $S_3$ there are three Sylow 2-subgroups, so $S_3$ is not nilpotent. In $D_6$, of order 12, the subgroups $\{e, r^3, r^j s, r^{j+3} s\}$ for $j = 0, 1, 2$ are three different Sylow 2-subgroups, so $D_6$ is not nilpotent, as we found in @ex:solv-dihedral. In $A_4$ the element $(1\ 2)(3\ 4)$ of order 2 and the element $(1\ 2\ 3)$ of order 3 do not commute, so $A_4$ is not nilpotent either. The four classes of groups met in this chapter are nested, as @fig:solv-nested-classes shows.

@@ -49,6 +49,9 @@ Two facts follow. Every permutation can be sorted into the identity by swaps, an
 If a permutation $p$ is written as a product of $k$ swaps in one way and of $l$ swaps in another, then $k \equiv l \equiv \operatorname{inv}(p) \pmod 2$.
 :::
 
+::: lean cor:ivt-swap-count
+:::
+
 A permutation is even if $\operatorname{inv}(p)$ is even and odd otherwise. The sign of a permutation in linear algebra, $+1$ for even and $-1$ for odd, rests on this corollary. In terms of the [[cycle-decomposition|cycle decomposition]], a cycle of length $m$ is a product of $m - 1$ swaps, so a permutation of $n$ items with $c$ cycles, fixed points included, is a product of $n - c$ swaps.
 
 ## The fifteen puzzle

@@ -7,7 +7,7 @@ The composite trapezoidal rule $T_n$ of N1 has the error $c_1 h^{2} + O(h^{4})$ 
 ## Bernoulli polynomials
 
 ::: definition def:qdr-bernoulli (Bernoulli polynomials and numbers)
-The **Bernoulli polynomials** $B_0, B_1, B_2, \dots$ are defined by $B_0(x) = 1$ and, for $k \ge 1$,
+The Bernoulli polynomials $B_0, B_1, B_2, \dots$ are defined by $B_0(x) = 1$ and, for $k \ge 1$,
 $$ B_k'(x) = k \, B_{k - 1}(x) , \qquad \int_0^1 B_k(x) \, dx = 0 . $$
 The **Bernoulli numbers** are $B_k = B_k(0)$.
 :::

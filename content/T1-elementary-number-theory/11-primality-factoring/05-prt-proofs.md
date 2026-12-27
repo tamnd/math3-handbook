@@ -14,6 +14,9 @@ Let $n \geq 2$ and let $a$ be an integer with $a^{n-1} \equiv 1 \pmod n$ and $a^
 The first congruence makes $a$ a unit. By @prop:ord-divides its order divides $n - 1$ but none of the $(n - 1)/q$, so it is $n - 1$, as in @prop:ord-test. The order also divides $\varphi(n)$ by @prop:euler-theorem, so $n - 1 \leq \varphi(n)$. Then every $k$ with $1 \leq k \leq n - 1$ is coprime to $n$, and $n$ is prime.
 :::
 
+::: lean thm:prt-lucas
+:::
+
 This is **Lucas's test**, which Lucas gave in 1876 [@lucas1878]. It needs the prime factors of $n - 1$, and these are known for numbers built to have them, such as $k \cdot 2^m + 1$. A partial factorization is enough.
 
 ::: theorem thm:prt-pocklington (Pocklington's test)
@@ -56,6 +59,9 @@ $$
 \omega^{2^{p-2}} = -\bar\omega^{2^{p-2}}, \qquad \text{so} \qquad \omega^{2^{p-1}} = -(\omega \bar\omega)^{2^{p-2}} = -1 .
 $$
 So $\omega$ is a unit of $X$ with $\omega^{2^p} = 1$ and $\omega^{2^{p-1}} \neq 1$, and its order is $2^p$ by the argument of @prop:ord-divides. Its powers $\omega, \omega^2, \dots, \omega^{2^p}$ are distinct units, so $2^p \leq q^2 - 1 < M = 2^p - 1$, a contradiction.
+:::
+
+::: lean thm:prt-lucas-lehmer
 :::
 
 ::: algorithm alg:prt-lucas-lehmer (The Lucas-Lehmer test)

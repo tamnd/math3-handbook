@@ -33,6 +33,9 @@ where the derived series has the same radius $R$.
 Fix $x_0$ with $|x_0| < R$, and pick $r$ with $|x_0| < r < R$. The derivative of the partial sum $s_N(x) = \sum_{n=0}^N c_n x^n$ is the partial sum $s_N'$ of the derived series. This series has the radius $R$ by @lem:ps-derived-radius, so by @thm:ps-uniform the $s_N'$ converge uniformly on $[-r, r]$ to its sum $g$. Also $s_N(0) = c_0$ converges. So @thm:uniform-limit-derivative gives that $f = \lim s_N$ is differentiable on $[-r, r]$ with $f' = g$. Since $x_0$ lies inside $(-r, r)$, this is the derivative of $f$ at $x_0$.
 :::
 
+::: lean thm:power-series-differentiable
+:::
+
 The derived series is again a power series with the radius $R$, so the theorem applies to it again.
 
 ::: corollary cor:ps-smooth (Power series are smooth)
@@ -46,12 +49,18 @@ $$ c_k = \frac{f^{(k)}(0)}{k!} \qquad\text{for } k = 0, 1, 2, \dots $$ {#eq:ps-c
 Induction on $k$ with @thm:power-series-differentiable. Each $f^{(k)}$ is differentiable, so it is continuous. At $x = 0$ only the term with $n = k$ is not zero, and it is $k!\, c_k$.
 :::
 
+::: lean cor:ps-smooth
+:::
+
 ::: corollary cor:ps-uniqueness (Uniqueness of coefficients)
 If $\sum a_n x^n$ and $\sum b_n x^n$ converge and have the same sum on an interval $(-\delta, \delta)$ with $\delta > 0$, then $a_n = b_n$ for all $n$.
 :::
 
 ::: proof
 The common sum $f$ has $a_n = f^{(n)}(0)/n! = b_n$ by @eq:ps-coefficient. The derivatives at 0 use only the values of $f$ near 0.
+:::
+
+::: lean cor:ps-uniqueness
 :::
 
 Uniqueness means that each way to find a power series for a function gives the same coefficients. Integration term by term follows from differentiation.
@@ -63,6 +72,9 @@ $$ \int_0^x f(t) \, dt = \sum_{n=0}^\infty \frac{c_n}{n + 1} x^{n+1} . $$
 
 ::: proof
 Let $F$ be the sum of the integrated series. It has the radius $R$ by @lem:ps-derived-radius, and its derived series is $\sum c_n x^n$, so $F' = f$ on $(-R, R)$ by @thm:power-series-differentiable. The function $f$ is continuous, and @thm:ftc-second gives $\int_0^x f = F(x) - F(0) = F(x)$.
+:::
+
+::: lean prop:ps-integrate
 :::
 
 @thm:uniform-limit-integral gives a second proof. Integration of the geometric series gives two new series.

@@ -1,0 +1,10 @@
+key: olver1974
+type: book
+authors: [Frank W. J. Olver]
+title: Asymptotics and Special Functions
+publisher: Academic Press
+address: New York
+year: 1974
+doi: 10.1016/c2013-0-11254-8
+open: false
+note: Reprinted by A K Peters in 1997. Chapter 8 is on sums and sequences, with the Euler-Maclaurin formula and a contour integral for its remainder.

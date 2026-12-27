@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/C4-optimization/00-front/01-c4-how-to-use.md
-source_hash: "234505c5"
+source_hash: "6cb3fe6a"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Mỗi chương có cùng các phần.
 8. Một bản tóm tắt.
 9. Bài tập trên một thang bốn bậc. Một sao (★) là một áp dụng trực tiếp của một mục. Hai sao (★★) cần chọn một phương pháp hay dùng hai mục cùng nhau. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo nghiên cứu và các sách kinh điển. Các bài đánh dấu (Tính trên máy) yêu cầu bạn chạy một chương trình của chương, sửa nó, và giải thích điều bạn thấy. Mọi bài tập đều có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Cuốn sách này không có hộp chứa mã Lean. Một số định lý của nó cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra mọi bước của một chứng minh, trong thư viện Lean của bộ sách, và mỗi chương có một bài tập bằng Lean. F1, Chương 12 dạy cách đọc Lean. Thư viện Lean Mathlib có tập lồi và hàm lồi, bao lồi với các định lý Carathéodory, Radon và Helly, và điểm cực biên. Nó cũng có các định lý tách ở dạng Hahn và Banach, một dạng của bổ đề Farkas cho nón, hàm lồi mạnh và gradient. Nó không có định lý Karush, Kuhn và Tucker và không có đối ngẫu của quy hoạch tuyến tính. Nó không có thuật toán như phương pháp đơn hình hay phương pháp hạ gradient, nên các định lý về tốc độ của chúng chưa có chứng minh Lean.
+Sau nhiều phát biểu của cuốn sách này có một hộp mang tên “Trong Lean”. Hộp này cho biết tên của phát biểu trong Lean và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua nó. Một số định lý của sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra mọi bước của một chứng minh, trong thư viện Lean của bộ sách, và mỗi chương có một bài tập bằng Lean. F1, Chương 12 dạy cách đọc Lean. Thư viện Lean Mathlib có tập lồi và hàm lồi, bao lồi với các định lý Carathéodory, Radon và Helly, và điểm cực biên. Nó cũng có các định lý tách ở dạng Hahn và Banach, một dạng của bổ đề Farkas cho nón, hàm lồi mạnh và gradient. Nó không có định lý Karush, Kuhn và Tucker và không có đối ngẫu của quy hoạch tuyến tính. Nó không có thuật toán như phương pháp đơn hình hay phương pháp hạ gradient, nên phần lớn các định lý về tốc độ của chúng chưa có chứng minh Lean.
 
 ## Cách đọc
 

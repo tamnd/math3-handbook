@@ -1,7 +1,7 @@
 ---
 title: Họ các tập hợp được đánh chỉ số
 source: content/F1-proofs/04-sets/05-indexed-families.md
-source_hash: "4aa0aead"
+source_hash: "b76a22ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Hợp của hai tập hợp mở rộng được cho ba tập hợp, và theo @p
 Cho $I$ là một tập hợp, và với mỗi $i \in I$, cho $A_i$ là một tập hợp. Các tập $A_i$ tạo thành một **họ được đánh chỉ số** $(A_i)_{i \in I}$ với tập chỉ số $I$. Hợp và giao của họ là
 $$ \bigcup_{i \in I} A_i = \{x \mid x \in A_i \text{ với ít nhất một } i \in I\}, \qquad \bigcap_{i \in I} A_i = \{x \mid x \in A_i \text{ với mọi } i \in I\} . $$
 Với giao, ta đòi hỏi $I$ khác rỗng.
+:::
+
+::: lean def:indexed-union
 :::
 
 Hợp của một họ ứng với lượng từ “tồn tại”, còn giao ứng với “với mọi”, của Chương 2. Khi $I = \{1, 2\}$, hợp của họ là $A_1 \cup A_2$, và giao là $A_1 \cap A_2$. Vậy định nghĩa này mở rộng các phép toán của @sec:set-operations. Khi $I = \{1, 2, 3, \dots\}$, ta cũng viết $\bigcup_{n=1}^{\infty} A_n$ và $\bigcap_{n=1}^{\infty} A_n$. Ký hiệu $\infty$ ở trên chỉ nói rằng chỉ số chạy qua mọi số nguyên dương.

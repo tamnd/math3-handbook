@@ -12,6 +12,9 @@ Can we list all binary words of length $d$ so that each word differs from the ne
 The reflected Gray code $G_d$ is a list of the binary words of length $d$. The list $G_1$ is $0, 1$. For $d \ge 1$, the list $G_{d+1}$ is the list $G_d$ with a 0 put in front of each word, followed by the list $G_d$ in reverse order with a 1 put in front of each word.
 :::
 
+::: lean def:cons-gray
+:::
+
 So $G_2$ is $00, 01, 11, 10$, and $G_3$ is $000, 001, 011, 010, 110, 111, 101, 100$. @fig:cons-gray shows the lists and the cycle that $G_3$ makes on the cube.
 
 ::: figure fig:cons-gray {fig=d11-cons-gray}
@@ -49,6 +52,9 @@ A second list asks for more. Write $2^k$ bits around a circle. Starting at each 
 
 ::: definition def:cons-de-bruijn (De Bruijn sequence)
 Let $k \ge 1$. A de Bruijn sequence of order $k$ is a sequence $b_1, b_2, \dots, b_{2^k}$ of bits such that the $2^k$ words $b_i b_{i+1} \dots b_{i+k-1}$, for $i = 1, \dots, 2^k$, are all different. The indices are taken modulo $2^k$, so the sequence is read around a circle.
+:::
+
+::: lean def:cons-de-bruijn
 :::
 
 Trying bits one at a time is slow, and an early choice can block the end. The graph has an arrow for each word of length $k$, and an Eulerian circuit uses each arrow once.

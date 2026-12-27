@@ -10,6 +10,9 @@ Chapter 1 wrote permutations as products of cycles by a walk: start at a point, 
 Let $X$ be a finite set, and let $a_1, \dots, a_k$ be $k \geq 2$ distinct points of $X$. The **cycle** $(a_1\ a_2\ \dots\ a_k)$ is the permutation of $X$ that sends $a_i$ to $a_{i+1}$ for $i < k$, sends $a_k$ to $a_1$, and fixes every other point. Its length is $k$, and a cycle of length $k$ is a [$k$-cycle]{.idx}. The set $\{a_1, \dots, a_k\}$ is the [support]{.idx} of the cycle. Two cycles are [disjoint]{.idx} when their supports are disjoint.
 :::
 
+::: lean def:alt-cycle
+:::
+
 The same cycle has $k$ names, one for each starting point: $(1\ 5\ 9\ 4) = (5\ 9\ 4\ 1) = (9\ 4\ 1\ 5) = (4\ 1\ 5\ 9)$. The support of a cycle is the set of points that it moves. A $k$-cycle has order $k$, and its inverse runs the other way: $(a_1\ a_2\ \dots\ a_k)^{-1} = (a_k\ \dots\ a_2\ a_1)$. Disjoint cycles commute, as we saw in @sec:grp-order.
 
 Take the permutation $\sigma$ of $\{1, \dots, 9\}$ with the bottom row $5\ 7\ 2\ 1\ 9\ 8\ 3\ 6\ 4$ in two-line notation. The left panel of @fig:alt-cycle-arrows draws an arrow from each point to its image. The arrows close up into three loops, in the right panel:
@@ -35,6 +38,9 @@ when $k \geq 2$.
 Let $O_1, \dots, O_r$ be the orbits with at least two points. The cycles $c_{O_1}, \dots, c_{O_r}$ are disjoint, so they commute. Their product sends a point $x$ of $O_i$ to $c_{O_i}(x) = \sigma(x)$, since the other cycles fix $x$ and $c_{O_i}(x)$. It fixes a point that lies in no $O_i$, and so does $\sigma$. So $\sigma = c_{O_1} \cdots c_{O_r}$.
 
 For the uniqueness, let $\sigma = d_1 \cdots d_s$ with disjoint cycles $d_j$. On the support $D_j$ of $d_j$ the other cycles act as the identity, so $\sigma$ agrees with $d_j$ on $D_j$. So $D_j$ is closed under $\sigma$ and is one loop of $d_j$, hence one orbit of $\langle \sigma \rangle$, and $d_j = c_{D_j}$. Every point moved by $\sigma$ lies in some $D_j$, so every orbit with two or more points is some $D_j$. Hence the $d_j$ are the $c_{O_i}$ in some order.
+:::
+
+::: lean thm:alt-cycle-decomposition
 :::
 
 The theorem is the decomposition promised in Chapter 1. The orbits of size 1 are the fixed points of $\sigma$. We leave them out of the product, but we count them when we describe the shape of $\sigma$ in @sec:alt-conjugacy. The program of Chapter 1, `Cycles` in the package `perm`, is the walk of the proof. With the decomposition, @prop:grp-permutation-order gives the order: $\sigma$ above has order $\operatorname{lcm}(4, 3, 2) = 12$.

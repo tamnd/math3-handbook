@@ -9,8 +9,8 @@ The rule for two digits is short. Join the two least likely letters into one new
 ::: example ex:srcd-huffman (The five letters)
 The chances are 0.4, 0.2, 0.2, 0.1, 0.1. First join $d$ and $e$ into $de$, with the chance 0.2. Now there are three letters with the chance 0.2, namely $b$, $c$ and $de$, and any two of them can be joined.
 
-- Join $b$ and $c$ into $bc$ with 0.4. Then 0.4, 0.4 and 0.2 are left. Join $a$ and $de$, and then the last two. This gives code A, with the lengths 2, 2, 2, 3, 3.
-- Join $c$ and $de$ into $cde$ with 0.4. Then join $b$ and $cde$, and at the end $a$. This gives code B, with the lengths 1, 2, 3, 4, 4.
+- Join $c$ and $de$ into $cde$ with 0.4. Then 0.4, 0.4 and 0.2 are left. Join $a$ and $b$, and then the last two. This gives code A, with the lengths 2, 2, 2, 3, 3.
+- Start in the same way, but then join $b$ and $cde$, and at the end $a$. This gives code B, with the lengths 1, 2, 3, 4, 4.
 
 @fig:srcd-huffman shows both ways. The sums of the chances of the new letters are $0.2 + 0.4 + 0.6 + 1 = 2.2$ in both cases, and this is the mean length. The lengths of code A differ less from each other, which helps if a code word must fit into a small register.
 :::

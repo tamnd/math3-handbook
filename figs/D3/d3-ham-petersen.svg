@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="144.35pt" height="137.98pt" viewBox="0 0 144.35 137.98">
 <!-- figure d3-ham-petersen from figs/D3/d3-ham-petersen.py, function petersen_case; fig:ham-petersen -->
-<metadata id="m3-figure">{"name": "d3-ham-petersen", "source": "figs/D3/d3-ham-petersen.py", "function": "petersen_case", "labels": ["fig:ham-petersen"], "sha256": "5dc9a476ecc368946c1fba1b80380b68fcabdb90a94335a9420917beb0ab6689", "alt": "The Petersen graph: an outer pentagon u0 to u4, an inner five-pointed star v0 to v4 and five spokes. The spoke from u0 to v0 is dashed. Colored edges form a cycle of five edges through u0, u1, v1, v4 and u4, and the other forced edges are colored too."}</metadata>
+<metadata id="m3-figure">{"name": "d3-ham-petersen", "source": "figs/D3/d3-ham-petersen.py", "function": "petersen_case", "labels": ["fig:ham-petersen"], "sha256": "0d5459693562672fb5047f6120a6e6cb0f6863403bccd695117688ec0f289aa0", "alt": "The Petersen graph: an outer pentagon u0 to u4, an inner five-pointed star v0 to v4 and five spokes. The spoke from u0 to v0 and four more edges are dashed. Colored edges form a cycle of five edges through u0, u1, v1, v4 and u4, and thick black edges form a second one through v0, v2, u2, u3 and v3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

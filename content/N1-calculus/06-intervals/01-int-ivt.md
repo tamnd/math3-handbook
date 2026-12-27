@@ -87,6 +87,9 @@ Let $f$ be continuous on an interval $I$. Then the image $f(I) = \{f(x) : x \in 
 Let $u < w < v$ with $u = f(x)$ and $v = f(y)$ for some $x, y \in I$. The closed interval between $x$ and $y$ lies in $I$, and @thm:intermediate-value on it gives a point $z$ with $f(z) = w$. So $f(I)$ is convex, and a nonempty convex set is an interval.
 :::
 
+::: lean cor:int-image-interval
+:::
+
 The image can be an interval of another kind than $I$. For $x^2$ on $(-1, 1)$ it is $[0, 1)$, and @exr:int-images finds more cases. Both hypotheses of the theorem are needed. Continuity: the function $H$ with $H(x) = -1$ for $x < 0$ and $H(x) = 1$ for $x \ge 0$ has $H(-1) < 0 < H(1)$ and no zero. An interval: the function $1/x$ on $[-1, 0) \cup (0, 1]$ is continuous at each point of its domain, with $1/x = -1$ at $-1$ and $1$ at $1$, and it is never 0. The example of $x^2 - 2$ on $\mathbb{Q}$ shows that the domain must be an interval of real numbers.
 
 ::: example ex:int-roots (Locating roots)

@@ -1,7 +1,7 @@
 ---
 title: Hệ thặng dư và $\mathbb{Z}/n\mathbb{Z}$
 source: content/T1-elementary-number-theory/01-integers-mod-n/01-zn-residues.md
-source_hash: "89769b52"
+source_hash: "e3af275d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cố định một môđun $n \geq 2$. F1 đã chia các số nguyên thành $n$
 Cho $n \geq 2$. Một tập gồm $n$ số nguyên là một **hệ thặng dư đầy đủ** modulo $n$ nếu nó chứa đúng một số nguyên từ mỗi lớp đồng dư modulo $n$.
 :::
 
+::: lean def:zn-complete-system
+:::
+
 Vì có $n$ lớp, một tập gồm $n$ số nguyên là một hệ thặng dư đầy đủ khi và chỉ khi không có hai phần tử nào của nó đồng dư modulo $n$. Các số dư $\{0, 1, \dots, n-1\}$ tạo thành một hệ như vậy. Với $n$ lẻ, các số từ $-(n-1)/2$ đến $(n-1)/2$ tạo thành một hệ khác, các thặng dư có giá trị tuyệt đối nhỏ nhất. Modulo 7 chúng là $-3, -2, \dots, 3$, và chúng làm các phép tính bằng tay ngắn hơn: $6 \cdot 5 \equiv (-1)(-2) = 2 \pmod 7$.
 
 ::: proposition prop:zn-shift-scale (Dịch chuyển một hệ đầy đủ)
@@ -26,12 +29,18 @@ Cho $\{r_1, \dots, r_n\}$ là một hệ thặng dư đầy đủ modulo $n$, ch
 Có $n$ số, nên chỉ cần chỉ ra rằng không có hai số nào đồng dư. Nếu $a r_i + b \equiv a r_j + b$, thì $a r_i \equiv a r_j$, và $r_i \equiv r_j$ bằng cách giản ước $a$ (@cor:pc-cancel). Khi đó $i = j$, vì các $r_i$ nằm trong các lớp khác nhau.
 :::
 
+::: lean prop:zn-shift-scale
+:::
+
 Điều kiện $\gcd(a, n) = 1$ là cần thiết. Modulo 6 các số $2 \cdot 0, 2 \cdot 1, \dots, 2 \cdot 5$ cho các số dư $0, 2, 4, 0, 2, 4$, và ba lớp bị bỏ sót.
 
 ## Vành các lớp
 
 ::: definition def:zn-ring (Các số nguyên modulo n)
 Cho $n \geq 2$. Tập các lớp đồng dư modulo $n$, với phép cộng $[a] + [b] = [a + b]$ và phép nhân $[a][b] = [ab]$, là $\mathbb{Z}/n\mathbb{Z}$, các số nguyên modulo $n$.
+:::
+
+::: lean def:zn-ring
 :::
 
 Tổng và tích không phụ thuộc vào các số nguyên $a$ và $b$ mà ta chọn từ các lớp, theo @prop:pc-congruence-arithmetic. Vậy các quy tắc của số học số nguyên vẫn đúng: phép cộng và phép nhân có tính giao hoán và kết hợp, phép nhân phân phối với phép cộng, $[0]$ và $[1]$ là các phần tử trung hòa, và $[-a]$ là phần tử đối của $[a]$. Trong ngôn ngữ đại số, $\mathbb{Z}/n\mathbb{Z}$ là một vành giao hoán.
@@ -44,6 +53,9 @@ Trong các số nguyên, một tích bằng không chỉ khi một thừa số b
 
 ::: definition def:zn-zero-divisor (Ước của không)
 Cho $n \geq 2$. Một lớp $a \neq 0$ của $\mathbb{Z}/n\mathbb{Z}$ là một **ước của không** nếu $ab = 0$ với một lớp $b \neq 0$ nào đó.
+:::
+
+::: lean def:zn-zero-divisor
 :::
 
 ::: proposition prop:zn-zero-divisor-gcd (Ước của không và ước chung lớn nhất)

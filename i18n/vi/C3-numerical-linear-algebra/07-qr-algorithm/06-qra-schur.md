@@ -1,7 +1,7 @@
 ---
 title: Sau khi hội tụ
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/06-qra-schur.md
-source_hash: "5a6adcbe"
+source_hash: "e9319a49"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,10 +67,10 @@ Ma trận đồng hành $C$ của $p(x) = x^{n} + c_{n - 1} x^{n - 1} + \dots + 
 
 Edelman và Murakami đã chỉ ra rằng các nghiệm tính được là các nghiệm chính xác của một đa thức có các hệ số lân cận [@edelmanmurakami1995]. Khi đó các nghiệm dịch đi bao xa là vấn đề về số điều kiện của chúng. Đặt $\kappa_k = \sum_j \lvert c_j \rvert k^{j} / (k \lvert p'(k) \rvert)$ là số điều kiện tương đối của nghiệm $k$ dưới các thay đổi tương đối nhỏ của các hệ số.
 
-@fig:qra-roots áp dụng `Roots` cho đa thức Wilkinson bậc 20. Mọi nghiệm tính được đều là số thực. Nghiệm 1 đúng với sai số dưới $10^{-12}$, và các nghiệm 1 đến 4 đúng đến $10^{-7}$. Sai số tăng đến 0.20 tại nghiệm 15 và 0.21 tại nghiệm 16, rồi giảm xuống khoảng $2 \cdot 10^{-3}$ tại nghiệm 20. Số điều kiện $\kappa_{15}$ vào khoảng $5.0 \cdot 10^{13}$, và mọi sai số đều nhiều nhất bằng 16 lần ước lượng $\kappa_k u k$. Thuật toán chính xác đến mức bài toán cho phép.
+@fig:qra-roots áp dụng `Roots` cho đa thức Wilkinson bậc 20. Nghiệm 1 đúng với sai số dưới $10^{-11}$, và các nghiệm 1 đến 4 đúng đến $10^{-6}$. Sai số lớn nhất ở gần nghiệm 15, nằm giữa 0.2 và khoảng 1, rồi giảm xuống dưới 0.02 tại nghiệm 20. Phần còn lại phụ thuộc vào cách làm tròn của máy. Trên một máy, mọi nghiệm tính được đều là số thực; trên một máy khác, một số nghiệm kề nhau, chẳng hạn 15 và 16, trở thành một cặp số phức liên hợp. Số điều kiện $\kappa_{15}$ vào khoảng $5.0 \cdot 10^{13}$, và mọi sai số đều nhiều nhất bằng 50 lần ước lượng $\kappa_k u k$. Thuật toán chính xác gần đến mức bài toán cho phép.
 
 ::: figure fig:qra-roots {fig=c3-qra-roots width=0.9}
-Các nghiệm của đa thức Wilkinson $(x - 1)(x - 2) \cdots (x - 20)$ tính từ các hệ số đã làm tròn, dưới dạng các trị riêng của ma trận đồng hành đã cân bằng hóa. Chấm: sai số của nghiệm tính được nằm gần $k$. Nét đứt: ước lượng $\kappa_k u k$.
+Các nghiệm của đa thức Wilkinson $(x - 1)(x - 2) \cdots (x - 20)$ tính từ các hệ số đã làm tròn, dưới dạng các trị riêng của ma trận đồng hành đã cân bằng hóa. Chấm: khoảng cách từ $k$ đến nghiệm tính được thứ $k$, theo thứ tự của phần thực. Nét đứt: ước lượng $\kappa_k u k$.
 :::
 
 ::: check chk:qra-schur

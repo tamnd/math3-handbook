@@ -1,7 +1,7 @@
 ---
 title: Định lý Lagrange
 source: content/A3-groups/02-subgroups-cosets/05-cos-lagrange.md
-source_hash: "6aeac389"
+source_hash: "c4d6dedc"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ |G| = [G : H] \cdot |H| . $$ {#eq:cos-lagrange}
 Theo @prop:cos-cosets-partition các lớp kề trái của $H$ tạo thành một phân hoạch của $G$, và có $[G : H]$ lớp kề như vậy. Theo @prop:cos-coset-size mỗi lớp kề có $|H|$ phần tử. Cộng kích thước của các phần ta được $|G| = [G : H] \cdot |H|$.
 :::
 
+::: lean thm:cos-lagrange
+:::
+
 Vậy một nhóm cấp 12 không có nhóm con cấp 5, 7, 8, 9, 10 hoặc 11. Trong $D_4$ các nhóm con của @fig:cos-opening có cấp 1, 2, 4 và 8, đều là ước của 8. Định lý không nói rằng với mỗi ước có một nhóm con có cấp đó; @sec:cos-converse cho thấy có thể không có.
 
 ## Cấp của các phần tử
@@ -32,6 +35,9 @@ Cho $G$ là một nhóm hữu hạn và $g \in G$. Khi đó $\operatorname{ord}(
 
 ::: proof
 Theo @prop:cos-cyclic-order nhóm con $\langle g \rangle$ có $\operatorname{ord}(g)$ phần tử, và theo @thm:cos-lagrange số này chia hết $|G|$. Viết $|G| = m \operatorname{ord}(g)$. Khi đó $g^{|G|} = (g^{\operatorname{ord}(g)})^m = e$.
+:::
+
+::: lean cor:cos-order-divides
 :::
 
 ::: example ex:cos-orders-s4 (Cấp của các phần tử trong $S_4$)
@@ -46,6 +52,9 @@ Một nhóm $G$ có cấp nguyên tố $p$ là nhóm cyclic, và mỗi phần t�
 Cho $g \neq e$. Cấp của $\langle g \rangle$ chia hết $p$ và khác 1, nên nó bằng $p$, và $\langle g \rangle = G$. Một nhóm cyclic cấp $p$ đẳng cấu với $\mathbb{Z}/p$ theo @sec:cos-cyclic.
 :::
 
+::: lean cor:cos-prime-order
+:::
+
 Vậy, sai khác một đẳng cấu, có một nhóm cấp 2, một nhóm cấp 3, một nhóm cấp 5 và một nhóm cấp 7. Cùng với hai nhóm cấp 4 và hai nhóm cấp 6 mà Cayley tìm ra (@exr:grp-cayley-1854), điều này liệt kê các nhóm có cấp nhỏ hơn 8. Chương 12 đi tiếp tới cấp 15.
 
 ## Fermat và Euler
@@ -58,6 +67,9 @@ Nếu $\gcd(a, n) = 1$ thì $a^{\varphi(n)} \equiv 1 \pmod{n}$. Đặc biệt, n
 
 ::: proof
 Lớp của $a$ nằm trong $U(n)$, một nhóm cấp $\varphi(n)$. Theo @cor:cos-order-divides lũy thừa bậc $\varphi(n)$ của nó là lớp đơn vị $1$. Với một số nguyên tố $p$, $\varphi(p) = p - 1$, và điều này cho định lý Fermat nhỏ (@thm:fermat-little).
+:::
+
+::: lean cor:cos-euler
 :::
 
 F1 đã chứng minh các định lý này bằng cách khai triển tích của mọi phần tử khả nghịch theo hai cách. Chứng minh bằng nhóm giấu phép tính đó bên trong phân hoạch thành các lớp kề. Cấp của $a$ modulo $n$, tức số $k \ge 1$ nhỏ nhất với $a^k \equiv 1$, chia hết $\varphi(n)$. Chẳng hạn $2$ có cấp $10$ modulo $11$, một ước của $\varphi(11) = 10$, và $3$ có cấp $5$, vì $3^5 = 243 = 22 \cdot 11 + 1$.

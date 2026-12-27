@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.26pt" height="72.7pt" viewBox="0 0 380.26 72.7">
 <!-- figure d2-qan-opening from figs/D2/d2-qan-opening.py, function opening; fig:qan-opening -->
-<metadata id="m3-figure">{"name": "d2-qan-opening", "source": "figs/D2/d2-qan-opening.py", "function": "opening", "labels": ["fig:qan-opening"], "sha256": "a5b38da2b4066f83f6fc28cdcff3f56b59e706ae07433622ef45fd5ef59b86f6", "alt": "Six 2 by 2 grids in a row. In each a path of four unit steps goes from the bottom left corner to the top right corner, and the cells above the path are shaded. The words under the grids are 0011, 0101, 0110, 1001, 1010 and 1100, with 0, 1, 2, 2, 3 and 4 shaded cells."}</metadata>
+<metadata id="m3-figure">{"name": "d2-qan-opening", "source": "figs/D2/d2-qan-opening.py", "function": "opening", "labels": ["fig:qan-opening"], "sha256": "ed12e12075a5f9087a08b594690339948174d8a06c45a04d73a7e4911738ad74", "alt": "Six 2 by 2 grids in a row. In each a path of four unit steps goes from the bottom left corner to the top right corner, and the cells above the path are shaded. The words under the grids are 0011, 0101, 1001, 0110, 1010 and 1100, with 0, 1, 2, 2, 3 and 4 shaded cells."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

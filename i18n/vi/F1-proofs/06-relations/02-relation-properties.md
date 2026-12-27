@@ -1,7 +1,7 @@
 ---
 title: Quan hệ phản xạ, đối xứng, phản đối xứng và bắc cầu
 source: content/F1-proofs/06-relations/02-relation-properties.md
-source_hash: "5a35f72d"
+source_hash: "c7776b31"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,12 +21,21 @@ Quan hệ $R$ là **phản xạ** nếu $a \mathrel{R} a$ với mọi $a \in A$.
 Quan hệ $R$ là **đối xứng** nếu với mọi $a, b \in A$, $a \mathrel{R} b$ kéo theo $b \mathrel{R} a$.
 :::
 
+::: lean def:rel-symmetric
+:::
+
 ::: definition def:antisymmetric (Quan hệ phản đối xứng)
 Quan hệ $R$ là **phản đối xứng** nếu với mọi $a, b \in A$, $a \mathrel{R} b$ và $b \mathrel{R} a$ cùng nhau kéo theo $a = b$.
 :::
 
+::: lean def:antisymmetric
+:::
+
 ::: definition def:transitive (Quan hệ bắc cầu)
 Quan hệ $R$ là **bắc cầu** nếu với mọi $a, b, c \in A$, $a \mathrel{R} b$ và $b \mathrel{R} c$ cùng nhau kéo theo $a \mathrel{R} c$.
+:::
+
+::: lean def:transitive
 :::
 
 Mỗi tính chất có một hình ảnh trong đồ thị có hướng, và @fig:relation-properties vẽ cho mỗi tính chất một quan hệ có tính chất đó.

@@ -15,10 +15,11 @@ F = {"a1": "b1", "a2": "b2", "a3": "b2", "a4": "b4", "a5": "b5", "a6": "b4"}
 assert all(A[a][1] == B[b][1] for a, b in F.items())
 assert len(set(F.values())) < len(F) and set(B) - set(F.values())
 
-ALT = ("Two ovals. The left oval holds the instances of A, the right oval the instances of B; the upper half of "
-       "each holds the yes instances, shaded, and the lower half the no instances. Arrows labelled f lead from each "
-       "instance of A to an instance of B. The yes instances go to yes instances and the no instances to no "
-       "instances. Two instances of A go to the same instance of B, and two instances of B get no arrow.")
+ALT = ("Two columns of two rounded boxes each. The left column holds the instances of A, the right column the "
+       "instances of B; the upper box of each holds the yes instances, shaded, and the lower box the no instances. "
+       "Arrows labelled f lead from each instance of A to an instance of B. The yes instances go to yes instances "
+       "and the no instances to no instances. In each half two instances of A go to the same instance of B, and one "
+       "instance of B gets no arrow.")
 
 
 @figure("d12-npc-reduction", size=(FULL * 0.85, 2.0), alt=ALT)

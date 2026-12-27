@@ -8,6 +8,9 @@ The numbers $2^n - 1$ for $n = 1, 2, 3, \dots$ are $1, 3, 7, 15, 31, 63, 127, 25
 Let $a > b \geq 1$ be coprime integers and $n \geq 1$. A prime $p$ is a **primitive prime divisor** of $a^n - b^n$ if $p \mid a^n - b^n$ and $p \nmid a^k - b^k$ for $1 \leq k < n$.
 :::
 
+::: lean def:oly-primitive-divisor
+:::
+
 For $b = 1$ this says that $a$ has order $n$ modulo $p$. Then $n \mid p - 1$, so $p \equiv 1 \pmod n$ and $p > n$.
 
 ::: theorem thm:oly-zsigmondy (Zsigmondy's theorem)

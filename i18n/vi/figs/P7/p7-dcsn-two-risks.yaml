@@ -1,0 +1,3 @@
+# The alt text of figs/P7/p7-dcsn-two-risks.py in Vietnamese.
+alt:
+  p7-dcsn-two-risks: "Một đồ thị theo xác suất p từ 0 đến 1. Một đường cong hình vòm đi lên từ 0 đến 0.025 tại p = 1/2 rồi hạ về 0. Một đường nằm ngang ở độ cao 0.0144 cắt nó tại hai điểm được đánh dấu bằng chấm, gần p = 0.17 và p = 0.83."

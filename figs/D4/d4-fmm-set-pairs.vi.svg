@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.96pt" height="96.74pt" viewBox="0 0 377.96 96.74">
 <!-- figure d4-fmm-set-pairs from figs/D4/d4-fmm-set-pairs.py, function set_pairs; fig:fmm-set-pairs -->
-<metadata id="m3-figure">{"name": "d4-fmm-set-pairs", "source": "figs/D4/d4-fmm-set-pairs.py", "function": "set_pairs", "labels": ["fig:fmm-set-pairs"], "sha256": "5bebeb63fe195d8bc3887bdb48822b68aa0b3dec85702a0ace268687c1b1e74e", "alt": "Six rows, one for each order of 1, 2 and 3. In each row the three numbers stand in that order; the first two form the set A_i and are drawn in one color, the last is B_i in another color, and the row is labeled E_i with i the last number. Each row has exactly one event."}</metadata>
+<metadata id="m3-figure">{"name": "d4-fmm-set-pairs", "source": "figs/D4/d4-fmm-set-pairs.py", "function": "set_pairs", "labels": ["fig:fmm-set-pairs"], "sha256": "f530eed35f7e5d15994afff934b283bb0cabf9f37a249884a24f1452e395c36f", "alt": "Six boxes in two rows of three, one for each order of 1, 2 and 3. In each box the three numbers stand in that order; the first two form the set A_i and are drawn in one color, the last is B_i in another color, and the box is labeled E_i with i the last number. Each box has exactly one event."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

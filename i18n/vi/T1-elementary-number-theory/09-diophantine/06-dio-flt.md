@@ -1,7 +1,7 @@
 ---
 title: Định lý lớn Fermat
 source: content/T1-elementary-number-theory/09-diophantine/06-dio-flt.md
-source_hash: "b27dc264"
+source_hash: "73ce9a4f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Khoảng năm 1637, Fermat đọc bài toán của Diophantus yêu cầu tách m
 
 ::: definition def:dio-flt (Định lý lớn Fermat)
 **Định lý lớn Fermat** là khẳng định rằng với mọi số nguyên $n \geq 3$, phương trình $x^n + y^n = z^n$ không có nghiệm nguyên dương.
+:::
+
+::: lean def:dio-flt
 :::
 
 Không có chứng minh nào của Fermat cho $n$ tổng quát được biết đến. Chứng minh của ông cho $n = 4$ là phép xuống thang của @thm:dio-fermat-four. Theo @prop:dio-flt4, chỉ cần xét $n = 4$ và các số nguyên tố lẻ $n = p$. Nếu $p \mid n$, một nghiệm với $n$ cho một nghiệm với $p$, gồm $x^{n/p}$, $y^{n/p}$, $z^{n/p}$.

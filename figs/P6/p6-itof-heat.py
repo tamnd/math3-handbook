@@ -31,10 +31,10 @@ def level(c, sign):
 
 
 ALT = ("Two panels. The first one shows nested parabolas opening to the right in the plane of t and x, symmetric "
-       "about the t axis, and a ragged path from the origin that rises to about 0.9, dips to about -0.2 near the "
-       "time 1.4, then climbs to about 1.5 and ends near 1.3 at the time 2. The second one shows the value B "
-       "squared minus t along the path, with a dashed line at 0: it starts at 0, stays mostly below 0, falls to "
-       "about -1.6 near the time 1.6, jumps up to about 0.3 near the time 1.9 and ends near -0.2.")
+       "about the t axis, and a ragged path from the origin that rises to almost 1, dips to about -0.4 near the time "
+       "1.45, then climbs to about 1.5 and ends near 1.3 at the time 2. The second one shows the value B squared "
+       "minus t along the path, with a dashed line at 0: it starts at 0, stays mostly below 0, falls to about -1.6 "
+       "near the time 1.6, jumps up to about 0.3 near the time 1.9 and ends near -0.2.")
 
 
 

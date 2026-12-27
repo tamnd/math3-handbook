@@ -1,7 +1,7 @@
 ---
 title: Công thức hình thang và công thức Simpson
 source: content/N1-calculus/13-numerical/05-num-quadrature.md
-source_hash: "1c9c65fe"
+source_hash: "92b698c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Trong mục này, $[a, b]$ được chia thành $n$ đoạn con có cùng độ 
 ::: definition def:trapezoidal-rule (Công thức hình thang)
 **Công thức hình thang** với $n$ đoạn con là
 $$ T_n(f) = h \Bigl( \frac{f_0}{2} + f_1 + f_2 + \cdots + f_{n-1} + \frac{f_n}{2} \Bigr) . $$ {#eq:num-trapezoid}
+:::
+
+::: lean def:trapezoidal-rule
 :::
 
 Trên mỗi đoạn con, công thức thay $f$ bằng một dây cung, và diện tích dưới dây cung là hình thang $h(f_{k-1} + f_k)/2$. Với $f(x) = 1/x$ trên $[1, 2]$,
@@ -53,6 +56,9 @@ Nếu $f'' \ge 0$ trên $[a, b]$ thì $T_n(f) \ge \int_a^b f$.
 Áp dụng @lem:num-trapezoid-panel cho mỗi đoạn con rồi cộng lại. Trên mỗi đoạn con, $w \le 0$, nên $\lvert \int w f'' \rvert \le M_2 \int \lvert w \rvert = M_2 h^3/12$ theo @thm:integral-properties. $n$ đoạn con cho $n M_2 h^3/12 = (b - a) h^2 M_2/12$. Nếu $f'' \ge 0$, mỗi $\int w f''$ không vượt quá 0, nên tích phân không vượt quá $T_n(f)$.
 :::
 
+::: lean thm:trapezoidal-error
+:::
+
 Sai số có cấp $h^2$. Với $1/x$ trên $[1, 2]$, ta có $f''(x) = 2/x^3 \le 2$, nên cận là $h^2/6$, và $n \ge 409$ đoạn con làm cận này nhỏ hơn $10^{-6}$.
 
 ::: algorithm alg:trapezoid (Công thức hình thang)
@@ -63,6 +69,9 @@ Sai số có cấp $h^2$. Với $1/x$ trên $[1, 2]$, ta có $f''(x) = 2/x^3 \le
 5. trả về $h s$
 :::
 
+::: lean alg:trapezoid
+:::
+
 Một parabol đi qua ba điểm cho kết quả tốt hơn một dây cung. Trên đoạn con kép $[c - h, c + h]$, gọi $q$ là đa thức bậc không quá 2 trùng với $f$ tại $c - h$, $c$ và $c + h$. Một phép tính ngắn (@exr:num-exactness) cho
 $$ \int_{c-h}^{c+h} q(t)\,dt = \frac{h}{3} \bigl( f(c - h) + 4 f(c) + f(c + h) \bigr) . $$ {#eq:num-simpson-panel}
 Vế phải cũng chính xác với $f(t) = (t - c)^3$: cả hai vế bằng 0, vì hàm này lẻ quanh $c$. Vậy công thức chính xác với mọi đa thức bậc ba. Cộng trên các đoạn con kép ta được công thức tiếp theo.
@@ -71,6 +80,9 @@ Vế phải cũng chính xác với $f(t) = (t - c)^3$: cả hai vế bằng 0, 
 Với một số chẵn $n$ đoạn con, **công thức Simpson** là
 $$ S_n(f) = \frac{h}{3} \bigl( f_0 + 4 f_1 + 2 f_2 + 4 f_3 + \cdots + 2 f_{n-2} + 4 f_{n-1} + f_n \bigr) , $$ {#eq:num-simpson}
 với trọng số 4 tại các nút lẻ và trọng số 2 tại các nút chẵn nằm trong $(a, b)$.
+:::
+
+::: lean def:simpson-rule
 :::
 
 Với $1/x$ trên $[1, 2]$, $n = 2$ và $h = \tfrac12$, $S_2 = \tfrac16 (1 + \tfrac83 + \tfrac12) = \tfrac{25}{36} = 0.69444$, với sai số $1.3 \cdot 10^{-3}$ từ ba giá trị của $f$. @fig:num-simpson vẽ các parabol trên một khoảng dài hơn.
@@ -92,6 +104,9 @@ $$ G'''(t) = -\frac{t}{3} \bigl( f'''(c + t) - f'''(c - t) \bigr) . $$
 Theo @thm:mean-value, $\lvert f'''(c + t) - f'''(c - t) \rvert \le 2t M_4$, nên $\lvert G'''(t) \rvert \le \tfrac23 t^2 M_4$. Vì $f'''$ khả vi, $G'''$ liên tục, và @thm:ftc-second cho $G''(t) = \int_0^t G'''$, nên $\lvert G''(t) \rvert \le \tfrac29 t^3 M_4$. Lấy tích phân thêm hai lần, ta được $\lvert G'(t) \rvert \le \tfrac1{18} t^4 M_4$ và $\lvert G(t) \rvert \le \tfrac1{90} t^5 M_4$. $n/2$ đoạn con kép cho nhiều nhất $\tfrac{n}{2} \cdot \tfrac{h^5}{90} M_4 = \tfrac{(b - a) h^4}{180} M_4$.
 :::
 
+::: lean thm:simpson-error
+:::
+
 Với $1/x$ trên $[1, 2]$, $f^{(4)}(x) = 24/x^5 \le 24$, và cận là $2h^4/15$. Chỉ cần $n = 20$ là cận đã nhỏ hơn $10^{-6}$, so với 409 đoạn con của công thức hình thang. @exr:num-simpson-sharp chứng minh rằng không thể làm hằng số $\tfrac1{180}$ nhỏ hơn.
 
 ::: algorithm alg:simpson (Công thức Simpson)
@@ -100,6 +115,9 @@ Với $1/x$ trên $[1, 2]$, $f^{(4)}(x) = 24/x^5 \le 24$, và cận là $2h^4/15
 3. với $k = 1, \ldots, n - 1$
 4. | cộng $4 f(a + kh)$ vào $s$ nếu $k$ lẻ, và $2 f(a + kh)$ nếu $k$ chẵn
 5. trả về $h s/3$
+:::
+
+::: lean alg:simpson
 :::
 
 Hàm Go cho công thức hình thang làm theo thuật toán.
