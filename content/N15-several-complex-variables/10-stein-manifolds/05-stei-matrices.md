@@ -60,13 +60,18 @@ Let $a'$ stand for the terms $z^k$ with $k \ge 0$ and $a''$ for those with $k < 
 $$ M = \begin{pmatrix} 1 & \varepsilon z \\ 0 & 1 \end{pmatrix} \begin{pmatrix} 1 - \varepsilon^2 & 0 \\ 0 & 1 \end{pmatrix} \begin{pmatrix} 1 & 0 \\ \varepsilon/z & 1 \end{pmatrix} . $$ {#eq:stei-one-step}
 The error $\varepsilon$ became $\varepsilon^2$, and the matrix in the middle is constant.
 
-*A matrix that needs more steps.* Let $M = I + \frac15\bigl(zA + z^{-1}B\bigr)$ with $A = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ and $B = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$. The largest value of $|M - I|$ on the circle is $\frac25$, taken at $z = e^{i\pi/4}$. By hand $|a'| = |a''| = \frac15$ and $|(I + a')^{-1}| \le \frac54$. So $|M_1 - I| \le \frac{1}{25} \cdot \frac{25}{16} = 0.0625$. The program gives
-$$ \varepsilon_0 = 0.4 , \qquad \varepsilon_1 = E1 , \qquad \varepsilon_2 = E2 , \qquad \varepsilon_3 = E3 . $$ {#eq:stei-errors}
-@Fig:stei-iteration shows these numbers, and those for a matrix on two rectangles with the integral of @lem:stei-additive.
+*A matrix that needs more steps.* Let $M = I + \frac15\bigl(zA + z^{-1}B\bigr)$ with $A = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ and $B = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$. The largest value of $|M - I|$ on the circle is $\frac25$, taken for example at $z = e^{i\pi/4}$. By hand $|a'| = |a''| = \frac15$ and $|(I + a')^{-1}| \le \frac54$. So $|M_1 - I| \le \frac{1}{25} \cdot \frac{25}{16} = 0.0625$. The program gives
+$$ \varepsilon_0 = 0.4 , \qquad \varepsilon_1 = 0.0557 , \qquad \varepsilon_2 = 0.000438 , \qquad \varepsilon_3 = 2.86 \cdot 10^{-8} . $$ {#eq:stei-errors}
+The function `Step` computes one step from the values of $M$ at 64 points of the circle.
+
+```go file=examples/N15/cartan-lemma/circle.go region=step
+```
+
+@Fig:stei-iteration shows these numbers. It also shows the errors for the matrix with the rows $(1, 0.2e^z)$ and $(0.2\cos z, 1 + 0.2z)$ on two rectangles with the common side from $-\frac{i}{2}$ to $\frac{i}{2}$. There the program uses the integrals of @lem:stei-additive.
 :::
 
 ::: figure fig:stei-iteration {fig=n15-stei-iteration width=0.8}
-The largest value of $|M_k - I|$ in the first steps, on a logarithmic scale, for the matrix $M$ on the circle and for a matrix on two rectangles. Each step more than doubles the number of the zeros after the decimal point.
+The largest value of $|M_k - I|$ for $k = 0, 1, 2, 3$ on a logarithmic scale, for the two matrices of @ex:stei-annulus. For the matrix on the circle, the numbers of zeros after the decimal point are $0, 1, 3, 7$.
 :::
 
 ## Each invertible matrix
@@ -87,7 +92,7 @@ $$ \frac{1}{\zeta - z} = \sum_{k \ge 0} \frac{(z - c)^k}{(\zeta - c)^{k + 1}} $$
 converges uniformly on $S$. The partial sums are polynomials.
 :::
 
-::: theorem lem:stei-cartan (Cartan's lemma) {lean="none: rests on lem:stei-close and lem:stei-polynomials"}
+::: lemma lem:stei-cartan (Cartan's lemma) {lean="none: rests on lem:stei-close and lem:stei-polynomials"}
 Let $K'$ and $K''$ be closed boxes as above, and let $M$ be a holomorphic invertible $p \times p$ matrix near $K' \cap K''$. Then $M = c'c''$ near $K' \cap K''$, where $c'$ and $c''$ are holomorphic invertible matrices near $K'$ and near $K''$.
 :::
 
