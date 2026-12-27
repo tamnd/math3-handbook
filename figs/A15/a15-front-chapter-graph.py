@@ -10,8 +10,8 @@ drawing: no arrow runs through a box, and no two arrows cross.
 
 from mhb.figlib import FULL, figure, tint
 
-TITLES = {1: "1 Permutation groups", 2: "2 p-groups", 3: "3 Hall subgroups", 4: "4 Transfer", 5: "5 Fusion",
-          6: "6 Frobenius groups", 7: "7 Fitting subgroup", 8: "8 Linear groups", 9: "9 Classical groups",
+TITLES = {1: "1 Permutations", 2: "2 p-groups", 3: "3 Hall subgroups", 4: "4 Transfer", 5: "5 Fusion",
+          6: "6 Frobenius", 7: "7 Fitting", 8: "8 Linear groups", 9: "9 Classical groups",
           10: "10 O'Nan-Scott", 11: "11 Simple groups"}
 PARTS = {"I": [1, 2], "II": [3, 4, 5], "III": [6, 7], "IV": [8, 9], "V": [10, 11]}
 COLOR = {"I": "series1", "II": "series2", "III": "series3", "IV": "series4", "V": "series5"}
@@ -122,8 +122,8 @@ for name, path in PATHS.items():
     assert not missing, (name, missing)
 
 # The layout, in the units of the canvas: (x, y) is the center of a chapter box, in five columns and three rows.
-W, H = 4.1, 1.3
-XS = [2.05, 6.85, 11.65, 16.45, 21.25]
+W, H = 4.4, 1.3
+XS = [2.2, 7.1, 12.5, 17.45, 22.4]
 YS = [1.0, 3.5, 6.0]
 AT = {1: (XS[0], YS[0]), 2: (XS[0], YS[2]), 3: (XS[1], YS[2]), 4: (XS[1], YS[0]), 5: (XS[4], YS[0]),
       6: (XS[4], YS[1]), 7: (XS[1], YS[1]), 8: (XS[2], YS[2]), 9: (XS[3], YS[2]), 10: (XS[2], YS[1]),
