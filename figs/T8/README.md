@@ -103,7 +103,7 @@ Written by `mhb figs --index --volume T8`; do not edit. Each picture is drawn fr
 | <img src="t8-dsun-pell.svg" width="220" alt="t8-dsun-pell"><br>t8-dsun-pell | [t8-dsun-pell.py `plot`](t8-dsun-pell.py#L49) | fig:dsun-pell | [T8-diophantine-approximation/10-thue-s-unit-equations/index.md:7](../../content/T8-diophantine-approximation/10-thue-s-unit-equations/index.md#L7) |
 | <img src="t8-dsun-pipeline.svg" width="220" alt="t8-dsun-pipeline"><br>t8-dsun-pipeline | [t8-dsun-pipeline.py `plot`](t8-dsun-pipeline.py#L54) | fig:dsun-pipeline | [T8-diophantine-approximation/10-thue-s-unit-equations/03-dsun-solving.md:71](../../content/T8-diophantine-approximation/10-thue-s-unit-equations/03-dsun-solving.md#L71) |
 | <img src="t8-dsun-units.svg" width="220" alt="t8-dsun-units"><br>t8-dsun-units | [t8-dsun-units.py `plot`](t8-dsun-units.py#L36) | fig:dsun-units | [T8-diophantine-approximation/10-thue-s-unit-equations/03-dsun-solving.md:29](../../content/T8-diophantine-approximation/10-thue-s-unit-equations/03-dsun-solving.md#L29) |
-| <img src="t8-front-chapter-graph.svg" width="220" alt="t8-front-chapter-graph"><br>t8-front-chapter-graph | [t8-front-chapter-graph.py `chapter_graph`](t8-front-chapter-graph.py#L184) | fig:t8-chapter-graph | [T8-diophantine-approximation/00-front/01-t8-how-to-use.md:15](../../content/T8-diophantine-approximation/00-front/01-t8-how-to-use.md#L15) |
+| <img src="t8-front-chapter-graph.svg" width="220" alt="t8-front-chapter-graph"><br>t8-front-chapter-graph | [t8-front-chapter-graph.py `chapter_graph`](t8-front-chapter-graph.py#L193) | fig:t8-chapter-graph | [T8-diophantine-approximation/00-front/01-t8-how-to-use.md:15](../../content/T8-diophantine-approximation/00-front/01-t8-how-to-use.md#L15) |
 
 ## Figures no text uses
 
