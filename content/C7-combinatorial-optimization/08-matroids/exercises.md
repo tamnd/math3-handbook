@@ -53,7 +53,7 @@ Show that $(M \setminus S)^* = M^* / S$ and $(M / S)^* = M^* \setminus S$ for ea
 :::
 
 ::: exercise exr:mati-edge-connected {level=2}
-Let $G$ be a $2k$-edge-connected graph. Show that $G$ has $k$ spanning trees without a common edge, and that this is still true after the removal of any $k$ edges. Find a $(2k - 1)$-edge-connected graph without $k$ such trees.
+Let $G$ be a $2k$-edge-connected graph. Show that $G$ has $k$ spanning trees without a common edge, and that this is still true after the removal of any $k$ edges. For $k \ge 2$ find a $(2k - 1)$-edge-connected graph without $k$ such trees.
 :::
 
 ::: exercise exr:mati-shannon {level=3 source=lehman1964}

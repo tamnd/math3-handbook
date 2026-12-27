@@ -1926,6 +1926,9 @@ symbols:
     meaning: the difference of two sets, the elements of the first that are not in the second
     concept: set-difference
     volume: F1
+    local:
+      - scope: C7/08-matroids
+        meaning: 'the deletion of a set of elements of a matroid, as M \setminus S'
   - latex: '.^{c}'
     meaning: the complement of a set in the universal set
     concept: complement
@@ -1974,6 +1977,8 @@ symbols:
         meaning: the family of the unions S \cup T of a set S of one family and a set T of another
       - scope: N16/08-entropy
         meaning: 'the join of two partitions, as \xi \vee \eta, and the σ-algebra that two σ-algebras generate'
+      - scope: C7/08-matroids
+        meaning: 'the union of matroids, as M_1 \vee M_2'
   - latex: '. \Rightarrow .'
     meaning: if ... then, the implication between two statements
     concept: implication
@@ -3547,6 +3552,8 @@ symbols:
         meaning: 'the sum of the costs c(e) of the elements e of a set F, as c(F)'
       - scope: C7/04-flows-cuts
         meaning: 'the cost of a flow f, the sum of the costs c(a) f(a), as c(f)'
+      - scope: C7/08-matroids
+        meaning: 'the number of components of the graph (V, S), as c(S)'
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -7660,6 +7667,9 @@ symbols:
         meaning: 'the effective rank of the matrix \Sigma, its trace over its norm, as r(\Sigma)'
       - scope: P8/12-generic-chaining
         meaning: 'the largest length in a set T, as r(T), and the effective rank of a matrix \Sigma, its trace over its norm, as r(\Sigma)'
+      - scope: C7/08-matroids
+        meaning: 'the rank of a set S of elements of a matroid, the largest size of an independent subset, as r(S)'
+        concept: matroid-rank-function
   - latex: '\operatorname{BetaBin}(.)'
     meaning: the beta-binomial law with m trials and the parameters a and b
     concept: beta-binomial-distribution
@@ -8431,6 +8441,9 @@ symbols:
     meaning: the complete development of M, with every redex of M contracted
     concept: complete-development
     volume: F7
+    local:
+      - scope: C7/08-matroids
+        meaning: 'the dual matroid of a matroid M'
   - latex: '\ulcorner . \urcorner'
     meaning: the translation of a named λ-term to de Bruijn indices
     concept: de-bruijn-index
@@ -18494,3 +18507,19 @@ symbols:
     local:
       - scope: P4/01-kolmogorov-extension
         meaning: 'a covariance function, with K_J its matrix on J'
+
+  # C7 Combinatorial Optimization, Chapter 8
+  - latex: 'S + e'
+    meaning: 'the set S together with the element e'
+    volume: C7
+  - latex: 'S - e'
+    meaning: 'the set S without the element e'
+    volume: C7
+  - latex: 'r^*(S)'
+    meaning: 'the rank of a set S in the dual matroid'
+    concept: dual-matroid
+    volume: C7
+  - latex: 'M / S'
+    meaning: 'the contraction of a set S of elements of the matroid M'
+    concept: matroid-minor
+    volume: C7
