@@ -16,7 +16,7 @@ $$ \mathcal{F}_t = \bigcap_{u > t} \sigma(\mathcal{F}^0_u \cup \mathcal{N}) \qqu
 Nó thỏa mãn các điều kiện thông thường (@def:ctm-usual-conditions): mỗi $\mathcal{F}_t$ chứa $\mathcal{N}$, và $\bigcap_{u > t} \mathcal{F}_u = \mathcal{F}_t$ theo định nghĩa. Ngoài ra, $B$ là một chuyển động Brown đối với $(\mathcal{F}_t)$. Thật vậy, với $t < t + \varepsilon < u$, số gia $B_u - B_{t + \varepsilon}$ độc lập với $\mathcal{F}^0_{t + \varepsilon}$, nên cũng độc lập với $\sigma(\mathcal{F}^0_{t + \varepsilon} \cup \mathcal{N})$, là σ-đại số chứa $\mathcal{F}_t$. Vậy $\mathbb{E}[\mathbf{1}_G e^{i \lambda (B_u - B_{t + \varepsilon})}] = \mathbb{P}(G) e^{-\lambda^2 (u - t - \varepsilon)/2}$ với $G \in \mathcal{F}_t$, và khi $\varepsilon \to 0$, hội tụ bị trội cho cùng đẳng thức đó với $B_u - B_t$ và $u - t$. @thm:mrep-ito chứng tỏ rằng phép giao trên các $u > t$ không thêm gì mới.
 
 ::: theorem thm:mrep-ito (Định lý biểu diễn Itô)
-Cho $F \in L^2(\mathcal{F}_T)$. Tồn tại $H \in L^2(B^T)$ với
+Cho $F \in L^2(\mathcal{F}_T)$. Tồn tại $H \in L^2(B^T)$ sao cho
 $$ F = \mathbb{E} F + \int_0^T H_s \, dB_s \quad \text{hầu chắc chắn}, $$ {#eq:mrep-ito}
 và $H$ là duy nhất nếu không kể một tập con của $[0, T] \times \Omega$ có độ đo $0$ đối với $ds \otimes \mathbb{P}$. Hơn nữa, $\mathcal{F}_T = \sigma(\mathcal{F}^0_T \cup \mathcal{N})$, và mọi tập của $\mathcal{F}_0$ có xác suất $0$ hoặc $1$.
 :::
@@ -52,10 +52,10 @@ Bước 3: $R_S$ chứa mọi $F \in L^2$ đo được đối với $\mathcal{G}
 
 Bước 4: định lý. Cho $F \in L^2(\mathcal{F}_T)$ và $S = T + 1$. Theo định nghĩa, $\mathcal{F}_T \subseteq \mathcal{G}_S$, nên Bước 3 cho $F = c + \int_0^S H \, dB$. Tích phân $H \cdot B^S$ là một martingale và $F$ là $\mathcal{F}_T$-đo được, nên $F = \mathbb{E}[F \mid \mathcal{F}_T] = c + \int_0^T H \, dB$, và $H$ trên $[0, T]$ thuộc $L^2(B^T)$. Lấy trung bình, ta được $c = \mathbb{E} F$, và Bước 1 với $S = T$ cho tính duy nhất.
 
-Bước 5: bộ lọc. Các quỹ đạo của $H \cdot B$ liên tục, nên $\int_0^T H \, dB = \lim_k \int_0^{T - 1/k} H \, dB$ hầu chắc chắn. Mỗi số hạng đo được đối với $\mathcal{F}_{T - 1/k} \subseteq \mathcal{G}_T$, và $\mathcal{G}_T$ chứa các tập có độ đo không, nên $F$ bằng hầu chắc chắn một biến $\mathcal{G}_T$-đo được. Với $G \in \mathcal{F}_T$ và $F = \mathbf{1}_G$, điều này cho thấy $G$ chỉ khác một tập của $\mathcal{G}_T$ ở một tập có độ đo không, nên $G \in \mathcal{G}_T$. Cuối cùng, cho $G \in \mathcal{F}_0 \subseteq \mathcal{F}_T$, và viết $\mathbf{1}_G = \mathbb{P}(G) + \int_0^T H \, dB$. Lấy kỳ vọng có điều kiện theo $\mathcal{F}_0$, ta được $\mathbf{1}_G = \mathbb{P}(G)$ hầu chắc chắn, nên $\mathbb{P}(G)$ bằng $0$ hoặc $1$.
+Bước 5: bộ lọc. Các quỹ đạo của $H \cdot B$ liên tục, nên $\int_0^T H \, dB = \lim_k \int_0^{T - 1/k} H \, dB$ hầu chắc chắn. Mỗi số hạng đo được đối với $\mathcal{F}_{T - 1/k} \subseteq \mathcal{G}_T$, và $\mathcal{G}_T$ chứa các tập có độ đo không, nên $F$ hầu chắc chắn bằng một biến $\mathcal{G}_T$-đo được. Với $G \in \mathcal{F}_T$ và $F = \mathbf{1}_G$, điều này cho thấy $G$ chỉ khác một tập của $\mathcal{G}_T$ ở một tập có độ đo không, nên $G \in \mathcal{G}_T$. Cuối cùng, cho $G \in \mathcal{F}_0 \subseteq \mathcal{F}_T$, và viết $\mathbf{1}_G = \mathbb{P}(G) + \int_0^T H \, dB$. Lấy kỳ vọng có điều kiện theo $\mathcal{F}_0$, ta được $\mathbf{1}_G = \mathbb{P}(G)$ hầu chắc chắn, nên $\mathbb{P}(G)$ bằng $0$ hoặc $1$.
 :::
 
-Chứng minh có dạng như trong @fig:mrep-dense. Khẳng định cuối của định lý là luật 0-1 Blumenthal (@thm:bpth-blumenthal), được chứng minh lại ở đây từ sự biểu diễn: một biến cố được quyết định bởi quỹ đạo trên mọi khoảng $[0, \varepsilon]$ có xác suất $0$ hoặc $1$.
+Chứng minh có dạng như trong @fig:mrep-dense. Khẳng định cuối của định lý là luật 0-1 Blumenthal (@thm:bpth-blumenthal), được chứng minh lại ở đây từ sự biểu diễn: một biến cố mà quỹ đạo trên mỗi khoảng $[0, \varepsilon]$ đều đủ để quyết định thì có xác suất $0$ hoặc $1$.
 
 ::: example ex:mrep-exp (Hàm dưới dấu tích phân của $e^{B_1}$)
 Lấy $S = 1$ và $f = 1$ trong @eq:mrep-exponential: $e^{B_1 - 1/2} = 1 + \int_0^1 e^{B_s - s/2} \, dB_s$. Nhân với $e^{1/2}$, ta được
