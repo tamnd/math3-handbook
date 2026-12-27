@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.79pt" height="150.75pt" viewBox="0 0 302.79 150.75">
 <!-- figure p7-dlth-three-tests from figs/P7/p7-dlth-three-tests.py, function three_tests; fig:dlth-three-tests -->
-<metadata id="m3-figure">{"name": "p7-dlth-three-tests", "source": "figs/P7/p7-dlth-three-tests.py", "function": "three_tests", "labels": ["fig:dlth-three-tests"], "sha256": "4978fa9485387f5a4ba325b82b5077c30eabbdfecd9996e49518d90408e2a2d0", "alt": "A curve like a hill with its top at the height 0 at the point 1.504. A dashed line touches it at 0, where the curve is 2.567 lower. A horizontal double arrow from 0 to 1.504 and a vertical double arrow of the length 2.567 mark the distances."}</metadata>
+<metadata id="m3-figure">{"name": "p7-dlth-three-tests", "source": "figs/P7/p7-dlth-three-tests.py", "function": "three_tests", "labels": ["fig:dlth-three-tests"], "sha256": "20fd520a19cb60a9e2c2ac1fe5d6b53bd9c26ff8f4bb09d1dd474b1dc5402806", "alt": "A curve like a hill with its top at the height 0 at the point 1.504. A dashed line touches it at 0, where the curve is 2.567 lower. A horizontal double arrow from 0 to 1.504 and a vertical double arrow of the length 2.567 mark the distances."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -130,8 +130,8 @@
 <use xlink:href="#glyph-1-11" x="160.93" y="132.704"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="90.581" y="41.895"/>
-<use xlink:href="#glyph-1-6" x="94.281" y="41.895"/>
-<use xlink:href="#glyph-1-7" x="96.031" y="41.895"/>
+<use xlink:href="#glyph-1-3" x="86.308" y="41.895"/>
+<use xlink:href="#glyph-1-6" x="90.008" y="41.895"/>
+<use xlink:href="#glyph-1-7" x="91.758" y="41.895"/>
 </g>
 </svg>
