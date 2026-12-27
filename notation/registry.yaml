@@ -1383,7 +1383,6 @@ symbols:
         meaning: 'the coin measure on the Cantor space 2^\omega, which gives the set [s] the value 2^{-len(s)}'
       - scope: F14/04-hopf-algebras
         meaning: 'the product \mu : M \otimes M \to M of a monoid object, an algebra or a Hopf algebra, and \mu_k the product of k factors'
-
       - scope: N24/01-volterra-equations
         meaning: 'the mean of a life'
   # S22 Chapter 5
@@ -1433,7 +1432,6 @@ symbols:
         meaning: 'the interest rate'
       - scope: C9/04-hash-functions
         meaning: 'the rate of a sponge'
-
       - scope: N24/01-volterra-equations
         meaning: 'the resolvent kernel of k, as r(t, s), or the resolvent of a convolution kernel, as r(t)'
   # S22 Chapter 7
