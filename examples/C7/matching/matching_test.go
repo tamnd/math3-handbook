@@ -446,19 +446,12 @@ func TestLargestWork(t *testing.T) {
 	}
 }
 
-// Section 5.3: the path r a b c d e f g with one more edge bd, and the matching ab, cd, ef.
+// Section 5.3: the edges ra, ab, bc, bd, cd, ce, ef, fg and the matching ab, cd, ef.
 func TestBridge(t *testing.T) {
-	g := Graph{N: 8}
-	for v := range 7 {
-		g.Edges = append(g.Edges, Edge{v, v + 1, 1})
-	}
-	g.Edges = append(g.Edges, Edge{2, 4, 1})
+	adj := [][]int{{1}, {0, 2}, {1, 3, 4}, {2, 4, 5}, {2, 3}, {3, 6}, {5, 7}, {6}}
 	mate := []int{-1, 2, 1, 4, 3, 6, 5, -1}
-	adj := make([][]int, 8)
-	for _, e := range g.Edges {
-		adj[e.U], adj[e.V] = append(adj[e.U], e.V), append(adj[e.V], e.U)
-	}
 	var w Work
-	ok := phase(adj, mate, &w)
-	t.Log(ok, mate, w)
+	if !phase(adj, mate, &w) || !reflect.DeepEqual(mate, []int{1, 0, 4, 5, 2, 3, 7, 6}) || w.Edges != 6 {
+		t.Fatal(mate, w)
+	}
 }
