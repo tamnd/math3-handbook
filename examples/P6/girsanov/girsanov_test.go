@@ -14,16 +14,16 @@ func near(t *testing.T, what string, got, want, tol float64) {
 
 // The seeds of the worked examples of Chapter 7 and of its figures.
 const (
-	plainSeed     = 71 // ex:girs-opening-weights and exr:girs-compute, plain simulation
-	weightSeed    = 72 // ex:girs-opening-weights and exr:girs-compute, weights of Girsanov
-	igSeed        = 73 // ex:girs-inverse-gaussian-sample
-	quadSeed      = 74 // ex:girs-quadratic-sample
-	novikovSeed   = 75 // ex:girs-quadratic-sample, the mean of exp(int B^2 / 2)
-	driftSeed     = 76 // the estimator of Section 7.8
-	horizon       = 20.0
-	inverseE      = 0.36787944117144233
-	coshValue     = 0.8050177 // (cosh 1)^(-1/2)
-	cosValue      = 1.3604473 // (cos 1)^(-1/2)
+	plainSeed   = 71 // ex:girs-opening-weights and exr:girs-compute, plain simulation
+	weightSeed  = 72 // ex:girs-opening-weights and exr:girs-compute, weights of Girsanov
+	igSeed      = 73 // ex:girs-inverse-gaussian-sample
+	quadSeed    = 74 // ex:girs-quadratic-sample
+	novikovSeed = 75 // ex:girs-quadratic-sample, the mean of exp(int B^2 / 2)
+	driftSeed   = 76 // the estimator of Section 7.8
+	horizon     = 20.0
+	inverseE    = 0.36787944117144233
+	coshValue   = 0.8050177 // (cosh 1)^(-1/2)
+	cosValue    = 1.3604473 // (cos 1)^(-1/2)
 )
 
 func TestValues(t *testing.T) {
