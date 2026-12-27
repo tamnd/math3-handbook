@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="144.07pt" viewBox="0 0 364.38 144.07">
 <!-- figure f7-cic-trace from figs/F7/f7-cic-trace.py, function trace; fig:cic-trace -->
-<metadata id="m3-figure">{"name": "f7-cic-trace", "source": "figs/F7/f7-cic-trace.py", "function": "trace", "labels": ["fig:cic-trace"], "sha256": "0d1138357f8a08c5c9e7d36ee4e1bef4b737671235afdf0ca22f39a0ab071d24", "alt": "A derivation tree, read from the top down. At the top, two constants: Eq.refl, with the type Pi alpha, Pi x, Eq alpha x x, and Nat, of type Type. A bar labelled app gives Eq.refl Nat, a second bar labelled app gives Eq.refl Nat n of type Eq Nat n n, and a bar labelled lambda gives the lambda-term of type Pi n, Eq Nat n n. The last bar, labelled conv, gives the same term the type Pi n, Eq Nat of Nat.add n 0 and n, with the steps delta Nat.add, beta, beta and iota Nat.rec written beside it."}</metadata>
+<metadata id="m3-figure">{"name": "f7-cic-trace", "source": "figs/F7/f7-cic-trace.py", "function": "trace", "labels": ["fig:cic-trace"], "sha256": "486a7d1d7607b300fdaec6d668f953b1f56b40cd5f6932dfd985b38b2f74d503", "alt": "A derivation tree, read from the top down. At the top, two constants: Eq.refl, with the type Pi alpha, Pi x, Eq alpha x x, and Nat, of type Type. A bar labelled app gives Eq.refl Nat, a second bar labelled app gives Eq.refl Nat n of type Eq Nat n n, and a bar labelled lambda gives the lambda-term of type Pi n, Eq Nat n n. The last bar, labelled conv, gives the same term the type Pi n, Eq Nat of Nat.add n 0 and n, with the steps delta Nat.add, beta, beta and iota Nat.rec written below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
