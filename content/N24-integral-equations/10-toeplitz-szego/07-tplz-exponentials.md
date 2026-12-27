@@ -67,7 +67,7 @@ If we replace $S$ by its corner $S_n = T_n(z)$, the determinant is 1 for each $n
 So we must not cut the four factors one by one. If we first multiply the four infinite operators and cut then, the determinants converge to $e$ by part 1 of @thm:fdet-trace-class-determinant. The next section shows that these numbers are the Toeplitz determinants of the symbol $e^{z + 1/z}$.
 
 ::: check chk:tplz-exponentials
-1. What does the theorem say for the determinant of $e^{-Y} e^{X} e^{Y} e^{-X}$? Check that this agrees with part 2 of @thm:fdet-trace-class-determinant.
+1. What does the theorem say for the determinant of $e^{-Y} e^{X} e^{Y} e^{-X}$? Check that this agrees with parts 2 and 3 of @thm:fdet-trace-class-determinant.
 2. Compute the determinant for $X = xS$ and $Y = yS^*$ with complex numbers $x$ and $y$.
 3. Let $X$ and $Y$ be Hilbert-Schmidt operators. Show that the determinant is 1.
 :::
