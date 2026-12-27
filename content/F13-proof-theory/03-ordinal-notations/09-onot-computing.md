@@ -1,0 +1,46 @@
+---
+title: Computing
+---
+
+The package `ordinals` holds the codes of this chapter, and the programs of Chapters 4 to 6 use it. A code is stored as the list of its exponents, `type Code []Code`. So $0$ is the empty list, `Pow(a)` is $\omega^a$, and `Nat(n)` is the number $n$.
+
+## The comparison
+
+This is @alg:onot-compare, word for word:
+
+```go file=examples/F13/ordinals/code.go region=compare
+```
+
+The type also has values that are no codes, such as $1 + \omega$. The function `IsCode` finds them. All other functions expect codes, and they return codes.
+
+## The operations
+
+::: algorithm alg:onot-arithmetic (Arithmetic of codes) {lean="none: planned in math3-lean with an own type of codes"}
+Input: codes $\alpha$ and $\beta$ with the exponents $\alpha_1, \dots, \alpha_k$ and $\beta_1, \dots, \beta_l$, and a number $n$.
+
+1. *Natural sum* $\alpha \oplus \beta$: while both lists have a term, move the larger one of the two first terms to the end of the result. Then add what is left.
+2. *Ordinary sum* $\alpha + \beta$: if $\beta = 0$, return $\alpha$. Otherwise remove from the end of $\alpha$ all terms with $\alpha_i < \beta_1$, and add the terms of $\beta$.
+3. *Ordinary product* $\alpha \cdot \beta$: if $\alpha = 0$, return $0$. Otherwise start with $0$. For $j = 1, \dots, l$ add $\alpha$ if $\beta_j = 0$, and add $\omega^{\alpha_1 + \beta_j}$ if $\beta_j > 0$, both with step 2.
+4. *Norm* $N(\alpha)$: return $k + N(\alpha_1) + \dots + N(\alpha_k)$.
+5. *Step* $\alpha[n]$: if $\alpha = 0$, return $0$. If $\alpha_k = 0$, remove the last term. If $\alpha_k$ is a successor $\eta + 1$, replace the last term by $n + 1$ terms $\omega^\eta$. If $\alpha_k$ is a limit, replace the last term by $\omega^{\alpha_k[n]}$.
+:::
+
+Step 1 is right because it is the merge of two sorted lists. Step 2 is @eq:onot-ordinary-sum. Step 3 uses that multiplication distributes over a sum on the right (part 3 of @prop:oar-mul-laws) and the product with one power, @lem:oar-normal-arith. Step 5 is @def:onot-fundamental-sequence, and the code of it is short:
+
+```go file=examples/F13/ordinals/walk.go region=walk
+```
+
+The package has more: `Exp2` for the powers $2^\alpha$ of @exr:onot-two-power, `Otimes` for the product of @exr:onot-natural-product, and `Number` for the number of a code in @eq:onot-number.
+
+## All codes of a given norm
+
+A code of norm $n \ge 1$ has a first term $\omega^\xi$ and a rest $\rho$, with $N(\xi) + N(\rho) = n - 1$. So the lists for the norms $0, \dots, n - 1$ give the list for $n$: take each pair $\xi, \rho$ with the right norms, and keep it if $\rho = 0$ or $\xi$ is at least the first exponent of $\rho$. The function `Codes` does this and sorts the result. It gives the counts of @sec:onot-norm. A test compares them with a formula for rooted trees that does not use codes.
+
+The tests take these lists as the supply of examples. For all triples of codes of norm at most 4 they check the laws of @prop:onot-natural-sum. For all pairs of norm at most 5 they check @lem:onot-norm-step. A test like this is a good habit before one begins a proof. It shows at once that a bound is too weak: with $N(\beta) \le n + 2$ in the place of $N(\beta) \le n$, part 2 of the lemma fails already for $\beta = 2$, $\lambda = \omega$ and $n = 0$, since $\omega[0] = 1$.
+
+::: check chk:onot-computing
+
+1. Trace `Compare` for $\omega^2 + 1$ and $\omega^2 + \omega$. How many calls are there?
+2. Which of the operations need the comparison of codes, and which do not?
+3. Multiply $(\omega + 1) \cdot (\omega + 2)$ by step 3 of @alg:onot-arithmetic.
+:::

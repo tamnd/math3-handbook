@@ -1,5 +1,7 @@
 package ordinals
 
+import "math/big"
+
 // IsSucc tells if a is a successor: its last term is w^0.
 func IsSucc(a Code) bool { return len(a) > 0 && len(a[len(a)-1]) == 0 }
 
@@ -53,4 +55,27 @@ func Reaches(a, b Code, n, limit int) (meets, done bool) {
 		a = Step(a, n)
 	}
 	return Equal(a, b), true
+}
+
+// WalkLength returns the number of steps of the walk from a to 0 with the number n, without walking. The walk takes away
+// the terms from the last to the first, and each term w^d takes the same number of steps wherever it stands. For d = 0
+// this is 1. For d = e+1 the first step gives n+1 terms w^e. For a limit d it gives w^(d[n]). So the length for w^d
+// follows from the lengths for the members of the walk from d, taken from the end.
+func WalkLength(a Code, n int) *big.Int {
+	sum := new(big.Int)
+	for _, d := range a {
+		c := big.NewInt(1)
+		down := Walk(d, n, 1<<20)
+		if len(down[len(down)-1]) > 0 {
+			panic("ordinals: the walk of the exponent is too long")
+		}
+		for i := len(down) - 2; i >= 0; i-- {
+			if IsSucc(down[i]) {
+				c.Mul(c, big.NewInt(int64(n+1)))
+			}
+			c.Add(c, big.NewInt(1))
+		}
+		sum.Add(sum, c)
+	}
+	return sum
 }

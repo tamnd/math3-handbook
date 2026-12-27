@@ -76,3 +76,31 @@ func List(z int) Code {
 	}
 	return a
 }
+
+// Count returns the numbers of codes of norm 0 to n by eq:onot-trees, without a list of the codes. It treats the possible
+// exponents by their norm: first those of norm 0, then those of norm 1, and so on. After round j the entry c[m] is the
+// number of codes of norm m whose exponents have norms at most j. A code with i exponents of norm j has j+1 signs for
+// each of them.
+func Count(n int) []*big.Int {
+	c := make([]*big.Int, n+1)
+	for m := range c {
+		c[m] = new(big.Int)
+	}
+	c[0].SetInt64(1)
+	for j := range n {
+		t := new(big.Int).Set(c[j]) // final, since a code of norm j has exponents of smaller norm
+		old := make([]*big.Int, n+1)
+		for m := range c {
+			old[m], c[m] = c[m], new(big.Int)
+		}
+		binom := big.NewInt(1) // the number of multisets of i codes among t codes
+		for i := 0; i*(j+1) <= n; i++ {
+			for m := i * (j + 1); m <= n; m++ {
+				c[m].Add(c[m], new(big.Int).Mul(binom, old[m-i*(j+1)]))
+			}
+			binom.Mul(binom, new(big.Int).Add(t, big.NewInt(int64(i))))
+			binom.Quo(binom, big.NewInt(int64(i+1)))
+		}
+	}
+	return c
+}
