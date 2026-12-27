@@ -38,7 +38,7 @@ Bây giờ hãy cộng các đẳng thức này trên $M$. Một đỉnh đượ
 Với các trọng số nguyên, mọi $y_v$, $y_S$ và $q$ luôn là bội của $\frac12$, theo chứng minh của @prop:wmat-half-integral. Vậy $Y_v$ là một bội của $\frac12$ và $z_S$ là một số nguyên.
 :::
 
-Có một cách khác không cần sửa thuật toán. @prop:gopt-matching-transform dựng một đồ thị $2n$ đỉnh từ hai bản sao của $G$, và một cặp ghép hoàn hảo rẻ nhất ở đó cho một cặp ghép có trọng số lớn nhất trong $G$.
+Có một cách khác không cần sửa thuật toán. @prop:gopt-matching-transform dựng một đồ thị từ hai bản sao của $G$, với $2n$ đỉnh, và một cặp ghép hoàn hảo rẻ nhất ở đó cho một cặp ghép có trọng số lớn nhất trong $G$.
 
 ## Phủ cạnh
 

@@ -5907,7 +5907,7 @@ Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ họ
 
 These words were decided from the plan (docs/plan/84_c7.md) and compared with the registry and with the Vietnamese pages of C4, D1, D3, D12, D14 and P5. They hold for the whole volume. The words of C4, D1, D3, D12, A1 and P1 stay. When a chapter makes a word a registry concept, the registry term rules. The title of the volume is Tối ưu tổ hợp, as the where-next pages of C4, D3, D12 and D14 have it.
 
-These words have no firm source and wait for a native reader (#2560): preflow, excess and active vertex (of a flow), order of largest adjacency, submodular, unimodular (of a matrix), moat, contraction of a set of vertices, blossom inequality, uncrossing, laminar, T-join, polymatroid, circuit of a matroid, extended formulation, dual fitting, integrality gap and one-tree. The first use of each in the volume has the English word in brackets.
+These words have no firm source and wait for a native reader (#2560): preflow, excess and active vertex (of a flow), order of largest adjacency, submodular, unimodular (of a matrix), moat, contraction of a set of vertices, blossom inequality, uncrossing, laminar, T-join, polymatroid, circuit of a matroid, extended formulation, dual fitting, integrality gap, slack (of a pair or an edge) and one-tree. The first use of each in the volume has the English word in brackets.
 
 Words that need a choice:
 
@@ -5917,7 +5917,7 @@ Words that need a choice:
 | primal; dual (program, solution, variable) | gốc; đối ngẫu: bài toán gốc, nghiệm đối ngẫu, biến đối ngẫu |
 | polytope; polyhedron | đa diện lồi; tập đa diện, as in C4. In a compound name đa diện is enough: đa diện cặp ghép, đa diện cây khung |
 | corner; extreme point; vertex (of a graph) | góc, in everyday text; điểm cực biên, as in C4; đỉnh. Đỉnh is not used for a corner in a sentence that also has a graph |
-| face; facet | mặt; mặt tối đa. Mặt of a plane graph (D3) does not occur in C7 |
+| face; facet | mặt; mặt tối đa. Mặt of a plane graph (D3) occurs only in one exercise of Chapter 5 |
 | whole, integral (solution, point); fractional | nguyên; phân số: nghiệm nguyên, nghiệm phân số |
 | relaxation (of a problem) | bài toán nới lỏng, as in D14. Phép nới lỏng is the relaxation of an edge in D12 |
 | rounding; randomized rounding | phép làm tròn; phép làm tròn ngẫu nhiên hóa. Làm tròn ngẫu nhiên is the stochastic rounding of floating-point numbers in C1 |
@@ -6009,7 +6009,28 @@ Words from the pages of Chapter 4, for the later chapters:
 | grid; random network; with high probability | lưới; mạng ngẫu nhiên; với xác suất cao |
 | sparsest cut; expander | lát cắt thưa nhất; đồ thị giãn nở |
 
-Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt.
+Words from the pages of Chapter 5, for the later chapters:
+
+| English | Vietnamese |
+|---|---|
+| partner; free (vertex, person, job) | bạn cặp, as in D3; tự do. Always free is luôn tự do |
+| slack (of a pair or an edge) | độ hở, with the English word in brackets at the first use. Biến bù is the slack variable of a row, and chùng a slack string |
+| radius (of a circle); width (of a moat); to cross a moat | bán kính; bề rộng; vượt qua hào |
+| outer, inner (vertex, node) | ngoài, trong, for the even and the odd vertices of D3 |
+| outermost (node); away (in no tree) | ngoài cùng; vắng, because ngoài is taken |
+| base (of a blossom); parent; child; bridge | đế, as in D3; cha; con; cây cầu |
+| to grow; to shrink; to augment; to expand (the four events) | phát triển; co lại; tăng; mở ra |
+| phase; round; event | pha, as in D12; vòng; sự kiện |
+| person; job; agency | người, because người thợ of Chapter 4 is a worker; việc; công ty môi giới |
+| matching program; subject to | bài toán quy hoạch cặp ghép; với điều kiện |
+| odd cut; odd set; half-integral | lát cắt lẻ; tập lẻ; nửa nguyên |
+| matching of the largest weight; cheapest perfect matching | cặp ghép có trọng số lớn nhất; cặp ghép hoàn hảo rẻ nhất, in everyday text for the one of minimum cost |
+| edge cover; saving; to double (an edge) | phủ cạnh; khoản tiết kiệm; nhân đôi |
+| $T$-join; to join in pairs; symmetric difference | $T$-nối, with the English word in brackets at the first use; nối thành từng cặp; hiệu đối xứng |
+| street; crossing (of streets); one-way street | con phố; giao lộ; phố một chiều |
+| the easy half (of a theorem) | nửa dễ |
+
+Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt; 5 Cặp ghép và thuật toán Edmonds.
 
 Terms that the plan homes, by chapter:
 
