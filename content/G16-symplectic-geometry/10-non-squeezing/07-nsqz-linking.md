@@ -67,6 +67,8 @@ $$ (\lambda, v) \mapsto \frac{F_\tau(p + \lambda(\vartheta(v) - p))}{\lVert F_\t
 is a homotopy from a constant map to $G_\tau$. A constant map is not onto, so its degree is $0$ (part 3 of the same theorem), and $\deg G_\tau = 0$. This is a contradiction.
 :::
 
+@fig:nsqz-flow shows the lemma for a function on a plane.
+
 ::: figure fig:nsqz-flow {fig=g16-nsqz-flow width=0.95}
 The flow @eq:nsqz-flow for the model $\Phi(y, s) = 3s^2 - 2s^3 - 3y^2$ on a plane, at the times $0$, $.04$ and $.08$. Blue: the image of the set $0 \le s \le 1.6$, $|y| \le 1.3$, which stands for $\Sigma$. Orange: the two points $(0, \pm\frac12)$, which stand for $\Gamma$. Gray: the part of $\{ \Phi \ge \frac12 \}$ with $s > 0$. The boundary runs down and never meets the gray set, so the image still contains the upper point. The black dot is the critical point $(0, 1)$.
 :::
