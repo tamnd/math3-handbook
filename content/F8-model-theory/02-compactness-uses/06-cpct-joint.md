@@ -2,7 +2,7 @@
 title: Two theories at one time
 ---
 
-A structure $\mathfrak{A}$ has two elementary extensions, and each one adds something that we want. Can one elementary extension contain both? And if two theories in different languages have models, when do they have a common model? Both questions ask for one structure that looks right from two sides.
+A structure $\mathfrak{A}$ has two elementary extensions, and each one adds something that we want. Can one elementary extension contain both? And if two theories in different languages have models, when do they have a common model?
 
 ## Elementary amalgamation
 
@@ -20,7 +20,7 @@ The assumption says that the inclusion of $A$ in $N$ is a partial elementary map
 The square for a common elementary substructure $\mathfrak{A}$. All four arrows are elementary embeddings, and the two ways from $\mathfrak{A}$ to $\mathfrak{K}$ are the same map. The picture does not say which elements of $\mathfrak{M}$ and $\mathfrak{N}$ outside $\mathfrak{A}$ get the same image.
 :::
 
-@fig:cpct-amalgam shows the form in which we use the theorem most. If elementary embeddings $f_1 \colon \mathfrak{A} \to \mathfrak{M}$ and $f_2 \colon \mathfrak{A} \to \mathfrak{N}$ are given in place of inclusions, rename the elements such that both become inclusions.
+@fig:cpct-amalgam shows the form in which we use the theorem most. If embeddings of $\mathfrak{A}$ are given in place of inclusions, rename the elements.
 
 ::: example ex:cpct-amalgams (One gap, three amalgams)
 Let $\mathfrak{A} = (\mathbb{Q}, <)$. Let $\mathfrak{M}$ be the order on $\mathbb{Q} \cup \{s\}$ and $\mathfrak{N}$ the order on $\mathbb{Q} \cup \{t\}$, where both $s$ and $t$ lie above the rational numbers $q$ with $q \leq 0$ or $q^2 < 2$, and below all others. All three are models of $\operatorname{DLO}$, and by @thm:dfn-dlo-qe they are elementary extensions of $\mathfrak{A}$. In an amalgam $\mathfrak{K}$ we can have $g(s) = t$. But $g(s) < t$ and $t < g(s)$ are possible too, for example in $\mathbb{Q} \cup \{s\} \cup \{t\}$ with more points between $s$ and $t$. So $\mathfrak{K}$ is not unique.

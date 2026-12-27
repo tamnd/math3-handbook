@@ -108,7 +108,6 @@ Prove @thm:cpct-de-bruijn-erdos in Lean with the compactness theorem of Mathlib:
 
 ## Talk about it
 
-- Explain the four steps to a friend with the example of a seating plan for infinitely many guests.
 - Your friend says: "Each finite set of natural numbers has a largest element, so $\mathbb{N}$ has one." Which of the four steps fails?
 - *Teach it.* Show the choice of the sets $X_i$ with twelve cards and two colors.
-- Project: Look for proofs by compactness in other volumes. Which of them could give a bound?
+- Project: Find proofs by compactness in other volumes. Which of them give a bound?

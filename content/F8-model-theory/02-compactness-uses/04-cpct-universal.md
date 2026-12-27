@@ -36,8 +36,6 @@ A substructure of a model of $T$ satisfies all universal sentences that follow f
 By compactness $\Sigma$ has a model. By @prop:mstr-diagram its reduct to $\mathcal{L}$ is, after renaming the elements, an extension of $\mathfrak{M}$, and it is a model of $T$.
 :::
 
-If $T$ has no model, then $\forall x \, (x \neq x)$ is in $T_\forall$, and the theorem says that no structure is a model of either.
-
 ::: example ex:cpct-domains (Integral domains and fields)
 Take the language $\{+, -, \cdot, 0, 1\}$ and the theory $T$ of fields. The axiom $\forall x \, \exists y \, (x = 0 \vee x \cdot y = 1)$ is not universal. A substructure of a field contains $0$ and $1$ and is closed under $+$, $-$ and $\cdot$, so it is a subring, and it is an integral domain. Each integral domain is a subring of its field of fractions (@thm:idom-fraction-field). So the models of $T_\forall$ are the integral domains. The axioms of commutative rings, $0 \neq 1$ and $\forall x \, \forall y \, (x \cdot y = 0 \to x = 0 \vee y = 0)$ are universal, and they have the same models. Hence a universal sentence that is true in all fields can be proved without division. It follows from these axioms.
 :::
@@ -71,8 +69,6 @@ Let $T$ be an $\mathcal{L}$-theory.
 The theorem speaks of one theory $T$ at a time. For $T = \emptyset$ it says: a sentence that passes from each structure to all its substructures is logically equivalent to a universal sentence.
 
 There is a dual form. A formula $\varphi$ is equivalent to an existential formula modulo $T$ if and only if it passes from each model of $T$ to all larger models of $T$. To see this, apply part 2 to $\neg \varphi$.
-
-The method shows that the universal sentence exists. It does not show how to find it. We search among all consequences, and compactness says that finitely many of them are enough.
 
 ::: check chk:cpct-universal
 

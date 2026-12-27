@@ -18,12 +18,12 @@ Let $\Theta$ be the set of all $\mathcal{L}_0$-sentences $\theta$ with $\sigma \
 Suppose that the claim is false. Then $\Theta \cup \{\neg \tau\}$ has a model $\mathfrak{N}$. Let $T_0$ be the set of all $\mathcal{L}_0$-sentences that are true in $\mathfrak{N}$. It is a complete theory. The theory $T_2 = T_0 \cup \{\neg \tau\}$ has the model $\mathfrak{N}$. We show that $T_1 = T_0 \cup \{\sigma\}$ has a model too. If not, then by compactness $\sigma \models \neg \rho$ for a conjunction $\rho$ of finitely many sentences in $T_0$. So $\neg \rho \in \Theta$, and $\mathfrak{N} \models \neg \rho$, against $\rho \in T_0$. By @thm:cpct-robinson the theory $T_1 \cup T_2$ has a model. In this model $\sigma$ is true and $\tau$ is false, against $\sigma \models \tau$.
 :::
 
-If $\sigma$ has no model, $\exists x \, (x \neq x)$ is an interpolant. If $\tau$ is always true, $\forall x \, (x = x)$ is one. The common language can be empty in both cases. The languages can have any size, but only the finitely many symbols of $\sigma$ and $\tau$ matter.
+If $\sigma$ has no model, $\exists x \, (x \neq x)$ is an interpolant. If $\tau$ is always true, $\forall x \, (x = x)$ is one.
 
 ::: example ex:cpct-interpolant (An order and a coloring)
 Let $\mathcal{L}_1 = \{<, P\}$ and let $\sigma$ say: $<$ is a linear order, and $\forall x \, \exists y \, (x < y \wedge P(y))$. Let $\mathcal{L}_2 = \{P, Q\}$ and read $Q$ as a coloring with two colors, "in $Q$" and "not in $Q$". Let $\tau$ say that two different elements of $P$ have the same color:
 $$ \exists x \, \exists y \, \bigl( x \neq y \wedge P(x) \wedge P(y) \wedge (Q(x) \leftrightarrow Q(y)) \bigr) . $$
-If $\sigma$ is true, we find elements $p_1 < p_2 < p_3$ in $P$, and two of them have the same color. So $\sigma \models \tau$. The common language is $\{P\}$. The sentence "$P$ has at least three elements" is an interpolant. It says nothing about the order or the coloring, but it holds the whole reason for $\sigma \models \tau$. "At least two" is too weak to imply $\tau$. "At least four" is an interpolant too, so there can be many. @fig:cpct-interpolant shows the languages.
+If $\sigma$ is true, we find elements $p_1 < p_2 < p_3$ in $P$, and two of them have the same color. So $\sigma \models \tau$. The common language is $\{P\}$. The sentence "$P$ has at least three elements" is an interpolant. It says nothing about the order or the coloring. "At least two" is too weak to imply $\tau$. "At least four" is an interpolant too, so there can be many. @fig:cpct-interpolant shows the languages.
 :::
 
 ::: figure fig:cpct-interpolant {fig=f8-cpct-interpolant width=0.85}

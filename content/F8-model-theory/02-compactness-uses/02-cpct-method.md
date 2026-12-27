@@ -19,7 +19,7 @@ Each step answers a question.
 3. *What does a finite part say?* It contains finitely many names. So it speaks about a finite piece of the problem.
 4. *Which model satisfies the finite part?* Here we use the assumption, or a theorem on finite objects.
 
-After the four steps the compactness theorem gives a model of all sentences. A condition that needs infinitely many formulas in one sentence does not fit into Step 2, as the coloring with infinitely many colors showed.
+A condition that needs infinitely many formulas in one sentence does not fit into Step 2, as the coloring with infinitely many colors showed.
 
 ## Extending an order
 
@@ -49,7 +49,7 @@ Let $<$ be a partial order on a set $X$. Then there is a linear order on $X$ tha
 By compactness $\Sigma$ has a model $\mathfrak{M}$. For $x, y \in X$ let $x <' y$ if $\mathfrak{M} \models c_x \prec c_y$. The values of the constants are different elements of a linear order. So two different elements of $X$ are comparable, and $<'$ is a linear order on $X$. It extends $<$ because of the last kind of sentences. For $X = \emptyset$ the claim is empty.
 :::
 
-The model can have many more elements than $X$. The theorem speaks about the set $X$ itself, and we get it because we restrict the order of the model to the names. This works for universal properties like transitivity. A property like density would be lost. F2 has the countable case in propositional logic (@ex:psc-order). For all sets the theorem is due to Szpilrajn, who published it in 1930 [@szpilrajn1930].
+The model can have many more elements than $X$, and we restrict its order to the names. This works for universal properties like transitivity. F2 has the countable case in propositional logic (@ex:psc-order). For all sets the theorem is due to Szpilrajn, who published it in 1930 [@szpilrajn1930].
 
 ::: example ex:cpct-divisibility (Divisibility inside a linear order)
 On the positive integers let $x < y$ mean that $x$ divides $y$ and $x \neq y$. The numbers 2 and 3 are incomparable. The usual order of the integers extends this partial order, because a divisor of $y$ is at most $y$. There are other extensions. Let $\Omega(n)$ be the number of prime factors of $n$, counted with multiplicity. Put $x$ before $y$ if $\Omega(x) < \Omega(y)$, or if $\Omega(x) = \Omega(y)$ and $x$ is smaller than $y$ in the usual order. The list begins with 1, then come all primes, then the products of two primes $4, 6, 9, 10, \dots$, and so on. If $x$ divides $y$ and $x \neq y$, then $\Omega(x) < \Omega(y)$, so this linear order extends divisibility too. In it the number 4 has infinitely many elements before it. @fig:cpct-extension shows the divisors of 12 with two linear orders.
@@ -65,7 +65,7 @@ If $x$ and $y$ are incomparable, we can choose which one comes first. Add the re
 
 *No construction.* The proof gives no rule that decides which one of two incomparable elements comes first. It shows that an order exists, and it uses the axiom of choice through the compactness theorem. For the subsets of $\mathbb{N}$, ordered by inclusion, a linear extension can be written down (question 3).
 
-*No bound.* F2 proves with compactness that a sentence that is true in all fields of characteristic $0$ is true in all fields of characteristic $p$ for all large $p$ (@prop:lsk-char-p). The proof takes a finite part of a set of sentences, and it does not say how large $p$ must be. A bound must come from another argument, for example from an algorithm for the theory in question. Section 2.8 meets the same problem in the theorem of Ramsey.
+*No bound.* F2 proves with compactness that a sentence that is true in all fields of characteristic $0$ is true in all fields of characteristic $p$ for all large $p$ (@prop:lsk-char-p). The proof takes a finite part of a set of sentences, and it does not say how large $p$ must be. Section 2.8 meets the same problem in the theorem of Ramsey.
 
 ::: check chk:cpct-method
 

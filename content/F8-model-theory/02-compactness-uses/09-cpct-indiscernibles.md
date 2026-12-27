@@ -2,7 +2,7 @@
 title: Sequences that look the same everywhere
 ---
 
-Take rational numbers $a_0 < a_1 < a_2 < \cdots$. No formula in the language $\{<\}$ sees a difference between the pair $(a_0, a_1)$ and the pair $(a_5, a_{70})$. Such sequences are the most regular ones that a structure can have. The theorem of Ramsey finds them near each infinite sequence.
+Take rational numbers $a_0 < a_1 < a_2 < \cdots$. No formula in the language $\{<\}$ sees a difference between the pair $(a_0, a_1)$ and the pair $(a_5, a_{70})$. The theorem of Ramsey finds such sequences near each infinite sequence.
 
 ## Definition and examples
 

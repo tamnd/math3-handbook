@@ -41,7 +41,7 @@ We can assume $m \geq k$, since a subset of a homogeneous set is homogeneous. Su
 
 *Step 1, the new symbols.* Take constants $a_1, a_2, \dots$ and predicates $P_1, \dots, P_r$ with $k$ places.
 
-*Step 2, the sentences.* Let $\Sigma$ say that the $a_i$ are different, and that for all $i_1 < \dots < i_k$ exactly one of $P_1, \dots, P_r$ is true of $(a_{i_1}, \dots, a_{i_k})$. For all $i_1 < \dots < i_m$ and each color $j$ let it say that $P_j$ is not true of all increasing $k$-tuples from $a_{i_1}, \dots, a_{i_m}$. This is one sentence for each choice.
+*Step 2, the sentences.* Let $\Sigma$ say that the $a_i$ are different, and that for all $i_1 < \dots < i_k$ exactly one of $P_1, \dots, P_r$ is true of $(a_{i_1}, \dots, a_{i_k})$. For all $i_1 < \dots < i_m$ and each color $j$ let it say that $P_j$ is not true of all increasing $k$-tuples from $a_{i_1}, \dots, a_{i_m}$.
 
 *Step 3, a finite part.* It mentions only constants among $a_1, \dots, a_n$ for some $n$.
 

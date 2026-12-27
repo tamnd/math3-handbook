@@ -27,7 +27,7 @@ Let $<$ be invariant. From $1 < x$ and $1 < y$ follows $1 < x = x \cdot 1 < xy$.
 ::: example ex:cpct-orders-z2 (Two kinds of orders on $\mathbb{Z}^2$)
 
 1. In the *lexicographic order* the first coordinate decides, and the second one decides if the first ones are equal. Here $P$ consists of the pairs $(m, n)$ with $m > 0$, and of the pairs $(0, n)$ with $n > 0$. All multiples of $(0, 1)$ are smaller than $(1, 0)$.
-2. Let $\alpha$ be an irrational number, and let $P$ be the set of the pairs with $m \alpha + n > 0$. If $m \alpha + n = 0$, then $m = n = 0$, because $\alpha$ is irrational. So property 2 holds. Property 1 holds because the sum of two positive numbers is positive, and 3 because the group is abelian. @fig:cpct-slope shows $P$ for $\alpha = \sqrt{2}$. Here each positive element has a multiple that is larger than any given element.
+2. Let $\alpha$ be an irrational number, and let $P$ be the set of the pairs with $m \alpha + n > 0$. If $m \alpha + n = 0$, then $m = n = 0$, because $\alpha$ is irrational. So property 2 holds. Property 1 holds too, and 3 because the group is abelian. @fig:cpct-slope shows $P$ for $\alpha = \sqrt{2}$. Here each positive element has a multiple that is larger than any given element.
 
 An automorphism of $\mathbb{Z}^2$ cannot carry one order to the other. In the first order there are positive elements $x, y$ such that all multiples of $x$ are smaller than $y$, and in the second there are none.
 :::
@@ -64,10 +64,10 @@ An abelian group is orderable if and only if it is torsion-free.
 :::
 
 ::: proof
-Each orderable group is torsion-free. Let $G$ be abelian and torsion-free. By @prop:cpct-order-local it is enough to order a finitely generated subgroup $H$. By @cor:fab-torsion-free, $H$ is isomorphic to $\mathbb{Z}^n$ for some $n$. Let $P$ be the set of the elements of $\mathbb{Z}^n$ that are not $0$ and whose first coordinate different from $0$ is positive. This is the lexicographic order. The sum of two elements of $P$ is in $P$: look at the first place where one of them is not $0$. Property 2 of @lem:cpct-cone is clear, and property 3 holds because the group is abelian.
+Each orderable group is torsion-free. Let $G$ be abelian and torsion-free. By @prop:cpct-order-local it is enough to order a finitely generated subgroup $H$. By @cor:fab-torsion-free, $H$ is isomorphic to $\mathbb{Z}^n$ for some $n$. Let $P$ be the set of the elements of $\mathbb{Z}^n$ that are not $0$ and whose first coordinate different from $0$ is positive. This is the lexicographic order. The sum of two elements of $P$ is in $P$: look at the first place where one of them is not $0$. Property 2 of @lem:cpct-cone holds, since $x$ and $-x$ have opposite coordinates, and property 3 holds because the group is abelian.
 :::
 
-For example, the additive group of $\mathbb{C}$ is orderable, and so is each vector space over $\mathbb{Q}$. The theorem says nothing about a multiplication on these groups. The field $\mathbb{C}$ has no order that both operations respect, since $-1$ is a square.
+For example, the additive group of $\mathbb{C}$ is orderable, and so is each vector space over $\mathbb{Q}$. But the field $\mathbb{C}$ has no order that both operations respect, since $-1$ is a square.
 
 ## A torsion-free group without an order
 

@@ -58,7 +58,7 @@ $$ \forall x \, \exists y \, \bigl( x < y \wedge \forall z \, \neg (x < z \wedge
 It has a third block of quantifiers. Can we do better? By @ex:mstr-halved-steps the orders $2^{-n} \mathbb{Z}$ form a chain of models of $T$, and their union is dense. So the union is no model of $T$, and by the theorem $T$ is not inductive. The same chain shows that no set of $\forall\exists$-sentences in the language $\{<\}$ has the discrete orders without endpoints as its models.
 :::
 
-The language matters. Add a function symbol $S$ for the next element. Now the axiom says $\forall x \, \forall z \, (x < S(x) \wedge \neg (x < z \wedge z < S(x)))$, and it is universal. There is no contradiction with the chain. For $x \in \mathbb{Z}$ the next element in $\frac{1}{2} \mathbb{Z}$ is $x + \frac{1}{2}$ and not $x + 1$. So with $S$ in the language $\mathbb{Z}$ is not a substructure of $\frac{1}{2} \mathbb{Z}$.
+Add a function symbol $S$ for the next element. Now the axiom says $\forall x \, \forall z \, (x < S(x) \wedge \neg (x < z \wedge z < S(x)))$, and it is universal. There is no contradiction with the chain. For $x \in \mathbb{Z}$ the next element in $\frac{1}{2} \mathbb{Z}$ is $x + \frac{1}{2}$ and not $x + 1$. So with $S$ in the language $\mathbb{Z}$ is not a substructure of $\frac{1}{2} \mathbb{Z}$.
 
 ::: check chk:cpct-inductive
 

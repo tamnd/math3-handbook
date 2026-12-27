@@ -38,17 +38,15 @@ If $V$ is empty, there is nothing to color. Let $V$ be nonempty.
 By compactness (@thm:lsk-compactness) $\Sigma$ has a model $\mathfrak{M}$. Give the vertex $v$ the least $i$ with $\mathfrak{M} \models P_i(c_v)$. By the first kind of sentences there is such an $i$. By the second kind, two ends of an edge never get the same $i$. So this is a $k$-coloring of $G$.
 :::
 
-The model $\mathfrak{M}$ can have a strange universe with elements that are no vertices. This does no harm. We look at the names $c_v$ only, and each vertex has a name.
+The model $\mathfrak{M}$ can have elements that are no vertices. We look at the names $c_v$ only, and each vertex has a name.
 
-An edge gives $k$ sentences, one for each color. The language has $\lvert V \rvert$ constants, and it is uncountable if $V$ is. The compactness theorem allows this.
+The language has $\lvert V \rvert$ constants, and it is uncountable if $V$ is. The compactness theorem allows this.
 
 F2 treats the countable case with propositional variables (@ex:psc-four-colors), and @exr:psc-de-bruijn-erdos asks for the general one. The predicates $P_i(c_v)$ do the work of the variables. From Section 2.4 on we need sentences with quantifiers, and then propositional logic is not enough.
 
 ## The map
 
 Now let $G$ be drawn in the plane without crossings, as in @fig:cpct-opening. Each finite induced subgraph is then drawn without crossings too. The *four color theorem* says that each finite graph of this kind has a 4-coloring [@appel1977; @robertson1997]. It has a long proof with much computer work, and we take it from there without proof. With $k = 4$, @thm:cpct-de-bruijn-erdos answers the question of the opening: the infinite graph has a 4-coloring. No other result of this chapter uses the four color theorem.
-
-The coloring of the whole graph does not contain the three colorings that we drew. It gives a coloring to each piece, and at the common vertices these colorings agree. The proof does not say which colorings they are.
 
 ## Where the finiteness enters
 
