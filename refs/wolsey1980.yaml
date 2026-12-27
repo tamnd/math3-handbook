@@ -1,0 +1,11 @@
+key: wolsey1980
+type: inproceedings
+authors: [Laurence A. Wolsey]
+title: "Heuristic analysis, linear programming and branch and bound"
+venue: "Combinatorial Optimization II (Mathematical Programming Studies)"
+publisher: Springer
+year: 1980
+pages: "121-134"
+doi: 10.1007/BFb0120913
+open: false
+note: "Compares the answers of algorithms with the values of linear relaxations, among them the tour of Christofides with the subtour relaxation."
