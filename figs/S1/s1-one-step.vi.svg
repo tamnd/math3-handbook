@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.92pt" height="55.94pt" viewBox="0 0 355.92 55.94">
-<!-- figure s1-one-step from figs/S1/s1-one-step.py; fig:one-step -->
-<metadata id="m3-figure">{"name": "s1-one-step", "source": "figs/S1/s1-one-step.py", "function": "", "labels": ["fig:one-step"], "sha256": "e06f93dbea11472ed8b9dfba6ff4f1aeddc830899a31bfd008f2cc0762cdd87d"}</metadata>
+<!-- figure s1-one-step from figs/S1/s1-one-step.py, function tikz; fig:one-step -->
+<metadata id="m3-figure">{"name": "s1-one-step", "source": "figs/S1/s1-one-step.py", "function": "tikz", "labels": ["fig:one-step"], "sha256": "356cafa69b731110d8f3811a69fcda378fff5be4b8082885c42774970ad5a625", "alt": "Tia số từ 0 đến 10 với một chấm ở 6. Một lần nhảy sang phải đến 7, ghi thêm một. Một lần nhảy sang trái đến 5, ghi bớt một."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

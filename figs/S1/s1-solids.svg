@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.3pt" height="103.19pt" viewBox="0 0 342.3 103.19">
-<!-- figure s1-solids from figs/S1/s1-solids.py; fig:solids -->
-<metadata id="m3-figure">{"name": "s1-solids", "source": "figs/S1/s1-solids.py", "function": "", "labels": ["fig:solids"], "sha256": "955326e12da77348490470f9d7215d3d01adc791e1ec023c7842bbbe85bdfdc9"}</metadata>
+<!-- figure s1-solids from figs/S1/s1-solids.py, function tikz; fig:solids -->
+<metadata id="m3-figure">{"name": "s1-solids", "source": "figs/S1/s1-solids.py", "function": "tikz", "labels": ["fig:solids"], "sha256": "1b9c61d9fac3ea9649f1856de76ed9f53e1b02885fbe94bb2157061548cf3e4e", "alt": "Four solid shapes with their names: a cube like a box with square faces, a sphere like a ball, a cylinder like a tin can and a cone with one round face and a point at the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

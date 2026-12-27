@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="188.64pt" height="146.16pt" viewBox="0 0 188.64 146.16">
-<!-- figure s11-ine-moves-table from figs/S11/s11-ine-moves-table.py; fig:ine-moves-table -->
-<metadata id="m3-figure">{"name": "s11-ine-moves-table", "source": "figs/S11/s11-ine-moves-table.py", "function": "", "labels": ["fig:ine-moves-table"], "sha256": "97a6df657850e54762598c8641b4a1f4eb7ec0062ebf2f05f9809ff66712841a"}</metadata>
+<!-- figure s11-ine-moves-table from figs/S11/s11-ine-moves-table.py, function tikz; fig:ine-moves-table -->
+<metadata id="m3-figure">{"name": "s11-ine-moves-table", "source": "figs/S11/s11-ine-moves-table.py", "function": "tikz", "labels": ["fig:ine-moves-table"], "sha256": "c3d02b2c65e5bc948e4540b1f867d507e73231a46823d55a28042bac0d56a3d1", "alt": "Một bảng các bước có các cột trái, dấu và phải. Bảng bắt đầu với 2 nhỏ hơn 5. Dấu vẫn là nhỏ hơn với các bước cộng 3, trừ 7, nhân với 3 và chia cho 2. Ở ba hàng tô màu, nhân với âm 1, nhân với âm 3 và chia cho âm 2, dấu là lớn hơn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

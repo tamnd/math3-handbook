@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.95pt" height="72.81pt" viewBox="0 0 361.95 72.81">
-<!-- figure s1-ten-frame-flash from figs/S1/s1-ten-frame-flash.py; fig:ten-frame-flash -->
-<metadata id="m3-figure">{"name": "s1-ten-frame-flash", "source": "figs/S1/s1-ten-frame-flash.py", "function": "", "labels": ["fig:ten-frame-flash"], "sha256": "d5cbf0059299daef264399d6358f4ff32e9a981c28680ee4ec3fec3a39b8cdd1"}</metadata>
+<!-- figure s1-ten-frame-flash from figs/S1/s1-ten-frame-flash.py, function tikz; fig:ten-frame-flash -->
+<metadata id="m3-figure">{"name": "s1-ten-frame-flash", "source": "figs/S1/s1-ten-frame-flash.py", "function": "tikz", "labels": ["fig:ten-frame-flash"], "sha256": "22d43f7f3b084d6e7f4c8e1c6978a52e0169adb6259b9fd8988401c0b85733b2", "alt": "Three cards, each with a ten frame. The first has 4 counters in the top row, the second a full top row and 3 counters below, the third a full top row and 1 counter below."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0.45 0 L 127 0 L 127 72.62 L 0.45 72.62 Z M 0.45 0 "/>

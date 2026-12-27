@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="246.75pt" height="51.15pt" viewBox="0 0 246.75 51.15">
-<!-- figure s11-wor-savings from figs/S11/s11-wor-savings.py; fig:wor-savings -->
-<metadata id="m3-figure">{"name": "s11-wor-savings", "source": "figs/S11/s11-wor-savings.py", "function": "", "labels": ["fig:wor-savings"], "sha256": "dc3f7b41a01431a67962259760c3b69f9bde0ccb680380bae0c7741327cd5a4d"}</metadata>
+<!-- figure s11-wor-savings from figs/S11/s11-wor-savings.py, function tikz; fig:wor-savings -->
+<metadata id="m3-figure">{"name": "s11-wor-savings", "source": "figs/S11/s11-wor-savings.py", "function": "tikz", "labels": ["fig:wor-savings"], "sha256": "c4b5b1909036e072e77412e2f97cb58fbb032337fc0b73359321684500544136", "alt": "A table for the weeks w from 0 to 6. The row of Ana, 40 plus 6w, reads 40, 46, 52, 58, 64, 70, 76. The row of Ben, 70 minus 4w, reads 70, 66, 62, 58, 54, 50, 46. The two values 58 in week 3 have a frame."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

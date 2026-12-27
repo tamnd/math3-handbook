@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 A, B = 34, 20
@@ -15,7 +17,13 @@ H = 1.4
 GAP = 0.15
 
 
-def tikz() -> str:
+ALT = ("Top row: the number 34 beside 3 dark bundles of ten and 4 loose sticks, a plus sign, and 2 white bundles "
+       "of ten beside the number 20. Bottom row: the number 54 beside 3 dark bundles, 2 white bundles and 4 loose "
+       "sticks.")
+
+
+@figure("s1-add-tens", alt=ALT)
+def tikz(_canvas) -> str:
     ta, ua = divmod(A, 10)
     tb, ub = divmod(B, 10)
     assert ub == 0

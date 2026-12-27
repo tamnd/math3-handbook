@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339pt" height="61.77pt" viewBox="0 0 339 61.77">
-<!-- figure s1-hundred-opening from figs/S1/s1-hundred-opening.py; fig:hundred-opening -->
-<metadata id="m3-figure">{"name": "s1-hundred-opening", "source": "figs/S1/s1-hundred-opening.py", "function": "", "labels": ["fig:hundred-opening"], "sha256": "9ecf3ba4252a47aa472a75859ed15be061d564d82d8a70623678d811400abe4c"}</metadata>
+<!-- figure s1-hundred-opening from figs/S1/s1-hundred-opening.py, function tikz; fig:hundred-opening -->
+<metadata id="m3-figure">{"name": "s1-hundred-opening", "source": "figs/S1/s1-hundred-opening.py", "function": "tikz", "labels": ["fig:hundred-opening"], "sha256": "28319ebbe4d6dc57b459499e46fc28145bdb9b3677954a74323de99c478b1c46", "alt": "Ten ten frames in two rows of five. Every frame is full of counters."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0.63 0 L 21 0 L 21 20 L 0.63 20 Z M 0.63 0 "/>

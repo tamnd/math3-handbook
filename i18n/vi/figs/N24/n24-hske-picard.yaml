@@ -1,0 +1,5 @@
+# The labels of figs/N24/n24-hske-picard.py in Vietnamese.
+'exact data': 'dữ kiện chính xác'
+'data with errors': 'dữ kiện có sai số'
+alt:
+  n24-hske-picard: "Ba dãy với n từ 1 đến 9 trên thang lôgarit. Đường biểu diễn các giá trị kỳ dị giảm từ 0.9 xuống khoảng 10 mũ âm 12. Các hệ số của dữ kiện chính xác giảm nhanh hơn, xuống khoảng 10 mũ âm 13 tại n = 7. Các hệ số của dữ kiện có sai số trùng với chúng cho đến n = 4. Sau đó các hệ số này nằm giữa 10 mũ âm 9 và 10 mũ âm 6, và từ n = 7 trở đi chúng nằm phía trên đường biểu diễn các giá trị kỳ dị."

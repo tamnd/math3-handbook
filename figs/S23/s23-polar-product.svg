@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="307.97pt" height="110.04pt" viewBox="0 0 307.97 110.04">
-<!-- figure s23-polar-product from figs/S23/s23-polar-product.py; fig:polar-product -->
-<metadata id="m3-figure">{"name": "s23-polar-product", "source": "figs/S23/s23-polar-product.py", "function": "", "labels": ["fig:polar-product"], "sha256": "f4a7695792312395c655ca6918998ef06428dbaadd299f9a10c362fdacea4145"}</metadata>
+<!-- figure s23-polar-product from figs/S23/s23-polar-product.py, function tikz; fig:polar-product -->
+<metadata id="m3-figure">{"name": "s23-polar-product", "source": "figs/S23/s23-polar-product.py", "function": "tikz", "labels": ["fig:polar-product"], "sha256": "8cb5a241b6e3d4913d6170c4357ac648e9182174040978f8857452229c40b999", "alt": "Three panels. (a), z and w: arrows from 0 to z at the angle pi over 4 and to the longer w at the angle pi over 3. (b), turn through the argument of w: z turns through pi over 3 to the arrow marked turned z. (c), stretch by the modulus of w: the turned arrow becomes 2 times as long and ends at zw."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

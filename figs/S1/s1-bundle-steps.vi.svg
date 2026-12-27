@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="220.87pt" height="96.43pt" viewBox="0 0 220.87 96.43">
-<!-- figure s1-bundle-steps from figs/S1/s1-bundle-steps.py; fig:bundle-steps -->
-<metadata id="m3-figure">{"name": "s1-bundle-steps", "source": "figs/S1/s1-bundle-steps.py", "function": "", "labels": ["fig:bundle-steps"], "sha256": "bc4a655dff63c69acd6036e0b81e0db041b1f985482124696a9d753005fdd153"}</metadata>
+<!-- figure s1-bundle-steps from figs/S1/s1-bundle-steps.py, function tikz; fig:bundle-steps -->
+<metadata id="m3-figure">{"name": "s1-bundle-steps", "source": "figs/S1/s1-bundle-steps.py", "function": "tikz", "labels": ["fig:bundle-steps"], "sha256": "88ccf095448cd083dc057f4e7b7fffb596ada126db3b2a4f5c629841493e9e52", "alt": "Bên trái, (a): mười que tính rời nằm cạnh nhau, với chữ 10 đơn vị. Một mũi tên dẫn sang bên phải, (b): mười que tính đó được một sợi chun màu sẫm giữ lại với nhau, với chữ 1 chục."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

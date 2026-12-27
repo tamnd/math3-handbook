@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.47pt" height="68.41pt" viewBox="0 0 338.47 68.41">
-<!-- figure s1-ten-tens from figs/S1/s1-ten-tens.py; fig:ten-tens -->
-<metadata id="m3-figure">{"name": "s1-ten-tens", "source": "figs/S1/s1-ten-tens.py", "function": "", "labels": ["fig:ten-tens"], "sha256": "1c7a3f699384d7373008b7be5650cd110b7d4bbc1752a16e78e468775d7128c5"}</metadata>
+<!-- figure s1-ten-tens from figs/S1/s1-ten-tens.py, function tikz; fig:ten-tens -->
+<metadata id="m3-figure">{"name": "s1-ten-tens", "source": "figs/S1/s1-ten-tens.py", "function": "tikz", "labels": ["fig:ten-tens"], "sha256": "85bd3547c29296b701657e62c74c694613d5bc3aa239cfdd337381d5464ef41c", "alt": "Ten bundles of ten sticks in a row, with the numbers 10, 20, 30 and so on to 100 under them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

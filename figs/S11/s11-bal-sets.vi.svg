@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.09pt" height="133.42pt" viewBox="0 0 281.09 133.42">
-<!-- figure s11-bal-sets from figs/S11/s11-bal-sets.py; fig:bal-sets -->
-<metadata id="m3-figure">{"name": "s11-bal-sets", "source": "figs/S11/s11-bal-sets.py", "function": "", "labels": ["fig:bal-sets"], "sha256": "fada72f2a80472bf2e1f64314deaec262c7a9fb665febe427f58bec0baf7a0d8"}</metadata>
+<!-- figure s11-bal-sets from figs/S11/s11-bal-sets.py, function tikz; fig:bal-sets -->
+<metadata id="m3-figure">{"name": "s11-bal-sets", "source": "figs/S11/s11-bal-sets.py", "function": "tikz", "labels": ["fig:bal-sets"], "sha256": "95ae68e7b03c09a8138d50d047dd3a81116a8f7d92c3708383b7b7600e1ab765", "alt": "Bốn trục số từ âm 5 đến 5, xếp từ trên xuống dưới. Với x cộng 2 bằng 5 có một chấm tại 3. Với x bình phương bằng 9 có các chấm tại âm 3 và 3. Với x cộng 1 bằng x không có chấm nào, và tập hợp được viết là cặp ngoặc nhọn rỗng. Với x cộng x bằng 2x, cả trục số được tô đậm, kèm dòng chữ mọi số."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

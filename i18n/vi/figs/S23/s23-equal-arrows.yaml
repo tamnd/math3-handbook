@@ -1,3 +1,5 @@
 # The labels of figs/S23/s23-equal-arrows.py in Vietnamese.
 '(a) not on one line': '(a) không thẳng hàng'
 '(b) on one line': '(b) thẳng hàng'
+alt:
+  s23-equal-arrows: 'Bên trái, (a), không thẳng hàng: hai mũi tên song song cùng độ dài đi từ A đến B và từ C đến D. Hình bình hành tô màu có các đỉnh A, B, D và C có hai đường chéo AD và BC cắt nhau tại M. Bên phải, (b), thẳng hàng: các điểm A, C, B và D cách đều nhau trên một đường thẳng, có vạch M ở chính giữa; một mũi tên đi từ A đến B, một mũi tên khác đi từ C đến D.'

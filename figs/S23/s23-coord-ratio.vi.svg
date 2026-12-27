@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="184.91pt" height="103.6pt" viewBox="0 0 184.91 103.6">
-<!-- figure s23-coord-ratio from figs/S23/s23-coord-ratio.py; fig:coord-ratio -->
-<metadata id="m3-figure">{"name": "s23-coord-ratio", "source": "figs/S23/s23-coord-ratio.py", "function": "", "labels": ["fig:coord-ratio"], "sha256": "ccb92156a3407e562c82c10198a09f8494dab8dd8c6a29a6c993b3aa51ad9b68"}</metadata>
+<!-- figure s23-coord-ratio from figs/S23/s23-coord-ratio.py, function tikz; fig:coord-ratio -->
+<metadata id="m3-figure">{"name": "s23-coord-ratio", "source": "figs/S23/s23-coord-ratio.py", "function": "tikz", "labels": ["fig:coord-ratio"], "sha256": "68c4412fbfb4a8c1aa2086e02074e33cac36d58dda4e3c17933feb7492ed03e9", "alt": "Một đoạn thẳng trên lưới ô vuông từ A bằng (1, 1) đến B bằng (7, 4), được hai vạch chia thành ba phần bằng nhau. Vạch thứ hai là điểm P bằng (5, 3); 2 phần nằm giữa A và P, 1 phần nằm giữa P và B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

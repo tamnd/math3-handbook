@@ -5,6 +5,8 @@ r = a + t d for t = -1, 0, 1, 2 are computed, and the script checks that each on
 they lie on one line.
 """
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -44,7 +46,14 @@ S = 0.55
 SH = 5.0   # shift between panels
 
 
-def tikz() -> str:
+ALT = ("Three panels. (a), a point and a direction: the arrow a goes from O to A, and the arrow d starts at A. "
+       "(b), the point a plus 2d: after a the arrow 2d goes from A to P, and the arrow a plus 2d goes from O "
+       "straight to P. (c), all points a plus t d: a rising line, with O below it, has the points t equals minus "
+       "1, 0, 1 and 2 at equal distances.")
+
+
+@figure("s23-line-vector-form", alt=ALT)
+def tikz(_canvas) -> str:
     O = (0.0, 0.0)
     ts = [-1, 0, 1, 2]
     pts = {t: add(A, D, t) for t in ts}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="133.39pt" height="65.27pt" viewBox="0 0 133.39 65.27">
-<!-- figure s11-how-area from figs/S11/s11-how-area.py; fig:how-area -->
-<metadata id="m3-figure">{"name": "s11-how-area", "source": "figs/S11/s11-how-area.py", "function": "", "labels": ["fig:how-area"], "sha256": "af7d1c75c9350370f684eae2b702a6a30372d306421071420c0a1b8a9c83965c"}</metadata>
+<!-- figure s11-how-area from figs/S11/s11-how-area.py, function tikz; fig:how-area -->
+<metadata id="m3-figure">{"name": "s11-how-area", "source": "figs/S11/s11-how-area.py", "function": "tikz", "labels": ["fig:how-area"], "sha256": "e115a1f9cad7378ab631c5ec1d64196ef86167b0a3765a45d2f3de348d45183a", "alt": "A rectangle of height 2 cut by an upright line into two parts. The left part has width x and area 2x, and the right part has width 3 and area 6. The whole width is marked x plus 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

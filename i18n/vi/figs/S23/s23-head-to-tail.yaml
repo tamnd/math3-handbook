@@ -2,3 +2,5 @@
 '(a) two vectors': '(a) hai vectơ'
 '(b) $\mathbf{v}$ from the end of $\mathbf{u}$': '(b) $\mathbf{v}$ từ điểm cuối của $\mathbf{u}$'
 '(c) the sum': '(c) tổng'
+alt:
+  s23-head-to-tail: 'Ba hình nhỏ. (a), hai vectơ: hai mũi tên u và v đứng rời nhau. (b), v từ điểm cuối của u: u đi từ O đến A, và v đi tiếp từ A đến B. (c), tổng: cùng đường đi đó, và một mũi tên tô màu u cộng v đi thẳng từ O đến B.'

@@ -10,6 +10,8 @@ factorization in (a) at sample points.
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -144,7 +146,14 @@ S = 1.25
 SHIFT = 3.6
 
 
-def tikz() -> str:
+ALT = ("Two complex planes with a dashed unit circle. Left, (a), z to the power 5 plus z plus 1: five roots, one "
+       "on the real axis and two pairs joined by vertical segments, mirror images in the real axis; one pair is "
+       "marked omega and omega bar. Right, (b), z cubed minus i: three roots on the circle, one of them minus i at "
+       "the bottom; an open dot at the top is marked i, not a root.")
+
+
+@figure("s23-fta-conjugate", alt=ALT)
+def tikz(_canvas) -> str:
     ca = [1, 0, 0, 0, 1, 1]
     ra = proots(ca)
     assert all(min(abs(z.conjugate() - w) for w in ra) < 1e-12 for z in ra)

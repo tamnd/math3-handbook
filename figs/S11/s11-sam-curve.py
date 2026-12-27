@@ -4,10 +4,18 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 SX, SY = 1.1, 0.28
 
 
-def tikz() -> str:
+ALT = ("A graph with a straight line 3x plus 2 and a dashed curve x squared plus 2x plus 2. Both pass through the "
+       "dots (0, 2) and (1, 5). To the right of the second dot the curve rises above the line, and at x equal to 3 "
+       "it is at height 17.")
+
+
+@figure("s11-sam-curve", alt=ALT)
+def tikz(_canvas) -> str:
     out = axes(-0.5, 3.2, -0.5, 17.5, SX, SY, ystep=1, ylabel_every=2, yletter="\\text{value}")
     # the dot at (0, 2) covers the tick label 2; the label (0, 2) gives that value, so the tick label is left out
     tick2 = f"\\node[ink, left, font=\\scriptsize] at (0,{2 * SY:.3f}) {{$2$}};\n"

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.92pt" height="61.85pt" viewBox="0 0 355.92 61.85">
-<!-- figure s1-frog-jumps from figs/S1/s1-frog-jumps.py; fig:frog-jumps -->
-<metadata id="m3-figure">{"name": "s1-frog-jumps", "source": "figs/S1/s1-frog-jumps.py", "function": "", "labels": ["fig:frog-jumps"], "sha256": "31e93e961c1515c95263954d19b10f4469236a84f1041e5a008546f3a5e03c23"}</metadata>
+<!-- figure s1-frog-jumps from figs/S1/s1-frog-jumps.py, function tikz; fig:frog-jumps -->
+<metadata id="m3-figure">{"name": "s1-frog-jumps", "source": "figs/S1/s1-frog-jumps.py", "function": "tikz", "labels": ["fig:frog-jumps"], "sha256": "f859ac7fcc0cca769c57080b6450fd06afa6a42ecf6d881687d671ef0a8fb0fa", "alt": "A number line from 0 to 10. Four jumps of one step, numbered from 1 to 4, go from 0 to 4, where a frog sits."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

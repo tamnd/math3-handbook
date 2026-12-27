@@ -1,7 +1,7 @@
 ---
 title: "Hiện tượng Stein"
 source: content/P7-mathematical-statistics/02-decision-theory/06-dcsn-stein.md
-source_hash: "572bfe2c"
+source_hash: "5b04e3e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Vậy $X$ không chấp nhận được. Tại $\theta = 0$, rủi ro của $\de
 *Một trung bình hữu hạn.* Mật độ của $X$ không vượt quá $1$. Trong tọa độ cực, tích phân của $\lvert x \rvert^{-2}$ trên hình cầu đơn vị là một hằng số nhân với $\int_0^1 r^{d - 3} \, dr$, và tích phân này hữu hạn với $d \ge 3$. Bên ngoài hình cầu, $\lvert x \rvert^{-2} \le 1$. Vậy $E_\theta \lvert X \rvert^{-2} < \infty$, và nó dương.
 
 *Các giả thiết của bổ đề.* Đặt $g(x) = -(d - 2) x/\lvert x \rvert^2$ và $g(0) = 0$. Một đường thẳng song song với một trục và không chứa $0$ nằm trong tập mà trên đó $g$ trơn, nên điều kiện 1 đúng. Với $x \ne 0$,
-$$ \partial_i g_i(x) = -(d - 2) \Big( \frac{1}{\lvert x \rvert^2} - \frac{2 x_i^2}{\lvert x \rvert^4} \Big) , \qquad \operatorname{div} g(x) = -\frac{(d - 2)^2}{\lvert x \rvert^2} , \qquad \lvert g(x) \rvert^2 = \frac{(d - 2)^2}{\lvert x \rvert^2} . $$
+$$ \begin{aligned} \partial_i g_i(x) &= -(d - 2) \Big( \frac{1}{\lvert x \rvert^2} - \frac{2 x_i^2}{\lvert x \rvert^4} \Big) , \\ \operatorname{div} g(x) &= -\frac{(d - 2)^2}{\lvert x \rvert^2} , \\ \lvert g(x) \rvert^2 &= \frac{(d - 2)^2}{\lvert x \rvert^2} . \end{aligned} $$
 Mọi hàm này đều có giá trị tuyệt đối không quá $(d - 2)^2/\lvert x \rvert^2$. Vậy $\partial_i g_i(X)$ khả tích, và $E_\theta \lvert g(X) \rvert^2 < \infty$. Bây giờ @eq:dcsn-stein-risk trở thành @eq:dcsn-james-stein-risk.
 
 *Giá trị tại $0$.* Cho $\theta = 0$ và dùng @eq:dcsn-stein-identity cho $x/\lvert x \rvert^2$. Vế trái là $E_0 \, 1 = 1$, và vế phải là $(d - 2) E_0 \lvert X \rvert^{-2}$. Vậy $E_0 \lvert X \rvert^{-2} = \frac{1}{d - 2}$, và rủi ro là $d - (d - 2) = 2$.
@@ -86,7 +86,7 @@ Cho $d \ge 3$, và đặt $\delta_+(X) = \max\big( 0, \, 1 - \frac{d - 2}{\lvert
 
 ::: proof
 Đặt $u(x) = \frac{d - 2}{\lvert x \rvert^2} - 1$ và $B = \{x : 0 < \lvert x \rvert^2 < d - 2\}$. Trên $B$ ta có $u > 0$, $\delta_{JS}(x) = -u(x) x$ và $\delta_+(x) = 0$. Bên ngoài $B$, hai quy tắc trùng nhau hầu khắp nơi. Vậy
-$$ R(\theta, \delta_{JS}) - R(\theta, \delta_+) = E_\theta \, \mathbf{1}_B(X) \big( \lvert u(X) X + \theta \rvert^2 - \lvert \theta \rvert^2 \big) = E_\theta \, \mathbf{1}_B(X) \big( u(X)^2 \lvert X \rvert^2 + 2 u(X) \langle X, \theta \rangle \big) . $$
+$$ \begin{aligned} R(\theta, \delta_{JS}) - R(\theta, \delta_+) &= E_\theta \, \mathbf{1}_B(X) \big( \lvert u(X) X + \theta \rvert^2 - \lvert \theta \rvert^2 \big) \\ &= E_\theta \, \mathbf{1}_B(X) \big( u(X)^2 \lvert X \rvert^2 + 2 u(X) \langle X, \theta \rangle \big) . \end{aligned} $$
 Mọi số hạng đều khả tích, vì $u(x) \lvert x \rvert \le (d - 2)/\lvert x \rvert$ trên $B$. Số hạng thứ nhất có trung bình dương. Với số hạng thứ hai, $B$ và $u$ không đổi qua $x \mapsto -x$. Mật độ $p_\theta$ của $X$ thỏa mãn $p_\theta(x) = q(x) \, e^{\langle x, \theta \rangle}$ với một hàm chẵn $q > 0$. Lấy trung bình của tích phân theo $x$ và theo $-x$:
 $$ E_\theta \, \mathbf{1}_B(X) \, u(X) \langle X, \theta \rangle = \frac12 \int_B u(x) \, q(x) \, \langle x, \theta \rangle \big( e^{\langle x, \theta \rangle} - e^{-\langle x, \theta \rangle} \big) \, dx \ge 0 , $$
 vì $s (e^s - e^{-s}) \ge 0$ với mỗi số thực $s$. Vậy hiệu của hai rủi ro là dương, kể cả khi $\theta = 0$.

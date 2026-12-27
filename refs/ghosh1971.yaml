@@ -1,0 +1,12 @@
+key: ghosh1971
+type: article
+authors: [J. K. Ghosh]
+title: A New Proof of the Bahadur Representation of Quantiles and an Application
+journal: The Annals of Mathematical Statistics
+volume: 42
+number: 6
+year: 1971
+pages: 1957-1961
+doi: 10.1214/aoms/1177693063
+open: true
+note: A short proof of the expansion of a sample quantile, with an error that is small in probability, from a derivative at one point.
