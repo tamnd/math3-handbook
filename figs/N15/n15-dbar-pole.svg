@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297pt" height="162.65pt" viewBox="0 0 297 162.65">
 <!-- figure n15-dbar-pole from figs/N15/n15-dbar-pole.py, function pole; fig:dbar-pole -->
-<metadata id="m3-figure">{"name": "n15-dbar-pole", "source": "figs/N15/n15-dbar-pole.py", "function": "pole", "labels": ["fig:dbar-pole"], "sha256": "e0b3a74747cfb486178f480ad61e3553f1f94d9a79e78ce8f61f2bf818080388", "alt": "Two charts over the real axis. Left: the graph of log |z|^2 goes down without bound on both sides of 0, and the graph of |z|^(-2) goes up without bound there. Right: two parabolas of the same shape. The lower one has its lowest point at 0 with the height 0, marked by a dot. The other one has its lowest point at the height 0.25, marked by a hollow dot."}</metadata>
+<metadata id="m3-figure">{"name": "n15-dbar-pole", "source": "figs/N15/n15-dbar-pole.py", "function": "pole", "labels": ["fig:dbar-pole"], "sha256": "d330e48d92320e2237e753905d98af7e117bb30f9945167affb8a60bfa09d832", "alt": "Two charts over the real axis. Left: the graph of log |z|^2 goes down without bound on both sides of 0, and the graph of |z|^(-2) goes up without bound there. Right: two parabolas of the same shape. The lower one has its lowest point at 0 with the height 0, marked by a dot. The other one has its lowest point at the height 0.25, marked by a hollow dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -130,6 +130,8 @@
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.93 Z M 3.4 0 " transform="matrix(0.998, 0, 0, -0.998, 126.006, 81.837)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 67.41 -133.28 L 67.41 -11.57 " transform="matrix(0.998, 0, 0, -0.998, -1.427, 2.552)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.93 Z M 3.4 0 " transform="matrix(0, -0.998, -0.998, 0, 65.837, 15.644)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 40.56 -81.02 L 40.56 -77.92 " transform="matrix(0.998, 0, 0, -0.998, -1.427, 2.552)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 94.25 -81.02 L 94.25 -77.92 " transform="matrix(0.998, 0, 0, -0.998, -1.427, 2.552)"/>
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 64.12 -133.28 L 64.01 -132.38 L 63.86 -131.45 L 63.75 -130.54 L 63.61 -129.63 L 63.47 -128.72 L 63.33 -127.79 L 63.18 -126.88 L 63.04 -125.97 L 62.87 -125.06 L 62.7 -124.13 L 62.53 -123.22 L 62.36 -122.32 L 62.19 -121.41 L 61.99 -120.47 L 61.8 -119.57 L 61.6 -118.66 L 61.37 -117.75 L 61.17 -116.82 L 60.94 -115.91 L 60.69 -115 L 60.46 -114.1 L 60.21 -113.16 L 59.95 -112.25 L 59.67 -111.35 L 59.39 -110.44 L 59.1 -109.5 L 58.79 -108.6 L 58.48 -107.69 L 58.17 -106.78 L 57.83 -105.85 L 57.49 -104.94 L 57.12 -104.03 L 56.75 -103.13 L 56.35 -102.19 L 55.96 -101.28 L 55.53 -100.37 L 55.11 -99.47 L 54.65 -98.53 L 54.2 -97.63 L 53.72 -96.72 L 53.2 -95.81 L 52.7 -94.88 L 52.16 -93.97 L 51.62 -93.06 L 51.05 -92.15 L 50.46 -91.22 L 49.83 -90.31 L 49.18 -89.41 L 48.53 -88.5 L 47.85 -87.56 L 47.14 -86.66 L 46.41 -85.75 L 45.64 -84.84 L 44.84 -83.91 L 44.02 -83 L 43.17 -82.09 L 42.29 -81.18 L 41.39 -80.25 L 40.45 -79.34 L 39.46 -78.44 L 38.44 -77.53 L 37.39 -76.59 L 36.31 -75.68 L 35.18 -74.78 L 34.02 -73.87 L 32.8 -72.94 L 31.55 -72.03 L 30.25 -71.12 L 28.89 -70.22 L 27.5 -69.28 L 26.02 -68.37 L 24.52 -67.46 L 22.99 -66.56 L 21.37 -65.62 L 19.7 -64.72 L 17.97 -63.81 L 16.16 -62.9 L 14.32 -61.97 L 12.36 -61.06 " transform="matrix(0.998, 0, 0, -0.998, -1.427, 2.552)"/>
 </g>
@@ -142,14 +144,12 @@
 <g clip-path="url(#clip-3)">
 <path fill="none" stroke-width="1.395" stroke="#962c6a" stroke-miterlimit="10" d="M 79.17 -12.81 L 79.8 -19.39 L 80.45 -25.03 L 81.07 -29.93 L 81.7 -34.19 L 82.32 -37.9 L 82.94 -41.19 L 83.57 -44.11 L 84.19 -46.68 L 84.81 -49.01 L 85.44 -51.08 L 86.09 -52.95 L 86.71 -54.65 L 87.34 -56.18 L 87.96 -57.6 L 88.59 -58.88 L 89.21 -60.04 L 89.83 -61.11 L 90.45 -62.08 L 91.11 -62.99 L 91.73 -63.84 L 92.36 -64.6 L 92.98 -65.34 L 93.6 -65.99 L 94.23 -66.61 L 94.85 -67.21 L 95.47 -67.75 L 96.09 -68.26 L 96.75 -68.71 L 97.37 -69.17 L 98 -69.59 L 98.62 -69.99 L 99.24 -70.36 L 99.86 -70.7 L 100.49 -71.04 L 101.11 -71.35 L 101.77 -71.63 L 102.39 -71.91 L 103.01 -72.17 L 103.64 -72.43 L 104.26 -72.65 L 104.88 -72.88 L 105.51 -73.1 L 106.75 -73.5 L 107.41 -73.67 L 108.03 -73.87 L 108.65 -74.04 L 109.28 -74.18 L 109.9 -74.35 L 110.52 -74.49 L 111.15 -74.64 L 111.77 -74.78 L 112.42 -74.89 L 113.05 -75.03 L 114.29 -75.26 L 114.92 -75.38 L 115.54 -75.49 L 116.16 -75.57 L 116.79 -75.68 L 117.41 -75.77 L 118.06 -75.86 L 118.69 -75.94 L 119.31 -76.03 L 119.93 -76.11 L 120.56 -76.2 L 121.18 -76.28 L 121.81 -76.34 L 122.43 -76.42 " transform="matrix(0.998, 0, 0, -0.998, -1.427, 2.552)"/>
 </g>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 40.56 -80.96 L 40.56 -77.98 " transform="matrix(0.998, 0, 0, -0.998, -1.427, 2.552)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 94.25 -80.96 L 94.25 -77.98 " transform="matrix(0.998, 0, 0, -0.998, -1.427, 2.552)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="34.625" y="90.965"/>
-<use xlink:href="#glyph-0-1" x="39.778" y="90.965"/>
+<use xlink:href="#glyph-0-0" x="27.094" y="89.777"/>
+<use xlink:href="#glyph-0-1" x="32.248" y="89.777"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="90.775" y="90.965"/>
+<use xlink:href="#glyph-0-1" x="95.728" y="89.777"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="133.801" y="83.757"/>
@@ -246,10 +246,10 @@
 <use xlink:href="#glyph-0-1" x="264.62" y="134.242"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="224.995" y="80.659"/>
-<use xlink:href="#glyph-0-5" x="228.693" y="80.659"/>
-<use xlink:href="#glyph-0-6" x="230.443" y="80.659"/>
-<use xlink:href="#glyph-0-7" x="234.141" y="80.659"/>
+<use xlink:href="#glyph-0-4" x="224.118" y="103.746"/>
+<use xlink:href="#glyph-0-5" x="227.816" y="103.746"/>
+<use xlink:href="#glyph-0-6" x="229.566" y="103.746"/>
+<use xlink:href="#glyph-0-7" x="233.264" y="103.746"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-2" x="272.322" y="63.025"/>
