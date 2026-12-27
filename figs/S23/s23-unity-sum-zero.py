@@ -8,6 +8,8 @@ the script checks that the last partial sum is 0 up to 1e-12 and that each step 
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -88,7 +90,13 @@ SHIFT = 3.6
 N = 5
 
 
-def tikz() -> str:
+ALT = ("Left, (a), from 0: five arrows 1, omega and its powers 2, 3 and 4 go from 0 to points at equal distances "
+       "on the unit circle. Right, (b), head to tail: the same five arrows, each drawn from the end of the one "
+       "before, form a regular pentagon that starts and ends at 0.")
+
+
+@figure("s23-unity-sum-zero", alt=ALT)
+def tikz(_canvas) -> str:
     w = cmath.exp(2j * math.pi / N)
     steps = [w ** k for k in range(N)]
     part = [0j]

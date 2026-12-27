@@ -22,7 +22,7 @@ Chapter 10 stated Minkowski's theorem without proof and used it to bound the sho
 
 ## Proofs, randomness and quantum computers
 
-Three subjects of this book have volumes of their own in the plan of the series. Chapter 9 met interactive proofs, and D14 takes them up. Chapter 2 met pseudorandomness, and D16 takes it up. @sec:rsac-factoring and Sections 6.8 and 10.8 used a quantum computer as a machine that finds periods and prepares states, and C38 is the volume on quantum computing. None of the three is written yet, and this book makes no claim on what they will contain.
+Three subjects of this book lead to other volumes. Chapter 9 met interactive proofs, and they belong to D14 Computational Complexity, the volume on classes of problems. @sec:rsac-factoring and Sections 6.8 and 10.8 used a quantum computer as a machine that finds periods and prepares states. Chapter 8 of D14 defines quantum circuits and the class of the problems that they solve in polynomial time. D14 needs D12, F5 Computability and D4 Probabilistic Method, so read these first. Chapter 2 met pseudorandomness. The plan of the series has the volume D16 for it, and C38 for quantum computing, but these two are not written yet.
 
 ## Choosing a road
 

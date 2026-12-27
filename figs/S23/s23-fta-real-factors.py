@@ -9,6 +9,8 @@ the product of the two quadratics equals z^4 + 1 at sample points.
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -142,7 +144,14 @@ def curve(pts, opt="curve, accent", dx=0.0, k=1.0):
 S = 1.6
 
 
-def tikz() -> str:
+ALT = ("Four dots on a dashed unit circle, the corners of a square with vertical and horizontal sides: plus or "
+       "minus the square root of 2 over 2, plus or minus the square root of 2 over 2 times i. A vertical segment "
+       "joins the two right dots and is marked z squared minus the square root of 2 times z plus 1. Another joins "
+       "the two left dots and is marked z squared plus the square root of 2 times z plus 1.")
+
+
+@figure("s23-fta-real-factors", alt=ALT)
+def tikz(_canvas) -> str:
     c1 = cmath.exp(1j * math.pi / 4)
     c2 = cmath.exp(3j * math.pi / 4)
     for c in (c1, c2, c1.conjugate(), c2.conjugate()):

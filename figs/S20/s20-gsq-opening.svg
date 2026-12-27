@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="136.88pt" viewBox="0 0 377.76 136.88">
 <!-- figure s20-gsq-opening from figs/S20/s20-gsq-opening.py, function opening; fig:gsq-opening -->
-<metadata id="m3-figure">{"name": "s20-gsq-opening", "source": "figs/S20/s20-gsq-opening.py", "function": "opening", "labels": ["fig:gsq-opening"], "sha256": "90de47957328e5de9812ed0ff95ad0e241da6e83e0acd95d4e25f34505fca4eb", "alt": "A ball drops from a height of 2 m onto the ground at the left. It bounces four times, in arcs that get lower to the right. The tops of the arcs are marked 1.5, 1.125, 0.84 and 0.63 m. A dashed line at the left marks the start at 2 m."}</metadata>
+<metadata id="m3-figure">{"name": "s20-gsq-opening", "source": "figs/S20/s20-gsq-opening.py", "function": "opening", "labels": ["fig:gsq-opening"], "sha256": "e0a3a8b6cf1604f38a70a8e045e49a7cafa3268486035c8d4d181d46c06f94b9", "alt": "A ball drops from a height of 2 m onto the ground at the left. It bounces four times, in arcs that get lower to the right. The tops of the arcs are marked 1.5, 1.125, 0.84 and 0.63 m. A dashed line at the left marks the start at 2 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -81,33 +81,32 @@
 <use xlink:href="#glyph-1-0" x="73.516" y="29.456"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="158.538" y="50.111"/>
-<use xlink:href="#glyph-0-2" x="162.241" y="50.111"/>
-<use xlink:href="#glyph-0-1" x="163.993" y="50.111"/>
-<use xlink:href="#glyph-0-0" x="167.696" y="50.111"/>
+<use xlink:href="#glyph-0-1" x="156.687" y="50.103"/>
+<use xlink:href="#glyph-0-2" x="160.39" y="50.103"/>
+<use xlink:href="#glyph-0-1" x="162.142" y="50.103"/>
+<use xlink:href="#glyph-0-0" x="165.845" y="50.103"/>
+<use xlink:href="#glyph-0-3" x="169.547" y="50.103"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="173.39" y="50.111"/>
+<use xlink:href="#glyph-1-0" x="175.241" y="50.103"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="241.596" y="65.603"/>
-<use xlink:href="#glyph-0-2" x="245.299" y="65.603"/>
-<use xlink:href="#glyph-0-5" x="247.051" y="65.603"/>
-<use xlink:href="#glyph-0-6" x="250.754" y="65.603"/>
-<use xlink:href="#glyph-0-6" x="254.457" y="65.603"/>
+<use xlink:href="#glyph-0-4" x="243.448" y="65.603"/>
+<use xlink:href="#glyph-0-2" x="247.151" y="65.603"/>
+<use xlink:href="#glyph-0-5" x="248.903" y="65.603"/>
+<use xlink:href="#glyph-0-6" x="252.605" y="65.603"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="260.15" y="65.603"/>
+<use xlink:href="#glyph-1-0" x="258.299" y="65.603"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="315.12" y="77.179"/>
-<use xlink:href="#glyph-0-2" x="318.823" y="77.179"/>
-<use xlink:href="#glyph-0-7" x="320.575" y="77.179"/>
-<use xlink:href="#glyph-0-8" x="324.278" y="77.179"/>
-<use xlink:href="#glyph-0-8" x="327.98" y="77.179"/>
+<use xlink:href="#glyph-0-4" x="316.971" y="77.179"/>
+<use xlink:href="#glyph-0-2" x="320.674" y="77.179"/>
+<use xlink:href="#glyph-0-7" x="322.426" y="77.179"/>
+<use xlink:href="#glyph-0-8" x="326.129" y="77.179"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="333.674" y="77.179"/>
+<use xlink:href="#glyph-1-0" x="331.823" y="77.179"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-1-1" x="343.025" y="131.383"/>

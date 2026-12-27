@@ -1,2 +1,4 @@
 # The labels of figs/S23/s23-polar-arctan.py in Vietnamese.
 'slope $\tfrac{b}{a} = 1$': 'hệ số góc $\tfrac{b}{a} = 1$'
+alt:
+  s23-polar-arctan: 'Một mặt phẳng phức có đường thẳng nét đứt với hệ số góc b trên a bằng 1 đi qua 0. Hai mũi tên nằm trên đó: một mũi tên đến 1 cộng i với góc pi trên 4, và một mũi tên ngược hướng đến âm 1 trừ i với góc âm 3 pi trên 4, quay theo chiều kim đồng hồ.'

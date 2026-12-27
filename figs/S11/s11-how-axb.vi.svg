@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="509.15pt" height="134.45pt" viewBox="0 0 509.15 134.45">
-<!-- figure s11-how-axb from figs/S11/s11-how-axb.py; fig:how-axb -->
-<metadata id="m3-figure">{"name": "s11-how-axb", "source": "figs/S11/s11-how-axb.py", "function": "", "labels": ["fig:how-axb"], "sha256": "f741eed9b3159de36f5bb3b00084d815e23b8b9dcdbeadb38384cf55bba84831"}</metadata>
+<!-- figure s11-how-axb from figs/S11/s11-how-axb.py, function tikz; fig:how-axb -->
+<metadata id="m3-figure">{"name": "s11-how-axb", "source": "figs/S11/s11-how-axb.py", "function": "tikz", "labels": ["fig:how-axb"], "sha256": "a59401673360fb7711d6e93f043ab5c5bdaba86062a08c9371ef03a0f49ebd5f", "alt": "Ba chiếc cân. (a), x bằng 4: 3 hộp x với 12 ô vuông, cân thăng bằng. (b), vô nghiệm: đĩa bên trái trống, 0x, với 5 ô vuông, và đĩa bên phải thấp hơn. (c), mọi số: hai đĩa trống, 0x và 0, cân thăng bằng."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

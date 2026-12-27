@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/D1-discrete-mathematics/15-probability/notes.md
-source_hash: "06cdf856"
+source_hash: "b11fff1e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ P. Erdős chứng minh cận dưới cho các số Ramsey vào năm 1947 bằng 
 
 ## Đi tiếp từ đây
 
-P1 Xác suất xây dựng các không gian xác suất tổng quát, với vô hạn kết cục và với mật độ. Nó chứng minh các luật số lớn và định lý giới hạn trung tâm. Bốn chương đầu của nó tổng quát hóa các định nghĩa của chương này, và trường hợp hữu hạn vẫn là mô hình cần ghi nhớ. Chương 16 dùng kỳ vọng để phân tích các thuật toán có lựa chọn ngẫu nhiên, và C2 Thuật toán tiếp tục điều này. D3 Lý thuyết đồ thị dùng đồ thị ngẫu nhiên và phương pháp xác suất với moment bậc hai và phép xóa, và P2 Thống kê biến công thức Bayes thành một phương pháp suy luận.
+P1 Xác suất xây dựng các không gian xác suất tổng quát, với vô hạn kết cục và với mật độ. Nó chứng minh các luật số lớn, và chứng minh định lý giới hạn trung tâm cho các biến có hàm sinh moment. P3 Lý thuyết xác suất chứng minh định lý này cho mọi luật có phương sai hữu hạn. Bốn chương đầu của nó tổng quát hóa các định nghĩa của chương này, và trường hợp hữu hạn vẫn là mô hình cần ghi nhớ. Chương 16 dùng kỳ vọng để phân tích các thuật toán có lựa chọn ngẫu nhiên, và D12 Thuật toán tiếp tục điều này. D3 Lý thuyết đồ thị dùng đồ thị ngẫu nhiên và phương pháp xác suất với moment bậc hai và phép xóa, và P2 Thống kê biến công thức Bayes thành một phương pháp suy luận.
 
 ## Sách khác
 

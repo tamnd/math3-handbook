@@ -1,2 +1,4 @@
 # The labels of figs/S11/s11-bal-halve.py in Vietnamese.
 '(a) $2x = 6$, halve': '(a) $2x = 6$, chia đôi'
+alt:
+  s11-bal-halve: 'Bên trái, (a): một chiếc cân thăng bằng có 2 hộp x trên đĩa bên trái và 6 ô vuông nhỏ trên đĩa bên phải. Bên phải, (b): một chiếc cân thăng bằng có 1 hộp x trên đĩa bên trái và 3 ô vuông nhỏ trên đĩa bên phải.'

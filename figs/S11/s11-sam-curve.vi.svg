@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="139.09pt" height="176.87pt" viewBox="0 0 139.09 176.87">
-<!-- figure s11-sam-curve from figs/S11/s11-sam-curve.py; fig:sam-curve -->
-<metadata id="m3-figure">{"name": "s11-sam-curve", "source": "figs/S11/s11-sam-curve.py", "function": "", "labels": ["fig:sam-curve"], "sha256": "40def0a37ed504de383005b96b3c9e02a2cf66ab142cda14955eedf20f1dc921"}</metadata>
+<!-- figure s11-sam-curve from figs/S11/s11-sam-curve.py, function tikz; fig:sam-curve -->
+<metadata id="m3-figure">{"name": "s11-sam-curve", "source": "figs/S11/s11-sam-curve.py", "function": "tikz", "labels": ["fig:sam-curve"], "sha256": "8f413237f4a1274b9bb0f3b24e8dcb9f5d8f634f46bbb262f0f3890ebeb18f27", "alt": "Một đồ thị có đường thẳng 3x cộng 2 và đường cong nét đứt x bình phương cộng 2x cộng 2. Cả hai đi qua các chấm (0, 2) và (1, 5). Ở bên phải chấm thứ hai, đường cong đi lên phía trên đường thẳng, và tại x bằng 3 nó ở độ cao 17."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

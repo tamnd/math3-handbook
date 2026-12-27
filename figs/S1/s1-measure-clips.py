@@ -8,13 +8,20 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 L = 6.0
 CLIP = 1.0
 
 
-def tikz() -> str:
+ALT = ("The same pencil drawn twice, with paper clips under it, between two dashed lines at its ends. Top, (a): 6 "
+       "clips touch each other from end to end. Bottom, (b): 4 clips with gaps between them.")
+
+
+@figure("s1-measure-clips", alt=ALT)
+def tikz(_canvas) -> str:
     o = pencil(0, 0.6, L, 0.4) + pencil(7.0, 0.6, L * 0.0 + 6.0, 0.4) if False else ""
     o += pencil(0.12, 0.7, L - 0.12, 0.4)
     n = 0

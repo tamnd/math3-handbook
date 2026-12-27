@@ -5,6 +5,8 @@ The sign of u . v for u = (3, 0) in three panels: (a) v = (2, 2), acute, 6; (b) 
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -112,7 +114,13 @@ U = (3, 0)
 CASES = [((2, 2), 6, "acute"), ((0, 2.5), 0, "right"), ((-2, 2), -6, "obtuse")]
 
 
-def tikz() -> str:
+ALT = ("Three panels with the arrow u to the right and an arrow v from the same point O. (a), acute, u dot v "
+       "greater than 0: v goes up to the right. (b), right, u dot v equals 0: v goes straight up. (c), obtuse, u "
+       "dot v less than 0: v goes up to the left.")
+
+
+@figure("s23-dot-sign", alt=ALT)
+def tikz(_canvas) -> str:
     O = (0, 0)
     out = [STYLE]
     for k, (v, value, kind) in enumerate(CASES):

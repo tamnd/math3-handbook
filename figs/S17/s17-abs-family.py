@@ -9,7 +9,7 @@ h = lambda x: -2 * abs(x + 1) + 4
 assert g(3) == 1 and h(-1) == 4 and h(1) == 0 and h(-3) == 0
 
 
-@figure("s17-abs-family", size=(WIDE, 2.6), aspect="auto", alt="Three V-shaped graphs: y = |x| with its corner at the origin; a dashed copy with its corner at (3, 1); and a dotted upside-down copy with its corner at (-1, 4) that meets the x-axis at -3 and 1.")
+@figure("s17-abs-family", size=(WIDE, 2.6), aspect="auto", alt="Three V-shaped graphs: y = |x| with its corner at the origin; a dashed copy with its corner at (3, 1); and a dotted, steeper V upside down, with its corner at (-1, 4), that meets the x-axis at -3 and 1.")
 def family(a):
     a.axes(-4.5, 6.5, -2.5, 5, xticks=[-4, -3, -2, -1, 1, 2, 3, 4, 5, 6], yticks=[-2, -1, 1, 2, 3, 4],
            yticklabels=["-2", "-1", "1", "", "3", "4"])

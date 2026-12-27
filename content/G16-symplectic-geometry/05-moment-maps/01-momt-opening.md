@@ -28,7 +28,7 @@ This is the pattern of the chapter. A group $G$ acts on a symplectic manifold $M
 Let $T^2$ act on $S^2 \times S^2$ with the form $\sigma \oplus \sigma$, such that each circle turns one sphere as in @ex:momt-sphere. The two functions are $2\pi h_1$ and $2\pi h_2$. The image of $(2\pi h_1, 2\pi h_2)$ is a square with the side $4\pi$. Its area $16\pi^2$ is the volume of $S^2 \times S^2$. The four corners are the values at the four fixed points. Now let one circle turn both spheres at the same speed. Its function is $2\pi(h_1 + h_2)$, and the image is the interval $[-4\pi, 4\pi]$. The value $0$ belongs to the two fixed points where one sphere is at its top and the other at its bottom.
 :::
 
-In the first case the image is a square, and in the second case it is its shadow on a diagonal. In both cases it is the convex hull of the values at the fixed points. Is this an accident? We ask the question again in @sec:momt-image, with a cloud of points for which the answer is not visible in a formula.
+In the first case the image is a square, and in the second case it is, up to a factor, its shadow on a diagonal. In both cases it is the convex hull of the values at the fixed points. Is this an accident? We ask the question again in @sec:momt-image, with a cloud of points for which the answer is not visible in a formula.
 
 ::: check chk:momt-opening
 1. A horizontal plane divides the unit sphere into two parts, and one of them has twice the area of the other. At which heights can the plane be?

@@ -2,3 +2,5 @@
 '(a) $\mathbf{v}$, $\mathbf{e}_1$ and $\mathbf{e}_2$': '(a) $\mathbf{v}$, $\mathbf{e}_1$ và $\mathbf{e}_2$'
 '(b) four steps $\mathbf{e}_1$': '(b) bốn bước $\mathbf{e}_1$'
 '(c) three steps $\mathbf{e}_2$': '(c) ba bước $\mathbf{e}_2$'
+alt:
+  s23-coord-components: 'Ba hình nhỏ, mỗi hình có vectơ v từ O đến điểm cách O 4 sang phải và 3 lên trên trên lưới ô vuông. (a), v, e1 và e2: hai mũi tên ngắn e1 sang phải và e2 lên trên. (b), bốn bước e1: bốn mũi tên e1 nối nhau, 4 e1. (c), ba bước e2: sau bốn bước sang phải, ba mũi tên e2 đi lên, 3 e2, và kết thúc tại điểm cuối của v.'

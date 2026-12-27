@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 PAIRS = [(3, 2), (6, 3), (4, 4), (2, 7), (5, 5)]
@@ -15,7 +17,12 @@ CELL = 0.48
 PITCH = 2.7
 
 
-def tikz() -> str:
+ALT = ("Five ten frames with dark and white counters. (a) 3 dark and 2 white. (b) 6 dark and 3 white. (c) 4 dark "
+       "and 4 white. (d) 2 dark and 7 white. (e) 5 dark and 5 white.")
+
+
+@figure("s1-practice-add-frames", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     for k, (a, b) in enumerate(PAIRS):
         x = k * PITCH

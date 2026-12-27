@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="104.91pt" height="116.93pt" viewBox="0 0 104.91 116.93">
-<!-- figure s23-polar-similar-triangles from figs/S23/s23-polar-similar-triangles.py; fig:polar-similar-triangles -->
-<metadata id="m3-figure">{"name": "s23-polar-similar-triangles", "source": "figs/S23/s23-polar-similar-triangles.py", "function": "", "labels": ["fig:polar-similar-triangles"], "sha256": "aac233281ad62d825aa95b652a322d5edfa4c604d5b49644c3d65d4abb8055e2"}</metadata>
+<!-- figure s23-polar-similar-triangles from figs/S23/s23-polar-similar-triangles.py, function tikz; fig:polar-similar-triangles -->
+<metadata id="m3-figure">{"name": "s23-polar-similar-triangles", "source": "figs/S23/s23-polar-similar-triangles.py", "function": "tikz", "labels": ["fig:polar-similar-triangles"], "sha256": "0bfc1c6dafb622c675e3220e51a59e3770823ea8728a4a14f2b912921bb3a48a", "alt": "Two triangles in the complex plane with a common corner 0. The small grey one has the corners 0, 1 and w. The larger coloured one has the corners 0, z and zw. Two equal angles at 0 are marked theta: one from the side to 1 to the side to z, and one from the side to w to the side to zw."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -33,10 +33,10 @@
 </g>
 </g>
 <clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 0 58 L 62 58 L 62 116.84 L 0 116.84 Z M 0 58 "/>
+<path clip-rule="nonzero" d="M 0 1 L 91 1 L 91 116.84 L 0 116.84 Z M 0 1 "/>
 </clipPath>
 <clipPath id="clip-1">
-<path clip-rule="nonzero" d="M 0 1 L 91 1 L 91 116.84 L 0 116.84 Z M 0 1 "/>
+<path clip-rule="nonzero" d="M 0 58 L 62 58 L 62 116.84 L 0 116.84 Z M 0 58 "/>
 </clipPath>
 </defs>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M -14.17 0 L 76.84 0 " transform="matrix(0.999, 0, 0, -0.999, 16.593, 103.326)"/>
@@ -51,13 +51,13 @@
 <use xlink:href="#glyph-0-2" x="3.782" y="10.24"/>
 <use xlink:href="#glyph-0-3" x="6.739" y="10.24"/>
 </g>
+<path fill="#eddfef" d="M 16.59 103.33 L 73.24 75 L 44.91 18.36 Z M 16.59 103.33 "/>
 <path fill="#e1e3e6" d="M 16.59 103.33 L 44.91 103.33 L 44.91 75 Z M 16.59 103.33 "/>
 <g clip-path="url(#clip-0)">
-<path fill="none" stroke-width="1.196" stroke="#000000" stroke-miterlimit="10" d="M 0 0 L 28.34 0 L 28.34 28.35 Z M 0 0 " transform="matrix(0.999, 0, 0, -0.999, 16.593, 103.326)"/>
-</g>
-<path fill="#eddfef" d="M 16.59 103.33 L 73.24 75 L 44.91 18.36 Z M 16.59 103.33 "/>
-<g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="1.196" stroke="#892c96" stroke-miterlimit="10" d="M 0 0 L 56.69 28.35 L 28.34 85.04 Z M 0 0 " transform="matrix(0.999, 0, 0, -0.999, 16.593, 103.326)"/>
+</g>
+<g clip-path="url(#clip-1)">
+<path fill="none" stroke-width="1.196" stroke="#000000" stroke-miterlimit="10" d="M 0 0 L 28.34 0 L 28.34 28.35 Z M 0 0 " transform="matrix(0.999, 0, 0, -0.999, 16.593, 103.326)"/>
 </g>
 <path fill="#1f2328" d="M 18.29 103.33 C 18.29 102.39 17.53 101.63 16.59 101.63 C 15.66 101.63 14.9 102.39 14.9 103.33 C 14.9 104.26 15.66 105.02 16.59 105.02 C 17.53 105.02 18.29 104.26 18.29 103.33 Z M 18.29 103.33 "/>
 <path fill="#1f2328" d="M 46.61 103.33 C 46.61 102.39 45.85 101.63 44.91 101.63 C 43.98 101.63 43.22 102.39 43.22 103.33 C 43.22 104.26 43.98 105.02 44.91 105.02 C 45.85 105.02 46.61 104.26 46.61 103.33 Z M 46.61 103.33 "/>

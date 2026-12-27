@@ -1,7 +1,7 @@
 ---
 title: Những gì nằm phía trước
 source: content/D1-discrete-mathematics/16-asymptotics/07-what-lies-beyond.md
-source_hash: "a484c8a1"
+source_hash: "95153125"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Một cách tô màu bằng 3 màu là một chứng chỉ cho “đồ thị n�
 
 Năm 1971, S. Cook chứng minh rằng một số bài toán trong NP là những bài toán khó nhất [@cook1971]: nếu một trong số chúng nằm trong P, thì mọi bài toán trong NP đều nằm trong P. Những bài toán như vậy được gọi là [NP-đầy đủ]{.idx}. Một năm sau, R. Karp chỉ ra rằng 21 bài toán nổi tiếng là NP-đầy đủ [@karp1972], trong đó có bài toán tô màu đồ thị bằng 3 màu và bài toán chu trình Hamilton.
 
-P có bằng NP hay không là câu hỏi còn mở. Phần lớn các nhà nghiên cứu tin rằng P khác NP, tức là không bài toán NP-đầy đủ nào có thuật toán chạy trong thời gian đa thức. C2 Thuật toán trình bày các lớp này với các mô hình tính toán chính xác, và chứng minh rằng các bài toán là NP-đầy đủ.
+P có bằng NP hay không là câu hỏi còn mở. Phần lớn các nhà nghiên cứu tin rằng P khác NP, tức là không bài toán NP-đầy đủ nào có thuật toán chạy trong thời gian đa thức. D12 Thuật toán trình bày các lớp này với các mô hình tính toán chính xác. Chương 12 của nó chứng minh định lý Cook, và chứng minh rằng bài toán tô bằng 3 màu và các bài toán khác là NP-đầy đủ.
 
 ::: check chk:asy-beyond
 1. $\lceil \log_2 n! \rceil$ bằng bao nhiêu với $n = 6$? Sắp xếp trộn có đạt được nó không?

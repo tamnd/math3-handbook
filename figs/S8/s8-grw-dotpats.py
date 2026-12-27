@@ -54,10 +54,10 @@ def squares(c):
         x += (n - 1) * G + 1.0
 
 
-ALT_GRW_TRIANGLES = ("(a) Staircases of dots labelled 1, 3, 6 and 10, with 1, 2, 3 and 4 rows; the bottom row of "
-                     "each is white, the rest black. (b) A rectangle of 4 rows of 5 dots, with braces 5 and 4: a "
-                     "black staircase of 1, 2, 3, 4 dots at the left and a white one fills the rest. Label: 5 times "
-                     "4 = 20, and 20 divided by 2 = 10.")
+ALT_GRW_TRIANGLES = ("(a) Staircases of dots labelled 1, 3, 6 and 10, with 1, 2, 3 and 4 rows; the bottom row of the "
+                     "last three is white, the other dots are black. (b) A rectangle of 4 rows of 5 dots, with "
+                     "braces 5 and 4: a black staircase of 1, 2, 3, 4 dots at the left and a white one fills the "
+                     "rest. Label: 5 times 4 = 20, and 20 divided by 2 = 10.")
 
 
 @figure("s8-grw-triangles", size=(FULL, 2.0), panels=2, ratios=(1.7, 1), share=False, alt=ALT_GRW_TRIANGLES)

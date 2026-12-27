@@ -1,0 +1,13 @@
+# The labels of figs/P6/p6-wsol-weak-strong.py in Vietnamese.
+'strong solution': 'nghiệm mạnh'
+'weak solution': 'nghiệm yếu'
+'given: $b$, $\sigma$, a filtered space,': 'cho: $b$, $\sigma$, điểm xuất phát $\xi$, không gian'
+'a Brownian motion $B$, a start $\xi$': 'có bộ lọc, chuyển động Brown $B$'
+'find: an adapted $X$ on this space': 'tìm: $X$ thích nghi trên không gian này'
+'with $X_0 = \xi$': 'với $X_0 = \xi$'
+'given: $b$, $\sigma$ and the law $\mu$': 'cho: $b$, $\sigma$ và phân phối $\mu$'
+'of the start': 'của điểm xuất phát'
+'find: a filtered space, a Brownian': 'tìm: không gian có bộ lọc,'
+'motion $B$ and $X$, with $X_0 \sim \mu$': 'chuyển động Brown $B$, $X$ với $X_0 \sim \mu$'
+alt:
+  p6-wsol-weak-strong: "Hai cột, mỗi cột có hai khung, với một mũi tên đi từ khung trên xuống khung dưới. Cột bên trái có tiêu đề nghiệm mạnh. Khung trên của nó ghi: cho b, sigma, điểm xuất phát xi, một không gian có bộ lọc và một chuyển động Brown B. Khung dưới ghi: tìm X thích nghi trên không gian này, với X_0 = xi. Cột bên phải có tiêu đề nghiệm yếu. Khung trên của nó ghi: cho b, sigma và phân phối mu của điểm xuất phát. Khung dưới ghi: tìm một không gian có bộ lọc, một chuyển động Brown B và X, với X_0 có phân phối mu."

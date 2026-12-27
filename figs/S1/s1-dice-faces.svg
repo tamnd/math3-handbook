@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.07pt" height="67.38pt" viewBox="0 0 346.07 67.38">
-<!-- figure s1-dice-faces from figs/S1/s1-dice-faces.py; fig:dice-faces -->
-<metadata id="m3-figure">{"name": "s1-dice-faces", "source": "figs/S1/s1-dice-faces.py", "function": "", "labels": ["fig:dice-faces"], "sha256": "15b6ad2d812d37a98e03af7ec2836cc52e5ead4010f8aa2b3e76858948b08aa8"}</metadata>
+<!-- figure s1-dice-faces from figs/S1/s1-dice-faces.py, function tikz; fig:dice-faces -->
+<metadata id="m3-figure">{"name": "s1-dice-faces", "source": "figs/S1/s1-dice-faces.py", "function": "tikz", "labels": ["fig:dice-faces"], "sha256": "791595a9314573c247aed17bb219bb6934548b70acff3b854e75eebcdbbf41c1", "alt": "The six faces of a die in a row, with their numbers under them: one pip in the middle for 1, two in opposite corners for 2, three on a slanted line for 3, one in each corner for 4, the corners and the middle for 5, and two columns of three for 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

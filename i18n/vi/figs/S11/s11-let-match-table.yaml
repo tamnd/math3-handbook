@@ -1,3 +1,5 @@
 # The labels of figs/S11/s11-let-match-table.py in Vietnamese.
 'squares $n$': 'số ô vuông $n$'
 'matches': 'số que diêm'
+alt:
+  s11-let-match-table: 'Một bảng cho số ô vuông n từ 1 đến 6. Hàng số que diêm là 4, 7, 10, 13, 16, 19. Từ mỗi số que diêm có một mũi tên cong ghi cộng 3 đến số tiếp theo.'

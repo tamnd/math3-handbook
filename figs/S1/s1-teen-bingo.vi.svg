@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="242.89pt" height="150.39pt" viewBox="0 0 242.89 150.39">
-<!-- figure s1-teen-bingo from figs/S1/s1-teen-bingo.py; fig:teen-bingo -->
-<metadata id="m3-figure">{"name": "s1-teen-bingo", "source": "figs/S1/s1-teen-bingo.py", "function": "", "labels": ["fig:teen-bingo"], "sha256": "638829f067b1a5feefc30ef745ddf9cbde86e9ff9c3d83d24721c38dcb2b3476"}</metadata>
+<!-- figure s1-teen-bingo from figs/S1/s1-teen-bingo.py, function tikz; fig:teen-bingo -->
+<metadata id="m3-figure">{"name": "s1-teen-bingo", "source": "figs/S1/s1-teen-bingo.py", "function": "tikz", "labels": ["fig:teen-bingo"], "sha256": "6f55cda369716bcffd0647939e97f1b4e28c1d0cd15e1236670bb424f625fd1d", "alt": "Hai tấm thẻ 7 và 6 với dấu cộng ở giữa, và một mũi tên đến số 13 trên bảng của Lan. Bảng của Lan có 11, 13, 14, 16, 17 và 18, với đồ đếm ở 13 và 16. Bảng của Ben có 11, 12, 13, 15, 16 và 18, với một đồ đếm ở 11."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

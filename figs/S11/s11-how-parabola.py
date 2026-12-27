@@ -6,6 +6,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 SX = 0.4
 
 
@@ -41,6 +43,12 @@ def right() -> str:
     return out + "\\end{scope}\n"
 
 
-def tikz() -> str:
+ALT = ("Left, (a), x equals 3: the rising line y equals x crosses the level line y equals 3 at one dot, above x "
+       "equal to 3. Right, (b), x squared equals 9: the bowl-shaped curve y equals x squared crosses the level "
+       "line y equals 9 at two dots, above minus 3 and above 3.")
+
+
+@figure("s11-how-parabola", alt=ALT)
+def tikz(_canvas) -> str:
     w = 9 * SX
     return panels([(left(), w, "$x = 3$"), (right(), w, "$x^2 = 9$")], gap=1.0, ycap=-0.35)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="171.8pt" height="126.83pt" viewBox="0 0 171.8 126.83">
-<!-- figure s23-centroid from figs/S23/s23-centroid.py; fig:centroid -->
-<metadata id="m3-figure">{"name": "s23-centroid", "source": "figs/S23/s23-centroid.py", "function": "", "labels": ["fig:centroid"], "sha256": "96153b9d74fc1ef4379ab0b5d12bacf8368c662700ee7c6dee4df97682471ea8"}</metadata>
+<!-- figure s23-centroid from figs/S23/s23-centroid.py, function tikz; fig:centroid -->
+<metadata id="m3-figure">{"name": "s23-centroid", "source": "figs/S23/s23-centroid.py", "function": "tikz", "labels": ["fig:centroid"], "sha256": "3474cded854b424fafac19f169fab98d8c49fed27122ebdb4e2028a10c8a73be", "alt": "A triangle ABC with the midpoints M A, M B and M C of its sides. The three segments from the vertices to the midpoints of the opposite sides all pass through one marked point G inside the triangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

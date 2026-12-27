@@ -10,6 +10,8 @@ arguments of the two roots, up to 1e-12.
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -146,7 +148,13 @@ SHIFT = 4.6
 X0, X1, Y0, Y1 = -0.4, 0.55, -0.42, 0.42  # the window of the w-plane
 
 
-def tikz() -> str:
+ALT = ("Three windows around the point 0, each with two arcs of a curve that cross on the real axis. (a), r equals "
+       "0.8, winds 0 times: the crossing lies to the right of 0. (b), r equals 0.869, meets 0: the crossing lies "
+       "at 0. (c), r equals 0.95, winds 2 times: the crossing lies to the left of 0.")
+
+
+@figure("s23-fta-jump", alt=ALT)
+def tikz(_canvas) -> str:
     cs = [1, 0, -1, 1]
     rs = proots(cs)
     pair = [z for z in rs if abs(z.imag) > 1e-9]

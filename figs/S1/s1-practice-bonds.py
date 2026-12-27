@@ -8,12 +8,20 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 BONDS = [(8, 5, 3, 2), (10, 4, 6, 1), (8, 4, 4, 0), (9, 9, 0, 2)]  # whole, part, part, which one is hidden
 
 
-def tikz() -> str:
+ALT = ("Four number bonds, each with one number missing. (a) 8 at the top, 5 and a question mark below. (b) 10 at "
+       "the top, a question mark and 6 below. (c) A question mark at the top, 4 and 4 below. (d) 9 at the top, 9 "
+       "and a question mark below.")
+
+
+@figure("s1-practice-bonds", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     for k, (w, a, b, hide) in enumerate(BONDS):
         assert a + b == w

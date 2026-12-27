@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-fdet-circle.py in Vietnamese.
+alt:
+  n24-fdet-circle: "Bên trái: ba đường cong theo góc từ âm pi đến pi, tất cả đều không vượt quá 1. Đường nét liền, ứng với r = 0.5, có một chỗ lõm nhỏ tại 0 và chạm vào 1 ở cả hai bên. Đường nét đứt, ứng với r = 1, chạm vào 1 tại âm pi/3 và pi/3 và giảm về 0 tại góc 0. Đường nét chấm, ứng với r = 2, ở gần 0 với các góc lớn và chạm vào 1 tại góc 0. Bên phải: ba đường tròn quanh 0 với các bán kính 0.5, 1 và 2, và một đường tròn đậm với tâm 1 và bán kính 1. Các chấm đánh dấu các điểm mà đường tròn đậm gặp các đường tròn kia."

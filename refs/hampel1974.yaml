@@ -1,0 +1,12 @@
+key: hampel1974
+type: article
+authors: [Frank R. Hampel]
+title: "The Influence Curve and its Role in Robust Estimation"
+journal: Journal of the American Statistical Association
+volume: 69
+number: 346
+year: 1974
+pages: 383-393
+doi: 10.1080/01621459.1974.10482962
+open: false
+note: The paper on the influence curve of an estimator, which this handbook calls the influence function.

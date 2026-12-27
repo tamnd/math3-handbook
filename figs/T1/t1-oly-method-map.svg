@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.69pt" height="210.89pt" viewBox="0 0 297.69 210.89">
 <!-- figure t1-oly-method-map from figs/T1/t1-oly-method-map.py, function plot; fig:oly-method-map -->
-<metadata id="m3-figure">{"name": "t1-oly-method-map", "source": "figs/T1/t1-oly-method-map.py", "function": "plot", "labels": ["fig:oly-method-map"], "sha256": "f3f0addfe929ca6f36c92666db2aa6a4ce9e9769a78ea5b1c012853285e1641c", "alt": "A grid with twelve rows, the IMO problems 1964/1 to 2007/5, and eight columns: orders, LTE, Vieta, Zsigmondy, modulus, size, Fermat and CRT. Filled squares mark the methods each problem uses. Orders and LTE fill the most cells, and every row has one to three filled squares."}</metadata>
+<metadata id="m3-figure">{"name": "t1-oly-method-map", "source": "figs/T1/t1-oly-method-map.py", "function": "plot", "labels": ["fig:oly-method-map"], "sha256": "867a1893eb143bf01555d488c5cb7c747d1554ccde23d729817ffd56872b23cb", "alt": "A grid with twelve rows, the IMO problems 1964/1 to 2007/5, and eight columns: orders, LTE, Vieta, Zsigmondy, modulus, size, Fermat and CRT. Filled squares mark the methods each problem uses. The column of orders has the most filled squares, five, and every row has one to three filled squares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

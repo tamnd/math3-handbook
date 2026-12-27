@@ -5,6 +5,8 @@ Method: compute each point from the formula; the script checks that t = 0, 1/2, 
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -117,7 +119,13 @@ def pt(t):
     return add(mul(1 - t, A), mul(t, B))
 
 
-def tikz() -> str:
+ALT = ("A slanted line with five marked points at equal distances. They are marked t equals minus one half, t "
+       "equals 0 at A, t equals one half in the middle, t equals 1 at B and t equals 3 halves. The segment from A "
+       "to B is thick and coloured.")
+
+
+@figure("s23-coord-tline", alt=ALT)
+def tikz(_canvas) -> str:
     assert pt(0) == A and pt(1) == B and close(pt(0.5), (3, 2))
     lo, hi = pt(-0.9), pt(1.9)
     out = [STYLE, seg(lo, hi, "curve, ink, line width=0.6pt"), seg(A, B, "curve, accent")]

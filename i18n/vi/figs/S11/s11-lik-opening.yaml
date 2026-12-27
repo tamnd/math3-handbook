@@ -1,3 +1,5 @@
 # The labels of figs/S11/s11-lik-opening.py in Vietnamese.
 '(a) a heap': '(a) một đống'
 '(b) sorted': '(b) đã phân loại'
+alt:
+  s11-lik-opening: '(a), một đống: 3 thẻ dài x, 1 thẻ dài nét đứt âm x, 4 thẻ đơn vị và 2 thẻ nét đứt âm 1 nằm lẫn lộn. (b), đã phân loại: các thẻ dài đứng thành một hàng và các thẻ nhỏ thành một hàng khác; một vòng khoanh chứa một thẻ x và thẻ âm x, vòng khoanh thứ hai chứa hai thẻ đơn vị và hai thẻ âm 1. (c): còn lại 2 thẻ dài x và 2 thẻ đơn vị, 2x cộng 2.'

@@ -20,7 +20,7 @@ The fields $\xi_M$ span each tangent space, because $G$ acts transitively. So $\
 $$ U \times F \to \mu^{-1}(U) , \qquad (u, hG_x) \mapsto \sigma(u)h \cdot x , $$
 is smooth, and its composite with $\mu$ is the projection to $U$. It is a bijection: if $\mu(y) = u$, then $\sigma(u)^{-1} \cdot y$ lies in $\mu^{-1}(\eta) = G_\eta \cdot x$. Its derivative is bijective, because $d\mu$ is. So it is a diffeomorphism, and $U$ is evenly covered.
 
-For part 2 let $M$ be connected. A connected covering space of a simply connected manifold has one sheet, because the identity of $\mathcal{O}$ lifts to $M$ (@cor:covr-simply-connected-lift).
+For part 2 let $M$ be connected. A connected covering space of a simply connected manifold has one sheet: by @cor:covr-simply-connected-lift the identity of $\mathcal{O}$ has a lift $s \colon \mathcal{O} \to M$ with $s(\eta) = x$. Then $s \circ \mu = \mathrm{id}_M$, since both sides lift $\mu$ and agree at $x$ (@prop:covr-unique-lift).
 :::
 
 We did not assume that $G$ is connected. If it is not, the orbit $\mathcal{O}$ can have several components, and each of them is covered.

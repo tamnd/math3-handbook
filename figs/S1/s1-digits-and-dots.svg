@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.92pt" height="149.14pt" viewBox="0 0 364.92 149.14">
-<!-- figure s1-digits-and-dots from figs/S1/s1-digits-and-dots.py; fig:digits-and-dots -->
-<metadata id="m3-figure">{"name": "s1-digits-and-dots", "source": "figs/S1/s1-digits-and-dots.py", "function": "", "labels": ["fig:digits-and-dots"], "sha256": "f6e4750aa06b6d5600e5aa8b697376ab752b5a634c1856091753eb5f7fb370c4"}</metadata>
+<!-- figure s1-digits-and-dots from figs/S1/s1-digits-and-dots.py, function tikz; fig:digits-and-dots -->
+<metadata id="m3-figure">{"name": "s1-digits-and-dots", "source": "figs/S1/s1-digits-and-dots.py", "function": "tikz", "labels": ["fig:digits-and-dots"], "sha256": "c0941507c0f50c2a9c3c5a8e4156f59d30801bbbbdb60068ccf73fb35adc6117", "alt": "Eleven cards in two rows, for the numbers from 0 to 10. Each card has the number and that many dots, in rows of five; the card of 0 has no dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

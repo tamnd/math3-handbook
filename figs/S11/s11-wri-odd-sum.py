@@ -4,6 +4,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 A, B = 3, 2
 D = 0.5
 
@@ -12,7 +14,13 @@ def dot2(x, y, fill):
     return f"\\filldraw[draw=ink, fill={fill}, line width={VECTOR}pt] ({x:.2f},{y:.2f}) circle (0.17);\n"
 
 
-def tikz() -> str:
+ALT = ("Counters in two rows. On the left 3 pairs and one grey counter, 2a plus 1 equals 7. On the right 2 pairs "
+       "and one grey counter, 2b plus 1 equals 5. A frame marked a new pair holds the two grey counters. Beside it "
+       "stands sum equals 12 equals 2 times 6.")
+
+
+@figure("s11-wri-odd-sum", alt=ALT)
+def tikz(_canvas) -> str:
     out = ""
     for k in range(A):
         out += dot2(k * D, 0, "accent!35") + dot2(k * D, D, "accent!35")

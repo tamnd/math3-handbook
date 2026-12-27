@@ -1,3 +1,5 @@
 # The labels of figs/S1/s1-bundle-steps.py in Vietnamese.
 '10 ones': '10 đơn vị'
 '1 ten': '1 chục'
+alt:
+  s1-bundle-steps: 'Bên trái, (a): mười que tính rời nằm cạnh nhau, với chữ 10 đơn vị. Một mũi tên dẫn sang bên phải, (b): mười que tính đó được một sợi chun màu sẫm giữ lại với nhau, với chữ 1 chục.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.95pt" height="150.93pt" viewBox="0 0 342.95 150.93">
 <!-- figure s19-law-ssa from figs/S19/s19-law-figs.py, function ssa; fig:law-ssa -->
-<metadata id="m3-figure">{"name": "s19-law-ssa", "source": "figs/S19/s19-law-figs.py", "function": "ssa", "labels": ["fig:law-ssa"], "sha256": "c0ce4230a3dd2707f3c506697fdf9f82ee4fbe02a3229ff18352788a362aa1e8", "alt": "The angle A of 30 degrees has its vertex at A. On one side, the point C is at the distance b = 10 from A. The dashed height from C to the other side has the length 5. A circle with the centre C and the radius a = 6 meets the other side at two points B1 and B2. So two triangles AB1C and AB2C have the given parts. The angle at B1 is obtuse and the angle at B2 is acute."}</metadata>
+<metadata id="m3-figure">{"name": "s19-law-ssa", "source": "figs/S19/s19-law-figs.py", "function": "ssa", "labels": ["fig:law-ssa"], "sha256": "feb282695900a0f4c741efc802e167dda06951e5253fa798680d6f2471577e8b", "alt": "The angle A of 30 degrees has its vertex at A. On one side, the point C is at the distance b = 10 from A. The dashed height from C to the other side has the length 5. A circle with the centre C and the radius a = 6 meets the other side at two points B1 and B2. So two triangles AB1C and AB2C have the given parts. The angle at B1 is obtuse and the angle at B2 is acute."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

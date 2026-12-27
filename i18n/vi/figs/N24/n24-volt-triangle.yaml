@@ -1,0 +1,4 @@
+# The labels of figs/N24/n24-volt-triangle.py in Vietnamese.
+'$\text{not seen}$': '$\text{không dùng}$'
+alt:
+  n24-volt-triangle: "Một tam giác vuông nằm dưới đường chéo s = t, với t từ 0 đến T. Phần có t không vượt quá t_0 là một tam giác nhỏ hơn, có màu đậm hơn. Cạnh phải của tam giác nhỏ là một đoạn thẳng đứng đậm nối trục với đường chéo."

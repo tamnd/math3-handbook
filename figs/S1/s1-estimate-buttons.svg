@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.14pt" height="124.04pt" viewBox="0 0 345.14 124.04">
-<!-- figure s1-estimate-buttons from figs/S1/s1-estimate-buttons.py; fig:estimate-buttons -->
-<metadata id="m3-figure">{"name": "s1-estimate-buttons", "source": "figs/S1/s1-estimate-buttons.py", "function": "", "labels": ["fig:estimate-buttons"], "sha256": "bad199c06d2d090ae97c5c9f15077f46602af9c02fc85248ef80faba90fa1544"}</metadata>
+<!-- figure s1-estimate-buttons from figs/S1/s1-estimate-buttons.py, function tikz; fig:estimate-buttons -->
+<metadata id="m3-figure">{"name": "s1-estimate-buttons", "source": "figs/S1/s1-estimate-buttons.py", "function": "tikz", "labels": ["fig:estimate-buttons"], "sha256": "346cfbe1943f20bd60713b4f6d61d9a418645f3926b0c59d2e9ddfc592cd16e0", "alt": "A tray with many loose buttons. A dashed ring near the left end holds 10 of them."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0.9 0 L 343.39 0 L 343.39 123.09 L 0.9 123.09 Z M 0.9 0 "/>

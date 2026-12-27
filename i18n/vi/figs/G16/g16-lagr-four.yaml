@@ -1,0 +1,7 @@
+# The labels of figs/G16/g16-lagr-four.py in Vietnamese.
+'(a)~a curve': '(a)~một đường cong'
+'(b)~two pendulums': '(b)~hai con lắc'
+'(c)~the graph of a derivative': '(c)~đồ thị của một đạo hàm'
+'(d)~a map that keeps the area': '(d)~một ánh xạ giữ nguyên diện tích'
+alt:
+  g16-lagr-four: "Bốn khung. Khung thứ nhất có một đường cong đóng cùng một đường thẳng tiếp xúc với nó. Khung thứ hai có hai mặt phẳng tọa độ cạnh nhau. Mỗi mặt phẳng có các hình bầu dục màu xám quanh gốc tọa độ, một hình bầu dục đậm và một mũi tên tiếp xúc với hình bầu dục đậm. Khung thứ ba có một parabol mở lên trên và gặp trục hoành tại hai điểm. Khung thứ tư có hai hình bình hành tô nền, và một mũi tên có tên phi đi từ hình thứ nhất đến hình thứ hai."

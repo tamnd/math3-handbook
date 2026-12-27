@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="268.65pt" height="107.31pt" viewBox="0 0 268.65 107.31">
-<!-- figure s1-add-frame-bond from figs/S1/s1-add-frame-bond.py; fig:add-frame-bond -->
-<metadata id="m3-figure">{"name": "s1-add-frame-bond", "source": "figs/S1/s1-add-frame-bond.py", "function": "", "labels": ["fig:add-frame-bond"], "sha256": "af32ffb1ae9ffc04a7a76da98710ad8beb648d640808f87037ceaed212416b2b"}</metadata>
+<!-- figure s1-add-frame-bond from figs/S1/s1-add-frame-bond.py, function tikz; fig:add-frame-bond -->
+<metadata id="m3-figure">{"name": "s1-add-frame-bond", "source": "figs/S1/s1-add-frame-bond.py", "function": "tikz", "labels": ["fig:add-frame-bond"], "sha256": "1d23cd56c79b3e99ea0eaaa75d10597984bc72e7e9eb650503d53b5056fb083f", "alt": "Left, (a): a ten frame with 4 dark counters and 1 white counter in the top row and 2 white counters in the bottom row, and under it 4 plus 3 equals 7. Right, (b): a number bond with 7 at the top, joined to 4 and 3 below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

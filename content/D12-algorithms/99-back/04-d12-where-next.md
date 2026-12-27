@@ -22,7 +22,7 @@ The greedy algorithm of Chapter 7 is optimal on every weighted matroid, and only
 
 ## F5 Computability
 
-Chapter 11 used Turing machines to define time, and Chapter 5 met Ackermann's function. F5 asks which functions a machine can compute at all. It proves that the halting problem is undecidable, studies the primitive recursive functions that Ackermann's function escapes, and proves Gödel's incompleteness theorems. It needs F2.
+Chapter 11 used Turing machines to define time, and Chapter 5 met Ackermann's function. F5 asks which functions a machine can compute at all. It proves that the halting problem is undecidable, studies the primitive recursive functions that Ackermann's function escapes, and proves Gödel's first incompleteness theorem. For the second one it takes two conditions on provability from the literature. It needs F2.
 
 ## Later
 

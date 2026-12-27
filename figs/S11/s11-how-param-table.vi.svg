@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="238.24pt" height="121.15pt" viewBox="0 0 238.24 121.15">
-<!-- figure s11-how-param-table from figs/S11/s11-how-param-table.py; fig:how-param-table -->
-<metadata id="m3-figure">{"name": "s11-how-param-table", "source": "figs/S11/s11-how-param-table.py", "function": "", "labels": ["fig:how-param-table"], "sha256": "f7114a264a36f7fce8e929ca9031192cb45a5007bd80a4cd53dd1f75b4232310"}</metadata>
+<!-- figure s11-how-param-table from figs/S11/s11-how-param-table.py, function tikz; fig:how-param-table -->
+<metadata id="m3-figure">{"name": "s11-how-param-table", "source": "figs/S11/s11-how-param-table.py", "function": "tikz", "labels": ["fig:how-param-table"], "sha256": "e7eb9312de7f1ef860fc1a8451940ead3a46d248b1c2c16106010f83a53fd88e", "alt": "Hai bảng. Với a x bằng 6 và a từ âm 3 đến 3, hàng của x là âm 2, âm 3, âm 6, vô nghiệm, 6, 3, 2, và cột của a bằng 0 có khung. Với k trừ 2, nhân x, bằng k trừ 2 và k từ 0 đến 4, hàng của x là 1, 1, mọi số, 1, 1, và cột của k bằng 2 có khung."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

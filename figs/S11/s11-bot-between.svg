@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="191.47pt" height="54.09pt" viewBox="0 0 191.47 54.09">
-<!-- figure s11-bot-between from figs/S11/s11-bot-between.py; fig:bot-between -->
-<metadata id="m3-figure">{"name": "s11-bot-between", "source": "figs/S11/s11-bot-between.py", "function": "", "labels": ["fig:bot-between"], "sha256": "9949925837b6ffccc051177eb2b03a07e38668045595c2ebef107a27541a13ff"}</metadata>
+<!-- figure s11-bot-between from figs/S11/s11-bot-between.py, function tikz; fig:bot-between -->
+<metadata id="m3-figure">{"name": "s11-bot-between", "source": "figs/S11/s11-bot-between.py", "function": "tikz", "labels": ["fig:bot-between"], "sha256": "7317f8824213e75b481b34824fe3d73a327063da147cf0261b32120c523e50c4", "alt": "A table for x equal to 0, one quarter, one half, three quarters and 1. The row of 6x plus 5 reads 5, 13 halves, 8, 19 halves, 11. The row of 2x plus 7 reads 7, 15 halves, 8, 17 halves, 9. The two values 8 under one half have a frame."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

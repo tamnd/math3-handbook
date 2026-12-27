@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- For a power series $f(x) = \sum a_n x^n$ the difference between $s_N$ and $f(1 - \frac1N)$ is at most $\frac1N \sum_{n \le N} n |a_n| + \sup_{n > N} n |a_n|$. If $n a_n \to 0$ and $f(x) \to s$, then $\sum a_n = s$ (@thm:taub-tauber-first). If $f(x) \to s$, then $\sum a_n = s$ exactly if $\frac1n \sum_{k \le n} k a_k \to 0$ (@thm:taub-tauber-second).
+- For a power series $f(x) = \sum a_n x^n$ the difference between $s_N$ and $f(1 - \frac1N)$ is at most $\frac1N \sum_{n \le N} n |a_n| + \sup_{n > N} n |a_n|$ in absolute value. If $n a_n \to 0$ and $f(x) \to s$, then $\sum a_n = s$ (@thm:taub-tauber-first). If $f(x) \to s$, then $\sum a_n = s$ exactly if $\frac1n \sum_{k \le n} k a_k \to 0$ (@thm:taub-tauber-second).
 - If $d_n \ge 0$ and $(1 - x) \sum d_n x^n \to A$, then $\frac1N \sum_{n \le N} d_n \to A$ (@thm:taub-karamata). The proof puts a function with a jump between two polynomials.
 - If the $a_n$ are real, $n a_n \ge -C$ and $f(x) \to s$ as $x \to 1-$, then $\sum a_n = s$ (@thm:taub-hardy-littlewood). For complex terms the condition is $n |a_n| \le C$ (@cor:taub-littlewood).
 - If $\hat g$ is 0 outside $[-A, A]$ and $\hat k$ has no zero on $[-A, A]$, then $g = k * u$ with $u \in L^1(\mathbb{R})$ (@lem:taub-division).
