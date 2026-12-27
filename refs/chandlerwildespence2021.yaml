@@ -1,0 +1,13 @@
+key: chandlerwildespence2021
+type: article
+authors: [Simon N. Chandler-Wilde, Euan A. Spence]
+title: "Coercivity, essential norms, and the Galerkin method for second-kind integral equations on polyhedral and Lipschitz domains"
+journal: Numerische Mathematik
+volume: 150
+number: 2
+year: 2022
+pages: 299-371
+doi: 10.1007/s00211-021-01256-x
+arxiv: "2105.11383"
+open: true
+note: Shows that Galerkin's method can fail for the double layer operator on some Lipschitz domains. The introduction collects what is known about the invertibility and the essential norm.

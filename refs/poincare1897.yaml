@@ -1,0 +1,11 @@
+key: poincare1897
+type: article
+authors: [Henri Poincaré]
+title: La méthode de Neumann et le problème de Dirichlet
+journal: Acta Mathematica
+volume: 20
+year: 1897
+pages: 59-142
+doi: 10.1007/BF02418028
+open: true
+note: In French. Studies the convergence of Neumann's series for regions that need not be convex, with the energies of a field inside and outside.
