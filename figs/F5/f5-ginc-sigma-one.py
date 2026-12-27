@@ -13,9 +13,9 @@ assert all(x * x != 50 for x in range(51)) and 7 * 7 < 50 < 8 * 8
 SHOWN = 10
 
 ALT = ("Two rows of cells for x = 0 to 9. In the top row, for the sentence exists x with x times x = 49, the cells "
-       "show the squares 0, 1, 4, 9, 16, 25, 36 crossed out and 49 marked as the witness at x = 7; the cells after "
-       "it are empty. In the bottom row, for 50, every square up to 81 is crossed out and dots say that the search "
-       "goes on.")
+       "show the squares 0, 1, 4, 9, 16, 25, 36 in grey and 49 in a shaded cell at x = 7, with the words witness 7; "
+       "no cells come after it. In the bottom row, for 50, all the squares from 0 to 81 are in grey and dots say "
+       "that the search goes on.")
 
 
 @figure("f5-ginc-sigma-one", size=(FULL * 0.9, 1.6), alt=ALT)

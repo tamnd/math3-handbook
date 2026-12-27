@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.67pt" height="25.93pt" viewBox="0 0 375.67 25.93">
 <!-- figure f3-wo-successor-limit from figs/F3/f3-wo-successor-limit.py, function successor_limit; fig:wo-successor-limit -->
-<metadata id="m3-figure">{"name": "f3-wo-successor-limit", "source": "figs/F3/f3-wo-successor-limit.py", "function": "successor_limit", "labels": ["fig:wo-successor-limit"], "sha256": "ea085b6ee3e2a1b77a83edf79ea4280f4cf39f6665130a844909b892a5f0836c", "alt": "A line of dots from 0 up to omega times 2 plus 3. Small dots are successor ordinals. A copy of omega crowds toward a ring marked omega, then another copy crowds toward a ring marked omega times 2, which is followed by three more dots, marked omega times 2 plus 1, plus 2 and plus 3. The rings are the limit ordinals."}</metadata>
+<metadata id="m3-figure">{"name": "f3-wo-successor-limit", "source": "figs/F3/f3-wo-successor-limit.py", "function": "successor_limit", "labels": ["fig:wo-successor-limit"], "sha256": "ef78c57b633351a733135a49d953fde4bd58b72cb00f27421ede74226e7424f9", "alt": "A line of dots from 0 up to omega times 2 plus 3. Small dots are successor ordinals. A copy of omega crowds toward a ring marked omega, then another copy crowds toward a ring marked omega times 2, which is followed by three more dots, the last one marked omega times 2 plus 3. The rings are the limit ordinals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

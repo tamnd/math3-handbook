@@ -26,8 +26,8 @@ for _, _, a, b in ROWS:
     assert (a is None or X0 < a < X1) and (b is None or (X0 < b <= NOW and (a is None or a < b)))
 
 ALT = ("A time axis from 1965 to 2028 with eight rows. Grundlagen in Automath, a dot at 1977. Four colour theorem in "
-       "Coq, a dot at 2005. Kepler conjecture in HOL Light and Isabelle, a bar from 2003 to 2014. Odd order theorem "
-       "in Coq, a bar from 2006 to 2012. Liquid Tensor Experiment in Lean 3, a short bar from 2020 to 2022. PFR "
+       "Coq, a dot at 2005. Odd order theorem in Coq, a bar from 2006 to 2012. Kepler conjecture in HOL Light and "
+       "Isabelle, a bar from 2003 to 2014. Liquid Tensor Experiment in Lean 3, a short bar from 2020 to 2022. PFR "
        "conjecture in Lean 4, a dot at the end of 2023. FLT project in Lean 4, a bar from 2024 with an open end. FLT "
        "by an AI model in Lean 4, a dot at 2026.")
 

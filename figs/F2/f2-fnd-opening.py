@@ -71,8 +71,8 @@ PROSE = [
 ALT = ("Left: a derivation tree. At the top is the discharged assumption for all x, P of x and Q of x, labelled 1. "
        "Universal elimination gives P of x and Q of x, conjunction elimination gives P of x, and universal "
        "introduction, drawn in colour, gives for all x, P of x. Implication introduction with label 1 gives the "
-       "conclusion. Right: the same proof as six sentences, each with the name of its rule; the sentence 'since x was "
-       "arbitrary' is marked as universal introduction, in colour.")
+       "conclusion. Right: the same proof as six numbered lines, the last four with the names of their rules; the "
+       "sentence 'since x was arbitrary' is marked as universal introduction, in colour.")
 
 H_IN = 2.0
 

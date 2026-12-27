@@ -47,10 +47,10 @@ def term(n):
 
 
 ALT = ("Left: eight dots on a line, labelled c, f of c, f squared of c, up to f to the seventh of c, with an arrow f "
-       "from each dot to the next. Arcs in colour join f to the fourth of c with f of c, f to the fifth of c with f "
-       "squared of c, f to the sixth of c with f cubed of c, and f to the seventh of c with f to the fourth of c. "
-       "Right: four classes. The class of c has an arrow f to the class of f of c, which has an arrow to the class of "
-       "f squared of c, then to the class of f cubed of c, and from there back to the class of f of c.")
+       "from each dot to the next. Dashed lines in colour join f to the fourth of c with f of c, f to the fifth of c "
+       "with f squared of c, f to the sixth of c with f cubed of c, and f to the seventh of c with f to the fourth "
+       "of c. Right: four classes. The class of c has an arrow f to the class of f of c, which has an arrow to the "
+       "class of f squared of c, then to the class of f cubed of c, and from there back to the class of f of c.")
 
 H_IN = 1.5
 

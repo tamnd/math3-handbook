@@ -35,13 +35,13 @@ def width(r):
     return max(tw(concl), sum(tw(p) for p in prem) + 0.22 * max(len(prem) - 1, 0))
 
 
-ALT = ("Two rows of rule boxes. Top row, infer, the type comes out: var, Gamma proves x infers A when x : A is in "
-       "Gamma; ann, from A infers a sort s and t checks against A, (t : A) infers A; app, from f infers Pi x : A dot B "
-       "and a checks against A, f a infers B with a put for x; snd, from p infers Sigma x : A dot B, snd p infers B "
-       "with fst p put for x. Bottom row, check, the type goes in: lam, from Gamma, x : A proves b checks against B, "
-       "lambda x dot b checks against Pi x : A dot B; pair, from a checks against A and b checks against B with a "
-       "put for x, the pair (a, b) checks against Sigma x : A dot B; switch, from t infers A prime and A prime is "
-       "convertible with A, t checks against A.")
+ALT = ("Two boxes of rules side by side. Left box, infer, the type comes out: var, Gamma proves x infers A when x : "
+       "A is in Gamma; ann, from A infers a sort s and t checks against A, (t : A) infers A; app, from f infers Pi x "
+       ": A dot B and a checks against A, f a infers B with a put for x; snd, from p infers Sigma x : A dot B, snd p "
+       "infers B with fst p put for x. Right box, check, the type goes in: lam, from Gamma, x : A proves b checks "
+       "against B, lambda x dot b checks against Pi x : A dot B; pair, from a checks against A and b checks against "
+       "B with a put for x, the pair (a, b) checks against Sigma x : A dot B; switch, from t infers A prime and A "
+       "prime is convertible with A, t checks against A.")
 
 
 @figure("f7-dept-modes", size=(FULL, H), alt=ALT)

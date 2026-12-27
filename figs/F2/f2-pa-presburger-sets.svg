@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="93.67pt" viewBox="0 0 378.1 93.67">
 <!-- figure f2-pa-presburger-sets from figs/F2/f2-pa-presburger-sets.py, function presburger_sets; fig:pa-presburger-sets -->
-<metadata id="m3-figure">{"name": "f2-pa-presburger-sets", "source": "figs/F2/f2-pa-presburger-sets.py", "function": "presburger_sets", "labels": ["fig:pa-presburger-sets"], "sha256": "0186a32df51ac8fb5b49e4c0d1d5976a6c9dc8377f2bdb98d3b252579331f632", "alt": "A grid of four rows of 30 small squares, for the numbers 0 to 29, with a filled square for each member. Row 1: the even numbers. Row 2: the numbers with remainder 1 or 2 when divided by 5. Row 3: the numbers 1, 4, 6, 11 and every number from 20 on. These three rows are marked definable. Row 4: the squares 0, 1, 4, 9, 16, 25, with gaps that grow; it is marked not definable."}</metadata>
+<metadata id="m3-figure">{"name": "f2-pa-presburger-sets", "source": "figs/F2/f2-pa-presburger-sets.py", "function": "presburger_sets", "labels": ["fig:pa-presburger-sets"], "sha256": "fb1eba3890cbd95f52666f8b029799170083b801e3d806a1d47c2c75cb1bb26d", "alt": "A grid of four rows of 30 small squares, for the numbers 0 to 29, with a filled square for each member. Row 1: the even numbers. Row 2: the numbers with remainder 1 or 2 when divided by 5. Row 3: the numbers 1, 4, 6, 11 and every number from 20 on. These three sets are definable. Row 4, in dark grey: the squares 0, 1, 4, 9, 16, 25, with gaps that grow; this set is not definable."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

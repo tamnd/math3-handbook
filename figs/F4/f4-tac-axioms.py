@@ -66,10 +66,11 @@ ROWS = [parse(s) for s in PRINTED.splitlines()]
 assert all(u <= set(COLS) for _, u in ROWS)
 assert [len(u) for _, u in ROWS] == [0, 0, 1, 2, 3, 3, 3, 4]
 
-ALT = ("A table with eight theorems as rows and four columns: propext, Quot.sound, Classical.choice, native code. "
-       "Nat.add_comm and F4.and_swap2 have no dots. Nat.Prime.two_le has a dot for propext. F4.funext_use has dots "
-       "for propext and Quot.sound. Classical.em, irrational_sqrt_two and F4.prime_97 have dots for the three "
-       "axioms. F4.prime_big, proved by native_decide, has the three and an accent dot for native code.")
+ALT = ("A table with eight theorems as rows and four columns: propext, Quot.sound, Classical.choice, native code. A "
+       "small ring marks an axiom that is not used. Nat.add_comm and F4.and_swap2 have only rings. Nat.Prime.two_le "
+       "has a dot for propext. F4.funext_use has dots for propext and Quot.sound. Classical.em, irrational_sqrt_two "
+       "and F4.prime_97 have dots for the three axioms. F4.prime_big, proved by native_decide, has the three and an "
+       "accent dot for native code.")
 
 
 @figure("f4-tac-axioms", size=(FULL, 2.2), alt=ALT)
