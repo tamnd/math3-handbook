@@ -22,7 +22,7 @@ This book looked at theories from the side of their derivations. F8 Model Theory
 
 ## F9 Forcing
 
-F9 is the book on what set theory cannot prove. The method of Chapter 6 found true statements that grow too fast for a theory. The continuum hypothesis has nothing to do with growth, and F9 needs two other constructions. Gödel's constructible sets, in Chapter 2 of F9, come in levels like the sets of Section 11.5 of this book, but the levels go through all ordinals. Forcing adds new sets to a model.
+F9 is the book on what set theory cannot prove. The method of Chapter 6 found true statements whose functions grow too fast for a theory. The continuum hypothesis has nothing to do with growth, and F9 needs two other constructions. Gödel's constructible sets, in Chapter 2 of F9, come in levels like the sets of Section 11.5 of this book, but the levels go through all ordinals. Forcing adds new sets to a model.
 
 ## F16 Large Cardinals and Inner Models
 

@@ -33,6 +33,6 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 
 ## Chứng minh và hạng thức
 
-13. Hãy suy dẫn dãy suy diễn $p \to q, \; q \to r \Rightarrow p \to r$ trong phép tính dãy suy diễn trực giác mà không dùng quy tắc cắt. Quy tắc cắt nói gì? Vì sao dãy suy diễn $\Rightarrow \bot$ không có phép suy dẫn nào không có phép cắt?
+13. Hãy suy dẫn dãy suy diễn $p \to q, \; q \to r \Rightarrow p \to r$ trong phép tính dãy suy diễn trực giác mà không dùng quy tắc cắt. Quy tắc cắt nói gì? Vì sao không thể suy dẫn dãy suy diễn $\Rightarrow \bot$ nếu không dùng quy tắc cắt?
 14. Hãy viết phép dịch âm của $p \vee \neg p$, trong đó $p$ là một nguyên tử. Hãy chỉ ra rằng logic trực giác chứng minh nó, dù logic ấy không chứng minh $p \vee \neg p$.
 15. Hãy viết một hạng thức của Hệ T nhân đôi một số, với hàm đệ quy nguyên thủy $R_{\mathbb{N}}$. Hãy tính giá trị của nó trên số hạng số $\underline{2}$. Bạn cần bao nhiêu bước của hàm đệ quy ấy?

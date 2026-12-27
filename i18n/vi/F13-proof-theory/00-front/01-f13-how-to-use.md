@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/F13-proof-theory/00-front/01-f13-how-to-use.md
-source_hash: "add2af3d"
+source_hash: "ebdbce56"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Chứng minh trong F3 dùng các số thứ tự vô hạn, nhưng định lý c
 Cách làm là coi một chứng minh như một đối tượng đo được. Một chứng minh hình thức là một cây. Nó có thể có các đường vòng, tức là những chỗ mà nó chứng minh một phát biểu tổng quát chỉ để dùng một trường hợp của phát biểu ấy. Trong những năm 1930, Gentzen tìm ra cách bỏ các đường vòng đi. Cây trở nên lớn hơn nhiều, và trong số học nó trở thành vô hạn, nhưng chiều cao của nó là một số thứ tự ở dưới một cận cố định, số thứ tự $\varepsilon_0$. Một cây không có đường vòng không giấu điều gì. Từ nó ta đọc được một hàm có thể tăng nhanh tới đâu nếu số học Peano chứng minh rằng chương trình của hàm đó luôn dừng. Các dãy Goodstein kéo dài hơn mức mà mọi hàm như vậy cho phép. @fig:f13-chapter-graph cho thấy mười hai chương của cuốn sách trong bốn phần và cách chúng phụ thuộc vào nhau.
 
 ::: figure fig:f13-chapter-graph {fig=f13-front-chapter-graph width=0.95}
-Mười hai chương của cuốn sách này, với tên ngắn, trong các khung của bốn phần. Chương 4 và 5, được tô nền, chứa cột mốc. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng dùng mỗi chương mà từ đó có một đường đi theo các mũi tên tới nó. Hình chỉ vẽ các mũi tên mà không đường đi nào khác theo các mũi tên cho được. Một chương thường chỉ cần vài mục của một chương trước, và các lộ trình đọc dưới đây có tính đến điều này.
+Mười hai chương của cuốn sách này, với tên ngắn, trong các khung của bốn phần. Chương 4 và 5, được tô nền, chứa cột mốc. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng dùng mỗi chương mà từ đó có một đường đi theo các mũi tên tới nó. Hình chỉ vẽ các mũi tên mà không dãy mũi tên nào khác cho được. Một chương thường chỉ cần vài mục của một chương trước, và các lộ trình đọc dưới đây có tính đến điều này.
 :::
 
 ## Vì sao nên đọc
@@ -33,11 +33,11 @@ Khi học xong cuốn sách, bạn có thể:
 - chứng minh rằng định lý Goodstein, trò chơi hydra và nguyên lý Paris-Harrington là đúng và không có chứng minh trong số học Peano;
 - chuyển một chứng minh trong số học thành một chương trình, bằng tính hiện thực hóa được và bằng phép diễn giải Dialectica của Gödel;
 - nói một chứng minh cần bao nhiêu quy nạp, và điều gì thay đổi nếu mọi cận phải là đa thức;
-- đặt một định lý của giải tích vào giữa năm hệ của số học bậc hai, và giải thích các số thứ tự $\Gamma_0$ và $\psi(\varepsilon_{\Omega + 1})$ đo điều gì.
+- xác định chỗ của một định lý của giải tích trong năm hệ của số học bậc hai, và giải thích các số thứ tự $\Gamma_0$ và $\psi(\varepsilon_{\Omega + 1})$ đo điều gì.
 
 ## Cuốn sách này dành cho ai
 
-Cuốn sách dành cho sinh viên năm thứ nhất cao học đã học xong F3 Lý thuyết tập hợp, F5 Tính toán được và F7 Lý thuyết kiểu. Người lớn tự học ở nhà cũng dùng được sách, vì mỗi bài tập có lời giải hoặc gợi ý. Ba cuốn sách dự kiến bắt đầu từ cuốn này: F20 Toán học đảo ngược, F22 Khai thác chứng minh và D24 Độ phức tạp mạch và chứng minh.
+Cuốn sách dành cho sinh viên năm thứ nhất cao học đã học xong F3 Lý thuyết tập hợp, F5 Tính toán được và F7 Lý thuyết kiểu. Người lớn tự học ở nhà cũng dùng được sách, vì mỗi bài tập có lời giải hoặc gợi ý. Ba cuốn sách tiếp theo, hiện còn trong dự kiến, bắt đầu từ cuốn này: F20 Toán học đảo ngược, F22 Khai thác chứng minh và D24 Độ phức tạp mạch và chứng minh.
 
 Bạn cần những phần sau của các cuốn sách trước.
 
@@ -65,7 +65,7 @@ Mỗi chương có cùng các phần.
 
 Một số định lý được phát biểu mà không chứng minh, vì chứng minh của chúng cần cả một cuốn sách riêng. Dạng hữu hạn của định lý Kruskal ở Mục 6.8, hai hệ cuối trong năm hệ ở Mục 10.8 và cận trên ở Mục 12.5 là các ví dụ. Văn bản đánh dấu từng định lý như vậy và nói nơi tìm chứng minh của nó, và không chứng minh nào của cuốn sách này dùng chúng.
 
-Một số kết quả trẻ hơn cuốn sách này. Ở đây, một kết quả chỉ có dưới dạng bản thảo được gọi là một tuyên bố. Văn bản cho ngày tháng và đường liên kết của nó, và nói rằng chưa có người phản biện nào kiểm tra nó. Không định lý nào của cuốn sách này là một tuyên bố như vậy, và không chứng minh nào dùng một tuyên bố như vậy.
+Một số kết quả mới nhất chưa được phản biện. Ở đây, một kết quả chỉ có dưới dạng bản thảo được gọi là một tuyên bố. Văn bản cho ngày tháng và đường liên kết của nó, và nói rằng chưa có người phản biện nào kiểm tra nó. Không định lý nào của cuốn sách này là một tuyên bố như vậy, và không chứng minh nào dùng một tuyên bố như vậy.
 
 ## Cách đọc
 
@@ -91,7 +91,7 @@ Các chữ $A$, $B$ và $C$ là các công thức, còn $\Gamma$ và $\Delta$ l�
 
 $\mathsf{PA}$ là số học Peano, $\mathsf{Q}$ là lý thuyết nhỏ của Robinson, $\mathsf{PRA}$ là số học đệ quy nguyên thủy và $\mathsf{HA}$ là số học với logic trực giác. $\mathsf{I}\Sigma_n$ chỉ có phép quy nạp cho các công thức của lớp $\Sigma_n$. Câu $\mathrm{Con}_T$ nói rằng $T$ phi mâu thuẫn.
 
-Các số thứ tự là $\alpha$, $\beta$, $\gamma$, và các số thứ tự giới hạn là $\lambda$. Bước thứ $n$ đi xuống từ $\lambda$ là $\lambda[n]$. Các hàm tăng nhanh là $F_{\alpha}$. Chúng lặp $n + 1$ lần, nên $F_{\alpha + 1}(n)$ là kết quả của $n + 1$ lần dùng $F_{\alpha}$ trên $n$. Một số sách và Mathlib lặp $n$ lần, và các số của họ khác đi. Hãy cẩn thận khi so sánh.
+Các số thứ tự là $\alpha$, $\beta$, $\gamma$, và các số thứ tự giới hạn là $\lambda$. Bước thứ $n$ đi xuống từ $\lambda$ là $\lambda[n]$. Các hàm tăng nhanh là $F_{\alpha}$. Chúng lặp $n + 1$ lần, nên $F_{\alpha + 1}(n)$ là kết quả của $n + 1$ lần dùng $F_{\alpha}$ trên $n$. Một số sách và Mathlib lặp $n$ lần, và các số ở đó khác đi. Hãy cẩn thận khi so sánh.
 
 $\varphi_e$ với chỉ số Latinh là hàm mà chương trình $e$ tính, như trong F5. $\varphi_{\alpha}$ với chỉ số Hy Lạp là một hàm Veblen trên các số thứ tự, chỉ ở Chương 11 và 12. Một tham chiếu như “F3, Mục 5.6” chỉ tới một mục của F3.
 
@@ -99,11 +99,11 @@ $\varphi_e$ với chỉ số Latinh là hàm mà chương trình $e$ tính, như
 
 Phần I, Chương 1 và 2, biến một chứng minh thành một đối tượng. Chương 1 có chương trình Hilbert, một lý thuyết cho các phương tiện hữu hạn, và những gì định lý thứ hai của Gödel nói về chúng. Chương 2 khử các phép cắt khỏi các phép suy dẫn trong logic bậc nhất, và tìm ra các nhân chứng mà một chứng minh giấu đi.
 
-Phần II, Chương 3 đến 6, nói về số học Peano và $\varepsilon_0$. Chương 3 dựng các mã cho các số thứ tự mà một lý thuyết yếu xử lý được. Chương 4 có định lý Gentzen theo cả hai chiều. Chương 5 tìm mọi hàm mà số học Peano chứng minh là toàn phần. Chương 6 dùng chúng để chỉ ra rằng một số phát biểu đúng về các đối tượng hữu hạn không có chứng minh ở đó.
+Phần II, Chương 3 đến 6, nói về số học Peano và $\varepsilon_0$. Chương 3 dựng các mã cho các số thứ tự mà một lý thuyết yếu xử lý được. Chương 4 có định lý Gentzen theo cả hai chiều. Chương 5 tìm mọi hàm mà số học Peano chứng minh là toàn phần. Chương 6 dùng chúng để chỉ ra rằng một số phát biểu đúng về các đối tượng hữu hạn không có chứng minh trong số học Peano.
 
 Phần III, Chương 7 đến 9, đọc các chương trình từ các chứng minh và làm cho các lý thuyết yếu đi. Chương 7 có tính hiện thực hóa được và phép diễn giải của Gödel. Chương 8 đo xem một chứng minh dùng bao nhiêu quy nạp. Chương 9 đi xuống tới thời gian đa thức.
 
-Phần IV, Chương 10 đến 12, đi lên. Chương 10 thêm các tập số, với năm hệ tiên đề cho chúng. Chương 11 đi tới số thứ tự $\Gamma_0$ và chứng minh định lý Kruskal về các cây hữu hạn. Chương 12 nhìn vào một định nghĩa dùng chính tập mà nó định nghĩa, và vào số thứ tự Bachmann-Howard. Bước cuối của nó là một phác thảo.
+Phần IV, Chương 10 đến 12, đi lên. Chương 10 thêm các tập số, với năm hệ tiên đề cho chúng. Chương 11 đi tới số thứ tự $\Gamma_0$ và chứng minh định lý Kruskal về các cây hữu hạn. Chương 12 xem xét một định nghĩa dùng chính tập mà nó định nghĩa, và số thứ tự Bachmann-Howard. Bước cuối của nó là một phác thảo.
 
 ## Các lộ trình đọc
 
@@ -113,7 +113,7 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Các phát biểu đúng mà số học Peano không chứng minh được: Mục 1.1 đến 1.5, 2.1 đến 2.3, 3.1 đến 3.6, 4.1 đến 4.5, 4.7 và 4.8. Tiếp theo là Mục 5.1 đến 5.7 và 6.1 đến 6.7.
 - Chương trình từ chứng minh: Mục 1.1 đến 1.6, 2.1 đến 2.5, 3.1 đến 3.6, 4.1 đến 4.5, 4.7, 4.8 và 5.1 đến 5.7. Tiếp theo là Chương 7 và Mục 8.1 đến 8.5 và 9.1 đến 9.7.
 - Các số thứ tự lớn hơn: Mục 1.1 đến 1.5 và 2.1 đến 2.3, Chương 3, và Mục 4.1 đến 4.7, 5.1, 5.2 và 8.1 đến 8.5. Tiếp theo là Mục 10.1 đến 10.8, 11.1 đến 11.8 và 12.1 đến 12.8.
-- Lộ trình tới cuốn F20 Toán học đảo ngược dự kiến: Mục 1.1 đến 1.5, 2.1 đến 2.3, 3.1 đến 3.4, 3.6, 3.8, 4.1 đến 4.7, 5.1, 5.2 và 8.1 đến 8.5. Tiếp theo là Chương 10 và Mục 11.1 đến 11.8.
-- Lộ trình tới cuốn F22 Khai thác chứng minh dự kiến: Mục 1.1 đến 1.6, 2.1 đến 2.5, 3.1 đến 3.6, 4.1 đến 4.5, 4.7, 4.8 và 5.1 đến 5.7. Tiếp theo là Chương 7 và Mục 8.1 đến 8.5.
-- Lộ trình tới cuốn D24 Độ phức tạp mạch và chứng minh dự kiến: Mục 1.1, 1.3, 1.4, 2.1 đến 2.4, 2.8, 5.1, 5.2 và 8.1 đến 8.5. Tiếp theo là Chương 9.
+- Lộ trình tới cuốn sách dự kiến F20 Toán học đảo ngược: Mục 1.1 đến 1.5, 2.1 đến 2.3, 3.1 đến 3.4, 3.6, 3.8, 4.1 đến 4.7, 5.1, 5.2 và 8.1 đến 8.5. Tiếp theo là Chương 10 và Mục 11.1 đến 11.8.
+- Lộ trình tới cuốn sách dự kiến F22 Khai thác chứng minh: Mục 1.1 đến 1.6, 2.1 đến 2.5, 3.1 đến 3.6, 4.1 đến 4.5, 4.7, 4.8 và 5.1 đến 5.7. Tiếp theo là Chương 7 và Mục 8.1 đến 8.5.
+- Lộ trình tới cuốn sách dự kiến D24 Độ phức tạp mạch và chứng minh: Mục 1.1, 1.3, 1.4, 2.1 đến 2.4, 2.8, 5.1, 5.2 và 8.1 đến 8.5. Tiếp theo là Chương 9.
 - Một khóa học một học kỳ: lộ trình ngắn nhất tới cột mốc. Hãy thêm Mục 2.4 và 6.1 đến 6.3.

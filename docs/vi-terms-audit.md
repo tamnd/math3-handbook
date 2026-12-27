@@ -6101,7 +6101,7 @@ Words that need a choice:
 | ordinal analysis | phân tích số thứ tự |
 | collapse (of ordinals) | phép thu gọn. Phép co is the Mostowski collapse of F3 |
 | base theory | lý thuyết nền |
-| the planned volume F20 | cuốn F20 dự kiến |
+| the planned volume F20 | cuốn sách dự kiến F20 |
 
 Terms that the plan homes, by chapter:
 

@@ -61,7 +61,7 @@ Each chapter has the same parts.
 
 Some theorems are stated without proof, because their proofs need a book of their own. The finite form of the theorem of Kruskal in Section 6.8, the last two of the five systems in Section 10.8 and the upper bound in Section 12.5 are examples. The text marks each of them and says where to find its proof, and no proof of this book uses them.
 
-Some results are younger than this book. A result that exists only as a preprint is called a claim here. The text gives its date and a link, and it says that no referee has checked it. No theorem of this book is such a claim, and no proof uses one.
+Some of the newest results have not been refereed. A result that exists only as a preprint is called a claim here. The text gives its date and a link, and it says that no referee has checked it. No theorem of this book is such a claim, and no proof uses one.
 
 ## How to read
 
