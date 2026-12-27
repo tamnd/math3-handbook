@@ -50,8 +50,8 @@ SEC_USES = {
     (3, 1): [(1, 1)], (3, 3): [(1, 6), (3, 1), (3, 2)], (3, 4): [(2, 2), (3, 1), (3, 3)],
     (3, 5): [(3, 1), (3, 2), (3, 3)], (3, 6): [(3, 1), (3, 5)], (3, 7): [(3, 1), (3, 5)],
     (3, 8): [(1, 6), (2, 1), (2, 3), (3, 1)], (3, 9): [(3, 1), (3, 2), (3, 5), (3, 8)],
-    (4, 1): [(1, 1)], (4, 3): [(4, 1), (4, 2)], (4, 4): [(4, 1), (4, 2)], (4, 5): [(4, 1), (4, 4)],
-    (4, 6): [(4, 1), (4, 4)], (4, 7): [(4, 1), (4, 4)], (4, 8): [(4, 1), (4, 3), (4, 4)], (4, 9): [(4, 1), (4, 2)],
+    (4, 1): [(1, 2)], (4, 3): [(4, 2)], (4, 4): [(4, 1), (4, 2)], (4, 5): [(4, 4)], (4, 6): [(4, 2), (4, 4)],
+    (4, 7): [(4, 4)], (4, 8): [(4, 2), (4, 3)], (4, 9): [(4, 2), (4, 3)],
     (5, 1): [(1, 1)], (5, 2): [(4, 4), (5, 1)], (5, 3): [(5, 1), (5, 2)], (5, 4): [(5, 1), (5, 2)],
     (5, 5): [(5, 1), (5, 4)], (5, 6): [(5, 1), (5, 3), (5, 4)], (5, 7): [(2, 3), (2, 4), (3, 4), (5, 1), (5, 6)],
     (5, 8): [(2, 4), (5, 1), (5, 5)], (5, 9): [(5, 1), (5, 3), (5, 5)],
@@ -77,7 +77,7 @@ SEC_USES = {
 }
 # Results that a section names only to compare with them, or in a remark that nothing later uses. A reading path can
 # leave these out. A chapter that adds such a remark adds it here.
-NAMED = {(3, 4): [(2, 3)], (3, 9): [(2, 9)]}
+NAMED = {(3, 4): [(2, 3)], (3, 9): [(2, 9)], (4, 3): [(3, 2)]}
 for uses in (SEC_USES, NAMED):   # every section uses and names only sections before it
     assert all(u < x and x[1] <= SECTIONS[x[0]] and u[1] <= SECTIONS[u[0]] for x, us in uses.items() for u in us)
 
@@ -86,10 +86,9 @@ def sec_uses(c, s):
     return set(SEC_USES.get((c, s), [(c, s - 1)] if s > 1 else []))
 
 
-# The sections of a chapter use or name exactly the chapters that the chapter uses.
+# The sections of a chapter use exactly the chapters that the chapter uses.
 for c in SECTIONS:
-    assert {u for s in range(1, SECTIONS[c] + 1) for u, _ in sec_uses(c, s) | set(NAMED.get((c, s), []))} - {c} \
-        == set(USES.get(c, [])), c
+    assert {u for s in range(1, SECTIONS[c] + 1) for u, _ in sec_uses(c, s)} - {c} == set(USES.get(c, [])), c
 
 
 def sections(*parts):

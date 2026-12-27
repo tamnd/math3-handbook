@@ -365,10 +365,10 @@ symbols:
       - scope: N24/09-wiener-hopf
         meaning: 'the cut at T, the operator with P_T u = u on (0, T) and 0 on (T, \infty)'
         concept: finite-section-method
-      - scope: N15/10-stein-manifolds
-        meaning: 'the open polyhedra P_\nu that exhaust a Stein manifold'
       - scope: N24/11-index-theorems
         meaning: 'the projection of H^2 onto the span of 1, z, \dots, z^{n-1}, as P_n; the projection \frac12(I \pm S) on a closed curve, as P_+ and P_-; the projection of L^2(\mathbb{R}) onto L^2(0, \infty), as P_{>}'
+      - scope: N15/10-stein-manifolds
+        meaning: 'the open polyhedra P_\nu that exhaust a Stein manifold'
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -1168,13 +1168,13 @@ symbols:
         meaning: a sum of squares of the coordinates with signs
       - scope: C9/09-zero-knowledge
         meaning: the number of queries to H
-      - scope: N15/10-stein-manifolds
-        meaning: 'the closed square of the complex numbers whose real and imaginary parts have absolute value at most 1'
       - scope: G16/12-generating-functions-arnold
         meaning: 'its quadratic form, the form of a function that is quadratic at infinity'
       - scope: N24/11-index-theorems
         meaning: 'the projection I - P of L^2(\mathbb{T})'
         concept: hardy-space-circle
+      - scope: N15/10-stein-manifolds
+        meaning: 'the closed square of the complex numbers whose real and imaginary parts have absolute value at most 1'
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
@@ -2266,6 +2266,8 @@ symbols:
         meaning: 'the container that belongs to the fingerprint S, as f(S)'
       - scope: F8/09-fraisse-limits
         meaning: 'the bound \binom{n}{m} 2^m (1 - 2^{-m})^{n - m}, as f(n, m)'
+      - scope: A15/04-transfer
+        meaning: 'the number of groups of the squarefree order n, as f(n)'
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -6585,6 +6587,9 @@ symbols:
         meaning: 'the sum of the Möbius function \mu(n) over n at most x, as M(x)'
       - scope: N23/07-hypergeometric-functions
         meaning: 'the arithmetic-geometric mean of two positive numbers, as M(\alpha, \beta); with three arguments, the confluent function of Kummer, as M(a, c, z)'
+      - scope: A15/04-transfer
+        meaning: 'the Schur multiplier of a perfect group G, as M(G)'
+        concept: schur-multiplier
   # D3 Graph Theory, Chapter 7
   - latex: '\operatorname{ch}(.)'
     meaning: the choice number of the graph G, the least k such that G is k-choosable
@@ -11109,6 +11114,9 @@ symbols:
       - scope: N15/04-pseudoconvexity
         meaning: 'the plurisubharmonic hull of a compact set K in \Omega, as \hat K_\Omega^{\mathrm{psh}}'
         concept: plurisubharmonic-hull
+      - scope: A15/04-transfer
+        meaning: 'the group of the universal central extension of a perfect group G, as \hat G'
+        concept: universal-central-extension
       - scope: N15/10-stein-manifolds
         meaning: 'the holomorphically convex hull of a compact set K in a complex manifold X, as \hat K_X'
   - latex: '\Omega_{.}'
@@ -20767,27 +20775,6 @@ symbols:
     meaning: the ideal sheaf of the analytic set A
     concept: ideal-sheaf-analytic-set
     volume: N15
-  # N15 Several Complex Variables, Chapter 10
-  - latex: '\mathcal{E}^{p, q}'
-    meaning: 'the sheaf of the smooth forms of type (p, q) on a complex manifold'
-    volume: N15
-  - latex: '\Omega^p'
-    meaning: 'the sheaf of the holomorphic forms of degree p on a complex manifold'
-    volume: N15
-  - latex: 'H^{p, q}(X)'
-    meaning: 'the Dolbeault cohomology of a complex manifold X, the closed forms of type (p, q) modulo the exact ones for \bar\partial'
-    concept: dolbeault-cohomology
-    volume: N15
-  - latex: '\lvert s \rvert_\nu'
-    meaning: 'the size of a section s near K_\nu, by its coefficients for fixed generators'
-    volume: N15
-  - latex: '\mathcal{O}^\ast'
-    meaning: 'the sheaf of the holomorphic functions without zeros'
-    volume: N15
-  # N15 Several Complex Variables, Chapter 6
-  - latex: 'g_{ij}'
-    meaning: 'the holomorphic function on the overlap of two sets of a cover, the difference m_i - m_j or the quotient f_i / f_j of local data'
-    volume: N15
   # G16 Symplectic Geometry, Chapter 12
   - latex: '\operatorname{crit}^*(.)'
     meaning: 'the least number of critical points of a Morse function, as crit^*(M)'
@@ -20815,3 +20802,32 @@ symbols:
   - latex: 'a^{\#}'
     meaning: 'the curve of a symbol a with jumps, closed by a segment at each jump'
     volume: N24
+  # A15 Finite Group Theory, Chapter 4
+  - latex: 'V_{. \to .}'
+    meaning: 'the transfer, a homomorphism from a group G to H/H'' for a subgroup H of finite index, as V_{G \to H}'
+    concept: transfer-homomorphism
+    volume: A15
+  - latex: 'O^p(.)'
+    meaning: 'the subgroup of a finite group G that the elements of order prime to p generate, as O^p(G)'
+    volume: A15
+  # N15 Several Complex Variables, Chapter 10
+  - latex: '\mathcal{E}^{p, q}'
+    meaning: 'the sheaf of the smooth forms of type (p, q) on a complex manifold'
+    volume: N15
+  - latex: '\Omega^p'
+    meaning: 'the sheaf of the holomorphic forms of degree p on a complex manifold'
+    volume: N15
+  - latex: 'H^{p, q}(X)'
+    meaning: 'the Dolbeault cohomology of a complex manifold X, the closed forms of type (p, q) modulo the exact ones for \bar\partial'
+    concept: dolbeault-cohomology
+    volume: N15
+  - latex: '\lvert s \rvert_\nu'
+    meaning: 'the size of a section s near K_\nu, by its coefficients for fixed generators'
+    volume: N15
+  - latex: '\mathcal{O}^\ast'
+    meaning: 'the sheaf of the holomorphic functions without zeros'
+    volume: N15
+  # N15 Several Complex Variables, Chapter 6
+  - latex: 'g_{ij}'
+    meaning: 'the holomorphic function on the overlap of two sets of a cover, the difference m_i - m_j or the quotient f_i / f_j of local data'
+    volume: N15
