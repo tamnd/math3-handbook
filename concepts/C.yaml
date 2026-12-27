@@ -7486,3 +7486,69 @@
   home: C7/08-matroids/08-mati-weighted
   prerequisites: [matroid-intersection, matroid-base]
   mathlib: none
+
+# C7 Chapter 9 Submodular functions
+- id: submodular-function
+  term:
+    en: submodular function
+    vi: hàm dưới môđun
+  forms:
+    en: [submodular functions]
+    vi: [các hàm dưới môđun]
+  home: C7/09-submodular-functions/02-subm-submodular
+  prerequisites: []
+  mathlib: none
+- id: base-polytope
+  term:
+    en: base polytope
+    vi: đa diện cơ sở
+  forms:
+    en: [base polytopes]
+    vi: [các đa diện cơ sở]
+  home: C7/09-submodular-functions/03-subm-base
+  prerequisites: [submodular-function, polytope]
+  mathlib: none
+- id: polymatroid
+  term:
+    en: polymatroid
+    vi: polymatroid
+  forms:
+    en: [polymatroids]
+    vi: [các polymatroid]
+  home: C7/09-submodular-functions/03-subm-base
+  prerequisites: [submodular-function]
+  mathlib: none
+- id: lovasz-extension
+  term:
+    en: Lovász extension
+    vi: mở rộng Lovász
+  forms:
+    en: [Lovász extensions]
+    vi: [các mở rộng Lovász]
+  home: C7/09-submodular-functions/04-subm-lovasz-extension
+  prerequisites: [submodular-function, convex-function-rn]
+  mathlib: none
+- id: submodular-function-minimization
+  term:
+    en: submodular function minimization
+    vi: cực tiểu hóa hàm dưới môđun
+  home: C7/09-submodular-functions/05-subm-minimization
+  prerequisites: [submodular-function, base-polytope]
+  mathlib: none
+- id: minimum-norm-point
+  term:
+    en: minimum norm point
+    vi: điểm có chuẩn nhỏ nhất
+  forms:
+    en: [minimum norm points]
+    vi: [các điểm có chuẩn nhỏ nhất]
+  home: C7/09-submodular-functions/06-subm-minimum-norm
+  prerequisites: [base-polytope]
+  mathlib: none
+- id: discrete-separation-theorem
+  term:
+    en: discrete separation theorem
+    vi: định lý tách rời rạc
+  home: C7/09-submodular-functions/07-subm-two
+  prerequisites: [submodular-function]
+  mathlib: none

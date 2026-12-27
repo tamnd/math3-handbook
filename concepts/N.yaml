@@ -15762,3 +15762,143 @@
   home: N24/05-boundary-integral-equations/08-layr-neumann-poincare
   prerequisites: [neumann-poincare-operator, single-layer-potential, inner-product]
   mathlib: none
+- id: polydisc
+  term:
+    en: polydisc
+    vi: đa đĩa
+  forms:
+    en: [polydiscs, bidisc, bidiscs]
+    vi: [các đa đĩa]
+  home: N15/01-holomorphic-functions/02-hsev-space
+  prerequisites: [metric-open-set]
+  mathlib: none
+- id: distinguished-boundary
+  term:
+    en: distinguished boundary
+    vi: biên đặc biệt
+  forms:
+    en: [distinguished boundaries]
+    vi: []
+  home: N15/01-holomorphic-functions/02-hsev-space
+  prerequisites: [polydisc]
+  mathlib: none
+- id: holomorphic-function-several
+  term:
+    en: holomorphic function of several variables
+    vi: hàm chỉnh hình nhiều biến
+  forms:
+    en: [holomorphic functions of several variables]
+    vi: [các hàm chỉnh hình nhiều biến]
+  home: N15/01-holomorphic-functions/03-hsev-cauchy
+  prerequisites: [holomorphic-function, wirtinger-derivatives, total-derivative]
+  mathlib: none
+- id: biholomorphic-domains
+  term:
+    en: biholomorphic domains
+    vi: các miền song chỉnh hình với nhau
+  forms:
+    en: []
+    vi: []
+  home: N15/01-holomorphic-functions/06-hsev-maps
+  prerequisites: [holomorphic-function-several]
+  mathlib: none
+- id: form-of-type-pq
+  term:
+    en: 'form of type $(p, q)$'
+    vi: 'dạng kiểu $(p, q)$'
+  forms:
+    en: ["forms of type $(p, q)$"]
+    vi: ["các dạng kiểu $(p, q)$"]
+  home: N15/01-holomorphic-functions/07-hsev-forms
+  prerequisites: [wedge-product, exterior-derivative, holomorphic-function-several]
+  mathlib: none
+- id: dbar-equation
+  term:
+    en: '$\bar\partial$-equation'
+    vi: 'phương trình $\bar\partial$'
+  forms:
+    en: ['$\bar\partial$-equations']
+    vi: []
+  home: N15/01-holomorphic-functions/07-hsev-forms
+  prerequisites: [form-of-type-pq, closed-form]
+  mathlib: none
+- id: cartan-uniqueness-theorem
+  term:
+    en: "Cartan's uniqueness theorem"
+    vi: định lý duy nhất Cartan
+  forms:
+    en: [uniqueness theorem of Cartan]
+    vi: [định lý duy nhất của Cartan]
+  home: N15/01-holomorphic-functions/08-hsev-ball
+  prerequisites: [holomorphic-function-several]
+  mathlib: none
+- id: circular-domain
+  term:
+    en: circular domain
+    vi: miền tròn
+  forms:
+    en: [circular domains]
+    vi: [các miền tròn]
+  home: N15/01-holomorphic-functions/08-hsev-ball
+  prerequisites: [holomorphic-function-several]
+# N15 Several Complex Variables, Chapter 7
+- id: ring-of-holomorphic-germs
+  term:
+    en: ring of germs of holomorphic functions
+    vi: vành các mầm hàm chỉnh hình
+  forms:
+    en: [rings of germs of holomorphic functions]
+    vi: [các vành mầm hàm chỉnh hình]
+  home: N15/07-weierstrass-preparation/02-wprp-germs
+  prerequisites: [germ, local-ring, integral-domain]
+  mathlib: none
+- id: regular-germ-order
+  term:
+    en: germ regular in a variable
+    vi: mầm chính quy theo một biến
+  forms:
+    en: [germs regular in a variable]
+    vi: [các mầm chính quy theo một biến]
+  home: N15/07-weierstrass-preparation/02-wprp-germs
+  prerequisites: [ring-of-holomorphic-germs]
+  mathlib: none
+- id: weierstrass-polynomial
+  term:
+    en: Weierstrass polynomial
+    vi: đa thức Weierstrass
+  forms:
+    en: [Weierstrass polynomials]
+    vi: [các đa thức Weierstrass]
+  home: N15/07-weierstrass-preparation/03-wprp-preparation
+  prerequisites: [ring-of-holomorphic-germs]
+  mathlib: none
+- id: weierstrass-preparation-theorem
+  term:
+    en: Weierstrass preparation theorem
+    vi: định lý chuẩn bị Weierstrass
+  forms:
+    en: [preparation theorem]
+    vi: [định lý chuẩn bị]
+  home: N15/07-weierstrass-preparation/03-wprp-preparation
+  prerequisites: [weierstrass-polynomial, regular-germ-order]
+  mathlib: none
+- id: weierstrass-division-analytic
+  term:
+    en: Weierstrass division for germs
+    vi: phép chia Weierstrass cho mầm
+  forms:
+    en: [division for germs]
+    vi: [phép chia cho mầm]
+  home: N15/07-weierstrass-preparation/04-wprp-division
+  prerequisites: [weierstrass-polynomial, weierstrass-preparation-theorem]
+  mathlib: none
+- id: puiseux-series
+  term:
+    en: Puiseux series
+    vi: chuỗi Puiseux
+  forms:
+    en: [convergent Puiseux series]
+    vi: [các chuỗi Puiseux]
+  home: N15/07-weierstrass-preparation/07-wprp-puiseux
+  prerequisites: [weierstrass-polynomial, polynomial-discriminant]
+  mathlib: none

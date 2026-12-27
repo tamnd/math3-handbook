@@ -1,0 +1,11 @@
+key: frank1982
+type: chapter
+authors: [András Frank]
+title: An algorithm for submodular functions on graphs
+booktitle: Bonn Workshop on Combinatorial Optimization (North-Holland Mathematics Studies, Annals of Discrete Mathematics)
+publisher: North-Holland
+year: 1982
+pages: 97-120
+doi: 10.1016/S0304-0208(08)72446-0
+open: false
+note: The paper of Frank to which the discrete separation theorem is credited.

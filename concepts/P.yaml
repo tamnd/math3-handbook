@@ -6073,6 +6073,70 @@
     vi: công thức Clark-Ocone
   home: P6/08-martingale-representation/05-mrep-clark-ocone
   prerequisites: [malliavin-derivative, ito-representation-theorem, conditional-expectation, ito-formula]
+# P6 Stochastic Calculus, Chapter 9
+- id: local-time
+  term:
+    en: local time
+    vi: thời gian địa phương
+  forms:
+    en: [local times]
+    vi: []
+  home: P6/09-local-time/02-ltim-tanaka
+  prerequisites: [continuous-semimartingale, ito-integral, quadratic-variation-process]
+- id: tanaka-formula
+  term:
+    en: Tanaka's formula
+    vi: công thức Tanaka
+  forms:
+    en: []
+    vi: []
+  home: P6/09-local-time/02-ltim-tanaka
+  prerequisites: [local-time, ito-integral]
+- id: ito-tanaka-formula
+  term:
+    en: Itô-Tanaka formula
+    vi: công thức Itô-Tanaka
+  forms:
+    en: []
+    vi: []
+  home: P6/09-local-time/03-ltim-ito-tanaka
+  prerequisites: [tanaka-formula, convex-function, ito-formula]
+- id: occupation-times-formula
+  term:
+    en: occupation times formula
+    vi: công thức thời gian lưu trú
+  forms:
+    en: []
+    vi: []
+  home: P6/09-local-time/04-ltim-occupation
+  prerequisites: [local-time, quadratic-variation-process]
+- id: skorokhod-reflection-lemma
+  term:
+    en: Skorokhod's reflection lemma
+    vi: bổ đề phản xạ Skorokhod
+  forms:
+    en: []
+    vi: []
+  home: P6/09-local-time/06-ltim-levy
+  prerequisites: [continuous-function]
+- id: reflected-brownian-motion
+  term:
+    en: reflected Brownian motion
+    vi: chuyển động Brown phản xạ
+  forms:
+    en: [reflected Brownian motions]
+    vi: []
+  home: P6/09-local-time/06-ltim-levy
+  prerequisites: [brownian-motion, skorokhod-reflection-lemma, local-time]
+- id: ray-knight-theorem
+  term:
+    en: Ray-Knight theorem
+    vi: định lý Ray-Knight
+  forms:
+    en: [Ray-Knight theorems]
+    vi: []
+  home: P6/09-local-time/08-ltim-ray-knight
+  prerequisites: [local-time, squared-bessel-process, hitting-time]
 # P7 Mathematical Statistics, Chapter 5
 - id: z-estimator
   term:
