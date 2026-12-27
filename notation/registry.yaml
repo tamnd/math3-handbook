@@ -2210,6 +2210,8 @@ symbols:
     local:
       - scope: C3/03-lu-cholesky
         meaning: the bound of Wilkinson for the growth factor of complete pivoting, as f(n)
+      - scope: A15/04-transfer
+        meaning: 'the number of groups of the squarefree order n, as f(n)'
       - scope: C5/08-mixture-models
         meaning: the density of a mixture, or the normal density
       - scope: D4/03-second-moment
@@ -6490,6 +6492,9 @@ symbols:
         meaning: 'the sum of the Möbius function \mu(n) over n at most x, as M(x)'
       - scope: N23/07-hypergeometric-functions
         meaning: 'the arithmetic-geometric mean of two positive numbers, as M(\alpha, \beta); with three arguments, the confluent function of Kummer, as M(a, c, z)'
+      - scope: A15/04-transfer
+        meaning: 'the Schur multiplier of a perfect group G, as M(G)'
+        concept: schur-multiplier
   # D3 Graph Theory, Chapter 7
   - latex: '\operatorname{ch}(.)'
     meaning: the choice number of the graph G, the least k such that G is k-choosable
@@ -10939,6 +10944,9 @@ symbols:
         meaning: the dual group of a finite abelian group G, its characters under multiplication, as \hat G
       - scope: N8/10-pontryagin-duality
         meaning: the dual group of a locally compact abelian group G, as \hat G
+      - scope: A15/04-transfer
+        meaning: 'the group of the universal central extension of a perfect group G, as \hat G'
+        concept: universal-central-extension
       - scope: N8/12-applications-to-differential-equations
         meaning: the Fourier transform of a function or of a tempered distribution, in the space variable x only when there is also a time
       - scope: A7/08-completion-artin-rees
@@ -20435,4 +20443,12 @@ symbols:
   - latex: '\mathcal{X}_i'
     meaning: 'the set of the p_i-complements of a solvable group'
     concept: hall-subgroup
+    volume: A15
+  # A15 Finite Group Theory, Chapter 4
+  - latex: 'V_{. \to .}'
+    meaning: 'the transfer, a homomorphism from a group G to H/H'' for a subgroup H of finite index, as V_{G \to H}'
+    concept: transfer-homomorphism
+    volume: A15
+  - latex: 'O^p(.)'
+    meaning: 'the subgroup of a finite group G that the elements of order prime to p generate, as O^p(G)'
     volume: A15
