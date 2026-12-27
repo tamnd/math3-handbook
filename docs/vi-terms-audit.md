@@ -6490,3 +6490,84 @@ Terms that the plan homes, by chapter:
 | 12 | ordinal collapsing function; Bachmann-Howard ordinal; Π¹₁ comprehension | hàm thu gọn số thứ tự; số thứ tự Bachmann-Howard; tiên đề nội hàm Π¹₁ |
 
 Volumes named in the front and back matter: F2 Logic; F3 Lý thuyết tập hợp; F5 Tính toán được; F7 Lý thuyết kiểu; F8 Lý thuyết mô hình; F9 Phương pháp forcing; F16 Bản số lớn và các mô hình trong; F20 Toán học đảo ngược; F22 Khai thác chứng minh; D17 Lý thuyết Ramsey; D24 Độ phức tạp mạch và chứng minh.
+
+### 5.51 Several complex variables (N15)
+
+These words were decided from the plan (docs/plan/88_n15.md) and compared with the registry and with the Vietnamese pages of N5, N7, N9, N12, G4, G6, G7, G13, A7 and A10. They hold for the whole volume. The words of those volumes stay: hàm chỉnh hình (holomorphic function), hàm phân hình (meromorphic function), ánh xạ song chỉnh hình (biholomorphic map), hàm điều hòa dưới (subharmonic function), toán tử Dolbeault (Dolbeault operator), dạng kiểu (1, 0) (form of type (1, 0)), hàm vét cạn (exhaustion function), hàm làm trơn (mollifier), bó (sheaf), mầm (germ), bó mạch lạc (coherent sheaf), bó iđêan (sheaf of ideals), phủ rẽ nhánh (branched covering), giải thức (resolution), môđun syzygy (syzygy module) and biệt thức (discriminant). When a chapter makes a word a registry concept, the registry term rules. The title of the volume is Hàm nhiều biến phức.
+
+These words have no firm source and wait for a native reader (#2560): polydisc, distinguished boundary, domain of holomorphy, domain of existence, circular domain, tube domain, plurisubharmonic, pseudoconvex, analytic polyhedron, Runge pair, CR function, tangential Cauchy-Riemann equations, multiplier ideal, peak function and least solution. The first use of each in the volume has the English word in brackets.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| disc; ball; polydisc | đĩa; hình cầu; đa đĩa |
+| distinguished boundary; torus of a polydisc | biên đặc biệt; hình xuyến của đa đĩa |
+| domain; open set | miền (connected and not empty); tập mở |
+| domain of holomorphy; domain of existence | miền chỉnh hình; miền tồn tại của một hàm |
+| to extend; extension; extension theorem | thác triển, sự thác triển, định lý thác triển, as in N5 and N13. Mở rộng is the extension of a field or of a group |
+| hull (holomorphic, polynomial, plurisubharmonic) | bao, as in bao lồi: bao lồi chỉnh hình, bao đa thức, bao đa điều hòa dưới |
+| plurisubharmonic; pluriharmonic | đa điều hòa dưới; đa điều hòa. Hàm song điều hòa is the biharmonic function of N9 |
+| pseudoconvex; strongly pseudoconvex | giả lồi; giả lồi mạnh |
+| defining function of a boundary | hàm xác định của biên |
+| shell; annulus | vỏ cầu; hình vành khăn |
+| weight | trọng: không gian L² với trọng e^{-φ}. Trọng số is the weight of an edge or of a sum |
+| least solution (of the ∂̄-equation) | nghiệm có chuẩn nhỏ nhất |
+| kernel (Bergman); kernel (of a map) | nhân Bergman, as nhân Poisson; hạt nhân. The space with a reproducing kernel of C5 has hạch tái sinh, and the text of 11.2 names both words once |
+| cut-off function; peak function | hàm cắt; hàm đỉnh |
+| ring of germs; order of a germ; germ regular in z_n | vành các mầm; cấp của mầm; mầm chính quy theo z_n |
+| preparation theorem; division theorem | định lý chuẩn bị; định lý chia |
+| unit; factorial ring; Noetherian ring | phần tử khả nghịch; vành phân tích duy nhất; vành Noether, as in A4 and A7 |
+| analytic set | tập giải tích phức at the definition, then tập giải tích. The analytic set of F9 is tập giải tích of descriptive set theory, and the text says so once |
+| irreducible; irreducible component | bất khả quy; thành phần bất khả quy |
+| number of sheets | số tờ của phủ |
+| zero set; pole; order of a zero | tập không điểm; cực điểm; cấp của không điểm |
+| finite map; proper map; fiber | ánh xạ hữu hạn; ánh xạ riêng; thớ |
+| sheaf of relations; of finite type | bó các quan hệ; kiểu hữu hạn |
+| global section; stalk | lát cắt toàn cục; thớ của bó, as in F6 |
+| box; slab | hộp; lát |
+| Stein manifold; principle of Oka | đa tạp Stein; nguyên lý Oka |
+| hypersurface; complex tangent space | siêu mặt; không gian tiếp xúc phức |
+| moment (of a function on a circle) | mômen |
+| slice (of a domain) | lát cắt của miền. A section of a sheaf is lát cắt too, so a sentence that has both writes miền con Ω_t for the slice |
+| logarithmic capacity | dung lượng lôgarit. Dung tích is the word of S7 for vessels |
+| sharp (constant) | tốt nhất: hằng số tốt nhất |
+| the planned volumes G15, G29 and N50 | các cuốn sách dự kiến G15, G29 và N50 |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | polydisc; distinguished boundary; circular domain | đa đĩa; biên đặc biệt; miền tròn |
+| 1 | holomorphic function of several variables; biholomorphic domains | hàm chỉnh hình nhiều biến; các miền song chỉnh hình với nhau |
+| 1 | form of type (p, q); ∂̄-equation; Cartan's uniqueness theorem | dạng kiểu (p, q); phương trình ∂̄; định lý duy nhất Cartan |
+| 2 | Hartogs figure; Hartogs' extension theorem | hình Hartogs; định lý thác triển Hartogs |
+| 2 | Reinhardt domain; logarithmically convex Reinhardt domain | miền Reinhardt; miền Reinhardt lồi lôgarit |
+| 2 | Cauchy transform of a function on the plane; Cauchy-Pompeiu formula; Dolbeault-Grothendieck lemma | biến đổi Cauchy của hàm trên mặt phẳng; công thức Cauchy-Pompeiu; bổ đề Dolbeault-Grothendieck |
+| 3 | domain of holomorphy; domain of existence; Hartogs triangle | miền chỉnh hình; miền tồn tại; tam giác Hartogs |
+| 3 | holomorphically convex hull; holomorphically convex domain; polynomially convex set | bao lồi chỉnh hình; miền lồi chỉnh hình; tập lồi đa thức |
+| 3 | Cartan-Thullen theorem; analytic polyhedron | định lý Cartan-Thullen; khối đa diện giải tích |
+| 4 | plurisubharmonic function; plurisubharmonic hull; Levi form | hàm đa điều hòa dưới; bao đa điều hòa dưới; dạng Levi |
+| 4 | pseudoconvex domain; strongly pseudoconvex domain; continuity principle for discs | miền giả lồi; miền giả lồi mạnh; nguyên lý liên tục cho các đĩa |
+| 4 | tube domain; Hartogs domain of a function; defining function of a boundary | miền ống; miền Hartogs của một hàm; hàm xác định của biên |
+| 4 | Hartogs' theorem on separate analyticity | định lý Hartogs về tính giải tích theo từng biến |
+| 5 | weighted L² space of forms; Hörmander's L² theorem | không gian L² có trọng của các dạng; định lý L² của Hörmander |
+| 5 | Friedrichs' lemma on commutators; basic identity for the ∂̄-complex; minimal solution of the ∂̄-equation | bổ đề Friedrichs về hoán tử; đồng nhất thức cơ bản cho phức ∂̄; nghiệm có chuẩn nhỏ nhất của phương trình ∂̄ |
+| 6 | Levi problem; Behnke-Stein theorem on unions | bài toán Levi; định lý Behnke-Stein về hợp tăng |
+| 6 | Runge pair of domains; Oka-Weil theorem | cặp miền Runge; định lý Oka-Weil |
+| 6 | first Cousin problem; second Cousin problem | bài toán Cousin thứ nhất; bài toán Cousin thứ hai |
+| 7 | ring of germs of holomorphic functions; germ regular in a variable | vành các mầm hàm chỉnh hình; mầm chính quy theo một biến |
+| 7 | Weierstrass polynomial; Weierstrass preparation theorem; Weierstrass division for germs; Puiseux series | đa thức Weierstrass; định lý chuẩn bị Weierstrass; phép chia Weierstrass cho mầm; chuỗi Puiseux |
+| 8 | complex analytic set; irreducible germ of an analytic set; regular point of an analytic set | tập giải tích phức; mầm bất khả quy của tập giải tích; điểm chính quy của tập giải tích |
+| 8 | local parametrization theorem; dimension of an analytic set; finite holomorphic map | định lý tham số hóa địa phương; số chiều của tập giải tích; ánh xạ chỉnh hình hữu hạn |
+| 8 | Rückert's Nullstellensatz; Chow's theorem on analytic sets | định lý không điểm Rückert; định lý Chow về tập giải tích |
+| 9 | coherent analytic sheaf; sheaf of relations; ideal sheaf of an analytic set; complex space | bó giải tích mạch lạc; bó các quan hệ; bó iđêan của tập giải tích; không gian phức |
+| 9 | Oka's coherence theorem; Cartan's coherence theorem | định lý mạch lạc Oka; định lý mạch lạc Cartan |
+| 10 | complex manifold; Stein manifold; Dolbeault cohomology | đa tạp phức; đa tạp Stein; đối đồng điều Dolbeault |
+| 10 | Cartan's theorem A; Cartan's theorem B; Cartan's lemma on holomorphic matrices; Oka principle | định lý A của Cartan; định lý B của Cartan; bổ đề Cartan về ma trận chỉnh hình; nguyên lý Oka |
+| 11 | Bergman space; Bergman kernel; Bergman metric; Bergman projection | không gian Bergman; nhân Bergman; mêtric Bergman; phép chiếu Bergman |
+| 11 | real hypersurface with its CR structure; CR function; tangential Cauchy-Riemann equations; Lewy's extension theorem | siêu mặt thực với cấu trúc CR; hàm CR; phương trình Cauchy-Riemann tiếp xúc; định lý thác triển Lewy |
+| 12 | Ohsawa-Takegoshi theorem; logarithmic capacity with respect to a point; Suita conjecture | định lý Ohsawa-Takegoshi; dung lượng lôgarit đối với một điểm; giả thuyết Suita |
+| 12 | Lelong number; multiplier ideal sheaf; Demailly's approximation; Siu's semicontinuity theorem | số Lelong; bó iđêan nhân tử; xấp xỉ Demailly; định lý nửa liên tục Siu |
+
+Volumes named in the front and back matter: the titles of N5, N7, N9, N20, G4, G6, G13, A7 and A10 are those of their Vietnamese pages. G14, G15, G29 and N50 are planned volumes: G14 Đối đồng điều của lược đồ; G15 Hình học phức; G29 Kỳ dị; N50 Lý thuyết đa thế vị và phương trình Monge-Ampère phức.
