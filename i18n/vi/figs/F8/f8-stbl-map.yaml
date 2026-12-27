@@ -1,0 +1,16 @@
+# The labels of figs/F8/f8-stbl-map.py in Vietnamese.
+'infinite sets': 'tập vô hạn'
+'vector spaces': '{\scriptsize không gian vectơ}'
+'separably closed fields': 'trường đóng tách được'
+'random graph': 'đồ thị ngẫu nhiên'
+'pseudofinite fields': 'trường giả hữu hạn'
+'field $\mathbb{Q}$': 'trường $\mathbb{Q}$'
+'no independence property': 'không có tính chất độc lập'
+'independence property': 'có tính chất độc lập'
+'no strict': 'không có tính chất'
+'order property': 'thứ tự chặt'
+'strict': 'có tính chất'
+'stable': 'ổn định'
+'ω-stable': 'ω-ổn định'
+alt:
+  f8-stbl-map: "Một bảng có hai cột và hai hàng. Ô trên bên trái là các lý thuyết ổn định, trong đó các lý thuyết omega-ổn định ở trong một khung nhỏ: tập vô hạn, không gian vectơ, trường đóng đại số. Bên ngoài khung nhỏ là các số nguyên với phép cộng và các trường đóng tách được. Ô trên bên phải là đồ thị ngẫu nhiên và các trường giả hữu hạn. Ô dưới bên trái là thứ tự trù mật và trường có thứ tự của các số thực. Ô dưới bên phải là số học và trường các số hữu tỉ."

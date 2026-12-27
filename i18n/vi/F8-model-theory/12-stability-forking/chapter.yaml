@@ -1,0 +1,9 @@
+title: "Tính ổn định và sự rẽ nhánh"
+budget: 42
+concepts: [order-property, stable-formula, stable-theory, phi-type, definable-type, heir-of-type, coheir-of-type, dividing-formula, forking, nonforking-independence, independence-property, strict-order-property]
+figures: [f8-stbl-opening, f8-stbl-tree, f8-stbl-circle, f8-stbl-definable, f8-stbl-heir, f8-stbl-dividing, f8-stbl-independence, f8-stbl-map, f8-stbl-good]
+sources: [shelah1969, shelah1971b, shelah1990, lascarpoizat1979, kimpillay1997, kim1998, poizat2000, pillay2003, casanovas2007, chernikov2015, tentziegler2012, laskowski1992, simon2015, casanovas2011, hrushovski2012, breuillardgreentao2012, malliarisshelah2014, chernikovstarchenko2018, conantfreitagterry2026, chatzidakis2009, robinson1949, mathlib2026]
+source: content/F8-model-theory/12-stability-forking/chapter.yaml
+source_hash: "7483de59"
+translator: agent
+reviewed_by: ""

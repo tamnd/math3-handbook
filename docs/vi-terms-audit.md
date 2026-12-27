@@ -6520,6 +6520,9 @@ Words that need a choice:
 | to stretch (a sequence of indiscernibles); careful extension; constructed set | kéo dãn; mở rộng cẩn thận; tập được dựng |
 | division ring; incidence relation; full model; threshold | vành chia; quan hệ liên thuộc; mô hình đầy; ngưỡng |
 | abstract elementary class; copy (of a tuple, a pair or a chain) | lớp sơ cấp trừu tượng; bản sao |
+| to shatter (a set); neighbor (of a vertex); half graph | phá vỡ hoàn toàn; đỉnh kề; nửa đồ thị |
+| staircase (in a picture); small doubling | hình bậc thang; hệ số nhân đôi nhỏ |
+| normality (of forking); distal structure | tính chuẩn tắc; cấu trúc distal |
 
 Terms that the plan homes, by chapter:
 
