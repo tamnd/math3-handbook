@@ -24,7 +24,7 @@ Khi học xong cuốn sách, bạn có thể:
 - nói một hàm một chiều là gì, chứng minh định lý Goldreich-Levin, và dựng các bộ sinh, các hàm và các hoán vị mà không kẻ tấn công hiệu quả nào phân biệt được với các đối tượng ngẫu nhiên;
 - chứng minh rằng chế độ bộ đếm an toàn trước tấn công bản rõ chọn trước, giải thích từng bước của AES, và phá một sơ đồ có trả lời về lỗi độn;
 - dựng các mã xác thực thông điệp từ các hàm và từ các đa thức, chứng minh định lý Merkle-Damgård, và kết hợp mã hóa với xác thực;
-- liệt kê những cách mà RSA thô thất bại, chứng minh định lý Wiener, và chứng minh rằng một dạng có độn hoặc có băm là an toàn trong mô hình tiên tri ngẫu nhiên;
+- liệt kê những cách mà RSA sách giáo khoa thất bại, chứng minh định lý Wiener, và chứng minh rằng một dạng có độn hoặc có băm là an toàn trong mô hình tiên tri ngẫu nhiên;
 - so sánh ba bài toán Diffie-Hellman, chứng minh rằng ElGamal an toàn dưới giả thiết của bài toán quyết định, và chứng minh cận dưới cho các thuật toán tổng quát;
 - chọn một đường cong eliptic an toàn, phá một đường cong dị thường và một đường cong có bậc nhúng nhỏ, và dựng từ một cặp ghép một phép mã hóa dùng tên làm khóa;
 - định nghĩa chữ ký số, chứng minh sự an toàn của chữ ký Lamport, chữ ký băm toàn miền và chữ ký Schnorr, và giải thích cuộc trao đổi mở đầu một kết nối web;
@@ -90,7 +90,7 @@ Trong Chương 5, $N = pq$ là một môđun RSA. Trong các Chương 6, 8 và 9
 
 Phần I, các Chương 1 đến 4, nói về khóa bí mật. Chương 1 định nghĩa sự an toàn bằng các trò chơi, chứng minh định lý Shannon về đệm dùng một lần, và giới thiệu các chứng minh bằng quy dẫn. Chương 2 bắt đầu từ các hàm một chiều và dựng các bộ sinh, các hàm và các hoán vị giả ngẫu nhiên, cho đến định lý Luby-Rackoff. Chương 3 mã hóa nhiều thông điệp bằng một khóa, giải thích AES và các chế độ của nó, và trình bày các cuộc tấn công đầu tiên vào các giao thức có thật. Chương 4 xét các mã xác thực, hàm băm, cây Merkle và mô hình tiên tri ngẫu nhiên, và ghép mã hóa với xác thực.
 
-Phần II, các Chương 5 đến 7, nói về khóa công khai. Chương 5 định nghĩa mã hóa khóa công khai, chỉ ra RSA thô thất bại thế nào, và chứng minh sự an toàn của các dạng có độn và có băm. Chương 6 xét các bài toán Diffie-Hellman, phép mã hóa ElGamal và phép mã hóa Cramer-Shoup, và cận dưới cho các thuật toán tổng quát. Chương 7 chọn các đường cong eliptic, tấn công các đường cong yếu, và dùng cặp ghép để biến một cái tên thành một khóa công khai.
+Phần II, các Chương 5 đến 7, nói về khóa công khai. Chương 5 định nghĩa mã hóa khóa công khai, chỉ ra RSA sách giáo khoa thất bại thế nào, và chứng minh sự an toàn của các dạng có độn và có băm. Chương 6 xét các bài toán Diffie-Hellman, phép mã hóa ElGamal và phép mã hóa Cramer-Shoup, và cận dưới cho các thuật toán tổng quát. Chương 7 chọn các đường cong eliptic, tấn công các đường cong yếu, và dùng cặp ghép để biến một cái tên thành một khóa công khai.
 
 Phần III, các Chương 8 và 9, nói về chữ ký và chứng minh. Chương 8 dựng chữ ký từ hàm một chiều, từ RSA và từ lôgarit rời rạc, và giải thích các chứng chỉ. Chương 9 định nghĩa chứng minh không tiết lộ tri thức bằng một bộ mô phỏng, chứng minh rằng bài toán tô 3 màu có một chứng minh như vậy, và biến các cuộc đối thoại thành các chứng minh ngắn không cần đối thoại.
 

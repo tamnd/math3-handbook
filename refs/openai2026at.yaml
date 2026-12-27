@@ -1,0 +1,11 @@
+key: openai2026at
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "Product-projection localization and the QAC0 parity lower bound"
+series: "Preprint of September 24, 2026"
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Product-projection-localization-and-the-QAC0-parity-lower-bound-September-24-2026/paper.pdf
+open: true
+note: Claims that quantum circuits of constant depth with polynomially many qubits, arbitrary gates on one qubit and Toffoli gates of any arity do not compute the parity of their input. Not refereed.

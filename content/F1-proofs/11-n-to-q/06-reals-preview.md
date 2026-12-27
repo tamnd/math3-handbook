@@ -16,7 +16,7 @@ The rational numbers have properties 1 and 2 and fail property 3. In $\mathbb{R}
 
 ## Two ways to build ℝ
 
-N1 builds a complete ordered field from $\mathbb{Q}$ in two ways (@sec:constructions-of-r), and both use the tools of this volume.
+N1 outlines two ways to build a complete ordered field from $\mathbb{Q}$ (@sec:constructions-of-r), and both use the tools of this volume.
 
 A Dedekind cut (@def:reals-dedekind-cut) is a nonempty set of rationals, not all of $\mathbb{Q}$, that contains each rational below each of its elements and has no greatest element. The set $A$ together with the negative rationals is a cut, and it stands for $\sqrt2$. A real number is a cut, the order is the inclusion of sets, and the least upper bound of a set of cuts is their union. So the real numbers are sets of rationals, and completeness comes from the union of Chapter 4.
 
