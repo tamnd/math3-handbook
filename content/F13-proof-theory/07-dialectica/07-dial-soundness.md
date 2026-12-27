@@ -2,7 +2,7 @@
 title: Each proof has its term
 ---
 
-The formula $A^D$ claims that a witness exists. We now show that a proof of $A$ provides one, as a term of System T. And the check that the witness is good needs no logic of quantifiers at all. It needs only calculations with terms, and induction for formulas that one can compute.
+The formula $A^D$ claims that a witness exists. We now show that a proof of $A$ provides one, as a term of System T. To check that the witness is good we need no quantifiers. Calculations with terms are enough, and induction for formulas that one can compute.
 
 ## A theory of equations
 
@@ -69,11 +69,11 @@ $$ S_i(0, y) = s_i(y) , \qquad S_i(S x, y) = \operatorname{if} \bigl( \chi_{(A_i
 This is a recursion for the function $\lambda y . \, S_i(x, y)$, so its terms exist by @lem:dial-lists. Let $G(x, y)$ be the formula $\bigwedge_i (A_i)_D(u_i, S_i(x, y)) \rightarrow A_D(U(x), y, x)$. We have $\mathsf{T} \vdash G(0, y)$ by the first premise. We show $G(x, p(x, U(x), y)) \rightarrow G(S x, y)$. Let all $(A_i)_D(u_i, S_i(S x, y))$ hold. By @lem:dial-contraction, all $(A_i)_D(u_i, r_i(x, U(x), y))$ and all $(A_i)_D(u_i, S_i(x, p(x, U(x), y)))$ hold. The second group and $G(x, p(x, U(x), y))$ give $A_D(U(x), p(x, U(x), y), x)$. With the first group the second premise gives $A_D(g(x, U(x)), y, S x)$. This is $G(S x, y)$. By @lem:dial-parameter $\mathsf{T} \vdash G(x, y)$, and we put the term of the conclusion for $x$.
 :::
 
+@fig:dial-soundness shows the terms for a small derivation. The witnesses are results that flow forward, and the challenges ask of each input only what was used.
+
 ::: figure fig:dial-soundness {fig=f13-dial-soundness width=0.95}
 The terms for a derivation with two steps, modus ponens and then a merge. Witnesses travel down from the assumptions to the conclusion. Challenges travel up. The assumption $C$ is used twice and receives two challenges. The term "if" sends up the one that hits.
 :::
-
-If you compare this with a program, the witnesses are the results that flow forward. The challenges flow backwards, and they ask of each input only what was used.
 
 ::: remark rem:dial-extensionality (Why extensionality is missing)
 Suppose that we add the axiom @eq:dial-extensionality. Its interpretation asks for a term $X$ with
@@ -84,6 +84,7 @@ If $F f \ne F g$, then $X$ must find a place where $f$ and $g$ differ. Let $g$ b
 ## From Peano arithmetic to terms
 
 ::: corollary cor:dial-peano (Peano arithmetic) {lean="none: Mathlib has no System T"}
+
 1. If $\mathsf{PA} \vdash A$, then there is a list $t$ of terms of System T with $\mathsf{T} \vdash (A^N)_D(t, x)$.
 2. Let $P(\vec{x}, y)$ have no quantifiers. If $\mathsf{PA} \vdash \forall \vec{x} \, \exists y \, P(\vec{x}, y)$, then there is a closed term $t$ of System T with $\mathsf{T} \vdash P(\vec{x}, t \vec{x})$.
 3. If $\mathsf{T}$ does not prove $0 = \underline{1}$, then $\mathsf{PA}$ is consistent. This implication has a proof in $\mathsf{PRA}$.
@@ -99,9 +100,10 @@ If $F f \ne F g$, then $X$ must find a place where $f$ and $g$ differ. Let $g$ b
 
 In part 2 we did not need the trick of Friedman. The interpretation of $\neg \neg \exists y \, P$ still has the witness $y$, as we saw in @ex:dial-markov.
 
-Compare part 3 with the theorem of Gentzen (@thm:gent-consistency). Gentzen reduces the consistency of $\mathsf{PA}$ to an induction along $\varepsilon_0$ for a property that can be checked. Gödel reduces it to a theory without quantifiers that speaks about functionals of all finite types. Both avoid the quantifiers, and both must pay, by the second theorem of Gödel (@thm:hilp-second): $\mathsf{PA}$ cannot prove that $\mathsf{T}$ is consistent, if it is consistent itself. The next section shows where Gödel pays. Each closed term of type $\mathbb{N}$ has a value, and $\mathsf{PA}$ cannot prove this for all terms at once.
+Compare part 3 with the theorem of Gentzen (@thm:gent-consistency). Gentzen reduces the consistency of $\mathsf{PA}$ to an induction along $\varepsilon_0$ for a property that can be checked. Gödel reduces it to a theory without quantifiers that speaks about functionals of all finite types. Both must pay for it, by the second theorem of Gödel (@thm:hilp-second): $\mathsf{PA}$ cannot prove that $\mathsf{T}$ is consistent, if it is consistent itself. The next section shows the price. Each closed term of type $\mathbb{N}$ has a value, and $\mathsf{PA}$ cannot prove this for all terms at once.
 
 ::: check chk:dial-soundness
+
 1. A derivation of $B$ uses the assumption $A$ three times. How many tests of $A_D$ does the merged challenge contain?
 2. In modus ponens, which of the two terms $V$ and $X$ is used on the way down and which on the way up?
 3. Why is the challenge in @eq:dial-induction-challenge defined by a recursion of a function type and not of the type $\mathbb{N}$?

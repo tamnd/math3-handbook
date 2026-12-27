@@ -2,7 +2,7 @@
 title: A program that reads proofs
 ---
 
-The proof of @thm:dial-soundness is a table with one line for each rule. A program can work through this table. In this section we do that, and we give the first proof of @sec:dial-opening to the program. Then we use the same term for a question about sequences.
+The proof of @thm:dial-soundness is a table with one line for each rule. A program can work through this table. We give it the first proof of @sec:dial-opening. Then we use the same term for a question about sequences.
 
 ## The algorithm
 
@@ -15,7 +15,7 @@ Input: a derivation $d$ of $A$ in $\mathsf{HA}^\omega$. Its leaves are assumptio
 4. For $\rightarrow$-introduction, $\mathrm{Witnesses}$ asks $\mathrm{Challenges}$ for the term $X$. For $\rightarrow$-elimination, $\mathrm{Challenges}$ asks $\mathrm{Witnesses}$ for the terms $a$ and $X$.
 :::
 
-Both procedures end, since each call goes to a smaller derivation. Their result is right because each line repeats a case of the proof. In Go the first procedure is a switch over the rules.
+Both procedures end, since each call goes to a smaller derivation, and each line repeats a case of the proof. In Go the first procedure is a switch over the rules.
 
 ```go file=examples/F13/extract/extract.go region=witnesses
 // Witnesses gives the witnesses of the conclusion of d. The context has the
@@ -49,7 +49,7 @@ func Witnesses(d *Deriv, c Context) []*Term {
 }
 ```
 
-Here `c` holds the witnesses of the open assumptions, `Types` gives the types of the witnesses and of the challenges of a formula, `lams` puts $\lambda$ in front of each term of a list, and `each` applies each term of a list. The function `recursion` is part 2 of @lem:dial-lists. The rules for $\vee$, $\exists$ and $\bot$ are in `otherWitnesses`. The second procedure has the same form. We show only the step that joins two challenges.
+Here `Types` gives the types of the witnesses and of the challenges of a formula. The function `lams` puts $\lambda$ in front of each term of a list, and `each` applies each term of a list. The function `recursion` is part 2 of @lem:dial-lists. The rules for $\vee$, $\exists$ and $\bot$ are in `otherWitnesses`. Of the second procedure we show only the step that joins two challenges.
 
 ```go file=examples/F13/extract/extract.go region=merge
 // merge makes one challenge of two to the same assumption: s if the
@@ -70,7 +70,7 @@ func merge(c Context, one, two map[string][]*Term) map[string][]*Term {
 }
 ```
 
-What does the program check? The functions that build a derivation compare the formulas at each step, so a wrong use of modus ponens stops the program. They do not check the conditions on variables. And they believe the leaves without quantifiers. The tests evaluate each leaf of our four derivations at 200 random choices of small values. This finds mistakes, but it is no proof in $\mathsf{T}$.
+The functions that build a derivation compare the formulas at each step, so a wrong use of modus ponens stops the program. They do not check the conditions on variables, and they believe the leaves without quantifiers. The tests evaluate each leaf of our four derivations at 200 random choices of small values. This finds mistakes, but it is no proof in $\mathsf{T}$.
 
 ## The first proof gives the walk
 
@@ -82,9 +82,9 @@ Which terms come out? By @eq:dial-double-negation a witness for $h$ is a functio
 $$ s(0, n) = n , \qquad s(m + 1, n) = \begin{cases} n & \text{if } f(n) \le f(K n) , \\ s(m, K n) & \text{if not,} \end{cases} \qquad N(K) = s(f(0), 0) . $$ {#eq:dial-walk-term}
 This is the walk of @sec:dial-opening. Begin at 0, and go from $n$ to $K n$ as long as the value falls. The number $f(0)$ bounds the number of moves.
 
-The rest of the first proof takes the place $n$ of the smallest value and uses $f(n) \le f(k)$ for $k = n + 1$. Its term is $K = \lambda n . \, S n$. Modus ponens puts $K$ into $N$. For $f = 5, 3, 2, 2, \dots$ the number $N(K)$ is 2, the answer of the second proof. It stays 2 if we put $f(1000) = 0$, since the term never looks so far.
+The rest of the first proof takes the place $n$ of the smallest value and uses $f(n) \le f(k)$ for $k = n + 1$. Its term is $K = \lambda n . \, S n$. Modus ponens puts $K$ into $N$. For $f = 5, 3, 2, 2, \dots$ the number $N(K)$ is 2, the answer of the second proof, also if $f(1000) = 0$. The term never looks so far.
 
-The program finds these terms from the derivation. A test brings its output and the term @eq:dial-walk-term to normal form by β-steps, η-steps and steps of the recursor, and the two agree up to the names of bound variables. Another test compares $N(K)$ with a program for the walk on 300 random pairs $f$, $K$. For the usual proof by induction of the sentence $E$ in @eq:dial-even the program gives three functions. For $x = 7$ their values are 1, 0 and 3: the side is "odd", the witness for the other side has the value 0 that does not matter, and $7 = 2 \cdot 3 + 1$. The program found the two functions of @ex:dial-even-realizer in the proof.
+The program finds these terms from the derivation. A test brings its output and the term @eq:dial-walk-term to normal form by β-steps, η-steps and steps of the recursor, and the two agree up to the names of bound variables. Another test compares $N(K)$ with a program for the walk on 300 random pairs $f$, $K$. For the usual proof by induction of the sentence $E$ in @eq:dial-even the program gives three functions. For $x = 7$ their values are 1, 0 and 3: the side is "odd", the witness for the other side has the value 0 that does not matter, and $7 = 2 \cdot 3 + 1$.
 
 ## No counterexamples
 
@@ -124,18 +124,19 @@ Let $f(n)$ be the largest integer that is at most $k \, a_n$. Take the walk of @
 :::
 
 ::: example ex:dial-tenths (How often can it fall by one tenth?)
-A sequence that falls from 1 to 0 can fall by $1/10$ at most ten times. So for $k = 10$ and each $g$ one of eleven windows is good. The number ten cannot be made smaller. Let $a_n = 1 - n/10$ for $n \le 10$ and $a_n = 0$ after that, and let $g(n) = 1$. In each of the windows from $n$ to $n + 1$ with $n < 10$ the sequence falls by exactly $1/10$. The first good place is $n = 10 = h^{10}(0)$. With $g(n) = n + 1$ we have $h(n) = 2n + 1$, and the walk goes through $0, 1, 3, 7, 15$. Then it stops, since $a_{15} = a_{31} = 0$. The bound $h^{10}(0) = 1023$ is much larger than this. It has to cover all sequences.
+A sequence that falls from 1 to 0 can fall by $1/10$ at most ten times. So for $k = 10$ and each $g$ one of eleven windows is good. The number ten cannot be made smaller. Let $a_n = 1 - n/10$ for $n \le 10$ and $a_n = 0$ after that, and let $g(n) = 1$. In each of the windows from $n$ to $n + 1$ with $n < 10$ the sequence falls by exactly $1/10$. The first good place is $n = 10 = h^{10}(0)$. Now take $g(n) = n + 1$ (@fig:dial-metastable). We have $h(n) = 2n + 1$, and the walk goes through $0, 1, 3, 7, 15$. Then it stops, since $a_{15} = a_{31} = 0$. The bound $h^{10}(0) = 1023$ is much larger than this. It has to cover all sequences.
 :::
 
 ::: figure fig:dial-metastable {fig=f13-dial-metastable width=0.95}
-The sequence $a_n = 1 - n/10$, up to $n = 10$, and the windows from $n$ to $2n + 1$. In the first four windows the sequence falls by $1/10$ or more. The window from 15 to 31 is good.
+The sequence $a_n = 1 - n/10$, up to $n = 10$, and the windows from $n$ to $2n + 1$. In the first four windows the sequence falls by $1/10$ or more. The window from 15 to 31 is calm.
 :::
 
-T. Tao called this property *metastability*. The sequence need not have settled forever, but it is calm in a window that is as long as you want. For @eq:dial-cauchy itself there is no computable bound. For the version with windows there is one, and it does not even look at the sequence. And we did not have to be clever to find it. It is the term that sits in the classical proof with the smallest value.
+T. Tao called this property *metastability*. The sequence need not have settled forever, but it is calm in a window that is as long as you want. For @eq:dial-cauchy itself there is no computable bound. For the version with windows there is one, and it does not even look at the sequence. It is the term that sits in the classical proof with the smallest value.
 
-This is where the planned volume F22, Proof Mining, starts. It takes theorems of analysis whose proofs use limits and compactness, and it reads bounds from them that nobody had seen in the proof.
+This is where the planned volume F22, Proof Mining, starts. It reads bounds from proofs in analysis that use limits and compactness.
 
 ::: check chk:dial-computing
+
 1. In the walk term, which part comes from the rule of induction, which part from @lem:dial-contraction, and which part from modus ponens?
 2. Let $a_n = 1$ for $n < 20$ and $a_n = 0$ for $n \ge 20$, with $k = 10$ and $g(n) = 5$. Which $n$ does the walk find? Is @eq:dial-cauchy true for this $n$?
 3. Write the no-counterexample interpretation of $\exists y \, \forall z \, (f(y) \le f(z))$. Which formula of @sec:dial-opening is it?

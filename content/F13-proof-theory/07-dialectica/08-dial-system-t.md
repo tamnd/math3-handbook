@@ -6,7 +6,7 @@ Which functions on numbers can be written in System T? The recursor $R_{\mathbb{
 
 ## Each term has a value
 
-Let $t$ be a closed term of type $\mathbb{N}$. By @thm:indt-system-t-sn each sequence of steps from $t$ ends, and it ends at a numeral. To prove this for all $t$ one uses the method of Tait: for each type $\sigma$ one defines what it means that a term of this type is computable. The definition for $\sigma \to \tau$ has a quantifier over all computable terms of type $\sigma$. So the formula gets longer with the type, and no single formula of arithmetic covers all types. But one term $t$ has only finitely many parts, and these have finitely many types. For one term the method is a proof in $\mathsf{PA}$.
+Let $t$ be a closed term of type $\mathbb{N}$. By @thm:indt-system-t-sn each sequence of steps from $t$ ends, and it ends at a numeral. To prove this for all $t$ one uses the method of Tait: for each type $\sigma$ one defines what it means that a term of this type is computable. The definition for $\sigma \to \tau$ has a quantifier over all computable terms of type $\sigma$. So the formula gets longer with the type, and no single formula of arithmetic covers all types. But one term $t$ has only finitely many parts, and these have finitely many types. So for one term the method is a proof in $\mathsf{PA}$.
 
 ::: lemma lem:dial-computable (One term at a time) {lean="none: Mathlib has no System T"}
 Let $t$ be a closed term of type $\mathbb{N} \to \mathbb{N}$. Then $\mathsf{PA}$ proves the sentence "for each $x$ some sequence of steps leads from $t \, \underline{x}$ to a numeral".
@@ -30,7 +30,7 @@ Terms and finite sequences of steps have codes, and "the sequence $y$ leads from
 For the term $t$ step 2 gives $C_{\mathbb{N} \to \mathbb{N}}(t)$. Since numerals satisfy $C_{\mathbb{N}}$, $\mathsf{PA}$ proves $C_{\mathbb{N}}(t \, \underline{x})$ for all $x$.
 :::
 
-Look at the two kinds of induction in this proof. The inductions on $n$ and on the number of steps take place inside $\mathsf{PA}$. But "for each $\sigma$" and "through the parts of $s$" are inductions outside. They tell us how to write a proof in $\mathsf{PA}$ for the given $t$. A longer term has a longer proof with more complicated formulas $C_\sigma$.
+The proof has two kinds of induction. The inductions on $n$ and on the number of steps take place inside $\mathsf{PA}$. But "for each $\sigma$" and "through the parts of $s$" are inductions outside. They tell us how to write a proof in $\mathsf{PA}$ for the given $t$, with formulas $C_\sigma$ that depend on $t$.
 
 ## The theorem
 
@@ -57,7 +57,7 @@ This proves @thm:indt-system-t-pa, which F7 stated without a proof. There, "prov
 Together with @thm:ptot-classification we now have four descriptions of one class of functions (@fig:dial-system-t). By @cor:ptot-epsilon the function $F_{\varepsilon_0}$ has no term in System T, and the same holds for the length of Goodstein sequences by @thm:indp-goodstein.
 
 ::: figure fig:dial-system-t {fig=f13-dial-system-t width=0.95}
-Four descriptions of the same functions: programs with a proof in $\mathsf{PA}$, programs with a proof in $\mathsf{HA}$, closed terms of System T, and programs whose running time is bounded by a function $F_\alpha$ with $\alpha < \varepsilon_0$. Each arrow names the theorem that leads from one to the next.
+Four descriptions of the same functions: total by a proof in $\mathsf{PA}$, total by a proof in $\mathsf{HA}$, given by a closed term of System T, and computable in a time bounded by a function $F_\alpha$ with $\alpha < \varepsilon_0$. Each arrow names the theorem that leads from one to the next.
 :::
 
 ## All terms at once
@@ -72,7 +72,7 @@ By @thm:indt-system-t-sn some sequence of steps leads from $a$ to a numeral. A p
 For the second one suppose that $\mathsf{PA}$ proves the sentence. Consider the function $h$ with $h(n) = v + 1$, if $n$ is the code of a closed term $t$ of type $\mathbb{N} \to \mathbb{N}$ and $v$ is the value of $t \, \underline{n}$, and $h(n) = 0$ if $n$ is no such code. The program for $h$ searches for a sequence of steps from $t \, \underline{n}$ to a numeral. By our assumption and @lem:ptot-search $\mathsf{PA}$ proves that it halts on each input. By @thm:dial-system-t there is a closed term $t$ for $h$. Let $m$ be its code. Then $t \, \underline{m}$ has the value $h(m)$, and by the definition of $h$ this value plus 1 is $h(m)$. This is a contradiction.
 :::
 
-So the sentence is one more true statement of the form $\forall \exists$ that $\mathsf{PA}$ does not prove. It stands beside the sentences of Chapter 6. The proof that all terms have values needs all formulas $C_\sigma$ at once, or an ordinal like $\varepsilon_0$.
+So this is one more true sentence of the form $\forall \exists$ that $\mathsf{PA}$ does not prove, as in Chapter 6. The proof that all terms have values needs all formulas $C_\sigma$ at once, or an ordinal like $\varepsilon_0$.
 
 ## Beyond arithmetic
 
@@ -82,9 +82,10 @@ Does the method end with $\mathsf{PA}$? The theory called *analysis* speaks abou
 Let $A$ be a theorem of $\mathsf{PA}^\omega$ with the axiom of choice for numbers. Then there are closed terms $t$ of System T with bar recursion in all types such that $(A^N)_D(t, x)$ is provable without quantifiers from the equations of these terms.
 :::
 
-We state this theorem without proof and use it nowhere [@spector1962; @kohlenbach2008, Chapter 11]. Bar recursion does not hold in the model of all functions, since a discontinuous $Y$ need not reach its condition. It holds in models of continuous functionals. So the terms of Spector compute, but why they stop is a harder question than for System T. In the language of ordinals, analysis lies far beyond $\varepsilon_0$, and also beyond the ordinal $\Gamma_0$ of Chapter 11.
+We state this theorem without proof and use it nowhere [@spector1962; @kohlenbach2008, Chapter 11]. Bar recursion does not hold in the model of all functions, since a discontinuous $Y$ need not reach its condition. It holds in models of continuous functionals. So the terms of Spector compute, but it is harder to show that they stop. In the language of ordinals, analysis lies beyond $\varepsilon_0$ and beyond the ordinal $\Gamma_0$ of Chapter 11.
 
 ::: check chk:dial-system-t
+
 1. Which sentence proves that $t = \lambda x . \, R_{\mathbb{N}} \, 0 \, (\lambda k . \lambda r . \, S (S r)) \, x$ has a value for each $x$? Which formulas $C_\sigma$ occur in the proof?
 2. Where does the proof of @lem:dial-computable break if we try to prove the sentence for all terms at once?
 3. Is there a term of System T for the function that takes the code of a closed term of type $\mathbb{N}$ to its value? Give the reason.

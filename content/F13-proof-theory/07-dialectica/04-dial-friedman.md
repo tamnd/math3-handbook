@@ -13,6 +13,7 @@ Let $C$ be a formula of $\mathsf{HA}$. For each formula $A$ choose the names of 
 So $(A \wedge B)^C$ is $A^C \wedge B^C$, and the same holds for the other connectives and for the quantifiers. But $(\neg A)^C$ is $A^C \rightarrow C$. The condition on the variables is needed. If $C$ is $\exists y \, P(x, y)$, then $x$ is free in $C$. A formula $\forall x \, (x = x)$ must become $\forall z \, (z = z \vee C)$ and not $\forall x \, (x = x \vee C)$, where the quantifier would catch the $x$ of $C$.
 
 ::: lemma lem:dial-friedman (Proofs survive the translation) {lean="none: Mathlib has no intuitionistic arithmetic"}
+
 1. $C \vdash_{\mathsf{HA}} A^C$ for each formula $A$.
 2. If $\Gamma \vdash_{\mathsf{HA}} A$, then $\Gamma^C \vdash_{\mathsf{HA}} A^C$.
 3. If $P$ has no quantifiers, then $\mathsf{HA} \vdash P^C \leftrightarrow (P \vee C)$.
@@ -23,12 +24,12 @@ So $(A \wedge B)^C$ is $A^C \wedge B^C$, and the same holds for the other connec
 
 *Part 2.* Induction on the derivation. We may rename the variables that belong to applications of the rules $\forall$I, $\exists$E and of induction, so that they do not occur in $C$. Then the rules for $\wedge$, $\vee$, $\rightarrow$, $\forall$ and $\exists$ and the rule of induction go to the same rules. For the rule for $\bot$ we have $C$ and need $A^C$, and this is part 1. The axiom $s = s$ and the defining equations go to $(s = s) \vee C$ and so on, which follow by $\vee$-introduction. For the other rule for equality we have $(s = s') \vee C$ and $A^C(s)$. In the first case $A^C(s')$ follows by the same rule, and in the second case by part 1. The axiom $S(s) = 0 \rightarrow \bot$ goes to $(S(s) = 0) \vee C \rightarrow C$. This is derivable, since the first case is impossible. The last axiom is similar.
 
-*Part 3.* Induction on $P$. For equations and $\bot$ it is clear, since $\bot \vee C$ is equivalent to $C$. If the claim holds for $P$ and $Q$, then we must compare:
+*Part 3.* Induction on $P$. For equations and $\bot$ it holds, since $\bot \vee C$ is equivalent to $C$. If the claim holds for $P$ and $Q$, then we must compare:
 $$ (P \vee C) \wedge (Q \vee C) \ \text{ with } \ (P \wedge Q) \vee C , \qquad (P \vee C) \vee (Q \vee C) \ \text{ with } \ (P \vee Q) \vee C , \qquad (P \vee C) \rightarrow (Q \vee C) \ \text{ with } \ (P \rightarrow Q) \vee C . $$
 The first two pairs are equivalent by cases. In the third pair, the right side implies the left side by cases. For the other direction use $P \vee \neg P$ from @lem:dial-decidable. If $P$, then the left side gives $Q \vee C$, and so $(P \rightarrow Q) \vee C$. If $\neg P$, then $P \rightarrow Q$.
 :::
 
-The last step is the only place where we need that $P$ is decidable. It is also the reason for the limits of the method, as we will see.
+Only the last step needs that $P$ is decidable. It is also the reason for the limits of the method.
 
 ## The rule of Markov
 
@@ -52,7 +53,7 @@ One direction holds since $\mathsf{HA}$ is a part of $\mathsf{PA}$. For the othe
 
 This keeps the promise of @sec:hilp-relative. The sentences "program $e$ halts on each input" have the form $\forall x \, \exists s \, \mathrm{Run}(\bar{e}, x, s)$. So $\mathsf{PA}$ and $\mathsf{HA}$ have the same provably total functions (@def:ptot-provably-total), and all bounds of Chapter 5 hold for both. All steps change derivations by primitive recursive recipes, so $\mathsf{PRA}$ proves the theorem.
 
-Together with @cor:dial-church-rule we have reached the first goal: from a classical proof of $\forall x \, \exists y \, P(x, y)$ in $\mathsf{PA}$ we get a program that finds $y$ from $x$. What does the trick do to a concrete proof?
+Together with @cor:dial-church-rule we have reached the first goal: from a classical proof of $\forall x \, \exists y \, P(x, y)$ in $\mathsf{PA}$ we get a program that finds $y$ from $x$. Here is the trick at work in a concrete proof (@fig:dial-friedman).
 
 ::: example ex:dial-divisor (A proof by contradiction finds a divisor)
 For $n \ge 2$ let $P(d)$ be the formula "$d \ge 2$, $d$ divides $n$, and no $e$ with $2 \le e < d$ divides $d$". So $\exists d \, P(d)$ says that $n$ has a prime divisor. The quantifier over $e$ is bounded, and so we may treat $P$ as a formula without quantifiers. Here is a proof by contradiction.
@@ -86,6 +87,7 @@ The theorem stops at $\forall \exists$. The formula $\exists s \, \forall t \, \
 :::
 
 ::: check chk:dial-friedman
+
 1. Write out $(\neg \neg (x = 0))^C$ and simplify it with part 3 of @lem:dial-friedman.
 2. Run the program of @ex:dial-divisor for $n = 84$, with the largest divisor each time.
 3. Where does the proof of @thm:dial-markov-rule use that $y$ is not free in $C$?

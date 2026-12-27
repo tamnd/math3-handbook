@@ -13,7 +13,7 @@ $$ \begin{aligned} (A \wedge B)^D &= \exists u, v \; \forall x, y \; \bigl( A_D(
 
 We call $u$ the *witnesses* and $x$ the *challenges* of $A$. Four of the five clauses are no surprise. For $\wedge$ both games are played side by side. For $\vee$ the witness begins with the side. For $\forall z$ the opponent chooses $z$, and the witness may depend on it. For $\exists z$ the witness contains $z$. If $P$ has neither quantifiers nor $\vee$, then all lists are empty and $P^D = P$.
 
-The clause for $\rightarrow$ needs an explanation. Two things are asked of a witness for $A \rightarrow B$. The term $V$ turns a witness $u$ of $A$ into a witness $V u$ of $B$. This we know from the other readings. The term $X$ is new. Suppose that somebody attacks the witness $V u$ with the challenge $y$. Then $X u y$ is an attack on $u$. If $u$ survives this one attack, then $V u$ survives $y$. Turned around: if $y$ is a counterexample to $V u$, then $X u y$ is a counterexample to $u$.
+The clause for $\rightarrow$ needs an explanation. Two things are asked of a witness for $A \rightarrow B$. The term $V$ turns a witness $u$ of $A$ into a witness $V u$ of $B$. This we know from the other readings. The term $X$ is new. Suppose that somebody attacks the witness $V u$ with the challenge $y$. Then $X u y$ is an attack on $u$. If $u$ survives this one attack, then $V u$ survives $y$. Turned around: if $y$ is a counterexample to $V u$, then $X u y$ is a counterexample to $u$. @fig:dial-game shows the four moves.
 
 ::: figure fig:dial-game {fig=f13-dial-game width=0.95}
 The implication as a game. The opponent claims $A$ and names a witness $u$. You answer with $V u$ as a witness for $B$. The opponent attacks it with $y$. You pass the attack on as $X u y$. You win if $u$ fails at $X u y$ or $V u$ holds at $y$.
@@ -52,13 +52,14 @@ $$ \bigl( \neg \neg \exists y \, P(y) \rightarrow \exists y \, P(y) \bigr)^D = \
 The term $Y = \lambda y . \, y$ is a witness. So the double negation kept what we need, and Markov's principle has nothing more to do.
 :::
 
-In modified realizability the premise $\neg \neg \exists y \, P(y)$ has empty evidence, and then $y$ would have to come from nowhere. In the clause of Gödel a claim $\neg A$ carries a function that attacks, and this is the place where the witness of $A$ goes in.
+In modified realizability the premise $\neg \neg \exists y \, P(y)$ has empty evidence, and $y$ would have to come from nowhere.
 
 For our sentence $E$ the interpretation gives the same three functions as in @ex:dial-even-modified, since $E$ contains no implication. A sentence $\forall x \, \exists y \, \forall z \, P(x, y, z)$ becomes $\exists Y \, \forall x, z \; P(x, Y x, z)$. So here a theorem of $\mathsf{HA}$ of this form gives a function $Y$ that is good for all $z$. After the negative translation the same sentence becomes
 $$ \exists Y \, \forall x, Z \; P \bigl( x, Y x Z, Z (Y x Z) \bigr) , $$ {#eq:dial-three-quantifiers}
 and this is what a proof in $\mathsf{PA}$ will give us. In @sec:dial-opening the function $K$ played the part of $Z$.
 
 ::: check chk:dial-interpretation
+
 1. Write down $A^D$ for $A = \forall x \, (f x = 0) \rightarrow \forall y \, (g y = 0)$. What does the term $X$ do?
 2. In step 3 the premise is used for one $x$ only. A proof may use $\forall x \, A_D$ for two different $x$. What could one do? The next section answers this.
 3. Give a $B$ as in @ex:dial-bounded that works for each $X$, if you know that $f$ has values at most 7.

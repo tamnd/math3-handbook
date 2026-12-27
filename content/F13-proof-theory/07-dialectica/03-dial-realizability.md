@@ -29,8 +29,10 @@ $$ \varphi_e(x) = \bigl\langle \operatorname{rem}(x), \langle \operatorname{half
 realizes $E$. For $x = 7$ it gives $\langle 1, \langle 3, 0 \rangle \rangle$: the number 7 is odd, and $7 = 2 \cdot 3 + 1$.
 :::
 
+@fig:dial-realizability compares the clauses with the two readings that come later.
+
 ::: figure fig:dial-realizability {fig=f13-dial-realizability width=1.0}
-Evidence for each kind of formula, in the three readings of this chapter. The second column is this section. The third column is @sec:dial-modified, where evidence has a type. The last column is @sec:dial-interpretation, where each claim has a witness $u$ and a challenge $x$.
+Evidence for each kind of formula, in the three readings of this chapter. The second column belongs to this section. In the third column (@sec:dial-modified) evidence has a type. In the last column (@sec:dial-interpretation) each claim has a witness and a challenge.
 :::
 
 ## Each proof gives a program
@@ -66,7 +68,7 @@ This function is partial computable. If the $\vec{a}$ are realizers, then $r(n, 
 For a theorem $B(\vec{x})$ without open assumptions the function $t(\vec{n})$ is total and shows that $B$ is realized.
 :::
 
-Read the proof once more as a table. On the left are the rules of logic. On the right are the building blocks of a programming language: pairs, branches, function definitions, function calls and loops. This is the correspondence of Curry and Howard again (F7, Chapter 3), now for arithmetic. The rule of induction became a loop.
+The proof is a table. Each rule of logic goes to a building block of a programming language: a pair, a branch, a function call and, for induction, a loop. This is the correspondence of Curry and Howard (F7, Chapter 3), now for arithmetic.
 
 ::: corollary cor:dial-church-rule (The rule of Church) {lean="none: Mathlib has no intuitionistic arithmetic"}
 Let $\forall x \, \exists y \, A(x, y)$ be a sentence that $\mathsf{HA}$ proves. Then there are total computable functions $f$ and $g$ such that $g(n)$ realizes $A(\bar{n}, \overline{f(n)})$ for each $n$. If $A$ has no quantifiers, then $A(\bar{n}, \overline{f(n)})$ is true for each $n$.
@@ -97,6 +99,7 @@ The sentence $\neg D$ is realized, and it is false in the numbers. So "realized"
 :::
 
 ::: check chk:dial-realizability
+
 1. Describe a realizer of $\forall x \, \exists y \, (y = x \cdot x)$.
 2. Let $A$ be a false equation. Which numbers realize $A \rightarrow B$? Which clause gives the answer?
 3. Where does the proof of @thm:dial-realizability use that a function may be partial?

@@ -18,9 +18,9 @@ We use the language of $\mathsf{PRA}$ from @def:hilp-pra. It has the equality si
 We write $\Gamma \vdash_{\mathsf{HA}} A$ if there is a derivation of $A$ with open assumptions in the finite set $\Gamma$, and $\mathsf{HA} \vdash A$ if $\Gamma$ is empty.
 :::
 
-In this chapter $\mathsf{PA}$ is the same system with the rule RAA in addition, which infers $A$ from a derivation of $\bot$ that may use $\neg A$. It has more function signs than the theory of @def:pa-peano-arithmetic. This changes nothing about the sentences in the old language: $\mathsf{PA}$ in the old language proves for each new sign that its graph is the graph of a function with the right equations (see the discussion after @def:hilp-contains-pra). So each new sign can be read as an abbreviation. In the new language a bounded formula is equivalent to an equation, and each $\Pi_2$ sentence has the form $\forall x \, \exists y \, P(x, y)$ with $P$ without quantifiers.
+In this chapter $\mathsf{PA}$ is the same system with the rule RAA in addition, which infers $A$ from a derivation of $\bot$ that may use $\neg A$. It has more function signs than the theory of @def:pa-peano-arithmetic. This changes nothing about the sentences in the old language. The old theory proves that each new sign stands for a function with the right equations (see the discussion after @def:hilp-contains-pra). So each new sign can be read as an abbreviation. In the new language a bounded formula is equivalent to an equation, and each $\Pi_2$ sentence has the form $\forall x \, \exists y \, P(x, y)$ with $P$ without quantifiers.
 
-The rule of induction gives the usual axiom $A(0) \wedge \forall x \, (A(x) \rightarrow A(S(x))) \rightarrow \forall x \, A(x)$: take this premise as an open assumption, and use the rule. Conversely the axiom gives the rule. We prefer the rule, since the proofs below go through a derivation rule by rule.
+The rule of induction gives the usual axiom $A(0) \wedge \forall x \, (A(x) \rightarrow A(S(x))) \rightarrow \forall x \, A(x)$, and this axiom gives the rule back. We prefer the rule, since the proofs below go through a derivation rule by rule.
 
 What does $\mathsf{HA}$ lose? It has no general law $A \vee \neg A$. But a law that fails for all formulas together can hold for the simple ones.
 
@@ -47,7 +47,7 @@ The sentence that will go with us through the chapter says that each number is e
 $$ E = \forall x \, \bigl( \exists y \, (x = 2y) \vee \exists y \, (x = 2y + 1) \bigr) . $$ {#eq:dial-even}
 From the inside to the outside, the clauses give
 $$ E^N = \forall x \, \neg \bigl( \neg \neg \forall y \, \neg (x = 2y) \wedge \neg \neg \forall y \, \neg (x = 2y + 1) \bigr) . $$
-In the lemma below we see that $\neg \neg \forall y \, \neg P$ is equivalent to $\forall y \, \neg P$. So $E^N$ says: for no $x$ do all $y$ fail on both sides. The evidence for $E$ is a side and a half of $x$. The translation has dropped both.
+In the lemma below we see that $\neg \neg \forall y \, \neg P$ is equivalent to $\forall y \, \neg P$. So $E^N$ says: for no $x$ do all $y$ fail on both sides. The evidence for $E$ is a side together with a number $y$. The translation has dropped both.
 :::
 
 ::: lemma lem:dial-stable (The translated formulas are stable) {lean="none: Mathlib has no intuitionistic arithmetic"}
@@ -59,6 +59,7 @@ Induction on $A$. For equations this is @lem:dial-decidable. For $\bot$, $\wedge
 :::
 
 ::: theorem thm:dial-negative (The negative translation) {lean="none: Mathlib has no intuitionistic arithmetic"}
+
 1. $\Gamma \vdash_{\mathsf{PA}} A$ if and only if $\Gamma^N \vdash_{\mathsf{HA}} A^N$, where $\Gamma^N$ is the set of all $B^N$ with $B$ in $\Gamma$.
 2. If $\vee$ and $\exists$ do not occur in $A$, then $\mathsf{PA} \vdash A$ if and only if $\mathsf{HA} \vdash A$.
 3. If one of the theories $\mathsf{PA}$ and $\mathsf{HA}$ proves $\bot$, then so does the other.
@@ -75,15 +76,18 @@ Induction on $A$. For equations this is @lem:dial-decidable. For $\bot$, $\wedge
 *Part 2.* If $\vee$ and $\exists$ do not occur in $A$, then $A^N = A$. *Part 3* is part 2 for $A = \bot$.
 :::
 
-The theorem is due to Gödel and to Gentzen, who found it independently in 1933. Two consequences are worth a pause. First, $\mathsf{HA}$ is not a safer theory than $\mathsf{PA}$. If one is consistent, then so is the other, and we need no ordinals to see it. The proof is a recipe that changes a derivation line by line, so already $\mathsf{PRA}$ proves that the two consistency statements are equivalent. Second, all theorems of $\mathsf{PA}$ of the form $\forall \vec{x} \, P$ with $P$ without quantifiers are theorems of $\mathsf{HA}$: replace each $P \vee Q$ inside by $\neg (\neg P \wedge \neg Q)$, which is allowed by @lem:dial-decidable. In particular $\mathsf{HA}$ proves all theorems of $\mathsf{PRA}$ without quantifiers, for example all laws of $+$, $\cdot$ and $\le$.
+The theorem is due to Gödel and to Gentzen, who found it independently in 1933. It has two consequences. First, $\mathsf{HA}$ is not a safer theory than $\mathsf{PA}$. If one is consistent, then so is the other, and we need no ordinals to see it. The proof is a recipe that changes a derivation line by line, so already $\mathsf{PRA}$ proves that the two consistency statements are equivalent. Second, all theorems of $\mathsf{PA}$ of the form $\forall \vec{x} \, P$ with $P$ without quantifiers are theorems of $\mathsf{HA}$: replace each $P \vee Q$ inside by $\neg (\neg P \wedge \neg Q)$, which is allowed by @lem:dial-decidable. In particular $\mathsf{HA}$ proves all theorems of $\mathsf{PRA}$ without quantifiers, for example all laws of $+$, $\cdot$ and $\le$.
+
+@fig:dial-translations shows the way that lies before us.
 
 ::: figure fig:dial-translations {fig=f13-dial-translations width=0.95}
 The theories of this chapter and the ways between them. The negative translation leads from $\mathsf{PA}$ to $\mathsf{HA}$. The Friedman translation leads from $\mathsf{HA}$ to itself. Three readings of evidence lead from there to programs and to terms of System T.
 :::
 
-What the theorem does not give is a witness. From a proof of $\exists y \, P(y)$ in $\mathsf{PA}$ we get a proof of $\neg \forall y \, \neg P(y)$ in $\mathsf{HA}$, and this is a statement without evidence. @sec:dial-friedman brings the witness back. Before that we look at what a proof in $\mathsf{HA}$ has to offer.
+What the theorem does not give is a witness. From a proof of $\exists y \, P(y)$ in $\mathsf{PA}$ we get a proof of $\neg \forall y \, \neg P(y)$ in $\mathsf{HA}$, and this is a statement without evidence. @sec:dial-friedman brings the witness back.
 
 ::: check chk:dial-heyting
+
 1. Translate $\exists x \, \forall y \, (f(x) \le f(y))$ with @eq:dial-negative. Say in words what the result claims.
 2. Which rule of $\mathsf{PA}$ is the only one that is missing in $\mathsf{HA}$? Where does the proof of @thm:dial-negative treat it?
 3. $\mathsf{HA}$ proves $\neg \neg (A \vee \neg A)$ for each formula $A$. Why does this not contradict the fact that it does not prove $A \vee \neg A$ for each $A$?

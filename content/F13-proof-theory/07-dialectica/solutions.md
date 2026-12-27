@@ -136,6 +136,7 @@ We must show in $\mathsf{HA}^\omega$: if $a \mathrel{\mathbf{mr}} A(0)$ and $\fo
 2. Let $a$ realize $\forall x \, \exists y \, A(x, y)$. Then $\varphi_a(x)$ is defined for each $x$, its first part $y$ is a number, and its second part realizes $A(\bar{x}, \bar{y})$. Let $e = \Lambda x . \, (\varphi_a(x))_0$. It can be computed from $a$. Program $e$ halts on each $x$. So a search finds the code $s(x)$ of its run, and $U(s(x)) = (\varphi_a(x))_0$. The number 0 realizes the true equation $\mathrm{Run}(e, x, s(x))$. So the number
 $$ \bigl\langle e , \ \Lambda x . \, \langle s(x), \langle 0, (\varphi_a(x))_1 \rangle \rangle \bigr\rangle $$
 realizes the conclusion, and it can be computed from $a$.
+
 3. If $\mathsf{HA}$ with finitely many sentences of the scheme proved $\bot$, then @thm:dial-realizability would give a realizer of $\bot$ from their realizers. In $\mathsf{PA}$ let $A(x, y)$ be the formula "$y = 0$ and $x$ halts on $x$, or $y = 1$ and $x$ does not halt on $x$". $\mathsf{PA}$ proves $\forall x \, \exists y \, A(x, y)$. With the thesis there would be a program that decides the halting problem. The proof of @thm:halt-halting refutes this, and it can be written down in $\mathsf{PA}$.
 :::
 
@@ -148,7 +149,7 @@ If $\mathsf{HA}^\omega$ with the two principles proved the sentence, then @thm:d
 :::
 
 ::: solution exr:dial-closed-or
-By @thm:dial-realizability some number $e$ realizes $A \vee B$, and the proof computes $e$ from the derivation. If $(e)_0 = 0$, then $(e)_1$ realizes $A$. If not, then $(e)_1$ realizes $B$. The program computes $e$ and looks at $(e)_0$. This alone does not say that $\mathsf{HA}$ proves the sentence that it chooses. For this see @exr:dial-disjunction-property.
+By @thm:dial-realizability some number $e$ realizes $A \vee B$, and the proof computes $e$ from the derivation. If $(e)_0 = 0$, then $(e)_1$ realizes $A$. If not, then $(e)_1$ realizes $B$. The program computes $e$ and looks at $(e)_0$. This does not say that $\mathsf{HA}$ proves the sentence that it chooses. For this see @exr:dial-disjunction-property.
 :::
 
 ::: solution exr:dial-disjunction-property

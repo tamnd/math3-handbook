@@ -46,6 +46,7 @@ Write induction as one formula: $A(0) \wedge \forall x \, (A(x) \rightarrow A(S 
 :::
 
 ::: exercise exr:dial-choice-numbers {level=2}
+
 1. Let $x$ and $y$ have type $\mathbb{N}$. Write out what it means that a list of terms modified realizes $\forall x \, \exists y \, A(x, y) \rightarrow \exists Y \, \forall x \, A(x, Y x)$, and check that the identity does it.
 2. The language of $\mathsf{HA}$ has no functions as objects, but it can speak about programs. The thesis of Church is the scheme $\forall x \, \exists y \, A(x, y) \rightarrow \exists e \, \forall x \, \exists s \, \bigl( \mathrm{Run}(e, x, s) \wedge A(x, U(s)) \bigr)$. Show that each sentence of this form is realized in the sense of Kleene.
 3. Conclude that $\mathsf{HA}$ with the thesis of Church is consistent, and that $\mathsf{PA}$ with it is not.

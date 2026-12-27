@@ -34,11 +34,11 @@ For a program $e$ let $f_e(s) = 0$ if $e$ has halted on the input $e$ after at m
 
 ## What is lost and what is kept
 
-So the first proof makes use of something that no machine can find. But look at what it does with it. It takes a place $i$ with $f(i) \le f(k)$ for all $k$, and then uses this for one single $k$, the number $i + 1$. For this use we do not need a true place of the smallest value. We need a place that is good enough for the question that will be asked. If the question is a function $K$, which looks at $i$ and answers with a number $k = K(i)$, then we need only
+So the first proof uses something that no machine can find. But look at what it does with it. It takes a place $i$ with $f(i) \le f(k)$ for all $k$, and then uses this for one single $k$, the number $i + 1$. For this use a place is good enough if it passes the one question that will be asked. If the question is a function $K$, which looks at $i$ and answers with a number $k = K(i)$, then we need only
 $$ \text{for each } K \text{ there is an } i \text{ with } f(i) \le f(K(i)) . $$ {#eq:dial-weak-minimum}
 Such an $i$ can be found. Begin with $i = 0$. If $f(K(i)) < f(i)$, go from $i$ to $K(i)$, and repeat. The value falls each time, so after at most $f(0)$ moves we stop at an $i$ that passes the test. For $K(i) = i + 1$ this is the program of the second proof.
 
-This is the pattern of the chapter. A proof from the classical textbook uses an object that no program finds. We replace "there is an $i$ that is good for all $k$" by "for each way $K$ to ask, there is an $i$ that is good for the question of $K$". Then a program appears. In @sec:dial-computing a machine does this step by step, for the first proof as it is written above. The program that it finds is the walk that you have seen.
+This is the pattern of the chapter. A classical proof uses an object that no program finds. We replace "there is an $i$ that is good for all $k$" by "for each way $K$ to ask, there is an $i$ that is good for the question of $K$". In @sec:dial-computing a machine does this step by step, for the first proof as it is written above. The program that it finds is the walk that you have seen.
 
 Can this work for each proof in Peano arithmetic? The answer is yes, and it needs two ideas.
 
@@ -46,6 +46,7 @@ Can this work for each proof in Peano arithmetic? The answer is yes, and it need
 - *Translation.* Classical proofs, such as proofs by contradiction, do not give evidence in this sense. So we first translate them into intuitionistic proofs (@sec:dial-heyting). For sentences "for all $x$ there is a $y$ such that $P(x, y)$", where a program can check $P$, nothing is lost on the way (@sec:dial-friedman).
 
 ::: check chk:dial-opening
+
 1. Let $f(n)$ be the number $(n - 4)^2$ for $n \le 4$ and $0$ for $n > 4$. Which $i$ does the second proof find? Which $i$ can come out of the first proof?
 2. Run the walk for @eq:dial-weak-minimum with $K(i) = 2i + 1$ and the values $f = 7, 6, 9, 4, 8, 8, 8, 4, 4, \dots$
 3. Why does the program $f_e$ in the proof of @prop:dial-no-minimum always halt, also when $e$ does not halt on $e$?
