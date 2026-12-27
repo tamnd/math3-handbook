@@ -1,7 +1,7 @@
 ---
 title: "Dạng trên các không gian rút gọn ở gần nhau"
 source: content/G16-symplectic-geometry/06-reduction/07-redu-duistermaat-heckman.md
-source_hash: "00000000"
+source_hash: "4510c929"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G16-symplectic-geometry/06-reduction/notes.md
-source_hash: "00000000"
+source_hash: "31daba63"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G16-symplectic-geometry/06-reduction/exercises.md
-source_hash: "00000000"
+source_hash: "0d324390"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Cho $t \cdot z = e^{-2\pi it}z$ trên $S^3$. Chứng tỏ rằng $\alpha_z(v) = 
 :::
 
 ::: exercise exr:redu-finite {level=2}
-Cho một nhóm hữu hạn $\Gamma$ tác động tự do lên $(M, \omega)$ bởi các vi phôi symplectic. Chứng tỏ rằng $M/\Gamma$ có một dạng symplectic được kéo lùi về $\omega$. Vì sao điều này không đúng với ánh xạ đối cực của $(S^2, \sigma)$?
+Cho một nhóm hữu hạn $\Gamma$ tác động tự do lên $(M, \omega)$ bởi các vi phôi symplectic. Chứng tỏ rằng $M/\Gamma$ có một dạng symplectic được kéo lùi về $\omega$. Vì sao điều này không đúng với ánh xạ xuyên tâm đối của $(S^2, \sigma)$?
 :::
 
 ::: exercise exr:redu-equal-sides {level=3}

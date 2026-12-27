@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G16-symplectic-geometry/06-reduction/solutions.md
-source_hash: "00000000"
+source_hash: "3ed971b5"
 translator: agent
 reviewed_by: ""
 ---
@@ -117,7 +117,7 @@ Trường của tác động là $\xi(z) = -2\pi iz$, nên $\alpha(\xi) = \langl
 ::: solution exr:redu-finite
 Một nhóm hữu hạn là một nhóm Lie compact có số chiều $0$. Theo @thm:redu-quotient, $M/\Gamma$ là một đa tạp có số chiều của $M$, và $\pi$ là một phép ngập giữa các đa tạp có cùng số chiều, nên là một vi phôi địa phương. Dạng $\omega$ bất biến và không có các hướng của quỹ đạo, nên nó là cơ sở. Theo @lem:redu-basic-forms, $\omega = \pi^*\bar\omega$ với một dạng đóng $\bar\omega$, và nó không suy biến vì $d\pi$ là một đẳng cấu tại mỗi điểm.
 
-Ánh xạ đối cực $x \mapsto -x$ của $S^2$ đưa $\sigma_u(v, w) = u \cdot (v \times w)$ đến $(-u) \cdot (v \times w)$. Vậy nó đổi dấu của $\sigma$ và không phải là một vi phôi symplectic. Không dạng nào khác giúp được, vì thương là mặt phẳng xạ ảnh thực, và nó không định hướng được.
+Ánh xạ xuyên tâm đối $x \mapsto -x$ của $S^2$ đưa $\sigma_u(v, w) = u \cdot (v \times w)$ đến $(-u) \cdot (v \times w)$. Vậy nó đổi dấu của $\sigma$ và không phải là một vi phôi symplectic. Không dạng nào khác giúp được, vì thương là mặt phẳng xạ ảnh thực, và nó không định hướng được.
 :::
 
 ::: solution exr:redu-equal-sides

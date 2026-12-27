@@ -1,7 +1,7 @@
 ---
 title: "Hai vật trở thành một"
 source: content/G16-symplectic-geometry/06-reduction/01-redu-opening.md
-source_hash: "00000000"
+source_hash: "61ed98ec"
 translator: agent
 reviewed_by: ""
 ---

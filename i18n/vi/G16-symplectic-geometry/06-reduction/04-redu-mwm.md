@@ -1,7 +1,7 @@
 ---
 title: "Định lý Marsden, Weinstein và Meyer"
 source: content/G16-symplectic-geometry/06-reduction/04-redu-mwm.md
-source_hash: "00000000"
+source_hash: "5daccedd"
 translator: agent
 reviewed_by: ""
 ---

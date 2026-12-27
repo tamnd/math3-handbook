@@ -1,7 +1,7 @@
 ---
 title: "Nhóm con ổn định, phép cắt và phép nổ"
 source: content/G16-symplectic-geometry/06-reduction/08-redu-cuts.md
-source_hash: "00000000"
+source_hash: "ea0dd961"
 translator: agent
 reviewed_by: ""
 ---

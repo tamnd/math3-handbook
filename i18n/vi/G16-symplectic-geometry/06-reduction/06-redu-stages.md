@@ -1,7 +1,7 @@
 ---
 title: "Các mức khác và các giai đoạn"
 source: content/G16-symplectic-geometry/06-reduction/06-redu-stages.md
-source_hash: "00000000"
+source_hash: "3266b270"
 translator: agent
 reviewed_by: ""
 ---

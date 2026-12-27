@@ -1,7 +1,7 @@
 ---
 title: "Các đa tạp con đối đẳng hướng"
 source: content/G16-symplectic-geometry/06-reduction/03-redu-coisotropic.md
-source_hash: "00000000"
+source_hash: "dd0c85a5"
 translator: agent
 reviewed_by: ""
 ---

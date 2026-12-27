@@ -1,7 +1,7 @@
 ---
 title: "Phép rút gọn symplectic"
 source: content/G16-symplectic-geometry/06-reduction/index.md
-source_hash: "00000000"
+source_hash: "271727bf"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Thương theo các tác động tự do"
 source: content/G16-symplectic-geometry/06-reduction/02-redu-quotient.md
-source_hash: "00000000"
+source_hash: "577475f0"
 translator: agent
 reviewed_by: ""
 ---

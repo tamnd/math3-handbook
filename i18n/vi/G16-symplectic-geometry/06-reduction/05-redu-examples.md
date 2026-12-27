@@ -1,7 +1,7 @@
 ---
 title: "Các ví dụ"
 source: content/G16-symplectic-geometry/06-reduction/05-redu-examples.md
-source_hash: "00000000"
+source_hash: "94f1371d"
 translator: agent
 reviewed_by: ""
 ---

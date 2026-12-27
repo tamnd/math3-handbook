@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-redu-cut.py in Vietnamese.
+'(a)~the plane without $\mu < c$': '(a)~mặt phẳng bỏ đi $\mu < c$'
+'(b)~the cut': '(b)~phép cắt'
+alt:
+  g16-redu-cut: "Hai khung. Bên trái là một vành khăn được tô với các đường tròn quanh một đĩa trắng có biên là một đường tròn màu cam. Bên phải là cùng các đường tròn đó, nhỏ hơn, quanh một chấm màu cam trong một đĩa được tô. Bên dưới mỗi hình có một nửa đường thẳng từ 0 với một dấu tại c, và phần sau c được vẽ đậm."
