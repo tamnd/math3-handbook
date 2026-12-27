@@ -37,16 +37,16 @@ For each $\zeta_1$ on this circle, $z_2 \mapsto f(\zeta_1, z_2, z_3, \ldots, z_n
 *The limit.* Put $s_j = t r_j$ with $t < 1$ and let $t \to 1$. In @eq:hsev-torus-integral the point $\zeta(\theta)$ for the radii $s$ has the distance at most $(1 - t) \lvert r \rvert$ from the point for the radii $r$. The function $f$ is uniformly continuous on the compact set $\overline{P}$, by @thm:mcont-heine-cantor. So the values $f(\zeta(\theta))$ converge uniformly in $\theta$. The factors $s_j e^{i\theta_j}$ converge uniformly too. The numbers $\lvert \zeta_j - z_j \rvert$ are at least $s_j - \lvert z_j - a_j \rvert$, and for $t$ close to 1 this is larger than a positive number that does not depend on $t$. So the whole integrand converges uniformly, and the integrals converge to the integral for $r$.
 :::
 
-The limit is needed. If $\zeta_2$ lies on its circle and $z_1$ inside its disc, then $(\zeta_1, \zeta_2)$ is a point of the boundary. Nothing in the assumption says that $f$ is holomorphic in $z_1$ there.
+The limit is needed. Let $n = 2$. If $\zeta_2$ lies on its circle and $z_1$ inside its disc, then $(z_1, \zeta_2)$ is a point of the boundary. Nothing in the assumption says that $f$ is holomorphic in $z_1$ there.
 
 ## Four ways to say it
 
-We need one fact on series. A power series $\sum_\nu c_\nu (z - a)^\nu$ is a sum over all multi-indices, and we always ask for absolute convergence.
+A power series $\sum_\nu c_\nu (z - a)^\nu$ is a sum over all multi-indices, and we always ask for absolute convergence.
 
 ::: lemma lem:hsev-termwise (Derivatives of a power series) {lean="none: Mathlib has it for power series in a normed space, not for series over multi-indices"}
 Suppose that $\sum_\nu c_\nu (z - a)^\nu$ converges absolutely at each point of $P(a, r)$, with the sum $g(z)$. Then $g$ is of class $C^1$ and holomorphic on $P(a, r)$, and
 $$ \partial_j g(z) = \sum_\nu \nu_j c_\nu (z - a)^{\nu - e_j} . $$ {#eq:hsev-termwise}
-This series again converges absolutely at each point of $P(a, r)$.
+Here a term with $\nu_j = 0$ is 0. This series again converges absolutely at each point of $P(a, r)$.
 :::
 
 ::: proof
@@ -127,7 +127,7 @@ func Value(f Func, r1, r2 float64, N int, z, w complex128) complex128 {
 ```
 
 ::: example ex:hsev-grid (Sixteen points on each circle)
-Let $f(z, w) = \frac{1}{3 - z - w}$, and take the unit torus and the point $(\frac12, \frac12)$, where $f = \frac12$. The errors for $N = 4, 8, 16, 32$ are 0.1059, 0.00480, $1.6 \cdot 10^{-5}$ and $2.3 \cdot 10^{-10}$. When $N$ becomes twice as large, the error is roughly squared.
+Let $f(z, w) = \frac{1}{3 - z - w}$, and take the unit torus and the point $(\frac12, \frac12)$, where $f = \frac12$. The errors for $N = 4, 8, 16, 32$ are 0.1059, 0.00480, $1.6 \cdot 10^{-5}$ and $2.3 \cdot 10^{-10}$. For large $N$ the error is roughly squared when $N$ becomes twice as large.
 :::
 
 @fig:hsev-torus shows the grid and the errors.
@@ -136,10 +136,10 @@ Let $f(z, w) = \frac{1}{3 - z - w}$, and take the unit torus and the point $(\fr
 Left: the torus as a square of the two angles, with opposite sides glued, and the grid for $N = 8$. Each dot is one value of $f$ in the sum. Right: the error at $(\frac12, \frac12)$ for even $N$ from 4 to 32 on a logarithmic scale. The dots approach the line $2^{-N}$.
 :::
 
-As in @prop:cif-trapezoid-error, the sum over $N$ points cannot tell $\zeta^m$ from $\zeta^{m + N}$. The error has two sources. The series @eq:hsev-kernel of the kernel has the ratio $\lvert z_j \rvert / r_j$, here $\frac12$. The function $f$ is holomorphic in $\zeta_j$ up to some radius $R_j > r_j$, if the other variables stay on their closed discs. Its coefficients fall with the ratio $r_j / R_j$. The error is about $q^N$, where $q$ is the largest of these ratios. Here each $R_j < 2$ is allowed, so $q$ is as close to $\frac12$ as we like. @exr:hsev-torus proves the rule.
+As in @prop:cif-trapezoid-error, the sum over $N$ points cannot tell $\zeta^m$ from $\zeta^{m + N}$. The error has two sources. The series @eq:hsev-kernel of the kernel has the ratio $\lvert z_j \rvert / r_j$, here $\frac12$. The function $f$ is holomorphic in $\zeta_j$ up to some radius $R_j > r_j$, if the other variables stay on their closed discs. Its coefficients fall with the ratio $r_j / R_j$. The error is at most a constant times $q^N$, where $q$ is the largest of these ratios. Here each $R_j < 2$ is allowed, so $q$ is as close to $\frac12$ as we like. @exr:hsev-torus proves this bound, and it shows a point where the error is much smaller.
 
 ::: check chk:hsev-cauchy
 1. Where does the proof of @thm:hsev-cauchy use that $f$ is continuous on the closed polydisc, and not only on $P$?
-2. Is $f(z, w) = \bar z w$ holomorphic in one of its variables on $\mathbb{C}^2$? Is it holomorphic at any point in the sense of @eq:hsev-cr?
+2. Is $f(z, w) = \bar z w$ holomorphic in one of its variables on $\mathbb{C}^2$? Is it complex differentiable at any point? Use @eq:hsev-cr.
 3. Compute $\frac{1}{(2\pi i)^2} \int \frac{1}{\zeta_1 \zeta_2} \, d\zeta_1 \, d\zeta_2$ over the unit torus. Which function and which point does this use in Cauchy's formula?
 :::

@@ -35,7 +35,9 @@ Show that a unitary matrix gives an automorphism of $B_n$. Then show that each a
 :::
 
 ::: exercise exr:hsev-torus-maximum {level=2}
-Let $f$ be continuous on $\overline{P}(a, r)$ and holomorphic on $P(a, r)$. Show that $\lvert f \rvert$ takes its maximum over $\overline{P}(a, r)$ on the torus $\mathbb{T}(a, r)$. Show that for the ball no closed set $S \subset \partial B_n$ with $S \ne \partial B_n$ has this property.
+Let $f$ be continuous on $\overline{P}(a, r)$ and holomorphic on $P(a, r)$. Show that $\lvert f \rvert$ takes its maximum over $\overline{P}(a, r)$ on the torus $\mathbb{T}(a, r)$.
+
+For the ball no smaller set serves all functions: let $S \subset \partial B_n$ with $S \ne \partial B_n$. Find a function $f$, continuous on $\overline{B_n}$ and holomorphic on $B_n$, such that $\lvert f \rvert$ does not take its maximum over $\overline{B_n}$ at any point of $S$.
 :::
 
 ::: exercise exr:hsev-schwarz-ball {level=2}
@@ -56,7 +58,7 @@ Let $f(z, w) = \frac{z \lvert w \rvert^2}{\lvert z \rvert^2 + \lvert w \rvert^2}
 :::
 
 ::: exercise exr:hsev-torus {level=2 compute=true}
-Let $f$ be continuous on $\overline{P}(0, r)$ and let $T_N f(z)$ be the sum @eq:hsev-grid. Let $R > r$. Suppose that for each $j$ the function $f$ is holomorphic on an open set that contains
+Let $T_N f(z)$ be the sum @eq:hsev-grid, and let $R > r$. Suppose that for each $j$ the function $f$ is holomorphic on an open set that contains
 $$ E_j = \{ \zeta : \lvert \zeta_j \rvert \le R_j , \ \lvert \zeta_i \rvert \le r_i \text{ for } i \ne j \} , \qquad \text{and } \lvert f \rvert \le M \text{ on } E_j . $$
 
 1. Let $z \in P(0, r)$, and let $q$ be the largest of all $\lvert z_j \rvert / r_j$ and $r_j / R_j$. Show that
@@ -74,7 +76,7 @@ Show that each automorphism of $\Delta^n$ has the form $z \mapsto (g_1(z_{\sigma
 :::
 
 ::: exercise exr:hsev-shears {level=4 source=forstnerickutzschebauch2022}
-Let $G$ be the group of all automorphisms $F$ of $\mathbb{C}^2$ with $F(0) = 0$ and $F'(0) = I$. For a bounded domain this group is trivial by @thm:hsev-cartan.
+Let $G$ be the group of all automorphisms $F$ of $\mathbb{C}^2$ with $F(0) = 0$ and $F'(0) = I$. For a bounded domain that contains 0 the same group is trivial by @thm:hsev-cartan.
 
 1. For $h \in \mathcal{O}(\mathbb{C})$ with $h(0) = h'(0) = 0$ let $S_h(z, w) = (z, w + h(z))$. Show that $h \mapsto S_h$ is an injective homomorphism into $G$. So $G$ contains a copy of the additive group $\mathbb{C}^N$ for each $N$.
 2. Show that $G$ is not abelian.

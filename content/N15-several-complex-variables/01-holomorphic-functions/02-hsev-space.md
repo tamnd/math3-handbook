@@ -29,7 +29,7 @@ For $n = 2$ you can draw the plane of $\lvert z \rvert$ and $\lvert w \rvert$. A
 A bidisc with center 0 in the plane of $\lvert z \rvert$ and $\lvert w \rvert$. Left: the bidisc is a rectangle. The two thick sides are the boundary, and the corner is the distinguished boundary. Right: the unit ball is a quarter of a disc, and its boundary is an arc with no special point.
 :::
 
-The picture also gives volumes. Let $E \subseteq \mathbb{C}^n$ be measurable, and let it depend only on the numbers $\rho_j = \lvert z_j \rvert$, with image $E'$. By @thm:fub-tonelli and polar coordinates in each variable, @thm:cvar-polar,
+The picture also gives volumes. Let $E \subseteq \mathbb{C}^n$ be a Borel set, and let it depend only on the numbers $\rho_j = \lvert z_j \rvert$, with image $E'$. By @thm:fub-tonelli and polar coordinates in each variable, @thm:cvar-polar,
 $$ \lambda(E) = (2\pi)^n \int_{E'} \rho_1 \cdots \rho_n \, d\rho_1 \cdots d\rho_n . $$ {#eq:hsev-volume}
 
 ::: example ex:hsev-volumes (Two volumes)

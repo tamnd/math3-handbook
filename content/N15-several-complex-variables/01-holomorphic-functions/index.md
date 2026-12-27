@@ -14,7 +14,7 @@ Now take a function $f(z, w)$ of two complex variables. Suppose that it is holom
 
 The tool is Cauchy's formula. For two variables we use it twice. Then the values on a product of two circles give the values on the product of two discs. This product of circles is a small part of the boundary: it has the dimension 2, and the whole boundary has the dimension 3. From the formula we get power series, estimates and limits, almost as for one variable.
 
-Not everything stays the same. The zeros of $zw$ fill two complex lines. The equation $\bar\partial u = f$ has more equations than unknown functions. And the last section proves that the ball and the product of two discs are different: no holomorphic change of variables turns one into the other.
+But the zeros of $zw$ fill two complex lines. The equation $\bar\partial u = f$ has more equations than unknown functions. And the last section proves that the ball and the product of two discs are different: no holomorphic change of variables turns one into the other.
 
 ## Goals
 

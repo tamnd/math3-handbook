@@ -38,7 +38,7 @@ Let $f$ be holomorphic and not constant on the domain $\Omega \subseteq \mathbb{
 Let $a \in U$ and $B(a, \varepsilon) \subseteq U$. By @thm:hsev-identity $f$ is not constant on this ball. So there is a slice through $a$ that is not constant on $\lvert \tau \rvert < \varepsilon$. By @thm:argp-open-mapping its image is an open set. This set contains $f(a)$ and lies in $f(U)$.
 :::
 
-The theorem is for functions, with values in $\mathbb{C}$. For maps with values in $\mathbb{C}^2$ it is false, and @sec:hsev-maps gives an example.
+For maps with values in $\mathbb{C}^2$ the theorem is false, and @sec:hsev-maps gives an example.
 
 ## Limits and compactness
 
@@ -49,7 +49,7 @@ Let $\Omega \subseteq \mathbb{C}^n$ be open, $f_k \in \mathcal{O}(\Omega)$ and $
 :::
 
 ::: proof
-The limit is continuous. By @thm:cif-weierstrass it is holomorphic in each variable. So $f \in \mathcal{O}(\Omega)$ by @thm:hsev-equivalent. Let $K \subset \Omega$ be compact. By @cor:mcont-nearest-point $K$ has a positive distance from the complement of $\Omega$, so there is $\delta > 0$ such that $K_\delta$ in @eq:hsev-compact-estimate is a compact subset of $\Omega$. That estimate for $f_k - f$ gives $\sup_K \lvert \partial^\nu (f_k - f) \rvert \le \nu! \, \delta^{-\lvert \nu \rvert} \sup_{K_\delta} \lvert f_k - f \rvert \to 0$.
+The limit is continuous. By @thm:cif-weierstrass it is holomorphic in each variable. So $f \in \mathcal{O}(\Omega)$ by @thm:hsev-equivalent. Let $K \subset \Omega$ be compact. By @cor:mcont-nearest-point $K$ has a positive distance from the complement of $\Omega$, so there is $\delta > 0$ such that $K_\delta$ in @eq:hsev-compact-estimate is a compact subset of $\Omega$. For $\Omega = \mathbb{C}^n$ each $\delta$ will do. The estimate for $f_k - f$ gives $\sup_K \lvert \partial^\nu (f_k - f) \rvert \le \nu! \, \delta^{-\lvert \nu \rvert} \sup_{K_\delta} \lvert f_k - f \rvert \to 0$.
 :::
 
 We can say this with a topology on $\mathcal{O}(\Omega)$. Let
@@ -64,7 +64,7 @@ Let $\Omega \subseteq \mathbb{C}^n$ be open. With the seminorms $\lVert \cdot \r
 If all $\lVert f \rVert_m$ are 0, then $f = 0$. Let $(f_k)$ be a Cauchy sequence for each seminorm. Then it converges uniformly on each $K_m$ to a function $f$, and $f \in \mathcal{O}(\Omega)$ by @thm:hsev-weierstrass. So the space is complete.
 :::
 
-A family $\mathcal{F} \subseteq \mathcal{O}(\Omega)$ is *locally bounded* if for each compact $K \subset \Omega$ there is a number $M_K$ with $\lvert f \rvert \le M_K$ on $K$ for all $f \in \mathcal{F}$. In the space above this says that each seminorm is bounded on $\mathcal{F}$.
+A family $\mathcal{F} \subseteq \mathcal{O}(\Omega)$ is *locally bounded* if for each compact $K \subset \Omega$ there is a number $M_K$ with $\lvert f \rvert \le M_K$ on $K$ for all $f \in \mathcal{F}$.
 
 ::: theorem thm:hsev-montel (Montel's theorem) {lean="none: not in Mathlib for several complex variables"}
 Let $\Omega \subseteq \mathbb{C}^n$ be open and let $\mathcal{F} \subseteq \mathcal{O}(\Omega)$ be locally bounded. Then each sequence in $\mathcal{F}$ has a subsequence that converges locally uniformly on $\Omega$, and its limit is in $\mathcal{O}(\Omega)$.
@@ -84,7 +84,7 @@ Hurwitz's theorem on limits of functions without zeros holds in $\mathbb{C}^n$ t
 
 ## Zeros
 
-Here is the first difference. For $n = 1$ the zeros of a function $f \ne 0$ on a domain have no limit point in the domain. For $n \ge 2$ no zero is isolated, as you show in @exr:hsev-hurwitz.
+For $n = 1$ the zeros of a function $f \ne 0$ on a domain have no limit point in the domain. For $n \ge 2$ no zero is isolated, as you show in @exr:hsev-hurwitz.
 
 ::: example ex:hsev-zero (The zeros of zw)
 The zero set of $f(z, w) = zw$ is the union of the two complex lines $z = 0$ and $w = 0$. @fig:hsev-zero shows its real points.
@@ -96,7 +96,7 @@ So $f$ vanishes on a set with many limit points and is not 0. The identity theor
 The real points of the zero set of $zw$ are the two axes. The curves $zw = c$ for four small values of $c$ come close to the cross. They have no corner and no double point.
 :::
 
-The set $zw = c$ with $c \ne 0$ is a graph, $w = c/z$. The cross is not a graph of a smooth function near the origin, in any coordinates. The next section makes this exact.
+The set $zw = c$ with $c \ne 0$ is a graph, $w = c/z$. The cross is not the graph of a holomorphic function near the origin, in any holomorphic coordinates. The next section shows this.
 
 ::: check chk:hsev-same
 1. Is $\mathbb{C}^n \setminus \{ z : z_1 = 0 \}$ connected? Use slices to find a path between two of its points.

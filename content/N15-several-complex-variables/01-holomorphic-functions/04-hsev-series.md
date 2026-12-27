@@ -8,17 +8,19 @@ title: Power series and estimates
 Let $\Omega \subseteq \mathbb{C}^n$ be open, $f \in \mathcal{O}(\Omega)$, and $P(a, r) \subseteq \Omega$. Then
 $$ f(z) = \sum_\nu c_\nu (z - a)^\nu \quad \text{for all } z \in P(a, r) , \qquad c_\nu = \frac{\partial^\nu f(a)}{\nu!} , $$ {#eq:hsev-taylor}
 where $\partial^\nu = \partial_1^{\nu_1} \cdots \partial_n^{\nu_n}$. The series converges normally on each compact set $K \subset P(a, r)$: the sum of the numbers $\sup_K \lvert c_\nu (z - a)^\nu \rvert$ is finite. For all radii $s < r$ the coefficient $c_\nu$ is the integral @eq:hsev-coefficient over the torus $\mathbb{T}(a, s)$.
+
+The series is unique: if $\sum_\nu b_\nu (z - a)^\nu$ converges absolutely to $f(z)$ at each point $z$ of some polydisc $P(a, t) \subseteq \Omega$, then $b_\nu = c_\nu$ for all $\nu$.
 :::
 
 ::: proof
 Let $s < r$. Then $\overline{P}(a, s) \subset \Omega$. The step from 2 to 3 in the proof of @thm:hsev-equivalent gives $f(z) = \sum_\nu c_\nu (z - a)^\nu$ on $P(a, s)$, with the coefficients @eq:hsev-coefficient over $\mathbb{T}(a, s)$.
 
-Apply @lem:hsev-termwise again and again. The series of $\partial^\nu f$ on $P(a, s)$ comes from the series of $f$ term by term. At $z = a$ only the term $c_\nu (z - a)^\nu$ is left, and $\partial^\nu (z - a)^\nu = \nu!$. So $c_\nu = \partial^\nu f(a) / \nu!$. The right side does not contain $s$, so all radii $s < r$ give the same coefficients. Each $z \in P(a, r)$ lies in some $P(a, s)$, and @eq:hsev-taylor holds in all of $P(a, r)$.
+Now let $\sum_\nu b_\nu (z - a)^\nu$ converge absolutely to $f(z)$ on some polydisc $P(a, t) \subseteq \Omega$. Apply @lem:hsev-termwise again and again. The series of $\partial^\nu f$ on $P(a, t)$ comes from this series term by term. At $z = a$ only the term $b_\nu (z - a)^\nu$ is left, and $\partial^\nu (z - a)^\nu = \nu!$. So $b_\nu = \partial^\nu f(a) / \nu!$, and the series is unique. For $t = s$ and $b_\nu = c_\nu$ this is the formula for $c_\nu$ in @eq:hsev-taylor. It does not contain $s$, so all radii $s < r$ give the same coefficients. Each $z \in P(a, r)$ lies in some $P(a, s)$, and @eq:hsev-taylor holds in all of $P(a, r)$.
 
 Let $K \subset P(a, r)$ be compact. The maximum of $\lvert z_j - a_j \rvert$ on $K$ is smaller than $r_j$, so $K \subset \overline{P}(a, s)$ for some $s < r$. The series converges absolutely at $a + s$, and $\sup_K \lvert c_\nu (z - a)^\nu \rvert \le \lvert c_\nu \rvert s^\nu$.
 :::
 
-So the series converges at least in every polydisc with center $a$ that fits into $\Omega$. It can converge in more points.
+The set where the series converges need not be a polydisc.
 
 ::: example ex:hsev-series (A series and all its points)
 For $f(z, w) = \frac{1}{3 - z - w}$ and $\lvert z \rvert + \lvert w \rvert < 3$ the geometric series and the binomial formula give

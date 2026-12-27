@@ -114,7 +114,7 @@ If $j > \alpha$, take $S = 1$ and let $R \to \infty$: then $c_{jk} = 0$. If $k >
 $$ \lvert f(z) \rvert^k \le C m^k , \qquad C = \prod_{j=1}^n \frac{r_j}{r_j - \lvert z_j - a_j \rvert} , $$
 and $C$ does not depend on $k$. So $\lvert f(z) \rvert \le C^{1/k} m$. Let $k \to \infty$: $\lvert f(z) \rvert \le m$. By continuity this holds on $\overline{P}(a, r)$.
 
-*The ball.* Let $S \subset \partial B_n$ be closed with $S \ne \partial B_n$, and take $p \in \partial B_n$ with $p \notin S$. Let $f(z) = 1 + \langle z, p \rangle$. On $\overline{B_n}$ we have $\lvert f(z) \rvert \le 2$, and $f(p) = 2$. If $\lvert f(z) \rvert = 2$, then $\langle z, p \rangle = 1$. So $\lvert z - p \rvert^2 = \lvert z \rvert^2 + 1 - 2 \operatorname{Re} \langle z, p \rangle \le 0$ and $z = p$. So $\lvert f \rvert$ takes its maximum only at $p$, and not on $S$.
+*The ball.* Since $S \ne \partial B_n$, there is $p \in \partial B_n$ with $p \notin S$. Let $f(z) = 1 + \langle z, p \rangle$. On $\overline{B_n}$ we have $\lvert f(z) \rvert \le 2$, and $f(p) = 2$. If $\lvert f(z) \rvert = 2$, then $\langle z, p \rangle = 1$. So $\lvert z - p \rvert^2 = \lvert z \rvert^2 + 1 - 2 \operatorname{Re} \langle z, p \rangle \le 0$ and $z = p$. So $\lvert f \rvert$ takes its maximum only at $p$, and not on $S$.
 :::
 
 ::: solution exr:hsev-schwarz-ball

@@ -9,7 +9,7 @@ The map $z \mapsto \frac{\lvert z \rvert}{\lvert z \rvert_\infty} z$, with $0 \m
 The $m$-th iterate of $F(x) = x + x^2$ is $x + m x^2 + \cdots$. @fig:hsev-iterates shows how the iterates leave each bounded interval.
 
 ::: figure fig:hsev-iterates {fig=n15-hsev-iterates width=0.72}
-The iterates $F^m$ of $F(x) = x + x^2$ for $m = 1, 2, 4, 8$. All graphs touch the diagonal at the fixed point 0. The second derivative at 0 grows like $m$, so each point $x > 0$ passes the bound 1 after enough steps.
+The iterates $F^m$ of $F(x) = x + x^2$ for $m = 1, 2, 4, 8$. All graphs touch the diagonal at the fixed point 0. The second derivative at 0 is $2m$. Each $x > 0$ passes the bound 1 after enough steps, because each step adds at least $x^2$.
 :::
 
 ::: theorem thm:hsev-cartan (Cartan's uniqueness theorem) {lean="none: not in Mathlib"}
@@ -36,7 +36,7 @@ Let $\Omega, D \subset \mathbb{C}^n$ be bounded circular domains that contain 0,
 :::
 
 ::: proof
-Fix $\theta$ and put $G(z) = F^{-1}\bigl( e^{-i\theta} F(e^{i\theta} z) \bigr)$. This is a holomorphic map from $\Omega$ to $\Omega$ with $G(0) = 0$ and $G'(0) = F'(0)^{-1} e^{-i\theta} F'(0) e^{i\theta} = I$. By @thm:hsev-cartan $G(z) = z$, so $F(e^{i\theta} z) = e^{i\theta} F(z)$ for all $\theta$. Compare the coefficients at $z^\nu$ in a component of $F$: we get $e^{i \lvert \nu \rvert \theta} c_\nu = e^{i\theta} c_\nu$ for all $\theta$. So $c_\nu = 0$ if $\lvert \nu \rvert \ne 1$, and $F$ is linear near 0. By @thm:hsev-identity it is linear on $\Omega$.
+Fix $\theta$ and put $G(z) = F^{-1}\bigl( e^{-i\theta} F(e^{i\theta} z) \bigr)$. This is a holomorphic map from $\Omega$ to $\Omega$ with $G(0) = 0$ and $G'(0) = F'(0)^{-1} e^{-i\theta} F'(0) e^{i\theta} = I$. By @thm:hsev-cartan $G(z) = z$, so $F(e^{i\theta} z) = e^{i\theta} F(z)$ for all $\theta$. The series of both sides at 0 have the same coefficients, by @thm:hsev-taylor. So for each component of $F$ we get $e^{i \lvert \nu \rvert \theta} c_\nu = e^{i\theta} c_\nu$ for all $\theta$. So $c_\nu = 0$ if $\lvert \nu \rvert \ne 1$, and $F$ is linear near 0. By @thm:hsev-identity it is linear on $\Omega$.
 :::
 
 ## Automorphisms
@@ -84,7 +84,7 @@ $$ 1 = \tfrac12 \bigl( \lvert u + v \rvert^2 + \lvert u - v \rvert^2 \bigr) = \l
 So $L e_2 = 0$, and $L$ is not invertible. This is a contradiction.
 :::
 
-The proof uses the automorphisms of the ball only. It also shows what separates the domains. The boundary of the bidisc contains the flat discs $\{ (e^{i\alpha}, \tau) : \lvert \tau \rvert < 1 \}$. The ball is strictly convex, so its boundary contains no segment and no disc of a complex line. See @fig:hsev-boundary.
+The proof shows what separates the domains. The boundary of the bidisc contains the flat discs $\{ (e^{i\alpha}, \tau) : \lvert \tau \rvert < 1 \}$. The ball is strictly convex, so its boundary contains no segment and no disc of a complex line. See @fig:hsev-boundary.
 
 ::: figure fig:hsev-boundary {fig=n15-hsev-boundary width=0.95 panels=2}
 Left: the boundary of the bidisc in the plane of $\lvert z \rvert$ and $\lvert w \rvert$. The thick side at the right stands for the flat discs $z = e^{i\alpha}$, $\lvert w \rvert < 1$. Right: the boundary of the ball has no straight piece.
