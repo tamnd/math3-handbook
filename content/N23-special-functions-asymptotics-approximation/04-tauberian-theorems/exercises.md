@@ -147,4 +147,4 @@ Prove @thm:taub-tauber-first in Lean for real numbers $a_n$. State the convergen
 
 - A thermometer shows the mean of the temperature over the last hour. What must you know about the temperature before you can say anything about one single minute? Compare your answer with the two obstacles of @sec:taub-opening.
 - The theorem of Hardy and Littlewood has a proof with polynomials and a proof with Fourier transforms. Explain to a friend which one you would use for a new method of summation, and why.
-- Hadamard and de la Vallée Poussin used many facts about $\zeta$ in 1896, and we used one fact on the line $\operatorname{Re} s = 1$. Where did the rest of the work go?
+- In our proof of the prime number theorem we know that $\zeta$ has no zero on the line $\operatorname{Re} s = 1$, and we use no bound for its size. Which part of the proof does the rest of the work?

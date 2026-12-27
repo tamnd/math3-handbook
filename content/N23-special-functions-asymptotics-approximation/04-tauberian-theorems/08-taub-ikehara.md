@@ -39,7 +39,7 @@ By @eq:taub-ikehara-mean the left side is at most $c + \int_{-1}^{1} |G(\xi)| \,
 
 This is the **Wiener-Ikehara theorem**. The value of $S$ at a jump does not matter, since the proof uses only that $S$ is nondecreasing.
 
-How much of Wiener's theorem did we use? Only the family form, and only for the kernels $F_\lambda$. For this family the division is easy. If $\hat g = 0$ outside $[-A, A]$ with $A > 0$, then $\hat V_A = 1$ on this interval, so
+How much of Wiener's theorem did we use? Only the family form, and only for the kernels $F_\lambda$. For this family the division is easy. Let $g \in L^1(\mathbb{R})$ with $\hat g = 0$ outside $[-A, A]$, where $A > 0$. Then $\hat V_A = 1$ on this interval, so
 $$ g = V_A * g = F_{2A} * (2g) - F_A * g . $$
 This replaces the whole of @lem:taub-division, and there is no geometric series and no cover. So the theorem of Wiener and Ikehara is easier than Wiener's theorem. In @sec:taub-prime we had only one kernel $K$, and the general lemma was needed.
 

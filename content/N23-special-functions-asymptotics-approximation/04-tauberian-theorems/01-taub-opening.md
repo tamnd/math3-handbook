@@ -22,7 +22,7 @@ Convergence, summability by arithmetic means and Abel summability. The arrows to
 
 The second problem is the one of @eq:taub-factorial-mean. The function $\psi(x) = \sum_{n \le x} \Lambda(n)$ is a step function that is hard to compute, and the mean $\frac1x \sum_{n \le x} \psi(x/n)$ is $\ln x - 1$ with a small error. We want the size of $\psi(x)$.
 
-If $\psi(x)/x$ has a limit $c$, then @eq:taub-factorial-mean gives $c = 1$ (@chk:taub-opening). But does the limit exist? This is the question that Chebyshev could not answer in the 1850s [@chebyshev1852]. He used the factorials and found that $\psi(x)/x$ stays between two positive numbers near 1. The first proofs that the limit exists came in 1896, by Hadamard and by de la Vallée Poussin [@hadamard1896; @vallee1896].
+If $\psi(x)/x$ has a limit $c$, then @eq:taub-factorial-mean gives $c = 1$ (@chk:taub-opening). But does the limit exist? In 1852 Chebyshev used the factorials and found that $\psi(x)/x$ stays between two positive numbers near 1 for large $x$ [@chebyshev1852]. This does not answer the question. The first proofs that the limit exists came in 1896, by Hadamard and by de la Vallée Poussin [@hadamard1896; @vallee1896].
 
 ## Both means are convolutions
 
@@ -37,7 +37,7 @@ In @sec:taub-prime we integrate this once more, and then it is a convolution $k 
 
 So in both problems we know the limit of $(k * h)(x)$ as $x \to \infty$, and we want the limit of $h$. There are two obstacles.
 
-- The kernel can lose information. Let the transform $\hat k$ be zero at a point $\xi_0$. Then the function $h(x) = e^{2\pi i x \xi_0}$ has $k * h = \hat k(\xi_0) h = 0$. For $\xi_0 \ne 0$ this $h$ has no limit. For $\xi_0 = 0$ it is constant, and $k * h = 0$ does not tell us which constant. Wiener's theorem says that zeros of $\hat k$ are the only way in which a kernel in $L^1(\mathbb{R})$ loses information about bounded functions.
+- The kernel can lose information. Let $k \in L^1(\mathbb{R})$, and let its transform $\hat k$ be zero at a point $\xi_0$. Then the function $h(x) = e^{2\pi i x \xi_0}$ has $k * h = \hat k(\xi_0) h = 0$. For $\xi_0 \ne 0$ this $h$ has no limit. For $\xi_0 = 0$ it is constant, and $k * h = 0$ does not tell us which constant. Wiener's theorem says that zeros of $\hat k$ are the only way in which a kernel in $L^1(\mathbb{R})$ loses information about bounded functions.
 - A mean does not see a short peak. Even if all means of $h$ tend to $c$, the function $h$ can have peaks that become narrower and narrower. So we need a condition on $h$, and the right one says that $h$ cannot fall quickly.
 
 The chapter treats power series first, in @sec:taub-tauber and @sec:taub-karamata, with polynomials and without Fourier transforms. The result is the theorem of Hardy and Littlewood (@thm:taub-hardy-littlewood). Then come the division by $\hat k$ in @sec:taub-division and Wiener's theorem in @sec:taub-wiener. The last sections use it: for power series again, for the prime number theorem, and for Dirichlet series with a pole.

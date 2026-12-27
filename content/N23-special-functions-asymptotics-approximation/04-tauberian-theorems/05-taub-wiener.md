@@ -42,7 +42,7 @@ This is **Wiener's Tauberian theorem**. The condition on $\hat k$ cannot be left
 ::: example ex:taub-zero (A kernel with a zero of its transform)
 Let $k$ be the indicator of $[0, 1]$. Then $(k * h)(x) = \int_{x-1}^{x} h(y) \, dy$ is the mean of $h$ over the last unit of time. The transform is
 $$ \hat k(\xi) = \int_0^1 e^{-2\pi i x \xi} \, dx = e^{-\pi i \xi} \, \frac{\sin \pi \xi}{\pi \xi} , $$
-and it is 0 at each integer $\xi \ne 0$. Let $h(x) = e^{2 \pi i x}$. This function is bounded, and $k * h = 0$, because each mean is over a full period. But for $g$ with $\hat g(1) \ne 0$ we have $(g * h)(x) = \hat g(1) e^{2\pi i x}$, and this has no limit.
+and it is 0 at each integer $\xi \ne 0$. Let $h(x) = e^{2 \pi i x}$. This function is bounded, and $k * h = 0$, because each mean is over a full period. But for $g \in L^1(\mathbb{R})$ with $\hat g(1) \ne 0$ we have $(g * h)(x) = \hat g(1) e^{2\pi i x}$, and this has no limit.
 
 The real part $\cos 2\pi x$ is bounded, uniformly continuous and hence slowly decreasing. So the mean over intervals of length 1 does not control even such a smooth function. If we also know the means over intervals of length $\sqrt2$, then the family form applies. The transform of the indicator of $[0, \sqrt2]$ is 0 only at the points $\frac{m}{\sqrt2}$ with integers $m \ne 0$, and none of them is an integer.
 :::

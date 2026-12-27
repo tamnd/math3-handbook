@@ -4,7 +4,7 @@ title: Division on a compact set of frequencies
 
 ## Kernels with transforms of compact support
 
-Wiener's theorem starts from a mean $k * h$ and needs other means $g * h$. If $g = k * u$, then $g * h = u * (k * h)$, and we know enough. So the question is: which functions $g$ in $L^1(\mathbb{R})$ are of the form $k * u$? For the transforms the equation is $\hat g = \hat k \hat u$, so we must divide by $\hat k$ and stay among the transforms of functions in $L^1(\mathbb{R})$. This section does the division when $\hat g$ is 0 outside a compact interval. First we need functions whose transforms are triangles and trapezoids.
+Wiener's theorem starts from a mean $k * h$ and needs other means $g * h$, for a bounded measurable function $h$ and for $k, g \in L^1(\mathbb{R})$. If $g = k * u$ with $u \in L^1(\mathbb{R})$, then $g * h = u * (k * h)$, and we know enough. So the question is: which functions $g$ in $L^1(\mathbb{R})$ are of the form $k * u$? For the transforms the equation is $\hat g = \hat k \hat u$, so we must divide by $\hat k$ and stay among the transforms of functions in $L^1(\mathbb{R})$. This section does the division when $\hat g$ is 0 outside a compact interval. First we need functions whose transforms are triangles and trapezoids.
 
 ::: definition def:taub-fejer-kernel (Fejér kernel on the line)
 For $\lambda > 0$ let
