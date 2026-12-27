@@ -10,7 +10,7 @@ In this section graphs have no loops. This is no loss: a vertex with a loop is i
 
 Take the cycle with five vertices and the weights 1. Put $\frac12$ on each vertex. Each edge has the sum 1, and the value is $\frac52$. No solution is cheaper: add the inequalities of the five edges, and each vertex is counted twice, so $2 \sum x_v \ge 5$. A real cover needs three vertices, since two vertices meet at most four edges.
 
-Is $\frac12$ a special property of this cycle? Try to find a graph where a corner of the program has an entry $\frac13$. You will not succeed.
+Is $\frac12$ a special property of this cycle? Try to find a graph where a corner of the program has an entry $\frac13$.
 
 ## Every corner is half-integral
 
@@ -35,18 +35,12 @@ The set $S$ needs only an optimal solution, not a corner. For every optimal $x$ 
 
 For the cycle with five vertices $S$ has all five vertices, and $5 = 2L$. For the complete graph $K_n$ the program has the value $\frac n2$, and each cover needs $n - 1$ vertices (@exr:lpro-complete). So $\operatorname{opt} / L$ comes near to 2, and no proof against $L$ gives a smaller ratio.
 
-::: remark rem:lpro-by-flow (Halves from a minimum cut)
-For this program we need no solver. Take two copies $v'$ and $v''$ of each vertex, both with the weight $w_v$, and join $u'$ with $v''$ and $v'$ with $u''$ for each edge $uv$. Find a cheapest vertex cover $C$ of this bipartite graph. This is a minimum cut problem: the arcs from a source to $v'$ and from $v''$ to a sink have the capacity $w_v$, and the arcs between the copies have no limit. Let $x_v$ be half of the number of copies of $v$ in $C$. The edges $u'v''$ and $v'u''$ are both covered, so $x_u + x_v \ge 1$.
-
-This $x$ is optimal. Let $z$ be any solution of @eq:lpro-cover-program. If both copies of $v$ get the number $z_v$, we have a solution of the program for the bipartite graph, with the value $2wz$. By Chapter 7 the program of a bipartite graph has an optimal solution with integers, so $w(C) \le 2wz$, and $wx = \frac12 w(C) \le wz$.
-:::
-
 ## The ones and the zeros stay
 
 The entries 1 and 0 of a solution with halves are more than a hint. In @fig:lpro-halves the vertex s has the value 1, its neighbors p and q have the value 0, and the cycle a, b, c, d, e has the value $\frac12$ everywhere. The value of the program is $\frac72$. A smallest cover consists of s and three vertices of the cycle. It contains the vertex with 1, and it does not contain the vertices with 0. This is always possible.
 
 ::: figure fig:lpro-halves {fig=c7-lpro-halves width=0.95}
-(a) An optimal solution of the vertex cover program with the weights 1. The filled vertex s has the value 1, the half-filled vertices have the value $\frac12$, and the empty vertices p and q have the value 0. (b) The part that stays when s, p and q are gone. The three filled vertices and s are a smallest cover of the whole graph.
+(a) An optimal solution of the vertex cover program with the weights 1. The filled vertex s has the value 1, the half-filled vertices have the value $\frac12$, and the empty vertices p and q have the value 0. (b) The part that stays when s, p and q are gone, with a smallest cover.
 :::
 
 ::: theorem thm:lpro-nemhauser-trotter (Nemhauser and Trotter) {lean="none: Mathlib has no linear programs over graphs; checked by the Go tests"}
@@ -59,7 +53,7 @@ Let $w \ge 0$, and let $x$ be an optimal solution of @eq:lpro-cover-program with
 ::: proof
 *Part 1.* Let $C$ be a cheapest vertex cover of $G$, and let $C' = (C \setminus V_0) \cup V_1$. We show first that $C'$ is a cover. If an edge has an end in $V_0$, its other end has the value 1, so it is in $V_1 \subseteq C'$. If an edge has no end in $V_0$, then the end that lies in $C$ is still in $C'$.
 
-Now we compare the weights. Let $A = C \cap V_0$ be the vertices that went out, and $B = V_1 \setminus C$ the vertices that came in. We must show that $w(B) \le w(A)$. Change the solution of the program: let $x'$ be $x$ with $\frac12$ added on $A$ and $\frac12$ subtracted on $B$. So on $A$ and on $B$ the value of $x'$ is $\frac12$. Is $x'$ feasible? Only an edge $uv$ with $u \in B$ can be in danger. Since $u \notin C$, the other end $v$ is in $C$. If $v \in V_0$, then $v \in A$ and $x'_v = \frac12$. If $v \in V_{1/2}$, then $x'_v = \frac12$ too. If $v \in V_1$, then $v \notin B$ and $x'_v = 1$. In all cases $x'_u + x'_v \ge 1$. Since $x$ is optimal, $0 \le wx' - wx = \frac12 w(A) - \frac12 w(B)$. So $w(C') = w(C) - w(A) + w(B) \le w(C)$, and $C'$ is a cheapest cover.
+Now we compare the weights. Let $A = C \cap V_0$ be the vertices that went out, and $B = V_1 \setminus C$ the vertices that came in. We must show that $w(B) \le w(A)$. Change the solution of the program: let $x'$ be $x$ with $\frac12$ added on $A$ and $\frac12$ subtracted on $B$. So on $A$ and on $B$ the value of $x'$ is $\frac12$. Is $x'$ feasible? Only an edge $uv$ with $u \in B$ can be in danger. Since $u \notin C$, the other end $v$ is in $C$. If $v \in V_0$, then $v \in A$ and $x'_v = \frac12$. If $v \in V_{1/2}$, then $x'_v = \frac12$ too. If $v \in V_1$, then $v \notin B$ and $x'_v = 1$. So $x'_u + x'_v \ge 1$. Since $x$ is optimal, $0 \le wx' - wx = \frac12 w(A) - \frac12 w(B)$. So $w(C') = w(C) - w(A) + w(B) \le w(C)$, and $C'$ is a cheapest cover.
 
 *Part 2.* A vertex of $V_{1/2}$ has no neighbor in $V_0$, because $\frac12 + 0 < 1$. So each edge of $G$ has an end in $V_1$, or it is an edge of $H$, and $V_1 \cup D$ is a cover. The cover $C'$ of part 1 consists of $V_1$ and a cover of $H$. Hence $w(V_1 \cup D) \le w(C')$.
 
@@ -67,8 +61,6 @@ Now let the weights be 1. If the program for $H$ had a solution $z$ with a value
 :::
 
 So we may take $V_1$, throw away $V_0$, and work on $H$. The part with halves is the hard core of the problem. In the second part with weights 1, a large core tells us that every cover is large. If we ask for a cover with at most $k$ vertices, then $H$ has at most $2(k - \lvert V_1 \rvert)$ vertices, or the answer is no. The size of $G$ does not matter after this step. With general weights the bound for the number of vertices fails, because many vertices of the weight 0 can be in $H$.
-
-For different optimal solutions the sets $V_0$ and $V_1$ can be different. In a graph with one edge and the weights 1 the solutions $(1, 0)$, $(0, 1)$ and $(\frac12, \frac12)$ are all optimal. The theorem holds for each of them.
 
 ::: pitfall pit:lpro-three (Halves are special)
 The theorem is false for inequalities with three unknowns. If the rows have the form $x_u + x_v + x_w \ge 1$, thirds occur, as in Section 10.1. The halves come from the two ends of an edge.
@@ -78,5 +70,4 @@ The theorem is false for inequalities with three unknowns. If the rows have the 
 1. Give an optimal solution with halves and the set $S$ for a path with three vertices and the weights 1.
 2. A star has a center of weight 5 and three leaves of the weights 1, 1, 2. Find the value $L$ and a cheapest cover.
 3. The triangle has the weights 1, 1, 5. Find $L$ and $S$. How far is $S$ from the best cover?
-4. Where does the proof of @thm:lpro-half-integral use that an inequality has only two unknowns?
 :::

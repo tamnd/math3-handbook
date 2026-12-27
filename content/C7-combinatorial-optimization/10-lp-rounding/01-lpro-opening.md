@@ -20,9 +20,9 @@ Check two districts. For a we have $\frac23 + \frac13 = 1$, and for d we have $\
 
 ## A proof without the program
 
-Must we trust the computer that $\frac{19}{6}$ is the minimum? No. Let each district offer an amount of money for a station near it. The districts a, b, c offer $\frac13$ each, d offers $\frac23$, and e, f, g offer $\frac12$ each. Now look at each site. The districts near site 1 offer $\frac13 + \frac13 + \frac13 = 1$. The districts near site 2 offer $\frac13 + \frac23 = 1$, and near site 5 they offer $\frac12 + \frac12 = 1$. In the same way each site gets offers of exactly 1. In a real plan each district is near some station. If we add the offers over all stations, each offer is counted at least once. So
+Must we trust the computer that $\frac{19}{6}$ is the minimum? No. Let each district offer an amount of money for a station near it. The districts a, b, c offer $\frac13$ each, d offers $\frac23$, and e, f, g offer $\frac12$ each. The districts near site 1 offer $\frac13 + \frac13 + \frac13 = 1$, and near site 2 they offer $\frac13 + \frac23 = 1$. In the same way each site gets offers of exactly 1. In a real plan each district is near some station. If we add the offers over all stations, each offer is counted at least once. So
 $$ \text{number of stations} \ \ge \ \tfrac13 + \tfrac13 + \tfrac13 + \tfrac23 + \tfrac12 + \tfrac12 + \tfrac12 = \tfrac{19}{6} . $$
-The offers are a feasible solution $y$ of the dual program: maximize the sum of the $y_p$, such that no site gets more than 1. By @prop:pldy-duality every feasible $y$ gives a lower bound, and the best $y$ gives the value $L$. This is important for the chapter. *We do not need the best dual solution.* Any feasible one proves something.
+The offers are a feasible solution $y$ of the dual program: maximize the sum of the $y_p$, such that no site gets more than 1. By @prop:pldy-duality every feasible $y$ gives a lower bound, and the best $y$ gives the value $L$. *We do not need the best dual solution.* Any feasible one proves something.
 
 ## From parts to a plan
 
@@ -30,7 +30,7 @@ How do we get a real plan from $x$? The first idea is the usual rounding: build 
 
 The number of terms tells us where to put the border. Each district is near at most three sites. The three numbers have at least the sum 1, so one of them is at least $\frac13$. If we build at each site with $x_i \ge \frac13$, then each district gets a station. And each station is paid by its part: $1 \le 3 x_i$. So this plan has at most $3L$ stations. Here it builds at all seven sites, and $3L = 9.5$.
 
-Seven stations are a bad plan when four are enough. But look at what we have proved. The argument used no property of this town, except that no district has more than three sites. For each such town, with thousands of districts, the plan has at most three times as many stations as the best one. We know this without knowing the best one.
+Seven stations are a bad plan when four are enough. But look at what we have proved. The argument used no property of this town, except that no district has more than three sites. For each such town, also with thousands of districts, the plan has at most three times as many stations as the best one.
 
 ## The pattern
 

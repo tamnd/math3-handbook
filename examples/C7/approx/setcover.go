@@ -1,6 +1,9 @@
 package approx
 
-import "math/big"
+import (
+	"math/big"
+	"slices"
+)
 
 // SetCover is a family of subsets of {0, …, N−1}, each with a cost that is not negative.
 type SetCover struct {
@@ -88,6 +91,20 @@ func (s SetCover) Greedy() (chosen []int, price []*big.Rat) {
 	}
 	// endregion greedy
 	return chosen, price
+}
+
+// Prune goes through the chosen sets, the most expensive ones first, and removes each set that is not needed.
+func (s SetCover) Prune(chosen []int) []int {
+	left := slices.Clone(chosen)
+	order := slices.Clone(chosen)
+	slices.SortStableFunc(order, func(a, b int) int { return s.Cost[b] - s.Cost[a] })
+	for _, i := range order {
+		rest := slices.DeleteFunc(slices.Clone(left), func(j int) bool { return j == i })
+		if s.Covers(rest) {
+			left = rest
+		}
+	}
+	return left
 }
 
 // Covers reports whether the chosen sets contain all elements.

@@ -16,6 +16,6 @@ Chapter 11 of this volume replaces the linear program by a program with vectors,
 
 ## Other books
 
-[@williamsonshmoys2011] is the standard book on the design of such algorithms. Its Chapter 1 introduces rounding, dual fitting and the primal-dual method with set cover, Chapter 4 rounds programs, Chapter 5 is on random choices, Chapter 7 on the primal-dual method and Chapter 11 on corners and iterative rounding. [@vazirani2001, Chapters 13 to 24] treats many problems of this kind, each with its program. [@lauravisingh2011] is about iterative rounding and also proves many exact theorems with it.
+[@williamsonshmoys2011] is the standard book on the design of such algorithms. Its Chapters 1, 4, 5, 7 and 11 treat the methods of this chapter. [@vazirani2001, Chapters 13 to 24] treats many problems of this kind, each with its program. [@lauravisingh2011] is about iterative rounding and also proves many exact theorems with it.
 
 Mathlib has vertex covers as `SimpleGraph.IsVertexCover` and harmonic numbers as `harmonic` [@mathlib2026]. As far as we found, it has no linear programs for covers and none of the ratios of this chapter. @exr:lpro-lean-cover proves one of them.

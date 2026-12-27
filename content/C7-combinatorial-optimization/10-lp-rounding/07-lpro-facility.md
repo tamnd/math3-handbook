@@ -2,7 +2,7 @@
 title: Where to open
 ---
 
-A chain has six shops and wants to open stores that supply them. Three places are possible, and it costs 4, 2 and 4 to open them. The table has the distances along the streets of a town. Each shop is supplied from the nearest open place. Which places do we open, so that the opening costs plus all distances are as small as possible?
+A chain has six shops and wants to open stores that supply them. Three places are possible, and it costs 4, 2 and 4 to open them. The table has the distances along the streets of a town. Each shop is supplied from the nearest open place. We want the smallest sum of the opening costs and all distances.
 
 | | Shop 1 | Shop 2 | Shop 3 | Shop 4 | Shop 5 | Shop 6 | Opening |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -45,12 +45,10 @@ At the same time there can be several events. We handle them one after the other
 ::: example ex:lpro-six-shops (Six shops and three places)
 At the time 4 the shop 1 pays 1 to the place 1, and the shop 2 pays 3 to it. This is the full cost 4. At the same moment the place 2 has the full 2 from the shop 4, and the place 3 has $3 + 1$ from the shops 1 and 2. So all three places are paid at the time 4. The shops 1, 2, 4 and 6 have a place at a distance of at most 4, and they stop. The shops 3 and 5 reach a paid place at the time 5. We get $\alpha = (4, 4, 5, 4, 5, 4)$ with the sum 26.
 
-The places 1 and 3 are in conflict, because the shops 1 and 2 paid for both. The program opens the place 1 first, then the place 2, and refuses the place 3. The cost is $6 + 24 = 30$. The dual value 26 proves that no plan is cheaper than 26, and the places 2 and 3 reach it. In phase two the order of the places 1 and 3 was a tie, and the program was not lucky.
+The places 1 and 3 are in conflict, because the shops 1 and 2 paid for both. The program opens the place 1 first, then the place 2, and refuses the place 3. The cost is $6 + 24 = 30$. The dual value 26 proves that no plan is cheaper than 26, and the places 2 and 3 reach it.
 :::
 
-Why do we need the second phase? If we open all paid places, then the shop 1 has given 3 to the place 3 and 1 to the place 1, but it has only $\alpha_1 = 4$ and also a way to go. One payment would be used twice. After phase two each client pays for at most one open place.
-
-But now some clients have lost their witness. The shop 5 stopped because of the place 3, and this place is closed. How far is its new way? @fig:lpro-facility shows the detour. The witness 3 was refused because of the place 1, and the shop 1 paid for both. So there is a way from the shop 5 to the place 3, from there to the shop 1, and on to the place 1. It has the length $5 + 1 + 3 = 9$, and $9 \le 3 \alpha_5 = 15$.
+Why do we need the second phase? If we open all paid places, then the shop 1 pays 1 and 3 for two places, and it has nothing left for its way. After phase two each client pays for at most one open place. But now some clients have lost their witness. The shop 5 stopped because of the place 3, and this place is closed. How far is its new way? @fig:lpro-facility shows the detour. The witness 3 was refused because of the place 1, and the shop 1 paid for both. So there is a way from the shop 5 to the place 3, from there to the shop 1, and on to the place 1. It has the length $5 + 1 + 3 = 9$, and $9 \le 3 \alpha_5 = 15$.
 
 ::: figure fig:lpro-facility {fig=c7-lpro-facility width=0.98}
 (a) The shares at the time 4. The shops 1 and 2 give 1 and 3 to the place 1, and 3 and 1 to the place 3. Both places collect their full cost 4. (b) The detour of the shop 5 after the place 3 is closed. The three thick parts have the lengths 5, 1 and 3, and the dashed way to the place 1 is not longer than 9.
@@ -79,7 +77,6 @@ A place with $f_i = 0$ is paid at the time 0 and has no payers. So it is in no c
 
 ::: check chk:lpro-facility
 1. Let the program open the place 3 before the place 1. Which places are open then, and what is the cost?
-2. There is one place. What does the algorithm do, and what is the ratio of this run?
-3. Which two properties of the set $O$ does the proof use? Does it need the order of payment in phase two?
-4. Change the distance of the shop 5 to the place 1 to 100. Why does the theorem no longer apply?
+2. Which two properties of the set $O$ does the proof use? Does it need the order of payment in phase two?
+3. Change the distance of the shop 5 to the place 1 to 100. Why does the theorem no longer apply?
 :::

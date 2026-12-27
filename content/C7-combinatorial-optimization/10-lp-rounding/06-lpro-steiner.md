@@ -32,63 +32,36 @@ For a shortest path one moat was enough. Now we let a moat grow around each comp
 4. For each pair take the path in $F$ between its two vertices. Let $F'$ be the set of all edges on these paths. Return $F'$ and $y$.
 :::
 
-An edge between two active components is paid from both sides, so it gets money at the speed 2. An edge between an active and a passive component has the speed 1. The next event comes after the smallest of the quotients: what is still open for $e$, divided by the speed of $e$. This is the main loop. The variable `comp` has the component of each vertex, and `on` is 1 for active components.
+An edge between two active components is paid from both sides, so it gets money at the speed 2. An edge between an active and a passive component has the speed 1. The next event comes after the smallest of the quotients: what is still open for $e$, divided by the speed of $e$. This is one round of the program. The variable `comp` has the component of each vertex, `on` is 1 for active components, and `open` has the part of each cost that is still to be paid.
 
-```go file=examples/C7/approx/moats.go region=grow
-for {
-    on, count := make([]int, g.N), 0
-    for c, set := range members {
-        if len(set) > 0 && active(set) {
-            on[c], count = 1, count+1
+```go file=examples/C7/approx/moats.go region=wait
+next, wait := -1, new(big.Rat) // the first edge that will be paid, and the time until then
+for i, e := range g.Edges {
+    u, v := comp[e.U], comp[e.V]
+    if speed := on[u] + on[v]; u != v && speed > 0 {
+        if t := new(big.Rat).Quo(open[i], rat(speed)); next < 0 || t.Cmp(wait) < 0 {
+            next, wait = i, t
         }
     }
-    if count == 0 {
-        return r, nil
+}
+if next < 0 {
+    return r, ErrApart
+}
+for i, e := range g.Edges {
+    if u, v := comp[e.U], comp[e.V]; u != v {
+        open[i].Sub(open[i], new(big.Rat).Mul(wait, rat(on[u]+on[v])))
     }
-    next, wait := -1, new(big.Rat) // the first edge that will be paid, and the time until then
-    for i, e := range g.Edges {
-        u, v := comp[e.U], comp[e.V]
-        if speed := on[u] + on[v]; u != v && speed > 0 {
-            if t := new(big.Rat).Quo(open[i], rat(speed)); next < 0 || t.Cmp(wait) < 0 {
-                next, wait = i, t
-            }
-        }
-    }
-    if next < 0 {
-        return r, ErrApart
-    }
-    for i, e := range g.Edges {
-        if u, v := comp[e.U], comp[e.V]; u != v {
-            open[i].Sub(open[i], new(big.Rat).Mul(wait, rat(on[u]+on[v])))
-        }
-    }
-    for c := range members {
-        if on[c] == 1 {
-            r.Moats[moat[c]].Time.Add(r.Moats[moat[c]].Time, wait)
-            r.Dual.Add(r.Dual, wait)
-        }
-    }
-    now = new(big.Rat).Add(now, wait)
-    r.Events, r.Bought = append(r.Events, Event{now, next}), append(r.Bought, next)
-    u, v := comp[g.Edges[next].U], comp[g.Edges[next].V] // the two components become one
-    members[u], members[v] = append(members[u], members[v]...), nil
-    sort.Ints(members[u])
-    for _, w := range members[u] {
-        comp[w] = u
-    }
-    moat[u] = len(r.Moats)
-    r.Moats = append(r.Moats, Moat{append([]int(nil), members[u]...), new(big.Rat)})
 }
 ```
 
 ::: example ex:lpro-map-forest (Two firms on the map)
-At the start A, C, F and G are active. Follow @fig:lpro-moats. The road CF has the length 5 and gets money from both sides, so it is paid at the time $\frac52$. No other road is paid earlier. Now the component $\{C, F\}$ contains both offices of the second firm and separates nothing. It stops. Only A and G grow. The road AC has got $\frac52$ from C, and it needs $\frac72$ from A. The road FG has got $\frac52$ from F, and it needs $\frac72$ from G. Both are paid at the time $\frac72$. The program takes AC. The road FG is still between two components, and it follows after the waiting time 0. Now no component is active.
+At the start A, C, F and G are active (@fig:lpro-moats). The road CF has the length 5 and gets money from both sides, so it is paid at the time $\frac52$. Now the component $\{C, F\}$ contains both offices of the second firm and separates nothing. It stops. Only A and G grow. The road AC has got $\frac52$ from C, and it needs $\frac72$ from A. The road FG has got $\frac52$ from F, and it needs $\frac72$ from G. Both are paid at the time $\frac72$. The program takes AC. The road FG is still between two components, and it follows after the waiting time 0. Now no component is active.
 
-The dual solution is $y_{\{A\}} = y_{\{G\}} = \frac72$ and $y_{\{C\}} = y_{\{F\}} = \frac52$, with the sum 12. The three roads are all needed, so the last step removes nothing, and the cost is 17. So this run proves that the optimum is at least 12, and the theorem below gives $17 \le 1.5 \cdot 12 = 18$. A search over all sets of roads shows that 17 is the optimum.
+The dual solution is $y_{\{A\}} = y_{\{G\}} = \frac72$ and $y_{\{C\}} = y_{\{F\}} = \frac52$, with the sum 12. The three roads are all needed, so the last step removes nothing, and the cost is 17. The theorem below gives $17 \le 1.5 \cdot 12 = 18$. A search over all sets of roads shows that 17 is the optimum.
 :::
 
 ::: figure fig:lpro-moats {fig=c7-lpro-moats width=0.98}
-The moats for the pairs A, G and C, F at three times. The thick part of a road in color is paid already. Filled towns are in active components. (a) At the time $\frac32$ four moats grow. (b) At the time $\frac52$ the road CF is paid, and C and F stop. (c) At the time $\frac72$ the roads AC and FG are paid. All bought roads are paid from end to end.
+The moats for the pairs A, G and C, F at three times. The thick part of a road in color is paid already. Filled towns are in active components. (a) At the time $\frac32$ four moats grow. (b) At the time $\frac52$ the road CF is paid, and C and F stop. (c) At the time $\frac72$ the roads AC and FG are paid.
 :::
 
 In this run the last step had no work. That is an accident. Take only the pair A, G. Two moats grow, and they buy other roads on the way: DG at the time 4, AB and AH at 5, AC and FG at 6, and CD at $\frac{15}{2}$. This costs 31. The path in $F$ from A to G has the roads AC, CD and DG. The last step keeps these three roads and throws away roads for 16. The dual solution has the value 15, so the path is a shortest one.
@@ -110,7 +83,7 @@ Let $F_0$ be the set $F$ at this moment. Shrink each component of $(V, F_0)$ to 
 *The count.* Delete the passive components with the degree 0 from $H$. Let $N \ge 1$ be the number of the vertices that are left. A forest with $N$ vertices has at most $N - 1$ edges (@prop:tree-forest-edges), so the sum of all degrees is at most $2N - 2$. The $N - \lvert \mathcal{A} \rvert$ passive components have at least the degree 2 each. This leaves at most $2N - 2 - 2(N - \lvert \mathcal{A} \rvert) = 2 \lvert \mathcal{A} \rvert - 2$ for the active ones.
 :::
 
-@fig:lpro-degrees shows such a graph $H$. If a passive component could be a leaf, the count would break. This is the place where the last step of the algorithm is needed (@exr:lpro-deletion).
+@fig:lpro-degrees shows such a graph $H$. The last step of the algorithm is needed because no passive component may be a leaf (@exr:lpro-deletion).
 
 ::: figure fig:lpro-degrees {fig=c7-lpro-degrees width=0.8}
 A graph $H$ from the proof. The filled circles are the active components, and the empty squares are the passive ones. The numbers are the degrees. The five active components have the sum of degrees $8 = 2 \cdot 5 - 2$, and each passive one has the degree 2.
@@ -132,15 +105,14 @@ $$ c(F') = \sum_{e \in F'} \ \sum_{U \, : \, e \in \delta(U)} y_U = \sum_U \lver
 Both this sum and $\sum_U y_U$ grow with the time. During a short time $\tau$ without an event, the first one grows by $\tau \sum_{U \in \mathcal{A}} \lvert \delta(U) \cap F' \rvert$, and the second one by $\tau \lvert \mathcal{A} \rvert$. By @lem:lpro-degrees the first growth is at most $\frac{2 \lvert \mathcal{A} \rvert - 2}{\lvert \mathcal{A} \rvert} = 2 - \frac{2}{\lvert \mathcal{A} \rvert}$ times the second one. Each active component contains an end, and the components are disjoint, so $\lvert \mathcal{A} \rvert \le k$. The sum over the whole time gives the first inequality. The others are weak duality and @eq:lpro-pattern.
 :::
 
-For one pair we have $k = 2$ and the ratio 1. So the method finds a shortest path by two moats that meet. For $R = V$ all components are active until the end. Every edge is paid from two sides, so the edges are paid in the order of their costs, and the method finds a cheapest spanning tree. The dual solution is the one of Section 3.6, and it can be smaller than the cost by the factor $2 - \frac2n$. For general pairs both the cost and the dual value can be bad: in @exr:lpro-tight-forest the forest itself costs almost $2 - \frac2k$ times the optimum.
+For one pair we have $k = 2$ and the ratio 1. So the method finds a shortest path by two moats that meet. For $R = V$ all components are active until the end. Every edge is paid from two sides, so the edges are paid in the order of their costs, and the method finds a cheapest spanning tree. The dual solution is the one of Section 3.6, and it can be smaller than the cost by the factor $2 - \frac2n$. In @exr:lpro-tight-forest the forest itself costs almost $2 - \frac2k$ times the optimum.
 
-The times can be fractions. With integer costs each round divides by at most 2, so the denominators are powers of 2 with at most $n - 1$ binary digits. With good data structures the method runs in $O(n^2 \log n)$ steps [@goemanswilliamson1995a].
+With good data structures the method runs in $O(n^2 \log n)$ steps [@goemanswilliamson1995a].
 
-A simpler method for Steiner trees also has the ratio $2 - \frac2k$. Take a cheapest spanning tree of the ends in the metric closure, and replace its edges by shortest paths (@exr:lpro-double-tree). It gives no solution for many pairs, because we do not know which ends belong in one tree. The moats find this out.
+A simpler method for Steiner trees also has the ratio $2 - \frac2k$. Take a cheapest spanning tree of the ends in the metric closure, and replace its edges by shortest paths (@exr:lpro-double-tree). For many pairs we do not know which ends belong in one tree. The moats find this out.
 
 ::: check chk:lpro-steiner
 1. Take the pairs A, B and G, D on the map. Run the method by hand. Which roads are bought, and what is the dual value?
 2. In @ex:lpro-map-forest, which sets $U$ have $y_U > 0$, and how many roads of $F'$ cross each of them?
-3. Why can a component that is not active become part of an active one later? Can it become active again without a new edge?
-4. All costs are 0. What does the algorithm return?
+3. All costs are 0. What does the algorithm return?
 :::

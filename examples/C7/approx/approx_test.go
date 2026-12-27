@@ -102,6 +102,11 @@ func TestTown(t *testing.T) {
 	want(t, "best", bestSets(s), 4)
 	want(t, "f", s.Often(), 3)
 	want(t, "rounded", s.Round(x), "[0 1 2 3 4 5 6]")
+	chosen, price := s.Greedy()
+	want(t, "greedy", fmt.Sprint(chosen, " ", text(price)), "[0 4 1 5] 1/3 1/3 1/3 1 1/2 1/2 1")
+	s.Sets, s.Cost = s.Sets[1:], s.Cost[1:] // the first question of the section closes site 1
+	_, _, value = s.Program()
+	want(t, "without site 1", value.RatString(), "9/2")
 }
 
 func TestHalfIntegral(t *testing.T) {
@@ -178,6 +183,10 @@ func TestSetCover(t *testing.T) {
 	chosen, price := bad.Greedy()
 	want(t, "greedy", fmt.Sprint(chosen, Weight(bad.Cost, chosen), bestSets(bad)), "[4 3 2 1 0] 137 61")
 	want(t, "prices", text(price), "60 30 20 15 12")
+	bad.Cost[5] = 59
+	chosen, _ = bad.Greedy()
+	want(t, "a large set for 59", chosen, "[5]")
+	bad.Cost[5] = 61
 	want(t, "Harmonic(5)", Harmonic(5).RatString(), "137/60")
 	_, _, value := bad.Program()
 	want(t, "program", value.RatString(), "61")
@@ -252,6 +261,9 @@ func TestSat(t *testing.T) {
 	want(t, "most", MostSatisfied(2, FourClauses()), 3)
 	v, w := Decide(FourClauses(), Fair(2))
 	want(t, "decide", fmt.Sprint(v, " ", w.RatString()), "[true true] 3")
+	three := []Clause{{[]int{1}, 2}, {[]int{-1}, 1}, {[]int{1, 2}, 1}}
+	_, value = SatProgram(2, three)
+	want(t, "three clauses", fmt.Sprint(MostSatisfied(2, three), " ", Expected(three, Fair(2)).RatString(), " ", value.RatString()), "3 9/4 3")
 	table := ""
 	for k := 1; k <= 5; k++ {
 		a, b := Coins(k)
@@ -290,6 +302,12 @@ func TestPriceCover(t *testing.T) {
 	g, w := Four()
 	cover, y := PriceCover(g, w)
 	want(t, "four", fmt.Sprint(cover, y, Weight(w, cover), Prune(g, cover), bestCover(g, w)), "[0 1 2] [3 1 1 0] 9 [0 2] 5")
+	other := Graph{N: 4, Edges: []Edge{g.Edges[2], g.Edges[3], g.Edges[0], g.Edges[1]}}
+	cover, y = PriceCover(other, w)
+	want(t, "another order", fmt.Sprint(cover, y, Weight(w, cover), Prune(other, cover)), "[2 0 3] [2 3 0 0] 10 [2 0]")
+	star := Graph{N: 4, Edges: []Edge{{U: 0, V: 1}, {U: 0, V: 2}, {U: 0, V: 3}}}
+	cover, y = PriceCover(star, []int{5, 1, 1, 2})
+	want(t, "star", fmt.Sprint(cover, y), "[1 2 3] [1 1 2]")
 	check := func(g Graph, w []int) {
 		cover, y := PriceCover(g, w)
 		paid := make([]int, g.N)
@@ -362,6 +380,8 @@ func TestForestOnTheMap(t *testing.T) {
 	want(t, "AG", describe(g, r), "4:DG 5:AB 5:AH 6:AC 6:FG 15/2:CD kept DG AC CD cost 15 dual 15")
 	want(t, "moats", moats(r), "A:5 G:4 DG:2 ABH:1 ABCH:3/2 DFG:3/2 ")
 	want(t, "bought", CostOf(g, r.Bought), 31)
+	r, _ = SteinerForest(g, [][2]int{{0, 1}, {6, 3}})
+	want(t, "AB, GD", describe(g, r), "2:DG 5/2:AB kept DG AB cost 9 dual 9")
 	r, _ = ShortestPath(g, 0, 6)
 	want(t, "path", describe(g, r), "5:AB 5:AH 6:AC 9:BE 11:CD 11:CF 15:DG kept AC CD DG cost 15 dual 15")
 	want(t, "moats", moats(r), "A:5 ABH:1 ABCH:3 ABCEH:2 ABCDEFH:4 ")
@@ -464,6 +484,8 @@ func TestStores(t *testing.T) {
 	want(t, "plan", fmt.Sprint(p.Order, p.Witness, p.Open, p.At, p.Cost), "[0 1 2] [0 0 0 0 2 1] [0 1] [0 0 0 1 0 1] 30")
 	open, cost := s.Best()
 	want(t, "best", fmt.Sprint(open, cost), "[1 2] 26")
+	at, cost := s.Nearest([]int{2, 1})
+	want(t, "the other order", fmt.Sprint(at, cost), "[2 2 1 1 2 1] 26")
 	check := func(s Stores) {
 		if !s.Metric() {
 			return
@@ -509,6 +531,7 @@ func TestJobs(t *testing.T) {
 	T, x := p.Limit()
 	machine := p.Assign(x)
 	want(t, "four jobs", fmt.Sprint(T, " ", text(x[0]), " ", text(x[1]), " ", machine, p.Makespan(machine), p.Best()), "9 1 1/4 1 1/4 0 3/4 0 3/4 [0 1 0 0] 12 12")
+	want(t, "the other matching", p.Makespan([]int{0, 0, 0, 1}), 12)
 	check := func(p Jobs) {
 		T, x := p.Limit()
 		positive := 0
@@ -552,8 +575,7 @@ func TestTables(t *testing.T) {
 	want(t, "forests", table, "8 4 1.500 1.672 1.268 1.449\n16 8 1.750 2.167 1.566 1.680\n32 16 1.875 2.454 1.755 1.819\n64 32 1.938 2.814 1.858 1.895\n")
 	table = ""
 	for _, n := range []int{5, 10, 20} {
-		a, b := MeasureSets(n, 30, 10)
-		table += fmt.Sprintf("%d %.3f %.3f\n", n, a, b)
+		table += fmt.Sprintf("%d %.3f\n", n, MeasureSets(n, 30, 10))
 	}
-	want(t, "sets", table, "5 1.065 1.000\n10 1.100 1.029\n20 1.160 1.682\n")
+	want(t, "sets", table, "5 [1.065 1.000]\n10 [1.100 1.029]\n20 [1.160 1.682]\n")
 }

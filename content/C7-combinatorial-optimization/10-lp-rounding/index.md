@@ -2,7 +2,7 @@
 title: LP rounding and the primal-dual method
 ---
 
-A town plans its fire stations. It has seven districts and seven sites where a station can stand, and each district needs a station that is near. Nobody wants to pay for more stations than necessary. A linear program gives an answer at once: build two thirds of a station here, one third there, and half a station at three other sites. It is cheaper than each real plan, and nobody can build it. @fig:lpro-opening shows this strange answer next to a real plan.
+A town plans its fire stations. It has seven districts and seven sites where a station can stand, and each district needs a station that is near. A linear program finds the cheapest answer at once: build two thirds of a station here, one third there, and half a station at three other sites. Nobody can build this. @fig:lpro-opening shows this strange answer next to a real plan.
 
 ::: figure fig:lpro-opening {fig=c7-lpro-opening width=0.98}
 Seven districts a to g and seven sites 1 to 7 for a fire station. A line means that a station at the site is near the district. (a) The best solution of the linear program. The filled part of a circle is the part of a station, and the parts have the sum $\frac{19}{6}$. (b) A best real plan with four stations, at the sites 1, 2, 5 and 6.
@@ -10,9 +10,9 @@ Seven districts a to g and seven sites 1 to 7 for a fire station. A line means t
 
 The strange answer is useful in two ways. Its value $\frac{19}{6}$ is a bound: each real plan needs at least four stations. And the parts are a hint where to build. A site with a large part is probably a good site. So we compute the fractions, and then we make them whole. The question of this chapter is what this costs. For the problems here we can prove a price before we see the instance: at most two times the bound, at most three times, or at most a logarithm.
 
-There is a second way, and it does not solve the program at all. Each linear program has a dual, and each feasible solution of the dual is a bound too. So we let a dual solution grow like water in a set of tanks. When a tank is full, we buy the thing that belongs to it. In the end we have a real plan and a bound, and we compare the two. This is the primal-dual method. It needs no program that solves linear programs.
+There is a second way, and it does not solve the program at all. Each linear program has a dual, and each feasible solution of the dual is a bound too. So we let a dual solution grow like water in a set of tanks. When a tank is full, we buy the thing that belongs to it. In the end we have a real plan and a bound. This is the primal-dual method.
 
-All problems of this chapter are NP-hard, with the exception of shortest paths. We do not hope for a best solution. We look for a good one together with a proof that it is good.
+All problems of this chapter are NP-hard, with the exception of shortest paths. We look for a good solution together with a proof that it is good.
 
 ## Goals
 

@@ -44,7 +44,6 @@ func Grow(g Graph, active func(set []int) bool) (Growth, error) {
 		open[i] = rat(e.Cost)
 	}
 	now := new(big.Rat)
-	// region grow
 	for {
 		on, count := make([]int, g.N), 0
 		for c, set := range members {
@@ -55,6 +54,7 @@ func Grow(g Graph, active func(set []int) bool) (Growth, error) {
 		if count == 0 {
 			return r, nil
 		}
+		// region wait
 		next, wait := -1, new(big.Rat) // the first edge that will be paid, and the time until then
 		for i, e := range g.Edges {
 			u, v := comp[e.U], comp[e.V]
@@ -72,6 +72,7 @@ func Grow(g Graph, active func(set []int) bool) (Growth, error) {
 				open[i].Sub(open[i], new(big.Rat).Mul(wait, rat(on[u]+on[v])))
 			}
 		}
+		// endregion wait
 		for c := range members {
 			if on[c] == 1 {
 				r.Moats[moat[c]].Time.Add(r.Moats[moat[c]].Time, wait)
@@ -89,7 +90,6 @@ func Grow(g Graph, active func(set []int) bool) (Growth, error) {
 		moat[u] = len(r.Moats)
 		r.Moats = append(r.Moats, Moat{append([]int(nil), members[u]...), new(big.Rat)})
 	}
-	// endregion grow
 }
 
 // SteinerForest joins the two vertices of each pair. Its cost is at most 2 − 2/k times the dual value, if the pairs

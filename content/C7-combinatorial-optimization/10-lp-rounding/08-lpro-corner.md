@@ -56,18 +56,18 @@ Let $i$ be a machine. Its whole jobs have $x_{ij} = 1$, so their total time is a
 
 In the example the plan gives the job 2 to the machine 2 and the job 4 to the machine 1. The loads are $4 + 2 + 6 = 12$ and 7. The makespan 12 is less than $2 T^* = 18$, and the search over all 16 plans shows that it is optimal.
 
-The proof rounds almost nothing. A corner is determined by equations, and there are only $n + m$ of them besides the entries that are 0. So most jobs are whole. This is a general idea: *if a program has few rows, its corners have few fractions.*
+The proof rounds almost nothing. A corner is determined by equations, and there are only $n + m$ of them besides the entries that are 0. So most jobs are whole. In general: *if a program has few rows, its corners have few fractions.*
 
 ## Round a little, and solve again
 
-What if a corner has many fractions? Sometimes at least one entry is large. Then we round this one up, fix it, and solve the program for the rest. This is called [iterative rounding]{.idx}. The most famous case is a network that must survive failures. Each pair $\{s, t\}$ of vertices has a requirement $r(s, t)$, an integer that is at least 0. We look for a cheapest set of edges that contains at least $r(s, t)$ paths between $s$ and $t$ without a common edge. For the requirements 0 and 1 this is the Steiner forest problem. Let $g(U)$ be the largest requirement of a pair that is separated by $U$. By Menger's theorem the program is
+A corner with many fractions can still have one large entry. Then we round this one up, and we solve the program for the rest. This is called [iterative rounding]{.idx}. The most famous case is a network that must survive failures. Each pair $\{s, t\}$ of vertices has a requirement $r(s, t)$, an integer that is at least 0. We look for a cheapest set of edges that contains at least $r(s, t)$ paths between $s$ and $t$ without a common edge. For the requirements 0 and 1 this is the Steiner forest problem. Let $g(U)$ be the largest requirement of a pair that is separated by $U$. By Menger's theorem the program is
 $$ \min \sum_e c_e x_e \quad \text{subject to} \quad x(\delta(U)) \ge g(U) \ \text{ for all } U \text{ with } \emptyset \ne U \subsetneq V , \qquad 0 \le x_e \le 1 . $$ {#eq:lpro-network}
 
 ::: theorem thm:lpro-jain (Jain, stated) {lean="none: stated with its source"}
 Let @eq:lpro-network have a solution, and let some requirement be positive. Then each corner of the set of its solutions has an entry $x_e \ge \frac12$. This is still true for the programs that arise when some edges are bought and the numbers $g(U)$ are lowered by the bought edges in $\delta(U)$, as long as some of these numbers are positive.
 :::
 
-The proof is in [@jain2001]. It counts, as we did for the jobs, but it needs a family of nested sets for the count. The consequence is easy. Solve the program, buy all edges with $x_e \ge \frac12$, lower the numbers, and repeat. Each edge is bought for at most twice its part in the program, and the rest of $x$ is still feasible for the next program. So the total cost is at most $2L$. The book [@lauravisingh2011] is about this method.
+The proof is in [@jain2001]. It counts, as we did for the jobs, but it needs a family of nested sets for the count. The consequence is easy. Solve the program, buy all edges with $x_e \ge \frac12$, lower the numbers, and repeat. Each edge is bought for at most twice its part in the program, and the rest of $x$ is still feasible for the next program. So the total cost is at most $2L$.
 
 ::: check chk:lpro-corner
 1. Find the other matching in the graph of the example. Which makespan does it give?

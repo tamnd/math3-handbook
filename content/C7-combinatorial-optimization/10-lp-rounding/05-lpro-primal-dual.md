@@ -13,7 +13,7 @@ where $\delta(v)$ is the set of the edges at $v$.
 We go through the roads once. The road ab pays as much as it can. The town a can take 3 and b can take 4, so ab pays 3. Now a is paid, and we send a guard there. In b there is 1 open. The road bc can pay $\min\{1, 2\} = 1$, and b is paid too. The road cd pays $\min\{1, 5\} = 1$, and c is paid. The road ad has a guard in a already, so it pays nothing. We have the guards a, b, c for $3 + 4 + 2 = 9$, and the roads pay $3 + 1 + 1 + 0 = 5$. @fig:lpro-price shows the account of each town.
 
 ::: figure fig:lpro-price {fig=c7-lpro-price width=0.95}
-The run on the ring with the weights 3, 4, 2, 5. On the left, each road has the amount that it pays. On the right, each column is as high as the weight of the town, and the filled parts are the payments of its roads. The columns of a, b and c are full, and these towns get a guard. The column of d is not full.
+(a) The ring with the amount that each road pays. (b) Each column is as high as the weight of the town, and the filled parts are the payments of its roads. The columns of a, b and c are full, and these towns get a guard.
 :::
 
 Why is this a good plan? Each guard is paid completely by the roads at the town. And each road pays at most twice, once at each end. So the cost is at most $2 \cdot 5 = 10$. On the other side, no plan is cheaper than 5, because the payments are a feasible solution of @eq:lpro-cover-dual. Here is the main part of the program.
@@ -49,11 +49,9 @@ where $\lvert e \cap C \rvert$ is the number of ends of $e$ in $C$. The rest is 
 
 If all weights are 1, the edges with $y_e = 1$ form a matching to which no edge can be added, and we have the method of Section 1.6 again. A town with the weight 0 is paid from the start. It gets its guard when we look at its first road without a guard.
 
-The numbers are integers if the weights are integers. So this method also finds a dual solution with integers and proves its result with them.
-
 ## What is not needed goes out
 
-In the example we have the guards a, b, c. Is b needed? The roads ab and bc have guards in a and c, so b can go. Then the cost is 5, and this is the value of the dual solution. So $\{a, c\}$ is a cheapest cover, with a proof. For a last step, go through the chosen vertices in the opposite order and remove each one that is not needed. This never hurts, and you study it in @exr:lpro-minimal-cover. For vertex covers it does not improve the ratio in the worst case. For networks it does, as we shall see below.
+In the example we have the guards a, b, c. Is b needed? The roads ab and bc have guards in a and c, so b can go. Then the cost is 5, and this is the value of the dual solution. So $\{a, c\}$ is a cheapest cover, with a proof. For a last step, go through the chosen vertices in the opposite order and remove each one that is not needed. This never hurts, and you study it in @exr:lpro-minimal-cover. For vertex covers it does not improve the ratio in the worst case. For networks it does.
 
 The pattern of this section works for many problems. It is the **primal-dual method**:
 
@@ -61,7 +59,7 @@ The pattern of this section works for many problems. It is the **primal-dual met
 2. As long as $F$ is not feasible, choose one or more violated conditions of the primal program. Raise their dual variables at the same speed until some dual inequality becomes an equation. Put the element of this inequality into $F$.
 3. Go through $F$ and remove what is not needed.
 
-How does this fit with complementary slackness (@prop:pldy-slackness)? Two solutions are optimal if two groups of conditions hold. The first group says: what we buy is paid completely. The method keeps this group exactly. The second group says: if a condition has a positive dual variable, then it holds with equality, so it is satisfied only once. The method gives this up. But if each condition with a positive dual variable is satisfied at most $\rho$ times, then the cost is at most $\rho \sum y$, by the calculation in the proof above. So the whole work of a proof is one count: *how often do we satisfy the conditions that pay?*
+How does this fit with complementary slackness (@prop:pldy-slackness)? Two solutions are optimal if two groups of conditions hold. The first group says that what we buy is paid completely, and the method keeps this. The second group says that a condition with a positive dual variable holds with equality, and the method gives this up. But if each condition with a positive dual variable is satisfied at most $\rho$ times, then the cost is at most $\rho \sum y$, by the calculation in the proof above. So a proof needs one count: *how often do we satisfy the conditions that pay?*
 
 ## Dijkstra's algorithm grows one moat
 
@@ -83,13 +81,10 @@ Let $y_U > 0$. Then $U$ was the component at some time, and the edges of $F$ ins
 Up to the moment in which $v$ joins, the run would be the same with $v$ in the place of $t$. So the sum of all $y_U$ at this moment, which is the time, is $d(s, v)$. An edge $uv$ with $u$ inside and $v$ outside gets money since the time $d(s, u)$, so it is paid at the time $d(s, u) + c_{uv}$. The method takes an edge with the smallest such number. This is the rule of @alg:dijkstra.
 :::
 
-On our map, let the moat grow around A until it reaches G. The edges are paid in this order: AB and AH at the time 5, AC at 6, BE at 9, CD and CF at 11, and DG at 15. These are seven roads, and most of them lead nowhere. The last step keeps AC, CD and DG with the cost 15, and the moats have the sum 15. Without the last step there is no ratio at all. Imagine many short dead ends at $s$: we would buy all of them.
-
-If $t$ is not reachable, then at some time $\delta(U)$ is empty. The dual variable can grow without end, and the primal program has no solution.
+On our map, a moat that grows from A reaches G at the time 15. The method has bought seven roads then, and the last step keeps three of them: AC, CD and DG, with the cost 15. Without the last step there is no ratio at all. Imagine many short dead ends at $s$: we would buy all of them.
 
 ::: check chk:lpro-primal-dual
 1. Run the method on the ring with the order cd, ad, ab, bc. What do you get before and after the last step?
 2. A star has a center of weight 5 and leaves of the weights 1, 1, 2. Run the method. Compare with the ratio 2.
-3. All weights are multiplied by 10. What changes in the run?
-4. Let two edges be paid at the same time in the run for a shortest path. What happens if both edges lead to the same new vertex?
+3. Let two edges be paid at the same time in the run for a shortest path. What happens if both edges lead to the same new vertex?
 :::

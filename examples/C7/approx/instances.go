@@ -119,17 +119,19 @@ func MeasureForests(n, rounds int, seed uint64) Row {
 	return r
 }
 
-// MeasureSets returns the mean ratios to the value of the program, for the greedy algorithm and for the rounding at 1/f,
-// on random families with n elements and 2n sets.
-func MeasureSets(n, rounds int, seed uint64) (greedy, round float64) {
+// MeasureSets returns mean ratios to the value of the program on random families with n elements and 2n sets: for the
+// greedy algorithm, for the rounding at 1/f, and for both after Prune.
+func MeasureSets(n, rounds int, seed uint64) (mean [4]float64) {
 	rng := rand.New(rand.NewPCG(seed, uint64(n)))
 	for range rounds {
 		s := RandomSets(n, 2*n, rng)
 		x, _, value := s.Program()
 		v, _ := value.Float64()
-		chosen, _ := s.Greedy()
-		greedy += float64(Weight(s.Cost, chosen)) / v / float64(rounds)
-		round += float64(Weight(s.Cost, s.Round(x))) / v / float64(rounds)
+		greedy, _ := s.Greedy()
+		round := s.Round(x)
+		for i, chosen := range [][]int{greedy, round, s.Prune(greedy), s.Prune(round)} {
+			mean[i] += float64(Weight(s.Cost, chosen)) / v / float64(rounds)
+		}
 	}
-	return greedy, round
+	return mean
 }

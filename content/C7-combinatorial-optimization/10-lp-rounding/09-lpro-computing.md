@@ -17,7 +17,7 @@ We took $n$ random points in a square, all pairs of points as edges, and $\frac 
 | 32 | 16 | 1.875 | 2.454 | 1.755 | 1.819 |
 | 64 | 32 | 1.938 | 2.814 | 1.858 | 1.895 |
 
-The last step matters: without it the quotient goes above 2. With it the quotient is still near the bound of the theorem. Does this mean that the forests are bad? No. The quotient compares with the dual value and not with the optimum, and both numbers contribute to it. In the plane, the moats often meet when a good part of each edge is paid twice, as for spanning trees.
+The last step matters: without it the quotient goes above 2. With it the quotient is still near the bound of the theorem. This does not mean that the forests are bad: the quotient compares with the dual value and not with the optimum.
 
 For set cover we took families of $2n$ random sets on $n$ elements. Each element is in a set with the probability $\frac14$, the costs are 1 to 10, and each element also has a set of its own with the cost 10. The numbers are means over 30 families.
 
@@ -27,7 +27,7 @@ For set cover we took families of $2n$ random sets on $n$ elements. Each element
 | 10 | 1.100 | 1.029 |
 | 20 | 1.160 | 1.682 |
 
-For small families the program often has an integer solution, and then rounding is perfect. For larger ones $f$ grows and with it the number of sets that pass the border $\frac1f$. Greedy stays within 16 percent of the bound, far below $H_k$. In practice one runs several methods, keeps the best result, removes what is not needed, and uses $L$ as a proof of quality.
+For small families the program often has an integer solution, and then rounding is perfect. For larger ones $f$ grows and with it the number of sets that pass the border $\frac1f$. Greedy stays within 16 percent of the bound, far below $H_k$.
 
 ## The best known ratios
 
