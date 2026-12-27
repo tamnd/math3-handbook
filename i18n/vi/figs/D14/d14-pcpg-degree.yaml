@@ -1,0 +1,6 @@
+# The labels of figs/D14/d14-pcpg-degree.py in Vietnamese.
+'old edge, old constraint': 'cạnh cũ, ràng buộc cũ'
+'edge of the expander,': 'cạnh của đồ thị giãn nở,'
+'demands equal letters': 'đòi hỏi chữ cái bằng nhau'
+alt:
+  d14-pcpg-degree: "Hai hình vẽ với một mũi tên từ hình bên trái tới hình bên phải. Bên trái: một đỉnh v ở giữa với năm đường đậm đi ra theo năm hướng. Bên phải: một hình tròn tô màu nhạt với năm điểm trên một đường tròn. Từ mỗi điểm có một trong năm đường đậm bắt đầu và đi ra ngoài. Các đường mảnh có màu nối các điểm bên trong hình tròn, mỗi cặp trong mười cặp điểm có một đường. Chúng thay cho đồ thị giãn nở của đám mây. Bậc của đồ thị giãn nở này là 32, nên đồ thị có các cạnh song song và các khuyên, và hình vẽ bỏ qua chúng. Ở mép phải, một đoạn đậm ngắn có nhãn “cạnh cũ, ràng buộc cũ”, và một đoạn mảnh ngắn có nhãn “cạnh của đồ thị giãn nở, đòi hỏi chữ cái bằng nhau”."

@@ -1,0 +1,5 @@
+# The labels of figs/D14/d14-pcpg-spread.py in Vietnamese.
+'one error': 'một lỗi'
+'errors at a quarter of the places': 'lỗi ở một phần tư số vị trí'
+alt:
+  d14-pcpg-spread: "Hai hình vuông cạnh nhau, mỗi hình được chia thành 20 nhân 20 ô bằng các đường màu xám nhạt. Các ô tối là các lỗi. Hình vuông bên trái, với tiêu đề “một lỗi”: chỉ một ô tối. Hình vuông bên phải, với tiêu đề “lỗi ở một phần tư số vị trí”: 100 ô tối, nằm rải rác trên cả hình vuông. Mười vòng tròn có màu đánh dấu các vị trí mà người đọc nhìn vào. Các vòng tròn này ở cùng những vị trí trong cả hai hình vuông. Ở bên trái, không có vòng tròn nào bao quanh một ô tối. Ở bên phải, có ba vòng tròn bao quanh các ô tối."

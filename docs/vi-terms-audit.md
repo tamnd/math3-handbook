@@ -5049,6 +5049,8 @@ Words that need a choice:
 | ways around (a barrier) | những con đường vòng |
 | generator; seed; adversary; distinguisher (Section 9.9, the GGM tree) | bộ sinh; hạt giống; kẻ tấn công; bộ phân biệt, as in C9 |
 | parity (the function); accepting path (of a machine with at most one); coset | hàm chẵn lẻ; nhánh chấp nhận, as in Chapter 4; lớp kề |
+| popular letter; idle step; polylogarithmic | chữ cái phổ biến; bước nghỉ; đa lôgarit |
+| local test; local decoding; spoiled variable | phép kiểm tra cục bộ; giải mã cục bộ; biến hỏng |
 
 Terms that the plan homes, by chapter:
 

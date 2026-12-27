@@ -233,7 +233,7 @@ $$ \frac{k / 4}{J^2 / 16} + \frac{(k + J)/4}{J^2 / 16} = \frac{4 (2k + J)}{J^2} 
 
 (b) The bound is $\frac{8k}{J^2} + \frac4J \leq \frac{8}{100} + \frac{4}{100}$, because $J^2 \geq 100 k$ and $J \geq 10 \sqrt{k} \geq 100$.
 
-(c) The proof compares the probabilities $P_{k_0 + j}(m)$ and $P_{k_0}(m)$ for the typical numbers $m$, by @eq:pcpg-ratio. The exponent there contains $\frac{j^2}{k_0 p}$. It is bounded only if $j$ is at most a constant times $\sqrt{k_0}$. By Part (b) this is not a weakness of the estimate. For a much longer window the typical numbers of real steps for the two lengths are almost disjoint. So a letter that is popular after $k_0$ steps can be rare after $k_0 + j$ steps, as far as this comparison can tell.
+(c) The proof compares the probabilities $P_{k_0 + j}(m)$ and $P_{k_0}(m)$ for the typical numbers $m$, by @eq:pcpg-ratio. The exponent there contains $\frac{j^2}{k_0 p}$. It is bounded only if $j$ is at most a constant times $\sqrt{k_0}$. By Part (b) this is not a weakness of the estimate. For a much longer window the typical numbers of steps that are not idle for the two lengths are almost disjoint. So a letter that is popular after $k_0$ steps can be rare after $k_0 + j$ steps, as far as this comparison can tell.
 :::
 
 ::: solution exr:pcpg-colour-gap
