@@ -332,6 +332,8 @@ symbols:
         meaning: 'the transition semigroup of a diffusion, P_t f(x) = \mathbb{E}_x f(X_t), as P_t'
       - scope: N23/03-summability
         meaning: 'the sum p_0 + ... + p_n of the weights of a Nörlund mean, as P_n'
+      - scope: F8/01-structures-theories
+        meaning: 'the predicate for the classes of E in the language of \mathfrak{M}^{\mathrm{eq}}, as P_E'
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -1707,6 +1709,8 @@ symbols:
         meaning: 'the total variation of a vector Radon measure, as \lvert \nu \rvert; for a set it is Lebesgue measure and for a vector the length'
       - scope: N20/12-simons-cone-bernstein
         meaning: 'the length of the second fundamental form of a hypersurface, the root of the sum of the squares of the principal curvatures, as \lvert A \rvert, and the length of its derivative, as \lvert \nabla A \rvert; for a vector the Euclidean length'
+      - scope: F8/01-structures-theories
+        meaning: 'the size of a set or of a structure; for a language \mathcal{L}, the number of its formulas, at least \aleph_0'
   - latex: '\arg .'
     meaning: the principal argument of a nonzero complex number, in the interval -\pi < \arg z \le \pi
     concept: principal-argument
@@ -1981,6 +1985,9 @@ symbols:
         scope: F7/07-dependent-types
       - meaning: definitional equality of two Lean expressions, as the kernel decides it
         scope: F7/12-lean-kernel
+      - scope: F8
+        meaning: 'elementary equivalence of two structures: they make the same sentences true'
+        concept: elementary-equivalence
   - latex: '. \colon . \to .'
     meaning: a function from a domain to a codomain, as in f \colon A \to B
     concept: function
@@ -2152,6 +2159,9 @@ symbols:
         meaning: 'the vector in R^{qn} of a word of length n over q letters, as phi(x)'
       - scope: T3/06-zero-free-regions
         meaning: 'the logarithm of a bound for the size of zeta'
+      - scope: F8
+        meaning: 'the set of the tuples in a structure that satisfy the formula \varphi, as \varphi(\mathfrak{M})'
+        concept: definable-set
   - latex: '. \mathrel{R} .'
     meaning: a is related to b by the relation R
     concept: relation
@@ -3590,6 +3600,8 @@ symbols:
         meaning: 'the correction term with index j in the Euler-Maclaurin formula'
       - scope: G16/04-lagrangian-submanifolds
         meaning: 'the map (q, p) -> (q, p + \alpha_q) of a cotangent bundle for a 1-form \alpha, as T_\alpha'
+      - scope: F8/01-structures-theories
+        meaning: 'one of the four theories of the section on spectra, as T_K for vector spaces over K, T_\infty for infinite sets and T_P for a predicate P'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -4994,6 +5006,8 @@ symbols:
     local:
       - scope: D3
         meaning: the closure of the graph G
+      - scope: F8/01-structures-theories
+        meaning: 'one of the two closures dcl and acl of a set in a structure'
   - latex: 'C_G(.)'
     meaning: the centralizer of an element x in G
     concept: centralizer
@@ -5729,6 +5743,8 @@ symbols:
         meaning: the augmented Lagrangian L_rho(x, z, y) of the ADMM problem, and L_0 its Lagrange function
       - scope: A9
         meaning: the part of degree m of the free Lie algebra on a set X, as L_m(X)
+      - scope: F8/01-structures-theories
+        meaning: 'the language \mathcal{L}_K of the vector spaces over a field K'
   - latex: '\operatorname{At}(.)'
     meaning: the set of the atoms of a Boolean algebra
     concept: boolean-atom
@@ -7161,6 +7177,8 @@ symbols:
         meaning: 'the information matrix of a model with several parameters, as I(\theta)'
       - scope: N23/05-asymptotic-expansions
         meaning: 'the integral of e^{-xt} (t(1 + t))^{-1/2} over t > 0, as I(x)'
+      - scope: F8
+        meaning: 'the number of models of a theory T of size \kappa up to isomorphism, as I(T, \kappa)'
   - latex: 'I_n(.)'
     meaning: the Fisher information of a sample of size n, n times the information of one observation
     concept: fisher-information
@@ -8305,6 +8323,8 @@ symbols:
         meaning: 'the set of the Liouville numbers'
       - scope: P6
         meaning: 'the generator of a diffusion, \frac12 \sum a_{ij} \partial_i \partial_j + \sum b_i \partial_i'
+      - scope: F8
+        meaning: 'a language of first-order logic'
   - latex: 'm_n(.)'
     meaning: Lebesgue measure on the space of n-tuples of reals
     concept: lebesgue-measure
@@ -8505,6 +8525,9 @@ symbols:
         meaning: 'the ring of the formal sums of exponentials with complex exponents and coefficients'
       - scope: C9/09-zero-knowledge
         meaning: the extractor from two transcripts
+      - scope: F8/01-structures-theories
+        meaning: 'the set of the formulas that define an equivalence relation on n-tuples in each model of a theory T'
+        concept: imaginary-element
   - latex: '. ; . \vdash . : .'
     meaning: the judgement that a term has a type in a global environment and a context
     volume: F7
@@ -9376,6 +9399,9 @@ symbols:
         meaning: 'the circumcentre of a bounded set Y of a complete CAT(0) space, as c_Y'
       - scope: F14/09-representation-categories
         meaning: 'the matrix coefficients c_{ij} of a comodule, and the braiding c_{V, W} that an R-matrix gives'
+      - scope: F8/01-structures-theories
+        meaning: 'the new constant that names the element a, as c_a'
+        concept: constant-symbol
   - latex: 's_{.}'
     meaning: the sine s_k of the Givens rotation G_k in GMRES, with ||r_k|| = beta |s_1 ... s_k|
     concept: gmres-method
@@ -10336,6 +10362,9 @@ symbols:
         meaning: the free Lie algebra on a set X; with an index m, its part of degree m
       - scope: G7/10-grassmannians
         meaning: 'the variety of the lines on a surface X, as \mathcal{L}(X)'
+      - scope: F8
+        meaning: 'the language \mathcal{L} with a constant c_a for each a in the set A, as \mathcal{L}(A)'
+        concept: expansion-of-structure
   # N6 Measure, Chapter 10
   - latex: 'L^1_{\mathrm{loc}}(\mathbb{R}^n)'
     meaning: the space of locally integrable functions on \mathbb{R}^n
@@ -12299,6 +12328,9 @@ symbols:
         meaning: the projection to the coordinates in the index set
       - scope: N20/03-area-coarea
         meaning: 'the orthogonal projection onto the space orthogonal to the unit vector e, as \pi_e'
+      - scope: F8/01-structures-theories
+        meaning: 'the map that sends a tuple to its class a/E for a definable equivalence relation E, as \pi_E'
+        concept: imaginary-element
   - latex: '\ell_c(.)'
     meaning: the complete-data log-likelihood of the data and the latent variables
     concept: complete-data-likelihood
@@ -14017,6 +14049,10 @@ symbols:
   - latex: '\mathfrak{M}'
     meaning: the maximal ideal of the local ring of k[x_1, ..., x_r] at the origin
     volume: A7
+    local:
+      - scope: F8
+        meaning: 'a structure, or a model of a theory'
+        concept: first-order-structure
   # D5 Coding Theory, Chapter 11
   - latex: '\operatorname{supp}(c)'
     meaning: the support of the codeword c
@@ -18170,6 +18206,45 @@ symbols:
   - latex: '\omega \oplus (-\omega)'
     meaning: 'the form on M \times M for which the graphs of symplectomorphisms are Lagrangian, the pullback of \omega by the first projection minus the pullback by the second'
     volume: G16
+  # F8 Model Theory, Chapter 1
+  - latex: '\operatorname{Th}(.)'
+    meaning: 'the complete theory of a structure, the set of the sentences that are true in it'
+    concept: theory-of-structure
+    volume: F8
+  - latex: '\mathfrak{M}_{.}'
+    meaning: 'the expansion of a structure \mathfrak{M} by names c_a for the elements a of a set A, as \mathfrak{M}_A'
+    concept: expansion-of-structure
+    volume: F8
+  - latex: '\operatorname{Diag}(.)'
+    meaning: 'the atomic diagram of a structure'
+    concept: atomic-diagram
+    volume: F8
+  - latex: '\operatorname{Diag}_{\mathrm{el}}(.)'
+    meaning: 'the elementary diagram of a structure'
+    concept: elementary-diagram
+    volume: F8
+  - latex: '\operatorname{dcl}(.)'
+    meaning: 'the definable closure of a set A in a structure'
+    concept: definable-closure
+    volume: F8
+  - latex: '\operatorname{acl}(.)'
+    meaning: 'the algebraic closure of a set A in a structure'
+    concept: model-theoretic-algebraic-closure
+    volume: F8
+  - latex: '\mathfrak{M}^{\mathrm{eq}}'
+    meaning: 'the structure \mathfrak{M} with its imaginary elements'
+    concept: imaginary-element
+    volume: F8
+  - latex: 'T^{\mathrm{eq}}'
+    meaning: 'the theory of the structures \mathfrak{M}^{\mathrm{eq}} for the models \mathfrak{M} of T'
+    concept: imaginary-element
+    volume: F8
+  - latex: '\operatorname{DLO}'
+    meaning: 'the theory of the dense linear orders without endpoints'
+    volume: F8
+  - latex: '\operatorname{ACF}_{.}'
+    meaning: 'the theory of the algebraically closed fields of characteristic p, with p a prime or 0'
+    volume: F8
   # C7 Combinatorial Optimization, Chapter 4
   - latex: '\operatorname{ex}_f(.)'
     meaning: 'the excess of a vertex v, what the flow f brings in minus what it takes out, as \operatorname{ex}_f(v)'
