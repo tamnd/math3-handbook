@@ -33,7 +33,7 @@ $$ \sum_{n=N+1}^{\infty} |z|^{n - 1/3} = \frac{|z|^{N + 2/3}}{1 - |z|} \le 2 |z|
 No constant depends on $\arg z$, so the expansion holds uniformly for $|\arg z| < \pi$.
 :::
 
-The power $\frac13$ has a reason. We need $\operatorname{Re} z^{-\kappa} \ge c |z|^{-\kappa}$ with some $c > 0$ in the whole sector, so $\kappa \pi$ must be less than $\frac\pi2$. Each $\kappa < \frac12$ is good. For a sector $|\arg z| < \theta$ of any opening, also on the surface of the logarithm, the same proof works with $\kappa < \frac{\pi}{2\theta}$. By @prop:asxp-convergent, no such function is holomorphic in a full neighborhood of 0 without 0, unless $\sum a_n z^n$ converges there.
+The power $\frac13$ has a reason. We need $\operatorname{Re} z^{-\kappa} \ge c |z|^{-\kappa}$ with some $c > 0$ in the whole sector, so $\kappa \pi$ must be less than $\frac\pi2$. Each $\kappa < \frac12$ is good. For a sector $|\arg z| < \theta$ of any opening, also on the surface of the logarithm, the same proof works with $0 < \kappa \le 1$ and $\kappa < \frac{\pi}{2\theta}$. By @prop:asxp-convergent, no such function is holomorphic in a full neighborhood of 0 without 0, unless $\sum a_n z^n$ converges there.
 
 ## What the theorem does not give
 

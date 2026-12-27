@@ -73,9 +73,9 @@ Let $x(y) > 1$ be the solution of $x^x = y$ for $y > 1$. Let $L = \ln y$, $\ell 
 :::
 
 ::: exercise exr:asxp-gamma-quotient {level=2}
-Let $a, b$ be real and $s = b - a$. Let $c_n$ be the coefficients of $e^{at} \big( \frac{e^t - 1}{t} \big)^{s-1} = \sum_{n \ge 0} c_n t^n$ near 0.
+Let $a, b$ be real, and let $s = b - a$ be no positive integer. Let $c_n$ be the coefficients of $e^{at} \big( \frac{e^t - 1}{t} \big)^{s-1} = \sum_{n \ge 0} c_n t^n$ near 0.
 
-1. Let $s$ be no positive integer. Let $H$ be a path that comes from $-\infty - i$ on the line $\operatorname{Im} t = -1$, goes around 0 on the right side, and leaves to $-\infty + i$ on the line $\operatorname{Im} t = 1$. Show for $x > -a$ that
+1. Let $H$ be a path that comes from $-\infty - i$ on the line $\operatorname{Im} t = -1$, goes around 0 on the right side, and leaves to $-\infty + i$ on the line $\operatorname{Im} t = 1$. Show for $x > -a$ that
 $$ \frac{1}{\Gamma(1 - s)} \cdot \frac{\Gamma(x + a)}{\Gamma(x + b)} = \frac{1}{2\pi i} \int_H e^{(x + a) t} (e^t - 1)^{s-1} \, dt . $$
 2. Deduce as in @thm:asxp-loop that, as $x \to +\infty$,
 $$ \frac{\Gamma(x + a)}{\Gamma(x + b)} \sim x^{-s} \sum_{n=0}^{\infty} (-1)^n (s)_n \, c_n \, x^{-n} . $$
@@ -97,7 +97,7 @@ How can you use this to improve the best partial sum? Try it at $x = 0.1$.
 :::
 
 ::: exercise exr:asxp-log-factor {level=3}
-Let $f$ be locally integrable on $(0, \infty)$ with $\int_0^\infty |f(t)| e^{-ct} \, dt < \infty$. Let $0 < \lambda_0 < \lambda_1 < \cdots$ with $\lambda_n \to \infty$, and for each $N \ge 0$ let
+Let $f$ be locally integrable on $(0, \infty)$ with $\int_0^\infty |f(t)| e^{-ct} \, dt < \infty$ for some $c \ge 0$. Let $0 < \lambda_0 < \lambda_1 < \cdots$ with $\lambda_n \to \infty$, and for each $N \ge 0$ let
 $$ f(t) = \sum_{n=0}^{N-1} a_n t^{\lambda_n - 1} \ln t + O \big( t^{\lambda_N - 1} |\ln t| \big) \qquad (t \to 0+) . $$
 
 1. Show that $\int_0^\infty e^{-zt} t^{\lambda - 1} \ln t \, dt = z^{-\lambda} \big( \Gamma'(\lambda) - \Gamma(\lambda) \operatorname{Log} z \big)$ for $\lambda > 0$ and $\operatorname{Re} z > 0$.
@@ -112,7 +112,7 @@ $$ |f(z)| \le C A^N N! \, |z|^N \qquad \text{for all } N \ge 0 \text{ and all su
 1. Show that $f = 0$. So a function in this sector is determined by its expansion $\sum a_n z^n$ if the error after $N$ terms is at most $C A^N N! \, |z|^N$ for all $N$.
 2. Show with $e^{-1/z}$ that the statement is false for the sector $|\arg z| < \frac\pi2 - \delta$.
 
-Watson proved this in 1912. A smaller region is enough, a disc that touches the imaginary axis at 0 [@sokal1980].
+Watson proved this in 1911 [@watson1912]. A smaller region is enough, a disc that touches the imaginary axis at 0 [@sokal1980].
 :::
 
 ::: exercise exr:asxp-table {level=2 compute=true}

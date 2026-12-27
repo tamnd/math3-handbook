@@ -29,9 +29,9 @@ After this chapter you can:
 
 ## Prerequisites
 
-From N1 you need Taylor's formula and integration by parts. From N4 you need the global existence of solutions of linear equations (@thm:lvar-global), the dimension of the space of solutions (@thm:lvar-dimension) and Abel's formula for the [[wronskian]] (@thm:lvar-abel).
+From N1 you need Taylor's formula and integration by parts. From N4 you need the global existence of solutions of linear equations (@thm:lvar-global) and the dimension of the space of solutions (@thm:lvar-dimension).
 
-From N5 you need Cauchy's theorem (@thm:cint-simply-connected), [[cauchy-estimates]] (@thm:cif-estimates), the [[identity-theorem]] (@thm:cif-identity), Weierstrass's theorem on limits (@thm:cif-weierstrass), Riemann's theorem on a [[removable-singularity]] (@thm:laur-riemann-removable) and the [[residue-theorem]] (@thm:res-residue-theorem). From N6 you need dominated convergence (@thm:mct-dominated).
+From N5 you need Cauchy's theorem (@thm:cint-simply-connected), [[cauchy-estimates]] (@thm:cif-estimates), the [[identity-theorem]] (@thm:cif-identity), Weierstrass's theorem on limits (@thm:cif-weierstrass), Riemann's theorem on a [[removable-singularity]] (@thm:laur-riemann-removable) and the [[residue-theorem]] (@thm:res-residue-theorem). One exercise uses the theorem of Phragmén and Lindelöf from N8 (@prop:uncp-phragmen-lindelof).
 
 From Chapter 1 of this volume you need the [[gamma-function]], holomorphic integrals over a half-line (@lem:gmfn-parameter) and Hankel's integral (@thm:gmfn-hankel). No proof uses Chapters 2, 3 or 4.
 

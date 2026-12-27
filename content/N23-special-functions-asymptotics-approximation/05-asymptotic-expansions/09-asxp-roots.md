@@ -90,7 +90,7 @@ For $y \ge e^e$ we have $\ell \ge 1$, so both errors are $O(\ell^2 / L^2)$. Now 
 Iteration of $W \mapsto \ln y - \ln W$ from $\ln y$ gives for $y = 1000$ the values $6.9078$, $4.9751$, $5.3033$, $5.2394$, $5.2515$, $5.2492$, and the limit $5.2496$. The values lie on the two sides of the limit in turn, because the derivative $-\frac1W$ is negative. The error decreases by the factor $\frac1W \approx 0.19$ in each step.
 :::
 
-The terms in @eq:asxp-lambert have the scale $L, \ell, \frac\ell L, \frac{\ell^2}{L^2}, \dots$ with $L = \ln y$ and $\ell = \ln \ln y$. This is not a scale of powers, and no rescaling can make it one. More steps give further terms, such as $\frac{\ell^2 - 2\ell}{2L^2}$.
+The terms in @eq:asxp-lambert have the scale $L, \ell, \frac\ell L, \frac{\ell^2}{L^2}, \dots$ with $L = \ln y$ and $\ell = \ln \ln y$. This is not a scale of powers. More steps give further terms, such as $\frac{\ell^2 - 2\ell}{2L^2}$.
 
 ::: pitfall pit:asxp-loglog (Iterated logarithms are slow)
 The quotient $\frac{\ln \ln y}{\ln y}$ tends to 0, but do not wait for it. At $y = 10^6$ it is still $0.19$, and at $y = 10^{100}$ it is $0.024$. If an error term contains $\ln \ln y$, a test with a computer can support a false conjecture. For numbers use the iteration, and use the expansion only to see the shape.

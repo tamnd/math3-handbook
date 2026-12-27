@@ -4,7 +4,7 @@ title: The best term, and a jump
 
 ## Where to stop
 
-We return to $S(x)$ and its partial sums $s_N(x) = \sum_{n=0}^{N-1} (-1)^n n! \, x^n$. Let $R_N(x) = S(x) - s_N(x)$ be the error. The formula @eq:asxp-euler-remainder gives its sign, a bound from above and a bound from below.
+We return to $S(x)$ and the sums $s_N(x)$ of its first $N$ terms. Let $R_N(x) = S(x) - s_N(x)$ be the error. The formula @eq:asxp-euler-remainder gives its sign, a bound from above and a bound from below.
 
 ::: proposition prop:asxp-euler-error (The error of Euler's series) {lean="none: Mathlib has the gamma integral but not this integral"}
 Let $x > 0$ and $N \ge 0$. Then $R_N(x)$ has the sign $(-1)^N$ of the first omitted term, and
@@ -100,7 +100,7 @@ All partial sums are real, but the values of the function are not. The imaginary
 Follow $\tilde S(x)$ on a small circle $|x| = r$, from $\theta = 0$ upwards. By @eq:asxp-large-sector it has the same expansion $1 - x + 2! \, x^2 - \cdots$ until $\theta$ comes close to $\frac{3\pi}2$. But at $\theta = \pi$ something happens that this expansion cannot show. For $\theta < \pi$ the function is $S(x)$. For $\theta > \pi$ it is
 $$ \tilde S(x) = S(x) + \frac{2\pi i}{x} \, e^{1/x} . $$ {#eq:asxp-connection}
 
-At $\theta = \pi$ the new term is as small as it can be, because $\frac1x = -\frac1r$. It is hidden behind the error of each partial sum. Its size is $\frac{2\pi}r e^{\cos \theta / r}$, and it grows as $\theta$ grows. At $\theta = \frac{3\pi}2$ it is $\frac{2\pi}r$, and it is not small any more. For $\theta > \frac{3\pi}2$ it is exponentially large. There the right side of @eq:asxp-connection still continues $\tilde S$, up to $\theta < 3\pi$, but the series is no expansion of it any more. So the angle $\frac{3\pi}2$ in @prop:asxp-euler-jump is the best possible.
+At $\theta = \pi$ the new term is as small as it can be, because $\frac1x = -\frac1r$. It is beyond all orders, so for a fixed number of terms it is hidden behind the error of the partial sum when $r$ is small. Its size is $\frac{2\pi}r e^{\cos \theta / r}$, and it grows as $\theta$ grows from $\pi$ to $2\pi$. At $\theta = \frac{3\pi}2$ it is $\frac{2\pi}r$, and it is not small any more. For $\frac{3\pi}2 < \theta < \frac{5\pi}2$ it is exponentially large. The right side of @eq:asxp-connection still continues $\tilde S$ there, but the series is no expansion of it. So the angle $\frac{3\pi}2$ in @prop:asxp-euler-jump is the best possible.
 
 This is the **Stokes phenomenon**. One holomorphic function needs different combinations of a divergent expansion and an exponential in different sectors. The coefficient of the exponential changes on a ray where the exponential is smallest, and there it is invisible for the powers of $x$. On the same ray all terms of the divergent series have the same sign, or the same argument. We call it a *Stokes line*. The change makes the function continuous, not discontinuous. The jump of the integral $S$ and the new term cancel.
 
