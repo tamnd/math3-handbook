@@ -46,14 +46,14 @@ Let $A, B \subseteq M$, and let $\operatorname{cl}$ be one of $\operatorname{dcl
 
 3. A formula contains only finitely many parameters. Let $A_0$ be the set of these.
 
-4. Let $b \in \operatorname{cl}(\operatorname{cl}(A))$. There are a formula $\varphi(x, c)$ with $c = (c_1, \dots, c_m)$ in $\operatorname{cl}(A)$ and a number $k$ such that $\varphi(x, c)$ has exactly $k$ solutions, and $b$ is one of them. For each $i$ choose a formula $\psi_i(y_i)$ over $A$ that has $c_i$ among its finitely many solutions. If $\operatorname{cl} = \operatorname{dcl}$, let $k = 1$ and let $c_i$ be the only solution of $\psi_i$. Let $\chi(x)$ be the formula
-   $$ \exists y_1 \cdots \exists y_m \, \bigl( \psi_1(y_1) \wedge \dots \wedge \psi_m(y_m) \wedge \varphi(x, y) \wedge \text{“} \varphi(z, y) \text{ has exactly } k \text{ solutions } z \text{”} \bigr) . $$
+4. Let $b \in \operatorname{cl}(\operatorname{cl}(A))$. There are a formula $\varphi(x, c)$ with $c = (c_1, \dots, c_m)$ in $\operatorname{cl}(A)$ and a number $k$ such that $\varphi(x, c)$ has exactly $k$ solutions, and $b$ is one of them. For each $i$ choose a formula $\psi_i(y_i)$ over $A$ that has $c_i$ among its finitely many solutions. If $\operatorname{cl} = \operatorname{dcl}$, let $k = 1$ and let $c_i$ be the only solution of $\psi_i$. Let $\delta(y)$ be an $\mathcal{L}$-formula that says that $\varphi(z, y)$ has exactly $k$ solutions $z$, and let $\chi(x)$ be the formula
+   $$ \exists y_1 \cdots \exists y_m \, \bigl( \psi_1(y_1) \wedge \dots \wedge \psi_m(y_m) \wedge \delta(y) \wedge \varphi(x, y) \bigr) . $$
    It is a formula over $A$, and $b$ is a solution, with $y = c$. Only finitely many tuples $y$ satisfy all $\psi_i$, and each of them gives at most $k$ solutions $x$. So $\chi$ has finitely many solutions, and $b \in \operatorname{acl}(A)$. In the case of $\operatorname{dcl}$ the only possible $y$ is $c$, and $b$ is the only solution. The other inclusion is rule 1.
 
 5. There are at most $\lvert A \rvert + \lvert \mathcal{L} \rvert$ formulas over $A$. Each gives a finite set. The union of all finite sets among them has at most $(\lvert A \rvert + \lvert \mathcal{L} \rvert) \cdot \aleph_0 = \lvert A \rvert + \lvert \mathcal{L} \rvert$ elements.
 :::
 
-In rule 4 the words "has exactly $k$ solutions" are necessary. For another tuple $y$ in place of $c$, the formula $\varphi(x, y)$ could have infinitely many solutions.
+In the proof of rule 4 the part $\delta(y)$ is necessary. For another tuple $y$ in place of $c$, the formula $\varphi(x, y)$ could have infinitely many solutions.
 
 Rule 3 is called *finite character*. It lets us compute closures with automorphisms: if an automorphism of $\mathfrak{M}$ fixes each element of $A$, it maps each set that is definable over $A$ onto itself (@thm:dfn-automorphism). For an infinite $A$ there can be too few such automorphisms, and then we go down to a finite part of $A$ first.
 
