@@ -70,7 +70,7 @@ If they do not span $V$, they all lie in a subspace of dimension $d - 1$. Such a
 ::: proof (of Part 2 of @thm:bqpc-simon)
 The algorithm finds the solutions $t$ of the $n + 2$ equations $t \cdot y = 0$ by elimination. If $t = 0^n$ is the only solution, it answers $0^n$. If there is exactly one other solution, it answers this one. In all other cases it answers $0^n$.
 
-The space $V_s$ has the dimension $n$ if $s = 0^n$, and $n - 1$ if not. If the results span $V_s$, the solutions are the words orthogonal to $V_s$. The words orthogonal to a space of dimension $d$ are $2^{n-d}$ in number, and $0^n$ and $s$ are among them. So there are no others. So the answer is right. By @lem:bqpc-span the results do not span $V_s$ with probability less than $2^{n - (n+2)} = \frac14$.
+The space $V_s$ has the dimension $n$ if $s = 0^n$, and $n - 1$ if not. If the results span $V_s$, the solutions are the words orthogonal to $V_s$. The words orthogonal to a space of dimension $d$ are $2^{n-d}$ in number, and $0^n$ and $s$ are among them. So there are no others, and the answer is right. By @lem:bqpc-span the results do not span $V_s$ with probability less than $2^{n - (n+2)} = \frac14$.
 :::
 
 This is one round on the simulator. The function `Query` applies one question to `f`, and `Measure` measures all qubits. The argument `rng` gives the random numbers for the measurement.
