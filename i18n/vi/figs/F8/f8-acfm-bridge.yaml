@@ -1,0 +1,4 @@
+# The labels of figs/F8/f8-acfm-bridge.py in Vietnamese.
+'the fields': 'các trường'
+alt:
+  f8-acfm-bridge: "Một hàng gồm bảy vòng tròn nhỏ, là các trường có đặc số 2, 3, 5, 7, 11, 13 và 17, rồi đến dấu ba chấm. Các vòng tròn từ 5 trở đi được tô màu và có một dấu ngoặc nhọn ghi p > N. Một mũi tên đi tới một khung chứa siêu tích theo U, và một mũi tên mang ký hiệu đẳng cấu đi từ khung ấy tới một vòng tròn lớn C."

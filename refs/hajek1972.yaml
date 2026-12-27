@@ -1,0 +1,11 @@
+key: hajek1972
+type: incollection
+authors: [Jaroslav Hájek]
+title: Local asymptotic minimax and admissibility in estimation
+booktitle: "Proceedings of the Sixth Berkeley Symposium on Mathematical Statistics and Probability, Volume 1"
+publisher: University of California Press
+year: 1972
+pages: 175-194
+doi: 10.1525/9780520325883-012
+open: false
+note: The local asymptotic minimax bound for all estimators of a parameter. zbMATH 3441440.

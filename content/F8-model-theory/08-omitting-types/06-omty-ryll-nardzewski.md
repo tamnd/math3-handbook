@@ -2,7 +2,7 @@
 title: The theorem of Ryll-Nardzewski
 ---
 
-Cantor proved that $(\mathbb{Q}, <)$ is the only countable dense order without endpoints, up to isomorphism. The **Ryll-Nardzewski theorem** finds the reason in the types: a complete theory has one countable model exactly when it has finitely many types in each number of variables. Then we count the types of some theories with a program.
+Cantor proved that $(\mathbb{Q}, <)$ is the only countable dense order without endpoints, up to isomorphism. The **Ryll-Nardzewski theorem** finds the reason in the types: a complete theory in a countable language has one countable model exactly when it has finitely many types in each number of variables. Then we count the types of some theories with a program.
 
 ## The theorem
 
@@ -36,7 +36,7 @@ All models of $T$ are infinite, since $T$ is complete and has an infinite model.
 
 The proof gives more. If $T$ is $\aleph_0$-categorical, then its countable model $\mathfrak{M}$ is prime and saturated, and $\lvert S_n(T) \rvert$ is the number of orbits of $\operatorname{Aut}(\mathfrak{M})$ on $M^n$. For a small theory, Section 8.5 put each countable model between the prime model and the saturated one. These two models are isomorphic exactly when $T$ is $\aleph_0$-categorical. Indeed, suppose that they are isomorphic. The saturated model realizes each type in each $S_n(T)$, and the prime model is atomic. So each type is isolated, and $T$ is $\aleph_0$-categorical by the theorem.
 
-::: example ex:omty-not-categorical (Theories that are not categorical)
+::: example ex:omty-not-categorical (Theories that are not $\aleph_0$-categorical)
 The theory of $(\mathbb{Z}, S)$ has infinitely many $2$-types: the formulas $y = S^k(x)$ for $k \in \mathbb{Z}$ lie in different types. So it is not $\aleph_0$-categorical, and indeed $\mathbb{Z}$ and $\mathbb{Z} + \mathbb{Z}$ are two countable models. The theory $\operatorname{ACF}_0$ has infinitely many $1$-types, one for each irreducible polynomial over $\mathbb{Q}$ up to a factor, and the generic type. True arithmetic has the types of $0, 1, 2, \dots$.
 :::
 

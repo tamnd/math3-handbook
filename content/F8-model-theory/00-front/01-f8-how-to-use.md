@@ -38,10 +38,10 @@ The book is for students in the first year of a graduate program who have finish
 
 You need these parts of earlier books.
 
-- From F2: languages, structures and truth in Chapter 5, and compactness, ultraproducts and elementary substructures in Chapter 8. Chapter 9 of F2 has complete theories, the test of Vaught and the first quantifier elimination. Chapters 7 and 8 of this book also use Boolean algebras from Sections 2.3 to 2.5 of F2, and the construction of a model from witnesses in its Chapter 7. Section 8.9 needs Peano arithmetic and the incompleteness theorems from Chapters 10 and 11 of F2.
+- From F2: languages, structures and truth in Chapter 5, and compactness, ultraproducts and elementary substructures in Chapter 8. Chapter 9 of F2 has complete theories, the test of Vaught and the first quantifier elimination. Chapters 7 and 9 of this book also use Boolean algebras from Sections 2.3 to 2.5 of F2. Chapter 8 uses the construction of a model from witnesses in Chapter 7 of F2, and Chapter 10 uses König's lemma from its Section 4.6. Section 4.6 of this book needs Presburger arithmetic from Section 10.6 of F2, and Section 8.9 needs Peano arithmetic and the incompleteness theorems from Chapters 10 and 11 of F2.
 - From F3: sums, products and powers of cardinals in Chapter 6, and the lemma of Zorn in Section 7.3. Cofinalities are in Sections 8.1 to 8.3, ultrafilters in Sections 9.1 to 9.3, and recursion on ordinals in Section 4.3.
-- From A5: extensions and degrees in Chapter 1, symmetric polynomials in Section 2.7, finite fields in Chapter 5, and algebraic closures and transcendence degree in Chapter 11. Chapters 6 and 10 also use Galois theory from Chapters 4 and 6 of A5.
-- From books that these three need: ordered fields, limits and the intermediate value theorem from N1, the theorems of Sylow from A3, and polynomial rings and ideals from A4.
+- From A5: extensions and degrees in Chapter 1, symmetric polynomials in Section 2.7, finite fields in Chapter 5, and algebraic closures and transcendence degree in Chapter 11. Chapters 6 and 10 also use Galois theory from Chapters 4 and 6 of A5, and Section 10.9 uses Section 8.4 of A5.
+- From books that these three need: ordered fields, limits and the intermediate value theorem from N1, bases of vector spaces from A2, and polynomial rings and ideals from A4. Of A3 you need the theorems of Sylow and abelian groups with finitely many generators.
 
 You do not need topology, probability or algebraic geometry. The book does not prove the completeness theorem, compactness, or the theorem of Łoś again. It recalls what they say and names the section of F2 that proves them. Take the test @sec:f8-are-you-ready first. It takes about 60 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start.
 
@@ -54,7 +54,7 @@ Each chapter has the same parts.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
 4. The sections. Each new notion is shown at once in the same few examples. Then come the theorems with full proofs, and more examples. A long proof starts with its plan in words. A box with the name "Pitfall" names an error that is easy to make.
 5. Algorithms. Chapters 4, 5, 6, 8, 9 and 13 have programs in the language Go. They decide sentences, project sets, count types, build graphs and count cells. They are in the folder `examples/F8` of the source of the book, with tests that check their numbers.
-6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has first-order languages, ultraproducts, compactness and the test of Vaught. At the end of 2026 it had no Morley rank and no theory of forking. Boxes with the name "In Lean", where a chapter has them, give the Lean name and the Lean statement of a result. You can skip them. Each chapter has at most one exercise in Lean. F1 teaches how to read Lean, from Section 1.6 on.
+6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has first-order languages, ultraproducts, compactness and the test of Vaught. At the end of 2026 it had no Morley rank and no theory of forking. The notes of many chapters name the parts of Mathlib that belong to the chapter. Each chapter has at most one exercise in Lean, and you can skip it. F1 teaches how to read Lean, from Section 1.6 on.
 7. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 8. Notes: the history of the ideas, where they go in later mathematics, and other books.
 9. A summary.
@@ -109,11 +109,11 @@ Part V, Chapters 12 and 13, enters two worlds in which formulas behave well. Cha
 
 ## Reading paths
 
-You can read the book in order. The paths below are shorter. Each path holds every section that its sections use, and the program of @fig:f8-chapter-graph checks this section by section.
+You can read the book in order. The paths below are shorter. Each path holds every section that the main results of its sections use, and the program of @fig:f8-chapter-graph checks this section by section. Some examples, remarks and side results point to a section outside the path. You can skip them.
 
-- The shortest path to the milestone: Sections 1.1 to 1.8, 2.1, 2.2, 2.8, 2.9, 4.1 to 4.3 and 5.1 to 5.3. Then come Sections 7.1 to 7.3, 7.5, 7.6, 8.1 to 8.4, 10.1 to 10.6 and 11.1 to 11.8.
-- Fields and algebra: Sections 1.1 to 1.4, 1.6 to 1.9, 3.1, 3.2, 3.7 and 4.1 to 4.3. Then come Chapters 5 and 6.
-- Graphs and combinatorics: Sections 1.1 to 1.7, 3.1, 3.2, 3.7, 4.1 to 4.3 and 5.1 to 5.3. Then come Sections 7.1 to 7.6, 7.9 and 8.1 to 8.6. Last come Chapter 9 and Sections 12.1 to 12.3 and 12.9.
-- The path to F18 O-Minimality and Diophantine Geometry: Sections 1.1 to 1.4, 1.6 to 1.9, 4.1 to 4.3 and 4.5. Then come Sections 5.1 to 5.4, 5.8, 5.9, 6.1 to 6.7 and 6.9, and Chapter 13.
-- The path to F19 Stability and Neostability: Chapter 1, and Sections 2.1, 2.2, 2.8, 2.9, 4.1 to 4.3. Then come Sections 5.1 to 5.3, 5.5, 7.1 to 7.7, 7.9, 8.1 to 8.6, 8.8 and 9.1 to 9.6. Last come Sections 10.1 to 10.7 and 11.1 to 11.8, and Chapter 12.
-- A course of one semester: the shortest path to the milestone. Add Sections 3.1, 3.2, 3.7, 4.6, 5.4, 5.8 and 5.9.
+- The shortest path to the milestone: Sections 1.1 to 1.8, 2.1, 2.2, 2.8, 2.9, 4.1 to 4.3 and 4.5. Then come Sections 5.1 to 5.3, 5.5, 7.1 to 7.3, 7.5, 7.6, 8.1 to 8.4, 10.1 to 10.6 and 11.1 to 11.8.
+- Fields and algebra: Sections 1.1 to 1.4, 1.6 to 1.9, 3.1 to 3.3, 3.5, 3.7 and 4.1 to 4.3. Then come Chapters 5 and 6.
+- Graphs and combinatorics: Sections 1.1 to 1.7, 2.1, 2.2, 2.8, 2.9, 3.1 to 3.3, 3.5 and 3.7. Then come Sections 4.1 to 4.3, 4.5, 5.1 to 5.3, 7.1 to 7.6, 7.9 and 8.1 to 8.6. Last come Chapter 9 and Sections 12.1 to 12.3 and 12.9.
+- The path to F18 O-Minimality and Diophantine Geometry: Sections 1.1 to 1.4, 1.6 to 1.9, 4.1 to 4.3 and 4.5. Then come Sections 5.1 to 5.4, 6.1 to 6.7 and 6.9, and Chapter 13.
+- The path to F19 Stability and Neostability: Chapter 1, and Sections 2.1, 2.2, 2.8, 2.9, 4.1 to 4.3 and 4.5. Then come Sections 5.1 to 5.3, 5.5, 7.1 to 7.7, 7.9, 8.1 to 8.8 and 9.1 to 9.6. Last come Sections 10.1 to 10.7 and 11.1 to 11.8, and Chapter 12.
+- A course of one semester: the shortest path to the milestone. Add Sections 3.1 to 3.3, 3.5, 3.7, 4.6, 5.4, 5.6, 5.8 and 5.9.

@@ -1,0 +1,4 @@
+# The labels of figs/N15/n15-hsev-torus.py in Vietnamese.
+'(b)~error': '(b)~sai số'
+alt:
+  n15-hsev-torus: "Bên trái: một hình vuông có các cạnh là các góc theta1 và theta2 từ 0 đến 2 pi. Một lưới 8 nhân 8 chấm bắt đầu từ góc dưới bên trái. Các mũi tên trên các cạnh đối diện cho thấy các cạnh này được dán với nhau. Bên phải: một đồ thị có N từ 4 đến 32 theo chiều ngang và sai số từ 10 mũ -10 đến 1 theo chiều đứng, trên thang lôgarit. Mười lăm chấm đi xuống sát một đường thẳng biểu diễn 2 mũ -N."

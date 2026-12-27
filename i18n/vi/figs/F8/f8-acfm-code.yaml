@@ -1,0 +1,5 @@
+# The labels of figs/F8/f8-acfm-code.py in Vietnamese.
+'(a)~the set $F$': '(a)~tập $F$'
+'(b)~the lines at $u_2 = 1$': '(b)~các đường thẳng tại $u_2 = 1$'
+alt:
+  f8-acfm-code: "Bên trái: hệ trục với ba điểm (0, 1), (1, 0) và (1, 1). Bên phải: hệ trục u_1 và t với ba đường thẳng, mỗi đường ứng với một điểm: t = 1, t = u_1 và t = u_1 + 1, mỗi đường được ghi nhãn bằng điểm của nó."

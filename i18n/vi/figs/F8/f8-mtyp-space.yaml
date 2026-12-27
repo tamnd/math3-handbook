@@ -1,0 +1,4 @@
+# The labels of figs/F8/f8-mtyp-space.py in Vietnamese.
+'$p_{\mathrm{gen}}$': '$p_{\mathrm{gen}}$'
+alt:
+  f8-mtyp-space: "Một hàng chấm a_1, a_2, a_3 và các chấm tiếp theo, càng lúc càng gần nhau, chạy về phía một chấm màu lớn hơn ở bên phải, là kiểu tổng quát. Một khung tròn góc được tô màu chứa kiểu tổng quát và mọi chấm trừ a_1 và a_2; đó là tập các x khác a_1 và khác a_2. Một đường tròn nhỏ nét đứt quanh a_1 là tập x = a_1."

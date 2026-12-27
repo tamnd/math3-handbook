@@ -52,7 +52,7 @@ The number $256 b^3 - 27 a^4$ is the discriminant of $x^4 + ax + b$. On the boun
 The points $(a, b)$ with $-4 \leq a \leq 4$ for which $x^4 + ax + b \geq 0$ for all real $x$. The boundary is the curve $256 b^3 = 27 a^4$ with $b \geq 0$. At the marked point $(-4, 3)$ the polynomial has the double root $1$. The region continues upward and to both sides outside the picture.
 :::
 
-The formula $\forall x \, (x^4 + ax + b \geq 0)$ has a quantifier. The condition in part 2 has none. We found it with derivatives and cube roots, which are not part of the language of ordered fields. Tarski's theorem in Section 6.6 says that such a condition exists for each formula, and its proof uses only algebra. Then the condition holds in each real closed field, and it can be found by a program.
+The formula $\forall x \, (x^4 + ax + b \geq 0)$ has a quantifier. The condition in part 2 has none. We found it with derivatives and cube roots, which are not part of the language of ordered fields. Tarski's theorem in Section 6.6 says that such a condition exists for each formula, and its proof uses only algebra. Then the same condition works in each real closed field, and it can be found by a program.
 
 ::: check chk:rcfm-opening
 
