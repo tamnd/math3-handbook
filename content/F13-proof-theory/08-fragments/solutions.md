@@ -59,7 +59,7 @@ title: Solutions
 ::: answer chk:frag-outlook
 
 1. That the finitary methods are those of $\mathsf{PRA}$. "Finitary" is not defined exactly, and a theorem can only speak of exact notions.
-2. It proves an implication. For the consistency of $\mathsf{I}\Sigma_1$ it would need $\mathrm{Con}(\mathsf{PRA})$, and $\mathsf{PRA}$ does not prove this.
+2. It proves an implication. For the consistency of $\mathsf{I}\Sigma_1$ it would need $\mathrm{Con}_{\mathsf{PRA}}$, and $\mathsf{PRA}$ does not prove this.
 3. No. The totality is a $\Pi_2$ sentence. By @thm:frag-paris-friedman with $n = 1$ then $\mathsf{I}\Sigma_1$ would prove it too, against @ex:frag-ackermann.
 :::
 
