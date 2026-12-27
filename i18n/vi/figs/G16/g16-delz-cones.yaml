@@ -1,0 +1,6 @@
+# The labels of figs/G16/g16-delz-cones.py in Vietnamese.
+'(a)~a fixed point': '(a)~một điểm bất động'
+'(b)~a circle': '(b)~một đường tròn'
+'(c)~a free orbit': '(c)~một quỹ đạo tự do'
+alt:
+  g16-delz-cones: "Ba khung. Trong khung thứ nhất là một miền góc được tô với hai cạnh màu xanh lam và một chấm đen ở đỉnh, và hai mũi tên màu cam từ chấm đó dọc theo hai cạnh, với các nhãn w 1 và w 2. Trong khung thứ hai là một nửa đĩa được tô ở một phía của một đường thẳng nghiêng màu xanh lam, và một mũi tên màu cam từ chấm trên đường thẳng đi vào nửa đĩa. Trong khung thứ ba là một đĩa được tô với chấm ở giữa."

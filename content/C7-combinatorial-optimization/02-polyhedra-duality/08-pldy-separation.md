@@ -108,7 +108,7 @@ Take a class of rational polyhedra. For each $P \subseteq \mathbb{R}^n$ in the c
 
 The answers in both parts are exact. The number of the inequalities plays no role. For the polytope of a combinatorial problem, whose corners have coordinates 0 and 1, there is such a $\varphi$ that is polynomial in $n$. So for a class of such problems, *a fast algorithm for the best set exists exactly when a fast separation routine for the polytopes exists*.
 
-We use the theorem to learn that a problem is solvable in polynomial time. No proof of this volume depends on it. The algorithms that it gives are slow in practice, and for most problems of this volume we find better ones. @exr:pldy-polar proves one direction in a special case.
+We use the theorem to learn that a problem is solvable in polynomial time. Where a proof of this volume depends on it, the text says so, as in Section 9.5. The algorithms that it gives are slow in practice, and for most problems of this volume we find better ones. @exr:pldy-polar proves one direction in a special case.
 
 ::: check chk:pldy-separation
 1. Give a separation routine for the cube $[0, 1]^n$ and one for the ball $|x| \le 1$. Which row does the second one return?

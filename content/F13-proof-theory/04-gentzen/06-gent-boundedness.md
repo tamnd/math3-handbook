@@ -75,7 +75,7 @@ The proof used only that the formula $y \sqsubset x$ defines the relation in tru
 
 We can now measure a theory by its provable well-orders. The order should be given by a program, and for simplicity we take primitive recursive orders. Let $T$ contain $\mathsf{PRA}$ (@def:hilp-contains-pra). If a relation $\sqsubset$ on $\mathbb{N}$ is primitive recursive, then $\mathsf{PRA}$ has a function sign $\chi$ with $\chi(m, n) = 1$ if $m \sqsubset n$, and $\chi(m, n) = 0$ if not. In $T$ we take the translation of $\chi(y, x) = \bar{1}$ as the formula $y \sqsubset x$. It defines the right relation.
 
-::: definition def:gent-proof-theoretic-ordinal (Proof-theoretic ordinal)
+::: definition def:gent-proof-theoretic-ordinal (Proof-theoretic ordinal) {lean="none: Mathlib has no Peano arithmetic with its proofs"}
 Let $T$ be a theory in the language $\mathcal{L}_A(X)$ that contains the axioms of $\mathsf{PA}(X)$, and suppose that all theorems of $T$ are true in $(\mathbb{N}, M)$ for each $M \subseteq \mathbb{N}$. The **proof-theoretic ordinal** of $T$ is the supremum of the types of all primitive recursive well-orders $\sqsubset$ of nonempty sets of numbers such that $T \vdash \mathrm{TI}_\sqsubset(X)$ for a function sign $\chi$ of $\sqsubset$.
 :::
 

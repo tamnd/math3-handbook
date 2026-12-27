@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-cntc-overtwisted.py in Vietnamese.
+'(a)~along a ray': '(a)~dọc theo một tia'
+'(b)~the disc $r \le \pi$': '(b)~đĩa $r \le \pi$'
+alt:
+  g16-cntc-overtwisted: "Hai khung. Bên trái là năm đoạn thẳng ngắn trong một hàng. Đoạn thứ nhất nằm ngang với một mũi tên chỉ lên. Mỗi đoạn tiếp theo được xoay cùng chiều kim đồng hồ một phần tám vòng, và đoạn cuối nằm ngang với một mũi tên chỉ xuống. Bên phải là một đĩa phẳng trong không gian. Các hình vuông nhỏ trên một tia xoay từ nằm ngang tại tâm, qua thẳng đứng, đến nằm ngang tại biên, và các hình vuông dọc theo toàn bộ biên nằm phẳng trong mặt phẳng của đĩa."

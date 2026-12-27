@@ -1,0 +1,12 @@
+key: benjaminiyekutieli2005
+type: article
+authors: [Yoav Benjamini, Daniel Yekutieli]
+title: "False discovery rate-adjusted multiple confidence intervals for selected parameters"
+journal: Journal of the American Statistical Association
+volume: 100
+number: 469
+year: 2005
+pages: 71-81
+doi: 10.1198/016214504000001907
+open: false
+note: "Defines the false coverage-statement rate and proves that intervals with an adjusted level control it for independent estimators."

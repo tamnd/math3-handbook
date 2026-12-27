@@ -1,0 +1,5 @@
+# The labels of figs/A15/a15-prim-two-minimal.py in Vietnamese.
+'(a)~right translations by $P$': '(a)~tịnh tiến phải theo $P$'
+'(b)~left translations by $P$': '(b)~tịnh tiến trái theo $P$'
+alt:
+  a15-prim-two-minimal: 'Cùng một bảng gồm 60 điểm được vẽ hai lần, với 12 hàng và 5 cột. Bên trái: trong mỗi hàng, một mũi tên đi dọc theo năm điểm. Bên phải: năm tập, mỗi tập năm điểm, có đánh dấu. Một tập là cả hàng đầu, với các hình tròn lớn tô đặc. Bốn tập kia là các đoạn của cột: hàng 3 đến 7 của cột 1 và cột 4 với các hình tròn rỗng lớn và các hình vuông, và hàng 8 đến 12 của cột 2 và cột 5 với các hình tam giác và các dấu chéo. Một mũi tên đi dọc theo các điểm của mỗi tập.'

@@ -1,7 +1,7 @@
 ---
 title: "Tổng quên đi thứ tự"
 source: content/F13-proof-theory/03-ordinal-notations/03-onot-natural-sum.md
-source_hash: "b07e0d46"
+source_hash: "3bee22f3"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Tổng thông thường đặt một thứ tự sau một thứ tự khác, và 
 
 ## Định nghĩa
 
-::: definition def:onot-natural-sum (Tổng tự nhiên)
+::: definition def:onot-natural-sum (Tổng tự nhiên) {lean="none: dự kiến làm trong math3-lean với một kiểu riêng cho các mã"}
 Cho $\alpha = \omega^{\alpha_1} + \dots + \omega^{\alpha_k}$ và $\beta = \omega^{\beta_1} + \dots + \omega^{\beta_l}$ là các mã. **Tổng tự nhiên** $\alpha \oplus \beta$ của chúng là mã có các số mũ là $\alpha_1, \dots, \alpha_k, \beta_1, \dots, \beta_l$, được sắp lại sao cho chúng không tăng.
 :::
 

@@ -1,0 +1,10 @@
+key: baldwinconantfreitag2026
+type: report
+authors: [John Baldwin, Gabriel Conant, James Freitag, Matthew Harrison-Trainor, Caroline Terry]
+title: Vaught's conjecture is false
+series: Preprint 2612.01919v2
+publisher: Hexagon
+year: 2026
+url: https://hexagonmath.org/2612.01919v2
+open: true
+note: Version 2 of December 14, 2026. Claims that an infinitary counterexample transfers to first-order logic, and that together with the work of Ackerman, Freer and Knight this answers Vaught's conjecture in the negative for first-order logic. The authors say in their comments that AI wrote parts of the text. Not refereed. We read only the abstract and the statements printed with it.

@@ -1,7 +1,7 @@
 ---
 title: "Phi mâu thuẫn nếu lý thuyết kia phi mâu thuẫn"
 source: content/F13-proof-theory/01-hilberts-program/06-hilp-relative.md
-source_hash: "89c86fbc"
+source_hash: "cdf98528"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Lý thuyết $\mathsf{PRA}$ không thể chứng minh rằng $\mathsf{PA}$ phi m
 
 F2 đã định nghĩa một phép diễn giải của một cấu trúc trong một cấu trúc khác (@def:dfn-interpretation). Ta cần cùng ý tưởng đó cho các lý thuyết, trong đó các chứng minh thay cho tính đúng. Dạng dùng ở đây đơn giản hơn: đúng một đối tượng của $T$ đóng vai trò của một đối tượng của $S$.
 
-::: definition def:hilp-theory-interpretation (Phép diễn giải của một lý thuyết)
+::: definition def:hilp-theory-interpretation (Phép diễn giải của một lý thuyết) {lean="none: Mathlib có các ánh xạ giữa các ngôn ngữ, nhưng chưa có phép diễn giải của các lý thuyết"}
 Cho $S$ và $T$ là các lý thuyết, và cho ngôn ngữ của $S$ có hữu hạn ký hiệu. Một *phép diễn giải* $\iota$ của $S$ trong $T$ gồm các công thức của $T$. Có một công thức $\delta(x)$ cho *miền*. Có một công thức $R^{\iota}(\vec{x})$ cho mỗi ký hiệu quan hệ $R$ của $S$, và một công thức $f^{\iota}(\vec{x}, y)$ cho mỗi ký hiệu hàm hoặc hằng $f$ của $S$. Bản dịch $A^{\iota}$ của một công thức $A$ thay các ký hiệu của $S$ bằng các công thức này và giới hạn mọi lượng từ vào $\delta$. Đẳng thức vẫn là đẳng thức. Lý thuyết $T$ phải chứng minh:
 
 1. công thức $\exists x \, \delta(x)$;
@@ -73,7 +73,7 @@ F7 đã dùng tính phi mâu thuẫn tương đối để so sánh các lý thuy
 
 Tính phi mâu thuẫn chỉ liên quan tới một công thức, đó là $\bot$. Cùng câu hỏi đó có nghĩa cho các công thức khác: lý thuyết lớn hơn có chứng minh điều gì mới về các đối tượng của lý thuyết nhỏ hơn hay không?
 
-::: definition def:hilp-conservative (Mở rộng bảo toàn)
+::: definition def:hilp-conservative (Mở rộng bảo toàn) {lean="none: Mathlib không có phép suy dẫn cho logic bậc nhất"}
 Cho ngôn ngữ của $S$ là một phần của ngôn ngữ của $T$, và cho $T$ chứng minh mọi định lý của $S$. Cho $\Phi$ là một tập các câu của $S$. Lý thuyết $T$ là *bảo toàn trên $S$ đối với $\Phi$* nếu $S$ chứng minh mỗi câu của $\Phi$ mà $T$ chứng minh. Nếu $\Phi$ là tập tất cả các câu của $S$ thì $T$ là một **mở rộng bảo toàn** của $S$.
 :::
 
