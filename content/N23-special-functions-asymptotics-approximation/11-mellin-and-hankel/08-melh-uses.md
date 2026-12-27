@@ -56,7 +56,7 @@ The function of @prop:melh-disc for $0 \le r \le 4$. It is $\frac\pi2$ up to $r 
 The function in @fig:melh-disc is constant on one part of the axis and not on the other, although the integrand is analytic in $r$. A problem needs this if it gives the potential on the disc and another condition on the rest of the plane.
 
 ::: example ex:melh-charged-disc (A charged disc)
-A thin conducting disc of radius 1 lies in the plane $z = 0$ in empty space, with its centre at the origin. It has the potential $V_0$. We look for a function $V$ that is continuous in $\mathbb{R}^3$, is [[harmonic-function|harmonic]] outside the disc, tends to 0 at infinity and is $V_0$ on the disc. By the maximum principle there is at most one. We claim that it is
+A thin conducting disc of radius 1 lies in the plane $z = 0$ in empty space, with its center at the origin. It has the potential $V_0$. We look for a function $V$ that is continuous in $\mathbb{R}^3$, is [[harmonic-function|harmonic]] outside the disc, tends to 0 at infinity and is $V_0$ on the disc. By the maximum principle there is at most one. We claim that it is
 $$ V(r, z) = \frac{2V_0}{\pi} \int_0^\infty \frac{\sin k}{k} \, J_0(kr) \, e^{-k|z|} \, dk = \frac{2V_0}{\pi} \arcsin \frac1p , \qquad p = \frac{\varrho_1 + \varrho_2}{2} , $$ {#eq:melh-disc-potential}
 where $\varrho_1 = \sqrt{(r - 1)^2 + z^2}$ and $\varrho_2 = \sqrt{(r + 1)^2 + z^2}$ are the distances to the nearest and to the farthest point of the rim.
 
