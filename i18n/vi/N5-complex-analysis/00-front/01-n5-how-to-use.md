@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/N5-complex-analysis/00-front/01-n5-how-to-use.md
-source_hash: "b0418274"
+source_hash: "581dd8cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Mỗi chương có cùng các phần.
 1. Một hình và một bài toán mà chương giải quyết.
 2. Mục tiêu: những gì bạn làm được sau chương.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn trước mà chương dùng đến.
-4. Các mục. Mỗi mục đưa ra định nghĩa, định lý với chứng minh đầy đủ, và ví dụ. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc. Một khung mang tên “Trong Lean” cho biết tên trong Lean của phát biểu ở phía trên nó và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua khung này. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh, và F1, Chương 12 dạy cách đọc nó.
+4. Các mục. Mỗi mục đưa ra định nghĩa, định lý với chứng minh đầy đủ, và ví dụ. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc. Một khung mang tên “Trong Lean” cho biết tên trong Lean của phát biểu ở phía trên nó và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua khung này. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh, và F1 dạy cách đọc nó, bắt đầu từ Mục 1.6.
 5. Thuật toán. Một số mục đưa ra một thuật toán, cùng một chương trình viết bằng ngôn ngữ Go. Các chương trình nằm trong thư mục `examples/N5` của mã nguồn cuốn sách, cùng các phép thử kiểm tra chúng.
 6. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 7. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.

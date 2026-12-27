@@ -36,7 +36,7 @@ Each chapter has the same parts.
 1. A figure and a problem that the chapter solves.
 2. Goals: what you can do after the chapter.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
-4. The sections. Each section gives definitions, theorems with full proofs, and examples. A box with the name "Pitfall" names an error that is easy to make. A box with the name "In Lean" gives the Lean name of the statement above it and the statement as Lean reads it, and you can skip it. Lean is a computer program that checks every step of a proof, and F1, Chapter 12 teaches how to read it.
+4. The sections. Each section gives definitions, theorems with full proofs, and examples. A box with the name "Pitfall" names an error that is easy to make. A box with the name "In Lean" gives the Lean name of the statement above it and the statement as Lean reads it, and you can skip it. Lean is a computer program that checks every step of a proof, and F1 teaches how to read it, from Section 1.6 on.
 5. Algorithms. Some sections give an algorithm, with a program in the language Go. The programs are in the folder `examples/N5` of the source of the book, with tests that check them.
 6. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 7. Notes: the history of the ideas, where they go in later mathematics, and other books.

@@ -44,7 +44,7 @@ Work in a group if you can. Two friends run a program with two seeds and compare
 
 1. A figure of a data set and a question that the chapter answers.
 2. Goals, and the chapters of this book and of earlier books that the chapter uses.
-3. Seven sections. The first asks the question on one data set. The later ones give definitions, methods, theorems with full proofs, and checks on data. A long proof starts with its plan in numbered steps. A box with the name "In Lean" gives the Lean name of the statement above it and the statement as Lean reads it, and you can skip it. Lean is a computer program that checks every step of a proof, and F1, Chapter 12 teaches how to read it. The last section says what the chapter did not cover and where that is treated.
+3. Seven sections. The first asks the question on one data set. The later ones give definitions, methods, theorems with full proofs, and checks on data. A long proof starts with its plan in numbered steps. A box with the name "In Lean" gives the Lean name of the statement above it and the statement as Lean reads it, and you can skip it. Lean is a computer program that checks every step of a proof, and F1 teaches how to read it, from Section 1.6 on. The last section says what the chapter did not cover and where that is treated.
 4. Each method in pseudocode and as a program in Go.
 5. "Check yourself" questions at the end of each section, with answers at the end of the chapter.
 6. Notes, with the history of the ideas and other books, and a summary.
