@@ -1,7 +1,7 @@
 ---
 title: "Tối ưu hóa trên rất nhiều bất đẳng thức"
 source: content/C7-combinatorial-optimization/02-polyhedra-duality/08-pldy-separation.md
-source_hash: "e75a58dd"
+source_hash: "4bd21147"
 translator: agent
 reviewed_by: ""
 ---
@@ -112,7 +112,7 @@ Lấy một lớp tập đa diện hữu tỉ. Với mỗi $P \subseteq \mathbb{
 
 Các câu trả lời trong cả hai phần là chính xác. Số bất đẳng thức không đóng vai trò gì. Với đa diện lồi của một bài toán tổ hợp, có các góc với tọa độ 0 và 1, có một $\varphi$ như thế là đa thức theo $n$. Vậy với một lớp các bài toán như thế, *có một thuật toán nhanh tìm tập tốt nhất khi và chỉ khi có một thủ tục tách nhanh cho các đa diện lồi*.
 
-Ta dùng định lý này để biết rằng một bài toán giải được trong thời gian đa thức. Không chứng minh nào của tập sách này phụ thuộc vào nó. Các thuật toán mà nó cho thì chậm trong thực tế, và với hầu hết các bài toán của tập sách này, ta tìm được những thuật toán tốt hơn. @exr:pldy-polar chứng minh một chiều trong một trường hợp đặc biệt.
+Ta dùng định lý này để biết rằng một bài toán giải được trong thời gian đa thức. Khi một chứng minh của tập sách này phụ thuộc vào nó, bài viết nói rõ điều đó, như trong Mục 9.5. Các thuật toán mà nó cho thì chậm trong thực tế, và với hầu hết các bài toán của tập sách này, ta tìm được những thuật toán tốt hơn. @exr:pldy-polar chứng minh một chiều trong một trường hợp đặc biệt.
 
 ::: check chk:pldy-separation
 1. Hãy cho một thủ tục tách của hình lập phương $[0, 1]^n$ và một thủ tục tách của quả cầu $|x| \le 1$. Thủ tục thứ hai trả về hàng nào?
