@@ -42,7 +42,7 @@ def price(a, b):
             if v in e and pay[e]:
                 b.polygon([(x, h), (x + 1.1, h), (x + 1.1, h + pay[e]), (x, h + pay[e])], fill=tint("accent", 0.7),
                           width=0.4)
-                b.label((x + 0.55, h + pay[e] / 2), rf"\mathrm{{{e}}}: {pay[e]}", pos="center", size="footnotesize")
+                b.label((x + 0.55, h + pay[e] / 2), rf"\mathrm{{{e}}}{{:}}\,{pay[e]}", pos="center", size="footnotesize")
                 h += pay[e]
         b.polygon([(x, 0), (x + 1.1, 0), (x + 1.1, W[v]), (x, W[v])], width=1.0)
         b.label((x + 0.55, 0), rf"\mathrm{{{v}}}", pos="below", gap=4)

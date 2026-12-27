@@ -872,6 +872,8 @@ symbols:
         meaning: 'the period lattice of the pairs (s, t) with s = tx modulo q'
       - scope: N23/07-hypergeometric-functions
         meaning: 'a path from -i\infty to i\infty that separates the poles of \Gamma(a + s) \Gamma(b + s) from those of \Gamma(-s)'
+      - scope: C7/10-lp-rounding
+        meaning: 'the value of the linear program that belongs to a problem'
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -13117,6 +13119,8 @@ symbols:
         meaning: 'the kernel of a mean k * h on \mathbb{R}'
       - scope: N24/05-boundary-integral-equations
         meaning: 'the kernel (x - y).n(y)/(2 pi |x - y|^2) of the double layer potential on a curve'
+      - scope: C7/10-lp-rounding
+        meaning: 'the largest size of a set, and in Section 10.6 the number of different ends'
   - latex: 'n'
     meaning: the mean motion 2 pi/T of an elliptic orbit with the period T
     concept: kepler-equation
@@ -13323,6 +13327,8 @@ symbols:
         meaning: the flux of a conservation law, a function of the value u
       - scope: N24/01-volterra-equations
         meaning: 'the density of a life, or the right side of an equation of the first kind'
+      - scope: C7/10-lp-rounding
+        meaning: 'the largest number of sets with a common element'
   # A9 Lie Algebras, Chapter 4
   - latex: '\beta_V'
     meaning: the trace form of a module V of a Lie algebra, tr(x_V y_V)
@@ -15747,6 +15753,9 @@ symbols:
   - latex: '\beta_{ij}'
     meaning: 'the graded Betti number of a graded module M, the number of generators of degree j in term i of the minimal graded free resolution'
     volume: A10
+    local:
+      - scope: C7/10-lp-rounding
+        meaning: 'the share that a client j pays for a place i'
   # A10 Homological Algebra, Chapter 7
   - latex: '\mathfrak{b}'
     meaning: 'the Lie algebra with the basis x, y and the bracket [x, y] = y'
@@ -19251,3 +19260,22 @@ symbols:
     meaning: 'the criterion of cross-validation for the bandwidth h of a kernel density estimate'
     concept: cross-validation
     volume: P7
+  # C7 Combinatorial Optimization, Chapter 10
+  - latex: 'H_k'
+    meaning: 'the harmonic number 1 + 1/2 + ... + 1/k'
+    volume: C7
+  - latex: '\mathbb{E}(.)'
+    meaning: 'the expected weight of the true clauses for the probabilities p of the variables, as \mathbb{E}(p)'
+    concept: maximum-satisfiability
+    volume: C7
+  - latex: 'y_U'
+    meaning: 'the dual variable of the cut \delta(U), the width of a moat'
+    concept: primal-dual-method
+    volume: C7
+  - latex: '\alpha_j'
+    meaning: 'the amount that a client j pays in a facility location problem'
+    concept: facility-location-problem
+    volume: C7
+  - latex: 'T^*'
+    meaning: 'the smallest integer for which the program for jobs on machines has a solution'
+    volume: C7

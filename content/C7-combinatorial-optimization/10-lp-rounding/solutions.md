@@ -143,7 +143,7 @@ In the proof of @lem:lpro-degrees the sentence "By step 4 the edge $e$ is on the
 ::: solution exr:lpro-bad-family
 *Greedy.* Suppose that exactly the elements $1, \dots, j$ are still new. The set $\{i\}$ with $i \le j$ costs $\frac1i \ge \frac1j$ for its new element, and only $\{j\}$ reaches $\frac1j$. The large set costs $\frac{1 + \varepsilon}{j} > \frac1j$. So greedy takes $\{j\}$. This starts with $j = k$ and goes down to $j = 1$. The greedy cover costs $H_k$.
 
-*Optimum and program.* The large set alone is a cover with the cost $1 + \varepsilon$, so $L \le \operatorname{opt} \le 1 + \varepsilon$. For the other direction take the dual solution $y_i = \frac1k$ for $i \ge 2$ and $y_1 = \frac1k + \varepsilon$. For $i \ge 2$ the set $\{i\}$ gets $\frac1k \le \frac1i$. The set $\{1\}$ gets $\frac1k + \varepsilon \le 1$, by the condition on $\varepsilon$. The large set gets $1 + \varepsilon$. So $y$ is feasible with the value $1 + \varepsilon$, and $L = \operatorname{opt} = 1 + \varepsilon$.
+*Optimum and program.* The large set is a cover by itself, with the cost $1 + \varepsilon$, so $L \le \operatorname{opt} \le 1 + \varepsilon$. For the other direction take the dual solution $y_i = \frac1k$ for $i \ge 2$ and $y_1 = \frac1k + \varepsilon$. For $i \ge 2$ the set $\{i\}$ gets $\frac1k \le \frac1i$. The set $\{1\}$ gets $\frac1k + \varepsilon \le 1$, by the condition on $\varepsilon$. The large set gets $1 + \varepsilon$. So $y$ is feasible with the value $1 + \varepsilon$, and $L = \operatorname{opt} = 1 + \varepsilon$.
 
 The quotient is $H_k / (1 + \varepsilon)$. Let $\rho < H_k$. For a small $\varepsilon$ the quotient is larger than $\rho$, so $\rho$ is not right for this $k$.
 :::
@@ -203,6 +203,42 @@ Before the removal, rounding is the worse method for $n = 20$. After the removal
 Count the pairs of a vertex in $S$ and an edge at it in two ways. For $S = C$ each edge is counted at most twice. For $S = D$ it is counted at least once.
 
 ```lean
-LEANBLOCK
+import Mathlib
+
+open Finset in
+/-- Weighted vertex cover: vertices that are paid completely cost at most twice as much as any cover. -/
+theorem weight_le_two_mul_cover {V : Type*} [Fintype V] [DecidableEq V] (G : SimpleGraph V)
+    [DecidableRel G.Adj] (w : V → ℝ) (y : Sym2 V → ℝ) (hy : ∀ e, 0 ≤ y e)
+    (hw : ∀ v, ∑ e ∈ G.incidenceFinset v, y e ≤ w v) (C D : Finset V)
+    (hC : ∀ v ∈ C, ∑ e ∈ G.incidenceFinset v, y e = w v) (hD : G.IsVertexCover (D : Set V)) :
+    ∑ v ∈ C, w v ≤ 2 * ∑ v ∈ D, w v := by
+  have count (S : Finset V) : ∑ v ∈ S, ∑ e ∈ G.incidenceFinset v, y e
+      = ∑ e ∈ G.edgeFinset, (#{v ∈ S | v ∈ e} : ℝ) * y e := by
+    rw [sum_comm' (t' := G.edgeFinset) (s' := fun e => {v ∈ S | v ∈ e})]
+    · simp
+    · intro v e
+      simp [SimpleGraph.mem_incidenceFinset, SimpleGraph.incidenceSet]
+      tauto
+  have two (e : Sym2 V) : #{v ∈ C | v ∈ e} ≤ 2 := by
+    induction e with
+    | _ a b =>
+      calc #{v ∈ C | v ∈ s(a, b)} ≤ #{a, b} := card_le_card fun v hv => by simpa using (mem_filter.mp hv).2
+        _ ≤ 2 := card_le_two
+  have one (e : Sym2 V) (he : e ∈ G.edgeFinset) : 1 ≤ #{v ∈ D | v ∈ e} := by
+    induction e with
+    | _ a b =>
+      rw [Nat.one_le_iff_ne_zero, ← Nat.pos_iff_ne_zero, card_pos]
+      rcases hD (by simpa using he : G.Adj a b) with h | h
+      · exact ⟨a, by simpa using h⟩
+      · exact ⟨b, by simpa using h⟩
+  calc ∑ v ∈ C, w v = ∑ e ∈ G.edgeFinset, (#{v ∈ C | v ∈ e} : ℝ) * y e := by
+        rw [← count, sum_congr rfl hC]
+    _ ≤ ∑ e ∈ G.edgeFinset, 2 * ((#{v ∈ D | v ∈ e} : ℝ) * y e) := by
+        refine sum_le_sum fun e he => ?_
+        have h₁ : (#{v ∈ C | v ∈ e} : ℝ) ≤ 2 := by exact_mod_cast two e
+        have h₂ : (1 : ℝ) ≤ #{v ∈ D | v ∈ e} := by exact_mod_cast one e he
+        nlinarith [mul_le_mul_of_nonneg_right h₁ (hy e), mul_le_mul_of_nonneg_right h₂ (hy e)]
+    _ = 2 * ∑ v ∈ D, ∑ e ∈ G.incidenceFinset v, y e := by rw [count, mul_sum]
+    _ ≤ 2 * ∑ v ∈ D, w v := by gcongr with v; exact hw v
 ```
 :::

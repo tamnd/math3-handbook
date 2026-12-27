@@ -39,11 +39,11 @@ def draw(c, part):
         c.circle((x, y), R, color="ink", width=0.8, fill="white")
         t = float(part(i))
         if t == 1:
-            c.circle((x, y), R, color="ink", width=0.8, fill=tint("accent", 0.45))
+            c.circle((x, y), R, color="ink", width=0.8, fill=tint("accent", 0.6))
         elif t:
             turn = [math.radians(90 - 360 * t * k / 60) for k in range(61)]
-            c.polygon([(x, y)] + [(x + R * math.cos(a), y + R * math.sin(a)) for a in turn],
-                      fill=tint("accent", 0.45), width=0.5)
+            c.region([(x, y)] + [(x + R * math.cos(a), y + R * math.sin(a)) for a in turn], "accent", 0.6)
+            c.circle((x, y), R, color="ink", width=0.8)
         c.label((x, y), str(i), pos="center")
     for p, q in HOME.items():
         c.point(q, rf"\mathrm{{{p}}}", pos=SIDE[p], r=2.0)

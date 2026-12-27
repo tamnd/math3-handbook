@@ -18,7 +18,7 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $L$ | the value of the linear program that belongs to a problem | @sec:lpro-opening |
-| $\operatorname{opt}$ | the cost of a best solution | @sec:lpro-opening |
+| $\operatorname{opt}$ | the optimal value of an instance, here the cost of a best solution | @sec:lpro-opening |
 | $f$, $k$ | the largest number of sets with a common element, the largest size of a set | @sec:lpro-set-cover |
 | $H_k$ | the harmonic number $1 + \frac12 + \dots + \frac1k$ | @sec:lpro-set-cover |
 | $\mathbb{E}(p)$ | the expected weight of the true clauses for the probabilities $p$ | @sec:lpro-random |
