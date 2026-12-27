@@ -5,7 +5,7 @@ import (
 	"math/big"
 )
 
-// Certificate returns numbers y_i with n·y at least the largest cut, as fractions with the denominator q, and their
+// Certificate returns numbers y_i whose sum is at least the largest cut, as fractions with the denominator q, and the
 // sum. The first try comes from the vectors v. Then all numbers grow until the exact test says yes.
 func Certificate(n int, edges []Edge, v [][]float64, q int64) (y []*big.Rat, bound *big.Rat) {
 	// region certificate

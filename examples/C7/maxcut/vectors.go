@@ -100,10 +100,10 @@ func scale(a []float64, t float64) []float64 {
 	return b
 }
 
-// Dimension returns the smallest r with (r+1)(r+2)/2 > n, one more than the largest rank of a corner.
+// Dimension returns the smallest r with r(r+1)/2 > n. No corner of the program needs more dimensions.
 func Dimension(n int) int {
 	r := 1
-	for (r+1)*(r+2)/2 <= n {
+	for r*(r+1)/2 <= n {
 		r++
 	}
 	return r
