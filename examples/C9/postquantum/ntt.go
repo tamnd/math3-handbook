@@ -2,7 +2,8 @@
 // transform (alg:pqcs-ntt), ML-KEM of FIPS 203 (alg:pqcs-ml-kem), which agrees
 // with crypto/mlkem, the Fujisaki-Okamoto transform on a toy scheme and
 // the attack without the second encryption (prop:pqcs-reaction-attack), the
-// rejection step of thm:pqcs-aborts in one dimension, the few-time scheme FORS
+// rejection step of thm:pqcs-aborts in one dimension, the signer of
+// alg:pqcs-ml-dsa with small parameters, the few-time scheme FORS
 // (alg:pqcs-fors), and the sizes of SLH-DSA (prop:pqcs-slh-sizes). The toy
 // schemes use small numbers on purpose and protect nothing, and the program for
 // ML-KEM is for reading: it does not run in constant time. For real keys use

@@ -40,6 +40,7 @@ $$ M_a = \begin{pmatrix} 1 & 0 & 0 & -2 \\ 2 & 1 & 0 & 0 \\ 0 & 2 & 1 & 0 \\ 0 &
 1. The signer keeps $z$ when $\lvert z \rvert \le 20 - 5 = 15$, so the kept answers are uniform on $\{-15, \dots, 15\}$. A try passes with the probability $31/41$.
 2. Each answer has the mean $c s = 2$, so their mean has the expected value 2.
 3. The condition fails for $z = -7$ and $v = 2$, since $-9 \notin Y$. So the answer $-7$ never occurs for the key $s = 2$, and it occurs for $s = -1$, from the nonce $-6$. The kept answer would show which key is used.
+4. Here $k = 6$, so the key has $32 + 32 \cdot 6 \cdot 10 = 1952$ bytes. With all of $t$ it would have $32 + 32 \cdot 6 \cdot 23 = 4448$ bytes.
 :::
 
 ::: answer chk:pqcs-slh

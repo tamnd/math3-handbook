@@ -6664,6 +6664,12 @@
     vi: Fiat-Shamir có hủy
   home: C9/11-post-quantum/06-pqcs-ml-dsa
   prerequisites: [rejection-sampler, hash-function]
+- id: ml-dsa
+  term:
+    en: ML-DSA
+    vi: ML-DSA
+  home: C9/11-post-quantum/06-pqcs-ml-dsa
+  prerequisites: [module-lwe, fiat-shamir-with-aborts]
 - id: few-time-signature
   term:
     en: few-time signature
