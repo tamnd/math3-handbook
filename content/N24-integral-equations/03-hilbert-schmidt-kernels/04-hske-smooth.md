@@ -42,10 +42,10 @@ For $r \ge 0$ let $k(x, y) = \frac{(x - y)^r}{r!}$ for $y < x$ and $k(x, y) = 0$
 | $r = 0$ | 0.6366 | 0.2122 | 0.09095 | 0.04244 | 0.02054 |
 | $r = 1$ | 0.2844 | 0.04538 | 0.00827 | 0.00180 | 0.000422 |
 | $r = 2$ | 0.0908 | 0.00903 | 0.000752 | 0.0000764 | 0.00000866 |
-| $(\pi n)^2 s_n$ for $r = 1$ | 2.807 | 1.792 | 1.306 | 1.138 | 1.067 |
-| $(\pi n)^3 s_n$ for $r = 2$ | 2.816 | 2.239 | 1.493 | 1.213 | 1.100 |
+| $(\pi n)^2 s_n$ for $r = 1$ | 2.807 | 1.792 | 1.306 | 1.138 | 1.066 |
+| $(\pi n)^3 s_n$ for $r = 2$ | 2.816 | 2.239 | 1.493 | 1.214 | 1.100 |
 
-The last two rows go to 1, so $s_n \approx (\pi n)^{-r-1}$ for large $n$. @fig:hske-smooth compares the numbers with the rate of the theorem.
+The last two rows go to 1. This is the limit @eq:hske-jump below, with $a = b = 1$. So $s_n \approx (\pi n)^{-r-1}$ for large $n$. @fig:hske-smooth compares the numbers with the rate of the theorem.
 :::
 
 ::: figure fig:hske-smooth {fig=n24-hske-smooth width=0.8}
@@ -62,12 +62,12 @@ In @ex:hske-powers the half power between $n^{-r-1/2}$ and $n^{-r-1}$ comes from
 
 Let $a$ and $b$ be continuous functions on $[0, 1]$, and let
 $$ k(x, y) = a(x) \, \frac{(x - y)_+^r}{r!} \, b(y) + k_1(x, y) , \qquad (x - y)_+^r = \begin{cases} (x - y)^r & \text{for } y < x , \\ 0 & \text{for } y > x , \end{cases} $$
-where the derivative of $k_1$ of order $r + 1$ in $x$ is in $L^2$. Then $a(x) b(x)$ is the jump of $\frac{\partial^r k}{\partial x^r}$ at the point $(x, x)$ of the diagonal, if $k_1$ is smooth, and
+where the derivative of $k_1$ of order $r + 1$ in $x$ is in $L^2$. Then $a(x) b(x)$ is the jump of $\frac{\partial^r k}{\partial x^r}$ at the point $(x, x)$ of the diagonal, if $a$ and $k_1$ are smooth, and
 $$ \lim_{n \to \infty} n^{r+1} s_n(K) = \Big( \frac1\pi \int_0^1 |a(x) b(x)|^{\frac{1}{r+1}} \, dx \Big)^{r+1} . $$ {#eq:hske-jump}
 
-This is a case of a theorem of Birman and Solomyak on kernels with a homogeneous singularity [@birmansolomyak1970; @birmansolomyak1977]. We take the form in [@fournaissobolev2026, Theorem 7.7], where $a$ and $b$ are 0 at the ends of the interval. The other data follow with our tools. By @thm:hske-smooth, $n^{r+1} s_n(K_1) \to 0$. A strip of width $\varepsilon$ at an end has numbers $s_n = O(\varepsilon^{r+1} n^{-r-1})$ apart from an operator of rank $r + 1$, since the substitution $x = \varepsilon x'$, $y = \varepsilon y'$ multiplies the singular values of $V^{r+1}$ by $\varepsilon^{r+1}$. Part 2 of @lem:hske-approximation-numbers adds these small parts.
+This is a case of a theorem of Birman and Solomyak on kernels with a homogeneous singularity [@birmansolomyak1970; @birmansolomyak1977]. We take the form in [@fournaissobolev2026, Theorem 7.7], where $a$ and $b$ are 0 at the ends of the interval. The other data follow with our tools. This is only a sketch. By @thm:hske-smooth, $n^{r+1} s_n(K_1) \to 0$. A strip of width $\varepsilon$ at an end has numbers $s_n = O(\varepsilon^{r+1} n^{-r-1})$ apart from an operator of rank $r + 1$, since the substitution $x = \varepsilon x'$, $y = \varepsilon y'$ multiplies the singular values of $V^{r+1}$ by $\varepsilon^{r+1}$. Part 2 of @lem:hske-approximation-numbers adds these small parts.
 
-For $a = b = 1$ the limit is $\pi^{-r-1}$, as in the table. For $V$ this agrees with the exact formula. The kernel $|x - y|$ on $[-1, 1]^2$ is $2 (x - y)_+ - (x - y)$. So $r = 1$ and $a = 2$, and with the length 2 of the interval the limit of $n^2 s_n$ is $\big( \frac{1}{\pi} \cdot 2 \sqrt2 \big)^2 = \frac{8}{\pi^2} = 0.811$. The computed values of $n^2 s_n$ are $1.001$ for $n = 10$, $0.900$ for $n = 20$ and $0.859$ for $n = 40$.
+For $a = b = 1$ the limit is $\pi^{-r-1}$, as in the table. For $V$ this agrees with the exact formula. The kernel $|x - y|$ on $[-1, 1]^2$ is $2 (x - y)_+ - (x - y)$. So $r = 1$ and $a = 2$, and with the length 2 of the interval the limit of $n^2 s_n$ is $\big( \frac{1}{\pi} \cdot 2 \sqrt2 \big)^2 = \frac{8}{\pi^2} = 0.811$. We can check this. If $K u = \mu u$, then two derivatives give $\mu u'' = 2 u$. The odd eigenfunctions are $\sin \frac{(n - 1) \pi x}{2}$ for $n = 2, 4, 6, \dots$, and $s_n = \frac{8}{(n - 1)^2 \pi^2}$. So $n^2 s_n$ is $1.001$ for $n = 10$, $0.898$ for $n = 20$ and $0.853$ for $n = 40$, and it tends to $\frac{8}{\pi^2}$.
 
 ::: check chk:hske-smooth
 1. For the kernel $\min(x, y)$, which $r$ can we use in @thm:hske-smooth, and what does it give? Compare with the exact eigenvalues.

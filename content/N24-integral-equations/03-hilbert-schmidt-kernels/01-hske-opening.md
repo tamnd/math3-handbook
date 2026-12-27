@@ -22,7 +22,7 @@ A general kernel is not symmetric, and it can have no eigenvalues at all. But it
 The speed of the singular values decides two different questions.
 
 1. *How many products are needed?* We want to replace $k(x, y)$ by a sum of products $a_1(x) b_1(y) + \dots + a_N(x) b_N(y)$, with an error of at most $10^{-6}$ in $L^2$ of the square. @thm:hske-schmidt shows that the best error is $\big( \sum_{n > N} s_n^2 \big)^{1/2}$. For $e^{-(x - y)^2}$ we need $N = 5$ products. For $\min(x, y)$ we need 1507.
-2. *How well can we go back?* Suppose that we measure $g = Gf$ and want to find $f$. In the direction of the sixth eigenfunction $e_6$, the operator $G$ multiplies by $s_6 = 3.0 \cdot 10^{-7}$. So an error of $10^{-6}$ in $g$ in this direction becomes an error of $10^{-6}/s_6 = 3.4$ in $f$.
+2. *How well can we go back?* Suppose that we measure $g = Gf$ and want to find $f$. In the direction of the sixth eigenfunction $e_6$, the operator $G$ multiplies by $s_6 = 2.97 \cdot 10^{-7}$. So an error of $10^{-6}$ in $g$ in this direction becomes an error of $10^{-6}/s_6 = 3.4$ in $f$.
 
 So a fast fall is good for computing with $G$ and bad for inverting $G$. The first half of the chapter is about the first question, and @sec:hske-picard and @sec:hske-tikhonov are about the second. The last section treats kernels with positive values. For them the largest eigenvalue is special: it has a positive eigenfunction, and all other eigenvalues have a smaller modulus.
 

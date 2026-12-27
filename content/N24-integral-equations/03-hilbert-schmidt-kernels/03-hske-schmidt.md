@@ -9,7 +9,7 @@ The first $N$ terms of the singular value expansion are a candidate. Erhard Schm
 ::: theorem thm:hske-schmidt (Schmidt's approximation theorem) {lean="none: the library has no Schmidt expansion of a compact operator"}
 Let $k \in L^2(J \times I)$ have the singular value expansion @eq:hske-expansion, and let $N \ge 0$. For each degenerate kernel $h$ of rank at most $N$,
 $$ \lVert k - h \rVert_{L^2(J \times I)} \ge \Big( \sum_{n > N} s_n^2 \Big)^{1/2} , $$ {#eq:hske-best-error}
-and $k_N = \sum_{n \le N} s_n \tilde e_n \overline{e_n}$ gives equality. If $s_N > s_{N+1}$, then $k_N$ is the only kernel with equality. Here $s_n = 0$ if $K$ has fewer than $n$ singular values.
+and $k_N = \sum_{n \le N} s_n \tilde e_n \overline{e_n}$ gives equality. If $N \ge 1$ and $s_N > s_{N+1}$, then $k_N$ is the only kernel with equality. Here $s_n = 0$ if $K$ has fewer than $n$ singular values.
 :::
 
 ::: proof
@@ -24,7 +24,7 @@ The last sum is not negative. With @eq:hske-projected we get @eq:hske-best-error
 Now let $s_N > s_{N+1}$, and let $h$ give equality. Then $K$ has at least $N$ singular values, and $t_n = 1$ for all $n \le N$. So $\tilde e_1, \dots, \tilde e_N$ lie in $M$, and they span it. Also $\lVert (K - H) v \rVert = \lVert (I - P)(K - H) v \rVert$ for all $v$ of the complete system, so $P (K - H) v = 0$. Hence $H = PH = PK$, and this is the operator with the kernel $k_N$.
 :::
 
-The kernel $k_N$ is the **best degenerate approximation** of rank $N$. If $s_N = s_{N+1}$, there are other kernels that are equally good, since we can choose $e_N$ in many ways.
+The kernel $k_N$ is the **best degenerate approximation** of rank $N$. If $s_N = s_{N+1} > 0$, there are other kernels that are equally good, since we can choose $e_N$ in many ways.
 
 ::: example ex:hske-exp-rank (The kernel $e^{xy}$)
 On $[0, 1]^2$ the kernel $e^{xy}$ has the singular values $1.35303$, $0.105983$, $0.00356075$, $0.0000763797$ and $1.2 \cdot 10^{-6}$. Another degenerate approximation comes from the exponential series: the sum $\sum_{n < N} \frac{(xy)^n}{n!}$ has rank $N$. The table compares the errors in $L^2$ of the square.
@@ -79,7 +79,9 @@ The operator in the large brackets has rank at most $n + m$. So $s_{m+n+1}(AB) \
 *Part 4.* The adjoint of an operator of finite rank has the same rank, and $\lVert T^* - F^* \rVert = \lVert T - F \rVert$. If $\operatorname{rank} F < j$, then $\operatorname{rank} RFQ < j$ and $\lVert RTQ - RFQ \rVert \le \lVert R \rVert \lVert T - F \rVert \lVert Q \rVert$. If $\operatorname{rank} F < j$ and $\lVert B - F \rVert = s_j(B)$, then $s_j(A) \le \lVert A - F \rVert \le \lVert A - B \rVert + s_j(B)$, and we may exchange $A$ and $B$.
 :::
 
-Part 1 says that $a_n(T) = s_n(T)$ for a compact operator. The last bound in part 4 completes the remark about the midpoint rule in @sec:hske-expansion: the computed singular values differ from the true ones by at most $\lVert K - K_\square \rVert \le \lVert k - k_\square \rVert$. So a small singular value has a small absolute error, but its relative error can be large.
+Part 1 says that $a_n(T) = s_n(T)$ for a compact operator. In the operator norm many operators can give the minimum, even if $s_N > s_{N+1}$. Take the diagonal matrix with the entries 2 and 1, and $N = 1$. Each diagonal matrix with the entries $c$ and 0, where $1 \le c \le 3$, has the distance 1.
+
+The last bound in part 4 completes the remark about the midpoint rule in @sec:hske-expansion: the computed singular values differ from the true ones by at most $\lVert K - K_\square \rVert \le \lVert k - k_\square \rVert$. So a small singular value has a small absolute error, but its relative error can be large.
 
 ::: check chk:hske-schmidt
 1. How good is the best approximation of $\min(x, y)$ by one product $a(x) b(y)$, in $L^2$ of the square and in the operator norm?

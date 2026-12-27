@@ -190,7 +190,9 @@ func TestSmooth(t *testing.T) {
 	for n, w := range []float64{1.38962, .810577, .255402, .0900707} {
 		about(t, "s of |x-y|", s.S[n], w, 1e-3)
 	}
-	about(t, "n^2 s_n of |x-y|", 1600*s.S[39], 8/(math.Pi*math.Pi), 0.08)
+	for _, n := range []float64{2, 10, 20} { // the exact s_n for even n
+		about(t, "n^2 s_n of |x-y|", n*n*s.S[int(n)-1], 8*n*n/math.Pow((n-1)*math.Pi, 2), 5e-3)
+	}
 }
 
 // The kernel 1/(1+(x-y)^2) with poles at y + i and y - i.

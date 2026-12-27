@@ -6,7 +6,7 @@ Here are three places where the singular values of this chapter come back. Nothi
 
 ## Trace ideals {#sec:hske-link-ideals link=N12}
 
-A kernel in $L^2$ has $\sum s_n^2 < \infty$. N12 puts this condition in a family: the Schatten class $\mathcal{S}_p$ is the set of the compact operators with $\sum s_n^p < \infty$ (@def:trid-schatten). So $\mathcal{S}_2$ is the set of the Hilbert-Schmidt operators, and $\mathcal{S}_1$ is the trace class. @thm:hske-smooth says to which classes a smooth kernel belongs. If $\frac{\partial^r k}{\partial x^r}$ is in $L^2$, then $s_n \le C n^{-r - 1/2}$, and $\sum s_n^p$ is finite for each $p > \frac{2}{2r + 1}$. One derivative in $L^2$ is enough for the trace class. The operator $V$ of integration is in $\mathcal{S}_p$ exactly for $p > 1$ (@ex:trid-volterra).
+A kernel in $L^2$ has $\sum s_n^2 < \infty$. N12 puts this condition in a family: for $p \ge 1$ the Schatten class $\mathcal{S}_p$ is the set of the compact operators with $\sum s_n^p < \infty$ (@def:trid-schatten). So $\mathcal{S}_2$ is the set of the Hilbert-Schmidt operators, and $\mathcal{S}_1$ is the trace class. @thm:hske-smooth says to which classes a smooth kernel belongs. If $\frac{\partial^r k}{\partial x^r}$ is in $L^2$, then $s_n \le C n^{-r - 1/2}$, and $\sum s_n^p$ is finite for each $p > \frac{2}{2r + 1}$. For $r \ge 1$ this holds also for some $p < 1$, which N12 does not treat. One derivative in $L^2$ is enough for the trace class. The operator $V$ of integration is in $\mathcal{S}_p$ exactly for $p > 1$ (@ex:trid-volterra).
 
 The step from products to sums in @cor:hske-weyl-sums is a special case of @lem:trid-majorization, with $x_j = \ln |\mu_j|$, $y_j = \ln s_j$ and the convex function $e^{pt}$. With $p = 1$ it shows that the eigenvalues of an operator $T$ of trace class have an absolutely convergent sum. Lidskii's theorem says more: this sum is the trace of $T$ (@thm:trid-lidskii). For a Mercer kernel the trace is $\int k(x, x) \, dx$ (@ex:trid-mercer). We can check this on $e^{xy}$. The six largest eigenvalues have the sum $1.462652$, and $\int_0^1 e^{x^2} \, dx = 1.462652$.
 
@@ -16,7 +16,7 @@ A quadrature rule turns $K f = g$ into a system $A \mathbf{f} = \mathbf{g}$. C3 
 
 The minimum problem in @def:svdc-tikhonov is ours with $\alpha = \lambda^2$, and @thm:svdc-filter is @eq:hske-tikhonov for matrices. @alg:svdc-tikhonov adds a rule for $\lambda$ that does not need $\delta$.
 
-One question has its answer here and not in C3. The matrix $A$ can have an inverse. Why does a finer grid make the result worse? By part 4 of @lem:hske-approximation-numbers the singular values of $A$, with the weights of @alg:hske-singular, tend to those of $K$, and these tend to 0. So the norm of $A^{-1}$ grows without a bound as the grid becomes finer. A better approximation of $K$ is a worse matrix.
+One question has its answer here and not in C3. The matrix $A$ can have an inverse. Why does a finer grid make the result worse? Take a continuous kernel and the midpoint rule, with the weights of @alg:hske-singular. By part 4 of @lem:hske-approximation-numbers the singular values of $A$ tend to those of $K$, and these tend to 0. So the norm of $A^{-1}$ grows without a bound as the grid becomes finer. A better approximation of $K$ is a worse matrix.
 
 ## Kernels in data analysis {#sec:hske-link-kernels link=C5}
 

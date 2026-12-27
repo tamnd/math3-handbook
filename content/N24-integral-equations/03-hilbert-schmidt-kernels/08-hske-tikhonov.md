@@ -64,12 +64,12 @@ The error $\lVert f_\alpha^\delta - f^\dagger \rVert$ in @ex:hske-noisy-derivati
 
 ## How to choose the parameter
 
-Part 3 of @thm:hske-tikhonov permits many rules, for example $\alpha = \delta$. Both conditions are necessary for a rule that works for all data.
+Part 3 of @thm:hske-tikhonov permits many rules, for example $\alpha = \delta$. Without one of the two conditions the method can fail.
 
 - If $\alpha$ does not go to 0, for example $\alpha = \alpha_0$ for all $\delta$, then $f_{\alpha_0}^\delta \to f_{\alpha_0}$ as $\delta \to 0$, and by @eq:hske-bias this is not $f^\dagger$ if $f^\dagger \ne 0$.
 - If $\alpha = \delta^2$ and $K$ has infinitely many singular values, take $\delta = s_n$ and $g^\delta = g + \delta \tilde e_n$. Then $f_\alpha^\delta - f_\alpha = \frac{s_n \delta}{s_n^2 + \alpha} e_n = \frac12 e_n$. So the result keeps the error $\frac12$ although $\delta = s_n \to 0$.
 
-How fast does the error go to 0? There is no answer for all $f^\dagger$: the part $\lVert f_\alpha - f^\dagger \rVert$ can go to 0 as slowly as we want, if the coefficients $\langle e_n, f^\dagger \rangle$ fall slowly. We need to know something about $f^\dagger$. A **source condition** says that $f^\dagger$ itself comes out of the smoothing operator: $f^\dagger = K^* w$ with $w \in L^2(J)$, or more strongly $f^\dagger = K^* K w$ with $w \in L^2(I)$.
+How fast does the error go to 0? There is no answer for all $f^\dagger$: the part $\lVert f_\alpha - f^\dagger \rVert$ can go to 0 as slowly as we want, if the coefficients $\langle e_n, f^\dagger \rangle$ fall slowly. The coefficient number $n$ of $f^\dagger - f_\alpha$ is $\frac{\alpha}{s_n^2 + \alpha} \langle e_n, f^\dagger \rangle$. It is at least half of $\langle e_n, f^\dagger \rangle$ if $s_n^2 \le \alpha$. We need to know something about $f^\dagger$. A **source condition** says that $f^\dagger$ itself comes out of the smoothing operator: $f^\dagger = K^* w$ with $w \in L^2(J)$, or more strongly $f^\dagger = K^* K w$ with $w \in L^2(I)$.
 
 ::: proposition prop:hske-rates (Rates) {lean="none: the library has no Schmidt expansion and no method for ill-posed equations"}
 Let $K f = g$ have a solution, let $f^\dagger$ be the one with the least norm, and let $\lVert g^\delta - g \rVert \le \delta$ with $\delta > 0$.
@@ -87,17 +87,17 @@ For a smoothing operator a source condition is a condition on the smoothness of 
 ::: example ex:hske-rates (The two rates for the derivative)
 For $f^\dagger = 1 - x^2$ we have $f^\dagger = V^* w_1$ with $w_1(x) = 2x$, and $w_1 = V w_2$ with $w_2 = 2$. So both source conditions hold, with $\lVert w_1 \rVert = \frac{2}{\sqrt3}$ and $\lVert w_2 \rVert = 2$. We repeat @ex:hske-noisy-derivative with random errors up to $\varepsilon$.
 
-| $\varepsilon$ | $\delta$ | error for $\alpha = \delta$ | bound $1.078 \, \delta^{1/2}$ | error for $\alpha = \delta^{2/3}$ | bound $2.5 \, \delta^{2/3}$ | smallest error, with its $\alpha$ |
+| $\varepsilon$ | $\delta$ | error for $\alpha = \delta$ | bound $1.077 \, \delta^{1/2}$ | error for $\alpha = \delta^{2/3}$ | bound $2.5 \, \delta^{2/3}$ | smallest error, with its $\alpha$ |
 | --- | --- | --- | --- | --- | --- | --- |
 | 0.1 | 0.0554 | 0.1001 | 0.2536 | 0.2007 | 0.3634 | 0.0627, 0.0195 |
 | 0.01 | 0.00554 | 0.0158 | 0.0802 | 0.0549 | 0.0783 | 0.0155, 0.0047 |
 | 0.001 | 0.000554 | 0.0051 | 0.0254 | 0.0128 | 0.0169 | 0.0038, 0.0012 |
 | 0.0001 | 0.0000554 | 0.0023 | 0.0080 | 0.0028 | 0.0036 | 0.0010, 0.0003 |
 
-All errors are below the bounds. For $\alpha = \delta^{2/3}$ the error is mostly from the method, near $\alpha \lVert w_2 \rVert$. For $\alpha = \delta$ it is smaller here, because random errors have only a small part in each direction $\tilde e_n$, and the bound is for the worst direction. But the last rows show the trend: from $\varepsilon = 0.001$ to $0.0001$ the error for $\alpha = \delta$ falls by a factor $2.2$, and the error for $\alpha = \delta^{2/3}$ by $4.5$.
+All errors are below the bounds. For $\alpha = \delta^{2/3}$ the error is mostly from the method, near $\alpha \lVert w_2 \rVert$. For $\alpha = \delta$ it is smaller here, because random errors have only a small part in each direction $\tilde e_n$, and the bound is for the worst direction. Now compare the last two rows. The bound for $\alpha = \delta$ falls by the factor $\sqrt{10} = 3.2$, and the error only by $2.2$. It was far below the bound and comes nearer to it. The error for $\alpha = \delta^{2/3}$ falls by $4.5$, near $10^{2/3} = 4.6$.
 :::
 
-The exponent $\frac23$ cannot be made larger by a better rule for $\alpha$ or by a smoother $f^\dagger$ (@exr:hske-tikhonov-order). The rules of @prop:hske-rates need $\delta$ and a source condition. In practice one also takes $\alpha$ from the data, for example so that $\lVert K f_\alpha^\delta - g^\delta \rVert$ has the size of $\delta$. The theory of such rules is in [@engl1996].
+If $K$ has infinitely many singular values, the exponent $\frac23$ cannot be made larger by a better rule for $\alpha$ or by a smoother $f^\dagger$ (@exr:hske-tikhonov-order). The rules of @prop:hske-rates need $\delta$ and a source condition. In practice one also takes $\alpha$ from the data, for example so that $\lVert K f_\alpha^\delta - g^\delta \rVert$ has the size of $\delta$. The theory of such rules is in [@engl1996].
 
 ::: check chk:hske-tikhonov
 1. What is $f_\alpha$ for the kernel $k = 1$ on $[0, 1]^2$ and the data $g = 1$? What is its limit for $\alpha \to 0$?

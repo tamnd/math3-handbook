@@ -2,7 +2,7 @@
 title: Expansions
 ---
 
-This section writes the expansions of N7 for kernels. In the whole chapter $I$ and $J$ are bounded closed intervals, $y$ is in $I$ and $x$ is in $J$. The operator $K \colon L^2(I) \to L^2(J)$ has the kernel $k \in L^2(J \times I)$. The scalar product $\langle f, g \rangle = \int \overline{f} g$ is linear in the second place, as in N7. So the adjoint $K^* \colon L^2(J) \to L^2(I)$ has the kernel $\overline{k(y, x)}$.
+This section writes the expansions of N7 for kernels. In the whole chapter $I$ and $J$ are bounded closed intervals, $y$ is in $I$ and $x$ is in $J$. The operator $K \colon L^2(I) \to L^2(J)$ has the kernel $k \in L^2(J \times I)$. The scalar product $\langle f, g \rangle = \int \overline{f} g$ is linear in the second place, as in N7. So the adjoint $K^* \colon L^2(J) \to L^2(I)$ is $(K^* g)(y) = \int_J \overline{k(x, y)} \, g(x) \, dx$.
 
 By @thm:cst-hilbert-schmidt-kernel such operators are exactly the Hilbert-Schmidt operators, and $\lVert K \rVert_{\mathrm{HS}} = \lVert k \rVert$. N7 states this for $I = J = [0, 1]$. The general case follows, since $f \mapsto \sqrt{|I|} \, f(a + |I| t)$ is a unitary map from $L^2(I)$ to $L^2[0, 1]$ for $I = [a, a + |I|]$. So $K$ is compact and has singular values $s_1 \ge s_2 \ge \cdots > 0$. There can be finitely many of them, and $s_n \to 0$ if there are infinitely many. Let $e_n \in L^2(I)$ be the orthonormal functions with $K^* K e_n = s_n^2 e_n$, and let $\tilde e_n = K e_n / s_n \in L^2(J)$. The Schmidt expansion (@thm:cst-schmidt) says that
 $$ K f = \sum_n s_n \, \langle e_n, f \rangle \, \tilde e_n , \qquad K e_n = s_n \tilde e_n , \qquad K^* \tilde e_n = s_n e_n . $$ {#eq:hske-schmidt-operator}
@@ -33,6 +33,12 @@ The series @eq:hske-expansion is the **singular value expansion of a kernel**. P
 If $I = J$ and $k$ is Hermitian, that is $k(x, y) = \overline{k(y, x)}$, then $K$ is self-adjoint. The spectral theorem (@thm:cst-spectral) gives orthonormal eigenfunctions $e_n$ with real eigenvalues $\mu_n \ne 0$. Then $s_n = |\mu_n|$ and $\tilde e_n = e_n$ or $-e_n$, with the sign of $\mu_n$, and the expansion is
 $$ k(x, y) = \sum_n \mu_n \, e_n(x) \, \overline{e_n(y)} . $$ {#eq:hske-hermitian}
 The series converges in $L^2$ of the square. For a continuous kernel without negative eigenvalues it converges also uniformly. This is Mercer's theorem (@thm:cst-mercer).
+
+::: example ex:hske-one-product (The kernel $k(x, y) = x$)
+Let $k(x, y) = x$ on $[0, 1]^2$. This is one product. The functions $e_1(y) = 1$ and $\tilde e_1(x) = \sqrt3 \, x$ have the norm 1, and
+$$ x = \frac{1}{\sqrt3} \cdot \sqrt3 \, x \cdot 1 . $$
+So by part 2 the only singular value is $s_1 = \frac{1}{\sqrt3} = 0.577$. The operator is $(K f)(x) = x \int_0^1 f(y) \, dy$, and an eigenfunction for an eigenvalue $\mu \ne 0$ is a multiple of $x$. Since $K$ maps the function $x$ to $\frac12 x$, the only nonzero eigenvalue is $\frac12$. For a kernel that is not Hermitian the two lists are different.
+:::
 
 ::: example ex:hske-min-expansion (Two kernels with sines and cosines)
 The kernel $\min(x, y)$ has the expansion of @prop:cst-min-kernel, with $\omega_n = (n - \frac12) \pi$:
@@ -120,7 +126,7 @@ For $u \in L^2[0, 1]$ and $f \in L^2[0, 1]$ the equation $u + G(pu) = G f$ means
 
 *Step 3: eigenvalues.* For $u, v \in D$ let
 $$ Q_p(u, v) = \int_0^1 (\bar u' v' + p \bar u v) \, dx = \int_0^1 \overline{(-u'' + pu)} \, v \, dx = \int_0^1 \bar u \, (-v'' + pv) \, dx . $$
-With $u = A_p f$ and $v = A_p g$ this says $\langle f, A_p g \rangle = Q_p(u, v) = \langle A_p f, g \rangle$. So $A_p$ is self-adjoint, and $\langle f, A_p f \rangle = Q_p(u, u) > 0$ for $f \ne 0$. By @thm:cst-spectral it has eigenvalues $\nu_1 \ge \nu_2 \ge \cdots > 0$, infinitely many since $A_p$ is injective, and $\nu_n \to 0$. The equation $A_p u = \nu u$ means that $u \in D$ and $-u'' + pu = \frac1\nu u$, and then $u'' = (p - \frac1\nu) u$ is continuous. So the numbers $\lambda$ for $p$ are the numbers $\frac{1}{\nu_n}$.
+With $u = A_p f$ and $v = A_p g$ this says $\langle f, A_p g \rangle = Q_p(u, v) = \langle A_p f, g \rangle$. So $A_p$ is self-adjoint, and $\langle f, A_p f \rangle = Q_p(u, u) > 0$ for $f \ne 0$. By @thm:cst-spectral it has eigenvalues $\nu_1 \ge \nu_2 \ge \cdots > 0$, infinitely many since $A_p$ is injective, and $\nu_n \to 0$. The equation $A_p u = \nu u$ means that $u \in D$ and $-u'' + pu = \frac1\nu u$, and then $u'' = (p - \frac1\nu) u$ is continuous. By step 2, $\lambda = 0$ does not occur. So the numbers $\lambda$ for $p$ are the numbers $\frac{1}{\nu_n}$.
 
 Let $u$ and $\tilde u$ be two nonzero solutions for the same $\lambda$. Some combination $w = \alpha u + \beta \tilde u$, with $\alpha$ and $\beta$ not both 0, has $w(0) = w'(0) = 0$. Then $w(x) = \int_0^x (x - t) (p(t) - \lambda) w(t) \, dt$, and $w = 0$ by the uniqueness for Volterra equations (@thm:cmap-volterra, for the real and the imaginary part). So each eigenspace has dimension 1, and all $\nu_n$ are different.
 

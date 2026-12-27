@@ -93,7 +93,7 @@ and $V V^*$ has the kernel $\int_0^1 v(x, y) v(z, y) \, dy = \min(x, z)$.
 1. By @thm:hske-schmidt $E_N^2 = \frac{1}{\pi^4} \sum_{n > N} (n - \frac12)^{-4}$. The function $x^{-4}$ is convex, so its value at the middle of an interval is at most its mean over the interval. Hence
 $$ \sum_{n > N} \Big( n - \frac12 \Big)^{-4} \le \int_N^\infty x^{-4} \, dx = \frac{1}{3 N^3} . $$
 The function falls, so $(n - \frac12)^{-4} \ge \int_{n - 1/2}^{n + 1/2} x^{-4} \, dx$, and the sum is at least $\int_{N + 1/2}^\infty x^{-4} \, dx = \frac{1}{3 (N + \frac12)^3}$.
-2. For $N = 1507$ the upper bound is $0.99994 \cdot 10^{-6}$. For $N = 1506$ the lower bound is $1.00042 \cdot 10^{-6}$. The error $E_N$ falls with $N$.
+2. For $N = 1507$ the upper bound is $0.99993 \cdot 10^{-6}$. For $N = 1506$ the lower bound is $1.00042 \cdot 10^{-6}$. The error $E_N$ falls with $N$.
 :::
 
 ::: solution exr:hske-circle
