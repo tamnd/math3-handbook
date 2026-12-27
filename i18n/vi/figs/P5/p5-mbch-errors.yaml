@@ -1,0 +1,6 @@
+# The labels of figs/P5/p5-mbch-errors.py in Vietnamese.
+'only $m_1$ wrong': 'chỉ $m_1$ sai'
+'only $m_2$ wrong': 'chỉ $m_2$ sai'
+'both wrong': 'cả hai sai'
+alt:
+  p5-mbch-errors: "Một hình vuông gồm 8 nhân 8 ô, với thông điệp m1 dọc theo cạnh dưới và thông điệp m2 dọc theo cạnh trái. Một ô màu đen, là cặp đúng. Bảy ô còn lại của hàng này được tô bằng màu nhấn, với dòng chữ chỉ m1 sai. Bảy ô còn lại của cột này có màu xám, với dòng chữ chỉ m2 sai. 49 ô còn lại có màu trắng, với dòng chữ cả hai sai."

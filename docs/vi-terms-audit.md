@@ -5313,6 +5313,10 @@ Words that need a choice:
 | band; water-filling; water level; dry, wet (of a channel) | dải tần; phép rót nước; mực nước; khô, ngập |
 | share of the power; fair signs; decibel | phần công suất; các dấu cân đối; đêxiben |
 | body (in space); entropy power; trapezoidal rule | vật thể; công suất entropy; công thức hình thang |
+| loss (of a quantizer); cell number; fidelity; slope (of a rate distortion function) | phần hao; số hiệu của ô; độ trung thực; độ dốc |
+| generator (of a linear code); excess of a rate; backward channel | từ sinh; phần vượt; kênh ngược |
+| adder (channel); clash (of two bits); relay channel; interference channel | kênh cộng; va chạm; kênh chuyển tiếp; kênh giao thoa |
+| marginal channel (of a broadcast channel); random bin | kênh biên; ngăn ngẫu nhiên |
 
 Terms that the plan homes, by chapter:
 
