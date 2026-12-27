@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.24pt" height="148.88pt" viewBox="0 0 296.24 148.88">
 <!-- figure n15-dhol-gap from figs/N15/n15-dhol-gap.py, function gap; fig:dhol-gap -->
-<metadata id="m3-figure">{"name": "n15-dhol-gap", "source": "figs/N15/n15-dhol-gap.py", "function": "gap", "labels": ["fig:dhol-gap"], "sha256": "7652b2d37b8962ae44fbf741dda9b3dad5b64c71e65f061386b35a67802891af", "alt": "Two charts. Left: the modulus over the angle from 0 to 2 pi. The curve for the radius 0.99 has high peaks at 0, pi/2, pi, 3 pi/2 and 2 pi and smaller peaks between them, with a height of about 6.3 at 0. The curve for the radius 0.9 is lower and has the height 3 at 0. Right: three rows of dots against m from 1 to 10. From m = 6 on each row rises by about 1 in each step. The row for the angle 0 is the highest."}</metadata>
+<metadata id="m3-figure">{"name": "n15-dhol-gap", "source": "figs/N15/n15-dhol-gap.py", "function": "gap", "labels": ["fig:dhol-gap"], "sha256": "7d65b0a3feb2e88ac4c12b834c9d345a8f80dfa5ffe1570c80804144411c30b1", "alt": "Two charts. Left: the modulus over the angle from 0 to 2 pi. The curve for the radius 0.99 has many narrow peaks. The highest is about 6.3 at 0 and 2 pi, and there is a peak of about 4.3 at pi. The curve for the radius 0.9 is smoother and mostly lower and has the height 3 at 0. Right: three rows of dots against m from 1 to 10. From m = 6 on each row rises by about 1 in each step. The row for the angle 0 is the highest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

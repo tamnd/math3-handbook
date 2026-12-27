@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="101.67pt" viewBox="0 0 378.1 101.67">
 <!-- figure n15-dhol-reinhardt from figs/N15/n15-dhol-reinhardt.py, function reinhardt; fig:dhol-reinhardt -->
-<metadata id="m3-figure">{"name": "n15-dhol-reinhardt", "source": "figs/N15/n15-dhol-reinhardt.py", "function": "reinhardt", "labels": ["fig:dhol-reinhardt"], "sha256": "7a1a41f0985d0f4338f0e50ec21a345b006eb9159f1fabd78a33895b59439d8f", "alt": "Four charts with the axes s and t. Each shows a filled set that goes on to the left and down. 1: the set under a curve with a round corner near the origin. 2: a similar set with a corner of another shape. 3: a quarter plane with its corner cut off by a sloping line. 4: all points with s below 0 or t below 0, a set with an inner corner at the origin."}</metadata>
+<metadata id="m3-figure">{"name": "n15-dhol-reinhardt", "source": "figs/N15/n15-dhol-reinhardt.py", "function": "reinhardt", "labels": ["fig:dhol-reinhardt"], "sha256": "20d5519f38647e55feb2c530913ace28be35dc461c7afaebe268874f0460d4b5", "alt": "Four charts with the axes s and t. Each shows a filled set without an end on the left and below. 1: the set under a curve with a round corner near the origin. 2: a similar set with a corner of another shape. 3: a quarter plane with its corner cut off by a sloping line. 4: all points with s below 0 or t below 0, a set with an inner corner at the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

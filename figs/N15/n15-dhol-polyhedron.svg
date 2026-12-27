@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.22pt" height="133.55pt" viewBox="0 0 276.22 133.55">
 <!-- figure n15-dhol-polyhedron from figs/N15/n15-dhol-polyhedron.py, function polyhedron; fig:dhol-polyhedron -->
-<metadata id="m3-figure">{"name": "n15-dhol-polyhedron", "source": "figs/N15/n15-dhol-polyhedron.py", "function": "polyhedron", "labels": ["fig:dhol-polyhedron"], "sha256": "1bfbc9df4b7cdc641065871ce9a5d6444f4ad35637a5d44153296a48f40f2ef1", "alt": "Two pictures in the plane with the points -1 and 1. Left: a filled region with a narrow waist at 0. It is bounded by an oval curve, and on the far left and the far right by arcs of the circle with the radius 1.4. Right: two filled ovals, one around -1 and one around 1, inside the dashed circle."}</metadata>
+<metadata id="m3-figure">{"name": "n15-dhol-polyhedron", "source": "figs/N15/n15-dhol-polyhedron.py", "function": "polyhedron", "labels": ["fig:dhol-polyhedron"], "sha256": "554eb6a97b3f7876f8c187dec56d6f7726a5a9477a8521ff4a3fbd82c3f6505a", "alt": "Two pictures in the plane with the points -1, 0 and 1. Left: a filled region with a narrow waist at 0. It is bounded above and below by a curve with two bulges, and on the far left and the far right by arcs of the circle with the radius 1.4. Right: two filled ovals, one around -1 and one around 1, inside the dashed circle, with 0 as a hollow dot between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

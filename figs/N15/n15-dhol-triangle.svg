@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.71pt" height="148.15pt" viewBox="0 0 291.71 148.15">
 <!-- figure n15-dhol-triangle from figs/N15/n15-dhol-triangle.py, function triangle; fig:dhol-triangle -->
-<metadata id="m3-figure">{"name": "n15-dhol-triangle", "source": "figs/N15/n15-dhol-triangle.py", "function": "triangle", "labels": ["fig:dhol-triangle"], "sha256": "bcfbc67fa78f797b5b14f8f276c3c9fd4ac3ef7058d0de18cc1e91bd17faf108", "alt": "Two charts with the axes |z| and |w|. Left: the filled triangle with the corners (0, 0), (0, 1) and (1, 1). The origin is a hollow dot. Right: the same triangle and a small square with the side 0.25 at the origin. A darker L-shaped region is the part of the strip left of 0.6 that lies left of 0.25 or above 0.6. A dashed line closes the strip."}</metadata>
+<metadata id="m3-figure">{"name": "n15-dhol-triangle", "source": "figs/N15/n15-dhol-triangle.py", "function": "triangle", "labels": ["fig:dhol-triangle"], "sha256": "b9a1730fd79c07213c86f1bfc2aeb235e6b469ff943f5ab9a0869b8f2d918ef8", "alt": "Two charts with the axes |z| and |w|. Left: the filled triangle with the corners (0, 0), (0, 1) and (1, 1). The origin is a hollow dot. Right: the same triangle and a darker L-shaped region that also covers the corner at the origin. It is the part of the strip left of 0.6 that lies left of 0.25 or above 0.6. A dashed line closes the strip."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
