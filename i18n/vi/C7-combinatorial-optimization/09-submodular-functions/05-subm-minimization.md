@@ -59,7 +59,7 @@ Một chứng chỉ dài bao nhiêu? Một điểm của $B(f)$ là một trung 
 Có một chứng chỉ là một chuyện, còn có một cách nhanh để tìm ra tập là chuyện khác. Thuật toán đa thức đầu tiên đến từ phương pháp ellipsoid [@grotschellovaszschrijver1981]. Ta suy ra nó từ @thm:pldy-gls, định lý mà Mục 2.8 phát biểu không kèm chứng minh.
 
 ::: proposition prop:subm-polynomial (Một tập có giá trị nhỏ nhất trong thời gian đa thức) {lean="none: dựa trên một định lý được phát biểu kèm nguồn"}
-Cho $f$ là một hàm dưới môđun có giá trị nguyên trên các tập con của $E$, với $f(\emptyset) = 0$. Cho $F \ge 1$ là một số nguyên đã biết với $\lvert f(S) \rvert \le F$ với mọi $S$. Nếu một câu hỏi được tính là một bước, thì có thể tìm một tập có giá trị nhỏ nhất trong thời gian đa thức theo $\lvert E \rvert$ và theo số chữ số của $F$.
+Cho $f$ là một hàm dưới môđun có giá trị nguyên trên các tập con của $E$, với $f(\emptyset) = 0$. Cho $F \ge 1$ là một số nguyên đã biết sao cho $\lvert f(S) \rvert \le F$ với mọi $S$. Nếu một câu hỏi được tính là một bước, thì có thể tìm một tập có giá trị nhỏ nhất trong thời gian đa thức theo $\lvert E \rvert$ và theo số chữ số của $F$.
 :::
 
 ::: proof

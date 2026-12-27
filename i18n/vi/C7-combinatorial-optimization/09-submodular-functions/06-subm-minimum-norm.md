@@ -25,7 +25,7 @@ Cả hai tập đều có giá trị nhỏ nhất của $f$. Mỗi tập $S$ có
 $$ \lVert x' \rVert^2 = \lVert x^* \rVert^2 - 2 \delta (x^*_a - x^*_e) + 2 \delta^2 < \lVert x^* \rVert^2 \qquad \text{với } 0 < \delta < x^*_a - x^*_e , $$
 mà $x^*$ là vectơ ngắn nhất. Vậy có một tập chặt như thế với mọi $e \in A$ và $a \notin A$, và $A$ chặt theo phần 2 của bổ đề.
 
-*Hai tập có giá trị nhỏ nhất.* Với $t = 0$, ta được rằng $S^0$ chặt. Nếu $S^- \neq \emptyset$, gọi $t$ là tọa độ âm lớn nhất. Khi đó $A = S^-$, nên $S^-$ cũng chặt, còn $\emptyset$ thì luôn chặt. Cả hai tập chứa mọi tọa độ âm và không chứa tọa độ dương nào. Vậy $f(S^-) = f(S^0) = x^{*-}(E)$, và theo @eq:subm-easy-half, đây là một cận dưới cho mọi giá trị.
+*Hai tập có giá trị nhỏ nhất.* Với $t = 0$, ta thấy $S^0$ chặt. Nếu $S^- \neq \emptyset$, gọi $t$ là tọa độ âm lớn nhất. Khi đó $A = S^-$, nên $S^-$ cũng chặt, còn $\emptyset$ thì luôn chặt. Cả hai tập chứa mọi tọa độ âm và không chứa tọa độ dương nào. Vậy $f(S^-) = f(S^0) = x^{*-}(E)$, và theo @eq:subm-easy-half, đây là một cận dưới cho mọi giá trị.
 
 *Mọi tập có giá trị nhỏ nhất.* Giả sử $f(S) = x^{*-}(E)$. Khi đó có dấu bằng ở mọi chỗ của @eq:subm-easy-half với $x = x^*$. Dấu bằng thứ nhất nói rằng $S$ chứa mọi tọa độ âm. Dấu bằng thứ hai nói rằng $S$ không chứa tọa độ dương nào.
 :::
@@ -39,12 +39,12 @@ Làm sao tìm được $x^*$? Ta cực tiểu hóa $\tfrac12 \lVert x \rVert^2$ 
 - sắp xếp các phần tử sao cho các tọa độ của $x_k$ tăng dần, và gọi $s_k$ là vectơ tham lam của thứ tự này;
 - đặt $x_{k+1} = (1 - \gamma_k) x_k + \gamma_k s_k$ với $\gamma_k = 2/(k + 2)$.
 
-Các tọa độ quá lớn đứng muộn trong thứ tự, nên chúng nhận một giá trị tăng thêm nhỏ. Phương pháp bắt đầu tại một $x_0 \in B(f)$ nào đó. Vì $\gamma_0 = 1$, bước đầu tiên cho $x_1 = s_0$. Với xưởng, lấy $x_0 = (-4, 1, 1)$, và khi đó $x_1 = (2, -5, 1)$. Thứ tự tăng dần của các tọa độ của $x_1$ là 2, 3, 1, với góc $(-8, 1, 5)$, và $x_2 = \tfrac13 x_1 + \tfrac23 (-8, 1, 5) = (-\tfrac{14}{3}, -1, \tfrac{11}{3})$. Các điểm tiếp theo là $(-\tfrac43, -3, \tfrac73)$ và $(-\tfrac{12}{5}, -\tfrac75, \tfrac95)$.
+Các phần tử có tọa độ quá lớn đứng về cuối thứ tự, nên chúng nhận một giá trị tăng thêm nhỏ. Phương pháp bắt đầu tại một $x_0 \in B(f)$ nào đó. Vì $\gamma_0 = 1$, bước đầu tiên cho $x_1 = s_0$. Với xưởng, lấy $x_0 = (-4, 1, 1)$, và khi đó $x_1 = (2, -5, 1)$. Thứ tự tăng dần của các tọa độ của $x_1$ là 2, 3, 1, với góc $(-8, 1, 5)$, và $x_2 = \tfrac13 x_1 + \tfrac23 (-8, 1, 5) = (-\tfrac{14}{3}, -1, \tfrac{11}{3})$. Các điểm tiếp theo là $(-\tfrac43, -3, \tfrac73)$ và $(-\tfrac{12}{5}, -\tfrac75, \tfrac95)$.
 
 Gradient của $\tfrac12 \lVert x \rVert^2$ có hằng số Lipschitz 1. Gọi $D$ là khoảng cách lớn nhất giữa hai điểm của $B(f)$. Với điểm xuất phát $x_0 \in B(f)$, @prop:gdes-frank-wolfe nói rằng
 $$ \tfrac12 \lVert x_k \rVert^2 - \tfrac12 \lVert x^* \rVert^2 \le \frac{2 D^2}{k + 2} \qquad (k \ge 1) . $$ {#eq:subm-fw-rate}
 
-## Từ một điểm gần đến một tập
+## Từ một điểm gần đúng đến một tập
 
 Một điểm gần $x^*$ không phải là $x^*$. Các tọa độ nhỏ của nó có thể sai dấu, nên ta không đọc được $S^-$ từ nó. Nhưng ta có thể sắp xếp các tọa độ và hỏi giá trị của $n$ tập mà chúng cho. Tập tốt nhất trong số đó tốt đến mức nào? Ta đo độ tốt của $x$ bằng khe mà @eq:gdes-fw-gap dùng.
 

@@ -14,7 +14,7 @@ reviewed_by: ""
 - Từ một điểm gần nó, các tọa độ đã sắp xếp cho một tập có giá trị lớn hơn giá trị nhỏ nhất không quá $\sqrt{n \varepsilon / 2}$ (@prop:subm-rounding). Với các số nguyên, điều này cho một phương pháp chính xác (@alg:subm-minimum-norm).
 - Với hai hàm dưới môđun, tổng chung lớn nhất là giá trị nhỏ nhất của $f_1(S) + f_2(E \setminus S)$ (@thm:subm-polymatroid-intersection).
 - Giữa một hàm dưới môđun và một hàm trên môđun nhỏ hơn có một hàm môđun, và hàm này nguyên nếu cả hai hàm nguyên (@thm:subm-discrete-separation).
-- Giá trị lớn nhất với nhiều nhất $k$ phần tử thì khó tìm (@prop:subm-coverage-hard). Với một hàm $f$ đơn điệu, cách chọn tham lam đạt $1 - 1/e$ của giá trị này (@thm:subm-greedy-max).
+- Giá trị lớn nhất với nhiều nhất $k$ phần tử thì khó tìm (@prop:subm-coverage-hard). Với một hàm $f$ đơn điệu, cách chọn tham lam đạt ít nhất $1 - 1/e$ lần giá trị này (@thm:subm-greedy-max).
 
 ## Ký hiệu
 

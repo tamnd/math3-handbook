@@ -34,7 +34,7 @@ Cho $f$ là một hàm dưới môđun trên các tập con của $E$ với $f(\
 1. Vectơ $x$ nằm trong $B(f)$, và nó cực đại hóa $wx = \sum_e w_e x_e$ trên $B(f)$. Giá trị lớn nhất là
 $$ \sum_{i=1}^{n-1} (w_{e_i} - w_{e_{i+1}}) f(E_i) + w_{e_n} f(E) . $$ {#eq:subm-greedy-value}
 Nếu $w \ge 0$, thì $x$ cũng cực đại hóa $wx$ trên $P(f)$.
-2. Các góc của $B(f)$ là đúng các vectơ tham lam của các thứ tự của $E$.
+2. Các góc của $B(f)$ chính là các vectơ tham lam của các thứ tự của $E$.
 3. Nếu mọi giá trị của $f$ đều nguyên, thì mọi góc của $B(f)$ là điểm nguyên.
 :::
 

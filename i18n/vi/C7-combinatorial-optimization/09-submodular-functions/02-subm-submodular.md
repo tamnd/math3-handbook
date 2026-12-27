@@ -1,7 +1,7 @@
 ---
 title: "Phần tăng thêm ngày càng nhỏ"
 source: content/C7-combinatorial-optimization/09-submodular-functions/02-subm-submodular.md
-source_hash: "42e8bfd6"
+source_hash: "262d0f76"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ f(S \cup T) + f(S \cap T) \le f(S) + f(T) \qquad \text{với mọi } S, T \su
 Hàm $f$ là *trên môđun* (supermodular) nếu $-f$ dưới môđun, và là *môđun* (modular) nếu nó vừa dưới môđun vừa trên môđun.
 :::
 
-Giá trị $f(\emptyset)$ có thể là một số bất kỳ. Bạn đã gặp bất đẳng thức này trước đây mà chưa có tên gọi: cho các lát cắt trong @lem:fcut-cut-submodular, và cho hạng của một matroid trong @thm:mati-rank-axioms. Định nghĩa so sánh hai tập. Bảng của mục trước so sánh giá trị tăng thêm của một phần tử ở hai chỗ. Cả hai nói cùng một điều.
+Giá trị $f(\emptyset)$ có thể là một số bất kỳ. Bạn đã gặp bất đẳng thức này trước đây: cho các lát cắt trong @lem:fcut-cut-submodular, và cho hạng của một matroid trong @thm:mati-rank-axioms. Định nghĩa so sánh hai tập. Bảng của mục trước so sánh giá trị tăng thêm của một phần tử ở hai chỗ. Cả hai nói cùng một điều.
 
 ::: proposition prop:subm-diminishing (Giá trị tăng thêm giảm dần) {lean="none: bài tập exr:subm-lean-forms chứng minh rằng phần 1 và phần 2 tương đương"}
 Cho $E$ là một tập hữu hạn, và cho $f$ là một hàm từ các tập con của nó đến $\mathbb{R}$. Các điều sau tương đương.
@@ -56,9 +56,9 @@ Một hàm môđun được cho bởi $n + 1$ số. Trong chương này, ta đ�
 
 *Hạng.* Hàm hạng của một matroid là dưới môđun theo @thm:mati-rank-axioms.
 
-*Entropy.* Cho $X_e$ với $e \in E$ là các biến ngẫu nhiên có hữu hạn giá trị trên cùng một không gian xác suất. Gọi $H(S)$ là *entropy* của các biến trong $S$ xét chung với nhau: tổng của $-p \log p$ trên các xác suất $p$ của mọi bộ giá trị đồng thời của chúng, trong đó $0 \log 0 = 0$. Nó đo mức độ bất định của các biến trong $S$. Khi ta biết nhiều biến khác hơn, một biến cho ta biết ít điều mới hơn. Chứng minh là @exr:subm-entropy.
+*Entropy.* Cho $X_e$ với $e \in E$ là các biến ngẫu nhiên có hữu hạn giá trị trên cùng một không gian xác suất. Gọi $H(S)$ là *entropy* của các biến trong $S$ xét chung với nhau: tổng của $-p \log p$ trên các xác suất $p$ của mọi bộ giá trị đồng thời của chúng, trong đó $0 \log 0 = 0$. Nó đo mức độ bất định của các biến trong $S$. Ta biết càng nhiều biến khác thì một biến cho ta biết càng ít điều mới. Chứng minh là @exr:subm-entropy.
 
-*Phần tử lớn nhất.* Cho mỗi $e$ một số $w_e$, và gọi $f(S)$ là số $w_e$ lớn nhất với $e \in S$. Khi đó $f(\emptyset)$ là gì? Với $A \neq \emptyset$, giá trị tăng thêm của $e$ là số lớn hơn trong hai số $w_e - f(A)$ và 0, và nó giảm khi $A$ lớn lên. Với $A = \emptyset$, phần 3 của @prop:subm-diminishing nói rằng $f(\emptyset) \le w_a + w_b - \max(w_a, w_b) = \min(w_a, w_b)$. Vậy khi có từ hai phần tử trở lên, $f$ dưới môđun khi và chỉ khi $f(\emptyset)$ không vượt quá số nhỏ nhất trong các số $w_e$. Nếu không có số nào âm, thì $f(\emptyset) = 0$ là một cách chọn tốt. Với các số $4, -3, 2, -1$ thì không.
+*Số lớn nhất.* Cho mỗi $e$ một số $w_e$, và gọi $f(S)$ là số $w_e$ lớn nhất với $e \in S$. Khi đó $f(\emptyset)$ là gì? Với $A \neq \emptyset$, giá trị tăng thêm của $e$ là số lớn hơn trong hai số $w_e - f(A)$ và 0, và nó giảm khi $A$ lớn lên. Với $A = \emptyset$, phần 3 của @prop:subm-diminishing nói rằng $f(\emptyset) \le w_a + w_b - \max(w_a, w_b) = \min(w_a, w_b)$. Vậy khi có từ hai phần tử trở lên, $f$ dưới môđun khi và chỉ khi $f(\emptyset)$ không vượt quá số nhỏ nhất trong các số $w_e$. Nếu không có số nào âm, thì $f(\emptyset) = 0$ là một cách chọn tốt. Với các số $4, -3, 2, -1$ thì không.
 :::
 
 Hàm $f(S) = \lvert S \rvert^2$ không dưới môđun, vì $1 + 1 < 4 + 0$ với hai tập có một phần tử. Nó trên môđun. Nói chung, với một hàm $g(\lvert S \rvert)$, cách tăng của $g$ quyết định câu trả lời, xem @exr:subm-concave-size.

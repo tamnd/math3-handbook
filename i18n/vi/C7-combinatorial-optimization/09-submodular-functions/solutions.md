@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C7-combinatorial-optimization/09-submodular-functions/solutions.md
-source_hash: "bd4ea23c"
+source_hash: "ebb04500"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ reviewed_by: ""
 
 ::: answer chk:subm-submodular
 1. Chỉ với $n \le 2$. Với $n = 1$, mọi hàm đều dưới môđun, và với $n = 2$, ta có $1 + 1 \ge 0 + 0$. Với $n \ge 3$, bất đẳng thức sai với $\{1, 2\}$ và $\{2, 3\}$: $0 + 0 < 1 + 1$.
-2. Hàm thứ nhất và hàm thứ ba. Hàm thứ hai trên môđun, và nó chỉ dưới môđun nếu $f$ môđun.
+2. Hàm thứ nhất và hàm thứ ba. Hàm thứ hai trên môđun, và nó chỉ dưới môđun khi $f$ môđun.
 3. Ta có $f(S \cup T) \le f(S) + f(T) - f(\emptyset) \le f(S) + f(T)$.
 4. Lấy các hàm môđun có các giá trị $0, 1, 0, 1$ và $0, 0, 1, 1$ trên $\emptyset$, 1, 2, 12. Giá trị nhỏ nhất của chúng là $0, 0, 0, 1$, và $0 + 0 < 1 + 0$.
 :::
@@ -25,7 +25,7 @@ reviewed_by: ""
 ::: answer chk:subm-base
 1. Dự án 2 trả 6, sau đó dự án 1 trả 4, và dự án 3 trả 5. Vậy $x = (4, 6, 5)$.
 2. Các trọng số tăng theo thứ tự 2, 3, 1. Vectơ tham lam là $(1, 3, 2)$ với $wx = 5 + 3 + 8 = 16$.
-3. Đúng là các hàm môđun có $f(\emptyset) = 0$. Nếu $B(f)$ là một điểm $x$, thì mọi thứ tự đều cho $x$. Mỗi tập $S$ là phần đầu của một thứ tự nào đó, nên $f(S) = x(S)$.
+3. Chính là các hàm môđun có $f(\emptyset) = 0$. Nếu $B(f)$ là một điểm $x$, thì mọi thứ tự đều cho $x$. Mỗi tập $S$ là phần đầu của một thứ tự nào đó, nên $f(S) = x(S)$.
 4. Lấy vectơ tham lam của một thứ tự giảm dần, và thay các tọa độ có trọng số âm bằng 0. Các phần tử có trọng số ít nhất bằng 0 đứng trước. Vậy giá trị là tổng của $w_e x_e$ trên các phần tử này, và không điểm nào của polymatroid có thể có giá trị lớn hơn.
 :::
 
@@ -78,7 +78,7 @@ Dùng phần 3 của @prop:subm-diminishing. Với $f$ và $A = \emptyset$, ba b
 :::
 
 ::: solution exr:subm-concave-size
-Với $\lvert A \rvert = i$, phần 3 của @prop:subm-diminishing nói rằng $2g(i + 1) \ge g(i + 2) + g(i)$, nghĩa là $g(i + 2) - g(i + 1) \le g(i + 1) - g(i)$. Mỗi $i$ từ 0 đến $n - 2$ là số phần tử của một tập $A$ nào đó có hai phần tử nằm ngoài nó. Vậy tất cả các bất đẳng thức này cùng nhau nói rằng các hiệu không bao giờ tăng.
+Với $\lvert A \rvert = i$, phần 3 của @prop:subm-diminishing nói rằng $2g(i + 1) \ge g(i + 2) + g(i)$, nghĩa là $g(i + 2) - g(i + 1) \le g(i + 1) - g(i)$. Mỗi $i$ từ 0 đến $n - 2$ là số phần tử của một tập $A$ nào đó có hai phần tử nằm ngoài nó. Vậy tất cả các bất đẳng thức này gộp lại nói rằng các hiệu không bao giờ tăng.
 :::
 
 ::: solution exr:subm-two-corners
@@ -177,11 +177,11 @@ Trong phần 2 có hai trường hợp. Nếu $v_{i-1} \in X$, hãy dùng giả 
 
 *Trường hợp $v_{i-1} \in X$.* Khi đó $X' = W_{i-1} \setminus X$ là một tập con của $W_{i-2}$. Khẳng định cho $i - 1$, $X'$ và $v_i$ nói rằng
 $$ f(W_{i-1}) + f(\{v_i\}) \le f(X) + f(W_i \setminus X) . $$
-Theo cách chọn $v_i$, ta có $f(W_i) + f(\{u\}) \le f(W_{i-1} + u) + f(\{v_i\})$. Giá trị tăng thêm của $u$ giảm khi đi từ $X$ đến $W_{i-1}$, nên $f(W_{i-1} + u) \le f(W_{i-1}) + f(X + u) - f(X)$. Ba bất đẳng thức này cùng nhau cho khẳng định.
+Theo cách chọn $v_i$, ta có $f(W_i) + f(\{u\}) \le f(W_{i-1} + u) + f(\{v_i\})$. Giá trị tăng thêm của $u$ giảm khi đi từ $X$ đến $W_{i-1}$, nên $f(W_{i-1} + u) \le f(W_{i-1}) + f(X + u) - f(X)$. Cộng ba bất đẳng thức này, ta được khẳng định.
 
 *Phần 3.* Lấy $i = n - 1$ và $u = v_n$. Khi đó $W_{n-1}$ là phần bù của $\{v_n\}$, và $W_{n-1} \setminus X$ là phần bù của $X + v_n$. Vì $f$ đối xứng, khẳng định trở thành $2f(\{v_n\}) \le 2f(X + v_n)$ với mọi $X \subseteq W_{n-2}$. Các tập $X + v_n$ này là mọi tập chứa $v_n$ mà không chứa $v_{n-1}$.
 
-Thuật toán tìm thứ tự và ghi lại $f(\{v_n\})$. Đây là giá trị tốt nhất trong các tập tách $v_{n-1}$ và $v_n$, vì một tập và phần bù của nó có cùng giá trị. Với các tập khác, ta có thể gộp hai phần tử này thành một. Hàm mới lại đối xứng và dưới môđun. Lặp lại cho đến khi còn một phần tử, và trả về giá trị nhỏ nhất đã ghi lại. Một thứ tự của $m$ phần tử cần $O(m^2)$ câu hỏi, và có $n - 1$ thứ tự, nên $O(n^3)$ câu hỏi là đủ.
+Thuật toán tìm thứ tự và ghi lại $f(\{v_n\})$. Đây là giá trị tốt nhất trong các tập tách $v_{n-1}$ và $v_n$, vì một tập và phần bù của nó có cùng giá trị. Với các tập khác, ta có thể gộp hai phần tử này thành một. Hàm mới vẫn đối xứng và dưới môđun. Lặp lại cho đến khi còn một phần tử, và trả về giá trị nhỏ nhất đã ghi lại. Một thứ tự của $m$ phần tử cần $O(m^2)$ câu hỏi, và có $n - 1$ thứ tự, nên $O(n^3)$ câu hỏi là đủ.
 
 *Phần 4.* Với hàm lát cắt của một đồ thị, đây là thuật toán của @thm:fcut-stoer-wagner, theo @exr:subm-pair-order. Ở đó số $u(W, v)$ được cập nhật mà không cần câu hỏi, nên mỗi thứ tự cần ít bước hơn.
 :::

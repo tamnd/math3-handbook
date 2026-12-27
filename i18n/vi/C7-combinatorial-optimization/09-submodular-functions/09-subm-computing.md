@@ -1,7 +1,7 @@
 ---
 title: "Tính toán với hàm dưới môđun"
 source: content/C7-combinatorial-optimization/09-submodular-functions/09-subm-computing.md
-source_hash: "24b5155e"
+source_hash: "229358ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -107,11 +107,11 @@ func Minimize(f Function, limit int) (a Answer, proved bool) {
 }
 ```
 
-Các phép thử so sánh nó với một phép tìm kiếm vét cạn cho đến mười hai phần tử, và với các luồng cho các lát cắt lớn hơn (@exr:subm-random-cuts).
+Các phép thử so sánh nó với một phép tìm kiếm vét cạn khi có nhiều nhất mười hai phần tử, và với các luồng cho các lát cắt lớn hơn (@exr:subm-random-cuts).
 
 ## Địa điểm cho các cửa hàng
 
-Một thành phố có mười nhân mười ô phố. Ta đánh số các hàng và các cột từ 0 đến 9. Một cửa hàng phục vụ hình vuông gồm năm nhân năm ô phố quanh nó, trong chừng mực hình vuông này nằm trong thành phố. Có mười địa điểm còn trống:
+Một thành phố có mười nhân mười ô phố. Ta đánh số các hàng và các cột từ 0 đến 9. Một cửa hàng phục vụ hình vuông gồm năm nhân năm ô phố quanh nó, chỉ tính phần của hình vuông nằm trong thành phố. Có mười địa điểm còn trống:
 
 | Địa điểm | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

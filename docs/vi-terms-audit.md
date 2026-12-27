@@ -6255,6 +6255,7 @@ Words from the pages of Chapter 9, for the later chapters:
 | entropy; joint value | entropy; bộ giá trị đồng thời |
 | budget; quotient of extra value and cost | ngân sách; thương của giá trị tăng thêm và chi phí |
 | valley; ridge (of a graph of a function) | thung lũng; sống núi |
+| to merge (two elements into one); to contract (vertices) | gộp; co |
 | project; machine; gain; loss; profit | dự án; máy; khoản thu; khoản lỗ; lợi nhuận |
 | shop; block (of a town) | cửa hàng; ô phố |
 

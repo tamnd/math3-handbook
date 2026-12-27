@@ -27,7 +27,7 @@ Nói riêng, $f(S_k) \ge \bigl( 1 - (1 - \tfrac1k)^k \bigr) \operatorname{opt} \
 :::
 
 ::: proof
-Cho $O$ là một tập với $\lvert O \rvert \le k$ và $f(O) = \operatorname{opt}$. Gọi $o_1, \dots, o_m$ là các phần tử của $O \setminus S_i$, nên $m \le k$. Vì $f$ đơn điệu, $f(O) \le f(S_i \cup O)$. Thêm lần lượt các phần tử $o_1, \dots, o_m$ vào $S_i$. Theo @prop:subm-diminishing, giá trị tăng thêm của $o_j$ không vượt quá giá trị tăng thêm của nó đối với tập nhỏ hơn $S_i$. Với $i < k$, giá trị này không vượt quá $f(S_{i+1}) - f(S_i)$, theo cách chọn tham lam. Vậy
+Cho $O$ là một tập với $\lvert O \rvert \le k$ và $f(O) = \operatorname{opt}$. Gọi $o_1, \dots, o_m$ là các phần tử của $O \setminus S_i$, nên $m \le k$. Vì $f$ đơn điệu, $f(O) \le f(S_i \cup O)$. Thêm lần lượt các phần tử $o_1, \dots, o_m$ vào $S_i$. Theo @prop:subm-diminishing, giá trị tăng thêm của $o_j$ không vượt quá giá trị tăng thêm của nó đối với $S_i$, một tập nhỏ hơn. Với $i < k$, giá trị này không vượt quá $f(S_{i+1}) - f(S_i)$, theo cách chọn tham lam. Vậy
 $$ \operatorname{opt} \le f(S_i) + \sum_{j=1}^{m} \bigl( f(S_i + o_j) - f(S_i) \bigr) \le f(S_i) + k \bigl( f(S_{i+1}) - f(S_i) \bigr) . $$ {#eq:subm-greedy-step}
 Bước cuối dùng $f(S_{i+1}) - f(S_i) \ge 0$. Đặt $d_i = \operatorname{opt} - f(S_i)$. Khi đó @eq:subm-greedy-step nói rằng $d_i \le k (d_i - d_{i+1})$, nên $d_{i+1} \le (1 - \tfrac1k) d_i$. Với $d_0 = \operatorname{opt}$, điều này cho @eq:subm-greedy-rate. Từ $1 + t \le e^t$ với $t = -\tfrac1k$, ta được $(1 - \tfrac1k)^k \le e^{-1}$.
 
@@ -40,13 +40,13 @@ Với $k = 2$, cận là $1 - \tfrac14 = \tfrac34$, và chuỗi với ba cửa h
 Phần của giá trị tối ưu còn thiếu sau $i$ bước. Đường nét liền là cách chọn tham lam cho mười địa điểm của Mục 9.9 với $k = 6$. Đường nét đứt là cận $(5/6)^i$, và đường nét chấm là độ cao $1/e$.
 :::
 
-Chứng minh không cần cách chọn tham lam tìm được phần tử *tốt nhất* ở mỗi bước. Nếu mỗi bước đạt ít nhất phần $\alpha$ của giá trị tăng thêm tốt nhất, thì @eq:subm-greedy-step có $k/\alpha$ ở chỗ của $k$, và kết quả là $1 - e^{-\alpha}$. Điều này có ích khi các giá trị lấy từ các ước lượng.
+Chứng minh không cần cách chọn tham lam tìm được phần tử *tốt nhất* ở mỗi bước. Nếu mỗi bước đạt ít nhất $\alpha$ lần giá trị tăng thêm tốt nhất, thì @eq:subm-greedy-step có $k/\alpha$ ở chỗ của $k$, và kết quả là $1 - e^{-\alpha}$. Điều này có ích khi các giá trị lấy từ các ước lượng.
 
 ## Một thuật toán khác có thể làm tốt hơn không?
 
 Ta phát biểu ba câu trả lời kèm nguồn, và không chứng minh nào của tập sách này dùng chúng.
 
-- *Với các câu hỏi.* Nemhauser và Wolsey chứng minh năm 1978 rằng $1 - \tfrac1e$ là hệ số tốt nhất có thể đối với mọi phương pháp chỉ hỏi một số đa thức câu hỏi về $f$ [@nemhauserwolsey1978].
+- *Với các câu hỏi.* Nemhauser và Wolsey chứng minh năm 1978 rằng $1 - \tfrac1e$ là hệ số tốt nhất có thể đối với mọi phương pháp có số câu hỏi về $f$ bị chặn bởi một đa thức [@nemhauserwolsey1978].
 - *Với các tập cho trước.* Trong một bài toán phủ, ta thấy được các tập chứ không chỉ các câu trả lời. Nhưng ở đây cũng vậy, với mỗi $\varepsilon > 0$, không có thuật toán đa thức nào đạt $1 - \tfrac1e + \varepsilon$ nếu $\mathrm{P} \neq \mathrm{NP}$. Feige chứng minh điều này năm 1998 [@feige1998].
 - *Không đơn điệu.* Với các lát cắt, và với các hàm $f \ge 0$ khác không đơn điệu, tìm tập tốt nhất trong *mọi* tập con đã là một vấn đề. Một tập ngẫu nhiên lấy mỗi phần tử với xác suất $\tfrac12$ đạt trung bình ít nhất $\tfrac14$ giá trị tối ưu (@exr:subm-random-quarter). Feige, Mirrokni và Vondrák chứng minh điều này, và họ cho thấy rằng một hệ số trên $\tfrac12$ cần số câu hỏi theo hàm mũ [@feigemirrokni2011]. Chính hệ số $\tfrac12$ thì đạt được, và Buchbinder và Feldman đạt được nó mà không dùng số ngẫu nhiên [@buchbinderfeldman2018].
 

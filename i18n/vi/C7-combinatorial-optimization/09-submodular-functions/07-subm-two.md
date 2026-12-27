@@ -1,7 +1,7 @@
 ---
 title: "Hai hàm"
 source: content/C7-combinatorial-optimization/09-submodular-functions/07-subm-two.md
-source_hash: "502f1abd"
+source_hash: "77eecfa4"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Với $x \in P(f_1) \cap P(f_2)$ và mỗi $S$, ta có $x(E) = x(S) + x(E \setmi
 
 *Hai xích.* Cho $(y^1, y^2)$ là một nghiệm đối ngẫu tối ưu, và đặt $w^1_e = \sum_{S \ni e} y^1_S \ge 0$. Các số $y^1_S$ là một nghiệm đối ngẫu của $\max w^1 x$ trên $P(f_1)$. Theo Mục 9.3, bài toán này có một nghiệm đối ngẫu tối ưu chỉ dùng các tập của một xích. Nghiệm ấy cho mỗi $e$ cùng tổng $w^1_e$, và giá trị của nó không lớn hơn. Vậy ta có thể thay $y^1$ bằng nghiệm ấy. Làm như thế với $y^2$. Bây giờ $y^1$ chỉ dùng các tập của một xích $\mathcal{C}_1$, và $y^2$ chỉ dùng các tập của một xích $\mathcal{C}_2$.
 
-*Số nguyên.* Chỉ giữ lại các bất đẳng thức của $f_1$ cho các tập trong $\mathcal{C}_1$, và các bất đẳng thức của $f_2$ cho các tập trong $\mathcal{C}_2$. Bài toán đối ngẫu của bài toán nhỏ hơn này có cùng giá trị tối ưu. Các hàng của nó là các vectơ liên thuộc của hai xích, nên ma trận của nó unimodular hoàn toàn (@ex:tuni-star-path, @thm:tuni-network). Theo @cor:tuni-both-integer, bài toán đối ngẫu nhỏ hơn có một nghiệm tối ưu nguyên. Khi cho mọi tập khác số 0, nghiệm này tối ưu cho cả bài toán đối ngẫu.
+*Số nguyên.* Chỉ giữ lại các bất đẳng thức của $f_1$ cho các tập trong $\mathcal{C}_1$, và các bất đẳng thức của $f_2$ cho các tập trong $\mathcal{C}_2$. Bài toán đối ngẫu của bài toán nhỏ hơn này có cùng giá trị tối ưu. Các hàng của bài toán nhỏ hơn là các vectơ liên thuộc của hai xích, nên ma trận của nó unimodular hoàn toàn (@ex:tuni-star-path, @thm:tuni-network). Theo @cor:tuni-both-integer, bài toán đối ngẫu nhỏ hơn có một nghiệm tối ưu nguyên. Khi cho mọi tập khác số 0, nghiệm này tối ưu cho cả bài toán đối ngẫu.
 
 *Tập $S$.* Lấy $w = (1, \dots, 1)$, và cho $(y^1, y^2)$ là một nghiệm tối ưu nguyên trên hai xích. Mỗi $e$ nằm trong đúng một tập có số dương, và số này là 1. Hai tập khác rỗng của một xích có một phần tử chung. Vậy mỗi xích có nhiều nhất một tập có số 1. Gọi $S$ là tập này trong $\mathcal{C}_1$, hoặc $S = \emptyset$ nếu không có tập nào. Khi đó tập trong $\mathcal{C}_2$ là $E \setminus S$, hoặc không có tập nào và $S = E$. Giá trị đối ngẫu là $f_1(S) + f_2(E \setminus S)$. Theo tính đối ngẫu, nó là giá trị lớn nhất, và @eq:subm-two suy ra từ đó.
 
@@ -58,7 +58,7 @@ $$ x(S) = g(E) - x(E \setminus S) \ge g(E) - h(E \setminus S) = g(S) . $$
 :::
 
 ::: example ex:subm-line (Một đường thẳng nguyên)
-Cho $E = \{1, 2\}$, và cho các giá trị cho $\emptyset$, 1, 2, 12 là $0, 3, 2, 4$ với $f$ và $0, 1, 0, 3$ với $g$. Khi đó $f$ dưới môđun, vì $3 + 2 \ge 4 + 0$, và $g$ trên môđun, vì $1 + 0 \le 3 + 0$. Ta cần $c = 0$ và
+Cho $E = \{1, 2\}$, và giả sử các giá trị trên $\emptyset$, 1, 2, 12 là $0, 3, 2, 4$ với $f$ và $0, 1, 0, 3$ với $g$. Khi đó $f$ dưới môđun, vì $3 + 2 \ge 4 + 0$, và $g$ trên môđun, vì $1 + 0 \le 3 + 0$. Ta cần $c = 0$ và
 $$ 1 \le x_1 \le 3, \qquad 0 \le x_2 \le 2, \qquad 3 \le x_1 + x_2 \le 4 . $$
 Các vectơ này tạo thành tứ giác của @fig:subm-separation. Nó có năm điểm nguyên: $(1, 2)$, $(2, 1)$, $(2, 2)$, $(3, 0)$ và $(3, 1)$. Với $x = (2, 1)$, các giá trị $0, 2, 1, 3$ nằm giữa hai hàm.
 :::

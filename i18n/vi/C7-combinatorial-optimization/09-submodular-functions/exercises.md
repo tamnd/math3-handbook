@@ -40,7 +40,7 @@ Cho $1 \le k \le n$, và gọi $s_k(w)$ là tổng của $k$ tọa độ lớn n
 :::
 
 ::: exercise exr:subm-uniform {level=2}
-Cho $f(S) = \min(r, \lvert S \rvert)$ trên một tập $E$ có $n$ phần tử, trong đó $1 \le r \le n$ là các số nguyên. Mô tả $B(f)$ bằng ít bất đẳng thức. Tìm các góc và điểm có chuẩn nhỏ nhất của nó.
+Cho $f(S) = \min(r, \lvert S \rvert)$ trên một tập $E$ có $n$ phần tử, trong đó $1 \le r \le n$ là các số nguyên. Mô tả $B(f)$ chỉ bằng một vài bất đẳng thức. Tìm các góc và điểm có chuẩn nhỏ nhất của nó.
 :::
 
 ::: exercise exr:subm-matroid-base {level=2}
@@ -91,7 +91,7 @@ Lấy một đồ thị ngẫu nhiên có $n$ đỉnh, trong đó mỗi cạnh c
 :::
 
 ::: exercise exr:subm-lean-forms {level=2 lean=true}
-Phát biểu và chứng minh trong Lean rằng phần 1 và phần 2 của @prop:subm-diminishing tương đương với một hàm `f : Finset α → ℝ`.
+Phát biểu và chứng minh trong Lean rằng, với một hàm `f : Finset α → ℝ`, phần 1 và phần 2 của @prop:subm-diminishing tương đương với nhau.
 :::
 
 ## Cùng trao đổi
