@@ -81,12 +81,12 @@ Hãy ước lượng $\mathbb{P}(\max_{s \le 20} (B_s - s/2) \ge 1)$ theo hai c�
 :::
 
 ::: exercise exr:girs-lean {level=2 lean=true}
-Hãy chứng minh trong Lean với Mathlib rằng $\int_{\mathbb{R}} e^{\theta x - \theta^2/2} \, (2 \pi)^{-1/2} e^{-x^2/2} \, dx = 1$ với mọi số thực $\theta$. Hãy hoàn thành bình phương, tịnh tiến biến bằng `integral_sub_right_eq_self`, và kết thúc bằng `integral_gaussian`.
+Hãy chứng minh trong Lean với Mathlib rằng $\int_{\mathbb{R}} e^{\theta x - \theta^2/2} \, (2 \pi)^{-1/2} e^{-x^2/2} \, dx = 1$ với mọi số thực $\theta$. Hãy đưa về bình phương đủ, tịnh tiến biến bằng `integral_sub_right_eq_self`, và kết thúc bằng `integral_gaussian`.
 :::
 
 ## Cùng trao đổi
 
 - Một phép đổi độ đo có thể thêm một độ trôi nhưng không thể thay đổi móc. Điều này nói gì về một mô hình trong đó ta muốn chuyển từ xác suất thực của thị trường sang một xác suất định giá, và tham số nào của mô hình giữ nguyên?
-- Các trọng số của @ex:girs-opening-weights cho sai số nhỏ hơn mô phỏng trực tiếp. Khi nào các trọng số cho kết quả kém hơn? Hãy nghĩ tới một độ đo tham chiếu mà các quỹ đạo của nó hiếm khi làm điều các quỹ đạo đích làm.
+- Các trọng số của @ex:girs-opening-weights cho sai số nhỏ hơn mô phỏng trực tiếp. Khi nào các trọng số cho kết quả kém hơn? Hãy nghĩ tới một độ đo tham chiếu mà các quỹ đạo của nó hiếm khi làm điều mà các quỹ đạo đích làm.
 - @thm:girs-weak-existence xây dựng một nghiệm với mọi độ trôi Borel bị chặn, còn Chương 5 cần một độ trôi Lipschitz. Nghiệm yếu thiếu điều gì mà nghiệm mạnh của Chương 5 có, và Zvonkin cùng Veretennikov trả lại điều gì?
-- Dự án: sửa `InverseGaussian` của `examples/P6/girsanov` để lấy mẫu $T_a$ của $B_t + \mu t$ với $\mu < 0$, với điều kiện $T_a < \infty$. Hãy kiểm tra rằng tỉ lệ chấp nhận là $e^{-\lvert \mu \rvert a}$ và trung bình mẫu là $a/\lvert \mu \rvert$, rồi giải thích kết quả bằng @eq:girs-inverse-gaussian.
+- Dự án: sửa `InverseGaussian` của `examples/P6/girsanov` để lấy mẫu $T_a$ của $B_t + \mu t$ với $\mu < 0$, khi biết $T_a < \infty$. Hãy kiểm tra rằng tỉ lệ chấp nhận là $e^{-\lvert \mu \rvert a}$ và trung bình mẫu là $a/\lvert \mu \rvert$, rồi giải thích kết quả bằng @eq:girs-inverse-gaussian.

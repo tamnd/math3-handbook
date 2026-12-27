@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:girs-opening
-1. Hoàn thành bình phương: $e^{\theta x - \theta^2 t/2} (2 \pi t)^{-1/2} e^{-x^2/(2t)} = (2 \pi t)^{-1/2} e^{-(x - \theta t)^2/(2t)}$, là mật độ của $N(\theta t, t)$, có tích phân bằng $1$.
+1. Đưa về bình phương đủ: $e^{\theta x - \theta^2 t/2} (2 \pi t)^{-1/2} e^{-x^2/(2t)} = (2 \pi t)^{-1/2} e^{-(x - \theta t)^2/(2t)}$, là mật độ của $N(\theta t, t)$, có tích phân bằng $1$.
 2. Trọng số chỉ phụ thuộc vào quỹ đạo qua thời điểm chạm mức $T_1$ của $B$, mà phân phối của nó được biết chính xác: $T_1$ có phân phối của $1/Z^2$. Một biến chuẩn cho một lần rút mẫu. Ước lượng trực tiếp phải quyết định quỹ đạo có độ trôi có đạt tới $1$ hay không, và điều đó phụ thuộc vào toàn bộ quỹ đạo.
 :::
 
@@ -48,7 +48,7 @@ reviewed_by: ""
 ::: solution exr:girs-drift-density
 Đặt $t_0 = 0$, $x_0 = 0$, $\Delta_k = t_k - t_{k-1}$ và $y_k = x_k - x_{k-1}$. Các số gia độc lập, nên hai mật độ đồng thời là $\prod_k (2 \pi \Delta_k)^{-1/2} e^{-(y_k - \theta \Delta_k)^2/(2 \Delta_k)}$ và $\prod_k (2 \pi \Delta_k)^{-1/2} e^{-y_k^2/(2 \Delta_k)}$. Mỗi thừa số của tỉ số là $e^{\theta y_k - \theta^2 \Delta_k/2}$, và tích của chúng là $e^{\theta x_n - \theta^2 t/2}$. Vậy với mọi tập $A = \{x : (x(t_1), \ldots, x(t_n)) \in E\}$ có $t_n = t$,
 $$ \mathbb{P}\big( (B_s + \theta s)_{s \le t} \in A \big) = \mathbb{E}\big[ \mathbf{1}_A(B) \, e^{\theta B_t - \theta^2 t/2} \big] . $$
-Một tập chỉ liên quan đến các thời điểm không vượt quá một $t_n < t$ cũng có dạng này, khi thêm $t$ và mở rộng $E$. Hai vế đều là xác suất theo $A$, vế phải là do trọng số có trung bình $1$. Chúng bằng nhau trên các tập này, một π-hệ sinh ra σ-đại số của $C[0, t]$, nên theo @thm:salg-pi-lambda chúng bằng nhau trên mọi tập Borel.
+Một tập chỉ liên quan đến các thời điểm không vượt quá một $t_n < t$ cũng có dạng này, khi thêm $t$ và mở rộng $E$. Hai vế đều là xác suất theo $A$, vế phải là xác suất vì trọng số có trung bình $1$. Chúng bằng nhau trên các tập này, một π-hệ sinh ra σ-đại số của $C[0, t]$, nên theo @thm:salg-pi-lambda chúng bằng nhau trên mọi tập Borel.
 :::
 
 ::: solution exr:girs-drift-two
@@ -58,7 +58,7 @@ Một tập chỉ liên quan đến các thời điểm không vượt quá mộ
 ::: solution exr:girs-bayes-check
 Theo @ex:girs-density-drift, $Z_t = e^{\theta B_t - \theta^2 t/2}$. Viết $B_t = B_s + Y$ với $Y = B_t - B_s$, độc lập với $\mathcal{F}_s$ và có phân phối chuẩn với trung bình $0$ và phương sai $t - s$. Khi đó $Z_t/Z_s = e^{\theta Y - \theta^2 (t - s)/2}$, và @eq:girs-bayes cho
 $$ \mathbb{E}_{\mathbb{Q}}[B_t \mid \mathcal{F}_s] = B_s \, \mathbb{E}\big[ e^{\theta Y - \theta^2 (t - s)/2} \big] + \mathbb{E}\big[ Y e^{\theta Y - \theta^2 (t - s)/2} \big] = B_s + \theta (t - s) , $$
-vì $\mathbb{E}[Y e^{\theta Y}] = \frac{d}{d\theta} e^{\theta^2 (t - s)/2} = \theta (t - s) e^{\theta^2 (t - s)/2}$. Theo @cor:girs-brownian, $B_t = W_t + \theta t$ với một $\mathbb{Q}$-chuyển động Brown $W$, và $\mathbb{E}_{\mathbb{Q}}[W_t + \theta t \mid \mathcal{F}_s] = W_s + \theta t = B_s + \theta (t - s)$.
+vì $\mathbb{E}[Y e^{\theta Y}] = \frac{d}{d\theta} e^{\theta^2 (t - s)/2} = \theta (t - s) e^{\theta^2 (t - s)/2}$. Theo @cor:girs-brownian, $B_t = W_t + \theta t$ với $W$ là một chuyển động Brown dưới $\mathbb{Q}$, và $\mathbb{E}_{\mathbb{Q}}[W_t + \theta t \mid \mathcal{F}_s] = W_s + \theta t = B_s + \theta (t - s)$.
 :::
 
 ::: solution exr:girs-novikov-bounded
@@ -74,13 +74,13 @@ Theo @thm:itof-exponential, $Z = 1 + \int Z \theta \, dB$, nên $\langle W, Z \r
 $$ W_t Z_t = \int_0^t W \, dZ + \int_0^t Z \, dB - \int_0^t Z \theta \, ds + \int_0^t Z \theta \, ds = \int_0^t W \, dZ + \int_0^t Z \, dB , $$
 là một $\mathbb{P}$-martingale địa phương. Dưới $\mathbb{P}$, $\langle W \rangle_t = t$, nên công thức Itô cho $W_t^2 - t = 2 \int_0^t W \, dW$, và tương tự
 $$ (W_t^2 - t) Z_t = \int_0^t (W^2 - s) \, dZ + 2 \int_0^t Z W \, dB - 2 \int_0^t Z W \theta \, ds + 2 \int_0^t W Z \theta \, ds , $$
-cũng là một $\mathbb{P}$-martingale địa phương. Cả $W$ và $W^2 - t$ đều bằng không tại $0$, nên theo bổ đề trong chứng minh của @thm:girs-girsanov, chúng là các $\mathbb{Q}$-martingale địa phương. Do đó $\langle W \rangle_t = t$ dưới $\mathbb{Q}$ theo @thm:qvs-bracket, và $W$ là một $\mathbb{Q}$-chuyển động Brown trên $[0, T]$ theo @thm:bdg-levy.
+cũng là một $\mathbb{P}$-martingale địa phương. Cả $W$ và $W^2 - t$ đều bằng không tại $0$, nên theo bổ đề trong chứng minh của @thm:girs-girsanov, chúng là các $\mathbb{Q}$-martingale địa phương. Do đó $\langle W \rangle_t = t$ dưới $\mathbb{Q}$ theo @thm:qvs-bracket, và $W$ là một chuyển động Brown trên $[0, T]$ dưới $\mathbb{Q}$ theo @thm:bdg-levy.
 :::
 
 ::: solution exr:girs-ig-moments
 Dạng thứ nhất của @eq:girs-inverse-gaussian nói rằng $\mathbb{E} \, g(T_a) = \mathbb{E}[g(S_a) e^{\mu a - \mu^2 S_a/2}]$ với $g = \mathbf{1}_{[0, s]}$, và do đó với mọi hàm Borel $g \ge 0$ trên $[0, \infty)$, theo @thm:salg-pi-lambda và định lý hội tụ đơn điệu. Với $g(t) = e^{-\lambda t}$ và @prop:ctm-first-passage,
 $$ \mathbb{E} \, e^{-\lambda T_a} = e^{\mu a} \, \mathbb{E} \, e^{-(\lambda + \mu^2/2) S_a} = e^{\mu a - a \sqrt{2 \lambda + \mu^2}} . $$
-Vế phải hữu hạn với $\lambda > -\mu^2/2$, nên $T_a$ có mọi moment, và các cumulant của nó là các đạo hàm tại $0$ của $\psi(\lambda) = a (\mu - \sqrt{\mu^2 + 2 \lambda})$ với dấu luân phiên. Ở đây $\psi'(\lambda) = -a (\mu^2 + 2 \lambda)^{-1/2}$ và $\psi''(\lambda) = a (\mu^2 + 2 \lambda)^{-3/2}$, nên $\mathbb{E} \, T_a = -\psi'(0) = a/\mu$ và $\operatorname{Var} T_a = \psi''(0) = a/\mu^3$.
+Vế phải hữu hạn với $\lambda > -\mu^2/2$, nên $T_a$ có mọi mômen, và các cumulant của nó là các đạo hàm tại $0$ của $\psi(\lambda) = a (\mu - \sqrt{\mu^2 + 2 \lambda})$ với dấu luân phiên. Ở đây $\psi'(\lambda) = -a (\mu^2 + 2 \lambda)^{-1/2}$ và $\psi''(\lambda) = a (\mu^2 + 2 \lambda)^{-3/2}$, nên $\mathbb{E} \, T_a = -\psi'(0) = a/\mu$ và $\operatorname{Var} T_a = \psi''(0) = a/\mu^3$.
 :::
 
 ::: solution exr:girs-quadratic-lambda
@@ -118,17 +118,17 @@ Trên $(-\infty, 0)$, $p' = 2p$ và $-\operatorname{sgn} = 1$, và cùng phép t
 ::: solution exr:girs-bridge
 Cho $0 < t_1 < \cdots < t_n = t$, $Y = (B_{t_1}, \ldots, B_{t_n})$, và gọi $p_s(x, y)$ là mật độ của $N(x, s)$ tại $y$. Cặp $(Y, B_1)$ là một vectơ Gauss, và vectơ Gauss với mật độ $g(x) = p_{t_1}(0, x_1) \cdots p_{t_n - t_{n-1}}(x_{n-1}, x_n) \, p_{1 - t}(x_n, 0)/p_1(0, 0)$ có phân phối là phân phối có điều kiện của $Y$ khi biết $B_1 = 0$, với trung bình $0$ và hiệp phương sai $\min(t_i, t_j) - t_i t_j$. Đây là hiệp phương sai của cầu Brown, nên $g$ là mật độ của $(X_{t_1}, \ldots, X_{t_n})$. Chia cho mật độ của $Y$, ta được
 $$ \frac{p_{1 - t}(x_n, 0)}{p_1(0, 0)} = (1 - t)^{-1/2} \exp\Big( -\frac{x_n^2}{2 (1 - t)} \Big) , $$
-và @thm:salg-pi-lambda cho mật độ trên $\mathcal{F}_t$ như trong @exr:girs-drift-density. Các mật độ $D_t$ này lập thành quá trình mật độ trên $[0, t_0]$ với mỗi $t_0 < 1$. Công thức Itô cho $\log D_t = -\frac12 \log(1 - t) - B_t^2/(2(1 - t))$ cho
+và @thm:salg-pi-lambda cho mật độ trên $\mathcal{F}_t$ như trong @exr:girs-drift-density. Các mật độ $D_t$ này lập thành quá trình mật độ trên $[0, t_0]$ với mỗi $t_0 < 1$. Áp dụng công thức Itô cho $\log D_t = -\frac12 \log(1 - t) - B_t^2/(2(1 - t))$, ta được
 $$ d \log D_t = -\frac{B_t}{1 - t} \, dB_t - \frac12 \frac{B_t^2}{(1 - t)^2} \, dt , $$
 nên $D = \mathcal{E}(L)$ với $L = -\int B_s/(1 - s) \, dB_s$. Theo @cor:girs-brownian, $W_t = B_t + \int_0^t B_s/(1 - s) \, ds$ là một chuyển động Brown dưới độ đo mới, và đó là phương trình đã nêu. Khi $t \to 1$, $D_t \to 0$ hầu chắc chắn dưới $\mathbb{P}$, vì $B_1 \ne 0$ hầu chắc chắn. Vì trung bình bằng $1$, điều này loại trừ sự hội tụ trong $L^1$. Phân phối của cầu Brown trên $[0, 1]$ kỳ dị đối với phân phối của $B$: nó đặt khối lượng $1$ lên $\{x(1) = 0\}$.
 :::
 
 ::: solution exr:girs-uniqueness-time
-Đặt $L = \int b(s, X_s) \cdot dX_s$, ta có $\langle L \rangle_n \le K^2 n$, và định nghĩa $\mathbb{Q}_n$, $\mathbb{Q}$ và $W_t = X_t - x - \int_0^t b(s, X_s) \, ds$ như trong chứng minh; bước dán lại không thay đổi. Theo @cor:girs-brownian, $W$ là một chuyển động Brown trên $[0, n]$ dưới $\mathbb{Q}_n$. Với $s \le t \le n$, $A \in \mathcal{C}_s$ và một tập Borel $E$, biến cố $A \cap \{W_t - W_s \in E\}$ thuộc $\mathcal{C}_n$, nên $\mathbb{Q}(A \cap \{W_t - W_s \in E\}) = \mathbb{Q}_n(A \cap \{W_t - W_s \in E\}) = \mathbb{Q}_n(A) \, \mathbb{P}(N \in E) = \mathbb{Q}(A) \, \mathbb{P}(N \in E)$ với $N \sim N(0, (t - s) I)$. Vậy $W$ là một chuyển động Brown đối với $(\mathcal{C}_t)$ dưới $\mathbb{Q}$, và cũng là chuyển động Brown đối với bộ lọc được đầy đủ hóa và làm cho liên tục phải, và $(X, W)$ là một nghiệm yếu. Điều này thay cho bước đi qua @thm:wsol-equivalence, vốn được phát biểu cho các hệ số không phụ thuộc vào thời gian. Trong chứng minh tính duy nhất, hàm dưới dấu tích phân là $b(s, X'_s) = \bar b(\bar X_s)$ với quá trình thích nghi liên tục $\bar X_s = (s, X'_s)$ trong $\mathbb{R}^{1 + d}$ và ánh xạ Borel $\bar b(u, y) = b(u, y)$. Phần 1 của @lem:wsol-law cho cặp $(\bar X, W)$, mà phân phối dưới $\mathbb{R}$ của nó một lần nữa đã được xác định, cho phần còn lại.
+Đặt $L = \int b(s, X_s) \cdot dX_s$, ta có $\langle L \rangle_n \le K^2 n$, và định nghĩa $\mathbb{Q}_n$, $\mathbb{Q}$ và $W_t = X_t - x - \int_0^t b(s, X_s) \, ds$ như trong chứng minh; bước dán lại không thay đổi. Theo @cor:girs-brownian, $W$ là một chuyển động Brown trên $[0, n]$ dưới $\mathbb{Q}_n$. Với $s \le t \le n$, $A \in \mathcal{C}_s$ và một tập Borel $E$, biến cố $A \cap \{W_t - W_s \in E\}$ thuộc $\mathcal{C}_n$, nên $\mathbb{Q}(A \cap \{W_t - W_s \in E\}) = \mathbb{Q}_n(A \cap \{W_t - W_s \in E\}) = \mathbb{Q}_n(A) \, \mathbb{P}(N \in E) = \mathbb{Q}(A) \, \mathbb{P}(N \in E)$ với $N \sim N(0, (t - s) I)$. Vậy $W$ là một chuyển động Brown đối với $(\mathcal{C}_t)$ dưới $\mathbb{Q}$, và cũng là chuyển động Brown đối với bộ lọc được đầy đủ hóa và làm cho liên tục phải, và $(X, W)$ là một nghiệm yếu. Điều này thay cho bước đi qua @thm:wsol-equivalence, vốn được phát biểu cho các hệ số không phụ thuộc vào thời gian. Trong chứng minh tính duy nhất, hàm dưới dấu tích phân là $b(s, X'_s) = \bar b(\bar X_s)$ với quá trình thích nghi liên tục $\bar X_s = (s, X'_s)$ trong $\mathbb{R}^{1 + d}$ và ánh xạ Borel $\bar b(u, y) = b(u, y)$. Phân phối dưới $\mathbb{R}$ của cặp $(\bar X, W)$ một lần nữa đã được xác định, nên áp dụng phần 1 của @lem:wsol-law cho cặp này, ta được phần còn lại.
 :::
 
 ::: solution exr:girs-entropy
-Dưới $\mathbb{W}_h$, quỹ đạo là $B + h$. Dọc theo các hàm bậc thang $g_k$ định nghĩa $I_h$, ta có $\int g_k \, d(B + h) = \int g_k \, dB + \int_0^1 g_k h' \, ds$. Số hạng thứ nhất hội tụ hầu chắc chắn dọc theo dãy con, và số hạng thứ hai dần tới $\lVert h \rVert_H^2$. Vậy $I_h(B + h) = I_h(B) + \lVert h \rVert_H^2$ hầu chắc chắn, và $I_h$ có phân phối $N(\lVert h \rVert_H^2, \lVert h \rVert_H^2)$ dưới $\mathbb{W}_h$. Theo @eq:girs-cameron-martin,
+Dưới $\mathbb{W}_h$, quỹ đạo là $B + h$. Dọc theo các hàm bậc thang $g_k$ dùng để định nghĩa $I_h$, ta có $\int g_k \, d(B + h) = \int g_k \, dB + \int_0^1 g_k h' \, ds$. Số hạng thứ nhất hội tụ hầu chắc chắn dọc theo dãy con, và số hạng thứ hai dần tới $\lVert h \rVert_H^2$. Vậy $I_h(B + h) = I_h(B) + \lVert h \rVert_H^2$ hầu chắc chắn, và $I_h$ có phân phối $N(\lVert h \rVert_H^2, \lVert h \rVert_H^2)$ dưới $\mathbb{W}_h$. Theo @eq:girs-cameron-martin,
 $$ \int \log \frac{d\mathbb{W}_h}{d\mathbb{W}} \, d\mathbb{W}_h = \int \Big( I_h - \frac12 \lVert h \rVert_H^2 \Big) \, d\mathbb{W}_h = \lVert h \rVert_H^2 - \frac12 \lVert h \rVert_H^2 = \frac12 \int_0^1 h'(s)^2 \, ds . $$
 Với $h(t) = (\theta - \theta') t$ trên $[0, 1]$, giá trị này là $(\theta - \theta')^2/2$. Một phép tịnh tiến chung theo $\theta' t$ không làm thay đổi độ phân kỳ, nên điều này phù hợp với độ phân kỳ $(\theta - \theta')^2 T/2$ giữa các phân phối của $\theta t + B$ và $\theta' t + B$ trên $[0, T]$ khi $T = 1$.
 :::
@@ -144,7 +144,7 @@ nên điều kiện Novikov đúng, và $\mathcal{E}(L^{(u)})$ là một marting
 :::
 
 ::: solution exr:girs-lean
-Hoàn thành bình phương để hàm dưới dấu tích phân là $(2 \pi)^{-1/2} e^{-(x - \theta)^2/2}$, tịnh tiến biến, và dùng `integral_gaussian` với $b = \frac12$.
+Đưa về bình phương đủ để hàm dưới dấu tích phân là $(2 \pi)^{-1/2} e^{-(x - \theta)^2/2}$, tịnh tiến biến, và dùng `integral_gaussian` với $b = \frac12$.
 
 ```lean
 import Mathlib
