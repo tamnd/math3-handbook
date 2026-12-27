@@ -29,7 +29,7 @@ Các cặp $(x_i, \varphi_i)$ thỏa @eq:rgpv-dual-basis là một *cơ sở đ�
 ::: example ex:rgpv-ideal (Một vật đối ngẫu mà không có cơ sở)
 Cho $R = \mathbb{Z}[\sqrt{-5}]$ và $M = (2, 1 + \sqrt{-5})$. Iđêan này là xạ ảnh và không tự do (@thm:proj-ideal-not-free). Lấy $x_1 = 2$, $x_2 = 1 + \sqrt{-5}$ và
 $$ \varphi_1(m) = -m , \qquad \varphi_2(m) = \tfrac{1}{2} (1 - \sqrt{-5}) \, m . $$
-Vì $\varphi_2(x_1) = 1 - \sqrt{-5}$ và $\varphi_2(x_2) = \tfrac{6}{2} = 3$, ánh xạ $\varphi_2$ lấy giá trị trong $R$. Với $m \in M$, ta được $\varphi_1(m) x_1 + \varphi_2(m) x_2 = -2m + 3m = m$. Vậy $M$ có đối ngẫu, và $\sum_i \varphi_i(x_i) = -2 + 3 = 1$. Đây là con số mà một đường thẳng phải có.
+Vì $\varphi_2(x_1) = 1 - \sqrt{-5}$ và $\varphi_2(x_2) = \tfrac{6}{2} = 3$, ánh xạ $\varphi_2$ lấy giá trị trong $R$. Với $m \in M$, ta được $\varphi_1(m) x_1 + \varphi_2(m) x_2 = -2m + 3m = m$. Vậy $M$ có đối ngẫu, và $\sum_i \varphi_i(x_i) = -2 + 3 = 1$. Đây là con số mà ta chờ đợi ở một đường thẳng.
 :::
 
 Với một trường $K$, các vật có đối ngẫu của $\mathsf{Vect}_K$ là các không gian hữu hạn chiều. Điều này xác nhận phần cuối của mục mở đầu.

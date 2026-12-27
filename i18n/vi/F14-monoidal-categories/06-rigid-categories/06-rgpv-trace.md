@@ -19,7 +19,7 @@ với mọi vật $X$ và $Y$. Một **phạm trù pivotal** là một phạm tr
 $$ \widetilde{\operatorname{ev}}_X = \operatorname{ev}_{X^*} \circ (a_X \otimes 1_{X^*}) \colon X \otimes X^* \to I , \qquad \widetilde{\operatorname{coev}}_X = (1_{X^*} \otimes a_X^{-1}) \circ \operatorname{coev}_{X^*} \colon I \to X^* \otimes X . $$ {#eq:rgpv-other-turns}
 :::
 
-Đó là hai chỗ quay theo chiều ngược lại. Chúng làm cho $X^*$ là một vật đối ngẫu phải của $X$, vì $X \cong X^{**}$ là một vật đối ngẫu trái của $X^*$. Vậy một phạm trù pivotal là phạm trù cứng.
+Đó là hai chỗ quay theo chiều ngược lại. Chúng làm cho $X^*$ trở thành một vật đối ngẫu phải của $X$, vì $X \cong X^{**}$ là một vật đối ngẫu trái của $X^*$. Vậy một phạm trù pivotal là phạm trù cứng.
 
 ::: definition def:rgpv-trace (Vết và số chiều)
 Cho $f \colon X \to X$ là một cấu xạ của một phạm trù pivotal. **Vết phạm trù** phải và **vết phạm trù** trái của $f$ là các vô hướng
@@ -27,7 +27,7 @@ $$ \operatorname{tr}_r(f) = \widetilde{\operatorname{ev}}_X \circ (f \otimes 1_{
 trong $\operatorname{End}(I)$. **Số chiều phạm trù** phải và **số chiều phạm trù** trái của $X$ là $\dim_r X = \operatorname{tr}_r(1_X)$ và $\dim_l X = \operatorname{tr}_l(1_X)$.
 :::
 
-Chỉ số nêu tên phía của $f$ mà sợi quay về ở đó (@fig:rgpv-traces). Các sách khác dùng những tên khác cho hai phía này.
+Chỉ số cho biết sợi quay về ở phía nào của $f$ (@fig:rgpv-traces). Các sách khác dùng những tên khác cho hai phía này.
 
 ::: figure fig:rgpv-traces {fig=f14-rgpv-traces width=0.8}
 Hai vết của $f$. Bên trái: vết phải, trong đó sợi đi xuống xuyên qua $f$ và quay về ở bên phải dưới dạng $X^*$. Bên phải: vết trái, trong đó sợi quay về ở bên trái. Các chỗ quay được đánh dấu là $\widetilde{\operatorname{ev}}_X$ và $\widetilde{\operatorname{coev}}_X$, và chúng chứa cấu trúc pivotal.
@@ -89,7 +89,7 @@ Cho $\mathcal{C}$ là một phạm trù pivotal.
 $$ \widetilde{\operatorname{ev}}_X \circ (g \otimes 1_{X^*}) = \operatorname{ev}_{X^*} \circ (g^{**} a_Y \otimes 1_{X^*}) = \operatorname{ev}_{Y^*} \circ (a_Y \otimes g^*) = \widetilde{\operatorname{ev}}_Y \circ (1_Y \otimes g^*) . $$ {#eq:rgpv-slide-back}
 Vì $g^* f^* = (f g)^*$ nên ta được
 $$ \operatorname{tr}_r(g f) = \widetilde{\operatorname{ev}}_Y \circ (1_Y \otimes g^* f^*) \circ \operatorname{coev}_Y = \widetilde{\operatorname{ev}}_Y \circ (f g \otimes 1_{Y^*}) \circ \operatorname{coev}_Y = \operatorname{tr}_r(f g) , $$
-trong đó bước thứ hai là @eq:rgpv-slide cho $f g$. Đối với vết trái, cùng lập luận ấy dùng $\operatorname{ev}_X \circ (1_{X^*} \otimes g) = \operatorname{ev}_Y \circ (g^* \otimes 1_Y)$ và $(1_{X^*} \otimes f) \circ \widetilde{\operatorname{coev}}_X = (f^* \otimes 1_Y) \circ \widetilde{\operatorname{coev}}_Y$; đẳng thức sau suy ra từ tính tự nhiên của $a$.
+trong đó bước thứ hai là @eq:rgpv-slide cho $f g$. Đối với vết trái, cùng lập luận ấy dùng $\operatorname{ev}_X \circ (1_{X^*} \otimes g) = \operatorname{ev}_Y \circ (g^* \otimes 1_Y)$ và $(1_{X^*} \otimes f) \circ \widetilde{\operatorname{coev}}_X = (f^* \otimes 1_Y) \circ \widetilde{\operatorname{coev}}_Y$; đẳng thức thứ hai suy ra từ tính tự nhiên của $a$.
 
 *Phần 2.* Theo @eq:rgpv-dual-tensor và @eq:rgpv-pivotal, các chỗ quay của $X \otimes Y$ lồng vào nhau, với $X$ ở ngoài:
 $$ \operatorname{coev}_{X \otimes Y} = (1_X \otimes \operatorname{coev}_Y \otimes 1_{X^*}) \circ \operatorname{coev}_X , \qquad \widetilde{\operatorname{ev}}_{X \otimes Y} = \widetilde{\operatorname{ev}}_X \circ (1_X \otimes \widetilde{\operatorname{ev}}_Y \otimes 1_{X^*}) . $$

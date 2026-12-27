@@ -37,7 +37,7 @@ Theo mệnh đề trên, một phạm trù đóng compact là phạm trù cứng
 
 Một qubit là một vectơ đơn vị trong $H = \mathbb{C}^2$. Alice có một qubit $v$ mà cô không biết. Cô có thể trao nó cho Bob không, nếu cô chỉ gửi được cho anh hai bit thông thường? Cô làm được nếu hai người có chung một cặp hạt ở trạng thái $\frac{1}{\sqrt{2}} (e_1 \otimes e_1 + e_2 \otimes e_2)$. Sai khác một nhân tử, vectơ này là một phép đối lấy giá trị.
 
-Ta cần một quy tắc của cơ học lượng tử. Cho $b_1, \dots, b_m$ là một cơ sở trực chuẩn của một không gian $E$, và cho vectơ đơn vị $s = \sum_k b_k \otimes s_k \in E \otimes H$ là trạng thái của hai hệ. Một phép đo hệ thứ nhất trong cơ sở này cho kết quả $k$ với xác suất $\lVert s_k \rVert^2$, và khi đó hệ thứ hai có trạng thái $s_k / \lVert s_k \rVert$. Các tích trong là tuyến tính theo biến thứ hai, và $U^\dagger$ là liên hợp của $U$.
+Ta cần một quy tắc của cơ học lượng tử. Cho $b_1, \dots, b_m$ là một cơ sở trực chuẩn của một không gian $E$, và cho vectơ đơn vị $s = \sum_k b_k \otimes s_k \in E \otimes H$ là trạng thái của hai hệ. Một phép đo hệ thứ nhất trong cơ sở này cho kết quả $k$ với xác suất $\lVert s_k \rVert^2$, và khi đó hệ thứ hai có trạng thái $s_k / \lVert s_k \rVert$. Các tích trong là tuyến tính theo biến thứ hai, và $U^\dagger$ là ánh xạ liên hợp của $U$.
 
 ::: proposition prop:rgpv-teleportation (Viễn tải lượng tử)
 Cho $H$ là một không gian phức có số chiều $d$ với một tích trong và một cơ sở trực chuẩn $e_1, \dots, e_d$, và đặt $\Omega = \sum_j e_j \otimes e_j \in H \otimes H$.
@@ -62,7 +62,7 @@ Viễn tải lượng tử dưới dạng một sợi. Trạng thái $v$ của A
 :::
 
 ::: example ex:rgpv-qubit (Một qubit)
-Với $d = 2$, lấy bốn ma trận của Pauli,
+Với $d = 2$, lấy bốn ma trận Pauli,
 $$ U_1 = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} , \quad U_2 = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} , \quad U_3 = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix} , \quad U_4 = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix} . $$
 Chúng là unita, và $\operatorname{Tr}(U_k^\dagger U_l) = 0$ khi $k \neq l$. Lấy $v = \frac{3}{5} e_1 + \frac{4}{5} e_2$. Bốn vectơ $s_k$ là
 $$ \tfrac{1}{2} (\tfrac{3}{5} e_1 + \tfrac{4}{5} e_2) , \quad \tfrac{1}{2} (\tfrac{4}{5} e_1 + \tfrac{3}{5} e_2) , \quad \tfrac{i}{2} (- \tfrac{4}{5} e_1 + \tfrac{3}{5} e_2) , \quad \tfrac{1}{2} (\tfrac{3}{5} e_1 - \tfrac{4}{5} e_2) . $$

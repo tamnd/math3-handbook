@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:rgpv-compact
 1. Định nghĩa của $\Omega$. Tổng trên một cơ sở vô hạn không phải là một phần tử của $H \otimes H$.
 2. Không, chỉ các vật hữu hạn chiều có đối ngẫu. Vật đối ngẫu của một đường thẳng lẻ là một đường thẳng lẻ.
-3. Các số hữu hạn đường tròn. Vị nhóm các vô hướng là $(\mathbb{N}, +)$.
+3. Các hình gồm hữu hạn đường tròn. Vị nhóm các vô hướng là $(\mathbb{N}, +)$.
 :::
 
 ::: answer chk:rgpv-trace
@@ -87,7 +87,7 @@ Vậy đẳng thức thứ nhất của @eq:rgpv-zigzag đúng. Theo @exr:rgpv-o
 ::: solution exr:rgpv-retract
 Đặt $p = i r \colon X \to X$. Khi đó $p p = p$, nên $p^* p^* = p^*$. Viết $p^* = i' r'$ với $r' \colon X^* \to D$, $i' \colon D \to X^*$ và $r' i' = 1_D$. Ta đặt
 $$ \operatorname{ev}_Y = \operatorname{ev}_X \circ (i' \otimes i) \colon D \otimes Y \to I , \qquad \operatorname{coev}_Y = (r \otimes r') \circ \operatorname{coev}_X \colon I \to Y \otimes D . $$
-Trong zigzag thứ nhất, $i' r' = p^*$ xuất hiện giữa hai chỗ quay. Theo @eq:rgpv-slide, $\operatorname{ev}_X \circ (p^* \otimes 1) = \operatorname{ev}_X \circ (1 \otimes p)$. Vậy zigzag này là $r \circ p \circ i = r i r i = 1_Y$. Trong zigzag thứ hai, $i r = p$ xuất hiện giữa hai chỗ quay, và theo @eq:rgpv-mate zigzag này là $r' \circ p^* \circ i' = r' i' r' i' = 1_D$.
+Trong zigzag thứ nhất, $i' r' = p^*$ xuất hiện giữa hai chỗ quay. Theo @eq:rgpv-slide, $\operatorname{ev}_X \circ (p^* \otimes 1) = \operatorname{ev}_X \circ (1 \otimes p)$. Vậy zigzag này là $r \circ p \circ i = r i r i = 1_Y$. Trong zigzag thứ hai, $i r = p$ xuất hiện giữa hai chỗ quay, và theo @eq:rgpv-mate, zigzag này là $r' \circ p^* \circ i' = r' i' r' i' = 1_D$.
 :::
 
 ::: solution exr:rgpv-representation
@@ -115,9 +115,9 @@ Nếu $\operatorname{ev}_X$ hoặc $\operatorname{coev}_X$ bằng $0$ thì zigza
 :::
 
 ::: solution exr:rgpv-normal-form
-*Phần 1.* Chữ cuối là chữ ở cao nhất, nên hai điểm trên $q$ và $q + 1$ được nối với nhau. Ta dùng quy nạp theo số khối. Viết $w = v \, (e_i \cdots e_q)$, trong đó $v$ là từ rỗng hoặc có chữ cuối $e_{q'}$ với $q' < q$. Khối này đưa mỗi điểm trên $k$ với $q + 2 \leq k \leq i + 1$ đến vị trí $k - 2$, và đưa mỗi $k > i + 1$ thẳng xuống dưới. Từ $v$ chỉ có các chữ $e_l$ với $l < i$, nên mọi sợi ở các vị trí lớn hơn $i + 1$ vẫn thẳng. Nếu $w$ nối $k$ và $k + 1$ với $k > q$ thì $q + 2 \leq k \leq i$, và $v$ nối hai điểm trên $k - 2$ và $k - 1$. Vậy $v$ không rỗng, và theo giả thiết quy nạp $k - 2 \leq q' < q$. Đây là một mâu thuẫn.
+*Phần 1.* Chữ cuối là chữ ở cao nhất, nên hai điểm trên thứ $q$ và thứ $q + 1$ được nối với nhau. Ta dùng quy nạp theo số khối. Viết $w = v \, (e_i \cdots e_q)$, trong đó $v$ là từ rỗng hoặc có chữ cuối $e_{q'}$ với $q' < q$. Khối này đưa mỗi điểm trên thứ $k$ với $q + 2 \leq k \leq i + 1$ đến vị trí $k - 2$, và đưa mỗi $k > i + 1$ thẳng xuống dưới. Từ $v$ chỉ có các chữ $e_l$ với $l < i$, nên mọi sợi ở các vị trí lớn hơn $i + 1$ vẫn thẳng. Nếu $w$ nối $k$ và $k + 1$ với $k > q$ thì $q + 2 \leq k \leq i$, và $v$ nối hai điểm trên thứ $k - 2$ và thứ $k - 1$. Vậy $v$ không rỗng, và theo giả thiết quy nạp $k - 2 \leq q' < q$. Đây là một mâu thuẫn.
 
-*Phần 2.* Các sợi $t + 1, \dots, n$ đi thẳng xuống dưới, nên ta xét $t$ vị trí đầu. Như trong chứng minh của @thm:rgpv-temperley-lieb, ta bỏ cung của $j$ và $j + 1$ rồi uốn sợi ở điểm dưới $t$ lên ở bên phải. Ta được một cặp ghép $d_0$ từ $t - 1$ đến $t - 1$ với $d = (d_0 \otimes 1) \, e_{t-1} \cdots e_j$. Ta khẳng định rằng từ dạng chuẩn của $d_0$ là từ rỗng hoặc có chữ cuối $e_q$ với $q < j$. Khi đó tích này là một từ dạng chuẩn, và nó là từ dạng chuẩn của $d$, vì các từ dạng chuẩn là một cơ sở. Giả sử $q \geq j$. Theo phần 1, $d_0$ nối hai điểm trên $q$ và $q + 1$. Nếu $q + 1 \leq t - 2$ thì $d$ nối hai điểm trên $q + 2$ và $q + 3$, trái với cách chọn $j$. Nếu $q + 1 = t - 1$ thì $d$ nối điểm trên $t$ với điểm dưới $t$, trái với cách chọn $t$. Khẳng định được chứng minh. Để có các khối khác, ta làm như vậy với $d_0$, cho đến khi mọi sợi đều thẳng.
+*Phần 2.* Các sợi $t + 1, \dots, n$ đi thẳng xuống dưới, nên ta xét $t$ vị trí đầu. Như trong chứng minh của @thm:rgpv-temperley-lieb, ta bỏ cung của $j$ và $j + 1$ rồi uốn sợi ở điểm dưới thứ $t$ lên ở bên phải. Ta được một cặp ghép $d_0$ từ $t - 1$ đến $t - 1$ với $d = (d_0 \otimes 1) \, e_{t-1} \cdots e_j$. Ta khẳng định rằng từ dạng chuẩn của $d_0$ là từ rỗng hoặc có chữ cuối $e_q$ với $q < j$. Khi đó tích này là một từ dạng chuẩn, và nó là từ dạng chuẩn của $d$, vì các từ dạng chuẩn là một cơ sở. Giả sử $q \geq j$. Theo phần 1, $d_0$ nối hai điểm trên thứ $q$ và thứ $q + 1$. Nếu $q + 1 \leq t - 2$ thì $d$ nối hai điểm trên thứ $q + 2$ và thứ $q + 3$, trái với cách chọn $j$. Nếu $q + 1 = t - 1$ thì $d$ nối điểm trên thứ $t$ với điểm dưới thứ $t$, trái với cách chọn $t$. Khẳng định được chứng minh. Để có các khối khác, ta làm như vậy với $d_0$, cho đến khi mọi sợi đều thẳng.
 
 *Phần 3.* Ở đây $t = 5$ và $j = 2$, nên khối cuối là $e_4 e_3 e_2$. Trong $d_0$, các điểm trên $1, 2$ được nối với nhau, các điểm dưới $2, 3$ được nối với nhau, điểm trên $3$ đi đến điểm dưới $1$, và điểm trên $4$ đi thẳng xuống dưới. Vậy $t = 3$ và $j = 1$, với khối $e_2 e_1$. Sau khối này, mọi sợi đều thẳng. Từ cần tìm là $(e_2 e_1)(e_4 e_3 e_2)$.
 :::
@@ -135,7 +135,7 @@ Giả sử $l$ chứa $\operatorname{ev}$ tại hai vị trí dưới $k$ và $k
 - Một sợi từ trên xuống ở chỉ số $u$ và một cung dưới: $\sum B_{uy} C_{ys}$ hoặc $\sum C_{rx} B_{xu}$, bằng $1$ khi hai chỉ số bằng nhau và bằng $0$ nếu không.
 - Hai sợi từ trên xuống: $B_{u u'}$, tức là một cung trên.
 
-Trong mỗi trường hợp, kết quả là thừa số của sợi mới. Ở đây $r$, $s$ và các chữ khác vừa chỉ các vị trí, vừa chỉ các chỉ số tại đó. Vậy $F$ là một hàm tử monoidal ngặt.
+Trong mỗi trường hợp, kết quả là thừa số của sợi mới. Ở đây $r$, $s$ và các chữ khác vừa ký hiệu các vị trí, vừa ký hiệu các chỉ số tại đó. Vậy $F$ là một hàm tử monoidal ngặt.
 
 *Giá trị của đường tròn.* Với $B = \begin{pmatrix} 0 & 1 \\ -q^{-1} & 0 \end{pmatrix}$, ta có $C = \begin{pmatrix} 0 & -q \\ 1 & 0 \end{pmatrix}$ và $\delta = -q - q^{-1}$.
 :::
@@ -153,7 +153,7 @@ Ngược lại, $e_i p = 0$ cho $p p = p$. Các vết của $1$, $e_i$ và $e_1 
 :::
 
 ::: solution exr:rgpv-braid-check
-Phép thử `TestBraidRelation` của gói làm điều này với các phân số chính xác. Với $\delta = -A^2 - A^{-2}$, hiệu luôn bằng $0$; với $\delta = 2$, hiệu không lần nào bằng $0$. Theo @eq:rgpv-braid-defect, quan hệ này đúng với $\delta = 2$ khi và chỉ khi $A^2 + A^{-2} + 2 = (A + A^{-1})^2 = 0$. Điều này có nghĩa là $A^2 = -1$, tức là $A = \pm i$.
+Phép kiểm thử `TestBraidRelation` của gói làm điều này với các phân số chính xác. Với $\delta = -A^2 - A^{-2}$, hiệu luôn bằng $0$; với $\delta = 2$, hiệu không lần nào bằng $0$. Theo @eq:rgpv-braid-defect, quan hệ này đúng với $\delta = 2$ khi và chỉ khi $A^2 + A^{-2} + 2 = (A + A^{-1})^2 = 0$. Điều này có nghĩa là $A^2 = -1$, tức là $A = \pm i$.
 :::
 
 ::: solution exr:rgpv-lean

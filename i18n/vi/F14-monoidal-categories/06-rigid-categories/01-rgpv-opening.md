@@ -10,7 +10,7 @@ Cho $V$ là một không gian vectơ trên $K$ với cơ sở $e_1, \dots, e_n$,
 $$ u = \sum_i e_i \otimes e^i \in V \otimes V^* . $$ {#eq:rgpv-element}
 Phần tử này có vẻ cần một cơ sở. Lấy $V = K^2$ và cơ sở mới $e'_1 = e_1$, $e'_2 = e_1 + e_2$. Cơ sở đối ngẫu của nó là $e'^1 = e^1 - e^2$, $e'^2 = e^2$, và ta có
 $$ e'_1 \otimes e'^1 + e'_2 \otimes e'^2 = e_1 \otimes e^1 - e_1 \otimes e^2 + e_1 \otimes e^2 + e_2 \otimes e^2 = u . $$
-Đây không phải là ngẫu nhiên. Qua đẳng cấu $V \otimes V^* \cong \operatorname{Hom}(V, V)$, $w \otimes f \mapsto (v \mapsto f(v) w)$, của @thm:tp-hom, phần tử $u$ trở thành ánh xạ
+Điều này không phải là ngẫu nhiên. Qua đẳng cấu $V \otimes V^* \cong \operatorname{Hom}(V, V)$, $w \otimes f \mapsto (v \mapsto f(v) w)$, của @thm:tp-hom, phần tử $u$ trở thành ánh xạ
 $$ v \mapsto \sum_i e^i(v) \, e_i = v . $$ {#eq:rgpv-expansion}
 Vậy $u$ là ánh xạ đồng nhất của $V$, được viết dưới dạng một tensor, và không có cơ sở nào tham gia vào đó.
 

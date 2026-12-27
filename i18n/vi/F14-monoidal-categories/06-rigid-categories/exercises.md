@@ -37,7 +37,7 @@ Cho $\mathcal{C}$ là một phạm trù monoidal trong đó mỗi lũy đẳng $
 :::
 
 ::: exercise exr:rgpv-representation {level=2}
-Cho $V$ là một biểu diễn hữu hạn chiều của một nhóm $G$ trên một trường $K$, với tác động $\rho$. Chứng minh rằng biểu diễn đối ngẫu $V^*$ của @def:rgal-dual là một vật đối ngẫu trái của $V$ trong $\operatorname{Rep}_K(G)$. $\rho^*(g)$ là đối tác của ánh xạ nào?
+Cho $V$ là một biểu diễn hữu hạn chiều của một nhóm $G$ trên một trường $K$, với tác động $\rho$. Chứng minh rằng biểu diễn đối ngẫu $V^*$ của @def:rgal-dual là một vật đối ngẫu trái của $V$ trong $\operatorname{Rep}_K(G)$. Ánh xạ $\rho^*(g)$ là đối tác của ánh xạ nào?
 :::
 
 ::: exercise exr:rgpv-rank {level=2}
@@ -60,9 +60,9 @@ Cho $\mathcal{C}$ là một phạm trù abel cứng với $\otimes$ cộng tính
 :::
 
 ::: exercise exr:rgpv-normal-form {level=3}
-Cho $d \neq 1$ là một cặp ghép phẳng từ $n$ đến $n$. Gọi $t$ là số lớn nhất sao cho điểm trên $t$ không được nối với điểm dưới $t$. Gọi $j$ là số lớn nhất sao cho hai điểm trên $j$ và $j + 1$ được nối với nhau.
+Cho $d \neq 1$ là một cặp ghép phẳng từ $n$ đến $n$. Gọi $t$ là số lớn nhất sao cho điểm trên thứ $t$ không được nối với điểm dưới thứ $t$. Gọi $j$ là số lớn nhất sao cho hai điểm trên thứ $j$ và thứ $j + 1$ được nối với nhau.
 
-1. Chứng minh rằng một từ dạng chuẩn có chữ cuối $e_q$ nối hai điểm trên $q$ và $q + 1$, và không nối hai điểm trên $k$ và $k + 1$ nào với $k > q$.
+1. Chứng minh rằng một từ dạng chuẩn có chữ cuối $e_q$ nối hai điểm trên thứ $q$ và thứ $q + 1$, và không nối hai điểm trên thứ $k$ và thứ $k + 1$ nào với $k > q$.
 2. Chứng minh rằng khối cuối của từ dạng chuẩn của $d$ là $e_{t-1} e_{t-2} \cdots e_j$. Làm thế nào để có các khối khác từ hình?
 3. Hãy đọc từ dạng chuẩn của cặp ghép từ $5$ đến $5$ nối các điểm trên $1, 4$ và $2, 3$, các điểm dưới $2, 3$ và $4, 5$, và nối điểm trên $5$ với điểm dưới $1$.
 :::
@@ -72,7 +72,7 @@ Cho $b(e_i, e_j) = B_{ij}$ là một dạng song tuyến tính trên $V = K^2$ v
 :::
 
 ::: exercise exr:rgpv-idempotent {level=4 source=ridoutsaintaubin2014}
-Cho $p \neq 0$ là một lũy đẳng của $\mathrm{TL}_n(\delta)$ với $e_i p = 0$ cho mọi $i$. Chứng minh rằng hệ số của $1$ trong $p$ là $1$. Với $n = 2$ và $n = 3$, hãy tìm $p$ và mọi $\delta$ mà nó tồn tại. Vết của nó khi $n = 3$ là gì?
+Cho $p \neq 0$ là một lũy đẳng của $\mathrm{TL}_n(\delta)$ với $e_i p = 0$ cho mọi $i$. Chứng minh rằng hệ số của $1$ trong $p$ là $1$. Với $n = 2$ và $n = 3$, hãy tìm $p$ và mọi $\delta$ sao cho nó tồn tại. Vết của nó khi $n = 3$ là gì?
 :::
 
 ::: exercise exr:rgpv-braid-check {level=2 compute=true}

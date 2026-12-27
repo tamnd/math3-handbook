@@ -55,7 +55,7 @@ Cho $\mathcal{C}$ là một phạm trù monoidal cứng, đồng thời là ph�
 :::
 
 ::: proof
-Vì $1_I \neq 0$ nên $I \neq 0$. Cho $i \colon U \to I$ là một đơn cấu với đối hạt nhân $q \colon I \to V$. Kế hoạch như sau. Ta chứng minh rằng một vật con $U$ của $I$ với $U \otimes U = 0$ thì bằng $0$. Sau đó ta tách $I$ thành $U$ và một phần bù. Cách chẻ này là một lũy đẳng của một trường. Ta dùng việc $\otimes$ là khớp theo mỗi biến (@prop:rgpv-exact).
+Vì $1_I \neq 0$ nên $I \neq 0$. Cho $i \colon U \to I$ là một đơn cấu với đối hạt nhân $q \colon I \to V$. Kế hoạch như sau. Ta chứng minh rằng một vật con $U$ của $I$ với $U \otimes U = 0$ thì bằng $0$. Sau đó ta chẻ $I$ thành $U$ và một phần bù. Cách chẻ này là một lũy đẳng của một trường. Ta dùng việc $\otimes$ là khớp theo mỗi biến (@prop:rgpv-exact).
 
 *Bước 1: nếu $U \otimes U = 0$ thì $U = 0$.* Cấu xạ $q \otimes 1_U \colon U \to V \otimes U$ là một toàn cấu, và $1_V \otimes i \colon V \otimes U \to V$ là một đơn cấu. Hợp thành của chúng là $q \otimes i = q \circ i = 0$. Vậy $V \otimes U = 0$. Theo dãy khớp $U \otimes U \to U \to V \otimes U \to 0$, cấu xạ $i \otimes 1_U \colon U \otimes U \to U$ là một toàn cấu. Nếu nguồn của nó là $0$ thì $U = 0$.
 
@@ -71,14 +71,14 @@ Vì $i \otimes 1_{U^*}$ là một đơn cấu nên $\operatorname{coev}_U \circ 
 Giả thiết về $\operatorname{End}(I)$ là cần thiết. Với một tích của hai trường $K \times K$, các môđun hữu hạn sinh lập thành một phạm trù abel cứng, và vật đơn vị $K \times K$ là một tổng của hai môđun đơn.
 
 ::: corollary cor:rgpv-faithful (Hàm tử khớp tới các không gian là trung thành)
-Cho $\mathcal{C}$ như trong @prop:rgpv-unit-simple, và cho $F \colon \mathcal{C} \to \mathsf{Vect}_K$ là một hàm tử monoidal mạnh khớp, trong đó $K$ là một trường nào đó. Khi đó mỗi $F(X)$ là hữu hạn chiều, $F(X) \neq 0$ khi $X \neq 0$, và $F$ là trung thành.
+Cho $\mathcal{C}$ như trong @prop:rgpv-unit-simple, và cho $F \colon \mathcal{C} \to \mathsf{Vect}_K$ là một hàm tử monoidal mạnh và khớp, trong đó $K$ là một trường nào đó. Khi đó mỗi $F(X)$ là hữu hạn chiều, $F(X) \neq 0$ khi $X \neq 0$, và $F$ là trung thành.
 :::
 
 ::: proof
 Theo @prop:rgpv-functor-dual, $F(X)$ có một vật đối ngẫu trái, nên theo @thm:rgpv-dualizable-modules nó là hữu hạn chiều. Cho $X \neq 0$. Nếu $\operatorname{ev}_X$ bằng $0$ thì $1_X = 0$ theo @eq:rgpv-zigzag. Vậy $\operatorname{ev}_X \neq 0$, và nó là một toàn cấu vì $I$ là vật đơn. Hàm tử khớp $F$ bảo toàn các toàn cấu, nên $F(X^*) \otimes F(X) \to F(I) \cong K$ là toàn ánh và $F(X) \neq 0$. Bây giờ cho $f \colon X \to Y$ khác không với ảnh $J \neq 0$. Theo tính khớp, ảnh của $F(f)$ đẳng cấu với $F(J) \neq 0$, nên $F(f) \neq 0$. Vì $F$ là cộng tính nên nó là trung thành.
 :::
 
-::: lemma lem:rgpv-length (Một hàm tử tới các không gian cho một chặn trên của độ dài)
+::: lemma lem:rgpv-length (Một hàm tử tới các không gian cho một cận trên của độ dài)
 Cho $\mathcal{A}$ là một phạm trù abel và $F \colon \mathcal{A} \to \mathsf{Vect}_K$ là một hàm tử khớp và trung thành có các giá trị hữu hạn chiều. Khi đó mỗi vật $X$ có độ dài hữu hạn, và độ dài này không quá $\dim F(X)$.
 :::
 

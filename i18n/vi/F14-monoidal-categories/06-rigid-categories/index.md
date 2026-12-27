@@ -24,7 +24,7 @@ Sau chương này, bạn có thể:
 - uốn cong và kéo thẳng các sợi trong một phép tính, và tính đối tác (mate) của một cấu xạ;
 - chứng minh rằng một phép biến đổi tự nhiên monoidal là khả nghịch trên mỗi vật có đối ngẫu;
 - chứng minh tính khớp của tích tensor, và chứng minh rằng vật đơn vị là vật đơn;
-- nhận ra một phạm trù abel có một vật sinh xạ ảnh là một phạm trù các môđun;
+- nhận ra một phạm trù abel có một vật sinh xạ ảnh như một phạm trù các môđun;
 - giải thích phép viễn tải một trạng thái lượng tử bằng một đẳng thức zigzag;
 - tính các vết và các số chiều, có dấu và với các đặc trưng;
 - viết các cặp ghép phẳng thành các từ dạng chuẩn, và kiểm tra quan hệ bện cho chúng.

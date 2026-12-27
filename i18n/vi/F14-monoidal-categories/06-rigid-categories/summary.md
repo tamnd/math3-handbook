@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Một vật đối ngẫu trái $X^*$ của $X$ được cho bởi hai chỗ quay thỏa các đẳng thức zigzag. Nó là duy nhất, sai khác đúng một đẳng cấu tương thích (@prop:rgpv-dual-unique), và nó làm cho $- \otimes X^*$ là liên hợp phải của $- \otimes X$ (@thm:rgpv-dual-adjunction).
+- Một vật đối ngẫu trái $X^*$ của $X$ được cho bởi hai chỗ quay thỏa các đẳng thức zigzag. Nó là duy nhất, sai khác đúng một đẳng cấu tương thích (@prop:rgpv-dual-unique), và nó làm cho $- \otimes X^*$ trở thành liên hợp phải của $- \otimes X$ (@thm:rgpv-dual-adjunction).
 - Mỗi cấu xạ $f \colon X \to Y$ có một đối tác $f^* \colon Y^* \to X^*$, với $(gf)^* = f^* g^*$ (@prop:rgpv-mates).
 - Một môđun trên một vành giao hoán có đối ngẫu khi và chỉ khi nó là hữu hạn sinh và xạ ảnh (@thm:rgpv-dualizable-modules). Trong phạm trù các quan hệ, mỗi tập hợp là vật đối ngẫu của chính nó (@prop:rgpv-sets-relations).
 - Một phép biến đổi tự nhiên monoidal giữa các hàm tử monoidal mạnh là khả nghịch trên mỗi vật có đối ngẫu (@thm:rgpv-transformation-iso).
