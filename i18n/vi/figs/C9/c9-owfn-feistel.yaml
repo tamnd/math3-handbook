@@ -1,2 +1,4 @@
 # The labels of figs/C9/c9-owfn-feistel.py in Vietnamese.
 'bad: two queries with the same X, or two with the same Y': 'xấu: hai truy vấn có cùng X, hoặc hai truy vấn có cùng Y'
+alt:
+  c9-owfn-feistel: "Hai nhánh nằm ngang, L ở trên và R ở dưới. Khung f1 lấy R từ nhánh dưới và cộng giá trị của nó vào nhánh trên, từ đó nhánh trên mang X. Khung f2 lấy X và cộng giá trị của nó vào nhánh dưới, từ đó nhánh dưới mang Y. Khung f3 lấy Y và cộng giá trị của nó vào nhánh trên, từ đó nhánh trên mang Z. Dưới hình có ghi rằng biến cố xấu là hai giá trị bằng nhau của X hoặc hai giá trị bằng nhau của Y."

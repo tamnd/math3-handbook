@@ -1,2 +1,4 @@
 # The labels of figs/C9/c9-owfn-goldreich-levin.py in Vietnamese.
 '48 votes for 1 and 15 votes for 0': '48 phiếu cho 1 và 15 phiếu cho 0'
+alt:
+  c9-owfn-goldreich-levin: "Một lưới 63 ô vuông gồm ba hàng, mỗi hàng 21 ô, mỗi ô ứng với một tập J khác rỗng của sáu mẫu. 48 ô được tô màu và mang phiếu 1, là giá trị đúng của bit. 15 ô để trắng và mang phiếu 0. Đa số là 1."
