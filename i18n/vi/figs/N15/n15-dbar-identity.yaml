@@ -1,0 +1,3 @@
+# The alt text of figs/N15/n15-dbar-identity.py in Vietnamese.
+alt:
+  n15-dbar-identity: "Hai thanh nằm ngang có cùng độ dài, thanh này ở trên thanh kia, mỗi thanh có hai phần. Thanh trên: một phần dài ứng với tổng của các số hạng delta_j f_j và một phần ngắn ứng với đạo hàm của f. Thanh dưới: một phần ứng với mọi đạo hàm của các hệ số và một phần được tô màu ứng với dạng Levi."

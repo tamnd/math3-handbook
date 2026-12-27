@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-chba-kolmogorov.py in Vietnamese.
+alt:
+  n23-chba-kolmogorov: "Trái: một đường cong nét liền võng xuống từ 0 tại x = -1 đến 0 tại x = 1, với điểm thấp nhất, một chấm, ở khoảng -0.56 gần x = 0.16. Một đường nằm ngang nét đứt ở độ cao -1. Phải: một đường cong nét liền cùng dạng ở giữa hai đường nằm ngang, với các chấm trên đường phía trên ở hai đầu và trên đường phía dưới ở gần x = 0.16. Một đường thẳng nét đứt đi xuống, từ phía trên trục ở đầu bên trái đến phía dưới trục ở chấm giữa và ở đầu bên phải."

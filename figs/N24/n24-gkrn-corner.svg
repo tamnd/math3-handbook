@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="318.03pt" height="149.38pt" viewBox="0 0 318.03 149.38">
 <!-- figure n24-gkrn-corner from figs/N24/n24-gkrn-corner.py, function corner; fig:gkrn-corner -->
-<metadata id="m3-figure">{"name": "n24-gkrn-corner", "source": "figs/N24/n24-gkrn-corner.py", "function": "corner", "labels": ["fig:gkrn-corner"], "sha256": "3d3dabf4b726438adf519e56ce4d463ba93cbd6cf66615494f0ff0f81658871c", "alt": "Two squares with 16 by 16 cells. Left: only the cells near the upper left corner are dark, and the shades become lighter along the diagonals until the cells are white after about ten steps. Right: a pattern like a chessboard with white cells where the sum of the indices is odd. The other cells are dark at the upper left and are still clearly shaded at the lower right. A bar at the right side gives the scale from 1 to 0.0001."}</metadata>
+<metadata id="m3-figure">{"name": "n24-gkrn-corner", "source": "figs/N24/n24-gkrn-corner.py", "function": "corner", "labels": ["fig:gkrn-corner"], "sha256": "64158ee484e98487e2b17173107780c0e083f1ae17672f4f68d83e32098ef1aa", "alt": "Two squares with 16 by 16 cells. Left: only the cells near the upper left corner are dark. The shade is the same along each rising diagonal and becomes lighter from one diagonal to the next, until the cells are white from about the tenth diagonal on. Right: a pattern like a chessboard with white cells where the sum of the indices is odd. The other cells are dark at the upper left and are still clearly shaded at the lower right. A bar at the right side gives the scale from 1 to 0.0001."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -28,7 +28,7 @@ $$ \operatorname{tr}(XYA) = \operatorname{tr}\big( X \cdot YA \big) = \operatorn
 So $\operatorname{tr} DA = \operatorname{tr} AD$, and the difference of the two traces is the same for $B$ and for $G$.
 :::
 
-This is the **trace formula for the index**. The left side of @eq:gkrn-trace-formula is an integer. The right side is the difference of two infinite sums, and it does not change if we choose another $B$. We can also read the formula as $\operatorname{ind} A = \operatorname{tr}(AB - BA)$, but the trace of a commutator is not 0 here, because $AB$ and $BA$ have no traces of their own.
+This is the **trace formula for the index**. The left side of @eq:gkrn-trace-formula is an integer. The right side is the difference of two infinite sums, and it does not change if we choose another $B$. We can also read the formula as $\operatorname{ind} A = \operatorname{tr}(AB - BA)$, but the trace of the commutator need not be 0 here, because $AB$ and $BA$ have no traces of their own.
 
 ::: pitfall pit:gkrn-finite-trace (Matrices of finite size)
 For $n \times n$ matrices $A$ and $B$ always $\operatorname{tr}(I - BA) = \operatorname{tr}(I - AB)$. So we cannot compute the index from the traces of the products of the corners $T_n(c) \, T_n(a)$ and $T_n(a) \, T_n(c)$. The two traces are equal for each $n$. Such a product differs from the identity near the first row *and* near the last row. In the limit $n \to \infty$ only the error near the first row belongs to the operators on $H^2$. We must compute the products of the infinite matrices first, and take the trace after that.
@@ -47,7 +47,7 @@ Let $a \in C(\mathbb{T})$ have no zero, and let $\sum_{k \in \mathbb{Z}} |k| \, 
 ::: proof
 Let $f \in L^2(\mathbb{T})$. The function $z \mapsto f(e^{it} z) - f(z)$ has the coefficients $(e^{ikt} - 1) f_k$. For $k \ge 1$ we have $\frac{e^{ikt} - 1}{e^{it} - 1} = 1 + e^{it} + \dots + e^{i(k-1)t}$, and by Parseval's identity the mean of its square modulus over $t$ is $k$. For $k \le -1$ it is $|k|$ by conjugation. So
 $$ \frac{1}{2\pi} \int_0^{2\pi} \frac{1}{|e^{it} - 1|^2} \int_{\mathbb{T}} |f(e^{it} z) - f(z)|^2 \, dm(z) \, dt = \sum_{k \in \mathbb{Z}} |k| \, |f_k|^2 , $$ {#eq:gkrn-half-derivative}
-where both sides can be $\infty$. All terms are positive, so we may exchange sum and integral.
+where both sides can be $\infty$. All terms are nonnegative, so we may exchange sum and integral.
 
 Let $\delta = \min |a| > 0$. Then $|c(x) - c(y)| = \frac{|a(y) - a(x)|}{|a(x) a(y)|} \le \delta^{-2} |a(x) - a(y)|$. So the left side of @eq:gkrn-half-derivative for $f = c$ is at most $\delta^{-4}$ times the left side for $f = a$, and this is finite.
 :::
