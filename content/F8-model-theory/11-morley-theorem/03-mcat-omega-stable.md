@@ -20,7 +20,7 @@ Suppose that $T$ is not ω-stable. By @def:morr-omega-stable there are a model $
 
 The proof uses that $\kappa$ is uncountable at one point: the set of the realizations $c_\xi$ must fit into a model of size $\kappa$. For $\kappa = \aleph_0$ the statement is false. The theory of dense orders is $\aleph_0$-categorical and not ω-stable.
 
-::: example ex:mcat-not-stable (Two theories that are nowhere categorical above ℵ₀)
+::: example ex:mcat-not-stable (Two theories with too many types)
 
 1. *Dense orders.* There are $2^{\aleph_0}$ types over $\mathbb{Q}$ (@ex:morr-stable-examples). So $\operatorname{DLO}$ is not $\kappa$-categorical for any uncountable $\kappa$. This agrees with the last row of @fig:mcat-opening, and this time no two orders had to be built by hand.
 2. *The group $(\mathbb{Z}, +)$.* For a set $P$ of primes consider the formulas $\exists y \, (x = p y)$ for $p \in P$ and $\neg \exists y \, (x = p y)$ for the primes $p \notin P$. Here $p y$ is the sum $y + \dots + y$ with $p$ terms. Any finitely many of them have a common solution in $\mathbb{Z}$, the product of the finitely many $p \in P$ that occur. So for each $P$ there is a type in $S_1(\emptyset)$ with these formulas, and $\lvert S_1(\emptyset) \rvert = 2^{\aleph_0}$. Hence $\operatorname{Th}(\mathbb{Z}, +)$ is not $\kappa$-categorical for any uncountable $\kappa$.
