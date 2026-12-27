@@ -1,0 +1,5 @@
+# The labels of figs/F8/f8-omin-definition.py in Vietnamese.
+'allowed': 'được phép'
+'not allowed': 'không được phép'
+alt:
+  f8-omin-definition: "Bốn đường thẳng nằm ngang, đường này ở dưới đường kia. Trên đường thứ nhất có một khoảng mở và một điểm. Trên đường thứ hai có hai khoảng, và khoảng bên phải kéo dài vô tận. Trên đường thứ ba có ba điểm. Trên đường thứ tư có các điểm tới ngày càng gần một chỗ ở bên trái. Ba đường đầu được đánh dấu “được phép”, và đường thứ tư được đánh dấu “không được phép”."

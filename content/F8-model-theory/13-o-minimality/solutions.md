@@ -86,7 +86,7 @@ Let $f(x) = 0$ for $x \leq 0$, $f(x) = x$ for $0 < x < 1$ and $f(x) = 1$ for $x 
 ::: solution exr:omin-circle-bijection
 For $0 \leq t < \frac{1}{2}$ let $x = 1 - 4t$ and $h(t) = (x, \sqrt{1 - x^2})$. For $\frac{1}{2} \leq t < 1$ let $x = 4t - 3$ and $h(t) = (x, -\sqrt{1 - x^2})$. In the first case $x$ runs once through $(-1, 1]$, and we get the upper half of the circle with $(1, 0)$ and without $(-1, 0)$. In the second case $x$ runs once through $[-1, 1)$, and we get the lower half with $(-1, 0)$ and without $(1, 0)$. So $h$ is a bijection onto the circle. It is definable in the ordered field.
 
-It is continuous. At $t = \frac{1}{2}$ both formulas have the limit $(-1, 0)$. The inverse is not continuous at $(1, 0)$: for $t \to 1$ the point $h(t)$ converges to $(1, 0) = h(0)$, but $t$ does not converge to $0$. No other bijection has both properties. Without the point $\frac{1}{2}$ the set $[0, 1)$ is not connected, and the circle without one point is connected.
+It is continuous. At $t = \frac{1}{2}$ both formulas have the limit $(-1, 0)$. The inverse is not continuous at $(1, 0)$: for $t \to 1$ the point $h(t)$ converges to $(1, 0) = h(0)$, but $t$ does not converge to $0$. No other bijection is continuous with a continuous inverse either. Without the point $\frac{1}{2}$ the set $[0, 1)$ is not connected, and the circle without one point is connected.
 :::
 
 ::: solution exr:omin-inverse
