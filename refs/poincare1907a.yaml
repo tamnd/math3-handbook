@@ -1,0 +1,14 @@
+key: poincare1907a
+type: article
+authors: [Henri Poincaré]
+title: Les fonctions analytiques de deux variables et la représentation conforme
+journal: Rendiconti del Circolo Matematico di Palermo
+volume: 23
+year: 1907
+pages: 185-220
+doi: 10.1007/BF03013518
+url: https://zenodo.org/record/2037590
+publisher: Springer
+language: French
+open: true
+note: Poincaré asks when two domains of the space of two complex variables can be mapped to each other by analytic functions. He finds the group of the transformations that keep the unit sphere.
