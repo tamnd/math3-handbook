@@ -1,7 +1,7 @@
 ---
 title: "Không có bất biến địa phương"
 source: content/G16-symplectic-geometry/08-contact-manifolds/04-cntc-darboux.md
-source_hash: "00000000"
+source_hash: "9023702a"
 translator: agent
 reviewed_by: ""
 ---

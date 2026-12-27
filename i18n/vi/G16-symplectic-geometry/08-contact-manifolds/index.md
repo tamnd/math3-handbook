@@ -1,7 +1,7 @@
 ---
 title: "Đa tạp tiếp xúc và định lý Gray"
 source: content/G16-symplectic-geometry/08-contact-manifolds/index.md
-source_hash: "00000000"
+source_hash: "69fd2cae"
 translator: agent
 reviewed_by: ""
 ---

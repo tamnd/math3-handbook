@@ -1,7 +1,7 @@
 ---
 title: "Các đường cong Legendre"
 source: content/G16-symplectic-geometry/08-contact-manifolds/06-cntc-legendrian.md
-source_hash: "00000000"
+source_hash: "ca4bdee7"
 translator: agent
 reviewed_by: ""
 ---

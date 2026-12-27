@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G16-symplectic-geometry/08-contact-manifolds/summary.md
-source_hash: "00000000"
+source_hash: "33d17248"
 translator: agent
 reviewed_by: ""
 ---

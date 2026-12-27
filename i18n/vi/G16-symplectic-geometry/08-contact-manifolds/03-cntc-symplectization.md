@@ -1,7 +1,7 @@
 ---
 title: "Giữa tiếp xúc và symplectic"
 source: content/G16-symplectic-geometry/08-contact-manifolds/03-cntc-symplectization.md
-source_hash: "00000000"
+source_hash: "4d43d384"
 translator: agent
 reviewed_by: ""
 ---

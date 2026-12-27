@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G16-symplectic-geometry/08-contact-manifolds/notes.md
-source_hash: "00000000"
+source_hash: "319cd352"
 translator: agent
 reviewed_by: ""
 ---

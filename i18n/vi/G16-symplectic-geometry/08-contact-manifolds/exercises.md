@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G16-symplectic-geometry/08-contact-manifolds/exercises.md
-source_hash: "00000000"
+source_hash: "b3d96c26"
 translator: agent
 reviewed_by: ""
 ---

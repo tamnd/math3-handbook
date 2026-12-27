@@ -1,7 +1,7 @@
 ---
 title: "Định lý Gray"
 source: content/G16-symplectic-geometry/08-contact-manifolds/05-cntc-gray.md
-source_hash: "00000000"
+source_hash: "406589b3"
 translator: agent
 reviewed_by: ""
 ---

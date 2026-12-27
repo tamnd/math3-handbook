@@ -1,7 +1,7 @@
 ---
 title: "Hai loại cấu trúc tiếp xúc"
 source: content/G16-symplectic-geometry/08-contact-manifolds/07-cntc-overtwisted.md
-source_hash: "00000000"
+source_hash: "a936e65d"
 translator: agent
 reviewed_by: ""
 ---

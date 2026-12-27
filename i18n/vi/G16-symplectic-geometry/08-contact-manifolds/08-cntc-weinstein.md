@@ -1,7 +1,7 @@
 ---
 title: "Giả thuyết Weinstein"
 source: content/G16-symplectic-geometry/08-contact-manifolds/08-cntc-weinstein.md
-source_hash: "00000000"
+source_hash: "92f9297c"
 translator: agent
 reviewed_by: ""
 ---
