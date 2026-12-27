@@ -6707,6 +6707,8 @@ Words that need a choice:
 | budget (of a sequence of codes); dominate (of functions); sum law | hạn mức; trội hơn; luật tổng |
 | slow-growing hierarchy; to diagonalize over a list | hệ thống phân cấp tăng chậm; lấy đường chéo của một danh sách |
 | false path | đường đi qua các công thức sai, in short "đường đi sai" |
+| code number; first difference (of two codes); stage of a battle; to cut a head | mã số; chỗ sai khác đầu tiên (của hai mã), in the plural các chỗ sai khác; giai đoạn của trận đấu; chặt một đầu |
+| hereditary base; hereditary representation; copy of a branch | cơ số di truyền; biểu diễn di truyền; bản sao của một nhánh |
 
 Terms that the plan homes, by chapter:
 
