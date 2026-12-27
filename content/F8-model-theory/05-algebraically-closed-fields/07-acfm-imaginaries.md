@@ -7,8 +7,8 @@ Chapter 1 added imaginary elements, the classes of definable equivalence relatio
 ## Finite sets
 
 For $x \in K^n$ and new variables $u = (u_1, \dots, u_n)$ write $x \cdot u = x_1 u_1 + \dots + x_n u_n$. For a finite set $F \subseteq K^n$ with $k$ elements let
-$$ P_F(t, u) = \prod_{a \in F} (t - a \cdot u) \in K[t, u_1, \dots, u_n] . $$
-This polynomial is homogeneous of degree $k$, and it is monic of degree $k$ in $t$. Fix a list of the monomials of degree $k$ in $t, u_1, \dots, u_n$ other than $t^k$. Let $d_F$ be the tuple of the coefficients of $P_F$ at these monomials. For a tuple $w$ of the same length let $W_w$ be $t^k$ plus the sum of the monomials of the list with the coefficients $w$.
+$$ G_F(t, u) = \prod_{a \in F} (t - a \cdot u) \in K[t, u_1, \dots, u_n] . $$
+This polynomial is homogeneous of degree $k$, and it is monic of degree $k$ in $t$. Fix a list of the monomials of degree $k$ in $t, u_1, \dots, u_n$ other than $t^k$. Let $d_F$ be the tuple of the coefficients of $G_F$ at these monomials. For a tuple $w$ of the same length let $W_w$ be $t^k$ plus the sum of the monomials of the list with the coefficients $w$.
 
 Let $\psi_{n, k}(x, w)$ say that $W_w(x \cdot u, u) = 0$ as a polynomial in $u$. When we expand $W_w(x \cdot u, u)$, each coefficient is an integer polynomial in $x$ and $w$. So $\psi_{n, k}$ is a conjunction of equations without parameters.
 
@@ -26,13 +26,13 @@ By the factor theorem over the ring $K[u]$ (@prop:pring-factor-theorem), $\psi_{
 Let $y_1, \dots, y_j$ be different points of $\psi_{n, k}(K, w)$. We show by induction on $i \leq j$ that $W_w = (t - y_1 \cdot u) \cdots (t - y_i \cdot u) V_i$ for a polynomial $V_i$ that is monic of degree $k - i$ in $t$. For $i = 0$ take $V_0 = W_w$. Let $W_w = (t - y_1 \cdot u) \cdots (t - y_i \cdot u) V_i$ and put $t = y_{i + 1} \cdot u$. The left side becomes $0$, and the first $i$ factors become nonzero elements of $K[u]$. So $V_i(y_{i + 1} \cdot u, u) = 0$, and $t - y_{i + 1} \cdot u$ divides $V_i$ with a monic quotient $V_{i + 1}$.
 
 1. A monic polynomial in $t$ has a degree $k - j \geq 0$, so $j \leq k$.
-2. For $a \in F$ the polynomial $t - a \cdot u$ divides $W_{d_F} = P_F$. For $x \notin F$, $P_F(x \cdot u, u) = \prod_{a \in F} (x - a) \cdot u \neq 0$, since each factor is nonzero in the domain $K[u]$. So $\psi_{n, k}(K, d_F) = F$. If $\psi_{n, k}(K, w) \supseteq F$, take the $y_i$ to be the $k$ points of $F$. Then $W_w = P_F V_k$ with $V_k$ monic of degree $0$ in $t$, so $V_k = 1$ and $w = d_F$.
+2. For $a \in F$ the polynomial $t - a \cdot u$ divides $W_{d_F} = G_F$. For $x \notin F$, $G_F(x \cdot u, u) = \prod_{a \in F} (x - a) \cdot u \neq 0$, since each factor is nonzero in the domain $K[u]$. So $\psi_{n, k}(K, d_F) = F$. If $\psi_{n, k}(K, w) \supseteq F$, take the $y_i$ to be the $k$ points of $F$. Then $W_w = G_F V_k$ with $V_k$ monic of degree $0$ in $t$, so $V_k = 1$ and $w = d_F$.
 3. The relation $E$ is an equivalence relation without parameters, and the class $X$ of a list of $F$ is the set of all $k$-tuples of different points of $F$. Let $\psi'(x_1, \dots, x_k, w)$ be $\bigwedge_i \psi_{n, k}(x_i, w) \wedge \bigwedge_{i < j} x_i \neq x_j$. By part 2, $\psi'(K, d_F) = X$. If $\psi'(K, w) = X$, then $\psi_{n, k}(K, w) \supseteq F$, so $w = d_F$. So $d_F$ is a code by @lem:mstr-codes.
 :::
 
 ::: example ex:acfm-code (A code of three points)
 For $F = \{(0, 1), (1, 0), (1, 1)\}$ in $K^2$,
-$$ P_F = t^3 - 2 t^2 u_1 - 2 t^2 u_2 + t u_1^2 + 3 t u_1 u_2 + t u_2^2 - u_1^2 u_2 - u_1 u_2^2 . $$
+$$ G_F = t^3 - 2 t^2 u_1 - 2 t^2 u_2 + t u_1^2 + 3 t u_1 u_2 + t u_2^2 - u_1^2 u_2 - u_1 u_2^2 . $$
 The code lists these coefficients, with $0$ at the monomials $u_1^3$ and $u_2^3$. For one variable the code of $\{a_1, \dots, a_k\}$ is the tuple of the coefficients of $\prod_i (t - a_i u_1)$. These are the values of the elementary symmetric polynomials, up to sign, so for $k = 2$ we get back $(a + b, ab)$ of @ex:mstr-codes-field.
 :::
 
@@ -69,7 +69,7 @@ By part 2 of @lem:acfm-finite-sets, $d$ is the only real tuple $w$ such that $\p
 The proof does not code $X$ itself, which can be infinite. It finds a finite set over $e$ inside $X$, and $e$ is the class of each of its points. Elimination enters twice: in @cor:acfm-line for the lemma, and in @thm:acfm-closure for the infinite set $Q$.
 
 ::: example ex:acfm-imaginary-square (A class with no point over its code)
-Let the characteristic of $K$ be other than $2$, and let $x \mathrel{E} y$ say $x^2 = y^2$. For $a \neq 0$ the class of $a$ is $\{a, -a\}$, and the proof gives $P_F = t^2 - a^2 u_1^2$ with the code $(0, -a^2)$. In $\mathbb{C}$ with $a = i$ the code is $(0, 1)$, which is in $\operatorname{dcl}(\emptyset)$, and $\pm i$ are not. So the class need not have a point in $\operatorname{dcl}(e)$, and the proof must use $\operatorname{acl}(e)$.
+Let the characteristic of $K$ be other than $2$, and let $x \mathrel{E} y$ say $x^2 = y^2$. For $a \neq 0$ the class of $a$ is $\{a, -a\}$, and the proof gives $G_F = t^2 - a^2 u_1^2$ with the code $(0, -a^2)$. In $\mathbb{C}$ with $a = i$ the code is $(0, 1)$, which is in $\operatorname{dcl}(\emptyset)$, and $\pm i$ are not. So the class need not have a point in $\operatorname{dcl}(e)$, and the proof must use $\operatorname{acl}(e)$.
 :::
 
 ::: check chk:acfm-imaginaries

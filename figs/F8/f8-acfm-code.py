@@ -1,7 +1,7 @@
 """F8, Chapter 5, fig:acfm-code. The three points of ex:acfm-code and the lines t = a_1 u_1 + a_2 of their factors.
 
 The program multiplies the three factors t - a_1 u_1 - a_2 u_2 with exact integers and checks the coefficients of the
-polynomial P_F of the example. It checks that each line passes through the value of its factor at u_2 = 1, and that a
+polynomial G_F of the example. It checks that each line passes through the value of its factor at u_2 = 1, and that a
 reordering of the points gives the same polynomial.
 """
 

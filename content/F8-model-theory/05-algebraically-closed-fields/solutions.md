@@ -41,7 +41,7 @@ title: Solutions
 :::
 
 ::: answer chk:acfm-imaginaries
-1. $P_F = (t - u_1 - 2 u_2)(t - 3 u_1 - 4 u_2) = t^2 - 4 t u_1 - 6 t u_2 + 3 u_1^2 + 10 u_1 u_2 + 8 u_2^2$. So $d_F = (-4, -6, 3, 10, 8)$.
+1. $G_F = (t - u_1 - 2 u_2)(t - 3 u_1 - 4 u_2) = t^2 - 4 t u_1 - 6 t u_2 + 3 u_1^2 + 10 u_1 u_2 + 8 u_2^2$. So $d_F = (-4, -6, 3, 10, 8)$.
 2. The element $a_1 - a_2$. The class is $\{(y_1, y_2) : y_1 - y_2 = a_1 - a_2\}$, so it is defined over $a_1 - a_2$. Two classes with the same difference are equal, so no other element defines it in this way.
 3. In the case $n = 1$: a definable subset of $K$ is finite or cofinite by @cor:acfm-line. The proof also uses that the algebraically closed field $Q$ is infinite and equal to $\operatorname{acl}(\emptyset)$.
 :::
