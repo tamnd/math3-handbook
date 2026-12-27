@@ -42,7 +42,7 @@ The edges of the trees join outer and inner nodes, so they stay tight. The edges
 2. $\varepsilon \le$ half of the slack of each edge between two different outer nodes;
 3. $\varepsilon \le y_B$ for each inner blossom $B$, since the width of a moat is not negative.
 
-Single vertices give no limit, because $y_v$ is free. We take the largest $\varepsilon$ that is allowed. It can be 0. Then one of the limits is reached, and something new is possible. This is marked with the edge numbers 1 and 2 in @fig:wmat-dual-change.
+Single vertices give no limit, because $y_v$ is free. We take the largest $\varepsilon$ that is allowed. It can be 0. Then one of the limits is reached, and something new is possible.
 
 ## The four events
 
@@ -96,7 +96,7 @@ In phase 2 the vertices $a, d, e, f$ are free. After the first round $c$ is inne
 In phase 3 only $d$ and $f$ are free. The edge $ad$ makes $B$ inner and $e$ outer. The moat of $B$ has the width $1/2$, and the next change uses it up. The parent edge ends in $p = a$, and the edge of the matching in $q = b$. The way with an even number of edges is $a, c, b$. So $a$ is inner, $c$ is outer, and $b$ is inner. Now $c$ is outer, and $cf$ can become tight. The path $f, c, a, d$ gives the matching $ad$, $be$, $cf$ with the cost 17. The sum of the variables in the last row is also 17.
 :::
 
-This graph has only one perfect matching, since $d$, $e$ and $f$ have one neighbor each. The algorithm does not know this. It has to open the blossom, since the inner node $B$ hides the vertex $c$ that it needs for $cf$.
+This graph has only one perfect matching, since $d$, $e$ and $f$ have one neighbor each. But the algorithm has to open the blossom, since the inner node $B$ hides the vertex $c$ that it needs for $cf$.
 
 ::: pitfall pit:wmat-inner-vertices (Which variables change)
 Let $B$ be an inner blossom. Then $y_B$ falls by $\varepsilon$, and the variables $y_v$ of the vertices in $B$ do *not* change. If you change them too, the edges on the cycle of $B$ are no longer tight, and you cannot open $B$ later.

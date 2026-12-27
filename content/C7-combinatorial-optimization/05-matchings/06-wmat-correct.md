@@ -59,13 +59,13 @@ The change of $y$ is allowed for each $\varepsilon > 0$ here. The value changes 
 *The time.* The program has a table with the outermost node of each vertex and a table with the slack of each edge. One round looks once at each edge to find $\varepsilon$, once more to change the slacks, and once at each node. An event changes labels and the table of the outermost nodes, which is $O(n)$. So a round takes $O(n + m)$ steps, and there are $O(n^2)$ rounds. Without isolated vertices we have $n \le 2m$.
 :::
 
-The theorem has several known results inside it. If all costs are 0, the first answer is a perfect matching and the second one is a set $A$ as in Tutte's theorem. So the proof shows Tutte's theorem once more. If the graph is bipartite, there are no blossoms, since an edge between two outer nodes of one tree would close an odd cycle. Then the theorem is @thm:wmat-egervary, but the Hungarian method grows one tree at a time.
+If all costs are 0, the first answer is a perfect matching and the second one is a set $A$ as in Tutte's theorem. So the proof shows Tutte's theorem once more. If the graph is bipartite, there are no blossoms, since an edge between two outer nodes of one tree would close an odd cycle. Then the theorem is @thm:wmat-egervary, but the Hungarian method grows one tree at a time.
 
 The theorem also says that the matching program @eq:wmat-primal has an optimal solution with entries 0 and 1, for each cost vector $c$ for which a perfect matching exists. Chapter 6 uses this to describe all perfect matchings by linear inequalities.
 
 ## Halves
 
-In the run by hand all numbers were multiples of $1/2$. This is no accident.
+In the run by hand all numbers were multiples of $1/2$, and there is a reason.
 
 ::: proposition prop:wmat-half-integral (Half-integral dual solutions) {lean="none: the proof follows the steps of the algorithm"}
 Let all costs be integers. Then all variables $y_v$ and $y_S$ are multiples of $\frac12$ at each step of @alg:wmat-weighted-blossom. So if $G$ has a perfect matching, there is an optimal dual solution in which each $y_v$ and each $y_S$ is a multiple of $\frac12$.

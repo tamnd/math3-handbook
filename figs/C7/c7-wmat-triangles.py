@@ -6,7 +6,7 @@ matching. The picture is not to scale."""
 
 from fractions import Fraction as Q
 from itertools import combinations
-from math import atan2, cos, hypot, pi, sin
+from math import cos, hypot, pi, sin
 
 from mhb.figlib import FULL, figure, tint
 
@@ -19,10 +19,10 @@ assert all(2 * Y + (MOAT if (p[0] in S) != (p[1] in S) else 0) <= k for p, k in 
 M = [("a", "b"), ("c", "d"), ("e", "f")]
 assert sum(COST[p] for p in M) == 12 == 6 * Y + MOAT
 
-ALT = ("Two panels with the triangles a, b, c and d, e, f. Left: the six edges of the triangles are solid and have the number 1/2, "
-       "and the nine edges between the triangles are dotted. Right: around each vertex there is a gray disk, and the disks of a "
-       "triangle touch. A light ring with a dashed border surrounds the three disks of a, b and c. The edges ab, cd and ef are "
-       "thick, and cd crosses the ring.")
+ALT = ("Two panels with the triangles a, b, c and d, e, f. Left: the six edges of the triangles are solid, with the number 1/2 at "
+       "ab and at ef, and the nine edges between the triangles are dotted. Right: around each vertex there is a gray disk, and the "
+       "disks of a triangle touch. A light ring with a dashed border surrounds the three disks of a, b and c. The edges ab, cd and "
+       "ef are thick, and cd crosses the ring.")
 H = 3 ** 0.5 / 2
 AT = {"a": (0, 0.5), "b": (0, -0.5), "c": (H, 0), "d": (4.4, 0), "e": (4.4 + H, 0.5), "f": (4.4 + H, -0.5)}
 POS = {"a": "above", "b": "below", "c": "below", "d": "below", "e": "above", "f": "below"}
@@ -52,10 +52,8 @@ def triangles(a, b):
         if x:
             u, v = AT[p[0]], AT[p[1]]
             a.segment(u, v, color="accent", width=1.4)
-            g = [(AT[t][0] * 1.0, AT[t][1]) for t in (S if p[0] in S else "def")]
-            m, z = ((u[0] + v[0]) / 2, (u[1] + v[1]) / 2), (sum(t[0] for t in g) / 3, sum(t[1] for t in g) / 3)
-            t = atan2(m[1] - z[1], m[0] - z[0])
-            a.label((m[0] + 0.27 * cos(t), m[1] + 0.30 * sin(t)), r"\frac12", pos="center", size="scriptsize")
+    for x in (-0.27, 4.4 + H + 0.27):
+        a.label((x, 0), r"\frac12", pos="center", size="scriptsize")
     pts, w = [AT[v] for v in S], 0.7
     for p in pts:
         b.circle(p, 0.5 + w, color=None, fill=tint("accent", 0.88))

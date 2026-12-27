@@ -38,6 +38,8 @@ def postman(c):
         p, q = TOWN[r[0]], TOWN[r[1]]
         length = ((q[0] - p[0]) ** 2 + (q[1] - p[1]) ** 2) ** 0.5
         shift = 0.0 if USE[r] == 1 else 0.17 if seen[r] == 0 else -0.17
+        if r == "AH":
+            shift += 0.17
         n = (-(q[1] - p[1]) / length * shift, (q[0] - p[0]) / length * shift)
         p, q = TOWN[a], TOWN[b]
         u = ((q[0] - p[0]) / length, (q[1] - p[1]) / length)

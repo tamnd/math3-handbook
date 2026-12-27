@@ -194,6 +194,47 @@ For the picture draw a circle around each point first, and then the moats from t
 For an odd set $S$ there is a $v \in S$ with $f(v) \notin S$, since otherwise $f$ would put the elements of $S$ into pairs. Then the terms of $v$ and of $f(v)$ both contain $z_S$. So each set gives at least $2 z_S$ to the sum over all $v$. The sum over $v$ counts each edge of the matching twice, and this is the reason for the factor 2.
 
 ```lean
-LEANBODY
+import Mathlib
+
+open Finset
+
+variable {V : Type*} [DecidableEq V]
+
+/-- A perfect matching leaves each odd set at least once. -/
+theorem exists_crossing (f : V → V) (hf : ∀ v, f (f v) = v) (h0 : ∀ v, f v ≠ v)
+    (S : Finset V) (hS : Odd S.card) : ∃ v ∈ S, f v ∉ S := by
+  by_contra! h
+  have h2 : ∑ _v ∈ S, (1 : ZMod 2) = 0 :=
+    Finset.sum_involution (fun v _ => f v) (fun _ _ => by decide)
+      (fun v _ _ => h0 v) (fun v hv => h v hv) (fun v _ => hf v)
+  rw [Finset.sum_const, nsmul_one, ZMod.natCast_eq_zero_iff_even] at h2
+  exact (Nat.not_even_iff_odd.mpr hS) h2
+
+theorem weak_duality [Fintype V] (f : V → V) (hf : ∀ v, f (f v) = v) (h0 : ∀ v, f v ≠ v)
+    (c : V → V → ℝ) (y : V → ℝ) (O : Finset (Finset V)) (hO : ∀ S ∈ O, Odd S.card)
+    (z : Finset V → ℝ) (hz : ∀ S ∈ O, 0 ≤ z S)
+    (h : ∀ v, y v + y (f v) + ∑ S ∈ O, (if (v ∈ S ↔ f v ∈ S) then 0 else z S)
+      ≤ c v (f v)) :
+    2 * (∑ v, y v + ∑ S ∈ O, z S) ≤ ∑ v, c v (f v) := by
+  have hy : ∑ v, y (f v) = ∑ v, y v :=
+    Equiv.sum_comp (Function.Involutive.toPerm f hf) y
+  have hS : ∀ S ∈ O, 2 * z S ≤ ∑ v, (if (v ∈ S ↔ f v ∈ S) then 0 else z S) := by
+    intro S hS
+    obtain ⟨v, hv, hfv⟩ := exists_crossing f hf h0 S (hO S hS)
+    have hsub : ∑ w ∈ ({v, f v} : Finset V), (if (w ∈ S ↔ f w ∈ S) then 0 else z S)
+        ≤ ∑ w, (if (w ∈ S ↔ f w ∈ S) then 0 else z S) := by
+      apply Finset.sum_le_sum_of_subset_of_nonneg (Finset.subset_univ _)
+      intro w _ _
+      split_ifs
+      · exact le_rfl
+      · exact hz S hS
+    rw [Finset.sum_pair (h0 v).symm] at hsub
+    simp only [hf, hv, hfv, true_iff, iff_true, ite_false] at hsub
+    linarith
+  have hsum := Finset.sum_le_sum fun v (_ : v ∈ univ) => h v
+  rw [Finset.sum_add_distrib, Finset.sum_add_distrib, hy, Finset.sum_comm] at hsum
+  have := Finset.sum_le_sum hS
+  rw [← Finset.mul_sum] at this
+  linarith
 ```
 :::

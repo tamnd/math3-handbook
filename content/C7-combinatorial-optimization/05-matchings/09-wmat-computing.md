@@ -73,7 +73,7 @@ The next table shows runs for random points in a square with the side 1000. Each
 | 80 | 2819 | 146 | 23 | 1 | 22 | 308 |
 | 160 | 3920 | 368 | 33 | 2 | 30 | 377.5 |
 
-The theorem allows $\frac{n}{2} \cdot \frac{3n}{2}$ rounds, which is 19200 for $n = 160$. The program needed 368. Expansions are rare in these runs. They are still necessary, as the example in Section 5.5 shows. The moats have only a small part of the dual value. But without them there would be no proof that the matching is a cheapest one.
+The theorem allows $\frac{n}{2} \cdot \frac{3n}{2}$ rounds, which is 19200 for $n = 160$. The program needed 368. Expansions are rare here, but the example in Section 5.5 needs one. The moats have only a small part of the dual value. But without them there would be no proof that the matching is a cheapest one.
 
 ## Faster algorithms
 

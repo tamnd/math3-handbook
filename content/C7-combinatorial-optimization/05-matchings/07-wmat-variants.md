@@ -6,7 +6,7 @@ A matching does not have to cover all vertices. Suppose that each edge has a wei
 
 ## The largest weight
 
-Take a triangle with the weight 2 on each edge. A matching has at most one edge, so the largest weight is 2. For an upper bound with numbers at the vertices we need $Y_u + Y_v \ge 2$ for each edge. The best choice is $Y_v = 1$ with the sum 3. Again the vertices do not see that three is odd. A matching has at most one edge inside the triangle, and at most $(\lvert S \rvert - 1)/2$ edges inside an odd set $S$. So we give $S$ a number $z_S \ge 0$ that helps each edge *inside* $S$ and is paid $(\lvert S \rvert - 1)/2$ times. In the triangle $z_S = 2$ and $Y_v = 0$ prove the bound 2.
+Take a triangle with the weight 2 on each edge. A matching has at most one edge, so the largest weight is 2. For an upper bound with numbers at the vertices we need $Y_u + Y_v \ge 2$ for each edge. The best choice is $Y_v = 1$ with the sum 3. A matching has at most one edge inside the triangle, and at most $(\lvert S \rvert - 1)/2$ edges inside an odd set $S$. So we give $S$ a number $z_S \ge 0$ that helps each edge *inside* $S$ and is paid $(\lvert S \rvert - 1)/2$ times. In the triangle $z_S = 2$ and $Y_v = 0$ prove the bound 2.
 
 ::: corollary cor:wmat-max-weight (Matchings of the largest weight) {lean="none: Mathlib has no matchings with weights"}
 Let $G = (V, E)$ be a graph without loops, with real weights $w$, and let $\mathcal{O}$ be the family of the odd sets as in @def:wmat-dual. Then

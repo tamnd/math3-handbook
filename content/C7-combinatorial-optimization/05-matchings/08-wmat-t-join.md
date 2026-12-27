@@ -17,7 +17,7 @@ Let $G = (V, E)$ be a graph and $T \subseteq V$. A set $J \subseteq E$ is a **T-
 Two examples are already known. The edges of a path from $s$ to $t \ne s$ are a $T$-join for $T = \{s, t\}$. A perfect matching is a $T$-join for $T = V$. The empty set is a $T$-join for $T = \emptyset$, and so is each cycle.
 
 ::: figure fig:wmat-t-join {fig=c7-wmat-t-join width=0.8}
-A $T$-join in a grid, drawn thick. The four filled squares are the vertices of $T$. The $T$-join consists of a solid path, a dashed path and a dotted cycle, without common edges. A path may go through a vertex of the other path or of the cycle.
+A $T$-join in a grid, drawn thick. The four filled squares are the vertices of $T$. The $T$-join consists of a solid path, a dashed path and a dotted cycle, without common edges.
 :::
 
 We write $X \mathbin{\triangle} Y$ for the set of all elements that are in exactly one of the sets $X$ and $Y$. We use one rule again and again:
