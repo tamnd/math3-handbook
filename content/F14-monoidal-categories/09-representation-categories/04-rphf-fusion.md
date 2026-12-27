@@ -44,18 +44,6 @@ func (t Table) Multiplicities(chi []int) []int {
     }
     return m
 }
-
-// Power returns the multiplicities in the n-th tensor power of V_k.
-func (t Table) Power(k, n int) []int {
-    chi := make([]int, len(t.Size))
-    for c := range chi {
-        chi[c] = 1
-        for range n {
-            chi[c] *= t.Chi[k][c]
-        }
-    }
-    return t.Multiplicities(chi)
-}
 ```
 
 ## The ring and the character table

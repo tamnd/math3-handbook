@@ -18,7 +18,7 @@ The name comes from the dual algebra. A left integral of $H^*$ is a linear form 
 $$ \sum h_1 \lambda(h_2) = \lambda(h) 1 \qquad (h \in H) . $$ {#eq:rphf-haar}
 For $H = K^G$ write $(L_a h)(b) = h(ab)$. Then @eq:rphf-haar says $\lambda(L_a h) = \lambda(h)$ for all $a \in G$. So $\lambda$ is a multiple of $h \mapsto \sum_{g} h(g)$, an integral over $G$ that is invariant under translation.
 
-Is there always an integral, and is it unique up to a factor? The definition gives $n^2$ linear equations for $n$ unknown numbers, so we cannot expect a solution just by counting. We use a structure theorem.
+Is there always an integral, and is it unique up to a factor? For $\dim H = n$ the definition gives $n^2$ linear equations for $n$ unknown numbers, so a count of equations does not help. We use a structure theorem.
 
 ## Hopf modules
 

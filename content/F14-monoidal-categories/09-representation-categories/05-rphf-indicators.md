@@ -2,7 +2,7 @@
 title: The symmetry sees more
 ---
 
-The groups $D_4$ and $Q_8$ have the same character table (@prop:ctab-d4-q8). By @eq:rphf-fusion they have the same fusion rules: four lines, which form a group isomorphic to $(\mathbb{Z}/2)^2$, and a plane $V$ with $L V = V$ for each line $L$ and $V^2$ the sum of the four lines. So the two representation rings are isomorphic, and each irreducible representation has a partner. In @sec:rphf-opening we saw that the invariant tensor in $V \otimes V$ is symmetric for $D_4$ and changes its sign under the flip for $Q_8$. Now we show what this sign is, and that no equivalence of symmetric monoidal categories can change it.
+The groups $D_4$ and $Q_8$ have the same character table (@prop:ctab-d4-q8). By @eq:rphf-fusion they have the same fusion rules: four lines, which form a group isomorphic to $(\mathbb{Z}/2)^2$, and a plane $V$ with $L V = V$ for each line $L$ and $V^2$ the sum of the four lines. So the two representation rings are isomorphic. But by @ex:rphf-invariant-line the flip fixes the invariant tensor for $D_4$ and changes its sign for $Q_8$. We now compute this sign from the character, and show that an equivalence of symmetric monoidal categories cannot change it.
 
 ## The sign of the flip on invariants
 
@@ -33,7 +33,7 @@ There is no braided monoidal functor from $\operatorname{Rep}_{\mathbb{C}}(D_4)$
 :::
 
 ::: proof
-Let $(F, \varphi, \varphi_0)$ be such a functor. An object of $\operatorname{Rep}_{\mathbb{C}}(G)$ is invertible for $\otimes$ exactly if it has dimension 1, since dimensions multiply and $L \otimes L^* \cong \mathbb{C}$ for a line $L$. An irreducible representation is a nonzero object whose only subobjects are 0 and itself, and an equivalence preserves this property. Also $F$ preserves invertible objects and reflects them, since it is monoidal. The plane $V$ is the only irreducible object of $\operatorname{Rep}_{\mathbb{C}}(D_4)$ that is not invertible, up to isomorphism, and the same holds for the plane $W$ of $Q_8$. So $F(V) \cong W$.
+Let $(F, \varphi, \varphi_0)$ be such a functor. An object of $\operatorname{Rep}_{\mathbb{C}}(G)$ is invertible for $\otimes$ exactly if it has dimension 1, since dimensions multiply and $L \otimes L^* \cong \mathbb{C}$ for a line $L$. An irreducible representation is a nonzero object whose only subobjects are 0 and itself. An equivalence preserves this property, and a monoidal one also preserves and reflects invertible objects. The plane $V$ is the only irreducible object of $\operatorname{Rep}_{\mathbb{C}}(D_4)$ that is not invertible, up to isomorphism, and the same holds for the plane $W$ of $Q_8$. So $F(V) \cong W$.
 
 Let $u \colon \mathbb{C} \to V \otimes V$ be the invariant tensor of $D_4$. It is not 0 and $\sigma \circ u = u$. Put
 $$ w = \varphi_{V, V}^{-1} \circ F(u) \circ \varphi_0 \colon \mathbb{C} \to F(V) \otimes F(V) . $$

@@ -2,7 +2,7 @@
 title: R-matrices
 ---
 
-The flip $V \otimes W \to W \otimes V$ is a map of modules over a bialgebra $A$ only if $\Delta$ is cocommutative. Can we repair it if $\Delta$ is not? We could act with some element of $A \otimes A$ before we flip. We now find which elements give a braiding, and we see that each braiding comes from such an element.
+The flip $V \otimes W \to W \otimes V$ is a map of modules over a bialgebra $A$ for all $V$ and $W$ only if $\Delta$ is cocommutative. If it is not, we can act with an element of $A \otimes A$ before we flip. Which elements give a braiding?
 
 ## From elements to braidings
 
@@ -72,12 +72,12 @@ $$ \tfrac{1}{2} (1 + (-1)^j + (-1)^i - (-1)^{i + j}) = (-1)^{ij} . $$
 So @eq:rphf-r-braiding is $v \otimes w \mapsto (-1)^{ij} w \otimes v$, the symmetry of @def:brcr-super. By @thm:rphf-braidings $R$ is a universal R-matrix with $R_{21} R = 1$.
 :::
 
-For two odd lines the braiding is $-1$ times the flip. The same Hopf algebra also has $R = 1 \otimes 1$ with the flip. So the braiding is an extra structure, and the algebra does not determine it. By @prop:brcr-bicharacters there are no others: the bicharacters of $\mathbb{Z}/2$ are given by $\chi(1, 1) = \pm 1$.
+For two odd lines the braiding is $-1$ times the flip. The same Hopf algebra also has $R = 1 \otimes 1$ with the flip. So the braiding is an extra structure, and the algebra does not determine it. @exr:rphf-z2-matrices shows that there are no others.
 
 An R-matrix need not exist. If $K^G$ has one for a finite group $G$, then $V \otimes W \cong W \otimes V$ for all $G$-graded spaces, so $G$ is abelian. For Sweedler's algebra the element @eq:rphf-super is still a universal R-matrix, but it is not the only one. @exr:rphf-sweedler-r finds a family with one parameter.
 
 ::: check chk:rphf-r-matrices
-1. Apply $\varepsilon \otimes 1$ to the first two factors of $(\Delta \otimes 1)(R) = R_{13} R_{23}$. What do you get for $(\varepsilon \otimes 1)(R)$?
+1. Apply $\varepsilon$ to the first factor of $(\Delta \otimes 1)(R) = R_{13} R_{23}$. What do you get for $(\varepsilon \otimes 1)(R)$?
 2. Let $A$ be commutative with a universal R-matrix. What follows for $\Delta$?
 3. For which of the two R-matrices of $K[\mathbb{Z}/2]$ does the transposition of $S_2$ act on $K_- \otimes K_-$ by $1$? Here $g$ acts on the line $K_-$ by $-1$.
 :::

@@ -57,6 +57,8 @@ func (t Table) Multiplicities(chi []int) []int {
 	return m
 }
 
+// endregion
+
 // Power returns the multiplicities in the n-th tensor power of V_k.
 func (t Table) Power(k, n int) []int {
 	chi := make([]int, len(t.Size))
@@ -68,8 +70,6 @@ func (t Table) Power(k, n int) []int {
 	}
 	return t.Multiplicities(chi)
 }
-
-// endregion
 
 // Fusion returns the numbers N(i, j, k) for all k: the multiplicities of the
 // irreducible representations in V_i ⊗ V_j.

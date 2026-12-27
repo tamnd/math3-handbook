@@ -25,7 +25,7 @@ This is @eq:rphf-tensor-action, and it shows that $\Delta$ determines the struct
 It remains to check the axioms. For $a, b \in A$ the first equation of @eq:rphf-tensor-action for the module $A \otimes A$ gives $\Delta(ab) = a (b (1 \otimes 1)) = a \Delta(b) = \Delta(a) \Delta(b)$. Also $\Delta(1) = 1 \otimes 1$. The action on $K$ is a homomorphism $\varepsilon \colon A \to K$. Now apply $a$ to $1 \otimes 1 \otimes 1$ with the two bracketings of $A \otimes A \otimes A$. The map $\alpha$ is one of modules, so $(\Delta \otimes 1) \Delta(a) = (1 \otimes \Delta) \Delta(a)$. The map $\lambda \colon K \otimes A \to A$ sends $a (1 \otimes 1) = \sum \varepsilon(a_1) \otimes a_2$ to $\sum \varepsilon(a_1) a_2$, and also to $a \lambda(1 \otimes 1) = a$. The map $\rho$ gives the other counit law.
 :::
 
-The proof uses one trick, and we need it again for braidings: a natural construction on modules is determined by what it does to $1 \in A$.
+We need one step of the proof again for braidings: a natural construction on modules is determined by what it does to $1 \in A$.
 
 ::: figure fig:rphf-coproduct {fig=f14-rphf-coproduct width=0.95}
 The action on a tensor product. The strand of $a$ splits at $\Delta$, and one part acts on $V$ and the other one on $W$. For the second part to reach $W$ it must pass the strand of $V$. This is the flip of vector spaces.
@@ -69,7 +69,7 @@ The first equation shows that $\operatorname{ev}'$ is a map of modules, since $\
 *Part 3.* Let $\hat{v}$ be the form $f \mapsto f(v)$ on $V^*$. Then $(h \hat{v})(f) = \hat{v}(S(h) f) = (S(h) f)(v) = f(S(S(h)) v)$. So $h \hat{v}$ is the image of $S^2(h) v$.
 :::
 
-For a group algebra part 1 is the dual representation of A8, and $S^2 = 1$, so left and right duals agree and $V \cong V^{**}$. In general both statements fail. Part 2 needs the inverse of $S$. We see in @sec:rphf-integrals that it exists if $H$ has finite dimension. Part 3 shows what is missing for $V \cong V^{**}$. If a group-like element $u \in H$ satisfies $S^2(h) = u h u^{-1}$ for all $h$, then the map $v \mapsto \widehat{uv}$ repairs it, since $h \widehat{uv} = \widehat{S^2(h) u v} = \widehat{u h v}$. In Taft's algebra $S^2(x) = qx = g x g^{-1}$, so $u = g$ works.
+For a group algebra part 1 is the dual representation of A8, and $S^2 = 1$, so left and right duals agree and $V \cong V^{**}$ by the usual map. In general part 2 needs the inverse of $S$. By @thm:rphf-integrals it exists if $H$ has finite dimension. Part 3 shows what is missing for $V \cong V^{**}$. If a group-like element $u \in H$ satisfies $S^2(h) = u h u^{-1}$ for all $h$, then the map $v \mapsto \widehat{uv}$ repairs it, since $h \widehat{uv} = \widehat{S^2(h) u v} = \widehat{u h v}$. In Taft's algebra $S^2(x) = qx = g x g^{-1}$, so $u = g$ works.
 
 ::: check chk:rphf-modules
 1. Which module is the unit object of $\mathsf{Mod}_{K[G]}$?
