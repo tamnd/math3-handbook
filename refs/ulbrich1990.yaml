@@ -1,0 +1,12 @@
+key: ulbrich1990
+type: article
+authors: [K.-H. Ulbrich]
+title: On Hopf algebras and rigid monoidal categories
+journal: Israel Journal of Mathematics
+volume: 72
+number: 1-2
+year: 1990
+pages: 252-256
+doi: 10.1007/bf02764622
+open: false
+note: Shows that the reconstruction of a coalgebra from an exact faithful functor to finite-dimensional spaces gives a Hopf algebra for a rigid monoidal category, also without a symmetry (review Zbl 0727.16029).

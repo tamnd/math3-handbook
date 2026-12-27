@@ -1,0 +1,3 @@
+# The labels of figs/C7/c7-wmat-t-join.py in Vietnamese.
+alt:
+  c7-wmat-t-join: 'Một lưới gồm 7 nhân 5 điểm với các cạnh mảnh. Bốn điểm là hình vuông được tô: (0, 1), (5, 3), (3, 0) và (2, 4). Một đường đi nét liền đậm đi từ (0, 1) qua (2, 1), (2, 2) và (4, 2) tới (5, 3). Một đường đi nét đứt đậm đi từ (3, 0) qua (3, 3) và (2, 3) tới (2, 4) và cắt đường đi nét liền tại (3, 2). Một chu trình nét chấm đậm chạy quanh hình vuông có các góc (4, 1), (5, 1), (5, 2) và (4, 2).'
