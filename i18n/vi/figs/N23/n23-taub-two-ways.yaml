@@ -3,4 +3,4 @@
 'arithmetic means\strut': 'trung bình cộng\strut'
 'Abel means\strut': 'trung bình Abel\strut'
 alt:
-  n23-taub-two-ways: "Ba ô trong một hàng: hội tụ, trung bình cộng, trung bình Abel. Một mũi tên liền nét đi từ mỗi ô đến ô kế tiếp ở bên phải. Một mũi tên nét đứt đi ngược từ mỗi ô về ô ở bên trái nó, và bên dưới mũi tên này là điều kiện n nhân a_n ít nhất bằng -C."
+  n23-taub-two-ways: "Ba khung trên một hàng: hội tụ, trung bình cộng, trung bình Abel. Từ mỗi khung có một mũi tên nét liền đi sang khung kế tiếp ở bên phải. Từ mỗi khung có một mũi tên nét đứt đi ngược về khung ở bên trái, và dưới mũi tên này là điều kiện “n nhân a_n ít nhất là -C”."

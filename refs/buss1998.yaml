@@ -1,0 +1,14 @@
+key: buss1998
+type: incollection
+authors: [Samuel R. Buss]
+title: An introduction to proof theory
+booktitle: Handbook of Proof Theory
+editors: [Samuel R. Buss]
+series: Studies in Logic and the Foundations of Mathematics
+volume: 137
+publisher: Elsevier
+year: 1998
+pages: 1-78
+doi: 10.1016/S0049-237X(98)80016-5
+open: false
+note: Propositional and first-order proof systems, cut elimination with its bounds, the theorem of Herbrand, interpolation and resolution.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="212.5pt" height="253.52pt" viewBox="0 0 212.5 253.52">
 <!-- figure t4-eccr-rho from figs/T4/t4-eccr-rho.py, function rho; fig:eccr-rho -->
-<metadata id="m3-figure">{"name": "t4-eccr-rho", "source": "figs/T4/t4-eccr-rho.py", "function": "rho", "labels": ["fig:eccr-rho"], "sha256": "a8fed8ae0fd33590b9669f5e8c7cca84acc56d30b06185bc40acc4b6ce097162", "alt": "A shape like the Greek letter rho. A straight tail of 13 dots runs from R_0 = G at the lower left up to R_12, and joins a loop of 15 dots on a circle, from R_13 = (66, 97) round to R_27. An arrow from R_27 returns to R_13."}</metadata>
+<metadata id="m3-figure">{"name": "t4-eccr-rho", "source": "figs/T4/t4-eccr-rho.py", "function": "rho", "labels": ["fig:eccr-rho"], "sha256": "1def1187ea9515695693e30924e474f59b91d539fefd6880e522676a97a1a1d6", "alt": "A shape like the Greek letter rho. A straight tail of 13 dots runs from R_0 = G at the bottom up to R_12, and joins a loop of 15 dots on a circle, from R_13 = (66, 97) round to R_27. An arrow from R_27 returns to R_13."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -14,7 +14,7 @@ assert COLS == [0, 1, 1, 2, 3] and sum(COLS) == 7 and pow(A, H, P) == P - 1
 
 ALT = ("Grid points with x from 1 to 5 and y from 1 to 3, and the line y = 7x/11 from the origin. The points under "
        "the line are filled blue: none above x = 1, one above x = 2 and x = 3, two above x = 4, three above x = 5. "
-       "Below each column its count is written: 0, 1, 1, 2, 3, total 7.")
+       "Below each column its count is written: 0, 1, 1, 2, 3, which add up to 7.")
 
 
 @figure("t1-rcp-eisenstein", size=(3.0, 1.9), alt=ALT)

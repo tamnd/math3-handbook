@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-fdet-resolvent.py in Vietnamese.
+alt:
+  n24-fdet-resolvent: "Ba đường cong theo x từ 0 đến 1, tất cả đều bằng 0 ở hai đầu, với một góc tại x = 0.3. Đường nét liền ứng với 5 tăng đến khoảng 0.35 tại góc và giảm về 0 tại x = 1. Đường nét chấm ứng với 0 tăng đến 0.21 tại góc và giảm theo một đường thẳng. Đường nét đứt ứng với 20 ở rất gần 0 cho đến x = 0.3 rồi đi xuống đến khoảng âm 0.22 ở gần x = 0.65."
