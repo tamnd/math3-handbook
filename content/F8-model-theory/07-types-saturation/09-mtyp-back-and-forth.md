@@ -18,7 +18,7 @@ Let $T$ be an $\mathcal{L}$-theory. Assume the following for all $\aleph_0$-satu
 *Sentences.* If $\mathcal{L}$ has a constant symbol, @cor:mtyp-elimination ends the proof. If not, the empty tuples of any two models have the same quantifier-free type, since the only quantifier-free sentences are built from $\bot$. The claim with $n = 0$ shows that all $\aleph_0$-saturated models of $T$ satisfy the same sentences, and so do all models of $T$. So $T$ is complete or has no model, and @cor:mtyp-elimination applies again.
 :::
 
-The case $n = 0$ is the reason for the example @ex:qelm-empty. Without constants, the assumption for $n = 0$ asks that each element of $\mathfrak{M}$ has a partner in $\mathfrak{N}$ with the same quantifier-free type. In that example, a model in which all elements are in $P$ and one in which none is break this.
+The case $n = 0$ is the reason for @ex:qelm-empty. Without constants, the assumption for $n = 0$ asks that each element of $\mathfrak{M}$ has a partner in $\mathfrak{N}$ with the same quantifier-free type. In that example, a model in which all elements are in $P$ and one in which none is break this.
 
 ## Discrete orders
 
@@ -39,7 +39,7 @@ In a model, $S$ is increasing: if $x < y$, then $S(x) \leq y < S(y)$, since noth
 
 *$c$ is at finite distance from some $a_i$,* say $c = S^k(a_i)$. Let $d = S^k(b_i)$. A quantifier-free formula $\theta(x, y)$ becomes $\theta(x, S^k(x_i))$, a quantifier-free formula in $x$, so $\operatorname{qftp}(a, c) = \operatorname{qftp}(b, d)$.
 
-*$c$ is at infinite distance from all $a_i$.* The class of $c$ lies above the classes of some $a_i$ and below those of the others. Let $\Sigma(y)$ say $S^k(b_i) < y$ for all $k$ and the $b_i$ with $[a_i] < [c]$, and $y < S^k(b_j)$ for all $k$ and the $b_j$ with $[c] < [a_j]$. A finite part of $\Sigma$ has a solution: if $b_i$ lies in the largest class below and $b_j$ in the smallest class above, then $S^m(b_i)$ for large $m$ works, since $b_j$ is above the whole class of $b_i$. If no class lies below, use $S^{-m}(b_j)$, and if $n = 0$, any $d$. So $\Sigma$ is a partial type over a finite set, and some $d \in N$ realizes it (@lem:mtyp-one-variable). Each atomic formula with $y$ compares $S^m(y)$ with some $S^l(x_i)$, and it has the same truth value at $(a, c)$ and at $(b, d)$.
+*$c$ is at infinite distance from all $a_i$.* The class of $c$ lies above the classes of some $a_i$ and below those of the others. Let $\Sigma(y)$ say $S^k(b_i) < y$ for all $k$ and the $b_i$ with $[a_i] < [c]$, and $y < S^k(b_j)$ for all $k$ and the $b_j$ with $[c] < [a_j]$. A finite part of $\Sigma$ has a solution. Let $b_i$ lie in the largest class below and $b_j$ in the smallest class above. Then $S^m(b_i)$ for large $m$ works, since $b_j$ is above the whole class of $b_i$. If no class lies below, use $S^{-m}(b_j)$, and if $n = 0$, any $d$. So $\Sigma$ is a partial type over a finite set, and some $d \in N$ realizes it (@lem:mtyp-one-variable). Each atomic formula with $y$ compares $S^m(y)$ with some $S^l(x_i)$, and it has the same truth value at $(a, c)$ and at $(b, d)$.
 
 So $T_{\mathrm{dis}}$ eliminates quantifiers. Since $\mathcal{L}$ has no constants, the proof of @thm:mtyp-back-and-forth shows that $T_{\mathrm{dis}}$ is complete. Chapter 4 proved the elimination by hand in @exr:qelm-integer-order.
 
