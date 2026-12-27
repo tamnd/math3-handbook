@@ -19,7 +19,7 @@ Giá trị nhỏ nhất là $-3$. Vậy các dự án 1 và 2 là lựa chọn t
 
 ## Cũng lựa chọn ấy dưới dạng một lát cắt
 
-Với 30 dự án, bảng có $2^{30}$ cột, hơn một nghìn triệu. Nhưng ta biết một cách tốt hơn từ D12 (@prop:flw-project-selection). Dựng mạng của @fig:subm-opening. Cung từ $s$ đến một dự án có khả năng thông qua bằng khoản thu của dự án ấy, cung từ một máy đến $t$ có khả năng thông qua bằng chi phí của máy ấy, và các cung ở giữa có khả năng thông qua $\infty$. Nếu một lát cắt có khả năng thông qua hữu hạn và có một dự án ở phía của $s$, thì các máy của dự án ấy cũng ở phía đó.
+Với 30 dự án, bảng có $2^{30}$ cột, hơn một tỉ. Nhưng ta biết một cách tốt hơn từ D12 (@prop:flw-project-selection). Dựng mạng của @fig:subm-opening. Cung từ $s$ đến một dự án có khả năng thông qua bằng khoản thu của dự án ấy, cung từ một máy đến $t$ có khả năng thông qua bằng chi phí của máy ấy, và các cung ở giữa có khả năng thông qua $\infty$. Nếu một lát cắt có khả năng thông qua hữu hạn và có một dự án ở phía của $s$, thì các máy của dự án ấy cũng ở phía đó.
 
 Gọi $S$ là tập các dự án ở phía của $s$, cùng với đúng các máy mà chúng cần. Các cung của lát cắt đi từ $s$ đến các dự án mà ta từ chối, và từ các máy mà ta mua đến $t$. Vậy khả năng thông qua của lát cắt là
 $$ \underbrace{17 - \text{khoản thu của } S}_{\text{từ chối}} + \underbrace{\text{chi phí của } S}_{\text{mua}} = 17 + f(S) . $$ {#eq:subm-cut-value}
