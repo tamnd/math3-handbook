@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.37pt" height="201.17pt" viewBox="0 0 299.37 201.17">
-<!-- figure n23-bsfn-zeros from figs/N23/n23-bsfn-zeros.py, function zeros; no label -->
-<metadata id="m3-figure">{"name": "n23-bsfn-zeros", "source": "figs/N23/n23-bsfn-zeros.py", "function": "zeros", "labels": [], "sha256": "28686e99d3fe8265ba60c42dfac3a632acc739618b979d8401f82bcd21315d63", "alt": "Four curves above the axis of nu from minus 1 to 5. Each one rises to the right. The lowest one starts at 0 for nu = minus 1 with a steep rise and ends at 8.8. The other three start at 3.8, 7.0 and 10.2 and end at 12.3, 15.7 and 19.0. Dots are on the curves at nu = minus one half and one half."}</metadata>
+<!-- figure n23-bsfn-zeros from figs/N23/n23-bsfn-zeros.py, function zeros; fig:bsfn-zeros -->
+<metadata id="m3-figure">{"name": "n23-bsfn-zeros", "source": "figs/N23/n23-bsfn-zeros.py", "function": "zeros", "labels": ["fig:bsfn-zeros"], "sha256": "28686e99d3fe8265ba60c42dfac3a632acc739618b979d8401f82bcd21315d63", "alt": "Four curves above the axis of nu from minus 1 to 5. Each one rises to the right. The lowest one starts at 0 for nu = minus 1 with a steep rise and ends at 8.8. The other three start at 3.8, 7.0 and 10.2 and end at 12.3, 15.7 and 19.0. Dots are on the curves at nu = minus one half and one half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

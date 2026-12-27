@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.28pt" height="169.23pt" viewBox="0 0 375.28 169.23">
-<!-- figure n23-bsfn-first from figs/N23/n23-bsfn-first.py, function first; no label -->
-<metadata id="m3-figure">{"name": "n23-bsfn-first", "source": "figs/N23/n23-bsfn-first.py", "function": "first", "labels": [], "sha256": "0c8faf52a45adef897d4234c3505076144b7d538067adc8d58ecc905ac1a8ccf", "alt": "Two panels for x from 0 to 15. Left: a thick wave starts at the height 1 and a thin wave starts at 0 and has its first maximum 0.58 near 1.84. Both get slowly smaller. Right: a thick and a thin wave come up from below the picture at the left edge, the thick one first, and then oscillate like the curves on the left."}</metadata>
+<!-- figure n23-bsfn-first from figs/N23/n23-bsfn-first.py, function first; fig:bsfn-first -->
+<metadata id="m3-figure">{"name": "n23-bsfn-first", "source": "figs/N23/n23-bsfn-first.py", "function": "first", "labels": ["fig:bsfn-first"], "sha256": "0c8faf52a45adef897d4234c3505076144b7d538067adc8d58ecc905ac1a8ccf", "alt": "Two panels for x from 0 to 15. Left: a thick wave starts at the height 1 and a thin wave starts at 0 and has its first maximum 0.58 near 1.84. Both get slowly smaller. Right: a thick and a thin wave come up from below the picture at the left edge, the thick one first, and then oscillate like the curves on the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

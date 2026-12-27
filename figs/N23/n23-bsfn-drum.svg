@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.29pt" height="222.56pt" viewBox="0 0 332.29 222.56">
-<!-- figure n23-bsfn-drum from figs/N23/n23-bsfn-drum.py, function drum; no label -->
-<metadata id="m3-figure">{"name": "n23-bsfn-drum", "source": "figs/N23/n23-bsfn-drum.py", "function": "drum", "labels": [], "sha256": "94fbcfb6dfe31fa00da93ac088377aeb667649d980f42eb710f5e58879115bad", "alt": "Six discs in two rows, each with its nodal lines dashed and two shades for the two signs. Mode (0, 1) has no line, (1, 1) has one diameter, (2, 1) has two diameters, (0, 2) has one circle, (3, 1) has three diameters, and (1, 2) has one diameter and one circle. The numbers below are 1, 1.593, 2.136, 2.295, 2.653 and 2.917."}</metadata>
+<!-- figure n23-bsfn-drum from figs/N23/n23-bsfn-drum.py, function drum; fig:bsfn-drum -->
+<metadata id="m3-figure">{"name": "n23-bsfn-drum", "source": "figs/N23/n23-bsfn-drum.py", "function": "drum", "labels": ["fig:bsfn-drum"], "sha256": "94fbcfb6dfe31fa00da93ac088377aeb667649d980f42eb710f5e58879115bad", "alt": "Six discs in two rows, each with its nodal lines dashed and two shades for the two signs. Mode (0, 1) has no line, (1, 1) has one diameter, (2, 1) has two diameters, (0, 2) has one circle, (3, 1) has three diameters, and (1, 2) has one diameter and one circle. The numbers below are 1, 1.593, 2.136, 2.295, 2.653 and 2.917."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

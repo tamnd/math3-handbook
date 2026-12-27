@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.41pt" height="202.94pt" viewBox="0 0 319.41 202.94">
-<!-- figure n23-bsfn-regions from figs/N23/n23-bsfn-regions.py, function regions; no label -->
-<metadata id="m3-figure">{"name": "n23-bsfn-regions", "source": "figs/N23/n23-bsfn-regions.py", "function": "regions", "labels": [], "sha256": "d74451b47a2f4ab5e719c682c5a89d7a392325a15534b8f5b09154f736db301a", "alt": "The plane with x from 0 to 60 to the right and n from 0 to 40 upward. The region of the series is on the left; its border goes from x = 7.7 at n = 0 to about 32 at n = 40. The region of Hankel's expansion is on the right; its border starts at x = 14.4 and runs to x = 60 at n = 33. Between them is the region of the recurrence, narrowest near n = 17 and wide at the top. A dashed line shows n = x."}</metadata>
+<!-- figure n23-bsfn-regions from figs/N23/n23-bsfn-regions.py, function regions; fig:bsfn-regions -->
+<metadata id="m3-figure">{"name": "n23-bsfn-regions", "source": "figs/N23/n23-bsfn-regions.py", "function": "regions", "labels": ["fig:bsfn-regions"], "sha256": "d74451b47a2f4ab5e719c682c5a89d7a392325a15534b8f5b09154f736db301a", "alt": "The plane with x from 0 to 60 to the right and n from 0 to 40 upward. The region of the series is on the left; its border goes from x = 7.7 at n = 0 to about 32 at n = 40. The region of Hankel's expansion is on the right; its border starts at x = 14.4 and runs to x = 60 at n = 33. Between them is the region of the recurrence, narrowest near n = 17 and wide at the top. A dashed line shows n = x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

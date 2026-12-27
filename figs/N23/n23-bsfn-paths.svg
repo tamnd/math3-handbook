@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="136.84pt" viewBox="0 0 359 136.84">
-<!-- figure n23-bsfn-paths from figs/N23/n23-bsfn-paths.py, function paths; no label -->
-<metadata id="m3-figure">{"name": "n23-bsfn-paths", "source": "figs/N23/n23-bsfn-paths.py", "function": "paths", "labels": [], "sha256": "4b1d36116e2fc4df8f76f33f37a63dde407b7ce9dc65492d4ac28b71b582b0a6", "alt": "Left: the plane of s with a thick cut from the origin to the left. A path comes from the left edge below the cut, runs to the unit circle, goes around it against the clock, and returns to the left edge above the cut. Right: the plane of tau. A path comes from the right at the height minus pi, goes up along the imaginary axis from minus i pi to i pi, and returns to the right at the height pi."}</metadata>
+<!-- figure n23-bsfn-paths from figs/N23/n23-bsfn-paths.py, function paths; fig:bsfn-paths -->
+<metadata id="m3-figure">{"name": "n23-bsfn-paths", "source": "figs/N23/n23-bsfn-paths.py", "function": "paths", "labels": ["fig:bsfn-paths"], "sha256": "4b1d36116e2fc4df8f76f33f37a63dde407b7ce9dc65492d4ac28b71b582b0a6", "alt": "Left: the plane of s with a thick cut from the origin to the left. A path comes from the left edge below the cut, runs to the unit circle, goes around it against the clock, and returns to the left edge above the cut. Right: the plane of tau. A path comes from the right at the height minus pi, goes up along the imaginary axis from minus i pi to i pi, and returns to the right at the height pi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

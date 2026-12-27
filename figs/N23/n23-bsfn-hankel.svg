@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="318.02pt" height="194.01pt" viewBox="0 0 318.02 194.01">
-<!-- figure n23-bsfn-hankel from figs/N23/n23-bsfn-hankel.py, function hankel; no label -->
-<metadata id="m3-figure">{"name": "n23-bsfn-hankel", "source": "figs/N23/n23-bsfn-hankel.py", "function": "hankel", "labels": [], "sha256": "8b6bb379610276ef045626465b6fe0ab33c3391385224b33e4a43b57cf85bebd", "alt": "Three curves for x from 0 to 7. The solid one starts at the height 1, crosses the axis near 2.4 and 5.5 and gets smaller. The dashed one comes from above the picture at the left edge, crosses the solid one and lies a little below it up to about 3. The dotted one comes from below the picture at the left edge and lies on the solid one from about 3 on."}</metadata>
+<!-- figure n23-bsfn-hankel from figs/N23/n23-bsfn-hankel.py, function hankel; fig:bsfn-hankel -->
+<metadata id="m3-figure">{"name": "n23-bsfn-hankel", "source": "figs/N23/n23-bsfn-hankel.py", "function": "hankel", "labels": ["fig:bsfn-hankel"], "sha256": "8b6bb379610276ef045626465b6fe0ab33c3391385224b33e4a43b57cf85bebd", "alt": "Three curves for x from 0 to 7. The solid one starts at the height 1, crosses the axis near 2.4 and 5.5 and gets smaller. The dashed one comes from above the picture at the left edge, crosses the solid one and lies a little below it up to about 3. The dotted one comes from below the picture at the left edge and lies on the solid one from about 3 on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

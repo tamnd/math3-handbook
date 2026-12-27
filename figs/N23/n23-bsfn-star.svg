@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.58pt" height="179.57pt" viewBox="0 0 338.58 179.57">
-<!-- figure n23-bsfn-star from figs/N23/n23-bsfn-star.py, function star; no label -->
-<metadata id="m3-figure">{"name": "n23-bsfn-star", "source": "figs/N23/n23-bsfn-star.py", "function": "star", "labels": [], "sha256": "018480a2a3a53e1a0c604b5226fd30747518cb6590121de678648e0346402b75", "alt": "A curve that starts at the height 1 for x = 0 and goes down in arches. Between the arches it goes down to the bottom of the picture at six dashed vertical lines, near 3.83, 7.02, 10.17, 13.32, 16.47 and 19.62. The tops of the arches are lower and lower, from 0.0175 to about 0.0002."}</metadata>
+<!-- figure n23-bsfn-star from figs/N23/n23-bsfn-star.py, function star; fig:bsfn-star -->
+<metadata id="m3-figure">{"name": "n23-bsfn-star", "source": "figs/N23/n23-bsfn-star.py", "function": "star", "labels": ["fig:bsfn-star"], "sha256": "018480a2a3a53e1a0c604b5226fd30747518cb6590121de678648e0346402b75", "alt": "A curve that starts at the height 1 for x = 0 and goes down in arches. Between the arches it goes down to the bottom of the picture at six dashed vertical lines, near 3.83, 7.02, 10.17, 13.32, 16.47 and 19.62. The tops of the arches are lower and lower, from 0.0175 to about 0.0002."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
