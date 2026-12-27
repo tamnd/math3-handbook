@@ -24,7 +24,7 @@ LAN = 1.3
 S = LAN * UNIT / 1.17       # child() is 1.17 s tall
 
 
-@figure("s4-mil-opening", size=(FULL, 2.9), alt="Ben holds a small box of a thousand cubes, 10 cm on each side. Next to him is a big box, 1 m on each side, with Lan standing beside it. Kim points at the big box and asks if a million cubes fit inside.")
+@figure("s4-mil-opening", size=(FULL, 2.9), alt="Ben holds a small box of a thousand cubes, 10 cm on each side. Next to him is a big box, 1 m on each side, with Lan standing beside it. Kim stands next to Lan. The words over the big box ask: a million?")
 def opening(c):
     kid(c)
     c.segment((-1.2, 0), (10.0, 0), color="muted", width=0.6)
