@@ -10,7 +10,7 @@ Thomas Harriot knew that a polynomial that is 0 at $t$ has the factor $x - t$. T
 
 ## Where it goes
 
-Chapter 11 adds division: the graphs of rational functions have the ends and roots of this chapter, and new features where the denominator is 0. Chapter 12 turns the sign charts of Section 3 into a method for inequalities. In N1 the derivative finds the tops and bottoms of a graph exactly, and the intermediate value theorem (@thm:intermediate-value) is proved there. S23 proves the fundamental theorem of algebra (@thm:fta-fundamental), which gives the factorization used in @exr:pgr-parity.
+Chapter 11 adds division: the graphs of rational functions have the ends and roots of this chapter, and new features where the denominator is 0. Chapter 12 turns the sign charts of Section 3 into a method for inequalities. In N1 the derivative finds the tops and bottoms of a graph exactly, and the intermediate value theorem (@thm:intermediate-value) is proved there. The fundamental theorem of algebra (@thm:fta-fundamental) gives the factorization used in @exr:pgr-parity. S23 explains this theorem with pictures, and N5 proves it.
 
 ## Other books
 

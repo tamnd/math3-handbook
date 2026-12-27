@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S22-statistics/08-sampling-distributions/notes.md
-source_hash: "f7d5ed55"
+source_hash: "5e9a661d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Năm 1908, William Gosset, người viết dưới tên Student, tìm ra phân p
 
 ## Đi tiếp đến đâu
 
-Chương 9 đảo ngược @prop:sdi-95. Nếu $\hat{p}$ cách $p$ không quá $1.96\operatorname{SE}$ trong 95% tất cả các mẫu, thì $p$ cách $\hat{p}$ không quá $1.96\operatorname{SE}$ trong 95% tất cả các mẫu. Điều này cho ta khoảng tin cậy. Chương 10 hỏi xem một kết quả mẫu có cách xa một giá trị được khẳng định hay không, đo bằng sai số chuẩn. Cả hai chương đều cần sai số chuẩn của chương này. Trong P1, phương sai của một tổng, luật số lớn và định lý giới hạn trung tâm được trình bày cùng các chứng minh đầy đủ cho các biến ngẫu nhiên tổng quát.
+Chương 9 đảo ngược @prop:sdi-95. Nếu $\hat{p}$ cách $p$ không quá $1.96\operatorname{SE}$ trong 95% tất cả các mẫu, thì $p$ cách $\hat{p}$ không quá $1.96\operatorname{SE}$ trong 95% tất cả các mẫu. Điều này cho ta khoảng tin cậy. Chương 10 hỏi xem một kết quả mẫu có cách xa một giá trị được khẳng định hay không, đo bằng sai số chuẩn. Cả hai chương đều cần sai số chuẩn của chương này. P1 chứng minh quy tắc cho phương sai của một tổng và luật số lớn cho các biến ngẫu nhiên tổng quát. Nó cũng suy ra định lý giới hạn trung tâm từ hai sự kiện về hàm sinh moment, và P3 chứng minh đầy đủ định lý này.
 
 ## Các sách khác
 

@@ -1,7 +1,7 @@
 ---
 title: Các phép biến đổi của mặt phẳng
 source: content/S12-geometry-and-transformations/04-slides-flips-turns/01-mov-moves.md
-source_hash: "f1134b45"
+source_hash: "2df0fbf4"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Chương này nghiên cứu ba loại phép dời hình: phép trượt, phép l
 Phép trượt, phép lật và phép quay là các phép dời hình. Chúng cũng giữ nguyên số đo của mọi góc: nếu một phép biến đổi biến $A$, $B$, $C$ thành $A'$, $B'$, $C'$, thì góc $A'B'C'$ có cùng số đo với góc $ABC$.
 :::
 
-Ta không chứng minh sự kiện này. Đó là điều mà một bản can cho thấy: bản can có cùng các độ dài và các góc như trang giấy bên dưới nó, dù ta đặt nó ở đâu. Trong S16, bạn xây dựng hình học từ một danh sách ngắn các sự kiện cơ bản, và đây là một trong những sự kiện mà bạn có thể dùng ở đó. Trong chương này, ta dùng nó để chứng minh các sự kiện khác.
+Ta không chứng minh sự kiện này. Đó là điều mà một bản can cho thấy: bản can có cùng các độ dài và các góc như trang giấy bên dưới nó, dù ta đặt nó ở đâu. Trong S16, bạn xây dựng hình học từ một danh sách ngắn các tiên đề. Ở đó một tiên đề về tam giác, trường hợp bằng nhau cạnh-góc-cạnh (SAS), thay cho sự kiện này. Trong chương này, ta dùng nó để chứng minh các sự kiện khác.
 
 ::: example ex:mov-fixed (Những điểm nào đứng yên?)
 Tìm các điểm bất động của phép biến đổi $(x, y) \mapsto (x, -y)$.

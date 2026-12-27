@@ -1,0 +1,12 @@
+key: stoerwagner1997
+type: article
+authors: [Mechthild Stoer, Frank Wagner]
+title: A simple min-cut algorithm
+journal: Journal of the ACM
+volume: 44
+number: 4
+year: 1997
+pages: 585-591
+doi: 10.1145/263867.263872
+open: false
+note: Finds a minimum cut of an undirected graph with weights on the edges in about as many phases as there are vertices, each a maximum adjacency search, and uses no flow.

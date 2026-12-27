@@ -18,7 +18,7 @@ Napier and Briggs did not think of a logarithm as an exponent, because exponents
 
 Chapter 8 proves the laws of logarithms, such as $\log_b (xy) = \log_b x + \log_b y$. This law is the reason Napier invented logarithms: it turns a product into a sum. Chapter 8 also proves the rule $\log_b y = \frac{\log y}{\log b}$, which finds any logarithm with the button for $\log$. Chapter 9 solves exponential equations with logarithms, Chapter 10 computes half-lives and doubling times, and Chapter 11 studies the scales of common logarithms for sound, earthquakes and acidity.
 
-N1 Calculus defines the natural logarithm in a different way, as the area under the curve $y = \frac{1}{t}$ from 1 to $x$, and it proves that the slope of $\ln x$ at $x$ is $\frac{1}{x}$. With this, the slope of $b^x$ at $(0, 1)$ is $\ln b$ for every chord, not only for the row of @prop:logd-slope. The fractions that catch $\log_2 3$ in @sec:logd-estimate come from the continued fraction of $\log_2 3$, a topic of number theory.
+N1 Calculus defines the natural logarithm as the inverse of $e^x$. It shows that $\ln x$ is also the area under the curve $y = \frac{1}{t}$ from 1 to $x$, and it proves that the slope of $\ln x$ at $x$ is $\frac{1}{x}$. With this, the slope of $b^x$ at $(0, 1)$ is $\ln b$ for every chord, not only for the row of @prop:logd-slope. The fractions that catch $\log_2 3$ in @sec:logd-estimate come from the continued fraction of $\log_2 3$, a topic of number theory.
 
 ## Other books
 
