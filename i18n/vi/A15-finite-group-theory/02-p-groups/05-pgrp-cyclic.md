@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm có một nhóm con cyclic lớn"
 source: content/A15-finite-group-theory/02-p-groups/05-pgrp-cyclic.md
-source_hash: "39366aa0"
+source_hash: "9a1f6799"
 translator: agent
 reviewed_by: ""
 ---
@@ -136,7 +136,7 @@ Một $p$-nhóm $P \ne 1$ có đúng một nhóm con cấp $p$ khi và chỉ khi
 Các nhóm cyclic và các nhóm $Q_{2^n}$ chỉ có một nhóm con cấp $p$, theo @prop:pgrp-two-groups. Ngược lại, giả sử $P$ chỉ có một nhóm con như thế. Nhóm $\mathbb{Z}/p \times \mathbb{Z}/p$ có $p + 1$ nhóm con cấp $p$, nên $P$ không chứa nó. Theo @lem:pgrp-no-rank-two, $P$ là cyclic hoặc là một trong các 2-nhóm của danh sách. Các nhóm $D_{2^{n-1}}$ và $SD_{2^n}$ có nhiều hơn một phần tử cấp 2, nên chỉ còn lại $Q_{2^n}$.
 :::
 
-Định lý này trở lại trong Chương 6. Ở đó, một nhóm tác động lên một nhóm khác sao cho không phần tử nào khác 1 có điểm bất động. Một nhóm như thế không thể chứa $\mathbb{Z}/p \times \mathbb{Z}/p$. Vậy các nhóm con Sylow của nó là cyclic hoặc quaternion suy rộng.
+Định lý này trở lại trong Chương 6. Ở đó, một nhóm tác động lên một nhóm khác sao cho không phần tử nào khác 1 giữ bất động một phần tử khác 1. Một nhóm như thế không thể chứa $\mathbb{Z}/p \times \mathbb{Z}/p$. Vậy các nhóm con Sylow của nó là cyclic hoặc quaternion suy rộng.
 
 ::: check chk:pgrp-cyclic
 1. $\langle r, t \mid r^8 = 1, \ t^2 = r^2, \ trt^{-1} = r^5 \rangle$ là nhóm nào trong @thm:pgrp-cyclic-maximal?
