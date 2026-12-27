@@ -8,7 +8,7 @@ Richard Brauer built modular representation theory from the 1930s on [@curtis199
 
 ## Where it goes
 
-A15 Finite Group Theory takes up blocks, defect groups and Brauer's main theorems.
+A26 Representations of Finite Groups of Lie Type takes up blocks, defect groups and Brauer's main theorems.
 
 In Mathlib [@mathlib2026], Maschke's theorem is `MonoidAlgebra.Submodule.exists_isCompl`, with the hypothesis `NeZero (Nat.card G : k)`, which is exactly what fails here. The identity $(x + y)^p = x^p + y^p$ is `add_pow_char`, and $p = 0$ in $\mathbb{Z}/p$ is `ZMod.natCast_self`. @prop:modr-cyclic-p, @thm:modr-number-simples, @thm:modr-cdc and @thm:modr-defect-zero are not yet in Mathlib.
 

@@ -7605,6 +7605,75 @@
     vi: [các phạm trù Tannaka]
   home: F14/11-tannakian-categories/08-tnag-tannakian
   prerequisites: [neutral-tannakian-category]
+- id: schur-functor
+  term:
+    en: Schur functor
+    vi: hàm tử Schur
+  forms:
+    en: [Schur functors]
+    vi: [các hàm tử Schur]
+  home: F14/12-deligne-theorem/03-dlgn-schur
+  prerequisites: [specht-module, symmetric-monoidal-category, karoubi-envelope]
+- id: moderate-growth
+  term:
+    en: moderate growth
+    vi: tăng trưởng vừa phải
+  home: F14/12-deligne-theorem/04-dlgn-growth
+  prerequisites: [tensor-category]
+- id: affine-super-group-scheme
+  term:
+    en: affine super group scheme
+    vi: siêu lược đồ nhóm afin
+  forms:
+    en: [affine super group schemes]
+    vi: [các siêu lược đồ nhóm afin]
+  home: F14/12-deligne-theorem/05-dlgn-theorem
+  prerequisites: [affine-group-scheme, super-vector-space, hopf-monoid]
+- id: deligne-category
+  term:
+    en: Deligne category
+    vi: phạm trù Deligne
+  forms:
+    en: [Deligne categories]
+    vi: [các phạm trù Deligne]
+  home: F14/12-deligne-theorem/06-dlgn-partitions
+  prerequisites: [karoubi-envelope, compact-closed-category, categorical-dimension]
+- id: tensor-ideal
+  term:
+    en: tensor ideal
+    vi: iđêan tensor
+  forms:
+    en: [tensor ideals]
+    vi: [các iđêan tensor]
+  home: F14/12-deligne-theorem/07-dlgn-negligible
+  prerequisites: [linear-monoidal-category]
+- id: negligible-morphism
+  term:
+    en: negligible morphism
+    vi: cấu xạ không đáng kể
+  forms:
+    en: [negligible morphisms]
+    vi: [các cấu xạ không đáng kể]
+  home: F14/12-deligne-theorem/07-dlgn-negligible
+  prerequisites: [categorical-trace, spherical-category]
+- id: semisimplification
+  term:
+    en: semisimplification
+    vi: phép nửa đơn hóa
+  forms:
+    en: [semisimplifications]
+    vi: [các phép nửa đơn hóa]
+  home: F14/12-deligne-theorem/07-dlgn-negligible
+  prerequisites: [tensor-ideal, negligible-morphism]
+- id: verlinde-category
+  term:
+    en: Verlinde category
+    vi: phạm trù Verlinde
+  forms:
+    en: [Verlinde categories]
+    vi: [các phạm trù Verlinde]
+  home: F14/12-deligne-theorem/07-dlgn-negligible
+  prerequisites: [semisimplification, jordan-block]
 - id: expansion-of-structure
   term:
     en: expansion of a structure

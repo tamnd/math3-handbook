@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-hygf-confluent.py in Vietnamese.
+alt:
+  n23-hygf-confluent: "Bốn đường cong xuất phát từ điểm (0, 1), với x từ 0 đến 7. Đường cong với a = 1/2 đi lên và ra khỏi hình trước x = 3. Đường với a = -1 là một đường thẳng đi xuống qua x = 1. Đường cong với a = -2 là một parabol có các không điểm 0.59 và 3.41. Đường cong với a = -3 có các không điểm 0.42, 2.29 và 6.29."

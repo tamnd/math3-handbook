@@ -1,0 +1,3 @@
+# The alt text of figs/P7/p7-mnlb-packing.py in Vietnamese.
+alt:
+  p7-mnlb-packing: "Bốn hình trên đoạn từ 0 đến 1, chia thành tám ô. Trong ô có bit 1, đường cong đi lên rồi đi xuống sâu bằng đúng mức đó. Trong ô có bit 0, đường cong nằm ngang. (a) Các sóng nằm trong các ô 1 đến 4. (b) Các sóng nằm trong các ô 1, 2, 5, 6. (c) Các sóng nằm trong các ô 1, 3, 5, 7. (d) Các sóng nằm trong các ô 1, 4, 6, 7."

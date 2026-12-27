@@ -87,7 +87,7 @@ The formula $A$ has rank 2, so @lem:focl-identity gives $A, \neg A$ with height 
 :::
 
 ::: solution exr:focl-read-height
-The left premise needs an axiom, a step for $\exists$ and a step for $\forall$: height 2 and 3 sequents. The right premise has two axioms, two steps for $\exists$ and one for $\wedge$: height 2 and 5 sequents. With the cut the height is 3, and there are $3 + 5 + 1 = 9$ sequents. The cut formula has rank 1, so the cut rank is 2. The cut is not needed: the right premise is the set $\exists x \, \neg P(x), P(c) \wedge P(d)$, which is the end already.
+The left premise needs an axiom, a step for $\exists$ and a step for $\forall$. Its height is 2, and it has 3 sequents. The right premise has two axioms, two steps for $\exists$ and one for $\wedge$. Its height is 2, and it has 5 sequents. With the cut the height is 3, and there are $3 + 5 + 1 = 9$ sequents. The cut formula has rank 1, so the cut rank is 2. The cut is not needed: the right premise is the set $\exists x \, \neg P(x), P(c) \wedge P(d)$, which is the end already.
 :::
 
 ::: solution exr:focl-herbrand-form

@@ -10,7 +10,7 @@ Lý thuyết $\mathsf{PRA}$ không thể chứng minh rằng $\mathsf{PA}$ phi m
 
 ## Phép diễn giải giữa các lý thuyết
 
-F2 đã định nghĩa một phép diễn giải của một cấu trúc trong một cấu trúc khác (@def:dfn-interpretation). Ta cần cùng ý tưởng đó cho các lý thuyết, trong đó các chứng minh thay cho tính đúng. Dạng của chúng tôi đơn giản hơn: đúng một đối tượng của $T$ đóng vai trò của một đối tượng của $S$.
+F2 đã định nghĩa một phép diễn giải của một cấu trúc trong một cấu trúc khác (@def:dfn-interpretation). Ta cần cùng ý tưởng đó cho các lý thuyết, trong đó các chứng minh thay cho tính đúng. Dạng dùng ở đây đơn giản hơn: đúng một đối tượng của $T$ đóng vai trò của một đối tượng của $S$.
 
 ::: definition def:hilp-theory-interpretation (Phép diễn giải của một lý thuyết)
 Cho $S$ và $T$ là các lý thuyết, và cho ngôn ngữ của $S$ có hữu hạn ký hiệu. Một *phép diễn giải* $\iota$ của $S$ trong $T$ gồm các công thức của $T$. Có một công thức $\delta(x)$ cho *miền*. Có một công thức $R^{\iota}(\vec{x})$ cho mỗi ký hiệu quan hệ $R$ của $S$, và một công thức $f^{\iota}(\vec{x}, y)$ cho mỗi ký hiệu hàm hoặc hằng $f$ của $S$. Bản dịch $A^{\iota}$ của một công thức $A$ thay các ký hiệu của $S$ bằng các công thức này và giới hạn mọi lượng từ vào $\delta$. Đẳng thức vẫn là đẳng thức. Lý thuyết $T$ phải chứng minh:

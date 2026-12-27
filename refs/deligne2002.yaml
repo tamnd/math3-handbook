@@ -1,0 +1,13 @@
+key: deligne2002
+type: article
+authors: [Pierre Deligne]
+title: Catégories tensorielles
+journal: Moscow Mathematical Journal
+volume: 2
+number: 2
+year: 2002
+pages: 227-248
+doi: 10.17323/1609-4514-2002-2-2-227-248
+url: https://www.math.ias.edu/files/deligne/Tensorielles.pdf
+open: true
+note: In French. Theorem 0.6 says that a tensor category of moderate growth over an algebraically closed field of characteristic 0 is the category of representations of an affine super group scheme. Corollary 1.9 has the Schur functors that kill a super space.
