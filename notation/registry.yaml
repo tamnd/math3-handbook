@@ -1583,6 +1583,8 @@ symbols:
         meaning: the exponent pi/omega of the corner function in a sector with the angle omega
       - scope: N13/12-kakeya
         meaning: the ratio of the heart to the triangle in one step of the tree of Perron
+      - scope: G16/06-reduction
+        meaning: 'a connection form on a manifold with a free circle action, an invariant 1-form that is 1 on the field of the action'
 
   # S22 Chapter 11
 
@@ -6650,6 +6652,8 @@ symbols:
         meaning: 'an element of order 3 in \mathbb{F}_p'
       - scope: C9/11-post-quantum
         meaning: 'the bound of the shift c s in the rejection step of ML-DSA'
+      - scope: G16/06-reduction
+        meaning: 'the curvature form of a connection form \alpha, the 2-form on the base whose pullback is d\alpha'
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -18148,4 +18152,24 @@ symbols:
     volume: G16
   - latex: '\mathfrak{g}_x'
     meaning: 'the Lie algebra of the stabilizer of a point x, the \xi with \xi_M(x) = 0'
+    volume: G16
+  # G16 Symplectic Geometry, Chapter 6
+  - latex: 'P/G'
+    meaning: 'the space of the orbits of an action of a group G on a manifold P'
+    volume: G16
+  - latex: 'M//G'
+    meaning: 'the reduced space \mu^{-1}(0)/G of a manifold M with a moment map \mu of the group G'
+    concept: reduced-phase-space
+    volume: G16
+  - latex: 'M//_cG'
+    meaning: 'the reduced space \mu^{-1}(c)/G at a level c that the coadjoint action fixes'
+    concept: reduced-phase-space
+    volume: G16
+  - latex: '\mathcal{O}^-'
+    meaning: 'a coadjoint orbit \mathcal{O} with the opposite symplectic form -\omega_{\mathcal{O}}'
+    concept: coadjoint-orbit
+    volume: G16
+  - latex: 'M_{\ge c}'
+    meaning: 'the symplectic cut of M at c, which keeps the part \mu > c and adds the reduced space at c'
+    concept: symplectic-cut
     volume: G16

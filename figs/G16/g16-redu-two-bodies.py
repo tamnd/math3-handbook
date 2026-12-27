@@ -62,7 +62,7 @@ def draw(a, b):
     for y, s, dim, w in rows:
         b.rounded_rect(-w, y - 0.42, w, y + 0.42, 0.12, color="series1" if dim == "2" else "ink", width=style.VECTOR)
         b.label((0, y), s, pos="center")
-        b.text((-1.95, y), "dimension " + dim, size="footnotesize")
+        b.text((-2.1, y), "dimension " + dim, size="footnotesize")
     for y, s in ((2.0, "fix $P$"), (0.0, "forget $Q$")):
         b.path([(0, y - 0.5), (0, y - 1.5)], color="ink", width=style.VECTOR, arrow="->")
         b.text((0.08, y - 1.0), s, pos="right", size="footnotesize")

@@ -33,9 +33,9 @@ SEAM = np.array([RAD * math.cos(HALF), H - RAD * math.sin(HALF)])
 assert math.isclose(SEAM[0] / SEAM[1], math.tan(HALF))
 assert math.isclose(np.dot(SEAM - [0, H], SEAM), 0, abs_tol=1e-12)
 
-ALT = ("Two panels. On the left a disc with an orange boundary. Two blue dots lie opposite to each other, and two green "
+ALT = ("Two panels. On the left a disc with an orange boundary. Two blue dots lie opposite to each other, and two purple "
        "dots as well, and one half of the disc is shaded. On the right a drop with a sharp point at the bottom and a "
-       "round top. The top has an orange dot, and one blue and one green dot lie on the drop.")
+       "round top. The top has an orange dot, and one blue and one purple dot lie on the drop.")
 
 
 @figure("g16-redu-cone", size=(4.8, 2.4), panels=2, alt=ALT)

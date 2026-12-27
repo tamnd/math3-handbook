@@ -12,6 +12,7 @@ from mhb.figlib import figure, style
 
 L = (1.0, 2.0, 2.0, 2.5)
 D = 2.0
+BALL = 1.5      # the scale of the sphere in the right panel
 COLORS = ("series1", "series2", "series5", "series4")
 EL, AZ = math.radians(24), math.radians(-24)
 flat = lambda p: np.stack([math.cos(AZ) * p[..., 0] - math.sin(AZ) * p[..., 1],
@@ -40,15 +41,15 @@ LOW, HIGH = max(abs(L[0] - L[1]), abs(L[2] - L[3])), min(L[0] + L[1], L[2] + L[3
 assert (LOW, HIGH) == (1.0, 3.0)
 
 ALT = ("Two panels. The left panel shows four quadrilaterals in space with a dashed diagonal. A shaded triangle on the "
-       "diagonal is turned further from one to the next, in the colors blue, orange, red and green. The right panel "
+       "diagonal is turned further from one to the next, in the colors blue, orange, red and purple. The right panel "
        "shows a sphere between the heights 1 and 3 with a horizontal circle at the height 2 and four dots in the same "
        "colors on it.")
 
 
-@figure("g16-redu-quadrilateral", size=(5.3, 2.7), panels=2, alt=ALT)
+@figure("g16-redu-quadrilateral", size=(5.3, 2.3), panels=2, alt=ALT)
 def draw(a, b):
     for i, (c, col) in enumerate(zip(SHAPES, COLORS)):
-        q = flat(c) + np.array([3.6 * (i % 2), -3.0 * (i // 2)])
+        q = flat(c) + np.array([3.0 * (i % 2), -1.75 * (i // 2)])
         a.region(q[[0, 1, 2]], color=col, k=0.8)
         a.path(q[[2, 3, 0]], color="ink", width=1.1)
         a.path(q[[0, 1, 2]], color=col, width=1.3)
@@ -58,23 +59,23 @@ def draw(a, b):
     tilt = math.radians(20)
     view = np.array([math.cos(tilt), 0, math.sin(tilt)])
     f = lambda p: np.stack([p[..., 1], -math.sin(tilt) * p[..., 0] + math.cos(tilt) * p[..., 2]], axis=-1)
-    ring = lambda w: f(np.stack([np.cos(w), np.sin(w), 0 * w], axis=-1))
-    b.circle((0, 0), 1, color="ink", width=style.VECTOR)
+    ring = lambda w: BALL * f(np.stack([np.cos(w), np.sin(w), 0 * w], axis=-1))
+    b.circle((0, 0), BALL, color="ink", width=style.VECTOR)
     h = math.pi / 2
     b.path(ring(np.linspace(h, 3 * h, 60)), color="muted", width=style.CTRL, dash="dashed")
     b.path(ring(np.linspace(-h, h, 60)), color="ink", width=style.VECTOR)
     for k, col in enumerate(COLORS):
         w = math.radians(35) + k * h
         x = np.array([math.cos(w), math.sin(w), 0])
-        b.point(f(x), color=col, r=2.4, hollow=bool(view @ x < 0))
+        b.point(BALL * f(x), color=col, r=2.4, hollow=bool(view @ x < 0))
     for z in (-1, 1):
-        b.point(f(np.array([0, 0, z])), color="ink", r=1.8, hollow=z < 0)
-    b.path([(1.35, -1.1), (1.35, 1.25)], color="ink", width=style.VECTOR, arrow="->")
+        b.point(BALL * f(np.array([0, 0, z])), color="ink", r=1.8, hollow=z < 0)
+    b.path([(2.0, -1.65), (2.0, 1.85)], color="ink", width=style.VECTOR, arrow="->")
     for z, s in ((-1, "1"), (0, "2"), (1, "3")):
-        y = z * math.cos(tilt)
-        b.segment((1.3, y), (1.4, y), color="ink", width=style.VECTOR)
-        b.label((1.4, y), s, pos="right", size="footnotesize")
-    b.label((1.35, 1.25), "d", pos="right")
-    b.view(-1.15, 1.75, -1.3, 1.4)
+        y = BALL * z * math.cos(tilt)
+        b.segment((1.94, y), (2.06, y), color="ink", width=style.VECTOR)
+        b.label((2.06, y), s, pos="right", size="footnotesize")
+    b.label((2.0, 1.85), "d", pos="right")
+    b.view(-1.6, 2.5, -1.75, 2.0)
     a.caption = "four shapes with $d = 2$"
     b.caption = "the space of all shapes"

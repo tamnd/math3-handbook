@@ -1,6 +1,6 @@
 """G16, Chapter 6, fig:redu-levels. The reduced spheres of a circle action on CP^2 at five levels, and their area.
 
-At the level t the reduced space is a sphere of area t, drawn as a disc with the radius of the sphere, on one scale.
+At the level t the reduced space is a sphere of area t, drawn with its radius, on one scale.
 The program asserts the areas and that the integral of t from 0 to pi is pi^2/2, the volume of CP^2.
 """
 
@@ -25,7 +25,7 @@ ALT = ("Two panels. On the left a horizontal axis from 0 to pi with a dot at 0 a
 
 @figure("g16-redu-levels", size=(5.3, 2.1), panels=2, alt=ALT)
 def draw(a, b):
-    k = 1.0
+    k = 0.68     # one scale for all four spheres
     a.path([(-0.15, 0), (3.75, 0)], color="ink", width=style.VECTOR, arrow="->")
     for t in LEVELS:
         r = k * radius(t)
@@ -41,7 +41,7 @@ def draw(a, b):
     a.segment((math.pi, -0.06), (math.pi, 0.06), color="ink", width=style.VECTOR)
     a.label((0, -0.06), "0", pos="below", size="footnotesize")
     a.label((math.pi, -0.06), r"\pi", pos="below", size="footnotesize")
-    a.label((LEVELS[1], -0.06), "t", pos="below", size="footnotesize")
+    a.label((LEVELS[2], -0.06), "t", pos="below", size="footnotesize")
     a.label((3.75, 0), r"\mu", pos="above", size="footnotesize")
     a.view(-0.3, 4.0, -0.75, 2.1)
     s = LEVELS[2]

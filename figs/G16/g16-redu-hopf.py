@@ -11,8 +11,9 @@ import numpy as np
 
 from mhb.figlib import figure, style
 
-LATS = ((0.55, "series2", 8), (0.0, "series1", 9), (-0.55, "series5", 8))
-EL = math.radians(28)
+LATS = ((0.25, "series2", 7), (-0.55, "series1", 6))
+BALL = 2.3      # the scale of the sphere in the right panel
+EL = math.radians(40)
 VIEW = np.array([math.cos(EL), 0.0, math.sin(EL)])
 flat = lambda p: np.stack([p[..., 1], -math.sin(EL) * p[..., 0] + math.cos(EL) * p[..., 2]], axis=-1)
 
@@ -22,7 +23,7 @@ def start(h, a):
     return np.array([math.sqrt((1 + h) / 2) * np.exp(1j * a), math.sqrt((1 - h) / 2)])
 
 
-def orbit(h, a, n=120):
+def orbit(h, a, n=240):
     t = np.arange(n + 1) / n
     return np.exp(-2j * math.pi * t)[:, None] * start(h, a)
 
@@ -60,29 +61,29 @@ for h, col, n in LATS:
 assert math.isclose(abs(linking(CIRCLES[0][0], CIRCLES[1][0])), 1, abs_tol=0.01)
 assert math.isclose(abs(linking(CIRCLES[0][0], CIRCLES[-1][0])), 1, abs_tol=0.01)
 
-ALT = ("Two panels. On the left three families of linked circles in space, blue, orange and red, that wind around one "
-       "vertical axis like the circles on three nested tori. On the right a sphere with three circles of latitude in the "
-       "same colors and dots on them, one dot for each circle on the left.")
+ALT = ("Two panels. On the left two families of linked circles in space, a wide orange one and a narrow blue one, that "
+       "wind around one vertical axis like the circles on two nested tori. On the right a sphere with two circles of "
+       "latitude in the same colors and dots on them, one dot for each circle on the left.")
 
 
 @figure("g16-redu-hopf", size=(5.3, 2.6), panels=2, alt=ALT)
 def draw(a, b):
     parts = []
     for p, col, _ in CIRCLES:
-        for i in range(0, 120, 8):
-            q = p[i:i + 9:2]
+        for i in range(0, 240, 8):
+            q = p[i:i + 9]
             parts.append((float((q @ VIEW).mean()), flat(q), col))
     for _, q, col in sorted(parts, key=lambda s: s[0]):
-        a.path(q, color="white", width=2.0)
-        a.path(q, color=col, width=0.8)
-    ball = lambda h, w: flat(np.stack([math.sqrt(1 - h * h) * np.cos(w), math.sqrt(1 - h * h) * np.sin(w), h + 0 * w], -1))
-    b.circle((0, 0), 1, color="ink", width=style.VECTOR)
+        a.path(q, color="white", width=2.6)
+        a.path(q, color=col, width=1.0)
+    ball = lambda h, w: BALL * flat(np.stack([math.sqrt(1 - h * h) * np.cos(w), math.sqrt(1 - h * h) * np.sin(w), h + 0 * w], -1))
+    b.circle((0, 0), BALL, color="ink", width=style.VECTOR)
     for h, col, _ in LATS:
         e = math.acos(max(-1, min(1, -math.tan(EL) * h / math.sqrt(1 - h * h))))
         b.path(ball(h, np.linspace(e, 2 * math.pi - e, 60)), color=col, width=style.CTRL, dash="dashed")
         b.path(ball(h, np.linspace(-e, e, 60)), color=col, width=1.1)
     for _, col, x in CIRCLES:
-        b.point(flat(x), color=col, r=1.7, hollow=bool(VIEW @ x < -1e-9))
-    b.view(-1.25, 1.25, -1.2, 1.2)
+        b.point(BALL * flat(x), color=col, r=2.0, hollow=bool(VIEW @ x < -1e-9))
+    b.view(-2.6, 2.6, -2.6, 2.6)
     a.caption = "orbits in the level"
     b.caption = "the reduced space"

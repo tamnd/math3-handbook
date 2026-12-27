@@ -36,7 +36,7 @@ def draw(a, b):
         y = -1.45
         x = lambda m: -0.85 + 0.55 * m
         p.path([(x(0), y), (x(3.4), y)], color="ink", width=style.VECTOR, arrow="->")
-        p.segment((x(C), y), (x(3.0), y), color="series1", width=2.0)
+        p.segment((x(C), y), (x(3.25), y), color="series1", width=2.0)
         p.label((x(3.4), y), r"\mu", pos="above", size="footnotesize")
         p.point((x(C), y), color="series2", r=2.2)
         p.label((x(C), y), "c", pos="below", size="footnotesize")
