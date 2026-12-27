@@ -1,6 +1,7 @@
 key: schreibervanloan1989
 type: article
 authors: [Robert Schreiber, Charles Van Loan]
+last_names: [Schreiber, Van Loan]
 title: A storage-efficient WY representation for products of Householder transformations
 journal: SIAM Journal on Scientific and Statistical Computing
 volume: 10

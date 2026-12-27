@@ -5524,6 +5524,12 @@ Terms that the plan homes, by chapter:
 | 6 | pivotal category; spherical category | phạm trù pivotal; phạm trù cầu |
 | 6 | categorical trace; categorical dimension; Temperley-Lieb category | vết phạm trù; số chiều phạm trù; phạm trù Temperley-Lieb |
 | 6 | planar matching; normal word; block (of a word); dualizable (object, module) | cặp ghép phẳng, with cặp ghép as in C4; từ dạng chuẩn, as dạng chuẩn in Chapter 2, since chuẩn tắc is also canonical; khối; có đối ngẫu, and môđun có đối ngẫu for a dualizable module |
+| 6 | teleportation; quantum bit; shared pair | viễn tải lượng tử, no firm source, waits for a native reader (#2560); qubit; cặp hạt chung |
+| 6 | exact pairing (Mathlib); subfactor | ghép cặp chính xác (exact pairing); nhân tử con (subfactor), both no firm source, the English word stays in brackets (#2560) |
+| 6 | projective generator; generator (of a category, of an algebra) | vật sinh xạ ảnh; vật sinh for an object, phần tử sinh for an element |
+| 6 | closed loop, loop; circle (of a matching); nested | vòng khép kín, vòng; đường tròn; lồng nhau, lồng vào nhau |
+| 6 | converse relation; chain of subobjects; cyclic permutation | quan hệ ngược; xích các vật con, as xích in A2; hoán vị vòng quanh |
+| 6 | upper point, lower point; upper arc, lower arc; partner (of a point) | điểm trên, điểm dưới; cung trên, cung dưới; điểm được ghép với nó |
 | 7 | enriched category; enriched functor; enriched natural transformation | phạm trù làm giàu; hàm tử làm giàu; phép biến đổi tự nhiên làm giàu |
 | 7 | change of enrichment; Lawvere metric space | phép đổi phạm trù làm giàu; không gian mêtric Lawvere |
 | 7 | tensored category; cotensored category | phạm trù có tensor; phạm trù có đối tensor |
@@ -6105,3 +6111,62 @@ Terms that the plan homes, by chapter:
 | 5 | Rabin cryptosystem; Goldwasser-Micali cryptosystem | hệ mật Rabin; hệ mật Goldwasser-Micali |
 | 5 | quadratic residuosity assumption | giả thiết thặng dư bậc hai |
 | 5 | OAEP (optimal asymmetric encryption padding) | OAEP (phần đệm mã hóa bất đối xứng tối ưu) |
+
+### 5.49 Proof Theory (F13)
+
+These words were decided from the plan (docs/plan/86_f13.md) and compared with the registry and with the Vietnamese pages of F2, F3, F5 and F7. They hold for the whole volume. The words of F2, F3, F5 and F7 stay: phép suy dẫn (derivation), nhân chứng (witness), dãy suy diễn (sequent), quy tắc cắt (cut rule), khử cắt (cut elimination), điều kiện biến riêng (eigenvariable condition), phép dịch âm (negative translation), hàm đệ quy nguyên thủy (primitive recursive function), tính phi mâu thuẫn (consistency) and phi vị từ (impredicative). When a chapter makes a word a registry concept, the registry term rules. The title of the volume is Lý thuyết chứng minh.
+
+These words have no firm source and wait for a native reader (#2560): finitary, cut rank, midsequent, realizability, modified realizability, free cut, witnessing method, smash function, comprehension, predicativity, accessible part, collapsing function, norm of a notation and boundedness theorem. The first use of each in the volume has the English word in brackets.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| proof (as an object); derivation | chứng minh; phép suy dẫn |
+| finitary; finitary proof | hữu hạn luận; chứng minh hữu hạn luận. Hữu hạn alone means finite |
+| real statement; ideal statement (Hilbert) | mệnh đề thực; mệnh đề lý tưởng |
+| height of a derivation; rank of a cut | chiều cao của phép suy dẫn; hạng của phép cắt |
+| witness; witnessing term | nhân chứng; hạng thức làm nhân chứng |
+| ordinal notation; code for an ordinal | hệ ký hiệu số thứ tự; mã của số thứ tự |
+| provable; provably total | chứng minh được; toàn phần một cách chứng minh được |
+| reflection (of a theory) | phản xạ. Nguyên lý phản chiếu is the principle of F3 on the levels of the universe |
+| schema | lược đồ in arithmetic. F3 has sơ đồ tiên đề thay thế |
+| comprehension | nội hàm: tiên đề nội hàm số học. Bao hàm is inclusion |
+| colouring; homogeneous set | phép tô màu; tập thuần nhất |
+| battle of Hercules and the hydra; head | trận đấu giữa Hercules và con hydra; đầu |
+| fragment of arithmetic | mảnh của số học |
+| predicative; impredicative | vị từ; phi vị từ, as in F7 |
+| ordinal analysis | phân tích số thứ tự |
+| collapse (of ordinals) | phép thu gọn. Phép co is the Mostowski collapse of F3 |
+| base theory | lý thuyết nền |
+| the planned volume F20 | cuốn sách dự kiến F20 |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | Hilbert's program; finitary proof; primitive recursive arithmetic | chương trình Hilbert; chứng minh hữu hạn luận; số học đệ quy nguyên thủy |
+| 1 | conservative extension; speed-up of proofs | mở rộng bảo toàn; sự rút ngắn chứng minh |
+| 2 | one-sided sequent calculus; negation normal form; cut rank | phép tính dãy suy diễn một phía; dạng chuẩn phủ định; hạng cắt |
+| 2 | Herbrand's theorem; Herbrand normal form; Skolemization; midsequent theorem | định lý Herbrand; dạng chuẩn Herbrand; phép Skolem hóa; định lý dãy suy diễn giữa |
+| 3 | ordinal notation; natural sum; norm of an ordinal notation | hệ ký hiệu số thứ tự; tổng tự nhiên; chuẩn của một ký hiệu số thứ tự |
+| 3 | fundamental sequence; schema of transfinite induction; multiset order | dãy cơ bản; lược đồ quy nạp siêu hạn; thứ tự trên các đa tập |
+| 4 | ω-rule; infinitary derivation; boundedness theorem | quy tắc ω; phép suy dẫn vô hạn; định lý về tính bị chặn |
+| 4 | proof-theoretic ordinal; Gentzen jump | số thứ tự chứng minh; bước nhảy Gentzen |
+| 5 | provably total function; fast-growing hierarchy; Hardy hierarchy | hàm toàn phần chứng minh được; hệ thống phân cấp tăng nhanh; hệ thống phân cấp Hardy |
+| 5 | controlled descending sequence; reflection principle for a theory | dãy giảm có kiểm soát; nguyên lý phản xạ của một lý thuyết |
+| 6 | independence result; hydra game; relatively large set; Paris-Harrington principle | kết quả độc lập; trò chơi hydra; tập lớn tương đối; nguyên lý Paris-Harrington |
+| 7 | Heyting arithmetic; realizability; Friedman translation; Markov's principle | số học Heyting; tính hiện thực hóa được; phép dịch Friedman; nguyên lý Markov |
+| 7 | modified realizability; Dialectica interpretation; no-counterexample interpretation | tính hiện thực hóa được cải biên; phép diễn giải Dialectica; phép diễn giải không phản ví dụ |
+| 8 | Σₙ induction; least number principle for a class of formulas; collection schema | quy nạp Σₙ; nguyên lý số nhỏ nhất cho một lớp công thức; lược đồ thu thập |
+| 8 | free cut; witnessing method | phép cắt tự do; phương pháp nhân chứng |
+| 9 | bounded arithmetic; Parikh's theorem; smash function | số học bị chặn; định lý Parikh; hàm thăng |
+| 9 | bounded recursion on notation; polynomial induction | đệ quy bị chặn theo ký hiệu; quy nạp đa thức |
+| 10 | second-order arithmetic; recursive comprehension; arithmetical comprehension | số học bậc hai; tiên đề nội hàm đệ quy; tiên đề nội hàm số học |
+| 10 | ω-model; Turing ideal; weak Kőnig lemma; low basis theorem; reverse mathematics | ω-mô hình; iđêan Turing; bổ đề Kőnig yếu; định lý cơ sở bậc thấp; toán học đảo ngược |
+| 11 | Veblen function; Γ₀; well-ordering principle for an ordinal function | hàm Veblen; Γ₀; nguyên lý thứ tự tốt cho một hàm số thứ tự |
+| 11 | ramified analysis; predicativity; well-quasi-order; Kruskal's tree theorem | giải tích phân tầng; tính vị từ; tựa thứ tự tốt; định lý cây Kruskal |
+| 12 | inductive definition; theory of one inductive definition; accessible part | định nghĩa quy nạp; lý thuyết một định nghĩa quy nạp; phần đạt tới được |
+| 12 | ordinal collapsing function; Bachmann-Howard ordinal; Π¹₁ comprehension | hàm thu gọn số thứ tự; số thứ tự Bachmann-Howard; tiên đề nội hàm Π¹₁ |
+
+Volumes named in the front and back matter: F2 Logic; F3 Lý thuyết tập hợp; F5 Tính toán được; F7 Lý thuyết kiểu; F8 Lý thuyết mô hình; F9 Phương pháp forcing; F16 Bản số lớn và các mô hình trong; F20 Toán học đảo ngược; F22 Khai thác chứng minh; D17 Lý thuyết Ramsey; D24 Độ phức tạp mạch và chứng minh.

@@ -71,9 +71,11 @@ title: Solutions
 :::
 
 ::: solution exr:int-order-proofs
-1. $c - a = (c - b) + (b - a)$, a sum of two positive integers, so it is positive by rule 6.
-2. $(b + c) - (a + c) = b - a$, which is positive.
-4. $b - a$ is positive, and $-c$ is positive by rule 7. By rule 6 their product $(b - a)(-c) = ac - bc$ is positive, so $bc < ac$.
+*Part 1.* $c - a = (c - b) + (b - a)$, a sum of two positive integers, so it is positive by rule 6.
+
+*Part 2.* $(b + c) - (a + c) = b - a$, which is positive.
+
+*Part 4.* $b - a$ is positive, and $-c$ is positive by rule 7. By rule 6 their product $(b - a)(-c) = ac - bc$ is positive, so $bc < ac$.
 :::
 
 ::: solution exr:div-gcd-scaling

@@ -12,6 +12,9 @@ limits its growth [@wilkinson1961]. The bound gives $f(10) = 19.3$, $f(100) = 35
 At step $k$ of elimination, **rook pivoting** takes as the pivot an entry of the active block that is largest in absolute value in its row and also in its column of the block. It finds one by a search that alternates between columns and rows. Start with column $k$ and its largest entry. Then take the largest entry in the row of that entry, then the largest in the column of the new entry. Go on in this way until an entry is largest in both its row and its column. Rows and columns are exchanged to bring the pivot to position $(k, k)$. So the result is $PAQ = LU$ as for complete pivoting.
 :::
 
+::: lean def:luc-rook
+:::
+
 The name comes from chess: the search moves like a rook. The pivot need not be the largest entry of the block. Still, the multipliers in its column satisfy $\lvert l_{ik} \rvert \le 1$, as for partial pivoting, and the ratios $u_{kj}/u_{kk}$ in its row also have size at most 1.
 
 Each move goes to an entry strictly larger than the last one, so the search never returns to a row or a column that it has scanned. At step $k$ it scans at most the $n - k + 1$ rows and $n - k + 1$ columns of the block, and the worst case is about $\frac{2}{3} n^{3}$ comparisons in all. This is the order of complete pivoting. In practice the search stops after a few scans.

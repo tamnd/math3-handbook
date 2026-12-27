@@ -1,0 +1,12 @@
+key: yangbarron1999
+type: article
+authors: [Yuhong Yang, Andrew Barron]
+title: Information-theoretic determination of minimax rates of convergence
+journal: Annals of Statistics
+volume: 27
+number: 5
+year: 1999
+pages: 1564-1599
+doi: 10.1214/aos/1017939142
+open: true
+note: Finds minimax rates for the estimation of densities from the metric entropy of the class, with lower bounds by Fano's inequality.

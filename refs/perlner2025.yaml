@@ -1,0 +1,10 @@
+key: perlner2025
+type: web
+authors: [Ray Perlner]
+title: "FIPS 206: FN-DSA (Falcon)"
+publisher: NIST Computer Security Resource Center
+year: 2025
+url: https://csrc.nist.gov/presentations/2025/fips-206-fn-dsa-falcon
+accessed: 2026-12-26
+open: true
+note: The talk of 25 September 2025 at the Sixth PQC Standardization Conference on the planned standard FN-DSA built on Falcon.

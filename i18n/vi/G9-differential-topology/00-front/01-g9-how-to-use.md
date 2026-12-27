@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G9-differential-topology/00-front/01-g9-how-to-use.md
-source_hash: "32c7be6d"
+source_hash: "688998ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn trước mà chương dùng.
 4. Các mục. Một ý tưởng mới được thấy lần đầu trong số chiều 1 hoặc 2, nơi một hình vẽ đã là một chứng minh. Sau đó là các định nghĩa, các định lý và một trường hợp trong một số chiều không vẽ được hình. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Một mục gần cuối mỗi chương đưa ra các thuật toán với chương trình trong ngôn ngữ Go. Ví dụ là các số móc nối từ một hình vẽ, đồng điều của một phân tích quai và các điểm tới hạn của một hàm trên một mặt xuyến. Các chương trình nằm trong thư mục `examples/G9` của mã nguồn cuốn sách, cùng với các phép thử kiểm tra những con số của chúng.
-6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó cho đến nay có ít tôpô vi phân. Mỗi chương nối các định lý của nó với Mathlib khi chúng có ở đó, và nói định lý nào không có. Mỗi chương có một bài tập bằng Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó cho đến nay có ít tôpô vi phân. Phần ghi chú của mỗi chương cho biết Mathlib có gì và chưa có gì về chủ đề của chương. Mỗi chương có một bài tập bằng Lean. F1, Chương 12 dạy cách đọc Lean.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, với đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, chúng đi đến đâu trong toán học sau này, và các sách khác.
 9. Một bản tóm tắt.

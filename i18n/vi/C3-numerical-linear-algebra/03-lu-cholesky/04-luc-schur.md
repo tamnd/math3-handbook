@@ -1,7 +1,7 @@
 ---
 title: Phần bù Schur
 source: content/C3-numerical-linear-algebra/03-lu-cholesky/04-luc-schur.md
-source_hash: "a27c9153"
+source_hash: "ab8ea899"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $A$ là một ma trận $n \times n$ ở dạng khối
 $$ A = \begin{pmatrix} A_{11} & A_{12} \\ A_{21} & A_{22} \end{pmatrix} , $$
 với $A_{11}$ cấp $k$ và khả nghịch. **Phần bù Schur** của $A_{11}$ trong $A$ là ma trận cấp $n - k$
 $$ S = A_{22} - A_{21} A_{11}^{-1} A_{12} . $$ {#eq:luc-schur}
+:::
+
+::: lean def:luc-schur-complement
 :::
 
 Với $k = 1$, khối $A_{11}$ là số $a_{11}$, và $S$ là ma trận của @eq:luc-outer.
@@ -36,6 +39,9 @@ trong đó $L_{11}$ là tam giác dưới đơn vị, $U_{11}$ là tam giác tr�
 $$ \tilde{A}_{22} = A_{22} - L_{21} U_{12} = A_{22} - (A_{21} U_{11}^{-1})(L_{11}^{-1} A_{12}) = A_{22} - A_{21} A_{11}^{-1} A_{12} = S . $$
 :::
 
+::: lean prop:luc-schur-det
+:::
+
 Phần 3 nói rằng phép khử không phụ thuộc vào cách nó được gom nhóm. Khử từng cột một hay một khối $k$ cột cùng lúc, như thuật toán khối làm, thì cùng một ma trận còn lại. Nó cũng cho các phần tử trụ theo các định thức. Gọi $A_k$ là khối đầu cấp $k$. Theo các phần 1 và 3, $\det A_k$ là tích của $k$ phần tử trụ đầu tiên, nên phần tử trụ của bước $k$ là $\det A_k / \det A_{k - 1}$. Đây là công thức mà Wilkinson dùng để xây dựng cận @eq:luc-complete-bound.
 
 Lấy ma trận
@@ -54,6 +60,9 @@ Cho $A$ đối xứng và [[positive-definite|xác định dương]], ở dạng
 Với $x \ne 0$ có độ dài $k$, $x^{\mathsf T} A_{11} x$ là dạng toàn phương của $A$ tại vectơ $(x, 0)$, nên nó dương. Vì $A$ đối xứng, $A_{21} = A_{12}^{\mathsf T}$, và $S^{\mathsf T} = A_{22}^{\mathsf T} - A_{12}^{\mathsf T} A_{11}^{-\mathsf T} A_{21}^{\mathsf T} = S$. Cho $y \ne 0$ có độ dài $n - k$, và đặt $x = -A_{11}^{-1} A_{12} y$. Khi đó
 $$ \begin{pmatrix} x \\ y \end{pmatrix}^{\mathsf T} A \begin{pmatrix} x \\ y \end{pmatrix} = x^{\mathsf T} A_{11} x + 2 x^{\mathsf T} A_{12} y + y^{\mathsf T} A_{22} y = y^{\mathsf T} A_{21} A_{11}^{-1} A_{12} y - 2 y^{\mathsf T} A_{21} A_{11}^{-1} A_{12} y + y^{\mathsf T} A_{22} y , $$
 và biểu thức này là $y^{\mathsf T} S y$. Vectơ $(x, y)$ khác 0, nên $y^{\mathsf T} S y > 0$.
+:::
+
+::: lean thm:luc-schur-spd
 :::
 
 Với $k = 1$, định lý cho lại sự tồn tại của [[cholesky-factorization|phân tích Cholesky]] (@thm:cholesky): phần tử trụ $a_{11}$ dương, phần bù Schur xác định dương, và quy nạp làm phần còn lại. Vậy phép khử không chọn trụ không bao giờ thất bại trên một ma trận xác định dương, và mọi phần tử trụ đều dương. Phép kiểm thử `TestSchur` kiểm tra điều này trên các ma trận xác định dương ngẫu nhiên cấp 12 với mọi $k$.

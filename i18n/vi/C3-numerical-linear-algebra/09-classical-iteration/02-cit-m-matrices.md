@@ -1,7 +1,7 @@
 ---
 title: Ma trận M
 source: content/C3-numerical-linear-algebra/09-classical-iteration/02-cit-m-matrices.md
-source_hash: "e54ac039"
+source_hash: "ad032c53"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Cho $B \ge 0$ là một ma trận vuông.
 
 ::: definition def:cit-m-matrix (Ma trận M)
 Một ma trận vuông thực $A$ là một **ma trận Z** nếu $a_{ij} \le 0$ với mọi $i \ne j$. Nó là một **ma trận M** nếu $A = sI - B$ với $B \ge 0$ và $s > \rho(B)$.
+:::
+
+::: lean def:cit-m-matrix
 :::
 
 Mọi ma trận M là một ma trận Z. Ma trận 5 điểm là $4I - B$, trong đó $B$ có một số 1 cho mỗi cặp điểm kề nhau, và $\rho(B) = 4 \cos \pi h < 4$ theo @eq:cit-jacobi-eig. Vậy nó là một ma trận M.
