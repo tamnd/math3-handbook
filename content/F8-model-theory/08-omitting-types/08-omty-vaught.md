@@ -46,7 +46,7 @@ Let $\mathcal{L}$ be a countable language and let $T$ be a complete $\mathcal{L}
 
 **Vaught's conjecture** is the statement that each complete theory $T$ in a countable language has $I(T, \aleph_0) \leq \aleph_0$ or $I(T, \aleph_0) = 2^{\aleph_0}$. Vaught asked this question in 1961 [@vaught1961]. If the continuum hypothesis holds, then $\aleph_1 = 2^{\aleph_0}$, and Morley's theorem gives the statement. So the question has content only when the continuum hypothesis fails.
 
-Shelah, Harrington and Makkai proved the conjecture for the ω-stable theories of Chapter 10 [@harringtonmakkaishelah1984]. In this book Vaught's conjecture stays a conjecture. Preprints of late 2026 claim a counterexample, and the notes of this chapter give their state.
+Shelah, Harrington and Makkai proved the conjecture for the $\omega$-stable theories of Chapter 10 [@harringtonmakkaishelah1984]. In this book Vaught's conjecture stays a conjecture. Preprints of late 2026 claim a counterexample, and the notes of this chapter give their state.
 
 ::: check chk:omty-vaught
 
