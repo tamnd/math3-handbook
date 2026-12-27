@@ -1,0 +1,9 @@
+title: "Nhóm hoán vị, tính nguyên thủy và tính bắc cầu bội"
+budget: 39
+concepts: [semiregular-action, regular-action, holomorph, block-of-imprimitivity, block-system, primitive-permutation-group, orbital-graph, suborbit, characteristic-subgroup, minimal-normal-subgroup, elementary-abelian-group, socle-of-group, multiply-transitive-action, sharply-transitive-action, jordan-theorem-primitive-groups]
+figures: [a15-prim-opening, a15-prim-regular, a15-prim-blocks, a15-prim-lattice, a15-prim-minimal-block, a15-prim-orbitals, a15-prim-two-minimal, a15-prim-projective-line, a15-prim-giant]
+sources: [dixon1996, wielandt1964, seress2003, praegerschneider2018, galois1846, jordan1870, jordan1872, burnside1911, bochert1889, higman1967, atkinson1975, kriz2008, diaconis1983, dixon1969, maroti2002, cameron1982, coutts2011, jones2014, oeisa000019, mathlib2026]
+source: content/A15-finite-group-theory/01-permutation-groups/chapter.yaml
+source_hash: "4296046c"
+translator: agent
+reviewed_by: ""

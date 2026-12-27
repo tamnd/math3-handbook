@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.84pt" height="130.83pt" viewBox="0 0 320.84 130.83">
 <!-- figure n24-gkrn-cayley from figs/N24/n24-gkrn-cayley.py, function cayley; fig:gkrn-cayley -->
-<metadata id="m3-figure">{"name": "n24-gkrn-cayley", "source": "figs/N24/n24-gkrn-cayley.py", "function": "cayley", "labels": ["fig:gkrn-cayley"], "sha256": "4a4dc3bc7f1c86f73523bad9ad3e17001be76d2193fe3b6b2134738ec643f1b1", "alt": "Left: the plane of omega with the upper half shaded. On the real line dots at -1, 0 and 1, and at both ends the names minus infinity and infinity. A dot at i. Right: the unit circle with a shaded inside. The points 1, i, -1 and -i are marked with the names of their originals, and 0 is the image of i."}</metadata>
+<metadata id="m3-figure">{"name": "n24-gkrn-cayley", "source": "figs/N24/n24-gkrn-cayley.py", "function": "cayley", "labels": ["fig:gkrn-cayley"], "sha256": "fc62ab2e4fd2ca8fae58a14fa7f04a810e6718b6787eccd848144931e3563a39", "alt": "Left: the plane of omega with the upper half shaded. On the real line dots at -1, 0 and 1, and at both ends the names minus infinity and infinity. A dot at i. Right: the unit circle with a shaded inside. The points 1, i, -1 and -i are marked with the names of their originals, and 0 is the image of i."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -79,7 +79,7 @@
 <use xlink:href="#glyph-0-4" x="80.445" y="28.817"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="73.281" y="101.177"/>
+<use xlink:href="#glyph-0-5" x="22.437" y="21.739"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="71.12" y="123.529"/>

@@ -1,0 +1,3 @@
+# The figure a15-prim-regular has no words: only the Vietnamese alt text is needed.
+alt:
+  a15-prim-regular: 'Cùng một đồ thị được vẽ hai lần. Tam giác ngoài có các đỉnh 1, a và a bình phương, tam giác trong có các đỉnh b, ab và a bình phương b. Các mũi tên nét liền đi từ 1 đến a, từ a đến a bình phương rồi trở về 1, và theo chiều ngược lại từ b đến a bình phương b, đến ab rồi trở về b. Các đoạn nét đứt nối 1 và b, a và ab, a bình phương và a bình phương b. Bên trái: các mũi tên đậm hai đầu giữa 1 và b, a và a bình phương b, a bình phương và ab. Bên phải: các mũi tên đậm hai đầu dọc theo ba đoạn nét đứt.'

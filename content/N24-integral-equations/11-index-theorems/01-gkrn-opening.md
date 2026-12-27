@@ -11,7 +11,7 @@ As $z$ goes once around the circle, $a(z)$ runs along the closed curve of @fig:g
 ::: example ex:gkrn-opening (Null vectors for z² + z/2)
 *No null vector.* If $(a - \lambda) f = 0$ with $f \in H^2$, then $f = 0$ almost everywhere, because the polynomial $a - \lambda$ has at most two zeros. So $T(a) - \lambda$ has no null vector, for each $\lambda$.
 
-*The conditions.* Let $\lambda$ be a point that is not on the curve. Then $|a - \lambda| \ge \delta > 0$ on $\mathbb{T}$. So $\lVert (a - \lambda) f \rVert_2 \ge \delta \lVert f \rVert_2$, and the range of $T(a) - \lambda$ is closed. By @prop:hilb-perp-perp it consists of all $g$ that are orthogonal to the null vectors of the adjoint operator $T(\overline{a} - \overline{\lambda})$ (@eq:tplz-adjoint). So the number of independent conditions is the number of independent null vectors of the adjoint operator. On the coefficients $g_0, g_1, \dots$ this operator acts by
+*The conditions.* Let $\lambda$ be a point that is not on the curve. Then $|a - \lambda| \ge \delta > 0$ on $\mathbb{T}$. So $\lVert (a - \lambda) f \rVert_2 \ge \delta \lVert f \rVert_2$, and the range of $T(a) - \lambda$ is closed. By @prop:hilb-perp-perp it consists of all $g$ that are orthogonal to the null vectors of the adjoint operator, and this is $T(\overline{a} - \overline{\lambda})$ by @eq:tplz-adjoint. So the number of independent conditions is the number of independent null vectors of the adjoint operator. On the coefficients $g_0, g_1, \dots$ this operator acts by
 $$ g_j \; \longmapsto \; -\overline{\lambda} \, g_j + \tfrac12 g_{j+1} + g_{j+2} . $$ {#eq:gkrn-opening-adjoint}
 If $w$ is a zero of $a - \lambda$ with $|w| < 1$, then $g_j = \overline{w}^{\,j}$ is a null vector, because the right side is $\overline{w}^{\,j} \, \overline{(a(w) - \lambda)} = 0$. It belongs to the function
 $$ k_w(z) = \sum_{j \ge 0} \overline{w}^{\,j} z^j = \frac{1}{1 - \overline{w} z} . $$ {#eq:gkrn-opening-kernel}
@@ -36,7 +36,7 @@ In each row the number of null vectors minus the number of conditions is *minus*
 
 A null vector is an infinite sequence, and a program sees only finitely many entries. Let $M$ be the matrix with the first $n$ columns of $T(a) - \lambda$. All entries below row $n + 2$ are 0 in these columns, so we keep $n + 2$ rows. Then $\lVert M x \rVert$ is the norm of $(T(a) - \lambda) f$ for the polynomial $f$ with the coefficients $x$, without an error. A null vector with small late coefficients gives, after a cut, a vector $x$ with $\lVert Mx \rVert < \varepsilon \lVert x \rVert$.
 
-So the program counts the dimension of the largest space on which $\lVert Mx \rVert < \varepsilon \lVert x \rVert$ for $x \ne 0$. This is the number of negative eigenvalues of $M^* M - \varepsilon^2 I$. Elimination without row exchanges writes this matrix as $L D L^*$ with a diagonal matrix $D$. Since $L$ is invertible, the count is the number of negative entries of $D$, the pivots.
+So the program counts the dimension of the largest space on which $\lVert Mx \rVert < \varepsilon \lVert x \rVert$ for $x \ne 0$. This is the number of negative eigenvalues of $M^* M - \varepsilon^2 I$. Elimination without row exchanges writes this matrix as $L D L^*$ with a diagonal matrix $D$. This works as long as no pivot, that is, no entry of $D$, is 0. Since $L$ is invertible, Sylvester's law of inertia (@thm:form-hermitian-inertia) says that the count is the number of negative pivots.
 
 ```go file=examples/N24/index/index.go region=pivots
 count := 0

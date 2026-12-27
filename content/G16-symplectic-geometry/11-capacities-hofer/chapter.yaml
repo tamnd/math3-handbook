@@ -1,0 +1,5 @@
+title: Symplectic capacities and the Hofer metric
+budget: 40
+concepts: [symplectic-capacity, gromov-width, hofer-zehnder-capacity, symplectic-homeomorphism, hofer-norm, hofer-metric, displacement-energy, symplectic-folding, ellipsoid-embedding-staircase]
+figures: [g16-hofr-limit, g16-hofr-ellipsoid, g16-hofr-transport, g16-hofr-levels, g16-hofr-derivative, g16-hofr-displace, g16-hofr-fold, g16-hofr-staircase, g16-hofr-pentagons]
+sources: [gromov1985, hoferzehnder1994, siburg1993, ginzburggurel2003, struwe1990, eliashberg1987, ekelandhofer1989, hofer1990, lalondemcduff1995, eliashbergpolterovich1993, usher2010, hutchings2011, mcduff2011, mcduffschlenk2012, haimkislevostrover2026, viterbo2000, artsteinkarasevostrover2014, openai2026cd, tangzhang2026, viterbo1987, schlenk2017, hutchings2011b, mcduffsalamon2017, polterovich2001]

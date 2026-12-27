@@ -96,7 +96,7 @@ Vậy $u = Ku$, và $u \ne 0$. Nhưng $u(t)$ có dáng điệu như $\frac1t$ �
 
 Một chương trình thay tích phân bằng một tổng hữu hạn trên các điểm lưới $t_i = i d$ với bước $d = T/m$.
 
-::: algorithm alg:volt-trapezoid (Quy tắc hình thang cho một phương trình loại hai)
+::: algorithm alg:volt-trapezoid (Công thức hình thang cho một phương trình loại hai)
 **Đầu vào:** hàm $g$ trên $[0, T]$ và hàm $k$ trên $\Delta$, cả hai đều liên tục, và một số nguyên $m \ge 1$ với $\frac d2 \max |k| < 1$.
 
 **Đầu ra:** các xấp xỉ $u_i$ của $u(t_i)$ với $i = 0, \dots, m$.

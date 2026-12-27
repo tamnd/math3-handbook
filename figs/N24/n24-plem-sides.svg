@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.24pt" height="178.83pt" viewBox="0 0 271.24 178.83">
-<!-- figure n24-plem-sides from figs/N24/n24-plem-sides.py, function sides; no label -->
-<metadata id="m3-figure">{"name": "n24-plem-sides", "source": "figs/N24/n24-plem-sides.py", "function": "sides", "labels": [], "sha256": "4d4946b5cbf7e9eb220ae1619628407ebf9dad16a5bdb9460401f0716687f0db", "alt": "A closed curve with an arrow that shows the counterclockwise direction. The inside is light and has the name D. A straight line crosses the curve at a right angle at a point t. Three dots on it come near t from the inside, and three other dots come near t from the outside."}</metadata>
+<!-- figure n24-plem-sides from figs/N24/n24-plem-sides.py, function sides; fig:plem-sides -->
+<metadata id="m3-figure">{"name": "n24-plem-sides", "source": "figs/N24/n24-plem-sides.py", "function": "sides", "labels": ["fig:plem-sides"], "sha256": "ccdeee625ddc9c635e9c49da5e0ade554729426ee235e3e341db3315bf95222f", "alt": "A closed curve with two arrows that show the counterclockwise direction. The inside is light and has the name D. A straight line crosses the curve at a right angle at a point t. Three dots on it come near t from the inside, and three other dots come near t from the outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

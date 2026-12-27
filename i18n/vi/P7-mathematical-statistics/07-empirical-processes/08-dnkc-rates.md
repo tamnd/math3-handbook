@@ -82,7 +82,7 @@ Khi dữ liệu nhiều gấp $100$ lần, sai số thứ nhất giảm $4.6$ l�
 :::
 
 ::: figure fig:dnkc-cube-root {fig=p7-dnkc-cube-root width=0.8}
-Sai số trong $500$ mẫu mô phỏng từ $N(0, 1)$, trên các thang logarit: tâm của khoảng tốt nhất (điểm tô đặc) và trung vị (điểm rỗng). Đường thẳng nét liền có hệ số góc $-\frac13$ và đường thẳng nét đứt có hệ số góc $-\frac12$.
+Sai số trong $500$ mẫu mô phỏng từ $N(0, 1)$, trên các thang lôgarit: tâm của khoảng tốt nhất (điểm tô đặc) và trung vị (điểm rỗng). Đường thẳng nét liền có hệ số góc $-\frac13$ và đường thẳng nét đứt có hệ số góc $-\frac12$.
 :::
 
 ::: check chk:dnkc-rates

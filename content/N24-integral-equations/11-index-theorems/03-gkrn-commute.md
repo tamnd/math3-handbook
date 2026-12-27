@@ -26,7 +26,7 @@ Since $I - P = JPJ$, we have $P a (I - P) = (P a J P) \, J$. The operator $PaJP$
 Part 2 is the statement of @lem:siec-commutator for the circle. There a kernel gave the proof, on a general curve. Here the reason is the matrix. The two parts in @eq:gkrn-two-corners are the corners of the two-sided matrix $(a_{j-k})$ where one index is negative and the other is not. For a trigonometric polynomial these corners have only finitely many entries. @fig:gkrn-corner shows the same for the matrix of $T(ab) - T(a)T(b)$.
 
 ::: figure fig:gkrn-corner {fig=n24-gkrn-corner width=0.85}
-The first 16 rows and columns of $T(ab) - T(a) T(b)$ on a logarithmic scale. Left: $a = b = \frac{1}{1.4 - \cos\theta}$, an analytic symbol. Right: $a = b = 1$ on the upper half of the circle and $-1$ on the lower half, as in @ex:gkrn-two-jumps. On the left the entries decrease by a fixed factor from one row to the next. On the right they decrease slowly.
+The first 16 rows and columns of $T(ab) - T(a) T(b)$ on a logarithmic scale. Left: $a = b = \frac{1}{1.4 - \cos\theta}$, an analytic symbol. Right: $a = b = 1$ on the upper half of the circle and $-1$ on the lower half, as in @ex:gkrn-two-jumps. On the left the entries decrease by a fixed factor from one row to the next. On the right they decrease slowly. White cells are entries below $10^{-4}$ on the left, and entries equal to 0 on the right.
 :::
 
 ::: example ex:gkrn-two-jumps (Two symbols with a jump)
@@ -88,8 +88,8 @@ sends $z^k$ to $z^j$, and all other powers to 0. So $\mathcal{A}$ contains each 
 
 So one operator, the shift, with its adjoint creates all of $\mathcal{T}$. Modulo compact operators the shift is the function $z$, and each element is a continuous function of it. We can now read questions about $\mathcal{T}$ as questions about functions. For instance, a function $a$ without zeros has the inverse $\frac1a$ in $C(\mathbb{T})$, and so $T(a)$ has the inverse $T(\frac1a)$ up to compact operators. The next section starts from this remark.
 
-::: pitfall pit:gkrn-no-homomorphism (The index is lost in the quotient algebra)
-The class of $T(a)$ in $\mathcal{T}/\mathcal{K}$ is the function $a$. For each $a$ without zeros this function is invertible, and nothing in the algebra $C(\mathbb{T})$ says that $T(z)$ is worse than $T(1) = I$. The index is a further number of the function, and the quotient algebra does not show it. It is the obstacle to an invertible operator in the class: if $\operatorname{ind} T(a) \ne 0$, no operator $T(a) + K$ is invertible.
+::: pitfall pit:gkrn-no-homomorphism (An invertible class with no invertible operator)
+The class of $T(a)$ in $\mathcal{T}/\mathcal{K}$ is the function $a$. If $a$ has no zeros, the class is invertible, for $a = z$ as well as for $a = 1$. But $T(z)$ is not invertible. The index depends only on the class, and it is the obstacle to an invertible operator in the class: if $\operatorname{ind} T(a) \ne 0$, no operator $T(a) + K$ is invertible. That a class is invertible does not tell us its index. For this we need the winding number of $a$, in @sec:gkrn-gohberg-krein.
 :::
 
 ::: check chk:gkrn-commute

@@ -51,9 +51,9 @@ that is, when $g(\frac12) = 0$. Then $f = \frac{g}{z - 1/2}$.
 The function $a(z) = 1 - \frac z2$ has its zero at 2. The curve is a circle around 1 with the radius $\frac12$, and it does not go around 0. The index is 0. Here $T(a)$ is invertible, and the inverse is $T\big( \frac{1}{1 - z/2} \big)$ by @prop:tplz-product, because both symbols are in $H^\infty$.
 :::
 
-## What the index does not see
+## Consequences
 
-The two dimensions $\dim \ker T(a)$ and $\operatorname{codim} \operatorname{ran} T(a)$ depend on the symbol, and for $T(a) + K$ also on $K$. Only their difference is fixed by the curve. Three consequences are used often.
+For $T(a) + K$ the dimension of the null space and the codimension of the range also depend on $K$. Only their difference is fixed by the curve. For $K = 0$ the curve gives both numbers, as @sec:gkrn-spectrum shows. Three consequences are used often.
 
 1. *A small change of the symbol keeps the index.* If $b$ is continuous and $|b - a| < |a|$ on $\mathbb{T}$, then $\operatorname{wind} b = \operatorname{wind} a$ (@prop:rhpr-index, part 2).
 2. *Products.* For continuous $a$ and $b$ without zeros the index of $T(a) T(b)$ is $-\operatorname{wind} a - \operatorname{wind} b$. This is also the index of $T(ab)$, in agreement with @prop:gkrn-semicommutator.

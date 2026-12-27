@@ -1,0 +1,12 @@
+key: viterbo2000
+type: article
+authors: [Claude Viterbo]
+title: Metric and isoperimetric problems in symplectic geometry
+journal: Journal of the American Mathematical Society
+volume: 13
+number: 2
+year: 2000
+pages: 411-431
+doi: 10.1090/S0894-0347-00-00328-3
+open: true
+note: States the conjecture that on convex domains every normalized capacity is at most the capacity of the ball of the same volume.

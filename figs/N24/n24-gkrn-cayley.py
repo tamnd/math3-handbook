@@ -39,7 +39,7 @@ def cayley(left, right):
     left.label((1.9, 0), r"\infty", pos="below", size="footnotesize", gap=4)
     left.point((0, 1), color="ink", r=1.8)
     left.label((0, 1), "i", pos="right", size="footnotesize", gap=3)
-    left.label((0, -1.3), r"\omega", pos="center", size="footnotesize")
+    left.label((-1.6, 1.2), r"\omega", pos="center", size="footnotesize")
     right.view(-2.3, 2.3, -1.65, 1.75)
     pts = [(math.cos(a), math.sin(a)) for a in (2 * math.pi * i / 180 for i in range(180))]
     right.region(pts, color="series1", k=0.86)

@@ -73,7 +73,7 @@ Let $a(z) = 2z + 1$. The zero $-\frac12$ is in the disc, and on the circle
 $$ c(z) = \frac{1}{2z + 1} = \frac{1}{2z} \cdot \frac{1}{1 + \frac{1}{2z}} = \sum_{k \ge 1} (-1)^{k-1} \, 2^{-k} \, z^{-k} . $$
 So $c$ has only negative powers, and $T(c) T(a) = I$ exactly by @prop:tplz-product. The first trace is 0. For the second one only $k = 1$ matters: $\sum_{k \ge 1} k a_k c_{-k} = 1 \cdot 2 \cdot \frac12 = 1$. So $\operatorname{ind} T(a) = 0 - 1 = -1$. The integral agrees:
 $$ - \frac{1}{2\pi i} \int_{\mathbb{T}} \frac{2}{2z + 1} \, dz = -1 $$
-by the residue at $-\frac12$. The operator $I - T(a) T(c)$ is the projection onto the null space of $T(a)^*$ along the range of $T(a)$. It has rank 1, so its trace is 1.
+by the residue at $-\frac12$. The operator $I - T(a) T(c)$ is the projection onto the null space of $T(c)$ along the range of $T(a)$. This null space consists of the constants. So the projection has the rank 1 and the trace 1.
 :::
 
 For a symbol with both kinds of coefficients the two traces are not integers. Let
@@ -91,7 +91,7 @@ return left, right
 ```
 
 ::: figure fig:gkrn-trace {fig=n24-gkrn-trace width=0.8}
-The terms $k \, a_k \, c_{-k}$ for the symbol @eq:gkrn-trace-symbol-example and $c = \frac1a$. No single term is an integer, but the sum of all bars is 1, the winding number of $a$. The bars with $k \ge 1$ add up to $\operatorname{tr}(I - T(a)T(c))$, and the bars with $k \le -1$ to $-\operatorname{tr}(I - T(c)T(a))$.
+The terms $k \, a_k \, c_{-k}$ for the symbol @eq:gkrn-trace-symbol-example and $c = \frac1a$. No bar in the picture has an integer height, but the sum of all bars is 1, the winding number of $a$. The bars with $k \ge 1$ add up to $\operatorname{tr}(I - T(a)T(c))$, and the bars with $k \le -1$ to $-\operatorname{tr}(I - T(c)T(a))$.
 :::
 
 The same computation works for two continuously differentiable symbols $a$ and $b$. By @eq:tplz-product-trace

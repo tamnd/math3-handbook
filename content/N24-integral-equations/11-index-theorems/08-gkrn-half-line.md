@@ -54,6 +54,8 @@ So the powers of $z$ correspond to functions on the half-line. By @eq:gkrn-lague
 
 ## The index on the half-line
 
+Let $\sigma$ have no zero on $\mathbb{R}$ and $\sigma(\infty) \ne 0$. As in Chapter 9, $\operatorname{wind} \sigma$ is the number of turns of $\sigma(\omega)$ around 0 while $\omega$ runs from $-\infty$ to $\infty$. This is the winding number (@def:rhpr-index) of the function $a$ on the circle with $a(t(\omega)) = \sigma(\omega)$.
+
 ::: theorem thm:gkrn-half-line (Index on the half-line) {lean="none: rests on thm:gkrn-gohberg-krein"}
 Let $\sigma$ be continuous with equal limits, and let $K$ be a compact operator on $L^2(0, \infty)$.
 

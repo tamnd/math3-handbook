@@ -1,0 +1,11 @@
+key: oeisa000679
+type: web
+authors: [The OEIS Foundation]
+last_names: [OEIS Foundation]
+title: "A000679: Number of groups of order 2^n"
+publisher: The On-Line Encyclopedia of Integer Sequences
+year: 2026
+url: https://oeis.org/A000679
+accessed: 2026-12-27
+open: true
+note: Gives the terms 1, 1, 2, 5, 14, 51, 267, 2328, 56092, 10494213, 49487367289 for n from 0 to 10.

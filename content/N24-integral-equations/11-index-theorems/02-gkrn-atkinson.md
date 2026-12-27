@@ -62,7 +62,7 @@ Condition 3 of @thm:gkrn-atkinson says that $[A]$ has a left inverse $[B_1]$ and
 Part 3 is the tool of this chapter. To find an index, we join the operator to a simple one by a path of Fredholm operators. @fig:gkrn-quotient shows why this can work: the index is constant on each strip, and the strips do not meet.
 
 ::: figure fig:gkrn-quotient {fig=n24-gkrn-quotient width=0.85}
-Above: the bounded operators in a picture where two operators on one vertical line differ by a compact operator. The colored strips are the Fredholm operators with the index $-1$, 0 and 1. Below: the Calkin algebra, where each vertical line is one point. The invertible operators are inside the strip of index 0, and they do not fill it.
+Above: the bounded operators in a picture where two operators on one vertical line differ by a compact operator. The colored strips are the Fredholm operators with the index $-1$, 0 and 1. The strips of the other indices are not drawn, and in the white part lie the operators that are not Fredholm operators. Below: the Calkin algebra, where each vertical line is one point. The invertible operators are inside the strip of index 0, and they do not fill it.
 :::
 
 ::: example ex:gkrn-quotient (The class of the shift)
