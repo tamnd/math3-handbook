@@ -58,7 +58,7 @@ By @lem:stbl-staircases there are tuples $a_f, b_f$ for $f \in I$ in some model 
 
 The order in this proof has more than $\kappa$ points, and the small set $D$ separates them. For $\kappa = \aleph_0$ we have $\mu = \aleph_0$, and the picture is the one of the real numbers and the rational numbers.
 
-By part 3 a stable theory is $\kappa$-stable for each $\kappa$ with $\kappa^{\lvert \mathcal{L} \rvert} = \kappa$. An ω-stable theory is stable by part 4. So all examples of Chapter 10 with a rank are stable: infinite sets, vector spaces, algebraically closed fields, and equivalence relations with infinitely many infinite classes. The converse is false. @exr:stbl-integers shows that $(\mathbb{Z}, +)$ is stable and not ω-stable. Two large classes of stable theories need more algebra than this chapter has. They are the separably closed fields and the modules over any ring. The lecture notes of Chernikov name both, with sources [@chernikov2015, Example 2.48].
+By part 3 a stable theory is $\kappa$-stable for each $\kappa$ with $\kappa^{\lvert \mathcal{L} \rvert} = \kappa$. A totally transcendental theory is $\kappa$-stable for $\kappa = \lvert \mathcal{L} \rvert$ (@thm:morr-totally-transcendental), so it is stable by part 4. So all examples of Chapter 10 with a rank are stable: infinite sets, vector spaces, algebraically closed fields, and equivalence relations with infinitely many infinite classes. The converse is false. @exr:stbl-integers shows that $(\mathbb{Z}, +)$ is stable and not ω-stable. Two large classes of stable theories need more algebra than this chapter has. They are the separably closed fields and the modules over any ring. The lecture notes of Chernikov name both, with sources [@chernikov2015, Example 2.48].
 
 ## Traces of outside sets
 

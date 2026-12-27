@@ -35,7 +35,7 @@ The converse is direct, since the first $n$ pairs form a staircase of length $n$
 
 By compactness $\Sigma$ has a model, and it is an elementary extension $\mathfrak{N}$ of $\mathfrak{M}$ up to the names (@prop:mstr-diagram).
 
-For the indiscernible sequence, first take $I = \mathbb{N}$ and tuples $a_n b_n$ in an elementary extension $\mathfrak{N}$. For all $n$ the formula $\neg \varphi(a_n, b_n)$ is true, and for all $m < n$ the formulas $\varphi(a_m, b_n)$ and $\neg \varphi(a_n, b_m)$ are true. Now apply @thm:cpct-indiscernibles to $\mathfrak{N}$, the sequence $(a_n b_n)$ and the order $I$. Its proof works for tuples of one fixed length. It gives an indiscernible sequence of tuples $a'_i b'_i$ for $i \in I$, for which the same is true for all $i$ and all $i < j$ in $I$.
+For the indiscernible sequence, first take tuples $a_n b_n$ for the order $\mathbb{N}$ in an elementary extension $\mathfrak{N}$. For all $n$ the formula $\neg \varphi(a_n, b_n)$ is true, and for all $m < n$ the formulas $\varphi(a_m, b_n)$ and $\neg \varphi(a_n, b_m)$ are true. Now apply @thm:cpct-indiscernibles to $\mathfrak{N}$, the sequence $(a_n b_n)$ and the order $I$. Its proof works for tuples of one fixed length. It gives an indiscernible sequence of tuples $a'_i b'_i$ for $i \in I$, for which the same is true for all $i$ and all $i < j$ in $I$.
 :::
 
 The next proposition collects the rules for stable formulas. For $\varphi(x, y)$ let $\varphi^*(y, x)$ be the *opposite* formula. It is the same formula, but now $y$ stands for the object and $x$ for the parameter.

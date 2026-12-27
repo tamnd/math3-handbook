@@ -89,7 +89,7 @@ In a simple theory a type over a model can have many extensions that do not fork
 Let $T$ be complete with infinite models. Then $T$ is simple if and only if there is a relation $\mathrel{\perp\!\!\!\perp}$ in $\mathbb{U}$ that satisfies the axioms of an independence relation [@casanovas2007, Definition 12.2] and the independence theorem over models. If there is one, then it is the relation "does not fork".
 :::
 
-The axioms are invariance under automorphisms, monotonicity, transitivity, extension, finite character and local character, as in @thm:stbl-independence. We do not prove this theorem; see [@casanovas2007, Theorem 12.21] and the original paper [@kimpillay1997].
+The axioms are invariance under automorphisms, monotonicity (also in the base), normality, transitivity, extension, finite character and local character. We do not prove this theorem; see [@casanovas2007, Theorem 12.21] and the original paper [@kimpillay1997].
 
 ::: check chk:stbl-map
 

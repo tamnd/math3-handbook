@@ -22,7 +22,7 @@ Chapter 13 studies ordered structures, which are not stable, and has the VC dime
 
 ## Other books
 
-- The chapters on stability in the book of Tent and Ziegler [@tentziegler2012, Chapters 7 and 8].
+- The chapters on simple and on stable theories in the book of Tent and Ziegler [@tentziegler2012, Chapters 7 and 8].
 - The course of Poizat [@poizat2000].
 - Open lecture notes with full proofs, for stable and simple theories [@casanovas2007] and for stable formulas and forking [@chernikov2015].
 - A book on simple theories [@casanovas2011] and one on theories without the independence property [@simon2015].

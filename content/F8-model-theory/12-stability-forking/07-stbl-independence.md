@@ -93,7 +93,7 @@ Rule 4 says what is missing. Let $K$ be the algebraic closure of $k(b)$. Then $a
 The base in @def:stbl-independence is a model. For a small set $A$ we say that $a$ is independent of $b$ over $A$ if $\operatorname{tp}(a / A \cup b)$ does not fork over $A$. Over a model this is the same relation, by @cor:stbl-forking-types. The rules survive, with one change. An heir over a model is unique, but a type over $A$ can have several extensions that do not fork. In @pit:stbl-heir-model there are two, one for each class. The two classes are imaginary elements (@def:mstr-eq) that are algebraic over $\emptyset$. If we name them, then the type splits before we extend it. Let $\operatorname{acl}^{\mathrm{eq}}(A)$ be the set of all elements of $\mathbb{U}^{\mathrm{eq}}$ that are algebraic over $A$.
 
 ::: theorem thm:stbl-general-base (Independence over a set)
-Let $T$ be stable, and let $A \subseteq B \subseteq C$ be small sets.
+Let $T$ be stable, and let $A \subseteq B \subseteq C$ be small subsets of $\mathbb{U}^{\mathrm{eq}}$.
 
 1. Independence over $A$ is symmetric.
 2. $\operatorname{tp}(a / C)$ does not fork over $A$ if and only if $\operatorname{tp}(a / C)$ does not fork over $B$ and $\operatorname{tp}(a / B)$ does not fork over $A$.

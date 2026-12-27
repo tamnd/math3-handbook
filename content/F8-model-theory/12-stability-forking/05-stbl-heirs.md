@@ -26,7 +26,7 @@ The first statement says: for each $\mathcal{L}(M)$-formula $\varphi(x, y)$ with
 ::: example ex:stbl-heir-order (In a dense order the two differ)
 Let $\mathfrak{M} = (\mathbb{Q}, <)$ and let $p$ be the type of an element greater than all rational numbers. Let $b$ be such an element, and $B = \mathbb{Q} \cup \{b\}$. By @prop:mtyp-cuts the type $p$ has three extensions to $B$: $x = b$, or $x > b$, or $x < b$ and $x$ greater than all rational numbers.
 
-The extension with $x > b$ is an heir. Its formulas are the ones that hold for all large enough $x$, and this is so for the old parameters as well. It is not a coheir, since $x > b$ has no solution in $\mathbb{Q}$.
+The extension with $x > b$ is an heir. Its formulas $\varphi(x, b)$ are the ones that hold for all large enough $x$. This is a condition on $b$ that belongs to the type $p$, so some $b' \in \mathbb{Q}$ satisfies it too. It is not a coheir, since $x > b$ has no solution in $\mathbb{Q}$.
 
 The extension with $x < b$ is a coheir. A formula in it is true for all $x$ with $c < x < b$, for some rational number $c$, by @prop:mtyp-cuts and compactness. So it has a rational solution. It is not an heir: it contains $x < b$, but $p$ contains $x < b'$ for no rational number $b'$. The third extension $x = b$ is neither. @fig:stbl-heir shows the line.
 :::

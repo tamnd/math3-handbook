@@ -11,9 +11,9 @@ The table of $\varphi$ on these tuples has ones above the diagonal, and zeros on
 ::: example ex:stbl-first-staircases (Order, equality and vectors)
 In $(\mathbb{Z}, <)$ the formula $x < y$ has staircases of each length. Take $a_i = b_i = i$.
 
-Let $E$ be an equivalence relation and let $\varphi(x, y)$ say that $x$ is in relation $E$ to $y$. Two classes give a staircase of length $2$: put $a_1$ and $b_2$ into one class and $b_1$ and $a_2$ into the other one. No staircase has length $3$. There $a_1 \mathrel{E} b_2$, $a_1 \mathrel{E} b_3$ and $a_2 \mathrel{E} b_3$ would hold. So $a_2$ and $b_2$ lie in the class of $a_1$, and $a_2 \mathrel{E} b_2$ holds too. The table has a $0$ in this place.
+Let $E$ be an equivalence relation and let $\varphi(x, y)$ say that $x$ is in relation $E$ to $y$. Three classes give a staircase of length $2$: put $a_1$ and $b_2$ into one class, $b_1$ into a second one and $a_2$ into a third one. No staircase has length $3$. There $a_1 \mathrel{E} b_2$, $a_1 \mathrel{E} b_3$ and $a_2 \mathrel{E} b_3$ would hold. So $a_2$ and $b_2$ lie in the class of $a_1$, and $a_2 \mathrel{E} b_2$ holds too. The table has a $0$ in this place.
 
-This covers equality. It also covers vectors. Fix a vector $c$ in a vector space and let $\varphi(x, y)$ say that $x - y$ is a multiple of $c$. This is an equivalence relation, whose classes are the cosets of the line through $c$. So the longest staircase has length $2$ if the space has two such cosets.
+This covers equality. It also covers vectors. Fix a vector $c$ in a vector space and let $\varphi(x, y)$ say that $x - y$ is a multiple of $c$. This is an equivalence relation, whose classes are the cosets of the line through $c$. So the longest staircase has length $2$ if the space has at least three such cosets.
 :::
 
 For points and lines the bound is $3$. Write the line as $x_2 = y_1 x_1 + y_2$, with the point $(x_1, x_2)$ and the parameter $(y_1, y_2)$. Suppose that there is a staircase of length $4$. The points $a_1$ and $a_2$ both lie on the lines $b_3$ and $b_4$. They are different points, since $a_1$ lies on $b_2$ and $a_2$ does not. Two different points lie on at most one line, so $b_3 = b_4$. But $a_3$ lies on $b_4$ and not on $b_3$. This is a contradiction.

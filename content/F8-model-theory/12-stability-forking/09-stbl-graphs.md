@@ -52,7 +52,7 @@ where the second inequality comes from $A_0 \times B_1$. The sum of the right si
 In the first case $d \leq \alpha + (1 - \alpha) \varepsilon \leq 3 \varepsilon$. In the second case $d \geq \alpha (1 - \varepsilon) \geq (1 - 2 \varepsilon)(1 - \varepsilon) \geq 1 - 3 \varepsilon$.
 :::
 
-By @thm:stbl-equivalents a bound on the staircases gives a bound on the trees. @exr:stbl-tree-height finds a number: if $G$ has no staircase of length $n$, then it has no tree of height $2^n - 1$. So the number of the sets $A_i$ has a bound that depends on $n$, $\varepsilon$ and $\delta$, and not on the size of $G$.
+As in @thm:stbl-equivalents, a bound on the staircases gives a bound on the trees. @exr:stbl-tree-height finds a number: if $G$ has no staircase of length $n$, then it has no tree of height $2^n - 1$. So the number of the sets $A_i$ has a bound that depends on $n$, $\varepsilon$ and $\delta$, and not on the size of $G$.
 
 Compare this with the lemma of Szemerédi for all graphs, which volume D7 proves. It also gives a partition whose number of parts has a bound. But it permits some bad pairs of parts, and the densities can be all numbers between $0$ and $1$. The half graph shows that bad pairs cannot be avoided in general. Without long staircases there are none.
 
