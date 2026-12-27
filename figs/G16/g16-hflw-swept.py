@@ -32,9 +32,10 @@ o = flat(1.0, 0.1)
 u, v = (flat(1.0 + e, 0.1) - o) / e, (flat(1.0, 0.1 + e) - o) / e
 assert u[0] * v[1] - u[1] * v[0] > 0
 
-ALT = ("A horizontal tube that is open at the right end. A blue loop goes around it on the left and an orange, wavy "
-       "loop on the right. The visible part between them is shaded, and two arrows from one point of it are labeled "
-       "with the derivatives in t, to the right, and in s, up. The parts of the loops on the back are dashed.")
+ALT = ("A horizontal tube. A blue loop labeled gamma goes around it on the left, and an orange, tilted loop, "
+       "labeled as the image of gamma, goes around it on the right. The visible part between them is shaded. Two "
+       "arrows start at one point of it, one along the tube to the right, labeled as the derivative in t, and one "
+       "up, labeled as the derivative in s. The parts of the loops on the back are dashed.")
 
 
 @figure("g16-hflw-swept", size=(4.6, 1.95), alt=ALT)

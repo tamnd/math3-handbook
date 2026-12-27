@@ -67,11 +67,11 @@ for c, p in CURVES.items():
     assert np.allclose([H(z) for z in p], 3 * c, atol=1e-7)
     assert all(math.isclose(z[1], c, abs_tol=1e-9) for z in p if rho(z) < R1 - 1e-9)
 
-ALT = ("Two panels. Left, a light region with the shape of a long rounded box, a dashed curve of the same shape inside "
-       "it, and three overlapping circles in a row inside the dashed curve, the first one shaded, with an arrow from "
-       "the center of the first to the center of the last. Right, the same region with closed curves in its upper half "
-       "and in its lower half. In the middle they are horizontal lines with arrowheads to the right, and near the "
-       "upper and the lower edge they have arrowheads to the left.")
+ALT = ("Two panels. Left, a light region with the shape of a long rounded box, a dashed curve of the same shape "
+       "inside it, and three overlapping circles in a row inside the dashed curve. The first circle is shaded and "
+       "labeled K, and an arrow goes from its center to the center of the last. Right, the same picture with blue "
+       "closed curves in the upper half and in the lower half. In the middle they are horizontal lines with "
+       "arrowheads to the right, and near the upper and the lower edge they have arrowheads to the left.")
 
 
 def stadium(r, n=80):

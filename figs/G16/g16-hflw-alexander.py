@@ -37,9 +37,10 @@ e = 1e-6
 D = np.array([(phi([e, 0]) - phi([-e, 0])) / (2 * e), (phi([0, e]) - phi([0, -e])) / (2 * e)]).T
 assert np.allclose(D @ CIRCLE.T, small(0, CIRCLE).T, atol=1e-9)
 
-ALT = ("Four panels with a shaded shape, curves for four circles and lines for twelve rays, and one darker sector. In "
-       "the first panel, for t = 1, the shape is bent like a bean and the rays are curved. In the next two panels the "
-       "bend becomes smaller. In the last one, for t = 0, the shape is an oblique ellipse and the rays are straight.")
+ALT = ("Four panels with a shaded shape, curves for four circles and lines for twelve rays, and one orange "
+       "sector. In the first panel, for t = 1, the shape has a flat top and a sharp upper right end, and the rays "
+       "are curved. In the next two panels the shape comes closer to an ellipse. In the last one, for t = 0, it "
+       "is an oblique ellipse, and the rays are straight.")
 
 
 @figure("g16-hflw-alexander", size=(5.3, 1.6), panels=4, alt=ALT)

@@ -44,9 +44,10 @@ e = 1e-5
 dx, dy = (phi(G + [e, 0]) - phi(G - [e, 0])) / (2 * e), (phi(G + [0, e]) - phi(G - [0, e])) / (2 * e)
 assert np.allclose(dx[..., 0] * dy[..., 1] - dx[..., 1] * dy[..., 0], 1, atol=1e-6)
 
-ALT = ("Two squares. In the left one the grid is straight, and an arrow goes from a blue strip at the left edge to an "
-       "orange strip of the same width in the middle. In the right one the grid lines are bent into waves, and four "
-       "dots lie at the lower left corner, the middle of the lower side, the middle of the left side and the center.")
+ALT = ("Two squares. In the left one the grid is straight, and an arrow goes to the right from a blue strip at "
+       "the left edge to an orange strip of the same width. In the right one the blue and the gray grid lines are "
+       "bent into waves, and four dots lie at the lower left corner, the middle of the lower side, the middle of "
+       "the left side and the center.")
 
 
 def inside(pts):

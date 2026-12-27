@@ -57,9 +57,10 @@ E1, E2, E3 = np.eye(3)
 assert math.isclose(H(E1), 1 / 2) and math.isclose(H(E2), 1 / 4) and math.isclose(H(E3), 1 / 6)
 assert all(VIEW @ e > 0 for e in (E1, E2, E3))
 
-ALT = ("A sphere. Two thick black great circles cross at the point e2 on the right side. Three blue closed curves lie "
-       "around the point e1 on the lower left and three orange ones around the point e3 near the top. Arrowheads show "
-       "the direction on the visible curves. Thin dashed gray curves show the same picture on the back.")
+ALT = ("A sphere. Two thick black great circles cross at a point labeled r e2 on the right side. Three blue "
+       "curves lie around the point r e1 on the lower left, and three orange curves around the point r e3 near "
+       "the top. Short blue arcs at the right edge and orange arcs at the bottom belong to the curves around the "
+       "opposite points. Arrowheads show the directions. Thin dashed gray curves are on the back.")
 
 
 def pieces(p):
@@ -102,5 +103,5 @@ def rigid(c):
             if X(p[:, i]) @ (p[:, i + 1] - p[:, i - 1]) < 0:
                 q = q[:, ::-1]
             c.path(flat(q), color=col, width=1.5 if col == "ink" else 1.0, arrow="->")
-    for e, i, pos in ((E1, 1, "below"), (E2, 2, "left"), (E3, 3, "below")):
+    for e, i, pos in ((E1, 1, "left"), (E2, 2, "left"), (E3, 3, "below")):
         c.point(flat(e), rf"r\mathbf{{e}}_{i}", pos=pos, size="footnotesize", r=2.2)
