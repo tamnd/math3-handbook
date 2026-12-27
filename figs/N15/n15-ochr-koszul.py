@@ -23,9 +23,9 @@ def draw(a, b):
     for i in range(SIZE + 1):
         for j in range(SIZE + 1):
             a.point((i, j), color="ink", r=1.5)
-    a.label((0, 0), "1", pos="below", size="footnotesize", gap=4)
-    a.label((1, 0), "z", pos="below", size="footnotesize", gap=9)
-    a.label((0, 1), "w", pos="left", size="footnotesize", gap=9)
+    a.label((0, 0), "1", pos="above", size="footnotesize", gap=3)
+    a.label((1, 0), "z", pos="above", size="footnotesize", gap=3)
+    a.label((0, 1), "w", pos="above", size="footnotesize", gap=3)
     b.view(-0.8, 6.8, -1.6, 6.2)
     for k, (name, n) in enumerate(COUNT):
         x = 3.0 * k

@@ -27,7 +27,7 @@ So $\mathcal{R}(h_1, \dots, h_p)$ is the image of $\mathcal{R}(g_1, \dots, g_p, 
 :::
 
 ::: figure fig:ochr-three {fig=n15-ochr-three width=1.0}
-The three cases of @thm:ochr-serre. A full box is a sheaf known to be coherent. The arrows show how the finite lists move to the third sheaf.
+The three cases of @thm:ochr-serre. A full box is a sheaf known to be coherent. The second line of a box names the list that the proof takes from this sheaf, or finds for it.
 :::
 
 @fig:ochr-three shows the three cases. In (a) the relations of $\mathcal{H}$ become generators of $\mathcal{F}$. In (b) the generators of $\mathcal{F}$ become relations of $\mathcal{H}$.

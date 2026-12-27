@@ -56,6 +56,25 @@ is a resolution with the ranks $1, 3, 2$. The three minors of size 2 of the matr
 In the program a relation of degree $e$ is a vector of homogeneous polynomials. The next function counts the relations that are not combinations of those of smaller degree.
 
 ```go file=examples/N15/syzygies/syzygies.go region=betti
+// Syzygies finds generators of the relations between the vectors g[i] of
+// degree deg[i], in n variables and in all degrees up to max.
+func Syzygies(n int, g []Vec, deg []int, max int) (rel []Vec, rdeg []int) {
+    for d := 0; d <= max; d++ {
+        old := &Space{} // the multiples of the relations of smaller degree
+        for i, r := range rel {
+            for _, m := range Monomials(n, d-rdeg[i]) {
+                old.Add(r.Times(m), Vec{})
+            }
+        }
+        all, _ := Kernel(n, g, deg, d)
+        for _, r := range all {
+            if old.Add(r, Vec{}) {
+                rel, rdeg = append(rel, r), append(rdeg, d)
+            }
+        }
+    }
+    return rel, rdeg
+}
 ```
 
 Off the origin the sheaf $\mathcal{O}/\mathcal{I}$ with the generators above is $0$, and the ranks satisfy $1 - 3 + 2 = 0$. In general the sum $p_0 - p_1 + p_2 - \dots$ is the rank of $\mathcal{F}$ at the points where it is locally free.

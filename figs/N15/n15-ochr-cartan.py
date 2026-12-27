@@ -33,10 +33,12 @@ def draw(a, b):
     a.curve(CURVE[:, :2], color="accent", width=1.6)
     a.label((0, -0.85), r"\delta = 0", pos="left", size="footnotesize", gap=4)
     a.label((0.8, 0.72), "A", pos="above left", gap=3)
-    b.axes(-1.5, 1.5, 0, 4.8, xlabel="c", ylabel="", xticks=[], yticks=[2, 4], over=0.15, zero="")
+    b.axes(-1.5, 1.5, 0, 4.8, xlabel="c", ylabel="", xticks=[], yticks=[], over=0.15, zero="")
     b.segment((-1.5, 2), (1.5, 2), color="accent", width=1.5)
     b.point((0, slice_dim(False, 0)), color="accent", r=2.6)
     b.point((0, slice_dim(True, 0)), color="ink", r=2.6)
+    b.label((0, 2), "2", pos="below left", size="footnotesize", gap=4)
+    b.label((0, 4), "4", pos="left", size="footnotesize", gap=5)
     b.label((0, 2), r"\mathcal{I}_A", pos="below right", gap=4)
     b.label((0, 4), r"\mathcal{F}", pos="right", gap=5)
     a.caption = "the curve and the line"
