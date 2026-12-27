@@ -85,7 +85,7 @@ The entry $2^{\aleph_1}$ is the largest possible value for a countable language 
 :::
 
 ::: figure fig:mstr-spectra {fig=f8-mstr-spectra width=0.95}
-The four patterns for complete theories in a countable language. Columns: one or many models of size $\aleph_0$. Rows: one or many models of size $\aleph_1$. Each field has an example with the two numbers of models.
+The four patterns for complete theories in a countable language. Columns: one or many models of size $\aleph_0$. Rows: one or many models of size $\aleph_1$. Each cell has an example with the two numbers of models.
 :::
 
 ## The milestone

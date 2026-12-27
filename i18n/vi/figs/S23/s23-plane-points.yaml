@@ -1,3 +1,5 @@
 # The labels of figs/S23/s23-plane-points.py in Vietnamese.
 'real axis': 'trục thực'
 'imaginary axis': 'trục ảo'
+alt:
+  s23-plane-points: 'Một lưới ô vuông có trục thực và trục ảo cùng sáu điểm: 3 cộng 2i, 3i, âm 2 cộng i, âm 1, âm 3 trừ 2i và 2 trừ 2i. Từ 3 cộng 2i có các đường nét đứt đi đến 3 trên trục thực và đến 2i trên trục ảo.'

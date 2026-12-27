@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="248.11pt" height="124.55pt" viewBox="0 0 248.11 124.55">
-<!-- figure s11-fra-bar-thirds from figs/S11/s11-fra-bar-thirds.py; fig:fra-bar-thirds -->
-<metadata id="m3-figure">{"name": "s11-fra-bar-thirds", "source": "figs/S11/s11-fra-bar-thirds.py", "function": "", "labels": ["fig:fra-bar-thirds"], "sha256": "4085e2b05356018d30e1213bb630e194034f7b1b3d27490731b3a83dc1e6d61a"}</metadata>
+<!-- figure s11-fra-bar-thirds from figs/S11/s11-fra-bar-thirds.py, function tikz; fig:fra-bar-thirds -->
+<metadata id="m3-figure">{"name": "s11-fra-bar-thirds", "source": "figs/S11/s11-fra-bar-thirds.py", "function": "tikz", "labels": ["fig:fra-bar-thirds"], "sha256": "bf72234fad8537c6a5ef183615a63cec4abae2da346946e8f9a27cd61fa171f8", "alt": "A white bar x cut into 12 equal parts, with thicker lines after the fourth and the eighth part. Under it a shorter bar of the same parts for x over 3 plus x over 4: 4 tinted parts marked x over 3 and 3 grey parts marked x over 4. The whole shorter bar is marked 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

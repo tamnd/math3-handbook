@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.58pt" height="80.37pt" viewBox="0 0 373.58 80.37">
-<!-- figure s1-practice-teen-frames from figs/S1/s1-practice-teen-frames.py; fig:practice-teen-frames -->
-<metadata id="m3-figure">{"name": "s1-practice-teen-frames", "source": "figs/S1/s1-practice-teen-frames.py", "function": "", "labels": ["fig:practice-teen-frames"], "sha256": "380e24a615613de951c98cc4f1d0d2c85e79107a486a7c82921ad7612c368b80"}</metadata>
+<!-- figure s1-practice-teen-frames from figs/S1/s1-practice-teen-frames.py, function tikz; fig:practice-teen-frames -->
+<metadata id="m3-figure">{"name": "s1-practice-teen-frames", "source": "figs/S1/s1-practice-teen-frames.py", "function": "tikz", "labels": ["fig:practice-teen-frames"], "sha256": "02a79e7a92f533059a5e4375276ed339db2eaa468abf0f632da9e411b1a0afdb", "alt": "Five pairs of ten frames. In each pair the top frame is full. The bottom frame holds (a) 2 counters, (b) 5 counters, (c) 7 counters, (d) 9 counters, (e) 10 counters."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

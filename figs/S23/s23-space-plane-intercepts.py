@@ -14,6 +14,8 @@ STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0
 
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # A fixed orthographic view of right-handed space with the z-axis up: the eye looks from azimuth AZ and
 # elevation EL. The x-axis comes toward the reader at the lower left, the y-axis goes to the right.
 AZ, EL = math.radians(38), math.radians(22)
@@ -104,7 +106,13 @@ def arc3(c, u, w, a0, a1, r, n=40):
 S = 0.72
 
 
-def tikz() -> str:
+ALT = ("Axes x, y and z in space and a tinted triangle whose corners lie on the axes at (6, 0, 0), (0, 4, 0) and "
+       "(0, 0, 2). The parts of the axes between the origin O and these corners are dashed, since they lie behind "
+       "the triangle.")
+
+
+@figure("s23-space-plane-intercepts", alt=ALT)
+def tikz(_canvas) -> str:
     N, c = (2, 3, 6), 12
     X, Y, Z = (6, 0, 0), (0, 4, 0), (0, 0, 2)
     assert all(d3(N, p) == c for p in (X, Y, Z))

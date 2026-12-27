@@ -5,6 +5,8 @@ e = -2d in (b). The script checks that the points marked in (b) are points of th
 s = 1 gives A.
 """
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -48,7 +50,14 @@ def on_line(p):
     return abs((p[0] - A[0]) * D[1] - (p[1] - A[1]) * D[0]) < 1e-12
 
 
-def tikz() -> str:
+ALT = ("The same rising line twice. Left, (a), through A, along d: the points t equals minus 1, 0, 1, 2 and 3 lie "
+       "at equal distances, with t equals 0 at A, and the arrow d points up to the right. Right, (b), through B, "
+       "along e equals minus 2d: the points s equals 1, one half, 0 and minus one half, with s equals 0 at B, and "
+       "the arrow e is twice as long as d and points down to the left.")
+
+
+@figure("s23-line-same-line", alt=ALT)
+def tikz(_canvas) -> str:
     B = add(A, D, 2)
     E = (-2 * D[0], -2 * D[1])
     tpts = {t: add(A, D, t) for t in (-1, 0, 1, 2, 3)}

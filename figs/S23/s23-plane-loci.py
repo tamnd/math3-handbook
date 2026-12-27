@@ -6,6 +6,8 @@ equation at 40 points of each line or circle, and at the marked point of each pa
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -142,7 +144,14 @@ def arc(v, a, b, r=0.6, dx=0.0, col="ink!70", text=None, d=0.32, opt="constr"):
 S = 0.62
 
 
-def tikz() -> str:
+ALT = ("Left, (a), the modulus of z minus 2 equals the modulus of z minus 2i: the line y equals x crosses the "
+       "dashed segment from 2 to 2i at a right angle, and a point z of the line is joined to 2 and to 2i. Right, "
+       "(b), the modulus of z minus 3 equals 2 times the modulus of z: a circle with the centre minus 1, and a "
+       "point z of the circle is joined to 0 and to 3.")
+
+
+@figure("s23-plane-loci", alt=ALT)
+def tikz(_canvas) -> str:
     O = (0, 0)
     out = [STYLE]
     a, b = 2 + 0j, 2j

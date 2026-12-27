@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="398.6pt" height="138.6pt" viewBox="0 0 398.6 138.6">
-<!-- figure s11-bot-take-x from figs/S11/s11-bot-take-x.py; fig:bot-take-x -->
-<metadata id="m3-figure">{"name": "s11-bot-take-x", "source": "figs/S11/s11-bot-take-x.py", "function": "", "labels": ["fig:bot-take-x"], "sha256": "72a4aa6c620a38350e9a2c3f7634dc8fa013dce2ed2a207c1f21a15737099a59"}</metadata>
+<!-- figure s11-bot-take-x from figs/S11/s11-bot-take-x.py, function tikz; fig:bot-take-x -->
+<metadata id="m3-figure">{"name": "s11-bot-take-x", "source": "figs/S11/s11-bot-take-x.py", "function": "tikz", "labels": ["fig:bot-take-x"], "sha256": "a18873b767b7383d09988affffc66f343371182611b3ff35357c45d57b8139d2", "alt": "Left, (a), before: a level balance with 3 boxes x and 4 squares on the left pan and 1 box x and 10 squares on the right pan; one box is crossed out on each pan. An arrow marked minus x goes to the right. Right, (b), after: a level balance with 2 boxes x and 4 squares against 10 squares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

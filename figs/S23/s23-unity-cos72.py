@@ -8,6 +8,8 @@ a = (sqrt(5) - 1)/2 and b = (-sqrt(5) - 1)/2, and a + b = ab = -1, up to 1e-12.
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -86,7 +88,14 @@ def arc(c, t0, t1, r, dx=0.0, col="ink!70", text=None, d=0.3, opt="constr"):
 S = 1.55
 
 
-def tikz() -> str:
+ALT = ("A regular pentagon in the unit circle with the corners 1, omega and its powers 2, 3 and 4. Arrows go from "
+       "0 to the last four. Dashed lines from omega and omega to the power 4 meet at the point a on the positive "
+       "real axis; dashed lines from omega squared and omega cubed meet at the point b on the negative real axis, "
+       "outside the circle.")
+
+
+@figure("s23-unity-cos72", alt=ALT)
+def tikz(_canvas) -> str:
     w = cmath.exp(2j * math.pi / 5)
     r = [w ** k for k in range(5)]
     a, b = r[1] + r[4], r[2] + r[3]

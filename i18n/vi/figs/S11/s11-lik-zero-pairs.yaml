@@ -1,2 +1,4 @@
 # The labels of figs/S11/s11-lik-zero-pairs.py in Vietnamese.
 '(b) zero pairs': '(b) cặp triệt tiêu'
+alt:
+  s11-lik-zero-pairs: '(a), 3x cộng 2 trừ x trừ 5: 3 thẻ dài x, 1 thẻ nét đứt âm x, 2 thẻ đơn vị và 5 thẻ nét đứt âm 1. (b), cặp triệt tiêu: một vòng khoanh quanh một thẻ x và thẻ âm x, và hai vòng khoanh, mỗi vòng quanh một thẻ đơn vị và một thẻ âm 1. (c), 2x trừ 3: 2 thẻ dài x và 3 thẻ nét đứt âm 1.'

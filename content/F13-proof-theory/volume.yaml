@@ -8,7 +8,7 @@ prerequisites: [F3, F5, F7]
 lean_lib: F13
 chapters:
   - 01-hilberts-program
-  - 02-cut-elimination
+  - 02-cuts-and-herbrand
   - 03-ordinal-notations
   - 04-gentzen
   - 05-provably-total

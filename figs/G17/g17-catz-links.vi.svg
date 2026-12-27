@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="218.83pt" viewBox="0 0 378.07 218.83">
 <!-- figure g17-catz-links from figs/G17/g17-catz-links.py, function links; fig:catz-links -->
-<metadata id="m3-figure">{"name": "g17-catz-links", "source": "figs/G17/g17-catz-links.py", "function": "links", "labels": ["fig:catz-links"], "sha256": "803a37b0d2252938904bc041919c73889dfcd6f8fce571ff21ba9091dea17fb5", "alt": "Three pictures with a graph below each. (a) A square with the sides a, b, a, b and arrows. Below it a circle with four vertices. (b) Three squares at a corner of a cube, and below them a smaller circle with three vertices. (c) Two triangles with a common side and with arrows on their sides. Below them a graph with 14 vertices on a circle, each joined to three others. A loop with six edges is coloured."}</metadata>
+<metadata id="m3-figure">{"name": "g17-catz-links", "source": "figs/G17/g17-catz-links.py", "function": "links", "labels": ["fig:catz-links"], "sha256": "803a37b0d2252938904bc041919c73889dfcd6f8fce571ff21ba9091dea17fb5", "alt": "Ba hình, dưới mỗi hình có một đồ thị. (a) Một hình vuông với các cạnh a, b, a, b và các mũi tên. Dưới nó là một đường tròn với bốn đỉnh. (b) Ba hình vuông tại một góc của hình lập phương, và dưới chúng là một đường tròn nhỏ hơn với ba đỉnh. (c) Hai tam giác có một cạnh chung và có mũi tên trên các cạnh. Dưới chúng là một đồ thị với 14 đỉnh trên một đường tròn, mỗi đỉnh được nối với ba đỉnh khác. Một vòng gồm sáu cạnh được tô màu."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -5,11 +5,18 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 BOTTOM = [(1, 0), (0, 5), (2, -1)]
 W, H = 2.0, 0.75
 
 
-def tikz() -> str:
+ALT = ("A number pyramid of three rows of bricks. The bottom row holds x, 5 and 2x minus 1. The two bricks of the "
+       "middle row and the one brick at the top are empty.")
+
+
+@figure("s11-lik-pyramid", alt=ALT)
+def tikz(_canvas) -> str:
     rows = [BOTTOM]
     while len(rows[-1]) > 1:
         r = rows[-1]

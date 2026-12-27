@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-dimension-opening.py in Vietnamese.
 '(a)~$\mathbf{w}$ in the plane: a plane': '(a)~$\mathbf{w}$ trong mặt phẳng: một mặt phẳng'
 '(b)~$\mathbf{w}$ off the plane: all of $\mathbb{R}^3$': '(b)~$\mathbf{w}$ ngoài mặt phẳng: cả $\mathbb{R}^3$'
+alt:
+  a1-dimension-opening: 'Hai phần trong không gian. Bên trái: một mặt phẳng nghiêng chứa ba mũi tên u, v và w, nên chúng chỉ sinh ra mặt phẳng đó. Bên phải: cùng mặt phẳng đó chứa u và v, và mũi tên thứ ba w chĩa ra khỏi nó, nên ba mũi tên sinh ra cả không gian.'

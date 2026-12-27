@@ -13,6 +13,8 @@ STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0
 
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # A fixed orthographic view of right-handed space with the z-axis up: the eye looks from azimuth AZ and
 # elevation EL. The x-axis comes toward the reader at the lower left, the y-axis goes to the right.
 AZ, EL = math.radians(38), math.radians(22)
@@ -105,7 +107,13 @@ S = 0.72
 SH = 5.6
 
 
-def tikz() -> str:
+ALT = ("Three panels with axes x, y and z in space. (a), 3 along x: an arrow 3 e1. (b), then 4 along y: an arrow 4 "
+       "e2 goes on from its end. (c), then 2 up: an arrow 2 e3 goes on to the point P (3, 4, 2), which is a corner "
+       "of a box drawn along the axes with the opposite corner at the origin.")
+
+
+@figure("s23-space-box", alt=ALT)
+def tikz(_canvas) -> str:
     steps = [(P[0], 0, 0), (0, P[1], 0), (0, 0, P[2])]
     pts = [(0, 0, 0)]
     for st in steps:

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.74pt" height="149.38pt" viewBox="0 0 240.74 149.38">
-<!-- figure s23-plane-circle from figs/S23/s23-plane-circle.py; fig:plane-circle -->
-<metadata id="m3-figure">{"name": "s23-plane-circle", "source": "figs/S23/s23-plane-circle.py", "function": "", "labels": ["fig:plane-circle"], "sha256": "2b221ebbb58285971979a1dbd067aa2765e4319eb894695b6b9c7e815509669e"}</metadata>
+<!-- figure s23-plane-circle from figs/S23/s23-plane-circle.py, function tikz; fig:plane-circle -->
+<metadata id="m3-figure">{"name": "s23-plane-circle", "source": "figs/S23/s23-plane-circle.py", "function": "tikz", "labels": ["fig:plane-circle"], "sha256": "a4d3fa25c2bc8507a779a78182153a573519e4c36cc56c1e35cffb6686818778", "alt": "Two circles in the complex plane. Left, (a), the modulus of z minus the bracket 2 plus i equals 2: the centre is 2 plus i, and a segment of length 2 goes to a point z of the circle. Right, (b), the modulus of z plus 1 minus 2i equals 1: the circle has the centre minus 1 plus 2i, and a dashed line goes from the centre through 0 to the grey point 1 minus 2i far from the circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

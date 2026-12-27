@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="275.02pt" height="65.33pt" viewBox="0 0 275.02 65.33">
-<!-- figure s11-how-square from figs/S11/s11-how-square.py; fig:how-square -->
-<metadata id="m3-figure">{"name": "s11-how-square", "source": "figs/S11/s11-how-square.py", "function": "", "labels": ["fig:how-square"], "sha256": "aaf36e93ce0525b95046555e65aaf8cf55aceac75e0f4ce4d8e263f7b2ebb0d9"}</metadata>
+<!-- figure s11-how-square from figs/S11/s11-how-square.py, function tikz; fig:how-square -->
+<metadata id="m3-figure">{"name": "s11-how-square", "source": "figs/S11/s11-how-square.py", "function": "tikz", "labels": ["fig:how-square"], "sha256": "67b9310f2ed896035afa8a6f33826104dfc91e58e4eda7bcd69d0ff72f0d67d6", "alt": "Hai trục số từ âm 5 đến 5. Trục số trên, cho x bằng 3, có một chấm tại 3. Một mũi tên ghi bình phương đi xuống trục số dưới, cho x bình phương bằng 9, có các chấm tại 3 và tại âm 3; chấm tại âm 3 được khoanh tròn và ghi chữ mới."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

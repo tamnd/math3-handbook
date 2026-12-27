@@ -23,8 +23,8 @@ assert sum(1 for n in R if R[n] == 0) == 57 and max(R.values()) == 16
 assert [n for n in R if R[n] == 16] == [65, 85]
 
 ALT = ("Bars of r2(n), the number of integer pairs (x, y) with x squared plus y squared equal to n, for n from 1 to "
-       "100. Most bars are 0, 4 or 8, and 57 of the n have no bar at all. The tallest bars, of height 16, are at "
-       "65 and 85. The bars at the squares 25 and 100 have height 12.")
+       "100. Most bars are 0, 4 or 8, and 57 of the n have no bar at all. The tallest bars, of height 16, are at 65 "
+       "and 85. The bars at 25, 50 and 100 have height 12.")
 
 
 @figure("t1-sqs-r2", size=(FULL, 1.8), alt=ALT, aspect="auto")

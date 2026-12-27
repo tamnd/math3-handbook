@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-pseudoinverse-geometry.py in Vietnamese.
 '(a)~in $\mathbb{R}^n$: the shortest solution': '(a)~trong $\mathbb{R}^n$: nghiệm ngắn nhất'
 '(b)~in $\mathbb{R}^m$: the projection of $\mathbf{b}$': '(b)~trong $\mathbb{R}^m$: hình chiếu của $\mathbf{b}$'
+alt:
+  a1-pseudoinverse-geometry: 'Bên trái: không gian hàng và không gian null của A là hai đường thẳng vuông góc, đường thẳng các nghiệm của A x = p song song với không gian null, và x+ nằm ở chân đường vuông góc hạ từ 0. Bên phải: đường thẳng không gian cột, điểm b ở ngoài đường thẳng, và hình chiếu p của nó.'

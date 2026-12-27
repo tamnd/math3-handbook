@@ -3,3 +3,5 @@
 'true': 'đúng'
 '(a) one line': '(a) một dòng'
 '(b) two lines': '(b) hai dòng'
+alt:
+  s11-bal-equals-chain: 'Bên trái, (a), một dòng: 3 cộng 4, dấu bằng, 7 cộng 2, dấu bằng, 9. Phía dưới là các giá trị 7, 9 và 9; dưới dấu bằng thứ nhất ghi sai, dưới dấu bằng thứ hai ghi đúng. Bên phải, (b), hai dòng: 3 cộng 4 bằng 7 và 7 cộng 2 bằng 9, dưới mỗi dấu bằng đều ghi đúng.'

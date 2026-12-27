@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.46pt" height="147.25pt" viewBox="0 0 310.46 147.25">
-<!-- figure s23-unity-copy from figs/S23/s23-unity-copy.py; fig:unity-copy -->
-<metadata id="m3-figure">{"name": "s23-unity-copy", "source": "figs/S23/s23-unity-copy.py", "function": "", "labels": ["fig:unity-copy"], "sha256": "65c4ed376eb3ec48fb7ae82f7aec2c375195f12f9823edb572b2c3a74a1e8ec0"}</metadata>
+<!-- figure s23-unity-copy from figs/S23/s23-unity-copy.py, function tikz; fig:unity-copy -->
+<metadata id="m3-figure">{"name": "s23-unity-copy", "source": "figs/S23/s23-unity-copy.py", "function": "tikz", "labels": ["fig:unity-copy"], "sha256": "7cf53f838944c159e56d437b4187d0c7b6920808531c4969f3536f308551536a", "alt": "Two squares in the complex plane. Left, (a), z to the power 4 equals 1: a square with the corners 1, i, minus 1 and minus i on the unit circle. Right, (b), z to the power 4 equals minus 16: a larger square on a circle twice as wide, with the corner z0 equals the square root of 2 plus the square root of 2 times i at the angle pi over 4 and the corners z0 i, minus z0 and minus z0 i."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

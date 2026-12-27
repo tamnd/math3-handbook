@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.77pt" height="108.61pt" viewBox="0 0 365.77 108.61">
-<!-- figure s1-practice-add-line from figs/S1/s1-practice-add-line.py; fig:practice-add-line -->
-<metadata id="m3-figure">{"name": "s1-practice-add-line", "source": "figs/S1/s1-practice-add-line.py", "function": "", "labels": ["fig:practice-add-line"], "sha256": "9eada202b5cab432d469c8fc18813ef18f9504e9e3b1283e2d044c6e7240d99d"}</metadata>
+<!-- figure s1-practice-add-line from figs/S1/s1-practice-add-line.py, function tikz; fig:practice-add-line -->
+<metadata id="m3-figure">{"name": "s1-practice-add-line", "source": "figs/S1/s1-practice-add-line.py", "function": "tikz", "labels": ["fig:practice-add-line"], "sha256": "31f3feeb19f8cd6c160d021e07e9b18256bf8ecb7858343d39037435939e0f03", "alt": "Two number lines from 0 to 10. Top, (a): a dot at 3 and four jumps of one step to the right. Bottom, (b): a dot at 6 and two jumps of one step to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

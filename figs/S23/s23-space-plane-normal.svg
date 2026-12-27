@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177.59pt" height="114.2pt" viewBox="0 0 177.59 114.2">
-<!-- figure s23-space-plane-normal from figs/S23/s23-space-plane-normal.py; fig:space-plane-normal -->
-<metadata id="m3-figure">{"name": "s23-space-plane-normal", "source": "figs/S23/s23-space-plane-normal.py", "function": "", "labels": ["fig:space-plane-normal"], "sha256": "73dd305a7db4ddb73126c76538542218293c8ddce822fd6ae33d084d4702c3cb"}</metadata>
+<!-- figure s23-space-plane-normal from figs/S23/s23-space-plane-normal.py, function tikz; fig:space-plane-normal -->
+<metadata id="m3-figure">{"name": "s23-space-plane-normal", "source": "figs/S23/s23-space-plane-normal.py", "function": "tikz", "labels": ["fig:space-plane-normal"], "sha256": "2a84e7fb79fed6bf0818da135bbc406888c3a7e0ffcccd72bdb1679171c963ff", "alt": "A tinted plane in space with two points A and P in it. The arrow from A to P lies in the plane. The coloured arrow n goes up from A at a right angle to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

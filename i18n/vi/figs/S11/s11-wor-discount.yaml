@@ -1,2 +1,4 @@
 # The labels of figs/S11/s11-wor-discount.py in Vietnamese.
 '$20\%$ off': 'giảm $20\%$'
+alt:
+  s11-wor-discount: 'Một thanh p bằng 100 phần trăm, gồm 5 phần bằng nhau. 4 phần đầu có màu xám, mỗi phần ghi 12, và gộp lại ghi 48 bằng 80 phần trăm. Phần cuối vẽ nét đứt và ghi giảm 20 phần trăm.'

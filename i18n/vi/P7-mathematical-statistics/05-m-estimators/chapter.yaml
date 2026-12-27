@@ -1,0 +1,9 @@
+title: "Ước lượng M và ước lượng Z"
+budget: 34
+concepts: [z-estimator, estimating-equation, wald-consistency-theorem, misspecified-model, pseudo-true-parameter, one-step-estimator, influence-function, gross-error-sensitivity, contamination-neighbourhood, huber-minimax-theorem, median-of-means, catoni-estimator]
+figures: [p7-mzes-newcomb, p7-mzes-criteria, p7-mzes-argmax, p7-mzes-linearization, p7-mzes-wrong-model, p7-mzes-one-step, p7-mzes-influence, p7-mzes-least-favorable, p7-mzes-median-of-means]
+sources: [vandervaart1998, huber1981, hjortpollard1993, lugosimendelson2019, newcomb1891, stigler1977, wald1949, reeds1985, white1980, tippett1950, koenker1978, huber1964, huber1967, hampel1971, hampel1974, catoni2012, devroye2016, leevaliant2022, diakonikolas2019, lairaovempala2016, mathlib2026]
+source: content/P7-mathematical-statistics/05-m-estimators/chapter.yaml
+source_hash: "9049e12f"
+translator: agent
+reviewed_by: ""

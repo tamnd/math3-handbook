@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="203.69pt" height="87.78pt" viewBox="0 0 203.69 87.78">
-<!-- figure s23-same-move from figs/S23/s23-same-move.py; fig:same-move -->
-<metadata id="m3-figure">{"name": "s23-same-move", "source": "figs/S23/s23-same-move.py", "function": "", "labels": ["fig:same-move"], "sha256": "304293e0d2270c7847a5e2959750ccf26f5f89df81fcbb2305cc91b6ba673d65"}</metadata>
+<!-- figure s23-same-move from figs/S23/s23-same-move.py, function tikz; fig:same-move -->
+<metadata id="m3-figure">{"name": "s23-same-move", "source": "figs/S23/s23-same-move.py", "function": "tikz", "labels": ["fig:same-move"], "sha256": "2d72a5c7a8aad01bd06109ab85625e1579368847f764125ccd2292dfdf8da5cd", "alt": "A grey triangle ABC on the left and a tinted triangle A prime B prime C prime of the same size and shape on the right, a little lower. Three parallel arrows of the same length go from A to A prime, from B to B prime and from C to C prime."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

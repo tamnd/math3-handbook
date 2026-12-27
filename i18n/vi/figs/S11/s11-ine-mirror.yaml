@@ -1,2 +1,4 @@
 # The labels of figs/S11/s11-ine-mirror.py in Vietnamese.
 'mirror': 'đối xứng'
+alt:
+  s11-ine-mirror: 'Một trục số từ âm 7 đến 7 có một đường nét đứt thẳng đứng tại 0, ghi đối xứng. Các mũi tên cong đi từ các chấm tại 2 và 5 qua đường đó đến các ô vuông tại âm 2 và âm 5. Phía dưới ghi 2 nhỏ hơn 5 ở bên phải và âm 2 lớn hơn âm 5 ở bên trái.'

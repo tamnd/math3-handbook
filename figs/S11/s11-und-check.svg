@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.96pt" height="143.79pt" viewBox="0 0 349.96 143.79">
-<!-- figure s11-und-check from figs/S11/s11-und-check.py; fig:und-check -->
-<metadata id="m3-figure">{"name": "s11-und-check", "source": "figs/S11/s11-und-check.py", "function": "", "labels": ["fig:und-check"], "sha256": "1370accc92e72ab46e5483d84996da1e07ff6581fbcb7b10b9e26f22a4c3b4a7"}</metadata>
+<!-- figure s11-und-check from figs/S11/s11-und-check.py, function tikz; fig:und-check -->
+<metadata id="m3-figure">{"name": "s11-und-check", "source": "figs/S11/s11-und-check.py", "function": "tikz", "labels": ["fig:und-check"], "sha256": "f0dd4e06b9d87da998a4671badc70ef3e49266b5429e04313f27c627520139df", "alt": "Two balances, each with 2 boxes and 7 squares on the left pan and 19 squares on the right pan. Left, (a), x equals 6: 2 times 6 plus 7 equals 19, and the balance is level. Right, (b), x equals 13: 2 times 13 plus 7 equals 33, and the left pan hangs lower."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

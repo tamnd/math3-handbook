@@ -8,6 +8,8 @@ arrow to the next vertex. Method: v_k = c + (3 + i - c) i^k; the script checks t
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -86,7 +88,13 @@ def arc(c, t0, t1, r, dx=0.0, col="ink!70", text=None, d=0.3, opt="constr"):
 S = 0.8
 
 
-def tikz() -> str:
+ALT = ("A square standing on one corner in the complex plane, with the centre c equals 1 plus i and the corners 3 "
+       "plus i, 1 plus 3i, minus 1 plus i and 1 minus i. Arrows go from the centre to 3 plus i and to 1 plus 3i, "
+       "and the angle between them is 90 degrees.")
+
+
+@figure("s23-unity-square-centre", alt=ALT)
+def tikz(_canvas) -> str:
     c = complex(1, 1)
     v0 = complex(3, 1)
     vs = [c + (v0 - c) * 1j ** k for k in range(4)]

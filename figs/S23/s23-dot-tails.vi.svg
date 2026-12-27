@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="235.9pt" height="121.36pt" viewBox="0 0 235.9 121.36">
-<!-- figure s23-dot-tails from figs/S23/s23-dot-tails.py; fig:dot-tails -->
-<metadata id="m3-figure">{"name": "s23-dot-tails", "source": "figs/S23/s23-dot-tails.py", "function": "", "labels": ["fig:dot-tails"], "sha256": "16845d8e1a1bb1f5d775d2532671e30162352e9db5c97004a38ba0dbe66f8d79"}</metadata>
+<!-- figure s23-dot-tails from figs/S23/s23-dot-tails.py, function tikz; fig:dot-tails -->
+<metadata id="m3-figure">{"name": "s23-dot-tails", "source": "figs/S23/s23-dot-tails.py", "function": "tikz", "labels": ["fig:dot-tails"], "sha256": "ef0347309da15ab24837a2a8f04015d8a1663c82b3db7a62c8e8c40f152b6fad", "alt": "Cùng một tam giác ABC vẽ hai lần. Bên trái, (a), chung điểm đầu, đúng: các mũi tên đi từ B đến A và từ B đến C, và góc giữa chúng là góc B của tam giác. Bên phải, (b), nối đuôi nhau, sai: các mũi tên đi từ A đến B và từ B đến C; mũi tên đầu được kéo dài bằng một đường nét đứt, và góc được đánh dấu ở ngoài tam giác là 180 độ trừ góc B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

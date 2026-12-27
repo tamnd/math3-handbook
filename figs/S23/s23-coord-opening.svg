@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="163.12pt" height="103.6pt" viewBox="0 0 163.12 103.6">
-<!-- figure s23-coord-opening from figs/S23/s23-coord-opening.py; fig:coord-opening -->
-<metadata id="m3-figure">{"name": "s23-coord-opening", "source": "figs/S23/s23-coord-opening.py", "function": "", "labels": ["fig:coord-opening"], "sha256": "e2749705844ba92dff251855719fb109701a243f4b879a165cdf34297c417c1e"}</metadata>
+<!-- figure s23-coord-opening from figs/S23/s23-coord-opening.py, function tikz; fig:coord-opening -->
+<metadata id="m3-figure">{"name": "s23-coord-opening", "source": "figs/S23/s23-coord-opening.py", "function": "tikz", "labels": ["fig:coord-opening"], "sha256": "93c90a384cd6a444c2f61d26e637c48d49b0b60e68aa2c3beb3586377e9c114f", "alt": "Three points P, Q and R on a grid. An arrow (4, 3) goes from P up to Q, and an arrow (2, minus 2) goes from Q down to R. A coloured arrow (6, 1) goes straight from P to R."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

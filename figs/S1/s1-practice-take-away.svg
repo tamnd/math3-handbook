@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.25pt" height="49.53pt" viewBox="0 0 379.25 49.53">
-<!-- figure s1-practice-take-away from figs/S1/s1-practice-take-away.py; fig:practice-take-away -->
-<metadata id="m3-figure">{"name": "s1-practice-take-away", "source": "figs/S1/s1-practice-take-away.py", "function": "", "labels": ["fig:practice-take-away"], "sha256": "934fddfb3105abe8af81708b4b653ccf15055747b2bdb1e0b81ab9feac96e56f"}</metadata>
+<!-- figure s1-practice-take-away from figs/S1/s1-practice-take-away.py, function tikz; fig:practice-take-away -->
+<metadata id="m3-figure">{"name": "s1-practice-take-away", "source": "figs/S1/s1-practice-take-away.py", "function": "tikz", "labels": ["fig:practice-take-away"], "sha256": "27bf304aabb16078ba8e921095814abd5fdfe34e11d295586d3221bc21a6acde", "alt": "Five ten frames where some counters are crossed out. (a) 6 counters, 1 crossed out. (b) 9 counters, 4 crossed out. (c) 10 counters, 5 crossed out. (d) 4 counters, all 4 crossed out. (e) 8 counters, none crossed out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

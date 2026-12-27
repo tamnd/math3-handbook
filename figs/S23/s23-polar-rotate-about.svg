@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.49pt" height="106.66pt" viewBox="0 0 350.49 106.66">
-<!-- figure s23-polar-rotate-about from figs/S23/s23-polar-rotate-about.py; fig:polar-rotate-about -->
-<metadata id="m3-figure">{"name": "s23-polar-rotate-about", "source": "figs/S23/s23-polar-rotate-about.py", "function": "", "labels": ["fig:polar-rotate-about"], "sha256": "04f0b11ecae0d16b05eecab96b7d91abd30aa02b9122b9c1344bef13ba0eef00"}</metadata>
+<!-- figure s23-polar-rotate-about from figs/S23/s23-polar-rotate-about.py, function tikz; fig:polar-rotate-about -->
+<metadata id="m3-figure">{"name": "s23-polar-rotate-about", "source": "figs/S23/s23-polar-rotate-about.py", "function": "tikz", "labels": ["fig:polar-rotate-about"], "sha256": "cb04acc6aaeafdee887b35b4a667c95b7326f6267663f3518d6481e43a8c7b83", "alt": "Three panels in the complex plane. (a), move c to 0: the arrow from c to z is moved to 0 and ends at z minus c. (b), turn about 0: this arrow turns through pi over 2 to i times the bracket z minus c. (c), move 0 back to c: the turned arrow starts at c and ends at c plus i times the bracket z minus c, at a right angle to the arrow from c to z."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

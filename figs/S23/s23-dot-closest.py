@@ -6,6 +6,8 @@ other sampled point of the line is farther from P.
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -111,7 +113,13 @@ Pp = (1, 5)
 V = (2, 1)
 
 
-def tikz() -> str:
+ALT = ("A grid with the line of v through O. An arrow goes from O to the point P, 1 right and 5 up. A dashed "
+       "segment of length square root of 16.2 goes from P to the line and meets it at a right angle in the point "
+       "F. A coloured arrow goes from O to F.")
+
+
+@figure("s23-dot-closest", alt=ALT)
+def tikz(_canvas) -> str:
     O = (0, 0)
     F = mul(inner(Pp, V) / inner(V, V), V)
     assert close(F, (2.8, 1.4)) and abs(inner(sub(Pp, F), V)) < 1e-9

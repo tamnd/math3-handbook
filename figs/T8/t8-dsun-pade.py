@@ -48,8 +48,9 @@ UP = [(r, log10(a)) for r, a in enumerate(A)]
 LOW = [(r, float(e.log10())) for r, e in enumerate(ERR)]
 assert all(y <= log10(K0) + r * log10(Q) for r, y in UP) and all(y <= log10(L0) + r * log10(E) + 1e-9 for r, y in LOW)
 
-ALT = ("A plot with r from 0 to 12 on the horizontal axis and powers of ten on the vertical axis. One row of points, the numbers a_r, "
-       "goes up almost along a line to about 10^35. A second row, the errors, goes down along a line to about 10^-20.")
+ALT = ("A plot with r from 0 to 12 on the horizontal axis and powers of ten on the vertical axis. One row of points, "
+       "the numbers a_r, goes up to about 10^35, close to the line k_0 Q^r and below it. A second row, the errors, "
+       "goes down to about 10^-20, close to the line l_0 E^r and below it.")
 
 
 @figure("t8-dsun-pade", size=(4.9, 3.0), aspect="auto", alt=ALT)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.38pt" height="147.7pt" viewBox="0 0 298.38 147.7">
 <!-- figure p8-rmn-net from figs/P8/p8-rmn-net.py, function net; fig:rmn-net -->
-<metadata id="m3-figure">{"name": "p8-rmn-net", "source": "figs/P8/p8-rmn-net.py", "function": "net", "labels": ["fig:rmn-net"], "sha256": "dbe1f9a2d158458e8aa89bb1ffbd1a5a15e5e281b1be4cfd402cc961554fd064", "alt": "Two panels with the same points of the unit disc. (a) Circles of radius 0.5 around the points overlap and cover the unit disc. (b) Circles of radius 0.25 around the points do not overlap and lie in the dashed circle of radius 1.25."}</metadata>
+<metadata id="m3-figure">{"name": "p8-rmn-net", "source": "figs/P8/p8-rmn-net.py", "function": "net", "labels": ["fig:rmn-net"], "sha256": "dbe1f9a2d158458e8aa89bb1ffbd1a5a15e5e281b1be4cfd402cc961554fd064", "alt": "Hai phần với cùng các điểm của hình tròn đơn vị. (a) Các hình tròn bán kính 0.5 quanh các điểm chồng lên nhau và phủ hình tròn đơn vị. (b) Các hình tròn bán kính 0.25 quanh các điểm không chồng lên nhau và nằm trong hình tròn nét đứt bán kính 1.25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

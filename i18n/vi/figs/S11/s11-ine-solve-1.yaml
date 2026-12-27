@@ -1,3 +1,5 @@
 # The labels of figs/S11/s11-ine-solve-1.py in Vietnamese.
 'true': 'đúng'
 'false': 'sai'
+alt:
+  s11-ine-solve-1: 'Một trục số từ âm 2 đến 9 có một chấm rỗng tại 5 và một tia đậm sang trái, ghi x nhỏ hơn 5. Một đầu mũi tên màu đen tại 2, nằm trong tia, ghi đúng: 3 nhân 2 trừ 4 bằng 2. Một đầu mũi tên màu trắng tại 6, nằm ngoài tia, ghi sai: 3 nhân 6 trừ 4 bằng 14.'

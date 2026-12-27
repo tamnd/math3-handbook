@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 A, B = 8, 5
@@ -15,7 +17,13 @@ CELL = 0.62
 MOVE = 10 - A
 
 
-def tikz() -> str:
+ALT = ("Left, (a): a ten frame with 8 dark counters above a ten frame with 5 white counters, and under them 8 plus "
+       "5. An arrow with the number 2 leads to the right, (b): the first frame is full, with 8 dark and 2 white "
+       "counters, the second holds 3 white counters, and under them 10 plus 3 equals 13.")
+
+
+@figure("s1-make-ten-add", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     for i, (top_w, low_w) in enumerate(((0, B), (MOVE, B - MOVE))):
         x0 = i * 5.6

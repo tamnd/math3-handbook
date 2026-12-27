@@ -7,6 +7,8 @@ that each arrow is perpendicular to the one before, with the same length.
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -96,7 +98,13 @@ def polar(r, t):
 S = 0.62
 
 
-def tikz() -> str:
+ALT = ("Four arrows of the same length from 0 to a dashed circle: z, iz, i squared z and i cubed z. Each is at a "
+       "right angle to the one before, and four curved arrows, the first marked pi over 2, lead counterclockwise "
+       "from one to the next.")
+
+
+@figure("s23-polar-times-i", alt=ALT)
+def tikz(_canvas) -> str:
     z = 3 + 1j
     pts = [z * 1j ** k for k in range(4)]
     assert all(close(a, b) for a, b in zip(pts, [3 + 1j, -1 + 3j, -3 - 1j, 1 - 3j]))

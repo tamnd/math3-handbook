@@ -6,6 +6,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from fractions import Fraction
 
+from mhb.figlib import figure  # noqa: E402
+
 A, B, R = 3, 5, 20
 W = 4.4
 
@@ -21,7 +23,13 @@ def column(lines, ok):
     return out
 
 
-def tikz() -> str:
+ALT = ("Two cards. Left, (a), subtract first: 20 minus 5 equals 15, 15 divided by 3 equals 5, and 3 times 5 plus 5 "
+       "equals 20. Right, (b), divide first: 20 divided by 3 equals 20 thirds, 20 thirds minus 5 equals 5 thirds, "
+       "and 3 times 5 thirds plus 5 equals 10, which is not 20.")
+
+
+@figure("s11-und-order", alt=ALT)
+def tikz(_canvas) -> str:
     good = Fraction(R - B, A)
     third = Fraction(R, A)
     bad = third - B

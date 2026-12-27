@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.7pt" height="139.71pt" viewBox="0 0 377.7 139.71">
 <!-- figure n12-spub-computing from figs/N12/n12-spub-computing.py, function computing; fig:spub-computing -->
-<metadata id="m3-figure">{"name": "n12-spub-computing", "source": "figs/N12/n12-spub-computing.py", "function": "computing", "labels": ["fig:spub-computing"], "sha256": "733b4513522001be8d248ebe0a38df425cac4c668a699d2a3a3d71ffd5221a47", "alt": "Two panels on a log scale. Left: the largest error against t from 0 to 1 for boxes of length 10, 20 and 40. For L = 10 it climbs to about 10^-3, for L = 20 to about 10^-11, each along its dashed image-error curve; for L = 40 it stays at the rounding level near 10^-16. Right: the error across the box of length 10 at t = 1, a valley about 10^-10 deep in the middle rising to about 10^-3 at both edges."}</metadata>
+<metadata id="m3-figure">{"name": "n12-spub-computing", "source": "figs/N12/n12-spub-computing.py", "function": "computing", "labels": ["fig:spub-computing"], "sha256": "733b4513522001be8d248ebe0a38df425cac4c668a699d2a3a3d71ffd5221a47", "alt": "Hai phần trên thang lôgarit. Bên trái: sai số lớn nhất theo t từ 0 đến 1 với các hộp có độ dài 10, 20 và 40. Với L = 10 nó tăng tới khoảng 10^-3, với L = 20 tới khoảng 10^-11, mỗi đường đi theo đường cong nét đứt của sai số do ảnh; với L = 40 nó ở lại mức làm tròn gần 10^-16. Bên phải: sai số dọc theo hộp có độ dài 10 tại t = 1, một thung lũng có đáy khoảng 10^-10 ở giữa và lên tới khoảng 10^-3 ở cả hai mép."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

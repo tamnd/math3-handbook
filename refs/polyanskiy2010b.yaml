@@ -1,0 +1,9 @@
+key: polyanskiy2010b
+type: thesis
+authors: [Yury Polyanskiy]
+title: "Channel coding: non-asymptotic fundamental limits"
+school: Princeton University
+year: 2010
+url: https://people.lids.mit.edu/yp/homepage/data/thesis.pdf
+open: true
+note: Treats channel codes of finite length. Theorem 77 finds the best rate of the Gaussian channel if only the mean power over the messages is limited.

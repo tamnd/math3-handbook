@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="189.72pt" height="150.05pt" viewBox="0 0 189.72 150.05">
-<!-- figure s23-line-distance from figs/S23/s23-line-distance.py; fig:line-distance -->
-<metadata id="m3-figure">{"name": "s23-line-distance", "source": "figs/S23/s23-line-distance.py", "function": "", "labels": ["fig:line-distance"], "sha256": "0e470ab4560aab585698a7a408af4375540fc315273cb3ae3ecdd8411a2d4f93"}</metadata>
+<!-- figure s23-line-distance from figs/S23/s23-line-distance.py, function tikz; fig:line-distance -->
+<metadata id="m3-figure">{"name": "s23-line-distance", "source": "figs/S23/s23-line-distance.py", "function": "tikz", "labels": ["fig:line-distance"], "sha256": "fac44cbc6cbac94df68d7db4e50c466adddd2fad7804af4402a7538de3554cc5", "alt": "Axes with the falling line 3x plus 4y equals 12 through the point A at 4 on the x axis. An arrow goes from A to the point P (5, 4), and the arrow n at A has the direction at a right angle to the line. A tinted rectangle has the corners A, N, P and F, with F on the line and N in the direction of n; the equal sides FP and AN are thick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

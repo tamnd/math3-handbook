@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.61pt" height="148.25pt" viewBox="0 0 374.61 148.25">
 <!-- figure g17-catz-axis from figs/G17/g17-catz-axis.py, function axis; fig:catz-axis -->
-<metadata id="m3-figure">{"name": "g17-catz-axis", "source": "figs/G17/g17-catz-axis.py", "function": "axis", "labels": ["fig:catz-axis"], "sha256": "aec7bf496ce1308075c8547000b4dbe1839f6363afdd62afc3df091dd2b9976c", "alt": "(a) A horizontal line, and a path with corners at x, gx and further points, which lie in turn above and below the line. The midpoints m and gm of its first two pieces lie on the line, at the distance 1. (b) A half-plane with a vertical line through i and 2i. The coloured part between them has the length 0.693. An arc from 1 + i to 2 + 2i has the length 0.962."}</metadata>
+<metadata id="m3-figure">{"name": "g17-catz-axis", "source": "figs/G17/g17-catz-axis.py", "function": "axis", "labels": ["fig:catz-axis"], "sha256": "aec7bf496ce1308075c8547000b4dbe1839f6363afdd62afc3df091dd2b9976c", "alt": "(a) Một đường nằm ngang, và một đường đi có các góc tại x, gx và các điểm tiếp theo, lần lượt nằm ở trên và ở dưới đường đó. Các trung điểm m và gm của hai đoạn đầu tiên nằm trên đường này, cách nhau 1. (b) Một nửa mặt phẳng với một đường thẳng đứng qua i và 2i. Phần tô màu giữa hai điểm này có độ dài 0.693. Một cung từ 1 + i đến 2 + 2i có độ dài 0.962."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

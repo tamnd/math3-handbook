@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.46pt" height="91.72pt" viewBox="0 0 322.46 91.72">
-<!-- figure s1-bond-seven from figs/S1/s1-bond-seven.py; fig:bond-seven -->
-<metadata id="m3-figure">{"name": "s1-bond-seven", "source": "figs/S1/s1-bond-seven.py", "function": "", "labels": ["fig:bond-seven"], "sha256": "b1cab8fd594dbbf11aa7876ec6192afba9fc3a73209a66a776c2a26b85b88c27"}</metadata>
+<!-- figure s1-bond-seven from figs/S1/s1-bond-seven.py, function tikz; fig:bond-seven -->
+<metadata id="m3-figure">{"name": "s1-bond-seven", "source": "figs/S1/s1-bond-seven.py", "function": "tikz", "labels": ["fig:bond-seven"], "sha256": "201716a319bc37bdf6bd06eb9cc374bcfb84844c5ada0e6f3dde091b69333086", "alt": "Left, (a): a row of 5 dark counters and 2 white counters, with a bracket and the number 5 under the dark ones and a bracket and the number 2 under the white ones. Right, (b): a number bond with 7 at the top, joined to 5 and 2 below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

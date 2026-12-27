@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.1pt" height="111.56pt" viewBox="0 0 330.1 111.56">
-<!-- figure s23-unity-primitive from figs/S23/s23-unity-primitive.py; fig:unity-primitive -->
-<metadata id="m3-figure">{"name": "s23-unity-primitive", "source": "figs/S23/s23-unity-primitive.py", "function": "", "labels": ["fig:unity-primitive"], "sha256": "0178b1d269dd1a25fc372e4fa806fc31d6a5b8329a147bbe7f9338e37894991c"}</metadata>
+<!-- figure s23-unity-primitive from figs/S23/s23-unity-primitive.py, function tikz; fig:unity-primitive -->
+<metadata id="m3-figure">{"name": "s23-unity-primitive", "source": "figs/S23/s23-unity-primitive.py", "function": "tikz", "labels": ["fig:unity-primitive"], "sha256": "af1767176359e00f7574af808963633c527eb46ab743d55fea6ff1edb3410981", "alt": "Ba đường tròn có mười hai điểm cách đều nhau. (a), căn nguyên thủy, tô đặc: omega và các lũy thừa bậc 5, 7 và 11 của nó là chấm đặc, tám điểm còn lại là chấm rỗng. (b), lũy thừa của omega mũ 5: đường đi qua cả mười hai điểm và vẽ thành một ngôi sao. (c), lũy thừa của omega mũ 4: đường đi chỉ qua ba điểm và vẽ thành một tam giác."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

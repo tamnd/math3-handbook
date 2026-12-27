@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 
 
 SCALE = 1.05  # drawn at print size: see the width in the text
@@ -21,7 +23,12 @@ def dots(x: float, y: float, n: int) -> str:
     return "".join(counter(px, py, 0.13, 1) for px, py in places)
 
 
-def tikz() -> str:
+ALT = ("Eleven cards in two rows, for the numbers from 0 to 10. Each card has the number and that many dots, in "
+       "rows of five; the card of 0 has no dots.")
+
+
+@figure("s1-digits-and-dots", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     for n in range(11):
         r, c = divmod(n, 6)

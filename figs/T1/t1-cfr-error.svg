@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.78pt" height="155.97pt" viewBox="0 0 374.78 155.97">
 <!-- figure t1-cfr-error from figs/T1/t1-cfr-error.py, function plot; fig:cfr-error -->
-<metadata id="m3-figure">{"name": "t1-cfr-error", "source": "figs/T1/t1-cfr-error.py", "function": "plot", "labels": ["fig:cfr-error"], "sha256": "2ea970d965ae88b2b3f292665daca8921db4db188f2fb9aafd290a0947667275", "alt": "A plot over n from 0 to 12. Orange dots show the base-10 logarithm of the error |pi - p_n/q_n|, falling from about -0.8 to about -16; blue dots show the logarithm of 1/q_n squared, always above the orange dots. The gap is widest at n = 3, the convergent 355/113, where the next partial quotient is 292."}</metadata>
+<metadata id="m3-figure">{"name": "t1-cfr-error", "source": "figs/T1/t1-cfr-error.py", "function": "plot", "labels": ["fig:cfr-error"], "sha256": "b82b362cd05b05fe59eba91289656d0e38d92f7d6836c04ddec7d95792fda0b5", "alt": "A plot over n from 0 to 12. Orange dots show the base-10 logarithm of the error |pi - p_n/q_n|, falling from about -0.8 to about -15; blue dots show the logarithm of 1/q_n squared, always above the orange dots. The gap is widest at n = 3, the convergent 355/113, where the next partial quotient is 292."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

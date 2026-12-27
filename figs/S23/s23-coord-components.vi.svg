@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.24pt" height="116.56pt" viewBox="0 0 370.24 116.56">
-<!-- figure s23-coord-components from figs/S23/s23-coord-components.py; fig:coord-components -->
-<metadata id="m3-figure">{"name": "s23-coord-components", "source": "figs/S23/s23-coord-components.py", "function": "", "labels": ["fig:coord-components"], "sha256": "bcdfeea8e4316e9b8bd6b9c84c5f411eb24ccbaa4f9465b5d3476071a588332a"}</metadata>
+<!-- figure s23-coord-components from figs/S23/s23-coord-components.py, function tikz; fig:coord-components -->
+<metadata id="m3-figure">{"name": "s23-coord-components", "source": "figs/S23/s23-coord-components.py", "function": "tikz", "labels": ["fig:coord-components"], "sha256": "8e358108f845a45b1abe26c41146f1113d12ec50e915f8d94db98f350d561871", "alt": "Ba hình nhỏ, mỗi hình có vectơ v từ O đến điểm cách O 4 sang phải và 3 lên trên trên lưới ô vuông. (a), v, e1 và e2: hai mũi tên ngắn e1 sang phải và e2 lên trên. (b), bốn bước e1: bốn mũi tên e1 nối nhau, 4 e1. (c), ba bước e2: sau bốn bước sang phải, ba mũi tên e2 đi lên, 3 e2, và kết thúc tại điểm cuối của v."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

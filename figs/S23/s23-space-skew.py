@@ -14,6 +14,8 @@ STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0
 
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # A fixed orthographic view of right-handed space with the z-axis up: the eye looks from azimuth AZ and
 # elevation EL. The x-axis comes toward the reader at the lower left, the y-axis goes to the right.
 AZ, EL = math.radians(38), math.radians(22)
@@ -105,7 +107,14 @@ S = 2.2
 SH = 5.0
 
 
-def tikz() -> str:
+ALT = ("Three cubes, each with a line l along the upper left front edge and a line m along another edge. (a), they "
+       "meet: m is the vertical front edge and crosses l at a marked corner. (b), parallel: m is the upper back "
+       "edge with the direction of l. (c), skew: m is the vertical edge on the right, which has another direction "
+       "and does not meet l.")
+
+
+@figure("s23-space-skew", alt=ALT)
+def tikz(_canvas) -> str:
     l = ((1, 0, 1), (0, 1, 0))
     ms = [((1, 1, 0), (0, 0, 1)), ((0, 0, 1), (0, 1, 0)), ((0, 1, 0), (0, 0, 1))]
     par = lambda u, v: cross3(u, v) == (0, 0, 0)

@@ -12,7 +12,7 @@ An **equivariant estimator** is a measurable $\delta \colon \mathbb{R}^n \to \ma
 
 ::: theorem thm:dcsn-pitman (Pitman) {lean="none: Mathlib has no equivariant estimators"}
 Suppose that some equivariant estimator $\delta_0$ has a finite risk. Let $N$ be the set of all $x$ for which $\int f(x - \theta \mathbf{1}) \, d\theta$ is $0$ or $\int (1 + \theta^2) f(x - \theta \mathbf{1}) \, d\theta$ is infinite. Then $P_\theta(N) = 0$ for all $\theta$. The rule
-$$ \delta_P(x) = \frac{\int \theta \, f(x - \theta \mathbf{1}) \, d\theta}{\int f(x - \theta \mathbf{1}) \, d\theta} \ \text{ for } x \notin N , \qquad \delta_P(x) = x_n \ \text{ for } x \in N , $$ {#eq:dcsn-pitman}
+$$ \begin{aligned} \delta_P(x) &= \frac{\int \theta \, f(x - \theta \mathbf{1}) \, d\theta}{\int f(x - \theta \mathbf{1}) \, d\theta} \ \text{ for } x \notin N , \\ \delta_P(x) &= x_n \ \text{ for } x \in N , \end{aligned} $$ {#eq:dcsn-pitman}
 is equivariant and has the least risk of all equivariant estimators. Every other one with this risk agrees with $\delta_P$ outside a set that is null under every $P_\theta$.
 :::
 
@@ -47,7 +47,7 @@ Let $f = 0$ outside $[-b, b]^n$ for some $b > 0$. Then $\delta_P$ is minimax amo
 
 ::: proof
 The rule $X_n$ has a risk of at most $b^2$, so @thm:dcsn-pitman applies. Let $R_0$ be the constant risk of $\delta_P$. For $M > 2b$ let $\pi_M$ be the uniform prior on $[-M, M]$, and let $\delta_M$ be its posterior mean. If $\lvert x_n \rvert \le M - b$, then $f(x - \theta \mathbf{1}) > 0$ needs $\lvert x_n - \theta \rvert \le b$, so $\lvert \theta \rvert \le M$. For such $x \notin N$ the prior density is constant where the likelihood is positive, and $\delta_M(x) = \delta_P(x)$. If $\lvert \theta \rvert \le M - 2b$, then $\lvert X_n \rvert \le M - b$ almost surely under $P_\theta$. Hence
-$$ R_0 \ge r(\pi_M) = \frac{1}{2M} \int_{-M}^{M} R(\theta, \delta_M) \, d\theta \ge \frac{1}{2M} \int_{-M + 2b}^{M - 2b} R_0 \, d\theta = \Big( 1 - \frac{2b}{M} \Big) R_0 . $$ {#eq:dcsn-pitman-bound}
+$$ \begin{aligned} R_0 &\ge r(\pi_M) = \frac{1}{2M} \int_{-M}^{M} R(\theta, \delta_M) \, d\theta \\ &\ge \frac{1}{2M} \int_{-M + 2b}^{M - 2b} R_0 \, d\theta = \Big( 1 - \frac{2b}{M} \Big) R_0 . \end{aligned} $$ {#eq:dcsn-pitman-bound}
 So $r(\pi_M) \to R_0$ for $M \to \infty$, and @thm:dcsn-minimax-limit proves the claim.
 :::
 

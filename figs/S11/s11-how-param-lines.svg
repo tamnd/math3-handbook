@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.9pt" height="133.88pt" viewBox="0 0 183.9 133.88">
-<!-- figure s11-how-param-lines from figs/S11/s11-how-param-lines.py; fig:how-param-lines -->
-<metadata id="m3-figure">{"name": "s11-how-param-lines", "source": "figs/S11/s11-how-param-lines.py", "function": "", "labels": ["fig:how-param-lines"], "sha256": "039988924a6eccbd42921f1f06ce69f23d8ba8ccbba504afb335d963e87ad0a8"}</metadata>
+<!-- figure s11-how-param-lines from figs/S11/s11-how-param-lines.py, function tikz; fig:how-param-lines -->
+<metadata id="m3-figure">{"name": "s11-how-param-lines", "source": "figs/S11/s11-how-param-lines.py", "function": "tikz", "labels": ["fig:how-param-lines"], "sha256": "af872667f03fdae52042053793cde30e1fa0586c542958ab2fded41b5bfaa732", "alt": "Lines through the origin for a equal to minus 2, 1, 2 and 3, and the level line y equals 6. They cross it at dots above minus 3, 6, 3 and 2. The line for a equal to 0 lies on the x axis and does not cross the level line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

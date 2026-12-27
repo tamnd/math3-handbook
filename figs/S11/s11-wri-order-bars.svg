@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="267.06pt" height="48.42pt" viewBox="0 0 267.06 48.42">
-<!-- figure s11-wri-order-bars from figs/S11/s11-wri-order-bars.py; fig:wri-order-bars -->
-<metadata id="m3-figure">{"name": "s11-wri-order-bars", "source": "figs/S11/s11-wri-order-bars.py", "function": "", "labels": ["fig:wri-order-bars"], "sha256": "3bffecfc040343cad46706350c62d00489019d3c7489c5657470c823ecc320c3"}</metadata>
+<!-- figure s11-wri-order-bars from figs/S11/s11-wri-order-bars.py, function tikz; fig:wri-order-bars -->
+<metadata id="m3-figure">{"name": "s11-wri-order-bars", "source": "figs/S11/s11-wri-order-bars.py", "function": "tikz", "labels": ["fig:wri-order-bars"], "sha256": "ed70bbac9ad6f11724e91b87cb3cfaef6fed4ac9f22ae071ebf62d31f49cc8d0", "alt": "Two bars. The bar of 2 times the bracket n plus 3 is made of n, 3, n and 3 and is marked 16 for n equal to 5. The bar of 2n plus 3 is made of n, n and 3, is shorter, and is marked 13 for n equal to 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

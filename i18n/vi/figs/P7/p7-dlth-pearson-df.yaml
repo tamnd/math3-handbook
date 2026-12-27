@@ -1,0 +1,3 @@
+# The alt text of figs/P7/p7-dlth-pearson-df.py in Vietnamese.
+alt:
+  p7-dlth-pearson-df: "Một hàm phân phối có các bậc đi lên từ 0.13 tại 0 đến gần 1 tại 8. Một đường cong nét liền đi qua các bậc. Một đường cong nét đứt nằm thấp hơn nhiều: tại 2 nó có giá trị 0.43, còn các bậc ở gần 0.85."

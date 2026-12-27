@@ -8,13 +8,20 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 A, B = 52, 48
 H = 1.3
 
 
-def tikz() -> str:
+ALT = ("Top row: the number 52 with 5 bundles of ten and 2 loose sticks; a frame stands round the fifth bundle. "
+       "Bottom row: the number 48 with 4 bundles of ten and 8 loose sticks.")
+
+
+@figure("s1-compare-tens", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     for k, n in enumerate((A, B)):
         y = -k * 2.3

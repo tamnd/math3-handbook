@@ -8,12 +8,19 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 CUPS, STRAWS = 6, 5
 
 
-def tikz() -> str:
+ALT = ("Six cups in a row above 5 straws. A line joins each straw to one cup. The sixth cup has no line, and a "
+       "ring stands round it.")
+
+
+@figure("s1-match-straws", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     cups = [(1.2 + k * 1.25, 2.2) for k in range(CUPS)]
     straws = [(0.4 + k * 2.3, 0.0) for k in range(STRAWS)]

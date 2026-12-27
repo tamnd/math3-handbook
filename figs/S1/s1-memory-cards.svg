@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="249.98pt" height="226.48pt" viewBox="0 0 249.98 226.48">
-<!-- figure s1-memory-cards from figs/S1/s1-memory-cards.py; fig:memory-cards -->
-<metadata id="m3-figure">{"name": "s1-memory-cards", "source": "figs/S1/s1-memory-cards.py", "function": "", "labels": ["fig:memory-cards"], "sha256": "e998cbd8f04402dfc5ca8dbd42c53ed942065ae4965c8f376d3d12e1471d7f6d"}</metadata>
+<!-- figure s1-memory-cards from figs/S1/s1-memory-cards.py, function tikz; fig:memory-cards -->
+<metadata id="m3-figure">{"name": "s1-memory-cards", "source": "figs/S1/s1-memory-cards.py", "function": "tikz", "labels": ["fig:memory-cards"], "sha256": "e0d98a03cd1e306c0028fe4f01f79e623c1492c904a710704081a6e1065844c7", "alt": "Twelve cards in three rows of four. Ten lie face down. Two are turned up: a 3 with 3 dots and a 7 with 7 dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

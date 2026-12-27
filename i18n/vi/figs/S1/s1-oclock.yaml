@@ -2,3 +2,5 @@
 '3 o''clock': '3 giờ'
 '7 o''clock': '7 giờ'
 '12 o''clock': '12 giờ'
+alt:
+  s1-oclock: 'Ba chiếc đồng hồ ghi 3 giờ, 7 giờ và 12 giờ. Ở mỗi đồng hồ, kim phút dài chỉ số 12, còn kim giờ ngắn chỉ số giờ đó.'

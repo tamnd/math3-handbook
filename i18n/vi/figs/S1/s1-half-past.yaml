@@ -2,3 +2,5 @@
 'half past 2': '2 giờ rưỡi'
 'half past 6': '6 giờ rưỡi'
 'half past 11': '11 giờ rưỡi'
+alt:
+  s1-half-past: 'Ba chiếc đồng hồ ghi 2 giờ rưỡi, 6 giờ rưỡi và 11 giờ rưỡi. Ở mỗi đồng hồ, kim phút dài chỉ số 6, còn kim giờ ngắn ở chính giữa số giờ đó và số tiếp theo.'

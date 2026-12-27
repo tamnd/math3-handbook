@@ -4,3 +4,5 @@
 'Add 6': 'Cộng 6'
 'Halve it': 'Chia đôi'
 'Take away the start': 'Trừ số xuất phát'
+alt:
+  s11-let-trick-table: 'Một bảng với các số xuất phát 1, 4, 7, 10, 25 và 100, mỗi bước một hàng: gấp đôi, cộng 6, chia đôi, trừ số xuất phát. Với 100, các hàng cho 200, 206, 103 và 3. Hàng cuối được tô màu và có số 3 ở mọi cột.'

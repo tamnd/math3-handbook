@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="196.48pt" height="142.48pt" viewBox="0 0 196.48 142.48">
-<!-- figure s11-wri-machines from figs/S11/s11-wri-machines.py; fig:wri-machines -->
-<metadata id="m3-figure">{"name": "s11-wri-machines", "source": "figs/S11/s11-wri-machines.py", "function": "", "labels": ["fig:wri-machines"], "sha256": "efa507c6c0e0c85cd9abadda3ddcc2a92ec4641587ec445649310f515d8617a8"}</metadata>
+<!-- figure s11-wri-machines from figs/S11/s11-wri-machines.py, function tikz; fig:wri-machines -->
+<metadata id="m3-figure">{"name": "s11-wri-machines", "source": "figs/S11/s11-wri-machines.py", "function": "tikz", "labels": ["fig:wri-machines"], "sha256": "de4de408760d443dcb1ca7a7d7b9f6d2049cb81036c2799e198e6c4c0eb20df5", "alt": "Two rows of machines. (a), add 3, then double: 5 goes into the machine plus 3, 8 goes on into the machine times 2, and 16 comes out, 2 times the bracket n plus 3. (b), double, then add 3: 5 goes into the machine times 2, 10 goes on into the machine plus 3, and 13 comes out, 2n plus 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

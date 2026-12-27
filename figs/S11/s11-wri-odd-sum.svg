@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="212.22pt" height="60.66pt" viewBox="0 0 212.22 60.66">
-<!-- figure s11-wri-odd-sum from figs/S11/s11-wri-odd-sum.py; fig:wri-odd-sum -->
-<metadata id="m3-figure">{"name": "s11-wri-odd-sum", "source": "figs/S11/s11-wri-odd-sum.py", "function": "", "labels": ["fig:wri-odd-sum"], "sha256": "9942cd6d247c14fed06df4b7c17a8a57aacc737184ada1832be94cec15d3d2b9"}</metadata>
+<!-- figure s11-wri-odd-sum from figs/S11/s11-wri-odd-sum.py, function tikz; fig:wri-odd-sum -->
+<metadata id="m3-figure">{"name": "s11-wri-odd-sum", "source": "figs/S11/s11-wri-odd-sum.py", "function": "tikz", "labels": ["fig:wri-odd-sum"], "sha256": "5085709e358d79edd99c44b8e6113ab58d18927552379d3b7507ea74f53bf3dd", "alt": "Counters in two rows. On the left 3 pairs and one grey counter, 2a plus 1 equals 7. On the right 2 pairs and one grey counter, 2b plus 1 equals 5. A frame marked a new pair holds the two grey counters. Beside it stands sum equals 12 equals 2 times 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

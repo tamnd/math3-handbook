@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="185.47pt" height="162.37pt" viewBox="0 0 185.47 162.37">
-<!-- figure s23-line-foot from figs/S23/s23-line-foot.py; fig:line-foot -->
-<metadata id="m3-figure">{"name": "s23-line-foot", "source": "figs/S23/s23-line-foot.py", "function": "", "labels": ["fig:line-foot"], "sha256": "98ebbe728462e10a9807c7a871cba84ebec97209c851f73e6abbc19f4e1c01d5"}</metadata>
+<!-- figure s23-line-foot from figs/S23/s23-line-foot.py, function tikz; fig:line-foot -->
+<metadata id="m3-figure">{"name": "s23-line-foot", "source": "figs/S23/s23-line-foot.py", "function": "tikz", "labels": ["fig:line-foot"], "sha256": "0f89342c7e42d542396b06e436e5c90d8903badbed324f2e3762e92f7856ce95", "alt": "Axes with a rising line through the point A (1, 1) in the direction of the arrow d. An arrow goes from A to the point P (3, 4). A coloured segment goes from P to the point F on the line and meets the line at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

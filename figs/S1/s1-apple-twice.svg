@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="266.79pt" height="182.57pt" viewBox="0 0 266.79 182.57">
-<!-- figure s1-apple-twice from figs/S1/s1-apple-twice.py; fig:apple-twice -->
-<metadata id="m3-figure">{"name": "s1-apple-twice", "source": "figs/S1/s1-apple-twice.py", "function": "", "labels": ["fig:apple-twice"], "sha256": "d062cf693e5b7237fe418d68cd514f509740a3110ae8fd2073333601bc04316f"}</metadata>
+<!-- figure s1-apple-twice from figs/S1/s1-apple-twice.py, function tikz; fig:apple-twice -->
+<metadata id="m3-figure">{"name": "s1-apple-twice", "source": "figs/S1/s1-apple-twice.py", "function": "tikz", "labels": ["fig:apple-twice"], "sha256": "5179c6c9c2c4f0efe89a8df276c6298c1a031237293430f05227264e50f7a398", "alt": "Seven apples with the numbers from 1 to 8 beside them. One apple inside a circle has two numbers, 4 and 5; each of the other apples has one number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

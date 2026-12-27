@@ -1,3 +1,5 @@
 # The labels of figs/S23/s23-plane-turn.py in Vietnamese.
 '(a) $z$ and $iz$': '(a) $z$ và $iz$'
 '(b) four quarter turns': '(b) bốn phần tư vòng'
+alt:
+  s23-plane-turn: 'Bên trái, (a), z và iz: mũi tên z bằng a cộng bi, a sang phải và b lên trên, và mũi tên iz bằng âm b cộng ai, b sang trái và a lên trên, tạo thành góc vuông tại 0. Bên phải, (b), bốn phần tư vòng: một ngôi nhà nhỏ tô màu H đứng thẳng, và các mũi tên cong dẫn ngược chiều kim đồng hồ quanh 0 đến iH, đến âm H lộn ngược, đến âm iH và trở về H.'

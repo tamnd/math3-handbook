@@ -1,3 +1,5 @@
 # The labels of figs/S1/s1-grab-and-guess.py in Vietnamese.
 'Lan': 'Lan'
 'Ben': 'Ben'
+alt:
+  s1-grab-and-guess: 'Chín chiếc cúc áo nằm rải rác, bên cạnh là bảng điểm: 3 vạch đếm cho Lan và 4 vạch đếm cho Ben.'

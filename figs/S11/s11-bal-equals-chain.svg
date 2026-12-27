@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="317.82pt" height="61.95pt" viewBox="0 0 317.82 61.95">
-<!-- figure s11-bal-equals-chain from figs/S11/s11-bal-equals-chain.py; fig:bal-equals-chain -->
-<metadata id="m3-figure">{"name": "s11-bal-equals-chain", "source": "figs/S11/s11-bal-equals-chain.py", "function": "", "labels": ["fig:bal-equals-chain"], "sha256": "7d5ee4dc654010c5315c70642d61310bdb45678a972053fd2c3c72307b96f24f"}</metadata>
+<!-- figure s11-bal-equals-chain from figs/S11/s11-bal-equals-chain.py, function tikz; fig:bal-equals-chain -->
+<metadata id="m3-figure">{"name": "s11-bal-equals-chain", "source": "figs/S11/s11-bal-equals-chain.py", "function": "tikz", "labels": ["fig:bal-equals-chain"], "sha256": "fb4cbcd6a27d9bb4d0fa1584a8796c0748407ceb64b7e7fe8144b67bac785de7", "alt": "Left, (a), one line: 3 plus 4, equals, 7 plus 2, equals, 9. Under it stand the values 7, 9 and 9; under the first equals sign is the word false, under the second the word true. Right, (b), two lines: 3 plus 4 equals 7, and 7 plus 2 equals 9, with the word true under each equals sign."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

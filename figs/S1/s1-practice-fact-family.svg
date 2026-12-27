@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.3pt" height="87.47pt" viewBox="0 0 325.3 87.47">
-<!-- figure s1-practice-fact-family from figs/S1/s1-practice-fact-family.py; fig:practice-fact-family -->
-<metadata id="m3-figure">{"name": "s1-practice-fact-family", "source": "figs/S1/s1-practice-fact-family.py", "function": "", "labels": ["fig:practice-fact-family"], "sha256": "c1710662f16112de47b1d405ff4086653dc9a06f23c352b5f28741c8abcddea7"}</metadata>
+<!-- figure s1-practice-fact-family from figs/S1/s1-practice-fact-family.py, function tikz; fig:practice-fact-family -->
+<metadata id="m3-figure">{"name": "s1-practice-fact-family", "source": "figs/S1/s1-practice-fact-family.py", "function": "tikz", "labels": ["fig:practice-fact-family"], "sha256": "575f7c5c7bd85356493b09a76d99c8b02c8269147f5f1e7e4ee7a21016304d13", "alt": "Three number bonds. (a) 8 at the top, 5 and 3 below. (b) 10 at the top, 6 and 4 below. (c) 9 at the top, 7 and 2 below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

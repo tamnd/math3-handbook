@@ -1,7 +1,7 @@
 ---
 title: "Định lý Basu"
 source: content/P7-mathematical-statistics/01-models-sufficiency/07-smod-basu.md
-source_hash: "53a41a05"
+source_hash: "7e64b864"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Cho $T$ là đủ và đầy đủ bị chặn cho một mô hình, và cho $V$ 
 Cho $\kappa$ là hạch của $T$, cho $D$ là một tập đo được các giá trị của $V$, và đặt $q = P_\theta(V \in D)$, là cùng một số với mọi $\theta$. Hàm $g(t) = \kappa(t, \{x : V(x) \in D\}) - q$ bị chặn và đo được, và @eq:smod-sufficient với $C = \mathcal{T}$ cho
 $$ E_\theta \, g(T) = P_\theta(V \in D) - q = 0 \qquad \text{với mọi } \theta . $$
 Vậy $g(T) = 0$ hầu chắc chắn. Với mọi tập đo được $C \subseteq \mathcal{T}$ ta được
-$$ P_\theta(V \in D, \, T \in C) = \int_C \kappa(t, \{V \in D\}) \, P_\theta^T(dt) = q \, P_\theta(T \in C) = P_\theta(V \in D) \, P_\theta(T \in C) . $$
+$$ \begin{aligned} P_\theta(V \in D, \, T \in C) &= \int_C \kappa(t, \{V \in D\}) \, P_\theta^T(dt) \\ &= q \, P_\theta(T \in C) = P_\theta(V \in D) \, P_\theta(T \in C) . \end{aligned} $$
 :::
 
 Đây là **định lý Basu**.
@@ -47,7 +47,7 @@ Với các phân phối đều trên $(\theta - \frac12, \theta + \frac12)$ và 
 
 ::: example ex:smod-range (Khoảng biến thiên cho biết ước lượng chính xác đến đâu)
 Ước lượng $\theta$ bằng điểm giữa $M = \frac12 (X_{(1)} + X_{(n)})$ của khoảng biến thiên. Cặp $(X_{(1)}, X_{(n)})$ có mật độ $n(n - 1)(x_{(n)} - x_{(1)})^{n-2}$ trên tam giác $\theta - \frac12 < x_{(1)} < x_{(n)} < \theta + \frac12$. Mật độ chỉ phụ thuộc vào khoảng biến thiên. Vậy khi biết $R = r$, điểm giữa có phân phối đều trên khoảng $\theta \pm \frac{1 - r}{2}$. Do đó
-$$ P_\theta\big( \lvert M - \theta \rvert \le 0.475 (1 - r) \mid R = r \big) = 0.95 , \qquad P_\theta( \lvert M - \theta \rvert > w ) = (1 - 2w)^n . $$ {#eq:smod-range}
+$$ \begin{aligned} P_\theta\big( \lvert M - \theta \rvert \le 0.475 (1 - r) \mid R = r \big) &= 0.95 , \\ P_\theta( \lvert M - \theta \rvert > w ) &= (1 - 2w)^n . \end{aligned} $$ {#eq:smod-range}
 Công thức thứ hai, với $0 \le w \le \frac12$, bỏ qua khoảng biến thiên. Với $n = 5$, nó cho nửa độ rộng $w = 0.225$ của một khoảng ứng với $95$ phần trăm. Khi biết khoảng biến thiên, nửa độ rộng là $0.095$ với $r = 0.8$ và $0.333$ với $r = 0.3$. Kỳ vọng của $R$ là $\frac{n-1}{n+1} = \frac23$, nên nửa độ rộng trung bình là $\frac{0.475}{3} = 0.158$.
 
 Cả hai phương pháp đều đúng với $95$ phần trăm số mẫu. Nhưng $M \pm 0.225$ đúng trong mọi mẫu có $r = 0.8$, và chỉ đúng trong $64$ phần trăm các mẫu có $r = 0.3$. @fig:smod-range cho thấy hai mẫu như vậy.

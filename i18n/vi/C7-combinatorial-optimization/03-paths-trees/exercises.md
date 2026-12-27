@@ -85,7 +85,7 @@ Hãy tạo các ước đoán ngẫu nhiên cho phép tìm kiếm từ A đến 
 :::
 
 ::: exercise exr:spst-lean-potential {level=2 lean=true}
-Hãy chứng minh trong Lean cho một hành trình $p$ từ $s$ đến $t$ trong một đơn đồ thị: nếu $\pi(w) - \pi(v) \le c(v, w)$ với mọi đỉnh kề nhau $v$ và $w$, thì $\pi(t) - \pi(s)$ nhiều nhất bằng chi phí của $p$. Hãy định nghĩa chi phí của một hành trình bằng đệ quy.
+Hãy chứng minh trong Lean cho một hành trình $p$ từ $s$ đến $t$ trong một đồ thị đơn: nếu $\pi(w) - \pi(v) \le c(v, w)$ với mọi đỉnh kề nhau $v$ và $w$, thì $\pi(t) - \pi(s)$ nhiều nhất bằng chi phí của $p$. Hãy định nghĩa chi phí của một hành trình bằng đệ quy.
 :::
 
 ## Cùng trao đổi

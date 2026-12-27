@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="243.91pt" height="51.15pt" viewBox="0 0 243.91 51.15">
-<!-- figure s11-bal-same-set from figs/S11/s11-bal-same-set.py; fig:bal-same-set -->
-<metadata id="m3-figure">{"name": "s11-bal-same-set", "source": "figs/S11/s11-bal-same-set.py", "function": "", "labels": ["fig:bal-same-set"], "sha256": "793d7835282eaab32b85def5269ae03187587e02329877a061a733e96bf4ccc1"}</metadata>
+<!-- figure s11-bal-same-set from figs/S11/s11-bal-same-set.py, function tikz; fig:bal-same-set -->
+<metadata id="m3-figure">{"name": "s11-bal-same-set", "source": "figs/S11/s11-bal-same-set.py", "function": "tikz", "labels": ["fig:bal-same-set"], "sha256": "938985aa796d9ac9eca7486dcba0eeede6be982a69d57faa3faa2e744569938b", "alt": "Một bảng với x từ 0 đến 6 có hai hàng, x cộng 2 bằng 5 và x bằng 3. Ở cả hai hàng, ô dưới số 3 được tô màu và ghi đúng; mọi ô khác ghi sai."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.21pt" height="96.69pt" viewBox="0 0 351.21 96.69">
-<!-- figure s1-birds-one-word from figs/S1/s1-birds-one-word.py; fig:birds-one-word -->
-<metadata id="m3-figure">{"name": "s1-birds-one-word", "source": "figs/S1/s1-birds-one-word.py", "function": "", "labels": ["fig:birds-one-word"], "sha256": "515e207cdf9cf02dc756b7f5cbfd94532a36ed0643da0684918a16639f0d3f84"}</metadata>
+<!-- figure s1-birds-one-word from figs/S1/s1-birds-one-word.py, function tikz; fig:birds-one-word -->
+<metadata id="m3-figure">{"name": "s1-birds-one-word", "source": "figs/S1/s1-birds-one-word.py", "function": "tikz", "labels": ["fig:birds-one-word"], "sha256": "1db2645a943f643960be1fcaaa334e211998eef78bb9fb866c3823016ef60159", "alt": "Năm con chim đậu thành hàng trên hàng rào. Dưới mỗi con chim có một mũi tên chỉ lên từ một từ: một, hai, ba, bốn, năm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

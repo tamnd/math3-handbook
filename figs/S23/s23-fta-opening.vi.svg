@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.98pt" height="119.41pt" viewBox="0 0 301.98 119.41">
-<!-- figure s23-fta-opening from figs/S23/s23-fta-opening.py; fig:fta-opening -->
-<metadata id="m3-figure">{"name": "s23-fta-opening", "source": "figs/S23/s23-fta-opening.py", "function": "", "labels": ["fig:fta-opening"], "sha256": "18e89cad2a3107d8dac30df6eefbbe61861727fde1e8d9591f8e66b2616f4020"}</metadata>
+<!-- figure s23-fta-opening from figs/S23/s23-fta-opening.py, function tikz; fig:fta-opening -->
+<metadata id="m3-figure">{"name": "s23-fta-opening", "source": "figs/S23/s23-fta-opening.py", "function": "tikz", "labels": ["fig:fta-opening"], "sha256": "68db606148d1851c1a3415b94bfb42ac6a7b41f004727d2c62ae5ab50762d721", "alt": "Bên trái, (a), một nghiệm thực: đồ thị của y bằng x lập phương trừ x cộng 1 cắt trục x một lần, tại âm 1.32, và sau đó luôn ở phía trên trục. Bên phải, (b), ba nghiệm phức: âm 1.32 trên trục thực, cùng 0.66 cộng 0.56 i và 0.66 trừ 0.56 i, một ở phía trên và một ở phía dưới trục, với một đường tròn nét đứt quanh gốc tọa độ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

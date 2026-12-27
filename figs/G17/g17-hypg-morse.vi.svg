@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.36pt" height="184.25pt" viewBox="0 0 369.36 184.25">
 <!-- figure g17-hypg-morse from figs/G17/g17-hypg-morse.py, function morse; fig:hypg-morse -->
-<metadata id="m3-figure">{"name": "g17-hypg-morse", "source": "figs/G17/g17-hypg-morse.py", "function": "morse", "labels": ["fig:hypg-morse"], "sha256": "976563b92ef013aadc1c8b8981f9d7db14361eeaa049ca57adebf7d82cd564bc", "alt": "Two discs. In the left one a straight segment runs from one side to the other in a coloured strip that gets thin near the edge of the disc, and a wavy path between the same ends stays in the strip. In the right one three discs with the same centre are drawn in lighter and lighter shades, and a thick half-circle leads over each of them from one end of its horizontal diameter to the other."}</metadata>
+<metadata id="m3-figure">{"name": "g17-hypg-morse", "source": "figs/G17/g17-hypg-morse.py", "function": "morse", "labels": ["fig:hypg-morse"], "sha256": "976563b92ef013aadc1c8b8981f9d7db14361eeaa049ca57adebf7d82cd564bc", "alt": "Hai đĩa. Trong đĩa bên trái, một đoạn thẳng chạy từ bên này sang bên kia trong một dải tô màu hẹp dần ở gần rìa đĩa, và một đường đi lượn sóng giữa cùng hai đầu nằm trong dải này. Trong đĩa bên phải, ba đĩa cùng tâm được vẽ với độ đậm nhạt dần, và một nửa đường tròn đậm đi vòng phía trên mỗi đĩa từ đầu này đến đầu kia của đường kính nằm ngang."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

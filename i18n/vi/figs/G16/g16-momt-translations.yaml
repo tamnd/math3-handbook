@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-momt-translations.py in Vietnamese.
+'(a)~in the plane': '(a)~trong mặt phẳng'
+'(b)~in the Heisenberg group': '(b)~trong nhóm Heisenberg'
+alt:
+  g16-momt-translations: "Hai khung. Bên trái là một hình vuông tô nền có các cạnh là các mũi tên chạy quanh nó ngược chiều kim đồng hồ, với các nhãn a, b, trừ a và trừ b, và một chấm ở góc dưới bên trái. Bên phải, cũng hình vuông đó nằm trong một mặt phẳng được vẽ theo phối cảnh. Một đường đi màu xanh lam bắt đầu ở góc của nó, đi lên phía trên hình vuông và kết thúc ở ngay phía trên điểm đầu. Một đường thẳng đứng nét đứt có nhãn omega 0 (a, b) nối hai điểm này."

@@ -1,2 +1,4 @@
 # The labels of figs/S23/s23-dot-opening.py in Vietnamese.
 'part along $\mathbf{d}$': 'phần dọc theo $\mathbf{d}$'
+alt:
+  s23-dot-opening: 'Một chiếc xe trượt trên mặt đất nằm ngang được kéo bằng một sợi dây đi lên về bên phải với góc 30 độ. Mũi tên F nằm dọc theo sợi dây. Một mũi tên tô màu theo phương mặt đất, phần dọc theo d, kết thúc ngay dưới điểm cuối của F và tạo góc vuông ở đó. Phía dưới mặt đất, mũi tên d cho thấy độ dời sang phải.'

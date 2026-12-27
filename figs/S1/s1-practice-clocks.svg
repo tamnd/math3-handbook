@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.97pt" height="79.67pt" viewBox="0 0 380.97 79.67">
-<!-- figure s1-practice-clocks from figs/S1/s1-practice-clocks.py; fig:practice-clocks -->
-<metadata id="m3-figure">{"name": "s1-practice-clocks", "source": "figs/S1/s1-practice-clocks.py", "function": "", "labels": ["fig:practice-clocks"], "sha256": "4de05211c4087b5f436db91e024beec7b0749d3b0ca0d37d26ee79cb06c4eb14"}</metadata>
+<!-- figure s1-practice-clocks from figs/S1/s1-practice-clocks.py, function tikz; fig:practice-clocks -->
+<metadata id="m3-figure">{"name": "s1-practice-clocks", "source": "figs/S1/s1-practice-clocks.py", "function": "tikz", "labels": ["fig:practice-clocks"], "sha256": "20740877b88247aa15c7274d33d847e9eaa11abd2e0bcdf72a02d384dcad6b5e", "alt": "Six clocks. (a) The short hand points to 4, the long hand to 12. (b) The short hand is between 9 and 10, the long hand points to 6. (c) The short hand points to 1, the long hand to 12. (d) The short hand is between 5 and 6, the long hand points to 6. (e) The short hand points to 10, the long hand to 12. (f) The short hand is between 12 and 1, the long hand points to 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

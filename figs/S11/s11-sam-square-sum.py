@@ -4,6 +4,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 A, B = 3, 2
 S = 0.42
 
@@ -14,7 +16,13 @@ def block(x, y, w, h, fill):
             f"\\draw[ink, line width={VECTOR}pt] ({x:.2f},{y:.2f}) rectangle ({x + w * S:.2f},{y + h * S:.2f});\n")
 
 
-def tikz() -> str:
+ALT = ("Left, (a), a plus b, squared, equals 25: a square of 5 rows of 5 small squares, cut into a tinted square "
+       "of side a, 3 squares, a tinted square of side b, 2 squares, and two grey rectangles. Right, (b), a squared "
+       "plus b squared equals 13: only the two tinted squares, with 9 and 4 small squares.")
+
+
+@figure("s11-sam-square-sum", alt=ALT)
+def tikz(_canvas) -> str:
     n = A + B
     assert n * n == A * A + B * B + 2 * A * B == 25 and A * A + B * B == 13
     p = block(0, 0, A, A, "accent!25") + block(A * S, A * S, B, B, "accent!25")

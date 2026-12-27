@@ -1,2 +1,4 @@
 # The labels of figs/S11/s11-sam-curve.py in Vietnamese.
 '$\text{value}$': '$\text{giá trị}$'
+alt:
+  s11-sam-curve: 'Một đồ thị có đường thẳng 3x cộng 2 và đường cong nét đứt x bình phương cộng 2x cộng 2. Cả hai đi qua các chấm (0, 2) và (1, 5). Ở bên phải chấm thứ hai, đường cong đi lên phía trên đường thẳng, và tại x bằng 3 nó ở độ cao 17.'

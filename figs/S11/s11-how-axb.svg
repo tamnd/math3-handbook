@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="509.15pt" height="134.39pt" viewBox="0 0 509.15 134.39">
-<!-- figure s11-how-axb from figs/S11/s11-how-axb.py; fig:how-axb -->
-<metadata id="m3-figure">{"name": "s11-how-axb", "source": "figs/S11/s11-how-axb.py", "function": "", "labels": ["fig:how-axb"], "sha256": "f741eed9b3159de36f5bb3b00084d815e23b8b9dcdbeadb38384cf55bba84831"}</metadata>
+<!-- figure s11-how-axb from figs/S11/s11-how-axb.py, function tikz; fig:how-axb -->
+<metadata id="m3-figure">{"name": "s11-how-axb", "source": "figs/S11/s11-how-axb.py", "function": "tikz", "labels": ["fig:how-axb"], "sha256": "a59401673360fb7711d6e93f043ab5c5bdaba86062a08c9371ef03a0f49ebd5f", "alt": "Three balances. (a), x equals 4: 3 boxes x against 12 squares, level. (b), no solution: an empty left pan, 0x, against 5 squares, and the right pan hangs lower. (c), every number: two empty pans, 0x and 0, level."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

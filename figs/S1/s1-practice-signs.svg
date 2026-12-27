@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="217.62pt" height="124.14pt" viewBox="0 0 217.62 124.14">
-<!-- figure s1-practice-signs from figs/S1/s1-practice-signs.py; fig:practice-signs -->
-<metadata id="m3-figure">{"name": "s1-practice-signs", "source": "figs/S1/s1-practice-signs.py", "function": "", "labels": ["fig:practice-signs"], "sha256": "f663595204162c75e8e84d3055c59fb080d0ad070c3298a91ac72e2d85665df6"}</metadata>
+<!-- figure s1-practice-signs from figs/S1/s1-practice-signs.py, function tikz; fig:practice-signs -->
+<metadata id="m3-figure">{"name": "s1-practice-signs", "source": "figs/S1/s1-practice-signs.py", "function": "tikz", "labels": ["fig:practice-signs"], "sha256": "d75738f33b1dfa19a6129ef6c130f06ed8d581bbe4a3df8950b435e61c2b1d3d", "alt": "Three pairs of ten frames with an empty box between them. (a) 8 counters on the left and 6 on the right. (b) 2 on the left and 9 on the right. (c) 4 on the left and 4 on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

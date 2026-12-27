@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="243.49pt" height="76.69pt" viewBox="0 0 243.49 76.69">
-<!-- figure s11-ine-solve-1 from figs/S11/s11-ine-solve-1.py; fig:ine-solve-1 -->
-<metadata id="m3-figure">{"name": "s11-ine-solve-1", "source": "figs/S11/s11-ine-solve-1.py", "function": "", "labels": ["fig:ine-solve-1"], "sha256": "d7bf75baf75567fdec056b4948b0d4948901f63ba91086a22eee5d1901a4172b"}</metadata>
+<!-- figure s11-ine-solve-1 from figs/S11/s11-ine-solve-1.py, function tikz; fig:ine-solve-1 -->
+<metadata id="m3-figure">{"name": "s11-ine-solve-1", "source": "figs/S11/s11-ine-solve-1.py", "function": "tikz", "labels": ["fig:ine-solve-1"], "sha256": "1cbad5dc8849a51d6db338ae3573b1aa34504bf3b8a6e90e3e9918effe07a0a4", "alt": "Một trục số từ âm 2 đến 9 có một chấm rỗng tại 5 và một tia đậm sang trái, ghi x nhỏ hơn 5. Một đầu mũi tên màu đen tại 2, nằm trong tia, ghi đúng: 3 nhân 2 trừ 4 bằng 2. Một đầu mũi tên màu trắng tại 6, nằm ngoài tia, ghi sai: 3 nhân 6 trừ 4 bằng 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

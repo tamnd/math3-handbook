@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.49pt" height="162.07pt" viewBox="0 0 301.49 162.07">
 <!-- figure t1-dio-descent from figs/T1/t1-dio-descent.py, function plot; fig:dio-descent -->
-<metadata id="m3-figure">{"name": "t1-dio-descent", "source": "figs/T1/t1-dio-descent.py", "function": "plot", "labels": ["fig:dio-descent"], "sha256": "d345c8efe7cdccd496a8ca34aad030fdf37a8dfd80f37536a5385f1386f9a0df", "alt": "A staircase falling from left to right. The steps are labelled z_0, z_1, z_2 and so on, each lower than the one before. A dashed floor at height 1 marks the least positive integer; the last step stands on it, and the words no smaller positive z stand beside it."}</metadata>
+<metadata id="m3-figure">{"name": "t1-dio-descent", "source": "figs/T1/t1-dio-descent.py", "function": "plot", "labels": ["fig:dio-descent"], "sha256": "b8c6f2d8d3e808ed460044580679103d6c227e03491dcee83cb337ae7178a445", "alt": "A staircase falling from left to right. The steps are labelled z_0, z_1, z_2 and so on, each lower than the one before. A dashed line at height 1 marks the least positive integer. The last step, z_k, reaches just up to it, and the words no smaller positive z stand to its right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

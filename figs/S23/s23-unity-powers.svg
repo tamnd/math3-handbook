@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="201.15pt" height="155.07pt" viewBox="0 0 201.15 155.07">
-<!-- figure s23-unity-powers from figs/S23/s23-unity-powers.py; fig:unity-powers -->
-<metadata id="m3-figure">{"name": "s23-unity-powers", "source": "figs/S23/s23-unity-powers.py", "function": "", "labels": ["fig:unity-powers"], "sha256": "80a3ab47447c15029ffc59b40311c8b9fce80eef7d77a5a7e8dfb1f67afba190"}</metadata>
+<!-- figure s23-unity-powers from figs/S23/s23-unity-powers.py, function tikz; fig:unity-powers -->
+<metadata id="m3-figure">{"name": "s23-unity-powers", "source": "figs/S23/s23-unity-powers.py", "function": "tikz", "labels": ["fig:unity-powers"], "sha256": "53b257b160bddf1bca7fe61511ce6d9c22388b47df1e8f22a8cfa6c5009011c4", "alt": "Eight dots at equal distances on the unit circle, joined by eight curved arrows counterclockwise: 1, omega, omega squared equals i, omega cubed, omega to the power 4 equals minus 1, omega to the power 5, omega to the power 6 equals minus i and omega to the power 7, and back to 1. The angle from 1 to omega is marked 2 pi over 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

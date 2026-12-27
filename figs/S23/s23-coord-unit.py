@@ -5,6 +5,8 @@ Method: divide by the length; the script checks that both results have length 1 
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -110,7 +112,13 @@ S = 1.25
 VS = [(4, 3), (-1, 2)]
 
 
-def tikz() -> str:
+ALT = ("Axes x and y with a circle of radius 1 about O. Two long arrows go from O to (4, 3) and to (minus 1, 2). "
+       "On each of them a short coloured arrow ends on the circle, marked (0.8, 0.6) and 1 over the square root of "
+       "5, times (minus 1, 2).")
+
+
+@figure("s23-coord-unit", alt=ALT)
+def tikz(_canvas) -> str:
     O = (0, 0)
     units = [mul(1 / math.hypot(*v), v) for v in VS]
     assert all(abs(math.hypot(*u) - 1) < 1e-12 for u in units)

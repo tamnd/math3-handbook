@@ -7,6 +7,8 @@ Method: cmath.phase is the principal argument in (-pi, pi]; the script checks th
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -96,7 +98,14 @@ def polar(r, t):
 S = 0.72
 
 
-def tikz() -> str:
+ALT = ("Four arrows of the same length from 0, one into each quarter of the complex plane: 2 plus 2i with the "
+       "angle pi over 4, minus 2 plus 2i with 3 pi over 4, minus 2 minus 2i with minus 3 pi over 4, and 2 minus 2i "
+       "with minus pi over 4. The angles above the real axis turn counterclockwise, those below clockwise. The "
+       "negative real axis is thick and marked: the argument of z equals pi.")
+
+
+@figure("s23-polar-quadrants", alt=ALT)
+def tikz(_canvas) -> str:
     pts = [2 + 2j, -2 + 2j, -2 - 2j, 2 - 2j]
     args = [math.pi / 4, 3 * math.pi / 4, -3 * math.pi / 4, -math.pi / 4]
     texts = [r"$\tfrac{\pi}{4}$", r"$\tfrac{3\pi}{4}$", r"$-\tfrac{3\pi}{4}$", r"$-\tfrac{\pi}{4}$"]

@@ -5,6 +5,8 @@ of the vertices; the script checks that G is 2/3 of the way along each median.
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -109,7 +111,12 @@ def arc(v, a, b, r=0.6, dx=0.0, col="ink!70", text=None, d=0.32):
 A, B, C = (0, 0), (6, 1), (3, 5)
 
 
-def tikz() -> str:
+ALT = ("A triangle on a grid with A at the lower left corner, B 6 right and 1 up from A, and C 3 right and 5 up "
+       "from A. Its three medians meet at the marked point G, 3 right and 2 up from A.")
+
+
+@figure("s23-coord-centroid", alt=ALT)
+def tikz(_canvas) -> str:
     G = mul(1 / 3, add(add(A, B), C))
     assert close(G, (3, 2))
     mids = {A: mul(0.5, add(B, C)), B: mul(0.5, add(C, A)), C: mul(0.5, add(A, B))}

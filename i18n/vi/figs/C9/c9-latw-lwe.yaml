@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-latw-lwe.py in Vietnamese.
+'(a)~LWE, s = 3': '(a)~LWE, s = 3'
+'(b)~uniform': '(b)~phân phối đều'
+alt:
+  c9-latw-lwe: "Hai khung hình vuông với các trục a và b từ 0 đến 96. Bên trái: 300 chấm nằm trong ba dải nghiêng có hệ số góc 3, sát ba đường thẳng màu xám. Bên phải: 300 chấm rải đều trên hình vuông."

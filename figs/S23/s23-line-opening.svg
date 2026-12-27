@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="204.18pt" height="153.9pt" viewBox="0 0 204.18 153.9">
-<!-- figure s23-line-opening from figs/S23/s23-line-opening.py; fig:line-opening -->
-<metadata id="m3-figure">{"name": "s23-line-opening", "source": "figs/S23/s23-line-opening.py", "function": "", "labels": ["fig:line-opening"], "sha256": "05bba1392b19d7a6ecb560402621b924b8236c082e5e9a1b841ff43594e7a9d8"}</metadata>
+<!-- figure s23-line-opening from figs/S23/s23-line-opening.py, function tikz; fig:line-opening -->
+<metadata id="m3-figure">{"name": "s23-line-opening", "source": "figs/S23/s23-line-opening.py", "function": "tikz", "labels": ["fig:line-opening"], "sha256": "31cd00e78e3ac1339493ba3528dc60984c82f2a8493bcea9e6c469d424fa65e2", "alt": "Axes with a dashed rising line and five dots marked 12:00 at (1, 1), 12:10 at (3, 2), 12:20 at (5, 3), 12:30 at (7, 4) and 12:40 at (9, 5). The arrow d goes from the first dot to the second. A lighthouse L stands at (6, 6), above the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

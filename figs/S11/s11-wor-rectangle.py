@@ -4,12 +4,19 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 MORE, PER = 4, 40
 W = (PER - 2 * MORE) // 4
 S = 0.3
 
 
-def tikz() -> str:
+ALT = ("A rectangle with the text perimeter 40 cm inside. Its left side is marked w equals 8, and its bottom side "
+       "is marked w plus 4 equals 12.")
+
+
+@figure("s11-wor-rectangle", alt=ALT)
+def tikz(_canvas) -> str:
     L = W + MORE
     assert 2 * W + 2 * L == PER
     out = f"\\filldraw[draw=ink, fill=accent!15, line width={VECTOR}pt] (0,0) rectangle ({L * S:.2f},{W * S:.2f});\n"

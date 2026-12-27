@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="188.32pt" height="150.94pt" viewBox="0 0 188.32 150.94">
-<!-- figure s23-moivre-unit-circle-exp from figs/S23/s23-moivre-unit-circle-exp.py; fig:moivre-unit-circle-exp -->
-<metadata id="m3-figure">{"name": "s23-moivre-unit-circle-exp", "source": "figs/S23/s23-moivre-unit-circle-exp.py", "function": "", "labels": ["fig:moivre-unit-circle-exp"], "sha256": "de017888f6b7b25d629d7e73d32d052e7afc7d1cd9dd0f4ff30edcee5f846094"}</metadata>
+<!-- figure s23-moivre-unit-circle-exp from figs/S23/s23-moivre-unit-circle-exp.py, function tikz; fig:moivre-unit-circle-exp -->
+<metadata id="m3-figure">{"name": "s23-moivre-unit-circle-exp", "source": "figs/S23/s23-moivre-unit-circle-exp.py", "function": "tikz", "labels": ["fig:moivre-unit-circle-exp"], "sha256": "e9960f22ffa91262abed04645c22b847e31e72fc46fb7609a1ee008b65949996", "alt": "A dashed unit circle in the complex plane. An arrow at the angle theta goes from 0 to the point e to the power i theta equals cosine theta plus i sine theta. A vertical segment sine theta goes down from this point to the real axis, where cosine theta is marked. A grey arrow goes to the mirror image below the axis, e to the power minus i theta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

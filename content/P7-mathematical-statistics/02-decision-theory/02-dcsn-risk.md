@@ -20,12 +20,12 @@ A person with a randomized rule sees $x$ and then draws an action from the law $
 
 ::: definition def:dcsn-risk (Risk function)
 The **risk function** of a rule $\delta$ is
-$$ R(\theta, \delta) = E_\theta L(\theta, \delta(X)) = \int_{\mathcal{X}} \int_A L(\theta, a) \, \delta(x, da) \, P_\theta(dx) , \qquad \theta \in \Theta , $$ {#eq:dcsn-risk}
+$$ R(\theta, \delta) = E_\theta L(\theta, \delta(X)) = \int_{\mathcal{X}} \int_A L(\theta, a) \, \delta(x, da) \, P_\theta(dx) , \quad \theta \in \Theta , $$ {#eq:dcsn-risk}
 with values in $[0, \infty]$.
 :::
 
 To estimate a parameter in $\mathbb{R}^k$ take $A = \mathbb{R}^k$. For the squared loss $L(\theta, a) = \lvert a - \theta \rvert^2$ the risk is the [[mean-squared-error|mean squared error]]. For a test of $\Theta_0$ against $\Theta_1 = \Theta \setminus \Theta_0$ take $A = \{0, 1\}$, where $1$ means that we reject $\Theta_0$, and let the loss be $1$ for a wrong decision and $0$ for a right one. A rule is then a function $\phi(x) = \delta(x, \{1\})$, the chance that we reject after we saw $x$. This is a [[randomized-test|randomized test]], and
-$$ R(\theta, \phi) = E_\theta \, \phi(X) \ \text{ for } \theta \in \Theta_0 , \qquad R(\theta, \phi) = 1 - E_\theta \, \phi(X) \ \text{ for } \theta \in \Theta_1 . $$ {#eq:dcsn-test-risk}
+$$ \begin{aligned} R(\theta, \phi) &= E_\theta \, \phi(X) \ \text{ for } \theta \in \Theta_0 , \\ R(\theta, \phi) &= 1 - E_\theta \, \phi(X) \ \text{ for } \theta \in \Theta_1 . \end{aligned} $$ {#eq:dcsn-test-risk}
 
 ::: definition def:dcsn-admissible (Better rules and admissible rules)
 A rule $\delta'$ is *better* than a rule $\delta$ if $R(\theta, \delta') \le R(\theta, \delta)$ for all $\theta \in \Theta$, with a strict inequality for at least one $\theta$. An **admissible rule** is a rule for which no rule, randomized or not, is better. The other rules are called *inadmissible*.
@@ -71,7 +71,7 @@ Let the set of actions $A \subseteq \mathbb{R}^k$ be convex, and let $a \mapsto 
 *Part 1.* The function $x \mapsto \int \lvert a \rvert \, \delta(x, da)$ is measurable, and so is $\bar\delta$. By @lem:dcsn-jensen $\bar\delta(x) \in A$ for every $x$. The set where $\bar\delta(x) = a_0$ was put by hand is a null set for each $P_\theta$. For all other $x$ the lemma gives $L(\theta, \bar\delta(x)) \le \int L(\theta, a) \, \delta(x, da)$. Integrate with respect to $P_\theta$.
 
 *Part 2.* Let $\kappa$ be the kernel of @def:smod-sufficient, which is the same for all $\theta$. Put $\kappa_\delta(t, B) = \kappa(t, \delta^{-1}(B))$. This is a regular conditional law of $\delta(X)$ given $T$ under every $P_\theta$. By @thm:cexp-disintegration for the functions $\lvert a \rvert$ and $L(\theta, a)$ of $a = \delta(X)$
-$$ E_\theta \lvert \delta(X) \rvert = \int \int \lvert a \rvert \, \kappa_\delta(t, da) \, P_\theta^T(dt) , \qquad R(\theta, \delta) = \int \int L(\theta, a) \, \kappa_\delta(t, da) \, P_\theta^T(dt) . $$ {#eq:dcsn-rb-proof}
+$$ \begin{aligned} E_\theta \lvert \delta(X) \rvert &= \int \int \lvert a \rvert \, \kappa_\delta(t, da) \, P_\theta^T(dt) , \\ R(\theta, \delta) &= \int \int L(\theta, a) \, \kappa_\delta(t, da) \, P_\theta^T(dt) . \end{aligned} $$ {#eq:dcsn-rb-proof}
 So $\kappa_\delta$ is a randomized rule for the problem with the data $T$, and it has the same risk as $\delta$. Let $\eta$ be its mean as in part 1, whose proof works for data in any measurable space. This gives the inequality for the risks. For each coordinate, @thm:cexp-disintegration says that $\eta(T)$ is a version of $E_\theta(\delta(X) \mid T)$.
 
 *Part 3.* If the two risks are equal and finite, then $\int L(\theta, a) \, \kappa_\delta(t, da) - L(\theta, \eta(t))$ is a function of $t$ that is $\ge 0$ and has the integral $0$ with respect to $P_\theta^T$. So it is $0$ for almost every $t$. By part 3 of the lemma $\kappa_\delta(t, \cdot)$ is the unit mass at $\eta(t)$ for these $t$. Then $P_\theta(\delta(X) \ne \eta(T)) = \int \kappa_\delta(t, A \setminus \{\eta(t)\}) \, P_\theta^T(dt) = 0$.

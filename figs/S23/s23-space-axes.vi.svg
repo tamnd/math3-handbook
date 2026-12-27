@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="285.24pt" height="130.41pt" viewBox="0 0 285.24 130.41">
-<!-- figure s23-space-axes from figs/S23/s23-space-axes.py; fig:space-axes -->
-<metadata id="m3-figure">{"name": "s23-space-axes", "source": "figs/S23/s23-space-axes.py", "function": "", "labels": ["fig:space-axes"], "sha256": "c7374a46bec3dd898e1f5ffad49dfc3c16abb9d471e3332ffa59ab70375655e2"}</metadata>
+<!-- figure s23-space-axes from figs/S23/s23-space-axes.py, function tikz; fig:space-axes -->
+<metadata id="m3-figure">{"name": "s23-space-axes", "source": "figs/S23/s23-space-axes.py", "function": "tikz", "labels": ["fig:space-axes"], "sha256": "b78748b53fea3eb389334edbf8f4642ba258843004a0558a92e631d5ae4ff8ae", "alt": "Hai hệ ba trục có trục z hướng lên trên. Bên trái, (a), hệ thuận: x chỉ về phía trước bên trái và y chỉ sang phải, và một mũi tên cong quanh trục z quay từ x đến y, ngược chiều kim đồng hồ khi nhìn từ trên xuống. Bên phải, (b), hệ nghịch: x và y đổi chỗ cho nhau, và mũi tên cong quay theo chiều ngược lại."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

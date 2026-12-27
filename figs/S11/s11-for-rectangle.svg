@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="214.91pt" height="74.98pt" viewBox="0 0 214.91 74.98">
-<!-- figure s11-for-rectangle from figs/S11/s11-for-rectangle.py; fig:for-rectangle -->
-<metadata id="m3-figure">{"name": "s11-for-rectangle", "source": "figs/S11/s11-for-rectangle.py", "function": "", "labels": ["fig:for-rectangle"], "sha256": "a031e721669d7f6740ea16cf7c7bfa4303fa6f490dd433b2d8a1719312113aee"}</metadata>
+<!-- figure s11-for-rectangle from figs/S11/s11-for-rectangle.py, function tikz; fig:for-rectangle -->
+<metadata id="m3-figure">{"name": "s11-for-rectangle", "source": "figs/S11/s11-for-rectangle.py", "function": "tikz", "labels": ["fig:for-rectangle"], "sha256": "2adc46b43f8bb6b6c17bdb6d5768491953d945ae8b949714a8ab8bf943d144b8", "alt": "A rectangle of 3 rows of 5 squares with a thick edge. Its length is marked l equals 5 and its width w equals 3. Beside it stand two formulas: P equals 2l plus 2w equals 16, and A equals l times w equals 15."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

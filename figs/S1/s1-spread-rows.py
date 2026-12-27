@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 N = 7
@@ -26,5 +28,11 @@ def part(x0: float, label: str, lines: bool) -> str:
     return o
 
 
-def tikz() -> str:
+ALT = ("Left, (a): a row of 7 dark counters close together above a longer row of 7 white counters further apart. "
+       "Right, (b): the same two rows, with a line from each dark counter to one white counter; no counter is left "
+       "over.")
+
+
+@figure("s1-spread-rows", alt=ALT)
+def tikz(_canvas) -> str:
     return scaled(part(0.6, "(a)", False) + part(7.4, "(b)", True), SCALE)

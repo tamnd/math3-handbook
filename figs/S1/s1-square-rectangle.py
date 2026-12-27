@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 U = 0.7
@@ -21,7 +23,12 @@ def side(p, q):
     return math.hypot(q[0] - p[0], q[1] - p[1])
 
 
-def tikz() -> str:
+ALT = ("Three shapes on a grid of dots, with a dot at each corner. (a) A rectangle, 5 steps long and 3 steps high. "
+       "(b) A square, 3 steps long and 3 steps high. (c) A square that stands on one corner.")
+
+
+@figure("s1-square-rectangle", alt=ALT)
+def tikz(_canvas) -> str:
     o = dots(0, 0, 5, 4) + dots(4.55, 0, 4, 4) + dots(8.9, 0, 4, 4)
     rect = [(0, 0), (5, 0), (5, 3), (0, 3)]
     sq = [(0, 0), (3, 0), (3, 3), (0, 3)]

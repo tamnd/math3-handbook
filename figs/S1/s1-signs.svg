@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="307.08pt" height="143.98pt" viewBox="0 0 307.08 143.98">
-<!-- figure s1-signs from figs/S1/s1-signs.py; fig:signs -->
-<metadata id="m3-figure">{"name": "s1-signs", "source": "figs/S1/s1-signs.py", "function": "", "labels": ["fig:signs"], "sha256": "df8d7c04176da8b4ed8671205183eed5ff63b0d48099337155a5141b698034eb"}</metadata>
+<!-- figure s1-signs from figs/S1/s1-signs.py, function tikz; fig:signs -->
+<metadata id="m3-figure">{"name": "s1-signs", "source": "figs/S1/s1-signs.py", "function": "tikz", "labels": ["fig:signs"], "sha256": "07dcd49022d4b05d07e0d0f6a77ad4c446e8428d17984228caabf5440578a4a3", "alt": "Three pairs of ten frames with a sign between them. 7 counters and 4 counters with the sign for greater than. 3 counters and 6 counters with the sign for less than. 5 counters and 5 counters with the sign for equal. Beside each pair the same is written with digits."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

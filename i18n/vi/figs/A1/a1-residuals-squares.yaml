@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-residuals-squares.py in Vietnamese.
 '$y = 0.9 + 0.9t$: area $0.70$': '$y = 0.9 + 0.9t$: diện tích $0.70$'
 '$y = 1 + 0.8t$: area $0.76$': '$y = 1 + 0.8t$: diện tích $0.76$'
+alt:
+  a1-residuals-squares: 'Hai bản của bốn điểm với một đường thẳng qua mỗi bản. Mỗi điểm mang một hình vuông tô màu có cạnh là khoảng cách theo phương thẳng đứng từ điểm đến đường thẳng. Bên trái, với đường thẳng tốt nhất, các hình vuông có tổng diện tích 0.70. Bên phải, với đường thẳng y = 1 + 0.8 t, chúng có tổng diện tích 0.76.'

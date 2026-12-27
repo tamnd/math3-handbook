@@ -5,6 +5,8 @@ of the parallelogram with sides 2u and 1.5v. Method: grid lines are the points a
 the script checks that u and v are not parallel (nonzero determinant).
 """
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -16,7 +18,13 @@ V = (0.45, 1.15)
 A, B = 2.0, 1.5
 
 
-def tikz() -> str:
+ALT = ("A slanted grid made by the directions of two vectors u and v from the point O. A dashed path goes along 2u "
+       "and then along 1.5 v, and the arrow w goes from O straight to its end. The parallelogram with the diagonal "
+       "w is tinted.")
+
+
+@figure("s23-combination-grid", alt=ALT)
+def tikz(_canvas) -> str:
     assert abs(U[0] * V[1] - U[1] * V[0]) > 0.5
     p = lambda a, b: (a * U[0] + b * V[0], a * U[1] + b * V[1])
     f = lambda q: f"({q[0]:.2f},{q[1]:.2f})"

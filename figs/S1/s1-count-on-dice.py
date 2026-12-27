@@ -8,12 +8,20 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 A, B = 5, 3
 
 
-def tikz() -> str:
+ALT = ("Left, (a): two dice with a plus sign between them, one with 5 pips and one with 3 pips. Right, (b): a cup "
+       "turned over with the number 5 on it, and beside it 3 white counters with the numbers 6, 7 and 8 above "
+       "them.")
+
+
+@figure("s1-count-on-dice", alt=ALT)
+def tikz(_canvas) -> str:
     o = die(0.9, 1.0, A, 1.6) + die(3.5, 1.0, B, 1.6)
     o += text(2.2, 1.0, "$+$", "\\LARGE")
     o += text(2.2, -0.6, "(a)", "\\large")

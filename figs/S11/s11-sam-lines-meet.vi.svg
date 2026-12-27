@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="186.93pt" height="152.78pt" viewBox="0 0 186.93 152.78">
-<!-- figure s11-sam-lines-meet from figs/S11/s11-sam-lines-meet.py; fig:sam-lines-meet -->
-<metadata id="m3-figure">{"name": "s11-sam-lines-meet", "source": "figs/S11/s11-sam-lines-meet.py", "function": "", "labels": ["fig:sam-lines-meet"], "sha256": "a942aa0a6742184ae7a4ae73b173a5212aefbdb88c0f9fdd88a82313f919ee7b"}</metadata>
+<!-- figure s11-sam-lines-meet from figs/S11/s11-sam-lines-meet.py, function tikz; fig:sam-lines-meet -->
+<metadata id="m3-figure">{"name": "s11-sam-lines-meet", "source": "figs/S11/s11-sam-lines-meet.py", "function": "tikz", "labels": ["fig:sam-lines-meet"], "sha256": "0d1c0620757ae5cabeec362fa242b8431defa2aca253b99b82e677039592f203", "alt": "Một đồ thị có đường thẳng 2x cộng 3 và đường thẳng nét đứt x cộng 5 ít dốc hơn. Chúng cắt nhau tại chấm (2, 7), và một đường nét đứt mảnh đi từ chấm đó xuống 2 trên trục x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

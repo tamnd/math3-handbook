@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340.57pt" height="119.71pt" viewBox="0 0 340.57 119.71">
-<!-- figure s1-square-rectangle from figs/S1/s1-square-rectangle.py; fig:square-rectangle -->
-<metadata id="m3-figure">{"name": "s1-square-rectangle", "source": "figs/S1/s1-square-rectangle.py", "function": "", "labels": ["fig:square-rectangle"], "sha256": "7d68114731fcf66158ee0be93ffe3c82e29067928bfb9730c24a25a7f3ca08e8"}</metadata>
+<!-- figure s1-square-rectangle from figs/S1/s1-square-rectangle.py, function tikz; fig:square-rectangle -->
+<metadata id="m3-figure">{"name": "s1-square-rectangle", "source": "figs/S1/s1-square-rectangle.py", "function": "tikz", "labels": ["fig:square-rectangle"], "sha256": "bed5ad6846232b83e15cdcbf0f3d7acac735f170f95cb06b38437b5b4018bf0a", "alt": "Three shapes on a grid of dots, with a dot at each corner. (a) A rectangle, 5 steps long and 3 steps high. (b) A square, 3 steps long and 3 steps high. (c) A square that stands on one corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

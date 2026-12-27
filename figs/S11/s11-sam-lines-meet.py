@@ -4,10 +4,17 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 SX, SY = 0.85, 0.3
 
 
-def tikz() -> str:
+ALT = ("A graph with a line 2x plus 3 and a less steep dashed line x plus 5. They cross at the dot (2, 7), and a "
+       "thin dashed line goes from the dot down to 2 on the x axis.")
+
+
+@figure("s11-sam-lines-meet", alt=ALT)
+def tikz(_canvas) -> str:
     out = axes(-1, 5.5, -1, 13.5, SX, SY, ystep=1, ylabel_every=2, yletter="\\text{value}")
     out += line(2, 3, -1, 5.3, -1, 13.3, SX, SY, style="accent", label="2x + 3", at=4.0, pos="above left")
     out += line(1, 5, -1, 5.3, -1, 13.3, SX, SY, style="ink, dashed", label="x + 5", at=5, pos="below right")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.52pt" height="80.99pt" viewBox="0 0 376.52 80.99">
-<!-- figure s1-triangle-or-not from figs/S1/s1-triangle-or-not.py; fig:triangle-or-not -->
-<metadata id="m3-figure">{"name": "s1-triangle-or-not", "source": "figs/S1/s1-triangle-or-not.py", "function": "", "labels": ["fig:triangle-or-not"], "sha256": "0fc75230e87c454ba6479b977fefd949efb91990e17ee22ed25a51e1fdee1acb"}</metadata>
+<!-- figure s1-triangle-or-not from figs/S1/s1-triangle-or-not.py, function tikz; fig:triangle-or-not -->
+<metadata id="m3-figure">{"name": "s1-triangle-or-not", "source": "figs/S1/s1-triangle-or-not.py", "function": "tikz", "labels": ["fig:triangle-or-not"], "sha256": "8de59450d00a1a9cf02699318921d712837415616e68cf09ea388dabcf257a1d", "alt": "Six shapes. (a) Three straight sides, with one corner pointing down. (b) Three straight lines that leave a gap at the bottom left. (c) Two straight sides and one round side. (d) Three straight sides, with one corner pointing to the right. (e) Four straight sides. (f) Three straight sides, one upright and one level."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

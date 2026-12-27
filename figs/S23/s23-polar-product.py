@@ -8,6 +8,8 @@ arrow against the product computed from the definition of multiplication.
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -98,7 +100,13 @@ S = 0.85
 SHIFT = 4.4
 
 
-def tikz() -> str:
+ALT = ("Three panels. (a), z and w: arrows from 0 to z at the angle pi over 4 and to the longer w at the angle pi "
+       "over 3. (b), turn through the argument of w: z turns through pi over 3 to the arrow marked turned z. (c), "
+       "stretch by the modulus of w: the turned arrow becomes 2 times as long and ends at zw.")
+
+
+@figure("s23-polar-product", alt=ALT)
+def tikz(_canvas) -> str:
     z, w = 1 + 1j, complex(1, math.sqrt(3))
     rz, tz, rw, tw = abs(z), cmath.phase(z), abs(w), cmath.phase(w)
     assert close(rz, math.sqrt(2)) and close(tz, math.pi / 4) and close(rw, 2) and close(tw, math.pi / 3)

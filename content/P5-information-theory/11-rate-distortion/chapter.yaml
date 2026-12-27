@@ -1,0 +1,5 @@
+title: Rate distortion theory
+budget: 38
+concepts: [distortion-function, rate-distortion-function, test-channel, distortion-typical-pair, scalar-quantizer]
+figures: [p5-ratd-curve, p5-ratd-backward, p5-ratd-cover, p5-ratd-codebook, p5-ratd-gaussian, p5-ratd-slope, p5-ratd-grid, p5-ratd-lloyd, p5-ratd-separation]
+sources: [coverthomas2006, polyanskiywu2025, shannon1948, shannon1959, blahut1972, csiszar1974, gishpierce1968, lloyd1982, mathlib2026]

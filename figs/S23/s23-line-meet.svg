@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="193.12pt" height="134.34pt" viewBox="0 0 193.12 134.34">
-<!-- figure s23-line-meet from figs/S23/s23-line-meet.py; fig:line-meet -->
-<metadata id="m3-figure">{"name": "s23-line-meet", "source": "figs/S23/s23-line-meet.py", "function": "", "labels": ["fig:line-meet"], "sha256": "7dddd274e2f925e552f396c2d319abd1a58842da7bd32f417a8c833de6b2057e"}</metadata>
+<!-- figure s23-line-meet from figs/S23/s23-line-meet.py, function tikz; fig:line-meet -->
+<metadata id="m3-figure">{"name": "s23-line-meet", "source": "figs/S23/s23-line-meet.py", "function": "tikz", "labels": ["fig:line-meet"], "sha256": "c2b65611bb90adafebe0cb406d965d0ca6507981dd0ffd68732d66e005b24c88", "alt": "Axes with two lines that cross at the marked point (5, 3). The rising line l1 has the points t equals 0 at (1, 1) and t equals 1 at (3, 2). The falling line l2 has the points s equals 0 at (7, 1) and s equals 1 at (6, 2)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

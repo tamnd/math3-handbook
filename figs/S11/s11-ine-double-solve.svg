@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.79pt" height="94.12pt" viewBox="0 0 354.79 94.12">
-<!-- figure s11-ine-double-solve from figs/S11/s11-ine-double-solve.py; fig:ine-double-solve -->
-<metadata id="m3-figure">{"name": "s11-ine-double-solve", "source": "figs/S11/s11-ine-double-solve.py", "function": "", "labels": ["fig:ine-double-solve"], "sha256": "ee630a5569d0a3da46b96c1497b08c77fccaf633fa18a6cebee5eabf7ebf6974"}</metadata>
+<!-- figure s11-ine-double-solve from figs/S11/s11-ine-double-solve.py, function tikz; fig:ine-double-solve -->
+<metadata id="m3-figure">{"name": "s11-ine-double-solve", "source": "figs/S11/s11-ine-double-solve.py", "function": "tikz", "labels": ["fig:ine-double-solve"], "sha256": "b0cd236f789d537bda7ea284cefbd403002e7f58f74ae6840c4831ff905c1688", "alt": "Three number lines from minus 3 to 10, each with a thick segment that has a closed dot at the left end and an open dot at the right end. For 2x plus 3 the segment goes from 1 to 9. After the note take away 3 it goes from minus 2 to 6, for 2x. After the note divide by 2 it goes from minus 1 to 3, for x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="387.72pt" height="144.51pt" viewBox="0 0 387.72 144.51">
-<!-- figure s23-fta-winding from figs/S23/s23-fta-winding.py; fig:fta-winding -->
-<metadata id="m3-figure">{"name": "s23-fta-winding", "source": "figs/S23/s23-fta-winding.py", "function": "", "labels": ["fig:fta-winding"], "sha256": "18e53e65f2ecb19da97920a27ea77ec4e831a6196fc15561c44a90bd25a30594"}</metadata>
+<!-- figure s23-fta-winding from figs/S23/s23-fta-winding.py, function tikz; fig:fta-winding -->
+<metadata id="m3-figure">{"name": "s23-fta-winding", "source": "figs/S23/s23-fta-winding.py", "function": "tikz", "labels": ["fig:fta-winding"], "sha256": "7ad43160d205dda11715934b5c19547623212bd7337d62e64d1f6399a53aed42", "alt": "Ba đường cong khép kín trong mặt phẳng phức, mỗi đường có một chấm tại 0, một chấm ở chỗ đường cong bắt đầu và một đầu mũi tên. (a), r bằng 0.5, quấn 0 lần: cả đường cong nằm bên phải 0. (b), r bằng 1, quấn 2 lần: một vòng lớn và một vòng nhỏ đi quanh 0. (c), r bằng 2, quấn 3 lần: đường cong đi ba vòng quanh 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

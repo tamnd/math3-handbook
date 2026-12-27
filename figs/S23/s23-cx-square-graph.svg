@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.99pt" height="174.48pt" viewBox="0 0 299.99 174.48">
-<!-- figure s23-cx-square-graph from figs/S23/s23-cx-square-graph.py; fig:cx-square-graph -->
-<metadata id="m3-figure">{"name": "s23-cx-square-graph", "source": "figs/S23/s23-cx-square-graph.py", "function": "", "labels": ["fig:cx-square-graph"], "sha256": "5a9c1a1d826800fbd60666a28ef0594da77aba13be23ff50133a8454e6635046"}</metadata>
+<!-- figure s23-cx-square-graph from figs/S23/s23-cx-square-graph.py, function tikz; fig:cx-square-graph -->
+<metadata id="m3-figure">{"name": "s23-cx-square-graph", "source": "figs/S23/s23-cx-square-graph.py", "function": "tikz", "labels": ["fig:cx-square-graph"], "sha256": "3caaa784ff86e5498223c2e34a1a5c786cfd01ecb836ef9918e019ffcff28df5", "alt": "The parabola y equals x squared, twice. Left, (a), x squared equals 4: the horizontal line y equals 4 meets the parabola at two points, at x equal to minus 2 and 2. Right, (b), x squared equals minus 1: the horizontal line y equals minus 1 lies below the parabola and does not meet it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

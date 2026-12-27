@@ -2,3 +2,5 @@
 'week $w$': 'tuần $w$'
 '$\text{Ana: } 40 + 6w$': '$\text{Ana: } 40 + 6w$'
 '$\text{Ben: } 70 - 4w$': '$\text{Ben: } 70 - 4w$'
+alt:
+  s11-wor-savings: 'Một bảng cho các tuần w từ 0 đến 6. Hàng của Ana, 40 cộng 6w, là 40, 46, 52, 58, 64, 70, 76. Hàng của Ben, 70 trừ 4w, là 70, 66, 62, 58, 54, 50, 46. Hai giá trị 58 ở tuần 3 có khung.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.59pt" height="61.85pt" viewBox="0 0 371.59 61.85">
-<!-- figure s1-under-the-cup from figs/S1/s1-under-the-cup.py; fig:under-the-cup -->
-<metadata id="m3-figure">{"name": "s1-under-the-cup", "source": "figs/S1/s1-under-the-cup.py", "function": "", "labels": ["fig:under-the-cup"], "sha256": "0468bcfc56128b0cc6935de6d0cb50ddeb69a8f2a03c90725ea1c1b0b2034511"}</metadata>
+<!-- figure s1-under-the-cup from figs/S1/s1-under-the-cup.py, function tikz; fig:under-the-cup -->
+<metadata id="m3-figure">{"name": "s1-under-the-cup", "source": "figs/S1/s1-under-the-cup.py", "function": "tikz", "labels": ["fig:under-the-cup"], "sha256": "b882e7f59d8fee198b2438354e637de2bb457c0c1b3ffcd9ad219328008d5883", "alt": "Three pictures of one row of counters. (a) 7 dark counters. (b) 3 dark counters, and a cup over the rest of the row. (c) The cup is gone: 3 dark counters and 4 white counters."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

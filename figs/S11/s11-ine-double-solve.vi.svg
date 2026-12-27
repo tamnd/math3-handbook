@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.12pt" height="94.12pt" viewBox="0 0 348.12 94.12">
-<!-- figure s11-ine-double-solve from figs/S11/s11-ine-double-solve.py; fig:ine-double-solve -->
-<metadata id="m3-figure">{"name": "s11-ine-double-solve", "source": "figs/S11/s11-ine-double-solve.py", "function": "", "labels": ["fig:ine-double-solve"], "sha256": "ee630a5569d0a3da46b96c1497b08c77fccaf633fa18a6cebee5eabf7ebf6974"}</metadata>
+<!-- figure s11-ine-double-solve from figs/S11/s11-ine-double-solve.py, function tikz; fig:ine-double-solve -->
+<metadata id="m3-figure">{"name": "s11-ine-double-solve", "source": "figs/S11/s11-ine-double-solve.py", "function": "tikz", "labels": ["fig:ine-double-solve"], "sha256": "b0cd236f789d537bda7ea284cefbd403002e7f58f74ae6840c4831ff905c1688", "alt": "Ba trục số từ âm 3 đến 10, mỗi trục có một đoạn đậm với chấm đặc ở đầu bên trái và chấm rỗng ở đầu bên phải. Với 2x cộng 3, đoạn đi từ 1 đến 9. Sau ghi chú trừ 3, đoạn đi từ âm 2 đến 6, cho 2x. Sau ghi chú chia cho 2, đoạn đi từ âm 1 đến 3, cho x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,2 +1,4 @@
 # The labels of figs/N12/n12-krel-hardy.py in Vietnamese.
 '(a)~profiles $\varphi$, scaled': '(a)~các hàm xuyên tâm $\varphi$, đã co giãn'
+alt:
+  n12-krel-hardy: 'Hai phần. Bên trái: trên 0.01 <= r <= 1, ba hàm xuyên tâm bằng 1 tại r = 0.1, tăng về phía r = 0 và giảm về 0 tại r = 1; hàm ứng với eps = 0.1 lên cao nhất, tới khoảng 2.8. Bên phải: theo eps từ 0 đến 1, tỉ số tăng từ 1/4 (một mức nét đứt) đến 2.25, theo parabol (eps + 1/2)^2.'

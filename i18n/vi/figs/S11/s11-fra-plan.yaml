@@ -6,3 +6,5 @@
 '4. move the terms': '4. chuyển vế'
 '5. divide': '5. chia'
 '6. check': '6. thử lại'
+alt:
+  s11-fra-plan: 'Một chuỗi sáu khung từ trên xuống dưới: 1 khử mẫu, 2 phá ngoặc, 3 thu gọn, 4 chuyển vế, 5 chia, và 6 thử lại trong khung nét đứt. Bên cạnh chuỗi là một ví dụ. Ví dụ bắt đầu bằng x trừ 1 phần 2, trừ x trừ 3 phần 3, bằng 2 trừ x phần 6; các dòng sau dẫn đến 2x bằng 9, x bằng 9 phần 2, và bước thử lại 5 phần 4 bằng 5 phần 4.'

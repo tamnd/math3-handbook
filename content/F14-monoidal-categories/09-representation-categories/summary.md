@@ -7,7 +7,7 @@ title: Summary
 - Each comodule and each coalgebra over a field is a union of finite-dimensional ones (@thm:rphf-finiteness).
 - The representation ring with its basis is the same information as the character table (@prop:rphf-character-ring). For $S_3$ it has $V^2 = 1 + s + V$.
 - The flip acts on the invariants of $V \otimes V$ with the trace $\nu(\chi)$ (@prop:rphf-indicator). It is $1$ for the plane of $D_4$ and $-1$ for the plane of $Q_8$, so the two symmetric monoidal categories are not equivalent (@cor:rphf-d4-q8).
-- Each Hopf module is $M^{\mathrm{co}} \otimes H$ (@thm:rphf-hopf-modules). Hence a finite-dimensional Hopf algebra has one left integral up to a factor, a bijective antipode and a Frobenius form (@thm:rphf-integrals).
+- Each Hopf module is $M^{\mathrm{co}} \otimes H$ (@thm:rphf-hopf-modules). Hence a finite-dimensional Hopf algebra has one nonzero left integral up to a factor, a bijective antipode and a Frobenius form (@thm:rphf-integrals).
 - A finite-dimensional Hopf algebra is semisimple exactly if $\varepsilon(t) \neq 0$ for a left integral $t$ (@thm:rphf-maschke).
 - Braidings on $\mathsf{Mod}_A$ are universal R-matrices (@thm:rphf-braidings), and each one solves the Yang-Baxter equation (@cor:rphf-yang-baxter). One on $K[\mathbb{Z}/2]$ gives super vector spaces (@prop:rphf-super).
 

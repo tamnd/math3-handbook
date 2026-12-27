@@ -2,3 +2,5 @@
 '(a) one point': '(a) một điểm'
 '(b) no point': '(b) không điểm nào'
 '(c) every point': '(c) mọi điểm'
+alt:
+  s23-line-three-cases: 'Ba hình nhỏ, mỗi hình có hai đường thẳng. (a), một điểm: hai đường thẳng cắt nhau tại một điểm được đánh dấu. (b), không điểm nào: hai đường thẳng song song và tách rời nhau. (c), mọi điểm: hai đường thẳng nằm chồng lên nhau.'

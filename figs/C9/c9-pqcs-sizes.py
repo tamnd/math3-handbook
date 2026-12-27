@@ -56,8 +56,9 @@ def xs(b):
 
 
 ALT = ("Two groups of horizontal bars on a logarithmic scale of bytes from 10 to 100000. Each scheme has two bars, a "
-       "light one for the public key and a dark one for the ciphertext or the signature. In the group for key "
-       "exchange, X25519 has 32 bytes each way and ML-KEM has about 800 to 1600. In the group for signatures, "
+       "light one for the public value or the public key and a dark one for the reply or the signature. In the group "
+       "for key exchange, X25519 has 32 bytes each way, and ML-KEM has public values of 800 to 1568 bytes and "
+       "replies of 768 to 1568 bytes. In the group for signatures, "
        "Ed25519 and RSA-3072 stay below 400 bytes, ML-DSA has public keys of 1312 to 2592 bytes and signatures of "
        "2420 to 4627, and SLH-DSA has public keys of 32 or 64 bytes and signatures of 7856 to 49856 bytes.")
 

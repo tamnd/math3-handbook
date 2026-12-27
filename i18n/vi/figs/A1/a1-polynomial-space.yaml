@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-polynomial-space.py in Vietnamese.
 (a)~a sum: (a)~một tổng
 (b)~multiples: (b)~các bội
+alt:
+  a1-polynomial-space: 'Bên trái: hai parabol và đường thẳng là tổng của chúng. Bên phải: một parabol và các bội của nó với 2, một nửa và trừ một.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.89pt" height="117.61pt" viewBox="0 0 372.89 117.61">
-<!-- figure s23-fta-jump from figs/S23/s23-fta-jump.py; fig:fta-jump -->
-<metadata id="m3-figure">{"name": "s23-fta-jump", "source": "figs/S23/s23-fta-jump.py", "function": "", "labels": ["fig:fta-jump"], "sha256": "2e769c24a050bdbf303ba82d5ff463477a359ce91b8c7009513327fcfffe1184"}</metadata>
+<!-- figure s23-fta-jump from figs/S23/s23-fta-jump.py, function tikz; fig:fta-jump -->
+<metadata id="m3-figure">{"name": "s23-fta-jump", "source": "figs/S23/s23-fta-jump.py", "function": "tikz", "labels": ["fig:fta-jump"], "sha256": "ee3f4cbae5518b6d7e31b6daad148277d568bb4a01ccf070220ba65fa9b6d524", "alt": "Ba khung nhìn quanh điểm 0, mỗi khung có hai cung của một đường cong cắt nhau trên trục thực. (a), r bằng 0.8, quấn 0 lần: chỗ cắt nằm bên phải 0. (b), r bằng 0.869, qua 0: chỗ cắt nằm tại 0. (c), r bằng 0.95, quấn 2 lần: chỗ cắt nằm bên trái 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

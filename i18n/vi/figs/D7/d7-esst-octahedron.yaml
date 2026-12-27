@@ -2,3 +2,5 @@
 '(a)~28 edges, $n = 9$': '(a)~28 cạnh, $n = 9$'
 '(b)~$4 + 2$ vertices': '(b)~$4 + 2$ đỉnh'
 '(c)~$3 + 3$ vertices': '(c)~$3 + 3$ đỉnh'
+alt:
+  d7-esst-octahedron: 'Ba phần, mỗi phần có một đường nét đứt giữa phần A ở trên và phần B ở dưới. Phần thứ nhất: năm đỉnh trong A với hai tam giác chung một đỉnh, bốn đỉnh trong B với hai cạnh rời nhau, và mọi cặp giữa hai phần. Phần thứ hai: một khối bát diện có bốn đỉnh trong A, ở đó một chu trình 4 đỉnh được đánh dấu. Phần thứ ba: một khối bát diện có ba đỉnh trong mỗi phần, ở đó một đường đi 3 đỉnh trong B được đánh dấu.'

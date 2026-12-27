@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="133.36pt" height="133.36pt" viewBox="0 0 133.36 133.36">
-<!-- figure s23-cx-powers from figs/S23/s23-cx-powers.py; fig:cx-powers -->
-<metadata id="m3-figure">{"name": "s23-cx-powers", "source": "figs/S23/s23-cx-powers.py", "function": "", "labels": ["fig:cx-powers"], "sha256": "6539229c8a35970aecd2ccd98c1d6da3ada8d39b7b532909b3cab68f3d5a87aa"}</metadata>
+<!-- figure s23-cx-powers from figs/S23/s23-cx-powers.py, function tikz; fig:cx-powers -->
+<metadata id="m3-figure">{"name": "s23-cx-powers", "source": "figs/S23/s23-cx-powers.py", "function": "tikz", "labels": ["fig:cx-powers"], "sha256": "640a71005932522fd0585cc1d62a7ddc7ec7d8b0fd8fd264fa36b3241ac3ee0a", "alt": "Four circles on a ring: 1 at the right, i at the top, minus 1 at the left and minus i at the bottom. Four curved arrows, each marked times i, go from 1 to i, from i to minus 1, from minus 1 to minus i, and from minus i back to 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

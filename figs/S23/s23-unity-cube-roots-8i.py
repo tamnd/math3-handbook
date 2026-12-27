@@ -8,6 +8,8 @@ and argument pi/2, so the roots have modulus 2 and the arguments pi/6 + 2 pi k/3
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -86,7 +88,13 @@ def arc(c, t0, t1, r, dx=0.0, col="ink!70", text=None, d=0.3, opt="constr"):
 S = 1.0
 
 
-def tikz() -> str:
+ALT = ("An equilateral triangle on a circle of radius 2 about 0. Its corners are z0 equals the square root of 3 "
+       "plus i, at the angle pi over 6, z1 equals minus the square root of 3 plus i, and z2 equals minus 2i at the "
+       "bottom. The angle between the arrows to z2 and z0 is marked 2 pi over 3.")
+
+
+@figure("s23-unity-cube-roots-8i", alt=ALT)
+def tikz(_canvas) -> str:
     w = 8j
     roots = [2 * cmath.exp(1j * (math.pi / 6 + 2 * math.pi * k / 3)) for k in range(3)]
     assert all(abs(z ** 3 - w) < 1e-12 for z in roots)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.19pt" height="89.6pt" viewBox="0 0 349.19 89.6">
-<!-- figure s1-plates-zero from figs/S1/s1-plates-zero.py; fig:plates-zero -->
-<metadata id="m3-figure">{"name": "s1-plates-zero", "source": "figs/S1/s1-plates-zero.py", "function": "", "labels": ["fig:plates-zero"], "sha256": "6bb7248d36660a37926d7ecbb4471caf6606b1b28dd77deba592f8f9fb89437f"}</metadata>
+<!-- figure s1-plates-zero from figs/S1/s1-plates-zero.py, function tikz; fig:plates-zero -->
+<metadata id="m3-figure">{"name": "s1-plates-zero", "source": "figs/S1/s1-plates-zero.py", "function": "tikz", "labels": ["fig:plates-zero"], "sha256": "5a539ec1b238620651849264a9188aeefaab684470d4237d24c3a27bed1f0250", "alt": "Three plates: the first with 3 cookies and the number 3 under it, the second with 1 cookie and the number 1, the third empty, with the number 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

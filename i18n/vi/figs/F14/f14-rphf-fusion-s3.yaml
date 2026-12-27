@@ -1,0 +1,3 @@
+# The alt text of figs/F14/f14-rphf-fusion-s3.py in Vietnamese.
+alt:
+  f14-rphf-fusion-s3: "Bên trái: một đồ thị với ba đỉnh. Đỉnh V được nối với đỉnh 1 và với đỉnh s bằng một cạnh, và nó có một khuyên. Bên phải: sáu cột với n = 0 đến 5, mỗi cột có ba số, cho 1, s và V: 1, 0, 0, rồi 0, 0, 1, rồi 1, 1, 1, rồi 1, 1, 3, rồi 3, 3, 5, rồi 5, 5, 11. Các đoạn thẳng giữa các cột kề nhau nối các hàng giống như các cạnh của đồ thị."

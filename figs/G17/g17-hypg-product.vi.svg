@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="184.25pt" viewBox="0 0 364.38 184.25">
 <!-- figure g17-hypg-product from figs/G17/g17-hypg-product.py, function product_figure; fig:hypg-product -->
-<metadata id="m3-figure">{"name": "g17-hypg-product", "source": "figs/G17/g17-hypg-product.py", "function": "product_figure", "labels": ["fig:hypg-product"], "sha256": "fccb81aad4fd9f4f8db8cc392451745c4eef9ef42ce7fe184cc65263323a55dd", "alt": "Left: a triangle with the corners o, y and z in a disc. A marked point on each side divides it into two parts. The two parts that meet in a corner have the same colour and the same length. Right: a tripod with the ends o, y and z. Its legs have the three colours and carry the Gromov products as their lengths."}</metadata>
+<metadata id="m3-figure">{"name": "g17-hypg-product", "source": "figs/G17/g17-hypg-product.py", "function": "product_figure", "labels": ["fig:hypg-product"], "sha256": "fccb81aad4fd9f4f8db8cc392451745c4eef9ef42ce7fe184cc65263323a55dd", "alt": "Bên trái: một tam giác với các góc o, y và z trong một đĩa. Một điểm được đánh dấu trên mỗi cạnh chia cạnh thành hai phần. Hai phần gặp nhau tại một góc có cùng màu và cùng độ dài. Bên phải: một kiềng ba chân với các đầu o, y và z. Các chân của nó có ba màu và ghi các tích Gromov là độ dài của chúng."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

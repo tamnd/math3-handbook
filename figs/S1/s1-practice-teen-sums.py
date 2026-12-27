@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 SUMS = [(9, 4), (7, 6), (8, 7)]
@@ -15,7 +17,12 @@ CELL = 0.55
 PITCH = 4.3
 
 
-def tikz() -> str:
+ALT = ("Three pairs of ten frames, dark counters above and white counters below, with the sum to find. (a) 9 dark "
+       "and 4 white, for 9 plus 4. (b) 7 dark and 6 white, for 7 plus 6. (c) 8 dark and 7 white, for 8 plus 7.")
+
+
+@figure("s1-practice-teen-sums", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     for k, (a, b) in enumerate(SUMS):
         x = k * PITCH

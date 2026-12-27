@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 FRAMES = 10
@@ -15,7 +17,11 @@ CELL = 0.42
 GAP = 0.32
 
 
-def tikz() -> str:
+ALT = ("Ten ten frames in two rows of five. Every frame is full of counters.")
+
+
+@figure("s1-hundred-opening", alt=ALT)
+def tikz(_canvas) -> str:
     o, total = "", 0
     for k in range(FRAMES):
         r, c = divmod(k, 5)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="151.87pt" height="115.58pt" viewBox="0 0 151.87 115.58">
-<!-- figure s23-parallelogram from figs/S23/s23-parallelogram.py; fig:parallelogram -->
-<metadata id="m3-figure">{"name": "s23-parallelogram", "source": "figs/S23/s23-parallelogram.py", "function": "", "labels": ["fig:parallelogram"], "sha256": "e0945f27106c2bef8306e123957dc57b29280fbbe6226ad79e637260d7abecc3"}</metadata>
+<!-- figure s23-parallelogram from figs/S23/s23-parallelogram.py, function tikz; fig:parallelogram -->
+<metadata id="m3-figure">{"name": "s23-parallelogram", "source": "figs/S23/s23-parallelogram.py", "function": "tikz", "labels": ["fig:parallelogram"], "sha256": "d41176cd11022521cd0d0d3f424d8f3e50a0ace11d3a5276f20eb69a10e54e9b", "alt": "A tinted parallelogram with the corners O, A, C and B. The arrows u from O to A and v from O to B are solid. Dashed arrows repeat v from A to C and u from B to C. The coloured diagonal arrow from O to C is marked u plus v."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

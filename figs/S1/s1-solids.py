@@ -8,9 +8,16 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
-def tikz() -> str:
+ALT = ("Four solid shapes with their names: a cube like a box with square faces, a sphere like a ball, a cylinder "
+       "like a tin can and a cone with one round face and a point at the top.")
+
+
+@figure("s1-solids", alt=ALT)
+def tikz(_canvas) -> str:
     o = solid_cube(0, 0, 2.0)
     o += solid_sphere(4.4, 1.15, 1.15, "accent!40")
     o += solid_cylinder(7.6, 0, 0.95, 2.1, "accent!35")

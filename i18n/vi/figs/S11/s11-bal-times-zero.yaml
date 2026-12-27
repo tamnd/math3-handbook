@@ -1,3 +1,5 @@
 # The labels of figs/S11/s11-bal-times-zero.py in Vietnamese.
 'false': 'sai'
 'true': 'đúng'
+alt:
+  s11-bal-times-zero: 'Một bảng với x từ 0 đến 6 có hai hàng. Ở hàng x bằng 3, chỉ ô dưới số 3 được tô màu và ghi đúng, các ô khác ghi sai. Ở hàng 0x bằng 0, mọi ô đều được tô màu và ghi đúng.'

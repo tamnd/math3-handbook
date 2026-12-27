@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="242.55pt" height="68.63pt" viewBox="0 0 242.55 68.63">
-<!-- figure s11-wor-sum-diff from figs/S11/s11-wor-sum-diff.py; fig:wor-sum-diff -->
-<metadata id="m3-figure">{"name": "s11-wor-sum-diff", "source": "figs/S11/s11-wor-sum-diff.py", "function": "", "labels": ["fig:wor-sum-diff"], "sha256": "9f99d9ef050bf140852724fbadea37445d03b9f8cc64c89377e7109149a250a8"}</metadata>
+<!-- figure s11-wor-sum-diff from figs/S11/s11-wor-sum-diff.py, function tikz; fig:wor-sum-diff -->
+<metadata id="m3-figure">{"name": "s11-wor-sum-diff", "source": "figs/S11/s11-wor-sum-diff.py", "function": "tikz", "labels": ["fig:wor-sum-diff"], "sha256": "19c510105ada99b1029e2aaea761bed4c255c29a2b4cb09a469bf8bba87a7f7a", "alt": "Một mô hình thanh của hai số. Thanh nhỏ là một phần s và ngắn hơn thanh kia 14. Thanh lớn gồm một phần s và một phần 14 màu xám. Hai thanh gộp lại ghi 50, và phía dưới ghi 2s cộng 14 bằng 50."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

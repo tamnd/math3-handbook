@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.02pt" height="128.65pt" viewBox="0 0 353.02 128.65">
-<!-- figure s11-ine-balance from figs/S11/s11-ine-balance.py; fig:ine-balance -->
-<metadata id="m3-figure">{"name": "s11-ine-balance", "source": "figs/S11/s11-ine-balance.py", "function": "", "labels": ["fig:ine-balance"], "sha256": "6aee2048e6ace88ba38076cd8c5af0472a5a7036329ee64d3f47431c372c0939"}</metadata>
+<!-- figure s11-ine-balance from figs/S11/s11-ine-balance.py, function tikz; fig:ine-balance -->
+<metadata id="m3-figure">{"name": "s11-ine-balance", "source": "figs/S11/s11-ine-balance.py", "function": "tikz", "labels": ["fig:ine-balance"], "sha256": "a510ced31c690797912d954bcb739a7bc3f7bbdcbd75605b21aa680a57661f5f", "alt": "Two balances, each with 2 boxes x and 3 squares on the left pan and 11 squares on the right pan. Left, (a), for x equal to 3: the right pan hangs lower, 9 is less than 11. Right, (b), for x equal to 5: the left pan hangs lower, 13 is greater than 11."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

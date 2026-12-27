@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="75pt" viewBox="0 0 302.16 75">
 <!-- figure d7-szrl-quasirandom from figs/D7/d7-szrl-quasirandom.py, function draw; fig:szrl-quasirandom -->
-<metadata id="m3-figure">{"name": "d7-szrl-quasirandom", "source": "figs/D7/d7-szrl-quasirandom.py", "function": "draw", "labels": ["fig:szrl-quasirandom"], "sha256": "1cb24bb05806e7e3512badd3421364d5da48edff977eb4f0fb2311d35c7c9ecb", "alt": "Five boxes: (a) large sets at the upper left, (b) all subgraphs to its right, (c) 4-cycles below (b), (d) common neighbors below (a), and (e) eigenvalues to the right of (c). Arrows go from (a) to (b), (c), (d) and back to (a), and two arrows connect (c) and (e) in both directions."}</metadata>
+<metadata id="m3-figure">{"name": "d7-szrl-quasirandom", "source": "figs/D7/d7-szrl-quasirandom.py", "function": "draw", "labels": ["fig:szrl-quasirandom"], "sha256": "1cb24bb05806e7e3512badd3421364d5da48edff977eb4f0fb2311d35c7c9ecb", "alt": "Năm hộp: (a) tập lớn ở trên bên trái, (b) mọi đồ thị con ở bên phải nó, (c) chu trình 4 đỉnh ở dưới (b), (d) đỉnh kề chung ở dưới (a), và (e) trị riêng ở bên phải (c). Các mũi tên đi từ (a) đến (b), (c), (d) rồi trở về (a), và hai mũi tên nối (c) và (e) theo cả hai chiều."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

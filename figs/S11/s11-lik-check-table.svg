@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="221.23pt" height="146.25pt" viewBox="0 0 221.23 146.25">
-<!-- figure s11-lik-check-table from figs/S11/s11-lik-check-table.py; fig:lik-check-table -->
-<metadata id="m3-figure">{"name": "s11-lik-check-table", "source": "figs/S11/s11-lik-check-table.py", "function": "", "labels": ["fig:lik-check-table"], "sha256": "7943b18c11da6bdc87b38273623cadfb36abf3540db1a49d2a2788fdfd16c3e9"}</metadata>
+<!-- figure s11-lik-check-table from figs/S11/s11-lik-check-table.py, function tikz; fig:lik-check-table -->
+<metadata id="m3-figure">{"name": "s11-lik-check-table", "source": "figs/S11/s11-lik-check-table.py", "function": "tikz", "labels": ["fig:lik-check-table"], "sha256": "fbf05b5874d7d3affdd98a01d7e67bf2a17fcd61ba020f66c6f0598819db319c", "alt": "Two tables for x from 0 to 4. In both, the first expression, 3 times the bracket x plus 2 minus 2 times the bracket x minus 1, has the values 8, 9, 10, 11, 12. In (a), agree, x plus 8 has the same values and the cells are tinted. In (b), differ, x plus 4 has the values 4, 5, 6, 7, 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

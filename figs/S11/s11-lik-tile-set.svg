@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="233.52pt" height="62.13pt" viewBox="0 0 233.52 62.13">
-<!-- figure s11-lik-tile-set from figs/S11/s11-lik-tile-set.py; fig:lik-tile-set -->
-<metadata id="m3-figure">{"name": "s11-lik-tile-set", "source": "figs/S11/s11-lik-tile-set.py", "function": "", "labels": ["fig:lik-tile-set"], "sha256": "360bb7013400c57499df737369522d30a7d8aa799eed5975d9ffd4fbe94e7a39"}</metadata>
+<!-- figure s11-lik-tile-set from figs/S11/s11-lik-tile-set.py, function tikz; fig:lik-tile-set -->
+<metadata id="m3-figure">{"name": "s11-lik-tile-set", "source": "figs/S11/s11-lik-tile-set.py", "function": "tikz", "labels": ["fig:lik-tile-set"], "sha256": "37c93135ac1d0660cf15858259a2730dfe11a6421978c2a8b2b31bc0f7eea97b", "alt": "Six algebra tiles in a row: a small grey square 1, a small dashed square minus 1, a long tinted tile x, a long dashed tile minus x, a large tinted square x squared, and a large dashed square minus x squared."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

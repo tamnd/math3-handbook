@@ -1,0 +1,12 @@
+key: chernofflehmann1954
+type: article
+authors: [Herman Chernoff, E. L. Lehmann]
+title: The Use of Maximum Likelihood Estimates in chi-squared Tests for Goodness of Fit
+journal: The Annals of Mathematical Statistics
+volume: 25
+number: 3
+year: 1954
+pages: 579-586
+doi: 10.1214/aoms/1177728726
+open: true
+note: Pearson's statistic when the parameters are estimated from the full data and not from the cells.

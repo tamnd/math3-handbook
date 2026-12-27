@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="136.22pt" height="72.69pt" viewBox="0 0 136.22 72.69">
-<!-- figure s11-lik-area-law from figs/S11/s11-lik-area-law.py; fig:lik-area-law -->
-<metadata id="m3-figure">{"name": "s11-lik-area-law", "source": "figs/S11/s11-lik-area-law.py", "function": "", "labels": ["fig:lik-area-law"], "sha256": "d05bbf5831d79d0cf255c70cad9f87274801582b603aa99ec558e37bdb77cddc"}</metadata>
+<!-- figure s11-lik-area-law from figs/S11/s11-lik-area-law.py, function tikz; fig:lik-area-law -->
+<metadata id="m3-figure">{"name": "s11-lik-area-law", "source": "figs/S11/s11-lik-area-law.py", "function": "tikz", "labels": ["fig:lik-area-law"], "sha256": "896658466aab8ca6a53e3ccf8e6782d6ec7041a14e55d9d4044f172ce5bc40d1", "alt": "A rectangle of height a with two rows of small squares, cut by a thick upright line. The left part has width b, 4 squares in each row, and is marked ab. The right part has width c, 3 squares in each row, and is marked ac. The whole width is b plus c."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

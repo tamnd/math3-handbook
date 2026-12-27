@@ -1,3 +1,5 @@
 # The labels of figs/G17/g17-hypg-morse.py in Vietnamese.
 '(a)~a quasi-geodesic near a geodesic': '(a)~đường tựa trắc địa gần một đường trắc địa'
 '(b)~three ways around discs': '(b)~ba đường vòng quanh đĩa'
+alt:
+  g17-hypg-morse: 'Hai đĩa. Trong đĩa bên trái, một đoạn thẳng chạy từ bên này sang bên kia trong một dải tô màu hẹp dần ở gần rìa đĩa, và một đường đi lượn sóng giữa cùng hai đầu nằm trong dải này. Trong đĩa bên phải, ba đĩa cùng tâm được vẽ với độ đậm nhạt dần, và một nửa đường tròn đậm đi vòng phía trên mỗi đĩa từ đầu này đến đầu kia của đường kính nằm ngang.'

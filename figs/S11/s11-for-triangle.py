@@ -5,6 +5,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 S = 2.0
 
 
@@ -22,7 +24,13 @@ def tri(cover):
     return out
 
 
-def tikz() -> str:
+ALT = ("Four triangles, each cut into a top part and two lower parts. (a): d on top, v and t below. (b): the top "
+       "is covered, and the label is d equals v times t. (c): the place of v is covered, and the label is v equals "
+       "d over t. (d): the place of t is covered, and the label is t equals d over v.")
+
+
+@figure("s11-for-triangle", alt=ALT)
+def tikz(_canvas) -> str:
     d, v, t = 120, 60, 2
     assert d == v * t and v == d / t and t == d / v
     items = [(tri(""), S, "the triangle"), (tri("d"), S, "$d = vt$"), (tri("v"), S, "$v = \\frac{d}{t}$"),

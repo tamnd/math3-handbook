@@ -1,7 +1,7 @@
 ---
 title: "Phân phối có điều kiện trong một họ mũ"
 source: content/P7-mathematical-statistics/01-models-sufficiency/08-smod-conditional.md
-source_hash: "48ff3807"
+source_hash: "ae047043"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $$ P_{\theta,\zeta}(U \in B, \, T \in C) = \int_C c \, e^{\langle \zeta - \zeta_
 Với $B = \mathbb{R}$, đẳng thức này nói rằng phân phối của $T$ có mật độ $c \, e^{\langle \zeta - \zeta_0, t \rangle} m_\theta(t)$ đối với $P_0^T$, tức là phần 2. Tích phân của mật độ đó bằng $1$, nên $m_\theta(t) < \infty$ với $P_0^T$-hầu mọi $t$.
 
 Tập không đáng kể này vẫn có thể phụ thuộc vào $\theta$. Với mỗi $t$, tập $\{\theta : m_\theta(t) < \infty\}$ là một khoảng, theo @prop:smod-natural-space áp dụng cho độ đo $\lambda(t, \cdot)$. Chọn một tập đếm được $D \subseteq \Theta_1$ sao cho mỗi điểm của $\Theta_1$ thuộc $D$ hoặc nằm giữa hai điểm của $D$. Gọi $N$ là tập mọi $t$ có $m_\theta(t) = \infty$ với một $\theta \in D$ nào đó. Đó là một tập không đáng kể, và với $t \notin N$, mọi $m_\theta(t)$ với $\theta \in \Theta_1$ đều hữu hạn. Chúng cũng dương. Lấy $\kappa_\theta$ như trong @eq:smod-conditional với $t \notin N$, và là khối lượng điểm tại $0$ với $t \in N$. Theo @eq:smod-joint-law và phần 2,
-$$ P_{\theta,\zeta}(U \in B, \, T \in C) = \int_C \kappa_\theta(t, B) \, c \, e^{\langle \zeta - \zeta_0, t \rangle} m_\theta(t) \, P_0^T(dt) = \int_C \kappa_\theta(t, B) \, P_{\theta,\zeta}^T(dt) . $$
+$$ \begin{aligned} P_{\theta,\zeta}(U \in B, \, T \in C) &= \int_C \kappa_\theta(t, B) \, c \, e^{\langle \zeta - \zeta_0, t \rangle} m_\theta(t) \, P_0^T(dt) \\ &= \int_C \kappa_\theta(t, B) \, P_{\theta,\zeta}^T(dt) . \end{aligned} $$
 Vậy $\kappa_\theta$ là một phân phối có điều kiện chính quy của $U$ khi biết $T$, cùng lúc cho mọi $\zeta$.
 :::
 
@@ -34,8 +34,8 @@ Cho $X_1$ và $X_2$ là các số đếm Poisson độc lập với các trung b
 :::
 
 ::: example ex:smod-table (Một bảng bốn ô)
-Giả sử một cách điều trị có tác dụng với $12$ trong $20$ bệnh nhân, còn giả dược có tác dụng với $5$ trong $20$. Cho hai số lần thành công $X$ và $Y$ độc lập và có phân phối nhị thức, với các xác suất $p$ và $p'$. Số mũ là $\theta x + \zeta (x + y)$, trong đó $\zeta = \ln \frac{p'}{1 - p'}$ và $\psi = e^\theta = \frac{p/(1 - p)}{p'/(1 - p')}$ là tỉ số chênh. Khi biết $X + Y = 17$, mọi tổng hàng và tổng cột của bảng đều cố định, và
-$$ P(X = x \mid X + Y = 17) = \frac{1}{m(\psi)} \binom{20}{x} \binom{20}{17 - x} \psi^x , \qquad 0 \le x \le 17 . $$ {#eq:smod-table}
+Giả sử một cách điều trị có tác dụng với $12$ trong $20$ bệnh nhân, còn giả dược có tác dụng với $5$ trong $20$. Cho hai số lần thành công $X$ và $Y$ độc lập và có phân phối nhị thức, với các xác suất $p$ và $p'$. Số mũ là $\theta x + \zeta (x + y)$, trong đó $\zeta = \ln \frac{p'}{1 - p'}$ và $\psi = e^\theta = \frac{p/(1 - p)}{p'/(1 - p')}$ là tỉ số chênh. Khi biết $X + Y = 17$, mọi tổng hàng và tổng cột của bảng đều cố định, và với $0 \le x \le 17$
+$$ P(X = x \mid X + Y = 17) = \frac{1}{m(\psi)} \binom{20}{x} \binom{20}{17 - x} \psi^x . $$ {#eq:smod-table}
 Với $\psi = 1$, trung bình là $8.5$, giá trị $12$ có xác suất $0.0220$, và một giá trị từ $12$ trở lên có xác suất $0.0268$. @fig:smod-conditional cho thấy phân phối này với ba giá trị của $\psi$.
 :::
 

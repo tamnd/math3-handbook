@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 
 FISH, MARKED = 9, 5
 
@@ -15,7 +17,11 @@ FISH, MARKED = 9, 5
 SCALE = 1.4  # drawn at print size: see the width in the text
 
 
-def tikz() -> str:
+ALT = ("Nine fish in a tank. The 5 fish on the left have a line drawn across them; the 4 others have no mark.")
+
+
+@figure("s1-fish-marked", alt=ALT)
+def tikz(_canvas) -> str:
     o = f"\\fill[accent!6,draw=muted,line width=0.6pt,rounded corners=6pt] (-0.4,-0.4) rectangle (6.4,3.0);\n"
     places = scatter(FISH, 0.5, 0.3, 5.0, 2.0, 1.65, seed=7, gy=0.95)
     places.sort(key=lambda p: (p[0], p[1]))

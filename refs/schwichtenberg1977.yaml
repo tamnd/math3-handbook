@@ -1,0 +1,13 @@
+key: schwichtenberg1977
+type: incollection
+authors: [Helmut Schwichtenberg]
+title: "Proof theory: some applications of cut-elimination"
+booktitle: Handbook of Mathematical Logic
+editors: [Jon Barwise]
+series: Studies in Logic and the Foundations of Mathematics
+publisher: Elsevier
+year: 1977
+pages: 867-895
+doi: 10.1016/S0049-237X(08)71124-8
+open: false
+note: Cut elimination for a one-sided calculus with finite sets of formulas, with bounds on the height, for first-order logic and for arithmetic with the omega-rule, and what follows for the functions that arithmetic proves total.

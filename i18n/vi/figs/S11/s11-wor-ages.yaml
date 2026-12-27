@@ -2,3 +2,5 @@
 'Leo': 'Leo'
 'Mia': 'Mia'
 '$32 \text{ years}$': '$32 \text{ tuổi}$'
+alt:
+  s11-wor-ages: 'Một mô hình thanh. Thanh của Leo là một phần l, còn thanh của Mia là ba phần như thế. Hai thanh gộp lại ghi 32 tuổi, và phía dưới ghi 4l bằng 32.'

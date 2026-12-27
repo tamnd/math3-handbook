@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198.58pt" height="108.97pt" viewBox="0 0 198.58 108.97">
-<!-- figure s23-unity-equilateral from figs/S23/s23-unity-equilateral.py; fig:unity-equilateral -->
-<metadata id="m3-figure">{"name": "s23-unity-equilateral", "source": "figs/S23/s23-unity-equilateral.py", "function": "", "labels": ["fig:unity-equilateral"], "sha256": "aa90342c389fbc09d14b6f0b3f1f673a57a749d487327efe26adf04527ad64ca"}</metadata>
+<!-- figure s23-unity-equilateral from figs/S23/s23-unity-equilateral.py, function tikz; fig:unity-equilateral -->
+<metadata id="m3-figure">{"name": "s23-unity-equilateral", "source": "figs/S23/s23-unity-equilateral.py", "function": "tikz", "labels": ["fig:unity-equilateral"], "sha256": "a4c69df279340d2c4c25412b15c0d974d0c87d06def334dbd77c5816bfe1d529", "alt": "A tinted equilateral triangle whose sides are arrows: b minus a from a to b, c minus b equals omega times the bracket b minus a from b to c, and a minus c equals omega times the bracket c minus b from c to a. At b a dashed line prolongs the first arrow, and the angle from it to the second arrow is 2 pi over 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

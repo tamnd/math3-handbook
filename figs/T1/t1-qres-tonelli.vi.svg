@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="395.88pt" height="65.25pt" viewBox="0 0 395.88 65.25">
 <!-- figure t1-qres-tonelli from figs/T1/t1-qres-tonelli.py, function table; fig:qres-tonelli -->
-<metadata id="m3-figure">{"name": "t1-qres-tonelli", "source": "figs/T1/t1-qres-tonelli.py", "function": "table", "labels": ["fig:qres-tonelli"], "sha256": "613295f2e862d48bcabaaeb7b2ecfdb9561134e7b508f83dff046b53e32135cf", "alt": "A table with three rows, the start and two rounds, and columns b, x, t, the order of t, and c. Start: x is 2, t is 9 of order 4, c is 38. Round 1: b is 38, x is 35, t is 40 of order 2, c is 9. Round 2: b is 9, x is 28, t is 1 of order 1. An arrow points to the answer 28, whose square is 5 modulo 41."}</metadata>
+<metadata id="m3-figure">{"name": "t1-qres-tonelli", "source": "figs/T1/t1-qres-tonelli.py", "function": "table", "labels": ["fig:qres-tonelli"], "sha256": "6df503c1f2e4d82e234813712970f11277cb093ace8264162751015db0c27521", "alt": "A table with three rows, the start and two rounds, and columns b, x, t, the order of t, and c. Start: x is 2, t is 9 of order 4, c is 38. Round 1: b is 38, x is 35, t is 40 of order 2, c is 9. Round 2: b is 9, x is 28, t is 1 of order 1. The answer 28 is framed, and beside it stands that its square is 5 modulo 41."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

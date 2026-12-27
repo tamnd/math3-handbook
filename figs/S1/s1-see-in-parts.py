@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 
 
 SCALE = 1.3  # drawn at print size: see the width in the text
@@ -22,7 +24,13 @@ def card_of(x0: float, groups: list[list[tuple[float, float]]], label: str) -> s
     return o
 
 
-def tikz() -> str:
+ALT = ("Three cards with dark dots and ringed white dots. The card of 6 has a row of 3 dark dots above a row of 3 "
+       "white dots. The card of 7 has 5 dark dots placed as on a die and 2 white dots beside them. The card of 8 "
+       "has a square of 4 dark dots beside a square of 4 white dots.")
+
+
+@figure("s1-see-in-parts", alt=ALT)
+def tikz(_canvas) -> str:
     six = [[(0.6 + k * 0.7, 1.5) for k in range(3)], [(0.6 + k * 0.7, 0.7) for k in range(3)]]
     seven = [[(0.5, 1.7), (1.3, 1.7), (0.9, 1.1), (0.5, 0.5), (1.3, 0.5)], [(2.05, 1.4), (2.05, 0.8)]]
     eight = [[(0.45, 1.6), (1.0, 1.6), (0.45, 0.6), (1.0, 0.6)], [(1.6, 1.6), (2.15, 1.6), (1.6, 0.6), (2.15, 0.6)]]

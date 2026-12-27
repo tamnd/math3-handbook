@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.69pt" height="48.01pt" viewBox="0 0 326.69 48.01">
-<!-- figure s11-ine-lift from figs/S11/s11-ine-lift.py; fig:ine-lift -->
-<metadata id="m3-figure">{"name": "s11-ine-lift", "source": "figs/S11/s11-ine-lift.py", "function": "", "labels": ["fig:ine-lift"], "sha256": "dd8ecf4fecfe138f3b5c95709c216d28203b7431a5b98e6e6513d677b8f360dd"}</metadata>
+<!-- figure s11-ine-lift from figs/S11/s11-ine-lift.py, function tikz; fig:ine-lift -->
+<metadata id="m3-figure">{"name": "s11-ine-lift", "source": "figs/S11/s11-ine-lift.py", "function": "tikz", "labels": ["fig:ine-lift"], "sha256": "66e4064455d6681d29ded5feb785b621ecc73c7ad7b6797c65e47c215a9685f8", "alt": "A number line for b with a dot at each whole number from 0 to 24. An upright mark stands at 20.8. The dots from 0 to 20 on its left are closed, and the dots from 21 to 24 on its right are open."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

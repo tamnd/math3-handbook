@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.22pt" height="172.24pt" viewBox="0 0 296.22 172.24">
-<!-- figure s11-for-temp-machine from figs/S11/s11-for-temp-machine.py; fig:for-temp-machine -->
-<metadata id="m3-figure">{"name": "s11-for-temp-machine", "source": "figs/S11/s11-for-temp-machine.py", "function": "", "labels": ["fig:for-temp-machine"], "sha256": "74bde34157a8a2b28cd34eb8c97e20aca89f8c3a385f5727debc15dafd2eabe9"}</metadata>
+<!-- figure s11-for-temp-machine from figs/S11/s11-for-temp-machine.py, function tikz; fig:for-temp-machine -->
+<metadata id="m3-figure">{"name": "s11-for-temp-machine", "source": "figs/S11/s11-for-temp-machine.py", "function": "tikz", "labels": ["fig:for-temp-machine"], "sha256": "357e6d5ffcf560d54cbf269922a2da421db0336d5e5d46b2beaad04e22cabef5", "alt": "(a): ở hàng trên, C đi qua máy nhân 1.8, cho ra 1.8 C, rồi qua máy cộng 32 và ra thành F. Ở hàng dưới, từ phải sang trái, F đi qua máy trừ 32 rồi qua máy chia cho 1.8 và ra thành C. (b): hai dòng với C bằng 100: 1.8 nhân 100 cộng 32 bằng 212, và 212 trừ 32, chia cho 1.8, bằng 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

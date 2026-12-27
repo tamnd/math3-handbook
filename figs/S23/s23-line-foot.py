@@ -41,11 +41,19 @@ def dot(p, q):
 
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 A, D, P = (1.0, 1.0), (3.0, 1.0), (3.0, 4.0)
 S = 0.9
 
 
-def tikz() -> str:
+ALT = ("Axes with a rising line through the point A (1, 1) in the direction of the arrow d. An arrow goes from A "
+       "to the point P (3, 4). A coloured segment goes from P to the point F on the line and meets the line at a "
+       "right angle.")
+
+
+@figure("s23-line-foot", alt=ALT)
+def tikz(_canvas) -> str:
     t0 = dot(D, (P[0] - A[0], P[1] - A[1])) / dot(D, D)
     F = add(A, D, t0)
     PF = (F[0] - P[0], F[1] - P[1])

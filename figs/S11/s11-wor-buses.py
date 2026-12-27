@@ -5,11 +5,18 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from _s11_wor import *
 
+from mhb.figlib import figure  # noqa: E402
+
 PEOPLE, SEATS = 230, 50
 S = 0.1
 
 
-def tikz() -> str:
+ALT = ("Five bars of the same length for bus 1 to bus 5. The first four are full and marked 50. The bar of bus 5 "
+       "is filled only up to 30, and its dashed rest is marked empty seats.")
+
+
+@figure("s11-wor-buses", alt=ALT)
+def tikz(_canvas) -> str:
     out, left, k, y = "", PEOPLE, 0, 0.0
     while left > 0:
         k += 1

@@ -1,3 +1,5 @@
 # The labels of figs/S11/s11-wor-sum-diff.py in Vietnamese.
 'small': 'nhỏ'
 'large': 'lớn'
+alt:
+  s11-wor-sum-diff: 'Một mô hình thanh của hai số. Thanh nhỏ là một phần s và ngắn hơn thanh kia 14. Thanh lớn gồm một phần s và một phần 14 màu xám. Hai thanh gộp lại ghi 50, và phía dưới ghi 2s cộng 14 bằng 50.'

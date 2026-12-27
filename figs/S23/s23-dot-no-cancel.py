@@ -6,6 +6,8 @@ the line, and that the foot (2.4, 1.2) of the perpendicular from O is a multiple
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -112,7 +114,12 @@ V = (3, 0)
 W = (1, 4)
 
 
-def tikz() -> str:
+ALT = ("Three arrows from O on a grid: v to the right, w steeply up, and u between them. The ends of v and w lie "
+       "on one slanted line, marked u dot x equals 6. The direction of u meets this line at a right angle.")
+
+
+@figure("s23-dot-no-cancel", alt=ALT)
+def tikz(_canvas) -> str:
     O = (0, 0)
     assert inner(U, V) == inner(U, W) == 6 and V != W
     foot = mul(6 / inner(U, U), U)

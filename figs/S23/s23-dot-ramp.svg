@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="143.48pt" height="103.06pt" viewBox="0 0 143.48 103.06">
-<!-- figure s23-dot-ramp from figs/S23/s23-dot-ramp.py; fig:dot-ramp -->
-<metadata id="m3-figure">{"name": "s23-dot-ramp", "source": "figs/S23/s23-dot-ramp.py", "function": "", "labels": ["fig:dot-ramp"], "sha256": "f8d23a0fd205ac71498ca968b9fa10968b2c8b91c7b52a64d51d86fc8530b695"}</metadata>
+<!-- figure s23-dot-ramp from figs/S23/s23-dot-ramp.py, function tikz; fig:dot-ramp -->
+<metadata id="m3-figure">{"name": "s23-dot-ramp", "source": "figs/S23/s23-dot-ramp.py", "function": "tikz", "labels": ["fig:dot-ramp"], "sha256": "02e00a497b770a81fc34997759970d1393ca6ede1241b12e09af9e00bbeb8435", "alt": "A box on a ramp of 30 degrees that rises to the right. From the box the arrow g goes straight down. Two coloured arrows at a right angle to each other split it: minus 25 s down along the ramp, and g plus 25 s into the ramp. Dashed lines complete the rectangle with the diagonal g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

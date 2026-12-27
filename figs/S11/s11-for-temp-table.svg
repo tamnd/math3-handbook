@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.34pt" height="51.15pt" viewBox="0 0 279.34 51.15">
-<!-- figure s11-for-temp-table from figs/S11/s11-for-temp-table.py; fig:for-temp-table -->
-<metadata id="m3-figure">{"name": "s11-for-temp-table", "source": "figs/S11/s11-for-temp-table.py", "function": "", "labels": ["fig:for-temp-table"], "sha256": "a8970dbc321676fa1696bfabccde5a0bab6e4162e895fd17925be8a5c15ffab0"}</metadata>
+<!-- figure s11-for-temp-table from figs/S11/s11-for-temp-table.py, function tikz; fig:for-temp-table -->
+<metadata id="m3-figure">{"name": "s11-for-temp-table", "source": "figs/S11/s11-for-temp-table.py", "function": "tikz", "labels": ["fig:for-temp-table"], "sha256": "494524fb7c451e4c03f1e9725e1ae24631c92a41ede0eea8a2c719ea28478b4a", "alt": "A table for C equal to minus 40, minus 10, 0, 10, 20, 30, 37 and 100. The row of 1.8 C plus 32 reads minus 40, 14, 32, 50, 68, 86, 98.6, 212. The row of 2C plus 30 reads minus 50, 10, 30, 50, 70, 90, 104, 230. The two values 50 under C equal to 10 have a frame."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,3 @@
+# The words of figs/N12/n12-ubd-truncation.py in Vietnamese.
+alt:
+  n12-ubd-truncation: 'Mặt phẳng phức với trục thực từ 0 đến 64 và trục ảo từ -32 đến 32. Ba đường tròn qua 0, bán kính 8, 16 và 32 với tâm là các điểm 8, 16 và 32, mang các trị riêng của D_1 dưới dạng các chấm, lần lượt 8, 16 và 32 chấm. Một ô vuông ở tâm mỗi đường tròn đánh dấu trị riêng duy nhất N của D_0. Các dấu chéo trên trục ảo đánh dấu các điểm 2 pi i k; ở gần 0, các chấm của những đường tròn lớn hơn nằm gần các điểm này.'

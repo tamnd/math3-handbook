@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="172.81pt" height="208.74pt" viewBox="0 0 172.81 208.74">
 <!-- figure t1-pell-composition from figs/T1/t1-pell-composition.py, function plot; fig:pell-composition -->
-<metadata id="m3-figure">{"name": "t1-pell-composition", "source": "figs/T1/t1-pell-composition.py", "function": "plot", "labels": ["fig:pell-composition"], "sha256": "8641a44a2551e1174e87a519ca44fd6df742eef26f6bc12c0f386617bb4afbb6", "alt": "The right branch of the hyperbola x^2 - 2y^2 = 1 for y from -13 to 13, with the five lattice points (17, -12), (3, -2), (1, 0), (3, 2) and (17, 12). Curved arrows just inside the branch lead from each point to the next, the image under (x, y) -&gt; (3x + 4y, 2x + 3y)."}</metadata>
+<metadata id="m3-figure">{"name": "t1-pell-composition", "source": "figs/T1/t1-pell-composition.py", "function": "plot", "labels": ["fig:pell-composition"], "sha256": "677fefe39ba9034869a5531d68128fa5db0fc1405cc3ae6de017a9a37e332c42", "alt": "The right branch of the hyperbola x^2 - 2y^2 = 1 for y from -13 to 13, with the five lattice points (17, -12), (3, -2), (1, 0), (3, 2) and (17, 12). Arrows just to the left of the branch lead from each point to the next, the image under (x, y) -&gt; (3x + 4y, 2x + 3y)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

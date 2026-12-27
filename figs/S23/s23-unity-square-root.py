@@ -8,6 +8,8 @@ exactly, arg(2 + i) = arg(w)/2 and |2 + i|^2 = |w| up to 1e-12.
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -86,7 +88,13 @@ def arc(c, t0, t1, r, dx=0.0, col="ink!70", text=None, d=0.3, opt="constr"):
 S = 0.78
 
 
-def tikz() -> str:
+ALT = ("A complex plane with the arrow w equals 3 plus 4i at the angle phi. The two opposite arrows 2 plus i and "
+       "minus 2 minus i end on a dashed circle, marked: the modulus of 2 plus i equals the square root of 5. The "
+       "arrow 2 plus i has the angle phi over 2.")
+
+
+@figure("s23-unity-square-root", alt=ALT)
+def tikz(_canvas) -> str:
     w = complex(3, 4)
     z = complex(2, 1)
     assert z * z == w and (-z) * (-z) == w

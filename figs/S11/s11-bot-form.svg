@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="139.73pt" height="69.24pt" viewBox="0 0 139.73 69.24">
-<!-- figure s11-bot-form from figs/S11/s11-bot-form.py; fig:bot-form -->
-<metadata id="m3-figure">{"name": "s11-bot-form", "source": "figs/S11/s11-bot-form.py", "function": "", "labels": ["fig:bot-form"], "sha256": "1ea0b312ccc1fade8f3d9982e87e7d45d77ee77828150b42bf7c1502692d606d"}</metadata>
+<!-- figure s11-bot-form from figs/S11/s11-bot-form.py, function tikz; fig:bot-form -->
+<metadata id="m3-figure">{"name": "s11-bot-form", "source": "figs/S11/s11-bot-form.py", "function": "tikz", "labels": ["fig:bot-form"], "sha256": "7d408b82c54020809b9e8006029c25ef0070b3c47f1cd2f84b066e869d609f1a", "alt": "The form a x plus b equals c x plus d, and under it the equation 5x minus 3 equals 2x plus 9. Four parts of the equation stand in boxes, each with a label below: a equals 5, b equals minus 3, c equals 2, d equals 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

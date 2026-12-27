@@ -1,3 +1,5 @@
 # The labels of figs/S23/s23-space-diagonal.py in Vietnamese.
 '(a) on the floor: $OQ = 5$': '(a) trên sàn: $OQ = 5$'
 '(b) standing up: $OP = \sqrt{29}$': '(b) dựng đứng: $OP = \sqrt{29}$'
+alt:
+  s23-space-diagonal: 'Cùng một hình hộp vẽ hai lần. Bên trái, (a), trên sàn: một tam giác vuông tô màu trên sàn có các cạnh 3 và 4, và cạnh dài nhất từ O đến Q là 5. Bên phải, (b), dựng đứng: một tam giác vuông tô màu đứng trên OQ bằng 5 với cạnh thẳng đứng QP bằng 2, và cạnh dài nhất từ O đến P là căn bậc hai của 29.'

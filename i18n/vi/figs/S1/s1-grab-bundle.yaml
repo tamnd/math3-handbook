@@ -1,3 +1,5 @@
 # The labels of figs/S1/s1-grab-bundle.py in Vietnamese.
 'Lan': 'Lan'
 'Ben': 'Ben'
+alt:
+  s1-grab-bundle: 'Lan có 2 bó mười que tính và 7 que tính rời, với số 27. Ben có 3 bó mười que tính và 1 que tính rời, với số 31. Giữa hai số là dấu bé hơn.'

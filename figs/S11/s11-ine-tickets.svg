@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="407.34pt" height="81.72pt" viewBox="0 0 407.34 81.72">
-<!-- figure s11-ine-tickets from figs/S11/s11-ine-tickets.py; fig:ine-tickets -->
-<metadata id="m3-figure">{"name": "s11-ine-tickets", "source": "figs/S11/s11-ine-tickets.py", "function": "", "labels": ["fig:ine-tickets"], "sha256": "a7e5154b562bd66f829b09a548a79e337c24f682b5750155c79c680b79b6d0dd"}</metadata>
+<!-- figure s11-ine-tickets from figs/S11/s11-ine-tickets.py, function tikz; fig:ine-tickets -->
+<metadata id="m3-figure">{"name": "s11-ine-tickets", "source": "figs/S11/s11-ine-tickets.py", "function": "tikz", "labels": ["fig:ine-tickets"], "sha256": "9ff51fda00af0810d6cf06132bdc3d41ef0143a5930d6b4453fb4006e4f9e629", "alt": "Three bars with the same left end and an upright line at 50. The dashed bar at the top, you have, ends at the line. The bar of 7 tickets, 7 parts of 7, ends just before the line: 49 is at most 50. The bar of 8 tickets has one more dashed part of 7 and crosses the line: 56 is greater than 50."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

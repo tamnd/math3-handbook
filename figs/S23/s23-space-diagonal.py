@@ -13,6 +13,8 @@ STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0
 
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # A fixed orthographic view of right-handed space with the z-axis up: the eye looks from azimuth AZ and
 # elevation EL. The x-axis comes toward the reader at the lower left, the y-axis goes to the right.
 AZ, EL = math.radians(38), math.radians(22)
@@ -105,7 +107,13 @@ S = 0.72
 SH = 4.8
 
 
-def tikz() -> str:
+ALT = ("The same box twice. Left, (a), on the floor: a tinted right triangle on the floor has the sides 3 and 4, "
+       "and its longest side from O to Q is 5. Right, (b), standing up: a tinted right triangle stands on OQ "
+       "equals 5 with the vertical side QP equals 2, and its longest side from O to P is the square root of 29.")
+
+
+@figure("s23-space-diagonal", alt=ALT)
+def tikz(_canvas) -> str:
     O, X, Q = (0, 0, 0), (P[0], 0, 0), (P[0], P[1], 0)
     assert d3(sub3(O, X), sub3(Q, X)) == 0 and d3(sub3(O, Q), sub3(P, Q)) == 0
     assert norm3(Q) == 5 and abs(norm3(P) - math.sqrt(29)) < 1e-12

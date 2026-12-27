@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="252.35pt" height="248.45pt" viewBox="0 0 252.35 248.45">
 <!-- figure t1-dio-opening from figs/T1/t1-dio-opening.py, function plot; fig:dio-opening -->
-<metadata id="m3-figure">{"name": "t1-dio-opening", "source": "figs/T1/t1-dio-opening.py", "function": "plot", "labels": ["fig:dio-opening"], "sha256": "5d845bb009ee28de88a399e8e7c2aa5ccd8cdea67e11d57517bab37dc1bf89c8", "alt": "The first quarter of the plane, both axes from 0 to 300. Ninety-four dots, the points (a, b) and (b, a) for the 47 primitive Pythagorean triples with hypotenuse at most 300. Dashed quarter circles of radius 100, 200 and 300. The dots are symmetric in the diagonal, and none lies close to the axes or to the diagonal."}</metadata>
+<metadata id="m3-figure">{"name": "t1-dio-opening", "source": "figs/T1/t1-dio-opening.py", "function": "plot", "labels": ["fig:dio-opening"], "sha256": "dd450842f6f8ef1ea1c7785fafbb0c3ea2564924bf7e6913a6e857398ce32c4d", "alt": "The first quarter of the plane, both axes from 0 to 300. Ninety-four dots, the points (a, b) and (b, a) for the 47 primitive Pythagorean triples with hypotenuse at most 300. Dashed quarter circles of radius 100, 200 and 300. The dots are symmetric in the diagonal. Two labelled pairs lie almost on it: (20, 21) and (119, 120) with their mirror images."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

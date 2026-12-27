@@ -1,0 +1,12 @@
+key: blachman1965
+type: article
+authors: [N. M. Blachman]
+title: The convolution inequality for entropy powers
+journal: IEEE Transactions on Information Theory
+volume: 11
+number: 2
+year: 1965
+pages: 267-271
+doi: 10.1109/tit.1965.1053768
+open: false
+note: A version of Stam's proof of the entropy power inequality, for one variable.

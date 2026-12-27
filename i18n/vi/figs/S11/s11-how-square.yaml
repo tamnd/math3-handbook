@@ -1,3 +1,5 @@
 # The labels of figs/S11/s11-how-square.py in Vietnamese.
 'new': 'mới'
 'square': 'bình phương'
+alt:
+  s11-how-square: 'Hai trục số từ âm 5 đến 5. Trục số trên, cho x bằng 3, có một chấm tại 3. Một mũi tên ghi bình phương đi xuống trục số dưới, cho x bình phương bằng 9, có các chấm tại 3 và tại âm 3; chấm tại âm 3 được khoanh tròn và ghi chữ mới.'

@@ -6,7 +6,7 @@ An inner product treats all planes through $0$ alike. A symplectic form does not
 
 ## The complement for the form
 
-::: definition def:slin-complement (Symplectic complement)
+::: definition def:slin-complement (Symplectic complement) {lean="none: for a symplectic form this is BilinForm.orthogonal in Mathlib, and math3-lean has no tie for it yet"}
 The **symplectic complement** of a subspace $W \subseteq V$ is
 $$ W^\omega = \{ v \in V : \omega(v, w) = 0 \text{ for all } w \in W \} . $$ {#eq:slin-complement}
 :::
@@ -27,7 +27,7 @@ Rule 2 and the first half of rule 3 follow from the definition. For the second h
 
 Unlike an orthogonal complement, $W^\omega$ can meet $W$. A line $W$ satisfies $W \subset W^\omega$ if $n \ge 1$, since $\omega(v, v) = 0$. The extreme cases have names.
 
-::: definition def:slin-subspaces (Four kinds of subspaces)
+::: definition def:slin-subspaces (Four kinds of subspaces) {lean="none: Mathlib has no names for isotropic, coisotropic, symplectic and Lagrangian subspaces"}
 A subspace $W$ of $V$ is
 
 - an **isotropic subspace of a symplectic space** if $W \subseteq W^\omega$, that is, if $\omega$ is zero on $W$;

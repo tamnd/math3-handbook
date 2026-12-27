@@ -2,3 +2,5 @@
 '(a) one number': '(a) một số'
 '(b) never': '(b) không bao giờ'
 '(c) every number': '(c) mọi số'
+alt:
+  s11-how-opening: 'Ba chiếc cân. (a), một số: 2 hộp x và 3 ô vuông với 5 ô vuông, cân thăng bằng. (b), không bao giờ: 2 hộp x và 3 ô vuông với 2 hộp x và 5 ô vuông, và đĩa bên phải thấp hơn. (c), mọi số: mỗi đĩa có 2 hộp x và 6 ô vuông, cân thăng bằng, với các nhãn 2 nhân với ngoặc x cộng 3, và 2x cộng 6.'

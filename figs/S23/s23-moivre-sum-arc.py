@@ -8,6 +8,8 @@ Method: partial sums s_k; the script checks |s_k - 1/(1 - z)| = 1/|1 - z| and th
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -98,7 +100,14 @@ S = 0.6
 SHIFT = 5.6
 
 
-def tikz() -> str:
+ALT = ("Three panels. (a), head to tail: six arrows of the same length, 1, z, z squared up to z to the power 5, "
+       "start at 0 and bend to the left like an arc. (b), the ends on a circle: a dashed circle with the centre 1 "
+       "over the bracket 1 minus z passes through 0 and the ends of the arrows. (c), the sum: a coloured arrow "
+       "goes from 0 straight to the end of the last arrow and is marked 1 plus z and so on up to z to the power 5.")
+
+
+@figure("s23-moivre-sum-arc", alt=ALT)
+def tikz(_canvas) -> str:
     n, t = 6, math.radians(30)
     z = polar(1, t)
     s = [sum(z ** j for j in range(k)) for k in range(n + 1)]

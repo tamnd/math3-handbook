@@ -1,7 +1,7 @@
 ---
 title: "Thống kê đầy đủ"
 source: content/P7-mathematical-statistics/01-models-sufficiency/06-smod-completeness.md
-source_hash: "1aab2931"
+source_hash: "d60f5b2a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một thống kê đủ có thể chứa một phần có phân phối không ph
 
 ::: definition def:smod-complete (Đầy đủ và đầy đủ bị chặn)
 Cho $T$ là một thống kê nhận giá trị trong một không gian đo được $\mathcal{T}$. Nó là [[complete-statistic|đầy đủ]] cho mô hình nếu với mọi hàm đo được $\varphi \colon \mathcal{T} \to \mathbb{R}$ có $E_\theta \lvert \varphi(T) \rvert < \infty$ với mọi $\theta$
-$$ E_\theta \, \varphi(T) = 0 \ \text{ với mọi } \theta \quad \text{kéo theo} \quad \varphi(T) = 0 \ P_\theta\text{-hầu chắc chắn với mọi } \theta . $$ {#eq:smod-complete}
+$$ \begin{aligned} & E_\theta \, \varphi(T) = 0 \ \text{ với mọi } \theta \\ \text{kéo theo} \quad & \varphi(T) = 0 \ P_\theta\text{-hầu chắc chắn với mọi } \theta . \end{aligned} $$ {#eq:smod-complete}
 Nó là một **thống kê đầy đủ bị chặn** nếu @eq:smod-complete đúng với mọi hàm đo được bị chặn $\varphi$.
 :::
 

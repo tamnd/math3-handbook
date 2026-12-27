@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.94pt" height="167.87pt" viewBox="0 0 366.94 167.87">
-<!-- figure s1-break-ten from figs/S1/s1-break-ten.py; fig:break-ten -->
-<metadata id="m3-figure">{"name": "s1-break-ten", "source": "figs/S1/s1-break-ten.py", "function": "", "labels": ["fig:break-ten"], "sha256": "c0539d85b1a6787063eda0d52dbdd8eb51c2090daa966d72444be03b80340e21"}</metadata>
+<!-- figure s1-break-ten from figs/S1/s1-break-ten.py, function tikz; fig:break-ten -->
+<metadata id="m3-figure">{"name": "s1-break-ten", "source": "figs/S1/s1-break-ten.py", "function": "tikz", "labels": ["fig:break-ten"], "sha256": "54d13b083c4a936596f8cff210ddbb2d0f5a405a6ca2b53badd4bfc8b898195b", "alt": "Top, (a): a full ten frame with its bottom 5 counters crossed out, beside it 10 minus 5 equals 5; under it a ten frame with 3 counters, beside it 5 plus 3 equals 8. Bottom, (b): a number line from 0 to 20 with a jump of 3 back from 13 to 10 and a jump of 2 back from 10 to 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

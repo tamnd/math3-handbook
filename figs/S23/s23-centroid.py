@@ -5,6 +5,8 @@ midpoint of the opposite side. Method: G = (A + B + C)/3; the script checks that
 the way along each median is G.
 """
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -14,7 +16,12 @@ STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0
 P = {"A": (0.0, 0.0), "B": (5.2, 0.5), "C": (1.7, 3.6)}
 
 
-def tikz() -> str:
+ALT = ("A triangle ABC with the midpoints M A, M B and M C of its sides. The three segments from the vertices to "
+       "the midpoints of the opposite sides all pass through one marked point G inside the triangle.")
+
+
+@figure("s23-centroid", alt=ALT)
+def tikz(_canvas) -> str:
     f = lambda q: f"({q[0]:.3f},{q[1]:.3f})"
     mid = lambda a, b: ((P[a][0] + P[b][0]) / 2, (P[a][1] + P[b][1]) / 2)
     M = {"A": mid("B", "C"), "B": mid("C", "A"), "C": mid("A", "B")}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="397.22pt" height="128.88pt" viewBox="0 0 397.22 128.88">
-<!-- figure s23-line-vector-form from figs/S23/s23-line-vector-form.py; fig:line-vector-form -->
-<metadata id="m3-figure">{"name": "s23-line-vector-form", "source": "figs/S23/s23-line-vector-form.py", "function": "", "labels": ["fig:line-vector-form"], "sha256": "cd35c0dae6c55684dda13ff18900c2b82fa1d615f419ae9dbd7b736e34c0c36d"}</metadata>
+<!-- figure s23-line-vector-form from figs/S23/s23-line-vector-form.py, function tikz; fig:line-vector-form -->
+<metadata id="m3-figure">{"name": "s23-line-vector-form", "source": "figs/S23/s23-line-vector-form.py", "function": "tikz", "labels": ["fig:line-vector-form"], "sha256": "74dc3ba16d6726edde418b7be1edb7119db53cb1b12b6e5d11f592b6f341fa81", "alt": "Ba hình nhỏ. (a), một điểm và một hướng: mũi tên a đi từ O đến A, và mũi tên d xuất phát tại A. (b), điểm a cộng 2d: sau a, mũi tên 2d đi từ A đến P, và mũi tên a cộng 2d đi thẳng từ O đến P. (c), mọi điểm a cộng t d: một đường thẳng đi lên, có O ở phía dưới, có các điểm t bằng âm 1, 0, 1 và 2 cách đều nhau."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

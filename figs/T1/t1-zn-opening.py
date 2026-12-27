@@ -20,9 +20,10 @@ assert all(any(T[a][b] == 0 for b in range(1, N)) for a in ZD)
 
 BLUE, ORANGE = tint("series1", 0.45), tint("series2", 0.55)
 
-ALT = ("A twelve by twelve table with the headings 0 to 11 for the rows and the columns. The cell in row a and column "
-       "b holds the product ab modulo 12. The rows 1, 5, 7 and 11 are shaded blue; each holds the numbers 0 to 11 "
-       "once. In the other rows, the cells that hold 0 in a column other than 0 are shaded orange.")
+ALT = ("A twelve by twelve table with the headings 0 to 11 for the rows and the columns. The cell in row a and "
+       "column b holds the product ab modulo 12. The rows 1, 5, 7 and 11 are shaded blue; each holds the numbers 0 "
+       "to 11 once. In the rows 2, 3, 4, 6, 8, 9 and 10, the cells that hold 0 in a column other than 0 are shaded "
+       "orange.")
 
 
 @figure("t1-zn-opening", size=(FULL, 3.4), alt=ALT)

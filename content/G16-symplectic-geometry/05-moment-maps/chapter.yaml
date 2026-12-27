@@ -1,0 +1,5 @@
+title: Moment maps
+budget: 34
+concepts: [moment-map, symplectic-action, hamiltonian-group-action, coadjoint-orbit, kirillov-kostant-souriau-form]
+figures: [g16-momt-archimedes, g16-momt-orthant, g16-momt-simplex, g16-momt-so3-orbits, g16-momt-ax-b, g16-momt-translations, g16-momt-differential, g16-momt-cloud]
+sources: [mcduffsalamon2017, cannasdasilva2001, marsdenratiu1999, audin2004, heath1897, kirillov1962, kostant1970, souriau1970, frankel1959, mcduff1988, arathoonmontaldi2018]

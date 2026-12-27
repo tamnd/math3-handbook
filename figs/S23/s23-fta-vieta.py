@@ -9,6 +9,8 @@ cases, up to 1e-12.
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -143,7 +145,14 @@ S = 1.2
 SHIFT = 6.2
 
 
-def tikz() -> str:
+ALT = ("Two tinted triangles in the complex plane whose corners are the roots of a cubic; dashed lines go from the "
+       "corners to an open dot, the centroid. Left, (a), z cubed minus 3 z squared plus z minus 3: the corners are "
+       "3, i and minus i, and the centroid is 1. Right, (b), z cubed minus z plus 1: one corner lies on the "
+       "negative real axis, the other two lie one above the other on the right, and the centroid is 0.")
+
+
+@figure("s23-fta-vieta", alt=ALT)
+def tikz(_canvas) -> str:
     out = [STYLE]
     caps = [r"(a) $z^3 - 3z^2 + z - 3$", r"(b) $z^3 - z + 1$"]
     for j, cs in enumerate(([1, -3, 1, -3], [1, 0, -1, 1])):

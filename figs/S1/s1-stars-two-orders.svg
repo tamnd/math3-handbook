@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.55pt" height="170.43pt" viewBox="0 0 345.55 170.43">
-<!-- figure s1-stars-two-orders from figs/S1/s1-stars-two-orders.py; fig:stars-two-orders -->
-<metadata id="m3-figure">{"name": "s1-stars-two-orders", "source": "figs/S1/s1-stars-two-orders.py", "function": "", "labels": ["fig:stars-two-orders"], "sha256": "9c0e04d8eef21da71daeed831ce8143c764666f80c26be5b028eb2e8d590dfbb"}</metadata>
+<!-- figure s1-stars-two-orders from figs/S1/s1-stars-two-orders.py, function tikz; fig:stars-two-orders -->
+<metadata id="m3-figure">{"name": "s1-stars-two-orders", "source": "figs/S1/s1-stars-two-orders.py", "function": "tikz", "labels": ["fig:stars-two-orders"], "sha256": "4305bbe4e00d5fd8e62f6cf11790b398bab0b7a825604bf47855faf682a553ff", "alt": "The same 6 stars drawn twice, with the numbers from 1 to 6 beside them and a dashed path from each number to the next. Left, (a), first count: the path starts at the left star in the middle and ends at the top left star. Right, (b), second count: the path starts at the top right star, and another star gets the number 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

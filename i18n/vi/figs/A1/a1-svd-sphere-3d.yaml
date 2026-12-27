@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-svd-sphere-3d.py in Vietnamese.
 (a)~the unit sphere: (a)~mặt cầu đơn vị
 (b)~its image under $A$: (b)~ảnh của nó qua $A$
+alt:
+  a1-svd-sphere-3d: 'Bên trái: một mặt cầu dạng khung dây với ba vectơ đơn vị đôi một vuông góc v1, v2, v3. Bên phải: một ellipsoid dạng khung dây, dài theo một phương, vừa theo phương khác và mỏng theo phương thứ ba, với ba trục của nó vẽ thành sigma_i u_i.'

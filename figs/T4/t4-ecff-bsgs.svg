@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="93.67pt" viewBox="0 0 378.1 93.67">
 <!-- figure t4-ecff-bsgs from figs/T4/t4-ecff-bsgs.py, function bsgs; fig:ecff-bsgs -->
-<metadata id="m3-figure">{"name": "t4-ecff-bsgs", "source": "figs/T4/t4-ecff-bsgs.py", "function": "bsgs", "labels": ["fig:ecff-bsgs"], "sha256": "39ef53d7426a8ca5b25049faa8ec95388786af6aa975f7de2ad61dc8b480214b", "alt": "A horizontal number line from 82 to 122 with ticks every 5. Above it, three arcs hop from 82 to 89, 89 to 96 and 96 to 103, each marked +7. Below it, from 103, small dots mark 103 to 109, the baby steps j = 0 to 6, labelled j = 0, ..., 6. The dot at 105 is filled in a second colour and labelled 105P = O."}</metadata>
+<metadata id="m3-figure">{"name": "t4-ecff-bsgs", "source": "figs/T4/t4-ecff-bsgs.py", "function": "bsgs", "labels": ["fig:ecff-bsgs"], "sha256": "8836f9b39295e58042fd5a8c334044ff24fd417e47ce441138cea699c4ce844a", "alt": "A horizontal number line from 82 to 122 with a tick at each integer and a longer one every 5. Above it, three arcs hop from 82 to 89, 89 to 96 and 96 to 103, each marked +7. Below it, from 103, small dots mark 103 to 109, the baby steps j = 0 to 6, labelled j = 0, ..., 6. The dot at 105 is filled in a second colour and labelled 105P = O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="163.12pt" height="155.43pt" viewBox="0 0 163.12 155.43">
-<!-- figure s23-moivre-powers-unit from figs/S23/s23-moivre-powers-unit.py; fig:moivre-powers-unit -->
-<metadata id="m3-figure">{"name": "s23-moivre-powers-unit", "source": "figs/S23/s23-moivre-powers-unit.py", "function": "", "labels": ["fig:moivre-powers-unit"], "sha256": "41ba953b5401c841a705b064779087f19772d4f2215255aaa5b89732ede4efd3"}</metadata>
+<!-- figure s23-moivre-powers-unit from figs/S23/s23-moivre-powers-unit.py, function tikz; fig:moivre-powers-unit -->
+<metadata id="m3-figure">{"name": "s23-moivre-powers-unit", "source": "figs/S23/s23-moivre-powers-unit.py", "function": "tikz", "labels": ["fig:moivre-powers-unit"], "sha256": "2314cb54816f7722ac4d9cd9d436c380487a0af52bfc99840a77bc5961e82b92", "alt": "Nine dots at equal distances on a dashed unit circle: 1 on the right, then counterclockwise w and the powers of w with the exponents 2 to 8. They are the corners of a tinted regular polygon with 9 sides. The angle from 1 to w is marked 40 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

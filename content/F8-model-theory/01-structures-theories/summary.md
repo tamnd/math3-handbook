@@ -7,11 +7,11 @@ title: Summary
 - A model of the atomic diagram of $\mathfrak{M}$ is an extension of $\mathfrak{M}$, and a model of the elementary diagram is an elementary extension, up to isomorphism (@prop:mstr-diagram).
 - A partial elementary map extends to an elementary embedding of the whole structure, if the target may grow (@thm:mstr-extend-map). So equivalent structures have a common elementary extension (@cor:mstr-common-extension).
 - The union of an elementary chain is an elementary extension of each member (@thm:mstr-elementary-chain).
-- A structure has elementary substructures of each size from $\lvert X \rvert + \lvert \mathcal{L} \rvert$ on that contain a given set $X$ (@thm:mstr-downward). A theory with an infinite model has a model of each size from $\lvert \mathcal{L} \rvert$ on (@cor:mstr-each-size).
+- A structure has elementary substructures that contain a given set $X$, of each size from $\lvert X \rvert + \lvert \mathcal{L} \rvert$ up to its own size (@thm:mstr-downward). A theory with an infinite model has a model of each size from $\lvert \mathcal{L} \rvert$ on (@cor:mstr-each-size).
 - A theory with models, without finite models, and with one model of one size $\kappa \geq \lvert \mathcal{L} \rvert$ is complete (@thm:mstr-vaught). This covers infinite sets, vector spaces, dense orders and algebraically closed fields (@prop:mstr-spectra).
 - $\operatorname{dcl}$ and $\operatorname{acl}$ are closure operators with finite character (@prop:mstr-closure-rules), and they do not change in an elementary extension (@prop:mstr-closure-extension).
 - $\mathfrak{M}^{\mathrm{eq}}$ has the classes of definable equivalence relations as elements. A formula about classes is a formula about representatives (@prop:mstr-eq-formulas).
-- A code is a real tuple that takes the place of a class. A field has codes for pairs (@ex:mstr-codes-field), and an infinite set has none (@prop:mstr-pairs).
+- A code is a real tuple that takes the place of a class. A field has codes for pairs (@ex:mstr-codes-field), and an infinite set has none for the pairs of two different elements (@prop:mstr-pairs).
 
 ## Symbols
 

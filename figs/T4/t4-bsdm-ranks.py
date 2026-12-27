@@ -17,8 +17,8 @@ assert sum(COUNTS.values()) == 192
 assert len(RANK2) == COUNTS[2] and RANK2 == sorted(RANK2) and RANK2[0] == 389 and RANK2[-1] < 1000
 
 ALT = ("A bar chart of the analytic ranks of 192 isogeny classes of conductor below 1000. The bar for rank 0 has "
-       "height 75, the bar for rank 1 has height 106 and the bar for rank 2 has height 11. A note by the rank 2 "
-       "bar lists its conductors, from 389 to 997.")
+       "height 75, the bar for rank 1 has height 106 and the bar for rank 2 has height 11. A note over the rank 2 "
+       "bar says that its conductors run from 389 to 997.")
 
 
 @figure("t4-bsdm-ranks", size=(FULL * 0.8, 2.4), aspect="auto", alt=ALT)

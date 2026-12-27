@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.19pt" height="115.61pt" viewBox="0 0 367.19 115.61">
-<!-- figure s11-bal-tilt from figs/S11/s11-bal-tilt.py; fig:bal-tilt -->
-<metadata id="m3-figure">{"name": "s11-bal-tilt", "source": "figs/S11/s11-bal-tilt.py", "function": "", "labels": ["fig:bal-tilt"], "sha256": "6bdbc42aa05ac2667c53d7fd45131c8bf9570d2424e6ccee4790e28cba8baffa"}</metadata>
+<!-- figure s11-bal-tilt from figs/S11/s11-bal-tilt.py, function tikz; fig:bal-tilt -->
+<metadata id="m3-figure">{"name": "s11-bal-tilt", "source": "figs/S11/s11-bal-tilt.py", "function": "tikz", "labels": ["fig:bal-tilt"], "sha256": "01b1422d6e2172d9a0658c0b3e640a46ff86d33938e384d1121f9a811ccd1d7f", "alt": "Two balances, each with 2 boxes x and 3 squares on the left pan and 9 squares on the right pan. Left, (a), for x equal to 2: the right pan hangs lower, 7 is less than 9. Right, (b), for x equal to 4: the left pan hangs lower, 11 is greater than 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

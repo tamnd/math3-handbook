@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.49pt" height="106.93pt" viewBox="0 0 350.49 106.93">
-<!-- figure s23-polar-rotate-about from figs/S23/s23-polar-rotate-about.py; fig:polar-rotate-about -->
-<metadata id="m3-figure">{"name": "s23-polar-rotate-about", "source": "figs/S23/s23-polar-rotate-about.py", "function": "", "labels": ["fig:polar-rotate-about"], "sha256": "04f0b11ecae0d16b05eecab96b7d91abd30aa02b9122b9c1344bef13ba0eef00"}</metadata>
+<!-- figure s23-polar-rotate-about from figs/S23/s23-polar-rotate-about.py, function tikz; fig:polar-rotate-about -->
+<metadata id="m3-figure">{"name": "s23-polar-rotate-about", "source": "figs/S23/s23-polar-rotate-about.py", "function": "tikz", "labels": ["fig:polar-rotate-about"], "sha256": "cb04acc6aaeafdee887b35b4a667c95b7326f6267663f3518d6481e43a8c7b83", "alt": "Ba hình nhỏ trong mặt phẳng phức. (a), dời c về 0: mũi tên từ c đến z được dời về 0 và kết thúc tại z trừ c. (b), quay quanh 0: mũi tên này quay góc pi trên 2 đến i nhân ngoặc z trừ c. (c), dời 0 về c: mũi tên đã quay xuất phát từ c và kết thúc tại c cộng i nhân ngoặc z trừ c, vuông góc với mũi tên từ c đến z."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

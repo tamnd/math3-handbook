@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.8pt" height="150.04pt" viewBox="0 0 321.8 150.04">
 <!-- figure t1-oly-zsigmondy from figs/T1/t1-oly-zsigmondy.py, function plot; fig:oly-zsigmondy -->
-<metadata id="m3-figure">{"name": "t1-oly-zsigmondy", "source": "figs/T1/t1-oly-zsigmondy.py", "function": "plot", "labels": ["fig:oly-zsigmondy"], "sha256": "fb46ba0cd65919921100f4369141a21229996ae13c175516c29c57248b5c95ca", "alt": "Dots for n from 2 to 24, at the height log base 10 of each primitive prime factor of 2 to the n minus 1. There are one to three dots per n, from 3 at n = 2 up to 178481 at n = 23. The column at n = 6 is empty and marked. A dashed line, log of n plus 1, stays below all dots."}</metadata>
+<metadata id="m3-figure">{"name": "t1-oly-zsigmondy", "source": "figs/T1/t1-oly-zsigmondy.py", "function": "plot", "labels": ["fig:oly-zsigmondy"], "sha256": "7d9876805c47b1e24f7ee7dd0fa4224e2e1aeda730957beb9230d4ed068e7be7", "alt": "Dots for n from 2 to 24, at the height log base 10 of each primitive prime factor of 2 to the n minus 1. There are one or two dots per n; the lowest is 3 at n = 2 and the highest 524287 at n = 19. The column at n = 6 is empty and marked. A dashed line, log of n plus 1, passes through the lowest dots, and no dot lies below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

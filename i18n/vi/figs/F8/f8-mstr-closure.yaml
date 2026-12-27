@@ -1,0 +1,6 @@
+# The labels of figs/F8/f8-mstr-closure.py in Vietnamese.
+'(a)~an infinite set': '(a)~một tập vô hạn'
+'(b)~a space over $\mathbb{F}_3$': '(b)~một không gian trên $\mathbb{F}_3$'
+'(c)~the chain $(\mathbb{Z}, S)$': '(c)~xích $(\mathbb{Z}, S)$'
+alt:
+  f8-mstr-closure: "Ba phần, mỗi phần có hai điểm đặc a và b. Trái: một đám tám điểm, trong đó chỉ có a và b được tô màu. Giữa: một hình bình hành với chín điểm tô màu xếp thành ba hàng, mỗi hàng ba điểm, trong đó có 0, a và b, và ba điểm không tô màu ở ngoài hình bình hành. Phải: một xích thẳng đứng gồm sáu điểm với các mũi tên hướng lên, tất cả được tô màu, trong đó có a và b, và có các dấu chấm ở phía trên và phía dưới."

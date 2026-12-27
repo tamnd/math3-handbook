@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-taub-division.py in Vietnamese.
+alt:
+  n23-taub-division: "Đường cong nét đậm có độ cao 2 tại 0, đi xuống ở cả hai phía và luôn nằm trên 0. Đường cong nét mảnh thấp hơn tại 0, và bằng 0 ở ngoài đoạn từ -A đến A. Phía dưới trục có chín tam giác bằng nhau, với các tâm cách đều nhau từ -A đến A. Mỗi tam giác bắt đầu tại tâm của tam giác ngay trước nó."

@@ -8,6 +8,8 @@ cos(2 pi k/8) + i sin(2 pi k/8) and that w^8 = 1, up to 1e-12.
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -87,7 +89,14 @@ S = 1.8
 N = 8
 
 
-def tikz() -> str:
+ALT = ("Eight dots at equal distances on the unit circle, joined by eight curved arrows counterclockwise: 1, "
+       "omega, omega squared equals i, omega cubed, omega to the power 4 equals minus 1, omega to the power 5, "
+       "omega to the power 6 equals minus i and omega to the power 7, and back to 1. The angle from 1 to omega is "
+       "marked 2 pi over 8.")
+
+
+@figure("s23-unity-powers", alt=ALT)
+def tikz(_canvas) -> str:
     w = complex(math.cos(2 * math.pi / N), math.sin(2 * math.pi / N))
     pts = [1 + 0j]
     for _ in range(N):

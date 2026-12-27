@@ -7,6 +7,8 @@ x^4 - 3x^2 - 4 = 0, whose real roots are x = 2 and x = -2.
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -143,7 +145,13 @@ def arc(v, a, b, r=0.6, dx=0.0, col="ink!70", text=None, d=0.32, opt="constr"):
 S = 0.6
 
 
-def tikz() -> str:
+ALT = ("Axes x and y with two curves of two branches each. The curve x squared minus y squared equals 3 opens to "
+       "the left and to the right. The curve xy equals 2 lies in the upper right and the lower left. They meet at "
+       "two marked points, (2, 1) and (minus 2, minus 1).")
+
+
+@figure("s23-cx-sqrt-curves", alt=ALT)
+def tikz(_canvas) -> str:
     assert (2 + 1j) ** 2 == 3 + 4j and (-2 - 1j) ** 2 == 3 + 4j
     t2 = [(3 + s * 5) / 2 for s in (1, -1)]  # x^2 from x^4 - 3x^2 - 4 = 0
     assert t2 == [4.0, -1.0]

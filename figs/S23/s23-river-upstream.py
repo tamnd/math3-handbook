@@ -6,6 +6,8 @@ length 3, to the right; h + c points straight across, with length sqrt(16 - 9) =
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -15,7 +17,13 @@ STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0
 SPEED, CURRENT, S = 4.0, 3.0, 0.9
 
 
-def tikz() -> str:
+ALT = ("A river between two level banks that flows to the right. From the point P on the lower bank the arrow h "
+       "goes across up to the left. A dashed arrow c goes from its end to the right along the upper bank. The "
+       "coloured arrow h plus c goes from P straight across.")
+
+
+@figure("s23-river-upstream", alt=ALT)
+def tikz(_canvas) -> str:
     up = math.sqrt(SPEED ** 2 - CURRENT ** 2)
     H = (-CURRENT * S, up * S)
     T = (H[0] + CURRENT * S, H[1])

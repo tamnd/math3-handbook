@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.9pt" height="158.01pt" viewBox="0 0 310.9 158.01">
-<!-- figure n23-smby-cutoffs from figs/N23/n23-smby-cutoffs.py, function cutoffs; no label -->
-<metadata id="m3-figure">{"name": "n23-smby-cutoffs", "source": "figs/N23/n23-smby-cutoffs.py", "function": "cutoffs", "labels": [], "sha256": "a2452ba6887f7cd7a392493fb8b5dc49cea51ca961387e20215abd19b826733e", "alt": "Bốn đường cong bắt đầu ở độ cao 1. Đường cong của Riesz đi xuống đến 0 tại t = 1 với một tiếp tuyến thẳng đứng, rồi giữ nguyên ở 0. Đường cong của Abel đi xuống nhanh. Đường cong của Lambert nằm phía trên đường cong của Abel và đi xuống chậm hơn. Đường cong của Riemann tiếp xúc với trục tại pi và 2 pi, và có các sóng nhỏ giữa hai điểm này."}</metadata>
+<!-- figure n23-smby-cutoffs from figs/N23/n23-smby-cutoffs.py, function cutoffs; fig:smby-cutoffs -->
+<metadata id="m3-figure">{"name": "n23-smby-cutoffs", "source": "figs/N23/n23-smby-cutoffs.py", "function": "cutoffs", "labels": ["fig:smby-cutoffs"], "sha256": "a2452ba6887f7cd7a392493fb8b5dc49cea51ca961387e20215abd19b826733e", "alt": "Bốn đường cong bắt đầu ở độ cao 1. Đường cong của Riesz đi xuống đến 0 tại t = 1 với một tiếp tuyến thẳng đứng, rồi giữ nguyên ở 0. Đường cong của Abel đi xuống nhanh. Đường cong của Lambert nằm phía trên đường cong của Abel và đi xuống chậm hơn. Đường cong của Riemann tiếp xúc với trục tại pi và 2 pi, và có các sóng nhỏ giữa hai điểm này."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

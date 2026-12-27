@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.14pt" height="153.93pt" viewBox="0 0 300.14 153.93">
-<!-- figure s23-plane-turn from figs/S23/s23-plane-turn.py; fig:plane-turn -->
-<metadata id="m3-figure">{"name": "s23-plane-turn", "source": "figs/S23/s23-plane-turn.py", "function": "", "labels": ["fig:plane-turn"], "sha256": "c7b6f697a0bf407961dcc5fffe4b29e83c974fe3d79065417cf4f0728ed9f64a"}</metadata>
+<!-- figure s23-plane-turn from figs/S23/s23-plane-turn.py, function tikz; fig:plane-turn -->
+<metadata id="m3-figure">{"name": "s23-plane-turn", "source": "figs/S23/s23-plane-turn.py", "function": "tikz", "labels": ["fig:plane-turn"], "sha256": "8a553a57e401099484edf56bdec0dba2706dbdd4c3a80de4465b37b1fbe4f4eb", "alt": "Bên trái, (a), z và iz: mũi tên z bằng a cộng bi, a sang phải và b lên trên, và mũi tên iz bằng âm b cộng ai, b sang trái và a lên trên, tạo thành góc vuông tại 0. Bên phải, (b), bốn phần tư vòng: một ngôi nhà nhỏ tô màu H đứng thẳng, và các mũi tên cong dẫn ngược chiều kim đồng hồ quanh 0 đến iH, đến âm H lộn ngược, đến âm iH và trở về H."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

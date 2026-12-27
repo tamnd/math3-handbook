@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Vito Volterra published his theory in four notes in 1896. The first one starts from the inversion of an integral with a continuous kernel that is not 0 on the diagonal. It turns the equation of the first kind into one of the second kind, as in @thm:volt-first-kind. Then it solves this equation with the iterated kernels and their sum. The second note treats kernels with the factor $(x - y)^{-\lambda}$, $0 < \lambda < 1$, and the last two let the kernel vanish at a point of the diagonal. A paper of 1897 continues them [@volterra1897]. Hermann Brunner describes these papers. He takes the name "Volterra integral equation of the first kind" from Traian Lalesco, in 1908 [@brunner2017].
+Vito Volterra published his theory in four notes in 1896. The first one starts from the inversion of an integral with a continuous kernel that is not 0 on the diagonal. It turns the equation of the first kind into one of the second kind, as in @thm:volt-first-kind. Then it solves this equation with the iterated kernels and their sum. The second note treats kernels with the factor $(x - y)^{-\lambda}$, $0 < \lambda < 1$, and the last two let the kernel vanish at a point of the diagonal. A paper of 1897 continues them [@volterra1897]. Hermann Brunner describes these papers. He traces the name "Volterra integral equation of the first kind" to a work of Traian Lalesco of 1908 [@brunner2017].
 
 Gösta Mittag-Leffler presented the function $E_\alpha(x)$ as new in a note of 1903. Einar Hille and Jacob Tamarkin found in 1930 that it solves the equation with the kernel $(t - s)^{\beta - 1}$ [@gorenflomainardi1997].
 

@@ -1,0 +1,12 @@
+key: takeuti1987
+type: book
+authors: [Gaisi Takeuti]
+title: Proof Theory
+edition: 2
+publisher: North-Holland
+series: Studies in Logic and the Foundations of Mathematics
+volume: 81
+year: 1987
+isbn: 0-444-87943-9
+open: false
+note: A textbook of the sequent calculus. The first chapter has first-order logic, with cut elimination, the midsequent theorem and interpolation by the method of Maehara. The second has the consistency of Peano arithmetic.

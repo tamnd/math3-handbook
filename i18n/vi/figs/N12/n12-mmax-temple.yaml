@@ -2,3 +2,5 @@
 '$\log_{10} \text{distance}$': '$\log_{10} \text{khoảng cách}$'
 '(a)~the two bounds': '(a)~hai cận'
 '(b)~their distances from $\mu_1$': '(b)~khoảng cách của chúng tới $\mu_1$'
+alt:
+  n12-mmax-temple: 'Hai phần. Bên trái: theo n từ 4 đến 30, các cận trên giảm từ 1.071 và các cận dưới tăng từ 0.904, với một bước lùi tại n = 8, cả hai tiến sát tới một đường nét đứt ở 1.0604 khi n = 20. Bên phải: lôgarit của hai khoảng cách tới trị riêng theo n từ 4 đến 60; cả hai giảm gần như theo đường thẳng, khoảng cách của cận trên giảm nhanh hơn, còn khoảng cách của cận dưới xuống khoảng 1e-11 tại n = 60.'

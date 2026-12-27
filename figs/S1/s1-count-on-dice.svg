@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="307.99pt" height="78.86pt" viewBox="0 0 307.99 78.86">
-<!-- figure s1-count-on-dice from figs/S1/s1-count-on-dice.py; fig:count-on-dice -->
-<metadata id="m3-figure">{"name": "s1-count-on-dice", "source": "figs/S1/s1-count-on-dice.py", "function": "", "labels": ["fig:count-on-dice"], "sha256": "205fa9cb610edabc39e068c50f9f0752f0c6773b1a3af0b4ac68e4aa9278a79e"}</metadata>
+<!-- figure s1-count-on-dice from figs/S1/s1-count-on-dice.py, function tikz; fig:count-on-dice -->
+<metadata id="m3-figure">{"name": "s1-count-on-dice", "source": "figs/S1/s1-count-on-dice.py", "function": "tikz", "labels": ["fig:count-on-dice"], "sha256": "2836dc43f32e2ecbbf47e0c84f96f91e1f31fe49cfe991291f3cec9512b402ab", "alt": "Left, (a): two dice with a plus sign between them, one with 5 pips and one with 3 pips. Right, (b): a cup turned over with the number 5 on it, and beside it 3 white counters with the numbers 6, 7 and 8 above them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.41pt" height="114.12pt" viewBox="0 0 349.41 114.12">
-<!-- figure s23-line-same-line from figs/S23/s23-line-same-line.py; fig:line-same-line -->
-<metadata id="m3-figure">{"name": "s23-line-same-line", "source": "figs/S23/s23-line-same-line.py", "function": "", "labels": ["fig:line-same-line"], "sha256": "38067825e0a30cd2cd8fb54022df54dd82c9f32ee2b5e8b92970eb6b139817dc"}</metadata>
+<!-- figure s23-line-same-line from figs/S23/s23-line-same-line.py, function tikz; fig:line-same-line -->
+<metadata id="m3-figure">{"name": "s23-line-same-line", "source": "figs/S23/s23-line-same-line.py", "function": "tikz", "labels": ["fig:line-same-line"], "sha256": "3b96ca71ef0d576248692a46e5d4f0873b95d70ca5d939f9a1c42139909879af", "alt": "Cùng một đường thẳng đi lên, vẽ hai lần. Bên trái, (a), qua A, theo d: các điểm t bằng âm 1, 0, 1, 2 và 3 cách đều nhau, t bằng 0 tại A, và mũi tên d chỉ lên về bên phải. Bên phải, (b), qua B, theo e bằng âm 2d: các điểm s bằng 1, 1 phần 2, 0 và âm 1 phần 2, s bằng 0 tại B, và mũi tên e dài gấp đôi d và chỉ xuống về bên trái."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

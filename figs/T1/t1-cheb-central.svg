@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.74pt" height="136.37pt" viewBox="0 0 342.74 136.37">
 <!-- figure t1-cheb-central from figs/T1/t1-cheb-central.py, function plot; fig:cheb-central -->
-<metadata id="m3-figure">{"name": "t1-cheb-central", "source": "figs/T1/t1-cheb-central.py", "function": "plot", "labels": ["fig:cheb-central"], "sha256": "de1af4327ee6f000ad67c8632b5c42edddaa830b2358dfdcc622026e5c93e597", "alt": "A bar chart over the primes up to 60. The bar at p has height log of the power of p in C(60, 30). All bars stay below a dashed line at log 60. The bar at 2 is tallest (2 to the 4th); the primes 23 and 29 between 20 and 30 have no bar, in a shaded band; the primes from 31 to 59 all have bars of height log p."}</metadata>
+<metadata id="m3-figure">{"name": "t1-cheb-central", "source": "figs/T1/t1-cheb-central.py", "function": "plot", "labels": ["fig:cheb-central"], "sha256": "f3140562495bf00bd75e715b996ec95b4026c18de99df6bc84e6080eac8c2b99", "alt": "A bar chart over the primes up to 60. The bar at p has height log of the power of p in C(60, 30). All bars stay below a dashed line at log 60. The bar at 2 stands for 2 to the 4th. The primes 3, 5 and 13 have no bar, and neither have 23 and 29, the two primes in the shaded band from 20 to 30; the primes from 31 to 59 all have bars of height log p."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

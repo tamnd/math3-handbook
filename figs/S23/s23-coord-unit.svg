@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.92pt" height="186.5pt" viewBox="0 0 258.92 186.5">
-<!-- figure s23-coord-unit from figs/S23/s23-coord-unit.py; fig:coord-unit -->
-<metadata id="m3-figure">{"name": "s23-coord-unit", "source": "figs/S23/s23-coord-unit.py", "function": "", "labels": ["fig:coord-unit"], "sha256": "67cc9fcb5fc95a6baaa083744dd221819dd68dfad9d7b24200f7ae01964f2bbe"}</metadata>
+<!-- figure s23-coord-unit from figs/S23/s23-coord-unit.py, function tikz; fig:coord-unit -->
+<metadata id="m3-figure">{"name": "s23-coord-unit", "source": "figs/S23/s23-coord-unit.py", "function": "tikz", "labels": ["fig:coord-unit"], "sha256": "308bb078a0180f8a343735c7ed6f9c97c696ed18a495c19c13b73856c130f8e9", "alt": "Axes x and y with a circle of radius 1 about O. Two long arrows go from O to (4, 3) and to (minus 1, 2). On each of them a short coloured arrow ends on the circle, marked (0.8, 0.6) and 1 over the square root of 5, times (minus 1, 2)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208.27pt" height="74.16pt" viewBox="0 0 208.27 74.16">
-<!-- figure s11-for-area-rect from figs/S11/s11-for-area-rect.py; fig:for-area-rect -->
-<metadata id="m3-figure">{"name": "s11-for-area-rect", "source": "figs/S11/s11-for-area-rect.py", "function": "", "labels": ["fig:for-area-rect"], "sha256": "5f60c5027ee6c7c070055e47eb75a228a85dc76a1b12e587871a9cd008d41fa6"}</metadata>
+<!-- figure s11-for-area-rect from figs/S11/s11-for-area-rect.py, function tikz; fig:for-area-rect -->
+<metadata id="m3-figure">{"name": "s11-for-area-rect", "source": "figs/S11/s11-for-area-rect.py", "function": "tikz", "labels": ["fig:for-area-rect"], "sha256": "67b441d1e00294e8edfaacbcfd03d4d24d554611a82c1d4ef2d491ec3b3e2816", "alt": "A rectangle cut into 4 rows of 6 squares. Its length above is marked l equals 6, and its width at the side is marked w with a question mark. Beside it stands A equals 24, and w equals A over l, which is 24 over 6, equals 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

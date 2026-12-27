@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.51pt" height="82.34pt" viewBox="0 0 276.51 82.34">
-<!-- figure s11-let-trick-table from figs/S11/s11-let-trick-table.py; fig:let-trick-table -->
-<metadata id="m3-figure">{"name": "s11-let-trick-table", "source": "figs/S11/s11-let-trick-table.py", "function": "", "labels": ["fig:let-trick-table"], "sha256": "cdd4a38faba4f0fbb1be331fa18692c933566a2681d01c4745b6fbe3cc6a687f"}</metadata>
+<!-- figure s11-let-trick-table from figs/S11/s11-let-trick-table.py, function tikz; fig:let-trick-table -->
+<metadata id="m3-figure">{"name": "s11-let-trick-table", "source": "figs/S11/s11-let-trick-table.py", "function": "tikz", "labels": ["fig:let-trick-table"], "sha256": "ae65aa480c5277f66a140c2f57611dcd8abf64f7f7c00896f62d68c6f591e117", "alt": "A table with the starting numbers 1, 4, 7, 10, 25 and 100 and one row for each step: double it, add 6, halve it, take away the start. For 100 the rows give 200, 206, 103 and 3. The last row is tinted and has 3 in every column."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

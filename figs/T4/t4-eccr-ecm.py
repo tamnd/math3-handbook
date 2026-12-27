@@ -76,10 +76,10 @@ def order(p):
 
 assert order(599) == 640 and order(761) == 777
 
-ALT = ("Two rows of three boxes: 2!P = (14, 455786), 3!P = (179685, 427131), 4!P = (67658, 34840), "
-       "5!P = (129563, 249834), 6!P = (422839, 402728) and 7!P = (70028, 403526). A third row of three boxes "
-       "joined by arrows, labelled 8!P = 8(7!P): the denominators of the three doublings, 351213, 364189 and "
-       "315074. The last box is filled and reads gcd(315074, 455839) = 599.")
+ALT = ("Two rows of three boxes: 2!P = (14, 455786), 3!P = (179685, 427131), 4!P = (67658, 34840), 5!P = (129563, "
+       "249834), 6!P = (422839, 402728) and 7!P = (70028, 403526). A third row of three boxes joined by arrows, "
+       "labelled 8!P = 8(7!P): the denominators of the three doublings, 351213, 364189 and 315074. The last box is "
+       "filled and reads gcd(315074, n) = 599.")
 
 
 @figure("t4-eccr-ecm", size=(FULL, 1.95), aspect="equal", alt=ALT)

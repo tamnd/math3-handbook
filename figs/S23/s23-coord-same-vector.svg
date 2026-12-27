@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="209.08pt" height="170.05pt" viewBox="0 0 209.08 170.05">
-<!-- figure s23-coord-same-vector from figs/S23/s23-coord-same-vector.py; fig:coord-same-vector -->
-<metadata id="m3-figure">{"name": "s23-coord-same-vector", "source": "figs/S23/s23-coord-same-vector.py", "function": "", "labels": ["fig:coord-same-vector"], "sha256": "8319e86872b55f51e1def7ee97506c0bff257825cea93616d39d5e492595cc89"}</metadata>
+<!-- figure s23-coord-same-vector from figs/S23/s23-coord-same-vector.py, function tikz; fig:coord-same-vector -->
+<metadata id="m3-figure">{"name": "s23-coord-same-vector", "source": "figs/S23/s23-coord-same-vector.py", "function": "tikz", "labels": ["fig:coord-same-vector"], "sha256": "9d5bdc1b1643e67ff05f7d7934850d8d97523e89b066ffd59732f5b824c80e06", "alt": "Axes x and y on a grid with four parallel arrows of the same length, each 3 right and 1 up. The coloured one goes from O to the point (3, 1). Another goes from (1, 2) to (4, 3). The other two start at other places on the grid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

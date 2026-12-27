@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.97pt" height="108.01pt" viewBox="0 0 381.97 108.01">
-<!-- figure s1-day-timeline from figs/S1/s1-day-timeline.py; fig:day-timeline -->
-<metadata id="m3-figure">{"name": "s1-day-timeline", "source": "figs/S1/s1-day-timeline.py", "function": "", "labels": ["fig:day-timeline"], "sha256": "c9f3bfe9e9701dc5493d4e4d7ccd6d12f32aa554a2164702514d652c5f23c09d"}</metadata>
+<!-- figure s1-day-timeline from figs/S1/s1-day-timeline.py, function tikz; fig:day-timeline -->
+<metadata id="m3-figure">{"name": "s1-day-timeline", "source": "figs/S1/s1-day-timeline.py", "function": "tikz", "labels": ["fig:day-timeline"], "sha256": "29a307028e70e53289fc796e78f431f3c6dc3077ad669b5ae09cfc12afe478b2", "alt": "Một đường có mũi tên đi từ sớm hơn đến muộn hơn, phía trên có năm chiếc đồng hồ: thức dậy lúc 7 giờ, đi học lúc 8 giờ, ăn trưa lúc 12 giờ, chơi lúc 4 giờ và đi ngủ lúc 8 giờ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

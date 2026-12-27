@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="145.17pt" height="141.46pt" viewBox="0 0 145.17 141.46">
-<!-- figure s1-sign-opens from figs/S1/s1-sign-opens.py; fig:sign-opens -->
-<metadata id="m3-figure">{"name": "s1-sign-opens", "source": "figs/S1/s1-sign-opens.py", "function": "", "labels": ["fig:sign-opens"], "sha256": "8031f32089aecf0c73c559b7d832695aa454ce4a8da0923c5ca986259ce2dc2a"}</metadata>
+<!-- figure s1-sign-opens from figs/S1/s1-sign-opens.py, function tikz; fig:sign-opens -->
+<metadata id="m3-figure">{"name": "s1-sign-opens", "source": "figs/S1/s1-sign-opens.py", "function": "tikz", "labels": ["fig:sign-opens"], "sha256": "6772bde459fade5bd14ab5152423544bef579172f6a69fe103d64d422a8d6989", "alt": "A tower of 9 cubes on the left and a tower of 2 cubes on the right. Between them stands a large sign: its open side is as high as the tower of 9, and its point touches the tower of 2. Under it stands 9 is greater than 2, written with the sign."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

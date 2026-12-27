@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="309.66pt" height="155.52pt" viewBox="0 0 309.66 155.52">
-<!-- figure s1-things-to-have from figs/S1/s1-things-to-have.py; fig:things-to-have -->
-<metadata id="m3-figure">{"name": "s1-things-to-have", "source": "figs/S1/s1-things-to-have.py", "function": "", "labels": ["fig:things-to-have"], "sha256": "c7e4b77b0491a588faef11503396a8dacb928c29f26374e28d233e886e515c5c"}</metadata>
+<!-- figure s1-things-to-have from figs/S1/s1-things-to-have.py, function tikz; fig:things-to-have -->
+<metadata id="m3-figure">{"name": "s1-things-to-have", "source": "figs/S1/s1-things-to-have.py", "function": "tikz", "labels": ["fig:things-to-have"], "sha256": "ceb2e9cce5a66e708135e2b9dcdd9d714a9e846014786121cbb9d153d2e70560", "alt": "Six kinds of things with their names: counters in a dish, sticks with one bundle of ten, an empty ten frame, a die, paper clips, and a pencil and paper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Định lý Zsigmondy
 source: content/T1-elementary-number-theory/12-olympiad-methods/04-oly-zsigmondy.md
-source_hash: "5b5b44a7"
+source_hash: "0aeb9359"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Cho $a > b \geq 1$ là các số nguyên nguyên tố cùng nhau và $n \geq 2$.
 Bang chứng minh trường hợp $b = 1$ năm 1886 [@bang1886], và Zsigmondy chứng minh trường hợp tổng quát năm 1892 [@zsigmondy1892]. Kết quả này thường được gọi là **định lý Zsigmondy**. Trường hợp $n = 2$ là một ngoại lệ vì $a^2 - b^2 = (a - b)(a + b)$, và khi $a + b$ là một lũy thừa của 2 thì mọi ước nguyên tố đều đã chia hết $a - b$. Chẳng hạn $3^2 - 1 = 8$. Trường hợp $2^6 - 1$ là trường hợp trong dãy ở trên. @fig:oly-zsigmondy cho thấy các ước nguyên tố nguyên thủy của $2^n - 1$ với $n \leq 24$.
 
 ::: figure fig:oly-zsigmondy {fig=t1-oly-zsigmondy width=0.85}
-Các ước nguyên tố nguyên thủy $p$ của $2^n - 1$ với $2 \leq n \leq 24$, vẽ theo $\log_{10} p$. Mọi $n$ đều có ít nhất một ước, trừ $n = 6$. Tất cả đều nằm trên đường nét đứt $p = n + 1$, vì $p \equiv 1 \pmod n$. Với $n = 11$ chúng là 23 và 89, và với $n = 23$ chúng là 47 và 178481.
+Các ước nguyên tố nguyên thủy $p$ của $2^n - 1$ với $2 \leq n \leq 24$, vẽ theo $\log_{10} p$. Mọi $n$ đều có ít nhất một ước, trừ $n = 6$. Không điểm nào nằm phía dưới đường nét đứt $p = n + 1$, vì $p \equiv 1 \pmod n$. Với $n = 11$ chúng là 23 và 89, và với $n = 23$ chúng là 47 và 178481.
 :::
 
 ## Một chứng minh cho $a \geq 3$

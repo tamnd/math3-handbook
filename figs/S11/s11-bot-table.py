@@ -4,10 +4,18 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11_bot import *
 
+from mhb.figlib import figure  # noqa: E402
+
 XS = list(range(0, 7))
 
 
-def tikz() -> str:
+ALT = ("A table for the weeks x from 0 to 6. The row of Ana, 3x plus 4, reads 4, 7, 10, 13, 16, 19, 22. The row of "
+       "Ben, x plus 10, reads 10, 11, 12, 13, 14, 15, 16. The row Ana minus Ben reads minus 6, minus 4, minus 2, "
+       "0, 2, 4, 6. The column of week 3 is tinted.")
+
+
+@figure("s11-bot-table", alt=ALT)
+def tikz(_canvas) -> str:
     ana = [3 * x + 4 for x in XS]
     ben = [x + 10 for x in XS]
     diff = [p - q for p, q in zip(ana, ben)]

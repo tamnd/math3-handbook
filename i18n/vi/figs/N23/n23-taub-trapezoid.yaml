@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-taub-trapezoid.py in Vietnamese.
+alt:
+  n23-taub-trapezoid: "Ba đồ thị trên trục từ -2r đến 2r. Tam giác nét chấm có chiều cao 1 và đáy từ -r đến r. Tam giác nét đứt có chiều cao 2 và đáy từ -2r đến 2r. Hình thang nét liền có độ cao 1 giữa -r và r, rồi đi xuống theo hai đoạn thẳng đến 0 tại -2r và 2r. Hai đoạn thẳng này nằm trên hai cạnh bên của tam giác nét đứt."

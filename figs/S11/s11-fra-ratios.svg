@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="147.84pt" height="104.48pt" viewBox="0 0 147.84 104.48">
-<!-- figure s11-fra-ratios from figs/S11/s11-fra-ratios.py; fig:fra-ratios -->
-<metadata id="m3-figure">{"name": "s11-fra-ratios", "source": "figs/S11/s11-fra-ratios.py", "function": "", "labels": ["fig:fra-ratios"], "sha256": "a5a44f6b9315e924673a8f6db1d942cba97dc6cf00f50fb7ae489dce4ffbfc82"}</metadata>
+<!-- figure s11-fra-ratios from figs/S11/s11-fra-ratios.py, function tikz; fig:fra-ratios -->
+<metadata id="m3-figure">{"name": "s11-fra-ratios", "source": "figs/S11/s11-fra-ratios.py", "function": "tikz", "labels": ["fig:fra-ratios"], "sha256": "28db0f0276d2b065c4e1d9c6e89e9ecd6b43edf7c7877695d3851ae530b14169", "alt": "Three rectangles, one inside the other, with the same lower left corner: 3 wide and 2 high, 6 wide and 4 high, 9 wide and 6 high. A dashed line from that corner passes through the opposite corners of all three. The fractions 2 over 3, 4 over 6 and 6 over 9 stand beside these corners."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

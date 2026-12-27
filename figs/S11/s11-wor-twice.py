@@ -6,13 +6,21 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from _s11_wor import *
 
+from mhb.figlib import figure  # noqa: E402
+
 GIVE = 10
 T = 2 * GIVE
 S = 0.13
 NAMEW = 0.9
 
 
-def tikz() -> str:
+ALT = ("Left, (a), before: the bar of Sam is two parts t, and the bar of Tia is one part t. Right, (b), Sam gives "
+       "10: the bar of Sam is t and 10 with a dashed empty piece at the end, and an arrow goes from this piece to "
+       "a new part 10 at the end of the bar of Tia; both bars are now t and 10.")
+
+
+@figure("s11-wor-twice", alt=ALT)
+def tikz(_canvas) -> str:
     assert 2 * T - GIVE == T + GIVE
     a = ""
     c, end = bar(NAMEW, 0.9, [(T, "t", "x"), (T, "t", "x")], scale=S)

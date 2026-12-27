@@ -1,7 +1,7 @@
 ---
 title: "Cận Cramér-Rao cho nhiều tham số"
 source: content/P7-mathematical-statistics/03-unbiased-estimation/05-unbi-cramer-rao.md
-source_hash: "449276fd"
+source_hash: "6429a0b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Với $N(\mu, \sigma^2)$, hàm điểm theo $\mu$ là một hàm lẻ của $x -
 
 ::: example ex:unbi-gamma (Tham số hình dạng và tham số tỉ lệ của một phân phối gamma)
 Phân phối gamma với tham số hình dạng $a > 0$ và tham số tỉ lệ $b > 0$ có mật độ $\frac{x^{a - 1} e^{-x/b}}{\Gamma(a) \, b^a}$ với $x > 0$. Mô hình là một họ mũ theo các tham số $a$ và $-\frac1b$, nên nó thỏa mãn các điều kiện thông tin (@ex:unbi-expfam-information và @prop:unbi-information-rules). Các hàm điểm là $s_a = \ln \frac xb - (\ln \Gamma)'(a)$ và $s_b = \frac{x}{b^2} - \frac ab$. Với $v = (\ln \Gamma)''$, hàm trigamma,
-$$ I(a, b) = \begin{pmatrix} v(a) & \frac1b \\ \frac1b & \frac{a}{b^2} \end{pmatrix} , \qquad I_{11 \cdot 2} = v(a) - \frac{1}{b} \cdot \frac{b^2}{a} \cdot \frac1b = v(a) - \frac1a . $$ {#eq:unbi-gamma}
+$$ I(a, b) = \begin{pmatrix} v(a) & \frac1b \\ \frac1b & \frac{a}{b^2} \end{pmatrix} , \quad I_{11 \cdot 2} = v(a) - \frac{1}{b} \cdot \frac{b^2}{a} \cdot \frac1b = v(a) - \frac1a . $$ {#eq:unbi-gamma}
 Ở đây $\operatorname{Var} s_a$ là đạo hàm cấp hai của $A$ theo $a$, và $\operatorname{Var} s_b = \frac{ab^2}{b^4}$. Theo @lem:unbi-interchange, đạo hàm $b$ của $E \, X = ab$ theo $a$ là $E(X s_a)$, nên $E \, s_a s_b = \frac{b}{b^2}$.
 
 | $a$ | $v(a)$ | $v(a) - \frac1a$ | hệ số cho phương sai |

@@ -10,16 +10,16 @@ In @ex:tuni-by-hand the corner was whole because the determinant was $-1$. The r
 A **totally unimodular matrix** is a matrix for which the determinant of each square submatrix is $0$, $1$ or $-1$.
 :::
 
-A square submatrix is given by some rows and as many columns, which need not be next to each other. @fig:tuni-minors shows three of them. The submatrices with one row are the entries. So all entries of a totally unimodular matrix are $0$, $1$ or $-1$.
+A square submatrix is given by some rows and as many columns, which need not be next to each other. @fig:tuni-minors shows four of them. The submatrices with one row are the entries. So all entries of a totally unimodular matrix are $0$, $1$ or $-1$.
 
 ::: figure fig:tuni-minors {fig=c7-tuni-minors width=0.95}
-Three submatrices of the same matrix. On the left, the rows and columns 1, 2, 3 have the determinant $-2$, so the matrix is not totally unimodular. In the middle and on the right there are submatrices with the determinants $1$ and $0$.
+Four submatrices of the same matrix, with the determinants $1$, $0$, $-1$ and $-2$. The last one has the rows and columns 1, 2, 3, and it shows that the matrix is not totally unimodular.
 :::
 
 ::: example ex:tuni-triangle-matrix (The triangle)
 Let a triangle have the vertices 1, 2, 3 and the edges 12, 13, 23. The matrix with a row for each vertex and a column for each edge is
 $$ B = \begin{pmatrix} 1 & 1 & 0 \\ 1 & 0 & 1 \\ 0 & 1 & 1 \end{pmatrix}, \qquad \det B = 1 \cdot (0 - 1) - 1 \cdot (1 - 0) + 0 = -2 . $$
-All smaller submatrices have determinants $0, 1, -1$. The whole matrix is the submatrix on the left of the figure. The equations $Bz = (1, 1, 1)$ have the solution $(\frac12, \frac12, \frac12)$.
+All smaller submatrices have determinants $0, 1, -1$. The matrix $B$ is the submatrix (d) of the figure. The equations $Bz = (1, 1, 1)$ have the solution $(\frac12, \frac12, \frac12)$.
 :::
 
 A test by the definition is a loop over all square submatrices:
@@ -42,7 +42,7 @@ return true, nil, nil
 
 An $m \times n$ matrix with $m \le n$ can have more than $2^m$ of them, so this is only for small matrices. For the same reason we want rules that make new totally unimodular matrices from known ones.
 
-::: lemma lem:tuni-operations (Operations that keep the property) {lean="none: Mathlib has these facts as Matrix.IsTotallyUnimodular.transpose, .submatrix, .reindex and Matrix.fromRows_one_isTotallyUnimodular_iff"}
+::: lemma lem:tuni-operations (Operations that keep the property) {lean="none: Mathlib has most of these facts, as Matrix.IsTotallyUnimodular.transpose, .submatrix, .reindex and Matrix.fromRows_one_isTotallyUnimodular_iff"}
 Let $A$ be totally unimodular. Then each of the following matrices is totally unimodular too:
 
 1. the transpose of $A$, and $A$ after a permutation of its rows or its columns;

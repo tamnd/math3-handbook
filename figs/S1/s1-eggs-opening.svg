@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.89pt" height="151.1pt" viewBox="0 0 295.89 151.1">
-<!-- figure s1-eggs-opening from figs/S1/s1-eggs-opening.py; fig:eggs-opening -->
-<metadata id="m3-figure">{"name": "s1-eggs-opening", "source": "figs/S1/s1-eggs-opening.py", "function": "", "labels": ["fig:eggs-opening"], "sha256": "6837f6ee69040d060a9728db713d357b73a6c96c4b531e15fcf779de51de3c84"}</metadata>
+<!-- figure s1-eggs-opening from figs/S1/s1-eggs-opening.py, function tikz; fig:eggs-opening -->
+<metadata id="m3-figure">{"name": "s1-eggs-opening", "source": "figs/S1/s1-eggs-opening.py", "function": "tikz", "labels": ["fig:eggs-opening"], "sha256": "668f0ce3abdc1ad309989962b554ee135ccca8ab1f7a363a915cde4f32c2c913", "alt": "An egg box with two rows of five places. All 5 places of the top row and the first place of the bottom row hold an egg. Ben stands beside the box with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

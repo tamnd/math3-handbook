@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 CELL = 0.85
@@ -19,7 +21,12 @@ def centre(n):
     return (c + 0.5) * CELL, -(r + 0.5) * CELL
 
 
-def tikz() -> str:
+ALT = ("The first seven rows of the hundred chart, from 1 to 70. The cells of 34, 44 and 54, one under the other, "
+       "are tinted, and an arrow goes down from 34 to 44 and from 44 to 54.")
+
+
+@figure("s1-add-ten-chart", alt=ALT)
+def tikz(_canvas) -> str:
     o = hundred_chart(0, 0, CELL, fill={n: "accent!25" for n in PATH}, rows=7, size="\\normalsize")
     for a, b in zip(PATH, PATH[1:]):
         assert b == a + 10 and (a - 1) % 10 == (b - 1) % 10

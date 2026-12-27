@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="154.05pt" height="114.9pt" viewBox="0 0 154.05 114.9">
-<!-- figure s23-fta-quadratic from figs/S23/s23-fta-quadratic.py; fig:fta-quadratic -->
-<metadata id="m3-figure">{"name": "s23-fta-quadratic", "source": "figs/S23/s23-fta-quadratic.py", "function": "", "labels": ["fig:fta-quadratic"], "sha256": "e8bf59739332db13e2241ec31ec43a49acd6fa6c1b078019eda00b19bb367388"}</metadata>
+<!-- figure s23-fta-quadratic from figs/S23/s23-fta-quadratic.py, function tikz; fig:fta-quadratic -->
+<metadata id="m3-figure">{"name": "s23-fta-quadratic", "source": "figs/S23/s23-fta-quadratic.py", "function": "tikz", "labels": ["fig:fta-quadratic"], "sha256": "d87e1e66fe06778fef242df7682a14514263dcfc1b385da5f3e35305cd404916", "alt": "A complex plane with the two dots 2 plus i and minus i. A dashed segment joins them and passes through the open dot 1 on the real axis, in the middle of the segment."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

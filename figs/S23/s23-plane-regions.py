@@ -6,6 +6,8 @@ out of each region with abs() and .real of Python complex numbers before it shad
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -142,7 +144,14 @@ def arc(v, a, b, r=0.6, dx=0.0, col="ink!70", text=None, d=0.32, opt="constr"):
 S = 0.55
 
 
-def tikz() -> str:
+ALT = ("Three tinted regions of the complex plane. (a), the modulus of z minus 1 minus i is at most 1: a disc with "
+       "the centre 1 plus i and a solid edge. (b), the modulus of z is from 1 to 2: a ring about 0 with solid "
+       "edges. (c), the real part of z is greater than 1: the half-plane to the right of a dashed vertical line at "
+       "1.")
+
+
+@figure("s23-plane-regions", alt=ALT)
+def tikz(_canvas) -> str:
     out = [STYLE]
     inside = lambda z: abs(z - 1 - 1j) <= 1
     assert inside(1 + 1j) and inside(2 + 1j) and not inside(0j) and not inside(2 + 2j)

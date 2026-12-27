@@ -8,13 +8,20 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 N = 5
 STEP = 0.95
 
 
-def tikz() -> str:
+ALT = ("Left, (a): 5 apples, none crossed out, and under them 5 minus 0 equals 5. Right, (b): 5 apples, all "
+       "crossed out, and under them 5 minus 5 equals 0.")
+
+
+@figure("s1-subtract-zero", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     for i, k in enumerate((0, N)):
         x0 = i * 6.4

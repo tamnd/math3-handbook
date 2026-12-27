@@ -1,2 +1,4 @@
 # The labels of figs/S11/s11-bal-take-away.py in Vietnamese.
 '(a) $2x + 3 = 9$, take away $3$': '(a) $2x + 3 = 9$, bớt $3$'
+alt:
+  s11-bal-take-away: 'Bên trái, (a): một chiếc cân thăng bằng có 2 hộp x và 3 ô vuông trên đĩa bên trái, 9 ô vuông trên đĩa bên phải; mỗi đĩa có 3 ô vuông bị gạch chéo. Bên phải, (b): một chiếc cân thăng bằng có 2 hộp x trên đĩa bên trái và 6 ô vuông trên đĩa bên phải.'

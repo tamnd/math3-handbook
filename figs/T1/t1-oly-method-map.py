@@ -29,8 +29,8 @@ assert all(USES.values()) and all(set(u) <= set(METHODS) for u in USES.values())
 assert all(any(m in u for u in USES.values()) for m in METHODS)
 
 ALT = ("A grid with twelve rows, the IMO problems 1964/1 to 2007/5, and eight columns: orders, LTE, Vieta, "
-       "Zsigmondy, modulus, size, Fermat and CRT. Filled squares mark the methods each problem uses. Orders and LTE "
-       "fill the most cells, and every row has one to three filled squares.")
+       "Zsigmondy, modulus, size, Fermat and CRT. Filled squares mark the methods each problem uses. The column of "
+       "orders has the most filled squares, five, and every row has one to three filled squares.")
 
 
 @figure("t1-oly-method-map", size=(FULL * 0.8, 3.0), aspect="auto", alt=ALT)

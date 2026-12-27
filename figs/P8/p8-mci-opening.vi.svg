@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.29pt" height="122.43pt" viewBox="0 0 374.29 122.43">
 <!-- figure p8-mci-opening from figs/P8/p8-mci-opening.py, function opening; fig:mci-opening -->
-<metadata id="m3-figure">{"name": "p8-mci-opening", "source": "figs/P8/p8-mci-opening.py", "function": "opening", "labels": ["fig:mci-opening"], "sha256": "cf3134d4139ac19362b84b028b145de1d521a628bc4c34f8bdaa40f03ffd2549", "alt": "Two panels with ellipses around the origin and a small dotted unit circle. (a) A long thin ellipse along the horizontal axis and an equal dashed one along the diagonal. (b) Two long thin ellipses between these two directions, with nearly the same direction, where the dashed one is a little longer and thinner."}</metadata>
+<metadata id="m3-figure">{"name": "p8-mci-opening", "source": "figs/P8/p8-mci-opening.py", "function": "opening", "labels": ["fig:mci-opening"], "sha256": "cf3134d4139ac19362b84b028b145de1d521a628bc4c34f8bdaa40f03ffd2549", "alt": "Hai phần với các elip quanh gốc tọa độ và một đường tròn đơn vị nhỏ nét chấm. (a) Một elip dài và mảnh dọc theo trục ngang và một elip nét đứt bằng nó dọc theo đường chéo. (b) Hai elip dài và mảnh nằm giữa hai hướng này, có hướng gần như nhau, trong đó elip nét đứt dài hơn và mảnh hơn một chút."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

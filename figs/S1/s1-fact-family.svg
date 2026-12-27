@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="213.37pt" height="97.59pt" viewBox="0 0 213.37 97.59">
-<!-- figure s1-fact-family from figs/S1/s1-fact-family.py; fig:fact-family -->
-<metadata id="m3-figure">{"name": "s1-fact-family", "source": "figs/S1/s1-fact-family.py", "function": "", "labels": ["fig:fact-family"], "sha256": "5ce83bdd198c10174a3161642706b1dd6d87bac076c9dd661f333e0788aee749"}</metadata>
+<!-- figure s1-fact-family from figs/S1/s1-fact-family.py, function tikz; fig:fact-family -->
+<metadata id="m3-figure">{"name": "s1-fact-family", "source": "figs/S1/s1-fact-family.py", "function": "tikz", "labels": ["fig:fact-family"], "sha256": "f650ca7fce1b517c762aa5003d7948433f7dd5c91154436749a1242778650626", "alt": "A number bond with 7 at the top, joined to 3 and 4 below. Beside it four number sentences: 3 plus 4 equals 7, 4 plus 3 equals 7, 7 minus 3 equals 4 and 7 minus 4 equals 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

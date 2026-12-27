@@ -1,3 +1,5 @@
 # The labels of figs/S23/s23-dot-tails.py in Vietnamese.
 '(a) tails together: right': '(a) chung điểm đầu: đúng'
 '(b) head to tail: wrong': '(b) nối đuôi nhau: sai'
+alt:
+  s23-dot-tails: 'Cùng một tam giác ABC vẽ hai lần. Bên trái, (a), chung điểm đầu, đúng: các mũi tên đi từ B đến A và từ B đến C, và góc giữa chúng là góc B của tam giác. Bên phải, (b), nối đuôi nhau, sai: các mũi tên đi từ A đến B và từ B đến C; mũi tên đầu được kéo dài bằng một đường nét đứt, và góc được đánh dấu ở ngoài tam giác là 180 độ trừ góc B.'

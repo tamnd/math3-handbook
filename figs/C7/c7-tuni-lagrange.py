@@ -42,7 +42,7 @@ for i in range(5):
                 best = total if best is None else min(best, total)
 assert best == F(394, 5)
 
-ALT = ("A plane with the price from 0 to 5 and the bound from 55 to 85. Nineteen thin lines. The thick upper border goes from (0, 78) to (1/4, 76.75), "
+ALT = ("A plane with the price from 0 to 5 and the bound from 55 to 85. Eleven thin lines. The thick upper border goes from (0, 78) to (1/4, 76.75), "
        "then down to a filled dot at (3, 74), then up to (5, 80). A dashed horizontal line at 78.8 has the label relaxation, and a dotted "
        "horizontal line at 65 has the label best.")
 

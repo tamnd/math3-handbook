@@ -1,3 +1,5 @@
 # The labels of figs/C9/c9-owfn-one-way.py in Vietnamese.
 'square a number': 'bình phương một số'
 'find a square root': 'tìm một căn bậc hai'
+alt:
+  c9-owfn-one-way: "Hai đường cong theo số bit của N, từ 128 đến 4096; trục tung là lôgarit cơ số 2 của chi phí. Đường nét liền cho phép bình phương nằm trong khoảng từ 15 đến 25. Đường nét đứt cho phép khai căn bậc hai, bằng phương pháp sàng trường số, tăng từ khoảng 34 lên 156, và đi qua 86.8 ở 1024 bit và 116.9 ở 2048 bit."

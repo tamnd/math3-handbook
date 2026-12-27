@@ -33,9 +33,9 @@ while t != 1:
     assert x * x % P == A * t % P
 assert [r[:3] for r in ROWS] == [(2, 9, 4), (35, 40, 2), (28, 1, 1)] and 28 * 28 % P == A
 
-ALT = ("A table with three rows, the start and two rounds, and columns b, x, t, the order of t, and c. Start: x is 2, "
-       "t is 9 of order 4, c is 38. Round 1: b is 38, x is 35, t is 40 of order 2, c is 9. Round 2: b is 9, x is 28, "
-       "t is 1 of order 1. An arrow points to the answer 28, whose square is 5 modulo 41.")
+ALT = ("A table with three rows, the start and two rounds, and columns b, x, t, the order of t, and c. Start: x is "
+       "2, t is 9 of order 4, c is 38. Round 1: b is 38, x is 35, t is 40 of order 2, c is 9. Round 2: b is 9, x is "
+       "28, t is 1 of order 1. The answer 28 is framed, and beside it stands that its square is 5 modulo 41.")
 
 
 @figure("t1-qres-tonelli", size=(FULL, 1.5), alt=ALT)

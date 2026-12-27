@@ -141,6 +141,8 @@ def arc(v, a, b, r=0.6, dx=0.0, col="ink!70", text=None, d=0.32, opt="constr"):
 
 from fractions import Fraction
 
+from mhb.figlib import figure  # noqa: E402
+
 S = 0.62
 
 
@@ -154,7 +156,13 @@ def smallest(x):
     return "Z" if x < 0 else "N"
 
 
-def tikz() -> str:
+ALT = ("Five boxes, one inside the other. The inmost box N holds 3 and 0. Around it Z adds minus 2, Q adds one "
+       "half and minus 3 quarters, and R adds the square root of 2 and pi. The outer box C is tinted and adds i, 2 "
+       "plus 3i and minus one half i.")
+
+
+@figure("s23-cx-sets", alt=ALT)
+def tikz(_canvas) -> str:
     samples = {"N": [(3, "$3$"), (0, "$0$")],
                "Z": [(-2, "$-2$")],
                "Q": [(Fraction(1, 2), r"$\tfrac{1}{2}$"), (Fraction(-3, 4), r"$-\tfrac{3}{4}$")],

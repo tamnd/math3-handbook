@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.6pt" height="38.4pt" viewBox="0 0 283.6 38.4">
-<!-- figure s11-for-speed-table from figs/S11/s11-for-speed-table.py; fig:for-speed-table -->
-<metadata id="m3-figure">{"name": "s11-for-speed-table", "source": "figs/S11/s11-for-speed-table.py", "function": "", "labels": ["fig:for-speed-table"], "sha256": "4f9273c67b4a57d093610929497d56994f785a83f8d3c736187dc0c01056963d"}</metadata>
+<!-- figure s11-for-speed-table from figs/S11/s11-for-speed-table.py, function tikz; fig:for-speed-table -->
+<metadata id="m3-figure">{"name": "s11-for-speed-table", "source": "figs/S11/s11-for-speed-table.py", "function": "tikz", "labels": ["fig:for-speed-table"], "sha256": "170e3822c9c05ae46f617126560596578689d5b6ec9f03b6bd52832d4e4aa532", "alt": "A table with two rows. The speeds v are 120, 60, 40, 30, 20, 10, 1 and 0. The times t under them are 1, 2, 3, 4, 6, 12, 120, and the word none under the speed 0; that last column is tinted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

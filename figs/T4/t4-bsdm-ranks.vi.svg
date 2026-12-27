@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.88pt" height="169.27pt" viewBox="0 0 297.88 169.27">
 <!-- figure t4-bsdm-ranks from figs/T4/t4-bsdm-ranks.py, function ranks; fig:bsdm-ranks -->
-<metadata id="m3-figure">{"name": "t4-bsdm-ranks", "source": "figs/T4/t4-bsdm-ranks.py", "function": "ranks", "labels": ["fig:bsdm-ranks"], "sha256": "a58954394d3f019907dbfbe8844dbe33c12967463a5d49e0cbafc1bedf39139f", "alt": "A bar chart of the analytic ranks of 192 isogeny classes of conductor below 1000. The bar for rank 0 has height 75, the bar for rank 1 has height 106 and the bar for rank 2 has height 11. A note by the rank 2 bar lists its conductors, from 389 to 997."}</metadata>
+<metadata id="m3-figure">{"name": "t4-bsdm-ranks", "source": "figs/T4/t4-bsdm-ranks.py", "function": "ranks", "labels": ["fig:bsdm-ranks"], "sha256": "1332df5a9281a0939961b34d4e97d7b3bb25a628375fed763a069e36deb372d7", "alt": "A bar chart of the analytic ranks of 192 isogeny classes of conductor below 1000. The bar for rank 0 has height 75, the bar for rank 1 has height 106 and the bar for rank 2 has height 11. A note over the rank 2 bar says that its conductors run from 389 to 997."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

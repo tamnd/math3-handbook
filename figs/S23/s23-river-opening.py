@@ -6,6 +6,8 @@ script checks that its distance from P is sqrt(4^2 + 3^2) = 5.
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -17,7 +19,13 @@ CURRENT = 3.0    # km/h, the speed of the river
 S = 0.9          # cm of the picture for 1 km
 
 
-def tikz() -> str:
+ALT = ("A river between two level banks; small arrows show that the water flows to the right. From the point P on "
+       "the lower bank an arrow 4 goes straight across. A dashed arrow 3 goes on along the upper bank to the point "
+       "Q. The coloured arrow from P to Q has the length 5.")
+
+
+@figure("s23-river-opening", alt=ALT)
+def tikz(_canvas) -> str:
     a, c = ACROSS * S, CURRENT * S
     total = math.hypot(ACROSS, CURRENT)
     assert abs(total - 5.0) < 1e-12

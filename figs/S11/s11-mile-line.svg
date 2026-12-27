@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="229.32pt" height="22.19pt" viewBox="0 0 229.32 22.19">
-<!-- figure s11-mile-line from figs/S11/s11-mile-line.py; fig:s11-mile-line -->
-<metadata id="m3-figure">{"name": "s11-mile-line", "source": "figs/S11/s11-mile-line.py", "function": "", "labels": ["fig:s11-mile-line"], "sha256": "23bcaab19a0cec1ae2a083f77ba284c37860e9be2939f067ebccb470ec8f9742"}</metadata>
+<!-- figure s11-mile-line from figs/S11/s11-mile-line.py, function tikz; fig:s11-mile-line -->
+<metadata id="m3-figure">{"name": "s11-mile-line", "source": "figs/S11/s11-mile-line.py", "function": "tikz", "labels": ["fig:s11-mile-line"], "sha256": "26ef894c283b3e10aebf66528d99e744d74730e4df96e462f9f1ab98e8e7cda5", "alt": "A number line from minus 4 to 5 with a closed dot at 2 and a thick ray from this dot to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

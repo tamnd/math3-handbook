@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="235.9pt" height="120.94pt" viewBox="0 0 235.9 120.94">
-<!-- figure s23-dot-tails from figs/S23/s23-dot-tails.py; fig:dot-tails -->
-<metadata id="m3-figure">{"name": "s23-dot-tails", "source": "figs/S23/s23-dot-tails.py", "function": "", "labels": ["fig:dot-tails"], "sha256": "16845d8e1a1bb1f5d775d2532671e30162352e9db5c97004a38ba0dbe66f8d79"}</metadata>
+<!-- figure s23-dot-tails from figs/S23/s23-dot-tails.py, function tikz; fig:dot-tails -->
+<metadata id="m3-figure">{"name": "s23-dot-tails", "source": "figs/S23/s23-dot-tails.py", "function": "tikz", "labels": ["fig:dot-tails"], "sha256": "ef0347309da15ab24837a2a8f04015d8a1663c82b3db7a62c8e8c40f152b6fad", "alt": "The same triangle ABC twice. Left, (a), tails together, right: arrows go from B to A and from B to C, and the angle between them is the angle B of the triangle. Right, (b), head to tail, wrong: arrows go from A to B and from B to C; the first is prolonged by a dashed line, and the marked angle outside the triangle is 180 degrees minus the angle B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

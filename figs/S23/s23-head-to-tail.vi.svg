@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.34pt" height="126.35pt" viewBox="0 0 368.34 126.35">
-<!-- figure s23-head-to-tail from figs/S23/s23-head-to-tail.py; fig:head-to-tail -->
-<metadata id="m3-figure">{"name": "s23-head-to-tail", "source": "figs/S23/s23-head-to-tail.py", "function": "", "labels": ["fig:head-to-tail"], "sha256": "c857796dc01c55cc67b2e00318cb17d58328175b8ca085452a67fa03cca54a09"}</metadata>
+<!-- figure s23-head-to-tail from figs/S23/s23-head-to-tail.py, function tikz; fig:head-to-tail -->
+<metadata id="m3-figure">{"name": "s23-head-to-tail", "source": "figs/S23/s23-head-to-tail.py", "function": "tikz", "labels": ["fig:head-to-tail"], "sha256": "9017208400039033ab374da68ec134c0412ee1fb6a9ac0fbbef5b597259664c4", "alt": "Ba hình nhỏ. (a), hai vectơ: hai mũi tên u và v đứng rời nhau. (b), v từ điểm cuối của u: u đi từ O đến A, và v đi tiếp từ A đến B. (c), tổng: cùng đường đi đó, và một mũi tên tô màu u cộng v đi thẳng từ O đến B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

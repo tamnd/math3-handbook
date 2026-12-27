@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="509.15pt" height="136.04pt" viewBox="0 0 509.15 136.04">
-<!-- figure s11-how-opening from figs/S11/s11-how-opening.py; fig:how-opening -->
-<metadata id="m3-figure">{"name": "s11-how-opening", "source": "figs/S11/s11-how-opening.py", "function": "", "labels": ["fig:how-opening"], "sha256": "cac407a2470fdae6f665833265cccb9c760d47ff4fe9a510f5f0914dd690317e"}</metadata>
+<!-- figure s11-how-opening from figs/S11/s11-how-opening.py, function tikz; fig:how-opening -->
+<metadata id="m3-figure">{"name": "s11-how-opening", "source": "figs/S11/s11-how-opening.py", "function": "tikz", "labels": ["fig:how-opening"], "sha256": "f1b97201198bba6802d55c429727642dc442e7b6791a38f6497675b40108f387", "alt": "Three balances. (a), one number: 2 boxes x and 3 squares against 5 squares, level. (b), never: 2 boxes x and 3 squares against 2 boxes x and 5 squares, and the right pan hangs lower. (c), every number: 2 boxes x and 6 squares on each pan, level, with the labels 2 times the bracket x plus 3, and 2x plus 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

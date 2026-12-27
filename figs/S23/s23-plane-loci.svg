@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="264.89pt" height="134.52pt" viewBox="0 0 264.89 134.52">
-<!-- figure s23-plane-loci from figs/S23/s23-plane-loci.py; fig:plane-loci -->
-<metadata id="m3-figure">{"name": "s23-plane-loci", "source": "figs/S23/s23-plane-loci.py", "function": "", "labels": ["fig:plane-loci"], "sha256": "45c5af4fccb2231e953534199c713779829d27459097e8e68b15853be8758d85"}</metadata>
+<!-- figure s23-plane-loci from figs/S23/s23-plane-loci.py, function tikz; fig:plane-loci -->
+<metadata id="m3-figure">{"name": "s23-plane-loci", "source": "figs/S23/s23-plane-loci.py", "function": "tikz", "labels": ["fig:plane-loci"], "sha256": "1e1736d5c0a5a473c73a5690c36ff42a04ce576c424619dd211b15f8887c2edb", "alt": "Left, (a), the modulus of z minus 2 equals the modulus of z minus 2i: the line y equals x crosses the dashed segment from 2 to 2i at a right angle, and a point z of the line is joined to 2 and to 2i. Right, (b), the modulus of z minus 3 equals 2 times the modulus of z: a circle with the centre minus 1, and a point z of the circle is joined to 0 and to 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

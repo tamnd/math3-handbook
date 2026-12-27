@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="143.77pt" height="128.14pt" viewBox="0 0 143.77 128.14">
-<!-- figure s23-space-face-diagonals from figs/S23/s23-space-face-diagonals.py; fig:space-face-diagonals -->
-<metadata id="m3-figure">{"name": "s23-space-face-diagonals", "source": "figs/S23/s23-space-face-diagonals.py", "function": "", "labels": ["fig:space-face-diagonals"], "sha256": "e7423498bc7aec05629e3ab62308d46500c3a9ac26a06a02b109a2e7852822f1"}</metadata>
+<!-- figure s23-space-face-diagonals from figs/S23/s23-space-face-diagonals.py, function tikz; fig:space-face-diagonals -->
+<metadata id="m3-figure">{"name": "s23-space-face-diagonals", "source": "figs/S23/s23-space-face-diagonals.py", "function": "tikz", "labels": ["fig:space-face-diagonals"], "sha256": "dafecac1c6ed65f402c4660d71f061d10b820c2c23b860c2e85456369839a99c", "alt": "A cube with a corner V at the top front. Two coloured segments go from V across the two front faces down to the corners A and B, and the angle between them is marked 60 degrees. The triangle AVB is tinted, and its third side AB is dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

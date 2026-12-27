@@ -1,0 +1,12 @@
+key: dinur2007
+type: article
+authors: [Irit Dinur]
+title: "The PCP theorem by gap amplification"
+journal: Journal of the ACM
+volume: 54
+number: 3
+year: 2007
+pages: 12
+doi: 10.1145/1236457.1236459
+open: false
+note: "A combinatorial proof of the PCP theorem: a transformation of constraint graphs that doubles the unsat value, by powering on expanders and composition with an assignment tester. Also builds short proofs for SAT that are checked with a constant number of queries."

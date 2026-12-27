@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/P7-mathematical-statistics/02-decision-theory/solutions.md
-source_hash: "1cac4e99"
+source_hash: "ace9c03d"
 translator: agent
 reviewed_by: ""
 ---
@@ -114,7 +114,7 @@ Cho $a < 0$ và $c = \frac{b}{1 - a}$. Khi đó $(a - 1) \theta + b = -(1 - a)(\
 
 ::: solution exr:dcsn-quantile
 Cho $q$ là một $\alpha$-phân vị của phân phối hậu nghiệm $\Pi$: $\Pi(\theta \le q) \ge \alpha$ và $\Pi(\theta \ge q) \ge 1 - \alpha$. Mọi tổn thất hậu nghiệm đều hữu hạn, vì $\Pi$ có trung bình. Cho $a > q$. Hiệu $L(\theta, a) - L(\theta, q)$ là $(1 - \alpha)(a - q)$ với $\theta \le q$. Với $\theta > q$, nó ít nhất là $-\alpha (a - q)$: khi $q < \theta < a$ nó là $(a - \theta) - \alpha (a - q)$, và khi $\theta \ge a$ nó là $-\alpha(a - q)$. Vậy
-$$ \rho(a) - \rho(q) \ge (a - q) \big( (1 - \alpha) \, \Pi(\theta \le q) - \alpha \, \Pi(\theta > q) \big) = (a - q) \big( \Pi(\theta \le q) - \alpha \big) \ge 0 . $$
+$$ \begin{aligned} \rho(a) - \rho(q) &\ge (a - q) \big( (1 - \alpha) \, \Pi(\theta \le q) - \alpha \, \Pi(\theta > q) \big) \\ &= (a - q) \big( \Pi(\theta \le q) - \alpha \big) \ge 0 . \end{aligned} $$
 Với $a < q$, lập luận như trên với hai phía đổi chỗ cho nhau, ta được $\rho(a) - \rho(q) \ge (q - a) \big( \Pi(\theta \ge q) - (1 - \alpha) \big) \ge 0$.
 :::
 

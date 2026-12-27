@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="78.34pt" height="131.09pt" viewBox="0 0 78.34 131.09">
-<!-- figure s11-bot-candles from figs/S11/s11-bot-candles.py; fig:bot-candles -->
-<metadata id="m3-figure">{"name": "s11-bot-candles", "source": "figs/S11/s11-bot-candles.py", "function": "", "labels": ["fig:bot-candles"], "sha256": "a86beadcb485bfca8eeaf87487245d88c61a17e97d4261d889312cb5a477d788"}</metadata>
+<!-- figure s11-bot-candles from figs/S11/s11-bot-candles.py, function tikz; fig:bot-candles -->
+<metadata id="m3-figure">{"name": "s11-bot-candles", "source": "figs/S11/s11-bot-candles.py", "function": "tikz", "labels": ["fig:bot-candles"], "sha256": "32294afdd7d68740f2252ab1331e03ceff34357a6af7c2d035b9d2ff72d82ca7", "alt": "Two burning candles side by side. The left candle is 30 cm tall and is marked minus 2 cm per hour. The right candle is 18 cm tall and is marked minus 1 cm per hour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

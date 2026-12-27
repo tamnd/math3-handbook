@@ -6,6 +6,8 @@ When theta = 2 pi/n, the arrows 1, z, ..., z^(n-1) head to tail close up into a 
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -96,7 +98,13 @@ S = 0.75
 SHIFT = 5.2
 
 
-def tikz() -> str:
+ALT = ("Two closed paths of arrows, head to tail, that start and end at 0; the first arrow is 1 and the second is "
+       "z. Left, (a), n equals 5: the five arrows form a regular pentagon. Right, (b), n equals 8: the eight "
+       "arrows form a regular octagon.")
+
+
+@figure("s23-moivre-closed-polygon", alt=ALT)
+def tikz(_canvas) -> str:
     out = [STYLE]
     for k, n in enumerate([5, 8]):
         dx = k * SHIFT

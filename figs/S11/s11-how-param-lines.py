@@ -5,6 +5,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from fractions import Fraction
 
+from mhb.figlib import figure  # noqa: E402
+
 SX, SY = 0.5, 0.32
 X0, X1, Y0, Y1 = -4, 7, -3, 9
 
@@ -24,7 +26,13 @@ def ticks_on_top(code: str) -> tuple[str, str]:
     return "".join(rest), "".join(ticks)
 
 
-def tikz() -> str:
+ALT = ("Lines through the origin for a equal to minus 2, 1, 2 and 3, and the level line y equals 6. They cross it "
+       "at dots above minus 3, 6, 3 and 2. The line for a equal to 0 lies on the x axis and does not cross the "
+       "level line.")
+
+
+@figure("s11-how-param-lines", alt=ALT)
+def tikz(_canvas) -> str:
     out, ticks = ticks_on_top(axes(X0, X1, Y0, Y1, SX, SY, xstep=1, ystep=1, xlabel_every=1, ylabel_every=2))
     out += line(0, 6, X0, X1, Y0, Y1, SX, SY, style="ink", label="y = 6", at=-1.4, pos="above")
     places = {-2: (-2.0, "below left"), 1: (5.0, "below right"), 2: (4.5, "above right"), 3: (3.0, "above left")}

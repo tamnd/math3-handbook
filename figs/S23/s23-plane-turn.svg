@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.14pt" height="153.83pt" viewBox="0 0 300.14 153.83">
-<!-- figure s23-plane-turn from figs/S23/s23-plane-turn.py; fig:plane-turn -->
-<metadata id="m3-figure">{"name": "s23-plane-turn", "source": "figs/S23/s23-plane-turn.py", "function": "", "labels": ["fig:plane-turn"], "sha256": "c7b6f697a0bf407961dcc5fffe4b29e83c974fe3d79065417cf4f0728ed9f64a"}</metadata>
+<!-- figure s23-plane-turn from figs/S23/s23-plane-turn.py, function tikz; fig:plane-turn -->
+<metadata id="m3-figure">{"name": "s23-plane-turn", "source": "figs/S23/s23-plane-turn.py", "function": "tikz", "labels": ["fig:plane-turn"], "sha256": "8a553a57e401099484edf56bdec0dba2706dbdd4c3a80de4465b37b1fbe4f4eb", "alt": "Left, (a), z and iz: the arrow z equals a plus bi, a to the right and b up, and the arrow iz equals minus b plus ai, b to the left and a up, make a right angle at 0. Right, (b), four quarter turns: a small tinted house H stands upright, and curved arrows lead counterclockwise about 0 to iH, to minus H upside down, to minus iH and back to H."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

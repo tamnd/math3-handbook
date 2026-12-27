@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="120.65pt" height="122.31pt" viewBox="0 0 120.65 122.31">
-<!-- figure s23-polar-arg-sum from figs/S23/s23-polar-arg-sum.py; fig:polar-arg-sum -->
-<metadata id="m3-figure">{"name": "s23-polar-arg-sum", "source": "figs/S23/s23-polar-arg-sum.py", "function": "", "labels": ["fig:polar-arg-sum"], "sha256": "da9755c4abf356ae5885ac293c45aa7d88a0ceb923068bc3a90a894ae49ebdc6"}</metadata>
+<!-- figure s23-polar-arg-sum from figs/S23/s23-polar-arg-sum.py, function tikz; fig:polar-arg-sum -->
+<metadata id="m3-figure">{"name": "s23-polar-arg-sum", "source": "figs/S23/s23-polar-arg-sum.py", "function": "tikz", "labels": ["fig:polar-arg-sum"], "sha256": "eab5f315fb6a4d609dccf4151eca35275a612bc279ed358d5e637c40f1a24597", "alt": "A complex plane with the arrow z equals w equals minus 1 plus i at the angle 3 pi over 4 and the arrow zw equals minus 2i straight down. Two turns from the positive real axis end at the arrow zw: a dashed one counterclockwise through 3 pi over 2, and a coloured one clockwise, minus pi over 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

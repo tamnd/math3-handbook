@@ -2,7 +2,7 @@
 title: "M-estimators and Z-estimators"
 ---
 
-Two of Newcomb's $66$ times for light lie far below the others (@fig:mzes-newcomb). They move the mean, but not the median. This chapter gives one theory for both estimates and for many others: each is a highest point or a zero of a mean.
+Two of Newcomb's $66$ times for light lie far below the others (@fig:mzes-newcomb). How far away they lie matters for the mean, but not for the median. This chapter gives one theory for both estimates and for many others: each is a highest point or a zero of a mean.
 
 ::: figure fig:mzes-newcomb {fig=p7-mzes-newcomb width=0.95 panels=2}
 Newcomb's times for light, in the units of the first section. (a) All $66$ values. (b) The $64$ values above $0$, with lines at the mean $26.21$ and the median $27$ of all values and at the mean $27.75$ of the $64$ values.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.48pt" height="137.45pt" viewBox="0 0 366.48 137.45">
 <!-- figure t8-dmet-strips from figs/T8/t8-dmet-strips.py, function plot; fig:dmet-strips -->
-<metadata id="m3-figure">{"name": "t8-dmet-strips", "source": "figs/T8/t8-dmet-strips.py", "function": "plot", "labels": ["fig:dmet-strips"], "sha256": "2ce1620bd8bcfd626c63feac71c5a79720b5105b30acd223de3e6059aaea3bbd", "alt": "Ba hình vuông. Trong hình thứ nhất, các dải đi xuống về bên phải phủ một phần tư diện tích. Trong hình thứ hai, các dải dốc hơn đi lên về bên phải phủ một phần tư. Hình thứ ba cho thấy đường viền của cả hai loại dải và, tô tối, các hình chữ nhật nhỏ ở chỗ chúng cắt nhau, chiếm một phần mười sáu diện tích."}</metadata>
+<metadata id="m3-figure">{"name": "t8-dmet-strips", "source": "figs/T8/t8-dmet-strips.py", "function": "plot", "labels": ["fig:dmet-strips"], "sha256": "fc1841e65d64cefaebf7433e63e6e2bba7cae2d264a854a97b45244cb23968e8", "alt": "Ba hình vuông. Trong hình thứ nhất, các dải đi xuống về bên phải phủ một phần tư diện tích. Trong hình thứ hai, các dải dốc hơn đi lên về bên phải phủ một phần tư. Hình thứ ba cho thấy cả hai loại dải, tô nhạt, và, tô tối, các hình chữ nhật nhỏ ở chỗ chúng cắt nhau, chiếm một phần mười sáu diện tích."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

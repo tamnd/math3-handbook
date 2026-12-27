@@ -7,6 +7,8 @@ complex numbers, checks the three symmetries and checks that the sides of the re
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -140,7 +142,13 @@ def arc(v, a, b, r=0.6, dx=0.0, col="ink!70", text=None, d=0.32, opt="constr"):
         out += "\n" + rf"\node[{col.split('!')[0]}] at {P(add(v, ((r + d) * math.cos(tm), (r + d) * math.sin(tm))), dx)} {{{text}}};"
     return out
 
-def tikz() -> str:
+ALT = ("Four arrows from 0 to the corners of a dashed rectangle in the complex plane: z equals 3 plus 2i at the "
+       "upper right, z bar equals 3 minus 2i at the lower right, minus z bar equals minus 3 plus 2i at the upper "
+       "left, and minus z equals minus 3 minus 2i at the lower left.")
+
+
+@figure("s23-plane-reflections", alt=ALT)
+def tikz(_canvas) -> str:
     z = 3 + 2j
     zs = [z, z.conjugate(), -z, -z.conjugate()]
     assert zs == [3 + 2j, 3 - 2j, -3 - 2j, -3 + 2j]

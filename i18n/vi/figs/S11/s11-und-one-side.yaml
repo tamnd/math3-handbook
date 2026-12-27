@@ -1,2 +1,4 @@
 # The labels of figs/S11/s11-und-one-side.py in Vietnamese.
 '(b) left pan only': '(b) chỉ đĩa trái'
+alt:
+  s11-und-one-side: 'Bên trái, (a), 3x cộng 5 bằng 20: một chiếc cân thăng bằng có 3 hộp x và 5 ô vuông trên đĩa bên trái, 20 ô vuông trên đĩa bên phải. Bên phải, (b), chỉ đĩa trái: 5 ô vuông trên đĩa bên trái bị gạch chéo, đĩa bên phải không đổi và thấp hơn, các nhãn là 15 và 20.'

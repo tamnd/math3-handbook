@@ -13,6 +13,8 @@ STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0
 
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # A fixed orthographic view of right-handed space with the z-axis up: the eye looks from azimuth AZ and
 # elevation EL. The x-axis comes toward the reader at the lower left, the y-axis goes to the right.
 AZ, EL = math.radians(38), math.radians(22)
@@ -103,7 +105,13 @@ def arc3(c, u, w, a0, a1, r, n=40):
 S = 3.0
 
 
-def tikz() -> str:
+ALT = ("A cube with a corner V at the top front. Two coloured segments go from V across the two front faces down "
+       "to the corners A and B, and the angle between them is marked 60 degrees. The triangle AVB is tinted, and "
+       "its third side AB is dashed.")
+
+
+@figure("s23-space-face-diagonals", alt=ALT)
+def tikz(_canvas) -> str:
     V, A, B = (1, 1, 1), (1, 0, 0), (0, 1, 0)
     u, v = sub3(A, V), sub3(B, V)
     assert abs(d3(u, v) / norm3(u) / norm3(v) - 0.5) < 1e-12

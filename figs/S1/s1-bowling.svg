@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.97pt" height="154.22pt" viewBox="0 0 329.97 154.22">
-<!-- figure s1-bowling from figs/S1/s1-bowling.py; fig:bowling -->
-<metadata id="m3-figure">{"name": "s1-bowling", "source": "figs/S1/s1-bowling.py", "function": "", "labels": ["fig:bowling"], "sha256": "dbf8e2e126bfe17ac8f4a02ee2d6c8185e654c430c5cac0a46118cade680b637"}</metadata>
+<!-- figure s1-bowling from figs/S1/s1-bowling.py, function tikz; fig:bowling -->
+<metadata id="m3-figure">{"name": "s1-bowling", "source": "figs/S1/s1-bowling.py", "function": "tikz", "labels": ["fig:bowling"], "sha256": "8bcdd722be123fff37a84a5b80ca35cdc7d4e2c42043604d8d204af2921905df", "alt": "A bowling lane. Six pins stand, 4 in the back row and 2 in the next row. Four dotted rings mark empty places, and 4 pins lie on the floor beside the ball."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 273 83 L 329.12 83 L 329.12 146 L 273 146 Z M 273 83 "/>

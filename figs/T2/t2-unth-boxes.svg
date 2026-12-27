@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.5pt" height="147.2pt" viewBox="0 0 283.5 147.2">
 <!-- figure t2-unth-boxes from figs/T2/t2-unth-boxes.py, function plot; fig:unth-boxes -->
-<metadata id="m3-figure">{"name": "t2-unth-boxes", "source": "figs/T2/t2-unth-boxes.py", "function": "plot", "labels": ["fig:unth-boxes"], "sha256": "c7a17b211ec270d090509d07644154d79255012498e4782ae6b5f65405f0b426", "alt": "A slanted pattern of dots around the origin and three rectangles with the same center and the same area. The first is nearly a square, the second is longer and lower, and the third is long and thin. Each rectangle contains a marked dot."}</metadata>
+<metadata id="m3-figure">{"name": "t2-unth-boxes", "source": "figs/T2/t2-unth-boxes.py", "function": "plot", "labels": ["fig:unth-boxes"], "sha256": "c12d00a361ec7bb4ea06f3f953d0e273ab163c5dd8ac0919028046d5892e932c", "alt": "A slanted pattern of dots around the origin and three rectangles with the same center and the same area. The first is higher than wide, the second is wider and lower, and the third is long and thin. Each rectangle contains a marked dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

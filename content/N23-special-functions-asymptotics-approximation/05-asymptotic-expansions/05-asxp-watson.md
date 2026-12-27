@@ -22,7 +22,7 @@ $$ \int_0^\infty e^{-zt} f(t) \, dt \sim \sum_{n=0}^{\infty} a_n \Gamma(\lambda_
 uniformly for $|\operatorname{Arg} z| \le \frac\pi2 - \delta$.
 :::
 
-This is **Watson's lemma**. The proof has two steps. Near 0 the error of the expansion @eq:asxp-watson-hypothesis is at most a power of $t$, and its integral is the error that we want. Away from 0 the factor $e^{-zt}$ is exponentially small.
+This is **Watson's lemma**. The proof has two steps. Near 0 the error of the expansion @eq:asxp-watson-hypothesis is at most a constant times a power of $t$, and its integral is the error that we want. Away from 0 the factor $e^{-zt}$ is exponentially small.
 
 ::: proof
 Fix $N \ge 0$ and let $r_N(t) = f(t) - \sum_{n<N} a_n t^{\lambda_n - 1}$. By @eq:asxp-laplace-power, the error after $N$ terms of @eq:asxp-watson is $\int_0^\infty e^{-zt} r_N(t) \, dt$. By hypothesis there are $K$ and $T > 0$ with $|r_N(t)| \le K t^{\lambda_N - 1}$ for $0 < t \le T$. Let $c' = c + 1$. Then

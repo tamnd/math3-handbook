@@ -8,12 +8,18 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 LAN, BEN = 4, 3
 
 
-def tikz() -> str:
+ALT = ("Lan stands beside a plate with 4 apples, and Ben stands beside a plate with 3 apples.")
+
+
+@figure("s1-plates-opening", alt=ALT)
+def tikz(_canvas) -> str:
     o = dish(2.9, 1.1, 2.0, 1.25) + dish(8.1, 1.1, 2.0, 1.25)
     lan = [(2.35 + c * 1.1, 0.7 + r * 0.95) for r in range(2) for c in range(2)]
     ben = [(7.55, 0.7), (8.65, 0.7), (8.1, 1.65)]

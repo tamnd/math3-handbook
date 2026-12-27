@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="145.22pt" height="139.27pt" viewBox="0 0 145.22 139.27">
-<!-- figure s23-polar-times-i from figs/S23/s23-polar-times-i.py; fig:polar-times-i -->
-<metadata id="m3-figure">{"name": "s23-polar-times-i", "source": "figs/S23/s23-polar-times-i.py", "function": "", "labels": ["fig:polar-times-i"], "sha256": "4d893aa9a6866e4115ca779d7c662b064a783105f2f34f18c22fc312724d75d3"}</metadata>
+<!-- figure s23-polar-times-i from figs/S23/s23-polar-times-i.py, function tikz; fig:polar-times-i -->
+<metadata id="m3-figure">{"name": "s23-polar-times-i", "source": "figs/S23/s23-polar-times-i.py", "function": "tikz", "labels": ["fig:polar-times-i"], "sha256": "6bdfccfef7238290b2d3246dae969681cf01299d9955c00dc6c08b8c8061a902", "alt": "Four arrows of the same length from 0 to a dashed circle: z, iz, i squared z and i cubed z. Each is at a right angle to the one before, and four curved arrows, the first marked pi over 2, lead counterclockwise from one to the next."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="200.44pt" height="93pt" viewBox="0 0 200.44 93">
-<!-- figure s11-wri-bar-parts from figs/S11/s11-wri-bar-parts.py; fig:wri-bar-parts -->
-<metadata id="m3-figure">{"name": "s11-wri-bar-parts", "source": "figs/S11/s11-wri-bar-parts.py", "function": "", "labels": ["fig:wri-bar-parts"], "sha256": "85e876eafba048ef62dc7d2c3a9d1f33cd02a5afd2faa3bfddea725498030281"}</metadata>
+<!-- figure s11-wri-bar-parts from figs/S11/s11-wri-bar-parts.py, function tikz; fig:wri-bar-parts -->
+<metadata id="m3-figure">{"name": "s11-wri-bar-parts", "source": "figs/S11/s11-wri-bar-parts.py", "function": "tikz", "labels": ["fig:wri-bar-parts"], "sha256": "10dbe2da2c8f5c07b2881a6969f24c8d0e045bbbdfc3234f7fcef1575e67a2ba", "alt": "Three bars. The bar of Ana is one part n. The bar of Ben is three parts n, 3n. The bar of Cara is one part n and a grey part 5, n plus 5. Below stands together: n plus 3n plus n plus 5 equals 5n plus 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

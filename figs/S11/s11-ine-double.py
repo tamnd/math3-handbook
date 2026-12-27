@@ -5,10 +5,18 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 LO, HI, U, X0 = -5, 6, 0.6, 2.8
 
 
-def tikz() -> str:
+ALT = ("Three number lines from minus 5 to 6. For x greater than minus 2: an open dot at minus 2 and a thick ray "
+       "to the right. For x at most 3: a closed dot at 3 and a thick ray to the left. For both together: a thick "
+       "segment from an open dot at minus 2 to a closed dot at 3.")
+
+
+@figure("s11-ine-double", alt=ALT)
+def tikz(_canvas) -> str:
     out = ""
     rows = [("x > -2", lambda y: ray(LO, HI, -2, False, True, y, U, X0)),
             ("x \\le 3", lambda y: ray(LO, HI, 3, True, False, y, U, X0)),

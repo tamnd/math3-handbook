@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="268.01pt" height="158.3pt" viewBox="0 0 268.01 158.3">
-<!-- figure s23-combination-grid from figs/S23/s23-combination-grid.py; fig:combination-grid -->
-<metadata id="m3-figure">{"name": "s23-combination-grid", "source": "figs/S23/s23-combination-grid.py", "function": "", "labels": ["fig:combination-grid"], "sha256": "1e18d258feacd489bca20bdf2d88d3f43d52ba130c906bb756dd11af7b55b212"}</metadata>
+<!-- figure s23-combination-grid from figs/S23/s23-combination-grid.py, function tikz; fig:combination-grid -->
+<metadata id="m3-figure">{"name": "s23-combination-grid", "source": "figs/S23/s23-combination-grid.py", "function": "tikz", "labels": ["fig:combination-grid"], "sha256": "d87673ac670f17bcde175f8b77fee8de5b9125985585e85b57da3b1448b54616", "alt": "A slanted grid made by the directions of two vectors u and v from the point O. A dashed path goes along 2u and then along 1.5 v, and the arrow w goes from O straight to its end. The parallelogram with the diagonal w is tinted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

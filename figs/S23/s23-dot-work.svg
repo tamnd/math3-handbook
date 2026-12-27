@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.52pt" height="83.88pt" viewBox="0 0 365.52 83.88">
-<!-- figure s23-dot-work from figs/S23/s23-dot-work.py; fig:dot-work -->
-<metadata id="m3-figure">{"name": "s23-dot-work", "source": "figs/S23/s23-dot-work.py", "function": "", "labels": ["fig:dot-work"], "sha256": "a1f8bc9b230ef784200ad09a43765b4201a3122a20cc92876cf82e74fc7044a2"}</metadata>
+<!-- figure s23-dot-work from figs/S23/s23-dot-work.py, function tikz; fig:dot-work -->
+<metadata id="m3-figure">{"name": "s23-dot-work", "source": "figs/S23/s23-dot-work.py", "function": "tikz", "labels": ["fig:dot-work"], "sha256": "11caa678abc1b3de71d0af1486c7be5b39e66151c5ecada409c0439da3a68e9b", "alt": "Three panels with a box on the ground, a force arrow F and an arrow d to the right. (a), along the move: F has the direction of d. (b), at an angle: F rises at the angle theta to d. (c), the part along d: below F a coloured arrow along d is marked with the length of F times cosine theta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

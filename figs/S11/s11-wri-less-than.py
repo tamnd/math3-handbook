@@ -5,6 +5,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 N = 8
 LO, HI, U = -4, 10, 0.55
 W = (HI - LO) * U
@@ -21,7 +23,13 @@ def panel(start, step, label):
     return out
 
 
-def tikz() -> str:
+ALT = ("Two number lines from minus 4 to 10. (a), n minus 5 equals 8 minus 5 equals 3: an arrow marked minus 5 "
+       "goes from the dot at 8 to the dot at 3. (b), 5 minus n equals 5 minus 8 equals minus 3: an arrow marked "
+       "minus 8 goes from the dot at 5 to the dot at minus 3.")
+
+
+@figure("s11-wri-less-than", alt=ALT)
+def tikz(_canvas) -> str:
     assert N - 5 == 3 and 5 - N == -3 and (N - 5) == -(5 - N)
     out = panel(N, 5, "$-5$")
     out += text(W / 2, -0.75, f"(a) $n - 5 = {N} - 5 = {N - 5}$", anchor="north")

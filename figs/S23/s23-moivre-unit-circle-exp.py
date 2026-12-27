@@ -7,6 +7,8 @@ points against cos and sin and that e^{i theta} e^{-i theta} = 1.
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -96,7 +98,14 @@ def polar(r, t):
 S = 2.0
 
 
-def tikz() -> str:
+ALT = ("A dashed unit circle in the complex plane. An arrow at the angle theta goes from 0 to the point e to the "
+       "power i theta equals cosine theta plus i sine theta. A vertical segment sine theta goes down from this "
+       "point to the real axis, where cosine theta is marked. A grey arrow goes to the mirror image below the "
+       "axis, e to the power minus i theta.")
+
+
+@figure("s23-moivre-unit-circle-exp", alt=ALT)
+def tikz(_canvas) -> str:
     t = math.radians(55)
     e, f = cmath.exp(1j * t), cmath.exp(-1j * t)
     assert close(e, polar(1, t)) and close(f, e.conjugate()) and close(e * f, 1)

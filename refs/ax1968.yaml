@@ -1,0 +1,11 @@
+key: ax1968
+type: article
+authors: [James Ax]
+title: The elementary theory of finite fields
+journal: Annals of Mathematics
+volume: 88
+year: 1968
+pages: 239-271
+doi: 10.2307/1970573
+open: false
+note: Gives axioms for the infinite models of the theory of all finite fields, and shows that this theory is decidable.

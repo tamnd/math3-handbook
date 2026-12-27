@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="144.21pt" height="138.18pt" viewBox="0 0 144.21 138.18">
-<!-- figure s23-space-cube-angle from figs/S23/s23-space-cube-angle.py; fig:space-cube-angle -->
-<metadata id="m3-figure">{"name": "s23-space-cube-angle", "source": "figs/S23/s23-space-cube-angle.py", "function": "", "labels": ["fig:space-cube-angle"], "sha256": "9da78d5ba9a6c4b969f287d4587e3f01c81f1536b3d77c5ff08b9ab0bcea7e70"}</metadata>
+<!-- figure s23-space-cube-angle from figs/S23/s23-space-cube-angle.py, function tikz; fig:space-cube-angle -->
+<metadata id="m3-figure">{"name": "s23-space-cube-angle", "source": "figs/S23/s23-space-cube-angle.py", "function": "tikz", "labels": ["fig:space-cube-angle"], "sha256": "2a603a78173734fc737879bb1ccba590acde8802babbcce14504952d8b07bed3", "alt": "A cube with the thick edge VW at the bottom front and the coloured segment from V to the opposite corner U at the top. The angle at V between them is marked 54.7 degrees. Hidden edges are dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

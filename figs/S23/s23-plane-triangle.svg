@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.12pt" height="109.69pt" viewBox="0 0 290.12 109.69">
-<!-- figure s23-plane-triangle from figs/S23/s23-plane-triangle.py; fig:plane-triangle -->
-<metadata id="m3-figure">{"name": "s23-plane-triangle", "source": "figs/S23/s23-plane-triangle.py", "function": "", "labels": ["fig:plane-triangle"], "sha256": "2b640562396af94821ee9cc3819bdce2c5beff55f89e9d9b35877d369a443f67"}</metadata>
+<!-- figure s23-plane-triangle from figs/S23/s23-plane-triangle.py, function tikz; fig:plane-triangle -->
+<metadata id="m3-figure">{"name": "s23-plane-triangle", "source": "figs/S23/s23-plane-triangle.py", "function": "tikz", "labels": ["fig:plane-triangle"], "sha256": "537a4d1bb150e77f4b8f52d849460397446a2e2fb194b8f66b1aae5d4549e222", "alt": "Two panels on grids with arrows head to tail. Left, (a), the modulus of z plus w is less than the modulus of z plus the modulus of w: the arrows z and w form a bend, and the coloured arrow z plus w closes the triangle. Right, (b), the two are equal: z and w point the same way in one line, and the arrow z plus w lies along them, drawn a little beside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

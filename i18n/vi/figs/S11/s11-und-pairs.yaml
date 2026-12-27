@@ -1,3 +1,5 @@
 # The labels of figs/S11/s11-und-pairs.py in Vietnamese.
 '(a) $+\,7$ then $-\,7$': '(a) $+\,7$ rồi $-\,7$'
 '(b) $\times 3$ then $\div 3$': '(b) $\times 3$ rồi $\div 3$'
+alt:
+  s11-und-pairs: 'Bên trái, (a): một mũi tên ghi cộng 7 đi từ vòng tròn 4 đến vòng tròn 11, và một mũi tên nét đứt ghi trừ 7 đi ngược lại. Bên phải, (b): một mũi tên ghi nhân 3 đi từ vòng tròn 6 đến vòng tròn 18, và một mũi tên nét đứt ghi chia cho 3 đi ngược lại.'

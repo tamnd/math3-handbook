@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.99pt" height="142.92pt" viewBox="0 0 377.99 142.92">
 <!-- figure n12-krel-opening from figs/N12/n12-krel-opening.py, function opening; fig:krel-opening -->
-<metadata id="m3-figure">{"name": "n12-krel-opening", "source": "figs/N12/n12-krel-opening.py", "function": "opening", "labels": ["fig:krel-opening"], "sha256": "953b2e148829f4cc86c21523d05b8d40161f39e804c8457e44b109a7d5553fed", "alt": "Two panels. Left: against r from 0 to 10, the curve -1/r rising from -2 towards 0, a dashed level at -1/4, and a bump of the radial density with its peak 0.27 at r = 2. Right: against the width s from 0.3 to 3, the kinetic energy 3/(2 s^2) falling steeply from the top of the frame, and the potential energy -2/(sqrt(pi) s), negative and much flatter."}</metadata>
+<metadata id="m3-figure">{"name": "n12-krel-opening", "source": "figs/N12/n12-krel-opening.py", "function": "opening", "labels": ["fig:krel-opening"], "sha256": "953b2e148829f4cc86c21523d05b8d40161f39e804c8457e44b109a7d5553fed", "alt": "Hai phần. Bên trái: theo r từ 0 đến 10, đường cong -1/r tăng từ -2 về phía 0, một mức nét đứt ở -1/4, và một bướu là mật độ theo bán kính có đỉnh 0.27 tại r = 2. Bên phải: theo độ rộng s từ 0.3 đến 3, động năng 3/(2 s^2) giảm dốc từ mép trên của khung, và thế năng -2/(sqrt(pi) s), âm và phẳng hơn nhiều."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

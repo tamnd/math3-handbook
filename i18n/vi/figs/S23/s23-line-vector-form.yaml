@@ -2,3 +2,5 @@
 '(a) a point and a direction': '(a) một điểm và một hướng'
 '(b) the point $\mathbf{a} + 2\mathbf{d}$': '(b) điểm $\mathbf{a} + 2\mathbf{d}$'
 '(c) all points $\mathbf{a} + t\mathbf{d}$': '(c) mọi điểm $\mathbf{a} + t\mathbf{d}$'
+alt:
+  s23-line-vector-form: 'Ba hình nhỏ. (a), một điểm và một hướng: mũi tên a đi từ O đến A, và mũi tên d xuất phát tại A. (b), điểm a cộng 2d: sau a, mũi tên 2d đi từ A đến P, và mũi tên a cộng 2d đi thẳng từ O đến P. (c), mọi điểm a cộng t d: một đường thẳng đi lên, có O ở phía dưới, có các điểm t bằng âm 1, 0, 1 và 2 cách đều nhau.'

@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 
 COUNTS = {"a": 5, "b": 8, "c": 10, "d": 6}
 
@@ -15,7 +17,13 @@ COUNTS = {"a": 5, "b": 8, "c": 10, "d": 6}
 SCALE = 1.45  # drawn at print size: see the width in the text
 
 
-def tikz() -> str:
+ALT = ("Four boxes with things to count. (a) Flowers in two rows, 3 above and 2 below. (b) Balloons in two rows, 5 "
+       "above and 3 below. (c) Stars in three rows, 3, 4 and 3. (d) Cookies: 3 in a row at the top, 2 below on the "
+       "left and 1 on the right.")
+
+
+@figure("s1-practice-groups", alt=ALT)
+def tikz(_canvas) -> str:
     o = panel(0, 0, 4.2, 3, "(a)") + panel(4.5, 0, 8.7, 3, "(b)") + panel(0, -3.3, 4.2, -0.3, "(c)")
     o += panel(4.5, -3.3, 8.7, -0.3, "(d)")
     fl = [(0.9 + k * 0.7, 1.9 - (k % 2) * 0.35) for k in range(5)]

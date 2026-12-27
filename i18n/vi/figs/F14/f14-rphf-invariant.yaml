@@ -1,0 +1,3 @@
+# The alt text of figs/F14/f14-rphf-invariant.py in Vietnamese.
+alt:
+  f14-rphf-invariant: "Hai đẳng thức giữa các hình, với các tên D_4 và Q_8 ở phía trên. Trong mỗi đẳng thức, một sợi uốn cong mở về phía dưới, và hai đầu của nó cắt nhau rồi đi xuống V và V. Đối với D_4, hình này bằng sợi uốn cong không có chỗ giao cắt, với công thức e_1 tensor e_1 cộng e_2 tensor e_2 ở bên dưới. Đối với Q_8, hình này bằng sợi uốn cong không có chỗ giao cắt với một dấu trừ ở phía trước, và với công thức e_1 tensor e_2 trừ e_2 tensor e_1 ở bên dưới."

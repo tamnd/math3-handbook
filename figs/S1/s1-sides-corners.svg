@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.31pt" height="116.31pt" viewBox="0 0 381.31 116.31">
-<!-- figure s1-sides-corners from figs/S1/s1-sides-corners.py; fig:sides-corners -->
-<metadata id="m3-figure">{"name": "s1-sides-corners", "source": "figs/S1/s1-sides-corners.py", "function": "", "labels": ["fig:sides-corners"], "sha256": "a74051d34b36564c8fff8f4c5ca04d7c927440a08d95e8f87956486c3f2e33a0"}</metadata>
+<!-- figure s1-sides-corners from figs/S1/s1-sides-corners.py, function tikz; fig:sides-corners -->
+<metadata id="m3-figure">{"name": "s1-sides-corners", "source": "figs/S1/s1-sides-corners.py", "function": "tikz", "labels": ["fig:sides-corners"], "sha256": "90d5e27dd03a951bd58e7780921d2c6afb3e3df20125ca46e6a6cb004e92ef54", "alt": "Three flat shapes. (a) A triangle with a dot at each of its 3 corners; an arrow points to the top one with the word corner, and the bottom line is darker, with the word side. (b) A rectangle with a dot at each of its 4 corners. (c) A circle, with no corners."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

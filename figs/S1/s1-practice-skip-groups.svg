@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="384.18pt" height="75.82pt" viewBox="0 0 384.18 75.82">
-<!-- figure s1-practice-skip-groups from figs/S1/s1-practice-skip-groups.py; fig:practice-skip-groups -->
-<metadata id="m3-figure">{"name": "s1-practice-skip-groups", "source": "figs/S1/s1-practice-skip-groups.py", "function": "", "labels": ["fig:practice-skip-groups"], "sha256": "1961f732f523936fd24c4a74372faa0b5ea102895b877771ea1c4f230d78cbdd"}</metadata>
+<!-- figure s1-practice-skip-groups from figs/S1/s1-practice-skip-groups.py, function tikz; fig:practice-skip-groups -->
+<metadata id="m3-figure">{"name": "s1-practice-skip-groups", "source": "figs/S1/s1-practice-skip-groups.py", "function": "tikz", "labels": ["fig:practice-skip-groups"], "sha256": "a7ee8bf1c560db77416e058abe5410821ff9603cc81e5af6fae64f40bea53a9b", "alt": "Three pictures of equal groups. (a) 8 rings with 2 counters in each. (b) 6 rows with 5 stars in each. (c) 4 full ten frames."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
