@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một đám bụi trong một không gian pha chuyển động theo dòng của một hệ cơ học. Đám bụi thay đổi hình dạng và giữ nguyên thể tích. Trong một không gian pha có bốn chiều trở lên, điều này có vẻ là một hạn chế yếu, vì một tập có thể tích cho trước có thể trở nên dài theo một hướng và mảnh theo các hướng khác. @fig:nsqz-needle so sánh hai ánh xạ tuyến tính của một hình cầu. Ánh xạ thứ nhất giữ nguyên thể tích, và nó đặt hình cầu vào trong một hình trụ mảnh. Ánh xạ thứ hai còn giữ nguyên dạng symplectic, và nó không làm được điều đó.
+Một đám bụi trong một không gian pha chuyển động theo dòng của một hệ cơ học. Đám bụi thay đổi hình dạng và giữ nguyên thể tích. Trong một không gian pha có bốn chiều trở lên, điều này có vẻ là một hạn chế yếu, vì một tập có thể tích cho trước có thể trở nên dài theo một hướng và mảnh theo các hướng khác. @fig:nsqz-needle so sánh hai ánh xạ tuyến tính của một hình cầu. Ánh xạ thứ nhất giữ nguyên thể tích, và nó đặt hình cầu vào trong một hình trụ mảnh. Ánh xạ thứ hai còn giữ nguyên dạng symplectic, và nó không làm điều đó.
 
 ::: figure fig:nsqz-needle {fig=g16-nsqz-needle width=0.95}
 Hình cầu đơn vị của $\mathbb{R}^4$, màu xanh lam, và hình trụ $\{ |z_1| < \frac25 \}$, màu xám. (a) Mặt phẳng $(q_1, q_2)$ trước khi dùng ánh xạ. (b) Cùng mặt phẳng đó sau ánh xạ $(z_1, z_2) \mapsto (\frac25z_1, \frac52z_2)$, một ánh xạ giữ nguyên thể tích. Ảnh nằm trong hình trụ. (c) Mặt phẳng $(q_1, p_1)$ sau ánh xạ $q_1 \mapsto \frac25q_1$, $p_1 \mapsto \frac52p_1$, một ánh xạ giữ nguyên $\omega_0$. Hình chiếu của ảnh dài và đi ra khỏi đĩa.
