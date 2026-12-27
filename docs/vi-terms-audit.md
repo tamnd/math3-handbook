@@ -6842,6 +6842,7 @@ Terms that the plan homes, by chapter:
 | 4 | transfer homomorphism; normal p-complement; metacyclic group | đồng cấu chuyển; p-phần bù chuẩn tắc; nhóm metacyclic |
 | 4 | perfect group; central extension; universal central extension; Schur multiplier | nhóm hoàn hảo; mở rộng tâm; mở rộng tâm phổ dụng; nhân tử Schur |
 | 5 | fusion; control of fusion; weakly closed subgroup; focal subgroup | fusion; sự kiểm soát fusion; nhóm con đóng yếu; nhóm con tiêu điểm |
+| 5 | two elements are fused in G; the group P controls fusion | hai phần tử fusion với nhau trong G; nhóm P kiểm soát fusion |
 | 5 | Alperin's fusion theorem; strongly p-embedded subgroup; essential subgroup | định lý fusion Alperin; nhóm con p-nhúng mạnh; nhóm con cốt yếu |
 | 5 | p-local subgroup; p-nilpotent group; fusion system | nhóm con p-địa phương; nhóm p-lũy linh; hệ fusion |
 | 6 | theorem of Frobenius and Wielandt; fixed-point-free automorphism; near-field | định lý Frobenius-Wielandt; tự đẳng cấu không có điểm bất động; gần trường |

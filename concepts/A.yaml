@@ -9052,3 +9052,84 @@
     vi: [các nhân tử Schur]
   home: A15/04-transfer/08-tnsf-multiplier
   prerequisites: [universal-central-extension]
+- id: fusion-in-sylow-subgroup
+  term:
+    en: fusion
+    vi: fusion
+  home: A15/05-fusion/02-fusn-fusion
+  prerequisites: [sylow-subgroup, conjugate-element]
+- id: control-of-fusion
+  term:
+    en: control of fusion
+    vi: sự kiểm soát fusion
+  home: A15/05-fusion/02-fusn-fusion
+  prerequisites: [fusion-in-sylow-subgroup, normalizer]
+- id: weakly-closed-subgroup
+  term:
+    en: weakly closed subgroup
+    vi: nhóm con đóng yếu
+  forms:
+    en: [weakly closed subgroups]
+    vi: [các nhóm con đóng yếu]
+  home: A15/05-fusion/02-fusn-fusion
+  prerequisites: [sylow-subgroup, conjugate-element]
+- id: focal-subgroup
+  term:
+    en: focal subgroup
+    vi: nhóm con tiêu điểm
+  forms:
+    en: [focal subgroups]
+    vi: [các nhóm con tiêu điểm]
+  home: A15/05-fusion/03-fusn-focal
+  prerequisites: [fusion-in-sylow-subgroup, commutator-subgroup, transfer-homomorphism]
+- id: p-local-subgroup
+  term:
+    en: p-local subgroup
+    vi: nhóm con p-địa phương
+  forms:
+    en: [p-local subgroups]
+    vi: [các nhóm con p-địa phương]
+  home: A15/05-fusion/04-fusn-alperin
+  prerequisites: [p-group, normalizer]
+- id: alperin-fusion-theorem
+  term:
+    en: Alperin's fusion theorem
+    vi: định lý fusion Alperin
+  home: A15/05-fusion/04-fusn-alperin
+  prerequisites: [fusion-in-sylow-subgroup, p-local-subgroup]
+- id: strongly-p-embedded-subgroup
+  term:
+    en: strongly p-embedded subgroup
+    vi: nhóm con p-nhúng mạnh
+  forms:
+    en: [strongly p-embedded subgroups]
+    vi: [các nhóm con p-nhúng mạnh]
+  home: A15/05-fusion/05-fusn-essential
+  prerequisites: [sylow-subgroup]
+- id: essential-subgroup
+  term:
+    en: essential subgroup
+    vi: nhóm con cốt yếu
+  forms:
+    en: [essential subgroups]
+    vi: [các nhóm con cốt yếu]
+  home: A15/05-fusion/05-fusn-essential
+  prerequisites: [strongly-p-embedded-subgroup, alperin-fusion-theorem]
+- id: p-nilpotent-group
+  term:
+    en: p-nilpotent group
+    vi: nhóm p-lũy linh
+  forms:
+    en: [p-nilpotent groups]
+    vi: [các nhóm p-lũy linh]
+  home: A15/05-fusion/06-fusn-frobenius
+  prerequisites: [normal-p-complement]
+- id: fusion-system
+  term:
+    en: fusion system
+    vi: hệ fusion
+  forms:
+    en: [fusion systems]
+    vi: [các hệ fusion]
+  home: A15/05-fusion/08-fusn-systems
+  prerequisites: [fusion-in-sylow-subgroup]
