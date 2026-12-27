@@ -48,8 +48,9 @@ def shade(v):
     return tint("accent", 1 - round(0.95 * s, 2))
 
 
-ALT = ("Two squares with 16 by 16 cells. Left: only the cells near the upper left corner are dark, and the shades become lighter "
-       "along the diagonals until the cells are white after about ten steps. Right: a pattern like a chessboard with "
+ALT = ("Two squares with 16 by 16 cells. Left: only the cells near the upper left corner are dark. The shade is the same along each "
+       "rising diagonal and becomes lighter from one diagonal to the next, until the cells are white from about the "
+       "tenth diagonal on. Right: a pattern like a chessboard with "
        "white cells where the sum of the indices is odd. The other cells are dark at the upper left and are still "
        "clearly shaded at the lower right. A bar at the right side gives the scale from 1 to 0.0001.")
 

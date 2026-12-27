@@ -56,7 +56,7 @@ $$ c \, g_1 \, a = \begin{pmatrix} |u| & r \\ 0 & a'' \end{pmatrix} $$ {#eq:gkrn
 with a row $r$ and a matrix symbol $a''$ of size $N - 1$. The determinant is $|u| \det a''$, so $\det a'' \ne 0$ on $\mathbb{T}$. Replace $|u|$ by $|u|^{1-s}$ and $r$ by $(1 - s) r$ for $0 \le s \le 1$. The determinant $|u|^{1-s} \det a''$ is never 0. This path ends at the symbol with the blocks 1 and $a''$ on the diagonal. For this symbol the operator is the identity on the first entry and $T(a'')$ on the others. So its index is $\operatorname{ind} T(a'') = -\operatorname{wind} \det a''$, by the assumption of the induction. The determinant of the whole symbol is $\det a''$. So the formula holds at the end of the path, and by Step 3 it holds for $a$.
 :::
 
-The proof works because $2N \ge 4$. In $\mathbb{C} = \mathbb{R}^2$ a closed curve around 0 cannot be moved to a point, and this is the winding number. In $\mathbb{C}^N$ with $N \ge 2$ there is enough space. All the information about the turns is then in the determinant.
+The proof works because $2N \ge 4$. In $\mathbb{C} = \mathbb{R}^2$ a closed curve around 0 cannot be moved to a point without crossing 0, and the winding number measures this. In $\mathbb{C}^N$ with $N \ge 2$ there is enough space. All the information about the turns is then in the determinant.
 
 ::: example ex:gkrn-matrix-null (Index 0 with a null vector)
 Let $\varepsilon \in \mathbb{C}$ and

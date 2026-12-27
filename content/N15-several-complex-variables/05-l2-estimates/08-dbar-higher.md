@@ -22,7 +22,7 @@ Let $M = (m_0, \ldots, m_q)$ be increasing. The coefficient of $d\bar z_M$ in $\
 
 *Equal indices.* The terms $\lvert \bar\partial_{m_i} f_{M \setminus m_i} \rvert^2$ of all $M$ add up to $\sum_J' \sum_{k \notin J} \lvert \bar\partial_k f_J \rvert^2$. The terms of the second sum in @eq:dbar-q-pointwise with $j = k$ are $\sum_J' \sum_{k \in J} \lvert \bar\partial_k f_J \rvert^2$, with a minus sign. So these parts of both sides agree.
 
-*Different indices.* For $i \ne l$ let $k = m_i$, $j = m_l$ and $K = M \setminus \{ j, k \}$. If $l < i$, then $f_{M \setminus k} = (-1)^l f_{jK}$ and $f_{M \setminus j} = (-1)^{i-1} f_{kK}$. If $l > i$, the signs are $(-1)^{l-1}$ and $(-1)^i$. In both cases the product with $(-1)^{i + l}$ is $-1$, and the term is $- \bar\partial_k f_{jK} \; \overline{\bar\partial_j f_{kK}}$. All pairs $j \ne k$ and all $K$ without $j$ and $k$ occur once. If $j$ or $k$ is in $K$, the term is 0.
+*Different indices.* For $i \ne l$ let $k = m_i$, $j = m_l$ and $K = M \setminus \{ j, k \}$. If $l < i$, then $f_{M \setminus k} = (-1)^l f_{jK}$ and $f_{M \setminus j} = (-1)^{i-1} f_{kK}$. If $l > i$, the signs are $(-1)^{l-1}$ and $(-1)^i$. In both cases the product with $(-1)^{i + l}$ is $-1$, and the term is $- \bar\partial_k f_{jK} \; \overline{\bar\partial_j f_{kK}}$. All pairs $j \ne k$ and all $K$ that contain neither $j$ nor $k$ occur once. If $j$ or $k$ is in $K$, the term is 0.
 :::
 
 The same algebra with numbers $a_k$ in the place of $\bar\partial_k$ gives, for $a = \sum a_k \, d\bar z_k$,
