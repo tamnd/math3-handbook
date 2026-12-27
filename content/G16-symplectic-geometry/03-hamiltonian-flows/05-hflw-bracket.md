@@ -16,7 +16,7 @@ For smooth functions $f, g, k$ on $M$ and a symplectomorphism $\psi$ of $M$:
 :::
 
 ::: proof
-Rule 1 holds because $\omega$ is bilinear and skew, and rule 2 because $X_k$ is a derivation. Rule 4 is @prop:hflw-commutator with $\omega(X_g, X_f) = -\{f, g\}$. In a Darboux chart $X_g$ has the components $\partial g/\partial p_i$ and $-\partial g/\partial q_i$, and this gives rule 6. For rule 5, $\psi$ keeps $\omega$, and by @eq:hflw-transport it carries $X_{f \circ \psi}$ to $X_f$ and $X_{g \circ \psi}$ to $X_g$. For rule 3 we apply both sides of rule 4 to $k$. On the left side
+Rule 1 holds because $\omega$ is bilinear and skew, and rule 2 because $X_k$ is a derivation. Rule 4 is @prop:hflw-commutator with $\omega(X_g, X_f) = -\{f, g\}$. In a Darboux chart $X_g$ has the components $\partial g/\partial p_i$ and $-\partial g/\partial q_i$, and this gives rule 6. For rule 5, let $v$ be a tangent vector of $M$. Since $\psi$ keeps $\omega$, we have $\omega(d\psi X_{f \circ \psi}, d\psi v) = \omega(X_{f \circ \psi}, v) = df(d\psi v)$. So $\psi$ carries $X_{f \circ \psi}$ to $X_f$, and in the same way $X_{g \circ \psi}$ to $X_g$. For rule 3 we apply both sides of rule 4 to $k$. On the left side
 $$ [X_f, X_g]k = X_f\{k, g\} - X_g\{k, f\} = \{\{k, g\}, f\} - \{\{k, f\}, g\} . $$
 On the right side $-X_{\{f, g\}}k = -\{k, \{f, g\}\}$. By rule 1 the difference of the two sides is the sum in rule 3.
 :::

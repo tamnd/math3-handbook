@@ -81,7 +81,7 @@ The proof also finds $\Gamma$ for the torus. The classes $[i_v\omega_0]$ with $v
 
 ## What is known in general
 
-A flux of $0$ is necessary for a Hamiltonian flow. The converse is a theorem of Banyaga [@banyaga1978], which we state and do not prove. If an isotopy through symplectomorphisms of a closed connected $M$ has the flux $0$, then it is homotopic with fixed ends to a Hamiltonian flow. So $\varphi_1$ is Hamiltonian exactly if the flux of the isotopy lies in $\Gamma$. Let $\operatorname{Symp}_0(M)$ be the group of the last maps $\varphi_1$ of such isotopies. The flux then gives an isomorphism
+A flux of $0$ is necessary for a Hamiltonian flow. For the last map $\varphi_1$ there is a converse, a theorem of Banyaga [@banyaga1978], which we state and do not prove. Let $M$ be closed and connected. Then $\varphi_1$ is Hamiltonian exactly if the flux of the isotopy lies in $\Gamma$. Let $\operatorname{Symp}_0(M)$ be the group of the last maps $\varphi_1$ of all isotopies through symplectomorphisms. In other words, the flux gives an isomorphism
 $$ \operatorname{Symp}_0(M)/\operatorname{Ham}(M) \cong H^1(M)/\Gamma . $$ {#eq:hflw-flux-quotient}
 On the torus $T^{2n}$ the quotient is again a torus of dimension $2n$, and the translations represent all its elements.
 
