@@ -50,7 +50,7 @@ $$ \lim_{|x| \to \infty} u(x) = \int_\Gamma \varphi \, ds = \int_\Gamma f \psi_0
 
 *Uniqueness.* Let $w$ be the difference of two bounded solutions, $|w| \le M$. We can suppose that $w$ is real. Choose a closed disc $\{ |x - z| \le \rho \}$ in $\Omega$. For $\varepsilon > 0$ let
 $$ h(x) = w(x) - \varepsilon \log \frac{|x - z|}{\rho} , \qquad x \in \Omega' \cup \Gamma . $$
-This function is harmonic in $\Omega'$ and at most 0 on $\Gamma$. If $R$ is large, it is also at most 0 on the circle $|x - z| = R$, since $w \le M$ and the logarithm tends to infinity. By @thm:harm-maximum $h \le 0$ in the part of $\Omega'$ in this circle. This is true for all large $R$, so $w(x) \le \varepsilon \log \frac{|x - z|}{\rho}$ in $\Omega'$. As $\varepsilon \to 0$ we get $w \le 0$. The same proof for $-w$ gives $w = 0$.
+This function is harmonic in $\Omega'$ and at most 0 on $\Gamma$. If $R$ is large, it is also at most 0 on the circle $|x - z| = R$, since $w \le M$ and the logarithm tends to infinity. By @thm:harm-maximum, used on each connected part of the points of $\Omega'$ in this circle, $h \le 0$ there. This is true for all large $R$, so $w(x) \le \varepsilon \log \frac{|x - z|}{\rho}$ in $\Omega'$. As $\varepsilon \to 0$ we get $w \le 0$. The same proof for $-w$ gives $w = 0$.
 :::
 
 ::: example ex:layr-exterior-ellipse (An outer problem)
