@@ -43,7 +43,7 @@ For $s \ge 0$ let $X_t = B_t - B_{t \wedge s}$. Show that $X$ solves the equatio
 :::
 
 ::: exercise exr:wsol-gbm-markov {level=2}
-Let $\mu \in \mathbb{R}$, $\nu > 0$, $a(y) = \nu^2 y^2$ and $b(y) = \mu y$ on $\mathbb{R}$. Show that the martingale problem for $(a, b)$ is well posed and that $x \mapsto \mathbb{P}_x(A)$ is Borel. For $\tau$ the first time at the level $2$ from $x = 1$, show with @thm:wsol-strong-markov that $\mathbb{P}(X_{\tau + 1} > 4 \mid \mathcal{C}_\tau)$ is a constant on $\{\tau < \infty\}$, and compute it.
+Let $\mu \in \mathbb{R}$, $\nu > 0$, $a(y) = \nu^2 y^2$ and $b(y) = \mu y$ on $\mathbb{R}$. Show that the martingale problem for $(a, b)$ is well posed and that $x \mapsto \mathbb{P}_x(A)$ is Borel. For $\tau$ the first time at the level $2$ from $x = 1$, show with @thm:wsol-strong-markov that $\mathbb{P}(\tau < \infty, X_{\tau + 1} > 4 \mid \mathcal{C}_\tau)$ is a constant on $\{\tau < \infty\}$, and compute it.
 :::
 
 ::: exercise exr:wsol-bounded-drift {level=2}

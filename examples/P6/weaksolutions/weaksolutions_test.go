@@ -65,13 +65,23 @@ func TestTanakaVariance(t *testing.T) {
 func sqrtSigma(x float64) float64 { return 1 + math.Min(1, math.Sqrt(math.Abs(x))) }
 func zero(float64) float64        { return 0 }
 
+// squaresSE returns the standard error of the mean of the squares of xs.
+func squaresSE(xs []float64) float64 {
+	sq := make([]float64, len(xs))
+	for i, x := range xs {
+		sq[i] = x * x
+	}
+	_, se := MeanSE(sq)
+	return se
+}
+
 func TestSchemeLaw(t *testing.T) {
 	s := NewSource(schemeSeed)
 	var last float64
 	for _, steps := range []int{4, 16, 64, 256} {
 		ends := EulerEnds(s, zero, sqrtSigma, 0, 1, steps, 100000)
 		m1, m2, below := Moments(ends, 1)
-		t.Logf("h = 1/%d: E X_1 = %.4f, E X_1^2 = %.4f, P(X_1 <= 1) = %.4f", steps, m1, m2, below)
+		t.Logf("h = 1/%d: E X_1 = %.4f, E X_1^2 = %.4f (se %.4f), P(X_1 <= 1) = %.4f", steps, m1, m2, squaresSE(ends), below)
 		if steps == 256 {
 			near(t, "E X_1^2 at h = 1/256 against h = 1/64", m2, last, 0.05)
 		}
@@ -89,7 +99,7 @@ func TestComputeExercise(t *testing.T) {
 		ends := EulerEnds(s, b, sigma, 1, 1, steps, 100000)
 		m1, m2, below := Moments(ends, 1)
 		_, se := MeanSE(ends)
-		t.Logf("h = 2^-%d: E X_1 = %.4f (se %.4f), E X_1^2 = %.4f, P(X_1 <= 1) = %.4f", k, m1, se, m2, below)
+		t.Logf("h = 2^-%d: E X_1 = %.4f (se %.4f), E X_1^2 = %.4f (se %.4f), P(X_1 <= 1) = %.4f", k, m1, se, m2, squaresSE(ends), below)
 		if k == 8 {
 			near(t, "E X_1 at h = 2^-8 against 2^-7", m1, last, 0.05)
 		}
