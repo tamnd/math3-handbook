@@ -28,7 +28,7 @@ ALT = ("An axis x with five small flat pieces at five points. The piece in the m
 
 @figure("n15-berg-tangent", size=(WIDE * 0.65, 2.4), alt=ALT)
 def tangent(c):
-    c.view(-2.5, 2.75, -1.25, 1.35)
+    c.view(-2.5, 2.75, -1.0, 1.25)
     c.arrow(project(-1.3, 0, 0), project(1.35, 0, 0), color="muted", width=0.8)
     c.label(project(1.35, 0, 0), "x", pos="right", size="footnotesize", gap=3)
     c.arrow((0, 0), project(0, 0, 1.15), color="muted", width=0.8)
@@ -36,7 +36,7 @@ def tangent(c):
     c.arrow((0, 0), project(0, 1.35, 0), color="muted", width=0.8)
     c.label(project(0, 1.35, 0), "y", pos="right", size="footnotesize", gap=3)
     for x0 in PLACES:
-        h, k = 0.15, 0.45
+        h, k = 0.15, 0.36
         corners = [project(x0 + i * h, j * k, -2 * x0 * j * k) for i, j in ((-1, -1), (1, -1), (1, 1), (-1, 1))]
         c.path(corners, color="accent", width=0.9, closed=True, fill=tint("accent", 0.8), opacity=0.8)
         c.point(project(x0, 0, 0), r=1.7)

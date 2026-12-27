@@ -39,9 +39,11 @@ ALT = ("A chart with d from 0 to 0.3. Three rising curves start at dots on the v
 
 @figure("n15-berg-limit", size=(WIDE * 0.75, 2.4), aspect="auto", alt=ALT)
 def limit(c):
-    c.view(-0.03, 0.4, -0.005, 0.049)
-    c.axes(0, 0.3, 0, 0.042, xlabel="d", ylabel="d^3 K", xticks=(0.1, 0.2, 0.3), yticks=(0.01, 0.02, 0.03, 0.04),
+    c.view(-0.03, 0.4, -0.005, 0.052)
+    c.axes(0, 0.3, 0, 0.0445, xlabel="", ylabel="d^3 K", xticks=(0.1, 0.2, 0.3), yticks=(0.01, 0.02, 0.03, 0.04),
            zero="", over=0.0)
+    c.arrow((0.3, 0), (0.33, 0), color="ink", width=0.8)
+    c.label((0.33, 0), "d", pos="right", gap=3)
     d = np.linspace(0.001, 0.29, 120)
     c.path(np.column_stack([d, ball(d)]), color="ink", width=1.3)
     c.path(np.column_stack([d, strong(d)]), color="accent", width=1.3)

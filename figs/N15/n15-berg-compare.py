@@ -7,7 +7,7 @@ import numpy as np
 
 from mhb.figlib import WIDE, figure, tint
 
-INNER, OUTER = (1.6, 2.6), (0.6, 1.0)
+INNER, OUTER = (1.6, 2.6), (0.45, 0.8)
 
 
 def model(a, mu, n=160):
@@ -40,14 +40,14 @@ ALT = ("A thick curve bends down to both sides from a highest point p, and the l
 
 @figure("n15-berg-compare", size=(WIDE * 0.6, 2.7), alt=ALT)
 def compare(c):
-    c.view(-0.85, 0.85, -1.1, 0.36)
+    c.view(-0.95, 0.95, -1.3, 0.36)
     c.path(model(*INNER), color="ink", width=0.9, closed=True, fill=tint("ink", 0.85))
     c.path(model(*OUTER), color="accent", width=1.0, closed=True)
-    c.path(np.column_stack([X, omega(X)]), color="ink", width=1.9)
+    c.path(np.column_stack([X, omega(X)]), color="ink", width=1.7)
     c.arrow((0, 0), (0, 0.26), color="ink", width=0.9)
     c.label((0, 0.26), r"\nu", pos="right", size="footnotesize", gap=4)
     c.point((0, 0), r=2.0)
     c.label((0, 0), "p", pos="above left", size="footnotesize", gap=4)
     c.label((0, -0.2), "E_+", pos="center", size="footnotesize")
-    c.label((0, -0.66), r"\Omega", pos="center")
-    c.label((0.5, -0.86), "E_-", pos="right", size="footnotesize", gap=4, color="accent")
+    c.label((0, -0.75), r"\Omega", pos="center")
+    c.label((0.62, -1.04), "E_-", pos="right", size="footnotesize", gap=4, color="accent")

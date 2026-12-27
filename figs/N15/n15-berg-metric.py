@@ -9,7 +9,7 @@ from mhb.figlib import WIDE, figure, tint
 
 R = 1 / 3
 CENTERS = [0j] + [0.7 * np.exp(1j * np.pi * (k / 3 + 1 / 6)) for k in range(6)]
-CENTERS += [0.9 * np.exp(1j * np.pi * k / 6) for k in range(12)]
+CENTERS += [0.9 * np.exp(1j * np.pi * (k + 0.5) / 6) for k in range(12)]
 T = np.exp(1j * np.linspace(0, 2 * np.pi, 97))
 
 
