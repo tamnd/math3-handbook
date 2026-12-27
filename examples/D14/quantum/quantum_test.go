@@ -200,5 +200,8 @@ func TestRandomCircuit(t *testing.T) {
 			zero++
 		}
 	}
-	t.Logf("seed 1: %.6f, largest %.6f, zeros %d", four, top, zero)
+	// the numbers of the solution of the exercise on ten qubits
+	if math.Abs(four-0.003043) > 5e-7 || math.Abs(top-0.012032) > 5e-7 || zero != 0 {
+		t.Fatalf("seed 1: %.6f, largest %.6f, zeros %d", four, top, zero)
+	}
 }

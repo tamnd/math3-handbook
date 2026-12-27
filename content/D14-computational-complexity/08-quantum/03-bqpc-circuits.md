@@ -111,7 +111,7 @@ The word $\langle x, r \rangle$ has the length $m = 2n + 2 + p(n)$, and each of 
 :::
 
 ::: check chk:bqpc-circuits
-1. Compute $H \cdot H$. What does this say about @ex:bqpc-two-steps?
+1. Apply $H$ to both qubits of $\lvert 00 \rangle$, and then a controlled NOT. What is the state? Is it entangled?
 2. Which Toffoli gates does the proof of @lem:bqpc-reversible take for one gate $a \vee b$?
 3. Leave out the last part in the proof of @lem:bqpc-reversible. Which state do we get from $\frac{1}{\sqrt2} (\lvert 00 \rangle + \lvert 11 \rangle)$ as input $x$, if $C$ has the one gate $x_1 \wedge x_2$, which is also the output?
 :::

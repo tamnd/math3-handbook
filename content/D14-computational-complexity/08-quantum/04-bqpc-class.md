@@ -85,5 +85,5 @@ Measuring at the end was enough, although $k$ results take part in the vote. Thi
 ::: check chk:bqpc-class
 1. For $n = 0$ there is one word $x$, the empty word. What must the circuit $Q_0$ do if this word is in $A$?
 2. In a circuit with $1000$ gates each gate has an error of at most $10^{-6}$ in the norm. By how much can the probability of acceptance change?
-3. Why is $\mathrm{BQP}$ closed under complement? Which gate do we add?
+3. Give circuits without any gate for the set of the words that begin with $1$. What do you do for $n = 0$?
 :::
