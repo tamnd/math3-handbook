@@ -52,7 +52,7 @@ Each partial type lies in a complete type: realize it by $b$ in some $\mathfrak{
 Let $\mathfrak{M} \preccurlyeq \mathfrak{N}$ and $A \subseteq M$. Then $\operatorname{Th}(\mathfrak{M}_A) = \operatorname{Th}(\mathfrak{N}_A)$. By part 1(b) of @prop:mtyp-realize the two structures have the same partial types over $A$, so $S_n^{\mathfrak{M}}(A) = S_n^{\mathfrak{N}}(A)$. For $b \in M^n$ also $\operatorname{tp}^{\mathfrak{M}}(b/A) = \operatorname{tp}^{\mathfrak{N}}(b/A)$. A type over $A$ depends on $\mathfrak{M}$ only through $\operatorname{Th}(\mathfrak{M}_A)$.
 :::
 
-For an $\mathcal{L}$-theory $T$, let $S_n(T)$ be the set of the types $\operatorname{tp}^{\mathfrak{M}}(b)$ with $\mathfrak{M} \models T$ and $b \in M^n$. If $T$ is complete, then $S_n(T) = S_n^{\mathfrak{M}}(\emptyset)$ for each model $\mathfrak{M}$ of $T$. Indeed, each $p \in S_n^{\mathfrak{M}}(\emptyset)$ is realized in an elementary extension of $\mathfrak{M}$, which is a model of $T$. Conversely, if $\mathfrak{N} \models T$ and $b \in N^n$, then $\operatorname{tp}^{\mathfrak{N}}(b)$ is consistent with $\operatorname{Th}(\mathfrak{N}) = \operatorname{Th}(\mathfrak{M})$, so it lies in $S_n^{\mathfrak{M}}(\emptyset)$ by part 1(b).
+For an $\mathcal{L}$-theory $T$, let $S_n(T)$ be the set of the types $\operatorname{tp}^{\mathfrak{M}}(b)$ with $\mathfrak{M} \models T$ and $b \in M^n$. If $T$ is complete, then $S_n(T) = S_n^{\mathfrak{M}}(\emptyset)$ for each model $\mathfrak{M}$ of $T$, by part 1 of @prop:mtyp-realize, since all models of $T$ have the theory $\operatorname{Th}(\mathfrak{M})$.
 
 ## Equal types and automorphisms
 
@@ -71,9 +71,7 @@ Let $\mathfrak{M}$ be an $\mathcal{L}$-structure, $A \subseteq M$, and $a, b \in
 
 *2 implies 3.* We build an elementary chain $\mathfrak{M} = \mathfrak{N}_0 \preccurlyeq \mathfrak{N}_1 \preccurlyeq \cdots$ and partial elementary maps $f = f_0 \subseteq f_1 \subseteq \cdots$. Let $\mathfrak{N}$ be the union of the chain. By @thm:mstr-elementary-chain each $\mathfrak{N}_m \preccurlyeq \mathfrak{N}$. So a map between subsets of $N_m$ is partial elementary from $\mathfrak{N}_m$ to $\mathfrak{N}_m$ exactly when it is partial elementary from $\mathfrak{N}$ to $\mathfrak{N}$. We keep the domain and the range of $f_m$ inside $N_m$.
 
-Let $m$ be even. By @thm:mstr-extend-map, applied to $f_m$ from $\mathfrak{N}_m$ to $\mathfrak{N}_m$, there are $\mathfrak{N}_{m+1} \succcurlyeq \mathfrak{N}_m$ and an elementary embedding $g \colon \mathfrak{N}_m \to \mathfrak{N}_{m+1}$ that extends $f_m$. Put $f_{m+1} = g$. Its domain is all of $N_m$.
-
-Let $m$ be odd. The inverse $f_m^{-1}$ is a partial elementary map. Apply @thm:mstr-extend-map to it, and get $\mathfrak{N}_{m+1} \succcurlyeq \mathfrak{N}_m$ and an elementary embedding $h \colon \mathfrak{N}_m \to \mathfrak{N}_{m+1}$ that extends $f_m^{-1}$. Put $f_{m+1} = h^{-1}$. It extends $f_m$, and its range is all of $N_m$.
+Let $m$ be even. By @thm:mstr-extend-map, applied to $f_m$ from $\mathfrak{N}_m$ to $\mathfrak{N}_m$, there are $\mathfrak{N}_{m+1} \succcurlyeq \mathfrak{N}_m$ and an elementary embedding $g \colon \mathfrak{N}_m \to \mathfrak{N}_{m+1}$ that extends $f_m$. Put $f_{m+1} = g$. Its domain is all of $N_m$. For odd $m$ do the same with $f_m^{-1}$ in place of $f_m$, and let $f_{m+1}$ be the inverse of the embedding; its range is all of $N_m$.
 
 Let $\sigma = \bigcup_m f_m$. It is a map, since the $f_m$ form a chain. Its domain contains each $N_m$ for even $m$, and its range contains each $N_m$ for odd $m$. So $\sigma$ maps $N$ onto $N$. Each finite tuple of $N$ lies in the domain of one $f_m$, so $\sigma$ is partial elementary. A partial elementary map from $N$ onto $N$ is an automorphism. It extends $f$.
 
@@ -116,11 +114,11 @@ Then $\Sigma_{L, U}$ lies in exactly one complete type $p_{L, U} \in S_1(A)$. Th
 Let $\mathfrak{M} = (\mathbb{Q}, <)$ and $A = \mathbb{Q}$. We sort the cuts $(L, U)$ of $\mathbb{Q}$.
 
 1. $L = \emptyset$ or $L = \mathbb{Q}$. These give the types $-\infty$ and $+\infty$ of an element below all rational numbers or above all of them.
-2. $L$ has a largest element $q$. Then $L = \{s : s \leq q\}$, and the type $q^+$ asks for an element above $q$ and below each rational number larger than $q$.
+2. $L$ has a largest element $q$; then $U$ has no smallest element, since a rational number lies between the two. Then $L = \{s : s \leq q\}$, and the type $q^+$ asks for an element above $q$ and below each rational number larger than $q$.
 3. $U$ has a smallest element $q$. This gives the type $q^-$ of an element below $q$ and above each rational number smaller than $q$.
 4. $L$ and $U$ are nonempty, $L$ has no largest and $U$ no smallest element. Let $r$ be the least upper bound of $L$ in $\mathbb{R}$. If $r$ were rational, it would be the largest element of $L$ or the smallest element of $U$. So $r$ is irrational and $L = \{s \in \mathbb{Q} : s < r\}$. This gives one type for each irrational number $r$.
 
-The cases 2 and 3 do not overlap: if $L$ had a largest element $q$ and $U$ a smallest one $q'$, then a rational number between $q$ and $q'$ would lie in neither. The set $\Sigma$ of Section 7.1 lies in the type of case 4 with $r = \sqrt{2}$. The set $\Sigma_0$ is $\Sigma_{L, U}$ for the cut of case 2 with $q = 0$, so it lies in the type $0^+$. The real line realizes exactly the types of case 4 and the types $\operatorname{tp}(q/\mathbb{Q})$.
+The set $\Sigma$ of Section 7.1 lies in the type of case 4 with $r = \sqrt{2}$. The set $\Sigma_0$ is $\Sigma_{L, U}$ for the cut of case 2 with $q = 0$, so it lies in the type $0^+$. The real line realizes exactly the types of case 4 and the types $\operatorname{tp}(q/\mathbb{Q})$.
 :::
 
 @fig:mtyp-cuts shows the four kinds of cuts.
@@ -162,7 +160,7 @@ Let $K = \overline{\mathbb{Q}}$ and $n = 2$, with variables $x$ and $y$. Let $p 
 2. *A generic point of a curve*, $d = 1$. Say $b_1$ is transcendental over $K$; the other case is the same. Then $b_2$ has a minimal polynomial over $K(b_1)$. Write it with $x$ in place of $b_1$, multiply by a common denominator and divide by the content. This gives a primitive $f \in K[x][y]$ with $f(b_1, b_2) = 0$. If $g(b_1, b_2) = 0$, then $f$ divides $g$ in $K(x)[y]$, so also in $K[x][y]$ by @lem:pring-divides-primitive. So $I_p = (f)$, and $f$ is irreducible since $I_p$ is prime.
 3. *A generic point of the plane*, $d = 2$. Then $b_1$ and $b_2$ are algebraically independent over $K$, and $I_p = (0)$.
 
-Conversely, for each irreducible $f \in K[x, y]$ the ideal $(f)$ is prime, since $K[x, y]$ is a unique factorization domain (@cor:pring-z-ufd, @prop:ufd-ufd-irreducible-prime). So each curve $f = 0$ with irreducible $f$ has exactly one generic type, and the plane has one. In $\mathbb{C}$, which is an elementary extension of $K$ (@cor:acfm-complete, @prop:qelm-elementary), the pair $(t, t^2)$ realizes the generic type of the curve $y = x^2$ for each $t$ transcendental over $\mathbb{Q}$, for example Liouville's number (@ex:aclo-liouville-constant). Such a $t$ is transcendental over $K$ too, since $K$ is algebraic over $\mathbb{Q}$. Two complex numbers that are algebraically independent over $K$ realize the generic type of the plane. They exist. The field $K(t)$ is countable, so it has countably many polynomials, each with finitely many roots in $\mathbb{C}$. So countably many complex numbers are algebraic over $K(t)$, while $\mathbb{C}$ is not countable.
+Conversely, for each irreducible $f \in K[x, y]$ the ideal $(f)$ is prime, since $K[x, y]$ is a unique factorization domain (@cor:pring-z-ufd, @prop:ufd-ufd-irreducible-prime). So each curve $f = 0$ with irreducible $f$ has exactly one generic type, and the plane has one. In $\mathbb{C}$, which is an elementary extension of $K$ (@cor:acfm-complete, @prop:qelm-elementary), the pair $(t, t^2)$ realizes the generic type of the curve $y = x^2$ for each $t$ transcendental over $\mathbb{Q}$, for example Liouville's number (@ex:aclo-liouville-constant). Such a $t$ is transcendental over $K$ too, since $K$ is algebraic over $\mathbb{Q}$. Two complex numbers that are algebraically independent over $K$ realize the generic type of the plane; they exist, since $K(t)$ is countable, so only countably many complex numbers are algebraic over it.
 :::
 
 @fig:mtyp-plane shows the three kinds of types.
