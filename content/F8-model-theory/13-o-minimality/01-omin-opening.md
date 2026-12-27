@@ -27,13 +27,13 @@ These pieces will be called cells. A cell in the plane stands over a point or an
 
 ## One condition for all dimensions
 
-Which sets in $\mathbb{R}^n$ can be cut into finitely many cells? For a set that polynomials define, the answer could come from algebra. This chapter takes another way. Suppose only that we have a class of definable sets, closed under the operations of logic, and that in dimension $1$ each of them is a finite union of points and intervals. Then a set in the plane cannot be bad either, because a formula turns bad behavior in the plane into a bad set on the line.
+Which sets in $\mathbb{R}^n$ can be cut into finitely many cells? For a set that polynomials define, the answer could come from algebra. This chapter supposes only that in dimension $1$ each definable set is a finite union of points and intervals. Then a set in the plane cannot be bad either, because a formula turns bad behavior in the plane into a bad set on the line.
 
 ::: example ex:omin-oscillation (A bad curve gives a bad set on the line)
 Let $f(x) = \sin(1/x)$ for $x > 0$. Its graph has infinitely many waves near $x = 0$. The formula "$x > 0$ and $f(x) = 0$" defines the set of the points $1/(k\pi)$ with $k = 1, 2, 3, \dots$. This set is infinite and contains no interval. So $f$ is definable in no structure on $\mathbb{R}$ in which each definable subset of the line is a finite union of points and intervals.
 :::
 
-The theorems of Sections 13.4 to 13.7 make this precise. The method is the same each time: write the bad behavior as a formula with one free variable, and look at the subset of the line that it defines. It is finite or contains an interval, and on an interval we get a contradiction.
+The proofs of this chapter use this method again and again: write the bad behavior as a formula with one free variable, and look at the subset of the line that it defines. It is finite or contains an interval, and on an interval we get a contradiction.
 
 ::: check chk:omin-opening
 

@@ -132,7 +132,7 @@ Let $S$ be the set of all $(p, t) \in B$ such that $f(\cdot, t)$ is not continuo
 Take a decomposition compatible with $C$ and $A^*$. Each open cell of it in $C$ contains a box, so it meets $A^*$ and lies in it, and $f$ is continuous there. The other cells have dimension $\leq n$ and are treated above.
 :::
 
-The induction is complete, and with it @thm:omin-cell-decomposition and @lem:omin-finiteness. The theorem holds in particular for the semialgebraic sets of Chapter 6. For the circle it gives nothing new. For a set that a long formula with many quantifiers defines in some rich structure it is a strong statement, because the formula shows nothing of it.
+The induction is complete, and with it @thm:omin-cell-decomposition and @lem:omin-finiteness. The theorem speaks about every formula, with as many quantifiers as we want.
 
 ::: check chk:omin-cells
 

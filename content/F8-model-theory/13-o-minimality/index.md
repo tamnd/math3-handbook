@@ -12,7 +12,7 @@ This chapter studies ordered structures in which only sets of the first kind app
 
 The main example is an ordered field that is real closed. There the definable sets are the semialgebraic sets of Chapter 6. The theory also holds for richer structures, for example for the real field with the exponential function. For that one a different, difficult theorem shows that it is o-minimal, and we state it. All that follows from o-minimality is proved here.
 
-Section 13.1 counts the pieces of the plane that belong to a circle. Section 13.2 gives the definition, examples and the first results on groups and fields. Section 13.3 chooses points in definable sets. Section 13.4 treats functions of one variable. Section 13.5 proves the main theorem, the decomposition into cells. Section 13.6 has its first consequences: components, uniform bounds, and structures with the same sentences. Section 13.7 defines the dimension and the Euler characteristic. Section 13.8 states what is known about analytic functions, the exponential function and rational points. Section 13.9 computes decompositions of the plane by a program.
+Section 13.2 gives the definition and examples. Sections 13.3 to 13.5 lead to the main theorem, the decomposition into cells. Sections 13.6 and 13.7 use it for components, uniform bounds, the dimension and the Euler characteristic. Section 13.8 states what is known about analytic functions, the exponential function and rational points, and Section 13.9 computes cells of the plane by a program.
 
 ## Goals
 

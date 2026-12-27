@@ -38,7 +38,7 @@ Use induction on $n$. For $n = 0$ the point $x$ lies in exactly one cell of $M^m
 The curve $x = y^3 - 3y$ as a family of finite sets over the first axis. The number of points in the fiber is $1$, $2$, $3$, $2$, $1$ over the five cells $(-\infty, -2)$, $\{-2\}$, $(-2, 2)$, $\{2\}$, $(2, \infty)$. The picture leaves out the bands between the arcs, which are cells too.
 :::
 
-The bound can be used to write "$Z_x$ is infinite" as a formula. For $n = 1$ the set $Z_x$ is infinite if and only if it contains an interval. By @lem:omin-finiteness a definable family cannot contain finite sets of all sizes. In the structure $(\mathbb{Z}, <)$, which is not dense, the family of the sets $\{z : a < z < b\}$ does contain finite sets of all sizes.
+By @lem:omin-finiteness a definable family cannot contain finite sets of all sizes. In the structure $(\mathbb{Z}, <)$, which is not dense, the family of the sets $\{z : a < z < b\}$ does contain finite sets of all sizes.
 
 ## Structures with the same sentences
 
@@ -56,7 +56,7 @@ For all $x$ there are $z_1, \dots, z_{2K}$ such that for all $y$ and $y'$ that a
 This is a sentence, so it holds in $\mathfrak{N}$. Let $b \in N^m$, and take $z_1, \dots, z_{2K} \in N$ for $x = b$. These points cut $N$ into finitely many intervals, and each interval lies in $\varphi(\mathfrak{N}, b)$ or misses it. So $\varphi(\mathfrak{N}, b)$ is a finite union of points and intervals.
 :::
 
-A complete theory with a dense order is called o-minimal if one model of it, and then each, is o-minimal. The theories $\operatorname{DLO}$, $\operatorname{DOAG}$ and $\operatorname{RCF}$ are examples. For these three we knew already that every model is o-minimal, by elimination of quantifiers. For the real field with the exponential function the corollary does the work: o-minimality is proved for the real numbers, and then it holds in every structure with the same sentences.
+A complete theory with a dense order is called o-minimal if one model of it, and then each, is o-minimal. The theories $\operatorname{DLO}$, $\operatorname{DOAG}$ and $\operatorname{RCF}$ are examples. For these three we knew already that every model is o-minimal, by elimination of quantifiers. For the real field with the exponential function the corollary is needed: o-minimality is proved for the real numbers, and it passes to every structure with the same sentences.
 
 ::: example ex:omin-nonstandard (A field with infinite elements)
 Let $R$ be a real closed field that contains $\mathbb{R}$ and an element larger than all real numbers. The set $\mathbb{R} \subseteq R$ has an upper bound and no supremum: if $s$ is an upper bound, so is $s - 1$. By @prop:omin-supremum the set $\mathbb{R}$ is not definable in $R$. The set of all $x \in R$ that lie below some real number has no supremum either. It is open and closed in $R$. So $R$ is definably connected, but it is not connected.
