@@ -6934,6 +6934,7 @@ Words that need a choice:
 | Oka manifold; contractible space | đa tạp Oka; không gian co rút được |
 | transformation rule (of the Bergman kernel); invariant metric | quy tắc biến đổi; mêtric bất biến |
 | complete orthonormal system | hệ trực chuẩn đầy đủ |
+| punctured disc; best constant; strong openness property | đĩa thủng; hằng số tốt nhất; tính mở mạnh |
 
 Terms that the plan homes, by chapter:
 

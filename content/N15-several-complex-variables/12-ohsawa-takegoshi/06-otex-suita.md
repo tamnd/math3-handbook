@@ -23,7 +23,7 @@ Suita asked in 1972 whether this holds [@suita1972]. The statement was called th
 For $D = \Delta$ we have $c_\Delta(a) = (1 - \lvert a \rvert^2)^{-1}$ by @eq:otex-disc-capacity, and $K_\Delta(a, a) = \frac{1}{\pi} (1 - \lvert a \rvert^2)^{-2}$. So @eq:otex-suita is an equality at each point.
 :::
 
-Guan and Zhou found all cases of equality [@guanzhou2015]. We state their theorem for bounded domains. If $c_D(a)^2 = \pi K_D(a, a)$ at one point $a$, then there is a biholomorphic map from $D$ onto $\Delta \setminus E$. Here $E$ is a closed subset of $\Delta$ that is locally contained in the set $\{ v = -\infty \}$ of a subharmonic function $v \not\equiv -\infty$. The set $E$ can be empty, and the converse also holds.
+Guan and Zhou found all cases of equality [@guanzhou2015]. We state their theorem for bounded domains. If $c_D(a)^2 = \pi K_D(a, a)$ at one point $a$, then there is a biholomorphic map from $D$ onto $\Delta \setminus E$. Here $E$ is a closed subset of $\Delta$. Each point of $E$ has a connected neighborhood $U$ with a subharmonic function $v \not\equiv -\infty$ on $U$ such that $v = -\infty$ on $E \cap U$. The set $E$ can be empty, and the converse also holds.
 
 ## An annulus
 

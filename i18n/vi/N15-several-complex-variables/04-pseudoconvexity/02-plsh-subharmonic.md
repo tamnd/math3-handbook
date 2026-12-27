@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Cho một hàm lồi trên một khoảng và một hàm affine trùng với hàm lồi này tại hai điểm. Khi đó ở giữa hai điểm này, hàm lồi không vượt quá hàm affine. Trong mặt phẳng, các hàm điều hòa thay cho các hàm affine, và các đường tròn thay cho các cặp điểm. Các hàm của chương này thường không liên tục, và chúng có thể nhận giá trị $-\infty$. Một ví dụ là $\log \lvert z \rvert$.
+Cho một hàm lồi trên một khoảng và một hàm afin trùng với hàm lồi này tại hai điểm. Khi đó ở giữa hai điểm này, hàm lồi không vượt quá hàm afin. Trong mặt phẳng, các hàm điều hòa thay cho các hàm afin, và các đường tròn thay cho các cặp điểm. Các hàm của chương này thường không liên tục, và chúng có thể nhận giá trị $-\infty$. Một ví dụ là $\log \lvert z \rvert$.
 
 Cho $X$ là một không gian mêtric. Một hàm $v \colon X \to [-\infty, \infty)$ là *nửa liên tục trên* nếu tập $\{ v < c \}$ mở trong $X$ với mỗi $c \in \mathbb{R}$. Điều kiện này cũng có nghĩa là $\limsup_{x \to a} v(x) \le v(a)$ với mỗi $a \in X$. Ta cần hai tính chất của một hàm như vậy trên một không gian compact $X \ne \emptyset$.
 
