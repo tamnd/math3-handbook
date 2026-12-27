@@ -8685,3 +8685,111 @@
     vi: [định lý Morley]
   home: F8/11-morley-theorem/08-mcat-theorem
   prerequisites: [uncountably-categorical-theory, vaughtian-pair, omega-stable-theory, strongly-minimal-set]
+- id: order-property
+  term:
+    en: order property
+    vi: tính chất thứ tự
+  forms:
+    en: [order properties]
+    vi: [các tính chất thứ tự]
+  home: F8/12-stability-forking/02-stbl-order-property
+  prerequisites: [complete-theory]
+- id: stable-formula
+  term:
+    en: stable formula
+    vi: công thức ổn định
+  forms:
+    en: [stable formulas]
+    vi: [các công thức ổn định]
+  home: F8/12-stability-forking/02-stbl-order-property
+  prerequisites: [order-property]
+- id: stable-theory
+  term:
+    en: stable theory
+    vi: lý thuyết ổn định
+  forms:
+    en: [stable theories]
+    vi: [các lý thuyết ổn định]
+  home: F8/12-stability-forking/02-stbl-order-property
+  prerequisites: [stable-formula, complete-theory]
+- id: phi-type
+  term:
+    en: φ-type
+    vi: φ-kiểu
+  forms:
+    en: [φ-types]
+    vi: [các φ-kiểu]
+  home: F8/12-stability-forking/03-stbl-local-rank
+  prerequisites: [complete-type]
+- id: definable-type
+  term:
+    en: definable type
+    vi: kiểu định nghĩa được
+  forms:
+    en: [definable types]
+    vi: [các kiểu định nghĩa được]
+  home: F8/12-stability-forking/04-stbl-definable-types
+  prerequisites: [complete-type, definable-set]
+- id: heir-of-type
+  term:
+    en: heir
+    vi: kiểu thừa kế
+  forms:
+    en: [heirs]
+    vi: [các kiểu thừa kế]
+  home: F8/12-stability-forking/05-stbl-heirs
+  prerequisites: [complete-type, big-model]
+- id: coheir-of-type
+  term:
+    en: coheir
+    vi: kiểu đối thừa kế
+  forms:
+    en: [coheirs]
+    vi: [các kiểu đối thừa kế]
+  home: F8/12-stability-forking/05-stbl-heirs
+  prerequisites: [complete-type, big-model]
+- id: dividing-formula
+  term:
+    en: dividing
+    vi: sự chia
+  forms:
+    en: [divides over]
+    vi: [chia trên]
+  home: F8/12-stability-forking/06-stbl-forking
+  prerequisites: [indiscernible-sequence, big-model]
+- id: forking
+  term:
+    en: forking
+    vi: sự rẽ nhánh
+  forms:
+    en: [forks over]
+    vi: [rẽ nhánh trên]
+  home: F8/12-stability-forking/06-stbl-forking
+  prerequisites: [dividing-formula]
+- id: nonforking-independence
+  term:
+    en: independence over a model
+    vi: tính độc lập trên một mô hình
+  forms:
+    en: [independent over a model]
+    vi: [độc lập trên một mô hình]
+  home: F8/12-stability-forking/07-stbl-independence
+  prerequisites: [heir-of-type, stable-theory]
+- id: independence-property
+  term:
+    en: independence property
+    vi: tính chất độc lập
+  forms:
+    en: [independence properties]
+    vi: [các tính chất độc lập]
+  home: F8/12-stability-forking/08-stbl-map
+  prerequisites: [complete-theory]
+- id: strict-order-property
+  term:
+    en: strict order property
+    vi: tính chất thứ tự chặt
+  forms:
+    en: [strict order properties]
+    vi: [các tính chất thứ tự chặt]
+  home: F8/12-stability-forking/08-stbl-map
+  prerequisites: [complete-theory]

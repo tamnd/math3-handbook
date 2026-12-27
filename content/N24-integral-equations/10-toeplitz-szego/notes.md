@@ -16,7 +16,7 @@ Harold Widom proved the strong limit theorem in 1976 with operators, also for sy
 
 ## Where it goes
 
-Chapter 9 factors a symbol on the line in the same way as @eq:tplz-factors does it on the circle, and solves integral equations on the half line with it. Chapter 11 asks for which continuous symbols $T(a)$ is invertible up to a finite dimension. The answer is the number of turns of the curve $a(\mathbb{T})$ around 0. The compact operator $H(a) H(\tilde b)$ of @cor:tplz-product-error is the reason why such a theorem is possible.
+Chapter 9 factors a symbol on the line in the same way as @eq:tplz-factors does it on the circle, and solves integral equations on the half line with it. Chapter 11 asks for which continuous symbols $T(a)$ is invertible up to a finite dimension. The answer is: exactly when $a$ has no zero on the circle. The index is then the number of turns of the curve $a(\mathbb{T})$ around 0 with the opposite sign. The compact operator $H(a) H(\tilde b)$ of @cor:tplz-product-error is the reason why such a theorem is possible.
 
 The quotients $D_{n+1}/D_n$ and their best polynomials are the beginning of the theory of orthogonal polynomials on the circle. The book [@simon2005b] starts from there and has six proofs of the strong limit theorem. Toeplitz determinants also describe the eigenvalues of random unitary matrices: $D_n(a)$ is the mean value of $\prod_j a(z_j)$ over the eigenvalues $z_1, \dots, z_n$ of such a matrix.
 

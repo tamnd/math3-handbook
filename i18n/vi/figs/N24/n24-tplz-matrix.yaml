@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-tplz-matrix.py in Vietnamese.
+alt:
+  n24-tplz-matrix: "Hai hình vuông, mỗi hình có 5 nhân 5 ô. Bên trái: các phần tử a_0 nằm trên đường chéo, a_1 đến a_4 nằm ở phía dưới đường chéo với các sắc độ xanh lam, và a_-1 đến a_-4 nằm ở phía trên đường chéo với các sắc độ nâu. Mỗi chỉ số lấp đầy một đường song song với đường chéo. Bên phải: phần tử ở góc trên bên trái là a_1, và các chỉ số tăng dần đến a_9 ở góc dưới bên phải. Mỗi chỉ số lấp đầy một đường từ phía dưới bên trái lên phía trên bên phải, với các sắc độ xanh lam nhạt dần."
