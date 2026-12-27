@@ -17114,3 +17114,73 @@
   home: N15/06-levi-problem/07-lvpb-cousin-two
   prerequisites: [cousin-problem-first]
   mathlib: none
+- id: logarithmic-capacity-point
+  term:
+    en: logarithmic capacity with respect to a point
+    vi: dung lượng lôgarit đối với một điểm
+  forms:
+    en: [capacity with respect to a point]
+    vi: []
+  home: N15/12-ohsawa-takegoshi/02-otex-statement
+  prerequisites: [greens-function, subharmonic-function]
+  mathlib: none
+- id: ohsawa-takegoshi-theorem
+  term:
+    en: Ohsawa-Takegoshi theorem
+    vi: định lý Ohsawa-Takegoshi
+  forms:
+    en: []
+    vi: []
+  home: N15/12-ohsawa-takegoshi/02-otex-statement
+  prerequisites: [logarithmic-capacity-point, hormander-l2-theorem, pseudoconvex-domain]
+  mathlib: none
+- id: suita-conjecture
+  term:
+    en: Suita conjecture
+    vi: giả thuyết Suita
+  forms:
+    en: ["Suita's conjecture"]
+    vi: []
+  home: N15/12-ohsawa-takegoshi/06-otex-suita
+  prerequisites: [ohsawa-takegoshi-theorem, logarithmic-capacity-point]
+  mathlib: none
+- id: lelong-number
+  term:
+    en: Lelong number
+    vi: số Lelong
+  forms:
+    en: [Lelong numbers]
+    vi: []
+  home: N15/12-ohsawa-takegoshi/07-otex-siu
+  prerequisites: [plurisubharmonic-function]
+  mathlib: none
+- id: demailly-approximation
+  term:
+    en: Demailly's approximation
+    vi: xấp xỉ Demailly
+  forms:
+    en: []
+    vi: []
+  home: N15/12-ohsawa-takegoshi/07-otex-siu
+  prerequisites: [ohsawa-takegoshi-theorem, plurisubharmonic-function]
+  mathlib: none
+- id: siu-semicontinuity-theorem
+  term:
+    en: Siu's semicontinuity theorem
+    vi: định lý nửa liên tục Siu
+  forms:
+    en: []
+    vi: []
+  home: N15/12-ohsawa-takegoshi/07-otex-siu
+  prerequisites: [lelong-number, demailly-approximation, complex-analytic-set]
+  mathlib: none
+- id: multiplier-ideal-sheaf
+  term:
+    en: multiplier ideal sheaf
+    vi: bó iđêan nhân tử
+  forms:
+    en: [multiplier ideal sheaves]
+    vi: []
+  home: N15/12-ohsawa-takegoshi/08-otex-multiplier
+  prerequisites: [plurisubharmonic-function, coherent-analytic-sheaf, hormander-l2-theorem]
+  mathlib: none

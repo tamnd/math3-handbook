@@ -1,0 +1,11 @@
+key: blocki2014
+type: chapter
+authors: [Zbigniew Błocki]
+title: "A lower bound for the Bergman kernel and the Bourgain-Milman inequality"
+booktitle: Geometric Aspects of Functional Analysis
+publisher: Springer
+pages: 53-63
+year: 2014
+doi: 10.1007/978-3-319-09477-9_4
+open: false
+note: Bounds the Bergman kernel from below with the volume of the sublevel sets of Green's function.

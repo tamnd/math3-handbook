@@ -37,7 +37,7 @@ The supremum $G$ satisfies the same inequality, so $G$ is continuous at $b$. As 
 :::
 
 ::: definition def:otex-capacity (Capacity with respect to a point) {lean="none: not in Mathlib"}
-The **logarithmic capacity with respect to a point** $a$ of a bounded domain $D \subset \mathbb{C}$ is the number
+The logarithmic **capacity with respect to a point** $a$ of a bounded domain $D \subset \mathbb{C}$ is the number
 $$ c_D(a) = \exp \lim_{z \to a} \bigl( G_D(z, a) - \log \lvert z - a \rvert \bigr) > 0 . $$ {#eq:otex-capacity}
 :::
 

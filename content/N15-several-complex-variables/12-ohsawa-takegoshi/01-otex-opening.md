@@ -18,7 +18,7 @@ We integrate over $z'$, and this gives $\int_\Omega \lvert F \rvert^2 \ge \pi R^
 
 So for sets $\Omega \subseteq \mathbb{C}^{n-1} \times D(0, R)$ the best we can hope for is $C = \pi R^2$. Ohsawa and Takegoshi proved in 1987 for bounded $\Omega$ that some finite $C$ works, and it depends only on $n$ and the diameter of $\Omega$ [@ohsawatakegoshi1987]. Moreover their theorem allows a weight $e^{-\varphi}$ on both sides with any plurisubharmonic $\varphi$, and $C$ does not depend on $\varphi$. Błocki proved in 2013 that $C = \pi R^2$ is right [@blocki2013].
 
-We prove this in Sections 12.2 to 12.5. The tool is Hörmander's theorem, used with a second weight. The rest of the chapter has applications: a lower bound for the Bergman kernel in Section 12.6, the approximation of plurisubharmonic functions and Siu's theorem in Section 12.7, multiplier ideals in Section 12.8, and domains that change with a parameter in Section 12.9. The freedom in $\varphi$ makes them possible.
+We prove this in Sections 12.2 to 12.5. The tool is Hörmander's theorem, used with a second weight. The rest of the chapter has applications. Section 12.6 has a lower bound for the Bergman kernel, and Section 12.7 has Siu's theorem. Section 12.8 is on multiplier ideals, and Section 12.9 on domains that change with a parameter. The freedom in $\varphi$ makes them possible.
 
 ::: check chk:otex-opening
 1. Let $\Omega = \Omega' \times D$ with $D = \{ 0 < \lvert z_n - 1 \rvert < 2 \}$. Compare the constant extension with the extension $f(z') \, g(z_n)$ for a $g \in A^2(D)$ with $g(0) = 1$. What is the least possible number $C$?

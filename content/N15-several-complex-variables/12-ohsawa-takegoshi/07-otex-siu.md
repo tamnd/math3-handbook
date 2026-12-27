@@ -112,6 +112,6 @@ Let $(a_j)$ be a dense sequence of different points in $\Delta$, and let $\varph
 
 ::: check chk:otex-siu
 1. Compute $\nu(\varphi_m, 0)$ for $\varphi = \log \lvert z \rvert$ on $\Delta$ and $m = 1, 2, 3, 4$.
-2. Why do we need $c > 0$ in @thm:otex-siu?
+2. What is $E_0(\varphi)$? Is the set of all $x$ with $\nu(\varphi, x) > 0$ always analytic?
 3. Where does the proof of @thm:otex-siu use that the constants in @eq:otex-demailly are divided by $m$?
 :::
