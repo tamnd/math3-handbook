@@ -369,6 +369,8 @@ symbols:
         meaning: 'the projection of H^2 onto the span of 1, z, \dots, z^{n-1}, as P_n; the projection \frac12(I \pm S) on a closed curve, as P_+ and P_-; the projection of L^2(\mathbb{R}) onto L^2(0, \infty), as P_{>}'
       - scope: N15/10-stein-manifolds
         meaning: 'the open polyhedra P_\nu that exhaust a Stein manifold'
+      - scope: N15/11-bergman-kernel
+        meaning: 'the Bergman projection of an open set \Omega, as P_\Omega'
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -936,6 +938,8 @@ symbols:
         meaning: 'the value of the linear program that belongs to a problem'
       - scope: C7/11-semidefinite
         meaning: 'the weighted Laplacian of a graph'
+      - scope: N15/11-bergman-kernel
+        meaning: 'a tangential Cauchy-Riemann field on a real hypersurface'
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -2615,6 +2619,8 @@ symbols:
         meaning: 'the element of the first level stabilizer of Grigorchuk''s group with the parts g_0 and g_1'
       - scope: N15/05-l2-estimates
         meaning: 'the inner product of two functions or forms in a weighted space, linear in the second place, as (g, f)'
+      - scope: N15/11-bergman-kernel
+        meaning: 'the inner product of two square integrable functions, linear in the second place, as (g, f)'
   - latex: '\lim_{x \to .} .'
     meaning: the limit of the function f at a, as \lim_{x \to a} f(x); with a^+ or a^- the one-sided limits, with \infty the limit at infinity
     concept: function-limit
@@ -3168,6 +3174,8 @@ symbols:
         meaning: 'the space-time polynomial H_n(t, x), the coefficient of \theta^n / n! in e^{\theta x - \theta^2 t / 2}'
       - scope: P5/11-rate-distortion
         meaning: 'the entropy of the cell number of a grid of the width \Delta, as H_\Delta'
+      - scope: N15/11-bergman-kernel
+        meaning: 'the complex tangent space of a real hypersurface at a point p, as H_p'
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -3554,6 +3562,8 @@ symbols:
         meaning: 'the Kullback-Leibler neighbourhood of the true parameter with the radius \varepsilon, as K_\varepsilon'
       - scope: N15/10-stein-manifolds
         meaning: 'the compact polyhedra K_\nu that exhaust a Stein manifold'
+      - scope: N15/11-bergman-kernel
+        meaning: 'the function K_\Omega(z, w) of z for a fixed point w, as K_w'
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -17600,6 +17610,9 @@ symbols:
     meaning: 'the complete multipartite graph with r + 1 parts of size t, as K_{r+1}(t)'
     concept: complete-multipartite-graph
     volume: D7
+    local:
+      - scope: N15/11-bergman-kernel
+        meaning: 'the Bergman kernel of an open set, as K_\Omega(z, w), or with a weight, as K_\varphi(z, w)'
   - latex: 'K^{(.)}(.)'
     meaning: 'the complete k-partite k-uniform hypergraph with t vertices in each class, as K^{(k)}(t)'
     concept: complete-partite-hypergraph
@@ -18465,6 +18478,8 @@ symbols:
     local:
       - scope: N15/04-pseudoconvexity
         meaning: 'the distance from z to the complement of \Omega, as d_\Omega(z)'
+      - scope: N15/11-bergman-kernel
+        meaning: 'the Bergman distance of two points, as d_\Omega(z, w)'
   - latex: '\sim_R'
     meaning: 'the relation between two string diagrams that differ by interchange moves and by the equations in a set R'
     concept: interchange-move
@@ -20830,4 +20845,27 @@ symbols:
   # N15 Several Complex Variables, Chapter 6
   - latex: 'g_{ij}'
     meaning: 'the holomorphic function on the overlap of two sets of a cover, the difference m_i - m_j or the quotient f_i / f_j of local data'
+    volume: N15
+  # N15 Several Complex Variables, Chapter 11
+  - latex: 'A^2(.)'
+    meaning: 'the space of the square integrable holomorphic functions on an open set, as A^2(\Omega), or with the weight e^{-\varphi}, as A^2(\Omega, \varphi)'
+    concept: bergman-space
+    volume: N15
+  - latex: 'k_\Omega'
+    meaning: 'the Bergman kernel on the diagonal, k_\Omega(z) = K_\Omega(z, z)'
+    concept: bergman-kernel
+    volume: N15
+  - latex: 'g_{j\bar k}'
+    meaning: 'the matrix of the Bergman metric, the mixed second derivatives of the logarithm of the kernel'
+    concept: bergman-metric
+    volume: N15
+  - latex: '\lvert v \rvert_z'
+    meaning: 'the length of a vector v at the point z in the Bergman metric'
+    concept: bergman-metric
+    volume: N15
+  - latex: 'G_\Omega'
+    meaning: 'the determinant of (g_{j\bar k}) divided by k_\Omega, an invariant of biholomorphic maps'
+    volume: N15
+  - latex: '\bar\partial_b'
+    meaning: 'the operator that \bar\partial gives on the functions and forms of a real hypersurface'
     volume: N15
