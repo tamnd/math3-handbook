@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.43pt" height="158.01pt" viewBox="0 0 320.43 158.01">
 <!-- figure p7-dnkc-quantile-process from figs/P7/p7-dnkc-quantile-process.py, function quantile_process; fig:dnkc-quantile-process -->
-<metadata id="m3-figure">{"name": "p7-dnkc-quantile-process", "source": "figs/P7/p7-dnkc-quantile-process.py", "function": "quantile_process", "labels": ["fig:dnkc-quantile-process"], "sha256": "245313a36205f0ba49bb55dc3490b9e4aed85f214a05f6a546a8bdc641a788d5", "alt": "A path with small steps and a thin curve that stays near it, between 0.1 and 0.9. Two dashed curves lie above and below them, nearest to the axis in the middle and farther away at both ends."}</metadata>
+<metadata id="m3-figure">{"name": "p7-dnkc-quantile-process", "source": "figs/P7/p7-dnkc-quantile-process.py", "function": "quantile_process", "labels": ["fig:dnkc-quantile-process"], "sha256": "3e8a920923131686c4e22d10ca2b440eff2df72b678bb7db711da936f2623e5c", "alt": "A path with small steps and a thin curve that stays near it, between 0.1 and 0.9. Two dashed curves lie above and below them, nearest to each other in the middle and farther apart at both ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
