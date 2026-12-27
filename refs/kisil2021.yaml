@@ -1,0 +1,13 @@
+key: kisil2021
+type: article
+authors: [Anastasia V. Kisil, I. David Abrahams, Gennady Mishuris, Sergei V. Rogosin]
+title: "The Wiener-Hopf technique, its generalizations and applications: constructive and approximate methods"
+journal: Proceedings of the Royal Society A
+volume: 477
+number: 2254
+year: 2021
+pages: "20210533"
+doi: 10.1098/rspa.2021.0533
+arxiv: "2107.06088"
+open: true
+note: A survey with the history of the technique, numerical factorizations and many applications.

@@ -1,0 +1,12 @@
+key: filip2018
+type: article
+authors: [Silviu-Ioan Filip, Yuji Nakatsukasa, Lloyd N. Trefethen, Bernhard Beckermann]
+title: Rational minimax approximation via adaptive barycentric representations
+journal: SIAM Journal on Scientific Computing
+volume: 40
+number: 4
+year: 2018
+pages: A2427-A2455
+doi: 10.1137/17m1132409
+open: true
+note: The exchange method for best rational approximation in standard floating-point arithmetic. A preprint is on arXiv, 1705.10132.

@@ -75,7 +75,7 @@ $$ (S\varphi) \psi + \varphi \, S\psi = (\Phi^+ + \Phi^-)(\Psi^+ - \Psi^-) + (\P
 We show that both products have the integral 0. The function $\Phi^+ \Psi^+$ is in $C^\alpha(\Gamma)$, and it is the boundary value of $\Phi\Psi$ in $D$. By part 1 of @thm:plem-boundary-values its Cauchy integral is 0 in the outside. So @eq:plem-infinity gives $\int_\Gamma \Phi^+ \Psi^+ \, dt = 0$. The function $\Phi^- \Psi^-$ is the boundary value of $\Phi\Psi$ in the outside, so by part 2 its Cauchy integral there is $-\Phi\Psi$. By @eq:plem-infinity $z \, \Phi(z) \Psi(z) \to 0$ as $z \to \infty$, and the same formula for the density $\Phi^- \Psi^-$ gives $\int_\Gamma \Phi^- \Psi^- \, dt = 0$.
 :::
 
-So the transposed operator of $S$ for the pairing $\int_\Gamma \varphi\psi \, dt$ is $-S$. Chapter 7 uses this pairing for the adjoint equation. @exr:plem-transpose asks for a proof by an exchange of integrals.
+So the transposed operator of $S$ for the pairing $\int_\Gamma \varphi\psi \, dt$ is $-S$. Chapter 7 uses this pairing for the transposed equation. @exr:plem-transpose asks for a proof by an exchange of integrals.
 
 ## The exchange of two principal values
 

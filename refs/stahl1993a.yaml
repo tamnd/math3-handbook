@@ -1,0 +1,12 @@
+key: stahl1993a
+type: article
+authors: [Herbert Stahl]
+title: 'Best uniform rational approximation of |x| on [-1, 1]'
+journal: Russian Academy of Sciences. Sbornik Mathematics
+volume: 76
+number: 2
+year: 1993
+pages: 461-487
+doi: 10.1070/sm1993v076n02abeh003422
+open: false
+note: The exact constant 8 in the best error 8 exp(-π√n) for |x| and rational functions of the type (n, n). The Russian original is of 1992.

@@ -1,0 +1,6 @@
+# The labels of figs/F13/f13-gent-boundedness.py in Vietnamese.
+'first part of the step': 'phần thứ nhất của bước'
+'second part of the step': 'phần thứ hai của bước'
+'not reached': 'không đạt tới'
+alt:
+  f13-gent-boundedness: "Một đường thẳng gồm các vị trí, bắt đầu từ 0. Trên đường thẳng có một dải tô màu từ 0 đến 2 lũy thừa alpha, được gọi là tập M. Dải này có các vạch ở 2 lũy thừa alpha phẩy và ở hai lần giá trị ấy, trước điểm cuối của dải. Ở trên đường thẳng có hai mũi tên hình cung dài bằng nhau: một mũi tên dẫn từ 0 đến vạch thứ nhất, với dòng chữ “phần thứ nhất của bước”, và một mũi tên dẫn từ đó đến vạch thứ hai, với dòng chữ “phần thứ hai của bước”. Vị trí của s không vượt quá vạch thứ nhất. Một số n ở ngoài dải được ghi là “không đạt tới”."

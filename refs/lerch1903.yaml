@@ -1,0 +1,11 @@
+key: lerch1903
+type: article
+authors: [M. Lerch]
+title: Sur un point de la théorie des fonctions génératrices d'Abel
+journal: Acta Mathematica
+volume: 27
+year: 1903
+pages: 339-351
+doi: 10.1007/BF02421315
+open: true
+note: In French. Proves that a Laplace integral cannot vanish on an infinite arithmetic progression of positive numbers unless it vanishes identically, and gives a new proof of the approximation theorem of Weierstrass.

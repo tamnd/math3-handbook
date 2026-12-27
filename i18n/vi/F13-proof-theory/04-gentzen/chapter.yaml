@@ -1,0 +1,9 @@
+title: "Chứng minh của Gentzen về tính phi mâu thuẫn của số học Peano"
+budget: 42
+concepts: [omega-rule, infinitary-derivation, boundedness-theorem, proof-theoretic-ordinal, gentzen-jump]
+figures: [f13-gent-opening, f13-gent-omega-rule, f13-gent-induction, f13-gent-embedding, f13-gent-elimination, f13-gent-boundedness, f13-gent-jump, f13-gent-names, f13-gent-square]
+sources: [schwichtenberg1977, pohlers2009, buchholz1997, takeuti1987]
+source: content/F13-proof-theory/04-gentzen/chapter.yaml
+source_hash: "b6012182"
+translator: agent
+reviewed_by: ""
