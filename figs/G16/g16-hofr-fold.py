@@ -59,9 +59,9 @@ def draw(a, b):
     a.path(outline, color="series1", width=1.2, closed=True)
     for x in (0, 1):
         a.path([(x, -0.05), (x, 1.15)], color="muted", width=0.8, dash="dashed")
-    a.axes(-0.55, 1.55, 0, 1.2, xlabel="t", ylabel="s", xticks=(0, 1), yticks=(1,), yticklabels=("\\Delta",),
-           zero="", origin=(-0.55, 0), over=0.12)
-    a.view(-0.8, 1.85, -0.25, 1.45)
+    a.axes(-0.55, 1.55, -0.12, 1.2, xlabel="t", ylabel="s", xticks=(0, 1), yticks=(1,), yticklabels=("\\Delta",),
+           zero="", origin=(-0.55, -0.12), over=0.12)
+    a.view(-0.8, 1.85, -0.42, 1.45)
     th = np.radians(np.linspace(SECTOR[0], SECTOR[1], 80))
     b.region(np.concatenate([[(0, 0)], np.stack([RHO * np.cos(th), RHO * np.sin(th)], axis=-1)]), color="muted",
              k=0.65)

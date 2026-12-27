@@ -44,8 +44,8 @@ def draw(a, b):
     b.polygon(W, color="series1", width=1.2)
     b.path([W[3], W[4]], color="series2", width=2.4)
     u = d / nd
-    b.arrow((0, 0), 0.7 * u, color="ink", width=1.0, label="d", pos="above")
-    b.arrow((0, 0), -0.7 * u, color="ink", width=1.0, label="-d", pos="below")
+    b.arrow((0, 0), 0.6 * u, color="ink", width=1.0, label="d", pos="above")
+    b.arrow((0, 0), -0.6 * u, color="ink", width=1.0, label="-d", pos="below")
     for k in range(5):
         b.point(W[k], label=f"w_{k}", pos=math.degrees(-math.pi / 2 + ang(k)), size="footnotesize",
                 color="series2" if k == 1 else "ink")

@@ -22,19 +22,19 @@ for k in (4, K):
     assert math.isclose(c.max(), 1.0, abs_tol=1e-6) and math.isclose(c.min(), -1.0, abs_tol=1e-6)
 
 ALT = ("Two panels. In the first, eleven blue vertical wavy curves, equally spaced. Each one wiggles a little about a "
-       "vertical line, with twelve short waves on the drawn height. In the second, two curves on the same axes between "
-       "the heights -1 and 1: a dashed curve with four slow waves and a solid orange curve with twelve fast waves.")
+       "vertical line, with six short waves on the drawn height. In the second, two curves on the same axes between "
+       "the heights -1 and 1: a dashed curve with two slow waves and a solid orange curve with six fast waves.")
 
 
 @figure("g16-hofr-limit", size=(5.0, 2.3), panels=2, share=False, aspect="auto", alt=ALT)
 def draw(a, b):
-    a.axes(-1.25, 1.25, -1.6, 1.6, xlabel="q", ylabel="p", xticks=(-1, 1), yticks=(), zero="", over=0.2)
+    a.axes(-1.25, 1.25, -1.6, 1.6, xlabel="q", ylabel="p", xticks=(), yticks=(), zero="", over=0.2)
     for c in LINES:
         a.path(np.stack([c + shift, p], axis=-1), color="series1", width=0.9)
     a.view(-1.5, 1.7, -1.75, 2.0)
-    b.axes(0, 3.2, -1.15, 1.15, xlabel="p", ylabel="\\cos kp", xticks=(1, 2, 3), yticks=(-1, 1), zero="0",
-           over=0.2)
+    b.axes(0, 3.2, -1.15, 1.15, xlabel="p", ylabel="\\cos kp", xticks=(1, 2, 3), yticks=(-1, 0, 1), zero="",
+           origin=(0, -1.15), over=0.2)
     t = np.linspace(0, 3.2, 801)
     b.path(np.stack([t, np.cos(4 * t)], axis=-1), color="muted", width=1.0, dash="dashed")
     b.path(np.stack([t, np.cos(K * t)], axis=-1), color="series2", width=1.2)
-    b.view(-0.4, 3.75, -1.4, 1.65)
+    b.view(-0.4, 3.75, -1.5, 1.65)
