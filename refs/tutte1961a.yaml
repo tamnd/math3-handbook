@@ -1,0 +1,12 @@
+key: tutte1961a
+type: article
+authors: [W. T. Tutte]
+title: On the Problem of Decomposing a Graph into n Connected Factors
+journal: Journal of the London Mathematical Society
+volume: s1-36
+number: 1
+year: 1961
+pages: 221-230
+doi: 10.1112/jlms/s1-36.1.221
+open: false
+note: Proves when a graph has n spanning trees without a common edge.

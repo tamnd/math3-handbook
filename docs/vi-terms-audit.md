@@ -6011,7 +6011,7 @@ Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ họ
 
 These words were decided from the plan (docs/plan/84_c7.md) and compared with the registry and with the Vietnamese pages of C4, D1, D3, D12, D14 and P5. They hold for the whole volume. The words of C4, D1, D3, D12, A1 and P1 stay. When a chapter makes a word a registry concept, the registry term rules. The title of the volume is Tối ưu tổ hợp, as the where-next pages of C4, D3, D12 and D14 have it.
 
-These words have no firm source and wait for a native reader (#2560): preflow, excess and active vertex (of a flow), order of largest adjacency, submodular, unimodular (of a matrix), moat, contraction of a set of vertices, blossom inequality, uncrossing, laminar, T-join, polymatroid, circuit of a matroid, extended formulation, slack matrix, nonnegative rank, isolation lemma, dual fitting, integrality gap, slack (of a pair or an edge) and one-tree. The first use of each in the volume has the English word in brackets.
+These words have no firm source and wait for a native reader (#2560): preflow, excess and active vertex (of a flow), order of largest adjacency, submodular, unimodular (of a matrix), moat, contraction of a set of vertices, blossom inequality, uncrossing, laminar, T-join, polymatroid, circuit of a matroid, extended formulation, slack matrix, nonnegative rank, isolation lemma, dual fitting, integrality gap, slack (of a pair or an edge), one-tree, interval matrix, first closure and lifting (of an inequality). The first use of each in the volume has the English word in brackets.
 
 Words that need a choice:
 
@@ -6160,7 +6160,29 @@ Words from the pages of Chapter 6, for the later chapters:
 | isolation lemma; weights isolate a matching; doubtful element | bổ đề cô lập; cách cho trọng số cô lập một cặp ghép; phần tử mập mờ |
 | semidefinite program | bài toán quy hoạch nửa xác định |
 
-Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt; 5 Cặp ghép và thuật toán Edmonds; 6 Đa diện cặp ghép.
+Words from the pages of Chapter 7, for the later chapters:
+
+| English | Vietnamese |
+|---|---|
+| totally unimodular; network matrix; interval matrix | unimodular hoàn toàn; ma trận mạng; ma trận khoảng, with the English words in brackets at the first use |
+| submatrix; incidence matrix | ma trận con; ma trận liên thuộc |
+| good coloring (of rows); coloring test; signed sum | cách tô màu tốt; phép thử tô màu; tổng có dấu |
+| chain; chain of sets; antichain; ordered set | xích; xích tập hợp; phản xích; tập sắp thứ tự bộ phận |
+| integer hull; integral (polyhedron); whole (corner, point) | bao nguyên; nguyên; nguyên |
+| linear relaxation; Lagrangian relaxation; Lagrangian bound | bài toán nới lỏng tuyến tính; nới lỏng Lagrange; cận Lagrange |
+| hard condition; easy condition | điều kiện khó; điều kiện dễ |
+| Chvátal-Gomory cut; round (of cuts); first closure | nhát cắt Chvátal-Gomory; vòng; bao đóng thứ nhất |
+| to round down; to cut off, to remove (a point) | làm tròn xuống; cắt bỏ, loại |
+| cover, smallest cover (of a knapsack); cover inequality. Phủ đỉnh stays for the vertex cover | phủ, phủ cực tiểu; bất đẳng thức phủ |
+| lifting; to lift; lifted cover | phép nâng; nâng; phủ đã nâng |
+| clique inequality; odd cycle inequality | bất đẳng thức clique; bất đẳng thức chu trình lẻ |
+| 0/1 program; 0/1 point | bài toán quy hoạch 0/1; điểm 0/1 |
+| branch and cut; node (of the search tree); best solution so far | nhánh và cắt; nút; nghiệm tốt nhất |
+| thing, weight, limit (of a knapsack); to fit | đồ vật, trọng lượng, giới hạn; vừa |
+| slope (of a line); upper border | hệ số góc; đường biên trên |
+| shift; pay; need (of people) | ca; tiền công; số người cần |
+
+Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt; 5 Cặp ghép và thuật toán Edmonds; 6 Đa diện cặp ghép; 7 Tính unimodular hoàn toàn và các bài toán quy hoạch nguyên.
 
 Terms that the plan homes, by chapter:
 
