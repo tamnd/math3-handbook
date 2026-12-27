@@ -338,3 +338,56 @@ func TestPositive(t *testing.T) {
 	near(t, "eigenvalue of 1+xy", lo, (4+math.Sqrt(13))/6, 1e-9)
 	near(t, "eigenvalue of 1+xy", hi, (4+math.Sqrt(13))/6, 1e-9)
 }
+
+// TestMinimum checks the numbers for min(x, y) in the text.
+func TestMinimum(t *testing.T) {
+	tail := func(n int) float64 {
+		sum := 0.0
+		for j := 400000; j > n; j-- {
+			sum += math.Pow((float64(j)-0.5)*math.Pi, -4)
+		}
+		return math.Sqrt(sum)
+	}
+	if tail(1507) > 1e-6 || tail(1506) < 1e-6 {
+		t.Errorf("1507 is not the least number of products: %g, %g", tail(1506), tail(1507))
+	}
+	for i, want := range []float64{.0491014, .0195730, .0109678, .00720290, .00518137} {
+		about(t, "best error", tail(i+1), want, 1e-5)
+	}
+	for _, c := range [][2]float64{{10, 8.3e-4}, {20, 2.1e-4}, {40, 5.2e-5}, {80, 1.3e-5}} {
+		r := Midpoint(int(c[0]), 0, 1)
+		about(t, "error of s_1", Singular(minimum, r, r).S[0]-4/(math.Pi*math.Pi), c[1], 1e-2)
+	}
+	for _, c := range [][2]float64{{1, 1.8508}, {2, 6.4126}, {2.4, 46.293}} {
+		about(t, "u(1)", 1/math.Cos(math.Sqrt(c[0])), c[1], 1e-4)
+	}
+}
+
+// TestBestAlpha checks the table of the exercise on a blurred step.
+func TestBestAlpha(t *testing.T) {
+	const sigma = 0.05
+	r := Midpoint(100, 0, 1)
+	k := func(x, y float64) float64 {
+		return math.Exp(-(x-y)*(x-y)/(2*sigma*sigma)) / (sigma * math.Sqrt(2*math.Pi))
+	}
+	f := values(r, func(x float64) float64 {
+		if x > 0.3 && x < 0.6 {
+			return 1
+		}
+		return 0
+	})
+	s := Singular(k, r, r)
+	g := apply(k, r, f)
+	for _, c := range [][5]float64{{.1, .05503, .1372, .1420, .1691}, {.01, .005503, .1038, .1162, .1123}, {.001, .0005503, .0957, .1027, .1293}} {
+		h := noise(g, c[0])
+		d := distance(r, g, h)
+		best := math.Inf(1)
+		for i := -32; i <= 0; i++ {
+			best = min(best, distance(r, s.Tikhonov(h, math.Pow(10, float64(i)/4)), f))
+		}
+		about(t, "delta", d, c[1], 1e-3)
+		about(t, "smallest error", best, c[2], 1e-3)
+		about(t, "error for alpha = delta", distance(r, s.Tikhonov(h, d), f), c[3], 1e-3)
+		about(t, "error for alpha = delta^2", distance(r, s.Tikhonov(h, d*d), f), c[4], 1e-3)
+	}
+}

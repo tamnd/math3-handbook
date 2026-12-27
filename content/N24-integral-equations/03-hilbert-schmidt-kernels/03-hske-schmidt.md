@@ -41,11 +41,11 @@ With two products the best approximation has a smaller error than the series wit
 | $e_1(x)$ | 0.7286 | 0.8379 | 0.9685 | 1.1249 | 1.3129 |
 | $e_2(x)$ | -1.5819 | -1.0392 | -0.3188 | 0.6269 | 1.8579 |
 
-For example $k_2(1, 1) = 1.35303 \cdot 1.3129^2 + 0.105983 \cdot 1.8579^2 = 2.698$, and $e = 2.718$. This corner has the largest error of the square, $0.0201$. @fig:hske-rank shows the approximations on the diagonal.
+For example $k_2(1, 1) = 1.35303 \cdot 1.3129^2 + 0.105983 \cdot 1.8579^2 = 2.698$, and $e = 2.718$. This corner has the largest error of the square, $0.0201$. @fig:hske-rank shows the approximations on the diagonal. There the error is $\sum_{n > N} s_n e_n(x)^2$, a sum of terms that are not negative.
 :::
 
-::: figure fig:hske-rank {fig=n24-hske-rank width=0.72}
-The kernel $e^{xy}$ on the diagonal $x = y$, and its best degenerate approximations of rank 1 and 2. On this scale the approximation of rank 3 cannot be seen apart from the kernel.
+::: figure fig:hske-rank {fig=n24-hske-rank width=1.0}
+(a) The kernel $k = e^{xy}$ on the diagonal $x = y$ (wide line), and its best degenerate approximations of rank 1 and 2. (b) The errors of the ranks 1, 2 and 3 on the diagonal. The second is multiplied by 20 and the third by 600.
 :::
 
 ## The same numbers in the operator norm
