@@ -1,0 +1,13 @@
+key: kress2014
+type: book
+authors: [Rainer Kress]
+title: Linear Integral Equations
+edition: 3
+publisher: Springer, New York
+series: Applied Mathematical Sciences
+volume: 82
+year: 2014
+doi: 10.1007/978-1-4614-9593-2
+isbn: 978-1-4614-9592-5
+open: false
+note: A graduate text on the Riesz theory, the Fredholm alternative in dual systems, potential theory, singular equations, numerical methods and equations of the first kind.
