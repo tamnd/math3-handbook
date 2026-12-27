@@ -20,7 +20,7 @@ for a in range(5):
     for b in range(5):
         assert (add(a, b), mul(a, b), power(a, b)) == (a + b, a * b, a ** b)
 
-WI, HI = 5.05, 2.5
+WI, HI = 5.05, 2.35
 ALT = ("Three layers, one above the other. The lowest layer has four boxes: S, the next number; sum; product; power. "
        "Arrows lead from S to sum, from sum to product and from product to power, since each function is defined from "
        "the one before it. The middle layer has two equations over each of the last three boxes: x + 0 = x and x + S(y) "

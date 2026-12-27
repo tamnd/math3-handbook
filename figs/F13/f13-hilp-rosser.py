@@ -22,7 +22,7 @@ assert search(UPPER) == (4, "A")
 K = search(LOWER)[0]
 assert search(LOWER) == (K, "not A") and "A" not in LOWER[:K]
 
-HI = 2.05
+HI = 1.9
 ALT = ("Two rows of eight cells, each cell a possible proof, with the codes 0, 1, 2, 3 and so on over the cells. In the "
        "upper row the cell with the code 4 is dark and has the letter A. An arrow runs along the row and stops there: A "
        "has a Rosser proof. In the lower row A is the equation 0 = 1. The cell with the code k has a proof of not A, "
@@ -34,7 +34,7 @@ ALT = ("Two rows of eight cells, each cell a possible proof, with the codes 0, 1
 def rosser(c):
     W, H = (FULL - 0.12) * 2.54, (HI - 0.12) * 2.54
     c.view(0, W, 0, H)
-    x0, d, h = 1.7, 0.92, 0.62
+    x0, d, h = 1.7, 0.98, 0.62
     for row, y, title, stop in ((UPPER, 2.95, "any $A$", 4), (LOWER, 0.75, "$A$ is $0 = 1$", K)):
         c.text((0.02, y + h / 2), title, pos="right", size="footnotesize", gap=0)
         for i, s in enumerate(row):

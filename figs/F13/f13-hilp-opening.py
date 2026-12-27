@@ -59,7 +59,7 @@ ALT = ("A derivation tree with the conclusion SS0 plus SS0 equals SSSS0 at the b
        "from S of (SS0 plus 0) equals SSS0. The last one comes by S on both sides from SS0 plus 0 equals SS0, an "
        "instance of the rule for a sum with 0.")
 
-HI = 1.85
+HI = 1.7
 ROW = 0.78
 
 

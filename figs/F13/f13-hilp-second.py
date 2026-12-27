@@ -17,7 +17,7 @@ for g, bg, bbg, bb in product([False, True], repeat=4):
         if fixed:
             assert bb or g          # Con_T -> G, where Con_T is "not Box bottom"
 
-HI = 2.4
+HI = 2.2
 ALT = ("Two boxes, one above the other. The upper box is PRA. At its left is Box G. One arrow goes up from Box G to Box "
        "Box G, with the words third condition. Another arrow goes down to Box of (Box G implies bottom), with the words "
        "equivalence for G. From these two an arrow each leads to Box bottom. An arrow with the words turned around "
@@ -36,7 +36,7 @@ def second(c):
     c.label((0.2, H - 0.32), r"\mathsf{PRA}", pos="right", size="small", color="accent", gap=0)
     c.label((0.2, split - 0.3), r"T", pos="right", size="small", gap=0)
     m = (split + 0.2 + H) / 2
-    up, lo = m + 0.85, m - 0.85
+    up, lo = m + 0.75, m - 0.85
     c.label((1.0, m), box + "G", pos="center", size="normalsize")
     c.label((5.2, up), box + box + "G", pos="center", size="normalsize")
     c.label((5.2, lo), box + r"(" + box + r"G \to \bot)", pos="center", size="normalsize")

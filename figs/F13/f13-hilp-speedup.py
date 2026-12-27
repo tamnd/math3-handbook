@@ -9,7 +9,7 @@ for _ in range(4):
     T.append(2 ** T[-1])
 assert T == [1, 2, 4, 16, 65536]
 
-HI = 1.6
+HI = 1.45
 ALT = ("A horizontal line with marks at equal distances: 2 sub 0, 2 sub 1, 2 sub 2, 2 sub 3, 2 sub 4, with the values 1, "
        "2, 4, 16 and 65536 under them, then dots, then the mark 2 sub p. A dot near the left end, after 2 sub 4, is "
        "the code p of the proof in PA with the axiom Con of PA. A tinted band covers the line from the left end to "
@@ -28,10 +28,10 @@ def speedup(c):
         c.segment((a, y), (b, y), width=0.8)
     c.label((x0 + 5.8 * d, y), r"\cdots", pos="center", size="small")
     for i, v in enumerate(T):
-        c.tick((x0 + i * d, y), (1, 0), length=7)
+        c.tick((x0 + i * d, y), (0, 1), length=7)
         c.label((x0 + i * d, y - 0.12), f"2_{{{i}}}", pos="below", size="small")
         c.label((x0 + i * d, y - 0.55), str(v), pos="below", size="scriptsize", color="muted")
-    c.tick((xp, y), (1, 0), length=9, color="accent", width=1.2)
+    c.tick((xp, y), (0, 1), length=9, color="accent", width=1.2)
     c.label((xp, y - 0.12), "2_p", pos="below", size="small", color="accent")
     p = x0 + 4.45 * d
     c.point((p, y), color="ink", r=2.2)
