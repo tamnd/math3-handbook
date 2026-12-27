@@ -79,7 +79,7 @@ So a program can check an axiom: it computes $\sim$ by the method of congruence 
 
 - (a) If a set of literals is valid, then so is each larger set, and so is each set that we get by a substitution of terms for free variables.
 - (b) If $\Lambda, L$ and $\Lambda, \neg L$ are valid for a literal $L$, then $\Lambda$ is valid.
-- (c) If $=$ does not occur in $\Lambda$, then $\Lambda$ is valid only if it contains $\top$ or a pair $P(\vec t\,), \neg P(\vec t\,)$.
+- (c) If neither $=$ nor $\neq$ occurs in $\Lambda$, then $\Lambda$ is valid only if it contains $\top$ or a pair $P(\vec t\,), \neg P(\vec t\,)$.
 - (d) If $\Lambda$ has an equation $t = t$, or literals $t \neq u$, $\neg L[t/x]$, $L[u/x]$, then $\Lambda$ is valid.
 
 For (b), take a structure and an assignment. One of $L$ and $\neg L$ is false, so a member of $\Lambda$ is true. Consequence (b) is a cut on a literal, already made inside the axioms. This is the reason for our wide definition. With axioms $\Gamma, P, \neg P$ and $\Gamma, t = t$ only, the other laws of equality would need axioms too, and cuts with them could not be removed. Here all cuts will go.

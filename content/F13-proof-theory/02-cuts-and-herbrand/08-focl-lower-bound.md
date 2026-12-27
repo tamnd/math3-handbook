@@ -95,7 +95,7 @@ The program of @sec:focl-computing builds the short derivation, checks each step
 | 3 | 33 | 195 | 16 | 16 | 104 | 186 |
 | 4 | 41 | 393 | 65536 | not run | not run | not run |
 
-The elimination finds exactly the $2_k$ instances that the theorem asks for. For $k \leq 2$ the derivation without cuts is smaller than the one with the cut. For $k = 4$ it has at least 65536 steps for $\exists$, while the derivation with the cut has 393 sequents. The upper bound of @thm:focl-cut-elimination has more levels, since the cut formula has rank $4k + 2$: it is a tower of $4k + 3$ exponentials.
+The elimination finds exactly the $2_k$ instances that the theorem asks for. For $k \leq 2$ the derivation without cuts is smaller than the one with the cut. For $k = 3$ it has fewer sequents, but it is higher. For $k = 4$ it has at least 65536 steps for $\exists$, while the derivation with the cut has 393 sequents. The upper bound of @thm:focl-cut-elimination has more levels, since the cut formula has rank $4k + 2$: it is a tower of $4k + 3$ exponentials.
 
 ::: check chk:focl-lower-bound
 1. What do the numbers $z_2, z_1, z_0$ in $C_2$ have to be under the reading $z = y + 2^x$?

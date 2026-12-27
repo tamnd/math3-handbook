@@ -46,14 +46,14 @@ The terms can be read from each derivation without cuts of $\exists \vec x \, A$
 :::
 
 ::: proof
-*From 1 to 2.* A derivation in natural deduction uses only finitely many sentences of $U$. By @prop:focl-equivalent and @thm:focl-cut-elimination, there is a derivation without cuts of the sequent $\Gamma$ that consists of $\exists \vec x \, A$ and of $\exists \vec y \, \neg B$ for these sentences $\forall \vec y \, B$. All formulas of $\Gamma$ are prenex and have only the quantifier $\exists$. By the subformula property there is no step for $\forall$, and each formula of the derivation that begins with $\exists$ is $\exists \vec x \, A$ or $\exists \vec y \, \neg B$ with terms for the first few variables. So each minor formula without quantifiers in a step for $\exists$ is an instance $A(\vec t\,)$ or $\neg B(\vec s\,)$. By @lem:focl-instances, a finite set of such instances is valid.
+*From 1 to 2.* A derivation in natural deduction uses only finitely many sentences of $U$. By @prop:focl-equivalent and @thm:focl-cut-elimination, there is a derivation without cuts of the sequent $\Gamma$ that consists of $\exists \vec x \, A$ and of $\exists \vec y \, \neg B$ for these sentences $\forall \vec y \, B$. All formulas of $\Gamma$ are prenex and have only the quantifier $\exists$. By the subformula property there is no step for $\forall$, and each formula of the derivation that begins with $\exists$ is $\exists \vec x \, A$ or $\exists \vec y \, \neg B$ with terms for the first few variables. So each minor formula without quantifiers in a step for $\exists$ is an instance $A(\vec t\,)$ or $\neg B(\vec s\,)$. A formula of $\Gamma$ without quantifiers counts as an instance of itself. By @lem:focl-instances, a finite set of such instances is valid.
 
 The terms may have free variables. Put a constant for all of them; the set stays valid. If no instance of $A$ is in the set, add one, which is possible since there is a constant. The set now consists of $\neg B_1, \dots, \neg B_n, A(\vec t_1), \dots, A(\vec t_m)$, and its disjunction is the formula in 2.
 
 *From 2 to 1.* From $U$ we derive $B_1, \dots, B_n$ by ${\forall}\mathrm{E}$. The valid formula in 2 is derivable by completeness, and so $U \vdash A(\vec t_1) \vee \dots \vee A(\vec t_m)$. Each $A(\vec t_i)$ gives $\exists \vec x \, A$ by ${\exists}\mathrm{I}$, and ${\vee}\mathrm{E}$ joins the cases.
 :::
 
-The theorem is called **Herbrand's theorem**. It turns a question about quantifiers into a question about finitely many formulas without them. The disjunction $A(\vec t_1) \vee \dots \vee A(\vec t_m)$ is called a *Herbrand disjunction*. If the derivation has height $h$, it has fewer than $2^h$ steps for $\exists$, and so there are fewer than $2^h$ instances in it, before a constant is added. If the language has no constant, we add one. Structures are not empty, so this does not change which sentences of the old language are derivable.
+The theorem is called **Herbrand's theorem**. It turns a question about quantifiers into a question about finitely many formulas without them. The disjunction $A(\vec t_1) \vee \dots \vee A(\vec t_m)$ is called a *Herbrand disjunction*. If the derivation has height $h$, it has fewer than $2^h$ steps for $\exists$, and so there are fewer than $2^h$ instances in it, if none was added by hand. If the language has no constant, we add one. Structures are not empty, so this does not change which sentences of the old language are derivable.
 
 ::: example ex:focl-two-pairs (The opening question)
 Let $U$ consist of $\neg Q(s)$ and $Q(p(p(s, s), s))$; they have no quantifiers, and so they are universal sentences. In @sec:focl-opening we proved $\exists x \, \exists y \, E(x, y)$ from $U$. The formula
@@ -77,9 +77,9 @@ The theorem needs universal axioms. From $U = \{\exists x \, P(x)\}$ we get $\ex
 
 ## Search
 
-The theorem gives a method to find the list with no derivation in hand. List all closed terms, those of small depth first. For $k = 0, 1, 2, \dots$ take all instances of the matrices with terms of depth at most $k$, and test by @lem:focl-quantifier-free whether they are valid together. If $\exists \vec x \, A$ follows from finitely many universal sentences, then the search ends with a list. @sec:focl-computing has the program.
+The theorem gives a method to find the list with no derivation in hand. List all closed terms, those of small depth first. For $k = 0, 1, 2, \dots$ take all instances of $A$, and of $\neg B$ for each axiom $\forall \vec y \, B$, with terms of depth at most $k$. Then test by @lem:focl-quantifier-free whether they are valid together. If $\exists \vec x \, A$ follows from finitely many universal sentences, then the search ends with a list. @sec:focl-computing has the program.
 
-If $\exists \vec x \, A$ does not follow, the search runs for ever, unless there are only finitely many closed terms. So for a language with constants only the search is a decision method. In general it is not, and @prop:focl-no-bound will show that no program can tell in advance how large the depth of the terms must be.
+If $\exists \vec x \, A$ does not follow, the search runs for ever, unless there are only finitely many closed terms. So for a language with finitely many constants and no other function symbols the search is a decision method. In general it is not, and @prop:focl-no-bound will show that no program can tell in advance how large the depth of the terms must be.
 
 ::: check chk:focl-herbrand
 1. Let $c$ and $d$ be constants. Find a Herbrand disjunction for $\exists x \, (P(x) \to P(c) \wedge P(d))$. How many members does it need?

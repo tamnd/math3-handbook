@@ -58,7 +58,7 @@ In the last line the axiom has $L = \neg (a \leq b)$ on the left, so $C = \neg L
 The languages of the two sentences of @ex:focl-order. The formula $A$ uses $P$ and $\leq$, and $B$ uses $Q$ and $\leq$. The interpolants use only the common part. An arrow is an implication that is derivable.
 :::
 
-For equality, @exr:focl-interpolation-equality takes the laws of equality as axioms. Craig proved the theorem with equality and function symbols [@craig1957]. Function symbols need care, because a term with a symbol of one side can stand in the interpolant and must be replaced by a variable with a quantifier. Lyndon showed that the signs can be kept apart [@lyndon1959]: a relation symbol occurs in $C$ without negation only if it does so in both $A$ and $B$, and in the same way with negation. The proof above gives this as well, since a literal enters $C$ only in the last case of the axioms.
+For equality, @exr:focl-interpolation-equality takes the laws of equality as axioms. Craig proved the theorem with equality, for a language without function symbols [@craig1957]. With equality it also holds for languages with function symbols. They need care, because a term with a symbol of one side can stand in the interpolant and must be replaced by a variable with a quantifier. Lyndon showed that the signs can be kept apart [@lyndon1959]: a relation symbol occurs in $C$ without negation only if it does so in both $A$ and $B$, and in the same way with negation. The proof above gives this as well, since a literal enters $C$ only in the last case of the axioms.
 
 ::: check chk:focl-interpolation
 1. Let $A$ be $\forall x \, P(x)$ and let $B$ be $\exists x \, P(x) \vee R$. Derive $\neg A, B$ and find the interpolant.

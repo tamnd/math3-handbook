@@ -29,7 +29,7 @@ const (
 	App
 )
 
-// V is the free variable x.
+// V is the free variable x. A variable and a constant must not have the same name.
 func V(x string) Term { return Term{Kind: Free, Name: x} }
 
 // F is the term f(args), or the constant f.

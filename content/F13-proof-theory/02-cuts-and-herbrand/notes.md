@@ -18,12 +18,12 @@ That the towers cannot be avoided was proved independently by Statman [@statman1
 
 Chapter 4 uses this calculus with one new rule for numbers, which has infinitely many premises. The heights are then ordinals, and the same reduction lemma bounds them by ordinal sums. Induction is no axiom there, and so the cuts can go again. In arithmetic with finite derivations they cannot all go: Chapter 8 keeps the cuts on a small class of formulas and reads bounds from what is left.
 
-The planned volume F22 takes terms and bounds out of proofs in analysis. Its first tool is the method of @sec:focl-herbrand. The search of @sec:focl-computing is the start of automated proof. Programs for this use resolution, which finds the terms by solving equations between terms.
+The planned volume F22 takes terms and bounds out of proofs in analysis. Its first tool is the method of @sec:focl-herbrand. The search of @sec:focl-computing is the start of automated proof. Programs for this use resolution, which finds the terms by solving equations between terms. The planned volume D24 Circuit and Proof Complexity asks how long proofs in propositional logic must be.
 
 ## Other books
 
 - Troelstra and Schwichtenberg [@troelstra2000], Chapters 3 to 5, treat many sequent calculi side by side. They compare the rules with lists, with multisets and with sets, and they have the bounds with full proofs.
-- Schwichtenberg [@schwichtenberg1977] gives in one article the one-sided calculus, the elimination of cuts with height and rank, and the step to infinite derivations. It is the best preparation for Chapter 4.
+- Schwichtenberg [@schwichtenberg1977] gives in one article the one-sided calculus, the elimination of cuts with height and rank, and the step to infinite derivations. It prepares for Chapter 4.
 - Takeuti [@takeuti1987], Chapter 1, stays with the calculus of Gentzen and with his proof. It also has the midsequent theorem and interpolation.
 - Buss [@buss1998], Chapter 1, is a survey with proofs. It measures the size of derivations, and it treats Herbrand, interpolation and resolution.
-- Avigad [@avigad2022], Chapters 6 and 7, is a recent text at the level of this chapter. Section 7.5 has the elimination of Skolem functions with equality.
+- Avigad [@avigad2022], Chapters 6 and 7, is a recent text at the level of this chapter. Section 7.5 is on Skolemization in classical theories.

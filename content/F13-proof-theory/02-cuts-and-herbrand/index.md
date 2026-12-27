@@ -23,7 +23,7 @@ After this chapter you can:
 - replace a quantifier by a new function symbol, and say what this changes and what it does not change;
 - bring a derivation into the form in which all quantifier steps stand at the end;
 - read an interpolant from a derivation without cuts;
-- give a sequence of sequents for which each derivation without cuts is larger than each fixed tower of exponentials.
+- give a sequence of sequents with short derivations by one cut, such that no fixed tower of exponentials bounds the derivations without cuts.
 
 ## Prerequisites
 

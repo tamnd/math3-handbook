@@ -2,7 +2,7 @@
 title: Computing
 ---
 
-All proofs of this chapter up to @sec:focl-herbrand are programs. This section writes two of them down: the elimination of cuts, and the search for the terms of Herbrand. The code is in the packages `cutelim` and `herbrand`.
+Some proofs of this chapter are programs: those of @lem:focl-inversion, @lem:focl-reduction and @thm:focl-cut-elimination, and the step from 1 to 2 in @thm:focl-herbrand. This section writes down two programs: the elimination of cuts, and the search for the terms of Herbrand. The code is in the packages `cutelim` and `herbrand`.
 
 ## Derivations as data
 

@@ -39,7 +39,7 @@ Two steps for $\exists$ below it, first with $c$ and then with $d$, give $H, G$.
 The derivation of @ex:focl-midsequent before and after the exchange. On the left the step for $\wedge$ is the last one. On the right it stands above the midsequent, which is marked, and the two steps for $\exists$ are the last ones. $H_c$ and $H_d$ are the two instances of the matrix of $H$.
 :::
 
-If all formulas of $\Gamma$ begin with $\exists$ or have no quantifiers, then the midsequent is a Herbrand disjunction. If there are also quantifiers $\forall$, it is a Herbrand disjunction in which variables stand for the values of the Herbrand functions. So @thm:focl-midsequent is a second form of the theorem of Herbrand, and it needs no new function symbols.
+If the formulas of $\Gamma$ have no quantifier other than $\exists$, then the midsequent is a Herbrand disjunction. If there are also quantifiers $\forall$, it is a Herbrand disjunction in which variables stand for the values of the Herbrand functions. So @thm:focl-midsequent is a second form of the theorem of Herbrand, and it needs no new function symbols.
 
 The theorem is false for formulas that are not prenex. Take $\forall x \, P(x) \vee \exists x \, \neg P(x)$. Its last step must be one for $\vee$ in each derivation without cuts, and steps for quantifiers must stand above it. For such formulas one first takes a prenex form.
 

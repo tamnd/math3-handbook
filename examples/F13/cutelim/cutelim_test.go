@@ -17,6 +17,9 @@ func check(t *testing.T, d *Derivation) {
 // the derivation after the elimination of the cut.
 func TestShort(t *testing.T) {
 	towers := []int{1, 2, 4, 16}
+	// the table of the section: height and size with the cut, and after the elimination
+	before := [][2]int{{4, 9}, {18, 39}, {27, 93}, {33, 195}, {41, 393}}
+	after := [][2]int{{2, 3}, {11, 16}, {26, 47}, {104, 186}}
 	for k := 0; k <= 8; k++ {
 		d := Short(k)
 		check(t, d)
@@ -26,13 +29,24 @@ func TestShort(t *testing.T) {
 		if d.CutRank() != 4*k+3 {
 			t.Errorf("k = %d: cut rank %d", k, d.CutRank())
 		}
-		t.Logf("k = %d: height %d, size %d, cut rank %d", k, d.Height(), d.Size(), d.CutRank())
+		if k < len(before) && before[k] != [2]int{d.Height(), d.Size()} {
+			t.Errorf("k = %d: height %d, size %d, want %v", k, d.Height(), d.Size(), before[k])
+		}
 	}
 	for k := 0; k <= 3; k++ {
-		d := Eliminate(Short(k))
+		d, most := Short(k), 0
+		for r := d.CutRank() - 1; r >= 0; r-- { // the loop of Eliminate, with the size after each level
+			d = Lower(d, r)
+			most = max(most, d.Size())
+		}
 		check(t, d)
+		if k == 3 && most != 901 {
+			t.Errorf("at most %d sequents at the end of a level, want 901", most)
+		}
 		n := len(d.Terms(NotHyp1))
-		t.Logf("k = %d: after elimination height %d, size %d, instances %d", k, d.Height(), d.Size(), n)
+		if after[k] != [2]int{d.Height(), d.Size()} {
+			t.Errorf("k = %d: after elimination height %d, size %d, want %v", k, d.Height(), d.Size(), after[k])
+		}
 		if d.CutRank() != 0 || n != towers[k] {
 			t.Errorf("k = %d: cut rank %d, %d instances", k, d.CutRank(), n)
 		}

@@ -14,7 +14,7 @@ Read the sentence as a game. You name a person $x$. Then an opponent names a per
 Let $A$ be a prenex sentence $Q_1 x_1 \dots Q_n x_n \, M$ with the matrix $M$. For each $j$ with $Q_j = \forall$ take a new function symbol $f_j$, whose arguments are the variables $x_i$ with $i < j$ and $Q_i = \exists$. If there are none, $f_j$ is a new constant. In $M$ replace each such $x_j$ by $f_j$ with its arguments, and call the result $M^H$. The **Herbrand normal form** $A^H$ of $A$ is the sentence $M^H$ with the quantifiers $\exists x_i$ of $A$ in front. For a set $\Gamma$ of prenex sentences, $\Gamma^H$ is the set of their Herbrand normal forms, with different new symbols for different sentences.
 :::
 
-For example, $(\forall x \, \exists y \, \forall z \, R(x, y, z))^H$ is $\exists y \, R(a, y, f(y))$ with a new constant $a$ and a new symbol $f$. The [[herbrand-normal-form]] of the drinker sentence is $\exists x \, (D(x) \to D(f(x)))$. This is the sentence of @ex:focl-two-terms. It is valid, and it needs two terms.
+For example, $(\forall x \, \exists y \, \forall z \, R(x, y, z))^H$ is $\exists y \, R(a, y, f(y))$ with a new constant $a$ and a new symbol $f$. The [[herbrand-normal-form]] of the drinker sentence is $\exists x \, (D(x) \to D(f(x)))$. This is the sentence of @ex:focl-two-terms with $D$ for $P$. It is valid, and it needs two terms.
 
 ::: theorem thm:focl-herbrand-general (Herbrand's theorem for each sentence) {lean="none: Herbrand's theorem is not in Mathlib"}
 Let $\Gamma$ be a finite set of prenex sentences. Take the language of $\Gamma^H$, with one more constant if it has none. These are equivalent:
@@ -78,7 +78,7 @@ With the sign $=$ the replacement of terms by variables can fail. For example, l
 ## The search has no computable bound
 
 ::: proposition prop:focl-no-bound (No computable bound on the terms) {lean="none: this undecidability result is not in Mathlib"}
-Let $A$ be free of quantifiers. A *depth bound* for the sentence $\exists \vec x \, A$ is a number $N$ such that a valid $\exists \vec x \, A$ has finitely many closed instances of $A$, with terms of depth at most $N$, that are valid together. No program computes a depth bound for each such sentence.
+Let $A$ be free of quantifiers. A *depth bound* for the sentence $\exists \vec x \, A$ is a number $N$ with this property: if $\exists \vec x \, A$ is valid, then finitely many closed instances of $A$ with terms of depth at most $N$ are valid together. No program computes a depth bound for each such sentence.
 :::
 
 ::: proof
