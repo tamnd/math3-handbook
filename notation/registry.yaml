@@ -459,6 +459,8 @@ symbols:
         meaning: 'the value of the output of the circuit C for the word x, as C(x)'
       - scope: F14/11-tannakian-categories
         meaning: 'the span of the matrix coefficients of a representation V in the algebra of functions, as C(V)'
+      - scope: N15/08-analytic-sets
+        meaning: 'the cone in \mathbb{C}^{n + 1} without 0 of a set V in projective n-space, as C(V)'
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -8558,6 +8560,8 @@ symbols:
         meaning: 'the value of a closed circle in the Temperley-Lieb category, an element of the field K'
       - scope: C9/11-post-quantum
         meaning: 'the failure probability of an encryption scheme'
+      - scope: N15/08-analytic-sets
+        meaning: 'the discriminant of the Weierstrass polynomial of the first dependent coordinate, a function of z'''
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -17157,6 +17161,9 @@ symbols:
     meaning: 'the Torelli group of the closed surface of genus g, as \mathcal{I}(S_g)'
     concept: torelli-group
     volume: G17
+    local:
+      - scope: N15/08-analytic-sets
+        meaning: 'the ideal of the germs at x that vanish on an analytic set A near x, as \mathcal{I}(A_x)'
   # D7 Extremal Combinatorics, Chapter 3
   - latex: '\mathbb{F}_p[\sqrt d]'
     meaning: 'the field with p^2 elements x + y \sqrt d, for an odd prime p and a number d that is not a square modulo p'
@@ -19477,4 +19484,20 @@ symbols:
     volume: N15
   - latex: '\operatorname{ord} f'
     meaning: the order of a germ f, the least degree of a term of its power series
+    volume: N15
+  # N15 Several Complex Variables, Chapter 8
+  - latex: '\mathcal{V}(.)'
+    meaning: 'the germ of the common zeros of an ideal of germs of holomorphic functions, as \mathcal{V}(I)'
+    volume: N15
+  - latex: '\operatorname{Reg} A'
+    meaning: the set of the regular points of an analytic set A
+    concept: regular-point-analytic-set
+    volume: N15
+  - latex: '\operatorname{Sing} A'
+    meaning: the set of the singular points of an analytic set A
+    concept: regular-point-analytic-set
+    volume: N15
+  - latex: 'A_\delta'
+    meaning: 'the part of an analytic set over the points at which the discriminant \delta is not 0'
+    concept: local-parametrization-theorem
     volume: N15

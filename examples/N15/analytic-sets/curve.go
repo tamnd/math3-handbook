@@ -100,6 +100,8 @@ type Term struct {
 	I, J int
 }
 
+// region sheets
+
 // Sheets returns the number of sheets near 0 of the curve f = 0 in C^2 over a
 // line, for the projection along the direction (u, v). It is the order of
 // f(su, sv) at s = 0. The result is 0 if the direction lies in the curve.
@@ -124,3 +126,5 @@ func Sheets(f []Term, u, v int64) int {
 	}
 	return 0
 }
+
+// endregion
