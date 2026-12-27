@@ -1,0 +1,8 @@
+key: katsevich2024
+type: preprint
+authors: [Anya Katsevich]
+title: "Improved dimension dependence in the Bernstein von Mises Theorem via a new Laplace approximation bound"
+year: 2024
+arxiv: "2308.06899"
+open: true
+note: First version of 14 August 2023, version 3 of 4 November 2024. Up to a coefficient that depends on the model, a number of data much larger than the square of the dimension is enough in generalized linear models and for multinomial data.

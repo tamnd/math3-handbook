@@ -3357,6 +3357,8 @@ symbols:
         meaning: 'the centralizer of the identity component of U_\alpha, as K_\alpha'
       - scope: F14
         meaning: 'the field K as a graded vector space in the degree a, for an element a of a group, as K_a'
+      - scope: P7/11-bernstein-von-mises
+        meaning: 'the Kullback-Leibler neighbourhood of the true parameter with the radius \varepsilon, as K_\varepsilon'
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -6045,6 +6047,8 @@ symbols:
         meaning: 'the plane of the lines through a point a, as \Pi_a, or of the lines in a plane h, as \Pi_h'
       - scope: T8/09-subspace-theorem
         meaning: 'the parametric convex body of the x with |L_i(x)| \leq Q^{c_i} for all i, as \Pi_c(Q)'
+      - scope: P7/11-bernstein-von-mises
+        meaning: 'the posterior law after n observations, as \Pi_n'
   - latex: '\hat{0}'
     meaning: the least element of a poset; \hat{1} is the greatest element
     concept: graded-poset
@@ -19250,4 +19254,14 @@ symbols:
   - latex: '\mathrm{CV}(h)'
     meaning: 'the criterion of cross-validation for the bandwidth h of a kernel density estimate'
     concept: cross-validation
+    volume: P7
+  # P7 Mathematical Statistics, Chapter 11
+  - latex: '\tilde\Pi_n'
+    meaning: 'the posterior law of \sqrt n (\theta - \theta_0)'
+    volume: P7
+  - latex: '\hat\ell_j'
+    meaning: 'the largest log likelihood of the model M_j'
+    volume: P7
+  - latex: 'B_{10}'
+    meaning: 'the Bayes factor of the model M_1 against the model M_0'
     volume: P7

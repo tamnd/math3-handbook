@@ -13,11 +13,7 @@ We measure the difference of two laws by the total variation distance $d_{TV}(P,
 
 In the first row the distance falls by a factor near $\sqrt{10}$ for ten times the data (@fig:brvm-coin). The second row belongs to Carl, who is sure that the coin prefers heads.
 
-::: figure fig:brvm-coin {fig=p7-brvm-coin width=0.98 panels=3}
-Posterior densities for the uniform prior (solid) and the densities of $N(0.3, 0.21/n)$ (dashed), with $30$ percent heads. (a) $n = 10$. (b) $n = 100$. (c) $n = 1000$. The horizontal axis is $\theta$, with a shorter range in each panel.
-:::
-
-Does this happen for every prior and every model? Section 11.4 proves it for smooth models, and Section 11.5 says which statements of Ann are then true for Bob.
+Does this happen for every prior and every model? Section 11.4 proves it under conditions on both, and Section 11.5 says which statements of Ann are then true for Bob.
 
 ::: check chk:brvm-opening
 1. Ann and Bob give chances to the event $\theta \le 0.25$ after $1000$ tosses. How far apart can the two chances be?

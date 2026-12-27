@@ -25,7 +25,7 @@ title: Solutions
 :::
 
 ::: answer chk:brvm-consequences
-1. Part 2. The total variation distance sees only the mass far away and not the distance. A posterior law with a very small mass far away can have an infinite mean.
+1. Part 2. The total variation distance sees only the mass far away and not the distance. A posterior law with a small mass far away can have an infinite mean.
 2. To $1$. By @eq:brvm-consistent the mass gathers near the true $\theta < \theta_0$.
 :::
 

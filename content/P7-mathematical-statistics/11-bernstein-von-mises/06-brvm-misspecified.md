@@ -26,7 +26,7 @@ Then the total variation distance between the law of $\sqrt n \, (\theta - \thet
 
 The proof is in [@kleijnvandervaart2012, Theorem 2.1 and Lemma 2.1]. The center $V^{-1} G_n s$ has the covariance $V^{-1} S V^{-1}$, but the posterior covariance is near $\frac1n V^{-1}$. So credible intervals can be too short or too long.
 
-*Two repairs.* The law $N(\hat\theta_n, \frac1n \hat V^{-1} \hat S \hat V^{-1})$ with the estimates of @prop:mzes-sandwich-consistent has the right width, but it is not the posterior law of a prior and a model. Or one replaces $L_n$ by a power $L_n^\eta$. This changes $V$ to $\eta V$ and leaves the center alone. In @ex:brvm-wrong-variance $\eta = \frac14$ is right. But one number $\eta$ can repair $V^{-1}$ only if $S = \frac1\eta V$. And if $\theta^*$ is not what we want to know, no width helps.
+*Two repairs.* The law $N(\hat\theta_n, \frac1n \hat V^{-1} \hat S \hat V^{-1})$ with the estimates of @prop:mzes-sandwich-consistent has the right width, but it is not the posterior law of a prior and a model. Or one replaces $L_n$ by a power $L_n^\eta$. This changes $V$ to $\eta V$ and does not move the center. In @ex:brvm-wrong-variance $\eta = \frac14$ is right. But one number $\eta$ can repair $V^{-1}$ only if $S = \frac1\eta V$. And if $\theta^*$ is not what we want to know, no width helps.
 
 ::: check chk:brvm-misspecified
 1. In @ex:brvm-wrong-variance let the data have the variance $\frac14$. What is the coverage of the interval?
