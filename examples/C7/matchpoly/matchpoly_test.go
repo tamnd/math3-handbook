@@ -6,6 +6,7 @@ import (
 	"reflect"
 	"slices"
 	"testing"
+	"time"
 
 	"github.com/tamnd/math3-handbook/examples/C7/flows"
 	"github.com/tamnd/math3-handbook/examples/C7/polyhedra"
@@ -16,14 +17,17 @@ func rat(a, b int64) *big.Rat { return big.NewRat(a, b) }
 func cost(c []int64, x []*big.Rat) *big.Rat { return polyhedra.Dot(polyhedra.Vec(c...), x) }
 
 func TestPrint(t *testing.T) {
-	for _, n := range []int{10, 20, 30, 40} {
-		_, c := Points(n, 1)
-		rounds, p, err := Cheapest(Complete(n), c)
-		if err != nil {
-			t.Fatal(err)
-		}
-		for _, r := range rounds {
-			t.Log(n, r.Cost, r.Cuts, Halves(r.X), p)
+	for _, n := range []int{20, 40, 60, 80} {
+		for seed := range uint64(5) {
+			_, c := Points(n, seed)
+			start := time.Now()
+			rounds, p, err := Cheapest(Complete(n), c)
+			if err != nil {
+				t.Fatal(err)
+			}
+			for i, r := range rounds {
+				t.Log(n, seed, i, r.Cost, r.Cuts, Halves(r.X), p, time.Since(start))
+			}
 		}
 	}
 }
