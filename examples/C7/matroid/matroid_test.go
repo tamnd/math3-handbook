@@ -67,7 +67,9 @@ func TestOpening(t *testing.T) {
 		}
 		return s
 	}
-	t.Error(name(first), name(second), word(starts), word(ends))
+	same(t, "arcs y -> x", name(first), "[ae af ag ai bg bh bi ce cf cg ch ci df dg di]")
+	same(t, "arcs x -> y", name(second), "[fa ha eb hb hc gd hd id]")
+	same(t, "starts and ends", word(starts)+" "+word(ends), "gi h")
 
 	g, color = Repainted()
 	c = Colors(color)
@@ -76,21 +78,26 @@ func TestOpening(t *testing.T) {
 	same(t, "S", word(S), "abceh")
 	same(t, "ranks", []int{Rank(g, S), Rank(c, Without(9, S)), g.Components(S)}, "[3 1 3]")
 	same(t, "largest", largest(9, both(g, c)), 4)
-	t.Error(rounds)
+	var added []string
+	for _, r := range rounds {
+		added = append(added, word(r.Path))
+	}
+	same(t, "rounds", added, "[a b c d ]")
+	same(t, "reached", word(rounds[4].Reached), "dfgi")
 }
 
 func TestShortcut(t *testing.T) {
 	g, color := Shortcut()
 	c := Colors(color)
 	first, second, starts, ends := ExchangeGraph(g, c, []int{1, 3})
-	t.Error(first, second, starts, ends)
+	same(t, "arcs y -> x", first, "[{1 0} {1 2} {1 4} {3 0} {3 2} {3 4}]")
+	same(t, "arcs x -> y", second, "[{0 1} {4 1} {2 3} {4 3}]")
 	same(t, "starts", starts, "[0]")
 	same(t, "ends", ends, "[4]")
 	same(t, "long path", both(g, c)([]int{0, 2, 4}), false)
 	same(t, "short path", both(g, c)([]int{0, 3, 4}), true)
-	for i, a := range []Arc{{0, 1}, {1, 2}, {2, 3}, {3, 4}} {
+	for _, a := range []Arc{{0, 1}, {1, 2}, {2, 3}, {3, 4}} {
 		same(t, "arc", slices.Contains(append(slices.Clone(first), second...), a), true)
-		_ = i
 	}
 	same(t, "shortcut", slices.Contains(first, Arc{1, 4}), true)
 }
@@ -98,7 +105,11 @@ func TestShortcut(t *testing.T) {
 func TestSmall(t *testing.T) {
 	g := graph(3, [2]int{1, 2}, [2]int{1, 2}, [2]int{2, 3}, [2]int{1, 3})
 	for S := range bruteforce.Subsets(4, func([]int) bool { return true }) {
-		t.Error(word(S), Rank(g, S))
+		want := min(len(S), 2)
+		if word(S) == "ab" {
+			want = 1
+		}
+		same(t, "rank of "+word(S), Rank(g, S), want)
 	}
 	same(t, "circuits", words(Circuits(g)), "[ab acd bcd]")
 	ring := graph(5, [2]int{1, 2}, [2]int{2, 3}, [2]int{3, 4}, [2]int{4, 5}, [2]int{5, 1})
@@ -173,7 +184,7 @@ func TestIntersection(t *testing.T) {
 
 func TestUnion(t *testing.T) {
 	trees, _ := Trees(Complete(4), 2)
-	t.Error("K4", trees)
+	same(t, "trees of K4", trees, "[[0 3 5] [1 2 4]]")
 	same(t, "K4 has two trees", len(trees), 2)
 	none, classes := Trees(Complete(4), 3)
 	same(t, "K4 has no three trees", len(none), 0)
@@ -184,7 +195,7 @@ func TestUnion(t *testing.T) {
 	same(t, "Petersen, edges and classes", []int{Between(p, classes), len(classes)}, "[15 10]")
 	forests := Forests(p)
 	same(t, "Petersen has two forests", len(forests), 2)
-	t.Error("Petersen", p.Edges, forests)
+	same(t, "forests of Petersen", []int{len(forests[0]), len(forests[1])}, "[9 6]")
 	same(t, "K7", len(Forests(Complete(7))), 4)
 	for n := 2; n < 8; n++ {
 		same(t, "complete graph", len(Forests(Complete(n))), (n+1)/2)
@@ -268,9 +279,11 @@ func TestWeights(t *testing.T) {
 		best, sets := heavy(x.good)
 		same(t, "heaviest base", fmt.Sprint(best, " ", sets), x.want)
 	}
+	var sizes []string
 	for _, s := range Heaviest(g, c, w) {
-		t.Error(word(s.I), Weight(w, s.I), s.W1, s.W2)
+		sizes = append(sizes, fmt.Sprint(word(s.I), Weight(w, s.I)))
 	}
+	same(t, "heaviest sets by size", fmt.Sprintf("%q", sizes), `["0" "b6" "bc8" "abd8"]`)
 	rng := rand.New(rand.NewPCG(8, 4))
 	for range 150 {
 		n := 4 + rng.IntN(3)
@@ -294,10 +307,16 @@ func TestWeights(t *testing.T) {
 }
 
 func TestTables(t *testing.T) {
-	for _, x := range [][2]int{{10, 20}, {20, 40}, {40, 80}, {20, 80}, {20, 160}} {
-		t.Errorf("%+v", Measure(x[0], x[1], 20, 5))
+	for _, want := range []Cost{
+		{10, 20, 20, 165, 185, 5, 6145, 68680},
+		{20, 40, 20, 344, 364, 9, 33022, 531840},
+		{40, 80, 20, 699, 719, 7, 195091, 4142240},
+		{20, 80, 20, 373, 393, 5, 55625, 1236640},
+		{20, 160, 20, 380, 400, 3, 90610, 2560000},
+	} {
+		same(t, "cost", Measure(want.N, want.M, want.Graphs, 5), want)
 	}
-	for _, m := range []int{15, 20, 25, 30, 40} {
-		t.Errorf("%+v", Try(10, m, 1000, 6))
+	for _, want := range []Trial{{15, 104, 92, 18}, {20, 359, 343, 74}, {25, 554, 552, 178}, {30, 766, 766, 250}, {40, 918, 918, 447}} {
+		same(t, "random graphs", Try(10, want.M, 1000, 6), want)
 	}
 }
