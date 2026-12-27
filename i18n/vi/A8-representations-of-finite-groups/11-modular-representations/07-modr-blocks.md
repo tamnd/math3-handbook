@@ -49,10 +49,10 @@ Bảy bậc $1, 1, 4, 4, 5, 5, 6$ của $S_5$, cùng các lũy thừa đầy đ�
 
 ## Lý thuyết đi tới đâu
 
-Mỗi khối có một nhóm khuyết, một $p$-nhóm con đo xem khối đó cách khuyết không bao xa. Tương ứng Green ghép các môđun không phân tích được của $G$ có đỉnh $Q$, một $p$-nhóm con, với các môđun không phân tích được của $N_G(Q)$. Các định lý chính của Brauer ghép các khối của $G$ có nhóm khuyết $Q$ cho trước với các khối của $N_G(Q)$ [@alperin1986]. Các công cụ này dẫn tới A26, Biểu diễn của các nhóm hữu hạn kiểu Lie (@fig:modr-map).
+Mỗi khối có một nhóm khuyết, một $p$-nhóm con đo xem khối đó cách khuyết không bao xa. Tương ứng Green ghép các môđun không phân tích được của $G$ có đỉnh $Q$, một $p$-nhóm con, với các môđun không phân tích được của $N_G(Q)$. Các định lý chính của Brauer ghép các khối của $G$ có nhóm khuyết $Q$ cho trước với các khối của $N_G(Q)$ [@alperin1986]. Các công cụ này dẫn tới A26, Biểu diễn của nhóm hữu hạn kiểu Lie (@fig:modr-map).
 
 ::: figure fig:modr-map {fig=a8-modr-map width=0.9}
-Từ chương này tới tương ứng Green và các định lý chính của Brauer, rồi tiếp tới A26, Biểu diễn của các nhóm hữu hạn kiểu Lie.
+Từ chương này tới tương ứng Green và các định lý chính của Brauer, rồi tiếp tới A26, Biểu diễn của nhóm hữu hạn kiểu Lie.
 :::
 
 ::: check chk:modr-blocks
