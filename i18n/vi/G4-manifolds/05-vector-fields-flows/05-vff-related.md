@@ -1,7 +1,7 @@
 ---
 title: Trường liên hệ và đẩy tiến
 source: content/G4-manifolds/05-vector-fields-flows/05-vff-related.md
-source_hash: "62b8baca"
+source_hash: "7a31aba7"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,12 +22,15 @@ Cho $F \colon \mathbb{R} \to S^1$, $F(t) = (\cos t, \sin t)$. Vi phân biến $d
 
 Phép bao hàm $\iota \colon S^2 \to \mathbb{R}^3$ cho một ví dụ thứ hai. Theo @prop:vff-restriction, trường $Z = (-y, x, 0)$ của $\mathbb{R}^3$ thu hẹp thành một trường trên $S^2$, và với $d\iota$ là phép đồng nhất của @prop:sie-tangent-subspace, hai trường này liên hệ $\iota$.
 
-::: lemma lem:vff-related-functions (Các trường liên hệ tác động lên hàm) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: lemma lem:vff-related-functions (Các trường liên hệ tác động lên hàm)
 $X$ và $Y$ liên hệ $F$ khi và chỉ khi $X(f \circ F) = (Yf) \circ F$ với mỗi $f \in C^\infty(N)$.
 :::
 
 ::: proof
 Tại $p$, vế trái là $X_p(f \circ F) = dF_p(X_p) f$ theo @def:tgt-differential, và vế phải là $Y_{F(p)} f$. Hai vectơ tiếp xúc tại $F(p)$ bằng nhau khi chúng bằng nhau trên mọi hàm trơn.
+:::
+
+::: lean lem:vff-related-functions
 :::
 
 ## Đẩy tiến

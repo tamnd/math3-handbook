@@ -1,0 +1,12 @@
+key: raghavanthompson1987
+type: article
+authors: [Prabhakar Raghavan, Clark D. Thompson]
+title: "Randomized rounding: a technique for provably good algorithms and algorithmic proofs"
+journal: Combinatorica
+volume: 7
+number: 4
+year: 1987
+pages: 365-374
+doi: 10.1007/BF02579324
+open: false
+note: "Rounds the solution of a linear program at random, with an application to the routing of wires."

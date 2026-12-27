@@ -78,7 +78,7 @@ On $\mathbb{R}^3$, a vector field $\mathbf{F} = (F_1, F_2, F_3)$ gives a $1$-for
 $$ \omega_{\mathbf{F}} = F_1 \, dx + F_2 \, dy + F_3 \, dz , \qquad \Phi_{\mathbf{F}} = F_1 \, dy \wedge dz + F_2 \, dz \wedge dx + F_3 \, dx \wedge dy . $$
 Write $\mathrm{vol} = dx \wedge dy \wedge dz$. The form $\Phi$ of @eq:dfm-area-form-r3 is the flux form of the position field.
 
-::: proposition prop:dfm-grad-curl-div (Gradient, curl and divergence) {lean="none: this library has not stated it yet"}
+::: proposition prop:dfm-grad-curl-div (Gradient, curl and divergence)
 For a function $f$ and a vector field $\mathbf{F}$ on an open set of $\mathbb{R}^3$,
 $$ df = \omega_{\nabla f} , \qquad d\omega_{\mathbf{F}} = \Phi_{\operatorname{curl} \mathbf{F}} , \qquad d\Phi_{\mathbf{F}} = (\operatorname{div} \mathbf{F}) \, \mathrm{vol} . $$ {#eq:dfm-grad-curl-div}
 So $d \circ d = 0$ says that $\operatorname{curl} \nabla f = 0$ and $\operatorname{div} \operatorname{curl} \mathbf{F} = 0$.
@@ -86,6 +86,9 @@ So $d \circ d = 0$ says that $\operatorname{curl} \nabla f = 0$ and $\operatorna
 
 ::: proof
 The three formulas are @eq:df-grad-curl-div of N2, from @eq:dfm-d-coordinates. Then $\Phi_{\operatorname{curl} \nabla f} = d\omega_{\nabla f} = d(df) = 0$, and $(\operatorname{div} \operatorname{curl} \mathbf{F}) \, \mathrm{vol} = d\Phi_{\operatorname{curl} \mathbf{F}} = d(d\omega_{\mathbf{F}}) = 0$, by @thm:dfm-dd-zero.
+:::
+
+::: lean prop:dfm-grad-curl-div
 :::
 
 The table of @fig:dfm-table is this proposition. N2 drew the same chain in @fig:df-forms-table. The forms make sense on every manifold, while the vector fields need $\mathbb{R}^3$, with its metric and its orientation.

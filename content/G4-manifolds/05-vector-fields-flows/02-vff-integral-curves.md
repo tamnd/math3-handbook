@@ -65,7 +65,7 @@ The curve $\gamma_p$ is the **maximal integral curve** of $X$ that starts at $p$
 
 On the torus the integral curves of a constant field are lines in the angle charts. Their behaviour depends on the slope, as in @fig:vff-kronecker.
 
-::: proposition prop:vff-kronecker (Kronecker flows) {lean="none: this library has not stated it yet"}
+::: proposition prop:vff-kronecker (Kronecker flows)
 Let $\alpha \in \mathbb{R}$, and let $X = \partial/\partial u + \alpha \, \partial/\partial v$ on the torus $T^2$ of @eq:smf-torus. The maximal integral curve through $\mathbf{x}(u_0, v_0)$ is
 $$ \gamma(t) = \mathbf{x}(u_0 + t, \ v_0 + \alpha t) , \qquad t \in \mathbb{R} . $$ {#eq:vff-kronecker}
 
@@ -78,6 +78,9 @@ In an angle chart that contains $(u_0 + t, v_0 + \alpha t)$, the curve has the c
 
 1. At the time $t + 2\pi b$ the angles have grown by $2\pi b$ and $2\pi a$, and $\mathbf{x}$ has the period $2\pi$ in each angle.
 2. The torus of revolution is diffeomorphic to $S^1 \times S^1 \subseteq \mathbb{C}^2$ by $\mathbf{x}(u, v) \mapsto (e^{iu}, e^{iv})$. Under this map, $\gamma(2\pi s)$ becomes $(e^{iu_0} e^{2\pi i s}, e^{iv_0} e^{2\pi i \alpha s})$. This is the dense line of @prop:sie-dense-line, multiplied by the constant point $(e^{iu_0}, e^{iv_0})$. Multiplication by a constant point is a homeomorphism of $S^1 \times S^1$, so it keeps both properties.
+:::
+
+::: lean prop:vff-kronecker
 :::
 
 A flow of this kind is a **Kronecker flow**, or a **linear flow on the torus**. For $\alpha = 2/3$ the curve closes after $u$ has turned three times and $v$ twice. For $\alpha = \sqrt{2}$ it never closes, and as $t$ grows it comes near each point of the torus.
