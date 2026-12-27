@@ -8,7 +8,7 @@ title: Summary
 - Assouad's lemma (@thm:mnlb-assouad) turns a cube of $2^m$ laws into $m$ tests.
 - Over an ellipsoid the projection has the minimax rate (@thm:mnlb-projection). The best linear rule has the weights $(1 - \mu a_j)_+$ (@prop:mnlb-linear-minimax), and in the limit no other rule is better (@thm:mnlb-pinsker, stated).
 - Soft thresholds at $\sqrt{2 \ln d}$ come within a factor $2 \ln d + 1$ of an oracle, up to one more unit of risk (@thm:mnlb-oracle). So one rule has nearly the rate of every ellipsoid (@cor:mnlb-adaptive).
-- Private answers lose information (@lem:mnlb-privacy-contraction). For a proportion the error has the order $\frac{1}{n(e^\varepsilon - 1)^2}$ for $\varepsilon \le 1$ (@prop:mnlb-private-mean).
+- Private answers lose information (@lem:mnlb-privacy-contraction). For a proportion the largest error has the order $\frac{1}{n(e^\varepsilon - 1)^2}$ for $\varepsilon \le 1$ and $n(e^\varepsilon - 1)^2 \ge \frac{16}{9}$ (@prop:mnlb-private-mean).
 
 ## Symbols
 

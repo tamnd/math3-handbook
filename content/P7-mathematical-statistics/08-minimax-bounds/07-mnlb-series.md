@@ -6,9 +6,9 @@ In an orthonormal basis a function is a sequence of coefficients. Then the estim
 
 ## From regression to a sequence
 
-Take the regression model @eq:mnlb-regression with errors from $N(0, \sigma^2)$ and an odd $n$. The functions
-$$ \varphi_1 = 1 , \qquad \varphi_{2k}(x) = \sqrt2 \cos 2\pi k x , \qquad \varphi_{2k+1}(x) = \sqrt2 \sin 2\pi k x $$ {#eq:mnlb-basis}
-are orthonormal in $L^2[0, 1]$. For $j, k \le n$ we also have $\frac1n \sum_i \varphi_j(x_i) \varphi_k(x_i) = \mathbf{1}_{j = k}$. Indeed the products are sums of cosines and sines with frequencies $r$, $\lvert r \rvert < n$. And $\sum_i e^{2\pi \mathrm{i} r i/n} = 0$ for $0 < \lvert r \rvert < n$. So the numbers $y_j = \frac1n \sum_i Y_i \varphi_j(x_i)$ are independent and normal, with the variance $\varepsilon^2 = \frac{\sigma^2}{n}$. Their means $\frac1n \sum_i g(x_i) \varphi_j(x_i)$ are nearly the coefficients $\theta_j = \int_0^1 g \varphi_j$. We do not study this small difference. From here on we take the model
+Take the regression model @eq:mnlb-regression with errors from $N(0, \sigma^2)$ and an odd $n$. The functions $\varphi_1 = 1$ and, for $k \ge 1$,
+$$ \varphi_{2k}(x) = \sqrt2 \cos 2\pi k x , \qquad \varphi_{2k+1}(x) = \sqrt2 \sin 2\pi k x $$ {#eq:mnlb-basis}
+are orthonormal in $L^2[0, 1]$. For $j, k \le n$ we also have $\frac1n \sum_i \varphi_j(x_i) \varphi_k(x_i) = \mathbf{1}_{j = k}$. Indeed the products are sums of cosines and sines with frequencies $q$, $\lvert q \rvert < n$. And $\sum_i e^{2\pi \mathrm{i} q i/n} = 0$ for $0 < \lvert q \rvert < n$. So the numbers $y_j = \frac1n \sum_i Y_i \varphi_j(x_i)$ are independent and normal, with the variance $\varepsilon^2 = \frac{\sigma^2}{n}$. Their means $\frac1n \sum_i g(x_i) \varphi_j(x_i)$ are nearly the coefficients $\theta_j = \int_0^1 g \varphi_j$. We do not study this small difference. From here on we take the model
 $$ y_j = \theta_j + \varepsilon \xi_j , \qquad j = 1, 2, \ldots , $$ {#eq:mnlb-sequence}
 with independent $\xi_j \sim N(0, 1)$ and a known noise level $\varepsilon > 0$. For $\hat g = \sum_j \hat\theta_j \varphi_j$ the integrated squared error is $\sum_j (\hat\theta_j - \theta_j)^2$. An estimate $\hat g = \sum_j c_j y_j \varphi_j$ with fixed numbers $c_j$ is an **orthogonal series estimator**.
 
@@ -28,7 +28,7 @@ For each estimator the supremum is at least $\frac{r}{13}$.
 *Lower bound.* Take the $2^N$ points with $\theta_j = \pm \varepsilon$ for $j \le N$ and $\theta_j = 0$ for $j > N$. They lie in the ellipsoid, since $\sum_{j \le N} j^{2\beta} \varepsilon^2 \le N^{2\beta + 1} \varepsilon^2 \le Q$. The squared distance of two of them is $4 \varepsilon^2$ times the number of different signs. The laws of two neighbours differ only in one coordinate, $N(\varepsilon, \varepsilon^2)$ against $N(-\varepsilon, \varepsilon^2)$, so $1 - d_{TV} = 2 \Phi(-1) = 0.3173$. By @thm:mnlb-assouad with $s = \varepsilon$ the worst risk is at least $\frac N2 \varepsilon^2 \cdot 0.3173$. For a number $t \ge 1$ the integer part is at least $\frac t2$. So the bound is at least $0.0793 \, r > \frac{r}{13}$.
 :::
 
-With $\varepsilon^2 = \frac{\sigma^2}{n}$ the rate is $n^{-2\beta/(2\beta + 1)}$ once more. The two bounds differ by a factor of $26$. Can we find the exact constant?
+So $r$ is the minimax rate for small $\varepsilon$, in the same sense as for large $n$. With $\varepsilon^2 = \frac{\sigma^2}{n}$ this rate is $n^{-2\beta/(2\beta + 1)}$ once more. The two bounds differ by a factor of $26$. Can we find the exact constant?
 
 ## The best linear rule
 
@@ -37,7 +37,7 @@ It is better to shrink the coefficients step by step than to keep or drop them. 
 ::: proposition prop:mnlb-linear-minimax (Linear minimax rule for an ellipsoid) {lean="none: Mathlib has no sequence model"}
 Let $0 < a_1 \le a_2 \le \cdots$ with $a_j \to \infty$, and let $\Theta = \{\theta : \sum_j a_j^2 \theta_j^2 \le Q\}$. There is one number $\mu > 0$ with
 $$ \varepsilon^2 \sum_{j=1}^\infty a_j \Big( \frac1\mu - a_j \Big)_+ = Q . $$ {#eq:mnlb-mu}
-Let $c_j = (1 - \mu a_j)_+$. The rule $\hat\theta_j = c_j y_j$ has the least worst risk over $\Theta$ among all linear rules $\hat\theta = C y$ with a matrix $C$, and this risk is
+Let $c_j = (1 - \mu a_j)_+$. The rule $\hat\theta_j = c_j y_j$ has the least worst risk over $\Theta$ among all linear rules $\hat\theta = C y$, where $C$ is an infinite matrix with $\sum_k C_{jk}^2 < \infty$ for each $j$, so that the sums converge. This risk is
 $$ \varepsilon^2 \sum_{j=1}^\infty (1 - \mu a_j)_+ . $$ {#eq:mnlb-linear-risk}
 :::
 
@@ -48,14 +48,14 @@ The left side of @eq:mnlb-mu is a finite sum. As a function of $t = \frac1\mu$ i
 $$ \varepsilon^2 \sum_j c_j^2 + \mu^2 Q = \varepsilon^2 \sum_j c_j^2 + \varepsilon^2 \sum_j \mu a_j (1 - \mu a_j)_+ = \varepsilon^2 \sum_j c_j . $$ {#eq:mnlb-linear-upper}
 The first step uses @eq:mnlb-mu, and the last one $\mu a_j = 1 - c_j$ for $c_j > 0$.
 
-*No linear rule is better.* Let $\theta_j^{*2} = \varepsilon^2 \big( \frac{1}{\mu a_j} - 1 \big)_+$. By @eq:mnlb-mu $\sum_j a_j^2 \theta_j^{*2} = Q$. All points $(\eta_j \theta^*_j)$ with signs $\eta_j = \pm 1$ are in $\Theta$. There are finitely many, and the worst risk of $Cy$ is at least the mean of the risks over these points. In this mean the products $\eta_j \eta_k$ with $j \ne k$ vanish. So the coordinate $j$ contributes
+*No linear rule is better.* Let $\theta_j^{*2} = \varepsilon^2 \big( \frac{1}{\mu a_j} - 1 \big)_+$. By @eq:mnlb-mu $\sum_j a_j^2 \theta_j^{*2} = Q$. All points $(\eta_j \theta^*_j)$ with signs $\eta_j = \pm 1$ are in $\Theta$. Since $\theta^*_j = 0$ when $\mu a_j \ge 1$, there are finitely many of them, and the worst risk of $Cy$ is at least the mean of the risks over these points. In this mean the products $\eta_j \eta_k$ with $j \ne k$ vanish. So the coordinate $j$ contributes
 $$ \begin{aligned} & \sum_k C_{jk}^2 (\theta_k^{*2} + \varepsilon^2) - 2 C_{jj} \theta_j^{*2} + \theta_j^{*2} \\ & \qquad \ge C_{jj}^2 (\theta_j^{*2} + \varepsilon^2) - 2 C_{jj} \theta_j^{*2} + \theta_j^{*2} \ge \frac{\varepsilon^2 \theta_j^{*2}}{\theta_j^{*2} + \varepsilon^2} . \end{aligned} $$
 The last step takes the least value over $C_{jj}$, which is reached at $\theta_j^{*2}/(\theta_j^{*2} + \varepsilon^2)$. For the chosen $\theta^*$ this ratio is $1 - \mu a_j$ if $\mu a_j < 1$, and $0$ otherwise. So the sum over $j$ is $\varepsilon^2 \sum_j c_j$.
 :::
 
 For $a_j = j^\beta$ one can compute the limit for $\varepsilon \to 0$, by integrals in place of sums. The risk of the best linear rule is $(1 + o(1)) P_\beta \, r$ with $r$ from @thm:mnlb-projection and
 $$ P_\beta = \Big( \frac{\beta}{\beta + 1} \Big)^{2\beta/(2\beta + 1)} (2\beta + 1)^{1/(2\beta + 1)} . $$ {#eq:mnlb-pinsker-constant}
-@exr:mnlb-pinsker does this for $\beta = 1$. In 1980 Mark Pinsker proved that nonlinear rules do not help in the limit. We state his theorem without a proof.
+@exr:mnlb-pinsker does this. In 1980 Mark Pinsker proved that nonlinear rules do not help in the limit. We state his theorem without a proof.
 
 ::: theorem thm:mnlb-pinsker (Pinsker's theorem) {lean="none: not in Mathlib"}
 In the model @eq:mnlb-sequence let $a_j$, $\Theta$ and $\mu$ be as in @prop:mnlb-linear-minimax. For $\varepsilon \to 0$ the minimax risk over $\Theta$ among all estimators is $(1 + o(1)) \, \varepsilon^2 \sum_j (1 - \mu a_j)_+$. So for $\Theta(\beta, Q)$ it is $(1 + o(1)) P_\beta \, r$.

@@ -2,10 +2,9 @@ key: nussbaum1999
 type: chapter
 authors: [Michael Nussbaum]
 title: "Minimax risk: Pinsker bound"
-booktitle: Encyclopedia of Statistical Sciences, Update Volume 3
+booktitle: Encyclopedia of Statistical Sciences, Update Volume
 publisher: Wiley (New York)
 year: 1999
-pages: 451-460
 doi: 10.1002/0471667196.ess1098
 url: https://pi.math.cornell.edu/~nussbaum/papers/99-2.pdf
 open: true

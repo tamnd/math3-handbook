@@ -6,12 +6,12 @@ How small can the error in the worst case be? A bound from below must hold for a
 
 Let $P_\theta$, $\theta \in \Theta$, be the possible laws of the whole sample. We estimate $q(\theta)$, a point of a metric space with the distance $d$. An estimator $T$ is a function of the sample with values in this space, such that all $d(T, q(\theta))$ are measurable. The **minimax risk** for the squared distance is
 $$ \inf_T \, \sup_{\theta \in \Theta} \, E_\theta \, d \big( T, q(\theta) \big)^2 . $$ {#eq:mnlb-minimax-risk}
-A [[minimax-rule|minimax rule]] reaches the infimum. In this chapter we ask only for the order in $n$. A sequence $r_n$ is the **minimax rate** if the minimax risk for $n$ observations lies between $c \, r_n$ and $C r_n$ with constants $0 < c \le C$ that do not depend on $n$.
+A [[minimax-rule|minimax rule]] reaches the infimum. In this chapter we ask only for the order in $n$. A sequence $r_n$ is the **minimax rate** if there are constants $0 < c \le C$ such that the minimax risk for $n$ observations lies between $c \, r_n$ and $C r_n$ for all large $n$.
 
 ## From estimates to tests
 
 ::: lemma lem:mnlb-reduction (An estimate gives a test) {lean="none: Mathlib has the minimax risk, but not this reduction"}
-Let $P_1, \ldots, P_M$ be laws of the sample, and let $q_1, \ldots, q_M$ be points with $d(q_i, q_j) \ge 2s > 0$ for all $i \ne j$. For an estimator $T$ let $\psi$ be the smallest index $i$ for which $d(T, q_i)$ is least. Then for all $i$
+Let $P_1, \ldots, P_M$ be laws of the sample, and let $q_1, \ldots, q_M$ be points with $d(q_i, q_j) \ge 2s > 0$ for all $i \ne j$. Let $T$ be an estimator. We assume that $d(T, q_i)$ is measurable for each $i$. Let $\psi$ be the smallest index $i$ for which $d(T, q_i)$ is least. Then for all $i$
 $$ E_i \, d(T, q_i)^2 \ge s^2 P_i \big( d(T, q_i) \ge s \big) \ge s^2 P_i(\psi \ne i) . $$ {#eq:mnlb-reduction}
 :::
 
@@ -68,7 +68,7 @@ $$ f_1(x) = f_0(x) + L_1 h^\beta K \Big( \frac{x - x_0}{h} \Big) , \qquad L_1 = 
 The integral of $f_1$ is $1$. On the support of the bump $f_1 \ge b - \frac b2 > 0$. The bump lies in $\Sigma(\beta, \frac L2)$, so $f_1 \in \mathcal{P}(\beta, L)$.
 
 *The laws are near.* By Jensen's inequality for the logarithm
-$$ \int f_1 \ln \frac{f_1}{f_0} \le \ln \int \frac{f_1^2}{f_0} = \ln \Big( 1 + \int \frac{(f_1 - f_0)^2}{f_0} \Big) \le \frac{L_1^2 h^{2\beta}}{b} \cdot h \int K^2 . $$ {#eq:mnlb-chi-bound}
+$$ \begin{aligned} \int f_1 \ln \frac{f_1}{f_0} &\le \ln \int \frac{f_1^2}{f_0} = \ln \Big( 1 + \int \frac{(f_1 - f_0)^2}{f_0} \Big) \\ &\le \frac{L_1^2 h^{2\beta}}{b} \cdot h \int K^2 . \end{aligned} $$ {#eq:mnlb-chi-bound}
 Let $C = \max \big( \frac12, \frac{L_1^2}{b} \int K^2 \big)$. The relative entropy of the samples is at most $n C h^{2\beta + 1}$. Choose $h = (2Cn)^{-1/(2\beta + 1)} \le 1$. Then it is at most $\frac12$, and $d_{TV} \le \frac12$ by Pinsker's inequality.
 
 *The bound.* Let $2s = f_1(x_0) - f_0(x_0) = L_1 h^\beta$. By @thm:mnlb-le-cam the larger risk is at least $\frac{s^2}{4} = \frac{L_1^2}{16} h^{2\beta} = \frac{L_1^2}{16} (2C)^{-2\beta/(2\beta + 1)} \, n^{-2\beta/(2\beta + 1)}$. The numbers $\tau$, $b$, $H$, $L_1$ and $C$ depend only on $\beta$ and $L$.

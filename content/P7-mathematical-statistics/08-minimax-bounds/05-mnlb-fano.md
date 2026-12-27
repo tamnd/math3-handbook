@@ -33,7 +33,7 @@ Let $m \ge 8$. There is a set of at least $2^{m/8}$ words in $\{0, 1\}^m$ such t
 
 ::: proof
 Let $N$ be the least integer with $N \ge 2^{m/8}$. Draw $N$ independent words, each uniform on $\{0, 1\}^m$. For two of them the number $S$ of different places is a sum of $m$ independent variables with the values $0$ and $1$ and the mean $\frac12$. So by Hoeffding's inequality (@thm:hoeffding)
-$$ P \Big( S < \frac m8 \Big) \le P \Big( S - \frac m2 \le - \frac{3m}{8} \Big) \le \exp \Big( - \frac{2}{m} \cdot \frac{9 m^2}{64} \Big) = e^{-9m/32} . $$ {#eq:mnlb-close-words}
+$$ \begin{aligned} P \Big( S < \frac m8 \Big) &\le P \Big( S - \frac m2 \le - \frac{3m}{8} \Big) \\ &\le \exp \Big( - \frac{2}{m} \cdot \frac{9 m^2}{64} \Big) = e^{-9m/32} . \end{aligned} $$ {#eq:mnlb-close-words}
 Now we count the pairs. We have $N - 1 < 2^{m/8}$ and, since $2^{m/8} \ge 2$, also $N < 2^{m/8} + 1 \le \frac32 \cdot 2^{m/8}$. So there are $\frac12 N (N - 1) < \frac34 \cdot 2^{m/4}$ pairs. The chance that some pair has fewer than $\frac m8$ differences is less than
 $$ \tfrac34 \exp \Big( \frac{m \ln 2}{4} - \frac{9m}{32} \Big) \le \tfrac34 , $$
 because $\frac{\ln 2}{4} = 0.173$ and $\frac{9}{32} = 0.281$. So with a positive chance all pairs have at least $\frac m8$ differences. Then such a set exists.
@@ -72,7 +72,7 @@ $$ n \int \frac{(f_w - f_{w'})^2}{f_{w'}} \, dx \le \frac{2n}{b} L_1^2 \kappa \,
 *Regression.* Take $g_w = G_w$. The relative entropy of two normal laws with the variance $\sigma^2$ is the squared difference of the means, divided by $2 \sigma^2$. So for the sample it is $\frac{1}{2\sigma^2} \sum_i (g_w - g_{w'})(x_i)^2 \le \frac{n}{2\sigma^2} L_1^2 m^{-2\beta}$. This has the form $n C' m^{-2\beta}$, and the rest of the proof does not change.
 :::
 
-By @thm:mnlb-kernel-upper and @thm:mnlb-local-polynomial the integrated error over $[0, 1]$ of a good method has the order $n^{-2\beta/(2\beta + 1)}$ uniformly over the class. So this is the minimax rate also here.
+By @thm:mnlb-kernel-upper and @thm:mnlb-local-polynomial the integrated error over $[0, 1]$ of a good method has for large $n$ the order $n^{-2\beta/(2\beta + 1)}$, uniformly over the class. So this is the minimax rate also here.
 
 ::: check chk:mnlb-fano
 1. What does @lem:mnlb-fano say for $M = 2$? Is it useful?

@@ -18,7 +18,7 @@ title: Solutions
 
 ::: answer chk:mnlb-regression
 1. For $l = 0$ we have $U = 1$, so $w_i = K(u_i)/\sum_k K(u_k)$.
-2. For $g(x) = a + bx$, by part 2 of @lem:mnlb-weights. For a smooth $g$ with $g''(x) \ne 0$ the bias at an inner point $x$ has the order $h^2$ and is not $0$ for small $h$ and large $nh$.
+2. For $g(x) = a + bx$, by part 2 of @lem:mnlb-weights. For a smooth $g$ with $g''(x) \ne 0$ and a symmetric $K$ the bias at an inner point $x$ has the order $h^2$ and is not $0$ for small $h$ and large $nh$.
 3. Then $B_x$ is a multiple of $U(u_i) U(u_i)^{\mathsf T}$ and has the rank $1$. For $l \ge 1$ its least eigenvalue is $0$, and many polynomials have the same least sum of squares. The condition $nh \ge c_0$ excludes this.
 :::
 
@@ -47,8 +47,8 @@ title: Solutions
 :::
 
 ::: answer chk:mnlb-adaptation
-1. The theorem gives $2 \ln d + 1$. The proof gives $d \cdot r(0) \le 1$.
-2. There are $d$ coordinates, and nearly all $\theta_j$ may be $0$. With $r(0) \le 1$ the bound would be $d$, the risk without any threshold.
+1. The theorem gives $2 \ln d + 1$. The proof gives $d \cdot \rho(0) \le 1$.
+2. There are $d$ coordinates, and nearly all $\theta_j$ may be $0$. With $\rho(0) \le 1$ the bound would be $d$, the risk without any threshold.
 3. The values are $-1.5$, $0$ and $0.5$.
 :::
 
@@ -118,7 +118,7 @@ For $\beta = 1$ and $d = 10$ the exponent is $\frac{2}{12} = \frac16$. Half the 
 ::: solution exr:mnlb-fano-normal
 Let $W$ be a set of words from @lem:mnlb-varshamov-gilbert with $m = d$, and let $\theta_w = \delta w$ for $w \in W$. The squared distance of two of these points is at least $\frac{\delta^2 d}{8}$. We call this $(2s)^2$. The relative entropy of two samples is $\frac n2 \lvert \theta_w - \theta_{w'} \rvert^2 \le \frac{n \delta^2 d}{2}$. Since $\ln M \ge \frac d8 \ln 2$, the mean error in @lem:mnlb-fano is at least
 $$ 1 - \frac{4 n \delta^2}{\ln 2} - \frac8d . $$
-Take $\delta^2 = \frac{\ln 2}{16 n}$. For $d \ge 32$ the mean error is at least $1 - \frac14 - \frac14 = \frac12$. By @lem:mnlb-reduction some risk is at least $\frac{s^2}{2} = \frac{\delta^2 d}{64} = \frac{\ln 2}{1024} \cdot \frac dn$. The number is $c = 0.00068$.
+Take $\delta^2 = \frac{\ln 2}{16 n}$. For $d \ge 32$ the mean error is at least $1 - \frac14 - \frac14 = \frac12$. By @lem:mnlb-reduction some risk is at least $\frac{s^2}{2} = \frac{\delta^2 d}{64} = \frac{\ln 2}{1024} \cdot \frac dn$. The number is $c = \frac{\ln 2}{1024} \approx 0.00068$.
 :::
 
 ::: solution exr:mnlb-assouad-normal
@@ -146,18 +146,18 @@ We have $V = 0$ if and only if $f(X)$ is almost surely constant, that is, $f$ is
 :::
 
 ::: solution exr:mnlb-hard-threshold
-Let $h(y) = y$ for $\lvert y \rvert > \lambda$ and $h(y) = 0$ otherwise. We look at one coordinate $y = \theta + \xi$ and its risk $r(\theta)$, and let $\theta \ge 0$.
+Let $h(y) = y$ for $\lvert y \rvert > \lambda$ and $h(y) = 0$ otherwise. We look at one coordinate $y = \theta + \xi$ and its risk $\rho(\theta)$, and let $\theta \ge 0$.
 
-*Let $\theta \ge 1$.* If $y$ is kept, the error is $\lvert \xi \rvert$. If not, it is $\theta \le \lvert y \rvert + \lvert \xi \rvert \le \lambda + \lvert \xi \rvert$. So $r(\theta) \le E (\lambda + \lvert \xi \rvert)^2 \le 2 \lambda^2 + 2$.
+*Let $\theta \ge 1$.* If $y$ is kept, the error is $\lvert \xi \rvert$. If not, it is $\theta \le \lvert y \rvert + \lvert \xi \rvert \le \lambda + \lvert \xi \rvert$. So $\rho(\theta) \le E (\lambda + \lvert \xi \rvert)^2 \le 2 \lambda^2 + 2$.
 
-*Let $\theta \le 1$.* Then $r(\theta) \le \theta^2 + q(\theta)$ with
+*Let $\theta \le 1$.* Then $\rho(\theta) \le \theta^2 + q(\theta)$ with
 $$ q(\theta) = E \, \xi^2 \mathbf{1}_{\lvert \theta + \xi \rvert > \lambda} = \int_{\lambda - \theta}^\infty x^2 \varphi(x) \, dx + \int_{\lambda + \theta}^\infty x^2 \varphi(x) \, dx . $$
 Let $\psi(x) = x^2 \varphi(x)$. Then $q'(\theta) = \psi(\lambda - \theta) - \psi(\lambda + \theta)$ and $q''(\theta) = - \psi'(\lambda - \theta) - \psi'(\lambda + \theta)$. Here $\psi'(x) = 2x \varphi(x) - x^3 \varphi(x)$. For $x \ge 0$ the first part lies in $[0, 0.484]$ and the second one in $[0, 0.463]$, with the maxima at $x = 1$ and $x = \sqrt3$. So $\lvert \psi' \rvert \le \frac12$, also for $x < 0$, and $\lvert q'' \rvert \le 1$. Since $q'(0) = 0$, we get $q(\theta) \le q(0) + \frac{\theta^2}{2}$.
 
 Integration by parts gives $q(0) = 2 \big( \lambda \varphi(\lambda) + \Phi(-\lambda) \big)$. We have $e^{-\lambda^2/2} = \frac1d$, so $\varphi(\lambda) = \frac{1}{\sqrt{2\pi} \, d}$. And $\Phi(-\lambda) \le \frac12 e^{-\lambda^2/2} = \frac{1}{2d}$, as in the proof of @thm:mnlb-oracle. So $q(0) \le \frac{\lambda + 1}{d}$, and
-$$ r(\theta) \le \tfrac32 \theta^2 + \frac{\lambda + 1}{d} \le (2 \lambda^2 + 2) \Big( \theta^2 + \frac1d \Big) . $$
+$$ \rho(\theta) \le \tfrac32 \theta^2 + \frac{\lambda + 1}{d} \le (2 \lambda^2 + 2) \Big( \theta^2 + \frac1d \Big) . $$
 
-In both cases $r(\theta) \le (4 \ln d + 2) \big( \frac1d + \min(\theta^2, 1) \big)$. The sum over the $d$ coordinates is the claim.
+In both cases $\rho(\theta) \le (4 \ln d + 2) \big( \frac1d + \min(\theta^2, 1) \big)$. The sum over the $d$ coordinates is the claim.
 :::
 
 ::: solution exr:mnlb-unbiased-risk

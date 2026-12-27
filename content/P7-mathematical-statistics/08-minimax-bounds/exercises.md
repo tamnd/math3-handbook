@@ -7,7 +7,7 @@ Cut $\mathbb{R}$ into cells of the length $h$. The histogram estimates $f(x)$ by
 :::
 
 ::: exercise exr:mnlb-two-normals {level=1}
-Let $\varphi_a$ be the density of $N(0, a)$, and let $c > 1$. Find numbers $a$ and $b$ such that $a \varphi_1 + b \varphi_{c^2}$ is a kernel of order $4$. Which kernel do you get for $c^2 = 2$?
+Let $\varphi_v$ be the density of $N(0, v)$, and let $c > 1$. Find numbers $a$ and $b$ such that $a \varphi_1 + b \varphi_{c^2}$ is a kernel of order $4$. Which kernel do you get for $c^2 = 2$?
 :::
 
 ::: exercise exr:mnlb-uniform-kernel {level=1}
@@ -71,7 +71,7 @@ Take the uniform law on $[0, 1]$ and the uniform kernel, $\frac12$ on $[-1, 1]$.
 :::
 
 ::: exercise exr:mnlb-lean {level=2 lean=true}
-Prove in Lean the bound @eq:mnlb-direct for a finite sample space and real numbers. Useful names are `Finset.sum_le_sum`, `min_le_left` and `nlinarith`.
+Prove in Lean the inequality for the sum of the two risks that leads to @eq:mnlb-direct, for a finite sample space and real numbers. Useful names are `Finset.sum_le_sum`, `min_le_left` and `nlinarith`.
 
 ```lean
 example {X : Type*} [Fintype X] (p₀ p₁ T : X → ℝ) (a b : ℝ)

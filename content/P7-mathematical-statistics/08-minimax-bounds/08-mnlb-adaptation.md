@@ -17,23 +17,23 @@ $$ E \sum_{j=1}^d \big( s_\lambda(y_j) - \theta_j \big)^2 \le (2 \ln d + 1) \Big
 :::
 
 ::: proof
-Let $r(\theta) = E(s_\lambda(\theta + \xi) - \theta)^2$ for one coordinate. By symmetry let $\theta \ge 0$. We show $r(\theta) \le (\lambda^2 + 1) \big( \frac1d + \min(\theta^2, 1) \big)$, and the sum over $j$ gives the claim.
+Let $\rho(\theta) = E(s_\lambda(\theta + \xi) - \theta)^2$ for one coordinate. By symmetry let $\theta \ge 0$. We show $\rho(\theta) \le (\lambda^2 + 1) \big( \frac1d + \min(\theta^2, 1) \big)$, and the sum over $j$ gives the claim.
 
 *The risk increases, but not faster than $\theta^2$.* With the density $\varphi$ of $N(0, 1)$ we have
-$$ \begin{aligned} r(\theta) = {} & \int_{\lambda - \theta}^\infty (\xi - \lambda)^2 \varphi(\xi) \, d\xi + \int_{-\infty}^{-\lambda - \theta} (\xi + \lambda)^2 \varphi(\xi) \, d\xi \\ & + \theta^2 P(\lvert \theta + \xi \rvert \le \lambda) . \end{aligned} $$ {#eq:mnlb-soft-risk}
+$$ \begin{aligned} \rho(\theta) = {} & \int_{\lambda - \theta}^\infty (\xi - \lambda)^2 \varphi(\xi) \, d\xi + \int_{-\infty}^{-\lambda - \theta} (\xi + \lambda)^2 \varphi(\xi) \, d\xi \\ & + \theta^2 P(\lvert \theta + \xi \rvert \le \lambda) . \end{aligned} $$ {#eq:mnlb-soft-risk}
 At both ends the integrands are equal to $\theta^2 \varphi$. So in the derivative all terms from the moving ends cancel, and
-$$ r'(\theta) = 2 \theta \, P(\lvert \theta + \xi \rvert \le \lambda) \in [0, 2\theta] . $$
-Hence $r(\theta) \le r(0) + \theta^2$. And $r(\theta)$ is at most its limit for $\theta \to \infty$, which is $E(\xi - \lambda)^2 = 1 + \lambda^2$.
+$$ \rho'(\theta) = 2 \theta \, P(\lvert \theta + \xi \rvert \le \lambda) \in [0, 2\theta] . $$
+Hence $\rho(\theta) \le \rho(0) + \theta^2$. And $\rho(\theta)$ is at most its limit for $\theta \to \infty$, which is $E(\xi - \lambda)^2 = 1 + \lambda^2$.
 
 *The risk at 0.* With $\xi = \lambda + t$ and $\varphi(\lambda + t) \le e^{-\lambda^2/2} \varphi(t)$ for $t \ge 0$
-$$ r(0) = 2 \int_0^\infty t^2 \varphi(\lambda + t) \, dt \le 2 e^{-\lambda^2/2} \int_0^\infty t^2 \varphi(t) \, dt = e^{-\lambda^2/2} = \frac1d . $$
-So for $\theta^2 \le 1$ we have $r(\theta) \le \frac1d + \theta^2$, and for $\theta^2 > 1$ we have $r(\theta) \le 1 + \lambda^2$. Both are at most $(\lambda^2 + 1) \big( \frac1d + \min(\theta^2, 1) \big)$.
+$$ \rho(0) = 2 \int_0^\infty t^2 \varphi(\lambda + t) \, dt \le 2 e^{-\lambda^2/2} \int_0^\infty t^2 \varphi(t) \, dt = e^{-\lambda^2/2} = \frac1d . $$
+So for $\theta^2 \le 1$ we have $\rho(\theta) \le \frac1d + \theta^2$, and for $\theta^2 > 1$ we have $\rho(\theta) \le 1 + \lambda^2$. Both are at most $(\lambda^2 + 1) \big( \frac1d + \min(\theta^2, 1) \big)$.
 :::
 
-For $d = 1024$ the threshold is $\lambda = 3.723$ (@fig:mnlb-threshold). Among $1024$ values of pure noise there is one beyond it with a chance of $0.18$.
+For $d = 1024$ the threshold is $\lambda = 3.723$ (@fig:mnlb-threshold). Among $1024$ values of pure noise there is at least one beyond it with a chance of $0.18$.
 
 ::: figure fig:mnlb-threshold {fig=p7-mnlb-threshold width=0.95 panels=2}
-The soft threshold for $d = 1024$, with $\lambda = 3.723$. (a) The function $s_\lambda(y)$ (solid) and the line $y$ (dotted). (b) The exact risk $r(\theta)$ for one coordinate (solid) and the risk $\min(\theta^2, 1)$ of the oracle (dashed). The risk goes to the limit $1 + \lambda^2 = 14.86$ (dotted).
+The soft threshold for $d = 1024$, with $\lambda = 3.723$. (a) The function $s_\lambda(y)$ (solid) and the line $y$ (dotted). (b) The exact risk $\rho(\theta)$ for one coordinate (solid) and the risk $\min(\theta^2, 1)$ of the oracle (dashed). The risk goes to the limit $1 + \lambda^2 = 14.86$ (dotted).
 :::
 
 ## Nearly the rate of every ellipsoid
@@ -61,10 +61,10 @@ Let $\varepsilon = 0.001$ and $d = 10^6$, so $\lambda = 5.257$. Both signals are
 For the smooth signal the threshold pays for its ignorance. For the second signal, with only $20$ coefficients that are not $0$, it is better than every projection.
 :::
 
-For the value of a function at one point the price is real. Take two Hölder classes with different exponents. For each estimator the worst risk at a point misses the minimax rate of one of them by a power of $\ln n$. Lepskii [@lepskii1991], and Brown and Low [@brownlow1996], proved this. We state it without a proof.
+For the value of a function at one point the price is real. Take two Hölder classes with different exponents. For each estimator the worst risk at a point misses the minimax rate of at least one of them by at least a power of $\ln n$. Lepskii [@lepskii1991], and Brown and Low [@brownlow1996], proved this. We state it without a proof.
 
 ::: check chk:mnlb-adaptation
 1. Which bound does @thm:mnlb-oracle give for $\theta = 0$, and which one does its proof give?
-2. Why does the proof need $r(0) \le \frac1d$ and not only $r(0) \le 1$?
+2. Why does the proof need $\rho(0) \le \frac1d$ and not only $\rho(0) \le 1$?
 3. Compute $s_\lambda(y)$ for $\lambda = 2$ and $y = -3.5$, $1$, $2.5$.
 :::

@@ -39,7 +39,7 @@ With the same tents and the words of @lem:mnlb-varshamov-gilbert, Fano's bound i
 For the upper bound take the kernel $1 - \lvert u \rvert$. At a point inside $(0, 1)$ the squared bias is at most $\frac{L^2 h^2}{9}$, and the variance is $\frac{2 \sigma^2}{3 n h}$, up to factors that go to $1$. With the best $h$ the sum is $0.693$. The two pieces of the length $h$ at the ends do not matter in the limit.
 :::
 
-So for this problem Assouad's lemma loses a factor of $10$ against the upper bound, and Fano's lemma with our words a factor of $316$. All have the same rate.
+So for this problem the upper bound is $10$ times the bound from Assouad's lemma, and $316$ times the bound from Fano's lemma with our words. All have the same rate.
 
 | Method | Hypotheses | Good for | Weak point |
 | --- | --- | --- | --- |
