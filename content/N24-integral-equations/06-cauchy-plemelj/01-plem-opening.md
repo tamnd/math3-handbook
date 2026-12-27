@@ -25,7 +25,7 @@ For $x = 0.5$ this is $\pm 0.5 + 0.17485 i$.
 :::
 
 ::: figure fig:plem-cut {fig=n24-plem-cut width=0.72}
-The argument of $\frac{z - 1}{z + 1}$ over the line from $0.5 - 2i$ to $0.5 + 2i$. It jumps by $2\pi$ where the line crosses the segment. The small picture shows the angle at which the segment is seen from $z$.
+Left: the argument of $\frac{z - 1}{z + 1}$ for $z = 0.5 + iy$ and $-2 \le y \le 2$. It jumps by $2\pi$ where this line crosses the segment. Right: the angle at which the segment is seen from $z$.
 :::
 
 The difference of the two limits is 1 (@fig:plem-cut). This is the value of the density: in @eq:plem-segment the function 1 stands before $\frac{1}{\tau - z}$. We shall see that a density $\varphi$ gives the jump $\varphi(x)$.

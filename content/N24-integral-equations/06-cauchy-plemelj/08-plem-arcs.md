@@ -75,7 +75,7 @@ The formula for $S\varphi$ says $\operatorname{PV} \int_{-1}^1 \frac{\sqrt{1 - t
 ::: example ex:plem-inverse-root (The density with an inverse root)
 Let $\varphi(t) = \frac{1}{\sqrt{1 - t^2}}$ on $(-1, 1)$. With the same root
 $$ \Phi(z) = \frac{i}{2 \sqrt{z^2 - 1}} , \qquad S\varphi = 0 . $$ {#eq:plem-inverse-root}
-The proof is the same: the jump of the right side is $\frac i2 \cdot \frac{2}{i \sqrt{1 - x^2}} = \varphi(x)$. Near each end the difference of both sides grows at most like $|z \mp 1|^{-1/2}$ by part 3 of @prop:plem-ends, used for the half of $\Gamma$ at this end. So the singularities are removable. On a closed curve $S\varphi = 0$ gives $\varphi = S^2 \varphi = 0$. On an arc $S$ has the solution $\varphi$ of $S\varphi = 0$, if we allow it to be unbounded at the ends.
+The proof is the same: the jump of the right side is $\frac i2 \cdot \frac{2}{i \sqrt{1 - x^2}} = \varphi(x)$. Near each end the difference of both sides grows at most like $|z \mp 1|^{-1/2}$ by part 3 of @prop:plem-ends, used for $\varphi\eta$ with a function $\eta$ as in its proof. So the singularities are removable. On a closed curve $S\varphi = 0$ gives $\varphi = S^2 \varphi = 0$. On an arc $S$ has the solution $\varphi$ of $S\varphi = 0$, if we allow it to be unbounded at the ends.
 :::
 
 ::: check chk:plem-arcs

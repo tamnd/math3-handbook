@@ -7,7 +7,7 @@ $$ \Phi(z) = \frac{1}{2\pi i} \int_\Gamma \frac{\varphi(\tau)}{\tau - z} \, d\ta
 still gives a holomorphic function, one inside and one outside. But when $z$ crosses the curve, $\Phi(z)$ jumps.
 
 ::: figure fig:plem-approach {fig=n24-plem-approach width=0.72}
-The Cauchy integral of $\varphi = \operatorname{Re} \tau$ over an ellipse, on a normal to the curve. The real part jumps by $\varphi(t)$ at the curve, and the imaginary part is continuous. On the curve itself the principal value gives the mean of both limits (circle).
+The Cauchy integral of $\varphi = \operatorname{Re} \tau$ over an ellipse, on a normal to the curve at a point $t$. The number $\rho$ is the position on the normal, with $\rho = 0$ at $t$. The real part jumps by $\varphi(t)$ at the curve, and the imaginary part is continuous. On the curve itself the principal value gives the mean of both limits (circle).
 :::
 
 Yulian Sokhotski found the two limits in 1873, and Josip Plemelj proved the formulas under good conditions in 1908. Their difference is $\varphi$. Their sum is a singular integral over the curve that converges only as a principal value. It defines an operator $S$, and this chapter studies it.

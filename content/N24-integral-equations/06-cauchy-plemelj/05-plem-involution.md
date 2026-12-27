@@ -45,7 +45,7 @@ $$ S^2 \varphi = S\Phi^+ + S\Phi^- = \Phi^+ - \Phi^- = \varphi . $$
 :::
 
 ::: figure fig:plem-split {fig=n24-plem-split width=0.95}
-A real density $\varphi$ on the unit circle and the real parts of $\Phi^+$ and $-\Phi^-$, over the angle. Their sum is $\varphi$. One of them continues to the inside, the other one to the outside.
+A real density $\varphi$ on the unit circle and its two parts $\Phi^+$ and $-\Phi^-$, over the angle $s$. Left: the real parts. Their sum is $\varphi$. Right: the imaginary parts. Their sum is 0. The function $\Phi^+$ continues to the inside, and $\Phi^-$ continues to the outside.
 :::
 
 The operators
