@@ -1,0 +1,13 @@
+key: coulembieretingofostrik2023
+type: article
+authors: [Kevin Coulembier, Pavel Etingof, Victor Ostrik]
+title: On Frobenius exact symmetric tensor categories
+journal: Annals of Mathematics
+volume: 197
+number: 3
+year: 2023
+pages: 1235-1279
+doi: 10.4007/annals.2023.197.3.5
+arxiv: "2107.02372"
+open: true
+note: Theorem 1.1 says that a symmetric tensor category in characteristic p has a functor to the Verlinde category exactly if it has moderate growth and its Frobenius functor is exact. With an appendix by Alexander Kleshchev.
