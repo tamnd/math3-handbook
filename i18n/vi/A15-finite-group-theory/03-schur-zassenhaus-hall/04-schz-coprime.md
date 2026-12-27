@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Tính liên hợp của các phần bù cho ta một công cụ mà các chương sau dùng ở hầu như mọi trang. Công cụ này cho biết một nhóm $A$ gồm các tự đẳng cấu tác động lên $G$ như thế nào khi $|A|$ nguyên tố cùng nhau với $|G|$. Câu trả lời là các phần tử của $G$ mà $A$ giữ cố định kiểm soát một phần lớn của nhóm.
 
-Cho một nhóm $A$ tác động lên một nhóm $G$ bằng các tự đẳng cấu, và viết $a(g)$ cho ảnh của $g \in G$ dưới $a \in A$. Trong tích nửa trực tiếp $\Gamma = G \rtimes A$, ta có $a(g) = aga^{-1}$. Vậy hoán tử của $g$ và $a$ là
+Cho một nhóm $A$ tác động lên một nhóm $G$ bằng các tự đẳng cấu, và ký hiệu $a(g)$ là ảnh của $g \in G$ dưới $a \in A$. Trong tích nửa trực tiếp $\Gamma = G \rtimes A$, ta có $a(g) = aga^{-1}$. Vậy hoán tử của $g$ và $a$ là
 $$
 [g, a] = gag^{-1}a^{-1} = g\,a(g)^{-1} \in G .
 $$ {#eq:schz-commutator}

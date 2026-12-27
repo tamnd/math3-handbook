@@ -106,11 +106,11 @@ Ta có $120 = 8 \cdot 3 \cdot 5$. Nhóm con ổn định $S_4$ của một đi�
 :::
 
 ::: solution exr:schz-minimal-normal-solvable
-Nhóm con $N$ của nhóm giải được $G$ là giải được, nên nhóm con dẫn xuất $N'$ của nó khác $N$. Nhóm $N'$ đặc trưng trong $N$, nên nó chuẩn tắc trong $G$. Vì $N$ là tối tiểu, $N' = 1$, và $N$ là abel. Cho $p$ là một số nguyên tố là ước của $|N|$. Các phần tử $x \in N$ với $x^p = 1$ tạo thành một nhóm con của nhóm abel $N$. Nhóm con này đặc trưng trong $N$ và khác 1, theo định lý Cauchy. Vậy nó là $N$. Do đó $N$ là abel và $x^p = 1$ với mọi $x \in N$.
+Nhóm con $N$ của nhóm giải được $G$ là giải được, nên nhóm con dẫn xuất $N'$ của nó khác $N$. Nhóm $N'$ đặc trưng trong $N$, nên nó chuẩn tắc trong $G$. Vì $N$ là tối tiểu, $N' = 1$, và $N$ là abel. Cho $p$ là một ước nguyên tố của $|N|$. Các phần tử $x \in N$ với $x^p = 1$ tạo thành một nhóm con của nhóm abel $N$. Nhóm con này đặc trưng trong $N$ và khác 1, theo định lý Cauchy. Vậy nó là $N$. Do đó $N$ là abel và $x^p = 1$ với mọi $x \in N$.
 :::
 
 ::: solution exr:schz-sylow-tower
-Ta quy nạp theo $k$. Theo Bước 1 của chứng minh, $p_1$-nhóm con Sylow $T_1$ chuẩn tắc trong $G$. Các nhóm con tối đại của $G/T_1$ có dạng $M/T_1$ với $M$ là một nhóm con tối đại của $G$, nên chúng có chỉ số nguyên tố. Các số nguyên tố là ước của $|G/T_1|$ là $p_2, \dots, p_k$. Vậy theo giả thiết quy nạp, $G/T_1$ có một dãy như thế, và các nghịch ảnh của nó trong $G$ nối tiếp dãy $1 < T_1$.
+Ta quy nạp theo $k$. Theo Bước 1 của chứng minh, $p_1$-nhóm con Sylow $T_1$ chuẩn tắc trong $G$. Các nhóm con tối đại của $G/T_1$ có dạng $M/T_1$ với $M$ là một nhóm con tối đại của $G$, nên chúng có chỉ số nguyên tố. Các ước nguyên tố của $|G/T_1|$ là $p_2, \dots, p_k$. Vậy theo giả thiết quy nạp, $G/T_1$ có một dãy như thế, và các nghịch ảnh của nó trong $G$ nối tiếp dãy $1 < T_1$.
 
 Cho $G$ siêu giải được. Theo @thm:schz-huppert, các nhóm con tối đại của nó có chỉ số nguyên tố. Nếu $|G|$ lẻ, thì mọi phần tử có cấp lẻ. Nếu không, thì $p_k = 2$, và $T_{k-1}$ có cấp lẻ và có thương là một 2-nhóm. Một phần tử cấp lẻ có ảnh tầm thường trong thương này, nên nó nằm trong $T_{k-1}$. Vậy $T_{k-1}$ là tập các phần tử cấp lẻ.
 
@@ -150,7 +150,7 @@ Nếu $N$ chỉ siêu giải được, thì phát biểu này sai. Nhóm $A_4$ c
 :::
 
 ::: solution exr:schz-hall-number
-Ta quy nạp theo $|G|$. Cho $\nu(G)$ là số các $\pi$-nhóm con Hall. Cho $M$ là một nhóm con chuẩn tắc tối tiểu của $G$. Nó là một $r$-nhóm abel sơ cấp với một số nguyên tố $r$. Như trong @exr:schz-hall-normal, ánh xạ $H \mapsto HM/M$ đi lên tập các $\pi$-nhóm con Hall của $G/M$, và mọi thớ của nó có cùng cỡ $f$. Vậy $\nu(G) = f\,\nu(G/M)$. Phát biểu đúng cho $\nu(G/M)$ theo giả thiết quy nạp, và còn phải xét $f$. Thớ của $HM/M$ gồm các $\pi$-nhóm con Hall của $HM$.
+Ta quy nạp theo $|G|$. Cho $\nu(G)$ là số các $\pi$-nhóm con Hall. Cho $M$ là một nhóm con chuẩn tắc tối tiểu của $G$. Nó là một $r$-nhóm abel sơ cấp với một số nguyên tố $r$. Như trong @exr:schz-hall-normal, ánh xạ $H \mapsto HM/M$ là toàn ánh lên tập các $\pi$-nhóm con Hall của $G/M$, và mọi thớ của nó có cùng cỡ $f$. Vậy $\nu(G) = f\,\nu(G/M)$. Phát biểu đúng cho $\nu(G/M)$ theo giả thiết quy nạp, và còn phải xét $f$. Thớ của $HM/M$ gồm các $\pi$-nhóm con Hall của $HM$.
 
 Nếu $r \in \pi$, thì $HM = H$ và $f = 1$. Cho $r \notin \pi$. Khi đó thớ gồm các phần bù của $M$ trong $HM$. Chúng liên hợp với nhau bởi các phần tử của $M$, và theo câu hỏi 3 của @chk:schz-theorem, $f = |M : C_M(H)|$. Nhóm $H$ tác động lên $M$ bằng một tác động nguyên tố cùng nhau. Theo @cor:schz-abelian-split, $M = [M, H] \times C_M(H)$, nên $f = |[M, H]|$.
 
@@ -174,7 +174,7 @@ Trong $A_5$, hai nhóm con như thế có tích cấp 12, 15 hoặc 20. Các c�
 2. Có 386 số lũy linh nhỏ hơn 1000, nếu ta tính cả số 1. Số 1 và các lũy thừa của số nguyên tố chiếm 194 số trong đó, nên 192 số không thuộc hai loại ấy. Chúng bắt đầu với 15, 33, 35, 45, 51, 65, 69, 77. Một số lũy linh chẵn không có ước nguyên tố lẻ $p$ nào, vì 2 là ước của $p - 1$. Vậy các số chẵn là các lũy thừa của 2. Các số này khớp với danh sách trong [@oeisa056867].
 3. Một nhóm lũy linh là tích của các nhóm con Sylow của nó. Nếu $n$ là một số lũy linh và không là bội của $p^3$ với bất kỳ số nguyên tố $p$ nào, thì các nhóm con Sylow này có cấp $p$ hoặc $p^2$. Vậy chúng là abel, và mọi nhóm cấp $n$ đều abel. Nếu $p^3$ là ước của $n$, thì có một nhóm không abel cấp $p^3$, và tích của nó với một nhóm cyclic có cấp $n$. Vậy ta cần các số lũy linh không có ước là lũy thừa bậc ba của một số nguyên tố. Có 365 số như thế nhỏ hơn 1000. Số lũy linh nhỏ nhất không phải là lũy thừa của số nguyên tố và không thuộc loại này là $135 = 27 \cdot 5$.
 
-Chương trình dùng phép kiểm tra sau cho một số. Lời gọi `Primes(n)` cho danh sách `ps` các số nguyên tố là ước của $n$.
+Chương trình dùng phép kiểm tra sau cho một số. Lời gọi `Primes(n)` cho danh sách `ps` các ước nguyên tố của $n$.
 
 ```go file=examples/A15/hall/hall.go region=nilpotent
 for _, p := range ps {

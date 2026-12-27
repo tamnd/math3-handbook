@@ -11,13 +11,13 @@ Một nhóm lũy linh là tích trực tiếp của các nhóm con Sylow của n
 ## Hệ Sylow
 
 ::: definition def:schz-sylow-system (Hệ Sylow) {lean="none: không có trong Mathlib"}
-Cho $p_1, \dots, p_k$ là các số nguyên tố là ước của $|G|$. Một **hệ Sylow** của $G$ là một họ $P_1, \dots, P_k$ các nhóm con sao cho $P_i$ là một $p_i$-nhóm con Sylow và $P_iP_j = P_jP_i$ với mọi $i$ và $j$.
+Cho $p_1, \dots, p_k$ là các ước nguyên tố của $|G|$. Một **hệ Sylow** của $G$ là một họ $P_1, \dots, P_k$ các nhóm con sao cho $P_i$ là một $p_i$-nhóm con Sylow và $P_iP_j = P_jP_i$ với mọi $i$ và $j$.
 :::
 
 Nếu $H$ và $K$ là các nhóm con với $HK = KH$, thì $HK$ là một nhóm con, và ngược lại. Vậy trong một hệ Sylow, tích của các thành viên bất kỳ là một nhóm con, và thứ tự của các nhân tử không quan trọng. Theo @lem:schz-coprime-index, cấp của tích là tích các cấp của chúng. Điều này cho một nhóm con Hall ứng với mỗi tập số nguyên tố.
 
 ::: theorem thm:schz-sylow-system (Các hệ Sylow) {lean="none: không có trong Mathlib"}
-Cho $G$ là một nhóm hữu hạn giải được. Khi đó $G$ có một hệ Sylow. Nếu $P_1, \dots, P_k$ và $Q_1, \dots, Q_k$ là hai hệ Sylow của $G$, thì có một phần tử $g \in G$ thỏa mãn $Q_i = gP_ig^{-1}$ với mọi $i$.
+Cho $G$ là một nhóm hữu hạn giải được. Khi đó $G$ có một hệ Sylow. Nếu $P_1, \dots, P_k$ và $Q_1, \dots, Q_k$ là hai hệ Sylow của $G$, thì có một phần tử $g \in G$ chung cho mọi $i$ sao cho $Q_i = gP_ig^{-1}$.
 :::
 
 ::: proof

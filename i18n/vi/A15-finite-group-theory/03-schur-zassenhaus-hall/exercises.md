@@ -27,7 +27,7 @@ Cho $H$ là một nhóm con Hall chuẩn tắc của một nhóm hữu hạn $G$
 :::
 
 ::: exercise exr:schz-hall-normal {level=2}
-Cho $G$ là một nhóm hữu hạn giải được có một nhóm con chuẩn tắc $N$. Viết $\nu(G)$ cho số $\pi$-nhóm con Hall của $G$.
+Cho $G$ là một nhóm hữu hạn giải được có một nhóm con chuẩn tắc $N$. Ký hiệu $\nu(G)$ là số $\pi$-nhóm con Hall của $G$.
 
 1. Chứng minh rằng mọi $\pi$-nhóm con Hall của $G/N$ có dạng $HN/N$, và mọi $\pi$-nhóm con Hall của $N$ có dạng $H \cap N$, trong đó $H$ là một $\pi$-nhóm con Hall của $G$.
 2. Chứng minh rằng $\nu(G/N)$ và $\nu(N)$ là các ước của $\nu(G)$.
@@ -43,7 +43,7 @@ Cho $N$ là một nhóm con chuẩn tắc tối tiểu của một nhóm hữu h
 :::
 
 ::: exercise exr:schz-sylow-tower {level=2}
-Cho $G$ là một nhóm hữu hạn trong đó mỗi nhóm con tối đại có chỉ số nguyên tố, và cho $p_1 > p_2 > \dots > p_k$ là các số nguyên tố là ước của $|G|$. Bước 1 trong chứng minh của @thm:schz-huppert cho thấy $p_1$-nhóm con Sylow là chuẩn tắc. Chứng minh rằng có các nhóm con chuẩn tắc $1 = T_0 < T_1 < \dots < T_k = G$ sao cho $T_i/T_{i-1}$ là một $p_i$-nhóm con Sylow của $G/T_{i-1}$. Suy ra rằng các phần tử cấp lẻ trong một nhóm siêu giải được tạo thành một nhóm con chuẩn tắc. Sau đó tìm một nhóm có một dãy như thế mà không siêu giải được.
+Cho $G$ là một nhóm hữu hạn trong đó mỗi nhóm con tối đại có chỉ số nguyên tố, và cho $p_1 > p_2 > \dots > p_k$ là các ước nguyên tố của $|G|$. Bước 1 trong chứng minh của @thm:schz-huppert cho thấy $p_1$-nhóm con Sylow là chuẩn tắc. Chứng minh rằng có các nhóm con chuẩn tắc $1 = T_0 < T_1 < \dots < T_k = G$ sao cho $T_i/T_{i-1}$ là một $p_i$-nhóm con Sylow của $G/T_{i-1}$. Suy ra rằng các phần tử cấp lẻ trong một nhóm siêu giải được tạo thành một nhóm con chuẩn tắc. Sau đó tìm một nhóm có một dãy như thế mà không siêu giải được.
 :::
 
 ::: exercise exr:schz-transitive-automorphisms {level=2}
@@ -67,7 +67,7 @@ Chứng minh rằng các nhóm con, các thương và các tích trực tiếp c
 :::
 
 ::: exercise exr:schz-hall-number {level=3 source=hall1928}
-Cho $G$ là một nhóm hữu hạn giải được. Chứng minh rằng số $\pi$-nhóm con Hall của nó là một tích các lũy thừa của số nguyên tố, mỗi lũy thừa đồng dư với 1 modulo một số nguyên tố nào đó trong $\pi$. Gợi ý: so sánh $G$ với $G/M$ cho một nhóm con chuẩn tắc tối tiểu $M$. Thương của hai số là số phần bù của $M$ trong một nhóm con.
+Cho $G$ là một nhóm hữu hạn giải được. Chứng minh rằng số $\pi$-nhóm con Hall của nó là một tích các lũy thừa của số nguyên tố, mỗi lũy thừa đồng dư với 1 modulo một số nguyên tố nào đó trong $\pi$. Gợi ý: so sánh $G$ với $G/M$, trong đó $M$ là một nhóm con chuẩn tắc tối tiểu. Thương của hai số là số phần bù của $M$ trong một nhóm con.
 :::
 
 ::: exercise exr:schz-order-sixty {level=2}
@@ -75,7 +75,7 @@ Cho $|G| = 60$, và giả sử một 5-nhóm con Sylow của $G$ là chuẩn t�
 :::
 
 ::: exercise exr:schz-permuting {level=3}
-Cho $p_1, \dots, p_k$ là các số nguyên tố là ước của $|G|$. Giả sử với mỗi $i$, $G$ có một $p_i$-nhóm con Sylow $P_i$ sao cho $P_iP_j = P_jP_i$ với mọi $i$ và $j$. Chứng minh rằng $G$ giải được. Với những cặp số nguyên tố nào thì $A_5$ có hai nhóm con Sylow giao hoán với nhau?
+Cho $p_1, \dots, p_k$ là các ước nguyên tố của $|G|$. Giả sử với mỗi $i$, $G$ có một $p_i$-nhóm con Sylow $P_i$ sao cho $P_iP_j = P_jP_i$ với mọi $i$ và $j$. Chứng minh rằng $G$ giải được. Với những cặp số nguyên tố nào thì $A_5$ có hai nhóm con Sylow giao hoán với nhau?
 :::
 
 ::: exercise exr:schz-nilpotent-numbers {level=4 source=pazderski1959 compute=true}

@@ -31,13 +31,13 @@ Hai nhóm con thì không đủ. Trong $A_5$, các nhóm con $A_4$ và $D_5$ gi�
 ## Định lý đảo
 
 ::: theorem thm:schz-converse (Định lý đảo của định lý Hall) {lean="none: không có trong Mathlib"}
-Cho $G$ là một nhóm hữu hạn. Giả sử với mỗi số nguyên tố $p$ là ước của $|G|$, có một nhóm con cấp $|G|/p^a$, trong đó $p^a$ là lũy thừa lớn nhất của $p$ trong $|G|$. Khi đó $G$ giải được.
+Cho $G$ là một nhóm hữu hạn. Giả sử với mỗi ước nguyên tố $p$ của $|G|$, có một nhóm con cấp $|G|/p^a$, trong đó $p^a$ là lũy thừa lớn nhất của $p$ trong $|G|$. Khi đó $G$ giải được.
 :::
 
 ::: proof
-Cho $k$ là số các số nguyên tố là ước của $|G|$. Ta quy nạp theo $k$. Nếu $k \le 2$, thì $|G| = p^aq^b$, và $G$ giải được theo định lý Burnside, @thm:bpq-burnside.
+Cho $k$ là số các ước nguyên tố của $|G|$. Ta quy nạp theo $k$. Nếu $k \le 2$, thì $|G| = p^aq^b$, và $G$ giải được theo định lý Burnside, @thm:bpq-burnside.
 
-Cho $k \ge 3$. Với mỗi số nguyên tố $p$ là ước của $|G|$, cho $H_p$ là một $p$-phần bù của $G$, tức là một nhóm con chỉ số $p^a$. Ta chứng minh rằng mỗi $H_p$ giải được. Cấp của nó có $k - 1$ ước nguyên tố. Cho $q$ là một trong số đó. Theo @lem:schz-coprime-index, chỉ số của $H_p \cap H_q$ trong $G$ là $|G : H_p|\,|G : H_q|$. Vậy chỉ số của nó trong $H_p$ là $|G : H_q|$, tức là lũy thừa lớn nhất của $q$ trong $|H_p|$. Do đó $H_p \cap H_q$ là một $q$-phần bù của $H_p$. Theo giả thiết quy nạp, $H_p$ giải được.
+Cho $k \ge 3$. Với mỗi ước nguyên tố $p$ của $|G|$, cho $H_p$ là một $p$-phần bù của $G$, tức là một nhóm con chỉ số $p^a$. Ta chứng minh rằng mỗi $H_p$ giải được. Cấp của nó có $k - 1$ ước nguyên tố. Cho $q$ là một trong số đó. Theo @lem:schz-coprime-index, chỉ số của $H_p \cap H_q$ trong $G$ là $|G : H_p|\,|G : H_q|$. Vậy chỉ số của nó trong $H_p$ là $|G : H_q|$, tức là lũy thừa lớn nhất của $q$ trong $|H_p|$. Do đó $H_p \cap H_q$ là một $q$-phần bù của $H_p$. Theo giả thiết quy nạp, $H_p$ giải được.
 
 Bây giờ lấy ba trong số các nhóm con này. Các chỉ số của chúng là lũy thừa của ba số nguyên tố khác nhau. Theo @lem:schz-three-subgroups, $G$ giải được.
 :::
@@ -60,10 +60,10 @@ Phần 1 kéo theo phần 2 theo @thm:schz-hall. Phần 3 là một trường h�
 Nhóm $A_5$ có một 5-phần bù là $A_4$, nhưng không có 2-phần bù và không có 3-phần bù, vì các phần bù này sẽ có cấp 15 và 20. Nhóm $\mathrm{GL}_3(2)$ có cấp $168 = 8 \cdot 3 \cdot 7$ có một 7-phần bù cấp 24 và một 2-phần bù cấp 21, là chuẩn hóa tử của một 7-nhóm con Sylow. Theo @ex:schz-two-classes, có hai nhóm con Hall ứng với $\{2, 3\}$ không liên hợp với nhau, nên $\mathrm{GL}_3(2)$ không giải được theo @thm:schz-hall. Theo @thm:schz-converse, 3-phần bù cấp 56 phải bị thiếu.
 :::
 
-Có thể tránh dùng định lý Burnside hay không? Với $k = 2$, giả thiết của @thm:schz-converse chỉ nói rằng các nhóm con Sylow tồn tại, và điều này luôn đúng. Vậy định lý chứa định lý Burnside như một trường hợp đặc biệt, và mọi chứng minh của nó đều phải chứng minh định lý Burnside trên đường đi.
+Có thể tránh dùng định lý Burnside hay không? Với $k = 2$, giả thiết của @thm:schz-converse chỉ nói rằng các nhóm con Sylow tồn tại, và điều này luôn đúng. Vậy định lý chứa định lý Burnside như một trường hợp đặc biệt, và mọi chứng minh của nó đều phải chứng minh định lý Burnside ở một bước nào đó.
 
 ::: check chk:schz-converse
 1. Vì sao phần thứ hai trong chứng minh của @thm:schz-converse cần $k \ge 3$?
 2. Một nhóm cấp $4 \cdot 9 \cdot 25 = 900$ có các nhóm con cấp 36, 100 và 225. Chứng minh rằng nó giải được.
-3. Chứng minh rằng $S_5$ có một 5-phần bù, và tìm mọi số nguyên tố $p$ mà $S_5$ không có $p$-phần bù.
+3. Chứng minh rằng $S_5$ có một 5-phần bù, và tìm mọi số nguyên tố $p$ sao cho $S_5$ không có $p$-phần bù.
 :::

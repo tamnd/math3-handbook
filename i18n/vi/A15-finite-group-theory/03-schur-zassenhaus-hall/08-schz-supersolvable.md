@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các chứng minh của chương này đi lên qua các nhóm con chuẩn tắc tối tiểu. Nếu làm như thế cho đến khi tới $G$, ta được một dãy trong đó mọi thành viên đều chuẩn tắc trong cả nhóm. Cỡ của các bước trong dãy phân loại các nhóm giải được. Nếu mọi bước đều nhỏ nhất có thể, thì các nhóm con tối đại lớn nhất có thể.
+Các chứng minh của chương này đi lên qua các nhóm con chuẩn tắc tối tiểu. Nếu làm như thế cho đến khi tới $G$, ta được một dãy trong đó mọi thành viên đều chuẩn tắc trong cả nhóm. Dựa vào cỡ của các bước trong dãy, ta phân loại được các nhóm giải được. Nếu mọi bước đều nhỏ nhất có thể, thì các nhóm con tối đại lớn nhất có thể.
 
 ## Dãy chính
 
@@ -29,7 +29,7 @@ Một nhóm hữu hạn $G$ là siêu giải được khi và chỉ khi mọi nh
 :::
 
 ::: proof
-Nếu một dãy chính có các nhân tử cấp nguyên tố, thì $G$ siêu giải được theo định nghĩa. Ngược lại, cho $G$ siêu giải được với một dãy $G_0, \dots, G_n$ như trong định nghĩa. Các thương của $G$ là siêu giải được, nên chỉ cần chứng minh rằng một nhóm con chuẩn tắc tối tiểu $N$ của $G$ có cấp nguyên tố. Cho $i$ là chỉ số dưới nhỏ nhất với $N \cap G_i \ne 1$. Nhóm $N \cap G_i$ chuẩn tắc trong $G$, nên nó là $N$, và $N \le G_i$. Vì $N \cap G_{i-1} = 1$, nhóm $N$ đẳng cấu với một nhóm con của $G_i/G_{i-1}$. Vậy $N$ là cyclic. Với một số nguyên tố $p$ là ước của $|N|$, nhóm con cấp $p$ của $N$ đặc trưng trong $N$. Vậy nó chuẩn tắc trong $G$, và nó là $N$.
+Nếu một dãy chính có các nhân tử cấp nguyên tố, thì $G$ siêu giải được theo định nghĩa. Ngược lại, cho $G$ siêu giải được với một dãy $G_0, \dots, G_n$ như trong định nghĩa. Các thương của $G$ là siêu giải được, nên chỉ cần chứng minh rằng một nhóm con chuẩn tắc tối tiểu $N$ của $G$ có cấp nguyên tố. Cho $i$ là chỉ số dưới nhỏ nhất với $N \cap G_i \ne 1$. Nhóm $N \cap G_i$ chuẩn tắc trong $G$, nên nó là $N$, và $N \le G_i$. Vì $N \cap G_{i-1} = 1$, nhóm $N$ đẳng cấu với một nhóm con của $G_i/G_{i-1}$. Vậy $N$ là cyclic. Với một ước nguyên tố $p$ của $|N|$, nhóm con cấp $p$ của $N$ đặc trưng trong $N$. Vậy nó chuẩn tắc trong $G$, và nó là $N$.
 :::
 
 Mọi nhóm lũy linh đều siêu giải được. Nó có một dãy tâm, và mỗi nhóm con nằm giữa hai số hạng kề nhau của một dãy tâm đều chuẩn tắc trong $G$. Vậy ta có thể làm mịn dãy này thành các bước cấp nguyên tố. @fig:schz-supersolvable vẽ các lớp nhóm, với một ví dụ cho mỗi khoảng giữa hai lớp.
@@ -42,14 +42,14 @@ Nhóm $A_4$ không siêu giải được, vì $V_4$ là một nhóm con chuẩn 
 
 ## Định lý Huppert
 
-Ta cần hai nhận xét nhỏ. Cho $N$ là một nhóm con chuẩn tắc tối tiểu của $G$, và cho $W \trianglelefteq G$ với $N \cap W = 1$. Khi đó $NW/W \cong N$ là một nhóm con chuẩn tắc tối tiểu của $G/W$. Vì nếu $X$ chuẩn tắc trong $G$ và $W \le X \le NW$, thì $X = W(N \cap X)$ theo @lem:schz-dedekind, và $N \cap X$ là $1$ hoặc $N$. Nhận xét thứ hai là một bổ đề về các ánh xạ tuyến tính.
+Ta cần hai nhận xét nhỏ. Cho $N$ là một nhóm con chuẩn tắc tối tiểu của $G$, và cho $W \trianglelefteq G$ với $N \cap W = 1$. Khi đó $NW/W \cong N$ là một nhóm con chuẩn tắc tối tiểu của $G/W$. Thật vậy, nếu $X$ chuẩn tắc trong $G$ và $W \le X \le NW$, thì $X = W(N \cap X)$ theo @lem:schz-dedekind, và $N \cap X$ là $1$ hoặc $N$. Nhận xét thứ hai là một bổ đề về các ánh xạ tuyến tính.
 
 ::: lemma lem:schz-scalars (Các ánh xạ giao hoán có cấp là ước của $p - 1$) {lean="none: không có trong Mathlib"}
 Cho $N$ là một nhóm con chuẩn tắc tối tiểu của $G$ và là một $p$-nhóm abel sơ cấp. Nếu $G/C_G(N)$ là abel và $x^{p-1} = 1$ với mọi phần tử $x$ của nó, thì $|N| = p$.
 :::
 
 ::: proof
-Nhóm $B = G/C_G(N)$ tác động lên không gian vectơ $N$ trên $\mathbb{F}_p$ bằng các ánh xạ tuyến tính giao hoán với nhau. Cho $x \in B$. Đa thức $X^{p-1} - 1$ là tích của các $X - c$ với $c \in \mathbb{F}_p$, $c \ne 0$. Vậy $\prod_c (x - c) = 0$ trên $N$, và có một $x - c$ không đơn ánh. Do đó $x$ có một giá trị riêng $c \in \mathbb{F}_p$. Không gian riêng của nó được cả $B$ biến thành chính nó, vì các ánh xạ giao hoán. Vậy không gian riêng ấy là một nhóm con chuẩn tắc khác 1 của $G$, và nó là $N$. Do đó mọi $x \in B$ tác động như phép nhân với một vô hướng. Khi đó mọi đường thẳng trong $N$ chuẩn tắc trong $G$, và $N$ là một đường thẳng.
+Nhóm $B = G/C_G(N)$ tác động lên không gian vectơ $N$ trên $\mathbb{F}_p$ bằng các ánh xạ tuyến tính giao hoán với nhau. Cho $x \in B$. Đa thức $X^{p-1} - 1$ là tích của các $X - c$ với $c \in \mathbb{F}_p$, $c \ne 0$. Vậy $\prod_c (x - c) = 0$ trên $N$, nên với một $c$ nào đó, $x - c$ không đơn ánh. Do đó $x$ có một giá trị riêng $c \in \mathbb{F}_p$. Không gian riêng của nó được cả $B$ biến thành chính nó, vì các ánh xạ giao hoán. Vậy không gian riêng ấy là một nhóm con chuẩn tắc khác 1 của $G$, và nó là $N$. Do đó mọi $x \in B$ tác động như phép nhân với một vô hướng. Khi đó mọi đường thẳng trong $N$ chuẩn tắc trong $G$, và $N$ là một đường thẳng.
 :::
 
 ::: theorem thm:schz-huppert (Huppert) {lean="none: không có trong Mathlib"}
@@ -59,9 +59,9 @@ Một nhóm hữu hạn là siêu giải được khi và chỉ khi mỗi nhóm 
 ::: proof
 *Các nhóm siêu giải được.* Cho $G$ siêu giải được và $M$ là một nhóm con tối đại. Ta quy nạp theo $|G|$. Cho $N$ là một nhóm con chuẩn tắc tối tiểu của $G$. Cấp của nó là một số nguyên tố theo @prop:schz-chief-prime. Nếu $N \le M$, thì $M/N$ là một nhóm con tối đại của nhóm siêu giải được $G/N$, và chỉ số của nó là nguyên tố theo giả thiết quy nạp. Nếu không, thì $G = NM$, và $|G : M| = |N : N \cap M| = |N|$.
 
-*Chiều ngược lại.* Cho mỗi nhóm con tối đại của $G$ có chỉ số nguyên tố. Ta quy nạp theo $|G|$, và cho $G \ne 1$. Giả thiết đúng cho mọi thương của $G$, nên $G/N$ siêu giải được với mỗi nhóm con chuẩn tắc $N \ne 1$. Nếu $N$ có cấp nguyên tố, thì $G$ cũng siêu giải được. Vậy kế hoạch là tìm một nhóm con chuẩn tắc tối tiểu có cấp nguyên tố. Ta xét số nguyên tố lớn nhất.
+*Chiều ngược lại.* Giả sử mỗi nhóm con tối đại của $G$ có chỉ số nguyên tố. Ta quy nạp theo $|G|$, và giả sử $G \ne 1$. Giả thiết đúng cho mọi thương của $G$, nên $G/N$ siêu giải được với mỗi nhóm con chuẩn tắc $N \ne 1$. Nếu $N$ có cấp nguyên tố, thì $G$ cũng siêu giải được. Vậy kế hoạch là tìm một nhóm con chuẩn tắc tối tiểu có cấp nguyên tố. Ta xét số nguyên tố lớn nhất.
 
-*Bước 1.* Cho $p$ là số nguyên tố lớn nhất là ước của $|G|$, và cho $P$ là một $p$-nhóm con Sylow. Ta khẳng định rằng $P$ chuẩn tắc trong $G$. Nếu không, thì $N_G(P)$ nằm trong một nhóm con tối đại $M$, và $|G : M| = q$ là một số nguyên tố. Ta có $N_M(P) = N_G(P)$. Theo @thm:syl-third, các số $|G : N_G(P)|$ và $|M : N_G(P)|$ đều đồng dư với 1 modulo $p$. Số thứ nhất bằng $q$ lần số thứ hai, nên $q$ đồng dư với 1 modulo $p$. Khi đó $q > p$, trái với cách chọn $p$.
+*Bước 1.* Cho $p$ là ước nguyên tố lớn nhất của $|G|$, và cho $P$ là một $p$-nhóm con Sylow. Ta khẳng định rằng $P$ chuẩn tắc trong $G$. Nếu không, thì $N_G(P)$ nằm trong một nhóm con tối đại $M$, và $|G : M| = q$ là một số nguyên tố. Ta có $N_M(P) = N_G(P)$. Theo @thm:syl-third, các số $|G : N_G(P)|$ và $|M : N_G(P)|$ đều đồng dư với 1 modulo $p$. Số thứ nhất bằng $q$ lần số thứ hai, nên $q$ đồng dư với 1 modulo $p$. Khi đó $q > p$, trái với cách chọn $p$.
 
 *Bước 2.* Cho $N \le P$ là một nhóm con chuẩn tắc tối tiểu của $G$. Theo @lem:pgrp-basic, $N \cap Z(P) \ne 1$. Nhóm $N \cap Z(P)$ chuẩn tắc trong $G$, nên $N \le Z(P)$. Ta chứng minh $|N| = p$. Cho $\Phi = \Phi(P)$. Nó đặc trưng trong $P$, nên nó chuẩn tắc trong $G$.
 
@@ -83,5 +83,5 @@ Các nhóm con tối đại của $S_4$ là $A_4$ chỉ số 2, ba nhóm $D_4$ c
 ::: check chk:schz-supersolvable
 1. Tìm một dãy chính của $\mathrm{SL}_2(3)$. Nhóm này có siêu giải được không?
 2. Chứng minh rằng mọi nhóm cấp $pq$ với các số nguyên tố $p < q$ đều siêu giải được.
-3. Cho $G$ siêu giải được, và cho $p$ là số nguyên tố lớn nhất là ước của $|G|$. Chứng minh rằng $G$ có một nhóm con chuẩn tắc cấp $p$.
+3. Cho $G$ siêu giải được, và cho $p$ là ước nguyên tố lớn nhất của $|G|$. Chứng minh rằng $G$ có một nhóm con chuẩn tắc cấp $p$.
 :::

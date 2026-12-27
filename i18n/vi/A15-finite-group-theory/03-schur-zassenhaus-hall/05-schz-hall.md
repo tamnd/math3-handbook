@@ -40,10 +40,10 @@ Phần 3 suy ra từ phần 2, vì hai $\pi$-nhóm con Hall có cùng cấp. Ta 
 *Các nhóm con.* Cho $H$ và $U$ như trong phần 2. Theo @lem:schz-hall-quotient, $HM/M$ là một $\pi$-nhóm con Hall của $G/M$. Theo giả thiết quy nạp, $\pi$-nhóm $UM/M$ nằm trong một liên hợp của nó. Ta thay $H$ bằng một liên hợp của nó, và có thể giả sử $U \le HM$. Nếu $p \in \pi$, thì $HM$ là một $\pi$-nhóm. Chỉ số của $H$ trong $HM$ là một $\pi$-số và là ước của $\pi'$-số $|G : H|$. Vậy $HM = H$ và $U \le H$. Nếu $p \notin \pi$, thì $H$ là một phần bù của nhóm abel $M$ trong $HM$, và $|M|$ nguyên tố cùng nhau với $|H|$ và với $|U|$. Theo @cor:schz-into-complement, áp dụng trong $HM$, $U$ nằm trong một liên hợp của $H$.
 :::
 
-Vậy trong một nhóm giải được, các $\pi$-nhóm con tối đại tạo thành một lớp liên hợp, với mỗi tập $\pi$ các số nguyên tố.
+Vậy trong một nhóm giải được, các $\pi$-nhóm con tối đại tạo thành đúng một lớp liên hợp, với mỗi tập $\pi$ các số nguyên tố.
 
 ::: example ex:schz-hall-s4 (Một nhóm cấp 60)
-Cho $G = S_3 \times D_5$ như trong @sec:schz-opening, và cho $\pi$ là một tập các số nguyên tố. Một $\pi$-nhóm con Hall của một tích $G_1 \times G_2$ là một tích của các $\pi$-nhóm con Hall của các nhân tử, theo @lem:schz-hall-quotient. Vậy ta đọc ra được chúng:
+Cho $G = S_3 \times D_5$ như trong @sec:schz-opening, và cho $\pi$ là một tập các số nguyên tố. Một $\pi$-nhóm con Hall của một tích $G_1 \times G_2$ là một tích của các $\pi$-nhóm con Hall của các nhân tử, theo @lem:schz-hall-quotient. Vậy ta liệt kê được ngay các nhóm con này:
 
 | $\pi$ | cấp | các $\pi$-nhóm con Hall | số lượng |
 | --- | --- | --- | --- |
@@ -54,11 +54,11 @@ Cho $G = S_3 \times D_5$ như trong @sec:schz-opening, và cho $\pi$ là một t
 | $\{2, 5\}$ | 20 | $\langle t \rangle \times D_5$ | 3 |
 | $\{3, 5\}$ | 15 | $\mathbb{Z}/3 \times \mathbb{Z}/5$ | 1 |
 
-Ở đây $t$ là một trong ba phép phản xạ của $S_3 = D_3$, và $s$ là một trong năm phép phản xạ của $D_5$. @fig:schz-hall cho thấy mười lăm 2-nhóm con Sylow nằm trong các nhóm khác như thế nào. Nhóm $S_4$ kém thú vị hơn. Các nhóm con Hall của nó là 1, bốn 3-nhóm con Sylow, ba 2-nhóm con Sylow và $S_4$.
+Ở đây $t$ là một trong ba phép phản xạ của $S_3 = D_3$, và $s$ là một trong năm phép phản xạ của $D_5$. @fig:schz-hall cho thấy mười lăm 2-nhóm con Sylow nằm trong các nhóm con Hall khác như thế nào. Nhóm $S_4$ kém thú vị hơn. Các nhóm con Hall của nó là 1, bốn 3-nhóm con Sylow, ba 2-nhóm con Sylow và $S_4$.
 :::
 
 ::: figure fig:schz-hall {fig=a15-schz-hall width=0.85}
-Các 2-nhóm con Sylow $\langle t \rangle \times \langle s \rangle$ của $S_3 \times D_5$ là 15 chấm, mỗi $t$ cho một hàng và mỗi $s$ cho một cột. Một cột ứng với một nhóm con Hall cấp 12, và một hàng ứng với một nhóm con Hall cấp 20. Mỗi chấm nằm trong một hàng và một cột, vì mỗi 2-nhóm con Sylow là giao của hai nhóm con Hall chứa nó.
+Các 2-nhóm con Sylow $\langle t \rangle \times \langle s \rangle$ của $S_3 \times D_5$ là 15 chấm, mỗi $t$ cho một hàng và mỗi $s$ cho một cột. Một cột ứng với một nhóm con Hall cấp 12, và một hàng ứng với một nhóm con Hall cấp 20. Mỗi chấm nằm trong đúng một hàng và đúng một cột, vì mỗi 2-nhóm con Sylow là giao của hai nhóm con Hall chứa nó.
 :::
 
 ## Những gì sai trong các nhóm khác
@@ -70,7 +70,7 @@ Phần 2 có thể sai mặc dù các nhóm con Hall tồn tại. Với $\{2, 3\
 Phần 3 cũng có thể sai.
 
 ::: example ex:schz-two-classes (Đẳng cấu nhưng không liên hợp)
-Nhóm $G = \mathrm{GL}_3(2)$ có cấp $7 \cdot 6 \cdot 4 = 168 = 24 \cdot 7$. Nó tác động lên không gian $V = \mathbb{F}_2^3$, có bảy vectơ khác 0 và bảy mặt phẳng qua 0. Đó là các điểm và các đường thẳng của mặt phẳng Fano trong @fig:schz-two-classes. Trên cả hai tập, $G$ đều bắc cầu. Vậy nhóm con ổn định $H$ của một điểm và nhóm con ổn định $K$ của một đường thẳng có chỉ số 7 và cấp 24. Chúng là các nhóm con Hall ứng với $\{2, 3\}$.
+Nhóm $G = \mathrm{GL}_3(2)$ có cấp $7 \cdot 6 \cdot 4 = 168 = 24 \cdot 7$. Nó tác động lên không gian $V = \mathbb{F}_2^3$. Không gian này có bảy vectơ khác 0 và bảy mặt phẳng qua 0. Đó là các điểm và các đường thẳng của mặt phẳng Fano trong @fig:schz-two-classes. Trên cả hai tập, $G$ đều bắc cầu. Vậy nhóm con ổn định $H$ của một điểm và nhóm con ổn định $K$ của một đường thẳng có chỉ số 7 và cấp 24. Chúng là các nhóm con Hall ứng với $\{2, 3\}$.
 
 Chúng đẳng cấu với nhau. Ánh xạ $g \mapsto (g^{\mathsf{T}})^{-1}$ là một tự đẳng cấu của $G$. Nếu $g$ giữ cố định vectơ $v$, thì $(g^{\mathsf{T}})^{-1}$ biến mặt phẳng $\{w : v^{\mathsf{T}}w = 0\}$ thành chính nó. Vậy tự đẳng cấu này biến một nhóm con ổn định của một điểm thành một nhóm con ổn định của một đường thẳng.
 

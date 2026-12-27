@@ -29,7 +29,7 @@ Cho $N$ là một nhóm con chuẩn tắc abel của một nhóm hữu hạn $G$
 ::: proof
 Kế hoạch là cố định một hệ đại diện $T$, rồi lấy các phần tử $g$ dịch chuyển nó với hiệu bằng 1.
 
-Vì $m = |G : N|$ nguyên tố cùng nhau với $|N|$, ánh xạ $n \mapsto n^m$ là một song ánh của nhóm abel $N$. Thật vậy, nếu $n^m = 1$ thì cấp của $n$ là ước của cả $m$ và $|N|$, nên $n = 1$, và ánh xạ này là một đồng cấu.
+Vì $m = |G : N|$ nguyên tố cùng nhau với $|N|$, ánh xạ $n \mapsto n^m$ là một song ánh của nhóm abel $N$. Nếu $n^m = 1$ thì cấp của $n$ là ước của cả $m$ và $|N|$, nên $n = 1$, và ánh xạ này là một đồng cấu.
 
 *Sự tồn tại.* Cho $T$ là một hệ đại diện, và đặt
 $$
@@ -79,7 +79,7 @@ Cho $H$ là một phần bù của $N$ trong $G$. Theo @lem:schz-dedekind, $P = 
 
 Ngược lại, cho $B$ là một phần bù của $N$ trong $P$, nên $P = NB$ và $N \cap B = 1$. Kế hoạch là lặp lại chứng minh trước với các hệ đại diện tương thích với $B$, để $|G : N|$ nhân tử trở thành $m = |G : P|$ nhân tử. Ta gọi một hệ đại diện $S$ của $N$ trong $G$ là *tốt* nếu $SB = S$.
 
-*Có một hệ đại diện tốt.* Cho $r_1, \dots, r_m$ là các phần tử đại diện của các lớp kề trái của $P$, và cho $S = r_1B \cup \dots \cup r_mB$. Khi đó $SB = S$. Các lớp kề của $N$ nằm trong $r_iP$ là các tập $r_ibN$ với $b \in B$, và chúng khác nhau khi $b$ khác nhau. Vậy $S$ có đúng một phần tử trong mỗi lớp kề ấy. Nếu $S$ tốt, thì $gS$ cũng tốt với mỗi $g \in G$.
+*Tồn tại một hệ đại diện tốt.* Cho $r_1, \dots, r_m$ là các phần tử đại diện của các lớp kề trái của $P$, và cho $S = r_1B \cup \dots \cup r_mB$. Khi đó $SB = S$. Các lớp kề của $N$ nằm trong $r_iP$ là các tập $r_ibN$ với $b \in B$, và chúng khác nhau khi $b$ khác nhau. Vậy $S$ có đúng một phần tử trong mỗi lớp kề ấy. Nếu $S$ tốt, thì $gS$ cũng tốt với mỗi $g \in G$.
 
 *Hiệu.* Cho $S$ và $T$ tốt, và cho $s \in S$, $t \in T$ với $sN = tN$. Với $b \in B$, ta cũng có $sb \in S$ và $tb \in T$, và $sbN = tbN$. Ta có $sb(tb)^{-1} = st^{-1}$. Khi $b$ chạy trên $B$, các lớp kề $sbN$ chạy qua mọi lớp kề của $N$ trong $sP$. Vậy phần tử $st^{-1}$ của $N$ chỉ phụ thuộc vào lớp kề $sP$. Gọi $d(S, T)$ là tích của $m$ phần tử này, mỗi lớp kề trái của $P$ cho một phần tử. Các quy tắc @eq:schz-difference-rules đúng cho các hệ đại diện tốt với cùng chứng minh, và bây giờ với $m = |G : P|$.
 

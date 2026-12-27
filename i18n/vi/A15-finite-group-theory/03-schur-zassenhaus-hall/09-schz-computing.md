@@ -10,7 +10,7 @@ Chứng minh của @thm:schz-abelian lấy một tổng trên mọi lớp kề. 
 
 ## Phần bù từ các phương trình tuyến tính
 
-Cho $N \trianglelefteq G$ là một $p$-nhóm abel sơ cấp cấp $p^d$, và cho $Q = G/N$. Ta viết $N$ thành không gian vectơ $\mathbb{F}_p^d$, với phép cộng thay cho phép nhân. Nhóm $Q$ tác động lên nó bằng phép liên hợp, và ta viết $g \cdot v$ cho ảnh $gvg^{-1}$ của $v \in N$. Giả sử $Q$ có một [[group-presentation|phép trình bày]] $\langle x_1, \dots, x_r \mid w_1, \dots, w_s \rangle$. Với mỗi $i$, chọn một phần tử $g_i \in G$ trong lớp kề $x_i$. Một phần bù $H$ chứa đúng một phần tử của mỗi lớp kề của $N$. Trong lớp kề $x_i$, phần tử này là $v_ig_i$ với một vectơ chưa biết $v_i \in N$. Những vectơ nào ứng với một phần bù?
+Cho $N \trianglelefteq G$ là một $p$-nhóm abel sơ cấp cấp $p^d$, và cho $Q = G/N$. Ta viết $N$ thành không gian vectơ $\mathbb{F}_p^d$, với phép cộng thay cho phép nhân. Nhóm $Q$ tác động lên nó bằng phép liên hợp, và ta ký hiệu $g \cdot v$ là ảnh $gvg^{-1}$ của $v \in N$. Giả sử $Q$ có một [[group-presentation|phép trình bày]] $\langle x_1, \dots, x_r \mid w_1, \dots, w_s \rangle$. Với mỗi $i$, chọn một phần tử $g_i \in G$ trong lớp kề $x_i$. Một phần bù $H$ chứa đúng một phần tử của mỗi lớp kề của $N$. Trong lớp kề $x_i$, phần tử này là $v_ig_i$ với một vectơ chưa biết $v_i \in N$. Những vectơ nào ứng với một phần bù?
 
 ::: proposition prop:schz-linear (Các phương trình cho các phần bù) {lean="none: được kiểm tra bằng các phép kiểm thử Go"}
 Trong tình huống này:
@@ -56,7 +56,7 @@ Nếu $p$ không là ước của $|Q|$, thì hệ luôn có một nghiệm, và
 4. Giảm $i$ đi 1 và quay về bước 2.
 :::
 
-Vì sao thuật toán này đúng? Ta khẳng định rằng trước mỗi bước, $G_i \le K$ và $K/G_i$ là một $\pi$-nhóm con Hall của $G/G_i$. Lúc đầu, cả hai nhóm đều tầm thường. Cho khẳng định đúng với $i$. Nếu $p \in \pi$, thì $|K/G_{i-1}| = |K/G_i|\,|G_i/G_{i-1}|$ là một $\pi$-số, và chỉ số $|G : K|$ không thay đổi. Nếu $p \notin \pi$, thì $p$ không là ước của $|K/G_i|$. Vậy @thm:schz-abelian cho phần bù $H/G_{i-1}$, và cấp $|K/G_i|$ của nó là một $\pi$-số. Chỉ số của nó trong $G/G_{i-1}$ là $|G : K|\,|G_i/G_{i-1}|$, một $\pi'$-số. Trong cả hai trường hợp, khẳng định đúng với $i - 1$. Với $i = 0$, nó nói rằng $K$ là một $\pi$-nhóm con Hall của $G$. Đây cũng là một chứng minh thứ hai cho sự tồn tại của các nhóm con Hall.
+Vì sao thuật toán này đúng? Ta khẳng định rằng trước mỗi bước, $G_i \le K$ và $K/G_i$ là một $\pi$-nhóm con Hall của $G/G_i$. Lúc đầu, cả hai nhóm đều tầm thường. Giả sử khẳng định đúng với $i$. Nếu $p \in \pi$, thì $|K/G_{i-1}| = |K/G_i|\,|G_i/G_{i-1}|$ là một $\pi$-số, và chỉ số $|G : K|$ không thay đổi. Nếu $p \notin \pi$, thì $p$ không là ước của $|K/G_i|$. Vậy @thm:schz-abelian cho phần bù $H/G_{i-1}$, và cấp $|K/G_i|$ của nó là một $\pi$-số. Chỉ số của nó trong $G/G_{i-1}$ là $|G : K|\,|G_i/G_{i-1}|$, một $\pi'$-số. Trong cả hai trường hợp, khẳng định đúng với $i - 1$. Với $i = 0$, nó nói rằng $K$ là một $\pi$-nhóm con Hall của $G$. Đây cũng là một chứng minh thứ hai cho sự tồn tại của các nhóm con Hall.
 
 Dưới đây là vòng lặp viết bằng Go. Hàm `Complement` trả về phần bù ứng với một nghiệm của hệ tuyến tính, và số của tất cả các nghiệm. Danh sách `pi` chứa các số nguyên tố trong $\pi$.
 

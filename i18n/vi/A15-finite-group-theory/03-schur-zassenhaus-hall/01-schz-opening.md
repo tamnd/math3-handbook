@@ -42,7 +42,7 @@ Ta dùng công thức tích $|HK| = |H|\,|K|/|H \cap K|$, xem @eq:cos-product-fo
 3. Giả sử $|U|$ là ước của $|N|$. Ảnh của $U$ trong $G/N$ có cấp là ước của cả $|N|$ và $|G : N|$. Vậy ảnh ấy tầm thường, và $U \le N$. Nếu $H$ là một phần bù, thì $H \cong G/N$ có cấp $|G : N|$. Ngược lại, nếu $|H| = |G : N|$, thì $N \cap H = 1$ và $|NH| = |G|$ theo phần 1.
 :::
 
-Phần 3 nói rằng một phần bù của một $N$ như thế chỉ là một nhóm con có cấp đúng, không hơn. Nó không nói rằng có một phần bù.
+Phần 3 nói rằng một phần bù của một $N$ như thế chỉ là một nhóm con có cấp đúng, không hơn. Nó không nói rằng phần bù tồn tại.
 
 ::: example ex:schz-no-fifteen (Các cấp bị thiếu của $A_5$)
 Cho $H \le A_5$ có chỉ số 3 hoặc 4. Tác động lên các lớp kề của $H$ là một đồng cấu từ $A_5$ đến $S_3$ hoặc $S_4$ (@prop:act-coset-action). Nó không tầm thường, vì tác động này bắc cầu. Vì $A_5$ là nhóm đơn, hạt nhân bằng 1. Nhưng 60 lớn hơn $|S_4| = 24$. Vậy $A_5$ không có nhóm con nào cấp 20 hoặc 15. Một nhóm con chỉ số 2 thì chuẩn tắc, nên cũng không có nhóm con nào cấp 30.
