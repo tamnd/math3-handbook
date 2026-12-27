@@ -55,7 +55,7 @@ $$ [(a, s), (b, t)] = \bigl( 0, \omega_0(a, b) \bigr) . $$ {#eq:momt-heisenberg-
 ::: example ex:momt-heisenberg-action (An equivariant moment map)
 Let $\mathcal{H}$ act on $\mathbb{R}^{2n}$ by $(a, s) \cdot z = z + a$. The elements $(0, s)$ act as the identity. The map
 $$ \mu_{(a, s)}(z) = \omega_0(a, z) + s $$ {#eq:momt-heisenberg-map}
-is a moment map, because the constant $s$ has the field $0$. Now $\{\mu_{(a, s)}, \mu_{(b, t)}\} = \omega_0(a, b) = \mu_{[(a, s), (b, t)]}$. So it is equivariant by @prop:momt-poisson-map, since $\mathcal{H}$ is connected. The part $(0, s)$ acts trivially, but its component of the moment map is the constant $s$ and not $0$. The map $\mu$ is injective, and $\mathcal{H}$ acts transitively. So $(\mathbb{R}^{2n}, \omega_0)$ is a coadjoint orbit of $\mathcal{H}$, by @thm:momt-homogeneous.
+is a moment map, because the constant $s$ has the field $0$. Now $\{\mu_{(a, s)}, \mu_{(b, t)}\} = \omega_0(a, b) = \mu_{[(a, s), (b, t)]}$. So it is equivariant by @prop:momt-poisson-map, since $\mathcal{H}$ is connected. The part $(0, s)$ does not move a point, but its component of the moment map is the constant $s$ and not $0$. The map $\mu$ is injective, and $\mathcal{H}$ acts transitively. So $(\mathbb{R}^{2n}, \omega_0)$ is a coadjoint orbit of $\mathcal{H}$, by @thm:momt-homogeneous.
 :::
 
 The same step works for each cocycle. On $\mathfrak{g} \times \mathbb{R}$ the bracket $[(\xi, s), (\zeta, t)] = ([\xi, \zeta], c(\xi, \zeta))$ satisfies the Jacobi identity by @eq:momt-cocycle-rule, and $\mu_\xi + s$ respects the brackets. In quantum mechanics the operators of position and momentum satisfy the same relation as $\mathcal{H}$, with a constant in the center.
