@@ -4,6 +4,7 @@ The program draws the parabola y = x^2 for -2 <= x <= 2, a full dot at (2, 1) fo
 on the parabola at x = 13/10 for the generic type of the curve. It checks that the hollow dot lies on the parabola,
 that the full dot does not, that the samples of the curve satisfy y = x^2, and that the words for the generic type of
 the plane, between the two branches, stand away from the curve: each sample is more than 0.5 cm from their box.
+The words stand on a white box over the y-axis.
 """
 
 from mhb.figlib import FULL, figure
@@ -48,5 +49,5 @@ def plane(c):
     c.label(P(-2.0, 4.0), r"y = x^2", pos="left", size="footnotesize", gap=3)
     c.point(P(*REAL), label=r"(a, b)", pos="below", r=2.2)
     c.point(P(T0, T0 * T0), label=r"(t, t^2)", pos="right", hollow=True, color="accent", r=2.2, gap=4)
-    c.text(P((BOX[0] + BOX[2]) / 2, (BOX[1] + BOX[3]) / 2 + 0.25), "generic type", size="footnotesize")
-    c.text(P((BOX[0] + BOX[2]) / 2, (BOX[1] + BOX[3]) / 2 - 0.3), "of the plane", size="footnotesize")
+    c.text(P((BOX[0] + BOX[2]) / 2, (BOX[1] + BOX[3]) / 2 + 0.25), "generic type", size="footnotesize", halo=True)
+    c.text(P((BOX[0] + BOX[2]) / 2, (BOX[1] + BOX[3]) / 2 - 0.3), "of the plane", size="footnotesize", halo=True)

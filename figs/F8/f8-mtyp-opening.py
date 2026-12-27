@@ -35,9 +35,9 @@ def X(t):
     return (float(t) - 1) * S
 
 
-@figure("f8-mtyp-opening", size=(FULL * 0.82, 2.5), alt=ALT)
+@figure("f8-mtyp-opening", size=(FULL * 0.82, 2.8), alt=ALT)
 def opening(c):
-    dy = 0.42
+    dy = 0.5
     c.segment((X(0.92), 0), (X(2.08), 0), color="ink", width=0.6)
     for t, name in ((1, "1"), (1.5, r"\tfrac{3}{2}"), (2, "2")):
         c.tick((X(t), 0), (0, 1), length=4.0)

@@ -38,4 +38,4 @@ def space(c):
         if n <= 3:
             c.label((x, 0), f"a_{n}", pos="below", size="footnotesize", gap=4)
     c.point((GEN, 0), r=2.6, color="accent")
-    c.label((GEN, 0), r"p_{\mathrm{gen}}", pos="right", size="footnotesize", gap=12)
+    c.label((GEN, 0), r"p_{\mathrm{gen}}", pos="below", size="footnotesize", gap=4)

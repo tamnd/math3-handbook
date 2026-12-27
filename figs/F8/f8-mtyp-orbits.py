@@ -12,10 +12,10 @@ from mhb.figlib import FULL, figure, tint
 
 DCL = [(1.6, 2.2)]
 ACL = [(3.4 + 0.42 * cos(2 * pi * k / 3 + pi / 2), 1.0 + 0.42 * sin(2 * pi * k / 3 + pi / 2)) for k in range(3)]
-INF1 = [(5.0 + 0.45 * k, 1.0 + 0.35 * sin(0.9 * k)) for k in range(9)]
-INF2 = [(5.0 + 0.5 * k, 2.55 + 0.2 * cos(1.1 * k)) for k in range(7)]
+INF1 = [(5.0 + 0.45 * k, 1.2 + 0.28 * sin(0.9 * k)) for k in range(9)]
+INF2 = [(5.0 + 0.5 * k, 2.75 + 0.15 * cos(1.1 * k)) for k in range(7)]
 A = [(0.6, 0.7), (1.0, 1.05), (1.25, 0.6)]
-SHADE = [(2.7, 0.25), (9.3, 0.25), (9.3, 1.75), (2.7, 1.75)]
+SHADE = [(2.7, 0.2), (9.3, 0.2), (9.3, 2.15), (2.7, 2.15)]
 
 
 def within(p, poly):
@@ -36,10 +36,10 @@ ALT = ("A large rounded box U. On the left a small ellipse A with three points. 
 
 @figure("f8-mtyp-orbits", size=(FULL * 0.8, 2.3), alt=ALT)
 def orbits(c):
-    c.rounded_rect(0, -0.2, 10.0, 3.3, 0.3, color="ink", width=0.7)
-    c.label((10.0, 3.3), r"\mathbb{U}", pos="below left", gap=5)
+    c.rounded_rect(0, -0.2, 10.0, 3.5, 0.3, color="ink", width=0.7)
+    c.label((10.0, 3.5), r"\mathbb{U}", pos="below left", gap=5)
     c.polygon(SHADE, fill=tint("accent", 0.86), color=tint("accent", 0.5), width=0.6)
-    c.label((9.3, 0.25), r"\varphi(\mathbb{U}),\ \varphi \text{ over } A", pos="above left", size="footnotesize",
+    c.label((9.3, 0.2), r"\varphi(\mathbb{U}),\ \varphi \text{ over } A", pos="above left", size="footnotesize",
             gap=2)
     ell = [(0.95 + 0.6 * cos(2 * pi * t / 40), 0.8 + 0.45 * sin(2 * pi * t / 40)) for t in range(41)]
     c.polygon(ell, color="ink", width=0.6)
@@ -51,9 +51,9 @@ def orbits(c):
     c.circle((3.4, 1.0), 0.65, color="muted", width=0.6, dash="dashed")
     for p in ACL:
         c.point(p, r=2.0, color="accent")
-    c.label((3.4, 1.65), r"\operatorname{acl}(A)", pos="above", size="footnotesize", gap=3)
+    c.label((3.4, 1.65), r"\operatorname{acl}(A)", pos="above", size="footnotesize", gap=2)
     for row in (INF1, INF2):
         for p in row:
             c.point(p, r=1.8)
         c.label((row[-1][0] + 0.35, row[-1][1]), r"\cdots", pos="right", size="footnotesize", gap=1)
-    c.text((6.5, 3.05), "infinite orbits", pos="center", size="footnotesize")
+    c.text((6.5, 3.25), "infinite orbits", pos="center", size="footnotesize")
