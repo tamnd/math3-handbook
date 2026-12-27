@@ -62,7 +62,7 @@ It is a connected complex submanifold of dimension $d$. Each point of $P'_\delta
 4. Let $g \in \mathcal{O}(P')$, not identically $0$. The part of $A_\delta$ over the points with $g(z') \ne 0$ is connected and dense in $A \cap P$ too.
 :::
 
-This is the **local parametrization theorem**. The number $k$ is the *number of sheets*. Part 2 says that $A_\delta \to P'_\delta$ is a covering map with $k$ sheets. For $d = n$ we have $\mathfrak{p} = 0$, and $A$ is a neighborhood of $0$. Then there are no $W_j$ and $Q_j$, and we take a polydisc $P = P'$ in $A$, $A_\delta = P$, $\delta = 1$ and $k = 1$. Parts 1, 3 and 4 hold in this case too, with @cor:hart-connected and @thm:hsev-identity for part 4.
+This is the **local parametrization theorem**. The number $k$ is the *number of sheets*. Part 2 says that $A_\delta \to P'_\delta$ is a covering map with $k$ sheets. For $d = n$ we have $\mathfrak{p} = 0$, and $A$ is a neighborhood of $0$. Then there are no $W_j$ and $Q_j$, and we take a polydisc $P = P'$ in $A$, $A_\delta = P$, $\delta = 1$ and $k = 1$. All parts hold in this case too, part 2 without equations. Part 4 follows from @cor:hart-connected and @thm:hsev-identity.
 
 The plan of the proof: over $P'_\delta$ the equations @eq:aset-sheets imply all others, since $\delta^Nf$ is a combination of them for each $f \in \mathfrak{p}$. If $A_\delta$ had two parts, the polynomial $W_{d + 1}$ would be a product. For the density we consider a point of $A$ that is no limit of points of $A_\delta$. A linear form separates it from these limits and gives a function in $\mathfrak{p}$ that is not $0$ at the point.
 

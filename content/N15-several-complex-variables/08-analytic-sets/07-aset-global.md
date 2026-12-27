@@ -83,7 +83,7 @@ The points with $|z_n| = r$ are not in $A$. So the integrand is holomorphic in $
 
 For $n = 2$ and $A = \{0\}$ part 2 is a special case of the theorem of Hartogs: a holomorphic function has no isolated singularities in $\mathbb{C}^2$. The bound on the dimension is sharp. The function $1/z$ on $\mathbb{C}^2$ has no extension over the line $z = 0$.
 
-Chapter 10 needs these facts on complex manifolds, and it defines them there: spaces with charts in open sets of $\mathbb{C}^n$ and biholomorphic changes of charts. A subset of a complex manifold is *analytic* if its part in each chart is analytic. Regular points and the dimension are defined near a point, and they do not change under biholomorphic maps. So @thm:aset-global-components and @thm:aset-riemann hold on complex manifolds of dimension $n$ too, with the same proofs. But @prop:aset-compact does not. The space $\mathbb{P}^1$ is compact and infinite, and it is an analytic set in itself.
+Chapter 10 needs these facts on complex manifolds. A complex manifold is a Hausdorff space with charts in open sets of $\mathbb{C}^n$ and biholomorphic changes of charts. Chapter 10 gives the exact definition. A subset of a complex manifold is *analytic* if its part in each chart is analytic. Regular points and the dimension are defined near a point, and they do not change under biholomorphic maps. So @thm:aset-global-components and @thm:aset-riemann hold on complex manifolds of dimension $n$ too, with the same proofs. But @prop:aset-compact does not. The space $\mathbb{P}^1$ is compact and infinite, and it is an analytic set in itself.
 
 ::: check chk:aset-global
 1. Find the irreducible components of $\{z^3 = zw^2\}$ in $\mathbb{C}^2$ and in $\{(z, w) : z \ne 0\}$.
