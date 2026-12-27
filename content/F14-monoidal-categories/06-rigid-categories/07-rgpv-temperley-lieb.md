@@ -21,7 +21,7 @@ In $\mathrm{TL}_4(\delta)$ the strand in $e_1 e_2 e_1$ from the upper to the low
 :::
 
 ::: figure fig:rgpv-matchings {fig=f14-rgpv-matchings width=0.95}
-The $14$ planar matchings from $4$ to $4$, each with its normal word from the proof of @thm:rgpv-temperley-lieb. In a word the last letter is the highest one in the picture.
+The $14$ planar matchings from $4$ to $4$, each with its normal word from the proof of @thm:rgpv-temperley-lieb. The parentheses show the blocks of a word. The last letter is the highest one in the picture.
 :::
 
 ## Generators and relations
