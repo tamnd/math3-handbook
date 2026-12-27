@@ -177,6 +177,9 @@ symbols:
       - scope: F9/12-forcing-proof-assistant
         meaning: 'the value of a formula \varphi in a Boolean-valued model, as \lVert \varphi \rVert'
         concept: boolean-valued-model
+      - scope: F8/03-ultraproducts
+        meaning: 'the set of the indices i for which the factor \mathfrak{M}_i satisfies \varphi(a(i)), as \lVert \varphi(a) \rVert'
+        concept: ultraproduct
   - latex: 'A\mathbf{x}'
     meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
     concept: matrix-vector-product
@@ -521,6 +524,8 @@ symbols:
         meaning: 'the number of lists of S gates for n inputs, as N(n, S)'
       - scope: N24/03-hilbert-schmidt-kernels
         meaning: 'the null space of an integral operator K, as N(K)'
+      - scope: F13
+        meaning: 'the norm of a code alpha, the number of its signs omega, as N(\alpha)'
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -552,6 +557,8 @@ symbols:
         meaning: 'the gate that gives 1 if exactly one of its two bits is 1'
       - scope: F14/04-hopf-algebras
         meaning: 'the sum of two maps in the category Ord of finite ordered sets, its tensor product'
+      - scope: F13
+        meaning: 'the natural sum of the codes alpha and beta, all terms of both in falling order'
   - latex: '\mathbb{F}_2'
     meaning: the field with the two elements 0 and 1, where 1 + 1 = 0
     concept: field
@@ -1623,6 +1630,8 @@ symbols:
         meaning: the exponent pi/omega of the corner function in a sector with the angle omega
       - scope: N13/12-kakeya
         meaning: the ratio of the heart to the triangle in one step of the tree of Perron
+      - scope: G16/06-reduction
+        meaning: 'a connection form on a manifold with a free circle action, an invariant 1-form that is 1 on the field of the action'
 
   # S22 Chapter 11
 
@@ -1789,6 +1798,8 @@ symbols:
         meaning: 'the rate of growth of a group, the limit of b(n)^{1/n}'
       - scope: N23/06-steepest-descent
         meaning: 'the unit direction of a path at a saddle point'
+      - scope: F14/10-tannaka-finite-groups
+        meaning: 'the forgetful functor from the representations of a finite group, or from the modules over an algebra, to vector spaces'
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -2338,6 +2349,9 @@ symbols:
         meaning: is about equal to, as in a \approx b
       - scope: G17/05-ends-of-groups
         meaning: 'two cuts C and D that point at the same vertex of the structure tree, as C \approx D'
+      - scope: F8/03-ultraproducts
+        meaning: 'is infinitely near, as in x \approx y when x - y is infinitely small'
+        concept: nonstandard-reals
   - latex: '\aleph_0'
     meaning: aleph zero, the size of the natural numbers and of each countably infinite set
     concept: countably-infinite
@@ -3231,6 +3245,8 @@ symbols:
         meaning: the dyadic grid of the mesh 2^{-n}
       - scope: P4/13-donsker
         meaning: 'the largest distance between an empirical distribution function and the true one, as D_n'
+      - scope: F8/04-quantifier-elimination
+        meaning: 'the predicate for the multiples of n'
   - latex: '\operatorname{Sur}(., .)'
     meaning: the number of surjections from an n-set onto a k-set, as \operatorname{Sur}(n, k)
     concept: surjection-count
@@ -3670,6 +3686,8 @@ symbols:
         concept: universal-theory
       - scope: N24/04-abel-radon
         meaning: 'the Chebyshev polynomial with T_n(\cos \psi) = \cos n\psi, as T_n'
+      - scope: F8/04-quantifier-elimination
+        meaning: 'the theory T_\infty of the infinite sets, the theory T_K of the infinite vector spaces over a field K, and the theory T_{\mathbb{Z}} of the integers with addition, order and divisibility by each n'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -3718,6 +3736,8 @@ symbols:
         meaning: 'the class of (u^2 - 1)/8 modulo 2 for a unit u of Z_2, as o(u)'
       - scope: T5/11-hilbert-symbol
         meaning: the class of (u^2 - 1)/8 modulo 2 for a unit u of Z_2, as o(u)
+      - scope: F13
+        meaning: 'the ordinal that is the value of the expression a, as o(a)'
   - latex: 'O(.)'
     meaning: a function that is at most a constant times g near a point, as f(x) = O(g(x)) for x \to a
     concept: little-o-at-point
@@ -4181,6 +4201,8 @@ symbols:
         meaning: 'a character of the algebra \mathbb{C}\delta \oplus L^1(0, \infty), as \varphi_z for Re z >= 0 and \varphi_\infty'
       - scope: N23/05-asymptotic-expansions
         meaning: 'the functions of an asymptotic scale, as \varphi_n'
+      - scope: F8/04-quantifier-elimination
+        meaning: 'the form \varphi_{-\infty} of a formula \varphi for values of x below all bounds'
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -4466,6 +4488,8 @@ symbols:
         meaning: 'the coproduct \Delta : C \to C \otimes C of a comonoid object, a coalgebra or a bialgebra'
       - scope: N24/01-volterra-equations
         meaning: 'the triangle of all (t, s) with 0 <= s <= t <= T'
+      - scope: F8/04-quantifier-elimination
+        meaning: 'a common multiple of the numbers m in the parts D_m of a formula'
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -4591,6 +4615,8 @@ symbols:
         meaning: 'the end omega_p of the passband, the start omega_s of the stopband, and the cutoff omega_c'
       - scope: G13/10-smooth-morphisms
         meaning: 'the canonical sheaf \omega_{X/S} of a smooth morphism, or \omega_X over a field'
+      - scope: F14/10-tannaka-finite-groups
+        meaning: 'the twisted fibre functor for the group of order 2 with the factor d on the product of two minus parts, as \omega_d'
   # N2 Multivariable Calculus, Chapter 12
   - latex: 'ds'
     meaning: the arc length element of a curve, the speed times dt
@@ -4727,6 +4753,9 @@ symbols:
     local:
       - scope: N7
         meaning: the Hilbert space adjoint of a bounded operator T between Hilbert spaces
+      - scope: F8/04-quantifier-elimination
+        meaning: 'a model companion of a theory T'
+        concept: model-companion
   - latex: 'A^{*}'
     meaning: the conjugate transpose of a complex matrix A
     concept: conjugate-transpose
@@ -5831,6 +5860,8 @@ symbols:
         meaning: the part of degree m of the free Lie algebra on a set X, as L_m(X)
       - scope: F8/01-structures-theories
         meaning: 'the language \mathcal{L}_K of the vector spaces over a field K'
+      - scope: F8/04-quantifier-elimination
+        meaning: 'the language \mathcal{L}_K of the vector spaces over K, and the language \mathcal{L}_{\mathbb{Z}} with +, <, 0, 1 and D_n for n \geq 2'
   - latex: '\operatorname{At}(.)'
     meaning: the set of the atoms of a Boolean algebra
     concept: boolean-atom
@@ -6776,6 +6807,8 @@ symbols:
         meaning: 'an element of order 3 in \mathbb{F}_p'
       - scope: C9/11-post-quantum
         meaning: 'the bound of the shift c s in the rejection step of ML-DSA'
+      - scope: G16/06-reduction
+        meaning: 'the curvature form of a connection form \alpha, the 2-form on the base whose pullback is d\alpha'
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -10412,6 +10445,8 @@ symbols:
         meaning: the decreasing rearrangement of f
       - scope: F14/06-rigid-categories
         meaning: 'the mate of a morphism f between objects with left duals, a morphism from Y^* to X^*'
+      - scope: F14/10-tannaka-finite-groups
+        meaning: 'the functor from the representations of G to those of H that a homomorphism f from H to G gives'
   - latex: 'f^{**}'
     meaning: the biconjugate of a function f, the conjugate of f^*
     concept: convex-conjugate
@@ -11321,6 +11356,9 @@ symbols:
     local:
       - scope: F9/10-measurable-cardinals
         meaning: 'the element of the ultrapower of the universe that the function f represents'
+      - scope: F8/03-ultraproducts
+        meaning: 'the element of an ultraproduct that the function f represents'
+        concept: ultraproduct
   - latex: 'f_*'
     meaning: the homomorphism induced by a map f
     concept: induced-homomorphism
@@ -15667,6 +15705,9 @@ symbols:
   - latex: '\mathsf{mod}_{.}'
     meaning: 'the category of the finitely generated left modules over a ring'
     volume: A10
+    local:
+      - scope: F14/10-tannaka-finite-groups
+        meaning: 'the category of the finite-dimensional left modules over an algebra or a Hopf algebra, as \mathsf{mod}_A'
   - latex: '\mathcal{T}^{\le 0}'
     meaning: 'the left half of a t-structure on a triangulated category'
     volume: A10
@@ -17037,6 +17078,9 @@ symbols:
   - latex: '\# .'
     meaning: the Ackermann number of a hereditarily finite set x, as \#x
     volume: F9
+    local:
+      - scope: F13
+        meaning: 'the number of the expression a, as \# a'
   - latex: '\Diamond'
     meaning: the diamond principle, one sequence of guesses catches each subset of \omega_1 on a stationary set
     concept: diamond-principle
@@ -18355,6 +18399,10 @@ symbols:
     meaning: 'the right dual of an object X of a monoidal category'
     concept: dual-object
     volume: F14
+    local:
+      - scope: F8/03-ultraproducts
+        meaning: 'the meaning in the nonstandard real numbers of a set A of real numbers or of a real function f, as {}^*A and {}^*f'
+        concept: nonstandard-reals
   - latex: 'a_X'
     meaning: 'the component from X to X^{**} of a pivotal structure at the object X'
     concept: pivotal-category
@@ -18588,6 +18636,22 @@ symbols:
     meaning: 'the Skolemization of a theory T, with Skolem function symbols and their axioms'
     concept: skolemization
     volume: F13
+  # F13 Proof Theory, Chapter 3
+  - latex: '\lambda[n]'
+    meaning: 'the member at the place n of the fundamental sequence of a limit \lambda'
+    concept: fundamental-sequence
+    volume: F13
+  - latex: '\mathrm{Prog}(A)'
+    meaning: 'the formula that says that A is progressive: if A holds below x, then it holds at x'
+    concept: transfinite-induction-schema
+    volume: F13
+  - latex: '\mathrm{TI}(\alpha, A)'
+    meaning: 'transfinite induction up to the code \alpha for the formula A'
+    concept: transfinite-induction-schema
+    volume: F13
+  - latex: '<_{\mathrm{m}}'
+    meaning: 'the multiset order, one or more moves that replace an element by finitely many smaller elements'
+    volume: F13
   # F8 Model Theory, Chapter 2
   - latex: '[X]^k'
     meaning: 'the set of the subsets of a set X with exactly k elements'
@@ -18675,3 +18739,61 @@ symbols:
     meaning: 'the Fourier coefficient of Rf(\varphi, p) in the angle \varphi, as g_l(p), where f_l(r) is the one of f'
     concept: cormack-formula
     volume: N24
+  # F8 Model Theory, Chapter 3
+  - latex: '\mathbb{K}'
+    meaning: 'the ultraproduct of the fields \mathbb{F}_p over a nonprincipal ultrafilter on the set of the primes'
+    concept: ultraproduct
+    volume: F8
+  - latex: '\mathfrak{M}^I / U'
+    meaning: 'the ultrapower of a structure \mathfrak{M} over an ultrafilter U on a set I'
+    concept: ultrapower
+    volume: F8
+  - latex: '\mathbb{F}_p((t))'
+    meaning: 'the field of the formal Laurent series over \mathbb{F}_p'
+    volume: F8
+  - latex: '{}^*\mathbb{R}'
+    meaning: 'the field of the nonstandard real numbers'
+    concept: nonstandard-reals
+    volume: F8
+  - latex: '\operatorname{st}(.)'
+    meaning: 'the standard part of a finite nonstandard real number x, as \operatorname{st}(x)'
+    concept: standard-part
+    volume: F8
+  # F14 Monoidal Categories, Chapter 10
+  - latex: '\operatorname{Aut}^{\otimes}(.)'
+    meaning: 'the group of the tensor automorphisms of a strong monoidal functor F, as \operatorname{Aut}^{\otimes}(F)'
+    concept: tensor-automorphism
+    volume: F14
+  - latex: 'c_\xi'
+    meaning: 'the coefficient map of a linear form \xi on a representation, v \mapsto (x \mapsto \xi(xv))'
+    volume: F14
+  # F8 Model Theory, Chapter 4
+  - latex: '\operatorname{DOAG}'
+    meaning: 'the theory of the ordered divisible abelian groups'
+    concept: ordered-divisible-abelian-group
+    volume: F8
+  - latex: 'T^+'
+    meaning: 'the theory T with a name for each formula'
+    volume: F8
+  - latex: '\mathcal{L}^+'
+    meaning: 'the language \mathcal{L} with a new predicate for each formula'
+    volume: F8
+  # G16 Symplectic Geometry, Chapter 6
+  - latex: 'P/G'
+    meaning: 'the space of the orbits of an action of a group G on a manifold P'
+    volume: G16
+  - latex: 'M//G'
+    meaning: 'the reduced space \mu^{-1}(0)/G of a manifold M with a moment map \mu of the group G'
+    concept: reduced-phase-space
+    volume: G16
+  - latex: 'M//_cG'
+    meaning: 'the reduced space \mu^{-1}(c)/G at a level c that the coadjoint action fixes'
+    concept: reduced-phase-space
+    volume: G16
+  - latex: '\mathcal{O}^-'
+    meaning: 'a coadjoint orbit \mathcal{O} with the opposite symplectic form -\omega_{\mathcal{O}}'
+    volume: G16
+  - latex: 'M_{\geq c}'
+    meaning: 'the symplectic cut of M at c, which keeps the part \mu > c and adds the reduced space at c'
+    concept: symplectic-cut
+    volume: G16
