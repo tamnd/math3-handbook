@@ -1,0 +1,12 @@
+key: maehara1961
+type: article
+authors: [Shôji Maehara]
+title: Craig no interpolation theorem
+journal: Sugaku
+volume: 12
+number: 4
+year: 1961
+pages: 235-237
+doi: 10.11429/sugaku1947.12.235
+open: true
+note: In Japanese. Reads the interpolant from a derivation without cuts, by induction on the derivation, for each way to split the last sequent into two parts.
