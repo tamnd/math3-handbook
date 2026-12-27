@@ -1,0 +1,5 @@
+# The labels of figs/F14/f14-tnfg-functors.py in Vietnamese.
+'$\text{inclusion}$': '$\text{phép nhúng}$'
+'$\text{sign}$': '$\text{dấu}$'
+alt:
+  f14-tnfg-functors: "Phía trên: một hàng mũi tên từ Z/3 bởi phép nhúng đến S_3 và bởi ánh xạ dấu đến Z/2. Phía dưới: các phạm trù Rep(Z/3), Rep(S_3) và Rep(Z/2) với các hàm tử đi sang trái. Dưới mỗi phạm trù là các biểu diễn bất khả quy của phạm trù ấy. Dưới Rep(Z/2) là K và L phẩy, và các mũi tên đưa chúng đến K và L dưới Rep(S_3). Ở đó còn có V, và không có mũi tên nào đi đến V. Từ cột của Rep(S_3), các mũi tên đưa K và L đến K dưới Rep(Z/3), và đưa V đến cả M lẫn M sao."

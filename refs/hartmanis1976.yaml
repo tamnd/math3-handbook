@@ -1,0 +1,12 @@
+key: hartmanis1976
+type: article
+authors: [J. Hartmanis, J. E. Hopcroft]
+title: "Independence results in computer science"
+journal: ACM SIGACT News
+volume: 8
+number: 4
+year: 1976
+pages: 13-24
+doi: 10.1145/1008335.1008336
+open: false
+note: Shows that some questions on P and NP with an oracle cannot be answered in a given formal theory.

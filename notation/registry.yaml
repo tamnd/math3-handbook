@@ -456,6 +456,8 @@ symbols:
     concept: null-space
     volume: A1
     local:
+      - scope: P7/07-empirical-processes
+        meaning: 'the covering number of a class of functions for the distance of L_2(Q), as N(\mathcal{F}, L_2(Q), e)'
       - scope: D14/10-interactive-proofs
         meaning: 'the number of coin words that the best prover wins after a history h, as N(h)'
       - scope: P5/03-entropy-inequalities
@@ -3001,6 +3003,8 @@ symbols:
     concept: uniform-norm
     volume: N1
     local:
+      - scope: P7/07-empirical-processes
+        meaning: 'the supremum of |z(t)| over t in a set, named by the subscript as T or \mathcal{F}, and with Q, 2 the norm in L_2(Q)'
       - scope: N2/01-rn
         meaning: a norm of a vector of R^n named by its subscript, the max norm with \infty and the 1-norm with 1
       - scope: N3/01-metric-spaces
@@ -3067,6 +3071,8 @@ symbols:
         meaning: 'the 2-form dx^1 \wedge dy^1 + ... + dx^k \wedge dy^k on \mathbb{C}^k'
       - scope: F14/06-rigid-categories
         meaning: 'the vector \sum_j e_j \otimes e_j of H \otimes H for an orthonormal basis e_j'
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the inside of the closed curve \Gamma; the outside is \Omega'''
   - latex: '\mathcal{F}'
     meaning: a σ-algebra on the sample space, the family of events
     concept: sigma-algebra
@@ -3619,6 +3625,8 @@ symbols:
         meaning: 'the cost of a flow f, the sum of the costs c(a) f(a), as c(f)'
       - scope: G16/05-moment-maps
         meaning: 'the error \{\mu_\xi, \mu_\zeta\} - \mu_{[\xi, \zeta]} of a moment map \mu, as c(\xi, \zeta)'
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the logarithmic capacity of a closed curve \Gamma, as c(\Gamma)'
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -4084,6 +4092,8 @@ symbols:
         meaning: the size of generation n of a branching process
       - scope: G12/02-exponential-map
         meaning: 'the part of degree n of the series X * Y'
+      - scope: D14/09-barriers
+        meaning: the event that a random oracle has no witness of length n
   # P1 Probability, Chapter 12
   - latex: 'P(.)'
     meaning: the transition probability P(i, j) of a Markov chain, the probability of a step from state i to state j
@@ -5241,6 +5251,8 @@ symbols:
     meaning: the survivor of the Josephus circle of n people, as J(n)
     volume: D11
     local:
+      - scope: P7/07-empirical-processes
+        meaning: 'the entropy integral up to a, the integral of \sqrt{H(e)} over 0 < e < a, as J(a)'
       - scope: P5/05-source-coding
         meaning: 'the interval of the numbers in [0, 1) whose digits start with the word u, as J(u)'
       - scope: C3/09-classical-iteration
@@ -6297,6 +6309,8 @@ symbols:
     local:
       - scope: D14/11-pcp-theorem
         meaning: 'the long word of a letter a, the table of the linear function x \mapsto a \cdot x, as H(a)'
+      - scope: P7/07-empirical-processes
+        meaning: 'the uniform entropy of a class, the supremum over Q of the logarithm of the covering number with the radius e times the norm of the envelope, as H(e)'
       - scope: P7/04-optimal-tests
         meaning: 'the Hellinger distance of two laws, the L_2 distance of the roots of their densities, as H(P, Q)'
       - scope: P5/02-divergence-information
@@ -6903,6 +6917,8 @@ symbols:
         meaning: 'a maximal torus of a compact Lie group'
       - scope: N12/10-schrodinger-operators
         meaning: the kinetic energy of an eigenvector psi, the square of the norm of grad psi
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the unit tangent vector of the closed curve \Gamma, as T(y)'
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -7470,6 +7486,8 @@ symbols:
     concept: peano-kernel
     volume: C1
     local:
+      - scope: P7/07-empirical-processes
+        meaning: 'the distribution function of the largest absolute value of a Brownian bridge, as K(x)'
       - scope: G13
         meaning: the function field of an integral scheme X, the stalk at its generic point, as K(X)
       - scope: A5
@@ -7784,6 +7802,8 @@ symbols:
         meaning: 'the greatest lower bound of |f| at the integer points other than 0, for a quadratic form f, as m(f)'
       - scope: D7/11-graph-limits
         meaning: 'the degree of the point x of a graphon divided by the edge density, the density of the end of a random edge'
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the mean of a function f on a curve with the equilibrium density as the weight, as m(f)'
   - latex: 'r(\pi, \delta)'
     meaning: the Bayes risk of the estimator delta under the prior pi
     concept: bayes-risk
@@ -8073,6 +8093,8 @@ symbols:
         meaning: 'the rate in a solution e^{\kappa x} x^\rho \sum a_k x^{-k} of a linear differential equation at infinity'
       - scope: P7/06-delta-method
         meaning: 'the inverse of a change of parameters, or a standardized fourth moment'
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the curvature of the closed curve \Gamma'
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -10290,6 +10312,8 @@ symbols:
         meaning: 'the operator with the Volterra kernel k, (Ku)(t) = \int_0^t k(t, s) u(s) ds'
       - scope: N23/04-tauberian-theorems
         meaning: 'the kernel 2k(v) - k(v - 1) - k(v - \sqrt{2}) in the proof of the prime number theorem'
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the operator with the kernel of the double layer potential on a curve, the Neumann-Poincaré operator'
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -11206,6 +11230,8 @@ symbols:
       - scope: P5/12-multiuser-channels
         meaning: 'the channel that makes the weak output from the strong one'
         concept: degraded-broadcast-channel
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the constant value of the potential of the equilibrium density inside a curve'
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator
@@ -11506,6 +11532,8 @@ symbols:
         meaning: 'the standard normal distribution function'
       - scope: C7/04-flows-cuts
         meaning: 'the sum of the heights of the active vertices'
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the fundamental solution of -\Delta, in the plane (1/(2 pi)) log(1/|x|) and in space 1/(4 pi |x|)'
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -13022,6 +13050,8 @@ symbols:
         meaning: 'the number of FORS trees of SLH-DSA; also the rank of the module in module-LWE, ML-KEM and ML-DSA, and the dimension of a code'
       - scope: N23/04-tauberian-theorems
         meaning: 'the kernel of a mean k * h on \mathbb{R}'
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the kernel (x - y).n(y)/(2 pi |x - y|^2) of the double layer potential on a curve'
   - latex: 'n'
     meaning: the mean motion 2 pi/T of an elliptic orbit with the period T
     concept: kepler-equation
@@ -13031,6 +13061,8 @@ symbols:
         meaning: 'the block length of a block cipher'
       - scope: C9/11-post-quantum
         meaning: 'the number of bytes of a hash value of SLH-DSA; also the degree of X^n + 1 and the length of a code'
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the outer unit normal of the closed curve \Gamma, as n(y)'
   # D4 Probabilistic Method, Chapter 10
   - latex: '\operatorname{disc}(.)'
     meaning: the discrepancy of a set system, the least over all colorings of the largest absolute set sum
@@ -13635,6 +13667,8 @@ symbols:
         meaning: 'the group with the generators and the relations of the symmetric group'
       - scope: G16/03-hamiltonian-flows
         meaning: 'the group of the fluxes of the closed paths of symplectomorphisms, a subgroup of H^1(M)'
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'a closed curve of class C^2 in the plane, and in the section on surfaces a closed surface'
   - latex: 'T^n'
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus
@@ -17704,6 +17738,26 @@ symbols:
     meaning: the class \mathrm{BQP} for circuits with questions to A
     concept: quantum-query
     volume: D14
+  # D14 Computational Complexity, Chapter 9
+  - latex: 'S^A'
+    meaning: the statement S with the oracle A for all machines and circuits
+    concept: relativizing-proof
+    volume: D14
+  - latex: 'f_y'
+    meaning: the function of a function family with the key y
+    concept: pseudorandom-circuit-family
+    volume: D14
+  - latex: '\mathrm{MCSP}'
+    meaning: the pairs of a truth table and a bound s for the size
+    concept: circuit-minimization-problem
+    volume: D14
+  - latex: '\tilde A_{n, K}'
+    meaning: the polynomial in n variables over the finite field K that extends the oracle A
+    concept: low-degree-extension
+    volume: D14
+  - latex: '\mathrm{ACC}^0'
+    meaning: the sets with circuits of polynomial size and constant depth with gates \mathrm{MOD}_m
+    volume: D14
   # D14 Computational Complexity, Chapter 10
   - latex: '\mathrm{IP}'
     meaning: the sets with interactive proofs
@@ -18082,6 +18136,8 @@ symbols:
     local:
       - scope: P7/06-delta-method
         meaning: 'the chance given the data, for draws from the empirical law'
+      - scope: P7/07-empirical-processes
+        meaning: 'the outer probability of an event, as P^*(A)'
   - latex: 'P_\theta^T'
     meaning: 'the law of the statistic T under P_\theta'
     volume: P7
@@ -18720,6 +18776,26 @@ symbols:
     meaning: 'the influence function of a map T from laws to numbers at a law P, as \operatorname{IF}(x)'
     concept: influence-function
     volume: P7
+  # P7 Mathematical Statistics, Chapter 7
+  - latex: '\ell^\infty(T)'
+    meaning: 'the space of the bounded real functions on a set T with the norm of the largest absolute value'
+    volume: P7
+  - latex: 'N_{[\,]}(., ., .)'
+    meaning: 'the bracketing number of a class of functions, as N_{[\,]}(\mathcal{F}, L_1(P), \varepsilon)'
+    concept: bracketing-number
+    volume: P7
+  - latex: 'E^*'
+    meaning: 'the outer expectation E^* Y of a map that need not be measurable, the infimum of the means of the measurable maps above it'
+    concept: weak-convergence-bounded-functions
+    volume: P7
+  - latex: 'G_P'
+    meaning: 'the P-bridge, a Gaussian process with the mean 0 and the covariance P f g - P f P g'
+    concept: p-bridge
+    volume: P7
+  - latex: '\varphi_\theta'''
+    meaning: 'the Hadamard derivative of a map \varphi at \theta'
+    concept: hadamard-derivative
+    volume: P7
   # F13 Proof Theory, Chapter 2
   - latex: '\vdash^{.}_{.} .'
     meaning: 'the sequent on the right has a derivation of height at most the upper index in which each cut formula has a rank less than the lower index'
@@ -18942,3 +19018,16 @@ symbols:
     meaning: 'the theta functions of q for j = 2, 3, 4: the sums of q^{(n + 1/2)^2}, of q^{n^2} and of (-1)^n q^{n^2} over all integers n'
     concept: theta-function
     volume: N23
+  # N24 Integral Equations, Chapter 5
+  - latex: 'D\varphi'
+    meaning: 'the double layer potential with the density \varphi on a curve or a surface'
+    concept: double-layer-potential
+    volume: N24
+  - latex: 'q_\Gamma'
+    meaning: 'the largest value of 2|\lambda| over the eigenvalues \lambda of the Neumann-Poincaré operator of a curve \Gamma other than -1/2'
+    concept: neumann-poincare-operator
+    volume: N24
+  - latex: '\widetilde K'
+    meaning: 'the Neumann-Poincaré operator of a curve with corners, with its value changed at the corners'
+    concept: neumann-poincare-operator
+    volume: N24

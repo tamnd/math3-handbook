@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/F9-forcing/00-front/01-f9-how-to-use.md
-source_hash: "5e9dcc2e"
+source_hash: "ec3c95df"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng đến.
 4. Các mục. Một khái niệm tổng quát được gặp lần đầu qua một trường hợp hữu hạn. Sau đó là các định nghĩa, các định lý với chứng minh đầy đủ, và thêm ví dụ. Một chứng minh dài bắt đầu bằng kế hoạch của nó, nói bằng lời. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Mỗi chương đưa ra các thuật toán cùng chương trình viết bằng ngôn ngữ Go. Ví dụ là phép thử các tiên đề trên các tập nhỏ, các tầng đầu tiên của $\mathbf{L}$, các phản xích của một poset hữu hạn và người thắng của một trò chơi hữu hạn. Các chương trình nằm trong thư mục `examples/F9` của mã nguồn cuốn sách, cùng các phép thử kiểm tra các số của chúng.
-6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có số thứ tự, bản số, tập club, một mô hình của các tiên đề của lý thuyết tập hợp, và bổ đề Rasiowa-Sikorski về các bộ lọc generic. Nó không có vũ trụ xây dựng được, không có forcing và không có bản số đo được, nên nhiều định lý của cuốn sách này vẫn đang chờ một chứng minh hình thức ở đó. Mỗi chương có một bài tập trong Lean. F1, Chương 12 dạy cách đọc Lean, và Chương 12 của cuốn sách này kể những gì đã được kiểm tra trong các hệ khác.
+6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có số thứ tự, bản số, tập club, một mô hình của các tiên đề của lý thuyết tập hợp, và bổ đề Rasiowa-Sikorski về các bộ lọc generic. Nó không có vũ trụ xây dựng được, không có forcing và không có bản số đo được, nên nhiều định lý của cuốn sách này vẫn đang chờ một chứng minh hình thức ở đó. Mỗi chương có một bài tập trong Lean. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6, và Chương 12 của cuốn sách này kể những gì đã được kiểm tra trong các hệ khác.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 9. Một bản tóm tắt.

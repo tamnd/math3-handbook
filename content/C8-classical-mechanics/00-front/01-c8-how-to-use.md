@@ -52,7 +52,7 @@ Each chapter has the same parts.
 
 A few theorems are stated without proof, because their proofs need more than this book can hold. Darboux's theorem in Chapter 8 and the KAM theorem in Chapter 11 are among them. Chapter 8 proves the linear and planar cases of Darboux's theorem. The text marks each of these theorems, says where to find its proof, and checks it on a running system.
 
-Lean is a computer program that checks every step of a proof, and F1, Chapter 12 teaches how to read it. The Lean library Mathlib has the symplectic group of matrices, flows of differential equations, integral curves and Lie brackets on manifolds, Lie groups and Poincaré recurrence for maps that keep a measure. It has no Lagrangian or Hamiltonian mechanics, no Poisson bracket of functions on a symplectic manifold, no Noether theorem and no Liouville-Arnold theorem. So the Lean exercises of this book work with matrices, derivatives and integrals.
+Lean is a computer program that checks every step of a proof, and F1 teaches how to read it, from Section 1.6 on. A box with the name "In Lean" gives the Lean name of the statement above it and the statement as Lean reads it, and you can skip it. The Lean library Mathlib has the symplectic group of matrices, flows of differential equations, integral curves and Lie brackets on manifolds, Lie groups and Poincaré recurrence for maps that keep a measure. It has no Lagrangian or Hamiltonian mechanics, no Poisson bracket of functions on a symplectic manifold, no Noether theorem and no Liouville-Arnold theorem. So the Lean exercises of this book work with matrices, derivatives and integrals.
 
 ## How to read
 
