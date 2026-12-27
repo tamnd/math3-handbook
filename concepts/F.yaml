@@ -8531,3 +8531,75 @@
     vi: [các thành phần liên thông của các nhóm định nghĩa được]
   home: F8/10-morley-rank/08-morr-groups
   prerequisites: [definable-set, omega-stable-theory]
+- id: o-minimal-structure
+  term:
+    en: o-minimal structure
+    vi: cấu trúc o-cực tiểu
+  forms:
+    en: [o-minimal structures]
+    vi: [các cấu trúc o-cực tiểu]
+  home: F8/13-o-minimality/02-omin-definition
+  prerequisites: [definable-set, dense-linear-order, interval]
+- id: definably-connected-set
+  term:
+    en: definably connected set
+    vi: tập liên thông định nghĩa được
+  forms:
+    en: [definably connected sets]
+    vi: [các tập liên thông định nghĩa được]
+  home: F8/13-o-minimality/02-omin-definition
+  prerequisites: [definable-set, dense-linear-order]
+- id: definable-choice
+  term:
+    en: definable choice
+    vi: phép chọn định nghĩa được
+  forms:
+    en: [definable choices]
+    vi: [các phép chọn định nghĩa được]
+  home: F8/13-o-minimality/03-omin-choice
+  prerequisites: [definable-set, equivalence-relation, o-minimal-structure]
+- id: monotonicity-theorem
+  term:
+    en: monotonicity theorem
+    vi: định lý đơn điệu
+  forms:
+    en: [monotonicity theorem for o-minimal structures]
+    vi: [định lý đơn điệu cho cấu trúc o-cực tiểu]
+  home: F8/13-o-minimality/04-omin-monotonicity
+  prerequisites: [o-minimal-structure, strictly-monotone, continuity]
+- id: o-minimal-cell
+  term:
+    en: cell in an o-minimal structure
+    vi: ô trong một cấu trúc o-cực tiểu
+  forms:
+    en: [cells in an o-minimal structure]
+    vi: [các ô trong một cấu trúc o-cực tiểu]
+  home: F8/13-o-minimality/05-omin-cells
+  prerequisites: [o-minimal-structure, graph-of-function, continuity]
+- id: cell-decomposition
+  term:
+    en: cell decomposition
+    vi: phân tích ô
+  forms:
+    en: [cell decompositions]
+    vi: [các phân tích ô]
+  home: F8/13-o-minimality/05-omin-cells
+  prerequisites: [o-minimal-cell]
+- id: o-minimal-dimension
+  term:
+    en: dimension of a definable set
+    vi: số chiều của một tập định nghĩa được
+  forms:
+    en: [dimensions of definable sets]
+    vi: [số chiều của các tập định nghĩa được]
+  home: F8/13-o-minimality/07-omin-dimension
+  prerequisites: [o-minimal-cell, cell-decomposition]
+- id: euler-characteristic-of-definable-set
+  term:
+    en: Euler characteristic of a definable set
+    vi: đặc trưng Euler của một tập định nghĩa được
+  forms:
+    en: [Euler characteristics of definable sets]
+    vi: [đặc trưng Euler của các tập định nghĩa được]
+  home: F8/13-o-minimality/07-omin-dimension
+  prerequisites: [cell-decomposition, o-minimal-dimension]
