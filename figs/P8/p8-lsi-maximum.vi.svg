@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.62pt" height="137.07pt" viewBox="0 0 300.62 137.07">
 <!-- figure p8-lsi-maximum from figs/P8/p8-lsi-maximum.py, function maximum; fig:lsi-maximum -->
-<metadata id="m3-figure">{"name": "p8-lsi-maximum", "source": "figs/P8/p8-lsi-maximum.py", "function": "maximum", "labels": ["fig:lsi-maximum"], "sha256": "ab3ba0482305abba6596d6c83b42fb90d1a9fb8d1fe5bdf0d13c4036d6c75270", "alt": "A curve over n from 1 to a million on a logarithmic scale. It starts at 1, falls to 0.34 at n = 10 and then slowly to 0.06 at a million, with dots at the powers of 10. A dashed horizontal line at height 1."}</metadata>
+<metadata id="m3-figure">{"name": "p8-lsi-maximum", "source": "figs/P8/p8-lsi-maximum.py", "function": "maximum", "labels": ["fig:lsi-maximum"], "sha256": "ab3ba0482305abba6596d6c83b42fb90d1a9fb8d1fe5bdf0d13c4036d6c75270", "alt": "Một đường cong theo n từ 1 đến một triệu trên thang lôgarit. Nó bắt đầu ở 1, giảm xuống 0.34 tại n = 10 rồi giảm chậm xuống 0.06 tại một triệu, với các chấm tại các lũy thừa của 10. Một đường ngang nét đứt ở độ cao 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

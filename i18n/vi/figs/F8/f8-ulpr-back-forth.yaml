@@ -1,0 +1,5 @@
+# The labels of figs/F8/f8-ulpr-back-forth.py in Vietnamese.
+'first': 'trước hết'
+'then': 'sau đó'
+alt:
+  f8-ulpr-back-forth: "Hai khung cao, là siêu lũy thừa M* ở bên trái và N* ở bên phải. Mỗi khung chứa một miền tô nhạt với bốn điểm, và bốn đoạn thẳng song song mang tên f_alpha nối các điểm ấy. Bên dưới hai miền, một mũi tên màu nhấn với chữ “trước hết” đi từ điểm m_alpha ở bên trái đến một điểm rỗng ở bên phải. Dưới nữa, một mũi tên màu nhấn với chữ “sau đó” đi từ điểm n_alpha ở bên phải đến một điểm rỗng ở bên trái."

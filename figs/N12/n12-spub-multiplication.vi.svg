@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.99pt" height="133.27pt" viewBox="0 0 377.99 133.27">
 <!-- figure n12-spub-multiplication from figs/N12/n12-spub-multiplication.py, function multiplication; fig:spub-multiplication -->
-<metadata id="m3-figure">{"name": "n12-spub-multiplication", "source": "figs/N12/n12-spub-multiplication.py", "function": "multiplication", "labels": ["fig:spub-multiplication"], "sha256": "01b7b65c5470c70680b39119a6d4b36d63c33fd012ee2e993ac93c34ff0bd3e2", "alt": "Two panels drawn at the same scale. Left: the Gaussian bump u, of height 1, and the curve -u'', which is 2 pi at 0, crosses zero near plus and minus 0.4 and dips below zero on both sides before returning to 0. Right: the transform of u, the same bump, and the transform of -u'', a curve that is 0 at the origin and has two humps of height about 4.6 near plus and minus 0.56."}</metadata>
+<metadata id="m3-figure">{"name": "n12-spub-multiplication", "source": "figs/N12/n12-spub-multiplication.py", "function": "multiplication", "labels": ["fig:spub-multiplication"], "sha256": "01b7b65c5470c70680b39119a6d4b36d63c33fd012ee2e993ac93c34ff0bd3e2", "alt": "Hai phần vẽ cùng tỉ lệ. Bên trái: bướu Gauss u, có chiều cao 1, và đường cong -u'', bằng 2 pi tại 0, cắt mức không ở gần cộng trừ 0.4 và xuống dưới không ở cả hai bên trước khi trở về 0. Bên phải: biến đổi của u, cũng là bướu đó, và biến đổi của -u'', một đường cong bằng 0 tại gốc tọa độ và có hai bướu cao khoảng 4.6 ở gần cộng trừ 0.56."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

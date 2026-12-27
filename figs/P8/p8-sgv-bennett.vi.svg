@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.89pt" height="162.33pt" viewBox="0 0 374.89 162.33">
 <!-- figure p8-sgv-bennett from figs/P8/p8-sgv-bennett.py, function rare; fig:sgv-bennett -->
-<metadata id="m3-figure">{"name": "p8-sgv-bennett", "source": "figs/P8/p8-sgv-bennett.py", "function": "rare", "labels": ["fig:sgv-bennett"], "sha256": "3dd5b9043e495c633db18e85f0e552efa5c4471d1de58bb1cd2673bf9375c124", "alt": "Two panels on a logarithmic scale. (a) For the mean 100 the two bounds are close together above the dots of the exact tail, and the dotted Gaussian tail falls below the dots. (b) For the mean 1 the solid curve of Bennett follows the dots, and the dashed curve of Bernstein is far above on the right."}</metadata>
+<metadata id="m3-figure">{"name": "p8-sgv-bennett", "source": "figs/P8/p8-sgv-bennett.py", "function": "rare", "labels": ["fig:sgv-bennett"], "sha256": "3dd5b9043e495c633db18e85f0e552efa5c4471d1de58bb1cd2673bf9375c124", "alt": "Hai phần trên thang lôgarit. (a) Với kỳ vọng 100, hai cận nằm sát nhau phía trên các chấm của đuôi chính xác, và đuôi Gauss chấm chấm xuống thấp hơn các chấm. (b) Với kỳ vọng 1, đường cong Bennett nét liền đi theo các chấm, còn đường cong Bernstein nét đứt nằm cao hơn nhiều ở bên phải."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

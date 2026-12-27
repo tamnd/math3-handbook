@@ -1,2 +1,4 @@
 # The labels of figs/F9/f9-absm-hierarchy.py in Vietnamese.
 '$\Delta_1 \text{ in } T$': '$\Delta_1 \text{ trong } T$'
+alt:
+  f9-absm-hierarchy: 'Bốn hộp. Delta_0 ở dưới cùng, Delta_1 trong T ở phía trên nó, và trên nữa là Sigma_1 ở bên trái và Pi_1 ở bên phải. Các đường nối Delta_0 với Delta_1, và nối Delta_1 với Sigma_1 và với Pi_1. Các hộp ghi: Delta_0 và Delta_1, M khi và chỉ khi V; Sigma_1, từ M đến V; Pi_1, từ V đến M.'

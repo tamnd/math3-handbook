@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-orthogonal-eigenvectors.py in Vietnamese.
 (a)~$S = \left[\begin{smallmatrix} 2 & 1 \\ 1 & 2 \end{smallmatrix}\right]$, symmetric: (a)~$S = \left[\begin{smallmatrix} 2 & 1 \\ 1 & 2 \end{smallmatrix}\right]$, đối xứng
 (b)~$A = \left[\begin{smallmatrix} 2 & 1 \\ 0 & 1 \end{smallmatrix}\right]$, not symmetric: (b)~$A = \left[\begin{smallmatrix} 2 & 1 \\ 0 & 1 \end{smallmatrix}\right]$, không đối xứng
+alt:
+  a1-orthogonal-eigenvectors: 'Bên trái, hai đường thẳng riêng của một ma trận đối xứng cắt nhau dưới một góc vuông. Bên phải, các đường thẳng riêng của một ma trận không đối xứng cắt nhau dưới góc 45 độ.'

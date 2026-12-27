@@ -1,3 +1,5 @@
 # The labels of figs/N12/n12-krel-riesz.py in Vietnamese.
 '(a)~the circle $\Gamma$ around $-1$': '(a)~đường tròn $\Gamma$ quanh $-1$'
 '(b)~the eigenvalues of $A + \beta K$': '(b)~các trị riêng của $A + \beta K$'
+alt:
+  n12-krel-riesz: 'Hai phần. Bên trái: mặt phẳng phức với một chấm tại -1, một đoạn đậm từ 1 đến 3 trên trục thực, và một đường tròn bán kính 1/2 quanh -1 không chứa điểm nào khác của phổ. Bên phải: sáu đường cong trị riêng theo beta từ 0 đến 1; tất cả đều tăng chậm, đường thấp nhất từ -1 đến khoảng -0.87. Một dải tô màu từ -1.5 đến -0.5 chạy suốt chiều ngang và chỉ chứa đường cong thấp nhất; một đường thẳng đứng nét đứt đánh dấu beta = 1/2.'

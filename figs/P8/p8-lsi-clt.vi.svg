@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.15pt" height="147.93pt" viewBox="0 0 379.15 147.93">
 <!-- figure p8-lsi-clt from figs/P8/p8-lsi-clt.py, function clt; fig:lsi-clt -->
-<metadata id="m3-figure">{"name": "p8-lsi-clt", "source": "figs/P8/p8-lsi-clt.py", "function": "clt", "labels": ["fig:lsi-clt"], "sha256": "10e5f9d9d2803b296e3363b56b9e9dfaad734bbaf4d3a93c302c32880424eaff", "alt": "Two panels. (a) The curve 1 + sin x from -4.4 to 4.4 with 17 dots at equal steps of one half. (b) Two broken lines over m from 1 to 40. The dashed bound is above the solid entropy, and both come near two thin horizontal lines at 1.135 and 0.718."}</metadata>
+<metadata id="m3-figure">{"name": "p8-lsi-clt", "source": "figs/P8/p8-lsi-clt.py", "function": "clt", "labels": ["fig:lsi-clt"], "sha256": "10e5f9d9d2803b296e3363b56b9e9dfaad734bbaf4d3a93c302c32880424eaff", "alt": "Hai phần. (a) Đường cong 1 + sin x từ -4.4 đến 4.4 với 17 chấm cách đều nhau một nửa đơn vị. (b) Hai đường gấp khúc theo m từ 1 đến 40. Cận nét đứt nằm trên entropy nét liền, và cả hai tiến gần đến hai đường ngang mảnh ở 1.135 và 0.718."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

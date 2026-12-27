@@ -1,3 +1,5 @@
 # The labels of figs/P8/p8-sgv-centring.py in Vietnamese.
 '(a)~a random sign, mean $0$': '(a)~một dấu ngẫu nhiên, kỳ vọng $0$'
 '(b)~the sign plus $1$, mean $1$': '(b)~dấu đó cộng $1$, kỳ vọng $1$'
+alt:
+  p8-sgv-centring: 'Hai phần. (a) Ba đường cong có giá trị 1 tại 0: đường cong nét liền của một dấu ngẫu nhiên thấp nhất, một cận nét đứt nằm sát phía trên nó, và một cận chấm chấm tăng nhanh hơn nhiều. (b) Đường cong nét liền của biến đã tịnh tiến có hệ số góc dương tại 0 và nằm trên cận chấm chấm giữa 0 và một điểm được đánh dấu.'

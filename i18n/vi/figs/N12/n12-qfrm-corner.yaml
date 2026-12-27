@@ -1,3 +1,5 @@
 # The labels of figs/N12/n12-qfrm-corner.py in Vietnamese.
 '(a)~level lines of $w$': '(a)~các đường mức của $w$'
 '(b)~densities': '(b)~các mật độ'
+alt:
+  n12-qfrm-corner: 'Hai phần. (a) Miền hình chữ L với góc lõm ở gốc tọa độ và chín đường mức của hàm góc. Mỗi đường vòng quanh góc từ một phần của biên ngoài tới một phần khác: các đường ứng với giá trị từ 0.1 đến 0.6 đi từ cạnh phải tới cạnh dưới, và các đường ứng với giá trị từ 0.7 đến 0.9 đi từ cạnh trên tới cạnh trái; các đường có giá trị nhỏ dồn lại ở gần góc. (b) Các trục lôgarit với r từ 0.001 đến 1. Một đường thẳng tăng chậm cho thấy mật độ năng lượng, dần tới 0 tại góc; một đường thẳng giảm dốc cho thấy mật độ của các đạo hàm cấp hai, tăng như r lũy thừa -5/3.'

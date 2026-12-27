@@ -3,3 +3,5 @@
 'rank 1': 'hạng 1'
 'rank 2': 'hạng 2'
 'rank 3': 'hạng 3'
+alt:
+  f9-absm-codes: 'Bốn hàng vòng tròn ghi các mã. Các hàng là các hạng: 0 ở dưới cùng, rồi 1, rồi 2 và 3, và ở trên cùng là các mã từ 4 đến 15. Ba mươi hai mũi tên đi lên: từ 0 đến các mã lẻ, từ 1 đến 2, 3, 6, 7, 10, 11, 14 và 15, từ 2 đến các mã từ 4 đến 7 và từ 12 đến 15, và từ 3 đến các mã từ 8 đến 15. Ba mũi tên đi vào 13, từ 0, 2 và 3, được tô màu.'

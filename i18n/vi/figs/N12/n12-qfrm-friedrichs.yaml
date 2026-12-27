@@ -4,3 +4,5 @@
 'Neumann': 'Neumann'
 'Robin, $h = -2$': 'Robin, $h = -2$'
 'Krein': 'Krein'
+alt:
+  n12-qfrm-friedrichs: 'Một trục ngang từ -7 đến 11 với năm hàng phía trên, mỗi mở rộng một hàng. Mỗi hàng có một chấm tại trị riêng đầu tiên của nó: Dirichlet tại pi bình phương, khoảng 9.87; Robin với h = 10 tại 6.90; Neumann tại 0; Robin với h = -2 tại -5.76; Krein tại 0, ghi thêm nhân 2. Một đường thẳng đứng nét đứt tại pi bình phương đánh dấu cận dưới của toán tử trên các hàm thử; chỉ chấm Dirichlet nằm trên đường này.'

@@ -1,7 +1,7 @@
 ---
 title: "Bốn loại không gian con"
 source: content/G16-symplectic-geometry/01-linear-algebra/02-slin-subspaces.md
-source_hash: "48ce5b17"
+source_hash: "717f5b2f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một tích trong đối xử như nhau với mọi mặt phẳng qua $0$. Một
 
 ## Phần bù đối với dạng
 
-::: definition def:slin-complement (Phần bù symplectic)
+::: definition def:slin-complement (Phần bù symplectic) {lean="none: for a symplectic form this is BilinForm.orthogonal in Mathlib, and math3-lean has no tie for it yet"}
 **Phần bù symplectic** của một không gian con $W \subseteq V$ là
 $$ W^\omega = \{ v \in V : \omega(v, w) = 0 \text{ với mọi } w \in W \} . $$ {#eq:slin-complement}
 :::
@@ -31,7 +31,7 @@ Quy tắc 2 và nửa đầu của quy tắc 3 suy ra từ định nghĩa. Với
 
 Khác với phần bù trực giao, $W^\omega$ có thể cắt $W$. Một đường thẳng $W$ thỏa mãn $W \subset W^\omega$ nếu $n \ge 1$, vì $\omega(v, v) = 0$. Các trường hợp cực đoan có tên riêng.
 
-::: definition def:slin-subspaces (Bốn loại không gian con)
+::: definition def:slin-subspaces (Bốn loại không gian con) {lean="none: Mathlib has no names for isotropic, coisotropic, symplectic and Lagrangian subspaces"}
 Một không gian con $W$ của $V$ là
 
 - một **không gian con đẳng hướng của không gian symplectic** nếu $W \subseteq W^\omega$, tức là nếu $\omega$ bằng không trên $W$;

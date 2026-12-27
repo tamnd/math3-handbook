@@ -1,3 +1,5 @@
 # The labels of figs/G17/g17-wmet-complex.py in Vietnamese.
 '(a)~the presentation complex': '(a)~phức của phép trình bày'
 '(b)~the Cayley complex': '(b)~phức Cayley'
+alt:
+  g17-wmet-complex: 'Bên trái: một hình vuông tô nền với một chấm ở mỗi góc. Cạnh dưới và cạnh trên có mũi tên sang phải ghi x, cạnh trái và cạnh phải có mũi tên lên trên ghi y. Bên phải: một lưới gồm bốn nhân ba hình vuông. Một hình vuông được tô nền, góc dưới bên trái của nó ghi g, và các mũi tên chạy vòng quanh nó.'

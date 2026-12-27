@@ -5041,6 +5041,14 @@ Words that need a choice:
 | hidden word; promise (in Simon's problem); birthday problem | từ ẩn; lời hứa; bài toán ngày sinh |
 | holds with every oracle; advantage; quasi-polynomial size | đúng với mọi lời sấm; lợi thế; cỡ tựa đa thức |
 | orthogonal matrix; unit matrix; scalar product; pure tensor; Kronecker product | ma trận trực giao; ma trận đơn vị; tích vô hướng; tensor thuần; tích Kronecker, as in A2 |
+| truth table; closed box (an oracle seen only through its answers) | bảng chân trị, as in the registry; hộp kín |
+| constructive, large, useful against (of a property in a natural proof); counting property | kiến thiết, lớn, hữu ích đối với; tính chất đếm |
+| key (of a function family); test (that tells two families apart); pseudorandom generator | khóa; phép thử; bộ sinh giả ngẫu nhiên, as in Chapter 5 |
+| partial function; randomized reduction | hàm bộ phận, as in F5; phép quy dẫn ngẫu nhiên hóa |
+| subcube; multilinear extension; to algebrize | khối lập phương con, as in D5; mở rộng đa tuyến tính; đại số hóa được |
+| ways around (a barrier) | những con đường vòng |
+| generator; seed; adversary; distinguisher (Section 9.9, the GGM tree) | bộ sinh; hạt giống; kẻ tấn công; bộ phân biệt, as in C9 |
+| parity (the function); accepting path (of a machine with at most one); coset | hàm chẵn lẻ; nhánh chấp nhận, as in Chapter 4; lớp kề |
 
 Terms that the plan homes, by chapter:
 
@@ -5300,6 +5308,10 @@ Words that need a choice:
 | shifted code; coset leader; odds | mã tịnh tiến; đại diện lớp kề; số chênh, as in P2 |
 | polar code; lower group, upper group (of the bits); flip (of a bit) | mã phân cực; nhóm dưới, nhóm trên; lần lật |
 | source-channel code; separated codes; joint encoder, joint decoder | mã nguồn-kênh; các mã tách rời; bộ mã hóa chung, bộ giải mã chung |
+| tame density; piecewise continuous | mật độ thuần (named by the chapter); liên tục từng khúc |
+| band; water-filling; water level; dry, wet (of a channel) | dải tần; phép rót nước; mực nước; khô, ngập |
+| share of the power; fair signs; decibel | phần công suất; các dấu cân đối; đêxiben |
+| body (in space); entropy power; trapezoidal rule | vật thể; công suất entropy; công thức hình thang |
 
 Terms that the plan homes, by chapter:
 
@@ -5527,6 +5539,9 @@ Words that need a choice:
 | idempotent; split; Karoubi envelope | lũy đẳng; chẻ ra; bao Karoubi |
 | characteristic; character | đặc số; đặc trưng |
 | stated without proof; conjecture; open; claimed, not refereed | được phát biểu mà không chứng minh; giả thuyết; mở; được công bố, chưa qua phản biện |
+| coefficient map; group algebra; adjugate | ánh xạ hệ số; đại số nhóm; ma trận phụ hợp |
+| symmetric fibre functor; twisted fibre functor | hàm tử thớ đối xứng; hàm tử thớ xoắn |
+| conjugate representation; minus part, plus part | biểu diễn liên hợp; phần trừ, phần cộng |
 
 Terms that the plan homes, by chapter:
 
@@ -5728,6 +5743,8 @@ Terms that the plan homes, by chapter:
 | 5 | Watson's lemma; optimal truncation; Stokes phenomenon | bổ đề Watson; ngắt tối ưu; hiện tượng Stokes |
 | 6 | Laplace's method; stationary phase expansion; uniform asymptotic expansion | phương pháp Laplace; khai triển pha dừng; khai triển tiệm cận đều |
 | 6 | saddle point of a holomorphic function; path of steepest descent; method of steepest descent for integrals | điểm yên ngựa của hàm chỉnh hình; đường dốc nhất; phương pháp đường dốc nhất cho tích phân |
+| 6 | simple saddle point; direction of steepest descent; cut plane | điểm yên ngựa đơn; hướng dốc nhất; mặt phẳng có vết cắt |
+| 6 | group velocity; action (physics) | vận tốc nhóm; hàm tác dụng |
 | 7 | hypergeometric function; generalized hypergeometric series; confluent hypergeometric function | hàm siêu bội; chuỗi siêu bội tổng quát; hàm siêu bội hợp lưu |
 | 7 | contiguous relation; connection formula; quadratic transformation; Mellin-Barnes integral | hệ thức kề; công thức nối; phép biến đổi bậc hai; tích phân Mellin-Barnes |
 | 8 | orthonormal polynomials of a measure; Christoffel-Darboux formula; Christoffel function | đa thức trực chuẩn của một độ đo; công thức Christoffel-Darboux; hàm Christoffel |
@@ -5813,6 +5830,9 @@ Words that need a choice:
 | kernel that is cut off (at a bound) | nhân được cắt cụt |
 | generalized eigenvector; unitarily similar | vectơ riêng suy rộng; đồng dạng unita |
 | short name of Chapter 9 in the chapter graph (Half-line) | Nửa trục, only in that box; nửa đường thẳng in the text |
+| ring, outermost ring; onion peeling | vành, vành ngoài cùng; bóc củ hành |
+| interior problem; hole theorem (support theorem) | bài toán miền trong; định lý về lỗ (định lý về giá) |
+| center of mass; phantom (test object); sharp bound | khối tâm; vật thử (phantom); cận chặt |
 
 Terms that the plan homes, by chapter:
 
@@ -5969,6 +5989,11 @@ Words that the chapters added:
 | 5 | zone (of a sphere); band; orthant; half-cone | đới cầu; dải; góc tọa độ; nửa mặt nón |
 | 5 | homogeneous Hamiltonian space; points over an edge | không gian Hamilton thuần nhất; các điểm nằm phía trên một cạnh |
 | 5 | spectrum; flag; quantization | phổ; cờ; lượng tử hóa |
+| 6 | slice (of an action); basic form; central value | lát; dạng cơ sở; giá trị trung tâm |
+| 6 | shifting trick; reduction in stages; normal form near a level | thủ thuật dịch chuyển; rút gọn theo giai đoạn; dạng chuẩn ở gần một mức |
+| 6 | bending flow; flat triangle | dòng uốn; tam giác dẹt |
+| 6 | connection form; magnetic term; density | dạng liên thông; số hạng từ; mật độ |
+| 6 | cone point; shell; to blow up a point | đỉnh nón; lớp vỏ; nổ một điểm |
 
 Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
 
@@ -6221,7 +6246,7 @@ Volumes named in the front and back matter: F2 Logic; F3 Lý thuyết tập hợ
 
 ### 5.48 Cryptography (C9)
 
-These words come from Chapters 1 and 3 to 10 and were compared with the registry and with the Vietnamese pages of A5, D5, D14, P1 and T2. They hold for the whole volume. When a chapter makes a word a registry concept, the registry term rules.
+These words come from Chapters 1 to 11 and were compared with the registry and with the Vietnamese pages of A5, D5, D14, P1 and T2. They hold for the whole volume. When a chapter makes a word a registry concept, the registry term rules.
 
 Words that need a choice:
 
@@ -6300,11 +6325,29 @@ Words that need a choice:
 | Gaussian elimination; subset sum; knapsack cipher | phép khử Gauss; bài toán tổng tập con; hệ mã cái túi |
 | hybrid argument; distinguisher; non-negligible | lập luận lai; bộ phân biệt; không phải là không đáng kể |
 | superposition; amplitude; quantum Fourier transform | chồng chập, as in Chapter 6; biên độ; phép biến đổi Fourier lượng tử |
+| predictor; inverter | bộ dự đoán; bộ nghịch đảo |
+| advantage; loss (of a reduction) | lợi thế; độ hao hụt |
+| stretch (of a generator); state; output bit | độ giãn; trạng thái; bit đầu ra |
+| fair bits; uniform | bit cân đối; phân phối đều |
+| hybrid (one distribution of a hybrid argument) | biến lai |
+| inversion game; preimage | trò chơi nghịch đảo; nghịch ảnh |
+| hard-core predicate; decoder (of Goldreich and Levin) | vị từ lõi cứng; bộ giải mã. Here the decoder finds a preimage, it does not decrypt |
+| votes; majority | phiếu; đa số |
+| keyed function; inverse query | hàm có khóa; truy vấn ngược |
+| round function; exchange of the halves | hàm vòng; phép đổi chỗ hai nửa |
+| taps (of a shift register); feedback polynomial | các ô trích; đa thức phản hồi |
+| toy modulus; unit (of the integers modulo $N$) | môđun đồ chơi; phần tử khả nghịch |
+| involution; unpredictable generator | phép đối hợp; bộ sinh không dự đoán được |
+| modulo $N$ | modulo $N$, not theo môđun $N$ |
 
 Terms that the plan homes, by chapter:
 
 | Chapter | English | Vietnamese |
 |---|---|---|
+| 2 | secure pseudorandom generator; one-way function; one-way permutation | bộ sinh giả ngẫu nhiên an toàn; hàm một chiều; hoán vị một chiều |
+| 2 | hard-core bit; next-bit test; Blum-Blum-Shub generator | bit lõi cứng; phép thử bit kế tiếp; bộ sinh Blum-Blum-Shub |
+| 2 | pseudorandom function; GGM tree | hàm giả ngẫu nhiên; cây GGM |
+| 2 | pseudorandom permutation; switching lemma for permutations; Feistel network | hoán vị giả ngẫu nhiên; bổ đề chuyển đổi cho hoán vị; mạng Feistel |
 | 3 | stream cipher; nonce; chosen-plaintext security | mã dòng; số dùng một lần; độ an toàn trước tấn công chọn bản rõ |
 | 3 | block cipher; AES; S-box; branch number | mã khối; AES; hộp S; số nhánh |
 | 3 | cipher block chaining; counter mode | chế độ xích các khối mã; chế độ bộ đếm |
@@ -6374,6 +6417,12 @@ Words that need a choice:
 | ordinal analysis | phân tích số thứ tự |
 | collapse (of ordinals) | phép thu gọn. Phép co is the Mostowski collapse of F3 |
 | base theory | lý thuyết nền |
+| bound (noun) | cận; bị chặn is the adjective |
+| arithmetization; code | phép số học hóa; mã |
+| Rosser proof; disturbed (of a proof) | chứng minh Rosser; bị phá |
+| interpretation of a theory; to restrict quantifiers to a domain | phép diễn giải; giới hạn các lượng từ vào miền |
+| detour | đường vòng |
+| tactic; inductive family (computer proofs) | chiến thuật; họ quy nạp |
 | the planned volume F20 | cuốn sách dự kiến F20 |
 
 Terms that the plan homes, by chapter:

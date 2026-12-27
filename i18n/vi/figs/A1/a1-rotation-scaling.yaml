@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-rotation-scaling.py in Vietnamese.
 (a)~usual coordinates: (a)~tọa độ thông thường
 (b)~coordinates of $\mathbf{x}, \mathbf{y}$: (b)~tọa độ theo $\mathbf{x}, \mathbf{y}$
+alt:
+  a1-rotation-scaling: 'Hai phần. Bên trái: các điểm đi theo đường xoắn ốc vào trong trên các elip lồng nhau. Bên phải: cũng các điểm đó trong tọa độ khác, đi theo đường xoắn ốc vào trong trên các đường tròn lồng nhau.'

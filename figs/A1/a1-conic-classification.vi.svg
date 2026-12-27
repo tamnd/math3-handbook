@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="211.65pt" height="211.65pt" viewBox="0 0 211.65 211.65">
 <!-- figure a1-conic-classification from figs/A1/a1-conic-classification.py, function conics; fig:conic-classification -->
-<metadata id="m3-figure">{"name": "a1-conic-classification", "source": "figs/A1/a1-conic-classification.py", "function": "conics", "labels": ["fig:conic-classification"], "sha256": "8b1c5538fb45fc2abe02ebb6525f90f38fc96a4b5b81b9d62ab372f1bc2b6a25", "alt": "The (a, c) plane with the hyperbola ac = 1. The region above its right branch is shaded and marked ellipses; the region below its left branch is marked no points; the rest is marked hyperbolas."}</metadata>
+<metadata id="m3-figure">{"name": "a1-conic-classification", "source": "figs/A1/a1-conic-classification.py", "function": "conics", "labels": ["fig:conic-classification"], "sha256": "8b1c5538fb45fc2abe02ebb6525f90f38fc96a4b5b81b9d62ab372f1bc2b6a25", "alt": "Mặt phẳng (a, c) với hypebol ac = 1. Miền phía trên nhánh phải của nó được tô màu và ghi elip; miền phía dưới nhánh trái ghi không có điểm; phần còn lại ghi hypebol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,12 @@
+key: slepianwolf1973
+type: article
+authors: [David Slepian, Jack K. Wolf]
+title: "Noiseless coding of correlated information sources"
+journal: IEEE Transactions on Information Theory
+volume: 19
+number: 4
+year: 1973
+pages: 471-480
+doi: 10.1109/tit.1973.1055037
+open: false
+note: Finds the rates for two dependent sources that are compressed apart and decompressed together.

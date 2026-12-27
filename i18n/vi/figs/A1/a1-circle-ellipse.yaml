@@ -2,3 +2,5 @@
 (a)~the unit circle, enlarged: (a)~đường tròn đơn vị, phóng to
 (b)~its image under $A$: (b)~ảnh của nó qua $A$
 (c)~$\lVert A\mathbf{x}\rVert$ at $\mathbf{x} = (\cos t, \sin t)$: (c)~$\lVert A\mathbf{x}\rVert$ tại $\mathbf{x} = (\cos t, \sin t)$
+alt:
+  a1-circle-ellipse: 'Ba phần. Đường tròn đơn vị với hai vectơ đơn vị vuông góc v1 và v2. Ảnh của nó qua A, một elip nằm nghiêng có các trục là sigma1 u1 và sigma2 u2, cũng vuông góc với nhau. Độ dài của A x theo góc t, một sóng giữa căn 5 và 3 căn 5 với đỉnh tại pi/4 và đáy tại 3 pi/4.'

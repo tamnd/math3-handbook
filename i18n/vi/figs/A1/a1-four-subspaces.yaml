@@ -1,0 +1,3 @@
+# The words of figs/A1/a1-four-subspaces.py in Vietnamese.
+alt:
+  a1-four-subspaces: 'Hai cặp hình chữ nhật, mỗi cặp gặp nhau ở một góc. Bên trái, trong R^n, không gian hàng có số chiều r nằm phía trên gốc tọa độ và không gian null có số chiều n - r nằm phía dưới nó, theo góc vuông. Bên phải, trong R^m, không gian cột có số chiều r nằm phía trên và không gian null trái có số chiều m - r nằm phía dưới. Các mũi tên ghi A và A chuyển vị đi ngang giữa hai bên.'

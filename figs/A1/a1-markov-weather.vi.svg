@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="234.03pt" height="142.54pt" viewBox="0 0 234.03 142.54">
 <!-- figure a1-markov-weather from figs/A1/a1-markov-weather.py, function markov_weather; fig:markov-weather -->
-<metadata id="m3-figure">{"name": "a1-markov-weather", "source": "figs/A1/a1-markov-weather.py", "function": "markov_weather", "labels": ["fig:markov-weather"], "sha256": "d2b4aa559018db7e4d95c02317f03c7ade58e5d9968a43e29107685e82ab85f6", "alt": "Three circles labelled sunny, cloudy and rainy, joined by pairs of curved arrows in both directions, each with a probability: sunny to cloudy 0.2, sunny to rainy 0.1, cloudy to sunny 0.3, cloudy to rainy 0.1, rainy to sunny 0.3, rainy to cloudy 0.2. The loops have 0.7 at sunny, 0.6 at cloudy and 0.5 at rainy."}</metadata>
+<metadata id="m3-figure">{"name": "a1-markov-weather", "source": "figs/A1/a1-markov-weather.py", "function": "markov_weather", "labels": ["fig:markov-weather"], "sha256": "d2b4aa559018db7e4d95c02317f03c7ade58e5d9968a43e29107685e82ab85f6", "alt": "Ba hình tròn ghi nắng, nhiều mây và mưa, nối với nhau bằng các cặp mũi tên cong theo cả hai chiều, mỗi mũi tên có một xác suất: nắng đến nhiều mây 0.2, nắng đến mưa 0.1, nhiều mây đến nắng 0.3, nhiều mây đến mưa 0.1, mưa đến nắng 0.3, mưa đến nhiều mây 0.2. Các vòng lặp có 0.7 tại nắng, 0.6 tại nhiều mây và 0.5 tại mưa."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

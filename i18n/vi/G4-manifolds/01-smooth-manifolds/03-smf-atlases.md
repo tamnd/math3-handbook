@@ -1,7 +1,7 @@
 ---
 title: Tập bản đồ trơn
 source: content/G4-manifolds/01-smooth-manifolds/03-smf-atlases.md
-source_hash: "0fed541c"
+source_hash: "d98d18f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Hai bản đồ $(U, \varphi)$ và $(V, \psi)$ của một đa tạp tôpô là 
 
 Cần cả hai chiều. Ánh xạ $t \mapsto t^3$ từ $\mathbb{R}$ lên $\mathbb{R}$ trơn và là một phép đồng phôi, nhưng nghịch đảo của nó không trơn tại $0$.
 
-::: proposition prop:smf-stereographic-transition (Ánh xạ chuyển của các bản đồ chiếu nổi) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:smf-stereographic-transition (Ánh xạ chuyển của các bản đồ chiếu nổi)
 Các bản đồ chiếu nổi $\varphi_N$ và $\varphi_S$ của $S^2$ chồng lên nhau trên $S^2 \setminus \{ N, S \}$, có ảnh là $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$. Ánh xạ chuyển là
 $$ \varphi_S \circ \varphi_N^{-1}(\mathbf{u}) = \frac{\mathbf{u}}{\lVert \mathbf{u} \rVert^2} , \qquad \mathbf{u} \ne \mathbf{0} , $$ {#eq:smf-inversion}
 và nó là nghịch đảo của chính nó. Định thức Jacobi của nó là $-1/\lVert \mathbf{u} \rVert^4$. Vậy hai bản đồ tương thích trơn.
@@ -41,6 +41,9 @@ $$ \varphi_S(p) = \frac{(x, y)}{1 + z} = \frac{(x, y)}{1 - z} \cdot \frac{1 - z}
 Ánh xạ $\iota(\mathbf{u}) = \mathbf{u}/\lVert \mathbf{u} \rVert^2$ thỏa $\lVert \iota(\mathbf{u}) \rVert = 1/\lVert \mathbf{u} \rVert$, nên $\iota(\iota(\mathbf{u})) = \mathbf{u}$. Các tọa độ của nó là thương của các đa thức với mẫu $\lVert \mathbf{u} \rVert^2 \ne 0$, nên $\iota$ trơn. Với $r^2 = (u^1)^2 + (u^2)^2$, ma trận Jacobi của nó là
 $$ \frac{1}{r^4} \begin{pmatrix} r^2 - 2(u^1)^2 & -2u^1u^2 \\ -2u^1u^2 & r^2 - 2(u^2)^2 \end{pmatrix} , $$
 với định thức $\big( (r^2 - 2(u^1)^2)(r^2 - 2(u^2)^2) - 4(u^1u^2)^2 \big)/r^8 = (r^4 - 2r^4)/r^8 = -1/r^4$.
+:::
+
+::: lean prop:smf-stereographic-transition
 :::
 
 Ánh xạ $\iota$ là phép nghịch đảo qua đường tròn đơn vị. @fig:smf-transition cho thấy nó làm gì với một lưới cực. Mỗi tia từ $0$ đi vào chính nó, đường tròn bán kính $r$ đi vào đường tròn bán kính $1/r$, và đường tròn đơn vị đứng yên. Dấu của định thức Jacobi là âm: $\iota$ đảo hướng.
@@ -146,12 +149,15 @@ Các ánh xạ chuyển của các bản đồ $\varphi(t) = t$ và $\psi(t) = t
 
 Đường thẳng có hai gốc cho cùng bài học dưới một dạng khác.
 
-::: proposition prop:smf-two-origins (Đường thẳng có hai gốc có một tập bản đồ trơn) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:smf-two-origins (Đường thẳng có hai gốc có một tập bản đồ trơn)
 Cho $L$ là đường thẳng có hai gốc, với các bản đồ $\varphi_i \colon U_i \to \mathbb{R}$ đưa $0_i$ tới $0$ và mỗi điểm $x$ khác tới $x$. Hai bản đồ này tạo thành một tập bản đồ trơn, và $L$ đếm được thứ hai và không Hausdorff.
 :::
 
 ::: proof
 Phần chung $U_1 \cap U_2$ là $L$ bỏ đi cả hai gốc, và $\varphi_1(U_1 \cap U_2) = \mathbb{R} \setminus \{ 0 \}$. Ánh xạ chuyển $\varphi_2 \circ \varphi_1^{-1}$ là ánh xạ đồng nhất của $\mathbb{R} \setminus \{ 0 \}$, vốn trơn. Hai khẳng định còn lại là @prop:spq-two-origins và các nhận xét của @sec:smf-charts.
+:::
+
+::: lean prop:smf-two-origins
 :::
 
 Vậy các ánh xạ chuyển trơn không làm một không gian trở thành Hausdorff. Đây là lý do định nghĩa đa tạp trơn xuất phát từ một đa tạp tôpô.

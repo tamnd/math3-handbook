@@ -1,2 +1,4 @@
 # The labels of figs/N12/n12-schr-degeneracy.py in Vietnamese.
 '(a)~the levels $2N + 3$': '(a)~các mức $2N + 3$'
+alt:
+  n12-schr-degeneracy: 'Hai phần. Bên trái: bốn mức nằm ngang ở các độ cao 3, 5, 7, 9, mang 1, 3, 6 và 10 chấm, với các số này ghi ở bên phải. Bên phải: một tam giác gồm 10 chấm tại các điểm (k_1, k_2) với k_1 + k_2 <= 3, mỗi chấm ghi k_3 = 3 - k_1 - k_2, và đường thẳng k_1 + k_2 = 3 vẽ nét đứt.'

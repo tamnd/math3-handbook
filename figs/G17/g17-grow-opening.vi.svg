@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.21pt" height="214.39pt" viewBox="0 0 377.21 214.39">
 <!-- figure g17-grow-opening from figs/G17/g17-grow-opening.py, function opening; fig:grow-opening -->
-<metadata id="m3-figure">{"name": "g17-grow-opening", "source": "figs/G17/g17-grow-opening.py", "function": "opening", "labels": ["fig:grow-opening"], "sha256": "49cf9b2ae98f6b104342a4fb40ed4fe06a33909507278235babc83600fe26cd0", "alt": "Five rows of dots over the radius n from 1 to 32, with logarithmic scales. The dots of Z2 follow a dashed line of slope 2, and those of the Heisenberg group a dashed line of slope 4. The dots of the free group, the lamplighter group and the group of Grigorchuk bend upwards, those of the free group most."}</metadata>
+<metadata id="m3-figure">{"name": "g17-grow-opening", "source": "figs/G17/g17-grow-opening.py", "function": "opening", "labels": ["fig:grow-opening"], "sha256": "49cf9b2ae98f6b104342a4fb40ed4fe06a33909507278235babc83600fe26cd0", "alt": "Năm dãy chấm theo bán kính n từ 1 đến 32, với thang lôgarit trên cả hai trục. Các chấm của Z2 đi theo một đường nét đứt có hệ số góc 2, và các chấm của nhóm Heisenberg đi theo một đường nét đứt có hệ số góc 4. Các chấm của nhóm tự do, nhóm người thắp đèn và nhóm Grigorchuk cong lên trên, trong đó các chấm của nhóm tự do cong nhiều nhất."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

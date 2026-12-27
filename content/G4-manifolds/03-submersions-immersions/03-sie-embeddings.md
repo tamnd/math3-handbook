@@ -17,7 +17,7 @@ The two conditions are independent. The cusp $t \mapsto (t^2, t^3)$ of @sec:sie-
 
 The figure eight $\beta(t) = (\sin 2t, \sin t)$ of @ex:sie-figure-eight, on the interval $(-\pi, \pi)$, is an injective immersion. Its image $E$ is the full curve, with the origin $\beta(0) = (0, 0)$ as the crossing point. As $t \to \pm\pi$ the point $\beta(t)$ comes back to the origin, along the other branch.
 
-::: proposition prop:sie-figure-eight (The figure eight is not an embedding) {lean="none: this library has not stated it yet"}
+::: proposition prop:sie-figure-eight (The figure eight is not an embedding)
 The injective immersion $\beta \colon (-\pi, \pi) \to \mathbb{R}^2$, $\beta(t) = (\sin 2t, \sin t)$, is not a smooth embedding.
 :::
 
@@ -25,6 +25,9 @@ The injective immersion $\beta \colon (-\pi, \pi) \to \mathbb{R}^2$, $\beta(t) =
 The image $E = \beta\big( (-\pi, \pi) \big)$ is also the image $\beta\big( [-\pi, \pi] \big)$ of a compact interval, since $\beta(\pm\pi) = (0, 0) = \beta(0)$. So $E$ is compact. The interval $(-\pi, \pi)$ is not compact. So $\beta$ is not a homeomorphism onto $E$.
 
 A second proof shows where it fails, and @fig:sie-figure-eight draws it. The set $I = (-0.2, 0.2)$ is open in $(-\pi, \pi)$. If $\beta$ were a homeomorphism onto $E$, the set $\beta(I)$ would be open in $E$, so there would be a disc $D$ about the origin with $D \cap E \subseteq \beta(I)$. But $\beta(t) \to (0, 0)$ as $t \to \pi$, so $D$ contains points $\beta(t)$ with $t$ near $\pi$, and these are not in $\beta(I)$ since $\beta$ is injective.
+:::
+
+::: lean prop:sie-figure-eight
 :::
 
 ::: figure fig:sie-figure-eight {fig=g4-sie-figure-eight width=1.0}

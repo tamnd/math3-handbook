@@ -1,3 +1,5 @@
 # The labels of figs/D7/d7-sset-cube.py in Vietnamese.
 '(a)~3 edges inside': '(a)~3 cạnh bên trong'
 '(b)~5 edges inside': '(b)~5 cạnh bên trong'
+alt:
+  d7-sset-cube: 'Hai hình vẽ một hình lập phương với các tập con của 1, 2, 3 tại các đỉnh và phần tử 3 ứng với hướng lên trên. Bên trái: năm đỉnh được tô là tập rỗng, 3, 12, 13, 23, với các cạnh đậm từ 3 đến tập rỗng, đến 13 và đến 23. Bên phải: năm đỉnh được tô là tập rỗng, 1, 2, 3, 12, với bốn cạnh đậm của mặt đáy và cạnh đậm từ tập rỗng đến 3.'
