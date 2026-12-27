@@ -1,0 +1,3 @@
+# The alt text of figs/F8/f8-rcfm-quartic.py in Vietnamese.
+alt:
+  f8-rcfm-quartic: "Mặt phẳng với hai trục a và b. Một miền tô màu nằm phía trên một đường cong. Đường cong chạm gốc tọa độ và đi lên ở cả hai phía như đồ thị của giá trị tuyệt đối của a lũy thừa 4/3, tới b = 3 tại a = -4 và tại a = 4. Đường cong có nhãn 256 b^3 = 27 a^4. Một chấm đánh dấu điểm (-4, 3)."

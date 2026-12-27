@@ -2,7 +2,7 @@
 title: From characteristic p to characteristic 0
 ---
 
-A sentence about polynomials is true over $\mathbb{C}$ exactly when it is true over the algebraic closures of almost all finite fields. This is the **Lefschetz principle** in the form that logic proves. F2 proves four equivalent forms of it (@lem:dfn-lefschetz). This section adds a fifth form with ultraproducts, gives an example of what it does not say, and uses it with compactness to bound degrees.
+A sentence about polynomials is true over $\mathbb{C}$ exactly when it is true over the algebraic closure of $\mathbb{F}_p$ for all but finitely many primes $p$. This is the **Lefschetz principle** in the form that logic proves. F2 proves four equivalent forms of it (@lem:dfn-lefschetz). This section adds a fifth form with ultraproducts, gives an example of what it does not say, and uses it with compactness to bound degrees.
 
 ## Five forms
 
@@ -33,7 +33,7 @@ The fields $\overline{\mathbb{F}_p}$ on a line of primes, and the field $\mathbb
 :::
 
 ::: example ex:acfm-lefschetz-limits (What the principle does not say)
-1. Each element of $\overline{\mathbb{F}_p}$ is algebraic over $\mathbb{F}_p$, and $\mathbb{C}$ has transcendental elements. There is no contradiction: "each element is algebraic over the prime field" is an infinite disjunction over all polynomials, and no sentence says it. In $L_U$ the class of a sequence $(a_p)$ with $a_p$ of growing degree over $\mathbb{F}_p$ is transcendental over $\mathbb{Q}$. Indeed, let $h \neq 0$ be an integer polynomial of degree $e$. For all large $p$, $h$ modulo $p$ is a nonzero polynomial of degree at most $e$, and $a_p$ is no root of it. So $h$ is not $0$ at the class, by @thm:lsk-los.
+1. Each element of $\overline{\mathbb{F}_p}$ is algebraic over $\mathbb{F}_p$, and $\mathbb{C}$ has transcendental elements. There is no contradiction: "each element is algebraic over the prime field" is an infinite disjunction over all polynomials, and no sentence says it. In $L_U$ the class of a sequence $(a_p)$ such that the degree of $a_p$ over $\mathbb{F}_p$ goes to infinity is transcendental over $\mathbb{Q}$. Indeed, let $h \neq 0$ be an integer polynomial of degree $e$. For all large $p$, $h$ modulo $p$ is a nonzero polynomial of degree at most $e$, and $a_p$ is no root of it. So $h$ is not $0$ at the class, by @thm:lsk-los.
 2. The sentence "$x \mapsto x^3$ is one to one" holds in $\overline{\mathbb{F}_3}$, where the map is the Frobenius map. For $p \neq 3$ the polynomial $x^2 + x + 1$ has a root $\omega \neq 1$, since $\omega = 1$ would give $3 = 0$. Then $\omega^3 = 1 = 1^3$. So the sentence is true for one $p$, and false in $\mathbb{C}$, as forms 3 and 4 predict.
 :::
 

@@ -28,7 +28,7 @@ Suppose that no member of $p_\Delta$ has this property.
 
 *Step 2, the sentences.* Let $\Sigma = T \cup \{\delta(c) : \delta \in p_\Delta\} \cup \{\neg \varphi(c)\}$.
 
-*Step 3, a finite part.* A finite part of $\Sigma$ lies in $T \cup \{\delta(c), \neg \varphi(c)\}$, where $\delta \in p_\Delta$ is equivalent to the conjunction of the finitely many members of $p_\Delta$ that occur, or to $\neg \bot_\Delta$ if none occurs.
+*Step 3, a finite part.* A finite part of $\Sigma$ follows from $T \cup \{\delta(c), \neg \varphi(c)\}$, where $\delta \in p_\Delta$ is equivalent to the conjunction of the finitely many members of $p_\Delta$ that occur, or to $\neg \bot_\Delta$ if none occurs.
 
 *Step 4, a model of the finite part.* By assumption $T \not\models \forall x \, (\delta \to \varphi)$. So some model $\mathfrak{N}$ of $T$ has a tuple $b$ with $\delta(b)$ and $\neg \varphi(b)$. Give $c$ the value $b$.
 

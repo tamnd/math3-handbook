@@ -1,0 +1,5 @@
+# The labels of figs/F13/f13-gent-embedding.py in Vietnamese.
+'$\text{height } 5$': '$\text{chiều cao } 5$'
+'ω-rule': 'quy tắc ω'
+alt:
+  f13-gent-embedding: "Bên trái: một tam giác, là phép suy dẫn của “Gamma, A(y)” với chiều cao 4, rồi một đường kẻ ngang với ký hiệu “với mọi”, và ở dưới đó là “Gamma, với mọi x A(x)”. Một mũi tên với dòng chữ “y = 0, 1, 2, ...” hướng sang phải. Bên phải: bốn tam giác có cùng chiều cao cho “Gamma, A(0)”, “Gamma, A(1)”, “Gamma, A(2)” và “Gamma, A(3)”, sau đó là dấu ba chấm, ở trên một đường kẻ dài cho quy tắc ω, và ở dưới đó là “Gamma, với mọi x A(x)”. Cả hai kết luận có chiều cao 5."

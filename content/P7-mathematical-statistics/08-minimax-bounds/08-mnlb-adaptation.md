@@ -30,7 +30,7 @@ $$ \rho(0) = 2 \int_0^\infty t^2 \varphi(\lambda + t) \, dt \le 2 e^{-\lambda^2/
 So for $\theta^2 \le 1$ we have $\rho(\theta) \le \frac1d + \theta^2$, and for $\theta^2 > 1$ we have $\rho(\theta) \le 1 + \lambda^2$. Both are at most $(\lambda^2 + 1) \big( \frac1d + \min(\theta^2, 1) \big)$.
 :::
 
-For $d = 1024$ the threshold is $\lambda = 3.723$ (@fig:mnlb-threshold). Among $1024$ values of pure noise there is at least one beyond it with a chance of $0.18$.
+For $d = 1024$ the threshold is $\lambda = 3.723$ (@fig:mnlb-threshold). With a chance of $0.18$ at least one of $1024$ values of pure noise is beyond it in absolute value.
 
 ::: figure fig:mnlb-threshold {fig=p7-mnlb-threshold width=0.95 panels=2}
 The soft threshold for $d = 1024$, with $\lambda = 3.723$. (a) The function $s_\lambda(y)$ (solid) and the line $y$ (dotted). (b) The exact risk $\rho(\theta)$ for one coordinate (solid) and the risk $\min(\theta^2, 1)$ of the oracle (dashed). The risk goes to the limit $1 + \lambda^2 = 14.86$ (dotted).

@@ -107,7 +107,7 @@ Signs cause more errors in this subject than ideas. The rules of the book are th
 - In Chapter 5 the letter $\Phi$ is the function $\frac{1}{2\pi} \log \frac{1}{|x|}$, and in Chapters 6 to 8 it is a function that is holomorphic off $\Gamma$.
 - $S_0$ is the operator of the single layer potential, and $S$ without an index is the singular operator with the kernel $\frac{1}{\pi i (\tau - t)}$.
 - The index of an operator $A$ is $\dim \ker A - \dim \operatorname{coker} A$. The letter $\kappa$ is a winding number, and in Chapter 5 $\kappa(t)$ is a curvature.
-- The Fourier transform of N8 has $e^{-2\pi i x \xi}$. Chapter 9 uses $e^{i \omega x}$, as books on this subject do, and its first box says how to go from one to the other.
+- The Fourier transform of N8 has $e^{-2\pi i x \xi}$. Chapter 9 uses $e^{i \omega x}$, as books on this subject do, and @rem:whop-transform says how to go from one to the other.
 
 The words "Hankel operator" and "Hankel matrix" are always written in full, since Hankel's name also belongs to a transform and to a function. A reference such as "N7, Section 9.5" points to a section of N7.
 

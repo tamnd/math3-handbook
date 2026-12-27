@@ -1,0 +1,5 @@
+# The labels of figs/N24/n24-plem-approach.py in Vietnamese.
+'inside': 'phía trong'
+'outside': 'phía ngoài'
+alt:
+  n24-plem-approach: "Hai đồ thị theo vị trí rho trên một pháp tuyến, từ phía ngoài ở bên trái đến phía trong ở bên phải. Phần thực giảm chậm đến -0.36, nhảy lên 0.72 tại rho = 0, rồi lại giảm chậm. Phần ảo đi qua 0.56 mà không có bước nhảy, nhưng có một điểm gãy ở đó. Một vòng tròn nhỏ rỗng ở 0.18 đánh dấu trung bình của hai giới hạn của phần thực."

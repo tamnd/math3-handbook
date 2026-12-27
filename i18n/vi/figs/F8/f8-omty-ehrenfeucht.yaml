@@ -1,0 +1,4 @@
+# The labels of figs/F8/f8-omty-ehrenfeucht.py in Vietnamese.
+'gap': 'khoảng trống'
+alt:
+  f8-omty-ehrenfeucht: "Ba đường nằm ngang. Trên đường trên cùng, M_a, các hằng c_0, c_1, c_2 và các hằng tiếp theo cách đều nhau cho đến đầu bên phải. Trên đường ở giữa, M_b, các hằng càng lúc càng gần một khoảng trống, và đường tiếp tục sau khoảng trống ấy. Trên đường dưới cùng, M_c, các hằng tiến gần đến một điểm tô màu s, là cận trên nhỏ nhất của chúng."

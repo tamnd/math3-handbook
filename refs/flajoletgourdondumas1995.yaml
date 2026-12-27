@@ -1,0 +1,12 @@
+key: flajoletgourdondumas1995
+type: article
+authors: [Philippe Flajolet, Xavier Gourdon, Philippe Dumas]
+title: "Mellin transforms and asymptotics: Harmonic sums"
+journal: Theoretical Computer Science
+volume: 144
+number: 1-2
+year: 1995
+pages: 3-58
+doi: 10.1016/0304-3975(95)00002-e
+open: true
+note: Defines the fundamental strip, proves the theorems that take an expansion to poles and poles to an expansion, and treats harmonic sums with many examples from combinatorics, algorithms and number theory. Says who brought the transform into the analysis of algorithms.
