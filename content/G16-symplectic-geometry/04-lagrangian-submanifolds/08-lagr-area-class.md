@@ -78,7 +78,7 @@ On the sphere $S^2$ with the area form $\sigma$ of total area $4\pi$ the areas o
 2. Let $\varphi$ be the rotation by the angle $\pi$ around a horizontal axis. It takes $\{ h = c \}$ to $\{ h = -c \}$. By @ex:hflw-sphere-height, applied to the horizontal axis $e_1$, it is the map $\varphi_H$ for the function $H(u) = \pi u_1$.
 :::
 
-The proof compares areas of whole discs. The circle $\{ h = c \}$ bounds discs of the areas $2\pi(1 - c)$ and $2\pi(1 + c)$, and the smaller one has room in the larger one. @fig:lagr-equator shows an equator and an image.
+The proof compares areas of whole discs. The circle $\{ h = c \}$ bounds discs of the areas $2\pi(1 - c)$ and $2\pi(1 + c)$, and the smaller one has room in the larger one. @fig:lagr-equator shows an equator and an image. Each smooth closed curve that halves the area is such an image, which we state without a proof.
 
 ::: figure fig:lagr-equator {fig=g16-lagr-equator width=0.95}
 Circles on the sphere. (a) An equator $E$ and its image $\varphi(E)$ under a map that keeps the area. The two shaded regions between the curves have the same area, one above $E$ and one below. (b) The circle at the height $\frac12$ and its image under the rotation by $\pi$ around a horizontal axis. They do not meet.

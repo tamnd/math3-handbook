@@ -6,7 +6,7 @@ title: Everything is a Lagrangian submanifold
 
 **A curve in the plane.** The tangent space of a curve is a line. Two vectors on a line are multiples of one vector $v$, and $\omega_0(v, v) = 0$. So the form is zero on each curve, for no reason but the dimension.
 
-**The torus of two pendulums.** Let $H_j = \frac12p_j^2 - \cos q_j$ be the energy of the pendulum $j$, and let $L$ be the set where $H_1 = c_1$ and $H_2 = c_2$ with $-1 < c_j < 1$. In each phase plane this is a closed curve, so $L$ is a torus. A tangent vector of $L$ is a pair $u = (u_1, u_2)$ in which $u_j$ is tangent to the curve $j$. For two such vectors
+**The torus of two pendulums.** Let $H_j = \frac12p_j^2 - \cos q_j$ be the energy of the pendulum $j$, and let $L$ be the set where $H_1 = c_1$ and $H_2 = c_2$ with $-1 < c_j < 1$. Here $q_j$ is an angle, so we count it modulo $2\pi$. Then each of the two conditions gives one closed curve, and $L$ is a torus. A tangent vector of $L$ is a pair $u = (u_1, u_2)$ in which $u_j$ is tangent to the curve $j$. For two such vectors
 $$ \omega_0(u, w) = \omega_0(u_1, w_1) + \omega_0(u_2, w_2) = 0 , $$
 since $u_j$ and $w_j$ lie on one line. Here each summand is zero.
 

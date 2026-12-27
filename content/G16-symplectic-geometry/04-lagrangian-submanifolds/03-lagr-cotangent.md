@@ -29,7 +29,7 @@ $$ s_\alpha^*\omega = -d(s_\alpha^*\lambda) = -d\alpha . $$ {#eq:lagr-graph}
 The left side is zero exactly if $\omega$ is zero on the tangent spaces of $\Gamma_\alpha$.
 :::
 
-So a closed $1$-form *is* a Lagrangian submanifold, namely one that meets each fiber in one point and is not tangent to it. A zero of $\alpha$ is a point where the graph meets the zero section. If $\alpha = dS$ is exact, these points are the critical points of $S$.
+So a closed $1$-form *is* a Lagrangian submanifold, namely one that meets each fiber in one point, and there the two tangent spaces have only $0$ in common. A zero of $\alpha$ is a point where the graph meets the zero section. If $\alpha = dS$ is exact, these points are the critical points of $S$.
 
 ::: example ex:lagr-gradient (The graph of an exact form)
 On $\mathbb{R}^2$ let $S = q_1^2q_2$. Then $dS = 2q_1q_2\,dq_1 + q_1^2\,dq_2$, and the graph is the surface

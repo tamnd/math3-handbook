@@ -40,7 +40,7 @@ We check this with another push-off. Let $R_s$ be the rotation of $S^2$ around t
 ## Which surfaces embed in four-space
 
 ::: corollary cor:lagr-euclidean (Lagrangian submanifolds of the standard space) {lean="none: Mathlib has no intersection numbers of submanifolds"}
-Let $L$ be a closed orientable Lagrangian submanifold of $\mathbb{R}^{2n}$. Then $\chi(L) = 0$. If $n = 2$ and $L$ is connected, then $L$ is homeomorphic to the torus $T^2$, and the torus occurs.
+Let $L$ be a closed orientable Lagrangian submanifold of $\mathbb{R}^{2n}$, where $n \ge 1$. Then $\chi(L) = 0$. If $n = 2$ and $L$ is connected, then $L$ is homeomorphic to the torus $T^2$, and the torus occurs.
 :::
 
 ::: proof
