@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="114.07pt" viewBox="0 0 359 114.07">
 <!-- figure n24-siec-wing from figs/N24/n24-siec-wing.py, function wing; fig:siec-wing -->
-<metadata id="m3-figure">{"name": "n24-siec-wing", "source": "figs/N24/n24-siec-wing.py", "function": "wing", "labels": ["fig:siec-wing"], "sha256": "61688b3065e6745d829d6ffc6ba1caf47f904a8421c0cf44dda9da76414511ea", "alt": "Two panels with a plate, drawn as a thick horizontal segment. Left, lines of a flow from left to right. They rise in front of the plate, bend around its front edge, and leave the rear edge without a bend. Right, ten circles on the plate. The circle at the front is the largest one, and they shrink to a very small one at the rear. An arrow shows that they turn clockwise."}</metadata>
+<metadata id="m3-figure">{"name": "n24-siec-wing", "source": "figs/N24/n24-siec-wing.py", "function": "wing", "labels": ["fig:siec-wing"], "sha256": "07f9bfb456d121d770c4781a7617d65e2269ce99e5dc95a2120c345dc9622936", "alt": "Two panels with a plate, drawn as a thick horizontal segment. Left, lines of a flow from left to right. They rise in front of the plate, bend around its front edge, and leave the rear edge without a bend. Right, ten circles on the plate. The circle at the front is the largest one, and they shrink to a very small one at the rear. An arrow shows that they turn clockwise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -172,7 +172,7 @@
 <use xlink:href="#glyph-2-1" x="230.526" y="66.213"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="314.313" y="59.297"/>
+<use xlink:href="#glyph-2-1" x="314.313" y="66.213"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="268.095" y="106.064"/>
