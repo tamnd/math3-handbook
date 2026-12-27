@@ -22,7 +22,7 @@ Vectơ $v_0$ cho “đúng” và các vectơ $a$ và $b$ của hai literal. (a)
 
 ## Bài toán quy hoạch và cách làm tròn
 
-Cho các mệnh đề tuyển $C_1, \dots, C_m$, mỗi mệnh đề tuyển có một hoặc hai literal, với các trọng số $w_1, \dots, w_m \ge 0$. Như trong @def:lpro-max-sat, không biến nào xuất hiện hai lần trong một mệnh đề tuyển. Trước khi bắt đầu, ta thay “$x$ hoặc $x$” bằng mệnh đề tuyển $x$, và ta xóa “$x$ hoặc $\neg x$” rồi tính trọng số của nó, vì nó luôn đúng. Bài toán quy hoạch vectơ là
+Cho các mệnh đề tuyển $C_1, \dots, C_m$, mỗi mệnh đề tuyển có một hoặc hai literal, với các trọng số $w_1, \dots, w_m \ge 0$. Như trong @def:lpro-max-sat, không biến nào xuất hiện hai lần trong một mệnh đề tuyển. Trước khi bắt đầu, ta thay “$x$ hoặc $x$” bằng mệnh đề tuyển $x$, và ta xóa “$x$ hoặc $\neg x$” rồi cộng trọng số của nó vào kết quả, vì nó luôn đúng. Bài toán quy hoạch vectơ là
 $$ \max \sum_{l=1}^{m} w_l \, p_l(v) \quad \text{với điều kiện} \quad v_i \cdot v_i = 1 \quad \text{với } i = 0, 1, \dots, n , $$ {#eq:sdpr-sat-program}
 trong đó $p_l(v)$ là $\frac12 (1 + v_0 \cdot a)$ với một mệnh đề tuyển có một literal và là @eq:sdpr-clause với một mệnh đề tuyển có hai literal.
 
@@ -31,14 +31,14 @@ Một giá trị trên 1 cho một mệnh đề tuyển trông thật lạ, xem 
 *Làm tròn.* Chọn một vectơ ngẫu nhiên $g$ như trước. Biến $x_i$ trở thành đúng nếu $g \cdot v_i$ và $g \cdot v_0$ có cùng dấu. Việc $v_0$ có ở phía dương hay không thì không quan trọng, vì chỉ có phép so sánh được tính đến.
 
 ::: theorem thm:sdpr-max-2sat (Mệnh đề tuyển có nhiều nhất hai literal) {lean="none: Mathlib không có bài toán tối ưu cho các công thức"}
-Cho $w \ge 0$, và cho $v_0, \dots, v_n$ là các vectơ đơn vị có giá trị $Z$ trong @eq:sdpr-sat-program. Khi đó phép làm tròn cho các giá trị chân lý mà các mệnh đề tuyển đúng của chúng có trọng số kỳ vọng ít nhất là $\alpha_{\mathrm{GW}} Z$. Với một nghiệm tối ưu của bài toán quy hoạch, trọng số này ít nhất là $\alpha_{\mathrm{GW}}$ lần trọng số lớn nhất có thể.
+Cho $w \ge 0$, và cho $v_0, \dots, v_n$ là các vectơ đơn vị có giá trị $Z$ trong @eq:sdpr-sat-program. Khi đó phép làm tròn cho các giá trị chân lý sao cho trọng số kỳ vọng của các mệnh đề tuyển đúng ít nhất là $\alpha_{\mathrm{GW}} Z$. Với một nghiệm tối ưu của bài toán quy hoạch, trọng số này ít nhất là $\alpha_{\mathrm{GW}}$ lần trọng số lớn nhất có thể.
 :::
 
 ::: proof
 *Hai loại số hạng.* Ta viết mỗi $p_l$ thành một tổng của các số hạng $\frac12 (1 + u \cdot v)$ và $\frac12 (1 - u \cdot v)$ với các thừa số ít nhất là 0. Với một literal, nó là $\frac12 (1 + v_0 \cdot a)$. Với hai literal, nó là
 $$ \frac{3 + v_0 \cdot a + v_0 \cdot b - a \cdot b}{4} = \frac12 \cdot \frac{1 + v_0 \cdot a}{2} + \frac12 \cdot \frac{1 + v_0 \cdot b}{2} + \frac12 \cdot \frac{1 - a \cdot b}{2} . $$ {#eq:sdpr-split}
 
-*Các dấu thỏa mãn cùng một phương trình.* Gọi $\sigma(u) \in \{-1, 1\}$ là dấu của $g \cdot u$. Với xác suất 1, không số nào trong các số này bằng 0, và $\sigma(-u) = -\sigma(u)$. Sau khi làm tròn, một literal có vectơ $a$ đúng khi và chỉ khi $\sigma(a) = \sigma(v_0)$. Vậy số được tính cho mệnh đề tuyển, 1 hoặc 0, được cho bởi @eq:sdpr-split khi thay $v_0 \cdot a$ bằng $\sigma(v_0) \sigma(a)$, và cứ thế với các tích khác. Điều này đúng vì @eq:sdpr-clause đúng với các dấu.
+*Các dấu thỏa mãn cùng một đẳng thức.* Gọi $\sigma(u) \in \{-1, 1\}$ là dấu của $g \cdot u$. Với xác suất 1, không số nào trong các số này bằng 0, và $\sigma(-u) = -\sigma(u)$. Sau khi làm tròn, một literal có vectơ $a$ đúng khi và chỉ khi $\sigma(a) = \sigma(v_0)$. Vậy số được tính cho mệnh đề tuyển, 1 hoặc 0, được cho bởi @eq:sdpr-split khi thay $v_0 \cdot a$ bằng $\sigma(v_0) \sigma(a)$, và cứ thế với các tích khác. Điều này đúng vì @eq:sdpr-clause đúng với các dấu.
 
 *Hai bất đẳng thức.* Cho $u$ và $v$ có góc $\theta$. Số $\frac12 (1 - \sigma(u)\sigma(v))$ bằng 1 nếu mặt phẳng tách hai vectơ. Giá trị kỳ vọng của nó là $\frac\theta\pi \ge \alpha_{\mathrm{GW}} \cdot \frac12 (1 - \cos\theta)$. Số $\frac12 (1 + \sigma(u) \sigma(v))$ bằng 1 nếu mặt phẳng không tách chúng. Giá trị kỳ vọng của nó là $1 - \frac\theta\pi = \frac{\pi - \theta}{\pi}$. Bây giờ dùng bất đẳng thức thứ nhất cho góc $\pi - \theta$, là góc giữa $u$ và $-v$:
 $$ 1 - \frac\theta\pi \ge \alpha_{\mathrm{GW}} \, \frac{1 - \cos(\pi - \theta)}{2} = \alpha_{\mathrm{GW}} \, \frac{1 + \cos\theta}{2} . $$ {#eq:sdpr-plus}
@@ -46,7 +46,7 @@ $$ 1 - \frac\theta\pi \ge \alpha_{\mathrm{GW}} \, \frac{1 - \cos(\pi - \theta)}{
 *Tổng.* Mọi thừa số trong @eq:sdpr-split và mọi trọng số ít nhất là 0. Vậy trọng số kỳ vọng ít nhất là $\alpha_{\mathrm{GW}} \sum_l w_l p_l(v) = \alpha_{\mathrm{GW}} Z$. Câu cuối đúng vì các giá trị chân lý là một nghiệm chấp nhận được của bài toán quy hoạch với $v_i = \pm v_0$. Các mệnh đề tuyển luôn đúng cộng cùng một trọng số vào cả hai vế, và $\alpha_{\mathrm{GW}} < 1$.
 :::
 
-Đồng xu tốt hơn trong hai đồng xu ở Mục 10.4 đạt $\frac34$ với mọi mệnh đề tuyển (@thm:lpro-max-sat). Với các mệnh đề tuyển có nhiều nhất hai literal, bây giờ ta có $0.878$. Lát cắt lớn nhất là một trường hợp riêng: với một cạnh $ij$, lấy hai mệnh đề tuyển “$x_i$ hoặc $x_j$” và “$\neg x_i$ hoặc $\neg x_j$”. Nếu cạnh bị cắt, cả hai đều đúng, còn nếu không thì đúng một trong hai mệnh đề tuyển đúng. Vậy số tính được từ các mệnh đề tuyển là tổng trọng số cộng với lát cắt, và một tỉ số cho các mệnh đề tuyển không phải là cùng một tỉ số cho lát cắt.
+Đồng xu tốt hơn trong hai đồng xu ở Mục 10.4 đạt $\frac34$ với mọi mệnh đề tuyển (@thm:lpro-max-sat). Với các mệnh đề tuyển có nhiều nhất hai literal, bây giờ ta có $0.878$. Lát cắt lớn nhất là một trường hợp riêng: với một cạnh $ij$, lấy hai mệnh đề tuyển “$x_i$ hoặc $x_j$” và “$\neg x_i$ hoặc $\neg x_j$”. Nếu cạnh bị cắt, cả hai đều đúng, còn nếu không thì đúng một trong hai mệnh đề tuyển đúng. Vậy số tính được từ các mệnh đề tuyển là tổng trọng số cộng với lát cắt, và một tỉ số cho các mệnh đề tuyển không cho cùng tỉ số đó với lát cắt.
 
 ::: check chk:sdpr-two-sat
 1. Viết mệnh đề tuyển “$\neg x$ hoặc $\neg y$” với $v_0, v_1, v_2$. Kiểm tra bốn trường hợp với $v_i = \pm v_0$.

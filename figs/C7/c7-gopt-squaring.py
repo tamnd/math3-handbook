@@ -55,7 +55,6 @@ SQ = [(2 ** (2**k)).bit_length() for k in range(N + 1)]
 RED, UN = reduced(), unreduced()
 assert SQ == [2, 3, 5, 9, 17, 33, 65, 129, 257]
 assert RED == [5, 10, 12, 17, 23, 29, 34, 37, 37]
-print(UN)
 lg = math.log10
 
 ALT = ("A plot of numbers of bits on a logarithmic scale against the number k of steps from 0 to 8. Dashed line with "

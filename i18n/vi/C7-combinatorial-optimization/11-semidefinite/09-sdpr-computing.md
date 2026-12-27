@@ -65,13 +65,13 @@ Tổng của các $y_i$ đúng bằng 156. Ma trận $4 \operatorname{Diag}(y) -
 
 ## Một nghìn mặt phẳng
 
-Để thử trên một ví dụ lớn hơn, chúng tôi lấy một đồ thị ngẫu nhiên có 100 đỉnh bậc 3. Nó có 150 cạnh, và $2^{99}$ cách chia là quá nhiều cho một phép tìm kiếm. Các vectơ có giá trị 143.694, và chứng chỉ nói rằng không lát cắt nào có nhiều hơn 143 cạnh. Các góc dự đoán một trung bình 132.4 cạnh cho một mặt phẳng ngẫu nhiên. @fig:sdpr-rounds có kết quả của 1000 mặt phẳng.
+Để thử trên một ví dụ lớn hơn, chúng tôi lấy một đồ thị ngẫu nhiên có 100 đỉnh bậc 3. Nó có 150 cạnh, và $2^{99}$ cách chia là quá nhiều cho một phép tìm kiếm. Các vectơ có giá trị 143.694, và chứng chỉ nói rằng không lát cắt nào có nhiều hơn 143 cạnh. Theo các góc, một mặt phẳng ngẫu nhiên cắt trung bình 132.4 cạnh. @fig:sdpr-rounds có kết quả của 1000 mặt phẳng.
 
 ::: figure fig:sdpr-rounds {fig=c7-sdpr-rounds width=0.9}
-Các lát cắt của 1000 mặt phẳng ngẫu nhiên cho một đồ thị có 100 đỉnh bậc 3. Cột ở số $c$ cho thấy bao nhiêu mặt phẳng cắt đúng $c$ cạnh. Đường chấm ở 126.2 là lời hứa của định lý cho giá trị trung bình, $\alpha_{\mathrm{GW}} \cdot 143.69$. Đường nét liền ở 132.4 là trung bình của 1000 lát cắt, và đường nét đứt ở 143.7 là cận từ chứng chỉ.
+Các lát cắt của 1000 mặt phẳng ngẫu nhiên cho một đồ thị có 100 đỉnh bậc 3. Cột ở số $c$ cho thấy bao nhiêu mặt phẳng cắt đúng $c$ cạnh. Đường chấm ở 126.2 là mức bảo đảm của định lý cho giá trị trung bình, $\alpha_{\mathrm{GW}} \cdot 143.69$. Đường nét liền ở 132.4 là trung bình của 1000 lát cắt, và đường nét đứt ở 143.7 là cận từ chứng chỉ.
 :::
 
-Mặt phẳng tốt nhất cắt 137 cạnh. Vậy lát cắt lớn nhất có từ 137 đến 143 cạnh, và lát cắt của chúng tôi có ít nhất 95 phần trăm của giá trị tối ưu. Định lý hứa ít hơn 88 phần trăm.
+Mặt phẳng tốt nhất cắt 137 cạnh. Vậy lát cắt lớn nhất có từ 137 đến 143 cạnh, và lát cắt của chúng tôi có ít nhất 95 phần trăm của giá trị tối ưu. Định lý chỉ bảo đảm chưa đến 88 phần trăm.
 
 ## Có thể có thuật toán tốt hơn không?
 
@@ -81,7 +81,7 @@ Hai định lý giới hạn mọi thuật toán đa thức chứ không chỉ b
 
 *Không có giả thuyết thì có một giới hạn yếu hơn.* Håstad chứng minh: nếu P $\neq$ NP, thì với mỗi $\varepsilon > 0$ không thuật toán đa thức nào luôn tìm được một lát cắt có trọng số ít nhất $(\frac{16}{17} + \varepsilon) \operatorname{opt}$ [@hastad2001]. Số $\frac{16}{17} = 0.941\ldots$ đến từ định lý của ông về các phương trình có ba ẩn cùng với một đồ thị nhỏ chuyển một phương trình như vậy thành một lát cắt. Đồ thị này là của Trevisan, Sorkin, Sudan và Williamson [@trevisanetal2000].
 
-Các bài báo đã qua bình duyệt để ngỏ khoảng giữa $0.8785\ldots$ và $\frac{16}{17}$. Phần ghi chú nêu các bài viết năm 2026 tuyên bố nhiều hơn. Với các mệnh đề tuyển có nhiều nhất hai literal, tỉ số của chương này không phải là tỉ số tốt nhất: đã biết $0.940$ [@lewinlivnatzwick2002].
+Các bài báo đã qua bình duyệt để ngỏ khoảng giữa $0.8785\ldots$ và $\frac{16}{17}$. Phần ghi chú nêu các bài viết năm 2026 tuyên bố nhiều hơn. Với các mệnh đề tuyển có nhiều nhất hai literal, tỉ số của chương này không phải là tỉ số tốt nhất: người ta đã biết tỉ số $0.940$ [@lewinlivnatzwick2002].
 
 ::: check chk:sdpr-computing
 1. Một lần chạy kết thúc với các vectơ có giá trị 31.2 và với một chứng chỉ 34.9 cho một đồ thị có các trọng số bằng 1. Bạn biết gì về lát cắt lớn nhất và về các vectơ?

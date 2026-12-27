@@ -6309,12 +6309,12 @@ Words from the pages of Chapter 11, for the later chapters:
 | random plane; angle; arrow | mặt phẳng ngẫu nhiên; góc; mũi tên |
 | corner (of a convex body); corner (of a cube) | điểm cực biên; góc |
 | to split; a split; side; to separate (an edge) | chia; cách chia; phía; tách |
-| the program counts (an edge, a clause) | bài toán quy hoạch tính (một cạnh, một mệnh đề tuyển) |
+| the program counts (a number for an edge); a clause counts | bài toán quy hoạch gán (giá trị …) cho (một cạnh); mệnh đề tuyển được tính là |
 | table of inner products; quadratic form | bảng các tích trong; dạng toàn phương |
 | weighted degree; weighted Laplacian | bậc có trọng số; ma trận Laplace có trọng số |
 | eigenvalue bound | cận theo trị riêng lớn nhất |
-| in the mean; the promise (of a theorem) | tính trung bình; lời hứa |
-| loss; gain (of a rounding, of groups) | phần mất; phần được |
+| in the mean; the promise (of a theorem); to promise | tính trung bình; mức bảo đảm; bảo đảm |
+| loss (of a rounding); gain (of groups) | phần mất; lợi ích |
 | low-rank factor; row step; pivot | thừa số có hạng thấp; bước theo hàng; phần tử trụ |
 | certificate; to repair (a certificate); solver | chứng chỉ; sửa; chương trình giải |
 | coloring with three colors; bad edge; region | cách tô ba màu; cạnh xấu; vùng |
@@ -6324,8 +6324,8 @@ Words from the pages of Chapter 11, for the later chapters:
 | second moment; fourth moment; sign pattern | mômen bậc hai; mômen bậc bốn; mẫu dấu |
 | projection matrix; test of Weierstrass | ma trận chiếu; tiêu chuẩn Weierstrass |
 | unique games conjecture | giả thuyết trò chơi duy nhất (unique games conjecture) |
-| cut norm; correlation clustering | chuẩn cắt (cut norm); phân cụm theo tương quan (correlation clustering) |
-| theta number; perfect graph; sums of squares | số theta; đồ thị hoàn hảo; các tổng bình phương |
+| cut norm; correlation clustering | chuẩn lát cắt (cut norm), as in D7; phân cụm theo tương quan (correlation clustering) |
+| theta number; perfect graph; sums of squares | số theta (theta number); đồ thị hoàn hảo; các tổng bình phương |
 | triangle inequalities; postulate of Bertrand | bất đẳng thức tam giác; định đề Bertrand |
 | Petersen, Grötzsch, Clebsch graph | đồ thị Petersen, Grötzsch, Clebsch |
 

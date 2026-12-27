@@ -22,7 +22,7 @@ Lát cắt lớn nhất là một trường hợp của bài toán này. Theo @e
 
 Cho $x_i$ là dấu của $g \cdot v_i$ với một vectơ ngẫu nhiên $g$. Tích $x_i x_j$ bằng $-1$ với xác suất $\frac{\theta_{ij}}{\pi}$ và bằng 1 trong trường hợp còn lại. Vậy
 $$ \mathbb{E}[x_i x_j] = 1 - \frac{2 \theta_{ij}}{\pi} = \frac2\pi \Bigl( \frac\pi2 - \arccos(v_i \cdot v_j) \Bigr) = \frac2\pi \arcsin(v_i \cdot v_j) . $$ {#eq:sdpr-arcsine}
-Hàm arcsin gần với đối số của nó ở gần 0. Trong ví dụ, mặt phẳng ngẫu nhiên cho giá trị kỳ vọng $16 + \frac2\pi (8 \arcsin\frac14 + 8 \arcsin\frac78) = 22.71\ldots$, khoảng 91 phần trăm của 25.
+Ở gần 0, giá trị của hàm arcsin gần bằng đối số của nó. Trong ví dụ, mặt phẳng ngẫu nhiên cho giá trị kỳ vọng $16 + \frac2\pi (8 \arcsin\frac14 + 8 \arcsin\frac78) = 22.71\ldots$, khoảng 91 phần trăm của 25.
 
 Để so sánh $\arcsin(v_i \cdot v_j)$ với $v_i \cdot v_j$ cho mọi cặp cùng một lúc, ta dùng chuỗi lũy thừa của arcsin. Nó chứa các lũy thừa của các phần tử của một ma trận, và với các lũy thừa này có một định lý của Schur.
 
@@ -45,7 +45,7 @@ Nếu các vectơ có giá trị lớn nhất của bài toán quy hoạch vect�
 :::
 
 ::: proof
-Phương trình là @eq:sdpr-arcsine, cả với $i = j$, khi đó hai vế bằng 1.
+Đẳng thức này là @eq:sdpr-arcsine, cả với $i = j$, khi đó hai vế bằng 1.
 
 *Chuỗi.* Với $-1 < t < 1$, arcsin là tích phân của $(1 - s^2)^{-1/2}$ từ 0 đến $t$. Chuỗi nhị thức (@thm:binomial-series) và phép lấy tích phân từng số hạng (@prop:ps-integrate) cho
 $$ \arcsin t = \sum_{k=0}^{\infty} c_k t^{2k+1} , \qquad c_k = \frac{1}{4^k (2k+1)} \binom{2k}{k} > 0 , \qquad c_0 = 1 . $$ {#eq:sdpr-series}
@@ -56,7 +56,7 @@ Ta cũng cần $t = \pm 1$. Với $0 < t < 1$, một tổng riêng $\sum_{k \le 
 *Kết thúc.* Hai ma trận nửa xác định dương có $\langle A, Y \rangle \ge 0$, như trong phần 1 của @thm:ipm-sdp-duality. Điều này nói rằng $\sum_{i,j} a_{ij} \arcsin(v_i \cdot v_j) \ge Z$. Câu cuối đúng vì các dấu là các vectơ đơn vị trong một chiều, nên $Z$ ít nhất bằng giá trị lớn nhất trên các dấu.
 :::
 
-Con số này là $\frac2\pi = 0.6366\ldots$, nhỏ hơn $\alpha_{\mathrm{GW}}$. Đây là cái giá cho các ma trận có phần tử thuộc cả hai dấu. Trong ví dụ, định lý hứa $15.9$ và giá trị trung bình là $22.7$. @exr:sdpr-two-over-pi cho thấy bằng một chứng minh có hướng dẫn rằng $\frac2\pi$ là tốt nhất có thể với phép làm tròn này.
+Con số này là $\frac2\pi = 0.6366\ldots$, nhỏ hơn $\alpha_{\mathrm{GW}}$. Đây là cái giá cho các ma trận có phần tử thuộc cả hai dấu. Trong ví dụ, định lý bảo đảm $15.9$ và giá trị trung bình là $22.7$. @exr:sdpr-two-over-pi cho thấy bằng một chứng minh có hướng dẫn rằng $\frac2\pi$ là tốt nhất có thể với phép làm tròn này.
 
 Điều kiện $A \succeq 0$ là cần thiết. Cạm bẫy với các trọng số âm trong Mục 11.3 là một dạng toàn phương không nửa xác định, và ở đó không tỉ số nào đúng.
 

@@ -41,7 +41,7 @@ Hai mũi tên có góc 144 độ bị đường thẳng tách với xác suất 
 Nói chung, một đường thẳng ngẫu nhiên không hoàn hảo. Thương của trung bình 4 và cận 4.5225 là $0.8844\ldots$ Mục 11.3 và 11.4 chứng minh rằng thương này không bao giờ dưới 0.878, với mọi đồ thị và mọi trọng số $w \ge 0$.
 
 ::: check chk:sdpr-opening
-1. Ba người không ưa nhau. Bạn sẽ cho họ các mũi tên nào? Tìm giá trị của bài toán quy hoạch trên các vectơ với các mũi tên của bạn, số cặp kỳ vọng bị một đường thẳng ngẫu nhiên tách, và lát cắt lớn nhất.
+1. Ba người đôi một không ưa nhau. Bạn sẽ cho họ các mũi tên nào? Tìm giá trị của bài toán quy hoạch trên các vectơ với các mũi tên của bạn, số cặp kỳ vọng bị một đường thẳng ngẫu nhiên tách, và lát cắt lớn nhất.
 2. Sáu người ngồi quanh một cái bàn, và mỗi người không ưa cả hai người ngồi cạnh. Các mũi tên nào là tốt nhất? Một đường thẳng ngẫu nhiên làm gì?
 3. Chứng tỏ rằng @eq:sdpr-five không thể có giá trị 4 khi có đúng ba người ở một phòng và ba người này ngồi liền nhau.
 :::

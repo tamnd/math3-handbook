@@ -57,7 +57,7 @@ for range planes {
 }
 ```
 
-Bây giờ với mỗi cạnh ta có hai con số. Bài toán quy hoạch tính $\frac12 (1 - \cos\theta)$ cho một cạnh có góc $\theta$, và mặt phẳng ngẫu nhiên tách cạnh này với xác suất $\frac\theta\pi$. Ta có thể mất bao nhiêu trên một cạnh? Thương xấu nhất có một tên riêng:
+Bây giờ với mỗi cạnh ta có hai con số. Bài toán quy hoạch gán giá trị $\frac12 (1 - \cos\theta)$ cho một cạnh có góc $\theta$, và mặt phẳng ngẫu nhiên tách cạnh này với xác suất $\frac\theta\pi$. Ta có thể mất bao nhiêu trên một cạnh? Thương xấu nhất có một tên riêng:
 $$ \alpha_{\mathrm{GW}} = \min_{0 < \theta \le \pi} \frac{\theta / \pi}{(1 - \cos\theta)/2} > 0.87856 . $$ {#eq:sdpr-alpha}
 Giá trị nhỏ nhất tồn tại, vì thương này liên tục và tiến đến vô cực khi $\theta \to 0$. @prop:sdpr-constant tính nó.
 
@@ -68,9 +68,9 @@ Với một nghiệm tối ưu của bài toán quy hoạch, trọng số này �
 :::
 
 ::: proof
-Trọng số của lát cắt là tổng của $w_{ij}$ trên các cạnh bị tách. Theo @lem:sdpr-angle, cạnh $ij$ bị tách với xác suất $\frac{\theta_{ij}}{\pi}$. Giá trị kỳ vọng của một tổng là tổng các giá trị kỳ vọng (@thm:linearity-expectation), và điều này cho phương trình. Các biến cố của những cạnh khác nhau không cần độc lập.
+Trọng số của lát cắt là tổng của $w_{ij}$ trên các cạnh bị tách. Theo @lem:sdpr-angle, cạnh $ij$ bị tách với xác suất $\frac{\theta_{ij}}{\pi}$. Giá trị kỳ vọng của một tổng là tổng các giá trị kỳ vọng (@thm:linearity-expectation), và điều này cho đẳng thức. Các biến cố của những cạnh khác nhau không cần độc lập.
 
-Theo @eq:sdpr-alpha, $\frac{\theta}{\pi} \ge \alpha_{\mathrm{GW}} \frac{1 - \cos\theta}{2}$ với $0 < \theta \le \pi$. Với $\theta = 0$, cả hai vế bằng 0. Nhân với $w_{ij} \ge 0$ rồi cộng trên mọi cạnh. Câu cuối suy ra từ $\operatorname{opt} \le \operatorname{sdp}(G, w)$.
+Theo @eq:sdpr-alpha, $\frac{\theta}{\pi} \ge \alpha_{\mathrm{GW}} \frac{1 - \cos\theta}{2}$ với $0 < \theta \le \pi$. Với $\theta = 0$, cả hai vế bằng 0. Nhân với $w_{ij} \ge 0$ rồi lấy tổng trên mọi cạnh. Câu cuối suy ra từ $\operatorname{opt} \le \operatorname{sdp}(G, w)$.
 :::
 
 Định lý so sánh lát cắt với giá trị của bài toán quy hoạch, không chỉ với giá trị tối ưu. Vậy cận này cũng tốt: từ $\operatorname{opt} \ge \mathbb{E}[w(\delta(U))]$ ta được
@@ -86,15 +86,15 @@ Chứng minh nhân một bất đẳng thức với $w_{ij}$, nên nó cần $w_
 
 ## Một lần chạy và nhiều lần chạy
 
-Định lý nói về một giá trị trung bình. Một lần chạy riêng lẻ hứa điều gì? Gọi $W = \sum_{ij} w_{ij}$ là tổng trọng số, với $W > 0$, và gọi $m$ là trọng số kỳ vọng của lát cắt. Ta có $\operatorname{opt} \ge \frac12 W$ theo @eq:sdpr-coin, nên $m \ge \frac12 \alpha_{\mathrm{GW}} W > 0.43 \, W$. Trọng số còn thiếu $W - w(\delta(U))$ ít nhất là 0. Theo bất đẳng thức Markov (@thm:markov-inequality), với $0 < \varepsilon \le 1$, xác suất để một lần chạy cho kết quả dưới $(1 - \varepsilon) m$ nhiều nhất là
+Định lý nói về một giá trị trung bình. Một lần chạy riêng lẻ bảo đảm điều gì? Gọi $W = \sum_{ij} w_{ij}$ là tổng trọng số, với $W > 0$, và gọi $m$ là trọng số kỳ vọng của lát cắt. Ta có $\operatorname{opt} \ge \frac12 W$ theo @eq:sdpr-coin, nên $m \ge \frac12 \alpha_{\mathrm{GW}} W > 0.43 \, W$. Trọng số còn thiếu $W - w(\delta(U))$ ít nhất là 0. Theo bất đẳng thức Markov (@thm:markov-inequality), với $0 < \varepsilon \le 1$, xác suất để một lần chạy cho kết quả dưới $(1 - \varepsilon) m$ nhiều nhất là
 $$ \frac{W - m}{W - (1 - \varepsilon) m} = 1 - \frac{\varepsilon m}{W - (1 - \varepsilon) m} \le 1 - 0.43 \, \varepsilon . $$ {#eq:sdpr-runs}
 Vậy xác suất để cả 1000 lần chạy độc lập với $\varepsilon = 0.01$ đều thất bại nhiều nhất là $0.9957^{1000} < 0.014$. Trong thực tế, vài lần chạy là đủ. @exr:sdpr-derandomize cho thấy cách thay mặt phẳng ngẫu nhiên bằng một phép tính.
 
-Một mặt phẳng ngẫu nhiên có tọa độ thực là một điều lý tưởng. Máy tính có các số giả ngẫu nhiên với hữu hạn chữ số. Một sai số làm tròn chỉ có thể đặt $i$ sai phía nếu $g \cdot v_i$ gần 0, và xác suất để $\lvert g \cdot v_i \rvert \le 10^{-10}$ nhỏ hơn $10^{-10}$. Ta không tính sai số này trong các định lý của chương.
+Một mặt phẳng ngẫu nhiên có tọa độ thực chỉ là một mô hình lý tưởng. Máy tính có các số giả ngẫu nhiên với hữu hạn chữ số. Một sai số làm tròn chỉ có thể đặt $i$ sai phía nếu $g \cdot v_i$ gần 0, và xác suất để $\lvert g \cdot v_i \rvert \le 10^{-10}$ nhỏ hơn $10^{-10}$. Ta không tính sai số này trong các định lý của chương.
 
 ::: check chk:sdpr-rounding
-1. Hai vectơ có tích trong bằng 0. Bài toán quy hoạch tính bao nhiêu cho một cạnh giữa chúng, và xác suất để một mặt phẳng ngẫu nhiên tách chúng là bao nhiêu?
+1. Hai vectơ có tích trong bằng 0. Bài toán quy hoạch gán giá trị nào cho một cạnh giữa chúng, và xác suất để một mặt phẳng ngẫu nhiên tách chúng là bao nhiêu?
 2. Trong một đồ thị hai phía, bài toán quy hoạch có một nghiệm tối ưu với $v_i = \pm e$ cho một vectơ đơn vị $e$. @alg:sdpr-goemans-williamson trả về gì với nghiệm này?
 3. Mọi vectơ của một nghiệm bằng nhau. Kết quả là lát cắt nào, và vì sao điều này không mâu thuẫn với định lý?
-4. Với góc $\theta \in (0, \pi]$ nào thì bài toán quy hoạch và mặt phẳng tính như nhau?
+4. Với góc $\theta \in (0, \pi]$ nào thì bài toán quy hoạch và mặt phẳng cho cùng một số?
 :::

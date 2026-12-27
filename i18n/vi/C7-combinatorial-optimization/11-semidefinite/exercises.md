@@ -32,13 +32,13 @@ Cho $n \ge 2$, và cho mọi trọng số của đồ thị đầy đủ $K_n$ b
 ::: exercise exr:sdpr-directed {level=2}
 Các cung của một đồ thị có hướng có các trọng số $w \ge 0$. Ta tìm một tập đỉnh $U$ sao cho các cung từ $U$ đến $V \setminus U$ có tổng trọng số lớn nhất.
 
-1. Dùng một vectơ $v_0$ cho “trong $U$” và viết một bài toán quy hoạch vectơ. Một cung từ $i$ đến $j$ được tính bao nhiêu?
+1. Dùng một vectơ $v_0$ cho “trong $U$” và viết một bài toán quy hoạch vectơ. Một cung từ $i$ đến $j$ được tính là bao nhiêu?
 2. Tìm giá trị tối ưu và giá trị của bài toán quy hoạch cho chu trình có hướng với ba đỉnh.
-3. Với một cung từ $i$ đến $j$, cho $v_0 \cdot v_i = \frac12$ và $v_0 \cdot v_j = v_i \cdot v_j = -\frac12$. Chứng tỏ rằng có các vectơ như vậy. So sánh số mà bài toán quy hoạch tính với xác suất để mặt phẳng ngẫu nhiên đưa $i$ vào $U$ và không đưa $j$ vào. Điều này nói gì về chứng minh của @thm:sdpr-max-2sat cho bài toán này?
+3. Với một cung từ $i$ đến $j$, cho $v_0 \cdot v_i = \frac12$ và $v_0 \cdot v_j = v_i \cdot v_j = -\frac12$. Chứng tỏ rằng có các vectơ như vậy. So sánh giá trị mà bài toán quy hoạch gán cho cung này với xác suất để mặt phẳng ngẫu nhiên đưa $i$ vào $U$ và không đưa $j$ vào. Điều này nói gì về chứng minh của @thm:sdpr-max-2sat cho bài toán này?
 :::
 
 ::: exercise exr:sdpr-triangles {level=2}
-Đặt $x_{ij} = v_i \cdot v_j$. Thêm vào @eq:sdpr-cut-program, với mọi bộ ba đỉnh khác nhau $i, j, k$, các *bất đẳng thức tam giác* $x_{ij} + x_{jk} + x_{ik} \ge -1$ và $x_{ij} - x_{jk} - x_{ik} \ge -1$.
+Đặt $x_{ij} = v_i \cdot v_j$. Thêm vào @eq:sdpr-cut-program, với mọi ba đỉnh đôi một khác nhau $i, j, k$, các *bất đẳng thức tam giác* $x_{ij} + x_{jk} + x_{ik} \ge -1$ và $x_{ij} - x_{jk} - x_{ik} \ge -1$.
 
 1. Chứng tỏ rằng các dấu thỏa mãn chúng, nên bài toán quy hoạch vẫn là một bài toán nới lỏng.
 2. Chứng tỏ rằng với chu trình có năm đỉnh, giá trị bây giờ là 4.
@@ -92,11 +92,11 @@ Ta thay mặt phẳng ngẫu nhiên bằng một phép tính. Cho $w \ge 0$ vớ
 :::
 
 ::: exercise exr:sdpr-clusters {level=3 source=charikarguruswamiwirth2005}
-Với hai bức ảnh $i$ và $j$ bất kỳ của một bộ sưu tập, có các số $p_{ij} \ge 0$ cho “cùng một người” và $m_{ij} \ge 0$ cho “những người khác nhau”. Ta xếp các bức ảnh vào một số nhóm tùy ý. Ta được $p_{ij}$ nếu $i$ và $j$ ở trong một nhóm, và được $m_{ij}$ nếu không.
+Với hai bức ảnh $i$ và $j$ bất kỳ của một bộ sưu tập, có các số $p_{ij} \ge 0$ cho “cùng một người” và $m_{ij} \ge 0$ cho “những người khác nhau”. Ta xếp các bức ảnh vào một số nhóm tùy ý. Ta được lợi ích $p_{ij}$ nếu $i$ và $j$ ở trong cùng một nhóm, và lợi ích $m_{ij}$ nếu không.
 
 1. Chứng tỏ rằng bài toán quy hoạch sau là một bài toán nới lỏng: cực đại hóa $\sum_{i < j} \bigl( p_{ij} \, v_i \cdot v_j + m_{ij} (1 - v_i \cdot v_j) \bigr)$ với các vectơ đơn vị có $v_i \cdot v_j \ge 0$.
-2. Làm tròn bằng hai mặt phẳng ngẫu nhiên độc lập, tạo ra nhiều nhất bốn nhóm. Xác suất để $i$ và $j$ ở trong một nhóm là bao nhiêu?
-3. Chứng tỏ rằng phần được kỳ vọng ít nhất bằng $\frac34$ giá trị của bài toán quy hoạch. Với $s = \theta / \pi$, bạn cần hai bất đẳng thức trên $[0, \frac12]$, một cho một hàm lồi và một cho một hàm lõm.
+2. Làm tròn bằng hai mặt phẳng ngẫu nhiên độc lập, tạo ra nhiều nhất bốn nhóm. Xác suất để $i$ và $j$ ở trong cùng một nhóm là bao nhiêu?
+3. Chứng tỏ rằng lợi ích kỳ vọng ít nhất bằng $\frac34$ giá trị của bài toán quy hoạch. Với $s = \theta / \pi$, bạn cần hai bất đẳng thức trên $[0, \frac12]$, một cho một hàm lồi và một cho một hàm lõm.
 :::
 
 ::: exercise exr:sdpr-clebsch {level=3}
@@ -123,7 +123,7 @@ Tạo các đồ thị ngẫu nhiên có 10, 20 và 50 đỉnh bậc 3, mười 
 :::
 
 ::: exercise exr:sdpr-lean-gram {level=2 lean=true}
-Cho $v_1, \dots, v_n$ là các vectơ trong không gian Euclid $\mathbb{R}^d$. Chứng minh bằng Lean rằng ma trận có các phần tử $v_i \cdot v_j$ nửa xác định dương, từ sự kiện là dạng toàn phương của nó là một bình phương độ dài. Sau đó tìm phát biểu này trong Mathlib.
+Cho $v_1, \dots, v_n$ là các vectơ trong không gian Euclid $\mathbb{R}^d$. Chứng minh bằng Lean rằng ma trận có các phần tử $v_i \cdot v_j$ nửa xác định dương, dựa vào việc giá trị của dạng toàn phương của nó là bình phương của một độ dài. Sau đó tìm phát biểu này trong Mathlib.
 :::
 
 ## Cùng trao đổi

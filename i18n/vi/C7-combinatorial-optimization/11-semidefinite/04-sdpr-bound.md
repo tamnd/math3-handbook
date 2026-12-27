@@ -16,7 +16,7 @@ Với một cạnh, ta so sánh hai hàm của góc, $\frac\theta\pi$ và $\frac
 | bài toán quy hoạch, $\frac12 (1 - \cos\theta)$ | 0.25 | 0.5 | 0.75 | 0.905 | 1 |
 | thương | 1.333 | 1 | 0.889 | 0.884 | 1 |
 
-Đến 90 độ, mặt phẳng tách thường xuyên hơn mức mà bài toán quy hoạch tính. Phần mất nằm ở các góc trên 90 độ, và nó lớn nhất ở đâu đó giữa 120 và 144.
+Đến 90 độ, xác suất để mặt phẳng tách cạnh lớn hơn giá trị mà bài toán quy hoạch gán cho cạnh đó. Phần mất nằm ở các góc trên 90 độ, và nó lớn nhất ở đâu đó giữa 120 và 144.
 
 ::: proposition prop:sdpr-constant (Hằng số của Goemans và Williamson) {lean="none: một phép tính với sin và cosin trên một khoảng, không gắn với Mathlib"}
 Hàm $h(\theta) = \frac{\theta}{1 - \cos\theta}$ trên $(0, \pi]$ nhỏ nhất tại đúng một điểm $\theta^*$. Điểm này là nghiệm duy nhất của $1 - \cos\theta = \theta \sin\theta$ trong $(0, \pi]$. Nó nằm giữa $133.563$ và $133.564$ độ, và
@@ -32,14 +32,14 @@ $$ \alpha_{\mathrm{GW}} = \frac2\pi \cdot \frac{1}{\sin\theta^*} , \qquad 0.8785
 Chia đôi khoảng nhiều lần thì được thêm chữ số: $\theta^* = 133.5634\ldots$ độ và $\alpha_{\mathrm{GW}} = 0.878567\ldots$ Hàm `Constant` làm việc này. @fig:sdpr-constant cho thấy ý nghĩa của điểm đó. Đường thẳng đi từ gốc tọa độ và tiếp xúc từ phía trên với đường cong của bài toán quy hoạch thì tiếp xúc tại $\theta^*$.
 
 ::: figure fig:sdpr-constant {fig=c7-sdpr-constant width=0.86}
-Đường cong nét liền là số mà bài toán quy hoạch tính cho một cạnh, $\frac12 (1 - \cos\theta)$. Đường nét đứt là xác suất $\theta / \pi$ để mặt phẳng tách cạnh. Đường chấm là $\theta / (\alpha_{\mathrm{GW}} \pi)$. Nó tiếp xúc với đường cong nét liền tại 133.56 độ, và không ở đâu nó nằm dưới đường cong này.
+Đường cong nét liền là giá trị mà bài toán quy hoạch gán cho một cạnh, $\frac12 (1 - \cos\theta)$. Đường nét đứt là xác suất $\theta / \pi$ để mặt phẳng tách cạnh. Đường chấm là $\theta / (\alpha_{\mathrm{GW}} \pi)$. Nó tiếp xúc với đường cong nét liền tại 133.56 độ, và không ở đâu nó nằm dưới đường cong này.
 :::
 
 Trung bình trên mọi cạnh chỉ xấu bằng $\alpha_{\mathrm{GW}}$ nếu gần như toàn bộ giá trị của bài toán quy hoạch đến từ các cạnh có góc gần $\theta^*$. @exr:sdpr-near-bipartite cho một kết quả tốt hơn với các đồ thị gần như là đồ thị hai phía.
 
 ## Một cận từ một trị riêng
 
-Bài toán đối ngẫu yêu cầu tìm $n$ số $y_i$. Cách thử rẻ nhất là lấy mọi số bằng nhau. Khi đó $\operatorname{Diag}(y) - \frac14 L \succeq 0$ nói rằng $y_i$ ít nhất là $\frac14 \lambda_{\max}(L)$.
+Bài toán đối ngẫu yêu cầu tìm $n$ số $y_i$. Cách thử đơn giản nhất là lấy mọi số bằng nhau. Khi đó $\operatorname{Diag}(y) - \frac14 L \succeq 0$ nói rằng $y_i$ ít nhất là $\frac14 \lambda_{\max}(L)$.
 
 ::: proposition prop:sdpr-eigenvalue-bound (Cận theo trị riêng lớn nhất) {lean="none: Mathlib có SimpleGraph.lapMatrix, nhưng không có bài toán quy hoạch này"}
 Cho $L$ là ma trận Laplace có trọng số của một đồ thị có $n$ đỉnh, và $\lambda$ là trị riêng lớn nhất của nó.
@@ -75,7 +75,7 @@ Lát cắt lớn nhất có $n$ cạnh với $n$ chẵn và $n - 1$ cạnh với
 
 *Cận với $n$ chẵn.* Không số hạng nào lớn hơn 1, nên giá trị nhiều nhất là $n$, và lát cắt lớn nhất có giá trị này.
 
-*Các vectơ với $n$ lẻ.* Đặt $\varphi = \frac{n-1}{n} \pi$, và đặt $v_j = (\cos j\varphi, \sin j\varphi)$. Vì $n\varphi = (n-1)\pi$ là một bội của $2\pi$, bước từ $v_n$ đến $v_1$ cũng là một phép quay góc $\varphi$. Vậy mỗi cạnh được tính $\frac12 (1 - \cos\varphi) = \frac12 (1 + \cos\frac\pi n)$.
+*Các vectơ với $n$ lẻ.* Đặt $\varphi = \frac{n-1}{n} \pi$, và đặt $v_j = (\cos j\varphi, \sin j\varphi)$. Vì $n\varphi = (n-1)\pi$ là một bội của $2\pi$, bước từ $v_n$ đến $v_1$ cũng là một phép quay góc $\varphi$. Vậy mỗi cạnh được tính là $\frac12 (1 - \cos\varphi) = \frac12 (1 + \cos\frac\pi n)$.
 
 *Cận với $n$ lẻ.* Với $k = 0, \dots, n - 1$, gọi $z_k$ là vectơ phức có các tọa độ $e^{2\pi i k j / n}$ với $j = 1, \dots, n$. Khi đó
 $$ (L z_k)_j = 2 z_k(j) - z_k(j-1) - z_k(j+1) = \Bigl( 2 - 2 \cos \frac{2\pi k}{n} \Bigr) z_k(j) . $$
@@ -85,7 +85,7 @@ Hai vectơ $z_k$ khác nhau thì trực giao, theo tổng của một cấp số
 Với $n$ lẻ, giá trị của bài toán quy hoạch nhỏ hơn $n$ một lượng $\frac n2 (1 - \cos\frac\pi n)$, và lượng này gần bằng $\frac{\pi^2}{4n}$. Lát cắt kém $n$ đúng 1. Thương của lát cắt và bài toán quy hoạch là $0.8889$ với $n = 3$, $0.8845$ với $n = 5$ và $0.9018$ với $n = 7$. Với $n$ lẻ lớn hơn, thương này ít nhất là $\frac{n-1}{n} \ge \frac89$, nên $n = 5$ là chu trình xấu nhất. @fig:sdpr-cycles so sánh hai tỉ lệ.
 
 ::: figure fig:sdpr-cycles {fig=c7-sdpr-cycles width=0.9}
-Tỉ lệ các cạnh mà bài toán quy hoạch tính (đường nét liền với các hình tròn) và tỉ lệ các cạnh mà một lát cắt lớn nhất có (đường nét đứt với các hình vuông), với các chu trình có từ 3 đến 15 đỉnh. Với các chu trình chẵn, cả hai bằng 1. Với các chu trình lẻ, hai tỉ lệ có một khoảng cách, và khoảng cách này thu hẹp khi chu trình dài ra.
+Giá trị của bài toán quy hoạch chia cho số cạnh (đường nét liền với các hình tròn) và tỉ lệ các cạnh mà một lát cắt lớn nhất có (đường nét đứt với các hình vuông), với các chu trình có từ 3 đến 15 đỉnh. Với các chu trình chẵn, cả hai bằng 1. Với các chu trình lẻ, hai tỉ lệ có một khoảng cách, và khoảng cách này thu hẹp khi chu trình dài ra.
 :::
 
 ## Hằng số là tốt nhất có thể với bài toán quy hoạch này

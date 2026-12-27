@@ -78,7 +78,7 @@ vì mỗi tổng bên trong là giá trị của dạng toàn phương của $M$
 *Phần 3.* Bây giờ vế trái của @eq:sdpr-weak bằng 0. Vậy với mỗi $k$, dạng toàn phương của $M \succeq 0$ có giá trị 0 tại vectơ $(v_1(k), \dots, v_n(k))$, và do đó $M$ biến vectơ này thành 0. Hàng $i$ của các phương trình này nói rằng $(y_i - \frac14 d_i) v_i + \frac14 s_i = 0$. Số $y_i - \frac14 d_i$ là một phần tử trên đường chéo của $M$, nên nó ít nhất là 0. Lấy độ dài thì được $y_i - \frac14 d_i = \frac14 \lVert s_i \rVert$.
 :::
 
-Phần 3 có một hình ảnh. Trong một nghiệm tối ưu, mỗi vectơ chỉ đúng theo hướng ngược với tổng có trọng số của các vectơ kề, nếu tổng này khác 0. Mục 11.9 xây dựng một chương trình giải và một chứng chỉ từ điều này.
+Phần 3 có một ý nghĩa hình học. Trong một nghiệm tối ưu, mỗi vectơ chỉ đúng theo hướng ngược với tổng có trọng số của các vectơ kề, nếu tổng này khác 0. Mục 11.9 xây dựng một chương trình giải và một chứng chỉ từ điều này.
 
 Với tam giác, $d_i = 2$, và $s_i = v_j + v_k = -v_i$ có độ dài 1. Vậy $y_i = \frac34$ với cả ba đỉnh, và tổng là $\frac94$.
 

@@ -16,7 +16,7 @@ Với một đồ thị lớn, không ai biết một phương pháp nhanh tìm 
 
 Các mũi tên thì dễ hơn các phòng. Cách đặt tốt nhất là nghiệm của một bài toán quy hoạch nửa xác định, và những bài toán như vậy được giải nhanh. Giá trị của nó là một cận trên cho mọi cách chia. Sau đó ta phải trở về từ các mũi tên đến các phòng. Để làm việc này, ta vẽ một đường thẳng ngẫu nhiên qua tâm. Trong nhiều chiều hơn, đường thẳng này là một mặt phẳng.
 
-Năm 1994, Goemans và Williamson tìm ra rằng việc này tốn ít đến mức nào. Tính trung bình, mặt phẳng ngẫu nhiên cho ít nhất 0.878 lần cận trên, với mỗi đồ thị và với mọi trọng số không âm. Trước họ, người ta không biết phương pháp nào có hằng số tốt hơn $\frac12$, mà một đồng xu cũng đạt được hằng số này.
+Năm 1994, Goemans và Williamson tìm ra việc này tốn ít đến mức nào. Tính trung bình, mặt phẳng ngẫu nhiên cho ít nhất 0.878 lần cận trên, với mỗi đồ thị và với mọi trọng số không âm. Trước họ, người ta không biết phương pháp nào có hằng số tốt hơn $\frac12$, mà một đồng xu cũng đạt được hằng số này.
 
 ## Mục tiêu
 

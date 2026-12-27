@@ -16,7 +16,7 @@ trong thời gian đa thức theo độ dài của đầu vào và theo $\log\fr
 
 Ta sửa một ma trận như vậy. Trước hết cộng $\varepsilon$ vào đường chéo, và việc này làm cho nó nửa xác định dương. Sau đó co giãn các vectơ về độ dài 1.
 
-::: proposition prop:sdpr-accuracy (Một sai số nhỏ tốn ít) {lean="none: phát biểu này nói về kết quả của một phương pháp số"}
+::: proposition prop:sdpr-accuracy (Một sai số nhỏ chỉ làm mất ít giá trị) {lean="none: phát biểu này nói về kết quả của một phương pháp số"}
 Cho $w \ge 0$ với $W > 0$, cho $0 < \varepsilon < \frac14$, và cho $\tilde X$ là một ma trận đối xứng thỏa mãn @eq:sdpr-inexact. Đặt $e_i = \tilde x_{ii} + \varepsilon$, gọi $D$ là ma trận đường chéo có các phần tử $e_i$, và đặt $X' = D^{-1/2} ( \tilde X + \varepsilon I ) D^{-1/2}$. Khi đó $X'$ chấp nhận được cho @eq:sdpr-cut-program, và giá trị của nó ít nhất là $(1 - 4\varepsilon) \operatorname{sdp}(G, w)$. Nếu các vectơ của nó được làm tròn bằng một mặt phẳng ngẫu nhiên, thì trọng số kỳ vọng của lát cắt ít nhất là $(1 - 4 \varepsilon) \, \alpha_{\mathrm{GW}} \operatorname{opt}$. Với $\varepsilon = 10^{-4}$, số này lớn hơn $0.878 \operatorname{opt}$.
 :::
 
@@ -34,7 +34,7 @@ Việc sửa bài toán đối ngẫu còn đơn giản hơn. Nếu $\operatorna
 
 Các vectơ của @eq:sdpr-cut-program có thể có tới $n$ tọa độ. Các vectơ tốt nhất cho chu trình có năm đỉnh chỉ cần hai tọa độ.
 
-Hãy lấy một ví dụ. Một đồ thị có ba đỉnh và chỉ có cạnh 12, với trọng số 1. Bài toán quy hoạch muốn $v_1 = -v_2$, còn $v_3$ thì tự do. Lấy $v_1 = (1, 0)$, $v_2 = (-1, 0)$ và $v_3 = (0, 1)$. Bây giờ quay chậm $v_3$ đến $v_1$. Giá trị vẫn là 1, vì không cạnh nào thấy $v_3$. Khi $v_3$ đến $v_1$, mọi vectơ nằm trên một đường thẳng. Trong hình của các ma trận cỡ $3 \times 3$, ta đi dọc một đoạn thẳng gồm các nghiệm tối ưu đến đầu mút của nó, xem @fig:sdpr-rank.
+Hãy lấy một ví dụ. Một đồ thị có ba đỉnh và chỉ có cạnh 12, với trọng số 1. Bài toán quy hoạch muốn $v_1 = -v_2$, còn $v_3$ thì tự do. Lấy $v_1 = (1, 0)$, $v_2 = (-1, 0)$ và $v_3 = (0, 1)$. Bây giờ quay chậm $v_3$ đến $v_1$. Giá trị vẫn là 1, vì không cạnh nào chứa đỉnh 3. Khi $v_3$ đến $v_1$, mọi vectơ nằm trên một đường thẳng. Trong hình của các ma trận cỡ $3 \times 3$, ta đi dọc một đoạn thẳng gồm các nghiệm tối ưu đến đầu mút của nó, xem @fig:sdpr-rank.
 
 ::: figure fig:sdpr-rank {fig=c7-sdpr-rank width=0.95}
 (a) Lại là các ma trận cỡ $3 \times 3$. Với một đồ thị có cạnh duy nhất 12, mọi điểm của đoạn thẳng đậm có $x_{12} = -1$ là tối ưu. Điểm $X$ ở giữa có hạng 2, và đường đi theo mũi tên kết thúc tại một điểm cực biên có hạng 1. (b) Hạng $r$ lớn nhất có $r(r+1)/2 \le n$ (các bậc thang nét liền) nằm dưới đường cong nét đứt $\sqrt{2n}$. Với lát cắt lớn nhất trong một đồ thị có $n$ đỉnh, từng ấy chiều là đủ.
@@ -49,7 +49,7 @@ có một nghiệm tối ưu. Khi đó nó có một nghiệm tối ưu với h�
 ::: proof
 Lấy một nghiệm tối ưu $X$ có hạng $r$ nhỏ nhất. Giả sử $\frac{r(r+1)}{2} > m$. Theo @prop:sdpr-gram, ta có thể viết $X = V V^{\mathsf T}$ với một ma trận $V$ cỡ $n \times r$ có các hàng là các vectơ.
 
-*Một hướng.* Ta tìm một ma trận đối xứng $Z \neq 0$ cỡ $r \times r$ với $\langle V^{\mathsf T} A_k V , Z \rangle = 0$ với $k = 1, \dots, m$. Đây là $m$ phương trình tuyến tính cho $\frac{r(r+1)}{2}$ phần tử tự do của $Z$. Số ẩn nhiều hơn số phương trình, nên một $Z$ như vậy tồn tại. Nếu cần, hãy thay $Z$ bằng $-Z$ để $Z$ có một trị riêng âm.
+*Một hướng.* Ta tìm một ma trận đối xứng $Z \neq 0$ cỡ $r \times r$ sao cho $\langle V^{\mathsf T} A_k V , Z \rangle = 0$ với $k = 1, \dots, m$. Đây là $m$ phương trình tuyến tính cho $\frac{r(r+1)}{2}$ phần tử tự do của $Z$. Số ẩn nhiều hơn số phương trình, nên một $Z$ như vậy tồn tại. Nếu cần, hãy thay $Z$ bằng $-Z$ để $Z$ có một trị riêng âm.
 
 *Một đường đi.* Đặt $X(t) = V (I + tZ) V^{\mathsf T}$. Với mọi số thực $t$, ta có $\langle A_k, X(t) \rangle = \langle A_k, X \rangle + t \langle V^{\mathsf T} A_k V, Z \rangle = b_k$. Với $\lvert t \rvert$ nhỏ, ma trận $I + tZ$ xác định dương, nên $X(t) \succeq 0$ chấp nhận được với các $t$ dương nhỏ và với các $t$ âm gần 0. Giá trị $\langle C, X(t) \rangle = \langle C, X \rangle + t \, \langle V^{\mathsf T} C V, Z \rangle$ tuyến tính theo $t$, và nó lớn nhất tại $t = 0$ trong mọi $t$ gần 0 thuộc cả hai dấu. Vậy hệ số của $t$ bằng 0, và giá trị không bao giờ thay đổi.
 
@@ -58,7 +58,7 @@ Lấy một nghiệm tối ưu $X$ có hạng $r$ nhỏ nhất. Giả sử $\fra
 
 Một nghiệm tối ưu như trong định lý là một **nghiệm hạng thấp**. Với lát cắt lớn nhất, mỗi đỉnh có một phương trình $x_{ii} = 1$, nên $m = n$. Khi đó $r^2 < r(r + 1) \le 2n$, và các vectơ trong ít hơn $\sqrt{2n}$ chiều là đủ. Với $n = 100$, điều này là $r \le 13$. Với $n = 5$, nó là $r \le 2$, phù hợp với các vectơ trong mặt phẳng.
 
-Hạng 1 sẽ là một lát cắt, và định lý không hứa điều này. Với tam giác, không nghiệm tối ưu nào có hạng 1, vì $\frac94$ lớn hơn mọi lát cắt.
+Hạng 1 sẽ là một lát cắt, và định lý không bảo đảm điều này. Với tam giác, không nghiệm tối ưu nào có hạng 1, vì $\frac94$ lớn hơn mọi lát cắt.
 
 ::: check chk:sdpr-solve
 1. Một chương trình giải trả về các số gần bằng 1 trên đường chéo, và ma trận của nó có trị riêng nhỏ nhất $-10^{-3}$. Giá trị của nó là 50.02. Có phải 50.02 là một cận trên cho lát cắt lớn nhất không?

@@ -24,7 +24,7 @@ reviewed_by: ""
 ::: answer chk:sdpr-rounding
 1. Cả hai số là $\frac12$.
 2. Một phía có vectơ $e$ và phía kia có $-e$. Với xác suất 1, số $g \cdot e$ khác 0, và khi đó mặt phẳng tách hai phía. Mọi cạnh bị cắt.
-3. Mọi đỉnh ở cùng một phía, và lát cắt rỗng. Giá trị của nghiệm này là $Z = 0$, nên định lý hứa 0. Nghiệm này chấp nhận được nhưng nói chung không tối ưu.
+3. Mọi đỉnh ở cùng một phía, và lát cắt rỗng. Giá trị của nghiệm này là $Z = 0$, nên định lý chỉ bảo đảm số 0. Nghiệm này chấp nhận được nhưng nói chung không tối ưu.
 4. Với $\theta = 90^\circ$ và với $\theta = 180^\circ$. Theo bảng và @fig:sdpr-constant, mặt phẳng có số lớn hơn trước 90 độ, và bài toán quy hoạch có số lớn hơn giữa 90 và 180 độ.
 :::
 
@@ -105,7 +105,7 @@ Cực đại hóa tổng của $w$ nhân với vế phải trên mọi vectơ đ
 
 *Phần 2.* Với chu trình $1, 2, 3$, các số hạng có $v_0$ triệt tiêu. Giá trị là $\frac14 (3 - v_1 \cdot v_2 - v_2 \cdot v_3 - v_3 \cdot v_1)$, và theo @ex:sdpr-triangle nó nhiều nhất là $\frac14 (3 + \frac32) = \frac98$. Ba vectơ có góc 120 độ đạt được số này. Giá trị tối ưu là 1: một tập gồm một hoặc hai đỉnh có một cung đi ra khỏi nó.
 
-*Phần 3.* Lấy $v_0 = (1, 0, 0)$ và $v_i = (\frac12, \frac{\sqrt3}{2}, 0)$. Với $v_j = (-\frac12, a, b)$, ta cần $-\frac14 + \frac{\sqrt3}{2} a = -\frac12$, nên $a = -\frac{1}{2\sqrt3}$, và $b^2 = 1 - \frac14 - \frac1{12} = \frac23$. Bài toán quy hoạch tính $\frac14 (1 + \frac12 + \frac12 + \frac12) = \frac58$.
+*Phần 3.* Lấy $v_0 = (1, 0, 0)$ và $v_i = (\frac12, \frac{\sqrt3}{2}, 0)$. Với $v_j = (-\frac12, a, b)$, ta cần $-\frac14 + \frac{\sqrt3}{2} a = -\frac12$, nên $a = -\frac{1}{2\sqrt3}$, và $b^2 = 1 - \frac14 - \frac1{12} = \frac23$. Bài toán quy hoạch gán cho cung này giá trị $\frac14 (1 + \frac12 + \frac12 + \frac12) = \frac58$.
 
 Trong ba cặp của $v_0, v_i, v_j$, mặt phẳng không tách cặp nào hoặc tách hai cặp. Các góc là 60, 120 và 120 độ, nên các cặp bị tách với các xác suất $\frac13, \frac23, \frac23$. Cung được tính nếu $v_0, v_j$ và $v_i, v_j$ là hai cặp bị tách. Điều này có xác suất $\frac12 (\frac23 + \frac23 - \frac13) = \frac12$. Thương là $\frac12 : \frac58 = 0.8 < \alpha_{\mathrm{GW}}$. Vậy hằng số $\alpha_{\mathrm{GW}}$ không suy ra được theo từng số hạng. Chứng minh của @thm:sdpr-max-2sat không dùng được ở đây vì một hằng số âm: số hạng là một tổng của các số $\frac12 (1 \pm u \cdot v)$ với thừa số $\frac12$ và của hằng số $-\frac12$,
 $$ \frac{1 + v_0 \cdot v_i - v_0 \cdot v_j - v_i \cdot v_j}{4} = \frac12 \cdot \frac{1 + v_0 \cdot v_i}{2} + \frac12 \cdot \frac{1 - v_0 \cdot v_j}{2} + \frac12 \cdot \frac{1 - v_i \cdot v_j}{2} - \frac12 . $$
@@ -182,23 +182,23 @@ $$ \operatorname{sdp}(G, w) - \frac W2 \cdot 3 \sqrt{2/k} \ge \Bigl( 1 - 3 \sqrt
 *Phần 4.* Lấy $n$ vectơ bất kỳ $\hat u_1, \dots, \hat u_n$ trong $\mathbb{R}^k$, và đếm các mẫu dấu $(\operatorname{sign}(g \cdot \hat u_i))_{i \le n}$ của mọi $g$ mà không số nào trong các số này bằng 0. Gọi $f(n, k)$ là số mẫu lớn nhất trên mọi cách chọn các vectơ. Với $k = 1$ và với $n = 1$, nó nhiều nhất là 2. Giả sử $n, k \ge 2$. Mỗi mẫu của $n$ vectơ cho một mẫu của $n - 1$ vectơ đầu. Nếu một mẫu như vậy đến từ hai mẫu, thì có $g$ và $g'$ cho cùng các dấu trên $n - 1$ vectơ đầu và cho hai dấu khác nhau trên $\hat u_n$. Trên đoạn thẳng từ $g$ đến $g'$ có một điểm $z$ với $z \cdot \hat u_n = 0$, và nó vẫn cho cùng các dấu trên $n - 1$ vectơ đầu. Vậy mẫu này cũng đến từ các hình chiếu của những vectơ đó lên không gian $\{ z : z \cdot \hat u_n = 0 \}$ có số chiều $k - 1$. Có nhiều nhất $f(n - 1, k - 1)$ mẫu như vậy. Bằng quy nạp,
 $$ f(n, k) \le f(n - 1, k) + f(n - 1, k - 1) \le 2 (n-1)^{k-1} + 2 (n-1)^{k-2} = 2 n (n-1)^{k-2} \le 2 n^{k-1} . $$
 
-Để tìm các mẫu, hãy lấy lần lượt từng vectơ và giữ danh sách mọi mẫu của $j$ vectơ đầu. Với mỗi mẫu $\varepsilon$ trong danh sách và với mỗi dấu của vectơ tiếp theo, kiểm tra xem các bất đẳng thức $\varepsilon_i \, \hat u_i \cdot g \ge 1$ với $i \le j + 1$ có một nghiệm $g \in \mathbb{R}^k$ hay không. Nếu chúng có nghiệm, thì ta có thể dùng phần 3 và phần 4 của @thm:pldy-faces. Chúng cho một tập gồm nhiều nhất $k$ bất đẳng thức có tính chất này: nếu ta biến các bất đẳng thức trong tập thành phương trình, thì mọi nghiệm của các phương trình đó thỏa mãn các bất đẳng thức còn lại. Vậy ta thử mọi tập gồm nhiều nhất $k$ bất đẳng thức, giải các phương trình tuyến tính, và kiểm tra một nghiệm. Với $k$ cố định, đây là một số đa thức các hệ nhỏ cho mỗi ứng viên trong nhiều nhất $4 n^{k-1}$ ứng viên.
+Để tìm các mẫu, hãy lấy lần lượt từng vectơ và giữ danh sách mọi mẫu của $j$ vectơ đầu. Với mỗi mẫu $\varepsilon$ trong danh sách và với mỗi dấu của vectơ tiếp theo, kiểm tra xem các bất đẳng thức $\varepsilon_i \, \hat u_i \cdot g \ge 1$ với $i \le j + 1$ có một nghiệm $g \in \mathbb{R}^k$ hay không. Nếu chúng có nghiệm, thì ta có thể dùng phần 3 và phần 4 của @thm:pldy-faces. Chúng cho một tập gồm nhiều nhất $k$ bất đẳng thức có tính chất này: nếu ta biến các bất đẳng thức trong tập thành phương trình, thì mọi nghiệm của các phương trình đó thỏa mãn các bất đẳng thức còn lại. Vậy ta thử mọi tập gồm nhiều nhất $k$ bất đẳng thức, giải các phương trình tuyến tính, và kiểm tra một nghiệm. Với $k$ cố định, có nhiều nhất $4 n^{k-1}$ ứng viên, và với mỗi ứng viên, số hệ nhỏ cần giải bị chặn bởi một đa thức.
 
-*Phần 5.* Vì $\delta$ cố định, $k$ cố định. Ta có thể lấy $r \le n$. Giữa $kr$ và $2kr$ có một số nguyên tố, theo định đề Bertrand mà ta dùng không chứng minh. Vậy $p \le 2kn$. Thử cả $p^4$ cách chọn $a, b, c, d$ và giữ các vectơ $\hat u_i \in \mathbb{R}^k$ có giá trị lớn nhất, và giá trị này ít nhất là $(1 - \delta) \operatorname{sdp}(G, w)$. Theo @thm:sdpr-goemans-williamson, một mặt phẳng ngẫu nhiên cho các vectơ này cho trọng số kỳ vọng ít nhất là $\alpha_{\mathrm{GW}} (1 - \delta) \operatorname{sdp}(G, w)$. Với xác suất 1, nó không chứa $\hat u_i$ nào, nên lát cắt của nó nằm trong các cách chia của phần 4. Cách chia tốt nhất trong danh sách có ít nhất trọng số này.
+*Phần 5.* Vì $\delta$ cố định, $k$ cố định. Ta có thể lấy $r \le n$. Giữa $kr$ và $2kr$ có một số nguyên tố, theo định đề Bertrand, mà ta dùng nhưng không chứng minh. Vậy $p \le 2kn$. Thử cả $p^4$ cách chọn $a, b, c, d$ và giữ các vectơ $\hat u_i \in \mathbb{R}^k$ có giá trị lớn nhất, và giá trị này ít nhất là $(1 - \delta) \operatorname{sdp}(G, w)$. Theo @thm:sdpr-goemans-williamson, một mặt phẳng ngẫu nhiên cho các vectơ này cho trọng số kỳ vọng ít nhất là $\alpha_{\mathrm{GW}} (1 - \delta) \operatorname{sdp}(G, w)$. Với xác suất 1, nó không chứa $\hat u_i$ nào, nên lát cắt của nó nằm trong các cách chia của phần 4. Cách chia tốt nhất trong danh sách có ít nhất trọng số này.
 :::
 
 ::: solution exr:sdpr-clusters
-*Phần 1.* Đánh số các nhóm, và cho các bức ảnh trong nhóm $k$ vectơ đơn vị $e_k$. Khi đó $v_i \cdot v_j$ bằng 1 trong cùng một nhóm và bằng 0 trong trường hợp còn lại, nên các vectơ chấp nhận được, và bài toán quy hoạch tính đúng phần được.
+*Phần 1.* Đánh số các nhóm, và cho các bức ảnh trong nhóm $k$ vectơ đơn vị $e_k$. Khi đó $v_i \cdot v_j$ bằng 1 trong cùng một nhóm và bằng 0 trong trường hợp còn lại, nên các vectơ chấp nhận được, và giá trị của bài toán quy hoạch đúng bằng tổng lợi ích.
 
 *Phần 2.* Hai mặt phẳng độc lập, nên xác suất là $(1 - s)^2$ với $s = \frac\theta\pi$. Điều kiện $v_i \cdot v_j \ge 0$ nói rằng $0 \le s \le \frac12$.
 
-*Phần 3.* Phần được kỳ vọng của cặp này là $p_{ij} (1 - s)^2 + m_{ij} (2s - s^2)$, và bài toán quy hoạch tính $p_{ij} \cos \pi s + m_{ij} (1 - \cos \pi s)$. Vậy với $0 \le s \le \frac12$ ta cần
+*Phần 3.* Lợi ích kỳ vọng của cặp này là $p_{ij} (1 - s)^2 + m_{ij} (2s - s^2)$, và bài toán quy hoạch gán cho cặp này giá trị $p_{ij} \cos \pi s + m_{ij} (1 - \cos \pi s)$. Vậy với $0 \le s \le \frac12$ ta cần
 $$ (1 - s)^2 \ge \tfrac34 \cos \pi s \qquad \text{và} \qquad 2s - s^2 \ge \tfrac34 (1 - \cos \pi s) . $$
 Với bất đẳng thức thứ nhất, đặt $f(s) = (1 - s)^2 - \frac34 \cos \pi s$. Đạo hàm bậc hai $2 + \frac34 \pi^2 \cos \pi s$ là dương, nên $f$ lồi và nằm phía trên mỗi tiếp tuyến của nó. Tại $s_0 = 0.23$, ta có $f(s_0) = 0.0303\ldots$ và $f'(s_0) = 0.018\ldots$ Vậy $f(s) \ge 0.030 - 0.019 \cdot 0.23 > 0$ với $0 \le s \le s_0$, và $f(s) \ge 0.030$ với $s$ lớn hơn.
 
 Với bất đẳng thức thứ hai, đặt $h(s) = 2s - s^2 - \frac34 + \frac34 \cos \pi s$. Đạo hàm bậc hai $-2 - \frac34 \pi^2 \cos \pi s$ là âm, nên $h$ lõm. Vì $h(0) = 0$ và $h(\frac12) = 1 - \frac14 - \frac34 = 0$, nó ít nhất là 0 ở giữa hai điểm này.
 
-Nhân với $p_{ij}$ và $m_{ij}$ rồi cộng trên mọi cặp. Phần được kỳ vọng ít nhất bằng $\frac34$ giá trị của bài toán quy hoạch, nên cũng ít nhất bằng $\frac34$ phần được tốt nhất có thể.
+Nhân với $p_{ij}$ và $m_{ij}$ rồi cộng trên mọi cặp. Lợi ích kỳ vọng ít nhất bằng $\frac34$ giá trị của bài toán quy hoạch, nên cũng ít nhất bằng $\frac34$ lợi ích lớn nhất có thể.
 :::
 
 ::: solution exr:sdpr-clebsch
@@ -208,7 +208,7 @@ Với $\lvert a \rvert = 0, 1, 2, 3, 4$, số này là $0, 4, 4, 8, 8$. Hai vect
 
 *Phần 2.* Với hai từ $x$ và $y$, hoán vị cộng $x + y$ theo môđun 2 vào mỗi từ giữ nguyên các cạnh và đưa $x$ đến $y$. Theo @prop:sdpr-eigenvalue-bound, giá trị là $\frac{16 \cdot 8}{4} = 32$. Đồ thị có $\frac{16 \cdot 5}{2} = 40$ cạnh. Đặt các từ có một số chẵn các số 1 ở một phía. Khi đó cả 32 cạnh thay đổi một bit bị cắt. Vậy lát cắt lớn nhất có 32 cạnh, và bài toán quy hoạch chính xác.
 
-*Phần 3.* Mọi góc là $\arccos(-\frac35) = 126.86\ldots$ độ, nên mặt phẳng tách mỗi cạnh với xác suất $0.7048\ldots$ Lát cắt kỳ vọng là $40 \cdot 0.7048\ldots = 28.19\ldots$, tức là 88.1 phần trăm của 32. Lát cắt lớn nhất là một nghiệm tối ưu khác, có các vectơ trong một chiều, và mặt phẳng ngẫu nhiên giữ nguyên nó. Vậy kết quả làm tròn phụ thuộc vào nghiệm tối ưu mà chương trình giải tìm được.
+*Phần 3.* Mọi góc là $\arccos(-\frac35) = 126.86\ldots$ độ, nên mặt phẳng tách mỗi cạnh với xác suất $0.7048\ldots$ Số cạnh kỳ vọng của lát cắt là $40 \cdot 0.7048\ldots = 28.19\ldots$, tức là 88.1 phần trăm của 32. Lát cắt lớn nhất là một nghiệm tối ưu khác, có các vectơ trong một chiều, và mặt phẳng ngẫu nhiên giữ nguyên nó. Vậy kết quả làm tròn phụ thuộc vào nghiệm tối ưu mà chương trình giải tìm được.
 :::
 
 ::: solution exr:sdpr-two-over-pi
