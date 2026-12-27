@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-layr-single.py in Vietnamese.
+alt:
+  n24-layr-single: "Hai đồ thị trên đường thẳng từ -3.6 đến 3.6. Bên trái: thế vị liên tục. Thế vị âm và tăng đến một điểm gãy tại x = -2, sau đó tăng chậm hơn đến một cực đại ở gần x = 1.6, và có một điểm gãy tại x = 2, rồi giảm nhanh. Bên phải: đạo hàm. Đạo hàm tăng đến khoảng 0.9 tại x = -2, nhảy xuống 0.5 đơn vị tại đó, giảm chậm ở bên trong elip đến khoảng -0.1, nhảy xuống 1.5 đơn vị, đến -1.6 tại x = 2, rồi lại tăng ở bên ngoài. Các vòng tròn nhỏ rỗng đánh dấu các giới hạn."
