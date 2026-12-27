@@ -1,0 +1,9 @@
+title: "Định lý Deligne về phạm trù tensor trong đặc số không"
+budget: 31
+concepts: [schur-functor, moderate-growth, affine-super-group-scheme, deligne-category, tensor-ideal, negligible-morphism, semisimplification, verlinde-category]
+figures: [f14-dlgn-cycles, f14-dlgn-contents, f14-dlgn-hook-shape, f14-dlgn-growth, f14-dlgn-partitions, f14-dlgn-ranks, f14-dlgn-jordan]
+sources: [deligne2002, deligne2007, deligne1990, etingof2015, comesostrik2011, berelleregev1987, okounkovvershik1996, barrettwestbury1999, etingofostrik2021, ostrik2020, bensonetingofostrik2023, coulembieretingofostrik2023, openai2026verlinde, mathlib2026]
+source: content/F14-monoidal-categories/12-deligne-theorem/chapter.yaml
+source_hash: "4c0d384a"
+translator: agent
+reviewed_by: ""

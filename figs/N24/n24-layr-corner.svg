@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.88pt" height="166.1pt" viewBox="0 0 364.88 166.1">
 <!-- figure n24-layr-corner from figs/N24/n24-layr-corner.py, function corner; fig:layr-corner -->
-<metadata id="m3-figure">{"name": "n24-layr-corner", "source": "figs/N24/n24-layr-corner.py", "function": "corner", "labels": ["fig:layr-corner"], "sha256": "79a3d2e9c521f102a09c4c20bcd676124a6758afb600f4706892f97c4ae2424c", "alt": "Left: a square with the corner 0 at the lower left. A dot x is on the lower side near the corner. Two segments go from x to the two ends of the left side, and the angle between them is marked. A dot y is on the left side. Right: three falling curves over v from 0 to 1. For u = 0.4 the curve starts at 0.4 and falls slowly. For u = 0.2 it starts at 0.8. For u = 0.1 it starts at 1.6 and falls fast."}</metadata>
+<metadata id="m3-figure">{"name": "n24-layr-corner", "source": "figs/N24/n24-layr-corner.py", "function": "corner", "labels": ["fig:layr-corner"], "sha256": "c980fbc46787d4b65063bd71881391e970594cbe6f27cefb4290361ac72b20da", "alt": "Left: a square with the corner 0 at the lower left. A dot x is on the lower side near the corner. A segment goes from x to the upper end of the left side, and the angle between it and the lower side is marked. A dot y is on the left side. Right: three falling curves over v from 0 to 1. For u = 0.4 the curve starts at 0.4 and falls slowly. For u = 0.2 it starts at 0.8. For u = 0.1 it starts at 1.6 and falls fast."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

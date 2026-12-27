@@ -7385,3 +7385,104 @@
   home: C7/07-total-unimodularity/09-tuni-computing
   prerequisites: [branch-and-bound, cutting-plane-method]
   mathlib: none
+# C7 Chapter 8 Matroid optimization and matroid intersection
+- id: matroid-rank-function
+  term:
+    en: rank function of a matroid
+    vi: hàm hạng của matroid
+  forms:
+    en: [rank functions of matroids]
+    vi: [các hàm hạng của matroid]
+  home: C7/08-matroids/02-mati-rank
+  prerequisites: [matroid]
+  mathlib: Matroid.eRk
+- id: matroid-circuit
+  term:
+    en: circuit of a matroid
+    vi: mạch của matroid
+  forms:
+    en: [circuits of a matroid]
+    vi: [các mạch của matroid]
+  home: C7/08-matroids/02-mati-rank
+  prerequisites: [matroid]
+  mathlib: Matroid.IsCircuit
+- id: partition-matroid
+  term:
+    en: partition matroid
+    vi: matroid phân hoạch
+  forms:
+    en: [partition matroids]
+    vi: [các matroid phân hoạch]
+  home: C7/08-matroids/02-mati-rank
+  prerequisites: [matroid]
+  mathlib: none
+- id: dual-matroid
+  term:
+    en: dual matroid
+    vi: matroid đối ngẫu
+  forms:
+    en: [dual matroids]
+    vi: [các matroid đối ngẫu]
+  home: C7/08-matroids/03-mati-dual
+  prerequisites: [matroid-base, matroid-rank-function]
+  mathlib: Matroid.dual
+- id: matroid-minor
+  term:
+    en: minor of a matroid
+    vi: minor của matroid
+  forms:
+    en: [minors of a matroid]
+    vi: [các minor của matroid]
+  home: C7/08-matroids/03-mati-dual
+  prerequisites: [matroid-rank-function]
+  mathlib: Matroid.IsMinor
+- id: matroid-polytope
+  term:
+    en: matroid polytope
+    vi: đa diện matroid
+  forms:
+    en: [matroid polytopes]
+    vi: [các đa diện matroid]
+  home: C7/08-matroids/04-mati-polytope
+  prerequisites: [matroid-rank-function, total-dual-integrality]
+  mathlib: none
+- id: matroid-intersection
+  term:
+    en: matroid intersection
+    vi: giao của hai matroid
+  forms:
+    en: []
+    vi: []
+  home: C7/08-matroids/05-mati-intersection
+  prerequisites: [matroid-rank-function, matroid-minor]
+  mathlib: none
+- id: matroid-union
+  term:
+    en: matroid union
+    vi: hợp của các matroid
+  forms:
+    en: [matroid unions]
+    vi: []
+  home: C7/08-matroids/07-mati-union
+  prerequisites: [matroid-intersection, partition-matroid]
+  mathlib: none
+- id: arboricity
+  term:
+    en: arboricity
+    vi: số rừng phủ
+  forms:
+    en: [arboricities]
+    vi: []
+  home: C7/08-matroids/07-mati-union
+  prerequisites: [forest, matroid-union]
+  mathlib: none
+- id: weight-splitting
+  term:
+    en: weight splitting
+    vi: phép tách trọng số
+  forms:
+    en: [weight splittings]
+    vi: [các phép tách trọng số]
+  home: C7/08-matroids/08-mati-weighted
+  prerequisites: [matroid-intersection, matroid-base]
+  mathlib: none

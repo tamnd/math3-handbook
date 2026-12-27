@@ -1,0 +1,13 @@
+key: borodinokounkov2000
+type: article
+authors: [Alexei Borodin, Andrei Okounkov]
+title: A Fredholm determinant formula for Toeplitz determinants
+journal: Integral Equations and Operator Theory
+volume: 37
+number: 4
+year: 2000
+pages: 386-396
+doi: 10.1007/bf01192827
+arxiv: math/9907165
+open: true
+note: Gives the exact quotient of a Toeplitz determinant and its limit form as a Fredholm determinant on the indices from n on.

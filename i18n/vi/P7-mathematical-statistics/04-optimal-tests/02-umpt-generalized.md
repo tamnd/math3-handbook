@@ -1,7 +1,7 @@
 ---
 title: "Bổ đề với nhiều điều kiện"
 source: content/P7-mathematical-statistics/04-optimal-tests/02-umpt-generalized.md
-source_hash: "70a6dc85"
+source_hash: "6b3fb88d"
 translator: agent
 reviewed_by: ""
 ---

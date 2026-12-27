@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-mrep-malliavin.py in Vietnamese.
+alt:
+  p6-mrep-malliavin: "Hai khung trên khoảng thời gian từ 0 đến 1. Khung thứ nhất vẽ một đường ngang nét đứt ở khoảng 3.9, là đạo hàm 3 B 1 bình phương, và một đường gồ ghề, là hàm dưới dấu tích phân 3 nhân (B bình phương cộng 1 trừ t), bắt đầu ở 3, xuống dưới 1, lên khoảng 5.3 và kết thúc trên đường nét đứt; chín chấm, là các trung bình có điều kiện mô phỏng tại t = 0.1 đến 0.9, nằm trên đường gồ ghề này. Khung thứ hai vẽ hai đường gồ ghề gần như trùng nhau, là martingale B lập phương cộng 3 (1 trừ t) B và các tổng riêng của tích phân, nét đứt, cả hai đi từ 0. Chúng xuống dưới -2.5 gần t = 0.37, lên quá 2 gần t = 0.97 và kết thúc gần 1.5 ở nhãn F."

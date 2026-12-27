@@ -2,7 +2,7 @@
 title: Prices for the hard conditions
 ---
 
-Suppose that the five things of Section 7.7 also need time: $2, 3, 2, 3, 6$ hours, and there are 7 hours. Now there are two conditions, and the table for one knapsack no longer works. What if we *sell* the hours? Each hour that we use costs $\lambda$, and we get $\lambda$ for each of the 7 hours that we do not use. Then we have a knapsack problem with one condition again, but with other values. For $\lambda = 1$ the best choice is the things 1 and 5: their value is 77, they use 8 hours, and $77 + 1 \cdot (7 - 8) = 76$. A set that keeps the time limit gets at least its own value from this game. So 76 is an upper bound for the problem with both conditions.
+Suppose that the five things of Section 7.7 also need time: $2, 3, 2, 3, 6$ hours, and there are 7 hours. Now there are two conditions, and the table for one knapsack no longer works. What if we *sell* the hours? We get $\lambda$ for each of the 7 hours that we do not use, and each hour beyond the 7 costs $\lambda$. Then we have a knapsack problem with one condition again, but with other values. For $\lambda = 1$ the best choice is the things 1 and 5: their value is 77, they use 8 hours, and $77 + 1 \cdot (7 - 8) = 76$. A set that keeps the time limit gets at least its own value from this game. So 76 is an upper bound for the problem with both conditions.
 
 ## The relaxation
 
