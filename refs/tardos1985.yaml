@@ -1,0 +1,12 @@
+key: tardos1985
+type: article
+authors: [Éva Tardos]
+title: A strongly polynomial minimum cost circulation algorithm
+journal: Combinatorica
+volume: 5
+number: 3
+year: 1985
+pages: 247-255
+doi: 10.1007/BF02579369
+open: false
+note: Gives a strongly polynomial algorithm for circulations of minimum cost.

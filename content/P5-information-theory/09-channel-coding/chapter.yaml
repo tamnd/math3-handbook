@@ -1,0 +1,5 @@
+title: Shannon's channel coding theorem and source-channel separation
+budget: 38
+concepts: [jointly-typical-sequences, random-coding, expurgation-code, information-density, channel-dispersion, random-coding-exponent, channel-polarization, source-channel-separation]
+figures: [p5-ccth-repetition, p5-ccth-joint, p5-ccth-codebook, p5-ccth-density, p5-ccth-speed, p5-ccth-exponent, p5-ccth-polar-step, p5-ccth-polar, p5-ccth-separation]
+sources: [coverthomas2006, polyanskiywu2025, shannon1948, shannon1957, feinstein1954, elias1957, gallager1965, shannongallagerberlekamp1967, bargmcgregor2005, covergamalsalehi1980, hayashi2009, polyanskiy2010, arikan2009, arikantelatar2009, abbesandon2023, etsi2018, mathlib2026]

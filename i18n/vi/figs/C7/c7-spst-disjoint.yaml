@@ -1,0 +1,5 @@
+# The labels of figs/C7/c7-spst-disjoint.py in Vietnamese.
+'(a)~two arborescences': '(a)~hai cây có hướng từ gốc'
+'(b)~sets with two entering arcs': '(b)~các tập có hai cung đi vào'
+alt:
+  c7-spst-disjoint: 'Hai hình vẽ một đồ thị có hướng có r ở bên trái, 1 ở trên, 2 ở dưới và 3 ở bên phải. (a) Các cung r đến 1, 1 đến 2 và 1 đến 3 là nét liền, còn các cung r đến 2, 2 đến 1 và 2 đến 3 là nét đứt. (b) Mọi cung đều mảnh. Các đường cong khép kín bao quanh 1, quanh 2, quanh 3, quanh 1 và 2 cùng nhau, và quanh 1, 2 và 3 cùng nhau.'

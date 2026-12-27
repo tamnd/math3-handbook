@@ -1,7 +1,7 @@
 ---
 title: Vì sao cần tính điều kiện
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/01-cond-opening.md
-source_hash: "209433ae"
+source_hash: "96108553"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Nghiệm của $Ax = b$ là $x_2 = (b_2 - b_1)/\delta$ và $x_1 = b_1 - x_2$. V�
 
 Máy tính thậm chí không lưu được bài toán này một cách chính xác. Trong độ chính xác kép, phần tử $1 + 10^{-10}$ được làm tròn với sai số tương đối tới $u = 2^{-53} \approx 1.1 \cdot 10^{-16}$. Theo định lý nhiễu của A2 (@thm:man-perturbation), riêng việc làm tròn này đã có thể làm $x$ thay đổi một lượng tương đối gần $\kappa_\infty(A) \, u \approx 4.4 \cdot 10^{-6}$. Vậy không phương pháp nào có thể hứa hẹn nhiều hơn năm hay sáu chữ số đúng cho hệ này. Một phương pháp cho năm chữ số đã làm xong việc của nó. Một phương pháp không cho chữ số nào là đã thất bại, và số điều kiện cho phép ta phân biệt hai trường hợp đó.
 
-Đây là cách dùng chính của tính điều kiện trong cuốn sách này. Mỗi chương sau chứng minh rằng một thuật toán là ổn định ngược: nó tính đáp số chính xác của một bài toán có dữ liệu bị thay đổi vài đơn vị $u$. Khi đó số điều kiện biến sai số ngược thành một cận cho sai số của đáp số:
+Đây là cách dùng chính của tính điều kiện trong cuốn sách này. Nhiều chương sau chứng minh rằng một thuật toán là ổn định ngược: nó tính đáp số chính xác của một bài toán có dữ liệu bị thay đổi vài đơn vị $u$. Khi đó số điều kiện biến sai số ngược thành một cận cho sai số của đáp số:
 $$ \text{sai số thuận} \lesssim \text{số điều kiện} \times \text{sai số ngược} . $$ {#eq:cond-rule-of-thumb}
 C1 đã phát biểu quy tắc này cho hàm một biến (@def:flp-condition-number). Ở đây ta làm cho nó chính xác với hệ tuyến tính, với tích và với nghịch đảo. Chương 6 làm điều tương tự cho trị riêng.
 

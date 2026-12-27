@@ -63,7 +63,7 @@ Is $\omega$ exact on $S^2$? If $\omega = d\eta$, then Stokes's theorem of Chapte
 
 ## The Poincaré lemma {#sec:dfm-closed-exact-link-n2 link=N2}
 
-On a star-shaped open set of $\mathbb{R}^n$, each closed $k$-form with $k \ge 1$ is exact (@thm:poincare-lemma-forms). N2 proved this with a cone operator $K$ that integrates along the rays from the centre. Since each point of a manifold has a chart onto a ball, a closed form on $M$ is exact near each point. The obstruction to exactness on all of $M$ is global, as the angle form and the area form show. Gluing local primitives fails in those examples because the primitives differ by closed forms on the overlaps, which need not be exact. For the forms of N2, see [[closed-form|closed forms]] and [[exact-form|exact forms]].
+On a star-shaped open set of $\mathbb{R}^n$, each closed $k$-form with $k \ge 1$ is exact (@thm:poincare-lemma-forms). N2 states this with a cone operator $K$ that integrates along the rays from the centre, and it proves the case $k = 1$. Chapter 10 proves it for each $k$ (@thm:drc-poincare-lemma). Since each point of a manifold has a chart onto a ball, a closed form on $M$ is exact near each point. The obstruction to exactness on all of $M$ is global, as the angle form and the area form show. Gluing local primitives fails in those examples because the primitives differ by closed forms on the overlaps, which need not be exact. For the forms of N2, see [[closed-form|closed forms]] and [[exact-form|exact forms]].
 
 ::: check chk:dfm-closed-exact
 1. Is $\eta = x \, dy - y \, dx$ closed on $\mathbb{R}^2$? Is its pullback to $S^1$ exact?

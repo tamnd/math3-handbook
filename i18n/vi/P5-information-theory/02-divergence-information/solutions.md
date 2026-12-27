@@ -157,7 +157,7 @@ Khi biết $U$, bit $X$ có các xác suất $\frac12 \pm \delta$, còn $Y$ có 
 ::: solution exr:mutu-tree
 Đặt $\eta = (1 - 2p)^2$. Mọi bit của cây đều cân đối, theo quy nạp theo độ sâu.
 
-1. Đặt $S' = S + N$ modulo $2$, với nhiễu $N$ độc lập với $S$. Với mọi $s', z$ ta có $\mathbb{P}(S' = s', N = z) = \mathbb{P}(S = s' + z) \, \mathbb{P}(N = z) = \frac12 \mathbb{P}(N = z)$, trong đó $s' + z$ lấy modulo $2$. Vậy $N$ độc lập với $S'$, và $S = S' + N$ là một bản sao có nhiễu của $S'$. Các bit của $L'$ được tạo ra từ $S'$ và từ các nhiễu nằm dưới nút con. Các nhiễu này độc lập với $(S', N)$, nên $N$ độc lập với $(S', L')$. Do đó $L' \to S' \to S$, trong đó bước thứ hai là kênh đối xứng nhị phân. @thm:mutu-contraction với $U = L'$, $X = S'$ và $Y = S$ cho $I(S; L') \le \eta \, I(S'; L')$.
+1. Đặt $S' = S + N$ modulo $2$, với nhiễu $N$ độc lập với $S$. Với mọi $s', z$ ta có $\mathbb{P}(S' = s', N = z) = \mathbb{P}(S = s' + z) \, \mathbb{P}(N = z) = \frac12 \mathbb{P}(N = z)$, trong đó $s' + z$ lấy modulo $2$. Vậy $N$ độc lập với $S'$, và $S = S' + N$ là một bản sao có nhiễu của $S'$. Các bit của $L'$ được tạo ra từ $S'$ và từ các nhiễu nằm dưới nút con. Các nhiễu này độc lập với $(S', N)$, nên $N$ độc lập với $(S', L')$. Do đó $L' \to S' \to S$, trong đó bước thứ hai là kênh nhị phân đối xứng. @thm:mutu-contraction với $U = L'$, $X = S'$ và $Y = S$ cho $I(S; L') \le \eta \, I(S'; L')$.
 
 2. Gọi $L^{(1)}, \ldots, L^{(b)}$ là các phần của $L_n$ nằm dưới $b$ nút con. Khi biết $S$, các phần này độc lập. Vậy
 $$ I(S; L_n) = H(L_n) - H(L_n \mid S) \le \sum_{i=1}^b H(L^{(i)}) - \sum_{i=1}^b H(L^{(i)} \mid S) = \sum_{i=1}^b I(S; L^{(i)}) , $$

@@ -14,7 +14,7 @@ Did you know? Euclid moves a triangle in Proposition 4 of Book I, but in most ot
 
 ## Where this leads
 
-Chapter 5 calls two shapes congruent when a rigid motion takes one onto the other. The equal sides and equal angles of congruent triangles then come from @prop:mov-basic. Chapter 6 adds a move that is not rigid, the enlargement from a point, which keeps angles and changes all lengths in one ratio. In S14 the quarter turn $(x, y) \mapsto (-y, x)$ of @prop:mov-quarter-turn gives the test for perpendicular lines. S16 proves the basic fact of this chapter from axioms. In S23 a slide becomes the addition of a vector, and the moves of the plane become the first examples of groups.
+Chapter 5 calls two shapes congruent when a rigid motion takes one onto the other. The equal sides and equal angles of congruent triangles then come from @prop:mov-basic. Chapter 6 adds a move that is not rigid, the enlargement from a point, which keeps angles and changes all lengths in one ratio. In S14 the quarter turn $(x, y) \mapsto (-y, x)$ of @prop:mov-quarter-turn gives the test for perpendicular lines. S16 does not use moves: it takes the SAS test for congruent triangles as an axiom in place of the basic fact of this chapter. In S23 a slide becomes the addition of a vector, and the moves of the plane become the first examples of groups.
 
 ## Other books
 

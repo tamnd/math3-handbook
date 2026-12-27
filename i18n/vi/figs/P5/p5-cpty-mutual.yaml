@@ -1,0 +1,6 @@
+# The labels of figs/P5/p5-cpty-mutual.py in Vietnamese.
+'$\text{symmetric, } 0.531$': '$\text{đối xứng, } 0.531$'
+'$\text{erasure, } 0.4$': '$\text{xóa, } 0.4$'
+'$\text{Z, } 0.322$': '$\text{Z, } 0.322$'
+alt:
+  p5-cpty-mutual: "Ba đường cong lõm theo xác suất p từ 0 đến 1, cả ba đều bằng 0 ở hai đầu. Đường cong có đỉnh cao nhất là của kênh nhị phân đối xứng, với một chấm tại p = 0.5 và độ cao 0.531. Đỉnh của kênh xóa thấp hơn, với một chấm tại p = 0.5 và độ cao 0.4. Đường cong nét đứt của kênh Z có chấm tại p = 0.4 với độ cao 0.322, và lệch về bên trái."

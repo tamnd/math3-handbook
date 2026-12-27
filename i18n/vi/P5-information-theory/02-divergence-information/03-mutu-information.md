@@ -50,7 +50,7 @@ Ta có thể kiểm tra kết quả này từ phía kia. Với $S = 0$ hoặc $S
 :::
 
 ::: example ex:mutu-noisy-bit (Một bản sao có nhiễu của một bit)
-Cho $X$ là một bit với $\mathbb{P}(X = 1) = a$, và cho $Y$ là đầu ra của kênh đối xứng nhị phân với nhiễu $p$. Khi biết $X$, phân phối của $Y$ có entropy $h(p)$ với cả hai đầu vào. Đầu ra bằng $1$ với xác suất $a * p$. Vậy
+Cho $X$ là một bit với $\mathbb{P}(X = 1) = a$, và cho $Y$ là đầu ra của kênh nhị phân đối xứng với nhiễu $p$. Khi biết $X$, phân phối của $Y$ có entropy $h(p)$ với cả hai đầu vào. Đầu ra bằng $1$ với xác suất $a * p$. Vậy
 $$ I(X; Y) = h(a * p) - h(p) . $$ {#eq:mutu-noisy-bit}
 Với $p = 0.1$, giá trị này là $1 - 0.469 = 0.531$ cho một bit cân đối, và là $h(0.18) - h(0.1) = 0.211$ cho $a = 0.1$.
 :::

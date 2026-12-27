@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-cpty-curves.py in Vietnamese.
+alt:
+  p5-cpty-curves: "Hai đồ thị trên các số từ 0 đến 1. Dung lượng của kênh xóa là một đoạn thẳng giảm từ 1 xuống 0. Dung lượng của kênh đối xứng là một đường cong giảm dốc từ 1 xuống 0 tại một nửa rồi lại tăng lên 1. Tại 0.11 có một chấm ở độ cao 0.5 trên đường cong và một chấm ở độ cao 0.89 trên đoạn thẳng."

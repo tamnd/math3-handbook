@@ -5030,6 +5030,17 @@ Words that need a choice:
 | term (of a DNF); disjunctive normal form; hit (of a sample) | số hạng; dạng chuẩn tuyển; lần trúng |
 | cycle cover; variable graph, clause graph; true cycle, false cycle | phủ chu trình; đồ thị của biến, đồ thị của mệnh đề tuyển; chu trình đúng, chu trình sai |
 | random equation; approximate counting, exact counting | phương trình ngẫu nhiên; đếm gần đúng, đếm chính xác |
+| path (of a coin or a circuit, Chapter 8); end (of a path); to cancel | đường đi; điểm cuối; triệt tiêu. Nhánh stays for a run of a nondeterministic machine |
+| quantum coin; product state; entangled | đồng xu lượng tử; trạng thái tích; vướng víu |
+| Hadamard gate; Toffoli gate; controlled NOT; Pauli gates | cổng Hadamard; cổng Toffoli; cổng NOT có điều khiển; các cổng Pauli |
+| controlled sign; sign question | cổng đổi dấu có điều khiển; câu hỏi đổi dấu |
+| work qubit; output qubit; target (of a gate) | qubit làm việc; qubit đầu ra; đích |
+| garbage; to compute backwards; to clear (work qubits); reversible computation | rác; tính ngược lại; xóa; tính toán khả nghịch |
+| reflection at the mean; marked place; mark | phép phản xạ qua giá trị trung bình; vị trí được đánh dấu; dấu |
+| hybrid (state of the proof of Bennett and others) | trạng thái lai |
+| hidden word; promise (in Simon's problem); birthday problem | từ ẩn; lời hứa; bài toán ngày sinh |
+| holds with every oracle; advantage; quasi-polynomial size | đúng với mọi lời sấm; lợi thế; cỡ tựa đa thức |
+| orthogonal matrix; unit matrix; scalar product; pure tensor; Kronecker product | ma trận trực giao; ma trận đơn vị; tích vô hướng; tensor thuần; tích Kronecker, as in A2 |
 
 Terms that the plan homes, by chapter:
 
@@ -5266,6 +5277,11 @@ Words that need a choice:
 | shift; carry; register; doubling (of the width) | phép dịch; số nhớ; thanh ghi; lần nhân đôi |
 | dot and dash (of the Morse code); pause | dấu chấm và dấu gạch; khoảng nghỉ |
 | law of the counts; arithmetic coder; test of a package | phân phối của các số đếm; bộ mã hóa số học; phép kiểm thử |
+| best input law; test (for a best law); gain (of a step); stopping rule | phân phối đầu vào tốt nhất; phép kiểm tra; mức giảm; quy tắc dừng |
+| binary symmetric channel; erasure channel; Z channel | kênh nhị phân đối xứng, as in D5; kênh xóa; kênh Z |
+| product channel; channels in parallel; choice between two channels (sum) | kênh tích; các kênh song song; lựa chọn giữa hai kênh (tổng) |
+| without feedback; to be confused (two letters) | không có phản hồi; có thể nhầm lẫn với nhau |
+| mixture; to hedge; semidefinite program | hỗn hợp; phòng xa; quy hoạch nửa xác định |
 
 Terms that the plan homes, by chapter:
 
@@ -5288,7 +5304,7 @@ Terms that the plan homes, by chapter:
 | 6 | universal code; regret of a code | mã phổ dụng; độ hối tiếc của một mã |
 | 6 | Krichevsky-Trofimov estimator; Lempel-Ziv parsing | ước lượng Krichevsky-Trofimov; phép tách Lempel-Ziv |
 | 7 | discrete memoryless channel; channel capacity; Z-channel; symmetric channel | kênh rời rạc không nhớ; dung lượng của kênh; kênh Z; kênh đối xứng |
-| 7 | Blahut-Arimoto algorithm; zero-error capacity; redundancy-capacity theorem | thuật toán Blahut-Arimoto; dung lượng với sai số không; định lý độ dư thừa và dung lượng |
+| 7 | Blahut-Arimoto algorithm; zero-error capacity; redundancy-capacity theorem | thuật toán Blahut-Arimoto; dung lượng không sai số; định lý độ dư thừa và dung lượng |
 | 8 | Fano's inequality; Fano's method; channel code; maximal error of a code | bất đẳng thức Fano; phương pháp Fano; mã cho kênh; sai số lớn nhất của một mã |
 | 8 | achievable rate; weak converse; strong converse; feedback code | tốc độ đạt được; phần đảo yếu; phần đảo mạnh; mã có phản hồi |
 | 9 | jointly typical sequences; random coding; expurgation of a code | các dãy điển hình đồng thời; mã hóa ngẫu nhiên; phép loại bỏ từ mã xấu (expurgation) |
@@ -5380,6 +5396,11 @@ Words that need a choice:
 | restricted maximum likelihood (REML) | hợp lý cực đại hạn chế, with the English at its first use; waits for a native reader (#2560) |
 | shape; scale; trigamma function; jackknife | tham số hình dạng; tham số tỉ lệ; hàm trigamma; phương pháp jackknife |
 | draws (of a simulation); log-density | giá trị rút; lôgarit của mật độ |
+| atom; share (of a sample); block; overlap (of two densities) | nguyên tử; tỉ lệ; đoạn; phần chung |
+| cut; window (of accepted values); draw at the cut | ngưỡng; cửa sổ; rút thăm. Rút thăm is the random choice of the test at its cut |
+| quantile function; failure rate; control batch | hàm phân vị; tần suất hỏng; đối chứng |
+| orbit; almost invariant; amenable group | quỹ đạo; hầu bất biến; nhóm amenable, which has no firm Vietnamese word (#2560) |
+| Pratt's identity; reflection; affine function | đồng nhất thức Pratt; phép phản xạ; hàm afin |
 
 Terms that the plan homes, by chapter:
 
@@ -5875,6 +5896,10 @@ Words that the chapters added:
 | 2 | mapping torus; foot point (of a covector); handle | xuyến ánh xạ; điểm gốc; quai |
 | 2 | symplectomorphic to; continued by 0 | vi phôi symplectic với; được mở rộng bằng 0 |
 | 2 | total area; total volume | tổng diện tích; tổng thể tích |
+| 3 | Casimir function; bivector; symplectic leaf | hàm Casimir; song vectơ; lá symplectic |
+| 3 | Weinstein's splitting theorem; flux conjecture; Alexander trick | định lý tách Weinstein; giả thuyết thông lượng; thủ thuật Alexander |
+| 3 | regular level; swept area; last map (of a flow); proper map | mức chính quy; diện tích quét được; ánh xạ cuối; ánh xạ riêng |
+| 3 | Dehn twist; implicit midpoint rule; ring | phép xoắn Dehn; công thức trung điểm ẩn; hình vành khăn |
 
 Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
 
@@ -5940,7 +5965,29 @@ Words from the pages of Chapters 1 and 2, for the later chapters:
 | preprint; refereed; claim | bản thảo; đã qua bình duyệt; tuyên bố |
 | weight; limit (of a knapsack) | trọng lượng, as in D12; giới hạn. Trọng số is the weight of an edge or of an element |
 
-Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính.
+Words from the pages of Chapter 3, for the later chapters:
+
+| English | Vietnamese |
+|---|---|
+| string; knot; pin; net (of strings) | sợi dây; nút; đinh ghim; tấm lưới |
+| tight, slack (string) | căng, chùng. A tight arc is cung chặt |
+| potential; reduced cost | thế; chi phí rút gọn |
+| to telescope | tổng thu gọn lại |
+| guess; guided search; allowed (guess) | ước đoán; tìm kiếm có ước đoán; được phép |
+| to finish (a vertex); open vertex; rule for ties | hoàn tất; đỉnh đang mở; quy tắc khi bằng nhau |
+| reachable from; layers (by distance) | tới được từ; các tầng |
+| tail, head (of an arc); loop; parallel arcs | đuôi, đầu, as in D3 and D12; khuyên; cung song song |
+| $s$-$t$ cut; packing of cuts; to fit into | lát cắt $s$-$t$; phép xếp các lát cắt; xếp vừa vào |
+| mean (of a cycle) | trung bình |
+| partition; class; component | phân hoạch; lớp; thành phần |
+| block; cut vertex | khối; đỉnh cắt |
+| contraction (of a set of vertices); to contract; to expand | phép co, with the English word in brackets; co; mở ra |
+| branching; disjoint arborescences | rừng có hướng từ gốc, with the English word in brackets; các cây có hướng từ gốc rời nhau |
+| critical set; weakest set | tập tới hạn; tập yếu nhất |
+| star (a tree); ring road | hình sao; đường vành đai |
+| checker; round (of an algorithm) | bộ kiểm tra; vòng |
+
+Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung.
 
 Terms that the plan homes, by chapter:
 
