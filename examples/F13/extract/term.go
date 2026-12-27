@@ -92,7 +92,8 @@ func Num(n int) *Term {
 
 var fresh int
 
-// newVar gives a variable that occurs nowhere else.
+// newVar gives a variable that occurs nowhere else, if no name chosen with Var
+// ends in an apostrophe and a number.
 func newVar(base string, t *Type) *Term {
 	fresh++
 	return Var(fmt.Sprintf("%s'%d", base, fresh), t)

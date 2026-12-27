@@ -370,7 +370,7 @@ func TestTerms(t *testing.T) {
 }
 
 // Each rule that discharges an assumption stops if the formula is wrong. The
-// last three derivations break the condition on a variable.
+// last four derivations break the condition on a variable.
 func TestWrongAssumption(t *testing.T) {
 	x, y := newVar("x", Nat), newVar("y", Nat)
 	good, bad := Equal(O, O), Equal(O, S(O))
@@ -383,6 +383,10 @@ func TestWrongAssumption(t *testing.T) {
 		"induct":       func() { Induct(Equal(x, O), x, ByFact(good), "h", Assume("h", Equal(S(x), O)), O) },
 		"gen":          func() { Suppose("h", Equal(x, O), Gen(x, Assume("h", Equal(x, O)))) },
 		"take end":     func() { Take(some, x, "h", Assume("h", Equal(x, O))) },
+		"take premise": func() {
+			next := Witness(Exists(y, Equal(y, S(x))), S(x), ByFact(Equal(S(x), S(x))))
+			Take(next, x, "h", Use(ByFact(Not(Equal(x, S(x)))), Assume("h", Equal(x, S(x)))))
+		},
 		"induct open": func() {
 			gx := Equal(Ap(f, x), O)
 			step := Use(ByFact(Then(gx, Equal(Ap(f, S(x)), O))), Assume("k", gx))

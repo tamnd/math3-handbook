@@ -184,6 +184,7 @@ func Take(d *Deriv, x *Term, l string, c *Deriv) *Deriv {
 	y := newVar(x.Name, x.Type)
 	r := c.rename(x.Name, y)
 	must(Same(r.End, c.End), "Take: the variable is free in the conclusion")
+	must(r.uses(l, Subst(d.End.A, d.End.X.Name, y)), "Take: the variable is free in the premise")
 	return &Deriv{Rule: ExE, P: []*Deriv{d, r}, X: y, L: l, End: c.End}
 }
 
