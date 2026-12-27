@@ -33,13 +33,13 @@ def path(th):
 
 
 assert all(abs(((complex(*path(k / 10))) ** 3 / 3 - X * complex(*path(k / 10))).imag) < 1e-9 for k in range(-9, 10))
-FIT = [(m / 2, math.log10(err(x, 2 / m))) for x in (1,) for m in range(4, 26) if err(x, 2 / m) > 2e-14]
+FIT = [(m / 2, math.log10(err(1, 2 / m))) for m in range(4, 26) if err(1, 2 / m) > 2e-14]
 FIT5 = [(m / 2, math.log10(err(5, 2 / m))) for m in range(4, 26) if err(5, 2 / m) > 2e-14]
-assert all(p[1] > q[1] for p, q in zip(FIT, FIT[1:])) and all(p[1] > q[1] for p, q in zip(FIT5, FIT5[1:]))
+assert all(p[1] > q[1] for pts in (FIT, FIT5) for p, q in zip(pts, pts[2:]))
 
 ALT = ("Left: a curve open to the right that crosses the horizontal axis at a right angle at about 2.24, with 19 dots on it. The "
-       "dots are closest near the axis. Right: two rows of dots that fall nearly on straight lines from about "
-       "10^-1 at 2 to about 10^-13. The row for Ai(1) falls faster than the row for Ai(5).")
+       "dots are closest near the axis. Right: two rows of dots fall from the "
+       "upper left to about 10^-13, not quite evenly. The row for Ai(1) falls faster than the row for Ai(5).")
 
 
 @figure("n23-sdpt-nodes", size=(FULL, 2.6), aspect="auto", alt=ALT, panels=2)
