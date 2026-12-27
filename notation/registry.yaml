@@ -3596,7 +3596,7 @@ symbols:
         meaning: 'the Dehn function of a finite presentation'
       - scope: C7
         meaning: 'the set of the edges with exactly one end in a set U of vertices, as \delta(U)'
-      - scope: F13/06-independence
+      - scope: F13/06-indp-unprovable
         meaning: 'the largest exponent whose coefficients in two codes of ordinals differ, as \delta(\alpha, \beta)'
       - scope: C7/03-paths-trees
         meaning: 'the distance from the vertex s to the vertex v, as \delta(s, v); the set of the edges between different classes of a partition, as \delta(\mathcal{P}); the set of the edges with exactly one end in U, as \delta(U)'
@@ -5637,7 +5637,7 @@ symbols:
     meaning: the number of inversions of a permutation p, as inv(p)
     volume: D11
     local:
-      - scope: F13/06-independence
+      - scope: F13/06-indp-unprovable
         meaning: 'the least h for which the binary length taken h times gives at most 2, as \operatorname{inv}(i)'
   # T1 Elementary Number Theory, Chapter 1
   - latex: '\mathbb{Z}/n\mathbb{Z}'
@@ -6335,7 +6335,7 @@ symbols:
     local:
       - scope: N12/12-scattering
         meaning: the transmission coefficient t(k) of a potential on the line
-      - scope: F13/06-independence
+      - scope: F13/06-indp-unprovable
         meaning: 'the start 2_{n+2} + 2_{n+1} of a long Goodstein sequence, as t(n)'
       - scope: D12
         meaning: the tower function, t(0) = 1 and t(j) = 2^t(j-1)
@@ -7750,7 +7750,7 @@ symbols:
     concept: peano-kernel
     volume: C1
     local:
-      - scope: F13/06-independence
+      - scope: F13/06-indp-unprovable
         meaning: 'the largest coefficient in the code \alpha of an ordinal, at any depth of the exponents, as K(\alpha)'
       - scope: P7/07-empirical-processes
         meaning: 'the distribution function of the largest absolute value of a Brownian bridge, as K(x)'
@@ -7806,7 +7806,7 @@ symbols:
     concept: bernoulli-polynomial
     volume: C1
     local:
-      - scope: F13/06-independence
+      - scope: F13/06-indp-unprovable
         meaning: 'the bump of m, the number with b + 1 in the place of b in the hereditary form of m in base b, as B_b(m); the stage at which the hydra battle from the code \alpha and the stage n ends, if the head on the right is always cut, as B_\alpha(n)'
       - scope: G1/12-function-spaces
         meaning: the set of the maps g with sup over K of d(f, g) less than ε, a basic set of the topology of compact convergence, as B_K(f, ε)

@@ -7960,13 +7960,13 @@
     vi: kết quả độc lập
   forms:
     en: [independence results]
-  home: F13/06-independence/03-indp-goodstein
+  home: F13/06-indp-unprovable/03-indp-goodstein
   prerequisites: [peano-arithmetic, provably-total-function, goodstein-sequence]
 - id: hydra-game
   term:
     en: hydra game
     vi: trò chơi hydra
-  home: F13/06-independence/04-indp-hydra
+  home: F13/06-indp-unprovable/04-indp-hydra
   prerequisites: [rooted-tree, natural-sum]
 - id: relatively-large-set
   term:
@@ -7974,13 +7974,13 @@
     vi: tập lớn tương đối
   forms:
     en: [relatively large sets]
-  home: F13/06-independence/06-indp-ramsey
+  home: F13/06-indp-unprovable/06-indp-ramsey
   prerequisites: [pigeonhole-principle]
 - id: paris-harrington-principle
   term:
     en: Paris-Harrington principle
     vi: nguyên lý Paris-Harrington
-  home: F13/06-independence/06-indp-ramsey
+  home: F13/06-indp-unprovable/06-indp-ramsey
   prerequisites: [relatively-large-set, konig-lemma]
 - id: orderable-group
   term:
