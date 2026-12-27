@@ -86,12 +86,12 @@ We do not prove that 2 implies 1 in $T$. The rest is @prop:ptot-reflection. A. F
 Four sentences that $\mathsf{PA}$ does not prove. The three boxes on the left are equivalent: the reflection principle, the descent principle for one sequence of codes, and the totality of the function with the index epsilon zero. An arrow leads from them to the box on the right, the consistency of $\mathsf{PA}$. The arrow back is crossed out.
 :::
 
-@fig:ptot-reflection collects the results. The box of consistency has a different kind of content. It is a $\Pi_1$ sentence: it says that something never happens. The three others are $\Pi_2$ sentences, and they say that something always happens at last. New $\Pi_1$ axioms do not give new provably total functions with a faster growth (@exr:ptot-pi-one). For growth one needs a promise that programs stop.
+@fig:ptot-reflection collects the results. The box of consistency has a different kind of content. It is a $\Pi_1$ sentence: it says that something never happens. The three others are $\Pi_2$ sentences, and they say that something always happens at last. New axioms that are true $\Pi_1$ sentences do not give any new provably total function (@exr:ptot-pi-one). For growth one needs a promise that programs stop.
 
 ::: check chk:ptot-reflection
 
-1. Is $\mathrm{Rfn}_{\mathsf{PRA}}$ true? Name a theory between $\mathsf{PRA}$ and set theory that proves it.
-2. Let $T$ be consistent and let $\mathrm{Rfn}_T$ be false. Show that $T$ proves a false sentence.
-3. In the proof of part 1 of @prop:ptot-reflection, how many jumps does the proof with the number $\pi(3)$ use?
+1. Why does set theory prove $\mathrm{Rfn}_{\mathsf{PA}}$?
+2. Let $\mathrm{Rfn}_T$ be false. Show that $T$ proves a false sentence. Is $T$ inconsistent?
+3. In the proof of part 1 of @prop:ptot-reflection, how many jumps does the proof with the code $\pi(3)$ use?
 4. Why do we need the formula $\theta(e, x, y)$ to be the same for all programs in part 3 of @prop:ptot-reflection?
 :::

@@ -417,4 +417,60 @@ func TestExercises(t *testing.T) {
 		want(t, fmt.Sprint(g(1, n), g(2, n)), fmt.Sprint(2*n, n<<n))
 	}
 	want(t, fmt.Sprint(g(3, 0), g(3, 1), g(3, 2)), "0 2 2048")
+	for k, m := range []int{20, 20, 10, 2} { // G_k(n+1) = F_k(n) + 1 for n < m
+		for n := range m {
+			want(t, g(k, n+1), fmt.Sprint(fast(t, nat(k), n).Int64()+1))
+		}
+	}
+	// the longest walks from ω·3 with g(x) = x + 1
+	for n := 3; n < 40; n++ {
+		q, _ := Longest(ordinals.Mul(omega, nat(3)), succ, n, 5000)
+		want(t, len(q), fmt.Sprint(7*n-6))
+	}
+}
+
+// exr:ptot-inverse: with c in the place of ω the value of the code becomes smaller at each step from (a, m) with m+1 < c.
+func TestSmallerValues(t *testing.T) {
+	var value func(a Code, c int64) *big.Int
+	value = func(a Code, c int64) *big.Int {
+		v := new(big.Int)
+		for _, e := range a {
+			v.Add(v, new(big.Int).Exp(big.NewInt(c), value(e, c), nil))
+		}
+		return v
+	}
+	for _, a := range ordinals.CodesUpTo(5) {
+		for m := range 3 {
+			if s := (State{a, m}); len(a) > 0 && value(s.Next().A, int64(m)+2).Cmp(value(a, int64(m)+2)) >= 0 {
+				t.Errorf("the value of %v does not become smaller for m = %d", a, m)
+			}
+		}
+	}
+}
+
+// exr:ptot-totality-consistency, part 2: if a meets b on the walk with the number k <= m, then the walk of Hardy from
+// (b, k) has at most as many steps as the one from (a, m), and at most the same value.
+func TestShorterWalks(t *testing.T) {
+	seen := 0
+	for _, a := range ordinals.CodesUpTo(4) {
+		for m := range 4 {
+			v, s, err := Hardy(a, m, 2000)
+			if err != nil {
+				continue
+			}
+			for k := range m + 1 {
+				for b := a; ; b = ordinals.Step(b, k) {
+					u, r, err := Hardy(b, k, 2000)
+					if err != nil || u > v || r > s {
+						t.Errorf("%v %d and %v %d: %d %d, %d %d", a, m, b, k, v, s, u, r)
+					}
+					seen++
+					if len(b) == 0 {
+						break
+					}
+				}
+			}
+		}
+	}
+	want(t, seen > 500, "true")
 }
