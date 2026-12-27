@@ -6147,6 +6147,11 @@ Words that need a choice:
 | next element (in a discrete order); neighbors | điểm kề sau; hai điểm kề nhau |
 | dyadic rational number; end point | số nhị phân hữu hạn; điểm biên |
 | suborder; directed family; extension of arithmetic | thứ tự con; họ có hướng; mở rộng số học |
+| amalgam; elementary amalgamation; joint consistency | cấu trúc hợp nhất; phép hợp nhất sơ cấp; tính phi mâu thuẫn chung, with the consistency of F2 |
+| coloring of a graph | cách tô màu |
+| linear extension of an order; invariant order; torsion-free | mở rộng tuyến tính của một thứ tự; thứ tự bất biến; không xoắn, as in A3 |
+| universal sentence; existential sentence; positive sentence | câu phổ dụng; câu tồn tại; câu dương |
+| interpolant | câu nội suy |
 
 Terms that the plan homes, by chapter:
 
