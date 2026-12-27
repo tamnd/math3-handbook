@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-wprp-loop.py in Vietnamese.
+'(a)~$z$ goes once around': '(a)~$z$ đi một vòng'
+'(b)~each zero goes $2/3$ of a turn': '(b)~mỗi không điểm đi $2/3$ vòng'
+alt:
+  n15-wprp-loop: "Hai hình. Bên trái: đường tròn đơn vị của mặt phẳng z với một điểm tại 1 và một mũi tên đi một vòng ngược chiều kim đồng hồ. Bên phải: đường tròn đơn vị của mặt phẳng w với ba điểm cách đều nhau. Ba đường xoắn ốc có đầu mũi tên bắt đầu tại các điểm này, và mỗi đường đi hai phần ba vòng tới hướng của một điểm khác."

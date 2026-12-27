@@ -54,7 +54,7 @@ Here $t$ is one of the three reflections of $S_3 = D_3$, and $s$ is one of the f
 :::
 
 ::: figure fig:schz-hall {fig=a15-schz-hall width=0.85}
-The Sylow 2-subgroups $\langle t \rangle \times \langle s \rangle$ of $S_3 \times D_5$ as 15 dots, with a row for each $t$ and a column for each $s$. A column belongs to one Hall subgroup of order 12, and a row to one of order 20. Each dot lies in one row and one column, because each Sylow 2-subgroup is the intersection of the two Hall subgroups that contain it.
+The Sylow 2-subgroups $\langle t \rangle \times \langle s \rangle$ of $S_3 \times D_5$ as 15 dots, with a row for each $t$ and a column for each $s$. A column belongs to one Hall subgroup of order 12, and a row to one of order 20. Each dot lies in one row and one column, because each Sylow 2-subgroup is the intersection of the two Hall subgroups of orders 12 and 20 that contain it.
 :::
 
 ## What fails in other groups

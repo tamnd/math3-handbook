@@ -14,7 +14,7 @@ A model of this book describes the data as they are. P16 asks what would happen 
 
 ## P17 Bayesian Nonparametrics
 
-Chapter 11 proves that the prior loses its influence if the model has finitely many parameters. If the parameter is a function or a whole law, this can fail, and Section 11.8 has the first examples. P17 builds priors on functions and on laws. It asks how fast the posterior law comes close to the truth, and when a credible set is also a confidence set. Its milestones are the theorem on rates of Ghosal, Ghosh and van der Vaart (2000) and the theorem on credible sets of Szabó, van der Vaart and van Zanten (2015). P17 needs P4 as well.
+Chapter 11 proves for smooth models with finitely many parameters that the prior loses its influence as the sample grows. If the parameter is a function or a whole law, this can fail, and Section 11.8 has the first examples. P17 builds priors on functions and on laws. It asks how fast the posterior law comes close to the truth, and when a credible set is also a confidence set. Its milestones are the theorem on rates of Ghosal, Ghosh and van der Vaart (2000) and the theorem on credible sets of Szabó, van der Vaart and van Zanten (2015). P17 needs P4 as well.
 
 ## P18 Distribution-Free Inference
 

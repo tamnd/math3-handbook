@@ -17,8 +17,9 @@ assert np.allclose(np.sort(np.roots([1, 0, -3, 2]).real), [-2, 1, 1], atol=1e-6)
 SCALE = 1.6   # the picture stretches z by SCALE
 W = np.linspace(-2.2, 2.2, 161)
 ALT = ("A curve like a mirrored letter S over a horizontal z-axis, with a vertical w-axis. Over z between minus 1 and 1 "
-       "it has three points on each vertical line. Two dashed vertical lines at z = 1 and z = -1 touch it at a marked "
-       "point with w = 1 and w = -1, and there two zeros meet. Farther out each vertical line meets the curve once.")
+       "it has three points on each vertical line. Two dashed vertical lines at z = 1 and z = -1 touch it at a large dot, "
+       "with w = 1 and w = -1 respectively, and there two zeros meet. A small dot on each of these lines marks the third "
+       "zero, with w = -2 and w = 2 respectively. Farther out each vertical line meets the curve once.")
 
 
 @figure("n15-wprp-discriminant", size=(0.95 * FULL, 2.7), alt=ALT)

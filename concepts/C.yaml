@@ -7682,4 +7682,64 @@
     vi: [các phép tô màu vectơ]
   home: C7/11-semidefinite/08-sdpr-coloring
   prerequisites: [vector-program, coloring]
+# C7 Chapter 12 The travelling salesman problem
+- id: metric-travelling-salesman-problem
+  term:
+    en: metric travelling salesman problem
+    vi: bài toán người du lịch mêtric
+  forms:
+    en: [metric traveling salesman problem, metric TSP]
+    vi: []
+  home: C7/12-travelling-salesman/02-trsp-first
+  prerequisites: [travelling-salesman-problem, triangle-inequality]
+  mathlib: none
+- id: christofides-serdyukov-algorithm
+  term:
+    en: Christofides-Serdyukov algorithm
+    vi: thuật toán Christofides-Serdyukov
+  forms:
+    en: [algorithm of Christofides and Serdyukov]
+    vi: [thuật toán của Christofides và Serdyukov]
+  home: C7/12-travelling-salesman/03-trsp-christofides
+  prerequisites: [metric-travelling-salesman-problem, minimum-spanning-tree, minimum-cost-perfect-matching, eulerian-circuit]
+  mathlib: none
+- id: subtour-relaxation
+  term:
+    en: subtour relaxation
+    vi: bài toán nới lỏng theo lộ trình con
+  forms:
+    en: [subtour relaxations]
+    vi: []
+  home: C7/12-travelling-salesman/04-trsp-subtour
+  prerequisites: [travelling-salesman-problem, relaxation-of-a-problem, linear-program]
+  mathlib: none
+- id: one-tree
+  term:
+    en: one-tree
+    vi: 1-cây
+  forms:
+    en: [one-trees]
+    vi: [các 1-cây]
+  home: C7/12-travelling-salesman/06-trsp-held-karp
+  prerequisites: [minimum-spanning-tree]
+  mathlib: none
+- id: held-karp-bound
+  term:
+    en: Held-Karp bound
+    vi: cận Held-Karp
+  forms:
+    en: [bound of Held and Karp]
+    vi: [cận của Held và Karp]
+  home: C7/12-travelling-salesman/06-trsp-held-karp
+  prerequisites: [one-tree, lagrangian-relaxation, travelling-salesman-problem]
+  mathlib: none
+- id: asymmetric-travelling-salesman-problem
+  term:
+    en: asymmetric travelling salesman problem
+    vi: bài toán người du lịch không đối xứng
+  forms:
+    en: [asymmetric traveling salesman problem, asymmetric TSP]
+    vi: []
+  home: C7/12-travelling-salesman/08-trsp-variants
+  prerequisites: [travelling-salesman-problem, triangle-inequality]
   mathlib: none

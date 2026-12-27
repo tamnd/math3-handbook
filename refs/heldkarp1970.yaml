@@ -1,0 +1,12 @@
+key: heldkarp1970
+type: article
+authors: [Michael Held, Richard M. Karp]
+title: "The Traveling-Salesman Problem and Minimum Spanning Trees"
+journal: "Operations Research"
+volume: 18
+number: 6
+year: 1970
+pages: 1138-1162
+doi: 10.1287/opre.18.6.1138
+open: false
+note: "Defines one-trees and prices on the cities, and the bound that is now called the Held-Karp bound."

@@ -1,0 +1,6 @@
+# The labels of figs/N15/n15-wprp-induction.py in Vietnamese.
+'Noetherian': 'Noether'
+'division': 'phép chia'
+'factorial': 'phân tích duy nhất'
+alt:
+  n15-wprp-induction: "Sáu ô xếp thành hai hàng và ba cột, với các mũi tên từ trái sang phải. Các cột là vành ứng với n - 1 biến, các đa thức theo z_n trên vành đó, và vành ứng với n biến. Các ô phía trên ghi “Noether”, và các ô phía dưới ghi “phân tích duy nhất”. Mũi tên thứ hai của mỗi hàng có chữ “phép chia”."
