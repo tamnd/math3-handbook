@@ -16,7 +16,7 @@ Chapter 8 studies the common zeros of an ideal of $\mathcal{O}_n$. It starts fro
 
 ## Other books
 
-Hörmander treats the local theory in the sixth chapter of his book [@hormander1990], and Gunning and Rossi in their second chapter [@gunningrossi2009]. Grauert and Remmert put the division theorem first and take the preparation theorem from it [@grauertremmert1984].
+Hörmander treats the local theory in the sixth chapter of his book [@hormander1990], and Gunning and Rossi in their second chapter [@gunningrossi2009]. Grauert and Remmert have a chapter on local Weierstrass theory in their book on coherent sheaves [@grauertremmert1984].
 
 ## Lean
 
