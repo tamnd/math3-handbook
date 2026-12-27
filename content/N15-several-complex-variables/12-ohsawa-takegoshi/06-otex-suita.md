@@ -63,7 +63,7 @@ In @fig:otex-suita we cannot tell the two curves for $r = 0.1$ apart. For $r = 0
 :::
 
 ::: figure fig:otex-suita {fig=n15-otex-suita width=0.95 panels=2}
-The numbers $c_A(a)^2$ and $\pi K_A(a, a)$ against $\lvert a \rvert$, on a logarithmic scale. Left: $r = 0.1$. Right: $r = 0.01$.
+The numbers $c_A(a)^2$ and $\pi K_A(a, a)$ against $\lvert a \rvert$, on logarithmic scales. Left: $r = 0.1$. Right: $r = 0.01$.
 :::
 
 ## The kernel near a boundary

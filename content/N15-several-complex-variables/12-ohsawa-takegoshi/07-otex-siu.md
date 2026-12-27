@@ -69,7 +69,7 @@ Let $f \not\equiv 0$ be holomorphic near $x$, and let $k = \operatorname{ord}_x 
 :::
 
 ::: figure fig:otex-lelong {fig=n15-otex-lelong width=0.8}
-The maximum $S(r)$ against $\log r$ for three functions on $\mathbb{C}^2$ at the point 0: $\log(\lvert z \rvert^2 + \lvert w \rvert^4)$, $\log \lvert z^2 - w^3 \rvert$ and $\log \lvert z + 0.1 \rvert$. The slopes at the left end are 2, 2 and 0.
+The maximum $S(r)$ against $\log r$ for three functions on $\mathbb{C}^2$ at the point 0: $\log(\lvert z \rvert^2 + \lvert w \rvert^4)$, $\log \lvert z^2 - w^3 \rvert$ and $\log \lvert z + 0.1 \rvert$. The first two agree for $r \le 1$. The slopes at the left end are 2, 2 and 0.
 :::
 
 ::: proposition prop:otex-lelong (Lelong numbers of the approximations) {lean="none: not in Mathlib"}
