@@ -16,10 +16,6 @@ So we measure in another way. We give the far points a small weight, as in @fig:
 $$ \int_{\mathbb{C}} \lvert \bar z \rvert^2 e^{-\lvert z \rvert^2} \, d\lambda = 2\pi \int_0^\infty r^3 e^{-r^2} \, dr = \pi , \qquad \int_{\mathbb{C}} \lvert 1 \rvert^2 e^{-\lvert z \rvert^2} \, d\lambda = 2\pi \int_0^\infty r e^{-r^2} \, dr = \pi . $$ {#eq:dbar-pi-pi}
 The solution $\bar z$ and the right side 1 have the same weighted norm.
 
-::: figure fig:dbar-weights {fig=n15-dbar-weights width=0.75}
-The weight $e^{-\varphi}$ along the real axis of the plane, for $\varphi = \lvert z \rvert^2$, for $\varphi = 2 \lvert z \rvert^2$ and for $\varphi = \lvert z \rvert^2 + \log \lvert z \rvert^2$. The third weight goes to infinity at the point 0.
-:::
-
 ## Is this an accident?
 
 Let us change the weight to $e^{-t \lvert z \rvert^2}$ with $t > 0$. The substitution $z \to z / \sqrt t$ gives

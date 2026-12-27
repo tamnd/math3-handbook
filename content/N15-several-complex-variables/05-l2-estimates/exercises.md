@@ -118,5 +118,5 @@ theorem exists_solution (T : H₁ →L[ℂ] H₂) (S : H₂ →L[ℂ] H₃) (hST
 ## Talk about it
 
 - The proof of Hörmander's theorem gives a solution and no formula for it. What do we gain, and what do we lose, if we compare it with the Cauchy transform?
-- A friend says: "A larger weight function $\varphi$ makes the left side of the estimate smaller, so we can always choose $\varphi$ large." What happens to the right side, and what does the Levi form do?
-- In the proof the weights grow fast near the boundary. Where does this stop to matter, and where does pseudoconvexity enter?
+- A friend says: "A larger weight function $\varphi$ makes the left side of the estimate smaller, so we can choose it large." What happens to the right side, and what does the Levi form do?
+- In the proof the weights grow fast near the boundary. Which step removes this growth again, and where does pseudoconvexity enter?

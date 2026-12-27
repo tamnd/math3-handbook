@@ -28,4 +28,4 @@ Hörmander's book [@hormander1990] has the proof with three weights in its Chapt
 
 ## Lean
 
-Mathlib has closed operators and adjoints for operators with a domain, `LinearPMap.IsClosed` and `LinearPMap.adjoint`, and the theorem `LinearPMap.adjoint_isClosed` [@mathlib2026]. The theorem of Riesz is `InnerProductSpace.toDual`. We did not find the operator $\bar\partial$ on forms, the basic identity or an estimate of this chapter there. A first step would be @lem:dbar-functional for closed operators.
+Mathlib has closed operators and adjoints for operators with a domain, `LinearPMap.IsClosed` and `LinearPMap.adjoint`, and the theorem `LinearPMap.adjoint_isClosed` [@mathlib2026]. The theorem of Riesz is `InnerProductSpace.toDual`. We did not find the operator $\bar\partial$ on forms, the basic identity or an estimate of this chapter there.

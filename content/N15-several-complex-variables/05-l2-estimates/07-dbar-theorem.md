@@ -36,7 +36,7 @@ $$ \int_\Omega \lvert u \rvert^2 e^{-\varphi} \, d\lambda \le \int_\Omega \lvert
 This is **Hörmander's $L^2$ theorem** [@hormander1965; @hormander1990]. The set $\Omega$ need not be connected or bounded, and $\Omega = \mathbb{C}^n$ is allowed. By @lem:dbar-levi-norm the coefficients of $f$ are in $L^2_{\mathrm{loc}}(\Omega)$, since $\Lambda$ and $e^\varphi$ are bounded on compact sets. So $\bar\partial f$ has a sense. The proof has four steps.
 
 1. Take a smooth exhaustion function $p$, the sets $\Omega_a = \{ z \in \Omega : p(z) < a \}$, and cut-off functions with $\psi = 0$ on $\Omega_{a+1}$.
-2. Replace $\varphi$ by $\varphi + \chi(p)$, with a convex function $\chi$ that is 0 up to $a$ and grows fast after that.
+2. Replace $\varphi$ by $\varphi + \chi(p)$, with a convex function $\chi$ that is 0 up to $a$ and grows fast after that, as in @fig:dbar-layers.
 3. Use the basic estimate and @lem:dbar-functional. This gives a solution $u_a$ on $\Omega$ with a bound on $\Omega_a$.
 4. Let $a \to \infty$ and take a weak limit.
 

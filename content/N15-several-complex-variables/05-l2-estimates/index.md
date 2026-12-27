@@ -6,7 +6,11 @@ We look for a holomorphic function with the value 1 at a point and a small norm.
 
 So the task is to solve $\bar\partial u = f$ with a bound. The inequality of this chapter is
 $$ \int_\Omega \lvert u \rvert^2 e^{-\varphi} \, d\lambda \le \frac1c \int_\Omega \lvert f \rvert^2 e^{-\varphi} \, d\lambda . $$ {#eq:dbar-goal}
-Here $\Omega$ is a pseudoconvex open set, $f$ is a $(0, 1)$-form with $\bar\partial f = 0$, and all eigenvalues of the Levi form of the weight $\varphi$ are at least $c > 0$. The constant contains neither the size nor the shape of $\Omega$. We may choose $\varphi$. A weight with a pole at a point forces $u$ to be 0 there.
+Here $\Omega$ is a pseudoconvex open set, $f$ is a $(0, 1)$-form with $\bar\partial f = 0$, and all eigenvalues of the Levi form of the weight $\varphi$ are at least $c > 0$. The constant contains neither the size nor the shape of $\Omega$. We may choose $\varphi$. A weight with a pole at a point forces $u$ to be 0 there. The third weight in @fig:dbar-weights has such a pole.
+
+::: figure fig:dbar-weights {fig=n15-dbar-weights width=0.75}
+The weight $e^{-\varphi}$ along the real axis of the plane, for $\varphi = \lvert z \rvert^2$, for $\varphi = 2 \lvert z \rvert^2$ and for $\varphi = \lvert z \rvert^2 + \log \lvert z \rvert^2$. The third weight goes to infinity at the point 0.
+:::
 
 The proof needs no kernel. One lemma on Hilbert spaces turns an inequality for the adjoint operator into a solution. Integration by parts gives the inequality, and the second derivatives of $\varphi$ come from a commutator. In several variables the boundary of $\Omega$ makes difficulties, and weights that grow fast there remove them.
 
