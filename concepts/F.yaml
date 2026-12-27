@@ -7845,6 +7845,46 @@
     en: [Gentzen jumps]
   home: F13/04-gentzen/07-gent-jump
   prerequisites: [transfinite-induction-schema]
+- id: provably-total-function
+  term:
+    en: provably total function
+    vi: hàm toàn phần chứng minh được
+  forms:
+    en: [provably total functions]
+  home: F13/05-provably-total/02-ptot-definition
+  prerequisites: [computable-function, peano-arithmetic]
+- id: fast-growing-hierarchy
+  term:
+    en: fast-growing hierarchy
+    vi: hệ thống phân cấp tăng nhanh
+  forms:
+    en: [fast-growing hierarchies]
+  home: F13/05-provably-total/03-ptot-fast
+  prerequisites: [fundamental-sequence, epsilon-number]
+- id: hardy-hierarchy
+  term:
+    en: Hardy hierarchy
+    vi: hệ thống phân cấp Hardy
+  forms:
+    en: [Hardy hierarchies]
+  home: F13/05-provably-total/04-ptot-hardy
+  prerequisites: [fast-growing-hierarchy]
+- id: controlled-descending-sequence
+  term:
+    en: controlled descending sequence
+    vi: dãy giảm có kiểm soát
+  forms:
+    en: [controlled descending sequences]
+  home: F13/05-provably-total/06-ptot-controlled
+  prerequisites: [norm-of-an-ordinal-notation]
+- id: arithmetic-reflection-principle
+  term:
+    en: reflection principle for a theory
+    vi: nguyên lý phản xạ của một lý thuyết
+  forms:
+    en: [reflection principles for a theory]
+  home: F13/05-provably-total/08-ptot-reflection
+  prerequisites: [provably-total-function]
 - id: orderable-group
   term:
     en: orderable group

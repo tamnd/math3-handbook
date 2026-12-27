@@ -2552,6 +2552,8 @@ symbols:
     local:
       - scope: A7/04-primary-decomposition
         meaning: the n-th symbolic power of a prime p, as \mathfrak{p}^{(n)}
+      - scope: F13/05-provably-total
+        meaning: 'the function f repeated k times, as f^{(k)}'
   - latex: 'C^{.}'
     meaning: the class of the functions with k continuous derivatives on an interval, as C^k(I); C^{\infty} for all k
     concept: continuously-differentiable
@@ -2657,6 +2659,8 @@ symbols:
         meaning: the set of the ends that lie in a component C of the graph X without the finite set K, as U(K, C)
       - scope: N23/07-hypergeometric-functions
         meaning: 'the confluent function of Tricomi, as U(a, c, z)'
+      - scope: F13/05-provably-total
+        meaning: 'the output of the run with the code s, as U(s)'
   - latex: '\int_{.}^{.} .'
     meaning: the Riemann integral of f from a to b, as \int_a^b f or \int_a^b f(x) \, dx
     concept: riemann-integral
@@ -7305,6 +7309,9 @@ symbols:
         meaning: 'the sum of f_i and all its derivatives, as F_i'
       - scope: N23/04-tauberian-theorems
         meaning: 'the Fejér kernel on the line whose transform is a triangle on [-\lambda, \lambda], as F_\lambda'
+      - scope: F13/05-provably-total
+        meaning: 'the function with the index \alpha in the fast-growing hierarchy, as F_\alpha'
+        concept: fast-growing-hierarchy
   - latex: 'I_{.}(.)'
     meaning: the regularized incomplete beta function I_x(a, b)
     volume: P2
@@ -7467,6 +7474,8 @@ symbols:
         concept: fredholm-determinant
       - scope: F14/11-tannakian-categories
         meaning: 'the diagonalizable group scheme of an abelian group \Gamma, as D(\Gamma), with the points \operatorname{Hom}(\Gamma, R^\times)'
+      - scope: F13/05-provably-total
+        meaning: 'the formula that says that the walk of Hardy from the code a ends for each number, as D(a)'
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -16485,6 +16494,10 @@ symbols:
     meaning: the point interaction -d^2/dx^2 + alpha delta on the real line
     concept: delta-potential
     volume: N12
+    local:
+      - scope: F13/05-provably-total
+        meaning: 'the function with the index \alpha in the Hardy hierarchy'
+        concept: hardy-hierarchy
   - latex: 'H_L'
     meaning: the Dirichlet Laplacian of the box (-L, L), extended by -1 times the identity on the functions supported outside it
     volume: N12
@@ -18907,6 +18920,39 @@ symbols:
   - latex: '\mathsf{E} h'
     meaning: 'the name of the derivation that one step of cut elimination makes from h'
     concept: infinitary-derivation
+    volume: F13
+  # F13 Proof Theory, Chapter 5
+  - latex: '\mathrm{Run}(e, x, s)'
+    meaning: 'the formula that says that s is the code of a complete run of the program e on the input x'
+    volume: F13
+  - latex: '\mathrm{Tot}(e)'
+    meaning: 'the formula that says that the program e stops for each input'
+    concept: provably-total-function
+    volume: F13
+  - latex: '. \to_n .'
+    meaning: 'a walk with the number n along fundamental sequences and predecessors leads from the first ordinal to the second, as \alpha \to_n \beta'
+    volume: F13
+  - latex: '\operatorname{cd}(a, n, i)'
+    meaning: 'the code after i steps of the walk of Hardy from the code a and the number n'
+    concept: hardy-hierarchy
+    volume: F13
+  - latex: '\operatorname{nb}(a, n, i)'
+    meaning: 'the number after i steps of the walk of Hardy from the code a and the number n'
+    concept: hardy-hierarchy
+    volume: F13
+  - latex: '\hat{\omega}^a'
+    meaning: 'the code of the power \omega^\alpha, if a is the code of \alpha'
+    volume: F13
+  - latex: 'g^{(i)}(n)'
+    meaning: 'the budget for the norm of the member number i of a controlled descending sequence, g applied i times to n'
+    concept: controlled-descending-sequence
+    volume: F13
+  - latex: '\operatorname{next}(h)'
+    meaning: 'the premise of the name h that the false path takes'
+    volume: F13
+  - latex: '\mathrm{Rfn}_T'
+    meaning: 'the reflection principle for a theory T: a program that stops by a proof in T stops'
+    concept: arithmetic-reflection-principle
     volume: F13
   # F8 Model Theory, Chapter 2
   - latex: '[X]^k'
