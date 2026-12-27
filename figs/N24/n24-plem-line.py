@@ -32,7 +32,7 @@ ALT = ("Two panels over x from minus 2 to 2, each with three curves. Left, odd c
 
 @figure("n24-plem-line", size=(FULL * 0.95, 2.4), panels=2, share=False, aspect="auto", alt=ALT)
 def line(left, right):
-    left.axes(-2, 2.3, -5.4, 5.4, xlabel="x", ylabel="", xticks=[2], yticks=[-5, 5], over=0.15, zero="")
+    left.axes(-2, 2.3, -5.4, 5.4, xlabel="x", ylabel="", xticks=[2], yticks=[5], over=0.15, zero="")
     right.axes(-2, 2.3, 0, 10.6, xlabel="x", ylabel="", xticks=[-2, 2], yticks=[10], over=0.15, zero="")
     for k, e in enumerate(EPS):
         color = f"series{k + 1}"

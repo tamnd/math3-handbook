@@ -52,8 +52,9 @@ def split(left, right):
     left.function(lambda s: plus(s).real, 0, 2 * math.pi, n=240, color="series1", width=1.2)
     left.function(lambda s: minus(s).real, 0, 2 * math.pi, n=240, color="series2", width=1.2)
     left.label((0.75, density(0.75)), r"\varphi", pos="above right", size="footnotesize", gap=3)
-    left.label((3.05, plus(3.05).real), r"\operatorname{Re} \Phi^+", pos="above", size="footnotesize", color="series1", gap=5)
-    left.label((1.9, minus(1.9).real), r"\operatorname{Re} (-\Phi^-)", pos="below left", size="footnotesize", color="series2", gap=2)
+    left.label((2 * math.pi, plus(0).real), r"\operatorname{Re} \Phi^+", pos="right", size="footnotesize", color="series1", gap=4)
+    left.label((2 * math.pi, minus(0).real), r"\operatorname{Re} (-\Phi^-)", pos="right", size="footnotesize", color="series2",
+               gap=4)
     right.axes(0, 7.0, -1.0, 1.0, xlabel="s", ylabel="", yticks=[-1, 1], over=0.18, zero="", **ticks)
     right.function(lambda s: plus(s).imag, 0, 2 * math.pi, n=240, color="series1", width=1.2)
     right.function(lambda s: minus(s).imag, 0, 2 * math.pi, n=240, color="series2", width=1.2)
