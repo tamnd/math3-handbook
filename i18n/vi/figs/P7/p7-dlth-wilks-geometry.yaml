@@ -1,0 +1,5 @@
+# Labels and alt text of figs/P7/p7-dlth-wilks-geometry.py in Vietnamese.
+'(a)~the coordinates $h$': '(a)~các tọa độ $h$'
+'(b)~the coordinates $w$': '(b)~các tọa độ $w$'
+alt:
+  p7-dlth-wilks-geometry: "(a) Hai elip quanh một điểm ở phía trên. Elip lớn tiếp xúc với một đường thẳng qua 0 tại một điểm thứ hai. (b) Hai đường tròn quanh một điểm, và một đường thẳng qua 0 tiếp xúc với đường tròn lớn. Một đoạn nét đứt nối tâm với tiếp điểm và vuông góc với đường thẳng."

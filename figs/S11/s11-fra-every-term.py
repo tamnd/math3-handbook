@@ -5,11 +5,19 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from fractions import Fraction
 
+from mhb.figlib import figure  # noqa: E402
+
 X = 4
 S = 0.55
 
 
-def tikz() -> str:
+ALT = ("(a) one copy: a bar made of x over 2 and 3 equals a bar 5. (b) two copies: a bar made of x over 2, x over "
+       "2, 3 and 3 equals a bar made of 5 and 5. Under the left bar the measures are x and 6, and under the right "
+       "bar the measure is 10.")
+
+
+@figure("s11-fra-every-term", alt=ALT)
+def tikz(_canvas) -> str:
     half = Fraction(X, 2)
     assert half + 3 == 5 and X + 6 == 10
     out = ""

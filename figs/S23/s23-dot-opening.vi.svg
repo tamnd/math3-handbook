@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="188.92pt" height="89.53pt" viewBox="0 0 188.92 89.53">
-<!-- figure s23-dot-opening from figs/S23/s23-dot-opening.py; fig:dot-opening -->
-<metadata id="m3-figure">{"name": "s23-dot-opening", "source": "figs/S23/s23-dot-opening.py", "function": "", "labels": ["fig:dot-opening"], "sha256": "4de0dd5b95cbd4e547e303b45107b50bf9d8fccc16d800a95ff4363c9f8df2bc"}</metadata>
+<!-- figure s23-dot-opening from figs/S23/s23-dot-opening.py, function tikz; fig:dot-opening -->
+<metadata id="m3-figure">{"name": "s23-dot-opening", "source": "figs/S23/s23-dot-opening.py", "function": "tikz", "labels": ["fig:dot-opening"], "sha256": "70fe397501926f95c39b14a9996db35e3dc8d569b6a97e3c19bb13a8a724c29c", "alt": "Một chiếc xe trượt trên mặt đất nằm ngang được kéo bằng một sợi dây đi lên về bên phải với góc 30 độ. Mũi tên F nằm dọc theo sợi dây. Một mũi tên tô màu theo phương mặt đất, phần dọc theo d, kết thúc ngay dưới điểm cuối của F và tạo góc vuông ở đó. Phía dưới mặt đất, mũi tên d cho thấy độ dời sang phải."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

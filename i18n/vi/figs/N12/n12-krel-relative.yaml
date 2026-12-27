@@ -1,3 +1,5 @@
 # The labels of figs/N12/n12-krel-relative.py in Vietnamese.
 '(a)~normalized Gaussians': '(a)~các hàm Gauss đã chuẩn hóa'
 '(b)~the two ratios, on log scales': '(b)~hai tỉ số, trên các thang lôgarit'
+alt:
+  n12-krel-relative: 'Hai phần. Bên trái: ba biên dạng hình chuông theo bán kính r, với s = 1, 1/2 và 1/4; biên dạng càng hẹp thì càng cao, và biên dạng hẹp nhất đạt 3.4 tại r = 0. Bên phải: trên các trục lôgarit với s từ 0.01 đến 10, một đường thẳng có hệ số góc -1 cho ||Vu||/||u|| và một đường thẳng có hệ số góc 1 cho ||Vu||/||Delta u||.'

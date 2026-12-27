@@ -2,3 +2,5 @@
 '(a)~bowl: positive definite': '(a)~bát: xác định dương'
 '(b)~saddle: indefinite': '(b)~yên ngựa: không xác định dấu'
 '(c)~trough: semidefinite': '(c)~máng: nửa xác định'
+alt:
+  a1-quadratic-surfaces: 'Ba mặt cong trên một hình vuông: một cái bát đi lên theo mọi hướng, một yên ngựa đi lên theo một hướng và đi xuống theo hướng kia, và một cái máng nằm ngang dọc theo một đường thẳng.'

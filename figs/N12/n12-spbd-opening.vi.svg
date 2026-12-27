@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.18pt" height="140.73pt" viewBox="0 0 380.18 140.73">
 <!-- figure n12-spbd-opening from figs/N12/n12-spbd-opening.py, function opening; fig:spbd-opening -->
-<metadata id="m3-figure">{"name": "n12-spbd-opening", "source": "figs/N12/n12-spbd-opening.py", "function": "opening", "labels": ["fig:spbd-opening"], "sha256": "209cb4c73cc4566c985b120ed71cb9d226f28e8e81c365e1830cc8aacb5736f1", "alt": "Two panels. Left: the curve 2 - 2 cos theta for theta from -pi to pi, a valley that is 0 at theta = 0 and 4 at the two ends. Right: a histogram of its values on [0, 4] in 40 bars, tall at both ends and low in the middle, with the arcsine density drawn over it as a U-shaped curve that follows the bars."}</metadata>
+<metadata id="m3-figure">{"name": "n12-spbd-opening", "source": "figs/N12/n12-spbd-opening.py", "function": "opening", "labels": ["fig:spbd-opening"], "sha256": "209cb4c73cc4566c985b120ed71cb9d226f28e8e81c365e1830cc8aacb5736f1", "alt": "Hai phần. Bên trái: đường cong 2 - 2 cos theta với theta từ -pi đến pi, có hình thung lũng, bằng 0 tại theta = 0 và bằng 4 ở hai đầu. Bên phải: biểu đồ tần suất các giá trị của nó trên [0, 4] gồm 40 cột, cao ở hai đầu và thấp ở giữa, với mật độ arcsin vẽ chồng lên dưới dạng một đường cong hình chữ U đi theo các cột."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

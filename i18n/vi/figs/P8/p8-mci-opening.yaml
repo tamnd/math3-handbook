@@ -1,3 +1,5 @@
 # The labels of figs/P8/p8-mci-opening.py in Vietnamese.
 '(a)~$e^A$ and $e^B$': '(a)~$e^A$ và $e^B$'
 '(b)~$e^{A+B}$ and $e^{A/2} e^B e^{A/2}$': '(b)~$e^{A+B}$ và $e^{A/2} e^B e^{A/2}$'
+alt:
+  p8-mci-opening: 'Hai phần với các elip quanh gốc tọa độ và một đường tròn đơn vị nhỏ nét chấm. (a) Một elip dài và mảnh dọc theo trục ngang và một elip nét đứt bằng nó dọc theo đường chéo. (b) Hai elip dài và mảnh nằm giữa hai hướng này, có hướng gần như nhau, trong đó elip nét đứt dài hơn và mảnh hơn một chút.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.86pt" height="66.75pt" viewBox="0 0 304.86 66.75">
-<!-- figure s11-how-reduce from figs/S11/s11-how-reduce.py; fig:how-reduce -->
-<metadata id="m3-figure">{"name": "s11-how-reduce", "source": "figs/S11/s11-how-reduce.py", "function": "", "labels": ["fig:how-reduce"], "sha256": "c06a019aff0e6ace1cc2a6ae403ea07ecf0bc17aeb62211278e5f29dd5e6980c"}</metadata>
+<!-- figure s11-how-reduce from figs/S11/s11-how-reduce.py, function tikz; fig:how-reduce -->
+<metadata id="m3-figure">{"name": "s11-how-reduce", "source": "figs/S11/s11-how-reduce.py", "function": "tikz", "labels": ["fig:how-reduce"], "sha256": "54efb34e0b7a6f6403751feb1c0159023e1886fff426c28249330954fc797bf2", "alt": "A table of three equations with the form a x equals b, the numbers a and b, and the solutions. The first equation becomes 2x equals minus 6, with the solution minus 3. The second becomes 0x equals minus 5, with no solution. The third becomes 0x equals 0, and every number is a solution."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

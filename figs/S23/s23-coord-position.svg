@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="149.78pt" height="130.69pt" viewBox="0 0 149.78 130.69">
-<!-- figure s23-coord-position from figs/S23/s23-coord-position.py; fig:coord-position -->
-<metadata id="m3-figure">{"name": "s23-coord-position", "source": "figs/S23/s23-coord-position.py", "function": "", "labels": ["fig:coord-position"], "sha256": "430d578eaf3a2907d958a03447396ce68fcd54366e82b604fdda7e4df9012158"}</metadata>
+<!-- figure s23-coord-position from figs/S23/s23-coord-position.py, function tikz; fig:coord-position -->
+<metadata id="m3-figure">{"name": "s23-coord-position", "source": "figs/S23/s23-coord-position.py", "function": "tikz", "labels": ["fig:coord-position"], "sha256": "dc92e51fd863a6ebd10a393678c85e7c1069992dbd2cfb102967f125935f055c", "alt": "Axes x and y on a grid. The arrow a goes from O to the point A, 1 right and 3 up, and the arrow b goes from O to the point B, 5 right and 4 up. The coloured arrow b minus a goes from A to B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

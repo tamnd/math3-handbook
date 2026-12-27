@@ -1,0 +1,3 @@
+# The words of figs/P8/p8-mci-bernstein.py in Vietnamese.
+alt:
+  p8-mci-bernstein: 'Ba đường theo t từ 8 đến 36. Đường nét liền giảm từ 1 xuống 0 giữa t = 11 và t = 15. Đường nét đứt bằng 1 cho đến t = 21 rồi giảm xuống gần 0 tại t = 34. Một đường thẳng đứng nét chấm tại 20.7 đánh dấu cận của kỳ vọng.'

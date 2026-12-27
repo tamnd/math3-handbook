@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180.23pt" height="180.23pt" viewBox="0 0 180.23 180.23">
-<!-- figure s1-skip-count-chart from figs/S1/s1-skip-count-chart.py; fig:skip-count-chart -->
-<metadata id="m3-figure">{"name": "s1-skip-count-chart", "source": "figs/S1/s1-skip-count-chart.py", "function": "", "labels": ["fig:skip-count-chart"], "sha256": "dad8a52fb3b9ea799226a1f087ead3a124dd8f5cbd17c3c61651e6d5db13a415"}</metadata>
+<!-- figure s1-skip-count-chart from figs/S1/s1-skip-count-chart.py, function tikz; fig:skip-count-chart -->
+<metadata id="m3-figure">{"name": "s1-skip-count-chart", "source": "figs/S1/s1-skip-count-chart.py", "function": "tikz", "labels": ["fig:skip-count-chart"], "sha256": "55eebd364360859dcdfe3a2588918307d43e57fc32b26c818848980045868d60", "alt": "The hundred chart from 1 to 100. The column of the numbers that end in 5 and the column of the numbers that end in 0 are tinted. The numbers 10, 20, 30 and so on to 100 also have a ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -2,3 +2,5 @@
 tall: cao
 square: vuông
 wide: rộng
+alt:
+  a1-svd-factors: 'Ba hàng hình khối của A = U Sigma V chuyển vị: một ma trận cao, một ma trận vuông và một ma trận rộng. Trong U, r cột đầu có màu đậm, trong V chuyển vị, r hàng đầu có màu đậm, và Sigma có r ô đậm trên đường chéo của nó.'

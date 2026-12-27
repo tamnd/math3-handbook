@@ -1,2 +1,4 @@
 # The labels of figs/A1/a1-power-convergence.py in Vietnamese.
 error: sai số
+alt:
+  a1-power-convergence: 'Ba đường đi xuống trên thang lũy thừa của 10 theo số bước. Đường dốc nhất đạt khoảng 10 mũ -12 sau 30 bước, đường ở giữa đạt 10 mũ -9, và đường thoải nhất chỉ đạt khoảng 10 mũ -1.5.'

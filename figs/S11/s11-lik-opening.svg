@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.03pt" height="94.73pt" viewBox="0 0 295.03 94.73">
-<!-- figure s11-lik-opening from figs/S11/s11-lik-opening.py; fig:lik-opening -->
-<metadata id="m3-figure">{"name": "s11-lik-opening", "source": "figs/S11/s11-lik-opening.py", "function": "", "labels": ["fig:lik-opening"], "sha256": "2c7998e8a58a009e9f57d2996d250ed836472a6f19897cbc309b4cdfc65fdf0e"}</metadata>
+<!-- figure s11-lik-opening from figs/S11/s11-lik-opening.py, function tikz; fig:lik-opening -->
+<metadata id="m3-figure">{"name": "s11-lik-opening", "source": "figs/S11/s11-lik-opening.py", "function": "tikz", "labels": ["fig:lik-opening"], "sha256": "b4b7d23c4ac2ba12c8812e1088d5a470a3478024831d5eaa922de9f3cac6b47d", "alt": "(a), a heap: 3 long tiles x, 1 dashed long tile minus x, 4 unit tiles and 2 dashed tiles minus 1 lie mixed. (b), sorted: the long tiles stand in one row and the small tiles in another; a loop holds one x and the minus x, and a second loop holds two unit tiles and the two tiles minus 1. (c): 2 long tiles x and 2 unit tiles are left, 2x plus 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

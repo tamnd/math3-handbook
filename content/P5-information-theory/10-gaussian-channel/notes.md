@@ -12,7 +12,7 @@ Shannon's argument for the entropy power inequality was not complete. A. J. Stam
 
 ## Where it goes
 
-Chapter 11 asks how many bits describe a normal variable up to a given mean square error, and the answer looks like $C$ read backwards. Chapter 12 has two receivers with different noise and uses @lem:gchn-product-bound for its converse. C4 (Optimization) finds the water level by the conditions of Karush, Kuhn and Tucker. N8 (Fourier Analysis) proves the sampling theorem.
+Chapter 11 asks how many bits describe a normal variable up to a given mean square error, and the answer looks like $C$ read backwards. Chapter 12 has two senders on one channel with normal noise and uses @lem:gchn-product-bound for its converse. C4 (Optimization) finds the water level by the conditions of Karush, Kuhn and Tucker. N8 (Fourier Analysis) proves the sampling theorem.
 
 The next term after $nC$ is $-\sqrt{nV} \, Q^{-1}(\delta)$ for an allowed error $\delta$, as in @cor:ccth-dispersion. For the power constraint of this chapter $V$ is the number of @eq:gchn-dispersion [@polyanskiy2010].
 

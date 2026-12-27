@@ -1,3 +1,5 @@
 # The labels of figs/S11/s11-for-temp-machine.py in Vietnamese.
 '(a) the formula and its undo': '(a) công thức và máy ngược'
 '(b) forward and back for $C = 100$': '(b) đi tới và đi lùi với $C = 100$'
+alt:
+  s11-for-temp-machine: '(a): ở hàng trên, C đi qua máy nhân 1.8, cho ra 1.8 C, rồi qua máy cộng 32 và ra thành F. Ở hàng dưới, từ phải sang trái, F đi qua máy trừ 32 rồi qua máy chia cho 1.8 và ra thành C. (b): hai dòng với C bằng 100: 1.8 nhân 100 cộng 32 bằng 212, và 212 trừ 32, chia cho 1.8, bằng 100.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.38pt" height="119.13pt" viewBox="0 0 316.38 119.13">
 <!-- figure p8-mci-monotone from figs/P8/p8-mci-monotone.py, function monotone; fig:mci-monotone -->
-<metadata id="m3-figure">{"name": "p8-mci-monotone", "source": "figs/P8/p8-mci-monotone.py", "function": "monotone", "labels": ["fig:mci-monotone"], "sha256": "1711f277041f7b3241fac734596890240302cdabe889d037520b127d8e985cdd", "alt": "Two panels over s from 0 to 3. (a) The solid curve for the exponential function and the dashed curve for the square start at 0 and are negative for every s &gt; 0. (b) The solid curve for the logarithm and the dashed curve for minus the inverse start at 0 and are positive for every s &gt; 0."}</metadata>
+<metadata id="m3-figure">{"name": "p8-mci-monotone", "source": "figs/P8/p8-mci-monotone.py", "function": "monotone", "labels": ["fig:mci-monotone"], "sha256": "1711f277041f7b3241fac734596890240302cdabe889d037520b127d8e985cdd", "alt": "Hai phần theo s từ 0 đến 3. (a) Đường cong nét liền của hàm mũ và đường cong nét đứt của hàm bình phương bắt đầu từ 0 và âm với mọi s &gt; 0. (b) Đường cong nét liền của lôgarit và đường cong nét đứt của hàm trừ nghịch đảo bắt đầu từ 0 và dương với mọi s &gt; 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

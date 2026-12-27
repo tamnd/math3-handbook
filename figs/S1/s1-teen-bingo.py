@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 LAN = [11, 13, 14, 16, 17, 18]
@@ -28,7 +30,13 @@ def board(x, y, nums, cover):
     return o
 
 
-def tikz() -> str:
+ALT = ("Two cards, 7 and 6, with a plus sign between them and an arrow to the number 13 on Lan's board. Lan's "
+       "board has 11, 13, 14, 16, 17 and 18, with counters on 13 and 16. Ben's board has 11, 12, 13, 15, 16 and "
+       "18, with a counter on 11.")
+
+
+@figure("s1-teen-bingo", alt=ALT)
+def tikz(_canvas) -> str:
     assert len(set(LAN)) == 6 and len(set(BEN)) == 6 and all(11 <= n <= 18 for n in LAN + BEN)
     s = C1 + C2
     assert s in LAN

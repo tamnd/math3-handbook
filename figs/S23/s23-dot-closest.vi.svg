@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="207.09pt" height="133.56pt" viewBox="0 0 207.09 133.56">
-<!-- figure s23-dot-closest from figs/S23/s23-dot-closest.py; fig:dot-closest -->
-<metadata id="m3-figure">{"name": "s23-dot-closest", "source": "figs/S23/s23-dot-closest.py", "function": "", "labels": ["fig:dot-closest"], "sha256": "123587644fd1104dd7684e6e5a17daf48bd23cc908fb65c61a124e9a890b781f"}</metadata>
+<!-- figure s23-dot-closest from figs/S23/s23-dot-closest.py, function tikz; fig:dot-closest -->
+<metadata id="m3-figure">{"name": "s23-dot-closest", "source": "figs/S23/s23-dot-closest.py", "function": "tikz", "labels": ["fig:dot-closest"], "sha256": "53c511cb033aa1f86a283481f2a187d778724eb6c9ce0269a6a513d07508751d", "alt": "Một lưới ô vuông có đường thẳng của v đi qua O. Một mũi tên đi từ O đến điểm P, 1 sang phải và 5 lên trên. Một đoạn nét đứt dài căn bậc hai của 16.2 đi từ P đến đường thẳng và vuông góc với nó tại điểm F. Một mũi tên tô màu đi từ O đến F."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

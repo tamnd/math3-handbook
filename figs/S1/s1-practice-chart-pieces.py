@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 CELL = 0.75
@@ -17,7 +19,15 @@ PIECES = [(45, [(0, 0), (-1, 0), (1, 0), (0, -1), (0, 1)], {(0, 0), (1, 0)}),
           (89, [(0, 0), (1, 0), (0, 1), (-1, 1)], {(1, 0), (-1, 1)})]
 
 
-def tikz() -> str:
+ALT = ("Four pieces of a hundred chart with some blank cells. (a) A cross: 35 above, 44 on the left, 55 below; the "
+       "middle cell and the right cell are blank. (b) A blank cell above 28, with 29 to the right of 28, 38 below "
+       "28, and a blank cell to the right of 38. (c) A row with 62, 63 and a blank cell; below the blank cell "
+       "stands 74, and below 74 another blank cell. (d) 89 with a blank cell to its right; below 89 stands 99, "
+       "with a blank cell to its left.")
+
+
+@figure("s1-practice-chart-pieces", alt=ALT)
+def tikz(_canvas) -> str:
     o, cx = "", 0.6
     for k, (n0, cells, hidden) in enumerate(PIECES):
         left = min(dc for dc, dr in cells)

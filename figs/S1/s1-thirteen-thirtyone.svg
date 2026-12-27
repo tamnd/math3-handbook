@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="233.74pt" height="93.46pt" viewBox="0 0 233.74 93.46">
-<!-- figure s1-thirteen-thirtyone from figs/S1/s1-thirteen-thirtyone.py; fig:thirteen-thirtyone -->
-<metadata id="m3-figure">{"name": "s1-thirteen-thirtyone", "source": "figs/S1/s1-thirteen-thirtyone.py", "function": "", "labels": ["fig:thirteen-thirtyone"], "sha256": "d06e7e0e30c013de1c55a0b88b09214bca2b15390bbaefb1472882c3b86eba92"}</metadata>
+<!-- figure s1-thirteen-thirtyone from figs/S1/s1-thirteen-thirtyone.py, function tikz; fig:thirteen-thirtyone -->
+<metadata id="m3-figure">{"name": "s1-thirteen-thirtyone", "source": "figs/S1/s1-thirteen-thirtyone.py", "function": "tikz", "labels": ["fig:thirteen-thirtyone"], "sha256": "4589cfbea46de761795b5fe5fcd949b1cec1c844c37c9b92d7fdca4bfd7502bc", "alt": "Left, (a): one bundle of ten sticks and 3 loose sticks, with the number 13. Right, (b): 3 bundles of ten sticks and 1 loose stick, with the number 31."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -4,3 +4,5 @@
 '(c) add $6$': '(c) cộng $6$'
 '(d) halve': '(d) chia đôi'
 '(e) take away $n$': '(e) trừ $n$'
+alt:
+  s11-let-opening: 'Năm phần nối với nhau bằng mũi tên. (a), nghĩ một số n: một hộp n. (b), gấp đôi: hai hộp, 2n. (c), cộng 6: hai hộp và 6 ô vuông nhỏ, 2n cộng 6. (d), chia đôi: một hộp và 3 ô vuông, n cộng 3. (e), trừ n: cái hộp bị gạch chéo và còn lại 3 ô vuông, 3.'

@@ -5,11 +5,18 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from fractions import Fraction
 
+from mhb.figlib import figure  # noqa: E402
+
 SALE, OFF = 64, 20
 W = 1.3
 
 
-def tikz() -> str:
+ALT = ("A bar x made of 5 equal parts of 20 percent. The first 4 parts are tinted, and the measure under them says "
+       "80 percent of x equals 64. The last part is dashed and marked off.")
+
+
+@figure("s11-fra-percent", alt=ALT)
+def tikz(_canvas) -> str:
     parts = 100 // OFF
     one = Fraction(SALE, parts - 1)
     x = one * parts

@@ -27,11 +27,7 @@ def separation(c):
         middle = not two
         c.rounded_rect(x, -HIGH, x + BOX, HIGH, 0.1, color="accent" if middle else "ink",
                        fill=tint("accent", 0.85) if middle else "white", width=0.9)
-        if middle:
-            c.text((x + BOX / 2, 0), one, size="footnotesize")
-        else:
-            c.text((x + BOX / 2, 0.2), one, size="footnotesize")
-            c.text((x + BOX / 2, -0.2), two, size="footnotesize")
+        c.text((x + BOX / 2, 0), one if middle else r"\shortstack{" + one + r"\\" + two + "}", size="footnotesize")
     for (x0, x1), name in zip(ARROWS, LETTERS):
         c.arrow((x0, 0), (x1 - 0.03, 0), width=0.9)
         c.label(((x0 + x1) / 2 - 0.03, 0), name, pos="above", size="footnotesize", gap=4)

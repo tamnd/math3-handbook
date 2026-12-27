@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208.79pt" height="137.66pt" viewBox="0 0 208.79 137.66">
-<!-- figure s11-bot-parallel from figs/S11/s11-bot-parallel.py; fig:bot-parallel -->
-<metadata id="m3-figure">{"name": "s11-bot-parallel", "source": "figs/S11/s11-bot-parallel.py", "function": "", "labels": ["fig:bot-parallel"], "sha256": "2ead667d54e69b30bb3f44f6cdb976f7ab37031cc7d3a75e751338d705a409e4"}</metadata>
+<!-- figure s11-bot-parallel from figs/S11/s11-bot-parallel.py, function tikz; fig:bot-parallel -->
+<metadata id="m3-figure">{"name": "s11-bot-parallel", "source": "figs/S11/s11-bot-parallel.py", "function": "tikz", "labels": ["fig:bot-parallel"], "sha256": "b99347cc96af1370d7877f7b5938867b32352ab1b85c72fec589f6e7c6e37660", "alt": "Two rising parallel lines on a grid for x from 0 to 6. The line y equals x plus 5 lies above the line y equals x plus 2. Upright arrows at x equal to 1 and at x equal to 4 show the gap between the lines, 3 each time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,3 +1,5 @@
 # The labels of figs/S1/s1-sides-corners.py in Vietnamese.
 'side': 'cạnh'
 'corner': 'đỉnh'
+alt:
+  s1-sides-corners: 'Ba hình phẳng. (a) Một hình tam giác có chấm ở mỗi đỉnh trong 3 đỉnh; một mũi tên với chữ đỉnh chỉ vào đỉnh trên cùng, và đường kẻ dưới cùng đậm hơn, có chữ cạnh. (b) Một hình chữ nhật có chấm ở mỗi đỉnh trong 4 đỉnh. (c) Một hình tròn, không có đỉnh nào.'

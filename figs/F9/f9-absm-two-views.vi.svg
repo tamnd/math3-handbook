@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.36pt" height="155.85pt" viewBox="0 0 358.36 155.85">
 <!-- figure f9-absm-two-views from figs/F9/f9-absm-two-views.py, function two_views; fig:absm-two-views -->
-<metadata id="m3-figure">{"name": "f9-absm-two-views", "source": "figs/F9/f9-absm-two-views.py", "function": "two_views", "labels": ["fig:absm-two-views"], "sha256": "69e520721d5e07d242826e5ee5377a69fca388ee575849117c5f7dddedf99811", "alt": "Two panels, each with a frame labelled M that contains a column of dots for omega and a column of dots for P. Left panel: solid arrows of a list h go from omega to P, and one ringed dot d_h of P has no arrow. Right panel: dashed arrows of g go from omega to P and reach every dot. The letter g and a hollow point d stand outside the frame."}</metadata>
+<metadata id="m3-figure">{"name": "f9-absm-two-views", "source": "figs/F9/f9-absm-two-views.py", "function": "two_views", "labels": ["fig:absm-two-views"], "sha256": "69e520721d5e07d242826e5ee5377a69fca388ee575849117c5f7dddedf99811", "alt": "Hai phần, mỗi phần có một khung với nhãn M chứa một cột chấm cho omega và một cột chấm cho P. Phần bên trái: các mũi tên nét liền của một danh sách h đi từ omega đến P, và một chấm d_h của P được khoanh tròn mà không có mũi tên nào. Phần bên phải: các mũi tên nét đứt của g đi từ omega đến P và đạt đến mọi chấm. Chữ g và một điểm rỗng d nằm ngoài khung."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

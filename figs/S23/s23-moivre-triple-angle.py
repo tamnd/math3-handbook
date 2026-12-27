@@ -7,6 +7,8 @@ cos 140 deg. Method: the script checks 4x^3 - 3x = 1/2 at the three values and d
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -101,7 +103,13 @@ def Q(x, y):
     return complex(x, y * SY / S)
 
 
-def tikz() -> str:
+ALT = ("The graph of y equals 4 x cubed minus 3x for x from minus 1 to 1 and the horizontal line y equals one "
+       "half. They meet at three marked points with the x values cosine of 140 degrees and cosine of 100 degrees, "
+       "both negative, and cosine of 20 degrees, close to 1.")
+
+
+@figure("s23-moivre-triple-angle", alt=ALT)
+def tikz(_canvas) -> str:
     xs = [math.cos(math.radians(d)) for d in (20, 100, 140)]
     for x in xs:
         assert close(4 * x ** 3 - 3 * x, 0.5)

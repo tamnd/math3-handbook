@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.14pt" height="119.16pt" viewBox="0 0 320.14 119.16">
 <!-- figure p8-rmn-angle from figs/P8/p8-rmn-angle.py, function angles; fig:rmn-angle -->
-<metadata id="m3-figure">{"name": "p8-rmn-angle", "source": "figs/P8/p8-rmn-angle.py", "function": "angles", "labels": ["fig:rmn-angle"], "sha256": "b89967dc5185db65894f6745dc5c176325f4e5182a6569af2bae5f5db795e0cc", "alt": "(a) Two unit vectors from the origin: x along the horizontal axis and y turned up by 15.5 degrees, with a part of the unit circle. (b) The solid curve of the sine rises from 0 to 0.38 at r = 0.5, below the dashed line 2r."}</metadata>
+<metadata id="m3-figure">{"name": "p8-rmn-angle", "source": "figs/P8/p8-rmn-angle.py", "function": "angles", "labels": ["fig:rmn-angle"], "sha256": "b89967dc5185db65894f6745dc5c176325f4e5182a6569af2bae5f5db795e0cc", "alt": "(a) Hai vectơ đơn vị từ gốc tọa độ: x dọc theo trục ngang và y quay lên 15.5 độ, với một phần của đường tròn đơn vị. (b) Đường cong nét liền của sin tăng từ 0 đến 0.38 tại r = 0.5, nằm dưới đường thẳng nét đứt 2r."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

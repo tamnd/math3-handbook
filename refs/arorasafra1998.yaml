@@ -1,0 +1,12 @@
+key: arorasafra1998
+type: article
+authors: [Sanjeev Arora, Shmuel Safra]
+title: "Probabilistic checking of proofs: a new characterization of NP"
+journal: Journal of the ACM
+volume: 45
+number: 1
+year: 1998
+pages: 70-122
+doi: 10.1145/273865.273901
+open: false
+note: Characterizes NP by proofs that are checked with a logarithmic number of random bits and a sublogarithmic number of queries.

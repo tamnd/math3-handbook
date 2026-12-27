@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="142.96pt" viewBox="0 0 377.47 142.96">
 <!-- figure n12-ston-group from figs/N12/n12-ston-group.py, function group; fig:ston-group -->
-<metadata id="m3-figure">{"name": "n12-ston-group", "source": "figs/N12/n12-ston-group.py", "function": "group", "labels": ["fig:ston-group"], "sha256": "706803fe35e8bdfb37638e36d0fa2977c15fe1ffcec1202d2172ef3921503d7c", "alt": "Two panels. Left: a figure-eight curve through the origin, spanning x from -1 to 1 and y from -0.5 to 0.5, with marked points at (1, 0) for s = 0, at the origin for s = pi/2 and 3 pi/2, and at (-1, 0) for s = pi. Right: three periodic curves on [0, 2 pi], each a shifted copy of the first, with values between about -1.3 and 1.3."}</metadata>
+<metadata id="m3-figure">{"name": "n12-ston-group", "source": "figs/N12/n12-ston-group.py", "function": "group", "labels": ["fig:ston-group"], "sha256": "706803fe35e8bdfb37638e36d0fa2977c15fe1ffcec1202d2172ef3921503d7c", "alt": "Hai phần. Bên trái: một đường cong hình số tám qua gốc tọa độ, với x từ -1 đến 1 và y từ -0.5 đến 0.5, có các điểm đánh dấu tại (1, 0) ứng với s = 0, tại gốc tọa độ ứng với s = pi/2 và 3 pi/2, và tại (-1, 0) ứng với s = pi. Bên phải: ba đường cong tuần hoàn trên [0, 2 pi], mỗi đường là một bản tịnh tiến của đường đầu tiên, với giá trị từ khoảng -1.3 đến 1.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

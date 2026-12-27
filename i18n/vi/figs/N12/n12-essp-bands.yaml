@@ -2,3 +2,5 @@
 '$\text{gap}$': '$\text{khe}$'
 '(a)~$\sigma(H(\theta))$ for $a = 1$': '(a)~$\sigma(H(\theta))$ với $a = 1$'
 '(b)~$\sigma(H)$ against $a$': '(b)~$\sigma(H)$ theo $a$'
+alt:
+  n12-essp-bands: 'Hai phần. Bên trái: theo theta từ 0 đến 2 pi, một đường cong ở trên đi từ sqrt 5 xuống 1 tại theta = pi rồi trở lại, và ảnh đối xứng của nó ở dưới 0; hai thanh đậm trên trục đứng, từ 1 đến sqrt 5 và từ -sqrt 5 đến -1, với các dải nhạt chạy ngang. Bên phải: theo a từ 0 đến 3, hai dải tô màu, dải trên nằm giữa đường thẳng a và đường cong sqrt(a^2 + 4), dải dưới là ảnh đối xứng của nó, với khe giữa chúng mở ra từ 0.'

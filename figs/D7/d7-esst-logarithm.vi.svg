@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.15pt" height="175.22pt" viewBox="0 0 382.15 175.22">
 <!-- figure d7-esst-logarithm from figs/D7/d7-esst-logarithm.py, function logarithm; fig:esst-logarithm -->
-<metadata id="m3-figure">{"name": "d7-esst-logarithm", "source": "figs/D7/d7-esst-logarithm.py", "function": "logarithm", "labels": ["fig:esst-logarithm"], "sha256": "fb842ce10bead1d1dae93ade1d084243f20b090b7c362ecad75e674b3712dbf5", "alt": "Two rising sequences of points against the logarithm of n to base 2, from 4 to 40. The lower one, the size of the parts in every graph of density one half, grows by about one when n doubles. The upper one, a size that some graph avoids, grows by about two."}</metadata>
+<metadata id="m3-figure">{"name": "d7-esst-logarithm", "source": "figs/D7/d7-esst-logarithm.py", "function": "logarithm", "labels": ["fig:esst-logarithm"], "sha256": "fb842ce10bead1d1dae93ade1d084243f20b090b7c362ecad75e674b3712dbf5", "alt": "Hai dãy điểm tăng theo lôgarit cơ số 2 của n, từ 4 đến 40. Dãy phía dưới là kích thước của các phần có trong mọi đồ thị có mật độ một nửa, tăng khoảng một đơn vị khi n tăng gấp đôi. Dãy phía trên là một kích thước mà có đồ thị không chứa, tăng khoảng hai đơn vị."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

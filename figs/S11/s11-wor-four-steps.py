@@ -5,6 +5,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 PRICE, DELIVERY, BILL = 6, 15, 117
 N = (BILL - DELIVERY) // PRICE
 W, H = 2.7, 1.5
@@ -18,7 +20,13 @@ def card(lines):
     return out
 
 
-def tikz() -> str:
+ALT = ("Four boxes joined by arrows. (a), name: n shirts. (b), write: 6n plus 15 equals 117. (c), solve: 6n equals "
+       "102, n equals 17. (d), check, answer: 17 times 6 plus 15 equals 117, 17 shirts. A dashed arrow marked the "
+       "story goes from the last box back to the first.")
+
+
+@figure("s11-wor-four-steps", alt=ALT)
+def tikz(_canvas) -> str:
     assert PRICE * N + DELIVERY == BILL
     items = [
         (card(["$n$", "shirts"]), W, "name"),

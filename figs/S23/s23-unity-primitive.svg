@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.71pt" height="111.58pt" viewBox="0 0 321.71 111.58">
-<!-- figure s23-unity-primitive from figs/S23/s23-unity-primitive.py; fig:unity-primitive -->
-<metadata id="m3-figure">{"name": "s23-unity-primitive", "source": "figs/S23/s23-unity-primitive.py", "function": "", "labels": ["fig:unity-primitive"], "sha256": "0178b1d269dd1a25fc372e4fa806fc31d6a5b8329a147bbe7f9338e37894991c"}</metadata>
+<!-- figure s23-unity-primitive from figs/S23/s23-unity-primitive.py, function tikz; fig:unity-primitive -->
+<metadata id="m3-figure">{"name": "s23-unity-primitive", "source": "figs/S23/s23-unity-primitive.py", "function": "tikz", "labels": ["fig:unity-primitive"], "sha256": "af1767176359e00f7574af808963633c527eb46ab743d55fea6ff1edb3410981", "alt": "Three circles with twelve points at equal distances. (a), primitive, filled: omega and its powers 5, 7 and 11 are filled dots, the other eight are open. (b), powers of omega to the power 5: the path visits all twelve points and draws a star. (c), powers of omega to the power 4: the path visits only three points and draws a triangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -2,3 +2,5 @@
 '$1{,}000$': '$1000$'
 '(a)~the length': '(a)~độ dài'
 '(b)~the length divided by $\sqrt{n}$': '(b)~độ dài chia cho $\sqrt{n}$'
+alt:
+  p8-rvd-opening: 'Hai phần, mỗi phần có ba cột gồm 150 điểm, ứng với các số chiều 2, 20 và 1000. (a) Các độ dài: các cột ở gần 1.25, 4.4 và 31.6, và mỗi cột chỉ cao vài đơn vị. (b) Các độ dài chia cho căn bậc hai của n: cột với n = 2 đi từ gần 0 đến 2.35, cột với n = 20 đi từ 0.5 đến 1.4, và cột với n = 1000 là một thanh ngắn ở mức 1.'

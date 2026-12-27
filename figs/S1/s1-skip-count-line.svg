@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.7pt" height="151.13pt" viewBox="0 0 382.7 151.13">
-<!-- figure s1-skip-count-line from figs/S1/s1-skip-count-line.py; fig:skip-count-line -->
-<metadata id="m3-figure">{"name": "s1-skip-count-line", "source": "figs/S1/s1-skip-count-line.py", "function": "", "labels": ["fig:skip-count-line"], "sha256": "3f32409101bc22e3bf0606ec2acf11ce851f0d4682e636d79eea1c29a36cf5aa"}</metadata>
+<!-- figure s1-skip-count-line from figs/S1/s1-skip-count-line.py, function tikz; fig:skip-count-line -->
+<metadata id="m3-figure">{"name": "s1-skip-count-line", "source": "figs/S1/s1-skip-count-line.py", "function": "tikz", "labels": ["fig:skip-count-line"], "sha256": "cca946bd11896defa93995336c1c23b59186cf48c26a8ea8da39303b1cfa3f8c", "alt": "Three number lines with ten equal jumps each, starting at 0. Top, (a): jumps of 2 up to 20. Middle, (b): jumps of 5 up to 50. Bottom, (c): jumps of 10 up to 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

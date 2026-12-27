@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.4pt" height="156.41pt" viewBox="0 0 377.4 156.41">
 <!-- figure n12-qfrm-friedrichs from figs/N12/n12-qfrm-friedrichs.py, function friedrichs; fig:qfrm-friedrichs -->
-<metadata id="m3-figure">{"name": "n12-qfrm-friedrichs", "source": "figs/N12/n12-qfrm-friedrichs.py", "function": "friedrichs", "labels": ["fig:qfrm-friedrichs"], "sha256": "8d422558e3586622e7d7345761f5655dec2c64a6d85a59f174ca302cf4afc76f", "alt": "A horizontal axis from -7 to 11 with five rows above it, one for each extension. Each row has one dot at its first eigenvalue: Dirichlet at pi squared, about 9.87; Robin with h = 10 at 6.90; Neumann at 0; Robin with h = -2 at -5.76; Krein at 0, marked times 2. A dashed vertical line at pi squared marks the lower bound of the operator on test functions; only the Dirichlet dot lies on it."}</metadata>
+<metadata id="m3-figure">{"name": "n12-qfrm-friedrichs", "source": "figs/N12/n12-qfrm-friedrichs.py", "function": "friedrichs", "labels": ["fig:qfrm-friedrichs"], "sha256": "8d422558e3586622e7d7345761f5655dec2c64a6d85a59f174ca302cf4afc76f", "alt": "Một trục ngang từ -7 đến 11 với năm hàng phía trên, mỗi mở rộng một hàng. Mỗi hàng có một chấm tại trị riêng đầu tiên của nó: Dirichlet tại pi bình phương, khoảng 9.87; Robin với h = 10 tại 6.90; Neumann tại 0; Robin với h = -2 tại -5.76; Krein tại 0, ghi thêm nhân 2. Một đường thẳng đứng nét đứt tại pi bình phương đánh dấu cận dưới của toán tử trên các hàm thử; chỉ chấm Dirichlet nằm trên đường này."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

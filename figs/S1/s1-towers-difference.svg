@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="115.09pt" height="161.35pt" viewBox="0 0 115.09 161.35">
-<!-- figure s1-towers-difference from figs/S1/s1-towers-difference.py; fig:towers-difference -->
-<metadata id="m3-figure">{"name": "s1-towers-difference", "source": "figs/S1/s1-towers-difference.py", "function": "", "labels": ["fig:towers-difference"], "sha256": "677ef697ea4b86fbb8141cb6b6d6ca35935e6166732424599e3c27f8fdbe7ebc"}</metadata>
+<!-- figure s1-towers-difference from figs/S1/s1-towers-difference.py, function tikz; fig:towers-difference -->
+<metadata id="m3-figure">{"name": "s1-towers-difference", "source": "figs/S1/s1-towers-difference.py", "function": "tikz", "labels": ["fig:towers-difference"], "sha256": "1ee12fde35a68805f32009d6d2caf04c3f7eb8547e163aed8757f1da8804ef8d", "alt": "A tower of 5 cubes and a tower of 8 cubes side by side. A dashed line runs at the top of the tower of 5. Above the line the tower of 8 has 3 more cubes, drawn darker, with a bracket and the number 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

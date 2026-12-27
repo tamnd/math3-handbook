@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.74pt" height="140.47pt" viewBox="0 0 381.74 140.47">
 <!-- figure n12-ston-trotter from figs/N12/n12-ston-trotter.py, function trotter; fig:ston-trotter -->
-<metadata id="m3-figure">{"name": "n12-ston-trotter", "source": "figs/N12/n12-ston-trotter.py", "function": "trotter", "labels": ["fig:ston-trotter"], "sha256": "dddc7f4ac7af9f870c69218009339e244c4ef67052a7c7b8eb319b810ab1fe5d", "alt": "Two panels. Left: on logarithmic axes, the Lie errors fall along a dashed line of slope -1 to about 7 times 10^-4 at n = 1024, and the Strang errors fall along a dashed line of slope -2 to about 3 times 10^-7. Right: the ratio of successive errors against log10 n, settling at 2 for Lie and at 4 for Strang."}</metadata>
+<metadata id="m3-figure">{"name": "n12-ston-trotter", "source": "figs/N12/n12-ston-trotter.py", "function": "trotter", "labels": ["fig:ston-trotter"], "sha256": "dddc7f4ac7af9f870c69218009339e244c4ef67052a7c7b8eb319b810ab1fe5d", "alt": "Hai phần. Bên trái: trên các trục lôgarit, các sai số Lie giảm dọc theo một đường thẳng nét đứt có hệ số góc -1 xuống khoảng 7 nhân 10^-4 tại n = 1024, và các sai số Strang giảm dọc theo một đường thẳng nét đứt có hệ số góc -2 xuống khoảng 3 nhân 10^-7. Bên phải: tỉ số của các sai số liên tiếp theo log10 n, ổn định ở 2 với Lie và ở 4 với Strang."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

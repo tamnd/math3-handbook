@@ -2,3 +2,5 @@
 '(a)~one sample': '(a)~một mẫu'
 '(b)~largest error': '(b)~sai số lớn nhất'
 finite sets: tập hữu hạn
+alt:
+  p8-vcu-opening: '(a) Một hàm bậc thang tăng từ 0 đến 1 qua 20 bậc, ở gần đường chéo, với một đoạn đậm thẳng đứng tại khoảng cách lớn nhất. (b) Một đồ thị với các trục lôgarit. Các chấm giảm dọc theo một đường thẳng nét đứt có hệ số góc trừ một nửa, từ khoảng 0.3 tại 10 điểm xuống khoảng 0.003 tại 100000 điểm. Một đường ngang nằm ở mức 1.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="147.57pt" height="207.76pt" viewBox="0 0 147.57 207.76">
-<!-- figure s23-dot-turn from figs/S23/s23-dot-turn.py; fig:dot-turn -->
-<metadata id="m3-figure">{"name": "s23-dot-turn", "source": "figs/S23/s23-dot-turn.py", "function": "", "labels": ["fig:dot-turn"], "sha256": "40758c4dc2219fa53f1a308f91f7f85b7d038526f2b604a852699810dddd1c3a"}</metadata>
+<!-- figure s23-dot-turn from figs/S23/s23-dot-turn.py, function tikz; fig:dot-turn -->
+<metadata id="m3-figure">{"name": "s23-dot-turn", "source": "figs/S23/s23-dot-turn.py", "function": "tikz", "labels": ["fig:dot-turn"], "sha256": "1a061fd211cb76a377aa5ec62994aa7984546d300fd98c009ed000955f3fe9a3", "alt": "A grid with axes x and y and three arrows of the same length from the origin. One ends at (4, 1). The two coloured arrows, which end at (minus 1, 4) and at (1, minus 4), point in opposite directions, and each makes a right angle with the first."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

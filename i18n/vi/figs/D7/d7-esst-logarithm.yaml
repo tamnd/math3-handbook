@@ -1,3 +1,5 @@
 # The labels of figs/D7/d7-esst-logarithm.py in Vietnamese.
 'avoided by some graph': 'có đồ thị không chứa'
 'in every graph': 'mọi đồ thị đều chứa'
+alt:
+  d7-esst-logarithm: 'Hai dãy điểm tăng theo lôgarit cơ số 2 của n, từ 4 đến 40. Dãy phía dưới là kích thước của các phần có trong mọi đồ thị có mật độ một nửa, tăng khoảng một đơn vị khi n tăng gấp đôi. Dãy phía trên là một kích thước mà có đồ thị không chứa, tăng khoảng hai đơn vị.'
