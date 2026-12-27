@@ -300,6 +300,20 @@ func names(g Graph, m []int) string {
 	return s
 }
 
+// same tells if two dual solutions are equal, for sets in any order.
+func same(d, e Dual) bool {
+	text := func(d Dual) string {
+		sets := []string{}
+		for _, s := range d.Sets {
+			slices.Sort(s.V)
+			sets = append(sets, fmt.Sprint(s))
+		}
+		slices.Sort(sets)
+		return fmt.Sprint(d.Y, sets)
+	}
+	return text(d) == text(e)
+}
+
 // Section 5.1.
 func TestTowns(t *testing.T) {
 	g := towns()
@@ -332,9 +346,11 @@ func TestTowns(t *testing.T) {
 		}
 	}
 	m, d, _, _ := Perfect(g)
-	t.Log(names(g, m), d)
-	if err := CheckPerfect(g, m, d); err != nil || cost(g, m) != 18 {
+	if err := CheckPerfect(g, m, d); err != nil || names(g, m) != "AB CF DG EH" || cost(g, m) != 18 {
 		t.Fatal(m, d, err)
+	}
+	if want := (Dual{[]int{5, 4, 5, 3, 4, 5, 5, 4}, []Set{{[]int{1, 4, 7}, 1}}}); !same(d, want) { // Section 5.9
+		t.Fatal(d)
 	}
 	if f := CheapestCover(Roads()); cost(Roads(), f) != 18 {
 		t.Fatal(f)
@@ -365,7 +381,6 @@ func TestTwoTriangles(t *testing.T) {
 	if err := CheckPerfect(g, m, book); err != nil {
 		t.Fatal(err)
 	}
-	t.Log(d)
 }
 
 // Section 5.5.
@@ -375,10 +390,14 @@ func TestNet(t *testing.T) {
 	if err := CheckPerfect(g, m, d); err != nil || cost(g, m) != 17 {
 		t.Fatal(m, d, err)
 	}
+	rounds := ""
 	for _, ev := range log {
-		t.Log(ev)
+		rounds += fmt.Sprintf("%d %s %d, ", ev.Phase, ev.Kind, ev.By)
 	}
-	t.Log(d)
+	if rounds != "1 augment 0, 2 grow 2, 2 shrink 1, 2 augment 1, 3 grow 4, 3 expand 1, 3 augment 1, " ||
+		!same(d, Dual{Y: []int{3, 1, 1, 11, 7, 11}}) {
+		t.Fatal(rounds, d)
+	}
 }
 
 // Section 5.8.
@@ -397,33 +416,46 @@ func TestTownsPostman(t *testing.T) {
 	if err := CheckWalk(g, 0, walk); err != nil || length != 66 || cost(g, all) != 57 {
 		t.Fatal(walk, length, err)
 	}
-	t.Log(names(g, walk), pairs)
+	if names(g, walk) != "AH AH AC CD DE EH BH BC CF FG DG DE BE AB" || !reflect.DeepEqual(pairs, [][2]int{{0, 7}, {3, 4}}) {
+		t.Fatal(names(g, walk), pairs)
+	}
+	d, _ := Distances(g)
+	if d[0][7]+d[3][4] != 9 || d[0][4]+d[3][7] != 17 || d[0][3]+d[4][7] != 15 {
+		t.Fatal(d)
+	}
 }
 
+// Section 5.9: the points, the cost, the rounds, the shrinks, the expansions, the moats and the doubled sum of their widths.
 func TestExperiment(t *testing.T) {
-	for _, n := range []int{20, 40, 80, 160} {
-		g, _ := RandomPoints(n, random(uint64(n)))
+	want := [][]int{
+		{20, 1753, 40, 10, 1, 9, 264}, {40, 2304, 66, 6, 1, 5, 86}, {80, 2819, 146, 23, 1, 22, 616}, {160, 3920, 368, 33, 2, 30, 755},
+	}
+	for _, row := range want {
+		g, _ := RandomPoints(row[0], random(uint64(row[0])))
 		m, d, _, log := Perfect(g)
 		if err := CheckPerfect(g, m, d); err != nil {
 			t.Fatal(err)
 		}
-		kinds, moats, halves := map[string]int{}, 0, 0
+		kinds, width := map[string]int{}, 0
 		for _, ev := range log {
 			kinds[ev.Kind]++
 		}
 		for _, s := range d.Sets {
-			moats += s.Y
+			width += s.Y
 		}
-		for _, y := range d.Y {
-			halves += y % 2
+		got := []int{g.N, cost(g, m), len(log), kinds["shrink"], kinds["expand"], len(d.Sets), width}
+		if !reflect.DeepEqual(got, row) {
+			t.Fatal(got, row)
 		}
-		t.Log(n, cost(g, m), len(log), kinds, len(d.Sets), moats, halves)
 	}
-	g, p := RandomPoints(30, random(30))
+	g, _ := RandomPoints(30, random(30)) // an exercise
 	m, d, _, log := Perfect(g)
-	t.Log(p, cost(g, m), len(d.Sets), len(log), d)
+	if CheckPerfect(g, m, d) != nil || cost(g, m) != 2274 || len(d.Sets) != 10 || len(log) != 54 || slices.Min(d.Y) != 3 {
+		t.Fatal(cost(g, m), d, len(log))
+	}
 }
 
+// The bounds of Section 5.3.
 func TestLargestWork(t *testing.T) {
 	for _, n := range []int{50, 100, 200, 400} {
 		rng := random(uint64(n))
@@ -435,14 +467,9 @@ func TestLargestWork(t *testing.T) {
 				}
 			}
 		}
-		mate, w := Largest(g)
-		size := 0
-		for _, x := range mate {
-			if x >= 0 {
-				size++
-			}
+		if _, w := Largest(g); w.Phases > n/2+1 || w.Edges > 2*len(g.Edges)*w.Phases || w.Vertices > 2*n*n*w.Phases {
+			t.Fatal(n, len(g.Edges), w)
 		}
-		t.Log(n, len(g.Edges), size/2, w)
 	}
 }
 
@@ -453,5 +480,89 @@ func TestBridge(t *testing.T) {
 	var w Work
 	if !phase(adj, mate, &w) || !reflect.DeepEqual(mate, []int{1, 0, 4, 5, 2, 3, 7, 6}) || w.Edges != 6 {
 		t.Fatal(mate, w)
+	}
+}
+
+// Section 5.7: the towns without F.
+func TestSevenTowns(t *testing.T) {
+	g := Graph{N: 7}
+	for _, e := range Roads().Edges {
+		if e.U != 5 && e.V != 5 {
+			g.Edges = append(g.Edges, Edge{e.U - e.U/6, e.V - e.V/6, e.Cost})
+		}
+	}
+	if f := CheapestCover(g); len(g.Edges) != 10 || len(f) != 4 || cost(g, f) != 18 {
+		t.Fatal(g, f)
+	}
+}
+
+// The numbers in the exercises and their solutions.
+func TestExercises(t *testing.T) {
+	job, u, v, _, _ := Hungarian([][]int{{2, 3, 5}, {1, 2, 4}, {4, 6, 2}})
+	if !reflect.DeepEqual(u, []int{3, 2, 2}) || !reflect.DeepEqual(v, []int{-1, 0, 0}) || job[2] != 2 {
+		t.Fatal(job, u, v)
+	}
+	d, _ := Distances(Roads())
+	for _, four := range []struct {
+		towns []int
+		y     []int // doubled
+		least int
+	}{{[]int{0, 1, 2, 3}, []int{6, 4, 6, 4}, 10}, {[]int{0, 1, 4, 7}, []int{6, 4, 4, 4}, 9}} {
+		c := make([][]int, 4)
+		for i, a := range four.towns {
+			for _, b := range four.towns {
+				c[i] = append(c[i], d[a][b])
+			}
+		}
+		g := Complete(c)
+		m, _, _, _ := Perfect(g)
+		if err := CheckPerfect(g, m, Dual{Y: four.y}); err != nil || cost(g, m) != four.least {
+			t.Fatal(four, m, err)
+		}
+	}
+	blocks := Graph{N: 12}
+	for x := range 4 {
+		for y := range 3 {
+			if x < 3 {
+				blocks.Edges = append(blocks.Edges, Edge{3*x + y, 3*x + y + 3, 1})
+			}
+			if y < 2 {
+				blocks.Edges = append(blocks.Edges, Edge{3*x + y, 3*x + y + 1, 1})
+			}
+		}
+	}
+	if _, length := Postman(blocks, 0); len(blocks.Edges) != 17 || length != 22 {
+		t.Fatal(length)
+	}
+	six, cross := Graph{N: 6}, []Set{{[]int{0, 1, 2}, 2}, {[]int{2, 3, 4}, 2}} // the vertices are one lower
+	for a := range 6 {
+		for b := a + 1; b < 6; b++ {
+			c := 0
+			for _, s := range cross {
+				if slices.Contains(s.V, a) != slices.Contains(s.V, b) {
+					c++
+				}
+			}
+			six.Edges = append(six.Edges, Edge{a, b, c})
+		}
+	}
+	m, _, _, _ := Perfect(six)
+	if err := CheckPerfect(six, m, Dual{make([]int, 6), cross}); err != nil || cost(six, m) != 2 {
+		t.Fatal(m, err)
+	}
+	largest, sides := 0, 0
+	for mask := range 1 << 8 {
+		w := 0
+		for _, e := range Roads().Edges {
+			if (mask>>e.U^mask>>e.V)&1 == 1 {
+				w += e.Cost
+			}
+		}
+		if w > largest {
+			largest, sides = w, mask
+		}
+	}
+	if largest != 48 || sides != 1<<0|1<<1|1<<3|1<<5 {
+		t.Fatal(largest, sides)
 	}
 }
