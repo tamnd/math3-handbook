@@ -6,7 +6,7 @@ The standard form has the partner $J_0$, and $\omega_0(v, J_0w)$ is the usual in
 
 ## Tamed and compatible
 
-::: definition def:slin-compatible (Tamed and compatible structures)
+::: definition def:slin-compatible (Tamed and compatible structures) {lean="none: Mathlib has no tamed or compatible complex structures"}
 Let $(V, \omega)$ be a symplectic vector space. A complex structure on $V$ is a linear map $J \colon V \to V$ with $J^2 = -1$. It is a **tamed complex structure** if $\omega(v, Jv) > 0$ for all $v \ne 0$. It is a **compatible complex structure** if
 $$ g_J(v, w) = \omega(v, Jw) $$ {#eq:slin-metric}
 is an inner product on $V$.

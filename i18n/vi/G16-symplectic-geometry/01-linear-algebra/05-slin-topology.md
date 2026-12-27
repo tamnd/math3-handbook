@@ -1,7 +1,7 @@
 ---
 title: "Hình dạng của Sp(2n)"
 source: content/G16-symplectic-geometry/01-linear-algebra/05-slin-topology.md
-source_hash: "7a16d950"
+source_hash: "056f09ea"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Phát biểu về $\operatorname{Sp}(2n)$ suy ra từ @thm:slin-polar.
 
 ## Chỉ số của một vòng
 
-::: definition def:slin-maslov-loop (Chỉ số Maslov của một vòng các ma trận)
+::: definition def:slin-maslov-loop (Chỉ số Maslov của một vòng các ma trận) {lean="none: Mathlib has no Maslov index"}
 Cho $P \colon [0, 1] \to \operatorname{Sp}(2n)$ là một vòng, và cho $P(t) = U(t)S(t)$ là dạng cực. **Chỉ số Maslov** $\mu(P)$ là bậc của vòng $t \mapsto \det U(t)$ trong $S^1$.
 :::
 

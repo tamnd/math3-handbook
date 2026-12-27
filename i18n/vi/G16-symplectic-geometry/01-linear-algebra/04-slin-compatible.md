@@ -1,7 +1,7 @@
 ---
 title: "Các cấu trúc phức phù hợp"
 source: content/G16-symplectic-geometry/01-linear-algebra/04-slin-compatible.md
-source_hash: "fc15f6b8"
+source_hash: "29dc4667"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Dạng chính tắc có bạn đồng hành là $J_0$, và $\omega_0(v, J_0w)$ l
 
 ## Bị thuần hóa và tương thích
 
-::: definition def:slin-compatible (Các cấu trúc bị thuần hóa và tương thích)
+::: definition def:slin-compatible (Các cấu trúc bị thuần hóa và tương thích) {lean="none: Mathlib has no tamed or compatible complex structures"}
 Cho $(V, \omega)$ là một không gian vectơ symplectic. Một cấu trúc phức trên $V$ là một ánh xạ tuyến tính $J \colon V \to V$ với $J^2 = -1$. Nó là một **cấu trúc phức bị thuần hóa** (tamed) nếu $\omega(v, Jv) > 0$ với mọi $v \ne 0$. Nó là một **cấu trúc phức tương thích** nếu
 $$ g_J(v, w) = \omega(v, Jw) $$ {#eq:slin-metric}
 là một tích trong trên $V$.
