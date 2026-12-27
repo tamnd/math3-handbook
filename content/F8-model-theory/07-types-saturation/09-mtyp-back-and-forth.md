@@ -22,14 +22,14 @@ The case $n = 0$ is the reason for the example @ex:qelm-empty. Without constants
 
 ## Discrete orders
 
-Let $\mathcal{L} = \{<, S, S^{-1}\}$ with function symbols $S$ and $S^{-1}$. Let $T_{\mathbb{Z}}$ say that $<$ is a linear order, that $S(S^{-1}(x)) = x = S^{-1}(S(x))$, that $x < S(x)$, and that no $y$ lies strictly between $x$ and $S(x)$. Write $S^k$ for $S$ applied $k$ times, and $S^{-k}$ for $S^{-1}$ applied $k$ times. Each term is equivalent modulo $T_{\mathbb{Z}}$ to some $S^k(x)$ with $k \in \mathbb{Z}$.
+Let $\mathcal{L} = \{<, S, S^{-1}\}$ with function symbols $S$ and $S^{-1}$. Let $T_{\mathrm{dis}}$ say that $<$ is a linear order, that $S(S^{-1}(x)) = x = S^{-1}(S(x))$, that $x < S(x)$, and that no $y$ lies strictly between $x$ and $S(x)$. Write $S^k$ for $S$ applied $k$ times, and $S^{-k}$ for $S^{-1}$ applied $k$ times. Each term is equivalent modulo $T_{\mathrm{dis}}$ to some $S^k(x)$ with $k \in \mathbb{Z}$.
 
 In a model, $S$ is increasing: if $x < y$, then $S(x) \leq y < S(y)$, since nothing lies between $x$ and $S(x)$. The *distance* from $a$ to $b$ is $k$ if $b = S^k(a)$, and $\infty$ if there is no such $k$. Let $a \sim b$ mean finite distance. The class of $a$ is $\{S^k(a) : k \in \mathbb{Z}\}$, ordered like $\mathbb{Z}$. It is convex: if $a < z < S^k(a)$ with $k \geq 1$, then $z = S^j(a)$ with $0 < j < k$, by induction on $k$. So the classes are ordered by $[a] < [b]$ if $a < b$ and $a \not\sim b$. For a linear order $I$, the set $I \times \mathbb{Z}$ with the lexicographic order and $S(i, k) = (i, k + 1)$ is a model, written $I \cdot \mathbb{Z}$.
 
 ::: theorem thm:mtyp-discrete-orders (Discrete orders without ends)
 
-1. $T_{\mathbb{Z}}$ eliminates quantifiers and is complete. So it axiomatizes $\operatorname{Th}(\mathbb{Z}, <, S, S^{-1})$.
-2. Each model of $T_{\mathbb{Z}}$ is isomorphic to $I \cdot \mathbb{Z}$ for some nonempty linear order $I$, the order of its classes.
+1. $T_{\mathrm{dis}}$ eliminates quantifiers and is complete. So it axiomatizes $\operatorname{Th}(\mathbb{Z}, <, S, S^{-1})$.
+2. Each model of $T_{\mathrm{dis}}$ is isomorphic to $I \cdot \mathbb{Z}$ for some nonempty linear order $I$, the order of its classes.
 3. $I \cdot \mathbb{Z}$ is $\aleph_0$-saturated if and only if $I$ is dense without endpoints. The countable saturated model is $\mathbb{Q} \cdot \mathbb{Z}$.
 4. $\mathbb{Z}$, as the first copy in $\mathbb{Z} + \mathbb{Z} = \{0, 1\} \cdot \mathbb{Z}$, is an elementary substructure.
 :::
@@ -41,7 +41,7 @@ In a model, $S$ is increasing: if $x < y$, then $S(x) \leq y < S(y)$, since noth
 
 *$c$ is at infinite distance from all $a_i$.* The class of $c$ lies above the classes of some $a_i$ and below those of the others. Let $\Sigma(y)$ say $S^k(b_i) < y$ for all $k$ and the $b_i$ with $[a_i] < [c]$, and $y < S^k(b_j)$ for all $k$ and the $b_j$ with $[c] < [a_j]$. A finite part of $\Sigma$ has a solution: if $b_i$ lies in the largest class below and $b_j$ in the smallest class above, then $S^m(b_i)$ for large $m$ works, since $b_j$ is above the whole class of $b_i$. If no class lies below, use $S^{-m}(b_j)$, and if $n = 0$, any $d$. So $\Sigma$ is a partial type over a finite set, and some $d \in N$ realizes it (@lem:mtyp-one-variable). Each atomic formula with $y$ compares $S^m(y)$ with some $S^l(x_i)$, and it has the same truth value at $(a, c)$ and at $(b, d)$.
 
-So $T_{\mathbb{Z}}$ eliminates quantifiers. Since $\mathcal{L}$ has no constants, the proof of @thm:mtyp-back-and-forth shows that $T_{\mathbb{Z}}$ is complete. Chapter 4 proved the elimination by hand in @exr:qelm-integer-order.
+So $T_{\mathrm{dis}}$ eliminates quantifiers. Since $\mathcal{L}$ has no constants, the proof of @thm:mtyp-back-and-forth shows that $T_{\mathrm{dis}}$ is complete. Chapter 4 proved the elimination by hand in @exr:qelm-integer-order.
 
 2. Choose an element $e_i$ in each class $i$, by the axiom of choice. The map $S^k(e_i) \mapsto (i, k)$ is onto $I \times \mathbb{Z}$, and it respects $<$ and $S$ by convexity.
 
