@@ -57,7 +57,10 @@ ALT = ("Two waves on the left side with slowly falling height towards the left. 
 @figure("n23-sdpt-airy", size=(FULL * 0.95, 2.6), aspect="auto", alt=ALT)
 def airy(c):
     y0, y1 = -0.62, 1.2
-    c.axes(-8, 3, y0, y1, xlabel="x", ylabel="", xticks=[-8, -6, -4, -2, 2], yticks=[-0.5, 0.5, 1], over=0.1, zero="")
+    c.axes(-8, 3, y0, y1, xlabel="x", ylabel="", xticks=[-8, -6, -4, -2, 0, 2], yticks=[-0.5, 0, 0.5, 1],
+           origin=(-8, y0), over=0.1, zero="")
+    c.line((-8, 0), (3, 0))
+    c.line((0, y0), (0, y1))
     for i, fun, col in ((0, ai, "series1"), (1, bi, "series2")):
         for a, b in ((-8, -0.002), (0.002, 3)):
             run = []
