@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.13pt" height="102pt" viewBox="0 0 377.13 102">
-<!-- figure s1-ten-frames-all from figs/S1/s1-ten-frames-all.py; fig:ten-frames-all -->
-<metadata id="m3-figure">{"name": "s1-ten-frames-all", "source": "figs/S1/s1-ten-frames-all.py", "function": "", "labels": ["fig:ten-frames-all"], "sha256": "0d42ccd60b5aa689c512425c2f5d2a26e4376fccd5e986d6b51625c5160b0162"}</metadata>
+<!-- figure s1-ten-frames-all from figs/S1/s1-ten-frames-all.py, function tikz; fig:ten-frames-all -->
+<metadata id="m3-figure">{"name": "s1-ten-frames-all", "source": "figs/S1/s1-ten-frames-all.py", "function": "tikz", "labels": ["fig:ten-frames-all"], "sha256": "9b7ce519e16442080ef3c58c9de4850ee12575c1a75f548ae40587ac16bb59ab", "alt": "Ten ten frames in two rows, for the numbers from 1 to 10. In the frames of 1 to 5 the top row fills up from the left. In the frames of 6 to 10 the top row is full and the bottom row fills up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

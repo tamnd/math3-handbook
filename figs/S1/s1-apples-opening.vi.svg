@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.89pt" height="168.11pt" viewBox="0 0 331.89 168.11">
-<!-- figure s1-apples-opening from figs/S1/s1-apples-opening.py; fig:apples-opening -->
-<metadata id="m3-figure">{"name": "s1-apples-opening", "source": "figs/S1/s1-apples-opening.py", "function": "", "labels": ["fig:apples-opening"], "sha256": "52307a9e83a5a8e42fcbdc53db28b5ec4bf1521df1019f53e44839768325c8ec"}</metadata>
+<!-- figure s1-apples-opening from figs/S1/s1-apples-opening.py, function tikz; fig:apples-opening -->
+<metadata id="m3-figure">{"name": "s1-apples-opening", "source": "figs/S1/s1-apples-opening.py", "function": "tikz", "labels": ["fig:apples-opening"], "sha256": "05cf41eab6fe60d1090449d2efbc23fde0d6444f07928782483293983dca4611", "alt": "Một cái bát đựng một đống 7 quả táo, 3 quả ở trên và 4 quả ở dưới. Lan ở bên trái nói 8. Ben ở bên phải nói 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

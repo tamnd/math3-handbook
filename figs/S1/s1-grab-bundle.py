@@ -8,13 +8,20 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 LAN, BEN = 27, 31
 H = 1.6
 
 
-def tikz() -> str:
+ALT = ("Lan has 2 bundles of ten sticks and 7 loose sticks, with the number 27. Ben has 3 bundles of ten sticks "
+       "and 1 loose stick, with the number 31. Between the numbers stands the sign for less than.")
+
+
+@figure("s1-grab-bundle", alt=ALT)
+def tikz(_canvas) -> str:
     o, x = "", 0.0
     for k, (who, n) in enumerate((("Lan", LAN), ("Ben", BEN))):
         t, u = divmod(n, 10)

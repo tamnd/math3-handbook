@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.97pt" height="67.91pt" viewBox="0 0 296.97 67.91">
-<!-- figure s1-four-cars from figs/S1/s1-four-cars.py; fig:four-cars -->
-<metadata id="m3-figure">{"name": "s1-four-cars", "source": "figs/S1/s1-four-cars.py", "function": "", "labels": ["fig:four-cars"], "sha256": "5e338451628773fa0f9ff4e23c9c1d92085ff6d95da132b8272c1e4f264169b6"}</metadata>
+<!-- figure s1-four-cars from figs/S1/s1-four-cars.py, function tikz; fig:four-cars -->
+<metadata id="m3-figure">{"name": "s1-four-cars", "source": "figs/S1/s1-four-cars.py", "function": "tikz", "labels": ["fig:four-cars"], "sha256": "8cd8b82f48fea2c4328e8e10adefab890879638f231eac75c0bdf2269ef8d671", "alt": "Four cars in a row with the words one, two, three and four above them. The last word, four, has a frame, and an arrow leads from it to the number 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
