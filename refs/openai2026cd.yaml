@@ -1,0 +1,11 @@
+key: openai2026cd
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Symplectic Balls in Symmetric Polar Products
+series: Preprint of September 22, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/tree/main/preprints/Symplectic-Balls-in-Symmetric-Polar-Products-September-22-2026
+open: true
+note: Claims that for every origin-symmetric convex body K in R^n, n >= 2, the product of the interior of K with the interior of its polar body has the Gromov width 4, and so that the symmetric Mahler conjecture holds. Not refereed.

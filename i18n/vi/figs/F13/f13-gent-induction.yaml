@@ -1,0 +1,5 @@
+# The labels of figs/F13/f13-gent-induction.py in Vietnamese.
+'ω-rule': 'quy tắc ω'
+'$\text{height } \omega$': '$\text{chiều cao } \omega$'
+alt:
+  f13-gent-induction: "Một đường kẻ ngang dài với dòng chữ “quy tắc ω”, và ở dưới nó là dãy suy diễn “không X(0), E, với mọi x X(x)”, với chiều cao omega. Ở trên đường kẻ có năm chuỗi thẳng đứng, sau đó là dấu ba chấm. Chuỗi số n kết thúc ở dưới cùng với X(n). Chuỗi này có một điểm ở trên cùng cho một tiên đề và 2n bước ở dưới điểm ấy, lần lượt mang các ký hiệu “và”, “tồn tại”. Vậy các chuỗi có chiều cao 0, 2, 4, 6 và 8."

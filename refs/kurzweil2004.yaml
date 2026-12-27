@@ -1,0 +1,10 @@
+key: kurzweil2004
+type: book
+authors: [Hans Kurzweil, Bernd Stellmacher]
+title: "The Theory of Finite Groups: An Introduction"
+publisher: Springer
+series: Universitext
+year: 2004
+doi: 10.1007/b97433
+open: false
+note: A textbook that leads from the first definitions to modern local group theory. Chapter 5 is on p-groups and nilpotent groups.

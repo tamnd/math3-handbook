@@ -1,0 +1,5 @@
+# The labels of figs/F13/f13-gent-omega-rule.py in Vietnamese.
+'ω-rule': 'quy tắc ω'
+'$\text{height } \omega$': '$\text{chiều cao } \omega$'
+alt:
+  f13-gent-omega-rule: "Một đường kẻ ngang dài. Ở dưới đường kẻ là kết luận “Gamma, với mọi x A(x)”, với chiều cao omega. Ở trên đường kẻ là các tiền đề “Gamma, A(0)”, rồi “Gamma, A(1)”, và cứ thế đến “Gamma, A(4)”, sau đó là dấu ba chấm. Ở trên mỗi tiền đề có một tam giác với đỉnh nhọn hướng xuống dưới, đó là phép suy dẫn của tiền đề. Các tam giác có chiều cao 0, 2, 4, 6 và 8, càng sang phải càng cao. Tam giác đầu tiên chỉ là một vạch ngắn."

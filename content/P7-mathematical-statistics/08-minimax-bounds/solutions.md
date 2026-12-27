@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:mnlb-two-points
 1. The larger risk is at least $\frac{s^2}{2}$ for every $n$. No amount of data helps.
 2. Because $f_1$ must be a probability density, and $\int f_0 = 1$ already.
-3. Here $s = 1$. So $1 - d_{TV} = 2 \Phi(-1) = 0.3173$, and the bound is $\frac{1 \cdot \Phi(-1)}{100} = 0.0016$.
+3. In the notation of the example, $s = 1$. So $1 - d_{TV} = 2 \Phi(-1) = 0.3173$, and the bound is $\frac{1 \cdot \Phi(-1)}{100} = 0.0016$.
 :::
 
 ::: answer chk:mnlb-fano
