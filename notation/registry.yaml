@@ -10023,7 +10023,7 @@ symbols:
     volume: F5
     local:
       - scope: D14/11-pcp-theorem
-        meaning: 'the factor by which the number of edges grows in one round of the gap amplification'
+        meaning: 'the growth of the size in one round of the gap amplification, a factor'
       - scope: P7/05-m-estimators
         meaning: 'the number of the blocks of the median of means'
       - scope: P7/01-models-sufficiency
@@ -17410,6 +17410,27 @@ symbols:
   - latex: '\mathrm{MIP}'
     meaning: the sets with interactive proofs with several provers
     concept: multi-prover-interactive-proof
+    volume: D14
+  # D14 Computational Complexity, Chapter 11
+  - latex: '\mathrm{PCP}(.)'
+    meaning: 'the sets with a verifier with r coins and q questions to a proof, as \mathrm{PCP}(r, q)'
+    concept: pcp-verifier
+    volume: D14
+  - latex: '\mathrm{val}(.)'
+    meaning: 'the largest part of the constraints of I that one assignment satisfies, as \mathrm{val}(I)'
+    concept: constraint-satisfaction-problem
+    volume: D14
+  - latex: '\mathrm{UNSAT}(.)'
+    meaning: 'the least part of the edges of a constraint graph G that an assignment violates, as \mathrm{UNSAT}(G)'
+    concept: unsat-value
+    volume: D14
+  - latex: 'G^t'
+    meaning: 'the power of a constraint graph G, with one edge for each walk with t steps'
+    concept: graph-powering
+    volume: D14
+  - latex: '\mathrm{dist}(.)'
+    meaning: 'the distance from f to a nearest linear function, the least part of the points at which they differ, as \mathrm{dist}(f)'
+    concept: linearity-test
     volume: D14
   # D7 Extremal Combinatorics, Chapter 12
   - latex: 'd_{\mathcal{H}}(.)'

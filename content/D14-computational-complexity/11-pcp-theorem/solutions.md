@@ -72,7 +72,7 @@ Conversely, for $A \in \mathrm{P}$ the verifier decides $x$ itself. It asks for 
 :::
 
 ::: solution exr:pcpg-log-coins
-Without questions the proof has no influence. A machine runs $V$ with all $2^{r(n)}$ coin words, which are polynomially many. For $x \in A$ all are accepted, and for $x \notin A$ at least half of them are rejected. So $A \in \mathrm{P}$. The other inclusion is clear, because $V$ can ignore its coins.
+Without questions the proof has no influence. A machine runs $V$ with all $2^{r(n)}$ coin words, which are polynomially many. For $x \in A$ all are accepted, and for $x \notin A$ at least half of them are rejected. So $A \in \mathrm{P}$. For the other inclusion let $V$ decide $A$ itself and ignore its coins.
 
 With $\mathrm{poly}(n)$ coins there are too many coin words. The class then has the sets with a randomized machine in polynomial time that always accepts members and rejects each other word with probability at least $\frac12$. These are the sets whose complement is in $\mathrm{RP}$.
 :::
@@ -109,7 +109,7 @@ So $\log_{10} t = 2 (\log_{10} 13\,440\,000 - \log_{10} \beta) = 388.507\ldots$,
 ::: solution exr:pcpg-two-queries
 (a) Take one vertex for each variable and one for each constraint. The first bit of the letter of a variable is its value. The letter of a constraint proposes the $q$ answers. For each $h \leq q$ there is an edge from the constraint to its variable number $h$. It is satisfied if the proposed answers are accepted and the answer number $h$ is the value of the variable. This is the construction of @lem:pcpg-tester-graph. An assignment of $I$ that satisfies all constraints gives an assignment of $G$ without violated edges. Conversely, take any assignment of $G$. Its values violate at least $\varepsilon m$ constraints of $I$, and each of these has at least one violated edge. There are $qm$ edges, so $\mathrm{UNSAT}(G) \geq \frac{\varepsilon}{q}$.
 
-(b) We decide whether $\mathrm{val}(I) = 1$. This separates the two sets of the promise problem. A constraint with two bits rejects at most four words, and each rejected word is excluded by a clause with two literals. So $\mathrm{val}(I) = 1$ says that a formula with at most $4m$ clauses of two literals is satisfiable. If the two variables of a constraint are equal, a clause can contain one literal twice, or a variable and its negation; the first is a clause with one literal, and the second is always true. By @prop:ckl-two-sat this is decided in polynomial time.
+(b) We decide whether $\mathrm{val}(I) = 1$. This separates the two sets of the promise problem. A constraint with two bits rejects at most four words, and each rejected word is excluded by a clause with two literals. So $\mathrm{val}(I) = 1$ says that a formula with at most $4m$ clauses of two literals is satisfiable. If the two variables of a constraint are equal, a clause can contain one literal twice, or a variable and its negation. The first is a clause with one literal, and the second is always true. By @prop:ckl-two-sat this is decided in polynomial time.
 :::
 
 ::: solution exr:pcpg-three-bits

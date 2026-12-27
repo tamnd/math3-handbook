@@ -31,7 +31,7 @@ Let $V$ be a verifier with $r$ coins and $q$ questions for the set $A$. Show tha
 :::
 
 ::: exercise exr:pcpg-three-bits {level=2}
-(a) Show that each $A \in \mathrm{NP}$ has a verifier with $O(\log n)$ coins and $3$ questions that has completeness $1$ and rejects each proof for $x \notin A$ with probability at least $\frac{\varepsilon}{2}$, where $\varepsilon$ is the constant of @cor:pcpg-max-three-sat. (b) Suppose that each $A \in \mathrm{NP}$ has a verifier with $O(\log n)$ coins, $3$ questions and completeness $1$ that accepts each proof for $x \notin A$ with probability less than $\frac18$. Show that $\mathrm{P} = \mathrm{NP}$.
+(a) Show that each $A \in \mathrm{NP}$ has a verifier with $O(\log n)$ coins, $3$ questions and completeness $1$ that rejects each proof for $x \notin A$ with probability at least $\frac{\varepsilon}{2}$. Here $\varepsilon$ is the constant of @cor:pcpg-max-three-sat. (b) Suppose that each $A \in \mathrm{NP}$ has a verifier with $O(\log n)$ coins, $3$ questions and completeness $1$ that accepts each proof for $x \notin A$ with probability less than $\frac18$. Show that $\mathrm{P} = \mathrm{NP}$.
 :::
 
 ::: exercise exr:pcpg-no-expander {level=2}
@@ -78,7 +78,7 @@ This exercise shows why the window in @sec:pcpg-powering has about $\sqrt t$ ste
 :::
 
 ::: exercise exr:pcpg-colour-gap {level=3}
-Use @cor:pcpg-max-three-sat to show a gap for $3$-colouring. Construct from a formula $\varphi$ with $m \geq 1$ clauses, each with three literals on three different variables, a graph $H$ without loops and with $24m$ edges, some of them parallel. If $\varphi$ is satisfiable, $H$ has a colouring with three colours. If each assignment violates at least $\varepsilon m$ clauses, then each assignment of three colours gives equal colours to the ends of at least $\varepsilon m$ edges. (Hint: use one triangle for the colours "true", "false" and "base" and one triangle for each variable, and repeat their edges so often that a violation there costs as much as all clauses that it can spoil.)
+Use @cor:pcpg-max-three-sat to show a gap for $3$-colouring. Construct from a formula $\varphi$ with $m \geq 1$ clauses, each with three literals on three different variables, a graph $H$ without loops and with $24m$ edges, some of them parallel. If $\varphi$ is satisfiable, $H$ has a colouring with three colours. If each assignment violates at least $\varepsilon m$ clauses, then each assignment of three colours gives equal colours to the ends of at least $\varepsilon m$ edges. (Hint: use one triangle for the colours "true", "false" and "base" and one triangle for each variable. Repeat their edges so often that a violation there costs as much as all clauses that it can spoil.)
 :::
 
 ::: exercise exr:pcpg-three-elements {level=3}

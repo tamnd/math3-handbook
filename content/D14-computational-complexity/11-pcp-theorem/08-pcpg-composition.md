@@ -11,14 +11,14 @@ A tester needs words that are far apart. So we do not write a letter as a short 
 Let $e$ be an edge between $u$ and $v$ with the constraint $C_e \subseteq \Sigma \times \Sigma$. Let $D_e$ be a circuit with $2 \cdot 2^h$ inputs that accepts exactly the words $(H(a), H(b))$ with $(a, b) \in C_e$. It checks two things at once: both halves are long words, and their letters satisfy the constraint. Each function of $k$ bits has a circuit, which asks one bit after the other. There are only finitely many functions of $2 \cdot 2^h$ bits. So we can take circuits for all of them, and we add unused gates until all have the same number of gates. Then by @lem:pcpg-tester the numbers $N$ and $R$ depend only on $h$.
 
 ::: theorem thm:pcpg-composition (Composition with a tester) {lean="none: uses circuits and constraint graphs, which are not in Mathlib"}
-For each $h \geq 1$ there are a constant $K_h$ and an algorithm in polynomial time that turns each constraint graph $G$ with at least one edge and at most $2^h$ letters into a constraint graph $G'$ over $\Sigma_0 = \{0, 1\}^{10}$ with these properties.
+For each $h \geq 1$ there are a constant $K_h$ and an algorithm in polynomial time with the following properties. The algorithm turns each constraint graph $G$ with at least one edge and at most $2^h$ letters into a constraint graph $G'$ over $\Sigma_0 = \{0, 1\}^{10}$.
 
 1. $G'$ has no loops, and $|E'| = K_h |E|$.
 2. If $\mathrm{UNSAT}(G) = 0$, then $\mathrm{UNSAT}(G') = 0$.
 3. $\mathrm{UNSAT}(G') \geq \frac{1}{1600} \mathrm{UNSAT}(G)$.
 :::
 
-The loss of $1600$ does not depend on $h$. This is the reason for the whole construction: a large alphabet costs size, but no gap. The replacement of large letters by letters of a fixed size is the [[alphabet-reduction|**alphabet reduction**]].
+The loss of $1600$ does not depend on $h$. This is the reason for the whole construction: a large alphabet costs size, but no gap. @fig:pcpg-composition shows what happens to one edge. The replacement of large letters by letters of a fixed size is the [[alphabet-reduction|**alphabet reduction**]].
 
 ::: figure fig:pcpg-composition {fig=d14-pcpg-composition width=0.95}
 One edge is replaced by a tester. The blocks of $u$ and $v$ hold long words, and the other edges at $u$ and $v$ use the same blocks.

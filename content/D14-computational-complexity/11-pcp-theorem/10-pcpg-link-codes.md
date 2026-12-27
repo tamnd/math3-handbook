@@ -4,14 +4,14 @@ title: "Link: codes with local tests"
 
 This section is for the readers of D5 Coding Theory. The later chapters do not depend on it.
 
-## Test and correct {#sec:pcpg-link-codes link=D5}
+## Test and correct {#sec:pcpg-link-hadamard link=D5}
 
 The tables of the linear functions on $\mathbb{F}_2^k$ are the words of the Hadamard code (@def:rmc-hadamard-code), with length $2^k$ and dimension $k$. So @sec:pcpg-linearity is a section on this code. Two properties were used, and they answer different questions.
 
 - *Local test.* Is the received word near *some* word of the code? By @thm:pcpg-blr three letters are enough.
 - *Local decoding.* The received word is near a word of the code. Which letter has this word at a given place, or which bit has its message? By @lem:pcpg-correct and @prop:rmc-local two letters are enough.
 
-Say that a code $C$ of length $M$ has a *local test* with $q$ letters and the strength $\rho > 0$ if there is a random choice of $q$ places and an answer for the letters there such that each word of $C$ is always accepted and a word at the relative distance $\eta$ from $C$ is rejected with probability at least $\rho \, \eta$. In these words @thm:pcpg-blr says: the Hadamard code has a local test with $3$ letters and the strength $1$, for each $k$. The price is the length. A message of $20$ bits becomes a word with more than a million letters.
+A *local test* with $q$ letters for a code $C$ of length $M$ is a random choice of $q$ places and an answer for the letters there. It always accepts the words of $C$. It has the strength $\rho > 0$ if it rejects each word at the relative distance $\eta$ from $C$ with probability at least $\rho \, \eta$. In these words @thm:pcpg-blr says: the Hadamard code has a local test with $3$ letters and the strength $1$, for each $k$. The price is the length. A message of $20$ bits becomes a word with more than a million letters.
 
 A tester in the sense of @def:pcpg-tester gives such codes, too, up to a small error.
 

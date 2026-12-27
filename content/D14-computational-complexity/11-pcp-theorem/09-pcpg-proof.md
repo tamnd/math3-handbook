@@ -7,7 +7,7 @@ All parts are ready. One round makes the graph regular and expanding, amplifies 
 ## One round
 
 ::: theorem thm:pcpg-round (One round doubles the gap) {lean="none: rests on constraint graphs and expanders, which are not in Mathlib"}
-Let $\Sigma_0 = \{0, 1\}^{10}$. There are constants $0 < \gamma < 1$ and $K \geq 1$ and an algorithm in polynomial time that turns each constraint graph $G$ over $\Sigma_0$ with at least one edge and without loops into a constraint graph $G'$ of the same kind with these properties.
+Let $\Sigma_0 = \{0, 1\}^{10}$. There are constants $0 < \gamma < 1$ and $K \geq 1$ and an algorithm in polynomial time with the following properties. The algorithm turns each constraint graph $G$ over $\Sigma_0$ with at least one edge and without loops into a constraint graph $G'$ of the same kind.
 
 1. $|E'| \leq K |E|$.
 2. If $\mathrm{UNSAT}(G) = 0$, then $\mathrm{UNSAT}(G') = 0$.

@@ -16,7 +16,7 @@ $$ \mathrm{UNSAT}(G) = \min_{\sigma} \frac{ | \{ e \in E : \sigma \text{ violate
 and $\mathrm{UNSAT}(G) = 0$ if $E$ is empty.
 :::
 
-At a loop both letters are the same letter $\sigma(v)$. For $|\Sigma| = 2^w$ a constraint graph is a constraint satisfaction problem with $2w$ bits in each constraint, and $\mathrm{UNSAT} = 1 - \mathrm{val}$. A number of violated edges is an integer, so $\mathrm{UNSAT}(G) = 0$ or $\mathrm{UNSAT}(G) \geq \frac{1}{|E|}$.
+At a loop both letters are the same letter $\sigma(v)$. For $|\Sigma| = 2^w$ a constraint graph is a constraint satisfaction problem with $2w$ bits in each constraint, and $\mathrm{UNSAT} = 1 - \mathrm{val}$. The number of violated edges is an integer, so $\mathrm{UNSAT}(G) = 0$ or $\mathrm{UNSAT}(G) \geq \frac{1}{|E|}$.
 
 ::: example ex:pcpg-colouring (Colours)
 Let $H$ be a graph without loops. Take its vertices and edges, the alphabet $\{1, 2, 3\}$, and the constraint "the two letters are different" for each edge. The unsat value is $0$ exactly if $H$ has a colouring with three colours. By @thm:ckl-colouring it is $\mathrm{NP}$-hard to tell $\mathrm{UNSAT}(G) = 0$ from $\mathrm{UNSAT}(G) \geq \frac{1}{|E|}$. This is where the proof of the PCP theorem starts.
@@ -82,7 +82,7 @@ The search needs up to $K^n$ steps. If some algorithm did the same in polynomial
 
 ## A constant degree
 
-The next two lemmas change the graph so that walks on it behave well. A vertex with many edges is replaced by many vertices that must agree. An expander inside the group makes it expensive to disagree.
+The next two lemmas change the graph so that walks on it behave well. A vertex with many edges is replaced by many vertices that must agree. An expander inside the group makes it expensive to disagree. @fig:pcpg-degree shows this for one vertex.
 
 We use the graphs $H_k$ of @cor:bppr-expander-every-size, built from the graphs of @thm:bppr-gabber-galil. They exist for each $k \geq 1$, they have $k$ vertices and the degree $32$, and $\lambda(H_k) \leq 24 + 5 \sqrt 2 < 31.08$. In particular $H_1$ is one vertex with $32$ loops.
 

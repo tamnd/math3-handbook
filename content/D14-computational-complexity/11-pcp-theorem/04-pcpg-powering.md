@@ -9,7 +9,7 @@ If few edges are bad, a random edge almost never shows it. A walk with $t$ steps
 Let $G$ be a $d$-regular constraint graph. At each vertex number its $d$ edges, where a loop has one number. A *walk* $w$ with $t$ steps is a list $v_0, e_1, v_1, \dots, e_t, v_t$, where each edge $e_i$ joins $v_{i-1}$ and $v_i$. There are $n d^t$ walks. A *uniform walk* is one of them, chosen uniformly: its start $v_0$ is uniform, and each step takes a uniform edge at the present vertex.
 
 ::: definition def:pcpg-power (Powering of a constraint graph) {lean="none: Mathlib has no constraint graphs"}
-Let $G = (V, E, \Sigma, C)$ be a $d$-regular constraint graph and $t \geq 1$. Let $B(v)$ be the set of the vertices at distance at most $t$ from $v$. It has at most $b = 1 + d + \dots + d^t$ elements. The [[graph-powering|**power**]] $G^t$ is the following constraint graph.
+Let $G = (V, E, \Sigma, C)$ be a $d$-regular constraint graph and $t \geq 1$. Let $B(v)$ be the set of the vertices at distance at most $t$ from $v$. It has at most $b = 1 + d + \dots + d^t$ elements. The [[graph-powering|**powering of a constraint graph**]] turns $G$ into its *power* $G^t$, the following constraint graph.
 
 1. Its vertices are those of $G$. Its alphabet is $\Sigma^b$. A letter $a_v$ of the vertex $v$ is read as a function $a_v \colon B(v) \to \Sigma$, with one place of the word for each vertex of $B(v)$ in a fixed order. Other places are ignored. We call $a_v(u)$ the *opinion* of $v$ on $u$.
 2. For each walk $w$ with $t$ steps there is one edge between $v_0$ and $v_t$. The letters $a$ at $v_0$ and $a'$ at $v_t$ satisfy it if for each $i = 1, \dots, t$ the pair $(a(v_{i-1}), a'(v_i))$ satisfies the constraint of $e_i$.
@@ -23,7 +23,7 @@ A walk with $t = 7$ steps. For the step from $v_3$ to $v_4$, the constraint comp
 
 If $\sigma$ violates no edge of $G$, then the opinions $a_v(u) = \sigma(u)$ violate no edge of $G^t$. So $\mathrm{UNSAT}(G) = 0$ implies $\mathrm{UNSAT}(G^t) = 0$.
 
-In the program a letter of $G^t$ is a number below $K^b$ in base $K$, where $b$ is the size of the largest ball, and the digit $i$ is the opinion on the vertex with the number $i$ in the ball. The value `from[v]` lists the steps that start at $v$. A `step` has the vertices `from` and `to` and the test `ok` of its edge in this direction. The value `ball[v]` is $B(v)$ in increasing order, and `Opinion(a, i, k)` is the digit $i$ of $a$ in base $k$.
+In the program $b$ is the size of the largest ball. A letter of $G^t$ is a number below $K^b$ in base $K$, and its digit $i$ is the opinion on the vertex with the number $i$ in the ball. The value `from[v]` lists the steps that start at $v$. A `step` has the vertices `from` and `to` and the test `ok` of its edge in this direction. The value `ball[v]` is $B(v)$ in increasing order, and `Opinion(a, i, k)` is the digit $i$ of $a$ in base $k$.
 
 ```go file=examples/D14/pcp/power.go region=power
 // Power returns the graph G^t. It has one edge for each walk with t steps, from its first vertex to its
@@ -102,7 +102,7 @@ $$ \frac{2 |F|}{dn} + \Bigl( \frac{\lambda}{d} \Bigr)^{i - 1} \leq \frac{2 |F|}{
 ::: proof
 Let $f(v) \leq d$ be the number of the edges of $F$ at $v$. The start has the distribution $x$ with $x(v) = \frac{f(v)}{2|F|}$. Let $W = \frac1d A$, where $A$ is the adjacency matrix. Before step $i$ the walk has the distribution $W^{i-1} x$, and from $v$ the next step is in $F$ with probability $\frac{f(v)}{d}$. So the probability in question is
 $$ \sum_v \frac{f(v)}{d} (W^{i-1} x)(v) = \frac{2|F|}{d} \, \langle x, W^{i-1} x \rangle . $$
-Write $x = \frac1n \mathbf{1} + z$. The entries of $z$ have the sum $0$, so $z$ is orthogonal to $\mathbf{1}$. In an orthonormal basis of eigenvectors, $W^{i-1}$ multiplies each part of $z$ by a number of absolute value at most $(\lambda/d)^{i-1}$. By @prop:orth-parseval
+Write $x = \frac1n \mathbf{1} + z$. The entries of $z$ have the sum $0$, so $z$ is orthogonal to $\mathbf{1}$. In an orthonormal basis of eigenvectors, $W^{i-1}$ multiplies each part of $z$ by a factor of absolute value at most $(\lambda/d)^{i-1}$. By @prop:orth-parseval
 $$ \langle x, W^{i-1} x \rangle = \frac1n + \langle z, W^{i-1} z \rangle \leq \frac1n + \Bigl( \frac{\lambda}{d} \Bigr)^{i-1} \|x\|^2 . $$
 Finally $\|x\|^2 \leq \max_v x(v) \cdot \sum_v x(v) \leq \frac{d}{2|F|}$. Multiply by $\frac{2|F|}{d}$. The second form follows from $|E| \leq dn$.
 :::
@@ -113,9 +113,9 @@ For $t \geq 1$ let $J \geq 0$ be the largest integer with $J^2 \leq t - 1$ for w
 
 The window has $J + 1$ steps, and $J + 1 \geq \frac12 \sqrt t$: since $J + 2$ was too large, $(J + 2)^2 \geq t$, and $J + 1 \geq \frac12 (J + 2)$. Moreover,
 $$ J^2 \leq 4 k_0 \quad \text{unless } t = 2 . $$ {#eq:pcpg-window}
-For $J = 0$ this is clear. For $J = 1$ it holds if $k_0 \geq 1$, and $k_0 = 0$ means $t = 2$. For $J \geq 2$ we have $J^2 \leq t - 1 = 2 k_0 + J \leq 2 k_0 + \frac12 J^2$.
+For $J = 0$ the left side is $0$. For $J = 1$ it holds if $k_0 \geq 1$, and $k_0 = 0$ means $t = 2$. For $J \geq 2$ we have $J^2 \leq t - 1 = 2 k_0 + J \leq 2 k_0 + \frac12 J^2$.
 
-Fix an assignment $a$ of $G^t$. For a vertex $u$ let $\sigma(u)$ be its *popular letter*: the most probable value of $a_y(u)$, where $y$ is the end of a uniform walk with $k_0$ steps from $u$, and the first such letter if there is a tie. The vertex $y$ is at distance at most $k_0 < t$ from $u$, so $a_y(u)$ is an opinion.
+Fix an assignment $a$ of $G^t$. For a vertex $u$ let $\sigma(u)$ be its *popular letter*: the most probable value of $a_y(u)$, where $y$ is the end of a uniform walk with $k_0$ steps from $u$. If there is a tie, take the first such letter. The vertex $y$ is at distance at most $k_0 < t$ from $u$, so $a_y(u)$ is an opinion.
 
 ::: lemma lem:pcpg-loops (The window agrees with the popular letter) {lean="none: a step in a proof about constraint graphs, which Mathlib does not have"}
 Let $G$, $t$, $p$ and $\kappa$ be as in @thm:pcpg-powering. Let $0 \leq j \leq J$, let $u$ be a vertex, and let $y$ be the end of a uniform walk with $k_0 + j$ steps from $u$. Then $a_y(u) = \sigma(u)$ with probability at least $\kappa$.
@@ -124,7 +124,7 @@ Let $G$, $t$, $p$ and $\kappa$ be as in @thm:pcpg-powering. Let $0 \leq j \leq J
 The idea: a walk with $k_0 + j$ steps is hard to tell from a walk with $k_0$ steps, because we do not know how many of the steps were loops.
 
 ::: proof
-At each vertex mark $\ell$ of its loops. A step is *idle* if it uses a marked loop. This has probability $p$ at each vertex, so in a walk with $k$ steps the number $M$ of the steps that are not idle has the binomial distribution with $k$ trials and the probability $1 - p$, and
+At each vertex mark $\ell$ of its loops. A step is *idle* if it uses a marked loop. This has probability $p$ at each vertex. So in a walk with $k$ steps the number $M$ of the steps that are not idle has the binomial distribution with $k$ trials and the probability $1 - p$, and
 $$ P_k(m) = \Pr[M = m] = \binom{k}{m} (1 - p)^m p^{k - m} . $$
 If $M = m$ is given, the end $y$ is the end of a walk with $m$ steps that uses no marked loop. So the probability $g(m)$ of $a_y(u) = \sigma(u)$ under the condition $M = m$ does not depend on $k$. The probability for $k$ steps is $\sum_m P_k(m) g(m)$. For $k = k_0$ it is at least $\frac1s$, since $\sigma(u)$ is the most probable of $s$ letters.
 
