@@ -43,17 +43,17 @@ where the right side converges uniformly.
 $$ \int_{|t - x| > \varepsilon} \frac{\varphi(t)}{(t - x)^2} \, dt = \frac{\varphi(x + \varepsilon) + \varphi(x - \varepsilon)}{\varepsilon} + \int_{|t - x| > \varepsilon} \frac{\varphi'(t)}{t - x} \, dt . $$
 We subtract $\frac{2\varphi(x)}{\varepsilon}$. The quotient $\frac{\varphi(x + \varepsilon) + \varphi(x - \varepsilon) - 2\varphi(x)}{\varepsilon}$ tends to $\varphi'(x) - \varphi'(x) = 0$. This is the first equation.
 
-In the same way, with the antiderivative $\log|t - x|$ of $\frac{1}{t - x}$,
-$$ \int_{|t - x| > \varepsilon} \frac{\varphi(t)}{t - x} \, dt = \big( \varphi(x - \varepsilon) - \varphi(x + \varepsilon) \big) \log\varepsilon - \int_{|t - x| > \varepsilon} \varphi'(t) \log|t - x| \, dt . $$
-The first term tends to 0. So with the operator $L$ of @eq:siec-symm
-$$ T\varphi = L(\varphi') \qquad \text{for } \varphi \in \mathcal{D} . $$ {#eq:siec-log-of-derivative}
-By part 2 of @prop:siec-log-chebyshev the derivative of $L(\varphi')$ is $T(\varphi')$. This is the second equation.
-
-*Part 2.* With $t = \cos\theta$ we have $\sqrt{1 - t^2} \, U_n(t) = \sin(n + 1)\theta$. The derivative with respect to $t$ is
+For the second equation we use Chebyshev polynomials. With $t = \cos\theta$ and $n \ge 0$ we have $\sqrt{1 - t^2} \, U_n(t) = \sin(n + 1)\theta$. The derivative with respect to $t$ is
 $$ \frac{d}{dt} \Big( \sqrt{1 - t^2} \, U_n(t) \Big) = -\frac{(n + 1) \cos(n + 1)\theta}{\sin\theta} = -(n + 1) \, \frac{T_{n+1}(t)}{\sqrt{1 - t^2}} . $$ {#eq:siec-root-derivative}
-It is in $\mathcal{L}$. So part 1 and @prop:siec-chebyshev give @eq:siec-hypersingular.
+Let $g = \varphi'$. Since $\int_{-1}^1 g \, dt = \varphi(1) - \varphi(-1) = 0$, its expansion in $\mathcal{L}$ is $g = \frac{1}{\sqrt{1 - t^2}} \sum_{n \ge 1} a_n T_n$. Let $g_N$ be the partial sums and $\varphi_N(x) = \int_{-1}^x g_N \, dt$. By @eq:siec-root-derivative $\varphi_N = -\sqrt{1 - t^2} \sum_{n=1}^N \frac{a_n}{n} U_{n-1}$, and so $T\varphi_N = \sum_{n=1}^N \frac{a_n}{n} T_n$ by @prop:siec-chebyshev. From $T_n' = nU_{n-1}$ we get $(T\varphi_N)' = \sum_{n=1}^N a_n U_{n-1} = Tg_N$. Hence
+$$ (T\varphi_N)(x) - (T\varphi_N)(y) = \int_y^x (Tg_N)(v) \, dv . $$
+Let $N \to \infty$. By the inequality of Cauchy and Schwarz
+$$ |\varphi - \varphi_N| \le \int_{-1}^1 |g - g_N| \, dt \le \sqrt\pi \, \lVert g - g_N \rVert_{\mathcal{L}} \to 0 . $$ {#eq:siec-partial-sums}
+So $T\varphi_N \to T\varphi$ and $Tg_N \to Tg$ in $\mathcal{L}$, and the formula holds for $\varphi$ and $g$ and almost all $x$ and $y$. Both functions are locally Hölder continuous, so $T\varphi$ and $Tg$ are principal values and continuous (@lem:siec-principal-value). Then the formula holds for all $x$ and $y$, and we can differentiate it.
 
-*Part 3.* By part 1 a function $\varphi \in \mathcal{D}$ is a solution if and only if $g = \varphi'$ satisfies $Tg = f$. Also $\int_{-1}^1 g \, dt = \varphi(1) - \varphi(-1) = 0$. By @thm:siec-finite-hilbert there is exactly one $g \in \mathcal{L}$ with both properties, namely $g = \frac{1}{\sqrt{1 - t^2}} \sum_n f_n T_{n+1}$, and it is locally Hölder continuous. Then $\varphi(x) = \int_{-1}^x g \, dt$ is in $\mathcal{D}$, and it is the only solution. The partial sums $g_N$ of $g$ converge in $\mathcal{L}$. By @eq:siec-root-derivative the partial sums $\varphi_N$ of @eq:siec-hypersingular-solution are $\int_{-1}^x g_N \, dt$. So $|\varphi - \varphi_N| \le \int_{-1}^1 |g - g_N| \, dt \le \sqrt\pi \, \lVert g - g_N \rVert_{\mathcal{L}} \to 0$.
+*Part 2.* The function @eq:siec-root-derivative is in $\mathcal{L}$. So part 1 and @prop:siec-chebyshev give @eq:siec-hypersingular.
+
+*Part 3.* By part 1 a function $\varphi \in \mathcal{D}$ is a solution if and only if $g = \varphi'$ satisfies $Tg = f$. Also $\int_{-1}^1 g \, dt = \varphi(1) - \varphi(-1) = 0$. By @thm:siec-finite-hilbert there is exactly one $g \in \mathcal{L}$ with both properties, namely $g = \frac{1}{\sqrt{1 - t^2}} \sum_n f_n T_{n+1}$, and it is locally Hölder continuous. Then $\varphi(x) = \int_{-1}^x g \, dt$ is in $\mathcal{D}$, and it is the only solution. By @eq:siec-root-derivative the partial sums of @eq:siec-hypersingular-solution are the functions $\varphi_N$ of part 1, and they converge uniformly by @eq:siec-partial-sums.
 :::
 
 In contrast to the logarithm there is no exceptional length here, and in contrast to $T$ there is no free constant. The condition $\varphi(\pm 1) = 0$ has removed it. On another interval the kernel $\frac{1}{(t - x)^2}$ only gets a factor.
@@ -62,6 +62,7 @@ In contrast to the logarithm there is no exceptional length here, and in contras
 
 The three kernels of the last sections belong together. Write $N\varphi$ for the left side of @eq:siec-hypersingular-equation. For functions in $\mathcal{D}$ we have
 $$ \frac{d}{dx} L = T , \qquad \frac{d}{dx} T = N , \qquad T = L \, \frac{d}{dx} , \qquad N = T \, \frac{d}{dx} . $$ {#eq:siec-three}
+The first equation is part 2 of @prop:siec-log-chebyshev, and the second and the fourth are part 1 above. For the third one integrate $\frac{\varphi(t)}{t - x}$ by parts, with the antiderivative $\log|t - x|$.
 
 | Operator | Kernel | Maps | to | Null space |
 |---|---|---|---|---|
