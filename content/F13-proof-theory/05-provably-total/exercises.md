@@ -7,7 +7,7 @@ Compute $F_2(6)$ from the definition, as a chain of seven applications of $F_1$.
 :::
 
 ::: exercise exr:ptot-formulas {level=1}
-Show by induction that $F_1^{(k)}(n) = 2^k (n + 1) - 1$ for all $k$. Conclude that $F_1(n) = 2n + 1$ and $F_2(n) = 2^{n + 1}(n + 1) - 1$.
+Show $F_1(n) = 2n + 1$ from the definition. Then show by induction that $F_1^{(k)}(n) = 2^k (n + 1) - 1$ for all $k$, and conclude that $F_2(n) = 2^{n + 1}(n + 1) - 1$.
 :::
 
 ::: exercise exr:ptot-hardy-small {level=1}
@@ -106,7 +106,7 @@ Let $B = \forall z \, C(z)$ be a true sentence, where $C(z)$ is a formula of $\m
 4. Where does the argument use that $B$ is true?
 :::
 
-::: exercise exr:ptot-totality-consistency {level=4 source=freund2015}
+::: exercise exr:ptot-totality-consistency {level=4 source=freund2021}
 Let $T$ be $\mathsf{PA}$ with the axiom $\forall n \, \exists i \; \operatorname{cd}(\hat{\omega}^{e_n}, n, i) = 0$, which says that $F_{\varepsilon_0}$ is total. The goal is $T \vdash \mathrm{Rfn}_{\mathsf{PA}}$, and so $T \vdash \mathrm{Con}_{\mathsf{PA}}$. In this exercise each induction must be one of $\mathsf{PA}$. There is no induction on ordinals.
 
 1. Show for limits $\lambda$ and all numbers $p$ and $k \le m$: $\lambda[m] \to_p \lambda[k]$.
