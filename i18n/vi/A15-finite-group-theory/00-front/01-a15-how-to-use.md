@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/A15-finite-group-theory/00-front/01-a15-how-to-use.md
-source_hash: "81cbc8cb"
+source_hash: "b5fea4ea"
 translator: agent
 reviewed_by: ""
 ---
@@ -103,7 +103,7 @@ $D_n$ là nhóm nhị diện có $2n$ phần tử, như trong A3. Với $Q_{2^n}
 
 ## Năm phần
 
-Phần I, Chương 1 và 2, có hai ngôn ngữ của cuốn sách. Chương 1 nghiên cứu các nhóm hoán vị qua các khối của chúng, và chứng minh các định lý Jordan: một nhóm nguyên thủy có một chu trình ngắn đã rất lớn. Chương 2 bàn về các nhóm có cấp là lũy thừa của một số nguyên tố. Số nhóm như vậy quá lớn để lập một danh sách. Chương mô tả những nhóm có một nhóm con cyclic lớn và các nhóm siêu đặc biệt.
+Phần I, Chương 1 và 2, có hai ngôn ngữ của cuốn sách. Chương 1 nghiên cứu các nhóm hoán vị qua các khối của chúng, và chứng minh các định lý Jordan: một nhóm nguyên thủy có một 3-chu trình chứa cả nhóm thay phiên. Chương 2 bàn về các nhóm có cấp là lũy thừa của một số nguyên tố. Số nhóm như vậy quá lớn để lập một danh sách. Chương mô tả những nhóm có một nhóm con cyclic lớn và các nhóm siêu đặc biệt.
 
 Phần II, Chương 3 đến 5, có các phương pháp địa phương. Chương 3 tách một nhóm theo một nhóm con chuẩn tắc có cấp và chỉ số nguyên tố cùng nhau, và mở rộng các định lý Sylow cho các tập số nguyên tố trong nhóm giải được. Chương 4 dựng phép chuyển và chứng minh định lý Burnside. Chương 5 hỏi khi nào hai phần tử của một nhóm con Sylow liên hợp với nhau trong cả nhóm. Định lý Alperin trả lời câu hỏi này bằng chuẩn hóa tử của một vài nhóm con.
 
@@ -122,5 +122,5 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Nhóm giải được: Mục 1.1 đến 1.3, 1.6, 1.7 và 2.1 đến 2.5, và Chương 3. Tiếp theo là Mục 4.1, 4.2, 4.4, 4.5, 6.1, 6.2, 6.5, 7.1 đến 7.3 và 7.6.
 - Các nhóm tuyến tính và nhóm cổ điển: Mục 1.1 đến 1.3, 1.6, 1.7, 2.1 đến 2.3, 3.1 và 3.8. Tiếp theo là Mục 4.1 đến 4.4, 4.7, 4.8, 7.1 đến 7.5 và 7.7. Cuối cùng là Chương 8 và 9, và Mục 11.1 và 11.2.
 - Lộ trình tới A24 Lý thuyết nhóm tiệm cận: Chương 1, và Mục 2.1 đến 2.3, 2.7, 3.1 đến 3.4 và 3.8. Tiếp theo là Mục 4.1 đến 4.4, 4.7, 4.8, 7.1 đến 7.5, 7.7 và 8.1 đến 8.7. Cuối cùng là Mục 9.1 đến 9.4, 9.8, 10.1 đến 10.8, 11.1, 11.2, 11.7 và 11.8.
-- Lộ trình tới A26 Biểu diễn của nhóm hữu hạn kiểu Lie: Mục 1.1 đến 1.3, 1.6, 1.7, 2.1, 2.2, 2.4, 4.1 đến 4.4 và 4.6 đến 4.8. Tiếp theo là Mục 5.1 đến 5.6, 5.8, 6.1 đến 6.3, 6.8 và 8.1 đến 8.7. Cuối cùng là Mục 9.1 đến 9.8, 11.1, 11.2 và 11.8.
+- Lộ trình tới A26 Biểu diễn của nhóm hữu hạn kiểu Lie: Mục 1.1 đến 1.3, 1.6, 1.7, 2.1, 2.2 và 2.4. Tiếp theo là Mục 4.1 đến 4.4 và 4.6 đến 4.8. Tiếp theo là Mục 5.1 đến 5.6, 5.8, 6.1 đến 6.3, 6.8 và 8.1 đến 8.7. Cuối cùng là Mục 9.1 đến 9.8, 11.1, 11.2 và 11.8.
 - Một khóa học một học kỳ: Mục 1.1 đến 1.7, 2.1 đến 2.5, 3.1 đến 3.3, 3.5 và 3.8. Tiếp theo là Mục 4.1 đến 4.4, 4.7, 4.8, 5.1 đến 5.4, 7.1 đến 7.5 và 8.1 đến 8.4.

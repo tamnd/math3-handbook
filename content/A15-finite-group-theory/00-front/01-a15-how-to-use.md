@@ -99,7 +99,7 @@ $D_n$ is the dihedral group with $2n$ elements, as in A3. For $Q_{2^n}$ and $SD_
 
 ## The five parts
 
-Part I, Chapters 1 and 2, has the two languages of the book. Chapter 1 studies permutation groups through their blocks, and proves the theorems of Jordan: a primitive group with one short cycle is already very large. Chapter 2 treats groups of prime power order, which are far too many for a list. It describes those with a large cyclic subgroup and the extraspecial groups.
+Part I, Chapters 1 and 2, has the two languages of the book. Chapter 1 studies permutation groups through their blocks, and proves the theorems of Jordan: a primitive group with a 3-cycle contains the whole alternating group. Chapter 2 treats groups of prime power order, which are far too many for a list. It describes those with a large cyclic subgroup and the extraspecial groups.
 
 Part II, Chapters 3 to 5, has the local methods. Chapter 3 splits a group over a normal subgroup of coprime order, and extends the Sylow theorems to sets of primes in solvable groups. Chapter 4 builds the transfer and proves Burnside's theorem. Chapter 5 asks when two elements of a Sylow subgroup are conjugate in the group. Alperin's theorem answers this with the normalizers of a few subgroups.
 
@@ -118,5 +118,5 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - Solvable groups: Sections 1.1 to 1.3, 1.6, 1.7 and 2.1 to 2.5, and Chapter 3. Then come Sections 4.1, 4.2, 4.4, 4.5, 6.1, 6.2, 6.5, 7.1 to 7.3 and 7.6.
 - Linear and classical groups: Sections 1.1 to 1.3, 1.6, 1.7, 2.1 to 2.3, 3.1 and 3.8. Then come Sections 4.1 to 4.4, 4.7, 4.8, 7.1 to 7.5 and 7.7. Last come Chapters 8 and 9, and Sections 11.1 and 11.2.
 - The path to A24 Asymptotic Group Theory: Chapter 1, and Sections 2.1 to 2.3, 2.7, 3.1 to 3.4 and 3.8. Then come Sections 4.1 to 4.4, 4.7, 4.8, 7.1 to 7.5, 7.7 and 8.1 to 8.7. Last come Sections 9.1 to 9.4, 9.8, 10.1 to 10.8, 11.1, 11.2, 11.7 and 11.8.
-- The path to A26 Representations of Finite Groups of Lie Type: Sections 1.1 to 1.3, 1.6, 1.7, 2.1, 2.2, 2.4, 4.1 to 4.4 and 4.6 to 4.8. Then come Sections 5.1 to 5.6, 5.8, 6.1 to 6.3, 6.8 and 8.1 to 8.7. Last come Sections 9.1 to 9.8, 11.1, 11.2 and 11.8.
+- The path to A26 Representations of Finite Groups of Lie Type: Sections 1.1 to 1.3, 1.6, 1.7, 2.1, 2.2 and 2.4. Then come Sections 4.1 to 4.4 and 4.6 to 4.8. Then come Sections 5.1 to 5.6, 5.8, 6.1 to 6.3, 6.8 and 8.1 to 8.7. Last come Sections 9.1 to 9.8, 11.1, 11.2 and 11.8.
 - A course of one semester: Sections 1.1 to 1.7, 2.1 to 2.5, 3.1 to 3.3, 3.5 and 3.8. Then come Sections 4.1 to 4.4, 4.7, 4.8, 5.1 to 5.4, 7.1 to 7.5 and 8.1 to 8.4.
