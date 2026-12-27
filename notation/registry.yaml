@@ -623,6 +623,8 @@ symbols:
     concept: permutation-sign
     volume: A1
     local:
+      - scope: F8/06-real-closed-fields
+        meaning: 'the sign -1, 0 or 1 of an element of an ordered field'
       - scope: N8/08-tempered-distributions
         meaning: the sign function on R, with the value -1 for x < 0, 0 for x = 0 and 1 for x > 0
       - scope: P6
@@ -934,6 +936,8 @@ symbols:
     concept: rayleigh-quotient
     volume: A1
     local:
+      - scope: F8/06-real-closed-fields
+        meaning: 'the field R[x]/(x^2 + 1) for a field R in which -1 is not a square, with i the class of x, as R(i)'
       - scope: P5/07-channel-capacity
         meaning: 'the price for not knowing which source of a finite family is at work, as R(\Theta)'
         concept: redundancy-capacity
@@ -3344,6 +3348,9 @@ symbols:
     concept: graph-vertex
     volume: D1
     local:
+      - scope: F8/06-real-closed-fields
+        meaning: 'the number of changes of sign in a Sturm chain at a point a, as V(a), and at the two ends of the line, as V(\pm\infty)'
+        concept: sturm-theorem
       - scope: P5/09-channel-coding
         meaning: 'the variance of the information density for the input law p, as V(p, W)'
         concept: channel-dispersion
@@ -4324,6 +4331,8 @@ symbols:
     concept: interior
     volume: N2
     local:
+      - scope: F8/06-real-closed-fields
+        meaning: 'the interior of a set A of R^n for a real closed field R, in the topology of the open boxes'
       - meaning: the interior of a set A of a metric space
         scope: N3
       - meaning: the interior of a set A of a topological space
@@ -18851,6 +18860,18 @@ symbols:
     volume: F8
   - latex: '\mathcal{L}^+'
     meaning: 'the language \mathcal{L} with a new predicate for each formula'
+    volume: F8
+  # F8 Model Theory, Chapter 6
+  - latex: '\mathcal{L}_{\mathrm{or}}'
+    meaning: 'the language \{0, 1, +, -, \cdot, <\} of ordered rings'
+    volume: F8
+  - latex: '\operatorname{RCF}'
+    meaning: 'the theory of the real closed ordered fields'
+    concept: real-closed-field
+    volume: F8
+  - latex: 'K^{\mathrm{a}}'
+    meaning: 'the elements of a real closed field R that are algebraic over a subfield K, a real closure of K'
+    concept: real-closure
     volume: F8
   # G16 Symplectic Geometry, Chapter 6
   - latex: 'P/G'
