@@ -5871,6 +5871,9 @@ Words that need a choice:
 | dispersion relation; bilinear pairing; maximal Hilbert transform | hệ thức tán sắc; phép ghép cặp song tuyến; biến đổi Hilbert cực đại |
 | left and right side of a curve (limits from the left and from the right) | bên trái và bên phải đường cong; giới hạn từ bên trái, từ bên phải |
 | trapezoidal rule | công thức hình thang, as in "công thức cầu phương" |
+| upper left corner (of a matrix); the two neighboring diagonals; pivot | góc trên bên trái; hai đường chéo bên cạnh; phần tử trụ |
+| essential range (of a symbol); geometric mean; inner function; second difference | miền giá trị cốt yếu; trung bình nhân; hàm trong; sai phân cấp hai |
+| spontaneous magnetization (of the Ising model) | độ từ hóa tự phát |
 
 Terms that the plan homes, by chapter:
 
@@ -6050,6 +6053,12 @@ Words that the chapters added:
 | 10 | resonance; gradient flow; mountain pass theorem | cộng hưởng; dòng gradient; định lý qua núi |
 | 10 | symplectic camel; uncertainty relation | con lạc đà symplectic; hệ thức bất định |
 | 10 | fraction (of a packing); full packing; spherical cap | tỉ lệ; phép xếp đầy; chỏm cầu |
+| 11 | polydisc; cylindrical capacity; extreme capacities | đa đĩa; dung lượng trụ; các dung lượng cực biên |
+| 11 | conformal (axiom of a capacity); admissible function | bảo giác, the name of the axiom and not a claim on angles; hàm chấp nhận được |
+| 11 | oscillation; plateau; dense set of levels | dao độ; phần phẳng; tập trù mật các mức |
+| 11 | to displace a set (move it off itself); suspension; wrap | dời một tập khỏi chính nó; phép treo; phép cuốn |
+| 11 | polar body; support function; billiard path | vật đối cực; hàm tựa; đường bi-a |
+| 11 | Lagrangian product; Fibonacci staircase; preprint | tích Lagrange; cầu thang Fibonacci; bản thảo |
 
 Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
 
