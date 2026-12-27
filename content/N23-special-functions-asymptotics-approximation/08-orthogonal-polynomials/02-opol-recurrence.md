@@ -43,8 +43,7 @@ For $j < n - 1$ the polynomial $x p_j$ has a degree less than $n$, so $c_j = 0$.
 
 The polynomials $\pi_n = p_n/\kappa_n$ have the first coefficient 1. For them the recurrence has the form
 $$ \pi_{n+1}(x) = (x - b_n) \, \pi_n(x) - a_n^2 \, \pi_{n-1}(x) . $$ {#eq:opol-monic}
-Here $n \ge 0$, and for $n = 0$ the last term is 0.
-From @eq:opol-ab we get $\kappa_n$ back: $\kappa_n = \kappa_0/(a_1 a_2 \cdots a_n)$ with $\kappa_0 = \mu(\mathbb{R})^{-1/2}$.
+Here $n \ge 0$, and for $n = 0$ the last term is 0. From @eq:opol-ab we get $\kappa_n$ back: $\kappa_n = \kappa_0/(a_1 a_2 \cdots a_n)$ with $\kappa_0 = \mu(\mathbb{R})^{-1/2}$.
 
 ::: example ex:opol-legendre-recurrence (The Legendre weight)
 Let $\mu$ be $dx$ on $[-1, 1]$. The Legendre polynomials $P_n$ are orthogonal, and $\int P_n^2 \, dx = \frac{2}{2n+1}$ (@eq:frob-legendre-norm). So $p_n = \sqrt{n + \frac12} \; P_n$. By the formula of Rodrigues (@prop:frob-rodrigues) the first coefficient of $P_n$ is $\frac{(2n)!}{2^n n!^2}$. The quotient $\kappa_{n-1}/\kappa_n$ is
