@@ -26,6 +26,9 @@ example : IsCoveringMap ((↑) : ℝ → AddCircle (1 : ℝ)) := by
 ```
 :::
 
+::: lean exr:covr-lean-line
+:::
+
 ::: exercise exr:covr-simply-connected-trivial {level=2}
 Let $X$ be simply connected and locally path-connected, and let $p \colon \tilde{X} \to X$ be a covering map. Show that each path component of $\tilde{X}$ is open, and that $p$ maps it homeomorphically onto $X$. Conclude that $\tilde{X}$ is isomorphic to a trivial covering $X \times D \to X$ with $D$ discrete.
 :::

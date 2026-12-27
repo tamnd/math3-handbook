@@ -50,6 +50,9 @@ Each subgroup $H$ of a free group $F(S)$ is free. If $S$ has $k$ elements and $H
 Let $X = \bigvee_S S^1$, so that $\pi_1(X, x_0) = F(S)$. The bouquet is a graph, so it is path-connected, locally path-connected and semilocally simply connected. By @thm:covr-classification there is a path-connected covering space $p \colon (X_H, \tilde{x}_H) \to (X, x_0)$ with $p_* \pi_1(X_H, \tilde{x}_H) = H$. The proof of @prop:covr-schreier works for any set $S$, so $X_H$ is the Schreier graph of $H$, a connected graph. By @thm:svk-graph-free its group is free, and $p_*$ maps it isomorphically onto $H$ (@prop:covr-injective). If $|S| = k$ and the index is $n$, then $X_H$ has $n$ vertices, and $n k$ edges, since each vertex starts one arrow of each label. By @cor:svk-graph-rank its group is free of rank $n k - n + 1 = n (k - 1) + 1$.
 :::
 
+::: lean cor:covr-nielsen-schreier
+:::
+
 This is A3's @thm:pres-nielsen-schreier, now also for subgroups of infinite index. For example, the covering space of the commutator subgroup of $F_2$ is the integer grid in the plane. Infinitely many of its edges lie outside a maximal tree, so this subgroup is free of infinite rank.
 
 ## Folding

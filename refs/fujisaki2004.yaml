@@ -1,0 +1,14 @@
+key: fujisaki2004
+type: article
+authors: [Eiichiro Fujisaki, Tatsuaki Okamoto, David Pointcheval, Jacques Stern]
+title: "RSA-OAEP is secure under the RSA assumption"
+journal: Journal of Cryptology
+volume: 17
+number: 2
+year: 2004
+pages: 81-104
+doi: 10.1007/s00145-002-0204-y
+url: https://www.di.ens.fr/david.pointcheval/Documents/Papers/2004_joc.pdf
+accessed: 2026-12-27
+open: true
+note: Full version of the CRYPTO 2001 paper. Theorem 1 proves OAEP secure under chosen ciphertexts in the random oracle model for a partial-domain one-way permutation. Lemma 4 shows that partial-domain one-wayness of RSA follows from the RSA assumption, and Theorem 2 gives the bound for RSA-OAEP.

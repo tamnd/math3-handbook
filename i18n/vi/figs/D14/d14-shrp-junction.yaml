@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-shrp-junction.py in Vietnamese.
+alt:
+  d14-shrp-junction: "Bên trái: hai mũi tên, một mũi tên được tô màu từ u tới u' và một mũi tên nét đứt màu đen từ v tới v', với các chữ e và f. Bên phải: chỗ nối với các đỉnh 1 ở bên trái, 2 ở trên cùng, 3 ở dưới cùng và 4 ở bên phải. Các mũi tên được tô màu đi từ u tới 1 và từ 4 tới u', các mũi tên nét đứt đi từ v tới 4 và từ 1 tới v'. Các mũi tên bên trong màu đen và có trọng số: 1 tới 2 có 1, 2 tới 1 có 1, 1 tới 3 có -1, 1 tới 4 có -1, 2 tới 3 có 1, 3 tới 2 có 1, 2 tới 4 có 1, 4 tới 2 có 1, 3 tới 4 có 2, 4 tới 3 có 3. Khuyên tại 2 có -1 và khuyên tại 3 có 1."

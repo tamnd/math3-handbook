@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A7-commutative-algebra/04-primary-decomposition/exercises.md
-source_hash: "9c1c4d92"
+source_hash: "ff12cb03"
 translator: agent
 reviewed_by: ""
 ---
@@ -120,4 +120,7 @@ example (R : Type*) [CommRing R] {I : Ideal R} (hI : I.IsPrimary) :
     I.radical.IsPrime := by
   sorry
 ```
+:::
+
+::: lean exr:pdec-lean
 :::

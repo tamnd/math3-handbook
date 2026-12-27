@@ -1,7 +1,7 @@
 ---
 title: "Số Lefschetz"
 source: content/G5-algebraic-topology/12-lefschetz/02-lef-number.md
-source_hash: "4f2d579b"
+source_hash: "02bf86bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Các ví dụ của Mục 12.1 gợi ý một con số cho mỗi ánh xạ. Mụ
 ::: definition def:lef-number (Số Lefschetz)
 Cho $X$ là một không gian có các nhóm đồng điều hữu tỉ $H_k(X; \mathbb{Q})$ hữu hạn chiều và triệt tiêu khi $k$ đủ lớn. Với một ánh xạ $f \colon X \to X$, **số Lefschetz** của nó là
 $$ L(f) = \sum_{k \ge 0} (-1)^k \operatorname{tr} \big( f_* \colon H_k(X; \mathbb{Q}) \to H_k(X; \mathbb{Q}) \big) . $$ {#eq:lef-number}
+:::
+
+::: lean def:lef-number
 :::
 
 Đặt $F_k = H_k(X) / T_k$ với nhóm con xoắn $T_k$; đây là một nhóm tự do hạng $b_k$. Ánh xạ $f_*$ gửi $T_k$ vào $T_k$, nên nó cảm sinh một ánh xạ của $F_k$, với một ma trận nguyên trong một cơ sở của $F_k$. Cơ sở đó cũng là một cơ sở của $H_k(X) \otimes \mathbb{Q}$, nơi $f_*$ có cùng ma trận. Vậy $L(f)$ là tổng đan dấu của các vết của $f_*$ trên các phần tự do của $H_k(X)$, và nó là một số nguyên.

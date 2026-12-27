@@ -44,9 +44,9 @@ for h in homs:
     Fu = {w: w.replace("c", "a") for w in ["", "c", "cc", "ccc"]}
     assert h[Fu["c"]] == h["a"]
 
-ALT = ("Two columns of four arrows each. Left: four homomorphisms from F(S) to Z/2, labelled w maps to 0, to the number "
-       "of a's mod 2, to the number of b's mod 2 and to the length mod 2. Right: four maps from S to Z/2, given by the "
-       "values on a and b. Horizontal double arrows join each homomorphism to its restriction.")
+ALT = ("Two columns of four arrows each. Left: four homomorphisms from F(S) to Z/2, labelled w maps to 0, to the "
+       "number of a's mod 2, to the number of b's mod 2 and to the length mod 2. Right: four maps from S to Z/2, "
+       "given by the values on a and b. A horizontal arrow goes from each homomorphism to its restriction.")
 
 
 @figure("f6-adj-hom-sets", size=(FULL, 1.9), alt=ALT)

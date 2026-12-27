@@ -1,7 +1,7 @@
 ---
 title: Các cấp p và p bình phương
 source: content/A3-groups/12-small-groups/02-cls-prime-squares.md
-source_hash: "4893927b"
+source_hash: "8488aa26"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,11 +18,14 @@ Cho $p$ là một số nguyên tố. Mọi nhóm cấp $p$ đều đẳng cấu 
 Cho $|G| = p$. Theo @cor:cos-prime-order, $G$ là cyclic. Cho $g$ sinh ra $G$. Ánh xạ $\mathbb{Z}/p \to G$, $k \mapsto g^k$, được định nghĩa tốt vì $g^p = e$, nó là một đồng cấu theo các quy tắc lũy thừa, và nó là toàn ánh. Cả hai tập đều có $p$ phần tử, nên nó là một song ánh. Mọi phần tử khác $e$ đều có cấp $p$, theo định lý Lagrange.
 :::
 
+::: lean prop:cls-prime
+:::
+
 Vậy các cấp 2, 3, 5, 7, 11 và 13 mỗi cấp cho một nhóm. Một nhóm cấp nguyên tố không có nhóm con nào ngoài $\{e\}$ và chính nó, vì cấp của một nhóm con chia hết $p$.
 
 ## Các cấp p bình phương
 
-::: proposition prop:cls-p-squared (Các nhóm cấp p bình phương)
+::: proposition prop:cls-p-squared (Các nhóm cấp p bình phương) {lean="none: Lean chỉ chứng minh nhóm cấp p bình phương là nhóm giao hoán, và nó là nhóm cyclic hoặc mọi phần tử thỏa g^p = e. Hai lớp đẳng cấu, việc nhóm thuộc đúng một trong hai lớp, và các hồ sơ cấp chưa được chứng minh"}
 Cho $p$ là một số nguyên tố. Mọi nhóm cấp $p^2$ đều đẳng cấu với đúng một trong hai nhóm $\mathbb{Z}/p^2$ và $\mathbb{Z}/p \times \mathbb{Z}/p$. Phân bố cấp của chúng là
 $$ \mathbb{Z}/p^2 : \ 1{:}1 \ \ p{:}(p - 1) \ \ p^2{:}(p^2 - p), \qquad \mathbb{Z}/p \times \mathbb{Z}/p : \ 1{:}1 \ \ p{:}(p^2 - 1). $$ {#eq:cls-p-squared-profiles}
 :::

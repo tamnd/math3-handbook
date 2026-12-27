@@ -70,8 +70,8 @@ assert upper == [12] and all(c % 12 == 0 for c in upper)
 ALT = ("Four small diagrams side by side. (a) S goes into F of S, S goes into G by f, and a dashed arrow from F of S "
        "to G. (b) R goes into R of x, R goes into S by phi, and a dashed arrow from R of x to S sends x to s. (c) Z "
        "on top with arrows f and g down to X and Y, and a dashed arrow from Z to X times Y, which has the "
-       "projections to X and Y. (d) a and b at the bottom, with arrows up to a join b and to c, and a dashed arrow "
-       "from a join b to c.")
+       "projections to X and Y. (d) a, a join b and b in a row at the bottom, with arrows from a and from b to a "
+       "join b and up to c, and a dashed arrow up from a join b to c.")
 
 
 @figure("f6-cat-opening", size=(FULL, 1.7), panels=4, ratios=(1, 1, 1.35, 1.3), alt=ALT)

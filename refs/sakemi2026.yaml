@@ -1,0 +1,11 @@
+key: sakemi2026
+type: report
+authors: [Yumi Sakemi, Satoru Kanno, Riad S. Wahby]
+title: Pairing-friendly curves
+series: Internet-Draft draft-irtf-cfrg-pairing-friendly-curves-16
+publisher: Internet Research Task Force, Crypto Forum Research Group
+year: 2026
+url: https://datatracker.ietf.org/doc/draft-irtf-cfrg-pairing-friendly-curves/16/
+accessed: 2026-12-27
+open: true
+note: Version of 16 November 2026, intended as Informational; it is a draft and not an RFC. Section 2.4 gives the BLS12 family, Section 3.2 the effect of the extended tower number field sieve, and Section 4.2.1 the parameters of BLS12-381 with an expected security of 126 bits.

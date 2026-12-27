@@ -10,6 +10,9 @@ This section names the property of the five examples and proves the lifting theo
 Let $p \colon \tilde{X} \to X$ be a map. An open set $U \subseteq X$ is **evenly covered** by $p$ when $p^{-1}(U)$ is a union of disjoint open sets $V_\alpha$ and $p$ maps each $V_\alpha$ homeomorphically onto $U$. The sets $V_\alpha$ are the sheets over $U$. The map $p$ is a **covering map** when each point of $X$ has an evenly covered open neighbourhood. Then $\tilde{X}$, with the map $p$, is a **covering space** of $X$. For $x \in X$ the set $p^{-1}(x)$ is the fiber over $x$.
 :::
 
+::: lean def:covr-covering
+:::
+
 @fig:covr-evenly-covered shows an evenly covered set. An open subset of an evenly covered set is evenly covered. We do not ask $p$ to be onto, and the fiber over a point may be empty. A covering map is a local homeomorphism: each point $\tilde{x}$ lies in a sheet $V$, and $p$ maps $V$ homeomorphically onto an open set. So $p$ is an open map, and the fibers are discrete subspaces of $\tilde{X}$.
 
 ::: figure fig:covr-evenly-covered {fig=g5-covr-evenly-covered width=0.8}
@@ -34,6 +37,9 @@ The map $p$ of @eq:fgrp-p, restricted to the open interval $(0, 3)$, is a local 
 Let $p \colon \tilde{X} \to X$ be a covering map and let $f \colon Y \to X$ be a map. A **lift** of $f$ is a map $\tilde{f} \colon Y \to \tilde{X}$ with $p \circ \tilde{f} = f$.
 :::
 
+::: lean def:covr-lift
+:::
+
 ::: proposition prop:covr-unique-lift (Uniqueness of lifts)
 Let $p \colon \tilde{X} \to X$ be a covering map, let $Y$ be a connected space, and let $\tilde{f}_1, \tilde{f}_2 \colon Y \to \tilde{X}$ be two lifts of the same map $f \colon Y \to X$. If $\tilde{f}_1$ and $\tilde{f}_2$ agree at one point, then $\tilde{f}_1 = \tilde{f}_2$.
 :::
@@ -42,6 +48,9 @@ Let $p \colon \tilde{X} \to X$ be a covering map, let $Y$ be a connected space, 
 Let $A$ be the set of the points $y \in Y$ with $\tilde{f}_1(y) = \tilde{f}_2(y)$. Let $y \in Y$, let $U$ be an evenly covered neighbourhood of $f(y)$, and let $V_1$ and $V_2$ be the sheets over $U$ that hold $\tilde{f}_1(y)$ and $\tilde{f}_2(y)$. The set $N = \tilde{f}_1^{-1}(V_1) \cap \tilde{f}_2^{-1}(V_2)$ is an open neighbourhood of $y$.
 
 If $y \in A$, then $V_1 = V_2$. For $z \in N$ the points $\tilde{f}_1(z)$ and $\tilde{f}_2(z)$ lie in $V_1$ and have the same image $f(z)$, and $p$ is injective on $V_1$, so they are equal. Thus $N \subseteq A$. If $y \notin A$, then $V_1 \ne V_2$, since $p$ is injective on a sheet and the two points have the same image. The sheets are disjoint, so $\tilde{f}_1(z) \ne \tilde{f}_2(z)$ for all $z \in N$. Thus $N$ does not meet $A$. So $A$ is open and closed. It is not empty, and $Y$ is connected, so $A = Y$.
+:::
+
+::: lean prop:covr-unique-lift
 :::
 
 The main theorem of this section is the general form of @prop:fgrp-homotopy-lifting, with the same proof.
@@ -62,6 +71,9 @@ At $t = t_{i-1}$ both definitions give the one point of $V_i$ over $F(y, t_{i-1}
 *Gluing.* By the uniqueness on the segments, the lifts $\tilde{F}_{y_0}$ and $\tilde{F}_{y_1}$ agree on $(N_{y_0} \cap N_{y_1}) \times I$. So they define one function $\tilde{F}$ on $Y \times I$. It is continuous, since it is continuous on each open set $N_{y_0} \times I$, and these sets cover $Y \times I$.
 :::
 
+::: lean thm:covr-homotopy-lifting
+:::
+
 The theorem says that each covering map has the **homotopy lifting property**. The case in which $Y$ is a point gives the lifting of paths, and the case $Y = I$ gives the lifting of homotopies of paths.
 
 ::: corollary cor:covr-path-lifting (Path lifting)
@@ -72,6 +84,9 @@ Let $p \colon \tilde{X} \to X$ be a covering map, let $f$ be a path in $X$, and 
 Apply @thm:covr-homotopy-lifting with $Y$ a point and $F(y, t) = f(t)$.
 :::
 
+::: lean cor:covr-path-lifting
+:::
+
 This is the **path lifting property** of covering maps.
 
 ::: corollary cor:covr-path-homotopy (Lifts of homotopic paths)
@@ -80,6 +95,9 @@ Let $p \colon \tilde{X} \to X$ be a covering map, and let $f$ and $g$ be paths i
 
 ::: proof
 Let $F \colon I \times I \to X$ be a homotopy rel $\partial I$ from $f$ to $g$, with $F(s, 0) = f(s)$ and $F(s, 1) = g(s)$. By @thm:covr-homotopy-lifting with $Y = I$, it has a lift $\tilde{F}$ with $\tilde{F}(s, 0) = \tilde{f}(s)$. The path $t \mapsto \tilde{F}(0, t)$ lifts the constant path at $f(0)$ and starts at $\tilde{x}$. The constant path at $\tilde{x}$ is such a lift, so by @prop:covr-unique-lift, $\tilde{F}(0, t) = \tilde{x}$ for all $t$. In the same way $\tilde{F}(1, t) = \tilde{f}(1)$ for all $t$. The path $s \mapsto \tilde{F}(s, 1)$ lifts $g$ and starts at $\tilde{x}$, so it is $\tilde{g}$. Thus $\tilde{g}(1) = \tilde{F}(1, 1) = \tilde{f}(1)$, and $\tilde{F}$ is a homotopy rel $\partial I$ from $\tilde{f}$ to $\tilde{g}$.
+:::
+
+::: lean cor:covr-path-homotopy
 :::
 
 ## The action on a fiber
@@ -96,6 +114,9 @@ Let $p \colon (\tilde{X}, \tilde{x}_0) \to (X, x_0)$ be a covering map. Then $p_
 Let $\tilde{f}$ be a loop at $\tilde{x}_0$ with $p_* [\tilde{f}] = 1$. Then $p \circ \tilde{f}$ is homotopic rel $\partial I$ to the constant loop $c$ at $x_0$. The lift of $p \circ \tilde{f}$ from $\tilde{x}_0$ is $\tilde{f}$, and the lift of $c$ from $\tilde{x}_0$ is the constant loop. By @cor:covr-path-homotopy they are homotopic rel $\partial I$, so $[\tilde{f}] = 1$.
 
 If the lift $\tilde{f}$ of $f$ from $\tilde{x}_0$ is a loop, then $[f] = p_* [\tilde{f}]$ lies in $H$. Conversely, let $[f] = p_* [\tilde{g}]$ for a loop $\tilde{g}$ at $\tilde{x}_0$. The lift of $p \circ \tilde{g}$ from $\tilde{x}_0$ is $\tilde{g}$, a loop. Since $f \simeq p \circ \tilde{g}$ rel $\partial I$, the lift of $f$ from $\tilde{x}_0$ ends at the same point $\tilde{x}_0$, by @cor:covr-path-homotopy.
+:::
+
+::: lean prop:covr-injective
 :::
 
 ::: proposition prop:covr-sheets (The number of sheets) {lean="none: this library has not stated it yet"}

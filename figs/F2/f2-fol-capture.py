@@ -22,11 +22,11 @@ U = range(4)
 assert not any(b < b for b in U)                                       # the naive result is false
 assert [any(a < z for z in U) for a in U] == [True, True, True, False]  # the safe result: y is not the greatest
 
-ALT = ("Two columns. Left, titled naive: the formula there exists y (x less than y), an arrow labelled x becomes y, "
-       "and the result there exists y (y less than y), in which the new y is in the accent colour with an arc to the "
-       "quantifier there exists y that captures it; the result is false in each strict order. Right, titled rename "
-       "first: there exists y (x less than y), an arrow labelled rename y to z, there exists z (x less than z), an "
-       "arrow labelled x becomes y, and there exists z (y less than z), in which the new y stays free.")
+ALT = ("Two columns. Left, titled naive: the formula there exists y (x less than y), an arrow labelled replace x by "
+       "y, and the result there exists y (y less than y), in which the new y is in the accent colour with an arc to "
+       "the quantifier there exists y that captures it; the result is false in each strict order. Right, titled "
+       "rename first: there exists y (x less than y), an arrow labelled rename y to z, there exists z (x less than "
+       "z), an arrow labelled replace x by y, and there exists z (y less than z), in which the new y stays free.")
 
 H_IN = 2.0
 TEX = {"Ey": r"\exists y", "Ez": r"\exists z", "<": "<"}

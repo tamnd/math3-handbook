@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="79.27pt" viewBox="0 0 378.1 79.27">
 <!-- figure f2-dfn-ax-grothendieck from figs/F2/f2-dfn-ax-grothendieck.py, function ax_grothendieck; fig:dfn-ax-grothendieck -->
-<metadata id="m3-figure">{"name": "f2-dfn-ax-grothendieck", "source": "figs/F2/f2-dfn-ax-grothendieck.py", "function": "ax_grothendieck", "labels": ["fig:dfn-ax-grothendieck"], "sha256": "00a8aa8ded5d5a034e7b4ed342a702e81d4aa569665dd94ae59be271ad025985", "alt": "Four rounded boxes in a row joined by arrows. Box 1: L satisfies sigma n d, a finite field, by the pigeonhole principle. Box 2: K p satisfies sigma n d, the closure of F p. Box 3: ACF p proves sigma n d, for each prime p. Box 4: C satisfies sigma n d, characteristic 0. The arrows are labelled union, completeness and compactness."}</metadata>
+<metadata id="m3-figure">{"name": "f2-dfn-ax-grothendieck", "source": "figs/F2/f2-dfn-ax-grothendieck.py", "function": "ax_grothendieck", "labels": ["fig:dfn-ax-grothendieck"], "sha256": "69e97343fa3f599ff4d951b23f62ac58526601a72dd46b3d8e83a2c034264f86", "alt": "Four rounded boxes in a row joined by arrows. Box 1: L satisfies sigma n d, a finite field, by the pigeonhole principle. Box 2: K p satisfies sigma n d, the closure of F p. Box 3: ACF p entails sigma n d, for each prime p. Box 4: C satisfies sigma n d, characteristic 0. The arrows are labelled union, completeness and compactness."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

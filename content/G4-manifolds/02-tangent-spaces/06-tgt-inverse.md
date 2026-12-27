@@ -44,7 +44,7 @@ The double cover $S^2 \to \mathbb{R}P^2$. (a) Two small discs on $S^2$ about the
 
 Chapter 1 used two facts that it did not prove. The first is that the dimension of a smooth manifold is well defined. The second is that no point of a manifold with boundary is both an interior point and a boundary point. Both follow from the linear algebra of the differential.
 
-::: theorem thm:tgt-invariance (Invariance of dimension and of the boundary) {lean="none: this library has not stated it yet"}
+::: theorem thm:tgt-invariance (Invariance of dimension and of the boundary)
 1. If a nonempty open set of $\mathbb{R}^m$ is diffeomorphic to an open set of $\mathbb{R}^n$, then $m = n$. So a nonempty smooth manifold has one dimension.
 2. Let $M$ be a smooth manifold with boundary. No point of $M$ is both an interior point and a boundary point. So $M$ is the disjoint union of $\operatorname{Int} M$ and $\partial M$.
 :::
@@ -53,6 +53,9 @@ Chapter 1 used two facts that it did not prove. The first is that the dimension 
 1. Let $F \colon U \to V$ be a diffeomorphism and $\mathbf{a} \in U$. By @thm:tgt-chain-rule, $dF_{\mathbf{a}} \colon T_{\mathbf{a}}U \to T_{F(\mathbf{a})}V$ is an isomorphism. By @thm:tgt-basis the two spaces have the dimensions $m$ and $n$, so $m = n$. If a manifold had charts into $\mathbb{R}^m$ and $\mathbb{R}^n$ at one point, their transition map would be a diffeomorphism between nonempty open sets of $\mathbb{R}^m$ and $\mathbb{R}^n$.
 
 2. Suppose $p$ has a chart $(U, \varphi)$ with $\varphi(p)$ in the open set $\{ x^n > 0 \}$, and a chart $(V, \psi)$ with $\psi(p) \in \partial\mathbb{H}^n$. Shrink $U$ so that $U \subseteq V$ and $\varphi(U) \subseteq \{ x^n > 0 \}$. Then $\varphi(U)$ is open in $\mathbb{R}^n$. The map $\tau = \psi \circ \varphi^{-1} \colon \varphi(U) \to \mathbb{H}^n$ is smooth, with values in $\mathbb{H}^n$. Its inverse $\sigma = \varphi \circ \psi^{-1}$ is smooth on $\psi(U)$ in the sense of Chapter 1: near $\psi(p)$ it extends to a smooth map $\tilde{\sigma}$ on an open set of $\mathbb{R}^n$. From $\tilde{\sigma} \circ \tau = \mathrm{id}$ near $\varphi(p)$ and the chain rule, $D\tilde{\sigma}(\psi(p)) \, D\tau(\varphi(p)) = I_n$. So the square matrix $D\tau(\varphi(p))$ is invertible. By @thm:inverse-function, $\tau$ maps a neighbourhood of $\varphi(p)$ onto an open set of $\mathbb{R}^n$ that contains $\psi(p)$. Each open set of $\mathbb{R}^n$ that contains a point with $x^n = 0$ contains points with $x^n < 0$. But $\tau$ takes values in $\mathbb{H}^n$, a contradiction.
+:::
+
+::: lean thm:tgt-invariance
 :::
 
 For topological manifolds both statements are true as well, but the differential is not available. G5 proves them with homology. The smooth proofs above show the typical use of the differential: a question about maps becomes a question about linear maps, and linear algebra answers it.

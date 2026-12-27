@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C8-classical-mechanics/05-symmetry-noether/exercises.md
-source_hash: "63401b23"
+source_hash: "5e84fd3a"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ example (a b c : Fin 3 → ℝ) :
     ⁅⁅a, b⁆, c⁆ = crossProduct a (crossProduct b c) - crossProduct b (crossProduct a c) := by
   sorry
 ```
+:::
+
+::: lean exr:symn-lean
 :::
 
 ::: exercise exr:symn-three-bodies {level=2 compute=true}

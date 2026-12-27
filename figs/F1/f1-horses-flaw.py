@@ -19,9 +19,9 @@ for m, want in ((4, 2), (2, 0)):
     first, last = groups(m)
     assert len(set(first) & set(last)) == want
 
-ALT = ("Two rows of horses drawn as dots. (a) Four dots h1 to h4; a shaded band holds h1, h2, h3 and a second band "
-       "below holds h2, h3, h4; the bands share h2 and h3. (b) Two dots h1 and h2; one band holds h1 and the other "
-       "holds h2, and the bands share nothing.")
+ALT = ("Two panels with horses drawn as dots. (a) Four dots h1 to h4; a coloured frame holds h1, h2, h3 and a dashed "
+       "frame holds h2, h3, h4; the frames share h2 and h3. (b) Two dots h1 and h2; one frame holds h1 and the other "
+       "holds h2, and the frames share nothing.")
 
 
 def draw(c, m):

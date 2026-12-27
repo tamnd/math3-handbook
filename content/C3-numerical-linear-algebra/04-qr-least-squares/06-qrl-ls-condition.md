@@ -16,7 +16,7 @@ The least squares problem in $\mathbb{R}^3$ with $n = 2$. The plane is the range
 
 ## Changes of A and b
 
-::: theorem thm:qrl-ls-perturbation (Sensitivity of least squares)
+::: theorem thm:qrl-ls-perturbation (Sensitivity of least squares) {lean="none: the first order expansion uses the pseudoinverse and an O(epsilon^2) term, and Mathlib has no pseudoinverse of a real matrix"}
 Let $A \in \mathbb{R}^{m \times n}$ have full column rank, let $x$ be the least squares solution for $b$ with residual $r$ and angle $\theta < \pi/2$, and let $\kappa = \kappa_2(A)$. For a matrix $E$ and a vector $f$ with $\lVert E \rVert_2 \le \varepsilon \lVert A \rVert_2$ and $\lVert f \rVert_2 \le \varepsilon \lVert b \rVert_2$, let $x + \delta x$ be the least squares solution for $A + E$ and $b + f$. Then
 $$ \delta x = A^{+} (f - E x) + (A^{\mathsf T} A)^{-1} E^{\mathsf T} r + O(\varepsilon^{2}) , $$ {#eq:qrl-ls-first-order}
 where $A^{+} = (A^{\mathsf T} A)^{-1} A^{\mathsf T}$, and
@@ -46,7 +46,7 @@ The term $\kappa^{2} \tan \theta$ comes from $E^{\mathsf T} r$: a change of $A$ 
 
 The matrix $Q$ is never formed, and the cost is $2 m n^{2} - \tfrac23 n^{3}$ flops to leading order. The normal equations cost $m n^{2} + \tfrac13 n^{3}$, about half as much when $m \gg n$.
 
-::: theorem thm:qrl-ls-backward-stable (Least squares by Householder QR is backward stable)
+::: theorem thm:qrl-ls-backward-stable (Least squares by Householder QR is backward stable) {lean="none: the rounding model is an assumption about the hardware, as in A2"}
 Let $A \in \mathbb{R}^{m \times n}$ have full column rank, and let $\hat{x}$ be computed by @alg:qrl-lsq under @eq:bks-model. Then $\hat{x}$ is the exact least squares solution of
 $$ \min_{y} \lVert (b + \Delta b) - (A + \Delta A) y \rVert_2 , \qquad \lVert \Delta a_j \rVert_2 \le \tilde{\gamma}_{mn} \lVert a_j \rVert_2 , \quad \lVert \Delta b \rVert_2 \le \tilde{\gamma}_{mn} \lVert b \rVert_2 . $$ {#eq:qrl-ls-backward}
 :::
@@ -84,7 +84,7 @@ $$ K_\alpha \begin{bmatrix} r / \alpha \\ x \end{bmatrix} = \begin{bmatrix} b \\
 
 The first block row is $r + A x = b$, and the second is $A^{\mathsf T} r / \alpha = 0$. So $(r/\alpha, x)$ solves @eq:qrl-augmented exactly when $x$ is a least squares solution with residual $r$ (@thm:normal-equations).
 
-::: proposition prop:qrl-augmented (The spectrum of the augmented matrix)
+::: proposition prop:qrl-augmented (The spectrum of the augmented matrix) {lean="none: the eigenvalues need the singular values of a rectangular matrix with their multiplicities, which Mathlib does not have"}
 Let $A \in \mathbb{R}^{m \times n}$ with $m \ge n$ have the singular values $\sigma_1 \ge \dots \ge \sigma_n$, and let $\alpha > 0$. The symmetric matrix $K_\alpha$ has the eigenvalue $\alpha$ with multiplicity at least $m - n$, and the $2n$ eigenvalues
 $$ \lambda_i^{\pm} = \frac{\alpha}{2} \pm \sqrt{\frac{\alpha^{2}}{4} + \sigma_i^{2}} \qquad (i = 1, \dots, n) . $$ {#eq:qrl-augmented-eigenvalues}
 So $K_\alpha$ is nonsingular exactly when $A$ has full column rank, and then it has $m$ positive and $n$ negative eigenvalues.

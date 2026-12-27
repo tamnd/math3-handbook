@@ -46,12 +46,12 @@ def color_of(d):
     return "accent" if d["rule"] == "hyp" else "ink"
 
 
-ALT = ("Left: the derivation tree of the axiom H2. The leaves, in colour, are phi implies (psi implies chi) "
-       "labelled 1, phi labelled 3, phi implies psi labelled 2, and phi labelled 3. Implication elimination twice "
-       "gives psi implies chi and psi, then chi. Implication introduction with labels 3, 2 and 1 gives phi implies "
-       "chi, then (phi implies psi) implies (phi implies chi), then the axiom. Right: a column headed scope gives, "
-       "at the height of each row of the tree, the labels in force there: none at the conclusion, then 1, then 1 "
-       "and 2, then 1, 2 and 3 for the rows above. Below the column, the three labels with their formulas: 1 is "
+ALT = ("Left: the derivation tree of the axiom H2. The leaves, in colour, are phi implies (psi implies chi) labelled "
+       "1, phi labelled 3, phi implies psi labelled 2, and phi labelled 3. Implication elimination twice gives psi "
+       "implies chi and psi, then chi. Implication introduction with labels 3, 2 and 1 gives phi implies chi, then "
+       "(phi implies psi) implies (phi implies chi), then the axiom. Right: a column headed scope gives, at the "
+       "height of each row of the tree, the labels in force there: none at the conclusion, then 1, then 1 and 2, "
+       "then 1, 2 and 3 for the rows above. To the right of the column, the three labels with their formulas: 1 is "
        "phi implies (psi implies chi), 2 is phi implies psi, 3 is phi.")
 
 

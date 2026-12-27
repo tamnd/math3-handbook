@@ -3,7 +3,7 @@ title: Độ phức tạp tính toán
 slug: computational-complexity
 level: graduate
 year: 5
-budget: 450
+budget: 451
 prerequisites: [F5, D4, D12]
 lean_lib: D14
 chapters:
@@ -20,6 +20,6 @@ chapters:
   - 11-pcp-theorem
   - 12-hardness-of-approximation
 source: content/D14-computational-complexity/volume.yaml
-source_hash: "022f725b"
+source_hash: "90b9ed20"
 translator: agent
 reviewed_by: ""

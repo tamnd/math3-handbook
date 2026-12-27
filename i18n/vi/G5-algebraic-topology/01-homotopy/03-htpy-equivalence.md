@@ -1,7 +1,7 @@
 ---
 title: Tương đương đồng luân
 source: content/G5-algebraic-topology/01-homotopy/03-htpy-equivalence.md
-source_hash: "7d1fd55d"
+source_hash: "75bf5fa1"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một phép đồng phôi có một nghịch đảo. Một tương đương đ�
 Một ánh xạ $f \colon X \to Y$ là một **tương đương đồng luân** khi có một ánh xạ $g \colon Y \to X$ với $g f \simeq \mathrm{id}_X$ và $f g \simeq \mathrm{id}_Y$. Khi đó $g$ là một nghịch đảo đồng luân của $f$. Hai không gian có cùng **kiểu đồng luân**, hay tương đương đồng luân, khi có một tương đương đồng luân từ không gian này sang không gian kia. Ta viết $X \simeq Y$.
 :::
 
+::: lean def:htpy-equivalence
+:::
+
 Một phép đồng phôi là một tương đương đồng luân, với nghịch đảo của nó làm nghịch đảo đồng luân. Quan hệ $X \simeq Y$ là một quan hệ tương đương trên các không gian. Nó phản xạ và đối xứng theo định nghĩa. Về tính bắc cầu, cho $f \colon X \to Y$ và $f' \colon Y \to Z$ có các nghịch đảo đồng luân $g$ và $g'$. Khi đó theo @prop:htpy-composition
 $$ (g g')(f' f) = g (g' f') f \simeq g \, \mathrm{id}_Y \, f = g f \simeq \mathrm{id}_X , $$
 và theo cùng cách đó $(f' f)(g g') \simeq \mathrm{id}_Z$.
@@ -22,6 +25,9 @@ Nếu $X \simeq X'$ và $Y \simeq Y'$, thì phép hợp thành với các tươn
 
 ::: definition def:htpy-contractible (Không gian co rút được)
 Một không gian $X$ là một **không gian co rút được** khi nó có kiểu đồng luân của một điểm.
+:::
+
+::: lean def:htpy-contractible
 :::
 
 Cho $X \simeq \{ * \}$ qua các ánh xạ $f \colon X \to \{ * \}$ và $g \colon \{ * \} \to X$, và cho $x_0 = g(*)$. Khi đó $f g = \mathrm{id}$, và $g f$ là ánh xạ hằng $x_0$. Vậy $X$ co rút được khi và chỉ khi $X$ khác rỗng và ánh xạ đồng nhất của nó đồng luân không (@exr:htpy-contractible-id). Theo @prop:htpy-convex, một tập lồi khác rỗng trong $\mathbb{R}^n$ là co rút được, và một tập hình sao đối với một trong các điểm của nó cũng vậy, qua đồng luân $H(x, t) = (1 - t) x + t c$. Nói riêng, $\mathbb{R}^n$ và đĩa $D^n$ là co rút được. Mỗi ánh xạ vào một không gian co rút được là đồng luân không, và hai ánh xạ bất kỳ vào một không gian co rút được là đồng luân với nhau (@exr:htpy-into-contractible).
@@ -36,6 +42,9 @@ Với $n \ge 1$, không gian $\mathbb{R}^n \setminus \{ 0 \}$ có kiểu đồng
 Cho $i \colon S^{n-1} \to \mathbb{R}^n \setminus \{ 0 \}$ là phép bao hàm, và cho $r(x) = x / |x|$. Khi đó $r i = \mathrm{id}$. Đồng luân
 $$ H(x, t) = (1 - t) x + t \frac{x}{|x|} = \Bigl( 1 - t + \frac{t}{|x|} \Bigr) x $$
 đi từ ánh xạ đồng nhất đến $i r$. Nó liên tục, và nó không bao giờ nhận giá trị $0$, vì $H(x, t)$ là một bội dương của $x$. Vậy $i r \simeq \mathrm{id}$.
+:::
+
+::: lean prop:htpy-punctured-space
 :::
 
 Mỗi điểm di chuyển dọc theo tia của nó từ gốc tọa độ đến mặt cầu đơn vị, như trong @fig:htpy-punctured-plane. Các điểm của mặt cầu hoàn toàn không di chuyển. @sec:htpy-retraction gọi một đồng luân như vậy là một phép co rút biến dạng.

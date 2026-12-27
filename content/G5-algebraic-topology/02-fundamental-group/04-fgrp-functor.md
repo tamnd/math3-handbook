@@ -10,6 +10,9 @@ A map carries loops to loops and path homotopies to path homotopies. So it induc
 Let $f \colon X \to Y$ be a map and $x_0 \in X$. The **induced homomorphism** $f_* \colon \pi_1(X, x_0) \to \pi_1(Y, f(x_0))$ is $f_*[\gamma] = [f \circ \gamma]$.
 :::
 
+::: lean def:fgrp-induced
+:::
+
 The rule is well defined: if $H$ is a path homotopy from $\gamma$ to $\gamma'$, then $f \circ H$ is a path homotopy from $f \circ \gamma$ to $f \circ \gamma'$. It is a homomorphism, since $f \circ (\gamma \cdot \delta) = (f \circ \gamma) \cdot (f \circ \delta)$ by @eq:fgrp-product. Two rules follow at once from $(g \circ f) \circ \gamma = g \circ (f \circ \gamma)$ and $\mathrm{id} \circ \gamma = \gamma$:
 $$ (g \circ f)_* = g_* \circ f_* , \qquad (\mathrm{id}_X)_* = \mathrm{id} . $$ {#eq:fgrp-functor}
 In the language of F6, $\pi_1$ is a functor from spaces with a chosen point, and maps that keep the chosen point, to groups. A homeomorphism $f$ has an inverse $g$, and @eq:fgrp-functor gives $g_* f_* = \mathrm{id}$ and $f_* g_* = \mathrm{id}$. So homeomorphic spaces have isomorphic fundamental groups.
@@ -38,6 +41,9 @@ A contractible space is simply connected.
 
 ::: proof
 Let $X$ be contractible. By @def:htpy-contractible there are maps $f \colon X \to \{ * \}$ and $g \colon \{ * \} \to X$ with $g f \simeq \mathrm{id}_X$. Let $H$ be a homotopy from $\mathrm{id}_X$ to $g f$. For each $x$, the path $t \mapsto H(x, t)$ joins $x$ to the point $g(*)$, so $X$ is path-connected. By part 2 of @thm:fgrp-homotopy-invariance, $\pi_1(X, x_0)$ is isomorphic to the group of a point, which is trivial.
+:::
+
+::: lean cor:fgrp-contractible
 :::
 
 So each invariant of Chapter 1 now has a group. By @prop:htpy-punctured-space, $\pi_1(\mathbb{R}^n \setminus \{ 0 \}) \cong \pi_1(S^{n-1})$. By @ex:htpy-mobius the Möbius band has the group of the circle, and by @ex:htpy-letters each capital letter has the group of a point, the circle or the figure eight.

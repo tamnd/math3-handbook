@@ -1,7 +1,7 @@
 ---
 title: Tọa độ
 source: content/A1-linear-algebra/05-dimension/05-coordinate-vectors.md
-source_hash: "e0925bcc"
+source_hash: "64db67eb"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Mỗi danh sách $(c_1, \dots, c_n)$ trong $\mathbb{F}^n$ là vectơ tọa độ
 
 ::: proof
 Cho $\mathbf{x} = \sum a_i\mathbf{v}_i$ và $\mathbf{y} = \sum b_i\mathbf{v}_i$. Khi đó $\mathbf{x} + \mathbf{y} = \sum (a_i + b_i)\mathbf{v}_i$ và $c\mathbf{x} = \sum (ca_i)\mathbf{v}_i$ theo các quy tắc của không gian vectơ. Theo @prop:unique-combination, đây chính là các tổ hợp cho tọa độ, nên tọa độ của $\mathbf{x} + \mathbf{y}$ là $a_i + b_i$ và tọa độ của $c\mathbf{x}$ là $ca_i$. Danh sách $(c_1, \dots, c_n)$ là vectơ tọa độ của $\sum c_i\mathbf{v}_i$, và không là vectơ tọa độ của vectơ nào khác, cũng theo @prop:unique-combination.
+:::
+
+::: lean prop:coordinates-linear
 :::
 
 Vậy $\mathbf{x} \mapsto [\mathbf{x}]_{\mathcal{B}}$ là một tương ứng một đối một giữa $V$ và $\mathbb{F}^n$, bảo toàn tổng và bội. Một tổ hợp trong $V$ đi tới cùng tổ hợp đó của các vectơ tọa độ, và $\mathbf{0}$ đi tới $\mathbf{0}$. Do đó các vectơ của $V$ độc lập khi và chỉ khi các vectơ tọa độ của chúng độc lập, và một vectơ thuộc bao tuyến tính của các vectơ khác khi và chỉ khi vectơ tọa độ của nó thuộc bao tuyến tính của các vectơ tọa độ của chúng. Mỗi câu hỏi của chương này về một không gian có số chiều $n$ trở thành một câu hỏi về $\mathbb{F}^n$, và phép khử trả lời câu hỏi đó. Chương 6 gọi một tương ứng như vậy là một đẳng cấu.
