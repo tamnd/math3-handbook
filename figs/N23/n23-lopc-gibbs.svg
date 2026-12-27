@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.31pt" height="204.64pt" viewBox="0 0 359.31 204.64">
 <!-- figure n23-lopc-gibbs from figs/N23/n23-lopc-gibbs.py, function gibbs; fig:lopc-gibbs -->
-<metadata id="m3-figure">{"name": "n23-lopc-gibbs", "source": "figs/N23/n23-lopc-gibbs.py", "function": "gibbs", "labels": ["fig:lopc-gibbs"], "sha256": "fece401052d9733398eb847bafdb921e0ec6b6a626af05bff494eac72e6aab6c", "alt": "Three waves that rise from about 0 near t = 0, go above a falling grey curve and then follow it. The wave for the largest T has the shortest wavelength and the steepest rise. Its first top is the highest and lies closest to the jump, a little below a dashed line above the height 1. The tops of the other two are lower than 1."}</metadata>
+<metadata id="m3-figure">{"name": "n23-lopc-gibbs", "source": "figs/N23/n23-lopc-gibbs.py", "function": "gibbs", "labels": ["fig:lopc-gibbs"], "sha256": "b1a6a0703433258849dfdecfbe7c9daf4a219112f071ed56e9a83ecfc27ecc2c", "alt": "Three waves that swing around 0 for t &lt; 0, rise through about one half at t = 0, go above a falling grey curve and then follow it. The wave for the largest T has the shortest wavelength and the steepest rise. Its first top is the highest and lies closest to the jump, a little below a dashed line above the height 1. The tops of the other two are lower than 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

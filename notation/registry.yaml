@@ -5463,6 +5463,8 @@ symbols:
         meaning: 'the source of a box f of a monoidal signature, a word, as s(f)'
       - scope: N23/04-tauberian-theorems
         meaning: 'the partial sum of \sum a_n over all n at most t, as s(t); with an index, s_n is the partial sum up to n'
+      - scope: N23/10-laplace-transform
+        meaning: 'the contour of the rule of Talbot, as s(\theta); its values s(\theta_k) are the nodes'
   # D11 Olympiad Combinatorics, Chapter 10
   - latex: 'B'
     meaning: the number of lattice points on the boundary of a lattice polygon
