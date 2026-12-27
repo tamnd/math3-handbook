@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-gmfn-errors.py in Vietnamese.
+alt:
+  n23-gmfn-errors: "Ba đường gấp khúc có các chấm cho thấy lôgarit của sai số tương đối với n từ 4 đến 40. Đường A luôn ở gần 0. Đường B giảm nhanh nhất và ở gần -14 từ n = 32 trở đi. Từ n = 8 trở đi, đường C giảm gần như theo một đường thẳng, xuống khoảng -14.4 tại n = 40. Một đường nằm ngang nét đứt ở độ cao -16."

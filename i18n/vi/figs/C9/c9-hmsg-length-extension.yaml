@@ -1,0 +1,3 @@
+# The alt text of figs/C9/c9-hmsg-length-extension.py in Vietnamese.
+alt:
+  c9-hmsg-length-extension: "Một chuỗi gồm sáu hộp có ghi h. Bốn hộp đầu thuộc về người giữ khóa: từ giá trị bắt đầu 1, bốn hộp này nhận khối khóa 345 màu xám, rồi 3, 141 và độ dài 3, với các giá trị chuỗi 406, 637, 100 và thẻ 459. Hai hộp cuối được tô màu và thuộc về kẻ tấn công: từ 459, hai hộp này nhận khối 500 và độ dài mới 5, với giá trị chuỗi 487 và thẻ giả mạo 350."
