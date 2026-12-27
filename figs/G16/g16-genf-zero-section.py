@@ -79,7 +79,7 @@ def zero(a, b):
         for run in pieces(w):
             if len(run) > 2:
                 s = np.append(0, np.cumsum(np.hypot(*np.diff(run / [1, 2 * top], axis=0).T)))
-                keep = np.searchsorted(s, np.linspace(0, s[-1], 240))
+                keep = np.searchsorted(s, np.linspace(0, s[-1], int(150 * s[-1]) + 4))
                 c.path(run[np.minimum(keep, len(run) - 1)], color="series1", width=1.3)
         for x in zs:
             c.point((x, 0), r=2.2)
