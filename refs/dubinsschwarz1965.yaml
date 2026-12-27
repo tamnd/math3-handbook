@@ -1,0 +1,12 @@
+key: dubinsschwarz1965
+type: article
+authors: [Lester E. Dubins, Gideon Schwarz]
+title: On continuous martingales
+journal: Proceedings of the National Academy of Sciences
+volume: 53
+number: 5
+year: 1965
+pages: 913-916
+doi: 10.1073/pnas.53.5.913
+open: true
+note: Proves that a continuous martingale is a time-changed Brownian motion, found at the same time as Dambis.

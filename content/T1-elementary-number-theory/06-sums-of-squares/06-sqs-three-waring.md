@@ -12,6 +12,9 @@ If $n = 4^a (8b + 7)$ with integers $a, b \geq 0$, then $n$ is not a sum of thre
 We use induction on $a$. A square is $0$, $1$ or $4$ modulo 8, so a sum of three squares is one of $0, 1, 2, 3, 4, 5, 6$ modulo 8, and never 7. This settles $a = 0$. Let $a \geq 1$ and suppose $n = x^2 + y^2 + z^2$. Then $4 \mid n$. A square is $0$ or $1$ modulo 4, so all three squares are $0$ modulo 4, and $x, y, z$ are even. Then $n/4 = (x/2)^2 + (y/2)^2 + (z/2)^2$ with $n/4 = 4^{a-1}(8b + 7)$, which contradicts the induction hypothesis.
 :::
 
+::: lean prop:sqs-three-squares-obstruction
+:::
+
 The converse is the **three-square theorem**. Legendre stated it in 1798 with an incomplete proof [@legendre1798], and Gauss gave a complete proof in 1801 with his theory of quadratic forms [@gauss1801]. We state it without proof.
 
 ::: proposition prop:sqs-three-squares (Legendre and Gauss)

@@ -1,7 +1,7 @@
 ---
 title: Chuyển vị và dấu
 source: content/A3-groups/06-symmetric-alternating/03-alt-sign.md
-source_hash: "d3c71aae"
+source_hash: "73a9544b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Sau phép đồng nhất, các hoán vị đơn giản nhất là những hoán 
 
 ::: definition def:alt-transposition (Chuyển vị)
 Một **chuyển vị** là một 2-chu trình $(a\ b)$: nó đổi chỗ hai điểm $a \neq b$ và giữ cố định mọi điểm khác.
+:::
+
+::: lean def:alt-transposition
 :::
 
 Một chuyển vị là nghịch đảo của chính nó. Một chu trình là một tích các chuyển vị, tất cả đều chứa điểm đầu tiên của chu trình:
@@ -30,6 +33,9 @@ Cho $n \geq 2$.
 2. Theo phần 1, chỉ cần viết mỗi chuyển vị $(i\ j)$ với $i < j$ thành một tích các chuyển vị kề. Ta quy nạp theo $j - i$. Với $j = i + 1$ không có gì phải làm. Với $j > i + 1$, quy tắc đặt lại nhãn @eq:alt-relabel cho
 $$ (i\ j) = (i\ i{+}1)\,(i{+}1\ j)\,(i\ i{+}1) , $$
 vì $(i\ i{+}1)$ là nghịch đảo của chính nó và đổi chỗ hai nhãn $i$ và $i + 1$. Thừa số ở giữa có khoảng cách nhỏ hơn $j - i - 1$, nên theo giả thiết quy nạp nó là một tích các chuyển vị kề.
+:::
+
+::: lean prop:alt-transpositions-generate
 :::
 
 Các tích của chuyển vị kề là các sơ đồ dây của @fig:alt-adjacent-swaps. Mỗi chỗ bắt chéo đổi chỗ hai dây ở hai vị trí cạnh nhau. Đây là hình các sợi dây trong A1 (@fig:permutation-sign), được vẽ từng chỗ bắt chéo một.
@@ -54,6 +60,9 @@ Cho $t = (i\ j)$ với $i < j$. Danh sách của $\sigma t$ là $\sigma(t(1)), \
 Bây giờ viết $\tau = t_1 t_2 \cdots t_m$ thành một tích các chuyển vị (@prop:alt-transpositions-generate). Áp dụng bước đầu tiên $m$ lần cho $\operatorname{sgn}(\sigma t_1 \cdots t_m) = (-1)^m \operatorname{sgn} \sigma$. Với $\sigma = e$ điều này thành $\operatorname{sgn} \tau = (-1)^m$, và do đó $\operatorname{sgn}(\sigma\tau) = \operatorname{sgn} \sigma \operatorname{sgn} \tau$. Một $k$-chu trình là một tích của $k - 1$ chuyển vị theo @eq:alt-cycle-transpositions, nên dấu của nó là $(-1)^{k-1}$.
 :::
 
+::: lean prop:alt-sign-hom
+:::
+
 Vậy một hoán vị không thể vừa là tích của một số chẵn vừa là tích của một số lẻ chuyển vị. Bây giờ dấu của một hoán vị có thể đọc ra từ kiểu chu trình của nó: một chu trình độ dài chẵn là lẻ, và một chu trình độ dài lẻ là chẵn. Hoán vị của @fig:alt-cycle-arrows, có kiểu $4 + 3 + 2$, có dấu $(-1)^3 (-1)^2 (-1)^1 = 1$. Tổng quát, nếu $\sigma \in S_n$ có $c$ chu trình, kể cả các điểm bất động, thì $\operatorname{sgn} \sigma = (-1)^{n - c}$, vì một chu trình độ dài $k$ góp $k - 1$ vào số mũ.
 
 ## Nhóm thay phiên
@@ -61,6 +70,9 @@ Vậy một hoán vị không thể vừa là tích của một số chẵn vừ
 ::: definition def:alt-alternating-group (Nhóm thay phiên)
 Một hoán vị $\sigma$ là một **hoán vị chẵn** nếu $\operatorname{sgn} \sigma = 1$ và là một **hoán vị lẻ** nếu $\operatorname{sgn} \sigma = -1$. Các hoán vị chẵn trong $S_n$ tạo thành **nhóm thay phiên**
 $$ A_n = \ker(\operatorname{sgn} : S_n \to \{1, -1\}) . $$
+:::
+
+::: lean def:alt-alternating-group
 :::
 
 Là một hạt nhân, $A_n$ là một nhóm con chuẩn tắc của $S_n$. Với $n \geq 2$, dấu là toàn ánh, vì $\operatorname{sgn}(1\ 2) = -1$. Vậy $S_n / A_n$ có cấp 2 theo định lý đẳng cấu thứ nhất (@thm:hom-first-isomorphism), và $|A_n| = n!/2$. Các hoán vị lẻ tạo thành lớp kề còn lại, $(1\ 2) A_n$.

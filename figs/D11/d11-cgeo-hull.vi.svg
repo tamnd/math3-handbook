@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.05pt" height="127.28pt" viewBox="0 0 381.05 127.28">
 <!-- figure d11-cgeo-hull from figs/D11/d11-cgeo-hull.py, function hull_fig; fig:cgeo-hull -->
-<metadata id="m3-figure">{"name": "d11-cgeo-hull", "source": "figs/D11/d11-cgeo-hull.py", "function": "hull_fig", "labels": ["fig:cgeo-hull"], "sha256": "0bae153f2dd91b4bc0033bbdb81c3dbe91d5ce5e9837eb38fcd3d1d4aa9b1587", "alt": "Left: twelve dots, with a closed convex polygon through some of them; the polygon corners are filled dots and the dots inside are hollow. Right: the same dots. A chain of solid segments runs from the leftmost dot to the right; its last segment and a dashed segment to the next dot form a right turn, and a new solid segment runs to the new dot r."}</metadata>
+<metadata id="m3-figure">{"name": "d11-cgeo-hull", "source": "figs/D11/d11-cgeo-hull.py", "function": "hull_fig", "labels": ["fig:cgeo-hull"], "sha256": "1289f35ca09c5288bc344fb9cb2c6b230d063fb23f3d68e003e3f3be1b4c2e14", "alt": "Left: twelve dots, with a closed convex polygon through some of them; the polygon corners are filled dots and the dots inside are hollow. Right: the same dots. A solid segment runs from the leftmost dot to the next corner of the chain. Two dashed segments, from this corner up to a dot q and from q down to a dot r, form a right turn, and a new solid segment runs from the corner to r."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

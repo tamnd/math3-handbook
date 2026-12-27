@@ -26,6 +26,9 @@ $$ \lvert g(x) - g(y) \rvert \le L \lvert x - y \rvert \qquad \text{for all } x,
 The number $L$ is a contraction constant of $g$.
 :::
 
+::: lean def:contraction
+:::
+
 Both conditions matter. The map $x + 1/x$ on $[1, \infty)$ shrinks all distances, but by factors that tend to 1, and it has no fixed point.
 
 ::: example ex:num-contraction (A contraction)
@@ -64,6 +67,9 @@ Let $g$ be continuous on an interval $I$ and differentiable at the interior poin
 For $x < y$ in $I$, @thm:mean-value gives a $\xi \in (x, y)$ with $g(y) - g(x) = g'(\xi)(y - x)$, so $\lvert g(y) - g(x) \rvert \le L (y - x)$.
 :::
 
+::: lean prop:num-derivative-contraction
+:::
+
 Near a fixed point, the slope at the fixed point is enough.
 
 ::: corollary cor:num-local-fixed-point (Attracting fixed points)
@@ -72,6 +78,9 @@ Let $g$ be differentiable on an open interval around a fixed point $p$, with $g'
 
 ::: proof
 Put $L = (1 + \lvert g'(p) \rvert)/2 < 1$. By continuity of $g'$ at $p$ there is an $r > 0$ with $\lvert g'(x) \rvert \le L$ for $\lvert x - p \rvert \le r$. On $I = [p - r, p + r]$, @prop:num-derivative-contraction gives $\lvert g(x) - p \rvert = \lvert g(x) - g(p) \rvert \le L \lvert x - p \rvert \le r$, so $g(I) \subseteq I$, and $g$ is a contraction on $I$. @thm:contraction-fixed-point gives the convergence. For the ratio, the mean value theorem gives $x_{n+1} - p = g(x_n) - g(p) = g'(\xi_n)(x_n - p)$ with $\xi_n$ between $x_n$ and $p$. Since $\xi_n \to p$, continuity of $g'$ gives $g'(\xi_n) \to g'(p)$.
+:::
+
+::: lean cor:num-local-fixed-point
 :::
 
 In the table the error ratios tend to $g'(p) \approx -0.635$. If $\lvert g'(p) \rvert > 1$, the mean value theorem gives $\lvert x_{n+1} - p \rvert > \lvert x_n - p \rvert$ for $x_n \ne p$ near $p$, and $p$ repels the iterates. This is the case of $h(x) = 1 - x^3$, and of the fixed point 2 in @fig:num-cobweb.
@@ -83,6 +92,9 @@ In the table the error ratios tend to $g'(p) \approx -0.635$. If $\lvert g'(p) \
 4. | set $x = y$
 5. | if $B \le \tau$ then return $x$ and $B$
 6. report that the limit $N$ was reached
+:::
+
+::: lean alg:fixed-point
 :::
 
 By part 4 of @thm:contraction-fixed-point, the returned $x$ is within $B \le \tau$ of the fixed point, up to rounding. In the Go version the caller promises the hypotheses on $g$ and $L$.

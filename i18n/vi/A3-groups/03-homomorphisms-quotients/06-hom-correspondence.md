@@ -1,7 +1,7 @@
 ---
 title: Định lý đẳng cấu thứ hai và thứ ba
 source: content/A3-groups/03-homomorphisms-quotients/06-hom-correspondence.md
-source_hash: "23226c7d"
+source_hash: "d549d2da"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ reviewed_by: ""
 ::: theorem thm:hom-second-isomorphism (Định lý đẳng cấu thứ hai)
 Cho $H$ là một nhóm con và $N$ là một nhóm con chuẩn tắc của $G$. Khi đó $HN = \{hn : h \in H, n \in N\}$ là một nhóm con của $G$, $N$ chuẩn tắc trong $HN$, $H \cap N$ chuẩn tắc trong $H$, và
 $$ HN/N \cong H/(H \cap N) . $$
+:::
+
+::: lean thm:hom-second-isomorphism
 :::
 
 Chứng minh là @exr:hom-second-proof. Kế hoạch là áp dụng định lý đẳng cấu thứ nhất cho ánh xạ $H \to HN/N$, $h \mapsto hN$, ánh xạ này là toàn ánh với hạt nhân $H \cap N$. @fig:hom-diamond vẽ bốn nhóm con thành một hình thoi. Định lý nói rằng hai cạnh đậm cho các nhóm thương đẳng cấu. Với các nhóm hữu hạn, nó cho $|HN| = |H|\,|N|/|H \cap N|$, đó là @prop:cos-product-formula trong trường hợp $N$ chuẩn tắc.
@@ -38,12 +41,18 @@ $$ (G/K)/(N/K) \cong G/N . $$
 Ánh xạ thương $\pi_N : G \to G/N$ có hạt nhân $N$, chứa $K$. Theo @prop:hom-universal, có một đồng cấu $\psi : G/K \to G/N$ với $\psi(aK) = aN$. Nó là toàn ánh, vì mọi $aN$ đều là một giá trị. Hạt nhân của nó là tập các $aK$ với $a \in N$, tức là $N/K$. Vậy $N/K$ chuẩn tắc trong $G/K$ theo @prop:hom-kernel-normal, và định lý đẳng cấu thứ nhất cho $(G/K)/(N/K) \cong G/N$.
 :::
 
+::: lean thm:hom-third-isomorphism
+:::
+
 Chẳng hạn, lấy $G = \mathbb{Z}$, $N = 4\mathbb{Z}$ và $K = 12\mathbb{Z}$. Định lý nói rằng $\mathbb{Z}/12$ modulo các bội của 4 là $\mathbb{Z}/4$, điều mà ta đã tìm ra bằng tay trong @ex:hom-quotients. Chia cho $K$ trước rồi chia cho ảnh của $N$ cũng giống như chia cho $N$ ngay một lần.
 
 ## Nhóm con của một nhóm thương
 
 ::: theorem thm:hom-correspondence (Định lý tương ứng)
 Cho $N$ là một nhóm con chuẩn tắc của $G$, với ánh xạ thương $\pi : G \to G/N$. Ánh xạ $H \mapsto H/N = \pi(H)$ là một song ánh từ các nhóm con $H$ của $G$ chứa $N$ tới các nhóm con của $G/N$. Ánh xạ ngược của nó đưa một nhóm con $\bar H$ của $G/N$ tới $\pi^{-1}(\bar H)$. Song ánh này giữ quan hệ bao hàm, nó giữ chỉ số, $[G : H] = [G/N : H/N]$, và $H$ chuẩn tắc trong $G$ khi và chỉ khi $H/N$ chuẩn tắc trong $G/N$.
+:::
+
+::: lean thm:hom-correspondence
 :::
 
 Chứng minh là @exr:hom-correspondence-proof. Hình minh họa là @fig:hom-correspondence. Phía trên $N = \langle 4 \rangle$ trong $\mathbb{Z}/24$ có ba nhóm con, $\langle 4 \rangle$, $\langle 2 \rangle$ và $\langle 1 \rangle$, và nhóm thương $\mathbb{Z}/4$ có đúng ba nhóm con, xếp thành một dây chuyền. Phần còn lại của dàn của $\mathbb{Z}/24$ không được nhóm thương nhìn thấy.

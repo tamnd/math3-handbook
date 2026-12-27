@@ -1,7 +1,7 @@
 ---
 title: Tích của các chuỗi
 source: content/N1-calculus/04-series/07-series-cauchy-product.md
-source_hash: "1e40fc88"
+source_hash: "44bb1e58"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Với $x = \tfrac12$, đẳng thức này nói rằng $1 + \tfrac22 + \tfrac34 +
 ::: definition def:cauchy-product (Tích Cauchy)
 **Tích Cauchy** của các chuỗi $\sum_{n=0}^\infty a_n$ và $\sum_{n=0}^\infty b_n$ là chuỗi $\sum_{n=0}^\infty c_n$ với
 $$ c_n = \sum_{k=0}^{n} a_k b_{n-k} = a_0 b_n + a_1 b_{n-1} + \dots + a_n b_0 . $$
+:::
+
+::: lean def:cauchy-product
 :::
 
 Ở đây các chuỗi bắt đầu từ $n = 0$, như với chuỗi lũy thừa. @fig:ser-cauchy-grid biểu diễn các tích $a_i b_j$ thành các điểm của một lưới. Số hạng $c_n$ gom các điểm trên đường chéo $i + j = n$, và tổng riêng $c_0 + \dots + c_N$ gom tam giác $i + j \le N$.

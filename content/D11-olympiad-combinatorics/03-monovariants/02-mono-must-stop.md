@@ -67,6 +67,9 @@ $$ 2y(x - w) + y^2 , \quad 4yv , \quad 4yw , \quad -2y(v - z) + y^2 , $$
 and these add up to $2y^2 + 2y(x + v + w + z) = 2y(v + x + y + z + w) = 2yS$. Since $y \le -1$ and $S \ge 1$, the change $2yS$ is at most $-2$. By @thm:mono-stops applied to $f/2$, the process stops after at most $f/2$ steps.
 :::
 
+::: lean prop:mono-pentagon
+:::
+
 The proof does not care which negative number we pick at each step. Every choice lowers $f$, so every run stops. The bound is in fact $f/(2S)$, since each step lowers $f$ by $2 \lvert y \rvert S \ge 2S$. In @fig:mono-opening, $S = 3$ and $f$ falls from 42 by $2 \cdot 3 \cdot 3 = 18$ at the first step and by 6 at each of the three others.
 
 How would anyone find $f$? Here is one path. A step changes three numbers, and $y$ only changes sign, so $y^2$ is the same before and after. Squares of single numbers do not work, so we try squares of differences. The difference $z - x$ of the two neighbours of $y$ keeps its value, and the other differences move by $\pm y$. A sum of their squares then changes by terms of the form $2y(\dots) + y^2$, and with luck the terms in brackets add up to the sum $S$, which we know to be positive. Here they do. Finding a monovariant is often this kind of search: write the change of a natural guess, and adjust the guess until the sign of the change is plain.

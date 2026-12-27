@@ -9,9 +9,15 @@ The **spectral norm** of a real $m \times n$ matrix $A$ is the largest factor by
 $$ \lVert A \rVert = \max_{\mathbf{x} \neq \mathbf{0}} \frac{\lVert A\mathbf{x} \rVert}{\lVert \mathbf{x} \rVert} = \max_{\lVert \mathbf{x} \rVert = 1} \lVert A\mathbf{x} \rVert . $$
 :::
 
+::: lean def:spectral-norm
+:::
+
 ::: definition def:frobenius-norm (Frobenius norm)
 The **Frobenius norm** of $A$ is the length of $A$ seen as a list of $mn$ numbers,
 $$ \lVert A \rVert_F = \Big( \sum_{i=1}^{m} \sum_{j=1}^{n} a_{ij}^2 \Big)^{1/2} = \sqrt{\operatorname{tr}(A^{\mathsf T}A)} . $$
+:::
+
+::: lean def:frobenius-norm
 :::
 
 The two formulas for $\lVert A \rVert_F$ agree because the diagonal entry $j$ of $A^{\mathsf T}A$ is the squared length of column $j$ of $A$. Both norms have the three properties of a length: $\lVert A \rVert \ge 0$ with equality only for $A = 0$, $\lVert cA \rVert = |c|\,\lVert A \rVert$, and the triangle inequality $\lVert A + B \rVert \le \lVert A \rVert + \lVert B \rVert$. For the Frobenius norm this is the triangle inequality of $\mathbb{R}^{mn}$. For the spectral norm it follows from $\lVert (A + B)\mathbf{x} \rVert \le \lVert A\mathbf{x} \rVert + \lVert B\mathbf{x} \rVert$. The spectral norm also satisfies $\lVert A\mathbf{x} \rVert \le \lVert A \rVert\,\lVert \mathbf{x} \rVert$ and $\lVert AB \rVert \le \lVert A \rVert\,\lVert B \rVert$.
@@ -46,6 +52,9 @@ $$ \frac{\lVert \delta\mathbf{x} \rVert}{\lVert \mathbf{x} \rVert} \le \frac{\si
 The **condition number** of an invertible matrix $A$ of order $n$ is
 $$ \kappa(A) = \lVert A \rVert\,\lVert A^{-1} \rVert = \frac{\sigma_1}{\sigma_n} . $$
 For a singular square matrix we put $\kappa(A) = \infty$.
+:::
+
+::: lean def:condition-number
 :::
 
 The bound @eq:condition-bound says that a relative error in $\mathbf{b}$ can grow by the factor $\kappa(A)$ in the solution, and no more. The bound is sharp: it is an equality when $\mathbf{b}$ points along $\mathbf{u}_1$ and $\delta\mathbf{b}$ along $\mathbf{u}_n$. Then $\mathbf{x}$ is along the long axis $\mathbf{v}_1$ and $\delta\mathbf{x}$ along the short axis $\mathbf{v}_n$, which $A$ shrinks the most. @fig:condition-ellipse shows the two cases: a matrix with a round image of the circle, and a matrix with a long thin one.

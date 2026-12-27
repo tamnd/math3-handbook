@@ -1,13 +1,16 @@
 ---
 title: Phương trình và lịch sử của nó
 source: content/T1-elementary-number-theory/08-pell/01-pell-history.md
-source_hash: "20bab906"
+source_hash: "0071cf3d"
 translator: agent
 reviewed_by: ""
 ---
 
 ::: definition def:pell-equation (Phương trình Pell)
 Cho $d$ là một số nguyên dương không chính phương. **Phương trình Pell** là $x^2 - d y^2 = 1$, cần giải trong các số nguyên $x$ và $y$. Một nghiệm là dương nếu $x > 0$ và $y > 0$.
+:::
+
+::: lean def:pell-equation
 :::
 
 Các nghiệm tầm thường là $(\pm 1, 0)$. Nếu $d$ là một số chính phương $c^2$, thì $(x - cy)(x + cy) = 1$ chỉ cho phép các nghiệm này. Nếu $d < 0$, thì chỉ có hữu hạn cặp làm cho $x^2 + |d| y^2 = 1$. Vậy trường hợp đáng quan tâm là $d$ dương không chính phương. Khi đó $x^2 - d y^2 = 1$ nói rằng $x/y$ là một phân số gần $\sqrt d$:

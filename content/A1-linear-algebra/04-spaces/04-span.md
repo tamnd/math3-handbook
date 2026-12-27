@@ -10,6 +10,9 @@ $$ \operatorname{span}(\mathbf{w}_1, \dots, \mathbf{w}_k) = \{\, c_1\mathbf{w}_1
 The span of the empty list, with $k = 0$, is $\{\mathbf{0}\}$.
 :::
 
+::: lean def:span-subspace
+:::
+
 The convention for the empty list agrees with the rest: a sum with no terms is $\mathbf{0}$. If $\operatorname{span}(\mathbf{w}_1, \dots, \mathbf{w}_k) = S$, we say that the vectors span $S$, or that $S$ is spanned by them.
 
 ::: theorem thm:span-smallest (The span is the smallest subspace)

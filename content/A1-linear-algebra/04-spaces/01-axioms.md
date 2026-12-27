@@ -56,6 +56,9 @@ where the number over each sign is the rule that we use. For part 2,
 $$ \mathbf{w} \overset{3}{=} \mathbf{w} + \mathbf{0} \overset{4}{=} \mathbf{w} + (\mathbf{v} + (-\mathbf{v})) \overset{2}{=} (\mathbf{w} + \mathbf{v}) + (-\mathbf{v}) \overset{1}{=} (\mathbf{v} + \mathbf{w}) + (-\mathbf{v}) = \mathbf{0} + (-\mathbf{v}) \overset{1}{=} -\mathbf{v} + \mathbf{0} \overset{3}{=} -\mathbf{v} . $$
 :::
 
+::: lean prop:zero-unique
+:::
+
 So the zero vector and the negatives are fixed by the addition. A vector space cannot have two zeros, and a vector cannot have two negatives. Part 2 gives a way to recognize the negative: any vector that adds to $\mathbf{v}$ to give $\mathbf{0}$ is $-\mathbf{v}$. We write $\mathbf{u} - \mathbf{v}$ for $\mathbf{u} + (-\mathbf{v})$.
 
 One more fact helps with the scalars. If a vector $\mathbf{u}$ has $\mathbf{u} + \mathbf{u} = \mathbf{u}$, then $\mathbf{u} = \mathbf{0}$. Indeed, add $-\mathbf{u}$ on the right of both sides and use rules 2, 4 and 3:
@@ -70,6 +73,9 @@ $$ 0\mathbf{v} = \mathbf{0}, \qquad c\mathbf{0} = \mathbf{0}, \qquad (-1)\mathbf
 By rule 8, $0\mathbf{v} = (0 + 0)\mathbf{v} = 0\mathbf{v} + 0\mathbf{v}$, so $0\mathbf{v} = \mathbf{0}$ by @eq:self-sum. By rules 3 and 7, $c\mathbf{0} = c(\mathbf{0} + \mathbf{0}) = c\mathbf{0} + c\mathbf{0}$, so $c\mathbf{0} = \mathbf{0}$ by @eq:self-sum again. Last,
 $$ \mathbf{v} + (-1)\mathbf{v} \overset{5}{=} 1\mathbf{v} + (-1)\mathbf{v} \overset{8}{=} (1 + (-1))\mathbf{v} = 0\mathbf{v} = \mathbf{0} , $$
 so $(-1)\mathbf{v} = -\mathbf{v}$ by part 2 of @prop:zero-unique.
+:::
+
+::: lean prop:scalar-rules
 :::
 
 The proof of $(-1)\mathbf{v} = -\mathbf{v}$ is the first place where rule 5 is used. In the third set of @ex:not-spaces, where rule 5 fails, $(-1) \odot (1, 1) = (-1, 0)$, and this is not the negative $(-1, -1)$.

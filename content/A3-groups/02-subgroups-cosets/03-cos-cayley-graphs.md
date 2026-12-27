@@ -10,6 +10,9 @@ A Cayley table lists all $n^2$ products of a group, and for $n = 24$ that is alr
 Let $G$ be a group and $S$ a subset of $G$. The **Cayley graph** of $G$ for $S$ has a vertex for each element of $G$, and an arrow from $x$ to $xs$, labelled $s$, for each $x$ in $G$ and each $s$ in $S$.
 :::
 
+::: lean def:cos-cayley-graph
+:::
+
 We give each generator its own colour or style of line. When $s^2 = e$, the arrow from $x$ to $xs$ and the arrow from $xs$ back to $xs \cdot s = x$ come in pairs, and we draw the pair as one line without a head. A walk from $x$ that follows the arrows labelled $s_1, \dots, s_k$, and may run backward along an arrow labelled $s_i$ to use $s_i^{-1}$, ends at $x s_1^{\pm 1} \cdots s_k^{\pm 1}$. So @prop:cos-words gives the first fact about these graphs.
 
 ::: proposition prop:cos-cayley-connected (Generators and connected graphs)
@@ -18,6 +21,9 @@ The Cayley graph of $G$ for $S$ is connected, ignoring the directions of the arr
 
 ::: proof
 The vertices joined to $e$ by a walk are the words in $S$, so they form $\langle S \rangle$ by @prop:cos-words. If $\langle S \rangle = G$, every vertex is joined to $e$, and so any two vertices are joined through $e$. If the graph is connected, every element is joined to $e$, so $\langle S \rangle = G$.
+:::
+
+::: lean prop:cos-cayley-connected
 :::
 
 The graph looks the same from every vertex. Multiplying on the left by an element $g$ sends the vertex $x$ to $gx$ and the arrow from $x$ to $xs$ to the arrow from $gx$ to $gxs$, with the same label. So each $g$ moves the whole graph onto itself, keeping the labels, and it moves $e$ to $g$.
@@ -52,6 +58,9 @@ Hamilton's quaternions give a group of order 8 that is not $D_4$.
 The **quaternion group** $Q_8$ is the set $\{1, -1, i, -i, j, -j, k, -k\}$ with the product given by the rules
 $$ i^2 = j^2 = k^2 = -1, \qquad ij = k, \quad jk = i, \quad ki = j, \qquad ji = -k, \quad kj = -i, \quad ik = -j , $$ {#eq:cos-quaternion-rules}
 where $1$ is the identity, $-1$ commutes with every element, $(-1)^2 = 1$, and $-x$ means $(-1)x$.
+:::
+
+::: lean def:cos-quaternion
 :::
 
 It is not clear from the rules that the product is associative. A model settles this. Take the $2 \times 2$ matrices with complex entries

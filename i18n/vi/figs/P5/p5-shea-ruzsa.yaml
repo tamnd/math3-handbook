@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-shea-ruzsa.py in Vietnamese.
+alt:
+  p5-shea-ruzsa: "Một tam giác. Hai đỉnh phía dưới là X và Z, mỗi đỉnh có entropy 2, và đỉnh phía trên là Y với entropy 3. Cạnh từ X đến Y có nhãn X - Y với entropy 3.328, cạnh từ Y đến Z có nhãn Y - Z với entropy 3.328, và cạnh phía dưới có nhãn X - Z với entropy 2.656."

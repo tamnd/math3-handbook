@@ -1,0 +1,9 @@
+title: "Các bất đẳng thức thông tin: Han, Shearer và entropy trong tổ hợp"
+budget: 38
+concepts: [entropy-submodularity, han-inequality, shearer-inequality, fractional-edge-cover, kahn-independent-sets-bound, bregman-theorem, entropic-ruzsa-distance, non-shannon-inequality]
+figures: [p5-shea-shadows, p5-shea-lattice, p5-shea-averages, p5-shea-cover, p5-shea-triangle, p5-shea-cube, p5-shea-kahn, p5-shea-bregman, p5-shea-ruzsa]
+sources: [polyanskiywu2025, coverthomas2006, loomiswhitney1949, han1978, chung1986, friedgutkahn1998, kahn2001, zhao2010, radhakrishnan1997, ruzsa2009, tao2010, gyarmati2010, gowers2025, zhangyeung1998, dougherty2011, galvin2014, gilmer2022, alon2016, mathlib2026]
+source: content/P5-information-theory/03-entropy-inequalities/chapter.yaml
+source_hash: "f43f3698"
+translator: agent
+reviewed_by: ""

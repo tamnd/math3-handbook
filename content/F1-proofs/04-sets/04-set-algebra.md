@@ -20,6 +20,9 @@ $$ \begin{aligned} x \in (A \cup B) \cup C &\iff (x \in A \text{ or } x \in B) \
 The first and the last step are the definition of the union, used twice. The middle step is the law $(P \lor Q) \lor R \iff P \lor (Q \lor R)$ of Chapter 1. So the two sets have the same elements, and they are equal.
 :::
 
+::: lean prop:sets-basic-laws
+:::
+
 This proof is a chain of biconditionals, and it proves both inclusions at once. A chain of this kind is the shortest proof when each step is a law of logic. When a step needs more thought, two separate inclusions are clearer. The next proof shows both styles.
 
 ::: proposition prop:distributive-sets (Distributive laws)
@@ -37,6 +40,9 @@ Now let $x \in (A \cap B) \cup (A \cap C)$. Then $x \in A \cap B$ or $x \in A \c
 For the second law we use a chain. For each $x$,
 $$ x \in A \cup (B \cap C) \iff P \lor (Q \land R) \iff (P \lor Q) \land (P \lor R) \iff x \in (A \cup B) \cap (A \cup C), $$
 where $P$, $Q$ and $R$ are the statements $x \in A$, $x \in B$ and $x \in C$. The middle step is the distributive law of "or" over "and" from Chapter 1.
+:::
+
+::: lean prop:distributive-sets
 :::
 
 A Venn diagram helps you to guess a law and to check it. In @fig:venn-three, $B \cup C$ is the set of the regions 2 to 7, so $A \cap (B \cup C)$ consists of the regions 4, 5 and 7. On the right side, $A \cap B$ consists of the regions 4 and 7, and $A \cap C$ of the regions 5 and 7, so their union consists of the regions 4, 5 and 7. The two sides agree. This check is in fact a proof, because the eight regions cover all eight patterns of membership. For four or more sets, discs cannot show all the patterns, and then the logic of the proof above is safer than a picture.
@@ -75,6 +81,9 @@ For sets $A$ and $B$, $A \subseteq B$ if and only if $A \cap B = A$.
 Suppose $A \subseteq B$. By part 5 of @prop:sets-basic-laws, $A \cap B \subseteq A$. For the other inclusion, let $x \in A$. Then $x \in B$, since $A \subseteq B$, so $x \in A \cap B$. Thus $A \cap B = A$.
 
 Conversely, suppose $A \cap B = A$, and let $x \in A$. Then $x \in A \cap B$, so $x \in B$. Thus $A \subseteq B$.
+:::
+
+::: lean prop:sets-subset-intersection
 :::
 
 The same fact holds for the union: $A \subseteq B$ if and only if $A \cup B = B$. You prove it in @exr:sets-union-subset.

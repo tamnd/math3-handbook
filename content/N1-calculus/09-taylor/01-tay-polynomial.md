@@ -22,10 +22,16 @@ Let $f$ have derivatives up to the order $n$ at $a$. The **Taylor polynomial** o
 $$ T_n(x) = \sum_{k=0}^{n} \frac{f^{(k)}(a)}{k!} (x - a)^k = f(a) + f'(a)(x - a) + \frac{f''(a)}{2} (x - a)^2 + \dots + \frac{f^{(n)}(a)}{n!} (x - a)^n . $$ {#eq:tay-polynomial}
 :::
 
+::: lean def:taylor-polynomial
+:::
+
 We write $T_n f$ or $T_{n, a} f$ when the function or the point is not clear from the context. By @lem:tay-coefficients, $T_n$ is the only polynomial $p$ of degree at most $n$ with $p^{(k)}(a) = f^{(k)}(a)$ for $k = 0, 1, \dots, n$. The polynomial $T_1$ is the tangent line, and $T_{n+1} = T_n + \frac{f^{(n+1)}(a)}{(n+1)!}(x - a)^{n+1}$: each degree adds one term. The degree of $T_n$ is less than $n$ when $f^{(n)}(a) = 0$.
 
 ::: definition def:taylor-remainder (Taylor remainder)
 The **Taylor remainder** of order $n$ of $f$ at $a$ is the error $R_n(x) = f(x) - T_n(x)$.
+:::
+
+::: lean def:taylor-remainder
 :::
 
 The rest of the chapter is about the size of $R_n(x)$. First, some Taylor polynomials.

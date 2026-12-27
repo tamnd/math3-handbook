@@ -44,6 +44,9 @@ $$ |f_n(x) - f(x)| \le |f_n(c) - L| + \left| \int_c^x (f_n' - g) \right| \le |f_
 The right side does not depend on $x$ and tends to 0, so $f_n \to f$ uniformly. Since $g$ is continuous, @thm:ftc-first gives $f'(x) = g(x)$ for $x \in [a, b]$.
 :::
 
+::: lean thm:uniform-limit-derivative
+:::
+
 ::: example ex:fs-derivative-limit (A limit with a known derivative)
 Let $f_n(x) = x + \dfrac{x^2}{2} + \dfrac{x^3}{3} + \cdots + \dfrac{x^n}{n}$ on $[-\tfrac12, \tfrac12]$. Then $f_n(0) = 0$, and $f_n'(x) = 1 + x + \cdots + x^{n-1}$. For $|x| \le \tfrac12$,
 $$ \left| f_n'(x) - \frac{1}{1 - x} \right| = \frac{|x|^n}{1 - x} \le \frac{2^{-n}}{1/2} = 2^{1-n} , $$

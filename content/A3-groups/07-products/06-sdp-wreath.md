@@ -16,6 +16,9 @@ $$ G \wr H = G^n \rtimes_\varphi H , $$
 with $\varphi$ given by @eq:sdp-shuffle.
 :::
 
+::: lean def:sdp-wreath
+:::
+
 By @thm:sdp-semidirect-group, $G \wr H$ is a group of order $|G|^n \, |H|$, and $G^n$ is a normal subgroup with the complement $H$. Its product is
 $$ (g, \sigma)(g', \tau) = (g \, \varphi_\sigma(g'), \ \sigma\tau) . $$
 Read $(g, \sigma)$ as a recipe: first move the $n$ copies along $\sigma$, then act on the copy in place $i$ by $g_i$. If $G$ acts on a set $X$, then $G \wr H$ acts on $n$ copies of $X$ in this way. In @exr:sdp-wreath-action you check that this rule is an action.

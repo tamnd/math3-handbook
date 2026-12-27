@@ -11,6 +11,9 @@ $$
 $$
 :::
 
+::: lean thm:rcp-eisenstein
+:::
+
 This formula is **Eisenstein's lemma**. Here $\lfloor x \rfloor$ is the floor of $x$, the largest integer $\leq x$.
 
 ::: proof

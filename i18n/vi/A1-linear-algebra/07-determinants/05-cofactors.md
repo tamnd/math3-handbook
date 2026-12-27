@@ -1,7 +1,7 @@
 ---
 title: Phần bù đại số
 source: content/A1-linear-algebra/07-determinants/05-cofactors.md
-source_hash: "53fc7d8a"
+source_hash: "bfa43602"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ Mỗi biểu thức trong ngoặc là định thức $2 \times 2$ còn lại khi
 Cho $A$ là ma trận cỡ $n \times n$ với $n \ge 2$. **Định thức con** $M_{ij}$ của $A$ là định thức của ma trận cỡ $(n - 1) \times (n - 1)$ còn lại khi xóa hàng $i$ và cột $j$ của $A$.
 :::
 
+::: lean def:minor
+:::
+
 ::: definition def:cofactor (Phần bù đại số)
 **Phần bù đại số** của phần tử $(i, j)$ của $A$ là $C_{ij} = (-1)^{i + j} M_{ij}$.
+:::
+
+::: lean def:cofactor
 :::
 
 Dấu $(-1)^{i + j}$ xếp theo kiểu bàn cờ, với dấu $+$ trên đường chéo:
@@ -68,6 +74,9 @@ Khai triển theo hàng đầu, áp dụng lặp lại cho mỗi định thức 
 4. | gọi $M$ là $A$ bỏ đi hàng 1 và cột $j$
 5. | đặt $d = d + (-1)^{1 + j} a_{1j} \cdot \det M$, với $\det M$ tính bằng chính phương pháp này
 6. trả về $d$
+:::
+
+::: lean alg:det-cofactor
 :::
 
 Hàm Go bỏ qua các phần tử bằng 0 của hàng, đó là cái lợi rẻ tiền duy nhất mà phương pháp này cho phép.

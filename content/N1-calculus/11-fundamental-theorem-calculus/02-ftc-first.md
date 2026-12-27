@@ -31,6 +31,9 @@ With @eq:ftc-quotient, the difference quotient differs from $f(c)$ by at most $\
 If $f$ is continuous on $[a, b]$, then its integral function $F$ is differentiable on $[a, b]$, and $F' = f$.
 :::
 
+::: lean cor:ftc-continuous
+:::
+
 So integration makes a function smoother by one step. An integrable function gives a continuous $F$ (@prop:integral-function-continuous), and a continuous function gives a differentiable $F$ with a continuous derivative. On an open interval, a function of class $C^k$ has integral functions of class $C^{k+1}$ (@def:class-ck).
 
 ## Points of discontinuity

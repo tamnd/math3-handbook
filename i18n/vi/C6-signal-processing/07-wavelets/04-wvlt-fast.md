@@ -1,7 +1,7 @@
 ---
 title: "Thuật toán nhanh"
 source: content/C6-signal-processing/07-wavelets/04-wvlt-fast.md
-source_hash: "32d90928"
+source_hash: "206bf99a"
 translator: agent
 reviewed_by: ""
 ---
@@ -88,7 +88,7 @@ Vậy các mẫu, sai khác một thừa số, thay cho $a_J$.
 ## Dàn bộ lọc
 
 Thuật toán có nghĩa với các dãy, không cần đến hàm nào. Một cặp bộ lọc kèm phép giảm mẫu, cùng với một cặp cho chiều ngược lại, là một **dàn bộ lọc**. Khi nào nó trả lại chính xác mọi tín hiệu? Cho các bộ lọc phân tích là $\tilde h$, $\tilde g$ và các bộ lọc tổng hợp là $h$, $g$, tất cả đều hữu hạn, và đặt
-$$ a[k] = \sum_n \overline{\tilde h[n - 2k]} \, x[n] , \quad d[k] = \sum_n \overline{\tilde g[n - 2k]} \, x[n] , \quad y[n] = \sum_k h[n - 2k] \, a[k] + \sum_k g[n - 2k] \, d[k] . $$ {#eq:wvlt-bank}
+$$ \begin{aligned} a[k] &= \sum_n \overline{\tilde h[n - 2k]} \, x[n] , \qquad d[k] = \sum_n \overline{\tilde g[n - 2k]} \, x[n] , \\ y[n] &= \sum_k h[n - 2k] \, a[k] + \sum_k g[n - 2k] \, d[k] . \end{aligned} $$ {#eq:wvlt-bank}
 Cho $m_0$, $m_1$, $\tilde m_0$, $\tilde m_1$ là các biến đổi của $h$, $g$, $\tilde h$, $\tilde g$, chia cho $\sqrt2$.
 
 ::: proposition prop:wvlt-perfect-reconstruction (Tái tạo hoàn hảo) {lean="none: the conditions for perfect reconstruction need the filter bank with up and down sampling as maps of l^2 and their responses on the circle, which the Lean files do not develop"}

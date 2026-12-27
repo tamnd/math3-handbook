@@ -1,7 +1,7 @@
 ---
 title: Hoán tử và abel hóa
 source: content/A3-groups/03-homomorphisms-quotients/07-hom-abelianization.md
-source_hash: "a24db99e"
+source_hash: "c57cadd1"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $S_3$ không abel, nhưng nhóm thương $S_3/A_3$ của nó thì abel. $D_4$ kh
 
 ::: definition def:hom-commutator-subgroup (Hoán tử và nhóm con hoán tử)
 **Hoán tử** của hai phần tử $a$ và $b$ của một nhóm $G$ là $[a, b] = aba^{-1}b^{-1}$. **Nhóm con hoán tử** $G'$ của $G$ là nhóm con sinh bởi mọi hoán tử. Nhóm thương $G/G'$ là **abel hóa** của $G$.
+:::
+
+::: lean def:hom-commutator-subgroup
 :::
 
 Hoán tử đo xem $a$ và $b$ cách việc giao hoán bao xa: $ab = [a, b]\,ba$, nên $ab = ba$ khi và chỉ khi $[a, b] = e$. Một nhóm là abel khi và chỉ khi $G' = \{e\}$. Nghịch đảo của một hoán tử là một hoán tử, $[a, b]^{-1} = [b, a]$, nhưng tích của hai hoán tử không nhất thiết là một hoán tử. Đó là lý do $G'$ được định nghĩa là một nhóm con sinh bởi một tập.
@@ -34,6 +37,9 @@ Cho $G$ là một nhóm. Khi đó:
 1. Một liên hợp của một hoán tử là một hoán tử, $g[a, b]g^{-1} = [gag^{-1}, gbg^{-1}]$, vì $c_g$ là một đồng cấu. Vậy $c_g$ đưa một tập sinh của $G'$ vào $G'$, do đó nó đưa $G'$ vào $G'$, và $G'$ chuẩn tắc theo @prop:hom-normal-test. Việc $G/G'$ là abel là trường hợp $N = G'$ của phần 2.
 2. Trong $G/N$, $(aN)(bN) = (bN)(aN)$ khi và chỉ khi $abN = baN$, tức là khi $[a, b] = ab(ba)^{-1} \in N$. Vậy $G/N$ là abel khi và chỉ khi $N$ chứa mọi hoán tử, tức là khi $N \supseteq G'$.
 3. $\varphi([a, b]) = \varphi(a)\varphi(b)\varphi(a)^{-1}\varphi(b)^{-1} = e$, vì $A$ là abel. Vậy $G' \subseteq \ker \varphi$, và @prop:hom-universal cho $\bar\varphi$.
+:::
+
+::: lean prop:hom-abelianization
 :::
 
 Vậy $G/G'$ là nhóm thương abel lớn nhất của $G$: mọi nhóm thương abel khác $G/N$ đều là một nhóm thương của nó, theo định lý đẳng cấu thứ ba. Theo phần 3, mọi ánh xạ từ $G$ tới một nhóm abel đều phân tích qua $G/G'$.

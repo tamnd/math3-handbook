@@ -24,6 +24,9 @@ When we eliminate, the names $x$, $y$, $z$ only ride along; the numbers do the w
 The **augmented matrix** of the linear system $A\mathbf{x} = \mathbf{b}$ with $m$ equations and $n$ unknowns is the $m \times (n + 1)$ matrix $[A \mid \mathbf{b}]$ whose first $n$ columns are the columns of $A$ and whose last column is $\mathbf{b}$.
 :::
 
+::: lean def:augmented-matrix
+:::
+
 Row $i$ of $[A \mid \mathbf{b}]$ is equation $i$ of the system, written as a list of $n + 1$ numbers. The augmented matrix of @eq:three-by-three is
 
 $$ [A \mid \mathbf{b}] = \left[\begin{array}{rrr|r} 1 & 1 & 1 & 6 \\ 2 & 1 & -1 & 1 \\ 1 & -1 & 2 & 5 \end{array}\right]. $$
@@ -38,12 +41,18 @@ Three moves on equations never change the solutions: write the equations in anot
 A **row operation** on a matrix is one of three moves: swap two rows; multiply a row by a number that is not zero; add a multiple of one row to another row.
 :::
 
+::: lean def:row-operation
+:::
+
 We write $R_i$ for row $i$. The three kinds are then $R_i \leftrightarrow R_j$ (swap rows $i$ and $j$), $R_i \to cR_i$ with $c \neq 0$ (multiply row $i$ by $c$), and $R_i \to R_i + cR_j$ with $i \neq j$ (add $c$ times row $j$ to row $i$). In the last kind only row $i$ changes; row $j$ stays as it was. When $c$ is negative we write $R_i \to R_i - 3R_j$ for $R_i \to R_i + (-3)R_j$.
 
 Each row operation can be undone by a row operation of the same kind. A swap is undone by the same swap. Multiplying row $i$ by $c$ is undone by multiplying it by $1/c$, which exists because $c \neq 0$. Adding $c$ times row $j$ to row $i$ is undone by adding $-c$ times row $j$ to row $i$, because row $j$ did not change. This is why each of the three moves is allowed and why "multiply a row by 0" is not one of them: it cannot be undone.
 
 ::: definition def:row-equivalent (Row-equivalent matrices)
 Two matrices $A$ and $B$ of the same size are **row-equivalent** if a finite sequence of row operations turns $A$ into $B$. We write $A \sim B$.
+:::
+
+::: lean def:row-equivalent
 :::
 
 Since each step can be undone, $A \sim B$ implies $B \sim A$: run the inverse steps in the opposite order. Also $A \sim A$ (the empty sequence), and $A \sim B$ with $B \sim C$ gives $A \sim C$. We can now state the fact that makes elimination correct.

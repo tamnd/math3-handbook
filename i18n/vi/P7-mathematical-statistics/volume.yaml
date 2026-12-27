@@ -1,0 +1,25 @@
+code: P7
+title: Thống kê toán học
+slug: mathematical-statistics
+level: graduate
+year: 5
+budget: 450
+prerequisites: [P2, P8]
+lean_lib: P7
+chapters:
+  - 01-models-sufficiency
+  - 02-decision-theory
+  - 03-unbiased-estimation
+  - 04-optimal-tests
+  - 05-m-estimators
+  - 06-delta-method
+  - 07-empirical-processes
+  - 08-minimax-bounds
+  - 09-multiple-testing
+  - 10-contiguity
+  - 11-bernstein-von-mises
+  - 12-convolution-theorem
+source: content/P7-mathematical-statistics/volume.yaml
+source_hash: "b33f781b"
+translator: agent
+reviewed_by: ""

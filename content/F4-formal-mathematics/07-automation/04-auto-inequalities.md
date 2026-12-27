@@ -47,6 +47,9 @@ Why does a certificate exist whenever the system has no solution? For linear ine
 Let $K$ be an ordered field, and let $a_i \cdot x \le b_i$ for $i \in I$ and $a_i \cdot x < b_i$ for $i \in J$ be a finite system of linear inequalities in $x \in K^n$. The system has no solution if and only if there are $\lambda_i \ge 0$ for $i \in I \cup J$ with $\sum_i \lambda_i a_i = 0$ and either $\sum_i \lambda_i b_i < 0$, or $\sum_i \lambda_i b_i = 0$ and $\lambda_i > 0$ for some $i \in J$.
 :::
 
+::: lean thm:auto-farkas
+:::
+
 The coefficients $\lambda_i$ are the certificate: the combination reads $0 \le c$ with $c < 0$, or $0 < 0$. The name of the **Farkas lemma** comes from Julius Farkas, who proved a form of it in 1902 [@farkas1902]. The proof below uses the elimination of one variable at a time, which Fourier described in 1826 [@fourier1826] and Motzkin studied again in 1936 [@motzkin1936].
 
 Elimination of $x_n$ works as follows. Each inequality with a positive coefficient of $x_n$ gives an upper bound on $x_n$, and each with a negative coefficient gives a lower bound. For each pair of an upper and a lower bound, multiply the two inequalities by positive numbers so that the coefficients of $x_n$ become opposite, and add. The new inequality does not contain $x_n$. It says that the lower bound is at most the upper bound. Keep also the inequalities that do not contain $x_n$. @fig:auto-fourier-motzkin shows the step for $n = 2$: the new system describes the shadow of the old set on the axis of $x_1$.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.45pt" height="172.38pt" viewBox="0 0 338.45 172.38">
 <!-- figure a10-spsq-five-term from figs/A10/a10-spsq-five-term.py, function five; fig:spsq-five-term -->
-<metadata id="m3-figure">{"name": "a10-spsq-five-term", "source": "figs/A10/a10-spsq-five-term.py", "function": "five", "labels": ["fig:spsq-five-term"], "sha256": "1bd8b9c5c20fded217650713fefb4d1d7809b4945e1863523991e0d8d5427b3c"}</metadata>
+<metadata id="m3-figure">{"name": "a10-spsq-five-term", "source": "figs/A10/a10-spsq-five-term.py", "function": "five", "labels": ["fig:spsq-five-term"], "sha256": "1bd8b9c5c20fded217650713fefb4d1d7809b4945e1863523991e0d8d5427b3c", "alt": "The places (0, 0), (1, 0), (2, 0), (0, 1), (1, 1) and (0, 2) of page 2, with the names of the objects. Gray lines join the places of total degree 1 and those of total degree 2. The places (1, 0), (0, 1) and (2, 0) are filled, the others are hollow. A colored arrow d 2 goes from (0, 1) to (2, 0)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

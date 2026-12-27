@@ -31,6 +31,9 @@ Two elements $a$ and $b$ of a poset are comparable if $a \preceq b$ or $b \prece
 A **total order** on $A$ is a partial order in which any two elements are comparable: for all $a, b \in A$, $a \preceq b$ or $b \preceq a$. A total order is also called a linear order.
 :::
 
+::: lean def:total-order
+:::
+
 The orders $\leq$ on the number systems and the dictionary order are total. Inclusion on $\mathcal{P}(X)$ is not total when $X$ has at least two elements. Divisibility on the positive integers is not total, since 2 and 3 are not comparable. In a family tree, two cousins are not comparable.
 
 ## Hasse diagrams
@@ -39,6 +42,9 @@ The directed graph of a partial order has many arrows: a loop at each element, b
 
 ::: definition def:hasse-diagram (Hasse diagram)
 Let $\preceq$ be a partial order on a finite set $A$. An element $b$ covers $a$ if $a \prec b$ and there is no $c$ with $a \prec c \prec b$. The **Hasse diagram** of $\preceq$ draws each element as a dot, puts $b$ higher than $a$ whenever $a \prec b$, and joins $a$ and $b$ by a line whenever $b$ covers $a$.
+:::
+
+::: lean def:hasse-diagram
 :::
 
 To read a Hasse diagram, use the rule: $a \preceq b$ holds exactly when you can go from $a$ to $b$ along lines that always go up. A path of length zero is allowed, which gives $a \preceq a$. The order is antisymmetric, so no path goes up and comes back, and the picture has no arrows: "up" is the direction.

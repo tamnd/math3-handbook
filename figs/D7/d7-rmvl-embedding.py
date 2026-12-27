@@ -31,9 +31,10 @@ def inside(p, i, halves):
 
 assert inside(X[1], 1, []) and inside(X[2], 2, [H2]) and inside(X[3], 3, [H3])
 
-ALT = ("Three panels with four circles V1 to V4 at the corners of a square, joined by light bands along the sides. In the "
-       "first panel a dot x1 is in V1, half of V2 and half of V4 are shaded, and all of V3. In the second a dot x2 is in "
-       "the shaded part of V2 and half of V3 is shaded. In the third a dot x3 is in V3 and a quarter of V4 is shaded.")
+ALT = ("Three panels with four circles V1 to V4 at the corners of a square, joined by light bands along the sides. "
+       "In the first panel a dot x1 is in V1, half of V2 and half of V4 are shaded, and all of V3. In the second a "
+       "line joins x1 to a dot x2 in V2, and half of V3 and half of V4 are shaded. In the third a line goes on to a "
+       "dot x3 in V3 and a quarter of V4 is shaded.")
 
 
 @figure("d7-rmvl-embedding", size=(FULL, 2.0), panels=3, alt=ALT)

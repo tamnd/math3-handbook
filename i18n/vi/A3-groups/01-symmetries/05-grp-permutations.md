@@ -1,7 +1,7 @@
 ---
 title: Hoán vị
 source: content/A3-groups/01-symmetries/05-grp-permutations.md
-source_hash: "0529a2a3"
+source_hash: "cd302cd0"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Mỗi phép đối xứng của hình vuông di chuyển bốn đỉnh giữa b�
 Cho $X$ là một tập. **Nhóm đối xứng** $S_X$ là tập mọi [[bijective|song ánh]] $X \to X$, với phép hợp là phép toán. Các phần tử của nó là các [hoán vị]{.idx} của $X$. Với $X = \{1, 2, \dots, n\}$ ta viết $S_n$.
 :::
 
+::: lean def:grp-symmetric-group
+:::
+
 Đây là một nhóm. Hợp của hai song ánh là một song ánh (@cor:fun-comp-bijective), và phép hợp có tính kết hợp (@prop:fun-comp-assoc). [[identity-function|Ánh xạ đồng nhất]] của $X$ là phần tử đơn vị của nhóm. Mỗi song ánh có một [[inverse-function|hàm ngược]], và hàm ngược đó là một song ánh (@thm:bijective-iff-inverse). Như với các phép đối xứng, tích $\sigma\tau$ là $\sigma \circ \tau$: trước hết $\tau$, rồi đến $\sigma$.
 
 ::: proposition prop:grp-symmetric-order (Cấp của $S_n$)
@@ -22,6 +25,9 @@ Nhóm $S_n$ có $n!$ phần tử.
 
 ::: proof
 Một hoán vị $\sigma$ của $\{1, \dots, n\}$ được xác định bởi danh sách $\sigma(1), \sigma(2), \dots, \sigma(n)$ gồm các số phân biệt. Có $n$ lựa chọn cho $\sigma(1)$, rồi $n - 1$ cho $\sigma(2)$, vì nó phải khác $\sigma(1)$, và cứ thế xuống đến $1$ lựa chọn cho $\sigma(n)$. Vậy có $n(n - 1) \cdots 1 = n!$ hoán vị.
+:::
+
+::: lean prop:grp-symmetric-order
 :::
 
 Cấp tăng rất nhanh: $|S_3| = 6$, $|S_4| = 24$, $|S_5| = 120$, và $|S_{10}| = 3\,628\,800$.

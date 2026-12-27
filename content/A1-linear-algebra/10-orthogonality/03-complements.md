@@ -11,6 +11,9 @@ Let $W$ be a subspace of an inner product space $V$. The **orthogonal complement
 $$ W^{\perp} = \{ \mathbf{v} \in V : \langle \mathbf{v}, \mathbf{w} \rangle = 0 \text{ for every } \mathbf{w} \in W \} . $$
 :::
 
+::: lean def:orthogonal-complement
+:::
+
 The symbol $W^{\perp}$ is read "W perp". A vector $\mathbf{v}$ is orthogonal to $W$ when it is orthogonal to each vector of $W$, so $W^{\perp}$ is the set of the vectors orthogonal to $W$.
 
 ::: proposition prop:orth-complement-subspace (The complement is a subspace)
@@ -25,6 +28,9 @@ Let $W$ be a subspace of an inner product space $V$.
 1. $\langle \mathbf{0}, \mathbf{w} \rangle = 0$ for each $\mathbf{w}$, so $\mathbf{0} \in W^{\perp}$. If $\mathbf{u}$ and $\mathbf{v}$ lie in $W^{\perp}$ and $c$ is a number, then $\langle \mathbf{u} + c\mathbf{v}, \mathbf{w} \rangle = \langle \mathbf{u}, \mathbf{w} \rangle + c\langle \mathbf{v}, \mathbf{w} \rangle = 0$ for each $\mathbf{w}$ in $W$. If $\mathbf{v}$ lies in $W$ and in $W^{\perp}$, it is orthogonal to itself, so $\langle \mathbf{v}, \mathbf{v} \rangle = 0$ and $\mathbf{v} = \mathbf{0}$ by positivity.
 2. If $\mathbf{v}$ is orthogonal to each $\mathbf{w}_i$ and $\mathbf{w} = c_1\mathbf{w}_1 + \dots + c_k\mathbf{w}_k$, then $\langle \mathbf{v}, \mathbf{w} \rangle = c_1\langle \mathbf{v}, \mathbf{w}_1 \rangle + \dots + c_k\langle \mathbf{v}, \mathbf{w}_k \rangle = 0$. The converse holds because each $\mathbf{w}_i$ lies in $W$.
 3. A vector orthogonal to each vector of $W$ is orthogonal to each vector of the smaller set $U$. Each vector is orthogonal to $\mathbf{0}$. A vector of $V^{\perp}$ lies in $V$ and in $V^{\perp}$, so it is $\mathbf{0}$ by part 1.
+:::
+
+::: lean prop:orth-complement-subspace
 :::
 
 Part 2 turns the computation of $W^{\perp}$ into a finite list of equations: you test against a spanning list, not against all the infinitely many vectors of $W$.
@@ -50,6 +56,9 @@ $$ N(A) = C(A^{\mathsf T})^{\perp} \quad\text{in } \mathbb{R}^n, \qquad N(A^{\ma
 
 ::: proof
 The entry $i$ of $A\mathbf{x}$ is the dot product of row $i$ of $A$ with $\mathbf{x}$. So $A\mathbf{x} = \mathbf{0}$ exactly when $\mathbf{x}$ is orthogonal to each row, and by part 2 of @prop:orth-complement-subspace, exactly when $\mathbf{x}$ lies in $C(A^{\mathsf T})^{\perp}$. Apply this to $A^{\mathsf T}$ in place of $A$: the rows of $A^{\mathsf T}$ are the columns of $A$, and so $N(A^{\mathsf T}) = C(A)^{\perp}$.
+:::
+
+::: lean prop:fundamental-orthogonality
 :::
 
 @fig:row-null-orthogonal shows the first half for a $2 \times 3$ matrix. The second half is the reason for the name [[left-null-space|left null space]]: a vector $\mathbf{y}$ with $\mathbf{y}^{\mathsf T}A = \mathbf{0}^{\mathsf T}$ is orthogonal to each column. For the matrix of the figure, $\operatorname{rank} A = 2$, so $\dim N(A) = 3 - 2 = 1$ by @eq:dim-column-null, and $1 + 2 = 3$. This count is no accident.

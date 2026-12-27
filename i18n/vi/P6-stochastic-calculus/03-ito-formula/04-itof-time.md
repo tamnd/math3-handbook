@@ -1,7 +1,7 @@
 ---
 title: Thời gian và phương trình truyền nhiệt
 source: content/P6-stochastic-calculus/03-ito-formula/04-itof-time.md
-source_hash: "79537fcf"
+source_hash: "8418cde6"
 translator: agent
 reviewed_by: ""
 ---

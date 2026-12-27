@@ -1,0 +1,12 @@
+key: dambis1965
+type: article
+authors: [K. E. Dambis]
+title: On the decomposition of continuous submartingales
+journal: Theory of Probability and Its Applications
+volume: 10
+number: 3
+year: 1965
+pages: 401-410
+doi: 10.1137/1110048
+open: false
+note: Shows that a continuous martingale is a Brownian motion run with the clock of its quadratic variation, one of the two first proofs of the time change theorem.

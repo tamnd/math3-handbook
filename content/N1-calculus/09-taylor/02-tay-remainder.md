@@ -29,6 +29,9 @@ $$ R_n(x)\, G'(\xi) = \big(G(x) - G(a)\big) \frac{f^{(n+1)}(\xi)}{n!} (x - \xi)^
 For @thm:taylor-lagrange take $G(t) = (x - t)^{n+1}$. Then $G'(\xi) = -(n + 1)(x - \xi)^n \ne 0$ and $G(x) - G(a) = -(x - a)^{n+1}$. Divide by $G'(\xi)$ to get @eq:tay-lagrange. For @thm:taylor-cauchy take $G(t) = t$. Then $G' = 1$ and $G(x) - G(a) = x - a$, which gives @eq:tay-cauchy.
 :::
 
+::: lean thm:taylor-cauchy
+:::
+
 The two forms are two ways to write the same number $R_n(x)$, with different points $\xi$. The Lagrange form is the one most used. The Cauchy form gives better bounds in some cases, as in @exr:tay-log-series. For $n = 0$ both are the mean value theorem.
 
 The theorem does not say where $\xi$ is, so in practice we use a bound for $f^{(n+1)}$ between $a$ and $x$.
@@ -36,6 +39,9 @@ The theorem does not say where $\xi$ is, so in practice we use a bound for $f^{(
 ::: corollary cor:tay-bound (The error bound)
 Under the hypotheses of @thm:taylor-lagrange, let $|f^{(n+1)}(t)| \le M$ for all $t$ between $a$ and $x$. Then
 $$ |f(x) - T_n(x)| \le \frac{M}{(n+1)!} |x - a|^{n+1} . $$ {#eq:tay-bound}
+:::
+
+::: lean cor:tay-bound
 :::
 
 The bound has two factors that make it small: the power $|x - a|^{n+1}$ for $x$ near $a$, and the factorial $(n+1)!$ for large $n$. The bound $M$ may grow with $n$, and then the factorial has to win.

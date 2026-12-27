@@ -1,7 +1,7 @@
 ---
 title: Độ dài, góc và tích vô hướng
 source: content/A1-linear-algebra/01-vectors/04-dot-length-angle.md
-source_hash: "d6c21dcc"
+source_hash: "185bf46c"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Cho $\mathbf{u} = (u_1, \dots, u_n)$ và $\mathbf{v} = (v_1, \dots, v_n)$ là c�
 $$ \mathbf{u} \cdot \mathbf{v} = u_1 v_1 + u_2 v_2 + \dots + u_n v_n . $$
 :::
 
+::: lean def:dot-product
+:::
+
 Với $\mathbf{u} = (2, 1)$ và $\mathbf{v} = (1, 3)$, ta có $\mathbf{u} \cdot \mathbf{v} = 2 + 3 = 5$. Với $(1, 2, 2)$ và $(2, 1, 2)$, ta có $2 + 2 + 4 = 8$. Tích vô hướng của hai vectơ là một số, không phải một vectơ.
 
 ::: proposition prop:dot-product-rules (Các quy tắc của tích vô hướng)
@@ -33,6 +36,9 @@ Cho $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$ là các vectơ trong $\mathbb{R}^n
 Quy tắc 1 đúng vì $u_i v_i = v_i u_i$ với mọi $i$. Với quy tắc 2, $(\mathbf{u} + \mathbf{v}) \cdot \mathbf{w} = \sum_i (u_i + v_i) w_i = \sum_i u_i w_i + \sum_i v_i w_i$, và $(c\mathbf{u}) \cdot \mathbf{v} = \sum_i c u_i v_i = c \sum_i u_i v_i$. Với quy tắc 3, $\mathbf{v} \cdot \mathbf{v} = v_1^2 + \dots + v_n^2$ là một tổng các bình phương, nên nó không âm. Một tổng các số không âm chỉ bằng 0 khi mọi số hạng đều bằng 0, và $v_i^2 = 0$ chỉ khi $v_i = 0$. Vậy $\mathbf{v} \cdot \mathbf{v} = 0$ khi và chỉ khi mọi thành phần của $\mathbf{v}$ bằng 0.
 :::
 
+::: lean prop:dot-product-rules
+:::
+
 Theo quy tắc 1 và 2, tích vô hướng tuyến tính theo từng thừa số trong hai thừa số của nó. Nói riêng, với mọi vectơ $\mathbf{u}$ và $\mathbf{v}$,
 $$ (\mathbf{u} + \mathbf{v}) \cdot (\mathbf{u} + \mathbf{v}) = \mathbf{u} \cdot \mathbf{u} + 2\, \mathbf{u} \cdot \mathbf{v} + \mathbf{v} \cdot \mathbf{v} , $$ {#eq:expand-square}
 cùng dạng với hằng đẳng thức $(a + b)^2 = a^2 + 2ab + b^2$ của các số.
@@ -41,6 +47,9 @@ cùng dạng với hằng đẳng thức $(a + b)^2 = a^2 + 2ab + b^2$ của cá
 
 ::: definition def:length (Độ dài)
 **Độ dài** của một vectơ $\mathbf{v}$ trong $\mathbb{R}^n$ là số $\lVert \mathbf{v} \rVert = \sqrt{\mathbf{v} \cdot \mathbf{v}} = \sqrt{v_1^2 + \dots + v_n^2}$. Một vectơ có độ dài 1 là một **vectơ đơn vị**.
+:::
+
+::: lean def:length
 :::
 
 Căn bậc hai tồn tại vì $\mathbf{v} \cdot \mathbf{v} \geq 0$. Trong $\mathbb{R}^2$ và $\mathbb{R}^3$, độ dài này chính là độ dài của mũi tên, theo phép tính ở đầu mục. Trong $\mathbb{R}^n$ không có mũi tên nào để đo, và định nghĩa chính là nghĩa của từ “độ dài”.
@@ -53,12 +62,18 @@ Cho $\mathbf{v}$ là một vectơ trong $\mathbb{R}^n$ và $c$ là một số th
 Theo @prop:dot-product-rules, $(c\mathbf{v}) \cdot (c\mathbf{v}) = c^2 (\mathbf{v} \cdot \mathbf{v})$. Lấy căn bậc hai: $\sqrt{c^2} = |c|$, nên $\lVert c\mathbf{v} \rVert = |c| \, \lVert \mathbf{v} \rVert$. Khẳng định thứ hai là quy tắc 3 của @prop:dot-product-rules, vì $\sqrt{x} = 0$ khi và chỉ khi $x = 0$.
 :::
 
+::: lean prop:length-rules
+:::
+
 Nếu $\mathbf{v} \neq \mathbf{0}$ thì $\mathbf{v} / \lVert \mathbf{v} \rVert$ là một vectơ đơn vị theo hướng của $\mathbf{v}$, theo quy tắc thứ nhất với $c = 1 / \lVert \mathbf{v} \rVert$. Với $\mathbf{v} = (3, 4)$, vectơ đó là $(\tfrac35, \tfrac45)$. Các vectơ đơn vị chính tắc $\mathbf{e}_i$ của @sec:linear-combinations đều là vectơ đơn vị.
 
 ## Vectơ trực giao và cái bóng
 
 ::: definition def:orthogonal (Vectơ trực giao)
 Hai vectơ $\mathbf{u}$ và $\mathbf{v}$ trong $\mathbb{R}^n$ là **trực giao** khi $\mathbf{u} \cdot \mathbf{v} = 0$.
+:::
+
+::: lean def:orthogonal
 :::
 
 Từ này có nghĩa là “vuông góc”, và mệnh đề tiếp theo cho thấy vì sao định nghĩa khớp với hình ảnh đó: với các vectơ trực giao, định lý Pythagore đúng.
@@ -69,6 +84,9 @@ Cho $\mathbf{u}$ và $\mathbf{v}$ là các vectơ trực giao trong $\mathbb{R}^
 
 ::: proof
 Theo @eq:expand-square, $\lVert \mathbf{u} + \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 + 2\, \mathbf{u} \cdot \mathbf{v} + \lVert \mathbf{v} \rVert^2$, và số hạng ở giữa bằng 0.
+:::
+
+::: lean prop:pythagoras
 :::
 
 Vectơ không trực giao với mọi vectơ. Hai vectơ $(2, 1)$ và $(-1, 2)$ trực giao, vì $-2 + 2 = 0$; hai vectơ $(1, 1, 0)$ và $(1, -1, 5)$ cũng vậy.
@@ -127,6 +145,9 @@ Cho $\mathbf{u}$ và $\mathbf{v}$ là các vectơ trong $\mathbb{R}^n$, cả hai
 $$ \cos\theta = \frac{\mathbf{u} \cdot \mathbf{v}}{\lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert} . $$
 :::
 
+::: lean def:angle
+:::
+
 Định nghĩa này cần đến @thm:cauchy-schwarz: thương số nằm giữa $-1$ và $1$, nên có đúng một số $\theta$ như vậy. Góc bằng $\pi/2$ khi và chỉ khi $\mathbf{u} \cdot \mathbf{v} = 0$, nên với các vectơ khác $\mathbf{0}$, trực giao nghĩa là “tạo với nhau góc $\pi/2$”. Góc bằng 0 khi $\mathbf{v}$ là một bội dương của $\mathbf{u}$, và bằng $\pi$ khi nó là một bội âm.
 
 ::: example ex:angles (Hai góc)
@@ -151,6 +172,9 @@ $$ \lVert \mathbf{u} + \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 + 2\, \m
 Cả $\lVert \mathbf{u} + \mathbf{v} \rVert$ và $\lVert \mathbf{u} \rVert + \lVert \mathbf{v} \rVert$ đều không âm, nên ta có thể lấy căn bậc hai mà vẫn giữ nguyên bất đẳng thức.
 :::
 
+::: lean thm:triangle-inequality
+:::
+
 Cũng phép khai triển đó cho thêm một đẳng thức, so sánh hai đường chéo của một hình bình hành với các cạnh của nó, như trên @fig:parallelogram-law.
 
 ::: proposition prop:parallelogram-law (Đẳng thức hình bình hành)
@@ -160,6 +184,9 @@ $$ \lVert \mathbf{u} + \mathbf{v} \rVert^2 + \lVert \mathbf{u} - \mathbf{v} \rVe
 
 ::: proof
 Cộng khai triển @eq:expand-square của $\lVert \mathbf{u} + \mathbf{v} \rVert^2$ với khai triển của $\lVert \mathbf{u} - \mathbf{v} \rVert^2$ ở trên. Hai số hạng $2\, \mathbf{u} \cdot \mathbf{v}$ và $-2\, \mathbf{u} \cdot \mathbf{v}$ triệt tiêu nhau.
+:::
+
+::: lean prop:parallelogram-law
 :::
 
 ::: figure fig:parallelogram-law {fig=a1-parallelogram-law width=0.65}

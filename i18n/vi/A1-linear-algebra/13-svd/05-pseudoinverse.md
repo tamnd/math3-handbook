@@ -1,7 +1,7 @@
 ---
 title: Giả nghịch đảo
 source: content/A1-linear-algebra/13-svd/05-pseudoinverse.md
-source_hash: "c061c373"
+source_hash: "2442beaf"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một ma trận không vuông, hoặc vuông nhưng suy biến, không có ma tr
 Cho $A = U\Sigma V^{\mathsf T}$ là một phân tích giá trị kỳ dị của ma trận $A$ cỡ $m \times n$ có hạng $r$. **Giả nghịch đảo** của $A$ là ma trận cỡ $n \times m$
 $$ A^{+} = V\Sigma^{+}U^{\mathsf T} = \frac{1}{\sigma_1}\mathbf{v}_1\mathbf{u}_1^{\mathsf T} + \dots + \frac{1}{\sigma_r}\mathbf{v}_r\mathbf{u}_r^{\mathsf T} , $$ {#eq:pinv}
 trong đó $\Sigma^{+}$ là ma trận cỡ $n \times m$ có $1/\sigma_1, \dots, 1/\sigma_r$ trên đường chéo và các số không ở mọi chỗ khác.
+:::
+
+::: lean def:pseudoinverse
 :::
 
 Giả nghịch đảo hoàn lại tác động của $A$ ở những chỗ có thể. Nó đưa $\mathbf{u}_i$ trở về $\mathbf{v}_i/\sigma_i$ với $i \le r$, và biến không gian null trái thành không. Vậy $A^{+}A\mathbf{v}_i = \mathbf{v}_i$ với $i \le r$ và $A^{+}A\mathbf{v}_i = \mathbf{0}$ với $i > r$. Nói cách khác, $A^{+}A$ là phép chiếu trực giao lên không gian hàng, và tương tự, $AA^{+}$ là phép chiếu trực giao lên không gian cột. Trên không gian hàng và không gian cột, $A$ và $A^{+}$ là nghịch đảo của nhau.

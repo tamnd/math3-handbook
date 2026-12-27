@@ -8,6 +8,9 @@ The bounds of this chapter come from the prime factorizations of $n!$ and of bin
 Let $p$ be a prime and $n$ a nonzero integer. The **$p$-adic valuation** $v_p(n)$ is the largest integer $k \geq 0$ with $p^k \mid n$.
 :::
 
+::: lean def:cheb-valuation
+:::
+
 So $v_2(24) = 3$ and $v_3(24) = 1$, and $v_p(n) = 0$ when $p \nmid n$. By the fundamental theorem of arithmetic (@thm:fundamental-theorem-arithmetic), $n = \pm \prod_p p^{v_p(n)}$, and $v_p(mn) = v_p(m) + v_p(n)$. Also $m \mid n$ if and only if $v_p(m) \leq v_p(n)$ for every prime $p$.
 
 ## The exponent of a prime in a factorial
@@ -36,6 +39,9 @@ $$
 $$
 :::
 
+::: lean thm:cheb-legendre-formula
+:::
+
 The theorem is the **Legendre formula**, from the second edition of his Essai [@legendre1808]. Check: $(30 - 4)/(2 - 1) = 26$. A number ends in as many zeros as the smaller of $v_2$ and $v_5$. Since $v_5(100!) = 20 + 4 = 24$, the number $100!$ ends in 24 zeros. The second form gives the bound $v_p(n!) < n/(p - 1)$. The Go function computes the second form:
 
 ```go file=examples/T1/primes/primes.go region=legendre
@@ -61,6 +67,9 @@ Add $m$ and $n$ in base $p$ in the school way. A digit sum of at least $p$ in so
 
 ::: proposition prop:cheb-kummer (Kummer's theorem)
 Let $p$ be a prime and $m, n \geq 0$. Then $v_p \binom{m + n}{m}$ is the number of carries in the addition of $m$ and $n$ in base $p$.
+:::
+
+::: lean prop:cheb-kummer
 :::
 
 This is **Kummer's theorem**, from his paper of 1852 on the reciprocity laws [@kummer1852]. For example $\binom{30}{10}$: in base 2, $10 = 01010_2$ and $20 = 10100_2$ add with no carry, so $\binom{30}{10}$ is odd. On the other hand $10 + 10 = 20$ in base 3 is $101_3 + 101_3 = 202_3$, with no carry, so $3 \nmid \binom{20}{10}$.

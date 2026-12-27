@@ -1,7 +1,7 @@
 ---
 title: Không gian riêng
 source: content/A1-linear-algebra/08-eigenvalues/03-eigenspaces.md
-source_hash: "9c208e39"
+source_hash: "11e5d8da"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Với một trị riêng $\lambda$ cố định, các vectơ riêng là các ngh
 Cho $\lambda$ là một trị riêng của ma trận $A$ cỡ $n \times n$. **Không gian riêng** của $A$ ứng với $\lambda$ là
 $$ E_\lambda(A) = N(A - \lambda I) = \{ \mathbf{v} \in \mathbb{R}^n : A\mathbf{v} = \lambda\mathbf{v} \} . $$ {#eq:eig-eigenspace}
 Đó là tập các vectơ riêng ứng với $\lambda$ cùng với $\mathbf{0}$. Khi đã rõ là ma trận nào, ta viết $E_\lambda$.
+:::
+
+::: lean def:eigenspace
 :::
 
 Vì $E_\lambda$ là một không gian null, nó là một không gian con của $\mathbb{R}^n$, và các phương pháp của Chương 5 tìm được một cơ sở của nó. Rút gọn $A - \lambda I$ về dạng bậc thang rút gọn và đọc ra một nghiệm đặc biệt cho mỗi biến tự do. Số chiều của nó bằng số biến tự do, tức là $n - \operatorname{rank}(A - \lambda I)$ theo @thm:rank-nullity. Vì $\lambda$ là một trị riêng nên số chiều này ít nhất bằng 1.
@@ -81,6 +84,9 @@ $$ \mathbf{w}_1 + \mathbf{w}_2 + \dots + \mathbf{w}_k = \mathbf{0} . $$
 Giả sử có một số $\mathbf{w}_i$ khác không. Mỗi vectơ đó là một vectơ riêng ứng với $\lambda_i$, và tổng của chúng bằng $\mathbf{0}$. Đây là một quan hệ phụ thuộc giữa các vectơ riêng ứng với các trị riêng phân biệt, với mọi hệ số bằng 1, điều mà @thm:eigenvectors-independent không cho phép. Vậy mọi $\mathbf{w}_i = \mathbf{0}$. Khi đó $\mathbf{w}_i$ là một tổ hợp của cơ sở $\mathcal{B}_i$ bằng $\mathbf{0}$, nên các hệ số của nó bằng 0. Mọi hệ số đều bằng 0.
 
 Một danh sách độc lập trong $\mathbb{R}^n$ có nhiều nhất $n$ vectơ, và ta có bất đẳng thức.
+:::
+
+::: lean prop:eig-union-independent
 :::
 
 Với ma trận $B$, các cơ sở $\{(-1, 1, 0), (-1, 0, 1)\}$ và $\{(1, 1, 1)\}$ ghép lại thành ba vectơ độc lập, một cơ sở của $\mathbb{R}^3$. Theo ngôn ngữ của Chương 5, tổng $E_{\lambda_1} + \dots + E_{\lambda_k}$ là một [[direct-sum|tổng trực tiếp]]. Khi tổng các số chiều bằng $n$, như với $B$, ma trận có một cơ sở gồm các vectơ riêng, và @sec:diagonalization chỉ ra cơ sở này dùng để làm gì.

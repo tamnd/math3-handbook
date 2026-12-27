@@ -1,7 +1,7 @@
 ---
 title: Hợp thành các nghiệm
 source: content/T1-elementary-number-theory/08-pell/02-pell-composition.md
-source_hash: "cadc5e1f"
+source_hash: "fc7af9dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$
 (x^2 - d y^2)(u^2 - d v^2) = (xu + dyv)^2 - d(xv + yu)^2 .
 $$
 Vậy nếu $(x, y)$ là nghiệm của $x^2 - d y^2 = k$ và $(u, v)$ là nghiệm của $u^2 - d v^2 = k'$, thì $(xu + dyv, xv + yu)$ là nghiệm của phương trình có vế phải $kk'$.
+:::
+
+::: lean prop:pell-composition
 :::
 
 Với $d = -1$, đây là đẳng thức về tổng của hai bình phương của @prop:sqs-brahmagupta. Hợp thành nghiệm $(3, 2)$ của $x^2 - 2y^2 = 1$ với chính nó cho $(9 + 8, 6 + 6) = (17, 12)$, và hợp thành thêm một lần cho $(99, 70)$. Vậy một nghiệm cho vô hạn nghiệm.

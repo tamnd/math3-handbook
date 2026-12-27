@@ -1,7 +1,7 @@
 ---
 title: Các tiên đề của trường sắp thứ tự
 source: content/N1-calculus/01-real-numbers/02-ordered-field.md
-source_hash: "fe4a39f3"
+source_hash: "d6982340"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ Trong một trường sắp thứ tự, với mọi $x, y, z$:
 6. O3 cho $x + u \le y + u$ và $y + u \le y + v$, và O2 nối hai bất đẳng thức lại.
 :::
 
+::: lean prop:reals-order-rules
+:::
+
 ::: example ex:reals-no-order (Một trường không có thứ tự)
 Cho $F = \{0, 1\}$ với $1 + 1 = 0$. Giả sử $F$ có một thứ tự thỏa O1 đến O4. Phần 3 của @prop:reals-order-rules cho $1 > 0$. Khi đó O3 cho $1 + 1 > 0 + 1 = 1 > 0$, nên $1 + 1 > 0$ theo O2. Nhưng $1 + 1 = 0$, và O1 không cho phép $0 > 0$. Vậy không có thứ tự nào như thế. Cùng lập luận đó chứng tỏ rằng trong một trường sắp thứ tự, các số $1$, $1 + 1$, $1 + 1 + 1$, v.v. đều khác nhau và đều dương. Vậy một trường sắp thứ tự chứa một bản sao của $\mathbb{N}$, của $\mathbb{Z}$ và của $\mathbb{Q}$.
 :::
@@ -67,6 +70,9 @@ Trên trục số, một số có một độ lớn và một phía. Giá trị 
 **Giá trị tuyệt đối** của $x$ trong một trường sắp thứ tự là
 $$ \lvert x \rvert = \begin{cases} x & \text{nếu } x \ge 0, \\ -x & \text{nếu } x < 0 . \end{cases} $$
 Khoảng cách giữa $x$ và $y$ là $\lvert x - y \rvert$.
+:::
+
+::: lean def:reals-absolute-value
 :::
 
 Vậy $\lvert 3 \rvert = 3$, $\lvert -3 \rvert = 3$ và $\lvert 0 \rvert = 0$. Khoảng cách giữa $-2$ và $3$ là $\lvert -2 - 3 \rvert = 5$, đúng bằng số bước đơn vị đi từ số này tới số kia. @fig:reals-abs-distance vẽ hai khoảng cách và tập các điểm cách một điểm cho trước không quá một khoảng cách cho trước.
@@ -84,6 +90,9 @@ Với mọi $x, y$ và mỗi $a \ge 0$:
 2. $-\lvert x \rvert \le x \le \lvert x \rvert$.
 3. $\lvert xy \rvert = \lvert x \rvert \, \lvert y \rvert$.
 4. $\lvert x \rvert \le a$ khi và chỉ khi $-a \le x \le a$. Điều này vẫn đúng khi dùng $<$ ở cả hai chỗ.
+:::
+
+::: lean prop:reals-abs-rules
 :::
 
 Phần 4 biến một mệnh đề về khoảng cách thành hai bất đẳng thức không có giá trị tuyệt đối. Thay $x$ bằng $x - c$, nó trở thành

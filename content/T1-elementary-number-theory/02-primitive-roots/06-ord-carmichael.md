@@ -8,6 +8,9 @@ Modulo 15 there is no primitive root, and every unit has $a^4 \equiv 1$, althoug
 Let $n \geq 2$. The **Carmichael function** $\lambda_C(n)$ is the least $e \geq 1$ such that $a^e \equiv 1 \pmod n$ for every unit $a$ modulo $n$.
 :::
 
+::: lean def:ord-carmichael
+:::
+
 Most books write $\lambda(n)$. This volume writes $\lambda_C(n)$, because Chapter 5 uses $\lambda(n)$ for Liouville's function. By @prop:ord-divides, $a^e \equiv 1$ for every unit exactly when every order divides $e$. So $\lambda_C(n)$ is the least common multiple of the orders of the units, and it divides $\varphi(n)$.
 
 ::: proposition prop:ord-carmichael-formula (Computing Carmichael's function)

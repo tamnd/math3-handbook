@@ -1,7 +1,7 @@
 ---
 title: Những phương không quay
 source: content/A1-linear-algebra/08-eigenvalues/01-eigenvectors.md
-source_hash: "c072318e"
+source_hash: "3238c0cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,8 +21,14 @@ Cho $A$ là ma trận cỡ $n \times n$. Một vectơ $\mathbf{v}$ thuộc $\mat
 $$ A\mathbf{v} = \lambda \mathbf{v} . $$ {#eq:eig-equation}
 :::
 
+::: lean def:eigenvector
+:::
+
 ::: definition def:eigenvalue (Trị riêng)
 Cho $A$ là ma trận cỡ $n \times n$. Một số $\lambda$ là một **trị riêng** của $A$ nếu có một vectơ $\mathbf{v} \neq \mathbf{0}$ sao cho $A\mathbf{v} = \lambda\mathbf{v}$. Mỗi vectơ $\mathbf{v}$ như vậy là một vectơ riêng của $A$ ứng với trị riêng $\lambda$, và cặp $\lambda$, $\mathbf{v}$ là một [cặp riêng]{.idx}.
+:::
+
+::: lean def:eigenvalue
 :::
 
 Chữ “eigen” trong tiếng Đức nghĩa là “của riêng mình”: một vectơ riêng là một vectơ giữ nguyên đường thẳng của riêng nó, và trị riêng của nó là hệ số kéo giãn dọc theo đường thẳng đó. Một trị riêng âm làm vectơ quay ngược lại trên đường thẳng của nó, còn trị riêng 0 đưa vectơ về $\mathbf{0}$. Với ma trận $A$ ở trên, $5$ và $2$ là các trị riêng, với các vectơ riêng $(1, 1)$ và $(1, -2)$.
@@ -68,6 +74,9 @@ Một ma trận vuông $A$ có trị riêng 0 khi và chỉ khi $A$ không khả
 
 ::: proof
 Số 0 là một trị riêng khi và chỉ khi $A\mathbf{v} = 0\mathbf{v} = \mathbf{0}$ có một nghiệm $\mathbf{v} \neq \mathbf{0}$. Theo @thm:invertible-elementary, điều này xảy ra khi và chỉ khi $A$ không khả nghịch.
+:::
+
+::: lean prop:eig-zero-singular
 :::
 
 Vậy mệnh đề “0 không phải là trị riêng của $A$” được thêm vào danh sách các mệnh đề nói rằng $A$ khả nghịch.

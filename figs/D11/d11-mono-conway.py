@@ -25,9 +25,9 @@ assert abs(CLOSED - 1) < 1e-12 and abs(PARTIAL - 1) < 1e-9
 
 COLS = range(-5, 6)
 ROWS = range(-2, 6)
-ALT = ("A grid of 11 columns and 8 rows. The bottom three rows, below a thick line, are shaded and hold a dot in each "
-       "square: the soldiers. The square five rows above the line in the middle column is marked T. Every square "
-       "shows its taxicab distance to T, from 0 at T to 12 in the bottom corners.")
+ALT = ("A grid of 11 columns and 8 rows. The bottom three rows, below a thick line, are shaded: their squares hold "
+       "the soldiers. The square five rows above the line in the middle column is marked T. Every square shows its "
+       "taxicab distance to T, from 0 at T to 12 in the bottom corners.")
 
 D = 0.3
 

@@ -11,6 +11,9 @@ Let $\mathbf{v}$ be a nonzero vector of $\mathbb{R}^m$. The **Householder reflec
 $$ H = I - \frac{2\,\mathbf{v}\mathbf{v}^{\mathsf T}}{\mathbf{v}^{\mathsf T}\mathbf{v}} . $$ {#eq:orth-householder}
 :::
 
+::: lean def:householder-reflection
+:::
+
 The matrix $\mathbf{v}\mathbf{v}^{\mathsf T}/\mathbf{v}^{\mathsf T}\mathbf{v}$ is the projection on the line of $\mathbf{v}$ by @eq:orth-line-matrix. So $H\mathbf{x}$ is $\mathbf{x}$ minus twice its part along $\mathbf{v}$: the part in the plane $\mathbf{v}^{\perp}$ stays, and the part along $\mathbf{v}$ turns over. This is the reflection across the mirror $\mathbf{v}^{\perp}$, as @ex:orth-symmetric-reflection found for one $\mathbf{v}$ in $\mathbb{R}^3$. Only the direction of $\mathbf{v}$ matters: $c\mathbf{v}$ gives the same $H$ for each $c \neq 0$.
 
 ::: proposition prop:orth-householder (Properties of a reflection)
@@ -34,6 +37,9 @@ Let $\mathbf{x} \neq \mathbf{y}$ be vectors of $\mathbb{R}^m$ with $\lVert \math
 Since $\lVert \mathbf{x} \rVert^2 = \lVert \mathbf{y} \rVert^2$,
 $$ \mathbf{v}^{\mathsf T}\mathbf{v} = \lVert \mathbf{x} \rVert^2 - 2\,\mathbf{x}^{\mathsf T}\mathbf{y} + \lVert \mathbf{y} \rVert^2 = 2(\lVert \mathbf{x} \rVert^2 - \mathbf{y}^{\mathsf T}\mathbf{x}) = 2\,\mathbf{v}^{\mathsf T}\mathbf{x} . $$
 So $H\mathbf{x} = \mathbf{x} - \mathbf{v}\,(2\mathbf{v}^{\mathsf T}\mathbf{x})/(\mathbf{v}^{\mathsf T}\mathbf{v}) = \mathbf{x} - \mathbf{v} = \mathbf{y}$.
+:::
+
+::: lean prop:orth-householder-target
 :::
 
 To clear a column below its first entry, take $\mathbf{y} = \alpha\mathbf{e}_1$ with $\alpha = \pm\lVert \mathbf{x} \rVert$. Both signs work.

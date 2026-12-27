@@ -20,6 +20,9 @@ For every integer $x$, the cube $x^3$ is $0$, $1$ or $-1$ modulo 7, and also mod
 Let $m = 7$ or $m = 9$. Both moduli have primitive roots, and $\varphi(m) = 6$ in both cases. If $\gcd(x, m) = 1$, then $(x^3)^2 = x^6 \equiv 1 \pmod m$ by Euler's theorem. In a cyclic group the only elements with square 1 are $1$ and $-1$, so $x^3 \equiv \pm 1$. If $7 \mid x$, then $x^3 \equiv 0 \pmod 7$. If $3 \mid x$, then $27 \mid x^3$, so $x^3 \equiv 0 \pmod 9$.
 :::
 
+::: lean prop:oly-cubes-mod-9
+:::
+
 @fig:oly-cubes-mod-9 shows the two maps $x \mapsto x^3$.
 
 ::: figure fig:oly-cubes-mod-9 {fig=t1-oly-cubes-mod-9 width=0.85}

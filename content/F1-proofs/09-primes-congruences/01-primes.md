@@ -10,6 +10,9 @@ Take 12 counters and lay them out in a rectangle. You can do it in several ways:
 A natural number $p$ is **prime** if $p \geq 2$ and the only positive divisors of $p$ are 1 and $p$. A natural number $n \geq 2$ that is not prime is **composite**.
 :::
 
+::: lean def:prime
+:::
+
 So $n \geq 2$ is composite exactly when $n = ab$ for natural numbers $a$ and $b$ with $1 < a < n$ and $1 < b < n$. If $n$ has a positive divisor $a$ other than 1 and $n$, then $n = ab$, and $b = n / a$ also lies strictly between 1 and $n$.
 
 ::: example ex:pc-small-primes (Small primes)
@@ -44,6 +47,9 @@ To list all the primes up to $n$, it is faster to cross out the composite number
 3. for $p = 2, 3, \dots, n$
 4. | if $p$ is not crossed out, then $p$ is prime; cross out $p^2, p^2 + p, p^2 + 2p, \dots$ up to $n$
 5. return the numbers that are not crossed out
+:::
+
+::: lean alg:sieve
 :::
 
 Why does the crossing out start at $p^2$? A smaller multiple $kp$ with $2 \leq k < p$ has a prime factor less than $p$, so an earlier round has already crossed it out. For the same reason, the rounds with $p^2 > n$ cross out nothing. For $n = 100$ the work ends after $p = 7$, as @fig:sieve-100 shows. The algorithm is correct. A number is crossed out only when it is a multiple $kp$ with $k \geq 2$, so it is composite. Each composite $n$ is crossed out in the round of its least prime factor. In Go:
@@ -99,6 +105,9 @@ Let $p$ be a prime, and let $a$ and $b$ be integers. If $p \mid ab$, then $p \mi
 Suppose that $p \mid ab$ and $p \nmid a$. The number $\gcd(p, a)$ is a positive divisor of $p$, so it is 1 or $p$. It is not $p$, because $p \nmid a$. So $\gcd(p, a) = 1$, and @lem:div-coprime-divides gives $p \mid b$.
 :::
 
+::: lean thm:euclid-lemma
+:::
+
 This is **Euclid's lemma**, Proposition 30 of Book VII of the Elements. The proof is short because Bézout's identity did the work in Chapter 8. A test: $7 \mid 8 \cdot 35$, and 7 divides 35. The lemma says that one of the two factors must be a multiple of 7, and so it is.
 
 Euclid's lemma describes the primes: a number $n \geq 2$ that is not prime fails it. Write $n = ab$ with $1 < a, b < n$. Then $n \mid ab$, but $n \nmid a$ and $n \nmid b$, since $0 < a, b < n$. This is the example of 6, 4 and 9 in general.
@@ -111,6 +120,9 @@ Let $p$ be a prime. If $p \mid a_1 a_2 \cdots a_k$, then $p \mid a_i$ for some $
 
 ::: proof
 By induction on $k$. For $k = 1$ there is nothing to prove. Let $k \geq 1$, and suppose that $p \mid (a_1 \cdots a_k) a_{k+1}$. By @thm:euclid-lemma, $p \mid a_1 \cdots a_k$ or $p \mid a_{k+1}$. In the first case the induction hypothesis gives an $i \leq k$ with $p \mid a_i$. For the second part, $p \mid q_i$ with $q_i$ prime, and $p \geq 2$, so $p = q_i$.
+:::
+
+::: lean cor:pc-euclid-many
 :::
 
 ::: pitfall pit:pc-one-not-prime

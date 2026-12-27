@@ -1,7 +1,7 @@
 ---
 title: Các tiên đề
 source: content/A1-linear-algebra/04-spaces/01-axioms.md
-source_hash: "1ca2db87"
+source_hash: "f5eebbd7"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ trong đó số ghi trên mỗi dấu bằng là quy tắc được dùng. Với
 $$ \mathbf{w} \overset{3}{=} \mathbf{w} + \mathbf{0} \overset{4}{=} \mathbf{w} + (\mathbf{v} + (-\mathbf{v})) \overset{2}{=} (\mathbf{w} + \mathbf{v}) + (-\mathbf{v}) \overset{1}{=} (\mathbf{v} + \mathbf{w}) + (-\mathbf{v}) = \mathbf{0} + (-\mathbf{v}) \overset{1}{=} -\mathbf{v} + \mathbf{0} \overset{3}{=} -\mathbf{v} . $$
 :::
 
+::: lean prop:zero-unique
+:::
+
 Như vậy vectơ không và các vectơ đối được xác định hoàn toàn bởi phép cộng. Một không gian vectơ không thể có hai vectơ không, và một vectơ không thể có hai vectơ đối. Phần 2 cho một cách nhận ra vectơ đối: vectơ nào cộng với $\mathbf{v}$ cho $\mathbf{0}$ thì chính là $-\mathbf{v}$. Ta viết $\mathbf{u} - \mathbf{v}$ thay cho $\mathbf{u} + (-\mathbf{v})$.
 
 Một điều nữa sẽ giúp ích khi làm việc với vô hướng. Nếu một vectơ $\mathbf{u}$ thỏa mãn $\mathbf{u} + \mathbf{u} = \mathbf{u}$ thì $\mathbf{u} = \mathbf{0}$. Thật vậy, cộng $-\mathbf{u}$ vào bên phải hai vế rồi dùng các quy tắc 2, 4 và 3:
@@ -74,6 +77,9 @@ $$ 0\mathbf{v} = \mathbf{0}, \qquad c\mathbf{0} = \mathbf{0}, \qquad (-1)\mathbf
 Theo quy tắc 8, $0\mathbf{v} = (0 + 0)\mathbf{v} = 0\mathbf{v} + 0\mathbf{v}$, nên $0\mathbf{v} = \mathbf{0}$ theo @eq:self-sum. Theo các quy tắc 3 và 7, $c\mathbf{0} = c(\mathbf{0} + \mathbf{0}) = c\mathbf{0} + c\mathbf{0}$, nên lại theo @eq:self-sum, $c\mathbf{0} = \mathbf{0}$. Cuối cùng,
 $$ \mathbf{v} + (-1)\mathbf{v} \overset{5}{=} 1\mathbf{v} + (-1)\mathbf{v} \overset{8}{=} (1 + (-1))\mathbf{v} = 0\mathbf{v} = \mathbf{0} , $$
 nên $(-1)\mathbf{v} = -\mathbf{v}$ theo phần 2 của @prop:zero-unique.
+:::
+
+::: lean prop:scalar-rules
 :::
 
 Chứng minh của $(-1)\mathbf{v} = -\mathbf{v}$ là chỗ đầu tiên dùng đến quy tắc 5. Ở tập thứ ba của @ex:not-spaces, nơi quy tắc 5 sai, ta có $(-1) \odot (1, 1) = (-1, 0)$, và đây không phải vectơ đối $(-1, -1)$.
