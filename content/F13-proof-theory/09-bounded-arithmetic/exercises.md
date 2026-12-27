@@ -48,6 +48,7 @@ Let $\theta(x_1, x_2, y)$ be a bounded formula, and let $\mathsf{I}\Delta_0$ pro
 :::
 
 ::: exercise exr:barm-prime {level=2}
+
 1. Write "$x$ is a prime number" as a $\Pi^b_1$ formula, with $\mathrm{rem}$. Check it for $x = 0$, $1$ and $2$.
 2. Write "$x$ is a product of two prime numbers" as a bounded formula, with the formula of part 1. In which class is it by its form? In which class is it if there is a function sign for the test of primes?
 :::
@@ -97,6 +98,7 @@ Let $\varphi(x)$ be a bounded formula of $\mathsf{I}\Delta_0$. We show that a ma
 :::
 
 ::: exercise exr:barm-gcd-steps {level=2 compute=true}
+
 1. Compute by hand the pairs $(r, s)$ of @ex:barm-gcd for $a = 99$ and $b = 37$, and the final equation $q' a = q b + g$ or $q b = q' a + g$.
 2. Compute with the package `bounded` the rounds, the divisions and the steps for $99, 37$ and for $4181, 2584$. How far is the number of divisions from the bound $|a \cdot b|$?
 :::

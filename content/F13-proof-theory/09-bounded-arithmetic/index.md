@@ -4,7 +4,7 @@ title: Bounded arithmetic and polynomial time
 
 Take a number with five digits, say 99999, and multiply it by itself with a pencil. This takes some minutes, and the result, 9999800001, has ten digits. Now a friend asks for $2^{99999}$. This number has 30103 digits and fills about ten pages.
 
-A program is in the same position as you. It gets the digits of $x$ and has to write down the digits of an answer. If the answer is much longer than the question, then no cleverness helps: the program cannot be fast, because writing alone is too slow.
+A program is in the same position as you. It gets the digits of $x$ and has to write down the digits of an answer. If the answer is much longer than the question, then no cleverness helps: the program cannot be fast, because the writing takes too long.
 
 @fig:barm-opening shows the lengths of four numbers made from one $x$. The first three can be written down. The last one is out of reach for large $x$.
 

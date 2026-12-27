@@ -29,7 +29,7 @@ The rule derives the axiom @eq:barm-pind from logic, as in the proof of @prop:fr
 As in @eq:frag-witness-sequent, each sequent of the derivation consists of formulas $\forall u \, A_i(u)$, formulas $\exists v \, B_j(v)$ and a set $D$ of open formulas. We write $\vec{z}$ for the free variables and $\vec{u}$ for one number $u_i$ for each formula with $\forall$.
 
 ::: lemma lem:barm-witnessing (Witnesses in polynomial time) {lean="none: Mathlib has no theories of bounded arithmetic and no free-cut elimination"}
-For each derivation in the calculus of $\mathsf{S}^1_2$ with all formulas in $\Phi$ there are functions $f_1, \dots, f_q$ in $\mathsf{FP}$ such that, for all numbers $\vec{z}$ and $\vec{u}$, one of these is true: some $A_i(u_i)$, some $B_j(f_j(\vec{z}, \vec{u}))$, or a formula in $D$.
+For each derivation in the calculus of $\mathsf{S}^1_2$ with all formulas in $\Phi$ there are functions $f_1, \dots, f_q$ in $\mathsf{FP}$ with the following property. For all numbers $\vec{z}$ and $\vec{u}$, one of these is true: some $A_i(u_i)$, some $B_j(f_j(\vec{z}, \vec{u}))$, or a formula in $D$.
 :::
 
 ::: proof
@@ -52,7 +52,7 @@ If the main formula is open, leave out $h$ and the numbers $v$.
 Take the derivation of $\exists w \, C(\vec{x}, w)$ with all formulas in $\Phi$. The lemma gives an $f$ in $\mathsf{FP}$ such that $C(\vec{x}, f(\vec{x}))$ is true for all $\vec{x}$. So $A(\vec{x}, \ell(f(\vec{x})))$ is true.
 :::
 
-Compare this with the proof for $\mathsf{I}\Sigma_1$. Two things keep the time small. The induction formula has a *bound*, and this is what the recursion needs. And the induction has only $|t|$ *steps*. With the rule of $\mathsf{T}^1_2$ the function $h$ would need $t$ steps, and the search for $m$ too. For $\mathsf{T}^1_2$ our proof gives no function in $\mathsf{FP}$. The proof of the lemma speaks about the true numbers only: we do not claim that a theory proves that $f$ is right.
+@fig:barm-witness puts the rules, the functions and the time side by side. Compare this with the proof for $\mathsf{I}\Sigma_1$. Two things keep the time small. The induction formula has a *bound*, and this is what the recursion needs. And the induction has only $|t|$ *steps*. With the rule of $\mathsf{T}^1_2$ the function $h$ would need $t$ steps, and the search for $m$ too. For $\mathsf{T}^1_2$ our proof gives no function in $\mathsf{FP}$. The proof of the lemma speaks about the true numbers only: we do not claim that a theory proves that $f$ is right.
 
 ::: figure fig:barm-witness {fig=f13-barm-witness width=1.0}
 From a proof to a program. On the left are three rules of a derivation, and in the middle what each rule does with the functions. On the right is a bound for the time.

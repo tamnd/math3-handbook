@@ -20090,6 +20090,10 @@ symbols:
     meaning: 'the number that the first u binary digits of x form, as \mathrm{top}(x, u)'
     concept: polynomial-induction
     volume: F13
+  - latex: '\mathsf{FP}'
+    meaning: 'the functions on the natural numbers that are computable in polynomial time'
+    concept: polynomial-time
+    volume: F13
   - latex: '\Sigma^b_i'
     meaning: 'the bounded formulas with at most i alternating quantifiers, the first one existential, before an open formula'
     concept: bounded-arithmetic

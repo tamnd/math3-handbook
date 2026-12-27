@@ -9,7 +9,7 @@ A theory speaks of numbers and functions, and not of tapes and states. This sect
 Machines work on words, and our functions work on numbers. We write a number in binary without zeros in front, and 0 as the empty word. So $x$ is a word with $|x|$ symbols. Between several numbers we put commas.
 
 ::: definition def:barm-fp (Functions in polynomial time) {lean="none: planned as a tie to the machines of Mathlib with polynomial time, not yet done"}
-A function $f \colon \mathbb{N}^k \to \mathbb{N}$ is *computable in polynomial time* if there are a machine $M$ with one or more tapes and a polynomial $p$ such that $M$ computes $f$, and halts on $x_1, \dots, x_k$ after at most $p(|x_1| + \dots + |x_k|)$ steps. $\mathsf{FP}$ is the set of these functions.
+A function $f \colon \mathbb{N}^k \to \mathbb{N}$ is *computable in polynomial time* if a machine $M$ with one or more tapes computes $f$ and has a polynomial $p$ as a time bound. That is, $M$ halts on $x_1, \dots, x_k$ after at most $p(|x_1| + \dots + |x_k|)$ steps. $\mathsf{FP}$ is the set of these functions.
 :::
 
 Several tapes are only a convenience. By @thm:turm-multitape a machine with one tape computes the same function in $O((n + t)^2)$ steps, where $n$ is the length of the input and $t$ the number of steps of the first machine.
@@ -79,7 +79,7 @@ Let $f(\vec{x}) = h(g_1(\vec{x}), \dots, g_m(\vec{x}))$. The machine computes th
 
 Let $f$ come from $g$, $h$, $k$ by bounded recursion on notation. The machine computes $v = g(\vec{x})$. For $j = 1, \dots, |z|$ let $z_j$ be the number that the first $j$ digits of $z$ form. In round $j$ the machine computes $h(\vec{x}, z_j, v)$ and $k(\vec{x}, z_j)$, and the smaller one is the new $v$. After $|z|$ rounds $v$ is $f(\vec{x}, z)$. How long is one round? The number $v$ is always at most a value of $g$ or of $k$ on arguments that are not longer than $\vec{x}, z$. So there is one polynomial in the length of $\vec{x}, z$ that bounds $|v|$ in all rounds. So the time of each round is bounded by a polynomial too, and $f$ is in $\mathsf{FP}$.
 
-*From machines to definitions.* Let a machine with one tape compute $f$ in polynomial time. Choose $d = 2^e$ such that it has at most $d$ states and at most $d$ tape symbols. The symbols are numbers below $d$, with the blank as 0. As in Section 2.5 of F5 the tape is a pair of numbers: $R$ has the symbols from the head to the right as its digits in base $d$, with the symbol under the head as the last digit. $L$ has the symbols to the left of the head, with the nearest one as the last digit.
+*From machines to definitions.* Let a machine with one tape compute $f$ in polynomial time. Choose $d = 2^e$ such that it has at most $d$ states and at most $d$ tape symbols. The symbols are numbers below $d$, with the blank as 0. As in Section 2.5 of F5 the tape is a pair of numbers. The digits of $R$ in base $d$ are the symbols from the head to the right, with the symbol under the head as the last digit. $L$ has the symbols to the left of the head, with the nearest one as the last digit.
 
 *(1) The step.* Suppose that the machine reads $a$ and writes $b$. By @eq:turm-move-numbers the new pair is
 $$ \bigl( d L + b, \; \lfloor R / d \rfloor \bigr) \;\; \text{(right)}, \qquad \bigl( \lfloor L / d \rfloor, \; d \cdot (d \lfloor R / d \rfloor + b) + (L \bmod d) \bigr) \;\; \text{(left)}. $$

@@ -83,7 +83,7 @@ Let $A$ be in $\Sigma^b_i$. Suppose that $A(0)$ holds and that $A(\lfloor x / 2 
 For $u = 0$ it is $A(0)$. Suppose that it holds for $u$. If $u < |a|$, then $\mathrm{top}(a, u)$ is the half of $\mathrm{top}(a, S(u))$, and the assumption on $A$ gives $A(\mathrm{top}(a, S(u)))$. If $u \ge |a|$, then both numbers are $a$, and nothing changes. So the formula holds for all $u$. For $u = |a|$ it is $A(a)$.
 :::
 
-The induction variable $u$ counts digits. We use ordinary induction only up to $|a|$, a very small part of what $\mathsf{T}^i_2$ offers.
+The induction variable $u$ counts digits. We need ordinary induction only up to $|a|$, so we use only a small part of $\mathsf{T}^i_2$.
 
 ## One more quantifier pays for the long way
 
@@ -128,6 +128,6 @@ Compare this with the ladder of $\mathsf{I}\Sigma_n$ in Chapter 8. There we coul
 ::: check chk:barm-theories
 
 1. Through which numbers does polynomial induction go on its way to 100?
-2. Why is $B(x)$ in @ex:barm-square-root a conjunction, and not $A(x)$ alone?
+2. Why is $B(x)$ in @ex:barm-square-root a conjunction, and not only $A(x)$?
 3. In the proof of @thm:barm-t-in-s, why does $C$ need a universal quantifier over the start $x$?
 :::
