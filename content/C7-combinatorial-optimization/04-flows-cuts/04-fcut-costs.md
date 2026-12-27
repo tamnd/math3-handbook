@@ -33,7 +33,7 @@ Let $a$ be an arc from $v$ to $w$ with the cost 2, and $a'$ an arc from $w$ to $
 
 ## The difference of two flows
 
-The first question has the answer yes. All improvements are made of cycles.
+All improvements are made of cycles.
 
 ::: lemma lem:fcut-difference (Difference of two flows) {lean="none: Mathlib has no network flows; checked by the Go tests"}
 Let $f$ and $f'$ be feasible flows. Then there are at most $m$ cycles $C_1, \dots, C_r$ in $D_f$ and positive amounts $x_1, \dots, x_r$, so that $f$ becomes $f'$ if we send $x_i$ units around $C_i$ for each $i$. No arc is used by one cycle forward and by another one in reverse. If $f'(a) > f(a)$, some $C_i$ contains $a$, and if $f'(a) < f(a)$, some $C_i$ contains $\bar a$. Moreover
@@ -79,7 +79,7 @@ The second plan sends 3 from P to X, 1 from P to Y, 1 from P to Z, 1 from Q to Y
 
 The route QX has a loss of 4, and it carries nothing. The route QZ has a profit of 2, and it is full with 3 tons. All other routes have the reduced cost 0. So 22 is the smallest cost, and five numbers prove it.
 
-The profit has a meaning of its own. If the truck on QZ could carry a fourth ton, the cost would fall by 2. With the capacity 4 the best plan sends 3 and 2 tons from P to X and Y and 4 tons from Q to Z, and it costs $6 + 6 + 8 = 20$. One more ton of capacity is worth 2.
+The profit has a meaning of its own. If the truck on QZ could carry a fourth ton, the cost would fall by 2. With the capacity 4 the best plan sends 3 and 2 tons from P to X and Y and 4 tons from Q to Z, and it costs $6 + 6 + 8 = 20$.
 :::
 
 ::: pitfall pit:fcut-price-signs (Which way does the price go up?)

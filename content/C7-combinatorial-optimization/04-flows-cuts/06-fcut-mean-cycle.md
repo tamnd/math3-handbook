@@ -4,7 +4,7 @@ title: A strongly polynomial algorithm
 
 By @thm:fcut-optimality a flow is cheapest exactly when its residual network has no negative cycle. So here is an algorithm in one line: *while there is a negative cycle, send as much as possible around it.* Each round makes the flow cheaper. For integral data it stops. But how many rounds does it need?
 
-That depends on the cycles. Add to the network of @fig:flw-slow an arc from $t$ to $s$ of cost $-1$ and capacity $2C$, and give the cost 0 to all other arcs. A bad choice of cycles needs $2C$ rounds, as in D12. Goldberg and Tarjan found that one good rule is enough: *take a cycle whose mean cost is smallest.*
+Add to the network of @fig:flw-slow an arc from $t$ to $s$ of cost $-1$ and capacity $2C$, and give the cost 0 to all other arcs. A bad choice of cycles needs $2C$ rounds, as in D12. Goldberg and Tarjan found that one good rule is enough: *take a cycle whose mean cost is smallest.*
 
 ## Two rounds by hand
 
@@ -55,7 +55,7 @@ Two facts follow at once.
 - *Negative costs are welcome.* The algorithm does not ask for a feasible potential at the start, as @alg:fcut-successive does. It finds one at the end.
 
 ::: pitfall pit:fcut-cheapest-cycle (The smallest mean is not the smallest cost)
-The cycle with the smallest cost is a natural choice too. But to find it is NP-hard: if all costs are $-1$, it is a longest cycle. The smallest mean is easy to find, and it is the right measure for the proof. In step 1 all arcs of the cycle are equally far from the bound.
+The cycle with the smallest cost is a natural choice too. But to find it is NP-hard: if all costs are $-1$, it is a longest cycle. The smallest mean is easy to find, and it is the right measure for the proof.
 :::
 
 ::: check chk:fcut-mean-cycle

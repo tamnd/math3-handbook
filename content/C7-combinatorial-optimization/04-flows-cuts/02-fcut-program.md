@@ -89,7 +89,7 @@ A flow of value 4 has the amounts $sa$ 3, $sb$ 1, $ac$ 2, $ad$ 1, $bc$ 2, $cd$ 1
 Left: a flow of value 4. The number on an arc is its flow. Right: the same flow as a sum of one cycle, drawn dotted, with the amount 1, and three paths. The thick solid path $s, a, c, t$ has the amount 2. The thin solid path $s, a, d, t$ and the dashed path $s, b, c, t$ have the amount 1 each.
 :::
 
-A cycle in the flow moves goods around in a circle, and if costs are positive, we can delete it and save money. In @sec:fcut-costs we use the theorem for the *difference* of two flows.
+In @sec:fcut-costs we use the theorem for the *difference* of two flows.
 
 ::: check chk:fcut-program
 1. Change the height of $b$ in the example to $0.4$, and leave the others. What is the value of the fractional cut, and which cuts does it contain?

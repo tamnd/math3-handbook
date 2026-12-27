@@ -30,7 +30,7 @@ There are 28 pairs of towns. Here is $\lambda$ for all of them.
 | F | | | | | | 5 | 3 |
 | G | | | | | | | 3 |
 
-Check one entry by hand. The roads at H carry $3 + 5 + 3 = 11$, and the roads at B carry $2 + 1 + 5 + 5 = 13$. So $\lambda(B, H) \le 11$. And 11 trucks can go from B to H: 5 on the direct road, 3 over E, 2 over A, and one over C and A. The last one shares the road AC with nobody, and the road AH carries $2 + 1 = 3$ trucks.
+Check one entry by hand. The roads at H carry $3 + 5 + 3 = 11$, and the roads at B carry $2 + 1 + 5 + 5 = 13$. So $\lambda(B, H) \le 11$. And 11 trucks can go from B to H: 5 on the direct road, 3 over E, 2 over A, and one over C and A. The road AH carries $2 + 1 = 3$ trucks.
 
 The table has 28 entries but only seven different numbers: 3, 4, 5, 6, 7, 9 and 11. The number 3 appears 15 times. Is this an accident of the map? Look at three towns, for example A, B and D. The numbers are $\lambda(A, B) = 7$ and $\lambda(A, D) = \lambda(B, D) = 3$. In each triple the two smallest numbers are equal. Here is the reason. A group that contains exactly one of $x$ and $z$ also contains exactly one of $x$ and $y$, or exactly one of $y$ and $z$, wherever the town $y$ is. So
 $$ \lambda(x, z) \ge \min(\lambda(x, y), \lambda(y, z)) . $$ {#eq:fcut-ultra}
@@ -48,7 +48,7 @@ So $\lambda(x, y)$ is exactly the smallest weight on the path. A tree on eight t
 One such tree has the edges AB 7, AC 6, CD 3, BE 9, DG 4, FG 5 and BH 11. Read off $\lambda(E, F)$: the path is E, B, A, C, D, G, F with the numbers 9, 7, 6, 3, 4, 5, and the smallest is 3. The tree shows still more. Remove the edge CD from it. The two parts are $\{A, B, C, E, H\}$ and $\{D, F, G\}$, and the second one is the group in @fig:fcut-opening. In @sec:fcut-gomory-hu we shall see that this is no accident either, and @fig:fcut-tree shows the tree.
 
 ::: pitfall pit:fcut-weak-town (Roads at a town do not tell its connections)
-The roads at A carry 9 trucks and the roads at G carry 7. But $\lambda(A, G) = 3$. The capacity of the roads at $x$ and at $y$ gives an upper bound for $\lambda(x, y)$ and nothing more. The narrow place can be far away from both.
+The roads at A carry 9 trucks and the roads at G carry 7. But $\lambda(A, G) = 3$. The capacity of the roads at $x$ and at $y$ gives an upper bound for $\lambda(x, y)$ and nothing more.
 :::
 
 ## What this chapter asks
@@ -58,7 +58,7 @@ The table raises four questions, and each has its place in this chapter.
 1. *One pair.* D12 found the largest flow with augmenting paths. Is there a method that does not look for paths at all? This is @sec:fcut-push-relabel.
 2. *Costs.* Two plans can move the same number of trucks, and one can be cheaper. Which one is the cheapest, and what is its certificate? This is @sec:fcut-costs, and the two sections after it give the algorithms.
 3. *All pairs.* The tree above came from all 28 numbers. Can we find it with seven flow computations? This is @sec:fcut-gomory-hu.
-4. *No pair at all.* The smallest number in the table is 3. It is the capacity of the weakest group of all, with no source and no sink given. There are $2^7 - 1 = 127$ ways to split eight towns into two nonempty groups. Is there a direct way to the best one? This is @sec:fcut-global.
+4. *No pair at all.* The smallest number in the table is 3. It is the capacity of the weakest group of all. There are $2^7 - 1 = 127$ ways to split eight towns into two nonempty groups. Is there a direct way to the best one? This is @sec:fcut-global.
 
 ::: check chk:fcut-opening
 1. Find a group that proves $\lambda(A, B) \le 7$. Which roads leave it?

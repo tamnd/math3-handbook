@@ -27,11 +27,11 @@ How do the bounds compare with real runs? We count how often a program looks at 
 | grid | 198 | 277203 | 1493563 | 1607523 | 122957 |
 | grid | 402 | 933259 | 3992700 | 4155252 | 256831 |
 
-Three things can be seen. All numbers are far below $n^2 m$. Without the rule for gaps, push and relabel loses to Dinitz everywhere, although its bound for the highest vertex is better. The water that cannot reach $t$ climbs step by step to the height $n$. With the rule for gaps it wins on the grids, and on random networks the two are about equal. *A bound for the worst case does not say which program is faster on your data.* The search for the highest vertex is not counted. With one list for each height it is cheap.
+All numbers are far below $n^2 m$. Without the rule for gaps, push and relabel loses to Dinitz everywhere, although its bound for the highest vertex is better. The water that cannot reach $t$ climbs step by step to the height $n$. With the rule for gaps it wins on the grids, and on random networks the two are about equal. *A bound for the worst case does not say which program is faster on your data.* The search for the highest vertex is not counted.
 
 ## A tree and many runs
 
-The program for the tree of cuts makes seven flows for the map and returns the tree of @ex:fcut-seven-steps. On 100 random graphs with up to nine vertices the tests compare each pair and each edge of the tree with the list of all cuts.
+On 100 random graphs with up to nine vertices the tests compare each pair and each edge of the tree of cuts with the list of all cuts.
 
 For the contraction we made 100000 runs on the map. The best cut around D, F, G came out 27518 times, that is in $27.5$ percent of the runs. The bound of @thm:fcut-karger is $1/28$, or $3.6$ percent. On the cycle with eight vertices the bound is exact by @ex:fcut-cycle-cuts. There one fixed cut came out 3519 times, and $100000/28$ is about 3571.
 

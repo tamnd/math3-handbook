@@ -50,9 +50,9 @@ Let $p \in U$ and $q \notin U$, so $q \notin W$. Then $U \cup W$ contains $p$ an
 A **Gomory-Hu tree** of $G$ is a tree $T$ with the vertex set $V$ and with this property. For each edge $xy$ of $T$, the two parts of $T$ without $xy$ are the two sides of a smallest cut between $x$ and $y$ in $G$. The *label* of $xy$ is the capacity $\lambda(x, y)$ of this cut.
 :::
 
-The edges of $T$ need not be edges of $G$. Let $x$ and $y$ be any two vertices. *Then $\lambda(x, y)$ is the smallest label on the path from $x$ to $y$ in $T$, and the edge with this label shows a smallest cut between $x$ and $y$.* By @eq:fcut-ultra, $\lambda(x, y)$ is at least the smallest label on the path. Each edge of the path separates $x$ from $y$ in $T$, so its cut separates them in $G$, and $\lambda(x, y)$ is at most its label.
+Let $x$ and $y$ be any two vertices. *Then $\lambda(x, y)$ is the smallest label on the path from $x$ to $y$ in $T$, and the edge with this label shows a smallest cut between $x$ and $y$.* By @eq:fcut-ultra, $\lambda(x, y)$ is at least the smallest label on the path. Each edge of the path separates $x$ from $y$ in $T$, so its cut separates them in $G$, and $\lambda(x, y)$ is at most its label.
 
-On the map the tree is the one of @sec:fcut-opening. @fig:fcut-tree shows it with its seven cuts.
+On the map the tree is the one of @sec:fcut-opening. @fig:fcut-tree shows it.
 
 ::: figure fig:fcut-tree {fig=c7-fcut-tree width=0.85}
 The Gomory-Hu tree of the map. The towns are at their places, and the thick lines are the edges of the tree with their labels. The thin gray lines are the other roads. On this map each edge of the tree is a road, but that is not necessary. The dashed curves are the cuts of the edges CD with 3, AC with 6 and AB with 7.

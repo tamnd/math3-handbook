@@ -10,7 +10,7 @@ The map with capacities. The number on a road is the number of trucks per minute
 
 A flow and a cut are two sides of one linear program. D12 showed how to find them. This chapter asks for more: faster algorithms, flows of the smallest cost, and the smallest cuts between all pairs of towns at once. Each answer comes with a certificate that a separate program can check.
 
-Section 4.1 finds the smallest cuts of the map by hand, and sees that a tree can store them. Section 4.2 writes the flow as a linear program, reads its dual as a cut with fractions, and splits a flow into paths and cycles. Section 4.3 gives the algorithm of push and relabel, which works without paths. Section 4.4 adds costs and finds the prices that prove a flow to be cheapest. Sections 4.5 and 4.6 give two algorithms for such flows. The first one uses shortest paths, and the second one uses cycles with the smallest mean. Section 4.7 builds the tree of all smallest cuts. Section 4.8 finds the smallest cut of all, once without any flow and once with random choices. Section 4.9 counts the steps of the programs.
+Sections 4.2 and 4.3 treat the largest flow, Sections 4.4 to 4.6 flows with costs, and Sections 4.7 and 4.8 the smallest cuts of a whole network. Section 4.9 counts the steps of the programs.
 
 ## Goals
 

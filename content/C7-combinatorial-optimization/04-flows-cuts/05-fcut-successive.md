@@ -17,7 +17,7 @@ You want to send 4 units from $s$ to $t$, as cheaply as possible. The first unit
 
 *Round 3.* The only way is $s, b, a, t$. It goes backward along $ab$, and costs $3 - 1 + 4 = 6$. It takes 1 unit away from $ab$ and sends it along $at$.
 
-The total is $2 \cdot 3 + 1 \cdot 4 + 1 \cdot 6 = 16$. @fig:fcut-successive shows the rounds. The costs of the paths grow: 3, 4, 6. This is no accident, as we shall see. The reverse arc from $b$ to $a$ has the cost $-1$. So the algorithm of Dijkstra cannot run on $D_f$ as it is. The potentials of Chapter 3 repair this.
+The total is $2 \cdot 3 + 1 \cdot 4 + 1 \cdot 6 = 16$. @fig:fcut-successive shows the rounds. The costs of the paths grow: 3, 4, 6. The reverse arc from $b$ to $a$ has the cost $-1$. So the algorithm of Dijkstra cannot run on $D_f$ as it is. The potentials of Chapter 3 repair this.
 
 ::: figure fig:fcut-successive {fig=c7-fcut-successive width=0.95}
 The three rounds. The number at a vertex is its potential after the round, and the thick arcs are the path of the round. An arc with two numbers shows its flow after the round and its cost. Arcs without flow are dashed. In the third round the path goes backward along the arc $ab$. The potential of $t$ is the cost of the path: 3, 4 and 6.
@@ -52,7 +52,7 @@ By @eq:spst-telescope, $c(P) = \pi'(t) - \pi'(s)$. The value $\pi(s)$ never chan
 If $d(t) = \infty$, then $D_f$ has no path from $s$ to $t$, and $f$ is a largest flow by @thm:flw-max-flow-min-cut. So no flow of value $k$ exists. For integral data all amounts are integers, so each round adds at least 1 to the value.
 :::
 
-The theorem says more than we asked for. *One run gives a cheapest flow for each value on the way.* Let $\gamma(k)$ be the smallest cost of a flow of value $k$. The function $\gamma$ is linear during a round, with the slope $c(P)$, and the slopes never fall. So $\gamma$ is convex: each further truck is at least as expensive as the one before.
+*One run gives a cheapest flow for each value on the way.* Let $\gamma(k)$ be the smallest cost of a flow of value $k$. The function $\gamma$ is linear during a round, with the slope $c(P)$, and the slopes never fall. So $\gamma$ is convex: each further truck is at least as expensive as the one before.
 
 Here is one round in Go. The function `dijkstra` returns the distances for the reduced costs and the last arc on the way to each vertex.
 
@@ -75,7 +75,7 @@ value -= x
 ```
 
 ::: pitfall pit:fcut-many-rounds (The number of rounds)
-The bound of $k$ rounds is not polynomial, since $k$ has only about $\log_2 k$ digits. Take the network of @fig:flw-slow with all costs 0. All paths are shortest then. If the ties are broken badly, the algorithm needs $2C$ rounds for the capacities $C$ and 1. For real capacities it need not stop at all with bad ties. When the value is small, as in the next example, the bound is excellent.
+The bound of $k$ rounds is not polynomial, since $k$ has only about $\log_2 k$ digits. Take the network of @fig:flw-slow with all costs 0. All paths are shortest then. If the ties are broken badly, the algorithm needs $2C$ rounds for the capacities $C$ and 1. For real capacities it need not stop at all with bad ties.
 :::
 
 ## Assignments

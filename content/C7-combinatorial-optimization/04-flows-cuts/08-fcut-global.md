@@ -12,7 +12,7 @@ So $\lambda(G)$ is the smallest $\lambda(x, y)$ over all pairs, and the smallest
 
 ## Always the vertex with the strongest connection
 
-Start on the map with the set $\{A\}$. Add again and again the town with the largest capacity of roads to the set. From A the roads go to B with 2, to C with 4 and to H with 3, so add C. Now B has $2 + 1 = 3$ and H has 3; take B first. Continue by hand to the end. You get the order A, C, B, H, E, D, G, F. When the last town F comes, all other towns are in the set, and the capacity to them is $1 + 4 = 5$.
+Start on the map with the set $\{A\}$. Add again and again the town with the largest capacity of roads to the set. From A the roads go to B with 2, to C with 4 and to H with 3, so add C. Now B has $2 + 1 = 3$ and H has 3; take B first. In the end you get the order A, C, B, H, E, D, G, F. When the last town F comes, all other towns are in the set, and the capacity to them is $1 + 4 = 5$.
 
 From the table in @sec:fcut-opening, $\lambda(G, F) = 5$. So the last town has the smallest cut between itself and the second to last. This is always true. Call an order $v_1, \dots, v_n$ of the vertices an *order of largest adjacency* if for $i \ge 2$ the vertex $v_i$ has the largest capacity $u(A_{i-1}, v)$ among all $v \notin A_{i-1}$. Here $A_i = \{v_1, \dots, v_i\}$, and $u(X, v)$ is the capacity of all edges between $v$ and the set $X$.
 
@@ -52,7 +52,7 @@ On the map the program starts each order at A. A vertex that stands for some tow
 | A, BDEFGH, C | C | 7 |
 | A, BCDEFGH | all but A | 9 |
 
-The smallest is 3, for the group of @fig:fcut-opening. Nobody had to name A and F. This is one order in Go.
+The smallest is 3, for the group of @fig:fcut-opening. This is one order in Go.
 
 ```go file=examples/C7/flows/global.go region=stoer-wagner
 order := []int{alive[0]}
@@ -81,7 +81,7 @@ With a heap that can raise a value in constant time on average, all orders toget
 
 ## Contract at random
 
-Choose an edge at random and contract it. Repeat until two vertices are left. They stand for two groups of towns. Return this cut. Why should this find a small cut? A small cut has few edges, so they are seldom chosen. On the map the total capacity is 33. Choose a road with a probability proportional to its capacity. Then the first step destroys the cut around D, F, G with the probability $3/33$ only.
+Choose an edge at random and contract it. Repeat until two vertices are left. They stand for two groups of towns. Return this cut. A small cut has few edges, so they are seldom chosen. On the map the total capacity is 33. Choose a road with a probability proportional to its capacity. Then the first step destroys the cut around D, F, G with the probability $3/33$ only.
 
 ::: algorithm alg:fcut-contraction (Random contraction) {lean="none: checked by the Go tests"}
 Input: a connected graph with $n \ge 2$ vertices and finite capacities $u > 0$. This is the **random contraction algorithm**.
@@ -108,15 +108,13 @@ $$ \prod_{i=3}^{n} \Bigl(1 - \frac{2}{i}\Bigr) = \prod_{i=3}^{n} \frac{i-2}{i} =
 A run returns one cut only. So the events that it returns the first, the second, and so on of the global minimum cuts exclude each other, and their probabilities have at most the sum 1. So there are at most $n(n-1)/2$ of these cuts.
 :::
 
-The second part has nothing random in it, but a random algorithm is its proof.
-
 ::: example ex:fcut-cycle-cuts (The cycle has the most)
 Take the cycle with $n \ge 3$ vertices and all capacities 1. A cut contains an even number of edges of the cycle, and at least two, so $\lambda = 2$. Any two edges form one cut: without them the cycle falls into two paths. So there are exactly $n(n-1)/2$ global minimum cuts, and the bound of @thm:fcut-karger cannot be improved. A run returns each of them with a probability of at least $2/(n(n-1))$, and the sum is at most 1. So each probability is exactly $2/(n(n-1))$.
 :::
 
 Repeat the run with new random choices, and keep the best cut. After $r$ runs the probability that all have missed a fixed global minimum cut is at most
 $$ \Bigl(1 - \frac{2}{n(n-1)}\Bigr)^r \le e^{-2r/(n(n-1))} . $$
-So $r \ge \frac{n(n-1)}{2} \ln \frac1\delta$ runs make it at most $\delta$. On the map $n(n-1)/2 = 28$, and 194 runs give an error of at most $0.001$. This holds for each input, because the algorithm makes the random choices.
+So $r \ge \frac{n(n-1)}{2} \ln \frac1\delta$ runs make it at most $\delta$. On the map $n(n-1)/2 = 28$, and 194 runs give an error of at most $0.001$.
 
 In the program one run takes $O(nm)$ steps, so all runs together are slower than Stoer and Wagner. But the danger comes near the end of a run, and Karger and Stein repeat only the end. They find a global minimum cut with high probability in $O(n^2 \log^3 n)$ steps [@kargerstein1996]. We state this without a proof.
 
