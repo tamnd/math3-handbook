@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.63pt" height="193.24pt" viewBox="0 0 375.63 193.24">
 <!-- figure g17-wmet-balls from figs/G17/g17-wmet-balls.py, function balls; fig:wmet-balls -->
-<metadata id="m3-figure">{"name": "g17-wmet-balls", "source": "figs/G17/g17-wmet-balls.py", "function": "balls", "labels": ["fig:wmet-balls"], "sha256": "566b42f96add8a425e4a0d18aedb2d836734cd347d7294b6cd081b8486e2145d", "alt": "Two panels of dots joined by lines. On the left, a square grid cut to a diamond with 25 dots. On the right, a cross whose four arms branch into smaller crosses twice, with 53 dots. In both the middle dot is large, and the dots get lighter with the distance from it."}</metadata>
+<metadata id="m3-figure">{"name": "g17-wmet-balls", "source": "figs/G17/g17-wmet-balls.py", "function": "balls", "labels": ["fig:wmet-balls"], "sha256": "566b42f96add8a425e4a0d18aedb2d836734cd347d7294b6cd081b8486e2145d", "alt": "Hai phần gồm các chấm được nối bằng các đường. Bên trái là một lưới ô vuông cắt thành hình thoi với 25 chấm. Bên phải là một hình chữ thập có bốn nhánh chia tiếp hai lần thành các hình chữ thập nhỏ hơn, với 53 chấm. Trong cả hai phần, chấm ở giữa lớn, và các chấm nhạt dần theo khoảng cách từ nó."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

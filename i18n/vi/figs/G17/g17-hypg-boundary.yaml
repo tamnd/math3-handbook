@@ -1,3 +1,5 @@
 # The labels of figs/G17/g17-hypg-boundary.py in Vietnamese.
 '(a)~the tree and a ray': '(a)~cây và một tia'
 '(b)~words with $1$ to $4$ letters': '(b)~các từ có $1$ đến $4$ chữ cái'
+alt:
+  g17-hypg-boundary: 'Bên trái: một cây trong một đường tròn. Bốn cạnh rời đỉnh giữa 1 và kết thúc tại a, b và các nghịch đảo của chúng, ba cạnh nữa rời mỗi đỉnh này, và cứ như thế cho đến đường tròn, được vẽ thành nhiều cung ngắn. Một đường tô màu dẫn từ 1 đến một điểm của đường tròn. Bên phải: bốn hàng khoảng. Hàng thứ nhất có 4 khoảng, và trong mỗi hàng tiếp theo có ba khoảng ngắn hơn nằm dưới mỗi khoảng. Trong mỗi hàng có một khoảng được tô màu, khoảng này nằm dưới khoảng kia.'

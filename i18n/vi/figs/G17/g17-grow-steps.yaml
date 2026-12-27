@@ -9,3 +9,5 @@
 "growth of a kernel": "tăng trưởng của $K$"
 "solvable groups": "nhóm giải được"
 "induction: the claim for $d - 1$": "quy nạp: khẳng định cho $d - 1$"
+alt:
+  g17-grow-steps: 'Hai hàng hộp. Hàng dưới ghi: tăng trưởng của G không quá C n mũ d; G tác động lên V có số chiều hữu hạn và khác 0; một nhóm con G'' có chỉ số hữu hạn có ánh xạ toàn ánh lên Z; hạt nhân K có bậc d - 1; G là nhóm lũy linh ảo. Hàng trên có hàm điều hòa, nhóm unita, tăng trưởng của một hạt nhân và nhóm giải được, với các mũi tên đến các bước giữa các hộp dưới. Một mũi tên nét đứt quay lại từ hạt nhân đến hộp đầu tiên.'

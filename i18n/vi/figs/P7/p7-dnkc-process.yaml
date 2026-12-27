@@ -1,0 +1,4 @@
+# Labels and alt text of figs/P7/p7-dnkc-process.py in Vietnamese.
+'(d)~Brownian bridge': '(d)~cầu Brown'
+alt:
+  p7-dnkc-process: "Bốn quỹ đạo bắt đầu và kết thúc tại 0, với cùng một thang đo theo chiều dọc. Với 10 giá trị, quỹ đạo có các đoạn thẳng đi xuống và các bước nhảy lớn; với 100 giá trị, các bước nhảy nhỏ hơn; và với 1000 giá trị, quỹ đạo trông gồ ghề như quỹ đạo của cầu Brown bên cạnh."

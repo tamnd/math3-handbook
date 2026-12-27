@@ -1,14 +1,14 @@
 ---
 title: Ghi chú
 source: content/P6-stochastic-calculus/06-martingale-problem/notes.md
-source_hash: "ba9381f5"
+source_hash: "16e72381"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Skorokhod dựng nghiệm của các phương trình ngẫu nhiên có hệ số liên tục như giới hạn theo phân phối của các xấp xỉ, và biểu diễn các giới hạn trên cùng một không gian xác suất [@skorokhod1961], [@skorokhod1965]. Đây là phương pháp của Mục 6.5. Tanaka nghiên cứu giá trị tuyệt đối của chuyển động Brown qua thời gian địa phương của nó [@tanaka1963], và phương trình có hệ số là dấu của nghiệm bắt nguồn từ công trình này. Stroock và Varadhan đặt ra bài toán martingale cho một toán tử cấp hai và chứng minh rằng nó đặt chỉnh khi $a$ liên tục, eliptic đều và $b$ bị chặn [@stroockvaradhan1969]; cuốn sách của họ phát triển lý thuyết này, cùng với tính Markov mạnh [@stroockvaradhan1979]. Yamada và Watanabe chứng minh tính duy nhất theo quỹ đạo trong trường hợp một chiều dưới một điều kiện về môđun, và chỉ ra rằng sự tồn tại nghiệm yếu cùng với tính duy nhất theo quỹ đạo cho một nghiệm mạnh [@yamadawatanabe1971]. Zvonkin khử một độ trôi bị chặn và đo được bằng một phép đổi biến không gian [@zvonkin1974]. Engelbert và Schmidt tìm ra các điều kiện chính xác cho sự tồn tại nghiệm yếu và tính duy nhất theo phân phối của $dX_t = \sigma(X_t) \, dB_t$ [@engelbertschmidt1985].
+Skorokhod dựng nghiệm của các phương trình ngẫu nhiên có hệ số liên tục như giới hạn theo phân phối của các xấp xỉ, và biểu diễn các giới hạn trên cùng một không gian xác suất [@skorokhod1961], [@skorokhod1965]. Đây là phương pháp của Mục 6.5. Tanaka nghiên cứu giá trị tuyệt đối của chuyển động Brown qua thời gian địa phương của nó [@tanaka1963], và phương trình có hệ số là dấu của nghiệm bắt nguồn từ công trình này. Stroock và Varadhan đặt ra bài toán martingale cho một toán tử cấp hai và chứng minh rằng nó đặt chỉnh khi $a$ liên tục, eliptic đều và $b$ bị chặn [@stroockvaradhan1969]. Cuốn sách của họ phát triển lý thuyết này, cùng với tính Markov mạnh [@stroockvaradhan1979]. Yamada và Watanabe chứng minh tính duy nhất theo quỹ đạo trong trường hợp một chiều dưới một điều kiện về môđun, và chỉ ra rằng sự tồn tại nghiệm yếu cùng với tính duy nhất theo quỹ đạo cho một nghiệm mạnh [@yamadawatanabe1971]. Zvonkin khử một độ trôi bị chặn và đo được bằng một phép đổi biến không gian [@zvonkin1974]. Engelbert và Schmidt tìm ra các điều kiện chính xác cho sự tồn tại nghiệm yếu và tính duy nhất theo phân phối của $dX_t = \sigma(X_t) \, dB_t$ [@engelbertschmidt1985].
 
 ## Đi tiếp từ đây
 

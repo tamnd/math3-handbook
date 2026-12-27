@@ -84,7 +84,7 @@ vì $(2k)! = (2 \cdot 4 \cdots 2k) \cdot (1 \cdot 3 \cdots (2k - 1)) = 2^k k! \,
 ::: solution exr:itof-exp-bounded
 1. $Z_t = \exp(\int_0^t H \, dB - \frac12 \int_0^t H^2 \, ds)$, nên
 $$ Z_t^2 = \exp \Bigl( \int_0^t 2H \, dB - \frac12 \int_0^t 4H^2 \, ds \Bigr) \exp \Bigl( \int_0^t H^2 \, ds \Bigr) = \mathcal{E}(2 H \cdot B)_t \, e^{\int_0^t H_s^2 \, ds} \le e^{c^2 t} \, \mathcal{E}(2 H \cdot B)_t . $$
-Quá trình $\mathcal{E}(2 H \cdot B)$ là một martingale địa phương liên tục dương theo @thm:itof-exponential, do đó là một siêu martingale (@prop:qvs-supermartingale) có trung bình không quá $1$. Vậy $\mathbb{E} Z_t^2 \le e^{c^2 t}$.
+Quá trình $\mathcal{E}(2 H \cdot B)$ là một martingale địa phương liên tục dương theo @thm:itof-exponential, do đó là một martingale trên (@prop:qvs-supermartingale) có trung bình không quá $1$. Vậy $\mathbb{E} Z_t^2 \le e^{c^2 t}$.
 2. Theo @thm:itof-exponential, $Z = 1 + \int Z H \, dB$. Theo phần 1 và định lý Fubini, $\mathbb{E} \int_0^t Z_s^2 H_s^2 \, ds \le c^2 \int_0^t e^{c^2 s} \, ds < \infty$, nên $ZH$ thuộc $L^2$ trên $[0, t]$, và tích phân là một martingale trên $[0, t]$ theo @cor:itoi-isometry. Vì $t$ tùy ý, $Z$ là một martingale.
 :::
 

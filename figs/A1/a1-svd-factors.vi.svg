@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.56pt" height="212.47pt" viewBox="0 0 258.56 212.47">
 <!-- figure a1-svd-factors from figs/A1/a1-svd-factors.py, function factors; fig:svd-factors -->
-<metadata id="m3-figure">{"name": "a1-svd-factors", "source": "figs/A1/a1-svd-factors.py", "function": "factors", "labels": ["fig:svd-factors"], "sha256": "be3baff8ed924128c0dbb363f6603526d04b5561ee50cb3d159858170afb3d14", "alt": "Three rows of block pictures A = U Sigma V transpose: a tall, a square and a wide matrix. In U the first r columns are dark, in V transpose the first r rows are dark, and Sigma has r dark cells on its diagonal."}</metadata>
+<metadata id="m3-figure">{"name": "a1-svd-factors", "source": "figs/A1/a1-svd-factors.py", "function": "factors", "labels": ["fig:svd-factors"], "sha256": "be3baff8ed924128c0dbb363f6603526d04b5561ee50cb3d159858170afb3d14", "alt": "Ba hàng hình khối của A = U Sigma V chuyển vị: một ma trận cao, một ma trận vuông và một ma trận rộng. Trong U, r cột đầu có màu đậm, trong V chuyển vị, r hàng đầu có màu đậm, và Sigma có r ô đậm trên đường chéo của nó."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

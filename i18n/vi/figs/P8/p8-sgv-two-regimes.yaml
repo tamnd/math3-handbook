@@ -3,3 +3,5 @@
 'Gaussian': 'Gauss'
 'bound': 'cận'
 '(b)~the tail $\mathbb{P}(Y \ge 100 + t)$': '(b)~đuôi $\mathbb{P}(Y \ge 100 + t)$'
+alt:
+  p8-sgv-two-regimes: 'Hai phần. (a) Một parabol chuyển thành một đường thẳng tại t = 2; phần còn lại của parabol và của đường thẳng được vẽ nét đứt. (b) Trên thang lôgarit, các chấm của đuôi khi bình phương rời khỏi đuôi Gauss nét đứt và giảm chậm hơn; cận nét liền nằm phía trên chúng.'

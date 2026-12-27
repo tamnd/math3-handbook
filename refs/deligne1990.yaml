@@ -1,0 +1,14 @@
+key: deligne1990
+type: incollection
+authors: [Pierre Deligne]
+title: Catégories tannakiennes
+booktitle: The Grothendieck Festschrift, Volume II
+publisher: Birkhäuser
+series: Progress in Mathematics 87
+year: 1990
+pages: 111-195
+doi: 10.1007/978-0-8176-4575-5_3
+isbn: 978-0-8176-4567-0
+url: https://publications.ias.edu/sites/default/files/60_categoriestanna.pdf
+open: true
+note: In French. Tannakian categories over a field are the representations of affine gerbes, and Theorem 7.1 gives the criterion with exterior powers in characteristic 0. The identifiers are those of the reprint in Modern Birkhäuser Classics.

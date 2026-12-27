@@ -1,7 +1,7 @@
 ---
 title: Ví dụ Tanaka
 source: content/P6-stochastic-calculus/06-martingale-problem/08-wsol-tanaka.md
-source_hash: "5f6ab2be"
+source_hash: "dfe037e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,7 @@ Ta trở lại phương trình của Mục 6.1 với các công cụ của chư�
 
 ::: proposition prop:wsol-tanaka (Phương trình Tanaka)
 Với phương trình $dX_t = \operatorname{sgn}(X_t) \, dB_t$ có $X_0 = 0$ của @eq:wsol-tanaka:
+
 1. có một nghiệm yếu;
 2. có tính duy nhất theo phân phối, và mọi nghiệm đều là chuyển động Brown;
 3. nếu $(X, B)$ là một nghiệm thì $(-X, B)$ cũng là một nghiệm, và không có tính duy nhất theo quỹ đạo.
@@ -31,7 +32,7 @@ Vậy tính duy nhất theo phân phối không kéo theo tính duy nhất theo 
 (a) Quỹ đạo $X$ của @ex:wsol-tanaka-path (nét liền) và ảnh phản xạ $-X$ của nó (nét đứt). (b) Các tổng trái của $\operatorname{sgn}(X) \, dX$ (nét liền) và của $\operatorname{sgn}(-X) \, d(-X)$ (nét đứt). Chúng chỉ khác nhau do bước đầu tiên, với độ lệch $2 X_h = 0.0474$. Trong giới hạn, cả hai nghiệm có cùng một chuyển động Brown $B$.
 :::
 
-Bước dùng đặc trưng Lévy trong Phần 1 có thể được kiểm tra trên các mẫu. Với bộ sinh của `examples/P6/weaksolutions` và hạt giống $61$, $20000$ quỹ đạo của $X$ với $500$ bước trên $[0, 1]$ cho các giá trị của $B_1$ có trung bình $-0.0041$ (sai số chuẩn $0.0071$) và phương sai $1.0003$ (sai số chuẩn $0.0100$). Tỉ lệ có $B_1 \le 1$ là $0.8444$, so với $\Phi(1) = 0.8413$. Cả ba đều phù hợp với phân phối $N(0, 1)$ của một chuyển động Brown tại thời điểm $1$. Vì các dấu được lấy ở đầu mút trái của mỗi bước, $B_1$ trên lưới có phân phối đúng bằng $N(0, 1)$, nên phép thử này kiểm tra mã chương trình nhiều hơn là kiểm tra định lý.
+Bước dùng đặc trưng Lévy trong Phần 1 có thể được kiểm tra trên các mẫu. Với bộ sinh của `examples/P6/weaksolutions` và hạt giống $61$, ta rút $20000$ quỹ đạo của $X$ với $500$ bước trên $[0, 1]$. Các giá trị của $B_1$ có trung bình $-0.0041$ (sai số chuẩn $0.0071$) và phương sai $1.0003$ (sai số chuẩn $0.0100$). Tỉ lệ có $B_1 \le 1$ là $0.8444$, so với $\Phi(1) = 0.8413$. Cả ba đều phù hợp với phân phối $N(0, 1)$ của một chuyển động Brown tại thời điểm $1$. Vì các dấu được lấy ở đầu mút trái của mỗi bước, $B_1$ trên lưới có phân phối đúng bằng $N(0, 1)$, nên phép thử này kiểm tra mã chương trình nhiều hơn là kiểm tra định lý.
 
 Phần 3 cho thấy $B$ không phân biệt được $X$ với $-X$. Một điều mạnh hơn cũng đúng. Trong Mục 9.7, công thức Tanaka cho $\lvert X \rvert$ viết $B$ thành một hàm của quỹ đạo $\lvert X \rvert$. Khi đó bộ lọc của $B$ nằm trong bộ lọc của $\lvert X \rvert$, và dấu của $X$ không thể là một hàm của $B$. Vậy không nghiệm nào của @eq:wsol-tanaka, trên bất kỳ không gian nào, thích nghi với bộ lọc đầy đủ hóa của $B$. Engelbert và Schmidt đã xác định những phương trình một chiều $dX_t = \sigma(X_t) \, dB_t$ nào có nghiệm yếu và những phương trình nào có phân phối duy nhất, theo các không điểm của $\sigma$ và tính khả tích địa phương của $\sigma^{-2}$ [@engelbertschmidt1985]. Phương trình Tanaka là trường hợp đơn giản nhất trong đó có một nghiệm, duy nhất theo phân phối, nhưng nghiệm này không phải là một hàm của $B$.
 

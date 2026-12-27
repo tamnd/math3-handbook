@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-hske-modes.py in Vietnamese.
+alt:
+  n24-hske-modes: "Bốn đường cong hình sin trên đoạn từ 0 đến 1, đều bắt đầu tại 0. Chúng dao động giữa -1.41 và 1.41. Đường thứ nhất tăng đến giá trị lớn nhất tại x = 1. Đường thứ hai, thứ ba và thứ tư lần lượt có một, hai và ba không điểm giữa 0 và 1. Tại x = 1, đường thứ nhất và đường thứ ba ở trên cùng, còn đường thứ hai và đường thứ tư ở dưới cùng."

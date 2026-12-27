@@ -1,3 +1,5 @@
 # The labels of figs/P8/p8-rmn-opening.py in Vietnamese.
 '(a)~lengths for $250$ directions': '(a)~độ dài theo $250$ hướng'
 '(b)~singular values': '(b)~các giá trị kỳ dị'
+alt:
+  p8-rmn-opening: 'Hai biểu đồ tần số trên cùng một trục từ 10 đến 52. (a) 250 độ dài nằm trong vài cột hẹp ở gần 31.6. (b) 250 giá trị kỳ dị phủ khoảng từ 16 đến 47 thành một vòm phẳng. Các đường nét đứt đánh dấu 15.8 và 47.4, một đường nét liền đánh dấu 31.6.'

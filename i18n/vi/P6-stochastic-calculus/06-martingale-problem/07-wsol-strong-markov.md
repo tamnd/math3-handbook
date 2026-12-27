@@ -1,12 +1,12 @@
 ---
 title: Tính Markov mạnh
 source: content/P6-stochastic-calculus/06-martingale-problem/07-wsol-strong-markov.md
-source_hash: "83aace62"
+source_hash: "5489ee29"
 translator: agent
 reviewed_by: ""
 ---
 
-Với một nghiệm mạnh, tính Markov đến từ luồng của các nghiệm (@thm:ssde-markov). Một nghiệm yếu không có luồng, nhưng một bài toán martingale đặt chỉnh có thứ thay thế: sau một thời điểm dừng, quỹ đạo lại giải bài toán martingale, bây giờ xuất phát từ vị trí của nó tại thời điểm đó, và chỉ có một phân phối như vậy. Ta ký hiệu $\theta_\tau X$ là quỹ đạo $t \mapsto X_{\tau + t}$ trên $\{\tau < \infty\}$.
+Với một nghiệm mạnh, tính Markov đến từ luồng của các nghiệm (@thm:ssde-markov). Một nghiệm yếu không có luồng, nhưng một bài toán martingale đặt chỉnh có thứ thay thế. Sau một thời điểm dừng, quỹ đạo lại giải bài toán martingale, bây giờ xuất phát từ vị trí của nó tại thời điểm đó, và chỉ có một phân phối như vậy. Ta ký hiệu $\theta_\tau X$ là quỹ đạo $t \mapsto X_{\tau + t}$ trên $\{\tau < \infty\}$.
 
 ::: theorem thm:wsol-strong-markov (Tính Markov mạnh)
 Cho $a$ và $b$ bị chặn trên các tập compact, giả sử bài toán martingale cho $(a, b)$ là đặt chỉnh với các nghiệm $\mathbb{P}_x$, và giả sử $x \mapsto \mathbb{P}_x(A)$ là hàm Borel với mỗi $A \in \mathcal{C}$. Cho $\tau$ là một thời điểm dừng của $(\mathcal{C}_t)$. Khi đó với mọi $A \in \mathcal{C}$,

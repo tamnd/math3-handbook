@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-orthogonal-maps.py in Vietnamese.
 rotation, $\det Q = 1$: phép quay, $\det Q = 1$
 reflection, $\det Q = -1$: phép đối xứng, $\det Q = -1$
+alt:
+  a1-orthogonal-maps: 'Hai phần với một lá cờ nhỏ gần gốc tọa độ. Bên trái, lá cờ được quay 60 độ quanh gốc tọa độ và vẫn hướng theo cùng chiều. Bên phải, nó được lấy đối xứng qua một đường nét đứt nghiêng 30 độ, và lá cờ ảnh hướng theo chiều ngược lại.'

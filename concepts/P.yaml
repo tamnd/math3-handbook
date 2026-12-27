@@ -5136,6 +5136,78 @@
     vi: []
   home: P5/11-rate-distortion/08-ratd-quantizers
   prerequisites: [rate-distortion-function]
+- id: multiple-access-channel
+  term:
+    en: multiple access channel
+    vi: kênh đa truy nhập
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/02-mbch-mac
+  prerequisites: [channel-code]
+- id: capacity-region
+  term:
+    en: capacity region
+    vi: miền dung lượng
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/02-mbch-mac
+  prerequisites: [multiple-access-channel, channel-capacity]
+- id: time-sharing
+  term:
+    en: time sharing
+    vi: chia sẻ thời gian
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/02-mbch-mac
+  prerequisites: [capacity-region]
+- id: successive-decoding
+  term:
+    en: successive decoding
+    vi: giải mã lần lượt
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/05-mbch-gaussian-mac
+  prerequisites: [multiple-access-channel, gaussian-channel]
+- id: broadcast-channel
+  term:
+    en: broadcast channel
+    vi: kênh quảng bá
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/06-mbch-broadcast
+  prerequisites: [channel-code, capacity-region]
+- id: degraded-broadcast-channel
+  term:
+    en: degraded broadcast channel
+    vi: kênh quảng bá suy giảm
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/06-mbch-broadcast
+  prerequisites: [broadcast-channel]
+- id: superposition-code
+  term:
+    en: superposition code
+    vi: mã chồng chất
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/07-mbch-superposition
+  prerequisites: [degraded-broadcast-channel, random-coding]
+- id: mrs-gerber-lemma
+  term:
+    en: "Mrs. Gerber's lemma"
+    vi: bổ đề bà Gerber
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/08-mbch-degraded-converse
+  prerequisites: [shannon-entropy]
 
 # P6 Stochastic Calculus, Chapter 1
 - id: finite-variation-process
@@ -5857,6 +5929,58 @@
     vi: []
   home: P7/04-optimal-tests/09-umpt-hellinger
   prerequisites: [hellinger-affinity, total-variation-distance]
+# P6 Stochastic Calculus, Chapter 7
+- id: density-process
+  term:
+    en: density process
+    vi: quá trình mật độ
+  forms:
+    en: [density processes]
+    vi: []
+  home: P6/07-girsanov/02-girs-density
+  prerequisites: [radon-nikodym-derivative, conditional-expectation, uniformly-integrable-martingale]
+- id: girsanov-theorem
+  term:
+    en: Girsanov's theorem
+    vi: định lý Girsanov
+  home: P6/07-girsanov/03-girs-girsanov
+  prerequisites: [density-process, stochastic-exponential, local-martingale, quadratic-covariation]
+- id: novikov-criterion
+  term:
+    en: Novikov's criterion
+    vi: tiêu chuẩn Novikov
+  home: P6/07-girsanov/04-girs-novikov
+  prerequisites: [stochastic-exponential, quadratic-variation-process]
+- id: kazamaki-criterion
+  term:
+    en: Kazamaki's criterion
+    vi: tiêu chuẩn Kazamaki
+  home: P6/07-girsanov/04-girs-novikov
+  prerequisites: [novikov-criterion]
+- id: cameron-martin-space
+  term:
+    en: Cameron-Martin space
+    vi: không gian Cameron-Martin
+  forms:
+    en: [Cameron-Martin spaces]
+    vi: []
+  home: P6/07-girsanov/05-girs-cameron-martin
+  prerequisites: [wiener-measure]
+- id: cameron-martin-theorem
+  term:
+    en: Cameron-Martin theorem
+    vi: định lý Cameron-Martin
+  home: P6/07-girsanov/05-girs-cameron-martin
+  prerequisites: [cameron-martin-space, wiener-integral, girsanov-theorem]
+- id: inverse-gaussian-distribution
+  term:
+    en: inverse Gaussian distribution
+    vi: phân phối Gauss nghịch đảo
+  forms:
+    en: [inverse Gaussian distributions]
+    vi: []
+  home: P6/07-girsanov/07-girs-first-passage
+  prerequisites: [hitting-time, girsanov-theorem]
 # P6 Stochastic Calculus, Chapter 6
 - id: weak-solution-sde
   term:
@@ -6103,3 +6227,130 @@
     vi: []
   home: P7/06-delta-method/10-dlth-bootstrap
   prerequisites: [convergence-in-distribution, bootstrap]
+# P7 Mathematical Statistics, Chapter 7
+- id: envelope-function
+  term:
+    en: envelope of a class
+    vi: hàm bao của lớp hàm
+  forms:
+    en: [envelope, envelopes]
+    vi: []
+  home: P7/07-empirical-processes/02-dnkc-glivenko
+  prerequisites: [lp-space]
+- id: glivenko-cantelli-class
+  term:
+    en: Glivenko-Cantelli class
+    vi: lớp Glivenko-Cantelli
+  forms:
+    en: [Glivenko-Cantelli classes]
+    vi: []
+  home: P7/07-empirical-processes/02-dnkc-glivenko
+  prerequisites: [glivenko-cantelli-theorem, empirical-process]
+- id: bracketing-number
+  term:
+    en: bracketing number
+    vi: số ngoặc
+  forms:
+    en: [bracketing numbers]
+    vi: []
+  home: P7/07-empirical-processes/02-dnkc-glivenko
+  prerequisites: [covering-number]
+- id: weak-convergence-bounded-functions
+  term:
+    en: weak convergence in a space of bounded functions
+    vi: hội tụ yếu trong không gian các hàm bị chặn
+  forms:
+    en: [weak convergence with outer expectations]
+    vi: []
+  home: P7/07-empirical-processes/03-dnkc-weak
+  prerequisites: [weak-convergence-of-measures]
+- id: asymptotically-equicontinuous-process
+  term:
+    en: asymptotically equicontinuous process
+    vi: quá trình đồng liên tục tiệm cận
+  forms:
+    en: [asymptotically equicontinuous, asymptotic equicontinuity]
+    vi: []
+  home: P7/07-empirical-processes/03-dnkc-weak
+  prerequisites: [weak-convergence-bounded-functions]
+- id: p-bridge
+  term:
+    en: P-bridge
+    vi: cầu Brown theo P
+  forms:
+    en: [P-bridges]
+    vi: []
+  home: P7/07-empirical-processes/04-dnkc-donsker
+  prerequisites: [brownian-bridge, gaussian-process]
+- id: donsker-class
+  term:
+    en: Donsker class
+    vi: lớp Donsker
+  forms:
+    en: [Donsker classes]
+    vi: []
+  home: P7/07-empirical-processes/04-dnkc-donsker
+  prerequisites: [p-bridge, weak-convergence-bounded-functions]
+- id: uniform-entropy-condition
+  term:
+    en: uniform entropy condition
+    vi: điều kiện entropy đều
+  forms:
+    en: []
+    vi: []
+  home: P7/07-empirical-processes/04-dnkc-donsker
+  prerequisites: [covering-number, envelope-function]
+- id: kolmogorov-distribution
+  term:
+    en: Kolmogorov distribution
+    vi: phân phối Kolmogorov
+  forms:
+    en: []
+    vi: []
+  home: P7/07-empirical-processes/05-dnkc-kolmogorov
+  prerequisites: [brownian-bridge, kolmogorov-smirnov-test]
+- id: hadamard-derivative
+  term:
+    en: Hadamard derivative
+    vi: đạo hàm Hadamard
+  forms:
+    en: [Hadamard derivatives]
+    vi: []
+  home: P7/07-empirical-processes/06-dnkc-functional-delta
+  prerequisites: [frechet-derivative]
+- id: functional-delta-method
+  term:
+    en: functional delta method
+    vi: phương pháp delta phiếm hàm
+  forms:
+    en: []
+    vi: []
+  home: P7/07-empirical-processes/06-dnkc-functional-delta
+  prerequisites: [hadamard-derivative, delta-method]
+- id: quantile-process
+  term:
+    en: quantile process
+    vi: quá trình phân vị
+  forms:
+    en: [quantile processes]
+    vi: []
+  home: P7/07-empirical-processes/06-dnkc-functional-delta
+  prerequisites: [quantile-function, brownian-bridge]
+- id: peeling-argument
+  term:
+    en: peeling argument
+    vi: phép bóc lớp
+  forms:
+    en: [peeling]
+    vi: []
+  home: P7/07-empirical-processes/08-dnkc-rates
+  prerequisites: [m-estimator, empirical-process]
+- id: cube-root-asymptotics
+  term:
+    en: cube-root asymptotics
+    vi: tiệm cận căn bậc ba
+  forms:
+    en: []
+    vi: []
+  home: P7/07-empirical-processes/08-dnkc-rates
+  prerequisites: [m-estimator, brownian-motion]

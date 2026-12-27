@@ -1,3 +1,5 @@
 # The labels of figs/N12/n12-spub-cayley.py in Vietnamese.
 'spectrum': 'phổ'
 '(b)~$\varphi(t)$ on the unit circle': '(b)~$\varphi(t)$ trên đường tròn đơn vị'
+alt:
+  n12-spub-cayley: 'Hai phần. Bên trái: đường thẳng thực nằm ngang từ -2 đến 5 với nửa đường thẳng từ 0 sang phải được vẽ đậm, và các chấm tại -1, 0, 1 và 3. Bên phải: đường tròn đơn vị; nửa dưới của nó từ -1 qua -i đến 1 được vẽ đậm, và các chấm đánh dấu i, -1, -i và 0.8 - 0.6i, là ảnh của -1, 0, 1 và 3. Điểm 1 ở bên phải đường tròn là một chấm rỗng.'

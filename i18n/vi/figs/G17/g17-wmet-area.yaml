@@ -1,3 +1,5 @@
 # The labels of figs/G17/g17-wmet-area.py in Vietnamese.
 '(a)~nine squares': '(a)~chín hình vuông'
 '(b)~eight squares': '(b)~tám hình vuông'
+alt:
+  g17-wmet-area: 'Hai lưới hình vuông nhỏ. Bên trái có chín hình vuông, được đánh số từ dưới lên trên trong mỗi cột, bắt đầu từ cột bên phải. Một đường đi đậm đi hai bước sang phải và hai bước lên trên đến góc của hình vuông 3. Bên phải không còn hình vuông 1 ở góc dưới bên phải, và vòng đậm quanh tám hình vuông còn lại đi vòng qua chỗ trống này.'

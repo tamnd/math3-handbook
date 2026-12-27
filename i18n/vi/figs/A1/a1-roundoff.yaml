@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-roundoff.py in Vietnamese.
 (a) lines far from parallel: (a) hai đường cắt nhau góc rộng
 (b) nearly parallel lines: (b) hai đường gần song song
+alt:
+  a1-roundoff: 'Hai phần, mỗi phần có hai đường thẳng qua (1, 1) và một dải màu xám quanh mỗi đường. (a) Các đường thẳng x + y = 2 và x - y = 0 cắt nhau dưới một góc vuông, và hai dải chỉ có chung một hình vuông nhỏ. (b) Các đường thẳng x + y = 2 và x + 1.2y = 2.2 gần như song song, và hai dải có chung một miền dài và mỏng từ trên bên trái đến dưới bên phải.'

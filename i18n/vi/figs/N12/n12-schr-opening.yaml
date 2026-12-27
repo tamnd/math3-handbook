@@ -2,3 +2,5 @@
 essential spectrum: phổ cốt yếu
 '(a)~the levels $-1/(4n^2)$': '(a)~các mức $-1/(4n^2)$'
 '(b)~the Balmer lines': '(b)~các vạch Balmer'
+alt:
+  n12-schr-opening: 'Hai phần. Bên trái: các đường ngang ở các độ cao -1/(4n^2) với n = 1 đến 8, đường đầu ở -0.25 và các đường khác dồn lại dưới 0, nằm dưới một dải tô màu trên 0 ghi là phổ cốt yếu; bốn mũi tên hướng xuống đi từ các mức n = 3, 4, 5, 6 tới mức n = 2. Bên phải: các vạch đứng trên một trục tần số tại 1, 1.35, 1.51, 1.6 rồi ngày càng sát nhau, cho tới một đường nét đứt ở 1.8.'

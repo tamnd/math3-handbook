@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-pca-opening.py in Vietnamese.
 '$\text{petal length}$': '$\text{chiều dài cánh hoa}$'
 '$\text{sepal length}$': '$\text{chiều dài đài hoa}$'
+alt:
+  a1-pca-opening: 'Một đám 150 điểm với chiều dài cánh hoa từ 1 đến 7 cm theo chiều ngang và chiều dài đài hoa từ 4.3 đến 7.9 cm theo chiều dọc. Một nhóm nhỏ nằm ở phía dưới bên trái và một dải dài hơn chạy lên phía phải. Từ điểm trung bình, một mũi tên dài tô màu chỉ dọc theo dải lên trên, và một mũi tên đen ngắn chỉ ngang qua dải. Một elip mảnh bao quanh hầu hết các điểm.'

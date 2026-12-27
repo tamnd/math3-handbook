@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.93pt" height="167.34pt" viewBox="0 0 352.93 167.34">
 <!-- figure g17-wmet-complex from figs/G17/g17-wmet-complex.py, function cayley_complex; fig:wmet-complex -->
-<metadata id="m3-figure">{"name": "g17-wmet-complex", "source": "figs/G17/g17-wmet-complex.py", "function": "cayley_complex", "labels": ["fig:wmet-complex"], "sha256": "d36a909600e02d9fd0ee936eb5be2cba30add475fbb2e8dc9554778807708a3a", "alt": "Left: a shaded square with one dot at each corner. Its lower and upper sides carry arrows to the right marked x, its left and right sides carry arrows up marked y. Right: a grid of four by three squares. One square is shaded, its lower left corner is marked g, and arrows run round it."}</metadata>
+<metadata id="m3-figure">{"name": "g17-wmet-complex", "source": "figs/G17/g17-wmet-complex.py", "function": "cayley_complex", "labels": ["fig:wmet-complex"], "sha256": "d36a909600e02d9fd0ee936eb5be2cba30add475fbb2e8dc9554778807708a3a", "alt": "Bên trái: một hình vuông tô nền với một chấm ở mỗi góc. Cạnh dưới và cạnh trên có mũi tên sang phải ghi x, cạnh trái và cạnh phải có mũi tên lên trên ghi y. Bên phải: một lưới gồm bốn nhân ba hình vuông. Một hình vuông được tô nền, góc dưới bên trái của nó ghi g, và các mũi tên chạy vòng quanh nó."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

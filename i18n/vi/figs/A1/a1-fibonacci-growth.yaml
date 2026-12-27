@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-fibonacci-growth.py in Vietnamese.
 (a)~the vectors $\mathbf{u}_k$: (a)~các vectơ $\mathbf{u}_k$
 (b)~the ratios $F_{k+1}/F_k$: (b)~các tỉ số $F_{k+1}/F_k$
+alt:
+  a1-fibonacci-growth: 'Hai phần. Bên trái: tám điểm trong góc phần tư thứ nhất nằm gần một đường thẳng qua gốc tọa độ, lần lượt ở hai phía của nó. Bên phải: mười hai tỉ số nhảy lên trên và xuống dưới một mức nét đứt gần 1.618 rồi ổn định ở mức đó.'

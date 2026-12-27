@@ -1,2 +1,4 @@
 # The labels of figs/N12/n12-qfrm-opening.py in Vietnamese.
 '$\text{corner}$': '$\text{góc lõm}$'
+alt:
+  n12-qfrm-opening: 'Một miền hình chữ L ghép từ ba hình vuông đơn vị: hình vuông từ -1 đến 1 theo cả hai chiều, bỏ đi phần tư bên phải ở dưới. Chín đường mức khép kín của hàm riêng đầu tiên lấp đầy miền. Các đường ở ngoài đi theo mép và uốn quanh góc lõm ở gốc tọa độ; các đường ở trong là những hình bầu dục nhỏ trong hình vuông trên bên trái, nơi hàm riêng lớn nhất.'
