@@ -1,0 +1,11 @@
+key: fujishige2005
+type: book
+authors: [Satoru Fujishige]
+title: Submodular Functions and Optimization
+edition: 2nd
+publisher: Elsevier (Annals of Discrete Mathematics 58)
+year: 2005
+isbn: 0-444-52086-4
+url: https://zbmath.org/1119.90044
+open: false
+note: The book on submodular functions, base polyhedra and the algorithms for them.

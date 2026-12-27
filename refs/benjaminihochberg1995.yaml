@@ -1,0 +1,12 @@
+key: benjaminihochberg1995
+type: article
+authors: [Yoav Benjamini, Yosef Hochberg]
+title: "Controlling the false discovery rate: a practical and powerful approach to multiple testing"
+journal: "Journal of the Royal Statistical Society: Series B"
+volume: 57
+number: 1
+year: 1995
+pages: 289-300
+doi: 10.1111/j.2517-6161.1995.tb02031.x
+open: false
+note: "Defines the false discovery rate and proves that a step-up rule controls it for independent test statistics. The example with fifteen p-values is in Section 3.2."

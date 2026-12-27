@@ -1,0 +1,10 @@
+key: tsybakov2009
+type: book
+authors: [Alexandre B. Tsybakov]
+title: Introduction to Nonparametric Estimation
+publisher: Springer (New York)
+series: Springer Series in Statistics
+year: 2009
+doi: 10.1007/b13794
+open: false
+note: A textbook on kernel and projection estimators, minimax lower bounds, and Pinsker's theorem.

@@ -1,0 +1,12 @@
+key: hartmanwintner1954
+type: article
+authors: [Philip Hartman, Aurel Wintner]
+title: The spectra of Toeplitz's matrices
+journal: American Journal of Mathematics
+volume: 76
+number: 4
+year: 1954
+pages: 867-882
+doi: 10.2307/2372661
+open: false
+note: Determines the spectrum of a self-adjoint Toeplitz matrix. An appendix shows that a Toeplitz matrix is bounded exactly when its entries are the Fourier coefficients of a bounded function.

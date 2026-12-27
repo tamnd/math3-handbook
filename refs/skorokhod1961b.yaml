@@ -1,0 +1,12 @@
+key: skorokhod1961b
+type: article
+authors: [A. V. Skorokhod]
+title: Stochastic equations for diffusion processes in a bounded region
+journal: Theory of Probability and Its Applications
+volume: 6
+number: 3
+year: 1961
+pages: 264-274
+doi: 10.1137/1106035
+open: false
+note: Solves stochastic equations for diffusions reflected at the boundary of an interval; the reflection map of one path that pushes it up from zero comes from this paper.

@@ -1,0 +1,13 @@
+key: duchi2018
+type: article
+authors: [John C. Duchi, Michael I. Jordan, Martin J. Wainwright]
+title: Minimax optimal procedures for locally private estimation
+journal: Journal of the American Statistical Association
+volume: 113
+number: 521
+year: 2018
+pages: 182-201
+doi: 10.1080/01621459.2017.1389735
+url: https://arxiv.org/abs/1604.02390
+open: true
+note: Lower bounds for estimation from data with local differential privacy, by private forms of the methods of Le Cam, Fano and Assouad, and methods that reach them.

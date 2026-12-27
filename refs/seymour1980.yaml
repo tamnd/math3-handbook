@@ -1,0 +1,12 @@
+key: seymour1980
+type: article
+authors: [P. D. Seymour]
+title: Decomposition of regular matroids
+journal: Journal of Combinatorial Theory, Series B
+volume: 28
+number: 3
+year: 1980
+pages: 305-359
+doi: 10.1016/0095-8956(80)90075-1
+open: false
+note: Shows how the regular matroids, which come from totally unimodular matrices, are built from matroids of graphs, their duals and one matroid with ten elements.

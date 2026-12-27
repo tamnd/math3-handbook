@@ -13,7 +13,7 @@ Let $x = [a_0; a_1, a_2, \dots]$ be a finite or infinite expansion. For each $n$
 
 For $67/29 = [2; 3, 4, 2]$ the convergents are $2$, $2 + \frac13 = \frac73$, $[2; 3, 4] = \frac{30}{13}$ and $\frac{67}{29}$. Computing each one from the inside out is slow. A recurrence gives them all in one pass.
 
-::: theorem thm:cfr-recurrence (The recurrence for the convergents) {lean="none: this library has the recurrences for the numerators and the denominators of the convergents, but not the formula for the value of the continued fraction with a real last term"}
+::: theorem thm:cfr-recurrence (The recurrence for the convergents)
 Let $a_0, a_1, \dots$ be reals with $a_i \geq 1$ for $i \geq 1$. Put $p_{-2} = 0$, $p_{-1} = 1$, $q_{-2} = 1$, $q_{-1} = 0$, and for $n \geq 0$
 $$
 p_n = a_n p_{n-1} + p_{n-2}, \qquad q_n = a_n q_{n-1} + q_{n-2} .
@@ -30,6 +30,9 @@ $$
 \begin{aligned} [a_0; \dots, a_n, t] &= [a_0; \dots, a_{n-1}, a_n + 1/t] = \frac{(a_n + 1/t) p_{n-1} + p_{n-2}}{(a_n + 1/t) q_{n-1} + q_{n-2}} \\ &= \frac{p_n + p_{n-1}/t}{q_n + q_{n-1}/t} = \frac{t p_n + p_{n-1}}{t q_n + q_{n-1}} . \end{aligned}
 $$
 The case $t = a_n$ gives $c_n = p_n/q_n$.
+:::
+
+::: lean thm:cfr-recurrence
 :::
 
 The table for $67/29$ starts with the two columns $n = -2, -1$, and each new column is $a_n$ times the last one plus the one before:

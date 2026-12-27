@@ -74,11 +74,11 @@ assert [tex(a) for a in CODES] == ["3", r"\omega + 2", r"\omega^{2} + \omega", r
 assert all(map(is_code, CODES)) and CODES == sorted(CODES)
 
 HI = 1.75
-ALT = ("Four trees with the root at the bottom, drawn as a small circle. The tree of 3 has three branches of one vertex."
-       " The tree of omega + 2 has three branches: the first one has two vertices, one above the other, and the others "
-       "have one vertex. The tree of omega squared + omega has two branches: a vertex with two leaves, and a vertex with"
-       " one leaf. The tree of omega to the omega + 1 has one branch: over its vertex stand a vertex with a leaf, and a "
-       "leaf.")
+ALT = ("Four trees with the root at the bottom, drawn as a small circle. The tree of 3 has three branches of"
+       " one vertex. The tree of omega + 2 has three branches: the first one has two vertices, one above the"
+       " other, and the others have one vertex. The tree of omega squared + omega has two branches: a vertex"
+       " with two leaves, and a vertex with one leaf. The tree of omega to the power (omega + 1) has one "
+       "branch: over its vertex stand a vertex with a leaf, and a leaf.")
 
 
 @figure("f13-onot-codes", size=(FULL, HI), alt=ALT)
