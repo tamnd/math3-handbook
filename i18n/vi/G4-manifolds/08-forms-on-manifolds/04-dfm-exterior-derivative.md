@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm ngoài
 source: content/G4-manifolds/08-forms-on-manifolds/04-dfm-exterior-derivative.md
-source_hash: "bc9a61b7"
+source_hash: "030f9fd5"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ Trên $\mathbb{R}^3$, một trường vectơ $\mathbf{F} = (F_1, F_2, F_3)$ cho 
 $$ \omega_{\mathbf{F}} = F_1 \, dx + F_2 \, dy + F_3 \, dz , \qquad \Phi_{\mathbf{F}} = F_1 \, dy \wedge dz + F_2 \, dz \wedge dx + F_3 \, dx \wedge dy . $$
 Viết $\mathrm{vol} = dx \wedge dy \wedge dz$. Dạng $\Phi$ của @eq:dfm-area-form-r3 là dạng thông lượng của trường vị trí.
 
-::: proposition prop:dfm-grad-curl-div (Gradient, rot và độ phân kỳ) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:dfm-grad-curl-div (Gradient, rot và độ phân kỳ)
 Với một hàm $f$ và một trường vectơ $\mathbf{F}$ trên một tập mở của $\mathbb{R}^3$,
 $$ df = \omega_{\nabla f} , \qquad d\omega_{\mathbf{F}} = \Phi_{\operatorname{curl} \mathbf{F}} , \qquad d\Phi_{\mathbf{F}} = (\operatorname{div} \mathbf{F}) \, \mathrm{vol} . $$ {#eq:dfm-grad-curl-div}
 Vậy $d \circ d = 0$ nói rằng $\operatorname{curl} \nabla f = 0$ và $\operatorname{div} \operatorname{curl} \mathbf{F} = 0$.
@@ -90,6 +90,9 @@ Vậy $d \circ d = 0$ nói rằng $\operatorname{curl} \nabla f = 0$ và $\opera
 
 ::: proof
 Ba công thức này là @eq:df-grad-curl-div của N2, suy từ @eq:dfm-d-coordinates. Khi đó $\Phi_{\operatorname{curl} \nabla f} = d\omega_{\nabla f} = d(df) = 0$, và $(\operatorname{div} \operatorname{curl} \mathbf{F}) \, \mathrm{vol} = d\Phi_{\operatorname{curl} \mathbf{F}} = d(d\omega_{\mathbf{F}}) = 0$, theo @thm:dfm-dd-zero.
+:::
+
+::: lean prop:dfm-grad-curl-div
 :::
 
 Bảng của @fig:dfm-table chính là mệnh đề này. N2 đã vẽ cùng dãy đó trong @fig:df-forms-table. Các dạng có nghĩa trên mọi đa tạp, còn các trường vectơ thì cần $\mathbb{R}^3$, với mêtric và định hướng của nó.
