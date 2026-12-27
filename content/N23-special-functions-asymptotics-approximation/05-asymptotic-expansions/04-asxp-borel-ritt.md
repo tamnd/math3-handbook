@@ -50,7 +50,7 @@ Let $a_n = (-1)^n n!$, so $b_n = \frac{1}{1 + n!}$. The function $F$ of @eq:asxp
 | $10^{-4}$ | $0.999879047$ | $0.999900020$ |
 | $10^{-6}$ | $0.999999000$ | $0.999999000$ |
 
-At $x = 10^{-6}$ the two functions agree in the first 12 decimals. At $x = 0.1$ they have little in common. The exponential $e^{-b_n x^{-1/3}}$ is beyond all orders, but for these $x$ it is not small.
+At $x = 10^{-6}$ the two functions differ by only $1.9 \cdot 10^{-22}$. At $x = 0.1$ they have little in common. The exponential $e^{-b_n x^{-1/3}}$ is beyond all orders, but for these $x$ it is not small.
 :::
 
 ::: pitfall pit:asxp-constants (An expansion says nothing at one point)
