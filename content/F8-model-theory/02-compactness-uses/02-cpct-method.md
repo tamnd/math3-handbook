@@ -56,7 +56,7 @@ On the positive integers let $x < y$ mean that $x$ divides $y$ and $x \neq y$. T
 :::
 
 ::: figure fig:cpct-extension {fig=f8-cpct-extension width=0.95}
-Left: the divisors of 12, where a line leads up from a number to its multiples. Right: two linear orders that extend divisibility, with small numbers at the bottom. The first is the usual order, and in the second one 3 comes before 2 and 6 before 4. There are three more extensions, which the picture leaves out.
+Left: the divisors of 12, where lines lead up from a number to its multiples, step by step. Right: two linear orders that extend divisibility, with small numbers at the bottom. The first is the usual order, and in the second one 3 comes before 2 and 6 before 4. There are three more extensions, which the picture leaves out.
 :::
 
 If $x$ and $y$ are incomparable, we can choose which one comes first. Add the relation $x < y$ to the partial order, with all relations $u < w$ for $u \leq x$ and $y \leq w$. The result is again a partial order (check it, or see the answer to question 2 below), and the theorem extends it. So a partial order is the intersection of all linear orders that extend it.

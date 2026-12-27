@@ -108,6 +108,6 @@ Prove @thm:cpct-de-bruijn-erdos in Lean with the compactness theorem of Mathlib:
 
 ## Talk about it
 
-- Your friend says: "Each finite set of natural numbers has a largest element, so $\mathbb{N}$ has one." Which of the four steps fails?
+- Your friend says: "Each finite set of natural numbers has a largest element, so $\mathbb{N}$ has one." What does compactness give here, and what does it not give?
 - *Teach it.* Show the choice of the sets $X_i$ with twelve cards and two colors.
 - Project: Find proofs by compactness in other volumes. Which of them give a bound?

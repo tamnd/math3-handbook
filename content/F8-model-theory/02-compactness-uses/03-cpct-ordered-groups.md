@@ -27,13 +27,13 @@ Let $<$ be invariant. From $1 < x$ and $1 < y$ follows $1 < x = x \cdot 1 < xy$.
 ::: example ex:cpct-orders-z2 (Two kinds of orders on $\mathbb{Z}^2$)
 
 1. In the *lexicographic order* the first coordinate decides, and the second one decides if the first ones are equal. Here $P$ consists of the pairs $(m, n)$ with $m > 0$, and of the pairs $(0, n)$ with $n > 0$. All multiples of $(0, 1)$ are smaller than $(1, 0)$.
-2. Let $\alpha$ be an irrational number, and let $P$ be the set of the pairs with $m \alpha + n > 0$. If $m \alpha + n = 0$, then $m = n = 0$, because $\alpha$ is irrational. So property 2 holds. Property 1 holds too, and 3 because the group is abelian. @fig:cpct-slope shows $P$ for $\alpha = \sqrt{2}$. Here each positive element has a multiple that is larger than any given element.
+2. Let $\alpha$ be an irrational number, and let $P$ be the set of the pairs with $m \alpha + n > 0$. If $m \alpha + n = 0$, then $m = n = 0$, because $\alpha$ is irrational. So property 2 holds. Property 1 holds too, and 3 because the group is abelian. @fig:cpct-slope shows $P$ for $\alpha = \sqrt{2}$. Here, for each positive $x$ and each $y$, some multiple of $x$ is larger than $y$.
 
 An automorphism of $\mathbb{Z}^2$ cannot carry one order to the other. In the first order there are positive elements $x, y$ such that all multiples of $x$ are smaller than $y$, and in the second there are none.
 :::
 
 ::: figure fig:cpct-slope {fig=f8-cpct-slope width=0.7}
-The points of $\mathbb{Z}^2$ near the origin. The filled points are the positive elements $(m, n)$ with $m\sqrt{2} + n > 0$. They lie on one side of the line through the origin, and the line contains no other point of $\mathbb{Z}^2$. The picture shows 63 points of the infinite group.
+The points of $\mathbb{Z}^2$ near the origin. The filled points are the positive elements $(m, n)$ with $m\sqrt{2} + n > 0$. They lie on one side of the line through the origin, and the line contains no other point of $\mathbb{Z}^2$. The points $(2, -3)$ and $(-2, 3)$ are close to the line, but not on it. The picture shows 63 points of the infinite group.
 :::
 
 An orderable group is *torsion-free*: only $1$ has a finite order. Indeed, if $1 < x$, then $1 < x < x^2 < x^3 < \cdots$, so no power $x^n$ with $n \geq 1$ is $1$. If $x < 1$, use $x^{-1}$. A subgroup of an orderable group is orderable, with the same order cut down to the subgroup.
@@ -80,7 +80,7 @@ $$ (m, n) \cdot (p, q) = (m + p, \; (-1)^p n + q) . $$
 It is associative: both ways to multiply $(m, n)$, $(p, q)$, $(r, s)$ give $(m + p + r, \; (-1)^{p + r} n + (-1)^r q + s)$. The neutral element is $(0, 0)$, and the inverse of $(m, n)$ is $(-m, -(-1)^m n)$. So we have a group $W$. With $a' = (1, 0)$ and $b' = (0, 1)$ we get
 $$ a'^{-1} b' a' = (-1, 1) \cdot (1, 0) = (0, -1) = b'^{-1} . $$
 
-*The model is $K$.* By @thm:pres-dyck there is a homomorphism from $K$ to $W$ with $a \mapsto a'$ and $b \mapsto b'$. In $K$ the relation gives $b a = a b^{-1}$ and also $b a^{-1} = a^{-1} b^{-1}$. So we can move all letters $a^{\pm 1}$ to the left, and each element of $K$ has the form $a^m b^n$. Its image is $a'^m b'^n = (m, n)$. Different pairs have different images, so the homomorphism is an isomorphism.
+*The model is $K$.* By @thm:pres-dyck there is a homomorphism from $K$ to $W$ with $a \mapsto a'$ and $b \mapsto b'$. In $K$ the relation gives $b a = a b^{-1}$ and also $b a^{-1} = a^{-1} b^{-1}$, and from these $b^{-1} a = a b$ and $b^{-1} a^{-1} = a^{-1} b$. So we can move all letters $a^{\pm 1}$ to the left, and each element of $K$ has the form $a^m b^n$. Its image is $a'^m b'^n = (m, n)$. Different pairs have different images, so the homomorphism is an isomorphism.
 
 *$K$ is torsion-free.* The first coordinate of $(m, n)^k$ is $km$. For $m \neq 0$ it is not $0$ if $k \geq 1$. For $m = 0$ the power is $(0, kn)$, and this is $(0, 0)$ only if $n = 0$.
 

@@ -27,7 +27,7 @@ Let $X = \{2, 3, 4, \dots\}$ and color a pair $x < y$ by the answer to the quest
 :::
 
 ::: figure fig:cpct-ramsey {fig=f8-cpct-ramsey width=0.95}
-Three steps with the coloring by "divides". Each row shows the part below 32 of an infinite set $X_i$. The first number of the row is $x_i$, in the circle. The numbers that it divides are removed in the next row. The numbers in circles have the color "no" with all numbers that come later.
+Three steps with the coloring by "divides". Each row shows the part below 32 of an infinite set $X_i$. The first number of the row is $x_i$, in the circle. The numbers that it divides are removed in the next row. The number in a circle has the color "no" with all numbers in the rows below.
 :::
 
 ## The finite theorem

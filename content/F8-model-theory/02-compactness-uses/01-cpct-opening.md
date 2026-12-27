@@ -50,7 +50,7 @@ Now let $G$ be drawn in the plane without crossings, as in @fig:cpct-opening. Ea
 
 ## Where the finiteness enters
 
-The theorem is false for infinitely many colors. Let $V$ be uncountable, and join each two vertices. Each finite induced subgraph can be colored with colors from $\mathbb{N}$. A coloring of the whole graph with colors from $\mathbb{N}$ would be an injective map from $V$ to $\mathbb{N}$, and there is none. The proof breaks in Step 2. The condition "$v$ has one of the colors $0, 1, 2, \dots$" would be a disjunction of infinitely many formulas, and this is no first-order sentence.
+The theorem is false for infinitely many colors. Let $V$ be uncountable, and join every two vertices. Each finite induced subgraph can be colored with colors from $\mathbb{N}$. A coloring of the whole graph with colors from $\mathbb{N}$ would be an injective map from $V$ to $\mathbb{N}$, and there is none. The proof breaks in Step 2. The condition "$v$ has one of the colors $0, 1, 2, \dots$" would be a disjunction of infinitely many formulas, and this is no first-order sentence.
 
 ::: check chk:cpct-opening
 
