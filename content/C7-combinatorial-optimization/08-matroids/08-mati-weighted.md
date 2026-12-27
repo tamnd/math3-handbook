@@ -23,7 +23,7 @@ For $w_1$ no tree is heavier than 2, because $a, b, c$ form a triangle. For $w_2
 
 Let $M_1$ and $M_2$ be matroids on $E$. The incidence vector of a common independent set solves the two systems of the matroid polytopes together:
 $$ x_e \ge 0 \ \ (e \in E), \qquad x(S) \le r_1(S), \quad x(S) \le r_2(S) \ \ (S \subseteq E) . $$ {#eq:mati-two-systems}
-For general polytopes the intersection of two integral ones has new corners that are not integer points. For matroids this does not happen.
+For general polytopes the intersection of two integral ones can have new corners that are not integer points. For matroids this does not happen.
 
 ::: theorem thm:mati-intersection-polytope (Edmonds: the intersection of two matroid polytopes) {lean="none: Mathlib has no polytopes of matroids; checked by the Go tests"}
 The system @eq:mati-two-systems is totally dual integral. Its solutions form the convex hull of the incidence vectors of the common independent sets of $M_1$ and $M_2$.
@@ -45,7 +45,7 @@ Let $w$ be an integer weight for each element. The program $\max wx$ over @eq:ma
 *The polytope.* The right sides are integers, so all corners are integer points (@thm:pldy-tdi). The solutions lie in $[0, 1]^E$, and the integer points among them are the vectors $\chi^F$ with $F$ independent in both matroids. Now apply @cor:pldy-right-system.
 :::
 
-For $w = (1, \dots, 1)$ an integer dual solution gives @thm:mati-intersection once more. The proof used that two chains fit together. Three chains do not.
+For $w = (1, \dots, 1)$ an integer dual solution gives @thm:mati-intersection once more: for $S$ take the union of all sets $T$ with $y^1_T > 0$. The proof used that two chains fit together. Three chains do not.
 
 ::: example ex:mati-three-polytopes (Three matroids have a new corner)
 Let $E = \{a, b, c\}$, and take three partition matroids. The first allows at most one of $a, b$, the second at most one of $b, c$, the third at most one of $a, c$. Each common independent set has at most one element. But $x = (\tfrac12, \tfrac12, \tfrac12)$ satisfies all inequalities of the three polytopes, and $x(E) = \tfrac32$. So the intersection of the three polytopes is not the hull of the common independent sets.

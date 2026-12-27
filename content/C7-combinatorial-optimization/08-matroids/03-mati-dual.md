@@ -32,7 +32,7 @@ Give each edge of $K_4$ the name of the opposite edge: $12$ and $34$ change plac
 Check the rank formula for the star $S = \{12, 13, 14\}$. The rest is a triangle with the rank 2, so $r^*(S) = 3 + 2 - 3 = 2$. The star is a circuit of the dual matroid.
 :::
 
-An element that is in no base is a loop. An element that is in *each* base is a loop of $M^*$, and we call it a [coloop]{.idx}. In a graph the coloops are the bridges. The circuits of $M^*$ are the smallest sets that meet each base of $M$. In a connected graph these are the smallest sets of edges whose removal disconnects it, as for the star above.
+An element that is in no base is a loop. An element that is in *each* base is a loop of $M^*$, and we call it a [coloop]{.idx}. In a graph the coloops are the bridges. The circuits of $M^*$ are the sets that meet each base of $M$ and have no proper subset of this kind. In a connected graph these are the minimal sets of edges whose removal disconnects it, as for the star above.
 
 ## Plane graphs
 
