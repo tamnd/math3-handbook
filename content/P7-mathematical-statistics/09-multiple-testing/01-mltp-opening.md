@@ -8,25 +8,20 @@ Nine of them are below $0.05$. The value $0.0095$ belongs to the most serious ev
 
 ## Many tests give many errors
 
-One test with the level $0.05$ rejects a true hypothesis with a chance of at most $0.05$. For twenty independent tests of true hypotheses, each with an error of the chance $0.05$, the chance of at least one false result is
-$$ 1 - 0.95^{20} = 0.6415 . $$
-
-The [[bonferroni-correction|Bonferroni correction]] protects against this: compare each p-value with $\frac{0.05}{15} = 0.0033$. Then the chance of even one false result is at most $0.05$. For the fifteen p-values only the first three remain, and the difference in mortality is not among them.
+Twenty independent tests of true hypotheses, each with an error of the chance $0.05$, give at least one false result with the chance $1 - 0.95^{20} = 0.6415$. The [[bonferroni-correction|Bonferroni correction]] protects against this: compare each p-value with $\frac{0.05}{15} = 0.0033$. Then the chance of even one false result is at most $0.05$. Only the first three of the fifteen results remain, and the difference in mortality is not among them.
 
 ::: example ex:mltp-ten-thousand (Ten thousand tests)
-A study has $10{,}000$ tests on one side with the level $0.05$. Let $9500$ of the hypotheses be true. In the other $500$ cases let the statistic have the law $N(3, 1)$ in place of $N(0, 1)$. The cut is $z_{0.05} = 1.645$, and a test finds an effect with the chance $1 - \Phi(1.645 - 3) = 0.912$. So the mean numbers of results are
-$$ 9500 \cdot 0.05 = 475 \ \text{ false ones}, \qquad 500 \cdot 0.912 = 456 \ \text{ true ones.} $$
-More than half of the $931$ results are false. Bonferroni's rule uses the cut $4.417$. It avoids false results almost completely, but on average it finds only $39$ of the $500$ effects.
+A study has $10{,}000$ tests on one side with the level $0.05$. Let $9500$ of the hypotheses be true. In the other $500$ cases let the statistic have the law $N(3, 1)$ in place of $N(0, 1)$. The cut is $z_{0.05} = 1.645$, and a test finds an effect with the chance $1 - \Phi(1.645 - 3) = 0.912$. So on average $475$ results are false and $456$ are true: more than half are false. Bonferroni's rule uses the cut $4.417$. It gives almost no false results, but on average it finds only $39$ of the $500$ effects.
 :::
 
 ## Two kinds of error
 
-The two rules answer two different needs. If one false result does great harm, then its chance must be small. If a study looks for candidates that a second study will check, a few false ones among many true ones are acceptable. Then we want a small *share* of false results, not a small chance of any false result.
+If one false result does great harm, its chance must be small. But if a second study will check all results, a few false ones among many true ones are acceptable. Then we want a small *share* of false results.
 
-Yoav Benjamini and Yosef Hochberg proposed in 1995 to control the mean of this share [@benjaminihochberg1995]. Their rule compares the $k$-th smallest of $m$ p-values with $\frac{0.05 k}{m}$. For the trial it keeps four results, and the fourth is the difference in mortality (@fig:mltp-fifteen). In this chapter we ask when such a rule is valid, and what it does not promise.
+Yoav Benjamini and Yosef Hochberg proposed in 1995 to control the mean of this share [@benjaminihochberg1995]. Their rule compares the $k$-th smallest of $m$ p-values with $0.05 k / m$. For the trial it keeps four results, and the fourth is the difference in mortality (@fig:mltp-fifteen). When is such a rule valid, and what does it not promise?
 
 ::: check chk:mltp-opening
-1. A study has $m$ independent tests of true hypotheses, each with an error of the chance $0.05$. For which $m$ is the chance of at least one false result above $\frac12$?
-2. In @ex:mltp-ten-thousand let all $10{,}000$ hypotheses be true. Which share of the results is false, on average, if there is a result?
-3. Bonferroni's rule with the level $0.05$ is used for $1000$ tests. Which p-values does it keep?
+1. How many independent tests of true hypotheses, each with an error of the chance $0.05$, make a false result more likely than not?
+2. In @ex:mltp-ten-thousand let all hypotheses be true. Which share of the results is false?
+3. Which p-values does Bonferroni's rule keep for $1000$ tests and the level $0.05$?
 :::
