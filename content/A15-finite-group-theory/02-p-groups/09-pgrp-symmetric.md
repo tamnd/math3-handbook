@@ -6,7 +6,7 @@ By Cayley's theorem every $p$-group of order $p^k$ is a subgroup of $S_{p^k}$. S
 
 ## The order
 
-Let $\nu_p(m)$ be the exponent of $p$ in $m$. Among the numbers $1, \dots, n$ there are $\lfloor n/p^j \rfloor$ multiples of $p^j$. A number that $p$ divides exactly $a$ times is counted for $j = 1, \dots, a$. So Legendre's formula holds [@legendre1808]:
+Let $\nu_p(m)$ be the exponent of $p$ in $m$. Among the numbers $1, \dots, n$ there are $\lfloor n/p^j \rfloor$ multiples of $p^j$. A number that $p$ divides exactly $a$ times is counted for $j = 1, \dots, a$. So Legendre's formula [@legendre1808] holds:
 $$
 \nu_p(n!) = \sum_{j \ge 1} \left\lfloor \frac{n}{p^j} \right\rfloor .
 $$ {#eq:pgrp-legendre}
