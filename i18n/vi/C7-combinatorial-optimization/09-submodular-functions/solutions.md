@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C7-combinatorial-optimization/09-submodular-functions/solutions.md
-source_hash: "fe356f4d"
+source_hash: "bd4ea23c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 1. Chi phí tăng thêm của dự án 3 là 9 sau $\emptyset$, 5 sau $\{1\}$, 9 sau $\{2\}$ và 5 sau $\{1, 2\}$.
 2. Lát cắt có cung $(s, 2)$ với 5 và các cung của các máy A, B, C với $6 + 4 + 5$. Tổng là $20 = 17 + 3$.
 3. Chi phí tăng thêm sau $\{1, 2\}$ là 5. Vậy khoản thu phải ít nhất là 5.
-4. Không. Giá trị tăng thêm đi từ 4 lên 5, nhưng trong xưởng nó chỉ có thể giảm.
+4. Không. Chi phí tăng thêm đi từ 4 lên 5, nhưng trong xưởng nó chỉ có thể giảm.
 :::
 
 ::: answer chk:subm-submodular

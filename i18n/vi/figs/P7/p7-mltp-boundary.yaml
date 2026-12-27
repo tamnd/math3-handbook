@@ -1,0 +1,5 @@
+# The labels of figs/P7/p7-mltp-boundary.py in Vietnamese.
+'no test finds them': 'không kiểm định nào tìm ra'
+'the largest value is enough': 'giá trị lớn nhất là đủ'
+alt:
+  p7-mltp-boundary: "Một hình vuông với beta từ 0.5 đến 1 và r từ 0 đến 1. Một đường liền nét là đoạn thẳng từ (0.5, 0) đến (0.75, 0.25), sau đó cong lên đến (1, 1). Miền dưới nó được tô màu. Một đường đứt nét bắt đầu ở (0.5, 0.086), nằm hơi cao hơn đoạn thẳng, và nhập vào đường liền nét tại (0.75, 0.25)."

@@ -1,0 +1,13 @@
+key: dobriban2026
+type: article
+authors: [Edgar Dobriban]
+title: "The Benjamini-Hochberg procedure can fail to control the FDR for correlated two-sided Gaussian tests"
+journal: "Proceedings of the National Academy of Sciences"
+volume: 123
+number: 41
+year: 2026
+pages: e2626267123
+doi: 10.1073/pnas.2626267123
+url: https://arxiv.org/abs/2607.12208
+open: false
+note: "Gives a model with one common factor in which the rule with the level 0.01 has a rate above 0.0104."

@@ -8,7 +8,7 @@ title: Solutions
 1. The extra cost for project 3 is 9 after $\emptyset$, 5 after $\{1\}$, 9 after $\{2\}$ and 5 after $\{1, 2\}$.
 2. The cut has the arc $(s, 2)$ with 5 and the arcs of the machines A, B, C with $6 + 4 + 5$. The sum is $20 = 17 + 3$.
 3. The extra cost after $\{1, 2\}$ is 5. So the gain must be at least 5.
-4. No. The extra value rises from 4 to 5, but in the workshop it can only fall.
+4. No. The extra cost rises from 4 to 5, but in the workshop it can only fall.
 :::
 
 ::: answer chk:subm-submodular

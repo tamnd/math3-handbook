@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/C7-combinatorial-optimization/09-submodular-functions/summary.md
-source_hash: "9059c0d1"
+source_hash: "8e551e2c"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 - Mở rộng Lovász lồi khi và chỉ khi $f$ dưới môđun, và giá trị nhỏ nhất của nó trên hình lập phương bằng giá trị nhỏ nhất của $f$ trên các tập (@thm:subm-convex).
 - Giá trị $f(S)$ nhỏ nhất là $x^-(E)$ lớn nhất trên đa diện cơ sở. Vậy một điểm $x$ chứng minh được rằng một tập có giá trị nhỏ nhất (@thm:subm-min-max). Có thể tìm một tập có giá trị nhỏ nhất trong thời gian đa thức, theo một định lý được phát biểu kèm nguồn (@prop:subm-polynomial).
 - Dấu của các tọa độ của điểm có chuẩn nhỏ nhất cho tập bé nhất và tập lớn nhất trong các tập có giá trị nhỏ nhất (@thm:subm-minimum-norm).
-- Từ một điểm gần nó, các tọa độ đã sắp xếp cho một tập có giá trị lớn hơn giá trị nhỏ nhất không quá $\sqrt{2 n \varepsilon}$ (@prop:subm-rounding). Với các số nguyên, điều này cho một phương pháp chính xác (@alg:subm-minimum-norm).
+- Từ một điểm gần nó, các tọa độ đã sắp xếp cho một tập có giá trị lớn hơn giá trị nhỏ nhất không quá $\sqrt{n \varepsilon / 2}$ (@prop:subm-rounding). Với các số nguyên, điều này cho một phương pháp chính xác (@alg:subm-minimum-norm).
 - Với hai hàm dưới môđun, tổng chung lớn nhất là giá trị nhỏ nhất của $f_1(S) + f_2(E \setminus S)$ (@thm:subm-polymatroid-intersection).
 - Giữa một hàm dưới môđun và một hàm trên môđun nhỏ hơn có một hàm môđun, và hàm này nguyên nếu cả hai hàm nguyên (@thm:subm-discrete-separation).
 - Giá trị lớn nhất với nhiều nhất $k$ phần tử thì khó tìm (@prop:subm-coverage-hard). Với một hàm $f$ đơn điệu, cách chọn tham lam đạt $1 - 1/e$ của giá trị này (@thm:subm-greedy-max).

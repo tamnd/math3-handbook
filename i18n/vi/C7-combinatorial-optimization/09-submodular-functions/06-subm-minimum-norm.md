@@ -1,7 +1,7 @@
 ---
 title: "Vectơ ngắn nhất"
 source: content/C7-combinatorial-optimization/09-submodular-functions/06-subm-minimum-norm.md
-source_hash: "0c25e950"
+source_hash: "263e6ad6"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Một điểm gần $x^*$ không phải là $x^*$. Các tọa độ nhỏ của 
 Cho $f$ dưới môđun với $f(\emptyset) = 0$ và $\lvert E \rvert = n \ge 1$. Với $x \in B(f)$, gọi
 $$ \varepsilon = \max \{x (x - s) : s \in B(f)\} $$ {#eq:subm-gap}
 là khe đối ngẫu của $\tfrac12 \lVert x \rVert^2$ tại $x$. Sắp thứ tự các phần tử sao cho $x_{e_1} \le \dots \le x_{e_n}$. Khi đó một trong các tập $E_0 = \emptyset, E_1, \dots, E_n$ thỏa mãn
-$$ f(E_i) \le x^-(E) + \sqrt{n \varepsilon / 2} \le \min f + \sqrt{2 n \varepsilon} . $$ {#eq:subm-rounding}
+$$ f(E_i) \le x^-(E) + \sqrt{n \varepsilon / 2} \le \min f + \sqrt{n \varepsilon / 2} . $$ {#eq:subm-rounding}
 Nếu $f$ có giá trị nguyên và $\varepsilon < 2/n$, thì tập này có giá trị nhỏ nhất của $f$.
 :::
 

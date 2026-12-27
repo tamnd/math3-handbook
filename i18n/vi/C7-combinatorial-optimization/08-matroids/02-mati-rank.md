@@ -13,7 +13,7 @@ Lấy các cạnh $c, f, g, i, h$ của đồ thị mở đầu. Ta có thể gi
 Cho $M = (E, \mathcal{I})$ là một matroid. Ta viết $S + e$ thay cho $S \cup \{e\}$ và $S - e$ thay cho $S \setminus \{e\}$. D12 đã chứng minh rằng mọi tập con độc lập tối đại của một tập $S$ có cùng kích thước (ở sau @def:grd-matroid-base). Khi xem số này là một hàm của $S$, ta đặt tên cho nó.
 
 ::: definition def:mati-rank (Hàm hạng)
-**Hàm hạng của một matroid** $M$ trên $E$ gán cho mỗi tập $S \subseteq E$ kích thước lớn nhất $r(S)$ của một tập con độc lập của $S$. Khi có nhiều matroid, ta viết $r_M$, hoặc $r_1$ và $r_2$. Hạng của $M$ là $r(E)$.
+**Hàm hạng của matroid** $M$ trên $E$ gán cho mỗi tập $S \subseteq E$ kích thước lớn nhất $r(S)$ của một tập con độc lập của $S$. Khi có nhiều matroid, ta viết $r_M$, hoặc $r_1$ và $r_2$. Hạng của $M$ là $r(E)$.
 :::
 
 Vậy một tập $S$ độc lập khi và chỉ khi $r(S) = \lvert S \rvert$. Trong matroid của một đồ thị có $n$ đỉnh, $r(S) = n - c(S)$, trong đó $c(S)$ là số thành phần của đồ thị $(V, S)$. Trong matroid của các cột của một ma trận, $r(S)$ là hạng của ma trận gồm các cột này.

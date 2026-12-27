@@ -74,7 +74,7 @@ Cho $M$ là một matroid trên $E$ với hàm hạng $r$, và cho $S \subseteq 
 1. *Phép xóa* cho $M \setminus S$, là matroid trên $E \setminus S$ có các tập độc lập là các tập độc lập của $M$ không có phần tử nào trong $S$.
 2. Chọn một tập con độc lập tối đại $K$ của $S$. *Phép co* cho $M / S$, là matroid trên $E \setminus S$ trong đó $I$ độc lập khi và chỉ khi $I \cup K$ độc lập trong $M$.
 
-Một **minor của một matroid** là một matroid mà ta nhận được từ nó bằng các phép xóa và các phép co.
+Một **minor của matroid** là một matroid mà ta nhận được từ một matroid cho trước bằng các phép xóa và các phép co.
 :::
 
 Với phép xóa, các tiên đề là rõ ràng, và hàm hạng của nó là $r$ trên các tập con của $E \setminus S$. Với phép co, ta phải chứng minh rằng việc chọn $K$ nào không quan trọng.
