@@ -40,7 +40,7 @@ This chapter studies three kinds of rigid motion: slides, flips and turns. On pa
 A slide, a flip and a turn are rigid motions. They also keep the size of every angle: if a move takes $A$, $B$, $C$ to $A'$, $B'$, $C'$, then the angle $A'B'C'$ has the same size as the angle $ABC$.
 :::
 
-We do not prove this fact. It is what a tracing shows: the trace has the same lengths and angles as the page under it, wherever we put it. In S16 you build geometry from a short list of basic facts, and this is one of the facts that you can use there. In this chapter we use it to prove other facts.
+We do not prove this fact. It is what a tracing shows: the trace has the same lengths and angles as the page under it, wherever we put it. In S16 you build geometry from a short list of axioms. There an axiom about triangles, the SAS test, takes the place of this fact. In this chapter we use it to prove other facts.
 
 ::: example ex:mov-fixed (Which points stay?)
 Find the fixed points of the move $(x, y) \mapsto (x, -y)$.

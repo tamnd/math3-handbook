@@ -10,7 +10,7 @@ Joseph Doob proved the convergence theorems in 1940 [@doob1940], and his book of
 
 ## Where it goes
 
-Chapter 12 uses the convergence theorem for Markov chains: a bounded harmonic function of an irreducible recurrent chain is constant, since $f(X_n)$ is a bounded martingale. Chapter 13 shows that $B_t$ and $B_t^2 - t$ are martingales, and the theorems of this chapter hold for them in continuous time. P4 builds martingales in continuous time and the stochastic integral on them. N16 proves the ergodic theorem, which says that the averages $S_n / n$ converge for stationary sequences that need not be independent. It is a cousin of @prop:mconv-slln.
+Chapter 12 uses the convergence theorem for Markov chains: a bounded harmonic function of an irreducible recurrent chain is constant, since $f(X_n)$ is a bounded martingale. Chapter 13 shows that $B_t$ and $B_t^2 - t$ are martingales, and the theorems of this chapter hold for them in continuous time. P4 builds martingales in continuous time, and P6 builds the stochastic integral on them. N16 proves the ergodic theorem, which says that the averages $S_n / n$ converge for stationary sequences that need not be independent. It is a cousin of @prop:mconv-slln.
 
 ## Further reading
 

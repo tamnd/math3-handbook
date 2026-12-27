@@ -1,7 +1,7 @@
 ---
 title: "Điều kiện bậc hai và điểm yên ngựa"
 source: content/C4-optimization/12-nonconvex/03-ncvx-saddles.md
-source_hash: "4402a594"
+source_hash: "912a0238"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Dải này là quan trọng. Từ $y_0 = 3$, bước quá dài so với độ co
 
 ## Đa tạp ổn định
 
-Tập các điểm xuất phát mà từ đó các điểm lặp hội tụ tới điểm yên ngựa là đường thẳng $y = 0$. Đó là đa tạp ổn định của điểm bất động $0$ của ánh xạ $g(x, y) = (\frac78 x, \varphi(y))$. Đạo hàm $Dg(0) = \operatorname{diag}(\frac78, \frac98)$ có một trị riêng nhỏ hơn $1$ và một trị riêng lớn hơn, nên $0$ là một điểm bất động hyperbolic của $g$. Với các dòng, N4 chứng minh rằng một tập như vậy là một đa tạp tiếp xúc với các hướng ổn định (@thm:lzn-stable-manifold). @fig:ncvx-stable-manifold cho thấy các đường đi gần điểm yên ngựa.
+Tập các điểm xuất phát mà từ đó các điểm lặp hội tụ tới điểm yên ngựa là đường thẳng $y = 0$. Đó là đa tạp ổn định của điểm bất động $0$ của ánh xạ $g(x, y) = (\frac78 x, \varphi(y))$. Đạo hàm $Dg(0) = \operatorname{diag}(\frac78, \frac98)$ có một trị riêng nhỏ hơn $1$ và một trị riêng lớn hơn, nên $0$ là một điểm bất động hyperbolic của $g$. Với các dòng, một tập như vậy là một đa tạp tiếp xúc với các hướng ổn định (@thm:lzn-stable-manifold). N4 phát biểu định lý này và chứng minh trường hợp điểm yên ngựa trong mặt phẳng, còn N10 chứng minh nó trong trường hợp tổng quát (@thm:stm-stable-manifold-flows). @fig:ncvx-stable-manifold cho thấy các đường đi gần điểm yên ngựa.
 
 ::: figure fig:ncvx-stable-manifold {fig=c4-ncvx-stable-manifold width=0.8}
 Phương pháp hạ gradient với bước $\frac18$ gần điểm yên ngựa của $f(x, y) = \frac12 x^2 - \frac12 y^2 + \frac14 y^4$, từ $x_0 = \pm 1.2$ với $y_0 \in \{0, \pm 0.002, \pm 0.02, \pm 0.1, \pm 0.35\}$. Mỗi bước nhân $x$ với $\frac78$ và, gần điểm yên ngựa, nhân $y$ với khoảng $\frac98$. Các đường đi với $y_0 = 0$ nằm trên đường thẳng $y = 0$, đa tạp ổn định, và hội tụ tới điểm yên ngựa. Các đường đi khác đến gần điểm yên ngựa rồi rời khỏi nó dọc theo trục $y$ về phía $(0, \pm 1)$, $\lvert y_0 \rvert$ càng nhỏ thì rời càng muộn.

@@ -1,0 +1,11 @@
+key: lairaovempala2016
+type: inproceedings
+authors: [Kevin A. Lai, Anup B. Rao, Santosh Vempala]
+title: "Agnostic Estimation of Mean and Covariance"
+venue: "2016 IEEE 57th Annual Symposium on Foundations of Computer Science"
+publisher: IEEE
+year: 2016
+pages: 665-674
+doi: 10.1109/FOCS.2016.76
+open: true
+note: Theorem 1.3 has a polynomial time estimator of the mean for laws with bounded fourth moments, of which a share of the data is wrong. The preprint is arXiv 1604.06968.

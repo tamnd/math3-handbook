@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/S17-functions-and-graphs/10-polynomial-graphs/notes.md
-source_hash: "e6d6e056"
+source_hash: "2a6162f7"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Thomas Harriot biết rằng một đa thức bằng 0 tại $t$ có nhân tử 
 
 ## Kiến thức này dẫn tới đâu
 
-Chương 11 thêm phép chia: đồ thị của các hàm phân thức có hai đầu và các nghiệm như trong chương này, và có những đặc điểm mới tại nơi mẫu số bằng 0. Chương 12 biến các bảng xét dấu của Mục 3 thành một phương pháp giải bất phương trình. Trong N1, đạo hàm tìm chính xác các đỉnh và đáy của một đồ thị, và định lý giá trị trung gian (@thm:intermediate-value) được chứng minh ở đó. S23 chứng minh định lý cơ bản của đại số (@thm:fta-fundamental), định lý cho phép phân tích thành nhân tử được dùng trong @exr:pgr-parity.
+Chương 11 thêm phép chia: đồ thị của các hàm phân thức có hai đầu và các nghiệm như trong chương này, và có những đặc điểm mới tại nơi mẫu số bằng 0. Chương 12 biến các bảng xét dấu của Mục 3 thành một phương pháp giải bất phương trình. Trong N1, đạo hàm tìm chính xác các đỉnh và đáy của một đồ thị, và định lý giá trị trung gian (@thm:intermediate-value) được chứng minh ở đó. Định lý cơ bản của đại số (@thm:fta-fundamental) cho phép phân tích thành nhân tử được dùng trong @exr:pgr-parity. S23 giải thích định lý này bằng hình vẽ, và N5 chứng minh nó.
 
 ## Sách tham khảo
 
