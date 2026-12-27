@@ -10,9 +10,9 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | middle | 6 | 1,640 |
 | high | 11 | 3,610 |
 | undergraduate | 54 | 22,964 |
-| graduate | 86 | 37,842 |
+| graduate | 86 | 37,872 |
 | research | 137 | 55,600 |
-| total | 302 | 123,202 |
+| total | 302 | 123,232 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
@@ -22,7 +22,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | N Analysis | 52 | 22,424 |
 | G Geometry and topology | 44 | 18,789 |
 | T Number theory | 22 | 9,350 |
-| D Discrete mathematics | 26 | 10,270 |
+| D Discrete mathematics | 26 | 10,300 |
 | P Probability and statistics | 19 | 7,946 |
 | C Computation and applications | 42 | 17,718 |
 | X Frontiers | 15 | 6,250 |
@@ -195,7 +195,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [D8](D-discrete.md#d8-additive-combinatorics) | Additive Combinatorics | D7, N8, N16, A3, P5 | 400 |
 | [D9](D-discrete.md#d9-boolean-functions) | Boolean Functions | D4 | 350 |
 | [D13](D-discrete.md#d13-posets,-lattices-and-matroids) | Posets, Lattices and Matroids | D2, D3 | 400 |
-| [D14](D-discrete.md#d14-computational-complexity) | Computational Complexity | F5, D4, D12 | 452 |
+| [D14](D-discrete.md#d14-computational-complexity) | Computational Complexity | F5, D4, D12 | 482 |
 | [D15](D-discrete.md#d15-randomized-algorithms) | Randomized Algorithms | D4, D12, P4 | 400 |
 | [D16](D-discrete.md#d16-pseudorandomness) | Pseudorandomness | D5, D14 | 400 |
 | [P5](P-probability.md#p5-information-theory) | Information Theory | P1, N3 | 475 |

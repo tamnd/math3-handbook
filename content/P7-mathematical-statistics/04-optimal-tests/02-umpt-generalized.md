@@ -27,7 +27,7 @@ If $\phi \in \mathcal{C}$, all terms of the sum are $0$. This is part 1. If $k_i
 For $m = 1$ and two densities this is part 2 of @thm:hyt-neyman-pearson.
 
 ::: pitfall pit:umpt-existence (The constants are given)
-The theorem does not say that numbers $k_i$ and a test $\phi^*$ exist. For $m = 1$, the densities $f_1$ and $f_0$ of $N(0, 1)$ and $N(1, 1)$ and $c_1 = 0$, only tests that are $0$ almost everywhere are in $\mathcal{C}$. But $f_0(x)/f_1(x) = e^{x - 1/2}$ is not bounded, so no $k_1$ gives the form @eq:umpt-form. In this chapter @lem:umpt-constants finds the constants.
+The theorem does not say that numbers $k_i$ and a test $\phi^*$ exist. For $m = 1$, the densities $f_1$ and $f_0$ of $N(0, 1)$ and $N(1, 1)$ and $c_1 = 0$, only tests that are $0$ almost everywhere are in $\mathcal{C}$. But $f_0(x)/f_1(x) = e^{x - 1/2}$ is not bounded, so no $k_1$ gives the form @eq:umpt-form. For the problems of this chapter, the constants come from @lem:umpt-constants.
 :::
 
 ::: example ex:umpt-chord (A line under a convex curve)

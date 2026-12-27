@@ -1,0 +1,12 @@
+key: hommel1988
+type: article
+authors: [G. Hommel]
+title: "A stagewise rejective multiple test procedure based on a modified Bonferroni test"
+journal: Biometrika
+volume: 75
+number: 2
+year: 1988
+pages: 383-386
+doi: 10.1093/biomet/75.2.383
+open: false
+note: "A multiple test that is built from closed tests and the test of Simes."
