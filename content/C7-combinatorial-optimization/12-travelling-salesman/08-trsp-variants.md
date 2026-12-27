@@ -52,6 +52,8 @@ A tree does not help now, because we cannot walk back for the same cost. What el
 The cheapest cover of the five towns has the cycles 1, 2, 1 and 3, 4, 5, 3. It costs $4 + 6 = 10$. Keep one town of each cycle, 1 and 3, and forget the others for now. The cheapest cover of these two towns is the cycle 1, 3, 1 with $7 + 6 = 13$. Put all arcs together. The town 1 is on both cycles 1, 2, 1 and 1, 3, 1, and the town 3 connects the rest. The Euler circuit is 1, 2, 1, 3, 4, 5, 3, 1 with the cost 23. The shortcuts give the tour 1, 2, 3, 4, 5, 1 with $2 + 5 + 2 + 2 + 8 = 19$. This is a best tour.
 :::
 
+The general method is from Frieze, Galbiati and Maffioli [@friezegalbiatimaffioli1982]. It repeats this until one town is left.
+
 ::: theorem thm:trsp-asymmetric (Frieze, Galbiati and Maffioli 1982) {lean="none: Mathlib has no assignment problem with costs; checked by the Go tests"}
 Let $n \ge 2$, and let $c$ satisfy @eq:trsp-directed-triangle. Start with $V_1 = V$. While $\lvert V_i \rvert \ge 2$, find a cheapest cycle cover of $V_i$, and let $V_{i+1}$ contain one vertex of each of its cycles. Take an Euler circuit of all arcs of all covers, and shortcuts. This gives a tour of cost at most $\lfloor \log_2 n \rfloor \cdot \operatorname{opt}$ in $O(n^3)$ steps.
 :::

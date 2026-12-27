@@ -72,7 +72,7 @@ def double_tree(*cs):
         b.label((x0 + d / 2 * ex + 0.62 * ey, y0 + d / 2 * ey - 0.62 * ex), str(k), pos="center", size="tiny")
     for u, v in CLOSED:
         if (u, v) in SHORT:
-            c.curve(bent(TOWN[u], TOWN[v], BEND[u, v]), color="second", width=1.4, dash="dashed")
+            c.curve(bent(TOWN[u], TOWN[v], BEND[u, v]), color="ink", width=1.4, dash="dashed")
         else:
             c.segment(TOWN[u], TOWN[v], color="accent", width=1.8)
     for p, name in zip(cs, ("the tree, 31 km", "the walk, 62 km", "the tour, 54 km")):

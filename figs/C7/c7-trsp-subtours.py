@@ -37,7 +37,7 @@ def subtours(c):
     for r in ROAD:
         on = r in FIRST + SECOND
         c.segment(TOWN[r[0]], TOWN[r[1]], color="accent" if on else "muted", width=1.8 if on else 0.5)
-    c.path([*CURVE, CURVE[0]], color="second", width=1.2, dash="dashed")
+    c.path([*CURVE, CURVE[0]], color="ink", width=1.2, dash="dashed")
     for v, p in TOWN.items():
         c.point(p, v, pos=POS[v], r=2.2)
     c.text((1.1, 7.35), "18 km", size="footnotesize")

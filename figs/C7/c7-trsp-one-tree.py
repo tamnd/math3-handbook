@@ -53,7 +53,7 @@ def one_tree(*cs):
         for e in sorted(T):
             p, q = TOWN[e[0]], TOWN[e[1]]
             new = e == "CH"
-            c.segment(p, q, color="second" if new else "accent", width=1.8, dash="dashed" if new else "solid")
+            c.segment(p, q, color="ink" if new else "accent", width=1.8, dash="dashed" if new else "solid")
             c.label(((p[0] + q[0]) / 2, (p[1] + q[1]) / 2), str(DIST[e]), pos="center", size="scriptsize", halo=True)
         for v, p in TOWN.items():
             tag = v if price is None else rf"{v}\,({price.get(v, 0)})"

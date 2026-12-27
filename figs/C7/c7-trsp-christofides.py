@@ -45,7 +45,7 @@ def christofides(*cs):
         a.segment(p, q, color="accent", width=1.8)
         b.segment(p, q, color="muted", width=0.6)
     for r in MATCH:
-        b.segment(TOWN[r[0]], TOWN[r[1]], color="second", width=1.8, dash="dashed")
+        b.segment(TOWN[r[0]], TOWN[r[1]], color="ink", width=1.8, dash="dashed")
     for k, (u, v) in enumerate(STEPS, 1):
         (x0, y0), (x1, y1) = TOWN[u], TOWN[v]
         n = hypot(x1 - x0, y1 - y0)
@@ -55,7 +55,7 @@ def christofides(*cs):
     for u, v in CLOSED:
         if u + v == "CH":
             d.curve([(5 * (1 - t) ** 2 + 2 * t * (1 - t) * 3.2, (1 - t) ** 2 + 2 * t * (1 - t) * 4.2 + 5 * t * t)
-                     for t in (k / 24 for k in range(25))], color="second", width=1.6, dash="dashed")
+                     for t in (k / 24 for k in range(25))], color="ink", width=1.6, dash="dashed")
         else:
             d.segment(TOWN[u], TOWN[v], color="accent", width=1.8)
     for p, name in zip(cs, ("the tree", "the matching", "the Euler circuit", "the tour")):

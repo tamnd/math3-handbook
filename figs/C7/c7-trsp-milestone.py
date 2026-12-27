@@ -73,7 +73,7 @@ def milestone(c):
     a, r = atan2(q[1] - p[1], q[0] - p[0]), 0.36
     ring = [(q[0] + r * cos(a - pi / 2 + pi * k / 16), q[1] + r * sin(a - pi / 2 + pi * k / 16)) for k in range(17)]
     ring += [(p[0] + r * cos(a + pi / 2 + pi * k / 16), p[1] + r * sin(a + pi / 2 + pi * k / 16)) for k in range(17)]
-    c.path([*ring, ring[0]], color="second", width=1.1, dash="dashed")
+    c.path([*ring, ring[0]], color="ink", width=1.1, dash="dashed")
     for i, (T, w) in enumerate(MIX):
         o = (3.3 + 1.9 * (i % 3), 1.25 - 2.15 * (i // 3))
         for e in X:

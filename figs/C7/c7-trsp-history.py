@@ -34,7 +34,7 @@ def history(c):
         c.label((1974, (k - FLOOR) / 6), "1" if k == 0 else rf"10^{{{k}}}", pos="left", size="footnotesize", gap=4)
     c.segment((1976, 0.32), (2021, 0.32), color="accent", width=1.5, dash="dashed")
     c.text((1996, 0.75), r"only the ratio $\frac32$", size="footnotesize")
-    c.segment((1976, Y(TOP)), (2028, Y(TOP)), color="second", width=1.2, dash="dotted")
+    c.segment((1976, Y(TOP)), (2028, Y(TOP)), color="ink", width=1.2, dash="dotted")
     c.text((1990, Y(TOP) - 0.42), r"gain $\frac16$, the ratio $\frac43$", size="footnotesize")
     for (x, e), tag, pos in zip(RESULT, ("10^{-36}", r"2.18 \cdot 10^{-34}"), ("left", "above left")):
         y = Y(e)

@@ -58,7 +58,7 @@ NAME = {(0, 0): ("a_1", "above"), (1, 0): ("a_2", "above right"), (2, 0): ("a_3"
 def gap(a, b):
     for e, x in X.items():
         p, q = AT[e[0]], AT[e[1]]
-        a.segment(p, q, color="accent" if x == 1 else "second", width=1.9 if x == 1 else 1.2,
+        a.segment(p, q, color="accent" if x == 1 else "ink", width=1.9 if x == 1 else 1.2,
                   dash="solid" if x == 1 else "dashed")
         if e in NEVER:
             b.segment(p, q, color="muted", width=0.4)

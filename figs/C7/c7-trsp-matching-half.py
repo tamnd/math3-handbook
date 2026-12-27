@@ -39,7 +39,7 @@ def matching_half(c):
             w = (0.55 * m[0], 0.55 * m[1])
             pts = [tuple((1 - t) ** 2 * p[i] + 2 * t * (1 - t) * w[i] + t * t * q[i] for i in (0, 1))
                    for t in (j / 24 for j in range(25))]
-            c.curve(pts, color="second", width=1.8, dash="dashed")
+            c.curve(pts, color="ink", width=1.8, dash="dashed")
             c.label(pts[12], str(D[u, v]), pos="center", size="footnotesize", halo=True)
     for v, (x, y) in AT.items():
         if v in S:
