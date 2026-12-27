@@ -1,0 +1,3 @@
+# The alt text of figs/F8/f8-frai-boolean.py in Vietnamese.
+alt:
+  f8-frai-boolean: "Ba sơ đồ của các tập con, từ trái sang phải: tập rỗng và {1}; bốn tập con của {1, 2} tạo thành một hình thoi; tám tập con của {1, 2, 3} tạo thành một hình lập phương, mỗi tập được nối với các tập có thêm một điểm. Các mũi tên đi từ mỗi sơ đồ tới sơ đồ tiếp theo. Bên dưới mỗi sơ đồ, các nguyên tử của nó đứng thành một cột: 1, rồi 1 và 2, rồi 1, 2 và 3. Các mũi tên đi từ các nguyên tử của mỗi đại số tới các nguyên tử của đại số đứng trước: 1 và 2 đi tới 1; sau đó 1 đi tới 1, còn 2 và 3 đi tới 2."

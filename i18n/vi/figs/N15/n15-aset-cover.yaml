@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-aset-cover.py in Vietnamese.
+'(a)~the disc $U''$': '(a)~đĩa $U''$'
+'(b)~three sheets': '(b)~ba tờ'
+alt:
+  n15-aset-cover: "Bên trái: đường tròn đơn vị, và trong đó có một đĩa nhỏ quanh điểm một phần hai, ở bên phải điểm 0. Bên phải: ba miền nhỏ có cùng hình dạng ở quanh điểm 0, một miền ở bên phải, một miền ở phía trên bên trái và một miền ở phía dưới bên trái, và trong mỗi miền có một điểm."

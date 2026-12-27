@@ -5458,6 +5458,8 @@ Words that need a choice:
 | shift (of a law); simulated sample; most powerful test | độ dịch chuyển; mẫu mô phỏng; kiểm định mạnh nhất |
 | wrong model; good center (of a posterior); inner point | mô hình sai; tâm tốt; điểm trong |
 | Bayes factor; random walk; proportion of accepted steps | hệ số Bayes; bước ngẫu nhiên; tỉ lệ bước được chấp nhận |
+| common limit law; error times $\sqrt n$; lower envelope of a loss | phân phối giới hạn chung; sai số đã nhân với $\sqrt n$; bao dưới của hàm tổn thất |
+| normal shift; curve of laws; real-valued target | phép dịch chuyển chuẩn; đường cong gồm các phân phối; đích nhận giá trị thực |
 
 Terms that the plan homes, by chapter:
 
@@ -5770,6 +5772,8 @@ Words that need a choice:
 | forward, backward recurrence; second of arc; eccentricity | truy hồi tiến, truy hồi lùi; giây cung; tâm sai |
 | Talbot contour; to sweep across a singular point; slide | đường Talbot; vượt qua một điểm kỳ dị; đường trượt |
 | impulse response; unit element; sampling | đáp ứng xung; phần tử đơn vị; lấy mẫu |
+| mode; majorant (of a series); divisor function; factor for damping | dạng cơ sở; chuỗi trội; hàm ước số; thừa số làm tắt dần |
+| rim (of a disc); wedge; dielectric layer | vành đĩa; góc nhị diện; lớp điện môi |
 
 Terms that the plan homes, by chapter:
 
@@ -5892,6 +5896,9 @@ Words that need a choice:
 | wing flap; circulation; streamline; density (of a fluid) | cánh tà; lưu số; đường dòng; khối lượng riêng |
 | commutator; quasi-inverse; truncated integral | hoán tử; tựa nghịch đảo; tích phân cắt cụt |
 | crack (in a solid), crack opening; thin screen | vết nứt, độ mở của vết nứt; màn chắn mỏng |
+| almost bounded; class (of an end of an arc); matrix function | gần như bị chặn; lớp (tại đầu mút); hàm ma trận |
+| oblique derivative problem; operator of Schwarz; Hardy projection | bài toán đạo hàm theo phương xiên; toán tử Schwarz; phép chiếu Hardy |
+| flux; gray atmosphere; half-line; winding number | thông lượng; khí quyển xám; nửa đường thẳng; số vòng quấn |
 
 Terms that the plan homes, by chapter:
 
@@ -6499,7 +6506,12 @@ Words that need a choice:
 | discrete order; prime cone; back and forth | thứ tự rời rạc; nón nguyên tố; phép tiến lùi |
 | pattern, order pattern; piece (of a model); perfect set | mẫu, mẫu thứ tự; mảnh; tập hoàn hảo |
 | infinitary logic; descriptive set theory; inclusion-exclusion principle | logic vô hạn; lý thuyết tập hợp mô tả; nguyên lý bù trừ |
-| proper elementary end extension; standard part; level (of a tree) | mở rộng sơ cấp về cuối thực sự; phần chuẩn; mức |
+| proper elementary end extension; standard part; level (of a tree) | mở rộng cuối sơ cấp thực sự; phần chuẩn; mức |
+| tournament; oriented graph; directed graph; cyclic triangle | giải đấu; đồ thị định hướng; đồ thị có hướng; tam giác vòng |
+| digit graph; flow (of a topological group); extremely amenable | đồ thị chữ số; dòng; cực kỳ amenable |
+| exchange property; finite character; linear span; transcendence degree | tính chất trao đổi; tính hữu hạn; bao tuyến tính; bậc siêu việt |
+| stabilizer; centralizer; coset; descending chain | nhóm con ổn định; nhóm con tâm hóa; lớp kề; dãy giảm |
+| separably closed; superstable; definable in families | đóng tách được; siêu ổn định; định nghĩa được theo họ |
 
 Terms that the plan homes, by chapter:
 
@@ -6522,7 +6534,7 @@ Terms that the plan homes, by chapter:
 | 7 | saturated model; homogeneous model; universal model; big model | mô hình bão hòa; mô hình thuần nhất; mô hình phổ dụng; mô hình lớn |
 | 8 | isolated type; omitted type; omitting types theorem | kiểu cô lập; kiểu bị bỏ qua; định lý bỏ qua kiểu |
 | 8 | prime model; atomic model; small theory | mô hình nguyên tố; mô hình nguyên tử; lý thuyết nhỏ |
-| 8 | Ryll-Nardzewski theorem; Vaught's conjecture; end extension | định lý Ryll-Nardzewski; giả thuyết Vaught; mở rộng về cuối |
+| 8 | Ryll-Nardzewski theorem; Vaught's conjecture; end extension | định lý Ryll-Nardzewski; giả thuyết Vaught; mở rộng cuối |
 | 9 | age of a structure; hereditary property; joint embedding property; amalgamation property | tuổi của một cấu trúc; tính chất di truyền; tính chất nhúng chung; tính chất hợp nhất |
 | 9 | ultrahomogeneous structure; Fraïssé class; Fraïssé limit | cấu trúc siêu thuần nhất; lớp Fraïssé; giới hạn Fraïssé |
 | 9 | random graph; Henson graph; extension axiom; zero-one law for first-order logic | đồ thị ngẫu nhiên; đồ thị Henson; tiên đề mở rộng; luật 0-1 của logic bậc nhất |
@@ -6890,6 +6902,8 @@ Words that need a choice:
 | good polydisc; order of a germ; monodromy | đa đĩa tốt; cấp của mầm; đơn đạo |
 | convex polygonal line; truncated series; initial part | đường gấp khúc lồi; chuỗi cắt cụt; phần đầu |
 | spherical shell; compact support; gluing of two solutions | vỏ cầu; giá compact; dán hai nghiệm |
+| cusp of a curve; corner at a cusp; sheet over the base | điểm lùi của đường cong; mũi nhọn; tờ |
+| cone; discriminant; proper map | nón; biệt thức; ánh xạ riêng |
 
 Terms that the plan homes, by chapter:
 

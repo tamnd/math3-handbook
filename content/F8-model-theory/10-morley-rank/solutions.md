@@ -84,7 +84,7 @@ Let $A$ consist of $F$ and all $c_r$. It is countable. For $t \in \mathbb{R} \se
 :::
 
 ::: solution exr:morr-integers
-1. For a binary string $s = s_0 \cdots s_{n-1}$ let $r_s = \sum_{i<n} s_i 2^i$, and let $\varphi_s(x)$ say that $x = 2^n y + r_s \cdot 1$ for some $y$. This is a formula with the parameter $1$, since $2^n y$ and $r_s \cdot 1$ are sums. It defines the coset $r_s + 2^n \mathbb{Z}$, which is the disjoint union of the cosets $r_s + 2^{n+1} \mathbb{Z}$ of $\varphi_{s0}$ and $r_s + 2^n + 2^{n+1} \mathbb{Z}$ of $\varphi_{s1}$. For an infinite binary sequence the formulas along it have solutions and imply each other downward, so they form a partial type. Two different sequences give contradictory types. So $S_1(\{1\})$ has $2^{\aleph_0}$ elements.
+1. For a binary string $s = s_0 \cdots s_{n-1}$ let $r_s = \sum_{i<n} s_i 2^i$, and let $\varphi_s(x)$ say that $x = 2^n y + r_s \cdot 1$ for some $y$. This is a formula with the parameter $1$, since $2^n y$ and $r_s \cdot 1$ are sums. It defines the coset $r_s + 2^n \mathbb{Z}$, which is the disjoint union of the cosets $r_s + 2^{n+1} \mathbb{Z}$ of $\varphi_{s0}$ and $r_s + 2^n + 2^{n+1} \mathbb{Z}$ of $\varphi_{s1}$. For an infinite binary sequence the formulas along it have solutions and each one implies the earlier ones, so they form a partial type. Two different sequences give contradictory types. So $S_1(\{1\})$ has $2^{\aleph_0}$ elements.
 2. Work in an $\aleph_0$-saturated elementary extension $Z$ of $\mathbb{Z}$. Suppose that $\operatorname{MR}(Z)$ is an ordinal $\alpha$, and let $d$ be the degree. The map $x \mapsto 2x$ is a definable bijection from $Z$ to $2Z$, so $2Z$ has rank $\alpha$ and degree $d$. The same is true for $1 + 2Z$. But $Z$ is the disjoint union of $2Z$ and $1 + 2Z$, since this holds in $\mathbb{Z}$. So its degree is $2d$, a contradiction.
 :::
 
@@ -152,14 +152,14 @@ Let $f$ map the matrix with the rows $(a, b)$ and $(c, d)$ to $(a, b)$. The imag
 :::
 
 ::: solution exr:morr-abelian-subgroup
-1. The pairs of rank and degree are ordered by the rank first, and each nonempty set of such pairs has a least element. So $H$ exists. By part 1 of @thm:morr-chains a proper definable subgroup of $H$ has a smaller pair, so by the choice of $H$ it is finite. A subgroup of finite index in the infinite group $H$ is infinite, so it is $H$. So $H$ is connected.
+1. The pairs of rank and degree are ordered by the rank first, and each nonempty set of such pairs has a least element. So $H$ exists. By part 1 of @thm:morr-chains a proper definable subgroup of $H$ has a smaller pair, so by the choice of $H$ it is finite. A definable subgroup of finite index in the infinite group $H$ is infinite, so it is $H$. So $H$ is connected.
 2. If $H$ is not abelian, then $Z$ is a proper definable subgroup of $H$, so it is finite. For $a \in H \setminus Z$ the centralizer of $a$ in $H$ is a proper definable subgroup, so it is finite. The map $h \mapsto h^{-1} a h$ from $H$ onto the class of $a$ has cosets of this group as fibers. So by part 6 of @prop:morr-rank-rules the class has the rank of $H$.
 3. By @prop:morr-connected-degree the degree of $H$ is $1$. So $H$ does not contain two disjoint definable sets of the rank of $H$. So any two classes of elements outside $Z$ meet, and then they are equal.
 4. We have now the first two parts of @exr:morr-reineke for the group $H$, and the classes outside $Z$ are infinite. Parts 3 and 4 of its solution use only these facts. So they give a contradiction, and $H$ is an infinite definable abelian subgroup of $G$.
 :::
 
 ::: solution exr:morr-lean
-The finite set in the third property is a `Finset`. All five fields follow from lemmas of Mathlib. The proof was checked with Lean and Mathlib on our test machine.
+The finite set in the third property is a `Finset`. All five fields (the first property has two) follow from lemmas of Mathlib. The proof was checked with Lean and Mathlib on our test machine.
 
 ```lean
 import Mathlib.LinearAlgebra.LinearIndependent.Lemmas

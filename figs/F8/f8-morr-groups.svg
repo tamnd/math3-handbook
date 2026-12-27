@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.33pt" height="144.77pt" viewBox="0 0 301.33 144.77">
 <!-- figure f8-morr-groups from figs/F8/f8-morr-groups.py, function groups; fig:morr-groups -->
-<metadata id="m3-figure">{"name": "f8-morr-groups", "source": "figs/F8/f8-morr-groups.py", "function": "groups", "labels": ["fig:morr-groups"], "sha256": "fc8f38634245f662af3a8c980a93697bbbbd8754039bf0690161cd8419670121", "alt": "Five nested boxes. From the outside to the inside they have the labels (2, 1), (1, 6), (1, 3), (1, 1) and (0, 1), the pairs of rank and degree. The inner box is a dot."}</metadata>
+<metadata id="m3-figure">{"name": "f8-morr-groups", "source": "figs/F8/f8-morr-groups.py", "function": "groups", "labels": ["fig:morr-groups"], "sha256": "85597fe4a4355c31509c03e6efe02f4030f6cdc06dc07be3cacc8d425d0f864f", "alt": "Four nested boxes and a dot inside them. From the outside to the inside they have the labels (2, 1), (1, 6), (1, 3), (1, 1) and (0, 1), the pairs of rank and degree."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

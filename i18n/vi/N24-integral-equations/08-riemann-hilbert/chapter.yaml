@@ -1,0 +1,9 @@
+title: "Bài toán Riemann-Hilbert vô hướng"
+budget: 43
+concepts: [riemann-hilbert-problem, index-of-coefficient, canonical-solution-rh, hilbert-boundary-problem, partial-indices, birkhoff-factorization]
+figures: [n24-rhpr-setup, n24-rhpr-winding, n24-rhpr-canonical, n24-rhpr-count, n24-rhpr-dominant, n24-rhpr-arc, n24-rhpr-hilbert, n24-rhpr-partial, n24-rhpr-small-norm]
+sources: [muskhelishvili1977, gakhov1966, kress2014, hilbert1902b, plemelj1908, plemelj1908a, birkhoff1913b, noether1920f, fokas1992, deiftzhou1993, baikdeiftjohansson1999, oconnor2003pl, eomriemannhilbert2026, eomsingular2026, mathlib2026]
+source: content/N24-integral-equations/08-riemann-hilbert/chapter.yaml
+source_hash: "efe555bc"
+translator: agent
+reviewed_by: ""

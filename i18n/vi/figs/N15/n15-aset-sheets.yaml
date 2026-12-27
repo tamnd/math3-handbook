@@ -1,0 +1,3 @@
+# The alt text of figs/N15/n15-aset-sheets.py in Vietnamese.
+alt:
+  n15-aset-sheets: "Ba hình với các trục x và y. Với z = 1, một đường thẳng nét liền đi lên về bên phải và một đường thẳng nét đứt đi xuống, cả hai đi qua 0, với các hệ số góc 1 và -1. Với z = 1/4, cả hai đường dốc hơn. Với z = 0, có một đường thẳng đứng."
