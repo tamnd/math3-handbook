@@ -1,0 +1,13 @@
+key: deiftitskrasovsky2011
+type: article
+authors: [Percy Deift, Alexander Its, Igor Krasovsky]
+title: "Asymptotics of Toeplitz, Hankel, and Toeplitz+Hankel determinants with Fisher-Hartwig singularities"
+journal: Annals of Mathematics, second series
+volume: 174
+number: 2
+year: 2011
+pages: 1243-1299
+doi: 10.4007/annals.2011.174.2.12
+arxiv: "0905.0443"
+open: true
+note: Finds the asymptotics of Toeplitz determinants for symbols with Fisher-Hartwig singularities, and of related Hankel determinants on an interval, by orthogonal polynomials on the unit circle and a Riemann-Hilbert problem.

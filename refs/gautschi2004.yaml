@@ -1,0 +1,9 @@
+key: gautschi2004
+type: book
+authors: [Walter Gautschi]
+title: "Orthogonal Polynomials: Computation and Approximation"
+publisher: Oxford University Press
+year: 2004
+doi: 10.1093/oso/9780198506720.001.0001
+open: false
+note: About the numerical side, with methods that find the recurrence of a measure, the condition of these problems, and Gauss rules.
