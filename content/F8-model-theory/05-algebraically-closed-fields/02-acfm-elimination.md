@@ -17,7 +17,7 @@ The domain $A$ already fixes the characteristic. The sentence $\chi_n$ has no qu
 As Chapter 4 remarks after @thm:qelm-test, we may enlarge $\mathfrak{A}$ if $M$ and $N$ contain copies of the larger structure over $A$. We enlarge it twice, as @fig:acfm-test shows.
 
 ::: figure fig:acfm-test {fig=f8-acfm-test width=0.95}
-The two fields of the test. Each contains the domain $A$, its field of fractions $k$ and the algebraic closure $C$ of $k$, and the two copies of $C$ are identified. A solution $b$ of a nontrivial equation lies in $C$. A solution of inequations alone can lie outside $C$, and then $N$ has another one. The picture leaves out the sizes: $M$ and $N$ can be of any infinite size.
+The two fields of the test. Each contains the domain $A$, its field of fractions $k$ and the algebraic closure $C$ of $k$, and the two copies of $C$ are identified. A solution $b$ of a nontrivial equation lies in $C$. A solution of a system with no equation can lie outside $C$, and then $N$ has another one. The picture leaves out the sizes: $M$ and $N$ can be of any infinite size.
 :::
 
 ::: lemma lem:acfm-common-closure (A common algebraically closed subfield)
