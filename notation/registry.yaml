@@ -445,6 +445,8 @@ symbols:
     concept: null-space
     volume: A1
     local:
+      - scope: P7/07-empirical-processes
+        meaning: 'the covering number of a class of functions for the distance of L_2(Q), as N(\mathcal{F}, L_2(Q), e)'
       - scope: D14/10-interactive-proofs
         meaning: 'the number of coin words that the best prover wins after a history h, as N(h)'
       - scope: P5/03-entropy-inequalities
@@ -2935,6 +2937,8 @@ symbols:
     concept: uniform-norm
     volume: N1
     local:
+      - scope: P7/07-empirical-processes
+        meaning: 'the supremum of |z(t)| over t in a set, named by the subscript as T or \mathcal{F}, and with Q, 2 the norm in L_2(Q)'
       - scope: N2/01-rn
         meaning: a norm of a vector of R^n named by its subscript, the max norm with \infty and the 1-norm with 1
       - scope: N3/01-metric-spaces
@@ -5138,6 +5142,8 @@ symbols:
     meaning: the survivor of the Josephus circle of n people, as J(n)
     volume: D11
     local:
+      - scope: P7/07-empirical-processes
+        meaning: 'the entropy integral up to a, the integral of \sqrt{H(e)} over 0 < e < a, as J(a)'
       - scope: P5/05-source-coding
         meaning: 'the interval of the numbers in [0, 1) whose digits start with the word u, as J(u)'
       - scope: C3/09-classical-iteration
@@ -6169,6 +6175,8 @@ symbols:
     concept: heawood-number
     volume: D3
     local:
+      - scope: P7/07-empirical-processes
+        meaning: 'the uniform entropy of a class, the supremum over Q of the logarithm of the covering number with the radius e times the norm of the envelope, as H(e)'
       - scope: P7/04-optimal-tests
         meaning: 'the Hellinger distance of two laws, the L_2 distance of the roots of their densities, as H(P, Q)'
       - scope: P5/02-divergence-information
@@ -7326,6 +7334,8 @@ symbols:
     concept: peano-kernel
     volume: C1
     local:
+      - scope: P7/07-empirical-processes
+        meaning: 'the distribution function of the largest absolute value of a Brownian bridge, as K(x)'
       - scope: G13
         meaning: the function field of an integral scheme X, the stalk at its generic point, as K(X)
       - scope: A5
@@ -17816,6 +17826,9 @@ symbols:
     meaning: 'a mixture \sum_j 2^{-j} P_{\theta_j} of laws of a dominated model with the null sets of the model'
     concept: halmos-savage-lemma
     volume: P7
+    local:
+      - scope: P7/07-empirical-processes
+        meaning: 'the outer probability of an event, as P^*(A)'
   - latex: 'P_\theta^T'
     meaning: 'the law of the statistic T under P_\theta'
     volume: P7
@@ -18449,6 +18462,26 @@ symbols:
   - latex: '\operatorname{IF}(.)'
     meaning: 'the influence function of a map T from laws to numbers at a law P, as \operatorname{IF}(x)'
     concept: influence-function
+    volume: P7
+  # P7 Mathematical Statistics, Chapter 7
+  - latex: '\ell^\infty(T)'
+    meaning: 'the space of the bounded real functions on a set T with the norm of the largest absolute value'
+    volume: P7
+  - latex: 'N_{[\,]}(., ., .)'
+    meaning: 'the bracketing number of a class of functions, as N_{[\,]}(\mathcal{F}, L_1(P), \varepsilon)'
+    concept: bracketing-number
+    volume: P7
+  - latex: 'E^*'
+    meaning: 'the outer expectation E^* Y of a map that need not be measurable, the infimum of the means of the measurable maps above it'
+    concept: weak-convergence-bounded-functions
+    volume: P7
+  - latex: 'G_P'
+    meaning: 'the P-bridge, a Gaussian process with the mean 0 and the covariance P f g - P f P g'
+    concept: p-bridge
+    volume: P7
+  - latex: '\varphi_\theta'''
+    meaning: 'the Hadamard derivative of a map \varphi at \theta'
+    concept: hadamard-derivative
     volume: P7
   # F13 Proof Theory, Chapter 2
   - latex: '\vdash^{.}_{.} .'

@@ -151,7 +151,10 @@ func TestCutCriterion(t *testing.T) {
 		c := Cut(Normal(r, n), 2)
 		sum += n * c * c
 	}
-	t.Logf("simulated %.3f", sum/runs)
+near(t, "10 percent", fit[runs*90/100], 0.1765, 6e-5)
+	near(t, "5 percent", fit[runs*95/100], 0.1920, 6e-5)
+	near(t, "1 percent", fit[runs*99/100], 0.2225, 6e-5)
+	near(t, "exponential", float64(reject)/runs, 0.5826, 6e-5)
 	near(t, "simulated variance", sum/runs, 2.0, 0.35)
 }
 

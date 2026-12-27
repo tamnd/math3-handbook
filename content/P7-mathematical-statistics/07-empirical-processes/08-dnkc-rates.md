@@ -74,7 +74,7 @@ For $N(0, 1)$ we have $\theta_0 = 0$ and $a = V = 2 p(1) = 0.4839$. The table ha
 | best interval | $0.225$ | $0.107$ | $0.049$ |
 | median | $0.124$ | $0.037$ | $0.013$ |
 
-For $100$ times as many data the first error falls by the factor $4.6 = 100^{1/3}$, and the second one by $9.7$, near $100^{1/2} = 10$ (@fig:dnkc-cube-root).
+For $100$ times as many data the first error falls by the factor $4.6$, near $100^{1/3} = 4.64$, and the second one by $9.7$, near $100^{1/2} = 10$ (@fig:dnkc-cube-root).
 :::
 
 ::: figure fig:dnkc-cube-root {fig=p7-dnkc-cube-root width=0.8}

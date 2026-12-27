@@ -95,7 +95,7 @@ It is not reached, apart from a null set. The value $1$ needs $P_n(A) = 1$ and $
 ::: solution exr:dnkc-union
 Let $\mathcal{H} = \mathcal{F} \cup \mathcal{G}$. The union of the two countable subclasses gives the rule for suprema for $\mathcal{H}$, and the sum of the two envelopes is a square integrable envelope.
 
-Let $\rho_1$ and $\rho_2$ be the distances for $\mathcal{F}$ and $\mathcal{G}$ from @def:dnkc-donsker. On $\mathcal{H}$ let $\rho$ be $\min(\rho_1, 1)$ for two points of $\mathcal{F}$, $\min(\rho_2, 1)$ for two points of $\mathcal{G} \setminus \mathcal{F}$, and $1$ otherwise. This is a distance: in the triangle inequality with points of both parts one of the two terms on the right is $1$, or the left side is $1$ and so is one term on the right. For $\rho$ the set $\mathcal{H}$ is totally bounded, since both parts are.
+Let $\rho_1$ and $\rho_2$ be the distances for $\mathcal{F}$ and $\mathcal{G}$ from @def:dnkc-donsker. On $\mathcal{H}$ let $\rho$ be $\min(\rho_1, 1)$ for two points of $\mathcal{F}$, $\min(\rho_2, 1)$ for two points of $\mathcal{G} \setminus \mathcal{F}$, and $1$ otherwise. This is a distance: if the three points of a triangle inequality do not lie in one part, then one term on the right is $1$, and the left side is at most $1$. For $\rho$ the set $\mathcal{H}$ is totally bounded, since both parts are.
 
 By the converse after @thm:dnkc-criterion $G_n$ is asymptotically equicontinuous on $\mathcal{F}$ for $\rho_1$ and on $\mathcal{G}$ for $\rho_2$. For $\delta < 1$ two points with $\rho < \delta$ lie in the same part. So the largest change on $\mathcal{H}$ is at most the larger one of the two largest changes, and $G_n$ is asymptotically equicontinuous on $\mathcal{H}$. The vectors converge by @thm:lind-multivariate. By @thm:dnkc-criterion $G_n \Rightarrow G_P$ in $\ell^\infty(\mathcal{H})$, and $G_P$ has its paths in $UC_\rho(\mathcal{H})$.
 :::
@@ -104,7 +104,7 @@ By the converse after @thm:dnkc-criterion $G_n$ is asymptotically equicontinuous
 1. In the proof of @thm:dnkc-two-samples the event is that the path touches the line at the height $k$. This is the set $A_1$. Reflect the part of the path after the first touch. This gives a one-to-one map onto the paths from $0$ to $2k$, and there are $\binom{2n}{n+k}$ of them.
 2. Take uniform data and two samples of the same size $n$. As in the proof of @thm:dnkc-kolmogorov, $\sqrt{n/2} \, D^+ \Rightarrow \sup B$, since $z \mapsto \sup_t z(t)$ is continuous. For $x > 0$ let $k = \lceil x \sqrt{2n} \rceil$. Then $k^2/n \to 2 x^2$, and by @eq:dnkc-ratio and the line after it
 $$ P \big( \sqrt{n/2} \, D^+ \ge x \big) = \binom{2n}{n+k} \Big/ \binom{2n}{n} \to e^{-2x^2} . $$
-By @thm:wconv-portmanteau $P(\sup B \ge x) \ge e^{-2x^2}$ for the closed half-line, and for the open one $P(\sup B > y) \le e^{-2 y^2}$ for each $y > 0$. For $y < x$ we get $P(\sup B \ge x) \le P(\sup B > y) \le e^{-2y^2}$, and $y \to x$ gives $P(\sup B \ge x) = e^{-2x^2}$. For $y$ from above also $P(\sup B > x) = e^{-2x^2}$.
+By @thm:wconv-portmanteau $P(\sup B \ge x) \ge e^{-2x^2}$ for the closed half-line, and for the open one $P(\sup B > y) \le e^{-2 y^2}$ for each $y > 0$. For $y < x$ we get $P(\sup B \ge x) \le P(\sup B > y) \le e^{-2y^2}$, and $y \to x$ gives $P(\sup B \ge x) = e^{-2x^2}$ for every $x > 0$. This is continuous in $x$, so also $P(\sup B > x) = e^{-2x^2}$.
 :::
 
 ::: solution exr:dnkc-discs
@@ -189,7 +189,14 @@ Anderson and Darling treat such statistics with weights in this way [@andersonda
 :::
 
 ::: solution exr:dnkc-normality-table
-Take $N(0, 1)$ data, as in @ex:dnkc-normality. TABLE
+Take $N(0, 1)$ data, as in @ex:dnkc-normality. In $100{,}000$ simulated samples of the size $20$ (seed $20$, $7$, `TestNormalityExercise`) we find the points in the second row. The third row is a published table [@abdimolin2007].
+
+| | 10 percent | 5 percent | 1 percent |
+| --- | --- | --- | --- |
+| simulation | $0.1765$ | $0.1920$ | $0.2225$ |
+| published | $0.1764$ | $0.1920$ | $0.2226$ |
+
+With the cut $0.1918$ of the text the test rejects $58.3$ percent of the samples from an exponential law.
 :::
 
 ::: solution exr:dnkc-lean

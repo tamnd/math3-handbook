@@ -1,0 +1,5 @@
+title: "Empirical processes and Glivenko-Cantelli and Donsker classes"
+budget: 37
+concepts: [glivenko-cantelli-class, donsker-class, envelope-function, bracketing-number, uniform-entropy-condition, asymptotically-equicontinuous-process, weak-convergence-bounded-functions, p-bridge, kolmogorov-distribution, hadamard-derivative, functional-delta-method, quantile-process, peeling-argument, cube-root-asymptotics]
+figures: [p7-dnkc-two-samples, p7-dnkc-brackets, p7-dnkc-subgraph, p7-dnkc-equicontinuity, p7-dnkc-process, p7-dnkc-reflections, p7-dnkc-kolmogorov, p7-dnkc-quantile-process, p7-dnkc-shells, p7-dnkc-cube-root]
+sources: [vandervaart1998, vandervaartwellner1996, pollard1990, kolmogorov1933b, smirnov1948, donsker1951, donsker1952, dudley1978, dvoretzky1956, massart1990, ossiander1987, gill1989, ginezinn1990, beutnerzahle2016, birgemassart1993, chernoff1964, kimpollard1990, cattaneo2020, lilliefors1967, abdimolin2007, andersondarling1952, mathlib2026]
