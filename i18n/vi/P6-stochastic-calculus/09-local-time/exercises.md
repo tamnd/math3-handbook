@@ -15,7 +15,7 @@ Dùng @eq:ltim-plus tại mức $a = -0.5$ và giá trị của $\mathbb{E} L^{0
 :::
 
 ::: exercise exr:ltim-support {level=1}
-Cho $X$ là một semimartingale liên tục, $a \in \mathbb{R}$, $t > 0$, và $g_t = \sup\{s \le t : X_s = a\}$, với quy ước $\sup \emptyset = 0$. Chứng tỏ rằng $L^a_t = L^a_{g_t}$ hầu chắc chắn. Vậy thời gian địa phương tại thời điểm $t$ đã đạt được ngay từ lần cuối quỹ đạo thăm $a$ trước $t$.
+Cho $X$ là một semimartingale liên tục, $a \in \mathbb{R}$, $t > 0$, và $g_t = \sup\{s \le t : X_s = a\}$, với quy ước $\sup \emptyset = 0$. Chứng tỏ rằng $L^a_t = L^a_{g_t}$ hầu chắc chắn. Vậy giá trị của thời gian địa phương tại thời điểm $t$ đã đạt được ngay từ lần cuối quỹ đạo thăm $a$ trước $t$.
 :::
 
 ::: exercise exr:ltim-levy-prob {level=1}
