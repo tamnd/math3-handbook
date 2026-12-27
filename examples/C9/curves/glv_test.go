@@ -120,3 +120,15 @@ func TestGLVSecp256k1(t *testing.T) {
 	}
 	t.Logf("largest half: %d bits", maxBits)
 }
+
+// The embedding degree of secp256k1 is larger than 2^10.
+func TestSecp256k1Degree(t *testing.T) {
+	one := big.NewInt(1)
+	x := big.NewInt(1)
+	for j := 1; j <= 1<<10; j++ {
+		x.Mul(x, Secp256k1.P).Mod(x, Secp256k1.N)
+		if x.Cmp(one) == 0 {
+			t.Fatalf("embedding degree %d", j)
+		}
+	}
+}

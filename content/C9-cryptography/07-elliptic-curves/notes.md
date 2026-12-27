@@ -10,7 +10,7 @@ The first transfer of a logarithm to a finite field is that of Menezes, Okamoto 
 
 The pairings then became a tool. Joux gave the exchange among three parties in one round [@joux2004], and Boneh and Franklin gave identity-based encryption, which answered the question of Shamir of 1984 [@bonehfranklin2003, Section 1]. Curves for pairings came in families, and the specification of the IETF gives BLS12-381 with its expected level of 126 bits [@sakemi2026, Section 4.2.1].
 
-Charles, Goren and Lauter proposed the hash on the graph of supersingular curves, and Jao and De Feo the exchange SIDH; the survey of De Feo of 2017 treats both [@defeo2017, Sections 13 and 14]. CSIDH appeared in 2018 [@castryck2018]. In 2022 Castryck and Decru recovered the secrets of SIDH from the images of torsion points, and NIST then eliminated SIKE from its fourth round [@nistir8545, Section 3.4]. In May 2026 NIST chose SQIsign for the third round of its process for additional signatures [@nistir8610].
+Charles, Goren and Lauter proposed the hash on the graph of supersingular curves [@charlesgorenlauter2009], and Jao and De Feo the exchange SIDH; the survey of De Feo of 2017 treats both [@defeo2017, Sections 13 and 14]. CSIDH appeared in 2018 [@castryck2018]. In 2022 Castryck and Decru recovered the secrets of SIDH from the images of torsion points [@castryckdecru2023], and NIST then eliminated SIKE from its fourth round [@nistir8545, Section 3.4]. In May 2026 NIST chose SQIsign for the third round of its process for additional signatures [@nistir8610].
 
 ## Where it goes
 

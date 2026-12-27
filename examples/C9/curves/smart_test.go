@@ -50,6 +50,24 @@ func TestSmartRandom(t *testing.T) {
 	t.Logf("100 logarithms, %d needed a second lift", extra)
 }
 
+// How many random lifts fail: about one in p.
+func TestSmartLifts(t *testing.T) {
+	E, p := AnomCurve, AnomCurve.M
+	P := Point{X: 2, Y: 207}
+	Q, _ := E.Mul(700, P)
+	rng := rand.New(rand.NewSource(7))
+	lifts, runs := 0, 0
+	for lifts < 1000000 {
+		k, tries := Smart(E, P, Q, rng)
+		if k != 700 {
+			t.Fatalf("k = %d", k)
+		}
+		lifts += tries
+		runs++
+	}
+	t.Logf("%d lifts, %d failed, p = %d", lifts, lifts-runs, p)
+}
+
 // The numbers of the exercise exr:eccp-anomalous-compute.
 func TestSmartExercise(t *testing.T) {
 	E, p := AnomCurve, AnomCurve.M

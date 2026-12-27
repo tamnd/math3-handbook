@@ -56,7 +56,7 @@ Input: a prime $p > 3$, a curve $\tilde{E} : y^2 = x^3 + ax + b$ over $\mathbb{F
 6. If $\psi_P = 0$, go back to step 2. Otherwise return $k = \psi_Q / \psi_P \bmod p$.
 :::
 
-By @thm:eccp-anomalous, the answer is correct whenever $\psi_P \ne 0$, and one pass costs $O(\log p)$ operations modulo $p^2$. The pass fails when $pP \in E(p^2)$. This is one condition modulo $p$ on the lift, and one expects it for about one lift in $p$. For the running curve and $\tilde{P} = (2, 207)$, a program tried $10^6$ random lifts: 969 of them failed, close to $10^6/1019 \approx 981$, and none gave a wrong $k$. So step 6 almost never repeats, and the expected cost is $O(\log p)$ operations modulo $p^2$. This is exponentially faster than the $\sqrt{p}$ steps of rho.
+By @thm:eccp-anomalous, the answer is correct whenever $\psi_P \ne 0$, and one pass costs $O(\log p)$ operations modulo $p^2$. The pass fails when $pP \in E(p^2)$. This is one condition modulo $p$ on the lift, and one expects it for about one lift in $p$. For the running curve and $\tilde{P} = (2, 207)$, a program tried $10^6$ random lifts: 975 of them failed, close to $10^6/1019 \approx 981$, and none gave a wrong $k$. So step 6 almost never repeats, and the expected cost is $O(\log p)$ operations modulo $p^2$. This is exponentially faster than the $\sqrt{p}$ steps of rho.
 
 ```go file=examples/C9/curves/smart.go region=smart
 // Smart finds k with Q = kP on a curve E over F_p with exactly p points,

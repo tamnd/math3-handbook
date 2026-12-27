@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.64pt" height="181.09pt" viewBox="0 0 339.64 181.09">
 <!-- figure c9-eccp-ladder from figs/C9/c9-eccp-ladder.py, function ladder; fig:eccp-ladder -->
-<metadata id="m3-figure">{"name": "c9-eccp-ladder", "source": "figs/C9/c9-eccp-ladder.py", "function": "ladder", "labels": ["fig:eccp-ladder"], "sha256": "37e5a4fb646bce9b807241a34c861c6b44cf9a10c325315e9b3f250000303869", "alt": "Four columns, one for each binary digit 1, 0, 1, 1 of 11. In each column two dots on a vertical scale from 0 to 1019 give the first coordinates of R0 and R1: 72 and 503, then 503 and 310, then 962 and 544, then 1005 and 47. Under each column the multiples m and m + 1 of P are written."}</metadata>
+<metadata id="m3-figure">{"name": "c9-eccp-ladder", "source": "figs/C9/c9-eccp-ladder.py", "function": "ladder", "labels": ["fig:eccp-ladder"], "sha256": "7cdfbe59a804b6a11a4c2d25cfea93264ac6377f542079f52d480a91a3e3a0c4", "alt": "Four columns, one for each binary digit 1, 0, 1, 1 of 11. In each column two dots on a vertical scale from 0 to 1019 give the first coordinates of R0 and R1: 72 and 503, then 503 and 310, then 962 and 544, then 1005 and 47. Under each column the multiples m and m + 1 of P are written."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -118,8 +118,8 @@
 <path fill="#1f2328" d="M 225.82 80.94 C 225.82 80.01 225.06 79.25 224.13 79.25 C 223.2 79.25 222.45 80.01 222.45 80.94 C 222.45 81.87 223.2 82.62 224.13 82.62 C 225.06 82.62 225.82 81.87 225.82 80.94 Z M 225.82 80.94 "/>
 <path fill="#422c96" d="M 280.65 23.06 C 280.65 22.13 279.89 21.38 278.96 21.38 C 278.03 21.38 277.28 22.13 277.28 23.06 C 277.28 23.99 278.03 24.75 278.96 24.75 C 279.89 24.75 280.65 23.99 280.65 23.06 Z M 280.65 23.06 "/>
 <path fill="#1f2328" d="M 291.08 143.33 C 291.08 142.4 290.33 141.64 289.4 141.64 C 288.47 141.64 287.71 142.4 287.71 143.33 C 287.71 144.26 288.47 145.02 289.4 145.02 C 290.33 145.02 291.08 144.26 291.08 143.33 Z M 291.08 143.33 "/>
-<path fill="#422c96" d="M 279.32 13.67 C 279.32 12.74 278.57 11.98 277.64 11.98 C 276.71 11.98 275.95 12.74 275.95 13.67 C 275.95 14.6 276.71 15.36 277.64 15.36 C 278.57 15.36 279.32 14.6 279.32 13.67 Z M 279.32 13.67 "/>
-<path fill="#1f2328" d="M 308.68 13.67 C 308.68 12.74 307.93 11.98 307 11.98 C 306.07 11.98 305.31 12.74 305.31 13.67 C 305.31 14.6 306.07 15.36 307 15.36 C 307.93 15.36 308.68 14.6 308.68 13.67 Z M 308.68 13.67 "/>
+<path fill="#422c96" d="M 83.55 13.67 C 83.55 12.74 82.8 11.98 81.86 11.98 C 80.93 11.98 80.18 12.74 80.18 13.67 C 80.18 14.6 80.93 15.36 81.86 15.36 C 82.8 15.36 83.55 14.6 83.55 13.67 Z M 83.55 13.67 "/>
+<path fill="#1f2328" d="M 112.91 13.67 C 112.91 12.74 112.16 11.98 111.23 11.98 C 110.3 11.98 109.54 12.74 109.54 13.67 C 109.54 14.6 110.3 15.36 111.23 15.36 C 112.16 15.36 112.91 14.6 112.91 13.67 Z M 112.91 13.67 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="20.947" y="7.383"/>
 </g>
@@ -279,15 +279,15 @@
 <use xlink:href="#glyph-1-7" x="318.156" y="175.242"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-10" x="284.765" y="15.401"/>
+<use xlink:href="#glyph-1-10" x="88.994" y="15.401"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="289.436" y="17.067"/>
+<use xlink:href="#glyph-3-0" x="93.665" y="17.067"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-10" x="314.126" y="15.425"/>
+<use xlink:href="#glyph-1-10" x="118.355" y="15.425"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="318.797" y="17.09"/>
+<use xlink:href="#glyph-3-1" x="123.026" y="17.09"/>
 </g>
 </svg>

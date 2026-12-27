@@ -28,7 +28,7 @@ For $w = 6$ the table costs more than the saved additions, so $w = 5$ is best at
 
 ## An endomorphism that acts as a scalar
 
-The doublings remain: about $L$ of them for every method above. They go down only if the scalar gets shorter. The curve secp256k1 of SEC 2 has an extra symmetry that does this [@secg2010, Section 2.4.1]. It is the curve
+The doublings remain: about $L$ of them for every method above. They go down only if the scalar gets shorter. The curve secp256k1 of SEC 2 has an extra symmetry that does this [@secg2010, Sections 2.1 and 2.4.1]. It is the curve
 $$ y^2 = x^3 + 7 \quad \text{over } \mathbb{F}_p , \qquad p = 2^{256} - 2^{32} - 977 , $$
 with base point $G$ of prime order $n$ = `0xffffffff ffffffff ffffffff fffffffe baaedce6 af48a03b bfd25e8c d0364141` and cofactor 1. Since $p \equiv 1 \pmod 3$, the group $\mathbb{F}_p^\times$ of order $p - 1$ has an element $\beta$ of order 3. Then $(\beta x)^3 = x^3$, and the map $(x, y) \mapsto (\beta x, y)$ takes the curve to itself.
 
@@ -96,7 +96,7 @@ func (E BigCurve) Decompose(k *big.Int) (k1, k2 *big.Int) {
 }
 ```
 
-The method needs an endomorphism that is cheap and is not a multiplication by a small integer. Curves of the form $y^2 = x^3 + b$ with $p \equiv 1 \pmod 3$, and $y^2 = x^3 + ax$ with $p \equiv 1 \pmod 4$ and $\phi(x, y) = (-x, iy)$, have one. Both kinds have complex multiplication, the theme of T4, Chapter 10. Such curves have extra structure, and @sec:eccp-mov shows that structure can be dangerous. NIST allows secp256k1 for blockchain uses and lists it at the strength of 128 bits [@sp800186, Appendix H.2].
+The method needs an endomorphism that is cheap and is not a multiplication by a small integer. Curves of the form $y^2 = x^3 + b$ with $p \equiv 1 \pmod 3$, and $y^2 = x^3 + ax$ with $p \equiv 1 \pmod 4$ and $\phi(x, y) = (-x, iy)$, have one. Both kinds have complex multiplication, the theme of T4, Chapter 10. For $p \equiv 2 \pmod 3$ and $p \equiv 3 \pmod 4$ the same two equations give supersingular curves (@exr:ecff-families), and @sec:eccp-mov shows that those are weak. The curve secp256k1 is ordinary, and a program finds that its embedding degree is larger than $2^{10}$. NIST allows secp256k1 for blockchain uses and lists it at the strength of 128 bits [@sp800186, Appendix H.2].
 
 ::: check chk:eccp-endomorphisms
 1. Find the digits of $1000$ by @eq:eccp-wnaf with $w = 4$, and count the additions that the main loop makes.
