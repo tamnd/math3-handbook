@@ -57,7 +57,7 @@ This proves @thm:indt-system-t-pa, which F7 stated without a proof. There, "prov
 Together with @thm:ptot-classification we now have four descriptions of one class of functions (@fig:dial-system-t). By @cor:ptot-epsilon the function $F_{\varepsilon_0}$ has no term in System T.
 
 ::: figure fig:dial-system-t {fig=f13-dial-system-t width=0.95}
-Four descriptions of the same functions: total by a proof in $\mathsf{PA}$, total by a proof in $\mathsf{HA}$, given by a closed term of System T, and computable in a time bounded by a function $F_\alpha$ with $\alpha < \varepsilon_0$. Each arrow names the theorem that leads from one to the next.
+Four descriptions of the same functions. They are total by a proof in $\mathsf{PA}$, or by one in $\mathsf{HA}$. They have a closed term of System T. They are computable in a time bounded by a function $F_\alpha$ with $\alpha < \varepsilon_0$. Each arrow names the theorem that leads from one to the next.
 :::
 
 ## All terms at once

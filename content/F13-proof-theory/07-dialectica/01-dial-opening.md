@@ -15,11 +15,7 @@ Here are two proofs of this statement. Both are correct and both are short. Only
 ::: example ex:dial-two-proofs (The values 5, 3, 2, 2)
 Let $f$ begin with the values $5, 3, 2, 2$. The second proof compares $5 \le 3$, then $3 \le 2$, then $2 \le 2$. The last comparison is true, so it stops with $i = 2$ after three comparisons. It knew before the start that six comparisons are enough, since $f(0) = 5$.
 
-What does the first proof say? If all later values are 2 or more, then the smallest value is 2, and $i = 2$ is a possible answer. But four values do not show this. Suppose that $f(1000) = 0$ and that $f(n) = 2$ for all other $n \ge 2$. Then the smallest value is 0, and the only place that the first proof gives is $i = 1000$. To find it, you must look at a thousand values, and even then you cannot be sure that no later value is smaller.
-:::
-
-::: figure fig:dial-opening {fig=f13-dial-opening width=0.95}
-A function with the values 5, 3, 2, 2 at the start and the value 0 much later. The second proof walks from the left and stops at $i = 2$. The first proof points to the place of the smallest value, which can be as far away as you like.
+What does the first proof say? If all later values are 2 or more, then the smallest value is 2, and $i = 2$ is a possible answer. But four values do not show this. Suppose that $f(1000) = 0$ and that $f(n) = 2$ for all other $n \ge 2$. Then the smallest value is 0, and the only place that the first proof gives is $i = 1000$ (@fig:dial-opening). To find it, you must look at a thousand values, and even then you cannot be sure that no later value is smaller.
 :::
 
 The trouble with the first proof is not that the search takes long. There is no program for it at all.

@@ -4,7 +4,13 @@ title: The Dialectica interpretation and realizability
 
 A teacher proves in class that some number with a certain property exists. A student raises a hand: "Which number?" Sometimes the teacher can point to a line of the proof. Sometimes the proof is by contradiction, and there is no such line. Has the proof then nothing to say about the number?
 
-It has. In the years from 1941 to 1978 logicians found several ways to read a proof as a program. They work for each proof in Peano arithmetic, also for proofs by contradiction. If the theorem says "for all $x$ there is a $y$" and a computer can check the pair, then the proof contains a program that computes $y$ from $x$. This chapter shows how to take it out. The first example, in @fig:dial-opening, is small enough to do by hand. At the end a program does the same work.
+It has. In the years from 1941 to 1978 logicians found several ways to read a proof as a program. They work for each proof in Peano arithmetic, also for proofs by contradiction. If the theorem says "for all $x$ there is a $y$" and a computer can check the pair, then the proof contains a program that computes $y$ from $x$. This chapter shows how to take it out.
+
+The first example is small. For each function $f$ on the numbers there is a place $i$ with $f(i) \le f(i + 1)$. One proof takes a place where $f$ has its smallest value. Another proof walks from the left until it meets such a place. @fig:dial-opening shows how different the two answers can be. At the end of the chapter a program turns the first proof into the second.
+
+::: figure fig:dial-opening {fig=f13-dial-opening width=0.95}
+A function with the values 5, 3, 2, 2 at the start and the value 0 much later. The second proof walks from the left and stops at $i = 2$. The first proof points to the place of the smallest value, which can be as far away as you like.
+:::
 
 Sections 7.1 to 7.4 clear away classical logic. @sec:dial-heyting translates $\mathsf{PA}$ into Heyting arithmetic, the arithmetic without proofs by contradiction. @sec:dial-realizability reads each of its proofs as a computer program. @sec:dial-friedman shows that no theorem of the form "for all $x$ there is a $y$" is lost. Sections 7.5 to 7.7 replace programs by terms with types, and they come to the interpretation of Gödel, with one list of terms for the witnesses and one for the counterexamples. Sections 7.8 and 7.9 draw the profit. We find out which functions System T can compute, and we read a bound for sequences from a proof that does not mention any bound.
 

@@ -7982,6 +7982,50 @@
     vi: nguyên lý Paris-Harrington
   home: F13/06-indp-unprovable/06-indp-ramsey
   prerequisites: [relatively-large-set, konig-lemma]
+- id: heyting-arithmetic
+  term:
+    en: Heyting arithmetic
+    vi: số học Heyting
+  home: F13/07-dialectica/02-dial-heyting
+  prerequisites: [peano-arithmetic, intuitionistic-logic, negative-translation]
+- id: realizability
+  term:
+    en: realizability
+    vi: tính hiện thực hóa được
+  forms:
+    en: [realizes]
+  home: F13/07-dialectica/03-dial-realizability
+  prerequisites: [heyting-arithmetic, bhk-interpretation, partial-recursive-function]
+- id: friedman-translation
+  term:
+    en: Friedman translation
+    vi: phép dịch Friedman
+  home: F13/07-dialectica/04-dial-friedman
+  prerequisites: [heyting-arithmetic]
+- id: markov-principle
+  term:
+    en: "Markov's principle"
+    vi: nguyên lý Markov
+  home: F13/07-dialectica/04-dial-friedman
+  prerequisites: [heyting-arithmetic]
+- id: modified-realizability
+  term:
+    en: modified realizability
+    vi: tính hiện thực hóa được cải biên
+  home: F13/07-dialectica/05-dial-modified
+  prerequisites: [realizability, system-t]
+- id: dialectica-interpretation
+  term:
+    en: Dialectica interpretation
+    vi: phép diễn giải Dialectica
+  home: F13/07-dialectica/06-dial-interpretation
+  prerequisites: [modified-realizability, system-t]
+- id: no-counterexample-interpretation
+  term:
+    en: no-counterexample interpretation
+    vi: phép diễn giải không phản ví dụ
+  home: F13/07-dialectica/09-dial-computing
+  prerequisites: [dialectica-interpretation, negative-translation]
 - id: orderable-group
   term:
     en: orderable group
