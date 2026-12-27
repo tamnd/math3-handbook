@@ -1,0 +1,11 @@
+key: oeisa056867
+type: web
+authors: [The OEIS Foundation]
+last_names: [OEIS Foundation]
+title: "A056867: Nilpotent numbers"
+publisher: The On-Line Encyclopedia of Integer Sequences
+year: 2026
+url: https://oeis.org/A056867
+accessed: 2026-12-27
+open: true
+note: Lists the numbers n such that every group of order n is nilpotent, with the first 10000 terms.
