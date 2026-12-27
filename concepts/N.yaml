@@ -15156,6 +15156,76 @@
     vi: []
   home: N24/03-hilbert-schmidt-kernels/09-hske-jentzsch
   prerequisites: [integral-operator, algebraic-multiplicity, transposed-kernel]
+# N24 Integral Equations, Chapter 4
+- id: generalized-abel-equation
+  term:
+    en: "Abel's equation with a general kernel"
+    vi: phương trình Abel với nhân tổng quát
+  forms:
+    en: []
+    vi: []
+  home: N24/04-abel-radon/04-abeq-general
+  prerequisites: [volterra-first-kind, weakly-singular-volterra-kernel]
+  mathlib: none
+- id: tautochrone
+  term:
+    en: tautochrone
+    vi: đường đẳng thời
+  forms:
+    en: [tautochrones]
+    vi: []
+  home: N24/04-abel-radon/05-abeq-tautochrone
+  prerequisites: [generalized-abel-equation]
+  mathlib: none
+- id: radial-line-transform
+  term:
+    en: line transform of a radial function
+    vi: biến đổi theo đường thẳng của hàm xuyên tâm
+  forms:
+    en: [line transforms of radial functions]
+    vi: []
+  home: N24/04-abel-radon/06-abeq-radial
+  prerequisites: [generalized-abel-equation]
+  mathlib: none
+- id: radon-inversion-abel
+  term:
+    en: "Radon's inversion formula"
+    vi: công thức nghịch đảo Radon
+  forms:
+    en: ["Radon's formula"]
+    vi: []
+  home: N24/04-abel-radon/07-abeq-radon
+  prerequisites: [radial-line-transform]
+  mathlib: none
+- id: cormack-formula
+  term:
+    en: "Cormack's formula"
+    vi: công thức Cormack
+  forms:
+    en: []
+    vi: []
+  home: N24/04-abel-radon/08-abeq-support
+  prerequisites: [radial-line-transform, fourier-series, chebyshev-polynomial]
+  mathlib: none
+- id: support-theorem-radon
+  term:
+    en: support theorem for the Radon transform
+    vi: định lý về giá cho biến đổi Radon
+  forms:
+    en: []
+    vi: []
+  home: N24/04-abel-radon/08-abeq-support
+  prerequisites: [cormack-formula, generalized-abel-equation]
+  mathlib: none
+- id: radon-moment-conditions
+  term:
+    en: moment conditions for the Radon transform
+    vi: điều kiện mômen cho biến đổi Radon
+  forms:
+    en: []
+    vi: []
+  home: N24/04-abel-radon/09-abeq-stability
+  prerequisites: [radial-line-transform]
   mathlib: none
 - id: laplace-method
   term:

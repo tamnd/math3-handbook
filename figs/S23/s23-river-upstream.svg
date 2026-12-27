@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="197.14pt" height="84.09pt" viewBox="0 0 197.14 84.09">
-<!-- figure s23-river-upstream from figs/S23/s23-river-upstream.py; fig:river-upstream -->
-<metadata id="m3-figure">{"name": "s23-river-upstream", "source": "figs/S23/s23-river-upstream.py", "function": "", "labels": ["fig:river-upstream"], "sha256": "38f254d3b187f6a68835d9296bb2cf1132000978fa59a8191328956d2f7a5ee6"}</metadata>
+<!-- figure s23-river-upstream from figs/S23/s23-river-upstream.py, function tikz; fig:river-upstream -->
+<metadata id="m3-figure">{"name": "s23-river-upstream", "source": "figs/S23/s23-river-upstream.py", "function": "tikz", "labels": ["fig:river-upstream"], "sha256": "2a0e914452ceab14a19d4319272cc64dec57830d56f42eafa82118cba1cdfdc3", "alt": "A river between two level banks that flows to the right. From the point P on the lower bank the arrow h goes across up to the left. A dashed arrow c goes from its end to the right along the upper bank. The coloured arrow h plus c goes from P straight across."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

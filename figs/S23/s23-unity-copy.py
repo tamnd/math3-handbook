@@ -8,6 +8,8 @@ z_k^4 = -16 up to 1e-12 and that z_0 i^k agrees with 2(cos((pi + 2 pi k)/4) + i 
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -87,7 +89,14 @@ S = 0.85
 SHIFT = 6.2
 
 
-def tikz() -> str:
+ALT = ("Two squares in the complex plane. Left, (a), z to the power 4 equals 1: a square with the corners 1, i, "
+       "minus 1 and minus i on the unit circle. Right, (b), z to the power 4 equals minus 16: a larger square on a "
+       "circle twice as wide, with the corner z0 equals the square root of 2 plus the square root of 2 times i at "
+       "the angle pi over 4 and the corners z0 i, minus z0 and minus z0 i.")
+
+
+@figure("s23-unity-copy", alt=ALT)
+def tikz(_canvas) -> str:
     unity = [1j ** k for k in range(4)]
     z0 = complex(math.sqrt(2), math.sqrt(2))
     roots = [z0 * u for u in unity]

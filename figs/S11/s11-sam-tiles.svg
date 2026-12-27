@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="231.97pt" height="65.6pt" viewBox="0 0 231.97 65.6">
-<!-- figure s11-sam-tiles from figs/S11/s11-sam-tiles.py; fig:sam-tiles -->
-<metadata id="m3-figure">{"name": "s11-sam-tiles", "source": "figs/S11/s11-sam-tiles.py", "function": "", "labels": ["fig:sam-tiles"], "sha256": "7d460220d0121a94eb38f23ada3974580bc1a567dd2503c13c995267d91140af"}</metadata>
+<!-- figure s11-sam-tiles from figs/S11/s11-sam-tiles.py, function tikz; fig:sam-tiles -->
+<metadata id="m3-figure">{"name": "s11-sam-tiles", "source": "figs/S11/s11-sam-tiles.py", "function": "tikz", "labels": ["fig:sam-tiles"], "sha256": "be1664067bcbf2e5dd5d16f354b6b3c6f7412b0a57f249d4078db10496f240a8", "alt": "Left, (a), 2 times the bracket x plus 3: two looped rows, each with one long tile x and 3 unit tiles. Right, (b), 2x plus 6: the 2 long tiles x under each other, and beside them the 6 unit tiles in two rows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

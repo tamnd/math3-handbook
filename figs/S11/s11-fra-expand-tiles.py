@@ -3,6 +3,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 
 def group(x0, copies, inner, left, right):
     out, y = "", 0.0
@@ -19,7 +21,13 @@ def group(x0, copies, inner, left, right):
     return out
 
 
-def tikz() -> str:
+ALT = ("Left: three looped rows, each with one long tile x and two dashed tiles minus 1; above them stands 3 times "
+       "the bracket x minus 2, and below them 3x minus 6. Right: two looped rows, each with one long tile x and "
+       "one unit tile; above them stands 2 times the bracket x plus 1, and below them 2x plus 2.")
+
+
+@figure("s11-fra-expand-tiles", alt=ALT)
+def tikz(_canvas) -> str:
     out = group(0.0, 3, ["x", "-1", "-1"], "3(x - 2)", "3x - 6")
     out += group(4.2, 2, ["x", "1"], "2(x + 1)", "2x + 2")
     return out

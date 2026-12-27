@@ -5,11 +5,18 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 TOTAL, PARTS = 15, 5
 SC = 0.32
 
 
-def tikz() -> str:
+ALT = ("A bar of 5 equal parts. The first 4 parts are tinted and together marked x. The fifth part is grey and "
+       "marked x over 4. The whole bar is marked 15.")
+
+
+@figure("s11-wri-rhind", alt=ALT)
+def tikz(_canvas) -> str:
     part = TOTAL // PARTS
     assert part * PARTS == TOTAL and 4 * part + part == TOTAL
     segs = [(part, "", "x")] * 4 + [(part, "\\tfrac{x}{4}", "n")]

@@ -1,2 +1,4 @@
 # The labels of figs/S11/s11-lik-factor-area.py in Vietnamese.
 '(a) area $4x + 12$': '(a) diện tích $4x + 12$'
+alt:
+  s11-lik-factor-area: 'Hai hình chữ nhật có chiều cao 4, mỗi hình được chia thành một phần diện tích 4x và một phần diện tích 12. Bên trái, (a), diện tích 4x cộng 12: hai chiều rộng ghi dấu hỏi. Bên phải, (b), 4 nhân với ngoặc x cộng 3: các chiều rộng là x và 3.'

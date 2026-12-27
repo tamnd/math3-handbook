@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="387.72pt" height="144.18pt" viewBox="0 0 387.72 144.18">
-<!-- figure s23-fta-winding from figs/S23/s23-fta-winding.py; fig:fta-winding -->
-<metadata id="m3-figure">{"name": "s23-fta-winding", "source": "figs/S23/s23-fta-winding.py", "function": "", "labels": ["fig:fta-winding"], "sha256": "18e53e65f2ecb19da97920a27ea77ec4e831a6196fc15561c44a90bd25a30594"}</metadata>
+<!-- figure s23-fta-winding from figs/S23/s23-fta-winding.py, function tikz; fig:fta-winding -->
+<metadata id="m3-figure">{"name": "s23-fta-winding", "source": "figs/S23/s23-fta-winding.py", "function": "tikz", "labels": ["fig:fta-winding"], "sha256": "7ad43160d205dda11715934b5c19547623212bd7337d62e64d1f6399a53aed42", "alt": "Three closed curves in the complex plane, each with a dot at 0, a dot where the curve starts and an arrowhead. (a), r equals 0.5, winds 0 times: the whole curve lies to the right of 0. (b), r equals 1, winds 2 times: a large loop and a small loop go around 0. (c), r equals 2, winds 3 times: the curve goes three times around 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

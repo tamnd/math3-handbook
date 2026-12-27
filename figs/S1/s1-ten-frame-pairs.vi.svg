@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.25pt" height="48.18pt" viewBox="0 0 379.25 48.18">
-<!-- figure s1-ten-frame-pairs from figs/S1/s1-ten-frame-pairs.py; fig:ten-frame-pairs -->
-<metadata id="m3-figure">{"name": "s1-ten-frame-pairs", "source": "figs/S1/s1-ten-frame-pairs.py", "function": "", "labels": ["fig:ten-frame-pairs"], "sha256": "e5d57a51c9c774a6b56e446e208ae2b4fec6c281ddb87b3f733687d385080e28"}</metadata>
+<!-- figure s1-ten-frame-pairs from figs/S1/s1-ten-frame-pairs.py, function tikz; fig:ten-frame-pairs -->
+<metadata id="m3-figure">{"name": "s1-ten-frame-pairs", "source": "figs/S1/s1-ten-frame-pairs.py", "function": "tikz", "labels": ["fig:ten-frame-pairs"], "sha256": "757c4562fc7b4dad2c302b45e216998d0ea39243dedea83c0ba625a8ac4641e0", "alt": "Năm khung mười ô đầy, có đồ đếm màu sẫm rồi đến màu trắng: 9 và 1, 8 và 2, 7 và 3, 6 và 4, 5 và 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

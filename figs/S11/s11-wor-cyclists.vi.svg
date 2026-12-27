@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.14pt" height="146.76pt" viewBox="0 0 337.14 146.76">
-<!-- figure s11-wor-cyclists from figs/S11/s11-wor-cyclists.py; fig:wor-cyclists -->
-<metadata id="m3-figure">{"name": "s11-wor-cyclists", "source": "figs/S11/s11-wor-cyclists.py", "function": "", "labels": ["fig:wor-cyclists"], "sha256": "415da8cbdc0ca014bae35a3b2181fcc8b66963c2a69a3fdb3c8c490adaf01248"}</metadata>
+<!-- figure s11-wor-cyclists from figs/S11/s11-wor-cyclists.py, function tikz; fig:wor-cyclists -->
+<metadata id="m3-figure">{"name": "s11-wor-cyclists", "source": "figs/S11/s11-wor-cyclists.py", "function": "tikz", "labels": ["fig:wor-cyclists"], "sha256": "a5f54cfd0c8368458e5a456230f75facd4892fecff6c784bdb77450976a0310e", "alt": "Ba trục số từ 0 đến 60 km, với dấu tròn cho A, 18 km/h, và dấu vuông cho B, 12 km/h. (a), t bằng 0: A ở 0 và B ở 60, cách nhau 60 km. (b), t bằng 1: A ở 18 và B ở 48, cách nhau 30 km. (c), t bằng 2: cả hai ở 36."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

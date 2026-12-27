@@ -5,3 +5,5 @@
 'bus 4': 'xe 4'
 'bus 5': 'xe 5'
 'empty seats': 'chỗ trống'
+alt:
+  s11-wor-buses: 'Năm thanh dài bằng nhau cho xe 1 đến xe 5. Bốn thanh đầu đầy và ghi 50. Thanh của xe 5 chỉ được tô đến 30, phần còn lại vẽ nét đứt và ghi chỗ trống.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="186.17pt" height="80.53pt" viewBox="0 0 186.17 80.53">
-<!-- figure s11-let-powers from figs/S11/s11-let-powers.py; fig:let-powers -->
-<metadata id="m3-figure">{"name": "s11-let-powers", "source": "figs/S11/s11-let-powers.py", "function": "", "labels": ["fig:let-powers"], "sha256": "95b1ccedecd5c03dd5fa0aa3d8c10e96db64fd156afd827548cc21f500fbe394"}</metadata>
+<!-- figure s11-let-powers from figs/S11/s11-let-powers.py, function tikz; fig:let-powers -->
+<metadata id="m3-figure">{"name": "s11-let-powers", "source": "figs/S11/s11-let-powers.py", "function": "tikz", "labels": ["fig:let-powers"], "sha256": "ac35bf27a5e8c46fc673d9e88c4d4f2780644aa80abda9be8ff30d8eba8a36f8", "alt": "Left, (a): two squares of 3 rows of 3 small squares, with 2 n squared equals 2 times 3 squared equals 18. Right, (b): one square of 6 rows of 6 small squares, with 2n, squared, equals 6 squared equals 36."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

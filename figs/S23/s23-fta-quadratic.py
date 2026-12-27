@@ -8,6 +8,8 @@ two roots is 1. Method: the script checks p(2 + i) = p(-i) = 0 exactly in comple
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -141,7 +143,12 @@ def curve(pts, opt="curve, accent", dx=0.0, k=1.0):
 S = 1.1
 
 
-def tikz() -> str:
+ALT = ("A complex plane with the two dots 2 plus i and minus i. A dashed segment joins them and passes through the "
+       "open dot 1 on the real axis, in the middle of the segment.")
+
+
+@figure("s23-fta-quadratic", alt=ALT)
+def tikz(_canvas) -> str:
     cs = [1, -2, 1 - 2j]
     a, b = 2 + 1j, -1j
     assert pval(cs, a) == 0 and pval(cs, b) == 0

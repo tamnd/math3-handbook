@@ -4,10 +4,17 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 STARTS = [1, 2, 3, 4]
 
 
-def tikz() -> str:
+ALT = ("Four circles with the numbers 1, 2, 3 and 4 on the left. Under the words times 0 an arrow goes from each "
+       "of them to one circle 0 on the right. Beside the circle 0 stands divided by 0 with a question mark.")
+
+
+@figure("s11-und-zero", alt=ALT)
+def tikz(_canvas) -> str:
     assert all(s * 0 == 0 for s in STARTS)
     out = f"\\node[draw=ink, fill=accent!20, circle, minimum size=0.8cm, line width={VECTOR}pt] (z) at (4,0) {{$0$}};\n"
     for i, s in enumerate(STARTS):

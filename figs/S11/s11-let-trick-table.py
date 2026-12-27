@@ -4,10 +4,18 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from fractions import Fraction
 
+from mhb.figlib import figure  # noqa: E402
+
 STARTS = [1, 4, 7, 10, 25, 100]
 
 
-def tikz() -> str:
+ALT = ("A table with the starting numbers 1, 4, 7, 10, 25 and 100 and one row for each step: double it, add 6, "
+       "halve it, take away the start. For 100 the rows give 200, 206, 103 and 3. The last row is tinted and has 3 "
+       "in every column.")
+
+
+@figure("s11-let-trick-table", alt=ALT)
+def tikz(_canvas) -> str:
     rows = [["{Start}"] + [num(s) for s in STARTS]]
     names = ["{Double it}", "{Add 6}", "{Halve it}", "{Take away the start}"]
     vals = [[2 * s for s in STARTS], [2 * s + 6 for s in STARTS], [Fraction(2 * s + 6, 2) for s in STARTS],

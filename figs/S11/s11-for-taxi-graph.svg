@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="210.92pt" height="171.66pt" viewBox="0 0 210.92 171.66">
-<!-- figure s11-for-taxi-graph from figs/S11/s11-for-taxi-graph.py; fig:for-taxi-graph -->
-<metadata id="m3-figure">{"name": "s11-for-taxi-graph", "source": "figs/S11/s11-for-taxi-graph.py", "function": "", "labels": ["fig:for-taxi-graph"], "sha256": "27fe9bd570dab3d75eca2fbdab1579305f12435dfc6bdf0658f5bcb64d0de330"}</metadata>
+<!-- figure s11-for-taxi-graph from figs/S11/s11-for-taxi-graph.py, function tikz; fig:for-taxi-graph -->
+<metadata id="m3-figure">{"name": "s11-for-taxi-graph", "source": "figs/S11/s11-for-taxi-graph.py", "function": "tikz", "labels": ["fig:for-taxi-graph"], "sha256": "e75806192700e0e342809c0c24036dc0aa35bb746084cfa36614919410890cc1", "alt": "Eleven dots on a grid for k from 0 to 10, rising in a straight row from height 3 to height 23. A dashed arrow goes from 19 on the C axis across to a dot, and a second one goes from that dot down to 8 on the k axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

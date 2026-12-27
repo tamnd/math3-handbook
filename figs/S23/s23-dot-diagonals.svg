@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="113.95pt" height="94.19pt" viewBox="0 0 113.95 94.19">
-<!-- figure s23-dot-diagonals from figs/S23/s23-dot-diagonals.py; fig:dot-diagonals -->
-<metadata id="m3-figure">{"name": "s23-dot-diagonals", "source": "figs/S23/s23-dot-diagonals.py", "function": "", "labels": ["fig:dot-diagonals"], "sha256": "7f50cc1365c88e691f62768bdaaee17ba81984bf57e6f61482acc63efb7eb190"}</metadata>
+<!-- figure s23-dot-diagonals from figs/S23/s23-dot-diagonals.py, function tikz; fig:dot-diagonals -->
+<metadata id="m3-figure">{"name": "s23-dot-diagonals", "source": "figs/S23/s23-dot-diagonals.py", "function": "tikz", "labels": ["fig:dot-diagonals"], "sha256": "85dc9cbe765499ab202bff24d7eb0f1257c8ef6ee29b1de9d6a59120bd7b6fa5", "alt": "A tinted parallelogram on a grid with the sides u and v from O. One coloured diagonal, u plus v, goes from O to the opposite corner. The other, u minus v, goes from the end of v to the end of u."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

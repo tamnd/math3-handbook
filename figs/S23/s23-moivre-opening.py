@@ -7,6 +7,8 @@ checks the list against sqrt(2)^n (cos(n pi/4) + i sin(n pi/4)) and draws the sp
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -96,7 +98,14 @@ def polar(r, t):
 S = 0.3
 
 
-def tikz() -> str:
+ALT = ("A spiral in the complex plane through the dots 1, 1 plus i and the powers of 1 plus i with the exponents 2 "
+       "to 8. It turns counterclockwise and moves away from the origin. Dashed lines from the origin to the dots "
+       "are one eighth of a turn apart, so the dot with the exponent 8 lies again on the positive real axis, far "
+       "to the right.")
+
+
+@figure("s23-moivre-opening", alt=ALT)
+def tikz(_canvas) -> str:
     z = 1 + 1j
     pts = [z ** n for n in range(9)]
     assert pts == [1, 1 + 1j, 2j, -2 + 2j, -4, -4 - 4j, -8j, 8 - 8j, 16]

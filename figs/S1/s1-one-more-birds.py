@@ -9,6 +9,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 
 SCALE = 1.0  # drawn at print size: see the width in the text
 STEP = 1.55
@@ -52,5 +54,11 @@ def panel_b(y: float) -> str:
     return o
 
 
-def tikz() -> str:
+ALT = ("Two wires with birds. Top, (a): 5 birds sit in a row, and a white bird has just landed at the end; an "
+       "arrow points down to it. Bottom, (b): 4 birds sit in a row, the fifth place is an empty dashed ring, and a "
+       "white bird flies away from it.")
+
+
+@figure("s1-one-more-birds", alt=ALT)
+def tikz(_canvas) -> str:
     return scaled(panel_a(2.2) + panel_b(0.0), SCALE)

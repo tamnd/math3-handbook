@@ -8,9 +8,17 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
-def tikz() -> str:
+ALT = ("Three flat shapes. (a) A triangle with a dot at each of its 3 corners; an arrow points to the top one with "
+       "the word corner, and the bottom line is darker, with the word side. (b) A rectangle with a dot at each of "
+       "its 4 corners. (c) A circle, with no corners.")
+
+
+@figure("s1-sides-corners", alt=ALT)
+def tikz(_canvas) -> str:
     tri = [(0.2, 0.0), (3.2, 0.0), (1.4, 2.6)]
     rect = [(4.8, 0.0), (8.4, 0.0), (8.4, 2.2), (4.8, 2.2)]
     o = poly(tri, "accent!15") + corners(tri, 0.11)

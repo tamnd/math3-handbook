@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="266.79pt" height="182.57pt" viewBox="0 0 266.79 182.57">
-<!-- figure s1-apple-missed from figs/S1/s1-apple-missed.py; fig:apple-missed -->
-<metadata id="m3-figure">{"name": "s1-apple-missed", "source": "figs/S1/s1-apple-missed.py", "function": "", "labels": ["fig:apple-missed"], "sha256": "605d2535f54695c63291a52466fbcef7baa31a422c0387d43856fd69d80d304b"}</metadata>
+<!-- figure s1-apple-missed from figs/S1/s1-apple-missed.py, function tikz; fig:apple-missed -->
+<metadata id="m3-figure">{"name": "s1-apple-missed", "source": "figs/S1/s1-apple-missed.py", "function": "tikz", "labels": ["fig:apple-missed"], "sha256": "a35ea345aeaec15a73b01c8ee6f11b9c46166fc39d67c3ef884285fc2ae341df", "alt": "Seven apples. Six of them have a number beside them, from 1 to 6. One apple inside a dashed circle has a question mark in place of a number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

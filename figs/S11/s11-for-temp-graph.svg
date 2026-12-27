@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="231.16pt" height="175.69pt" viewBox="0 0 231.16 175.69">
-<!-- figure s11-for-temp-graph from figs/S11/s11-for-temp-graph.py; fig:for-temp-graph -->
-<metadata id="m3-figure">{"name": "s11-for-temp-graph", "source": "figs/S11/s11-for-temp-graph.py", "function": "", "labels": ["fig:for-temp-graph"], "sha256": "368f01f0de51c6bb7f87ea3742fc9704e5ab916f5043cc2234dbcb0c582fce20"}</metadata>
+<!-- figure s11-for-temp-graph from figs/S11/s11-for-temp-graph.py, function tikz; fig:for-temp-graph -->
+<metadata id="m3-figure">{"name": "s11-for-temp-graph", "source": "figs/S11/s11-for-temp-graph.py", "function": "tikz", "labels": ["fig:for-temp-graph"], "sha256": "90cfde9d1242363d0b40e6e917fd5d43f9e8ac2fba50942fc60a280ca7568ce3", "alt": "A rising line F equals 1.8 C plus 32 on a grid for C from minus 10 to 40. A dashed arrow goes from 86 on the F axis across to a dot on the line, and a second one goes from that dot down to 30 on the C axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -8,6 +8,8 @@ one vertex at 1. Method: w^k = cos(2 pi k/n) + i sin(2 pi k/n), k = 0, ..., n - 
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -87,7 +89,13 @@ S = 1.05
 SHIFT = 2.95
 
 
-def tikz() -> str:
+ALT = ("Four regular polygons in the unit circle, each with one corner at 1 and the next corner counterclockwise "
+       "marked omega: a triangle for n equals 3, a square for n equals 4, a pentagon for n equals 5 and a hexagon "
+       "for n equals 6.")
+
+
+@figure("s23-unity-polygons", alt=ALT)
+def tikz(_canvas) -> str:
     out = [STYLE]
     for j, n in enumerate([3, 4, 5, 6]):
         dx = j * SHIFT

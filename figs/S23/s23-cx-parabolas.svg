@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.66pt" height="201.88pt" viewBox="0 0 351.66 201.88">
-<!-- figure s23-cx-parabolas from figs/S23/s23-cx-parabolas.py; fig:cx-parabolas -->
-<metadata id="m3-figure">{"name": "s23-cx-parabolas", "source": "figs/S23/s23-cx-parabolas.py", "function": "", "labels": ["fig:cx-parabolas"], "sha256": "de9cac5350d050df1743b45c1c079dd31ea672099ff4c35ed01e17b43c9ed1b0"}</metadata>
+<!-- figure s23-cx-parabolas from figs/S23/s23-cx-parabolas.py, function tikz; fig:cx-parabolas -->
+<metadata id="m3-figure">{"name": "s23-cx-parabolas", "source": "figs/S23/s23-cx-parabolas.py", "function": "tikz", "labels": ["fig:cx-parabolas"], "sha256": "38f19a8293591156fd191b1d0e1648d5fb8e195ce1077a8063776e0b5e055607", "alt": "Three parabolas that open upwards. (a), D equals 16: the vertex is (1, minus 4), and the curve crosses the x axis at minus 1 and at 3. (b), D equals 0: the vertex (1, 0) lies on the x axis. (c), D equals minus 16: the vertex is (1, 4), and the whole curve lies above the x axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

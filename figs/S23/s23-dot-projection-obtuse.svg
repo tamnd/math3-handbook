@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="164.12pt" height="103.6pt" viewBox="0 0 164.12 103.6">
-<!-- figure s23-dot-projection-obtuse from figs/S23/s23-dot-projection-obtuse.py; fig:dot-projection-obtuse -->
-<metadata id="m3-figure">{"name": "s23-dot-projection-obtuse", "source": "figs/S23/s23-dot-projection-obtuse.py", "function": "", "labels": ["fig:dot-projection-obtuse"], "sha256": "2d5ae8985b04a9d37071bc0167758934656d6bd0a8ba0afe3ad2c50488648114"}</metadata>
+<!-- figure s23-dot-projection-obtuse from figs/S23/s23-dot-projection-obtuse.py, function tikz; fig:dot-projection-obtuse -->
+<metadata id="m3-figure">{"name": "s23-dot-projection-obtuse", "source": "figs/S23/s23-dot-projection-obtuse.py", "function": "tikz", "labels": ["fig:dot-projection-obtuse"], "sha256": "94af70e9f678d7b3848bb7fda3fd880d6dd3fc05e2b5520390bfb48a7f5caabb", "alt": "On a grid the arrow v goes from O to the right and slightly up, and the arrow u goes up to the left. The angle theta between them is obtuse. A dashed line from the end of u meets the line of v at a right angle on the other side of O, and the coloured arrow proj v u goes from O to that point, against v."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

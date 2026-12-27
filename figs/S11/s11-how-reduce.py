@@ -5,6 +5,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from fractions import Fraction
 
+from mhb.figlib import figure  # noqa: E402
+
 # (TeX of the equation, left side as a function, right side as a function)
 EQS = [
     ("5x - 2(x - 4) = x + 2", lambda x: 5 * x - 2 * (x - 4), lambda x: x + 2),
@@ -20,7 +22,13 @@ def coeffs(f):
     return p, q
 
 
-def tikz() -> str:
+ALT = ("A table of three equations with the form a x equals b, the numbers a and b, and the solutions. The first "
+       "equation becomes 2x equals minus 6, with the solution minus 3. The second becomes 0x equals minus 5, with "
+       "no solution. The third becomes 0x equals 0, and every number is a solution.")
+
+
+@figure("s11-how-reduce", alt=ALT)
+def tikz(_canvas) -> str:
     rows = [["{equation}", "{form $ax = b$}", "a", "b", "{solutions}"]]
     for tex, f, g in EQS:
         (p1, q1), (p2, q2) = coeffs(f), coeffs(g)

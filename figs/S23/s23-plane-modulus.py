@@ -6,6 +6,8 @@ with abs() of Python complex numbers and checks them against Pythagoras' theorem
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -139,7 +141,13 @@ def arc(v, a, b, r=0.6, dx=0.0, col="ink!70", text=None, d=0.32, opt="constr"):
         out += "\n" + rf"\node[{col.split('!')[0]}] at {P(add(v, ((r + d) * math.cos(tm), (r + d) * math.sin(tm))), dx)} {{{text}}};"
     return out
 
-def tikz() -> str:
+ALT = ("Two right triangles on grids. Left, (a), the modulus of 3 plus 4i equals 5: the sides are 3 and 4, and the "
+       "arrow from 0 to z equals 3 plus 4i has the length 5. Right, (b), the distance: the points z equals 1 plus "
+       "4i and w equals 5 plus i are joined by a segment of length 5, and the dashed sides are 4 and 3.")
+
+
+@figure("s23-plane-modulus", alt=ALT)
+def tikz(_canvas) -> str:
     z = 3 + 4j
     assert abs(z) == 5 and math.hypot(3, 4) == 5
     O = (0, 0)
