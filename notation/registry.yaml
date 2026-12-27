@@ -17267,6 +17267,9 @@ symbols:
   - latex: 'D_t F'
     meaning: 'the Malliavin derivative at the time t of a functional F of a Brownian path'
     volume: P6
+  - latex: 'M^*_t'
+    meaning: 'the running maximum \sup_{s \le t} |M_s| of a continuous local martingale M'
+    volume: P6
   # T8 Diophantine Approximation, Chapter 10
   - latex: 'M_S'
     meaning: 'the infinite places of a number field together with the places of the primes in the finite set S'
@@ -17583,9 +17586,6 @@ symbols:
     meaning: 'the linear symplectic width of a set A, as w_L(A), the supremum of \pi r^2 over the balls of radius r that an affine symplectic map puts into A'
     concept: linear-symplectic-width
     volume: G16
-  - latex: 'M^*_t'
-    meaning: 'the running maximum \sup_{s \le t} |M_s| of a continuous local martingale M'
-    volume: P6
   # P7 Mathematical Statistics, Chapter 3
   - latex: 'I_T'
     meaning: 'the information matrix of the law of a statistic T'
