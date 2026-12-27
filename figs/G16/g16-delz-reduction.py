@@ -55,6 +55,6 @@ def draw(a, b):
     m = s(CENTER)
     b.point(m, color="series2", r=2.0)
     b.path([m, m + 0.45 * np.ones(3)], color="series2", width=1.4, arrow="->")
-    b.label(m + 0.45 * np.ones(3), "N", pos="right", size="footnotesize", color="series2")
+    b.label(m + 0.45 * np.ones(3), "N", pos="left", size="footnotesize", color="series2")
     a.caption = "the triangle"
     b.caption = "a section of the orthant"

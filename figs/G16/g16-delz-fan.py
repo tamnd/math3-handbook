@@ -38,7 +38,7 @@ def draw(a, b, c):
         p.path(poly, color="series1", width=1.4, closed=True)
         for u, v, nu, col in zip(poly, poly[1:] + poly[:1], NU, COLORS):
             m = np.add(u, v) / 2
-            p.arrow(m, m + 0.36 * np.array(nu), color=col, width=1.3)
+            p.arrow(m, m + 0.27 * np.array(nu), color=col, width=1.3)
     mid, r = np.array([0.6, 1.55]), 1.15
     for i in range(4):
         w = np.radians(np.linspace(START + TURNS[i], START + TURNS[i + 1], 40))
