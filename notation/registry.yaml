@@ -209,6 +209,9 @@ symbols:
         meaning: 'row i of the matrix A of a linear system, as a_i'
       - scope: N24/03-hilbert-schmidt-kernels
         meaning: 'the approximation number a_n(T), the distance of T to the operators of rank less than n'
+      - scope: N24/10-toeplitz-szego
+        meaning: 'the Fourier coefficient of a function a on the circle, as a_k'
+        concept: fourier-coefficient
   - latex: '[A \mid \mathbf{b}]'
     meaning: the augmented matrix of the system Ax = b
     concept: augmented-matrix
@@ -354,6 +357,9 @@ symbols:
     local:
       - scope: D7/06-set-systems
         meaning: the down-shift D_x(F) of a family F of sets, which removes x from each member where the result is new
+      - scope: N24/10-toeplitz-szego
+        meaning: 'the Toeplitz determinant, the determinant of the matrix (a_{j-k}) of size n, as D_n(a)'
+        concept: toeplitz-determinant
   - latex: 'E_{.}(.)'
     meaning: the elementary matrix of the row operation R_i -> R_i + c R_j
     concept: elementary-matrix
@@ -1059,6 +1065,9 @@ symbols:
       - scope: P5/12-multiuser-channels
         meaning: 'the power of a signal, as P_1 and P_2 for two senders'
         concept: power-constraint
+      - scope: N24/10-toeplitz-szego
+        meaning: 'the orthogonal projection of L^2(\mathbb{T}) onto H^2'
+        concept: hardy-space-circle
   - latex: 'Q'
     meaning: a matrix with orthonormal columns
     concept: qr-factorization
@@ -1355,6 +1364,9 @@ symbols:
         meaning: 'the antipode of a Hopf algebra'
       - scope: C7/06-matching-polytope
         meaning: 'the slack matrix of a polytope: the entry (i, j) is the slack of inequality i at the point j'
+      - scope: N24/10-toeplitz-szego
+        meaning: 'the shift T(z) on H^2, the multiplication by z'
+        concept: shift-operator
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -3376,6 +3388,8 @@ symbols:
         meaning: 'the cube [0, n)^d in Z^d, as Q_n'
       - scope: G9/07-handle-decompositions
         meaning: 'the intersection form Q_W of a compact oriented manifold W with boundary, or the linking matrix Q_L of a framed link L'
+      - scope: N24/10-toeplitz-szego
+        meaning: 'the projection I - \Pi_n of H^2 onto the functions whose first n coefficients are 0, as Q_n'
   - latex: 'V(.)'
     meaning: the vertex set of a graph G
     concept: graph-vertex
@@ -3681,6 +3695,9 @@ symbols:
         meaning: the Turán graph T_r(n), the complete r-partite graph on n vertices with parts of almost equal sizes
       - scope: N23/02-euler-maclaurin
         meaning: 'the correction term with index j for \zeta(s), as T_j(s)'
+      - scope: N24/10-toeplitz-szego
+        meaning: 'the Toeplitz matrix (a_{j-k}) of size n of a symbol a, as T_n(a)'
+        concept: toeplitz-determinant
   - latex: 'S_{.}(.)'
     meaning: Simpson's rule with n panels for the integral of f, n even, as S_n(f)
     concept: simpson-rule
@@ -5068,6 +5085,8 @@ symbols:
         meaning: the circle R/2piZ with the measure dtheta/2pi
       - scope: G17/10-mapping-class-groups
         meaning: 'the torus \mathbb{R}^2/\mathbb{Z}^2'
+      - scope: N24/10-toeplitz-szego
+        meaning: 'the unit circle in \mathbb{C}, with the measure d\theta/2\pi'
   - latex: 'V_4'
     meaning: the Klein four-group
     concept: klein-four-group
@@ -5283,6 +5302,9 @@ symbols:
         concept: product-torus-lagrangian
       - scope: N24/04-abel-radon
         meaning: 'the time of descent of a bead from rest at the height h, as T(h)'
+      - scope: N24/10-toeplitz-szego
+        meaning: 'the Toeplitz operator f \mapsto P(af) on H^2, as T(a)'
+        concept: toeplitz-operator
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)
@@ -6045,6 +6067,8 @@ symbols:
         meaning: 'the plane of the lines through a point a, as \Pi_a, or of the lines in a plane h, as \Pi_h'
       - scope: T8/09-subspace-theorem
         meaning: 'the parametric convex body of the x with |L_i(x)| \leq Q^{c_i} for all i, as \Pi_c(Q)'
+      - scope: N24/10-toeplitz-szego
+        meaning: 'the orthogonal projection of H^2 onto the polynomials of degree less than n, as \Pi_n'
   - latex: '\hat{0}'
     meaning: the least element of a poset; \hat{1} is the greatest element
     concept: graded-poset
@@ -6402,6 +6426,9 @@ symbols:
         meaning: 'the height of a rational subspace S, the covolume of the lattice S \cap \mathbb{Z}^n, as H(S)'
       - scope: C9/09-zero-knowledge
         meaning: the hash that replaces the challenge
+      - scope: N24/10-toeplitz-szego
+        meaning: 'the Hankel operator with the matrix (a_{j+k+1}), as H(a)'
+        concept: hankel-operator
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -9077,6 +9104,9 @@ symbols:
         meaning: 'the set of the group-like elements of a coalgebra'
       - scope: N24/01-volterra-equations
         meaning: 'the probability that a life is longer than t, the integral of f over (t, \infty)'
+      - scope: N24/10-toeplitz-szego
+        meaning: 'the geometric mean of a function a \ge 0 on the circle, the exponential of the mean of \log a, as G(a)'
+        concept: szego-first-limit-theorem
   - latex: '\operatorname{parent}(.)'
     meaning: the parent of a column in the elimination tree, the first nonzero below its diagonal in L
     concept: elimination-tree
@@ -11337,6 +11367,8 @@ symbols:
         meaning: 'the unit of the Day convolution, the functor \mathcal{A}(I, -)'
       - scope: G16
         meaning: 'a complex structure on a vector space, a linear map with the square -1, or an almost complex structure on a manifold'
+      - scope: N24/10-toeplitz-szego
+        meaning: 'the reflection on L^2(\mathbb{T}), (Jf)(z) = z^{-1} f(z^{-1})'
   # N7 Functional Analysis, Chapter 5
   - latex: 'B_X'
     meaning: the open unit ball of a normed space X, the x with ||x|| < 1
@@ -12241,6 +12273,9 @@ symbols:
         meaning: 'a square matrix of independent N(0, 1) entries'
       - scope: C9/02-pseudorandomness
         meaning: 'a pseudorandom generator, which stretches a seed of lambda bits to l(lambda) bits'
+      - scope: N24/10-toeplitz-szego
+        meaning: 'the number e^{b_0}, the exponential of the mean of b = \log a'
+        concept: strong-szego-limit-theorem
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
@@ -19062,6 +19097,41 @@ symbols:
   - latex: 'g_l(.)'
     meaning: 'the Fourier coefficient of Rf(\varphi, p) in the angle \varphi, as g_l(p), where f_l(r) is the one of f'
     concept: cormack-formula
+    volume: N24
+  # N24 Integral Equations, Chapter 10
+  - latex: 'H^2'
+    meaning: 'the Hardy space of the circle, the functions in L^2(\mathbb{T}) without negative Fourier coefficients'
+    concept: hardy-space-circle
+    volume: N24
+  - latex: 'H^\infty'
+    meaning: 'the bounded functions in the Hardy space H^2 of the circle'
+    concept: hardy-space-circle
+    volume: N24
+  - latex: 'dm'
+    meaning: 'the measure d\theta/2\pi of the unit circle'
+    volume: N24
+  - latex: 'f_r'
+    meaning: 'the function f(rz) on the circle, for f in H^2 and 0 \le r < 1'
+    volume: N24
+  - latex: '\tilde a'
+    meaning: 'the function \tilde a(z) = a(z^{-1})'
+    volume: N24
+  - latex: '\lambda_j^{(n)}'
+    meaning: 'the eigenvalues of the Toeplitz matrix T_n(a) of a real symbol a, in rising order'
+    concept: toeplitz-determinant
+    volume: N24
+  - latex: '\mathcal{W}'
+    meaning: 'the functions b on the circle for which the sums of |b_k| and of |k| |b_k|^2 are finite'
+    volume: N24
+  - latex: 'b_\pm'
+    meaning: 'the two halves of b = \log a, the sums over the positive and over the negative powers of z'
+    volume: N24
+  - latex: 'a_\pm'
+    meaning: 'the exponentials e^{b_\pm} of the two halves of b = \log a'
+    volume: N24
+  - latex: '\omega_{\alpha, \beta}'
+    meaning: 'the symbol |1 - z|^{2\alpha} e^{i\beta(\theta - \pi)} on the circle'
+    concept: fisher-hartwig-symbol
     volume: N24
   # F8 Model Theory, Chapter 3
   - latex: '\mathbb{K}'
