@@ -15288,6 +15288,107 @@
   home: N24/06-cauchy-plemelj/06-plem-circle
   prerequisites: [singular-cauchy-operator]
   mathlib: none
+# N24 Integral Equations, Chapter 10
+- id: toeplitz-determinant
+  term:
+    en: Toeplitz determinant
+    vi: định thức Toeplitz
+  forms:
+    en: [Toeplitz determinants]
+    vi: []
+  home: N24/10-toeplitz-szego/01-tplz-opening
+  prerequisites: [determinant, fourier-coefficient]
+  mathlib: none
+- id: hardy-space-circle
+  term:
+    en: Hardy space of the circle
+    vi: không gian Hardy của đường tròn
+  forms:
+    en: [Hardy spaces of the circle]
+    vi: []
+  home: N24/10-toeplitz-szego/02-tplz-hardy
+  prerequisites: [hilbert-space, fourier-series, lp-space]
+  mathlib: none
+- id: outer-function
+  term:
+    en: outer function
+    vi: hàm ngoài
+  forms:
+    en: [outer functions]
+    vi: []
+  home: N24/10-toeplitz-szego/02-tplz-hardy
+  prerequisites: [hardy-space-circle, holomorphic-function, poisson-kernel]
+  mathlib: none
+- id: toeplitz-operator
+  term:
+    en: Toeplitz operator
+    vi: toán tử Toeplitz
+  forms:
+    en: [Toeplitz operators]
+    vi: []
+  home: N24/10-toeplitz-szego/03-tplz-toeplitz
+  prerequisites: [hardy-space-circle, orthogonal-projection, bounded-operator]
+  mathlib: none
+- id: toeplitz-symbol
+  term:
+    en: symbol of a Toeplitz operator
+    vi: ký hiệu của toán tử Toeplitz
+  forms:
+    en: [symbol of the Toeplitz operator, symbols of Toeplitz operators]
+    vi: []
+  home: N24/10-toeplitz-szego/03-tplz-toeplitz
+  prerequisites: [toeplitz-operator]
+  mathlib: none
+- id: hankel-operator
+  term:
+    en: Hankel operator
+    vi: toán tử Hankel
+  forms:
+    en: [Hankel operators]
+    vi: []
+  home: N24/10-toeplitz-szego/03-tplz-toeplitz
+  prerequisites: [hardy-space-circle, orthogonal-projection, bounded-operator]
+  mathlib: none
+- id: nehari-theorem
+  term:
+    en: "Nehari's theorem"
+    vi: định lý Nehari
+  forms:
+    en: [theorem of Nehari]
+    vi: []
+  home: N24/10-toeplitz-szego/04-tplz-hankel
+  prerequisites: [hankel-operator, operator-norm]
+  mathlib: none
+- id: szego-first-limit-theorem
+  term:
+    en: first limit theorem of Szegő
+    vi: định lý giới hạn thứ nhất của Szegő
+  forms:
+    en: ["Szegő's first limit theorem"]
+    vi: []
+  home: N24/10-toeplitz-szego/05-tplz-first-szego
+  prerequisites: [toeplitz-determinant, hardy-space-circle, outer-function]
+  mathlib: none
+- id: strong-szego-limit-theorem
+  term:
+    en: strong limit theorem of Szegő
+    vi: định lý giới hạn mạnh của Szegő
+  forms:
+    en: ["Szegő's strong limit theorem"]
+    vi: []
+  home: N24/10-toeplitz-szego/08-tplz-strong-szego
+  prerequisites: [toeplitz-determinant, toeplitz-operator, hankel-operator, determinant-trace-class]
+  mathlib: none
+- id: fisher-hartwig-symbol
+  term:
+    en: Fisher-Hartwig symbol
+    vi: ký hiệu Fisher-Hartwig
+  forms:
+    en: [Fisher-Hartwig symbols]
+    vi: []
+  home: N24/10-toeplitz-szego/09-tplz-singular
+  prerequisites: [strong-szego-limit-theorem]
+  mathlib: none
 - id: laplace-method
   term:
     en: "Laplace's method"
