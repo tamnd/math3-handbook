@@ -8,9 +8,9 @@ reviewed_by: ""
 
 Chương này đã bắt đầu với số học đúng. Mục này trở lại với các mô hình của $\mathsf{PA}$ (@def:pa-peano-arithmetic) và dùng định lý bỏ qua kiểu để dựng các mở rộng có một hình dạng định trước. Sau đó, mục này xét một mô hình trong đó câu Gödel là sai.
 
-## Mở rộng về cuối
+## Mở rộng cuối
 
-Cho $\mathfrak{M} \preccurlyeq \mathfrak{N}$ là các mô hình của $\mathsf{PA}$. Khi đó $\mathfrak{N}$ là một **mở rộng về cuối** của $\mathfrak{M}$ nếu mỗi phần tử của $N \setminus M$ nằm trên mỗi phần tử của $M$. Một cách tương đương, nếu $b \in N$, $a \in M$ và $b < a$, thì $b \in M$. Theo phần 2 của @prop:pa-standard-initial, mỗi mô hình của số học đúng là một mở rộng về cuối của mô hình chuẩn, nếu ta đồng nhất mô hình chuẩn với phần chuẩn như trong Mục 8.1.
+Cho $\mathfrak{M} \preccurlyeq \mathfrak{N}$ là các mô hình của $\mathsf{PA}$. Khi đó $\mathfrak{N}$ là một **mở rộng cuối** của $\mathfrak{M}$ nếu mỗi phần tử của $N \setminus M$ nằm trên mỗi phần tử của $M$. Một cách tương đương, nếu $b \in N$, $a \in M$ và $b < a$, thì $b \in M$. Theo phần 2 của @prop:pa-standard-initial, mỗi mô hình của số học đúng là một mở rộng cuối của mô hình chuẩn, nếu ta đồng nhất mô hình chuẩn với phần chuẩn như trong Mục 8.1.
 
 Chứng minh của định lý cần một nguyên lý chuồng bồ câu bên trong một mô hình. Trong nguyên lý này, $\psi(x, y)$ là một $\mathcal{L}_A$-công thức có tham số từ $M$. Vì các tiên đề quy nạp trong @def:pa-induction-schema bắt đầu bằng $\forall y_1 \cdots \forall y_m$, các tiên đề ấy cũng đúng trong $\mathfrak{M}$ đối với các công thức có tham số.
 
@@ -88,5 +88,5 @@ Nói theo ngôn từ của chương này, đặt $T = \mathsf{PA} \cup \{\neg G\
 
 1. Có phải các mở rộng sơ cấp về cuối thực sự của $\mathfrak{N}$ chính là các mô hình không chuẩn của số học đúng?
 2. Trong chứng minh của @thm:omty-end-extension, vì sao $\Sigma_a$ không phải là một kiểu bộ phận của $T$ khi $a$ là phần tử chuẩn?
-3. Mô hình trong @cor:omty-omega-one-like có phải là một mở rộng về cuối của mỗi $\mathfrak{M}_\alpha$ không?
+3. Mô hình trong @cor:omty-omega-one-like có phải là một mở rộng cuối của mỗi $\mathfrak{M}_\alpha$ không?
 :::
