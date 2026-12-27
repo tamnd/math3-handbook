@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-dhol-polyhedron.py in Vietnamese.
+'(a)~bound 1.2': '(a)~cận 1.2'
+'(b)~bound 0.9': '(b)~cận 0.9'
+alt:
+  n15-dhol-polyhedron: "Hai hình trong mặt phẳng với các điểm -1, 0 và 1. Bên trái: một vùng được tô màu, có eo hẹp tại 0. Vùng này được giới hạn ở phía trên và phía dưới bởi một đường cong có hai chỗ phình, và ở tận cùng bên trái và bên phải bởi các cung của đường tròn bán kính 1.4. Bên phải: hai hình bầu dục được tô màu, một quanh -1 và một quanh 1, nằm bên trong đường tròn nét đứt, với 0 là một chấm rỗng ở giữa chúng."

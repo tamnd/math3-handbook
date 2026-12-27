@@ -16,7 +16,7 @@ Y = [(3.05 + 0.28 * sin(2 * pi * t / 60), 0.18 + (H - 0.36) * t / 60) for t in r
 assert all(CUTS[1] < x < CUTS[2] and 0 < y < H for x, y in Y)
 
 ALT = ("A rectangle X that two vertical lines cut into three shaded parts X1, X2 and X3. In the middle part a thin "
-       "wavy curve, named Y, runs from the bottom to the top.")
+       "wavy curve, named Y, runs from near the bottom to near the top.")
 
 
 @figure("f8-morr-degree", size=(FULL * 0.72, 1.7), alt=ALT)

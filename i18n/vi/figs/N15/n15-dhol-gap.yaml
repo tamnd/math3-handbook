@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-dhol-gap.py in Vietnamese.
+'(a)~two circles': '(a)~hai đường tròn'
+'(b)~three radii': '(b)~ba bán kính'
+alt:
+  n15-dhol-gap: "Hai đồ thị. Bên trái: môđun theo góc từ 0 đến 2 pi. Đường cong ứng với bán kính 0.99 có nhiều đỉnh hẹp. Đỉnh cao nhất khoảng 6.3 tại 0 và 2 pi, và có một đỉnh khoảng 4.3 tại pi. Đường cong ứng với bán kính 0.9 trơn tru hơn, phần lớn nằm thấp hơn và có độ cao 3 tại 0. Bên phải: ba hàng chấm theo m từ 1 đến 10. Từ m = 6 trở đi, mỗi hàng tăng khoảng 1 ở mỗi bước. Hàng ứng với góc 0 nằm cao nhất."
