@@ -27,7 +27,7 @@ Sau chương này bạn có thể:
 3. tìm mô hình nguyên tố của một lý thuyết, hoặc chứng minh rằng lý thuyết ấy không có mô hình nguyên tố;
 4. quyết định một lý thuyết có đúng một mô hình đếm được hay không, và đếm các kiểu của lý thuyết ấy;
 5. đếm các mô hình đếm được của một lý thuyết trong các ví dụ;
-6. dựng các mở rộng sơ cấp về cuối của các mô hình của số học, và các mô hình của phủ định của câu Gödel.
+6. dựng các mở rộng cuối sơ cấp của các mô hình của số học, và các mô hình của phủ định của câu Gödel.
 
 ## Kiến thức cần có
 
