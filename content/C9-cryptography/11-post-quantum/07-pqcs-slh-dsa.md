@@ -19,7 +19,7 @@ Let $d \ge 1$ and $h' \ge 1$, and put $h = d h'$. A hypertree of $d$ layers is a
 A hypertree signature has $(h + d \cdot \mathrm{len}) \, n$ bytes: $d$ one-time signatures and $d$ paths of $h'$ hashes. The trees are never stored. All secret values come from one seed, and the signer computes the $d$ trees on the path each time. That costs $d \cdot 2^{h'}$ one-time public keys per signature. The sets with the letter s, for small, have $d = 7$ or $8$ and large trees, and the sets with f, for fast, have many small trees. For the set 128s this is $7 \cdot 2^9 = 3584$ one-time keys, for 128f it is $22 \cdot 2^3 = 176$. @fig:pqcs-hypertree shows a small hypertree.
 
 ::: figure fig:pqcs-hypertree {fig=c9-pqcs-hypertree width=1.0}
-A hypertree with $d = 3$ layers of trees of height $h' = 2$, so 1, 4 and 16 trees and $2^6 = 64$ leaves at the bottom. The marked path goes through leaf 1 of the top tree, leaf 2 of tree 1 in layer 1, and leaf 1 of tree $1 \cdot 4 + 2 = 6$ in layer 0. That leaf signs the public key of a FORS key, here with three trees. The standards use $d$ from 7 to 22.
+A hypertree with $d = 3$ layers of trees of height $h' = 2$, so 1, 4 and 16 trees and $2^6 = 64$ leaves at the bottom. The marked path goes through leaf 1 of the top tree, leaf 2 of tree 1 in layer 1, and leaf 1 of tree $1 \cdot 4 + 2 = 6$ in layer 0. That leaf signs the public key of a FORS key, here with three trees. The standard uses $d$ from 7 to 22.
 :::
 
 ## A key for a few messages

@@ -1,3 +1,5 @@
 # The labels of figs/S11/s11-fra-percent.py in Vietnamese.
 'off': 'giảm'
 '$80\% \text{ of } x = 64$': '$80\% \text{ của } x = 64$'
+alt:
+  s11-fra-percent: 'Một thanh x gồm 5 phần bằng nhau, mỗi phần 20 phần trăm. 4 phần đầu được tô màu, và số đo ở dưới ghi 80 phần trăm của x bằng 64. Phần cuối vẽ nét đứt và ghi giảm.'

@@ -25,9 +25,9 @@ assert [str(NEAR[q]) for q in REC] == ["3", "13/4", "16/5", "19/6", "22/7", "179
 CONV = {1, 7, 106, 113}
 LOG = [None] + [math.log10(float(e)) if e else -8 for e in ERR[1:]]
 
-ALT = ("A scatter plot over q from 1 to 120 of the base-10 logarithm of the distance from pi to the nearest "
-       "fraction with denominator q. Most grey dots lie between -2 and -4. Teal dots mark the record lows. Four "
-       "orange dots mark the convergents 3, 22/7, 333/106 and 355/113; the last lies far below the rest, near -6.6.")
+ALT = ("A scatter plot over q from 1 to 120 of the base-10 logarithm of the distance from pi to the nearest fraction "
+       "with denominator q. Most grey dots lie between -1 and -3. Teal dots mark the record lows. Four orange dots "
+       "mark the convergents 3, 22/7, 333/106 and 355/113; the last lies far below the rest, near -6.6.")
 
 
 @figure("t1-cfr-best-pi", size=(FULL, 2.2), aspect="auto", alt=ALT)

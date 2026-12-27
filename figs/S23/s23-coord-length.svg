@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="113.75pt" height="94pt" viewBox="0 0 113.75 94">
-<!-- figure s23-coord-length from figs/S23/s23-coord-length.py; fig:coord-length -->
-<metadata id="m3-figure">{"name": "s23-coord-length", "source": "figs/S23/s23-coord-length.py", "function": "", "labels": ["fig:coord-length"], "sha256": "fa722e49ad1637f3d82f4e247b935527bbfdbd52e3c4e594627eeb99be74948b"}</metadata>
+<!-- figure s23-coord-length from figs/S23/s23-coord-length.py, function tikz; fig:coord-length -->
+<metadata id="m3-figure">{"name": "s23-coord-length", "source": "figs/S23/s23-coord-length.py", "function": "tikz", "labels": ["fig:coord-length"], "sha256": "39ad65369bae956e01bb15340939c81095a8fa8ffcc3546db523936b022e874b", "alt": "A right triangle on a grid with a horizontal side 4 from O and a vertical side 3. The arrow from O along the longest side is marked with the square root of 4 squared plus 3 squared, equals 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

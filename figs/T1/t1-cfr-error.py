@@ -36,9 +36,9 @@ for n in range(N):
 LE = [math.log10(e) for e in ERR]
 LQ = [-2 * math.log10(Q[n]) for n in range(N)]
 
-ALT = ("A plot over n from 0 to 12. Orange dots show the base-10 logarithm of the error |pi - p_n/q_n|, falling "
-       "from about -0.8 to about -16; blue dots show the logarithm of 1/q_n squared, always above the orange "
-       "dots. The gap is widest at n = 3, the convergent 355/113, where the next partial quotient is 292.")
+ALT = ("A plot over n from 0 to 12. Orange dots show the base-10 logarithm of the error |pi - p_n/q_n|, falling from "
+       "about -0.8 to about -15; blue dots show the logarithm of 1/q_n squared, always above the orange dots. The "
+       "gap is widest at n = 3, the convergent 355/113, where the next partial quotient is 292.")
 
 
 @figure("t1-cfr-error", size=(FULL, 2.3), aspect="auto", alt=ALT)

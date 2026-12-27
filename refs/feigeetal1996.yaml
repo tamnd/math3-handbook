@@ -1,0 +1,12 @@
+key: feigeetal1996
+type: article
+authors: [Uriel Feige, Shafi Goldwasser, László Lovász, Shmuel Safra, Mario Szegedy]
+title: "Interactive proofs and the hardness of approximating cliques"
+journal: Journal of the ACM
+volume: 43
+number: 2
+year: 1996
+pages: 268-292
+doi: 10.1145/226643.226652
+open: false
+note: Relates probabilistically checked proofs to the hardness of approximation, for the size of the largest clique.

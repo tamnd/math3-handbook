@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335pt" height="117.55pt" viewBox="0 0 335 117.55">
-<!-- figure s23-line-three-cases from figs/S23/s23-line-three-cases.py; fig:line-three-cases -->
-<metadata id="m3-figure">{"name": "s23-line-three-cases", "source": "figs/S23/s23-line-three-cases.py", "function": "", "labels": ["fig:line-three-cases"], "sha256": "1a5aa217bb8de43c6dbe8d11fb95b4960fe7eca39f38a3512121c1e221ffa29d"}</metadata>
+<!-- figure s23-line-three-cases from figs/S23/s23-line-three-cases.py, function tikz; fig:line-three-cases -->
+<metadata id="m3-figure">{"name": "s23-line-three-cases", "source": "figs/S23/s23-line-three-cases.py", "function": "tikz", "labels": ["fig:line-three-cases"], "sha256": "18e0accc572d416322e6be601bd7f4ec48ed78dd37b859d16ffa0b80440fa170", "alt": "Ba hình nhỏ, mỗi hình có hai đường thẳng. (a), một điểm: hai đường thẳng cắt nhau tại một điểm được đánh dấu. (b), không điểm nào: hai đường thẳng song song và tách rời nhau. (c), mọi điểm: hai đường thẳng nằm chồng lên nhau."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

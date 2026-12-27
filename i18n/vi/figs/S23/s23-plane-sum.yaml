@@ -1,3 +1,5 @@
 # The labels of figs/S23/s23-plane-sum.py in Vietnamese.
 '(a) the sum': '(a) tổng'
 '(b) the difference': '(b) hiệu'
+alt:
+  s23-plane-sum: 'Bên trái, (a), tổng: các mũi tên đi từ 0 đến z và đến w, các cạnh nét đứt hoàn thành hình bình hành, và đường chéo tô màu kết thúc tại z cộng w. Bên phải, (b), hiệu: một mũi tên tô màu ghi w trừ z đi từ z đến w, và cũng mũi tên đó, vẽ nét đứt, đi từ 0 đến điểm w trừ z.'

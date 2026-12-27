@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="307.97pt" height="110.09pt" viewBox="0 0 307.97 110.09">
-<!-- figure s23-polar-product from figs/S23/s23-polar-product.py; fig:polar-product -->
-<metadata id="m3-figure">{"name": "s23-polar-product", "source": "figs/S23/s23-polar-product.py", "function": "", "labels": ["fig:polar-product"], "sha256": "f4a7695792312395c655ca6918998ef06428dbaadd299f9a10c362fdacea4145"}</metadata>
+<!-- figure s23-polar-product from figs/S23/s23-polar-product.py, function tikz; fig:polar-product -->
+<metadata id="m3-figure">{"name": "s23-polar-product", "source": "figs/S23/s23-polar-product.py", "function": "tikz", "labels": ["fig:polar-product"], "sha256": "8cb5a241b6e3d4913d6170c4357ac648e9182174040978f8857452229c40b999", "alt": "Ba hình nhỏ. (a), z và w: các mũi tên từ 0 đến z ở góc pi trên 4 và đến w dài hơn ở góc pi trên 3. (b), quay một góc bằng acgumen của w: z quay góc pi trên 3 đến mũi tên ghi z đã quay. (c), giãn theo môđun của w: mũi tên đã quay trở nên dài gấp 2 lần và kết thúc tại zw."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

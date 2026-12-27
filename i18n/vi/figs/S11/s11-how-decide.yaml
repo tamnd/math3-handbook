@@ -5,3 +5,5 @@
 'no solution': 'vô nghiệm'
 'yes': 'có'
 'no': 'không'
+alt:
+  s11-how-decide: 'Một sơ đồ bắt đầu từ a x bằng b. Câu hỏi thứ nhất: a có khác 0 không. Có thì đi đến x bằng b phần a. Không thì đi đến câu hỏi thứ hai: b có bằng 0 không. Ở đó, có thì đi đến mọi số, còn không thì đi đến vô nghiệm.'

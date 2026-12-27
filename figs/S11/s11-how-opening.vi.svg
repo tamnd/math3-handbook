@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="509.15pt" height="136.1pt" viewBox="0 0 509.15 136.1">
-<!-- figure s11-how-opening from figs/S11/s11-how-opening.py; fig:how-opening -->
-<metadata id="m3-figure">{"name": "s11-how-opening", "source": "figs/S11/s11-how-opening.py", "function": "", "labels": ["fig:how-opening"], "sha256": "cac407a2470fdae6f665833265cccb9c760d47ff4fe9a510f5f0914dd690317e"}</metadata>
+<!-- figure s11-how-opening from figs/S11/s11-how-opening.py, function tikz; fig:how-opening -->
+<metadata id="m3-figure">{"name": "s11-how-opening", "source": "figs/S11/s11-how-opening.py", "function": "tikz", "labels": ["fig:how-opening"], "sha256": "f1b97201198bba6802d55c429727642dc442e7b6791a38f6497675b40108f387", "alt": "Ba chiếc cân. (a), một số: 2 hộp x và 3 ô vuông với 5 ô vuông, cân thăng bằng. (b), không bao giờ: 2 hộp x và 3 ô vuông với 2 hộp x và 5 ô vuông, và đĩa bên phải thấp hơn. (c), mọi số: mỗi đĩa có 2 hộp x và 6 ô vuông, cân thăng bằng, với các nhãn 2 nhân với ngoặc x cộng 3, và 2x cộng 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

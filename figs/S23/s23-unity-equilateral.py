@@ -8,6 +8,8 @@ the script checks the three equal sides and a + wb + w^2 c = 0 up to 1e-12.
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -86,7 +88,13 @@ def arc(c, t0, t1, r, dx=0.0, col="ink!70", text=None, d=0.3, opt="constr"):
 S = 1.0
 
 
-def tikz() -> str:
+ALT = ("A tinted equilateral triangle whose sides are arrows: b minus a from a to b, c minus b equals omega times "
+       "the bracket b minus a from b to c, and a minus c equals omega times the bracket c minus b from c to a. At "
+       "b a dashed line prolongs the first arrow, and the angle from it to the second arrow is 2 pi over 3.")
+
+
+@figure("s23-unity-equilateral", alt=ALT)
+def tikz(_canvas) -> str:
     w = cmath.exp(2j * math.pi / 3)
     a, b = complex(0.4, 0.2), complex(3.6, 0.9)
     c = b + w * (b - a)

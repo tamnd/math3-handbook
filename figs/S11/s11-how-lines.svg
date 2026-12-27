@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="390.09pt" height="118.04pt" viewBox="0 0 390.09 118.04">
-<!-- figure s11-how-lines from figs/S11/s11-how-lines.py; fig:how-lines -->
-<metadata id="m3-figure">{"name": "s11-how-lines", "source": "figs/S11/s11-how-lines.py", "function": "", "labels": ["fig:how-lines"], "sha256": "10584c4bc3c5f7dfc62a72d1d48c5fbd94b6d738a221259742b6bb61eff4bc06"}</metadata>
+<!-- figure s11-how-lines from figs/S11/s11-how-lines.py, function tikz; fig:how-lines -->
+<metadata id="m3-figure">{"name": "s11-how-lines", "source": "figs/S11/s11-how-lines.py", "function": "tikz", "labels": ["fig:how-lines"], "sha256": "062a491b56fd1a68564a6a22bf9b8375154507e28926ab07780dbe1b19e43ed1", "alt": "Three graphs. (a), one point: the rising line y equals 2x plus 3 crosses the level line y equals 5 at a dot above x equal to 1. (b), no point: the parallel lines y equals 2x plus 5 and y equals 2x plus 3. (c), one line: a dashed line lies on a wide tinted line, y equals 2x plus 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -5,11 +5,19 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from fractions import Fraction
 
+from mhb.figlib import figure  # noqa: E402
+
 RECTS = [(3, 2), (6, 4), (9, 6)]
 S = 0.45
 
 
-def tikz() -> str:
+ALT = ("Three rectangles, one inside the other, with the same lower left corner: 3 wide and 2 high, 6 wide and 4 "
+       "high, 9 wide and 6 high. A dashed line from that corner passes through the opposite corners of all three. "
+       "The fractions 2 over 3, 4 over 6 and 6 over 9 stand beside these corners.")
+
+
+@figure("s11-fra-ratios", alt=ALT)
+def tikz(_canvas) -> str:
     assert len({Fraction(h, w) for w, h in RECTS}) == 1
     out = ""
     for (w, h), fill in zip(reversed(RECTS), ("muted!15", "muted!30", "accent!22")):

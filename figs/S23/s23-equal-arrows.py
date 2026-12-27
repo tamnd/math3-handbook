@@ -7,6 +7,8 @@ AD and BC agree.
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -22,7 +24,14 @@ def P(p, dx=0.0, dy=0.0):
     return f"({p[0] + dx:.3f},{p[1] + dy:.3f})"
 
 
-def tikz() -> str:
+ALT = ("Left, (a), not on one line: parallel arrows of the same length go from A to B and from C to D. The tinted "
+       "parallelogram with the corners A, B, D and C has the diagonals AD and BC, which cross at M. Right, (b), on "
+       "one line: the points A, C, B and D stand at equal distances on a line, with a mark M in the middle; one "
+       "arrow goes from A to B, another from C to D.")
+
+
+@figure("s23-equal-arrows", alt=ALT)
+def tikz(_canvas) -> str:
     D = (C[0] + B[0] - A[0], C[1] + B[1] - A[1])
     M = ((A[0] + D[0]) / 2, (A[1] + D[1]) / 2)
     assert math.dist(M, ((B[0] + C[0]) / 2, (B[1] + C[1]) / 2)) < 1e-12

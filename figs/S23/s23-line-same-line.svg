@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.41pt" height="114.16pt" viewBox="0 0 349.41 114.16">
-<!-- figure s23-line-same-line from figs/S23/s23-line-same-line.py; fig:line-same-line -->
-<metadata id="m3-figure">{"name": "s23-line-same-line", "source": "figs/S23/s23-line-same-line.py", "function": "", "labels": ["fig:line-same-line"], "sha256": "38067825e0a30cd2cd8fb54022df54dd82c9f32ee2b5e8b92970eb6b139817dc"}</metadata>
+<!-- figure s23-line-same-line from figs/S23/s23-line-same-line.py, function tikz; fig:line-same-line -->
+<metadata id="m3-figure">{"name": "s23-line-same-line", "source": "figs/S23/s23-line-same-line.py", "function": "tikz", "labels": ["fig:line-same-line"], "sha256": "3b96ca71ef0d576248692a46e5d4f0873b95d70ca5d939f9a1c42139909879af", "alt": "The same rising line twice. Left, (a), through A, along d: the points t equals minus 1, 0, 1, 2 and 3 lie at equal distances, with t equals 0 at A, and the arrow d points up to the right. Right, (b), through B, along e equals minus 2d: the points s equals 1, one half, 0 and minus one half, with s equals 0 at B, and the arrow e is twice as long as d and points down to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

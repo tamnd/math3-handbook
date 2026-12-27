@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.35pt" height="88.08pt" viewBox="0 0 379.35 88.08">
-<!-- figure s1-mile-shapes from figs/S1/s1-mile-shapes.py; fig:s1-mile-shapes -->
-<metadata id="m3-figure">{"name": "s1-mile-shapes", "source": "figs/S1/s1-mile-shapes.py", "function": "", "labels": ["fig:s1-mile-shapes"], "sha256": "da3da9e8dbf531cff74d9860f46f8996811b870a7143436142c6706b467ff256"}</metadata>
+<!-- figure s1-mile-shapes from figs/S1/s1-mile-shapes.py, function tikz; fig:s1-mile-shapes -->
+<metadata id="m3-figure">{"name": "s1-mile-shapes", "source": "figs/S1/s1-mile-shapes.py", "function": "tikz", "labels": ["fig:s1-mile-shapes"], "sha256": "d9711ccc2f64efe98ce8b9c1584e861079570fa40f8041e4ca1405bf1f90b732", "alt": "Four flat shapes in a row. (a) Three straight sides, with a corner pointing down. (b) Four straight sides, all of the same length, and four square corners. (c) One round line with no corners. (d) Four straight sides and four square corners, much longer than it is high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

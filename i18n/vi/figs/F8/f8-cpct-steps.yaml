@@ -1,0 +1,9 @@
+# The labels of figs/F8/f8-cpct-steps.py in Vietnamese.
+'new symbols': 'ký hiệu mới'
+'sentences': 'các câu'
+'a finite part': 'một phần hữu hạn'
+'a model of it': 'một mô hình của nó'
+'$\text{only } c_v \text{ with } v \in W, \quad W \subseteq V \text{ finite}$': '$\text{chỉ các } c_v \text{ với } v \in W, \quad W \subseteq V \text{ hữu hạn}$'
+'$\text{a } k\text{-coloring of the finite graph on } W$': '$\text{một cách tô } k \text{ màu cho đồ thị hữu hạn trên } W$'
+alt:
+  f8-cpct-steps: "Bốn khung xếp từ trên xuống dưới, nối với nhau bằng các mũi tên. 1, ký hiệu mới: một hằng cho mỗi đỉnh và một vị từ cho mỗi màu. 2, các câu: mỗi đỉnh có một màu, và hai đầu của một cạnh không cùng màu. 3, một phần hữu hạn: chỉ hữu hạn đỉnh, tức là tập W. 4, một mô hình của nó: một cách tô màu cho đồ thị hữu hạn trên W."

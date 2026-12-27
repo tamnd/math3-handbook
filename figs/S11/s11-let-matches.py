@@ -4,6 +4,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 L = 0.6
 
 
@@ -26,7 +28,13 @@ def row(n):
     return out, count
 
 
-def tikz() -> str:
+ALT = ("Rows of squares made of matches. (a): 1 square, 4 matches. (b): 2 squares, 7 matches. (c): 3 squares, 10 "
+       "matches. (d): 4 squares, 13 matches. In (b), (c) and (d) the last square of the row has 3 matches in "
+       "colour.")
+
+
+@figure("s11-let-matches", alt=ALT)
+def tikz(_canvas) -> str:
     items = []
     for n in range(1, 5):
         code, c = row(n)

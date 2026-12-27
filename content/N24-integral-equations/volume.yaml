@@ -3,7 +3,7 @@ title: Integral Equations
 slug: integral-equations
 level: graduate
 year: 5
-budget: 487
+budget: 488
 prerequisites: [N8]
 lean_lib: N24
 chapters:

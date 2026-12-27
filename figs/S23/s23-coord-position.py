@@ -5,6 +5,8 @@ Method: head minus tail; the script checks a + (b - a) = b.
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -110,7 +112,12 @@ A = (1, 3)
 B = (5, 4)
 
 
-def tikz() -> str:
+ALT = ("Axes x and y on a grid. The arrow a goes from O to the point A, 1 right and 3 up, and the arrow b goes "
+       "from O to the point B, 5 right and 4 up. The coloured arrow b minus a goes from A to B.")
+
+
+@figure("s23-coord-position", alt=ALT)
+def tikz(_canvas) -> str:
     O = (0, 0)
     d = sub(B, A)
     assert d == (4, 1) and add(A, d) == B

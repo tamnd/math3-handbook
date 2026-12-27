@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.63pt" height="73.55pt" viewBox="0 0 379.63 73.55">
-<!-- figure s1-line-up-ends from figs/S1/s1-line-up-ends.py; fig:line-up-ends -->
-<metadata id="m3-figure">{"name": "s1-line-up-ends", "source": "figs/S1/s1-line-up-ends.py", "function": "", "labels": ["fig:line-up-ends"], "sha256": "b06c303d345689d7a411b04228e4b2589bd8de7f1d83ad2e7c42bcc0a51e37e3"}</metadata>
+<!-- figure s1-line-up-ends from figs/S1/s1-line-up-ends.py, function tikz; fig:line-up-ends -->
+<metadata id="m3-figure">{"name": "s1-line-up-ends", "source": "figs/S1/s1-line-up-ends.py", "function": "tikz", "labels": ["fig:line-up-ends"], "sha256": "de68ea76b7468f6ea105778925a6cabd13e7e3f3163aed016a45998cc7a519f2", "alt": "The same three pencils drawn twice. Left, (a): they lie at different places, and no two ends line up. Right, (b): their left ends stand on one dashed line, and the middle pencil reaches furthest to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

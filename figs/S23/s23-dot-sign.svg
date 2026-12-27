@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.78pt" height="81.98pt" viewBox="0 0 308.78 81.98">
-<!-- figure s23-dot-sign from figs/S23/s23-dot-sign.py; fig:dot-sign -->
-<metadata id="m3-figure">{"name": "s23-dot-sign", "source": "figs/S23/s23-dot-sign.py", "function": "", "labels": ["fig:dot-sign"], "sha256": "46c69c881084dabe6d516057ccf6f52aecc9334866eb5a1b4325d83d08f63dac"}</metadata>
+<!-- figure s23-dot-sign from figs/S23/s23-dot-sign.py, function tikz; fig:dot-sign -->
+<metadata id="m3-figure">{"name": "s23-dot-sign", "source": "figs/S23/s23-dot-sign.py", "function": "tikz", "labels": ["fig:dot-sign"], "sha256": "d50865694d854dcad0322375dab0d7af82eae3b71445e6d779b4460ba39863e7", "alt": "Three panels with the arrow u to the right and an arrow v from the same point O. (a), acute, u dot v greater than 0: v goes up to the right. (b), right, u dot v equals 0: v goes straight up. (c), obtuse, u dot v less than 0: v goes up to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

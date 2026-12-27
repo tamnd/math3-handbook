@@ -4,11 +4,19 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 N = 6
 SC = 0.3
 
 
-def tikz() -> str:
+ALT = ("Three bars. Bar A is made of two parts n and a grey part 4. Bar B has the whole length n, and its last "
+       "piece of length 2 is dashed and empty. Bar C has the length n and is cut into two equal parts; the first "
+       "part holds a question mark.")
+
+
+@figure("s11-wri-exr-bars", alt=ALT)
+def tikz(_canvas) -> str:
     out = ""
     assert (N - 2) + 2 == N and N / 2 + N / 2 == N
     rows = [("A", [(N, "n", "x"), (N, "n", "x"), (4, "4", "n")]),

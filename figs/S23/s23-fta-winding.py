@@ -10,6 +10,8 @@ these are the numbers of roots inside each circle.
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -163,7 +165,14 @@ def panel(cs, r, n, dx):
     return out, k * min(ys)
 
 
-def tikz() -> str:
+ALT = ("Three closed curves in the complex plane, each with a dot at 0, a dot where the curve starts and an "
+       "arrowhead. (a), r equals 0.5, winds 0 times: the whole curve lies to the right of 0. (b), r equals 1, "
+       "winds 2 times: a large loop and a small loop go around 0. (c), r equals 2, winds 3 times: the curve goes "
+       "three times around 0.")
+
+
+@figure("s23-fta-winding", alt=ALT)
+def tikz(_canvas) -> str:
     cs = [1, 0, -1, 1]
     rs = proots(cs)
     out = [STYLE]

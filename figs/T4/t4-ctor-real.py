@@ -107,11 +107,11 @@ def lattice(c, w1, w2, x0, x1, y0, y1):
                 c.point((z.real, z.imag), r=1.6)
 
 
-ALT = ("Four panels in two rows. Top left: a rectangular grid of lattice points with the cell 0, omega_1, "
-       "omega_1 + omega_2, omega_2 outlined; a thick solid line along the real axis and a thick dashed line "
-       "halfway up. Top right: the curve y^2 + y = x^3 - x, a solid branch and a dashed oval. Bottom left: a "
-       "rhombic grid of lattice points with the cell outlined and a thick solid line along the real axis only. "
-       "Bottom right: the curve y^2 = x^3 - 2, one solid piece to the right of x = 2^(1/3).")
+ALT = ("Four panels in two rows. Top left: a rectangle with the lattice points 0, omega_1, omega_1 + omega_2 and "
+       "omega_2 at its corners; a thick solid line along the real axis and a thick dashed line halfway up. Top "
+       "right: the curve y^2 + y = x^3 - x, a solid branch and a dashed oval. Bottom left: a slanted cell with "
+       "lattice points at its corners and a thick solid line along the real axis only. Bottom right: the curve y^2 = "
+       "x^3 - 2, one solid piece to the right of x = 2^(1/3).")
 
 
 @figure("t4-ctor-real", size=(FULL, 3.4), panels=4, cols=2, share=False, ratios=(1.15, 1), alt=ALT)

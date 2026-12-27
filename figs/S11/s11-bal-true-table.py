@@ -4,10 +4,18 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 XS = [0, 1, 2, 3, 4, 5]
 
 
-def tikz() -> str:
+ALT = ("A table for x from 0 to 5. The row of 2x plus 1 reads 1, 3, 5, 7, 9, 11, and the row of the right side has "
+       "7 in every column. The last row says false in every column but the one of x equal to 3, which is tinted "
+       "and says true.")
+
+
+@figure("s11-bal-true-table", alt=ALT)
+def tikz(_canvas) -> str:
     left = [2 * x + 1 for x in XS]
     rows = [["x"] + [num(x) for x in XS], ["2x + 1"] + [num(v) for v in left], ["7"] + ["7"] * len(XS),
             ["{true?}"] + ["{true}" if v == 7 else "{false}" for v in left]]

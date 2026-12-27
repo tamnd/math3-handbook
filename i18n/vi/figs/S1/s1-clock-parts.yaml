@@ -1,3 +1,5 @@
 # The labels of figs/S1/s1-clock-parts.py in Vietnamese.
 'hour hand': 'kim giờ'
 'minute hand': 'kim phút'
+alt:
+  s1-clock-parts: 'Một chiếc đồng hồ có kim ngắn và dày chỉ số 3, kim dài và mảnh chỉ số 12. Chú giải bên cạnh ghi tên kim ngắn và dày là kim giờ, kim dài và mảnh là kim phút.'

@@ -2,3 +2,5 @@
 'you have': 'bạn có'
 '$7$ tickets': '$7$ vé'
 '$8$ tickets': '$8$ vé'
+alt:
+  s11-ine-tickets: 'Ba thanh có cùng đầu bên trái và một vạch thẳng đứng tại 50. Thanh nét đứt ở trên cùng, bạn có, kết thúc tại vạch. Thanh của 7 vé, gồm 7 phần 7, kết thúc ngay trước vạch: 49 nhỏ hơn hoặc bằng 50. Thanh của 8 vé có thêm một phần 7 nét đứt và vượt qua vạch: 56 lớn hơn 50.'
