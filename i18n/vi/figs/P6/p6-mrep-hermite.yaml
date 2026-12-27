@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-mrep-hermite.py in Vietnamese.
+alt:
+  p6-mrep-hermite: "Hai khung theo x từ -3 đến 3. Khung thứ nhất vẽ hằng số 1, đường thẳng x và parabol x bình phương trừ 1, có giá trị nhỏ nhất -1 tại 0 và cắt mức 0 tại -1 và 1. Khung thứ hai vẽ đa thức bậc ba lẻ He 3, có giá trị 2 tại -1, giá trị -2 tại 1 và các không điểm trừ căn 3, 0 và căn 3 được đánh dấu bằng chấm đặc, cùng đa thức bậc bốn chẵn He 4, có giá trị 3 tại 0, hai chỗ trũng xuống -6 tại cộng và trừ căn 3 và bốn không điểm gần -2.33, -0.74, 0.74 và 2.33 được đánh dấu bằng chấm rỗng. Cả hai đường cong ra khỏi khung ở độ cao 8 và -8."
