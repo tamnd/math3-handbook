@@ -1,0 +1,12 @@
+key: verchota1984
+type: article
+authors: [Gregory Verchota]
+title: "Layer potentials and regularity for the Dirichlet problem for Laplace's equation in Lipschitz domains"
+journal: Journal of Functional Analysis
+volume: 59
+number: 3
+year: 1984
+pages: 572-611
+doi: 10.1016/0022-1236(84)90066-1
+open: false
+note: Proves that the layer potentials are invertible on the boundary of a Lipschitz domain, and solves the Dirichlet and the Neumann problem with data in L^2.

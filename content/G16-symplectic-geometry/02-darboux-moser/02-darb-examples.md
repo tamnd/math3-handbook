@@ -6,13 +6,13 @@ Two symplectic manifolds are the same for us when a diffeomorphism takes one for
 
 ## Maps that keep the form
 
-::: definition def:darb-symplectomorphism (Symplectomorphism)
+::: definition def:darb-symplectomorphism (Symplectomorphism) {lean="none: Mathlib has no symplectic manifolds"}
 Let $(M, \omega)$ and $(M', \omega')$ be symplectic manifolds. A **symplectomorphism** from $M$ to $M'$ is a diffeomorphism $\varphi \colon M \to M'$ with $\varphi^*\omega' = \omega$. A symplectic embedding is a smooth embedding $\varphi \colon M \to M'$ with $\varphi^*\omega' = \omega$. The symplectomorphisms from $M$ to $M$ form the group $\operatorname{Symp}(M, \omega)$.
 :::
 
 A [[canonical-transformation|canonical transformation]] of C8 is a smooth map $\Phi$ with $\Phi^*\omega' = \omega$ between manifolds of the same dimension (@def:cano-canonical-transformation). It is a local diffeomorphism, but it need not be one to one. The map $z \mapsto z^2/(\sqrt2\,|z|)$ of $\mathbb{C} \setminus \{0\}$ halves $|z|^2$ and doubles the angle. In polar coordinates $\omega_0 = r\,dr \wedge d\theta = d(\frac12 r^2) \wedge d\theta$, so the map keeps $\omega_0$. But $z$ and $-z$ have the same image. Thus it is a canonical transformation and no symplectomorphism.
 
-::: definition def:darb-symplectic-submanifold (Symplectic submanifold)
+::: definition def:darb-symplectic-submanifold (Symplectic submanifold) {lean="none: Mathlib has no symplectic manifolds"}
 A **symplectic submanifold** of $(M, \omega)$ is an embedded submanifold $Q$ such that the restriction of $\omega$ to $Q$ is nondegenerate. In other words, each $T_xQ$ is a symplectic subspace of $T_xM$ (@def:slin-subspaces).
 :::
 

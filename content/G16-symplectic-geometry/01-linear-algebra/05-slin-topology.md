@@ -58,7 +58,7 @@ The statement on $\operatorname{Sp}(2n)$ follows from @thm:slin-polar.
 
 ## The index of a loop
 
-::: definition def:slin-maslov-loop (Maslov index of a loop of matrices)
+::: definition def:slin-maslov-loop (Maslov index of a loop of matrices) {lean="none: Mathlib has no Maslov index"}
 Let $P \colon [0, 1] \to \operatorname{Sp}(2n)$ be a loop, and let $P(t) = U(t)S(t)$ be the polar form. The **Maslov index** $\mu(P)$ is the degree of the loop $t \mapsto \det U(t)$ in $S^1$.
 :::
 
