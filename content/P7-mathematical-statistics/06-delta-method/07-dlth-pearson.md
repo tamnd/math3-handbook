@@ -30,7 +30,7 @@ $$ \sum_j p_j \ln \frac{p_j}{q_j} \ge 2 - 2 \sum_j \sqrt{p_j q_j} = \sum_j \big(
 Let $p = N/n$, so $p \to \pi$ in probability. At a maximum $\hat\theta$ the left side for $q = \pi(\hat\theta)$ is at most the left side for $q = \pi(\theta_0)$, and this goes to $0$. So $\pi(\hat\theta) \to \pi(\theta_0)$ in probability, and $\hat\theta \to \theta_0$ by the hypothesis.
 :::
 
-This is the statement @prop:hyt-pearson-df, which does not list its conditions. R. A. Fisher counted the degrees of freedom in this way in 1922 [@fisher1922b].
+This is the statement @prop:hyt-pearson-df, which does not list its conditions. R. A. Fisher brought the degrees of freedom into statistics in 1922, in a paper on contingency tables [@fisher1922b].
 
 *Independence.* Let a table have $a$ rows and $b$ columns, and let $\pi_{ij} = \alpha_i \beta_j$ with positive $\alpha_i$ and $\beta_j$ of the sum $1$. There are $k = (a - 1) + (b - 1)$ free parameters. The sums of the rows and columns of $\pi$ give the parameters back by a linear map. So the derivative has the rank $k$, and the condition in part 2 holds. The number of degrees of freedom is $ab - 1 - k = (a - 1)(b - 1)$, as in @prop:hyt-independence-test. For the table of Section 6.1, read as one sample of $40$ patients, it is $1$, although no margin is fixed.
 
