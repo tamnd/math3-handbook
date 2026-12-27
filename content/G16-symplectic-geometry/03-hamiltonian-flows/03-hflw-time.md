@@ -65,7 +65,7 @@ $\operatorname{Ham}(M)$ is a [[normal-subgroup|normal subgroup]] of $\operatorna
 Take $t = 1$ in the first three rules of @prop:hflw-group-rules. They say that products, inverses and conjugates of elements are elements. For $s \in [0, 1]$ the last rule with $\rho(t) = st$ shows that $\varphi_H^s$ is the last map of the flow of $sH_{st}$. The group $\mathcal{G}(M)$ consists of finite products of maps $\varphi_H$ for functions $H$ of compact support that do not depend on $t$. These products are in $\operatorname{Ham}(M)$.
 :::
 
-So a function that depends on time replaces a product of several flows. If $M$ is connected, @thm:darb-transitive shows that $\operatorname{Ham}(M)$ moves any $k$ points to any other $k$ points.
+So a function that depends on time replaces a product of several flows. If $M$ is connected, @thm:darb-transitive shows that $\operatorname{Ham}(M)$ takes any $k$ different points to any $k$ different points.
 
 Two flows can also run one after the other. Let $h$ be the smooth step of @lem:pou-step. By the last rule $\varphi_H^{h(t)}$ is a flow that starts and ends with speed $0$. So the path that is $\varphi_K^{h(2t)}$ for $t \le \frac12$ and $\varphi_H^{h(2t - 1)} \circ \varphi_K$ for $t \ge \frac12$ is smooth. It is the flow of the function
 $$ 2h'(2t)\,K_{h(2t)} \quad (t \le \tfrac12) , \qquad 2h'(2t - 1)\,H_{h(2t - 1)} \quad (t \ge \tfrac12) . $$ {#eq:hflw-join}
@@ -73,7 +73,7 @@ Its last map is again $\varphi_H \circ \varphi_K$.
 
 ## Recognizing a Hamiltonian flow
 
-Often we have a path of maps and not a function. An *isotopy through symplectomorphisms* is an isotopy $\varphi_t$ of $M$ with $\varphi_t^*\omega = \omega$ for all $t$. Its field is $X_t = \bigl( \frac{d}{dt}\varphi_t \bigr) \circ \varphi_t^{-1}$, and by @lem:darb-time-derivative each $X_t$ is symplectic. If each $i_{X_t}\omega$ is exact, we can choose a function for each time. The next lemma chooses them smoothly in $t$.
+Often we have a path of maps and not a function. An *isotopy through symplectomorphisms* is a family of diffeomorphisms $\varphi_t$ of $M$, $0 \le t \le 1$, that is smooth in $(t, x)$, with $\varphi_0 = \mathrm{id}$ and $\varphi_t^*\omega = \omega$ for all $t$. Its field is $X_t = \bigl( \frac{d}{dt}\varphi_t \bigr) \circ \varphi_t^{-1}$, and by @lem:darb-time-derivative each $X_t$ is symplectic. If each $i_{X_t}\omega$ is exact, we can choose a function for each time. The next lemma chooses them smoothly in $t$.
 
 ::: lemma lem:hflw-primitive (Primitives that are smooth in time) {lean="none: Mathlib has no de Rham cohomology of manifolds"}
 Let $\alpha_t$, $0 \le t \le 1$, be a family of $1$-forms on a manifold $N$ that is smooth in $(t, x)$. Suppose that $\int_\gamma \alpha_t = 0$ for each $t$ and each piecewise smooth closed curve $\gamma$. Choose a point $x_j$ in each component of $N$. Then there is exactly one family of functions $H_t$ with $dH_t = \alpha_t$ and $H_t(x_j) = 0$ for all $j$. It is smooth in $(t, x)$.

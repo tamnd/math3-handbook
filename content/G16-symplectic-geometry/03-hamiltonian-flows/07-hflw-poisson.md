@@ -56,7 +56,7 @@ The Lie algebra of the rotation group $SO(3)$ is $\mathbb{R}^3$ with the cross p
 $$ \{f, g\}(\eta) = \eta \cdot (\nabla f \times \nabla g) , \qquad X_H(\eta) = \nabla H(\eta) \times \eta . $$ {#eq:hflw-so3}
 The second formula follows from $\eta \cdot (\nabla f \times \nabla H) = \nabla f \cdot (\nabla H \times \eta)$. The field $X_H$ is orthogonal to $\eta$, so it is tangent to the spheres $|\eta| = r$. This holds for every function $H$, and $|\eta|^2$ is a Casimir function. The rank is $2$ at $\eta \ne 0$ and $0$ at the origin.
 
-On the unit sphere $X_H$ is the field that we know from @ex:hflw-sphere-height, where $H = h$ gives $\mathbf{e}_3 \times u$. A bracket on $\mathbb{R}^3$ thus collects the symplectic brackets of all spheres in one formula.
+On the unit sphere $X_H$ is the field that we know from @ex:hflw-sphere-height, where $H = h$ gives $\mathbf{e}_3 \times u$. On the sphere $|\eta| = r$ the bracket is that of the area form divided by $r$. A bracket on $\mathbb{R}^3$ thus collects the symplectic brackets of all spheres in one formula.
 
 ::: example ex:hflw-rigid-body (The free rigid body)
 Let a body have the principal moments $I_1, I_2, I_3 > 0$. By @thm:rigb-euler-equations its angular momentum in the body satisfies $\mathbf{M}' = \mathbf{M} \times \boldsymbol{\Omega}$ with $\Omega_j = M_j/I_j$. Let

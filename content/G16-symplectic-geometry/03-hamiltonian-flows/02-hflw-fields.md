@@ -44,7 +44,7 @@ By the same formula for the $1$-form $i_Y\omega$, the right side is $(L_X(i_Y\om
 
 For $X = X_f$ and $Y = X_g$ the function is $\omega(X_g, X_f) = -\{f, g\}$. So $[X_f, X_g] = -X_{\{f, g\}}$, as in @prop:cano-bracket-fields. On $\mathbb{R}^2$ with $f = q$ and $g = \frac12p^2$ we can see the sign. Here $X_f = -\partial_p$ and $X_g = p\,\partial_q$, so $[X_f, X_g] = -\partial_q$. And $\{f, g\} = p$ has the field $\partial_q$.
 
-The proposition says more than this formula, because $X$ and $Y$ need not have functions. On the torus the function $\omega(Y, X)$ of two constant fields is constant, and their bracket is $0$. In general the symplectic fields are a Lie algebra, and the bracket sends each pair into the subspace of the Hamiltonian fields. So the bracket on the quotient is $0$, and the quotient $H^1(M)$ carries nothing but a vector space structure. This is a first sign that the missing information is a class which adds up along a path. @sec:hflw-flux makes this precise.
+The proposition says more than this formula, because $X$ and $Y$ need not have functions. On the torus the function $\omega(Y, X)$ of two constant fields is constant, and their bracket is $0$. In general the symplectic fields are a Lie algebra, and the bracket sends each pair into the subspace of the Hamiltonian fields. So the bracket on the quotient is $0$, and it gives no further structure on $H^1(M)$. This is a first sign that the missing information is a class which adds up along a path. @sec:hflw-flux makes this precise.
 
 ::: check chk:hflw-fields
 1. For which functions $u$ on $T^2$ is $u(x, y)\,\partial_x$ a symplectic field? For which of them is it Hamiltonian?

@@ -11,7 +11,7 @@ title: Solutions
 :::
 
 ::: answer chk:hflw-fields
-1. We have $\omega(u\,\partial_x, \cdot) = u\,dy$, and $d(u\,dy) = \partial_xu\,dx \wedge dy$. So the field is symplectic if $u$ depends only on $y$. It is Hamiltonian if also $\int_0^1 u(y)\,dy = 0$, because only then $u\,dy$ has a periodic primitive.
+1. We have $\omega(u\,\partial_x, \cdot) = u\,dy$, and $d(u\,dy) = \partial_xu\,dx \wedge dy$. So the field is symplectic exactly if $u$ depends only on $y$. It is Hamiltonian exactly if also $\int_0^1 u(y)\,dy = 0$, because only then $u\,dy$ has a periodic primitive.
 2. With $r$ and $\theta$ the form is $r\,dr \wedge d\theta$ and the field is $\frac1r\,\partial_r$. So $i_X\omega_0 = d\theta$. This form is closed, and its integral over the unit circle is $2\pi$, so it is not exact.
 3. The kernel consists of the locally constant functions. Its dimension is $3$.
 :::
@@ -77,7 +77,7 @@ So the linear functions form a Lie algebra, and it is $\mathbb{R}^3$ with the cr
 :::
 
 ::: solution exr:hflw-normalization
-1. The flow fixes the field at each time, because each point is $\varphi_t(x)$ for some $x$. So the flows are equal exactly if $X_{H_t} = X_{K_t}$ for all $t$. This says $d(H_t - K_t) = 0$.
+1. The flow determines the field at each time, because each point is $\varphi_t(x)$ for some $x$. So the flows are equal exactly if $X_{H_t} = X_{K_t}$ for all $t$. This says $d(H_t - K_t) = 0$.
 2. For a closed connected $M$ the condition is $\int_M H_t\,\omega^n = 0$ for all $t$. If $H_t$ is any function for the flow, subtract its mean value, which is smooth in $t$. Two such functions differ by $c(t)$, and $c(t)\int_M \omega^n = 0$ gives $c = 0$. If $M$ is connected and not compact, the condition is that $H$ has compact support. Two such functions differ by $c(t)$, and $c(t)$ is $0$ outside a compact set, so $c = 0$.
 :::
 

@@ -17798,5 +17798,5 @@ symbols:
     concept: flux-homomorphism
     volume: G16
   - latex: '\sigma_S'
-    meaning: 'the invariant volume form of a regular level S of a function H, with \omega^n = dH \wedge \sigma_S'
+    meaning: 'the invariant volume form of a regular level S of a function H, the restriction to S of a form \sigma with \omega^n = dH \wedge \sigma'
     volume: G16

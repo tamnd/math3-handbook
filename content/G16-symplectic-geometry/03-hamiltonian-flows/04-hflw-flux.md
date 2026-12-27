@@ -13,7 +13,7 @@ The map $\varphi_t \mapsto \operatorname{Flux}(\varphi_t)$ is called the **flux 
 The form in the brackets is closed, because $d$ and the integral over $t$ commute. The name *homomorphism* needs a proof, which is @prop:hflw-flux-sum. A Hamiltonian flow has the flux $0$, since $\int_0^1 dH_t\,dt$ is the differential of $\int_0^1 H_t\,dt$. For a symplectic field $X$ that does not depend on $t$ the flux of its flow is $[i_X\omega]$. So by @prop:hflw-exact-sequence each class in $H^1(M)$ is a flux.
 
 ::: example ex:hflw-torus-flux (Flux of a translation)
-On $T^2$ with $\omega = dx \wedge dy$ let $\varphi_t(x, y) = (x + ta, y)$. The field is $a\,\partial_x$, and the flux is $a\,[dy]$. On the loop $s \mapsto (0, s)$ it has the value $a$. During the motion this loop sweeps the strip $0 \le x \le a$, and the area of the strip is $a$. The loop $s \mapsto (s, 0)$ slides along itself, sweeps no area, and has the value $0$.
+On $T^2$ with $\omega = dx \wedge dy$ let $\varphi_t(x, y) = (x + ta, y)$ with $0 < a < 1$. The field is $a\,\partial_x$, and the flux is $a\,[dy]$. On the loop $s \mapsto (0, s)$ it has the value $a$. During the motion this loop sweeps the strip $0 \le x \le a$, and the area of the strip is $a$. The loop $s \mapsto (s, 0)$ slides along itself, sweeps no area, and has the value $0$.
 :::
 
 ## Flux is swept area
@@ -40,7 +40,7 @@ At $t = 0$ and at $t = 1$ the map $F$ does not depend on $r$, so $b = \omega(\pa
 The sign in @eq:hflw-flux-area is fixed by the order: first the direction of the motion, then the direction of the loop. @fig:hflw-swept shows this for a small motion.
 
 ::: figure fig:hflw-swept {fig=g16-hflw-swept width=0.85}
-A loop $\gamma$ on a tube, its image $\varphi_1(\gamma)$, and the cylinder between them that the isotopy sweeps. The basis $(\partial_t, \partial_s)$ gives the orientation. The area of the shaded part is the value of the flux on $\gamma$.
+A loop $\gamma$ on a tube, its image $\varphi_1(\gamma)$, and the cylinder between them that the isotopy sweeps. The basis $(\partial_t, \partial_s)$ gives the orientation. The signed area of the whole cylinder is the value of the flux on $\gamma$. The front half of the cylinder is shaded.
 :::
 
 ::: proposition prop:hflw-flux-sum (Flux is a homomorphism) {lean="none: Mathlib has no de Rham cohomology of manifolds"}
@@ -77,7 +77,7 @@ For $m \in \mathbb{Z}^{2n}$ let $\gamma(s) = sm$. This is a loop in $T^{2n}$. Th
 
 This answers the question of @sec:hflw-opening. The translation by $(\frac13, 0)$ is not the flow of a function, whatever function of $(t, x)$ we try. The reason is the area $\frac13$ that crosses the loop $x = 0$. During a Hamiltonian flow the area that this loop sweeps is $0$ in total, and another path to the same map changes the value only by an integer.
 
-The proof also finds $\Gamma$ for the torus. The classes $[i_v\omega_0]$ with $v \in \mathbb{Z}^{2n}$ belong to the loops $\tau_{tv}$. By the lemma no other class has integral values on all loops. So $\Gamma$ is a lattice in $H^1(T^{2n})$.
+The proof also finds $\Gamma$ for the torus. The classes $[i_v\omega_0]$ with $v \in \mathbb{Z}^{2n}$ belong to the loops $\tau_{tv}$, so they are in $\Gamma$. To see that there are no others, we show first that each class in $H^1(T^{2n})$ is $[i_v\omega_0]$ for exactly one $v \in \mathbb{R}^{2n}$. Subtract from a closed form the constant form that has the same integrals over the $2n$ coordinate loops. Each closed curve is homotopic to a product of coordinate loops, so the difference has the integral $0$ over it. By @lem:hflw-primitive the difference is exact. Now let $[i_v\omega_0]$ be in $\Gamma$. By @eq:hflw-flux-area and @lem:hflw-integral-area its values $\omega_0(v, m)$ on the loops $s \mapsto sm$ are integers, so $v \in \mathbb{Z}^{2n}$. Hence $\Gamma$ is a lattice in $H^1(T^{2n})$.
 
 ## What is known in general
 
@@ -85,7 +85,7 @@ A flux of $0$ is necessary for a Hamiltonian flow. For the last map $\varphi_1$ 
 $$ \operatorname{Symp}_0(M)/\operatorname{Ham}(M) \cong H^1(M)/\Gamma . $$ {#eq:hflw-flux-quotient}
 On the torus $T^{2n}$ the quotient is again a torus of dimension $2n$, and the translations represent all its elements.
 
-Banyaga also proved that $\operatorname{Ham}(M)$ is a [[simple-group|simple group]] for a closed connected $M$ (stated). So its only normal subgroups are $\{ \mathrm{id} \}$ and the whole group. Is $\Gamma$ always a discrete subgroup of $H^1(M)$? This was the flux conjecture. Ono proved it in 2006 for all closed symplectic manifolds [@ono2006] (stated). His proof uses the cohomology of Floer and Novikov, which is outside this volume. A consequence is the best form of the criterion in @sec:hflw-time. Let all maps $\varphi_t$ of an isotopy be in $\operatorname{Ham}(M)$. Then the flux of the piece from $0$ to $t$ is a continuous function of $t$ with values in the discrete set $\Gamma$. So it is $0$ for all $t$, each $i_{X_t}\omega$ is exact, and the isotopy is a Hamiltonian flow.
+Banyaga also proved that $\operatorname{Ham}(M)$ is a [[simple-group|simple group]] for a closed connected $M$ (stated). So its only normal subgroups are $\{ \mathrm{id} \}$ and the whole group. Is $\Gamma$ always a discrete subgroup of $H^1(M)$? This was the flux conjecture. Ono proved it in 2006 for all closed symplectic manifolds [@ono2006] (stated). His proof uses the cohomology of Floer and Novikov, which is outside this volume. A consequence is a stronger form of the criterion in @sec:hflw-time. Let all maps $\varphi_t$ of an isotopy be in $\operatorname{Ham}(M)$. Then the flux of the piece from $0$ to $t$ is a continuous function of $t$ with values in the discrete set $\Gamma$. So it is $0$ for all $t$, each $i_{X_t}\omega$ is exact, and the isotopy is a Hamiltonian flow.
 
 ::: check chk:hflw-flux
 1. Find the flux of the isotopy $(x, y) \mapsto (x + ta, y + tb)$ on $T^2$, and its values on the two loops of @ex:hflw-torus-flux.
