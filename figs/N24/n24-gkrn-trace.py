@@ -27,7 +27,7 @@ KS = range(-6, 7)
 assert max(abs(TERM[k]) for k in TERM if abs(k) > 6) < 2e-4
 
 ALT = ("A bar chart over k from -6 to 6. The bars for k = 1, 2, 3 are 0.160, 0.667 and 0.237, and the bar for k = 4 is 0.029. "
-       "The bars for k = -1 and -2 go down, with the values -0.079 and -0.014. The other bars are too small to see.")
+       "The bars for k = -1 and -2 go down, with the values -0.079 and -0.014. The other bars are almost too small to see.")
 
 
 @figure("n24-gkrn-trace", size=(FULL * 0.8, 2.2), aspect="auto", alt=ALT)

@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-gkrn-homotopy.py in Vietnamese.
+alt:
+  n24-gkrn-homotopy: "Ba đường cong kín quanh 0. Đường cong ứng với s = 1 có một vòng lớn ở ngoài và một vòng nhỏ ở trong, gặp nhau ở bên trái. Với s = 1/2, hai vòng nằm gần nhau hơn. Với s = 0, cả hai vòng nằm trên đường tròn đơn vị."
