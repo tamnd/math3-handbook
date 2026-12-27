@@ -17,7 +17,7 @@ A *right dual* of $X$ is an object ${}^*X$ of which $X$ is a left dual. So it ha
 @fig:rgpv-zigzag shows @eq:rgpv-zigzag. A turn at the bottom reads the dual first, and a turn at the top reads the object first. The unit $I$ is its own left and right dual, with identities.
 
 ::: pitfall pit:rgpv-sides (Names of the sides)
-Books do not agree on which side is left. Mathlib calls our $X^*$ a right dual: its class `ExactPairing X Y` has maps $I \to X \otimes Y$ and $Y \otimes X \to I$, and $Y$ is then the right dual `Xᘁ` of $X$. Before you use a formula from another text, look at the source of its evaluation.
+Books do not agree on which side is left. Mathlib calls our $X^*$ a right dual: its class `ExactPairing X Y` has maps $I \to X \otimes Y$ and $Y \otimes X \to I$, and $Y$ is then the right dual of $X$. Before you use a formula from another text, look at the source of its evaluation.
 :::
 
 If we reverse the order of all tensor products, a left dual becomes a right dual. So each statement below about left duals has a mirror image, and we use it without a new proof.

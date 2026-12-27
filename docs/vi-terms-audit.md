@@ -5694,6 +5694,13 @@ Words that need a choice:
 | squarefree | không có ước chính phương, as in T1 |
 | zero-free region; free of poles | miền không chứa không điểm, as in T3; không chứa cực điểm |
 | jump (of a function); to put a function between two polynomials | bước nhảy; kẹp một hàm giữa hai đa thức |
+| dominant solution; recessive solution | nghiệm trội; nghiệm lặn |
+| Stokes line; Stokes multiplier; connection constant | đường Stokes; nhân tử Stokes; hằng số liên kết. The connection formula of Chapter 7 is công thức nối |
+| beyond all orders (of a scale) | nhỏ hơn mọi bậc của thang |
+| loop integral; opening (of a sector) | tích phân trên một vòng; độ mở |
+| unit disk with a cut; Riemann surface of the logarithm | đĩa đơn vị có vết cắt; mặt Riemann của lôgarit |
+| parabolic cylinder function; tangent function | hàm trụ parabol; hàm tang |
+| contraction; fixed point | phép co; điểm bất động, as in N2 |
 
 Terms that the plan homes, by chapter:
 
@@ -5791,6 +5798,10 @@ Words that need a choice:
 | normed ring; trace ideal; sine kernel | vành định chuẩn; iđêan vết; nhân sin |
 | random walk; waveguide; photonic crystal; conductivity | bước đi ngẫu nhiên; ống dẫn sóng; tinh thể quang tử; độ dẫn điện |
 | trapezoid rule; Gauss rule | công thức hình thang; công thức Gauss, as in C1 |
+| pure tone; string | âm đơn; sợi dây |
+| convergent sequence of rules; rectangle rule | dãy công thức cầu phương hội tụ; công thức hình chữ nhật |
+| kernel that is cut off (at a bound) | nhân được cắt cụt |
+| generalized eigenvector; unitarily similar | vectơ riêng suy rộng; đồng dạng unita |
 | short name of Chapter 9 in the chapter graph (Half-line) | Nửa trục, only in that box; nửa đường thẳng in the text |
 
 Terms that the plan homes, by chapter:
@@ -6121,6 +6132,12 @@ Words that need a choice:
 | cell; cell decomposition | ô, as in dán một ô of G5; phân tích ô |
 | sentence; formula without quantifiers; witness; parameter | câu; công thức không có lượng từ; nhân chứng; tham số |
 | claim (a result that is only a preprint) | tuyên bố |
+| spectrum (of a theory) | phổ. Phổ of an operator or of a ring never occurs near it |
+| closure operator; finite character | toán tử bao đóng; tính hữu hạn |
+| sort; real element; code | loại; phần tử thực, and the text says once that it has no link with số thực; mã |
+| next element (in a discrete order); neighbors | điểm kề sau; hai điểm kề nhau |
+| dyadic rational number; end point | số nhị phân hữu hạn; điểm biên |
+| suborder; directed family; extension of arithmetic | thứ tự con; họ có hướng; mở rộng số học |
 
 Terms that the plan homes, by chapter:
 
