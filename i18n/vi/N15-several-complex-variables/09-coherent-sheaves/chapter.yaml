@@ -1,0 +1,9 @@
+title: "Bó mạch lạc và định lý Oka"
+budget: 38
+concepts: [coherent-analytic-sheaf, sheaf-of-relations, oka-coherence-theorem, ideal-sheaf-analytic-set, complex-space, cartan-coherence-theorem]
+figures: [n15-ochr-relations, n15-ochr-degree, n15-ochr-three, n15-ochr-support, n15-ochr-cartan, n15-ochr-fiber, n15-ochr-koszul, n15-ochr-real]
+sources: [demailly2012, grauertremmert1984, hormander1990, oka1950, cartan1950, serre1955, grauert1960, mathlib2026]
+source: content/N15-several-complex-variables/09-coherent-sheaves/chapter.yaml
+source_hash: "66f917c2"
+translator: agent
+reviewed_by: ""
