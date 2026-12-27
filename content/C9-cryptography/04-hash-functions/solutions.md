@@ -88,7 +88,7 @@ The adversary draws $x$ from $R$ with its own coins, so $x$ is independent of $k
 
 ::: solution exr:hmsg-length-extension
 1. Read $t$ as eight words of 32 bits, high byte first; this is the chain value after the padded text $x \,\|\, \mathrm{Pad}(n)$. This padded text has $n' = n + \lvert \mathrm{Pad}(n) \rvert$ bytes, a multiple of 64. The new text has $n' + \lvert y \rvert$ bytes, so its rest is $y \,\|\, \mathrm{Pad}(n' + \lvert y \rvert)$. Call `Compress` on each block of 64 bytes of the rest, and write the eight words out again. This is the proof of @prop:hmsg-length-extension with the padding of SHA-256.
-2. Here $x$ has 26 bytes, so $\mathrm{Pad}(26)$ has 38 bytes: $\texttt{80}$, then 29 zero bytes, then the length 208 in bits as $\texttt{00} \ldots \texttt{00}\,\texttt{d0}$. The value of $x$ begins with $\texttt{0879875e}$. The function and `Sum256` of the 76 bytes $x \,\|\, \mathrm{Pad}(26) \,\|\, y$ both give
+2. Here $x$ has 26 bytes, so $\mathrm{Pad}(26)$ has 38 bytes: $\texttt{80}$, then 29 zero bytes, then the length 208 in bits as $\texttt{00} \ldots \texttt{00}\,\texttt{d0}$. The hash value of $x$ begins with $\texttt{0879875e}$. The function and `Sum256` of the 76 bytes $x \,\|\, \mathrm{Pad}(26) \,\|\, y$ both give
 $$ \mathtt{896638dc\ 2785a006\ a199a441\ 60850282\ 7ca98900\ 9a0877db\ 1879a2fb\ 308ed574} . $$
 The rest is one block, so the function makes one call of `Compress`.
 3. The function needs the whole chain value of eight words as the start of the next step. SHA-512/256 outputs only half of its chain value. An extension has to guess the other 256 bits.

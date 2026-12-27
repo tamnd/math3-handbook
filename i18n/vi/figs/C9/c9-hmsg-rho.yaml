@@ -1,0 +1,3 @@
+# The alt text of figs/C9/c9-hmsg-rho.py in Vietnamese.
+alt:
+  c9-hmsg-rho: "Một hình giống chữ cái Hy Lạp rho nằm nghiêng. Một hàng gồm 34 chấm chạy từ x_0 = 000 ở bên trái đến x_33 = b56, và đi vào một vòng tròn gồm 7 chấm tại x_34 = 497. Vòng tròn đi một vòng qua x_40 = 5b1, và từ x_40 có một mũi tên chỉ ngược về x_34. Vậy cả x_33 trên phần đuôi và x_40 trên vòng tròn đều đi tới x_34: hai điểm này là một va chạm."

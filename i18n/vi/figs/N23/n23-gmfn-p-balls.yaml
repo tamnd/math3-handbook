@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-gmfn-p-balls.py in Vietnamese.
+alt:
+  n23-gmfn-p-balls: "Bốn đường cong kín quanh gốc tọa độ, đường này nằm trong đường kia. Chúng gặp nhau tại bốn điểm trên các trục ở khoảng cách 1 đến gốc. Đường cong ứng với p = 1/2 lõm vào trong như một ngôi sao, đường ứng với p = 1 là một hình vuông đứng trên một đỉnh, đường ứng với p = 2 là một đường tròn, và đường ứng với p = 4 gần như là hình vuông nét đứt bao quanh tất cả các đường này."

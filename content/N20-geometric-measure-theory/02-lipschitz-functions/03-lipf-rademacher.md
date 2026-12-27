@@ -54,7 +54,7 @@ $$ \lim_{r \to 0} \frac{1}{|B(x, r)|} \int_{B(x, r)} |h(y) - h(x)|^p \, dy = 0 .
 For a vector $q$ with rational coordinates the function $|h - q|^p$ is integrable on compact subsets of $U$. So by @thm:ldiff-lebesgue-differentiation its means over $B(x, r)$ tend to $|h(x) - q|^p$, outside a null set $Z_q$. Let $x$ be outside the union of the countably many sets $Z_q$. Since $|h(y) - h(x)|^p \le 2^{p-1} \big( |h(y) - q|^p + |q - h(x)|^p \big)$, the upper limit of the means in @eq:lipf-good-point is at most $2^p |h(x) - q|^p$. This is as small as we like for a suitable $q$.
 
 *The derivative.* Let $x$ be a good point. Consider the function $w(y) = u(y) - u(x) - h(x) \cdot (y - x)$ with $w(x) = 0$ and the weak gradient $h - h(x)$. Let $\overline{B}(x, 2\rho) \subset U$, and let $\zeta$ be smooth with compact support in $B(x, 2\rho)$ and $\zeta = 1$ on $B(x, \rho)$. Then $\zeta w \in W^{1,p}(\mathbb{R}^n)$. Let $0 < |y - x| = r \le \frac\rho2$. The ball $B(x, 2r)$ lies in $B(x, \rho)$, where $\zeta w = w$. So Morrey's inequality @eq:esm-morrey gives
-$$ |w(y)| = |w(y) - w(x)| \le C \, r^{1 - n/p} \Big( \int_{B(x, 2r)} |h - h(x)|^p \, dz \Big)^{1/p} = C' \, r \Big( \frac{1}{|B(x, 2r)|} \int_{B(x, 2r)} |h - h(x)|^p \, dz \Big)^{1/p} , $$ {#eq:lipf-morrey-remainder}
+$$ \begin{aligned} |w(y)| &= |w(y) - w(x)| \le C \, r^{1 - n/p} \Big( \int_{B(x, 2r)} |h - h(x)|^p \, dz \Big)^{1/p} \\ &= C' \, r \Big( \frac{1}{|B(x, 2r)|} \int_{B(x, 2r)} |h - h(x)|^p \, dz \Big)^{1/p} , \end{aligned} $$ {#eq:lipf-morrey-remainder}
 because $|B(x, 2r)|^{1/p}$ is a constant times $r^{n/p}$. By @eq:lipf-good-point the right side is $r$ times a quantity that tends to $0$. So $u$ is differentiable at $x$ with the derivative $h(x)$.
 :::
 

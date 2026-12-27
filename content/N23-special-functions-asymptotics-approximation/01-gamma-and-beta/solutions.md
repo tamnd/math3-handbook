@@ -70,7 +70,7 @@ With $u = x^4$ we have $dx = \frac14 u^{-3/4} \, du$, and the integral is $\frac
 
 ::: solution exr:gmfn-product-log-convex
 1. $\ln (fg) = \ln f + \ln g$ is a sum of convex functions. The logarithm of $c^x f(x)$ is $x \ln c + \ln f(x)$, a linear function plus a convex function.
-2. The logarithm of $1/f$ is $-\ln f$. This is convex only if $\ln f$ is linear as well. So $f = \Gamma$ on $(0, \infty)$ is an example, and $f(x) = e^{x^2}$ is a simpler one.
+2. The logarithm of $1/f$ is $-\ln f$. This is convex only if $\ln f$ is linear, since $\ln f$ is convex. So $f = \Gamma$ on $(0, \infty)$ is an example, and $f(x) = e^{x^2}$ is a simpler one.
 :::
 
 ::: solution exr:gmfn-digamma-half-integers

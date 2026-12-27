@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-eums-sector.py in Vietnamese.
+alt:
+  n23-eums-sector: "Ba đường cong theo góc từ 0 đến 0.9 pi, trên thang lôgarit. Cả ba bắt đầu từ 1. Tại pi/2, chúng có các giá trị 2, 4 và 16. Gần đầu bên phải, chúng đi lên rất dốc, đến khoảng 41, 1700 và 2.8 triệu."

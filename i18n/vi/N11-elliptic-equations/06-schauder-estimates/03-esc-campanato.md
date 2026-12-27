@@ -1,7 +1,7 @@
 ---
 title: "Tính liên tục Hölder qua các tích phân"
 source: content/N11-elliptic-equations/06-schauder-estimates/03-esc-campanato.md
-source_hash: "531fe8cb"
+source_hash: "09f43297"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 Một nghiệm yếu đi kèm với các tích phân, không phải với các giá trị. Vì vậy ta muốn nhìn thấy tính liên tục Hölder trong các tích phân. Với một tập đo được bị chặn $E$ có độ đo dương và $g \in L^2(E)$, nhận giá trị trong $\mathbb{R}$ hoặc $\mathbb{R}^m$, cho $g_E$ là trung bình của $g$ trên $E$ và đặt
 $$ J(g, E) = \int_E |g - g_E|^2 \, dx . $$ {#eq:esc-oscillation}
 Ta gọi $J(g, E)$ là *tích phân dao độ*. Ba quy tắc làm cho nó dễ dùng:
-$$ J(g, E) = \min_m \int_E |g - m|^2 \, dx , \qquad J(g, E) \le J(g, E') \ \text{ với } E \subset E' , \qquad J(g + h, E) \le 2 J(g, E) + 2 J(h, E) . $$ {#eq:esc-oscillation-rules}
+$$ \begin{gathered} J(g, E) = \min_m \int_E |g - m|^2 \, dx , \qquad J(g, E) \le J(g, E') \ \text{ với } E \subset E' , \\ J(g + h, E) \le 2 J(g, E) + 2 J(h, E) . \end{gathered} $$ {#eq:esc-oscillation-rules}
 Giá trị nhỏ nhất được lấy trên các hằng số $m$. Quy tắc thứ nhất đúng vì $\int_E |g - m|^2 \, dx = J(g, E) + |E| \, |g_E - m|^2$. Quy tắc thứ hai được suy ra nếu ta lấy $m = g_{E'}$ trên tập nhỏ hơn. Quy tắc thứ ba là $|p + q|^2 \le 2|p|^2 + 2|q|^2$.
 
 Nếu $g$ liên tục Hölder với nửa chuẩn $M$, thì $|g - g(x)| \le M r^\gamma$ trên $B_r(x)$, và quy tắc thứ nhất cho $J(g, B_r(x)) \le \omega_n M^2 r^{n + 2\gamma}$. Điều bất ngờ là chiều ngược lại. @fig:esc-campanato cho thấy $J$ với một hàm có hai số mũ khác nhau.

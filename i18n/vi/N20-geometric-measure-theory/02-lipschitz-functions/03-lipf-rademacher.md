@@ -1,7 +1,7 @@
 ---
 title: "Định lý Rademacher"
 source: content/N20-geometric-measure-theory/02-lipschitz-functions/03-lipf-rademacher.md
-source_hash: "9c732700"
+source_hash: "60b485a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ $$ \lim_{r \to 0} \frac{1}{|B(x, r)|} \int_{B(x, r)} |h(y) - h(x)|^p \, dy = 0 .
 Với một vectơ $q$ có tọa độ hữu tỉ, hàm $|h - q|^p$ khả tích trên các tập con compact của $U$. Vậy theo @thm:ldiff-lebesgue-differentiation, các trung bình của nó trên $B(x, r)$ tiến tới $|h(x) - q|^p$, ở ngoài một tập có độ đo không $Z_q$. Cho $x$ nằm ngoài hợp của các tập $Z_q$, một họ đếm được. Vì $|h(y) - h(x)|^p \le 2^{p-1} \big( |h(y) - q|^p + |q - h(x)|^p \big)$, giới hạn trên của các trung bình trong @eq:lipf-good-point không quá $2^p |h(x) - q|^p$. Số này nhỏ tùy ý với một $q$ thích hợp.
 
 *Đạo hàm.* Cho $x$ là một điểm tốt. Xét hàm $w(y) = u(y) - u(x) - h(x) \cdot (y - x)$, có $w(x) = 0$ và có gradient yếu $h - h(x)$. Cho $\overline{B}(x, 2\rho) \subset U$, và cho $\zeta$ trơn, có giá compact trong $B(x, 2\rho)$ và có $\zeta = 1$ trên $B(x, \rho)$. Khi đó $\zeta w \in W^{1,p}(\mathbb{R}^n)$. Cho $0 < |y - x| = r \le \frac\rho2$. Hình cầu $B(x, 2r)$ nằm trong $B(x, \rho)$, nơi $\zeta w = w$. Vậy bất đẳng thức Morrey @eq:esm-morrey cho
-$$ |w(y)| = |w(y) - w(x)| \le C \, r^{1 - n/p} \Big( \int_{B(x, 2r)} |h - h(x)|^p \, dz \Big)^{1/p} = C' \, r \Big( \frac{1}{|B(x, 2r)|} \int_{B(x, 2r)} |h - h(x)|^p \, dz \Big)^{1/p} , $$ {#eq:lipf-morrey-remainder}
+$$ \begin{aligned} |w(y)| &= |w(y) - w(x)| \le C \, r^{1 - n/p} \Big( \int_{B(x, 2r)} |h - h(x)|^p \, dz \Big)^{1/p} \\ &= C' \, r \Big( \frac{1}{|B(x, 2r)|} \int_{B(x, 2r)} |h - h(x)|^p \, dz \Big)^{1/p} , \end{aligned} $$ {#eq:lipf-morrey-remainder}
 vì $|B(x, 2r)|^{1/p}$ là một hằng số nhân với $r^{n/p}$. Theo @eq:lipf-good-point, vế phải là $r$ nhân với một đại lượng tiến tới $0$. Vậy $u$ khả vi tại $x$ với đạo hàm $h(x)$.
 :::
 
