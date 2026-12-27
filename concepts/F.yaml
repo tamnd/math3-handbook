@@ -7982,3 +7982,75 @@
     vi: [các bạn mô hình]
   home: F8/04-quantifier-elimination/08-qelm-companions
   prerequisites: [model-complete-theory, existentially-closed-structure, inductive-theory]
+- id: partial-type
+  term:
+    en: partial type
+    vi: kiểu bộ phận
+  forms:
+    en: [partial types]
+    vi: [các kiểu bộ phận]
+  home: F8/07-types-saturation/02-mtyp-types
+  prerequisites: [first-order-formula, compactness-theorem, first-order-structure]
+- id: complete-type
+  term:
+    en: complete type
+    vi: kiểu đầy đủ
+  forms:
+    en: [complete types]
+    vi: [các kiểu đầy đủ]
+  home: F8/07-types-saturation/02-mtyp-types
+  prerequisites: [partial-type, elementary-substructure]
+- id: realized-type
+  term:
+    en: realized type
+    vi: kiểu được thực hiện
+  forms:
+    en: [realized types]
+    vi: [các kiểu được thực hiện]
+  home: F8/07-types-saturation/02-mtyp-types
+  prerequisites: [complete-type]
+- id: type-space
+  term:
+    en: space of types
+    vi: không gian kiểu
+  forms:
+    en: [spaces of types]
+    vi: [các không gian kiểu]
+  home: F8/07-types-saturation/03-mtyp-space
+  prerequisites: [complete-type, topological-space, top-compact-space, stone-representation]
+- id: saturated-model
+  term:
+    en: saturated model
+    vi: mô hình bão hòa
+  forms:
+    en: [saturated models]
+    vi: [các mô hình bão hòa]
+  home: F8/07-types-saturation/05-mtyp-saturated
+  prerequisites: [realized-type, cardinal-number, elementary-chain, regular-cardinal]
+- id: homogeneous-model
+  term:
+    en: homogeneous model
+    vi: mô hình thuần nhất
+  forms:
+    en: [homogeneous models]
+    vi: [các mô hình thuần nhất]
+  home: F8/07-types-saturation/06-mtyp-homogeneous
+  prerequisites: [partial-elementary-map, cardinal-number]
+- id: universal-model
+  term:
+    en: universal model
+    vi: mô hình phổ dụng
+  forms:
+    en: [universal models]
+    vi: [các mô hình phổ dụng]
+  home: F8/07-types-saturation/06-mtyp-homogeneous
+  prerequisites: [elementary-embedding, cardinal-number]
+- id: big-model
+  term:
+    en: big model
+    vi: mô hình lớn
+  forms:
+    en: [big models]
+    vi: [các mô hình lớn]
+  home: F8/07-types-saturation/07-mtyp-big-model
+  prerequisites: [saturated-model, homogeneous-model, automorphism, definable-closure, model-theoretic-algebraic-closure]
