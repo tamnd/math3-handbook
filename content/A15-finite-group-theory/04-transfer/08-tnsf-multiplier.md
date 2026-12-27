@@ -74,7 +74,7 @@ Let $\varepsilon : E \to G$ be a central extension. Since $F$ is free, we can ch
 The right side of @fig:tnsf-cover shows the universal property as a diagram. The formula $(R \cap F')/[F, R]$ makes sense for every group $G$. It is Hopf's formula for the homology group $H_2(G, \mathbb{Z})$, @eq:grss-hopf, and one takes this group as the Schur multiplier of $G$ if $G$ is not perfect. In particular the group does not depend on the choice of $F$ and $R$.
 
 ::: figure fig:tnsf-cover {fig=a15-tnsf-cover width=0.95}
-Left: the extension $\mathrm{SL}_2(5) \to A_5$. Over each element of $A_5$ lie two matrices $M$ and $-M$. Three classes of $A_5$ are shown with the orders of the elements above them. Right: the universal property. For each central extension $E$ there is exactly one dashed arrow such that the triangle commutes.
+Left: the extension $\mathrm{SL}_2(5) \to A_5$. Over each element of $A_5$ lie two matrices $M$ and $-M$. For one element of each of the orders 1, 2, 3 and 5 the numbers are the orders of the element and of its two matrices. Right: the universal property. For each central extension $E$ there is exactly one dashed arrow such that the triangle commutes.
 :::
 
 ## The multiplier of $A_5$

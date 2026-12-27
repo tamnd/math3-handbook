@@ -6,7 +6,7 @@ Burnside's theorem has the assumption that $P$ is central in its normalizer $N =
 
 In $S_3 \times \mathbb{Z}/3$ the Sylow 3-subgroup is $P = A_3 \times \mathbb{Z}/3$. An element of order 2 inverts the first factor and fixes the second one. The first factor lies in the derived subgroup, so no homomorphism to an abelian group sees it. The second factor is a quotient of the group. The next theorem says that every abelian Sylow subgroup is a product of these two types.
 
-::: theorem thm:tnsf-abelian-sylow (Transfer to an abelian Sylow subgroup) {lean="none: not in Mathlib"}
+::: theorem thm:tnsf-abelian-sylow (Transfer to an abelian Sylow subgroup) {lean="none: Mathlib has the focal subgroup theorem as Subgroup.commutator_inf_eq_focalSubgroup, not the statement with the normalizer"}
 Let $P$ be an abelian Sylow $p$-subgroup of a finite group $G$, let $N = N_G(P)$, and let $V : G \to P$ be the transfer. Then:
 
 1. $P \cap G' = P \cap N' = P \cap \ker V$;
@@ -36,7 +36,7 @@ The elements $ut_iu^{-1}$ are representatives for the cosets of $uPu^{-1} = P$. 
 The group $P \cap G'$ is called the focal subgroup of $P$. Chapter 5 computes it for all Sylow subgroups. In the abelian case, part 1 says that it can be computed in the normalizer, which is often a small group. @fig:tnsf-abelian shows the two factors for $S_3 \times \mathbb{Z}/3$.
 
 ::: figure fig:tnsf-abelian {fig=a15-tnsf-abelian width=0.8}
-The nine elements of the Sylow 3-subgroup $P$ of $S_3 \times \mathbb{Z}/3$. The horizontal axis is the focal part $P \cap G'$, and the vertical axis is the central part $P \cap Z(N)$. An element of order 2 reflects the picture in the vertical axis. The transfer to $P$ sends each row to one point of the vertical axis.
+Left: the nine elements of the Sylow 3-subgroup $P$ of $S_3 \times \mathbb{Z}/3$. The horizontal axis is the focal part $P \cap G'$, and the vertical axis is the central part $P \cap Z(N)$. An element of order 2 reflects the picture in the vertical axis. Right: the transfer $V$ to $P$ sends each row to one point of the vertical axis. On this axis it is $x \mapsto x^2$, and so the upper and the lower row change places.
 :::
 
 If $P \le Z(N)$, then $P \cap G' = 1$, and we have @thm:tnsf-burnside again. For a cyclic $P$ there is nothing between the two extreme cases.

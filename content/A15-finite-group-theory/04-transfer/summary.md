@@ -11,7 +11,7 @@ title: Summary
 - An abelian Sylow subgroup is $P = (P \cap G') \times (P \cap Z(N))$ with $N = N_G(P)$, and $P \cap G' = P \cap N'$ (@thm:tnsf-abelian-sylow).
 - A sieve with five tests leaves 21 orders of simple groups up to 1000, and five of them occur. A nonabelian simple group of order below 168 is $A_5$ (@alg:tnsf-sieve, @thm:tnsf-below-168).
 - A central subgroup inside the derived subgroup meets a Sylow subgroup $P$ in a subgroup of $P'$. A finite perfect group has a finite universal central extension. For $A_5$ it is $\mathrm{SL}_2(5)$ (@thm:tnsf-stem, @thm:tnsf-universal, @prop:tnsf-a5-cover).
-- The image of the transfer to a Sylow $p$-subgroup is the largest quotient that is an abelian $p$-group, and a program finds it from the representatives of the cosets (@prop:tnsf-largest-quotient, @alg:tnsf-transfer).
+- The image of the transfer to a Sylow $p$-subgroup is the largest quotient that is an abelian $p$-group. A program finds it from the representatives of the cosets (@prop:tnsf-largest-quotient, @alg:tnsf-transfer).
 
 ## Symbols
 

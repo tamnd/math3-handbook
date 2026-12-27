@@ -13,7 +13,7 @@ Let $p$ be a prime and $G$ a finite group. A **normal p-complement** of $G$ is a
 If $P$ is a Sylow $p$-subgroup, then the definition says $G = KP$ and $K \cap P = 1$. So $G = K \rtimes P$, and $G/K \cong P$, see @fig:tnsf-complement. The subgroup $K$ consists of all elements of $G$ whose order is prime to $p$: such an element has a trivial image in the $p$-group $G/K$. Hence there is at most one normal $p$-complement. If there is one, two elements of order prime to $p$ have a product of order prime to $p$. If $p$ does not divide $|G|$, then $K = G$.
 
 ::: figure fig:tnsf-complement {fig=a15-tnsf-complement width=0.85}
-A group with a normal $p$-complement $K$. Each column is a coset of $K$ and contains exactly one element of $P$. The quotient $G/K$ is a copy of $P$. Below the group are the numbers for $D_6$ with $p = 2$: here $K$ has order 3 and $P$ has order 4.
+The normal 2-complement $K = \langle r^2 \rangle$ of $G = D_6$. Each column is a coset of $K$ and contains exactly one element of $P = \{1, r^3, s, r^3s\}$, in a filled box. The quotient $G/K$, in the row below, is a copy of $P$.
 :::
 
 ::: example ex:tnsf-complements (Which groups have one)

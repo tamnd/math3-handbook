@@ -35,7 +35,7 @@ The program finds a coset by trying all $t_j$. So a run costs about $n^2$ tests 
 
 What does the transfer to a Sylow subgroup know about the group? It knows every quotient that is an abelian $p$-group.
 
-::: proposition prop:tnsf-largest-quotient (The largest abelian p-quotient) {lean="none: not in Mathlib"}
+::: proposition prop:tnsf-largest-quotient (The largest abelian p-quotient) {lean="none: not in Mathlib in this form"}
 Let $P$ be a Sylow $p$-subgroup of a finite group $G$, and let $V : G \to P/P'$ be the transfer. If $M$ is a normal subgroup of $G$ such that $G/M$ is an abelian $p$-group, then $\ker V \le M$. So $V(G) \cong G/\ker V$ is the largest quotient of $G$ that is an abelian $p$-group.
 :::
 

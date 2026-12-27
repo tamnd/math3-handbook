@@ -15,7 +15,7 @@ $$ {#eq:tnsf-correction}
 @fig:tnsf-definition shows the elements in this equation.
 
 ::: figure fig:tnsf-definition {fig=a15-tnsf-definition width=0.95}
-Three cosets of $H$ and an element $g$ that moves them in a cycle. A filled dot is a representative $t_i$, and a hollow dot is $gt_i$. The hollow dot lies in the right coset, but not on the representative. The vertical arrow is right multiplication by the correction $h_i(g)$.
+Three cosets of $H$ and an element $g$ that moves them in a cycle. The dashed box on the right is the first coset again. A filled dot is a representative $t_i$, and a hollow dot is $gt_i$. The hollow dot lies in the right coset, but not on the representative. The vertical arrow is right multiplication by the correction $h_i(g)$.
 :::
 
 ::: definition def:tnsf-transfer (Transfer) {lean="none: MonoidHom.transfer in Mathlib is the transfer followed by a homomorphism from the subgroup to a commutative group"}
