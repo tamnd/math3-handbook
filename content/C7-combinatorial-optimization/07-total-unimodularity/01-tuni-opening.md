@@ -53,6 +53,6 @@ A rounded corner can break a condition, and it can also be far from the best. Wi
 ::: check chk:tuni-opening
 1. The owner needs 6 people in hour 4 instead of 5. Use the prices of the hours to find a lower bound for the pay. Is it reached?
 2. Which rows and columns of the matrix @eq:tuni-shifts are equal? What does this say about the need in the first two hours?
-3. In the program of the workshop, find the best whole point if a shelf brings 9 and a table 5.
+3. In the program of the workshop, let a table bring 7 and a shelf 8. What is the value of the linear program at the corner $(\frac94, \frac{15}{4})$? Why is $(3, 3)$ a best whole point?
 4. In the shop that never closes, each block needs $k$ people. What are the best values of the linear program and of a whole plan?
 :::
