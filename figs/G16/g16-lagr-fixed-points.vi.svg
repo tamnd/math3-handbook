@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.36pt" height="184.25pt" viewBox="0 0 349.36 184.25">
 <!-- figure g16-lagr-fixed-points from figs/G16/g16-lagr-fixed-points.py, function fixed; fig:lagr-fixed-points -->
-<metadata id="m3-figure">{"name": "g16-lagr-fixed-points", "source": "figs/G16/g16-lagr-fixed-points.py", "function": "fixed", "labels": ["fig:lagr-fixed-points"], "sha256": "ba613a2b60699443d1d8c5956c4305cae55aaf8bc41f29dd98abfb24cc0fb5be", "alt": "Hai hình vuông với các dấu giống nhau: một chấm ở mỗi góc trong bốn góc, hai đường tròn nhỏ trên đường chéo, và các hình vuông nhỏ ở tâm và ở trung điểm của mỗi cạnh. Trong hình vuông bên trái, ba đường thẳng nối các hình vuông nhỏ, và các đường cong màu xám chạy quanh các chấm ở góc và quanh hai đường tròn. Trong hình vuông bên phải có nhiều mũi tên ngắn màu xanh lam. Chúng ngắn ở gần các dấu, dài hơn ở giữa các dấu, và xoay quanh hai đường tròn."}</metadata>
+<metadata id="m3-figure">{"name": "g16-lagr-fixed-points", "source": "figs/G16/g16-lagr-fixed-points.py", "function": "fixed", "labels": ["fig:lagr-fixed-points"], "sha256": "3ee73999ffd033068293341eae014dbbb76bac32085e5acacd06e364a6950cc3", "alt": "Hai hình vuông với các dấu giống nhau: một chấm ở mỗi góc trong bốn góc, hai đường tròn nhỏ trên đường chéo, và các hình vuông nhỏ ở tâm và ở trung điểm của mỗi cạnh. Trong hình vuông bên trái, các đường thẳng nối các hình vuông nhỏ, và các đường cong màu xám chạy quanh các chấm ở góc và quanh hai đường tròn. Trong hình vuông bên phải có nhiều mũi tên ngắn màu xanh lam. Chúng ngắn ở gần các dấu, dài hơn ở giữa các dấu, và xoay quanh hai đường tròn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
