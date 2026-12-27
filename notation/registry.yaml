@@ -279,6 +279,8 @@ symbols:
         meaning: 'the depth of interleaving'
       - scope: F14
         meaning: 'the unit object of a monoidal category'
+      - scope: P7/06-delta-method
+        meaning: 'the information matrix at the true parameter'
   - latex: 'A^{-1}'
     meaning: the inverse of a square matrix A
     concept: inverse-matrix
@@ -1532,6 +1534,8 @@ symbols:
         meaning: 'the prime order of the large subgroup of a curve of the family BLS12'
       - scope: N24/01-volterra-equations
         meaning: 'the resolvent kernel of k, as r(t, s), or the resolvent of a convolution kernel, as r(t)'
+      - scope: P7/06-delta-method
+        meaning: 'the sample correlation, the order of a kernel or the number of conditions of a hypothesis'
 
   # S22 Chapter 7
   - latex: '\hat{y}'
@@ -2692,6 +2696,8 @@ symbols:
         meaning: 'a half braiding on an object Z, with the components \gamma_X from Z \otimes X to X \otimes Z'
       - scope: C9/11-post-quantum
         meaning: 'the bound of the nonce in the rejection step of ML-DSA'
+      - scope: P7/06-delta-method
+        meaning: 'the map whose zeros are the hypothesis, or the skewness of a law'
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -6896,6 +6902,8 @@ symbols:
         meaning: the fixed plane on which the inertia ellipsoid rolls
       - scope: P4/06-chains-queues
         meaning: 'the jump matrix'
+      - scope: P7/06-delta-method
+        meaning: 'an orthogonal projection onto a subspace'
   # C3 Numerical Linear Algebra, Chapter 3
   - latex: 'W_{.}'
     meaning: Wilkinson's matrix of order n, with 1 on the diagonal and in the last column and -1 below the diagonal, as W_n
@@ -7428,6 +7436,8 @@ symbols:
         meaning: the space of the symmetric n x n matrices
       - scope: C9/09-zero-knowledge
         meaning: a simulator
+      - scope: P7/06-delta-method
+        meaning: 'the set of all sums of functions of single observations'
   # G1 Topology, Chapter 1
   - latex: '\mathcal{T}'
     meaning: a topology on a set X, the family of its open sets
@@ -7951,6 +7961,8 @@ symbols:
         meaning: 'the key length of a block cipher'
       - scope: N23/05-asymptotic-expansions
         meaning: 'the rate in a solution e^{\kappa x} x^\rho \sum a_k x^{-k} of a linear differential equation at infinity'
+      - scope: P7/06-delta-method
+        meaning: 'the inverse of a change of parameters, or a standardized fourth moment'
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -10812,6 +10824,8 @@ symbols:
         meaning: 'a cutoff function on [0, \infty) with \varphi(0) = 1, of bounded variation and with the limit 0 at infinity'
       - scope: N23/06-steepest-descent
         meaning: 'the real exponent or the phase, in e^{-x\varphi} or e^{ix\varphi}'
+      - scope: P7/06-delta-method
+        meaning: 'the map in the delta method, or the function of the scores of a rank statistic'
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -17872,6 +17886,9 @@ symbols:
     meaning: 'a mixture \sum_j 2^{-j} P_{\theta_j} of laws of a dominated model with the null sets of the model'
     concept: halmos-savage-lemma
     volume: P7
+    local:
+      - scope: P7/06-delta-method
+        meaning: 'the chance given the data, for draws from the empirical law'
   - latex: 'P_\theta^T'
     meaning: 'the law of the statistic T under P_\theta'
     volume: P7
@@ -18583,3 +18600,22 @@ symbols:
   - latex: 'D^*'
     meaning: 'the least mean distortion that a channel with a given capacity allows for a source'
     volume: P5
+  # P7 Mathematical Statistics, Chapter 6
+  - latex: 'o_P(.)'
+    meaning: 'a sequence of random vectors that is small in probability in units of the argument'
+    volume: P7
+  - latex: 'O_P(.)'
+    meaning: 'a sequence of random vectors that is bounded in probability in units of the argument'
+    volume: P7
+  - latex: 'Q_n^L'
+    meaning: 'the likelihood ratio statistic, twice the difference of the two largest log-likelihoods'
+    concept: likelihood-ratio-test
+    volume: P7
+  - latex: 'Q_n^W'
+    meaning: 'the Wald statistic of a hypothesis with r conditions'
+    concept: wald-test
+    volume: P7
+  - latex: 'Q_n^S'
+    meaning: 'the score statistic of a hypothesis with r conditions'
+    concept: score-test
+    volume: P7

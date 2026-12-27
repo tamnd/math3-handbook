@@ -6003,3 +6003,103 @@
     vi: []
   home: P7/05-m-estimators/10-mzes-heavy-tails
   prerequisites: [m-estimator]
+# P7 Mathematical Statistics, Chapter 6
+- id: multivariate-delta-method
+  term:
+    en: multivariate delta method
+    vi: phương pháp delta nhiều biến
+  forms:
+    en: []
+    vi: []
+  home: P7/06-delta-method/02-dlth-delta
+  prerequisites: [convergence-in-distribution, delta-method]
+- id: second-order-delta-method
+  term:
+    en: second-order delta method
+    vi: phương pháp delta bậc hai
+  forms:
+    en: []
+    vi: []
+  home: P7/06-delta-method/02-dlth-delta
+  prerequisites: [multivariate-delta-method]
+- id: asymptotically-linear-estimator
+  term:
+    en: asymptotically linear estimator
+    vi: ước lượng tuyến tính tiệm cận
+  forms:
+    en: [asymptotically linear estimators, asymptotically linear]
+    vi: []
+  home: P7/06-delta-method/02-dlth-delta
+  prerequisites: [multivariate-delta-method]
+- id: bahadur-representation
+  term:
+    en: Bahadur representation
+    vi: biểu diễn Bahadur
+  forms:
+    en: []
+    vi: []
+  home: P7/06-delta-method/03-dlth-quantiles
+  prerequisites: [asymptotically-linear-estimator]
+- id: hajek-projection
+  term:
+    en: Hájek projection
+    vi: phép chiếu Hájek
+  forms:
+    en: [Hájek projections]
+    vi: []
+  home: P7/06-delta-method/04-dlth-projections
+  prerequisites: [conditional-expectation]
+- id: linear-rank-statistic
+  term:
+    en: linear rank statistic
+    vi: thống kê hạng tuyến tính
+  forms:
+    en: [linear rank statistics]
+    vi: []
+  home: P7/06-delta-method/05-dlth-rank
+  prerequisites: [rank-sum-test]
+- id: wald-test
+  term:
+    en: Wald test
+    vi: kiểm định Wald
+  forms:
+    en: [Wald tests]
+    vi: []
+  home: P7/06-delta-method/06-dlth-wilks
+  prerequisites: [likelihood-ratio-test]
+- id: score-test
+  term:
+    en: score test
+    vi: kiểm định theo hàm điểm
+  forms:
+    en: [score tests]
+    vi: []
+  home: P7/06-delta-method/06-dlth-wilks
+  prerequisites: [likelihood-ratio-test]
+- id: chi-bar-squared-distribution
+  term:
+    en: chi-bar-squared distribution
+    vi: phân phối khi bình phương trộn
+  forms:
+    en: [chi-bar-squared distributions]
+    vi: []
+  home: P7/06-delta-method/08-dlth-boundary
+  prerequisites: [likelihood-ratio-test]
+- id: bootstrap-consistency
+  term:
+    en: consistency of the bootstrap
+    vi: tính vững của bootstrap
+  forms:
+    en: []
+    vi: []
+  home: P7/06-delta-method/10-dlth-bootstrap
+  prerequisites: [bootstrap]
+- id: edgeworth-expansion
+  term:
+    en: Edgeworth expansion
+    vi: khai triển Edgeworth
+  forms:
+    en: [Edgeworth expansions]
+    vi: []
+  home: P7/06-delta-method/10-dlth-bootstrap
+  prerequisites: [convergence-in-distribution, bootstrap]
