@@ -35,7 +35,7 @@ def discs(a, b):
         for k in range(8):
             u = k * TAU / 8
             p, v = r * np.array([math.cos(u), math.sin(u)]), np.array([-math.sin(u), math.cos(u)])
-            c.segment(p - 0.17 * v, p + 0.17 * v, color="ink", width=1.0)
+            c.segment(p - 0.13 * v, p + 0.13 * v, color="ink", width=1.0)
             c.point(p, r=1.7)
         s = np.linspace(TAU / 16 - 0.22, TAU / 16 + 0.10, 20)
         c.path(r * np.stack([np.cos(s), np.sin(s)], axis=1), color="accent", width=1.3, arrow="->")

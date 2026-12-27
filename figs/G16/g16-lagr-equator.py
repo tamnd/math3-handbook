@@ -30,13 +30,13 @@ def flat(p):
 def u(th):
     th = np.asarray(th, float)
     s = np.minimum(np.abs(th) / END, 1 - 1e-9)
-    return 0.95 * np.sin(1.9 * th) * np.exp(1 - 1 / (1 - s * s)) * (np.abs(th) < END)
+    return 0.72 * np.sin(1.9 * th) * np.exp(1 - 1 / (1 - s * s)) * (np.abs(th) < END)
 
 
 up, down = TH[TH >= 0], TH[TH <= 0]
 trap = lambda y, x: float(np.sum((y[1:] + y[:-1]) * np.diff(x)) / 2)
 above, below = trap(u(up), up), trap(u(down), down)
-assert above > 0.3 and math.isclose(above, -below)
+assert above > 0.2 and math.isclose(above, -below)
 assert np.all(u(up) >= 0) and np.all(u(down) <= 0) and np.abs(u(TH)).max() < 1
 lit = np.abs(TH) < 1.4
 assert np.all(VIEW @ space(TH[lit], u(TH[lit])) > 0)
@@ -79,7 +79,7 @@ def equator(a, b):
     on = TH[np.abs(TH) <= END]
     a.path(flat(space(on, u(on))), color="series1", width=1.4)
     a.label(flat(space(1.62, 0.0)), "E", pos="right")
-    a.label(flat(space(0.62, float(u(0.62)))), r"\varphi(E)", pos="above", color="series1")
+    a.label(flat(space(-0.35, float(u(-0.35)))), r"\varphi(E)", pos="below right", color="series1")
     b.path([(-1.3, 0), (1.3, 0)], color="muted", width=style.CTRL, dash="dashed")
     ring(b, space(TH, 0 * TH + 0.5), "ink", 1.2)
     ring(b, space(TH, 0 * TH - 0.5), "series1", 1.4)

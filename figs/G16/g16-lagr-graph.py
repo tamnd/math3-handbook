@@ -26,7 +26,8 @@ FIX = np.array([1 / 6, 1 / 2, 5 / 6])
 G = straight(X, psi(X))
 assert np.all(np.diff(psi(X)) > 0) and np.all(np.diff(G[:, 0]) > 0)
 assert np.allclose(psi(FIX), FIX) and np.allclose(straight(FIX, psi(FIX))[:, 1], 0)
-assert np.count_nonzero(np.diff(np.sign(G[:, 1]))) == 3
+off = np.abs(G[:, 1]) > 1e-9
+assert np.count_nonzero(np.diff(np.sign(G[off, 1]))) == 3
 assert psi(X).min() >= 0 and psi(X).max() <= 1
 
 ALT = ("On the left a square with its diagonal from the lower left corner to the upper right corner. A blue curve "

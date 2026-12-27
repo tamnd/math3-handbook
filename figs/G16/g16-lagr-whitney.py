@@ -68,7 +68,7 @@ def draw(a, b):
     for c, col, dash in SECT:
         z = section(c, T[:-1:2])
         b.path(z, color=col, width=1.3, dash=dash, closed=True)
-        top = section(c, 0.62)
-        b.label(top, f"{c:g}", pos="above right" if c < 0.7 else "above", color=col, size="footnotesize", gap=1.6)
+    for x, c, col in ((0.933, "0", "series1"), (0.735, "0.5", "series2"), (0.42, "0.8", "series3")):
+        b.label((x, 0.085), c, pos="center", color=col, size="footnotesize")
     a.caption = "$n = 1$"
     b.caption = r"$n = 2$, sections $q_2 = 0,\ 0.5,\ 0.8$"

@@ -60,9 +60,11 @@ def four(a, b, c, d):
     z = blob(t)
     a.region(z[:-1], color="accent")
     a.path(z[:-1], color="accent", width=style.CURVE, closed=True)
-    s = 0.95
+    s = -0.55
     p, v = blob(s), (blob(s + 1e-5) - blob(s - 1e-5)) / 2e-5
     v = v / np.hypot(*v)
+    side = (z - p) @ np.array([-v[1], v[0]])
+    assert side.min() > -1e-3      # the curve stays on one side of the line
     a.segment(p - 1.0 * v, p + 1.0 * v, color="ink", width=1.0)
     a.point(p, r=2.0)
     a.label(blob(3.9), "L", pos="below left")
@@ -87,8 +89,8 @@ def four(a, b, c, d):
     c.curve(np.stack([q, S1(q)], axis=1))
     for x, s in ((-1, "-1"), (1, "1")):
         c.tick((x, 0), (0, 1))
-        c.label((x, 0), s, pos="below left" if x > 0 else "below right", size="footnotesize")
-    c.label((0.62, S1(0.62)), "p = S'(q)", pos="below right", size="footnotesize")
+        c.label((x, 0), s, pos="below right" if x > 0 else "below left", size="footnotesize")
+    c.label((0.5, S1(0.5)), "p = S'(q)", pos="below right", size="footnotesize")
     O = np.array([0.0, 0.0])
     for o, v, w, nv, nw in ((O, V, W, "v", "w"),
                             (np.array([3.1, 0.35]), A @ V, A @ W, r"d\varphi\,v", r"d\varphi\,w")):
