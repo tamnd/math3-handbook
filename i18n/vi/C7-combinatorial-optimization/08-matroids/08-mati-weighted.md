@@ -21,7 +21,7 @@ Ta tìm một cây khung nặng nhất có ba màu khác nhau. Tập $\{a, b, d\
 | $w_1$ | 1 | 1 | 1 | 0 | 0 |
 | $w_2$ | 0 | 5 | 1 | 1 | 2 |
 
-Với $w_1$, không cây nào nặng hơn 2, vì $a, b, c$ tạo thành một tam giác. Với $w_2$, không tập có ba màu nào nặng hơn $0 + 5 + 1 = 6$. Vậy một cây có ba màu có trọng số nhiều nhất là $2 + 6 = 8$. Trong mục này ta chứng minh rằng luôn có một cách tách như vậy.
+Với $w_1$, không cây nào nặng hơn 2, vì $a, b, c$ tạo thành một tam giác. Với $w_2$, không có tập ba màu nào nặng hơn $0 + 5 + 1 = 6$. Vậy một cây có ba màu có trọng số nhiều nhất là $2 + 6 = 8$. Trong mục này ta chứng minh rằng luôn có một cách tách như vậy.
 
 ## Đa diện lồi của các tập độc lập chung
 
