@@ -30,7 +30,7 @@ Kolmogorov's criterion for $f = e^x$ and lines. (a) The error of the chord $p(x)
 
 The criterion speaks about all $q \in V$. For a space of finite dimension there is a finite form of it. We need a lemma about convex combinations, that is, sums $\sum \lambda_i s_i$ with $\lambda_i \ge 0$ and $\sum \lambda_i = 1$.
 
-::: lemma lem:chba-hull (A linear form or a combination) {lean="none: Mathlib has Carathéodory's theorem as convexHull_eq_union and the separation theorem as geometric_hahn_banach_point_compact; the lemma comes with the Lean file of the volume"}
+::: lemma lem:chba-hull (A linear form or a combination) {lean="none: Mathlib has Carathéodory's theorem as convexHull_eq_union and the separation theorem as geometric_hahn_banach_point_closed; the lemma comes with the Lean file of the volume"}
 Let $S \subset \mathbb{R}^n$ be compact and nonempty. Then exactly one of the following holds.
 
 1. There is a $y \in \mathbb{R}^n$ with $y \cdot s > 0$ for all $s \in S$.

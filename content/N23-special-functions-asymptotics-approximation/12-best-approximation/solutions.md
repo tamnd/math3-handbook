@@ -116,7 +116,7 @@ The chord is $x$, and $x^3 - x$ is 0 at 0 and 1 and has the minimum $-\frac{2}{3
 
 ::: solution exr:chba-gamma-constants
 1. Let $f$ be not constant. With $d = \frac12 (\max f - \min f)$ and $p = \frac12 (\max f + \min f)$ we have $\lVert f - q \rVert = d + |q - p|$ for each constant $q$. For constant $f$ this holds with $d = 0$. So the largest $\gamma$ is 1.
-2. $|1 - \lambda x|$ is $|1 - \lambda|$ and $|1 - 2\lambda|$ at the ends. The best $\lambda$ is $\frac23$, with the errors $\frac13$ and $-\frac13$ at 1 and 2. For $\lambda = \frac23 + \mu$ and small $\mu$ the errors at the ends are $\frac13 - \mu$ and $-\frac13 - 2\mu$. So $\lVert f - \lambda x \rVert = \frac13 + 2\mu$ for $\mu > 0$ and $\frac13 + |\mu|$ for $\mu < 0$, and this holds for larger $|\mu|$ too. The norm of $\mu x$ is $2|\mu|$. So the largest $\gamma$ is $\frac12$.
+2. $|1 - \lambda x|$ is $|1 - \lambda|$ and $|1 - 2\lambda|$ at the ends. The best $\lambda$ is $\frac23$, with the errors $\frac13$ and $-\frac13$ at 1 and 2. For $\lambda = \frac23 + \mu$ and small $\mu$ the errors at the ends are $\frac13 - \mu$ and $-\frac13 - 2\mu$. So $\lVert f - \lambda x \rVert = \frac13 + 2\mu$ for $\mu > 0$ and $\frac13 + |\mu|$ for $\mu < 0$. For larger $|\mu|$ the norm is at least as large as these numbers. The norm of $\mu x$ is $2|\mu|$. So the largest $\gamma$ is $\frac12$.
 :::
 
 ::: solution exr:chba-mean-power
