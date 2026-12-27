@@ -62,6 +62,7 @@ Let $T = \operatorname{RCF}$ (complete by Chapter 6) and $p_\infty(x) = \{\bar{n
 
 1. Show that $\mathbb{R}$ omits $p_\infty$, so $p_\infty$ is not isolated.
 2. Show that a real closed field realizes $p_\infty$ if and only if it realizes $\{0 < x\} \cup \{\bar{n} \cdot x < 1 : n \geq 1\}$.
+3. Show that each $\aleph_0$-saturated real closed field realizes $p_\infty$.
 :::
 
 ::: exercise exr:omty-singletons {level=2}

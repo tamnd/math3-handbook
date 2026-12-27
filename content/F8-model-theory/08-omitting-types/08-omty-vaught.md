@@ -2,7 +2,7 @@
 title: Vaught's conjecture
 ---
 
-So far $I(T, \aleph_0)$ can be $1$, $3$, $\aleph_0$ or $2^{\aleph_0}$, and it is never $2$. This section proves that the number of types has no value strictly between $\aleph_0$ and $2^{\aleph_0}$. Then it states a theorem of Morley and an open question of Vaught.
+So far $I(T, \aleph_0)$ can be $1$, $3$ or $\aleph_0$, and it is never $2$. This section proves that the number of types has no value strictly between $\aleph_0$ and $2^{\aleph_0}$. Then it states a theorem of Morley and an open question of Vaught.
 
 ## Countable or continuum many types
 
@@ -46,7 +46,7 @@ Let $\mathcal{L}$ be a countable language and let $T$ be a complete $\mathcal{L}
 
 **Vaught's conjecture** is the statement that each complete theory $T$ in a countable language has $I(T, \aleph_0) \leq \aleph_0$ or $I(T, \aleph_0) = 2^{\aleph_0}$. Vaught asked this question in 1961 [@vaught1961]. If the continuum hypothesis holds, then $\aleph_1 = 2^{\aleph_0}$, and Morley's theorem gives the statement. So the question has content only when the continuum hypothesis fails.
 
-Shelah, Harrington and Makkai proved the conjecture for the $\omega$-stable theories of Chapter 10 [@harringtonmakkaishelah1984]. In this book Vaught's conjecture stays a conjecture. Preprints of late 2026 claim a counterexample, and the notes of this chapter give their state.
+Shelah, Harrington and Makkai proved the conjecture for the $\omega$-stable theories of Chapter 10 [@harringtonmakkaishelah1984]. In this book Vaught's conjecture stays a conjecture. Preprints of late 2026 claim that a stronger form of it is false. The notes of this chapter say which form, and they give the state of the claims.
 
 ::: check chk:omty-vaught
 

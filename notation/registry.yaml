@@ -3773,6 +3773,8 @@ symbols:
         meaning: 'the order N^2/2^J of the zeros after J steps of the extrapolation, as T_J'
       - scope: G17/10-mapping-class-groups
         meaning: 'the left Dehn twist about a curve a, as T_a'
+      - scope: F8/08-omitting-types
+        meaning: 'the theory of a structure with new constants for a tuple a, as T_a'
       - scope: N20/09-federer-fleming
         meaning: 'the slice of a normal current T over the point y by a coordinate projection, a finite signed measure'
         concept: slice-of-current
@@ -6132,6 +6134,8 @@ symbols:
         meaning: 'the Pontryagin class p_i of a vector bundle'
       - scope: P6
         meaning: 'the transition density of a diffusion, as p_t(x, y)'
+      - scope: F8/08-omitting-types
+        meaning: 'the one type over 0 of the integers with the successor that is not isolated, as p_\infty'
   # D2 Combinatorics, Chapter 12
   - latex: '[w^{-1}]'
     meaning: the formal residue, the coefficient of w^(-1) in a formal Laurent series, as [w^{-1}] F(w)
@@ -17473,6 +17477,9 @@ symbols:
     meaning: the twisted sphere \Sigma_\varphi, two discs glued by a diffeomorphism \varphi of the boundary sphere; also \Sigma_E, the boundary of the plumbing along E_8
     concept: twisted-sphere
     volume: G9
+    local:
+      - scope: F8/08-omitting-types
+        meaning: 'the type of an element below a that is not an element of the old model, as \Sigma_a'
   # D7 Extremal Combinatorics, Chapter 10
   - latex: '\mathcal{F}^\sigma_\ell'
     meaning: 'the flags of size \ell of the type \sigma, up to isomorphism'

@@ -31,7 +31,7 @@ Let $c$ be a new constant, and let $T = \operatorname{Th}(\mathfrak{M}_M) \cup \
 $$ \Sigma_a(x) = \{x < a\} \cup \{x \neq m : m \in M\} . $$
 If $\Sigma_a$ is not a partial type of $T$, then each model of $T$ omits it. We show that no $\Sigma_a$ is isolated over $T$. Suppose that $\varphi(x, c)$ isolates $\Sigma_a$, where $\varphi(x, y)$ is an $\mathcal{L}_A$-formula with parameters from $M$.
 
-*Step 1.* Let $Y$ be the set of the $y \in M$ with $\mathfrak{M} \models \exists x < a \, \varphi(x, y)$. Suppose that some $b \in M$ lies above all of $Y$. Then the sentence $\forall y > b \, \neg \exists x < a \, \varphi(x, y)$ is in $\operatorname{Th}(\mathfrak{M}_M)$, and $b < c$ is in $T$. So $T \models \neg \exists x < a \, \varphi(x, c)$. With $T \models \forall x \, (\varphi(x, c) \to x < a)$ this gives $T \models \neg \exists x \, \varphi(x, c)$. But $T \cup \{\exists x \, \varphi(x, c)\}$ has a model. So $\mathfrak{M} \models \forall b \, \exists y > b \, \exists x < a \, \varphi(x, y)$.
+*Step 1.* Let $Y$ be the set of the $y \in M$ with $\mathfrak{M} \models \exists x < a \, \varphi(x, y)$. Suppose that for some $b \in M$ no element of $Y$ lies above $b$. Then the sentence $\forall y > b \, \neg \exists x < a \, \varphi(x, y)$ is in $\operatorname{Th}(\mathfrak{M}_M)$, and $b < c$ is in $T$. So $T \models \neg \exists x < a \, \varphi(x, c)$. With $T \models \forall x \, (\varphi(x, c) \to x < a)$ this gives $T \models \neg \exists x \, \varphi(x, c)$. But $T \cup \{\exists x \, \varphi(x, c)\}$ has a model. So $\mathfrak{M} \models \forall b \, \exists y > b \, \exists x < a \, \varphi(x, y)$.
 
 *Step 2.* By @lem:omty-pigeonhole with $z = a$, some $m < a$ in $M$ has $\mathfrak{M} \models \forall b \, \exists y > b \, \varphi(m, y)$.
 

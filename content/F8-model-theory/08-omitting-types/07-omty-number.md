@@ -45,7 +45,7 @@ Let $d = (d_1, \dots, d_n)$ be new constants and $T_a = \operatorname{Th}(\mathf
 
 Then $\mathfrak{K}'$ is saturated too. Indeed, let $A \subseteq K$ be finite. An $\mathcal{L}(d)$-formula over $A$ is an $\mathcal{L}$-formula over $A \cup \{d^{\mathfrak{K}'}_1, \dots, d^{\mathfrak{K}'}_n\}$, so a $1$-type over $A$ in $\mathfrak{K}'$ is a type over a finite set in $\mathfrak{K}$, and $\mathfrak{K}$ realizes it.
 
-Now count the types of $T_a$. Each $p' \in S_m(T)$ is realized in $\mathfrak{N}$ by some $c$, and the type of $c$ in $(\mathfrak{N}, a)$ contains $p'$. So $\lvert S_m(T_a) \rvert \geq \lvert S_m(T) \rvert$, and $S_m(T_a)$ is infinite. By @thm:omty-ryll-nardzewski some type $q$ of $T_a$ is not isolated. The atomic model $\mathfrak{K}'$ omits $q$, and the saturated model $\mathfrak{K}'$ realizes $q$ by the lemma of Chapter 7 that passes from one variable to many. This is a contradiction.
+Now count the types of $T_a$. Each $p' \in S_m(T)$ is realized in $\mathfrak{N}$ by some $c$, and the type of $c$ in $(\mathfrak{N}, a)$ contains $p'$. So $\lvert S_m(T_a) \rvert \geq \lvert S_m(T) \rvert$, and $S_m(T_a)$ is infinite. By @thm:omty-ryll-nardzewski some type $q$ of $T_a$ is not isolated. The atomic model $\mathfrak{K}'$ omits $q$, and the saturated model $\mathfrak{K}'$ realizes $q$ by @lem:mtyp-one-variable. This is a contradiction.
 :::
 
 @fig:omty-never-two shows the three models of the proof.

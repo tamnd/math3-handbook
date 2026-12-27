@@ -7,4 +7,4 @@ publisher: Hexagon
 year: 2026
 url: https://hexagonmath.org/2612.02175v1
 open: true
-note: Version 1 of December 15, 2026. Claims a small decidable complete first-order theory of graphs with exactly aleph one countable models and no nonempty perfect set of pairwise nonisomorphic countable models, with a Lean proof checked by Comparator. Not refereed. We read only the abstract.
+note: Version 1 of December 15, 2026. Claims a small decidable complete first-order theory of graphs with exactly aleph one countable models and no nonempty perfect set of pairwise nonisomorphic countable models, with a Lean proof checked by Comparator. Not refereed. The page says that AI wrote most of the text. We read only the abstract and the statements printed with it.

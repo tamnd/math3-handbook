@@ -22,9 +22,9 @@ ALT = ("A horizontal line. Its left part, shaded, is the old model M, with dots 
        "brace under the whole line is labeled N.")
 
 
-@figure("f8-omty-end-extension", size=(FULL * 0.85, 1.25), alt=ALT)
+@figure("f8-omty-end-extension", size=(FULL * 0.85, 1.4), alt=ALT)
 def end_extension(c):
-    c.rounded_rect(-0.3, -0.3, CUT, 0.3, 0.12, fill=tint("accent", 0.85), color=tint("accent", 0.5), width=0.6)
+    c.rounded_rect(-0.3, -0.3, CUT, 0.58, 0.12, fill=tint("accent", 0.85), color=tint("accent", 0.5), width=0.6)
     c.segment((-0.3, 0), (10.0, 0), color="muted", width=0.6, arrow="->")
     for x in OLD:
         c.point((x, 0), r=1.6, color="accent" if x == A else "ink")
@@ -32,6 +32,6 @@ def end_extension(c):
         c.point((x, 0), r=1.6, color="accent" if x == C else "ink")
     c.label((A, 0), "a", pos="above", size="footnotesize", gap=4)
     c.label((C, 0), "c", pos="above", size="footnotesize", gap=4)
-    c.label((CUT / 2, 0.3), r"\mathfrak{M}", pos="above", size="footnotesize", gap=3)
+    c.label((CUT / 2, 0.58), r"\mathfrak{M}", pos="above", size="footnotesize", gap=3)
     c.text(((CUT + 10) / 2, 0.3), "new elements", pos="above", size="footnotesize", gap=8)
     c.brace((10.0, -0.45), (-0.3, -0.45), r"\mathfrak{N}", size="footnotesize")

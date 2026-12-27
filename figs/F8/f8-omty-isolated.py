@@ -29,9 +29,9 @@ ALT = ("Dots on a line for the types of the integers. The types of 0, 1, 2 and u
        "type p infinity. A shaded box around p infinity holds all dots except those of -2 to 2.")
 
 
-@figure("f8-omty-isolated", size=(FULL * 0.85, 1.3), alt=ALT)
+@figure("f8-omty-isolated", size=(FULL * 0.85, 1.45), alt=ALT)
 def isolated(c):
-    c.rounded_rect(OPEN[0], -0.38, OPEN[1], 0.38, 0.2, fill=tint("accent", 0.85), color=tint("accent", 0.5),
+    c.rounded_rect(OPEN[0], -0.62, OPEN[1], 0.38, 0.2, fill=tint("accent", 0.85), color=tint("accent", 0.5),
                    width=0.6)
     c.label((0, 0.38), r"[\textstyle\bigwedge_{|k| \leq 2} x \neq k]", pos="above", size="footnotesize", gap=3)
     for k in KS:

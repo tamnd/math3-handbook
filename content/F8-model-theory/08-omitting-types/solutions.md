@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:omty-isolated
 1. By @thm:dfn-dlo-qe the type of an element over $\{0\}$ is fixed by its place: $x < 0$, $x = 0$ or $0 < x$. So $S_1(\{0\})$ has three points, and each of these three formulas isolates its type. In the same way each $n$-type over $\{0\}$ is isolated by the formula that describes the order of $x_1, \dots, x_n$ and $0$.
-2. Not in general. In @ex:omty-uncountable each completion of $T$ gives a counterexample in an uncountable language. Section 8.3 adds that the answer is yes in a countable language: if $\Sigma$ were not isolated, @thm:omty-omitting-types would give a model that omits it.
+2. Not in general. Let $\mathfrak{M}$ have three disjoint parts: $\mathbb{N}$ with a name $d_n$ for each $n$, a countably infinite set $Y$, and the set of all bijections $f : Y \to \mathbb{N}$. The language has a predicate for each part and a relation for $f(y) = k$. Add constants $c_\alpha$ for $\alpha < \omega_1$. Let $T$ be the set of the sentences that hold in $\mathfrak{M}$ whenever the finitely many $c_\alpha$ in them name different elements of $Y$. A permutation of $Y$ extends to an automorphism of $\mathfrak{M}$, so the choice of the different elements does not matter, and $T$ is complete. Let $\Sigma(x)$ say that $x$ lies in the first part and $x \neq d_n$ for each $n$. In a model of $T$ some bijection maps the second part, which is uncountable, onto the first part. So each model realizes $\Sigma$. Suppose that $\varphi(x)$ isolates $\Sigma$. Then $\exists x \, \varphi \in T$, so in $\mathfrak{M}$, with different values in $Y$ for the $c_\alpha$ in $\varphi$, the formula $\varphi$ has a solution $n$ in the first part. But $\varphi$ implies $x \neq d_n$, a contradiction. So $\Sigma$ is not isolated. Section 8.3 adds that the answer is yes in a countable language: if $\Sigma$ were not isolated, @thm:omty-omitting-types would give a model that omits it.
 3. Suppose that $\varphi(x)$ isolates the set. Then $\exists x \, \varphi \in T$, since $T$ is complete, so $\mathfrak{N} \models \varphi(n)$ for some $n$. Since $T \models \forall x \, (\varphi \to x \neq \bar{n})$, we get $\mathfrak{N} \models n \neq n$, which is false.
 :::
 
@@ -125,6 +125,7 @@ All nine pairs occur. For $i \geq 1$ let $c_i = i$, or $c_i = 2 - 2^{-i}$ with t
 ::: solution exr:omty-real-field
 1. Each finite part of $p_\infty$ is satisfied by a large real number, so $p_\infty$ is a partial type. Each real number lies below some natural number, so $\mathbb{R}$ omits $p_\infty$. Since $T$ is complete and $\mathbb{R} \models T$, @prop:omty-isolated-realized shows that $p_\infty$ is not isolated.
 2. If $b$ realizes $p_\infty$, then $b > 0$, and $\varepsilon = 1/b$ has $\varepsilon > 0$ and $\bar{n} \varepsilon < 1$, since $\bar{n} < b$. Conversely, if $\varepsilon > 0$ and $\bar{n} \varepsilon < 1$ for all $n \geq 1$, then $1/\varepsilon > \bar{n}$ for all $n$.
+3. Let $K$ be an $\aleph_0$-saturated real closed field. Since $T$ is complete, each finite part of $p_\infty$ has a solution in $K$, so $p_\infty$ is a partial type over $\emptyset$ in $K$. By part 2 of @lem:mtyp-one-variable $K$ realizes it.
 :::
 
 ::: solution exr:omty-singletons

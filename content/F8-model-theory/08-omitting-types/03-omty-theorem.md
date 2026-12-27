@@ -10,7 +10,7 @@ Section 8.2 showed that each model of a complete theory realizes each isolated t
 Let $\mathcal{L}$ be a countable language, and let $T$ be a set of $\mathcal{L}$-sentences with a model. For each $j \in \mathbb{N}$ let $\Sigma_j$ be a partial type of $T$ in $n_j$ variables that is not isolated over $T$. Then $T$ has a countable model that omits each $\Sigma_j$.
 :::
 
-The model can be finite. For one type, let all $\Sigma_j$ be equal.
+The model can be finite. The family can be finite too: repeat one of its types. If the family is empty, leave out the steps $3k+2$ of the proof.
 
 ::: proof
 Let $C = \{c_0, c_1, c_2, \dots\}$ be new constant symbols and $\mathcal{L}^+ = \mathcal{L} \cup C$. The language $\mathcal{L}^+$ is countable, so we can list its sentences as $\sigma_0, \sigma_1, \sigma_2, \dots$. We can also list the pairs $(j, e)$, where $j \in \mathbb{N}$ and $e$ is an $n_j$-tuple of constants from $C$, as $(j_0, e_0), (j_1, e_1), \dots$. A tuple $e$ may contain a constant more than once.
@@ -21,7 +21,7 @@ We build finite sets $\Delta_0 \subseteq \Delta_1 \subseteq \Delta_2 \subseteq \
 
 *Step $3k+1$, give a witness.* If $\sigma_k \in \Delta_{3k+1}$ and $\sigma_k$ is $\exists y \, \psi(y)$, choose $c \in C$ that does not occur in $\Delta_{3k+1}$. This is possible, since $\Delta_{3k+1}$ is finite. Let $\Delta_{3k+2} = \Delta_{3k+1} \cup \{\psi(c)\}$. By part 2 of @lem:mstr-new-constants, $T \cup \Delta_{3k+1} \cup \{\psi(c)\}$ has a model if and only if $T \cup \Delta_{3k+1} \cup \{\exists y \, \psi\}$ has one, and the second set is $T \cup \Delta_{3k+1}$. Otherwise let $\Delta_{3k+2} = \Delta_{3k+1}$.
 
-*Step $3k+2$, kill a realization.* Let $(j, e) = (j_k, e_k)$, $m = n_j$ and $e = (e_1, \dots, e_m)$. Let $\delta$ be the conjunction of the sentences of $\Delta_{3k+2}$, or the sentence $\forall z \, z = z$ if this set is empty. Let $d_1, \dots, d_r$ be the constants of $C$ in $\delta$ that are not among $e_1, \dots, e_m$. In $\delta$ replace each $d_t$ by a new variable $z_t$, and each constant $e_i$ by the variable $x_l$ with the smallest $l$ such that $e_l = e_i$. This gives an $\mathcal{L}$-formula $\delta'(x, z)$. Let
+*Step $3k+2$, kill a realization.* Let $(j, e) = (j_k, e_k)$, $m = n_j$ and $e = (e_1, \dots, e_m)$. Let $\delta$ be the conjunction of the sentences of $\Delta_{3k+2}$, or the sentence $\forall z \, z = z$ if this set is empty. Rename the bound variables of $\delta$ so that no $x_l$ and no $z_t$ occurs in it. Let $d_1, \dots, d_r$ be the constants of $C$ in $\delta$ that are not among $e_1, \dots, e_m$. In $\delta$ replace each $d_t$ by a new variable $z_t$, and each constant $e_i$ by the variable $x_l$ with the smallest $l$ such that $e_l = e_i$. This gives an $\mathcal{L}$-formula $\delta'(x, z)$. Let
 $$ \chi(x) = \exists z \, \delta'(x, z) \wedge \bigwedge_{e_i = e_l} x_i = x_l . $$
 In a model of $T \cup \Delta_{3k+2}$ the tuple $(e_1, \dots, e_m)$ satisfies $\chi$, so $T \cup \{\exists x \, \chi\}$ has a model. By hypothesis $\chi$ does not isolate $\Sigma_j$ over $T$. So there is $\sigma \in \Sigma_j$ with $T \not\models \forall x \, (\chi \to \sigma)$. Let $\mathfrak{K}$ be a model of $T$ and $a \in K^m$ with $\mathfrak{K} \models \chi(a) \wedge \neg \sigma(a)$, and let $b$ be a tuple with $\mathfrak{K} \models \delta'(a, b)$. Interpret $e_i$ as $a_i$, which is well defined since $a_i = a_l$ when $e_i = e_l$, interpret $d_t$ as $b_t$, and interpret the other constants of $C$ in any way. This gives a model of $T \cup \Delta_{3k+2} \cup \{\neg \sigma(e)\}$. Let $\Delta_{3k+3}$ be this set.
 
@@ -62,7 +62,7 @@ Let $\mathcal{L}$ have constant symbols $c_\alpha$ for $\alpha < \omega_1$ and $
 
 *No formula isolates $\Sigma$.* Let $\varphi(x)$ be a formula, let $\mathfrak{K} \models T$ and let $b \in K$ with $\mathfrak{K} \models \varphi(b)$. If $b = d_m^{\mathfrak{K}}$ for some $m$, then $T \not\models \forall x \, (\varphi \to x \neq d_m)$. Otherwise choose $N$ such that $d_N$ does not occur in $\varphi$, and let $\mathfrak{K}'$ be $\mathfrak{K}$ with $d_N$ moved to $b$. The values of the $d_n$ in $\mathfrak{K}'$ are still pairwise different, so $\mathfrak{K}' \models T$. Also $\mathfrak{K}' \models \varphi(b)$, since $\varphi$ does not mention $d_N$, and $\mathfrak{K}' \models b = d_N$. So $T \not\models \forall x \, (\varphi \to x \neq d_N)$.
 
-So $T$ has a model, $\Sigma$ is not isolated, and no model of $T$ omits $\Sigma$. The same holds for each completion of $T$, so completeness does not help.
+So $T$ has a model, $\Sigma$ is not isolated, and no model of $T$ omits $\Sigma$. The theory $T$ is not complete, and this example needs that. In a completion of $T$ each $d_n$ is equal to at most one $c_\alpha$. So some $c_\alpha$ differs from each $d_n$, and then the formula $x = c_\alpha$ isolates $\Sigma$. But complete theories do not save the theorem either: the solution of the check in Section 8.2 gives a complete theory in an uncountable language with a type that is not isolated and that no model omits.
 :::
 
 The proof of the theorem breaks at the list of the sentences. In an uncountable language the steps of the construction have to run through an uncountable list, and at a limit step the finite set $\Delta_s$ becomes infinite. The argument of step $3k+2$ then fails, since it needs the conjunction of $\Delta_s$ as one formula.
