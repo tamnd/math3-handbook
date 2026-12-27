@@ -29,7 +29,7 @@ def panel(c, x0, y0, r):
     for lev in range(max(r) + 1):
         pts = [i for i in range(3) if r[i] == lev]
         for j, i in enumerate(pts):
-            x = x0 + PW / 2 + (j - (len(pts) - 1) / 2) * 0.24
+            x = x0 + PW / 2 + (j - (len(pts) - 1) / 2) * 0.36
             y = y0 + 0.17 + lev * 0.28
             c.point((x, y), r=1.4)
             c.label((x, y), str(i + 1), pos="right", size="scriptsize", gap=1.5)

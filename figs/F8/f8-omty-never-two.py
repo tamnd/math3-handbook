@@ -12,8 +12,8 @@ from mhb.figlib import FULL, figure, tint
 MODELS = ["M", "K", "N"]
 REALIZES = {"M": (False, False), "K": (True, False), "N": (True, True)}
 BOX = [(0.0, 0.0, 2.2, 1.2), (3.2, 0.0, 5.4, 1.2), (6.4, 0.0, 8.6, 1.2)]
-NOTE = {"M": ("prime", r"\text{omits } p"), "K": ("prime over a", r"\text{omits } q"),
-        "N": ("saturated", r"\text{realizes } p, q")}
+NOTE = {"M": (r"\text{prime}", r"\text{omits } p"), "K": (r"\text{prime over } a", r"\text{omits } q"),
+        "N": (r"\text{saturated}", r"\text{realizes } p, q")}
 
 assert len(set(REALIZES.values())) == 3
 assert all(a[2] < b[0] for a, b in zip(BOX, BOX[1:]))
@@ -30,8 +30,7 @@ def never_two(c):
         c.rounded_rect(*b, 0.15, fill=tint("accent", 0.85 if sat else 0.93), color="muted", width=0.6)
         cx = (b[0] + b[2]) / 2
         c.label((cx, 0.9), rf"\mathfrak{{{m}}}", pos="center", size="footnotesize")
-        c.text((cx, 0.6), NOTE[m][0], pos="center", size="scriptsize")
+        c.label((cx, 0.6), NOTE[m][0], pos="center", size="scriptsize")
         c.label((cx, 0.3), NOTE[m][1], pos="center", size="scriptsize")
     for a, b in zip(BOX, BOX[1:]):
         c.arrow((a[2] + 0.1, 0.6), (b[0] - 0.1, 0.6), color="ink", width=0.6)
-        c.label(((a[2] + b[0]) / 2, 0.6), r"\preccurlyeq", pos="above", size="scriptsize", gap=2)

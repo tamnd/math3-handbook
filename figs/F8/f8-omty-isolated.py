@@ -36,7 +36,7 @@ def isolated(c):
     c.label((0, 0.38), r"[\textstyle\bigwedge_{|k| \leq 2} x \neq k]", pos="above", size="footnotesize", gap=3)
     for k in KS:
         c.point((POS[k], 0), r=1.6)
-        if abs(k) <= 2 or k == -3:
+        if abs(k) <= 2:
             c.label((POS[k], 0), str(k), pos="below", size="footnotesize", gap=4)
     c.point((0, 0), r=2.6, color="accent")
     c.label((0, 0), r"p_\infty", pos="below", size="footnotesize", gap=5)
