@@ -35,6 +35,7 @@ for all small $r$. Let $\{z_0\} \times \overline{D}(0, r) \subset \Omega$ and $K
 
 **Step 3: extension.** Let $f \in A^2(\Omega_0, \varphi_0)$ have norm 1 and $\lvert f(z_0) \rvert^2 = K_0(z_0, z_0)$. We apply @thm:otex-extension to $\Omega \cap (\mathbb{C}^n \times D(0, r))$, with $t$ as the last coordinate. By @ex:otex-disc there is a holomorphic $F$ with $F(z, 0) = f(z)$ and
 $$ \int_{D(0, r)} N(t) \, d\lambda(t) \le \pi r^2 , \qquad N(t) = \int_{\Omega_t} \lvert F(z, t) \rvert^2 e^{-\varphi_t(z)} \, d\lambda(z) . $$ {#eq:otex-mean-norm}
+
 **Step 4: logarithms.** The set $\{z_0\} \times \overline{D}(0, r)$ is compact. So there are a polydisc $P$ with center $z_0$ and a number $C$ with $P \times \overline{D}(0, r) \subset \Omega$ and $\varphi \le C$ on this set. By @eq:hsev-l2-mean on $P$
 $$ \lvert F(z_0, t) \rvert^2 \le C' \, N(t) \quad \text{for } \lvert t \rvert < r , \qquad C' = \frac{e^C}{\lambda(P)} . $$ {#eq:otex-point-norm}
 Let $u(t) = \log \lvert F(z_0, t) \rvert^2$. This is subharmonic on $D(0, r)$, and $u(0) = k(z_0, 0)$ is finite. By @eq:plsh-area-mean $\pi \varrho^2 u(0) \le \int_{D(0, \varrho)} u \, d\lambda$ for $0 < \varrho < r$. The positive part of $u$ is at most $\lvert F(z_0, t) \rvert^2$, which is integrable by @eq:otex-point-norm and @eq:otex-mean-norm. So the integrals of $\lvert u \rvert$ over $D(0, \varrho)$ are bounded. Hence $u$ is integrable on $D(0, r)$, and $\varrho \to r$ shows that its mean over $D(0, r)$ is at least $u(0)$.
