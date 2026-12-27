@@ -29,9 +29,9 @@ A sum $T = A_1B_1 + \dots + A_rB_r$ is also one product. Let $A : H_2^r \to H_1$
 N7 calls a compact operator with $\sum_n s_n(T) < \infty$ a [[trace-class-operator|trace class operator]] (@def:cst-trace-class). This is the same class. If $Tx = \sum_n s_n \langle e_n, x \rangle f_n$ as in @thm:cst-schmidt, let $Bx = \sum_n s_n^{1/2} \langle e_n, x \rangle e_n$ and $Ax = \sum_n s_n^{1/2} \langle e_n, x \rangle f_n$. Then $T = AB$ and $\lVert A \rVert_{\mathrm{HS}}^2 = \lVert B \rVert_{\mathrm{HS}}^2 = \sum_n s_n$. Conversely, let $T = AB$. Then $\sum_n s_n = \sum_n \langle f_n, Te_n \rangle = \sum_n \langle A^*f_n, Be_n \rangle \le \lVert A \rVert_{\mathrm{HS}} \lVert B \rVert_{\mathrm{HS}}$.
 
 ::: definition def:fdet-trace-class-determinant (Determinant of the identity plus a trace class operator)
-Let $T = AB$ be a product of two Hilbert-Schmidt operators. The **determinant of the identity plus the trace class operator** $T$ is
-$$ \det(I + T) = \det\nolimits_2(I + T) \, e^{\operatorname{tr} T} , $$
-where $\det_2(I + T)$ is the regularized determinant $\det_2(I - A')$ for the operator $A' = -T$.
+Let $T = AB$ be a product of two Hilbert-Schmidt operators. The number
+$$ \det(I + T) = \det\nolimits_2(I + T) \, e^{\operatorname{tr} T} $$
+is the **determinant of the identity plus a trace class operator**. Here $\det_2(I + T)$ is the regularized determinant $\det_2(I - A')$ for the operator $A' = -T$.
 :::
 
 This is the usual determinant if $T$ has finite rank, by the definition of $\det_2$. The two factors on the right depend only on $T$. So the value does not depend on the product $AB$ with which we write $T$.

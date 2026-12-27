@@ -75,16 +75,16 @@ Input: a continuous kernel $k$ on $[a, b]^2$, a number $\lambda$, and a rule wit
 2. Compute its determinant by elimination with row exchanges: the product of the pivots, with the sign of the exchanges.
 
 ```go file=examples/N24/fredholm/fredholm.go region=matrix
-	n := len(r.X)
-	m := make([][]complex128, n)
-	for i := range m {
-		m[i] = make([]complex128, n)
-		for j := range m[i] {
-			m[i][j] = -lambda * complex(k(r.X[i], r.X[j])*r.W[j], 0)
-		}
-		m[i][i]++
-	}
-	return eliminate(m)
+    n := len(r.X)
+    m := make([][]complex128, n)
+    for i := range m {
+        m[i] = make([]complex128, n)
+        for j := range m[i] {
+            m[i][j] = -lambda * complex(k(r.X[i], r.X[j])*r.W[j], 0)
+        }
+        m[i][i]++
+    }
+    return eliminate(m)
 ```
 :::
 
