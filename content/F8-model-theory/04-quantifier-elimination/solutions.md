@@ -178,7 +178,7 @@ theorem exists_eq_and {X : Type*} (a : X) (s : Finset X) :
     exact h x hx rfl
   · exact fun ha => ⟨a, rfl, fun b hb hab => ha (hab ▸ hb)⟩
 
-theorem exists_ne {X : Type*} [Infinite X] (s : Finset X) :
+theorem exists_forall_ne {X : Type*} [Infinite X] (s : Finset X) :
     ∃ x, ∀ b ∈ s, x ≠ b := by
   obtain ⟨x, hx⟩ := Infinite.exists_notMem_finset s
   exact ⟨x, fun b hb hxb => hx (hxb ▸ hb)⟩

@@ -54,7 +54,7 @@ For a sentence, start with the innermost quantifier and write $\forall x$ as $\n
 
 ## The time
 
-One quantifier needs $\Delta \cdot (1 + \lvert B \rvert)$ copies of the formula, and $\Delta$ can be large. The formula with the parts $y_i < p_i x$ for the first $n$ primes $p_i$ has $\Delta = p_1 \cdots p_n \geq 2^n$ (@exr:qelm-steps). The next quantifier starts with this longer formula. A better program can save a lot, but there is a limit for all programs. Fischer and Rabin proved it for the natural numbers with $+$ and $=$ only.
+One quantifier needs $\Delta \cdot (1 + \lvert B \rvert)$ copies of the formula, and $\Delta$ can be large. The formula with the parts $y_i < p_i x$ for the first $n$ primes $p_i$ has $\Delta = p_1 \cdots p_n \geq 2^n$ (@exr:qelm-steps). The next quantifier starts with this longer formula. A better program can save time, but there is a limit for all programs. Fischer and Rabin proved it for the natural numbers with $+$ and $=$ only.
 
 ::: theorem thm:qelm-fischer-rabin (Fischer and Rabin, stated)
 There is a constant $c > 0$ with the following property. Take any algorithm that decides which sentences are true in $(\mathbb{N}, +)$. Then there is an $n_0$, and for each $n > n_0$ there is a sentence of length $n$ for which the algorithm needs more than $2^{2^{cn}}$ steps.

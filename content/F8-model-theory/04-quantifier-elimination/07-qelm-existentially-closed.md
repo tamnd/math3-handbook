@@ -35,7 +35,7 @@ Let $T$ be an inductive $\mathcal{L}$-theory and $\mathfrak{M}$ a model of $T$. 
 ::: proof
 Let $\kappa = \lvert M \rvert + \lvert \mathcal{L} \rvert$. This is an infinite cardinal. The proof has two steps. The first step solves all systems with parameters in $M$, and the second step repeats this.
 
-*Step 1. There is a model $\mathfrak{M}' \supseteq \mathfrak{M}$ of $T$ of size at most $\kappa$ with this property: if a primitive formula $\varphi(a)$ with $a$ in $M$ is true in some model of $T$ that extends $\mathfrak{M}'$, then it is true in $\mathfrak{M}'$.*
+*Step 1. There is a model $\mathfrak{M}' \supseteq \mathfrak{M}$ of $T$ of size at most $\kappa$ with the following property. If a primitive formula $\varphi(a)$ with $a$ in $M$ is true in some model of $T$ that extends $\mathfrak{M}'$, then it is true in $\mathfrak{M}'$.*
 
 There are at most $\kappa$ pairs of a primitive formula and a tuple in $M$. Write them as a list $(\varphi_\alpha, a_\alpha)$ with $\alpha < \lambda$ for an ordinal $\lambda \leq \kappa$. We define models $\mathfrak{M}_\alpha$ of $T$ of size at most $\kappa$ for $\alpha \leq \lambda$, with $\mathfrak{M}_\alpha \subseteq \mathfrak{M}_\beta$ for $\alpha < \beta$.
 
