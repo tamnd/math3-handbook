@@ -6326,3 +6326,136 @@
   home: C6/10-compressed-sensing/08-cpsr-algorithms
   prerequisites: [basis-pursuit]
   mathlib: none
+# C7 Chapter 1 Graph problems and what a good algorithm is
+- id: combinatorial-optimization-problem
+  term:
+    en: combinatorial optimization problem
+    vi: bài toán tối ưu tổ hợp
+  forms:
+    en: [combinatorial optimization problems]
+  home: C7/01-graph-problems/02-gopt-instance
+  prerequisites: [travelling-salesman-problem, minimum-spanning-tree, matching]
+  mathlib: none
+- id: strongly-polynomial-algorithm
+  term:
+    en: strongly polynomial algorithm
+    vi: thuật toán đa thức mạnh
+  forms:
+    en: [strongly polynomial algorithms, strongly polynomial]
+  home: C7/01-graph-problems/03-gopt-good-algorithm
+  prerequisites: [polynomial-time, combinatorial-optimization-problem]
+  mathlib: none
+- id: good-characterization
+  term:
+    en: good characterization
+    vi: đặc trưng tốt
+  forms:
+    en: [good characterizations]
+  home: C7/01-graph-problems/04-gopt-characterization
+  prerequisites: [polynomial-time, proof-certificate]
+  mathlib: none
+- id: relaxation-of-a-problem
+  term:
+    en: relaxation
+    vi: bài toán nới lỏng
+  forms:
+    en: [relaxations, relaxation of a problem]
+  home: C7/01-graph-problems/06-gopt-ratio
+  prerequisites: [combinatorial-optimization-problem]
+  mathlib: none
+- id: metric-closure-of-a-graph
+  term:
+    en: metric closure of a graph
+    vi: bao đóng metric của đồ thị
+  forms:
+    en: [metric closure]
+  home: C7/01-graph-problems/07-gopt-transform
+  prerequisites: [complete-graph, triangle-inequality]
+  mathlib: none
+- id: fully-polynomial-time-approximation-scheme
+  term:
+    en: fully polynomial time approximation scheme
+    vi: sơ đồ xấp xỉ hoàn toàn đa thức
+  forms:
+    en: [fully polynomial time approximation schemes, fully polynomial scheme]
+  home: C7/01-graph-problems/08-gopt-knapsack
+  prerequisites: [polynomial-time, combinatorial-optimization-problem]
+  mathlib: none
+# C7 Chapter 2 Polyhedra and LP duality
+- id: incidence-vector
+  term:
+    en: incidence vector
+    vi: vectơ liên thuộc
+  forms:
+    en: [incidence vectors]
+    vi: [các vectơ liên thuộc]
+  home: C7/02-polyhedra-duality/02-pldy-polytope
+  prerequisites: [polytope]
+  mathlib: none
+- id: valid-inequality
+  term:
+    en: valid inequality
+    vi: bất đẳng thức hợp lệ
+  forms:
+    en: [valid inequalities]
+    vi: [các bất đẳng thức hợp lệ]
+  home: C7/02-polyhedra-duality/04-pldy-faces
+  prerequisites: [polyhedron-convex]
+  mathlib: none
+- id: face-of-polyhedron
+  term:
+    en: face of a polyhedron
+    vi: mặt của tập đa diện
+  forms:
+    en: [faces of a polyhedron, faces of the polyhedron]
+    vi: [các mặt của tập đa diện]
+  home: C7/02-polyhedra-duality/04-pldy-faces
+  prerequisites: [polyhedron-convex, valid-inequality]
+  mathlib: IsExposed
+- id: facet
+  term:
+    en: facet
+    vi: mặt tối đa
+  forms:
+    en: [facets]
+    vi: [các mặt tối đa]
+  home: C7/02-polyhedra-duality/05-pldy-facets
+  prerequisites: [face-of-polyhedron, affine-hull-rn]
+  mathlib: none
+- id: integral-polyhedron
+  term:
+    en: integral polyhedron
+    vi: tập đa diện nguyên
+  forms:
+    en: [integral polyhedra]
+    vi: [các tập đa diện nguyên]
+  home: C7/02-polyhedra-duality/06-pldy-integral
+  prerequisites: [face-of-polyhedron]
+  mathlib: none
+- id: total-dual-integrality
+  term:
+    en: totally dual integral system
+    vi: hệ nguyên đối ngẫu hoàn toàn
+  forms:
+    en: [totally dual integral, totally dual integral systems, total dual integrality, TDI]
+    vi: [nguyên đối ngẫu hoàn toàn, tính nguyên đối ngẫu hoàn toàn]
+  home: C7/02-polyhedra-duality/07-pldy-tdi
+  prerequisites: [integral-polyhedron, lp-duality-theorem]
+  mathlib: none
+- id: separation-problem
+  term:
+    en: separation problem
+    vi: bài toán tách
+  forms:
+    en: [separation problems, separation routine]
+    vi: [các bài toán tách, thủ tục tách]
+  home: C7/02-polyhedra-duality/08-pldy-separation
+  prerequisites: [valid-inequality]
+  mathlib: none
+- id: ellipsoid-method
+  term:
+    en: ellipsoid method
+    vi: phương pháp ellipsoid
+  home: C7/02-polyhedra-duality/08-pldy-separation
+  prerequisites: [separation-problem, positive-definite]
+  mathlib: none
