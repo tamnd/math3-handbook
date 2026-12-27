@@ -1,0 +1,4 @@
+# The labels of figs/P6/p6-mrep-digital.py in Vietnamese.
+'area $1/4$': 'diện tích $1/4$'
+alt:
+  p6-mrep-digital: "Hai khung. Khung thứ nhất vẽ ba bướu hình chuông theo x từ -1 đến 1, đều có tâm tại 0: với t = 0.5 là một bướu thấp và rộng cao khoảng 0.56, với t = 0.9 là một bướu cao khoảng 1.26, và với t = 0.99 là một gai cao và hẹp, cao khoảng 4. Khung thứ hai vẽ đường cong 1 chia cho (2 pi nhân căn của 1 trừ t bình phương) theo t từ 0 đến 1, với một đường thẳng đứng nét đứt tại t = 1. Nó bắt đầu ở khoảng 0.16, gần như nằm ngang cho đến khoảng t = 0.6 rồi vọt lên khoảng 1.6 gần t = 1. Phần dưới đường cong được tô màu, và một mũi tên từ dòng chữ diện tích 1/4 chỉ vào đó."

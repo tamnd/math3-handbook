@@ -1,0 +1,10 @@
+key: mccoywu1973
+type: book
+authors: [Barry M. McCoy, Tai Tsun Wu]
+title: The Two-Dimensional Ising Model
+publisher: Harvard University Press
+address: Cambridge, MA
+year: 1973
+doi: 10.4159/harvard.9780674180758
+open: false
+note: A monograph on the exact solution. Chapter X computes the spontaneous magnetization with Toeplitz determinants.

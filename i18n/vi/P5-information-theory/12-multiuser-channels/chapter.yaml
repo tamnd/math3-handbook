@@ -1,0 +1,9 @@
+title: "Kênh đa truy nhập và kênh quảng bá"
+budget: 38
+concepts: [multiple-access-channel, capacity-region, time-sharing, successive-decoding, broadcast-channel, degraded-broadcast-channel, superposition-code, mrs-gerber-lemma]
+figures: [p5-mbch-adder, p5-mbch-pentagon, p5-mbch-hull, p5-mbch-errors, p5-mbch-gaussian, p5-mbch-broadcast, p5-mbch-clouds, p5-mbch-gerber, p5-mbch-region]
+sources: [coverthomas2006, polyanskiywu2025, elgamalkim2010, elgamalkim2011, ahlswede1974, liao1973, cover1972, bergmans1973, bergmans1974, wynerziv1973, gaarderwolf1975, slepianwolf1973, covergamalsalehi1980, dueck1978, marton1979, hankobayashi1981, vandermeulen1971, covergamal1979, saleksmith2026, huangliu2026, shiu2026, khandani2025, nairxia2015, mathlib2026]
+source: content/P5-information-theory/12-multiuser-channels/chapter.yaml
+source_hash: "94a0d6d4"
+translator: agent
+reviewed_by: ""

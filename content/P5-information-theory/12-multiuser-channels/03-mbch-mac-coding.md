@@ -10,12 +10,12 @@ We need typical words for three letters. Let $(U, X, Y)$ have a joint law $p(u, 
 $$ \Big| \frac1n \log \frac1{p(\cdot)} - H(\cdot) \Big| \le \varepsilon $$ {#eq:mbch-typical}
 for each of the seven groups $U$, $X$, $Y$, $(U, X)$, $(U, Y)$, $(X, Y)$ and $(U, X, Y)$. For $n$ independent triples with the law $p$ each of the seven conditions holds with a chance that goes to 1, by Chebyshev's inequality as in @thm:ccth-joint-aep. By the union bound (@thm:union-bound) all seven hold with a chance that goes to 1.
 
-The third part of @thm:ccth-joint-aep is about two words that are independent. Here the false word $x^n$ is made from the true word $u^n$, and only after that it is independent of $y^n$.
+The third part of @thm:ccth-joint-aep is about two words that are independent. Here the false word $x^n$ is made from the true word $u^n$, and it is independent of $y^n$ only when $u^n$ is given.
 
 ::: lemma lem:mbch-conditional-typical (A false word next to a true one) {lean="none: not in Mathlib"}
 Let $u^n$ and $y^n$ be fixed words with $p(u^n) > 0$. Let $X'^n$ have independent letters, and let $X'_i$ have the law $p(x \mid u_i)$. Then
 $$ \mathbb{P}\big( (u^n, X'^n, y^n) \text{ is typical} \big) \le 2^{-n (I(X; Y \mid U) - 4 \varepsilon)} . $$ {#eq:mbch-conditional-typical}
-The same bound holds for random words $U^n$, $Y^n$ and $X'^n$, if $X'^n$ has this law given all values of $U^n$ and $Y^n$.
+The same bound holds for random words $U^n$, $Y^n$ and $X'^n$, if $X'^n$ has this law given any values of $U^n$ and $Y^n$.
 :::
 
 ::: proof
