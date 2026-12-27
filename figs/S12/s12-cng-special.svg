@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.9pt" height="91.67pt" viewBox="0 0 291.9 91.67">
 <!-- figure s12-cng-special from figs/S12/s12-cng-special.py, function special; fig:cng-special -->
-<metadata id="m3-figure">{"name": "s12-cng-special", "source": "figs/S12/s12-cng-special.py", "function": "special", "labels": ["fig:cng-special"], "sha256": "4c809e1b017b81e4a3d0d6a20cb9edd60f3ddfeba4d001ec6fcb0dcd454c8c02", "alt": "Three panels. First, a rectangle with four right angles and both diagonals, each diagonal with two strokes. Second, a rhombus with four equal sides and its diagonals crossing at a right angle. Third, a kite ABCD with AB equal to AD and CB equal to CD; the diagonal AC crosses BD at its midpoint at a right angle."}</metadata>
+<metadata id="m3-figure">{"name": "s12-cng-special", "source": "figs/S12/s12-cng-special.py", "function": "special", "labels": ["fig:cng-special"], "sha256": "eab1150665133f090d5bd3ce602b9c3368d01a04a807e81cb6cb6d6e30b092cb", "alt": "Three panels. First, a rectangle with four right angles and both diagonals, with two strokes on each half. Second, a rhombus with four equal sides and its diagonals crossing at a right angle. Third, a kite ABCD with AB equal to AD and CB equal to CD; the diagonal AC crosses BD at its midpoint at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

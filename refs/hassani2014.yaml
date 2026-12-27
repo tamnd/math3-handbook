@@ -1,0 +1,13 @@
+key: hassani2014
+type: article
+authors: [S. Hamed Hassani, Kasra Alishahi, Rüdiger Urbanke]
+title: Finite-length scaling for polar codes
+journal: IEEE Transactions on Information Theory
+volume: 60
+number: 10
+year: 2014
+pages: 5875-5898
+doi: 10.1109/TIT.2014.2341919
+url: https://arxiv.org/abs/1304.4778
+open: true
+note: Bounds from both sides for the length that a polar code needs for a given gap to the capacity. The lower bounds use the mean of z(1 - z) along the recursion.

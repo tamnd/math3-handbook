@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.17pt" height="156.91pt" viewBox="0 0 302.17 156.91">
 <!-- figure s20-gsq-log-line from figs/S20/s20-gsq-log-line.py, function log_line; fig:gsq-log-line -->
-<metadata id="m3-figure">{"name": "s20-gsq-log-line", "source": "figs/S20/s20-gsq-log-line.py", "function": "log_line", "labels": ["fig:gsq-log-line"], "sha256": "59b7d6644cfafa3791b7d2f957e6a54ffe2f4cc40b4ee41fff5c3c24e13a272e", "alt": "Axes with n from 0 to 20 and log a n from 0 to 7. Twenty dots rise along a dashed straight line from about 0.48 at n equal to 1 to about 6.2 at n equal to 20. A horizontal dashed line at height 6 is crossed between n equal to 19 and 20."}</metadata>
+<metadata id="m3-figure">{"name": "s20-gsq-log-line", "source": "figs/S20/s20-gsq-log-line.py", "function": "log_line", "labels": ["fig:gsq-log-line"], "sha256": "56f1be5ebbb28a224fdb7c58702b32c2a008d8de9477a61fab33475406d06e3e", "alt": "Axes with n from 0 to 20 and log a n from 0 to 7. Twenty dots rise along a dashed straight line from about 0.48 at n equal to 1 to about 6.2 at n equal to 20. A horizontal dotted line at height 6 is crossed between n equal to 19 and 20."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -99,7 +99,7 @@ In both cases $\lambda(p, y) \ge \lambda(x, y)$. So $B$ is a smallest cut betwee
 :::
 
 ::: example ex:fcut-seven-steps (The tree of the map)
-The program always takes the first bag with two towns in alphabetical order.
+As $q$ the program takes the first town in alphabetical order that is not the first one in its bag, and as $p$ the first town of this bag.
 
 | step | $p$, $q$ | bag | parts | label |
 | --- | --- | --- | --- | --- |

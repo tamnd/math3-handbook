@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.12pt" height="190.83pt" viewBox="0 0 288.12 190.83">
 <!-- figure s8-mbx-practice from figs/S8/s8-mbx-solve.py, function practice; fig:mbx-practice -->
-<metadata id="m3-figure">{"name": "s8-mbx-practice", "source": "figs/S8/s8-mbx-solve.py", "function": "practice", "labels": ["fig:mbx-practice"], "sha256": "7e22b6bc57c71d80d225d57ff9b7e8af245755adeefeeeb21cc4614fd3819d10", "alt": "Three level balances, (a) to (c), each bag with a question mark. (a) Left: 2 bags and 3 cubes; right: 11 cubes. (b) Left: 4 bags and 2 cubes; right: 1 bag and 17 cubes. (c) Left: 3 bags and 5 cubes; right: 2 bags and 11 cubes."}</metadata>
+<metadata id="m3-figure">{"name": "s8-mbx-practice", "source": "figs/S8/s8-mbx-solve.py", "function": "practice", "labels": ["fig:mbx-practice"], "sha256": "babfc9d17f1e9fbb0359e3281228c54e7fdd25af5b53d1e0e795e654b13e98e6", "alt": "Three level balances, (a) to (c), each bag with a question mark. (a) Left: 2 bags and 3 cubes; right: 11 cubes. (b) Left: 4 bags and 2 cubes; right: 1 bag and 17 cubes. (c) Left: 3 bags and 5 cubes; right: 2 bags and 11 cubes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

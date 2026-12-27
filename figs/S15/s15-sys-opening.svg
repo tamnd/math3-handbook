@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="168.64pt" viewBox="0 0 301.87 168.64">
 <!-- figure s15-sys-opening from figs/S15/s15-sys-opening.py, function opening; fig:sys-opening -->
-<metadata id="m3-figure">{"name": "s15-sys-opening", "source": "figs/S15/s15-sys-opening.py", "function": "opening", "labels": ["fig:sys-opening"], "sha256": "2d65ac9a0ecc893832b6fb5b1bc23dba6756d5ad9f7f0d4aa1d55815f9ba5226", "alt": "A downward arc, the path of a ball, starts at height 2 above the origin, rises to 4.5 at x = 5 and comes down. A straight ramp rises from the origin. The arc hits the ramp at (8, 3.6). Dashed continuations of both graphs to the left meet at a hollow point (-2, -0.4)."}</metadata>
+<metadata id="m3-figure">{"name": "s15-sys-opening", "source": "figs/S15/s15-sys-opening.py", "function": "opening", "labels": ["fig:sys-opening"], "sha256": "16fe835fedb103519036dc70f012c3b7152eaeb71f93c3b997d0556590839bce", "alt": "A downward arc, the path of a ball, starts at height 2 above the origin, rises to 4.5 at x = 5 and comes down. A straight ramp rises from the point (0, 0.4) on the y-axis. The arc hits the ramp at (8, 3.6). Dashed continuations of both graphs to the left meet at a hollow point (-2, -0.4)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

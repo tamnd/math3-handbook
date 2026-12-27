@@ -47,9 +47,9 @@ def meno(a, b, c):
     b.label((2, 0), "4", pos="below")
     b.caption = "area 16"
     square(c, 0, 0, 4, fill="white")
-    c.segment((2, 0), (2, 4), color="muted", width=0.5)
-    c.segment((0, 2), (4, 2), color="muted", width=0.5)
     c.polygon(TILT, fill=MID, color="accent", width=1.0)
+    c.segment((2, 0), (2, 4), color="ink", width=0.5)
+    c.segment((0, 2), (4, 2), color="ink", width=0.5)
     c.label((2, 2), "8", pos="center", size="large", halo=True)
     c.label((2, 0), "4", pos="below")
     c.caption = "area 8"

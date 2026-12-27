@@ -8,7 +8,7 @@ C1, C2 = (4, 6), (6, 9)
 SUM = (C1[0] + C2[0], C1[1] + C2[1])
 
 
-@figure("s9-eqr-add-columns", size=(FULL, 1.45), alt="A ratio table with the columns 4 and 6, 6 and 9, and their sum 10 and 15; a plus sign joins the first two columns to the third.")
+@figure("s9-eqr-add-columns", size=(FULL, 1.45), alt="A ratio table with the columns 4 and 6, 6 and 9, and their sum 10 and 15; below the table it says that 4 plus 6 is 10 and 6 plus 9 is 15.")
 def add_columns(c):
     xs = ratio_table(c, ["eggs", "cups"], [C1, C2, SUM], name_w=1.6, cell=(1.3, 0.7), marked=(2,))
     c.label((xs[1], -0.1), r"4 + 6 = 10 \text{ and } 6 + 9 = 15", pos="below", size="small", color="accent", gap=4)

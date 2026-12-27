@@ -1,0 +1,12 @@
+key: babaimoran1988
+type: article
+authors: [László Babai, Shlomo Moran]
+title: "Arthur-Merlin games: a randomized proof system, and a hierarchy of complexity classes"
+journal: Journal of Computer and System Sciences
+volume: 36
+number: 2
+year: 1988
+pages: 254-276
+doi: 10.1016/0022-0000(88)90028-1
+open: false
+note: Proves that a constant number of rounds with public coins is not stronger than two rounds.
