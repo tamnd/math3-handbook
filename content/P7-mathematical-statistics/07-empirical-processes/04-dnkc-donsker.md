@@ -10,7 +10,7 @@ Let $\mathcal{F}$ have an envelope $F$ with $P F^2 < \infty$. By the central lim
 $$ \operatorname{Cov}(G_P f, G_P g) = P f g - P f \, P g . $$ {#eq:dnkc-bridge}
 
 ::: definition def:dnkc-donsker (Donsker class) {lean="none: Mathlib has no weak convergence in spaces of bounded functions"}
-Let $\mathcal{F}$ follow the rule for suprema, with an envelope $F$ such that $P F^2 < \infty$. It is a **Donsker class** for $P$ if $G_n \Rightarrow G_P$ in $\ell^\infty(\mathcal{F})$ for a $P$-bridge $G_P$ that is a random element of $\ell^\infty(\mathcal{F})$.
+Let $\mathcal{F}$ follow the rule for suprema, with an envelope $F$ such that $P F^2 < \infty$. It is a **Donsker class** for $P$ if $G_n \Rightarrow G_P$ in $\ell^\infty(\mathcal{F})$ for a $P$-bridge $G_P$ with all paths in $UC_\rho(\mathcal{F})$, where $\rho$ is a distance for which $\mathcal{F}$ is totally bounded.
 :::
 
 If $P$ is uniform on $[0, 1]$ and $\mathcal{F}$ holds the half-lines $\mathbf{1}_{(-\infty, t]}$, then the $P$-bridge is the [[brownian-bridge|Brownian bridge]] $B$ on $[0, 1]$ (@exr:dnkc-bridge-covariance).

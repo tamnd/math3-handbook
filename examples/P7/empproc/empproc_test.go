@@ -204,3 +204,52 @@ func TestCenterByHand(t *testing.T) {
 	// All of -0.4, ..., 1.5 fit into one interval, for 0.5 <= c < 0.6.
 	near(t, "center", Center(x), 0.55, 1e-12)
 }
+
+func TestNormalityExercise(t *testing.T) {
+	r := rand.New(rand.NewPCG(20, 7))
+	const runs, n = 100000, 20
+	fit, reject := make([]float64, runs), 0
+	for i := range runs {
+		fit[i] = Fitted(Normal(r, n))
+		x := make([]float64, n)
+		for j := range x {
+			x[j] = r.ExpFloat64()
+		}
+		slices.Sort(x)
+		if Fitted(x) > 0.1918 {
+			reject++
+		}
+	}
+	slices.Sort(fit)
+	t.Logf("%.4f %.4f %.4f reject %.4f", fit[runs*90/100], fit[runs*95/100], fit[runs*99/100], float64(reject)/runs)
+}
+
+// The variance of the trimmed mean, and the chances of the law with one jump.
+func TestExerciseNumbers(t *testing.T) {
+	q, a := 1.2815515655446004, 0.1
+	near(t, "quantile", Phi(q), 0.9, 1e-12)
+	near(t, "trimmed mean", (1-2*a-2*q*Density(q)+2*a*q*q)/((1-2*a)*(1-2*a)), 1.0604, 5e-5)
+	x := math.Sqrt(math.Log(20) / 2)
+	near(t, "x", x, 1.2239, 5e-5)
+	near(t, "jump", 1-Phi(2*x)+math.Exp(-2*x*x)/2, 0.0322, 5e-5)
+	r := rand.New(rand.NewPCG(7, 6))
+	const runs, n = 4000, 1000
+	over := 0
+	for range runs {
+		x1 := make([]float64, n)
+		for j := range x1 {
+			x1[j] = max(0, 2*r.Float64()-1)
+		}
+		slices.Sort(x1)
+		s := 0.0
+		for i, v := range x1 {
+			if i+1 == n || x1[i+1] > v {
+				s = max(s, float64(i+1)/n-(1+v)/2)
+			}
+		}
+		if s*math.Sqrt(n) > x {
+			over++
+		}
+	}
+	near(t, "jump, simulated", float64(over)/runs, 0.0322, 0.009)
+}
