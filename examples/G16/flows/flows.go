@@ -120,6 +120,23 @@ func (b Body) Step(eta Vec, dt float64) Vec {
 
 // endregion
 
+// Period returns the time in which the orbit of eta closes. It follows the
+// orbit with the time step dt until eta_3 changes its sign for the second
+// time after the start, and corrects the last step by a secant. The point eta
+// must have eta_3 = 0, and the orbit must cross this plane.
+func (b Body) Period(eta Vec, dt float64) float64 {
+	for n, crossings := 1, 0; ; n++ {
+		next := b.Step(eta, dt)
+		if n > 1 && (next[2] > 0) != (eta[2] > 0) {
+			crossings++
+			if crossings == 2 {
+				return dt * (float64(n-1) + eta[2]/(eta[2]-next[2]))
+			}
+		}
+		eta = next
+	}
+}
+
 // Smooth is a smooth step: 0 for s <= 0 and 1 for s >= 1.
 func Smooth(s float64) float64 {
 	if s <= 0 {

@@ -91,6 +91,8 @@ symbols:
         meaning: the tabloid of a filling t, the filling up to the order inside each row, as {t}
       - scope: C8/08-canonical-transformations
         meaning: 'the Poisson bracket \{f, g\} = omega(X_f, X_g) of two functions on a phase space'
+      - scope: G16/03-hamiltonian-flows
+        meaning: 'the bracket \{f, g\} of two functions on a symplectic manifold, \omega(X_f, X_g), or on a Poisson manifold'
   - latex: \le
     macro: \le
     meaning: is less than or equal to
@@ -12928,6 +12930,8 @@ symbols:
         meaning: 'the gamma of an option, the second derivative of its price in the price of the stock'
       - scope: T8/10-thue-s-unit-equations
         meaning: 'a number of the form \alpha_0\alpha_1^{b_1} \cdots \alpha_r^{b_r} - 1, a small quotient minus 1'
+      - scope: G16/03-hamiltonian-flows
+        meaning: 'the group of the fluxes of the closed paths of symplectomorphisms, a subgroup of H^1(M)'
   - latex: 'T^n'
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus
@@ -17207,4 +17211,27 @@ symbols:
     volume: G16
   - latex: 'N^\omega Q'
     meaning: 'the symplectic normal bundle of a symplectic submanifold Q, with the fiber (T_xQ)^\omega at x'
+    volume: G16
+  # G16 Symplectic Geometry, Chapter 3
+  - latex: '\mathfrak{X}(M, \omega)'
+    meaning: 'the space of the symplectic fields of a symplectic manifold (M, \omega)'
+    concept: symplectic-vector-field
+    volume: G16
+  - latex: '\varphi_H'
+    meaning: 'the map \varphi_H^1 at the time 1 of a Hamiltonian flow'
+    concept: hamiltonian-diffeomorphism
+    volume: G16
+  - latex: '\operatorname{Ham}(.)'
+    meaning: 'the group of the Hamiltonian diffeomorphisms of a symplectic manifold M, as \operatorname{Ham}(M)'
+    concept: hamiltonian-diffeomorphism-group
+    volume: G16
+  - latex: '\operatorname{Symp}_0(.)'
+    meaning: 'the group of the last maps of the isotopies of M through symplectomorphisms, as \operatorname{Symp}_0(M)'
+    volume: G16
+  - latex: '\operatorname{Flux}(.)'
+    meaning: 'the flux of an isotopy \varphi_t through symplectomorphisms, a class in H^1(M)'
+    concept: flux-homomorphism
+    volume: G16
+  - latex: '\sigma_S'
+    meaning: 'the invariant volume form of a regular level S of a function H, with \omega^n = dH \wedge \sigma_S'
     volume: G16

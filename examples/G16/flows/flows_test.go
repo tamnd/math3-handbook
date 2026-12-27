@@ -109,6 +109,18 @@ func TestRigidBody(t *testing.T) {
 	}
 }
 
+func TestPeriod(t *testing.T) {
+	// The orbits pass the two saddles slowly. The period grows by
+	// 4 log(10) sqrt(12) = 31.906 if the distance delta is divided by 10.
+	b := Body{1, 2, 3}
+	want := []float64{41.375, 73.413, 105.321}
+	for i, d := range []float64{1e-1, 1e-2, 1e-3} {
+		got := b.Period(Vec{d, math.Sqrt(1 - d*d), 0}, 0.002)
+		near(t, "period", got, want[i], 2e-3)
+	}
+	near(t, "growth", want[2]-want[1], 4*math.Log(10)*math.Sqrt(12), 4e-3)
+}
+
 func TestExtension(t *testing.T) {
 	x := FieldOf(Extended)
 	for i := 0; i < 24; i++ {
