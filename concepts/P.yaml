@@ -6545,3 +6545,130 @@
     vi: []
   home: P7/08-minimax-bounds/09-mnlb-privacy
   prerequisites: [local-differential-privacy]
+# P7 Mathematical Statistics, Chapter 9
+- id: closed-testing-principle
+  term:
+    en: closed testing principle
+    vi: nguyên lý kiểm định đóng
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/02-mltp-closed
+  prerequisites: [family-wise-error-rate]
+- id: simes-inequality
+  term:
+    en: Simes inequality
+    vi: bất đẳng thức Simes
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/03-mltp-simes
+  prerequisites: [p-value, bonferroni-correction]
+- id: step-up-procedure
+  term:
+    en: step-up procedure
+    vi: thủ tục bước lên
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/03-mltp-simes
+  prerequisites: [p-value, holm-procedure]
+- id: hochberg-procedure
+  term:
+    en: Hochberg's procedure
+    vi: thủ tục Hochberg
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/03-mltp-simes
+  prerequisites: [step-up-procedure, simes-inequality]
+- id: false-discovery-proportion
+  term:
+    en: false discovery proportion
+    vi: tỉ lệ phát hiện sai
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/04-mltp-bh
+  prerequisites: [p-value]
+- id: false-discovery-rate
+  term:
+    en: false discovery rate
+    vi: tỉ lệ phát hiện sai kỳ vọng
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/04-mltp-bh
+  prerequisites: [false-discovery-proportion]
+- id: benjamini-hochberg-procedure
+  term:
+    en: Benjamini-Hochberg procedure
+    vi: thủ tục Benjamini-Hochberg
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/04-mltp-bh
+  prerequisites: [step-up-procedure, false-discovery-rate]
+- id: positive-regression-dependence
+  term:
+    en: positive regression dependence
+    vi: phụ thuộc hồi quy dương
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/05-mltp-dependence
+  prerequisites: [p-value]
+- id: benjamini-yekutieli-procedure
+  term:
+    en: Benjamini-Yekutieli procedure
+    vi: thủ tục Benjamini-Yekutieli
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/05-mltp-dependence
+  prerequisites: [benjamini-hochberg-procedure]
+- id: storey-procedure
+  term:
+    en: Storey's procedure
+    vi: thủ tục Storey
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/06-mltp-storey
+  prerequisites: [benjamini-hochberg-procedure]
+- id: two-groups-model
+  term:
+    en: two-groups model
+    vi: mô hình hai nhóm
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/07-mltp-two-groups
+  prerequisites: [prior-distribution]
+- id: local-false-discovery-rate
+  term:
+    en: local false discovery rate
+    vi: tỉ lệ phát hiện sai địa phương
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/07-mltp-two-groups
+  prerequisites: [two-groups-model, posterior-distribution]
+- id: higher-criticism
+  term:
+    en: higher criticism
+    vi: thống kê higher criticism
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/08-mltp-sparse
+  prerequisites: [empirical-distribution-function]
+- id: false-coverage-rate
+  term:
+    en: false coverage rate
+    vi: tỉ lệ phủ sai
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/09-mltp-intervals
+  prerequisites: [confidence-interval, false-discovery-rate]
