@@ -18491,7 +18491,6 @@ symbols:
     volume: F13
   - latex: '<_{\mathrm{m}}'
     meaning: 'the multiset order, one or more moves that replace an element by finitely many smaller elements'
-    concept: multiset-order
     volume: F13
   # F8 Model Theory, Chapter 2
   - latex: '[X]^k'
