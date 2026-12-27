@@ -68,7 +68,7 @@ The operator $A$ and its regularizer $B$. The way there and back is not the iden
 
 The equation $A\varphi = f$ now gives an equation of the second kind with a compact operator,
 $$ \varphi + K_1\varphi = Bf , \qquad K_1 = BA - I . $$ {#eq:siec-second-kind}
-This was the first use of the method: each solution of the singular equation solves an equation of Fredholm's type.
+This is the main use of the method: each solution of the singular equation solves an equation of Fredholm's type.
 
 ::: example ex:siec-regularizer (Linear coefficients on the circle)
 Let $\Gamma$ be the unit circle, $a(t) = 1 + t$ and $b(t) = 1 - t$. Then $a + b = 2$ and $a - b = 2t$, so $a^2 - b^2 = 4t$ has no zero on $\Gamma$. We compute the commutator with $t$ on the powers $\tau^n$ by @eq:plem-circle. For $n \ge 0$ and for $n \le -2$ the functions $\tau^n$ and $\tau^{n+1}$ belong to the same sign, and $[t, S]\tau^n = 0$. For $n = -1$ we get $t \cdot \big( -\frac1t \big) - S1 = -2$. So
