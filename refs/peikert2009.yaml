@@ -1,0 +1,10 @@
+key: peikert2009
+type: inproceedings
+authors: [Chris Peikert]
+title: Public-key cryptosystems from the worst-case shortest vector problem
+venue: "Proceedings of the 41st Annual ACM Symposium on Theory of Computing"
+pages: 333-342
+year: 2009
+doi: 10.1145/1536414.1536461
+open: false
+note: Gives a classical reduction from the decision problem GapSVP in the worst case to learning with errors when the modulus is exponential in the dimension.

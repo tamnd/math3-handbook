@@ -1,0 +1,5 @@
+title: Polyhedra and LP duality
+budget: 38
+concepts: [incidence-vector, valid-inequality, face-of-polyhedron, facet, integral-polyhedron, total-dual-integrality, separation-problem, ellipsoid-method]
+figures: [c7-pldy-opening, c7-pldy-hull, c7-pldy-table, c7-pldy-faces, c7-pldy-facets, c7-pldy-integer-hull, c7-pldy-tdi, c7-pldy-ellipsoid, c7-pldy-cutting]
+sources: [schrijver1986, kortevygen2018, grotschellovaszschrijver1988, grotschellovaszschrijver1981, edmondsgiles1977, hoffman1974, khachiyan1979, farkas1902, minkowski1896, weyl1935, hermite1851, edmonds1971, bertsimas1997, openai2026stronglp, mathlib2026]
