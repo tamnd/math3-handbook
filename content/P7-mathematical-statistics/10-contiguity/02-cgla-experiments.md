@@ -40,7 +40,7 @@ The second condition implies the first one. Now let the second one fail for some
 ::: example ex:cgla-normal-shift (A normal shift of the order $1/\sqrt n$)
 Let $P_n$ and $Q_n$ be the laws of $n$ independent values from $N(0, 1)$ and from $N(h/\sqrt n, 1)$. With $Z_n = \sqrt n \, \bar X$ the likelihood ratio is
 $$ \frac{dQ_n}{dP_n} = \exp \big( h Z_n - \tfrac12 h^2 \big) . $$ {#eq:cgla-normal-ratio}
-Under $P_n$ we have $Z_n \sim N(0, 1)$, so the law of this ratio does not depend on $n$. Call it the law of $V$. For every number $M$ and every set $A_n$
+Under $P_n$ we have $Z_n \sim N(0, 1)$, so the law of this ratio does not depend on $n$. Call it the law of $V$. For every number $M > 0$ and every set $A_n$
 $$ Q_n(A_n) = E_{P_n} \Big[ \mathbf{1}_{A_n} \frac{dQ_n}{dP_n} \Big] \le M \, P_n(A_n) + E \big[ V \, \mathbf{1} \{ V > M \} \big] . $$
 Let $P_n(A_n) \to 0$, and then $M \to \infty$. Since $E V$ is finite, $Q_n(A_n) \to 0$. By symmetry the sequences are mutually contiguous.
 :::

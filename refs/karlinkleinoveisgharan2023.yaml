@@ -1,0 +1,12 @@
+key: karlinkleinoveisgharan2023
+type: inproceedings
+authors: [Anna R. Karlin, Nathan Klein, Shayan Oveis Gharan]
+title: "A Deterministic Better-than-3/2 Approximation Algorithm for Metric TSP"
+venue: "Integer Programming and Combinatorial Optimization (IPCO 2023)"
+publisher: Springer
+year: 2023
+pages: "261-274"
+doi: 10.1007/978-3-031-32726-1_19
+arxiv: "2212.06296"
+open: true
+note: "The algorithm of 2021 without random choices, by the method of conditional expectations."

@@ -1,0 +1,4 @@
+# The labels of figs/N24/n24-siec-regularizer.py in Vietnamese.
+'compact': 'compact'
+alt:
+  n24-siec-regularizer: "Hai ô chứa không gian L hai của Gamma. Một mũi tên ở trên mang chữ A đi từ ô bên trái đến ô bên phải, và một mũi tên ở dưới mang chữ B đi ngược lại. Phía dưới ô bên trái là kết quả B A = I + K 1, với từ “compact” ở ngay dưới K 1."

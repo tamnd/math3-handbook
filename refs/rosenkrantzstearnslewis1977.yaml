@@ -1,0 +1,12 @@
+key: rosenkrantzstearnslewis1977
+type: article
+authors: [Daniel J. Rosenkrantz, Richard E. Stearns, Philip M. Lewis II]
+title: "An Analysis of Several Heuristics for the Traveling Salesman Problem"
+journal: "SIAM Journal on Computing"
+volume: 6
+number: 3
+year: 1977
+pages: 563-581
+doi: 10.1137/0206041
+open: false
+note: "Bounds for nearest neighbor and for insertion methods, among them the ratio 2 of nearest insertion."

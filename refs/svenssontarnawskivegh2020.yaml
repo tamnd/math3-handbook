@@ -1,0 +1,13 @@
+key: svenssontarnawskivegh2020
+type: article
+authors: [Ola Svensson, Jakub Tarnawski, László A. Végh]
+title: "A Constant-factor Approximation Algorithm for the Asymmetric Traveling Salesman Problem"
+journal: "Journal of the ACM"
+volume: 67
+number: 6
+year: 2020
+pages: 1-53
+doi: 10.1145/3424306
+arxiv: "1708.04215"
+open: true
+note: "The first constant ratio for costs with a direction, also against the relaxation."

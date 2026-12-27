@@ -1,0 +1,5 @@
+title: The Dialectica interpretation and realizability
+budget: 38
+concepts: [heyting-arithmetic, realizability, friedman-translation, markov-principle, modified-realizability, dialectica-interpretation, no-counterexample-interpretation]
+figures: [f13-dial-opening, f13-dial-translations, f13-dial-realizability, f13-dial-friedman, f13-dial-types, f13-dial-game, f13-dial-soundness, f13-dial-system-t, f13-dial-metastable]
+sources: [troelstra1973, avigadfeferman1998, kohlenbach2008]

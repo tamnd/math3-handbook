@@ -394,6 +394,9 @@ symbols:
       - scope: N23/12-best-uniform-approximation
         meaning: 'the distance from f to the polynomials of degree at most n, as E_n(f)'
         concept: best-uniform-approximation
+      - scope: N23/13-jackson-and-bernstein
+        meaning: 'the distance from f to the polynomials of degree at most n on [-1, 1], as E_n(f), or on a circle to the trigonometric polynomials, as E_n^*(f)'
+        concept: best-uniform-approximation
   - latex: '.^{\mathsf T}'
     meaning: the transpose of a matrix
     concept: transpose
@@ -1452,6 +1455,8 @@ symbols:
         concept: singular-cauchy-operator
       - scope: N24/09-wiener-hopf
         meaning: 'the Wiener-Hopf operator W_t with the symbol t = (\omega - i)/(\omega + i); S'' is W_{1/t}'
+      - scope: C7/12-travelling-salesman
+        meaning: 'the set of the vertices with an odd degree in a cheapest spanning tree T'
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -2317,6 +2322,9 @@ symbols:
         meaning: 'the empirical distribution function of n points on [0, 1]'
       - scope: N16/12-amenable-groups
         meaning: 'the sets of a Følner sequence, finite subsets of a group with small borders'
+      - scope: N23/13-jackson-and-bernstein
+        meaning: 'the Fejér kernel of order n'
+        concept: fejer-kernel
   - latex: '\binom{.}{.}'
     meaning: the binomial coefficient n choose k
     concept: binomial-coefficient
@@ -2770,6 +2778,8 @@ symbols:
       - scope: G16/11-capacities-hofer
         meaning: 'the Hofer length of a Hamiltonian H, the integral of \operatorname{osc} H_t over [0, 1], as L(H)'
         concept: hofer-norm
+      - scope: C7/12-travelling-salesman
+        meaning: 'the bound of a cheapest one-tree for the prices p of the vertices, as L(p)'
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -3844,6 +3854,8 @@ symbols:
       - scope: N24/07-singular-equations
         meaning: 'the logarithmic capacity of a closed curve \Gamma, as c(\Gamma)'
         concept: logarithmic-capacity
+      - scope: C7/12-travelling-salesman
+        meaning: 'the cost of a pair uv of vertices, with the triangle inequality, as c(uv), and the cost of a set of edges'
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -5668,6 +5680,8 @@ symbols:
         concept: regularizer
       - scope: N24/08-riemann-hilbert
         meaning: 'the set of the ends of an arc at which a solution must be almost bounded'
+      - scope: N23/13-jackson-and-bernstein
+        meaning: 'the kernel (\pi - t)/2 on (0, 2\pi)'
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
@@ -5905,6 +5919,9 @@ symbols:
         meaning: 'the exponent of the linear form with the coefficients alpha_1, ..., alpha_n, as omega(alpha)'
       - scope: F14
         meaning: 'the value of a 3-cocycle \omega of a group, a nonzero element of K, as \omega(a, b, c)'
+      - scope: N23/13-jackson-and-bernstein
+        meaning: 'the modulus of continuity of a function f, as \omega(f, \delta)'
+        concept: modulus-of-continuity
   - latex: '\lambda(.)'
     meaning: the Liouville function (-1)^Omega(n)
     concept: liouville-function
@@ -6748,6 +6765,8 @@ symbols:
       - scope: N24/10-toeplitz-szego
         meaning: 'the Hankel operator with the matrix (a_{j+k+1}), as H(a)'
         concept: hankel-operator
+      - scope: F13/07-dialectica
+        meaning: 'the formula that says that program number e halts on the input e, as H(e)'
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -7279,6 +7298,9 @@ symbols:
         meaning: 'the curvature form of a connection form \alpha, the 2-form on the base whose pullback is d\alpha'
       - scope: G16/10-non-squeezing
         meaning: 'the lower bound \pi^2/(4C) of the action \Phi on \Gamma_N'
+      - scope: N23/13-jackson-and-bernstein
+        meaning: 'the constant of Bernstein, the limit of n E_n(|x|)'
+        concept: bernstein-constant
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -7333,6 +7355,8 @@ symbols:
         concept: finite-hilbert-transform
       - scope: N24/08-riemann-hilbert
         meaning: 'the operator F \mapsto -P_-(\Delta F) on the matrix functions on the circle'
+      - scope: C7/12-travelling-salesman
+        meaning: 'a cheapest spanning tree'
       - scope: N15/03-domains-of-holomorphy
         meaning: 'the Hartogs triangle, the points (z, w) with \lvert z \rvert < \lvert w \rvert < 1'
   - latex: 'c'
@@ -10918,6 +10942,8 @@ symbols:
         meaning: an Easton function, a plan for the values of 2^\kappa at regular cardinals
       - scope: D14/08-quantum
         meaning: the number of pairs of paths with the same end and equal signs
+      - scope: F13/07-dialectica
+        meaning: 'the sentence of arithmetic that says that each number is even or odd'
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -12382,6 +12408,8 @@ symbols:
         concept: weierstrass-polynomial
       - scope: C7/11-semidefinite
         meaning: 'the sum of all weights of a graph'
+      - scope: C7/12-travelling-salesman
+        meaning: 'the set of the vertices with a wrong parity for a path'
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -12643,6 +12671,8 @@ symbols:
         meaning: the position of a random walk after k steps
       - scope: P4/13-donsker
         meaning: 'a random walk with i.i.d. steps'
+      - scope: N23/13-jackson-and-bernstein
+        meaning: 'a best approximation of degree at most 2^k by trigonometric polynomials'
   - latex: '\widetilde{W}_n'
     meaning: the polygon of the rescaled simple random walk on [0, 1]
     volume: P3
@@ -13823,6 +13853,9 @@ symbols:
     local:
       - scope: N23/08-orthogonal-polynomials
         meaning: 'the weights of the Gauss rule of a measure'
+      - scope: N23/13-jackson-and-bernstein
+        meaning: 'the weights in the formula of M. Riesz for the derivative of a trigonometric polynomial'
+        concept: riesz-interpolation-formula
   - latex: '\tilde P'
     meaning: the product chain of two copies of P
     volume: P4
@@ -19774,6 +19807,74 @@ symbols:
     meaning: 'each colouring of the subsets of size k of the numbers from n to N with c colours has a relatively large homogeneous set with at least m members'
     concept: paris-harrington-principle
     volume: F13
+  # F13 Proof Theory, Chapter 7
+  - latex: '\mathsf{HA}'
+    meaning: 'Heyting arithmetic, the axioms of Peano arithmetic with intuitionistic logic'
+    concept: heyting-arithmetic
+    volume: F13
+  - latex: '\mathsf{PA}'
+    meaning: 'Peano arithmetic, with classical logic'
+    concept: peano-arithmetic
+    volume: F13
+  - latex: 'A^N'
+    meaning: 'the negative translation of a formula A of arithmetic'
+    concept: negative-translation
+    volume: F13
+  - latex: '. \mathrel{\mathbf{r}} .'
+    meaning: 'the number e realizes the sentence A, as e \mathrel{\mathbf{r}} A'
+    concept: realizability
+    volume: F13
+  - latex: 'A^C'
+    meaning: 'the Friedman translation of a formula A, with the formula C in the place of falsity'
+    concept: friedman-translation
+    volume: F13
+  - latex: '\mathsf{HA}^\omega'
+    meaning: 'Heyting arithmetic in all finite types, with the terms of System T'
+    concept: heyting-arithmetic
+    volume: F13
+  - latex: '0^\sigma'
+    meaning: 'the constant 0 of the type \sigma, a term of System T'
+    concept: system-t
+    volume: F13
+  - latex: '\operatorname{if}(., ., .)'
+    meaning: 'the case distinction, the second term if the first is 0 and the third if not, as if(z, a, b)'
+    concept: system-t
+    volume: F13
+  - latex: '\chi_P'
+    meaning: 'the indicator function of a predicate P, 1 where P holds and 0 elsewhere'
+    volume: F5
+    local:
+      - scope: F13/07-dialectica
+        meaning: 'the characteristic term of a formula P without quantifiers, 1 if P holds and 0 if not'
+  - latex: '. \mathrel{\mathbf{mr}} .'
+    meaning: 'the terms t modified realize the formula A, as t \mathrel{\mathbf{mr}} A'
+    concept: modified-realizability
+    volume: F13
+  - latex: '\mathsf{AC}'
+    meaning: 'the axiom of choice for all finite types, as a scheme of formulas'
+    volume: F13
+  - latex: '\mathsf{IP}_{\mathrm{ef}}'
+    meaning: 'the independence of premises without \exists and \vee, a scheme of formulas'
+    volume: F13
+  - latex: '\mathsf{IP}_\forall'
+    meaning: 'the independence of premises that begin with universal quantifiers, a scheme of formulas'
+    volume: F13
+  - latex: '\mathsf{MP}^\omega'
+    meaning: 'the principle of Markov for all finite types, a scheme of formulas'
+    concept: markov-principle
+    volume: F13
+  - latex: 'A^D'
+    meaning: 'the Dialectica interpretation of a formula A'
+    concept: dialectica-interpretation
+    volume: F13
+  - latex: 'A_D(., .)'
+    meaning: 'the part without quantifiers of the Dialectica interpretation of A, for a witness and a challenge, as A_D(u, x)'
+    concept: dialectica-interpretation
+    volume: F13
+  - latex: '\mathsf{T}'
+    meaning: 'the equations of System T with induction, a theory without quantifiers'
+    concept: system-t
+    volume: F13
   # F8 Model Theory, Chapter 2
   - latex: '[X]^k'
     meaning: 'the set of the subsets of a set X with exactly k elements'
@@ -20466,6 +20567,13 @@ symbols:
     meaning: 'the fractional integral of order \alpha > 0 of f, the integral of (t - u)^{\alpha - 1} f(u)/\Gamma(\alpha) over (0, t)'
     concept: fractional-integral
     volume: N23
+  # N23 Special Functions, Asymptotics and Approximation, Chapter 13
+  - latex: 'f_h'
+    meaning: 'the Steklov mean of f, the mean of f over the interval of length h with the center x'
+    volume: N23
+  - latex: 'D_\rho'
+    meaning: 'the inside of the ellipse with the foci -1 and 1 and the sum \rho of the half axes'
+    volume: N23
   # N24 Integral Equations, Chapter 9
   - latex: '\mathcal{W}_{.}'
     meaning: 'the functions \alpha + \hat f in \mathcal{W} with f = 0 on the negative half-line, as \mathcal{W}_+, or on the positive half-line, as \mathcal{W}_-'
@@ -20550,6 +20658,14 @@ symbols:
     meaning: 'the set of the p_i-complements of a solvable group'
     concept: hall-subgroup
     volume: A15
+  # C7 Combinatorial Optimization, Chapter 12
+  - latex: '\operatorname{sub}'
+    meaning: 'the value of the subtour relaxation'
+    concept: subtour-relaxation
+    volume: C7
+  - latex: 'G_k'
+    meaning: 'two triangles that are joined by three paths with k edges each'
+    volume: C7
   # N15 Several Complex Variables, Chapter 4
   - latex: '\operatorname{PSH}(.)'
     meaning: 'the plurisubharmonic functions on an open set, as \operatorname{PSH}(\Omega)'

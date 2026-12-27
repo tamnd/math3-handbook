@@ -1,0 +1,13 @@
+key: karpinskilampisschmied2015
+type: article
+authors: [Marek Karpinski, Michael Lampis, Richard Schmied]
+title: "New inapproximability bounds for TSP"
+journal: "Journal of Computer and System Sciences"
+volume: 81
+number: 8
+year: 2015
+pages: 1665-1677
+doi: 10.1016/j.jcss.2015.06.003
+arxiv: "1303.6437"
+open: true
+note: "No ratio below 123/122 with symmetric costs and none below 75/74 with directions, if P and NP differ."

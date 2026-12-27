@@ -48,7 +48,7 @@ For the last claim, $cx \ge cp$ because $c \ge 0$, and $cp$ is an average of the
 Let $G = K_4$, $T = V$, and let each edge cost 1. The point with $x_e = \frac13$ is in the polyhedron: the only $T$-cuts are the four stars, with the value 1. It costs 2. So some $T$-join has at most two edges, and a perfect matching is one. For a lower bound give each of the four stars the weight $\frac12$. Each edge is in two stars, so it carries 1. Each $T$-join meets each star, so it has at least $4 \cdot \frac12 = 2$ edges.
 :::
 
-The last sentence of the theorem is the form in which Chapter 12 uses it. There half of a point $x$ from a relaxation of the traveling salesman problem satisfies the system. So some $T$-join costs at most $\frac12 cx$, and nobody has to write down the mixture.
+The last sentence of the theorem is the form in which Chapter 12 uses it. There half of a point $x$ from a relaxation of the travelling salesman problem satisfies the system. So some $T$-join costs at most $\frac12 cx$, and nobody has to write down the mixture.
 
 ::: pitfall pit:mpol-join-hull (Two polyhedra)
 The $T$-join polyhedron is not the hull of the $T$-joins. It contains also all larger points. For $c \ge 0$ the minimum is the same. If some $c_e$ is negative and the polyhedron is not empty, then $cx$ has no lower bound on it, but a cheapest $T$-join still exists. Section 5.8 shows how to remove the negative costs first.
