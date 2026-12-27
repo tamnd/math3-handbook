@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.53pt" height="162.03pt" viewBox="0 0 376.53 162.03">
-<!-- figure n23-gmfn-impostor from figs/N23/n23-gmfn-impostor.py, function impostor; no label -->
-<metadata id="m3-figure">{"name": "n23-gmfn-impostor", "source": "figs/N23/n23-gmfn-impostor.py", "function": "impostor", "labels": [], "sha256": "9b7ecfcf224299d5086ab258ff097218e0f0a08d2f2acf60760bd1411f9a1445", "alt": "Hai hình. Hình bên trái: đồ thị của hàm gamma giữa 0.15 và 4.4, và một đường cong nét đứt lượn lên trên và xuống dưới đồ thị ấy như một làn sóng. Cả hai đường cong đi qua bốn chấm có độ cao 1, 1, 2 và 6 tại x = 1, 2, 3, 4. Hình bên phải: lôgarit của hai hàm này giữa 0.2 và 5. Đường cong nét liền cong lên ở mọi nơi. Đường cong nét đứt có các gợn sóng và không lồi."}</metadata>
+<!-- figure n23-gmfn-impostor from figs/N23/n23-gmfn-impostor.py, function impostor; fig:gmfn-impostor -->
+<metadata id="m3-figure">{"name": "n23-gmfn-impostor", "source": "figs/N23/n23-gmfn-impostor.py", "function": "impostor", "labels": ["fig:gmfn-impostor"], "sha256": "9b7ecfcf224299d5086ab258ff097218e0f0a08d2f2acf60760bd1411f9a1445", "alt": "Hai hình. Hình bên trái: đồ thị của hàm gamma giữa 0.15 và 4.4, và một đường cong nét đứt lượn lên trên và xuống dưới đồ thị ấy như một làn sóng. Cả hai đường cong đi qua bốn chấm có độ cao 1, 1, 2 và 6 tại x = 1, 2, 3, 4. Hình bên phải: lôgarit của hai hàm này giữa 0.2 và 5. Đường cong nét liền cong lên ở mọi nơi. Đường cong nét đứt có các gợn sóng và không lồi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

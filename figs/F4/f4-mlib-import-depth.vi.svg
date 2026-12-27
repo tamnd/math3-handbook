@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.39pt" height="157.32pt" viewBox="0 0 376.39 157.32">
 <!-- figure f4-mlib-import-depth from figs/F4/f4-mlib-import-depth.py, function depth; fig:mlib-import-depth -->
-<metadata id="m3-figure">{"name": "f4-mlib-import-depth", "source": "figs/F4/f4-mlib-import-depth.py", "function": "depth", "labels": ["fig:mlib-import-depth"], "sha256": "d6a5f978d563a750e97c81f9560427988286fd75f474218ce0afbd68eee2bc21", "alt": "A histogram with the depth from 0 to 180 across and the number of files up. A spike of 193 files sits at depth 7. After a low stretch the bars rise to a broad hill between depths 50 and 100, with about 100 to 140 files at each depth, then fall, with a second small hill near depth 160, and end at depth 178. A dashed line marks the mean depth 77.7, and the bar at depth 85 is coloured."}</metadata>
+<metadata id="m3-figure">{"name": "f4-mlib-import-depth", "source": "figs/F4/f4-mlib-import-depth.py", "function": "depth", "labels": ["fig:mlib-import-depth"], "sha256": "95a1ac713b8afe1fdf6146a5db934cedaa272c44527322f67ab92426b1796b1e", "alt": "A histogram with the depth from 0 to 180 across and the number of files up. A spike of 193 files sits at depth 7. After a low stretch the bars rise to a broad hill between depths 50 and 100, with about 65 to 140 files at each depth, then fall, with a second small hill near depth 160, and end at depth 178. A dashed line marks the mean depth 77.7, and the bar at depth 85 is coloured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

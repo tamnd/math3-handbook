@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="155.16pt" height="150.25pt" viewBox="0 0 155.16 150.25">
 <!-- figure f3-tfr-normal from figs/F3/f3-tfr-normal.py, function normal; fig:tfr-normal -->
-<metadata id="m3-figure">{"name": "f3-tfr-normal", "source": "figs/F3/f3-tfr-normal.py", "function": "normal", "labels": ["fig:tfr-normal"], "sha256": "afadb45bf9398a3733d6a96f2190ba9622ea4c1cc4da3d4059481fb05067c9e4", "alt": "Axes with a dashed diagonal line y = x and, in the accent colour, a rising wavy curve that lies on or above the diagonal. The curve touches the diagonal at three points, marked as dots, where f(beta) = beta."}</metadata>
+<metadata id="m3-figure">{"name": "f3-tfr-normal", "source": "figs/F3/f3-tfr-normal.py", "function": "normal", "labels": ["fig:tfr-normal"], "sha256": "654e421d19a3f60a42aa33049ee4bfaf02ab40d07d336d922696e464a32ff1df", "alt": "Axes with a dashed diagonal line y = alpha and, in the accent colour, a rising wavy curve that lies on or above the diagonal. The curve touches the diagonal at three points, marked as dots, where f(beta) = beta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

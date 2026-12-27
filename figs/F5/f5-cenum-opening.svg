@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="44.64pt" viewBox="0 0 378.1 44.64">
 <!-- figure f5-cenum-opening from figs/F5/f5-cenum-opening.py, function opening; fig:cenum-opening -->
-<metadata id="m3-figure">{"name": "f5-cenum-opening", "source": "figs/F5/f5-cenum-opening.py", "function": "opening", "labels": ["fig:cenum-opening"], "sha256": "98bbe4009c4714876a7f9e2b0843e70a916ff22ef4ef0637a7903decc6f0d0eb", "alt": "Two rows of numbers. The top row holds 0 to 29 in order; the bottom row holds the 29 members of K in the order in which dovetailing lists them in the stages 0 to 30. Lines join each number to its place below. They are vertical except at 9 and 10, 20 and 21, and 27 and 28, where they cross. 22 has no line and is marked as never halting."}</metadata>
+<metadata id="m3-figure">{"name": "f5-cenum-opening", "source": "figs/F5/f5-cenum-opening.py", "function": "opening", "labels": ["fig:cenum-opening"], "sha256": "c8ee4bddde35c04b1f3e01c7931864af74af3b2dbdcce77d127dbaeb6f70b669", "alt": "Two rows of numbers. The top row holds 0 to 29 in order; the bottom row holds the 29 members of K in the order in which dovetailing lists them in the stages 0 to 30. Lines join each number to its place below. They are vertical up to 21, except that the lines of 9 and 10 cross and those of 20 and 21 cross. 22 has no line and is marked as never halting. After it the lines lean one place to the left, but the lines of 27 and 28 cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

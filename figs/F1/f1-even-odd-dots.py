@@ -13,10 +13,10 @@ def pairs(n):
 
 assert pairs(6) == (3, 0) and pairs(7) == (3, 1) and pairs(5) == (2, 1) and pairs(12) == (6, 0)
 
-ALT = ("Two panels. (a) Six dots in two rows of three, labelled 6, even; below, seven dots: two rows of three and one "
-       "dot on its own, labelled 7, odd. (b) Seven dots, two rows of three and one spare, next to five dots, two rows "
-       "of two and one spare. The two spare dots are joined by an oval, and the label says 7 plus 5 equals 12, six "
-       "pairs.")
+ALT = ("Two panels. (a) Six dots in two rows of three, labelled 6, even; below, seven dots: two rows of three and "
+       "one dot on its own, labelled 7, odd. (b) Seven dots, two rows of three and one spare, next to five dots, two "
+       "rows of two and one spare. The two spare dots are joined by a dashed line, and the label says 7 plus 5 "
+       "equals 12, six pairs.")
 
 D = 0.3
 R = 0.085

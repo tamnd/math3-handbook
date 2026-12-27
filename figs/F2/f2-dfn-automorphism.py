@@ -12,9 +12,9 @@ assert all(-(a + b) == (-a) + (-b) for a in R for b in R)
 assert 1 >= 0 and -1 < 0
 assert {-n for n in R if n % 2 == 0} == {n for n in R if n % 2 == 0}
 
-ALT = ("A number line with the integers from minus 5 to 5. The points 0 to 5 are filled, the points minus 5 to minus 1 "
-       "are hollow. Three arcs with arrows at both ends join 1 with minus 1, 2 with minus 2 and 3 with minus 3, and "
-       "are labelled x maps to minus x. The point 0 is marked as fixed.")
+ALT = ("A number line with the integers from minus 5 to 5. The points 0 to 5 are filled, the points minus 5 to minus "
+       "1 are hollow. Three arcs with arrows at both ends join 1 with minus 1, 2 with minus 2 and 3 with minus 3, "
+       "and are labelled x maps to minus x. No arc ends at the point 0, which is fixed.")
 
 H_IN = 1.25
 

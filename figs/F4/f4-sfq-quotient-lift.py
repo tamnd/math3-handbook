@@ -45,10 +45,10 @@ QY = [1.95, 1.25, 0.55]
 VALS = ["u", "v", "w"]
 
 ALT = ("Left: a box alpha with three shaded blobs, the classes, holding three, two and three dots. Arrows labelled "
-       "Quotient.mk go from the blobs to three dots in a box labelled Quotient s at the top right. Arrows labelled f go "
-       "from the blobs down to three values u, v, w in a box beta at the bottom right. A dashed arrow in colour "
-       "labelled Quotient.lift f h goes from each class to its value. Below: the equation lift f h of mk a equals f a, "
-       "and h: a is related to b implies f a equals f b.")
+       "Quotient.mk s go from the blobs to three dots in a box labelled Quotient s in the middle. On the right is a "
+       "box beta with three values u, v, w. A dashed arrow in colour labelled lift f h goes from each dot of the "
+       "quotient to its value. Below: the equation Quotient.lift f h of Quotient.mk s a equals f a, and h: a is "
+       "related to b implies f a equals f b.")
 
 
 @figure("f4-sfq-quotient-lift", size=(FULL, 2.5), alt=ALT)

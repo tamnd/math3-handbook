@@ -25,9 +25,9 @@ STAGES = [
     (r"\text{normal form}", r"\lambda x.\,\mathrm{succ}\,(\mathrm{succ}\,x)", "series3"),
 ]
 STEPS = [r"\text{eval}", r"\text{apply to fresh } x", r"\text{quote}"]
-ALT = ("Four boxes in a row joined by arrows. The term (lambda f x dot f (f x)) (lambda y dot succ y); an arrow eval "
-       "to the value, a closure x maps to and so on; an arrow apply to fresh x to the neutral value succ (succ x); an "
-       "arrow quote to the normal form lambda x dot succ (succ x).")
+ALT = ("Four boxes in two rows, joined by arrows that go round clockwise from the top left. The term (lambda f x dot "
+       "f (f x)) (lambda y dot succ y); an arrow eval to the value, a closure x maps to and so on; an arrow apply to "
+       "fresh x to the neutral value succ (succ x); an arrow quote to the normal form lambda x dot succ (succ x).")
 
 
 @figure("f7-dept-nbe", size=(FULL, H), alt=ALT)

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G8-riemannian-geometry/11-symmetric-spaces/solutions.md
-source_hash: "8c555341"
+source_hash: "409af5d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -118,7 +118,7 @@ Vậy đồng cấu $(s_p)_*$ của $\pi_1(M, p)$ là $\alpha \mapsto \alpha^{-1
 
 ::: solution exr:rsym-cpn-dual
 *Phần 1.* Vì $\operatorname{Re} v^*w = 0$, ta có $v^*w = i\tau$ với $\tau \in \mathbb{R}$. Nhân các ma trận, ta được
-$$ [X_v, X_w] = \begin{pmatrix} -2i\tau & 0 \\ 0 & wv^* - vw^* \end{pmatrix} , \qquad [[X_v, X_w], X_w] = X_u \ \text{ với } \ u = (wv^* - vw^*)w + 2i\tau w = 3i\tau w - v . $$
+$$ \begin{gathered} [X_v, X_w] = \begin{pmatrix} -2i\tau & 0 \\ 0 & wv^* - vw^* \end{pmatrix} , \\ [[X_v, X_w], X_w] = X_u \ \text{ với } \ u = (wv^* - vw^*)w + 2i\tau w = 3i\tau w - v . \end{gathered} $$
 Theo @eq:rsym-curvature, $K = \langle -u, v \rangle = 1 - 3\operatorname{Re}((i\tau w)^*v) = 1 + 3\tau^2$. Ở đây $\tau^2 = \langle iw, v \rangle^2$, nên đây là @eq:rcur-cpn. Mọi $\tau \in [-1, 1]$ đều xảy ra, và $1 \le K \le 4$.
 
 *Phần 2.* Theo @prop:rsym-dual, không gian đối ngẫu có các độ cong từ $-4$ đến $-1$. Với $\tau = \pm 1$, mặt phẳng là đường thẳng phức của $v$. Với $\tau = 0$, nó là một mặt phẳng với $v^*w = 0$. Trong cả hai trường hợp, $u$ nằm trong mặt phẳng, và móc với $X_v$ cũng vậy. Vậy các mặt phẳng này là các hệ bộ ba Lie. Chúng tiếp xúc với các mặt hoàn toàn trắc địa có $K = -4$ và có $K = -1$ (@prop:rsym-triple).
