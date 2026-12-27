@@ -1,7 +1,7 @@
 ---
 title: "Định lý và những gì vẫn còn có thể"
 source: content/G16-symplectic-geometry/10-non-squeezing/02-nsqz-theorem.md
-source_hash: "00000000"
+source_hash: "f0c2fab6"
 translator: agent
 reviewed_by: ""
 ---

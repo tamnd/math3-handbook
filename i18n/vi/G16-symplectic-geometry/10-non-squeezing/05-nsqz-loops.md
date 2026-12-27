@@ -1,7 +1,7 @@
 ---
 title: "Các vòng và tác dụng của chúng"
 source: content/G16-symplectic-geometry/10-non-squeezing/05-nsqz-loops.md
-source_hash: "00000000"
+source_hash: "c0df3ea7"
 translator: agent
 reviewed_by: ""
 ---

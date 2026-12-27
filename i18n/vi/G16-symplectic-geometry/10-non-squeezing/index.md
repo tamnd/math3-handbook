@@ -1,7 +1,7 @@
 ---
 title: "Định lý không nén được của Gromov"
 source: content/G16-symplectic-geometry/10-non-squeezing/index.md
-source_hash: "00000000"
+source_hash: "911c785f"
 translator: agent
 reviewed_by: ""
 ---

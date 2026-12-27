@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G16-symplectic-geometry/10-non-squeezing/notes.md
-source_hash: "00000000"
+source_hash: "29bdd591"
 translator: agent
 reviewed_by: ""
 ---

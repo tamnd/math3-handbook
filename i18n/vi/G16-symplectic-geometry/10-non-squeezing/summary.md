@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G16-symplectic-geometry/10-non-squeezing/summary.md
-source_hash: "00000000"
+source_hash: "9072dc96"
 translator: agent
 reviewed_by: ""
 ---

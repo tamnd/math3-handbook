@@ -1,7 +1,7 @@
 ---
 title: "Lỗ kim"
 source: content/G16-symplectic-geometry/10-non-squeezing/01-nsqz-opening.md
-source_hash: "00000000"
+source_hash: "cfb22228"
 translator: agent
 reviewed_by: ""
 ---

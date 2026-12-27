@@ -1,7 +1,7 @@
 ---
 title: "Một quỹ đạo tuần hoàn thay cho một đường cong"
 source: content/G16-symplectic-geometry/10-non-squeezing/04-nsqz-periodic-orbits.md
-source_hash: "00000000"
+source_hash: "1ad8d725"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Chứng minh của Gromov"
 source: content/G16-symplectic-geometry/10-non-squeezing/03-nsqz-curves.md
-source_hash: "00000000"
+source_hash: "27dd6d82"
 translator: agent
 reviewed_by: ""
 ---

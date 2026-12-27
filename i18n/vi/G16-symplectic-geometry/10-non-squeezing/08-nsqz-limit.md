@@ -1,7 +1,7 @@
 ---
 title: "Giới hạn"
 source: content/G16-symplectic-geometry/10-non-squeezing/08-nsqz-limit.md
-source_hash: "00000000"
+source_hash: "467c5f00"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G16-symplectic-geometry/10-non-squeezing/solutions.md
-source_hash: "00000000"
+source_hash: "9603ca7e"
 translator: agent
 reviewed_by: ""
 ---
