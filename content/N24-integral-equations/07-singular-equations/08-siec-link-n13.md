@@ -22,7 +22,7 @@ An operator of the form $\varphi \mapsto \sum_n m(s, n) \hat\varphi(n) e^{ins}$ 
 
 The proof of @thm:siec-fredholm uses the continuity of $a$ and $b$ in one place only: the commutators have to be compact. N13 has the exact condition on the line. There $[a, S] = i[a, H]$ is the [[commutator-with-function|commutator with the function]] $a$. It is defined first for bounded functions with a bounded support.
 
-::: theorem thm:siec-link-commutator (Commutators on the line) {lean="none: stated, not proved here"}
+::: theorem thm:siec-link-commutator (Commutators on the line, stated) {lean="none: stated, not proved here"}
 Let $a \in L^1_{\mathrm{loc}}(\mathbb{R})$.
 
 1. $[a, S]$ is bounded on $L^2(\mathbb{R})$ if and only if $a \in \mathrm{BMO}(\mathbb{R})$.

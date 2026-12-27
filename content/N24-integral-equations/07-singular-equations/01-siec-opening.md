@@ -11,7 +11,7 @@ $$ \frac{1}{2\pi} \operatorname{PV} \int_{-1}^1 \frac{\gamma(t)}{x - t} \, dt = 
 This is the **airfoil equation** of the plate. The principal value has a reason in physics: the vortices close to $x$ on both sides push the air at $x$ with the same force in opposite directions.
 
 ::: figure fig:siec-wing {fig=n24-siec-wing width=0.95}
-Left: the lines of the flow around the plate for the first solution of @ex:siec-plate and $\alpha = 0.2$. Right: the vortex sheet that makes this flow. The size of a circle shows the strength $\gamma$, which is large at the front edge and 0 at the rear edge.
+Left: the lines of the flow around the plate for the first solution of @ex:siec-plate and $\alpha = 0.2$. Right: the vortex sheet that makes this flow. The area of a circle shows the strength $\gamma$, which is large at the front edge and 0 at the rear edge.
 :::
 
 ::: example ex:siec-plate (Two solutions)
