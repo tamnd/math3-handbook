@@ -7539,7 +7539,7 @@
     vi: mở rộng ngôn ngữ của một cấu trúc
   forms:
     en: [expansion, expansions, expansions of a structure]
-    vi: [các mở rộng ngôn ngữ của một cấu trúc]
+    vi: [mở rộng ngôn ngữ, các mở rộng ngôn ngữ của một cấu trúc]
   home: F8/01-structures-theories/02-mstr-expansions
   prerequisites: [first-order-structure, constant-symbol]
   mathlib: FirstOrder.Language.withConstants
@@ -7549,7 +7549,7 @@
     vi: thu hẹp của một cấu trúc
   forms:
     en: [reduct, reducts, reducts of a structure]
-    vi: [các thu hẹp của một cấu trúc]
+    vi: [thu hẹp, các thu hẹp của một cấu trúc]
   home: F8/01-structures-theories/02-mstr-expansions
   prerequisites: [first-order-structure, expansion-of-structure]
 - id: atomic-diagram

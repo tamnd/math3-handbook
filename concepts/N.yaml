@@ -15157,3 +15157,63 @@
   home: N24/03-hilbert-schmidt-kernels/09-hske-jentzsch
   prerequisites: [integral-operator, algebraic-multiplicity, transposed-kernel]
   mathlib: none
+- id: laplace-method
+  term:
+    en: "Laplace's method"
+    vi: phương pháp Laplace
+  forms:
+    en: [method of Laplace]
+    vi: []
+  home: N23/06-steepest-descent/02-sdpt-laplace
+  prerequisites: [watson-lemma]
+  mathlib: none
+- id: stationary-phase-expansion
+  term:
+    en: stationary phase expansion
+    vi: khai triển pha dừng
+  forms:
+    en: []
+    vi: []
+  home: N23/06-steepest-descent/04-sdpt-stationary
+  prerequisites: [asymptotic-expansion, fourier-transform]
+  mathlib: none
+- id: complex-saddle-point
+  term:
+    en: saddle point of a holomorphic function
+    vi: điểm yên ngựa của hàm chỉnh hình
+  forms:
+    en: [saddle points of a holomorphic function]
+    vi: []
+  home: N23/06-steepest-descent/05-sdpt-paths
+  prerequisites: [holomorphic-function]
+  mathlib: none
+- id: steepest-descent-path
+  term:
+    en: path of steepest descent
+    vi: đường dốc nhất
+  forms:
+    en: [paths of steepest descent]
+    vi: []
+  home: N23/06-steepest-descent/05-sdpt-paths
+  prerequisites: [complex-saddle-point]
+  mathlib: none
+- id: steepest-descent-method
+  term:
+    en: method of steepest descent for integrals
+    vi: phương pháp đường dốc nhất cho tích phân
+  forms:
+    en: []
+    vi: []
+  home: N23/06-steepest-descent/05-sdpt-paths
+  prerequisites: [steepest-descent-path, laplace-method, cauchy-theorem]
+  mathlib: none
+- id: uniform-asymptotic-expansion
+  term:
+    en: uniform asymptotic expansion
+    vi: khai triển tiệm cận đều
+  forms:
+    en: [uniform asymptotic expansions]
+    vi: []
+  home: N23/06-steepest-descent/08-sdpt-uniform
+  prerequisites: [asymptotic-expansion]
+  mathlib: none
