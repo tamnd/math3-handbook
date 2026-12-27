@@ -30,7 +30,9 @@ Let $y_1, \dots, y_j$ be different points of $\psi_{n, k}(K, w)$. We show by ind
 3. The relation $E$ is an equivalence relation without parameters, and the class $X$ of a list of $F$ is the set of all $k$-tuples of different points of $F$. Let $\psi'(x_1, \dots, x_k, w)$ be $\bigwedge_i \psi_{n, k}(x_i, w) \wedge \bigwedge_{i < j} x_i \neq x_j$. By part 2, $\psi'(K, d_F) = X$. If $\psi'(K, w) = X$, then $\psi_{n, k}(K, w) \supseteq F$, so $w = d_F$. So $d_F$ is a code by @lem:mstr-codes.
 :::
 
-::: example ex:acfm-code (A code of three points)
+::: example ex:acfm-code (Codes of two and three points)
+For $F = \{(0, 1), (1, 0)\}$ in $K^2$ we get $G_F = (t - u_2)(t - u_1) = t^2 - t u_1 - t u_2 + u_1 u_2$.
+
 For $F = \{(0, 1), (1, 0), (1, 1)\}$ in $K^2$,
 $$ G_F = t^3 - 2 t^2 u_1 - 2 t^2 u_2 + t u_1^2 + 3 t u_1 u_2 + t u_2^2 - u_1^2 u_2 - u_1 u_2^2 . $$
 The code lists these coefficients, with $0$ at the monomials $u_1^3$ and $u_2^3$. For one variable the code of $\{a_1, \dots, a_k\}$ is the tuple of the coefficients of $\prod_i (t - a_i u_1)$. These are the values of the elementary symmetric polynomials, up to sign, so for $k = 2$ we get back $(a + b, ab)$ of @ex:mstr-codes-field.
@@ -39,7 +41,7 @@ The code lists these coefficients, with $0$ at the monomials $u_1^3$ and $u_2^3$
 @fig:acfm-code shows the example.
 
 ::: figure fig:acfm-code {fig=f8-acfm-code width=0.95}
-Left: the three points of @ex:acfm-code. Right: for each point $a$, the factor $t - a \cdot u$ is $0$ on a plane in the space of $(u_1, u_2, t)$; the picture shows its line at $u_2 = 1$, which is $t = a_1 u_1 + a_2$. The code is the polynomial that is $0$ on the three planes. The picture leaves out the other slices and the complex points.
+Left: the set of three points of @ex:acfm-code. Right: for each point $a$, the factor $t - a \cdot u$ is $0$ on a plane in the space of $(u_1, u_2, t)$; the picture shows its line at $u_2 = 1$, which is $t = a_1 u_1 + a_2$. The code is the polynomial that is $0$ on the three planes. The picture leaves out the other slices and the complex points.
 :::
 
 ## All imaginaries
@@ -66,7 +68,7 @@ Let $K \models \operatorname{ACF}$, and let $e = a / E$ be an imaginary element,
 By part 2 of @lem:acfm-finite-sets, $d$ is the only real tuple $w$ such that $\psi_{n, k}(x, w) \leftrightarrow \chi(x, e)$ for all real $x$. So each entry of $d$ is in $\operatorname{dcl}(e)$. Since $\emptyset \neq F \subseteq X$, the element $e$ is the only $z$ with $\exists x \, (\psi_{n, k}(x, d) \wedge \pi_E(x) = z)$. So $e \in \operatorname{dcl}(d)$, and $d$ is a code of $e$.
 :::
 
-The proof does not code $X$ itself, which can be infinite. It finds a finite set over $e$ inside $X$, and $e$ is the class of each of its points. Elimination enters twice: in @cor:acfm-line for the lemma, and in @thm:acfm-closure for the infinite set $Q$.
+The proof does not code $X$ itself, which can be infinite. It finds a finite set over $e$ inside $X$, and $e$ is the class of each of its points. Elimination enters through @cor:acfm-line. The inclusion $Q \subseteq \operatorname{acl}(\emptyset)$ only counts roots.
 
 ::: example ex:acfm-imaginary-square (A class with no point over its code)
 Let the characteristic of $K$ be other than $2$, and let $x \mathrel{E} y$ say $x^2 = y^2$. For $a \neq 0$ the class of $a$ is $\{a, -a\}$, and the proof gives $G_F = t^2 - a^2 u_1^2$ with the code $(0, -a^2)$. In $\mathbb{C}$ with $a = i$ the code is $(0, 1)$, which is in $\operatorname{dcl}(\emptyset)$, and $\pm i$ are not. So the class need not have a point in $\operatorname{dcl}(e)$, and the proof must use $\operatorname{acl}(e)$.

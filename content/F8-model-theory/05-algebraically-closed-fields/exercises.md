@@ -96,6 +96,6 @@ theorem surjective_of_injective_eval {K : Type*} [Field K] [IsAlgClosed K]
 ## Talk about it
 
 - Your friend says: "A sentence true in $\mathbb{C}$ is true in all fields of large characteristic." What must the friend add? Look at @thm:acfm-lefschetz.
-- Why does "onto" not pass from finite fields to $\overline{\mathbb{F}_p}$, while "one to one" does?
+- Why does "one to one" pass from $\overline{\mathbb{F}_p}$ to the finite fields $F$ inside it, while "onto" does not?
 - *Teach it.* Draw the cube tables of @fig:acfm-cubes, and explain to a friend how finite fields prove a theorem about $\mathbb{C}$.
 - Project: Extend the package `acf` so that it eliminates a block of quantifiers $\exists x_1 \cdots \exists x_m$, and time it on random systems.

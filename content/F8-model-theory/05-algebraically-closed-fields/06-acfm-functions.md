@@ -16,7 +16,7 @@ Let $X \subseteq K^n$ and $f \colon X \to K$ be definable over $k$. Then there a
 A function $f \colon X \to K^m$ is $m$ functions to $K$, so the theorem applies to each coordinate.
 
 ::: proof
-Let $\varphi(x)$ define $X$ and let $\gamma(x, y)$ define the graph of $f$, both over $k$. For $g, h \in k[x]$ and $e \geq 0$ let
+If $X$ is empty, there is nothing to prove. So let $X \neq \emptyset$. Let $\varphi(x)$ define $X$ and let $\gamma(x, y)$ define the graph of $f$, both over $k$. For $g, h \in k[x]$ and $e \geq 0$ let
 $$ \psi_{g, h, e}(x) \ = \ h(x) \neq 0 \ \wedge \ \forall y \, \bigl( \gamma(x, y) \rightarrow h(x) \, y^{p^e} = g(x) \bigr) . $$
 We use compactness in four steps.
 

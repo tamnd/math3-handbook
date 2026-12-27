@@ -36,8 +36,8 @@ By @thm:acfm-projection the set is a finite union of sets $\{f_1 = \dots = f_r =
 
 Chapter 10 starts from this property of the line, and it builds a dimension theory on it.
 
-::: example ex:acfm-shadows (Three shadows)
-1. The hyperbola $\{xy = 1\}$ has the shadow $\{x \neq 0\}$ on the first axis. This is open and not closed, since a closed set in $K$ other than $K$ is finite.
+::: example ex:acfm-shadows (Shadows of four sets)
+1. The hyperbola $\{xy = 1\}$ has the shadow $\{x \neq 0\}$ on the first axis. This is open and not closed, since a closed set in $K$ other than $K$ is finite. In the same way the set $\{(x, y, z) : xy = z, \ z \neq 0\}$ has the shadow $\{(x, z) : x \neq 0, \ z \neq 0\}$ when we forget $y$.
 2. The circle $\{x^2 + y^2 = 1\}$ in $\mathbb{C}^2$ has the shadow $\mathbb{C}$, since $y^2 = 1 - x^2$ has a root for each $x$. Over $\mathbb{R}$ the shadow is $[-1, 1]$, which is no finite union of points and of sets $\{g \neq 0\}$.
 3. The image of $(x, y) \mapsto (x, xy)$ is $Y = \{u \neq 0\} \cup \{(0, 0)\}$ (G7, @ex:vdim-crush). It is not closed: a polynomial that is $0$ on $\{u \neq 0\}$ is $0$ at infinitely many points of each line $\{v = c\}$, so it is $0$ on the whole line. So each closed set that contains $Y$ contains $(0, 1)$, which is not in $Y$. Its complement is not closed: a polynomial that is $0$ at $(0, c)$ for all $c \neq 0$ is $0$ at $(0, 0)$, by @prop:idom-roots in $v$.
 :::
@@ -57,7 +57,7 @@ Let $R$ be a commutative ring, let $p \in R[x]$ have degree $d$ and leading coef
 :::
 
 ::: proof
-We use induction on $e$. If $e < d$, then $k = 0$, and $s = 0$, $r = g$ work. Let $e \geq d$, and let $b$ be the leading coefficient of $g$. Then $g' = c g - b x^{e - d} p$ is $0$ or has a degree $e' < e$. Let $k' = \max(e' - d + 1, 0)$, so $k' \leq e - d$. By induction $c^{k'} g' = s' p + r'$. Multiply by $c^{e - d - k'}$. Then $c^{e - d + 1} g = (c^{e - d - k'} s' + c^{e - d} b x^{e - d}) p + c^{e - d - k'} r'$. If $g' = 0$, take $s' = r' = 0$.
+For $g = 0$ take $s = r = 0$. Otherwise we use induction on $e$. If $e < d$, then $k = 0$, and $s = 0$, $r = g$ work. Let $e \geq d$, and let $b$ be the leading coefficient of $g$. Then $g' = c g - b x^{e - d} p$ is $0$ or has a degree $e' < e$. Let $k' = \max(e' - d + 1, 0)$, so $k' \leq e - d$. By induction $c^{k'} g' = s' p + r'$. Multiply by $c^{e - d - k'}$. Then $c^{e - d + 1} g = (c^{e - d - k'} s' + c^{e - d} b x^{e - d}) p + c^{e - d - k'} r'$. If $g' = 0$, take $s' = r' = 0$.
 :::
 
 We write $\operatorname{prem}(g, p)$ for this $r$, computed by the steps of the proof. A conjunction of literals in $x$ becomes a finite set $P$ of equations $p = 0$ and one inequation $q \neq 0$, with $q$ the product of the inequations.

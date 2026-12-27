@@ -49,7 +49,7 @@ title: Solutions
 ::: answer chk:acfm-lefschetz
 1. It is true in both, since each algebraically closed field satisfies it. This agrees with the theorem: it holds in $\operatorname{ACF}_p$ for all $p$.
 2. In $\mathbb{R}$ the polynomial $x^2 + 1$ has no zero, but $1 \notin (x^2 + 1)$. So the corollary is false with "no common zero in $K$".
-3. $D = 0$. If some $f_i$ is a nonzero constant $c$, take $g_i = 1/c$. Otherwise $f_1 = a x + b$ and $f_2 = c x + d$ have degree $1$ and different roots, so $a d - b c \neq 0$. Then the linear system $\alpha a + \beta c = 0$, $\alpha b + \beta d = 1$ has a solution, and $\alpha f_1 + \beta f_2 = 1$.
+3. $D = 0$. If some $f_i$ is a nonzero constant $c$, take $g_i = 1/c$ and the other one $0$. If some $f_i = 0$, the other one has no zero, so it is such a constant. Otherwise $f_1 = a x + b$ and $f_2 = c x + d$ have degree $1$ and different roots, so $a d - b c \neq 0$. Then the linear system $\alpha a + \beta c = 0$, $\alpha b + \beta d = 1$ has a solution, and $\alpha f_1 + \beta f_2 = 1$.
 :::
 
 ::: answer chk:acfm-ax-grothendieck
@@ -88,7 +88,7 @@ The formula $\exists y \, (y \cdot y = x)$ defines the set $[0, \infty)$ of squa
 :::
 
 ::: solution exr:acfm-one-variable
-The ring $K[x]$ is a principal ideal domain, so $(g_1, \dots, g_m) = (g)$ with $g$ a greatest common divisor of the $g_i$. Each common zero of the $g_i$ is a zero of $g = \sum_i h_i g_i$, and each zero of $g$ is a zero of each $g_i$, since $g$ divides $g_i$. If $g = 0$, then $f$ is $0$ on the infinite field $K$, so $f = 0$. If $g$ is a nonzero constant, then $f \in K[x]$. Otherwise $g = c \, (x - a_1)^{e_1} \cdots (x - a_s)^{e_s}$ with different $a_j$, since $K$ is algebraically closed. Since $f(a_j) = 0$, each $x - a_j$ divides $f$. Let $e = \max_j e_j$. Then $(x - a_1)^e \cdots (x - a_s)^e$ divides $f^e$, so $g$ divides $f^e$. For $f = (x - a_1) \cdots (x - a_s)$ the power $f^{e'}$ is in $(g)$ only when $e' \geq e_j$ for all $j$. So the least $e$ for all $f$ is the largest multiplicity $\max_j e_j$ of a root of $g$.
+The ring $K[x]$ is a principal ideal domain, so $(g_1, \dots, g_m) = (g)$ with $g$ a greatest common divisor of the $g_i$. Each common zero of the $g_i$ is a zero of $g = \sum_i h_i g_i$, and each zero of $g$ is a zero of each $g_i$, since $g$ divides $g_i$. If $g = 0$, then $f$ is $0$ on the infinite field $K$, so $f = 0$. If $g$ is a nonzero constant, then $(g) = K[x]$. In both cases $e = 1$ works. Otherwise $g = c \, (x - a_1)^{e_1} \cdots (x - a_s)^{e_s}$ with different $a_j$, since $K$ is algebraically closed. Since $f(a_j) = 0$, each $x - a_j$ divides $f$. Let $e = \max_j e_j$. Then $(x - a_1)^e \cdots (x - a_s)^e$ divides $f^e$, so $g$ divides $f^e$. For $f = (x - a_1) \cdots (x - a_s)$ the power $f^{e'}$ is in $(g)$ only when $e' \geq e_j$ for all $j$. So the least $e$ for all $f$ is the largest multiplicity $\max_j e_j$ of a root of $g$.
 :::
 
 ::: solution exr:acfm-prime-points
@@ -116,7 +116,7 @@ For $v = (a, b)$ let $\ell_v = b x - a y$. The zero set of $\ell_v$ in $K^2$ is 
 
 If $v'$ is $c v$ with $c \neq 0$, then $\ell_{v'} = c \, \ell_v$. So tuples that give the same set of lines give proportional products, and the same $d_w$. Conversely, the zero set of $H_w$ is the union of the lines of $w$. If $d_w = d_{w'}$, the two products have the same zero set. A line through $0$ in a union of finitely many such lines is one of them, since two different lines meet only at $0$. So $w$ and $w'$ give the same set of lines.
 
-Let $\psi(w, z)$ say that $w$ gives $n$ different lines and the coefficients of $H_w$ are $c z$ for some $c \neq 0$, or that $w$ does not give $n$ different lines and $z = 0$. This is a formula, and $\psi(K, d_w)$ is the class of $w$. If $\psi(K, z)$ is the class of $w$, then $z = d_w$, since $z$ has first nonzero entry $1$ or is $0$. By @lem:mstr-codes, $d_w$ is a code.
+Let $\psi(w, z)$ say that $w$ gives $n$ different lines, the first nonzero entry of $z$ is $1$, and the coefficients of $H_w$ are $c z$ for some $c \neq 0$, or that $w$ does not give $n$ different lines and $z = 0$. This is a formula, and $\psi(K, d_w)$ is the class of $w$. If $\psi(K, z)$ is the class of $w$, then $z = d_w$: for $n$ different lines $z$ is a multiple of $d_w$ with first nonzero entry $1$, and for the other class $z = 0$. By @lem:mstr-codes, $d_w$ is a code.
 :::
 
 ::: solution exr:acfm-rational-cube

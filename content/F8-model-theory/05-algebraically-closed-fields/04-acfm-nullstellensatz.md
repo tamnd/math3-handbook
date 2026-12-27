@@ -2,7 +2,7 @@
 title: The theorem of the zeros
 ---
 
-Hilbert's theorem of the zeros says that a system of polynomial equations over an algebraically closed field has a solution unless the algebra forbids it. A7 proves it with commutative algebra (@thm:nlst-weak and @thm:nlst-strong). Here we give a second proof with model completeness. The algebra that it needs is the existence of maximal ideals and of algebraic closures.
+Hilbert's theorem of the zeros says that a system of polynomial equations over an algebraically closed field has a solution unless the algebra forbids it. A7 proves it with commutative algebra (@thm:nlst-weak and @thm:nlst-strong). Here we give a second proof with model completeness. The algebra that it needs is Hilbert's basis theorem, and the existence of maximal ideals and of algebraic closures.
 
 For an ideal $I$ of $K[x] = K[x_1, \dots, x_n]$ let $Z(I) = \{ a \in K^n : f(a) = 0 \text{ for all } f \in I \}$ be its set of zeros.
 
