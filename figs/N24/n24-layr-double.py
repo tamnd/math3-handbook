@@ -35,10 +35,10 @@ for _x, _phi in ((-2, 0.5), (2, 1.5)):
     assert abs(outside(_x) - inside(_x) - _phi) < 1e-12
     assert abs((outside(_x) + inside(_x)) / 2 - (-0.5 - _x / 24)) < 1e-12
 
-ALT = ("The graph of a function on the line from -3.5 to 3.5 with two jumps. Outside the ellipse, for x less than -2, it "
-       "falls from 0 to -0.17 at -2. It jumps down by 0.5 to -0.67. Inside it is a straight line that falls to -1.33 at "
-       "x = 2. There it jumps up by 1.5 to 0.17, and then it falls to 0. Open circles mark the limits, and a dot in the "
-       "middle between them marks the value of K phi at -2 and at 2.")
+ALT = ("The graph of a function on the line from -3.6 to 3.6 with two jumps. Outside the ellipse, for x less than "
+       "-2, it falls from a value near 0 to -0.17 at -2. It jumps down by 0.5 to -0.67. Inside it is a straight "
+       "line that falls to -1.33 at x = 2. There it jumps up by 1.5 to 0.17, and then it falls towards 0. Open "
+       "circles mark the limits, and a dot in the middle between them marks the value of K phi at -2 and at 2.")
 
 
 @figure("n24-layr-double", size=(FULL * 0.8, 2.5), aspect="auto", alt=ALT)

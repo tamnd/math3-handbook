@@ -1,0 +1,12 @@
+key: hankel1869
+type: article
+authors: [Hermann Hankel]
+title: Die Cylinderfunctionen erster und zweiter Art
+journal: Mathematische Annalen
+volume: 1
+number: 3
+year: 1869
+pages: 467-501
+doi: 10.1007/bf01445870
+open: false
+note: Constructs a second solution of Bessel's equation for an integer order by a limit in the order, and derives the expansions for large arguments with the bound by the next term (as reported in Watson 1922, Sections 3.5 and 7.3).

@@ -1,0 +1,12 @@
+key: simon2005b
+type: book
+authors: [Barry Simon]
+title: "Orthogonal Polynomials on the Unit Circle, Part 1: Classical Theory"
+publisher: American Mathematical Society
+address: Providence, RI
+series: Colloquium Publications
+volume: "54.1"
+year: 2005
+doi: 10.1090/coll054.1
+open: false
+note: The standard monograph on the subject. It starts from Toeplitz matrices and the limit theorems of Szegő and has several proofs of the strong limit theorem.

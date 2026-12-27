@@ -1,0 +1,12 @@
+key: golubwelsch1969
+type: article
+authors: [Gene H. Golub, John H. Welsch]
+title: Calculation of Gauss quadrature rules
+journal: Mathematics of Computation
+volume: 23
+number: 106
+year: 1969
+pages: 221-230
+doi: 10.1090/s0025-5718-69-99647-1
+open: true
+note: Computes the nodes and weights of a Gauss rule from the eigenvalues of the symmetric tridiagonal matrix and the first components of its eigenvectors. The DLMF cites it for this in Section 3.5(vi).

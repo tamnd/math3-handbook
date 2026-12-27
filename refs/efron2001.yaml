@@ -1,0 +1,12 @@
+key: efron2001
+type: article
+authors: [Bradley Efron, Robert Tibshirani, John D. Storey, Virginia Tusher]
+title: "Empirical Bayes analysis of a microarray experiment"
+journal: Journal of the American Statistical Association
+volume: 96
+number: 456
+year: 2001
+pages: 1151-1160
+doi: 10.1198/016214501753382129
+open: false
+note: "An empirical Bayes model for a microarray experiment and its relation to the false discovery rate."

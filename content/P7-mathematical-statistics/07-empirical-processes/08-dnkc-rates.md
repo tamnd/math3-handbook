@@ -33,7 +33,7 @@ Since $\alpha < 2$, the sum over $j > j_0$ goes to $0$ for $j_0 \to \infty$, uni
 Shells for $d(\theta) = \lvert \theta - \theta_0 \rvert$, with vertical lines at the distances $1/r_n$, $2/r_n$, $4/r_n$ and $8/r_n$. The solid curve is the loss $c \, d^2$ of the mean, and the dashed curve is the noise $\omega_n(d)/\sqrt n$ for $\omega_n(\delta) = \sqrt\delta$. Beyond the first line the loss is larger.
 :::
 
-This cut into shells is a **peeling argument**. Balance the loss $\delta^2$ with the noise $\omega_n(\delta)/\sqrt n$ to find the rate. If $\omega_n(\delta) = C \delta^\beta$ with $\beta < 2$, then up to a constant $r_n = n^{1/(4 - 2\beta)}$. For $\beta = 1$ this is $\sqrt n$, and for $\beta = \frac12$ it is $n^{1/3}$. Birgé and Massart get rates from the entropy of models [@birgemassart1993].
+This cut into shells is a **peeling argument**. Balance the loss $\delta^2$ with the noise $\omega_n(\delta)/\sqrt n$ to find the rate. If $\omega_n(\delta) = C \delta^\beta$ with $\beta < 2$, then up to a constant factor $r_n = n^{1/(4 - 2\beta)}$. For $\beta = 1$ this is $\sqrt n$, and for $\beta = \frac12$ it is $n^{1/3}$. Birgé and Massart get rates from the entropy of models [@birgemassart1993].
 
 ## The best interval
 

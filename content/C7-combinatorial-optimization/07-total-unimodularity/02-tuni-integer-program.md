@@ -45,7 +45,7 @@ For other problems there are a great many inequalities. In most cases nobody kno
 What happens without a bound? For a *rational* polyhedron, that is, with rational $A$ and $b$, the integer hull is always a polyhedron. We state this without proof [@meyer1974; @schrijver1986, Chapter 16]. For irrational data it can fail.
 
 ::: example ex:tuni-irrational (A hull that is not a polyhedron)
-Let $P = \{(x, y) : x \ge 1, \ 0 \le y \le \sqrt2\, x\}$. The pairs $(x, y) = (1, 1)$, $(5, 7)$, $(29, 41)$ satisfy $y^2 = 2x^2 - 1$. If $(x, y)$ satisfies this equation, so does $(3x + 2y, 4x + 3y)$. Hence there are infinitely many such pairs. They are in $P$, and for them $\sqrt2\, x - y = 1/(\sqrt2\, x + y)$, which goes to 0. No integer point is on the line. Suppose that $P_I$ is a polyhedron, and consider the function $y - \sqrt2\, x$. It is negative at each integer point, so it is negative on $P_I$. But on the integer points it comes as close to 0 as we want. So it is bounded on $P_I$ and has no maximum there. By @cor:pldy-optimal-face this cannot happen for a polyhedron.
+Let $P = \{(x, y) : x \ge 1, \ 0 \le y \le \sqrt2\, x\}$. The pairs $(x, y) = (1, 1)$, $(5, 7)$, $(29, 41)$ satisfy $y^2 = 2x^2 - 1$. If $(x, y)$ satisfies this equation, so does $(3x + 2y, 4x + 3y)$. Hence there are infinitely many such pairs. They are in $P$, and for them $\sqrt2\, x - y = 1/(\sqrt2\, x + y)$, which goes to 0. No integer point is on the line. Suppose that $P_I$ is a polyhedron, and consider the function $y - \sqrt2\, x$. It is negative at each integer point, so it is negative on $P_I$. But on the integer points it comes as close to 0 as we want. So it is bounded above on $P_I$ and has no maximum there. By @cor:pldy-optimal-face this cannot happen for a polyhedron.
 :::
 
 We avoid this trouble in the whole chapter: the polyhedra are bounded or their data are rational.
@@ -74,7 +74,7 @@ The relaxation is easy, but for the formula above it always has the solution $x 
 
 ::: check chk:tuni-integer-program
 1. Let $P = \{x \in \mathbb{R} : \frac12 \le x \le \frac{7}{2}\}$. What is $P_I$? For which $c$ are the values of $cx$ on $P$ and on $P_I$ equal?
-2. Which inequalities does the clause $(\lnot u \lor \lnot v \lor \lnot w)$ give?
+2. Which inequality does the clause $(\lnot u \lor \lnot v \lor \lnot w)$ give?
 3. Why is $\operatorname{opt} \le \lfloor \operatorname{lp} \rfloor$ false for the row $c = (\frac12, 1)$?
 4. For which clauses does the point with all entries $\frac12$ violate the inequality?
 :::
