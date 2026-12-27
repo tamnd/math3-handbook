@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.5pt" height="179.8pt" viewBox="0 0 276.5 179.8">
-<!-- figure n23-smby-regions from figs/N23/n23-smby-regions.py, function regions; no label -->
-<metadata id="m3-figure">{"name": "n23-smby-regions", "source": "figs/N23/n23-smby-regions.py", "function": "regions", "labels": [], "sha256": "1f531b9acaae15d36233062c96a5fb1da1a00eed08f6b61f5b72f5bc1ceb8a0a", "alt": "Hai đường tròn trong mặt phẳng tiếp xúc trong tại điểm 1: một đĩa nhỏ màu đậm có tâm 0 và bán kính 1, và một đĩa lớn màu nhạt có tâm -2 và bán kính 3. Một đường thẳng đứng qua điểm 1 tiếp xúc với cả hai đường tròn. Miền bên trái đường thẳng này được tô rất nhạt."}</metadata>
+<!-- figure n23-smby-regions from figs/N23/n23-smby-regions.py, function regions; fig:smby-regions -->
+<metadata id="m3-figure">{"name": "n23-smby-regions", "source": "figs/N23/n23-smby-regions.py", "function": "regions", "labels": ["fig:smby-regions"], "sha256": "1f531b9acaae15d36233062c96a5fb1da1a00eed08f6b61f5b72f5bc1ceb8a0a", "alt": "Hai đường tròn trong mặt phẳng tiếp xúc trong tại điểm 1: một đĩa nhỏ màu đậm có tâm 0 và bán kính 1, và một đĩa lớn màu nhạt có tâm -2 và bán kính 3. Một đường thẳng đứng qua điểm 1 tiếp xúc với cả hai đường tròn. Miền bên trái đường thẳng này được tô rất nhạt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
