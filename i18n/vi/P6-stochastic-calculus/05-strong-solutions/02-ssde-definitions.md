@@ -28,7 +28,7 @@ Phương trình @eq:ssde-sde có **tính duy nhất theo quỹ đạo** nếu ha
 :::
 
 ::: example ex:ssde-constant (Các hệ số hằng và các hệ số cộng tính)
-Nếu $b$ và $\sigma$ là hằng số, thì @eq:ssde-integral trở thành $X_t = \xi + b t + \sigma B_t$. Đây là một chuyển động Brown có độ trôi với ma trận hiệp phương sai $\sigma \sigma^{\mathsf T}$, và là nghiệm duy nhất. Nếu chỉ $\sigma$ là hằng số và $b(t, x) = b(x)$ là Lipschitz, thì $Y = X - \sigma B$ giải phương trình thường $Y_t = \xi + \int_0^t b(Y_s + \sigma B_s) \, ds$, và định lý Picard cho phương trình thường cho một nghiệm trên từng quỹ đạo.
+Nếu $b$ và $\sigma$ là hằng số, thì @eq:ssde-integral trở thành $X_t = \xi + b t + \sigma B_t$. Đây là một chuyển động Brown có độ trôi với ma trận hiệp phương sai $\sigma \sigma^{\mathsf T}$, và là nghiệm duy nhất. Nếu chỉ $\sigma$ là hằng số và $b(t, x) = b(x)$ là Lipschitz, thì $Y = X - \sigma B$ giải phương trình vi phân thường $Y_t = \xi + \int_0^t b(Y_s + \sigma B_s) \, ds$, và định lý Picard về phương trình vi phân thường cho ta một nghiệm duy nhất trên từng quỹ đạo.
 :::
 
 ::: check chk:ssde-definitions

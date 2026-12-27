@@ -18,7 +18,7 @@ Với các hệ số Lipschitz, câu trả lời là định lý Itô (Mục 5.3
 
 Sau chương này, bạn có thể:
 
-- phát biểu nghiệm mạnh và tính duy nhất theo quỹ đạo là gì;
+- phát biểu định nghĩa của nghiệm mạnh và của tính duy nhất theo quỹ đạo;
 - chứng minh sự tồn tại và tính duy nhất với các hệ số Lipschitz bằng phép lặp Picard và bổ đề Grönwall;
 - xây dựng một luồng các nghiệm và chứng minh tính Markov;
 - giải các phương trình tuyến tính;

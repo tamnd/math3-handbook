@@ -12,12 +12,12 @@ $$ dS_t = \mu S_t \, dt + \sigma S_t \, dB_t . $$ {#eq:ssde-gbm-equation}
 $$ S_t = S_0 \exp \Big( \big( \mu - \tfrac12 \sigma^2 \big) t + \sigma B_t \Big) . $$ {#eq:ssde-gbm-solution}
 
 ::: example ex:ssde-stock (Trung bình và trung vị của một giá)
-Cho $\mu = 0.05$, $\sigma = 0.2$ và $S_0 = 100$. Số mũ trong @eq:ssde-gbm-solution có phân phối Gauss với trung bình $(\mu - \frac12 \sigma^2) t = 0.03 t$ và phương sai $\sigma^2 t = 0.04 t$. Trung vị của $S_t$ là giá trị ứng với trung vị $0$ của $\sigma B_t$, tức là $100 e^{0.03 t}$. Trung bình dùng $\mathbb{E} e^{\sigma B_t} = e^{\sigma^2 t/2}$, nên nó là $100 e^{0.05 t}$. Tại $t = 1$, trung bình là $105.13$ và trung vị là $103.05$. Trung bình tăng với tốc độ $\mu$ của ngân hàng, còn quỹ đạo điển hình chỉ tăng với tốc độ $\mu - \frac12 \sigma^2$. Tại $t = 10$, hai giá trị đó là $164.87$ và $134.99$ (@fig:ssde-gbm).
+Cho $\mu = 0.05$, $\sigma = 0.2$ và $S_0 = 100$. Số mũ trong @eq:ssde-gbm-solution có phân phối Gauss với trung bình $(\mu - \frac12 \sigma^2) t = 0.03 t$ và phương sai $\sigma^2 t = 0.04 t$. Trung vị của $S_t$ là giá trị ứng với trung vị $0$ của $\sigma B_t$, tức là $100 e^{0.03 t}$. Để tính trung bình, ta dùng $\mathbb{E} e^{\sigma B_t} = e^{\sigma^2 t/2}$ và được $100 e^{0.05 t}$. Tại $t = 1$, trung bình là $105.13$ và trung vị là $103.05$. Trung bình tăng với tốc độ $\mu$ của ngân hàng, còn quỹ đạo điển hình chỉ tăng với tốc độ $\mu - \frac12 \sigma^2$. Tại $t = 10$, hai giá trị đó là $164.87$ và $134.99$ (@fig:ssde-gbm).
 :::
 
 Một số ít quỹ đạo lớn kéo trung bình lên, còn một nửa số quỹ đạo nằm dưới trung vị. Trong phép kiểm tra của `GBMMeanMedian` trong `examples/P6/sde`, một mẫu gồm $200000$ giá trị chính xác của $S_1$ có trung bình $105.10$, và $50.1$ phần trăm số giá trị nằm dưới $103.05$.
 
-Với $dX_t = \sin(X_t) \, dt + \sqrt{1 + X_t^2} \, dB_t$, người ta không biết công thức nào. Chương này hỏi: một quá trình giải một phương trình như vậy theo nghĩa nào? Khi nào có nghiệm, và khi nào chỉ có một nghiệm? Những tính chất nào của phương trình thường vẫn còn khi có nhiễu?
+Với $dX_t = \sin(X_t) \, dt + \sqrt{1 + X_t^2} \, dB_t$, hiện chưa có công thức nào được biết. Chương này hỏi: một quá trình giải một phương trình như vậy theo nghĩa nào? Khi nào có nghiệm, và khi nào chỉ có một nghiệm? Những tính chất nào của phương trình vi phân thường vẫn còn khi có nhiễu?
 
 ::: check chk:ssde-opening
 1. Trong @ex:ssde-stock, tìm xác suất để $S_1 > 105.13$.

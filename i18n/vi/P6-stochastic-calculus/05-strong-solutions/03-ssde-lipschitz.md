@@ -6,19 +6,19 @@ translator: agent
 reviewed_by: ""
 ---
 
-Với một phương trình thường $x' = b(t, x)$ có $b$ Lipschitz theo $x$, phép lặp Picard $x_{n+1}(t) = x_0 + \int_0^t b(s, x_n(s)) \, ds$ hội tụ, và bổ đề Grönwall chứng minh tính duy nhất. Cả hai bước đều chuyển được sang @eq:ssde-sde, với bất đẳng thức Doob dùng cho tích phân ngẫu nhiên.
+Với một phương trình vi phân thường $x' = b(t, x)$ có $b$ Lipschitz theo $x$, phép lặp Picard $x_{n+1}(t) = x_0 + \int_0^t b(s, x_n(s)) \, ds$ hội tụ, và bổ đề Grönwall chứng minh tính duy nhất. Cả hai bước đều chuyển được sang @eq:ssde-sde, với bất đẳng thức Doob dùng cho tích phân ngẫu nhiên.
 
 Trong cả mục này, có một hằng số $K$ sao cho với mọi $t \ge 0$ và $x, y \in \mathbb{R}^d$
 $$ \lvert b(t, x) - b(t, y) \rvert + \lvert \sigma(t, x) - \sigma(t, y) \rvert \le K \lvert x - y \rvert , \qquad \lvert b(t, x) \rvert + \lvert \sigma(t, x) \rvert \le K (1 + \lvert x \rvert) . $$ {#eq:ssde-lipschitz}
 
 ::: lemma lem:ssde-gronwall (Bổ đề Grönwall)
-Cho $g$ là một hàm Borel bị chặn trên $[0, T]$, và cho $a \ge 0$ và $L \ge 0$ là các hằng số với
+Cho $g$ là một hàm Borel bị chặn trên $[0, T]$, và cho $a \ge 0$ và $L \ge 0$ là các hằng số sao cho
 $$ g(t) \le a + L \int_0^t g(s) \, ds \quad \text{với mọi } t \in [0, T] . $$
 Khi đó $g(t) \le a e^{L t}$ với mọi $t \in [0, T]$.
 :::
 
 ::: proof
-Giả sử $\lvert g \rvert \le G$. Thay bất đẳng thức vào chính vế phải của nó. Vì $L \ge 0$, tích phân giữ nguyên thứ tự, và sau $n$ bước
+Giả sử $\lvert g \rvert \le G$. Thay bất đẳng thức vào chính vế phải của nó. Vì $L \ge 0$, tích phân giữ nguyên thứ tự, và sau $n$ bước ta được
 $$ g(t) \le a \sum_{k = 0}^{n - 1} \frac{(L t)^k}{k!} + L^n \int_{0 < s_n < \dots < s_1 < t} g(s_n) \, ds_n \cdots ds_1 \le a \sum_{k = 0}^{n - 1} \frac{(L t)^k}{k!} + G \frac{(L t)^n}{n!} , $$
 vì đơn hình $\{ 0 < s_n < \dots < s_1 < t \}$ có thể tích $t^n/n!$. Khi $n \to \infty$, vế phải dần tới $a e^{L t}$.
 :::
@@ -28,7 +28,7 @@ $$ \Phi(Y)_t = \xi + \int_0^t b(s, Y_s) \, ds + \int_0^t \sigma(s, Y_s) \, dB_s 
 Một nghiệm của @eq:ssde-integral là một điểm bất động $\Phi(X) = X$.
 
 ::: theorem thm:ssde-existence (Sự tồn tại và tính duy nhất, Itô)
-Cho $b$ và $\sigma$ thỏa mãn @eq:ssde-lipschitz, và cho $\xi$ là $\mathcal{F}_0$-đo được với $\mathbb{E} \lvert \xi \rvert^2 < \infty$. Khi đó @eq:ssde-sde có một nghiệm mạnh $X$ xuất phát từ $\xi$ với $\mathbb{E} \sup_{t \le T} \lvert X_t \rvert^2 < \infty$ với mọi $T$, và tính duy nhất theo quỹ đạo đúng.
+Cho $b$ và $\sigma$ thỏa mãn @eq:ssde-lipschitz, và cho $\xi$ là $\mathcal{F}_0$-đo được với $\mathbb{E} \lvert \xi \rvert^2 < \infty$. Khi đó @eq:ssde-sde có một nghiệm mạnh $X$ xuất phát từ $\xi$ thỏa mãn $\mathbb{E} \sup_{t \le T} \lvert X_t \rvert^2 < \infty$ với mọi $T$, và phương trình có tính duy nhất theo quỹ đạo.
 :::
 
 ::: proof
@@ -36,7 +36,7 @@ Cố định $T$, và đặt $L = 2 K^2 (T + 4)$.
 
 *Bước 1: ước lượng co.* Với các quá trình $Y$ và $Y'$ như trên và $t \le T$,
 $$ \mathbb{E} \sup_{u \le t} \lvert \Phi(Y)_u - \Phi(Y')_u \rvert^2 \le L \int_0^t \mathbb{E} \lvert Y_s - Y'_s \rvert^2 \, ds . $$ {#eq:ssde-contraction}
-Hiệu là $D_u + M_u$ với $D_u = \int_0^u (b(s, Y_s) - b(s, Y'_s)) \, ds$ và $M_u = \int_0^u (\sigma(s, Y_s) - \sigma(s, Y'_s)) \, dB_s$, và $\lvert D + M \rvert^2 \le 2 \lvert D \rvert^2 + 2 \lvert M \rvert^2$. Theo bất đẳng thức Cauchy-Schwarz và @eq:ssde-lipschitz, $\lvert D_u \rvert^2 \le u \int_0^u \lvert b(s, Y_s) - b(s, Y'_s) \rvert^2 \, ds \le T K^2 \int_0^t \lvert Y_s - Y'_s \rvert^2 \, ds$ với $u \le t$. Đặt $\Delta_s = \sigma(s, Y_s) - \sigma(s, Y'_s)$. Khi đó @prop:itoi-stopping (2) cho $\langle M^i \rangle_t = \sum_j \int_0^t \Delta_{ij}(s)^2 \, ds$, và $\mathbb{E} \int_0^t \lvert \Delta_s \rvert^2 \, ds \le K^2 \int_0^t \mathbb{E} \lvert Y_s - Y'_s \rvert^2 \, ds < \infty$. Vậy mỗi $M^i$ là một martingale bình phương khả tích trên $[0, t]$ theo @cor:itoi-isometry, và bất đẳng thức Doob @eq:ctm-doob-lp với $p = 2$ cho
+Hiệu này là $D_u + M_u$ với $D_u = \int_0^u (b(s, Y_s) - b(s, Y'_s)) \, ds$ và $M_u = \int_0^u (\sigma(s, Y_s) - \sigma(s, Y'_s)) \, dB_s$, và $\lvert D + M \rvert^2 \le 2 \lvert D \rvert^2 + 2 \lvert M \rvert^2$. Theo bất đẳng thức Cauchy-Schwarz và @eq:ssde-lipschitz, $\lvert D_u \rvert^2 \le u \int_0^u \lvert b(s, Y_s) - b(s, Y'_s) \rvert^2 \, ds \le T K^2 \int_0^t \lvert Y_s - Y'_s \rvert^2 \, ds$ với $u \le t$. Đặt $\Delta_s = \sigma(s, Y_s) - \sigma(s, Y'_s)$. Khi đó @prop:itoi-stopping (2) cho $\langle M^i \rangle_t = \sum_j \int_0^t \Delta_{ij}(s)^2 \, ds$, và $\mathbb{E} \int_0^t \lvert \Delta_s \rvert^2 \, ds \le K^2 \int_0^t \mathbb{E} \lvert Y_s - Y'_s \rvert^2 \, ds < \infty$. Vậy mỗi $M^i$ là một martingale bình phương khả tích trên $[0, t]$ theo @cor:itoi-isometry, và bất đẳng thức Doob @eq:ctm-doob-lp với $p = 2$ cho
 $$ \mathbb{E} \sup_{u \le t} \lvert M_u \rvert^2 \le \sum_i \mathbb{E} \sup_{u \le t} (M^i_u)^2 \le 4 \sum_i \mathbb{E} (M^i_t)^2 = 4 \, \mathbb{E} \int_0^t \lvert \Delta_s \rvert^2 \, ds \le 4 K^2 \int_0^t \mathbb{E} \lvert Y_s - Y'_s \rvert^2 \, ds . $$
 Cộng hai phần lại, ta được @eq:ssde-contraction với $2(T K^2 + 4 K^2) = L$. Cũng các bước đó, với cận tăng trưởng trong @eq:ssde-lipschitz, cho thấy $\mathbb{E} \sup_{t \le T} \lvert \Phi(Y)_t \rvert^2 < \infty$, nên $\Phi(Y)$ lại là một quá trình cùng loại.
 

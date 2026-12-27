@@ -21,7 +21,7 @@ Nếu $\mu < \frac12 \sigma^2$ thì $S_t \to 0$ hầu chắc chắn, và nếu $
 :::
 
 ::: proof
-Đây là @eq:ssde-linear-solution với $\alpha = \mu$, $\gamma = \sigma$ và $\beta = \delta = 0$, và nghiệm là duy nhất theo @thm:ssde-existence. Phân phối của $\log S_t$ đọc được từ @eq:ssde-gbm-solution, vì $B$ độc lập với $\mathcal{F}_0$. Với một biến Gauss $Z$ có trung bình $m$ và phương sai $v$, $\mathbb{E} e^{Z} = e^{m + v/2}$ và $\mathbb{E} e^{2Z} = e^{2m + 2v}$, và từ đó có trung bình và phương sai. Cuối cùng, $B_t / t \to 0$ hầu chắc chắn theo @prop:brown-lln, nên $\log S_t = t (\mu - \frac12 \sigma^2 + o(1))$.
+Đây là @eq:ssde-linear-solution với $\alpha = \mu$, $\gamma = \sigma$ và $\beta = \delta = 0$, và nghiệm là duy nhất theo @thm:ssde-existence. Phân phối của $\log S_t$ đọc được từ @eq:ssde-gbm-solution, vì $B$ độc lập với $\mathcal{F}_0$. Với một biến Gauss $Z$ có trung bình $m$ và phương sai $v$, $\mathbb{E} e^{Z} = e^{m + v/2}$ và $\mathbb{E} e^{2Z} = e^{2m + 2v}$, và từ đó suy ra trung bình và phương sai. Cuối cùng, $B_t / t \to 0$ hầu chắc chắn theo @prop:brown-lln, nên $\log S_t = t (\mu - \frac12 \sigma^2 + o(1))$.
 :::
 
 Nghiệm của @eq:ssde-gbm-equation được gọi là **chuyển động Brown hình học**. Khi $0 < \mu < \frac12 \sigma^2$, trung bình của nó dần tới $\infty$, còn hầu hết mọi quỹ đạo dần tới $0$.
@@ -33,7 +33,7 @@ Khi xuất phát từ $\xi = x$, $X_t$ có phân phối Gauss với trung bình 
 :::
 
 ::: proof
-Theo quy tắc tích, $d(e^{\theta t} X_t) = e^{\theta t} (dX_t + \theta X_t \, dt) = \sigma e^{\theta t} \, dB_t$. Điều này cho @eq:ssde-ou, và nghiệm là duy nhất theo @thm:ssde-existence. Tích phân là một tích phân Wiener, có phân phối Gauss với trung bình $0$ và phương sai $\sigma^2 \int_0^t e^{-2\theta(t - s)} \, ds = \sigma^2 (1 - e^{-2 \theta t})/(2\theta)$ theo @prop:itoi-wiener-gaussian. Khi giá trị ban đầu có phân phối dừng, $X$ là quá trình Gauss vì là tổng của các quá trình Gauss độc lập, và với $s \le t$, @eq:itoi-wiener-covariance cho
+Theo quy tắc tích, $d(e^{\theta t} X_t) = e^{\theta t} (dX_t + \theta X_t \, dt) = \sigma e^{\theta t} \, dB_t$. Điều này cho @eq:ssde-ou, và nghiệm là duy nhất theo @thm:ssde-existence. Tích phân là một tích phân Wiener, có phân phối Gauss với trung bình $0$ và phương sai $\sigma^2 \int_0^t e^{-2\theta(t - s)} \, ds = \sigma^2 (1 - e^{-2 \theta t})/(2\theta)$ theo @prop:itoi-wiener-gaussian. Khi giá trị ban đầu có phân phối dừng, $X$ là một quá trình Gauss vì nó là tổng của các quá trình Gauss độc lập, và với $s \le t$, @eq:itoi-wiener-covariance cho
 $$ \operatorname{Cov}(X_s, X_t) = e^{-\theta(s + t)} \frac{\sigma^2}{2\theta} + \sigma^2 e^{-\theta(s + t)} \int_0^s e^{2\theta r} \, dr = \frac{\sigma^2}{2\theta} e^{-\theta (t - s)} . $$
 Khi $\theta = \sigma = 1$, đây là @ex:itoi-ou.
 :::
@@ -43,7 +43,7 @@ Với $\theta = \sigma = 1$, phương sai khi xuất phát từ một điểm c�
 :::
 
 ::: figure fig:ssde-ou {fig=p6-ssde-ou width=0.95}
-Quá trình Ornstein-Uhlenbeck với $\theta = \sigma = 1$. (a) Mười quỹ đạo xuất phát từ $2$ trên $[0, 6]$ (nét mảnh), trung bình $2 e^{-t}$ (nét liền), và trung bình cộng và trừ hai lần độ lệch chuẩn $\sqrt{(1 - e^{-2t})/2}$ (nét đứt). (b) Một biểu đồ tần suất của $X_6$ trên $20000$ quỹ đạo xuất phát từ $2$ và mật độ của $N(0, \frac12)$.
+Quá trình Ornstein-Uhlenbeck với $\theta = \sigma = 1$. (a) Mười quỹ đạo xuất phát từ $2$ trên $[0, 6]$ (nét mảnh), trung bình $2 e^{-t}$ (nét liền), và hai đường cách trung bình đó hai lần độ lệch chuẩn $\sqrt{(1 - e^{-2t})/2}$ (nét đứt). (b) Một biểu đồ tần suất của $X_6$ trên $20000$ quỹ đạo xuất phát từ $2$ và mật độ của $N(0, \frac12)$.
 :::
 
 ::: proposition prop:ssde-bridge (Cầu Brown là một nghiệm)
@@ -55,7 +55,7 @@ Hầu chắc chắn $X_t \to 0$ khi $t \to 1$, và $X$ với $X_1 = 0$ là một
 ::: proof
 Độ trôi là Lipschitz theo $x$ với hằng số $1/(1 - T)$ trên $[0, T]$ khi $T < 1$, nên @thm:ssde-existence, áp dụng cho độ trôi $-x/(1 - \min(t, T))$, cho một nghiệm duy nhất trên $[0, T]$ với mỗi $T < 1$. Đặt $M_t = \int_0^t dB_s/(1 - s)$. Theo quy tắc tích, $d((1 - t) M_t) = -M_t \, dt + dB_t = -X_t/(1 - t) \, dt + dB_t$, nên @eq:ssde-bridge là nghiệm. @ex:itoi-bridge cho thấy $X$ là một quá trình Gauss quy tâm với hiệp phương sai $\min(s, t) - st$ trên $[0, 1)$.
 
-Với giới hạn, đặt $I_n = [1 - 2^{-n}, 1 - 2^{-n - 1}]$ và $t_n = 1 - 2^{-n - 1}$. Trên $I_n$, $\lvert X_t \rvert \le 2^{-n} \sup_{t \le t_n} \lvert M_t \rvert$, và $\mathbb{E} M_{t_n}^2 = \int_0^{t_n} (1 - s)^{-2} \, ds \le 2^{n + 1}$. Bất đẳng thức Doob (@prop:ctm-doob (1) cho martingale dưới $M^2$) cho, với $\varepsilon > 0$,
+Để tìm giới hạn, đặt $I_n = [1 - 2^{-n}, 1 - 2^{-n - 1}]$ và $t_n = 1 - 2^{-n - 1}$. Trên $I_n$, $\lvert X_t \rvert \le 2^{-n} \sup_{t \le t_n} \lvert M_t \rvert$, và $\mathbb{E} M_{t_n}^2 = \int_0^{t_n} (1 - s)^{-2} \, ds \le 2^{n + 1}$. Bất đẳng thức Doob (@prop:ctm-doob (1) áp dụng cho martingale dưới $M^2$) cho ta, với $\varepsilon > 0$,
 $$ \mathbb{P} \Big( \sup_{t \in I_n} \lvert X_t \rvert \ge \varepsilon \Big) \le \mathbb{P} \Big( \sup_{t \le t_n} M_t^2 \ge \varepsilon^2 4^n \Big) \le \frac{2^{n + 1}}{\varepsilon^2 4^n} = \frac{2^{1 - n}}{\varepsilon^2} . $$
 Tổng theo $n$ hữu hạn, nên theo bổ đề Borel-Cantelli, $\sup_{I_n} \lvert X \rvert < \varepsilon$ với mọi $n$ đủ lớn, hầu chắc chắn. Lấy $\varepsilon = 1/k$ với mọi $k$, ta được $X_t \to 0$. Với $X_1 = 0$, các quỹ đạo liên tục trên $[0, 1]$, và hiệp phương sai $\min(s, t) - st$ đúng trên toàn bộ $[0, 1]$, vì cả hai vế đều là $0$ khi $t = 1$.
 :::

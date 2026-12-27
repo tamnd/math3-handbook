@@ -22,7 +22,7 @@ Mười hai chương của cuốn sách này, với tên ngắn, trong các khun
 
 ## Vì sao nên đọc
 
-Nhiễu có mặt trong phần lớn các mô hình của những thứ thay đổi theo thời gian. Các ví dụ là giá của một cổ phiếu, vị trí của một hạt trong chất lỏng, quy mô của một quần thể, sai số của một bộ lọc và trạng thái của một cỗ máy đang được điều khiển. Một mô hình loại này là một phương trình vi phân có một chuyển động Brown trong đó. Nghiệm của nó không có đạo hàm, nên phép tính vi tích phân của N1 không áp dụng được cho nó. Cuốn sách này đưa ra một phép tính vi tích phân áp dụng được, và chứng minh khi nào một phương trình như vậy có nghiệm và nghiệm ấy diễn biến ra sao.
+Nhiễu có mặt trong phần lớn các mô hình của những thứ thay đổi theo thời gian. Chẳng hạn, đó là giá của một cổ phiếu, vị trí của một hạt trong chất lỏng, quy mô của một quần thể, sai số của một bộ lọc và trạng thái của một cỗ máy đang được điều khiển. Một mô hình loại này là một phương trình vi phân có một chuyển động Brown trong đó. Nghiệm của nó không có đạo hàm, nên phép tính vi tích phân của N1 không áp dụng được cho nó. Cuốn sách này đưa ra một phép tính vi tích phân áp dụng được, và chứng minh khi nào một phương trình như vậy có nghiệm và nghiệm ấy diễn biến ra sao.
 
 Cũng phép tính vi tích phân ấy nối xác suất với phương trình đạo hàm riêng. Một trung bình trên các quỹ đạo của một quá trình khuếch tán là nghiệm của một phương trình parabolic. Giá của một quyền chọn là nghiệm của phương trình Black-Scholes, và giá trị của một bài toán điều khiển là nghiệm của phương trình Hamilton-Jacobi-Bellman. Một chương trình có thể tính một trung bình như vậy bằng mô phỏng khi không biết công thức nào, và phương trình có thể cho chương trình biết cần tính gì.
 

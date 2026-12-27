@@ -43,7 +43,7 @@ $$ \mathbb{E} \sup_{t \le T} \lvert X_t - X^h_t \rvert^2 \le C h . $$ {#eq:ssde-
 ::: proof
 Đặt $L = 2K^2 (T + 4)$, như trong chứng minh của @thm:ssde-existence.
 
-*Bước 1: một cận cho lược đồ.* Hàm $g(t) = \mathbb{E} \sup_{u \le t} \lvert X^h_u \rvert^2$ hữu hạn, bằng quy nạp theo các bước. Các ước lượng trong Bước 1 của @thm:ssde-existence cùng với cận tăng trưởng cho $g(t) \le 3 \, \mathbb{E} \lvert \xi \rvert^2 + 3 L T + 3 L \int_0^t g(s) \, ds$, vì $\mathbb{E} \lvert X^h_{\eta(s)} \rvert^2 \le g(s)$. Theo @lem:ssde-gronwall, $g(T) \le C_1$ với $C_1 = (3 \, \mathbb{E} \lvert \xi \rvert^2 + 3 L T) e^{3 L T}$, và hằng số này không phụ thuộc vào $h$.
+*Bước 1: một cận cho lược đồ.* Hàm $g(t) = \mathbb{E} \sup_{u \le t} \lvert X^h_u \rvert^2$ hữu hạn; ta thấy điều này bằng quy nạp theo các bước. Các ước lượng trong Bước 1 của @thm:ssde-existence cùng với cận tăng trưởng cho $g(t) \le 3 \, \mathbb{E} \lvert \xi \rvert^2 + 3 L T + 3 L \int_0^t g(s) \, ds$, vì $\mathbb{E} \lvert X^h_{\eta(s)} \rvert^2 \le g(s)$. Theo @lem:ssde-gronwall, $g(T) \le C_1$ với $C_1 = (3 \, \mathbb{E} \lvert \xi \rvert^2 + 3 L T) e^{3 L T}$, và hằng số này không phụ thuộc vào $h$.
 
 *Bước 2: lược đồ dịch chuyển ít trong một bước.* Với $s \le T$, $X^h_s - X^h_{\eta(s)} = b(X^h_{\eta(s)}) (s - \eta(s)) + \sigma(X^h_{\eta(s)}) (B_s - B_{\eta(s)})$. Số gia $B_s - B_{\eta(s)}$ độc lập với $\mathcal{F}_{\eta(s)}$ và có hiệp phương sai $(s - \eta(s)) I_m$, nên
 $$ \mathbb{E} \lvert X^h_s - X^h_{\eta(s)} \rvert^2 \le 2 h^2 \, \mathbb{E} \lvert b(X^h_{\eta(s)}) \rvert^2 + 2 h \, \mathbb{E} \lvert \sigma(X^h_{\eta(s)}) \rvert^2 \le 8 K^2 (1 + C_1) h = C_2 h , $$
@@ -74,7 +74,7 @@ for k, w := range dB {
 Hai kết quả nữa được phát biểu mà không chứng minh. Nếu $b$ và $\sigma$ có các đạo hàm cấp một và cấp hai liên tục và bị chặn, thì lược đồ Milstein có bậc mạnh $1$: vế trái của @eq:ssde-strong-order ứng với nó không lớn hơn $C h^2$ [@milstein1974], [@kloedenplaten1992, Chapter 10]. Với các hệ số trơn và $f$ trơn có các đạo hàm tăng không nhanh hơn đa thức, lược đồ Euler-Maruyama có bậc yếu $1$: $\lvert \mathbb{E} f(X_T) - \mathbb{E} f(X^h_T) \rvert \le C h$ [@kloedenplaten1992, Chapter 14].
 
 ::: example ex:ssde-em-gbm (Sai số mạnh cho chuyển động Brown hình học)
-Lấy @eq:ssde-gbm-equation với $\mu = 0.05$, $\sigma = 0.2$, $S_0 = 100$ và $T = 1$. Hàm `GBMErrors` trong `examples/P6/sde` ước lượng $(\mathbb{E} \lvert S_1 - S^h_1 \rvert^2)^{1/2}$ trên $4000$ quỹ đạo với hạt giống $5$. Với mỗi quỹ đạo, nó lấy các số gia trên lưới có bước $2^{-10}$ và cộng chúng lại trên các bước thô hơn, nên mọi lược đồ của một quỹ đạo đều thấy cùng một chuyển động Brown. `EulerGBMError` tính sai số chính xác của lược đồ Euler-Maruyama từ công thức tích của @exr:ssde-em-gbm-formula.
+Lấy @eq:ssde-gbm-equation với $\mu = 0.05$, $\sigma = 0.2$, $S_0 = 100$ và $T = 1$. Hàm `GBMErrors` trong `examples/P6/sde` ước lượng $(\mathbb{E} \lvert S_1 - S^h_1 \rvert^2)^{1/2}$ trên $4000$ quỹ đạo với hạt giống $5$. Với mỗi quỹ đạo, nó lấy các số gia trên lưới có bước $2^{-10}$ và cộng chúng lại trên các bước thô hơn, nên mọi lược đồ của một quỹ đạo đều dùng cùng một chuyển động Brown. `EulerGBMError` tính sai số chính xác của lược đồ Euler-Maruyama từ công thức tích của @exr:ssde-em-gbm-formula.
 
 | $h$ | Euler, mẫu | Euler, chính xác | tỉ số | Milstein, mẫu |
 | --- | --- | --- | --- | --- |
@@ -86,7 +86,7 @@ Lấy @eq:ssde-gbm-equation với $\mu = 0.05$, $\sigma = 0.2$, $S_0 = 100$ và 
 | $2^{-9}$ | $0.1363$ | $0.1341$ | $1.393$ | $0.00225$ |
 | $2^{-10}$ | $0.0954$ | $0.0948$ | $1.429$ | $0.00113$ |
 
-Tỉ số của các sai số Euler liên tiếp luôn ở gần $\sqrt 2 = 1.414$, và độ dốc theo bình phương tối thiểu của $\log e$ theo $\log h$ là $0.499$. Các sai số của Milstein giảm một nửa mỗi khi $h$ giảm một nửa, với độ dốc $1.003$. Sai số chính xác gần với số hạng dẫn đầu $S_0 \sigma^2 e^{(\mu + \sigma^2/2) T} \sqrt{T h/2} = 3.033 \sqrt h$ của nó, và số hạng này cho $0.0948$ tại $h = 2^{-10}$. Tại bước này, lược đồ Milstein chính xác hơn $84$ lần, với giá là thêm một số hạng ở mỗi bước (@fig:ssde-euler-error).
+Tỉ số của các sai số Euler liên tiếp luôn ở gần $\sqrt 2 = 1.414$, và độ dốc theo bình phương tối thiểu của $\log e$ theo $\log h$ là $0.499$. Các sai số của Milstein giảm một nửa mỗi khi $h$ giảm một nửa, với độ dốc $1.003$. Sai số chính xác gần với số hạng dẫn đầu $S_0 \sigma^2 e^{(\mu + \sigma^2/2) T} \sqrt{T h/2} = 3.033 \sqrt h$ của nó, và số hạng này cho $0.0948$ tại $h = 2^{-10}$. Tại bước này, lược đồ Milstein chính xác hơn $84$ lần, đổi lại chỉ phải tính thêm một số hạng ở mỗi bước (@fig:ssde-euler-error).
 :::
 
 ::: figure fig:ssde-euler-error {fig=p6-ssde-euler-error width=0.85}

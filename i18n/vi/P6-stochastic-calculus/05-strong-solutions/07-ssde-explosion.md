@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Điều kiện tăng trưởng trong @eq:ssde-lipschitz là không bỏ được: ngay cả khi không có nhiễu, một nghiệm có thể tới vô cùng trong thời gian hữu hạn.
+Điều kiện tăng trưởng trong @eq:ssde-lipschitz không thể bỏ được: ngay cả khi không có nhiễu, một nghiệm có thể tới vô cùng trong thời gian hữu hạn.
 
 ::: example ex:ssde-blowup (Một nghiệm bùng nổ)
 Phương trình $x' = x^2$ với $x(0) = x_0 > 0$ có nghiệm $x(t) = x_0/(1 - x_0 t)$, vì $x' = x_0^2/(1 - x_0 t)^2 = x^2$. Nghiệm này dần tới $\infty$ khi $t \uparrow 1/x_0$, nên nghiệm bùng nổ tại thời điểm $1/x_0$. Độ trôi $x^2$ là Lipschitz trên các tập bị chặn; điều kiện tăng trưởng thì không đúng.
@@ -21,7 +21,7 @@ Trên biến cố $\{ \zeta < \infty \}$, $\sup_{t < \zeta} \lvert X_t \rvert = 
 :::
 
 ::: proof
-Đặt $\pi_N(y) = y$ khi $\lvert y \rvert \le N$ và $\pi_N(y) = N y/\lvert y \rvert$ trong trường hợp còn lại; đây là phép chiếu xuyên tâm lên hình cầu đóng bán kính $N$. Nó là $1$-Lipschitz. Các hệ số $b \circ \pi_N$ và $\sigma \circ \pi_N$ là Lipschitz với hằng số $K_N$ và bị chặn, nên chúng thỏa mãn @eq:ssde-lipschitz. Cho $X^N$ là nghiệm của @thm:ssde-existence ứng với chúng, xuất phát từ $x$, và cho $\tau_N$ là thời điểm đầu tiên có $\lvert X^N_t \rvert \ge N$. Với $M > N$, các hệ số ứng với $M$ và ứng với $N$ trùng nhau trên hình cầu bán kính $N$. Vậy cho tới $\tau_N$, cả $X^M$ và $X^N$ đều giải phương trình được dừng với các hệ số ứng với $N$, và lập luận của Bước 3 trong @thm:ssde-existence cho thấy $X^M = X^N$ trên $[0, \tau_N]$. Nói riêng, thời điểm đầu tiên có $\lvert X^M \rvert \ge N$ là $\tau_N$, và $\tau_N \le \tau_M$. Đặt $\zeta = \lim_N \tau_N$, và $X = X^N$ trên $[0, \tau_N]$. Định nghĩa này nhất quán, và quá trình có các tính chất đã nêu. Trên $\{ \zeta < \infty \}$, $\lvert X_{\tau_N} \rvert = N$ với $\tau_N < \zeta$ với mọi $N$, nên $\sup_{t < \zeta} \lvert X_t \rvert = \infty$. Cũng Bước 3 đó cho tính duy nhất.
+Đặt $\pi_N(y) = y$ khi $\lvert y \rvert \le N$ và $\pi_N(y) = N y/\lvert y \rvert$ trong trường hợp còn lại; đây là phép chiếu xuyên tâm lên hình cầu đóng bán kính $N$. Nó là $1$-Lipschitz. Các hệ số $b \circ \pi_N$ và $\sigma \circ \pi_N$ là Lipschitz với hằng số $K_N$ và bị chặn, nên chúng thỏa mãn @eq:ssde-lipschitz. Cho $X^N$ là nghiệm của @thm:ssde-existence ứng với chúng, xuất phát từ $x$, và cho $\tau_N$ là thời điểm đầu tiên có $\lvert X^N_t \rvert \ge N$. Với $M > N$, các hệ số ứng với $M$ và ứng với $N$ trùng nhau trên hình cầu bán kính $N$. Vậy cho tới $\tau_N$, cả $X^M$ và $X^N$ đều giải phương trình được dừng với các hệ số ứng với $N$, và lập luận của Bước 3 trong @thm:ssde-existence cho thấy $X^M = X^N$ trên $[0, \tau_N]$. Nói riêng, thời điểm đầu tiên có $\lvert X^M \rvert \ge N$ là $\tau_N$, và $\tau_N \le \tau_M$. Đặt $\zeta = \lim_N \tau_N$, và $X = X^N$ trên $[0, \tau_N]$. Định nghĩa này nhất quán, và quá trình có các tính chất đã nêu. Trên $\{ \zeta < \infty \}$, $\lvert X_{\tau_N} \rvert = N$ và $\tau_N < \zeta$ với mọi $N$, nên $\sup_{t < \zeta} \lvert X_t \rvert = \infty$. Cũng Bước 3 đó cho tính duy nhất.
 :::
 
 Thời điểm $\zeta$ là thời điểm bùng nổ. Nếu $\zeta = \infty$ hầu chắc chắn, thì $X$ là nghiệm mạnh (@def:ssde-strong-solution). Có một tiêu chuẩn dùng toán tử mà công thức Itô gắn với phương trình. Với $a = \sigma \sigma^{\mathsf T}$ và $f \in C^2(\mathbb{R}^d)$, đặt
@@ -35,7 +35,7 @@ Khi đó $\mathbb{P}(\tau_N \le t) \le e^{ct} V(x)/v_N$ với mọi $t$ và $N >
 :::
 
 ::: proof
-Áp dụng @cor:itof-time cho $f(s, y) = e^{-cs} V(y)$ và quá trình $X^N$ của chứng minh trên, dừng tại $\tau_N$:
+Áp dụng @cor:itof-time cho $f(s, y) = e^{-cs} V(y)$ và quá trình $X^N$ của chứng minh trên, được dừng tại $\tau_N$:
 $$ e^{-c (t \wedge \tau_N)} V(X_{t \wedge \tau_N}) = V(x) + \int_0^{t \wedge \tau_N} e^{-cs} (\mathcal{L} V - c V)(X_s) \, ds + \int_0^{t \wedge \tau_N} e^{-cs} \nabla V(X_s)^{\mathsf T} \sigma(X_s) \, dB_s . $$
 Trước $\tau_N$, quỹ đạo ở trong hình cầu bán kính $N$, và ở đó $\nabla V^{\mathsf T} \sigma$ bị chặn. Vậy tích phân cuối là một martingale với trung bình $0$ theo @cor:itoi-isometry, và tích phân ở giữa không lớn hơn $0$. Lấy trung bình, ta được $\mathbb{E} \, e^{-c (t \wedge \tau_N)} V(X_{t \wedge \tau_N}) \le V(x)$. Trên $\{ \tau_N \le t \}$, biến ở vế trái không nhỏ hơn $e^{-ct} v_N$, vì $\lvert X_{\tau_N} \rvert = N$, và ở những chỗ khác $V \ge 0$. Vậy $e^{-ct} v_N \, \mathbb{P}(\tau_N \le t) \le V(x)$. Cuối cùng, $\{ \zeta \le t \} \subseteq \{ \tau_N \le t \}$ với mọi $N$, và cận dần tới $0$ khi $N \to \infty$.
 :::
