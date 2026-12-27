@@ -1,0 +1,8 @@
+key: hajeksidak1967
+type: book
+authors: [Jaroslav Hájek, Zbyněk Šidák]
+title: Theory of Rank Tests
+publisher: Academic Press
+year: 1967
+open: false
+note: States the lemmas of Le Cam on contiguity and uses them for the asymptotic power of rank tests. zbMATH 0161.38102.

@@ -1,0 +1,12 @@
+key: khotregev2008
+type: article
+authors: [Subhash Khot, Oded Regev]
+title: "Vertex cover might be hard to approximate to within 2-ε"
+journal: Journal of Computer and System Sciences
+volume: 74
+number: 3
+year: 2008
+pages: 335-349
+doi: 10.1016/j.jcss.2007.06.019
+open: false
+note: "Under the unique games conjecture, no ratio below 2 is possible for vertex cover in polynomial time, unless P = NP."

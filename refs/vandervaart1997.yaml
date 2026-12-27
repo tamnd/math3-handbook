@@ -1,0 +1,13 @@
+key: vandervaart1997
+type: incollection
+authors: [Aad van der Vaart]
+last_names: [Van der Vaart]
+title: Superefficiency
+booktitle: "Festschrift for Lucien Le Cam: Research Papers in Probability and Statistics"
+publisher: Springer
+year: 1997
+pages: 397-410
+doi: 10.1007/978-1-4612-1880-7_27
+url: http://www.stat.yale.edu/~pollard/Books/LeCamFest/VanderVaart.pdf
+open: true
+note: The history of Hodges's example, and several proofs that superefficiency is possible only on a set of Lebesgue measure zero.

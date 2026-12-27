@@ -1,0 +1,11 @@
+key: kleijnvandervaart2012
+type: article
+authors: [B. J. K. Kleijn, A. W. van der Vaart]
+title: "The Bernstein-Von-Mises theorem under misspecification"
+journal: Electronic Journal of Statistics
+volume: 6
+year: 2012
+pages: 354-381
+doi: 10.1214/12-EJS675
+open: true
+note: Theorem 2.1 gives the normal limit of the posterior law at the parameter nearest to the true law. Its covariance is the inverse of the second derivative and not the covariance of the center.
