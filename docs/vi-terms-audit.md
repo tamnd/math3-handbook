@@ -6896,6 +6896,8 @@ Words that need a choice:
 | good polydisc; order of a germ; monodromy | đa đĩa tốt; cấp của mầm; đơn đạo |
 | convex polygonal line; truncated series; initial part | đường gấp khúc lồi; chuỗi cắt cụt; phần đầu |
 | spherical shell; compact support; gluing of two solutions | vỏ cầu; giá compact; dán hai nghiệm |
+| exhaustion function (of a domain); weakly pseudoconvex point; worm domain | hàm vét cạn; điểm giả lồi yếu; miền hình con sâu |
+| continuous family of discs; signed distance to the boundary | họ liên tục các đĩa; khoảng cách có dấu đến biên |
 
 Terms that the plan homes, by chapter:
 

@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-plsh-separate.py in Vietnamese.
+'(a)~$f$ bounded on a thin set': '(a)~tập hẹp, $f$ bị chặn'
+'(b)~$f$ bounded on a wide set': '(b)~tập rộng, $f$ bị chặn'
+alt:
+  n15-plsh-separate: "Hai bản của một hình vuông có tâm 0. Bên trái: một dải rộng có chiều cao bằng cả hình vuông được tô nhạt. Một dải hẹp tối màu, cũng cao bằng cả hình vuông, đứng ở giữa dải rộng, quanh điểm p, hơi lệch sang bên phải 0. Bên phải: một hình chữ nhật có chiều cao bằng nửa hình vuông, có tâm p, được tô màu. Một hình vuông nhỏ tối màu quanh điểm 0 nằm trong hình chữ nhật này."

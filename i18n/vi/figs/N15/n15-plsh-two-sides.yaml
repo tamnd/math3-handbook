@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-plsh-two-sides.py in Vietnamese.
+'(a)~inside the sphere': '(a)~phía trong mặt cầu'
+'(b)~outside the sphere': '(b)~phía ngoài mặt cầu'
+alt:
+  n15-plsh-two-sides: "Hai hình ở gần điểm (1, 0), với Re z hướng sang phải và Re w hướng lên trên. Một cung của đường tròn đơn vị đi qua điểm này, và đường thẳng đứng z = 1 tiếp xúc với cung tại đó. Bên trái: miền ở bên trái cung được tô màu. Bên phải: miền ở bên phải cung được tô màu, và ba đoạn thẳng đứng ngắn nằm trong miền này, ở bên phải đường thẳng."
