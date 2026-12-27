@@ -1,0 +1,3 @@
+# The alt text of figs/F13/f13-onot-walk.py in Vietnamese.
+alt:
+  f13-onot-walk: "Bảy hàng, mỗi hàng sáu mã, đọc từ trái sang phải và từ trên xuống dưới. Số bước trước mỗi hàng đứng ở bên trái hàng đó: 0, 6, 12 và cứ thế đến 36. Đường đi bắt đầu bằng omega lũy thừa omega, omega lập phương và omega bình phương nhân 3, tới omega bình phương + 1 sau 27 bước và tới omega bình phương sau 28 bước, và kết thúc bằng omega, 3, 2, 1, 0. Các mã omega, 2, 1 và 0 có khung đậm."

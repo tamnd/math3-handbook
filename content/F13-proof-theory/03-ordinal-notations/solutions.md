@@ -64,7 +64,7 @@ title: Solutions
 
 ::: answer chk:onot-computing
 
-1. There are five calls. The first call asks for the comparison of the first exponents, $2$ and $2$. This call compares $0$ with $0$ two times. Then the first call compares the second exponents $0$ and $1$. This call decides by the lengths, and the result is $-1$.
+1. There are five calls. The first call asks for the comparison of the first exponents, $2$ and $2$. This second call compares $0$ with $0$ two times. Then the first call compares the second exponents $0$ and $1$. This last call decides by the lengths, and the result is $-1$.
 2. The two sums need it, and also the product, which uses the ordinary sum. The norm and the step do not need it.
 3. The exponents of $\omega + 2$ are $1, 0, 0$. The first one gives $\omega^{1 + 1} = \omega^2$, and each of the others adds $\omega + 1$. So the result is $\omega^2 + (\omega + 1) + (\omega + 1) = \omega^2 + \omega \cdot 2 + 1$.
 :::
@@ -85,9 +85,9 @@ $\alpha \oplus \beta = \omega^{\omega + 1} \cdot 3 + \omega^3 + \omega^2 \cdot 2
 :::
 
 ::: solution exr:onot-tower-norm
-$N(\omega^{\omega^\omega}) = 4$ and $N(\omega^2) = 3$, so the norm is 7. The tree has a root with two branches. The first one is a path with four vertices. The second one is a vertex with two leaves above it. The largest code of norm 7 is the tower of seven signs $\omega$, and the smallest is the number $7$.
+$N(\omega^{\omega^\omega}) = 4$ and $N(\omega^2) = 3$, so the norm is 7. The tree has a root with two branches. The first one is a path with four vertices. The second one is a vertex with two leaves above it. The largest code of norm 7 is the tower of seven signs $\omega$, written without short forms, and the smallest is the number $7$.
 
-Here is the reason for the general claim, by induction on $n$. A code of norm $n$ has exponents of norm at most $n - 1$. By the hypothesis the first one is at most the tower of $n - 1$ signs, since smaller towers are smaller. If it is equal to this tower, there is no other term. The number $n$ is the smallest code, since each other code of norm $n$ is infinite or a number, and the only number of norm $n$ is $n$.
+Here is the reason for the general claim, by induction on $n$. A code of norm $n$ has exponents of norm at most $n - 1$. By the hypothesis the first one is at most the tower of $n - 1$ signs, since smaller towers are smaller. If it is equal to this tower, there is no other term. The number $n$ is the smallest code, since the only number of norm $n$ is $n$, and each other code of norm $n$ is infinite.
 :::
 
 ::: solution exr:onot-sum-below
@@ -208,7 +208,7 @@ end Expr
 4. In this part all signs are operations on ordinals. For $\xi \ge 1$ we have $1 + \xi^- = \xi$. Also $2^\omega$ is the supremum of all $2^n$ with $n < \omega$, so $2^\omega = \omega$. By @prop:oar-exp-laws
 $$ 2^{\omega^\xi} = 2^{\omega^{1 + \xi^-}} = 2^{\omega \cdot \omega^{\xi^-}} = (2^\omega)^{\omega^{\xi^-}} = \omega^{\omega^{\xi^-}} . $$
 A power with a sum in the exponent is the product of the powers. So $2^{o(\alpha)}$ is the product of $\omega^{\omega^{\alpha_1^-}}, \dots, \omega^{\omega^{\alpha_k^-}}$ and $2^n$. This is $\omega^{\alpha'} \cdot 2^n$.
-5. The function that takes the number of $\alpha$ to the number of $2^\alpha$ is primitive recursive, by the recursions of @prop:onot-arithmetization and the function $2^n$ on numbers. $\mathsf{PRA}$ proves parts 2 and 3 for all codes. The proofs above are inductions on lists, with counts and first entries. Part 4 speaks about ordinals. $\mathsf{PRA}$ cannot say it, and Chapter 4 does not need it there.
+5. The function that takes the number of $\alpha$ to the number of $2^\alpha$ is primitive recursive, by the recursions of @prop:onot-arithmetization and the function $2^n$ on numbers. $\mathsf{PRA}$ proves parts 2 and 3 for all codes. The proofs above are inductions on lists, with counts and first entries. Part 4 speaks about ordinals. $\mathsf{PRA}$ cannot say it, and Chapter 4 does not need it inside $\mathsf{PRA}$.
 :::
 
 ::: solution exr:onot-no-next
@@ -220,7 +220,7 @@ Let $\pi$ be the pairing of @eq:rgm-pairing. Each odd number is $2s + 1$ with $s
 - the key of $2 \pi(e, t) + 1$ is $(e, 1)$ if $P_e$ halts on the input $e$ after exactly $t$ steps;
 - the key of $2s + 1$ is $(s, 2)$ in all other cases.
 
-The keys are computable, since one can run $P_e$ for $t$ steps. Two numbers never have the same key: a program halts after at most one number $t$ of steps. Let $x \sqsubset y$ if the key of $x$ comes before the key of $y$, first by the first entry and then by the second one. This is a computable linear order. For each $e$ there are at least one and at most three keys with the first entry $e$. So there are infinitely many numbers, and each has only finitely many smaller ones. The type is $\omega$.
+The keys are computable, since one can run $P_e$ for $t$ steps. Two numbers never have the same key: a program halts after at most one number $t$ of steps. Let $x \sqsubset y$ if the key of $x$ comes before the key of $y$, first by the first entry and then by the second one. This is a computable linear order. For each $e$ there are at least one and at most three keys with the first entry $e$. So the order has infinitely many members, and before each member there are only finitely many. The type is $\omega$.
 
 Suppose that a program finds the next member. Let $e$ be given. The program computes the member $y$ after $2e$, and we compute the key of $y$. If $P_e$ halts on $e$, some number has the key $(e, 1)$, and it is $y$. If not, the key of $y$ is not $(e, 1)$. So we could decide the set $K$, and this contradicts @thm:halt-halting.
 :::

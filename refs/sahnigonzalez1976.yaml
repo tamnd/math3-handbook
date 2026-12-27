@@ -1,0 +1,12 @@
+key: sahnigonzalez1976
+type: article
+authors: [Sartaj Sahni, Teofilo Gonzalez]
+title: "P-Complete Approximation Problems"
+journal: Journal of the ACM
+volume: 23
+number: 3
+year: 1976
+pages: 555-565
+doi: 10.1145/321958.321975
+open: false
+note: "Shows for problems such as the travelling salesman problem that finding an approximate solution is as hard as the exact problem, up to polynomial time."

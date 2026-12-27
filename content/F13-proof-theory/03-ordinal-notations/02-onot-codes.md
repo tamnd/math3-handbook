@@ -8,7 +8,7 @@ The ordinal $\omega^\omega + \omega \cdot 2$ is an infinite set. Its name is a s
 
 In a normal form we write each term as often as it occurs, so $\omega \cdot 3$ becomes $\omega + \omega + \omega$. Then a name has only one kind of part, its exponents.
 
-::: definition def:onot-code (Codes below $\varepsilon_0$)
+::: definition def:onot-code (Codes below $\varepsilon_0$) {lean="none: planned in math3-lean with an own type of codes"}
 
 1. An *expression* is a finite sum
 $$ \omega^{a_1} + \omega^{a_2} + \dots + \omega^{a_k} $$
@@ -91,7 +91,7 @@ The proof used that the exponents of a code do not go up. This condition is need
 ::: pitfall pit:onot-falling (All expressions)
 The order of @def:onot-code compares all expressions, also those that are no codes. On all expressions it is still a linear order, but it is no well-order:
 $$ \omega > 1 + \omega > 1 + 1 + \omega > 1 + 1 + 1 + \omega > \dots $$
-Compare the first two. The first exponent of $\omega$ is $1$, and the first exponent of $1 + \omega$ is $0$. The next ones agree at the first place and differ in the same way at the second. The values of all these expressions are $\omega$. So a program that works with codes must check that its input is a code.
+Compare the first two. The first exponent of $\omega$ is $1$, and the first exponent of $1 + \omega$ is $0$. The second and the third agree at the first place and differ in the same way at the second. The values of all these expressions are $\omega$. So a program that works with codes must check that its input is a code.
 :::
 
 ## Two readings of one name

@@ -8,7 +8,7 @@ Gentzen's sequents have two sides, and his calculus has a rule on the left and a
 
 As in F2, a formula is built over a first-order language, and equality is a logical sign. Variables bound by a quantifier have no names of their own: in this chapter two formulas that differ only in the names of their bound variables are the same formula. So $A[t/x]$ always makes sense. If a variable of $t$ would get bound, we first change the bound name in $A$.
 
-::: definition def:focl-negation-normal-form (Negation normal form)
+::: definition def:focl-negation-normal-form (Negation normal form) {lean="none: Mathlib has no negation normal form for first-order formulas"}
 A *literal* is $\top$, $\bot$, an atom $P(\vec t\,)$ or $t = u$, or one of $\neg P(\vec t\,)$ and $t \neq u$. The formulas in **negation normal form** are built from the literals with $\wedge$, $\vee$, $\forall$ and $\exists$. The *negation* $\neg A$ of such a formula is defined by
 $$ \begin{aligned} & \neg \top = \bot, \quad \neg \bot = \top, \quad \neg\neg P(\vec t\,) = P(\vec t\,), \quad \neg (t \neq u) = (t = u), \\ & \neg (A \wedge B) = \neg A \vee \neg B, \quad \neg (A \vee B) = \neg A \wedge \neg B, \quad \neg \forall x \, A = \exists x \, \neg A, \quad \neg \exists x \, A = \forall x \, \neg A. \end{aligned} $$
 The *rank* $\operatorname{rk}(A)$ is $0$ for a literal, $\max(\operatorname{rk}(A), \operatorname{rk}(B)) + 1$ for $A \wedge B$ and $A \vee B$, and $\operatorname{rk}(A) + 1$ for $\forall x \, A$ and $\exists x \, A$.
@@ -20,7 +20,7 @@ A formula $\varphi$ of F2, where $\neg \varphi$ stands for $\varphi \to \bot$, h
 
 ## The six rules
 
-::: definition def:focl-calculus (One-sided sequent calculus)
+::: definition def:focl-calculus (One-sided sequent calculus) {lean="none: planned in math3-lean for a calculus as an inductive type"}
 A *sequent* is a finite set $\Gamma$ of formulas in negation normal form. We write $\Gamma, A$ for $\Gamma \cup \{A\}$; the formula $A$ may be in $\Gamma$ already. The **one-sided sequent calculus** has these rules.
 
 1. *Axiom.* $\Gamma$ is an axiom if the literals of $\Gamma$ are valid together: in each structure and for each assignment, one of them is true.
@@ -86,7 +86,7 @@ For (b), take a structure and an assignment. One of $L$ and $\neg L$ is false, s
 
 ## Height and cut rank
 
-::: definition def:focl-height (Height and cut rank)
+::: definition def:focl-height (Height and cut rank) {lean="none: planned in math3-lean for a calculus as an inductive type"}
 The *height* of a derivation is $0$ if it is an axiom, and otherwise $1$ more than the largest height of the derivations of the premises. We write
 $$ \vdash^{a}_{\rho} \Gamma $$
 if $\Gamma$ has a derivation of height at most $a$ in which each cut formula has a rank less than $\rho$. The least such $\rho$ for a given derivation is its **cut rank**.

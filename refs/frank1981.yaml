@@ -1,0 +1,12 @@
+key: frank1981
+type: article
+authors: [András Frank]
+title: A weighted matroid intersection algorithm
+journal: Journal of Algorithms
+volume: 2
+number: 4
+year: 1981
+pages: 328-336
+doi: 10.1016/0196-6774(81)90032-8
+open: false
+note: The algorithm with a split of the weights.

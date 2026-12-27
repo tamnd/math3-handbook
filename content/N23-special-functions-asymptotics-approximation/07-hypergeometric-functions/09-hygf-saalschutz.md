@@ -52,7 +52,7 @@ The substitutions $z \to 1 - z$ and $z \to \frac1z$ generate a group of six frac
 | $\frac1z$ | @eq:hygf-connection-infinity | $a - b \notin \mathbb{Z}$ |
 | $\frac{1}{1 - z}$ | @eq:hygf-connection-pfaff | $a - b \notin \mathbb{Z}$ |
 
-The speed of a series depends on the absolute value of its argument. So we take the argument with the least one. @fig:hygf-arguments shows the regions. Is one of the six always less than 1? If not, then $|z| \ge 1$ and $|\frac1z| \ge 1$, so $|z| = 1$. In the same way $|1 - z| = 1$. This leaves the two points $e^{\pm i \pi/3}$. There each of the six arguments is $e^{i\pi/3}$ or $e^{-i\pi/3}$, and near these points all six series are slow.
+The speed of a series depends on the absolute value of its argument. So we take the argument with the least one. @fig:hygf-arguments shows the regions. Is this least value always less than 1? If not, then $|z| \ge 1$ and $|\frac1z| \ge 1$, so $|z| = 1$. In the same way $|1 - z| = 1$. This leaves the two points $e^{\pm i \pi/3}$. There each of the six arguments is $e^{i\pi/3}$ or $e^{-i\pi/3}$, and near these points all six series are slow.
 
 ::: figure fig:hygf-arguments {fig=n23-hygf-arguments width=0.85}
 The regions of the plane in which each of the six arguments has the least absolute value. The borders are the circles $|z| = 1$ and $|z - 1| = 1$ and the line $\operatorname{Re} z = \frac12$. All six regions meet at the points $e^{i \pi/3}$ and $e^{-i\pi/3}$ (dots).

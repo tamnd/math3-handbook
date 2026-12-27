@@ -31,11 +31,11 @@ MARK, SIDE = decide(A, B)
 assert (MARK, SIDE) == ((1, 2), 0)      # the third 1 of the exponent 3
 
 HI = 1.95
-ALT = ("Two trees with the root at the bottom. Left: the tree of omega to the omega squared + 1, plus omega cubed. Its "
-       "second branch is a vertex with three leaves, and the third leaf has a ring and the words: no partner. Right: the"
-       " tree of omega to the omega squared + 1, plus five times omega squared. Its first branch is the same as on the "
-       "left, and each of the five other branches is a vertex with two leaves. A sign between the codes says that the "
-       "left one is larger.")
+ALT = ("Two trees with the root at the bottom. Left: the tree of omega to the power (omega squared + 1), "
+       "plus omega cubed. Its second branch is a vertex with three leaves, and the third leaf has a ring and"
+       " the words: no partner. Right: the tree of omega to the power (omega squared + 1), plus (omega "
+       "squared) times 5. Its first branch is the same as on the left, and each of the five other branches "
+       "is a vertex with two leaves. A sign between the codes says that the left one is larger.")
 
 
 @figure("f13-onot-compare", size=(FULL, HI), alt=ALT)

@@ -6,7 +6,7 @@ There are infinitely many codes below $\omega$, and infinitely many between $\om
 
 ## The norm
 
-::: definition def:onot-norm (Norm of a code)
+::: definition def:onot-norm (Norm of a code) {lean="none: planned in math3-lean with an own type of codes"}
 The **norm of an ordinal notation** $\alpha$ is the number $N(\alpha)$ of signs $\omega$ in $\alpha$, when $\alpha$ is written without short forms:
 $$ N(0) = 0, \qquad N(\omega^{\alpha_1} + \dots + \omega^{\alpha_k}) = k + N(\alpha_1) + \dots + N(\alpha_k) . $$ {#eq:onot-norm}
 :::
@@ -47,7 +47,7 @@ D2 counts rooted trees in another way, by an equation for their generating funct
 ::: example ex:onot-nine-codes (The nine codes of norm 4)
 In increasing order they are
 $$ 4, \quad \omega + 2, \quad \omega \cdot 2, \quad \omega^2 + 1, \quad \omega^3, \quad \omega^\omega + 1, \quad \omega^{\omega + 1}, \quad \omega^{\omega^2}, \quad \omega^{\omega^\omega} . $$
-@fig:onot-trees shows their trees. The smallest code of norm $n$ is the number $n$, a root with $n$ branches. The largest is a tower of $n$ signs $\omega$, a path.
+@fig:onot-trees shows their trees. The smallest code of norm $n$ is the number $n$, a root with $n$ branches. Written without short forms, the largest is a tower of $n$ signs $\omega$, a path.
 :::
 
 ::: figure fig:onot-trees {fig=f13-onot-trees width=1.0}

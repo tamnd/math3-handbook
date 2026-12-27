@@ -1,0 +1,12 @@
+key: lovasz1980
+type: article
+authors: [L. Lovász]
+title: Matroid matching and some applications
+journal: Journal of Combinatorial Theory, Series B
+volume: 28
+number: 2
+year: 1980
+pages: 208-236
+doi: 10.1016/0095-8956(80)90066-0
+open: false
+note: The matching problem for matroids, which contains matchings in graphs and the intersection of two matroids.
