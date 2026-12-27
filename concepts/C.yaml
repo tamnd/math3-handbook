@@ -6996,7 +6996,7 @@
     vi: tìm kiếm A*
   forms:
     en: [A* algorithm]
-    vi: [thuật toán A*]
+    vi: [thuật toán A*, tìm kiếm A sao]
   home: C7/03-paths-trees/02-spst-potentials
   prerequisites: [feasible-potential, shortest-path-weight]
   mathlib: none
