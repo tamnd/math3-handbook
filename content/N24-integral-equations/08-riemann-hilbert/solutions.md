@@ -229,5 +229,124 @@ The logarithm is $h(t) = \log(2r) - \log(1 - rt) - \log \big( 1 - \frac rt \big)
 :::
 
 ::: solution exr:rhpr-lean
-LEANPLACEHOLDER
+Part 1: by Cauchy's estimate on the circle $|z| = r$ the Taylor coefficient with the number $k$ is at most $C(1 + r)^n r^{-k}$. This tends to 0 for $r \to \infty$ if $k > n$. So the Taylor series is a polynomial of degree at most $n$.
+
+Part 2: the functions $f(z)$ and $z^n g(\frac1z)$ are holomorphic for $z \ne 0$ and agree on the circle. By the identity theorem they agree for all $z \ne 0$. For $|z| \ge 1$ the function $g(\frac1z)$ is bounded, so $|f(z)| \le N|z|^n$ there, and part 1 applies.
+
+Part 3: by part 2 with $n = 0$ the function $z^n f(z)$ is constant. Its value at 0 is 0.
+
+```lean
+import Mathlib.Analysis.Complex.Liouville
+import Mathlib.Analysis.Complex.TaylorSeries
+import Mathlib.Analysis.Complex.CauchyIntegral
+import Mathlib.Analysis.Analytic.Uniqueness
+import Mathlib.Analysis.Normed.Module.Connected
+import Mathlib.Algebra.Polynomial.BigOperators
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+
+open Complex Polynomial Filter Topology
+
+/-- Part 1. -/
+theorem poly_of_growth {f : ℂ → ℂ} (hf : Differentiable ℂ f) {A : ℝ} {n : ℕ}
+    (h : ∀ z, ‖f z‖ ≤ A * (1 + ‖z‖) ^ n) :
+    ∃ p : ℂ[X], p.natDegree ≤ n ∧ ∀ z, f z = p.eval z := by
+  have hd (m : ℕ) : iteratedDeriv (n + (m + 1)) f 0 = 0 := by
+    set c : ℝ := ((n + (m + 1)).factorial : ℝ)
+    have hb (r : ℝ) (hr : 0 < r) :
+        ‖iteratedDeriv (n + (m + 1)) f 0‖ ≤
+          c * (A * (1 + r) ^ n) / r ^ (n + (m + 1)) :=
+      norm_iteratedDeriv_le_of_forall_mem_sphere_norm_le _ hr hf.diffContOnCl
+        fun z hz => by simpa [mem_sphere_zero_iff_norm.1 hz] using h z
+    have hr (r : ℝ) (hr : 0 < r) : c * (A * (1 + r) ^ n) / r ^ (n + (m + 1)) =
+        c * A * (r⁻¹ + 1) ^ n * r⁻¹ ^ (m + 1) := by
+      have : r⁻¹ + 1 = (1 + r) * r⁻¹ := by field_simp
+      rw [this, mul_pow, pow_add r, inv_pow, inv_pow, div_eq_mul_inv, mul_inv]
+      ring
+    have hi := tendsto_inv_atTop_zero (𝕜 := ℝ)
+    have hl : Tendsto (fun r : ℝ => c * A * (r⁻¹ + 1) ^ n * r⁻¹ ^ (m + 1))
+        atTop (𝓝 0) := by
+      simpa using (((hi.add_const 1).pow n).const_mul (c * A)).mul (hi.pow (m + 1))
+    refine norm_le_zero_iff.1 (ge_of_tendsto hl ?_)
+    filter_upwards [eventually_gt_atTop 0] with r h0
+    exact (hb r h0).trans_eq (hr r h0)
+  refine ⟨∑ k ∈ Finset.range (n + 1),
+    Polynomial.C ((k.factorial : ℂ)⁻¹ * iteratedDeriv k f 0) * X ^ k, ?_, fun z => ?_⟩
+  · refine natDegree_sum_le_of_forall_le _ _ fun k hk => ?_
+    exact (natDegree_C_mul_X_pow_le _ _).trans (by simpa [Nat.lt_succ_iff] using hk)
+  · rw [← taylorSeries_eq_of_entire' (c := 0) z hf, eval_finsetSum,
+      tsum_eq_sum (s := Finset.range (n + 1))]
+    · exact Finset.sum_congr rfl fun k _ => by simp
+    · intro k hk
+      obtain ⟨m, rfl⟩ := Nat.exists_eq_add_of_le (not_lt.1 (mt Finset.mem_range.2 hk))
+      rw [add_assoc, add_comm 1 m, hd m]
+      simp
+
+/-- Two holomorphic functions off 0 that agree on the unit circle are equal. -/
+theorem eq_of_circle {F H : ℂ → ℂ} (hF : DifferentiableOn ℂ F {0}ᶜ)
+    (hH : DifferentiableOn ℂ H {0}ᶜ) (h : ∀ t : ℂ, ‖t‖ = 1 → F t = H t) :
+    ∀ z, z ≠ 0 → F z = H z := by
+  have ho : IsOpen ({0}ᶜ : Set ℂ) := isOpen_compl_singleton
+  have hc : IsPreconnected ({0}ᶜ : Set ℂ) :=
+    (isConnected_compl_singleton_of_one_lt_rank
+      (rank_real_complex ▸ Cardinal.one_lt_two) 0).isPreconnected
+  have hd : HasDerivAt (fun s : ℝ => cexp (s * I)) I 0 := by
+    simpa using ((hasDerivAt_id (0 : ℝ)).ofReal_comp.mul_const I).cexp
+  have ht : Tendsto (fun s : ℝ => cexp (s * I)) (𝓝[≠] 0) (𝓝[≠] 1) := by
+    simpa using hd.tendsto_nhdsNE I_ne_zero
+  have hf : ∃ᶠ t in 𝓝[≠] (1 : ℂ), F t = H t :=
+    ht.frequently
+      (Eventually.of_forall fun s : ℝ => h _ (norm_exp_ofReal_mul_I s)).frequently
+  intro z hz
+  exact (hF.analyticOnNhd ho).eqOn_of_preconnected_of_frequently_eq
+    (hH.analyticOnNhd ho) hc (by simp) hf hz
+
+theorem differentiableOn_pow_mul_inv {g : ℂ → ℂ} (hg : Differentiable ℂ g)
+    (n : ℕ) :
+    DifferentiableOn ℂ (fun z => z ^ n * g z⁻¹) {0}ᶜ :=
+  (differentiable_id.pow n).differentiableOn.mul
+    (hg.comp_differentiableOn (differentiableOn_id.inv fun _ hz => hz))
+
+/-- Part 2. -/
+theorem poly_of_circle {f g : ℂ → ℂ} (hf : Differentiable ℂ f)
+    (hg : Differentiable ℂ g) {n : ℕ}
+    (h : ∀ t : ℂ, ‖t‖ = 1 → f t = t ^ n * g t⁻¹) :
+    ∃ p : ℂ[X], p.natDegree ≤ n ∧ ∀ z, f z = p.eval z := by
+  have hfg := eq_of_circle hf.differentiableOn (differentiableOn_pow_mul_inv hg n) h
+  obtain ⟨M, hM⟩ := (isCompact_closedBall (0 : ℂ) 1).exists_bound_of_continuousOn
+    hf.continuous.continuousOn
+  obtain ⟨N, hN⟩ := (isCompact_closedBall (0 : ℂ) 1).exists_bound_of_continuousOn
+    hg.continuous.continuousOn
+  have hM0 : 0 ≤ M := (norm_nonneg _).trans (hM 0 (by simp))
+  have hN0 : 0 ≤ N := (norm_nonneg _).trans (hN 0 (by simp))
+  refine poly_of_growth hf (A := M + N) fun z => ?_
+  have hp : 1 ≤ (1 + ‖z‖) ^ n := one_le_pow₀ (by linarith [norm_nonneg z])
+  rcases le_total ‖z‖ 1 with hz | hz
+  · calc ‖f z‖ ≤ M := hM z (by simpa using hz)
+      _ ≤ (M + N) * 1 := by linarith
+      _ ≤ _ := by gcongr
+  · have hz0 : z ≠ 0 := norm_pos_iff.1 (by linarith)
+    rw [hfg z hz0, norm_mul, norm_pow, mul_comm]
+    gcongr
+    · exact (hN _ (by simpa using inv_le_one_of_one_le₀ hz)).trans (by linarith)
+    · linarith
+
+/-- Part 3. -/
+theorem zero_of_circle {f g : ℂ → ℂ} (hf : Differentiable ℂ f)
+    (hg : Differentiable ℂ g) {n : ℕ}
+    (hn : n ≠ 0) (h : ∀ t : ℂ, ‖t‖ = 1 → t ^ n * f t = g t⁻¹) : ∀ z, f z = 0 := by
+  obtain ⟨p, hp, hpe⟩ := poly_of_circle (n := 0) ((differentiable_id.pow n).mul hf) hg
+    (by simpa using h)
+  obtain ⟨c, rfl⟩ := natDegree_eq_zero.1 (Nat.le_zero.1 hp)
+  have hc : c = 0 := by simpa [hn] using (hpe 0).symm
+  have h0 (z : ℂ) (hz : z ≠ 0) : f z = 0 := by simpa [hc, hz, hn] using hpe z
+  have : f = fun _ => 0 := hf.continuous.ext_on (dense_compl_singleton 0) continuous_const h0
+  exact fun z => congrFun this z
+```
+
+*On paper.* Let $\Phi$ be a solution for $G(t) = t^\kappa$ that is bounded at $\infty$. Here $X = 1$ inside the circle and $X = z^{-\kappa}$ outside. Let $f = \Phi$ inside and $f = z^\kappa \Phi$ outside. The limits on the circle agree, since $\Phi^+ = t^\kappa \Phi^-$. By @lem:plem-glue $f$ is entire. Let $g(w) = \Phi(\frac1w)$ for $0 < |w| < 1$ and $g(w) = w^\kappa \Phi(\frac1w)$ for $|w| > 1$. These limits also agree on the circle. The point $w = 0$ is a removable singularity, because $\Phi$ is bounded at $\infty$. So $g$ is entire. On the circle $f(t) = \Phi^+(t)$ and $g(\frac1t) = \Phi^-(t)$, and the equation of the problem is $f(t) = t^\kappa g(\frac1t)$.
+
+- For $\kappa = n \ge 0$ part 2 says that $f$ is a polynomial of degree at most $n$. Conversely, each such polynomial gives the solution $\Phi = Xf$. So the dimension is $n + 1 = \kappa + 1$.
+- For $\kappa = -n < 0$ the equation is $t^n f(t) = g(\frac1t)$. Part 3 says $f = 0$, and then $\Phi = 0$. So the dimension is 0.
+
+This is the count in part 2 of @thm:rhpr-homogeneous.
 :::
