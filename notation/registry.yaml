@@ -2440,6 +2440,8 @@ symbols:
         meaning: 'the group of the cochains of degree n, the functions from G^n to A, as C^n(G, A)'
       - scope: P6
         meaning: 'the class of the functions with k continuous derivatives, as C^k, and C^{1,2} for the functions of (t, x) with one continuous derivative in t and two in x'
+      - scope: P6/06-martingale-problem
+        meaning: 'the space C([0, \infty), \mathbb{R}^d) of continuous paths, as C^d; the classes of functions are written with their domain, as C^2(\mathbb{R}^d)'
   # N1 Calculus, Chapter 10
   - latex: 'L(.)'
     meaning: the lower sum L(f, P) of a bounded function f for a partition P; with f only, the lower integral L(f), the supremum of the lower sums
@@ -6546,6 +6548,8 @@ symbols:
         meaning: the irreducible character of a Frobenius group made from a character psi of the complement, as \theta_\psi
       - scope: T5/07-ramification-groups
         meaning: the homomorphism of G_i/G_{i+1} given by sigma -> sigma(Pi)/Pi, as \theta_i
+      - scope: P6/06-martingale-problem
+        meaning: 'the path t -> X_{\tau + t} after a stopping time tau, as \theta_\tau X; for a Brownian path the increments w(t + .) - w(t), as \theta_t w'
   # C3 Numerical Linear Algebra, Chapter 4
   - latex: '\beta'
     meaning: the number 2/(v^T v) stored with a Householder vector v
@@ -12271,6 +12275,9 @@ symbols:
     meaning: the Young permutation module of S_n on the tabloids of shape lambda, as M^lambda
     concept: young-permutation-module
     volume: A8
+    local:
+      - scope: P6/06-martingale-problem
+        meaning: 'the process f(X_t) - f(X_0) - \int_0^t \mathcal{L} f(X_s) ds of the martingale problem for a test function f, as M^f_t'
   - latex: '\xi^{.}'
     meaning: the character of the Young permutation module M^lambda, the number of fixed tabloids, as xi^lambda
     concept: young-permutation-module
