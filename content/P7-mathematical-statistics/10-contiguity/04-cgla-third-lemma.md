@@ -6,7 +6,7 @@ We know the limit law of a statistic under $P_n$. What is its limit law under $Q
 
 ## The general formula
 
-For two fixed laws with $Q$ absolutely continuous with respect to $P$ the answer is @eq:cgla-split: $Q(X \in B) = E_P [ \mathbf{1}_B(X) \frac{dQ}{dP} ]$. So we need the joint law of $X$ and the ratio. **Le Cam's third lemma** says that the same formula holds in the limit.
+For two fixed laws with $Q(p = 0) = 0$ the answer is @eq:cgla-split: $Q(X \in B) = E_P [ \mathbf{1}_B(X) \frac{dQ}{dP} ]$. **Le Cam's third lemma** says that the same formula holds in the limit.
 
 ::: theorem thm:cgla-third-lemma (Le Cam's third lemma) {lean="none: not in Mathlib"}
 Let $Q_n$ be contiguous to $P_n$. Let $X_n$ be statistics with values in $\mathbb{R}^m$, and let $(X_n, \frac{dQ_n}{dP_n}) \Rightarrow (X, V)$ under $P_n$. Then
@@ -26,7 +26,7 @@ $$ E_{P_n} \big[ L_n \, \mathbf{1} \{ L_n > K \} \big] \le Q_n(L_n > K) < \varep
 where we give $L_n$ the value $0$ on $\{p_n = 0\}$. The finitely many other $L_n$ are integrable, and $\lvert f(X_n) L_n \rvert \le C L_n$. By @prop:wconv-ui-means $E_{P_n} [f(X_n) L_n] \to E[f(X) V] = \int f \, dR$.
 :::
 
-The theorem also holds along a subsequence: apply it to the laws in the subsequence. We use this in @sec:cgla-representation.
+The theorem also holds along a subsequence: apply it to the laws in the subsequence.
 
 ## The normal case
 
@@ -43,14 +43,10 @@ By @cor:cgla-log-normal the sequences are mutually contiguous. Let $(X, W)$ have
 
 If $\sigma = 0$, then $W = 0$ and $\tau = 0$, and $R$ is the law of $X$. Let $\sigma > 0$. Then
 $$ X = \mu + \frac{\tau}{\sigma^2} \big( W + \tfrac12 \sigma^2 \big) + Y , \qquad Y \sim N \Big( 0, \, \Sigma - \frac{\tau \tau^{\mathsf T}}{\sigma^2} \Big) , $$
-where $Y$ is independent of $W$, because $Y$ and $W$ are jointly normal with the covariance $0$. The weight $e^W$ has the mean $1$ and depends only on $W$. So it does not change the law of $Y$, and $Y$ and $W$ stay independent. It changes the density of $W$ from that of $N(-\frac12 \sigma^2, \sigma^2)$ to
-$$ e^w \cdot \frac{1}{\sigma \sqrt{2 \pi}} \exp \Big( - \frac{(w + \frac12 \sigma^2)^2}{2 \sigma^2} \Big) = \frac{1}{\sigma \sqrt{2 \pi}} \exp \Big( - \frac{(w - \frac12 \sigma^2)^2}{2 \sigma^2} \Big) . $$
-This is the density of $N(\frac12 \sigma^2, \sigma^2)$. So under $R$ the first part of the sum, $\mu + \frac{\tau}{\sigma^2}(W + \frac12 \sigma^2)$, has the mean $\mu + \tau$ and the covariance matrix $\tau \tau^{\mathsf T}/\sigma^2$. Together with $Y$ this is $N(\mu + \tau, \Sigma)$.
+where $Y$ is independent of $W$, because $Y$ and $W$ are jointly normal with the covariance $0$. The weight $e^W$ has the mean $1$ and depends only on $W$. So it does not change the law of $Y$, and $Y$ and $W$ stay independent. Since $w - (w + \frac12 \sigma^2)^2/(2 \sigma^2) = - (w - \frac12 \sigma^2)^2/(2 \sigma^2)$, it changes the law of $W$ to $N(\frac12 \sigma^2, \sigma^2)$. So under $R$ the first part of the sum has the mean $\mu + \tau$ and the covariance matrix $\tau \tau^{\mathsf T}/\sigma^2$. Together with $Y$ this is $N(\mu + \tau, \Sigma)$.
 :::
 
-The covariance matrix $\Sigma$ stays, and only the mean moves. The shift $\tau$ is the covariance of the statistic with the logarithm of the ratio. A statistic that is asymptotically uncorrelated with it has the same limit law under both sequences. For such a statistic the alternative cannot be seen.
-
-If we take the pair $(X_n, \ln \frac{dQ_n}{dP_n})$ as the statistic, the covariance is $(\tau, \sigma^2)$. So under $Q_n$ the logarithm converges to $N(+\frac12 \sigma^2, \sigma^2)$, and it is still jointly normal with $X_n$.
+Only the mean moves. The shift $\tau$ is the covariance of the statistic with the logarithm of the ratio. If $\tau = 0$, the statistic has the same limit law under both sequences. For the statistic $\ln \frac{dQ_n}{dP_n}$ itself the shift is $\sigma^2$, so under $Q_n$ it converges to $N(+\frac12 \sigma^2, \sigma^2)$.
 
 ::: example ex:cgla-coin-shift (The coin again)
 In @ex:cgla-coin let $X_n = Z_n$. Under $P_n$ the pair $(Z_n, \ln \frac{dQ_n}{dP_n})$ converges to $(Z, 2hZ - 2h^2)$. This law is singular, with $\Sigma = 1$, $\sigma^2 = 4h^2$ and $\tau = 2h$. So $Z_n \Rightarrow N(2h, 1)$ under $Q_n$. This is the limit law of @sec:cgla-opening, now without a new central limit theorem.
@@ -61,7 +57,7 @@ Let $P_n$ and $Q_n$ be the laws of $n$ values from $N(0, 1)$ and from $N(h/\sqrt
 $$ \Big( X_n , \, \ln \frac{dQ_n}{dP_n} \Big) = \frac{1}{\sqrt n} \sum_{i=1}^n \big( \mathbf{1} \{ X_i > 0 \} - \tfrac12 , \; h X_i \big) - \big( 0 , \tfrac12 h^2 \big) . $$
 By the central limit theorem for vectors (@thm:lind-multivariate) this converges to a normal law with $\Sigma = \frac14$, $\sigma^2 = h^2$ and
 $$ \tau = h \, E \big[ X_1 \mathbf{1} \{ X_1 > 0 \} \big] = h \, \varphi_0(0) = 0.3989 \, h . $$
-So under $Q_n$ we have $\sqrt n \, (\hat p - \frac12) \Rightarrow N(0.3989 \, h, \frac14)$. In units of the standard deviation $\frac12$ the mean is $0.7979 \, h$. The mean $\sqrt n \, \bar X$ of the data moves by $h$ and has the standard deviation $1$. So the signs keep about $80$ percent of the shift. @fig:cgla-third-lemma shows the lemma as a change of weights.
+So under $Q_n$ we have $\sqrt n \, (\hat p - \frac12) \Rightarrow N(0.3989 \, h, \frac14)$. In units of the standard deviation $\frac12$ the mean is $0.7979 \, h$, against $h$ for $\sqrt n \, \bar X$. @fig:cgla-third-lemma shows the lemma as a change of weights.
 :::
 
 ::: figure fig:cgla-third-lemma {fig=p7-cgla-third-lemma width=0.98 panels=2}
