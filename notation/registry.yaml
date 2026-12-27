@@ -540,6 +540,8 @@ symbols:
         meaning: 'the null space of an integral operator K, as N(K)'
       - scope: F13
         meaning: 'the norm of a code alpha, the number of its signs omega, as N(\alpha)'
+      - scope: F8/13-o-minimality
+        meaning: 'the number of the rational points of X with height at most T, as N(X, T)'
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -2831,6 +2833,9 @@ symbols:
         meaning: 'the functions on G in the theorem of Borel and Weil, with f(gt) = e^{-\lambda}(t)f(g) and Zf = 0 for the root vectors Z of the negative roots, as \Gamma(\lambda)'
       - scope: N23/01-gamma-and-beta
         meaning: 'the upper incomplete gamma function, the integral of e^{-t} t^{a-1} over (x, \infty), as \Gamma(a, x)'
+      - scope: F8/13-o-minimality
+        meaning: 'the graph of the function f, as \Gamma(f)'
+        concept: graph-of-function
   # D1 Discrete Mathematics, Chapter 1
   - latex: '[n]'
     meaning: the set {1, 2, ..., n} of the first n positive integers
@@ -3524,6 +3529,9 @@ symbols:
       - scope: G16/09-holomorphic-curves
         meaning: 'the energy of a map u of a Riemann surface, half the integral of |du|^2, as E(u)'
         concept: pseudoholomorphic-curve
+      - scope: F8/13-o-minimality
+        meaning: 'the Euler characteristic of the definable set X, as E(X)'
+        concept: euler-characteristic-of-definable-set
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -19755,4 +19763,14 @@ symbols:
   - latex: '\mathfrak{M}_{\mathrm{sat}}'
     meaning: 'the countable saturated model of a small complete theory, unique up to isomorphism'
     concept: small-theory
+    volume: F8
+  # F8 Model Theory, Chapter 13
+  - latex: '\mathbb{R}_{\mathrm{an}}'
+    meaning: 'the field \mathbb{R} with all restricted analytic functions'
+    volume: F8
+  - latex: '\mathbb{R}_{\mathrm{exp}}'
+    meaning: 'the field \mathbb{R} with the exponential function'
+    volume: F8
+  - latex: 'X^{\mathrm{alg}}'
+    meaning: 'the algebraic part of X, the union of all infinite connected semialgebraic subsets of X'
     volume: F8
