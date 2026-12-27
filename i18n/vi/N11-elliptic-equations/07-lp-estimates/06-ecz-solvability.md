@@ -1,7 +1,7 @@
 ---
 title: "Nghiệm trong W²ᵖ"
 source: content/N11-elliptic-equations/07-lp-estimates/06-ecz-solvability.md
-source_hash: "b0b06749"
+source_hash: "f5111cd9"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,7 @@ reviewed_by: ""
 
 ::: theorem thm:ecz-solvability (Bài toán Dirichlet trong $W^{2,p}$)
 Cho $U$ bị chặn với biên thuộc lớp $C^\infty$, và cho $1 < p < \infty$.
+
 1. Với mỗi $f \in L^p(U)$, tồn tại đúng một $u \in W^{2,p}(U) \cap W_0^{1,p}(U)$ với $-\Delta u = f$ hầu khắp nơi trong $U$. Nghiệm này thỏa mãn
 $$ \lVert u \rVert_{W^{2,p}(U)} \le C \, \lVert f \rVert_{L^p(U)} , $$ {#eq:ecz-solvability}
 trong đó $C$ chỉ phụ thuộc vào $U$ và $p$.

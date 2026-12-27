@@ -33,6 +33,7 @@ The level curves $P_\rho = \min P_\rho + d$ for $d = 0.02$, $0.08$ and $0.2$ of 
 
 ::: theorem thm:ipm-penalty-convergence (Convergence of the penalty method) {lean="none: Mathlib has no convergence results for penalty methods, and the proof of all three parts is long"}
 Let $f$ and $h$ be continuous, and let $x^*$ be a global minimizer of $f$ on the set $\{ h = 0 \}$. Let $0 < \rho_0 < \rho_1 < \dots$ with $\rho_k \to \infty$, and let $x_k$ be a global minimizer of $P_{\rho_k}$.
+
 1. The values $P_{\rho_k}(x_k)$ and $f(x_k)$ increase with $k$, they are at most $f(x^*)$, and $\lVert h(x_k) \rVert$ decreases.
 2. Every limit point of $(x_k)$ is a global minimizer of $f$ on $\{ h = 0 \}$.
 :::

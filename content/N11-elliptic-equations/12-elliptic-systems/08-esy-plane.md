@@ -6,6 +6,7 @@ title: Two dimensions, and maps into spheres
 
 ::: corollary cor:esy-plane (Systems in the plane)
 Let $n = 2$ and let $U \subset \mathbb{R}^2$ be open.
+
 1. Let $A$ be measurable on $U$ with the Legendre condition and the constants $a_0$, $a_1$, and let $u \in H^1(U; \mathbb{R}^N)$ be a weak solution of $\operatorname{div}(A \nabla u) = 0$. Then $u$ is Hölder continuous on compact subsets of $U$ with the exponent $1 - \frac2p$, where $p > 2$ is the number in @lem:esy-meyers. It depends only on $N$, $a_0$ and $a_1$.
 2. In @thm:esy-partial the singular set is empty for $n = 2$.
 :::

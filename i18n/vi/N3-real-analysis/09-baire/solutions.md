@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N3-real-analysis/09-baire/solutions.md
-source_hash: "3015b309"
+source_hash: "52d6ca82"
 translator: agent
 reviewed_by: ""
 ---
@@ -156,6 +156,7 @@ $$ |f(x + h) - f(x)| \le |f(x + h) - f(x_k + h)| + 2 \lVert f - f_k \rVert_\inft
 Dọc theo dãy con, các số hạng thứ nhất, thứ hai và thứ tư dần tới $0$, nhờ tính liên tục của $f$. Vậy $f \in R_n$ với điểm $x$.
 
 Tập $R_n$ có phần trong rỗng. Cho $f \in C[0, 1]$ và $\varepsilon > 0$. Chọn $p$, $M$ và $g = p + \varepsilon s(mt)$ như trong chứng minh của @thm:baire-nowhere-differentiable, giờ với $\varepsilon m > n + M$ và $m \ge n$. Cho $x \in [0, 1 - \tfrac1n]$, và gọi $\tfrac{i+1}{2m}$ là bội nhỏ nhất của $\tfrac{1}{2m}$ lớn hơn $x$. Đặt $h = \tfrac{i+1}{2m} - x$. Khi đó $0 < h \le \tfrac{1}{2m} \le \tfrac1n$, và $g$ tuyến tính trên $[x, x + h]$ với hệ số góc răng cưa $\pm \varepsilon m$. Vậy $|g(x + h) - g(x)| \ge (\varepsilon m - M) h > n h$, và $g \notin R_n$.
+
 2. Giả sử $f$ có đạo hàm phải hữu hạn $L$ tại $x \in [0, 1)$. Có một $\delta > 0$ với $|f(x + h) - f(x)| \le (|L| + 1) h$ khi $0 < h < \delta$. Khi $h \ge \delta$, $|f(x + h) - f(x)| \le 2 \lVert f \rVert_\infty \le (2 \lVert f \rVert_\infty/\delta) h$. Chọn một số nguyên $n$ với $n \ge |L| + 1$, $n \ge 2 \lVert f \rVert_\infty / \delta$ và $n \ge 1/(1 - x)$. Khi đó $x \le 1 - \tfrac1n$, và $f \in R_n$.
 3. Theo phần 1, mỗi $R_n$ không đâu trù mật, nên $\bigcup_n R_n$ là tập gầy, và phần bù của nó là tập phần dư. Theo phần 2, mỗi hàm nằm ngoài $\bigcup_n R_n$ không có đạo hàm phải hữu hạn tại điểm nào của $[0, 1)$. Một tập chứa một tập phần dư là tập phần dư.
 :::

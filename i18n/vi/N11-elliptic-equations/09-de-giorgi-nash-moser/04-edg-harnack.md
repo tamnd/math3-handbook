@@ -1,7 +1,7 @@
 ---
 title: "Bất đẳng thức Harnack"
 source: content/N11-elliptic-equations/09-de-giorgi-nash-moser/04-edg-harnack.md
-source_hash: "c18244ec"
+source_hash: "d66b87fb"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,7 @@ Trung bình $m_p(u, B)$ theo $p$, với các giá trị từ $1$ đến $16$ c�
 
 ::: proposition prop:edg-moser (Lũy thừa của một hàm dương)
 Cho $u \in H^1(B_R)$ với $u \ge \varepsilon$, trong đó $\varepsilon > 0$ nào đó. Các hằng số $C$ chỉ phụ thuộc vào $n$, $a_0$ và $a_1$, và phụ thuộc vào $p$ và $\bar p$ ở những chỗ có nói rõ.
+
 1. Nếu $-\operatorname{div}(A \nabla u) \le 0$ và $p > 1$, thì $\sup_{B_{R/2}} u \le C \, m_p(u, B_R)$, trong đó $C$ còn phụ thuộc vào $p$.
 2. Nếu $-\operatorname{div}(A \nabla u) \ge 0$ và $p > 0$, thì $\sup_{B_{R/2}} u^{-p} \le \frac{C}{|B_R|} \int_{B_R} u^{-p} \, dx$.
 3. Nếu $-\operatorname{div}(A \nabla u) \ge 0$ và $0 < p < \bar p < \chi$, thì $m_{\bar p}(u, B_{R/2}) \le C \, m_p(u, B_R)$, trong đó $C$ còn phụ thuộc vào $p$ và $\bar p$.

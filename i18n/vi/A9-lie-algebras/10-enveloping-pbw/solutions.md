@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A9-lie-algebras/10-enveloping-pbw/solutions.md
-source_hash: "c2a3b048"
+source_hash: "93b3de92"
 translator: agent
 reviewed_by: ""
 ---
@@ -174,6 +174,7 @@ $$ [e, c] = 2he - 2e + \tfrac12(-2eh - 2he) = 2he - 2e - (2he - 2e) = 0 . $$
 Cho $q_d$ là số các từ nguyên thủy có độ dài $d$. Ta đã chứng tỏ $n^m = \sum_{d \mid m} q_d$ với mọi $m \ge 1$. Theo @eq:pbw-witt các số $d\,\ell_d$ thỏa mãn cùng các phương trình ấy. Các phương trình này lần lượt xác định các số. Vậy $q_m = m\,\ell_m$.
 
 Nếu $w$ nguyên thủy, thì $d = m$. Vậy $m$ phép dịch vòng của nó cho các từ khác nhau, và các từ ấy cũng nguyên thủy. Vậy các từ nguyên thủy có độ dài $m$ chia thành $q_m/m = \ell_m$ lớp sai khác một phép dịch vòng.
+
 2. Với $n = 2$ mỗi lớp có một từ đại diện là: $x$, $y$ với $m = 1$; $xy$ với $m = 2$; $xxy$, $xyy$ với $m = 3$; $xxxy$, $xxyy$, $xyyy$ với $m = 4$. Từ $xyxy$ không nguyên thủy. Điều này cho $2, 1, 2, 3$. Với $n \ge 2$ từ $xy^{m-1}$ chứa chữ cái $x$ một lần, nên nó nguyên thủy, và $\ell_m > 0$. Với một số nguyên tố $q$, @eq:pbw-witt nói rằng $q\,\ell_q + \ell_1 = n^q$ với $\ell_1 = n$. Vậy $n^q - n = q\,\ell_q$ chia hết cho $q$.
 :::
 

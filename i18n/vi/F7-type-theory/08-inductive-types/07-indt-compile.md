@@ -1,7 +1,7 @@
 ---
 title: "Từ so khớp mẫu tới hàm đệ quy nguyên thủy"
 source: content/F7-type-theory/08-inductive-types/07-indt-compile.md
-source_hash: "6da30a4d"
+source_hash: "8a8a7898"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,6 +80,7 @@ Cây khả truy của 3 theo `<` trên ℕ. Mỗi nút $n$ có một nhánh tớ
 
 ::: proposition prop:indt-acc (Đệ quy theo tính khả truy)
 Cho `r : α → α → Prop` và `C : α → Sort v`.
+
 1. Nếu `Acc r x`, thì không có dãy $x = x_0, x_1, x_2, \dots$ nào với $r\,x_{i+1}\,x_i$ với mọi $i$.
 2. Cho $\mathit{wf} : \mathrm{WellFounded}\,r$ và $F : (x : \alpha) \to ((y : \alpha) \to r\,y\,x \to C\,y) \to C\,x$. Khi đó hàm $\mathit{fix}$, cho bởi `Acc.rec` với trường hợp $\lambda x\,h\,\mathit{ih}.\,F\,x\,\mathit{ih}$ áp dụng vào chứng minh $\mathit{wf}\,x$, thỏa mãn
 $$ \mathit{fix}\,x = F\,x\,(\lambda y\,\_.\,\mathit{fix}\,y) $$

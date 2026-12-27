@@ -1,7 +1,7 @@
 ---
 title: Tích vòng hoa
 source: content/A3-groups/07-products/06-sdp-wreath.md
-source_hash: "77bf3564"
+source_hash: "408653f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,7 @@ Tám ma trận hoán vị có dấu với $n = 2$, mỗi ma trận được vẽ
 
 ::: proposition prop:sdp-hyperoctahedral-order (Các phép đối xứng của hình lập phương) {lean="none: Lean chỉ chứng minh cấp 2^n n! của B_n, một bước của mệnh đề. Các phép đối xứng của hình lập phương và tích bện chưa được hình thức hóa"}
 Cho $C = [-1, 1]^n$ là hình lập phương trong $\mathbb{R}^n$.
+
 1. Một ma trận trực giao $A$ thỏa mãn $A(C) = C$ khi và chỉ khi $A \in B_n$.
 2. $B_n \cong \mathbb{Z}/2 \wr S_n$, nên $|B_n| = 2^n \, n!$.
 :::

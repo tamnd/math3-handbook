@@ -1,7 +1,7 @@
 ---
 title: Bài toán dừng
 source: content/F5-computability/06-halting-problem/04-halt-halting.md
-source_hash: "6ad7845f"
+source_hash: "26a1155d"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,7 @@ $K$ không quyết định được.
 
 ::: proof
 Giả sử $K$ quyết định được, tức là hàm đặc trưng $\chi_K$ của nó tính được (@def:rgm-decidable). Gọi $D$ là chương trình mà trên đầu vào $e$ tính $\chi_K(e)$ rồi
+
 - nếu $\chi_K(e) = 1$ thì chạy Loop, chương trình không bao giờ dừng;
 - nếu $\chi_K(e) = 0$ thì dừng với đầu ra $0$.
 

@@ -1,7 +1,7 @@
 ---
 title: Tích trực tiếp trong
 source: content/A3-groups/07-products/02-sdp-internal.md
-source_hash: "cdf24a64"
+source_hash: "357e5eb2"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,7 @@ Vậy nhìn từ bên trong, $\mathbb{Z}/6$ trông giống $H \times K \cong \ma
 
 ::: definition def:sdp-internal-direct (Tích trực tiếp trong)
 Một nhóm $G$ là **tích trực tiếp trong** của hai nhóm con $H$ và $K$ khi
+
 1. $H$ và $K$ chuẩn tắc trong $G$,
 2. $H \cap K = \{e\}$, và
 3. $HK = G$, tức là mọi phần tử của $G$ là một tích $hk$ với $h \in H$ và $k \in K$.

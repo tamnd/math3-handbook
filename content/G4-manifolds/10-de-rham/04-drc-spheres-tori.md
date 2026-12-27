@@ -12,6 +12,7 @@ Let $n \ge 1$. Then $H^k(S^n) \cong \mathbb{R}$ for $k = 0$ and $k = n$, and $H^
 
 ::: proof
 The case $n = 1$ is @prop:drc-circle. Let $n \ge 2$, and assume the result for $S^{n-1}$. Let $U = S^n \setminus \{N\}$ and $V = S^n \setminus \{S\}$, the sphere without the north and the south pole. The stereographic projections are diffeomorphisms of $U$ and $V$ onto $\mathbb{R}^n$, and they map $U \cap V$ onto $\mathbb{R}^n \setminus \{0\}$. So $U$ and $V$ have cohomology $\mathbb{R}$ in degree $0$ and $0$ above (@thm:drc-poincare-lemma), and $H^k(U \cap V) \cong H^k(S^{n-1})$ by @eq:drc-punctured.
+
 1. For $k \ge 1$, the part $H^k(U) \oplus H^k(V) \to H^k(U \cap V) \to H^{k+1}(S^n) \to H^{k+1}(U) \oplus H^{k+1}(V)$ of @eq:drc-mayer-vietoris has $0$ at both ends. So $\delta \colon H^k(S^{n-1}) \cong H^{k+1}(S^n)$. By the induction hypothesis this gives $H^n(S^n) \cong \mathbb{R}$ and $H^{k+1}(S^n) = 0$ for $1 \le k \le n - 2$.
 2. In degree $0$ the sequence is $0 \to H^0(S^n) \to \mathbb{R}^2 \to H^0(U \cap V) \to H^1(S^n) \to 0$. Here $U \cap V$ is connected and $H^0(U \cap V) \cong \mathbb{R}$. The map $\beta^*(a, b) = b - a$ is onto, so $H^1(S^n) = 0$, and $H^0(S^n) \cong \mathbb{R}$.
 3. Above degree $n$ all groups are $0$. The volume form has a positive integral, so it is not exact (@prop:stk-exact-zero), and its class spans the line $H^n(S^n)$.

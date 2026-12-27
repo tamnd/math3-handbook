@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N7-functional-analysis/09-compact-fredholm/solutions.md
-source_hash: "9ba8d2e9"
+source_hash: "841edb44"
 translator: agent
 reviewed_by: ""
 ---
@@ -157,6 +157,7 @@ Các ma trận $(k(x_i, x_j))$ có hạng không quá $2$, nên $c_n = 0$ với 
 Mỗi bước chia $h$ cho khoảng $10$ và chia sai số cho khoảng $100$. Theo Mục 9.5, giá trị Nyström tại $1$ là $1 + \frac{\lambda}{2} / (\Delta - \frac{\lambda h^2}{6})$ với $\Delta = 1 - \frac{\lambda}{3}$. Vậy sai số là
 $$ \frac{\lambda}{2} \cdot \frac{\lambda h^2 / 6}{\Delta \, (\Delta - \lambda h^2 / 6)} \approx \frac{\lambda^2 h^2}{12 \Delta^2} = C h^2 , \qquad C = \frac{3 \lambda^2}{4 (3 - \lambda)^2} . $$
 Hằng số $C$ bằng $0.1875$, $3$ và $630.75$ với ba giá trị của $\lambda$. Với $\lambda = 1$ và $n = 10$, $C h^2 = 2.315 \cdot 10^{-3}$.
+
 2. Giá trị $\lambda = 2.9$ gần giá trị ngoại lệ $3$, tại đó $I - \lambda A$ không khả nghịch, và $\Delta = \frac{1}{30}$ nhỏ. Giá trị tại $1$ phụ thuộc vào công thức cầu phương qua $1 / (\Delta - \frac{\lambda h^2}{6})$, và đạo hàm của $1 / \Delta$ theo $\Delta$ có độ lớn $1 / \Delta^2 = 900$. Vậy sai số cầu phương $\frac{\lambda h^2}{6}$ bị nhân với khoảng $900 \cdot \frac{\lambda}{2}$, so với $\frac94 \cdot \frac{\lambda}{2}$ khi $\lambda = 1$. Với $n = 10$, độ thay đổi $\frac{\lambda h^2}{6} \approx 0.006$ thậm chí không nhỏ so với $\Delta$, nên $C h^2 \approx 7.8$ đánh giá thấp sai số.
 :::
 
