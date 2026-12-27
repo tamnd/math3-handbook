@@ -2,7 +2,7 @@
 title: The theorem of Ryll-Nardzewski
 ---
 
-Cantor proved that $(\mathbb{Q}, <)$ is the only countable dense order without endpoints, up to isomorphism. This section finds the reason in the types: a complete theory has one countable model exactly when it has finitely many types in each number of variables. Then we count the types of some theories with a program.
+Cantor proved that $(\mathbb{Q}, <)$ is the only countable dense order without endpoints, up to isomorphism. The **Ryll-Nardzewski theorem** finds the reason in the types: a complete theory has one countable model exactly when it has finitely many types in each number of variables. Then we count the types of some theories with a program.
 
 ## The theorem
 

@@ -2,7 +2,7 @@
 title: The omitting types theorem
 ---
 
-Section 8.2 showed that each model of a complete theory realizes each isolated type. This section proves the converse in a countable language: a type that no formula isolates is omitted by some countable model. The proof builds the model from constants, as in the proof of the completeness theorem in F2, and it kills one possible realization of the type at each step.
+Section 8.2 showed that each model of a complete theory realizes each isolated type. The **omitting types theorem** of this section proves the converse in a countable language: a type that no formula isolates is omitted by some countable model. The proof builds the model from constants, as in the proof of the completeness theorem in F2, and it kills one possible realization of the type at each step.
 
 ## The theorem
 
@@ -43,7 +43,7 @@ The task list of the proof. The steps come in groups of three. Step $3k$ decides
 
 Each element of $\mathfrak{M}$ has a name in $C$, and so each tuple does, maybe with repeats. This is why step $3k+2$ must handle tuples with repeated constants. The equations $x_i = x_l$ in $\chi$ make sure that the realization $a$ of $\neg \sigma$ respects the repeats.
 
-With @prop:omty-isolated-realized we get a full answer for a complete theory in a countable language: a partial type of $T$ is omitted by some countable model if and only if it is not isolated over $T$. The same holds for a type $p$ over a countable set $A$ of parameters in a structure $\mathfrak{M}$ in a countable language. Apply the theorem to the complete theory $\operatorname{Th}(\mathfrak{M}_A)$ in the countable language $\mathcal{L}(A)$. A countable model of it that omits $p$ is a structure $\mathfrak{K} \equiv \mathfrak{M}$ with a partial elementary map $a \mapsto a^{\mathfrak{K}}$ from $A$ into $K$, and no tuple of $K$ realizes the image of $p$.
+With @prop:omty-isolated-realized we get a full answer for a complete theory in a countable language. A partial type of $T$ is omitted by some countable model if and only if it is not isolated over $T$. The same holds for a type $p$ over a countable set $A$ of parameters in a structure $\mathfrak{M}$ in a countable language. Apply the theorem to the complete theory $\operatorname{Th}(\mathfrak{M}_A)$ in the countable language $\mathcal{L}(A)$. A countable model of it that omits $p$ is a structure $\mathfrak{K} \equiv \mathfrak{M}$ with a partial elementary map $a \mapsto a^{\mathfrak{K}}$ from $A$ into $K$, and no tuple of $K$ realizes the image of $p$.
 
 ::: example ex:omty-arithmetic-omit (True arithmetic again)
 The type $\Sigma = \{\bar{n} < x : n \in \mathbb{N}\}$ of Section 8.1 is not isolated over true arithmetic $T$. So $T$ has a countable model that omits $\Sigma$. Each model of $T$ that omits $\Sigma$ has no nonstandard element, so it is isomorphic to $\mathfrak{N}$ by part 3 of @prop:pa-standard-initial. Here the theorem gives a model that we already knew.

@@ -87,11 +87,13 @@ So a complete theory in a countable language with countably many $n$-types for e
 *Real closed fields.* Let $\mathbb{R}_{\mathrm{alg}}$ be the ordered field of the real numbers that are algebraic over $\mathbb{Q}$. Chapter 6 shows that it is a real closure of $\mathbb{Q}$, and that $\operatorname{RCF}$ is complete. Let $K \models \operatorname{RCF}$. It contains $\mathbb{Q}$ with its order, and the elements of $K$ that are algebraic over $\mathbb{Q}$ form a real closure of $\mathbb{Q}$ by Chapter 6. Real closures are unique up to an isomorphism that keeps the order, again by Chapter 6. So $\mathbb{R}_{\mathrm{alg}}$ embeds into $K$, and the embedding is elementary, since an inclusion of real closed fields is elementary. So $\mathbb{R}_{\mathrm{alg}}$ is the prime model of $\operatorname{RCF}$.
 :::
 
+@fig:omty-prime shows the first case.
+
 ::: figure fig:omty-prime {fig=f8-omty-prime width=0.8}
 The prime model $\overline{\mathbb{Q}}$ of $\operatorname{ACF}_0$ inside three other models: the algebraic closure of $\mathbb{Q}(t)$, the field $\mathbb{C}$, and the algebraic closure of a field with two independent transcendental elements. Each arrow is an elementary embedding.
 :::
 
-@fig:omty-prime shows the first case. The embedding of a prime model need not be unique. Complex conjugation maps $\overline{\mathbb{Q}}$ onto itself and is not the identity on it, so it gives a second embedding of $\overline{\mathbb{Q}}$ into $\mathbb{C}$.
+The embedding of a prime model need not be unique. Complex conjugation maps $\overline{\mathbb{Q}}$ onto itself and is not the identity on it, so it gives a second embedding of $\overline{\mathbb{Q}}$ into $\mathbb{C}$.
 
 ::: example ex:omty-independent (Independent predicates)
 Let $\mathcal{L} = \{P_0, P_1, P_2, \dots\}$ with unary relation symbols. For disjoint finite sets $I, J \subseteq \mathbb{N}$ let $\gamma_{I, J}(x)$ be $\bigwedge_{i \in I} P_i(x) \wedge \bigwedge_{j \in J} \neg P_j(x)$. Let $T$ say, for all such $I, J$ and each $k \geq 1$, that at least $k$ elements satisfy $\gamma_{I, J}$.

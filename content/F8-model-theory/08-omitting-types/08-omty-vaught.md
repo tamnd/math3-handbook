@@ -13,7 +13,7 @@ Let $\mathcal{L}$ be a countable language, let $T$ be a set of $\mathcal{L}$-sen
 :::
 
 ::: proof
-There are $\aleph_0$ formulas, and a type is a set of formulas, so $|S_n(T)| \leq 2^{\aleph_0}$. Suppose that $S_n(T)$ is uncountable. Call a basic set $[\varphi]$ **large** if it is uncountable. Let $W$ be the union of the basic sets that are not large. There are countably many of them, so $W$ is countable by @thm:crd-union-bound.
+There are $\aleph_0$ formulas, and a type is a set of formulas, so $|S_n(T)| \leq 2^{\aleph_0}$. Suppose that $S_n(T)$ is uncountable. Call a basic set $[\varphi]$ *large* if it is uncountable. Let $W$ be the union of the basic sets that are not large. There are countably many of them, so $W$ is countable by @thm:crd-union-bound.
 
 Let $[\varphi]$ be large. Then $[\varphi] \setminus W$ contains two types $p \neq q$. Take $\psi \in p \setminus q$, so that $\neg\psi \in q$. The set $[\varphi \wedge \psi]$ contains $p \notin W$, so it is large, and $[\varphi \wedge \neg\psi] \ni q$ is large by the same argument.
 

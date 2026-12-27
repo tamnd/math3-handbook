@@ -23,7 +23,7 @@ Let $T$ be a complete $\aleph_0$-categorical theory in a countable language, $\m
 :::
 
 ::: exercise exr:omty-colors {level=2}
-Let $r \geq 1$, and let $T_r$ say that $<$ is a dense order without endpoints, that the unary relations $U_1, \dots, U_r$ split the universe into $r$ disjoint sets, and that each $U_j$ is dense: between two points there is a point of $U_j$.
+Let $r \geq 1$. Let $T_r$ say that $<$ is a dense order without endpoints and that the unary relations $U_1, \dots, U_r$ split the universe into $r$ disjoint sets. It also says that each $U_j$ is dense: between two points there is a point of $U_j$.
 
 1. Let $\mathfrak{A}, \mathfrak{B}$ be countable models. Show that each map from a finite subset of $A$ to $B$ that keeps the order and the colors extends to an isomorphism.
 2. Show that $T_r$ has a countable model. Conclude that $T_r$ is complete and $\aleph_0$-categorical.
