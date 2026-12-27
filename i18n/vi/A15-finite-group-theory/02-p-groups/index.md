@@ -21,9 +21,9 @@ Chương này trả lời bằng cấu trúc thay cho một danh sách. Mục 2.
 Học xong chương này, bạn có thể:
 
 - tính toán với các hoán tử, và dùng bổ đề ba nhóm con để chặn hoán tử của hai nhóm con;
-- tìm nhóm con Frattini của một $p$-nhóm, đếm các nhóm con tối đại của nó, và quyết định một số phần tử có sinh ra nó không;
+- tìm nhóm con Frattini của một $p$-nhóm, đếm các nhóm con tối đại của nó, và quyết định một số phần tử có sinh ra nó hay không;
 - nhận ra các nhóm nhị diện, nửa nhị diện và quaternion suy rộng từ các nhóm con cyclic, các phép đối hợp hoặc nhóm con hoán tử của chúng;
-- biến một nhóm siêu đặc biệt thành một không gian symplectic, và quyết định hai nhóm như thế có đẳng cấu không chỉ bằng một phép đếm;
+- biến một nhóm siêu đặc biệt thành một không gian symplectic, và dùng một phép đếm duy nhất để quyết định hai nhóm như thế có đẳng cấu hay không;
 - giải thích vì sao có ít nhất $p^{(2/27)n^3 - 2n^2}$ nhóm cấp $p^n$;
 - viết một nhóm con Sylow của $S_n$ thành một tích của các tích vòng hoa, và nhân trong một $p$-nhóm bằng phép gom (collection).
 

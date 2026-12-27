@@ -53,7 +53,7 @@ Cho $A, B, C$ là các nhóm con của $G$, và cho $N \trianglelefteq G$. Nếu
 Đây là **bổ đề ba nhóm con**. Ba nhóm này nhận được từ nhau bằng cách đổi chỗ vòng quanh $A$, $B$ và $C$, nên chỉ cần xét một trường hợp.
 
 ::: proof
-Giả sử hai nhóm đầu nằm trong $N$. Lấy $x \in B$, $y \in A$ và $z \in C$ trong @lem:pgrp-hall-witt. Thừa số thứ nhất là một liên hợp của một phần tử của $[A, [B, C]]$, và nhân tử thứ hai là một liên hợp của một phần tử của $[B, [C, A]]$. Cả hai nằm trong $N$. Vậy nhân tử thứ ba nằm trong $N$, và do đó $[z, [y^{-1}, x]] \in N$.
+Giả sử hai nhóm đầu nằm trong $N$. Lấy $x \in B$, $y \in A$ và $z \in C$ trong @lem:pgrp-hall-witt. Nhân tử thứ nhất là một liên hợp của một phần tử của $[A, [B, C]]$, và nhân tử thứ hai là một liên hợp của một phần tử của $[B, [C, A]]$. Cả hai nằm trong $N$. Vậy nhân tử thứ ba nằm trong $N$, và do đó $[z, [y^{-1}, x]] \in N$.
 
 Điều này nói rằng lớp của $z$ trong $G/N$ giao hoán với lớp của $[y^{-1}, x]$. Các phần tử $[y^{-1}, x]$ với $y \in A$ và $x \in B$ sinh ra $[A, B]$. Vậy lớp của $z$ giao hoán với lớp của mọi phần tử của $[A, B]$, và $[C, [A, B]] \le N$.
 :::

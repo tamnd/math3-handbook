@@ -20,9 +20,9 @@ Trong một tích tâm, nhóm $H \cap K$ nằm trong tâm. Trong $H \circ K$, ha
 Một $p$-nhóm $P$ là một **nhóm siêu đặc biệt** nếu $|Z(P)| = p$ và $P/Z(P)$ là một nhóm abel sơ cấp có nhiều hơn một phần tử.
 :::
 
-Khi đó $P$ không abel, và $1 \ne P' \le Z(P)$. Vậy $P' = Z(P)$. Ngoài ra $\Phi(P) = P'P^p \le Z(P)$, và ta được $P' = Z(P) = \Phi(P)$. Mỗi nhóm không abel cấp $p^3$ là siêu đặc biệt (@exr:pgrp-order-p-cubed). Nếu $H$ và $K$ là siêu đặc biệt, thì $H \circ K$ cũng vậy. Thật vậy, lớp của $(h, k)$ chỉ nằm trong tâm nếu $h$ và $k$ nằm trong tâm, và thương theo tâm là $H/Z(H) \times K/Z(K)$.
+Khi đó $P$ không abel, và $1 \ne P' \le Z(P)$. Vậy $P' = Z(P)$. Ngoài ra $\Phi(P) = P'P^p \le Z(P)$, và ta được $P' = Z(P) = \Phi(P)$. Mỗi nhóm không abel cấp $p^3$ là siêu đặc biệt (@exr:pgrp-order-p-cubed). Nếu $H$ và $K$ là siêu đặc biệt, thì $H \circ K$ cũng vậy. Thật vậy, lớp của $(h, k)$ nằm trong tâm chỉ khi $h$ và $k$ nằm trong tâm, và thương theo tâm là $H/Z(H) \times K/Z(K)$.
 
-## Hoán tử và lũy thừa dưới dạng các dạng
+## Hoán tử và lũy thừa xem như các dạng
 
 Cho $P$ là siêu đặc biệt, cho $z$ sinh ra $Z(P)$, và viết $V = P/Z(P)$ cho thương, xem như một không gian vectơ trên $\mathbb{F}_p$. Ta viết các phần tử của nó là $\bar x$, và ta cộng chúng.
 
@@ -46,7 +46,7 @@ Bây giờ ta có một cuốn từ điển giữa nhóm và một không gian c
 Hai nhóm siêu đặc biệt cấp 32. Mười lăm điểm là các vectơ khác 0 của $V = \mathbb{F}_2^4$. Hai lớp giao hoán khi và chỉ khi các điểm của chúng nằm trên một trong 15 đường thẳng, và một số đường thẳng được vẽ thành cung. Một điểm được tô nếu $q = 0$, tức là nếu hai phần tử trong lớp của nó có cấp 2. Trái: $D_4 \circ D_4$ với chín điểm được tô, nằm trên sáu đường thẳng đậm. Phải: $D_4 \circ Q_8$ với năm điểm được tô, và không có hai điểm nào trong số đó giao hoán.
 :::
 
-## Hai nhóm với mỗi cấp
+## Hai nhóm cho mỗi cấp
 
 ::: theorem thm:pgrp-extraspecial (Phân loại các nhóm siêu đặc biệt) {lean="none: không có trong Mathlib"}
 Với mỗi số nguyên tố $p$ và mỗi $n \ge 1$, sai khác một phép đẳng cấu, có đúng hai nhóm siêu đặc biệt cấp $p^{1+2n}$. Mỗi nhóm trong hai nhóm là một tích tâm của $n$ nhóm không abel cấp $p^3$.
@@ -84,7 +84,7 @@ Dễ tìm ra phép đẳng cấu từ các mặt phẳng. Cho $i, j$ sinh ra nh�
 :::
 
 ::: example ex:pgrp-pauli (Các ma trận Pauli)
-Cho $X = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ và $Y = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$. Khi đó $X^2 = Y^2 = 1$ và $XY = -YX$, nên $X$ và $Y$ sinh ra một nhóm đẳng cấu với $D_4$ có tâm $\{1, -1\}$. Trong vật lý, ma trận thứ hai được gọi là $Z$, còn tên $Y$ được dùng cho $iXZ$. Hãy lấy $n$ nhân tử tensor, và cho $X_i$ và $Y_i$ tác động trong nhân tử thứ $i$. Các ma trận này, gồm $2n$ ma trận cỡ $2^n$, sinh ra nhóm $2_+^{1+2n}$. Trong tính toán lượng tử, một tích của các ma trận như thế mô tả một lỗi trên $n$ bit lượng tử. Dạng $\beta$ quyết định hai lỗi có giao hoán không.
+Cho $X = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ và $Y = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$. Khi đó $X^2 = Y^2 = 1$ và $XY = -YX$, nên $X$ và $Y$ sinh ra một nhóm đẳng cấu với $D_4$ có tâm $\{1, -1\}$. Trong vật lý, ma trận thứ hai được gọi là $Z$, còn tên $Y$ được dùng cho $iXZ$. Hãy lấy $n$ nhân tử tensor, và cho $X_i$ và $Y_i$ tác động trong nhân tử thứ $i$. Các ma trận này, gồm $2n$ ma trận cỡ $2^n$, sinh ra nhóm $2_+^{1+2n}$. Trong tính toán lượng tử, một tích của các ma trận như thế mô tả một lỗi trên $n$ bit lượng tử. Dạng $\beta$ quyết định hai lỗi có giao hoán hay không.
 :::
 
 Ví dụ này cho một biểu diễn có bậc $2^n$. Theo @exr:pgrp-extraspecial-characters, mỗi đặc trưng bất khả quy của một nhóm siêu đặc biệt cấp $p^{1+2n}$ có bậc 1 hoặc $p^n$. Các nhóm siêu đặc biệt cũng xuất hiện dưới dạng các tâm hóa tử. Trong nhóm đơn $\mathrm{GL}_3(2)$ cấp 168 có 21 phép đối hợp, tất cả đều liên hợp, nên tâm hóa tử của mỗi phép đối hợp có cấp 8. Nó là một 2-nhóm con Sylow, nên nó liên hợp với nhóm $U_3(\mathbb{F}_2)$ gồm các ma trận tam giác đơn vị, và nhóm này đẳng cấu với $D_4$.

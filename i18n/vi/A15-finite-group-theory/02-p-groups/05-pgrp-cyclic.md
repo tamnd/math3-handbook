@@ -104,7 +104,7 @@ Các nhóm con tối đại cho thấy $SD_{16}$ nằm giữa hai nhóm $D_8$ v�
 
 ## Ít nhóm con nhỏ
 
-Nếu $P$ có một nhóm con chuẩn tắc $E \cong \mathbb{Z}/p \times \mathbb{Z}/p$, thì ta có thể nghiên cứu tác động của $P$ lên nó. Nhiều chứng minh bắt đầu theo cách này. Bổ đề tiếp theo cho biết những nhóm nào nằm ngoài cách này.
+Nếu $P$ có một nhóm con chuẩn tắc $E \cong \mathbb{Z}/p \times \mathbb{Z}/p$, thì ta có thể nghiên cứu tác động của $P$ lên nó. Nhiều chứng minh bắt đầu theo cách này. Bổ đề tiếp theo cho biết cách này bỏ sót những nhóm nào.
 
 ::: lemma lem:pgrp-no-rank-two (Không có nhóm con chuẩn tắc hạng hai) {lean="none: không có trong Mathlib"}
 Với một $p$-nhóm $P$, các điều sau tương đương.

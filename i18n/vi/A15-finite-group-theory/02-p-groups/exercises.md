@@ -63,10 +63,10 @@ Cho $P$ là một $p$-nhóm không abel. Chứng minh rằng số nhóm con abel
 :::
 
 ::: exercise exr:pgrp-baer {level=3 source=baer1938}
-Cho $p$ lẻ. Một *cặp Baer* $(V, b)$ là một không gian vectơ hữu hạn $V$ trên $\mathbb{F}_p$ cùng với một ánh xạ song tuyến tính $b : V \times V \to V$ sao cho $b(v, v) = 0$ và $b(b(u, v), w) = 0$ với mọi $u, v, w$. Với một phần tử $c$ có cấp chia hết $p$, viết $c^{1/2} = c^{(p+1)/2}$, để $(c^{1/2})^2 = c$.
+Cho $p$ lẻ. Một *cặp Baer* $(V, b)$ là một không gian vectơ hữu hạn $V$ trên $\mathbb{F}_p$ cùng với một ánh xạ song tuyến tính $b : V \times V \to V$ sao cho $b(v, v) = 0$ và $b(b(u, v), w) = 0$ với mọi $u, v, w$. Với một phần tử $c$ có cấp là ước của $p$, viết $c^{1/2} = c^{(p+1)/2}$, để $(c^{1/2})^2 = c$.
 
-1. Cho $(V, b)$ là một cặp Baer. Chứng minh rằng $xy = x + y + \frac12 b(x, y)$ xác định một nhóm trên tập $V$ có lớp nhiều nhất là 2 và với $x^p = 1$ với mọi $x$. Chứng minh rằng hoán tử của nó là $[x, y] = b(x, y)$.
-2. Cho $P$ là một nhóm hữu hạn có lớp nhiều nhất là 2 với $x^p = 1$ với mọi $x$. Chứng minh rằng $x + y = xy\,([x, y]^{1/2})^{-1}$ và $b(x, y) = [x, y]$ xác định một cặp Baer trên tập $P$.
+1. Cho $(V, b)$ là một cặp Baer. Chứng minh rằng $xy = x + y + \frac12 b(x, y)$ xác định một nhóm trên tập $V$ có lớp nhiều nhất là 2 và thỏa mãn $x^p = 1$ với mọi $x$. Chứng minh rằng hoán tử của nó là $[x, y] = b(x, y)$.
+2. Cho $P$ là một nhóm hữu hạn có lớp nhiều nhất là 2 và thỏa mãn $x^p = 1$ với mọi $x$. Chứng minh rằng $x + y = xy\,([x, y]^{1/2})^{-1}$ và $b(x, y) = [x, y]$ xác định một cặp Baer trên tập $P$.
 3. Chứng minh rằng hai cách dựng này là ngược của nhau.
 :::
 

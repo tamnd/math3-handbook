@@ -10,7 +10,7 @@ Theo định lý Cayley, mỗi $p$-nhóm cấp $p^k$ là một nhóm con của $
 
 ## Cấp
 
-Cho $\nu_p(m)$ là số mũ của $p$ trong $m$. Trong các số $1, \dots, n$ có $\lfloor n/p^j \rfloor$ bội của $p^j$. Một số mà $p$ chia hết đúng $a$ lần được đếm với $j = 1, \dots, a$. Vậy ta có công thức Legendre [@legendre1808]:
+Cho $\nu_p(m)$ là số mũ của $p$ trong $m$. Trong các số $1, \dots, n$ có $\lfloor n/p^j \rfloor$ bội của $p^j$. Một số mà $p$ chia hết đúng $a$ lần được đếm với $j = 1, \dots, a$. Vậy ta có công thức Legendre [@legendre1808], tức là
 $$
 \nu_p(n!) = \sum_{j \ge 1} \left\lfloor \frac{n}{p^j} \right\rfloor .
 $$ {#eq:pgrp-legendre}
@@ -53,7 +53,7 @@ Các phép đổi chỗ tại bốn nút còn lại liên hợp với các hoán
 :::
 
 ::: figure fig:pgrp-tree {fig=a15-pgrp-tree width=0.9}
-2-nhóm con Sylow của $S_8$ như nhóm đối xứng của một cây nhị phân. Mỗi nút trong bảy nút trong ứng với phép đổi chỗ hai nhánh của nó. Ba nút được tô là các phép đổi chỗ sinh ra nhóm. Mũi tên hai đầu là phép đổi chỗ tại gốc, giữa hai cây con được đóng khung.
+2-nhóm con Sylow của $S_8$ như nhóm đối xứng của một cây nhị phân. Có bảy nút trong, và mỗi nút ấy ứng với phép đổi chỗ hai nhánh của nó. Ba nút được tô là các phép đổi chỗ sinh ra nhóm. Mũi tên hai đầu là phép đổi chỗ tại gốc, giữa hai cây con được đóng khung.
 :::
 
 Với $n = 6 = 4 + 2$, 2-nhóm con Sylow của $S_6$ là $P_2 \times P_1 = D_4 \times \mathbb{Z}/2$, có cấp 16. Ta đọc được nhóm từ các chữ số của $n$. Chữ số $a_0$ đếm số điểm mà nhóm giữ cố định.

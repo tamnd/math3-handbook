@@ -84,7 +84,7 @@ $$
 :::
 
 ::: figure fig:pgrp-frattini {fig=a15-pgrp-frattini width=0.9}
-Các nhóm con của $D_4$, nhóm đối xứng của một hình vuông, với $\rho$ là phép quay góc 90 độ và $\sigma$ là một phép phản xạ. Mỗi đường đi lên từ một nhóm con đến một nhóm con lớn hơn. Ba nhóm con tối đại có khung đậm. Giao của chúng là nhóm con được tô màu $\Phi(D_4) = \langle \rho^2 \rangle$. Bốn nhóm con cấp 2 còn lại không nằm trong cả ba nhóm con tối đại.
+Các nhóm con của $D_4$, nhóm đối xứng của một hình vuông, với $\rho$ là phép quay góc 90 độ và $\sigma$ là một phép phản xạ. Mỗi đường đi lên từ một nhóm con đến một nhóm con lớn hơn. Ba nhóm con tối đại có khung đậm. Giao của chúng là nhóm con được tô màu $\Phi(D_4) = \langle \rho^2 \rangle$. Không nhóm con nào trong bốn nhóm con cấp 2 còn lại nằm đồng thời trong cả ba nhóm con tối đại.
 :::
 
 Theo phần 1, các nhóm con tối đại của $P$ tương ứng với các không gian con có đối chiều 1 của $P/\Phi(P)$. Một không gian vectơ có số chiều $d$ trên $\mathbb{F}_p$ có $(p^d - 1)/(p - 1)$ không gian con như thế, vì mỗi không gian con ấy là hạt nhân của một dạng tuyến tính khác 0, và dạng này là duy nhất sai khác một nhân tử. Vậy một $p$-nhóm không cyclic có ít nhất $p + 1$ nhóm con tối đại. Với $p = 2$ và $d = 3$, có bảy nhóm con tối đại. @fig:pgrp-basis cho thấy chúng nằm với nhau thế nào.
@@ -98,7 +98,7 @@ Một 2-nhóm $P$ với ba phần tử sinh $x$, $y$, $z$. Bảy điểm là cá
 Một tự đẳng cấu của $P$ biến $\Phi(P)$ thành chính nó, nên nó tác động lên không gian vectơ $P/\Phi(P)$. Ta được một đồng cấu $\operatorname{Aut}(P) \to \mathrm{GL}_d(p)$. Đồng cấu này có thể có hạt nhân không tầm thường: một tự đẳng cấu trong tác động như phép đồng nhất, vì $P' \le \Phi(P)$. Nhưng hạt nhân chỉ chứa các tự đẳng cấu có cấp là lũy thừa của $p$.
 
 ::: theorem thm:pgrp-coprime-automorphism (Tự đẳng cấu có cấp nguyên tố cùng nhau với p) {lean="none: không có trong Mathlib"}
-Cho $\alpha$ là một tự đẳng cấu của một $p$-nhóm $P$ có cấp nguyên tố cùng nhau với $p$. Nếu $\alpha$ tác động như phép đồng nhất trên $P/\Phi(P)$, thì $\alpha$ là phép đồng nhất.
+Cho $\alpha$ là một tự đẳng cấu của một $p$-nhóm $P$, và cấp của $\alpha$ nguyên tố cùng nhau với $p$. Nếu $\alpha$ tác động như phép đồng nhất trên $P/\Phi(P)$, thì $\alpha$ là phép đồng nhất.
 :::
 
 ::: proof
@@ -111,7 +111,7 @@ Theo giả thiết, $\alpha$ biến mỗi lớp kề $x_i\Phi(P)$ thành chính 
 
 Định lý hạn chế các tự đẳng cấu có cấp khác. Nếu $\alpha$ có cấp $q \ne p$ với $q$ là số nguyên tố, thì $q$ chia hết $|\mathrm{GL}_d(p)|$. Chẳng hạn, một 2-nhóm có hai phần tử sinh có $|\mathrm{GL}_2(2)| = 6$. Vậy mỗi tự đẳng cấu cấp lẻ có cấp 1 hoặc 3. Với $Q_8$, cấp 3 có xuất hiện: $i \mapsto j \mapsto k \mapsto i$. Với $D_4$, nó không xuất hiện, vì chỉ một trong ba nhóm con tối đại là cyclic, còn một tự đẳng cấu cấp 3 sẽ hoán vị ba nhóm con ấy theo một chu trình.
 
-Chương 3 nghiên cứu tổng quát các tác động nguyên tố cùng nhau.
+Chương 3 nghiên cứu các tác động nguyên tố cùng nhau trong trường hợp tổng quát.
 
 ::: check chk:pgrp-frattini
 1. Tìm $\Phi(P)$ và $d(P)$ với $P = \mathbb{Z}/4 \times \mathbb{Z}/2$. Có bao nhiêu nhóm con tối đại?

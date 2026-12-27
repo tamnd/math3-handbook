@@ -129,7 +129,7 @@ Cho $P$ không abel và có cấp $p^3$. Theo @lem:pgrp-basic, tâm khác 1, và
 :::
 
 ::: solution exr:pgrp-outer-quaternion
-Một tự đẳng cấu tác động lên $V = Q_8/\{1, -1\} = \mathbb{F}_2^2$. Điều này cho một đồng cấu $f : \operatorname{Aut}(Q_8) \to \mathrm{GL}_2(2)$, và $\mathrm{GL}_2(2) \cong S_3$ hoán vị ba vectơ khác không, tức là các lớp của $i$, $j$ và $k$.
+Một tự đẳng cấu tác động lên $V = Q_8/\{1, -1\} = \mathbb{F}_2^2$. Điều này cho một đồng cấu $f : \operatorname{Aut}(Q_8) \to \mathrm{GL}_2(2)$, và $\mathrm{GL}_2(2) \cong S_3$ hoán vị ba vectơ khác 0, tức là các lớp của $i$, $j$ và $k$.
 
 *Hạt nhân.* Một tự đẳng cấu trong hạt nhân gửi $i$ tới $\pm i$ và $j$ tới $\pm j$. Vậy có nhiều nhất bốn tự đẳng cấu như thế. Các tự đẳng cấu trong tác động như phép đồng nhất trên nhóm abel $V$, và có $|Q_8/Z(Q_8)| = 4$ tự đẳng cấu trong. Vậy hạt nhân là nhóm các tự đẳng cấu trong.
 

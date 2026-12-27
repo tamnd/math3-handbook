@@ -15,7 +15,7 @@ reviewed_by: ""
 - Một nhóm siêu đặc biệt là một không gian symplectic cùng một ánh xạ lũy thừa. Với mỗi cấp $p^{1+2n}$, có hai nhóm như thế (@thm:pgrp-extraspecial).
 - Có ít nhất $p^{(2/27)n^3 - 2n^2}$ nhóm cấp $p^n$, ngay cả khi chỉ xét các nhóm có nhóm con Frattini abel sơ cấp và nằm trong tâm (@thm:pgrp-higman).
 - Một 2-nhóm không abel với $|P : P'| = 4$ là nhị diện, nửa nhị diện hoặc quaternion suy rộng (@thm:pgrp-maximal-class).
-- Các $p$-nhóm con Sylow của $S_n$ là các tích của các tích vòng hoa lặp, mỗi đơn vị trong các chữ số của $n$ trong cơ số $p$ cho một tích vòng hoa lặp (@thm:pgrp-sylow-symmetric).
+- Các $p$-nhóm con Sylow của $S_n$ là các tích của những tích vòng hoa lặp. Khi viết $n$ trong cơ số $p$, mỗi đơn vị trong các chữ số ứng với một tích vòng hoa lặp (@thm:pgrp-sylow-symmetric).
 - Phép gom nhân trong một $p$-nhóm bằng các quy tắc của một dãy tâm (@alg:pgrp-collection).
 
 ## Ký hiệu
