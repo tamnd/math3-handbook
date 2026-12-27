@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.25pt" height="190.87pt" viewBox="0 0 226.25 190.87">
+<!-- figure c7-mpol-extension from figs/C7/c7-mpol-extension.py, function extension; fig:mpol-extension -->
+<metadata id="m3-figure">{"name": "c7-mpol-extension", "source": "figs/C7/c7-mpol-extension.py", "function": "extension", "labels": ["fig:mpol-extension"], "sha256": "abca98a39af6c24410225868f7cfa482b5388f62183396a945f1a07d6d9356da", "alt": "A body with six corners floats above a hexagon. The body is a roof: a rectangle at the bottom, two sloping sides that meet in a horizontal ridge, and a triangle at each end that leans outward. Hidden edges are dashed. Six vertical dotted lines lead from the corners of the body to the corners of the shaded hexagon."}</metadata>
+<defs>
+<clipPath id="clip-0">
+<path clip-rule="nonzero" d="M 7 115 L 218 115 L 218 188.51 L 7 188.51 Z M 7 115 "/>
+</clipPath>
+<clipPath id="clip-1">
+<path clip-rule="nonzero" d="M 6 2.23 L 63 2.23 L 63 103 L 6 103 Z M 6 2.23 "/>
+</clipPath>
+<clipPath id="clip-2">
+<path clip-rule="nonzero" d="M 114 2.23 L 220 2.23 L 220 103 L 114 103 Z M 114 2.23 "/>
+</clipPath>
+<clipPath id="clip-3">
+<path clip-rule="nonzero" d="M 162 2.23 L 220 2.23 L 220 59 L 162 59 Z M 162 2.23 "/>
+</clipPath>
+</defs>
+<path fill="#d0cae5" d="M 44.42 176.92 L 132.6 176.92 L 200.92 154.89 L 181.08 132.85 L 92.91 132.85 L 24.59 154.89 Z M 44.42 176.92 "/>
+<g clip-path="url(#clip-0)">
+<path fill="none" stroke-width="1.196" stroke="#422c96" stroke-miterlimit="10" d="M 84.44 -174.7 L 172.92 -174.7 L 241.46 -152.59 L 221.56 -130.48 L 133.09 -130.48 L 64.55 -152.59 Z M 84.44 -174.7 " transform="matrix(0.997, 0, 0, -0.997, -39.744, 2.798)"/>
+</g>
+<path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 133.09 -37.59 L 133.09 -130.48 " transform="matrix(0.997, 0, 0, -0.997, -39.744, 2.798)"/>
+<path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 64.55 -15.48 L 64.55 -152.59 " transform="matrix(0.997, 0, 0, -0.997, -39.744, 2.798)"/>
+<path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 84.44 -81.81 L 84.44 -174.7 " transform="matrix(0.997, 0, 0, -0.997, -39.744, 2.798)"/>
+<path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 172.92 -81.81 L 172.92 -174.7 " transform="matrix(0.997, 0, 0, -0.997, -39.744, 2.798)"/>
+<path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 241.46 -15.48 L 241.46 -152.59 " transform="matrix(0.997, 0, 0, -0.997, -39.744, 2.798)"/>
+<path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 221.56 -37.59 L 221.56 -130.48 " transform="matrix(0.997, 0, 0, -0.997, -39.744, 2.798)"/>
+<path fill="#eaebed" d="M 44.42 84.34 L 132.6 84.34 L 200.92 18.22 L 24.59 18.22 Z M 44.42 84.34 "/>
+<path fill="#d3d5d9" d="M 132.6 84.34 L 181.08 40.26 L 200.92 18.22 Z M 132.6 84.34 "/>
+<path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 133.09 -37.59 L 84.44 -81.81 " transform="matrix(0.997, 0, 0, -0.997, -39.744, 2.798)"/>
+<path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 133.09 -37.59 L 221.56 -37.59 " transform="matrix(0.997, 0, 0, -0.997, -39.744, 2.798)"/>
+<path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 84.44 -81.81 L 172.92 -81.81 " transform="matrix(0.997, 0, 0, -0.997, -39.744, 2.798)"/>
+<path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 172.92 -81.81 L 221.56 -37.59 " transform="matrix(0.997, 0, 0, -0.997, -39.744, 2.798)"/>
+<g clip-path="url(#clip-1)">
+<path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 64.55 -15.48 L 84.44 -81.81 " transform="matrix(0.997, 0, 0, -0.997, -39.744, 2.798)"/>
+</g>
+<path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 64.55 -15.48 L 241.46 -15.48 " transform="matrix(0.997, 0, 0, -0.997, -39.744, 2.798)"/>
+<g clip-path="url(#clip-2)">
+<path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 172.92 -81.81 L 241.46 -15.48 " transform="matrix(0.997, 0, 0, -0.997, -39.744, 2.798)"/>
+</g>
+<path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 133.09 -37.59 L 64.55 -15.48 " transform="matrix(0.997, 0, 0, -0.997, -39.744, 2.798)"/>
+<g clip-path="url(#clip-3)">
+<path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 241.46 -15.48 L 221.56 -37.59 " transform="matrix(0.997, 0, 0, -0.997, -39.744, 2.798)"/>
+</g>
+<path fill="#422c96" d="M 94.49 132.85 C 94.49 131.97 93.78 131.26 92.91 131.26 C 92.03 131.26 91.32 131.97 91.32 132.85 C 91.32 133.73 92.03 134.44 92.91 134.44 C 93.78 134.44 94.49 133.73 94.49 132.85 Z M 94.49 132.85 "/>
+<path fill="#422c96" d="M 26.18 154.89 C 26.18 154.01 25.46 153.3 24.59 153.3 C 23.71 153.3 23 154.01 23 154.89 C 23 155.76 23.71 156.47 24.59 156.47 C 25.46 156.47 26.18 155.76 26.18 154.89 Z M 26.18 154.89 "/>
+<path fill="#422c96" d="M 46.01 176.92 C 46.01 176.05 45.3 175.33 44.42 175.33 C 43.55 175.33 42.83 176.05 42.83 176.92 C 42.83 177.8 43.55 178.51 44.42 178.51 C 45.3 178.51 46.01 177.8 46.01 176.92 Z M 46.01 176.92 "/>
+<path fill="#422c96" d="M 134.19 176.92 C 134.19 176.05 133.48 175.33 132.6 175.33 C 131.72 175.33 131.01 176.05 131.01 176.92 C 131.01 177.8 131.72 178.51 132.6 178.51 C 133.48 178.51 134.19 177.8 134.19 176.92 Z M 134.19 176.92 "/>
+<path fill="#422c96" d="M 202.5 154.89 C 202.5 154.01 201.79 153.3 200.92 153.3 C 200.04 153.3 199.33 154.01 199.33 154.89 C 199.33 155.76 200.04 156.47 200.92 156.47 C 201.79 156.47 202.5 155.76 202.5 154.89 Z M 202.5 154.89 "/>
+<path fill="#422c96" d="M 182.67 132.85 C 182.67 131.97 181.96 131.26 181.08 131.26 C 180.21 131.26 179.49 131.97 179.49 132.85 C 179.49 133.73 180.21 134.44 181.08 134.44 C 181.96 134.44 182.67 133.73 182.67 132.85 Z M 182.67 132.85 "/>
+<path fill="#1f2328" d="M 94.69 40.26 C 94.69 39.27 93.89 38.47 92.91 38.47 C 91.92 38.47 91.12 39.27 91.12 40.26 C 91.12 41.25 91.92 42.05 92.91 42.05 C 93.89 42.05 94.69 41.25 94.69 40.26 Z M 94.69 40.26 "/>
+<path fill="#1f2328" d="M 26.38 18.22 C 26.38 17.24 25.57 16.44 24.59 16.44 C 23.6 16.44 22.8 17.24 22.8 18.22 C 22.8 19.21 23.6 20.01 24.59 20.01 C 25.57 20.01 26.38 19.21 26.38 18.22 Z M 26.38 18.22 "/>
+<path fill="#1f2328" d="M 46.21 84.34 C 46.21 83.35 45.41 82.55 44.42 82.55 C 43.43 82.55 42.64 83.35 42.64 84.34 C 42.64 85.32 43.43 86.12 44.42 86.12 C 45.41 86.12 46.21 85.32 46.21 84.34 Z M 46.21 84.34 "/>
+<path fill="#1f2328" d="M 134.39 84.34 C 134.39 83.35 133.59 82.55 132.6 82.55 C 131.61 82.55 130.81 83.35 130.81 84.34 C 130.81 85.32 131.61 86.12 132.6 86.12 C 133.59 86.12 134.39 85.32 134.39 84.34 Z M 134.39 84.34 "/>
+<path fill="#1f2328" d="M 202.7 18.22 C 202.7 17.24 201.9 16.44 200.92 16.44 C 199.93 16.44 199.13 17.24 199.13 18.22 C 199.13 19.21 199.93 20.01 200.92 20.01 C 201.9 20.01 202.7 19.21 202.7 18.22 Z M 202.7 18.22 "/>
+<path fill="#1f2328" d="M 182.87 40.26 C 182.87 39.27 182.07 38.47 181.08 38.47 C 180.1 38.47 179.3 39.27 179.3 40.26 C 179.3 41.25 180.1 42.05 181.08 42.05 C 182.07 42.05 182.87 41.25 182.87 40.26 Z M 182.87 40.26 "/>
+</svg>

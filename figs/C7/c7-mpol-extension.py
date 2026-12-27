@@ -30,7 +30,7 @@ for t in combinations(ROWS, 3):
 ROOF = [(-1, -1, 0), (0, -2, 1), (1, -1, 0), (1, 1, 0), (0, 2, 1), (-1, 1, 0)]
 assert CORNERS == set(ROOF)
 assert all(abs(s) <= 1 and abs(s) + abs(t) == 2 for s, t, _ in ROOF)
-EYE = (1, 0.55, 0.5)  # the direction from the body to the viewer
+EYE = (1, 0.7, 0.32)  # the direction from the body to the viewer
 FACES = [(a, [p for p in ROOF if dot(a, p) == b]) for a, b in ROWS]
 assert [len(f) for _, f in FACES] == [4, 4, 4, 3, 3]
 EDGES = {}
@@ -43,7 +43,7 @@ assert len(EDGES) == 9
 ALT = ("A body with six corners floats above a hexagon. The body is a roof: a rectangle at the bottom, two sloping sides that meet in a "
        "horizontal ridge, and a triangle at each end that leans outward. Hidden edges are dashed. Six vertical dotted lines lead from the "
        "corners of the body to the corners of the shaded hexagon.")
-FLOOR = -2.1
+FLOOR = -2.0
 
 
 def flat(p):
@@ -59,7 +59,7 @@ def ring(ps):
 
 @figure("c7-mpol-extension", size=(WIDE, 2.7), alt=ALT)
 def extension(c):
-    c.view(-2.5, 2.5, -2.85, 1.35)
+    c.view(-2.5, 2.5, -2.6, 1.2)
     low = {p: flat((p[0], p[1], FLOOR)) for p in ROOF}
     c.polygon(ring(list(low.values())), fill=tint("accent", 0.75), color="accent", width=1.2)
     for p, q in low.items():

@@ -33,13 +33,13 @@ ALT = ("Two polytopes in space on three coordinate axes. Left: a body with the c
 
 def flat(p):
     x, y, z = (float(t) for t in p)
-    return (-0.62 * x + 1.0 * y, -0.52 * x - 0.12 * y + 1.0 * z)
+    return (-0.4 * x + 1.0 * y, -0.6 * x - 0.12 * y + 1.0 * z)
 
 
 @figure("c7-mpol-triangle", size=(FULL, 2.1), panels=2, alt=ALT)
 def triangle(a, b):
     for c in (a, b):
-        c.view(-1.05, 1.6, -0.85, 1.42)
+        c.view(-0.95, 1.7, -0.95, 1.42)
         c.polygon([flat(p) for p in (E1, E2, E3)], fill=tint("accent", 0.93 if c is a else 0.72), color="ink", width=1.2)
         for p, name, side in ((E1, "x_1", "left"), (E2, "x_2", "right"), (E3, "x_3", "above")):
             c.segment(flat(O), flat(p), color="muted", width=0.8, dash="dashed")
@@ -53,5 +53,5 @@ def triangle(a, b):
     x, y = flat(H)
     h = 0.045
     a.polygon([(x - h, y - h), (x + h, y - h), (x + h, y + h), (x - h, y + h)], fill="accent", color="accent", width=0.4)
-    a.label((0.72, 0.85), r"(\frac12, \frac12, \frac12)", pos="right", color="accent", size="footnotesize")
-    a.segment((0.74, 0.8), (x + 0.07, y + 0.08), color="accent", width=0.5)
+    a.label((0.8, 0.85), r"(\frac12, \frac12, \frac12)", pos="right", color="accent", size="footnotesize")
+    a.segment((0.82, 0.8), (x + 0.07, y + 0.08), color="accent", width=0.5)

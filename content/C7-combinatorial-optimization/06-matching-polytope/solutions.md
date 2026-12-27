@@ -197,3 +197,49 @@ With `Points(40, seed)` and `Cheapest` of the package `matchpoly` we found:
 The first value is up to 10 percent below the last one. In the first round the edges with $\frac12$ form an even number of odd cycles, by @exr:mpol-half-integral. Here they are 6 or 12 edges in triangles, so two or four triangles. Each of them has an odd vertex set with the cut 0, and the search finds these sets first. The number of rounds depends on the points, and we know no good bound for it.
 :::
 
+::: solution exr:mpol-lean-birkhoff
+Mathlib writes the matrix as $\sum_\sigma w_\sigma P_\sigma$ with weights $w_\sigma \ge 0$ of the sum 1. So its cost is the average of the costs of the permutations. If all of them were larger than the average, the average would be larger than itself.
+
+```lean
+import Mathlib
+
+open Finset
+
+variable {n : Type*} [Fintype n] [DecidableEq n]
+
+/-- The corners of the polytope of the doubly stochastic matrices. -/
+example : Set.extremePoints ℝ (doublyStochastic ℝ n : Set (Matrix n n ℝ))
+    = {σ.permMatrix ℝ | σ : Equiv.Perm n} :=
+  extremePoints_doublyStochastic
+
+/-- The cost of a permutation matrix is the cost of the permutation. -/
+theorem cost_permMatrix (c : Matrix n n ℝ) (σ : Equiv.Perm n) :
+    ∑ i, ∑ j, c i j * σ.permMatrix ℝ i j = ∑ i, c i (σ i) := by
+  refine sum_congr rfl fun i _ => ?_
+  simp [Equiv.Perm.permMatrix, PEquiv.toMatrix_apply, Equiv.toPEquiv_apply]
+
+/-- Some plan with one job for each person costs at most as much as the table `M`. -/
+theorem exists_perm_cost_le (c M : Matrix n n ℝ) (hM : M ∈ doublyStochastic ℝ n) :
+    ∃ σ : Equiv.Perm n, ∑ i, c i (σ i) ≤ ∑ i, ∑ j, c i j * M i j := by
+  obtain ⟨w, hw, hw1, rfl⟩ := exists_eq_sum_perm_of_mem_doublyStochastic hM
+  have key : ∑ i, ∑ j, c i j * (∑ σ, w σ • σ.permMatrix ℝ) i j
+      = ∑ σ, w σ * ∑ i, c i (σ i) := by
+    simp_rw [← cost_permMatrix, Matrix.sum_apply, Matrix.smul_apply, smul_eq_mul, mul_sum]
+    rw [sum_congr rfl fun i _ => sum_comm, sum_comm]
+    exact sum_congr rfl fun σ _ => sum_congr rfl fun i _ => sum_congr rfl fun j _ => by ring
+  rw [key]
+  by_contra! h
+  set K := ∑ σ, w σ * ∑ i, c i (σ i)
+  have h1 : ∑ σ, w σ * K < ∑ σ, w σ * ∑ i, c i (σ i) := by
+    obtain ⟨σ, hσ⟩ : ∃ σ, 0 < w σ := by
+      by_contra! h0
+      have : ∑ σ, w σ ≤ 0 := sum_nonpos fun σ _ => h0 σ
+      linarith
+    exact sum_lt_sum (fun σ _ => mul_le_mul_of_nonneg_left (h σ).le (hw σ))
+      ⟨σ, mem_univ σ, mul_lt_mul_of_pos_left (h σ) hσ⟩
+  rw [← sum_mul, hw1, one_mul] at h1
+  exact lt_irrefl _ h1
+```
+
+The program compiles with the Mathlib of this book. It uses only the usual three axioms.
+:::
