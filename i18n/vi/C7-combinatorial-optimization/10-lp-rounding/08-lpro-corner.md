@@ -1,7 +1,7 @@
 ---
 title: "Có ít phân số ở một góc"
 source: content/C7-combinatorial-optimization/10-lp-rounding/08-lpro-corner.md
-source_hash: "6fa112c2"
+source_hash: "8da8614d"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Chứng minh gần như không làm tròn gì. Một góc được xác định 
 Một góc có nhiều phân số vẫn có thể có một tọa độ lớn. Khi đó ta làm tròn tọa độ này lên, và ta giải bài toán quy hoạch cho phần còn lại. Cách này được gọi là [phép làm tròn lặp]{.idx} (iterative rounding). Trường hợp nổi tiếng nhất là một mạng phải chịu được các sự cố. Mỗi cặp đỉnh $\{s, t\}$ có một yêu cầu $r(s, t)$, là một số nguyên ít nhất bằng 0. Ta tìm một tập cạnh rẻ nhất chứa ít nhất $r(s, t)$ đường đi giữa $s$ và $t$ đôi một không có cạnh chung. Với các yêu cầu 0 và 1, đây là bài toán rừng Steiner. Gọi $g(U)$ là yêu cầu lớn nhất của một cặp bị $U$ tách. Theo định lý Menger, bài toán quy hoạch là
 $$ \min \sum_e c_e x_e \quad \text{với điều kiện} \quad x(\delta(U)) \ge g(U) \ \text{ với mọi } U \text{ có } \emptyset \ne U \subsetneq V , \qquad 0 \le x_e \le 1 . $$ {#eq:lpro-network}
 
-::: theorem thm:lpro-jain (Jain, phát biểu) {lean="none: được phát biểu kèm nguồn"}
+::: theorem thm:lpro-jain (Jain, chỉ phát biểu) {lean="none: được phát biểu kèm nguồn"}
 Giả sử @eq:lpro-network có nghiệm, và có một yêu cầu dương. Khi đó mỗi góc của tập nghiệm của nó có một tọa độ $x_e \ge \frac12$. Điều này vẫn đúng với các bài toán quy hoạch xuất hiện khi một số cạnh đã được mua và các số $g(U)$ được giảm đi theo số cạnh đã mua trong $\delta(U)$, chừng nào một số trong các số này còn dương.
 :::
 

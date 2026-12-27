@@ -21,7 +21,7 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $L$ | giá trị của bài toán quy hoạch tuyến tính thuộc về một bài toán | @sec:lpro-opening |
+| $L$ | giá trị của bài toán quy hoạch tuyến tính ứng với một bài toán | @sec:lpro-opening |
 | $\operatorname{opt}$ | giá trị tối ưu của một thể hiện, ở đây là chi phí của một nghiệm tốt nhất | @sec:lpro-opening |
 | $f$, $k$ | số lớn nhất các tập có một phần tử chung, kích thước lớn nhất của một tập | @sec:lpro-set-cover |
 | $H_k$ | số điều hòa $1 + \frac12 + \dots + \frac1k$ | @sec:lpro-set-cover |

@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C7-combinatorial-optimization/10-lp-rounding/exercises.md
-source_hash: "b13768e1"
+source_hash: "cd4b9a9b"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Cho $x$ là một nghiệm tối ưu của @eq:lpro-set-program, và giả sử 
 ::: exercise exr:lpro-set-coins {level=2}
 Cho $x$ là một nghiệm tối ưu của @eq:lpro-set-program với $x \le 1$, và gọi $n \ge 2$ là số phần tử. Trong một vòng, lấy mỗi tập $S_i$ với xác suất $x_i$, một cách độc lập.
 
-1. Chứng tỏ rằng một phần tử không được phủ trong một vòng với xác suất nhiều nhất là $\frac1e$.
+1. Chứng tỏ rằng xác suất để một phần tử không được phủ trong một vòng nhiều nhất là $\frac1e$.
 2. Thực hiện $t = \lceil \ln n \rceil$ vòng độc lập, và lấy mọi tập được chọn. Sau đó, với mỗi phần tử vẫn chưa được phủ, thêm một tập rẻ nhất chứa nó. Chứng tỏ rằng kết quả là một phủ có chi phí kỳ vọng nhiều nhất là $(\lceil \ln n \rceil + 1) L$.
 :::
 
@@ -60,7 +60,7 @@ Các cung của một đồ thị có hướng không có khuyên có các trọ
 :::
 
 ::: exercise exr:lpro-deletion {level=2}
-Một hình sao có tâm $s$. Một cạnh đi đến $t$ và có chi phí 3, và $q$ cạnh khác có chi phí 1. Cặp duy nhất là $(s, t)$. @alg:lpro-steiner-forest mua gì và giữ gì, và giá trị đối ngẫu là bao nhiêu? Nếu không có bước cuối, thương của chi phí và giá trị đối ngẫu có thể là những số nào? Câu nào trong chứng minh của @lem:lpro-degrees sai khi $F$ ở chỗ của $F'$?
+Một hình sao có tâm $s$. Một cạnh đi đến $t$ và có chi phí 3, và $q$ cạnh khác có chi phí 1. Cặp duy nhất là $(s, t)$. @alg:lpro-steiner-forest mua gì và giữ gì, và giá trị đối ngẫu là bao nhiêu? Nếu không có bước cuối, thương của chi phí và giá trị đối ngẫu có thể là những số nào? Câu nào trong chứng minh của @lem:lpro-degrees sai khi thay $F'$ bằng $F$?
 :::
 
 ::: exercise exr:lpro-bad-family {level=3}
@@ -68,7 +68,7 @@ Cho $k \ge 2$ và $0 < \varepsilon \le 1 - \frac1k$. Tập $\{i\}$ có chi phí 
 :::
 
 ::: exercise exr:lpro-routing {level=3}
-Một đồ thị có hướng có $m \ge 2$ cung. Với mỗi cuộc gọi trong $r$ cuộc gọi, cho một danh sách đường đi khác rỗng. Ta chọn một đường đi cho mỗi cuộc gọi, và ta muốn số lớn nhất các đường đi được chọn trên một cung là nhỏ.
+Một đồ thị có hướng có $m \ge 2$ cung. Với mỗi cuộc gọi trong $r$ cuộc gọi, cho một danh sách đường đi khác rỗng. Ta chọn một đường đi cho mỗi cuộc gọi, và ta muốn số đường đi được chọn đi qua một cung, tính ở cung có nhiều đường đi nhất, là nhỏ.
 
 1. Cho $X$ là một tổng của các biến ngẫu nhiên độc lập có các giá trị 0 và 1, cho $\mathbb{E}[X] \le \mu$ và $0 < \delta \le 1$. Chứng tỏ rằng $X \ge (1 + \delta) \mu$ có xác suất nhiều nhất là $e^{-\delta^2 \mu / 3}$.
 2. Viết bài toán quy hoạch tuyến tính, và gọi $W$ là giá trị của nó. Chọn ngẫu nhiên một đường đi cho mỗi cuộc gọi. Chứng tỏ rằng với $W \ge 6 \ln m$: với xác suất ít nhất là $1 - \frac1m$, không cung nào có nhiều hơn $W + \sqrt{6 W \ln m}$ đường đi.
@@ -85,9 +85,9 @@ Cho $n$ điểm với các khoảng cách thỏa mãn bất đẳng thức tam g
 Bài tập này chứng minh tỉ số $1 + \frac2e$ cho bài toán đặt cơ sở phục vụ mêtric. Cho $(x, z)$ và $(\alpha, \beta)$ là các nghiệm tối ưu của @eq:lpro-facility-program và @eq:lpro-facility-dual. Đặt $C_j = \sum_i d_{ij} x_{ij}$, và giả sử $\sum_i x_{ij} = 1$ với mỗi $j$.
 
 1. Chứng tỏ rằng có thể tách một địa điểm thành nhiều địa điểm ở cùng một điểm, mỗi địa điểm mang một phần của $z_i$, sao cho $x_{ij} \in \{0, z_i\}$ với mọi cặp. Giá trị không đổi. Chứng tỏ rằng $x_{ij} > 0$ kéo theo $d_{ij} \le \alpha_j$. Gọi $N(j)$ là tập các $i$ có $x_{ij} > 0$.
-2. Chọn các *khách hàng dẫn đầu*: lấy khách hàng $j$ có $\alpha_j + C_j$ nhỏ nhất, xóa mọi khách hàng $j'$ có $N(j') \cap N(j) \neq \emptyset$, và lặp lại. Mở đúng một địa điểm trong $N(j)$ cho mỗi khách hàng dẫn đầu $j$, địa điểm $i$ với xác suất $x_{ij}$. Mở mỗi địa điểm ở ngoài các tập này với xác suất $z_i$. Mọi lựa chọn này độc lập. Chi phí mở kỳ vọng là bao nhiêu?
-3. Cho $k$ là một khách hàng. Chứng tỏ rằng không địa điểm nào của $N(k)$ mở với xác suất nhiều nhất là $\frac1e$, và trong trường hợp này khoảng cách kỳ vọng từ $k$ đến một địa điểm mở nhiều nhất là $2 \alpha_k + C_k$.
-4. Chứng tỏ rằng khoảng cách kỳ vọng từ $k$ đến địa điểm mở gần nhất nhiều nhất là $C_k + \frac2e \alpha_k$, và cộng trên mọi khách hàng.
+2. Chọn các *khách hàng đại diện*: lấy khách hàng $j$ có $\alpha_j + C_j$ nhỏ nhất, xóa mọi khách hàng $j'$ có $N(j') \cap N(j) \neq \emptyset$, và lặp lại. Mở đúng một địa điểm trong $N(j)$ cho mỗi khách hàng đại diện $j$, địa điểm $i$ với xác suất $x_{ij}$. Mở mỗi địa điểm ở ngoài các tập này với xác suất $z_i$. Mọi lựa chọn này độc lập. Chi phí mở kỳ vọng là bao nhiêu?
+3. Cho $k$ là một khách hàng. Chứng tỏ rằng xác suất để không địa điểm nào của $N(k)$ mở nhiều nhất là $\frac1e$, và trong trường hợp này khoảng cách kỳ vọng từ $k$ đến một địa điểm mở nhiều nhất là $2 \alpha_k + C_k$.
+4. Chứng tỏ rằng khoảng cách kỳ vọng từ $k$ đến địa điểm mở gần nhất nhiều nhất là $C_k + \frac2e \alpha_k$, rồi lấy tổng trên mọi khách hàng.
 :::
 
 ::: exercise exr:lpro-mean-ratios {level=2 compute=true}

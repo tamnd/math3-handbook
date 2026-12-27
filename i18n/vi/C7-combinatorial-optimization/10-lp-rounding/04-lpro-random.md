@@ -1,7 +1,7 @@
 ---
 title: "Làm tròn bằng một đồng xu"
 source: content/C7-combinatorial-optimization/10-lp-rounding/04-lpro-random.md
-source_hash: "9e24789e"
+source_hash: "bc26c3f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Gọi $P_j$ là tập các $i$ mà $x_i$ nằm trong $C_j$, và $N_j$ là tập 
 $$ \max \sum_{j} w_j z_j \quad \text{với điều kiện} \quad \sum_{i \in P_j} y_i + \sum_{i \in N_j} (1 - y_i) \ge z_j , \quad 0 \le y_i \le 1, \quad 0 \le z_j \le 1 . $$ {#eq:lpro-sat-program}
 Các giá trị chân lý cho một điểm chấp nhận được: đặt $y_i = 1$ cho đúng, $y_i = 0$ cho sai, và $z_j = 1$ cho một mệnh đề tuyển đúng. Vậy giá trị $L$ của bài toán quy hoạch là một cận *trên* của giá trị tối ưu. Với bốn nguyện vọng, bài toán quy hoạch chọn $y = (\frac12, \frac12)$ và $z = (1, 1, 1, 1)$. Giá trị của nó là 4, và giá trị tối ưu là 3.
 
-Ở đây, làm tròn với ngưỡng $\frac12$ là một ý tưởng tồi, vì không có gì nghiêng về một trong hai phía. Thay vào đó, ta đọc $y_i$ như một xác suất. Cho $x_i$ đúng với xác suất $y_i$, độc lập với mọi $i$. Cách này được gọi là **phép làm tròn ngẫu nhiên hóa**.
+Ở đây, làm tròn với ngưỡng $\frac12$ là một ý tưởng tồi, vì không có gì nghiêng về một trong hai phía. Thay vào đó, ta đọc $y_i$ như một xác suất. Cho $x_i$ đúng với xác suất $y_i$, và các biến độc lập với nhau. Cách này được gọi là **phép làm tròn ngẫu nhiên hóa**.
 
 Đồng xu này tốt đến mức nào với một mệnh đề tuyển có $k$ literal? Gọi $q_1, \dots, q_k$ là các xác suất để các literal của nó đúng, tức là $y_i$ hoặc $1 - y_i$. Bài toán quy hoạch có $q_1 + \dots + q_k \ge z_j$. Nếu $z_j = 1$ và $k = 1$, thì mệnh đề tuyển này chắc chắn đúng. Nếu $k = 2$, trường hợp xấu nhất là $q = (\frac12, \frac12)$ với xác suất $\frac34$. Với $k$ lớn, trường hợp xấu nhất có $q_l = \frac1k$, và xác suất gần $1 - \frac1e \approx 0.632$. Các mệnh đề tuyển ngắn thì dễ đối với đồng xu này. Vậy hai đồng xu có thế mạnh trái ngược nhau, như @fig:lpro-coins cho thấy.
 
@@ -94,7 +94,7 @@ Với đồng xu cân đối, cách này cho một thuật toán không dùng b�
 Bắt đầu với $p = (\frac12, \frac12)$ và $\mathbb{E}(p) = 4 \cdot \frac34 = 3$. Nếu $x$ đúng, thì hai mệnh đề tuyển đầu đúng, và các mệnh đề tuyển kia đúng với xác suất $\frac12$. Điều này cho $1 + 1 + \frac12 + \frac12 = 3$, và “$x$ sai” cũng cho 3. Lấy $x$ đúng. Khi đó $y$ đúng cho $1 + 1 + 1 + 0 = 3$. Ta kết thúc với ba mệnh đề tuyển đúng.
 :::
 
-Bài toán phủ tập hợp cũng có một đồng xu: tung các đồng xu với các xác suất $x_i$ khoảng $\ln n$ lần, và sửa những gì vẫn chưa được phủ (@exr:lpro-set-coins). Với nhiều đường đi trong một mạng, đồng xu cho các tải nhỏ trên mọi cung cùng một lúc (@exr:lpro-routing).
+Bài toán phủ tập hợp cũng có một đồng xu: tung các đồng xu với các xác suất $x_i$ khoảng $\ln n$ lần, và bổ sung tập cho những phần tử vẫn chưa được phủ (@exr:lpro-set-coins). Với nhiều đường đi trong một mạng, đồng xu cho các tải nhỏ trên mọi cung cùng một lúc (@exr:lpro-routing).
 
 ::: check chk:lpro-random
 1. Cho ba mệnh đề tuyển: $x$, $\neg x$ và “$x$ hoặc $y$”, với các trọng số 2, 1, 1. Tìm giá trị tối ưu, giá trị của đồng xu cân đối, và giá trị $L$ của bài toán quy hoạch.

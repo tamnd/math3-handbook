@@ -21,7 +21,7 @@ assert [f"{float(s[3]):.2f}" for s in steps] == ["12.20", "15.25", "20.33", "30.
 ALT = ("Five rows, one for each step, with the elements 1 to 5 as circles. The columns on the right give the cost of the "
        "best single set and the cost of the large set for each new element. Step 1: all five elements are new, 12 "
        "against 12.20, and the element 5 is taken. Step 2: four are new, 15 against 15.25, and 4 is taken. Step 3: 20 "
-       "against 20.33, and 3 is taken. Step 4: 30 against 30.50, and 2 is taken. Step 5: 60 against 61.00, and 1 is "
+       "against 20.33, and 3 is taken. Step 4: 30 against 30.50, and 2 is taken. Step 5: 60 against 61, and 1 is "
        "taken. Covered elements are small gray dots, and the element taken in a step is filled.")
 
 

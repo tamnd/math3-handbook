@@ -21,7 +21,7 @@ Không chi phí nào âm. Vậy nếu ta bỏ một cạnh của một chu trìn
 Một tập $U \subseteq V$ *tách* một cặp nếu nó chứa đúng một trong hai đỉnh $s_i$ và $t_i$. Khi đó mỗi nghiệm có một cạnh trong $\delta(U)$. Bài toán quy hoạch và bài toán đối ngẫu của nó là
 $$ \min \sum_e c_e x_e \quad \text{với điều kiện} \quad x(\delta(U)) \ge 1 \ \text{ với mọi } U \text{ tách một cặp}, \qquad x \ge 0 ; $$ {#eq:lpro-forest-program}
 $$ \max \sum_U y_U \quad \text{với điều kiện} \quad \sum_{U \, : \, e \in \delta(U)} y_U \le c_e \ \text{ với mỗi cạnh } e, \qquad y \ge 0 , $$ {#eq:lpro-forest-dual}
-trong đó $U$ đi qua các tập tách một cặp. Có thể có nhiều tập như vậy theo hàm mũ, nhưng ta sẽ chỉ dùng một vài tập.
+trong đó $U$ đi qua các tập tách một cặp. Số tập như vậy có thể lớn theo hàm mũ, nhưng ta sẽ chỉ dùng một vài tập.
 
 Với một đường đi ngắn nhất, một hào là đủ. Bây giờ ta cho một hào lớn lên quanh mỗi thành phần còn cần được nối, tất cả với cùng tốc độ.
 
@@ -36,7 +36,7 @@ Với một đường đi ngắn nhất, một hào là đủ. Bây giờ ta cho
 4. Với mỗi cặp, lấy đường đi trong $F$ giữa hai đỉnh của nó. Gọi $F'$ là tập mọi cạnh trên các đường đi này. Trả về $F'$ và $y$.
 :::
 
-Một cạnh giữa hai thành phần hoạt động được trả từ cả hai phía, nên nó nhận tiền với tốc độ 2. Một cạnh giữa một thành phần hoạt động và một thành phần không hoạt động có tốc độ 1. Sự kiện tiếp theo đến sau khoảng thời gian là số nhỏ nhất trong các thương: số tiền $e$ còn thiếu, chia cho tốc độ của $e$. Đây là một vòng của chương trình. Biến `comp` chứa thành phần của mỗi đỉnh, `on` bằng 1 với các thành phần hoạt động, và `open` chứa phần còn phải trả của mỗi chi phí.
+Một cạnh giữa hai thành phần hoạt động được trả từ cả hai phía, nên nó nhận tiền với tốc độ 2. Một cạnh giữa một thành phần hoạt động và một thành phần không hoạt động có tốc độ 1. Sự kiện tiếp theo đến sau khoảng thời gian bằng số nhỏ nhất trong các thương: số tiền $e$ còn thiếu, chia cho tốc độ của $e$. Đây là một vòng của chương trình. Biến `comp` chứa thành phần của mỗi đỉnh, `on` bằng 1 với các thành phần hoạt động, và `open` chứa phần còn phải trả của mỗi chi phí.
 
 ```go file=examples/C7/approx/moats.go region=wait
 next, wait := -1, new(big.Rat) // the first edge that will be paid, and the time until then
@@ -72,7 +72,7 @@ Trong lần chạy này, bước cuối không có việc gì để làm. Đó l
 
 ## Hai cạnh cho mỗi hào
 
-Tỉ số đến từ đâu? Theo phép đếm của mục trước, ta cần biết $F'$ vượt qua các hào bao nhiêu lần. Một hào có thể bị vượt qua nhiều lần: hãy nghĩ đến một hình sao có tâm là một đỉnh bắt buộc. Nhưng ở mỗi thời điểm có nhiều hào, và số lần vượt qua *trung bình* nhỏ hơn 2. Lý do là trong một cây, tính trung bình, mỗi đỉnh có ít hơn hai đầu mút của các cạnh.
+Tỉ số đến từ đâu? Theo phép đếm của mục trước, ta cần biết $F'$ vượt qua các hào bao nhiêu lần. Một hào có thể bị vượt qua nhiều lần: hãy nghĩ đến một hình sao có tâm là một đỉnh bắt buộc. Nhưng ở mỗi thời điểm có nhiều hào, và số lần vượt qua *trung bình* nhỏ hơn 2. Lý do là bậc trung bình của các đỉnh trong một cây nhỏ hơn 2.
 
 ::: lemma lem:lpro-degrees (Các cạnh tại các thành phần hoạt động) {lean="none: một bước trong chứng minh của định lý"}
 Xét một thời điểm bất kỳ của @alg:lpro-steiner-forest mà tập $\mathcal{A}$ các thành phần hoạt động khác rỗng. Khi đó
@@ -87,7 +87,7 @@ Gọi $F_0$ là tập $F$ ở thời điểm này. Co mỗi thành phần của 
 *Phép đếm.* Xóa khỏi $H$ các thành phần không hoạt động có bậc 0. Gọi $N \ge 1$ là số đỉnh còn lại. Một rừng có $N$ đỉnh thì có nhiều nhất $N - 1$ cạnh (@prop:tree-forest-edges), nên tổng của mọi bậc nhiều nhất là $2N - 2$. Mỗi thành phần trong $N - \lvert \mathcal{A} \rvert$ thành phần không hoạt động có bậc ít nhất là 2. Vậy các thành phần hoạt động còn nhiều nhất $2N - 2 - 2(N - \lvert \mathcal{A} \rvert) = 2 \lvert \mathcal{A} \rvert - 2$.
 :::
 
-@fig:lpro-degrees cho thấy một đồ thị $H$ như vậy. Thuật toán cần bước cuối vì không thành phần không hoạt động nào được phép là một lá (@exr:lpro-deletion).
+@fig:lpro-degrees cho thấy một đồ thị $H$ như vậy. Thuật toán cần bước cuối vì một thành phần không hoạt động không được phép là một lá (@exr:lpro-deletion).
 
 ::: figure fig:lpro-degrees {fig=c7-lpro-degrees width=0.8}
 Một đồ thị $H$ trong chứng minh. Các hình tròn tô là các thành phần hoạt động, và các hình vuông rỗng là các thành phần không hoạt động. Các số là các bậc. Năm thành phần hoạt động có tổng các bậc là $8 = 2 \cdot 5 - 2$, và mỗi thành phần không hoạt động có bậc 2.

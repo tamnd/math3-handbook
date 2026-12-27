@@ -1,7 +1,7 @@
 ---
 title: "Tính toán"
 source: content/C7-combinatorial-optimization/10-lp-rounding/09-lpro-computing.md
-source_hash: "b13341c0"
+source_hash: "e9503d40"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Với bài toán phủ tập hợp, chúng tôi lấy các họ gồm $2n$ tập
 | 10 | 1.100 | 1.029 |
 | 20 | 1.160 | 1.682 |
 
-Với các họ nhỏ, bài toán quy hoạch thường có một nghiệm nguyên, và khi đó phép làm tròn là hoàn hảo. Với các họ lớn hơn, $f$ tăng, và số tập vượt qua ngưỡng $\frac1f$ tăng theo. Thuật toán tham lam vẫn cách cận không quá 16 phần trăm, thấp hơn $H_k$ rất nhiều.
+Với các họ nhỏ, bài toán quy hoạch thường có một nghiệm nguyên, và khi đó phép làm tròn là hoàn hảo. Với các họ lớn hơn, $f$ tăng, và số tập vượt qua ngưỡng $\frac1f$ tăng theo. Tính trung bình, thuật toán tham lam vẫn cách cận không quá 16 phần trăm, thấp hơn $H_k$ rất nhiều.
 
 ## Các tỉ số tốt nhất đã biết
 
@@ -47,7 +47,7 @@ Có thể đi xa đến đâu? Với mỗi bài toán có hai câu hỏi: tỉ s
 | Đặt cơ sở phục vụ, mêtric | 1.488 [@li2013] | 1.463 [@guhakhuller1999] | mạnh hơn P $\neq$ NP |
 | Việc trên các máy | 2 (@thm:lpro-scheduling) | $\frac32$ [@lenstrashmoystardos1990] | P $\neq$ NP |
 
-Giới hạn $\frac78 + \varepsilon$ là cho các mệnh đề tuyển có đúng ba literal. Trong bảng, $\varepsilon$ là một số dương bất kỳ. Với phủ đỉnh, giới hạn trước đó là 1.36 [@dinursafra2005]. Dưới giả thuyết trò chơi duy nhất, bài toán này không có tỉ số $2 - \varepsilon$ [@khotregev2008]. Với bài toán đặt cơ sở phục vụ, giả thiết là không phải mọi bài toán trong NP đều giải được trong $n^{O(\log \log n)}$ bước. Tập D14 giải thích các giới hạn như vậy.
+Giới hạn $\frac78 + \varepsilon$ là cho các mệnh đề tuyển có đúng ba literal. Ở đó tỉ số lớn hơn là tốt hơn, và không thuật toán đa thức nào đạt được giới hạn này. Trong bảng, $\varepsilon$ là một số dương bất kỳ. Với phủ đỉnh, giới hạn trước đó là 1.36 [@dinursafra2005]. Dưới giả thuyết trò chơi duy nhất, bài toán này không có tỉ số $2 - \varepsilon$ [@khotregev2008]. Với bài toán đặt cơ sở phục vụ, giả thiết là không phải mọi bài toán trong NP đều giải được trong $n^{O(\log \log n)}$ bước. Tập D14 giải thích các giới hạn như vậy.
 
 Ba tuyên bố có từ những tuần cuối trước khi chương này được viết. Chúng tôi xem lại chúng vào ngày 27 tháng 12 năm 2026. Khi đó chúng là các bản thảo chưa qua bình duyệt, và không điều gì trong chương này dùng đến chúng. Một bài viết ngày 14 tháng 12 năm 2026 tuyên bố một tỉ số thấp hơn $\ln 4$ một chút cho cây Steiner [@hajiaghayi2026]. Một bài khác, ngày 17 tháng 12, tuyên bố 1.288 cho cùng bài toán này [@lizeng2026]. Một bài viết ngày 25 tháng 11 tuyên bố một tỉ số cho bài toán đặt cơ sở phục vụ, xuống đến giới hạn 1.463 của bảng [@hajiaghayimahdian2026].
 

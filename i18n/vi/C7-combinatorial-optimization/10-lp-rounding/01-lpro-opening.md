@@ -32,9 +32,9 @@ Các số tiền đề nghị là một nghiệm chấp nhận được $y$ củ
 
 Làm sao có được một phương án thật từ $x$? Ý tưởng đầu tiên là cách làm tròn thông thường: xây một trạm nếu $x_i \ge \frac12$. Cách này cho các địa điểm 1, 5, 6 và 7, và khi đó khu phố d không có trạm nào ở gần. Ba địa điểm của nó mỗi nơi chỉ có $\frac13$.
 
-Số số hạng cho ta biết đặt ngưỡng ở đâu. Mỗi khu phố gần nhiều nhất ba địa điểm. Ba số này có tổng ít nhất là 1, nên một trong ba số ít nhất là $\frac13$. Nếu ta xây ở mọi địa điểm có $x_i \ge \frac13$, thì khu phố nào cũng có trạm. Và mỗi trạm được phần của nó trả: $1 \le 3 x_i$. Vậy phương án này có nhiều nhất $3L$ trạm. Ở đây nó xây tại cả bảy địa điểm, và $3L = 9.5$.
+Số lượng số hạng cho ta biết đặt ngưỡng ở đâu. Mỗi khu phố gần nhiều nhất ba địa điểm. Ba số này có tổng ít nhất là 1, nên một trong ba số ít nhất là $\frac13$. Nếu ta xây ở mọi địa điểm có $x_i \ge \frac13$, thì khu phố nào cũng có trạm. Và phần của mỗi trạm trả đủ cho trạm đó: $1 \le 3 x_i$. Vậy phương án này có nhiều nhất $3L$ trạm. Ở đây nó xây tại cả bảy địa điểm, và $3L = 9.5$.
 
-Bảy trạm là một phương án tồi khi chỉ cần bốn trạm. Nhưng hãy xem ta đã chứng minh được gì. Lập luận không dùng tính chất nào của thị trấn này, ngoài điều là không khu phố nào có hơn ba địa điểm. Với mọi thị trấn như vậy, kể cả khi có hàng nghìn khu phố, phương án này có số trạm nhiều nhất gấp ba lần phương án tốt nhất.
+Bảy trạm là một phương án tồi khi chỉ cần bốn trạm. Nhưng hãy xem ta đã chứng minh được gì. Lập luận không dùng tính chất nào của thị trấn này, ngoài điều là không khu phố nào có hơn ba địa điểm. Với mọi thị trấn như vậy, kể cả khi có hàng nghìn khu phố, số trạm của phương án này nhiều nhất gấp ba lần số trạm của phương án tốt nhất.
 
 ## Mẫu chung
 

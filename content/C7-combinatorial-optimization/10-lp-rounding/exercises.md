@@ -82,7 +82,7 @@ This exercise proves the ratio $1 + \frac2e$ for metric facility location. Let $
 
 1. Show that a place can be split into several places at the same point with the parts of $z_i$, such that $x_{ij} \in \{0, z_i\}$ for all pairs. The value does not change. Show that $x_{ij} > 0$ implies $d_{ij} \le \alpha_j$. Let $N(j)$ be the set of the $i$ with $x_{ij} > 0$.
 2. Choose *leaders*: take the client $j$ with the smallest $\alpha_j + C_j$, delete all clients $j'$ with $N(j') \cap N(j) \neq \emptyset$, and repeat. Open exactly one place in $N(j)$ for each leader $j$, the place $i$ with the probability $x_{ij}$. Open each place outside of these sets with the probability $z_i$. All these choices are independent. What is the expected opening cost?
-3. Let $k$ be a client. Show that no place of $N(k)$ is open with a probability of at most $\frac1e$, and that in this case the expected distance of $k$ to an open place is at most $2 \alpha_k + C_k$.
+3. Let $k$ be a client. Show that with a probability of at most $\frac1e$ no place of $N(k)$ is open, and that in this case the expected distance of $k$ to an open place is at most $2 \alpha_k + C_k$.
 4. Show that the expected distance of $k$ to the nearest open place is at most $C_k + \frac2e \alpha_k$, and add over all clients.
 :::
 

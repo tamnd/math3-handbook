@@ -55,7 +55,7 @@ reviewed_by: ""
 1. Việc 2 vào máy 1 và việc 4 vào máy 2. Các tải là $4 + 2 + 6 = 12$ và 5. Thời gian hoàn thành lại là 12.
 2. Nhiều nhất 3 việc bị chia, nên ít nhất 97 việc là việc nguyên.
 3. $T^* = 5$, vì với $T < 5$ không có cặp nào có $p_{ij} \le T$.
-4. Cặp ghép giao cho một máy thêm một việc. Không có quy tắc này, việc đó có thể cần nhiều hơn $T$ trên máy này.
+4. Cặp ghép giao cho một máy thêm một việc. Không có quy tắc này, việc đó có thể cần nhiều hơn $T$ giờ trên máy này.
 :::
 
 ::: answer chk:lpro-computing
@@ -98,7 +98,7 @@ Phần đầu đúng với mỗi $x$ chấp nhận được. Chỉ đẳng thứ
 ::: solution exr:lpro-set-coins
 1. Các đồng xu độc lập. Với $1 - t \le e^{-t}$, xác suất để không tập nào chứa $e$ được chọn là
 $$ \prod_{i \, : \, e \in S_i} (1 - x_i) \le \exp \Bigl( - \sum_{i \, : \, e \in S_i} x_i \Bigr) \le \frac1e . $$
-2. Kết quả là một phủ, nhờ bước cuối. Trong một vòng, chi phí kỳ vọng là $\sum_i c_i x_i = L$. Vậy $t$ vòng tốn nhiều nhất $t L$ theo giá trị kỳ vọng. Sau $t$ vòng độc lập, một phần tử không được phủ với xác suất nhiều nhất là $e^{-t} \le \frac1n$.
+2. Kết quả là một phủ, nhờ bước cuối. Trong một vòng, chi phí kỳ vọng là $\sum_i c_i x_i = L$. Vậy $t$ vòng tốn nhiều nhất $t L$ theo giá trị kỳ vọng. Sau $t$ vòng độc lập, xác suất để một phần tử không được phủ nhiều nhất là $e^{-t} \le \frac1n$.
 
 Gọi $e$ là một phần tử, và $c(e)$ là chi phí của một tập rẻ nhất chứa nó. Khi đó $c(e) \le \sum_{i : e \in S_i} c(e) x_i \le \sum_{i : e \in S_i} c_i x_i \le L$. Vậy bước cuối tốn nhiều nhất $\sum_e \frac1n c(e) \le n \cdot \frac1n \cdot L = L$ theo giá trị kỳ vọng. Cộng lại, chi phí này nhiều nhất là $(\lceil \ln n \rceil + 1) L$.
 :::
@@ -141,7 +141,7 @@ Ta có $\bigl( \frac14 + \frac{z_a}{2} \bigr)^2 - \frac{z_a}{2} = \bigl( \frac14
 ::: solution exr:lpro-deletion
 Các thành phần $\{s\}$ và $\{t\}$ hoạt động. $q$ cạnh rẻ chỉ nhận tiền từ $s$, và chúng được trả đủ ở thời điểm 1. Thuật toán mua lần lượt từng cạnh, và thành phần của $s$ vẫn hoạt động. Cạnh $st$ nhận tiền từ cả hai phía và được trả đủ ở thời điểm $\frac32$. Vậy thuật toán mua mọi cạnh với tổng chi phí $q + 3$, và nó chỉ giữ $st$ với chi phí 3. Giá trị đối ngẫu là $2 \cdot \frac32 = 3$. Không có bước cuối, thương là $\frac{q + 3}{3}$, và nó không bị chặn.
 
-Trong chứng minh của @lem:lpro-degrees, câu “Theo bước 4, cạnh $e$ nằm trên đường đi trong $F$ giữa $s_i$ và $t_i$ với một $i$ nào đó” sai khi $F$ ở chỗ của $F'$. Trước thời điểm 1, các lá ở các cạnh rẻ là các thành phần không hoạt động có bậc 1 trong đồ thị $H$ của $F$. Các thành phần hoạt động có các bậc $q + 1$ và 1.
+Trong chứng minh của @lem:lpro-degrees, câu “Theo bước 4, cạnh $e$ nằm trên đường đi trong $F$ giữa $s_i$ và $t_i$ với một $i$ nào đó” sai khi thay $F'$ bằng $F$. Trước thời điểm 1, các lá ở các cạnh rẻ là các thành phần không hoạt động có bậc 1 trong đồ thị $H$ của $F$. Các thành phần hoạt động có các bậc $q + 1$ và 1.
 :::
 
 ::: solution exr:lpro-bad-family
@@ -164,7 +164,7 @@ Với mỗi cuộc gọi, chọn một đường đi trong danh sách của nó,
 :::
 
 ::: solution exr:lpro-k-center
-1. Gọi $r^*$ là khoảng cách lớn nhất nhỏ nhất có thể. Gọi $r$ là khoảng cách lớn nhất từ một điểm đến các tâm của thuật toán, và $p$ là một điểm có khoảng cách này. Khi một tâm mới được chọn, nó là điểm xa nhất, và khoảng cách từ nó đến các tâm trước đó ít nhất bằng khoảng cách từ $p$ đến các tâm ấy, tức là ít nhất $r$. Vậy $k$ tâm và $p$ là $k + 1$ điểm có khoảng cách đôi một ít nhất là $r$. Trong một nghiệm tốt nhất, hai trong các điểm này có cùng tâm gần nhất. Theo bất đẳng thức tam giác, khoảng cách giữa chúng nhiều nhất là $2r^*$. Do đó $r \le 2r^*$. Khối lượng tính toán là đa thức.
+1. Gọi $r^*$ là giá trị nhỏ nhất có thể của khoảng cách lớn nhất. Gọi $r$ là khoảng cách lớn nhất từ một điểm đến các tâm của thuật toán, và $p$ là một điểm có khoảng cách này. Khi một tâm mới được chọn, nó là điểm xa nhất, và khoảng cách từ nó đến các tâm trước đó ít nhất bằng khoảng cách từ $p$ đến các tâm ấy, tức là ít nhất $r$. Vậy $k$ tâm và $p$ là $k + 1$ điểm có khoảng cách đôi một ít nhất là $r$. Trong một nghiệm tốt nhất, hai trong các điểm này có cùng tâm gần nhất. Theo bất đẳng thức tam giác, khoảng cách giữa chúng nhiều nhất là $2r^*$. Do đó $r \le 2r^*$. Khối lượng tính toán là đa thức.
 2. Cho một đồ thị không có khuyên với tập đỉnh $V$ và tập cạnh $E$, và một số $k$ với $1 \le k \le \lvert V \rvert$. Việc quyết định xem đồ thị có một phủ đỉnh với nhiều nhất $k$ đỉnh hay không là NP-đầy đủ. Các điểm là $V \cup E$. Hai đỉnh khác nhau có khoảng cách 1. Một đỉnh và một cạnh có khoảng cách 1 nếu đỉnh này là một đầu mút của cạnh. Mọi cặp điểm khác nhau còn lại có khoảng cách 2. Bất đẳng thức tam giác đúng, vì $2 \le 1 + 1$.
 
 Gọi $C$ là một phủ có nhiều nhất $k$ đỉnh. Thêm các đỉnh cho đến khi nó có $k$ đỉnh. Với các tâm này, mỗi điểm có khoảng cách nhiều nhất là 1. Theo chiều ngược lại, cho $k$ tâm sao cho mỗi điểm có khoảng cách nhiều nhất là 1. Thay mỗi tâm là một cạnh bằng một trong các đầu mút của nó. Gọi $e$ là một cạnh của đồ thị. Hoặc $e$ là một tâm, và bây giờ một trong các đầu mút của $e$ được chọn. Hoặc $e$ có một tâm ở khoảng cách 1, và tâm này là một đầu mút của $e$. Vậy ta có một phủ với nhiều nhất $k$ đỉnh.
@@ -177,10 +177,10 @@ Mọi khoảng cách là 0, 1 hoặc 2. Một thuật toán có tỉ số $\rho 
 
 Nếu $x_{ij} > 0$, thì điều kiện bù (@prop:pldy-slackness) cho $\alpha_j - \beta_{ij} = d_{ij}$, và $\beta_{ij} \ge 0$. Vậy $d_{ij} \le \alpha_j$.
 
-2. Nếu $j$ là một khách hàng dẫn đầu, thì mọi khách hàng còn ở lại có các tập không giao với $N(j)$. Vậy các tập $N(j)$ của những khách hàng dẫn đầu rời nhau. Ta có $\sum_{i \in N(j)} x_{ij} = 1$, nên “đúng một địa điểm, $i$ với xác suất $x_{ij}$” là có thể. Một địa điểm $i \in N(j)$ mở với xác suất $x_{ij} = z_i$, và mọi địa điểm khác cũng mở với xác suất $z_i$. Chi phí mở kỳ vọng là $\sum_i f_i z_i$.
-3. Chia $N(k)$ thành các nhóm: các tập khác rỗng $N(k) \cap N(j)$ với các khách hàng dẫn đầu $j$, và từng địa điểm riêng lẻ nằm ngoài mọi tập này. Trong một nhóm có nhiều nhất một địa điểm mở. Nhóm $c$ có một địa điểm mở với xác suất $p_c = \sum_{i \in c} x_{ik}$, vì $x_{ik} = z_i$ trong $N(k)$. Các nhóm độc lập, và $\sum_c p_c = 1$. Vậy không địa điểm nào của $N(k)$ mở với xác suất $q = \prod_c (1 - p_c) \le e^{-1}$.
+2. Nếu $j$ là một khách hàng đại diện, thì mọi khách hàng còn ở lại có các tập không giao với $N(j)$. Vậy các tập $N(j)$ của những khách hàng đại diện rời nhau. Ta có $\sum_{i \in N(j)} x_{ij} = 1$, nên “đúng một địa điểm, $i$ với xác suất $x_{ij}$” là có thể. Một địa điểm $i \in N(j)$ mở với xác suất $x_{ij} = z_i$, và mọi địa điểm khác cũng mở với xác suất $z_i$. Chi phí mở kỳ vọng là $\sum_i f_i z_i$.
+3. Chia $N(k)$ thành các nhóm: các tập khác rỗng $N(k) \cap N(j)$ với các khách hàng đại diện $j$, và từng địa điểm riêng lẻ nằm ngoài mọi tập này. Trong một nhóm có nhiều nhất một địa điểm mở. Nhóm $c$ có một địa điểm mở với xác suất $p_c = \sum_{i \in c} x_{ik}$, vì $x_{ik} = z_i$ trong $N(k)$. Các nhóm độc lập, và $\sum_c p_c = 1$. Vậy xác suất để không địa điểm nào của $N(k)$ mở là $q = \prod_c (1 - p_c) \le e^{-1}$.
 
-Giả sử biến cố này có xác suất dương. Khi đó $k$ không phải là khách hàng dẫn đầu. Nó bị xóa vì một khách hàng dẫn đầu $j$ có $N(j) \cap N(k) \ne \emptyset$, và $\alpha_j + C_j \le \alpha_k + C_k$, vì $j$ được chọn trước. Gọi $i$ là địa điểm mở của $N(j)$. Trong biến cố của ta, $i$ nằm trong $N(j) \setminus N(k)$. Gọi $D$ là giá trị kỳ vọng của $d_{ij}$ dưới điều kiện này, tức là trung bình của $d_{ij}$ trên $N(j) \setminus N(k)$ với các trọng số $x_{ij}$. Với mỗi $i' \in N(j) \cap N(k)$,
+Giả sử biến cố này có xác suất dương. Khi đó $k$ không phải là khách hàng đại diện. Nó bị xóa vì một khách hàng đại diện $j$ có $N(j) \cap N(k) \ne \emptyset$, và $\alpha_j + C_j \le \alpha_k + C_k$, vì $j$ được chọn trước. Gọi $i$ là địa điểm mở của $N(j)$. Trong biến cố của ta, $i$ nằm trong $N(j) \setminus N(k)$. Gọi $D$ là giá trị kỳ vọng của $d_{ij}$ dưới điều kiện này, tức là trung bình của $d_{ij}$ trên $N(j) \setminus N(k)$ với các trọng số $x_{ij}$. Với mỗi $i' \in N(j) \cap N(k)$,
 $$ d_{ik} \le d_{i'k} + d_{i'j} + d_{ij} \le \alpha_k + d_{i'j} + d_{ij} . $$
 Nếu $D \le C_j$, hãy lấy một $i'$ như vậy bất kỳ. Khi đó $d_{i'j} \le \alpha_j$, và giá trị kỳ vọng của $d_{ik}$ nhiều nhất là $\alpha_k + \alpha_j + C_j$. Nếu $D > C_j$, thì trung bình của $d_{i'j}$ trên $N(j) \cap N(k)$ nhỏ hơn $C_j$, vì trung bình trên toàn bộ $N(j)$ là $C_j$. Vậy có một $i'$ với $d_{i'j} \le C_j$. Với $d_{ij} \le \alpha_j$, ta lại được nhiều nhất $\alpha_k + C_j + \alpha_j$. Trong cả hai trường hợp, số này nhiều nhất là $2 \alpha_k + C_k$.
 

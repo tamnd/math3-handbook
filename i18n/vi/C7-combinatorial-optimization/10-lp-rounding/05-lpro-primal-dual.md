@@ -14,7 +14,7 @@ Bốn thị trấn a, b, c, d nằm trên một đường vành đai, với các
 $$ \max \sum_{e \in E} y_e \quad \text{với điều kiện} \quad \sum_{e \in \delta(v)} y_e \le w_v \ \text{ với mỗi đỉnh } v, \qquad y \ge 0 , $$ {#eq:lpro-cover-dual}
 trong đó $\delta(v)$ là tập các cạnh tại $v$.
 
-Ta đi qua các con đường một lần. Con đường ab trả nhiều nhất có thể. Thị trấn a nhận được 3 và b nhận được 4, nên ab trả 3. Bây giờ a đã được trả đủ, và ta cử một người gác đến đó. Ở b còn thiếu 1. Con đường bc trả được $\min\{1, 2\} = 1$, và b cũng được trả đủ. Con đường cd trả $\min\{1, 5\} = 1$, và c được trả đủ. Con đường ad đã có một người gác ở a, nên nó không trả gì. Ta có các người gác ở a, b, c với chi phí $3 + 4 + 2 = 9$, và các con đường trả $3 + 1 + 1 + 0 = 5$. @fig:lpro-price cho thấy tài khoản của mỗi thị trấn.
+Ta xét lần lượt các con đường, mỗi con đường một lần. Con đường ab trả nhiều nhất có thể. Thị trấn a nhận được 3 và b nhận được 4, nên ab trả 3. Bây giờ a đã được trả đủ, và ta cử một người gác đến đó. Ở b còn thiếu 1. Con đường bc trả được $\min\{1, 2\} = 1$, và b cũng được trả đủ. Con đường cd trả $\min\{1, 5\} = 1$, và c được trả đủ. Con đường ad đã có một người gác ở a, nên nó không trả gì. Ta có các người gác ở a, b, c với chi phí $3 + 4 + 2 = 9$, và các con đường trả $3 + 1 + 1 + 0 = 5$. @fig:lpro-price cho thấy tài khoản của mỗi thị trấn.
 
 ::: figure fig:lpro-price {fig=c7-lpro-price width=0.95}
 (a) Đường vành đai với số tiền mà mỗi con đường trả. (b) Mỗi cột cao bằng trọng số của thị trấn, và các phần tô là những khoản tiền do các con đường của nó trả. Các cột của a, b và c đã đầy, và các thị trấn này có một người gác.
@@ -53,7 +53,7 @@ trong đó $\lvert e \cap C \rvert$ là số đầu mút của $e$ nằm trong $
 
 Nếu mọi trọng số bằng 1, thì các cạnh có $y_e = 1$ tạo thành một cặp ghép mà không thể thêm cạnh nào vào, và ta gặp lại phương pháp của Mục 1.6. Một thị trấn có trọng số 0 được trả đủ ngay từ đầu. Nó nhận người gác khi ta xem con đường đầu tiên của nó chưa có người gác.
 
-## Những gì không cần thì bỏ ra
+## Bỏ những gì không cần thiết
 
 Trong ví dụ, ta có các người gác ở a, b, c. Có cần b không? Các con đường ab và bc có người gác ở a và c, nên có thể bỏ b. Khi đó chi phí là 5, và đây là giá trị của nghiệm đối ngẫu. Vậy $\{a, c\}$ là một phủ rẻ nhất, và ta có chứng minh cho điều đó. Để làm bước cuối, hãy đi qua các đỉnh đã chọn theo thứ tự ngược lại và bỏ mỗi đỉnh không cần thiết. Việc này không bao giờ gây hại, và bạn nghiên cứu nó trong @exr:lpro-minimal-cover. Với phủ đỉnh, nó không cải thiện tỉ số trong trường hợp xấu nhất. Với các mạng thì có.
 
@@ -74,7 +74,7 @@ Bài toán đối ngẫu có một số $y_U \ge 0$ cho mỗi tập như vậy, 
 Hãy chạy phương pháp. Điều kiện bị vi phạm mà ta chọn thuộc về thành phần $U$ của $s$ trong $(V, F)$. Ta tăng $y_U$ cho đến khi một cạnh của $\delta(U)$ được trả đủ, và ta đưa cạnh này vào $F$. Ta dừng khi $t$ nằm trong thành phần đó. Ở bước cuối, ta chỉ giữ đường đi $P$ trong $F$ từ $s$ đến $t$.
 
 ::: proposition prop:lpro-dijkstra (Đường đi ngắn nhất nhờ một hào) {lean="none: phát biểu nói về một thuật toán; được các phép thử Go kiểm tra"}
-Giả sử có đường đi từ $s$ đến $t$, và $c \ge 0$. Đường đi $P$ có chi phí $c(P) = \sum_U y_U$. Vậy $P$ là một đường đi rẻ nhất từ $s$ đến $t$, và $y$ là một nghiệm tối ưu của bài toán đối ngẫu. Mỗi đỉnh $v$ gia nhập thành phần này thì gia nhập ở thời điểm $d(s, v)$, và các đỉnh gia nhập theo một thứ tự mà thuật toán Dijkstra có thể thăm chúng.
+Giả sử có đường đi từ $s$ đến $t$, và $c \ge 0$. Đường đi $P$ có chi phí $c(P) = \sum_U y_U$. Vậy $P$ là một đường đi rẻ nhất từ $s$ đến $t$, và $y$ là một nghiệm tối ưu của bài toán đối ngẫu. Nếu một đỉnh $v$ gia nhập thành phần này, thì nó gia nhập ở thời điểm $d(s, v)$, và các đỉnh gia nhập theo một thứ tự mà thuật toán Dijkstra có thể thăm chúng.
 :::
 
 ::: proof
@@ -82,7 +82,7 @@ Mỗi cạnh mới đi ra khỏi thành phần của $s$. Vậy $F$ luôn là m�
 $$ c(P) = \sum_{e \in P} \ \sum_{U \, : \, e \in \delta(U)} y_U = \sum_U \lvert P \cap \delta(U) \rvert \, y_U . $$
 Giả sử $y_U > 0$. Khi đó $U$ là thành phần này ở một thời điểm nào đó, và các cạnh của $F$ bên trong $U$ tạo thành một cây trên $U$. Nếu $P$ có hai cạnh trở lên trong $\delta(U)$, thì nó sẽ rời $U$ rồi quay lại. Phần này của $P$ và cây trên $U$ gộp lại sẽ cho một chu trình trong $F$. Vậy $\lvert P \cap \delta(U) \rvert = 1$, và $c(P) = \sum_U y_U$. Theo đối ngẫu yếu, $P$ và $y$ đều tối ưu.
 
-Cho đến thời điểm $v$ gia nhập, lần chạy sẽ giống hệt như vậy nếu $v$ ở chỗ của $t$. Vậy tổng của mọi $y_U$ ở thời điểm này, cũng chính là thời gian đã trôi qua, bằng $d(s, v)$. Một cạnh $uv$ với $u$ ở trong và $v$ ở ngoài nhận tiền từ thời điểm $d(s, u)$, nên nó được trả đủ ở thời điểm $d(s, u) + c_{uv}$. Phương pháp lấy một cạnh có số này nhỏ nhất. Đây là quy tắc của @alg:dijkstra.
+Cho đến thời điểm $v$ gia nhập, lần chạy sẽ giống hệt như vậy nếu thay $t$ bằng $v$. Vậy tổng của mọi $y_U$ ở thời điểm này, cũng chính là thời gian đã trôi qua, bằng $d(s, v)$. Một cạnh $uv$ với $u$ ở trong và $v$ ở ngoài nhận tiền từ thời điểm $d(s, u)$, nên nó được trả đủ ở thời điểm $d(s, u) + c_{uv}$. Phương pháp lấy một cạnh có số này nhỏ nhất. Đây là quy tắc của @alg:dijkstra.
 :::
 
 Trên bản đồ của chúng ta, một hào lớn lên từ A chạm tới G ở thời điểm 15. Khi đó phương pháp đã mua bảy con đường, và bước cuối giữ ba trong số đó: AC, CD và DG, với chi phí 15. Không có bước cuối thì hoàn toàn không có tỉ số nào. Hãy hình dung có nhiều ngõ cụt ngắn tại $s$: ta sẽ mua tất cả chúng.

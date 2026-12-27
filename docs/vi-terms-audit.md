@@ -6293,7 +6293,7 @@ Words from the pages of Chapter 10, for the later chapters:
 | machine; job; load; makespan | máy; việc; tải; thời gian hoàn thành, with the English word in brackets at the first use |
 | split job; whole job | việc bị chia; việc nguyên |
 | iterative rounding; requirement (of a pair) | phép làm tròn lặp, with the English word in brackets at the first use; yêu cầu |
-| leader (among the clients); group | khách hàng dẫn đầu; nhóm |
+| leader (among the clients); group | khách hàng đại diện; nhóm |
 | limit (for all polynomial algorithms); hypothesis | giới hạn; giả thiết. Giới hạn here is not the limit of a sequence |
 | unique games conjecture | giả thuyết trò chơi duy nhất, as in D14 |
 | fire station; site; district; guard; ring road | trạm cứu hỏa; địa điểm; khu phố; người gác; đường vành đai |

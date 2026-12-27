@@ -17,13 +17,13 @@ $$ \min \sum_{i=1}^{m} c_i x_i \quad \text{với điều kiện} \quad \sum_{i \
 $$ \max \sum_{e \in E} y_e \quad \text{với điều kiện} \quad \sum_{e \in S_i} y_e \le c_i \ \text{ với } i = 1, \dots, m, \qquad y \ge 0 . $$ {#eq:lpro-set-dual}
 Trong bài toán đối ngẫu, mỗi phần tử đề nghị trả số tiền $y_e$, và không tập nào được nhận nhiều hơn chi phí của nó. Gọi $L$ là giá trị chung của hai bài toán quy hoạch này.
 
-Hai con số mô tả một thể hiện khó đến mức nào. Gọi $f$ là số lớn nhất các tập cùng chứa một phần tử, và $k$ là số phần tử lớn nhất trong một tập. Với thị trấn, $f = 3$ và $k = 3$. Với một phủ đỉnh, các phần tử là các cạnh, và các tập là các đỉnh, nên $f = 2$ với một đồ thị có cạnh. Phép làm tròn của Mục 10.1 dùng được trong trường hợp tổng quát: lấy mọi tập có $x_i \ge \frac1f$. Đây là một phủ có chi phí nhiều nhất $f \cdot L$, theo cùng một lập luận với các chi phí làm hệ số. Bạn viết chứng minh trong @exr:lpro-set-round.
+Hai con số mô tả một thể hiện khó đến mức nào. Gọi $f$ là số tập nhiều nhất cùng chứa một phần tử, và $k$ là số phần tử nhiều nhất của một tập. Với thị trấn, $f = 3$ và $k = 3$. Với một phủ đỉnh, các phần tử là các cạnh, và các tập là các đỉnh, nên $f = 2$ với một đồ thị có cạnh. Phép làm tròn của Mục 10.1 dùng được trong trường hợp tổng quát: lấy mọi tập có $x_i \ge \frac1f$. Đây là một phủ có chi phí nhiều nhất $f \cdot L$, theo cùng một lập luận với các chi phí làm hệ số. Bạn viết chứng minh trong @exr:lpro-set-round.
 
 Nếu các phần tử nằm trong nhiều tập, thì $f$ là một cận tồi. Có một cận thứ hai, phụ thuộc vào $k$.
 
 ## Thuật toán tham lam trả bao nhiêu
 
-Thuật toán tham lam lặp đi lặp lại việc chọn một tập có chi phí nhỏ nhất cho mỗi phần tử *mới*, cho đến khi mọi phần tử được phủ. Mục 7.6 của D12 có quy tắc này cho các chi phí bằng nhau (@sec:grd-failures). Mục đó phát biểu rằng thuật toán tham lam dùng nhiều nhất $H_n$ lần số tập nhỏ nhất, trong đó $H_n = 1 + \frac12 + \dots + \frac1n$, và không đưa ra chứng minh. Đây là chứng minh, cho mọi chi phí, với kích thước của tập lớn nhất ở chỗ của $n$, và so sánh với $L$ thay cho giá trị tối ưu.
+Thuật toán tham lam lặp đi lặp lại việc chọn một tập có chi phí nhỏ nhất cho mỗi phần tử *mới*, cho đến khi mọi phần tử được phủ. Mục 7.6 của D12 có quy tắc này cho các chi phí bằng nhau (@sec:grd-failures). Mục đó phát biểu rằng thuật toán tham lam dùng nhiều nhất $H_n$ lần số tập nhỏ nhất, trong đó $H_n = 1 + \frac12 + \dots + \frac1n$, và không đưa ra chứng minh. Đây là chứng minh, cho mọi chi phí, với kích thước của tập lớn nhất thay cho $n$, và so sánh với $L$ thay cho giá trị tối ưu.
 
 Trước hết hãy làm một ví dụ. Có năm phần tử $1, \dots, 5$. Tập $\{i\}$ có chi phí $\frac{60}{i}$, nên năm tập một phần tử có các chi phí 60, 30, 20, 15 và 12. Tập $\{1, 2, 3, 4, 5\}$ có chi phí 61. Thuật toán tham lam chọn gì? Tập lớn tốn $\frac{61}{5} = 12.2$ cho mỗi phần tử, và tập $\{5\}$ tốn 12. Vậy nó lấy $\{5\}$. Bây giờ tập lớn có bốn phần tử mới, và nó tốn $15.25$ cho mỗi phần tử. Tập $\{4\}$ tốn 15, và lại thắng. Cứ như thế tiếp tục, và @fig:lpro-greedy cho thấy mọi bước. Cuối cùng thuật toán tham lam đã mua năm tập một phần tử với giá $60 + 30 + 20 + 15 + 12 = 137$. Chỉ cần tập lớn là đủ, và nó có chi phí 61.
 
@@ -31,7 +31,7 @@ Trước hết hãy làm một ví dụ. Có năm phần tử $1, \dots, 5$. T�
 Năm phần tử, năm tập một phần tử và một tập lớn có chi phí 61. Ở mỗi bước, thuật toán tham lam so sánh chi phí của tập lớn cho mỗi phần tử mới với chi phí của tập một phần tử tốt nhất.
 :::
 
-Thương là $\frac{137}{61} \approx 2.246$. Cùng họ này với $k$ phần tử và các chi phí $\frac1i$ và $1 + \varepsilon$ cho $H_k / (1 + \varepsilon)$. Vậy kết quả có thể kém giá trị tối ưu một lôgarit. Nó không thể kém hơn thế.
+Thương là $\frac{137}{61} \approx 2.246$. Cùng họ này với $k$ phần tử và các chi phí $\frac1i$ và $1 + \varepsilon$ cho $H_k / (1 + \varepsilon)$. Vậy kết quả có thể kém giá trị tối ưu một thừa số lôgarit. Nó không thể kém hơn thế.
 
 Đây là phần chính của chương trình. Nó cũng ghi lại một *giá* cho mỗi phần tử: chi phí của tập đầu tiên phủ nó, chia cho số phần tử mới của tập này.
 
@@ -69,7 +69,7 @@ Tổng của mọi giá là chi phí của nghiệm tham lam, vì mỗi tập ch
 Có thể dùng các giá làm số tiền đề nghị không? Trong ví dụ, các phần tử $1, \dots, 5$ trả 60, 30, 20, 15 và 12. Tập lớn nhận $137$ và chỉ có chi phí $61$, nên các giá quá cao đối với @eq:lpro-set-dual. Chia cho $\frac{137}{61}$ thì chúng chấp nhận được. Chứng minh sau đây cho thấy rằng chia cho $H_k$ luôn là đủ.
 
 ::: theorem thm:lpro-greedy-set-cover (Thuật toán tham lam cho phủ tập hợp) {lean="none: phát biểu nói về một thuật toán và một bài toán quy hoạch tuyến tính; được các phép thử Go kiểm tra"}
-Cho các tập $S_1, \dots, S_m$ có hợp là $E$ và các chi phí $c_i \ge 0$. Gọi $k$ là số phần tử lớn nhất trong một tập, và $L$ là giá trị của @eq:lpro-set-program. Thuật toán tham lam trả về một phủ $I$ với
+Cho các tập $S_1, \dots, S_m$ có hợp là $E$ và các chi phí $c_i \ge 0$. Gọi $k$ là số phần tử nhiều nhất của một tập, và $L$ là giá trị của @eq:lpro-set-program. Thuật toán tham lam trả về một phủ $I$ với
 $$ c(I) \le H_k \cdot L . $$
 Nó thực hiện nhiều nhất $\min \{m, n\}$ vòng, và một vòng cần $O(m + \sum_i \lvert S_i \rvert)$ phép toán trên các số.
 :::
@@ -77,7 +77,7 @@ Nó thực hiện nhiều nhất $\min \{m, n\}$ vòng, và một vòng cần $O
 ::: proof
 *Thuật toán.* Chừng nào còn một phần tử chưa được phủ, thì còn một tập có phần tử mới, vì hợp của mọi tập là $E$. Vậy mỗi vòng phủ ít nhất một phần tử mới và lấy một tập mới. Thuật toán dừng với một phủ sau nhiều nhất $\min\{m, n\}$ vòng. Trong một vòng, nó đi qua mọi tập một lần và đếm các phần tử mới của chúng.
 
-*Các giá.* Gọi $p_e$ là giá của $e$. Khi đó $\sum_e p_e = c(I)$. Ta khẳng định rằng với mỗi tập $S$ của họ, có chi phí $c_S$ và có $j$ phần tử,
+*Các giá.* Gọi $p_e$ là giá của $e$. Khi đó $\sum_e p_e = c(I)$. Ta khẳng định rằng với mỗi tập $S$ trong họ đã cho, có chi phí $c_S$ và có $j$ phần tử,
 $$ \sum_{e \in S} p_e \le H_j \, c_S . $$ {#eq:lpro-price-bound}
 Gọi $e_1, \dots, e_j$ là các phần tử của $S$ theo thứ tự mà thuật toán phủ chúng. Với các phần tử được phủ trong cùng một vòng, hãy chọn một thứ tự bất kỳ. Xét vòng mà $e_i$ được phủ. Khi vòng này bắt đầu, $e_i, \dots, e_j$ đều còn mới. Vậy $S$ có ít nhất $j - i + 1$ phần tử mới, và chi phí của nó cho mỗi phần tử mới nhiều nhất là $c_S / (j - i + 1)$. Thuật toán chọn một tập có số này nhỏ nhất, nên $p_{e_i} \le c_S / (j - i + 1)$. Điều này cũng đúng nếu thuật toán chọn chính $S$. Tổng theo $i$ là
 $$ \sum_{i=1}^{j} \frac{c_S}{j - i + 1} = c_S \Bigl( \frac1j + \dots + \frac12 + 1 \Bigr) = H_j \, c_S . $$

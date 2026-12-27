@@ -39,7 +39,7 @@ Tập $S$ chỉ cần một nghiệm tối ưu, không cần một góc. Với m
 
 Với chu trình có năm đỉnh, $S$ gồm cả năm đỉnh, và $5 = 2L$. Với đồ thị đầy đủ $K_n$, bài toán quy hoạch có giá trị $\frac n2$, và mỗi phủ cần $n - 1$ đỉnh (@exr:lpro-complete). Vậy $\operatorname{opt} / L$ tiến gần đến 2, và không chứng minh nào so sánh với $L$ cho được một tỉ số nhỏ hơn.
 
-## Các số một và các số không ở lại
+## Các giá trị 1 và 0 được giữ nguyên
 
 Các tọa độ 1 và 0 của một nghiệm nửa nguyên không chỉ là một gợi ý. Trong @fig:lpro-halves, đỉnh s có giá trị 1, các đỉnh kề p và q của nó có giá trị 0, và chu trình a, b, c, d, e có giá trị $\frac12$ ở mọi đỉnh. Giá trị của bài toán quy hoạch là $\frac72$. Một phủ nhỏ nhất gồm s và ba đỉnh của chu trình. Nó chứa đỉnh có giá trị 1, và nó không chứa các đỉnh có giá trị 0. Luôn có thể làm như vậy.
 
@@ -57,7 +57,7 @@ Cho $w \ge 0$, và $x$ là một nghiệm tối ưu của @eq:lpro-cover-program
 ::: proof
 *Phần 1.* Gọi $C$ là một phủ đỉnh rẻ nhất của $G$, và đặt $C' = (C \setminus V_0) \cup V_1$. Trước hết ta chứng minh rằng $C'$ là một phủ. Nếu một cạnh có một đầu mút trong $V_0$, thì đầu mút kia có giá trị 1, nên nó thuộc $V_1 \subseteq C'$. Nếu một cạnh không có đầu mút nào trong $V_0$, thì đầu mút nằm trong $C$ vẫn còn trong $C'$.
 
-Bây giờ ta so sánh các trọng số. Gọi $A = C \cap V_0$ là tập các đỉnh đã đi ra, và $B = V_1 \setminus C$ là tập các đỉnh đã đi vào. Ta phải chứng minh rằng $w(B) \le w(A)$. Hãy thay đổi nghiệm của bài toán quy hoạch: gọi $x'$ là $x$ sau khi cộng $\frac12$ trên $A$ và trừ $\frac12$ trên $B$. Vậy trên $A$ và trên $B$, giá trị của $x'$ là $\frac12$. $x'$ có chấp nhận được không? Chỉ một cạnh $uv$ với $u \in B$ mới có thể gặp nguy hiểm. Vì $u \notin C$, đầu mút kia $v$ thuộc $C$. Nếu $v \in V_0$, thì $v \in A$ và $x'_v = \frac12$. Nếu $v \in V_{1/2}$, thì cũng có $x'_v = \frac12$. Nếu $v \in V_1$, thì $v \notin B$ và $x'_v = 1$. Vậy $x'_u + x'_v \ge 1$. Vì $x$ tối ưu, $0 \le wx' - wx = \frac12 w(A) - \frac12 w(B)$. Vậy $w(C') = w(C) - w(A) + w(B) \le w(C)$, và $C'$ là một phủ rẻ nhất.
+Bây giờ ta so sánh các trọng số. Gọi $A = C \cap V_0$ là tập các đỉnh đã đi ra, và $B = V_1 \setminus C$ là tập các đỉnh đã đi vào. Ta phải chứng minh rằng $w(B) \le w(A)$. Hãy thay đổi nghiệm của bài toán quy hoạch: gọi $x'$ là $x$ sau khi cộng $\frac12$ trên $A$ và trừ $\frac12$ trên $B$. Vậy trên $A$ và trên $B$, giá trị của $x'$ là $\frac12$. $x'$ có chấp nhận được không? Chỉ một cạnh $uv$ với $u \in B$ mới có thể vi phạm điều kiện. Vì $u \notin C$, đầu mút kia $v$ thuộc $C$. Nếu $v \in V_0$, thì $v \in A$ và $x'_v = \frac12$. Nếu $v \in V_{1/2}$, thì cũng có $x'_v = \frac12$. Nếu $v \in V_1$, thì $v \notin B$ và $x'_v = 1$. Vậy $x'_u + x'_v \ge 1$. Vì $x$ tối ưu, $0 \le wx' - wx = \frac12 w(A) - \frac12 w(B)$. Vậy $w(C') = w(C) - w(A) + w(B) \le w(C)$, và $C'$ là một phủ rẻ nhất.
 
 *Phần 2.* Một đỉnh của $V_{1/2}$ không kề đỉnh nào trong $V_0$, vì $\frac12 + 0 < 1$. Vậy mỗi cạnh của $G$ có một đầu mút trong $V_1$, hoặc nó là một cạnh của $H$, và $V_1 \cup D$ là một phủ. Phủ $C'$ của phần 1 gồm $V_1$ và một phủ của $H$. Do đó $w(V_1 \cup D) \le w(C')$.
 
@@ -67,7 +67,7 @@ Bây giờ giả sử các trọng số bằng 1. Nếu bài toán quy hoạch c
 Vậy ta có thể lấy $V_1$, bỏ $V_0$, và làm việc trên $H$. Phần có các giá trị một nửa là phần lõi khó của bài toán. Trong phần thứ hai với các trọng số bằng 1, một lõi lớn cho ta biết rằng mọi phủ đều lớn. Nếu ta hỏi có phủ nào với nhiều nhất $k$ đỉnh không, thì $H$ có nhiều nhất $2(k - \lvert V_1 \rvert)$ đỉnh, hoặc câu trả lời là không. Sau bước này, cỡ của $G$ không còn quan trọng. Với các trọng số tổng quát, cận cho số đỉnh không còn đúng, vì $H$ có thể chứa nhiều đỉnh có trọng số 0.
 
 ::: pitfall pit:lpro-three (Giá trị một nửa là điều đặc biệt)
-Định lý sai với các bất đẳng thức có ba ẩn. Nếu một hàng có dạng $x_u + x_v + x_w \ge 1$, thì các phần ba có thể xuất hiện, như trong Mục 10.1. Các giá trị một nửa có được là nhờ mỗi cạnh có hai đầu mút.
+Định lý sai với các bất đẳng thức có ba ẩn. Nếu một hàng có dạng $x_u + x_v + x_w \ge 1$, thì các giá trị một phần ba có thể xuất hiện, như trong Mục 10.1. Các giá trị một nửa có được là nhờ mỗi cạnh có hai đầu mút.
 :::
 
 ::: check chk:lpro-half-integral

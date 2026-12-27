@@ -9,7 +9,7 @@ reviewed_by: ""
 Một thị trấn lập kế hoạch cho các trạm cứu hỏa. Thị trấn có bảy khu phố và bảy địa điểm có thể đặt trạm, và mỗi khu phố cần một trạm ở gần. Một bài toán quy hoạch tuyến tính tìm được ngay câu trả lời rẻ nhất: xây hai phần ba trạm ở chỗ này, một phần ba trạm ở chỗ kia, và nửa trạm ở mỗi nơi trong ba địa điểm khác. Không ai xây được như thế. @fig:lpro-opening cho thấy câu trả lời kỳ lạ này bên cạnh một phương án thật.
 
 ::: figure fig:lpro-opening {fig=c7-lpro-opening width=0.98}
-Bảy khu phố từ a đến g và bảy địa điểm từ 1 đến 7 cho trạm cứu hỏa. Một đoạn thẳng có nghĩa là trạm ở địa điểm đó thì gần khu phố đó. (a) Nghiệm tốt nhất của bài toán quy hoạch tuyến tính. Phần tô màu của một hình tròn là phần của trạm được xây ở đó, và các phần có tổng $\frac{19}{6}$. (b) Một phương án thật tốt nhất với bốn trạm, ở các địa điểm 1, 2, 5 và 6.
+Bảy khu phố từ a đến g và bảy địa điểm từ 1 đến 7 cho trạm cứu hỏa. Một đoạn thẳng có nghĩa là trạm ở địa điểm đó thì gần khu phố đó. (a) Nghiệm tốt nhất của bài toán quy hoạch tuyến tính. Phần tô màu của một hình tròn là phần của trạm được xây ở đó, và các phần có tổng $\frac{19}{6}$. (b) Một phương án tốt nhất trong các phương án thật, với bốn trạm ở các địa điểm 1, 2, 5 và 6.
 :::
 
 Câu trả lời kỳ lạ này có ích ở hai điểm. Giá trị $\frac{19}{6}$ của nó là một cận: phương án thật nào cũng cần ít nhất bốn trạm. Và các phần gợi ý nên xây ở đâu. Một địa điểm có phần lớn thì có lẽ là một địa điểm tốt. Vậy ta tính các phân số, rồi biến chúng thành các số nguyên. Câu hỏi của chương này là việc đó tốn bao nhiêu. Với các bài toán ở đây, ta chứng minh được một cái giá trước khi thấy thể hiện: nhiều nhất hai lần cận, nhiều nhất ba lần, hoặc nhiều nhất một lôgarit.

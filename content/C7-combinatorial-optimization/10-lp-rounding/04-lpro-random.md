@@ -73,7 +73,7 @@ for v := range q {
 ```
 
 ::: proposition prop:lpro-derandomize (Removing the coin) {lean="none: the statement is about an algorithm; checked by the Go tests"}
-Let $p_1, \dots, p_n \in [0, 1]$. The method above ends with truth values whose clauses have at least the weight $\mathbb{E}(p)$. If we recompute only the clauses that contain the variable, it needs $O(n + \sum_j k_j)$ operations on numbers. For rational $p_i$ and $w_j$, exact arithmetic runs in polynomial time.
+Let $p_1, \dots, p_n \in [0, 1]$. The method above ends with truth values whose true clauses have at least the weight $\mathbb{E}(p)$. If we recompute only the clauses that contain the variable, it needs $O(n + \sum_j k_j)$ operations on numbers. For rational $p_i$ and $w_j$, exact arithmetic runs in polynomial time.
 :::
 
 ::: proof

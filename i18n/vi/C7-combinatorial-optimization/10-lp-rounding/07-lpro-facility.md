@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một chuỗi có sáu cửa hàng và muốn mở các kho hàng để cung cấp cho chúng. Có ba địa điểm có thể dùng, và chi phí để mở chúng là 4, 2 và 4. Bảng cho các khoảng cách dọc theo đường phố của một thị trấn. Mỗi cửa hàng được cung cấp từ địa điểm mở gần nhất. Ta muốn tổng của các chi phí mở và mọi khoảng cách là nhỏ nhất.
+Một chuỗi có sáu cửa hàng và muốn mở các kho hàng để cung cấp hàng cho chúng. Có ba địa điểm có thể dùng, và chi phí để mở chúng là 4, 2 và 4. Bảng cho các khoảng cách dọc theo đường phố của một thị trấn. Mỗi cửa hàng được cung cấp từ địa điểm mở gần nhất. Ta muốn tổng của các chi phí mở và mọi khoảng cách là nhỏ nhất.
 
 | | Cửa hàng 1 | Cửa hàng 2 | Cửa hàng 3 | Cửa hàng 4 | Cửa hàng 5 | Cửa hàng 6 | Chi phí mở |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -17,7 +17,7 @@ Một chuỗi có sáu cửa hàng và muốn mở các kho hàng để cung c�
 Có bảy tập địa điểm khác rỗng, nên bạn có thể thử tất cả. Tập tốt nhất mở các địa điểm 2 và 3 và có chi phí $6 + 20 = 26$.
 
 ::: definition def:lpro-facility (Bài toán đặt cơ sở phục vụ) {lean="none: Mathlib không có các bài toán đặt địa điểm"}
-Cho các địa điểm $1, \dots, m$ với các chi phí mở $f_i \ge 0$, các khách hàng $1, \dots, n$, và các khoảng cách $d_{ij} \ge 0$, với $m, n \ge 1$. **Bài toán đặt cơ sở phục vụ** yêu cầu tìm một tập địa điểm khác rỗng $O$ có giá trị nhỏ nhất của
+Cho các địa điểm $1, \dots, m$ với các chi phí mở $f_i \ge 0$, các khách hàng $1, \dots, n$, và các khoảng cách $d_{ij} \ge 0$, với $m, n \ge 1$. **Bài toán đặt cơ sở phục vụ** yêu cầu tìm một tập địa điểm khác rỗng $O$ làm cho tổng sau nhỏ nhất:
 $$ \sum_{i \in O} f_i + \sum_{j=1}^{n} \min_{i \in O} d_{ij} . $$
 Bài toán là *mêtric* nếu với mọi địa điểm $i, i'$ và mọi khách hàng $j, j'$ ta có
 $$ d_{ij} \le d_{ij'} + d_{i'j'} + d_{i'j} . $$ {#eq:lpro-detour}
@@ -39,7 +39,7 @@ Hãy đọc nó như sau. Khách hàng $j$ trả tổng cộng $\alpha_j$. Một
 **Đầu ra.** Một tập khác rỗng $O$ các địa điểm mở, và một nghiệm chấp nhận được $(\alpha, \beta)$ của @eq:lpro-facility-dual.
 
 1. *Pha một.* Một đồng hồ bắt đầu từ 0. Mỗi khách hàng $j$ đều hoạt động, và $\alpha_j$ là thời gian. Khi thời gian lớn hơn $d_{ij}$, khách hàng $j$ trả $\beta_{ij} = \alpha_j - d_{ij}$ cho địa điểm $i$.
-2. Nếu một địa điểm $i$ đã thu được $f_i$, thì nó *được trả đủ*. Mọi khách hàng đang hoạt động có $d_{ij} \le$ thời gian dừng lại, và $\alpha_j$ giữ cố định. Nếu một khách hàng đang hoạt động đạt khoảng cách $d_{ij}$ đến một địa điểm $i$ đã được trả đủ, thì khách hàng này cũng dừng lại. Trong cả hai trường hợp, $i$ là *nhân chứng* của $j$. Pha một kết thúc khi mọi khách hàng đã dừng.
+2. Nếu một địa điểm $i$ đã thu được $f_i$, thì nó *được trả đủ*. Khi đó mọi khách hàng đang hoạt động có $d_{ij}$ không lớn hơn thời gian hiện tại đều dừng lại, và $\alpha_j$ giữ cố định. Nếu thời gian đạt đến khoảng cách $d_{ij}$ từ một khách hàng đang hoạt động $j$ đến một địa điểm $i$ đã được trả đủ, thì khách hàng này cũng dừng lại. Trong cả hai trường hợp, $i$ là *nhân chứng* của $j$. Pha một kết thúc khi mọi khách hàng đã dừng.
 3. *Pha hai.* Hai địa điểm được trả đủ có *xung đột* với nhau nếu một khách hàng nào đó đã trả một phần góp dương cho cả hai. Đi qua các địa điểm được trả đủ theo thứ tự mà chúng được trả đủ. Mở một địa điểm nếu nó không xung đột với một địa điểm đang mở.
 4. Mỗi khách hàng đi đến địa điểm mở gần nhất.
 :::
@@ -74,7 +74,7 @@ trong đó $L$ là giá trị của @eq:lpro-facility-program. Pha một có nhi
 *Các khách hàng còn lại.* Giả sử $j$ không trả tiền cho địa điểm mở nào, và gọi $i$ là nhân chứng của $j$. Khi đó $d_{ij} \le \alpha_j$ và $t_i \le \alpha_j$. Nếu $i \in O$, thì đường đi tốn nhiều nhất $\alpha_j$. Nếu $i \notin O$, thì $i$ xung đột với một $i' \in O$ nào đó, và có một khách hàng $j'$ có các phần góp dương cho cả hai. Vậy $d_{ij'} < \alpha_{j'}$ và $d_{i'j'} < \alpha_{j'}$. Ta đã thấy rằng $\alpha_{j'} \le t_i$, nên $\alpha_{j'} \le t_i \le \alpha_j$. Đường vòng @eq:lpro-detour, với tên của hai địa điểm đổi chỗ cho nhau, cho
 $$ d_{i'j} \le d_{i'j'} + d_{ij'} + d_{ij} \le \alpha_{j'} + \alpha_{j'} + \alpha_j \le 3 \alpha_j . $$
 
-*Tổng.* Một khách hàng thuộc loại thứ nhất gây ra chi phí $\alpha_j$, kể cả phần góp của khách hàng này vào chi phí mở, và một khách hàng thuộc loại thứ hai gây ra chi phí nhiều nhất $3 \alpha_j$. Địa điểm mở gần nhất ít nhất cũng tốt bằng. Vậy ngay cả $3 \sum_{i \in O} f_i$ cộng với mọi đường đi cũng nhiều nhất là $3 \sum_j \alpha_j$. Có một địa điểm được trả đủ, và địa điểm đầu tiên theo thứ tự thì mở, nên $O$ khác rỗng. Đối ngẫu yếu cho phần còn lại.
+*Tổng.* Một khách hàng thuộc loại thứ nhất gây ra chi phí $\alpha_j$, kể cả phần góp của khách hàng này vào chi phí mở, và một khách hàng thuộc loại thứ hai gây ra chi phí nhiều nhất $3 \alpha_j$. Địa điểm mở gần nhất ít nhất cũng tốt như vậy. Vậy ngay cả $3 \sum_{i \in O} f_i$ cộng với mọi đường đi cũng nhiều nhất là $3 \sum_j \alpha_j$. Có một địa điểm được trả đủ, và địa điểm đầu tiên theo thứ tự thì mở, nên $O$ khác rỗng. Đối ngẫu yếu cho phần còn lại.
 :::
 
 Một địa điểm có $f_i = 0$ được trả đủ ở thời điểm 0 và không có người trả tiền nào. Vậy nó không có xung đột nào, và nó luôn mở. Điều này hợp lý, vì việc mở nó không tốn gì. Nếu trước hết ta sắp xếp mọi khoảng cách, thì pha một chạy trong $O(mn \log (mn))$ bước [@jainvazirani2001].
