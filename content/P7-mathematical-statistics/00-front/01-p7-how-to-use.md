@@ -16,7 +16,7 @@ The twelve chapters of this book, with short titles, in frames for the four part
 
 ## Why read it
 
-A method of statistics is used by many people who never see why it works. A theorem of this book says when it works and what it costs. Some of these theorems are surprises. To estimate three unrelated means with a small total error, you should not use the three sample means. A test can be the best one for each single alternative on one side, and no test is the best one for both sides. If you test 10,000 hypotheses, you can choose a list of discoveries so that the mean share of false ones is at most 5 percent, and you need not know how many hypotheses are true.
+A method of statistics is used by many people who never see why it works. A theorem of this book says when it works and what it costs. Some of these theorems are surprises. To estimate three unrelated means with a small total error, you should not use the three sample means. A test can be the best one for each single alternative on one side, and no test is the best one for both sides. Suppose that you test 10,000 hypotheses. You can choose a list of discoveries so that the mean share of false ones is at most 5 percent. For this you need not know how many hypotheses are true.
 
 A lower bound also saves work. If you know that no estimate of a curve with one derivative has an error of a smaller order than $n^{-1/3}$, you stop looking for one. You then ask which further fact about the curve would help.
 
@@ -41,9 +41,9 @@ The book is for students in the first year of a graduate program who have finish
 
 You do not need stochastic processes, information theory or functional analysis beyond one theorem on convex sets. You need these parts of earlier books.
 
-- From P2: Chapters 2, 3, 4 and 6 on sampling laws, estimators, likelihood and tests. Also Section 1.5 on the empirical distribution function, Sections 7.1 to 7.5 on Bayes, Sections 8.7 and 8.8 on rank tests, Section 9.5 on the bootstrap, Section 10.6 on hat values, Section 11.3 on mean squares, and Sections 12.5 to 12.9 on the normal linear model.
-- From P3: Chapter 5 on weak convergence and Sections 9.2 to 9.7 on conditional expectations and conditional laws. These two are used most. Also Sections 1.4, 2.4, 2.5 and 2.7, Section 4.5 on the strong law, Sections 6.2, 6.6 and 6.8 on characteristic functions, Sections 7.3 and 7.5 on central limit theorems, and Sections 8.4, 8.6, 10.5 and 11.8.
-- From P8: Sections 1.4 and 1.6 on tail bounds, Section 5.4 on relative entropy, and Sections 9.2 to 9.7, 10.2, 10.3 and 10.5 on symmetrization, VC classes and chaining. Except for Section 5.4 and the tail bounds, only Chapter 7 uses them.
+- From P2: Chapters 2, 3, 4 and 6 on sampling laws, estimators, likelihood and tests. Also Section 1.5 on the empirical distribution function, Sections 7.1 to 7.5 on Bayes, and Sections 8.7 and 8.8 on rank tests. Then Section 9.5 on the bootstrap, Section 10.6 on hat values and Section 11.3 on mean squares. Last, Sections 12.5 to 12.9 on the normal linear model.
+- From P3: Chapter 5 on weak convergence and Sections 9.2 to 9.7 on conditional expectations and conditional laws. These two are used most. Also Sections 1.4, 2.4, 2.5 and 2.7, and Section 4.5 on the strong law. Then Sections 6.2, 6.6 and 6.8 on characteristic functions, and Sections 7.3 and 7.5 on central limit theorems. Last, Sections 8.4, 8.6, 10.5 and 11.8.
+- From P8: Sections 1.4 and 1.6 on tail bounds, and Section 5.4 on relative entropy. Also Sections 9.2 to 9.7, 10.2, 10.3 and 10.5 on symmetrization, VC classes and chaining. Except for Section 5.4 and the tail bounds, only Chapter 7 uses them.
 - From P1: Section 7.5 on covariance and Section 10.3 on Hoeffding's inequality.
 - From N6: Chapters 6 and 7 on limits and on products of measures, Sections 8.2, 8.5 and 8.7 on the spaces $L_p$, and Sections 9.5 and 9.6 on densities. Sections 4.6 and 10.5 are used once each.
 - From N2: Section 2.3 on compact sets, Section 6.4 on Taylor's formula, and Sections 8.3 and 8.5 on inverse and implicit functions.
@@ -125,4 +125,4 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - The path to P16 Causal Inference: Sections 1.2, 1.3, 1.5, 2.2, 2.3, 3.4, 3.5, 4.9, 5.2 to 5.6 and 6.2. Then read Sections 10.2 to 10.6, 11.2 to 11.5, 12.1 to 12.7 and 12.10.
 - The path to P17 Bayesian Nonparametrics: Sections 1.2, 1.3, 1.5, 2.2 to 2.4, 3.4, 4.9 and 5.2 to 5.5. Then read Sections 8.2, 8.4 to 8.8, 10.2 to 10.6 and 11.2 to 11.8.
 - The path to P18 Distribution-Free Inference: Sections 1.2 to 1.6, 1.8, 4.2 to 4.5, 4.8 and 9.2 to 9.6.
-- A course of one semester: Sections 1.2 to 1.6, 2.2 to 2.4, 2.6, 3.2, 3.4, 3.5, 4.2 to 4.4, 4.9 and 5.2 to 5.5. Then read Sections 6.2, 6.3, 6.6, 10.2 to 10.6 and 12.1 to 12.6.
+- A course of one semester: Sections 1.2 to 1.6, 2.2 to 2.4, 2.6, 3.2, 3.4 and 3.5. Then read Sections 4.2 to 4.4, 4.9 and 5.2 to 5.5. The last part is Sections 6.2, 6.3, 6.6, 10.2 to 10.6 and 12.1 to 12.6.
