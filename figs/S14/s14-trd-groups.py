@@ -14,7 +14,7 @@ def mean(pts):
     return (Fraction(sum(x for x, _ in pts), len(pts)), Fraction(sum(y for _, y in pts), len(pts)))
 
 
-@figure("s14-trd-groups", size=(FULL * 0.6, 3.0), alt="The scatter plot of the eight students. A dotted vertical line at arm span 163 splits the dots into a left group of four, drawn hollow, and a right group of four, drawn filled. A square mark A at (156, 156) is the point of the means of the left group, and B at (168, 168) of the right group. The line through A and B is y = x. A third mark M at (162, 162) lies on it, between A and B.")
+@figure("s14-trd-groups", size=(FULL * 0.6, 3.0), alt="The scatter plot of the eight students. A dotted vertical line at arm span 163 splits the dots into a left group of four, drawn hollow, and a right group of four, drawn filled. A large dot A at (156, 156) is the point of the means of the left group, and a large dot B at (168, 168) is that of the right group. The line through A and B is y = x. A third large dot M at (162, 162) lies on it, between A and B.")
 def groups(c):
     A, B, M = mean(DATA[:4]), mean(DATA[4:]), mean(DATA)
     assert A == (156, 156) and B == (168, 168) and M == (162, 162)

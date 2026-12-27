@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.03pt" height="81.62pt" viewBox="0 0 359.03 81.62">
 <!-- figure s9-dnl-opening from figs/S9/s9-dnl-opening.py, function opening; fig:dnl-opening -->
-<metadata id="m3-figure">{"name": "s9-dnl-opening", "source": "figs/S9/s9-dnl-opening.py", "function": "opening", "labels": ["fig:dnl-opening"], "sha256": "8cd024bf6718becda44ea69f0520f9ffe39c7ca8ddbf079161606ca84f311b6e", "alt": "A double number line with kilograms 0, 1.5, 3 and 4.5 on top and prices 0, 4, 8 and an unknown below."}</metadata>
+<metadata id="m3-figure">{"name": "s9-dnl-opening", "source": "figs/S9/s9-dnl-opening.py", "function": "opening", "labels": ["fig:dnl-opening"], "sha256": "2421b188c5a069a0d4aded23c089ec1bb367444e1cde36ea20d35d3896033021", "alt": "A double number line with kilograms 0, 3 and 4.5 on top and prices 0, 8 and a question mark below; both lines have a tick without a number halfway from 0 to 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.36pt" height="184.25pt" viewBox="0 0 349.36 184.25">
 <!-- figure g16-lagr-fixed-points from figs/G16/g16-lagr-fixed-points.py, function fixed; fig:lagr-fixed-points -->
-<metadata id="m3-figure">{"name": "g16-lagr-fixed-points", "source": "figs/G16/g16-lagr-fixed-points.py", "function": "fixed", "labels": ["fig:lagr-fixed-points"], "sha256": "ba613a2b60699443d1d8c5956c4305cae55aaf8bc41f29dd98abfb24cc0fb5be", "alt": "Two squares with the same marks: a dot at each of the four corners, two small circles on the diagonal, and small squares at the center and at the middle of each side. In the left square three straight lines join the small squares, and gray curves run around the corner dots and around the two circles. In the right square there are many short blue arrows. They are short near the marks, longer between them, and turn around the two circles."}</metadata>
+<metadata id="m3-figure">{"name": "g16-lagr-fixed-points", "source": "figs/G16/g16-lagr-fixed-points.py", "function": "fixed", "labels": ["fig:lagr-fixed-points"], "sha256": "3ee73999ffd033068293341eae014dbbb76bac32085e5acacd06e364a6950cc3", "alt": "Two squares with the same marks: a dot at each of the four corners, two small circles on the diagonal, and small squares at the center and at the middle of each side. In the left square straight lines join the small squares, and gray curves run around the corner dots and around the two circles. In the right square there are many short blue arrows. They are short near the marks, longer between them, and turn around the two circles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

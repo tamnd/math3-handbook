@@ -1,0 +1,5 @@
+# The labels of figs/C7/c7-fcut-residual.py in Vietnamese.
+'(a)~the flow': '(a)~luồng'
+'(b)~residual arcs with their costs': '(b)~các cung thặng dư với chi phí'
+alt:
+  c7-fcut-residual: 'Hai đồ thị có hướng có các nhà máy P và Q ở bên trái và các cửa hàng X, Y và Z ở bên phải. Bên trái: các cung nét liền với luồng PX 3, PZ 2, QY 2 và QZ 2, và các cung nét đứt PY và QX với luồng 0. Bên phải: sáu cung thuận nét liền với các chi phí PX 2, PY 3, PZ 6, QX 4, QY 1 và QZ 2, và bốn cung ngược nét đứt với các chi phí XP trừ 2, ZP trừ 6, YQ trừ 1 và ZQ trừ 2. Các cung PY, YQ, QZ và ZP được vẽ đậm.'

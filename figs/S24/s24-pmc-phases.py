@@ -12,7 +12,8 @@ for t in (0.2, 1.1, 2.9):
     assert abs(math.cos(2 * t) - (2 * x * x - 1)) < 1e-12
 
 ALT = ("Three panels in dashed squares. Panel a: an arc of an upward parabola from (-1, 1) down to (0, -1) and up to "
-       "(1, 1). Panel b: a closed curve shaped like a bent loop. Panel c: a figure eight lying on its side.")
+       "(1, 1). Panel b: a closed curve like a bent figure eight, which crosses itself once below the middle of the "
+       "square. Panel c: a figure eight lying on its side.")
 
 
 @figure("s24-pmc-phases", size=(WIDE, 1.75), panels=3, aspect="equal", alt=ALT)

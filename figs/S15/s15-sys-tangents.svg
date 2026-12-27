@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.38pt" height="195.48pt" viewBox="0 0 302.38 195.48">
 <!-- figure s15-sys-tangents from figs/S15/s15-sys-tangents.py, function tangents; fig:sys-tangents -->
-<metadata id="m3-figure">{"name": "s15-sys-tangents", "source": "figs/S15/s15-sys-tangents.py", "function": "tangents", "labels": ["fig:sys-tangents"], "sha256": "8a3ac5393b26fc676f6188af7b74d6eb5b7491269db0d28ba85d7966d1afe672", "alt": "An upward parabola through the origin with four tangent lines. They touch the parabola at (-1, 1), (0, 0), (1, 1) and (2, 4). The tangent at the origin is the x-axis. Each tangent meets the y-axis at a hollow point at the heights -1, 0, -1 and -4."}</metadata>
+<metadata id="m3-figure">{"name": "s15-sys-tangents", "source": "figs/S15/s15-sys-tangents.py", "function": "tangents", "labels": ["fig:sys-tangents"], "sha256": "25e1a92bfb1f373c7b0f857fcff57a5a9fec2473d04cce83a53f3de7f0df1d01", "alt": "An upward parabola through the origin with four tangent lines. They touch the parabola at (-1, 1), (0, 0), (1, 1) and (2, 4). The tangent at the origin is the x-axis. The other tangents meet the y-axis at two hollow points: the first and the third at height -1, the last at height -4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

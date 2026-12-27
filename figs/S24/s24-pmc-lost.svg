@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="275.59pt" height="133.5pt" viewBox="0 0 275.59 133.5">
 <!-- figure s24-pmc-lost from figs/S24/s24-pmc-lost.py, function lost; fig:pmc-lost -->
-<metadata id="m3-figure">{"name": "s24-pmc-lost", "source": "figs/S24/s24-pmc-lost.py", "function": "lost", "labels": ["fig:pmc-lost"], "sha256": "38e7ae95d161cdfe76b25c813d94c16d2e0a20267f9776eb8e778cf713d2e84f", "alt": "Two panels. Panel a: the dashed line x + y = 1 across the axes, with the thick segment from (0, 1) to (1, 0) on it, marked with a double arrow. Panel b: the dashed parabola y = x squared, with its right half thick."}</metadata>
+<metadata id="m3-figure">{"name": "s24-pmc-lost", "source": "figs/S24/s24-pmc-lost.py", "function": "lost", "labels": ["fig:pmc-lost"], "sha256": "f0496254c4163818816a18cbec7ba59fd9064f8eb23333eea6ac52b37c76e49c", "alt": "Two panels. Panel a: the dashed line x + y = 1 across the axes, with the thick segment from (0, 1) to (1, 0) on it, with a dot at each end. Panel b: the dashed parabola y = x squared, with its right half thick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
