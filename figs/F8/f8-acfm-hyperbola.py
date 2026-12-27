@@ -35,7 +35,7 @@ def hyperbola(p, q):
     p.path([(-2.6, 0), (2.6, 0)], color="accent", width=2.2)
     p.point((0, 0), r=2.6, hollow=True, color="accent")
     p.label((1.3, 1 / 1.3), "xy = 1", pos="above right", size="footnotesize", color="accent")
-    p.label((-2.3, 0), r"x \neq 0", pos="below", size="footnotesize", color="accent", gap=4)
+    p.label((1.9, 0), r"x \neq 0", pos="below", size="footnotesize", color="accent", gap=4)
     p.caption = "the shadow of the hyperbola"
 
     q.region([(-2.6, -2.6), (2.6, -2.6), (2.6, 2.6), (-2.6, 2.6)], color="accent", k=0.85)

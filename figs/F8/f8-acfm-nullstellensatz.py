@@ -24,7 +24,7 @@ for r in range(-3, 4):
             assert mul((Q(r), Q(s)), (r / n, -s / n)) == (1, 0)
 
 ALT = ("Three nested boxes: K inside K[x]/m inside L. The point xi, the tuple of the classes of the variables, lies in "
-       "the middle box and is a zero of I. A curved arrow goes from L back to K with the words: a common zero exists.")
+       "the middle box and is a zero of I. An arrow goes from L back to K with the words: a common zero exists.")
 
 
 @figure("f8-acfm-nullstellensatz", size=(FULL * 0.9, 2.1), alt=ALT)
@@ -36,6 +36,6 @@ def nullstellensatz(c):
     c.label((4.8, 2.25), r"K[x] / \mathfrak{m}", pos="center", size="small")
     c.label((8.6, 2.6), "L", pos="center")
     c.point((4.8, 1.25), r"\xi", pos="right", r=2.8, color="accent")
-    c.text((4.8, 1.25), "a zero of I", pos="below", size="footnotesize", gap=6)
-    c.arrow((7.7, 1.2), (3.3, 0.15), color="accent", width=0.8)
-    c.text((7.95, 0.75), "a common zero exists", pos="center", size="footnotesize", halo=True)
+    c.text((4.8, 1.25), "a zero of $I$", pos="below", size="footnotesize", gap=6)
+    c.arrow((8.8, 1.75), (3.3, 1.75), color="accent", width=0.8)
+    c.text((7.7, 1.75), "a common zero exists", pos="above", size="footnotesize", gap=3)

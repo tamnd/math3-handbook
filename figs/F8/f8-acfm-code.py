@@ -50,7 +50,7 @@ def codefig(p, q):
     p.caption = r"the set $F$"
 
     q.view(-1.2, 2.3, -1.4, 3.6)
-    q.axes(-1.0, 2.0, -1.2, 3.2, xticks=(1, 2), yticks=(1, 2, 3), xlabel="u_1", ylabel="t")
+    q.axes(-1.0, 2.0, -1.2, 3.2, xticks=(1,), yticks=(2, 3), xlabel="u_1", ylabel="t", zero="")
     for k, (a1, a2) in enumerate(F):
         q.function(lambda u, a1=a1, a2=a2: a1 * u + a2, -1.0, 2.0, color="accent", width=1.0,
                    dash=("solid", "dashed", "dotted")[k])
