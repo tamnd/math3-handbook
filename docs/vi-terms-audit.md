@@ -6779,6 +6779,12 @@ Words that need a choice:
 | the cut stays (it is not free); every other cut goes away | phép cắt ở lại; mọi phép cắt khác đều khử được |
 | truth formula; a formula defines a function in a theory | công thức chân lý; công thức định nghĩa một hàm trong một lý thuyết |
 | pigeonhole principle; remainder; common divisor | nguyên lý Dirichlet; số dư; ước chung |
+| length of a number; zeros in front | độ dài của một số; các chữ số 0 ở đầu |
+| basic function; to cut off a value, cut-off | hàm cơ sở; cắt giá trị, phép cắt giá trị (khác với phép cắt của phép suy dẫn) |
+| base theory; ordinary induction | lý thuyết nền; quy nạp thông thường |
+| polynomial hierarchy; the hierarchy collapses; oracle | hệ phân cấp đa thức; hệ phân cấp sụp đổ; lời sấm |
+| extended resolution; extended Frege system | phép hợp giải mở rộng; hệ Frege mở rộng |
+| integer square root; carry | căn bậc hai nguyên; số nhớ |
 
 Terms that the plan homes, by chapter:
 

@@ -9,10 +9,11 @@ BIG = [9.6, 10.9, 11.6]   # the elements y with theta(c, y)
 assert all(x < CUT for x, _ in TERMS) and all(x > CUT for x in BIG)
 
 HI = 1.6
-ALT = ("A horizontal line with an arrow at its right end. Its left part lies in a pale band, which is marked I by a brace below it. In the band "
-       "are five points, from the left: zero, c, c plus c, c times c, and c times c times c, and then three dots. The right edge of the band "
-       "is dashed. To the right of it are three dark points under the words here are the y with theta of c and y. A longer brace above the "
-       "whole line is marked M.")
+ALT = ("A horizontal line with an arrow at its right end. Its left part lies in a pale band, which is marked I "
+       "by a brace below it. In the band are five points, from the left: zero, c, c plus c, c times c, and c "
+       "times c times c, and then three dots. The right edge of the band is dashed. To the right of it are three "
+       "dark points, and below them stand the words y with theta of c and y. A longer brace above the whole line "
+       "is marked M.")
 
 
 @figure("f13-barm-parikh", size=(FULL, HI), alt=ALT)

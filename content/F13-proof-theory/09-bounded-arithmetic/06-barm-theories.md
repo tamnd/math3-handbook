@@ -14,7 +14,7 @@ Both kinds of theories have the same base, a theory $\mathsf{BFP}$ in the langua
 4. for cutting numbers: $\mathrm{sh}(x, x) = 0$; for the number $\mathrm{top}(x, u)$ that the first $u$ digits of $x$ form, $\mathrm{top}(x, 0) = 0$, $\mathrm{top}(x, u) = x$ for $u \ge |x|$, and $\lfloor \mathrm{top}(x, S(u)) / 2 \rfloor = \mathrm{top}(x, u)$ for $u < |x|$;
 5. for pairs: $\langle y, z \rangle = (y + z) \cdot (y + z) + y$ does not fall when $y$ or $z$ grows; $\ell(\langle y, z \rangle) = y$ and $r(\langle y, z \rangle) = z$.
 
-All axioms are true for the natural numbers. The list has what the proofs in this chapter use, and it is not a minimal one. From the pair $n$ one gets $y + z$ as the square root of $n$, and so $\ell$ and $r$ are in $\mathsf{FP}$.
+All axioms are true for the natural numbers. The list has what the proofs in this chapter use, and it is not a minimal one. From the pair $n$ one gets $y + z$ as the integer square root of $n$, and so $\ell$ and $r$ are in $\mathsf{FP}$.
 
 Here the cut-off is useful. For each sign $f$ the theory $\mathsf{BFP}$ *proves* $f(\vec{x}) \le b_f(\vec{x})$ for some term $b_f$ with $0, S, +, \cdot, \#$. We see this by induction on the definition of $f$. For a recursion the axioms say $f \le g + k$, so $b_g + b_k$ is good. For a composition put the bounds of the inner functions into the bound of the outer one. The bounds do not fall when their arguments grow.
 

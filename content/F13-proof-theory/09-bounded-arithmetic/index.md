@@ -35,4 +35,4 @@ After this chapter you can:
 
 From F2 you need bounded formulas and the theorem of compactness (@def:pa-delta-zero, @thm:lsk-compactness). From F5 you need the time of a machine and the classes P and NP (@def:pnp-time, @def:pnp-time-class, @def:pnp-np). From Chapter 8 you need the theory $\mathsf{I}\Sigma_0$ (@def:frag-sigma-induction), and for @sec:barm-witnessing also @thm:frag-free-cut and the proof of @lem:frag-witnessing.
 
-If you want the main theorem soon, read Sections 9.3 to 9.7. They do not use Section 9.2.
+If you want the main theorem soon, read Sections 9.3 to 9.7. Their proofs do not use Section 9.2.

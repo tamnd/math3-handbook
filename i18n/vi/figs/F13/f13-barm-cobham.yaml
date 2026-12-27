@@ -1,0 +1,8 @@
+# The labels of figs/F13/f13-barm-cobham.py in Vietnamese.
+'the digits of $z$': 'các chữ số của $z$'
+'the values': 'các giá trị'
+'remove 1': 'bỏ 1'
+'remove 0': 'bỏ 0'
+'no digit': 'không có chữ số'
+alt:
+  f13-barm-cobham: "Hai cột với tám hàng. Cột trái có các số 99, 49, 24, 12, 6, 3, 1 và 0 từ trên xuống dưới, mỗi số với các chữ số nhị phân của nó, từ 1100011 cho đến khi không còn chữ số nào. Các mũi tên đi xuống từ mỗi số đến số tiếp theo, và bên cạnh mỗi mũi tên là chữ số bị bỏ đi: 1, 1, 0, 0, 0, 1, 1. Một mũi tên dẫn từ 0 đến hộp thấp nhất của cột phải, hộp này có “f(0) = g”. Các mũi tên đi lên trong cột phải cho đến f(99), và mỗi hộp nói rằng giá trị được tính bằng h từ giá trị của hộp ở dưới."

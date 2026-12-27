@@ -1,0 +1,4 @@
+# The labels of figs/F13/f13-barm-smash.py in Vietnamese.
+'$n \text{, the length of } x$': '$n \text{, độ dài của } x$'
+alt:
+  f13-barm-smash: "Bốn đường cong theo độ dài n của x, từ 2 đến 64. Các vạch trên trục ngang là 2, 4, 8, 16, 32 và 64, cách đều nhau. Các vạch trên trục đứng là 1, 4, 16, 64, 256, 1024 và 4096, cũng cách đều nhau. Các độ dài của x và của “x · x” là hai đường thẳng song song có độ dốc nhỏ. Độ dài của “x # x” gần như là một đường thẳng, dốc gấp đôi, và kết thúc ở phía trên 4096. Độ dài của 2 lũy thừa x là một đường cong đậm uốn lên trên. Nó cắt đường của “x # x” ở giữa 4 và 5 và ra khỏi hình ở phía trên, gần n bằng 13."
