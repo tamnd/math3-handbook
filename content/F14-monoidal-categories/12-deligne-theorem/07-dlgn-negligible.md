@@ -34,7 +34,7 @@ For $1_Z \otimes f$ we close $Z$ on the left. The mirror image of the lemma hold
 :::
 
 ::: example ex:dlgn-natural-quotient (The Deligne category at a natural number)
-Let $K$ have characteristic 0 and $t = n$. The functor $F \colon \operatorname{Rep}(S_t) \to \operatorname{Rep}_K(S_n)$ of @cor:dlgn-interpolation is full and keeps traces. So $f$ is negligible exactly if $F(f)$ is negligible. In $\operatorname{Rep}_K(S_n)$ this holds only for $0$: if $a \colon V \to W$ is not $0$, then by @thm:rphf-maschke there is $b \colon W \to V$ such that $b a$ is a projection onto a complement of $\ker a$. Its trace is the rank of $a$, and this is not $0$ in $K$. So the kernel of $F$ is $\mathcal{N}$, and $F$ gives an equivalence $\operatorname{Rep}(S_t) / \mathcal{N} \simeq \operatorname{Rep}_K(S_n)$. The traces alone find the representations of $S_n$ in the category of the diagrams.
+Let $K$ have characteristic 0 and $t = n$. The functor $F \colon \operatorname{Rep}(S_t) \to \operatorname{Rep}_K(S_n)$ of @cor:dlgn-interpolation is full and keeps traces. So $f$ is negligible exactly if $F(f)$ is negligible. In $\operatorname{Rep}_K(S_n)$ this holds only for $0$: if $a \colon V \to W$ is not $0$, then by @thm:rphf-maschke there is $b \colon W \to V$ such that $b a$ is a projection onto a complement of $\ker a$. Its trace is the rank of $a$, and this is not $0$ in $K$. So the kernel of $F$ is $\mathcal{N}$, and $F$ gives an equivalence $\operatorname{Rep}(S_t) / \mathcal{N} \simeq \operatorname{Rep}_K(S_n)$. So the diagrams and their traces know the representations of $S_n$.
 :::
 
 ## The quotient is semisimple
@@ -109,7 +109,7 @@ $$ J_3 \oplus (J_3 \otimes J_3) \cong J_2 \otimes (J_2 \oplus J_4) \cong J_1 \op
 The numbers of the blocks are unique, so $J_3 \otimes J_3 \cong J_1 \oplus J_3 \oplus J_5$. In $\mathsf{Ver}_5$ the last block is $0$. A functor as in the claim would send $X$ to a space with $N$ basis vectors and $N^2 = 1 + N$. No natural number has this property.
 :::
 
-The dimension of $X$ is $3$, and $3^2 = 9 = 1 + 3$ in characteristic 5. So $\mathsf{Ver}_5$ is a symmetric fusion category, all its objects have moderate growth, and it is no category of representations of a super group. The words "characteristic 0" in @thm:dlgn-deligne and @cor:dlgn-fusion are needed.
+The dimension of $X$ is $3$, and $3^2 = 9 = 1 + 3$ in characteristic 5. The object $X^{\otimes n}$ is the image of $J_3^{\otimes n}$, so its length is at most $3^n$. So $\mathsf{Ver}_5$ is a symmetric fusion category, its objects have moderate growth, and it is not the category of the representations of a super group. The words "characteristic 0" in @thm:dlgn-deligne and @cor:dlgn-fusion are needed.
 
 ::: check chk:dlgn-negligible
 1. Where does the proof of @thm:dlgn-semisimplification use that nilpotent endomorphisms have the trace $0$?
