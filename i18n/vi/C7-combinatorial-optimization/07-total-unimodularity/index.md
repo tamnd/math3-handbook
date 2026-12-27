@@ -12,7 +12,7 @@ Một cửa hàng photocopy mở cửa tám giờ mỗi ngày. Bà chủ biết 
 Sáu ca làm việc, được vẽ bằng các thanh trên tám giờ của một ngày. Hai cột bên phải ghi tiền công của một người và số người trong một kế hoạch rẻ nhất. Hai hàng cuối so sánh số người cần với số người có mặt.
 :::
 
-Không ai thuê được nửa người, nên câu trả lời phải gồm các số nguyên. Một bài toán quy hoạch tuyến tính không biết quy tắc này. Nó có thể trả lời bằng những phần hai và phần ba, và trong chương trước nó đã làm như vậy với sáu người chơi quần vợt. Nhưng với cửa hàng này thì khác. Dù bà chủ cần những số người nguyên nào, bài toán quy hoạch tuyến tính vẫn có một kế hoạch tối ưu gồm các số nguyên. Không ai yêu cầu nó cho số nguyên, vậy mà các số nguyên vẫn xuất hiện.
+Không ai thuê được nửa người, nên câu trả lời phải gồm các số nguyên. Một bài toán quy hoạch tuyến tính không biết quy tắc này. Nó có thể trả lời bằng những số như một nửa và một phần ba, và trong chương trước nó đã làm như vậy với sáu người chơi quần vợt. Nhưng với cửa hàng này thì khác. Dù bà chủ cần những số người nguyên nào, bài toán quy hoạch tuyến tính vẫn có một kế hoạch tối ưu gồm các số nguyên. Không ai yêu cầu nó cho số nguyên, vậy mà các số nguyên vẫn xuất hiện.
 
 Lý do nằm trong bảng gồm các số không và số một, cho biết ca nào có giờ nào. Mỗi phần vuông của bảng này có định thức 0, 1 hoặc $-1$. Một bảng như thế được gọi là *unimodular hoàn toàn*. Trong chương này, ta học cách nhận ra những bảng ấy, và thấy rằng các luồng, các đồ thị hai phía và các thứ tự đều có chúng.
 

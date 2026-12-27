@@ -25,11 +25,11 @@ Trong bài toán của xưởng ở @ex:tuni-plane, cho cả hai hàng trọng s
 :::
 
 ::: exercise exr:tuni-add-identity {level=2}
-Cho $A$ là một ma trận unimodular hoàn toàn. Dùng hai màu để chứng minh rằng $(A, I)$ unimodular hoàn toàn. Sau đó tìm một ma trận unimodular hoàn toàn mất tính chất này khi bạn thêm một hàng có mọi phần tử bằng 1.
+Cho $A$ là một ma trận unimodular hoàn toàn. Dùng hai màu để chứng minh rằng $(A, I)$ unimodular hoàn toàn. Sau đó tìm một ma trận unimodular hoàn toàn mà lại mất tính chất này khi bạn thêm một hàng có mọi phần tử bằng 1.
 :::
 
 ::: exercise exr:tuni-two-ones {level=2}
-Cho $A$ là một ma trận với các phần tử 0 và 1 và có đúng hai số 1 trong mỗi cột. Chứng minh rằng $A$ unimodular hoàn toàn khi và chỉ khi có thể chia các hàng thành hai lớp sao cho mỗi cột có một số 1 trong cả hai lớp.
+Cho $A$ là một ma trận với các phần tử 0 và 1 và có đúng hai số 1 trong mỗi cột. Chứng minh rằng $A$ unimodular hoàn toàn khi và chỉ khi có thể chia các hàng thành hai lớp sao cho mỗi cột có một số 1 trong mỗi lớp.
 :::
 
 ::: exercise exr:tuni-mixed-intervals {level=2}

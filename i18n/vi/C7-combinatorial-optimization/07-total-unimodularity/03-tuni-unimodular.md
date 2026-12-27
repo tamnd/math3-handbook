@@ -59,7 +59,7 @@ Gọi $C$ là một ma trận con vuông của ma trận mới. Ta so sánh nó 
 
 *Phần 1.* Chuyển vị của một ma trận vuông có cùng định thức, và một hoán vị các hàng hoặc các cột chỉ có thể đổi dấu định thức.
 
-*Phần 2.* Nếu ta xóa một hàng, thì $C$ là một ma trận con của $A$. Nếu $C$ chứa hai bản sao của một hàng, thì $\det C = 0$. Nếu nó chứa một bản sao, thì sai khác thứ tự các hàng, nó là một ma trận con của $A$. Thừa số $-1$ chỉ có thể đổi dấu của $\det C$. Theo phần 1, với các cột cũng vậy.
+*Phần 2.* Nếu ta xóa một hàng, thì $C$ là một ma trận con của $A$. Nếu $C$ chứa hai bản sao của một hàng, thì $\det C = 0$. Nếu nó chứa một bản sao, thì nó là một ma trận con của $A$, sai khác thứ tự các hàng. Thừa số $-1$ chỉ có thể đổi dấu của $\det C$. Theo phần 1, với các cột cũng vậy.
 
 *Phần 3.* Nếu $C$ không gặp hàng mới, thì nó là một ma trận con của $A$. Nếu nó gặp hàng mới chỉ ở các số không, thì $\det C = 0$. Trong trường hợp còn lại, $C$ chứa phần tử $\pm 1$ của hàng này. Ta khai triển theo hàng này (@prop:cofactor-expansion): $\det C$ là $\pm \det C'$, trong đó $C'$ là một ma trận con của $A$, hoặc là $\pm 1$ nếu $C$ chỉ có một hàng. Với các cột, hãy dùng phần 1.
 :::
@@ -87,7 +87,7 @@ Cho $A$ là một ma trận nguyên cỡ $m \times n$. Khi đó $A$ unimodular h
 ::: proof
 Giả sử $A$ unimodular hoàn toàn. Tập đa diện này có hệ $Mx \le d$ với $M = \binom{A}{-I}$ và $d = \binom{b}{0}$. Ma trận $M$ unimodular hoàn toàn theo @lem:tuni-operations. Vậy tập đa diện là nguyên theo @lem:tuni-integral.
 
-Bây giờ giả sử $A$ không unimodular hoàn toàn. Ta tìm một vế phải cho một góc không nguyên. Có một ma trận con vuông $B$ với các hàng $R$, các cột $J$ và $\lvert \det B \rvert \ge 2$. Gọi $k$ là số hàng của nó. Nếu $B^{-1}$ chỉ có các phần tử nguyên, thì $\det B \cdot \det B^{-1} = 1$ là tích của hai số nguyên, và $\det B$ phải là $\pm 1$. Vậy có một cột $B^{-1}e_i$ không nguyên. Chọn một số nguyên $t \ge 0$ đủ lớn để
+Bây giờ giả sử $A$ không unimodular hoàn toàn. Ta tìm một vế phải sao cho tập đa diện có một góc không nguyên. Có một ma trận con vuông $B$ với các hàng $R$, các cột $J$ và $\lvert \det B \rvert \ge 2$. Gọi $k$ là số hàng của nó. Nếu $B^{-1}$ chỉ có các phần tử nguyên, thì $\det B \cdot \det B^{-1} = 1$ là tích của hai số nguyên, và $\det B$ phải là $\pm 1$. Vậy có một cột $B^{-1}e_i$ không nguyên. Chọn một số nguyên $t \ge 0$ đủ lớn để
 $$ z = B^{-1}e_i + (t, t, \dots, t) $$
 không có phần tử âm nào. Vectơ $z$ không nguyên, nhưng $Bz = e_i + B(t, \dots, t)$ thì nguyên.
 

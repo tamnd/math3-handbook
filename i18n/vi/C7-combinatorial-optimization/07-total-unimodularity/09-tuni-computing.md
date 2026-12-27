@@ -10,7 +10,7 @@ Hãy giải bài toán cái túi @eq:tuni-knapsack bằng tay, với bất đẳ
 
 ## Nhánh và cắt
 
-C4 giải các bài toán quy hoạch nguyên bằng nhánh và cận (@alg:ncvx-branch-bound). Nếu ta còn thêm các bất đẳng thức hợp lệ tại các nút của cây, thì phương pháp được gọi là **nhánh và cắt** (branch and cut). Ta mô tả nó cho bài toán $\max cx$ với $Ax \le b$, $x \in \{0, 1\}^n$, trong đó $c$ là một hàng nguyên. Các nhát cắt lấy từ một họ hữu hạn $\mathcal{A}$ các bất đẳng thức đúng với *mọi* nghiệm, cùng với một thủ tục tìm một bất đẳng thức của họ mà một điểm cho trước vi phạm.
+C4 giải các bài toán quy hoạch nguyên bằng nhánh và cận (@alg:ncvx-branch-bound). Nếu ta còn thêm các bất đẳng thức hợp lệ tại các nút của cây, thì phương pháp được gọi là **nhánh và cắt** (branch and cut). Ta mô tả nó cho bài toán $\max cx$ với $Ax \le b$, $x \in \{0, 1\}^n$, trong đó $c$ là một hàng nguyên. Các nhát cắt lấy từ một họ hữu hạn $\mathcal{A}$ các bất đẳng thức đúng với *mọi* nghiệm, cùng với một thủ tục tìm một bất đẳng thức của họ này mà một điểm cho trước vi phạm.
 
 ::: algorithm alg:tuni-branch-and-cut (Nhánh và cắt) {lean="none: được các phép thử Go kiểm tra"}
 Đầu vào: bài toán và thủ tục cho $\mathcal{A}$. Lúc đầu, *nghiệm tốt nhất* là rỗng, với giá trị $-\infty$. Danh sách chứa một nút: bài toán nới lỏng với $0 \le x \le 1$.
@@ -23,7 +23,7 @@ C4 giải các bài toán quy hoạch nguyên bằng nhánh và cận (@alg:ncvx
 6. Chọn $j$ sao cho $x_j$ không nguyên. Đưa hai bản sao của nút vào danh sách, một bản với $x_j = 0$ và một bản với $x_j = 1$. Về bước 1.
 :::
 
-::: proposition prop:tuni-branch-correct (Nhánh và cắt là đúng) {lean="none: được các phép thử Go kiểm tra"}
+::: proposition prop:tuni-branch-correct (Tính đúng đắn của nhánh và cắt) {lean="none: được các phép thử Go kiểm tra"}
 Thuật toán dừng sau nhiều nhất $2^{n+1} - 1$ nút, với nhiều nhất $\lvert \mathcal{A} \rvert$ nhát cắt trên đường từ nút đầu tiên đến một nút khác bất kỳ. Nó trả về một nghiệm tối ưu, hoặc không trả về nghiệm nào nếu bài toán không có nghiệm.
 :::
 
@@ -45,7 +45,7 @@ Với các phủ đã nâng, nhát cắt đầu tiên là $x_1 + x_2 + x_3 + x_5
 
 ## Các nhát cắt tiết kiệm được gì
 
-Chương trình của chúng tôi chọn ẩn gần $\frac12$ nhất, và xét nút có $x_j = 1$ trước. Chúng tôi chạy nó trên các bài toán ngẫu nhiên. Các phần tử của một hàng là số ngẫu nhiên từ 10 đến 50, vế phải là một nửa tổng của chúng, và các giá trị gần với các trọng lượng. Điều này làm cho việc lựa chọn khó khăn. Mỗi con số là tổng trên năm bài toán.
+Chương trình của chúng tôi chọn ẩn gần $\frac12$ nhất, và xét nút có $x_j = 1$ trước. Chúng tôi chạy nó trên các bài toán ngẫu nhiên. Các phần tử của một hàng là số ngẫu nhiên từ 10 đến 50, vế phải là một nửa tổng của chúng, và các giá trị gần với các trọng lượng. Điều này làm cho việc chọn đồ vật trở nên khó. Mỗi con số là tổng trên năm bài toán.
 
 | $n$ | số hàng | số nút: không nhát cắt | phủ | đã nâng | số phép đổi cơ sở: không nhát cắt | phủ | đã nâng |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -55,7 +55,7 @@ Chương trình của chúng tôi chọn ẩn gần $\frac12$ nhất, và xét n
 | 12 | 1 | 1097 | 381 | 185 | 4669 | 2131 | 955 |
 | 8 | 3 | 441 | 135 | 83 | 1373 | 761 | 449 |
 
-Một phép đổi cơ sở trong một bài toán có nhiều hàng hơn thì tốn kém hơn, và việc tìm nhát cắt cũng tốn thời gian. Dù vậy, ở đây các phủ đã nâng tiết kiệm được phần lớn công việc. Một phép tìm kiếm vét cạn so sánh các giá trị cho tất cả các bài toán này, và cho thêm 150 bài toán ngẫu nhiên có các phần tử mang cả hai dấu, trong đó 45 bài toán không có nghiệm.
+Một phép đổi cơ sở trong một bài toán có nhiều hàng hơn thì tốn kém hơn, và việc tìm nhát cắt cũng tốn thời gian. Dù vậy, ở đây các phủ đã nâng tiết kiệm được phần lớn công việc. Một phép tìm kiếm vét cạn đã kiểm tra lại các giá trị của tất cả các bài toán này, và của thêm 150 bài toán ngẫu nhiên có các phần tử mang cả hai dấu, trong đó 45 bài toán không có nghiệm.
 
 Một chương trình giải cũng phải quyết định khi nào một số là nguyên. Chương trình của chúng tôi dùng các phân số chính xác, nên câu hỏi này có câu trả lời. Nhưng các phân số trở nên dài. Các chương trình giải lớn tính với các số đã làm tròn và chấp nhận $x_j$ là nguyên nếu nó lệch khỏi một số nguyên không quá một sai số cho phép nhỏ. Khi đó, do sai số, một nhát cắt có thể loại mất một nghiệm, hoặc câu trả lời có thể vi phạm một hàng một chút. Vì vậy, hãy làm tròn câu trả lời và kiểm tra nó trong các hàng ban đầu bằng các số chính xác.
 

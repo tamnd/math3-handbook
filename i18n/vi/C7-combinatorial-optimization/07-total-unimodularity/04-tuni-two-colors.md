@@ -26,7 +26,7 @@ chỉ có các phần tử $0$, $1$ và $-1$.
 
 Một trong hai lớp có thể rỗng. Với $R = \emptyset$, hàng này là 0. Ta gọi một cặp lớp như thế là một *cách tô màu tốt* của $R$. Ta viết nó thành một vectơ hàng $y$ với $y_i = 1$ khi $i \in R_1$, $y_i = -1$ khi $i \in R_2$ và $y_i = 0$ khi $i \notin R$. Điều kiện là $yA$ chỉ có các phần tử $0, 1, -1$.
 
-Ý tưởng là gì? Với chiều thứ nhất, một nửa của mỗi hàng trong $R$ là một “cách tô màu phân số” có hiệu bằng 0: ta đặt một nửa của mỗi hàng vào mỗi lớp. Tính unimodular hoàn toàn biến các phần hai thành các số nguyên. Với chiều thứ hai, một cách tô màu cho một tổ hợp các hàng trong đó gần như mọi thứ triệt tiêu nhau, và điều này làm cho định thức nhỏ.
+Ý tưởng là gì? Với chiều thứ nhất, một nửa của mỗi hàng trong $R$ là một “cách tô màu phân số” có hiệu bằng 0: ta đặt một nửa của mỗi hàng vào mỗi lớp. Tính unimodular hoàn toàn biến các số một nửa thành các số nguyên. Với chiều thứ hai, một cách tô màu cho một tổ hợp các hàng trong đó gần như mọi thứ triệt tiêu nhau, và điều này làm cho định thức nhỏ.
 
 ::: proof
 *Một ma trận unimodular hoàn toàn có các cách tô màu tốt.* Gọi $R$ là một tập các hàng, $\chi$ là vectơ liên thuộc của nó viết thành hàng (@def:pldy-incidence-vector), và $v = \chi A$ là tổng các hàng của $R$. Xét tập đa diện
@@ -42,8 +42,8 @@ $$ y = \varepsilon e_1 B^{-1} = \frac{\varepsilon}{d}\, q . $$
 Cả $y$ và $q$ đều có một phần tử $\pm 1$ ở cùng một vị trí, nên $d = 1$.
 :::
 
-::: example ex:tuni-coloring-triangle (Chứng minh trên và tam giác)
-Với ma trận $B$ của tam giác, ta có $d = 2$, và $2B^{-1}$ có hàng thứ nhất $q = (1, 1, -1)$. Quả vậy, $qB = (2, 0, 0)$. Cả ba hàng đều thuộc $R$. Nếu có một cách tô màu tốt $y$ của các hàng này, thì chứng minh cho $y = \pm \frac12 q$, và đó không phải là một cách tô màu. Vậy không cách tô màu nào của $R$ là tốt, như ta đã thấy.
+::: example ex:tuni-coloring-triangle (Thử chứng minh trên với tam giác)
+Với ma trận $B$ của tam giác, ta có $d = 2$, và $2B^{-1}$ có hàng thứ nhất $q = (1, 1, -1)$. Quả vậy, $qB = (2, 0, 0)$. Cả ba hàng đều thuộc $R$. Nếu có một cách tô màu tốt $y$ của các hàng này, thì chứng minh trên dẫn đến $y = \pm \frac12 q$, và đó không phải là một cách tô màu. Vậy không cách tô màu nào của $R$ là tốt, như ta đã thấy.
 :::
 
 ## Các khoảng
@@ -60,7 +60,7 @@ Gọi $R$ là một tập các hàng, theo thứ tự của ma trận. Cho hàng
 
 Với ma trận của một đồ thị có hướng, có $-1$ ở đuôi và $1$ ở đầu của mỗi cung, *một* màu là đủ. Mỗi cột có nhiều nhất một phần tử $1$ và một phần tử $-1$ trong $R$. Mục 7.5 tìm ra nguồn gốc chung của các họ này.
 
-## Định lý như một phép thử
+## Dùng định lý làm phép thử
 
 Phép thử tô màu cho một tập $R$ lần lượt thử các dấu:
 

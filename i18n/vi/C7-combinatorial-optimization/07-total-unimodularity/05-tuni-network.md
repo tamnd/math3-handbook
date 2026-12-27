@@ -27,7 +27,7 @@ Mỗi ma trận mạng là một ma trận unimodular hoàn toàn.
 ::: proof
 Gọi $M$ là ma trận mạng của $T$ và $A$ trên tập đỉnh $V$ có $n$ đỉnh. Vậy $M$ có $n - 1$ hàng.
 
-*Các ma trận con có mọi hàng.* Với một tập $B$ các cung trên $V$, gọi $N_B$ là ma trận có một hàng cho mỗi đỉnh và một cột cho mỗi cung của $B$. Cột này có $-1$ ở đuôi và $1$ ở đầu, và nó bằng không với một khuyên. Lấy một cung $b = (v, w)$. Đi dọc theo đường đi của $T$ từ $v$ đến $w$, và cộng các cột của $N_T$ ứng với các cung của đường đi, với dấu trừ cho các cung mà ta đi ngược. Mỗi bước từ $p$ đến $q$ cộng thêm $1$ ở hàng $q$ và $-1$ ở hàng $p$. Tất cả triệt tiêu nhau, trừ $1$ ở hàng $w$ và $-1$ ở hàng $v$. Đó là cột của $b$ trong $N_A$. Viết bằng ma trận, điều này là
+*Các ma trận con có mọi hàng.* Với một tập $B$ các cung trên $V$, gọi $N_B$ là ma trận có một hàng cho mỗi đỉnh và một cột cho mỗi cung của $B$. Cột này có $-1$ ở đuôi và $1$ ở đầu, và nó bằng không với một khuyên. Lấy một cung $b = (v, w)$. Đi dọc theo đường đi của $T$ từ $v$ đến $w$, và cộng các cột của $N_T$ ứng với các cung của đường đi, với dấu trừ cho các cung mà ta đi ngược. Mỗi bước từ $p$ đến $q$ cộng thêm $1$ ở hàng $q$ và $-1$ ở hàng $p$. Tất cả triệt tiêu nhau, chỉ còn $1$ ở hàng $w$ và $-1$ ở hàng $v$. Đó là cột của $b$ trong $N_A$. Viết bằng ma trận, điều này là
 $$ N_T M = N_A . $$ {#eq:tuni-basis}
 Giả sử $B \subseteq A$ có $n - 1$ cung, gọi $M_B$ là ma trận con của $M$ với các cột này và mọi hàng, và chọn một đỉnh $r$. Xóa hàng của $r$ ở cả hai vế của @eq:tuni-basis. Ta được $N_T' M_B = N_B'$ với ba ma trận vuông. Theo @prop:gmx-incidence-minors, áp dụng cho các ma trận chuyển vị, ta có $\det N_T' = \pm 1$, và $\det N_B'$ là $\pm 1$ hoặc $0$. Nếu $B$ có một khuyên, thì định thức này là 0 vì có một cột bằng không. Theo @thm:det-product, định thức của $M_B$ là $0$, $1$ hoặc $-1$.
 
@@ -45,7 +45,7 @@ Nhiều ma trận là ma trận mạng khi ta chọn cây cho khéo.
 
 *Ma trận khoảng.* Cho $T$ là đường đi $0, 1, \dots, m$ với các cung $(i - 1, i)$ là các hàng. Cung $(p, q)$ với $p < q$ có các số 1 ở các hàng $p + 1, \dots, q$ và các số không ở những hàng khác. Vậy mỗi ma trận 0/1 mà các số 1 của mỗi cột đứng ở những hàng liên tiếp là một ma trận mạng. Một cột bằng không ứng với một khuyên.
 
-*Hai xích các tập.* Cho $S_1 \subseteq \dots \subseteq S_p$ và $U_1 \subseteq \dots \subseteq U_q$ là các tập con của một tập hữu hạn $E$. Lấy một hàng cho mỗi tập này và một cột cho mỗi $e \in E$, với một số 1 nếu $e$ thuộc tập đó. Xếp các hàng theo thứ tự $S_1, \dots, S_p, U_q, \dots, U_1$. Một phần tử $e$ thuộc mọi $S_i$ kể từ một chỉ số nào đó, và thuộc mọi $U_j$ kể từ một chỉ số nào đó. Vậy các số 1 của nó đứng ở những hàng liên tiếp, và ta lại có một ma trận khoảng. Ta sẽ gặp nó khi Chương 8 ghép hai matroid với nhau.
+*Hai xích tập hợp.* Cho $S_1 \subseteq \dots \subseteq S_p$ và $U_1 \subseteq \dots \subseteq U_q$ là các tập con của một tập hữu hạn $E$. Lấy một hàng cho mỗi tập này và một cột cho mỗi $e \in E$, với một số 1 nếu $e$ thuộc tập đó. Xếp các hàng theo thứ tự $S_1, \dots, S_p, U_q, \dots, U_1$. Một phần tử $e$ thuộc mọi $S_i$ kể từ một chỉ số nào đó, và thuộc mọi $U_j$ kể từ một chỉ số nào đó. Vậy các số 1 của nó đứng ở những hàng liên tiếp, và ta lại có một ma trận khoảng. Ta sẽ gặp nó khi Chương 8 ghép hai matroid với nhau.
 :::
 
 Trường hợp thứ nhất cho các bài toán quy hoạch về luồng của Chương 4: khi các lượng dư, các khả năng thông qua và các cận dưới đều nguyên, có một luồng tối ưu nguyên, với mọi chi phí thực. Với đồ thị vô hướng, câu trả lời phụ thuộc vào các chu trình lẻ.
@@ -96,7 +96,7 @@ Phần thứ nhất lại là @thm:fcut-lp-duality, với một phép làm tròn
 
 Có những ma trận unimodular hoàn toàn không phải là ma trận mạng, cũng không phải là chuyển vị của ma trận mạng. Hai trong số đó là
 $$ \begin{pmatrix} 1 & -1 & 0 & 0 & -1 \\ -1 & 1 & -1 & 0 & 0 \\ 0 & -1 & 1 & -1 & 0 \\ 0 & 0 & -1 & 1 & -1 \\ -1 & 0 & 0 & -1 & 1 \end{pmatrix}, \qquad \begin{pmatrix} 1 & 1 & 1 & 1 & 1 \\ 1 & 1 & 1 & 0 & 0 \\ 1 & 0 & 1 & 1 & 0 \\ 1 & 0 & 0 & 1 & 1 \\ 1 & 1 & 0 & 0 & 1 \end{pmatrix} . $$ {#eq:tuni-sporadic}
-Một định lý của Seymour nói rằng không cần gì khác nữa [@seymour1980; @schrijver1986, Chương 19]. Mỗi ma trận unimodular hoàn toàn có thể được dựng từ các ma trận mạng, các chuyển vị của chúng và hai ma trận này. Các bước dựng là các phép biến đổi của @lem:tuni-operations, các phép đổi cơ sở, và ba cách ghép hai ma trận với nhau. Ta phát biểu điều này mà không chứng minh. Định lý cho một thuật toán đa thức xác định xem một ma trận có unimodular hoàn toàn hay không [@schrijver1986, Chương 20]. Một thuật toán nhanh hơn là của Truemper [@truemper1990].
+Một định lý của Seymour nói rằng không cần gì khác nữa [@seymour1980; @schrijver1986, Chương 19]. Mỗi ma trận unimodular hoàn toàn có thể được dựng từ các ma trận mạng, các chuyển vị của chúng và hai ma trận này. Các bước dựng là các phép biến đổi của @lem:tuni-operations, các phép đổi cơ sở, và ba cách ghép hai ma trận với nhau. Ta phát biểu điều này mà không chứng minh. Định lý này cho ta một thuật toán đa thức xác định xem một ma trận có unimodular hoàn toàn hay không [@schrijver1986, Chương 20]. Một thuật toán nhanh hơn là của Truemper [@truemper1990].
 
 ::: check chk:tuni-network
 1. Cột của cung $(6, 5)$ trong cây của @fig:tuni-network là gì?

@@ -6143,7 +6143,7 @@ Words from the pages of Chapter 7, for the later chapters:
 | totally unimodular; network matrix; interval matrix | unimodular hoàn toàn; ma trận mạng; ma trận khoảng, with the English words in brackets at the first use |
 | submatrix; incidence matrix | ma trận con; ma trận liên thuộc |
 | good coloring (of rows); coloring test; signed sum | cách tô màu tốt; phép thử tô màu; tổng có dấu |
-| chain; antichain; ordered set | xích; phản xích; tập sắp thứ tự bộ phận |
+| chain; chain of sets; antichain; ordered set | xích; xích tập hợp; phản xích; tập sắp thứ tự bộ phận |
 | integer hull; integral (polyhedron); whole (corner, point) | bao nguyên; nguyên; nguyên |
 | linear relaxation; Lagrangian relaxation; Lagrangian bound | bài toán nới lỏng tuyến tính; nới lỏng Lagrange; cận Lagrange |
 | hard condition; easy condition | điều kiện khó; điều kiện dễ |

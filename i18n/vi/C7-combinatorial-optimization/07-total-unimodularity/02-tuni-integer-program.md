@@ -1,7 +1,7 @@
 ---
 title: "Bài toán quy hoạch nguyên và bao của nó"
 source: content/C7-combinatorial-optimization/07-total-unimodularity/02-tuni-integer-program.md
-source_hash: "0a1e2fe5"
+source_hash: "8387e805"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,12 +49,12 @@ Với các bài toán khác, có rất nhiều bất đẳng thức. Trong phầ
 Điều gì xảy ra khi tập đa diện không bị chặn? Với một tập đa diện *hữu tỉ*, tức là có $A$ và $b$ hữu tỉ, bao nguyên luôn là một tập đa diện. Ta phát biểu điều này mà không chứng minh [@meyer1974; @schrijver1986, Chương 16]. Với dữ liệu vô tỉ, điều này có thể sai.
 
 ::: example ex:tuni-irrational (Một bao nguyên không phải là tập đa diện)
-Cho $P = \{(x, y) : x \ge 1, \ 0 \le y \le \sqrt2\, x\}$. Các cặp $(x, y) = (1, 1)$, $(5, 7)$, $(29, 41)$ thỏa $y^2 = 2x^2 - 1$. Nếu $(x, y)$ thỏa phương trình này, thì $(3x + 2y, 4x + 3y)$ cũng thỏa. Do đó có vô hạn cặp như thế. Chúng nằm trong $P$, và với chúng $\sqrt2\, x - y = 1/(\sqrt2\, x + y)$, một đại lượng tiến tới 0. Không điểm nguyên nào nằm trên đường thẳng. Giả sử $P_I$ là một tập đa diện, và xét hàm $y - \sqrt2\, x$. Nó âm tại mỗi điểm nguyên, nên nó âm trên $P_I$. Nhưng trên các điểm nguyên, nó đến gần 0 tùy ý. Vậy nó bị chặn trên $P_I$ và không có giá trị lớn nhất ở đó. Theo @cor:pldy-optimal-face, điều này không thể xảy ra với một tập đa diện.
+Cho $P = \{(x, y) : x \ge 1, \ 0 \le y \le \sqrt2\, x\}$. Các cặp $(x, y) = (1, 1)$, $(5, 7)$, $(29, 41)$ thỏa $y^2 = 2x^2 - 1$. Nếu $(x, y)$ thỏa phương trình này, thì $(3x + 2y, 4x + 3y)$ cũng thỏa. Do đó có vô hạn cặp như thế. Chúng nằm trong $P$, và với chúng $\sqrt2\, x - y = 1/(\sqrt2\, x + y)$, một đại lượng tiến tới 0. Không điểm nguyên nào nằm trên đường thẳng. Giả sử $P_I$ là một tập đa diện, và xét hàm $y - \sqrt2\, x$. Nó âm tại mỗi điểm nguyên, nên nó âm trên $P_I$. Nhưng trên các điểm nguyên, nó đến gần 0 tùy ý. Vậy trên $P_I$ nó có cận trên nhưng không có giá trị lớn nhất. Theo @cor:pldy-optimal-face, điều này không thể xảy ra với một tập đa diện.
 :::
 
 Trong cả chương này, ta tránh rắc rối đó: các tập đa diện đều bị chặn hoặc có dữ liệu hữu tỉ.
 
-## Khó ngay với các số không và số một
+## Đã khó ngay với các số không và số một
 
 Việc xác định xem một bài toán quy hoạch nguyên có nghiệm hay không khó đến đâu? Hãy lấy công thức
 $$ (u \lor v \lor \lnot w) \land (\lnot u \lor w) . $$
@@ -72,7 +72,7 @@ $$ \sum_{j \in S_i} x_j + \sum_{j \in N_i} (1 - x_j) \ge 1, \quad \text{tức l�
 Mọi phần tử của ma trận là 0, 1 hoặc $-1$, và các vế phải là các số nguyên từ $-1$ đến $n - 1$. Với $x \in \{0, 1\}^n$, vế trái của dạng thứ nhất đếm các literal đúng của $C_i$. Vậy $x$ thỏa mọi bất đẳng thức khi và chỉ khi phép gán thỏa mãn công thức. Một mệnh đề tuyển rỗng cho $0 \le -1$, và điều này là đúng ý, vì không phép gán nào thỏa mãn nó. Nếu không còn mệnh đề tuyển nào, thì mỗi $x$ là một nghiệm. Cách dựng này mất thời gian đa thức.
 :::
 
-Vậy với các bài toán quy hoạch nguyên tổng quát, ta không mong đợi có thuật toán đa thức. Lý do là số các ẩn. Nếu $n$ cố định, thì một thuật toán của Lenstra giải bài toán trong thời gian đa thức [@lenstra1983]. Ta phát biểu điều này mà không chứng minh.
+Vậy với các bài toán quy hoạch nguyên tổng quát, ta không mong đợi có thuật toán đa thức. Lý do nằm ở số ẩn. Nếu $n$ cố định, thì một thuật toán của Lenstra giải bài toán trong thời gian đa thức [@lenstra1983]. Ta phát biểu điều này mà không chứng minh.
 
 Bài toán nới lỏng thì dễ, nhưng với công thức ở trên nó luôn có nghiệm $x = (\frac12, \frac12, \frac12)$, vì mỗi mệnh đề tuyển có ít nhất hai literal. Nó không cho ta biết gì về công thức.
 

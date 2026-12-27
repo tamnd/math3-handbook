@@ -12,7 +12,7 @@ reviewed_by: ""
 - Các ma trận mạng unimodular hoàn toàn (@thm:tuni-network). Chúng bao gồm các ma trận liên thuộc của đồ thị có hướng và các ma trận khoảng. Từ đó có định lý luồng cực đại và lát cắt cực tiểu cùng các định lý Kőnig và Dilworth (@cor:tuni-minmax).
 - Một tổng có trọng số của các hàng, sau khi làm tròn xuống, là một nhát cắt hợp lệ (@def:tuni-chvatal-gomory). Một vòng cho đa diện cặp ghép (@prop:tuni-blossom-cut). Bảng đơn hình cho thấy một nhát cắt bị vi phạm (@prop:tuni-gomory).
 - Một tập đồ vật quá nặng cho một bất đẳng thức phủ (@prop:tuni-cover-inequality), và phép nâng biến nó thành một mặt tối đa (@prop:tuni-lifting).
-- Các giá cho các điều kiện khó cho một cận trên. Cận tốt nhất là giá trị lớn nhất trên bao lồi của tập dễ, nên nó không bao giờ tệ hơn bài toán nới lỏng tuyến tính (@thm:tuni-geoffrion).
+- Khi đặt giá cho các điều kiện khó, ta được một cận trên. Cận tốt nhất là giá trị lớn nhất trên bao lồi của tập dễ, nên nó không bao giờ tệ hơn bài toán nới lỏng tuyến tính (@thm:tuni-geoffrion).
 - Phương pháp nhánh và cắt kết hợp các nhát cắt với một cây tìm kiếm (@alg:tuni-branch-and-cut).
 
 ## Ký hiệu
@@ -23,5 +23,5 @@ reviewed_by: ""
 | $P_I$ | bao nguyên của một tập đa diện $P$ | @sec:tuni-integer-program |
 | $N_B$ | ma trận có một hàng cho mỗi đỉnh và một cột cho mỗi cung trong $B$ | @sec:tuni-network |
 | $P'$ | bao đóng thứ nhất của một tập đa diện $P$, cho bởi các nhát cắt Chvátal-Gomory của nó | @sec:tuni-chvatal-gomory |
-| $K_J$ | các điểm 0/1 của một bài toán cái túi với các số không ngoài $J$ | @sec:tuni-valid |
+| $K_J$ | các điểm 0/1 của một bài toán cái túi, với mọi tọa độ ngoài $J$ bằng 0 | @sec:tuni-valid |
 | $L(\lambda)$ | giá trị của nới lỏng Lagrange với các giá $\lambda$ | @sec:tuni-lagrangian |

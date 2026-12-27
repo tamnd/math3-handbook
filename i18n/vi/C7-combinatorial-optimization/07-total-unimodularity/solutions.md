@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:tuni-opening
 1. Giá của giờ 4 là 2, nên cận là $57 + 2 = 59$. Cận này đạt được: thuê 2, 1, 0, 0, 3, 3 người. Kế hoạch này cho $2, 2, 3, 6, 4, 4, 3, 3$ người trong tám giờ và tốn $18 + 8 + 12 + 21 = 59$.
-2. Hàng 1 và hàng 2 bằng nhau, và hàng 7 và hàng 8 cũng vậy. Các ca có giờ 1 cũng có giờ 2. Vậy trong hai số người cần, chỉ số lớn hơn là quan trọng.
+2. Hàng 1 và hàng 2 bằng nhau, và hàng 7 và hàng 8 cũng vậy. Các ca có giờ 1 cũng có giờ 2. Vậy trong hai số người cần, chỉ có số lớn hơn là quan trọng.
 3. Giá trị là $\frac{63}{4} + 30 = 45.75$. Mọi điểm nguyên có giá trị nguyên, nên không điểm nào có giá trị lớn hơn 45. Điểm $(3, 3)$ có giá trị $21 + 24 = 45$, và nó thỏa cả hai điều kiện, vì $15 + 27 = 42$.
 4. Bài toán quy hoạch tuyến tính cần $\frac{3k}{2}$: mỗi người làm trong hai khối, và $\frac k2$ người cho mỗi ca là đủ. Một kế hoạch nguyên cần ít nhất $\lceil \frac{3k}{2} \rceil$ người. Chừng ấy là đủ: với $k$ lẻ, lấy $\frac{k + 1}{2}$, $\frac{k + 1}{2}$ và $\frac{k - 1}{2}$.
 :::
@@ -61,7 +61,7 @@ reviewed_by: ""
 1. $L(2) = 77 - 2 = 75$, đạt bởi các đồ vật 1 và 5.
 2. Với các phương trình, số hạng $\lambda(b - Ax)$ bằng 0 với mỗi $x$ chấp nhận được, dù $\lambda$ có dấu nào. Vậy $L(\lambda) \ge \operatorname{opt}$ với mọi $\lambda$.
 3. Không. Hình lập phương là một tập đa diện nguyên, nên cận tốt nhất là $\operatorname{lp}$.
-4. Hệ số góc là $-1$. Nó là thời gian chưa dùng $7 - 8$ của tập $\{1, 5\}$: tập này cần thừa một giờ.
+4. Hệ số góc là $-1$. Nó là thời gian chưa dùng $7 - 8$ của tập $\{1, 5\}$: tập này vượt giới hạn một giờ.
 :::
 
 ::: answer chk:tuni-computing
@@ -128,7 +128,7 @@ Trong bài toán nới lỏng, đặt $x_{vi} = \frac1k$ và $y_i = \frac2k \le 
 :::
 
 ::: solution exr:tuni-two-parts
-Đặt $Z = X \times Y$, và viết bài toán thành $\max \{cx : x - y = 0, \ (x, y) \in Z\}$. Tập $Z$ hữu hạn, và bao lồi của nó là $\operatorname{conv} X \times \operatorname{conv} Y$. Quả vậy, nếu $x = \sum_i \alpha_i x_i$ và $y = \sum_j \beta_j y_j$, thì $(x, y) = \sum_{i, j} \alpha_i \beta_j (x_i, y_j)$. Bao lồi này là một tập đa diện hữu tỉ $Q$ có các góc nguyên, nên $Q_I = Q$. Nó có thể chứa nhiều điểm nguyên hơn $Z$, nhưng các điểm này không thay đổi giá trị lớn nhất $L(\lambda)$ của một hàm tuyến tính. Vậy @thm:tuni-geoffrion cho các phương trình cho
+Đặt $Z = X \times Y$, và viết bài toán thành $\max \{cx : x - y = 0, \ (x, y) \in Z\}$. Tập $Z$ hữu hạn, và bao lồi của nó là $\operatorname{conv} X \times \operatorname{conv} Y$. Quả vậy, nếu $x = \sum_i \alpha_i x_i$ và $y = \sum_j \beta_j y_j$, thì $(x, y) = \sum_{i, j} \alpha_i \beta_j (x_i, y_j)$. Bao lồi này là một tập đa diện hữu tỉ $Q$ có các góc nguyên, nên $Q_I = Q$. Nó có thể chứa nhiều điểm nguyên hơn $Z$, nhưng các điểm này không làm thay đổi giá trị lớn nhất $L(\lambda)$ của một hàm tuyến tính. Vậy @thm:tuni-geoffrion, áp dụng cho các phương trình, cho ta
 $$ \min_\lambda L(\lambda) = \max \{cx : x = y, \ x \in \operatorname{conv} X, \ y \in \operatorname{conv} Y\} , $$
 và đó là khẳng định. Ở đây $L(\lambda) = \max_{x \in X} (c - \lambda)x + \max_{y \in Y} \lambda y$: hai bài toán dễ.
 :::
