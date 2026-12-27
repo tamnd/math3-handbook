@@ -4,10 +4,18 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 SX, SY = 0.55, 0.2
 
 
-def tikz() -> str:
+ALT = ("Eleven dots on a grid for k from 0 to 10, rising in a straight row from height 3 to height 23. A dashed "
+       "arrow goes from 19 on the C axis across to a dot, and a second one goes from that dot down to 8 on the k "
+       "axis.")
+
+
+@figure("s11-for-taxi-graph", alt=ALT)
+def tikz(_canvas) -> str:
     out = axes(0, 10.5, 0, 24, SX, SY, xstep=1, ystep=2, xlabel_every=1, ylabel_every=4, letter="k", yletter="C")
     for k in range(0, 11):
         out += dot(k * SX, (3 + 2 * k) * SY, True, r=0.06)

@@ -10,7 +10,7 @@ Fix one of the groups, call it $G$, and look at all its [[group-representation|r
 
 *The multiplicities.* Take tensor products into account. A representation is determined by its character, and the character of $V \otimes W$ is the product of the two characters (@prop:chor-constructions). So the table says how each $V \otimes W$ splits into irreducible parts. Let $V$ be the irreducible representation of dimension 2. For both groups its character has the values $2, -2, 0, 0, 0$. The square has the values $4, 4, 0, 0, 0$. This is the sum of the four characters of dimension 1, so $V \otimes V$ is the sum of the four lines.
 
-*The flip.* One of these four lines is trivial. So there is a tensor $t \in V \otimes V$, unique up to a factor, with $(g \otimes g) t = t$ for all $g \in G$. The flip $v \otimes w \mapsto w \otimes v$ commutes with $g \otimes g$. Hence it sends $t$ to $t$ or to $-t$. The sign depends on the group.
+*The flip.* One of these four lines is trivial. So there is a nonzero tensor $t \in V \otimes V$, unique up to a factor, with $(g \otimes g) t = t$ for all $g \in G$. The flip $v \otimes w \mapsto w \otimes v$ commutes with $g \otimes g$. Hence it sends $t$ to $t$ or to $-t$. The sign depends on the group.
 
 ::: example ex:rphf-invariant-line (The invariant tensor of the plane)
 For $D_4$ let $r$ and $s$ act on the plane $\mathbb{C}^2$ by
@@ -29,5 +29,5 @@ The group acts on $V \otimes W$ by $g \otimes g$, and for the algebra $K[G]$ thi
 ::: check chk:rphf-opening
 1. Why does the flip commute with $g \otimes g$?
 2. How many elements $g$ of $D_4$ satisfy $g^2 = 1$, and how many of $Q_8$?
-3. Find an invariant tensor in $V \otimes V$ for the plane of $S_3$ on which the six symmetries of a triangle act.
+3. Find an invariant tensor in $V \otimes V$ for the plane of $S_3$ on which the six symmetries of an equilateral triangle act.
 :::

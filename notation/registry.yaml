@@ -958,6 +958,9 @@ symbols:
         meaning: 'the rotation with the angles \theta_j in the coordinate planes, as R(\theta_1, ..., \theta_n)'
       - scope: F14/09-representation-categories
         meaning: 'the representation ring of a finite group G, as R(G)'
+      - scope: P5/11-rate-distortion
+        meaning: 'the rate distortion function, the least information of a test channel with a mean distortion of at most D, as R(D)'
+        concept: rate-distortion-function
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -2907,6 +2910,8 @@ symbols:
         meaning: 'the closed span of the eigenfunctions of a system, as H_d, and its orthogonal complement, as H_c'
       - scope: P6/03-ito-formula
         meaning: 'the space-time polynomial H_n(t, x), the coefficient of \theta^n / n! in e^{\theta x - \theta^2 t / 2}'
+      - scope: P5/11-rate-distortion
+        meaning: 'the entropy of the cell number of a grid of the width \Delta, as H_\Delta'
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -4110,6 +4115,9 @@ symbols:
         meaning: 'the value d(X) of a string diagram d for an assignment X'
       - scope: C7/01-graph-problems
         meaning: 'the smallest cost of a path from u to v in a graph with costs, as d(u, v)'
+      - scope: P5/11-rate-distortion
+        meaning: 'the distortion of the answer \hat x for the source letter x, as d(x, \hat x); d(p, W) is the mean distortion of the test channel W'
+        concept: distortion-function
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -5753,6 +5761,8 @@ symbols:
         meaning: the amplitude of a linear-phase filter, a real function whose size is the gain, as A(omega)
       - scope: D7/12-hypergraph-containers
         meaning: 'the vertices that are still open at the end of the algorithm for the independent set I, as A(I)'
+      - scope: P5/11-rate-distortion
+        meaning: 'the least value of I(p, W) + s d(p, W) over all test channels W, as A(s)'
   - latex: 'A_{.}(.)'
     meaning: the Eulerian polynomial
     concept: eulerian-number
@@ -5844,6 +5854,8 @@ symbols:
         meaning: the dimension c_k(p) of p^{k-1}T / p^k T over R/(p), the number of elementary divisors p^e with e at least k
       - scope: N8/08-tempered-distributions
         meaning: the n-th Fourier coefficient c_n(T) of a periodic distribution T
+      - scope: P5/11-rate-distortion
+        meaning: 'the factor of the answer \hat x in one step of the iteration for the rate distortion function, as c_r(\hat x)'
   # D2 Combinatorics, Chapter 7
   - latex: '\operatorname{SEQ}(.)'
     meaning: the class SEQ(B) of the finite sequences of objects of a class B
@@ -7135,6 +7147,8 @@ symbols:
         meaning: 'the path group of a graph of groups, as F(\mathcal{G})'
       - scope: P8/12-generic-chaining
         meaning: 'the mean supremum of a process over a set H, or a functional with the growth condition, as F(H)'
+      - scope: P5/11-rate-distortion
+        meaning: 'the mean of -log Z_r(x) over the source letters x, for a law r on the answers, as F(r)'
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -13468,6 +13482,10 @@ symbols:
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus
     volume: C8
+    local:
+      - scope: P5/11-rate-distortion
+        meaning: 'the set of the distortion typical pairs of words of length n'
+        concept: distortion-typical-pair
   - latex: 'T_r'
     meaning: the radial period of a bounded orbit in a central field
     volume: C8
@@ -15913,6 +15931,8 @@ symbols:
       - scope: P5/09-channel-coding
         meaning: 'the chance that the place i of a polar code of length 2^n is lost, as Z_n(i)'
         concept: channel-polarization
+      - scope: P5/11-rate-distortion
+        meaning: 'the sum over the answers \hat x of r(\hat x) 2^{-s d(x, \hat x)}, as Z_r(x)'
   - latex: 'V_{.}(.)'
     meaning: 'the Stiefel manifold of the k-tuples of orthonormal vectors in F^n, as V_k(F^n)'
     concept: stiefel-manifold
@@ -18543,3 +18563,23 @@ symbols:
   - latex: 'D_\pm'
     meaning: 'the two paths from -\infty to \infty e^{\pm i\pi/3} of the integral for the Airy function Bi'
     volume: N23
+  # P5 Information Theory, Chapter 11
+  - latex: 'D_{\min}'
+    meaning: 'the least mean distortion that a test channel can have'
+    concept: rate-distortion-function
+    volume: P5
+  - latex: 'D_{\max}'
+    meaning: 'the mean distortion of the best constant answer'
+    concept: rate-distortion-function
+    volume: P5
+  - latex: 'W^r'
+    meaning: 'the test channel that belongs to a law r on the answers and a slope -s'
+    concept: test-channel
+    volume: P5
+  - latex: 'D_\Delta'
+    meaning: 'the mean squared error of a grid of the width \Delta'
+    concept: scalar-quantizer
+    volume: P5
+  - latex: 'D^*'
+    meaning: 'the least mean distortion that a channel with a given capacity allows for a source'
+    volume: P5

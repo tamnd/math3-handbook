@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.68pt" height="97.8pt" viewBox="0 0 338.68 97.8">
-<!-- figure s1-practice-chart-pieces from figs/S1/s1-practice-chart-pieces.py; fig:practice-chart-pieces -->
-<metadata id="m3-figure">{"name": "s1-practice-chart-pieces", "source": "figs/S1/s1-practice-chart-pieces.py", "function": "", "labels": ["fig:practice-chart-pieces"], "sha256": "e2c4b162ad64680542709b255e4193a7c6da2cada4678618d7337994997da2a7"}</metadata>
+<!-- figure s1-practice-chart-pieces from figs/S1/s1-practice-chart-pieces.py, function tikz; fig:practice-chart-pieces -->
+<metadata id="m3-figure">{"name": "s1-practice-chart-pieces", "source": "figs/S1/s1-practice-chart-pieces.py", "function": "tikz", "labels": ["fig:practice-chart-pieces"], "sha256": "1748e18440cc475d5436e24110ca284f203eae23d76714395bc16bfc3bfd2e88", "alt": "Four pieces of a hundred chart with some blank cells. (a) A cross: 35 above, 44 on the left, 55 below; the middle cell and the right cell are blank. (b) A blank cell above 28, with 29 to the right of 28, 38 below 28, and a blank cell to the right of 38. (c) A row with 62, 63 and a blank cell; below the blank cell stands 74, and below 74 another blank cell. (d) 89 with a blank cell to its right; below 89 stands 99, with a blank cell to its left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

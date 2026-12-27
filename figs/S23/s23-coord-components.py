@@ -6,6 +6,8 @@ checks that it ends at v.
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -111,7 +113,14 @@ V = (4, 3)
 SHIFT = 6.4  # units between the panels
 
 
-def tikz() -> str:
+ALT = ("Three panels, each with the vector v from O to the point 4 right and 3 up on a grid. (a), v, e1 and e2: "
+       "the short arrows e1 to the right and e2 up. (b), four steps e1: four copies of e1 in a row, 4 e1. (c), "
+       "three steps e2: after the four steps to the right, three copies of e2 go up, 3 e2, and end at the end of "
+       "v.")
+
+
+@figure("s23-coord-components", alt=ALT)
+def tikz(_canvas) -> str:
     E1, E2 = (1, 0), (0, 1)
     out = [STYLE]
     O = (0, 0)

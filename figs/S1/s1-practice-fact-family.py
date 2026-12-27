@@ -8,12 +8,19 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 BONDS = [(8, 5, 3), (10, 6, 4), (9, 7, 2)]
 
 
-def tikz() -> str:
+ALT = ("Three number bonds. (a) 8 at the top, 5 and 3 below. (b) 10 at the top, 6 and 4 below. (c) 9 at the top, 7 "
+       "and 2 below.")
+
+
+@figure("s1-practice-fact-family", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     for k, (w, a, b) in enumerate(BONDS):
         assert a + b == w

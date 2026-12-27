@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.77pt" height="119.23pt" viewBox="0 0 365.77 119.23">
-<!-- figure s1-count-up from figs/S1/s1-count-up.py; fig:count-up -->
-<metadata id="m3-figure">{"name": "s1-count-up", "source": "figs/S1/s1-count-up.py", "function": "", "labels": ["fig:count-up"], "sha256": "6de9530f100bab6491b5b3d26f2c2e645ff101a84ba9f616ea79793836792cce"}</metadata>
+<!-- figure s1-count-up from figs/S1/s1-count-up.py, function tikz; fig:count-up -->
+<metadata id="m3-figure">{"name": "s1-count-up", "source": "figs/S1/s1-count-up.py", "function": "tikz", "labels": ["fig:count-up"], "sha256": "bcd01167c9c64c64bcc0e7547342c9098ed4104271b50dbf5af3c85daa26682c", "alt": "Two number lines from 0 to 10. Top, (a): seven jumps of one step go to the left from 9 to 2. Bottom, (b): two jumps of one step go to the right from 7 to 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

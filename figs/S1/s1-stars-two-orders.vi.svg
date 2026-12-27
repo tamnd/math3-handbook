@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.55pt" height="170.46pt" viewBox="0 0 345.55 170.46">
-<!-- figure s1-stars-two-orders from figs/S1/s1-stars-two-orders.py; fig:stars-two-orders -->
-<metadata id="m3-figure">{"name": "s1-stars-two-orders", "source": "figs/S1/s1-stars-two-orders.py", "function": "", "labels": ["fig:stars-two-orders"], "sha256": "9c0e04d8eef21da71daeed831ce8143c764666f80c26be5b028eb2e8d590dfbb"}</metadata>
+<!-- figure s1-stars-two-orders from figs/S1/s1-stars-two-orders.py, function tikz; fig:stars-two-orders -->
+<metadata id="m3-figure">{"name": "s1-stars-two-orders", "source": "figs/S1/s1-stars-two-orders.py", "function": "tikz", "labels": ["fig:stars-two-orders"], "sha256": "4305bbe4e00d5fd8e62f6cf11790b398bab0b7a825604bf47855faf682a553ff", "alt": "Cùng 6 ngôi sao được vẽ hai lần, bên cạnh có các số từ 1 đến 6 và một đường nét đứt đi từ mỗi số đến số tiếp theo. Bên trái, (a), lần đếm thứ nhất: đường đi bắt đầu ở ngôi sao bên trái ở giữa và kết thúc ở ngôi sao trên cùng bên trái. Bên phải, (b), lần đếm thứ hai: đường đi bắt đầu ở ngôi sao trên cùng bên phải, và một ngôi sao khác được số 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

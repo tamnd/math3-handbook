@@ -5,6 +5,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 XS = [-1, 0, 1, 2, 3]
 CASES = [
     ([("2x + 3", lambda x: 2 * x + 3), ("5", lambda x: 5)], "one column", 1),
@@ -13,7 +15,13 @@ CASES = [
 ]
 
 
-def tikz() -> str:
+ALT = ("Three tables for x from minus 1 to 3. (a), one column: 2x plus 3 and 5 agree only in the framed column of "
+       "1. (b), no column: 2x plus 3 reads 1, 3, 5, 7, 9 and 2x plus 5 reads 3, 5, 7, 9, 11. (c), every column: 2 "
+       "times the bracket x plus 3 and 2x plus 6 both read 4, 6, 8, 10, 12, and all five columns have frames.")
+
+
+@figure("s11-how-tables", alt=ALT)
+def tikz(_canvas) -> str:
     out = ""
     for i, (exprs, words, n_equal) in enumerate(CASES):
         y = -i * 2.1

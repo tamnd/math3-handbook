@@ -5,6 +5,8 @@ arrow from B to A has steps A - B; the script checks that v + (A - B) = u.
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -22,7 +24,12 @@ def side_label(p, q, text, d=0.3, side=1, col="ink"):
     return rf"\node[{col}] at ({mx - side * d * dy / n:.2f},{my + side * d * dx / n:.2f}) {{{text}}};"
 
 
-def tikz() -> str:
+ALT = ("Two arrows from the point O: u ends at A and v ends at B. A coloured arrow from B to A is marked u minus "
+       "v.")
+
+
+@figure("s23-difference", alt=ALT)
+def tikz(_canvas) -> str:
     O = (0.0, 0.0)
     d = (U[0] - V[0], U[1] - V[1])
     assert math.dist((V[0] + d[0], V[1] + d[1]), U) < 1e-12

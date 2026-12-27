@@ -7,6 +7,8 @@ sides of both triangles have length |b - a| = sqrt 10.
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -96,7 +98,13 @@ def polar(r, t):
 S = 0.82
 
 
-def tikz() -> str:
+ALT = ("A tinted equilateral triangle with the corners a, b and c in the complex plane. The angle at a from b to c "
+       "is pi over 3, and c equals a plus u times the bracket b minus a. On the other side of ab dashed lines lead "
+       "to a second corner c prime equals a plus u bar times the bracket b minus a.")
+
+
+@figure("s23-polar-equilateral", alt=ALT)
+def tikz(_canvas) -> str:
     a, b = 1 + 1j, 4 + 2j
     u = polar(1, math.pi / 3)
     c, c2 = a + u * (b - a), a + u.conjugate() * (b - a)

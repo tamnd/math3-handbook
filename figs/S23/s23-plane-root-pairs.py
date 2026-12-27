@@ -6,6 +6,8 @@ script solves each equation with the quadratic formula in Python complex numbers
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -142,7 +144,14 @@ def arc(v, a, b, r=0.6, dx=0.0, col="ink!70", text=None, d=0.32, opt="constr"):
 S = 0.62
 
 
-def tikz() -> str:
+ALT = ("Dots on a cross in the complex plane. On the real axis the dots marked c equals minus 3 lie at minus 1 and "
+       "3, the dots marked c equals 0 lie at 0 and 2, and the single dot c equals 1 lies at 1. On the vertical "
+       "line through 1 the dots for c equals 2, 5 and 10 lie 1, 2 and 3 above the axis, and three more dots lie 1, "
+       "2 and 3 below it.")
+
+
+@figure("s23-plane-root-pairs", alt=ALT)
+def tikz(_canvas) -> str:
     cs = [-3, 0, 1, 2, 5, 10]
     sols = {}
     for c in cs:

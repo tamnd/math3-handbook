@@ -6,6 +6,8 @@ that the arrow of v in panel (a) has the same steps as the arrow from A to B.
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -33,7 +35,13 @@ def side_label(p, q, text, dx, d=0.3, side=1, col="ink"):
     return rf"\node[{col}] at ({mx - side * d * uy / n + dx:.3f},{my + side * d * ux / n:.3f}) {{{text}}};"
 
 
-def tikz() -> str:
+ALT = ("Three panels. (a), two vectors: the arrows u and v stand apart from each other. (b), v from the end of u: "
+       "u goes from O to A, and v goes on from A to B. (c), the sum: the same path, and a coloured arrow u plus v "
+       "goes straight from O to B.")
+
+
+@figure("s23-head-to-tail", alt=ALT)
+def tikz(_canvas) -> str:
     O = (0.0, 0.0)
     A = add(O, U)
     B = add(A, V)

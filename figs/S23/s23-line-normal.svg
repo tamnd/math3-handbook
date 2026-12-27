@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="141.24pt" height="98.87pt" viewBox="0 0 141.24 98.87">
-<!-- figure s23-line-normal from figs/S23/s23-line-normal.py; fig:line-normal -->
-<metadata id="m3-figure">{"name": "s23-line-normal", "source": "figs/S23/s23-line-normal.py", "function": "", "labels": ["fig:line-normal"], "sha256": "faaa07de9c47553fc2ecf21adb47fed8289818e63a4b897e5a12e7f4d657c3d7"}</metadata>
+<!-- figure s23-line-normal from figs/S23/s23-line-normal.py, function tikz; fig:line-normal -->
+<metadata id="m3-figure">{"name": "s23-line-normal", "source": "figs/S23/s23-line-normal.py", "function": "tikz", "labels": ["fig:line-normal"], "sha256": "06891e9dc0b519eeb275d65b5fe9d0db2c04bd610192740a271104dbd80f7017", "alt": "A falling line through the points P and A. At A a coloured arrow n stands at a right angle to the line. The arrow from A to P lies along the line. A dashed arrow goes from A to a point Q off the line and is not at a right angle to n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

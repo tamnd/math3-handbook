@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="173.03pt" height="136.59pt" viewBox="0 0 173.03 136.59">
-<!-- figure s23-unity-opening from figs/S23/s23-unity-opening.py; fig:unity-opening -->
-<metadata id="m3-figure">{"name": "s23-unity-opening", "source": "figs/S23/s23-unity-opening.py", "function": "", "labels": ["fig:unity-opening"], "sha256": "e73d5fd2bc9da3dfa5ae0080e50970152903d7f9e97434dda41ecbbd34092a57"}</metadata>
+<!-- figure s23-unity-opening from figs/S23/s23-unity-opening.py, function tikz; fig:unity-opening -->
+<metadata id="m3-figure">{"name": "s23-unity-opening", "source": "figs/S23/s23-unity-opening.py", "function": "tikz", "labels": ["fig:unity-opening"], "sha256": "616462b72df9507eebef9bdffc21fb1b202bf0093b9208096be716476e63e398", "alt": "A regular hexagon in the unit circle of the complex plane with an arrow from 0 to each corner. The corners are 1, omega, omega squared, omega cubed equals minus 1, omega to the power 4 and omega to the power 5, counterclockwise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

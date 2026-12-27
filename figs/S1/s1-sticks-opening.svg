@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.27pt" height="94.4pt" viewBox="0 0 346.27 94.4">
-<!-- figure s1-sticks-opening from figs/S1/s1-sticks-opening.py; fig:sticks-opening -->
-<metadata id="m3-figure">{"name": "s1-sticks-opening", "source": "figs/S1/s1-sticks-opening.py", "function": "", "labels": ["fig:sticks-opening"], "sha256": "a37f91e8fe75c7867dc2ccae380bf56fe9414ba1da30a8cc03d5aa41c5c5e681"}</metadata>
+<!-- figure s1-sticks-opening from figs/S1/s1-sticks-opening.py, function tikz; fig:sticks-opening -->
+<metadata id="m3-figure">{"name": "s1-sticks-opening", "source": "figs/S1/s1-sticks-opening.py", "function": "tikz", "labels": ["fig:sticks-opening"], "sha256": "e72eef881e3b42b517468defc00bb0c223100a19370310816700f4804f3c7880", "alt": "Left, (a): a heap of many loose sticks that cross each other. Right, (b): 3 bundles of ten sticks and 4 loose sticks side by side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

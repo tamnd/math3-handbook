@@ -2371,7 +2371,7 @@ volumes:
     shelf: C
     level: undergraduate
     year: 4
-    budget: 529
+    budget: 518
     prerequisites: [T4, P1]
     msc: ["94A", "11T", "68P"]
     status: writing

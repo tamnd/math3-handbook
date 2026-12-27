@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="202.91pt" height="49.84pt" viewBox="0 0 202.91 49.84">
-<!-- figure s1-mile-measure from figs/S1/s1-mile-measure.py; fig:s1-mile-measure -->
-<metadata id="m3-figure">{"name": "s1-mile-measure", "source": "figs/S1/s1-mile-measure.py", "function": "", "labels": ["fig:s1-mile-measure"], "sha256": "b22095c93b7074448fc5df9c75b9b8ed0780cc04522cab756ad59af0e6071b0d"}</metadata>
+<!-- figure s1-mile-measure from figs/S1/s1-mile-measure.py, function tikz; fig:s1-mile-measure -->
+<metadata id="m3-figure">{"name": "s1-mile-measure", "source": "figs/S1/s1-mile-measure.py", "function": "tikz", "labels": ["fig:s1-mile-measure"], "sha256": "6a891a566482a1f8efdc6cdcea854bd4107dfb8679f79b9cb417a082c9f5e9d0", "alt": "A ribbon between two dashed lines, and under it 7 paper clips that touch each other from one end of the ribbon to the other."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0.28 16 L 46 16 L 46 49.68 L 0.28 49.68 Z M 0.28 16 "/>

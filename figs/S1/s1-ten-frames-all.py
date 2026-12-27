@@ -8,12 +8,19 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 
 
 SCALE = 1.05  # drawn at print size: see the width in the text
 
 
-def tikz() -> str:
+ALT = ("Ten ten frames in two rows, for the numbers from 1 to 10. In the frames of 1 to 5 the top row fills up "
+       "from the left. In the frames of 6 to 10 the top row is full and the bottom row fills up.")
+
+
+@figure("s1-ten-frames-all", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     for n in range(1, 11):
         r, c = divmod(n - 1, 5)
