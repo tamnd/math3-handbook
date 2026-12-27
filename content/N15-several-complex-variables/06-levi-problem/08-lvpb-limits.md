@@ -23,7 +23,7 @@ A smooth boundary is necessary here. For the Hartogs triangle $\{ \lvert z \rver
 Let $g_1, \ldots, g_m \in \mathcal{O}(\Omega)$. Which functions $f$ have the form $f = \sum_j h_j g_j$ with $h_j \in \mathcal{O}(\Omega)$? Each common zero of the $g_j$ must be a zero of $f$, and this is not sufficient. Skoda's theorem [@skoda1972, Théorème 1] gives a sufficient condition by an integral. Let $\Omega$ be pseudoconvex, $\psi \in \operatorname{PSH}(\Omega)$, $\alpha > 1$, $q = \min(n, m - 1)$ and $\lvert g \rvert^2 = \sum_j \lvert g_j \rvert^2$. If the right side is finite, there are such $h_j$ with
 $$ \int_\Omega \lvert h \rvert^2 \, \lvert g \rvert^{-2\alpha q} e^{-\psi} \, d\lambda \le \frac{\alpha}{\alpha - 1} \int_\Omega \lvert f \rvert^2 \, \lvert g \rvert^{-2\alpha q - 2} e^{-\psi} \, d\lambda . $$ {#eq:lvpb-skoda}
 
-If the $g_j$ have no common zeros, a suitable $\psi$ makes the right side finite for each $f$. So each $f$ has this form. @exr:lvpb-two-functions and @exr:lvpb-more-functions prove this case with the methods of this chapter, and @exr:lvpb-division adds a bound.
+If the $g_j$ have no common zeros, a suitable $\psi$ makes the right side finite for each $f$. So each $f$ has this form. @exr:lvpb-two-functions and @exr:lvpb-more-functions prove this case with the methods of this chapter. For $m = 2$ @exr:lvpb-division proves the bound @eq:lvpb-skoda too.
 
 ::: check chk:lvpb-limits
 1. Why does $\sum_k 2^{-k^2} z^{2^k}$ have continuous derivatives of all orders on the closed unit disc?

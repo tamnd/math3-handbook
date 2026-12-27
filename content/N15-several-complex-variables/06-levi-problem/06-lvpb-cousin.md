@@ -50,7 +50,7 @@ Suppose that $\Omega$ is not a domain of holomorphy. Then there are $V$ and $W$ 
 *The function.* After an affine change of coordinates we have $b = (0, 0)$, and the complex line through $v$ and $b$ is $\{ w = 0 \}$. Condition (D) is still true. The slice $\omega$ does not contain 0. So $\frac1z$ is holomorphic on $\omega$, and by @thm:lvpb-hyperplane there is $F \in \mathcal{O}(\Omega)$ with $F(z, 0) = \frac1z$. Let $g \in \mathcal{O}(V)$ be the function with $g = F$ on $W$, and so on $C$. Since $b \in V$, the function $g$ is bounded near $b$. But on the segment, which lies in $C$, we have $g = F = \frac1z$, and this goes to $\infty$ at $b$. This is a contradiction.
 :::
 
-So for open sets in $\mathbb{C}^2$ condition (D) is equivalent to pseudoconvexity. For $n \ge 3$ this is false. @exr:lvpb-three shows it for $\mathbb{C}^3 \setminus \{ (0, 0, 0) \}$, and @exr:lvpb-converse-n finds the right condition.
+So for open sets in $\mathbb{C}^2$ condition (D) is equivalent to pseudoconvexity. For $n \ge 3$ this is false. @exr:lvpb-three shows it for $\mathbb{C}^3 \setminus \{ (0, 0, 0) \}$, and @exr:lvpb-converse-n has a condition for each $n$ that is sufficient.
 
 ## The first problem of Cousin
 
