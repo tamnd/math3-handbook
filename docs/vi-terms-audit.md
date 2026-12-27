@@ -6885,6 +6885,7 @@ Words that need a choice:
 | Cauchy's estimates; maximum principle | ước lượng Cauchy, as in N5; nguyên lý cực đại |
 | good polydisc; order of a germ; monodromy | đa đĩa tốt; cấp của mầm; đơn đạo |
 | convex polygonal line; truncated series; initial part | đường gấp khúc lồi; chuỗi cắt cụt; phần đầu |
+| spherical shell; compact support; gluing of two solutions | vỏ cầu; giá compact; dán hai nghiệm |
 
 Terms that the plan homes, by chapter:
 

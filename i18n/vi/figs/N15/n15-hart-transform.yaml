@@ -1,0 +1,3 @@
+# The alt text of figs/N15/n15-hart-transform.py in Vietnamese.
+alt:
+  n15-hart-transform: "Một đồ thị có |z| từ 0 đến 4 theo chiều ngang và |u| từ 0 đến 1 theo chiều đứng. Đường biểu diễn tăng theo một đường thẳng từ 0 đến giá trị 1 tại |z| = 1. Sau đó đường này đi xuống và có giá trị 0.25 tại |z| = 4. Phần từ 0 đến 1 được tô màu và có nhãn f = 1. Ở bên phải phần này có nhãn f = 0."

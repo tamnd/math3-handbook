@@ -55,7 +55,7 @@ Let $n \ge 2$ and let $\Omega \subseteq \mathbb{C}^n$ be open.
 :::
 
 ::: proof
-The sets $\Omega \setminus E$ and $\Omega \setminus M$ are dense in $\Omega$. As in the last proof it is enough to extend $f$ near each point $a$ of the removed set.
+The sets $\Omega \setminus E$ and $\Omega \setminus M$ are dense in $\Omega$. As in the proof of @thm:hart-riemann it is enough to extend $f$ near each point $a$ of the removed set.
 
 *Part 1.* Let $a \in E$ and $P(a, (\delta, \ldots, \delta)) \subseteq \Omega$. Use $w = z_2$ as the special variable and $z' = (z_1, z_3, \ldots, z_n)$ as the others. Let $D$ be the polydisc of all $z'$ with $\lvert z_1 \rvert < \delta$ and $\lvert z_j - a_j \rvert < \delta$ for $j \ge 3$, and let $D_0$ be the part of $D$ with $z_1 \ne 0$. The set $H$ of @thm:hart-figure with $b = 0$ and $R = \delta$ consists of the points with $z_1 \ne 0$ or $w \ne 0$. This is the polydisc without $E$. So $f$ extends to the polydisc.
 
