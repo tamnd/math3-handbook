@@ -172,6 +172,31 @@ This gives $t_1, t_2, \dots$ one after the other, and $t_{12}/(12!)^2 = 0.904844
 A primitive action in Mathlib is transitive, and each block has at most one point or is the whole set. For the second part take two different points $x, y$ of the block and any other point $z$. Some $g$ fixes $x$ and sends $y$ to $z$. As $x$ stays in the block, $g$ maps the block to itself.
 
 ```lean
-LEANCODE
+import Mathlib
+
+open MulAction Pointwise
+
+theorem two_transitive_primitive {G X : Type*} [Group G] [MulAction G X]
+    [Nontrivial X]
+    (h : ∀ x y z w : X, x ≠ y → z ≠ w → ∃ g : G, g • x = z ∧ g • y = w) :
+    IsPreprimitive G X where
+  exists_smul_eq x z := by
+    obtain ⟨y, hy⟩ := exists_ne x
+    obtain ⟨w, hw⟩ := exists_ne z
+    obtain ⟨g, hg, _⟩ := h x y z w hy.symm hw.symm
+    exact ⟨g, hg⟩
+  isTrivialBlock_of_isBlock := by
+    intro B hB
+    -- a block has at most one point, or it is everything
+    refine or_iff_not_imp_left.mpr fun hs => ?_
+    obtain ⟨x, hx, y, hy, hxy⟩ := Set.not_subsingleton_iff.mp hs
+    refine Set.eq_univ_of_forall fun z => ?_
+    by_cases hz : z = x
+    · exact hz ▸ hx
+    · obtain ⟨g, hgx, hgy⟩ := h x y x z hxy (Ne.symm hz)
+      have hB' : g • B = B :=
+        isBlock_iff_smul_eq_of_mem.mp hB hx (hgx.symm ▸ hx)
+      rw [← hB', ← hgy]
+      exact Set.smul_mem_smul_set hy
 ```
 :::

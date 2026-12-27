@@ -41,7 +41,7 @@ For two different primes above $n/2$ the events exclude each other. So the share
 | 1000 | 73 primes from 503 to 997 | 0.1014 | 0.1003 | 69 |
 | 10000 | 560 primes from 5003 to 9973 | 0.0779 | 0.0753 | 89 |
 
-The column with $\log 2/\log n$ is the value that the prime number theorem predicts for large $n$. So the share goes to 0, but slowly. Even for 10000 points one element in 13 is good.
+The column with $\log 2/\log n$ is the value that the prime number theorem predicts for large $n$. Even for 10000 points one element in 13 is good.
 
 ::: figure fig:prim-giant {fig=a15-prim-giant width=0.9}
 The share $\beta(n)$ of the elements of $S_n$ or $A_n$ that have a cycle of prime length $p$ with $n/2 < p \le n - 3$, for $8 \le n \le 200$. The points jump when a prime enters or leaves the range. The dashed curve is $\log 2/\log n$. The share stays above 0.09 in the whole picture.
@@ -70,31 +70,31 @@ return false
 
 For the group of the two shuffles, $n = 12$ and $p = 7$ is the only prime in the range. The order 95040 is not a multiple of 7, so the test never says "yes". Our program needs 49 trials for the answer "probably not" with $\varepsilon = 1/1000$. For two random permutations of 1000 points a "yes" comes after about ten trials.
 
-Where do the random elements come from? From a stabilizer chain you can draw them uniformly, by a random choice on each level. But a chain is what the test wants to avoid. In practice one keeps a short list of elements of $G$ and again and again multiplies a random entry by another one. After a warm-up the entries look random. For this method the bound $\varepsilon$ rests on experience and not on a proof [@seress2003, Chapter 2]. The answer "yes" stays a proof.
+Where do the random elements come from? A stabilizer chain gives them, but a chain is what the test wants to avoid. In practice one keeps a short list of elements of $G$ and multiplies a random entry by another one, again and again. For this method the bound $\varepsilon$ rests on experience and not on a proof [@seress2003, Chapter 2].
 
 How often do two random permutations generate a giant at all? Dixon proved that the probability goes to 1 [@dixon1969]. The main obstacle is a common fixed point: it has a probability of about $1/n$. @exr:prim-random-pairs asks you to count for $n = 12$.
 
 ## How many primitive groups are there?
 
-Every degree $n \ge 3$ has the primitive groups $A_n$ and $S_n$. Which other ones exist depends on $n$ in an irregular way. This table counts the primitive groups of degree $n$ up to conjugation in $S_n$, with $A_n$ and $S_n$ included.
+Every degree $n \ge 3$ has the primitive groups $A_n$ and $S_n$. This table counts the primitive groups of degree $n$ up to conjugation in $S_n$, with $A_n$ and $S_n$ included.
 
 | $n$ | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | groups | 1 | 2 | 2 | 5 | 4 | 7 | 7 | 11 | 9 | 8 | 6 |
 
-The numbers are from the online encyclopedia of integer sequences [@oeisa000019]. All primitive groups of degree less than 4096 are known [@coutts2011]. For most degrees there are only two, by a theorem of Cameron, Neumann and Teague that uses the classification [@cameron1982]. The first lists for small degrees were made by hand, and the theorems of the last section exclude many cases there. You can check the entry for $n = 6$ in part with this chapter: $A_6$, $S_6$, $\mathrm{PGL}_2(5)$, and its subgroup of index 2.
+The numbers are from the online encyclopedia of integer sequences [@oeisa000019]. All primitive groups of degree less than 4096 are known [@coutts2011]. For most degrees there are only two, by a theorem of Cameron, Neumann and Teague that uses the classification [@cameron1982]. The four groups of degree 6 are $A_6$, $S_6$, $\mathrm{PGL}_2(5)$ and its subgroup of index 2.
 
-A primitive group that is not a giant is not only rare, it is also small. One of the oldest bounds is this one.
+One of the oldest bounds for the other groups is this one.
 
 *Theorem of Bochert.* Let $G$ be a primitive group of degree $n$ that does not contain $A_n$. Then $|S_n : G| \ge \lfloor (n + 1)/2 \rfloor!$ [@bochert1889].
 
-@exr:prim-bochert proves it from @thm:prim-jordan-three. For $n = 6$ the bound says that the index is at least 6, and $\mathrm{PGL}_2(5)$ has exactly this index. For $n = 12$ the bound is $6! = 720$, and the shuffle group has the index $5040$. For large $n$ the bound is weak, and the truth is much smaller. Maróti proved the following with the classification of the finite simple groups. We state it without proof and use it nowhere. If $G$ is primitive of degree $n$, then
+@exr:prim-bochert proves it from @thm:prim-jordan-three. For $n = 6$ the bound says that the index is at least 6, and $\mathrm{PGL}_2(5)$ has exactly this index. For $n = 12$ the bound is $6! = 720$, and the shuffle group has the index $5040$. For large $n$ the bound is weak. Maróti proved the following with the classification of the finite simple groups, and we do not use it. If $G$ is primitive of degree $n$, then
 
 $$
 |G| \le n \prod_{i = 0}^{\lfloor \log_2 n \rfloor - 1} (n - 2^i) < n^{1 + \lfloor \log_2 n \rfloor} ,
 $$ {#eq:prim-maroti}
 
-with two kinds of exceptions [@maroti2002]. The first kind consists of the groups between $(A_m)^r$ and $S_m \wr S_r$ that act on the sequences of $r$ subsets of $\{1, \dots, m\}$ with $k$ elements each. For $r = k = 1$ they are the giants themselves. The second kind has four 4-transitive groups, of the degrees 11, 12, 23 and 24. The one of degree 12 is our shuffle group. The bound for $n = 12$ is $12 \cdot 11 \cdot 10 \cdot 8 = 10560$, and $95040$ is nine times as large. If $n = 2^d$, then the bound is the order of $\mathrm{AGL}(\mathbb{F}_2^d)$, so equality occurs.
+with two kinds of exceptions [@maroti2002]. The first kind consists of the groups between $(A_m)^r$ and $S_m \wr S_r$ that act on the sequences of $r$ subsets of $\{1, \dots, m\}$ with $k$ elements each. For $r = k = 1$ they are the giants themselves. The second kind has four 4-transitive groups, of the degrees 11, 12, 23 and 24. The one of degree 12 is our shuffle group. The bound for $n = 12$ is $12 \cdot 11 \cdot 10 \cdot 8 = 10560$, and $95040$ is nine times as large.
 
 This answers the question of the opening in a general form. A transitive group of twelve cards either respects a division of the cards, or it contains all even permutations, or it is one of four small groups. The shuffle group is the largest of these four.
 

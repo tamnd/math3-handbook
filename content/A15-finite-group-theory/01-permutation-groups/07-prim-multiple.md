@@ -2,7 +2,7 @@
 title: Multiply transitive groups
 ---
 
-The two shuffles of twelve cards bring any five cards to any five places, and in one way only. This is far more than transitivity. In this section we count how many points a group can move at will, and we meet the best family of examples after $S_n$ and $A_n$.
+The two shuffles of twelve cards bring any five cards to any five places, and in one way only. In this section we count how many points a group can move at will.
 
 ## Moving several points
 
@@ -27,7 +27,7 @@ For 2, $G$ acts transitively on the $n(n - 1) \cdots (n - k + 1)$ sequences of $
 
 The group $S_n$ is sharply $n$-transitive on $n$ points. It is also sharply $(n - 1)$-transitive, because the image of the last point is no choice. The group $A_n$ with $n \ge 3$ is sharply $(n - 2)$-transitive. Among the two permutations of $n$ points that send $n - 2$ given points to given images, one is even and the other one is odd. By Section 1.1 the group of the two shuffles $r$ and $s$ is sharply 5-transitive on 12 points.
 
-These are strong demands, and examples are rare. Jordan proved in the 1870s that for $k \ge 4$ a sharply $k$-transitive group is $S_k$, $S_{k+1}$ or $A_{k+2}$, or $k = 4$ and $n = 11$, or $k = 5$ and $n = 12$ [@dixon1996, Chapter 7]. The classification of the finite simple groups gives more: a 6-transitive group on $n$ points contains $A_n$. No proof without the classification is known. We do not prove these results and do not use them. @exr:prim-sharply-four treats the first step of Jordan's theorem.
+These are strong demands, and examples are rare. Jordan proved in the 1870s that for $k \ge 4$ a sharply $k$-transitive group is $S_k$, $S_{k+1}$ or $A_{k+2}$, or $k = 4$ and $n = 11$, or $k = 5$ and $n = 12$ [@dixon1996, Chapter 7]. The classification of the finite simple groups gives more: a 6-transitive group on $n$ points contains $A_n$. No proof without the classification is known. We do not use these results. @exr:prim-sharply-four treats the first step of Jordan's theorem.
 
 ## Fractional linear maps
 
@@ -91,7 +91,7 @@ All cases occur. The affine maps $x \mapsto ax + b$ of $\mathbb{F}_q$ with $a \n
 
 ## A test for simple groups
 
-If a group has no regular normal subgroup, then a simple point stabilizer makes the whole group simple. In this way simplicity climbs from a small group to a larger one.
+If a group has no regular normal subgroup, then a simple point stabilizer makes the whole group simple.
 
 ::: proposition prop:prim-simple-stabilizer (Simple stabilizers) {lean="none: not in Mathlib in this form"}
 Let $G$ be a primitive permutation group on $X$ without a regular normal subgroup. If $G_x$ is simple for a point $x$, then $G$ is simple.
@@ -102,7 +102,7 @@ Let $N \ne 1$ be a normal subgroup of $G$. By @thm:prim-normal-transitive it is 
 :::
 
 ::: example ex:prim-an-simple (Alternating groups once more)
-Suppose we know that $A_5$ is simple (@thm:alt-a5-simple). The group $A_6$ is 4-transitive on 6 points, and the stabilizer of a point is $A_5$. By @thm:prim-regular-normal a 4-transitive group with a regular normal subgroup has degree 4. So $A_6$ has none, and it is simple. In the same way $A_7$ is simple because $A_6$ is, and so on for all $n \ge 6$. This is a second proof of @thm:alt-an-simple, and it does not touch a single 3-cycle. The step from $A_4$ to $A_5$ fails, since $A_4$ is not simple.
+Suppose we know that $A_5$ is simple (@thm:alt-a5-simple). The group $A_6$ is 4-transitive on 6 points, and the stabilizer of a point is $A_5$. By @thm:prim-regular-normal a 4-transitive group with a regular normal subgroup has degree 4. So $A_6$ has none, and it is simple. In the same way $A_7$ is simple because $A_6$ is, and so on for all $n \ge 6$. This is a second proof of @thm:alt-an-simple. The step from $A_4$ to $A_5$ fails, since $A_4$ is not simple.
 :::
 
 ::: check chk:prim-multiple

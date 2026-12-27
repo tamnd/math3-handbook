@@ -2,7 +2,7 @@
 title: The theorems of Jordan
 ---
 
-Suppose that you know one element of a primitive group, and that it moves few points. Jordan proved in the 1870s that this says almost everything about the group. For instance, a primitive group of degree 100 that contains a single transposition is $S_{100}$. For an imprimitive group nothing of this kind is true: the group of $D_4$ on the corners of a square contains the transposition of two opposite corners and has 8 elements.
+Suppose that you know one element of a primitive group, and that it moves few points. Jordan proved in the 1870s that this says almost everything about the group. For an imprimitive group nothing of this kind is true: the group of $D_4$ on the corners of a square contains the transposition of two opposite corners and has 8 elements.
 
 ## From a small set to many points
 
@@ -46,7 +46,7 @@ Let $c \in G$ be a cycle of length $p$ with $p = 2$ or $p = 3$, let $Z$ be the s
 If $p = 2$, then $G$ is $(n - 1)$-transitive, and @lem:prim-one-point-more gives $|G| \ge n(n - 1) \cdots 2 = n!$. If $p = 3$, then $G$ is $(n - 2)$-transitive and $|G| \ge n!/2$. So $G$ has index 1 or 2 in $S_n$, and it is normal. In the group $S_n/G$ of order at most 2 every 3-cycle $a = (a^{2})^{2}$ becomes a square and hence 1. So $G$ contains all 3-cycles, and these generate $A_n$ by @prop:alt-three-cycles-generate.
 :::
 
-The theorem explains why large primitive groups other than $A_n$ and $S_n$ move many points with each element. In the group of order 95040 every element other than 1 moves at least 8 of the 12 places. In $\mathrm{PGL}_2(5)$ every element other than 1 moves at least 4 of the 6 points.
+The theorem explains why large primitive groups other than $A_n$ and $S_n$ move many points with each element. In the shuffle group of order 95040 every element other than 1 moves at least 8 of the 12 places. In $\mathrm{PGL}_2(5)$ every element other than 1 moves at least 4 of the 6 points.
 
 ## Cycles of prime length
 

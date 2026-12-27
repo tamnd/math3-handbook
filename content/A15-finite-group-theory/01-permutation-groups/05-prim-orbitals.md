@@ -18,7 +18,7 @@ $$ {#eq:prim-suborbit}
 
 This is the set of the points to which an arc goes from $x$. If $y$ and $y'$ are in $\Delta(x)$, then some $g$ sends $(x, y)$ to $(x, y')$, and $g \in G_x$. So $\Delta(x)$ is one orbit of $G_x$, and $\Delta \mapsto \Delta(x)$ is a bijection from orbitals to suborbits of $G_x$. The diagonal belongs to $\{x\}$.
 
-The rank is 1 only on one point. The rank is 2 if and only if $|X| \ge 2$ and any two pairs of different points can be moved to each other, so exactly for the 2-transitive actions. The rank measures how far an action is from being 2-transitive.
+The rank is 1 only on one point. The rank is 2 if and only if $|X| \ge 2$ and any two pairs of different points can be moved to each other, so exactly for the 2-transitive actions.
 
 If $\Delta$ is an orbital, so is $\Delta^* = \{(y, x) : (x, y) \in \Delta\}$. It is called the *paired* orbital, and its graph has all arcs turned round. If $\Delta = \Delta^*$, then arcs come in both directions, and we draw the orbital graph with undirected edges.
 
@@ -36,7 +36,7 @@ Let $G$ be the group of the 21 maps $t \mapsto at + b$ of $\mathbb{Z}/7$ with $a
 
 ## Connected graphs and primitive groups
 
-Every element of $G$ is an automorphism of every orbital graph. Therefore a property of an orbital graph is a property that $G$ must respect. A graph that falls into pieces gives a division of the points.
+Every element of $G$ is an automorphism of every orbital graph. So a graph that falls into pieces gives a division of the points.
 
 ::: theorem thm:prim-higman (Higman's criterion) {lean="none: not in Mathlib"}
 Let $G$ act transitively on $X$ with $|X| \ge 2$. The action is primitive if and only if the orbital graph of every orbital other than the diagonal is connected. Here connected means that any two vertices are joined by a path in which the directions of the arcs do not matter.
@@ -49,8 +49,6 @@ Conversely, suppose that $B$ is a block with $1 < |B| < |X|$. Take two different
 :::
 
 For $S_5$ on ten pairs both graphs of @fig:prim-orbitals are connected. So the action is primitive, and the stabilizer of a pair, a group of order 12, is a maximal subgroup of $S_5$. Now take $S_4$ on six pairs. The pair $\{1, 2\}$ is disjoint from one other pair only, $\{3, 4\}$. The graph of the disjoint pairs consists of three separate edges, so this action is imprimitive. Its blocks are the three edges.
-
-The criterion is also a good way to see blocks in a picture. Choose a point $x$ and an orbit of $G_x$, draw the arcs, and look if the drawing falls apart. Conversely, one block shows which graphs are not connected: those of the points $y \in B$.
 
 ## Paths that follow the arrows
 
@@ -66,7 +64,7 @@ For $x \in X$ let $R(x)$ be the set of the points that you can reach from $x$ by
 
 Without finiteness this fails. Let $\mathbb{Z}$ act on itself by translations. The orbital graph of $(0, 1)$ is an infinite line with all arrows to the right, and it is connected. There is no path from 1 back to 0.
 
-The proposition has a useful consequence for counting. If $G$ is primitive of rank $r$, then from a point $x$ every other point is reached by a path along the arcs of any orbital graph off the diagonal. How long must such a path be? The points at distance $j$ from $x$ form a union of suborbits, so there are at most $r - 1$ different positive distances. @exr:prim-rank-bound turns this into a bound for the degree by the rank and the size of one suborbit. A primitive group with a small suborbit and a small rank is small.
+The proposition has a useful consequence for counting. If $G$ is primitive of rank $r$, then from a point $x$ every other point is reached by a path along the arcs of any orbital graph off the diagonal. The points at distance $j$ from $x$ form a union of suborbits, so there are at most $r - 1$ different positive distances. @exr:prim-rank-bound turns this into a bound for the degree.
 
 ::: check chk:prim-orbitals
 1. The dihedral group $D_6$ acts on the corners of a hexagon. Find the suborbits of the corner 0 and the rank. Which orbital graphs are connected?

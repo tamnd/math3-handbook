@@ -2,7 +2,7 @@
 title: Minimal normal subgroups
 ---
 
-By @thm:prim-normal-transitive every normal subgroup $N \ne 1$ of a primitive group is transitive. So $N$ is large, and even the smallest such $N$ says much about the group. This section describes the smallest normal subgroups of any finite group. Then it shows that a primitive group has at most two of them, and it finds all primitive groups in which one of them is abelian.
+By @thm:prim-normal-transitive every normal subgroup $N \ne 1$ of a primitive group is transitive. So $N$ is large, and even the smallest such $N$ says much about the group. This section describes the smallest normal subgroups of any finite group and shows that a primitive group has at most two of them.
 
 ## Characteristic subgroups
 
@@ -12,7 +12,7 @@ A normal subgroup of a normal subgroup need not be normal. In $D_4$ a reflection
 A subgroup $H$ of $G$ is a **characteristic subgroup** if $\alpha(H) = H$ for every automorphism $\alpha$ of $G$.
 :::
 
-A subgroup that is described without any choice is characteristic. Examples are the center $Z(G)$, the commutator subgroup $G'$, and a normal Sylow subgroup, since it is the only one of its order. A characteristic subgroup is normal, because conjugations are automorphisms. The subgroup $\langle (1, 0) \rangle$ of $\mathbb{Z}/2 \times \mathbb{Z}/2$ is normal and not characteristic.
+A subgroup that is described without any choice is characteristic. Examples are the center $Z(G)$, the commutator subgroup $G'$, and a normal Sylow subgroup, since it is the only one of its order. A characteristic subgroup is normal, because conjugations are automorphisms.
 
 ::: lemma lem:prim-characteristic (Characteristic in normal is normal) {lean="none: Mathlib has it as an instance, and the tie is not made yet"}
 Let $H \le N \trianglelefteq G$. If $H$ is characteristic in $N$, then $H \trianglelefteq G$. If $H$ is characteristic in $N$ and $N$ is characteristic in $G$, then $H$ is characteristic in $G$.
@@ -28,7 +28,7 @@ For $g \in G$ the conjugation $c_g$ sends $N$ to $N$. So its restriction to $N$ 
 A **minimal normal subgroup** of $G$ is a normal subgroup $N \ne 1$ of $G$ such that $1$ and $N$ are the only normal subgroups of $G$ that lie in $N$.
 :::
 
-Every group $G \ne 1$ has one, a normal subgroup other than $1$ of the smallest order. In $S_4$ the only one is the Klein four-group $V_4$. In $\mathbb{Z}/6$ there are two, of the orders 2 and 3. A simple group is its own minimal normal subgroup.
+Every group $G \ne 1$ has one, a normal subgroup other than $1$ of the smallest order. In $S_4$ the only one is the Klein four-group $V_4$. In $\mathbb{Z}/6$ there are two, of the orders 2 and 3.
 
 The Klein four-group is a product of two copies of $\mathbb{Z}/2$. Such groups have a name.
 
@@ -57,7 +57,7 @@ The plan is to take one minimal normal subgroup $T$ of $N$, not of $G$, and to c
 *The nonabelian case.* If $N$ is not abelian, then no $T_i$ is abelian. The center of $T_i$ is a normal subgroup and not $T_i$, so it is $1$. The center of the direct product $N$ is the product of the centers, so $Z(N) = 1$. Let $R$ be a normal subgroup of $N$, and let $I$ be the set of the $i$ with $T_i \le R$. For $i \notin I$ we have $R \cap T_i = 1$, since $T_i$ is simple. So $R$ commutes with $T_i$ by @lem:sdp-commute. An element of $R$ is a product $t_1 \cdots t_k$ with $t_i \in T_i$. It commutes with $T_i$ for $i \notin I$, so $t_i \in Z(T_i) = 1$ for these $i$. Hence $R$ is the product of the $T_i$ with $i \in I$. In particular the minimal normal subgroups of $N$ are $T_1, \dots, T_k$. Conjugation by $g \in G$ permutes the minimal normal subgroups of $N$. All $T_i$ are conjugates of $T$, so this action is transitive.
 :::
 
-Part 2 fails for abelian $N$. The group $V_4 = \mathbb{Z}/2 \times \mathbb{Z}/2$ has three subgroups of order 2, and each two of them give a decomposition. For nonabelian simple factors the decomposition is unique as a set of subgroups. This difference between a vector space and a product of nonabelian simple groups goes through the whole theory.
+Part 2 fails for abelian $N$. The group $V_4 = \mathbb{Z}/2 \times \mathbb{Z}/2$ has three subgroups of order 2, and each two of them give a decomposition. For nonabelian simple factors the decomposition is unique as a set of subgroups.
 
 ## The socle
 
@@ -65,11 +65,11 @@ Part 2 fails for abelian $N$. The group $V_4 = \mathbb{Z}/2 \times \mathbb{Z}/2$
 The **socle of a group** $G$ is the subgroup $\operatorname{Soc}(G)$ that all minimal normal subgroups of $G$ generate together.
 :::
 
-The socle is a normal subgroup, even a characteristic one. If $G \ne 1$, it is not $1$. A6 defines the [[socle]] of a module as the sum of its simple submodules, and the idea is the same: collect the smallest invariant parts. Two different minimal normal subgroups meet in $1$, so they commute. As in the last proof, the socle is a direct product of some of the minimal normal subgroups. For example $\operatorname{Soc}(S_4) = V_4$, and $\operatorname{Soc}(S_n) = A_n$ for $n \ge 5$ by @cor:alt-normal-sn.
+The socle is a normal subgroup, even a characteristic one. If $G \ne 1$, it is not $1$. A6 defines the [[socle]] of a module by the same idea, as the sum of its simple submodules. Two different minimal normal subgroups meet in $1$, so they commute. As in the last proof, the socle is a direct product of some of the minimal normal subgroups. For example $\operatorname{Soc}(S_4) = V_4$, and $\operatorname{Soc}(S_n) = A_n$ for $n \ge 5$ by @cor:alt-normal-sn.
 
 ## Primitive groups have at most two
 
-Let $G$ be a primitive permutation group on $X$, and let $M$ and $N$ be two different minimal normal subgroups. Both are transitive, and they commute. This is a strong condition, since by @thm:prim-centralizer a group that commutes with a transitive group is semiregular. The next theorem draws the conclusions.
+Let $G$ be a primitive permutation group on $X$, and let $M$ and $N$ be two different minimal normal subgroups. Both are transitive, and they commute. So @thm:prim-centralizer applies to them.
 
 ::: theorem thm:prim-two-minimal (Minimal normal subgroups of a primitive group) {lean="none: not in Mathlib"}
 Let $G \le \operatorname{Sym}(X)$ be primitive, let $N$ be a minimal normal subgroup of $G$, and let $C = C_G(N)$. Exactly one of these cases holds.
@@ -96,7 +96,7 @@ Let $G = A_5 \times A_5$ act on the 60 elements of $A_5$ by $(a, b) \cdot x = ax
 
 Is $D$ maximal? Let $D \le H \le G$. The set $K = \{a : (a, 1) \in H\}$ is a subgroup of $A_5$. It is normal, because $H$ contains $(c, c)$ and $(c, c)(a, 1)(c, c)^{-1} = (cac^{-1}, 1)$. By @thm:alt-a5-simple, $K$ is $1$ or $A_5$. Each $(a, b) \in H$ is $(ab^{-1}, 1)(b, b)$ with $ab^{-1} \in K$. So $H = D$ or $H = G$, and the action is primitive.
 
-The two factors $A_5 \times 1$ and $1 \times A_5$ are the minimal normal subgroups. Both are regular on the 60 points, and each is the centralizer of the other, see @fig:prim-two-minimal. The point stabilizer $D$ acts by conjugation $x \mapsto axa^{-1}$. So the suborbits are the conjugacy classes of $A_5$, with the sizes 1, 12, 12, 15 and 20.
+The two factors $A_5 \times 1$ and $1 \times A_5$ are the minimal normal subgroups. Both are regular on the 60 points, and each is the centralizer of the other, see @fig:prim-two-minimal.
 :::
 
 ::: figure fig:prim-two-minimal {fig=a15-prim-two-minimal width=0.95}
@@ -122,7 +122,7 @@ Conversely, let $H \le \mathrm{GL}(V)$ be irreducible and $G = V \rtimes H$. The
 :::
 
 ::: example ex:prim-affine-plane (The plane over two elements)
-For $V = \mathbb{F}_2^2$ the group $\mathrm{GL}_2(2)$ has 6 elements, since it permutes the three nonzero vectors in every possible way. So $\mathrm{AGL}(V)$ has $4 \cdot 6 = 24$ elements, and it is the group $S_4$ on the four vectors. Its translations form $V_4$. The irreducible subgroups of $\mathrm{GL}_2(2)$ are those of the orders 3 and 6. They give $A_4$ and $S_4$, the two primitive groups of degree 4. A subgroup of order 2 fixes a nonzero vector, and $V \rtimes H$ is then the group $D_4$ of the square, which has blocks. For $V = \mathbb{F}_7$ every subgroup of $\mathrm{GL}_1(7)$ is irreducible, as there are no subspaces between. The orders 1, 2, 3 and 6 give four primitive groups of degree 7, with $7, 14, 21$ and $42$ elements.
+For $V = \mathbb{F}_2^2$ the group $\mathrm{GL}_2(2)$ has 6 elements, since it permutes the three nonzero vectors in every possible way. So $\mathrm{AGL}(V)$ has $4 \cdot 6 = 24$ elements, and it is the group $S_4$ on the four vectors. Its translations form $V_4$. The irreducible subgroups of $\mathrm{GL}_2(2)$ are those of the orders 3 and 6. They give $A_4$ and $S_4$, the two primitive groups of degree 4. A subgroup of order 2 fixes a nonzero vector, and $V \rtimes H$ is then the group $D_4$ of the square, which has blocks.
 :::
 
 ::: corollary cor:prim-solvable (Solvable primitive groups) {lean="none: not in Mathlib"}
@@ -133,7 +133,7 @@ The degree of a solvable primitive permutation group is a power of a prime.
 Let $N$ be a minimal normal subgroup of the solvable primitive group $G$. By @thm:prim-minimal-normal it is a product of isomorphic simple groups. They are subgroups of $G$, so they are solvable (@thm:solv-closure), and a solvable simple group has prime order (@lem:solv-simple). So $N$ is abelian, and @thm:prim-affine gives $|X| = p^n$.
 :::
 
-Galois found this fact. In his language: if an equation is solvable by radicals and its group is primitive, then its degree is a prime power. For example, $S_4$ acts transitively on the 6 pairs of points from $\{1, 2, 3, 4\}$. It is solvable, and 6 is not a prime power. So the action must be imprimitive, and in fact $\{1, 2\}$ and $\{3, 4\}$ together are a block.
+Galois found this fact. In his language: if an equation is solvable by radicals and its group is primitive, then its degree is a prime power. For example, $S_4$ acts transitively on the 6 pairs of points from $\{1, 2, 3, 4\}$. It is solvable, and 6 is not a prime power. So the action must be imprimitive.
 
 ::: check chk:prim-minimal-normal
 1. Find the minimal normal subgroups and the socle of $D_6$. Is there a faithful primitive action of $D_6$?

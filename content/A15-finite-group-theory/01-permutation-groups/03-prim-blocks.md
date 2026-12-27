@@ -8,7 +8,7 @@ Color the corners $0, 1, \dots, 5$ of a hexagon red and blue in turn. Each of th
 The two block systems of $D_6$ on the corners of a hexagon. Left: three blocks with two opposite corners each. Right: two blocks with three corners each, one with filled and one with open points.
 :::
 
-The division into $\{0, 1\}, \{2, 3\}, \{4, 5\}$ is different. The rotation by 60 degrees sends $\{0, 1\}$ to $\{1, 2\}$, which overlaps two of the parts. The next definition separates the two cases by looking at a single part.
+The division into $\{0, 1\}, \{2, 3\}, \{4, 5\}$ is different. The rotation by 60 degrees sends $\{0, 1\}$ to $\{1, 2\}$, which overlaps two of the parts.
 
 ## Blocks
 
@@ -17,8 +17,6 @@ Let $G$ act transitively on $X$. A **block of imprimitivity**, or *block*, is a 
 :::
 
 The two notions fit together. If $B$ is a block, then its images $gB$ form a block system: two images $gB$ and $hB$ with a common point satisfy $h^{-1}gB \cap B \ne \varnothing$, so $gB = hB$. The images cover $X$, as $G$ is transitive. Conversely, each part of a block system is a block, because an element $g$ sends a part to a part, and two parts are equal or disjoint. All images of $B$ have the same number of points. So $|B|$ divides $|X|$, and the number of blocks is $|X|/|B|$.
-
-This count settles many cases at once. A transitive group of prime degree has no blocks except the trivial ones.
 
 ## Blocks and subgroups
 
@@ -64,7 +62,7 @@ Let $G$ act transitively on $X$ with $|X| \ge 2$. The action is primitive if and
 By @thm:prim-blocks the blocks that contain $x$ correspond to the subgroups between $G_x$ and $G$. The block $\{x\}$ belongs to $G_x$, and $X$ belongs to $G$. So $\{x\}$ and $X$ are the only blocks with the point $x$ if and only if no subgroup lies strictly between. Each block has an image that contains $x$, so the point $x$ decides for all blocks.
 :::
 
-So to classify primitive actions is to classify maximal subgroups. This is the reason why primitive groups matter for the structure of any finite group. In the lattice of @fig:prim-lattice the subgroup $\langle \sigma \rangle$ has two steps above it. A primitive action has one step.
+So to classify primitive actions is to classify maximal subgroups. This is the reason why primitive groups matter for the structure of any finite group.
 
 ::: proposition prop:prim-two-transitive (Two sources of primitive groups) {lean="none: Mathlib has the first part, and the tie is not made yet"}
 1. A 2-transitive action on at least two points is primitive.

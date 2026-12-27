@@ -2,7 +2,7 @@
 title: Transitive and regular actions
 ---
 
-A transitive action hides a subgroup, the stabilizer of a point. This section shows that the subgroup determines the action. Then it asks a question about symmetry of a second kind: which permutations of $X$ commute with every element of $G$?
+A transitive action hides a subgroup, the stabilizer of a point. This section shows that the subgroup determines the action. Then it asks which permutations of $X$ commute with every element of $G$.
 
 ## An action is a subgroup
 
@@ -27,7 +27,7 @@ For 1, we have $gx = hx$ if and only if $h^{-1}g \in G_x$, and this says $gG_x =
 For 2, let $f \colon G/H \to G/K$ be an equivalence, and let $f(H) = aK$. The stabilizer of the coset $H$ is $H$. The stabilizer of $aK$ is $aKa^{-1}$, by @lem:prim-transitive. An equivalence keeps stabilizers, so $H = aKa^{-1}$. Conversely, let $H = aKa^{-1}$ and define $f(gH) = gaK$. If $h \in H$, then $h = aka^{-1}$ with $k \in K$, and $gha K = gakK = gaK$. So $f$ is well defined. The map $gK \mapsto ga^{-1}H$ is well defined for the same reason, and it is the inverse of $f$. Finally, $f(b \cdot gH) = bgaK = b f(gH)$.
 :::
 
-So the transitive actions of $G$, up to equivalence, correspond to the conjugacy classes of subgroups of $G$. To list the first ones, list the second ones. The group $S_3$ has four classes of subgroups, of the orders 1, 2, 3 and 6. It has four transitive actions, on 6, 3, 2 and 1 points.
+So the transitive actions of $G$, up to equivalence, correspond to the conjugacy classes of subgroups of $G$. The group $S_3$ has four classes of subgroups, of the orders 1, 2, 3 and 6. It has four transitive actions, on 6, 3, 2 and 1 points.
 
 ::: pitfall pit:prim-same-size (Two actions on sets of the same size)
 Transitive actions of one group on sets of the same size need not be equivalent. Let $V = \{1, a, b, c\}$ be the Klein four-group. It acts on the cosets of $\langle a \rangle$ and on the cosets of $\langle b \rangle$, two points each time. In the first action $a$ fixes both points, and in the second one it moves them. The subgroups $\langle a \rangle$ and $\langle b \rangle$ are different, and in an abelian group different subgroups are never conjugate.
@@ -35,13 +35,13 @@ Transitive actions of one group on sets of the same size need not be equivalent.
 
 ## Actions without fixed points
 
-The six rotations of a regular hexagon act on its corners, and for each two corners there is exactly one rotation from the first to the second. The two rotations by $0$ and $180$ degrees also have a clear action: every point moves, unless every point stays.
+The six rotations of a regular hexagon act on its corners, and for each two corners there is exactly one rotation from the first to the second.
 
 ::: definition def:prim-regular (Semiregular and regular actions) {lean="none: Mathlib has free actions, for which it uses another name"}
 An action of $G$ on $X$ is a **semiregular action** if $G_x = 1$ for every $x \in X$. It is a **regular action** if it is semiregular and transitive.
 :::
 
-In words, an action is semiregular if no element other than 1 has a fixed point. By the orbit-stabilizer theorem every orbit of a semiregular action has $|G|$ points, so $|G|$ divides $|X|$. If the action is regular, then $|G| = |X|$. More precisely: a transitive action is regular if and only if $|G| = |X|$, and a semiregular action is regular if and only if $|G| = |X|$. Both statements are used often. The action of $D_6$ on the corners of a hexagon is not semiregular, since a reflection through two corners fixes both.
+In words, an action is semiregular if no element other than 1 has a fixed point. By the orbit-stabilizer theorem every orbit of a semiregular action has $|G|$ points, so $|G|$ divides $|X|$. If the action is regular, then $|G| = |X|$. Conversely, if $|G| = |X|$, then a transitive action is regular, and so is a semiregular one. The action of $D_6$ on the corners of a hexagon is not semiregular, since a reflection through two corners fixes both.
 
 By @prop:prim-cosets every regular action of $G$ is equivalent to one model, the action on the cosets of the trivial subgroup. This is the action of $G$ on itself. There are two natural ways to write it. For $a, b \in G$ let
 
@@ -55,7 +55,7 @@ The *left translations* $\lambda_a$ form the permutation group $\lambda(G)$, and
 The group $S_3$ as a Cayley graph for $a = (1\ 2\ 3)$, solid arrows from $x$ to $xa$, and $b = (1\ 2)$, dashed lines from $x$ to $xb$. Left: the thick arrows show the left translation $x \mapsto bx$. It carries the whole graph to itself and exchanges the two triangles. Right: the thick arrows show the right translation $x \mapsto xb$. It moves each point along its dashed line, and it turns the solid arrows of a triangle round.
 :::
 
-A left translation $\lambda_g$ respects the arrows of the Cayley graph (@def:cos-cayley-graph), because it sends the arrow from $x$ to $xs$ to the arrow from $gx$ to $gxs$. The arrows are nothing but right translations drawn on paper. So the picture shows why permutations that commute with a group are its symmetries of a second kind. The next theorem finds all of them for any transitive group.
+A left translation $\lambda_g$ respects the arrows of the Cayley graph (@def:cos-cayley-graph), because it sends the arrow from $x$ to $xs$ to the arrow from $gx$ to $gxs$. The arrows are right translations drawn on paper. The next theorem finds all of them for any transitive group.
 
 ## The permutations that commute with a transitive group
 
@@ -109,8 +109,6 @@ Let $c_b(x) = bxb^{-1}$. Then $\lambda_{b^{-1}} c_b (x) = xb^{-1} = \rho_b(x)$, 
 
 ::: example ex:prim-holomorph-cyclic (Affine maps)
 For $G = \mathbb{Z}/n$ the automorphisms are the maps $x \mapsto ux$ with $u \in U(n)$, by @prop:hom-aut-cyclic. So the holomorph consists of the maps $x \mapsto ux + b$, and it has $n\varphi(n)$ elements. For $n = 7$ these are 42 maps. For $n = 6$ we get only 12 maps, $x \mapsto \pm x + b$, and this is $D_6$ on the corners of the hexagon.
-
-For $V = \mathbb{Z}/2 \times \mathbb{Z}/2$ every permutation of the three nonzero elements is an automorphism. So $|\operatorname{Hol}(V)| = 4 \cdot 6 = 24$, and $\operatorname{Hol}(V)$ is all of $\operatorname{Sym}(V) \cong S_4$.
 :::
 
 ::: check chk:prim-actions

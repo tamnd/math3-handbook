@@ -51,7 +51,7 @@ The program finds the orbits $12, 10, 8, 2, 2, 2$ and the order $7680$. Now two 
 
 *All groups in this book are finite, unless the text says something else.* So are all sets on which a group acts, and we take them nonempty. A group acts on the left. We write $gx$ for the image of the point $x$ under $g$, and $G_x$ for the stabilizer of $x$. The number of points is the *degree* of the action. A *permutation group* on $X$ is a subgroup of $\operatorname{Sym}(X)$, the group of all permutations of $X$. A group $G$ that acts on $X$ gives a permutation group, the image of $G \to \operatorname{Sym}(X)$, and the action is faithful when no element other than 1 fixes every point (@def:act-faithful). An action is transitive if it has only one orbit (@def:act-fixed-points).
 
-For a subset $Y$ of $X$ there are two stabilizers. The *pointwise stabilizer* $G_{(Y)}$ has the elements that fix each point of $Y$. The *setwise stabilizer* $G_{\{Y\}}$ has the elements $g$ with $gY = Y$. The first one is normal in the second one, since it is the kernel of the action of $G_{\{Y\}}$ on $Y$. For the group of the two shuffles and $Y = \{0, 1, 2, 3, 4\}$ the pointwise stabilizer is trivial. The setwise stabilizer has $5! = 120$ elements, one for each order of the five places.
+For a subset $Y$ of $X$ there are two stabilizers. The *pointwise stabilizer* $G_{(Y)}$ has the elements that fix each point of $Y$. The *setwise stabilizer* $G_{\{Y\}}$ has the elements $g$ with $gY = Y$. The first one is normal in the second one, since it is the kernel of the action of $G_{\{Y\}}$ on $Y$.
 
 Two facts come back in almost every proof.
 
@@ -68,7 +68,7 @@ For 1, an element $a$ fixes $gx$ if and only if $g^{-1}ag$ fixes $x$. This says 
 For 2, let $H$ be transitive and let $g \in G$. There is an $h \in H$ with $hx = gx$. Then $h^{-1}g \in G_x$ and $g = h (h^{-1} g) \in H G_x$. Conversely, let $G = HG_x$ and let $y \in X$. Then $y = gx$ for some $g = hk$ with $h \in H$ and $k \in G_x$, and $y = hkx = hx$ lies in the orbit of $x$ under $H$.
 :::
 
-Inversion turns $G = HG_x$ into $G = G_xH$, so the order of the factors does not matter. For the shuffles, the subgroup $\langle s \rangle$ fixes 0 and is not transitive. So $\langle s \rangle G_x \ne G$ for every place $x$.
+Inversion turns $G = HG_x$ into $G = G_xH$, so the order of the factors does not matter.
 
 ::: check chk:prim-opening
 1. Where does the card in place 3 go under $rs$, first $s$ and then $r$? Where does it go under $sr$?
