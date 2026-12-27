@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="317.06pt" height="150.77pt" viewBox="0 0 317.06 150.77">
 <!-- figure t1-cheb-gauss-table from figs/T1/t1-cheb-gauss-table.py, function plot; fig:cheb-gauss-table -->
-<metadata id="m3-figure">{"name": "t1-cheb-gauss-table", "source": "figs/T1/t1-cheb-gauss-table.py", "function": "plot", "labels": ["fig:cheb-gauss-table"], "sha256": "8befc0793d282df8b3a4540209961644b25dc482f802ba086053c82a0e65ea3b", "alt": "Dots for the number of primes in each block of 1000 numbers up to 100000: 168 in the first block, 135 in the second, then a slow decline with scatter to about 80 near 100000. A smooth curve 1000/log x passes through the middle of the dots."}</metadata>
+<metadata id="m3-figure">{"name": "t1-cheb-gauss-table", "source": "figs/T1/t1-cheb-gauss-table.py", "function": "plot", "labels": ["fig:cheb-gauss-table"], "sha256": "dbf106f12b48ea3d0b35d77cf05b95a378b8f198d3369623842e8259eeb01491", "alt": "Dots for the number of primes in each block of 1000 numbers up to 100000: 168 in the first block, 135 in the second, then a slow decline with scatter to about 87 near 100000. A smooth curve 1000/log x passes through the middle of the dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

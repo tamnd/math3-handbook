@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.82pt" height="150.75pt" viewBox="0 0 375.82 150.75">
 <!-- figure s18-expf-bacteria from figs/S18/s18-expf-bacteria.py, function bacteria; fig:expf-bacteria -->
-<metadata id="m3-figure">{"name": "s18-expf-bacteria", "source": "figs/S18/s18-expf-bacteria.py", "function": "bacteria", "labels": ["fig:expf-bacteria"], "sha256": "eba2d7dfad1118a1aa2eeb46c6603a8b8af7e935599c98cd341e430d5f8c5513", "alt": "The curve Q of t = 500 times 2 to the t for t from -1 to 4 hours, with the counts in thousands. Dots at the whole hours show 500, 1000, 2000, 4000 and 8000. A marked point at t = 1.5 has the height about 1414, and one at t = -0.5 the height about 354."}</metadata>
+<metadata id="m3-figure">{"name": "s18-expf-bacteria", "source": "figs/S18/s18-expf-bacteria.py", "function": "bacteria", "labels": ["fig:expf-bacteria"], "sha256": "b3a9d737deaa60f4d17a14dd5c880df2f973071f30367aa4341b9cbd48508ccb", "alt": "The curve Q of t = 500 times 2 to the t for t from -1 to 4 hours on a vertical axis up to 8000. Dots at the whole hours show 500, 1000, 2000, 4000 and 8000. A marked point at t = 1.5 has the height about 1414, and one at t = -0.5 the height about 354."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

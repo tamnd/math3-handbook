@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="181.4pt" height="248.14pt" viewBox="0 0 181.4 248.14">
 <!-- figure t2-unth-opening from figs/T2/t2-unth-opening.py, function plot; fig:unth-opening -->
-<metadata id="m3-figure">{"name": "t2-unth-opening", "source": "figs/T2/t2-unth-opening.py", "function": "plot", "labels": ["fig:unth-opening"], "sha256": "f18b76fc2792589acf37cc9c035dd16830572a19052b64e937bf174feeb2e826", "alt": "Above, a plane with the four branches of the hyperbolas xy = 1 and xy = -1 on its right half. Seven points lie on them, some near the horizontal axis and some near the vertical one. Below, a line with seven evenly spaced points, labelled by the exponents from -3 to 3."}</metadata>
+<metadata id="m3-figure">{"name": "t2-unth-opening", "source": "figs/T2/t2-unth-opening.py", "function": "plot", "labels": ["fig:unth-opening"], "sha256": "2c90e992b88256b5e600d87fc8677d873f00aac0f353f6c6a2b59a01338ed305", "alt": "Above, the right half of a plane with one branch of each of the hyperbolas xy = 1 and xy = -1. Seven points lie on them, some near the horizontal axis and some near the vertical one. Below, a line with seven evenly spaced points, labelled by the exponents from -3 to 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

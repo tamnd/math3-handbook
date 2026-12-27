@@ -20,7 +20,7 @@ for t in (1, 2, 3, -1):
 assert math.pi > 3 and Pt(3)[1] > 0          # the point of 3 is still above the x-axis, just before pi
 
 
-@figure("s19-rad-wrap", size=(3.0, 2.9), alt="The unit circle and the vertical line x = 1, which touches it at (1, 0). The line carries the numbers -1, 0, 1, 2 and 3. Curved arrows show the line wrapped round the circle: the number 1 goes to the point P(1) in the first quadrant, 2 to P(2) in the second quadrant, 3 to P(3) close to (-1, 0), and -1 to P(-1) in the fourth quadrant.")
+@figure("s19-rad-wrap", size=(3.0, 2.9), alt="The unit circle and the vertical line x = 1, which touches it at (1, 0). The line carries the numbers -1, 0, 1, 2 and 3. The part of the line from -1 to 1 is thick, and so is the arc from P(-1) to P(1) on which it lands when the line is wrapped round the circle. The number 1 goes to the point P(1) in the first quadrant, 2 to P(2) in the second quadrant, 3 to P(3) close to (-1, 0), and -1 to P(-1) in the fourth quadrant.")
 def wrap(k):
     k.axes(-1.3, 1.5, -1.4, 3.2, xticks=(), yticks=(), zero="")
     k.circle((0, 0), 1.0, color="muted")

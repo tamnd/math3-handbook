@@ -47,7 +47,7 @@ title: Solutions
 
 ::: answer chk:cnvs-minimax
 1. Here $s = 0.1$ and $\log M = 10$, so the bound is $0.1 \cdot (1 - \frac5{10}) = 0.05$.
-2. Then $I = 0$, and the bound is $s (1 - \frac1{\log M})$. The data say nothing about the index. Whatever $T(Z)$ is, it can be closer than $s$ to at most one of the $M$ points. So for most $j$ the distance is at least $s$, also for a constant estimator.
+2. Then $I = 0$, and the bound is $s (1 - \frac1{\log M})$. The data say nothing about the index. Whatever $T(Z)$ is, it can be closer than $s$ to at most one of the $M$ points. So for all $j$ except at most one the distance is at least $s$, also for a constant estimator.
 3. In the bound $\frac1{128} \cdot \frac d{\sqrt n}$ the number $n$ becomes $4n$. So the bound is halved.
 :::
 

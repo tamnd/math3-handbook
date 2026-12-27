@@ -7493,6 +7493,46 @@
     vi: [các R-ma trận phổ dụng]
   home: F14/09-representation-categories/07-rphf-r-matrices
   prerequisites: [bialgebra, braided-monoidal-category]
+- id: hilberts-program
+  term:
+    en: Hilbert's program
+    vi: chương trình Hilbert
+  forms:
+    en: []
+  home: F13/01-hilberts-program/02-hilp-program
+  prerequisites: [consistent-theory]
+- id: finitary-proof
+  term:
+    en: finitary proof
+    vi: chứng minh hữu hạn luận
+  forms:
+    en: [finitary proofs]
+  home: F13/01-hilberts-program/02-hilp-program
+  prerequisites: [hilberts-program]
+- id: primitive-recursive-arithmetic
+  term:
+    en: primitive recursive arithmetic
+    vi: số học đệ quy nguyên thủy
+  forms:
+    en: []
+  home: F13/01-hilberts-program/03-hilp-pra
+  prerequisites: [primitive-recursive-function, induction-schema]
+- id: conservative-extension
+  term:
+    en: conservative extension
+    vi: mở rộng bảo toàn
+  forms:
+    en: [conservative extensions]
+  home: F13/01-hilberts-program/06-hilp-relative
+  prerequisites: [first-order-derivation]
+- id: proof-speed-up
+  term:
+    en: speed-up of proofs
+    vi: sự rút ngắn chứng minh
+  forms:
+    en: []
+  home: F13/01-hilberts-program/07-hilp-speedup
+  prerequisites: [godel-numbering, peano-arithmetic]
 - id: expansion-of-structure
   term:
     en: expansion of a structure
@@ -7582,3 +7622,132 @@
     vi: khử phần tử ảo
   home: F8/01-structures-theories/09-mstr-imaginaries
   prerequisites: [imaginary-element, definable-closure]
+- id: one-sided-sequent-calculus
+  term:
+    en: one-sided sequent calculus
+    vi: phép tính dãy suy diễn một phía
+  forms:
+    en: [one-sided calculus, one-sided sequents]
+    vi: [phép tính một phía, dãy suy diễn một phía]
+  home: F13/02-cuts-and-herbrand/02-focl-calculus
+  prerequisites: [sequent-calculus, negation-normal-form, eigenvariable-condition]
+- id: negation-normal-form
+  term:
+    en: negation normal form
+    vi: dạng chuẩn phủ định
+  forms:
+    en: [negation normal forms]
+    vi: [các dạng chuẩn phủ định]
+  home: F13/02-cuts-and-herbrand/02-focl-calculus
+  prerequisites: [first-order-formula, literal]
+- id: cut-rank
+  term:
+    en: cut rank
+    vi: hạng cắt
+  forms:
+    en: [cut ranks]
+    vi: [các hạng cắt]
+  home: F13/02-cuts-and-herbrand/02-focl-calculus
+  prerequisites: [one-sided-sequent-calculus, cut-rule]
+- id: herbrand-theorem
+  term:
+    en: Herbrand's theorem
+    vi: định lý Herbrand
+  forms:
+    en: [theorem of Herbrand, Herbrand disjunction, Herbrand disjunctions]
+    vi: [phép tuyển Herbrand]
+  home: F13/02-cuts-and-herbrand/04-focl-herbrand
+  prerequisites: [one-sided-sequent-calculus, cut-elimination, prenex-normal-form]
+- id: herbrand-normal-form
+  term:
+    en: Herbrand normal form
+    vi: dạng chuẩn Herbrand
+  forms:
+    en: [Herbrand normal forms]
+    vi: [các dạng chuẩn Herbrand]
+  home: F13/02-cuts-and-herbrand/05-focl-skolem
+  prerequisites: [prenex-normal-form, herbrand-theorem]
+- id: skolemization
+  term:
+    en: Skolemization
+    vi: phép Skolem hóa
+  forms:
+    en: [Skolem function symbol, Skolem function symbols, Skolem axiom, Skolem axioms]
+    vi: [ký hiệu hàm Skolem, tiên đề Skolem]
+  home: F13/02-cuts-and-herbrand/05-focl-skolem
+  prerequisites: [skolem-function, prenex-normal-form]
+- id: midsequent-theorem
+  term:
+    en: midsequent theorem
+    vi: định lý dãy suy diễn giữa
+  forms:
+    en: [midsequent, midsequents]
+    vi: [dãy suy diễn giữa]
+  home: F13/02-cuts-and-herbrand/06-focl-midsequent
+  prerequisites: [one-sided-sequent-calculus, cut-elimination, prenex-normal-form]
+- id: orderable-group
+  term:
+    en: orderable group
+    vi: nhóm sắp thứ tự được
+  forms:
+    en: [orderable groups]
+    vi: [các nhóm sắp thứ tự được]
+  home: F8/02-compactness-uses/03-cpct-ordered-groups
+  prerequisites: [group, total-order]
+- id: universal-theory
+  term:
+    en: universal theory
+    vi: lý thuyết phổ dụng
+  forms:
+    en: [universal theories]
+    vi: [các lý thuyết phổ dụng]
+  home: F8/02-compactness-uses/04-cpct-universal
+  prerequisites: [model-of-theory, first-order-substructure]
+- id: inductive-theory
+  term:
+    en: inductive theory
+    vi: lý thuyết quy nạp
+  forms:
+    en: [inductive theories]
+    vi: [các lý thuyết quy nạp]
+  home: F8/02-compactness-uses/05-cpct-inductive
+  prerequisites: [universal-theory]
+- id: explicit-definition
+  term:
+    en: explicit definition
+    vi: định nghĩa tường minh
+  forms:
+    en: [explicit definitions]
+    vi: [các định nghĩa tường minh]
+  home: F8/02-compactness-uses/07-cpct-beth
+  prerequisites: [model-of-theory, definable-set]
+- id: implicit-definition
+  term:
+    en: implicit definition
+    vi: định nghĩa ẩn
+  forms:
+    en: [implicit definitions]
+    vi: [các định nghĩa ẩn]
+  home: F8/02-compactness-uses/07-cpct-beth
+  prerequisites: [model-of-theory]
+- id: beth-definability
+  term:
+    en: Beth definability theorem
+    vi: định lý Beth về tính định nghĩa được
+  home: F8/02-compactness-uses/07-cpct-beth
+  prerequisites: [explicit-definition, implicit-definition, compactness-theorem]
+- id: infinite-ramsey-theorem
+  term:
+    en: infinite Ramsey theorem
+    vi: định lý Ramsey vô hạn
+  home: F8/02-compactness-uses/08-cpct-ramsey
+  prerequisites: [infinite-set]
+- id: indiscernible-sequence
+  term:
+    en: indiscernible sequence
+    vi: dãy không phân biệt được
+  forms:
+    en: [indiscernible sequences]
+    vi: [các dãy không phân biệt được]
+  home: F8/02-compactness-uses/09-cpct-indiscernibles
+  prerequisites: [first-order-structure, elementary-embedding, infinite-ramsey-theorem]

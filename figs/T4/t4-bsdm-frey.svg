@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="181.18pt" viewBox="0 0 378.1 181.18">
 <!-- figure t4-bsdm-frey from figs/T4/t4-bsdm-frey.py, function frey; fig:bsdm-frey -->
-<metadata id="m3-figure">{"name": "t4-bsdm-frey", "source": "figs/T4/t4-bsdm-frey.py", "function": "frey", "labels": ["fig:bsdm-frey"], "sha256": "562ff227b7963c34647cc3dc7853012030043b03ae27a522905cfffa85bd11c6", "alt": "The graph of a cubic over x from -6.5 to 4.3. It rises from below, crosses the x-axis at -5, peaks at 36 near x = -3, falls through 0 to a dip near x = 1.7, and rises through 3. Below the axis, braces mark the gap B from -5 to 0, the gap A from 0 to 3, and a longer brace the gap A + B = C from -5 to 3."}</metadata>
+<metadata id="m3-figure">{"name": "t4-bsdm-frey", "source": "figs/T4/t4-bsdm-frey.py", "function": "frey", "labels": ["fig:bsdm-frey"], "sha256": "e196a4eb597633f6014aca915cc6bf88da4e8a8fc69c71167b0328221dddd724", "alt": "The graph of a cubic over x from about -5.8 to 4.1. It rises from below, crosses the x-axis at -5, peaks at 36 near x = -3, falls through 0 to a dip near x = 1.7, and rises through 3. Below the axis, braces mark the gap B from -5 to 0, the gap A from 0 to 3, and a longer brace the gap A + B = C from -5 to 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

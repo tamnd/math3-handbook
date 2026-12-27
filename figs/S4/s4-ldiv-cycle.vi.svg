@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.57pt" height="88.04pt" viewBox="0 0 283.57 88.04">
 <!-- figure s4-ldiv-cycle from figs/S4/s4-ldiv-cycle.py, function cycle; fig:s4-ldiv-cycle -->
-<metadata id="m3-figure">{"name": "s4-ldiv-cycle", "source": "figs/S4/s4-ldiv-cycle.py", "function": "cycle", "labels": ["fig:s4-ldiv-cycle"], "sha256": "fa6f9ed4fd9d0b0346751e5e40122152d6719e693a19a0c815bb97bb1302aaf3", "alt": "Four boxes in a ring: divide, multiply, subtract, bring down. An arrow goes from bring down back to divide. Another arrow leaves the ring with the words no digit left: stop."}</metadata>
+<metadata id="m3-figure">{"name": "s4-ldiv-cycle", "source": "figs/S4/s4-ldiv-cycle.py", "function": "cycle", "labels": ["fig:s4-ldiv-cycle"], "sha256": "8e3acc9e1e14bdfc15e62a8bee76eb40dba96d4f3beda1823e26b6f99a637ca6", "alt": "Four boxes in a row with arrows from each to the next: divide, multiply, subtract, bring down. A long arrow under the row goes from bring down back to divide, with the words next digit. Another arrow goes up from bring down to the words no digit left: stop."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

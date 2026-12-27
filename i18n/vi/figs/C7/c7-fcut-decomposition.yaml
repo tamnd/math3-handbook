@@ -1,0 +1,5 @@
+# The labels of figs/C7/c7-fcut-decomposition.py in Vietnamese.
+'(a)~the flow': '(a)~luồng'
+'(b)~one cycle and three paths': '(b)~một chu trình và ba đường đi'
+alt:
+  c7-fcut-decomposition: 'Hai đồ thị có hướng có s ở bên trái, a và c ở trên, b và d ở dưới, và t ở bên phải. Bên trái: luồng với các số sa 3, sb 1, ac 2, ad 1, bc 2, cd 1, db 1, ct 3 và dt 1. Bên phải: vẫn các cung ấy, chia thành bốn phần. Chu trình nét chấm đi từ b đến c, đến d rồi trở lại b. Đường đi nét liền đậm là s, a, c, t. Đường đi nét liền mảnh là s, a, d, t. Đường đi nét đứt là s, b, c, t. Các cung sa, bc và ct được vẽ hai lần, vì có hai phần dùng chúng.'

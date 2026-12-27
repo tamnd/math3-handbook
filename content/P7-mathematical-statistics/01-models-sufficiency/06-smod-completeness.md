@@ -6,7 +6,7 @@ A sufficient statistic can hold a part whose law does not depend on $\theta$. In
 
 ::: definition def:smod-complete (Complete and boundedly complete)
 Let $T$ be a statistic with values in a measurable space $\mathcal{T}$. It is [[complete-statistic|complete]] for the model if for every measurable $\varphi \colon \mathcal{T} \to \mathbb{R}$ with $E_\theta \lvert \varphi(T) \rvert < \infty$ for all $\theta$
-$$ E_\theta \, \varphi(T) = 0 \ \text{ for all } \theta \quad \text{implies} \quad \varphi(T) = 0 \ P_\theta\text{-almost surely for all } \theta . $$ {#eq:smod-complete}
+$$ \begin{aligned} & E_\theta \, \varphi(T) = 0 \ \text{ for all } \theta \\ \text{implies} \quad & \varphi(T) = 0 \ P_\theta\text{-almost surely for all } \theta . \end{aligned} $$ {#eq:smod-complete}
 It is a **boundedly complete statistic** if @eq:smod-complete holds for every bounded measurable $\varphi$.
 :::
 

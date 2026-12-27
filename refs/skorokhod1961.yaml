@@ -1,0 +1,12 @@
+key: skorokhod1961
+type: article
+authors: [A. V. Skorokhod]
+title: On the existence and uniqueness of solutions of stochastic diffusion equations
+journal: Sibirskii Matematicheskii Zhurnal
+volume: 2
+number: 1
+year: 1961
+pages: 129-137
+url: https://www.mathnet.ru/rus/smj4721
+open: true
+note: In Russian; an English translation is in Selected Translations in Mathematical Statistics and Probability 5 (1965), 191-200. Builds solutions of stochastic equations with continuous coefficients as limits in law of approximating processes.

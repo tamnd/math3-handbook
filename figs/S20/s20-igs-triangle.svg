@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="168.67pt" height="142.22pt" viewBox="0 0 168.67 142.22">
 <!-- figure s20-igs-triangle from figs/S20/s20-igs-triangle.py, function triangle; fig:igs-triangle -->
-<metadata id="m3-figure">{"name": "s20-igs-triangle", "source": "figs/S20/s20-igs-triangle.py", "function": "triangle", "labels": ["fig:igs-triangle"], "sha256": "950ac46174096488623486e08baccdc9f43c4ca0a199202b8b3bb7b9dbacf91e", "alt": "A large triangle split into smaller and smaller triangles towards its top corner. At each level the bottom left triangle is dark, the middle one is grey and the bottom right one is white, so the three shades cover equal areas."}</metadata>
+<metadata id="m3-figure">{"name": "s20-igs-triangle", "source": "figs/S20/s20-igs-triangle.py", "function": "triangle", "labels": ["fig:igs-triangle"], "sha256": "82f0a55ead55558d724655ff3084b3a48ce60f4ee490b80ae90af8ba2f2535a4", "alt": "A large triangle split into smaller and smaller triangles towards its top corner. At each level the bottom left triangle is dark, the middle one is light and the bottom right one is white, so the three shades cover equal areas."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

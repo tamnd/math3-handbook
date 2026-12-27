@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.21pt" height="183.04pt" viewBox="0 0 302.21 183.04">
 <!-- figure s17-abs-family from figs/S17/s17-abs-family.py, function family; fig:abs-family -->
-<metadata id="m3-figure">{"name": "s17-abs-family", "source": "figs/S17/s17-abs-family.py", "function": "family", "labels": ["fig:abs-family"], "sha256": "6680c9ba5cc8307ccaeeb2acca41c80f128c0ab06bf12e7d14b2c61f2aeb795b", "alt": "Three V-shaped graphs: y = |x| with its corner at the origin; a dashed copy with its corner at (3, 1); and a dotted upside-down copy with its corner at (-1, 4) that meets the x-axis at -3 and 1."}</metadata>
+<metadata id="m3-figure">{"name": "s17-abs-family", "source": "figs/S17/s17-abs-family.py", "function": "family", "labels": ["fig:abs-family"], "sha256": "4ddbb63fe1c4dcfcce6bd421742afbecd92b919eb822484cea340ed6fc06fe9e", "alt": "Three V-shaped graphs: y = |x| with its corner at the origin; a dashed copy with its corner at (3, 1); and a dotted, steeper V upside down, with its corner at (-1, 4), that meets the x-axis at -3 and 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

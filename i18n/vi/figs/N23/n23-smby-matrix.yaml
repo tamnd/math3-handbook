@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-smby-matrix.py in Vietnamese.
+alt:
+  n23-smby-matrix: "Ba lưới ô vuông có mười hàng và mười cột. Trong lưới thứ nhất, mọi ô trên đường chéo và bên dưới đường chéo có cùng một độ đậm. Trong lưới thứ hai, các ô đậm đi theo một đường thẳng từ góc trên bên trái đến chính giữa hàng cuối cùng, và độ đậm nhạt dần về cả hai phía. Trong lưới thứ ba, chỉ có đường chéo và các ô nằm ngay bên trái đường chéo được tô đậm."

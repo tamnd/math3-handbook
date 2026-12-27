@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/P3-probability-theory/11-martingale-convergence/notes.md
-source_hash: "0d54f102"
+source_hash: "8b30d456"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Năm 1940, Joseph Doob chứng minh các định lý hội tụ [@doob1940], và
 
 ## Đi tiếp từ đây
 
-Chương 12 dùng định lý hội tụ cho các xích Markov: một hàm điều hòa bị chặn của một xích tối giản hồi quy là hằng, vì $f(X_n)$ là một martingale bị chặn. Chương 13 chứng minh rằng $B_t$ và $B_t^2 - t$ là các martingale, và các định lý của chương này đúng cho chúng trong thời gian liên tục. P4 xây dựng các martingale trong thời gian liên tục và tích phân ngẫu nhiên theo chúng. N16 chứng minh định lý ergodic, định lý nói rằng các trung bình $S_n / n$ hội tụ với các dãy dừng không nhất thiết độc lập. Nó là họ hàng của @prop:mconv-slln.
+Chương 12 dùng định lý hội tụ cho các xích Markov: một hàm điều hòa bị chặn của một xích tối giản hồi quy là hằng, vì $f(X_n)$ là một martingale bị chặn. Chương 13 chứng minh rằng $B_t$ và $B_t^2 - t$ là các martingale, và các định lý của chương này đúng cho chúng trong thời gian liên tục. P4 xây dựng các martingale trong thời gian liên tục, và P6 xây dựng tích phân ngẫu nhiên theo chúng. N16 chứng minh định lý ergodic, định lý nói rằng các trung bình $S_n / n$ hội tụ với các dãy dừng không nhất thiết độc lập. Nó là họ hàng của @prop:mconv-slln.
 
 ## Sách khác
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.81pt" height="85.24pt" viewBox="0 0 342.81 85.24">
 <!-- figure s9-sint-find-rate from figs/S9/s9-sint-find-rate.py, function find_rate; fig:sint-find-rate -->
-<metadata id="m3-figure">{"name": "s9-sint-find-rate", "source": "figs/S9/s9-sint-find-rate.py", "function": "find_rate", "labels": ["fig:sint-find-rate"], "sha256": "54c97a45d802d185b5a5170be9473e11bb1f6c83050d9d09fdea52322fed49de", "alt": "A double number line with percents 0, 1 and an unknown over the interest 0, 15 and 90; the unknown is 6 percent."}</metadata>
+<metadata id="m3-figure">{"name": "s9-sint-find-rate", "source": "figs/S9/s9-sint-find-rate.py", "function": "find_rate", "labels": ["fig:sint-find-rate"], "sha256": "45b6df493983a6fa0d7c27cd35ce9d2816252539b7726a2ec73fd0186860754a", "alt": "A double number line with percents 0, 1 and an unknown over the interest 0, 15 and 90; the unknown percent has a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

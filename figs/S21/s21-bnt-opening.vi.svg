@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="252.27pt" height="152.03pt" viewBox="0 0 252.27 152.03">
 <!-- figure s21-bnt-opening from figs/S21/s21-bnt-opening.py, function opening; fig:bnt-opening -->
-<metadata id="m3-figure">{"name": "s21-bnt-opening", "source": "figs/S21/s21-bnt-opening.py", "function": "opening", "labels": ["fig:bnt-opening"], "sha256": "b88fed54036b7a11fe42197fc4e8cc7b009186752aaf05b054859219f68f968f", "alt": "On the left, rows 0 to 5 of Pascal's triangle: 1; 1 1; 1 2 1; 1 3 3 1; 1 4 6 4 1; 1 5 10 10 5 1. On the right, the powers of 11 from 11 to the power 0 up to 11 to the power 5: 1, 11, 121, 1331, 14641 and 161051. The first five powers repeat the digits of the rows; the last one, in a lighter colour, does not."}</metadata>
+<metadata id="m3-figure">{"name": "s21-bnt-opening", "source": "figs/S21/s21-bnt-opening.py", "function": "opening", "labels": ["fig:bnt-opening"], "sha256": "731c2adc8a312473ba6e8bbbda0464d4e1262efaff9dd661a1e0e415bc7090f1", "alt": "On the left, rows 0 to 5 of Pascal's triangle: 1; 1 1; 1 2 1; 1 3 3 1; 1 4 6 4 1; 1 5 10 10 5 1. On the right, the powers of 11 from 11 to the power 0 up to 11 to the power 5: 1, 11, 121, 1331, 14641 and 161051. The first five powers repeat the digits of the rows; the last one does not, and row 5 and this number are in colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -37,7 +37,7 @@ The book is for students in the first year of a graduate program who have finish
 
 You need these parts of earlier books.
 
-- From F2: König's lemma in Section 4.6, natural deduction for first-order logic in Chapter 6, and the completeness and compactness theorems in Chapters 7 and 8. Section 9.6 has the interpretations of one theory in another. Peano arithmetic is in Chapter 10, and Gödel numbers and the two incompleteness theorems are in Chapter 11. F5 and F7 need F2 too, so you have probably read it.
+- From F2: König's lemma in Section 4.6, natural deduction for first-order logic in Chapter 6, and the completeness and compactness theorems in Chapters 7 and 8. Section 9.6 has the interpretations of one structure in another. Peano arithmetic is in Chapter 10, and Gödel numbers and the two incompleteness theorems are in Chapter 11. F5 and F7 need F2 too, so you have probably read it.
 - From F3: well-orders in Chapter 3, and transfinite induction and recursion in Chapter 4. You also need all of Chapter 5 on the arithmetic of ordinals, with the ordinal $\varepsilon_0$ in Section 5.6 and the theorem of Goodstein in Section 5.7.
 - From F5: primitive recursive functions in Chapter 3, and the normal form of Kleene in Section 4.4. You also need the halting problem and computably enumerable sets from Chapters 6 and 8, and Chapter 9 on incompleteness with the theorem of Löb. Chapters 8 and 10 of this book also use the arithmetical hierarchy from Chapter 10 of F5, and Chapters 5 and 9 use time and the class NP from Sections 14.1 to 14.3.
 - From F7: the sequent calculus and cut elimination for propositional logic in Chapter 4, which prepares Chapter 2. Chapter 7 also uses the negative translation from Section 3.7 and System T from Section 8.1.
@@ -109,7 +109,7 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - True statements that Peano arithmetic cannot prove: Sections 1.1 to 1.5, 2.1 to 2.3, 3.1 to 3.6, 4.1 to 4.5, 4.7 and 4.8. Then come Sections 5.1 to 5.7 and 6.1 to 6.7.
 - Programs from proofs: Sections 1.1 to 1.6, 2.1 to 2.5, 3.1 to 3.6, 4.1 to 4.5, 4.7, 4.8 and 5.1 to 5.7. Then come Chapter 7 and Sections 8.1 to 8.5 and 9.1 to 9.7.
 - Larger ordinals: Sections 1.1 to 1.5 and 2.1 to 2.3, Chapter 3, and Sections 4.1 to 4.7, 5.1, 5.2 and 8.1 to 8.5. Then come Sections 10.1 to 10.8, 11.1 to 11.8 and 12.1 to 12.8.
-- The path to the planned volume F20 Reverse Mathematics: Sections 1.1 to 1.5, 2.1 to 2.3, 3.1 to 3.4, 3.6, 3.8, 4.1 to 4.7, 5.1, 5.2 and 8.1 to 8.5. Then come Chapter 10 and Sections 11.1 to 11.8.
-- The path to the planned volume F22 Proof Mining: Sections 1.1 to 1.6, 2.1 to 2.5, 3.1 to 3.6, 4.1 to 4.5, 4.7, 4.8 and 5.1 to 5.7. Then come Chapter 7 and Sections 8.1 to 8.5.
+- The path to the planned volume F20 Reverse Mathematics: Sections 1.1 to 1.5, 2.1 to 2.3, 3.1 to 3.4, 3.6 and 3.8. After them read Sections 4.1 to 4.7, 5.1, 5.2 and 8.1 to 8.5. Then come Chapter 10 and Sections 11.1 to 11.8.
+- The path to the planned volume F22 Proof Mining: Sections 1.1 to 1.6, 2.1 to 2.5 and 3.1 to 3.6. After them read Sections 4.1 to 4.5, 4.7, 4.8 and 5.1 to 5.7. Then come Chapter 7 and Sections 8.1 to 8.5.
 - The path to the planned volume D24 Circuit and Proof Complexity: Sections 1.1, 1.3, 1.4, 2.1 to 2.4, 2.8, 5.1, 5.2 and 8.1 to 8.5. Then comes Chapter 9.
 - A course of one semester: the shortest path to the milestone. Add Sections 2.4 and 6.1 to 6.3.
