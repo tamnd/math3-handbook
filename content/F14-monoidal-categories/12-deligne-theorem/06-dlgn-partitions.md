@@ -108,7 +108,7 @@ The left side is the number of partitions of $2n$ points. The diagrams of permut
 *Part 2.* Different permutations of $n$ points are different partition diagrams, and the diagrams are a basis of $\operatorname{End}(X^{\otimes n})$. So the homomorphism $P \colon K[S_n] \to \operatorname{End}(X^{\otimes n})$ is injective. Hence $P(e_\lambda) \neq 0$ and $S_\lambda(X) \neq 0$ for each $\lambda$. By @thm:dlgn-generic the category is abelian, so part 1 of @prop:dlgn-growth-schur gives the bound, and part 2 gives the last claim.
 :::
 
-For $t = -1$ the object $X$ has the dimension of the odd line. But the symmetric square of the odd line is $0$, and no Schur functor kills $X$. So the dimension alone does not tell if a category comes from a super group.
+For $t = -1$ the object $X$ has the dimension of the odd line. But the symmetric square of the odd line is $0$, and no Schur functor kills $X$. So we cannot see from the dimension if a category comes from a super group.
 
 ::: check chk:dlgn-partitions
 1. How many partition diagrams from 2 to 1 are there? Which $x_\pi$ among them does $F$ kill for $n = 2$?
