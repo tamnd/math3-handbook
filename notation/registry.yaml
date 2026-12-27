@@ -1112,6 +1112,8 @@ symbols:
         meaning: 'the point E_K(0^128) of the code of GCM'
       - scope: F14/04-hopf-algebras
         meaning: 'a Hopf algebra or a bialgebra'
+      - scope: D14/08-quantum
+        meaning: the Hadamard gate
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -3767,6 +3769,8 @@ symbols:
         meaning: a symmetric gauge function, a norm on R^nu that is invariant under permutations and changes of sign
       - scope: T8/11-metric-approximation
         meaning: the sum of \varphi(n) for the integers 1 <= n <= x
+      - scope: D14/08-quantum
+        meaning: the forrelation of two functions f and g, as \Phi(f, g)
   - latex: '\operatorname{Gamma}(.)'
     meaning: the gamma distribution with the shape alpha and the rate lambda
     concept: gamma-distribution
@@ -9942,6 +9946,8 @@ symbols:
         meaning: the exceptional curve of a blow-up
       - scope: F9/08-easton
         meaning: an Easton function, a plan for the values of 2^\kappa at regular cardinals
+      - scope: D14/08-quantum
+        meaning: the number of pairs of paths with the same end and equal signs
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -10436,6 +10442,9 @@ symbols:
   - latex: 'O'
     meaning: 'the point [0 : 1 : 0] at infinity of a Weierstrass cubic'
     volume: T4
+    local:
+      - scope: D14/08-quantum
+        meaning: the number of pairs of paths with the same end and different signs
   - latex: '\nabla F'
     meaning: the gradient (F_X, F_Y, F_Z) of a homogeneous polynomial
     concept: gradient
@@ -11641,6 +11650,8 @@ symbols:
         meaning: the solution of a renewal equation
       - scope: G6/07-abel-jacobi
         meaning: the period matrix, with Z_{kj} = \int_{b_k} \omega_j
+      - scope: D14/08-quantum
+        meaning: the Pauli gate that changes the sign for the letter 1
   - latex: 'd_M(., .)'
     meaning: the Mahalanobis distance of two points for a positive definite covariance S
     concept: mahalanobis-distance
@@ -12938,6 +12949,8 @@ symbols:
         meaning: 'a random element of C[0, 1]'
       - scope: N16/06-continued-fraction-digits
         meaning: 'the set of the irrational numbers in (0, 1)'
+      - scope: D14/08-quantum
+        meaning: the Pauli gate that flips a letter
   - latex: 'h_s'
     meaning: a one-parameter group of maps of the configuration space, with the parameter s
     volume: C8
@@ -17096,6 +17109,23 @@ symbols:
   - latex: 'g^{(i)}'
     meaning: "Toda's polynomial g(t) = 4t^3 + 3t^4, applied i times"
     concept: toda-theorem
+    volume: D14
+  # D14 Computational Complexity, Chapter 8
+  - latex: '\lvert \psi \rangle'
+    meaning: a state of some qubits
+    concept: quantum-state
+    volume: D14
+  - latex: '\lvert x \rangle'
+    meaning: the basis state of the word x
+    concept: quantum-state
+    volume: D14
+  - latex: '\mathrm{BQP}'
+    meaning: the sets that quantum circuits of polynomial size decide with an error of at most 1/3
+    concept: complexity-class-bqp
+    volume: D14
+  - latex: '\mathrm{BQP}^A'
+    meaning: the class \mathrm{BQP} for circuits with questions to A
+    concept: quantum-query
     volume: D14
   # D7 Extremal Combinatorics, Chapter 12
   - latex: 'd_{\mathcal{H}}(.)'
