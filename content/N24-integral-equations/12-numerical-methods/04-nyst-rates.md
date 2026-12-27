@@ -33,7 +33,7 @@ The function $w$ contains one derivative of $k$ in $y$, so it still has two cont
 
 *Part 3.* The function $u(z) = g(z) + \int_a^b k(z, y) u(y) \, dy$ is defined for $z \in E$. It is continuous, and its integral around each triangle in $E$ is 0, as we see by exchanging the integrals. So it is holomorphic by Morera's theorem (@thm:cif-morera), and it is bounded. On $[a, b]$ it is $u$. Hence for each $x \in [a, b]$ the function $F = k(x, \cdot) u$ is holomorphic on $E$, with a bound $B$ that does not depend on $x$.
 
-We carry $F$ over to the interval $[-1, 1]$. By @eq:hske-chebyshev $F = c_0 + \sum_{m \ge 1} 2 c_m T_m$ with the Chebyshev polynomials $T_m$ and $|c_m| \le B \rho^{-m}$. The rule of Gauss is exact for the terms with $m < 2n$. For $m \ge 2n$ we have $|T_m| \le 1$, and since the weights are positive, the rule and the integral are at most $b - a$ in modulus. So the error is at most
+We carry $F$ over to the interval $[-1, 1]$. The map $z = \frac12 (w + \frac1w)$ sends the ring $\frac1\rho < |w| < \rho$ onto $E_\rho$. So $F(\frac12 (w + \frac1w))$ has a Laurent series $\sum_m c_m w^m$ there (@thm:laur-laurent), with $|c_m| \le B \rho^{-|m|}$. The function does not change when $\frac1w$ takes the place of $w$, so $c_{-m} = c_m$. At $w = e^{i\theta}$ the point is $z = \cos \theta$, and we get $F = c_0 + \sum_{m \ge 1} 2 c_m T_m$ with the Chebyshev polynomials $T_m(\cos \theta) = \cos m\theta$. This is the same expansion as in @sec:hske-analytic. The rule of Gauss is exact for the terms with $m < 2n$. For $m \ge 2n$ we have $|T_m| \le 1$, and since the weights are positive, the rule and the integral are at most $b - a$ in modulus. So the error is at most
 $$ \sum_{m \ge 2n} 2 B \rho^{-m} \cdot 2 (b - a) = \frac{4 (b - a) B \rho}{\rho - 1} \, \rho^{-2n} . $$ {#eq:nyst-gauss-error}
 This is a bound for $\lVert K_n u - Ku \rVert$, and @thm:nyst-anselone gives the claim.
 :::
@@ -105,12 +105,14 @@ The number $.17021742$ has a meaning. Scale a large random Hermitian matrix so t
 The equation @eq:volt-lamps for the lamps is $u(t) = g(t) + \int_0^t k(t, s) u(s) \, ds$. As an equation on $[0, T]$ it has the kernel $k(t, s)$ for $s \le t$ and 0 for $s > t$. In general this kernel has a jump on the diagonal, and the theorems of this section do not apply. The algorithm @alg:volt-trapezoid uses for each $t_i$ the trapezoid rule on $[0, t_i]$. For this method a direct proof is short.
 
 ::: proposition prop:nyst-volterra (The trapezoid rule for a Volterra equation) {lean="none: the library has no Volterra equations"}
-Let $k$ have continuous derivatives up to the order 2 for $0 \le s \le t \le T$, with $|k| \le M$, and let $g \in C^2[0, T]$. Let $u = g + Ku$, let $h = \frac Tm$ with $hM \le 1$, and let $u_i$ be the numbers of @alg:volt-trapezoid. Then
+Let $k$ have continuous derivatives up to the order 2 for $0 \le s \le t \le T$, with $|k| \le M$, and let $g \in C^2[0, T]$. Let $u = g + Ku$, let $h = \frac Tm$ with $hM \le 1$, let $u_0 = g(0)$, and for $i = 1, \dots, m$ let
+$$ u_i = g(ih) + h \Big( \tfrac12 k(ih, 0) \, u_0 + \sum_{j=1}^{i-1} k(ih, jh) \, u_j + \tfrac12 k(ih, ih) \, u_i \Big) . $$
+Then
 $$ |u_i - u(ih)| \le 2 \tau e^{2MT} , \qquad \tau = \frac{T h^2}{12} \max_{0 \le s \le t \le T} \Big| \frac{\partial^2}{\partial s^2} \big( k(t, s) u(s) \big) \Big| . $$
 :::
 
 ::: proof
-The solution $u$ exists by @thm:volt-resolvent. From $u(t) = g(t) + \int_0^t k(t, s) u(s) \, ds$ we get first $u \in C^1$ and then $u \in C^2$. Let $e_i = u_i - u(ih)$. By @thm:trapezoidal-error the exact values satisfy the equation of the algorithm with an error of at most $\tau$. So $e_0 = 0$, and for $i \ge 1$
+The solution $u$ exists by @thm:cmap-volterra, whose proof holds for complex functions too. From $u(t) = g(t) + \int_0^t k(t, s) u(s) \, ds$ we get first $u \in C^1$ and then $u \in C^2$. Let $e_i = u_i - u(ih)$. By @thm:trapezoidal-error the exact values satisfy the equation for $u_i$ with an error of at most $\tau$. So $e_0 = 0$, and for $i \ge 1$
 $$ |e_i| \le hM \sum_{j=1}^{i-1} |e_j| + \tfrac12 hM |e_i| + \tau . $$
 Since $hM \le 1$, we can bring the term with $|e_i|$ to the left side and multiply by 2. This gives $|e_i| \le 2\tau + 2hM \sum_{j=1}^{i-1} |e_j|$. By induction $|e_i| \le 2 \tau (1 + 2hM)^{i-1}$: the right side for $i$ is $2 \tau \big( 1 + 2hM \sum_{j=1}^{i-1} (1 + 2hM)^{j-1} \big)$, and this is the claim for $i$. Now $(1 + 2hM)^{i-1} \le e^{2Mhi} \le e^{2MT}$.
 :::

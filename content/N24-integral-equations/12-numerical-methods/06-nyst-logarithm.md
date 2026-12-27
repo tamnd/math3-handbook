@@ -171,7 +171,9 @@ Let $M = \max |h|$ and $c = \frac{T^{1 - \alpha}}{1 - \alpha}$, the largest valu
 $$ \int_0^{t'} \big( (t' - s)^{-\alpha} - (t - s)^{-\alpha} \big) \, ds + \int_{t'}^t (t - s)^{-\alpha} \, ds \le \frac{2 (t - t')^{1 - \alpha}}{1 - \alpha} . $$
 So $|(K_m u)(t) - (K_m u)(t')| \le \lVert u \rVert \big( \frac{2M (t - t')^{1-\alpha}}{1 - \alpha} + c \max_s |h(t, s) - h(t', s)| \big)$. The functions $K_m u$ with $\lVert u \rVert \le 1$ are bounded and equicontinuous, and by @thm:asc-arzela-ascoli the operators are collectively compact. Also
 $$ \lVert K_m u - Ku \rVert \le c \, \max_t \big\lVert \Pi_m \big( h(t, \cdot) u \big) - h(t, \cdot) u \big\rVert . $$
-The functions $h(t, \cdot) u$ are equicontinuous, so the right side tends to 0 as the steps tend to 0. The equation $u = Ku$ has only the solution 0 by @thm:volt-weak-resolvent. Now @thm:nyst-anselone gives the claim.
+The functions $h(t, \cdot) u$ are equicontinuous, so the right side tends to 0 as the steps tend to 0. It remains to show that $u = Ku$ has only the solution 0. We know this from @sec:volt-weak, and there is also a direct proof. For $\mu > 0$ let $\lVert u \rVert_\mu = \max_t e^{-\mu t} |u(t)|$. If $u = Ku$, then
+$$ e^{-\mu t} |u(t)| \le M \int_0^t (t - s)^{-\alpha} e^{-\mu(t - s)} e^{-\mu s} |u(s)| \, ds \le \frac{M \, \Gamma(1 - \alpha)}{\mu^{1 - \alpha}} \, \lVert u \rVert_\mu . $$
+For large $\mu$ the factor is less than 1, so $u = 0$. Now @thm:nyst-anselone gives the claim.
 :::
 
 At the points $t = t_i$ the equation is a triangular linear system, and a program finds $u_i$ from the values before it. The integrals of $(t - s)^{-\alpha}$ times a linear function are elementary. This is the function `Volterra`, and `Pair` gives the two integrals for one step:

@@ -52,7 +52,7 @@ Let $k(t, \tau)$ be continuous with the period $2\pi$ in both variables, and sup
 :::
 
 ::: proof
-As in the proof of @thm:nyst-rates the equation $\varphi = g + K\varphi$ shows that $\varphi$ has $p$ continuous derivatives in part 1, and that it extends to a bounded holomorphic function in the strip in part 2. So @thm:nyst-periodic bounds the error of the rule for all functions $\tau \mapsto k(t, \tau) \varphi(\tau)$ at once, and @thm:nyst-anselone gives parts 1 and 2. For large $N$ we have used $\frac{1}{e^{aN} - 1} \le 2 e^{-aN}$. In part 3 we write
+In part 1 we can differentiate $\varphi = g + K\varphi$ under the integral sign, so $\varphi$ has $p$ continuous derivatives. In part 2 the integral $\int_0^{2\pi} k(t, \tau) \varphi(\tau) \, d\tau$ exists for all $t$ in the strip. It is a bounded holomorphic function of $t$ by Morera's theorem (@thm:cif-morera). So $\varphi$ extends to the strip too. In both parts @thm:nyst-periodic bounds the error of the rule for all functions $\tau \mapsto k(t, \tau) \varphi(\tau)$ at once, and @thm:nyst-anselone gives parts 1 and 2. For large $N$ we have used $\frac{1}{e^{aN} - 1} \le 2 e^{-aN}$. In part 3 we write
 $$ T_N(d \varphi_N) - \int_0^{2\pi} d \varphi \, dt = T_N \big( d (\varphi_N - \varphi) \big) + \Big( T_N(d \varphi) - \int_0^{2\pi} d \varphi \, dt \Big) . $$
 The first term is at most $2\pi \max |d| \, \lVert \varphi_N - \varphi \rVert$, and the second one has the bound of the strip $|\operatorname{Im} t| < a'$.
 :::
