@@ -171,7 +171,7 @@ The first term is $s\sigma(\delta u, \delta'u)$. The second one is $\delta u \cd
 
 4. The integral of $\omega$ over the zero section is $4\pi s$. An exact form has the integral $0$, so $\omega$ is not exact for $s \ne 0$. For $s = 0$ it is the form of $T^*S^2$, which is exact. The model $T^*S^2$ with $\omega_{T^*S^2} + s\,\pi^*\sigma$ does not contain $\rho$. So all $\mathcal{O}_{\rho, s}$ with the same $s$ are symplectomorphic, although they are different orbits.
 
-Arathoon and Montaldi [@arathoonmontaldi2018] describe the orbits of the motions of $\mathbb{R}^n$ for general $n$. For $n = 3$ they find the same list: points, spheres and tangent bundles of spheres.
+Arathoon and Montaldi [@arathoonmontaldi2018] describe the orbits of the motions of $\mathbb{R}^n$ for general $n$. For $n = 3$, with reflections included, they find points, spheres, and one or two copies of $TS^2$.
 :::
 
 ::: solution exr:momt-hull

@@ -30,7 +30,7 @@ $$ 2n - \dim\bigl( T_x(G \cdot x) \bigr)^\omega = \dim T_x(G \cdot x) = \dim\mat
 by @prop:slin-complement, and this is the dimension of the set on the right. The map $d\mu_x$ is onto exactly if $\mathfrak{g}_x = 0$, that is, if the Lie subgroup $G_x$ is discrete.
 :::
 
-@fig:momt-differential shows the proposition for the circle that turns $z_1$ in $\mathbb{C}^2$, so $\mu = \pi\lvert z_1\rvert^2$. If the orbit is a curve, the level set of $\mu$ through $x$ is a hypersurface. It contains the orbit, and the orbit has the direction in which $\omega$ vanishes on the hypersurface.
+@fig:momt-differential shows the proposition for the circle that turns $z_1$ in $\mathbb{C}^2$, so $\mu = \pi\lvert z_1\rvert^2$. For a circle action, if the orbit is a curve, the level set of $\mu$ through $x$ is a hypersurface. It contains the orbit, and the orbit has the direction in which $\omega$ vanishes on the hypersurface.
 
 ::: figure fig:momt-differential {fig=g16-momt-differential width=0.95}
 (a) The level set of $\mu = \pi\lvert z_1\rvert^2$ through $x$, in the space $p_2 = 0$ with the coordinates $(q_1, p_1, q_2)$. It is a cylinder that contains the orbit of $x$. A vector $v$ across the level set changes $\mu$. (b) The dual space of the Lie algebra, a line, with the image of $v$.

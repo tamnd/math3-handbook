@@ -24,6 +24,6 @@ After this chapter you can:
 
 ## Prerequisites
 
-From Chapter 1 we use the [[symplectic-complement|symplectic complement]] (@prop:slin-complement) and the Lie algebra of $\operatorname{Sp}(2n)$ (@prop:slin-lie-algebra). From Chapter 2 we use the form of $\mathbb{C}P^n$ (@prop:darb-fubini-study) and the mean over a compact group (@cor:darb-equivariant). From Chapter 3 we use the [[poisson-bracket|Poisson bracket]] and the bracket on the dual of a Lie algebra (@thm:hflw-lie-poisson). From G4 we use Lie groups, the exponential map and smooth actions (@sec:lgp-actions).
+From Chapter 1 we use the [[symplectic-complement|symplectic complement]] (@prop:slin-complement) and the Lie algebra of $\operatorname{Sp}(2n)$ (@prop:slin-lie-algebra). From Chapter 2 we use the form of $\mathbb{C}P^n$ (@prop:darb-fubini-study) and the mean over a compact group (@eq:darb-mean). From Chapter 3 we use the [[poisson-bracket|Poisson bracket]] and the bracket on the dual of a Lie algebra (@thm:hflw-lie-poisson). From G4 we use Lie groups, the exponential map and smooth actions (@sec:lgp-actions).
 
 The signs are those of the volume: $\omega_0 = \sum_i dq_i \wedge dp_i$, $\omega(X_H, \cdot) = dH$ and $\{f, g\} = \omega(X_f, X_g)$. On $\mathbb{C}^n$ we write $z = q + ip$. The torus is $T^n = \mathbb{R}^n/\mathbb{Z}^n$, and its Lie algebra is $\mathbb{R}^n$.
