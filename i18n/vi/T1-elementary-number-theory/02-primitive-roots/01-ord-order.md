@@ -1,7 +1,7 @@
 ---
 title: Cấp của một phần tử khả nghịch
 source: content/T1-elementary-number-theory/02-primitive-roots/01-ord-order.md
-source_hash: "f3ef0093"
+source_hash: "f0f8162d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:ord-order (Cấp modulo n)
 Cho $n \geq 2$ và $\gcd(a, n) = 1$. **Cấp nhân** của $a$ modulo $n$ là số nguyên nhỏ nhất $k \geq 1$ với $a^k \equiv 1 \pmod n$. Ta viết nó là $\operatorname{ord}_n(a)$, và ta thường nói cấp của $a$.
+:::
+
+::: lean def:ord-order
 :::
 
 Cấp tồn tại, vì $a^{\varphi(n)} \equiv 1$ theo @prop:euler-theorem, nên có một số mũ $k \geq 1$ thỏa mãn. Chỉ các phần tử khả nghịch mới có cấp: nếu $a^k \equiv 1$ với $k \geq 1$, thì $a \cdot a^{k-1} \equiv 1$, nên $a$ là khả nghịch. Các cấp modulo 11 là
@@ -48,6 +51,9 @@ $$
 
 ::: proof
 Cho $g = \gcd(k, d)$. Theo @prop:ord-divides, $(a^k)^m \equiv 1$ khi và chỉ khi $d \mid km$. Chia cho $g$: điều này xảy ra khi và chỉ khi $d/g$ chia hết $(k/g) m$. Vì $\gcd(d/g, k/g) = 1$, điều này xảy ra khi và chỉ khi $d/g \mid m$, theo bổ đề Euclid. Vậy số $m \geq 1$ nhỏ nhất như vậy là $d/g$.
+:::
+
+::: lean prop:ord-order-of-power
 :::
 
 Modulo 11, 2 có cấp 10. Vậy $4 = 2^2$ có cấp $10/2 = 5$, $10 \equiv 2^5$ có cấp $10/5 = 2$, và $8 = 2^3$ có cấp 10, như bảng cho thấy. Trong các lũy thừa $a, a^2, \dots, a^d$, có đúng $\varphi(d)$ lũy thừa có cấp đầy đủ $d$, mỗi lũy thừa ứng với một $k \leq d$ nguyên tố cùng nhau với $d$.

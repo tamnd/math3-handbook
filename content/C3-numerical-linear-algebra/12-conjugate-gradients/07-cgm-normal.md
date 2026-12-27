@@ -109,7 +109,7 @@ for k := 0; k < maxIter; k++ {
 }
 ```
 
-In floating point the methods differ. @fig:cgm-lsqr solves a $100 \times 50$ problem with $\kappa(A) = 1000$ by LSQR, by CGLS, and by CG on the formed matrix $A^{\mathsf T} A$. The three agree within 6 percent up to step 60. The error falls below $10^{-6}$ at step 259 for LSQR, 300 for CGLS, and 314 with $A^{\mathsf T} A$ formed. At step 400 the errors are $8.6 \cdot 10^{-14}$, $2.7 \cdot 10^{-12}$ and $1.8 \cdot 10^{-11}$. Forming $A^{\mathsf T} A$ commits rounding errors that the problem in $A$ does not have, and LSQR, with its orthogonal steps, loses least.
+In floating point the methods differ. @fig:cgm-lsqr solves a $100 \times 50$ problem with $\kappa(A) = 1000$ by LSQR, by CGLS, and by CG on the formed matrix $A^{\mathsf T} A$. The three agree within 10 percent up to step 60. The error falls below $10^{-6}$ near step 260 for LSQR, 300 for CGLS, and 310 with $A^{\mathsf T} A$ formed. At step 400 the error is about $10^{-13}$ for LSQR, and between $10^{-12}$ and $10^{-10}$ for the other two. Forming $A^{\mathsf T} A$ commits rounding errors that the problem in $A$ does not have, and LSQR, with its orthogonal steps, loses least.
 
 ::: figure fig:cgm-lsqr {fig=c3-cgm-lsqr width=0.85}
 The relative error $\lVert x_k - x_{\mathrm{LS}} \rVert / \lVert x_{\mathrm{LS}} \rVert$ of LSQR, CGLS (dashed) and CG on the formed $A^{\mathsf T} A$, for a $100 \times 50$ matrix with singular values $10^{-3j/49}$. The curves agree up to step 60 and separate later.

@@ -1,7 +1,7 @@
 ---
 title: "Các dạng: định lý KLMN và bất đẳng thức Hardy"
 source: content/N12-spectral-theory/07-perturbation-theory/04-krel-klmn.md
-source_hash: "d30a7f74"
+source_hash: "85ff6d58"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $$ 0 \le \int |\nabla u + c F u|^2 = \int |\nabla u|^2 + c^2 \int \frac{|u|^2}{|
 Lấy tích phân từng phần của số hạng cuối trên $\{|x| > \varepsilon\}$. Số hạng biên không quá $\varepsilon^{-1} \sup |u|^2$ nhân với diện tích $\omega \varepsilon^{n-1}$ của mặt cầu, và tích này dần tới $0$ khi $\varepsilon \to 0$ vì $n \ge 3$. Vậy $c \int F \cdot \nabla |u|^2 = -c(n - 2) \int |u|^2 |x|^{-2} = -2c^2 \int |u|^2 |x|^{-2}$, và bất đẳng thức trở thành $c^2 \int |u|^2 |x|^{-2} \le \int |\nabla u|^2$, tức là @eq:krel-hardy. Với $u \in H^1$, chọn $u_k \in C_c^\infty$ sao cho $u_k \to u$ trong $H^1$ và, theo một dãy con, hầu khắp nơi (@prop:lsp-riesz-subsequence). Bổ đề Fatou cho @eq:krel-hardy với $u$.
 
 *Hằng số.* Với $0 < \varepsilon < 1$, đặt $u_\varepsilon(x) = \varphi(|x|)$ với $\varphi(r) = r^{\varepsilon - c} (1 - r)$ khi $r < 1$ và $\varphi = 0$ khi $r \ge 1$. Khi đó $u_\varepsilon \in H^1(\mathbb{R}^n)$, và theo tọa độ cực,
-$$ \int \frac{|u_\varepsilon|^2}{|x|^2} = \omega \int_0^1 r^{2\varepsilon - 1} (1 - r)^2 \, dr = \frac{\omega}{\varepsilon (2\varepsilon + 1)(2\varepsilon + 2)} , \qquad \int |\nabla u_\varepsilon|^2 = \omega \int_0^1 r^{2\varepsilon - 1} \big( (\varepsilon - c) - (\varepsilon - c + 1) r \big)^2 \, dr . $$
+$$ \begin{gathered} \int \frac{|u_\varepsilon|^2}{|x|^2} = \omega \int_0^1 r^{2\varepsilon - 1} (1 - r)^2 \, dr = \frac{\omega}{\varepsilon (2\varepsilon + 1)(2\varepsilon + 2)} , \\ \int |\nabla u_\varepsilon|^2 = \omega \int_0^1 r^{2\varepsilon - 1} \big( (\varepsilon - c) - (\varepsilon - c + 1) r \big)^2 \, dr . \end{gathered} $$
 Tích phân thứ hai bằng $\omega (\varepsilon - c)^2 / 2\varepsilon$ cộng với một số hạng vẫn bị chặn khi $\varepsilon \to 0$. Vậy tỉ số của tích phân bên phải và tích phân bên trái dần tới $c^2$ (@fig:krel-hardy), và không hằng số nào nhỏ hơn $1/c^2$ là đủ.
 :::
 

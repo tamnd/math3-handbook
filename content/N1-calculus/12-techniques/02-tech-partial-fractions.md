@@ -56,6 +56,9 @@ For $k = 1$ this is $\frac1d \arctan \frac{x + p/2}{d}$. For $k \ge 2$, integrat
 Let $P/Q$ be a rational function, with $Q$ as in @thm:partial-fractions. On each interval without a zero of $Q$, it has an antiderivative that is a sum of a rational function, of multiples of $\ln \lvert x - a \rvert$ and $\ln(x^2 + px + q)$, and of multiples of $\arctan$ of linear functions.
 :::
 
+::: lean cor:tech-rational-antiderivative
+:::
+
 ::: example ex:tech-repeated-factor (A repeated factor)
 Split $\frac{1}{x(x + 1)^2} = \frac{A}{x} + \frac{B}{x + 1} + \frac{C}{(x + 1)^2}$. The cover-up rule at 0 gives $A = 1/(0 + 1)^2 = 1$. At $-1$, cover $(x + 1)^2$ and get $C = 1/(-1) = -1$. For $B$, compare the coefficients of $x^2$ after you multiply by $x(x + 1)^2$: $0 = A + B$, so $B = -1$. Check at $x = 1$: $1 - \tfrac12 - \tfrac14 = \tfrac14 = \frac{1}{1 \cdot 4}$. So
 $$ \int_1^2 \frac{dx}{x (x + 1)^2} = \Big[ \ln x - \ln(x + 1) + \frac{1}{x + 1} \Big]_1^2 = \ln \tfrac43 - \tfrac16 \approx 0.1210 . $$

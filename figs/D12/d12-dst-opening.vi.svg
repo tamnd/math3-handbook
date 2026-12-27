@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="315.72pt" height="163.68pt" viewBox="0 0 315.72 163.68">
 <!-- figure d12-dst-opening from figs/D12/d12-dst-opening.py, function opening; fig:dst-tree-heights -->
-<metadata id="m3-figure">{"name": "d12-dst-opening", "source": "figs/D12/d12-dst-opening.py", "function": "opening", "labels": ["fig:dst-tree-heights"], "sha256": "c21a5f9894d7764c6b350ec6f3e8c5476093ff83fb9e87b936e2b70329f542c2", "alt": "A plot of the height of a search tree against the number of keys inserted, from 1 to 1000, with the height on a logarithmic scale from 1 to 1000. The line of sorted insertions into a plain search tree rises straight to 999. The line of random insertions stays low and ends at 19. The steps of an AVL tree with sorted insertions end at 9."}</metadata>
+<metadata id="m3-figure">{"name": "d12-dst-opening", "source": "figs/D12/d12-dst-opening.py", "function": "opening", "labels": ["fig:dst-tree-heights"], "sha256": "5e922bb12905b5d7351f9a323b067520be4158796eea21fcf8b070682de26df4", "alt": "A plot of the height of a search tree against the number of keys inserted, from 1 to 1000, with the height on a logarithmic scale from 1 to 1000. The curve of sorted insertions into a plain search tree rises fast at first, then slowly, to 999. The line of random insertions stays low and ends at 19. The steps of an AVL tree with sorted insertions end at 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

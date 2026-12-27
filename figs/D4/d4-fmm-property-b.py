@@ -28,8 +28,9 @@ assert abs(M[14] / (14 * 14 * 2 ** 14) - C) < 0.03
 L2 = math.log2
 
 ALT = ("A plot of bounds on m(k) divided by 2^k against k from 2 to 14, on a logarithmic scale. A dashed level line "
-       "at 1/2 is the lower bound. Dots for the upper bound of the random construction rise slowly between two "
-       "curves for k^2 and 0.57 k^2. Hollow dots at k = 2 and 3 mark the true values 3 and 7.")
+       "at 1/2 is the lower bound. Two curves rise slowly, the upper one for k^2 and the lower one for 0.57 k^2. "
+       "Dots for the upper bound of the random construction lie on the lower curve. Hollow dots at k = 2 and 3 mark "
+       "the true values 3 and 7.")
 
 
 @figure("d4-fmm-property-b", size=(FULL, 2.4), panels=1, share=False, aspect="auto", alt=ALT)

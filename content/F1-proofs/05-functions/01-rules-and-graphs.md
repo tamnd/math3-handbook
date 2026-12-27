@@ -10,6 +10,9 @@ A vending machine takes a code, such as B4, and gives one product. Each code giv
 Let $A$ and $B$ be sets. A **function** $f$ from $A$ to $B$ is a rule that assigns to each element $a$ of $A$ exactly one element $f(a)$ of $B$. We write $f \colon A \to B$. The set $A$ is the **domain** of $f$, and the set $B$ is the **codomain** of $f$. The element $f(a)$ is the value of $f$ at $a$, or the image of $a$.
 :::
 
+::: lean def:function
+:::
+
 Two conditions hide in the words "to each element exactly one". Each element of $A$ must get a value: no input is left out. And each element of $A$ gets only one value: the rule never gives a choice. We also say that $f$ maps $a$ to $f(a)$, and we write $a \mapsto f(a)$. So the squaring rule of @fig:arrow-diagram is the function
 $$ f \colon \{-2, -1, 0, 1, 2\} \to \{0, 1, 2, 3, 4\}, \qquad x \mapsto x^2 . $$
 In this book the words **map** and mapping mean the same as "function".
@@ -49,6 +52,9 @@ $$ \Gamma_f = \{(a, f(a)) \mid a \in A\} , $$
 a subset of the Cartesian product $A \times B$.
 :::
 
+::: lean def:graph-of-function
+:::
+
 A subset $G$ of $A \times B$ is the graph of a function from $A$ to $B$ exactly when each $a \in A$ is the first entry of exactly one pair in $G$. For $A = B = \mathbb{R}$ this is the vertical line test of school: each vertical line $x = a$ meets the curve exactly once. @fig:function-graph shows the test for $f(x) = x^2 - 1$, and part (c) of @fig:not-a-function shows a curve that fails it.
 
 ::: figure fig:function-graph {fig=f1-function-graph width=0.48}
@@ -82,6 +88,9 @@ Not every element of the codomain needs to be a value. The squaring function of 
 The **range** of a function $f \colon A \to B$ is the set of its values,
 $$ f(A) = \{f(a) \mid a \in A\} = \{b \in B \mid b = f(a) \text{ for some } a \in A\} . $$
 It is a subset of the codomain $B$.
+:::
+
+::: lean def:fun-range
 :::
 
 To show that some $b$ lies in the range, you find an $a$ with $f(a) = b$. To show that $b$ is not in the range, you prove that no $a$ works.

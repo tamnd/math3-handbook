@@ -1,7 +1,7 @@
 ---
 title: "Các đối tượng cực hạn trong đồ thị"
 source: content/D11-olympiad-combinatorics/04-extremal/02-xtr-graphs.md
-source_hash: "0edf9d30"
+source_hash: "68236b18"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Mọi láng giềng của $v_0$ đều nằm trên đường đi $P$.
 
 ::: proof
 Cho $w$ là một láng giềng của $v_0$ không nằm trên $P$. Khi đó $w v_0 v_1 \dots v_m$ là một đường đi có $m + 1$ cạnh, dài hơn $P$. Điều này mâu thuẫn với cách chọn $P$.
+:::
+
+::: lean lem:xtr-end
 :::
 
 Bổ đề biến một điều kiện về bậc thành một đường đi dài hoặc một chu trình dài. Nếu mọi đỉnh có bậc ít nhất $d$, thì $v_0$ có ít nhất $d$ láng giềng, tất cả nằm trong số $v_1, \dots, v_m$. Vậy $m \ge d$, và $G$ có một đường đi với ít nhất $d$ cạnh. Các láng giềng cũng khép kín các [[graph-cycle|chu trình]], như @fig:xtr-longest-path cho thấy.

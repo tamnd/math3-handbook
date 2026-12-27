@@ -10,6 +10,9 @@ In @sec:cos-cosets the left and the right cosets of $\langle (1\ 2) \rangle$ in 
 A subgroup $N$ of a group $G$ is a **normal subgroup** when $gNg^{-1} = N$ for every $g$ in $G$, where $gNg^{-1} = \{gng^{-1} : n \in N\}$. We write $N \trianglelefteq G$.
 :::
 
+::: lean def:hom-normal
+:::
+
 ::: proposition prop:hom-normal-test (Tests for normality)
 For a subgroup $N$ of $G$ the following are equivalent:
 
@@ -29,6 +32,9 @@ For a subgroup $N$ of $G$ the following are equivalent:
 ($4 \Rightarrow 1$) Suppose $gN = Ng'$ for some $g'$. The coset $gN$ contains $g$, and so does the right coset $Ng$. Right cosets form a partition, so $Ng' = Ng$, and $gN = Ng$. Then for $n$ in $N$, $gn = n'g$ for some $n'$ in $N$, and $gng^{-1} = n' \in N$.
 :::
 
+::: lean prop:hom-normal-test
+:::
+
 Test 1 is the one to use in practice. It says that $N$ is closed under conjugation by all of $G$: a normal subgroup is a union of whole conjugacy classes. In @fig:hom-conjugation the reflection $s$ of the hexagon has the conjugate $r^2 s$, so $\langle s \rangle$ is not normal in $D_6$.
 
 ::: proposition prop:hom-kernel-normal (Kernels are normal)
@@ -39,12 +45,18 @@ The kernel of a homomorphism $\varphi : G \to H$ is a normal subgroup of $G$.
 If $\varphi(n) = e$, then $\varphi(gng^{-1}) = \varphi(g)\,e\,\varphi(g)^{-1} = e$.
 :::
 
+::: lean prop:hom-kernel-normal
+:::
+
 ::: proposition prop:hom-index-two (Index two)
 A subgroup $N$ of index 2 in $G$ is normal.
 :::
 
 ::: proof
 There are two left cosets, $N$ and its complement $G \setminus N$, and in the same way two right cosets, $N$ and $G \setminus N$. So for $g$ in $N$, $gN = N = Ng$, and for $g$ not in $N$, $gN = G \setminus N = Ng$. Test 3 of @prop:hom-normal-test holds.
+:::
+
+::: lean prop:hom-index-two
 :::
 
 ::: example ex:hom-normal-examples (Normal subgroups)

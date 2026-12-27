@@ -12,6 +12,9 @@ The measure of quality is $|qx - p|$, the error times the denominator.
 Let $x$ be real. A fraction $p/q$ with $q \geq 1$ is a **best approximation** of $x$ if $|q' x - p'| > |qx - p|$ for every fraction $p'/q' \neq p/q$ with $1 \leq q' \leq q$.
 :::
 
+::: lean def:cfr-best-approximation
+:::
+
 ::: theorem thm:cfr-best-approximation (Convergents are best approximations)
 Let $x$ be irrational with convergents $p_n/q_n$, and let $n \geq 0$. If $1 \leq q < q_{n+1}$ and $p/q \neq p_n/q_n$, then $|qx - p| > |q_n x - p_n|$. So each convergent $p_n/q_n$ with $n \geq 1$ is a best approximation of $x$, and also $|x - p/q| > |x - p_n/q_n|$ for each other fraction with $q \leq q_n$.
 :::
@@ -42,6 +45,9 @@ Let $x$ be irrational and let $N \geq 1$. There are integers $p$ and $q$ with $1
 The $N + 1$ numbers $kx - \lfloor kx \rfloor$ for $k = 0, \dots, N$ lie in $[0, 1)$. Cut $[0, 1)$ into the $N$ intervals $[j/N, (j + 1)/N)$. By the pigeonhole principle (@cor:card-pigeonhole), two of the numbers, for $k < l$, lie in the same interval. Then $q = l - k$ and $p = \lfloor lx \rfloor - \lfloor kx \rfloor$ give $|qx - p| < 1/N$, and $|x - p/q| < 1/(qN) \leq 1/q^2$. Since $x$ is irrational, $|qx - p| > 0$. Taking $N > 1/|qx - p|$ gives a new fraction, and so on.
 :::
 
+::: lean prop:cfr-dirichlet
+:::
+
 Convergents give the same bound by @thm:cfr-error. A partial converse decides whether a given fraction is a convergent.
 
 ::: theorem thm:cfr-legendre-criterion (Legendre's criterion)
@@ -56,10 +62,16 @@ $$
 This gives $1/(2 q q_n) < 1/(2q^2)$, so $q < q_n$, a contradiction.
 :::
 
+::: lean thm:cfr-legendre-criterion
+:::
+
 Of two consecutive convergents, at least one satisfies $|x - p/q| < 1/(2q^2)$ (@exr:cfr-two-consecutive). So the criterion catches infinitely many convergents. Hurwitz found the best constant.
 
 ::: proposition prop:cfr-hurwitz (Hurwitz's theorem)
 Every irrational $x$ has infinitely many fractions $p/q$ with $|x - p/q| < 1/(\sqrt 5\, q^2)$. For $x = \varphi$, the constant $\sqrt 5$ cannot be replaced by a larger one.
+:::
+
+::: lean prop:cfr-hurwitz
 :::
 
 This is **Hurwitz's theorem**, proved by Hurwitz in 1891 with Farey fractions [@hurwitz1891]. One proof shows that one of each three consecutive convergents satisfies the bound (@exr:cfr-hurwitz-proof). For $\varphi$ the convergents are $F_{n+2}/F_{n+1}$, and $F_{n+1}^2 |\varphi - F_{n+2}/F_{n+1}| \to 1/\sqrt 5$, so no larger constant works.

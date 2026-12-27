@@ -1,5 +1,5 @@
 title: "Counting: #P, the permanent and Toda's theorem"
-budget: 35
+budget: 37
 concepts: [matrix-permanent, sharp-p-class, parsimonious-reduction, sharp-p-complete, valiant-permanent-theorem, downward-self-reducible, valiant-vazirani-theorem, parity-p-class, toda-theorem, approximation-scheme-counting]
 figures: [d14-shrp-matchings, d14-shrp-covers, d14-shrp-variable, d14-shrp-clause, d14-shrp-junction, d14-shrp-weights, d14-shrp-line, d14-shrp-survivors, d14-shrp-toda, d14-shrp-scale]
 sources: [arora2009, ryser1963, valiant1979, valiant1979a, valiant1979b, stockmeyer1983, valiantvazirani1986, jerrumvaliantvazirani1986, karplubymadras1989, toda1991, lipton1991, caipavansivakumar1999, jerrumsinclairvigoda2004, aaronson2011, openai2026ap, openai2026aq, openai2026ar, openai2026as]

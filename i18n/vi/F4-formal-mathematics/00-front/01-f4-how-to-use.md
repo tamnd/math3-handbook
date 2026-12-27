@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/F4-formal-mathematics/00-front/01-f4-how-to-use.md
-source_hash: "1640d0b2"
+source_hash: "31e9b15d"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Mỗi chương có cùng các phần.
 1. Một hình vẽ và một bài toán mà chương giải.
 2. Mục tiêu: những gì bạn làm được sau chương.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn trước mà chương dùng.
-4. Các mục. Mỗi mục đưa ra định nghĩa, ví dụ trong Lean và, ở chỗ có phát biểu về toán học, chứng minh. Một khung có tên “Lỗi hay gặp” nêu một lỗi dễ mắc.
+4. Các mục. Mỗi mục đưa ra định nghĩa, ví dụ trong Lean và, ở chỗ có phát biểu về toán học, chứng minh. Một khung có tên “Lỗi hay gặp” nêu một lỗi dễ mắc. Một khung có tên “Trong Lean”, ở một vài mục, cho biết tên của một phát biểu trong thư viện Lean của bộ sách và phát biểu đó theo cách Lean đọc.
 5. Các chương trình bằng ngôn ngữ Go, trong một vài chương. Mỗi chương trình cho thấy một phần của Lean hoạt động thế nào, ở dạng nhỏ: một bộ kiểm tra kiểu, một cuộc tìm kiếm thực thể, một dạng chuẩn cho đa thức. Các chương trình nằm trong thư mục `examples/F4` của mã nguồn cuốn sách, kèm các bài kiểm thử kiểm tra chúng.
 6. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 7. Ghi chú: lịch sử của các ý tưởng, chúng dẫn tới đâu, và các sách khác.

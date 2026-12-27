@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.02pt" height="93.78pt" viewBox="0 0 377.02 93.78">
 <!-- figure d2-pst-fundamental from figs/D2/d2-pst-fundamental.py, function fundamental; fig:pst-fundamental -->
-<metadata id="m3-figure">{"name": "d2-pst-fundamental", "source": "figs/D2/d2-pst-fundamental.py", "function": "fundamental", "labels": ["fig:pst-fundamental"], "sha256": "ce341a8b151e6189f68a3e1cc0f1ab298f961e779e44c6f8a96298869a4393c4", "alt": "Left: three cycles of arrows. The first joins 3 and 1, the second is a loop at 5, the third goes 7, 4, 2, 6 and back to 7. Right: the word 3 1 5 7 4 2 6, with the records 3, 5 and 7 in boxes and vertical bars before them; brackets under the word group 3 1, 5 and 7 4 2 6."}</metadata>
+<metadata id="m3-figure">{"name": "d2-pst-fundamental", "source": "figs/D2/d2-pst-fundamental.py", "function": "fundamental", "labels": ["fig:pst-fundamental"], "sha256": "050530415565de725057e29b18daa32238bdaecc557c62ae4eef7bf3e7c40e5c", "alt": "Left: three cycles of arrows. The first joins 3 and 1, the second is a loop at 5, the third goes 7, 4, 2, 6 and back to 7. Right: the word 3 1 5 7 4 2 6, with the records 3, 5 and 7 in boxes and vertical bars before 5 and 7; brackets under the word group 3 1, 5 and 7 4 2 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

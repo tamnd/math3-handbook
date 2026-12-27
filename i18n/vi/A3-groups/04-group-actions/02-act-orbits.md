@@ -1,7 +1,7 @@
 ---
 title: Quỹ đạo và nhóm con ổn định
 source: content/A3-groups/04-group-actions/02-act-orbits.md
-source_hash: "b92e18e0"
+source_hash: "e9171b41"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,12 +20,18 @@ $$ G \cdot x = \{ g \cdot x : g \in G \} $$
 gồm các điểm mà một phần tử của $G$ di chuyển $x$ tới.
 :::
 
+::: lean def:act-orbit
+:::
+
 ::: proposition prop:act-orbits-partition (Các quỹ đạo tạo thành một phân hoạch)
 Cho $G$ tác động lên $X$. Quan hệ $x \sim y$ khi $y = g \cdot x$ với một $g \in G$ nào đó là một [[equivalence-relation|quan hệ tương đương]], và các lớp của nó là các quỹ đạo. Vậy các quỹ đạo tạo thành một [[partition|phân hoạch]] của $X$: mỗi điểm nằm trong đúng một quỹ đạo.
 :::
 
 ::: proof
 Quan hệ có tính phản xạ, vì $x = e \cdot x$. Nó có tính đối xứng: nếu $y = g \cdot x$ thì $x = g^{-1} \cdot y$. Nó có tính bắc cầu: nếu $y = g \cdot x$ và $z = h \cdot y$ thì $z = (hg) \cdot x$. Lớp của $x$ là tập mọi $g \cdot x$, tức là quỹ đạo $G \cdot x$. Các lớp của một quan hệ tương đương tạo thành một phân hoạch (@thm:equivalence-partition).
+:::
+
+::: lean prop:act-orbits-partition
 :::
 
 Chứng minh dùng mỗi quy tắc của nhóm một lần: phần tử đơn vị cho tính phản xạ, nghịch đảo cho tính đối xứng và tích cho tính bắc cầu. Các lớp kề của một nhóm con là một trường hợp riêng. Nhóm con $H$ tác động lên $G$ bởi $h \cdot x = xh^{-1}$ (@pit:act-right-multiplication), và quỹ đạo của $x$ là lớp kề trái $xH$. Vậy @prop:act-orbits-partition chứng minh lại @prop:cos-cosets-partition.
@@ -36,6 +42,9 @@ Chứng minh dùng mỗi quy tắc của nhóm một lần: phần tử đơn v�
 Cho $G$ tác động lên $X$ và cho $x \in X$. **Nhóm con ổn định** của $x$ là tập
 $$ G_x = \{ g \in G : g \cdot x = x \} $$
 gồm các phần tử giữ cố định $x$.
+:::
+
+::: lean def:act-stabilizer
 :::
 
 ::: proposition prop:act-stabilizer-subgroup (Nhóm con ổn định là nhóm con)
@@ -50,6 +59,9 @@ Cho $G$ tác động lên $X$. Khi đó:
 2. @exr:act-stabilizer-conjugate yêu cầu bạn chứng minh phần này.
 :::
 
+::: lean prop:act-stabilizer-subgroup
+:::
+
 Vậy các điểm của cùng một quỹ đạo có các nhóm con ổn định liên hợp với nhau. Các nhóm con ổn định của các điểm thuộc các quỹ đạo khác nhau có thể là các nhóm khác nhau, như các ví dụ tiếp theo cho thấy.
 
 ::: definition def:act-fixed-points (Điểm bất động và tác động bắc cầu)
@@ -57,6 +69,9 @@ Cho $G$ tác động lên $X$.
 
 1. Với $g \in G$, **tập điểm bất động** của $g$ là $X^g = \{ x \in X : g \cdot x = x \}$. Tập các điểm được mọi phần tử của $G$ giữ cố định là $X^G$.
 2. Tác động là **bắc cầu** khi chỉ có một quỹ đạo, tức là khi với mọi $x, y \in X$ có một $g \in G$ với $g \cdot x = y$.
+:::
+
+::: lean def:act-fixed-points
 :::
 
 Một điểm $x$ nằm trong $X^G$ khi và chỉ khi quỹ đạo của nó là $\{x\}$, hay khi $G_x = G$. Hạt nhân của tác động là giao của mọi nhóm con ổn định.

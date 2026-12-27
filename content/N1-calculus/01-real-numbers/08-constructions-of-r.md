@@ -16,6 +16,9 @@ A **Dedekind cut** is a subset $\alpha$ of $\mathbb{Q}$ such that:
 3. $\alpha$ has no largest element.
 :::
 
+::: lean def:reals-dedekind-cut
+:::
+
 A cut is a ray of rationals going down to $-\infty$, open at the top. Each rational $r$ gives the cut $r^* = \{ q \in \mathbb{Q} : q < r \}$. The set
 $$ \sqrt{2}^{\,*} = \{ q \in \mathbb{Q} : q \le 0 \text{ or } q^2 < 2 \} $$
 is a cut too, by @prop:reals-rationals-gap, and it is of no form $r^*$: the rationals above it have no smallest element. @fig:reals-dedekind-cut draws both kinds.

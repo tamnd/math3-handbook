@@ -10,6 +10,9 @@ The four rules of the triangle table make sense for any set with a way to combin
 A **binary operation** on a set $G$ is a function $G \times G \to G$. We write its value at the pair $(a, b)$ as $ab$, or as $a \cdot b$, $a + b$ or $a \circ b$ when another symbol is the custom.
 :::
 
+::: lean def:grp-binary-operation
+:::
+
 A binary operation is a function on the Cartesian product of F1, so it gives exactly one value for each ordered pair, and the value lies in $G$. Addition and multiplication are binary operations on $\mathbb{Z}$, and composition is a binary operation on the symmetries of a figure. Subtraction is a binary operation on $\mathbb{Z}$ but not on the natural numbers, since $2 - 3$ is not a natural number. Division is not a binary operation on $\mathbb{Q}$, since $1/0$ has no value.
 
 ::: definition def:grp-group (Group)
@@ -20,10 +23,16 @@ A **group** is a set $G$ with a binary operation such that:
 3. (inverses) for each $a$ in $G$ there is an element $b$ in $G$ with $ab = e = ba$.
 :::
 
+::: lean def:grp-group
+:::
+
 Closure is part of the definition of a binary operation: the product $ab$ lies in $G$. When you test whether a set with an operation is a group, test closure first. The element $e$ is the [identity]{.idx} of the group, and the element $b$ of the third rule is an [inverse]{.idx} of $a$.
 
 ::: definition def:grp-abelian (Abelian group)
 A group $G$ is an **abelian group** if $ab = ba$ for all $a$ and $b$ in $G$.
+:::
+
+::: lean def:grp-abelian
 :::
 
 Abelian groups are named after Niels Henrik Abel. In an abelian group we often write the operation as $a + b$, the identity as $0$ and the inverse of $a$ as $-a$. The integers under addition form an abelian group. The six symmetries of a triangle form a group that is not abelian, since $rs \neq sr$.
@@ -32,12 +41,18 @@ Abelian groups are named after Niels Henrik Abel. In an abelian group we often w
 The **order** of a group $G$ is the number of its elements, written $|G|$. A group is finite when its order is finite, and infinite otherwise.
 :::
 
+::: lean def:grp-group-order
+:::
+
 The symmetries of a square form a group of order 8, those of a triangle a group of order 6, and those of a snowflake a group of order 12. The integers under addition form an infinite group.
 
 ## The table of a finite group
 
 ::: definition def:grp-cayley-table (Cayley table)
 Let $G$ be a finite group with the elements $g_1, \dots, g_n$. The **Cayley table** of $G$ is the square array with $n$ rows and $n$ columns whose entry in the row $i$ and the column $j$ is the product $g_i g_j$.
+:::
+
+::: lean def:grp-cayley-table
 :::
 
 @fig:grp-triangle-table is the Cayley table of the six symmetries of a triangle. A Cayley table contains the whole group: every product can be read from it. In the next part we prove that each element appears exactly once in each row and once in each column. A square array with this property is a [Latin square]{.idx}. Associativity is harder to see in a table, since it relates three elements at a time.
@@ -56,6 +71,9 @@ $$ b = be = b(ac) = (ba)c = ec = c , $$
 where the third step is associativity.
 :::
 
+::: lean prop:grp-unique-identity
+:::
+
 In an abelian group written with $+$, the inverse of $a$ is $-a$, and we write $a - b$ for $a + (-b)$.
 
 ::: proposition prop:grp-cancellation (Cancellation)
@@ -64,6 +82,9 @@ Let $a$, $b$, $c$ be elements of a group. If $ab = ac$, then $b = c$. If $ba = c
 
 ::: proof
 Multiply $ab = ac$ on the left by $a^{-1}$: then $a^{-1}(ab) = a^{-1}(ac)$, so $(a^{-1}a)b = (a^{-1}a)c$ by associativity, and $b = c$. The right cancellation is the same with $a^{-1}$ on the right. The element $x = a^{-1}b$ solves $ax = b$, since $a(a^{-1}b) = (aa^{-1})b = b$. If $x'$ is another solution, then $ax = ax'$, and $x = x'$ by cancellation. The equation $ya = b$ is the same with the sides exchanged.
+:::
+
+::: lean prop:grp-cancellation
 :::
 
 The proposition explains the Latin square. The row of $a$ in the Cayley table lists the products $ag$ for all $g$. If two of them were equal, cancellation would make the two $g$ equal. So the $n$ entries of the row are $n$ distinct elements, and each element appears once. The same holds for the columns.
@@ -80,6 +101,9 @@ For elements $a$ and $b$ of a group, $(ab)^{-1} = b^{-1}a^{-1}$ and $(a^{-1})^{-
 We check that $b^{-1}a^{-1}$ is an inverse of $ab$:
 $$ (ab)(b^{-1}a^{-1}) = a(bb^{-1})a^{-1} = aea^{-1} = e , $$
 and in the same way $(b^{-1}a^{-1})(ab) = e$. By @prop:grp-unique-identity it is the inverse. The equations $a^{-1}a = e = aa^{-1}$ say that $a$ is an inverse of $a^{-1}$, so $(a^{-1})^{-1} = a$.
+:::
+
+::: lean prop:grp-inverse-of-product
 :::
 
 The order of the factors turns around, as for socks and shoes: you put on the socks first and the shoes second, and you take off the shoes first. For functions this is F1's rule for the inverse of a composite (@prop:fun-inverse-composite).
@@ -104,6 +128,9 @@ $$ [a_1 \cdots a_k][a_{k+1} \cdots a_n] = (a_1 [a_2 \cdots a_k])[a_{k+1} \cdots 
 by the definition and associativity. By the case $k - 1$, applied to the $n - 1$ factors $a_2, \dots, a_n$, the last bracket is $[a_2 \cdots a_n]$, and $a_1 [a_2 \cdots a_n] = [a_1 \cdots a_n]$.
 
 Now we prove the proposition by strong induction on $n$ (@thm:strong-induction). For $n \leq 2$ there is only one way to place brackets. For $n \geq 3$, a bracketed product has an outer multiplication, so it is $XY$, where $X$ is a bracketed product of $a_1, \dots, a_k$ and $Y$ one of $a_{k+1}, \dots, a_n$ for some $k$ with $1 \leq k < n$. Both have fewer than $n$ factors, so by the induction hypothesis $X = [a_1 \cdots a_k]$ and $Y = [a_{k+1} \cdots a_n]$. By @eq:grp-split, $XY = [a_1 \cdots a_n]$.
+:::
+
+::: lean prop:grp-general-associativity
 :::
 
 From now on we write products of many factors without brackets. The order of the factors still matters, unless the group is abelian. In an abelian group, a product of $n$ factors does not depend on their order either: any order can be reached by swapping neighbours, and each swap leaves the product the same.

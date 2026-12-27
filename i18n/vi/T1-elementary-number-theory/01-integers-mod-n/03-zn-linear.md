@@ -1,7 +1,7 @@
 ---
 title: Phương trình đồng dư bậc nhất
 source: content/T1-elementary-number-theory/01-integers-mod-n/03-zn-linear.md
-source_hash: "144cb20f"
+source_hash: "fbb8e269"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Ta có thể chia cho một phần tử khả nghịch $a$, nên $ax \equiv b \p
 
 ::: definition def:zn-linear-congruence (Phương trình đồng dư bậc nhất)
 Cho $n \geq 2$ và cho $a$, $b$ là các số nguyên. Một **phương trình đồng dư bậc nhất** là một đồng dư thức $ax \equiv b \pmod n$ với ẩn $x$. Các nghiệm modulo $n$ của nó là các lớp $x$ của $\mathbb{Z}/n\mathbb{Z}$ với $ax = b$.
+:::
+
+::: lean def:zn-linear-congruence
 :::
 
 Xét $6x \equiv 4 \pmod{10}$. Phép nhân với 6 đưa $0, 1, \dots, 9$ tới $0, 6, 2, 8, 4, 0, 6, 2, 8, 4$. Các giá trị là các lớp chẵn, mỗi lớp xuất hiện hai lần, và @fig:zn-linear cho thấy hai mũi tên kết thúc tại 4. Vậy phương trình đồng dư có hai nghiệm 4 và 9, còn $6x \equiv 5 \pmod{10}$ không có nghiệm nào.

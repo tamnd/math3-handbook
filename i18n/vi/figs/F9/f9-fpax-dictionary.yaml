@@ -1,0 +1,13 @@
+# The labels of figs/F9/f9-fpax-dictionary.py in Vietnamese.
+'Chapter 5': 'Chương 5'
+'Section 12.4': 'Mục 12.4'
+'$\text{a poset } \mathbb{P} \text{ in } M$': '$\text{một poset } \mathbb{P} \text{ trong } M$'
+'$\text{an algebra } \mathbb{B} = \operatorname{RO}(\mathbb{P})$': '$\text{một đại số } \mathbb{B} = \operatorname{RO}(\mathbb{P})$'
+'$\text{an entry } (\pi, p) \text{ of a name}$': '$\text{một mục } (\pi, p) \text{ của một tên}$'
+'$\text{an entry } (\pi, e(p)) \text{ of a name}$': '$\text{một mục } (\pi, e(p)) \text{ của một tên}$'
+'$\text{a dense set of conditions}$': '$\text{một tập trù mật các điều kiện}$'
+'$\text{a join with the value } 1$': '$\text{cận trên nhỏ nhất có giá trị } 1$'
+'$\varphi \text{ is true in } M[G]$': '$\varphi \text{ đúng trong } M[G]$'
+'$\text{no word: there is no } G$': '$\text{không có từ: không có } G$'
+alt:
+  f9-fpax-dictionary: "Một bảng có hai cột, “Chương 5” và “Mục 12.4”, và sáu dòng. Một poset P trong M đứng cạnh một đại số B, đại số các tập mở chính quy của P. Một mục (pi, p) của một tên đứng cạnh một mục (pi, e(p)) của một tên. “p cưỡng bức phi” đứng cạnh “e(p) không vượt quá giá trị của phi”. “Điều kiện lớn nhất cưỡng bức phi” đứng cạnh “giá trị của phi là 1”. Một tập trù mật các điều kiện đứng cạnh một cận trên nhỏ nhất có giá trị 1. “phi đúng trong M[G]” đứng cạnh “không có từ: không có G”."

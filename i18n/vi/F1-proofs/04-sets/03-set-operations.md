@@ -1,7 +1,7 @@
 ---
 title: Hợp, giao và hiệu
 source: content/F1-proofs/04-sets/03-set-operations.md
-source_hash: "ed8eebad"
+source_hash: "a2cb5bd7"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,15 +15,24 @@ Ta có thể gom các số thuộc ít nhất một trong hai tập, các số t
 $$ A \cup B = \{x \mid x \in A \text{ hoặc } x \in B\} . $$
 :::
 
+::: lean def:union
+:::
+
 ::: definition def:intersection (Giao)
 **Giao** của hai tập hợp $A$ và $B$ là tập hợp các đối tượng thuộc cả $A$ lẫn $B$:
 $$ A \cap B = \{x \mid x \in A \text{ và } x \in B\} . $$
 Hai tập hợp là **rời nhau** khi chúng không có phần tử chung nào, nghĩa là khi $A \cap B = \varnothing$.
 :::
 
+::: lean def:intersection
+:::
+
 ::: definition def:set-difference (Hiệu)
 **Hiệu** của hai tập hợp $A$ và $B$ là tập hợp các phần tử của $A$ không thuộc $B$:
 $$ A \setminus B = \{x \in A \mid x \notin B\} . $$
+:::
+
+::: lean def:set-difference
 :::
 
 Hãy đọc $A \cup B$ là “$A$ hợp $B$”, $A \cap B$ là “$A$ giao $B$”, và $A \setminus B$ là “$A$ trừ $B$”. Với các ước của 12 và 18,

@@ -48,6 +48,9 @@ A natural number $p \geq 2$ is prime if its only divisors in $\mathbb{N}$ are 1 
 Each natural number $n \geq 2$ is a product of one or more primes.
 :::
 
+::: lean prop:ind-prime-product
+:::
+
 Some examples: $12 = 2 \cdot 2 \cdot 3$, $35 = 5 \cdot 7$, and $13 = 13$ is a product of one prime.
 
 ::: proof

@@ -1,7 +1,7 @@
 ---
 title: Hạt nhân và ảnh
 source: content/A1-linear-algebra/06-linear-maps/02-kernel-and-image.md
-source_hash: "204e4713"
+source_hash: "dee3c338"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $T \colon V \to W$ là ánh xạ tuyến tính. **Ảnh** của $T$ là tậ
 $$ \operatorname{im} T = \{\, T\mathbf{v} \mid \mathbf{v} \in V \,\} . $$
 :::
 
+::: lean def:image
+:::
+
 Hạt nhân nằm trong tập nguồn $V$, còn ảnh nằm trong tập đích $W$. Với ánh xạ của ma trận $A$, hạt nhân là không gian null và ảnh là không gian cột: $\ker A = N(A)$ và $\operatorname{im} A = C(A)$. Một số sách gọi ảnh là miền giá trị của $T$, và một số sách gọi hạt nhân là không gian null của $T$.
 
 ::: proposition prop:kernel-image-subspaces (Hạt nhân và ảnh là không gian con)
@@ -26,6 +29,9 @@ Cho $T \colon V \to W$ là ánh xạ tuyến tính. Khi đó $\ker T$ là một 
 
 ::: proof
 Ta dùng @thm:subspace-test. Theo @prop:linear-map-rules, $T\mathbf{0} = \mathbf{0}$, nên $\mathbf{0}$ thuộc cả hai tập. Nếu $T\mathbf{u} = \mathbf{0}$ và $T\mathbf{v} = \mathbf{0}$ thì $T(\mathbf{u} + \mathbf{v}) = \mathbf{0} + \mathbf{0} = \mathbf{0}$ và $T(c\mathbf{u}) = c\mathbf{0} = \mathbf{0}$, nên hạt nhân đóng với phép cộng và phép nhân với số. Với ảnh, tổng của $T\mathbf{u}$ và $T\mathbf{v}$ là $T(\mathbf{u} + \mathbf{v})$, và $c\,T\mathbf{u} = T(c\mathbf{u})$, nên tổng và bội của các giá trị vẫn là giá trị.
+:::
+
+::: lean prop:kernel-image-subspaces
 :::
 
 @fig:kernel-image vẽ cả hai không gian con của một ánh xạ từ $\mathbb{R}^3$ vào chính nó. Ánh xạ này ép dẹt không gian lên một mặt phẳng, và cả một đường thẳng các vectơ bị biến về gốc tọa độ.
@@ -53,6 +59,9 @@ Hạt nhân và ảnh của ánh xạ của $A = \begin{bmatrix} 1 & 0 & 1 \\ 0 
 Giả sử $T$ là đơn ánh, và $T\mathbf{v} = \mathbf{0}$. Vì cũng có $T\mathbf{0} = \mathbf{0}$, tính đơn ánh cho $\mathbf{v} = \mathbf{0}$. Vậy hạt nhân là $\{\mathbf{0}\}$. Ngược lại, giả sử $\ker T = \{\mathbf{0}\}$ và $T\mathbf{u} = T\mathbf{v}$. Khi đó $T(\mathbf{u} - \mathbf{v}) = T\mathbf{u} - T\mathbf{v} = \mathbf{0}$, nên $\mathbf{u} - \mathbf{v}$ thuộc hạt nhân, và $\mathbf{u} = \mathbf{v}$.
 :::
 
+::: lean prop:kernel-injective
+:::
+
 Với một hàm số tổng quát, tính đơn ánh đòi hỏi xét mọi cặp điểm. Với một ánh xạ tuyến tính, chỉ cần xét các điểm bị biến thành $\mathbf{0}$. Phép lấy đạo hàm trên $\mathcal{P}_n$ không là đơn ánh, vì $D1 = D0 = 0$. Phép lấy tích phân $J \colon \mathcal{P}_n \to \mathcal{P}_{n+1}$ là đơn ánh: nếu $Jp = 0$ thì $p = DJp = 0$. Nó không là toàn ánh, vì mỗi giá trị $Jp$ đều có $(Jp)(0) = 0$, nên đa thức hằng $1$ không phải là một giá trị.
 
 ## Nghiệm của $T\mathbf{v} = \mathbf{w}$
@@ -65,6 +74,9 @@ Cho $T \colon V \to W$ là ánh xạ tuyến tính, và $T\mathbf{v}_0 = \mathbf
 
 ::: proof
 Theo tính tuyến tính, $T(\mathbf{v} - \mathbf{v}_0) = T\mathbf{v} - \mathbf{w}$. Vectơ này bằng $\mathbf{0}$ khi và chỉ khi $T\mathbf{v} = \mathbf{w}$.
+:::
+
+::: lean prop:fibers
 :::
 
 Như vậy tập nghiệm của $T\mathbf{v} = \mathbf{w}$ là tập rỗng khi $\mathbf{w}$ không thuộc ảnh, và trong trường hợp còn lại, nó là một bản sao của hạt nhân, tịnh tiến theo $\mathbf{v}_0$. @fig:fibers vẽ các bản sao đó cho một ánh xạ từ mặt phẳng vào đường thẳng. Mỗi tập nghiệm là một đường thẳng song song với hạt nhân, và các đường thẳng này phủ kín mặt phẳng mà không cắt nhau.

@@ -1,7 +1,7 @@
 ---
 title: Xấp xỉ bằng đa thức
 source: content/N1-calculus/14-function-series/07-fs-approximation.md
-source_hash: "ffc35cbd"
+source_hash: "926a6c25"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:bernstein-polynomial (Đa thức Bernstein)
 Cho $f : [0, 1] \to \mathbb{R}$ và $n \ge 1$. **Đa thức Bernstein** bậc $n$ của $f$ là
 $$ B_n f(x) = \sum_{k=0}^n f\!\left(\frac kn\right) b_{n,k}(x) , \qquad b_{n,k}(x) = \binom nk x^k (1 - x)^{n-k} . $$
+:::
+
+::: lean def:bernstein-polynomial
 :::
 
 $B_n f$ chỉ dùng $n + 1$ giá trị $f(0), f(\tfrac1n), \dots, f(1)$, và nó là một đa thức bậc không quá $n$. Với $x \in [0, 1]$, các trọng số $b_{n,k}(x)$ đều không âm. Nếu bạn biết một chút xác suất: $b_{n,k}(x)$ là xác suất được đúng $k$ lần mặt ngửa khi tung $n$ lần một đồng xu có xác suất ra mặt ngửa bằng $x$. Khi đó số lần mặt ngửa gần $nx$, nên $k/n$ gần $x$, và $B_n f(x)$ là một trung bình của các giá trị $f(k/n)$ tại những điểm gần $x$. Bổ đề tiếp theo làm rõ chữ “gần”.
@@ -59,6 +62,9 @@ và cận này nhỏ hơn $\varepsilon$ với mọi $n > M/(\varepsilon\delta^2)
 Với một khoảng $[a, b]$ tổng quát, đặt $g(t) = f(a + t(b - a))$ với $t \in [0, 1]$. Khi đó $g$ liên tục, và phần đầu cho một đa thức $q$ với $\lVert g - q \rVert_{[0, 1]} < \varepsilon$. Hàm $p(x) = q\big((x - a)/(b - a)\big)$ là một đa thức, và với $x \in [a, b]$, số $t = (x - a)/(b - a)$ nằm trong $[0, 1]$, nên $|f(x) - p(x)| = |g(t) - q(t)| < \varepsilon$.
 :::
 
+::: lean thm:weierstrass-approximation
+:::
+
 Để tính $B_n f(x)$, ta không cần khai triển các hệ số nhị thức. Paul de Casteljau, một kỹ sư của hãng xe hơi Citroën, đã tìm ra năm 1959 một sơ đồ gồm các phép lấy trung bình lặp lại. Đây là cách chuẩn để vẽ đường cong Bézier trong đồ họa máy tính.
 
 ::: algorithm alg:bernstein (Thuật toán de Casteljau tính $B_n f(x)$)
@@ -69,6 +75,9 @@ Với một khoảng $[a, b]$ tổng quát, đặt $g(t) = f(a + t(b - a))$ vớ
 5. trả về $c_0$
 :::
 
+::: lean alg:bernstein
+:::
+
 ::: proposition prop:fs-de-casteljau (Thuật toán de Casteljau cho kết quả đúng)
 Sau vòng $r$ của @alg:bernstein, $c_k = \sum_{j=0}^r f\big(\tfrac{k+j}n\big) b_{r,j}(x)$ với $k = 0, \dots, n - r$. Nói riêng, thuật toán trả về $B_n f(x)$.
 :::
@@ -77,6 +86,9 @@ Sau vòng $r$ của @alg:bernstein, $c_k = \sum_{j=0}^r f\big(\tfrac{k+j}n\big) 
 Với $r = 0$, công thức là $c_k = f(k/n)$, chính là đầu vào. Đặt $b_{r,j} = 0$ khi $j < 0$ và khi $j > r$. Giả sử công thức đúng sau vòng $r$. Vòng $r + 1$ cho
 $$ (1 - x)c_k + x c_{k+1} = \sum_{j=0}^{r+1} f\!\left(\frac{k + j}n\right) \big( (1 - x) b_{r,j}(x) + x\, b_{r,j-1}(x) \big) . $$
 Theo quy tắc Pascal $\binom{r+1}{j} = \binom rj + \binom r{j-1}$, biểu thức trong ngoặc bằng $\big(\binom rj + \binom r{j-1}\big) x^j (1 - x)^{r+1-j} = b_{r+1,j}(x)$. Sau vòng $n$, công thức với $k = 0$ chính là định nghĩa của $B_n f(x)$.
+:::
+
+::: lean prop:fs-de-casteljau
 :::
 
 Thuật toán cần $n(n+1)/2$ bước, mỗi bước có hai phép nhân. Với $x \in [0, 1]$, mỗi bước thay hai số bằng một trung bình có trọng số của chúng, nên mọi giá trị trung gian đều nằm giữa giá trị nhỏ nhất và giá trị lớn nhất của các $f(k/n)$, và không có phép triệt tiêu giữa các số lớn. Bản Go đi theo @alg:bernstein từng dòng một.

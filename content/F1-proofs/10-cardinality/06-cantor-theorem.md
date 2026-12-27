@@ -39,6 +39,9 @@ Equinumerous sets have the same size. To say that one set is at most as large as
 We write $A \preceq B$ if there is an injective function $A \to B$, and we say that $A$ is at most as large as $B$. We write $A \prec B$ if $A \preceq B$ and $A \not\approx B$, and say that $A$ is smaller than $B$.
 :::
 
+::: lean def:card-at-most
+:::
+
 The relation $\preceq$ is reflexive by the identity, and transitive by @prop:comp-injective. If $A \subseteq B$, then $A \preceq B$ by the inclusion map $a \mapsto a$. If $A \approx B$, then $A \preceq B$. A set $A$ is countable exactly when $A \preceq \mathbb{N}$, by @prop:countable-iff-injection. For finite sets, $A \preceq B$ means $\lvert A \rvert \leq \lvert B \rvert$, by @cor:card-pigeonhole.
 
 ::: corollary cor:card-power-larger (Each set is smaller than its power set)
@@ -47,6 +50,9 @@ For each set $A$, $A \prec \mathcal{P}(A)$.
 
 ::: proof
 The function $a \mapsto \{a\}$ from $A$ to $\mathcal{P}(A)$ is injective, since $\{a\} = \{a'\}$ gives $a = a'$. So $A \preceq \mathcal{P}(A)$. A bijection from $A$ to $\mathcal{P}(A)$ would be surjective, which @thm:cantor-power-set excludes. So $A \not\approx \mathcal{P}(A)$.
+:::
+
+::: lean cor:card-power-larger
 :::
 
 Apply the corollary again and again:

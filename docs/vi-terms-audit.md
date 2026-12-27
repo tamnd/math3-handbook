@@ -4792,6 +4792,12 @@ Words of the running text:
 | regularity property (of a set of reals); envelope; symmetric difference | tính chất chính quy; bao; hiệu đối xứng |
 | Kleene-Brouwer order; number (of a coded object); coin measure | thứ tự Kleene-Brouwer; số hiệu; độ đo tung đồng xu |
 | Woodin cardinal; dependent choice; countable choice | bản số Woodin; tiên đề chọn phụ thuộc; tiên đề chọn đếm được |
+| kernel (of a proof assistant); type checker; calculus (of proofs) | nhân kiểm tra, as in F4; chương trình kiểm tra kiểu; hệ suy dẫn |
+| deep embedding; derivation; schema; term (of a language) | phép nhúng sâu; suy dẫn; sơ đồ; hạng thức |
+| sets as trees; equal as sets; Boolean-valued model | tập hợp như cây; bằng nhau như các tập hợp; mô hình giá trị Boole |
+| abbreviation (in a library); archive; repository | cách viết tắt; kho lưu trữ; kho mã |
+| claim of the authors; constructive; sheaf | lời công bố của tác giả; kiến thiết; bó |
+| axiom of collection; member (of a Δ-system) | tiên đề thu thập; thành viên |
 
 ### 5.37 Diophantine approximation (T8)
 
@@ -5211,7 +5217,7 @@ Words that need a choice:
 | universal (code) | phổ dụng. Vạn năng stays for the universal machine of F5 |
 | redundancy; regret | độ dư thừa; độ hối tiếc |
 | parsing; phrase (of a parsing); pointer; window | phép tách từ thành cụm; cụm; con trỏ; cửa sổ |
-| stationary; ergodic; irreducible (chain) | dừng; ergodic; bất khả quy, as in P1, P4 and N16 |
+| stationary; ergodic; irreducible (chain) | dừng; ergodic; tối giản, as in P1 |
 | distortion; reproduction letter; quantizer; cell | độ méo; chữ cái tái tạo; bộ lượng tử hóa, as in C6; ô |
 | capacity region; corner point; pentagon | miền dung lượng; điểm góc; hình ngũ giác |
 | broadcast channel; degraded | kênh quảng bá; suy giảm. Suy biến is degenerate and is not used for it |
@@ -5235,6 +5241,21 @@ Words that need a choice:
 | hash; hash value | hàm băm; giá trị băm, as in D12 |
 | noisy look at a bit; link of a chain | lần nhìn có nhiễu vào một bit; mắt xích |
 | loss of information | sự mất mát thông tin |
+| stack; disjoint union; disjoint copy | chồng; hợp rời; bản sao rời nhau |
+| increment (of a set function); entropy function; family closed under unions | mức tăng; hàm entropy; họ đóng với phép hợp, as in D7 |
+| data file; total weight; ground set | tệp dữ liệu; tổng trọng số; tập nền |
+| regular bipartite graph; walk; end (of an edge); loop | đồ thị đều hai phía; hành trình; đầu mút; khuyên |
+| fibre (of a projection); free face; Latin square of order $n$ | thớ; mặt tự do; hình vuông Latin cấp $n$ |
+| size (of a set, of a class, of a ball) | kích thước, for the number of elements |
+| correction term; exponential speed; least number of words | số hạng hiệu chỉnh; tốc độ mũ; số ít nhất các từ |
+| index number (of a word in a list) | số thứ tự, never số of the word alone |
+| supremum (of a set of numbers); gap (between two rates) | cận trên đúng; khe hở |
+| proper start (of a word); parent and child (in a code tree); empty place | đoạn đầu thực sự; nút cha và nút con; chỗ trống |
+| rest (in the test of Sardinas and Patterson) | phần dư |
+| to join (two letters); piece (of the interval); middle (of a piece) | gộp; đoạn; điểm giữa |
+| shift; carry; register; doubling (of the width) | phép dịch; số nhớ; thanh ghi; lần nhân đôi |
+| dot and dash (of the Morse code); pause | dấu chấm và dấu gạch; khoảng nghỉ |
+| law of the counts; arithmetic coder; test of a package | phân phối của các số đếm; bộ mã hóa số học; phép kiểm thử |
 
 Terms that the plan homes, by chapter:
 
@@ -5255,7 +5276,7 @@ Terms that the plan homes, by chapter:
 | 5 | uniquely decodable code; McMillan's inequality; Sardinas-Patterson test | mã giải mã được duy nhất; bất đẳng thức McMillan; phép thử Sardinas-Patterson |
 | 5 | Shannon code; Shannon-Fano-Elias code; arithmetic code | mã Shannon; mã Shannon-Fano-Elias; mã số học |
 | 6 | universal code; regret of a code | mã phổ dụng; độ hối tiếc của một mã |
-| 6 | Krichevsky-Trofimov estimator; Lempel-Ziv parsing | hàm ước lượng Krichevsky-Trofimov; phép tách Lempel-Ziv |
+| 6 | Krichevsky-Trofimov estimator; Lempel-Ziv parsing | ước lượng Krichevsky-Trofimov; phép tách Lempel-Ziv |
 | 7 | discrete memoryless channel; channel capacity; Z-channel; symmetric channel | kênh rời rạc không nhớ; dung lượng của kênh; kênh Z; kênh đối xứng |
 | 7 | Blahut-Arimoto algorithm; zero-error capacity; redundancy-capacity theorem | thuật toán Blahut-Arimoto; dung lượng với sai số không; định lý độ dư thừa và dung lượng |
 | 8 | Fano's inequality; Fano's method; channel code; maximal error of a code | bất đẳng thức Fano; phương pháp Fano; mã cho kênh; sai số lớn nhất của một mã |
@@ -5328,6 +5349,16 @@ Words that need a choice:
 | bowl-shaped; symmetric convex set | hình bát; tập lồi đối xứng |
 | stated without proof; open; preprint, not refereed | được phát biểu mà không chứng minh; mở; bản thảo, chưa qua phản biện |
 | milestone (of the volume) | cột mốc |
+| law; conditional law; null set | phân phối, never luật; phân phối có điều kiện; tập không đáng kể |
+| unit mass; mixture; support; closed convex support | khối lượng điểm; hỗn hợp; giá; giá lồi đóng |
+| ordered sample; range of a sample; midrange | mẫu đã sắp xếp; khoảng biến thiên; điểm giữa của khoảng biến thiên |
+| odds; odds ratio; row sum, column sum | số chênh; tỉ số chênh; tổng hàng, tổng cột |
+| goodness-of-fit test | kiểm định độ phù hợp |
+| nonrandomized rule; rule with constant risk; inadmissible | quy tắc không ngẫu nhiên hóa; quy tắc có rủi ro hằng; không chấp nhận được |
+| Bayes for the prior π; posterior loss; uniform prior | quy tắc Bayes đối với π; tổn thất hậu nghiệm; tiên nghiệm đều |
+| squared loss; absolute loss; total squared error | tổn thất bình phương; tổn thất tuyệt đối; tổng sai số bình phương |
+| positive part (of the James-Stein rule); shrunken value | phần dương; giá trị đã co lại |
+| location family; repeated play; round | họ vị trí; chơi lặp lại; vòng |
 
 Terms that the plan homes, by chapter:
 
@@ -5456,6 +5487,9 @@ Terms that the plan homes, by chapter:
 | 4 | group-like element; primitive element of a coalgebra | phần tử kiểu nhóm; phần tử nguyên thủy của đối đại số |
 | 4 | bialgebra; Hopf algebra; antipode of a Hopf algebra; Hopf monoid | song đại số; đại số Hopf; ánh xạ đối cực của đại số Hopf; vị nhóm Hopf |
 | 4 | Taft algebra; Frobenius algebra | đại số Taft; đại số Frobenius |
+| 4 | coproduct (of a coalgebra); coassociative; cocommutative | phép đối nhân; có tính đối kết hợp (luật đối kết hợp); đối giao hoán |
+| 4 | Sweedler's algebra; Frobenius form; Frobenius monoid | đại số Sweedler; dạng Frobenius; vị nhóm Frobenius |
+| 4 | group object; shear map; divided powers; monoid algebra | vật nhóm; ánh xạ trượt; lũy thừa chia; đại số vị nhóm |
 | 5 | braided monoidal functor; Yang-Baxter equation; bicharacter of an abelian group | hàm tử monoidal bện; phương trình Yang-Baxter; song đặc trưng của nhóm abel |
 | 5 | braid group; braid category; super vector space | nhóm bện; phạm trù các bện; siêu không gian vectơ |
 | 5 | commutative monoid object; Markov category; Drinfeld center | vật vị nhóm giao hoán; phạm trù Markov; tâm Drinfeld |
@@ -5869,7 +5903,7 @@ Volumes named in the front and back matter: C4 Tối ưu hóa; D3 Lý thuyết �
 
 ### 5.48 Cryptography (C9)
 
-These words come from Chapters 1 and 3 and were compared with the registry and with the Vietnamese pages of A5, D5, D14 and P1. They hold for the whole volume. When a chapter makes a word a registry concept, the registry term rules.
+These words come from Chapters 1, 3 and 4 and were compared with the registry and with the Vietnamese pages of A5, D5, D14 and P1. They hold for the whole volume. When a chapter makes a word a registry concept, the registry term rules.
 
 Words that need a choice:
 
@@ -5889,6 +5923,11 @@ Words that need a choice:
 | search for the key; plain search; candidate | tìm khóa; tìm vét cạn; ứng viên |
 | primitive | thành phần cơ sở |
 | codebook (table of pairs) | bảng đối chiếu. The mode electronic codebook keeps its English name |
+| forgery; to forge | giả mạo, for the noun and the verb |
+| lazy table | bảng lười |
+| second preimage resistance; derived key | tính kháng va chạm yếu; khóa dẫn xuất |
+| absorbing; squeezing | hấp thụ; vắt |
+| proof of membership (in a Merkle tree) | bằng chứng thuộc tập |
 
 Terms that the plan homes, by chapter:
 
@@ -5899,3 +5938,8 @@ Terms that the plan homes, by chapter:
 | 3 | cipher block chaining; counter mode | chế độ xích các khối mã; chế độ bộ đếm |
 | 3 | chosen-ciphertext security; padding oracle attack | độ an toàn trước tấn công chọn bản mã; tấn công dùng máy kiểm tra phần đệm |
 | 3 | meet-in-the-middle attack; differential cryptanalysis | tấn công gặp nhau ở giữa; thám mã vi sai |
+| 4 | message authentication code; unforgeability under chosen messages | mã xác thực thông điệp; tính không thể giả mạo dưới thông điệp được chọn |
+| 4 | polynomial authentication code; HMAC; authenticated encryption | mã xác thực đa thức; HMAC; mã hóa có xác thực |
+| 4 | collision resistance; birthday attack; random oracle model | tính kháng va chạm; tấn công ngày sinh; mô hình tiên tri ngẫu nhiên |
+| 4 | Merkle-Damgård construction; length extension attack | cấu trúc Merkle-Damgård; tấn công mở rộng độ dài |
+| 4 | sponge construction; Merkle tree | cấu trúc bọt biển; cây Merkle |

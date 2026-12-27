@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.86pt" height="165.17pt" viewBox="0 0 372.86 165.17">
 <!-- figure d4-fmm-property-b from figs/D4/d4-fmm-property-b.py, function property_b; no label -->
-<metadata id="m3-figure">{"name": "d4-fmm-property-b", "source": "figs/D4/d4-fmm-property-b.py", "function": "property_b", "labels": [], "sha256": "9cfb9d0cebf90d36125e4ddfb295f03a43929127ec9193e0a450116fdbe51304", "alt": "A plot of bounds on m(k) divided by 2^k against k from 2 to 14, on a logarithmic scale. A dashed level line at 1/2 is the lower bound. Dots for the upper bound of the random construction rise slowly between two curves for k^2 and 0.57 k^2. Hollow dots at k = 2 and 3 mark the true values 3 and 7."}</metadata>
+<metadata id="m3-figure">{"name": "d4-fmm-property-b", "source": "figs/D4/d4-fmm-property-b.py", "function": "property_b", "labels": [], "sha256": "eae2c4c6007f3326b1c8bdefd71278f4fbfa6159ee69f8f5d3f2e3ef0c2fb1f5", "alt": "A plot of bounds on m(k) divided by 2^k against k from 2 to 14, on a logarithmic scale. A dashed level line at 1/2 is the lower bound. Two curves rise slowly, the upper one for k^2 and the lower one for 0.57 k^2. Dots for the upper bound of the random construction lie on the lower curve. Hollow dots at k = 2 and 3 mark the true values 3 and 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

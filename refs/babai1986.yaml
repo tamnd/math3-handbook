@@ -1,0 +1,12 @@
+key: babai1986
+type: article
+authors: [László Babai]
+title: "On Lovász' lattice reduction and the nearest lattice point problem"
+journal: Combinatorica
+volume: 6
+number: 1
+year: 1986
+pages: 1-13
+doi: 10.1007/BF02579403
+open: false
+note: Gives the rounding and the nearest plane methods, which find a lattice point within a factor exponential in the dimension of the closest one when the basis is reduced.

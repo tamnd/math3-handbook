@@ -23,6 +23,9 @@ For the bounds, $\cos \sqrt 2 \ge 1 - \tfrac22 = 0$, and in fact $\cos \sqrt 2 >
 The number **pi** is $\pi = 2z$, where $z$ is the zero of the cosine in $[0, 2]$ from @thm:pi-well-defined. So $\cos(\pi/2) = 0$, and $2.828 < \pi < 3.185$.
 :::
 
+::: lean def:pi
+:::
+
 @fig:elem-first-zero-cos shows the proof: the two partial sums of the cosine series trap its zero. Two more terms of the series give, in the same way, $1.56990 < \pi/2 < 1.57083$, so $3.1398 < \pi < 3.1417$. The true value is $\pi = 3.14159265\dots$.
 
 ::: figure fig:elem-first-zero-cos {fig=n1-first-zero-cos width=0.8}
@@ -46,6 +49,9 @@ $$ \sin(x + \pi) = -\sin x , \quad \cos(x + \pi) = -\cos x , \quad \sin(x + 2\pi
 Part 3 comes from @eq:elem-quarter-turn with $x = \pi/2$ and $x = \pi$. For part 2: the cosine is even and positive on $[0, \pi/2)$, so it is positive on $(-\pi/2, \pi/2)$. Since $\sin x = \cos(x - \pi/2)$ by @eq:elem-quarter-turn, the sine is positive on $(0, \pi)$. By $\sin(x + \pi) = -\sin x$, it is negative on $(\pi, 2\pi)$. So in $[0, 2\pi)$ the sine is zero only at 0 and $\pi$, and by periodicity its zeros are the $k\pi$. The zeros of $\cos x = \sin(x + \pi/2)$ follow. For part 1, the period $2\pi$ is in @eq:elem-periodic. If $p > 0$ is a period of $\sin$, then $\sin p = \sin 0 = 0$, so $p = k\pi$ with $k \ge 1$. For $p = \pi$, $\sin(x + \pi) = -\sin x$ differs from $\sin x$ at $x = \pi/2$; so $p \ge 2\pi$. The cosine is the same.
 :::
 
+::: lean prop:elem-periodic
+:::
+
 @fig:elem-sin-cos shows the two functions over two periods. The graph of $\cos$ is the graph of $\sin$ moved left by $\pi/2$, which is @eq:elem-quarter-turn.
 
 ::: figure fig:elem-sin-cos {fig=n1-sin-cos width=1}
@@ -64,6 +70,9 @@ For each point $(a, b)$ with $a^2 + b^2 = 1$ there is exactly one $t \in [0, 2\p
 On $[0, \pi]$ the cosine is continuous and strictly decreasing, since $\cos' = -\sin < 0$ on $(0, \pi)$, from $\cos 0 = 1$ to $\cos \pi = -1$. So there is exactly one $s \in [0, \pi]$ with $\cos s = a$, and $\sin s = \sqrt{1 - a^2} = |b|$, since $\sin s \ge 0$. If $b \ge 0$, take $t = s$. If $b < 0$, then $s \ne 0, \pi$; take $t = 2\pi - s \in (\pi, 2\pi)$, where $\cos t = \cos s = a$ and $\sin t = -\sin s = b$. For uniqueness: a $t \in [0, \pi]$ has $\sin t \ge 0$ and is fixed by $\cos t = a$; a $t \in (\pi, 2\pi)$ has $\sin t < 0$, and $2\pi - t \in (0, \pi)$ is fixed by $\cos(2\pi - t) = a$.
 :::
 
+::: lean prop:elem-circle
+:::
+
 @fig:elem-unit-circle shows the point for $t = 1$, at $(\cos 1, \sin 1) = (0.5403, 0.8415)$. In N2 we compute the length of the arc of the circle from $(1, 0)$ to $(\cos t, \sin t)$ and find that it is $t$. Then $t$ is the angle in radians, the circumference of the unit circle is $2\pi$, and the school definition of $\pi$ agrees with ours. Until then, the angle is the number $t$ of @prop:elem-circle.
 
 ::: figure fig:elem-unit-circle {fig=n1-unit-circle width=0.5}
@@ -79,6 +88,9 @@ The method of @alg:exp-series works for the sine too, with the period in place o
 2. set $k$ = the integer nearest to $x/(\pi/2)$, and $r = x - k\pi/2$, so $|r| \le \pi/4$
 3. compute $\sin r$ and $\cos r$ from 12 terms of their series, added from the smallest to the largest
 4. by the remainder of $k$ on division by 4, return $\sin r$, $\cos r$, $-\sin r$ or $-\cos r$
+:::
+
+::: lean alg:sin-series
 :::
 
 For $|r| \le \pi/4$ the first term left out is at most $(\pi/4)^{24}/24! = 4.9 \times 10^{-27}$. The Go function `Sin` stores $\pi/2$ as a sum of three `float64` numbers, for the reason given for $\ln 2$.

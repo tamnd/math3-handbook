@@ -18,6 +18,9 @@ $$ e^{A} = \sum_{k=0}^{\infty} \frac{A^k}{k!} = I + A + \frac{A^2}{2!} + \frac{A
 where the series converges entry by entry. For a real number $t$ we write $e^{tA}$ for the exponential of $tA$.
 :::
 
+::: lean def:matrix-exponential
+:::
+
 The series converges for each $A$. Let $m$ be the largest size of an entry of $A$. By induction on $k$, each entry of $A^k$ has size at most $n^{k-1}m^k \le (nm)^k$: an entry of $A^{k+1} = A^kA$ is a sum of $n$ products, each of size at most $(nm)^k \cdot m$. So entry $(i, j)$ of the term $t^kA^k/k!$ has size at most $(|t|nm)^k/k!$, and these numbers add up to $e^{|t|nm}$. By the second fact, each entry of @eq:dyn-exp converges.
 
 ::: example ex:dyn-exp-examples (Four exponentials)
@@ -69,6 +72,9 @@ $$ \frac{d}{dt}e^{tA} = \sum_{k \ge 1} \frac{kt^{k-1}A^k}{k!} = A\sum_{k \ge 1} 
 The same computation with $A$ on the right gives $e^{tA}A$, so $A$ and $e^{tA}$ commute. Then $\mathbf{x}(t) = e^{tA}\mathbf{x}_0$ has $\mathbf{x}' = Ae^{tA}\mathbf{x}_0 = A\mathbf{x}$, and $\mathbf{x}(0) = I\mathbf{x}_0 = \mathbf{x}_0$.
 
 The product rule holds for products of matrix functions, entry by entry, as long as we keep the order of the factors. First, $W(t) = e^{tA}e^{-tA}$ has $W' = Ae^{tA}e^{-tA} - e^{tA}Ae^{-tA} = 0$, because $A$ commutes with $e^{tA}$. So $W$ is constant and $W(t) = W(0) = I$. Now let $\mathbf{x}$ be any solution, and put $\mathbf{z}(t) = e^{-tA}\mathbf{x}(t)$. Then $\mathbf{z}' = -Ae^{-tA}\mathbf{x} + e^{-tA}A\mathbf{x} = \mathbf{0}$, so $\mathbf{z}(t) = \mathbf{z}(0) = \mathbf{x}_0$. Multiply by $e^{tA}$: $\mathbf{x}(t) = e^{tA}e^{-tA}\mathbf{x}(t) = e^{tA}\mathbf{x}_0$.
+:::
+
+::: lean thm:linear-ode
 :::
 
 The proof shows that $e^{-tA}$ is the inverse of $e^{tA}$, so $e^{tA}$ is invertible for each $A$ and $t$. The same idea gives $e^{(s+t)A} = e^{sA}e^{tA}$: for a fixed $s$, both sides are matrix functions of $t$ whose columns solve $\mathbf{x}' = A\mathbf{x}$, with the same columns at $t = 0$. So the solution at time $s + t$ is the solution at time $t$ started from the solution at time $s$. The matrix $e^{hA}$ moves each state forward by the time $h$, and the samples $\mathbf{x}(0), \mathbf{x}(h), \mathbf{x}(2h), \dots$ are the iteration $\mathbf{u}_{k+1} = e^{hA}\mathbf{u}_k$. By @thm:exp-diagonal the eigenvalues of $e^{hA}$ are the numbers $e^{h\lambda_i}$.

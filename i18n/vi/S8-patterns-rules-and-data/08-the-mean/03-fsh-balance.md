@@ -32,7 +32,7 @@ Quy tắc này cũng cho bạn biết rằng số trung bình cộng không bao 
 Các số 48, 52, 47 và 53 đều gần 50. Hãy kiểm tra 50 bằng quy tắc: 48 thiếu 2, 52 vượt 2, 47 thiếu 3 và 53 vượt 3. Phần vượt và phần thiếu đều là 5, nên số trung bình cộng là 50. Kiểm tra: $48 + 52 + 47 + 53 = 200$ và $200 \div 4 = 50$.
 :::
 
-::: pitfall pit:fsh-middle (Số trung bình cộng không phải là điểm chính giữa số nhỏ nhất và số lớn nhất)
+::: pitfall pit:fsh-middle (Trung bình cộng không phải là điểm chính giữa số nhỏ nhất và lớn nhất)
 Với 1, 2, 3 và 10, Ben nói rằng số trung bình cộng nằm chính giữa 1 và 10, nên nó là 5.5. Nhưng tổng là 16, và $16 \div 4 = 4$. Mọi số đều được tính, chứ không chỉ số nhỏ nhất và số lớn nhất.
 :::
 

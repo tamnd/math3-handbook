@@ -26,6 +26,9 @@ If continuous functions $f_n$ on $D$ converge pointwise to a function that is no
 If it were uniform, the limit would be continuous by @thm:uniform-limit-continuous.
 :::
 
+::: lean cor:fs-jump-not-uniform
+:::
+
 For example, $f_n(x) = 1/(1 + nx^2)$ on $[-1, 1]$ tends to 1 at 0 and to 0 elsewhere, so the convergence is not uniform. The converse of the corollary is false. The humps $h_n$ of @ex:fs-uniform are continuous with the continuous limit 0, and the convergence is not uniform.
 
 One extra condition gives the converse on a closed bounded interval: the sequence must be monotone at each point. As an example, define polynomials by
@@ -46,6 +49,9 @@ Let $f_n$ and $f$ be continuous on $[a, b]$, with $f_n(x) \le f_{n+1}(x)$ for al
 Put $g_n = f - f_n$. Each $g_n$ is continuous, $g_n \ge g_{n+1}$, and $g_n(x) \to 0$ at each $x$. Also $g_n \ge 0$: for $m \ge n$ we have $f_n(x) \le f_m(x)$, and @prop:limit-preserves-le with $m \to \infty$ gives $f_n(x) \le f(x)$. By @thm:extreme-value each $g_n$ has a maximum $M_n = \lVert g_n \rVert$ at some point $x_n \in [a, b]$. The sequence $(M_n)$ decreases, since $g_{n+1} \le g_n$, and it is bounded below by 0. Suppose that $M_n \not\to 0$. Then there is an $\varepsilon > 0$ with $M_n \ge \varepsilon$ for all $n$. By @thm:bolzano-weierstrass a subsequence $(x_{n_k})$ converges to some $c$, and $c \in [a, b]$ by @prop:limit-preserves-le. Fix $m$. For all $k$ with $n_k \ge m$,
 $$ g_m(x_{n_k}) \ge g_{n_k}(x_{n_k}) = M_{n_k} \ge \varepsilon . $$
 Let $k \to \infty$. Since $g_m$ is continuous, $g_m(x_{n_k}) \to g_m(c)$ by @cor:cont-sequential, so $g_m(c) \ge \varepsilon$. This holds for every $m$, which contradicts $g_m(c) \to 0$. Hence $M_n \to 0$, and the convergence is uniform by @prop:fs-uniform-norm. For a decreasing sequence, apply this to $-f_n$.
+:::
+
+::: lean prop:fs-dini
 :::
 
 So $p_n \to \sqrt x$ uniformly on $[0, 1]$. There is a consequence for later. For $t \in [-1, 1]$ we have $t^2 \in [0, 1]$, so the polynomials $q_n(t) = p_n(t^2)$ satisfy $\lVert q_n - |t| \rVert_{[-1, 1]} = \lVert p_n - \sqrt x \rVert_{[0, 1]} \to 0$. The function $|t|$, which has a corner, is a uniform limit of polynomials. @sec:fs-approximation proves this for every continuous function.

@@ -1,7 +1,7 @@
 ---
 title: Tổ hợp tuyến tính và bao tuyến tính
 source: content/A1-linear-algebra/01-vectors/03-linear-combinations.md
-source_hash: "b6711445"
+source_hash: "19f753a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Các điểm $a\mathbf{u} + b\mathbf{v}$ với $a$ và $b$ là số nguyên, cho
 Cho $\mathbf{v}_1, \dots, \mathbf{v}_k$ là các vectơ trong $\mathbb{R}^n$. Một **tổ hợp tuyến tính** của $\mathbf{v}_1, \dots, \mathbf{v}_k$ là một vectơ
 $$ c_1\mathbf{v}_1 + c_2\mathbf{v}_2 + \dots + c_k\mathbf{v}_k $$
 với $c_1, \dots, c_k$ là các số thực. Các số $c_i$ là các [hệ số]{.idx} của tổ hợp.
+:::
+
+::: lean def:linear-combination
 :::
 
 Robot đã dùng các số tự nhiên làm hệ số. Định nghĩa cho phép mọi số thực: nửa bước, hay một bước đi lùi. Với hệ số thực, robot đến được mọi điểm của mặt phẳng. Để đến $(x, y)$, nó cần
@@ -80,6 +83,9 @@ Cho $S = \operatorname{span}(\mathbf{v}_1, \dots, \mathbf{v}_k)$ với các vect
 Với phần 1, lấy mọi hệ số bằng 0 thì được $\mathbf{0}$, và lấy hệ số 1 cho $\mathbf{v}_i$, hệ số 0 cho các vectơ còn lại thì được $\mathbf{v}_i$. Với phần 2, viết $\mathbf{x} = a_1\mathbf{v}_1 + \dots + a_k\mathbf{v}_k$ và $\mathbf{y} = b_1\mathbf{v}_1 + \dots + b_k\mathbf{v}_k$. Theo các quy tắc của @prop:vector-arithmetic,
 $$ \mathbf{x} + \mathbf{y} = (a_1 + b_1)\mathbf{v}_1 + \dots + (a_k + b_k)\mathbf{v}_k , $$
 đây là một tổ hợp tuyến tính, nên nó thuộc $S$. Với phần 3, cũng các quy tắc đó cho $c\mathbf{x} = (c a_1)\mathbf{v}_1 + \dots + (c a_k)\mathbf{v}_k$, và vectơ này thuộc $S$.
+:::
+
+::: lean prop:span-closed
 :::
 
 @ex:three-vectors cho thấy trường hợp đầu tiên của một câu hỏi sẽ trở lại ở nhiều chương. Vectơ $\mathbf{w}_3$ là một tổ hợp của $\mathbf{w}_1$ và $\mathbf{w}_2$, nên nó không thêm hướng mới nào; $\mathbf{e}_3$ thì không phải, nên nó thêm một hướng. Chương 5 đặt tên cho tính chất này là [[linear-independence>|độc lập tuyến tính]] và phát biểu nó một cách chính xác. Chương 2 đưa ra một phương pháp quyết định một vectơ có thuộc bao tuyến tính của một danh sách vectơ bất kỳ hay không. Đó chính là phép khử mà ta đã làm bằng tay cho robot.

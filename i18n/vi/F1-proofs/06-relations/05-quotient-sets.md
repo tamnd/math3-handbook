@@ -1,7 +1,7 @@
 ---
 title: Tập thương và hàm xác định tốt
 source: content/F1-proofs/06-relations/05-quotient-sets.md
-source_hash: "c07f1dd4"
+source_hash: "a4f09251"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một quan hệ tương đương cắt một tập thành các lớp. Bước ti
 Cho $\sim$ là một quan hệ tương đương trên một tập $A$. **Tập thương** của $A$ theo $\sim$ là tập các lớp tương đương,
 $$ A/{\sim} = \{[a] : a \in A\} . $$
 Ánh xạ thương là hàm $q \colon A \to A/{\sim}$ cho bởi $q(a) = [a]$.
+:::
+
+::: lean def:quotient-set
 :::
 
 Các phần tử của $A/{\sim}$ là những tập hợp, tức là các lớp, nhưng ta xem mỗi lớp là một đối tượng. Ánh xạ thương là toàn ánh, vì mỗi lớp $[a]$ là giá trị $q(a)$. Hai phần tử có cùng giá trị đúng khi chúng tương đương với nhau, theo @prop:class-equal-or-disjoint.
@@ -69,6 +72,9 @@ Giả sử bạn đã biết các số tự nhiên $\mathbb{N} = \{0, 1, 2, \dot
 Trên $\mathbb{N} \times \mathbb{N}$, cho $(a, b) \sim (c, d)$ nghĩa là $a + d = b + c$. Các số nguyên là các phần tử của tập thương $(\mathbb{N} \times \mathbb{N})/{\sim}$.
 :::
 
+::: lean def:int-pair
+:::
+
 Ta phải kiểm tra rằng $\sim$ là một quan hệ tương đương. Nó phản xạ, vì $a + b = b + a$, và đối xứng, vì từ $a + d = b + c$ ta có $c + b = d + a$. Với tính bắc cầu, giả sử $a + d = b + c$ và $c + f = d + e$. Cộng hai đẳng thức ta được
 $$ a + d + c + f = b + c + d + e . $$
 Bây giờ giản ước $c + d$ ở hai vế, điều được phép trong $\mathbb{N}$, và ta được $a + f = b + e$, tức là $(a, b) \sim (e, f)$. @fig:int-from-pairs vẽ các lớp: mỗi lớp là một đường chéo của lưới $\mathbb{N} \times \mathbb{N}$.
@@ -91,6 +97,9 @@ Cho $\sim$ là quan hệ của @def:int-pair.
 2. Giả sử $(a, b) \sim (a', b')$ và $(c, d) \sim (c', d')$, tức là $a + b' = b + a'$ và $c + d' = d + c'$. Cộng lại ta được $(a + c) + (b' + d') = (b + d) + (a' + c')$, và đẳng thức này nói rằng $(a + c, b + d) \sim (a' + c', b' + d')$.
 
 3. Nếu $[(m, 0)] = [(k, 0)]$, thì $m + 0 = 0 + k$, nên $m = k$. Tổng bằng $[(m + k, 0 + 0)] = [(m + k, 0)]$ theo quy tắc ở phần 2.
+:::
+
+::: lean prop:int-from-pairs
 :::
 
 Như vậy lớp $[(m, 0)]$ có thể đóng vai số tự nhiên $m$, và ta viết $-m$ cho lớp $[(0, m)]$. Phần 1 nói rằng mỗi số nguyên là $m$ hoặc $-m$ với một số tự nhiên $m$, đúng như bạn mong đợi. Chương 11 hoàn tất cách xây dựng này: nó định nghĩa phép nhân và thứ tự, chứng minh các quy tắc số học, và dựng các số hữu tỉ từ các số nguyên theo cùng một cách.

@@ -1,7 +1,7 @@
 ---
 title: Tập hữu hạn
 source: content/F4-formal-mathematics/08-sets-functions-quotients/04-sfq-finite.md
-source_hash: "24379827"
+source_hash: "fdd3e842"
 translator: agent
 reviewed_by: ""
 ---
@@ -112,6 +112,9 @@ Cho `s : Finset α` và `t : Finset β` với `t.card < s.card`, và cho `f : α
 
 ::: proof
 Nếu `f` là đơn ánh trên `s`, thì ảnh của `s` sẽ có `s.card` phần tử, tất cả đều thuộc `t`, nên `s.card ≤ t.card`. Đây là @cor:card-pigeonhole của F1. Trong Mathlib, phát biểu này là `Finset.exists_ne_map_eq_of_card_lt_of_maps_to`. ∎
+:::
+
+::: lean prop:sfq-pigeonhole
 :::
 
 Đây là một ứng dụng cho các số dư. Trong năm số tự nhiên, có hai số có cùng số dư modulo 4, vì chỉ có bốn số dư:

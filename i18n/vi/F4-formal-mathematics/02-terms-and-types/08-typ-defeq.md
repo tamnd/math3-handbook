@@ -1,7 +1,7 @@
 ---
 title: Đẳng thức định nghĩa
 source: content/F4-formal-mathematics/02-terms-and-types/08-typ-defeq.md
-source_hash: "85ce4067"
+source_hash: "8603f52d"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,6 +69,9 @@ theorem F4.zero_add' (n : ℕ) : 0 + n = n := by
   | zero => rfl
   | succ k ih => rw [Nat.add_succ, ih]
 ```
+:::
+
+::: lean prop:typ-zero-add
 :::
 
 Trong bước của chứng minh bằng hạng thức, `congrArg (· + 1) ih` có kiểu `0 + k + 1 = k + 1`, còn đích là `0 + (k + 1) = k + 1`. Hai kiểu khác nhau, nhưng chúng bằng nhau theo định nghĩa, nên nhân kiểm tra chấp nhận hạng thức. Phần lớn công việc của một trợ lý chứng minh dành cho những phép kiểm tra như vậy.

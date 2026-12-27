@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/F9-forcing/01-models-absoluteness/solutions.md
-source_hash: "5d44cb82"
+source_hash: "a5216367"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ Một tập như vậy không thể hữu hạn và khác rỗng. Cho $a$ là m�
 
 ::: solution exr:absm-onto
 Công thức “$f$ là một hàm” là $\Delta_0$ theo @prop:absm-basic-notions. Nói chung, một tọa độ của một cặp trong $f$ cần ba lần chặn. Phần còn lại của công thức nói rằng mỗi cặp trong $f$ đi từ $a$ đến $b$, rằng mỗi $x \in a$ có một giá trị, và rằng mỗi $y \in b$ là một giá trị:
-$$ \forall p \in f\ \exists x \in a\ \exists y \in b\ (p = (x, y)) \ \wedge\ \forall x \in a\ \exists p \in f\ \exists y \in b\ (p = (x, y)) \ \wedge\ \forall y \in b\ \exists p \in f\ \exists x \in a\ (p = (x, y)) . $$
+$$ \begin{aligned} &\forall p \in f\ \exists x \in a\ \exists y \in b\ (p = (x, y)) \\ &\wedge\ \forall x \in a\ \exists p \in f\ \exists y \in b\ (p = (x, y)) \\ &\wedge\ \forall y \in b\ \exists p \in f\ \exists x \in a\ (p = (x, y)) . \end{aligned} $$
 Ở đây các cận là $a$ và $b$, vì cả ba tập đều đã cho.
 
 Với ví dụ, đặt $a = b = 1$ và $f = \{(0, 0)\}$, một hàm ánh xạ $1$ lên $1$. Đặt $M' = \{0, 1, f\}$. Phần tử duy nhất của $f$ là cặp $(0, 0) = \{1\}$, và nó không thuộc $M'$. Vậy nhìn từ bên trong $M'$, tập $f$ là rỗng. Với $y = 0 \in b$, không có $p \in f$ nào trong $M'$, và phần cuối sai.

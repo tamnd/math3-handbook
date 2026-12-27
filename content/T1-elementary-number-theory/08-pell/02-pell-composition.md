@@ -12,6 +12,9 @@ $$
 So if $(x, y)$ solves $x^2 - d y^2 = k$ and $(u, v)$ solves $u^2 - d v^2 = k'$, then $(xu + dyv, xv + yu)$ solves the equation with right side $kk'$.
 :::
 
+::: lean prop:pell-composition
+:::
+
 For $d = -1$ this is the identity for sums of two squares of @prop:sqs-brahmagupta. Composing the solution $(3, 2)$ of $x^2 - 2y^2 = 1$ with itself gives $(9 + 8, 6 + 6) = (17, 12)$, and composing again gives $(99, 70)$. So one solution gives infinitely many.
 
 ## Numbers of the form $x + y\sqrt d$

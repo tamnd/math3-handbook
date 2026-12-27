@@ -1,7 +1,7 @@
 ---
 title: Bình phương modulo một số nguyên tố
 source: content/T1-elementary-number-theory/03-quadratic-residues/01-qres-squares.md
-source_hash: "868c94c6"
+source_hash: "d4647fc1"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trong suốt chương này, $p$ là một số nguyên tố lẻ. Số nguyên t
 
 ::: definition def:qres-residue (Thặng dư bậc hai)
 Cho $p$ là một số nguyên tố lẻ và $a$ là một số nguyên với $p \nmid a$. Khi đó $a$ là một **thặng dư bậc hai** modulo $p$ nếu phương trình đồng dư $x^2 \equiv a \pmod p$ có nghiệm, và là một **phi thặng dư bậc hai** modulo $p$ nếu nó vô nghiệm.
+:::
+
+::: lean def:qres-residue
 :::
 
 Các bội của $p$ không là thặng dư cũng không là phi thặng dư. Việc $a$ có là thặng dư hay không chỉ phụ thuộc vào lớp của nó modulo $p$, nên ta liệt kê các lớp $1, \dots, p - 1$. Modulo 13, các thặng dư là 1, 3, 4, 9, 10, 12, như trong @fig:qres-opening. Modulo 17, bình phương của $1, \dots, 8$ là $1, 4, 9, 16, 8, 2, 15, 13$, nên các thặng dư là

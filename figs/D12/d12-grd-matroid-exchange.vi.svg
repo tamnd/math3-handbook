@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.74pt" height="115.26pt" viewBox="0 0 337.74 115.26">
 <!-- figure d12-grd-matroid-exchange from figs/D12/d12-grd-matroid-exchange.py, function exchange; fig:grd-matroid-exchange -->
-<metadata id="m3-figure">{"name": "d12-grd-matroid-exchange", "source": "figs/D12/d12-grd-matroid-exchange.py", "function": "exchange", "labels": ["fig:grd-matroid-exchange"], "sha256": "42026c54f3962f55c2c98c1b1773da1c8613914a53992848a864185303ce3978", "alt": "Three panels on the same six vertices. The first shows the forest I with the edges 0-1 and 1-4. The second shows the forest J with the edges 0-3, 1-4, 1-2 and 4-5. The third shows I with the edge 1-2 of J added; it joins two trees of I, so it is still a forest."}</metadata>
+<metadata id="m3-figure">{"name": "d12-grd-matroid-exchange", "source": "figs/D12/d12-grd-matroid-exchange.py", "function": "exchange", "labels": ["fig:grd-matroid-exchange"], "sha256": "871c6fbab2362358b4e6c40833cfc0254c7fce51cc4aff912d8bf077cf723c40", "alt": "Three panels on the same six vertices. The first shows the forest I with the edges 0-1 and 1-4. The second shows the forest J with the edges 0-4, drawn dashed, 1-2, 3-4 and 4-5. The third shows I with the edge 1-2 of J added; it joins two trees of I, so it is still a forest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

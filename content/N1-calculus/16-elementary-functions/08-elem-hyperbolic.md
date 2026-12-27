@@ -9,9 +9,15 @@ The **hyperbolic sine** is the function $\sinh : \mathbb{R} \to \mathbb{R}$ with
 $$ \sinh x = \frac{e^x - e^{-x}}{2} = \sum_{k=0}^\infty \frac{x^{2k+1}}{(2k+1)!} = x + \frac{x^3}{6} + \frac{x^5}{120} + \cdots . $$ {#eq:elem-sinh}
 :::
 
+::: lean def:sinh
+:::
+
 ::: definition def:cosh (Hyperbolic cosine)
 The **hyperbolic cosine** is the function $\cosh : \mathbb{R} \to \mathbb{R}$ with
 $$ \cosh x = \frac{e^x + e^{-x}}{2} = \sum_{k=0}^\infty \frac{x^{2k}}{(2k)!} = 1 + \frac{x^2}{2} + \frac{x^4}{24} + \cdots . $$ {#eq:elem-cosh}
+:::
+
+::: lean def:cosh
 :::
 
 The series follow from @eq:elem-exp-series: in $e^x + e^{-x}$ the odd powers cancel and the even powers double, and in $e^x - e^{-x}$ it is the other way. So $\cosh$ is even and $\sinh$ is odd, $\cosh 0 = 1$ and $\sinh 0 = 0$. Also $\cosh x + \sinh x = e^x$.

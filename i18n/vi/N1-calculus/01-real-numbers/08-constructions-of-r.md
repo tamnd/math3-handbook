@@ -1,7 +1,7 @@
 ---
 title: Hai cách dựng các số thực
 source: content/N1-calculus/01-real-numbers/08-constructions-of-r.md
-source_hash: "649e3e94"
+source_hash: "6d763585"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Một **lát cắt Dedekind** là một tập con $\alpha$ của $\mathbb{Q}$ sa
 1. $\alpha$ khác rỗng và $\alpha \neq \mathbb{Q}$;
 2. nếu $p \in \alpha$ và $q < p$ là số hữu tỉ thì $q \in \alpha$;
 3. $\alpha$ không có phần tử lớn nhất.
+:::
+
+::: lean def:reals-dedekind-cut
 :::
 
 Một lát cắt là một tia các số hữu tỉ đi xuống tới $-\infty$, mở ở phía trên. Mỗi số hữu tỉ $r$ cho lát cắt $r^* = \{ q \in \mathbb{Q} : q < r \}$. Tập

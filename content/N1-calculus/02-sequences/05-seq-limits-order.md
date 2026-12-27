@@ -35,6 +35,9 @@ $$ L - \varepsilon < a_n \le b_n \le c_n < L + \varepsilon , $$
 so $\lvert b_n - L \rvert < \varepsilon$.
 :::
 
+::: lean thm:squeeze
+:::
+
 Note that the theorem proves that $(b_n)$ converges. @prop:limit-preserves-le by itself would need that as a hypothesis. @fig:seq-squeeze shows the theorem at work for $(\sin n)/n$.
 
 ::: figure fig:seq-squeeze {fig=n1-squeeze width=1}

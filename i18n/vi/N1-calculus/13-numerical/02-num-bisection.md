@@ -1,7 +1,7 @@
 ---
 title: Phương pháp chia đôi và tốc độ hội tụ
 source: content/N1-calculus/13-numerical/02-num-bisection.md
-source_hash: "7ae86fd7"
+source_hash: "37549304"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Cận $B_n = (b - a)/2^{n+1}$ thỏa mãn $B_{n+1} = B_n/2$. Một cận co lạ
 Cho $x_n \to p$ và $e_n = x_n - p$. Dãy có **bậc hội tụ** $q \ge 1$ nếu có một hằng số $C > 0$ và một chỉ số $N$ với
 $$ \lvert e_{n+1} \rvert \le C \lvert e_n \rvert^q \qquad \text{với mọi } n \ge N , $$ {#eq:num-order}
 trong đó với $q = 1$ ta đòi hỏi $C < 1$. Bậc 1 là **hội tụ tuyến tính** với tỉ số $C$, và bậc 2 là **hội tụ bậc hai**.
+:::
+
+::: lean def:order-of-convergence
 :::
 
 ::: example ex:num-orders (Các bậc hội tụ)
@@ -53,6 +56,9 @@ $$ \lvert m_n - p \rvert \le \frac{b - a}{2^{n+1}} + \frac{\eta}{\mu} . $$ {#eq:
 2. @thm:intermediate-value cho một nghiệm $p$. Với $x < y$ trong $[a, b]$, định lý giá trị trung bình (@thm:mean-value) cho một điểm $\xi$ nằm giữa chúng với $\lvert f(y) - f(x) \rvert = \lvert f'(\xi) \rvert (y - x) \ge \mu (y - x)$. Vậy $f$ là đơn ánh, và $p$ là nghiệm duy nhất của nó. Với điểm $c$ của phần 1,
 $$ \mu \lvert c - p \rvert \le \lvert f(c) - f(p) \rvert = \lvert f(c) \rvert \le \eta , $$
 nên $\lvert c - p \rvert \le \eta/\mu$. Vì $c$ và $m_n$ nằm trong $[a_n, b_n]$, $\lvert m_n - c \rvert \le (b - a)/2^{n+1}$, và bất đẳng thức tam giác cho cận cần tìm.
+:::
+
+::: lean prop:num-bisection-rounding
 :::
 
 Vậy phương pháp chia đôi có làm tròn tìm được nghiệm với sai số $\eta/\mu$, và không tốt hơn. Với $f(x) = x^3 - x - 1$ trên $[1, 2]$, ta có $f'(x) = 3x^2 - 1 \ge 2$, nên $\mu = 2$. Đếm các lần làm tròn trong bốn phép toán của `x*x*x - x - 1` cho cận $\eta = 30u < 4 \cdot 10^{-15}$, với đơn vị làm tròn $u = 2^{-53}$ của @prop:num-rounding; một phép thử tại nhiều điểm của $[1, 2]$ tìm thấy các sai số lên tới khoảng $11.5u$. Vậy các trung điểm tiến tới cách $p$ không quá $2 \cdot 10^{-15}$, và các bước tiếp theo không cải thiện cận này. Mọi phương pháp chỉ thấy các giá trị tính được của $f$ đều có cùng giới hạn này.

@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-eums-periodic.py in Vietnamese.
+alt:
+  n23-eums-periodic: "Ba hình trên đoạn từ -1 đến 3. Hình thứ nhất có dạng răng cưa: trên mỗi khoảng đơn vị, một đoạn thẳng đi lên từ -1/2 đến 1/2, và các chấm ở các đầu dưới đánh dấu các giá trị tại các số nguyên. Hình thứ hai là một dãy các cung parabol gặp nhau tại các điểm góc ở độ cao 1/6. Hình thứ ba là một sóng trơn bằng 0 tại các số nguyên và tại điểm chính giữa hai số nguyên liên tiếp."

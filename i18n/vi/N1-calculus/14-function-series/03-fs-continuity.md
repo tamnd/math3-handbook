@@ -1,7 +1,7 @@
 ---
 title: Giới hạn đều của các hàm liên tục
 source: content/N1-calculus/14-function-series/03-fs-continuity.md
-source_hash: "f411c611"
+source_hash: "838d178b"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Nếu các hàm liên tục $f_n$ trên $D$ hội tụ điểm về một hàm k
 Nếu sự hội tụ là đều, giới hạn sẽ liên tục theo @thm:uniform-limit-continuous.
 :::
 
+::: lean cor:fs-jump-not-uniform
+:::
+
 Chẳng hạn, $f_n(x) = 1/(1 + nx^2)$ trên $[-1, 1]$ dần tới 1 tại 0 và dần tới 0 tại các điểm khác, nên sự hội tụ không đều. Mệnh đề đảo của hệ quả này sai. Các bướu $h_n$ của @ex:fs-uniform liên tục, có giới hạn liên tục là 0, nhưng sự hội tụ không đều.
 
 Thêm một điều kiện thì mệnh đề đảo đúng trên một khoảng đóng bị chặn: dãy phải đơn điệu tại mỗi điểm. Ví dụ, ta định nghĩa các đa thức
@@ -50,6 +53,9 @@ Cho $f_n$ và $f$ liên tục trên $[a, b]$, với $f_n(x) \le f_{n+1}(x)$ vớ
 Đặt $g_n = f - f_n$. Mỗi $g_n$ liên tục, $g_n \ge g_{n+1}$, và $g_n(x) \to 0$ tại mỗi $x$. Ngoài ra $g_n \ge 0$: với $m \ge n$ ta có $f_n(x) \le f_m(x)$, và @prop:limit-preserves-le với $m \to \infty$ cho $f_n(x) \le f(x)$. Theo @thm:extreme-value, mỗi $g_n$ có giá trị lớn nhất $M_n = \lVert g_n \rVert$ tại một điểm $x_n \in [a, b]$ nào đó. Dãy $(M_n)$ giảm, vì $g_{n+1} \le g_n$, và bị chặn dưới bởi 0. Giả sử $M_n \not\to 0$. Khi đó có một $\varepsilon > 0$ với $M_n \ge \varepsilon$ với mọi $n$. Theo @thm:bolzano-weierstrass, có một dãy con $(x_{n_k})$ hội tụ về một điểm $c$ nào đó, và $c \in [a, b]$ theo @prop:limit-preserves-le. Cố định $m$. Với mọi $k$ thỏa $n_k \ge m$,
 $$ g_m(x_{n_k}) \ge g_{n_k}(x_{n_k}) = M_{n_k} \ge \varepsilon . $$
 Cho $k \to \infty$. Vì $g_m$ liên tục, $g_m(x_{n_k}) \to g_m(c)$ theo @cor:cont-sequential, nên $g_m(c) \ge \varepsilon$. Điều này đúng với mọi $m$, mâu thuẫn với $g_m(c) \to 0$. Do đó $M_n \to 0$, và sự hội tụ là đều theo @prop:fs-uniform-norm. Với một dãy giảm, ta áp dụng điều trên cho $-f_n$.
+:::
+
+::: lean prop:fs-dini
 :::
 
 Vậy $p_n \to \sqrt x$ đều trên $[0, 1]$. Điều này có một hệ quả dùng về sau. Với $t \in [-1, 1]$ ta có $t^2 \in [0, 1]$, nên các đa thức $q_n(t) = p_n(t^2)$ thỏa $\lVert q_n - |t| \rVert_{[-1, 1]} = \lVert p_n - \sqrt x \rVert_{[0, 1]} \to 0$. Hàm $|t|$, có một điểm góc, là giới hạn đều của các đa thức. @sec:fs-approximation chứng minh điều này cho mọi hàm liên tục.

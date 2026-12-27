@@ -55,10 +55,10 @@ assert all(CODE.count(v) == DEG[v] - 1 for v in POS)
 assert sorted(decode(CODE, sorted(POS))) == sorted(key(e) for e in EDGES)
 assert len(FRAMES) == 7
 
-ALT = ("Seven small drawings of a tree with the vertices 1 to 8, in a row of four and a row of three. In each drawing "
-       "the smallest leaf is hollow and its edge is coloured, and the leaves removed earlier are gone. Under the "
-       "drawings the code grows: empty, then 6, then 6, 4, and so on up to 6, 4, 6, 8, 4, 8. The last drawing is "
-       "the single edge from 7 to 8.")
+ALT = ("Seven small drawings of a tree with the vertices 1 to 8, in a row of four and a row of three. In each "
+       "drawing but the last, the smallest leaf is hollow and its edge is coloured, and the leaves removed earlier "
+       "are gone. Under the drawings the code grows: empty, then 6, then 6, 4, and so on up to 6, 4, 6, 8, 4, 8. The "
+       "last drawing is the single edge from 7 to 8.")
 
 
 @figure("d1-pruefer", size=(WIDE, 2.4), alt=ALT)

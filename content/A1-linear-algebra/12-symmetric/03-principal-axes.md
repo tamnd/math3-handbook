@@ -12,6 +12,9 @@ $$ q(\mathbf{x}) = \mathbf{x}^{\mathsf T}A\mathbf{x} = \sum_{i=1}^n \sum_{j=1}^n
 with a symmetric $n \times n$ matrix $A$, the matrix of the form.
 :::
 
+::: lean def:quadratic-form
+:::
+
 Every polynomial in $x_1, \dots, x_n$ with only terms of degree 2 is a quadratic form in exactly one way. The coefficient of $x_i^2$ goes to $a_{ii}$, and the coefficient of $x_ix_j$ for $i \neq j$ is split equally between $a_{ij}$ and $a_{ji}$. A matrix that is not symmetric also gives a quadratic form, but $\mathbf{x}^{\mathsf T}B\mathbf{x} = \mathbf{x}^{\mathsf T}\tfrac12(B + B^{\mathsf T})\mathbf{x}$, so only the symmetric part of $B$ counts. That is why the definition asks for a symmetric matrix.
 
 In physics, $\tfrac12\mathbf{x}^{\mathsf T}A\mathbf{x}$ is often an energy, for example the energy stored in springs when the masses move by $\mathbf{x}$. In this book we call $\mathbf{x}^{\mathsf T}A\mathbf{x}$ the [energy]{.idx} of $\mathbf{x}$ even outside physics. @fig:quadratic-surfaces draws the graph of three quadratic forms in the plane, and @fig:level-sets draws the curves where they take a fixed value.

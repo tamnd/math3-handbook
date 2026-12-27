@@ -1,0 +1,11 @@
+key: secg2010
+type: report
+authors: [Certicom Research]
+title: "SEC 2: Recommended Elliptic Curve Domain Parameters, Version 2.0"
+series: Standards for Efficient Cryptography
+publisher: Certicom Corp.
+year: 2010
+url: https://www.secg.org/sec2-v2.pdf
+accessed: 2026-12-25
+open: true
+note: Section 2.4.1 gives the parameters of secp256k1, the curve y^2 = x^3 + 7 over the field of 2^256 - 2^32 - 977 elements. Table 1 lists it at strength 128 next to RSA moduli of 3072 bits.

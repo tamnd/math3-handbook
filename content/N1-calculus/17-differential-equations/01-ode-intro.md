@@ -21,6 +21,9 @@ $$ y' = f(x, y), \qquad y(x_0) = y_0 $$ {#eq:ode-ivp}
 asks for a solution $y$ of $y' = f(x, y)$ on an interval $I$ that contains $x_0$, with $y(x_0) = y_0$. The condition $y(x_0) = y_0$ is the initial condition.
 :::
 
+::: lean def:solution-ivp
+:::
+
 ::: example ex:ode-antiderivative (An equation without y on the right)
 Let $g$ be continuous on an interval $I$ and $x_0 \in I$. The problem $y' = g(x)$, $y(x_0) = y_0$ has the solution $y(x) = y_0 + \int_{x_0}^x g(t)\,dt$ on $I$, by @thm:ftc-first. It has no other solution on $I$: if $z$ is a second one, then $(y - z)' = 0$, so $y - z$ is constant by @prop:zero-derivative-constant, and the constant is $y(x_0) - z(x_0) = 0$. So a differential equation is a wider form of an integral, and its theory must contain the theory of the integral.
 :::

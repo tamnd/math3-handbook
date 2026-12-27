@@ -26,10 +26,10 @@ T1, T2 = cbc([0x41]), cbc([0x42])
 FORGED = [0x41, 0x42 ^ T1]
 assert (T1, T2, FORGED[1]) == (0xAA, 0xB5, 0xE8) and cbc(FORGED) == T2
 
-ALT = ("Top row: two queries. The block 41 goes into a box E and gives the tag aa; the block 42 goes into another box E "
-       "and gives the tag b5. Bottom row: the forged message. The block 41 goes into E and gives aa; at a circle with a "
-       "plus sign the second block e8 is added, which gives 42; a second box E, coloured, gives b5, the tag of the "
-       "second query.")
+ALT = ("Top row: two queries. The block 41 goes into a box E_k and gives the tag aa; the block 42 goes into another "
+       "box E_k and gives the tag b5. Bottom row: the forged message. The block 41 goes into E_k and gives aa; at a "
+       "circle with a plus sign the second block e8 is added, which gives 42; a second box E_k, coloured, gives b5, "
+       "the tag of the second query.")
 
 W, HT = 0.8, 0.55
 X1, XO, X2 = 1.4, 2.8, 4.2

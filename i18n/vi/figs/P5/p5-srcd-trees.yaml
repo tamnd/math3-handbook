@@ -1,0 +1,5 @@
+# The labels of figs/P5/p5-srcd-trees.py in Vietnamese.
+'(a)~code A': '(a)~mã A'
+'(b)~code B': '(b)~mã B'
+alt:
+  p5-srcd-trees: "Hai cây mọc xuống phía dưới. Một cạnh đi sang trái có chữ số 0 và một cạnh đi sang phải có chữ số 1. Các lá là các vòng tròn với các chữ cái từ a đến e, và dưới mỗi lá là xác suất của nó: 0.4, 0.2, 0.2, 0.1 hoặc 0.1. Cây bên trái: a, b và c ở dưới gốc hai cạnh, d và e ở dưới gốc ba cạnh. Cây bên phải: a ở dưới gốc một cạnh, b hai cạnh, c ba cạnh, còn d và e bốn cạnh."

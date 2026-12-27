@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.16pt" height="172.41pt" viewBox="0 0 316.16 172.41">
 <!-- figure d7-rmvl-tester from figs/D7/d7-rmvl-tester.py, function tester; fig:rmvl-tester -->
-<metadata id="m3-figure">{"name": "d7-rmvl-tester", "source": "figs/D7/d7-rmvl-tester.py", "function": "tester", "labels": ["fig:rmvl-tester"], "sha256": "cf7595ea038dfbec26cea1cb0b3e3a1b19a8f470ba9128aa620093095bc82d7f", "alt": "A plot of probability against the number q of vertices from 3 to 30. Filled points rise fast from 0.12 at q = 3 and cross the dashed line at two thirds at q = 11. Open points at the multiples of 3 rise slowly and cross the line at q = 27."}</metadata>
+<metadata id="m3-figure">{"name": "d7-rmvl-tester", "source": "figs/D7/d7-rmvl-tester.py", "function": "tester", "labels": ["fig:rmvl-tester"], "sha256": "f3387689d4fc2cb774114698f3cf9dffa13146d38bf14babcbc22b3b80fe8209", "alt": "A plot of probability against the number q of vertices from 3 to 30. Filled points rise fast from 0.12 at q = 3 and cross the dashed line at two thirds at q = 11. Open points at the multiples of 3 from 6 on rise slowly and cross the line at q = 27."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

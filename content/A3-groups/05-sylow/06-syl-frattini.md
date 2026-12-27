@@ -13,6 +13,9 @@ $$ G = H \, N_G(P) = \{ hx : h \in H, \ x \in N_G(P) \} . $$ {#eq:syl-frattini}
 Let $g \in G$. Since $H$ is normal, $gPg^{-1} \subseteq gHg^{-1} = H$. It has the same order as $P$, so it is a Sylow $p$-subgroup of $H$. By @thm:syl-second, applied in the group $H$, there is $h \in H$ with $gPg^{-1} = hPh^{-1}$. Then $(h^{-1}g) P (h^{-1}g)^{-1} = P$, so $x = h^{-1}g$ lies in $N_G(P)$, and $g = hx$.
 :::
 
+::: lean prop:syl-frattini
+:::
+
 ::: example ex:syl-frattini-s4 (The Frattini argument in S4)
 Let $G = S_4$ and $H = A_4$, which is normal of index 2. Take $P = \langle (1\ 2\ 3) \rangle$, a Sylow 3-subgroup of $A_4$. Its normalizer in $S_4$ is the copy of $S_3$ of the permutations that fix 4, since a permutation that normalizes $P$ must keep the set $\{1, 2, 3\}$ of the points that $P$ moves. The intersection $A_4 \cap S_3$ is $P$ itself, of order 3. By the product formula (@prop:cos-product-formula),
 $$ |A_4 \, S_3| = \frac{12 \cdot 6}{3} = 24 = |S_4| , $$
@@ -31,6 +34,9 @@ Let $P$ be a Sylow $p$-subgroup of a finite group $G$, and let $N = N_G(P)$. The
 
 ::: proof
 Let $M = N_G(N)$. Then $N$ is normal in $M$, and $P$ is a Sylow $p$-subgroup of $N$, since $P \subseteq N$ and $|N|$ divides $|G|$. By @prop:syl-frattini, applied to the group $M$ and its normal subgroup $N$, we get $M = N \, N_M(P)$. But $N_M(P) \subseteq N_G(P) = N$. So $M = N N \subseteq N$, and since $N \subseteq M$ always, $M = N$.
+:::
+
+::: lean prop:syl-normalizer-self
 :::
 
 So the normalizer of a Sylow subgroup is its own normalizer. In $S_4$ the normalizer of a Sylow 2-subgroup is the subgroup itself, a copy of $D_4$, and the normalizer of $\langle (1\ 2\ 3) \rangle$ is $S_3$, whose normalizer is $S_3$ again. @exr:syl-normalizer-overgroup carries the statement further, to every subgroup that contains $N_G(P)$.

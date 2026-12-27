@@ -1,7 +1,7 @@
 ---
 title: Khi nào -1 và 2 là số chính phương?
 source: content/T1-elementary-number-theory/03-quadratic-residues/03-qres-minus-one-two.md
-source_hash: "0a2c13ff"
+source_hash: "ab76d75d"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Có vô hạn số nguyên tố $p \equiv 1 \pmod 4$.
 Cho $p_1, \dots, p_r$ là một danh sách hữu hạn bất kỳ các số nguyên tố $\equiv 1 \pmod 4$, và đặt $N = (2 p_1 \cdots p_r)^2 + 1$. Khi đó $N > 1$ lẻ, nên nó có một ước nguyên tố lẻ $q$. Vì $(2 p_1 \cdots p_r)^2 \equiv -1 \pmod q$, $-1$ là một thặng dư modulo $q$, và do đó $q \equiv 1 \pmod 4$. Nếu $q$ là một trong các $p_i$, thì nó chia hết $N - (2 p_1 \cdots p_r)^2 = 1$. Vậy $q$ là một số nguyên tố mới $\equiv 1 \pmod 4$, và không danh sách hữu hạn nào chứa tất cả chúng.
 :::
 
+::: lean prop:qres-primes-4k1
+:::
+
 Với các số nguyên tố $\equiv 3 \pmod 4$, một lập luận đơn giản hơn dùng được, với số $4 p_1 \cdots p_r - 1$: nó $\equiv 3 \pmod 4$, nên một trong các ước nguyên tố của nó $\equiv 3 \pmod 4$. Với $1 \pmod 4$, cách này không dùng được, vì một tích các số nguyên tố $\equiv 3 \pmod 4$ có thể $\equiv 1$, và ta cần thặng dư $-1$.
 
 ## Bổ đề Gauss
@@ -47,6 +50,9 @@ $$
 a^h \cdot h! \equiv (-1)^{\mu} \cdot h! \pmod p.
 $$
 Giản ước phần tử khả nghịch $h!$ để được $a^h \equiv (-1)^{\mu}$, và áp dụng tiêu chuẩn Euler.
+:::
+
+::: lean thm:qres-gauss-lemma
 :::
 
 Chứng minh dùng cùng ý tưởng với định lý Fermat, ở đó các bội $a, 2a, \dots, (p - 1)a$ là các phần tử khả nghịch theo một thứ tự khác. Ở đây chỉ dùng một nửa số bội, và giữ lại các dấu. @fig:qres-gauss-lemma minh họa $p = 13$ và $a = 5$: ba trong sáu số dư nằm trên $13/2$, nên $\left(\frac{5}{13}\right) = -1$.
@@ -76,6 +82,9 @@ Công thức thứ nhất đã được chứng minh ở trên. Với công th�
 4. $r = 7$: $\mu = (4m + 3) - (2m + 1)$, chẵn.
 
 Vậy $\left(\frac{2}{p}\right) = 1$ khi và chỉ khi $p \equiv \pm 1 \pmod 8$. Số mũ $(p^2 - 1)/8$ có cùng tính chẵn lẻ: nó là $8m^2 \pm 2m$ với $p = 8m \pm 1$, là số chẵn, và $8m^2 \pm 6m + 1$ với $p = 8m \pm 3$, là số lẻ.
+:::
+
+::: lean thm:qres-supplements
 :::
 
 Nhân hai luật với nhau cho $\left(\frac{-2}{p}\right) = 1$ khi và chỉ khi $p \equiv 1$ hoặc $3 \pmod 8$. @fig:qres-two tập hợp ba ký hiệu. Chẳng hạn, 2 là số chính phương modulo 7, 17, 23 và 31: $3^2 \equiv 2 \pmod 7$ và $6^2 = 36 \equiv 2 \pmod{17}$.

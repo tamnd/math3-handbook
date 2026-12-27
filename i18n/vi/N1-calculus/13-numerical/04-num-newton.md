@@ -1,7 +1,7 @@
 ---
 title: Phương pháp Newton
 source: content/N1-calculus/13-numerical/04-num-newton.md
-source_hash: "943d99be"
+source_hash: "a87909df"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ và tiếp tuyến cắt trục hoành tại một điểm khi $f'(x_n) \ne 0$. 
 Cho $f$ khả vi trên một khoảng. **Phương pháp Newton** cho $f(x) = 0$ xuất phát từ một điểm $x_0$ và đặt
 $$ x_{n+1} = x_n - \frac{f(x_n)}{f'(x_n)} , \qquad n = 0, 1, 2, \ldots $$ {#eq:num-newton}
 chừng nào $f'(x_n) \ne 0$. Đó là phép lặp điểm bất động của $N(x) = x - f(x)/f'(x)$.
+:::
+
+::: lean def:newton-iteration
 :::
 
 ::: figure fig:num-newton-tangents {fig=n1-newton-tangents width=1.0}
@@ -71,6 +74,9 @@ Cho $f$ khả vi hai lần trên $[a, b]$ với $f' > 0$ và $f'' \ge 0$ ở đ�
 Cho $x_n \in [p, b]$. Khi đó $f(x_n) \ge f(p) = 0$ và $f'(x_n) > 0$, nên $x_{n+1} \le x_n$. Theo @thm:taylor-lagrange, có một điểm $\xi$ nằm giữa $p$ và $x_n$ với $0 = f(p) = f(x_n) + f'(x_n)(p - x_n) + f''(\xi)(p - x_n)^2/2 \ge f(x_n) + f'(x_n)(p - x_n)$. Chia cho $f'(x_n)$ để được $p - x_n + f(x_n)/f'(x_n) \le 0$, tức là $x_{n+1} \ge p$. Vậy các bước lặp giảm và ở lại trong $[p, b]$. Theo @thm:monotone-convergence, chúng có một giới hạn $q \in [p, b]$. Vì $f$ và $f'$ liên tục, @cor:cont-sequential áp dụng cho $x_{n+1} = x_n - f(x_n)/f'(x_n)$ cho $q = q - f(q)/f'(q)$, tức là $f(q) = 0$. Vì $f$ tăng ngặt, $q = p$.
 :::
 
+::: lean prop:num-newton-convex
+:::
+
 Với $x^3 - x - 1$ trên $[1, 2]$, ta có $f'(x) \ge 2$ và $f''(x) = 6x > 0$, nên mọi điểm xuất phát trong $[p, 2]$ đều dùng được. Mệnh đề sau cho quy tắc dừng của chương trình.
 
 ::: proposition prop:num-newton-stop (Bước cuối chặn sai số)
@@ -82,6 +88,9 @@ $$ \lvert x_n - p \rvert \le 2 \lvert x_{n+1} - x_n \rvert \qquad\text{và}\qqua
 Theo bất đẳng thức tam giác và @eq:num-newton-quadratic, $\lvert e_n \rvert \le \lvert x_{n+1} - x_n \rvert + \lvert e_{n+1} \rvert \le \lvert x_{n+1} - x_n \rvert + (K \lvert e_n \rvert) \lvert e_n \rvert \le \lvert x_{n+1} - x_n \rvert + \lvert e_n \rvert/2$. Điều này cho cận thứ nhất. Cận thứ hai suy ra từ $\lvert e_{n+1} \rvert \le K e_n^2$.
 :::
 
+::: lean prop:num-newton-stop
+:::
+
 ::: algorithm alg:newton (Phương pháp Newton)
 1. cho $f$ và $f'$, một điểm xuất phát $x$, một dung sai $\tau > 0$ và một giới hạn số bước $N$
 2. với $n = 1, 2, \ldots, N$
@@ -90,6 +99,9 @@ Theo bất đẳng thức tam giác và @eq:num-newton-quadratic, $\lvert e_n \r
 5. | đặt $x = y$
 6. | nếu $s \le \tau$ thì trả về $x$
 7. báo rằng đã đạt tới giới hạn $N$
+:::
+
+::: lean alg:newton
 :::
 
 Phiên bản Go cũng dừng khi một bước cho một giá trị không phải là một số hữu hạn.
