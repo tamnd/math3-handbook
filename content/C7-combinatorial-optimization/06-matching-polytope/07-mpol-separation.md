@@ -23,7 +23,7 @@ Let $G = (V, E)$ be a graph with capacities $u \ge 0$, let $T \subseteq V$ have 
 ::: proof
 Let $F$ be the set of the tree edges that split $T$ oddly. First, a vertex $v$ has an odd number of edges in $F$ exactly if $v \in T$. For the branches of $H$ at $v$ contain together $\lvert T \rvert$ or $\lvert T \rvert - 1$ vertices of $T$, and the second number, the odd one, occurs for $v \in T$. So the number of the branches with an odd number of vertices of $T$ is odd exactly for $v \in T$.
 
-Now let $\delta(U)$ be any cut of $G$ with $\lvert U \cap T \rvert$ odd. Add the numbers of edges in $F$ over all $v \in U$. The sum is odd, and an edge of $F$ with both ends in $U$ counts twice. So some edge $xy \in F$ has exactly one end in $U$. The set $U$ separates $x$ from $y$, and the label of $xy$ is the capacity of a smallest cut between $x$ and $y$. So the label is at most $u(\delta(U))$. The edge $xy$ itself gives a cut that splits $T$ oddly. So no such cut is smaller than the smallest label in $F$.
+Now let $\delta(U)$ be any cut of $G$ with $\lvert U \cap T \rvert$ odd. Add the numbers of edges in $F$ over all $v \in U$. The sum is odd, and an edge of $F$ with both ends in $U$ counts twice. So some edge $xy \in F$ has exactly one end in $U$. A set $U$ of this kind exists, for example $U = \{t\}$ with $t \in T$, so $F$ is not empty. The set $U$ separates $x$ from $y$, and the label of $xy$ is the capacity of a smallest cut between $x$ and $y$. So the label is at most $u(\delta(U))$. The edge $xy$ itself gives a cut that splits $T$ oddly. So no such cut is smaller than the smallest label in $F$.
 :::
 
 ::: algorithm alg:mpol-odd-cut (Smallest odd cut) {lean="none: checked by the Go tests"}
@@ -61,7 +61,7 @@ Let $y \in \mathbb{Q}^E$ be a point, and let $n$ be even. To separate $y$ from $
 
 The other two theorems have the same consequence.
 
-- For the $T$-join polyhedron test $y \ge 0$, and then use the algorithm with the set $T$.
+- For the $T$-join polyhedron with $\lvert T \rvert$ even test $y \ge 0$, and then use the algorithm with the set $T$. If $T$ is empty, the first test is enough.
 - For the matching polytope test $y \ge 0$ and the vertices, and build the point $\widehat y$ on two copies as in the proof of @thm:mpol-matching-polytope. If an odd set $W = A \cup B'$ has a cut below 1, then by the proof the odd one of $A \setminus B$ and $B \setminus A$ violates its blossom inequality.
 
 ::: pitfall pit:mpol-terminals (The right labels are not enough)
@@ -72,5 +72,5 @@ In the prism with $1/3$ on each edge, a smallest cut between any two vertices ha
 1. In the example, let $T = \{0, 5\}$. Which edges of the tree split $T$ oddly? What is the smallest such cut?
 2. Why does the theorem need $u \ge 0$?
 3. A tree has only labels of at least 1. Is $x$ then in the polytope, if the equations hold? Must a point of the polytope have a tree with labels of at least 1?
-4. How many violated odd cuts can one tree give at most?
+4. The equations of the vertices hold. Why does one tree give at most $n - 3$ violated odd cuts?
 :::

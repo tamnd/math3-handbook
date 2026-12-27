@@ -52,7 +52,7 @@ Now let $r$ be the cut of $U$. We need perfect matchings with exactly one edge i
 :::
 
 ::: example ex:mpol-k6 (Six vertices)
-For $n = 6$ the theorem gives $15 + 10 = 25$ facets. The program of @sec:mpol-computing makes the list of the 15 perfect matchings and computes the dimension of the face of each inequality. Each of the 15 edges gives a face with 12 corners and the dimension 8. Each of the 10 splits into $3 + 3$ gives a face with 9 corners and the dimension 8. @fig:mpol-k6 shows both kinds. The number of facets grows fast: for $n = 20$ it is 262314. This does not make the problem hard. Chapter 5 solves it without the list, and Section 6.7 finds a violated inequality without it.
+For $n = 6$ the theorem gives $15 + 10 = 25$ facets. The package `matchpoly` makes the list of the 15 perfect matchings and computes the dimension of the face of each inequality. Each of the 15 edges gives a face with 12 corners and the dimension 8. Each of the 10 splits into $3 + 3$ gives a face with 9 corners and the dimension 8. @fig:mpol-k6 shows both kinds. The number of facets grows fast: for $n = 20$ it is 262314. This does not make the problem hard. Chapter 5 solves it without the list, and Section 6.7 finds a violated inequality without it.
 :::
 
 ::: figure fig:mpol-k6 {fig=c7-mpol-k6 width=0.95}

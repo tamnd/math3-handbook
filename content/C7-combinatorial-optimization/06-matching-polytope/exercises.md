@@ -95,6 +95,6 @@ Mathlib has the Birkhoff-von Neumann theorem. Use it in Lean to prove: if $M$ is
 
 ## Talk about it
 
-- *Teach it.* Draw two triangles on paper and give a friend twelve half pairs. Ask why six players cannot play like this, and find the missing inequality together.
+- *Teach it.* Draw two triangles on paper and give a friend six half pairs. Ask why six players cannot play like this, and find the missing inequality together.
 - A doubly stochastic matrix is a fair plan for a week. Which wishes of the people get lost when you split it into days?
 - Project: In the timetable of a small club each pair of players meets for a given part of the season. Find out if it is a mixture of rounds, or find an odd set that forbids it.

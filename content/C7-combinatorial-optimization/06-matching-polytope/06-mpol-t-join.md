@@ -29,7 +29,7 @@ So if $x$ satisfies this system and $c \ge 0$, then some $T$-join $J$ has the co
 If a component of $G$ has the vertex set $K$ and $\lvert K \cap T \rvert$ is odd, there is no $T$-join. Then the system has no solution either, since it contains $0 = x(\delta(K)) \ge 1$. If $T$ is empty, the empty set is a $T$-join, and both sets are $\mathbb{R}^E_{\ge 0}$.
 
 ::: proof
-Let $R(G, T)$ be the set of the solutions of @eq:mpol-join-system. By @eq:mpol-join-cut it contains the $T$-join polyhedron. For the other inclusion let $R(G, T)$ be nonempty. It contains no line, so it is the sum of the hull of its corners and of a cone in $\mathbb{R}^E_{\ge 0}$ (@thm:lpsx-minkowski-weyl). So it is enough to find for each corner $x$ a mixture $p \le x$ of $T$-joins. We use induction on $\lvert V \rvert + \lvert E \rvert$. Note that $\lvert T \rvert$ is even, because $x(\delta(V)) = 0$.
+Let $R(G, T)$ be the set of the solutions of @eq:mpol-join-system. By @eq:mpol-join-cut it contains the $T$-join polyhedron. For the other inclusion let $R(G, T)$ be nonempty. It is the sum of the hull of finitely many points and of a cone in $\mathbb{R}^E_{\ge 0}$ (@thm:lpsx-minkowski-weyl). Take as few points as possible. Then each of them is a corner: a point in the middle of two other points of $R(G, T)$ could be left out, since the cone contains no line. So it is enough to find for each corner $x$ a mixture $p \le x$ of $T$-joins. We use induction on $\lvert V \rvert + \lvert E \rvert$. Note that $\lvert T \rvert$ is even, because $x(\delta(V)) = 0$.
 
 *Case 1: some $x_e = 0$.* Delete $e$, and use the induction hypothesis.
 

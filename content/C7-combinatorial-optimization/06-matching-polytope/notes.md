@@ -18,6 +18,6 @@ In Chapter 7 all blossom inequalities come from the inequalities of the vertices
 
 ## Other books
 
-[@schrijver2003] treats the bipartite case in Chapter 18, the matching polytopes in Chapters 25 and 26, edge covers in Chapter 27, and $T$-joins in Chapter 29. [@kortevygen2018] has the polytopes in Chapter 11 and the $T$-joins with the theorem of Padberg and Rao in Chapter 12. The book of Lovász and Plummer looks at matchings and linear programs in Chapters 7 to 9 [@lovaszplummer1986].
+[@schrijver2003] treats the bipartite case in Chapter 18, the matching polytopes in Chapter 25 and the algorithm in Chapter 26, edge covers in Chapter 27, and $T$-joins in Chapter 29. [@kortevygen2018] has the polytopes in Chapter 11 and the $T$-joins with the theorem of Padberg and Rao in Chapter 12. The book of Lovász and Plummer has matchings and linear programs in Chapter 7, determinants in Chapter 8, and algorithms in Chapter 9 [@lovaszplummer1986].
 
 Mathlib has the theorem of Birkhoff as `doublyStochastic_eq_convexHull_permMatrix` and the corners as `extremePoints_doublyStochastic` [@mathlib2026]. It does not have the matching polytope of a general graph, as far as we found.

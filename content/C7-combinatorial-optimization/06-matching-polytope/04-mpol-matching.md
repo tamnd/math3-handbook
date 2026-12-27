@@ -70,7 +70,7 @@ Let $P$ be the component of $t$ in the graph with the edge set $M \mathbin{\tria
 By @thm:pldy-tdi a totally dual integral system with an integer right side has only integer corners. So this proof gives @thm:mpol-matching-polytope a second time, without the two copies.
 
 ::: pitfall pit:mpol-which-system (The theorem is about one form)
-A different system for the same polytope can lack this property. For *perfect* matchings with the odd cuts of @eq:mpol-system integer costs can force halves in the dual. For the players the three edges of a triangle are all tight in an optimal dual solution, so each vertex has the number $\frac12$. Also not each optimal solution of @eq:mpol-matching-dual is an integer one: for a single edge with the weight 1, $y = (\frac12, \frac12)$ is optimal too.
+A different system for the same polytope can lack this property. For *perfect* matchings with the odd cuts of @eq:mpol-system integer costs can force halves in the dual. For the players the three edges of a triangle are all tight in each optimal dual solution, so each vertex has the number $\frac12$. Also not each optimal solution of @eq:mpol-matching-dual is an integer one: for a single edge with the weight 1, $y = (\frac12, \frac12)$ is optimal too.
 :::
 
 ## The formula of Tutte and Berge
