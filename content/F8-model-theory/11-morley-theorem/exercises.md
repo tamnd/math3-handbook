@@ -110,7 +110,7 @@ Let $T$ be uncountably categorical and not $\aleph_0$-categorical. Suppose that 
 :::
 
 ::: exercise exr:mcat-lean {level=2 lean=true}
-In Lean with Mathlib, let `b : Module.Basis ι K V` and `b' : Module.Basis ι' K V'` be bases of two vector spaces over a field `K`, and let `e : ι ≃ ι'` be a bijection of the index types. Prove that there is a linear equivalence `f : V ≃ₗ[K] V'` with `f (b i) = b' (e i)` for all `i`. Which step of the proof of @lem:mcat-dimension-decides is this?
+Work in Lean with Mathlib. Let `b : Module.Basis ι K V` and `b' : Module.Basis ι' K V'` be bases of two vector spaces over a field `K`. Let `e : ι ≃ ι'` be a bijection of the index types. Prove that there is a linear equivalence `f : V ≃ₗ[K] V'` with `f (b i) = b' (e i)` for all `i`. Which step of the proof of @lem:mcat-dimension-decides is this?
 
 *Hint.* Look for `Module.Basis.equiv`.
 :::

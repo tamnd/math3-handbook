@@ -32,7 +32,7 @@ The proof in this chapter counts formulas, and so the language had to be countab
 Let $T$ be a complete theory in a language $\mathcal{L}$, with infinite models. If $T$ is $\kappa$-categorical for some cardinal $\kappa > \lvert \mathcal{L} \rvert$, then $T$ is $\lambda$-categorical for each cardinal $\lambda > \lvert \mathcal{L} \rvert$. [@shelah1974a; @kruckman2022]
 :::
 
-For a countable language this is Morley's theorem. In general the proof cannot begin with "$T$ is ω-stable". The example of a vector space over an uncountable field $K$ shows this: over $\emptyset$ there are few types, but over one vector $v \neq 0$ there are already the $\lvert K \rvert$ types of the vectors $rv$ with $r \in K$. Yet the theory is categorical in each size above $\lvert K \rvert$.
+For a countable language this is Morley's theorem. In general the proof cannot begin with "$T$ is ω-stable". Vector spaces over an uncountable field $K$ show this. Over $\emptyset$ there are few types. But over one vector $v \neq 0$ there are already the $\lvert K \rvert$ types of the vectors $rv$ with $r \in K$. Yet the theory is categorical in each size above $\lvert K \rvert$.
 
 ## Which strongly minimal sets are there?
 

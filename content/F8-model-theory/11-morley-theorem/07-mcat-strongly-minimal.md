@@ -17,7 +17,7 @@ Suppose that there is no such $n$. Then for each $n$ there are a model $\mathfra
 
 *New symbols.* A unary predicate $P$ and a tuple $c$ of constants for $y$.
 
-*The sentences.* Let $\Sigma$ contain $T$ and the sentences that say: $P$ is the universe of an elementary substructure and contains the entries of $c$ (as in step 1 of the proof of @thm:mcat-two-cardinal); some element is not in $P$; each solution of $\varphi(x, c)$ has its entries in $P$; and $\varphi(x, c)$ has at least $k$ solutions, for each $k \in \mathbb{N}$.
+*The sentences.* Let $\Sigma$ contain $T$ and sentences for the following facts, as in step 1 of the proof of @thm:mcat-two-cardinal. The set $P$ is the universe of an elementary substructure and contains the entries of $c$. Some element is not in $P$. Each solution of $\varphi(x, c)$ has its entries in $P$. For each $k \in \mathbb{N}$ the formula $\varphi(x, c)$ has at least $k$ solutions.
 
 *A finite part.* It speaks of at least $k$ solutions only for $k \leq n$, for some $n$. The model $\mathfrak{M}_n$ is infinite, since $T$ has no finite models. So it has an elementary extension $\mathfrak{N}_n$ with a new element. The set $\varphi(\mathfrak{M}_n, a_n)$ is finite, so $\varphi(\mathfrak{N}_n, a_n)$ has the same number of elements and is the same set. Hence $\mathfrak{N}_n$ with $P = M_n$ and $c = a_n$ satisfies the finite part.
 
@@ -57,7 +57,7 @@ The sixteen elements of $(\mathbb{Z}/4)^2$ over the subgroup of the elements $b$
 :::
 
 ::: example ex:mcat-projective-plane (The line decides the plane)
-Let $K$ be an algebraically closed field. Let $\mathfrak{P}$ be the projective plane over $K$ as a structure: its elements are the points and the lines, and the relations are "is a point", "is a line" and "the point $p$ is on the line $h$". Fix a line $\ell$ and let $D$ be the set of its points.
+Let $K$ be an algebraically closed field. Let $\mathfrak{P}$ be the projective plane over $K$ as a structure. Its elements are the points and the lines. The relations are "is a point", "is a line" and "the point $p$ is on the line $h$". Fix a line $\ell$ and let $D$ be the set of its points.
 
 *$D$ is strongly minimal.* A point or a line is given by a triple in $K^3$ up to a factor. If we make the first nonzero coordinate equal to $1$, the points and the lines become definable subsets of $K^3$, and incidence is a definable relation. The points of $\ell$ become $K$ and one more point. So each set that is definable in $\mathfrak{P}$ is definable in $K$, and a definable subset of $D$ is finite or cofinite. Now fix a formula $\psi(x, y)$. By part 3 of @prop:morr-sm-tests for the field $K$ there is a $k$ such that, for each $b$, at most $k$ points of $D$ satisfy $\psi(x, b)$ or at most $k$ points satisfy $\neg \psi(x, b)$. This is a sentence with the parameter $\ell$ that is true in $\mathfrak{P}$. So it is true in each elementary extension, and $D$ is strongly minimal by the same test.
 

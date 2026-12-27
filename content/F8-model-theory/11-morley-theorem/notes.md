@@ -14,7 +14,7 @@ Mathlib has the definition of a categorical theory as `Cardinal.Categorical`. It
 
 ## Open questions
 
-Shelah's conjecture on categoricity is about abstract elementary classes, which are classes of structures with a chosen relation of substructure that need not have first-order axioms. It says that categoricity in one large size gives categoricity in all large sizes. On 24 September 2026 OpenAI published two preprints with a claimed proof in ZFC of the form "for each bound on the Löwenheim-Skolem number there is a threshold", and a claimed proof that under the continuum hypothesis one expected value of the threshold is too small [@openai2026ea]. We read only the abstracts, on 27 December 2026. The preprints are not refereed, and we continue to call the statement a conjecture.
+Shelah's conjecture on categoricity is about abstract elementary classes, which are classes of structures with a chosen relation of substructure that need not have first-order axioms. It says that categoricity in one large size gives categoricity in all large sizes. On 24 September 2026 OpenAI published two preprints on it [@openai2026ea]. The first claims a proof in ZFC, with one threshold for each bound on the Löwenheim-Skolem number. The second claims that under the continuum hypothesis one expected value of the threshold is too small. We read only the abstracts, on 27 December 2026. The preprints are not refereed, and we continue to call the statement a conjecture.
 
 Zilber's conjecture on strongly minimal sets is false in general [@hrushovski1993] and true in some settings with more structure [@hrushovskizilber1996; @castle2024]. We do not know a general description of the settings in which it holds.
 
