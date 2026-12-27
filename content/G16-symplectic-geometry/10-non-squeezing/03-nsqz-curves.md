@@ -43,7 +43,7 @@ This is @eq:nsqz-gromov-epsilon.
 The proof does not ask what $W$ looks like, or if $u$ is injective. Could $W$ be all of $S^2$? No, since then $v$ would be a closed holomorphic curve in $\mathbb{R}^{2n}$, whose area is $0$. We did not need this remark.
 
 ::: example ex:nsqz-standard-sphere (The case of an inclusion)
-Let $\varphi$ be the inclusion of $B^4(R)$ in $Z(R)$. Take for $J$ the product structure $j \oplus J_0$ on $S^2 \times T$. The sphere through the center is $S^2 \times \{0\}$, and it meets the image of the ball in the flat disc $|z_1| < R$. Its area is $\pi R^2$, and the bound for the area is an equality. The map @eq:nsqz-cap is not holomorphic, so this $J$ is not the $J$ of the proof. The example shows only that there is no room between the two numbers.
+Let $\varphi$ be the inclusion of $B^4(R)$ in $Z(R)$. Take for $J$ the product structure $j \oplus J_0$ on $S^2 \times T$. The sphere through the center is $S^2 \times \{0\}$, and it meets the image of the ball in the flat disc $|z_1| < R$. The area of this disc is $\pi R^2$, and the bound for the area is an equality. The map @eq:nsqz-cap is not holomorphic, so this $J$ is not the $J$ of the proof. The example shows only that there is no room between the two numbers.
 :::
 
 ## What the proof rests on

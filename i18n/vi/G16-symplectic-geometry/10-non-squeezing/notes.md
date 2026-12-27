@@ -12,7 +12,7 @@ Bài báo năm 1985 của Gromov chứa định lý, với chứng minh bằng c
 
 ## Đi tiếp từ đây
 
-Chương 11 biến định lý thành một định nghĩa: một dung lượng symplectic là một kích thước của các tập mà các ánh xạ symplectic tôn trọng. Ở đó số của @thm:nsqz-periodic trở thành dung lượng của Hofer và Zehnder, và các giới hạn của các ánh xạ symplectic hóa ra là symplectic. Chương 12 tìm các điểm tới hạn của cùng tác dụng đó trên một hình xuyến. Cuốn sách về lý thuyết Floer dùng gradient của tác dụng trên không gian mọi vòng. Các phiếm hàm không bị chặn dưới, và các định lý về đèo núi, thuộc về cuốn sách về phép tính biến phân.
+Chương 11 biến định lý thành một định nghĩa: một dung lượng symplectic là một kích thước của các tập mà các ánh xạ symplectic tôn trọng. Ở đó số của @thm:nsqz-periodic trở thành dung lượng của Hofer và Zehnder, và các giới hạn của các ánh xạ symplectic hóa ra là symplectic. Chương 12 tìm các điểm tới hạn của cùng tác dụng đó trên một xuyến. Cuốn sách về lý thuyết Floer dùng gradient của tác dụng trên không gian mọi vòng. Các phiếm hàm không bị chặn dưới, và các định lý qua núi, thuộc về cuốn sách về phép tính biến phân.
 
 ## Sách khác
 

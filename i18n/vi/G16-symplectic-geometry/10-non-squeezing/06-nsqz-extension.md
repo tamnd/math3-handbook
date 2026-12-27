@@ -85,7 +85,7 @@ Cho $e(t) = (e^{-2\pi it}, 0, \dots, 0)$. Nó nằm trong $E_N^+$ với mỗi $N
 $$ S_0 = \frac{\pi}{2C} , \qquad \beta = \frac{\pi^2}{4C} , \qquad \nu = \min\Bigl(\varepsilon, \frac12, \frac{\pi + \varepsilon}{M^2}\Bigr) , \qquad \rho = \sqrt{\frac{\pi + \varepsilon}{\nu}} . $$ {#eq:nsqz-constants}
 Mặt cầu $\Gamma_N$ và nửa hình cầu $\Sigma_N$ là các tập
 $$ \begin{aligned} \Gamma_N &= \Bigl\{ x \in E_N^+ : \sum_{k = 1}^{N}k|x_k|^2 = S_0 \Bigr\} , \\ \Sigma_N &= \bigl\{ y + se : y \in E_N^- \oplus E^0 ,\ \lVert y \rVert \le \rho ,\ 0 \le s \le \rho \bigr\} . \end{aligned} $$ {#eq:nsqz-gamma-sigma}
-Tập thứ nhất là mặt cầu bán kính $\sqrt{2\pi S_0}$ trong $E_N^+$. Tập thứ hai nằm trong không gian $E_N^- \oplus E^0 \oplus \mathbb{R}e$. Biên $\partial\Sigma_N$ của nó trong không gian này gồm các điểm với $s = 0$, $s = \rho$ hoặc $\lVert y \rVert = \rho$. Từ *nửa hình cầu* là một hình ảnh cho tích này của một hình cầu và một khoảng.
+Tập thứ nhất là mặt cầu bán kính $\sqrt{2\pi S_0}$ trong $E_N^+$. Tập thứ hai nằm trong không gian $E_N^- \oplus E^0 \oplus \mathbb{R}e$. Biên $\partial\Sigma_N$ của nó trong không gian này gồm các điểm với $s = 0$, $s = \rho$ hoặc $\lVert y \rVert = \rho$. Cụm từ *nửa hình cầu* là một cách nói hình ảnh để chỉ tích này của một hình cầu và một đoạn.
 
 ::: lemma lem:nsqz-linking-values (Các giá trị trên mặt cầu và trên nửa hình cầu) {lean="none: depends on the extended function of this section"}
 Với mỗi $N \ge 1$:
@@ -132,6 +132,6 @@ Không số nào trong bảy dòng đầu phụ thuộc vào $N$. Không ước 
 ::: check chk:nsqz-extension
 1. Phần nào của @lem:nsqz-bounds dùng $H \ge 0$, và phần nào dùng $H \le m$?
 2. Cho $n = 1$. Những vòng nào là các quỹ đạo có chu kỳ $1$ của $K$ với $q \ge 1 + \ell$?
-3. Vì sao trên toàn bộ $\Sigma_N$ ta không có $\Phi$ nhiều nhất là $0$?
+3. Vì sao bất đẳng thức $\Phi \le 0$ không đúng trên toàn bộ $\Sigma_N$?
 4. Tìm $\beta$ nếu $m = 4$ và $\delta = 1$. $\delta = 1$ có thể xảy ra với một hàm $H$ như trong @thm:nsqz-periodic hay không?
 :::

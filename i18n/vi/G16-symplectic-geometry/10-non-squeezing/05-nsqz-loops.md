@@ -42,12 +42,12 @@ $$ ix' = P_N\bigl(\nabla K(x)\bigr) . $$ {#eq:nsqz-approximate}
 ::: proof
 *Phần 1.* Ta có $ix' = -p' + iq'$, nên $\langle ix', x\rangle = \sum_j(q_j'p_j - p_j'q_j)$. Vì $\int(q_jp_j)'\,dt = 0$, tích phân của $-p_j'q_j$ bằng tích phân của $q_j'p_j$. Vậy $\frac12\int\langle ix', x\rangle = \sum_j\int p_jq_j'\,dt$. Với $x \in E_N$, vòng $ix'$ có các hệ số $2\pi kx_k$, và @eq:nsqz-parseval cho $\frac12\sum 2\pi k|x_k|^2$.
 
-*Phần 2.* Dạng toàn phương $\frac12\int\langle ix', x\rangle$ thuộc về dạng song tuyến tính $\frac12\int\langle ix', y\rangle$. Dạng này đối xứng. Thật vậy, tích phân từng phần cho $\int\langle iy', x\rangle = -\int\langle iy, x'\rangle = \int\langle y, ix'\rangle$. Vậy đạo hàm của dạng toàn phương theo hướng $y$ là $\int\langle ix', y\rangle$. Đạo hàm của $\int K(x + sy)$ là $\int\langle\nabla K(x), y\rangle$, vì $K$ là trơn và các vòng bị chặn. Nếu kết quả bằng $0$ với mọi $y$, hãy lấy $y = ix' - \nabla K(x)$. Khi đó $ix' = \nabla K(x)$, nghĩa là $x' = -i\nabla K(x) = X_K(x)$.
+*Phần 2.* Dạng toàn phương $\frac12\int\langle ix', x\rangle$ ứng với dạng song tuyến tính $\frac12\int\langle ix', y\rangle$. Dạng này đối xứng. Thật vậy, tích phân từng phần cho $\int\langle iy', x\rangle = -\int\langle iy, x'\rangle = \int\langle y, ix'\rangle$. Vậy đạo hàm của dạng toàn phương theo hướng $y$ là $\int\langle ix', y\rangle$. Đạo hàm của $\int K(x + sy)$ là $\int\langle\nabla K(x), y\rangle$, vì $K$ là trơn và các vòng bị chặn. Nếu kết quả bằng $0$ với mọi $y$, hãy lấy $y = ix' - \nabla K(x)$. Khi đó $ix' = \nabla K(x)$, nghĩa là $x' = -i\nabla K(x) = X_K(x)$.
 
 *Phần 3.* Điểm $x$ là tới hạn đối với $\Phi_N$ nếu @eq:nsqz-first-variation bằng $0$ với mọi $y \in E_N$. Điều này nói rằng hình chiếu $P_N(ix' - \nabla K(x))$ bằng $0$, và $P_N(ix') = ix'$.
 :::
 
-Vậy một điểm tới hạn của $\Phi_N$ là một *quỹ đạo xấp xỉ*: nó thỏa mãn phương trình sai khác các số hạng Fourier có $|k| > N$. Với $K = 0$, hàm $\Phi_N$ là một dạng toàn phương. Nó dương trên $E_N^+$ và âm trên $E_N^-$, và cả hai không gian này có số chiều $2nN$. Đây là một yên ngựa trong nhiều chiều, và không giá trị lớn nhất hay nhỏ nhất nào giúp được ta.
+Vậy một điểm tới hạn của $\Phi_N$ là một *quỹ đạo xấp xỉ*: nó thỏa mãn phương trình nếu bỏ qua các số hạng Fourier có $|k| > N$. Với $K = 0$, hàm $\Phi_N$ là một dạng toàn phương. Nó dương trên $E_N^+$ và âm trên $E_N^-$, và cả hai không gian này có số chiều $2nN$. Đây là một yên ngựa trong nhiều chiều, và không giá trị lớn nhất hay nhỏ nhất nào giúp được ta.
 
 ::: example ex:nsqz-three-loops (Ba đường tròn)
 Cho $n = 1$. Các vòng $e^{-2\pi it}$, $e^{2\pi it}$ và $e^{-4\pi it}$ chạy trên đường tròn đơn vị. Các số $k$ của chúng là $1$, $-1$ và $2$, và các tích phân $\int_x\lambda$ của chúng là $\pi$, $-\pi$ và $2\pi$. Vòng thứ nhất chạy theo chiều kim đồng hồ trong mặt phẳng $(q, p)$, như một quỹ đạo của $\pi|z|^2$. Tích phân $\int p\,dq$ là diện tích được bao quanh nếu vòng chạy theo chiều kim đồng hồ, và một vòng đi quanh hai lần tính diện tích này hai lần. @fig:nsqz-fourier cho thấy các vòng.
@@ -59,7 +59,7 @@ Các vòng có tần số nhỏ và tần số lớn trên các đường tròn 
 
 ## Gradient
 
-Gradient của $\Phi_N$ đối với tích trong của chuẩn @eq:nsqz-norm là vectơ $\nabla\Phi_N(x) \in E_N$ với $(\nabla\Phi_N(x), y) = d\Phi_N(x)y$ với mọi $y \in E_N$. Đặt $b_k = c_k(\nabla K(x))$. Theo @eq:nsqz-first-variation và @eq:nsqz-parseval, $d\Phi_N(x)y = \sum\langle 2\pi kx_k - b_k, y_k\rangle$. Ta so sánh các hệ số:
+Gradient của $\Phi_N$ đối với tích trong của chuẩn @eq:nsqz-norm là vectơ $\nabla\Phi_N(x) \in E_N$ thỏa mãn $(\nabla\Phi_N(x), y) = d\Phi_N(x)y$ với mọi $y \in E_N$. Đặt $b_k = c_k(\nabla K(x))$. Theo @eq:nsqz-first-variation và @eq:nsqz-parseval, $d\Phi_N(x)y = \sum\langle 2\pi kx_k - b_k, y_k\rangle$. Ta so sánh các hệ số:
 $$ \nabla\Phi_N(x)_k = \operatorname{sgn}(k)\,x_k - \frac{b_k}{2\pi|k|} \quad (k \ne 0) , \qquad \nabla\Phi_N(x)_0 = -b_0 . $$ {#eq:nsqz-gradient}
 Gradient là $x^+ - x^-$ cộng với một số hạng đến từ $K$, nhỏ khi $|k|$ lớn. Đây là lý do vì sao chuẩn @eq:nsqz-norm hợp với bài toán.
 

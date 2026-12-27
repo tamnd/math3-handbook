@@ -57,7 +57,7 @@ Cho $n$, $m$ và $H$ như trong định lý. Ta thực hiện các lựa chọn 
 @thm:nsqz-periodic đúng với mọi $n \ge 1$. Theo @prop:nsqz-periodic-implies, định lý không nén được đúng với mọi $n \ge 1$.
 :::
 
-Chứng minh này không dùng gì từ @sec:nsqz-curves và không dùng gì từ Chương 9. Các công cụ của nó là dòng của một phương trình vi phân, các tổng Fourier, định lý Arzelà và Ascoli và bậc.
+Chứng minh này không dùng gì từ @sec:nsqz-curves và không dùng gì từ Chương 9. Các công cụ của nó là dòng của một phương trình vi phân, các tổng Fourier, định lý Arzelà và Ascoli, và bậc của một ánh xạ.
 
 ## Nhìn lại
 
@@ -70,7 +70,7 @@ Mỗi giả thiết của @thm:nsqz-periodic có vị trí của nó trong chứ
 
 Chứng minh tìm được một quỹ đạo và không cho biết nó ở đâu. Với một hàm trong mặt phẳng, @exr:nsqz-compute tìm nó bằng máy tính trong $E_8$. Giá trị tới hạn ở đó là $.6069$, và quỹ đạo gần với một đường tròn bán kính $.46$.
 
-Hãy lấy cận trên đúng của mọi $m$ mà với chúng có một hàm trên một tập mở, như trong định lý, không có quỹ đạo nhanh nào. Đây là một số mới thuộc về tập đó. Với hình cầu và với hình trụ bán kính $1$, số này là $\pi$. Chương 11 biến số này thành một định nghĩa.
+Hãy lấy cận trên đúng của tất cả các số $m$ sao cho có một hàm trên một tập mở, như trong định lý, không có quỹ đạo nhanh nào. Đây là một số mới gắn với tập đó. Với hình cầu và với hình trụ bán kính $1$, số này là $\pi$. Chương 11 biến số này thành một định nghĩa.
 
 ::: check chk:nsqz-limit
 1. Cận nào trong @eq:nsqz-uniform cho thấy họ $(x_N)$ là đồng liên tục?

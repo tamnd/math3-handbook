@@ -89,7 +89,7 @@ Với $n \ge 2$, ánh xạ tuyến tính $(z_1, z_2, \dots) \mapsto (cz_1, c^{-1
 
 ## Hai cách đi vòng qua định lý
 
-::: proposition prop:nsqz-flexible (Các ánh xạ nén được) {lean="none: planned for the Lean file of this chapter"}
+::: proposition prop:nsqz-flexible (Các ánh xạ nén được hình cầu) {lean="none: planned for the Lean file of this chapter"}
 Cho $n \ge 2$, $r > 0$ và $\varepsilon > 0$.
 
 1. Có một ánh xạ tuyến tính của $\mathbb{R}^{2n}$ có định thức $1$ đưa $B^{2n}(r)$ vào trong $Z(\varepsilon)$.

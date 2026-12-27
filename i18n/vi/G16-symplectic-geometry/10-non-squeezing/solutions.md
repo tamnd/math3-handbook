@@ -23,7 +23,7 @@ reviewed_by: ""
 
 ::: answer chk:nsqz-curves
 1. Symplectic: $J'$ tương thích với $\Omega$ chỉ vì $\Psi^*\Omega = \omega_0$, và $\int v^*\omega_0 = \int u^*\Omega$ trên $\Sigma'$ vì cùng lý do đó. Đơn ánh: nếu không, ảnh của $J_0$ qua $\Psi$ không được xác định tốt, và $\Psi^{-1}$ trong định nghĩa của $v$ không tồn tại.
-2. Ảnh của hình cầu đóng $|z| \le b$ bị chặn, nên nó đặt vừa vào một hình xuyến. Ảnh của toàn bộ hình cầu $B^{2n}(r)$ có thể không bị chặn. Và $b > r - \varepsilon$ cho một lân cận mở của $K$ mà trên đó $J'$ được xác định.
+2. Ảnh của hình cầu đóng $|z| \le b$ bị chặn, nên nó đặt vừa vào một xuyến. Ảnh của toàn bộ hình cầu $B^{2n}(r)$ có thể không bị chặn. Và $b > r - \varepsilon$ cho một lân cận mở của $K$ mà trên đó $J'$ được xác định.
 3. Có, mọi bước đều đúng. Kết quả chỉ là $\pi r^2 \le 2\pi R^2$. Vì vậy ta chọn mặt cầu nhỏ nhất có thể.
 :::
 
@@ -96,7 +96,7 @@ Bây giờ cho $c \le \pi$. Phép đổi chỗ $z_1$ và $z_2$ là symplectic, n
 :::
 
 ::: solution exr:nsqz-polydisc
-1. Thể tích của $P$ là $1$, và thể tích của hình cầu là $\frac12\pi^2r^4$. Vậy $\pi r^2 \ge \sqrt2$. Để có cận thứ hai, cho $\pi s^2 = 1$. Khi đó $B^4(s) \subset P$, và $B^4(r) \subset Z(r)$. Vậy @thm:nsqz-gromov cho $s \le r$, nghĩa là $\pi r^2 \ge 1$. Trên $P$, số $\pi|z|^2$ nhận các giá trị trong $[0, 2)$, nên $P \subseteq B^4(r)$ khi và chỉ khi $\pi r^2 \ge 2$. Ở đây định lý cho ít hơn thể tích, và cả hai đều yếu hơn cận đúng $2$.
+1. Thể tích của $P$ là $1$, và thể tích của hình cầu là $\frac12\pi^2r^4$. Vậy $\pi r^2 \ge \sqrt2$. Để có cận thứ hai, cho $\pi s^2 = 1$. Khi đó $B^4(s) \subset P$, và $B^4(r) \subset Z(r)$. Vậy @thm:nsqz-gromov cho $s \le r$, nghĩa là $\pi r^2 \ge 1$. Trên $P$, số $\pi|z|^2$ nhận các giá trị trong $[0, 2)$, nên $P \subseteq B^4(r)$ khi và chỉ khi $\pi r^2 \ge 2$. Ở đây định lý cho một cận yếu hơn cận theo thể tích, và cả hai cận đều yếu hơn cận đúng $2$.
 2. Thể tích cho $\frac12\pi^2r^4 \le 1$, nên $\pi r^2 \le \sqrt2$. Vì $P \subset Z(s)$ với $\pi s^2 = 1$, @thm:nsqz-gromov cho $\pi r^2 \le 1$. Cận này là tốt nhất, vì $B^4(s) \subset P$.
 :::
 
@@ -154,7 +154,7 @@ là một phép đồng luân qua các vòng từ một vòng hằng đến vòn
 ::: solution exr:nsqz-sphere-cylinder
 *Điều kiện đủ.* Cho $\pi r^2 \le a = 4\pi\varrho^2$. Khi đó $r \le 2\varrho$, và @eq:nsqz-cap nhúng đĩa $|z_1| < r$ vào $S^2$ và giữ nguyên dạng diện tích. Cùng với ánh xạ đồng nhất trong các tọa độ khác, nó nhúng $\{ |z_1| < r \} \supset B^{2n}(r)$.
 
-*Điều kiện cần.* Cho $\varphi \colon B^{2n}(r) \to S^2 \times \mathbb{R}^{2n - 2}$ là một phép nhúng symplectic, và cho $0 < r - \varepsilon < b < r$. Tập $\varphi(\{ |z| \le b \})$ là compact. Vậy hình chiếu của nó lên $\mathbb{R}^{2n - 2}$ nằm trong một hình lập phương mở, và hình lập phương này đi đơn ánh vào một hình xuyến $T$. Điều này cho một phép nhúng symplectic $\Psi$ của $B^{2n}(b)$ vào $S^2 \times T$. Từ đây ta lặp lại các bước từ 2 đến 5 của chứng minh trong @sec:nsqz-curves. Chúng chỉ dùng $\Psi$ và diện tích của mặt cầu, bây giờ là $a$. Định lý đã được phát biểu cho một mặt cầu $J$-chỉnh hình đi qua $\Psi(0)$ có diện tích $a$, với một cấu trúc $J$ là chuẩn trên ảnh của hình cầu bán kính $r - \varepsilon$. Tính đơn điệu cho $\pi(r - \varepsilon)^2 \le a$. Bây giờ cho $\varepsilon \to 0$.
+*Điều kiện cần.* Cho $\varphi \colon B^{2n}(r) \to S^2 \times \mathbb{R}^{2n - 2}$ là một phép nhúng symplectic, và cho $0 < r - \varepsilon < b < r$. Tập $\varphi(\{ |z| \le b \})$ là compact. Vậy hình chiếu của nó lên $\mathbb{R}^{2n - 2}$ nằm trong một hình lập phương mở, và hình lập phương này đi đơn ánh vào một xuyến $T$. Điều này cho một phép nhúng symplectic $\Psi$ của $B^{2n}(b)$ vào $S^2 \times T$. Từ đây ta lặp lại các bước từ 2 đến 5 của chứng minh trong @sec:nsqz-curves. Chúng chỉ dùng $\Psi$ và diện tích của mặt cầu, bây giờ là $a$. Định lý đã được phát biểu cho một mặt cầu $J$-chỉnh hình đi qua $\Psi(0)$ có diện tích $a$, với một cấu trúc $J$ là chuẩn trên ảnh của hình cầu bán kính $r - \varepsilon$. Tính đơn điệu cho $\pi(r - \varepsilon)^2 \le a$. Bây giờ cho $\varepsilon \to 0$.
 
 *Sự khác nhau.* Nếu ảnh không cắt một tập $\{ c \} \times \mathbb{R}^{2n - 2}$ nào đó, thì nghịch đảo của ánh xạ @eq:nsqz-cap, sau một phép quay của $S^2$, đặt ảnh vào trong hình trụ $Z(R)$ với $\pi R^2 = a$. Khi đó @thm:nsqz-gromov là đủ. Nhưng ảnh có thể cắt mọi tập này. Bài báo của Gromov dùng các tích như vậy với một mặt cầu [@gromov1985].
 :::

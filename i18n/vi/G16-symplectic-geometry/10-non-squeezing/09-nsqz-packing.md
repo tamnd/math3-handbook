@@ -25,7 +25,7 @@ Nếu có một phép xếp symplectic của $B^{2n}(R)$ bởi hai hình cầu c
 ## Các con số trong bốn chiều
 
 ::: theorem thm:nsqz-packing-numbers (Các hình cầu bằng nhau trong $B^4$, được phát biểu) {lean="none: Mathlib has no symplectic embeddings"}
-Cận trên đúng của các tỉ lệ của $B^4(1)$ mà $k$ hình cầu bằng nhau lấp đầy được cho bởi bảng sau. Với mỗi $k \ge 9$, nó là $1$.
+Bảng sau cho cận trên đúng của các tỉ lệ của $B^4(1)$ mà $k$ hình cầu bằng nhau lấp đầy. Với mỗi $k \ge 9$, cận trên đúng này là $1$.
 
 | $k$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 |---|---|---|---|---|---|---|---|---|---|

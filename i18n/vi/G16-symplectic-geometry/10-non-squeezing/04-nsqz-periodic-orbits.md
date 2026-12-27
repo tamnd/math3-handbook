@@ -1,7 +1,7 @@
 ---
 title: "Một quỹ đạo tuần hoàn thay cho một đường cong"
 source: content/G16-symplectic-geometry/10-non-squeezing/04-nsqz-periodic-orbits.md
-source_hash: "1ad8d725"
+source_hash: "fced2b35"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Phần còn lại của chứng minh là một chuỗi gồm bốn bước.
 
 1. *Một phiếm hàm.* Các quỹ đạo có chu kỳ $1$ là các điểm tới hạn của tác dụng trên không gian các vòng (@sec:nsqz-loops). Phiếm hàm này không có giá trị lớn nhất và không có giá trị nhỏ nhất. Nó có vô hạn hướng mà theo đó nó tăng và vô hạn hướng mà theo đó nó giảm.
 2. *Một hàm tốt hơn.* Ta thay đổi $H$ bên ngoài hình trụ để được một hàm tăng như một dạng toàn phương. Hệ mới có nhiều quỹ đạo hơn, nhưng các quỹ đạo thêm vào có tác dụng $\le 0$ (@sec:nsqz-extension). Một quỹ đạo có tác dụng dương là quỹ đạo mà ta muốn.
-3. *Một yên ngựa.* Một mặt cầu nhỏ $\Gamma$ mà trên đó tác dụng dương móc nối với biên của một nửa hình cầu lớn $\Sigma$ mà trên biên đó tác dụng nhiều nhất là $0$. Điều này cho một điểm tới hạn trên một không gian các vòng có số chiều hữu hạn (@sec:nsqz-linking).
+3. *Một yên ngựa.* Một mặt cầu nhỏ $\Gamma$, trên đó tác dụng dương, được móc nối với biên của một nửa hình cầu lớn $\Sigma$, và trên biên này tác dụng nhiều nhất là $0$. Điều này cho một điểm tới hạn trên một không gian các vòng có số chiều hữu hạn (@sec:nsqz-linking).
 4. *Một giới hạn.* Số chiều tiến tới vô cực, và các điểm tới hạn hội tụ đến một quỹ đạo có tác dụng dương (@sec:nsqz-limit).
 
 Số $\pi$ tham gia vào ở bước 2. Nó là tích phân của $p_1\,dq_1$ trên vòng $e^{-2\pi it}$, vòng này đi một lần quanh đĩa của hình trụ.

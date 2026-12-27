@@ -30,14 +30,14 @@ Năm 1985 Gromov chứng minh rằng nó không thể [@gromov1985]. Nếu lúc 
 
 ## Một chứng minh phải làm được gì
 
-Phát biểu so sánh hai bán kính, và một ánh xạ có thể có hình dạng bất kỳ. Vậy một chứng minh cần một số thuộc về một tập trong $\mathbb{R}^{2n}$, một số mà không ánh xạ symplectic nào thay đổi, và hữu hạn với hình trụ. Thể tích không đáp ứng được điểm cuối cùng.
+Phát biểu so sánh hai bán kính, và một ánh xạ có thể có hình dạng bất kỳ. Vậy một chứng minh cần một số gắn với một tập trong $\mathbb{R}^{2n}$, một số mà không ánh xạ symplectic nào thay đổi, và hữu hạn với hình trụ. Thể tích không đáp ứng được điểm cuối cùng.
 
 Các quỹ đạo đóng cho các số như vậy. Một ánh xạ symplectic đưa các quỹ đạo của một hàm $H$ đến các quỹ đạo của hàm đã được dời $H \circ \varphi^{-1}$, và các chu kỳ không đổi. Trong một hình trụ mảnh, một hàm tăng đến một giá trị lớn nhất lớn phải có một quỹ đạo nhanh. Lý do nhìn thấy được khi $n = 1$. Trong một đĩa có diện tích $a$, một hàm của $\pi|z|^2$ tăng từ $0$ đến giá trị lớn nhất $m$ trên một quãng dài $a$, nên ở đâu đó độ dốc của nó có độ lớn ít nhất là $m/a$. Ta sẽ thấy trong @sec:nsqz-periodic-orbits rằng độ dốc là tần số của quỹ đạo. Nếu $m > a$, thì có một quỹ đạo khép kín sau một thời gian nhỏ hơn $1$.
 
 Trong nhiều hơn hai chiều, hàm có nhiều chỗ hơn để tăng chậm. Điều bất ngờ là chỗ trống này không giúp được gì. Chứng minh tìm quỹ đạo nhanh như một điểm tới hạn của một phiếm hàm trên một không gian các vòng, và một lập luận với hai tập móc nối với nhau cho thấy điểm này tồn tại.
 
 ::: check chk:nsqz-opening
-1. Cho một ánh xạ tuyến tính của $\mathbb{R}^4$ có định thức $1$ đặt $B^4(3)$ vào trong $Z(1)$, và tìm độ dài nhỏ nhất của một khoảng chứa các giá trị của $q_2$ trên ảnh.
+1. Hãy nêu một ánh xạ tuyến tính của $\mathbb{R}^4$ có định thức $1$ đặt $B^4(3)$ vào trong $Z(1)$, và tìm độ dài nhỏ nhất của một khoảng chứa các giá trị của $q_2$ trên ảnh.
 2. @eq:nsqz-needle cần kéo giãn những số nào trong các số $q_1$, $p_1$, $q_2$, $p_2$? Tìm số $\omega_0(v, w)$ trước và sau ánh xạ, với $v$ và $w$ là các vectơ đơn vị của $q_1$ và $p_1$.
 3. Tìm một dòng của một hệ Hamilton trên $\mathbb{R}^4$ đặt hình cầu đơn vị vào trong $\{ |q_1| < \frac1{10} \}$.
 :::
