@@ -1,0 +1,10 @@
+key: buss1986
+type: book
+authors: [Samuel R. Buss]
+title: "Bounded Arithmetic"
+series: "Studies in Proof Theory. Lecture Notes"
+volume: 3
+publisher: Bibliopolis
+year: 1986
+open: false
+note: The thesis of 1985 with small corrections. It defines the theories S and T of bounded arithmetic and proves the witnessing theorem.

@@ -1,0 +1,9 @@
+key: cooknguyen2010
+type: book
+authors: [Stephen Cook, Phuong Nguyen]
+title: "Logical Foundations of Proof Complexity"
+publisher: Cambridge University Press
+year: 2010
+doi: 10.1017/CBO9780511676277
+open: false
+note: Bounded arithmetic with numbers and strings, for complexity classes up to polynomial time and beyond, with the propositional proof systems that belong to them.
