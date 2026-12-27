@@ -68,6 +68,7 @@ The function $\bar\partial_j \eta$ is the conjugate of $\partial_j \eta$. So the
 :::
 
 The formula is a necessary condition, and it is not sufficient. A form for which the right side of @eq:dbar-adjoint-formula is in $L^2(\Omega, \varphi_1)$ need not be in $\operatorname{dom} T^*$.
+
 ::: example ex:dbar-boundary-condition (A boundary condition)
 Let $\Omega = \Delta$ in $\mathbb{C}$, let all weights be 0, and let $f = d\bar z$. The formula gives $- \partial 1 = 0$. If $f$ were in $\operatorname{dom} T^*$, then $(f, T u) = (0, u) = 0$ for all $u \in \operatorname{dom} T$. But for $u = \bar z$ we have $(f, T u) = \int_\Delta 1 \, d\lambda = \pi$. So $f \notin \operatorname{dom} T^*$.
 :::

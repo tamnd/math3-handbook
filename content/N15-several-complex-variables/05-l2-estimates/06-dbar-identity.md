@@ -35,7 +35,7 @@ $$ \lvert \bar\partial f \rvert^2 = \frac12 \sum_{j,k=1}^n \lvert \bar\partial_j
 In the last step, both squares $\lvert \bar\partial_j f_k \rvert^2$ and $\lvert \bar\partial_k f_j \rvert^2$ give the same sum. The two mixed terms also give the same sum, by the exchange of $j$ and $k$. We integrate @eq:dbar-half-sum with the weight and add it to @eq:dbar-first-term. The mixed sums cancel.
 :::
 
-::: example ex:dbar-identity-two (Both sides for a form on ℂ²)
+::: example ex:dbar-identity-two (Both sides for a form on $\mathbb{C}^2$)
 Let $n = 2$, $\varphi = \lvert z \rvert^2$ and $f = a \bar z_2 \, d\bar z_1 + b \bar z_1 \, d\bar z_2$ with $a, b \in \mathbb{C}$. The form does not have compact support, but against the weight there are no boundary terms at infinity. We use $\int \lvert z_j \rvert^2 e^{-\lvert z \rvert^2} d\lambda = \int \lvert z_1 z_2 \rvert^2 e^{-\lvert z \rvert^2} d\lambda = \pi^2$.
 
 We have $\delta_1(\bar z_2) = - \bar z_1 \bar z_2$ and $\delta_2(\bar z_1) = - \bar z_1 \bar z_2$. So the first term is $\lvert a + b \rvert^2 \pi^2$. Next $\bar\partial f = (b - a) \, d\bar z_1 \wedge d\bar z_2$, and the second term is $\lvert a - b \rvert^2 \pi^2$. On the right the derivatives $\bar\partial_2 f_1 = a$ and $\bar\partial_1 f_2 = b$ give $(\lvert a \rvert^2 + \lvert b \rvert^2) \pi^2$. The Levi form is $\lvert f \rvert^2$, and it gives the same number again. So the identity is the parallelogram law

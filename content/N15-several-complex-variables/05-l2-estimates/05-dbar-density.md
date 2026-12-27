@@ -4,7 +4,7 @@ title: Smooth forms are dense
 
 We can integrate by parts for smooth forms with compact support. @lem:dbar-functional needs an inequality for all forms in $\operatorname{dom} T^* \cap \ker S$. To pass from the first class to the second, we approximate a form $f$ together with $T^* f$ and $S f$. By @ex:dbar-boundary-condition this cannot work for arbitrary weights. For the right three weights it does.
 
-## Cut-off functions and a function ψ
+## Cut-off functions and a function $\psi$
 
 ::: lemma lem:dbar-cutoffs (Cut-off functions with a common bound) {lean="none: not in Mathlib"}
 Let $\Omega \subseteq \mathbb{C}^n$ be open and $K \subset \Omega$ compact. There are functions $\eta_1, \eta_2, \ldots \in C^\infty_c(\Omega)$ and $\psi \in C^\infty(\Omega)$ with these properties.
