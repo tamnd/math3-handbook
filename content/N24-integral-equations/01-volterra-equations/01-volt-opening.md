@@ -20,7 +20,7 @@ The integral needs $h$ only on $[0, t]$. So a program can start with $h(0) = f(0
 
 For this $f$ there is a formula too. The function $h(t) = \frac12 (1 - e^{-2t})$ solves @eq:volt-lamps, as you can check with an integration, and it has the values of the table.
 
-The formula hides the reason. The limit is $\frac12$, and the mean life is 2. In a long time $L$ about $L/2$ bulbs fail, so the *mean* rate must be close to $\frac12$. This does not show that the rate itself has a limit. If each bulb lived exactly 2 units, all replacements would be at the times $2, 4, 6, \dots$ for ever, and no rate would exist. If the life is almost constant, we expect waves in $h$. They die out if the life has a density with a finite mean, in a sense that @thm:volt-renewal makes exact. First we need answers to three questions.
+The formula does not show the reason. The limit is $\frac12$, and the mean life is 2. In a long time $L$ about $L/2$ bulbs fail, so the *mean* rate must be close to $\frac12$. This does not show that the rate itself has a limit. If each bulb lived exactly 2 units, all replacements would be at the times $2, 4, 6, \dots$ for ever, and no rate would exist. If the life is almost constant, we expect waves in $h$. They die out if the life has a density with a finite mean, in a sense that @thm:volt-renewal makes exact. First we need answers to three questions.
 
 1. Is there always a solution, and is there only one? (@sec:volt-resolvent and @sec:volt-weak)
 2. How large is the solution, if the data are large or a little wrong? (@sec:volt-comparison)

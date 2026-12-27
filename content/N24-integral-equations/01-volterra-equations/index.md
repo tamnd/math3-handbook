@@ -8,9 +8,9 @@ A lamp burns day and night, and each bulb is replaced at the moment when it fail
 The density $f(t) = t e^{-t}$ of the life of a bulb, with the mean 2, and the rate $h(t)$ of replacements at the time $t$. The dots are the values of the table in @sec:volt-opening. The dashed line has the height $\frac12$.
 :::
 
-The function $h$ solves an equation in which it occurs under an integral from 0 to $t$. So $h(t)$ depends on the past only. Such equations have the name of Vito Volterra. The first half of the chapter shows that a Volterra equation of the second kind always has exactly one solution. One new kernel, the resolvent kernel, gives it for every right side.
+The function $h$ solves an equation in which it occurs under an integral from 0 to $t$. So $h(t)$ depends on the past only. Such equations have the name of Vito Volterra. The first half of the chapter shows that a linear Volterra equation of the second kind with a continuous kernel has exactly one continuous solution. One new kernel, the resolvent kernel, gives it for every right side.
 
-The second half asks what happens for large $t$. If the kernel depends only on the difference of the times, then the Laplace transform decides if the resolvent kernel has a finite integral. This theorem of R. Paley and N. Wiener gives the limit of $h$ for every density with a finite mean.
+The second half asks what happens for large $t$. If the kernel depends only on the difference of the times, then the Laplace transform decides if the resolvent kernel has a finite integral. This theorem of R. Paley and N. Wiener gives the limit of $h$ for every bounded density that tends to 0 and has a finite mean.
 
 ## Goals
 
@@ -26,8 +26,8 @@ After this chapter you can:
 
 ## Prerequisites
 
-From N3 you need the Neumann series (@prop:cmap-neumann), and from N6 the theorems of Tonelli and Fubini (@thm:fub-tonelli, @thm:fub-fubini), dominated convergence (@thm:mct-dominated) and convolutions (@prop:fub-convolution-l1). Step functions are dense in $L^1$, and translation is continuous there (@thm:lsp-dense, @prop:lsp-translation). @sec:volt-first-kind uses absolutely continuous functions (@def:ldiff-absolutely-continuous, @thm:ldiff-ftc).
+From N3 you need the Neumann series (@prop:cmap-neumann) and, for one exercise, Banach's fixed point theorem (@thm:cmap-banach). From N6 you need the theorems of Tonelli and Fubini (@thm:fub-tonelli, @thm:fub-fubini), dominated convergence (@thm:mct-dominated) and convolutions (@prop:fub-convolution-l1). Step functions are dense in $L^1$, and translation is continuous there (@thm:lsp-dense, @prop:lsp-translation). @sec:volt-first-kind uses absolutely continuous functions (@def:ldiff-absolutely-continuous, @thm:ldiff-ftc).
 
-@sec:volt-weak uses the gamma and beta functions of N5 (@prop:gz-beta-gamma). @sec:volt-paley-wiener uses Banach algebras from N7 (@lem:gelf-character-norm, @prop:gelf-maximal) and the theorem of Morera from N5 (@thm:cif-morera). @sec:volt-renewal needs one fact from N8: an integrable function is determined by its Fourier transform (@cor:ftr-injective).
+@sec:volt-weak uses the gamma and beta functions of N5 (@prop:gz-beta-gamma). @sec:volt-paley-wiener uses Banach algebras from N7 (@lem:gelf-character-norm, @prop:gelf-maximal) and from N5 the theorem of Morera (@thm:cif-morera) and the argument principle (@thm:argp-argument-principle). @sec:volt-renewal needs one fact from N8: an integrable function is determined by its Fourier transform (@cor:ftr-injective). Two exercises use the identity theorem (@thm:cif-identity) and the uniform boundedness principle (@thm:baire-uniform-boundedness).
 
 Functions have complex values if the text does not say "real". The integrals are Lebesgue integrals, and functions in $L^1$ that are equal almost everywhere are the same. The theorems of N6 for real functions apply to the real and the imaginary part. In this chapter the factor $\lambda$ of the front matter belongs to the kernel.

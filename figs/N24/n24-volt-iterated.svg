@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="267.59pt" height="165.17pt" viewBox="0 0 267.59 165.17">
 <!-- figure n24-volt-iterated from figs/N24/n24-volt-iterated.py, function iterated; fig:volt-iterated -->
-<metadata id="m3-figure">{"name": "n24-volt-iterated", "source": "figs/N24/n24-volt-iterated.py", "function": "iterated", "labels": ["fig:volt-iterated"], "sha256": "c279bdfe22376ba46e019a296020c31caa9ca7e90d1786c3ff3787c69c07ee2e", "alt": "Four graphs over the difference t minus s from 0 to 1.6. The first kernel is the horizontal line at the height 1. The second is the straight line through the origin with the slope 1. The third is half of the square. It is below the second, and it crosses the first at about 1.41. The dashed sum of all kernels starts at 1 and rises to about 4.95."}</metadata>
+<metadata id="m3-figure">{"name": "n24-volt-iterated", "source": "figs/N24/n24-volt-iterated.py", "function": "iterated", "labels": ["fig:volt-iterated"], "sha256": "79a36d6c38eb16a59843606f602a71a3ecbc9c37280bfa017e9ee0eafcd47ded", "alt": "Four graphs over the difference t minus s from 0 to 1.6. The first kernel is the horizontal line at the height 1. The second is the straight line through the origin with the slope 1. The third is half of the square. It is below the second, and it crosses the first at about 1.41. The dashed sum of all kernels starts at 1 and rises to about 4.95."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -122,16 +122,16 @@
 <use xlink:href="#glyph-2-0" x="190.486" y="103.767"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-1-7" x="198.866" y="128.367"/>
+<use xlink:href="#glyph-1-7" x="211.954" y="116.451"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-2-1" x="202.276" y="130.032"/>
+<use xlink:href="#glyph-2-1" x="215.364" y="118.117"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-7" x="167.333" y="132.851"/>
+<use xlink:href="#glyph-1-7" x="51.297" y="132.851"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-2" x="170.743" y="134.517"/>
+<use xlink:href="#glyph-2-2" x="54.707" y="134.517"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-8" x="139.429" y="60.63"/>

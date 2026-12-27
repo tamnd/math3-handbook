@@ -2,7 +2,7 @@
 title: The resolvent kernel
 ---
 
-In this section $k$ is continuous on $\Delta$, and $M$ is the largest value of $|k|$. For $g \in C[0, T]$ the equation $u = g + Ku$ has exactly one solution in $C[0, T]$. This is @thm:cmap-volterra. Now we want one kernel that gives the solution for every $g$, and uniqueness in $L^1(0, T)$.
+In this section $k$ is continuous on $\Delta$, and $M$ is the largest value of $|k|$. For $g \in C[0, T]$ the equation $u = g + Ku$ has exactly one solution in $C[0, T]$. This is @thm:cmap-volterra, whose proof does not change for complex values. Now we want one kernel that gives the solution for every $g$, and uniqueness in $L^1(0, T)$.
 
 Put $u = g + Ku$ into its own right side. This gives $u = g + Kg + K^2 u$, and then $u = g + Kg + K^2 g + K^3 u$. So we need the powers of $K$.
 
@@ -57,7 +57,7 @@ and in the same way $r \circ k = \sum k_n \circ k = r - k$.
 $$ (I - K)(I + R) = I + R - K - KR = I , \qquad (I + R)(I - K) = I + R - K - RK = I $$
 on $L^1(0, T)$. Therefore $I - K$ is a bijection of $L^1(0, T)$, and its inverse is $I + R$. This is part 3. If $g$ is continuous, then $u = g + Rg$ is continuous by @lem:volt-composition. Two solutions in $C[0, T]$ are solutions in $L^1(0, T)$, so they are equal almost everywhere, and then everywhere. This is part 2.
 
-*Part 4.* Let $r'$ be continuous with $r' = k + k \circ r'$, and fix $s \in [0, T)$. The function $d(t) = r'(t, s) - r(t, s)$ satisfies $d(t) = \int_s^t k(t, x) d(x) \, dx$ for $s \le t \le T$. This is a Volterra equation with $g = 0$ on $[s, T]$ in place of $[0, T]$, so $d = 0$ by part 2.
+*Part 4.* Let $r'$ be continuous with $r' = k + k \circ r'$, and fix $s \in [0, T)$. The function $d(t) = r'(t, s) - r(t, s)$ satisfies $d(t) = \int_s^t k(t, x) d(x) \, dx$ for $s \le t \le T$. This is a Volterra equation with $g = 0$ on $[s, T]$ in place of $[0, T]$, so $d = 0$ by part 2. At the remaining point $(T, T)$ we have $r' = r$ by continuity.
 :::
 
 ::: definition def:volt-resolvent (Resolvent kernel) {lean="none: Mathlib has no Volterra equations"}
@@ -102,7 +102,26 @@ A program replaces the integral by a finite sum over the grid points $t_i = i d$
 $$ u_i = \frac{1}{1 - \frac d2 k(t_i, t_i)} \Big( g(t_i) + d \, \Big( \frac12 k(t_i, 0) u_0 + \sum_{j=1}^{i-1} k(t_i, t_j) u_j \Big) \Big) . $$
 :::
 
-Step 2 is the trapezoid rule for $\int_0^{t_i} k(t_i, s) u(s) \, ds$, solved for its last unknown $u_i$. So no system of equations must be solved. The function `Solve` in `examples/N24/volterra` has these lines. For @eq:volt-airy the errors at $t = 1$ are $-1.95 \cdot 10^{-3}$, $-4.89 \cdot 10^{-4}$ and $-1.22 \cdot 10^{-4}$ for $m = 10, 20, 40$. If the step is halved, the error is divided by about 4.
+Step 2 is the trapezoid rule for $\int_0^{t_i} k(t_i, s) u(s) \, ds$, solved for its last unknown $u_i$. So no system of equations must be solved, and the work is about $m^2/2$ values of $k$. The function `Solve` in the Go package `examples/N24/volterra` follows the algorithm line by line.
+
+```go file=examples/N24/volterra/volterra.go region=solve
+func Solve(g func(float64) float64, k Kernel, T float64, m int) []float64 {
+    d := T / float64(m)
+    u := make([]float64, m+1)
+    u[0] = g(0)
+    for i := 1; i <= m; i++ {
+        t := float64(i) * d
+        sum := k(t, 0) * u[0] / 2
+        for j := 1; j < i; j++ {
+            sum += k(t, float64(j)*d) * u[j]
+        }
+        u[i] = (g(t) + d*sum) / (1 - d*k(t, t)/2)
+    }
+    return u
+}
+```
+
+Its last line in the loop is step 2, and `sum` is the inner bracket. For @eq:volt-airy the errors at $t = 1$ are $-1.95 \cdot 10^{-3}$, $-4.89 \cdot 10^{-4}$ and $-1.22 \cdot 10^{-4}$ for $m = 10, 20, 40$. If the step is halved, the error is divided by about 4.
 
 ::: check chk:volt-resolvent
 1. Let $k(t, s) = b(s)$ with $b$ continuous. Compute $k_2$, and guess $k_n$. What is $r$?

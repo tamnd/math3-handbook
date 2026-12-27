@@ -10,7 +10,7 @@ So $\mu > 0$ is the mean life.
 The **renewal density** of $f$ is the resolvent $h$ of $f$, the only function in $L^1_{\mathrm{loc}}$ with $h = f + f * h$.
 :::
 
-The iteration in the proof of @prop:volt-convolution-resolvent gives $h = f + f * f + f * f * f + \cdots$, with convergence in $L^1(0, T)$ for each $T$. The term $f^{*n}$ is the density of the sum of $n$ independent lives, so of the time of replacement number $n$.
+The iteration in the proof of @prop:volt-convolution-resolvent gives $h = f + f * f + f * f * f + \cdots$, with convergence in $L^1(0, T)$ for each $T$. The term $f^{*n}$ is the density of the sum of $n$ independent lives, so of the time of replacement number $n$. The integral of $h$ over an interval is the mean number of replacements in it.
 
 We want the limit of $h$. The theorem of Paley and Wiener does not apply to $f$, since $1 - \hat f(0) = 1 - \int f = 0$. The idea is to divide the zero out. Let
 $$ G(t) = \int_t^\infty f(s) \, ds , \qquad t \ge 0 . $$ {#eq:volt-tail}
@@ -47,10 +47,10 @@ For $c_0 > 0$ we have $\int_0^\infty e^{-c_0 t} f(t) \, dt < 1$. So part 3 of @p
 
 *Part 3.* First we show that $f * q$ is continuous and tends to 0. Let $\varepsilon > 0$, and let $q_0$ be a step function that is 0 outside $(0, A)$ with $\lVert q - q_0 \rVert_1 < \varepsilon$. Then
 $$ |(f * q)(t)| \le \varepsilon \sup f + \sup |q_0| \int_{t - A}^t f(s) \, ds \qquad (t > A) , $$
-and the last integral tends to 0 since $f$ is integrable. So $f * q \to 0$. In the same way $f * q_0$ is continuous, since $\int_0^t f$ is, and $f * q$ is the uniform limit of such functions. Let $H = f + f * q + P$ at every $t > 0$. The functions $H - f = f * q + P$ and $f * H$ are continuous, and they are equal almost everywhere, since $H = h$ almost everywhere and $h = f + f * h$. So $H = f + f * H$ at every $t$, and $H$ is the version in the claim. Now $H(t) - f(t) = (f * q)(t) + P(t) \to \frac1\mu$.
+and the last integral tends to 0 since $f$ is integrable. So $f * q \to 0$. In the same way $f * q_0$ is continuous, since $\int_0^t f$ is, and $f * q$ is the uniform limit of such functions. The same argument on $(0, T)$ shows that $f * w$ is continuous there for each $w \in L^1(0, T)$. Let $H = f + f * q + P$ at every $t > 0$. The functions $H - f = f * q + P$ and $f * H$ are continuous, and they are equal almost everywhere, since $H = h$ almost everywhere and $h = f + f * h$. So $H = f + f * H$ at every $t$, and $H$ is the version in the claim. Now $H(t) - f(t) = (f * q)(t) + P(t) \to \frac1\mu$.
 :::
 
-A bounded density need not tend to 0. For example, $f$ can have the value 1 on short intervals near $1, 2, 3, \dots$ whose lengths have a small sum. Then $h - f$ has a limit and $h$ has none. The integrals in part 2 do not see such peaks.
+A bounded density need not tend to 0. For example, let $f$ have the value 1 on intervals of the length $4^{-n}$ near $n = 1, 2, 3, \dots$, with the rest of the mass on $(0, \frac12)$. The mean is finite. So $h - f$ has a limit, and $h$ has none. In the integrals of part 2 the late peaks add almost nothing.
 
 ::: example ex:volt-renewal-lamps (All steps for the lamps)
 Let $f(t) = t e^{-t}$, with $\mu = 2$. Then $G(t) = (1 + t) e^{-t}$ and $\hat G(z) = \frac{1}{1 + z} + \frac{1}{(1 + z)^2} = \frac{2 + z}{(1 + z)^2}$. So $1 - \hat c(z) = \frac{2 + z}{1 + z}$, with no zero for $\operatorname{Re} z \ge 0$. Its reciprocal is $1 - \frac{1}{2 + z}$, so $q(t) = -e^{-2t}$. By @eq:volt-renewal-p

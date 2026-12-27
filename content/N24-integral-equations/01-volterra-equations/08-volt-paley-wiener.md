@@ -93,16 +93,23 @@ Let $a(t) = e^{-t}$. Then $1 - \hat a(z) = \frac{z}{1 + z}$, and the only zero i
 
 Often the equation $\hat a(z) = 1$ cannot be solved by hand. Then draw the closed curve $\hat a(iy)$ as $y$ goes from $+\infty$ to $-\infty$. It starts and ends at 0, as in @fig:volt-half-plane. If it does not pass through the point 1, then the number of zeros of $1 - \hat a$ with $\operatorname{Re} z > 0$, with multiplicities, is the winding number of the curve around 1.
 
-This is the argument principle (@thm:argp-argument-principle) for $1 - \hat a$ on a large half-disc, where $1 - \hat a$ is close to 1 on the arc. We move the half-disc a little to the right, so that $\hat a$ is holomorphic on its boundary, and use the continuity of $\hat a$.
+This is the argument principle (@thm:argp-argument-principle) for $1 - \hat a$ on a large half-disc, where $1 - \hat a$ is close to 1 on the arc. We move the half-disc a little to the right, so that $\hat a$ is holomorphic on its boundary, and use the continuity of $\hat a$. So the kernel is stable if and only if the curve neither meets the point 1 nor winds around it.
 
 ::: figure fig:volt-half-plane {fig=n24-volt-half-plane width=1}
 The curves $\hat a(iy)$, $y \in \mathbb{R}$, for the kernels $a(t) = -\frac c2 t^2 e^{-t}$, and the point 1. (a) For $c = 4$ the small loop ends at $\frac12$. The curve does not wind around 1. (b) For $c = 16$ the small loop ends at 2, and the curve winds around 1 twice. The part of the curve near $-16$ is outside the picture.
 :::
 
 ::: example ex:volt-feedback (A correction that comes late)
-Let $a(t) = -\frac c2 t^2 e^{-t}$ with $c > 0$. In the equation $u = 1 + a * u$ the past values of $u$ hold it down, and most strongly after 2 units of time. Here $\hat a(z) = -\frac{c}{(1 + z)^3}$. So $\hat a(z) = 1$ means $(1 + z)^3 = -c$, and the zeros are $z = -1 + c^{1/3} w$ with $w^3 = -1$. The largest real part is $-1 + \frac12 c^{1/3}$, for $w = e^{\pm i\pi/3}$. It is negative if and only if $c < 8$.
+Let $a(t) = -\frac c2 t^2 e^{-t}$ with $c > 0$. In the equation $u = 1 + a * u$ the past values of $u$ hold it down, and most strongly after 2 units of time. Here $\hat a(z) = -\frac{c}{(1 + z)^3}$. So $\hat a(z) = 1$ means $(1 + z)^3 = -c$, and the zeros are $z = -1 + c^{1/3} w$ with $w^3 = -1$. Here $\hat a$ stands for the formula, also where the integral does not converge. The largest real part is $-1 + \frac12 c^{1/3}$, for $w = e^{\pm i\pi/3}$. It is negative if and only if $c < 8$.
 
-For $c = 4$ this is $-0.206$. The solution has waves that become smaller, and it tends to $\frac{1}{1 + c} = \frac15$, with $u(10) = 0.2845$ and $u(20) = 0.1985$. For $c = 16$ it is $0.260$, and the waves grow: $u(10) = -8.5781$ and $u(20) = 101.9982$. So a late and strong correction makes the solution unstable.
+For $c = 4$ this is $-0.206$. The solution has waves that become smaller, and it tends to $\frac{1}{1 + c} = \frac15$ by @exr:volt-limit. For $c = 16$ it is $0.260$, and the waves grow.
+
+| $t$ | 2 | 5 | 10 | 20 | 30 |
+| --- | --- | --- | --- | --- | --- |
+| $u(t)$, $c = 4$ | $-0.0431$ | $0.4705$ | $0.2845$ | $0.1985$ | $0.1985$ |
+| $u(t)$, $c = 16$ | $-0.8200$ | $-1.2592$ | $-8.5781$ | $101.9982$ | $-1140.6459$ |
+
+So a negative kernel can make the solution unstable, if the correction is late and strong.
 :::
 
 ::: check chk:volt-paley-wiener

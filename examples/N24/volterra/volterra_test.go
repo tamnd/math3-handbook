@@ -2,6 +2,7 @@ package volterra
 
 import (
 	"math"
+	"math/cmplx"
 	"testing"
 )
 
@@ -140,4 +141,36 @@ func TestNormalLife(t *testing.T) {
 			t.Logf("sigma %v: 1/mean %.6f, h(8) %.6f, h(10) %.6f, h(20) %.6f", v.sigma, 1/mean, h[8*m], h[10*m], h[20*m])
 		}
 	}
+}
+
+// The table of ex:volt-feedback, u = 1 + a * u with a(t) = -(c/2) t^2 e^(-t).
+// The exact values are the residues of (1+z)^3 / (z ((1+z)^3 + c)) e^(zt).
+func TestFeedback(t *testing.T) {
+	at := []float64{2, 5, 10, 20, 30}
+	want := map[float64][]float64{
+		4:  {-0.0431, 0.4705, 0.2845, 0.1985, 0.1985},
+		16: {-0.8200, -1.2592, -8.5781, 101.9982, -1140.6459},
+	}
+	const m = 200
+	for c, w := range want {
+		a := func(x float64) float64 { return -c / 2 * x * x * math.Exp(-x) }
+		u := Solve(func(float64) float64 { return 1 }, func(t, s float64) float64 { return a(t - s) }, 10, 10*m)
+		for i, x := range at {
+			sum := complex(1/(1+c), 0)
+			for j := 0; j < 3; j++ {
+				z := cmplx.Rect(math.Cbrt(c), math.Pi*float64(2*j+1)/3) - 1
+				sum += (1 + z) / (3 * z) * cmplx.Exp(z*complex(x, 0))
+			}
+			near(t, "exact u", real(sum), w[i], 5.1e-5)
+			if x <= 10 {
+				near(t, "program u", u[int(x)*m], real(sum), 2e-3)
+			}
+		}
+	}
+}
+
+// The numbers of ex:volt-frozen.
+func TestFrozen(t *testing.T) {
+	near(t, "bound", math.Exp(5.05)*0.05*math.Exp(5), 1158, 0.5)
+	near(t, "error", math.Exp(5.05)-math.Exp(5), 7.6, 0.05)
 }

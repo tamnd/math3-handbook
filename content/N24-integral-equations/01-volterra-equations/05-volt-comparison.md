@@ -16,7 +16,7 @@ for almost every $t \in [0, T]$, then $v \le g + Rg$ almost everywhere. So $v \l
 Let $d = g + Kv - v$. This function is in $L^1(0, T)$, and $d \ge 0$. The definition of $d$ says $v = (g - d) + Kv$. So $v$ is the solution for the right side $g - d$, and $v = (g - d) + R(g - d) = u - d - Rd$. All iterated kernels are integrals of products of $k$, so $r = \sum k_n \ge 0$, and $Rd \ge 0$. Therefore $v \le u$ almost everywhere. For continuous $g$ and $v$ the function $u$ is continuous, and the inequality holds everywhere.
 :::
 
-This is the **comparison principle for Volterra equations**. It does not need $g \ge 0$. The gap is $d + Rd$, so the kernel $r(t, s)$ carries on an error at the time $s$. @fig:volt-comparison shows an example.
+This is the **comparison principle for Volterra equations**. It does not need $g \ge 0$. The gap is $d + Rd$, so $r(t, s)$ says how much a gap at the time $s$ adds at the time $t$. @fig:volt-comparison shows an example.
 
 ::: figure fig:volt-comparison {fig=n24-volt-comparison width=0.72}
 The case $g = 1$ and $k = 1$ with $u = e^t$. The function $v$ satisfies $v \le g + Kv$ (dashed).
@@ -35,7 +35,7 @@ Let $g$ and $v$ be real and continuous on $[0, T]$.
 
 1. If $v(t) \le g(t) + \int_0^t b(s) v(s) \, ds$ with a continuous function $b \ge 0$, then
 $$ v(t) \le g(t) + \int_0^t b(s) \, g(s) \exp \Big( \int_s^t b(x) \, dx \Big) \, ds . $$ {#eq:volt-gronwall}
-2. Let $c \ge 0$ and $0 < \beta \le 1$, and let $g$ be increasing with $g \ge 0$. If $v(t) \le g(t) + c \int_0^t (t - s)^{\beta - 1} v(s) \, ds$, then
+2. Let $c \ge 0$ and $0 < \beta \le 1$, and let $g \ge 0$ be increasing, so $g(s) \le g(t)$ for $s \le t$. If $v(t) \le g(t) + c \int_0^t (t - s)^{\beta - 1} v(s) \, ds$, then
 $$ v(t) \le g(t) \, E_\beta \big( c \, \Gamma(\beta) \, t^\beta \big) . $$ {#eq:volt-weak-gronwall}
 :::
 
@@ -61,7 +61,11 @@ For $\beta = 1$, the case of continuous kernels, the last factor is $e^{MT}$.
 Subtract the equations: $u - \tilde u = (g - \tilde g) + (K - \tilde K) \tilde u + K(u - \tilde u)$. Let $\varepsilon$ be the large bracket in @eq:volt-stability. Then $v = |u - \tilde u|$ is continuous and satisfies $v(t) \le \varepsilon + M \int_0^t (t - s)^{\beta - 1} v(s) \, ds$. Apply part 2 of @cor:volt-gronwall with the constant $g = \varepsilon$ and $c = M$.
 :::
 
-The factor $E_\beta(M \Gamma(\beta) T^\beta)$ is huge for large $T$. For long times such bounds say little, and @sec:volt-paley-wiener finds a way to say more.
+::: example ex:volt-frozen (A bound that is far too large)
+Let $u = 1 + \int_0^t u(s) \, ds$, so $u = e^t$ and $M = 1$. Let $\tilde u = 1 + 1.01 \int_0^t \tilde u(s) \, ds$, so $\tilde u = e^{1.01 t}$. For $T = 5$ the integral of $|k - \tilde k|$ is at most $0.05$, and the bound is $e^{5.05} \cdot 0.05 \cdot e^5 = 1158$. The true error is $e^{5.05} - e^5 = 7.6$. The bound is right, but it treats the error as if it had its largest size from the start.
+:::
+
+The factor $E_\beta(M \Gamma(\beta) T^\beta)$ grows fast with $T$. For long times such bounds say little, and @sec:volt-paley-wiener finds a way to say more.
 
 ::: check chk:volt-comparison
 1. Let $v$ be continuous with $v(t) \le 2 + 3 \int_0^t v(s) \, ds$. Bound $v(t)$.

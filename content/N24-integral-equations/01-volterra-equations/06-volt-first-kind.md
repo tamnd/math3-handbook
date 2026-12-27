@@ -6,7 +6,7 @@ Now the unknown function stands only under the integral:
 $$ \int_0^t k(t, s) \, u(s) \, ds = f(t) , \qquad 0 \le t \le T . $$ {#eq:volt-first-kind}
 This is a [[volterra-first-kind|Volterra equation of the first kind]]. For $k = 1$ we differentiate and find $u = f'$. The same idea works for other kernels, if $k$ is not 0 on the diagonal.
 
-Let $\partial_1 k$ be the derivative of $k(t, s)$ in $t$. We say that it is continuous on $\Delta$ if it exists for $0 \le s \le t \le T$, with a derivative from the right at $t = s$, and is a continuous function there.
+Let $\partial_1 k$ be the derivative of $k(t, s)$ in $t$. We say that it is continuous on $\Delta$ if it exists for $0 \le s \le t \le T$ with $s < T$ and extends to a continuous function on $\Delta$. At $t = s$ it is the derivative from the right, and at $t = T$ from the left.
 
 ::: theorem thm:volt-first-kind (Equations of the first kind) {lean="none: Mathlib has no Volterra equations"}
 Let $k$ and $\partial_1 k$ be continuous on $\Delta$, and let $k(t, t) \ne 0$ for all $t \in [0, T]$.
@@ -31,9 +31,9 @@ Solve $\int_0^t \cos(t - s) u(s) \, ds = f(t)$ with $f \in C^1[0, T]$ and $f(0) 
 
 ## When the diagonal vanishes
 
-Without the condition $k(t, t) \ne 0$ existence and uniqueness both fail.
+Without the condition $k(t, t) \ne 0$ existence and uniqueness can both fail.
 
-*More conditions on $f$.* Let $k(t, s) = t - s$. By the proof of @prop:volt-from-ode, $(Ku)'' = u$ and $(Ku)(0) = (Ku)'(0) = 0$ for $u \in C[0, T]$. So $Ku = f$ has a solution in $C[0, T]$ if and only if $f \in C^2[0, T]$ and $f(0) = f'(0) = 0$. The solution is $u = f''$. There are two conditions at 0 in place of one, and the solution for an error $\varepsilon \sin nt$ has the size $\varepsilon n^2$. @fig:volt-first-kind compares the two kernels for one $f$.
+*More conditions on $f$.* Let $k(t, s) = t - s$. By the proof of @prop:volt-from-ode, $(Ku)'' = u$ and $(Ku)(0) = (Ku)'(0) = 0$ for $u \in C[0, T]$. So $Ku = f$ has a solution in $C[0, T]$ if and only if $f \in C^2[0, T]$ and $f(0) = f'(0) = 0$. The solution is $u = f''$. There are two conditions at 0 in place of one, and the solution for an error $\varepsilon (1 - \cos nt)$ is $\varepsilon n^2 \cos nt$. @fig:volt-first-kind compares the two kernels for one $f$.
 
 ::: figure fig:volt-first-kind {fig=n24-volt-first-kind width=1}
 (a) The data $f(t) = \frac{t^2}{2} + 0.01 \sin^2 10t$. The ripple has the height 0.01. (b) The solution of $Ku = f$ for $k = 1$. The ripple has the height 0.1. (c) The solution for $k(t, s) = t - s$, on another scale. The ripple has the height 2, and it hides the function 1 that belongs to $\frac{t^2}{2}$.

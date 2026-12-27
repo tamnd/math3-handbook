@@ -27,7 +27,7 @@ Solve $u(t) = t + \int_0^t (t - s) u(s) \, ds$ in two ways: with a differential 
 ::: exercise exr:volt-mittag-integers {level=2}
 1. Show that $E_2(z^2) = \cosh z$ for $z \in \mathbb{C}$. What is $E_2(-t^2)$ for real $t$?
 2. Show that $E_\beta(\lambda t^\beta)$ solves @eq:volt-power-equation also for $\beta = 2$.
-3. For which $t > 0$ is $E_2(-t) = 0$? For $0 < \beta \le 1$ there is no such $t$, by @exr:volt-mittag-positive.
+3. For which $t > 0$ is $E_2(-t) = 0$? For $0 < \beta < 1$ there is no such $t$, by @exr:volt-mittag-positive, and $E_1(-t) = e^{-t}$ is never 0.
 :::
 
 ::: exercise exr:volt-rank-one {level=2}
@@ -38,9 +38,9 @@ Let $p, q \in C[0, T]$, and let $k(t, s) = p(t) q(s)$.
 :::
 
 ::: exercise exr:volt-bounded-data {level=2}
-Let $g$ and $k$ be bounded and measurable on $[0, T]$ and $\Delta$, with $|g| \le G$ and $|k| \le M$.
+Let $g$ and $k$ be bounded and Borel measurable on $[0, T]$ and $\Delta$, with $|g| \le G$ and $|k| \le M$.
 
-1. Show that $u = g + Ku$ has exactly one bounded measurable solution, and that $|u(t)| \le G e^{Mt}$.
+1. Show that $u = g + Ku$ has exactly one bounded Borel measurable solution, and that $|u(t)| \le G e^{Mt}$.
 2. Show by an example that $u$ can have a jump although $g$ is continuous.
 :::
 
@@ -80,7 +80,7 @@ Let $g \in C[0, T]$ and $b > 0$. Let $D$ be the set of all $(t, s, x)$ with $0 \
 $$ u(t) = g(t) + \int_0^t k(t, s, u(s)) \, ds . $$
 
 1. Show that there is a $\tau \in (0, T]$ such that the equation has exactly one solution $u \in C[0, \tau]$ with $|u - g| \le b$. Use @thm:cmap-banach.
-2. Let $k$ be defined for all $x \in \mathbb{R}$, with the same bound. Show that there is exactly one solution in $C[0, T]$.
+2. Let $k$ be defined and continuous for all $(t, s, x)$ with $0 \le s \le t \le T$ and $x \in \mathbb{R}$, with the same bound. Show that there is exactly one solution in $C[0, T]$.
 3. Show that $u(t) = 1 + \int_0^t u(s)^2 \, ds$ has no solution in $C[0, 1]$.
 :::
 

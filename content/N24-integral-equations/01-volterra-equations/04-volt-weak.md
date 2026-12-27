@@ -43,7 +43,7 @@ and $k_n = m_n \cdot (t - s)^{n\beta - 1}$ with a continuous function $m_n$ on $
 $$ |k_{n+1}(t, s)| \le M \, \frac{(M \Gamma(\beta))^n}{\Gamma(n\beta)} \cdot \frac{\Gamma(\beta) \Gamma(n\beta)}{\Gamma((n+1)\beta)} \, (t - s)^{(n+1)\beta - 1} , $$
 and this is the bound for $n + 1$.
 
-*Part 2.* Put $c_n = (M\Gamma(\beta))^n / \Gamma(n\beta)$. By @eq:volt-weak-bound, $|m_n| \le c_n$ on $\{s < t\}$, and by continuity on $\Delta$. The quotient $\frac{c_{n+1}}{c_n} = M \, B(n\beta, \beta) = M \int_0^1 \tau^{n\beta - 1} (1 - \tau)^{\beta - 1} \, d\tau$ tends to 0 as $n \to \infty$, by dominated convergence. So $\sum c_n x^n$ converges for every $x > 0$. The series
+*Part 2.* Put $c_n = (M\Gamma(\beta))^n / \Gamma(n\beta)$. By @eq:volt-weak-bound, $|m_n| \le c_n$ on $\{s < t\}$, and by continuity on $\Delta$. We may take $M > 0$. The quotient $\frac{c_{n+1}}{c_n} = M \, B(n\beta, \beta) = M \int_0^1 \tau^{n\beta - 1} (1 - \tau)^{\beta - 1} \, d\tau$ tends to 0 as $n \to \infty$, by dominated convergence. So $\sum c_n x^n$ converges for every $x > 0$. The series
 $$ \rho(t, s) = \sum_{n=1}^\infty m_n(t, s) \, (t - s)^{(n-1)\beta} $$
 has terms of size at most $c_n T^{(n-1)\beta}$. So it converges uniformly on $\Delta$, and $\rho$ is continuous. Multiply by $(t - s)^{\beta - 1}$ to get $r$. For fixed $s < t$ the integrals $\int_s^t |k(t, x)| |k_n(x, s)| \, dx$ are at most $c_{n+1} (t - s)^{(n+1)\beta - 1}$, and their sum is finite. So we may integrate term by term, and $k \circ r = \sum k_{n+1} = r - k$. By the associative law $k_n \circ k = k_{n+1}$, so $r \circ k = r - k$ in the same way.
 

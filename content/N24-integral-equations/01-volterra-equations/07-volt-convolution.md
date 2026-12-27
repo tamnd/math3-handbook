@@ -45,7 +45,7 @@ This is the transform of $\frac12 (1 - e^{-2t})$, and the transform determines t
 :::
 
 ::: example ex:volt-exponential-kernel (One exponential)
-Let $a(t) = \lambda e^{-t}$ with $\lambda \in \mathbb{C}$. Then $\hat a(z) = \frac{\lambda}{1 + z}$ and $\hat r(z) = \frac{\lambda}{1 + z - \lambda}$, so $r(t) = \lambda e^{(\lambda - 1) t}$. For $\lambda = 2$ the resolvent is $2 e^t$, and it grows. For $\lambda = -2$ it is $-2 e^{-3t}$, though $\int_0^\infty |a| = 2$ in both cases. So the size of $a$ does not decide if $r$ is integrable. The zero of $1 - \hat a$ at $z = \lambda - 1$ does.
+Let $a(t) = \lambda e^{-t}$ with $\lambda \in \mathbb{C}$. Then $\hat a(z) = \frac{\lambda}{1 + z}$ and $\hat r(z) = \frac{\lambda}{1 + z - \lambda}$, so $r(t) = \lambda e^{(\lambda - 1) t}$. For $\lambda = 2$ the resolvent is $2 e^t$, and it grows. For $\lambda = -2$ it is $-2 e^{-3t}$, though $\int_0^\infty |a| = 2$ in both cases. So the size of $a$ does not decide if $r$ is integrable. The zero of $1 - \hat a$ at $z = \lambda - 1$ does. Here $\hat a$ stands for the formula $\frac{\lambda}{1 + z}$, also where the integral does not converge.
 :::
 
 ::: check chk:volt-convolution

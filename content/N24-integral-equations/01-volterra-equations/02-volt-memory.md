@@ -20,7 +20,7 @@ Here are three sources of such equations.
 
 *A population.* Let $B(t)$ be the rate of births at the time $t$. Let $m(x)$ be the rate at which a person of the age $x$ has children, times the probability to reach this age. Then $B(t) = g(t) + \int_0^t m(t - s) B(s) \, ds$, where $g$ comes from the parents who were there at the start. In the opening example each bulb has exactly one child, at the moment of its failure.
 
-*A material that remembers.* A plastic bar with the strain $\varepsilon(t)$ has the stress $\sigma(t) = E \varepsilon(t) - \int_0^t \rho(t - s) \varepsilon(s) \, ds$, since it slowly forgets old strains. If the stress is known, this is an equation of the second kind for $\varepsilon$, with the kernel $\rho(t - s)/E$.
+*A material that remembers.* A plastic bar with the strain $\varepsilon(t)$ has the stress $\sigma(t) = E \varepsilon(t) - \int_0^t \rho(t - s) \varepsilon(s) \, ds$, since an old strain has less and less effect on the stress. If the stress is known, this is an equation of the second kind for $\varepsilon$, with the kernel $\rho(t - s)/E$.
 
 *A differential equation with initial values.*
 
