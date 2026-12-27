@@ -61,8 +61,8 @@ The function of @ex:nsqz-slow-ball. (a) The graph of $g$ over the area $u$. It f
 The rest of the proof is a chain of four steps.
 
 1. *A functional.* The orbits of period $1$ are the critical points of the action on the space of loops (@sec:nsqz-loops). This functional has no maximum and no minimum. It has infinitely many directions in which it rises and infinitely many in which it falls.
-2. *A better function.* We change $H$ outside the cylinder into a function that grows like a quadratic form. The new system has more orbits, but they have an action $\le 0$ (@sec:nsqz-extension). An orbit with a positive action is the one that we want.
-3. *A saddle.* A small sphere $\Gamma$ on which the action is positive is linked with the boundary of a large half ball $\Sigma$ on which the action is at most $0$. This gives a critical point on a finite-dimensional space of loops (@sec:nsqz-linking).
+2. *A better function.* We change $H$ outside the cylinder into a function that grows like a quadratic form. The new system has more orbits, but the added orbits have an action $\le 0$ (@sec:nsqz-extension). An orbit with a positive action is the one that we want.
+3. *A saddle.* A small sphere $\Gamma$, on which the action is positive, is linked with the boundary of a large half ball $\Sigma$. On this boundary the action is at most $0$. This gives a critical point on a finite-dimensional space of loops (@sec:nsqz-linking).
 4. *A limit.* The dimension goes to infinity, and the critical points converge to an orbit with a positive action (@sec:nsqz-limit).
 
 The number $\pi$ enters in step 2. It is the integral of $p_1\,dq_1$ over the loop $e^{-2\pi it}$, which goes once around the disc of the cylinder.
