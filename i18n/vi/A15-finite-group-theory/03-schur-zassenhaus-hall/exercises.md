@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A15-finite-group-theory/03-schur-zassenhaus-hall/exercises.md
-source_hash: "14a0c6c1"
+source_hash: "b965867e"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Chứng minh rằng $S_5$ có một nhóm con Hall ứng với $\{2, 3\}$, nhưn
 :::
 
 ::: exercise exr:schz-minimal-normal-solvable {level=2}
-Cho $N$ là một nhóm con chuẩn tắc tối tiểu của một nhóm hữu hạn giải được $G$. Chứng minh rằng $N$ là một $p$-nhóm abel sơ cấp với một số nguyên tố $p$. Hãy dùng nhóm con dẫn xuất của $N$, và không dùng @thm:prim-minimal-normal.
+Cho $N$ là một nhóm con chuẩn tắc tối tiểu của một nhóm hữu hạn giải được $G$. Chứng minh rằng $N$ là một $p$-nhóm abel sơ cấp với một số nguyên tố $p$. Hãy dùng nhóm con hoán tử của $N$, và không dùng @thm:prim-minimal-normal.
 :::
 
 ::: exercise exr:schz-sylow-tower {level=2}
@@ -75,7 +75,7 @@ Cho $|G| = 60$, và giả sử một 5-nhóm con Sylow của $G$ là chuẩn t�
 :::
 
 ::: exercise exr:schz-permuting {level=3}
-Cho $p_1, \dots, p_k$ là các ước nguyên tố của $|G|$. Giả sử với mỗi $i$, $G$ có một $p_i$-nhóm con Sylow $P_i$ sao cho $P_iP_j = P_jP_i$ với mọi $i$ và $j$. Chứng minh rằng $G$ giải được. Với những cặp số nguyên tố nào thì $A_5$ có hai nhóm con Sylow giao hoán với nhau?
+Cho $p_1, \dots, p_k$ là các ước nguyên tố của $|G|$. Giả sử với mỗi $i$, $G$ có một $p_i$-nhóm con Sylow $P_i$ sao cho $P_iP_j = P_jP_i$ với mọi $i$ và $j$. Chứng minh rằng $G$ giải được. Với những cặp số nguyên tố nào thì $A_5$ có hai nhóm con Sylow $P$ và $Q$ sao cho $PQ = QP$?
 :::
 
 ::: exercise exr:schz-nilpotent-numbers {level=4 source=pazderski1959 compute=true}

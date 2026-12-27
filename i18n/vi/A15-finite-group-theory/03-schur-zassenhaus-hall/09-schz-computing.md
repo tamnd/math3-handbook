@@ -51,14 +51,14 @@ Nếu $p$ không là ước của $|Q|$, thì hệ luôn có một nghiệm, và
 Đầu vào: một nhóm hữu hạn giải được $G$ và một tập $\pi$ các số nguyên tố. Đầu ra: một $\pi$-nhóm con Hall của $G$.
 
 1. Tính một dãy chính $1 = G_0 < G_1 < \dots < G_n = G$. Đặt $K = G$ và $i = n$.
-2. Nếu $i = 0$, dừng với đáp số $K$.
+2. Nếu $i = 0$, dừng với kết quả $K$.
 3. Cho $p$ là số nguyên tố sao cho $G_i/G_{i-1}$ là một $p$-nhóm. Nếu $p \in \pi$, giữ $K$. Nếu không, giải hệ tuyến tính để tìm một phần bù $H/G_{i-1}$ của $G_i/G_{i-1}$ trong $K/G_{i-1}$, và thay $K$ bằng $H$.
 4. Giảm $i$ đi 1 và quay về bước 2.
 :::
 
 Vì sao thuật toán này đúng? Ta khẳng định rằng trước mỗi bước, $G_i \le K$ và $K/G_i$ là một $\pi$-nhóm con Hall của $G/G_i$. Lúc đầu, cả hai nhóm đều tầm thường. Giả sử khẳng định đúng với $i$. Nếu $p \in \pi$, thì $|K/G_{i-1}| = |K/G_i|\,|G_i/G_{i-1}|$ là một $\pi$-số, và chỉ số $|G : K|$ không thay đổi. Nếu $p \notin \pi$, thì $p$ không là ước của $|K/G_i|$. Vậy @thm:schz-abelian cho phần bù $H/G_{i-1}$, và cấp $|K/G_i|$ của nó là một $\pi$-số. Chỉ số của nó trong $G/G_{i-1}$ là $|G : K|\,|G_i/G_{i-1}|$, một $\pi'$-số. Trong cả hai trường hợp, khẳng định đúng với $i - 1$. Với $i = 0$, nó nói rằng $K$ là một $\pi$-nhóm con Hall của $G$. Đây cũng là một chứng minh thứ hai cho sự tồn tại của các nhóm con Hall.
 
-Dưới đây là vòng lặp viết bằng Go. Hàm `Complement` trả về phần bù ứng với một nghiệm của hệ tuyến tính, và số của tất cả các nghiệm. Danh sách `pi` chứa các số nguyên tố trong $\pi$.
+Dưới đây là vòng lặp viết bằng Go. Hàm `Complement` trả về phần bù ứng với một nghiệm của hệ tuyến tính, và tổng số nghiệm. Danh sách `pi` chứa các số nguyên tố trong $\pi$.
 
 ```go file=examples/A15/hall/hall.go region=hall
 k := series[len(series)-1] // the whole group

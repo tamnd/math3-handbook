@@ -57,7 +57,7 @@ Phần 1 kéo theo phần 2 theo @thm:schz-hall. Phần 3 là một trường h�
 Định nghĩa của nhóm giải được nói về các nhóm con chuẩn tắc và các hoán tử. Phần 3 chỉ nói về cấp của các nhóm con.
 
 ::: example ex:schz-a5-gl32 (Những phần bù nào bị thiếu)
-Nhóm $A_5$ có một 5-phần bù là $A_4$, nhưng không có 2-phần bù và không có 3-phần bù, vì các phần bù này sẽ có cấp 15 và 20. Nhóm $\mathrm{GL}_3(2)$ có cấp $168 = 8 \cdot 3 \cdot 7$ có một 7-phần bù cấp 24 và một 2-phần bù cấp 21, là chuẩn hóa tử của một 7-nhóm con Sylow. Theo @ex:schz-two-classes, có hai nhóm con Hall ứng với $\{2, 3\}$ không liên hợp với nhau, nên $\mathrm{GL}_3(2)$ không giải được theo @thm:schz-hall. Theo @thm:schz-converse, 3-phần bù cấp 56 phải bị thiếu.
+Nhóm $A_5$ có một 5-phần bù là $A_4$, nhưng không có 2-phần bù và không có 3-phần bù, vì các phần bù này sẽ có cấp 15 và 20. Nhóm $\mathrm{GL}_3(2)$ cấp $168 = 8 \cdot 3 \cdot 7$ có một 7-phần bù cấp 24 và một 2-phần bù cấp 21, là chuẩn hóa tử của một 7-nhóm con Sylow. Theo @ex:schz-two-classes, có hai nhóm con Hall ứng với $\{2, 3\}$ không liên hợp với nhau, nên $\mathrm{GL}_3(2)$ không giải được theo @thm:schz-hall. Theo @thm:schz-converse, 3-phần bù cấp 56 phải bị thiếu.
 :::
 
 Có thể tránh dùng định lý Burnside hay không? Với $k = 2$, giả thiết của @thm:schz-converse chỉ nói rằng các nhóm con Sylow tồn tại, và điều này luôn đúng. Vậy định lý chứa định lý Burnside như một trường hợp đặc biệt, và mọi chứng minh của nó đều phải chứng minh định lý Burnside ở một bước nào đó.

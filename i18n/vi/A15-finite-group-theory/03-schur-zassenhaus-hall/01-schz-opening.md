@@ -1,7 +1,7 @@
 ---
 title: "Những nhóm con nào phải tồn tại?"
 source: content/A15-finite-group-theory/03-schur-zassenhaus-hall/01-schz-opening.md
-source_hash: "0a125f33"
+source_hash: "ac3f717a"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Ta dùng công thức tích $|HK| = |H|\,|K|/|H \cap K|$, xem @eq:cos-product-fo
 
 1. Cấp của $H \cap K$ là ước của $|H|$ và của $|K|$, nên nó bằng 1.
 2. Chỉ số $|G : H \cap K|$ là một bội của $|G : H|$ và của $|G : K|$, do đó là một bội của tích của chúng. Vậy $|H \cap K| \le |H|\,|K|/|G|$. Công thức tích cho $|HK| \ge |G|$. Vậy $HK = G$, và mọi chỗ đều có dấu bằng.
-3. Giả sử $|U|$ là ước của $|N|$. Ảnh của $U$ trong $G/N$ có cấp là ước của cả $|N|$ và $|G : N|$. Vậy ảnh ấy tầm thường, và $U \le N$. Nếu $H$ là một phần bù, thì $H \cong G/N$ có cấp $|G : N|$. Ngược lại, nếu $|H| = |G : N|$, thì $N \cap H = 1$ và $|NH| = |G|$ theo phần 1.
+3. Cho $U \le G$, và giả sử $|U|$ là ước của $|N|$. Ảnh của $U$ trong $G/N$ có cấp là ước của cả $|N|$ và $|G : N|$. Vậy ảnh ấy tầm thường, và $U \le N$. Nếu $H$ là một phần bù, thì $H \cong G/N$ có cấp $|G : N|$. Ngược lại, nếu $|H| = |G : N|$, thì $N \cap H = 1$ và $|NH| = |G|$ theo phần 1.
 :::
 
 Phần 3 nói rằng một phần bù của một $N$ như thế chỉ là một nhóm con có cấp đúng, không hơn. Nó không nói rằng phần bù tồn tại.

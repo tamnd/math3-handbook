@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm con Hall"
 source: content/A15-finite-group-theory/03-schur-zassenhaus-hall/05-schz-hall.md
-source_hash: "b41fcd6a"
+source_hash: "287e768b"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Cho $G$ là một nhóm hữu hạn giải được, và cho $\pi$ là một t�
 :::
 
 ::: proof
-Phần 3 suy ra từ phần 2, vì hai $\pi$-nhóm con Hall có cùng cấp. Ta chứng minh phần 1 và phần 2 bằng quy nạp theo $|G|$. Với $G = 1$, chúng rõ ràng. Cho $G \ne 1$, và cho $M$ là một nhóm con chuẩn tắc tối tiểu của $G$. Như trong chứng minh của @thm:schz-conjugacy, $M$ là một $p$-nhóm abel sơ cấp với một số nguyên tố $p$, vì $G$ giải được. Kế hoạch là giải bài toán trong $G/M$, rồi dùng định lý Schur-Zassenhaus nếu $p \notin \pi$.
+Phần 3 suy ra từ phần 2, vì hai $\pi$-nhóm con Hall có cùng cấp. Ta chứng minh phần 1 và phần 2 bằng quy nạp theo $|G|$. Với $G = 1$, cả hai phần đều hiển nhiên. Cho $G \ne 1$, và cho $M$ là một nhóm con chuẩn tắc tối tiểu của $G$. Như trong chứng minh của @thm:schz-conjugacy, $M$ là một $p$-nhóm abel sơ cấp với một số nguyên tố $p$, vì $G$ giải được. Kế hoạch là giải bài toán trong $G/M$, rồi dùng định lý Schur-Zassenhaus nếu $p \notin \pi$.
 
 *Sự tồn tại.* Theo giả thiết quy nạp, $G/M$ có một $\pi$-nhóm con Hall $K/M$. Chỉ số $|G : K|$ là một $\pi'$-số. Nếu $p \in \pi$, thì $|K|$ là một $\pi$-số, và $K$ là một $\pi$-nhóm con Hall của $G$. Nếu $p \notin \pi$, thì $|M|$ nguyên tố cùng nhau với $|K : M|$. Theo @thm:schz-abelian, $M$ có một phần bù $H$ trong $K$. Cấp $|K : M|$ của nó là một $\pi$-số, và chỉ số $|G : K|\,|M|$ của nó là một $\pi'$-số.
 
@@ -58,7 +58,7 @@ Cho $G = S_3 \times D_5$ như trong @sec:schz-opening, và cho $\pi$ là một t
 :::
 
 ::: figure fig:schz-hall {fig=a15-schz-hall width=0.85}
-Các 2-nhóm con Sylow $\langle t \rangle \times \langle s \rangle$ của $S_3 \times D_5$ là 15 chấm, mỗi $t$ cho một hàng và mỗi $s$ cho một cột. Một cột ứng với một nhóm con Hall cấp 12, và một hàng ứng với một nhóm con Hall cấp 20. Mỗi chấm nằm trong đúng một hàng và đúng một cột, vì mỗi 2-nhóm con Sylow là giao của hai nhóm con Hall chứa nó.
+Các 2-nhóm con Sylow $\langle t \rangle \times \langle s \rangle$ của $S_3 \times D_5$ là 15 chấm, mỗi $t$ cho một hàng và mỗi $s$ cho một cột. Một cột ứng với một nhóm con Hall cấp 12, và một hàng ứng với một nhóm con Hall cấp 20. Mỗi chấm nằm trong đúng một hàng và đúng một cột, vì mỗi 2-nhóm con Sylow là giao của hai nhóm con Hall cấp 12 và 20 chứa nó.
 :::
 
 ## Những gì sai trong các nhóm khác

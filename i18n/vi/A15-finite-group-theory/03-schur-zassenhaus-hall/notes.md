@@ -22,4 +22,4 @@ Tác động nguyên tố cùng nhau là một công cụ hằng ngày trong ph�
 
 [@isaacs2008, Chapter 3] trình bày các phần bù, các nhóm con Hall và tác động nguyên tố cùng nhau, trong đó các nhóm con Hall đứng trước tác động nguyên tố cùng nhau. [@kurzweil2004, Chapters 3, 6 and 8] ngắn hơn và có cả một chương về các nhóm tác động lên các nhóm. [@huppert1967, Chapters I and VI] là bản trình bày dài nhất, với các hệ Sylow, các nhóm con Carter và các nhóm siêu giải được. [@aschbacher2000, Chapter 6] thì ngắn gọn. Về thuật toán, xem [@holt2005].
 
-Mathlib có phần tồn tại của định lý Schur-Zassenhaus dưới tên `Subgroup.exists_right_complement'_of_coprime`, và cũng kết quả ấy với phần bù ở phía bên kia [@mathlib2026]. Tính liên hợp của các phần bù, các nhóm con Hall, tác động nguyên tố cùng nhau, các nhóm con Carter và các nhóm siêu giải được không có ở đó.
+Mathlib có phần tồn tại của định lý Schur-Zassenhaus dưới tên `Subgroup.exists_right_complement'_of_coprime`, và cũng kết quả ấy với phần bù ở phía bên kia [@mathlib2026]. Các nhóm con Hall, tác động nguyên tố cùng nhau, các nhóm con Carter, các nhóm siêu giải được và tính liên hợp của các phần bù không có ở đó.

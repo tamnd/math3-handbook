@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A15-finite-group-theory/03-schur-zassenhaus-hall/solutions.md
-source_hash: "d65933b8"
+source_hash: "1caa66a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:schz-systems
-1. Các 2-phần bù là bốn 3-nhóm con Sylow, và các 3-phần bù là ba 2-nhóm con Sylow. Vậy có $4 \cdot 3 = 12$ hệ. Hai nhóm con bất kỳ như thế giao hoán với nhau, vì $|P_2P_3| = 24$.
+1. Các 2-phần bù là bốn 3-nhóm con Sylow, và các 3-phần bù là ba 2-nhóm con Sylow. Vậy có $4 \cdot 3 = 12$ hệ. Với hai nhóm con $P_2$ và $P_3$ bất kỳ như thế, ta có $P_2P_3 = P_3P_2$, vì $|P_2P_3| = 24$.
 2. Đó là mười lăm 2-nhóm con Sylow. Với $P = \langle t \rangle \times \langle s \rangle$, chuẩn hóa tử là tích của chuẩn hóa tử của $\langle t \rangle$ trong $S_3$ và chuẩn hóa tử của $\langle s \rangle$ trong $D_5$, nên nó là $P$. Theo @thm:schz-carter, không có nhóm con Carter nào khác.
 3. Cho $g \in N_G(H)$. Khi đó $C$ và $gCg^{-1}$ nằm trong $H$, và cả hai là các nhóm con Carter của $H$. Vậy có $h \in H$ với $gCg^{-1} = hCh^{-1}$. Do đó $h^{-1}g \in N_G(C) = C \le H$, và $g \in H$.
 :::
@@ -106,13 +106,13 @@ Ta có $120 = 8 \cdot 3 \cdot 5$. Nhóm con ổn định $S_4$ của một đi�
 :::
 
 ::: solution exr:schz-minimal-normal-solvable
-Nhóm con $N$ của nhóm giải được $G$ là giải được, nên nhóm con dẫn xuất $N'$ của nó khác $N$. Nhóm $N'$ đặc trưng trong $N$, nên nó chuẩn tắc trong $G$. Vì $N$ là tối tiểu, $N' = 1$, và $N$ là abel. Cho $p$ là một ước nguyên tố của $|N|$. Các phần tử $x \in N$ với $x^p = 1$ tạo thành một nhóm con của nhóm abel $N$. Nhóm con này đặc trưng trong $N$ và khác 1, theo định lý Cauchy. Vậy nó là $N$. Do đó $N$ là abel và $x^p = 1$ với mọi $x \in N$.
+Nhóm con $N$ của nhóm giải được $G$ là giải được, nên nhóm con hoán tử $N'$ của nó khác $N$. Nhóm $N'$ đặc trưng trong $N$, nên nó chuẩn tắc trong $G$. Vì $N$ là tối tiểu, $N' = 1$, và $N$ là abel. Cho $p$ là một ước nguyên tố của $|N|$. Các phần tử $x \in N$ với $x^p = 1$ tạo thành một nhóm con của nhóm abel $N$. Nhóm con này đặc trưng trong $N$ và khác 1, theo định lý Cauchy. Vậy nó là $N$. Do đó $N$ là abel và $x^p = 1$ với mọi $x \in N$.
 :::
 
 ::: solution exr:schz-sylow-tower
 Ta quy nạp theo $k$. Theo Bước 1 của chứng minh, $p_1$-nhóm con Sylow $T_1$ chuẩn tắc trong $G$. Các nhóm con tối đại của $G/T_1$ có dạng $M/T_1$ với $M$ là một nhóm con tối đại của $G$, nên chúng có chỉ số nguyên tố. Các ước nguyên tố của $|G/T_1|$ là $p_2, \dots, p_k$. Vậy theo giả thiết quy nạp, $G/T_1$ có một dãy như thế, và các nghịch ảnh của nó trong $G$ nối tiếp dãy $1 < T_1$.
 
-Cho $G$ siêu giải được. Theo @thm:schz-huppert, các nhóm con tối đại của nó có chỉ số nguyên tố. Nếu $|G|$ lẻ, thì mọi phần tử có cấp lẻ. Nếu không, thì $p_k = 2$, và $T_{k-1}$ có cấp lẻ và có thương là một 2-nhóm. Một phần tử cấp lẻ có ảnh tầm thường trong thương này, nên nó nằm trong $T_{k-1}$. Vậy $T_{k-1}$ là tập các phần tử cấp lẻ.
+Cho $G$ siêu giải được. Theo @thm:schz-huppert, các nhóm con tối đại của nó có chỉ số nguyên tố. Nếu $|G|$ lẻ, thì mọi phần tử có cấp lẻ. Nếu không, thì $p_k = 2$, và $T_{k-1}$ có cấp lẻ, và $G/T_{k-1}$ là một 2-nhóm. Một phần tử cấp lẻ có ảnh tầm thường trong thương này, nên nó nằm trong $T_{k-1}$. Vậy $T_{k-1}$ là tập các phần tử cấp lẻ.
 
 Với câu hỏi cuối cùng, cho một phần tử sinh $g$ của $\mathbb{Z}/3$ tác động lên $V = (\mathbb{Z}/5)^2$ bằng ma trận $\begin{pmatrix} 0 & -1 \\ 1 & -1 \end{pmatrix}$, ma trận này thỏa mãn $g^2 + g + 1 = 0$ và $g^3 = 1$. Đa thức $X^2 + X + 1$ không có nghiệm trong $\mathbb{F}_5$: các giá trị của nó tại 0, 1, 2, 3, 4 là 1, 3, 2, 3, 1. Vậy không có đường thẳng bất biến nào, và $V$ là một nhóm con chuẩn tắc tối tiểu của $V \rtimes \mathbb{Z}/3$. Nhóm này có cấp 75 và có dãy $1 < V < G$. Nhưng nó có một nhân tử chính cấp 25, nên nó không siêu giải được.
 :::
@@ -154,7 +154,7 @@ Ta quy nạp theo $|G|$. Cho $\nu(G)$ là số các $\pi$-nhóm con Hall. Cho $M
 
 Nếu $r \in \pi$, thì $HM = H$ và $f = 1$. Cho $r \notin \pi$. Khi đó thớ gồm các phần bù của $M$ trong $HM$. Chúng liên hợp với nhau bởi các phần tử của $M$, và theo câu hỏi 3 của @chk:schz-theorem, $f = |M : C_M(H)|$. Nhóm $H$ tác động lên $M$ bằng một tác động nguyên tố cùng nhau. Theo @cor:schz-abelian-split, $M = [M, H] \times C_M(H)$, nên $f = |[M, H]|$.
 
-Theo định lý Maschke, @thm:msk-maschke, $\mathbb{F}_r[H]$-môđun $[M, H]$ là một tổng trực tiếp của các môđun bất khả quy $W$. Trên mỗi môđun ấy, có một phần tử của $H$ không tác động như phép đồng nhất, vì $C_M(H)$ chỉ giao với $[M, H]$ tại 1. Ta chứng minh rằng $|W|$ đồng dư với 1 modulo một số nguyên tố trong $\pi$. Nhóm $\bar{H} = H/C_H(W)$ giải được và khác 1. Vậy nó có một nhóm con chuẩn tắc tối tiểu $Q$, và $Q$ là một $p$-nhóm với $p \in \pi$. Không gian $C_W(Q)$ được $\bar{H}$ biến thành chính nó, vì $Q$ chuẩn tắc. Nó không phải là $W$, vì $Q \ne 1$ tác động trung thành. Vậy nó là 0. Theo @prop:act-fixed-points-mod-p, $|W| \equiv |C_W(Q)| = 1$ modulo $p$. Số $f$ là tích của các lũy thừa của số nguyên tố $|W|$.
+Theo định lý Maschke, @thm:msk-maschke, $\mathbb{F}_r[H]$-môđun $[M, H]$ là một tổng trực tiếp của các môđun bất khả quy $W$. Trên mỗi môđun ấy, có một phần tử của $H$ không tác động như phép đồng nhất, vì $C_M(H)$ chỉ giao với $[M, H]$ tại 1. Ta chứng minh rằng $|W|$ đồng dư với 1 modulo một số nguyên tố trong $\pi$. Nhóm $\bar{H} = H/C_H(W)$ giải được và khác 1. Vậy nó có một nhóm con chuẩn tắc tối tiểu $Q$, và $Q$ là một $p$-nhóm với $p \in \pi$. Không gian $C_W(Q)$ được $\bar{H}$ biến thành chính nó, vì $Q$ chuẩn tắc. Nó không phải là $W$, vì $Q \ne 1$ tác động trung thành. Vậy nó là 0. Theo @prop:act-fixed-points-mod-p, $|W| \equiv |C_W(Q)| = 1$ modulo $p$. Số $f$ là tích của các số $|W|$, và mỗi số này là một lũy thừa của một số nguyên tố.
 :::
 
 ::: solution exr:schz-order-sixty
@@ -164,7 +164,7 @@ Một nhóm con cấp 15 chứa nhóm con chuẩn tắc $P$, theo @lem:schz-hall
 :::
 
 ::: solution exr:schz-permuting
-Cho $I$ là một tập các chỉ số dưới. Ta chứng minh bằng quy nạp theo $|I|$ rằng tích $P_I$ của các $P_i$ với $i \in I$ là một nhóm con có cấp là tích của các $|P_i|$. Với $|I| = 1$, điều này hiển nhiên. Cho $I = J \cup \{j\}$. Nhóm con $P_j$ giao hoán với mỗi nhân tử của $P_J$, nên $P_JP_j = P_jP_J$. Do đó $P_JP_j$ là một nhóm con. Theo @lem:schz-coprime-index, cấp của nó là $|P_J|\,|P_j|$. Bây giờ lấy $I$ là tập tất cả các chỉ số dưới trừ $i$. Khi đó $P_I$ có cấp $|G|/|P_i|$. Vậy $G$ có một phần bù với mỗi số nguyên tố, và nó giải được theo @thm:schz-converse.
+Cho $I$ là một tập các chỉ số dưới. Ta chứng minh bằng quy nạp theo $|I|$ rằng tích $P_I$ của các $P_i$ với $i \in I$ là một nhóm con có cấp là tích của các $|P_i|$. Với $|I| = 1$, điều này hiển nhiên. Cho $I = J \cup \{j\}$. Với mỗi nhân tử $P_i$ của $P_J$, ta có $P_iP_j = P_jP_i$, nên $P_JP_j = P_jP_J$. Do đó $P_JP_j$ là một nhóm con. Theo @lem:schz-coprime-index, cấp của nó là $|P_J|\,|P_j|$. Bây giờ lấy $I$ là tập tất cả các chỉ số dưới trừ $i$. Khi đó $P_I$ có cấp $|G|/|P_i|$. Vậy $G$ có một phần bù với mỗi số nguyên tố, và nó giải được theo @thm:schz-converse.
 
 Trong $A_5$, hai nhóm con như thế có tích cấp 12, 15 hoặc 20. Các cấp 15 và 20 không xảy ra. Với các số nguyên tố 2 và 3, nhóm con $A_4$ là tích của $V_4$ với bất kỳ nhóm con cấp 3 nào của nó. Vậy cặp duy nhất là 2 và 3.
 :::
