@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các định lý biểu diễn nói về bộ lọc cũng nhiều như nói về $B$. Trên đường đi ta đã tìm được ba sự kiện. Thứ nhất, $\mathcal{F}_t = \sigma(\mathcal{F}^0_t \cup \mathcal{N})$. Thứ hai, mọi biến cố của $\mathcal{F}_0$ có xác suất $0$ hoặc $1$. Thứ ba, mọi martingale đối với $(\mathcal{F}_t)$ có một phiên bản liên tục. Một bộ lọc có các martingale nhảy thì có những thời điểm dừng xảy đến bất ngờ, chẳng hạn bước nhảy đầu tiên của một quá trình Poisson. Trong bộ lọc Brown, mọi thời điểm dừng đều có thể thấy trước là sắp đến.
+Các định lý biểu diễn nói về bộ lọc cũng nhiều như nói về $B$. Trên đường đi ta đã tìm được ba sự kiện. Thứ nhất, $\mathcal{F}_t = \sigma(\mathcal{F}^0_t \cup \mathcal{N})$. Thứ hai, mọi biến cố của $\mathcal{F}_0$ có xác suất $0$ hoặc $1$. Thứ ba, mọi martingale đối với $(\mathcal{F}_t)$ có một phiên bản liên tục. Một bộ lọc có các martingale nhảy thì có những thời điểm dừng xảy đến bất ngờ, chẳng hạn bước nhảy đầu tiên của một quá trình Poisson. Trong bộ lọc Brown, mọi thời điểm dừng đều có thể được nhìn thấy trước khi nó đến.
 
 Một thời điểm dừng $\tau$ là khả đoán nếu có các thời điểm dừng $\tau_n$ với $\tau_n \uparrow \tau$ hầu chắc chắn và $\tau_n < \tau$ trên $\{ \tau > 0 \}$. Ta nói dãy $(\tau_n)$ báo trước $\tau$. Thời điểm chạm mức $\tau = \inf \{ t : B_t = 1 \}$ là khả đoán, được báo trước bởi các thời điểm chạm các mức $1 - 1/n$, vì quỹ đạo liên tục và xuất phát từ $0$.
 
@@ -15,11 +15,11 @@ Mọi thời điểm dừng của bộ lọc Brown $(\mathcal{F}_t)$ là khả �
 :::
 
 ::: proof
-Biến cố $\{ \tau = 0 \}$ thuộc $\mathcal{F}_0$, nên có xác suất $0$ hoặc $1$ theo @thm:mrep-ito. Nếu nó có xác suất $1$ thì dãy hằng $\tau_n = 0$ báo trước $\tau$. Từ đây cho $\tau > 0$ hầu chắc chắn.
+Biến cố $\{ \tau = 0 \}$ thuộc $\mathcal{F}_0$, nên có xác suất $0$ hoặc $1$ theo @thm:mrep-ito. Nếu nó có xác suất $1$ thì dãy hằng $\tau_n = 0$ báo trước $\tau$. Từ đây giả sử $\tau > 0$ hầu chắc chắn.
 
 Đặt $Y = 1 - e^{-\tau}$, với $e^{-\infty} = 0$, và $M_t = \mathbb{E}[Y \mid \mathcal{F}_t]$, được lấy liên tục nhờ @thm:mrep-martingale. Quá trình $A_t = 1 - e^{-(t \wedge \tau)}$ liên tục và thích nghi, và $Y - A_t = e^{-(t \wedge \tau)} - e^{-\tau}$. Vậy
 $$ Z_t = M_t - A_t = \mathbb{E} \big[ e^{-(t \wedge \tau)} - e^{-\tau} \, \big| \, \mathcal{F}_t \big] $$
-liên tục, với $0 \le Z_t \le e^{-t}$ với mọi $t$, hầu chắc chắn. Trên biến cố $\{ \tau \le t \}$ thuộc $\mathcal{F}_t$, biến bên trong trung bình có điều kiện bằng $0$, nên $Z_t = 0$ ở đó. Do tính liên tục, $Z_t = 0$ với mọi $t \ge \tau$, hầu chắc chắn.
+liên tục, và $0 \le Z_t \le e^{-t}$ với mọi $t$, hầu chắc chắn. Trên biến cố $\{ \tau \le t \}$ thuộc $\mathcal{F}_t$, biến bên trong trung bình có điều kiện bằng $0$, nên $Z_t = 0$ ở đó. Do tính liên tục, $Z_t = 0$ với mọi $t \ge \tau$, hầu chắc chắn.
 
 Đặt $\rho = \inf \{ t : Z_t = 0 \}$, một thời điểm dừng với $\rho \le \tau$. Với $k \ge 1$, định lý dừng tùy chọn (@thm:ctm-optional-stopping) tại thời điểm bị chặn $\rho \wedge k$ cho $Z_{\rho \wedge k} = \mathbb{E}[e^{-(\rho \wedge k \wedge \tau)} - e^{-\tau} \mid \mathcal{F}_{\rho \wedge k}]$. Biến cố $\{ \rho \le k \}$ thuộc $\mathcal{F}_{\rho \wedge k}$, và trên đó $Z_{\rho \wedge k} = Z_\rho = 0$, nên
 $$ \mathbb{E} \big[ (e^{-\rho} - e^{-\tau}) \mathbf{1}_{\{ \rho \le k \}} \big] = 0 . $$
