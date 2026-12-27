@@ -70,7 +70,7 @@ A solution other than 0 exists if $(\mu - \frac12)^2 = \frac13$. So $\mu = \frac
 ::: solution exr:hske-bridge
 1. By step 2 of the proof of @prop:hske-potential, the operator $G$ with this kernel is the inverse of $u \mapsto -u''$ with $u(0) = u(1) = 0$. So its eigenfunctions are $e_n = \sqrt2 \sin n \pi x$, with the eigenvalues $\frac{1}{n^2 \pi^2}$, and
 $$ \min(x, y) - xy = \sum_{n=1}^\infty \frac{2}{n^2 \pi^2} \sin n\pi x \, \sin n\pi y . $$
-This holds in $L^2([0, 1]^2)$ by @eq:hske-hermitian. The terms are at most $\frac{2}{n^2 \pi^2}$, so the series converges uniformly, and its sum is continuous. Two continuous functions that are equal almost everywhere are equal at each point.
+This holds in $L^2([0, 1]^2)$ by @eq:hske-hermitian. The terms are at most $\frac{2}{n^2 \pi^2}$ in absolute value, so the series converges uniformly, and its sum is continuous. Two continuous functions that are equal almost everywhere are equal at each point.
 2. The left side is $\frac12 - \frac14 = \frac14$. On the right $\sin^2 \frac{n\pi}{2}$ is 1 for odd $n$ and 0 for even $n$. So $\frac14 = \frac{2}{\pi^2} \sum_{n \text{ odd}} \frac{1}{n^2}$, and $\sum_{m \ge 1} \frac{1}{(2m - 1)^2} = \frac{\pi^2}{8}$.
 :::
 
@@ -93,7 +93,7 @@ and $V V^*$ has the kernel $\int_0^1 v(x, y) v(z, y) \, dy = \min(x, z)$.
 1. By @thm:hske-schmidt $E_N^2 = \frac{1}{\pi^4} \sum_{n > N} (n - \frac12)^{-4}$. The function $x^{-4}$ is convex, so its value at the middle of an interval is at most its mean over the interval. Hence
 $$ \sum_{n > N} \Big( n - \frac12 \Big)^{-4} \le \int_N^\infty x^{-4} \, dx = \frac{1}{3 N^3} . $$
 The function falls, so $(n - \frac12)^{-4} \ge \int_{n - 1/2}^{n + 1/2} x^{-4} \, dx$, and the sum is at least $\int_{N + 1/2}^\infty x^{-4} \, dx = \frac{1}{3 (N + \frac12)^3}$.
-2. For $N = 1507$ the upper bound is $0.99993 \cdot 10^{-6}$. For $N = 1506$ the lower bound is $1.00042 \cdot 10^{-6}$. The error $E_N$ falls with $N$.
+2. For $N = 1507$ the upper bound is $0.99993 \cdot 10^{-6}$. For $N = 1506$ the lower bound is $1.000428 \cdot 10^{-6}$. The error $E_N$ falls with $N$.
 :::
 
 ::: solution exr:hske-circle

@@ -1,0 +1,5 @@
+# The labels of figs/C7/c7-wmat-triangles.py in Vietnamese.
+'(a)~halves, cost 3': '(a)~các số một nửa, chi phí 3'
+'(b)~a moat, cost 12': '(b)~một con hào, chi phí 12'
+alt:
+  c7-wmat-triangles: 'Hai khung với các tam giác a, b, c và d, e, f. Bên trái: sáu cạnh của hai tam giác vẽ nét liền, với số 1/2 ở ab và ở ef, và chín cạnh giữa hai tam giác vẽ nét chấm. Bên phải: quanh mỗi đỉnh có một hình tròn màu xám, và các hình tròn của một tam giác chạm nhau. Một vành sáng có viền nét đứt bao quanh ba hình tròn của a, b và c. Các cạnh ab, cd và ef vẽ đậm, và cd vượt qua vành này.'

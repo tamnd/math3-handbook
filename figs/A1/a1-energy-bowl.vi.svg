@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.35pt" viewBox="0 0 378.1 140.35">
 <!-- figure a1-energy-bowl from figs/A1/a1-energy-bowl.py, function bowl; fig:energy-bowl -->
-<metadata id="m3-figure">{"name": "a1-energy-bowl", "source": "figs/A1/a1-energy-bowl.py", "function": "bowl", "labels": ["fig:energy-bowl"], "sha256": "420fa4b6e6b5707185c261a3176cf86393e105a1978dce19ce4cc32c2e47235e", "alt": "Two panels of level ellipses with a zigzag path toward the centre. On the round bowl the path reaches the centre in a few steps; on the long bowl it zigzags many times."}</metadata>
+<metadata id="m3-figure">{"name": "a1-energy-bowl", "source": "figs/A1/a1-energy-bowl.py", "function": "bowl", "labels": ["fig:energy-bowl"], "sha256": "420fa4b6e6b5707185c261a3176cf86393e105a1978dce19ce4cc32c2e47235e", "alt": "Hai phần gồm các elip mức với một đường đi zíc zắc về phía tâm. Trên cái bát tròn, đường đi đến tâm sau vài bước; trên cái bát dài, nó đi zíc zắc nhiều lần."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

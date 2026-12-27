@@ -1,0 +1,12 @@
+key: bellareetal1996
+type: article
+authors: [Mihir Bellare, Don Coppersmith, Johan Håstad, Marcos Kiwi, Madhu Sudan]
+title: "Linearity testing in characteristic two"
+journal: IEEE Transactions on Information Theory
+volume: 42
+number: 6
+year: 1996
+pages: 1781-1795
+doi: 10.1109/18.556674
+open: false
+note: Relates the rejection probability of the Blum-Luby-Rubinfeld test to the distance to the nearest linear function over the field with two elements, with Fourier analysis.

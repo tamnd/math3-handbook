@@ -1,0 +1,10 @@
+# The labels of figs/G16/g16-redu-two-bodies.py in Vietnamese.
+'(a)~two bodies on a line': '(a)~hai vật trên một đường thẳng'
+'(b)~the count of the dimensions': '(b)~cách đếm số chiều'
+'dimension 4': 'số chiều 4'
+'dimension 3': 'số chiều 3'
+'dimension 2': 'số chiều 2'
+'fix $P$': 'cố định $P$'
+'forget $Q$': 'bỏ đi $Q$'
+alt:
+  g16-redu-two-bodies: "Hai khung. Khung bên trái cho thấy hai đường sóng trên một trục thời gian, một đường màu xanh lam dao động mạnh và một đường màu cam dao động nhẹ, quanh một đường nét đứt đi lên chậm. Khung bên phải cho thấy ba hộp, hộp này dưới hộp kia, với các chữ Q, P, r, p, rồi Q, r, p, rồi r, p, và các mũi tên giữa chúng với các chữ cố định P và bỏ đi Q."

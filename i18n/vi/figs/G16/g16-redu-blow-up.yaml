@@ -1,0 +1,4 @@
+# The labels of figs/G16/g16-redu-blow-up.py in Vietnamese.
+'(b)~the blow-up': '(b)~phép nổ'
+alt:
+  g16-redu-blow-up: "Hai khung. Bên trái là một tam giác vuông với một tam giác nhỏ được tô ở góc tại gốc tọa độ. Bên phải là cùng tam giác đó nhưng không có góc này. Cạnh nghiêng mới có màu cam và mang nhãn a, hai cạnh trên các trục mang nhãn pi trừ a, và cạnh dài mang nhãn pi."

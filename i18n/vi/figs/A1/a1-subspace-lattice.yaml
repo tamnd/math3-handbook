@@ -3,3 +3,5 @@
 (b)~a line, dim 1: (b)~đường thẳng, 1 chiều
 (c)~a plane, dim 2: (c)~mặt phẳng, 2 chiều
 (d)~$\mathbb{R}^3$, dim 3: (d)~$\mathbb{R}^3$, 3 chiều
+alt:
+  a1-subspace-lattice: 'Bốn phần trong không gian. Một chấm duy nhất tại gốc tọa độ; một đường thẳng qua gốc tọa độ; một mặt phẳng nghiêng qua gốc tọa độ chứa đường thẳng đó; và một hình lập phương tô nền quanh gốc tọa độ, thay cho cả không gian, với mặt phẳng và đường thẳng ở bên trong.'

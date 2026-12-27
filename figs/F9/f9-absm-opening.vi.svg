@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.43pt" height="131.27pt" viewBox="0 0 358.43 131.27">
 <!-- figure f9-absm-opening from figs/F9/f9-absm-opening.py, function opening; fig:absm-opening -->
-<metadata id="m3-figure">{"name": "f9-absm-opening", "source": "figs/F9/f9-absm-opening.py", "function": "opening", "labels": ["fig:absm-opening"], "sha256": "98c781a8bdabf7380fce2c3f9b3c89724834e1e758e56d11516c81b6a9b43550", "alt": "Five rows, V_0 to V_4 from the bottom up. V_0 has no dot, V_1 has one, V_2 two, V_3 four and V_4 sixteen. The dots of a row that are also in the row below are hollow, and the new ones are filled. In the row of V_4 two dots have a ring, b = {V_2} in the middle and a = V_3 at the right end. Above the row is a hollow square for the pair {a, b}, joined to the two dots by dashed lines, with the words not in V_4."}</metadata>
+<metadata id="m3-figure">{"name": "f9-absm-opening", "source": "figs/F9/f9-absm-opening.py", "function": "opening", "labels": ["fig:absm-opening"], "sha256": "98c781a8bdabf7380fce2c3f9b3c89724834e1e758e56d11516c81b6a9b43550", "alt": "Năm hàng, từ V_0 đến V_4 kể từ dưới lên. V_0 không có chấm nào, V_1 có một, V_2 có hai, V_3 có bốn và V_4 có mười sáu chấm. Các chấm của một hàng mà cũng thuộc hàng dưới là chấm rỗng, và các chấm mới là chấm đặc. Trong hàng của V_4, hai chấm được khoanh tròn, b = {V_2} ở giữa và a = V_3 ở đầu bên phải. Phía trên hàng này là một hình vuông rỗng cho cặp {a, b}, được nối với hai chấm bằng các đường nét đứt, với ghi chú rằng cặp này không thuộc V_4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

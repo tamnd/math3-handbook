@@ -54,7 +54,7 @@ The singular values of the kernels of @ex:hske-powers for $r = 0, 1, 2$, with lo
 
 Can the exponent $r + \frac12$ in the theorem be larger? No. For $r \ge 0$ let
 $$ c(t) = \sum_{j \ge 1} \frac{e^{2\pi i j t}}{j^{r + 1/2} \log(j + 1)} , \qquad k(x, y) = c(x - y) \quad \text{on } [0, 1]^2 . $$
-The numbers $\sum_j j^{2r} \cdot \frac{1}{j^{2r + 1} \log^2(j + 1)}$ have a finite sum, so the series can be differentiated $r$ times in $L^2$, and $k$ satisfies the hypothesis. By part 2 of @prop:hske-kernel-expansion, with $a_j(x) = e^{2 \pi i j x}$ and $b_j(y) = e^{2 \pi i j y}$, the singular values are $s_n = \frac{1}{n^{r + 1/2} \log(n + 1)}$. So $n^{r + 1/2 + \varepsilon} s_n \to \infty$ for each $\varepsilon > 0$.
+The sum $\sum_j j^{2r} \cdot \frac{1}{j^{2r + 1} \log^2(j + 1)}$ is finite, so the series can be differentiated $r$ times in $L^2$, and $k$ satisfies the hypothesis. By part 2 of @prop:hske-kernel-expansion, with $a_j(x) = e^{2 \pi i j x}$ and $b_j(y) = e^{2 \pi i j y}$, the singular values are $s_n = \frac{1}{n^{r + 1/2} \log(n + 1)}$. So $n^{r + 1/2 + \varepsilon} s_n \to \infty$ for each $\varepsilon > 0$.
 
 ## The exact rate for a jump on the diagonal
 

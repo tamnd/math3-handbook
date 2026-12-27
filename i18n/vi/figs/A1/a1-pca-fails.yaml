@@ -2,3 +2,5 @@
 '(a)~no preferred direction': '(a)~không có hướng ưu tiên'
 '(b)~a curve': '(b)~một đường cong'
 '(c)~an outlier': '(c)~một điểm ngoại lai'
+alt:
+  a1-pca-fails: 'Ba phần. Bên trái: mười hai điểm cách đều trên một đường tròn, một đường tròn bao quanh chúng và hai mũi tên vuông góc dài bằng nhau. Ở giữa: mười chín điểm trên ba phần tư đường tròn, hở ở phía dưới, với một mũi tên ngang dài và một mũi tên đứng ngắn hơn đi từ trung bình, nằm bên trong cung. Bên phải: năm điểm đi lên về phía phải và một điểm ở xa tại (10, 0); mũi tên dài nay chỉ xuống bên phải.'

@@ -1,0 +1,11 @@
+key: openai2026matchpsd
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "Exponential PSD rank of positively shifted matching matrices"
+series: "Preprint of October 5, 2026"
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Exponential-PSD-rank-of-positively-shifted-matching-matrices-October-5-2026/shifted-matching-psd.pdf
+open: true
+note: Claims that each semidefinite lift of the perfect matching polytope of the complete graph has exponential size. Not refereed.

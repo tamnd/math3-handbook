@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-girs-drift.py in Vietnamese.
+alt:
+  p6-girs-drift: "Hai khung. Khung thứ nhất vẽ hai mươi đường đi ngẫu nhiên bắt đầu ở 0 tại thời điểm 0 và chạy đến thời điểm 20, cùng một đường ngang ở độ cao 1. Bảy đường có màu chạm hoặc vượt qua đường ngang, phần lớn là sớm, và mọi đường đều trôi xuống, kết thúc giữa khoảng -15 và -3. Khung thứ hai vẽ một đường cong nét liền đi lên từ 0 rồi chững lại ngay dưới một đường nét đứt ở khoảng 0.37, và một đường cong nét chấm đi lên nhanh hơn và tiếp tục leo dần về phía 1."

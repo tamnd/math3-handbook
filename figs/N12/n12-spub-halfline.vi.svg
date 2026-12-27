@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.51pt" height="133.23pt" viewBox="0 0 374.51 133.23">
 <!-- figure n12-spub-halfline from figs/N12/n12-spub-halfline.py, function halfline; fig:spub-halfline -->
-<metadata id="m3-figure">{"name": "n12-spub-halfline", "source": "figs/N12/n12-spub-halfline.py", "function": "halfline", "labels": ["fig:spub-halfline"], "sha256": "51814532df64c5d6e31201f9e75c4dcb3dca625baa207b94b879cac88bfe68ea", "alt": "Two panels. Left: three sine waves starting at 0 at the origin, with frequencies 1/2, 1 and 2, the slowest making one full oscillation, an arch and a trough, over the interval and the fastest four full oscillations; none decays. Right: the curve x e^(-x^2/2), which rises to about 0.61 at x = 1 and decays, with dots of its sine transform lying on it."}</metadata>
+<metadata id="m3-figure">{"name": "n12-spub-halfline", "source": "figs/N12/n12-spub-halfline.py", "function": "halfline", "labels": ["fig:spub-halfline"], "sha256": "51814532df64c5d6e31201f9e75c4dcb3dca625baa207b94b879cac88bfe68ea", "alt": "Hai phần. Bên trái: ba sóng sin bắt đầu từ 0 tại gốc tọa độ, với tần số 1/2, 1 và 2, sóng chậm nhất thực hiện một dao động trọn vẹn, gồm một cung lồi lên và một cung lõm xuống, trên khoảng này, còn sóng nhanh nhất thực hiện bốn dao động trọn vẹn; không sóng nào tắt dần. Bên phải: đường cong x e^(-x^2/2), tăng tới khoảng 0.61 tại x = 1 rồi giảm, với các chấm của phép biến đổi sin của nó nằm trên đường cong."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

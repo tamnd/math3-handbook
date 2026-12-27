@@ -1,0 +1,9 @@
+title: Phép rút gọn symplectic
+budget: 34
+concepts: [symplectic-reduction, reduced-phase-space, polygon-space, duistermaat-heckman-theorem, symplectic-cut, symplectic-blow-up]
+figures: [g16-redu-two-bodies, g16-redu-slice, g16-redu-hopf, g16-redu-quadrilateral, g16-redu-levels, g16-redu-cone, g16-redu-cut, g16-redu-blow-up]
+sources: [mcduffsalamon2017, cannasdasilva2001, marsdenweinstein1974, meyer1973, duistermaatheckman1982, lerman1995, kapovichmillson1996, hausmannknutson2000, sjamaarlerman1991]
+source: content/G16-symplectic-geometry/06-reduction/chapter.yaml
+source_hash: "d37d4b9d"
+translator: agent
+reviewed_by: ""

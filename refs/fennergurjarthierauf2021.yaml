@@ -1,0 +1,13 @@
+key: fennergurjarthierauf2021
+type: article
+authors: [Stephen Fenner, Rohit Gurjar, Thomas Thierauf]
+title: Bipartite perfect matching is in quasi-NC
+journal: SIAM Journal on Computing
+volume: 50
+number: 3
+year: 2021
+pages: STOC16-218-STOC16-235
+doi: 10.1137/16M1097870
+url: https://arxiv.org/abs/1601.06319
+open: true
+note: Removes the random choice from the isolation lemma for bipartite graphs, with weights that are larger than a polynomial.

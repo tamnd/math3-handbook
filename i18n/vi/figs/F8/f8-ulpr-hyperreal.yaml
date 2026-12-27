@@ -1,0 +1,4 @@
+# The labels of figs/F8/f8-ulpr-hyperreal.py in Vietnamese.
+'$\text{magnification } 1 / \varepsilon$': '$\text{độ phóng đại } 1 / \varepsilon$'
+alt:
+  f8-ulpr-hyperreal: "Bên dưới: một đường thẳng nằm ngang mang tên *R với các điểm được đánh dấu r - 1, r và r + 1. Một đường tròn nhỏ bao quanh điểm r, và hai đường mảnh đi từ đó lên một đường tròn lớn, là thấu kính. Trong thấu kính, một đoạn của đường thẳng hiện ra với bốn điểm cách đều nhau: r trừ epsilon, r, r cộng epsilon và r cộng 2 epsilon. Một nhãn cho biết độ phóng đại là 1 trên epsilon."

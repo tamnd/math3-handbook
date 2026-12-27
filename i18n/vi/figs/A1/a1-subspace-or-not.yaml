@@ -3,3 +3,5 @@
 (b)~misses 0: (b)~không chứa 0
 (c)~two axes: (c)~hai trục
 (d)~a quarter plane: (d)~một góc phần tư
+alt:
+  a1-subspace-or-not: 'Bốn hình nhỏ của mặt phẳng. Một đường thẳng qua gốc tọa độ với hai điểm và tổng của chúng nằm trên đó. Một đường thẳng không qua gốc tọa độ, với hai điểm của nó có tổng nằm ngoài đường thẳng. Hai trục, với một điểm trên mỗi trục và tổng của chúng nằm ngoài cả hai. Một góc phần tư, với một vectơ ở trong và vectơ đối của nó ở ngoài.'

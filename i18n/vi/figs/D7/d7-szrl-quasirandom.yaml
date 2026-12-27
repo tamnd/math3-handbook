@@ -4,3 +4,5 @@
 '(c) 4-cycles': '(c) chu trình 4 đỉnh'
 '(d) common neighbors': '(d) đỉnh kề chung'
 '(e) eigenvalues': '(e) trị riêng'
+alt:
+  d7-szrl-quasirandom: 'Năm hộp: (a) tập lớn ở trên bên trái, (b) mọi đồ thị con ở bên phải nó, (c) chu trình 4 đỉnh ở dưới (b), (d) đỉnh kề chung ở dưới (a), và (e) trị riêng ở bên phải (c). Các mũi tên đi từ (a) đến (b), (c), (d) rồi trở về (a), và hai mũi tên nối (c) và (e) theo cả hai chiều.'

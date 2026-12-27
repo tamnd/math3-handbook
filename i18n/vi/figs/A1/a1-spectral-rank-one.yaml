@@ -2,3 +2,5 @@
 (a)~split along $\mathbf{q}_1, \mathbf{q}_2$: (a)~tách theo $\mathbf{q}_1, \mathbf{q}_2$
 (b)~stretch by 4 and 2: (b)~nhân với 4 và 2
 (c)~add: (c)~cộng
+alt:
+  a1-spectral-rank-one: 'Ba phần. Vectơ x = (1, 0) được tách thành các phần dọc theo q1 và q2; các phần được kéo giãn 4 lần và 2 lần; các phần đã kéo giãn cộng lại thành S x = (3, 1).'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.4pt" height="146.85pt" viewBox="0 0 378.4 146.85">
 <!-- figure p8-tcd-opening from figs/P8/p8-tcd-opening.py, function opening; fig:tcd-opening -->
-<metadata id="m3-figure">{"name": "p8-tcd-opening", "source": "figs/P8/p8-tcd-opening.py", "function": "opening", "labels": ["fig:tcd-opening"], "sha256": "e566917cc6c1b854dde55b73ff644c42b051f4f756ec1f08457e2d2aaa70078f", "alt": "Two panels over the number of ones from 4800 to 5200. (a) A bell curve with its top at 5000 and a small shaded tail from 5100 on. (b) Two curves that are 0 up to 5000. The solid one rises like a root to 10 at 5100 and to 14 at 5200. The dashed one rises slowly to 1.4 at 5100 and to 2.8 at 5200. A thin vertical line at 5100 joins two dots on them."}</metadata>
+<metadata id="m3-figure">{"name": "p8-tcd-opening", "source": "figs/P8/p8-tcd-opening.py", "function": "opening", "labels": ["fig:tcd-opening"], "sha256": "e566917cc6c1b854dde55b73ff644c42b051f4f756ec1f08457e2d2aaa70078f", "alt": "Hai phần theo số tọa độ bằng 1 từ 4800 đến 5200. (a) Một đường cong hình chuông có đỉnh tại 5000 và một phần đuôi nhỏ được tô màu từ 5100 trở lên. (b) Hai đường cong bằng 0 cho đến 5000. Đường nét liền tăng như một căn bậc hai đến 10 tại 5100 và đến 14 tại 5200. Đường nét đứt tăng chậm đến 1.4 tại 5100 và đến 2.8 tại 5200. Một đường mảnh thẳng đứng tại 5100 nối hai chấm trên chúng."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

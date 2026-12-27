@@ -1,0 +1,11 @@
+key: dueck1978
+type: article
+authors: [Gunter Dueck]
+title: "Maximal error capacity regions are smaller than average error capacity regions for multi-user channels"
+journal: Problems of Control and Information Theory
+volume: 7
+number: 1
+year: 1978
+pages: 11-19
+open: false
+note: Shows that for two senders the region for the largest error can be smaller than the one for the average error. The lecture notes elgamalkim2010 cite it for this.

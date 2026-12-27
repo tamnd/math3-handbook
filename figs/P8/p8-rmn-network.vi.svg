@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.58pt" height="122.78pt" viewBox="0 0 376.58 122.78">
 <!-- figure p8-rmn-network from figs/P8/p8-rmn-network.py, function network; fig:rmn-network -->
-<metadata id="m3-figure">{"name": "p8-rmn-network", "source": "figs/P8/p8-rmn-network.py", "function": "network", "labels": ["fig:rmn-network"], "sha256": "f9f465b004d54236a2885c811e9d33bc632ef1329f5d80316e599bddfbbfe508", "alt": "Three panels. (a) A square with dots without any pattern. (b) The same square after the sort: the lower left and the upper right quarter have about three times as many dots as the other two. (c) The sorted entries have two flat parts near the dashed lines at -1 and 1, with a jump between them at the middle of the axis."}</metadata>
+<metadata id="m3-figure">{"name": "p8-rmn-network", "source": "figs/P8/p8-rmn-network.py", "function": "network", "labels": ["fig:rmn-network"], "sha256": "f9f465b004d54236a2885c811e9d33bc632ef1329f5d80316e599bddfbbfe508", "alt": "Ba phần. (a) Một hình vuông với các chấm không theo quy luật nào. (b) Cũng hình vuông đó sau khi sắp xếp: phần tư dưới bên trái và phần tư trên bên phải có số chấm nhiều gấp khoảng ba lần hai phần tư còn lại. (c) Các tọa độ đã sắp xếp có hai đoạn phẳng ở gần các đường nét đứt tại -1 và 1, với một bước nhảy giữa chúng ở giữa trục."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
