@@ -41,7 +41,32 @@ For other functions no formula for the path is known. Then a program can find it
 *The path.* From a simple saddle point $z_0$ go a short step in a direction $\omega$ with $f''(z_0) \, \omega^2 < 0$. Then take steps in the direction $-\overline{f'(z)}$, in which $\operatorname{Re} f$ falls fastest. After each step go back to the curve $\operatorname{Im} f = \operatorname{Im} f(z_0)$ with some steps of Newton's method. The following program does this. The argument `f` returns the values of $f$, $f'$ and $f''$.
 
 ```go file=examples/N23/steepest/path.go region=trace
+// Trace follows the path of steepest descent of Re f from the simple saddle
+// point z0 to the side of the direction dir. It returns z0 and n more points
+// with the distance of about h. The function argument returns the value and
+// the first two derivatives.
 func Trace(f func(complex128) (w, d1, d2 complex128),
+    z0, dir complex128, h float64, n int) []complex128 {
+    w0, _, d2 := f(z0)
+    u := cmplx.Sqrt(-1 / d2) // now d2 u^2 = -1
+    if real(u*cmplx.Conj(dir)) < 0 {
+        u = -u
+    }
+    z := z0 + u*complex(h/cmplx.Abs(u), 0)
+    path := []complex128{z0}
+    for {
+        for i := 0; i < 3; i++ { // Newton steps back to Im f = Im w0
+            w, d1, _ := f(z)
+            z -= complex(0, imag(w-w0)) / d1
+        }
+        path = append(path, z)
+        if len(path) > n {
+            return path
+        }
+        _, d1, _ := f(z)
+        z -= complex(h/cmplx.Abs(d1), 0) * cmplx.Conj(d1)
+    }
+}
 ```
 
 *The test.* Before we use a path, we must know that it gives the same integral. There are three points to check.

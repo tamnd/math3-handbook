@@ -24,11 +24,12 @@ func Airy(x complex128, h float64, n int) complex128 {
 // region trace
 // Trace follows the path of steepest descent of Re f from the simple saddle
 // point z0 to the side of the direction dir. It returns z0 and n more points
-// with the distance of about h. The function returns f, f' and f”.
+// with the distance of about h. The function argument returns the value and
+// the first two derivatives.
 func Trace(f func(complex128) (w, d1, d2 complex128),
 	z0, dir complex128, h float64, n int) []complex128 {
 	w0, _, d2 := f(z0)
-	u := cmplx.Sqrt(-1 / d2) // now f''(z0) u^2 = -1
+	u := cmplx.Sqrt(-1 / d2) // now d2 u^2 = -1
 	if real(u*cmplx.Conj(dir)) < 0 {
 		u = -u
 	}
