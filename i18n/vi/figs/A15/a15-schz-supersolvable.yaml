@@ -1,0 +1,9 @@
+# The labels of figs/A15/a15-schz-supersolvable.py in Vietnamese.
+'finite': 'hữu hạn'
+'solvable': 'giải được'
+'supersolvable': 'siêu giải được'
+'nilpotent': 'lũy linh'
+'abelian': 'abel'
+'cyclic': 'cyclic'
+alt:
+  a15-schz-supersolvable: 'Sáu khung lồng nhau, mỗi khung có tên một lớp nhóm và một nhóm. Từ ngoài vào trong: hữu hạn với A5, giải được với A4, siêu giải được với S3, lũy linh với D4, abel với V4, và cyclic với nhóm cyclic cấp 6.'
