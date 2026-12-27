@@ -2,7 +2,7 @@
 title: Rank is dimension
 ---
 
-On a strongly minimal set we now have two measures of size: the Morley rank and the dimension. This section proves that they agree, and that the rank can be computed in families. We first show that algebraic entries add no rank.
+On a strongly minimal set we now have two measures of size: the Morley rank and the dimension. This section proves that they agree, and that the rank can be computed in families.
 
 ::: lemma lem:morr-algebraic-rank (Algebraic entries)
 Let $b$ and $c$ be tuples in $\mathfrak{M}$ with $c \in \operatorname{acl}(A \cup b)$. Then $\operatorname{MR}(b, c / A) = \operatorname{MR}(b / A)$.
@@ -59,8 +59,6 @@ The field $K$ is strongly minimal (@ex:morr-sm-examples). By @thm:acfm-closure t
 
 ::: example ex:morr-cubic (A curve over a line)
 Let $X = \{(x, y) \in \mathbb{C}^2 : y^2 = x^3 - x\}$. The projection to $x$ is onto $\mathbb{C}$. The fiber over $x$ has two points, except over $x = 0, 1, -1$, where it has one (@fig:morr-fibers). So $\operatorname{MR}(X) = \operatorname{MR}(\mathbb{C}) = 1$ by part 6 of @prop:morr-rank-rules. The second way uses fields: if $(x, y) \in X$ and $x$ is transcendental over $\mathbb{Q}$, then $y$ is algebraic over $\mathbb{Q}(x)$, and the transcendence degree of $\mathbb{Q}(x, y)$ is $1$.
-
-For the plane, two algebraically independent numbers $x, y$ give a point of transcendence degree $2$, and no point has more. So $\operatorname{MR}(\mathbb{C}^2) = 2$, as in @ex:morr-plane.
 :::
 
 ::: figure fig:morr-fibers {fig=f8-morr-fibers width=0.72}

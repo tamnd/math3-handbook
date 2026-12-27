@@ -15,7 +15,7 @@ A **pregeometry** is a set $X$ with a map $\operatorname{cl}$ from subsets of $X
 A set $B \subseteq X$ is *independent* if $b \notin \operatorname{cl}(B \setminus \{b\})$ for each $b \in B$. A *basis* of $Y \subseteq X$ is an independent set $B \subseteq Y$ with $Y \subseteq \operatorname{cl}(B)$.
 :::
 
-A vector space with the span is a pregeometry. For a strongly minimal set there is one for each set of parameters.
+A vector space with the span is a pregeometry. So is a strongly minimal set with the algebraic closure.
 
 ::: corollary cor:morr-acl-pregeometry (Algebraic closure on a strongly minimal set)
 Let $D$ be a minimal definable set in $\mathfrak{M}$ that is defined over $A \subseteq M$. For $B \subseteq D$ put $\operatorname{cl}_A(B) = \operatorname{acl}(A \cup B) \cap D$. Then $D$ with $\operatorname{cl}_A$ is a pregeometry.
@@ -74,7 +74,7 @@ Here $\varphi(\mathfrak{N})$ is the set that the formula defines after $f$ is ap
 *Part 4.* Let $\mathfrak{M}$ be a model of size $\kappa$ with a basis $B$. Then $M = \operatorname{acl}(B)$, so $\kappa \leq \lvert B \rvert + \aleph_0$ by part 5 of @prop:mstr-closure-rules. Since $\kappa > \aleph_0$, we get $\lvert B \rvert = \kappa$. So all models of size $\kappa$ have dimension $\kappa$, and part 2 applies.
 :::
 
-@fig:morr-dimension shows part 2. In part 3 the set $K$ must be infinite: in a set without structure each subset is closed, and a finite one is not a model.
+@fig:morr-dimension shows part 2.
 
 ::: figure fig:morr-dimension {fig=f8-morr-dimension width=0.8}
 Two models of a strongly minimal theory with bases of three elements. The bijection of the bases extends to an isomorphism. The picture shows a few of the other elements. It does not show that the extension needs a choice, as for conjugate roots of a polynomial.
@@ -88,7 +88,7 @@ Two models of a strongly minimal theory with bases of three elements. The biject
 4. *The integers with successor.* The closure of $A$ is the union of the chains that meet $A$, by the automorphisms in @ex:morr-sm-examples. So the dimension is the number of the chains. The axioms "$S$ is a bijection without finite cycles" have one model of each uncountable size, so they are complete (@thm:mstr-vaught). So the countable models of the theory have $1, 2, 3, \dots$ or $\aleph_0$ chains, and there are $\aleph_0$ of them up to isomorphism.
 :::
 
-A second way to see that this theory is not $\aleph_0$-categorical is to count types: $S_1(\{0\})$ is infinite in @ex:omty-successor. Chapter 11 shows how a strongly minimal set controls the models of each theory in a countable language that is categorical in an uncountable size.
+Chapter 11 shows how a strongly minimal set controls the models of each theory in a countable language that is categorical in an uncountable size.
 
 ::: check chk:morr-pregeometry
 

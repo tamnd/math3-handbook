@@ -10,9 +10,9 @@ A point, a curve with some of its points, and a plane with some of the disjoint 
 
 Morley turned this count into a definition that needs no algebra. A nonempty definable set has rank at least $0$. It has rank at least $\alpha + 1$ if it contains infinitely many disjoint definable sets of rank at least $\alpha$. The number that comes out is an ordinal, or there is no bound at all. In $\mathbb{C}^2$ it gives $0$, $1$ and $2$ for the three sets above.
 
-This chapter builds the rank and uses it. A definable set with a rank splits into finitely many parts that cannot be split again, and their number is the degree. In a countable language every formula has a rank exactly when there are only countably many types over each countable set. The simplest infinite sets, those of rank $1$ and degree $1$, carry a dimension with bases, as vector spaces do. For groups and fields the rank is a strong condition. An infinite field with a rank is algebraically closed.
+A definable set with a rank splits into finitely many parts that cannot be split again, and their number is the degree. In a countable language every formula has a rank exactly when there are only countably many types over each countable set. The simplest infinite sets, those of rank $1$ and degree $1$, carry a dimension with bases, as vector spaces do. For groups and fields the rank is a strong condition. An infinite field with a rank is algebraically closed.
 
-Section 10.1 counts disjoint parts in examples. Section 10.2 defines the rank, and Section 10.3 defines the degree and the rank of a type. Section 10.4 compares the rank with the number of types. Section 10.5 studies strongly minimal sets, and Section 10.6 builds bases in them. Section 10.7 proves that the rank of a tuple in a strongly minimal theory is its dimension. Section 10.8 turns to groups. Section 10.9 proves the theorem of Macintyre on fields.
+Sections 10.1 to 10.3 define the rank and the degree. Section 10.4 compares the rank with the number of types. Sections 10.5 to 10.7 study strongly minimal sets, their bases and their dimension. Sections 10.8 and 10.9 turn to groups and fields.
 
 ## Goals
 

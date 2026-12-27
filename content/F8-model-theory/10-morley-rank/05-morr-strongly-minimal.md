@@ -2,7 +2,7 @@
 title: Strongly minimal sets
 ---
 
-The smallest infinite definable sets are those of rank $1$ and degree $1$. Each definable subset of such a set is finite or cofinite. This section shows that they carry an exchange property like that of vector spaces.
+The smallest infinite definable sets are those of rank $1$ and degree $1$. This section shows that they carry an exchange property like that of vector spaces.
 
 ::: definition def:morr-strongly-minimal (Minimal and strongly minimal sets)
 Let $\mathfrak{M}$ be a structure, and let $\varphi(x, a)$ be a formula with parameters $a$ in $M$ that defines an infinite set $D \subseteq M^n$.
@@ -31,7 +31,7 @@ Let $\varphi(x, a)$ define an infinite set in $\mathfrak{M}$. These are equivale
 *2 implies 1.* Let $\mathfrak{N}$ be an elementary extension of $\mathfrak{M}$, and $\mathfrak{N}'$ an $\aleph_0$-saturated elementary extension of $\mathfrak{N}$. For $b$ in $N$ the formulas $\varphi(x, a) \wedge \psi(x, b)$ and $\varphi(x, a) \wedge \neg \psi(x, b)$ do not both have rank $1$ in $\mathfrak{N}'$. So one of them has finitely many solutions in $\mathfrak{N}'$, and then in $\mathfrak{N}$.
 :::
 
-By test 3 the formula $\varphi(x, a) \wedge \psi(x, b)$ has infinitely many solutions if and only if it has more than $k$. So "infinitely many" is expressed by a formula in $b$. Test 4 needs only automorphisms.
+By test 3 the formula $\varphi(x, a) \wedge \psi(x, b)$ has infinitely many solutions if and only if it has more than $k$. So "infinitely many" is expressed by a formula in $b$.
 
 ::: example ex:morr-sm-examples (Four strongly minimal theories)
 In each case let $c, c'$ be elements of a model $\mathfrak{N}$ that are not algebraic over $A$.

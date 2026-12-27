@@ -75,8 +75,6 @@ Otherwise each $i$ has finitely many such $j$. Then we choose indices $i_0 < i_1
 *Part 6.* The sizes of the fibers have a finite bound $k$. Otherwise the formulas "$y$ has at least $m$ preimages under $f$" for $m \geq 1$ form a partial type over a finite set. An element of $\mathfrak{M}$ would realize it by @lem:mtyp-one-variable, and its fiber would be infinite. By part 5 it is enough to show by induction on $\alpha$ that $\operatorname{MR}(X') \geq \alpha$ gives $\operatorname{MR}(f(X')) \geq \alpha$ for each definable $X' \subseteq X$. For $\alpha = 0$ and for limits this is direct. Let $X_0, X_1, \dots \subseteq X'$ be disjoint of rank at least $\alpha$. By induction the sets $f(X_i)$ have rank at least $\alpha$. A point $y$ lies in at most $k$ of them, since it has at most $k$ preimages. By part 4, $\operatorname{MR}(f(X')) \geq \alpha + 1$.
 :::
 
-The images $f(X_i)$ in part 6 can meet each other, and this is why part 4 is there.
-
 ## Three computations
 
 ::: example ex:morr-plane (Curves and the plane)

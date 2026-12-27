@@ -13,7 +13,7 @@ Work in the field $\mathbb{C}$. A point contains one nonempty set, so its size i
 
 The parabola $C_0 = \{(x, y) : y = x^2\}$ is the image of $\mathbb{C}$ under the definable injection $x \mapsto (x, x^2)$. This map carries definable subsets to definable subsets and disjoint sets to disjoint sets. So the parabola has the same size as the line. The curves
 $$ C_c = \{(x, y) : y = x^2 + c\} \qquad (c \in \mathbb{C}) $$
-are disjoint, since $c = y - x^2$ is fixed by the point. So the plane has size at least $2$. Section 10.2 shows that it does not have size at least $3$. This needs an argument, since the plane has many more definable subsets than these curves.
+are disjoint, since $c = y - x^2$ is fixed by the point. So the plane has size at least $2$. Section 10.2 shows that it does not have size at least $3$.
 :::
 
 Two things can go wrong with the rule, and both have a cure.

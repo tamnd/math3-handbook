@@ -58,14 +58,14 @@ The fibers of $f$ are cosets of the kernel. So $\operatorname{MR}(f(G)) = \opera
 
    *Outside finitely many cosets.* Let $u, u' \notin 2W'$. Take bases of $W'$ that contain $u$ and $u'$. Some automorphism is the identity on $W$, maps $u$ to $u' + w' - w$ and maps the other elements of the first basis to those of the second. It maps $c$ to $c'$. So all elements outside the finite union $W + G_2$ of cosets have one type over $A$.
 
-   *Inside $G_2$.* Let $c, c' \in G_2 \setminus W$. Then $u = 2v$ and $u' = 2v'$ are not $0$, and $w' - w \in W \cap G_2 = 2W$, say $w' - w = 2t$. As before, some automorphism is the identity on $W$ and maps $v$ to $v' + t$. It maps $c$ to $c'$. So a definable subset of $G_2$ is finite or cofinite in $G_2$, in each $\mathfrak{N}$. So $G_2$ is strongly minimal, and each coset has rank $1$ too. The quotient $G/G_2$ is a copy of $G_2$.
+   *Inside $G_2$.* Let $c, c' \in G_2 \setminus W$. Then $u = 2v$ and $u' = 2v'$ are not $0$, and $w' - w \in W \cap G_2 = 2W$, say $w' - w = 2t$. As before, some automorphism is the identity on $W$ and maps $v$ to $v' + t$. It maps $c$ to $c'$. So a definable subset of $G_2$ is finite or cofinite in $G_2$, in each $\mathfrak{N}$. So $G_2$ is strongly minimal, and each coset has rank $1$ too.
 
    *The result.* There are infinitely many cosets of $G_2$, so $\operatorname{MR}(G) \geq 2$. Of two disjoint definable sets, one lies in finitely many cosets, so its rank is at most $1$. So $\operatorname{MR}(G) = 2$ and $\operatorname{MD}(G) = 1$. By part 1 of @thm:morr-chains, $G$ is connected. The same automorphisms with a countable $W$ show that there are countably many $1$-types over a countable set, so $G$ is ω-stable.
 :::
 
 ## Types over a model are definable
 
-The degree of a connected group is $1$. The proof lets the group act on types, and it needs a lemma that says that a type over a model can be handled by formulas. Chapter 12 uses this lemma again.
+A connected group has degree $1$. The proof lets the group act on types, and it needs a lemma on types over a model.
 
 ::: lemma lem:morr-type-definable (Types are definable)
 Let $\mathfrak{M}$ be a model of an ω-stable theory, let $p \in S_n(M)$, and let $\varphi(x, y)$ be an $\mathcal{L}$-formula. Then the set $\{b : \varphi(x, b) \in p\}$ is definable in $\mathfrak{M}$.
@@ -101,7 +101,7 @@ Let $b_0, \dots, b_{i-1}$ be given. Since $b_j p = p$, the formula $b_j x \in X$
 *Too many types.* By compactness some elementary extension contains elements $a_r, b_r$ for $r \in \mathbb{Q}$ with $b_s a_r \in X$ if and only if $s < r$. Let $A$ consist of all $b_s$ and of the parameters of $X$. For each real number $t \notin \mathbb{Q}$ the formulas $b_s x \in X$ for $s < t$ and $b_s x \notin X$ for $s > t$ form a partial type: finitely many of them are satisfied by $a_r$ for a rational $r$ close enough to $t$. For $t < t'$ some rational $s$ is between them, and the two types disagree on $b_s x \in X$. So there are $2^{\aleph_0}$ types over the countable set $A$, a contradiction. So $\operatorname{MD}(G) = 1$. The last statement follows from part 1 of @thm:morr-chains.
 :::
 
-Here the group turned two types into an order. Chapter 12 shows that stable theories have no formula that orders an infinite set in this way.
+Chapter 12 shows that a stable theory has no formula that orders an infinite sequence in this way.
 
 ::: check chk:morr-groups
 

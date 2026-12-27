@@ -71,12 +71,8 @@ Let $\mathfrak{M}$ be a structure and $A \subseteq M$.
 *Part 3.* Let $\varphi_1, \dots, \varphi_d$ define a decomposition as in @thm:morr-degree, with parameters in $M$. By part 2 there is a type $p_i \in S_n(M)$ of rank $\alpha$ with $\varphi_i \in p_i$. The degree of $\varphi_i$ is $1$, so by part 1 it is the only one. The types $p_1, \dots, p_d$ are different, since the sets are disjoint. A type that contains $\varphi$ contains one of the $\varphi_i$. So there are exactly $d$ types. For the second statement let $\varphi$ be in $p$ with $\operatorname{MR}(\varphi) = \operatorname{MR}(p)$. Then $p$ contains one of the $\varphi_i$, and this formula has degree $1$.
 :::
 
-So one formula with its rank and degree decides all others. Section 10.4 counts types in this way.
-
 ::: example ex:morr-type-degree (Degree 2 over a small set)
 Let $E$ have exactly two classes on $M$, both infinite. Over $\emptyset$ there is only one $1$-type $p$, since for any two elements of $M$ some automorphism moves one to the other. The formula $x = x$ is in $p$, and each formula in $p$ defines all of $M$. So $\operatorname{MR}(p) = 1$ and $\operatorname{MD}(p) = 2$. Over a set $A$ with one element $a$ there are two types of rank $1$, given by $E(x, a)$ with $x \neq a$ and by $\neg E(x, a)$. Both have degree $1$. The number of the types of rank $1$ over $M$ is $2$, as part 3 says.
-
-The case of infinitely many infinite classes gives a second way to see rank $2$. For the countable model $M$ of @ex:morr-classes, there are three kinds of types in $S_1(M)$. Each $m \in M$ has one type, of rank $0$. Each class $C$ has one type "$x$ is a new element of $C$", of rank $1$. There is one type "$x$ is in a new class", of rank $2$. An automorphism argument in an elementary extension shows that there are no others.
 :::
 
 ::: check chk:morr-degree

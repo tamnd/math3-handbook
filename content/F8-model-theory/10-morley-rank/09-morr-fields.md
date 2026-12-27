@@ -13,7 +13,7 @@ Here a field is *definable* if its set and its two operations are definable. The
 ::: proof
 *Step 1: the additive group is connected.* Let $I = (K, +)^\circ$. It has finite index in the infinite group $K$, so $I \neq 0$. For $c \in K$ with $c \neq 0$ the map $x \mapsto cx$ is a definable automorphism of $(K, +)$, so $cI = I$. So $I$ is a nonzero ideal of the field $K$, and $I = K$.
 
-*Step 2: the multiplicative group is connected.* By @prop:morr-connected-degree and step 1, $\operatorname{MD}(K) = 1$. The set $K^\times = K \setminus \{0\}$ has the same rank and degree. By part 1 of @thm:morr-chains a definable subgroup of finite index $m$ in $K^\times$ satisfies $1 = m \cdot \operatorname{MD}(H)$, so $m = 1$.
+*Step 2: the multiplicative group is connected.* By @prop:morr-connected-degree and step 1, $\operatorname{MD}(K) = 1$. The set $K^\times = K \setminus \{0\}$ has the same rank and degree. By part 1 of @thm:morr-chains a definable subgroup $H$ of finite index $m$ in $K^\times$ satisfies $1 = m \cdot \operatorname{MD}(H)$, so $m = 1$.
 
 *Step 3: some maps are onto.* For $n \geq 1$ the map $x \mapsto x^n$ is an endomorphism of $K^\times$. Its kernel is finite, since a polynomial of degree $n$ has at most $n$ roots. By @cor:morr-finite-kernel it is onto. Let $K$ have characteristic $p > 0$. Then $x \mapsto x^p - x$ is an endomorphism of $(K, +)$ with the kernel $\mathbb{F}_p$, so it is onto as well. In particular each element of $K$ is a $p$-th power, and $K$ is perfect (@thm:sepn-perfect-fields).
 
@@ -26,17 +26,17 @@ Here a field is *definable* if its set and its two operations are definable. The
 *Step 7: the contradiction.* Let $\sigma$ generate the group of $L/F$. Since $\zeta \in F$, its norm is $\zeta^q = 1$. By @thm:kumm-hilbert90 there is a $\gamma \in L^\times$ with $\zeta = \gamma / \sigma(\gamma)$. Then $\sigma(\gamma) = \zeta^{-1} \gamma \neq \gamma$, so $\gamma \notin F$. But $\sigma(\gamma^q) = \gamma^q$, so $\gamma^q \in F$. By step 3 for $F$ there is a $c \in F$ with $c^q = \gamma^q$. So $\gamma = \zeta^i c$ for some $i$, and $\gamma \in F$, a contradiction.
 :::
 
+@fig:morr-fields shows the order of the steps.
+
 ::: figure fig:morr-fields {fig=f8-morr-fields width=0.95}
 The steps of the proof. The rank enters only in the first two rows, through the connected component and the degree. The chart leaves out that each statement about $K$ is used for its finite extensions, too.
 :::
-
-@fig:morr-fields shows the order of the steps. The rank gives connected groups, connected groups give onto maps, and onto maps leave no room for cyclic extensions.
 
 ::: example ex:morr-fields-not-stable (Three fields that are not ω-stable)
 The theorem says that the fields $\mathbb{Q}$, $\mathbb{R}$ and $\mathbb{F}_p(t)$ are not ω-stable, since none of them is algebraically closed. In each case one of the maps of step 3 is not onto, and we can see it directly. In $\mathbb{R}$ the nonzero squares form a definable subgroup of index $2$ in $\mathbb{R}^\times$, so $\mathbb{R}^\times$ is not connected. In $\mathbb{Q}^\times$ the squares have infinite index, and in $\mathbb{F}_p(t)$ the element $t$ is not a $p$-th power.
 :::
 
-Macintyre proved the theorem in 1971 [@macintyre1971]. We now ask what a rank says about other groups.
+Macintyre proved the theorem in 1971 [@macintyre1971].
 
 ## Simple groups
 
