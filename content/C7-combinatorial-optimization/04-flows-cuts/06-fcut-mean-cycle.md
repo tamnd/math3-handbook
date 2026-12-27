@@ -4,7 +4,7 @@ title: A strongly polynomial algorithm
 
 By @thm:fcut-optimality a flow is cheapest exactly when its residual network has no negative cycle. So here is an algorithm in one line: *while there is a negative cycle, send as much as possible around it.* Each round makes the flow cheaper. For integral data it stops. But how many rounds does it need?
 
-That depends on the cycles. Take the network of @fig:flw-slow with an extra arc from $t$ to $s$ of cost $-1$ and capacity $2C$, and with the cost 0 on all other arcs. A cheapest circulation is a largest flow from $s$ to $t$ that returns over the extra arc. A bad choice of cycles needs $2C$ rounds, as in D12. Goldberg and Tarjan found that one good rule is enough: *take a cycle whose mean cost is smallest.*
+That depends on the cycles. Add to the network of @fig:flw-slow an arc from $t$ to $s$ of cost $-1$ and capacity $2C$, and give the cost 0 to all other arcs. A bad choice of cycles needs $2C$ rounds, as in D12. Goldberg and Tarjan found that one good rule is enough: *take a cycle whose mean cost is smallest.*
 
 ## Two rounds by hand
 
@@ -47,17 +47,12 @@ $$ \Bigl(1 - \frac1n\Bigr)^{n \ln(2n)} \le e^{-\ln(2n)} = \frac{1}{2n} , $$
 if the algorithm does not stop before. Cut the run into blocks of $K$ rounds. Let $f$ be the flow at the start of a block, $C$ the first cycle of the block, and $f'$ the flow at its end, with $\varepsilon' > 0$ and $\pi'$ as in step 3. The mean of $c_{\pi'}$ on $C$ is $-\varepsilon(f) \le -2n\varepsilon'$. So some arc $e$ of $C$ has $c_{\pi'}(e) \le -2n\varepsilon'$. By step 3 its flow is fixed from the end of the block on. It was not fixed before the block, because the first round changed it. So each block fixes a new arc. After $m$ blocks all arcs are fixed. But a round changes some arcs. So the run ends after at most $mK$ rounds. At the end there is no negative cycle, and the flow is cheapest.
 :::
 
-A round needs the smallest mean of a cycle. By @thm:spst-karp this takes $O(nm)$ steps. So the algorithm needs $O(n^2 m^3 \log n)$ additions, comparisons and divisions, for all real costs and capacities. For rational data all flows are multiples of one fraction, so the numbers stay short. The algorithm is [[strongly-polynomial-algorithm|strongly polynomial]] in the sense of @def:gopt-strongly-polynomial. The first algorithm of this kind is due to Tardos [@tardos1985]. For integral costs with $\lvert c(a) \rvert \le C$ there is a second bound, with a short proof. At the start $\varepsilon \le C$, with $\pi = 0$. If $0 < \varepsilon(f)$, then a cycle has an integral negative cost and at most $n$ arcs, so $\varepsilon(f) \ge \frac1n$. By step 2 this is over after $O(nm \log(nC))$ rounds.
+A round needs the smallest mean of a cycle. By @thm:spst-karp this takes $O(nm)$ steps. So the algorithm needs $O(n^2 m^3 \log n)$ additions, comparisons and divisions, for all real costs and capacities. For rational data all flows are multiples of one fraction, so the numbers stay short. The algorithm is [[strongly-polynomial-algorithm|strongly polynomial]] in the sense of @def:gopt-strongly-polynomial. The first algorithm of this kind is due to Tardos [@tardos1985].
 
-Three facts follow at once.
+Two facts follow at once.
 
-- *Existence.* If there is a feasible flow and no negative cycle of arcs with infinite capacity, there is a cheapest flow. This is a second proof, without linear programming.
 - *Integral flows.* If the capacities and the supplies are integers, start with an integral feasible flow. All rounds send integral amounts. So there is a cheapest flow that is integral, also if the costs are not integers.
 - *Negative costs are welcome.* The algorithm does not ask for a feasible potential at the start, as @alg:fcut-successive does. It finds one at the end.
-
-::: example ex:fcut-mean-transport (The transport again)
-The first plan of @sec:fcut-costs has one negative cycle with the cost $-2$ and four arcs. So $\varepsilon = \frac12$. One round sends 1 ton around it, because the route QZ has room for one ton only. Then $\varepsilon = 0$, and the potential at the end is a list of prices.
-:::
 
 ::: pitfall pit:fcut-cheapest-cycle (The smallest mean is not the smallest cost)
 The cycle with the smallest cost is a natural choice too. But to find it is NP-hard: if all costs are $-1$, it is a longest cycle. The smallest mean is easy to find, and it is the right measure for the proof. In step 1 all arcs of the cycle are equally far from the bound.

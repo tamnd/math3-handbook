@@ -30,6 +30,7 @@ func CutTree(n int, edges []Edge) (tree []Edge, flows int) {
 				class[v] = size
 			}
 		}
+		// endregion
 		for i, l := range links { // a branch on the side of q now hangs on the new class
 			if l.U == x && !side[l.V] {
 				links[i].U = size
@@ -38,7 +39,6 @@ func CutTree(n int, edges []Edge) (tree []Edge, flows int) {
 			}
 		}
 		links = append(links, Edge{x, size, value})
-		// endregion
 		flows++
 	}
 	at := make([]int, n)

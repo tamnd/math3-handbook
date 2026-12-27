@@ -32,7 +32,7 @@ There are 28 pairs of towns. Here is $\lambda$ for all of them.
 
 Check one entry by hand. The roads at H carry $3 + 5 + 3 = 11$, and the roads at B carry $2 + 1 + 5 + 5 = 13$. So $\lambda(B, H) \le 11$. And 11 trucks can go from B to H: 5 on the direct road, 3 over E, 2 over A, and one over C and A. The last one shares the road AC with nobody, and the road AH carries $2 + 1 = 3$ trucks.
 
-The table has 28 entries but only seven different numbers: 3, 4, 5, 6, 7, 9 and 11. The number 3 appears 15 times. Is this an accident of the map? Look at three towns, for example A, B and D. The numbers are $\lambda(A, B) = 7$ and $\lambda(A, D) = \lambda(B, D) = 3$. For C, D, G they are 3, 3, 4. In each triple the two smallest numbers are equal. Here is the reason. A group that contains exactly one of $x$ and $z$ also contains exactly one of $x$ and $y$, or exactly one of $y$ and $z$, wherever the town $y$ is. So
+The table has 28 entries but only seven different numbers: 3, 4, 5, 6, 7, 9 and 11. The number 3 appears 15 times. Is this an accident of the map? Look at three towns, for example A, B and D. The numbers are $\lambda(A, B) = 7$ and $\lambda(A, D) = \lambda(B, D) = 3$. In each triple the two smallest numbers are equal. Here is the reason. A group that contains exactly one of $x$ and $z$ also contains exactly one of $x$ and $y$, or exactly one of $y$ and $z$, wherever the town $y$ is. So
 $$ \lambda(x, z) \ge \min(\lambda(x, y), \lambda(y, z)) . $$ {#eq:fcut-ultra}
 Take the smallest of the three numbers for $\lambda(x, z)$. Then the minimum on the right is not larger than it, and one of the other two numbers equals it.
 

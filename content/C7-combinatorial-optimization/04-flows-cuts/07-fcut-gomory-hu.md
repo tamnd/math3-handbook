@@ -50,7 +50,7 @@ Let $p \in U$ and $q \notin U$, so $q \notin W$. Then $U \cup W$ contains $p$ an
 A **Gomory-Hu tree** of $G$ is a tree $T$ with the vertex set $V$ and with this property. For each edge $xy$ of $T$, the two parts of $T$ without $xy$ are the two sides of a smallest cut between $x$ and $y$ in $G$. The *label* of $xy$ is the capacity $\lambda(x, y)$ of this cut.
 :::
 
-The edges of $T$ need not be edges of $G$. The following fact shows why such a tree is worth a lot. Let $x$ and $y$ be any two vertices. *Then $\lambda(x, y)$ is the smallest label on the path from $x$ to $y$ in $T$, and the edge with this label shows a smallest cut between $x$ and $y$.* By @eq:fcut-ultra, $\lambda(x, y)$ is at least the smallest label on the path. Each edge of the path separates $x$ from $y$ in $T$, so its cut separates them in $G$, and $\lambda(x, y)$ is at most its label.
+The edges of $T$ need not be edges of $G$. Let $x$ and $y$ be any two vertices. *Then $\lambda(x, y)$ is the smallest label on the path from $x$ to $y$ in $T$, and the edge with this label shows a smallest cut between $x$ and $y$.* By @eq:fcut-ultra, $\lambda(x, y)$ is at least the smallest label on the path. Each edge of the path separates $x$ from $y$ in $T$, so its cut separates them in $G$, and $\lambda(x, y)$ is at most its label.
 
 On the map the tree is the one of @sec:fcut-opening. @fig:fcut-tree shows it with its seven cuts.
 
@@ -64,7 +64,7 @@ A tree can have the right smallest labels on all paths and still show wrong cuts
 
 ## Seven flows
 
-Start with one bag that contains all vertices. In each step take a bag with at least two vertices, and split it in two by a smallest cut. The bags are the vertices of a tree, and in the end each bag has one vertex.
+Start with one bag that contains all vertices, and split a bag in two by a smallest cut, again and again. The bags are the vertices of a tree, and in the end each bag has one vertex.
 
 ::: algorithm alg:fcut-gomory-hu (Tree of cuts) {lean="none: checked by the Go tests"}
 Input: a graph $G$ with $n \ge 2$ vertices and finite capacities $u \ge 0$.
@@ -114,7 +114,7 @@ The program always takes the first bag with two towns in alphabetical order.
 After step 5 the bags D and F, G are joined by the label 4, for the towns D and F. Step 6 splits F from G. The branch with D is on the side of G. So the edge now goes from D to G, and it still has the label 4: a smallest cut between D and F is also one between D and G.
 :::
 
-The heart of a step in Go has these lines. The slice `class` has the number of the bag of each vertex, and `links` has the edges of the tree.
+These lines find the cut of a step and split the bag `x`. The slice `class` has the number of the bag of each vertex.
 
 ```go file=examples/C7/flows/gomoryhu.go region=gomory-hu
 group := make([]int, n) // the vertex of the contracted graph to which v belongs
@@ -137,19 +137,9 @@ for v, c := range class { // the vertices of x on the side of q form the new cla
         class[v] = size
     }
 }
-for i, l := range links { // a branch on the side of q now hangs on the new class
-    if l.U == x && !side[l.V] {
-        links[i].U = size
-    } else if l.V == x && !side[l.U] {
-        links[i].V = size
-    }
-}
-links = append(links, Edge{x, size, value})
 ```
 
-Gusfield showed that the contractions are not necessary [@gusfield1990]. All $n - 1$ flows can be computed in $G$ itself, and a few lines of code turn them into a Gomory-Hu tree. We state this and do not use it.
-
-For digraphs there is no such tree in general. The numbers $\lambda(x, y)$ and $\lambda(y, x)$ can differ there, and $\delta(U) = \delta(V \setminus U)$ is no longer true.
+Gusfield showed that the contractions are not necessary: all $n - 1$ flows can be computed in $G$ itself [@gusfield1990]. We state this and do not use it. For digraphs all this fails, because the smallest cuts from $x$ to $y$ and from $y$ to $x$ can have different capacities.
 
 ::: check chk:fcut-gomory-hu
 1. Read $\lambda(H, G)$ and a smallest cut between H and G from the tree of the map.

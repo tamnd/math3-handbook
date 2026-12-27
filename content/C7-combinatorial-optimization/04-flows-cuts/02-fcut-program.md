@@ -57,13 +57,13 @@ Since $0 < \theta \le 1$, the set $U_\theta$ contains $s$ and does not contain $
 There are finitely many cuts. Let $U$ be a cheapest one. By what we proved, no fractional cut is cheaper than $U$, so $U$ is optimal for the dual. The program @eq:fcut-primal is feasible, since $f = 0$ is a flow, and its value is at most $u(\delta^+(s))$. By @prop:pldy-duality both programs have optimal solutions with the same value. Hence the largest value of a flow is $u(\delta^+(U))$.
 :::
 
-This proves @thm:flw-max-flow-min-cut again, by duality and without augmenting paths. The two proofs give different things. The algorithms of D12 find the flow and the cut. The new proof shows that *each* fractional cut can be rounded without a loss. This is rare. In Chapter 3 the cut relaxation of the spanning tree loses up to a factor of 2 (@prop:spst-cut-gap).
+This proves @thm:flw-max-flow-min-cut again, by duality and without augmenting paths. It also shows that *each* fractional cut can be rounded without a loss. This is rare. In Chapter 3 the cut relaxation of the spanning tree loses up to a factor of 2 (@prop:spst-cut-gap).
 
 What if there is no path from $s$ to $t$? Then the largest value is 0. The set of the vertices that $s$ reaches is a cut that no arc leaves, with the capacity 0. And what if some capacities are infinite? If each path from $s$ to $t$ has an arc with finite capacity, some cut has finite capacity $K$, and we can replace $\infty$ by $K + 1$ without a change of the largest flow or the smallest cut. Otherwise there is a path with only infinite capacities, and the value has no upper bound.
 
 ## Flows are made of paths and cycles
 
-A flow is a list of numbers on arcs. A driver wants something else: a list of routes. The following theorem translates. D12 has it as an exercise for networks without arcs into $s$ or out of $t$ (@exr:flw-decomposition). Here nothing is assumed.
+A flow is a list of numbers on arcs. A driver wants a list of routes. D12 has the next theorem as an exercise for networks without arcs into $s$ or out of $t$ (@exr:flw-decomposition).
 
 ::: theorem thm:fcut-decomposition (Flow decomposition) {lean="none: Mathlib has no network flows; checked by the Go tests"}
 Let $f \ge 0$ be a function on the arcs of $D$ with $\operatorname{ex}_f(v) = 0$ for all $v \ne s, t$ and with a value $k \ge 0$. Let $m'$ be the number of the arcs with $f(a) > 0$. Then there are at most $m'$ paths from $s$ to $t$ and cycles, each with a positive amount, so that $f(a)$ is the sum of the amounts of those that contain $a$. The amounts of the paths add up to $k$. If $f$ is integral, the amounts can be integers. If the excess is 0 at all vertices, cycles are enough.
@@ -79,7 +79,7 @@ Take such a path $P$, let $x$ be the smallest $f(a)$ on it, note it, and subtrac
 Each step empties at least one of the $m'$ flow arcs, so there are at most $m'$ parts. All amounts are values of $f$ or differences of them, so they are integers if $f$ is integral. If all excesses are 0, then $k = 0$, and after the cycles nothing is left.
 :::
 
-This list of paths and cycles is a **flow decomposition** of $f$. It is easy to compute. Each vertex remembers the first of its outgoing arcs that still has flow. Then finding a cycle or a path takes $O(n)$ steps, apart from the steps over empty arcs. An empty arc never gets flow back, so these are $O(m)$ in total. Together this is $O(nm)$.
+This list of paths and cycles is a **flow decomposition** of $f$. Each vertex remembers the first of its outgoing arcs that still has flow. Then finding a cycle or a path takes $O(n)$ steps, apart from the steps over empty arcs. An empty arc never gets flow back, so these are $O(m)$ in total. Together this is $O(nm)$.
 
 ::: example ex:fcut-decomposition (Four parts for nine arcs)
 A flow of value 4 has the amounts $sa$ 3, $sb$ 1, $ac$ 2, $ad$ 1, $bc$ 2, $cd$ 1, $db$ 1, $ct$ 3 and $dt$ 1. The arcs $c \to d$, $d \to b$ and $b \to c$ form a cycle. Take it out with the amount 1. The rest is the path $s, a, c, t$ with the amount 2, the path $s, a, d, t$ with 1 and the path $s, b, c, t$ with 1. The amounts of the paths add up to 4. @fig:fcut-decomposition shows the parts. The decomposition is not unique. The same flow is the sum of the paths $s, a, d, b, c, t$ and $s, a, c, d, t$ and $s, a, c, t$ and $s, b, c, t$ with the amount 1 each, without any cycle.
@@ -89,7 +89,7 @@ A flow of value 4 has the amounts $sa$ 3, $sb$ 1, $ac$ 2, $ad$ 1, $bc$ 2, $cd$ 1
 Left: a flow of value 4. The number on an arc is its flow. Right: the same flow as a sum of one cycle, drawn dotted, with the amount 1, and three paths. The thick solid path $s, a, c, t$ has the amount 2. The thin solid path $s, a, d, t$ and the dashed path $s, b, c, t$ have the amount 1 each.
 :::
 
-The theorem has many uses. A cycle in the flow moves goods around in a circle. If costs are positive, we can delete it and save money. In a decomposition of a largest flow of value $k > 0$ some path has at least the amount $k / m$. And in @sec:fcut-costs the theorem will be used for the *difference* of two flows.
+A cycle in the flow moves goods around in a circle, and if costs are positive, we can delete it and save money. In @sec:fcut-costs we use the theorem for the *difference* of two flows.
 
 ::: check chk:fcut-program
 1. Change the height of $b$ in the example to $0.4$, and leave the others. What is the value of the fractional cut, and which cuts does it contain?

@@ -52,8 +52,6 @@ By @eq:spst-telescope, $c(P) = \pi'(t) - \pi'(s)$. The value $\pi(s)$ never chan
 If $d(t) = \infty$, then $D_f$ has no path from $s$ to $t$, and $f$ is a largest flow by @thm:flw-max-flow-min-cut. So no flow of value $k$ exists. For integral data all amounts are integers, so each round adds at least 1 to the value.
 :::
 
-In the example the potentials are $(0, 1, 2, 3)$ for $s, a, b, t$ after the first round, then $(0, 2, 3, 4)$ and $(0, 2, 3, 6)$. In the third round $a$ and $b$ do not move, although nothing is wrong with them: their distances for the reduced costs are 0, and only $t$ has the distance 2.
-
 The theorem says more than we asked for. *One run gives a cheapest flow for each value on the way.* Let $\gamma(k)$ be the smallest cost of a flow of value $k$. The function $\gamma$ is linear during a round, with the slope $c(P)$, and the slopes never fall. So $\gamma$ is convex: each further truck is at least as expensive as the one before.
 
 Here is one round in Go. The function `dijkstra` returns the distances for the reduced costs and the last arc on the way to each vertex.
@@ -90,7 +88,7 @@ Three workers do three jobs, one each. The table has the hours that each worker 
 | worker 2 | 5 | 2 | 6 |
 | worker 3 | 4 | 4 | 8 |
 
-If you always take the smallest number that is left, you choose 1, then 4 in the third row, and then 6. The sum is 11. Is there something better? In general let $C = (c_{ij})$ be an $n \times n$ matrix of real numbers. The *assignment problem* asks for a permutation $\sigma$ with the smallest sum $\sum_i c_{i\sigma(i)}$.
+If you always take the smallest number that is left, you get $1 + 4 + 6 = 11$. Is there something better? In general let $C = (c_{ij})$ be an $n \times n$ matrix of real numbers. The *assignment problem* asks for a permutation $\sigma$ with the smallest sum $\sum_i c_{i\sigma(i)}$.
 
 Build a network with an arc of capacity 1 and cost 0 from $s$ to each worker, an arc of capacity 1 and cost $c_{ij}$ from the worker $i$ to the job $j$, and an arc of capacity 1 and cost 0 from each job to $t$. The integral flows of value $n$ are exactly the assignments. By @thm:fcut-successive the algorithm finds a cheapest flow of value $n$, and it is integral. So it is a cheapest assignment. Each round adds exactly 1 to the value. *The assignment problem needs $n$ shortest paths,* and with the simple form of @alg:dijkstra this is $O(n^3)$ steps in total. The costs can be negative. We start with $\pi = 0$ at $s$ and the workers, with $\pi(j) = \min_i c_{ij}$ at the job $j$, and with $\pi(t) = \min_j \pi(j)$. All arcs have nonnegative reduced costs then.
 
@@ -99,8 +97,6 @@ The first round uses the cheapest entry, worker 1 for job 2, with the cost 1. In
 
 The final potentials prove that 10 is best. They are 1, 0, 0 for the workers and 4, 2, 5 for the jobs. For each entry $\pi(j) - \pi(i) \le c_{ij}$. An assignment uses each row and each column once, so its sum is at least $(4 + 2 + 5) - (1 + 0 + 0) = 10$.
 :::
-
-This certificate needs no flow at all: numbers for the rows and columns, one inequality for each entry, and one sum. Chapter 6 uses the same kind of certificate for matchings in graphs that are not bipartite.
 
 ::: check chk:fcut-successive
 1. How much does it cost to send 3 units in the example with the three rounds? And why is there no flow of value 5?

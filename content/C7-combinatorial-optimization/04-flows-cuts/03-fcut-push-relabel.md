@@ -109,7 +109,7 @@ The theorem allows each order of the active vertices. The bound improves if we c
 - *First in, first out.* Keep the active vertices in a queue, and always empty the first one as far as possible. Then there are $O(n^3)$ steps. This is @exr:fcut-fifo.
 - *Highest vertex.* Always take an active vertex with the largest height. Then there are $O(n^2 \sqrt m)$ steps, and this bound cannot be improved. We state this result of Cheriyan and Maheshwari [@cheriyan1989] and do not prove it.
 
-For dense networks, with $m$ close to $n^2$, both bounds are $O(n^3)$. The algorithm of Dinitz has the bound $O(n^2 m)$ (@alg:flw-dinitz), which is $O(n^4)$ there.
+For dense networks, with $m$ close to $n^2$, both bounds are $O(n^3)$. The bound $O(n^2 m)$ of Dinitz (@alg:flw-dinitz) is $O(n^4)$ there.
 
 In practice a third idea matters more. A run has two parts. First the water goes down to $t$. When $t$ can take no more, the rest must climb above the height $n$ to run back to $s$. The heights can climb one by one, and this is slow. But suppose that at some moment no vertex has the height $k$, with $0 < k < n$. This is a *gap*. A residual arc goes down by at most 1, so no water from above the gap can reach $t$ any more. Lift all vertices with $k < h(v) < n$ at once to the height $n + 1$. Condition @eq:fcut-valid survives: a residual arc from a lifted vertex ends above the gap too, so its end now has at least the height $n$. In @sec:fcut-computing this rule saves more than nine tenths of the steps on some networks.
 

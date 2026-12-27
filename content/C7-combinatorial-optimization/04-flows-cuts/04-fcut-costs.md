@@ -79,10 +79,8 @@ The second plan sends 3 from P to X, 1 from P to Y, 1 from P to Z, 1 from Q to Y
 
 The route QX has a loss of 4, and it carries nothing. The route QZ has a profit of 2, and it is full with 3 tons. All other routes have the reduced cost 0. So 22 is the smallest cost, and five numbers prove it.
 
-The profit has a meaning of its own. If the truck on QZ could carry a fourth ton, the cost would fall by 2. With the capacity 4 the best plan sends 3 and 2 tons from P to X and Y and 4 tons from Q to Z, and it costs $6 + 6 + 8 = 20$. One more ton of capacity is worth 2, and it should not cost more than that to rent.
+The profit has a meaning of its own. If the truck on QZ could carry a fourth ton, the cost would fall by 2. With the capacity 4 the best plan sends 3 and 2 tons from P to X and Y and 4 tons from Q to Z, and it costs $6 + 6 + 8 = 20$. One more ton of capacity is worth 2.
 :::
-
-The reduced costs give more than a yes or a no. For any prices $\pi$ and each feasible flow $f'$ we have $c(f') = c_\pi(f') + \text{const}$, where the constant depends on $\pi$ and $b$ only. So $c(f') - c(f) = \sum_a c_\pi(a) (f'(a) - f(a))$, and each unit on the route QX makes a plan at least 4 more expensive than the best one.
 
 ::: pitfall pit:fcut-price-signs (Which way does the price go up?)
 Along an arc that is used, the price rises by at least the cost of the transport: $\pi(w) \ge \pi(v) + c(a)$. This is the sign of Chapter 3 (@pit:spst-sign). Books with the other sign have prices that fall. Test your formula with a full arc, which must make a profit.
