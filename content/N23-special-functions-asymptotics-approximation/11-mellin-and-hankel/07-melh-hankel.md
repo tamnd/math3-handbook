@@ -75,7 +75,7 @@ The eigenfunctions $\phi_n(x) = e^{-x^2/2} L_n(x^2)$ of $\mathcal{H}_0$ for $n =
 ::: example ex:melh-indicator (The transform of a disc)
 Let $\nu = 0$, and let $f = 1$ on $(0, 1]$ and $f = 0$ on $(1, \infty)$. The integral converges absolutely, and $(x J_1(x))' = x J_0(x)$ by @eq:frob-bessel-derivative. So
 $$ \mathcal{H}_0 f(y) = \int_0^1 J_0(xy) \, x \, dx = \frac{1}{y^2} \int_0^y v \, J_0(v) \, dv = \frac{J_1(y)}{y} . $$ {#eq:melh-indicator}
-From @eq:melh-hankel-plancherel we get $\int_0^\infty \frac{J_1(y)^2}{y} \, dy = \int_0^1 x \, dx = \frac12$. The function $\frac{J_1(y)}{y}$ decays like $y^{-3/2}$, so its own Hankel integral does not converge absolutely. Still $\mathcal{H}_0 \big( \frac{J_1(y)}{y} \big) = f$ in $L^2$. A function with a jump has a transform that decays slowly, as for the Fourier transform.
+From @eq:melh-hankel-plancherel we get $\int_0^\infty \frac{J_1(y)^2}{y} \, dy = \int_0^1 x \, dx = \frac12$, as in @exr:bsfn-ball. The function $\frac{J_1(y)}{y}$ decays like $y^{-3/2}$, so its own Hankel integral does not converge absolutely. Still $\mathcal{H}_0 \big( \frac{J_1(y)}{y} \big) = f$ in $L^2$. A function with a jump has a transform that decays slowly, as for the Fourier transform.
 :::
 
 ## Radial functions
