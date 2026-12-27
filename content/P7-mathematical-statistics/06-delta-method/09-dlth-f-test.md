@@ -6,7 +6,7 @@ The $F$ test of P2 is exact for normal errors. For other errors it is right in t
 
 For each $n$ let $y = X \beta + e$ with a fixed $n \times p$ matrix $X$ of the rank $p$. Let $\mathcal{H} = X (X^{\mathsf T} X)^{-1} X^{\mathsf T}$ be the hat matrix, with the diagonal entries $h_{ii}$. The hypothesis is $C \beta = 0$ with a $q \times p$ matrix $C$ of the rank $q$, and $F$ is the statistic @eq:nlm-f. The numbers $p$ and $q$ do not depend on $n$, but $X$ and $C$ may.
 
-::: theorem thm:dlth-f-test (The F test in large samples) {lean="none: Mathlib has no linear models"}
+::: theorem thm:dlth-f-test (The F test in large samples) {lean="none: not in Mathlib"}
 Let the errors $e_i$ be independent with one law, the mean $0$ and a variance $\sigma^2 \in (0, \infty)$. Let the hypothesis be true, and let $\max_i h_{ii} \to 0$ for $n \to \infty$. Then $q F \Rightarrow \chi^2_q$.
 :::
 
@@ -21,9 +21,9 @@ Let the errors $e_i$ be independent with one law, the mean $0$ and a variance $\
 This proves @prop:nlm-large-sample. The critical value of $F(q, n - p)$ times $q$ converges to the one of $\chi^2_q$, so the usual $F$ test has the right level in the limit.
 
 ::: example ex:dlth-signs (Errors plus and minus one)
-Compare two groups of $10$ with errors $\pm 1$ with the chance $\frac12$ each. All $h_{ii}$ are $\frac1{10}$. The law of $F$ is discrete, and the sum over all outcomes gives $P(F > 3.841) = 0.052$. With the critical value $4.414$ of $F(1, 18)$ the size is $0.042$. For groups of $50$ the first chance is $0.057$. A discrete law cannot match $0.05$ exactly.
+Compare two groups of $10$ with errors $\pm 1$ with the chance $\frac12$ each. All $h_{ii}$ are $\frac1{10}$. The sum over all outcomes gives $P(F > 3.841) = 0.052$. With the critical value $4.414$ of $F(1, 18)$ the size is $0.042$.
 
-Now let the first group have one member and the second one $n - 1$, and let the means be equal. The first observation has $h_{11} = 1$ for every $n$. In the limit $F$ is the square of $e_1 / \sigma$, that is, of one error. For the errors $\pm 1$ we get $F \to 1$ in probability, and the test never rejects. Let the errors be $3$ with the chance $0.1$ and $-\frac13$ with the chance $0.9$, with the mean $0$ and the variance $1$. Then $F$ is near $9$ with the chance $0.1$ and near $\frac19$ otherwise. The test rejects with the chance $0.1$ in the limit, not $0.05$.
+Now let the first group have one member and the second one $n - 1$. The first observation has $h_{11} = 1$ for every $n$. In the limit $F$ is the square of the one error $e_1 / \sigma$. For the errors $\pm 1$ we get $F \to 1$ in probability, and the test never rejects. Let the errors be $3$ with the chance $0.1$ and $-\frac13$ with the chance $0.9$, with the mean $0$ and the variance $1$. Then $F$ is near $9$ with the chance $0.1$ and near $\frac19$ otherwise. The test rejects with the chance $0.1$ in the limit, not $0.05$.
 :::
 
 ::: check chk:dlth-f-test

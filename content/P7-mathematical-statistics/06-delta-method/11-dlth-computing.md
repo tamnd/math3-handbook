@@ -2,7 +2,7 @@
 title: Computing
 ---
 
-A program can apply the delta method without a formula for the derivative. Let the estimate be $\varphi(\bar X)$ for vectors $X_1, \ldots, X_n$. By @thm:dlth-delta its error is nearly the mean of the numbers $\dot\varphi \, (X_i - \mu)$. We put $\bar X$ for $\mu$ and a difference quotient for the derivative.
+A program can apply the delta method without a formula for the derivative. By @thm:dlth-delta the error of $\varphi(\bar X)$ is nearly the mean of the numbers $\dot\varphi \, (X_i - \mu)$. We put $\bar X$ for $\mu$ and a difference quotient for the derivative.
 
 ::: algorithm alg:dlth-delta (Delta method with a numeric derivative)
 Input: the rows $x_1, \ldots, x_n \in \mathbb{R}^d$ and a function $\varphi$. Output: the estimate and its standard error.
@@ -36,22 +36,7 @@ No covariance matrix is stored. The error of step 2 has the order $h^2$ from Tay
 
 ## Two more intervals
 
-*Likelihood ratio.* The set $\{ t : Q_n^L(t) \le 3.841 \}$ is an interval if $Q_n^L$ falls up to the estimate and rises after it. Bisection finds the two ends.
-
-```go file=examples/P7/asymp/asymp.go region=ends
-search := func(in, out float64) float64 {
-    for range 100 {
-        mid := (in + out) / 2
-        if q(mid) <= c {
-            in = mid
-        } else {
-            out = mid
-        }
-    }
-    return in
-}
-return search(est, lo), search(est, hi)
-```
+*Likelihood ratio.* The set $\{ t : Q_n^L(t) \le 3.841 \}$ is an interval if $Q_n^L$ falls up to the estimate and rises after it. The function `Ends` finds its two ends by bisection.
 
 *Bootstrap-t.* Draw $B$ samples from the data, and compute for each one $t^* = (\varphi(\bar X^*) - \varphi(\bar X))/\mathrm{se}^*$ with its own standard error from @alg:dlth-delta. The quantiles of the $t^*$ replace $\pm 1.96$. The upper quantile gives the lower end.
 
@@ -81,10 +66,10 @@ We simulate $50$ normal pairs and correct them by a linear map so that $r = 0.6$
 | bootstrap-t, $B = 4000$ | $(0.367, 0.782)$ | no |
 | Fisher's logarithm | $(0.386, 0.753)$ | yes |
 
-The first interval is symmetric about $0.6$, but the law of $r$ is skew (@fig:dlth-correlation). The other three reach further to the left. The likelihood ratio agrees with Fisher's interval to two decimals without a choice of scale. The bootstrap-t interval is wider: it pays for the estimation of the fourth moments.
+The first interval is symmetric about $0.6$, but the law of $r$ is skew (@fig:dlth-correlation). The other three reach further to the left. The likelihood ratio comes close to Fisher's interval without a choice of scale. The bootstrap-t interval is the widest.
 :::
 
-A better scale helps the first and the third method. With $z(\varphi)$ in place of $\varphi$ in @alg:dlth-delta the interval is no longer symmetric in $\rho$. The interval from the likelihood ratio does not change (@exr:dlth-invariance).
+A better scale, such as $z(\varphi)$ in place of $\varphi$, helps the first and the third method. The interval from the likelihood ratio does not change with the scale (@exr:dlth-invariance).
 
 ::: check chk:dlth-computing
 1. What does @alg:dlth-delta return for $d = 1$ and $\varphi(x) = x$?

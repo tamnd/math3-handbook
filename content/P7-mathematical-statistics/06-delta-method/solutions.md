@@ -49,7 +49,7 @@ title: Solutions
 ::: answer chk:dlth-boundary
 1. The wrong law $\chi^2_1$ gives $0.078$. The right law gives the half, $0.039$.
 2. For $\alpha = \frac\pi2$. Then $\cos \alpha = 0$ and $I_{12} = 0$: the two estimates are independent in the limit.
-3. Without the restriction $\theta_0$ is an inner point of $B$, the estimate of $\theta_1$ may be negative, and its limit law is normal. So the limit law is $\chi^2_1$. This test also rejects for a very negative estimate, and so it wastes half of its level.
+3. Without the restriction $\theta_0$ is an inner point of $B$, the estimate of $\theta_1$ may be negative, and its limit law is normal. So the limit law is $\chi^2_1$. This test also rejects for a large negative estimate, and so it wastes half of its level.
 :::
 
 ::: answer chk:dlth-f-test

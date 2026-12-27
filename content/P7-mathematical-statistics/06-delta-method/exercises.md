@@ -7,7 +7,7 @@ Let the data have the mean $\mu > 0$ and the variance $\sigma^2 > 0$. Find the l
 :::
 
 ::: exercise exr:dlth-square {level=1}
-Let the data have the mean $\mu$ and the variance $\sigma^2 > 0$. Find a limit law of $\bar X^2$ for $\mu = 0$ and for $\mu \ne 0$, with the right rate for each.
+Let the data have the mean $\mu$ and the variance $\sigma^2 > 0$. Find the limit law of $\bar X^2$, with the right rate, for $\mu = 0$ and for $\mu \ne 0$.
 :::
 
 ::: exercise exr:dlth-log-odds {level=1}
@@ -15,7 +15,7 @@ Two independent groups have the sizes $n_1, n_2 \to \infty$ and the chances of s
 :::
 
 ::: exercise exr:dlth-median-mean {level=1}
-Find the limit law of the pair (median, mean) of a sample from $N(\mu, \sigma^2)$. Why is the median minus the mean nearly independent of the mean?
+Find the limit law of the pair (median, mean) for data from $N(\mu, \sigma^2)$. Why is their difference nearly independent of the mean?
 :::
 
 ::: exercise exr:dlth-gini {level=2}
@@ -27,15 +27,15 @@ The sum of $40$ Poisson counts is $50$. Test the hypothesis that the mean is $1$
 :::
 
 ::: exercise exr:dlth-invariance {level=2}
-Let $\eta = g(\theta)$ with an increasing function $g$. Show that the interval for $\eta$ from $Q_n^L$ is the image of the one for $\theta$. For the counts of @exr:dlth-poisson-tests compute Wald's interval for the mean, directly and from the interval for its logarithm.
+Let $\eta = g(\theta)$ with an increasing function $g$. Show that the interval for $\eta$ from $Q_n^L$ is the image of the one for $\theta$. For the counts of @exr:dlth-poisson-tests compute Wald's interval for the mean, with and without the logarithm.
 :::
 
 ::: exercise exr:dlth-symmetry {level=2}
-In a table with $a$ rows and $a$ columns the hypothesis is $\pi_{ij} = \pi_{ji}$ for all $i, j$, with all chances positive. Find Pearson's statistic with the estimated chances and its number of degrees of freedom.
+A table has $a$ rows and $a$ columns and positive chances. Find Pearson's statistic for the hypothesis $\pi_{ij} = \pi_{ji}$ for all $i, j$, and its number of degrees of freedom.
 :::
 
 ::: exercise exr:dlth-two-variances {level=2}
-Two independent samples of the size $n$ come from laws with the same variance and the same standardized fourth moment $\kappa = E(X - \mu)^4/\sigma^4 > 1$. Find the limit law of $\sqrt n \, \ln(S_1^2/S_2^2)$. A test takes the critical values for normal data. Find its size in the limit for $\kappa = 6$, the value of the Laplace law.
+Two independent samples of the size $n$ come from laws with the same variance and the same standardized fourth moment $\kappa = E(X - \mu)^4/\sigma^4 > 1$. Find the limit law of $\sqrt n \, \ln(S_1^2/S_2^2)$. A test at $5$ percent takes the critical value for normal data. Find its size in the limit for $\kappa = 6$, the value of the Laplace law.
 :::
 
 ::: exercise exr:dlth-quarter {level=2}
@@ -43,7 +43,7 @@ Let $Z \sim N(0, \mathbf{1}_2)$, and let $S$ be a closed sector with the corner 
 :::
 
 ::: exercise exr:dlth-kendall {level=3}
-Let $(X_i, Y_i)$ be independent pairs with one law and continuous distribution functions $F$ and $G$ of $X_1$ and $Y_1$. Kendall's statistic $\hat\tau$ is the mean of $\operatorname{sgn} \big( (X_i - X_j)(Y_i - Y_j) \big)$ over all pairs $i < j$. Let $X_1$ and $Y_1$ be independent. Find the projection of $\hat\tau$, its exact variance and its limit law. What changes for $Y_1 = X_1$?
+Let $(X_i, Y_i)$ be independent pairs with one law, and let $X_1$ and $Y_1$ have the continuous distribution functions $F$ and $G$. Kendall's statistic $\hat\tau$ is the mean of $\operatorname{sgn} \big( (X_i - X_j)(Y_i - Y_j) \big)$ over all $i < j$. Let $X_1$ and $Y_1$ be independent. Find the projection of $\hat\tau$, the exact variance and the limit law of $\hat\tau$. What changes for $Y_1 = X_1$?
 :::
 
 ::: exercise exr:dlth-equations {level=3}
@@ -68,11 +68,11 @@ Let $h(x, y) = \theta + \sum_{j=1}^m \lambda_j \, g_j(x) g_j(y)$ with $P g_j = 0
 :::
 
 ::: exercise exr:dlth-sizes {level=2 compute=true}
-Compute the exact size of the three tests of @exr:dlth-poisson-tests for the true mean $0.2$, the level $0.05$ and $n = 20$, $50$, $100$ and $200$. Which test is closest to its level?
+Compute the exact size of the three tests for a Poisson mean of $0.2$ at the level $0.05$ for $n = 20$, $50$, $100$ and $200$. Which test is closest to its level?
 :::
 
 ::: exercise exr:dlth-lean {level=2 lean=true}
-Prove the delta method for one variable in Lean. The hypothesis `hT` replaces $r_n \to \infty$. Useful names are `sub_smul_dslope`, `continuousAt_dslope_same` and `TendstoInDistribution.continuous_comp_prodMk_of_tendstoInMeasure_const`.
+Prove the delta method for one variable in Lean. The hypothesis `hT` replaces $r_n \to \infty$. Useful are `continuousAt_dslope_same` and `TendstoInDistribution.continuous_comp_prodMk_of_tendstoInMeasure_const`.
 
 ```lean
 open MeasureTheory Filter
@@ -93,4 +93,4 @@ example {Ω Ω' : Type*} [MeasurableSpace Ω] [MeasurableSpace Ω']
 
 - **Teach a classmate.** Explain with @fig:dlth-three-tests why three tests measure nearly the same distance.
 - **Discuss.** A program prints a p-value from $\chi^2_1$ for a variance component. What do you do with it?
-- **Project.** Take a correlation from data that you know. Compute the four intervals of @ex:dlth-three-intervals. Which one do you trust?
+- **Project.** Compute the four intervals of @ex:dlth-three-intervals for data that you know. Which one do you trust?
