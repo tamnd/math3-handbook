@@ -111,7 +111,7 @@ and constants $C$ and $N$. Show that $A$ is the set of common zeros of finitely 
 3. The coefficients of $H_\ell$ are polynomials.
 4. The functions $H_\ell(z', \ell(z''))$ have no other common zeros.
 
-Which graphs $\{(z, g(z))\}$ with an entire function $g$ are the zero set of polynomials?
+Which graphs $\{(z, g(z))\}$ with an entire function $g : \mathbb{C} \to \mathbb{C}$ are the zero set of polynomials?
 :::
 
 ::: exercise exr:aset-lean {level=2 lean=true}
