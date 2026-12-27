@@ -1,0 +1,12 @@
+key: burnside1895
+type: article
+authors: [William Burnside]
+title: Notes on the Theory of Groups of Finite Order
+journal: Proceedings of the London Mathematical Society
+volume: s1-26
+number: 1
+year: 1895
+pages: 191-214
+doi: 10.1112/plms/s1-26.1.191
+open: false
+note: A continuation is on pages 325-338. Contains tests for the orders of simple groups, and shows that there is no simple group with an order between 660 and 1092.

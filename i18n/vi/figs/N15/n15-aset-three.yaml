@@ -1,0 +1,6 @@
+# The labels of figs/N15/n15-aset-three.py in Vietnamese.
+'(a)~a corner': '(a)~một mũi nhọn'
+'(b)~a crossing': '(b)~một chỗ cắt nhau'
+'(c)~a line of crossings': '(c)~cắt nhau dọc một đường'
+alt:
+  n15-aset-three: "Ba hình. Bên trái: một đường cong có một mũi nhọn tại 0 và mở về bên phải, tức là một đường cong có điểm lùi. Ở giữa: hai đường thẳng cắt nhau tại 0. Bên phải: một mặt trong không gian. Hai tờ đi lên từ một đường thẳng, cắt nhau dọc theo trục z thẳng đứng và uốn cong ra xa nhau. Phía dưới mặt này chỉ còn đường thẳng đứng đi tiếp."

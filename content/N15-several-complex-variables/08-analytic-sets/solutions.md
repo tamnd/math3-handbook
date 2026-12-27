@@ -82,9 +82,9 @@ By @eq:aset-regular-ideal $\mathcal{I}(Z_0) = (w, v)$. The first ideal is equal 
 ::: solution exr:aset-intersection
 1. Near a point let $A_1$ be given by the $f_i$ and $A_2$ by the $g_j$. The products $f_ig_j$ give $A_1 \cup A_2$, and induction gives all finite unions. The set $\{\frac1m : m \ge 1\} \cup \{0\}$ in $\mathbb{C}$ is closed, and it is a union of points. It is not analytic, since a function with these zeros is $0$ near $0$.
 
-2. Let $a \in \Omega$. For a finite set $F \subseteq J$ let $A_F = \bigcap_{j \in F} A_j$. It is analytic. The ring $\mathcal{O}_{n, a}$ is Noetherian, so among the ideals $\mathcal{I}((A_F)_a)$ there is a maximal one. Let it belong to $F$, and put $B = A_F$. For each $j \in J$ the germ of $B \cap A_j$ at $a$ has the same ideal as $B_a$, so $B_a \subseteq (A_j)_a$.
+2. Let $a \in \Omega$. For a finite set $F \subseteq J$ let $A_F = \bigcap_{j \in F} A_j$. It is analytic. The ring $\mathcal{O}_{n, a}$ is Noetherian, so the family of the ideals $\mathcal{I}((A_F)_a)$ has a maximal element. Let it belong to $F$, and put $B = A_F$. For each $j \in J$ the germ of $B \cap A_j$ at $a$ has the same ideal as $B_a$, so $B_a \subseteq (A_j)_a$.
 
-   If $a \notin B$, then the intersection of all $A_j$ is empty near $a$. Let $a \in B$, and let $B^1, \dots, B^s$ be the components of $B_a$ with polydiscs $P_i$ around $a$ as in @thm:aset-parametrization. Let $V \subseteq \bigcap_i P_i$ be a neighborhood of $a$ in which $B$ is the union of the $B^i$. We show $B \cap V \subseteq A_j$ for all $j \in J$. Near $a$ the set $B^i$ is in $A_j$. By density this neighborhood of $a$ contains an open part of the connected submanifold $B^i_\delta$. By @lem:aset-identity $B^i_\delta \subseteq A_j$. The set $A_j$ is closed, so $B^i \cap P_i \subseteq A_j$. Hence $\bigcap_j A_j \cap V = B \cap V$. The neighborhood $V$ does not depend on $j$.
+   If $a \notin B$, then the intersection of all $A_j$ is empty near $a$. Let $a \in B$, and let $B^1, \dots, B^s$ be the components of $B_a$ with polydiscs $P_i$ around $a$ as in @thm:aset-parametrization. Let $V \subseteq \bigcap_i P_i$ be a neighborhood of $a$ in which $B$ is the union of the $B^i$. We show $B \cap V \subseteq A_j$ for all $j \in J$. In some neighborhood $U$ of $a$ the set $B^i$ is in $A_j$. By density $U$ contains an open part of the connected submanifold $B^i_\delta$. By @lem:aset-identity $B^i_\delta \subseteq A_j$. The set $A_j$ is closed, so $B^i \cap P_i \subseteq A_j$. Hence $\bigcap_j A_j \cap V = B \cap V$. The neighborhood $V$ does not depend on $j$.
 :::
 
 ::: solution exr:aset-nonseparation
@@ -127,7 +127,7 @@ The map $z \mapsto (z, 0)$ from $B_n$ to $B_{n + 1}$ is proper and not onto. The
 
 ::: solution exr:aset-weakly-holomorphic
 1. By @sec:aset-opening $F : \mathbb{C} \to A$ is a homeomorphism, and near $t \ne 0$ it is a holomorphic parametrization of $A \setminus \{0\}$. So $h$ is continuous on $\mathbb{C}$ and holomorphic for $t \ne 0$. By @thm:laur-riemann-removable it is entire. Conversely, for an entire $h$ the function $g = h \circ F^{-1}$ has the properties, and it is the only one with $g \circ F = h$.
-2. If $g$ is the restriction of a holomorphic function, then $h$ has no term with $t$ by @eq:aset-cusp-pullback, so $h'(0) = 0$. Conversely let $h = \sum c_mt^m$ with $c_1 = 0$. The series $u(z) = \sum_{i \ge 0} c_{2i}z^i$ and $v(z) = \sum_{i \ge 0} c_{2i + 3}z^i$ converge for all $z$. The function $u(z) + wv(z)$ has the values $h(t)$ at $(t^2, t^3)$, so it is an extension of $g$.
+2. If $g$ is the restriction of a holomorphic function, then $h$ has no term of degree 1 by @eq:aset-cusp-pullback, so $h'(0) = 0$. Conversely let $h = \sum c_mt^m$ with $c_1 = 0$. The series $u(z) = \sum_{i \ge 0} c_{2i}z^i$ and $v(z) = \sum_{i \ge 0} c_{2i + 3}z^i$ converge for all $z$. The function $u(z) + wv(z)$ has the values $h(t)$ at $(t^2, t^3)$, so it is an extension of $g$.
 3. Here $h(t) = t$ and $g^2 = z$ on $A$. So $g$ is a zero of $X^2 - z$. It is integral over $\mathcal{O}_1$, but it is not in the ring $\mathcal{O}_2/\mathcal{I}(A_0)$.
 :::
 
@@ -199,7 +199,7 @@ For $m > jN$ the right side goes to $0$ for $r \to \infty$. So $p_m = 0$, and $a
 
 4. Let $q \notin A$, and let $(q', x_1), \dots, (q', x_s)$ be the points of $A$ over $q'$. Then $q'' \ne x_i$ for all $i$. Choose $\ell$ with $\ell(q'' - x_i) \ne 0$ for all $i$. Then $\ell(q'')$ is not a zero of $H_\ell(q', \cdot)$. So $A$ is the set of common zeros of the polynomials $H_\ell(z', \ell(z''))$. By @thm:noeth-hilbert-basis finitely many of them are enough.
 
-*Graphs.* If $g$ is a polynomial, the graph is the zero set of $w - g(z)$. Conversely let the graph be the zero set of polynomials, and let $p \ne 0$ be one of them. Then $p(z, g(z)) = 0$. We write $p = \sum_{i \le m} b_i(z)w^i$ with $b_m \ne 0$. Here $m \ge 1$, since $b_0(z) = 0$ for all $z$ is excluded. A zero of a polynomial is at most $1$ plus the sum of the absolute values of the other coefficients, divided by the first one. So $|g(z)| \le 1 + \sum_{i < m} |b_i(z)/b_m(z)|$ for large $|z|$, and this is at most $C|z|^N$. By the argument of step 3 $g$ is a polynomial.
+*Graphs.* If $g$ is a polynomial, the graph is the zero set of $w - g(z)$. Conversely let the graph be the zero set of polynomials, and let $p \ne 0$ be one of them. Then $p(z, g(z)) = 0$. We write $p = \sum_{i \le m} b_i(z)w^i$ with $b_m \ne 0$. Here $m \ge 1$, since $b_0(z) = 0$ for all $z$ is excluded. The absolute value of a zero of a polynomial is at most $1$ plus the sum of the absolute values of the other coefficients, each divided by the absolute value of the leading one. So $|g(z)| \le 1 + \sum_{i < m} |b_i(z)/b_m(z)|$ for large $|z|$, and this is at most $C|z|^N$. By the argument of step 3 $g$ is a polynomial.
 
 The case $N = 1$ is Exercise 11.7 in Chapter II of [@demailly2012].
 :::
