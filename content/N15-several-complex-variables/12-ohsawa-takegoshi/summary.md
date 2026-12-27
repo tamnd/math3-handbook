@@ -6,7 +6,7 @@ title: Summary
 - A holomorphic $f$ on the slice $z_n = 0$ of a pseudoconvex $\Omega \subseteq \mathbb{C}^{n-1} \times D$ has an extension with the constant $\pi / c_D(0)^2$, for each plurisubharmonic weight (@thm:otex-extension).
 - The proof uses an estimate with two weights (@thm:otex-two-weight) and two functions $h$ and $g$ whose identity removes all factors (@lem:otex-ode).
 - From a point, $n$ steps give $F(a) = 1$ with $\int \lvert F \rvert^2 e^{-\varphi} \, d\lambda \le (\pi R^2)^n e^{-\varphi(a)}$ (@cor:otex-point).
-- $c_D(a)^2 \le \pi K_D(a, a)$ (@cor:otex-suita). For a $C^1$ boundary $K_\Omega(z, z) \ge c / d(z)^2$ (@cor:otex-blowup).
+- $c_D(a)^2 \le \pi K_D(a, a)$ (@cor:otex-suita). For a bounded pseudoconvex $\Omega$ with $C^1$ boundary, $K_\Omega(z, z) \ge c / d(z)^2$ (@cor:otex-blowup).
 - The functions $\frac1m \log K_{m\varphi}(z, z)$ converge to $\varphi$ (@thm:otex-demailly). So the sets $\{ \nu(\varphi, x) \ge c \}$ are analytic (@thm:otex-siu).
 - The multiplier ideal sheaf is coherent (@thm:otex-nadel). It is $\mathcal{O}$ near $x$ for $\nu(\varphi, x) < 2$, and it is not for $\nu(\varphi, x) \ge 2n$ (@prop:otex-skoda).
 - $\log K_t(z, z)$ is plurisubharmonic in $(z, t)$ (@thm:otex-berndtsson).

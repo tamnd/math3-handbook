@@ -90,6 +90,6 @@ Let $\Omega \subset \mathbb{C}^n$ be bounded and pseudoconvex and $a \in \Omega$
 
 ## Talk about it
 
-- **Teach.** Explain to a friend with a disc, a ball and an annulus what the number $c_D(a)$ measures.
+- **Teach.** Explain to a friend with a disc, a punctured disc and an annulus what the number $c_D(a)$ measures.
 - **Discuss.** The theorem allows every plurisubharmonic weight, with one constant. Which results of this chapter need this freedom?
 - **Project.** Compute the quotient $c_D^2 / (\pi K_D)$ along a radius of an annulus, and find where it is smallest.
