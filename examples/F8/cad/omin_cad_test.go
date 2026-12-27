@@ -24,7 +24,6 @@ func TestCounts(t *testing.T) {
 		{"no polynomial", nil, []int{1}},
 		{"circle", []Poly2{circle(0)}, []int{1, 3, 5, 3, 1}},
 		{"y^2 = x^3 - x", []Poly2{{p(0, 1, 0, -1), p(), p(1)}}, []int{1, 3, 5, 3, 1, 3, 5}},
-		{"two circles", []Poly2{circle(0), circle(1)}, []int{1, 3, 5, 7, 9, 5, 9, 7, 5, 3, 1}},
 		{"two crossing lines", []Poly2{{p(0, -1), p(1)}, {p(0, 1), p(1)}}, []int{5, 3, 5}},
 		{"two parallel lines", []Poly2{{p(), p(1)}, {p(-1), p(1)}}, []int{5}},
 		{"vertical and horizontal line", []Poly2{{p(0, 1)}, {p(), p(1)}}, []int{3, 3, 3}},
@@ -39,6 +38,21 @@ func TestCounts(t *testing.T) {
 			t.Errorf("%s: %v, want %v", c.name, got, c.want)
 		}
 	}
+}
+
+func TestTwoCircles(t *testing.T) {
+	// region circles
+	for d, want := range map[int64][]int{
+		1: {1, 3, 5, 7, 9, 5, 9, 7, 5, 3, 1},
+		2: {1, 3, 5, 3, 5, 3, 1},
+		3: {1, 3, 5, 3, 1, 1, 1, 3, 5, 3, 1},
+	} {
+		got := Counts(Decompose([]Poly2{circle(0), circle(d)}))
+		if !slices.Equal(got, want) {
+			t.Errorf("d = %d: %v, want %v", d, got, want)
+		}
+	}
+	// endregion
 }
 
 func TestEuler(t *testing.T) {
