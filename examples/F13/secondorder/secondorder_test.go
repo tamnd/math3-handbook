@@ -169,7 +169,7 @@ func TestTree(t *testing.T) {
 		sizes = append(sizes, len(Level(r, n)))
 	}
 	want(t, "levels for the registers", sizes, "[1 1 1 1 1 1 1 1 1 1 2 2 2]")
-	for e := range 12 {
+	for e := range 22 {
 		out, halted := Registers{}.Run(e, 3)
 		want(t, fmt.Sprintf("program %d has output 0 or 1", e), halted && out < 2, e != 9)
 	}
@@ -284,6 +284,7 @@ func TestRefuse(t *testing.T) {
 		{"no limit", "no limit", func() { InRange(values, nil, 1) }},
 		{"negative number", "number -1", func() { InRange(values, pow(0), -1) }},
 		{"limit too small", "below", func() { InRange(values, pow(1), 9) }},
+		{"limit below a later sum", "below", func() { InRange(values, big.NewRat(41, 64), 3) }},
 		{"long node", "longer", func() { InListTree(values[:1], []int{0, 0}) }},
 		{"wrong entry of a node", "entry", func() { InListTree(values[:2], []int{-1}) }},
 		{"tree without language", "no language", func() { Kleene(nil) }},
@@ -293,10 +294,13 @@ func TestRefuse(t *testing.T) {
 		{"high level", "level 17", func() { Level(yes, maxLevel+1) }},
 		{"not closed", "is not", func() { Level(func(s string) bool { return s != "0" }, 2) }},
 		{"levels in the wrong order", "above", func() { Alive(yes, 3, 2) }},
+		{"alive on a negative level", "level -1", func() { Alive(yes, -1, 2) }},
 		{"wrong search", "wrong search", func() { Search{0, '2'}.Halts("0") }},
 		{"negative search", "wrong search", func() { Search{-1, '1'}.Halts("0") }},
 		{"search in a wrong node", "digit", func() { Search{0, '1'}.Halts("0a") }},
 		{"thin no tree", "no tree", func() { Thin(nil, Search{0, '1'}) }},
+		{"thin with a wrong search", "wrong search", func() { Thin(yes, Search{0, '2'}) }},
+		{"thin with a negative search", "wrong search", func() { Thin(yes, Search{-1, '1'}) }},
 		{"cover of no tree", "no tree", func() { Thirds(nil, 2) }},
 		{"wrong limit", "limit", func() { Quarters(yes, -1) }},
 		{"interval without end", "two ends", func() { Covers(half) }},

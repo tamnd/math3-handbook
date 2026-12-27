@@ -82,7 +82,7 @@ We take a sequence with the following members.
 - *Outer intervals*: for each $\tau$ that is not in $T$, while each shorter initial segment of $\tau$ is in $T$, the open interval $U_\tau$. It is $J_\tau$ with one third of its length more on each side.
 
 ::: example ex:soar-small-cover (The cover of a small tree)
-Let $T$ have the two nodes $\emptyset$ (the empty sequence) and $1$. It is finite, so it has no path. The sequences just outside are 0, 10 and 11. In parts of 27 the cover is
+Let $T$ have the two nodes $\emptyset$ (the empty sequence) and $1$. It is finite, so it has no path. The sequences just outside are 0, 10 and 11. The gaps of all sequences other than $\emptyset$ and $1$ are in the cover too, but we do not need them. In parts of 27 the other five members are
 
 | from | gap of $\emptyset$ | gap of $1$ | $U_0$ | $U_{10}$ | $U_{11}$ |
 | --- | --- | --- | --- | --- | --- |
@@ -116,7 +116,7 @@ This is a contradiction. So $T$ has no node on level $m$, and $T$ is finite.
 
 In step 1 we avoided a trap. A program cannot decide if $x \le \frac{1}{2}$, since this is a $\Pi^0_1$ question. But it can always decide one of two statements that overlap, here "$x$ is left of the right end of the gap" and "$x$ is right of its left end". This trick appears again and again in proofs in $\mathsf{RCA}_0$.
 
-Many theorems are equivalent to weak König's lemma. Among them is the theorem that a continuous function on $[0, 1]$ has a maximum. One half of this is @exr:soar-maximum. They have in common that one must choose infinitely often between two sides, and that each wrong choice shows itself after finite time, but one does not know when.
+Many theorems are equivalent to weak König's lemma. Among them is the theorem that a continuous function on $[0, 1]$ has a maximum. Both directions are in @exr:soar-maximum. They have in common that one must choose infinitely often between two sides, and that each wrong choice shows itself after finite time, but one does not know when.
 
 ::: check chk:soar-wkl
 

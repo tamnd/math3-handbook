@@ -60,7 +60,8 @@ type Registers struct{}
 // name a register with a huge number.
 const maxProgram = 1 << 20
 
-// Run runs the register program.
+// Run runs the register program. It panics for e >= 2^20, so Sum and Decide
+// panic with this language from stage 2^20 on.
 func (Registers) Run(e, steps int) (int, bool) {
 	must(e >= 0 && e < maxProgram && steps >= 0, "program %d and %d steps", e, steps)
 	r := regm.Run(regm.ProgramOf(e), steps, e)
@@ -94,7 +95,8 @@ func Sum(l Language, s int) *big.Rat {
 
 // Decide says if program e halts on e. It needs a rational number q with
 // |c - q| <= 2^(-e-3), where c is the limit of the sums. The stage is the
-// one at which it stops.
+// one at which it stops. If limit is below e, no stage is tried and the
+// answer is ErrLimit.
 func Decide(l Language, e int, q *big.Rat, limit int) (halts bool, stage int, err error) {
 	must(l != nil && e >= 0 && q != nil, "no language, no number, or program %d", e)
 	low := new(big.Rat).Sub(q, pow(e+2))
@@ -126,11 +128,15 @@ func Partial(f []int) []*big.Rat {
 // InRange says if n is a value of f, from the limit c of all the sums. It
 // looks for the first k with c - c_k < 2^(-n-1) and then only at the values
 // up to f(k). If the given values do not reach such a k, it gives ErrLimit.
+// It refuses a limit below the last of the sums of f.
 func InRange(f []int, c *big.Rat, n int) (in bool, k int, err error) {
 	must(c != nil && n >= 0, "no limit, or the number %d", n)
-	for k, ck := range Partial(f) {
+	sums := Partial(f)
+	if last := len(sums) - 1; last >= 0 {
+		must(c.Cmp(sums[last]) >= 0, "the limit is below the sum with number %d", last)
+	}
+	for k, ck := range sums {
 		d := new(big.Rat).Sub(c, ck)
-		must(d.Sign() >= 0, "the limit is below the sum with number %d", k)
 		if d.Cmp(pow(n+1)) < 0 {
 			for _, v := range f[:k+1] {
 				in = in || v == n

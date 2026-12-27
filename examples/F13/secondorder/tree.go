@@ -36,7 +36,8 @@ func Kleene(l Language) Tree {
 // endregion kleene
 
 // Level gives the nodes with n digits, in the order of the dictionary. It
-// refuses a set that has a string without one of its initial segments.
+// refuses a set that has a string of at most n digits without one of its
+// initial segments. It does not look at longer strings.
 func Level(t Tree, n int) []string {
 	must(t != nil && n >= 0 && n <= maxLevel, "no tree, or the level %d", n)
 	all, have := []string{""}, map[string]bool{"": t("")}
@@ -63,7 +64,7 @@ func Level(t Tree, n int) []string {
 // Alive gives the nodes of level n that have an extension on level m. The
 // other nodes of level n are dead ends, and level m is high enough to see it.
 func Alive(t Tree, n, m int) []string {
-	must(n <= m, "the level %d is above %d", n, m)
+	must(n >= 0 && n <= m, "the level %d is negative or above %d", n, m)
 	long := map[string]bool{}
 	for _, s := range Level(t, m) {
 		long[s[:n]] = true
@@ -84,10 +85,14 @@ type Search struct {
 	Want byte
 }
 
+func (p Search) check() {
+	must(p.From >= 0 && (p.Want == '0' || p.Want == '1'), "a wrong search")
+}
+
 // Halts says if the program halts within len(node) steps when node answers
 // its questions. A question after the end of node has no answer.
 func (p Search) Halts(node string) bool {
-	must(p.From >= 0 && (p.Want == '0' || p.Want == '1'), "a wrong search")
+	p.check()
 	digits(node)
 	for step := 1; step <= len(node); step++ {
 		x := p.From + step - 1
@@ -104,5 +109,6 @@ func (p Search) Halts(node string) bool {
 // Thin gives the nodes of t on which the program does not halt.
 func Thin(t Tree, p Search) Tree {
 	must(t != nil, "no tree")
+	p.check()
 	return func(node string) bool { return t(node) && !p.Halts(node) }
 }

@@ -22,7 +22,8 @@ func closed(node string, base int64, part [2]int64) (a, length *big.Rat) {
 	return a, length
 }
 
-// finite gives the nodes of a finite tree, and the strings just outside.
+// finite gives the nodes of a finite tree, and the strings just outside. It
+// stops at the first empty level and does not look above it.
 func finite(t Tree, limit int) (in, out []string, err error) {
 	must(limit >= 0 && limit <= maxLevel, "the limit %d", limit)
 	level := Level(t, 0)
@@ -60,6 +61,7 @@ func at(a, length *big.Rat, from, to *big.Rat, why string) Interval {
 // Thirds gives the cover of the interval from 0 to 1 that belongs to a
 // finite tree: the open middle third of each node, and for each string just
 // outside the tree its interval with a third of its length more on each side.
+// It stops at the first empty level and does not look above it.
 func Thirds(t Tree, limit int) ([]Interval, error) {
 	in, out, err := finite(t, limit)
 	var cover []Interval
@@ -79,7 +81,8 @@ func Thirds(t Tree, limit int) ([]Interval, error) {
 // Quarters is the cover of the exercise. The digits 0 and 1 stand for the
 // second and the third quarter. The first and the last quarter of each node,
 // and the quarter of each string just outside the tree, get a quarter of
-// their length more on each side.
+// their length more on each side. It stops at the first empty level and does
+// not look above it.
 func Quarters(t Tree, limit int) ([]Interval, error) {
 	in, out, err := finite(t, limit)
 	var cover []Interval

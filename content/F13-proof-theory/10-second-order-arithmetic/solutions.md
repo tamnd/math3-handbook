@@ -7,7 +7,7 @@ title: Solutions
 ::: answer chk:soar-opening
 
 1. $c_9 = \frac{45}{64} + 2^{-7} = \frac{90}{128} + \frac{1}{128} = \frac{91}{128}$.
-2. The missing part is $\frac{45}{64} - \frac{41}{64} = \frac{1}{16}$. Programs 0, 2 and 5 have halted already. Program 1 would bring $\frac{1}{4}$, which is too much. Program 3 would bring $\frac{1}{16}$ and program 4 $\frac{1}{32}$, so each of these can still halt, but not both.
+2. The missing part is $\frac{45}{64} - \frac{41}{64} = \frac{1}{16}$. Programs 0, 2 and 5 have halted already. Program 1 would bring $\frac{1}{4}$, which is too much. Program 3 would bring $\frac{1}{16}$, which is exactly what is missing. Program 4 would bring $\frac{1}{32}$. Then another $\frac{1}{32}$ would be missing, but all programs after number 5 together bring at most $2^{-7} + 2^{-8} + \dots = \frac{1}{64}$. So of the programs 0 to 5 only program 3 can still halt, and if the claim is true, it does.
 3. The sum $c_s$ counts program $e$ only if $e \le s$. Without $s \ge e$, program $e$ could have halted within $s$ steps and its term could still be missing in $c_s$.
 :::
 
@@ -159,7 +159,7 @@ Let $T_{e + 1} = T_e \cap V_n$ for such an $n$. It is computable, since $C(n)$ i
 ::: solution exr:soar-quarters
 We work in $\mathsf{RCA}_0$ with the theorem of Heine and Borel. Let $T$ be a 0-1 tree without a path, and let $Q_\sigma$ be the closed interval of $\sigma$, of length $4^{-k}$ for $\sigma$ of length $k$.
 
-*The intervals cover.* Let $x$ be a real number in $[0, 1]$. There is a set that tells for each rational $a$ whether $x \le a$. For if $x$ is equal to a rational number, we compare rational numbers. If it is not, then $x < a$ and $a < x$ are two $\Sigma^0_1$ formulas, and exactly one of them holds. (No program decides which case we have.) Now follow $x$. Let $x \in Q_\sigma$. If $x$ is in the closed first or last quarter, then the interval of this quarter contains $x$. If not, take the digit 0 if $x$ is at most the middle point, and 1 otherwise. If this never ends, we get a function $P$ with $x \in Q_{P(0) \dots P(k - 1)}$ for all $k$. Since $T$ has no path, some first $\tau = P(0) \dots P(k - 1)$ is not in $T$, and its interval contains $x$.
+*The intervals cover.* Let $x$ be a real number in $[0, 1]$. There is a set that tells for each rational $a$ whether $x \le a$. For if $x$ is equal to a rational number, we compare rational numbers. If it is not, then $x < a$ and $a < x$ are two $\Sigma^0_1$ formulas, and exactly one of them holds. (No program decides which case we have.) Now follow $x$. Let $x \in Q_\sigma$. If $\sigma$ is not in $T$, stop. All shorter initial segments of $\sigma$ are in $T$, so $\sigma$ has an interval in the cover, and it contains $x$. Now let $\sigma \in T$. If $x$ is in the closed first or last quarter, stop. The interval of this quarter contains $x$. If not, take the digit 0 if $x$ is at most the middle point, and 1 otherwise, and go on with the longer sequence. If this never ends, all these sequences are in $T$, and we get a path of $T$. But $T$ has no path. So we stop, and $x$ is covered.
 
 *A finite part bounds $T$.* Finitely many intervals cover $[0, 1]$. Let $m$ be larger than the lengths of all their sequences. Suppose that $T$ has a node $\sigma$ of length $m$. We show that the middle point $z$ of $Q_\sigma$ is not covered. Take $k < m$, and let $\rho$ be the first $k$ digits of $\sigma$. Let the length of $Q_\rho$ be 1 for a moment, with the left end 0.
 
