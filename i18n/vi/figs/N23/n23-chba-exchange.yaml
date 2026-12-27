@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-chba-exchange.py in Vietnamese.
+alt:
+  n23-chba-exchange: "Hai đường cong sai số theo x từ -1 đến 1, mỗi đường có hai đường nằm ngang nét đứt. Trái: bốn chấm tại -1, -1/3, 1/3 và 1 lần lượt nằm trên các đường nét đứt, và đường cong đi xuống dưới đường nét đứt phía dưới. Một ô vuông đánh dấu điểm thấp nhất của đường cong, ở gần 0.56. Phải: các chấm ở -1, -1/3, 0.56 và 1, và hai đường nét đứt cách xa nhau hơn. Đường cong vượt lên trên đường nét đứt phía trên một chút, với một ô vuông ở đỉnh, gần -0.44."

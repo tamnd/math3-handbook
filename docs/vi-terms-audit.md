@@ -5774,6 +5774,8 @@ Words that need a choice:
 | impulse response; unit element; sampling | đáp ứng xung; phần tử đơn vị; lấy mẫu |
 | mode; majorant (of a series); divisor function; factor for damping | dạng cơ sở; chuỗi trội; hàm ước số; thừa số làm tắt dần |
 | rim (of a disc); wedge; dielectric layer | vành đĩa; góc nhị diện; lớp điện môi |
+| leveled error; alternation (the points, the property) | sai số san bằng; bộ điểm luân phiên, sự luân phiên |
+| defect; barycentric formula; best in the mean; linkage | số khuyết; công thức trọng tâm; xấp xỉ trung bình tốt nhất; cơ cấu thanh truyền |
 
 Terms that the plan homes, by chapter:
 
@@ -5899,6 +5901,7 @@ Words that need a choice:
 | almost bounded; class (of an end of an arc); matrix function | gần như bị chặn; lớp (tại đầu mút); hàm ma trận |
 | oblique derivative problem; operator of Schwarz; Hardy projection | bài toán đạo hàm theo phương xiên; toán tử Schwarz; phép chiếu Hardy |
 | flux; gray atmosphere; half-line; winding number | thông lượng; khí quyển xám; nửa đường thẳng; số vòng quấn |
+| inverse up to compact operators; null vector; Weyl spectrum | nghịch đảo modulo các toán tử compact; vectơ của hạt nhân; phổ Weyl |
 
 Terms that the plan homes, by chapter:
 
@@ -6909,6 +6912,7 @@ Words that need a choice:
 | exhaustion function (of a domain); weakly pseudoconvex point; worm domain | hàm vét cạn; điểm giả lồi yếu; miền hình con sâu |
 | continuous family of discs; signed distance to the boundary | họ liên tục các đĩa; khoảng cách có dấu đến biên |
 | direct image of a sheaf; support and annihilator of a coherent sheaf; Koszul complex | ảnh trực tiếp của bó; giá và linh hóa tử của bó mạch lạc; phức Koszul |
+| diagonal sequence; power iteration; cross term, curvature term | dãy đường chéo; phép lặp lũy thừa; số hạng hỗn hợp, số hạng độ cong |
 
 Terms that the plan homes, by chapter:
 

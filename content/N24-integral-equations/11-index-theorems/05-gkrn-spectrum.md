@@ -53,7 +53,7 @@ The curve is an ellipse with the half-axes $\frac54$ and $\frac34$ and the foci 
 
 The finite matrices $T_n(a)$ have 1 below the diagonal and $\frac14$ above it. With $\Delta = \operatorname{diag}(1, 2, 4, \dots, 2^{n-1})$ the matrix $\Delta^{-1} \, T_n(a) \, \Delta$ has $\frac12$ at both places. So $T_n(a)$ has the eigenvalues of the symmetric matrix with $\frac12$ next to the diagonal. These are
 $$ \lambda_j = \cos \frac{j\pi}{n+1} , \qquad j = 1, \dots, n , $$ {#eq:gkrn-ellipse-eigenvalues}
-with the eigenvectors $\big( \sin \frac{jl\pi}{n+1} \big)_{l = 1}^n$. All eigenvalues of all finite matrices are on the segment from $-1$ to $1$ between the foci. The spectrum of $T(a)$ is a region with an area (@fig:gkrn-spectrum, left).
+and the symmetric matrix has the eigenvectors $\big( \sin \frac{jl\pi}{n+1} \big)_{l = 1}^n$. All eigenvalues of all finite matrices are on the segment from $-1$ to $1$ between the foci. The spectrum of $T(a)$ is a region with an area (@fig:gkrn-spectrum, left).
 :::
 
 ::: figure fig:gkrn-spectrum {fig=n24-gkrn-spectrum width=0.95}
@@ -62,7 +62,7 @@ The spectrum of $T(a)$ is the curve with the shaded regions. The dots are the 40
 
 ## Where are the other points?
 
-The matrices $T_n(a)$ are the corners of $T(a)$, and $T_n(a) P_n f \to T(a) f$ for each $f$. In spite of this, their eigenvalues do not come near most points of the spectrum. In @ex:gkrn-ellipse the number $\lambda = \frac i2$ is in the spectrum of $T(a)$, and the matrices $T_n(a) - \lambda$ are all invertible. Something must go wrong as $n$ grows, and it is the size of the inverse matrices.
+The matrices $T_n(a)$ are the corners of $T(a)$, and $T_n(a) P_n f \to T(a) f$ for each $f$, where $P_n$ keeps the first $n$ coefficients of $f$ and replaces the others by 0. In spite of this, their eigenvalues do not come near most points of the spectrum. In @ex:gkrn-ellipse the number $\lambda = \frac i2$ is in the spectrum of $T(a)$, and the matrices $T_n(a) - \lambda$ are all invertible. Something must go wrong as $n$ grows, and it is the size of the inverse matrices.
 
 | $\lVert (T_n(a) - \lambda)^{-1} \rVert$ | $n = 10$ | $n = 20$ | $n = 40$ |
 | --- | --- | --- | --- |

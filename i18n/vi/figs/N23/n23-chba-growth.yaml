@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-chba-growth.py in Vietnamese.
+alt:
+  n23-chba-growth: "Bốn đường cong theo x từ -1.1 đến 1.1. Trong khoảng từ -1 đến 1, tất cả đều ở giữa hai đường nằm ngang tại -1 và 1. Ở bên ngoài khoảng này, hai miền tô màu hình sừng mở rộng dần về bên trái và bên phải. Đường nét đậm là biên của hai miền này: nó kết thúc ở 4.65 bên phải và ở -4.65 bên trái. Đường nét đứt kết thúc ở khoảng 3 ở cả hai bên. Đường chấm chấm và đường nét mảnh kết thúc ở khoảng 2 và 1.6 bên phải, và ở các giá trị đối bên trái."

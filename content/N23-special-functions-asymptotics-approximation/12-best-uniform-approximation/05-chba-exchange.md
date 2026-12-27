@@ -32,7 +32,7 @@ Input: $f \in C[a, b]$ with $f \notin V$, points $x_0 < \dots < x_n$ and a toler
 If $h = 0$, use $(-1)^i$ as the sign of $e$ at $x_i$ in step 3.
 :::
 
-After step 3 the error $e$ of the old $p$ has alternate signs at the new points if $h \ne 0$. For $h = 0$ it is 0 at the $n$ old points. Its absolute value is $|h|$ at $n$ of them, and it is $M > |h|$ at $t$. @fig:chba-exchange shows two steps.
+After step 3 the error $e$ of the old $p$ has alternate signs at the new points if $h \ne 0$. For $h = 0$ it is 0 at the $n$ old points. Its absolute value is $|h|$ at $n$ of the new points, and it is $M > |h|$ at $t$. @fig:chba-exchange shows two steps.
 
 ::: figure fig:chba-exchange {fig=n23-chba-exchange width=1}
 Two steps of the exchange method for $e^x$ and polynomials of degree 2, with the start $-1$, $-\frac13$, $\frac13$, $1$. Dots mark the current points, and the dashed lines the current levels. (a) The first error has the level $0.0391$, and its largest absolute value is $0.0525$ at $0.5585$ (square). The point $\frac13$ goes. (b) The second error has the level $0.0443$ and the largest absolute value $0.0466$ at $-0.4355$ (square). The point $-\frac13$ goes.
