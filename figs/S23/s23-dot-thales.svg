@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="127.58pt" height="112.05pt" viewBox="0 0 127.58 112.05">
-<!-- figure s23-dot-thales from figs/S23/s23-dot-thales.py; fig:dot-thales -->
-<metadata id="m3-figure">{"name": "s23-dot-thales", "source": "figs/S23/s23-dot-thales.py", "function": "", "labels": ["fig:dot-thales"], "sha256": "92d03db699e511db4fbda136520ac4bc52592dd13ffe54d30cc9b11de743145e"}</metadata>
+<!-- figure s23-dot-thales from figs/S23/s23-dot-thales.py, function tikz; fig:dot-thales -->
+<metadata id="m3-figure">{"name": "s23-dot-thales", "source": "figs/S23/s23-dot-thales.py", "function": "tikz", "labels": ["fig:dot-thales"], "sha256": "bc17020f96fca9db15e8189621074d79a82fb9e03a30563c5976203188b2f1f2", "alt": "A circle with centre O and the diameter from A to B. Arrows a, b and p go from O to A, to B and to a point P on the circle. Coloured arrows go from P to A and from P to B, and the angle between them at P is marked as a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

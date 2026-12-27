@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="261.59pt" height="125.63pt" viewBox="0 0 261.59 125.63">
-<!-- figure s23-equal-arrows from figs/S23/s23-equal-arrows.py; fig:equal-arrows -->
-<metadata id="m3-figure">{"name": "s23-equal-arrows", "source": "figs/S23/s23-equal-arrows.py", "function": "", "labels": ["fig:equal-arrows"], "sha256": "264f7e8e3b04b4b5f5d382652fa6ee6fc215658aac9fd3d5d8056798aa7db6ae"}</metadata>
+<!-- figure s23-equal-arrows from figs/S23/s23-equal-arrows.py, function tikz; fig:equal-arrows -->
+<metadata id="m3-figure">{"name": "s23-equal-arrows", "source": "figs/S23/s23-equal-arrows.py", "function": "tikz", "labels": ["fig:equal-arrows"], "sha256": "025d9f0645af1c78292e0f3de9815878c7b8b5257e80b16ee148c11fa003e329", "alt": "Left, (a), not on one line: parallel arrows of the same length go from A to B and from C to D. The tinted parallelogram with the corners A, B, D and C has the diagonals AD and BC, which cross at M. Right, (b), on one line: the points A, C, B and D stand at equal distances on a line, with a mark M in the middle; one arrow goes from A to B, another from C to D."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

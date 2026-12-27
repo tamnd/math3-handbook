@@ -4,6 +4,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 VALUES = [(2, "today"), (5, "tomorrow"), (13, "the day after")]
 W, H = 1.3, 1.0
 
@@ -16,5 +18,10 @@ def box(v):
     return out
 
 
-def tikz() -> str:
+ALT = ("Three boxes, each with a name tag n on its corner. Box (a), today, holds the number 2. Box (b), tomorrow, "
+       "holds 5. Box (c), the day after, holds 13.")
+
+
+@figure("s11-let-box", alt=ALT)
+def tikz(_canvas) -> str:
     return panels([(box(v), W, w) for v, w in VALUES], gap=1.2, ycap=-0.15)

@@ -8,12 +8,19 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 H = 1.8
 
 
-def tikz() -> str:
+ALT = ("Left, (a): one bundle of ten sticks and 4 loose sticks, with the number 14. Right, (b): four bundles of "
+       "ten sticks and no loose sticks, with the number 40.")
+
+
+@figure("s1-forty-fourteen", alt=ALT)
+def tikz(_canvas) -> str:
     o, x = "", 0.0
     for k, n in enumerate((14, 40)):
         t, u = divmod(n, 10)

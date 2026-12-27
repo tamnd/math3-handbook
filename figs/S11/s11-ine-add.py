@@ -4,11 +4,19 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 LO, HI, U, X0 = -1, 10, 0.6, 2.6
 A, B, C = 2, 5, 3
 
 
-def tikz() -> str:
+ALT = ("Two number lines from minus 1 to 10. The upper one, for 2 less than 5, has dots at 2 and 5. Two arrows "
+       "marked plus 3 go down and to the right to the lower one, for 2 plus 3 less than 5 plus 3, with dots at 5 "
+       "and 8.")
+
+
+@figure("s11-ine-add", alt=ALT)
+def tikz(_canvas) -> str:
     out = ""
     for y, (a, b), tex in ((0, (A, B), f"{A} < {B}"), (-1.6, (A + C, B + C), f"{A} + {C} < {B} + {C}")):
         out += text(0, y, f"${tex}$", anchor="west")

@@ -4,10 +4,17 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 XS = [-2, -1, 0, 1, 2, 3, 4]
 
 
-def tikz() -> str:
+ALT = ("A table for x from minus 2 to 4. The tinted rows of 2 times the bracket x plus 3 and of 2x plus 6 are the "
+       "same: 2, 4, 6, 8, 10, 12, 14. The row of 2x plus 3 reads minus 1, 1, 3, 5, 7, 9, 11.")
+
+
+@figure("s11-sam-machine-table", alt=ALT)
+def tikz(_canvas) -> str:
     fs = [("2(x + 3)", lambda x: 2 * (x + 3)), ("2x + 6", lambda x: 2 * x + 6), ("2x + 3", lambda x: 2 * x + 3)]
     vals = [[f(x) for x in XS] for _, f in fs]
     assert vals[0] == vals[1] and all(a != c for a, c in zip(vals[0], vals[2]))

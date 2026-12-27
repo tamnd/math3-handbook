@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="190.17pt" height="43.99pt" viewBox="0 0 190.17 43.99">
-<!-- figure s11-wri-even-odd from figs/S11/s11-wri-even-odd.py; fig:wri-even-odd -->
-<metadata id="m3-figure">{"name": "s11-wri-even-odd", "source": "figs/S11/s11-wri-even-odd.py", "function": "", "labels": ["fig:wri-even-odd"], "sha256": "42f20ed9b9db7c8b8cdc209e8a14d29beb4632becbb7919d5a06501f2c75a257"}</metadata>
+<!-- figure s11-wri-even-odd from figs/S11/s11-wri-even-odd.py, function tikz; fig:wri-even-odd -->
+<metadata id="m3-figure">{"name": "s11-wri-even-odd", "source": "figs/S11/s11-wri-even-odd.py", "function": "tikz", "labels": ["fig:wri-even-odd"], "sha256": "fae57eb20c9c6903a9e3b69d0d8e209ea3d530cdda36305b44cfeca11071630a", "alt": "Left: 5 pairs of counters in two rows, marked 2n equals 10. Right: 5 pairs of counters and one more grey counter at the end of the lower row, marked 2n plus 1 equals 11."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

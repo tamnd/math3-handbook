@@ -6,6 +6,8 @@ the diagonal from O.
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -16,7 +18,12 @@ A = (3.6, 0.5)
 B = (1.0, 2.6)
 
 
-def tikz() -> str:
+ALT = ("Arrows go from O to A and from O to B. Dashed sides complete the parallelogram with the fourth corner C. "
+       "The segments AB and OC cross at the point M, and a coloured arrow goes from O to M, half of the way to C.")
+
+
+@figure("s23-midpoint", alt=ALT)
+def tikz(_canvas) -> str:
     O = (0.0, 0.0)
     C = (A[0] + B[0], A[1] + B[1])
     M = ((A[0] + B[0]) / 2, (A[1] + B[1]) / 2)

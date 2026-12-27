@@ -5091,6 +5091,51 @@
     vi: []
   home: P5/10-gaussian-channel/08-gchn-epi
   prerequisites: [differential-entropy]
+- id: distortion-function
+  term:
+    en: distortion function
+    vi: hàm độ méo
+  forms:
+    en: []
+    vi: []
+  home: P5/11-rate-distortion/02-ratd-function
+  prerequisites: [random-variable]
+- id: rate-distortion-function
+  term:
+    en: rate distortion function
+    vi: hàm tốc độ theo độ méo
+  forms:
+    en: []
+    vi: []
+  home: P5/11-rate-distortion/02-ratd-function
+  prerequisites: [distortion-function, mutual-information]
+- id: test-channel
+  term:
+    en: test channel
+    vi: kênh thử
+  forms:
+    en: [test channels]
+    vi: []
+  home: P5/11-rate-distortion/02-ratd-function
+  prerequisites: [distortion-function, mutual-information]
+- id: distortion-typical-pair
+  term:
+    en: distortion typical pair
+    vi: cặp điển hình theo độ méo
+  forms:
+    en: []
+    vi: []
+  home: P5/11-rate-distortion/05-ratd-coding
+  prerequisites: [test-channel, jointly-typical-sequences]
+- id: scalar-quantizer
+  term:
+    en: scalar quantizer
+    vi: bộ lượng tử hóa vô hướng
+  forms:
+    en: [scalar quantizers]
+    vi: []
+  home: P5/11-rate-distortion/08-ratd-quantizers
+  prerequisites: [rate-distortion-function]
 
 # P6 Stochastic Calculus, Chapter 1
 - id: finite-variation-process

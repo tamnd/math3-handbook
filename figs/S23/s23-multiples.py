@@ -6,6 +6,8 @@ Method: the end of each row is the start plus t v; the script checks the length 
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -18,7 +20,13 @@ ROWS = [(1.0, r"\mathbf{v}"), (2.0, r"2\mathbf{v}"), (0.5, r"\tfrac{1}{2}\mathbf
 GAP = 0.95
 
 
-def tikz() -> str:
+ALT = ("Five parallel arrows, one below the other, start at dots on a dotted vertical line. The arrow v points to "
+       "the right, 2v is twice as long, and one half v is half as long. The arrow minus v points to the left with "
+       "the length of v, and minus 1.5 v points to the left and is longer.")
+
+
+@figure("s23-multiples", alt=ALT)
+def tikz(_canvas) -> str:
     top, bottom = 0.5, -GAP * (len(ROWS) - 1) - 0.4
     out = [STYLE, rf"\draw[constr, dotted] (0,{top}) -- (0,{bottom:.2f});"]
     for k, (t, label) in enumerate(ROWS):

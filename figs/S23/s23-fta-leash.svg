@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="162.41pt" height="154.73pt" viewBox="0 0 162.41 154.73">
-<!-- figure s23-fta-leash from figs/S23/s23-fta-leash.py; fig:fta-leash -->
-<metadata id="m3-figure">{"name": "s23-fta-leash", "source": "figs/S23/s23-fta-leash.py", "function": "", "labels": ["fig:fta-leash"], "sha256": "abdf570cfd4f657a0393f7c19e7040b3262bad77f9a302dc6479b05dfb0719f1"}</metadata>
+<!-- figure s23-fta-leash from figs/S23/s23-fta-leash.py, function tikz; fig:fta-leash -->
+<metadata id="m3-figure">{"name": "s23-fta-leash", "source": "figs/S23/s23-fta-leash.py", "function": "tikz", "labels": ["fig:fta-leash"], "sha256": "8044886a08c6ade2c46edd2394b79201ff5d5b4a56504e956c6458a73b239cdc", "alt": "A tinted ring about 0 between the circles of radius 5 and 11, with a dashed circle between them. A closed curve goes three times around 0 and stays inside the ring. A short segment joins the point z cubed on the dashed circle to the point p(z) on the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

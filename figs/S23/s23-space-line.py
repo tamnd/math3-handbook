@@ -13,6 +13,8 @@ STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0
 
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # A fixed orthographic view of right-handed space with the z-axis up: the eye looks from azimuth AZ and
 # elevation EL. The x-axis comes toward the reader at the lower left, the y-axis goes to the right.
 AZ, EL = math.radians(38), math.radians(22)
@@ -103,7 +105,13 @@ def arc3(c, u, w, a0, a1, r, n=40):
 S = 0.85
 
 
-def tikz() -> str:
+ALT = ("Axes x, y and z with a rising line in space. On it lie A with t equals 0, M with t equals one half and B "
+       "with t equals 1, and the arrow d starts at A. Dashed vertical lines go from the three points down to three "
+       "dots on the grey floor; these dots lie on a line, the shadow of the first.")
+
+
+@figure("s23-space-line", alt=ALT)
+def tikz(_canvas) -> str:
     A, B = (3, 0, 1), (1, 4, 3)
     D = sub3(B, A)
     pt = lambda t: add3(A, D, t)

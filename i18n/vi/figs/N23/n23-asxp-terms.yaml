@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-asxp-terms.py in Vietnamese.
+alt:
+  n23-asxp-terms: "Các chấm ứng với N từ 1 đến 25. Các chấm đi xuống từ khoảng 0.08 tại N = 1 đến một phần thấp nhất và bằng phẳng ở gần N = 10, với độ lớn 1.8 nhân 10^-4, rồi đi lên càng lúc càng nhanh đến khoảng 0.4 tại N = 25. Các chấm đặc và chấm rỗng xen kẽ nhau, và các chấm đặc ứng với N lẻ. Một đường cong trơn có cùng hình dạng chạy phía trên các chấm một chút."

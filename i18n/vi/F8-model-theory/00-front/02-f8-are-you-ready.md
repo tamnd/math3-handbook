@@ -31,5 +31,5 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 
 12. Hãy tìm một đa thức bậc 4 với hệ số hữu tỉ có nghiệm $\sqrt{2} + \sqrt{3}$. Bậc của $\mathbb{Q}(\sqrt{2}, \sqrt{3})$ trên $\mathbb{Q}$ là bao nhiêu? Hãy nêu một lý do vì sao không trường nào lớn hơn $\mathbb{C}$ là một mở rộng đại số của $\mathbb{C}$.
 13. Những trường hữu hạn nào là trường con của trường có 64 phần tử? Trường có 4 phần tử có phải là một trường con của trường có 8 phần tử không? Mỗi phần tử của một bao đóng đại số của $\mathbb{F}_p$ có nằm trong một trường hữu hạn nào đó không?
-14. Một cơ sở siêu việt của $\mathbb{C}$ trên $\mathbb{Q}$ là gì, và cỡ của nó là bao nhiêu? Hai trường đóng đại số có đặc trưng 0 và có cỡ của $\mathbb{R}$. Vì sao chúng đẳng cấu? Có bao nhiêu trường đóng đại số đếm được có đặc trưng 0, sai khác một đẳng cấu?
+14. Một cơ sở siêu việt của $\mathbb{C}$ trên $\mathbb{Q}$ là gì, và cỡ của nó là bao nhiêu? Hai trường đóng đại số có đặc số 0 và có cỡ của $\mathbb{R}$. Vì sao chúng đẳng cấu? Có bao nhiêu trường đóng đại số đếm được có đặc số 0, sai khác một đẳng cấu?
 15. Cho $K = \mathbb{Q}(\sqrt{2}, i)$. Hãy mô tả bốn tự đẳng cấu của $K$. Tự đẳng cấu đưa $\sqrt{2}$ tới $-\sqrt{2}$ và $i$ tới $-i$ giữ cố định những phần tử nào của $K$? Định lý nào của lý thuyết Galois đếm các trường nằm giữa $\mathbb{Q}$ và $K$ bằng các nhóm con của một nhóm?

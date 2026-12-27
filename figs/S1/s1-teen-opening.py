@@ -8,12 +8,18 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 BOX, MORE = 10, 3
 
 
-def tikz() -> str:
+ALT = ("An egg box with two rows of five places, all full, and beside it a bowl with 3 eggs.")
+
+
+@figure("s1-teen-opening", alt=ALT)
+def tikz(_canvas) -> str:
     o = egg_box(0, 0, BOX, cell=0.95)
     xs = [6.6 + k * 0.62 for k in range(MORE)]
     check_count("eggs in the bowl", len(xs), MORE)

@@ -6,6 +6,8 @@ Cardano needs q^2/4 - p^3/27 = -121 for p = 15, q = 4. The y values are drawn at
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -147,7 +149,13 @@ def f(x):
     return x ** 3 - 15 * x - 4
 
 
-def tikz() -> str:
+ALT = ("The graph of y equals x cubed minus 15x minus 4. The curve rises to a top left of the y axis, falls to a "
+       "lowest point near x equal to 2 and rises again. It crosses the x axis at three marked points: minus 2 "
+       "minus the square root of 3, minus 2 plus the square root of 3, and 4.")
+
+
+@figure("s23-cx-opening", alt=ALT)
+def tikz(_canvas) -> str:
     p, q = 15, 4
     assert q * q / 4 - p ** 3 / 27 == -121
     roots = [4.0, -2 - math.sqrt(3), -2 + math.sqrt(3)]

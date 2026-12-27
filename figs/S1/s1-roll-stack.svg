@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.93pt" height="122.98pt" viewBox="0 0 336.93 122.98">
-<!-- figure s1-roll-stack from figs/S1/s1-roll-stack.py; fig:roll-stack -->
-<metadata id="m3-figure">{"name": "s1-roll-stack", "source": "figs/S1/s1-roll-stack.py", "function": "", "labels": ["fig:roll-stack"], "sha256": "9b414fc7705f01710396c717e5a436b7a8f477de2961d3112303d7b54b57d32b"}</metadata>
+<!-- figure s1-roll-stack from figs/S1/s1-roll-stack.py, function tikz; fig:roll-stack -->
+<metadata id="m3-figure">{"name": "s1-roll-stack", "source": "figs/S1/s1-roll-stack.py", "function": "tikz", "labels": ["fig:roll-stack"], "sha256": "e5f8b466bba11792ff771572ac5cc982b72616d53e7ca37637bcd64853ddae80", "alt": "(a) A ball with an arrow under it to the right. (b) Three cubes, one on top of the other. (c) Two cylinders, one standing on top of the other, and beside them a cylinder lying on its side with an arrow under it to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

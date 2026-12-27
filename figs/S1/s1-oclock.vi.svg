@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.7pt" height="113.17pt" viewBox="0 0 342.7 113.17">
-<!-- figure s1-oclock from figs/S1/s1-oclock.py; fig:oclock -->
-<metadata id="m3-figure">{"name": "s1-oclock", "source": "figs/S1/s1-oclock.py", "function": "", "labels": ["fig:oclock"], "sha256": "cedbe1cb75c3f797c4b9fad31e45b5beb7868ecf3acde961fd65538550752ef2"}</metadata>
+<!-- figure s1-oclock from figs/S1/s1-oclock.py, function tikz; fig:oclock -->
+<metadata id="m3-figure">{"name": "s1-oclock", "source": "figs/S1/s1-oclock.py", "function": "tikz", "labels": ["fig:oclock"], "sha256": "a9cc544dc14faeea0d8a617a4ec0aa3f8c3d486942de559db8f62af4ee0756ed", "alt": "Ba chiếc đồng hồ ghi 3 giờ, 7 giờ và 12 giờ. Ở mỗi đồng hồ, kim phút dài chỉ số 12, còn kim giờ ngắn chỉ số giờ đó."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

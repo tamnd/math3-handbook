@@ -1,0 +1,3 @@
+# The alt text of figs/F8/f8-mstr-diagram.py in Vietnamese.
+alt:
+  f8-mstr-diagram: "Trái: bảng cộng của các số 0, 1, 2 theo modulo 3, với các hàng 0 1 2, rồi 1 2 0, rồi 2 0 1. Phải: chín đẳng thức xếp thành ba cột, mỗi đẳng thức ứng với một ô của bảng, chẳng hạn c_1 + c_2 = c_0, và bên dưới là ba bất đẳng thức “khác nhau” giữa c_0, c_1 và c_2."

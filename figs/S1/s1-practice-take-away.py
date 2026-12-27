@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 PAIRS = [(6, 1), (9, 4), (10, 5), (4, 4), (8, 0)]
@@ -15,7 +17,13 @@ CELL = 0.48
 PITCH = 2.7
 
 
-def tikz() -> str:
+ALT = ("Five ten frames where some counters are crossed out. (a) 6 counters, 1 crossed out. (b) 9 counters, 4 "
+       "crossed out. (c) 10 counters, 5 crossed out. (d) 4 counters, all 4 crossed out. (e) 8 counters, none "
+       "crossed out.")
+
+
+@figure("s1-practice-take-away", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     for k, (n, t) in enumerate(PAIRS):
         x = k * PITCH

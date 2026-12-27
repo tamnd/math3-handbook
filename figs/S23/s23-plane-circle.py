@@ -6,6 +6,8 @@ c + r(cos t + i sin t) and checks that each has |z - c| = r; it also checks the 
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -139,7 +141,14 @@ def arc(v, a, b, r=0.6, dx=0.0, col="ink!70", text=None, d=0.32, opt="constr"):
         out += "\n" + rf"\node[{col.split('!')[0]}] at {P(add(v, ((r + d) * math.cos(tm), (r + d) * math.sin(tm))), dx)} {{{text}}};"
     return out
 
-def tikz() -> str:
+ALT = ("Two circles in the complex plane. Left, (a), the modulus of z minus the bracket 2 plus i equals 2: the "
+       "centre is 2 plus i, and a segment of length 2 goes to a point z of the circle. Right, (b), the modulus of "
+       "z plus 1 minus 2i equals 1: the circle has the centre minus 1 plus 2i, and a dashed line goes from the "
+       "centre through 0 to the grey point 1 minus 2i far from the circle.")
+
+
+@figure("s23-plane-circle", alt=ALT)
+def tikz(_canvas) -> str:
     O = (0, 0)
     out = [STYLE]
     c, r = 2 + 1j, 2

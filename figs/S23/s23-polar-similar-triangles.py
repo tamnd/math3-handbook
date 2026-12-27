@@ -8,6 +8,8 @@ the corner 1 and the corner z.
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -97,7 +99,13 @@ def polar(r, t):
 S = 1.0
 
 
-def tikz() -> str:
+ALT = ("Two triangles in the complex plane with a common corner 0. The small grey one has the corners 0, 1 and w. "
+       "The larger coloured one has the corners 0, z and zw. Two equal angles at 0 are marked theta: one from the "
+       "side to 1 to the side to z, and one from the side to w to the side to zw.")
+
+
+@figure("s23-polar-similar-triangles", alt=ALT)
+def tikz(_canvas) -> str:
     w, z = 1 + 1j, 2 + 1j
     zw = z * w
     assert zw == 1 + 3j
@@ -106,8 +114,9 @@ def tikz() -> str:
         assert close(abs(B[(k + 1) % 3] - B[k]), math.sqrt(5) * abs(A[(k + 1) % 3] - A[k]))
     assert close(((w - 1) * (0 - 1).conjugate()).real, 0) and close(((zw - z) * (0 - z).conjugate()).real, 0)
     out = [STYLE] + axes(-0.5, 2.8, -0.4, 3.4)
-    out += [fillpath(A, "fill=muted!20"), path(A, "curve", cycle=True),
-            fillpath(B, "fill=accent!15"), path(B, "curve, accent", cycle=True)]
+    # the fills are opaque: both of them come first, then the outlines, so that each side is seen
+    out += [fillpath(B, "fill=accent!15"), fillpath(A, "fill=muted!20"),
+            path(B, "curve, accent", cycle=True), path(A, "curve", cycle=True)]
     out += [dot(p) for p in A] + [dot(p, "accent") for p in B[1:]]
     out += [lab(0, r"$0$", "below left"), lab(1, r"$1$", "below"), lab(w, r"$w$", "right"),
             lab(z, r"$z$", "right", "accent"), lab(zw, r"$zw$", "above", "accent"),

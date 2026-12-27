@@ -16,13 +16,12 @@ TITLES = {1: "1 Security games", 2: "2 Pseudorandomness", 3: "3 Encryption", 4: 
           10: "10 Lattices, LWE", 11: "11 Standards"}
 PART = {1: "I", 2: "I", 3: "I", 4: "I", 5: "II", 6: "II", 7: "II", 8: "III", 9: "III", 10: "IV", 11: "IV"}
 # The units that each unit uses, from docs/plan/54_c9.md, Section 5. A number is a chapter without the sections that
-# are units of their own, and a string is such a section. "10n" is the attack on nonces in Section 10.3,
-# and "8.6e" is the paragraph on EdDSA in Section 8.6.
+# are units of their own, and a string is such a section. "8.6e" is the paragraph on EdDSA in Section 8.6.
 USES = {1: [], 2: [1], 3: [1, 2], "4.3": [1], 4: [1, 2, 3, "4.3"], "5.1": [1], 5: [1, 3, 4, "5.1"], 6: [1, 4, 5],
         7: [1, 4, 5, 6], "8.6": [6, 4], 8: [1, 2, 4, 5, 6, "8.6"], "8.6e": ["8.6", 7],
         "8.7": [8, 7], 9: [1, 2, 4, 6, 8],
-        "9.8": [9, 6, 7], 10: [1, 2, "4.3", "5.1"], "10n": [10, "8.6"], 11: [3, 4, 5, 6, 8, 9, 10]}
-CHAPTER = {u: 10 if u == "10n" else int(str(u).split(".")[0]) for u in USES}
+        "9.8": [9, 6, 7], 10: [1, "4.3", "5.1"], 11: [1, 3, 4, 5, 6, "8.6", 8, 10]}
+CHAPTER = {u: int(str(u).split(".")[0]) for u in USES}
 NAME = {u: "8.6" if u == "8.6e" else str(u) for u in USES}
 WHOLE = [u for u in USES if isinstance(u, int)]
 
@@ -51,7 +50,7 @@ CORE = chapters(1, 2, 3, 4)
 PUBLIC = CORE | chapters(5, 6)
 SIGNATURES = PUBLIC | {8, "8.6", 9}
 PATHS = {"core": CORE, "public-key": PUBLIC, "curves": PUBLIC | chapters(7), "signatures": SIGNATURES,
-         "milestone": chapters(1, 2) | {"4.3", "5.1", 10}, "standards": SIGNATURES | chapters(10, 11),
+         "milestone": {1, "4.3", "5.1", 10}, "standards": PUBLIC | {8, "8.6", 10, 11},
          "one semester": PUBLIC | {8, "8.6"}}
 assert all(closure(p) == p for p in PATHS.values())
 
@@ -71,7 +70,7 @@ def reaches(edges, a, b):
 # Solid: uses between whole chapters, without those that a path of other solid arrows gives.
 SOLID = {(u, c) for c in WHOLE for u in USES[c] if isinstance(u, int)}
 ARROWS = sorted(e for e in SOLID if not reaches(SOLID - {e}, *e))
-assert ARROWS == [(1, 2), (2, 3), (2, 10), (3, 4), (4, 5), (5, 6), (6, 7), (6, 8), (8, 9), (9, 11), (10, 11)]
+assert ARROWS == [(1, 2), (1, 10), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (6, 8), (8, 9), (8, 11), (10, 11)]
 assert all(reaches(ARROWS, a, b) for a, b in SOLID)
 # Dashed: the uses of and by single sections that the solid arrows do not give, with the sections to name.
 DASHED = {}
@@ -81,9 +80,9 @@ for unit, uses in USES.items():
         if a != b and not reaches(ARROWS, a, b):
             DASHED.setdefault((a, b), []).append(NAME[u if isinstance(u, str) else unit])
 DASHED = {e: ", ".join(names) for e, names in DASHED.items()}
-assert DASHED == {(4, 10): "4.3", (5, 10): "5.1", (8, 10): "8.6", (7, 8): "8.6, 8.7", (7, 9): "9.8"}
+assert DASHED == {(4, 10): "4.3", (5, 10): "5.1", (7, 8): "8.6, 8.7", (7, 9): "9.8"}
 
-# The layout, in centimeters. The chain 2, 3, 4, 5, 6, 8, 9, 11 runs around Chapter 10, and Chapter 7 is outside.
+# The layout, in centimeters. The chain 2, 3, 4, 5, 6, 8, 11 runs around Chapter 10, and Chapter 7 is outside.
 XS = [1.6, 5.0, 8.4, 11.8]
 COL = {1: 0, 2: 1, 3: 2, 4: 2, 5: 2, 6: 2, 8: 2, 9: 2, 7: 3, 10: 1, 11: 1}
 ROW = {1: 0, 2: 0, 3: 0, 4: 1, 10: 2, 5: 2, 6: 3, 7: 3, 8: 4, 9: 5, 11: 5}
@@ -107,7 +106,9 @@ def route(a, b):
     if a == 7:      # down from Chapter 7, then left; the two arrows leave at different places
         x = X[7] + (-0.4 if b == 8 else 0.4)
         return [(x, Y[7] - BH / 2 - GAP), (x, Y[b]), (X[b] + BW / 2 + GAP, Y[b])]
-    x = X[10] + OFF     # left from Chapter 4 or 8, then down or up to Chapter 10
+    if a == 1:      # down from Chapter 1, then right to Chapter 10
+        return [(X[1], Y[1] - BH / 2 - GAP), (X[1], Y[b]), (X[b] - BW / 2 - GAP, Y[b])]
+    x = X[10] + OFF     # left from Chapter 4 to 10, or from Chapter 8 to 11
     return [(X[a] - BW / 2 - GAP, Y[a]), (x, Y[a]), (x, Y[b] - s * (BH / 2 + GAP))]
 
 
@@ -121,8 +122,8 @@ for (a, b) in ARROWS + list(DASHED):
                         or max(y0, y1) < Y[c] - BH / 2 or min(y0, y1) > Y[c] + BH / 2), (a, b, c)
 
 ALT = ("Eleven boxes, one for each chapter, and arrows between them. Solid arrows lead from Chapter 1 through 2, 3, 4, "
-       "5 and 6 to 8, and on to 9 and 11. A solid arrow leads from 6 to 7, one from 2 to 10 and one from 10 to 11. "
-       "Dashed arrows lead from 4, 5 and 8 to 10, with the numbers 4.3, 5.1 and 8.6, and from 7 to 8 and 9, with the "
+       "5 and 6 to 8, and from 8 to 9 and to 11. A solid arrow leads from 6 to 7, one from 1 to 10 and one from 10 "
+       "to 11. Dashed arrows lead from 4 and 5 to 10, with the numbers 4.3 and 5.1, and from 7 to 8 and 9, with the "
        "numbers 8.6, 8.7 and 9.8. Each box names its part, and the boxes of each part share a color.")
 
 

@@ -3,11 +3,18 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 N = 4
 S = 0.45
 
 
-def tikz() -> str:
+ALT = ("A square pond with a border of grey square tiles, 6 tiles along each side counted with the corners. The "
+       "side of the pond is as long as 4 tiles and is marked n equals 4.")
+
+
+@figure("s11-let-border", alt=ALT)
+def tikz(_canvas) -> str:
     out = ""
     count = 0
     for i in range(N + 2):

@@ -8,13 +8,20 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 IN, COME = 3, 4
 W, H = 1.75, 1.25
 
 
-def tikz() -> str:
+ALT = ("A car park with ten places in two rows of five. Three cars stand in the first three places of the top row. "
+       "Four more cars wait on the road below, and an arrow points from the road into the car park.")
+
+
+@figure("s1-cars-story", alt=ALT)
+def tikz(_canvas) -> str:
     o = f"\\fill[accent!8] (0,0) rectangle {pt(5 * W, 2 * H)};\n"
     for i in range(6):
         o += f"\\draw[ink,{LINE}] {pt(i * W, 0)} -- {pt(i * W, 2 * H)};\n"

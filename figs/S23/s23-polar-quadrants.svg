@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="145.65pt" height="127.59pt" viewBox="0 0 145.65 127.59">
-<!-- figure s23-polar-quadrants from figs/S23/s23-polar-quadrants.py; fig:polar-quadrants -->
-<metadata id="m3-figure">{"name": "s23-polar-quadrants", "source": "figs/S23/s23-polar-quadrants.py", "function": "", "labels": ["fig:polar-quadrants"], "sha256": "07d2470d31cc33a73700b47705a4af46a26be14c8c4ed7e5d00a4caee5d69228"}</metadata>
+<!-- figure s23-polar-quadrants from figs/S23/s23-polar-quadrants.py, function tikz; fig:polar-quadrants -->
+<metadata id="m3-figure">{"name": "s23-polar-quadrants", "source": "figs/S23/s23-polar-quadrants.py", "function": "tikz", "labels": ["fig:polar-quadrants"], "sha256": "9b078b3cef21e1af40ee20d3ddd3701e60edc462d6bb6924d77e9ac746db4c1f", "alt": "Four arrows of the same length from 0, one into each quarter of the complex plane: 2 plus 2i with the angle pi over 4, minus 2 plus 2i with 3 pi over 4, minus 2 minus 2i with minus 3 pi over 4, and 2 minus 2i with minus pi over 4. The angles above the real axis turn counterclockwise, those below clockwise. The negative real axis is thick and marked: the argument of z equals pi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

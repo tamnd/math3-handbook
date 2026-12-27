@@ -1,2 +1,4 @@
 # The labels of figs/S11/s11-bal-sets.py in Vietnamese.
 '$\text{every number}$': '$\text{mọi số}$'
+alt:
+  s11-bal-sets: 'Bốn trục số từ âm 5 đến 5, xếp từ trên xuống dưới. Với x cộng 2 bằng 5 có một chấm tại 3. Với x bình phương bằng 9 có các chấm tại âm 3 và 3. Với x cộng 1 bằng x không có chấm nào, và tập hợp được viết là cặp ngoặc nhọn rỗng. Với x cộng x bằng 2x, cả trục số được tô đậm, kèm dòng chữ mọi số.'

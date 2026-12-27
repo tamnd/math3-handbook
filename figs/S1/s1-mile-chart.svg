@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="259.6pt" height="81.02pt" viewBox="0 0 259.6 81.02">
-<!-- figure s1-mile-chart from figs/S1/s1-mile-chart.py; fig:s1-mile-chart -->
-<metadata id="m3-figure">{"name": "s1-mile-chart", "source": "figs/S1/s1-mile-chart.py", "function": "", "labels": ["fig:s1-mile-chart"], "sha256": "8d732369ad7b250ea13a20daaf5050d2c926b7ae94b1fbe273c9d687b80b55e7"}</metadata>
+<!-- figure s1-mile-chart from figs/S1/s1-mile-chart.py, function tikz; fig:s1-mile-chart -->
+<metadata id="m3-figure">{"name": "s1-mile-chart", "source": "figs/S1/s1-mile-chart.py", "function": "tikz", "labels": ["fig:s1-mile-chart"], "sha256": "899e416d563e176035de5ad93da4d837cdd9c0848a6770a86a116d7a0786f42a", "alt": "Three rows of the hundred chart, from 31 to 60. Four cells are blank and tinted: the cell after 36, the cell after 44, the cell after 51 and the last cell, after 59."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
