@@ -47,9 +47,9 @@ OPEN = ((MANY > 0.01) & (MANY < 0.99)).mean(axis=0)
 assert OPEN[-1] < 0.25
 X1 = math.log10(N)
 
-ALT = ("Two panels on a logarithmic time axis. (a) Twenty paths that start at one half and drift, more and more "
-       "slowly, to 0 or to 1. (b) A falling curve for the fraction of urns whose conditional probability is still "
-       "between 0.01 and 0.99.")
+ALT = ("Two panels on a logarithmic time axis. (a) Twenty paths that start at 0.25 or 0.75 for n = 1 and drift, more "
+       "and more slowly, to 0 or to 1. (b) A falling curve for the fraction of urns whose conditional probability is "
+       "still between 0.01 and 0.99.")
 
 SER = ["series1", "series2", "series3", "series4", "series5"]
 XT = dict(xticks=[0, 1, 2, 3], xticklabels=["1", "10", "100", "1000"])

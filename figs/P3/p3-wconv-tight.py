@@ -25,9 +25,9 @@ LAWS = [(m, s) for m in (-1, 0, 1) for s in (0.5, 1, 1.5)]
 OUT = max(1 - Phi((A - m) / s) + Phi((-A - m) / s) for m, s in LAWS)
 assert OUT < 0.05
 
-ALT = ("Two panels of bell curves. (a) Nine bell curves of different centres and widths, all inside a shaded interval "
-       "from about -3.9 to 3.9. (b) Five bell curves of equal width with centres 0, 1, 2, 3 and 4 that move to the "
-       "right.")
+ALT = ("Two panels of bell curves. (a) Nine bell curves of different centres and widths, with almost all of their "
+       "mass inside a shaded interval from about -3.9 to 3.9. (b) Five bell curves of equal width with centres 0, 1, "
+       "2, 3 and 4 that move to the right.")
 
 
 @figure("p3-wconv-tight", size=(FULL, 2.0), panels=2, share=False, aspect="auto", alt=ALT)

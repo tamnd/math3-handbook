@@ -33,8 +33,8 @@ D, XD, YN, YF = best
 GRID = max(abs(Fn(k / 2000) - F(k / 2000)) for k in range(0, 12001))
 assert GRID <= D + 1e-12 and D - GRID < 5e-3
 
-ALT = ("A step function that rises by 1/20 at each of 20 points between 0 and about 4, and the smooth curve "
-       "1 - e^(-x) close to it. Small marks on the x axis show the 20 points. A short accent segment marks the place "
+ALT = ("A step function that rises by 1/20 at each of 20 points between 0 and about 2.9, and the smooth curve 1 - "
+       "e^(-x) close to it. Small marks on the x axis show the 20 points. A short accent segment marks the place "
        "where the steps and the curve are farthest apart.")
 
 H = 2.4
