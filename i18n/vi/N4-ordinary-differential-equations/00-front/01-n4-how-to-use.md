@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/N4-ordinary-differential-equations/00-front/01-n4-how-to-use.md
-source_hash: "ab7a4268"
+source_hash: "1bb2f408"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng đến.
 4. Các mục. Mỗi mục đưa ra định nghĩa, định lý với chứng minh đầy đủ, và ví dụ. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Phần lớn các chương đưa ra một thuật toán, cùng một chương trình viết bằng ngôn ngữ Go. Ví dụ là một bộ giải Runge-Kutta, hàm mũ của một ma trận, một nghiệm chuỗi, một bộ giải bài toán biên và một ánh xạ Poincaré. Các chương trình nằm trong thư mục `examples/N4` của mã nguồn cuốn sách, cùng các phép thử kiểm tra chúng. Phần lớn các hình chân dung pha và các hình nghiệm được vẽ từ kết quả của một chương trình như vậy.
-6. Các khung có tên “Trong Lean”. Một số định lý của cuốn sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh. Khung cho biết tên của định lý trong Lean và phát biểu của nó theo cách Lean đọc. Bạn có thể bỏ qua các khung này. F1, Chương 12 dạy cách đọc chúng.
+6. Các khung có tên “Trong Lean”. Một số định lý của cuốn sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh. Khung cho biết tên của định lý trong Lean và phát biểu của nó theo cách Lean đọc. Bạn có thể bỏ qua các khung này. F1 dạy cách đọc chúng, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 9. Một bản tóm tắt.

@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N16-ergodic-theory/00-front/01-n16-how-to-use.md
-source_hash: "472f60d3"
+source_hash: "26cac72a"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng.
 4. Các mục. Chúng có các định nghĩa, các định lý với chứng minh đầy đủ, và các ví dụ có lời giải. Với mỗi định lý, văn bản nói rõ ánh xạ có cần khả nghịch không và hệ có cần ergodic không. Một chứng minh dài bắt đầu bằng kế hoạch của nó bằng lời. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Mỗi chương đưa ra các thuật toán với chương trình bằng ngôn ngữ Go. Ví dụ là quỹ đạo chính xác của một điểm dưới ánh xạ nhân đôi, và entropy của một văn bản tính từ các thời gian quay lại của nó. Một ví dụ khác là tập con lớn nhất của các số từ 1 đến $N$ không có ba số cách đều nhau. Các chương trình nằm trong thư mục `examples/N16` của mã nguồn cuốn sách, với các phép kiểm thử kiểm tra các con số của chúng.
-6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có các ánh xạ bảo toàn độ đo và các ánh xạ ergodic, định lý hồi quy Poincaré, định lý ergodic trung bình và định lý Roth. Ta không tìm thấy trong đó định lý ergodic từng điểm, tính trộn hay entropy của một độ đo. Vì vậy phần lớn các định lý của cuốn sách này vẫn chờ một chứng minh hình thức. Mỗi chương có một bài tập bằng Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có các ánh xạ bảo toàn độ đo và các ánh xạ ergodic, định lý hồi quy Poincaré, định lý ergodic trung bình và định lý Roth. Ta không tìm thấy trong đó định lý ergodic từng điểm, tính trộn hay entropy của một độ đo. Vì vậy phần lớn các định lý của cuốn sách này vẫn chờ một chứng minh hình thức. Mỗi chương có một bài tập bằng Lean. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, với đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, chúng đi đến đâu trong toán học sau này, và các sách khác.
 9. Một bản tóm tắt.
