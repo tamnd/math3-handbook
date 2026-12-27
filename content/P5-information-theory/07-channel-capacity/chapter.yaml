@@ -1,0 +1,5 @@
+title: Channel capacity
+budget: 33
+concepts: [discrete-memoryless-channel, channel-capacity, z-channel, symmetric-channel, blahut-arimoto-algorithm, zero-error-capacity, redundancy-capacity]
+figures: [p5-cpty-typewriter, p5-cpty-channels, p5-cpty-mutual, p5-cpty-radius, p5-cpty-curves, p5-cpty-blahut, p5-cpty-parallel, p5-cpty-pentagon, p5-cpty-redundancy]
+sources: [coverthomas2006, polyanskiywu2025, csiszarkorner2011, shannon1948, shannon1956, arimoto1972, blahut1972, lovasz1979a, merhavfeder1998, buys2026, tandon2026, mathlib2026]

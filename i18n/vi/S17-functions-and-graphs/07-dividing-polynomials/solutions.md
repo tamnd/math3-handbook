@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/S17-functions-and-graphs/07-dividing-polynomials/solutions.md
-source_hash: "1f4ddc4e"
+source_hash: "1da933ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -159,6 +159,6 @@ Vậy $u(x) = \frac{1}{2}$ và $v(x) = -\frac{1}{2}(x - 1)$ thỏa mãn.
 Vì $x^3 - 1 = (x - 1)\left(x^2 + x + 1\right)$ và $y^k - 1$ chia hết cho $y - 1$, mỗi đa thức $x^{3k} - 1$ chia hết cho $x^2 + x + 1$. Bây giờ hãy viết
 $$ x^{100} = x\left(x^{99} - 1\right) + x, \quad x^{50} = x^2\left(x^{48} - 1\right) + x^2, \quad x^{10} = x\left(x^9 - 1\right) + x. $$
 Vì 99, 48 và 9 là các bội của 3, các biểu thức trong ngoặc chia hết cho $x^2 + x + 1$. Vậy
-$$ x^{100} + x^{50} + x^{10} + 1 = (\text{một bội của } x^2 + x + 1) + x + x^2 + x + 1 = (\text{một bội của } x^2 + x + 1) + \left(x^2 + x + 1\right) + x. $$
+$$ \begin{aligned} x^{100} + x^{50} + x^{10} + 1 &= (\text{một bội của } x^2 + x + 1) + x + x^2 + x + 1 \\ &= (\text{một bội của } x^2 + x + 1) + \left(x^2 + x + 1\right) + x. \end{aligned} $$
 Dư là $x$, vì bậc 1 của nó nhỏ hơn 2.
 :::

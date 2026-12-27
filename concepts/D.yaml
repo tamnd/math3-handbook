@@ -6777,10 +6777,10 @@
 - id: parsimonious-reduction
   term:
     en: parsimonious reduction
-    vi: phép quy dẫn bảo toàn số lượng
+    vi: phép quy dẫn bảo toàn số nghiệm
   forms:
     en: [parsimonious reductions]
-    vi: [các phép quy dẫn bảo toàn số lượng]
+    vi: [các phép quy dẫn bảo toàn số nghiệm]
   home: D14/07-counting-complexity/02-shrp-class
   prerequisites: [sharp-p-class, polynomial-time-reduction]
 - id: sharp-p-complete
@@ -6798,7 +6798,7 @@
 - id: downward-self-reducible
   term:
     en: downward self-reducible
-    vi: tự quy dẫn xuống
+    vi: tự quy dẫn xuống dưới
   home: D14/07-counting-complexity/04-shrp-zero-one
   prerequisites: [matrix-permanent, oracle-complexity-class]
 - id: valiant-vazirani-theorem

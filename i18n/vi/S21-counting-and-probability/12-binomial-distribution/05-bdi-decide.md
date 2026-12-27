@@ -1,7 +1,7 @@
 ---
 title: "Đồng xu có cân đối không?"
 source: content/S21-counting-and-probability/12-binomial-distribution/05-bdi-decide.md
-source_hash: "cd0b7ed4"
+source_hash: "b00240d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Một người bạn cho bạn xem một đồng xu và tung nó 20 lần. Nó r
 ## Một kết quả đáng ngạc nhiên đến mức nào
 
 Giả sử đồng xu cân đối. Khi đó số mặt ngửa $X$ trong 20 lần tung có phân phối $\operatorname{Bin}(20, \frac{1}{2})$, với trung bình 10 và độ lệch chuẩn $\sqrt{5} \approx 2.24$. Kết quả 16 cao hơn trung bình 6 đơn vị. Ta không hỏi xác suất ra đúng 16 mặt ngửa, vì mỗi giá trị riêng lẻ đều ít có khả năng. Ta hỏi xác suất của một kết quả cách trung bình ít nhất xa bằng 16:
-$$ P(X \ge 16) = \frac{\binom{20}{16} + \binom{20}{17} + \binom{20}{18} + \binom{20}{19} + \binom{20}{20}}{2^{20}} = \frac{4845 + 1140 + 190 + 20 + 1}{1\,048\,576} = \frac{6196}{1\,048\,576} \approx 0.0059. $$
+$$ \begin{aligned} P(X \ge 16) &= \frac{\binom{20}{16} + \binom{20}{17} + \binom{20}{18} + \binom{20}{19} + \binom{20}{20}}{2^{20}} \\ &= \frac{4845 + 1140 + 190 + 20 + 1}{1\,048\,576} = \frac{6196}{1\,048\,576} \approx 0.0059. \end{aligned} $$
 Một đồng xu thiên về mặt sấp cũng đáng ngờ như một đồng xu thiên về mặt ngửa. Theo tính đối xứng của @sec:bdi-shape, $P(X \le 4)$ cũng khoảng 0.0059. Vậy một đồng xu cân đối cho một kết quả cách 10 ít nhất xa bằng 16 với xác suất khoảng 0.012, khoảng một lần trong 85 loạt 20 lần tung. @fig:bdi-tail cho thấy các kết quả này.
 
 ::: figure fig:bdi-tail {fig=s21-bdi-tail width=0.85}

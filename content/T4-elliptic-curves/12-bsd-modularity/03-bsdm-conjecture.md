@@ -112,7 +112,7 @@ The proposition is a computation, not a proof. The theorems of Section 12.6 prov
 The program gives the following numbers, with $r$ the rank of Section 12.1, $L^* = L^{(r)}(E, 1)/r!$ and $T = \#E(\mathbb{Q})_{\mathrm{tors}}$.
 
 | Curve | $r$ | $w$ | $L^*$ | $\Omega_E$ | $R_E$ | $T$ | $\Omega_E R_E/T^2$ |
-|---|---|---|---|---|---|---|---|
+|-----|---|---|----------|----------|----------|---|----------|
 | 11a3 | 0 | $+1$ | 0.2538418609 | 6.3460465214 | 1 | 5 | 0.2538418609 |
 | 37a | 1 | $-1$ | 0.3059997738 | 5.9869172925 | 0.0511114082 | 1 | 0.3059997738 |
 | 389a | 2 | $+1$ | 0.7593165003 | 4.9804251217 | 0.1524601779 | 1 | 0.7593165003 |

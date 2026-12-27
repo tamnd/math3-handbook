@@ -1,7 +1,7 @@
 ---
 title: Các cấp 2p và pq
 source: content/A3-groups/12-small-groups/03-cls-pq.md
-source_hash: "32ef0a6e"
+source_hash: "fc7c3801"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Cho $p < q$ là các số nguyên tố.
 
 ::: proof
 Phần 1 là @prop:syl-order-pq-cyclic, và phần 2 là @prop:sdp-order-pq.
+:::
+
+::: lean thm:cls-pq
 :::
 
 Trường hợp $p = 2$ là @prop:cls-2p, vì phần tử cấp 2 trong $U(q)$ là $-1$. Phần tử $b$ ở phần 2 tác động lên $\mathbb{Z}/q$ bằng phép nhân, và @fig:cls-order-pq vẽ tác động này với $q = 7$. Phép nhân với $2$ dời sáu phần tử $x \neq 0$ theo hai chu trình độ dài 3, vì $2^3 = 8 = 1$ trong $U(7)$. Nó dựng nên nhóm cấp 21. Phép nhân với $-1$ đổi chỗ $x$ và $-x$, một phép phản xạ của 7 điểm, và nó dựng nên $D_7$.

@@ -38,6 +38,9 @@ Put $u = (c + a)/2$ and $v = (c - a)/2$. A common divisor of $u$ and $v$ divides
 Conversely, let $m$ and $n$ be as stated. The identity $(m^2 - n^2)^2 + (2mn)^2 = (m^2 + n^2)^2$ gives a triple, and $a$ is odd. If a prime $p$ divides $a$ and $c$, then $p$ is odd and divides $2m^2 = c + a$ and $2n^2 = c - a$, so $p$ divides $m$ and $n$. This is impossible, so the triple is primitive. Finally $m^2 = (c + a)/2$ and $n^2 = (c - a)/2$ recover $m$ and $n$ from the triple.
 :::
 
+::: lean thm:dio-pythagorean
+:::
+
 The pairs $(2, 1)$, $(3, 2)$, $(4, 1)$, $(4, 3)$, $(5, 2)$ give $(3, 4, 5)$, $(5, 12, 13)$, $(15, 8, 17)$, $(7, 24, 25)$ and $(21, 20, 29)$. The pair $(3, 1)$ is excluded: it gives $(8, 6, 10)$, twice $(4, 3, 5)$.
 
 ## Rational points on the circle

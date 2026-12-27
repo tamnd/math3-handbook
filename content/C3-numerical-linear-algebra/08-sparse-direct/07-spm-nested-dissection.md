@@ -43,7 +43,7 @@ Let $k = 2^{p} - 1$. The rule cuts a square of side $m$ into two rectangles of $
 
 ## The count for the grid
 
-::: lemma lem:spm-nd-boundary (Fill of a separator)
+::: lemma lem:spm-nd-boundary (Fill of a separator) {lean="none: the rectangles of the recursion and their boundary sets are defined by the run of the algorithm on the grid, which Mathlib does not model"}
 Let $R$ be a rectangle of the recursion, with its separator $S$. Let $B(R)$ be the set of grid points outside $R$ that have a neighbour in $R$. If $j \in S$ and $l_{ij} \ne 0$ with $i > j$, then $i \in S \cup B(R)$.
 :::
 
@@ -51,7 +51,7 @@ Let $R$ be a rectangle of the recursion, with its separator $S$. Let $B(R)$ be t
 The vertices of $R$ get consecutive numbers, with those of $S$ last. Every point of $B(R)$ lies in the separator of a larger rectangle, so it comes after all points of $R$. Take a fill path from $j$ to $i$. If it leaves $R$, its first vertex outside $R$ is in $B(R)$ and larger than $j$, so it is $i$. Otherwise $i \in R$ and $i > j$, so $i \in S$.
 :::
 
-::: theorem thm:spm-nested-dissection-grid (Nested dissection of the grid)
+::: theorem thm:spm-nested-dissection-grid (Nested dissection of the grid) {lean="none: the bounds come from recurrences over the rectangles of the recursion, built on lem:spm-nd-boundary, which is also not stated"}
 Let $k = 2^{p} - 1$, and let $A$ be the 5-point matrix of the $k \times k$ grid in the order of @alg:spm-nested-dissection. Then
 
 $$\operatorname{nnz}(L) < 8 (k + 1)^{2} \log_2 (k + 1) \quad \text{and} \quad W < 75 (k + 1)^{3}.$$
@@ -97,7 +97,7 @@ The nonzeros of $L$ for the $k \times k$ grid, $k = 3, 7, \dots, 255$, on log sc
 
 For the work, no other order does better.
 
-::: theorem thm:spm-hmr-lower (Hoffman, Martin and Rose)
+::: theorem thm:spm-hmr-lower (Hoffman, Martin and Rose) {lean="none: the proof is a combinatorial argument on the elimination graphs of the grid for every order, which the text only sketches"}
 There is a constant $c > 0$ such that for every $k$ and every order of the $k \times k$ grid, the Cholesky factorization of the 5-point matrix costs at least $c k^{3}$ flops.
 :::
 
@@ -129,7 +129,7 @@ When $G(A)$ is [[connected-graph|connected]] (@def:connected), the elimination t
 
 The grid is a [[planar-graph|planar graph]] (@def:plane-graph). R. J. Lipton and R. E. Tarjan showed that every planar graph has separators of about $\sqrt{n}$ vertices, as the grid has.
 
-::: proposition prop:spm-planar-separator (Planar separator theorem)
+::: proposition prop:spm-planar-separator (Planar separator theorem) {lean="none: the theorem needs planar graphs and an algorithm in linear time, and Mathlib has no planar graphs"}
 Every planar graph with $n$ vertices has a vertex separator $S$ with $\lvert S \rvert \le 2\sqrt{2}\sqrt{n}$ whose two parts have at most $2n/3$ vertices each. Such a separator can be found in $O(n)$ operations.
 :::
 

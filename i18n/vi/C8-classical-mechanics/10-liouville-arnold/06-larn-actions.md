@@ -1,7 +1,7 @@
 ---
 title: "Các biến tác dụng"
 source: content/C8-classical-mechanics/10-liouville-arnold/06-larn-actions.md
-source_hash: "a577e9ac"
+source_hash: "5ec8cbbc"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Các góc sống trên một xuyến. Bây giờ ta tìm các tọa độ tốt 
 
 ## Dạng symplectic trên một xuyến
 
-::: proposition prop:larn-lagrangian (Dạng symplectic bằng không trên các xuyến)
+::: proposition prop:larn-lagrangian (Dạng symplectic bằng không trên các xuyến) {lean="none: math3-lean chứng minh điều này cho không gian pha là một tập mở của một không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Cho $\mathcal{T}$ là một thành phần chính quy của $M_f$. Khi đó $\omega_x(u, w) = 0$ với mọi $x \in \mathcal{T}$ và $u, w \in T_x\mathcal{T}$. Một vectơ $u \in T_xN$ có $\omega_x(u, w) = 0$ với mọi $w \in T_x\mathcal{T}$ thì chính nó thuộc $T_x\mathcal{T}$. Tại một điểm chính quy, một hàm trơn $G$ có $\{G, F_i\} = 0$ với mọi $i$ thì có vi phân $dG$ là một tổ hợp tuyến tính của $dF_1, \dots, dF_n$.
 :::
 
@@ -18,7 +18,7 @@ Bạn chứng minh điều này trong @exr:larn-lagrangian. Vậy không thể c
 
 Bây giờ giả sử rằng $\omega = -d\lambda$ trên $N$. Trên $T^*Q$ điều này đúng với $\lambda = \sum_ip_i\,dq^i$ (@def:dfm-tautological-form). Khi đó hạn chế $\lambda|_{\mathcal{T}}$ là một $1$-dạng đóng, và các tích phân của nó trên các đường cong kín chỉ phụ thuộc vào số lần các đường cong đi vòng quanh xuyến.
 
-::: definition def:larn-action (Các tác dụng)
+::: definition def:larn-action (Các tác dụng) {lean="none: math3-lean có định nghĩa này cho không gian pha là một tập mở của một không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Cho $\mathcal{T}$ là một thành phần chính quy compact với các góc $\varphi$ như trong @thm:larn-liouville-arnold. Cho $\gamma_j$ là một đường cong kín mà trên đó $\varphi_j$ đi từ $0$ đến $2\pi$ và các góc khác không đổi. Các tác dụng của $\mathcal{T}$ là các số
 $$ I_j = \frac1{2\pi}\oint_{\gamma_j}\lambda = \frac1{2\pi}\oint_{\gamma_j}\sum_ip_i\,dq^i , \qquad j = 1, \dots, n . $$ {#eq:larn-action-integral}
 :::
@@ -29,7 +29,7 @@ $$ I_j = \frac1{2\pi}\oint_{\gamma_j}\lambda = \frac1{2\pi}\oint_{\gamma_j}\sum_
 Hai đường cong cơ bản trên một xuyến và các tác dụng của chúng. (a) Các đường cong $\gamma_1$ và $\gamma_2$ trên xuyến. (b) Hai dao động tử với $\nu_1 = 1$ và $\nu_2 = 2$: các đường cong $\gamma_i$ trong các mặt phẳng của $(q^i, p_i)$. Các diện tích tô đậm là $2\pi I_1$ và $2\pi I_2$ với $I_1 = 0.5$ và $I_2 = 0.25$.
 :::
 
-::: proposition prop:larn-action-well-defined (Các tác dụng xác định tốt)
+::: proposition prop:larn-action-well-defined (Các tác dụng xác định tốt) {lean="none: math3-lean chứng minh điều này cho không gian pha là một tập mở của một không gian vectơ, chưa cho mọi đa tạp symplectic"}
 1. Số $I_j$ không phụ thuộc vào các giá trị không đổi của các góc khác trong $\gamma_j$. Tổng quát hơn, một đường cong kín trên $\mathcal{T}$ mà trên đó mỗi $\varphi_j$ tăng $2\pi m_j$, với $m_j \in \mathbb{Z}$, có $\oint\lambda = 2\pi\sum_jm_jI_j$.
 2. Nếu các góc được đổi thành $\varphi' = A\varphi + c$ với $A \in \mathrm{GL}_n(\mathbb{Z})$, thì các tác dụng đổi thành $I' = (A^{-1})^{\mathsf T}I$.
 :::

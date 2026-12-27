@@ -46,7 +46,7 @@ Let $J$ be a set of positions. The **sparse approximate inverse** of $A$ on $J$,
 
 The Frobenius norm makes the problem fall apart into columns, and this is what makes SPAI parallel [@grote1997].
 
-::: proposition prop:pcd-spai-columns (One least squares problem for each column)
+::: proposition prop:pcd-spai-columns (One least squares problem for each column) {lean="none: the reduction to n small least squares problems needs the restriction of A to the rows I_j and the columns J_j, a long bookkeeping of index sets that is not done here"}
 Let $J_j = \{ i : (i, j) \in J \}$ be the allowed rows of column $j$ of $M$, and $I_j$ the rows in which some column $a_t$ of $A$ with $t \in J_j$ is nonzero. Then column $m_j$ of the minimizer has $m_j(J_j) = \hat{m}_j$, where $\hat{m}_j$ minimizes $\lVert A(I_j, J_j) \hat{m} - e_j(I_j) \rVert_2$. The $n$ problems are independent, and each has size $\lvert I_j \rvert \times \lvert J_j \rvert$.
 :::
 

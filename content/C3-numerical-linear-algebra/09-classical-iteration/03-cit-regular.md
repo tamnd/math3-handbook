@@ -13,7 +13,7 @@ $$ (D - L)^{-1} = \Bigl( \sum_{k=0}^{n-1} (D^{-1} L)^{k} \Bigr) D^{-1} \ge 0 . $
 
 ## Convergence of a regular splitting
 
-::: theorem thm:cit-regular-splitting (Varga)
+::: theorem thm:cit-regular-splitting (Varga) {lean="none: the proof uses a nonnegative eigenvector for the spectral radius of a nonnegative matrix, lem:cit-nonnegative, and Mathlib has no Perron-Frobenius theorem"}
 Let $A = M - N$ be a regular splitting and $G = M^{-1} N$. Then $\rho(G) < 1$ if and only if $A$ is invertible and $A^{-1} \ge 0$. In this case
 $$ \rho(G) = \frac{\tau}{1 + \tau} , \qquad \tau = \rho(A^{-1} N) . $$ {#eq:cit-varga}
 :::
@@ -30,7 +30,7 @@ For the other inequality, @lem:cit-nonnegative gives $v \ge 0$, $v \ne 0$, with 
 
 The function $t \mapsto t / (1 + t)$ is increasing on $[0, \infty)$. So a smaller $\tau$ gives a faster iteration, and that gives a way to compare two splittings.
 
-::: proposition prop:cit-comparison (Comparison of splittings)
+::: proposition prop:cit-comparison (Comparison of splittings) {lean="none: it follows from the theorem of Varga, thm:cit-regular-splitting, and the monotonicity of the spectral radius in lem:cit-nonnegative, which are also not stated"}
 Let $A = M_1 - N_1 = M_2 - N_2$ be two regular splittings with $A^{-1} \ge 0$. If $N_1 \le N_2$, then $\rho(M_1^{-1} N_1) \le \rho(M_2^{-1} N_2) < 1$.
 :::
 
@@ -42,7 +42,7 @@ Example: for the 5-point matrix, Jacobi has $N = B$ and $A = 4I - B$. The eigenv
 
 ## The Stein-Rosenberg theorem
 
-::: theorem thm:cit-stein-rosenberg (Stein-Rosenberg)
+::: theorem thm:cit-stein-rosenberg (Stein-Rosenberg) {lean="none: the proof uses the Perron-Frobenius facts of lem:cit-nonnegative, and Mathlib has no Perron-Frobenius theorem"}
 Let $A = D - L - U$ with $D$ diagonal and positive, and $L, U \ge 0$ strictly lower and strictly upper triangular. Then $\rho(G_J) < 1$ if and only if $\rho(G_{GS}) < 1$. In this case $\rho(G_{GS}) \le \rho(G_J)$.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.35pt" height="159.21pt" viewBox="0 0 335.35 159.21">
 <!-- figure f4-cls-notation from figs/F4/f4-cls-notation.py, function notation; fig:cls-notation -->
-<metadata id="m3-figure">{"name": "f4-cls-notation", "source": "figs/F4/f4-cls-notation.py", "function": "notation", "labels": ["fig:cls-notation"], "sha256": "1beeb0e887bf4b426220f8a297f5cb6706a4dd92436ca1309f50abc4d2dfb717", "alt": "Top row of four boxes joined by arrows: a + b, then HAdd.hAdd a b (the step is notation), then @HAdd.hAdd ℕ ℕ ℕ (instHAdd) a b (the step is instance search), then Nat.add a b (the step is unfolding). Below the search step, a row shows the search: the goal HAdd ℕ ℕ ℕ is solved by instHAdd, which needs the goal Add ℕ, solved by instAddNat."}</metadata>
+<metadata id="m3-figure">{"name": "f4-cls-notation", "source": "figs/F4/f4-cls-notation.py", "function": "notation", "labels": ["fig:cls-notation"], "sha256": "3322ff49329416f63c125feec4ec4eb7f9c2eb9413414bc19e6123ddbd9af7c3", "alt": "A column of four boxes joined by arrows down: a + b, then HAdd.hAdd a b (the step is notation), then @HAdd.hAdd ℕ ℕ ℕ (instHAdd) a b (the step is the search for an instance), then Nat.add a b (the step is to unfold). To the right of the third box, a row shows the search: the goal HAdd ℕ ℕ ℕ is solved by instHAdd, which needs the goal Add ℕ, and an arrow down from it leads to instAddNat, which solves it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

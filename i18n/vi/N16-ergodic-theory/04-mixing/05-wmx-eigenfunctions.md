@@ -1,7 +1,7 @@
 ---
 title: "Hàm riêng"
 source: content/N16-ergodic-theory/04-mixing/05-wmx-eigenfunctions.md
-source_hash: "15040f63"
+source_hash: "9aa77563"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ $$ k(y, x) = \overline{k(x, y)} , \qquad k(Tx, Ty) = k(x, y) , \qquad \int k \, 
 *Một toán tử compact.* Đặt $Kf(x) = \int k(x, y) f(y) \, d\mu(y)$ với $f \in L^2(\mu)$. Bất đẳng thức Cauchy-Schwarz cho $\lVert Kf \rVert \le \lVert k \rVert \lVert f \rVert$, với chuẩn của $k$ trong $L^2(\mu \times \mu)$. Theo định lý Fubini và @eq:wmx-kernel $K$ tự liên hợp. Theo @lem:wmx-pi-dense có các tổ hợp tuyến tính $k^{(j)}$ của các hàm chỉ thị của các hình chữ nhật với $\lVert k - k^{(j)} \rVert \to 0$. Các toán tử của chúng có hạng hữu hạn và dần tới $K$ theo chuẩn, nên $K$ compact theo @prop:fred-ideal. Nó khác $0$: nếu không, $\int_{A \times B} k \, d(\mu \times \mu) = \langle K 1_B, 1_A \rangle = 0$ với mọi hình chữ nhật, và $k$ sẽ bằng $0$ hầu khắp nơi.
 
 *Toán tử này giao hoán với $U$.* Bởi vì $T$ bảo toàn $\mu$ và $k$ bất biến,
-$$ (UKf)(x) = \int k(Tx, y) f(y) \, d\mu(y) = \int k(Tx, Ty) f(Ty) \, d\mu(y) = \int k(x, y) f(Ty) \, d\mu(y) = (KUf)(x) . $$ {#eq:wmx-commute}
+$$ \begin{aligned} (UKf)(x) &= \int k(Tx, y) f(y) \, d\mu(y) = \int k(Tx, Ty) f(Ty) \, d\mu(y) \\ &= \int k(x, y) f(Ty) \, d\mu(y) = (KUf)(x) . \end{aligned} $$ {#eq:wmx-commute}
 
 *Một hàm riêng.* Theo @thm:cst-spectral toán tử $K$ có một trị riêng $\kappa \ne 0$, và không gian riêng $V = \{ f : Kf = \kappa f \}$ của nó có số chiều hữu hạn. Nếu $f \in V$, thì $K(Uf) = U(Kf) = \kappa \, Uf$, nên $U$ ánh xạ $V$ vào $V$. Ở đó nó bảo toàn chuẩn. Một phép đẳng cự tuyến tính của một không gian có số chiều hữu hạn là toàn ánh, nên $U$ là unita trên $V$, dù nó có thể không unita trên $L^2$. Vậy $U$ có một vectơ riêng $f \in V$, và đó là một hàm riêng của hệ. Nếu $f$ là hằng số, thì $K1 = \kappa 1$, và $\int k \, d(\mu \times \mu) = \langle K1, 1 \rangle = \kappa \ne 0$, trái với @eq:wmx-kernel.
 :::

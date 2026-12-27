@@ -110,3 +110,6 @@ example (F σ : Type*) [Field F] (m : MonomialOrder σ) (s : ℕ)
   sorry
 ```
 :::
+
+::: lean exr:grob-lean
+:::

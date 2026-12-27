@@ -1,7 +1,7 @@
 ---
 title: Tập bản đồ trơn
 source: content/G4-manifolds/01-smooth-manifolds/03-smf-atlases.md
-source_hash: "2d06fb54"
+source_hash: "92cb0341"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ Một tập bản đồ trơn $\mathcal{A}$ của $M$ là một **tập bản đ
 ::: lean def:smf-maximal-atlas
 :::
 
-::: theorem thm:smf-maximal-atlas (Mỗi tập bản đồ nằm trong đúng một tập bản đồ tối đại) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: theorem thm:smf-maximal-atlas (Mỗi tập bản đồ nằm trong đúng một tập bản đồ tối đại)
 Cho $\mathcal{A}$ là một tập bản đồ trơn của một đa tạp tôpô $M$.
 
 1. Họ $\overline{\mathcal{A}}$ gồm mọi bản đồ của $M$ tương thích trơn với mỗi bản đồ của $\mathcal{A}$ là một tập bản đồ trơn cực đại. Nó là tập bản đồ trơn cực đại duy nhất chứa $\mathcal{A}$.
@@ -95,6 +95,9 @@ Cho $\mathcal{A}$ là một tập bản đồ trơn của một đa tạp tôpô
 Nó là cực đại. Cho $(U, \varphi)$ là một bản đồ tương thích với mỗi bản đồ của $\overline{\mathcal{A}}$. Khi đó nó tương thích với mỗi bản đồ của $\mathcal{A} \subseteq \overline{\mathcal{A}}$, nên nó nằm trong $\overline{\mathcal{A}}$. Nó là duy nhất. Cho $\mathcal{M}$ là một tập bản đồ tối đại với $\mathcal{A} \subseteq \mathcal{M}$. Mỗi bản đồ của $\mathcal{M}$ tương thích với mỗi bản đồ của $\mathcal{A}$, nên $\mathcal{M} \subseteq \overline{\mathcal{A}}$. Vì $\mathcal{M}$ cực đại và $\overline{\mathcal{A}}$ là một tập bản đồ, $\mathcal{M} = \overline{\mathcal{A}}$.
 
 2. Giả sử $\mathcal{A} \cup \mathcal{B}$ là một tập bản đồ trơn. Tập bản đồ tối đại của nó chứa $\mathcal{A}$ và $\mathcal{B}$, nên theo phần 1 nó bằng $\overline{\mathcal{A}}$ và bằng $\overline{\mathcal{B}}$. Ngược lại, giả sử $\overline{\mathcal{A}} = \overline{\mathcal{B}}$. Khi đó $\mathcal{A} \cup \mathcal{B}$ nằm trong tập bản đồ này, nên các bản đồ của nó tương thích từng đôi một, và các miền của chúng phủ $M$.
+:::
+
+::: lean thm:smf-maximal-atlas
 :::
 
 ::: definition def:smf-smooth-structure (Cấu trúc trơn)

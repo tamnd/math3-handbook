@@ -20,7 +20,7 @@ Show with @eq:lziv-kt-zeros and without Stirling's formula that $\frac1{4n} \le 
 :::
 
 ::: exercise exr:lziv-round {level=2}
-A code sends a rounded chance first. Let $M = \lceil \sqrt n \, \rceil$ and $\theta_j = (j - \frac12)/M$ for $j = 1, \ldots, M$. For a text with $k$ ones it sends the number $j$ of the nearest $\theta_j$, and then it codes the text for the coin $\theta_j$.
+A code sends a rounded chance first. Let $M = \lceil \sqrt n \, \rceil$ and $\theta_j = (j - \frac12)/M$ for $j = 1, \ldots, M$. For a text with $k$ ones it sends the number $j$ of a $\theta_j$ that is nearest to $\frac kn$, and then it codes the text for the coin $\theta_j$.
 
 1. Show that $D(p \,\Vert\, q) \le \log e \cdot \frac{(t - \theta)^2}{\theta (1 - \theta)}$ for two coins $p$ and $q$ with the chances $t$ and $\theta$.
 2. Show that the rounding costs at most $\frac{\log e}{4 \theta_j (1 - \theta_j)}$ bits for the whole text. Compute the cost for $n = 1000$ and $k = 100$.

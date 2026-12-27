@@ -79,7 +79,7 @@ The outer bounds are correct: for $x \ge b_n + D$ each difference $x - b_i$ is a
 
 ::: example ex:hht-level-set (Three intervals)
 For $E = [0, 0.25] \cup [0.5, 0.75] \cup [2, 2.5]$, of measure $1$, and $\alpha = \frac12$ the program finds the intervals
-$$ (-0.1387, 0.0734), \ (0.2306, 0.2709), \ (0.4636, 0.5322), \ (0.7028, 0.8167), \ (1.9126, 2.0666), \ (2.3945, 2.6749) . $$
+$$ \begin{aligned} &(-0.1387, 0.0734), \ (0.2306, 0.2709), \ (0.4636, 0.5322), \\ &(0.7028, 0.8167), \ (1.9126, 2.0666), \ (2.3945, 2.6749) . \end{aligned} $$
 Their total length is $0.86907$, as for one interval. For twenty random unions of up to seven intervals and $\alpha = 0.1, 0.5, 1, 2$ the measure agrees with @eq:hht-stein-weiss up to $10^{-9}$. The parts inside and outside $E$ agree with @ex:hht-law.
 :::
 

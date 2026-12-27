@@ -1,7 +1,7 @@
 ---
 title: Nhóm abel trong thực hành
 source: content/A3-groups/08-abelian-groups/06-fab-applications.md
-source_hash: "2a9c231c"
+source_hash: "6a7772a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Cho $G$ là một nhóm abel hữu hạn với các nhân tử bất biến $d_1
 
 ::: proof
 Viết $G = \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$. Mỗi $d_i$ chia hết $d_t$, nên $d_t g = 0$ với mọi $g$, và số mũ chia hết $d_t$. Phần tử $(0, \dots, 0, 1)$ có cấp $d_t$, nên số mũ là $d_t$. Nhóm là cyclic khi nó có một phần tử cấp $|G|$, tức là khi $d_t = |G|$.
+:::
+
+::: lean prop:fab-exponent-element
 :::
 
 @exr:fab-exponent-element cho một chứng minh thứ hai, không dùng định lý cấu trúc.
@@ -58,6 +61,9 @@ Vậy chỉ cần tìm $U(p^k)$ với các lũy thừa nguyên tố. Nhóm $U(p^
 1. Nếu $p$ là một số nguyên tố lẻ và $k \geq 1$, thì $U(p^k)$ là nhóm cyclic cấp $p^{k-1}(p - 1)$.
 2. $U(2)$ tầm thường và $U(4) \cong \mathbb{Z}/2$. Với $k \geq 3$,
    $$ U(2^k) = \langle -1 \rangle \times \langle 5 \rangle \cong \mathbb{Z}/2 \times \mathbb{Z}/2^{k-2} . $$
+:::
+
+::: lean prop:fab-units-structure
 :::
 
 Chứng minh phần 1 cần cấp của $1 + p$.

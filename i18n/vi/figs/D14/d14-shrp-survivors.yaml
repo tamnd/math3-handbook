@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-shrp-survivors.py in Vietnamese.
+alt:
+  d14-shrp-survivors: "Bốn bảng hình vuông, mỗi bảng có 8 nhân 8 ô, mỗi ô ứng với một từ có độ dài 6. Bảy ô có chấm trong cả bốn bảng. Trong bảng thứ nhất mọi ô đều được tô, trong bảng thứ hai có 32 ô được tô, trong bảng thứ ba có 16 ô và trong bảng thứ tư có 8 ô. Các chấm trên các ô được tô thì lớn và có màu, và số chấm như vậy lần lượt là 7, 4, 2 và 1. Các chấm khác nhỏ và màu xám. Bên dưới các bảng ghi số phương trình: k = 0, k = 1, k = 2 và k = 3."

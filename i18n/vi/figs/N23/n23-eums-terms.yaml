@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-eums-terms.py in Vietnamese.
+alt:
+  n23-eums-terms: "Ba dãy chấm cho thấy lôgarit của độ lớn của các số hạng với j từ 1 đến 40. Với x = 1, các số hạng nhỏ nhất tại j = 4, ở gần -3, rồi tăng nhanh. Với x = 3, các số hạng giảm đến khoảng -9 tại j = 10 rồi lại tăng. Với x = 10, các số hạng giảm đến khoảng -28 tại j = 32, và sau đó bắt đầu tăng chậm. Một vòng tròn đánh dấu số hạng nhỏ nhất của mỗi dãy."

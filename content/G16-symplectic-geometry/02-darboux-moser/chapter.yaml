@@ -1,0 +1,5 @@
+title: Symplectic manifolds, Darboux's theorem and Moser's method
+budget: 37
+concepts: [symplectomorphism, symplectic-submanifold, fubini-study-form, kodaira-thurston-manifold, moser-method, darboux-theorem-symplectic, darboux-chart]
+figures: [g16-darb-cylinder, g16-darb-ball-cpn, g16-darb-heisenberg, g16-darb-segments, g16-darb-moser-flow, g16-darb-chart, g16-darb-tubular, g16-darb-chain]
+sources: [mcduffsalamon2017, cannasdasilva2001, moser1965]

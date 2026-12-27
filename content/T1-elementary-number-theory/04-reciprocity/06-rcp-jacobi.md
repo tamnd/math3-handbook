@@ -41,6 +41,9 @@ Let $m$ and $n$ be odd positive integers, and $a$, $b$ integers.
 Parts 1 and 2 follow from the same rules for each Legendre symbol and from the definition. For part 3, $\left(\frac{-1}{n}\right) = \prod_i (-1)^{(p_i-1)/2} = (-1)^{\sum_i (p_i - 1)/2} = (-1)^{(n-1)/2}$, by @thm:qres-supplements and the first fact. The second fact gives the formula for 2 in the same way.
 :::
 
+::: lean prop:rcp-jacobi-rules
+:::
+
 ::: theorem thm:rcp-jacobi-reciprocity (Reciprocity for the Jacobi symbol)
 Let $m$ and $n$ be odd positive integers with $\gcd(m, n) = 1$. Then
 $$

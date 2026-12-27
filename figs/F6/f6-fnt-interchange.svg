@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.01pt" height="111.77pt" viewBox="0 0 348.01 111.77">
 <!-- figure f6-fnt-interchange from figs/F6/f6-fnt-interchange.py, function interchange; fig:fnt-interchange -->
-<metadata id="m3-figure">{"name": "f6-fnt-interchange", "source": "figs/F6/f6-fnt-interchange.py", "function": "interchange", "labels": ["fig:fnt-interchange"], "sha256": "bdd324188c655b1d27020d61b714ae8ec82318fe7a3b28166b5050ce0e3c9d86", "alt": "Three dots C, D and E in a row. From C to D three curved arrows F, G and H, from top to bottom, with double arrows alpha between F and G and beta between G and H. From D to E three curved arrows I, J and K with double arrows gamma and delta between them."}</metadata>
+<metadata id="m3-figure">{"name": "f6-fnt-interchange", "source": "figs/F6/f6-fnt-interchange.py", "function": "interchange", "labels": ["fig:fnt-interchange"], "sha256": "6962e4be8bbf9c4107c9a746b7b7894c1b27152666281295c81374a94abc1fe7", "alt": "Three dots C, D and E in a row. From C to D three arrows F, G and H, from top to bottom, with F and H curved and G straight, and double arrows alpha between F and G and beta between G and H. From D to E three arrows I, J and K of the same shapes, with double arrows gamma and delta between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

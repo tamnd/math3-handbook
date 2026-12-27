@@ -6,7 +6,7 @@ Let $(N, \omega)$ be a symplectic manifold, for example $T^*Q$. Each smooth func
 
 ## Definition and rules
 
-::: definition def:cano-poisson-bracket (Poisson bracket)
+::: definition def:cano-poisson-bracket (Poisson bracket) {lean="none: math3-lean has this definition for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 The **Poisson bracket** of two smooth functions $f$ and $g$ on $N$ is the smooth function
 $$ \{f, g\} = \omega(X_f, X_g) . $$ {#eq:cano-bracket}
 :::
@@ -19,7 +19,7 @@ In particular the coordinates themselves have the brackets
 $$ \{q^i, q^j\} = 0 , \qquad \{p_i, p_j\} = 0 , \qquad \{q^i, p_j\} = \delta^i_j . $$ {#eq:cano-canonical-brackets}
 Some books, such as [@landau1976, §42], use the opposite sign.
 
-::: proposition prop:cano-bracket-rules (Rules for the bracket)
+::: proposition prop:cano-bracket-rules (Rules for the bracket) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 For smooth functions $f, g, h$ on $N$:
 
 1. the bracket is bilinear over $\mathbb{R}$, and $\{g, f\} = -\{f, g\}$;
@@ -63,7 +63,7 @@ For smooth functions the error is $O(d^2)$ in exact arithmetic, and rounding add
 
 ## The bracket of fields
 
-::: proposition prop:cano-bracket-fields (Brackets of Hamiltonian fields)
+::: proposition prop:cano-bracket-fields (Brackets of Hamiltonian fields) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 For smooth functions $f$ and $g$ on $N$,
 $$ [X_f, X_g] = -X_{\{f, g\}} . $$ {#eq:cano-bracket-fields}
 :::
@@ -87,7 +87,7 @@ The gap of four flows for $f = \frac12p^2$ and $g = -\cos q$ from the point $(1,
 
 ## Jacobi's identity
 
-::: theorem thm:cano-jacobi-identity (Jacobi's identity)
+::: theorem thm:cano-jacobi-identity (Jacobi's identity) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 For smooth functions $f, g, h$ on $N$,
 $$ \{f, \{g, h\}\} + \{g, \{h, f\}\} + \{h, \{f, g\}\} = 0 . $$ {#eq:cano-jacobi}
 :::

@@ -1,0 +1,12 @@
+key: pratt1961
+type: article
+authors: [John W. Pratt]
+title: "Length of confidence intervals"
+journal: "Journal of the American Statistical Association"
+volume: 56
+number: 295
+year: 1961
+pages: 549-567
+doi: 10.1080/01621459.1961.10480644
+open: false
+note: The mean length of a confidence interval as an integral of the chances to contain false values.

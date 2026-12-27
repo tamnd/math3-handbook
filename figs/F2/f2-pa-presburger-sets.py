@@ -27,9 +27,9 @@ assert sq == [0, 1, 4, 9, 16, 25]
 assert all(b - a < d - c for (a, b), (c, d) in zip(zip(sq, sq[1:]), zip(sq[1:], sq[2:])))
 
 ALT = ("A grid of four rows of 30 small squares, for the numbers 0 to 29, with a filled square for each member. Row "
-       "1: the even numbers. Row 2: the numbers with remainder 1 or 2 when divided by 5. Row 3: the numbers 1, 4, "
-       "6, 11 and every number from 20 on. These three rows are marked definable. Row 4: the squares 0, 1, 4, 9, "
-       "16, 25, with gaps that grow; it is marked not definable.")
+       "1: the even numbers. Row 2: the numbers with remainder 1 or 2 when divided by 5. Row 3: the numbers 1, 4, 6, "
+       "11 and every number from 20 on. These three sets are definable. Row 4, in dark grey: the squares 0, 1, 4, 9, "
+       "16, 25, with gaps that grow; this set is not definable.")
 
 H_IN = 1.35
 

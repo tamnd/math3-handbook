@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A7-commutative-algebra/01-prime-spectrum/exercises.md
-source_hash: "94b70307"
+source_hash: "f10e99d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -110,4 +110,7 @@ example (R : Type*) [CommRing R] :
     nilradical R = sInf {J : Ideal R | J.IsPrime} := by
   sorry
 ```
+:::
+
+::: lean exr:prsp-lean
 :::

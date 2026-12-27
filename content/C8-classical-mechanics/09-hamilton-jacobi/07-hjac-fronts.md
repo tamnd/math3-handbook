@@ -8,7 +8,7 @@ Optics describes light by rays or by wave fronts. The Hamilton-Jacobi equation g
 
 Let $H = \frac12\lvert p \rvert^2 + U(q)$ be the Hamiltonian function of a natural system. Here $\langle v, w \rangle$ is the [[riemannian-metric|Riemannian metric]] for which $\frac12\langle v, v \rangle$ is the kinetic energy, called $g$ in Chapter 3, and $\lvert p \rvert$ is the length of a covector in it. Let $\operatorname{grad}$ be its gradient (@def:tlie-gradient). Then the velocity that belongs to $p = dS$ is $\operatorname{grad}S$.
 
-::: proposition prop:hjac-fronts (Fronts and rays)
+::: proposition prop:hjac-fronts (Fronts and rays) {lean="none: math3-lean proves this for a set that is an open set of a vector space, not yet for an open set of every manifold"}
 Let $S$ be a smooth solution of $\frac12\lvert dS \rvert^2 + U = E$ on an open set $V$ with $U < E$.
 
 1. Each solution of $q' = \operatorname{grad}S(q)$ is a motion with the energy $E$, and its momentum is $dS$. We call these motions the rays of $S$.

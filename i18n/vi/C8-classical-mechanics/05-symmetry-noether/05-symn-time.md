@@ -1,7 +1,7 @@
 ---
 title: "Thời gian và năng lượng"
 source: content/C8-classical-mechanics/05-symmetry-noether/05-symn-time.md
-source_hash: "a5417ad8"
+source_hash: "e16878da"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $L$ là một Lagrangian trên $Q$ có thể phụ thuộc vào $t$. Mô t�
 $$ \hat{L}(q, t, w, u) = L\Bigl(q, \frac wu, t\Bigr)u , \qquad u > 0 . $$ {#eq:symn-extended}
 Đây là một Lagrangian trên $Q \times \mathbb{R}$, xác định trên phần mở $u > 0$ của phân thớ tiếp xúc. Các phương trình Lagrange và chứng minh của @thm:symn-noether chỉ dùng các giá trị của Lagrangian gần đường cong đã nâng, nên chúng cũng đúng cho $\hat{L}$.
 
-::: proposition prop:symn-energy (Năng lượng là tích phân của các phép tịnh tiến thời gian)
+::: proposition prop:symn-energy (Năng lượng là tích phân của các phép tịnh tiến thời gian) {lean="none: math3-lean chứng minh điều này cho không gian cấu hình là một tập mở của một không gian vectơ, chưa cho mọi đa tạp"}
 1. Động lượng của tọa độ $t$ là $\partial\hat{L}/\partial u = -E(q, w/u, t)$, với hàm năng lượng $E$ của $L$.
 2. Một đường cong $q(t)$ là một chuyển động của $(Q, L)$ khi và chỉ khi, với mọi tham số $\tau$ có $dt/d\tau > 0$, đường cong $(q(\tau), t(\tau))$ thỏa mãn các phương trình Lagrange của $\hat{L}$.
 3. Nếu $L$ không phụ thuộc vào $t$, thì các phép tịnh tiến $h_s(q, t) = (q, t + s)$ giữ nguyên $\hat{L}$, và tích phân Noether của chúng là $-E$.
@@ -43,7 +43,7 @@ $$ E - \Omega M_z = \tfrac12m\lvert\mathbf{y}'\rvert^2 + U_0(\mathbf{y}) - \tfra
 
 Một chuyển động đều $\mathbf{x} \mapsto \mathbf{x} + \mathbf{u}t$ biến các chuyển động của $N$ điểm thành các chuyển động, theo nguyên lý Galileo. Nhưng nó làm thay đổi động năng, nên nó không giữ nguyên $L$. Nó làm $L$ thay đổi một đạo hàm theo thời gian của một hàm, và một số hạng như vậy không làm thay đổi các phương trình (@prop:lagm-gauge). Định lý Noether có một dạng cho trường hợp này.
 
-::: proposition prop:symn-up-to-derivative (Đối xứng sai khác một đạo hàm theo thời gian)
+::: proposition prop:symn-up-to-derivative (Đối xứng sai khác một đạo hàm theo thời gian) {lean="none: math3-lean chứng minh điều này cho không gian cấu hình là một tập mở của một không gian vectơ, chưa cho mọi đa tạp"}
 Cho $X(q, t)$ là một trường vectơ trên $Q$ và $f(q, t)$ là một hàm, cả hai đều trơn. Giả sử với mỗi đường cong trơn $q(t)$ trong một bản đồ
 $$ \sum_i \Bigl( \frac{\partial L}{\partial q^i}X^i + \frac{\partial L}{\partial v^i}\frac{d}{dt}X^i(q, t) \Bigr) = \frac{d}{dt}f(q, t) . $$ {#eq:symn-quasi}
 Khi đó $\sum_i \frac{\partial L}{\partial v^i}X^i - f$ không đổi dọc theo mỗi chuyển động.

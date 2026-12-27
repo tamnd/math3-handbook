@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N13-harmonic-analysis/05-littlewood-paley/solutions.md
-source_hash: "88ebdbdc"
+source_hash: "99f8909b"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ Vậy $\lVert F \rVert_1^{2/3} \ge 3^{-1/3} \sigma^{2/3}$, và $\lVert F \rVert_
 
 ::: solution exr:hlp-marcinkiewicz-zygmund
 Trước hết lấy một danh sách hữu hạn $f_1, \dots, f_N$. Với mỗi $t$ hàm $\sum_j r_j(t) \, Tf_j$ là $T \big( \sum_j r_j(t) f_j \big)$, vì $T$ tuyến tính. Ta lần lượt dùng @eq:hlp-khinchin tại điểm $y$ với $a_j = Tf_j(y)$, định lý Tonelli, cận của $T$ với mỗi $t$, lại định lý Tonelli, và @eq:hlp-khinchin tại điểm $x$:
-$$ A_p^p \int \Big( \sum_j |Tf_j|^2 \Big)^{p/2} d\nu \le \int_0^1 \Big\lVert T \Big( \sum_j r_j(t) f_j \Big) \Big\rVert_p^p \, dt \le M^p \int \! \int_0^1 \Big| \sum_j r_j(t) f_j \Big|^p dt \, d\mu \le M^p B_p^p \int \Big( \sum_j |f_j|^2 \Big)^{p/2} d\mu . $$
+$$ \begin{aligned} A_p^p \int \Big( \sum_j |Tf_j|^2 \Big)^{p/2} d\nu &\le \int_0^1 \Big\lVert T \Big( \sum_j r_j(t) f_j \Big) \Big\rVert_p^p \, dt \\ &\le M^p \int \! \int_0^1 \Big| \sum_j r_j(t) f_j \Big|^p dt \, d\mu \le M^p B_p^p \int \Big( \sum_j |f_j|^2 \Big)^{p/2} d\mu . \end{aligned} $$
 Lấy căn bậc $p$, ta được @eq:hlp-marcinkiewicz-zygmund cho các danh sách hữu hạn. Với một dãy, cho $N \to \infty$ và dùng sự hội tụ đơn điệu.
 :::
 

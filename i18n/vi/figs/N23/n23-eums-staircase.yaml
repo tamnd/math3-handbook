@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-eums-staircase.py in Vietnamese.
+alt:
+  n23-eums-staircase: "Hai hình của đường cong đi xuống f(x) = 4/x từ x = 1 đến x = 5. Ở hình bên trái, bốn hình chữ nhật nằm dưới đường cong, với các chiều cao 2, 4/3, 1 và 4/5, và phần diện tích giữa chúng và đường cong được tô màu. Ở hình bên phải, bốn dây cung nối các điểm của đường cong tại 1, 2, 3, 4 và 5. Phần diện tích mỏng giữa các dây cung và đường cong được tô màu. Phần này chỉ lớn trên khoảng đầu tiên."

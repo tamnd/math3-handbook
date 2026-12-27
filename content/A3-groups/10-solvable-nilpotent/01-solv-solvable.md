@@ -86,6 +86,9 @@ The symmetric group $S_n$ is solvable exactly when $n \leq 4$. For $n \geq 5$, $
 For $n \leq 4$ we found a series with abelian factors above. Let $n \geq 5$. The quotient $S_n/A_n$ has order 2, so it is abelian, and $S_n' \subseteq A_n$ by @prop:hom-abelianization. The subgroup $S_n'$ is normal in $S_n$, and it is not $\{e\}$, since $S_n$ is not abelian. By @cor:alt-normal-sn, $S_n' = A_n$. Next, $A_n'$ is a normal subgroup of $A_n$, and $A_n$ is simple (@thm:alt-an-simple). So $A_n' = \{e\}$ or $A_n' = A_n$. The first would make $A_n$ abelian, but $(1\ 2\ 3)$ and $(1\ 2\ 4)$ do not commute. So $A_n' = A_n$. Then $S_n^{(i)} = A_n \neq \{e\}$ for all $i \geq 1$, and $S_n$ is not solvable by @prop:solv-derived-criterion.
 :::
 
+::: lean thm:solv-sn
+:::
+
 ::: figure fig:solv-s5-stuck {fig=a3-solv-s5-stuck width=0.85}
 The derived series of $S_5$. The first step goes from 120 to 60 with the quotient $\mathbb{Z}/2$. After that the commutator subgroup of $A_5$ is $A_5$ again, and the series never reaches $\{e\}$.
 :::
