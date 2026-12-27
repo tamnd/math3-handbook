@@ -1,0 +1,9 @@
+# The labels of figs/A15/a15-tnsf-sieve.py in Vietnamese.
+'prime power': 'lũy thừa nguyên tố'
+'Sylow': 'Sylow'
+'index': 'chỉ số'
+'transfer': 'chuyển'
+'two primes': 'hai số nguyên tố'
+'left': 'còn lại'
+alt:
+  a15-tnsf-sieve: 'Bảng các ô nhỏ gồm 20 hàng và 50 cột cho các số từ 1 đến 1000. Các hàng kết thúc ở 50, 100, và cứ thế đến 1000. Phần lớn các ô có màu nhạt, ứng với phép thử Sylow. Gần 200 ô để trống, và các hàng trên có nhiều ô trống hơn. Các vòng tròn nhỏ, chấm và dấu chéo đánh dấu 71 ô, và 21 ô được tô màu đậm. Nhiều dấu trong số này nằm ở các cột có số 10, 12, 20, 24, 30 và 40.'
