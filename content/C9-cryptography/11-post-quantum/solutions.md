@@ -15,6 +15,7 @@ title: Solutions
 2. The columns are the vectors of $a$, $Xa$, $X^2 a$ and $X^3 a = -2 + X^3$, so
 $$ M_a = \begin{pmatrix} 1 & 0 & 0 & -2 \\ 2 & 1 & 0 & 0 \\ 0 & 2 & 1 & 0 \\ 0 & 0 & 2 & 1 \end{pmatrix} . $$
 3. If $z^8 = -1$, then $z^{16} = 1$ and $z^8 \ne 1$, so the order of $z$ divides 16 and not 8, and it is 16. Conversely, if $z$ has order 16, then $z^8$ has order 2, so $z^8 = -1$. Both sets have 8 elements.
+4. The matrix $A$ has $km = 4$ entries in $R_q$, and each is fixed by its $n = 4$ coefficients, so 16 numbers fix it. The matrix $\bar A$ has the size $kn \times mn = 8 \times 8$, so 64 entries.
 :::
 
 ::: answer chk:pqcs-ntt

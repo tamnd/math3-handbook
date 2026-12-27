@@ -6630,6 +6630,14 @@
     vi: mật mã hậu lượng tử
   home: C9/11-post-quantum/01-pqcs-opening
   prerequisites: [security-game]
+- id: module-lwe
+  term:
+    en: module learning with errors
+    vi: học với lỗi trên môđun
+  forms:
+    en: [module-LWE]
+  home: C9/11-post-quantum/02-pqcs-module-lwe
+  prerequisites: [learning-with-errors, quotient-ring]
 - id: number-theoretic-transform
   term:
     en: number-theoretic transform

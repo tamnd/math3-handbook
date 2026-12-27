@@ -1,0 +1,14 @@
+key: langloisstehle2015
+type: article
+authors: [Adeline Langlois, Damien Stehlé]
+last_names: [Langlois, Stehlé]
+title: Worst-case to average-case reductions for module lattices
+venue: Designs, Codes and Cryptography
+volume: 75
+number: 3
+pages: 565-599
+year: 2015
+doi: 10.1007/s10623-014-9938-4
+url: https://perso.ens-lyon.fr/damien.stehle/downloads/MSIS.pdf
+open: false
+note: Defines the module forms of SIS and LWE, which lie between the plain and the ring forms, and proves them as hard as worst-case problems on module lattices. Theorem 4.7 is the quantum reduction for module-LWE and Theorem 4.8 the change of modulus.
