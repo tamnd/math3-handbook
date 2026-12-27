@@ -112,7 +112,7 @@ Trong trường hợp tổng quát, mỗi chu trình nằm trong một khối. V
 :::
 
 ::: solution exr:spst-free-root
-Cho $S = \sum_a \lvert c(a) \rvert$ và $M = 2S + 1$. Thêm một đỉnh $q$ và một cung có chi phí $M$ từ $q$ đến mỗi đỉnh, rồi tìm một cây có hướng từ gốc $q$ rẻ nhất. Nếu $D$ có một cây có hướng từ gốc $F$ với gốc $v$ nào đó, thì $F$ và cung $q \to v$ tốn nhiều nhất $M + S$. Một cây có hướng từ gốc có $j \ge 2$ cung từ $q$ tốn ít nhất $2M - S > M + S$. Vậy cây rẻ nhất có một cung $q \to v$, và phần còn lại là một cây rẻ nhất trong các cây có hướng của $D$ với mọi gốc. Nếu kết quả có từ hai cung trở lên đi từ $q$, thì không gốc nào dùng được.
+Cho $S = \sum_a \lvert c(a) \rvert$ và $M = 2S + 1$. Thêm một đỉnh $q$ và một cung có chi phí $M$ từ $q$ đến mỗi đỉnh, rồi tìm một cây có hướng từ gốc $q$ rẻ nhất. Nếu $D$ có một cây có hướng từ gốc $F$ với gốc $v$ nào đó, thì $F$ và cung $q \to v$ tốn nhiều nhất $M + S$. Một cây có hướng từ gốc có $j \ge 2$ cung từ $q$ tốn ít nhất $2M - S > M + S$. Vậy cây rẻ nhất có một cung $q \to v$, và phần còn lại là một cây rẻ nhất trong các cây có hướng từ gốc của $D$, với mọi gốc. Nếu kết quả có từ hai cung trở lên đi từ $q$, thì không gốc nào dùng được.
 :::
 
 ::: solution exr:spst-acyclic
