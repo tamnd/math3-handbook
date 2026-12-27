@@ -49,7 +49,7 @@ Each chapter has the same parts.
 8. A summary.
 9. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, some of them from the original papers. Every exercise has a solution or a hint at the end of its chapter.
 
-This book has no boxes with Lean code. Some of its algebra is also proved in Lean, a computer program that checks every step of a proof, in the Lean library of the series, and each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean. The Lean library Mathlib does not yet have the curvature of a surface, so most theorems of this book have no formal proof yet.
+Boxes with the name "In Lean" stand after many statements of this book. Such a box gives the name of the statement in Lean and the statement as Lean reads it, and you can skip it. Some theorems of the book are also proved in Lean, a computer program that checks every step of a proof, in the Lean library of the series, and each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean. The Lean library Mathlib does not yet have the curvature of a surface, so most theorems of this book have no formal proof yet.
 
 ## How to read
 

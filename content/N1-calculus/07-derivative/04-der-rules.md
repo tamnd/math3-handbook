@@ -40,6 +40,9 @@ By induction on $n$. For $n = 1$, $(x)' = 1 = 1 \cdot x^0$ by @ex:der-from-defin
 $$ (x^{n + 1})' = 1 \cdot x^n + x \cdot n x^{n - 1} = (n + 1) x^n . $$
 :::
 
+::: lean prop:power-rule
+:::
+
 With the sum rule, each polynomial is differentiable on $\mathbb{R}$, and its derivative is again a polynomial: for $p(x) = \sum_{k=0}^{n} c_k x^k$ we get $p'(x) = \sum_{k=1}^{n} k c_k x^{k - 1}$. With the quotient rule, each rational function $p/q$ is differentiable at each point where $q \ne 0$. @exr:der-integer-powers extends the power rule to all integers $n$.
 
 ::: example ex:der-rules (Using the rules)
@@ -70,6 +73,9 @@ $$ f(g(a + h)) - f(g(a)) = f'(b) \, k(h) + k(h) \, \varepsilon(k(h)) = \big( f'(
 For $h \ne 0$ we divide by $h$:
 $$ \frac{f(g(a + h)) - f(g(a))}{h} = \big( f'(b) + \varepsilon(k(h)) \big) \, \frac{g(a + h) - g(a)}{h} . $$
 As $h \to 0$ the last quotient tends to $g'(a)$. The function $h \mapsto k(h)$ is continuous at 0 with $k(0) = 0$, and $\varepsilon$ is continuous at 0, so by @thm:composition-continuous $\varepsilon(k(h)) \to \varepsilon(0) = 0$. The limit rules give the limit $f'(b) \, g'(a)$.
+:::
+
+::: lean thm:chain-rule
 :::
 
 In the notation of Leibniz, with $y = f(u)$ and $u = g(x)$, the chain rule reads

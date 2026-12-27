@@ -1,7 +1,7 @@
 ---
 title: Lập luận Frattini
 source: content/A3-groups/05-sylow/06-syl-frattini.md
-source_hash: "adbbe6c3"
+source_hash: "d7acbc7e"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $$ G = H \, N_G(P) = \{ hx : h \in H, \ x \in N_G(P) \} . $$ {#eq:syl-frattini}
 
 ::: proof
 Cho $g \in G$. Vì $H$ chuẩn tắc, $gPg^{-1} \subseteq gHg^{-1} = H$. Nó có cùng cấp với $P$, nên nó là một $p$-nhóm con Sylow của $H$. Theo @thm:syl-second, áp dụng trong nhóm $H$, có $h \in H$ với $gPg^{-1} = hPh^{-1}$. Khi đó $(h^{-1}g) P (h^{-1}g)^{-1} = P$, nên $x = h^{-1}g$ nằm trong $N_G(P)$, và $g = hx$.
+:::
+
+::: lean prop:syl-frattini
 :::
 
 ::: example ex:syl-frattini-s4 (Lập luận Frattini trong S4)
@@ -35,6 +38,9 @@ Cho $P$ là một $p$-nhóm con Sylow của một nhóm hữu hạn $G$, và đ�
 
 ::: proof
 Đặt $M = N_G(N)$. Khi đó $N$ chuẩn tắc trong $M$, và $P$ là một $p$-nhóm con Sylow của $N$, vì $P \subseteq N$ và $|N|$ chia hết $|G|$. Theo @prop:syl-frattini, áp dụng cho nhóm $M$ và nhóm con chuẩn tắc $N$ của nó, ta được $M = N \, N_M(P)$. Nhưng $N_M(P) \subseteq N_G(P) = N$. Vậy $M = N N \subseteq N$, và vì luôn có $N \subseteq M$, ta được $M = N$.
+:::
+
+::: lean prop:syl-normalizer-self
 :::
 
 Vậy chuẩn hóa tử của một nhóm con Sylow là chuẩn hóa tử của chính nó. Trong $S_4$, chuẩn hóa tử của một 2-nhóm con Sylow là chính nhóm con đó, một bản sao của $D_4$, và chuẩn hóa tử của $\langle (1\ 2\ 3) \rangle$ là $S_3$, mà chuẩn hóa tử của nó lại là $S_3$. @exr:syl-normalizer-overgroup mở rộng khẳng định này cho mọi nhóm con chứa $N_G(P)$.

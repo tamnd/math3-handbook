@@ -1,7 +1,7 @@
 ---
 title: Phương pháp lũy thừa
 source: content/A1-linear-algebra/08-eigenvalues/08-power-method.md
-source_hash: "736521ad"
+source_hash: "75594b9f"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Các thành phần của $A^k\mathbf{x}_0$ tăng như $5^k$, và khi $k$ lớn c
 [Thương Rayleigh]{.idx} của một ma trận $A$ cỡ $n \times n$ tại một vectơ khác không $\mathbf{x}$ là
 $$ R(\mathbf{x}) = \frac{\mathbf{x} \cdot A\mathbf{x}}{\mathbf{x} \cdot \mathbf{x}} . $$ {#eq:eig-rayleigh}
 Nếu $A\mathbf{x} = \lambda\mathbf{x}$ thì $R(\mathbf{x}) = \lambda(\mathbf{x} \cdot \mathbf{x})/(\mathbf{x} \cdot \mathbf{x}) = \lambda$. Ngoài ra $R(c\mathbf{x}) = R(\mathbf{x})$ với mọi số $c \neq 0$.
+:::
+
+::: lean def:eig-rayleigh
 :::
 
 Chương 12 nghiên cứu thương $R$ cho các ma trận đối xứng (@def:rayleigh-quotient), khi đó nó có nhiều cấu trúc hơn.

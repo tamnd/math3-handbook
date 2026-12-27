@@ -1,7 +1,7 @@
 ---
 title: Nhóm con của nhóm tự do
 source: content/A3-groups/11-free-groups/05-pres-nielsen-schreier.md
-source_hash: "3eb3a508"
+source_hash: "843387c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Một nhóm con $H$ của một nhóm là tự do với cơ sở $B \subseteq H$
 
 ::: theorem thm:pres-nielsen-schreier (Định lý Nielsen-Schreier)
 Mọi nhóm con của một nhóm tự do đều tự do.
+:::
+
+::: lean thm:pres-nielsen-schreier
 :::
 
 Schreier đã chứng minh định lý ở mức tổng quát này [@schreier1927], và Nielsen đã chứng minh nó trước đó cho các nhóm con hữu hạn sinh. Ta chứng minh nó cho các nhóm con có chỉ số hữu hạn trong $F_k$, với một cơ sở tường minh.

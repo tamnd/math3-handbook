@@ -1,7 +1,7 @@
 ---
 title: Phần bù trực giao
 source: content/A1-linear-algebra/10-orthogonality/03-complements.md
-source_hash: "859f7ac2"
+source_hash: "ab81b3aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Một mặt phẳng đi qua gốc tọa độ trong $\mathbb{R}^3$ có một [[n
 ::: definition def:orthogonal-complement (Phần bù trực giao)
 Cho $W$ là một không gian con của không gian tích trong $V$. **Phần bù trực giao** của $W$ là tập
 $$ W^{\perp} = \{ \mathbf{v} \in V : \langle \mathbf{v}, \mathbf{w} \rangle = 0 \text{ với mọi } \mathbf{w} \in W \} . $$
+:::
+
+::: lean def:orthogonal-complement
 :::
 
 Ký hiệu $W^{\perp}$ được đọc là “W trực giao”. Một vectơ $\mathbf{v}$ trực giao với $W$ khi nó trực giao với mọi vectơ của $W$, nên $W^{\perp}$ là tập các vectơ trực giao với $W$.
@@ -29,6 +32,9 @@ Cho $W$ là một không gian con của không gian tích trong $V$.
 1. $\langle \mathbf{0}, \mathbf{w} \rangle = 0$ với mọi $\mathbf{w}$, nên $\mathbf{0} \in W^{\perp}$. Nếu $\mathbf{u}$ và $\mathbf{v}$ thuộc $W^{\perp}$ và $c$ là một số thì $\langle \mathbf{u} + c\mathbf{v}, \mathbf{w} \rangle = \langle \mathbf{u}, \mathbf{w} \rangle + c\langle \mathbf{v}, \mathbf{w} \rangle = 0$ với mọi $\mathbf{w}$ thuộc $W$. Nếu $\mathbf{v}$ thuộc cả $W$ lẫn $W^{\perp}$ thì nó trực giao với chính nó, nên $\langle \mathbf{v}, \mathbf{v} \rangle = 0$ và $\mathbf{v} = \mathbf{0}$ theo tính dương.
 2. Nếu $\mathbf{v}$ trực giao với mọi $\mathbf{w}_i$ và $\mathbf{w} = c_1\mathbf{w}_1 + \dots + c_k\mathbf{w}_k$ thì $\langle \mathbf{v}, \mathbf{w} \rangle = c_1\langle \mathbf{v}, \mathbf{w}_1 \rangle + \dots + c_k\langle \mathbf{v}, \mathbf{w}_k \rangle = 0$. Chiều ngược lại đúng vì mỗi $\mathbf{w}_i$ thuộc $W$.
 3. Một vectơ trực giao với mọi vectơ của $W$ thì trực giao với mọi vectơ của tập nhỏ hơn $U$. Mọi vectơ đều trực giao với $\mathbf{0}$. Một vectơ của $V^{\perp}$ thuộc cả $V$ lẫn $V^{\perp}$, nên nó bằng $\mathbf{0}$ theo phần 1.
+:::
+
+::: lean prop:orth-complement-subspace
 :::
 
 Phần 2 biến việc tính $W^{\perp}$ thành một danh sách hữu hạn các phương trình: bạn chỉ cần thử với một hệ sinh, chứ không phải với vô hạn vectơ của $W$.
@@ -54,6 +60,9 @@ $$ N(A) = C(A^{\mathsf T})^{\perp} \quad\text{trong } \mathbb{R}^n, \qquad N(A^{
 
 ::: proof
 Thành phần thứ $i$ của $A\mathbf{x}$ là tích vô hướng của hàng $i$ của $A$ với $\mathbf{x}$. Vậy $A\mathbf{x} = \mathbf{0}$ khi và chỉ khi $\mathbf{x}$ trực giao với mọi hàng, và theo phần 2 của @prop:orth-complement-subspace, khi và chỉ khi $\mathbf{x}$ thuộc $C(A^{\mathsf T})^{\perp}$. Áp dụng điều này cho $A^{\mathsf T}$ thay cho $A$: các hàng của $A^{\mathsf T}$ là các cột của $A$, do đó $N(A^{\mathsf T}) = C(A)^{\perp}$.
+:::
+
+::: lean prop:fundamental-orthogonality
 :::
 
 @fig:row-null-orthogonal minh họa nửa đầu cho một ma trận cỡ $2 \times 3$. Nửa sau giải thích tên gọi [[left-null-space|không gian null trái]]: một vectơ $\mathbf{y}$ với $\mathbf{y}^{\mathsf T}A = \mathbf{0}^{\mathsf T}$ trực giao với mọi cột. Với ma trận trong hình, $\operatorname{rank} A = 2$, nên $\dim N(A) = 3 - 2 = 1$ theo @eq:dim-column-null, và $1 + 2 = 3$. Phép đếm này không phải ngẫu nhiên.

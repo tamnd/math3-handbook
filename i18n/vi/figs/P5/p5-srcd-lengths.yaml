@@ -1,0 +1,5 @@
+# The labels of figs/P5/p5-srcd-lengths.py in Vietnamese.
+'Shannon code': 'mã Shannon'
+"Huffman's code": 'mã Huffman'
+alt:
+  p5-srcd-lengths: "Một đồ thị với mười chữ cái trên trục hoành, kèm các xác suất giảm từ 0.24 đến 0.02, và độ dài từ 0 đến 6 trên trục tung. Các cột của mã Shannon có các độ cao 3, 3, 3, 4, 4, 4, 5, 5, 6, 6. Các điểm của mã Huffman có các độ cao 2, 3, 3, 3, 3, 4, 4, 4, 5, 5. Một đường cho log(1/p(x)) tăng từ 2.06 đến 5.64 và luôn nằm dưới đỉnh của các cột."

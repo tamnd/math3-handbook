@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.76pt" height="158pt" viewBox="0 0 299.76 158">
 <!-- figure d2-acf-saddle-bound from figs/D2/d2-acf-saddle-bound.py, function bound; fig:acf-saddle-bound -->
-<metadata id="m3-figure">{"name": "d2-acf-saddle-bound", "source": "figs/D2/d2-acf-saddle-bound.py", "function": "bound", "labels": ["fig:acf-saddle-bound"], "sha256": "48a4cbb4ca1546f8bfc2457c99aaea0e80b1fed85d95c07d3dbf6ced6063abff", "alt": "A chart with r from 1 to 14 across and log base 10 of e to the r over r to the fifth up the side, from -2.5 to 1. The curve falls from 0.43 at r = 1 to a minimum of -1.32 at r = 5, marked by a coloured point, and rises again to about 0.6 at r = 14. A dashed horizontal line at -2.08 marks the true value 1/120; the curve stays above it everywhere."}</metadata>
+<metadata id="m3-figure">{"name": "d2-acf-saddle-bound", "source": "figs/D2/d2-acf-saddle-bound.py", "function": "bound", "labels": ["fig:acf-saddle-bound"], "sha256": "4e481671e84080bd4aef0d1aac08b0905911de5ba927d344a7ffdcdf4baf69c7", "alt": "A chart with r from 1 to 14 across and log base 10 of e to the r over r to the fifth up the side, from -2.5 to 1. The curve falls from 0.43 at r = 1 to a minimum of -1.32 at r = 5, marked by a coloured point, and rises again to about 0.35 at r = 14. A dashed horizontal line at -2.08 marks the true value 1/120; the curve stays above it everywhere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

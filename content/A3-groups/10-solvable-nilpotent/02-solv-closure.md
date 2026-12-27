@@ -22,6 +22,9 @@ We use @prop:solv-derived-criterion in each part.
 3. Let $(G/N)^{(m)}$ be trivial and $N^{(k)} = \{e\}$. As in part 2, $\pi(G^{(m)}) = (G/N)^{(m)}$ is trivial, so $G^{(m)} \subseteq N$. As in part 1, $G^{(m+k)} = (G^{(m)})^{(k)} \subseteq N^{(k)} = \{e\}$.
 :::
 
+::: lean thm:solv-closure
+:::
+
 Part 3 says that solvable groups are closed under extensions: if a group is built from a solvable normal subgroup and a solvable quotient, it is solvable. The proof also bounds the derived length of $G$ by the sum of the derived lengths of $N$ and $G/N$.
 
 ::: corollary cor:solv-product (Products)
@@ -30,6 +33,9 @@ Let $H$ and $K$ be groups. The direct product $H \times K$ is solvable exactly w
 
 ::: proof
 The subgroup $H \times \{e\}$ is normal in $H \times K$, it is isomorphic to $H$, and the quotient is isomorphic to $K$. If $H$ and $K$ are solvable, so is $H \times K$ by part 3 of @thm:solv-closure. If $H \times K$ is solvable, then its subgroups $H \times \{e\}$ and $\{e\} \times K$ are solvable by part 1. In $N \rtimes_\varphi H$ the pairs $(n, e)$ form a normal subgroup isomorphic to $N$, the quotient by it is isomorphic to $H$, and part 3 applies again.
+:::
+
+::: lean cor:solv-product
 :::
 
 So $S_4 \times D_5$ is solvable, and $S_5 \times \mathbb{Z}/2$ is not, since it has the subgroup $S_5 \times \{0\}$. A group that contains $A_5$ is never solvable, since $A_5$ is not.

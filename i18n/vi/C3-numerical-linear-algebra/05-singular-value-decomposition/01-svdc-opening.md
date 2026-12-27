@@ -1,7 +1,7 @@
 ---
 title: Một bức tranh về hạng
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/01-svdc-opening.md
-source_hash: "a1959a6d"
+source_hash: "119ab856"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một bức ảnh bị mờ là một bức ảnh sắc nét được nhìn qua 
 $$ b = A x , \qquad a_{ij} = \frac{1}{s \sqrt{2 \pi}} \exp\Bigl( -\frac{(i - j)^{2}}{2 s^{2}} \Bigr) , \qquad s = 3 . $$ {#eq:svdc-blur}
 Hàm `Blur(64, 3)` dựng ma trận này. Nó đối xứng và xác định dương, nên trong số học chính xác hạng của nó là 64. @fig:svdc-opening cho thấy các giá trị kỳ dị của nó khi tính với độ chính xác kép.
 
-Giá trị lớn nhất là $\sigma_1 = 0.9903$. Từ $\sigma_{30}$ trở đi, mỗi giá trị nhỏ hơn giá trị trước nó một thừa số tăng từ khoảng 1.8 tới gần 4. Gần $\sigma_{61} \approx 2 \cdot 10^{-16}$ sự giảm dừng lại, và các giá trị cuối cùng chững lại gần $5 \cdot 10^{-17}$. Các giá trị tính được đã chạm tới mức làm tròn: một thay đổi của các phần tử cỡ một sai số làm tròn làm một số giá trị dịch đi 10% hoặc hơn.
+Giá trị lớn nhất là $\sigma_1 = 0.9903$. Từ $\sigma_{30}$ trở đi, mỗi giá trị nhỏ hơn giá trị trước nó một thừa số tăng từ khoảng 1.8 tới gần 4. Gần $\sigma_{61} \approx 2 \cdot 10^{-16}$ sự giảm dừng lại, và các giá trị cuối cùng chững lại gần $5 \cdot 10^{-17}$. Các giá trị tính được đã chạm tới mức làm tròn: một thay đổi của các phần tử cỡ một sai số làm tròn làm một số giá trị dịch đi vài phần trăm hoặc hơn.
 
 Vậy hạng của ma trận này là bao nhiêu? Có ba câu trả lời hợp lý.
 

@@ -8,6 +8,9 @@ Around 1637 Fermat read the problem of Diophantus that asks to split a square in
 **Fermat's last theorem** is the statement that for every integer $n \geq 3$ the equation $x^n + y^n = z^n$ has no solution in positive integers.
 :::
 
+::: lean def:dio-flt
+:::
+
 No proof by Fermat for general $n$ is known. His proof for $n = 4$ is the descent of @thm:dio-fermat-four. By @prop:dio-flt4 it is enough to treat $n = 4$ and the odd primes $n = p$. If $p \mid n$, a solution for $n$ gives one for $p$, with $x^{n/p}$, $y^{n/p}$, $z^{n/p}$.
 
 @fig:dio-flt-history shows the main steps over the following 358 years.

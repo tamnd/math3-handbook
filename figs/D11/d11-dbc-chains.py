@@ -39,8 +39,9 @@ def name(s):
 
 
 ALT = ("Sixteen subsets of 1, 2, 3, 4 in five rows by size, from the empty set at the bottom to 1234 at the top, "
-       "joined by lines where one set is the other plus one element. The set 12 is circled. Four paths from the "
-       "bottom to the top pass through it, drawn thick: through 1 or 2 below it, and through 123 or 124 above it.")
+       "joined by lines where one set is the other plus one element. The set 12 is shaded and has a heavy outline. "
+       "Four paths from the bottom to the top pass through it, drawn thick: through 1 or 2 below it, and through 123 "
+       "or 124 above it.")
 
 
 @figure("d11-dbc-chains", size=(FULL, 2.6), alt=ALT)

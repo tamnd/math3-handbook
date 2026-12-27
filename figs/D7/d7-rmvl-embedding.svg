@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.22pt" height="131.6pt" viewBox="0 0 377.22 131.6">
 <!-- figure d7-rmvl-embedding from figs/D7/d7-rmvl-embedding.py, function embedding; fig:rmvl-embedding -->
-<metadata id="m3-figure">{"name": "d7-rmvl-embedding", "source": "figs/D7/d7-rmvl-embedding.py", "function": "embedding", "labels": ["fig:rmvl-embedding"], "sha256": "aca1ca4b443719de530fd6ab3dd274b12cb50cafff6b29637e8dcb1e0f0097c9", "alt": "Three panels with four circles V1 to V4 at the corners of a square, joined by light bands along the sides. In the first panel a dot x1 is in V1, half of V2 and half of V4 are shaded, and all of V3. In the second a dot x2 is in the shaded part of V2 and half of V3 is shaded. In the third a dot x3 is in V3 and a quarter of V4 is shaded."}</metadata>
+<metadata id="m3-figure">{"name": "d7-rmvl-embedding", "source": "figs/D7/d7-rmvl-embedding.py", "function": "embedding", "labels": ["fig:rmvl-embedding"], "sha256": "a473b3e70a152e4d069d40ed1f4b735dca2e669de8409f673f571f5d70e98b4c", "alt": "Three panels with four circles V1 to V4 at the corners of a square, joined by light bands along the sides. In the first panel a dot x1 is in V1, half of V2 and half of V4 are shaded, and all of V3. In the second a line joins x1 to a dot x2 in V2, and half of V3 and half of V4 are shaded. In the third a line goes on to a dot x3 in V3 and a quarter of V4 is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

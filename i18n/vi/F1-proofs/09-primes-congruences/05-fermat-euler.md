@@ -1,7 +1,7 @@
 ---
 title: Nghịch đảo, Fermat và Euler
 source: content/F1-proofs/09-primes-congruences/05-fermat-euler.md
-source_hash: "8fbcd8cc"
+source_hash: "808b1f4a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Theo môđun 10, số 3 có một số đi cặp với nó: $3 \cdot 7 = 21 \equ
 
 ::: definition def:pc-inverse (Nghịch đảo theo môđun n)
 Cho $n \geq 2$. Một số nguyên $x$ là một nghịch đảo của $a$ theo môđun $n$ nếu $ax \equiv 1 \pmod{n}$. Ta gọi một số $x$ như vậy là một **nghịch đảo môđun** của $a$.
+:::
+
+::: lean def:pc-inverse
 :::
 
 ::: proposition prop:inverse-mod-n (Nghịch đảo theo môđun n)
@@ -47,12 +50,18 @@ Nếu $\gcd(a, n) = 1$ và $ab \equiv ac \pmod{n}$ thì $b \equiv c \pmod{n}$.
 Cho $x$ là một nghịch đảo của $a$ (@prop:inverse-mod-n). Nhân cả hai vế với $x$: $b \equiv (xa)b = x(ab) \equiv x(ac) = (xa)c \equiv c \pmod{n}$.
 :::
 
+::: lean cor:pc-cancel
+:::
+
 ## Định lý Fermat nhỏ
 
 Hãy xem lại các lũy thừa của 3 theo môđun 7: $3^6 \equiv 1$. Thử với 2: $2^6 = 64 = 9 \cdot 7 + 1$, nên cũng có $2^6 \equiv 1$. Thử với 5: $5^2 = 25 \equiv 4$, $5^3 \equiv 20 \equiv 6$, và $5^6 \equiv 6^2 = 36 \equiv 1$. Năm 1640, Pierre de Fermat nhận ra rằng đây là một quy luật.
 
 ::: theorem thm:fermat-little (Định lý Fermat nhỏ)
 Cho $p$ là một số nguyên tố, và cho $a$ là một số nguyên với $p \nmid a$. Khi đó $a^{p-1} \equiv 1 \pmod{p}$.
+:::
+
+::: lean thm:fermat-little
 :::
 
 Chứng minh dựa trên một nhận xét, mà @fig:multiplication-mod-7 minh họa với $p = 7$. Mỗi hàng của bảng nhân theo môđun 7 chứa các số $1, 2, \dots, 6$, mỗi số một lần, theo một thứ tự mới.
@@ -85,6 +94,9 @@ Các chuỗi hạt hai màu, $a = 2$. (a) $2^3 = 8$ chuỗi ba hạt. Một chu�
 Với $n \geq 1$, gọi $\varphi(n)$ là số các số nguyên $k$ với $1 \leq k \leq n$ và $\gcd(k, n) = 1$. Đây là **hàm phi Euler**.
 :::
 
+::: lean def:euler-phi
+:::
+
 Chẳng hạn, $\varphi(10) = 4$, đếm 1, 3, 7 và 9, và $\varphi(12) = 4$, đếm 1, 5, 7 và 11. Với một số nguyên tố $p$, mỗi số trong $1, \dots, p - 1$ đều nguyên tố cùng nhau với $p$, nên $\varphi(p) = p - 1$. Theo @prop:inverse-mod-n, $\varphi(n)$ là số các lớp theo môđun $n$ có nghịch đảo.
 
 ::: proposition prop:euler-theorem (Định lý Euler)
@@ -95,6 +107,9 @@ Cho $n \geq 2$ và $\gcd(a, n) = 1$. Khi đó $a^{\varphi(n)} \equiv 1 \pmod{n}$
 Lặp lại chứng minh của định lý Fermat với ít số hơn. Cho $r_1, \dots, r_m$, với $m = \varphi(n)$, là các số từ 1 đến $n$ nguyên tố cùng nhau với $n$. Các số $ar_1, \dots, ar_m$ cũng nguyên tố cùng nhau với $n$ (@thm:euclid-lemma). Không có hai số nào trong chúng đồng dư với nhau, theo @cor:pc-cancel. Vậy các số dư của chúng là $r_1, \dots, r_m$ theo một thứ tự nào đó, và
 $$ a^m \cdot r_1 \cdots r_m \equiv r_1 \cdots r_m \pmod{n} . $$
 Tích $r_1 \cdots r_m$ nguyên tố cùng nhau với $n$, nên ta giản ước được nó, và còn lại $a^m \equiv 1$.
+:::
+
+::: lean prop:euler-theorem
 :::
 
 Đây là **định lý Euler**. Với $n = p$ nguyên tố, nó là định lý Fermat. Với $n = 10$, nó nói rằng $a^4 \equiv 1 \pmod{10}$ khi $a$ lẻ và không phải là bội của 5. Đó là lý do chữ số tận cùng của $7^{100}$ trong @ex:pc-last-digit là 1. Bây giờ @pit:pc-no-division đã có nghĩa: khi $\gcd(a, n) = 1$, các số mũ của $a$ có thể rút gọn theo môđun $\varphi(n)$, không phải theo môđun $n$.
@@ -110,6 +125,9 @@ Tích $r_1 \cdots r_m$ nguyên tố cùng nhau với $n$, nên ta giản ước 
 4. | nếu $k$ lẻ, thay $r$ bằng $rs \bmod n$
 5. | thay $s$ bằng $s^2 \bmod n$, và $k$ bằng $\lfloor k/2 \rfloor$
 6. trả về $r$, đó là $a^k \bmod n$
+:::
+
+::: lean alg:modpow
 :::
 
 Ở mỗi bước, $r \cdot s^k \bmod n$ không đổi, và cuối cùng $k = 0$, nên $r$ là đáp số. Vòng lặp chạy một lần cho mỗi chữ số nhị phân của $k$, nên một số mũ có 600 chữ số chỉ cần khoảng 2000 bước, không phải $10^{600}$ bước. Trong Go, các tích có thể vượt quá 64 bit, nên chương trình dùng một tích 128 bit ở mỗi bước.

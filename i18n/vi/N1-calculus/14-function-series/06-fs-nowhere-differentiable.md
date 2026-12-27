@@ -1,7 +1,7 @@
 ---
 title: Một hàm liên tục không có đạo hàm
 source: content/N1-calculus/14-function-series/06-fs-nowhere-differentiable.md
-source_hash: "283f5fc4"
+source_hash: "6eb4a84d"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Tiêu chuẩn M với $M_k = 2^{-k}$ chỉ ra ngay rằng $W$ liên tục. Chứ
 ::: definition def:fs-takagi (Hàm Takagi)
 **Hàm Takagi** là
 $$ T(x) = \sum_{k=0}^\infty \frac{s(2^k x)}{2^k} , \qquad x \in \mathbb{R} . $$ {#eq:fs-takagi}
+:::
+
+::: lean def:fs-takagi
 :::
 
 Các số hạng thỏa $0 \le s(2^k x)/2^k \le 2^{-k-1}$, và $\sum_{k \ge 0} 2^{-k-1} = 1$, nên chuỗi hội tụ tại mỗi $x$ và $0 \le T(x) \le 1$. Mỗi số hạng liên tục, vì $|s(x) - s(y)| \le |x - y|$: với mỗi số nguyên $m$, $|x - m| \le |x - y| + |y - m|$, nên $s(x) \le |x - y| + s(y)$, và tương tự khi đổi vai trò của $x$ và $y$. Theo @cor:fs-termwise, $T$ liên tục trên mỗi $[a, b]$, do đó trên $\mathbb{R}$. Đồ thị của nó ở @fig:fs-blancmange.
@@ -57,6 +60,9 @@ $$ D_n = \frac{T(v_n) - T(u_n)}{2^{-n}} = \sum_{k=0}^\infty 2^{n-k} \big( s(2^k 
 Với $k \ge n$, các số $2^k u_n$ và $2^k v_n$ là số nguyên, nên số hạng bằng 0. Với $k < n$, các điểm $2^k u_n$ và $2^k v_n$ là hai bội liên tiếp của $2^{k-n}$. Mỗi số dạng $\tfrac m2$ là một bội của $2^{k-n}$, vì $n - k \ge 1$, nên không có số dạng $\tfrac m2$ nào nằm thực sự giữa hai điểm này. Do đó $s$ tuyến tính trên khoảng giữa chúng, với hệ số góc $\pm 1$, và $s(2^k v_n) - s(2^k u_n) = \pm 2^{k-n}$. Vậy
 $$ D_n = \sum_{k=0}^{n-1} (\pm 1) , $$
 một tổng của $n$ số hạng, mỗi số hạng bằng $1$ hoặc $-1$. Một tổng như vậy là số nguyên chẵn khi $n$ chẵn và là số nguyên lẻ khi $n$ lẻ. Vậy $D_{n+1} - D_n$ là một số nguyên lẻ, và $|D_{n+1} - D_n| \ge 1$ với mọi $n$. Dãy $(D_n)$ không phải là dãy Cauchy, nên nó không có giới hạn. Nếu $T$ có đạo hàm tại $x$, @lem:fs-straddle sẽ cho $D_n \to T'(x)$. Do đó $T$ không có đạo hàm tại $x$.
+:::
+
+::: lean thm:fs-takagi-nowhere
 :::
 
 Với $x = \tfrac13$, các hệ số góc đầu tiên là $D_1, \dots, D_6 = 1, 0, 1, 0, 1, 0$, và với $x = 0$, chúng là $D_n = n$. Trong cả hai trường hợp, các dây cung gần $x$ không ổn định về một hệ số góc. Mỗi khung của đồ thị chứa một bản sao của toàn bộ đồ thị, như ở @fig:fs-blancmange (b), nên các điểm góc lặp lại ở mọi tỉ lệ.

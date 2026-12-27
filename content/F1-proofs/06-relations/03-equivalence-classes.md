@@ -10,6 +10,9 @@ A shop sorts its socks by colour. Two socks are "the same" for the buyer when th
 An **equivalence relation** on a set $A$ is a relation on $A$ that is reflexive, symmetric and transitive.
 :::
 
+::: lean def:equivalence-relation
+:::
+
 We often write $a \sim b$ for an equivalence relation, and we read it as "$a$ is equivalent to $b$". The relation says which elements are "the same for our purpose", and it forgets the other differences.
 
 ::: example ex:rel-equivalence-examples (Equivalence relations)
@@ -44,6 +47,9 @@ Chapter 9 studies congruences in detail. Here we need only the definition and on
 Let $\sim$ be an equivalence relation on a set $A$, and let $a \in A$. The **equivalence class** of $a$ is the set
 $$ [a] = \{x \in A : x \sim a\} $$
 of all the elements equivalent to $a$. Each element of $[a]$ is a representative of the class.
+:::
+
+::: lean def:equivalence-class
 :::
 
 ::: example ex:rel-classes-mod-3 (The classes modulo 3)

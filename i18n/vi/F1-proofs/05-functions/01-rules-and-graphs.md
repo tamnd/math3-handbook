@@ -1,7 +1,7 @@
 ---
 title: Hàm như quy tắc và như đồ thị
 source: content/F1-proofs/05-functions/01-rules-and-graphs.md
-source_hash: "b8ddc9cb"
+source_hash: "c3e87f66"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một máy bán hàng tự động nhận một mã, chẳng hạn B4, và trả
 
 ::: definition def:function (Hàm)
 Cho $A$ và $B$ là hai tập hợp. Một **hàm** $f$ từ $A$ tới $B$ là một quy tắc gán cho mỗi phần tử $a$ của $A$ đúng một phần tử $f(a)$ của $B$. Ta viết $f \colon A \to B$. Tập $A$ là **tập xác định** của $f$, và tập $B$ là **tập đích** của $f$. Phần tử $f(a)$ là giá trị của $f$ tại $a$, hay ảnh của $a$.
+:::
+
+::: lean def:function
 :::
 
 Cụm từ “gán cho mỗi phần tử đúng một” ẩn chứa hai điều kiện. Mỗi phần tử của $A$ phải có một giá trị: không đầu vào nào bị bỏ sót. Và mỗi phần tử của $A$ chỉ có một giá trị: quy tắc không bao giờ cho ta một lựa chọn. Ta cũng nói $f$ biến $a$ thành $f(a)$, và viết $a \mapsto f(a)$. Như vậy, quy tắc bình phương của @fig:arrow-diagram là hàm
@@ -53,6 +56,9 @@ $$ \Gamma_f = \{(a, f(a)) \mid a \in A\} , $$
 một tập con của tích Descartes $A \times B$.
 :::
 
+::: lean def:graph-of-function
+:::
+
 Một tập con $G$ của $A \times B$ là đồ thị của một hàm từ $A$ tới $B$ khi và chỉ khi mỗi $a \in A$ là thành phần thứ nhất của đúng một cặp trong $G$. Với $A = B = \mathbb{R}$, đây là phép thử đường thẳng đứng ở trường phổ thông: mỗi đường thẳng đứng $x = a$ cắt đường cong tại đúng một điểm. @fig:function-graph vẽ phép thử này cho $f(x) = x^2 - 1$, và phần (c) của @fig:not-a-function vẽ một đường cong không qua được phép thử.
 
 ::: figure fig:function-graph {fig=f1-function-graph width=0.48}
@@ -86,6 +92,9 @@ Không phải phần tử nào của tập đích cũng cần là một giá tr�
 **Tập giá trị** của một hàm $f \colon A \to B$ là tập các giá trị của nó,
 $$ f(A) = \{f(a) \mid a \in A\} = \{b \in B \mid b = f(a) \text{ với một } a \in A\} . $$
 Nó là một tập con của tập đích $B$.
+:::
+
+::: lean def:fun-range
 :::
 
 Để chứng tỏ một phần tử $b$ nằm trong tập giá trị, bạn tìm một $a$ với $f(a) = b$. Để chứng tỏ $b$ không nằm trong tập giá trị, bạn chứng minh rằng không có $a$ nào thỏa mãn.

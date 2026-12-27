@@ -8,6 +8,9 @@ The Greeks called a number perfect when it is the sum of its proper divisors, th
 A positive integer $n$ is perfect if $\sigma(n) = 2n$. It is abundant if $\sigma(n) > 2n$, and deficient if $\sigma(n) < 2n$.
 :::
 
+::: lean def:arf-perfect
+:::
+
 Such an $n$ is a **perfect number**. Every prime is deficient, since $\sigma(p) = p + 1$, and so is every prime power. @fig:arf-sigma-ratio shows the ratio $\sigma(n)/n$ for $n \leq 200$. Only 6 and 28 lie on the line of the perfect numbers. Most numbers lie below it, and the abundant ones above it are all even in this range.
 
 ::: figure fig:arf-sigma-ratio {fig=t1-arf-sigma-ratio width=0.95}
@@ -44,6 +47,9 @@ If $2^k - 1$ is prime, then $k$ is prime.
 
 ::: proof
 Let $k = ab$ with $1 < a < k$. Since $x - 1$ divides $x^b - 1$, the number $2^a - 1$ divides $(2^a)^b - 1 = 2^k - 1$. Moreover $1 < 2^a - 1 < 2^k - 1$, so $2^k - 1$ is composite.
+:::
+
+::: lean prop:arf-mersenne-prime-exponent
 :::
 
 The converse is false: $2^{11} - 1 = 2047 = 23 \cdot 89$. So the even perfect numbers correspond one to one to the Mersenne primes. @fig:arf-perfect-history lists the first eight.

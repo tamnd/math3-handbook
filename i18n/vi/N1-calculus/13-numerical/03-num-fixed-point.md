@@ -1,7 +1,7 @@
 ---
 title: Phép lặp điểm bất động
 source: content/N1-calculus/13-numerical/03-num-fixed-point.md
-source_hash: "8df51220"
+source_hash: "ee900d98"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Các biểu đồ mạng nhện. (a) Ánh xạ $g(x) = 1/(1 + x^2)$ xuất phát
 Cho $I$ là một khoảng. Một hàm $g : I \to I$ là một **ánh xạ co** nếu có một hằng số $L$ với $0 \le L < 1$ và
 $$ \lvert g(x) - g(y) \rvert \le L \lvert x - y \rvert \qquad \text{với mọi } x, y \in I . $$ {#eq:num-contraction}
 Số $L$ là một hằng số co của $g$.
+:::
+
+::: lean def:contraction
 :::
 
 Cả hai điều kiện đều quan trọng. Ánh xạ $x + 1/x$ trên $[1, \infty)$ làm co mọi khoảng cách, nhưng theo các hệ số dần tới 1, và nó không có điểm bất động.
@@ -68,6 +71,9 @@ Cho $g$ liên tục trên một khoảng $I$ và khả vi tại các điểm tro
 Với $x < y$ trong $I$, @thm:mean-value cho một điểm $\xi \in (x, y)$ với $g(y) - g(x) = g'(\xi)(y - x)$, nên $\lvert g(y) - g(x) \rvert \le L (y - x)$.
 :::
 
+::: lean prop:num-derivative-contraction
+:::
+
 Gần một điểm bất động, hệ số góc tại điểm bất động là đủ.
 
 ::: corollary cor:num-local-fixed-point (Điểm bất động hút)
@@ -76,6 +82,9 @@ Cho $g$ khả vi trên một khoảng mở chứa một điểm bất động $p
 
 ::: proof
 Đặt $L = (1 + \lvert g'(p) \rvert)/2 < 1$. Do $g'$ liên tục tại $p$, có một số $r > 0$ với $\lvert g'(x) \rvert \le L$ khi $\lvert x - p \rvert \le r$. Trên $I = [p - r, p + r]$, @prop:num-derivative-contraction cho $\lvert g(x) - p \rvert = \lvert g(x) - g(p) \rvert \le L \lvert x - p \rvert \le r$, nên $g(I) \subseteq I$, và $g$ là một ánh xạ co trên $I$. @thm:contraction-fixed-point cho sự hội tụ. Với tỉ số, định lý giá trị trung bình cho $x_{n+1} - p = g(x_n) - g(p) = g'(\xi_n)(x_n - p)$ với $\xi_n$ nằm giữa $x_n$ và $p$. Vì $\xi_n \to p$, tính liên tục của $g'$ cho $g'(\xi_n) \to g'(p)$.
+:::
+
+::: lean cor:num-local-fixed-point
 :::
 
 Trong bảng, tỉ số các sai số dần tới $g'(p) \approx -0.635$. Nếu $\lvert g'(p) \rvert > 1$, định lý giá trị trung bình cho $\lvert x_{n+1} - p \rvert > \lvert x_n - p \rvert$ với $x_n \ne p$ gần $p$, và $p$ đẩy các bước lặp ra xa. Đó là trường hợp của $h(x) = 1 - x^3$, và của điểm bất động 2 trong @fig:num-cobweb.
@@ -87,6 +96,9 @@ Trong bảng, tỉ số các sai số dần tới $g'(p) \approx -0.635$. Nếu 
 4. | đặt $x = y$
 5. | nếu $B \le \tau$ thì trả về $x$ và $B$
 6. báo rằng đã đạt tới giới hạn $N$
+:::
+
+::: lean alg:fixed-point
 :::
 
 Theo phần 4 của @thm:contraction-fixed-point, giá trị $x$ được trả về cách điểm bất động không quá $B \le \tau$, nếu bỏ qua sai số làm tròn. Trong phiên bản Go, nơi gọi hàm cam kết các giả thiết về $g$ và $L$.

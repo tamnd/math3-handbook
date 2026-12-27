@@ -11,6 +11,9 @@ The **power set** of a set $A$ is the set of all subsets of $A$:
 $$ \mathcal{P}(A) = \{S \mid S \subseteq A\} . $$
 :::
 
+::: lean def:power-set
+:::
+
 So $S \in \mathcal{P}(A)$ means the same as $S \subseteq A$. The elements of $\mathcal{P}(A)$ are sets. The empty set and $A$ are always two of them, by @prop:sets-subset-basics.
 
 ::: example ex:sets-small-power-sets (Small power sets)
@@ -46,6 +49,9 @@ An **ordered pair** $(a, b)$ consists of a first entry $a$ and a second entry $b
 $$ (a, b) = (c, d) \quad\text{if and only if}\quad a = c \text{ and } b = d . $$
 :::
 
+::: lean def:sets-ordered-pair
+:::
+
 So $(1, 2) \neq (2, 1)$, while $\{1, 2\} = \{2, 1\}$. Also $(1, 1)$ is a pair with two equal entries, while $\{1, 1\} = \{1\}$ has one element. In the same way an ordered triple $(a, b, c)$ has three entries, and a list $(a_1, \dots, a_n)$ of length $n$ has $n$ entries in order.
 
 ::: remark rem:sets-kuratowski
@@ -57,6 +63,9 @@ A pair can be made from sets. In 1921 Kazimierz Kuratowski proposed $(a, b) = \{
 ::: definition def:cartesian-product (Cartesian product)
 The **Cartesian product** of two sets $A$ and $B$ is the set of all ordered pairs with first entry in $A$ and second entry in $B$:
 $$ A \times B = \{(a, b) \mid a \in A \text{ and } b \in B\} . $$
+:::
+
+::: lean def:cartesian-product
 :::
 
 The name honors René Descartes, who described each point of the plane by a pair of numbers. The plane of school geometry is $\mathbb{R} \times \mathbb{R}$, which we write $\mathbb{R}^2$. In the same way $A \times A$ is $A^2$, and $A_1 \times \dots \times A_n$ is the set of the lists $(a_1, \dots, a_n)$ with $a_i \in A_i$ for each $i$.
@@ -77,6 +86,9 @@ If $A$ has $m$ elements and $B$ has $n$ elements, then $A \times B$ has $mn$ ele
 
 ::: proof
 For each $b \in B$, the pairs with second entry $b$ are $(a, b)$ with $a \in A$. There are $m$ of them, one for each $a$, and they are all different, since their first entries differ. For two different elements $b$ and $b'$ of $B$, the rows of $b$ and of $b'$ share no pair, since their second entries differ. Each pair of $A \times B$ lies in the row of its second entry. So $A \times B$ is the union of $n$ disjoint rows of $m$ pairs, and it has $mn$ elements.
+:::
+
+::: lean prop:sets-product-size
 :::
 
 If $A$ or $B$ is empty, there are no pairs at all: $A \times \varnothing = \varnothing \times B = \varnothing$. This agrees with the count $m \cdot 0 = 0$.

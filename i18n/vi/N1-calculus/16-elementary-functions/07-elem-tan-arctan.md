@@ -1,7 +1,7 @@
 ---
 title: Hàm tang và hàm arctang
 source: content/N1-calculus/16-elementary-functions/07-elem-tan-arctan.md
-source_hash: "ba733b56"
+source_hash: "644c1197"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Tang là hệ số góc của đường thẳng đi qua gốc tọa độ và đ
 **Hàm tang** là hàm $\tan x = \dfrac{\sin x}{\cos x}$, xác định với mọi số thực $x$ có $\cos x \ne 0$, tức là $x \ne \pi/2 + k\pi$.
 :::
 
+::: lean def:tan
+:::
+
 Theo @eq:elem-periodic, $\tan(x + \pi) = (-\sin x)/(-\cos x) = \tan x$, nên hàm tang có chu kỳ $\pi$. Ta khảo sát nó trên một chu kỳ, $(-\pi/2, \pi/2)$. Theo quy tắc thương và @prop:sin-sq-add-cos-sq,
 $$ \tan' x = \frac{\cos x \cos x - \sin x \cdot (-\sin x)}{\cos^2 x} = \frac{1}{\cos^2 x} = 1 + \tan^2 x . $$ {#eq:elem-tan-derivative}
 Vậy $\tan' > 0$, và hàm tang tăng ngặt trên $(-\pi/2, \pi/2)$. Khi $x \to \pi/2$ từ bên trái, $\sin x \to 1$ và $\cos x \to 0$ qua các giá trị dương, nên $\tan x \to \infty$; tương tự, $\tan x \to -\infty$ khi $x \to -\pi/2$ từ bên phải. Theo @thm:intermediate-value, ảnh của $(-\pi/2, \pi/2)$ là toàn bộ $\mathbb{R}$.
@@ -20,6 +23,9 @@ Tại $\pi/4$, sin và côsin bằng nhau: theo @eq:elem-quarter-turn, $\sin(\pi
 
 ::: definition def:arctan (Hàm arctang)
 **Hàm arctang** $\arctan : \mathbb{R} \to (-\pi/2, \pi/2)$ là hàm ngược của hàm tang trên $(-\pi/2, \pi/2)$: $\arctan y$ là số $x \in (-\pi/2, \pi/2)$ duy nhất sao cho $\tan x = y$.
+:::
+
+::: lean def:arctan
 :::
 
 Theo @thm:continuous-inverse, hàm arctang liên tục và tăng ngặt, và theo @thm:inverse-derivative và @eq:elem-tan-derivative,

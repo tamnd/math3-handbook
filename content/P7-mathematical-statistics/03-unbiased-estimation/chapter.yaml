@@ -1,0 +1,5 @@
+title: "Unbiased estimation and the Cramér-Rao bound"
+budget: 31
+concepts: [unbiased-estimator-of-zero, nuisance-parameter, efficient-information, hammersley-chapman-robbins-bound, van-trees-inequality, u-statistic, kernel-of-u-statistic, random-effects-model, variance-component]
+figures: [p7-unbi-silent-second, p7-unbi-zero-estimators, p7-unbi-tanks, p7-unbi-score-projection, p7-unbi-ellipses, p7-unbi-hcr, p7-unbi-van-trees, p7-unbi-batches]
+sources: [lehmann1998, vandervaart1998, gilllevit1995, rao1945, cramer1946, lehmann1950, hoeffding1948, hammersley1950, chapmanrobbins1951, vantrees1968, ruggles1947, davies1972, bates2015, mathlib2026]

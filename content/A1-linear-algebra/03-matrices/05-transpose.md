@@ -10,12 +10,18 @@ $$ (A^{\mathsf T})_{ij} = a_{ji} . $$
 Row $i$ of $A^{\mathsf T}$ is column $i$ of $A$.
 :::
 
+::: lean def:transpose
+:::
+
 For example,
 $$ \begin{bmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \end{bmatrix}^{\mathsf T} = \begin{bmatrix} 1 & 4 \\ 2 & 5 \\ 3 & 6 \end{bmatrix}. $$
 The transpose of a column vector $\mathbf{x}$ in $\mathbb{R}^n$ is a $1 \times n$ matrix, a row. With this notation the [[dot-product|dot product]] is a matrix product: $\mathbf{x}^{\mathsf T}\mathbf{y} = x_1y_1 + \dots + x_ny_n = \mathbf{x} \cdot \mathbf{y}$, where we read the $1 \times 1$ matrix as a number.
 
 ::: proposition prop:transpose-rules (Rules of the transpose)
 When the sizes make each side defined, $(A^{\mathsf T})^{\mathsf T} = A$, $(A + B)^{\mathsf T} = A^{\mathsf T} + B^{\mathsf T}$, $(cA)^{\mathsf T} = cA^{\mathsf T}$, and $I^{\mathsf T} = I$.
+:::
+
+::: lean prop:transpose-rules
 :::
 
 Each rule holds entry by entry. The rule for the product reverses the order, as the rule for the inverse does.
@@ -39,6 +45,9 @@ This identity is the reason the transpose matters. It returns in Chapter 10 for 
 
 ::: definition def:symmetric-matrix (Symmetric matrix)
 A square matrix $A$ is **symmetric** when $A^{\mathsf T} = A$, that is, $a_{ij} = a_{ji}$ for all $i$ and $j$. It is [skew-symmetric]{.idx} when $A^{\mathsf T} = -A$.
+:::
+
+::: lean def:symmetric-matrix
 :::
 
 A symmetric matrix is a mirror image of itself in its diagonal:

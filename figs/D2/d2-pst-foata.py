@@ -54,8 +54,8 @@ assert all(inv(foata(list(w))) == maj(w) for w in permutations(range(1, 6)))
 
 ALT = ("Five rows. Each row starts with the next letter x, then the current word cut into blocks drawn as boxes, an "
        "arrow, and the word after the last letter of each block moved to its front, with that letter shaded and x "
-       "added at the end. The rows end with the words 31, 315, 5314, 53412 and 534126, and the numbers 1, 1, 4, 4 and "
-       "8 for inv and maj.")
+       "added at the end. The rows end with the words 31, 315, 5314, 53412 and 534126, and the numbers 1, 1, 4, 8 "
+       "and 8 for inv and maj.")
 
 
 def word(c, x0, y, blocks, mark):

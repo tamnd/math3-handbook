@@ -72,6 +72,9 @@ Swap the two parts of $p \Rightarrow q$ and you get $q \Rightarrow p$, the **con
 Let $p$ and $q$ be statements. The **biconditional** $p \Leftrightarrow q$, read "$p$ if and only if $q$", is the statement that is true when $p$ and $q$ have the same truth value, and false when they have different truth values.
 :::
 
+::: lean def:stmt-biconditional
+:::
+
 | $p$ | $q$ | $p \Leftrightarrow q$ |
 | --- | --- | --- |
 | T | T | T |

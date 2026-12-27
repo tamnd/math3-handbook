@@ -6,6 +6,9 @@ title: Counting primes
 For real $x$, the **prime-counting function** $\pi(x)$ is the number of primes $p \leq x$.
 :::
 
+::: lean def:cheb-prime-counting
+:::
+
 So $\pi(10) = 4$ and $\pi(100) = 25$. Here $\pi$ is not the number $3.14159\ldots$; the context always tells the two apart. A sieve computes $\pi(x)$ for $x$ up to about $10^{10}$ on a laptop. Larger values need cleverer methods, which count the primes without listing them.
 
 | $x$ | 10 | $10^2$ | $10^3$ | $10^4$ | $10^6$ | $10^9$ | $10^{12}$ |
@@ -35,6 +38,9 @@ $$
 \theta(x) = \sum_{p \leq x} \log p, \qquad \psi(x) = \sum_{n \leq x} \Lambda(n) = \sum_{p^k \leq x} \log p ,
 $$
 where $p$ runs over the primes and $\Lambda$ is the von Mangoldt function of Chapter 5.
+:::
+
+::: lean def:cheb-theta-psi
 :::
 
 So $\theta(x)$ is the logarithm of the product of the primes up to $x$, and $\psi(x)$ is the logarithm of the least common multiple of $1, 2, \dots, \lfloor x \rfloor$ (@exr:cheb-lcm). For example $\theta(10) = \log 210$ and $\psi(10) = \log 2520$. The prime powers $p^k$ with $k \geq 2$ add little: since $p^k \leq x$ forces $p \leq \sqrt x$,

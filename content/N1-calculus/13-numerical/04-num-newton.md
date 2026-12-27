@@ -12,6 +12,9 @@ $$ x_{n+1} = x_n - \frac{f(x_n)}{f'(x_n)} , \qquad n = 0, 1, 2, \ldots $$ {#eq:n
 as long as $f'(x_n) \ne 0$. It is the fixed point iteration of $N(x) = x - f(x)/f'(x)$.
 :::
 
+::: lean def:newton-iteration
+:::
+
 ::: figure fig:num-newton-tangents {fig=n1-newton-tangents width=1.0}
 Newton's method for $f(x) = x^3 - x - 1$ from $x_0 = 2$. In each panel the tangent line at $(x_n, f(x_n))$ meets the axis at $x_{n+1}$: $x_1 = 1.5455$, $x_2 = 1.3596$, $x_3 = 1.3258$. Each panel zooms in on the one before.
 :::
@@ -67,6 +70,9 @@ Let $f$ be twice differentiable on $[a, b]$ with $f' > 0$ and $f'' \ge 0$ there,
 Let $x_n \in [p, b]$. Then $f(x_n) \ge f(p) = 0$ and $f'(x_n) > 0$, so $x_{n+1} \le x_n$. By @thm:taylor-lagrange there is a $\xi$ between $p$ and $x_n$ with $0 = f(p) = f(x_n) + f'(x_n)(p - x_n) + f''(\xi)(p - x_n)^2/2 \ge f(x_n) + f'(x_n)(p - x_n)$. Divide by $f'(x_n)$ to get $p - x_n + f(x_n)/f'(x_n) \le 0$, that is $x_{n+1} \ge p$. So the iterates decrease and stay in $[p, b]$. By @thm:monotone-convergence they have a limit $q \in [p, b]$. As $f$ and $f'$ are continuous, @cor:cont-sequential applied to $x_{n+1} = x_n - f(x_n)/f'(x_n)$ gives $q = q - f(q)/f'(q)$, that is $f(q) = 0$. As $f$ is strictly increasing, $q = p$.
 :::
 
+::: lean prop:num-newton-convex
+:::
+
 For $x^3 - x - 1$ on $[1, 2]$ we have $f'(x) \ge 2$ and $f''(x) = 6x > 0$, so every start in $[p, 2]$ works. The next proposition gives the stopping rule of the program.
 
 ::: proposition prop:num-newton-stop (The last step bounds the error)
@@ -78,6 +84,9 @@ $$ \lvert x_n - p \rvert \le 2 \lvert x_{n+1} - x_n \rvert \qquad\text{and}\qqua
 By the triangle inequality and @eq:num-newton-quadratic, $\lvert e_n \rvert \le \lvert x_{n+1} - x_n \rvert + \lvert e_{n+1} \rvert \le \lvert x_{n+1} - x_n \rvert + (K \lvert e_n \rvert) \lvert e_n \rvert \le \lvert x_{n+1} - x_n \rvert + \lvert e_n \rvert/2$. This gives the first bound. The second follows from $\lvert e_{n+1} \rvert \le K e_n^2$.
 :::
 
+::: lean prop:num-newton-stop
+:::
+
 ::: algorithm alg:newton (Newton's method)
 1. given $f$ and $f'$, a start $x$, a tolerance $\tau > 0$ and a step limit $N$
 2. for $n = 1, 2, \ldots, N$
@@ -86,6 +95,9 @@ By the triangle inequality and @eq:num-newton-quadratic, $\lvert e_n \rvert \le 
 5. | set $x = y$
 6. | if $s \le \tau$ then return $x$
 7. report that the limit $N$ was reached
+:::
+
+::: lean alg:newton
 :::
 
 The Go version also stops when a step gives a value that is not a finite number.

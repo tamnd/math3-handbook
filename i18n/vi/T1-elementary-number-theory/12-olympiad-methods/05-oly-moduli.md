@@ -1,7 +1,7 @@
 ---
 title: Chọn một môđun
 source: content/T1-elementary-number-theory/12-olympiad-methods/05-oly-moduli.md
-source_hash: "c6720085"
+source_hash: "664da82a"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Với mọi số nguyên $x$, lập phương $x^3$ là $0$, $1$ hoặc $-1$ modu
 
 ::: proof
 Cho $m = 7$ hoặc $m = 9$. Cả hai môđun đều có căn nguyên thủy, và $\varphi(m) = 6$ trong cả hai trường hợp. Nếu $\gcd(x, m) = 1$, thì $(x^3)^2 = x^6 \equiv 1 \pmod m$ theo định lý Euler. Trong một nhóm cyclic, các phần tử duy nhất có bình phương bằng 1 là $1$ và $-1$, nên $x^3 \equiv \pm 1$. Nếu $7 \mid x$, thì $x^3 \equiv 0 \pmod 7$. Nếu $3 \mid x$, thì $27 \mid x^3$, nên $x^3 \equiv 0 \pmod 9$.
+:::
+
+::: lean prop:oly-cubes-mod-9
 :::
 
 @fig:oly-cubes-mod-9 cho thấy hai ánh xạ $x \mapsto x^3$.

@@ -19,6 +19,9 @@ The **natural numbers** are the numbers $0, 1, 2, 3, \dots$, and $\mathbb{N}$ is
 4. If a set $S \subseteq \mathbb{N}$ contains 0 and contains $n + 1$ whenever it contains $n$, then $S = \mathbb{N}$.
 :::
 
+::: lean def:natural-numbers
+:::
+
 In this book, and in every volume of the series, the natural numbers start at 0. Many books start them at 1. Lean and its library Mathlib start them at 0, as we do. When a statement needs the positive numbers, we write $n \geq 1$.
 
 Property 4 says that $\mathbb{N}$ has no extra elements. Start at 0 and take successors: you get 0, then 1, then 2, and so on, and each natural number turns up at some step. A set that contains 0 and is closed under the step "add 1" must contain each number that turns up, and that is all of $\mathbb{N}$. Here is a set where property 4 fails. Let $T$ be the set of the numbers $0, 1, 2, \dots$ together with the halves $\tfrac12, \tfrac32, \tfrac52, \dots$, with the successor $x + 1$ as before. Then $T$ has properties 1 to 3, with $T$ in place of $\mathbb{N}$. But its subset $\{0, 1, 2, \dots\}$ contains 0 and is closed under adding 1, and it is not all of $T$. The halves are extra elements that no chain of steps from 0 reaches, and property 4 is the rule that excludes them.
@@ -69,6 +72,9 @@ Let $m \in \mathbb{N}$, and let $P(n)$ be a statement about a natural number $n$
 
 ::: proof
 Let $Q(j)$ be the statement $P(m + j)$, for $j \in \mathbb{N}$. Then $Q(0)$ is $P(m)$, which is true. If $Q(j)$ is true, then $P(m + j)$ is true with $m + j \geq m$, so $P(m + j + 1)$ is true by the hypothesis, and this is $Q(j + 1)$. By @thm:induction, $Q(j)$ is true for each $j \in \mathbb{N}$. Each $n \geq m$ has the form $n = m + j$ with $j \in \mathbb{N}$, so $P(n)$ is true.
+:::
+
+::: lean cor:ind-start-at-m
 :::
 
 ::: example ex:ind-start-at-three (An inequality from 3 on)

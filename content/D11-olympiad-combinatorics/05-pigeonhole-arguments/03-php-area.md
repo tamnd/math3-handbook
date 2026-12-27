@@ -32,6 +32,9 @@ Let $R$ be a bounded region of the plane with area more than 1. Then $R$ holds t
 The unit cells cut $R$ into finitely many pieces, since $R$ is bounded. For each lattice point $u$, let $R_u$ be the part of $R$ in the cell with lower left corner $u$, and move it by $-u$. The moved piece $R_u - u$ lies in the unit cell $[0, 1) \times [0, 1)$, and it has the same area as $R_u$. The areas of the pieces add up to the area of $R$, which is more than 1, the area of the cell. So two moved pieces overlap: there are lattice points $u \ne v$ and a point $z$ with $z \in R_u - u$ and $z \in R_v - v$. Then $x = z + u$ lies in $R_u$ and $y = z + v$ lies in $R_v$, both in $R$. They are different, since $u \ne v$, and $x - y = u - v$ is a lattice point.
 :::
 
+::: lean thm:php-blichfeldt
+:::
+
 @fig:php-blichfeldt draws the proof. The ellipse has area about $1.81$, and the grid cuts it into six pieces. Moved into one cell, the pieces cover parts of the cell several times.
 
 ::: figure fig:php-blichfeldt {fig=d11-php-blichfeldt}

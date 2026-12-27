@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/F6-category-theory/00-front/01-f6-how-to-use.md
-source_hash: "1ea60ca6"
+source_hash: "f30c0708"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Mỗi chương có cùng các phần.
 8. Một bản tóm tắt.
 9. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo và các cuốn sách kinh điển. Mỗi bài tập có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Các Chương 1 đến 12 không có khung nào chứa mã Lean. Nhiều định lý của các chương đó cũng được chứng minh trong thư viện Lean Mathlib. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh, và mỗi chương có một bài tập bằng Lean. Cuốn F1, Chương 12 dạy cách đọc Lean, và Chương 13 của cuốn sách này dạy cách Mathlib viết phạm trù, hàm tử, giới hạn và phép liên hợp. Một vài định lý của cuốn sách được phát biểu mà không chứng minh, và mỗi lần như vậy chương đều nói rõ. Đó là định lý nhất quán của Mac Lane, định lý nhúng Freyd-Mitchell, và định lý của Gaifman và Hales về các đại số Boole đầy đủ tự do.
+Sau nhiều phát biểu của cuốn sách này có một khung mang tên “Trong Lean”. Khung này cho biết tên của phát biểu trong Lean và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua nó. Nhiều định lý của các Chương 1 đến 12 cũng được chứng minh trong thư viện Lean Mathlib. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh, và mỗi chương có một bài tập bằng Lean. Cuốn F1, Chương 12 dạy cách đọc Lean, và Chương 13 của cuốn sách này dạy cách Mathlib viết phạm trù, hàm tử, giới hạn và phép liên hợp. Một vài định lý của cuốn sách được phát biểu mà không chứng minh, và mỗi lần như vậy chương đều nói rõ. Đó là định lý nhất quán của Mac Lane, định lý nhúng Freyd-Mitchell, và định lý của Gaifman và Hales về các đại số Boole đầy đủ tự do.
 
 ## Cách đọc
 

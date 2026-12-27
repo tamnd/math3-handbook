@@ -1,7 +1,7 @@
 ---
 title: Tập lũy thừa và tích
 source: content/F1-proofs/04-sets/06-power-sets-and-products.md
-source_hash: 85fb5593
+source_hash: "d2ccb1de"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Mục này tạo ra hai tập hợp mới từ các tập hợp cho trước. T�
 ::: definition def:power-set (Tập lũy thừa)
 **Tập lũy thừa** của một tập hợp $A$ là tập hợp mọi tập con của $A$:
 $$ \mathcal{P}(A) = \{S \mid S \subseteq A\} . $$
+:::
+
+::: lean def:power-set
 :::
 
 Vậy $S \in \mathcal{P}(A)$ có cùng nghĩa với $S \subseteq A$. Các phần tử của $\mathcal{P}(A)$ là các tập hợp. Tập rỗng và $A$ luôn là hai trong số chúng, theo @prop:sets-subset-basics.
@@ -50,6 +53,9 @@ Một **cặp có thứ tự** $(a, b)$ gồm một thành phần thứ nhất $
 $$ (a, b) = (c, d) \quad\text{khi và chỉ khi}\quad a = c \text{ và } b = d . $$
 :::
 
+::: lean def:sets-ordered-pair
+:::
+
 Vậy $(1, 2) \neq (2, 1)$, trong khi $\{1, 2\} = \{2, 1\}$. Ngoài ra, $(1, 1)$ là một cặp có hai thành phần bằng nhau, trong khi $\{1, 1\} = \{1\}$ chỉ có một phần tử. Tương tự, một bộ ba có thứ tự $(a, b, c)$ có ba thành phần, và một danh sách $(a_1, \dots, a_n)$ có độ dài $n$ có $n$ thành phần theo thứ tự.
 
 ::: remark rem:sets-kuratowski
@@ -61,6 +67,9 @@ Có thể dựng một cặp từ các tập hợp. Năm 1921, Kazimierz Kuratow
 ::: definition def:cartesian-product (Tích Descartes)
 **Tích Descartes** của hai tập hợp $A$ và $B$ là tập hợp mọi cặp có thứ tự có thành phần thứ nhất thuộc $A$ và thành phần thứ hai thuộc $B$:
 $$ A \times B = \{(a, b) \mid a \in A \text{ và } b \in B\} . $$
+:::
+
+::: lean def:cartesian-product
 :::
 
 Tên gọi này để tôn vinh René Descartes, người đã mô tả mỗi điểm của mặt phẳng bằng một cặp số. Mặt phẳng của hình học phổ thông là $\mathbb{R} \times \mathbb{R}$, mà ta viết là $\mathbb{R}^2$. Tương tự, $A \times A$ là $A^2$, và $A_1 \times \dots \times A_n$ là tập hợp các danh sách $(a_1, \dots, a_n)$ với $a_i \in A_i$ với mỗi $i$.
@@ -81,6 +90,9 @@ Nếu $A$ có $m$ phần tử và $B$ có $n$ phần tử, thì $A \times B$ có
 
 ::: proof
 Với mỗi $b \in B$, các cặp có thành phần thứ hai là $b$ là các cặp $(a, b)$ với $a \in A$. Có $m$ cặp như vậy, mỗi cặp ứng với một $a$, và chúng đôi một khác nhau, vì các thành phần thứ nhất của chúng khác nhau. Với hai phần tử khác nhau $b$ và $b'$ của $B$, hàng của $b$ và hàng của $b'$ không có cặp chung nào, vì các thành phần thứ hai của chúng khác nhau. Mỗi cặp của $A \times B$ nằm trong hàng của thành phần thứ hai của nó. Vậy $A \times B$ là hợp của $n$ hàng rời nhau, mỗi hàng có $m$ cặp, và nó có $mn$ phần tử.
+:::
+
+::: lean prop:sets-product-size
 :::
 
 Nếu $A$ hoặc $B$ là rỗng, thì không có cặp nào cả: $A \times \varnothing = \varnothing \times B = \varnothing$. Điều này khớp với phép đếm $m \cdot 0 = 0$.

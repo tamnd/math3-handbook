@@ -39,6 +39,9 @@ Each common divisor of $a$ and $b$ divides $\gcd(a, b)$.
 If $a = b = 0$, then $\gcd(a, b) = 0$, and each integer divides 0. Otherwise write $\gcd(a, b) = ax + by$. A common divisor of $a$ and $b$ divides $ax + by$, by @prop:divides-rules, part 3.
 :::
 
+::: lean cor:div-divides-gcd
+:::
+
 ## The extended algorithm
 
 To find $x$ and $y$, run Euclid's algorithm and keep track of each remainder as an integer combination of $a$ and $b$. The first two numbers are $a = a \cdot 1 + b \cdot 0$ and $b = a \cdot 0 + b \cdot 1$. Each new remainder is $r_{k+1} = r_{k-1} - q r_k$, so its coefficients are the coefficients of $r_{k-1}$ minus $q$ times those of $r_k$. This is the **extended Euclidean algorithm**. Here it is for $a = 252$ and $b = 198$, whose gcd we found in @sec:gcd:
@@ -61,6 +64,9 @@ The quotient in a row is the quotient of the remainder in the row before on divi
 4. | set $q$ to the quotient of $r_0$ on division by $r_1$
 5. | set $(r_0, x_0, y_0, r_1, x_1, y_1) = (r_1, x_1, y_1, r_0 - q r_1, x_0 - q x_1, y_0 - q y_1)$
 6. return $(r_0, x_0, y_0)$
+:::
+
+::: lean alg:extended-euclid
 :::
 
 The numbers $r_0$ and $r_1$ change as in @alg:euclid, so the algorithm stops, and $r_0 = \gcd(a, b)$ at the end. The loop invariant is $r_0 = a x_0 + b y_0$ and $r_1 = a x_1 + b y_1$. It holds at the start, and one round keeps it, since
@@ -92,6 +98,9 @@ Let $a$ and $b$ be integers, not both 0, and let $c$ be an integer. The equation
 Let $g = \gcd(a, b)$. If $ax + by = c$, then $g$ divides $c$, since it divides $a$ and $b$. Conversely, let $c = gk$. By @thm:bezout, $g = ax_0 + by_0$. Then $c = a(kx_0) + b(ky_0)$.
 :::
 
+::: lean prop:div-linear-solvable
+:::
+
 @fig:bezout-line shows the solutions as points. The equation $ax + by = c$ is a line in the plane, and an integer solution is a point of the line with integer coordinates. The line $3x + 5y = 1$ passes through such points, one step $(5, -3)$ apart. The line $4x + 6y = 1$ passes through none of them, since $\gcd(4, 6) = 2$ does not divide 1.
 
 ::: figure fig:bezout-line {fig=f1-bezout-line width=1.0}
@@ -102,6 +111,9 @@ Integer points on lines. (a) The line $3x + 5y = 1$ passes through the integer p
 
 ::: definition def:coprime (Coprime integers)
 Two integers $a$ and $b$ are **coprime**, or relatively prime, if $\gcd(a, b) = 1$.
+:::
+
+::: lean def:coprime
 :::
 
 So 15 and 28 are coprime, while 12 and 18 are not. Two consecutive integers are coprime (@ex:div-consecutive), and consecutive Fibonacci numbers are too (@exr:div-fibonacci-coprime). By @thm:bezout and @prop:div-linear-solvable, $a$ and $b$ are coprime if and only if $ax + by = 1$ has an integer solution. @fig:visible-points gives a picture: a point $(x, y)$ with positive integer coordinates has $\gcd(x, y) = 1$ exactly when no other integer point lies on the segment from the origin to it.
@@ -120,6 +132,9 @@ Let $a$, $b$ and $c$ be integers with $a \mid bc$ and $\gcd(a, b) = 1$. Then $a 
 By @thm:bezout there are $x$ and $y$ with $ax + by = 1$. Multiply by $c$: $c = acx + bcy$. Now $a$ divides $acx$, and $a$ divides $bcy$ because $a \mid bc$. So $a$ divides their sum, $c$.
 :::
 
+::: lean lem:div-coprime-divides
+:::
+
 This completes @ex:div-combination. We had $7 \mid 2(5n + 4)$, and $\gcd(7, 2) = 1$, so $7 \mid 5n + 4$. The hypothesis $\gcd(a, b) = 1$ is needed: $6 \mid 4 \cdot 3$, but $6 \nmid 3$.
 
 ::: corollary cor:div-coprime-product (Coprime divisors)
@@ -130,12 +145,18 @@ If $a \mid c$, $b \mid c$ and $\gcd(a, b) = 1$, then $ab \mid c$.
 Write $c = ak$. Then $b \mid ak$ and $\gcd(b, a) = 1$, so $b \mid k$ by @lem:div-coprime-divides. Write $k = bl$. Then $c = abl$.
 :::
 
+::: lean cor:div-coprime-product
+:::
+
 For example, an integer that is divisible by 3 and by 4 is divisible by 12. The corollary fails without the hypothesis: 12 is divisible by 4 and by 6, but not by 24.
 
 ## The least common multiple
 
 ::: definition def:lcm (Least common multiple)
 Let $a$ and $b$ be integers. An integer $m$ with $a \mid m$ and $b \mid m$ is a **common multiple** of $a$ and $b$. If $a$ and $b$ are both nonzero, the **least common multiple** $\operatorname{lcm}(a, b)$ is the least positive common multiple. We also set $\operatorname{lcm}(a, 0) = \operatorname{lcm}(0, b) = 0$.
+:::
+
+::: lean def:lcm
 :::
 
 The positive common multiples of $a$ and $b$ include $\lvert ab \rvert$, so by well-ordering there is a least one. For example, the multiples of 4 are $4, 8, 12, 16, 20, 24, \dots$ and those of 6 are $6, 12, 18, 24, \dots$, so $\operatorname{lcm}(4, 6) = 12$. The least common multiple is the common denominator that you use to add fractions: $\frac14 + \frac16 = \frac{3}{12} + \frac{2}{12} = \frac{5}{12}$.
@@ -148,6 +169,9 @@ Each common multiple of $a$ and $b$ is a multiple of $\operatorname{lcm}(a, b)$.
 If $a$ or $b$ is 0, the only common multiple is 0, which is a multiple of 0. Otherwise let $l = \operatorname{lcm}(a, b)$, let $m$ be a common multiple, and divide: $m = ql + r$ with $0 \leq r < l$. Then $r = m - ql$ is a common multiple, since $a$ and $b$ divide both $m$ and $l$. If $r \geq 1$, it is a positive common multiple less than $l$, which is not possible. So $r = 0$, and $l \mid m$.
 :::
 
+::: lean prop:div-lcm-divides
+:::
+
 The gcd and the lcm are linked by one formula.
 
 ::: proposition prop:gcd-times-lcm (The product of the gcd and the lcm)
@@ -158,6 +182,9 @@ For positive integers $a$ and $b$, $\gcd(a, b) \cdot \operatorname{lcm}(a, b) = 
 Let $d = \gcd(a, b)$, and write $a = da'$ and $b = db'$. From $d = ax + by$ we get $d = d(a'x + b'y)$, so $a'x + b'y = 1$, and $a'$ and $b'$ are coprime. Let $L = da'b'$. Then $L = ab' = a'b$ is a common multiple of $a$ and $b$.
 
 Let $m$ be a positive common multiple, $m = ak = da'k$. Since $b = db'$ divides $m = da'k$, cancelling $d$ gives $b' \mid a'k$. As $\gcd(b', a') = 1$, @lem:div-coprime-divides gives $b' \mid k$, say $k = b't$ with $t \geq 1$. Then $m = da'b't = Lt \geq L$. So $L$ is the least positive common multiple: $L = \operatorname{lcm}(a, b)$. Finally $d \cdot L = da' \cdot db' = ab$.
+:::
+
+::: lean prop:gcd-times-lcm
 :::
 
 For $a = 252$ and $b = 198$ this gives $\operatorname{lcm}(252, 198) = 252 \cdot 198 / 18 = 14 \cdot 198 = 2772$. To compute an lcm, compute the gcd with Euclid's algorithm and divide; this needs no list of multiples.

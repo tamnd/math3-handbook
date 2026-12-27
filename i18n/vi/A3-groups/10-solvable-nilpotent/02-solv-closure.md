@@ -1,7 +1,7 @@
 ---
 title: Nhóm con, nhóm thương và mở rộng
 source: content/A3-groups/10-solvable-nilpotent/02-solv-closure.md
-source_hash: "b69b28e7"
+source_hash: "f0e84f79"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Ta dùng @prop:solv-derived-criterion trong mỗi phần.
 3. Cho $(G/N)^{(m)}$ tầm thường và $N^{(k)} = \{e\}$. Như trong phần 2, $\pi(G^{(m)}) = (G/N)^{(m)}$ là tầm thường, nên $G^{(m)} \subseteq N$. Như trong phần 1, $G^{(m+k)} = (G^{(m)})^{(k)} \subseteq N^{(k)} = \{e\}$.
 :::
 
+::: lean thm:solv-closure
+:::
+
 Phần 3 nói rằng lớp các nhóm giải được đóng với phép mở rộng: nếu một nhóm được xây từ một nhóm con chuẩn tắc giải được và một nhóm thương giải được, thì nó giải được. Chứng minh cũng chặn độ dài dẫn xuất của $G$ bởi tổng các độ dài dẫn xuất của $N$ và $G/N$.
 
 ::: corollary cor:solv-product (Các tích)
@@ -34,6 +37,9 @@ Cho $H$ và $K$ là các nhóm. Tích trực tiếp $H \times K$ giải được
 
 ::: proof
 Nhóm con $H \times \{e\}$ chuẩn tắc trong $H \times K$, nó đẳng cấu với $H$, và nhóm thương đẳng cấu với $K$. Nếu $H$ và $K$ giải được, thì $H \times K$ cũng vậy theo phần 3 của @thm:solv-closure. Nếu $H \times K$ giải được, thì các nhóm con $H \times \{e\}$ và $\{e\} \times K$ của nó giải được theo phần 1. Trong $N \rtimes_\varphi H$ các cặp $(n, e)$ tạo thành một nhóm con chuẩn tắc đẳng cấu với $N$, nhóm thương theo nó đẳng cấu với $H$, và phần 3 lại áp dụng được.
+:::
+
+::: lean cor:solv-product
 :::
 
 Vậy $S_4 \times D_5$ giải được, còn $S_5 \times \mathbb{Z}/2$ thì không, vì nó có nhóm con $S_5 \times \{0\}$. Một nhóm chứa $A_5$ không bao giờ giải được, vì $A_5$ không giải được.

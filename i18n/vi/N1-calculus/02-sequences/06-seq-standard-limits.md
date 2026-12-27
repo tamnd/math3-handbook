@@ -1,7 +1,7 @@
 ---
 title: Các giới hạn cơ bản
 source: content/N1-calculus/02-sequences/06-seq-standard-limits.md
-source_hash: "66acd7e0"
+source_hash: "f2962ae6"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ $$ c = (1 + h_n)^n \ge 1 + n h_n , \qquad \text{nên} \qquad 0 < h_n \le \frac{c
 Theo định lý kẹp, $h_n \to 0$, do đó $\sqrt[n]{c} = 1 + h_n \to 1$. Nếu $0 < c < 1$, thì $1/c > 1$ và $\sqrt[n]{c} = 1/\sqrt[n]{1/c} \to 1/1 = 1$ theo phần 4 của @thm:limit-algebra.
 :::
 
+::: lean prop:seq-root-of-constant
+:::
+
 Với $c = 1000$, cận nói rằng $\sqrt[n]{1000} \le 1 + 999/n$, một cận yếu; thực tế $\sqrt[10]{1000} \approx 1.995$ và $\sqrt[100]{1000} \approx 1.072$.
 
 ::: proposition prop:seq-nth-root-n (Căn bậc $n$ của $n$)
@@ -63,6 +66,9 @@ $\sqrt[n]{n} \to 1$.
 Với $n \ge 2$ ta có $\sqrt[n]{n} > 1$, nên $\sqrt[n]{n} = 1 + h_n$ với $h_n > 0$. Bất đẳng thức Bernoulli chỉ cho $h_n \le (n - 1)/n$, và cận này không dần tới 0. Ta dùng thêm một số hạng của định lý nhị thức. Mọi số hạng của khai triển đều dương, nên
 $$ n = (1 + h_n)^n \ge 1 + n h_n + \binom{n}{2} h_n^2 > \frac{n (n - 1)}{2} h_n^2 . $$
 Chia cho $n(n - 1)/2$: $h_n^2 < 2/(n - 1)$, nên $0 < h_n < \sqrt{2/(n - 1)}$. Vế phải dần tới 0, giống như $1/\sqrt{n}$, nên $h_n \to 0$ theo định lý kẹp.
+:::
+
+::: lean prop:seq-nth-root-n
 :::
 
 Dãy trong @fig:seq-nth-root-n giảm chậm: $\sqrt[50]{50} \approx 1.081$ và $\sqrt[1000]{1000} \approx 1.0069$. @exr:seq-nth-root-amgm cho một chứng minh thứ hai, bằng bất đẳng thức giữa trung bình cộng và trung bình nhân.
@@ -85,6 +91,9 @@ $$ r^n = (1 + h)^n \ge \binom{n}{k + 1} h^{k+1} = \frac{n (n - 1) \cdots (n - k)
 Với $n \ge 2k$, mỗi thừa số trong $k + 1$ thừa số $n - j$ với $j \le k$ đều ít nhất bằng $n/2$, nên $r^n \ge (n/2)^{k+1} h^{k+1} / (k + 1)!$. Khi đó
 $$ 0 < \frac{n^k}{r^n} \le \frac{2^{k+1} (k + 1)!}{h^{k+1}} \cdot \frac{1}{n} , $$
 tức là một hằng số nhân với $1/n$. Định lý kẹp cho $n^k / r^n \to 0$.
+:::
+
+::: lean prop:seq-power-over-exp
 :::
 
 Các số hạng đầu có thể gây nhầm lẫn. Với $n^2 / 2^n$, các số hạng là $0.5, 1, 1.125, 1, 0.78, \dots$; tại $n = 10$ số hạng xấp xỉ $0.098$ và tại $n = 20$ xấp xỉ $0.00038$. Với $n^{10}/1.1^n$, các số hạng tăng trong một thời gian dài: số hạng lớn nhất ở gần $n = 105$, xấp xỉ $7.3 \times 10^{15}$, trước khi hàm mũ thắng.

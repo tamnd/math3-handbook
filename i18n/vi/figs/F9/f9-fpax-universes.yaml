@@ -1,0 +1,9 @@
+# The labels of figs/F9/f9-fpax-universes.py in Vietnamese.
+'ZFSet.\{0\}': 'ZFSet.\{0\}'
+'ZFSet.\{1\}': 'ZFSet.\{1\}'
+'index types in Type 0': 'kiểu chỉ số trong Type 0'
+'index types in Type 1': 'kiểu chỉ số trong Type 1'
+'univ.\{0,1\}': 'univ.\{0,1\}'
+'inaccessible': 'không đạt tới được'
+alt:
+  f9-fpax-universes: "Một tam giác lớn đứng trên một đỉnh, và bên trong nó là một tam giác nhỏ hơn có cùng đỉnh đó. Tam giác nhỏ được tô bóng và có chữ ZFSet.{0} ở đầu bên phải của cạnh trên, tức là các cây với kiểu chỉ số trong Type 0. Tam giác lớn có chữ ZFSet.{1} ở đầu bên phải của cạnh trên, tức là các cây với kiểu chỉ số trong Type 1. Một đường nét đứt trong tam giác nhỏ đánh dấu độ cao omega. Ở bên trái, độ cao của tam giác nhỏ được đánh dấu bằng univ.{0,1}, một bản số không đạt tới được của tam giác lớn."

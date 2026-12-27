@@ -21,6 +21,9 @@ Let $D \subseteq \mathbb{R}^2$. A function $f : D \to \mathbb{R}$ satisfies a **
 $$ |f(x, y) - f(x, z)| \le L\, |y - z| \quad\text{for all } (x, y), (x, z) \in D . $$
 :::
 
+::: lean def:lipschitz
+:::
+
 If for each fixed $x$ the function $y \mapsto f(x, y)$ is differentiable with a derivative of size at most $L$, the condition holds by @prop:mvt-lipschitz. So $f(x, y) = y - x$ satisfies it with $L = 1$ on $\mathbb{R}^2$, and $f(x, y) = y^2$ with $L = 2b$ on the strip $|y| \le b$, since $|y^2 - z^2| = |y + z|\,|y - z|$. The function $3y^{2/3}$ satisfies it on no rectangle that contains a point with $y = 0$.
 
 We call $f : D \to \mathbb{R}$ continuous if $f(x_n, y_n) \to f(x, y)$ whenever $(x, y) \in D$, all $(x_n, y_n) \in D$, $x_n \to x$ and $y_n \to y$. Then for a continuous function $y$ on an interval, with its graph in $D$, the function $t \mapsto f(t, y(t))$ is continuous, by @thm:sequential-criterion.
@@ -77,6 +80,9 @@ and the last integral is $M L^{n+1} (x - x_0)^{n+2}/(n + 2)!$.
 *Step 5: there is no other solution.* Let $z$ be a solution on $J$; by @def:ode-first-order its graph lies in $R$. Let $u = |y - z|$. By @eq:ode-integral-equation for $y$ and $z$ and the Lipschitz condition, $u(x) \le L \int_{x_0}^x u(t)\,dt$ for $x \ge x_0$ in $J$. Grönwall's inequality below, with $C = 0$, gives $u = 0$ there. The case $x < x_0$ follows in the same way after the change of variable $x \mapsto 2x_0 - x$.
 :::
 
+::: lean thm:picard-lindelof
+:::
+
 ::: theorem thm:gronwall (Grönwall's inequality)
 Let $u$ be continuous and $u \ge 0$ on $[x_0, x_1]$, and let $C, L \ge 0$ with
 $$ u(x) \le C + L \int_{x_0}^x u(t)\,dt \quad\text{for all } x \in [x_0, x_1] . $$
@@ -87,6 +93,9 @@ Then $u(x) \le Ce^{L(x - x_0)}$ for all $x \in [x_0, x_1]$.
 Let $U(x) = C + L \int_{x_0}^x u(t)\,dt$. By @thm:ftc-first, $U' = Lu \le LU$. So
 $$ \big( e^{-L(x - x_0)} U(x) \big)' = e^{-L(x - x_0)} \big( U'(x) - L U(x) \big) \le 0 , $$
 and the function $e^{-L(x - x_0)} U(x)$ is decreasing by @prop:derivative-sign-monotone. At $x_0$ its value is $C$. So $u(x) \le U(x) \le Ce^{L(x - x_0)}$.
+:::
+
+::: lean thm:gronwall
 :::
 
 With $C > 0$ the same argument shows that solutions depend continuously on the initial value: two solutions with $y(x_0) = y_0$ and $z(x_0) = z_0$ satisfy $|y(x) - z(x)| \le |y_0 - z_0|\, e^{L|x - x_0|}$ (@exr:ode-continuous-dependence). The factor $e^{L|x - x_0|}$ is the growth that @fig:ode-direction-field showed.

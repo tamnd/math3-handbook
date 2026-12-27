@@ -15,6 +15,9 @@ Let $\mathbf{u} = (u_1, \dots, u_n)$ and $\mathbf{v} = (v_1, \dots, v_n)$ be vec
 $$ \mathbf{u} \cdot \mathbf{v} = u_1 v_1 + u_2 v_2 + \dots + u_n v_n . $$
 :::
 
+::: lean def:dot-product
+:::
+
 For $\mathbf{u} = (2, 1)$ and $\mathbf{v} = (1, 3)$ we get $\mathbf{u} \cdot \mathbf{v} = 2 + 3 = 5$. For $(1, 2, 2)$ and $(2, 1, 2)$ we get $2 + 2 + 4 = 8$. The dot product of two vectors is a number, not a vector.
 
 ::: proposition prop:dot-product-rules (Rules of the dot product)
@@ -29,6 +32,9 @@ Let $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$ be vectors in $\mathbb{R}^n$ and le
 Rule 1 holds because $u_i v_i = v_i u_i$ for each $i$. For rule 2, $(\mathbf{u} + \mathbf{v}) \cdot \mathbf{w} = \sum_i (u_i + v_i) w_i = \sum_i u_i w_i + \sum_i v_i w_i$, and $(c\mathbf{u}) \cdot \mathbf{v} = \sum_i c u_i v_i = c \sum_i u_i v_i$. For rule 3, $\mathbf{v} \cdot \mathbf{v} = v_1^2 + \dots + v_n^2$ is a sum of squares, so it is at least 0. A sum of numbers that are all at least 0 is 0 only when each of them is 0, and $v_i^2 = 0$ only when $v_i = 0$. So $\mathbf{v} \cdot \mathbf{v} = 0$ exactly when each entry of $\mathbf{v}$ is 0.
 :::
 
+::: lean prop:dot-product-rules
+:::
+
 By rules 1 and 2 the dot product is linear in each of its two places. In particular, for any vectors $\mathbf{u}$ and $\mathbf{v}$,
 $$ (\mathbf{u} + \mathbf{v}) \cdot (\mathbf{u} + \mathbf{v}) = \mathbf{u} \cdot \mathbf{u} + 2\, \mathbf{u} \cdot \mathbf{v} + \mathbf{v} \cdot \mathbf{v} , $$ {#eq:expand-square}
 the same pattern as $(a + b)^2 = a^2 + 2ab + b^2$ for numbers.
@@ -37,6 +43,9 @@ the same pattern as $(a + b)^2 = a^2 + 2ab + b^2$ for numbers.
 
 ::: definition def:length (Length)
 The **length** of a vector $\mathbf{v}$ in $\mathbb{R}^n$ is the number $\lVert \mathbf{v} \rVert = \sqrt{\mathbf{v} \cdot \mathbf{v}} = \sqrt{v_1^2 + \dots + v_n^2}$. A vector of length 1 is a **unit vector**.
+:::
+
+::: lean def:length
 :::
 
 The square root exists because $\mathbf{v} \cdot \mathbf{v} \geq 0$. In $\mathbb{R}^2$ and $\mathbb{R}^3$ the length is the length of the arrow, by the computation at the start of this section. In $\mathbb{R}^n$ there is no arrow to measure, and the definition is the meaning of the word.
@@ -49,12 +58,18 @@ Let $\mathbf{v}$ be a vector in $\mathbb{R}^n$ and let $c$ be a real number. The
 By @prop:dot-product-rules, $(c\mathbf{v}) \cdot (c\mathbf{v}) = c^2 (\mathbf{v} \cdot \mathbf{v})$. Take square roots: $\sqrt{c^2} = |c|$, so $\lVert c\mathbf{v} \rVert = |c| \, \lVert \mathbf{v} \rVert$. The second claim is rule 3 of @prop:dot-product-rules, since $\sqrt{x} = 0$ exactly when $x = 0$.
 :::
 
+::: lean prop:length-rules
+:::
+
 If $\mathbf{v} \neq \mathbf{0}$, then $\mathbf{v} / \lVert \mathbf{v} \rVert$ is a unit vector in the direction of $\mathbf{v}$, by the first rule with $c = 1 / \lVert \mathbf{v} \rVert$. For $\mathbf{v} = (3, 4)$ this is $(\tfrac35, \tfrac45)$. The standard unit vectors $\mathbf{e}_i$ of @sec:linear-combinations are unit vectors.
 
 ## Orthogonal vectors and the shadow
 
 ::: definition def:orthogonal (Orthogonal vectors)
 Two vectors $\mathbf{u}$ and $\mathbf{v}$ in $\mathbb{R}^n$ are **orthogonal** when $\mathbf{u} \cdot \mathbf{v} = 0$.
+:::
+
+::: lean def:orthogonal
 :::
 
 The word means "at right angles", and the next statement shows why the definition fits that picture: for orthogonal vectors the theorem of Pythagoras holds.
@@ -65,6 +80,9 @@ Let $\mathbf{u}$ and $\mathbf{v}$ be orthogonal vectors in $\mathbb{R}^n$. Then 
 
 ::: proof
 By @eq:expand-square, $\lVert \mathbf{u} + \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 + 2\, \mathbf{u} \cdot \mathbf{v} + \lVert \mathbf{v} \rVert^2$, and the middle term is 0.
+:::
+
+::: lean prop:pythagoras
 :::
 
 The zero vector is orthogonal to each vector. The vectors $(2, 1)$ and $(-1, 2)$ are orthogonal, since $-2 + 2 = 0$; so are $(1, 1, 0)$ and $(1, -1, 5)$.
@@ -123,6 +141,9 @@ Let $\mathbf{u}$ and $\mathbf{v}$ be vectors in $\mathbb{R}^n$, both different f
 $$ \cos\theta = \frac{\mathbf{u} \cdot \mathbf{v}}{\lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert} . $$
 :::
 
+::: lean def:angle
+:::
+
 The definition needs @thm:cauchy-schwarz: the quotient lies between $-1$ and $1$, so there is exactly one such $\theta$. The angle is $\pi/2$ exactly when $\mathbf{u} \cdot \mathbf{v} = 0$, so for vectors different from $\mathbf{0}$, orthogonal means "at the angle $\pi/2$". The angle is 0 when $\mathbf{v}$ is a positive multiple of $\mathbf{u}$, and $\pi$ when it is a negative multiple.
 
 ::: example ex:angles (Two angles)
@@ -147,6 +168,9 @@ $$ \lVert \mathbf{u} + \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 + 2\, \m
 Both $\lVert \mathbf{u} + \mathbf{v} \rVert$ and $\lVert \mathbf{u} \rVert + \lVert \mathbf{v} \rVert$ are at least 0, so we can take square roots and keep the inequality.
 :::
 
+::: lean thm:triangle-inequality
+:::
+
 The same expansion gives one more identity, which compares the two diagonals of a parallelogram with its sides, as in @fig:parallelogram-law.
 
 ::: proposition prop:parallelogram-law (Parallelogram law)
@@ -156,6 +180,9 @@ $$ \lVert \mathbf{u} + \mathbf{v} \rVert^2 + \lVert \mathbf{u} - \mathbf{v} \rVe
 
 ::: proof
 Add the expansion @eq:expand-square of $\lVert \mathbf{u} + \mathbf{v} \rVert^2$ and the expansion of $\lVert \mathbf{u} - \mathbf{v} \rVert^2$ above. The terms $2\, \mathbf{u} \cdot \mathbf{v}$ and $-2\, \mathbf{u} \cdot \mathbf{v}$ cancel.
+:::
+
+::: lean prop:parallelogram-law
 :::
 
 ::: figure fig:parallelogram-law {fig=a1-parallelogram-law width=0.65}

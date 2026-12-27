@@ -56,7 +56,7 @@ BiCG needs $A^{\mathsf T}$, which may be unavailable. Its residual is $\varphi_k
 6. | $\beta \leftarrow (\hat{r}^{\mathsf T} r_{k + 1} / \hat{r}^{\mathsf T} r_k)(\alpha / \omega)$, $\ p_{k + 1} \leftarrow r_{k + 1} + \beta (p_k - \omega v)$
 :::
 
-@fig:gmr-bicg compares the four methods on one problem. To reduce the residual by $10^{-6}$, GMRES needs 46 products, BiCGSTAB 76, QMR 104 and BiCG 106. The BiCG residual rises above $300 \lVert b \rVert$ before it falls, and QMR follows the same trend smoothly. GMRES uses the fewest products, but its storage and work grow with $k$.
+@fig:gmr-bicg compares the four methods on one problem. To reduce the residual by $10^{-6}$, GMRES needs 46 products and BiCGSTAB 76. QMR and BiCG need between 100 and 110 each; the exact count depends on the rounding of the machine. The BiCG residual rises above $300 \lVert b \rVert$ before it falls, and QMR follows the same trend with far smaller jumps. GMRES uses the fewest products, but its storage and work grow with $k$.
 
 ::: figure fig:gmr-bicg {fig=c3-gmr-bicg width=0.85}
 BiCG, QMR, BiCGSTAB and full GMRES on the convection-diffusion matrix of the $20 \times 20$ grid with $w = 20$, against the number of products with $A$ or $A^{\mathsf T}$. For QMR the curve is the true residual.

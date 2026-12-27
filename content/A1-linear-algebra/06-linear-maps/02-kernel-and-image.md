@@ -14,6 +14,9 @@ Let $T \colon V \to W$ be a linear map. The **image** of $T$ is the set of the v
 $$ \operatorname{im} T = \{\, T\mathbf{v} \mid \mathbf{v} \in V \,\} . $$
 :::
 
+::: lean def:image
+:::
+
 The kernel lies in the domain $V$, and the image lies in the target $W$. For the map of a matrix $A$, the kernel is the null space and the image is the column space: $\ker A = N(A)$ and $\operatorname{im} A = C(A)$. Some books call the image the range of $T$, and some call the kernel the null space of $T$.
 
 ::: proposition prop:kernel-image-subspaces (Kernel and image are subspaces)
@@ -22,6 +25,9 @@ Let $T \colon V \to W$ be linear. Then $\ker T$ is a subspace of $V$, and $\oper
 
 ::: proof
 We use @thm:subspace-test. By @prop:linear-map-rules, $T\mathbf{0} = \mathbf{0}$, so $\mathbf{0}$ lies in both sets. If $T\mathbf{u} = \mathbf{0}$ and $T\mathbf{v} = \mathbf{0}$, then $T(\mathbf{u} + \mathbf{v}) = \mathbf{0} + \mathbf{0} = \mathbf{0}$ and $T(c\mathbf{u}) = c\mathbf{0} = \mathbf{0}$, so the kernel is closed under sums and multiples. For the image, the sum of $T\mathbf{u}$ and $T\mathbf{v}$ is $T(\mathbf{u} + \mathbf{v})$, and $c\,T\mathbf{u} = T(c\mathbf{u})$, so sums and multiples of values are values.
+:::
+
+::: lean prop:kernel-image-subspaces
 :::
 
 @fig:kernel-image shows both subspaces for a map of $\mathbb{R}^3$ to itself. The map flattens space onto a plane, and a whole line of vectors goes to the origin.
@@ -49,6 +55,9 @@ A linear map $T$ is injective exactly when $\ker T = \{\mathbf{0}\}$.
 Suppose that $T$ is injective, and let $T\mathbf{v} = \mathbf{0}$. Since also $T\mathbf{0} = \mathbf{0}$, injectivity gives $\mathbf{v} = \mathbf{0}$. So the kernel is $\{\mathbf{0}\}$. Conversely, suppose that $\ker T = \{\mathbf{0}\}$ and $T\mathbf{u} = T\mathbf{v}$. Then $T(\mathbf{u} - \mathbf{v}) = T\mathbf{u} - T\mathbf{v} = \mathbf{0}$, so $\mathbf{u} - \mathbf{v}$ lies in the kernel, and $\mathbf{u} = \mathbf{v}$.
 :::
 
+::: lean prop:kernel-injective
+:::
+
 For a general function, injectivity asks about every pair of points. For a linear map it is enough to look at the points that go to $\mathbf{0}$. The derivative on $\mathcal{P}_n$ is not injective, since $D1 = D0 = 0$. The integral $J \colon \mathcal{P}_n \to \mathcal{P}_{n+1}$ is injective: if $Jp = 0$, then $p = DJp = 0$. It is not surjective, since each value $Jp$ has $(Jp)(0) = 0$, and the constant polynomial $1$ is not a value.
 
 ## The solutions of $T\mathbf{v} = \mathbf{w}$
@@ -61,6 +70,9 @@ Let $T \colon V \to W$ be linear, and let $T\mathbf{v}_0 = \mathbf{w}$. Then $T\
 
 ::: proof
 By linearity, $T(\mathbf{v} - \mathbf{v}_0) = T\mathbf{v} - \mathbf{w}$. This is $\mathbf{0}$ exactly when $T\mathbf{v} = \mathbf{w}$.
+:::
+
+::: lean prop:fibers
 :::
 
 So the set of solutions of $T\mathbf{v} = \mathbf{w}$ is empty when $\mathbf{w}$ is not in the image, and otherwise it is a copy of the kernel, moved by $\mathbf{v}_0$. @fig:fibers shows these copies for a map of the plane to the line. Each solution set is a line parallel to the kernel, and the lines fill the plane without meeting.

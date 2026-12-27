@@ -37,6 +37,9 @@ For $0 < x < \pi/2$, $\sin x < x < \tan x$.
 Let $g(x) = x - \sin x$ and $h(x) = \tan x - x$. Then $g(0) = h(0) = 0$, $g'(x) = 1 - \cos x > 0$ and $h'(x) = \tan^2 x > 0$ on $(0, \pi/2)$, by @eq:elem-tan-derivative. The cosine is strictly decreasing on $[0, \pi]$, so $\cos x < 1$ there, and $\tan x > 0$. By @prop:derivative-sign-monotone, $g$ and $h$ are strictly increasing on $[0, \pi/2)$, so they are positive on $(0, \pi/2)$.
 :::
 
+::: lean prop:elem-sin-x-tan
+:::
+
 Put $x = \pi/n$ with $n \ge 3$ and multiply by $n$:
 $$ n \sin\frac\pi n < \pi < n \tan\frac\pi n . $$ {#eq:elem-pi-bounds}
 @fig:elem-pi-bounds gives the meaning. The regular $n$-gon with its vertices on the unit circle has $2n$ half sides of length $\sin(\pi/n)$, so half its perimeter is $n \sin(\pi/n)$. The regular $n$-gon whose sides touch the circle has half perimeter $n \tan(\pi/n)$. The circle has half perimeter $\pi$, and lies between the two; but we cannot use the length of a curve before N2, and the proposition replaces that step.
@@ -75,6 +78,9 @@ We prove four facts.
 4. *$0 < \int_0^\pi f(x) \sin x \, dx < 1$ for large $n$.* On $(0, \pi)$, $x > 0$ and $a - bx = b(\pi - x) > 0$, so the integrand is continuous and positive, and the integral is positive. Also $x(a - bx) = b\,x(\pi - x) \le b\pi^2/4 = a\pi/4$, so $0 \le f(x)\sin x \le (a\pi/4)^n / n!$, and by @thm:integral-properties the integral is at most $\pi (a\pi/4)^n / n!$. This tends to 0 as $n \to \infty$, since $c^n/n! \to 0$ for each $c$, as in @ex:ser-ratio.
 
 Take $n$ so large that the bound in part 4 is less than 1. By parts 1 and 3 the integral is an integer, and by part 4 it lies strictly between 0 and 1. This is a contradiction.
+:::
+
+::: lean thm:pi-irrational
 :::
 
 @fig:elem-niven-integrand shows the integrand of part 4, with $a = \pi$ and $b = 1$ (no integers $a$ and $b$ exist, but the shape is the same). The peak is at $\pi/2$, and has height $(\pi^2/4)^n/n!$: 2.467, 3.044, 1.544 and 0.313 for $n = 1, 2, 4, 6$. The factorial wins in the end, as in @prop:exp-dominates-polynomials.

@@ -12,6 +12,9 @@ A **combinatorial game** has a set of positions and a start position. For each p
 The game is an **impartial game** when both players have the same options at each position. It is played under the **normal play** rule when the player who cannot move, at a terminal position, loses.
 :::
 
+::: lean def:cgt-impartial
+:::
+
 A game in this sense is a [[state-graph|state graph]], as in @def:ivt-state-graph, with an arrow from each position to each of its options. The condition that no play visits a position twice says that the arrows form no cycle. So every play ends, and its length is at most the number of positions.
 
 The heap of @fig:cgt-opening is an impartial game. Its positions are the heaps $0, 1, \dots, n$, the options of $k$ are $k - 1$ and $k - 2$ when they are at least 0, and the only terminal position is 0. In chess and in tic-tac-toe the two players have different pieces, so these games are not impartial. They are partisan games. Most of the theory in this chapter is about impartial games under normal play, but Sections 2 and 3 also treat some partisan games.
@@ -20,6 +23,9 @@ Since both players have the same moves in an impartial game, the outcome of a po
 
 ::: definition def:cgt-p-position (P-position and N-position)
 Let $x$ be a position of an impartial game under normal play. Then $x$ is a **P-position** if the previous player, the one who moved last, can force a win from $x$. It is an **N-position** if the next player, the one who must move now, can force a win from $x$.
+:::
+
+::: lean def:cgt-p-position
 :::
 
 To force a win means to have a strategy: a rule that chooses a move at each turn, such that every play that follows the rule ends with a win, whatever the other player does. The definition does not say that each position is one of the two kinds. The next theorem proves this.

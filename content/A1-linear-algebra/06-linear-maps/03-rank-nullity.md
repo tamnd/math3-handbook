@@ -8,8 +8,14 @@ A linear map can lose information, and it can miss part of its target. The kerne
 Let $T \colon V \to W$ be linear, with $\operatorname{im} T$ of finite dimension. The **rank of a linear map** $T$ is the dimension of its image, $\operatorname{rank} T = \dim \operatorname{im} T$.
 :::
 
+::: lean def:rank-of-map
+:::
+
 ::: definition def:nullity (Nullity)
 Let $T \colon V \to W$ be linear, with $\ker T$ of finite dimension. The **nullity** of $T$ is the dimension of its kernel, $\dim \ker T$.
+:::
+
+::: lean def:nullity
 :::
 
 For the map of a matrix $A$, the image is the column space, and its dimension is the number of pivots by @alg:pivot-columns-basis. So the rank of the map is the rank of the matrix of @def:rank, and the notation $\operatorname{rank} A$ means the same thing in both senses. The kernel is the null space, and by @thm:rank-nullity of Chapter 2 its dimension is the number $n - r$ of special solutions.
@@ -59,6 +65,9 @@ Let $V$ and $W$ have finite dimension, and let $T \colon V \to W$ be linear. If 
 If $T$ is injective, the kernel is $\{\mathbf{0}\}$ by @prop:kernel-injective, so $\dim V = \dim \operatorname{im} T \le \dim W$ by @prop:subspace-dimension. If $T$ is surjective, the image is $W$, so $\dim V = \dim \ker T + \dim W \ge \dim W$.
 :::
 
+::: lean cor:dimension-bounds
+:::
+
 So a linear map cannot send $\mathbb{R}^3$ into $\mathbb{R}^2$ without loss, and it cannot fill $\mathbb{R}^3$ from $\mathbb{R}^2$. For matrices, the first statement is @cor:more-unknowns of Chapter 2: an $m \times n$ matrix with $n > m$ has a kernel other than $\{\mathbf{0}\}$, so $A\mathbf{x} = \mathbf{0}$ has a solution other than $\mathbf{0}$. The second statement says that a system $A\mathbf{x} = \mathbf{b}$ with more equations than unknowns has no solution for some $\mathbf{b}$.
 
 When the two dimensions are equal, the two properties become one.
@@ -69,6 +78,9 @@ Let $V$ and $W$ have the same finite dimension $n$, and let $T \colon V \to W$ b
 
 ::: proof
 By @prop:kernel-injective, $T$ is injective exactly when $\dim \ker T = 0$. By @eq:rank-nullity-maps this holds exactly when $\dim \operatorname{im} T = n$. A subspace of $W$ of dimension $n = \dim W$ is all of $W$ by @prop:subspace-dimension, so this holds exactly when $T$ is surjective.
+:::
+
+::: lean cor:injective-iff-surjective
 :::
 
 For a square matrix, this says that $A\mathbf{x} = \mathbf{b}$ has a solution for each $\mathbf{b}$ exactly when $A\mathbf{x} = \mathbf{0}$ has only the solution $\mathbf{0}$. Existence for all right sides and uniqueness are the same property. @thm:invertible-matrix collects this with the other forms of invertibility.

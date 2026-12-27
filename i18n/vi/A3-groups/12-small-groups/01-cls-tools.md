@@ -1,7 +1,7 @@
 ---
 title: Công cụ và kế hoạch
 source: content/A3-groups/12-small-groups/01-cls-tools.md
-source_hash: "62529f11"
+source_hash: "76177bad"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Hãy so sánh $D_4$ và $Q_8$. Cả hai đều có 8 phần tử, và không nh�
 
 ::: definition def:cls-order-profile (Phân bố cấp)
 Cho $G$ là một nhóm hữu hạn. **Phân bố cấp** của $G$ là hàm biến mỗi số nguyên $d \geq 1$ thành số phần tử cấp $d$ trong $G$. Ta viết nó thành một danh sách các cặp $d{:}c$, mỗi cặp cho một $d$ có $c \neq 0$ phần tử cấp $d$.
+:::
+
+::: lean def:cls-order-profile
 :::
 
 Như vậy $D_4$ có phân bố $1{:}1 \ 2{:}5 \ 4{:}2$, và $Q_8$ có phân bố $1{:}1 \ 2{:}1 \ 4{:}6$. Trong mọi phân bố, tổng các số đếm bằng $|G|$, số đếm cho $d = 1$ là 1, và mỗi $d$ xuất hiện đều chia hết $|G|$, theo định lý Lagrange (@thm:cos-lagrange).

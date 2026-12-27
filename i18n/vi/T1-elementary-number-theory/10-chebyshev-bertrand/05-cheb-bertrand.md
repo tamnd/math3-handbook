@@ -1,7 +1,7 @@
 ---
 title: Định đề Bertrand
 source: content/T1-elementary-number-theory/10-chebyshev-bertrand/05-cheb-bertrand.md
-source_hash: "85b20ded"
+source_hash: "040188f3"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Năm 1845, cho một câu hỏi về hoán vị, Joseph Bertrand cần một s�
 
 ::: theorem thm:cheb-bertrand (Định đề Bertrand)
 Với mọi số nguyên $n \geq 1$, có một số nguyên tố $p$ với $n < p \leq 2n$.
+:::
+
+::: lean thm:cheb-bertrand
 :::
 
 Khẳng định này vẫn được gọi là **định đề Bertrand**, dù nó là một định lý. Chứng minh có hai phần. Các $n$ nhỏ được kiểm tra bằng một chuỗi số nguyên tố, và các $n$ lớn bằng hệ số nhị thức trung tâm.

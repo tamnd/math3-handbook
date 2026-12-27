@@ -16,6 +16,9 @@ A **Peano system** is a set $P$ with an element $z \in P$ and a function $s \col
 We call $z$ the start and $s$ the successor function of the system. Property 3 is the induction axiom.
 :::
 
+::: lean def:peano-system
+:::
+
 The set $\mathbb{N}$ with the start 0 and the function $n \mapsto n + 1$ is a Peano system: the three properties are the properties 3, 2 and 4 of @def:natural-numbers. Other sets with other names are Peano systems too. The even numbers $\{0, 2, 4, \dots\}$ with the start 0 and the step $n \mapsto n + 2$ form one, and so do the numbers $\{1, 2, 3, \dots\}$ with the start 1 and the step $n \mapsto n + 1$. In each case the picture is the chain of row (a) of @fig:peano-chain: a first dot, an arrow to the next dot, and so on without end.
 
 ::: figure fig:peano-chain {fig=f1-peano-chain width=1.0}
@@ -52,6 +55,9 @@ Chapter 7 defined sequences by recursion and proved that each recursion has at m
 ::: theorem thm:recursion-theorem (The recursion theorem)
 Let $(\mathbb{N}, 0, s)$ be a Peano system. Let $X$ be a set, let $a \in X$, and let $g \colon X \to X$ be a function. Then there is exactly one function $f \colon \mathbb{N} \to X$ such that
 $$ f(0) = a \quad \text{and} \quad f(s(n)) = g(f(n)) \text{ for each } n \in \mathbb{N} . $$ {#eq:nq-recursion}
+:::
+
+::: lean thm:recursion-theorem
 :::
 
 The idea of the proof is to describe the graph of $f$ by the two rules that it must obey, and to take the smallest set that obeys them. Call a set $R \subseteq \mathbb{N} \times X$ closed if

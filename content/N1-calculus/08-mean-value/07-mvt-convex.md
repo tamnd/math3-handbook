@@ -10,6 +10,9 @@ $$ f\big(tx + (1 - t)y\big) \le t f(x) + (1 - t) f(y) $$ {#eq:mvt-convex}
 for all $x, y \in I$ and all $t \in [0, 1]$. It is **concave** when $-f$ is convex. It is strictly convex when the inequality is strict for $x \ne y$ and $0 < t < 1$.
 :::
 
+::: lean def:convex-function
+:::
+
 As $t$ runs from 0 to 1, the point $tx + (1 - t)y$ runs over the segment between $y$ and $x$. The right side of @eq:mvt-convex is the height of the chord from $(x, f(x))$ to $(y, f(y))$ above that point. So $f$ is convex when the graph lies below each of its chords, as in @fig:mvt-convex-chord. A line $mx + c$ is convex and concave, with equality in @eq:mvt-convex.
 
 ::: figure fig:mvt-convex-chord {fig=n1-convex-chord width=0.8}
@@ -45,6 +48,9 @@ Let $f$ be differentiable on an open interval $I$.
 3. For $x > c$, the proof of part 1 gives $f'(c) \le s(c, x)$; multiply by $x - c > 0$. For $x < c$, it gives $s(x, c) \le f'(c)$; multiply by $x - c < 0$, which turns the inequality. In both cases $f(x) - f(c) \ge f'(c)(x - c)$.
 :::
 
+::: lean prop:convex-second-derivative
+:::
+
 Part 3 says that a convex graph lies above its tangent lines, as in @fig:mvt-convex-tangent.
 
 ::: figure fig:mvt-convex-tangent {fig=n1-convex-tangent width=0.8}
@@ -63,6 +69,9 @@ $$ f\Big(\sum_{i=1}^{n} t_i x_i\Big) \le \sum_{i=1}^{n} t_i f(x_i) . $$
 ::: proof
 By induction on $n$. For $n = 1$ both sides are $f(x_1)$. Let $n \ge 2$, and suppose the claim for $n - 1$ points. If $t_n = 1$, the other weights are 0 and both sides are $f(x_n)$. Otherwise $s = 1 - t_n > 0$. Let $y = \sum_{i < n} (t_i/s) x_i$, a weighted mean of $x_1, \dots, x_{n-1}$, so $y \in I$. Then $\sum_i t_i x_i = s y + t_n x_n$ with $s + t_n = 1$. By @def:convex-function and then by the claim for $n - 1$ points,
 $$ f(s y + t_n x_n) \le s f(y) + t_n f(x_n) \le s \sum_{i < n} \frac{t_i}{s} f(x_i) + t_n f(x_n) = \sum_{i=1}^{n} t_i f(x_i) . $$
+:::
+
+::: lean prop:jensen-finite
 :::
 
 ::: example ex:mvt-jensen (Means from Jensen's inequality)

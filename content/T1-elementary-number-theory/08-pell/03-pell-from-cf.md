@@ -71,6 +71,9 @@ Pell's equation $x^2 - d y^2 = 1$ has a positive solution for every positive $d$
 Take $j = 2$ in @thm:pell-from-cf: then $(-1)^{2k} = 1$, so $(p_{2k-1}, q_{2k-1})$ solves the equation.
 :::
 
+::: lean thm:pell-existence
+:::
+
 If $k$ is even, the first period already gives $p_{k-1}^2 - d q_{k-1}^2 = 1$. If $k$ is odd, the end of the first period gives $-1$ and the end of the second gives $+1$. For $d = 61$, with $k = 11$, the convergent $p_{21}/q_{21}$ is $1766319049/226153980$. @fig:pell-sizes shows the number of digits of the least solution for $d \leq 200$.
 
 ::: figure fig:pell-sizes {fig=t1-pell-sizes width=0.95}

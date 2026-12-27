@@ -1,7 +1,7 @@
 ---
 title: Hàm mũ
 source: content/N1-calculus/16-elementary-functions/01-elem-exp.md
-source_hash: "eea83312"
+source_hash: "14c04c77"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:exp (Hàm mũ)
 **Hàm mũ** $\exp : \mathbb{R} \to \mathbb{R}$ là
 $$ \exp x = \sum_{n=0}^\infty \frac{x^n}{n!} = 1 + x + \frac{x^2}{2} + \frac{x^3}{6} + \frac{x^4}{24} + \cdots . $$ {#eq:elem-exp-series}
+:::
+
+::: lean def:exp
 :::
 
 Chuỗi này hội tụ tuyệt đối với mọi $x$. Với $x = 0$, nó là $1 + 0 + 0 + \cdots = 1$. Với $x \ne 0$, các số hạng $a_n = |x|^n/n!$ có tỉ số $a_{n+1}/a_n = |x|/(n + 1) \to 0$, nên $\sum a_n$ hội tụ theo @thm:ratio-test. Vậy $\exp$ xác định trên toàn bộ $\mathbb{R}$, và $\exp 0 = 1$.
@@ -55,6 +58,9 @@ Nhiều sự kiện suy ra từ @eq:elem-exp-add mà không cần gì thêm.
 4. Với $n \ge 0$, đây là phép quy nạp theo $n$ cùng với @thm:exp-add. Với $n < 0$, dùng phần 1.
 :::
 
+::: lean prop:elem-exp-positive
+:::
+
 ## Giá trị tại 1 là e
 
 Chương 3 định nghĩa số Euler là $e = \lim (1 + 1/n)^n$ (@def:euler-number). Chuỗi cho cùng một số, và nhanh hơn nhiều.
@@ -71,6 +77,9 @@ Mỗi thừa số $1 - j/n$ nằm trong $[0, 1]$, nên $e_n \le \sum_{k=0}^n 1/k
 Với chiều ngược lại, cố định $m$. Với $n \ge m$, bỏ các số hạng có $k > m$ khỏi @eq:elem-en-binomial; chúng đều không âm. Vậy
 $$ e_n \ge \sum_{k=0}^m \frac{1}{k!} \Bigl(1 - \frac1n\Bigr) \cdots \Bigl(1 - \frac{k - 1}{n}\Bigr) . $$
 Vế phải là một tổng hữu hạn, và mỗi thừa số dần tới 1 khi $n \to \infty$. Theo @thm:limit-algebra, và vì qua giới hạn bất đẳng thức không ngặt được giữ nguyên, $e \ge \sum_{k=0}^m 1/k!$. Điều này đúng với mọi $m$, nên $e \ge \exp 1$.
+:::
+
+::: lean prop:elem-exp-one
 :::
 
 Các tổng riêng của $\sum 1/k!$ tiến tới $e$ rất nhanh. Tổng đến $k = 5$ là $2.716667$, với sai số $1.6 \times 10^{-3}$; tổng đến $k = 10$ là $2.7182818011$, với sai số $2.7 \times 10^{-8}$; tổng đến $k = 14$ có sai số $8.2 \times 10^{-13}$. So sánh với $e_{1000} = 2.71692$, chỉ đúng hai chữ số thập phân.
@@ -92,6 +101,9 @@ theo @prop:elem-exp-one và $e < 3$ của @eq:cpl-e-bounds. Chia cho $|h|$: $|(\
 $$ \frac{\exp(x + h) - \exp x}{h} = \exp x \cdot \frac{\exp h - 1}{h} \to \exp x . $$
 :::
 
+::: lean thm:exp-derivative
+:::
+
 Kết quả này cũng suy ra từ @thm:power-series-differentiable của Chương 15, định lý cho phép lấy đạo hàm từng số hạng của một chuỗi lũy thừa: đạo hàm của $\sum x^n/n!$ là $\sum n x^{n-1}/n! = \sum x^{n-1}/(n-1)!$, chính là chuỗi ban đầu. Chứng minh trực tiếp ở trên cho thấy ý tưởng trong một trường hợp. Vì một hàm khả vi thì liên tục, $\exp$ liên tục.
 
 ::: proposition prop:elem-exp-image (Ảnh của exp)
@@ -100,6 +112,9 @@ $\exp x \to \infty$ khi $x \to \infty$, và $\exp x \to 0$ khi $x \to -\infty$. 
 
 ::: proof
 $\exp x \ge 1 + x$ cho giới hạn thứ nhất, và $\exp x = 1/\exp(-x)$ cho giới hạn thứ hai. Theo @cor:int-image-interval, ảnh là một khoảng; nó nằm trong $(0, \infty)$, và chứa những số lớn bao nhiêu tùy ý và gần 0 bao nhiêu tùy ý. Vậy nó là $(0, \infty)$.
+:::
+
+::: lean prop:elem-exp-image
 :::
 
 ::: check chk:elem-exp

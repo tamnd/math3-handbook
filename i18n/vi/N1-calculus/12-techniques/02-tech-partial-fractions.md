@@ -1,7 +1,7 @@
 ---
 title: Phân thức đơn giản
 source: content/N1-calculus/12-techniques/02-tech-partial-fractions.md
-source_hash: "f87a3ba4"
+source_hash: "5c2dbd3a"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ Khi $k = 1$, đây là $\frac1d \arctan \frac{x + p/2}{d}$. Khi $k \ge 2$, tích
 
 ::: corollary cor:tech-rational-antiderivative (Nguyên hàm của hàm hữu tỉ)
 Cho $P/Q$ là một hàm hữu tỉ, với $Q$ như trong @thm:partial-fractions. Trên mỗi khoảng không chứa nghiệm của $Q$, nó có một nguyên hàm là tổng của một hàm hữu tỉ, các bội của $\ln \lvert x - a \rvert$ và $\ln(x^2 + px + q)$, và các bội của $\arctan$ của các hàm bậc nhất.
+:::
+
+::: lean cor:tech-rational-antiderivative
 :::
 
 ::: example ex:tech-repeated-factor (Một thừa số lặp)
