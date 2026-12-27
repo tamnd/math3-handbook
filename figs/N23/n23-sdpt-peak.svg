@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376pt" height="147.63pt" viewBox="0 0 376 147.63">
-<!-- figure n23-sdpt-peak from figs/N23/n23-sdpt-peak.py, function peak; no label -->
-<metadata id="m3-figure">{"name": "n23-sdpt-peak", "source": "figs/N23/n23-sdpt-peak.py", "function": "peak", "labels": [], "sha256": "b4d9e4cff5c53d600b5606e21eae5a5ea39502e684064fde8d662eefa6f56014", "alt": "Left: three curves on the interval from -1 to 1, all with the value 1 at 0. The first is a wide bell, the second is about three times narrower, and the third is a thin peak. Right: three bells with the variable s from -3 to 3. The curve for n = 10 is close to the dashed limit curve, and the curve for n = 2 is a little below it."}</metadata>
+<!-- figure n23-sdpt-peak from figs/N23/n23-sdpt-peak.py, function peak; fig:sdpt-peak -->
+<metadata id="m3-figure">{"name": "n23-sdpt-peak", "source": "figs/N23/n23-sdpt-peak.py", "function": "peak", "labels": ["fig:sdpt-peak"], "sha256": "b4d9e4cff5c53d600b5606e21eae5a5ea39502e684064fde8d662eefa6f56014", "alt": "Left: three curves on the interval from -1 to 1, all with the value 1 at 0. The first is a wide bell, the second is about three times narrower, and the third is a thin peak. Right: three bells with the variable s from -3 to 3. The curve for n = 10 is close to the dashed limit curve, and the curve for n = 2 is a little below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
