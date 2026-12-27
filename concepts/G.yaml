@@ -13360,3 +13360,39 @@
     vi: [định lý compact của Gromov]
   home: G16/09-holomorphic-curves/07-jhol-bubbling
   prerequisites: [pseudoholomorphic-curve, bubbling]
+- id: non-squeezing-theorem
+  term:
+    en: non-squeezing theorem
+    vi: định lý không nén được
+  forms:
+    en: [Gromov's non-squeezing theorem, Gromov non-squeezing theorem]
+    vi: [định lý không nén được của Gromov]
+  home: G16/10-non-squeezing/02-nsqz-theorem
+  prerequisites: [symplectic-embedding, symplectomorphism]
+- id: symplectic-embedding
+  term:
+    en: symplectic embedding
+    vi: phép nhúng symplectic
+  forms:
+    en: [symplectic embeddings]
+    vi: [các phép nhúng symplectic]
+  home: G16/10-non-squeezing/02-nsqz-theorem
+  prerequisites: [symplectomorphism, symplectic-form]
+- id: symplectic-ball-packing
+  term:
+    en: symplectic ball packing
+    vi: phép xếp hình cầu symplectic
+  forms:
+    en: [symplectic ball packings, symplectic packing, ball packing]
+    vi: [các phép xếp hình cầu symplectic]
+  home: G16/10-non-squeezing/09-nsqz-packing
+  prerequisites: [symplectic-embedding]
+- id: linking-argument
+  term:
+    en: linking argument
+    vi: lập luận móc nối
+  forms:
+    en: [linking arguments]
+    vi: [các lập luận móc nối]
+  home: G16/10-non-squeezing/07-nsqz-linking
+  prerequisites: [hamiltonian-vector-field]

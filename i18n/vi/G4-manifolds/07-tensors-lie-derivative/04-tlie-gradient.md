@@ -1,7 +1,7 @@
 ---
 title: Gradient và các đẳng cấu nhạc
 source: content/G4-manifolds/07-tensors-lie-derivative/04-tlie-gradient.md
-source_hash: "8ab36cab"
+source_hash: "5dd8ee91"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Các tính chất của gradient trong N2 suy ra từ @eq:tlie-gradient và đú
 
 Gradient phụ thuộc vào mêtric, còn vi phân thì không. Trên một đa tạp con của $\mathbb{R}^N$ với mêtric cảm sinh, gradient là một hình chiếu.
 
-::: proposition prop:tlie-gradient-height (Gradient của hàm độ cao trên mặt cầu) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:tlie-gradient-height (Gradient của hàm độ cao trên mặt cầu)
 Cho $M \subseteq \mathbb{R}^N$ là một đa tạp con nhúng với mêtric cảm sinh, và cho $f = F|_M$ với $F$ là một hàm trơn trên một tập mở của $\mathbb{R}^N$ chứa $M$. Khi đó $\operatorname{grad} f(p)$ là hình chiếu trực giao của $\nabla F(p)$ lên $T_pM$. Với hàm độ cao $h(x, y, z) = z$ trên mặt cầu tròn $S^2$,
 $$ \operatorname{grad} h(p) = \mathbf{e}_3 - z \, p , \qquad p = (x, y, z) . $$ {#eq:tlie-gradient-height}
 Trường này bằng $0$ chỉ tại hai cực. Tại mọi điểm khác, nó tiếp xúc với kinh tuyến đi qua $p$, nó chỉ về cực bắc, và nó có độ dài $\sqrt{1 - z^2}$.
@@ -49,6 +49,9 @@ Trường này bằng $0$ chỉ tại hai cực. Tại mọi điểm khác, nó 
 
 ::: proof
 Gọi $P \nabla F(p)$ là hình chiếu. Với $v \in T_pM$, $\langle P\nabla F(p), v \rangle = \nabla F(p) \cdot v = dF_p(v) = df_p(v)$, vì $\nabla F(p) - P\nabla F(p)$ trực giao với $T_pM$. Theo @eq:tlie-gradient, $P\nabla F(p) = \operatorname{grad} f(p)$. Trên $S^2$, $T_pS^2 = p^\perp$, và hình chiếu của $\nabla h = \mathbf{e}_3$ là $\mathbf{e}_3 - (\mathbf{e}_3 \cdot p) \, p = \mathbf{e}_3 - zp$. Bình phương độ dài của nó là $1 - 2z^2 + z^2 = 1 - z^2$, bằng $0$ chỉ khi $z = \pm 1$. Tại các điểm khác, vectơ này nằm trong mặt phẳng đi qua $0$, $p$ và $\mathbf{e}_3$, và mặt phẳng này cắt $S^2$ theo kinh tuyến đi qua $p$. Vectơ này tiếp xúc với $S^2$, nên nó tiếp xúc với đường tròn lớn đó. Tích vô hướng của nó với $\mathbf{e}_3$ là $1 - z^2 > 0$, nên nó chỉ về phía bắc.
+:::
+
+::: lean prop:tlie-gradient-height
 :::
 
 Vậy các đường cong tích phân của $\operatorname{grad} h$ là các kinh tuyến, đi từ cực nam đến cực bắc. Mỗi đường cong dần tới điểm cực tiểu của $h$ khi $t \to -\infty$ và dần tới điểm cực đại khi $t \to +\infty$. Nó không bao giờ tới được một cực, vì tại đó trường bằng $0$. Trong bản đồ chiếu nổi $\varphi_N$ từ cực bắc, gradient là trường xuyên tâm $u \, \partial_u + v \, \partial_v$ (@exr:tlie-sphere-gradient). Các đường cong tích phân của nó là các tia $t \mapsto e^t (u_0, v_0)$, rời gốc tọa độ và đi ra vô cùng.
