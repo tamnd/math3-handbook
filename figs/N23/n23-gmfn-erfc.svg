@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.6pt" height="162.28pt" viewBox="0 0 347.6 162.28">
 <!-- figure n23-gmfn-erfc from figs/N23/n23-gmfn-erfc.py, function erfc; fig:gmfn-erfc -->
-<metadata id="m3-figure">{"name": "n23-gmfn-erfc", "source": "figs/N23/n23-gmfn-erfc.py", "function": "erfc", "labels": ["fig:gmfn-erfc"], "sha256": "123945a952dbd2cf2c11499ea58a2c3c51eb36eece16c6e11c0e0ca2212e9feb", "alt": "Two panels. Left: the logarithm to the base 10 of erfc and of two bounds, for x between 0.3 and 4. All three curves fall from about 0 to about -8. The dashed curves are above and below the solid one, and from x = 2 on the three are close together. Right: the quotients of the two bounds by erfc. One curve falls to 1 from above, and one rises to 1 from below."}</metadata>
+<metadata id="m3-figure">{"name": "n23-gmfn-erfc", "source": "figs/N23/n23-gmfn-erfc.py", "function": "erfc", "labels": ["fig:gmfn-erfc"], "sha256": "9c9330581df21ffdd545a64c5122678c77a1dbfe91a8a839f94bb12b28f66e3d", "alt": "Two panels. Left: the logarithm to the base 10 of erfc and of two bounds, for x between 0.3 and 4. All three curves fall to about -8; the curve of the lower bound starts near -0.6 and first rises slightly. The dashed curves are above and below the solid one, and from x = 2 on the three are close together. Right: the quotients of the two bounds by erfc. One curve falls to 1 from above, and one rises to 1 from below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
