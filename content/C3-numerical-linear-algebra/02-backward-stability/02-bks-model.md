@@ -67,6 +67,7 @@ $$ \gamma_n = \frac{nu}{1 - nu} \qquad (nu < 1) $$ {#eq:bks-gamma}
 
 ::: lemma lem:bks-gamma-rules (Rules for $\gamma_n$)
 Let $\lvert \delta_i \rvert \le u$ and $\rho_i = \pm 1$ for $i = 1, \dots, n$, and let $nu < 1$. Then
+
 1. $\prod_{i = 1}^{n} (1 + \delta_i)^{\rho_i} = 1 + \theta_n$ with $\lvert \theta_n \rvert \le \gamma_n$;
 2. $(1 + \theta_k)(1 + \theta_j) = 1 + \theta_{k + j}$ and $(1 + \theta_k)/(1 + \theta_j) = 1 + \theta_{k + j}$;
 3. $\gamma_k + \gamma_j + \gamma_k \gamma_j \le \gamma_{k + j}$;

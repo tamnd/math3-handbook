@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G9-differential-topology/04-oriented-intersection/solutions.md
-source_hash: "3affd47b"
+source_hash: "72224fad"
 translator: agent
 reviewed_by: ""
 ---
@@ -243,5 +243,6 @@ $$ C' \bigl( (1 + |r|)^{-2} + \varepsilon \bigr) . $$
 Số hạng $\varepsilon$ đóng góp không quá $2C'\ell h$ vào tích phân. Số hạng kia có tích phân hữu hạn trên mọi $r$, nên theo định lý hội tụ bị trội, ta có thể lấy giới hạn $\varepsilon \to 0$ dưới dấu tích phân. Trong giới hạn, $G = rT + u$. Với $r = \tan\varphi$, hướng của $G$ là $\cos\varphi \, u + \sin\varphi \, T$, tức là ánh xạ $c$ của phần 2, và khi $r$ chạy từ $-\infty$ đến $\infty$ thì $\varphi$ chạy từ $-\pi/2$ đến $\pi/2$. Vậy trong giới hạn $\varepsilon \to 0$, tích phân trên dải khác $4\pi \operatorname{Tw}$ một lượng không vượt quá $C_2h$.
 
 *Kết thúc.* Ta có $|4\pi \operatorname{Lk} - 4\pi \operatorname{Wr} - 4\pi \operatorname{Tw}| \leq (C_1 + C_2)h$ với mọi $h$ đủ nhỏ. Vậy công thức đúng.
+
 4. Trong một mặt phẳng, ba vectơ trong định thức phụ thuộc tuyến tính, nên $\operatorname{Wr} = 0$ và $\operatorname{Tw} = \operatorname{Lk}$ là một số nguyên. Trong trường hợp tổng quát, chỉ có $\operatorname{Lk}$ là số nguyên. Chỉ có $\operatorname{Wr}$ được xác định bởi đường cong $x$; $\operatorname{Lk}$ và $\operatorname{Tw}$ phụ thuộc vào dải băng. Vậy mọi dải băng trên cùng một đường cong có cùng hiệu $\operatorname{Lk} - \operatorname{Tw}$. Fuller lấy điều này làm định nghĩa của độ vặn [@fuller1971].
 :::

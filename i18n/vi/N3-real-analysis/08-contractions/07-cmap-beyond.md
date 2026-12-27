@@ -1,7 +1,7 @@
 ---
 title: Điểm bất động không cần tính co
 source: content/N3-real-analysis/08-contractions/07-cmap-beyond.md
-source_hash: 9a37d2d8
+source_hash: "d6bb1fe7"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Chương 6 đã tìm một điểm bất động của mỗi ánh xạ liên t�
 Cho $\bar B$ là hình cầu đơn vị đóng của $\mathbb{R}^n$. Mỗi ánh xạ liên tục $f \colon \bar B \to \bar B$ có một điểm bất động.
 :::
 
-Chứng minh cho $n \ge 2$ cần những công cụ mà tập sách này không xây dựng. Tập sách về tôpô, G1, chứng minh trường hợp $n = 2$ bằng nhóm cơ bản, và trường hợp tổng quát bằng đồng điều. Kết quả là một tính chất tôpô của hình cầu (@def:mcont-topological-property), nên nó đúng cho mỗi tập đồng phôi với $\bar B$, chẳng hạn một hình vuông đóng hay một tam giác đóng. Tập sách về giải tích hàm, N7, mở rộng nó cho các tập lồi compact của không gian Banach, đó là định lý Schauder, và dùng nó cho các phương trình vi phân có vế phải liên tục mà không Lipschitz. Định lý Brouwer chỉ cho sự tồn tại, và các chứng minh của nó không cho một phương pháp nào nhanh trong trường hợp tổng quát.
+Chứng minh cho $n \ge 2$ cần những công cụ mà tập sách này không xây dựng. Tập sách về tôpô đại số, G5, chứng minh trường hợp $n = 2$ bằng nhóm cơ bản, và trường hợp tổng quát bằng đồng điều. Kết quả là một tính chất tôpô của hình cầu (@def:mcont-topological-property), nên nó đúng cho mỗi tập đồng phôi với $\bar B$, chẳng hạn một hình vuông đóng hay một tam giác đóng. Tập sách về giải tích hàm, N7, mở rộng nó cho các tập lồi compact của không gian Banach, đó là định lý Schauder, và dùng nó cho các phương trình vi phân có vế phải liên tục mà không Lipschitz. Định lý Brouwer chỉ cho sự tồn tại, và các chứng minh của nó không cho một phương pháp nào nhanh trong trường hợp tổng quát.
 
 ::: check chk:cmap-beyond
 1. Hàm $f(x) = \sqrt{x^2 + 1}$ có thỏa mãn điều kiện của @prop:cmap-edelstein trên $[0, 10]$ không? Vì sao mệnh đề không áp dụng được?

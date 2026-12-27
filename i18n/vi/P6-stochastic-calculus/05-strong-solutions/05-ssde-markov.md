@@ -1,7 +1,7 @@
 ---
 title: Tính Markov
 source: content/P6-stochastic-calculus/05-strong-solutions/05-ssde-markov.md
-source_hash: "32a42ed4"
+source_hash: "357747ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,7 @@ Cho $x_n \to x$. Do tính liên tục của luồng, $X^{x_n}_s \to X^x_s$ với
 
 ::: theorem thm:ssde-markov (Tính Markov)
 Cho $x \in \mathbb{R}^d$, cho $f$ là một hàm Borel bị chặn, và cho $s \ge 0$.
+
 1. Với mọi $t \ge 0$, $\mathbb{E}[f(X^x_{t + s}) \mid \mathcal{F}_t] = P_s f(X^x_t)$ hầu chắc chắn.
 2. Với mọi thời điểm dừng $\tau$ có $\tau < \infty$ hầu chắc chắn, $\mathbb{E}[f(X^x_{\tau + s}) \mid \mathcal{F}_\tau] = P_s f(X^x_\tau)$ hầu chắc chắn.
 :::

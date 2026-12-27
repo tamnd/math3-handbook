@@ -82,6 +82,7 @@ where $T$ is the statistic of the two-sample t test.
 ::: exercise exr:hyt-prove-holm {level=3}
 For sorted p-values $p_{(1)} \le \cdots \le p_{(m)}$, define the adjusted p-values
 $$ \tilde p_{(j)} = \max_{i \le j} \min\bigl(1, (m - i + 1)\, p_{(i)}\bigr) . $$
+
 1. Prove that Holm's procedure at the level $\alpha$ rejects $H_{(j)}$ exactly when $\tilde p_{(j)} \le \alpha$.
 2. Compute the adjusted p-values of @ex:hyt-ten-p-values, and check the three rejections.
 3. Prove @prop:hyt-holm again in this form: show that $\tilde p_{(j)} \le \alpha$ for some true null implies $\min_{i \in I_0} p_i \le \frac{\alpha}{m_0}$.

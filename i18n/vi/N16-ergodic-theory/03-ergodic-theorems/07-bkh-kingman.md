@@ -1,7 +1,7 @@
 ---
 title: "Các dãy dưới cộng tính"
 source: content/N16-ergodic-theory/03-ergodic-theorems/07-bkh-kingman.md
-source_hash: "6379502e"
+source_hash: "8637b4b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ Mọi ma trận $M^{(n)}$ có định thức $\pm 1$, nên $\lVert M^{(n)} \rVer
 Các số $\frac1n \log \lVert M^{(n)} \rVert$ của năm tích ngẫu nhiên của các ma trận trong @ex:bkh-fibonacci, với $n$ trên thang lôgarit. Đường nét đứt là $\lambda = 0.12397\ldots$.
 :::
 
-Các vectơ $M^{(n)}(x) v$ tăng thế nào với một $v$ cố định? Đó là câu hỏi của định lý Oseledets, định lý tìm ra mọi số mũ của tích. Tập N27 chứng minh định lý này.
+Các vectơ $M^{(n)}(x) v$ tăng thế nào với một $v$ cố định? Đó là câu hỏi của định lý Oseledets, định lý tìm ra mọi số mũ của tích. Quyển dự kiến N42 về lý thuyết ergodic trơn chứng minh định lý này.
 
 ::: check chk:bkh-kingman
 1. Cho $a_n = \sqrt n$. Dãy này có dưới cộng tính không? Giới hạn của $\frac{a_n}{n}$ là gì?

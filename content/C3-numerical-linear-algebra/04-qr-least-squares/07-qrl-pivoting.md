@@ -40,6 +40,7 @@ $$ K_n(\theta) = \operatorname{diag}(1, s, \dots, s^{n - 1}) \begin{bmatrix} 1 &
 
 ::: proposition prop:qrl-kahan (Column pivoting on the Kahan matrix) {lean="none: the second part is about the run of QR with column pivoting, and Mathlib has no Householder QR"}
 Let $K = K_n(\theta)$ with $n \ge 2$.
+
 1. Every column of $K$ has norm 1.
 2. In exact arithmetic, if ties are broken in favor of the first column, column pivoting makes no exchange, and $\lvert r_{ii} \rvert = s^{i - 1}$. In particular $\lvert r_{nn} \rvert = s^{n - 1}$.
 3. The least singular value satisfies $\sigma_n(K) \le s^{n - 1} / (c (1 + c)^{n - 2})$. So $\lvert r_{nn} \rvert / \sigma_n \ge c (1 + c)^{n - 2}$.

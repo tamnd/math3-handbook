@@ -1,7 +1,7 @@
 ---
 title: Tập hyperbolic
 source: content/N10-dynamical-systems/09-horseshoe/03-hors-hyperbolic-sets.md
-source_hash: "4c1d6532"
+source_hash: "3f168aec"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,7 @@ Cho $f$ là một vi phôi từ một tập mở $U \subset \mathbb{R}^n$ lên m
 
 ::: definition def:hors-hyperbolic-set (Tập hyperbolic)
 Một tập compact $\Lambda \subset U$ với $f(\Lambda) = \Lambda$ là một **tập hyperbolic** của $f$ nếu có các hằng số $C \ge 1$ và $0 < \lambda < 1$ và, với mỗi $p \in \Lambda$, một phép tách $\mathbb{R}^n = E^s_p \oplus E^u_p$ sao cho
+
 1. $Df(p) E^s_p = E^s_{f(p)}$ và $Df(p) E^u_p = E^u_{f(p)}$,
 2. $\lVert Df^n(p) v \rVert \le C \lambda^n \lVert v \rVert$ với $v \in E^s_p$ và $n \ge 0$,
 3. $\lVert Df^{-n}(p) v \rVert \le C \lambda^n \lVert v \rVert$ với $v \in E^u_p$ và $n \ge 0$.
@@ -25,6 +26,7 @@ Với móng ngựa, đạo hàm tại mọi điểm của $\Lambda$ là ma trậ
 
 ::: theorem thm:hors-hyperbolic (Phép tách của một tập hyperbolic)
 Cho $\Lambda$ là một tập hyperbolic của $f$.
+
 1. Với mỗi $p \in \Lambda$, $E^s_p$ là tập các vectơ $v$ sao cho $Df^n(p) v$ còn bị chặn khi $n \to \infty$, và $E^u_p$ là tập các vectơ sao cho $Df^{-n}(p) v$ còn bị chặn. Nói riêng, phép tách là duy nhất.
 2. Các không gian con $E^s_p$ và $E^u_p$ phụ thuộc liên tục vào $p \in \Lambda$.
 3. Có một hằng số $K$ với $\lVert v_s \rVert \le K \lVert v \rVert$ và $\lVert v_u \rVert \le K \lVert v \rVert$ khi $v = v_s + v_u$ với $v_s \in E^s_p$, $v_u \in E^u_p$ và $p \in \Lambda$.

@@ -1,7 +1,7 @@
 ---
 title: Sự phân bố đều
 source: content/N10-dynamical-systems/11-ergodic-basics/04-erg-weyl.md
-source_hash: "0423902b"
+source_hash: "8591c3ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,7 @@ Một dãy thực là phân bố đều modulo $1$ khi các phần lẻ của n�
 
 ::: theorem thm:erg-weyl (Tiêu chuẩn Weyl)
 Với một dãy $x_1, x_2, \ldots$ trong $[0, 1)$, các điều sau là tương đương.
+
 1. Dãy phân bố đều.
 2. $\frac1N \sum_{n=1}^N \varphi(x_n) \to \int_0^1 \varphi \, dx$ với mọi $\varphi \in C(\mathbb{S})$.
 3. $\frac1N \sum_{n=1}^N e^{2\pi i k x_n} \to 0$ với mọi số nguyên $k \ne 0$.

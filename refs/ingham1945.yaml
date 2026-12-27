@@ -1,0 +1,12 @@
+key: ingham1945
+type: article
+authors: [A. E. Ingham]
+title: Some Tauberian Theorems Connected with the Prime Number Theorem
+journal: Journal of the London Mathematical Society
+volume: s1-20
+number: 3
+year: 1945
+pages: 171-180
+doi: 10.1112/jlms/s1-20.3.171
+open: false
+note: Proves the prime number theorem from sums over n ≤ x of values at x/n, with Wiener's theorem and the fact that zeta has no zero on the line Re s = 1.

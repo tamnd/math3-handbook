@@ -1,7 +1,7 @@
 ---
 title: Liệt kê lớp kề
 source: content/A3-groups/11-free-groups/04-pres-todd-coxeter.md
-source_hash: "6da7895f"
+source_hash: "42ac375c"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,7 @@ Với một hàng $i$ của một bảng và một từ $w = x_1 \cdots x_n$, đ
 
 ::: definition def:pres-coset-table (Bảng lớp kề)
 Một bảng lớp kề của $H$ trong $G = \langle S \mid R \rangle$ là một bảng có các hàng $1, \dots, N$ và một cột cho mỗi chữ cái $x \in S \cup S^{-1}$. Các ô $i \cdot x$ của nó là các hàng, và
+
 1. $i \cdot x = j$ đúng khi $j \cdot x^{-1} = i$;
 2. đọc mỗi từ quan hệ $r \in R$ từ mỗi hàng $i$ đều quay về $i$;
 3. đọc mỗi $w_k$ từ hàng 1 đều quay về hàng 1;

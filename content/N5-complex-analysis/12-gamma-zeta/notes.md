@@ -10,7 +10,7 @@ Riemann wrote one short memoir on the count of the primes below a given bound, i
 
 ## Where it goes
 
-N1, Chapter 12, studies $\Gamma$ on the real line, with Stirling's formula and Euler's constant. This chapter extends that work to the complex plane. The chapter on entire functions proves the product for the sine that @exr:gz-reflection-product uses, and Hadamard's factorization, which writes $\xi(s) = \frac12 s(s - 1) \Lambda(s)$ as a product over the zeros of $\zeta$. The chapter on elliptic functions uses theta functions of two variables. In the volumes on number theory, T1 gives Chebyshev's bounds for $\pi(x)$ by elementary means, and T3 proves the prime number theorem from @thm:gz-no-zeros-line. N8 proves the Poisson summation formula behind @prop:gz-theta. G6 builds the Riemann surface of a function element, the picture of @sec:gz-monodromy.
+N1, Chapter 12, studies $\Gamma$ on the real line, with Stirling's formula and Euler's constant. This chapter extends that work to the complex plane. The chapter on entire functions proves the product for the sine that @exr:gz-reflection-product uses, and Hadamard's factorization, which writes $\xi(s) = \frac12 s(s - 1) \Lambda(s)$ as a product over the zeros of $\zeta$. The chapter on elliptic functions uses theta functions of two variables. In the volumes on number theory, T1 gives Chebyshev's bounds for $\pi(x)$ by elementary means, and T3 proves the prime number theorem from @thm:gz-no-zeros-line. N8 proves the Poisson summation formula behind @prop:gz-theta. G6 builds the Riemann surfaces of $\sqrt z$, of $\log z$ and of the algebraic functions, the picture of @sec:gz-monodromy.
 
 ## Other books
 
