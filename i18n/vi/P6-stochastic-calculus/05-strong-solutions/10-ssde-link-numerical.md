@@ -1,5 +1,5 @@
 ---
-title: Liên hệ: các phương pháp số cho phương trình
+title: "Liên hệ: các phương pháp số cho phương trình"
 source: content/P6-stochastic-calculus/05-strong-solutions/10-ssde-link-numerical.md
 source_hash: "1c9e3501"
 translator: agent
