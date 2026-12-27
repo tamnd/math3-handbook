@@ -2,7 +2,7 @@
 title: The fast multipole method
 ---
 
-A curve with $N$ nodes gives a matrix with $N^2$ numbers. Each product with a vector takes $N^2$ multiplications, and an elimination takes about $\frac{2N^3}{3}$ operations. For $N = 10^5$ the matrix needs 80 gigabytes. But its entries are values of one simple function, the logarithm of a distance or a derivative of it. We now compute the products to a prescribed accuracy with a number of operations in proportion to $N$, and we never form the matrix.
+A curve with $N$ nodes gives a matrix with $N^2$ numbers. Each product with a vector takes $N^2$ multiplications, and an elimination takes about $\frac{2N^3}{3}$ operations. For $N = 10^5$ the matrix needs 80 gigabytes. But its entries are values of one simple function, the logarithm of a distance or a derivative of it. We now compute the products to a prescribed accuracy, and we never form the matrix. The operations grow only in proportion to $N$.
 
 The task is this. Let $z_1, \dots, z_N$ be points of the plane, written as complex numbers, with charges $q_1, \dots, q_N$. We want the $N$ sums
 $$ V_i = \sum_{j \ne i} q_j \log |z_i - z_j| , \qquad 1 \le i \le N . $$ {#eq:nyst-sums}
@@ -22,7 +22,7 @@ For $|w| < 1$ we have $\operatorname{Log}(1 - w) = -\sum_{k \ge 1} \frac{w^k}{k}
 $$ \sum_{k > p} \frac{A c^{-k}}{k} \le \frac{A}{p + 1} \cdot \frac{c^{-p-1}}{1 - \frac1c} = \frac{A \, c^{-p}}{(p + 1)(c - 1)} . $$
 :::
 
-This is a **[[multipole-expansion|multipole expansion]]**. The term $Q \log z$ is the potential of the whole charge at the center, $\frac{a_1}{z}$ is the field of a dipole, and the next terms belong to finer details of the cloud. Each further term divides the bound by $c$, and the number of charges does not occur. So $p + 1$ numbers replace the cloud, for all points outside the disc of radius $cR$ at once. The coefficients take $Np$ multiplications.
+This is a **multipole expansion**. The term $Q \log z$ is the potential of the whole charge at the center, $\frac{a_1}{z}$ is the field of a dipole, and the next terms belong to finer details of the cloud. Each further term divides the bound by $c$, and the number of charges does not occur. So $p + 1$ numbers replace the cloud, for all points outside the disc of radius $cR$ at once. The coefficients take $Np$ multiplications.
 
 ::: example ex:nyst-charges (One hundred charges)
 A random number generator gives 100 points in the unit disc and charges between $-1$ and 1. Here $A = 48.86$ and $Q = -2.67$. The table has the largest error of the real part at 360 points of the circle $|z| = 2$, and the bound of @thm:nyst-multipole with $c = 2$.
@@ -78,7 +78,7 @@ The first and the third translation have no error at all. If the first $p$ coeff
 
 Suppose that all points lie in a square with the side $s_0$. We divide it into four equal squares, each of them again into four, and so on, up to a level $L$ with $4^L$ squares. A square of the level $l$ has the side $s = 2^{-l} s_0$ and lies in the disc of radius $R = \frac{s}{\sqrt2}$ around its center.
 
-Two squares of one level are *near* if they touch or are equal. Each square has at most 9 near squares. The *far list* of a square $T$ has the squares of its level that are not near $T$ but whose parents are near the parent of $T$. The children of the near squares of the parent are at most 36 squares, and the near squares of $T$ are among them. So the far list has at most $36 - 9 = 27$ squares. At the edge of the large square there are fewer.
+Two squares of one level are *near* if they touch or are equal. Each square has at most 9 near squares. The *far list* of a square $T$ has the squares of its level that are not near $T$ but whose parents are near the parent of $T$. The children of the near squares of the parent are at most 36 squares, and the near squares of $T$ are among them. So the far list has at most $36 - 9 = 27$ squares. At the edge of the large square there are fewer. @fig:nyst-tree shows both lists of one square.
 
 ::: figure fig:nyst-tree {fig=n24-nyst-tree width=0.62}
 The lists of the black square on the level 4. The 9 near squares are the black one and the 8 dark ones, and the 27 squares of the far list are light. The thick lines are the squares of the level 3. All white squares were handled at the levels 2 and 3.
@@ -135,7 +135,7 @@ By part 1 of @lem:nyst-translations the expansions of the step 2 are the exact f
 For the last sentence take $p = \max \big( 2, \lceil \frac{\log(1/\varepsilon)}{\log c} \rceil \big)$. If $N < 16p$, then the double loop has at most $16Np$ terms.
 :::
 
-This is the **[[fast-multipole-method|fast multipole method]]** of L. Greengard and V. Rokhlin [@greengardrokhlin1987]. Rokhlin had used expansions of this kind for integral equations before [@rokhlin1985]. Since $\log c = .603$, one decimal digit takes $3.8$ terms by the bound.
+This is the **fast multipole method** of L. Greengard and V. Rokhlin [@greengardrokhlin1987]. Rokhlin had used expansions of this kind for integral equations before [@rokhlin1985]. Since $\log c = .603$, one decimal digit takes $3.8$ terms by the bound.
 
 ::: example ex:nyst-fast (The fast method against the double loop)
 The points are uniform in the unit square, the charges are uniform in $(-1, 1)$, and $L$ is chosen as in the theorem, but at least 2. The error is the largest one over all $N$ points, divided by $A$. The bound @eq:nyst-fast-error is $5.3 \cdot 10^{-4}$ for $p = 10$ and $6.6 \cdot 10^{-7}$ for $p = 20$. The times are seconds on one core of our test machine, and only their growth is of interest.
@@ -149,7 +149,7 @@ The points are uniform in the unit square, the charges are uniform in $(-1, 1)$,
 | 4000 | 20 | 3 | 1 913 116 | 1272 | $5.0 \cdot 10^{-12}$ | .11 | .99 |
 | 16000 | 20 | 4 | 8 252 388 | 6900 | $3.8 \cdot 10^{-12}$ | .48 | 14.3 |
 
-Four times as many points take about 16 times as long for the double loop and 4 to 6 times as long for the fast method. The double loop for 16000 points has 256 million pairs. The errors are much smaller than the bound, which is made for the worst places of all charges at once.
+Four times as many points take about 16 times as long for the double loop and 4 to 6 times as long for the fast method (@fig:nyst-cost). The double loop for 16000 points has 256 million pairs. The errors are much smaller than the bound, which is made for the worst places of all charges at once.
 :::
 
 ::: figure fig:nyst-cost {fig=n24-nyst-cost width=0.62}

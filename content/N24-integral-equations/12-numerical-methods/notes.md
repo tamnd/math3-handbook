@@ -18,9 +18,9 @@ Quadrature by expansion is from 2013 [@klockner2013]. The article has a theorem 
 
 We proved the bounds for the fast method with evenly spread points. For uneven points @sec:nyst-multipole only names the result, and for quadrature by expansion with its rule for the distance we gave the source. In space the powers of $z$ are replaced by spherical harmonics, and the tree has cubes in place of squares.
 
-The volumes C1 and C3 treat the linear systems in general (@sec:nyst-link-condition, @sec:nyst-link-gmres). The planned volume C26 on randomized linear algebra finds low ranks without a formula for the kernel.
+The volumes C1 and C3 treat the linear systems in general. The planned volume C26 on randomized linear algebra finds low ranks without a formula for the kernel.
 
-An equation of the first kind with a smooth kernel is outside this chapter. More nodes make it worse, as the table in @sec:nyst-link-condition shows, and @sec:hske-tikhonov has the remedy.
+An equation of the first kind with a smooth kernel is outside this chapter. More nodes make the condition of its matrix worse, and @sec:hske-tikhonov has the remedy.
 
 ## Other books
 

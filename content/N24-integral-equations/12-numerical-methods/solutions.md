@@ -36,7 +36,7 @@ title: Solutions
 
 ::: answer chk:nyst-logarithm
 1. For $m \le 8$, because $\cos 8s$ is in the space $\mathcal{T}_8$. All values of $\sin 8s$ at the nodes are 0, so the rule gives 0. The exact value is $-\frac{2\pi}{8} \sin 8t$, and this is 0 at a node too. Between the nodes the rule is wrong for this function.
-2. For the capacity 1 the equation $S_0 \psi = 0$ has a solution $\psi \ne 0$. Then $I - H$ in the proof of @thm:nyst-log-convergence is not one to one. The matrices are singular or have inverses with very large norms.
+2. For the capacity 1 the equation $S_0 \psi = 0$ has a solution $\psi \ne 0$. Then $I - H$ in the proof of @thm:nyst-log-convergence is not one to one. The matrices are singular or have inverses with large norms.
 3. The first step is $10^{-4}$, and the last one is $1 - .9^4 = .344$.
 :::
 

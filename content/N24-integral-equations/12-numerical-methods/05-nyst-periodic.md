@@ -57,7 +57,7 @@ $$ T_N(d \varphi_N) - \int_0^{2\pi} d \varphi \, dt = T_N \big( d (\varphi_N - \
 The first term is at most $2\pi \max |d| \, \lVert \varphi_N - \varphi \rVert$, and the second one has the bound of the strip $|\operatorname{Im} t| < a'$.
 :::
 
-This proves that the algorithm @alg:layr-dirichlet for the Dirichlet problem converges, and how fast. Its equation $(K - \frac12) \varphi = f$ is $\varphi = 2K\varphi - 2f$, and it has exactly one solution by @thm:layr-dirichlet. If $\gamma$ has $p + 2$ continuous derivatives, then the kernel has $p$. To see this near the diagonal, divide the numerator and the denominator of the kernel by $(t - \tau)^2$ and write both quotients with Taylor's formula. The denominator is then not 0, since $\gamma' \ne 0$.
+This proves that @alg:layr-dirichlet for the Dirichlet problem converges, and how fast. Its equation $(K - \frac12) \varphi = f$ is $\varphi = 2K\varphi - 2f$, and it has exactly one solution by @thm:layr-dirichlet. If $\gamma$ has $p + 2$ continuous derivatives, then the kernel has $p$. To see this near the diagonal, divide the numerator and the denominator of the kernel by $(t - \tau)^2$ and write both quotients with Taylor's formula. The denominator is then not 0, since $\gamma' \ne 0$.
 
 ::: example ex:nyst-ellipse (The ellipse of Section 5.1)
 The kernel @eq:layr-ellipse-kernel of the ellipse with the half axes $A > B$ has a pole where $\cos(t + \tau) = \frac{A^2 + B^2}{A^2 - B^2}$. This means $e^{\pm i(t + \tau)} = \frac{A + B}{A - B}$. So
@@ -81,7 +81,7 @@ The condition number of the matrix for the ellipse is $3.33$ in the maximum norm
 
 The width is the smaller one of the widths of the kernel and of the data. If $f(x) = \log |x - p|$ with a point $p$ outside the ellipse, then $f$ has a singularity where $\gamma(t) = p$ for a complex $t$, and @eq:nyst-inner-width with $z = p_1 + ip_2$ gives its distance. A point $p$ close to the curve makes the strip narrow, as an inner point does.
 
-In practice nobody computes the width first. A program takes $N$, $2N$, $4N$ and so on until two results agree. If the error is $C e^{-aN}$, then the difference between the results for $N$ and $2N$ is almost the whole error of the first one, and the second one has about two times as many right digits. For a curve with corners this test shows slow convergence, and @sec:nyst-logarithm has better nodes for it.
+In practice nobody computes the width first. A program takes $N$, $2N$, $4N$ and so on until two results agree. If the error is $C e^{-aN}$, then the difference between the results for $N$ and $2N$ is almost the whole error of the first one. The second one has about two times as many right digits. For a curve with corners this test shows slow convergence, and @sec:nyst-logarithm has better nodes for it.
 
 ::: check chk:nyst-periodic
 1. For which $m$ does the rule with $N = 8$ steps integrate $\cos mt$ exactly?

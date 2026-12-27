@@ -2,7 +2,7 @@
 title: Kernels with a singularity
 ---
 
-If $k(x, y)$ is infinite for $x = y$, then the matrix of @eq:nyst-system has no diagonal. The logarithm of the single layer potential, the kernels $(t - s)^{-\alpha}$ of Volterra and Abel, and a corner of a curve all need something new. The idea is the same in the first two cases. We split the kernel into a singular factor that we know and a smooth factor. Then we replace only the smooth factor by a simple function, and we integrate the product with the singular factor exactly. This is **[[product-integration|product integration]]**. For an unknown function that is not smooth at a known place, we move the nodes to this place.
+If $k(x, y)$ is infinite for $x = y$, then the matrix of @eq:nyst-system has no diagonal. The logarithm of the single layer potential, the kernels $(t - s)^{-\alpha}$ of Volterra and Abel, and a corner of a curve all need something new. The idea is the same in the first two cases. We split the kernel into a singular factor that we know and a smooth factor. Then we replace only the smooth factor by a simple function, and we integrate the product with the singular factor exactly. This is **product integration**. For an unknown function that is not smooth at a known place, we move the nodes to this place.
 
 ## Weights for the logarithm
 
@@ -31,7 +31,7 @@ By the inequality of Cauchy and Schwarz $\big( \sum_j |R_j(t)| \big)^2 \le 2n \c
 3. In the same way the square of $\sum_j |R_j(t) - R_j(t')|$ is at most $8\pi^2 \sum_{m \ge 1} \frac{1}{m^2} \max_{\pm} |e^{\pm imt} - e^{\pm imt'}|^2 \le 8 \pi^2 \sum_{m \ge 1} \frac{\min(4, m^2 \delta^2)}{m^2}$ with $\delta = |t - t'|$. This series converges uniformly in $\delta$, and each term tends to 0 for $\delta \to 0$.
 :::
 
-This is **[[logarithmic-quadrature|quadrature for a logarithmic kernel]]**. The weights go back to E. Martensen and R. Kussmaul [@martensen1963; @kussmaul1969]. They depend on $t - t_j$ only. For $n = 2$ and $t = t_0$ they are $-\frac{5\pi}{4}$, $\frac\pi4$, $\frac{3\pi}{4}$ and $\frac\pi4$ (@exr:nyst-weights-four). In a program they are one loop:
+This is **quadrature for a logarithmic kernel**. The weights go back to E. Martensen and R. Kussmaul [@martensen1963; @kussmaul1969]. They depend on $t - t_j$ only. For $n = 2$ and $t = t_0$ they are $-\frac{5\pi}{4}$, $\frac\pi4$, $\frac{3\pi}{4}$ and $\frac\pi4$ (@exr:nyst-weights-four). In a program they are one loop:
 
 ```go file=examples/N24/nystrom/logarithm.go region=weight
 sum := 0.0
@@ -85,7 +85,7 @@ for i := range a {
 :::
 
 ::: example ex:nyst-symm (Symm's equation on the ellipse)
-Let $\gamma(t) = (2 \cos t, \sin t)$ and $f = e^{x_1} \cos x_2$. The capacity is $\frac32$ (@sec:layr-exterior). Here the solution is known. With $\rho = \frac13$ we have $|q(t, s)| = \frac32 |1 - \rho e^{i(t+s)}|$, and @eq:nyst-symm-split gives
+Let $\gamma(t) = (2 \cos t, \sin t)$ and $f = e^{x_1} \cos x_2$. The capacity is $\frac32$ (@ex:layr-capacity-ellipse). Here the solution is known. With $\rho = \frac13$ we have $|q(t, s)| = \frac32 |1 - \rho e^{i(t+s)}|$, and @eq:nyst-symm-split gives
 $$ \cos mt \mapsto \frac{1 + \rho^m}{2m} \cos mt , \qquad \sin mt \mapsto \frac{1 - \rho^m}{2m} \sin mt , \qquad 1 \mapsto -\log \tfrac32 . $$ {#eq:nyst-symm-ellipse}
 So each Fourier coefficient of $F$ is divided by one number. The table has the largest error of $g$ at the nodes, where $\max |g| = 12.4$, and the error of the potential at $(.5, .3)$. The last columns have the condition numbers in the maximum norm. The matrix of the second kind is the one of $K - \frac12$ on the same nodes.
 
@@ -197,7 +197,7 @@ for i := 1; i < len(t); i++ {
 return u
 ```
 
-If $u$ has two continuous derivatives, then the error is $O(d^2)$ for the longest step $d$. But the solutions of such equations are in general not smooth at 0. The function $u = e^t \operatorname{erfc} \sqrt t$ of @ex:volt-erfc is like $1 - \frac{2}{\sqrt\pi} \sqrt t$ there. A linear function on the first step cannot follow this. A **[[graded-mesh|graded mesh]]** has short steps where the solution is not smooth:
+If $u$ has two continuous derivatives, then the error is $O(d^2)$ for the longest step $d$. But the solutions of such equations are in general not smooth at 0. The function $u = e^t \operatorname{erfc} \sqrt t$ of @ex:volt-erfc is like $1 - \frac{2}{\sqrt\pi} \sqrt t$ there. A linear function on the first step cannot follow this. A **graded mesh** has short steps where the solution is not smooth:
 $$ t_i = T \Big( \frac im \Big)^r , \qquad 0 \le i \le m , \quad r \ge 1 . $$ {#eq:nyst-graded}
 Suppose that $|u(t) - u(0)| \le C t^\beta$ and $|u''(t)| \le C t^{\beta - 2}$ with $0 < \beta < 1$. If $r \ge \frac2\beta$, then the error of the linear interpolation is $O(m^{-2})$, as if $u$ were smooth (@exr:nyst-graded). For $\beta = \frac12$ this is $r = 4$.
 
@@ -213,7 +213,7 @@ The equation $u(t) = 1 - \int_0^t \frac{u(s)}{\sqrt{\pi (t - s)}} \, ds$ on $[0,
 With $r = 4$ two times as many steps divide the error by 4. This is what the proposition and the exercise prove. With $r = 1$ the factor is 2. At the points of the mesh the method is better than its proof: the exponent $r = 2$ is enough here, though the interpolation error is then only $O(m^{-1})$.
 :::
 
-Abel's equation of the first kind can use the same weights. Take $\int_0^t (t - s)^{-1/2} u(s) \, ds = f(t)$ on $[0, 1]$ with $u = e^t$, so $f(t) = \sqrt\pi \, e^t \operatorname{erf} \sqrt t$. The algorithm @alg:abeq-invert with step functions has the errors $1.9 \cdot 10^{-2}$, $8.7 \cdot 10^{-3}$, $4.3 \cdot 10^{-3}$ and $2.1 \cdot 10^{-3}$ for 10, 20, 40 and 80 equal steps, at the middle points of the steps. With linear functions and the known value $u(0) = 1$ the errors at the points of the mesh are $2.1 \cdot 10^{-3}$, $5.4 \cdot 10^{-4}$, $1.4 \cdot 10^{-4}$ and $3.4 \cdot 10^{-5}$. These are results of a program. The proof above is for equations of the second kind.
+Abel's equation of the first kind can use the same weights. Take $\int_0^t (t - s)^{-1/2} u(s) \, ds = f(t)$ on $[0, 1]$ with $u = e^t$, so $f(t) = \sqrt\pi \, e^t \operatorname{erf} \sqrt t$. With step functions (@alg:abeq-invert) the errors are $1.9 \cdot 10^{-2}$, $8.7 \cdot 10^{-3}$, $4.3 \cdot 10^{-3}$ and $2.1 \cdot 10^{-3}$ for 10, 20, 40 and 80 equal steps, at the middle points of the steps. With linear functions and the known value $u(0) = 1$ the errors at the points of the mesh are $2.1 \cdot 10^{-3}$, $5.4 \cdot 10^{-4}$, $1.4 \cdot 10^{-4}$ and $3.4 \cdot 10^{-5}$. These are results of a program. The proof above is for equations of the second kind.
 
 ## Corners
 

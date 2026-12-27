@@ -139,7 +139,7 @@ $$ u = D\varphi + \int_\Gamma \varphi \, ds + \Big( \int_{\Gamma_1} \varphi \, d
 1. Write down the equation for $\varphi$ on $\Gamma$, and show that it has exactly one solution $\varphi \in C(\Gamma)$ for each $f \in C(\Gamma)$.
 2. Use the angle on each circle as the parameter. Find the kernels, and find a strip for the angle in which they are holomorphic. How does its width depend on $\delta$?
 3. Suppose that $f$ extends to a holomorphic function in this strip on both circles, with a bound $F$. Let $\Lambda \ge 1$ be a bound for the norm of the inverse operator of the equation. How many nodes on each circle are enough for an error of at most $\varepsilon F$ in $\varphi$?
-4. Write a program and test your answer for some values of $\delta$. How large is the error of $u$ at the point $(0, 2)$, which is not close to the gap? What would you change in the method for a very small $\delta$?
+4. Write a program and test your answer for some values of $\delta$. How large is the error of $u$ at the point $(0, 2)$, which is not close to the gap? What would you change in the method for $\delta = 10^{-6}$?
 
 There is more than one good answer to parts 3 and 4.
 :::

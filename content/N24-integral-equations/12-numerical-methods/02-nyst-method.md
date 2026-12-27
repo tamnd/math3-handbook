@@ -4,7 +4,7 @@ title: Nyström's method
 
 Let $k$ be a continuous function on $[a, b]^2$, real or complex, and let $(Ku)(x) = \int_a^b k(x, y) u(y) \, dy$. Take a rule with different nodes $x_1, \dots, x_n$ in $[a, b]$ and real weights $w_1, \dots, w_n$. In the operator $K$ we replace the integral by the rule. This gives the operator
 $$ (K_n u)(x) = \sum_{j=1}^n w_j \, k(x, x_j) \, u(x_j) , \qquad u \in C[a, b] . $$ {#eq:nyst-operator}
-**[[nystrom-method|Nyström's method]]** solves $u_n - K_n u_n = g$ in place of $u - Ku = g$. A parameter $\lambda$ as in Chapter 2 is a part of $k$ here.
+The **Nyström method**, or Nyström's method, solves $u_n - K_n u_n = g$ in place of $u - Ku = g$. A parameter $\lambda$ as in Chapter 2 is a part of $k$ here.
 
 The operator $K_n$ needs the values of $u$ at single points. So we work in $C[a, b]$ with the maximum norm. A function in $L^2(a, b)$ has no values at points, and $K_n$ makes no sense there. On $C[a, b]$ the operator is bounded, and
 $$ \lVert K_n \rVert = \max_{a \le x \le b} \, \sum_{j=1}^n |w_j| \, |k(x, x_j)| . $$ {#eq:nyst-operator-norm}

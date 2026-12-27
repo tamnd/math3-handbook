@@ -7,7 +7,7 @@ Let a convergent sequence of rules on $[a, b]$ be given, as in @sec:fdet-series.
 Let $K_n$ be the operators @eq:nyst-operator of these rules. They do not converge to $K$ in the norm. They have two weaker properties, and together these are enough.
 
 ::: definition def:nyst-collectively-compact (Collectively compact)
-Let $X$ be a Banach space. A sequence of operators $K_n \in B(X)$ is **[[collectively-compact|collectively compact]]** if the set
+Let $X$ be a Banach space. A sequence of operators $K_n \in B(X)$ is **collectively compact** if the set
 $$ \mathcal{S} = \{ K_n u : n \ge 1 , \; u \in X , \; \lVert u \rVert \le 1 \} $$
 has a compact closure.
 :::

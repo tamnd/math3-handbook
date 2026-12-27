@@ -6,7 +6,7 @@ Nyström's method replaces the integral. The other large family of methods keeps
 
 ## Projection methods
 
-Let $X$ be a Banach space. A *projection* is an operator $P \in B(X)$ with $P^2 = P$. Let $P_n$ be projections whose ranges $X_n$ have finite dimension. The **[[projection-method|projection method]]** for $u - Ku = g$ is the equation
+Let $X$ be a Banach space. A *projection* is an operator $P \in B(X)$ with $P^2 = P$. Let $P_n$ be projections whose ranges $X_n$ have finite dimension. The **projection method** for $u - Ku = g$ is the equation
 $$ u_n - P_n K u_n = P_n g . $$ {#eq:nyst-projection}
 Each solution lies in $X_n$, since $u_n = P_n(g + Ku_n)$. In a basis of $X_n$ it is a system with as many equations as unknowns.
 

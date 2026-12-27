@@ -4,7 +4,7 @@ title: How fast the error falls
 
 By @thm:nyst-anselone the error of $u_n$ is at most a constant times the error of the rule for the functions $y \mapsto k(x, y) u(y)$. The kernel $k$ is given, but $u$ is unknown. So we have to show that $u$ is as smooth as the data. This is simple, because $u = g + Ku$, and the variable $x$ stands only in $g$ and in the kernel.
 
-We use one remark several times. The error of a rule is a linear function of $f$. If $f$ is complex, we multiply it by a number of modulus 1 so that the error becomes real. Then the error is the one of the real part. So the bounds $\frac{(b-a) h^2}{12} \max |f''|$ of @thm:trapezoidal-error and $\frac{(b-a) h^4}{180} \max |f^{(4)}|$ of @thm:simpson-error hold for complex functions too, and so does the bound of @prop:num-trapezoid-expansion.
+We use one remark several times. The error of a rule is a linear function of $f$. If $f$ is complex, we multiply it by a complex $\omega$ with $|\omega| = 1$ so that the error becomes real. Then the error is the one of the real part. So the bounds $\frac{(b-a) h^2}{12} \max |f''|$ of @thm:trapezoidal-error and $\frac{(b-a) h^4}{180} \max |f^{(4)}|$ of @thm:simpson-error hold for complex functions too, and so does the bound of @prop:num-trapezoid-expansion.
 
 For the rules of Gauss we need two facts. Let $P_n$ be the Legendre polynomial of degree $n$ on $[a, b]$. The nodes are its zeros, and the weights are the integrals of the $n$ polynomials $\ell_j$ of degree $n - 1$ with $\ell_j(x_i) = \delta_{ij}$. A polynomial $f$ of degree less than $2n$ is $f = q P_n + r$ with $q$ and $r$ of degree less than $n$. The integral of $q P_n$ is 0, so the rule is exact for $f$. The choice $f = \ell_j^2$ shows that $w_j = \int_a^b \ell_j^2 > 0$.
 
@@ -18,7 +18,7 @@ Let $k$ be continuous on $[a, b]^2$, and suppose that $u - Ku = 0$ has only the 
 1. Let $k$ and $g$ have continuous derivatives up to the order 2. For the trapezoid rule with the step $h = \frac{b - a}{n}$ we have $\lVert u_n - u \rVert \le C h^2$.
 2. Let $k$ and $g$ have continuous derivatives up to the order 4. For Simpson's rule $\lVert u_n - u \rVert \le C h^4$. For the trapezoid rule
 $$ \lVert u_n - u - h^2 v \rVert \le C h^4 , \qquad v - Kv = w , \qquad w(x) = \frac{1}{12} \Big[ \frac{\partial}{\partial y} \big( k(x, y) u(y) \big) \Big]_{y=a}^{y=b} . $$ {#eq:nyst-expansion}
-3. Let $\rho > 1$. Suppose that $g$ extends to a bounded holomorphic function on $E$, that $k$ extends to a continuous function on $E \times [a, b]$ that is holomorphic in the first variable, and that for each $x \in [a, b]$ the function $k(x, \cdot)$ extends to a holomorphic function on $E$. Let both extensions be bounded by $M$. Then $u$ extends to a bounded holomorphic function on $E$, and for the rule of Gauss with $n$ nodes
+3. Let $\rho > 1$. Suppose that $g$ extends to a bounded holomorphic function on $E$, and $k$ to a continuous function on $E \times [a, b]$ that is holomorphic in the first variable. Suppose also that for each $x \in [a, b]$ the function $k(x, \cdot)$ extends to a holomorphic function on $E$. Let both extensions of $k$ be bounded by $M$. Then $u$ extends to a bounded holomorphic function on $E$, and for the rule of Gauss with $n$ nodes
 $$ \lVert u_n - u \rVert \le C \rho^{-2n} . $$
 :::
 
