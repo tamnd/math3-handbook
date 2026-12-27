@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-cnvs-strong.py in Vietnamese.
+alt:
+  p5-cnvs-strong: "Ba đồ thị giảm theo tốc độ từ 0.5 đến 0.7, và một đường thẳng đứng nét đứt tại dung lượng 0.531. Mỗi đồ thị bằng 1 cho đến một tốc độ lớn hơn dung lượng, rồi giảm xuống gần 0. Đồ thị nét mảnh cho độ dài 1000 giảm chậm và bắt đầu giảm ở gần 0.57. Đồ thị cho 10000 dốc hơn, và đồ thị nét đậm cho 100000 nằm sát đường nét đứt."

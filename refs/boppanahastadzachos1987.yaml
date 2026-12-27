@@ -1,0 +1,12 @@
+key: boppanahastadzachos1987
+type: article
+authors: [Ravi B. Boppana, Johan Håstad, Stathis Zachos]
+title: "Does co-NP have short interactive proofs?"
+journal: Information Processing Letters
+volume: 25
+number: 2
+year: 1987
+pages: 127-132
+doi: 10.1016/0020-0190(87)90232-8
+open: false
+note: Proves that the polynomial hierarchy stops at its second level if each set in coNP has an interactive proof with a constant number of rounds.

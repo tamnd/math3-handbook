@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-cnvs-coupling.py in Vietnamese.
+alt:
+  p5-cnvs-coupling: "Các cột trên năm chữ cái. Trên mỗi chữ cái có một cột tô màu cho số nhỏ hơn trong hai xác suất p và q. Trên các chữ cái 2 và 3, một ô có chữ p nằm ở trên cùng, và trên các chữ cái 1 và 4 là một ô có chữ q. Trên chữ cái 5, hai xác suất bằng nhau và không có ô nào."

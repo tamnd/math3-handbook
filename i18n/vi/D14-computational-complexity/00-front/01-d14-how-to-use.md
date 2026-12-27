@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/D14-computational-complexity/00-front/01-d14-how-to-use.md
-source_hash: "9f1e6369"
+source_hash: "9626e530"
 translator: agent
 reviewed_by: ""
 ---

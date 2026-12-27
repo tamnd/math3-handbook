@@ -1,0 +1,12 @@
+key: shamir1992
+type: article
+authors: [Adi Shamir]
+title: "IP = PSPACE"
+journal: Journal of the ACM
+volume: 39
+number: 4
+year: 1992
+pages: 869-877
+doi: 10.1145/146585.146609
+open: false
+note: Proves that the sets with interactive proofs are the sets that a machine decides in polynomial space.
