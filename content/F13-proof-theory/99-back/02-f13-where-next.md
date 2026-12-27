@@ -2,11 +2,11 @@
 title: Where to go next
 ---
 
-You can now take a theory and ask five questions. By which induction can we prove that it is consistent? Which functions does it prove to be total? Which true statements can it not prove? Which programs are in its proofs? Can a weaker theory prove the same statements of a simple form? For Peano arithmetic this book answered all five, and most of the answers came from derivations without cuts. For stronger theories some of the answers are not known. These questions lead to several other books.
+You can now take a theory and ask five questions. By which induction can we prove that it is consistent? Which ordinals does it prove to be well-ordered? Which functions does it prove to be total? Which true statements on finite things can it not prove? Over which weaker theory is it conservative? For Peano arithmetic this book answered all five, and most of the answers came from derivations without cuts. For stronger theories some of the answers are not known. These questions lead to several other books.
 
 ## F20 Reverse Mathematics
 
-Chapter 10 has five theories of numbers and sets, and one theorem of mathematics for each. The planned volume F20 Reverse Mathematics takes theorem after theorem and asks which axioms it needs. For each theorem it proves the axiom back from the theorem. Its milestone is the theorem of Liu: the theorem of Ramsey for pairs and two colours does not imply the weak lemma of König. It also needs G1.
+Chapter 10 has five theories of numbers and sets, and for each of the four stronger ones a theorem of mathematics that is equivalent to it. The planned volume F20 Reverse Mathematics takes theorem after theorem and asks which axioms it needs. For most of them it proves the axiom back from the theorem. Its milestone is the theorem of Liu: the theorem of Ramsey for pairs and two colours does not imply the weak lemma of König. It also needs G1.
 
 ## F22 Proof Mining
 
