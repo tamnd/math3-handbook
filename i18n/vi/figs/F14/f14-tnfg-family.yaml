@@ -1,0 +1,3 @@
+# The alt text of figs/F14/f14-tnfg-family.py in Vietnamese.
+alt:
+  f14-tnfg-family: "Một bảng có hai hàng c và t. Cột đầu có một tam giác với các đỉnh 1 ở trên, 2 ở dưới bên trái và 3 ở dưới bên phải. Với c, ba mũi tên cong đưa 1 đến 2, 2 đến 3 và 3 đến 1. Với t, một trục đối xứng thẳng đứng nét đứt đi qua 1, và một mũi tên hai đầu nối 2 và 3. Các cột tiếp theo là K, L và V, với một mũi tên xám cho một vectơ v và một mũi tên màu cho ảnh của v. Trên đường thẳng K, cả hai phần tử giữ nguyên v. Trên đường thẳng L, phần tử c giữ nguyên v, còn t đảo chiều v. Trong mặt phẳng V, phần tử c quay v một góc 120 độ, còn t lấy đối xứng của v."

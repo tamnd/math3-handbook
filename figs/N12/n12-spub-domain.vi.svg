@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.81pt" height="134.32pt" viewBox="0 0 377.81 134.32">
 <!-- figure n12-spub-domain from figs/N12/n12-spub-domain.py, function domain; fig:spub-domain -->
-<metadata id="m3-figure">{"name": "n12-spub-domain", "source": "figs/N12/n12-spub-domain.py", "function": "domain", "labels": ["fig:spub-domain"], "sha256": "27a051683268460c87eb4586206bbee65ddd5a8f395fa10455141283b0e5fa74", "alt": "Two panels. Left: two decreasing densities on [0, 40] on a logarithmic scale; the density of x has a spike at 0 and falls along a nearly straight line, the density of y starts at 1.5 and bends, falling like a power, and lies above the other beyond lambda = 32. Right: the partial integrals of lambda squared up to 400. The curve for x levels off at 3 pi^2, about 29.6, marked by a dashed line; the curve for y keeps rising like a square root."}</metadata>
+<metadata id="m3-figure">{"name": "n12-spub-domain", "source": "figs/N12/n12-spub-domain.py", "function": "domain", "labels": ["fig:spub-domain"], "sha256": "27a051683268460c87eb4586206bbee65ddd5a8f395fa10455141283b0e5fa74", "alt": "Hai phần. Bên trái: hai mật độ giảm trên [0, 40] trên thang lôgarit; mật độ của x có một đỉnh nhọn tại 0 và giảm theo một đường gần như thẳng, mật độ của y bắt đầu ở 1.5 rồi cong đi, giảm như một lũy thừa, và nằm trên đường kia khi lambda lớn hơn 32. Bên phải: các tích phân riêng phần của lambda bình phương cho tới 400. Đường cong của x ổn định ở 3 pi^2, khoảng 29.6, được đánh dấu bằng một đường nét đứt; đường cong của y tiếp tục tăng như một căn bậc hai."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

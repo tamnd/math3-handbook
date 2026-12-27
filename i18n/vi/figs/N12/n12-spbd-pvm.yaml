@@ -1,2 +1,4 @@
 # The labels of figs/N12/n12-spbd-pvm.py in Vietnamese.
 '(b)~$M_x$ and the function $1$': '(b)~$M_x$ và hàm $1$'
+alt:
+  n12-spbd-pvm: 'Hai phần. Bên trái: một hàm bậc thang bằng 0 cho tới 0.2, nhảy lên 1/4, rồi tại 0.5 nhảy lên 3/4 và tại 0.9 nhảy lên 1. Bên phải: một đường dốc bằng 0 với lambda âm, tăng theo đường thẳng từ 0 đến 1 trên [0, 1], rồi giữ nguyên ở 1.'

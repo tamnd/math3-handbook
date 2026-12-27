@@ -1,3 +1,5 @@
 # The labels of figs/G17/g17-catz-cn.py in Vietnamese.
 '(a)~the disc model': '(a)~mô hình đĩa'
 '(b)~the plane': '(b)~mặt phẳng'
+alt:
+  g17-catz-cn: 'Bên trái: một tam giác với các góc p, x và y trong một đĩa, có các cạnh cong vào phía trong, và một đường tô màu có độ dài 2.65 từ p đến trung điểm m của cạnh dưới. Bên phải: tam giác trong mặt phẳng có cùng các cạnh đó. Ở đó đường tô màu có độ dài 3.68.'

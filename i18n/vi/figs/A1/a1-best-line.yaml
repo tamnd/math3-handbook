@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-best-line.py in Vietnamese.
 '(a)~PCA: $\sum d_i^2 = 4$': '(a)~PCA: $\sum d_i^2 = 4$'
 '(b)~regression: $\sum g_i^2 = 7.2$': '(b)~hồi quy: $\sum g_i^2 = 7.2$'
+alt:
+  a1-best-line: 'Hai phần với cùng năm điểm. Bên trái: đường thẳng y = x + 1 và các đoạn vuông góc ngắn từ các điểm đến nó. Bên phải: một đường thẳng thoải hơn y = 0.8x + 1.8 với các đoạn thẳng đứng từ các điểm đến nó, một đường nét đứt dốc hơn, và một đường mảnh ở giữa hai đường đó; cả ba đường thẳng cắt nhau tại điểm (4, 5).'

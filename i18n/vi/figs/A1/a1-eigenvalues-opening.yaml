@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-eigenvalues-opening.py in Vietnamese.
 (a)~before: (a)~trước
 (b)~after $A$: (b)~sau $A$
+alt:
+  a1-eigenvalues-opening: 'Hai phần. Bên trái: một lưới ô vuông với hai đường thẳng qua gốc tọa độ và ba mũi tên ngắn. Bên phải: lưới sau khi áp dụng ma trận, bị xiên đi; các mũi tên trên hai đường thẳng giãn ra dọc theo chúng, mũi tên thứ ba rời khỏi đường thẳng của mình.'

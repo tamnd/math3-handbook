@@ -1,2 +1,4 @@
 # The labels of figs/N12/n12-mmax-coulomb.py in Vietnamese.
 '(a)~$\varphi_R$ for $R = 1, 2, 4, 8$': '(a)~$\varphi_R$ với $R = 1, 2, 4, 8$'
+alt:
+  n12-mmax-coulomb: 'Hai phần. Bên trái: bốn bướu theo r từ 0 đến 17, có giá trên (1, 2), (2, 4), (4, 8) và (8, 16), mỗi bướu thấp hơn và rộng hơn bướu trước. Bên phải: đường cong R_0/(2R) - 1 theo log2(R/R_0) từ -2 đến 4, giảm từ 1 qua 0 tại R = a/b về phía -1, với bốn chấm tại R_0, R_1, R_2, R_3 ở các độ cao -1/2, -3/4, -7/8 và -15/16, tất cả nằm trên hoặc dưới một đường nét đứt ở -1/2.'

@@ -1,0 +1,12 @@
+key: trevisanetal2000
+type: article
+authors: [Luca Trevisan, Gregory B. Sorkin, Madhu Sudan, David P. Williamson]
+title: "Gadgets, Approximation, and Linear Programming"
+journal: SIAM Journal on Computing
+volume: 29
+number: 6
+year: 2000
+pages: 2074-2097
+doi: 10.1137/S0097539797328847
+open: false
+note: "Finds gadgets for reductions by linear programming, and with the results of Håstad the factor 16/17 + ε for MAX-CUT."

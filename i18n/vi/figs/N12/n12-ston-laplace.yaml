@@ -1,2 +1,4 @@
 # The labels of figs/N12/n12-ston-laplace.py in Vietnamese.
 '(a)~$e^{-t}$ and $e^{-t} \cos 3t$': '(a)~$e^{-t}$ và $e^{-t} \cos 3t$'
+alt:
+  n12-ston-laplace: 'Hai phần. Bên trái: trên [0, 8], đường cong giảm exp(-t) và dao động tắt dần exp(-t) cos 3t nằm bên trong nó. Bên phải: trong mặt phẳng phức, một đường cong bắt đầu từ 0, vòng ra tới phần thực 0.28 và phần ảo 0.41, rồi xoắn vào điểm được đánh dấu 0.1 + 0.3i.'

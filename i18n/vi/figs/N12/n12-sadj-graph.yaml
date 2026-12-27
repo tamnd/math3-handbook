@@ -1,0 +1,3 @@
+# The words of figs/N12/n12-sadj-graph.py in Vietnamese.
+alt:
+  n12-sadj-graph: 'Hai phần. Bên trái: trong mặt phẳng, đường thẳng y = x/2, là đồ thị của A và cũng là đồ thị của A*, và đường thẳng y = -2x, là ảnh của nó qua J, tức là đồ thị quay đi một góc vuông; một dấu góc vuông nằm ở gốc tọa độ. Bên phải: các chấm (x_n, A x_n) dịch sang trái về phía điểm (0, z) trên trục đứng, được đánh dấu bằng một chấm rỗng; bao đóng của đồ thị chứa điểm này, nên nó không là một đồ thị.'

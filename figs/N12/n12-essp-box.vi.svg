@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.09pt" height="142.96pt" viewBox="0 0 378.09 142.96">
 <!-- figure n12-essp-box from figs/N12/n12-essp-box.py, function box; fig:essp-box -->
-<metadata id="m3-figure">{"name": "n12-essp-box", "source": "figs/N12/n12-essp-box.py", "function": "box", "labels": ["fig:essp-box"], "sha256": "cdd7742b18e66a953f1729bf672b9c1a1a9bf9e419aff762d96f4e066ab713ae", "alt": "Two panels. Left: against L from 0.5 to 12, six falling curves of eigenvalues; the lowest two level off at the dashed lines -4 and -1, the others come down from the top and flatten towards 0. Right: on a log scale from 1e-9 to 10, the distances of the two lowest eigenvalues from their limits against L from 1 to 8: two straight falling lines, the steeper one for the lowest eigenvalue, each next to a dotted line of its slope."}</metadata>
+<metadata id="m3-figure">{"name": "n12-essp-box", "source": "figs/N12/n12-essp-box.py", "function": "box", "labels": ["fig:essp-box"], "sha256": "cdd7742b18e66a953f1729bf672b9c1a1a9bf9e419aff762d96f4e066ab713ae", "alt": "Hai phần. Bên trái: theo L từ 0.5 đến 12, sáu đường cong giảm của các trị riêng; hai đường thấp nhất ổn định ở các đường nét đứt -4 và -1, các đường khác đi từ trên xuống và phẳng dần về phía 0. Bên phải: trên thang lôgarit từ 1e-9 đến 10, khoảng cách từ hai trị riêng thấp nhất tới giới hạn của chúng theo L từ 1 đến 8: hai đường thẳng đi xuống, đường dốc hơn ứng với trị riêng thấp nhất, mỗi đường ở cạnh một đường chấm có cùng độ dốc."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

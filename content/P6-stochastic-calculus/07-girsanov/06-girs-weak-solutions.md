@@ -1,0 +1,44 @@
+---
+title: "Weak solutions by a change of measure"
+---
+
+@thm:wsol-existence needs a continuous drift. A change of measure needs none. Start with a Brownian motion and change the measure so that it gets the drift $b(X)$: the path stays the same, and under the new measure it solves the equation.
+
+::: theorem thm:girs-weak-existence (Weak solutions for a bounded drift)
+Let $b \colon \mathbb{R}^d \to \mathbb{R}^d$ be Borel with $\lvert b(y) \rvert \le K$ for all $y$, and let $x \in \mathbb{R}^d$. Then the equation
+$$ dX_t = b(X_t) \, dt + dB_t $$ {#eq:girs-bounded-drift}
+has a weak solution from $x$, and it has uniqueness in law from $x$. For every weak solution $(X, B)$ from $x$, every $n$ and every bounded $\mathcal{C}_n$-measurable $F \colon C^d \to \mathbb{R}$,
+$$ \mathbb{E} \, F(X) = \mathbb{E}\Big[ F(x + W) \exp\Big( \int_0^n b(x + W_s) \cdot dW_s - \frac12 \int_0^n \lvert b(x + W_s) \rvert^2 \, ds \Big) \Big] $$ {#eq:girs-bounded-drift-law}
+for a Brownian motion $W$ in $\mathbb{R}^d$.
+:::
+
+::: proof
+*Existence.* Let $\mathbb{P}^x$ be the law of $x + W$ on $C^d$, let $X$ be the coordinate process, and let $(\mathcal{G}_t)$ be the filtration $(\mathcal{C}_t)$ completed and made right-continuous under $\mathbb{P}^x$, as in Section 6.4. The law $\mathbb{P}^x$ solves the martingale problem for $(I, 0)$ by part 1 of @thm:wsol-equivalence, so by part 2 and Lévy's characterization (@thm:bdg-levy), $X - x$ is a $(\mathcal{G}_t)$ Brownian motion under $\mathbb{P}^x$. Let $L = \int b(X) \cdot dX$. Then $\langle L \rangle_t = \int_0^t \lvert b(X_s) \rvert^2 \, ds \le K^2 t$, so Novikov's condition (@thm:girs-novikov) holds on every $[0, n]$ and $\mathbb{Q}_n = \mathcal{E}(L)_n \cdot \mathbb{P}^x$ is a probability. For $m \le n$ the martingale property gives $\mathbb{E}[\mathcal{E}(L)_n \mid \mathcal{G}_m] = \mathcal{E}(L)_m$, so $\mathbb{Q}_n = \mathbb{Q}_m$ on $\mathcal{G}_m$. By @cor:girs-brownian with $\theta = b(X)$, the process $W^{(n)}_t = X_t - x - \int_0^{t \wedge n} b(X_s) \, ds$ is a $(\mathcal{G}_t)$ Brownian motion under $\mathbb{Q}_n$.
+
+We need one law $\mathbb{Q}$ on $\mathcal{C}$ equal to $\mathbb{Q}_n$ on each $\mathcal{C}_n$. It has no density with respect to $\mathbb{P}^x$ on $\mathcal{C}$: for a constant $b \ne 0$ it is the law of $x + bt + W_t$, singular to $\mathbb{P}^x$ (@exr:girs-singular). So we glue the $\mathbb{Q}_n$ with @thm:kext-extension. Let $S = C([0, 1], \mathbb{R}^d)$, a Polish space, and $T = \{1, 2, \ldots\}$. Cut a path $w \in C^d$ into its unit segments $y_k(u) = w(k - 1 + u)$ for $u \in [0, 1]$. The segments $y_1, \ldots, y_n$ generate $\mathcal{C}_n$. Let $\mu_n$ be their law under $\mathbb{Q}_n$, a probability on $S^{\{1, \ldots, n\}}$, and let $\mu_J$ be its image for $J \subseteq \{1, \ldots, n\}$. Since $\mathbb{Q}_n = \mathbb{Q}_m$ on $\mathcal{C}_m$, the family $(\mu_J)$ does not depend on the choice of $n$ and is projective. Let $\mu$ be the probability on $S^T$ of @thm:kext-extension. Under $\mu_n$ the segments match at their end points, $y_k(1) = y_{k+1}(0)$ for $k < n$, almost surely, since they are cut from one path. Each of these events involves two coordinates, so it has $\mu$-measure $1$, and so does their countable intersection $E$. For $y \in E$ let $G(y)$ be the glued path, $G(y)(t) = y_k(t - k + 1)$ for $t \in [k - 1, k]$, which lies in $C^d$, and let $G(y)$ be the constant path $x$ off $E$. Each coordinate $G(y)(t)$ is measurable, so $G$ is measurable, and $\mathbb{Q} = \mu \circ G^{-1}$ is a probability on $(C^d, \mathcal{C})$. A set $A \in \mathcal{C}_n$ has the form $\{(y_1, \ldots, y_n) \in D\}$ for a Borel set $D$, and on $E$ the segments of $G(y)$ are the $y_k$. So $\mathbb{Q}(A) = \mu_n(D) = \mathbb{Q}_n(A)$: the measure $\mathbb{Q}$ equals $\mathbb{Q}_n$ on $\mathcal{C}_n$.
+
+Now $\mathbb{Q}$ solves the martingale problem for $(I, b)$ from $x$, with $\mathcal{L} f = b \cdot \nabla f + \frac12 \Delta f$ as in @eq:wsol-generator. Indeed $\mathbb{Q}(X_0 = x) = \mathbb{Q}_1(X_0 = x) = 1$. Let $f \in C_c^\infty(\mathbb{R}^d)$, $s \le t$, $A \in \mathcal{C}_s$, and $n \ge t$. On $[0, n]$, $X = x + \int b(X) \, ds + W^{(n)}$ under $\mathbb{Q}_n$, and Itô's formula (@thm:itof-ito) gives $M^f_t = \int_0^t \nabla f(X_r) \cdot dW^{(n)}_r$ for $M^f$ of @eq:wsol-mf. This is a martingale on $[0, n]$, since its integrand is bounded (@prop:qvs-h2-bracket). The variable $(M^f_t - M^f_s) \mathbf{1}_A$ is bounded and $\mathcal{C}_n$-measurable, so
+$$ \mathbb{E}_{\mathbb{Q}}[(M^f_t - M^f_s) \mathbf{1}_A] = \mathbb{E}_{\mathbb{Q}_n}[(M^f_t - M^f_s) \mathbf{1}_A] = 0 . $$
+The drift $b$ is Borel and bounded and $\sigma = I$ is invertible, so by part 3 of @thm:wsol-equivalence, $\mathbb{Q}$ is the law of a weak solution from $x$.
+
+*Uniqueness in law.* Let $(X, B)$ be a weak solution from $x$ on a space with the probability $\mathbb{P}$, and fix $n$. Let $N = -\int b(X) \cdot dB$, with $\langle N \rangle_n \le K^2 n$, and let $\mathbb{R} = \mathcal{E}(N)_n \cdot \mathbb{P}$, a probability by Novikov's criterion. By @cor:girs-brownian with $\theta = -b(X)$, the process $W_t = B_t + \int_0^{t \wedge n} b(X_s) \, ds$ is an $(\mathcal{F}_t)$ Brownian motion under $\mathbb{R}$, and $X_t = x + W_t$ for $t \le n$. Put $X' = x + W$, so that $X' = X$ on $[0, n]$. Under $\mathbb{P}$, $W$ is a semimartingale, and @def:itoi-semimartingale-integral gives $\int_0^n b(X) \cdot dW = \int_0^n b(X) \cdot dB + \int_0^n \lvert b(X_s) \rvert^2 \, ds$. Hence
+$$ \frac{1}{\mathcal{E}(N)_n} = \exp\Big( \int_0^n b(X'_s) \cdot dW_s - \frac12 \int_0^n \lvert b(X'_s) \rvert^2 \, ds \Big) = \Lambda , $$
+where by part 4 of @thm:girs-girsanov, with $H = b(X')$ a bounded Borel function of a continuous adapted process, the integral is the same under $\mathbb{P}$ and under $\mathbb{R}$. For $F$ bounded and $\mathcal{C}_n$-measurable, $F(X) = F(X')$, and
+$$ \mathbb{E} \, F(X) = \mathbb{E}_{\mathbb{R}}\big[ F(X') \, \Lambda \big] . $$
+Under $\mathbb{R}$ the pair $(X', W) = (x + W, W)$ has the law of $(x + w, w)$ under Wiener measure, the same for every solution. Apply part 1 of @lem:wsol-law with the matrix $\sigma$ whose first row is $b^{\mathsf T}$ and whose other rows are $0$. Then the joint law of $X'$, $W$ and $\int b(X') \cdot dW$ under $\mathbb{R}$ is the same for every solution, and $F(X') \Lambda$ is a function of these three. This proves @eq:girs-bounded-drift-law, with $W$ under $\mathbb{R}$ as the Brownian motion. So the law of $X$ on each $\mathcal{C}_n$ does not depend on the solution. The union of the $\mathcal{C}_n$ is a π-system that generates $\mathcal{C}$, so by @thm:salg-pi-lambda the law of $X$ on $\mathcal{C}$ does not depend on the solution.
+:::
+
+The theorem gives the law of the solution, not the solution as a function of $B$. More is true. Zvonkin proved for $d = 1$ [@zvonkin1974], and Veretennikov for every $d$ [@veretennikov1981], that @eq:girs-bounded-drift has pathwise uniqueness when $b$ is bounded and Borel. These results are stated here without proof. With pathwise uniqueness, the Yamada-Watanabe theorem (@thm:wsol-yamada-watanabe) makes the solution a fixed function $F(B)$ of the noise, adapted to the completed filtration of $B$ on every space. A bounded drift with the noise $dB$ therefore behaves better than Tanaka's equation (@prop:wsol-tanaka), where the noise is $\operatorname{sgn}(X) \, dB$: there a weak solution exists and is unique in law, but pathwise uniqueness fails.
+
+::: example ex:girs-sgn-drift (A drift toward 0)
+Let $d = 1$ and $b(y) = -\operatorname{sgn}(y)$, with the P6 convention $\operatorname{sgn}(0) = -1$. The drift is discontinuous at $0$, so neither the Lipschitz theory of Chapter 5 nor @thm:wsol-existence applies. By @thm:girs-weak-existence the equation $dX_t = -\operatorname{sgn}(X_t) \, dt + dB_t$ has a weak solution, unique in law, and by Zvonkin's theorem it has pathwise uniqueness. The drift pushes the path toward $0$ with unit speed from both sides. The density $p(y) = e^{-2 \lvert y \rvert}$, with mean $0$ and variance $\frac12$, satisfies $\int \mathcal{L} f \, p \, dy = 0$ for every $f \in C_c^\infty(\mathbb{R})$ (@exr:girs-sgn-stationary), the equation of an invariant law that Chapter 12 studies. @fig:girs-bounded-drift shows paths of the equation and the law of $X_8$, which is already close to $p$.
+:::
+
+::: figure fig:girs-bounded-drift {fig=p6-girs-bounded-drift width=0.95}
+(a) Five paths of $dX_t = -\operatorname{sgn}(X_t) \, dt + dB_t$ from $2$ on $[0, 8]$, by the Euler scheme with the step $0.01$. (b) A histogram of $X_8$ over $5000$ such paths against the density $e^{-2 \lvert y \rvert}$.
+:::
+
+::: check chk:girs-weak-solutions
+1. Where does the proof of existence use that $b$ is bounded, and not only that $\int_0^t \lvert b(X_s) \rvert^2 \, ds < \infty$?
+2. For a constant $b = \mu$, what does @eq:girs-bounded-drift-law say for $F(w) = \mathbf{1}\{w(1) \le c\}$ with $n = 1$ and $x = 0$?
+:::

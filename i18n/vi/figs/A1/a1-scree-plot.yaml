@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-scree-plot.py in Vietnamese.
 '(a)~raw data': '(a)~dữ liệu thô'
 '(b)~standardized data': '(b)~dữ liệu chuẩn hóa'
+alt:
+  a1-scree-plot: 'Hai biểu đồ thanh, mỗi biểu đồ có bốn thanh, với một đường đi lên của tổng tích lũy. Bên trái, dữ liệu thô: một thanh cao 92.5 phần trăm và ba thanh ngắn. Bên phải, dữ liệu chuẩn hóa: các thanh 73.0, 22.9, 3.7 và 0.5 phần trăm.'

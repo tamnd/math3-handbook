@@ -1,2 +1,4 @@
 # The labels of figs/G17/g17-catz-axis.py in Vietnamese.
 '(a)~a glide reflection': '(a)~phép đối xứng trượt'
+alt:
+  g17-catz-axis: '(a) Một đường nằm ngang, và một đường đi có các góc tại x, gx và các điểm tiếp theo, lần lượt nằm ở trên và ở dưới đường đó. Các trung điểm m và gm của hai đoạn đầu tiên nằm trên đường này, cách nhau 1. (b) Một nửa mặt phẳng với một đường thẳng đứng qua i và 2i. Phần tô màu giữa hai điểm này có độ dài 0.693. Một cung từ 1 + i đến 2 + 2i có độ dài 0.962.'

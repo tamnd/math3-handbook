@@ -2,3 +2,5 @@
 'degree 1: sum $2.48$': 'bậc 1: tổng $2.48$'
 'degree 3: sum $0.18$': 'bậc 3: tổng $0.18$'
 'degree 9: sum $0$': 'bậc 9: tổng $0$'
+alt:
+  a1-polyfit-degrees: 'Ba phần với cùng mười điểm đi theo một chu kỳ của một sóng sin có chút nhiễu. Bên trái, một đường thẳng không theo được sóng. Ở giữa, một đa thức bậc ba đi sát theo sóng. Bên phải, một đa thức bậc 9 đi qua mọi điểm nhưng dao động lên xuống giữa các điểm ở gần hai đầu.'

@@ -56,12 +56,15 @@ So "embedded submanifold" is a property of the subset, not extra data: there is 
 
 The images of embeddings are the basic examples. Let $F \colon P \to M$ be a smooth embedding. Then $F(P)$ is an embedded submanifold of $M$, with the same dimension as $P$, and $F$ is a diffeomorphism of $P$ onto $F(P)$. To see this, transport the structure of $P$ to $F(P)$ through the homeomorphism $F$. In this structure $F \colon P \to F(P)$ is a diffeomorphism, and the inclusion of $F(P)$ is $F$ composed with the inverse diffeomorphism, so it is an immersion and a homeomorphism onto its image. By @thm:sie-proper-embedding the torus $X(S^1 \times S^1) \subseteq \mathbb{R}^3$ of @sec:sie-embeddings is an embedded submanifold.
 
-::: proposition prop:sie-graph (Graphs are embedded submanifolds) {lean="none: this library has not stated it yet"}
+::: proposition prop:sie-graph (Graphs are embedded submanifolds)
 Let $U \subseteq \mathbb{R}^m$ be open and $f \colon U \to \mathbb{R}^n$ smooth. The graph $\Gamma(f) = \{ (\mathbf{x}, f(\mathbf{x})) : \mathbf{x} \in U \}$ is an embedded submanifold of $\mathbb{R}^{m+n}$ of dimension $m$.
 :::
 
 ::: proof
 The map $\varphi(\mathbf{x}, \mathbf{y}) = (\mathbf{x}, \mathbf{y} - f(\mathbf{x}))$ is a diffeomorphism of $U \times \mathbb{R}^n$ onto itself, with the inverse $(\mathbf{x}, \mathbf{z}) \mapsto (\mathbf{x}, \mathbf{z} + f(\mathbf{x}))$. It maps $\Gamma(f)$ onto $U \times \{\mathbf{0}\}$. So it is a slice chart that covers all of $\Gamma(f)$, and @thm:sie-slice-chart applies.
+:::
+
+::: lean prop:sie-graph
 :::
 
 The chart $\hat\varphi$ of the graph is the projection $(\mathbf{x}, f(\mathbf{x})) \mapsto \mathbf{x}$, the chart of @prop:smf-graph-charts. So the structure of Chapter 1 is the unique embedded one. The same holds for the sphere. The upper hemisphere $\{ z > 0 \}$ of $S^2$ is the graph of $\sqrt{1 - x^2 - y^2}$ over the open disc, so each point of $S^2$ has a slice chart, and the structure of @thm:smf-sphere is the embedded one.

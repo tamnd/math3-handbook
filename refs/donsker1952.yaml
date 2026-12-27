@@ -1,0 +1,12 @@
+key: donsker1952
+type: article
+authors: [Monroe D. Donsker]
+title: Justification and Extension of Doob's Heuristic Approach to the Kolmogorov-Smirnov Theorems
+journal: The Annals of Mathematical Statistics
+volume: 23
+number: 2
+year: 1952
+pages: 277-281
+doi: 10.1214/aoms/1177729445
+open: true
+note: Shows that the scaled difference of the empirical and the true distribution function converges in law to the Brownian bridge.

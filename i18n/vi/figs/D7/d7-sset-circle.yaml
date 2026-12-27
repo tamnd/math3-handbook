@@ -1,3 +1,5 @@
 # The labels of figs/D7/d7-sset-circle.py in Vietnamese.
 '(a)~the arcs that meet $A$': '(a)~các cung giao với $A$'
 '(b)~the arcs that contain the place 3': '(b)~các cung chứa vị trí 3'
+alt:
+  d7-sset-circle: 'Hai đường tròn với tám vị trí được đánh số. Bên trái: cung A dọc theo các vị trí 1, 2, 3, và quanh nó là hai cặp cung: L1 dọc theo 7, 8, 1 với R1 dọc theo 2, 3, 4, và L2 dọc theo 8, 1, 2 với R2 dọc theo 3, 4, 5. Bên phải: ba cung dọc theo 1, 2, 3, dọc theo 2, 3, 4 và dọc theo 3, 4, 5, tất cả đều chứa vị trí 3 được đánh dấu.'

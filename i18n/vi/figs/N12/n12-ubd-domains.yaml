@@ -1,0 +1,3 @@
+# The words of figs/N12/n12-ubd-domains.py in Vietnamese.
+alt:
+  n12-ubd-domains: 'Một hộp lớn bo góc có nhãn H^1(0, 1). Bên trong là hai hộp chồng lên nhau, có nhãn u(0) = 0 ở bên trái và u(0) = u(1) ở bên phải. Trong phần chung của chúng là một hộp nhỏ tô màu có nhãn C_c^infty(0, 1). Mỗi vùng chứa một đồ thị nhỏ trên [0, 1] cùng đường nền của nó: chỉ trong H^1 là một đường cong đi từ 0.4 đến 1; chỉ trong u(0) = 0 là một đường cong đi từ 0 đến 1; chỉ trong u(0) = u(1) là một đường lượn bắt đầu và kết thúc ở 0.6; trong C_c^infty là một bướu bằng không ở gần cả hai đầu mút.'

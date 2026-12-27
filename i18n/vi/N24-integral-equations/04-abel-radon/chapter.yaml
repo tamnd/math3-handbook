@@ -1,0 +1,9 @@
+title: "Phương trình Abel và biến đổi Radon"
+budget: 36
+concepts: [generalized-abel-equation, tautochrone, radial-line-transform, radon-inversion-abel, cormack-formula, support-theorem-radon, radon-moment-conditions]
+figures: [n24-abeq-slide, n24-abeq-cycloid, n24-abeq-orders, n24-abeq-singular, n24-abeq-triangle, n24-abeq-radial, n24-abeq-tangents, n24-abeq-hole, n24-abeq-noise]
+sources: [huygens1673, abel1826c, radon1917, bockasten1961, cormack1963, cormack1964, helgason1965, ludwig1966, cormack1979, gorenflovessella1991, dostanic1993, vugorenflo1995, oconnor1998ab, natterer2001, burman2007, kress2014, mathlib2026]
+source: content/N24-integral-equations/04-abel-radon/chapter.yaml
+source_hash: "4270bae9"
+translator: agent
+reviewed_by: ""

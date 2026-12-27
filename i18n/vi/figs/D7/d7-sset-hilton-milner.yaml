@@ -1,3 +1,5 @@
 # The labels of figs/D7/d7-sset-hilton-milner.py in Vietnamese.
 '(a)~15 triples': '(a)~15 bộ ba'
 '(b)~13 triples': '(b)~13 bộ ba'
+alt:
+  d7-sset-hilton-milner: 'Hai danh sách các bộ ba gồm các số từ 1 đến 7, mỗi bộ ba là một hàng với ba điểm tô kín trong bảy cột. Bên trái: 15 hàng, tất cả đều có điểm ở cột 1. Bên phải: 13 hàng, gồm mười hai hàng có điểm ở cột 1 và ở ít nhất một trong các cột 2, 3, 4, và một hàng cuối được đánh dấu với các cột 2, 3 và 4.'

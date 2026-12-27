@@ -1,7 +1,7 @@
 ---
 title: Liên phân số vô hạn
 source: content/T1-elementary-number-theory/07-continued-fractions/03-cfr-infinite.md
-source_hash: "09efc267"
+source_hash: "9ef24ad6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cho $x$ là số vô tỉ. Theo @prop:cfr-rational-finite, khai triển của n�
 
 ## Sai số của một phân số hội tụ
 
-::: theorem thm:cfr-error (Sai số của một phân số hội tụ) {lean="none: thư viện này có một cận trên không ngặt cho sai số của một phân số hội tụ, nhưng không có công thức chính xác cho sai số và các cận dưới và cận trên ngặt"}
+::: theorem thm:cfr-error (Sai số của một phân số hội tụ)
 Cho $x$ là số vô tỉ với các phân số hội tụ $p_n/q_n$. Khi đó với $n \geq 0$
 $$
 x - \frac{p_n}{q_n} = \frac{(-1)^n}{q_n (x_{n+1} q_n + q_{n-1})}, \qquad\text{so}\qquad \frac{1}{q_n (q_n + q_{n+1})} < \left| x - \frac{p_n}{q_n} \right| < \frac{1}{q_n q_{n+1}} \leq \frac{1}{q_n^2} .
@@ -23,6 +23,9 @@ $$
 x - \frac{p_n}{q_n} = \frac{p_{n-1} q_n - p_n q_{n-1}}{q_n (x_{n+1} q_n + q_{n-1})} = \frac{(-1)^n}{q_n (x_{n+1} q_n + q_{n-1})}
 $$
 theo @prop:cfr-determinant. Vì $a_{n+1} < x_{n+1} < a_{n+1} + 1$, số $x_{n+1} q_n + q_{n-1}$ nằm ngặt giữa $q_{n+1}$ và $q_{n+1} + q_n$. Cuối cùng, $q_{n+1} \geq q_n$.
+:::
+
+::: lean thm:cfr-error
 :::
 
 Vậy $p_n/q_n \to x$, và ta viết $x = [a_0; a_1, a_2, \dots]$. Dấu $(-1)^n$ cho biết các phân số hội tụ lần lượt nằm dưới và trên $x$. @fig:cfr-convergents-line cho thấy điều này với $\sqrt 2$, và @fig:cfr-error cho thấy sai số với $\pi$.

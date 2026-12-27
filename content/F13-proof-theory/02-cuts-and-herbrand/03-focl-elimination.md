@@ -23,7 +23,7 @@ The left premise of the cut proves the lemma, and the right premise uses it:
 
 Lines 3 and 6 get the missing formula $G$ or $H$ by weakening. The cut formula has rank 1.
 
-To remove the cut, go up on the right side. The steps there make $\exists x \, \neg P(x)$ from $\neg P(c)$ and from $\neg P(d)$. So the lemma is used for $c$ and for $d$ only. By inversion, line 3 gives $H, P(c)$ and $H, P(d)$ with height 2, where $c$ or $d$ replaces $y$. A cut on $P(c)$ with the axiom $P(c), \neg P(c)$ and a cut on $P(d)$ with $P(d), \neg P(d)$ now take the place of the two steps for $\exists$. The step for $\wedge$ follows. This derivation, on the right in @fig:focl-reduction, has height 4 again, but its cut formulas are literals.
+To remove the cut, go up on the right side. The steps there make $\exists x \, \neg P(x)$ from $\neg P(c)$ and from $\neg P(d)$. So the lemma is used for $c$ and for $d$ only. By inversion, line 3 gives $H, P(c)$ and $H, P(d)$ with height 2, where $c$ or $d$ replaces $y$. A cut on $P(c)$ with the axiom $P(c), \neg P(c)$ and a cut on $P(d)$ with $P(d), \neg P(d)$ now take the place of the two steps for $\exists$. The step for $\wedge$ follows. This derivation, the lower one in @fig:focl-reduction, has height 4 again, but its cut formulas are literals.
 
 The two cuts on literals do nothing: each conclusion $H, P(c)$ is already the first premise. Without them the height is 3. The result derives $H, P(c)$ and $H, P(d)$, each with its own step for $\exists$, and joins them by the rule for $\wedge$. The terms $c$ and $d$, which were hidden by the lemma, are now the terms of the steps for $\exists$.
 :::
@@ -80,7 +80,7 @@ $$ 2_0 = 1, \quad 2_1 = 2, \quad 2_2 = 4, \quad 2_3 = 16, \quad 2_4 = 65536, $$
 and $2_5 = 2^{65536}$ has 19729 decimal digits. So $2_\rho(d)$ is a tower of $\rho$ twos with $d$ on top. Only the largest rank matters for the height of the tower, not the number of cuts. @fig:focl-growth shows an example.
 
 ::: figure fig:focl-growth {fig=f13-focl-growth width=1.0}
-The bound of @thm:focl-cut-elimination for a derivation of height 4 and cut rank 3. Each step removes the cuts of the largest rank and puts the old bound into the exponent. The scale of the picture counts how often one has to take the logarithm, since no common scale has room for the four numbers.
+The bound of @thm:focl-cut-elimination for a derivation of height 4 and cut rank 3. Each step removes the cuts of the largest rank and puts the old bound into the exponent. The scale of the picture counts how often one has to take the logarithm, since no ordinary scale has room for all four numbers.
 :::
 
 ::: pitfall pit:focl-height-size (Height is not size)

@@ -1,2 +1,4 @@
 # The labels of figs/P8/p8-sgv-sums.py in Vietnamese.
 'Gaussian': 'Gauss'
+alt:
+  p8-sgv-sums: 'Các chấm của những tổng gồm 10 và gồm 100 dấu ngẫu nhiên theo căn bậc hai của p. Các chấm phía trên đi theo đường cong nét liền của một biến Gauss và ở bên phải thì thấp hơn nó một chút. Các chấm phía dưới phẳng dần sớm hơn. Một đường nét đứt nằm trên tất cả các chấm.'

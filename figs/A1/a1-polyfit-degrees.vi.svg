@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.97pt" height="147.63pt" viewBox="0 0 377.97 147.63">
 <!-- figure a1-polyfit-degrees from figs/A1/a1-polyfit-degrees.py, function degrees; fig:polyfit-degrees -->
-<metadata id="m3-figure">{"name": "a1-polyfit-degrees", "source": "figs/A1/a1-polyfit-degrees.py", "function": "degrees", "labels": ["fig:polyfit-degrees"], "sha256": "bf859fd210def76229e75381aabf8aa971e62ebfdb02f2299644ee74c3aec471", "alt": "Three panels with the same ten points that follow one period of a sine wave with some noise. On the left a straight line misses the wave. In the middle a cubic follows the wave closely. On the right a polynomial of degree 9 passes through every point but swings up and down between the points near the ends."}</metadata>
+<metadata id="m3-figure">{"name": "a1-polyfit-degrees", "source": "figs/A1/a1-polyfit-degrees.py", "function": "degrees", "labels": ["fig:polyfit-degrees"], "sha256": "bf859fd210def76229e75381aabf8aa971e62ebfdb02f2299644ee74c3aec471", "alt": "Ba phần với cùng mười điểm đi theo một chu kỳ của một sóng sin có chút nhiễu. Bên trái, một đường thẳng không theo được sóng. Ở giữa, một đa thức bậc ba đi sát theo sóng. Bên phải, một đa thức bậc 9 đi qua mọi điểm nhưng dao động lên xuống giữa các điểm ở gần hai đầu."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

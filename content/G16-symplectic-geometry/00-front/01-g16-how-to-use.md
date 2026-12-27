@@ -59,7 +59,7 @@ Each chapter has the same parts.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
 4. The sections. They have the definitions, the theorems with full proofs, and worked examples with numbers. A long proof starts with its plan in words. A box with the name "Pitfall" names an error that is easy to make.
 5. Algorithms. Each chapter has programs in the language Go. Examples are the normal form of an ellipsoid, the polytope of a toric manifold, and a periodic orbit found as a critical point. The programs are in the folder `examples/G16` of the source of the book, with tests that check the numbers of the text.
-6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has the group of symplectic matrices, convex hulls and the exterior derivative of a form on a normed space. We found no symplectic manifold in it, no moment map, no contact form and no capacity. So most theorems of this book still wait for a proof in Mathlib. Each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean.
+6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has the group of symplectic matrices, convex hulls and the exterior derivative of a form on a normed space. We found no symplectic manifold in it, no moment map, no contact form and no capacity. So most theorems of this book still wait for a proof in Mathlib. Each chapter has one exercise in Lean. F1 teaches how to read Lean, from Section 1.6 on.
 7. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 8. Notes: the history of the ideas, where they go in later mathematics, and other books.
 9. A summary.

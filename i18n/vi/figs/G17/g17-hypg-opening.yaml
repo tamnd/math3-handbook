@@ -2,3 +2,5 @@
 '(a)~the plane': '(a)~mặt phẳng'
 '(b)~a tree': '(b)~một cây'
 '(c)~the disc model': '(c)~mô hình đĩa'
+alt:
+  g17-hypg-opening: 'Ba tam giác với các góc x, y và z. Bên trái, trong mặt phẳng, một vùng tô màu nằm quanh hai cạnh tại x, và phần giữa vẽ đậm của cạnh dưới nằm xa bên ngoài vùng này. Ở giữa, trong một cây, ba đường từ các góc gặp nhau tại một đỉnh. Bên phải, trong một đĩa, ba cạnh cong về phía tâm, và vùng quanh hai cạnh tại x phủ cạnh dưới.'

@@ -2,3 +2,5 @@
 '$\log_{10} \text{error}$': '$\log_{10} \text{sai số}$'
 '(a)~$E(\beta)$ and the partial sums': '(a)~$E(\beta)$ và các tổng riêng'
 '(b)~the error of order $K$': '(b)~sai số ở bậc $K$'
+alt:
+  n12-krel-anharmonic: 'Hai phần. Bên trái: theo beta từ 0 đến 0.5, năng lượng chính xác của trạng thái cơ bản tăng từ 1 đến 1.24, và bốn tổng riêng trùng với nó ở gần 0 rồi tách khỏi nó: tổng bậc một chạy phía trên và tổng bậc hai chạy phía dưới cho tới beta = 0.5, tổng bậc ba đi lên ra khỏi hình ở gần 0.4 và tổng bậc bốn đi xuống ra khỏi hình ở gần 0.32. Bên phải: sai số trên thang lôgarit theo bậc K; với beta = 0.01 nó giảm đều xuống khoảng 1e-13 tại K = 10; với beta = 0.1 nó giảm xuống khoảng 1e-3 tại K = 6 rồi lại tăng.'

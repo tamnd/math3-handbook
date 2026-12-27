@@ -1,3 +1,5 @@
 # The labels of figs/D7/d7-esst-turan-construction.py in Vietnamese.
 '(a)~the first type': '(a)~loại thứ nhất'
 '(b)~the second type': '(b)~loại thứ hai'
+alt:
+  d7-esst-turan-construction: 'Hai phần, mỗi phần có ba lớp hình tròn tại các đỉnh của một tam giác, mỗi lớp có ba đỉnh, và các mũi tên ở bên ngoài tam giác đi từ mỗi lớp đến lớp tiếp theo. Bên trái: một tam giác tô màu có một đỉnh trong mỗi lớp. Bên phải: một tam giác tô màu có hai đỉnh trong lớp trên cùng và một đỉnh trong lớp ở dưới bên trái, là lớp tiếp theo.'
