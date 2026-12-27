@@ -59,7 +59,7 @@ reviewed_by: ""
 ## Bài tập
 
 ::: solution exr:hflw-three-fields
-Ta nhân trong dạng $\omega = dx \wedge dy$ với các trường.
+Ta tính $i_X\omega$ của dạng $\omega = dx \wedge dy$ với mỗi trường $X$.
 
 - Với $(1 + \cos 2\pi y)\,\partial_x$ ta được $(1 + \cos 2\pi y)\,dy$. Dạng này đóng, và tích phân của nó trên vòng $s \mapsto (0, s)$ là $1$. Vậy trường là symplectic và không là Hamilton. Lớp là $[dy]$.
 - Với $\sin(2\pi x)\,\partial_y$ ta được $-\sin(2\pi x)\,dx = d\bigl( \frac{1}{2\pi}\cos 2\pi x \bigr)$. Vậy trường là Hamilton với hàm $\frac{1}{2\pi}\cos 2\pi x$, và lớp của nó là $0$.

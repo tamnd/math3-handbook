@@ -44,7 +44,7 @@ Chỉ cần tìm với mỗi $\varphi$ một hàm Hamilton $H$ có giá compact 
 
 Cho $\varphi$ được xác định trên một hình cầu mở $U$ có tâm $0$ chứa $B$. Cho $a = \varphi(0)$ và $A = d\varphi_0 \in \operatorname{Sp}(2n)$, và cho $\kappa(z) = A^{-1}(\varphi(z) - a)$. Vậy $\kappa(0) = 0$ và $d\kappa_0 = I$. Với $0 \le t \le 1$ và $z \in U$ cho
 $$ \kappa_t(z) = \int_0^1 d\kappa_{utz}(z)\,du . $$ {#eq:hflw-alexander}
-Hàm này trơn theo $(t, z)$. Với $t > 0$ nó là $\frac1t\kappa(tz)$, theo định lý cơ bản của giải tích, và $\kappa_0 = \mathrm{id}$. Với $t > 0$ ánh xạ $\kappa_t$ là đơn ánh, và vi phân của nó tại $z$ là $d\kappa_{tz} \in \operatorname{Sp}(2n)$. Vậy mỗi $\kappa_t$ là một phép nhúng symplectic.
+Ánh xạ này trơn theo $(t, z)$. Với $t > 0$ nó là $\frac1t\kappa(tz)$, theo định lý cơ bản của giải tích, và $\kappa_0 = \mathrm{id}$. Với $t > 0$ ánh xạ $\kappa_t$ là đơn ánh, và vi phân của nó tại $z$ là $d\kappa_{tz} \in \operatorname{Sp}(2n)$. Vậy mỗi $\kappa_t$ là một phép nhúng symplectic.
 
 Nhóm $\operatorname{Sp}(2n)$ là một đa tạp liên thông (@thm:slin-pi1), nên trong nó có một đường trơn $A_t$ từ $A_0 = I$ đến $A_1 = A$. Bây giờ cho
 $$ \varphi_t(z) = ta + A_t\kappa_t(z) . $$
