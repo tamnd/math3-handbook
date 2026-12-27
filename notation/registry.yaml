@@ -12507,6 +12507,8 @@ symbols:
         meaning: the cyclic subspace of x, as H_x, and the pure point, absolutely continuous and singular continuous subspaces, as H_pp, H_ac, H_sc
       - scope: G12/06-representations-su2
         meaning: 'the harmonic polynomials of degree l on R^3, as \mathcal{H}_l'
+      - scope: P6/08-martingale-representation
+        meaning: 'the Wiener chaos of order n, the space of the multiple integrals I_n(f), as \mathcal{H}_n'
   - latex: 'z(.)'
     meaning: the random Fourier features of a point x, a vector in R^D whose inner products approximate the Gaussian kernel
     concept: random-fourier-features
@@ -17579,6 +17581,7 @@ symbols:
     volume: P6
   - latex: 'D_t F'
     meaning: 'the Malliavin derivative at the time t of a functional F of a Brownian path'
+    concept: malliavin-derivative
     volume: P6
   - latex: 'M^*_t'
     meaning: 'the running maximum \sup_{s \le t} |M_s| of a continuous local martingale M'
@@ -18160,6 +18163,10 @@ symbols:
     volume: P6
   - latex: 'X^h_t'
     meaning: 'the scheme of Euler and Maruyama with the step h at the time t'
+    volume: P6
+  # P6 Stochastic Calculus, Chapter 8
+  - latex: '\mathrm{He}_n'
+    meaning: 'the Hermite polynomial of probability of degree n'
     volume: P6
   # C7 Combinatorial Optimization, Chapter 3
   - latex: 'c_\pi(.)'
