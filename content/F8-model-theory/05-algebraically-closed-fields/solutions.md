@@ -116,7 +116,7 @@ For $v = (a, b)$ let $\ell_v = b x - a y$. The zero set of $\ell_v$ in $K^2$ is 
 
 If $v'$ is $c v$ with $c \neq 0$, then $\ell_{v'} = c \, \ell_v$. So tuples that give the same set of lines give proportional products, and the same $d_w$. Conversely, the zero set of $H_w$ is the union of the lines of $w$. If $d_w = d_{w'}$, the two products have the same zero set. A line through $0$ in a union of finitely many such lines is one of them, since two different lines meet only at $0$. So $w$ and $w'$ give the same set of lines.
 
-Let $\psi(w, z)$ say that $w$ gives $n$ different lines, the first nonzero entry of $z$ is $1$, and the coefficients of $H_w$ are $c z$ for some $c \neq 0$, or that $w$ does not give $n$ different lines and $z = 0$. This is a formula, and $\psi(K, d_w)$ is the class of $w$. If $\psi(K, z)$ is the class of $w$, then $z = d_w$: for $n$ different lines $z$ is a multiple of $d_w$ with first nonzero entry $1$, and for the other class $z = 0$. By @lem:mstr-codes, $d_w$ is a code.
+Let $\psi(w, z)$ say one of two things. Either $w$ gives $n$ different lines, the first nonzero entry of $z$ is $1$, and the coefficients of $H_w$ are $c z$ for some $c \neq 0$. Or $w$ does not give $n$ different lines and $z = 0$. This is a formula, and $\psi(K, d_w)$ is the class of $w$. If $\psi(K, z)$ is the class of $w$, then $z = d_w$: for $n$ different lines $z$ is a multiple of $d_w$ with first nonzero entry $1$, and for the other class $z = 0$. By @lem:mstr-codes, $d_w$ is a code.
 :::
 
 ::: solution exr:acfm-rational-cube
