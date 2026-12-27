@@ -6,7 +6,7 @@ Let two sets of generators of a sheaf be given, one near a box $K'$ and one near
 
 A *closed box* $K \subseteq \mathbb{C}^m$ is a product of $2m$ closed intervals, one for each of the real coordinates $\operatorname{Re} z_1, \operatorname{Im} z_1, \dots, \operatorname{Im} z_m$. Intervals of length $0$ are allowed. For $r > 0$ let $N_r(K)$ be the open box in which each interval $[a, b]$ of $K$ is replaced by $(a - r, b + r)$. Each neighborhood of $K$ contains some $N_r(K)$, since $K$ is compact. *Near $K$* means: on some neighborhood of $K$.
 
-In this section $K'$ and $K''$ are closed boxes with the same intervals but in one real coordinate. There the intervals are $[a, b]$ and $[b', c]$ with $a \le b' \le b \le c$. So $K' \cap K''$ and $K' \cup K''$ are boxes too, and
+In this section $K'$ and $K''$ are closed boxes with the same intervals but in one real coordinate. There the intervals are $[a, b]$ and $[b', c]$ with $a \le b' \le b \le c$. So $K' \cap K''$ and $K' \cup K''$ are boxes too, as in @fig:stei-boxes, and
 $$ N_r(K') \cap N_r(K'') = N_r(K' \cap K'') . $$ {#eq:stei-boxes}
 
 ::: figure fig:stei-boxes {fig=n15-stei-boxes width=0.9}
@@ -67,7 +67,7 @@ The function `Step` computes one step from the values of $M$ at 64 points of the
 ```go file=examples/N15/cartan-lemma/circle.go region=step
 ```
 
-@Fig:stei-iteration shows these numbers. It also shows the errors for the matrix with the rows $(1, 0.2e^z)$ and $(0.2\cos z, 1 + 0.2z)$ on two rectangles with the common side from $-\frac{i}{2}$ to $\frac{i}{2}$. There the program uses the integrals of @lem:stei-additive.
+You see these numbers in @fig:stei-iteration. It also shows the errors for the matrix with the rows $(1, 0.2e^z)$ and $(0.2\cos z, 1 + 0.2z)$ on two rectangles with the common side from $-\frac{i}{2}$ to $\frac{i}{2}$. There the program uses the integrals of @lem:stei-additive.
 :::
 
 ::: figure fig:stei-iteration {fig=n15-stei-iteration width=0.8}

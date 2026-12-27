@@ -83,7 +83,7 @@ $$ 0 \to R^1\lim H^{q - 1}(P_\nu, \mathcal{F}) \to H^q(X, \mathcal{F}) \to \lim 
 $$ x_\nu - x_{\nu + 1} = y_\nu \qquad \text{on } P_\nu . $$ {#eq:stei-lim-one}
 The sum $y_\nu + y_{\nu + 1} + \cdots$ would be a solution, but it need not converge. The section $z_\nu = y_{\nu + 1}$ is defined near $K_\nu$, since $K_\nu \subseteq P_{\nu + 1}$. We choose sections $v_\nu$ near $K_\nu$, one after the other. Let $v_1 = 0$. If $v_\nu$ is known, @lem:stei-density for $s = v_\nu - z_\nu$ gives $v_{\nu + 1}$ near $K_{\nu + 1}$ such that
 $$ e_\nu = z_\nu - v_\nu + v_{\nu + 1} \qquad \text{satisfies} \qquad |e_\nu|_\mu \le 2^{-\nu} \text{ for } \mu = 1, \dots, \nu . $$ {#eq:stei-small}
-For this it is enough that $|e_\nu|_\nu$ is small, by part 1 of @lem:stei-norm. Fix $\mu$. All $e_k$ with $k \ge \mu$ are sections near $K_\mu$ and $\sum_{k \ge \mu}|e_k|_\mu < \infty$. By @lem:stei-norm the sum $E_\mu = \sum_{k \ge \mu}e_k$ is a section on $P_\mu$, and $E_\mu - E_{\mu + 1} = e_\mu$ on $P_\mu$. Put
+For this it is enough that $|e_\nu|_\nu$ is small, by part 1 of @lem:stei-norm. You see the sections in @fig:stei-exhaustion. Fix $\mu$. All $e_k$ with $k \ge \mu$ are sections near $K_\mu$ and $\sum_{k \ge \mu}|e_k|_\mu < \infty$. By @lem:stei-norm the sum $E_\mu = \sum_{k \ge \mu}e_k$ is a section on $P_\mu$, and $E_\mu - E_{\mu + 1} = e_\mu$ on $P_\mu$. Put
 $$ x_\nu = y_\nu + v_\nu + E_\nu \in \mathcal{F}(P_\nu) . $$
 On $P_\nu$ we get
 $$ x_\nu - x_{\nu + 1} = y_\nu - y_{\nu + 1} + v_\nu - v_{\nu + 1} + e_\nu = y_\nu - y_{\nu + 1} + z_\nu = y_\nu . $$

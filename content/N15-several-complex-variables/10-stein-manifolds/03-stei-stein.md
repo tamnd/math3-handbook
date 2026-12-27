@@ -59,7 +59,7 @@ For each $\nu$ there are an open set $U \supseteq K_\nu$ and a map $F = (f_1, \d
 3. Each neighborhood of $K_\nu$ contains the set $\{x \in U : F(x) \in (sQ^\circ)^N\}$ for some $s > 1$.
 :::
 
-The set $K_\nu$ is a *polyhedron*, given by the inequalities $|\operatorname{Re} f_j| \le 1$ and $|\operatorname{Im} f_j| \le 1$ in $U$. In $X$ the same inequalities may have solutions outside $U$. @Fig:stei-polyhedron shows such a case.
+The set $K_\nu$ is a *polyhedron*, given by the inequalities $|\operatorname{Re} f_j| \le 1$ and $|\operatorname{Im} f_j| \le 1$ in $U$. In $X$ the same inequalities may have solutions outside $U$. You see such a case in @fig:stei-polyhedron.
 
 ::: figure fig:stei-polyhedron {fig=n15-stei-polyhedron width=1.0 panels=2}
 Left: the real line in $X = \mathbb{C}$ and the graph of $f_1(x) = x^2 - 2$. The condition $|f_1| \le 1$ holds on two intervals, and $U$ selects one of them, $K$. Right: the image of the real line under $F = (x^2 - 2, x/2)$ in the box. The two intervals become two arcs, which run from side to side.

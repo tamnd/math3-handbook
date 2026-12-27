@@ -10,7 +10,7 @@ Let $\Omega$ be an open set in $\mathbb{C}^n$. @sec:lvpb-cousin and @sec:lvpb-co
 
 Each of them is easy near a point. In the second one take for $f$ the function $g(z_1, \dots, z_{n - 1})$. In the third one some $f_i$ is not $0$ at the point, and $a_i = 1/f_i$ with the other function $0$ is a solution. The problem is to join the solutions.
 
-Each problem is an exact sequence of [[sheaf|sheaves]]. In the first one $\mathcal{M}$ is the sheaf of the meromorphic functions, and the data $(m_i)$ are a global section of $\mathcal{M}/\mathcal{O}$. In the second one the functions on $A$ are the sections of $\mathcal{O}/z_n\mathcal{O}$. In the third one the map $\mathcal{O}^2 \to \mathcal{O}$ is $(a_1, a_2) \mapsto a_1f_1 + a_2f_2$, and $\mathcal{R}$ is the sheaf of its relations. @Fig:stei-problems shows them.
+Each problem is an exact sequence of [[sheaf|sheaves]]. In the first one $\mathcal{M}$ is the sheaf of the meromorphic functions, and the data $(m_i)$ are a global section of $\mathcal{M}/\mathcal{O}$. In the second one the functions on $A$ are the sections of $\mathcal{O}/z_n\mathcal{O}$. In the third one the map $\mathcal{O}^2 \to \mathcal{O}$ is $(a_1, a_2) \mapsto a_1f_1 + a_2f_2$, and $\mathcal{R}$ is the sheaf of its relations. You see them in @fig:stei-problems.
 
 ::: figure fig:stei-problems {fig=n15-stei-problems width=1.0}
 Three problems and their exact sequences. In each row the data are a section of the third sheaf. The question is whether they come from a section of the second one. The answer lies in $H^1$ of the first sheaf.

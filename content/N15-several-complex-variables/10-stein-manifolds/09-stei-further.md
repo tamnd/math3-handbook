@@ -43,11 +43,11 @@ The theorem is from [@grauert1958b]. The lemma of Cartan is its case for two box
 
 An isomorphism of two bundles is a section of a third bundle, whose fibers are copies of the group of the invertible matrices. So part 2 says that a continuous section can be replaced by a holomorphic one. The **Oka principle** is this statement in general: *on a Stein manifold, a problem that has a solution in continuous functions has one in holomorphic functions*. It is a rule for finding theorems, and each case needs a proof.
 
+You see in @fig:stei-oka the modern form, which also has the deformation. Which fibers are allowed? A complex manifold $Y$ is an *Oka manifold* if each holomorphic map to $Y$ from a neighborhood of a compact convex set $K \subseteq \mathbb{C}^m$ is on $K$ a uniform limit of holomorphic maps $\mathbb{C}^m \to Y$, for all $m$ and $K$. Then each continuous map from a Stein manifold to $Y$ can be deformed to a holomorphic map [@forstneric2023, Theorem 1.2]. The book [@forstneric2017] has the proof. For $Y = \mathbb{C}$ the condition is Runge's theorem for convex sets. The plane without two points is not an Oka manifold, since all entire functions with values in it are constant (Picard's little theorem, @sec:laur-essential).
+
 ::: figure fig:stei-oka {fig=n15-stei-oka width=0.85}
 Sections of a bundle over $X$, drawn over a line. Each vertical line is a fiber. A continuous section $\sigma_0$ is deformed through continuous sections to a holomorphic section $\sigma_1$.
 :::
-
-@Fig:stei-oka shows the modern form, which also has the deformation. Which fibers are allowed? A complex manifold $Y$ is an *Oka manifold* if each holomorphic map to $Y$ from a neighborhood of a compact convex set $K \subseteq \mathbb{C}^m$ is on $K$ a uniform limit of holomorphic maps $\mathbb{C}^m \to Y$, for all $m$ and $K$. Then each continuous map from a Stein manifold to $Y$ can be deformed to a holomorphic map [@forstneric2023, Theorem 1.2]. The book [@forstneric2017] has the proof. For $Y = \mathbb{C}$ the condition is Runge's theorem for convex sets. The plane without two points is not an Oka manifold, since all entire functions with values in it are constant (Picard's little theorem, @sec:laur-essential).
 
 A *K3 surface* is a compact connected complex manifold of dimension $2$ that is simply connected and has a holomorphic form of type $(2, 0)$ without zeros. A preprint of September 23, 2026 claims that each K3 surface is an Oka manifold [@openai2026k3].
 

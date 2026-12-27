@@ -20591,7 +20591,7 @@ symbols:
     meaning: 'the colimit of the groups H^q(U, \mathcal{F}) over the open sets U that contain K'
     volume: N15
   - latex: '\lvert s \rvert_\nu'
-    meaning: 'the size of a section s of a coherent sheaf near the compact polyhedron K_\nu'
+    meaning: 'the size of a section s near K_\nu, by its coefficients for fixed generators'
     volume: N15
   - latex: '\mathcal{O}^\ast'
     meaning: 'the sheaf of the holomorphic functions without zeros'
