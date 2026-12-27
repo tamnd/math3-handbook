@@ -116,7 +116,7 @@ If the paths exist, each of them has an arc into $U$, and these arcs are differe
 :::
 
 ::: solution exr:spst-path-polyhedron
-Let $R$ be the solution set, and let $D$ be the set of all $p + q$. We follow the proof of @thm:spst-partition. A path from $s$ to $t$ has an arc in each cut, so $D \subseteq R$. The set $D$ is described by finitely many inequalities $ax \ge \beta$ with $a \ge 0$. By the real version of @thm:spst-cut-packing in Section 3.3, for each $a \ge 0$ the minimum of $ax$ over $R$ is attained by a path without repeated vertices. Its vector is in $D$, so the minimum is at least $\beta$. Hence $R \subseteq D$.
+Let $R$ be the solution set, and let $D$ be the set of all $p + q$. We follow the proof of @thm:spst-partition. A path from $s$ to $t$ has an arc in each cut, so $D \subseteq R$. The set $D$ is described by finitely many inequalities $ax \ge \beta$ with $a \ge 0$. By the real version of @thm:spst-cut-packing in @sec:spst-cut-packing, for each $a \ge 0$ the minimum of $ax$ over $R$ is attained by a path without repeated vertices. Its vector is in $D$, so the minimum is at least $\beta$. Hence $R \subseteq D$.
 
 A corner of $D$ has $q = 0$ and is a corner of the convex hull, so it is a vector $\chi^P$. Conversely, let $\chi^P = \frac12(y + z)$ with $y, z \in R$. Outside of $P$ both $y$ and $z$ are 0. For each arc $a$ of $P$ let $U$ be the set of the vertices on $P$ before this arc. Only one arc of $P$ leaves $U$, so $y_a \ge 1$ and $z_a \ge 1$. Hence $y = z = \chi^P$, and $\chi^P$ is a corner.
 :::

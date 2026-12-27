@@ -2,7 +2,7 @@
 title: Several arborescences at once
 ---
 
-The source $r$ wants two independent networks. If one arc fails, the message still arrives over the other one. So we look for two arborescences with the root $r$ and no common arc. Take the digraph with the arcs $r \to 1$, $r \to 2$, $1 \to 2$, $2 \to 1$, $1 \to 3$, $2 \to 3$. It has six arcs, and two arborescences on four vertices need exactly six. Take the arcs $r \to 1$ and $r \to 2$ first, because they look safe. Then only $1 \to 2$, $2 \to 1$, $1 \to 3$ and $2 \to 3$ are left. None of them enters $\{1, 2, 3\}$, and there is no second arborescence. But $\{r \to 1, 1 \to 2, 1 \to 3\}$ and $\{r \to 2, 2 \to 1, 2 \to 3\}$ work.
+The source $r$ wants two independent networks. If one arc fails, the message still arrives over the other one. So we look for two arborescences with the root $r$ and no common arc. Take the digraph with the arcs $r \to 1$, $r \to 2$, $1 \to 2$, $2 \to 1$, $1 \to 3$, $2 \to 3$. It has six arcs, and two arborescences on four vertices need exactly six. Take the arcs $r \to 1$ and $r \to 2$ first, because they look safe. Then only $1 \to 2$, $2 \to 1$, $1 \to 3$ and $2 \to 3$ are left. None of them enters $\{1, 2, 3\}$, and there is no second arborescence. But $\{r \to 1, 1 \to 2, 1 \to 3\}$ and $\{r \to 2, 2 \to 1, 2 \to 3\}$ work, as @fig:spst-disjoint shows.
 
 ::: figure fig:spst-disjoint {fig=c7-spst-disjoint width=0.95}
 Left: two arborescences with the root $r$ and no common arc, one solid and one dashed. Right: the same digraph. Exactly two arcs enter each of the sets in the closed curves. These are the sets $\{1\}$, $\{2\}$, $\{3\}$, $\{1, 2\}$ and $\{1, 2, 3\}$. So there is no third arborescence, and no arc can be wasted.
@@ -28,7 +28,7 @@ We have seen that 1 implies 2. For the converse we use induction on $k$, and the
 $$ \lvert \delta_B^-(U) \rvert \ge k - 1 \ \text{ for each nonempty } U \subseteq V \setminus \{r\}, \quad \text{where } B = A \setminus F . $$ {#eq:spst-rest}
 Then the digraph with the arcs $B$ has $k - 1$ further arborescences by induction.
 
-We keep a set $X$ of vertices with $r \in X$ and a set $F$ of arcs with both ends in $X$, such that $F$ is an arborescence on $X$ and @eq:spst-rest holds. We start with $X = \{r\}$ and $F = \emptyset$. Let $X \ne V$. *Claim: there is an arc $a \in B$ from a vertex in $X$ to a vertex outside of $X$ such that @eq:spst-rest still holds for $F \cup \{a\}$.* Then we add $a$ to $F$ and its head to $X$, until $X = V$.
+We keep a set $X$ of vertices with $r \in X$ and a set $F$ of arcs with both ends in $X$, such that $F$ is an arborescence on $X$ and @eq:spst-rest holds. We start with $X = \{r\}$ and $F = \emptyset$. Let $X \ne V$. *Claim: some arc $a \in B$ goes from $X$ to a vertex outside of $X$, and @eq:spst-rest still holds for $F \cup \{a\}$.* Then we add $a$ to $F$ and its head to $X$, until $X = V$.
 
 First a remark. If $U$ has no vertex in $X$, then no arc of $F$ enters $U$. So by condition 2
 $$ \lvert \delta_B^-(U) \rvert = \lvert \delta^-(U) \rvert \ge k \quad \text{if } U \cap X = \emptyset, \ U \ne \emptyset . $$ {#eq:spst-outside}
@@ -66,7 +66,7 @@ for reached := 1 << r; reached != 1<<d.N-1; {
 
 The theorem contains the theorem of Menger for arcs (@exr:spst-menger). It also gives a strange fact. Suppose that for *each single* vertex $v$ there are $k$ paths from $r$ to $v$ without a common arc, a different system of paths for each $v$. Then one system of $k$ arborescences serves all vertices at the same time.
 
-For graphs the question is how many spanning trees without a common edge a graph has. There, the count of edges across a cut is not enough, and partitions as in Section 3.6 take the place of the cuts. This is a theorem of Nash-Williams and Tutte. Chapter 8 proves it with matroids.
+For graphs the question is how many spanning trees without a common edge a graph has. There, the count of edges across a cut is not enough, and partitions as in @sec:spst-cut-relaxation take the place of the cuts. This is a theorem of Nash-Williams and Tutte. Chapter 8 proves it with matroids.
 
 ::: check chk:spst-disjoint
 1. Remove the arc $r \to 1$ from the example. How many arborescences without a common arc are there now?

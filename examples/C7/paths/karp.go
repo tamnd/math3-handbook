@@ -1,7 +1,7 @@
 package paths
 
 // Walks returns the table of the walks: row k has for each vertex v the smallest cost of a walk with exactly k arcs to
-// v, for k = 0, …, n. The walks start at s, or anywhere if s is −1. The second table has the last arcs of the walks.
+// v, for k from 0 to n. The walks start at s, or anywhere if s is −1. The second table has the last arcs of the walks.
 func Walks(d Digraph, s int) (cost, last [][]int) {
 	for k := 0; k <= d.N; k++ {
 		row, arc := make([]int, d.N), make([]int, d.N)
@@ -41,7 +41,7 @@ func MeanCycle(d Digraph) (Mean, bool) {
 		if cost[n][v] == None {
 			continue
 		}
-		p, q := cost[n][v]-cost[0][v], n // the largest quotient at v, over k = 0, …, n−1
+		p, q := cost[n][v]-cost[0][v], n // the largest quotient at v, over k from 0 to n−1
 		for k := 1; k < n; k++ {
 			if cost[k][v] != None && (cost[n][v]-cost[k][v])*q > p*(n-k) {
 				p, q = cost[n][v]-cost[k][v], n-k

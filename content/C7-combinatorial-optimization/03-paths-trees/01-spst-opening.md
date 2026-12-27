@@ -4,7 +4,7 @@ title: Strings and pins
 
 ## Hanging the net
 
-Take the map of Section 1.1 with its twelve roads. Tie the net of strings, fix the knot A with a pin, and let everything else hang. How deep does each knot hang below A? Try D before you read on.
+Take the map of @sec:gopt-opening with its twelve roads. Tie the net of strings, fix the knot A with a pin, and let everything else hang. At which depth below A does each knot hang? Try D before you read on.
 
 A knot falls until some string holds it. The knot B hangs on the string AB, at the depth 5. The knot D could hang on CD, on DE or on DG. The string CD holds it at the depth $6 + 5 = 11$, and the others are slack. Here are all depths.
 
@@ -52,7 +52,7 @@ A tight string does not have to be on a shortest way from A to G. The slack stri
 The map has roads that you can use in both directions. For a one-way road from $u$ to $v$ only one inequality is left, $\pi(v) - \pi(u) \le \ell_{uv}$. The road says nothing about ways from $v$ to $u$. There is no string for this. But the argument with the sum of the differences still works, and it works even for negative lengths. The next section goes there.
 
 ::: check chk:spst-opening
-1. The road CD becomes longer and has 7 km now. How deep does G hang below A? How many shortest ways from A to G are there?
+1. The road CD becomes longer and has 7 km now. At which depth below A does G hang? How many shortest ways from A to G are there?
 2. Somebody gives you the list $\pi = (0, 4, 5, 9, 8, 10, 13, 4)$ for the knots A to H of the map. Is it allowed? What does it prove?
 3. All strings of the net are cut to half their length. What happens to the depths and to the tight strings?
 :::

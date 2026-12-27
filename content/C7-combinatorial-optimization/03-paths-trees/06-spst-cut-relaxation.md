@@ -35,7 +35,7 @@ Components that grow while a clock runs, and pay for the edges: this is a method
 ::: example ex:spst-map-relaxation (The map, and a debt from Chapter 1)
 On the map the clock gives $y$ with the sum $\tfrac12 (8 \cdot 4 + 4 \cdot 1) = 18$. So $r \ge 18$. In fact $r = 19$. For the upper bound, take half of each road of the tour A, B, C, F, G, D, E, H. Each cut has at least two roads of the tour, and the tour has 38 km. For the lower bound, take $y_{\{A\}} = y_{\{F\}} = 3$, $y_{\{v\}} = 2$ for the six other towns, and $y_{\{C, F\}} = 1$. The sum is $6 + 12 + 1 = 19$. The road AC pays $3 + 2 + 1 = 6$, the road FG pays $3 + 2 + 1 = 6$, the road CF pays $2 + 3 = 5$, and you can check the other nine.
 
-Section 1.1 had no short proof that no tour is shorter than 38 km. Here it is. A tour crosses each cut at least twice, also if it goes from town to town along shortest ways. So half of it is feasible in @eq:spst-cut-relaxation, and half of its length is at least 19.
+@sec:gopt-opening had no short proof that no tour is shorter than 38 km. Here it is. A tour crosses each cut at least twice, also if it goes from town to town along shortest ways. So half of it is feasible in @eq:spst-cut-relaxation, and half of its length is at least 19.
 :::
 
 ## Partitions
@@ -51,7 +51,7 @@ Then $\min \{cx : x \in R\}$ is the cost of a cheapest spanning tree for each $c
 ::: proof
 Let $c \ge 0$ and let $T$ be a cheapest spanning tree. Then $\chi^T \in R$. The dual program has a number $y_{\mathcal{P}} \ge 0$ for each partition. Let it be the time during which $\mathcal{P}$ is the partition into components. An edge $e$ is between two components only at times $\tau < c_e$, so the sum for $e$ is at most $c_e$. The value is $\sum_{\mathcal{P}} (\lvert \mathcal{P} \rvert - 1) y_{\mathcal{P}} = \int_0^\infty (\kappa(\tau) - 1) \, d\tau = c(T)$ by @eq:spst-clock. So $\chi^T$ is optimal by weak duality.
 
-Let $P$ be the spanning tree polytope and $D$ the set of the vectors $p + q$. Clearly $D \subseteq R$. By @thm:lpsx-minkowski-weyl, $D$ is the solution set of finitely many inequalities $ax \ge \beta$. If $x \in D$, we can raise each coordinate as much as we like and stay in $D$, so $a \ge 0$. By the first part the minimum of $ax$ over $R$ is attained by a spanning tree. Its vector is in $D$, so the minimum is at least $\beta$. Hence $R \subseteq D$.
+Let $P$ be the spanning tree polytope and $D$ the set of the vectors $p + q$. Each $\chi^T$ is in $R$, and larger coordinates do no harm, so $D \subseteq R$. By @thm:lpsx-minkowski-weyl, $D$ is the solution set of finitely many inequalities $ax \ge \beta$. If $x \in D$, we can raise each coordinate as much as we like and stay in $D$, so $a \ge 0$. By the first part the minimum of $ax$ over $R$ is attained by a spanning tree. Its vector is in $D$, so the minimum is at least $\beta$. Hence $R \subseteq D$.
 
 If $x = p + q$ with $q \ne 0$, then $x$ is the middle of $p$ and $p + 2q$, so it is no corner. A corner of $D$ is therefore in $P$, and it is a corner of $P$, which is a vector $\chi^T$. Conversely, all $x \in D$ satisfy $x(E) \ge n - 1$, with equality exactly for the points of $P$. So $P$ is a face of $D$, and the corners of $P$ are corners of $D$.
 :::

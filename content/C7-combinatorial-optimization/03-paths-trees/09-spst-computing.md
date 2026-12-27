@@ -55,7 +55,7 @@ The tests of the package compare each algorithm with a complete search on small 
 A test of the checkers belongs to this as well. The package gives them wrong certificates, such as a potential with one number changed or a tree with a cycle, and they must refuse each of them. A checker that accepts everything would also pass all other tests.
 
 ::: example ex:spst-random-guess (How much a guess saves)
-On the map with $t = $ G, we made 1000 random guesses that satisfy @eq:spst-guess. The search then finished 4 towns for 24 of them, 5 towns for 33, 6 towns for 135, 7 towns for 364, and all 8 towns for 444. So a random guess does not help much, though each of them is allowed. The guess with the two axes knows something about the map, and it finishes only the four towns of the shortest way. All 1001 searches return 15.
+On the map, with G as the goal, we made 1000 random guesses that satisfy @eq:spst-guess. The search then finished 4 towns for 24 of them, 5 towns for 33, 6 towns for 135, 7 towns for 364, and all 8 towns for 444. So a random guess does not help much, though each of them is allowed. The guess with the two axes knows something about the map, and it finishes only the four towns of the shortest way. All 1001 searches return 15.
 :::
 
 ::: check chk:spst-computing

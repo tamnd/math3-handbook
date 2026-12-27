@@ -8,13 +8,13 @@ The net of strings is from a letter of George Minty of 1957 [@minty1957]. He pro
 
 Hart, Nilsson and Raphael published the search with a guess in 1968 [@hart1968]. They called the algorithm A\*. The formula for the smallest mean of a cycle is due to Karp [@karp1978].
 
-Kruskal proved his algorithm in 1956 [@kruskal1956]. The inequalities of the spanning tree polytope are a special case of a theorem of Edmonds on matroids. The dual solution of Section 3.5 is his argument from the paper on matroids and the greedy algorithm [@edmonds1971].
+Kruskal proved his algorithm in 1956 [@kruskal1956]. The inequalities of the spanning tree polytope are a special case of a theorem of Edmonds on matroids. The dual solution of @sec:spst-tree-polytope is his argument from the paper on matroids and the greedy algorithm [@edmonds1971].
 
-The algorithm for cheapest arborescences was found three times. Chu and Liu published it in 1965 [@chuliu1965], Edmonds in 1967 [@edmonds1967a] and Bock in 1971 [@bock1971]. Fulkerson proved the theorem on the packing of cuts with a root in 1974 [@fulkerson1974]. Edmonds proved the theorem on disjoint arborescences in 1973 [@edmonds1973], and the short proof of Section 3.8 is due to Lovász [@lovasz1976]. Frank studied when branchings cover all arcs of a digraph [@frank1979], as in @exr:spst-frank.
+The algorithm for cheapest arborescences was found three times. Chu and Liu published it in 1965 [@chuliu1965], Edmonds in 1967 [@edmonds1967a] and Bock in 1971 [@bock1971]. Fulkerson proved the theorem on the packing of cuts with a root in 1974 [@fulkerson1974]. Edmonds proved the theorem on disjoint arborescences in 1973 [@edmonds1973], and the short proof of @sec:spst-disjoint is due to Lovász [@lovasz1976]. Frank studied when branchings cover all arcs of a digraph [@frank1979], as in @exr:spst-frank.
 
 ## Where it goes
 
-Potentials are the prices of Chapter 4, where the flow of smallest cost has them as a certificate. There one also cancels cycles with the smallest mean. In Chapter 6 a potential on the vertices of a graph proves that a matching has the largest weight. Chapter 8 replaces the forests by the independent sets of a matroid, and @thm:spst-tree-polytope becomes a special case. The growth of components from Section 3.6 returns in Chapter 10, for networks that connect given pairs. In Chapter 12 the tour gets a bound from the spanning tree polytope.
+Potentials are the prices of Chapter 4, where the flow of smallest cost has them as a certificate. There one also cancels cycles with the smallest mean. In Chapter 6 a potential on the vertices of a graph proves that a matching has the largest weight. Chapter 8 replaces the forests by the independent sets of a matroid, and @thm:spst-tree-polytope becomes a special case. The growth of components from @sec:spst-cut-relaxation returns in Chapter 10, for networks that connect given pairs. In Chapter 12 the tour gets a bound from the spanning tree polytope.
 
 ## Other books
 

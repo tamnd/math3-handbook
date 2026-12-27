@@ -48,7 +48,7 @@ Let $r \ne t$ be vertices of a digraph. Derive from @thm:spst-disjoint-arboresce
 :::
 
 ::: exercise exr:spst-path-polyhedron {level=2}
-Let $t \ne s$ be reachable from $s$. Show that the solution set of the constraints in @eq:spst-cut-program is the set of all vectors $p + q$, where $p$ is in the convex hull of the incidence vectors of the paths from $s$ to $t$ without repeated vertices, and $q \ge 0$. What are its corners?
+Let $t \ne s$ be reachable from $s$, and let $P$ be the convex hull of the incidence vectors of the paths from $s$ to $t$ without repeated vertices. Show that the constraints in @eq:spst-cut-program describe the set of all vectors $p + q$ with $p \in P$ and $q \ge 0$. What are its corners?
 :::
 
 ::: exercise exr:spst-few-cuts {level=3}
@@ -73,7 +73,7 @@ Add a root $r$ to $D$, with the right number of arcs from $r$ to each vertex.
 :::
 
 ::: exercise exr:spst-random-potentials {level=2 compute=true}
-Make random guesses for the map with $s = $ A and $t = $ G. Choose a random integer $q(u)$ from 0 to 39 for each town, and put $\pi(v) = \min_u (q(u) + \delta(u, v))$. Why is $\pi$ a feasible potential, and which guess belongs to it? Run the search for many of them and count the finished towns. Why are there never fewer than four?
+Make random guesses for the search from A to G on the map. Choose a random integer $q(u)$ from 0 to 39 for each town, and put $\pi(v) = \min_u (q(u) + \delta(u, v))$. Why is $\pi$ a feasible potential, and which guess belongs to it? Run the search for many of them and count the finished towns. Why are there never fewer than four?
 :::
 
 ::: exercise exr:spst-lean-potential {level=2 lean=true}

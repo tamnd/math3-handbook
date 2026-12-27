@@ -94,7 +94,7 @@ Input: a digraph with real costs $c$, two vertices $s$ and $t$, and a guess $h$ 
 4. For each arc $a = (u, w)$ with $d[u] + c(a) < d[w]$, where $w$ is not finished, put $d[w] = d[u] + c(a)$ and note $a$ as the last arc of $w$. Go to 2.
 :::
 
-This method is called **A\* search**. With $h = 0$ and nonnegative costs it is the algorithm of Dijkstra that stops at $t$.
+This method is called **A* search**. With $h = 0$ and nonnegative costs it is the algorithm of Dijkstra that stops at $t$.
 
 ::: theorem thm:spst-astar (A guess makes the search smaller) {lean="none: Mathlib has no graph search algorithms; checked by the Go tests"}
 Let $D$ have $n$ vertices and $m$ arcs, and let $h$ satisfy @eq:spst-guess.

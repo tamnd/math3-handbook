@@ -2,7 +2,7 @@
 title: The cheapest cycle for each step
 ---
 
-A machine runs in steps. Its states are the vertices of a digraph, each step is an arc, and the cost of the arc is paid at that step. The machine runs for years. What does a step cost in the long run, if we choose the steps well? A long walk must go around cycles. So the question is which cycle is the cheapest *for each step*.
+A machine runs in steps. Its states are the vertices of a digraph, each step is an arc, and the cost of the arc is paid at that step. The machine runs for years. What does a step cost in the long run, if we choose the steps well? A long walk must go around cycles. So the question is which cycle is the cheapest *for each step*. @fig:spst-karp shows an example that we work out by hand.
 
 ::: figure fig:spst-karp {fig=c7-spst-karp width=0.95}
 The formula of Karp on a small digraph. Left: the arcs with their costs. The two arcs of the best cycle are thick. Right: the row $k$ has the smallest cost $d_k(v)$ of a walk with exactly $k$ arcs from $s$ to $v$, and a dash means that there is no such walk. The last row has the largest quotient for each vertex. The smallest of these numbers is $3/2$.
@@ -10,13 +10,13 @@ The formula of Karp on a small digraph. Left: the arcs with their costs. The two
 
 ## A table of walks
 
-Take the digraph on the left of @fig:spst-karp, with the arcs $s \to a$ of cost 1, $s \to c$ of cost 4, $a \to b$ of cost 2, $b \to c$ of cost 1, $c \to a$ of cost 2, $c \to d$ of cost 1 and $d \to c$ of cost 2. It has two cycles. The cycle $a, b, c$ costs 5 and has 3 arcs, so its mean is $5/3$. The cycle $c, d$ costs 3 and has 2 arcs, so its mean is $3/2$. The second cycle is better.
+Take the digraph on the left of the figure. The arcs from $s$ are $s \to a$ of cost 1 and $s \to c$ of cost 4. The others are $a \to b$ of cost 2, $b \to c$ of cost 1, $c \to a$ of cost 2, $c \to d$ of cost 1 and $d \to c$ of cost 2. There are two cycles. The cycle $a, b, c$ costs 5 and has 3 arcs, so its mean is $5/3$. The cycle $c, d$ costs 3 and has 2 arcs, so its mean is $3/2$. The second cycle is better.
 
 ::: definition def:spst-mean-cycle (Smallest mean)
 Let $D$ be a digraph with real costs $c$. The *mean* of a cycle $C$ with $\lvert C \rvert$ arcs is $c(C) / \lvert C \rvert$. If $D$ has a cycle, then $\mu^*$ is the smallest mean of a cycle. A cycle with the mean $\mu^*$ is a **minimum mean cycle**.
 :::
 
-A digraph can have a huge number of cycles. But there is a certificate. Lower the cost of each arc by a number $\mu$. A cycle $C$ then has the cost $c(C) - \mu \lvert C \rvert$, and this is negative exactly if its mean is smaller than $\mu$. By Section 3.2 we get
+A digraph can have a huge number of cycles. But there is a certificate. Lower the cost of each arc by a number $\mu$. A cycle $C$ then has the cost $c(C) - \mu \lvert C \rvert$, and this is negative exactly if its mean is smaller than $\mu$. By @sec:spst-potentials we get
 $$ \mu^* = \max \{ \mu : \text{the costs } c - \mu \text{ have a feasible potential} \} . $$ {#eq:spst-mean-dual}
 For $\mu = 3/2$ in the example, the potential $\pi(s) = 0$, $\pi(a) = -\tfrac12$, $\pi(b) = 0$, $\pi(c) = -\tfrac12$, $\pi(d) = -1$ is feasible for the costs $c - \tfrac32$. This proves that no cycle has a mean below $\tfrac32$. The right side is a linear program with the unknowns $\mu$ and $\pi(v)$.
 
@@ -26,7 +26,7 @@ $$ d_0(s) = 0, \quad d_0(v) = \infty \ (v \ne s), \quad d_k(w) = \min_{a = (v, w
 ::: theorem thm:spst-karp (Karp) {lean="none: Mathlib has no minimum mean cycle; checked by the Go tests"}
 Let $D$ have $n$ vertices and $m$ arcs, let all vertices be reachable from $s$, and let $D$ have a cycle. Then
 $$ \mu^* = \min_{v : \, d_n(v) < \infty} \ \max_{0 \le k < n, \ d_k(v) < \infty} \ \frac{d_n(v) - d_k(v)}{n - k} . $$ {#eq:spst-karp}
-If the minimum is attained at $v$, and $W$ is a walk with $n$ arcs and the cost $d_n(v)$ from $s$ to $v$, then $W$ contains a cycle, and *each* cycle on $W$ has the mean $\mu^*$. The table and the minimum take $O(nm)$ steps.
+Let the minimum be attained at $v$, and let $W$ be a walk with $n$ arcs and the cost $d_n(v)$ from $s$ to $v$. Then $W$ contains a cycle, and *each* cycle on $W$ has the mean $\mu^*$. The table and the minimum take $O(nm)$ steps.
 :::
 
 ::: proof
@@ -57,7 +57,7 @@ for v := range n {
     if cost[n][v] == None {
         continue
     }
-    p, q := cost[n][v]-cost[0][v], n // the largest quotient at v, over k = 0, …, n−1
+    p, q := cost[n][v]-cost[0][v], n // the largest quotient at v, over k from 0 to n−1
     for k := 1; k < n; k++ {
         if cost[k][v] != None && (cost[n][v]-cost[k][v])*q > p*(n-k) {
             p, q = cost[n][v]-cost[k][v], n-k

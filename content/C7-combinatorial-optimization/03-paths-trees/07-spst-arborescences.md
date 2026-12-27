@@ -18,7 +18,7 @@ One contraction. Left: the cheapest arc into each vertex is thick, and three of 
 
 ## Contraction
 
-Let $r$ be a vertex of a digraph $D$. In this chapter an *arborescence* with the root $r$ is a set $F$ of arcs such that no arc of $F$ enters $r$, exactly one arc of $F$ enters each other vertex, and each vertex is reachable from $r$ with arcs of $F$. So the arcs lead away from $r$. In @def:gmx-arborescence they lead to the root. Reversing all arcs exchanges the two notions. A **minimum-cost arborescence** is one with the smallest total cost.
+Let $r$ be a vertex of a digraph $D$. In this chapter an *arborescence* with the root $r$ is a set $F$ of arcs with three properties. No arc of $F$ enters $r$, exactly one arc of $F$ enters each other vertex, and each vertex is reachable from $r$ with arcs of $F$. So the arcs lead away from $r$. In @def:gmx-arborescence they lead to the root. Reversing all arcs exchanges the two notions. A **minimum-cost arborescence** is one with the smallest total cost.
 
 The third condition can be replaced. Let $F$ be a set with exactly one arc into each vertex $v \ne r$ and no arc into $r$. *Then $F$ is an arborescence if and only if $F$ contains no cycle.* For go back from $v$ along the arcs of $F$. If there is no cycle, no vertex appears twice, so the walk ends, and it can end only in $r$. If there is a cycle, then going back from a vertex on it never leaves it, and $r$ is not on it.
 
@@ -82,7 +82,7 @@ In the example the numbers are $y_{\{1\}} = 3$, $y_{\{2\}} = 2$, $y_{\{3\}} = 1$
 
 Part 2 is a theorem of Fulkerson [@fulkerson1974]. It says that for $c \ge 0$ the program
 $$ \min cx \quad \text{subject to} \quad x \ge 0, \quad x(\delta^-(U)) \ge 1 \ \ (\emptyset \ne U \subseteq V \setminus \{r\}) $$ {#eq:spst-directed-cuts}
-has an arborescence as an optimal solution. Compare it with Section 3.6, where a cut needs one unit from an edge and the value can be almost half of the truth. Replace each edge of a graph by two arcs with its cost, and choose any root $r$. Then the cheapest arborescence costs as much as the cheapest spanning tree, and the relaxation @eq:spst-directed-cuts is exact. *The direction of the arcs closes the gap.*
+has an arborescence as an optimal solution. Compare it with @sec:spst-cut-relaxation, where a cut needs one unit from an edge and the value can be almost half of the truth. Replace each edge of a graph by two arcs with its cost, and choose any root $r$. Then the cheapest arborescence costs as much as the cheapest spanning tree, and the relaxation @eq:spst-directed-cuts is exact. *The direction of the arcs closes the gap.*
 
 ::: pitfall pit:spst-prim (The cheapest next arc is wrong)
 For graphs one can start at $r$ and always add the cheapest edge that leaves the present tree. For digraphs this fails. Take the arcs $r \to a$ of cost 2, $r \to b$ of cost 3 and $b \to a$ of cost 0. The rule takes $r \to a$ first and pays 5. The arcs $r \to b$ and $b \to a$ cost 3.
