@@ -72,75 +72,6 @@ func TestKolmogorov(t *testing.T) {
 		near(t, "four terms", K(x), small(x, 40), 1e-15)
 	}
 	near(t, "K(1)", K(1), 0.7300, 5e-5)
-		near(t, "simulated variance", sum/runs, 2.0, 0.35)
-}
-
-func TestNormalityTable(t *testing.T) {
-	r := rand.New(rand.NewPCG(20, 7))
-	const runs, n = 100000, 20
-	known, fit := make([]float64, runs), make([]float64, runs)
-	over := 0
-	for i := range runs {
-		x := Normal(r, n)
-		known[i], fit[i] = Distance(x, Phi), Fitted(x)
-		if fit[i] > 0.2946 {
-			over++
-		}
-	}
-	slices.Sort(known)
-	slices.Sort(fit)
-	at := runs * 95 / 100
-	h := runs / 100
-	se := math.Sqrt(0.05*0.95/runs) * (fit[at+h] - fit[at-h]) / 0.02
-	near(t, "known mean and variance", known[at], 0.2946, 5e-5)
-	near(t, "fitted", fit[at], 0.1918, 5e-5)
-	near(t, "standard error", se, 0.0003, 5e-5)
-	if over != 11 {
-		t.Errorf("%d fitted distances above 0.2946", over)
-	}
-}
-
-func TestCenter(t *testing.T) {
-	r := rand.New(rand.NewPCG(3, 7))
-	const runs = 500
-	for _, c := range []struct {
-		n              int
-		center, median float64
-	}{{100, 0.2246, 0.1241}, {300, 0.1547, 0.0715}, {1000, 0.1068, 0.0374}, {3000, 0.0722, 0.0237}, {10000, 0.0492, 0.0128}} {
-		a, b := 0.0, 0.0
-		for range runs {
-			x := Normal(r, c.n)
-			e, m := Center(x), (x[c.n/2-1]+x[c.n/2])/2
-			a += e * e / runs
-			b += m * m / runs
-		}
-		near(t, "center", math.Sqrt(a), c.center, 6e-5)
-		near(t, "median", math.Sqrt(b), c.median, 6e-5)
-	}
-}
-
-func TestCenterByHand(t *testing.T) {
-	x := []float64{-3, -0.4, 0.1, 0.9, 1.5, 4}
-	// All of -0.4, ..., 1.5 fit into one interval, for 0.5 <= c < 0.6.
-	near(t, "center", Center(x), 0.55, 1e-12)
-}
-
-func TestNormalityExercise(t *testing.T) {
-	r := rand.New(rand.NewPCG(20, 7))
-	const runs, n = 100000, 20
-	fit, reject := make([]float64, runs), 0
-	for i := range runs {
-		fit[i] = Fitted(Normal(r, n))
-		x := make([]float64, n)
-		for j := range x {
-			x[j] = r.ExpFloat64()
-		}
-		slices.Sort(x)
-		if Fitted(x) > 0.1918 {
-			reject++
-		}
-	}
-	slices.Sort(fit)
 	near(t, "10 percent", Point(0.1), 1.2238, 5e-5)
 	near(t, "5 percent", Point(0.05), 1.3581, 5e-5)
 	near(t, "1 percent", Point(0.01), 1.6276, 5e-5)
@@ -220,7 +151,76 @@ func TestCutCriterion(t *testing.T) {
 		c := Cut(Normal(r, n), 2)
 		sum += n * c * c
 	}
-near(t, "10 percent", fit[runs*90/100], 0.1765, 6e-5)
+	near(t, "simulated variance", sum/runs, 2.0, 0.35)
+}
+
+func TestNormalityTable(t *testing.T) {
+	r := rand.New(rand.NewPCG(20, 7))
+	const runs, n = 100000, 20
+	known, fit := make([]float64, runs), make([]float64, runs)
+	over := 0
+	for i := range runs {
+		x := Normal(r, n)
+		known[i], fit[i] = Distance(x, Phi), Fitted(x)
+		if fit[i] > 0.2946 {
+			over++
+		}
+	}
+	slices.Sort(known)
+	slices.Sort(fit)
+	at := runs * 95 / 100
+	h := runs / 100
+	se := math.Sqrt(0.05*0.95/runs) * (fit[at+h] - fit[at-h]) / 0.02
+	near(t, "known mean and variance", known[at], 0.2946, 5e-5)
+	near(t, "fitted", fit[at], 0.1918, 5e-5)
+	near(t, "standard error", se, 0.0003, 5e-5)
+	if over != 11 {
+		t.Errorf("%d fitted distances above 0.2946", over)
+	}
+}
+
+func TestCenter(t *testing.T) {
+	r := rand.New(rand.NewPCG(3, 7))
+	const runs = 500
+	for _, c := range []struct {
+		n              int
+		center, median float64
+	}{{100, 0.2246, 0.1241}, {300, 0.1547, 0.0715}, {1000, 0.1068, 0.0374}, {3000, 0.0722, 0.0237}, {10000, 0.0492, 0.0128}} {
+		a, b := 0.0, 0.0
+		for range runs {
+			x := Normal(r, c.n)
+			e, m := Center(x), (x[c.n/2-1]+x[c.n/2])/2
+			a += e * e / runs
+			b += m * m / runs
+		}
+		near(t, "center", math.Sqrt(a), c.center, 6e-5)
+		near(t, "median", math.Sqrt(b), c.median, 6e-5)
+	}
+}
+
+func TestCenterByHand(t *testing.T) {
+	x := []float64{-3, -0.4, 0.1, 0.9, 1.5, 4}
+	// All of -0.4, ..., 1.5 fit into one interval, for 0.5 <= c < 0.6.
+	near(t, "center", Center(x), 0.55, 1e-12)
+}
+
+func TestNormalityExercise(t *testing.T) {
+	r := rand.New(rand.NewPCG(20, 7))
+	const runs, n = 100000, 20
+	fit, reject := make([]float64, runs), 0
+	for i := range runs {
+		fit[i] = Fitted(Normal(r, n))
+		x := make([]float64, n)
+		for j := range x {
+			x[j] = r.ExpFloat64()
+		}
+		slices.Sort(x)
+		if Fitted(x) > 0.1918 {
+			reject++
+		}
+	}
+	slices.Sort(fit)
+	near(t, "10 percent", fit[runs*90/100], 0.1765, 6e-5)
 	near(t, "5 percent", fit[runs*95/100], 0.1920, 6e-5)
 	near(t, "1 percent", fit[runs*99/100], 0.2225, 6e-5)
 	near(t, "exponential", float64(reject)/runs, 0.5826, 6e-5)
