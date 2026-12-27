@@ -1,7 +1,7 @@
 ---
 title: "Gần một vị trí cân bằng"
 source: content/C8-classical-mechanics/04-small-oscillations/01-sosc-opening.md
-source_hash: "03134963"
+source_hash: "10a9f6a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Cho $(Q, L)$ là một hệ cơ học tự nhiên với $L = T - U$. Ma trận $(g_{ij}(q))$ của động năng xác định dương, nên theo @prop:lagm-second-order-field các chuyển động là các đường cong tích phân của một trường vectơ trơn $Z$ trên $TQ$. Một điểm $p \in Q$ là một vị trí cân bằng của hệ nếu đường cong hằng $\gamma(t) = p$ là một chuyển động. Khi đó trạng thái của hệ là điểm $(p, 0)$ của $TQ$, với vị trí $p$ và vận tốc $0$.
 
-::: proposition prop:sosc-equilibria (Các vị trí cân bằng của một hệ tự nhiên)
+::: proposition prop:sosc-equilibria (Các vị trí cân bằng của một hệ tự nhiên) {lean="none: math3-lean chứng minh điều này cho không gian cấu hình là một tập mở của một không gian vectơ, chưa cho mọi đa tạp"}
 Điểm $p \in Q$ là một vị trí cân bằng của $L = T - U$ khi và chỉ khi $p$ là một điểm tới hạn của $U$, tức là $dU(p) = 0$. Các không điểm của trường $Z$ là các điểm $(p, 0)$ với $dU(p) = 0$.
 :::
 
@@ -22,7 +22,7 @@ Bạn chứng minh điều này trong @exr:sosc-equilibria. Con lắc kép của
 
 Tính ổn định là một tính chất của trạng thái, nên nó nói về cả vị trí lẫn vận tốc. Vị trí cân bằng $p$ là ổn định nếu $(p, 0)$ là một điểm cân bằng ổn định của $Z$ (@def:lyap-stable) trong một bản đồ tự nhiên. Tức là, một điểm xuất phát gần $p$ với vận tốc nhỏ cho một chuyển động ở lại gần $p$ với các vận tốc nhỏ, với mọi $t \ge 0$. Mọi bản đồ cho cùng một câu trả lời, vì một phép đổi bản đồ liên tục theo cả hai chiều.
 
-::: theorem thm:sosc-lagrange-dirichlet (Lagrange và Dirichlet)
+::: theorem thm:sosc-lagrange-dirichlet (Lagrange và Dirichlet) {lean="none: math3-lean chứng minh điều này cho không gian cấu hình là một tập mở của một không gian vectơ, chưa cho mọi đa tạp"}
 Nếu thế năng $U$ của một hệ cơ học tự nhiên có một cực tiểu địa phương ngặt tại $p$, thì $p$ là một vị trí cân bằng ổn định.
 :::
 
@@ -38,7 +38,7 @@ Ma trận Hesse của $U$ cho một phép thử nhanh. Nếu ma trận các đ�
 
 ## Một cực đại là không ổn định
 
-::: proposition prop:sosc-maximum-unstable (Tính không ổn định tại một cực đại)
+::: proposition prop:sosc-maximum-unstable (Tính không ổn định tại một cực đại) {lean="none: math3-lean chứng minh điều này cho không gian cấu hình là một tập mở của một không gian vectơ, chưa cho mọi đa tạp"}
 Cho $p$ là một điểm tới hạn của $U$ mà ma trận các đạo hàm bậc hai trong một bản đồ xác định âm. Khi đó $p$ là một vị trí cân bằng không ổn định.
 :::
 

@@ -45,6 +45,9 @@ example : d1 * d2 = 0 := by
 ```
 :::
 
+::: lean exr:shom-lean-triangle
+:::
+
 ::: exercise exr:shom-wedge {level=2}
 Give $S^1 \vee S^1$ the Delta complex structure with one vertex $v$ and two edges $a$ and $b$.
 

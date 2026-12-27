@@ -13,7 +13,7 @@ $$ \mathbf{T}' = v\kappa\mathbf{N} , \qquad \mathbf{N}' = -v\kappa\mathbf{T} + v
 
 ## The formulas
 
-::: theorem thm:scv-any-parameter (Frame, curvature and torsion in any parameter)
+::: theorem thm:scv-any-parameter (Frame, curvature and torsion in any parameter) {lean="none: Lean defines the frame, the curvature and the torsion by these formulas, so it does not prove that they agree with the frame, the curvature and the torsion of the arc length parameter"}
 Let $\boldsymbol{\gamma}$ be a regular curve of class $C^3$ with speed $v$. Its curvature is positive at $t$ if and only if $\boldsymbol{\gamma}'(t) \times \boldsymbol{\gamma}''(t) \ne \mathbf{0}$. At such a point
 $$ \mathbf{T} = \frac{\boldsymbol{\gamma}'}{v} , \qquad \mathbf{B} = \frac{\boldsymbol{\gamma}' \times \boldsymbol{\gamma}''}{\lVert \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' \rVert} , \qquad \mathbf{N} = \mathbf{B} \times \mathbf{T} , $$ {#eq:scv-frame-any}
 $$ \kappa = \frac{\lVert \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' \rVert}{v^3} , \qquad \tau = \frac{\det(\boldsymbol{\gamma}', \boldsymbol{\gamma}'', \boldsymbol{\gamma}''')}{\lVert \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' \rVert^2} . $$ {#eq:scv-kappa-tau-any}
@@ -25,9 +25,6 @@ $$ \boldsymbol{\gamma}'' = v'\mathbf{T} + v\mathbf{T}' = v'\mathbf{T} + v^2\kapp
 So $\boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' = vv'\,\mathbf{T} \times \mathbf{T} + v^3\kappa\,\mathbf{T} \times \mathbf{N} = v^3\kappa\mathbf{B}$, because $\mathbf{T} \times \mathbf{T} = \mathbf{0}$. This vector is $\mathbf{0}$ exactly when $\kappa = 0$, and otherwise its length is $v^3\kappa$ and its direction is $\mathbf{B}$. That gives $\kappa$, $\mathbf{B}$, and $\mathbf{N} = \mathbf{B} \times \mathbf{T}$, since $\mathbf{T}, \mathbf{N}, \mathbf{B}$ is a positive orthonormal basis. We differentiate once more and use @eq:scv-frenet-t again:
 $$ \boldsymbol{\gamma}''' = (v'' - v^3\kappa^2)\mathbf{T} + \big(v v'\kappa + (v^2\kappa)'\big)\mathbf{N} + v^3\kappa\tau\,\mathbf{B} . $$
 The determinant with the columns $\boldsymbol{\gamma}', \boldsymbol{\gamma}'', \boldsymbol{\gamma}'''$ is the triple product $(\boldsymbol{\gamma}' \times \boldsymbol{\gamma}'') \cdot \boldsymbol{\gamma}'''$ (@prop:triple-product). Only the $\mathbf{B}$ part of $\boldsymbol{\gamma}'''$ counts, and the product is $v^3\kappa \cdot v^3\kappa\tau = v^6\kappa^2\tau$. Division by $\lVert \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' \rVert^2 = v^6\kappa^2$ gives $\tau$.
-:::
-
-::: lean thm:scv-any-parameter
 :::
 
 The proof also explains the shape of the formulas. The velocity points along $\mathbf{T}$. The acceleration $\boldsymbol{\gamma}''$ has a tangential part $v'\mathbf{T}$, which only changes the speed, and a normal part $v^2\kappa\mathbf{N}$, the centripetal acceleration of a car that takes a bend of radius $1/\kappa$ at speed $v$. The plane of $\boldsymbol{\gamma}'$ and $\boldsymbol{\gamma}''$ is the plane in which the curve bends, and only the third derivative can leave it.
@@ -48,7 +45,7 @@ The twisted cubic $(t, t^2, t^3)$ for $|t| \le 1.1$ and its three shadows: the p
 
 ::: example ex:scv-viviani (Viviani's curve)
 The curve $\boldsymbol{\gamma}(t) = (1 + \cos t, \sin t, 2\sin(t/2))$, $0 \le t \le 4\pi$, of @fig:scv-opening lies on the sphere $x^2 + y^2 + z^2 = 4$, since $(1 + \cos t)^2 + \sin^2 t = 2 + 2\cos t = 4 - 4\sin^2(t/2)$. It also lies on the cylinder $(x - 1)^2 + y^2 = 1$, so it is the intersection of a sphere and a cylinder that touches it from inside. Its derivatives are
-$$ \boldsymbol{\gamma}' = (-\sin t, \cos t, \cos\tfrac{t}{2}) , \qquad \boldsymbol{\gamma}'' = (-\cos t, -\sin t, -\tfrac12\sin\tfrac{t}{2}) , \qquad \boldsymbol{\gamma}''' = (\sin t, -\cos t, -\tfrac14\cos\tfrac{t}{2}) . $$
+$$ \begin{gathered} \boldsymbol{\gamma}' = (-\sin t, \cos t, \cos\tfrac{t}{2}) , \\ \boldsymbol{\gamma}'' = (-\cos t, -\sin t, -\tfrac12\sin\tfrac{t}{2}) , \\ \boldsymbol{\gamma}''' = (\sin t, -\cos t, -\tfrac14\cos\tfrac{t}{2}) . \end{gathered} $$
 A computation gives $v^2 = 1 + \cos^2(t/2) = (3 + \cos t)/2$, $\lVert \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' \rVert^2 = (13 + 3\cos t)/8$ and $\det(\boldsymbol{\gamma}', \boldsymbol{\gamma}'', \boldsymbol{\gamma}''') = \frac34\cos(t/2)$. So
 $$ \kappa(t) = \frac{\sqrt{13 + 3\cos t}}{(3 + \cos t)^{3/2}} , \qquad \tau(t) = \frac{6\cos(t/2)}{13 + 3\cos t} . $$
 At $t = 0$, $\kappa = 1/2$ and $\tau = 3/8$. The curvature is never smaller than $1/2$, the curvature of a great circle of the sphere. @sec:scv-special shows that this holds for every curve on a sphere of radius 2.

@@ -40,7 +40,7 @@ For a general symmetric positive definite matrix a pivot can be negative. Take
 $$ A = \begin{pmatrix} 3 & -2 & 0 & 2 \\ -2 & 3 & -2 & 0 \\ 0 & -2 & 3 & -2 \\ 2 & 0 & -2 & 3 \end{pmatrix} , $$ {#eq:pcd-breakdown}
 whose eigenvalues are $3 \pm 2 \sqrt{2} > 0$. IC(0) drops the fill $4/3$ at the positions $(2, 4)$ and $(4, 2)$, and its pivots are $3$, $5/3$, $3/5$ and $-5$. So $M = L U$ is not positive definite, and the square root of IC(0) fails. Meijerink and van der Vorst found the class where this cannot happen [@meijerink1977].
 
-::: theorem thm:pcd-meijerink (Meijerink and van der Vorst)
+::: theorem thm:pcd-meijerink (Meijerink and van der Vorst) {lean="none: the proof is an induction over the steps of incomplete elimination with the M-matrix facts of thm:cit-m-matrix, which are also not stated"}
 Let $A$ be an M-matrix (@def:cit-m-matrix) and let $\mathcal{S}$ contain the diagonal. Then the incomplete LU factorization of $A$ on $\mathcal{S}$ exists, its pivots $u_{kk}$ are positive, and $L$ and $U$ are M-matrices. Moreover $A = L U - R$ with $R \ge 0$ is a regular splitting, so $\rho((L U)^{-1} R) < 1$. If $A$ is symmetric and $\mathcal{S}$ is symmetric, IC on $\mathcal{S}$ exists.
 :::
 
@@ -58,7 +58,7 @@ The 5-point matrix is an M-matrix (@prop:cit-five-point-m), so IC(0) and every i
 
 A larger pattern gives a better $M$ at a higher cost. The classical way to grow $\mathcal{S}$ counts how indirect each fill entry is.
 
-::: definition def:pcd-ilu-level (Level of fill)
+::: definition def:pcd-ilu-level (Level of fill) {lean="none: a definition through the steps of elimination, written as an update rule in pseudocode"}
 The **level of fill** $\operatorname{lev}_{ij}$ is defined as follows. Give each nonzero entry and each diagonal entry of $A$ the level 0 and every other position the level $\infty$. When elimination updates $a_{ij}$ with $a_{ik} a_{kj}$, set $\operatorname{lev}_{ij} \leftarrow \min(\operatorname{lev}_{ij}, \operatorname{lev}_{ik} + \operatorname{lev}_{kj} + 1)$. ILU($p$) keeps the positions with level at most $p$.
 :::
 
@@ -89,7 +89,7 @@ GMRES steps to $10^{-8}$ against the fill ratio. ILU(0), ILU(1) and ILU(2) need 
 
 @fig:pcd-kappa-h shows $\kappa(M^{-1} A)$ on the $m \times m$ grid for $m = 7, 15, 31, 63$. Without a preconditioner $\kappa$ grows by about 4 when $h$ halves, as $h^{-2}$. For IC(0) the ratios are 3.24, 3.76 and 3.94, so IC(0) lowers the constant and keeps the order $h^{-2}$. For MIC they are about 2. At $m = 63$, $\kappa$ is 1659.38, 147.53 and 19.58. Gustafsson proved the order $h^{-1}$ for a small change of the diagonal.
 
-::: theorem thm:pcd-mic (Gustafsson)
+::: theorem thm:pcd-mic (Gustafsson) {lean="none: the statement has a constant independent of h over a family of grids and cites the proof in the literature, and the general case has a smooth coefficient that the text does not make precise"}
 Let $A$ be the 5-point matrix of the model problem and $c > 0$ fixed. Let $M$ be the MIC factorization of $A + c h^{2} \operatorname{diag}(A)$. Then $\kappa(M^{-1} A) \le C h^{-1}$ with $C$ independent of $h$. More generally this holds for the 5-point discretizations of $-\nabla \cdot (a \nabla u)$ with a smooth $a > 0$ [@gustafsson1978].
 :::
 

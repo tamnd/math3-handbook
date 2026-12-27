@@ -6,10 +6,10 @@ a model. In the lower row completeness goes from left to right and soundness fro
 from mhb.figlib import FULL, figure
 
 ALT = ("Two rows of two boxes. Upper row: the left box says T derives sigma, a finite tree; the right box says T "
-       "entails sigma, true in all models. An arrow from left to right is labelled soundness, Chapter 6, and an arrow "
-       "from right to left, in colour, is labelled completeness, this chapter. Lower row: the left box says T is "
-       "consistent, T does not derive falsum; the right box says T has a model. Here the arrow from left to right, in "
-       "colour, is labelled completeness, form B, and the arrow from right to left is labelled soundness.")
+       "entails sigma, true in all models. An arrow from left to right is labelled soundness, Chapter 6, and an "
+       "arrow from right to left, in colour, is labelled completeness. Lower row: the left box says T is consistent, "
+       "T does not derive falsum; the right box says T has a model. Here the arrow from left to right, in colour, is "
+       "labelled completeness, form B, and the arrow from right to left is labelled soundness.")
 
 H_IN = 1.5
 

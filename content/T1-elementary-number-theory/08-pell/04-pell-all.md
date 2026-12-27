@@ -36,6 +36,9 @@ Each $\pm\varepsilon^n$ has norm $(\pm 1)^2 N(\varepsilon)^n = 1$ by @prop:pell-
 The numbers $\pm\varepsilon^n$ are all different, since the positive ones increase strictly with $n$. By @lem:pell-sizes the positive solutions are those greater than 1, that is $\varepsilon^n$ with $n \geq 1$.
 :::
 
+::: lean thm:pell-all-solutions
+:::
+
 So the group of solutions is $\{\pm 1\} \times \{\varepsilon^n\}$, the product of a group of order 2 and an infinite cyclic group. For $d = 2$, every solution is $\pm(3 + 2\sqrt 2)^n$, and @fig:pell-composition shows the orbit of 1.
 
 ## The recurrence
@@ -52,6 +55,9 @@ and both sequences satisfy $u_{n+1} = 2x_1 u_n - u_{n-1}$.
 
 ::: proof
 The first pair is $\varepsilon^{n+1} = \varepsilon \cdot \varepsilon^n$ multiplied out. For the second, $\varepsilon + \varepsilon' = 2x_1$ and $\varepsilon \varepsilon' = 1$, so $\varepsilon^2 = 2x_1 \varepsilon - 1$. Multiplying by $\varepsilon^{n-1}$ gives $\varepsilon^{n+1} = 2x_1 \varepsilon^n - \varepsilon^{n-1}$, and comparing the parts with and without $\sqrt d$ gives the recurrence for $x_n$ and for $y_n$.
+:::
+
+::: lean prop:pell-recurrence
 :::
 
 For $d = 2$ the recurrence is $u_{n+1} = 6u_n - u_{n-1}$. It gives $x_n = 1, 3, 17, 99, 577, \dots$ and $y_n = 0, 2, 12, 70, 408, \dots$. The terms grow like $\varepsilon^n$, so the solutions are sparse: there are about $\log N/\log \varepsilon$ of them below $N$.

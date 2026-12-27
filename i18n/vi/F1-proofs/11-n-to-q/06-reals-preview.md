@@ -1,7 +1,7 @@
 ---
 title: Số thực phải làm được gì
 source: content/F1-proofs/11-n-to-q/06-reals-preview.md
-source_hash: "55f8330d"
+source_hash: "a22df1c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Các số hữu tỉ có tính chất 1 và 2 nhưng không có tính chất 3. 
 
 ## Hai cách xây dựng ℝ
 
-N1 xây dựng một trường sắp thứ tự đầy đủ từ $\mathbb{Q}$ theo hai cách (@sec:constructions-of-r), và cả hai đều dùng các công cụ của tập này.
+N1 phác thảo hai cách xây dựng một trường sắp thứ tự đầy đủ từ $\mathbb{Q}$ (@sec:constructions-of-r), và cả hai đều dùng các công cụ của tập này.
 
 Một lát cắt Dedekind (@def:reals-dedekind-cut) là một tập khác rỗng các số hữu tỉ, không phải toàn bộ $\mathbb{Q}$, chứa mọi số hữu tỉ nhỏ hơn một phần tử bất kỳ của nó và không có phần tử lớn nhất. Tập $A$ cùng với các số hữu tỉ âm là một lát cắt, và nó đại diện cho $\sqrt2$. Một số thực là một lát cắt, thứ tự là quan hệ bao hàm giữa các tập, và cận trên nhỏ nhất của một tập các lát cắt là hợp của chúng. Vậy các số thực là các tập số hữu tỉ, và tính đầy đủ đến từ phép hợp của Chương 4.
 

@@ -5049,6 +5049,94 @@
     en: [Feistel networks]
   home: C9/02-pseudorandomness/07-owfn-permutations
   prerequisites: [pseudorandom-permutation]
+- id: digital-signature
+  term:
+    en: digital signature
+    vi: chữ ký số
+  forms:
+    en: [digital signatures, signature scheme, signature schemes]
+  home: C9/08-digital-signatures/01-dsig-opening
+  prerequisites: [security-game, hash-function]
+- id: lamport-signature
+  term:
+    en: Lamport signature
+    vi: chữ ký Lamport
+  forms:
+    en: [Lamport signatures, one-time signature, one-time signatures]
+  home: C9/08-digital-signatures/02-dsig-one-time
+  prerequisites: [digital-signature, hash-function]
+- id: winternitz-signature
+  term:
+    en: Winternitz signature
+    vi: chữ ký Winternitz
+  forms:
+    en: [Winternitz signatures]
+  home: C9/08-digital-signatures/02-dsig-one-time
+  prerequisites: [lamport-signature]
+- id: full-domain-hash
+  term:
+    en: full-domain hash
+    vi: băm toàn miền
+  home: C9/08-digital-signatures/03-dsig-fdh
+  prerequisites: [digital-signature, rsa, hash-function]
+- id: identification-scheme
+  term:
+    en: identification scheme
+    vi: lược đồ định danh
+  forms:
+    en: [identification schemes]
+  home: C9/08-digital-signatures/04-dsig-schnorr
+  prerequisites: [security-game, discrete-logarithm]
+- id: schnorr-signature
+  term:
+    en: Schnorr signature
+    vi: chữ ký Schnorr
+  forms:
+    en: [Schnorr signatures]
+  home: C9/08-digital-signatures/05-dsig-forking
+  prerequisites: [identification-scheme, digital-signature, hash-function]
+- id: forking-lemma
+  term:
+    en: forking lemma
+    vi: bổ đề rẽ nhánh
+  home: C9/08-digital-signatures/05-dsig-forking
+  prerequisites: [schnorr-signature]
+- id: eddsa
+  term:
+    en: EdDSA
+    vi: chữ ký EdDSA
+  home: C9/08-digital-signatures/06-dsig-dsa
+  prerequisites: [schnorr-signature, elliptic-curve, hash-function]
+- id: bls-signature
+  term:
+    en: BLS signature
+    vi: chữ ký BLS
+  forms:
+    en: [BLS signatures]
+  home: C9/08-digital-signatures/07-dsig-bls
+  prerequisites: [digital-signature, weil-pairing, diffie-hellman]
+- id: aggregate-signature
+  term:
+    en: aggregate signature
+    vi: chữ ký gộp
+  forms:
+    en: [aggregate signatures]
+  home: C9/08-digital-signatures/07-dsig-bls
+  prerequisites: [bls-signature]
+- id: public-key-certificate
+  term:
+    en: public-key certificate
+    vi: chứng chỉ khóa công khai
+  forms:
+    en: [public-key certificates]
+  home: C9/08-digital-signatures/08-dsig-certificates
+  prerequisites: [digital-signature]
+- id: forward-secrecy
+  term:
+    en: forward secrecy
+    vi: bí mật chuyển tiếp
+  home: C9/08-digital-signatures/08-dsig-certificates
+  prerequisites: [diffie-hellman, public-key-certificate, security-game]
 - id: stream-cipher
   term:
     en: stream cipher
@@ -5289,6 +5377,14 @@
     vi: tấn công Wiener
   home: C9/05-rsa-encryption/05-rsac-small-exponents
   prerequisites: [rsa, cf-convergent]
+- id: oaep-padding
+  term:
+    en: OAEP
+    vi: OAEP
+  forms:
+    en: [optimal asymmetric encryption padding]
+  home: C9/05-rsa-encryption/06-rsac-padding
+  prerequisites: [rsa-problem, public-key-encryption, random-oracle-model]
 - id: rabin-cryptosystem
   term:
     en: Rabin cryptosystem
@@ -5406,6 +5502,264 @@
     en: [worst-case to average-case reductions]
   home: C9/10-learning-with-errors/08-latw-worst-case
   prerequisites: [learning-with-errors, smoothing-parameter, security-reduction]
+# C9 Chapter 6
+- id: man-in-the-middle-attack
+  term:
+    en: man-in-the-middle attack
+    vi: tấn công người đứng giữa
+  forms:
+    en: [man-in-the-middle attacks, man in the middle]
+  home: C9/06-discrete-logarithms/01-dlgc-opening
+  prerequisites: [diffie-hellman]
+- id: computational-diffie-hellman
+  term:
+    en: computational Diffie-Hellman problem
+    vi: bài toán Diffie-Hellman tính toán
+  forms:
+    en: [CDH, computational Diffie-Hellman assumption]
+  home: C9/06-discrete-logarithms/02-dlgc-assumptions
+  prerequisites: [diffie-hellman, cyclic-group, efficient-adversary]
+- id: decisional-diffie-hellman
+  term:
+    en: decisional Diffie-Hellman problem
+    vi: bài toán Diffie-Hellman quyết định
+  forms:
+    en: [DDH, decisional Diffie-Hellman assumption]
+  home: C9/06-discrete-logarithms/02-dlgc-assumptions
+  prerequisites: [computational-diffie-hellman, distinguisher]
+- id: random-self-reduction
+  term:
+    en: random self-reduction
+    vi: phép tự quy dẫn ngẫu nhiên
+  forms:
+    en: [random self-reductions, randomly self-reducible]
+  home: C9/06-discrete-logarithms/03-dlgc-self-reduction
+  prerequisites: [decisional-diffie-hellman, security-reduction]
+- id: elgamal-encryption
+  term:
+    en: ElGamal encryption
+    vi: mã hóa ElGamal
+  forms:
+    en: [ElGamal scheme, hashed ElGamal]
+  home: C9/06-discrete-logarithms/04-dlgc-elgamal
+  prerequisites: [decisional-diffie-hellman, semantic-security]
+- id: cramer-shoup-cryptosystem
+  term:
+    en: Cramer-Shoup cryptosystem
+    vi: hệ mã Cramer-Shoup
+  forms:
+    en: [scheme of Cramer and Shoup]
+  home: C9/06-discrete-logarithms/05-dlgc-cramer-shoup
+  prerequisites: [elgamal-encryption, decisional-diffie-hellman]
+- id: kangaroo-method
+  term:
+    en: kangaroo method
+    vi: phương pháp chuột túi
+  forms:
+    en: [lambda method, kangaroos]
+  home: C9/06-discrete-logarithms/06-dlgc-generic
+  prerequisites: [discrete-logarithm, pollard-rho]
+- id: generic-group-model
+  term:
+    en: generic group model
+    vi: mô hình nhóm tổng quát
+  forms:
+    en: [generic algorithm, generic algorithms]
+  home: C9/06-discrete-logarithms/06-dlgc-generic
+  prerequisites: [cyclic-group, discrete-logarithm, baby-step-giant-step]
+- id: index-calculus
+  term:
+    en: index calculus
+    vi: phép tính chỉ số
+  forms:
+    en: [index calculus method]
+  home: C9/06-discrete-logarithms/07-dlgc-index-calculus
+  prerequisites: [discrete-logarithm, smooth-number, primitive-root]
+- id: edwards-curve
+  term:
+    en: Edwards curve
+    vi: đường cong Edwards
+  forms:
+    en: [Edwards curves, twisted Edwards curve]
+  home: C9/07-elliptic-curves/02-eccp-edwards
+  prerequisites: [elliptic-curve-field, weierstrass-equation]
+- id: montgomery-form-curve
+  term:
+    en: Montgomery form of a curve
+    vi: dạng Montgomery của đường cong
+  forms:
+    en: [Montgomery curve, Montgomery curves, Montgomery form]
+  home: C9/07-elliptic-curves/02-eccp-edwards
+  prerequisites: [elliptic-curve-field, montgomery-ladder]
+- id: invalid-curve-attack
+  term:
+    en: invalid curve attack
+    vi: tấn công đường cong không hợp lệ
+  forms:
+    en: [invalid curve attacks, invalid-curve attack]
+  home: C9/07-elliptic-curves/01-eccp-opening
+  prerequisites: [elliptic-curve-field, discrete-logarithm, security-game]
+- id: anomalous-curve
+  term:
+    en: anomalous curve
+    vi: đường cong dị thường
+  forms:
+    en: [anomalous curves, anomalous]
+  home: C9/07-elliptic-curves/04-eccp-anomalous
+  prerequisites: [elliptic-curve-field, trace-of-frobenius, discrete-logarithm]
+- id: embedding-degree
+  term:
+    en: embedding degree
+    vi: bậc nhúng
+  forms:
+    en: [embedding degrees]
+  home: C9/07-elliptic-curves/05-eccp-mov
+  prerequisites: [torsion-point, finite-field, weil-pairing]
+- id: mov-attack
+  term:
+    en: MOV attack
+    vi: tấn công MOV
+  forms:
+    en: [MOV reduction]
+  home: C9/07-elliptic-curves/05-eccp-mov
+  prerequisites: [weil-pairing, discrete-logarithm, embedding-degree]
+- id: distortion-map
+  term:
+    en: distortion map
+    vi: ánh xạ biến dạng
+  forms:
+    en: [distortion maps]
+  home: C9/07-elliptic-curves/06-eccp-pairings
+  prerequisites: [weil-pairing, supersingular-curve, endomorphism-ring]
+- id: bilinear-diffie-hellman
+  term:
+    en: bilinear Diffie-Hellman problem
+    vi: bài toán Diffie-Hellman song tuyến tính
+  forms:
+    en: [BDH problem, bilinear Diffie-Hellman assumption]
+  home: C9/07-elliptic-curves/06-eccp-pairings
+  prerequisites: [bilinear-map, distortion-map, security-game]
+- id: identity-based-encryption
+  term:
+    en: identity-based encryption
+    vi: mã hóa dựa trên định danh
+  forms:
+    en: [identity-based encryption scheme, IBE]
+  home: C9/07-elliptic-curves/07-eccp-ibe
+  prerequisites: [public-key, bilinear-diffie-hellman, security-game]
+- id: pairing-friendly-curve
+  term:
+    en: pairing-friendly curve
+    vi: đường cong thân thiện với cặp ghép
+  forms:
+    en: [pairing-friendly curves]
+  home: C9/07-elliptic-curves/07-eccp-ibe
+  prerequisites: [embedding-degree, ordinary-curve, weil-pairing]
+- id: supersingular-isogeny-graph
+  term:
+    en: supersingular isogeny graph
+    vi: đồ thị đẳng giống siêu kỳ dị
+  forms:
+    en: [supersingular isogeny graphs, isogeny graph]
+  home: C9/07-elliptic-curves/08-eccp-isogenies
+  prerequisites: [supersingular-curve, isogeny, isogeny-degree, j-invariant-weierstrass]
+# Chapter 9
+- id: interactive-proof
+  term:
+    en: interactive proof
+    vi: chứng minh tương tác
+  forms:
+    en: [interactive proofs]
+  home: C9/09-zero-knowledge/01-zkpf-opening
+  prerequisites: [graph-isomorphism, efficient-adversary]
+- id: soundness-error
+  term:
+    en: soundness error
+    vi: sai số đúng đắn
+  forms:
+    en: [soundness errors]
+  home: C9/09-zero-knowledge/01-zkpf-opening
+  prerequisites: [interactive-proof]
+- id: zero-knowledge-proof
+  term:
+    en: zero-knowledge proof
+    vi: chứng minh không tiết lộ tri thức
+  forms:
+    en: [zero-knowledge proofs, zero-knowledge, zero knowledge]
+  home: C9/09-zero-knowledge/02-zkpf-simulator
+  prerequisites: [interactive-proof, total-variation-distance, negligible-function]
+- id: simulator
+  term:
+    en: simulator
+    vi: bộ mô phỏng
+  forms:
+    en: [simulators]
+  home: C9/09-zero-knowledge/02-zkpf-simulator
+  prerequisites: [zero-knowledge-proof]
+- id: commitment-scheme
+  term:
+    en: commitment scheme
+    vi: lược đồ cam kết
+  forms:
+    en: [commitment schemes, commitment, commitments]
+  home: C9/09-zero-knowledge/03-zkpf-commitments
+  prerequisites: [security-game, adversary-advantage]
+- id: pedersen-commitment
+  term:
+    en: Pedersen commitment
+    vi: cam kết Pedersen
+  forms:
+    en: [Pedersen commitments, Pedersen's commitment]
+  home: C9/09-zero-knowledge/03-zkpf-commitments
+  prerequisites: [commitment-scheme, group, discrete-logarithm-field]
+- id: sigma-protocol
+  term:
+    en: Sigma protocol
+    vi: giao thức Sigma
+  forms:
+    en: [Sigma protocols]
+  home: C9/09-zero-knowledge/05-zkpf-sigma
+  prerequisites: [interactive-proof, simulator]
+- id: proof-of-knowledge
+  term:
+    en: proof of knowledge
+    vi: chứng minh tri thức
+  forms:
+    en: [proofs of knowledge]
+  home: C9/09-zero-knowledge/05-zkpf-sigma
+  prerequisites: [interactive-proof, soundness-error]
+- id: knowledge-extractor
+  term:
+    en: knowledge extractor
+    vi: bộ trích xuất tri thức
+  forms:
+    en: [knowledge extractors, extractor]
+  home: C9/09-zero-knowledge/05-zkpf-sigma
+  prerequisites: [proof-of-knowledge]
+- id: fiat-shamir-transform
+  term:
+    en: Fiat-Shamir transform
+    vi: phép biến đổi Fiat-Shamir
+  forms:
+    en: [Fiat-Shamir heuristic]
+  home: C9/09-zero-knowledge/06-zkpf-fiat-shamir
+  prerequisites: [sigma-protocol, hash-function]
+- id: inner-product-argument
+  term:
+    en: inner-product argument
+    vi: lập luận tích trong
+  forms:
+    en: [inner-product arguments]
+  home: C9/09-zero-knowledge/07-zkpf-short
+  prerequisites: [pedersen-commitment, proof-of-knowledge]
+- id: polynomial-commitment
+  term:
+    en: polynomial commitment
+    vi: cam kết đa thức
+  forms:
+    en: [polynomial commitments]
+  home: C9/09-zero-knowledge/08-zkpf-kzg
+  prerequisites: [commitment-scheme, polynomial-ring]
 - id: averaging-principle
   term:
     en: averaging principle

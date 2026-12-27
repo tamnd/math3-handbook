@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A7-commutative-algebra/12-flatness/exercises.md
-source_hash: "ffe112ee"
+source_hash: "5d98686a"
 translator: agent
 reviewed_by: ""
 ---
@@ -128,4 +128,7 @@ example (A M : Type*) [CommRing A] [IsLocalRing A] [AddCommGroup M] [Module A M]
     [Module.FinitePresentation A M] [Module.Flat A M] : Module.Free A M := by
   sorry
 ```
+:::
+
+::: lean exr:flt-lean
 :::

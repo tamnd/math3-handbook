@@ -20,9 +20,9 @@ for m in range(4):
 
 ALT = ("Four rounded boxes in a square: register programs at the top left, Turing machines at the top right, partial "
        "recursive functions at the bottom left and the lambda calculus at the bottom right. Arrows in both "
-       "directions join each pair of neighbours: the two simulations of Chapter 2 at the top, the compiler and the "
-       "normal form of Chapter 4 on the left, and at the bottom the two results of this chapter, a term for each "
-       "function and a search for the normal form.")
+       "directions join the boxes at the top, on the left and at the bottom, but not on the right: the two "
+       "simulations of Chapter 2 at the top, the compiler and the normal form of Chapter 4 on the left, and at the "
+       "bottom the two results of this chapter, a term for each function and a search for the normal form.")
 
 
 @figure("f5-lcalc-opening", size=(FULL, 2.4), alt=ALT)

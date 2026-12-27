@@ -1,7 +1,7 @@
 ---
 title: Bộ ba Pythagore
 source: content/T1-elementary-number-theory/09-diophantine/02-dio-pythagoras.md
-source_hash: "f3c4599a"
+source_hash: "84c666f7"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ $$
 Đặt $u = (c + a)/2$ và $v = (c - a)/2$. Một ước chung của $u$ và $v$ chia hết $u + v = c$ và $u - v = a$, nên $\gcd(u, v) = 1$. Hai số nguyên dương nguyên tố cùng nhau có tích là một số chính phương thì đều là số chính phương, theo tính duy nhất của phân tích. Vậy $u = m^2$ và $v = n^2$ với $m > n > 0$ và $\gcd(m, n) = 1$. Khi đó $c = m^2 + n^2$, $a = m^2 - n^2$ và $b = 2mn$. Vì $c$ lẻ, $m$ và $n$ khác tính chẵn lẻ.
 
 Ngược lại, cho $m$ và $n$ như đã nêu. Đẳng thức $(m^2 - n^2)^2 + (2mn)^2 = (m^2 + n^2)^2$ cho một bộ ba, và $a$ lẻ. Nếu một số nguyên tố $p$ chia hết $a$ và $c$, thì $p$ lẻ và chia hết $2m^2 = c + a$ và $2n^2 = c - a$, nên $p$ chia hết $m$ và $n$. Điều này không thể xảy ra, nên bộ ba là nguyên thủy. Cuối cùng $m^2 = (c + a)/2$ và $n^2 = (c - a)/2$ khôi phục $m$ và $n$ từ bộ ba.
+:::
+
+::: lean thm:dio-pythagorean
 :::
 
 Các cặp $(2, 1)$, $(3, 2)$, $(4, 1)$, $(4, 3)$, $(5, 2)$ cho $(3, 4, 5)$, $(5, 12, 13)$, $(15, 8, 17)$, $(7, 24, 25)$ và $(21, 20, 29)$. Cặp $(3, 1)$ bị loại: nó cho $(8, 6, 10)$, gấp đôi $(4, 3, 5)$.

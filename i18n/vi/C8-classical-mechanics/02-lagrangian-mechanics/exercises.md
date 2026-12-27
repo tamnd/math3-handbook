@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C8-classical-mechanics/02-lagrangian-mechanics/exercises.md
-source_hash: "077ac7c8"
+source_hash: "de0edfeb"
 translator: agent
 reviewed_by: ""
 ---
@@ -100,4 +100,7 @@ example (U U' x v : ℝ → ℝ) (hU : ∀ q, HasDerivAt U (U' q) q)
     HasDerivAt (fun s => v s ^ 2 / 2 + U (x s)) 0 t := by
   sorry
 ```
+:::
+
+::: lean exr:lagm-lean
 :::

@@ -40,6 +40,9 @@ Each list $(c_1, \dots, c_n)$ in $\mathbb{F}^n$ is the coordinate vector of exac
 Let $\mathbf{x} = \sum a_i\mathbf{v}_i$ and $\mathbf{y} = \sum b_i\mathbf{v}_i$. Then $\mathbf{x} + \mathbf{y} = \sum (a_i + b_i)\mathbf{v}_i$ and $c\mathbf{x} = \sum (ca_i)\mathbf{v}_i$ by the rules of a vector space. By @prop:unique-combination these are the combinations that give the coordinates, so the coordinates of $\mathbf{x} + \mathbf{y}$ are $a_i + b_i$ and those of $c\mathbf{x}$ are $ca_i$. The list $(c_1, \dots, c_n)$ is the coordinate vector of $\sum c_i\mathbf{v}_i$, and of no other vector, again by @prop:unique-combination.
 :::
 
+::: lean prop:coordinates-linear
+:::
+
 So $\mathbf{x} \mapsto [\mathbf{x}]_{\mathcal{B}}$ is a one-to-one match between $V$ and $\mathbb{F}^n$ that respects sums and multiples. A combination in $V$ goes to the same combination of the coordinate vectors, and $\mathbf{0}$ goes to $\mathbf{0}$. So vectors of $V$ are independent exactly when their coordinate vectors are, and a vector is in the span of others exactly when its coordinate vector is in the span of theirs. Each question of this chapter about a space of dimension $n$ becomes a question about $\mathbb{F}^n$, and elimination answers it. Chapter 6 calls such a match an isomorphism.
 
 ::: example ex:polynomials-by-coordinates (Polynomials by elimination)

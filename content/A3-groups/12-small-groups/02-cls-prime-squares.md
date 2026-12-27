@@ -14,11 +14,14 @@ Let $p$ be a prime. Every group of order $p$ is isomorphic to $\mathbb{Z}/p$. It
 Let $|G| = p$. By @cor:cos-prime-order, $G$ is cyclic. Let $g$ generate $G$. The map $\mathbb{Z}/p \to G$, $k \mapsto g^k$, is well defined since $g^p = e$, it is a homomorphism by the laws of exponents, and it is onto. Both sets have $p$ elements, so it is a bijection. Every element except $e$ has order $p$, by Lagrange's theorem.
 :::
 
+::: lean prop:cls-prime
+:::
+
 So the orders 2, 3, 5, 7, 11 and 13 give one group each. A group of prime order has no subgroups except $\{e\}$ and itself, since the order of a subgroup divides $p$.
 
 ## Orders p squared
 
-::: proposition prop:cls-p-squared (Groups of order p squared)
+::: proposition prop:cls-p-squared (Groups of order p squared) {lean="none: Lean proves only that a group of order p squared is abelian, and that it is cyclic or every element has g^p = e. The two isomorphism types, the fact that the group is exactly one of them, and the order profiles are not proved"}
 Let $p$ be a prime. Every group of order $p^2$ is isomorphic to exactly one of $\mathbb{Z}/p^2$ and $\mathbb{Z}/p \times \mathbb{Z}/p$. Their order profiles are
 $$ \mathbb{Z}/p^2 : \ 1{:}1 \ \ p{:}(p - 1) \ \ p^2{:}(p^2 - p), \qquad \mathbb{Z}/p \times \mathbb{Z}/p : \ 1{:}1 \ \ p{:}(p^2 - 1). $$ {#eq:cls-p-squared-profiles}
 :::

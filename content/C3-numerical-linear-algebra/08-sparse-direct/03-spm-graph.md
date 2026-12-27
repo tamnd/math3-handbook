@@ -32,7 +32,7 @@ The elimination graphs of @fig:spm-graph. (a) After the removal of vertex 1 (hol
 
 A theorem of Rose, Tarjan and Lueker reads the structure of $L$ directly from the graph of $A$ [@rose1976].
 
-::: lemma lem:spm-elimination-path (Edges of the elimination graphs)
+::: lemma lem:spm-elimination-path (Edges of the elimination graphs) {lean="none: the elimination graphs G_k are defined in the text by the steps of symbolic elimination, which Mathlib does not model"}
 Let $0 \le k < u, w$. Then $\{u, w\}$ is an edge of $G_k$ if and only if $G(A)$ has a path from $u$ to $w$ whose inner vertices are all at most $k$.
 :::
 
@@ -44,7 +44,7 @@ Let $k \ge 1$, and let $u, w > k$. Suppose that $\{u, w\}$ is an edge of $G_k$. 
 Conversely, take a path from $u$ to $w$ with inner vertices at most $k$. If $k$ is not on it, $\{u, w\}$ is an edge of $G_{k-1}$ by the hypothesis, and the removal of $k$ keeps it. If $k$ is on it, $k$ cuts it into two paths with inner vertices at most $k - 1$. So $\{u, k\}$ and $\{k, w\}$ are edges of $G_{k-1}$, and step $k$ joins $u$ and $w$.
 :::
 
-::: theorem thm:spm-fill-path (Fill path theorem)
+::: theorem thm:spm-fill-path (Fill path theorem) {lean="none: the statement assumes that no cancellation occurs, a structural assumption that the text leaves informal, and Mathlib has no symbolic Cholesky factorization"}
 Let $i > j$. Then $l_{ij} \ne 0$ if and only if $G(A)$ has a path from $i$ to $j$ whose inner vertices are all smaller than $j$.
 :::
 
@@ -66,7 +66,7 @@ $$1 + (c_j - 1) + (c_j - 1)c_j = c_j^{2}$$
 
 flops, and the factorization costs $W = \sum_j c_j^{2}$ flops, about $n^{3}/3$ for a dense matrix.
 
-::: proposition prop:spm-band-grid (The band order of the grid)
+::: proposition prop:spm-band-grid (The band order of the grid) {lean="none: the count rests on the fill path theorem, thm:spm-fill-path, which is also not stated, and on a count of paths in the grid"}
 Let $A$ be the 5-point matrix of the $k \times k$ grid in the natural order, $k \ge 2$, so $n = k^{2}$. For $i > j$, $l_{ij} \ne 0$ if and only if $i - j \le k$ and the pair is not two points of the first row of the grid at distance at least 2. So
 
 $$\operatorname{nnz}(L) = k^{3} + k - 1,$$ {#eq:spm-band-count}

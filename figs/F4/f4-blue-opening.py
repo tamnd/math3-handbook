@@ -158,7 +158,8 @@ WORDS = {"P": "proved", "S": "stated", "R": "ready", "W": "waits"}
 ALT = ("A layered graph of 94 dots in 17 columns, with thin grey lines from each dot to the dots of later columns "
        "that use it. The first columns hold 13 and 14 dots, the last columns one or two. Most dots of the first "
        "eight columns are filled teal, proved; open teal dots, stated, are spread through the middle; 13 blue dots, "
-       "ready, sit at the edge of the proved part; a few grey dots, waiting, are at the right end.")
+       "ready, sit at the edge of the proved part; nine grey dots, waiting, are spread over the graph, two of them "
+       "at the right end.")
 
 
 @figure("f4-blue-opening", size=(FULL, 2.9), aspect="auto", alt=ALT)

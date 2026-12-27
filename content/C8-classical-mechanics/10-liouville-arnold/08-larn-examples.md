@@ -127,7 +127,7 @@ There is a reason for this degeneracy. The Kepler problem has more integrals tha
 
 ## Resonance and the frequency map
 
-::: definition def:larn-resonant (Resonant torus)
+::: definition def:larn-resonant (Resonant torus) {lean="none: math3-lean has this definition for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 An invariant torus is a **resonant torus** if its frequency vector is resonant: $\langle z, \nu\rangle = 0$ for some $z \in \mathbb{Z}^n$, $z \ne 0$.
 :::
 

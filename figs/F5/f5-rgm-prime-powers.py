@@ -32,8 +32,8 @@ def is_prime_code(z):
 assert sum(is_prime_code(z) for z in range(201)) == 27 and not is_prime_code(0)
 
 ALT = ("The sequence 1, 0, 2 on the left. An upper arrow leads to 2 squared times 3 times 5 cubed, equal to 1500. A "
-       "lower row of three boxes builds the second code from the end: 1 plus pi of 2 and 0 is 4, 1 plus pi of 0 and "
-       "4 is 15, 1 plus pi of 1 and 15 is 152.")
+       "lower arrow leads to a row of three formulas that builds the second code from the end: 1 plus pi of 2 and 0 "
+       "is 4, 1 plus pi of 0 and 4 is 15, 1 plus pi of 1 and 15 is 152.")
 
 
 @figure("f5-rgm-prime-powers", size=(FULL, 1.5), alt=ALT)

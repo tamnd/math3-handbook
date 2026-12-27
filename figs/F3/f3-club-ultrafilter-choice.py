@@ -13,9 +13,9 @@ XY = 2.9 + (3.3 - 2.9) * (Y - 1) / (2 - 1)
 A1 = [(0, Y), (XY, Y), (3.3, 2), (3.0, 3), (0, 3)]
 assert abs(XY - 3.1) < 1e-9
 
-ALT = ("A rectangle S cut by a wavy vertical line into a left part A and a right part S minus A. The left part is shaded "
-       "and labelled A in U; the right part is labelled S minus A not in U. A horizontal dashed line cuts A into an "
-       "upper part A_1, shaded more deeply and labelled in U, and a lower part A_2, labelled not in U.")
+ALT = ("A rectangle S cut by a bent line from top to bottom into a left part A and a right part S minus A. The left "
+       "part is shaded and labelled A in U; the right part is labelled S minus A not in U. A horizontal dashed line "
+       "cuts A into an upper part A_1, shaded more deeply and labelled in U, and a lower part A_2, labelled not in U.")
 
 
 @figure("f3-club-ultrafilter-choice", size=(FULL * 0.75, 2.2), alt=ALT)

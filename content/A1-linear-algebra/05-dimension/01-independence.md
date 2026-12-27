@@ -56,6 +56,9 @@ The columns of an $m \times k$ matrix $A$ are linearly independent exactly when 
 The first part is the remark before the proposition. By @thm:rank-nullity, $A\mathbf{c} = \mathbf{0}$ has $k - \operatorname{rank} A$ special solutions, and each solution is a combination of them. So $N(A) = \{\mathbf{0}\}$ exactly when there is no special solution, that is, when $\operatorname{rank} A = k$.
 :::
 
+::: lean prop:independence-test
+:::
+
 Two consequences follow at once. More than $m$ vectors of $\mathbb{R}^m$ are always dependent, since then $A$ has more columns than rows, and @cor:more-unknowns gives a nonzero solution. And $n$ vectors of $\mathbb{R}^n$ are independent exactly when the square matrix $A$ is invertible, by @thm:invertible-elementary.
 
 ::: example ex:four-columns-independence (The matrix of Chapter 2)

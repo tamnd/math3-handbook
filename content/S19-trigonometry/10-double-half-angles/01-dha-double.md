@@ -15,7 +15,7 @@ $$ \tan 2a = \frac{2\tan a}{1 - \tan^2 a} . $$ {#eq:dha-tan-double}
 
 ::: proof
 Put $b = a$ in @eq:afm-addition:
-$$ \sin 2a = \sin a \cos a + \cos a \sin a = 2\sin a \cos a , \qquad \cos 2a = \cos a \cos a - \sin a \sin a = \cos^2 a - \sin^2 a . $$
+$$ \begin{gathered} \sin 2a = \sin a \cos a + \cos a \sin a = 2\sin a \cos a , \\ \cos 2a = \cos a \cos a - \sin a \sin a = \cos^2 a - \sin^2 a . \end{gathered} $$
 Replace $\sin^2 a$ by $1 - \cos^2 a$ to get $2\cos^2 a - 1$, or replace $\cos^2 a$ by $1 - \sin^2 a$ to get $1 - 2\sin^2 a$. For the tangent, put $b = a$ in the formula for $\tan(a + b)$ of @thm:afm-tangent.
 :::
 

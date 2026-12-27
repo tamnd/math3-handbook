@@ -1,7 +1,7 @@
 ---
 title: "Các vòng trên xuyến"
 source: content/G5-algebraic-topology/02-fundamental-group/01-fgrp-examples.md
-source_hash: "3a356b64"
+source_hash: "06febf2c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Như trong Chương 1, một ánh xạ là một hàm liên tục, và $I = [0, 
 
 ::: definition def:fgrp-loop (Vòng tại một điểm)
 Cho $x_0 \in X$. Một **vòng tại một điểm** $x_0$ là một đường đi $f \colon I \to X$ với $f(0) = f(1) = x_0$. Điểm $x_0$ là điểm gốc của vòng. Vòng hằng $c_{x_0}$ nhận giá trị $x_0$ tại mỗi $s \in I$.
+:::
+
+::: lean def:fgrp-loop
 :::
 
 Một vòng tại $x_0$ cũng chính là một ánh xạ đi từ đường tròn. Ánh xạ thương $\omega_1 \colon I \to S^1$, $\omega_1(s) = (\cos 2\pi s, \sin 2\pi s)$, dán $0$ với $1$ và cảm sinh một phép đồng phôi $I/\{0 \sim 1\} \cong S^1$ (@prop:spq-circle). Một vòng $f$ có $f(0) = f(1)$, nên theo @thm:spq-quotient-universal có đúng một ánh xạ $\hat{f} \colon S^1 \to X$ với $\hat{f} \circ \omega_1 = f$, và $\hat{f}(1, 0) = x_0$. Ngược lại, mỗi ánh xạ $g \colon S^1 \to X$ với $g(1, 0) = x_0$ cho vòng $g \circ \omega_1$.

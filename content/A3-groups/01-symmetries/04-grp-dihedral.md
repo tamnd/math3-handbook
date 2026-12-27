@@ -41,6 +41,9 @@ In the first case $g$ agrees with $r^k$ at $p_1$ and $p_2$. It also agrees at $p
 So every symmetry is in the list. The $2n$ elements of the list are distinct, since they send the pair $(p_1, p_2)$ to $2n$ different pairs. Each $r^k s$ reverses the order of the corners around the centre, so it is not a turn. The matrices at the end of this section show that it is a reflection.
 :::
 
+::: lean thm:grp-dihedral-elements
+:::
+
 ## Computing in D_n
 
 A product in $D_n$ can be computed from three rules.

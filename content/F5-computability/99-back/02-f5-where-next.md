@@ -10,7 +10,7 @@ Chapter 14 counted the steps of a computation and read the theorem of Cook and L
 
 ## F13 Proof Theory
 
-Chapter 9 proved that Peano arithmetic cannot prove its own consistency. Chapter 10 showed that PA proves a true $\Pi_1$ sentence that Robinson arithmetic does not, and the totality of the Ackermann function, a $\Pi_2$ sentence. F13 measures the strength of a theory by the ordinals that it can prove well ordered and by the functions that it can prove total. It proves Gentzen's theorem on the consistency of PA. It needs F3 and F7 as well.
+Chapter 9 proved that Peano arithmetic cannot prove its own consistency, with two derivability conditions taken from the literature. Chapter 10 showed that PA proves a true $\Pi_1$ sentence that Robinson arithmetic does not. It also noted, without a proof, that PA proves the totality of the Ackermann function, a $\Pi_2$ sentence. F13 measures the strength of a theory by the ordinals that it can prove well ordered and by the functions that it can prove total. It proves Gentzen's theorem on the consistency of PA. It needs F3 and F7 as well.
 
 ## F21 Algorithmic Randomness
 

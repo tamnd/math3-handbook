@@ -143,3 +143,6 @@ In Mathlib, `spectrum ℂ a` is the spectrum of an element $a$ of a complex alge
 1. State in Lean that for each $a$ there is a $z \in \mathbb{C}$ with `¬ IsUnit (algebraMap ℂ A z - a)`, and prove it with `spectrum.nonempty a`.
 2. Which hypothesis of `spectrum.nonempty` matches the condition $X \ne \{0\}$ of @thm:sptr-nonempty, and which matches the completeness of $X$? Apply the result to $A = B(X)$.
 :::
+
+::: lean exr:sptr-lean
+:::

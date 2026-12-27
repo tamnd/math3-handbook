@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C8-classical-mechanics/09-hamilton-jacobi/exercises.md
-source_hash: "f96d9ecb"
+source_hash: "0ddd987a"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ example (f : ℝ → ℝ) (hf : Continuous f) (x : ℝ) :
     HasDerivAt (fun u => ∫ s in (0 : ℝ)..u, f s) (f x) x := by
   sorry
 ```
+:::
+
+::: lean exr:hjac-lean
 :::
 
 ::: exercise exr:hjac-time {level=3}

@@ -6,7 +6,7 @@ The angles live on one torus. We now look for good coordinates across the tori. 
 
 ## The form on a torus
 
-::: proposition prop:larn-lagrangian (The symplectic form vanishes on the tori)
+::: proposition prop:larn-lagrangian (The symplectic form vanishes on the tori) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 Let $\mathcal{T}$ be a regular component of $M_f$. Then $\omega_x(u, w) = 0$ for all $x \in \mathcal{T}$ and $u, w \in T_x\mathcal{T}$. A vector $u \in T_xN$ with $\omega_x(u, w) = 0$ for all $w \in T_x\mathcal{T}$ is itself in $T_x\mathcal{T}$. At a regular point, a smooth function $G$ with $\{G, F_i\} = 0$ for all $i$ has a differential $dG$ that is a linear combination of $dF_1, \dots, dF_n$.
 :::
 
@@ -14,7 +14,7 @@ You prove this in @exr:larn-lagrangian. So there cannot be $n + 1$ independent f
 
 Now suppose that $\omega = -d\lambda$ on $N$. On $T^*Q$ this holds with $\lambda = \sum_ip_i\,dq^i$ (@def:dfm-tautological-form). Then the restriction $\lambda|_{\mathcal{T}}$ is a closed $1$-form, and its integrals over closed curves depend only on how often the curves go around the torus.
 
-::: definition def:larn-action (Actions)
+::: definition def:larn-action (Actions) {lean="none: math3-lean has this definition for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 Let $\mathcal{T}$ be a compact regular component with angles $\varphi$ as in @thm:larn-liouville-arnold. Let $\gamma_j$ be a closed curve on which $\varphi_j$ goes from $0$ to $2\pi$ and the other angles are constant. The actions of $\mathcal{T}$ are the numbers
 $$ I_j = \frac1{2\pi}\oint_{\gamma_j}\lambda = \frac1{2\pi}\oint_{\gamma_j}\sum_ip_i\,dq^i , \qquad j = 1, \dots, n . $$ {#eq:larn-action-integral}
 :::
@@ -25,7 +25,7 @@ $$ I_j = \frac1{2\pi}\oint_{\gamma_j}\lambda = \frac1{2\pi}\oint_{\gamma_j}\sum_
 The two basic curves on a torus and their actions. (a) The curves $\gamma_1$ and $\gamma_2$ on the torus. (b) Two oscillators with $\nu_1 = 1$ and $\nu_2 = 2$: the curves $\gamma_i$ in the planes of $(q^i, p_i)$. The shaded areas are $2\pi I_1$ and $2\pi I_2$ with $I_1 = 0.5$ and $I_2 = 0.25$.
 :::
 
-::: proposition prop:larn-action-well-defined (The actions are well defined)
+::: proposition prop:larn-action-well-defined (The actions are well defined) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 1. The number $I_j$ does not depend on the constant values of the other angles in $\gamma_j$. More generally, a closed curve on $\mathcal{T}$ on which each $\varphi_j$ grows by $2\pi m_j$, with $m_j \in \mathbb{Z}$, has $\oint\lambda = 2\pi\sum_jm_jI_j$.
 2. If the angles are changed to $\varphi' = A\varphi + c$ with $A \in \mathrm{GL}_n(\mathbb{Z})$, then the actions change to $I' = (A^{-1})^{\mathsf T}I$.
 :::

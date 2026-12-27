@@ -10,7 +10,7 @@ Bellare, Canetti and Krawczyk proposed HMAC with a proof of security in 1996 [@b
 
 Joux found the multicollisions of the Merkle-Damgård chain in 2004 [@joux2004b]. Wang and her coauthors published collisions of MD5 in 2005 [@wang2005], and Stevens and his coauthors published the first collision of SHA-1 in 2017 [@stevens2017]. NIST ran a public competition for a new hash function from November 2007 to October 2012 and selected Keccak, and FIPS 202 of August 2015 made it SHA-3 [@fips202, Section 1]. NIST standardized GCM in November 2007 [@dworkin2007]. RFC 8439 of June 2018 describes ChaCha20-Poly1305 [@rfc8439], and RFC 6962 of June 2013 describes the public logs of certificates with Merkle trees [@rfc6962].
 
-Boneh and Shoup write the two blocks of lengths in GCM as lengths in bytes [@bonehshoup2023, Section 9.7]. The standard writes them in bits [@dworkin2007, Section 7.1], and so do @alg:hmsg-gcm and the package of this chapter, whose tests agree with the package `crypto/cipher` of Go.
+Boneh and Shoup write the two lengths in the last block of GCM in bytes [@bonehshoup2023, Section 9.7]. The standard writes them in bits [@dworkin2007, Section 7.1], and so do @alg:hmsg-gcm and the package of this chapter, whose tests agree with the package `crypto/cipher` of Go.
 
 ## Where it goes
 

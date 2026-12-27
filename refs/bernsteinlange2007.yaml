@@ -1,0 +1,12 @@
+key: bernsteinlange2007
+type: inproceedings
+authors: [Daniel J. Bernstein, Tanja Lange]
+title: "Faster addition and doubling on elliptic curves"
+booktitle: Advances in Cryptology, ASIACRYPT 2007
+series: Lecture Notes in Computer Science
+publisher: Springer
+year: 2007
+pages: 29-50
+doi: 10.1007/978-3-540-76900-2_3
+open: true
+note: Brings Edwards curves to cryptography. Theorem 3.2 matches the Edwards addition law with the group law of a Montgomery curve, and Theorem 3.3 shows that the law has no exceptional pairs when d is not a square.

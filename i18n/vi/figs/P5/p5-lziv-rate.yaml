@@ -1,0 +1,5 @@
+# The labels of figs/P5/p5-lziv-rate.py in Vietnamese.
+'(a)~coin': '(a)~đồng xu'
+'(b)~chain': '(b)~xích'
+alt:
+  p5-lziv-rate: "Hai hình trên trục từ một nghìn đến một triệu chữ cái. Hình bên trái: các điểm giảm từ 0.76 xuống 0.56. Các vòng tròn giảm từ 0.51 xuống 0.47 và trùng với đường nét đứt ở 0.469 từ một trăm nghìn chữ cái trở đi. Hình bên phải: các điểm giảm từ 0.92 xuống 0.68. Các vòng tròn giảm từ 0.81 xuống 0.72, và các điểm nằm thấp hơn các vòng tròn từ một trăm nghìn chữ cái trở đi. Các ô vuông giảm từ 0.63 xuống đường nét đứt ở 0.569."

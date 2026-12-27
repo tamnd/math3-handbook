@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-eums-corrections.py in Vietnamese.
+alt:
+  n23-eums-corrections: "Lôgarit của sai số theo số m các số hạng hiệu chỉnh, với m từ 0 đến 16. Các chấm ứng với N = 10 đi xuống suốt từ khoảng -4 đến khoảng -23, và về cuối thì xuống chậm hơn. Các vòng tròn ứng với N = 3 bắt đầu gần -2, đi xuống đến vị trí thấp nhất gần -7.6 tại m = 9, rồi lại đi lên đến khoảng -5.7 tại m = 16."

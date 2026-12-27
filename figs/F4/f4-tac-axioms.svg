@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="120.66pt" viewBox="0 0 377.37 120.66">
 <!-- figure f4-tac-axioms from figs/F4/f4-tac-axioms.py, function axioms; fig:tac-axioms -->
-<metadata id="m3-figure">{"name": "f4-tac-axioms", "source": "figs/F4/f4-tac-axioms.py", "function": "axioms", "labels": ["fig:tac-axioms"], "sha256": "fdb2898ee744513398beee1b5c901f8f8aaa84f15b139d9d852f2c631d1f77df", "alt": "A table with eight theorems as rows and four columns: propext, Quot.sound, Classical.choice, native code. Nat.add_comm and F4.and_swap2 have no dots. Nat.Prime.two_le has a dot for propext. F4.funext_use has dots for propext and Quot.sound. Classical.em, irrational_sqrt_two and F4.prime_97 have dots for the three axioms. F4.prime_big, proved by native_decide, has the three and an accent dot for native code."}</metadata>
+<metadata id="m3-figure">{"name": "f4-tac-axioms", "source": "figs/F4/f4-tac-axioms.py", "function": "axioms", "labels": ["fig:tac-axioms"], "sha256": "973dc7ec9a4f2bec528dd11528aeabb36bac5492a23cb3fea2376708fe669d28", "alt": "A table with eight theorems as rows and four columns: propext, Quot.sound, Classical.choice, native code. A small ring marks an axiom that is not used. Nat.add_comm and F4.and_swap2 have only rings. Nat.Prime.two_le has a dot for propext. F4.funext_use has dots for propext and Quot.sound. Classical.em, irrational_sqrt_two and F4.prime_97 have dots for the three axioms. F4.prime_big, proved by native_decide, has the three and an accent dot for native code."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

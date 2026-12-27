@@ -26,6 +26,9 @@ example : Matrix.det !![(0 : ℤ), 1; -1, 0] = 1 := by
 ```
 :::
 
+::: lean exr:pdual-lean-det
+:::
+
 ::: exercise exr:pdual-rp2 {level=2}
 Use $H_\bullet(\mathbb{R}P^2) = \mathbb{Z}, \mathbb{Z}/2, 0$ and @prop:coh-rpn to show that $H^k(\mathbb{R}P^2) \not\cong H_{2-k}(\mathbb{R}P^2)$ for $k = 0$ and for $k = 2$. Then compute the groups with coefficients in $\mathbb{Z}/2$, and check @thm:pdual-closed in each degree.
 :::
