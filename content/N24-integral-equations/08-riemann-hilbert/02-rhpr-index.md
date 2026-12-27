@@ -82,7 +82,7 @@ return int(math.Round(sum / (2 * math.Pi)))
 The sum is an integer multiple of $2\pi$ up to rounding, for each $n$. So the output is always an integer, but it can be the wrong one.
 
 ::: pitfall pit:rhpr-steps (Too few steps)
-For $G = t^5$ on the unit circle the program gives 1 with 4 steps, $-1$ with 6 steps, $-3$ with 8 steps, and the right value 5 for all $n \ge 11$. For $n = 8$ the argument grows by $\frac{5\pi}{4}$ in each step, and the program takes this for $-\frac{3\pi}{4}$. No output shows the error. A test at the sample points alone is no proof: for $n = 5$ all quotients are 1, and the program gives 0. A bound for the derivative is enough. If $|G| \ge m > 0$ and $\big| \frac{d}{ds} G(\gamma(s)) \big| \le L$, take $n > \frac{2\pi L}{m}$. Then $G$ changes by less than $m$ in each step, and the argument by less than $\frac\pi2$. To double $n$ until the output stays the same is useful, but it is no proof.
+For $G = t^5$ on the unit circle the program gives 1 with 4 steps, $-1$ with 6 steps, $-3$ with 8 steps, and the right value 5 for all $n \ge 11$. For $n = 8$ the argument grows by $\frac{5\pi}{4}$ in each step, and the program takes this for $-\frac{3\pi}{4}$. No output shows the error. A test only at the sample points is no proof: for $n = 5$ all quotients are 1, and the program gives 0. A bound for the derivative is enough. If $|G| \ge m > 0$ and $\big| \frac{d}{ds} G(\gamma(s)) \big| \le L$, take $n > \frac{2\pi L}{m}$. Then $G$ changes by less than $m$ in each step, and the argument by less than $\frac\pi2$. To double $n$ until the output stays the same is useful, but it is no proof.
 :::
 
 ::: check chk:rhpr-index
