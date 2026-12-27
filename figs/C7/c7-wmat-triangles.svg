@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="107.13pt" viewBox="0 0 378.1 107.13">
 <!-- figure c7-wmat-triangles from figs/C7/c7-wmat-triangles.py, function triangles; fig:wmat-triangles -->
-<metadata id="m3-figure">{"name": "c7-wmat-triangles", "source": "figs/C7/c7-wmat-triangles.py", "function": "triangles", "labels": ["fig:wmat-triangles"], "sha256": "cc1a1f62503c1b44d052067ae2555719fcf251ccbb83298539e1a4ad82f6b239", "alt": "Two panels with the triangles a, b, c and d, e, f. Left: the six edges of the triangles are solid, with the number 1/2 at ab and at ef, and the nine edges between the triangles are dotted. Right: around each vertex there is a gray disk, and the disks of a triangle touch. A light ring with a dashed border surrounds the three disks of a, b and c. The edges ab, cd and ef are thick, and cd crosses the ring."}</metadata>
+<metadata id="m3-figure">{"name": "c7-wmat-triangles", "source": "figs/C7/c7-wmat-triangles.py", "function": "triangles", "labels": ["fig:wmat-triangles"], "sha256": "f2b1eed2185c708d4b39f7fe351afdeb5a7094b7b8ab94862bab44fe69f23a93", "alt": "Two panels with the triangles a, b, c and d, e, f. Left: the six edges of the triangles are solid, with the number 1/2 at ab and at ef, and the nine edges between the triangles are dotted. Right: around each vertex there is a gray disk, and the disks of a triangle touch. A light ring with a dashed border surrounds the three disks of a, b and c. The edges ab, cd and ef are thick, and cd crosses the ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -148,10 +148,10 @@
 <use xlink:href="#glyph-1-1" x="34.236" y="67.157"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="55.173" y="53.159"/>
+<use xlink:href="#glyph-1-2" x="48.42" y="46.133"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="139.283" y="55.206"/>
+<use xlink:href="#glyph-1-3" x="146.506" y="47.156"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="160.501" y="27.156"/>
@@ -221,10 +221,10 @@
 <use xlink:href="#glyph-1-6" x="210.163" y="46.801"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="230.564" y="27.156"/>
+<use xlink:href="#glyph-1-0" x="223.519" y="34.154"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="230.643" y="67.157"/>
+<use xlink:href="#glyph-1-1" x="223.677" y="59.135"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="251.58" y="53.159"/>
@@ -233,10 +233,10 @@
 <use xlink:href="#glyph-1-3" x="335.691" y="55.206"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="356.908" y="27.156"/>
+<use xlink:href="#glyph-1-4" x="363.637" y="34.154"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="356.086" y="67.157"/>
+<use xlink:href="#glyph-1-5" x="363.637" y="58.234"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="253.858" y="99.184"/>

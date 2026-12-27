@@ -49,7 +49,7 @@ Written by `mhb figs --index --volume C7`; do not edit. Each picture is drawn fr
 | <img src="c7-wmat-postman.svg" width="220" alt="c7-wmat-postman"><br>c7-wmat-postman | [c7-wmat-postman.py `postman`](c7-wmat-postman.py#L33) | fig:wmat-postman | [C7-combinatorial-optimization/05-weighted-matchings/08-wmat-t-join.md:83](../../content/C7-combinatorial-optimization/05-weighted-matchings/08-wmat-t-join.md#L83) |
 | <img src="c7-wmat-prices.svg" width="220" alt="c7-wmat-prices"><br>c7-wmat-prices | [c7-wmat-prices.py `prices`](c7-wmat-prices.py#L24) | fig:wmat-prices | [C7-combinatorial-optimization/05-weighted-matchings/02-wmat-hungarian.md:24](../../content/C7-combinatorial-optimization/05-weighted-matchings/02-wmat-hungarian.md#L24) |
 | <img src="c7-wmat-t-join.svg" width="220" alt="c7-wmat-t-join"><br>c7-wmat-t-join | [c7-wmat-t-join.py `join`](c7-wmat-t-join.py#L32) | fig:wmat-t-join | [C7-combinatorial-optimization/05-weighted-matchings/08-wmat-t-join.md:19](../../content/C7-combinatorial-optimization/05-weighted-matchings/08-wmat-t-join.md#L19) |
-| <img src="c7-wmat-triangles.svg" width="220" alt="c7-wmat-triangles"><br>c7-wmat-triangles | [c7-wmat-triangles.py `triangles`](c7-wmat-triangles.py#L46) | fig:wmat-triangles | [C7-combinatorial-optimization/05-weighted-matchings/04-wmat-dual.md:15](../../content/C7-combinatorial-optimization/05-weighted-matchings/04-wmat-dual.md#L15) |
+| <img src="c7-wmat-triangles.svg" width="220" alt="c7-wmat-triangles"><br>c7-wmat-triangles | [c7-wmat-triangles.py `triangles`](c7-wmat-triangles.py#L47) | fig:wmat-triangles | [C7-combinatorial-optimization/05-weighted-matchings/04-wmat-dual.md:15](../../content/C7-combinatorial-optimization/05-weighted-matchings/04-wmat-dual.md#L15) |
 
 ## Figures no text uses
 
