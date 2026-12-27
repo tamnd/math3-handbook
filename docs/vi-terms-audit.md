@@ -6022,7 +6022,7 @@ Volumes named in the front and back matter: F2 Logic; F3 Lý thuyết tập hợ
 
 ### 5.48 Cryptography (C9)
 
-These words come from Chapters 1, 3, 4 and 5 and were compared with the registry and with the Vietnamese pages of A5, D5, D14 and P1. They hold for the whole volume. When a chapter makes a word a registry concept, the registry term rules.
+These words come from Chapters 1 and 3 to 6 and were compared with the registry and with the Vietnamese pages of A5, D5, D14 and P1. They hold for the whole volume. When a chapter makes a word a registry concept, the registry term rules.
 
 Words that need a choice:
 
@@ -6053,6 +6053,12 @@ Words that need a choice:
 | factor of $N$; factor of a product | nhân tử; thừa số |
 | smooth number; factor base | số trơn; cơ sở nhân tử |
 | union bound | cận hợp |
+| real world; random world | thế giới thật; thế giới ngẫu nhiên |
+| transcript | bản ghi |
+| description of a group; encoding of a group | bộ mô tả; phép gán mã |
+| pairing | cặp ghép |
+| heuristic argument | lập luận kinh nghiệm |
+| tame kangaroo; wild kangaroo; trap | con chuột túi thuần; con chuột túi hoang; bẫy |
 
 Terms that the plan homes, by chapter:
 
@@ -6073,3 +6079,7 @@ Terms that the plan homes, by chapter:
 | 5 | Wiener's attack; quadratic sieve | tấn công Wiener; sàng bậc hai |
 | 5 | Rabin cryptosystem; Goldwasser-Micali cryptosystem | hệ mật Rabin; hệ mật Goldwasser-Micali |
 | 5 | quadratic residuosity assumption | giả thiết thặng dư bậc hai |
+| 6 | computational Diffie-Hellman problem; decisional Diffie-Hellman problem | bài toán Diffie-Hellman tính toán; bài toán Diffie-Hellman quyết định |
+| 6 | man-in-the-middle attack; random self-reduction | tấn công người đứng giữa; phép tự quy dẫn ngẫu nhiên |
+| 6 | ElGamal encryption; Cramer-Shoup cryptosystem | mã hóa ElGamal; hệ mật Cramer-Shoup |
+| 6 | generic group model; kangaroo method; index calculus | mô hình nhóm tổng quát; phương pháp chuột túi; phương pháp tính chỉ số |
