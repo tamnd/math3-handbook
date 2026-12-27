@@ -1,0 +1,3 @@
+# The labels of figs/G16/g16-cntc-torus.py in Vietnamese.
+alt:
+  g16-cntc-torus: "Hai hàng, mỗi hàng gồm mười ba đoạn thẳng ngắn trên một trục nằm ngang từ z = 0 đến z = 1. Mỗi đoạn có một mũi tên vuông góc với nó. Ở hàng trên, mũi tên lúc đầu chỉ sang phải và xoay một vòng đầy đủ ngược chiều kim đồng hồ. Ở hàng dưới, nó xoay hai vòng đầy đủ."
