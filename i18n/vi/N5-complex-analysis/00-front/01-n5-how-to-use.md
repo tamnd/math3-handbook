@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/N5-complex-analysis/00-front/01-n5-how-to-use.md
-source_hash: "c4fa50ca"
+source_hash: "581dd8cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,12 +40,12 @@ Mỗi chương có cùng các phần.
 1. Một hình và một bài toán mà chương giải quyết.
 2. Mục tiêu: những gì bạn làm được sau chương.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn trước mà chương dùng đến.
-4. Các mục. Mỗi mục đưa ra định nghĩa, định lý với chứng minh đầy đủ, và ví dụ. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
+4. Các mục. Mỗi mục đưa ra định nghĩa, định lý với chứng minh đầy đủ, và ví dụ. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc. Một khung mang tên “Trong Lean” cho biết tên trong Lean của phát biểu ở phía trên nó và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua khung này. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh, và F1 dạy cách đọc nó, bắt đầu từ Mục 1.6.
 5. Thuật toán. Một số mục đưa ra một thuật toán, cùng một chương trình viết bằng ngôn ngữ Go. Các chương trình nằm trong thư mục `examples/N5` của mã nguồn cuốn sách, cùng các phép thử kiểm tra chúng.
 6. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 7. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 8. Một bản tóm tắt.
-9. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo nghiên cứu và các cuốn sách kinh điển. Một số bài tập yêu cầu một phép tính bằng chương trình, và một số yêu cầu một chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh. F1, Chương 12 dạy cách đọc Lean. Mỗi bài tập có lời giải hoặc gợi ý ở cuối chương của nó.
+9. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo nghiên cứu và các cuốn sách kinh điển. Một số bài tập yêu cầu một phép tính bằng chương trình, và một số yêu cầu một chứng minh trong Lean. Mỗi bài tập có lời giải hoặc gợi ý ở cuối chương của nó.
 
 ## Cách đọc
 

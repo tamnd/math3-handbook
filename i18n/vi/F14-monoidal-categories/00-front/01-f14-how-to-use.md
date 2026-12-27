@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/F14-monoidal-categories/00-front/01-f14-how-to-use.md
-source_hash: "153b469a"
+source_hash: "0e10f213"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng.
 4. Các mục. Chúng có các định nghĩa, các định lý với chứng minh đầy đủ, và các ví dụ giải sẵn với số cụ thể. Một chứng minh dài bắt đầu bằng kế hoạch của nó, viết bằng lời. Một khung có tên "Lỗi hay gặp" chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Mỗi chương đưa ra các thuật toán với chương trình bằng ngôn ngữ Go. Ví dụ là phép kiểm tra ngũ giác cho một nhóm hữu hạn, nhóm bện tác động lên một nhóm tự do, và phép tìm mọi họ ánh xạ tôn trọng tích tensor. Các chương trình nằm trong thư mục `examples/F14` của mã nguồn cuốn sách, với các phép thử kiểm tra các con số của chúng.
-6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có các phạm trù monoidal, bện, cứng và làm giàu, định lý nhất quán, đại số Hopf, tích chập Day, và phép dựng lại Tannaka cho nhóm hữu hạn. Chúng tôi không tìm thấy trong đó nhóm bện, đối môđun, vết phạm trù hay phạm trù Tannaka. Vậy các định lý của Chương 11 và 12 vẫn còn chờ một chứng minh trong Mathlib. Mỗi chương có một bài tập bằng Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có các phạm trù monoidal, bện, cứng và làm giàu, định lý nhất quán, đại số Hopf, tích chập Day, và phép dựng lại Tannaka cho nhóm hữu hạn. Chúng tôi không tìm thấy trong đó nhóm bện, đối môđun, vết phạm trù hay phạm trù Tannaka. Vậy các định lý của Chương 11 và 12 vẫn còn chờ một chứng minh trong Mathlib. Mỗi chương có một bài tập bằng Lean. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. "Tự kiểm tra" ở cuối mỗi mục: các câu hỏi ngắn, với đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, chúng đi đến đâu trong toán học sau này, và các sách khác.
 9. Một bản tóm tắt.

@@ -1,0 +1,10 @@
+key: hirahara2022
+type: article
+authors: [Shuichi Hirahara]
+title: "NP-Hardness of Learning Programs and Partial MCSP"
+venue: "2022 IEEE 63rd Annual Symposium on Foundations of Computer Science (FOCS)"
+year: 2022
+pages: 968-979
+doi: 10.1109/focs54457.2022.00095
+open: false
+note: The minimum circuit size problem for partial functions is NP-hard under randomized reductions.

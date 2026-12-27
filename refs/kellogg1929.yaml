@@ -1,0 +1,10 @@
+key: kellogg1929
+type: book
+authors: [Oliver Dimon Kellogg]
+title: Foundations of Potential Theory
+publisher: Springer
+address: Berlin
+year: 1929
+doi: 10.1007/978-3-642-90850-7
+open: false
+note: Potential theory in space. Chapter 6 has the potentials of surface distributions at their points, and Chapter 11 the Dirichlet and the Neumann problem as integral equations.

@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-redu-slice.py in Vietnamese.
+'(a)~an orbit and a slice': '(a)~một quỹ đạo và một lát'
+'(b)~the quotient': '(b)~thương'
+alt:
+  g16-redu-slice: "Hai khung. Bên trái là một vành khăn được tô với các đường tròn mảnh trong đó. Một đường tròn màu xanh lam đi qua một chấm x, và một đoạn thẳng đậm S màu cam cắt ngang vành khăn tại x. Bên phải là một nửa đường thẳng nằm ngang với một phần đậm V màu cam và một chấm pi(x) màu xanh lam trong phần đó."

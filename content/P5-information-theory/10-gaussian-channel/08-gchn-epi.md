@@ -39,7 +39,7 @@ $$ 2^{2h(X + Y)} \ge 2^{2h(X)} + 2^{2h(Y)} , $$ {#eq:gchn-epi}
 with equality exactly if both laws are normal. Shannon stated it in 1948. We do not prove it. The first complete proof is due to Stam [@stam1959], and Rioul compares several proofs [@rioul2011]. Since both terms on the right are positive, @eq:gchn-epi is stronger than @prop:gchn-sum.
 
 ::: example ex:gchn-two-uniforms (Two uniform variables)
-Let $X$ and $Y$ be uniform on $[0, 1]$, so $h(X) = h(Y) = 0$. @prop:gchn-sum gives $h(X + Y) \ge 0$. The entropy power inequality gives $2^{2h(X+Y)} \ge 2$, so $h(X + Y) \ge 0.5$. The sum has a triangular density on $[0, 2]$, and $h(X + Y) = \frac12 \log e = 0.721$ (@exr:gchn-triangle). So $2^{2h(X + Y)} = e = 2.718$.
+Let $X$ and $Y$ be independent and uniform on $[0, 1]$, so $h(X) = h(Y) = 0$. @prop:gchn-sum gives $h(X + Y) \ge 0$. The entropy power inequality gives $2^{2h(X+Y)} \ge 2$, so $h(X + Y) \ge 0.5$. The sum has a triangular density on $[0, 2]$, and $h(X + Y) = \frac12 \log e = 0.721$ (@exr:gchn-triangle). So $2^{2h(X + Y)} = e = 2.718$.
 :::
 
 ::: example ex:gchn-uniform-input (The price of a flat input)

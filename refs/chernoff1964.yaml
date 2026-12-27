@@ -1,0 +1,12 @@
+key: chernoff1964
+type: article
+authors: [Herman Chernoff]
+title: Estimation of the mode
+journal: Annals of the Institute of Statistical Mathematics
+volume: 16
+number: 1
+year: 1964
+pages: 31-41
+doi: 10.1007/BF02868560
+open: false
+note: Studies the center of the interval of a fixed length that contains the most observations.

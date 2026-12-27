@@ -1,7 +1,7 @@
 ---
 title: Nghiệm yếu
 source: content/P6-stochastic-calculus/06-martingale-problem/02-wsol-weak.md
-source_hash: "50bb95cd"
+source_hash: "7fbe6b95"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Một bộ ba như vậy là một **nghiệm yếu** của @eq:wsol-sde. Ta vi�
 Vì không gian không cố định, ta chỉ có thể so sánh hai nghiệm yếu qua cái không phụ thuộc vào không gian: phân phối của $X$ trên $(C^d, \mathcal{C})$.
 
 ::: definition def:wsol-uniqueness-in-law (Tính duy nhất theo phân phối)
-Phương trình @eq:wsol-sde có tính duy nhất theo phân phối nếu với hai nghiệm yếu $(X, B)$ và $(X', B')$ bất kỳ có cùng phân phối ban đầu, có thể trên các không gian khác nhau, các quá trình $X$ và $X'$ có cùng phân phối trên $C^d$.
+Lấy hai nghiệm yếu bất kỳ $(X, B)$ và $(X', B')$ của @eq:wsol-sde có cùng phân phối ban đầu, có thể trên các không gian khác nhau. Phương trình có tính duy nhất theo phân phối nếu với mọi cặp nghiệm như vậy, các quá trình $X$ và $X'$ có cùng phân phối trên $C^d$.
 :::
 
 Tính chất này là **tính duy nhất theo phân phối**. Tính duy nhất theo quỹ đạo (@def:ssde-pathwise-uniqueness) so sánh hai nghiệm mạnh trên cùng một không gian, với cùng một chuyển động Brown. Hai nghiệm yếu $(X, B)$ và $(X', B)$ trên cùng một không gian có bộ lọc, với cùng một $B$ và với $X_0 = X'_0$, là các nghiệm mạnh trên không gian đó, nên định nghĩa áp dụng được cho chúng. Nó đòi hỏi nhiều hơn hẳn tính duy nhất theo phân phối: hai quỹ đạo phải trùng nhau, chứ không chỉ phân phối của chúng. Mục 6.3 chứng tỏ rằng tính duy nhất theo quỹ đạo kéo theo tính duy nhất theo phân phối, và Mục 6.8 chứng tỏ rằng chiều ngược lại không đúng.
