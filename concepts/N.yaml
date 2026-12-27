@@ -14687,3 +14687,74 @@
   home: N23/02-euler-maclaurin/08-eums-abel-plana
   prerequisites: [residue-theorem]
   mathlib: none
+# N23 Special Functions, Asymptotics and Approximation, Chapter 4
+- id: tauberian-theorem
+  term:
+    en: Tauberian theorem
+    vi: định lý Tauber
+  forms:
+    en: [Tauberian theorems]
+    vi: [các định lý Tauber]
+  home: N23/04-tauberian-theorems/02-taub-tauber
+  prerequisites: [abel-mean, cesaro-mean]
+  mathlib: none
+- id: slowly-decreasing-function
+  term:
+    en: slowly decreasing function
+    vi: hàm giảm chậm
+  forms:
+    en: [slowly decreasing functions]
+    vi: [các hàm giảm chậm]
+  home: N23/04-tauberian-theorems/02-taub-tauber
+  prerequisites: [tauberian-theorem]
+  mathlib: none
+- id: hardy-littlewood-tauberian-theorem
+  term:
+    en: Hardy-Littlewood Tauberian theorem
+    vi: định lý Tauber của Hardy-Littlewood
+  forms:
+    en: []
+    vi: []
+  home: N23/04-tauberian-theorems/03-taub-karamata
+  prerequisites: [tauberian-theorem]
+  mathlib: none
+- id: wiener-division-lemma
+  term:
+    en: "Wiener's division lemma"
+    vi: bổ đề chia của Wiener
+  forms:
+    en: []
+    vi: []
+  home: N23/04-tauberian-theorems/04-taub-division
+  prerequisites: [fourier-transform, fejer-kernel]
+  mathlib: none
+- id: wiener-tauberian-theorem
+  term:
+    en: "Wiener's Tauberian theorem"
+    vi: định lý Tauber của Wiener
+  forms:
+    en: []
+    vi: []
+  home: N23/04-tauberian-theorems/05-taub-wiener
+  prerequisites: [tauberian-theorem, wiener-division-lemma]
+  mathlib: none
+- id: pitt-theorem
+  term:
+    en: "Pitt's theorem"
+    vi: định lý Pitt
+  forms:
+    en: []
+    vi: []
+  home: N23/04-tauberian-theorems/05-taub-wiener
+  prerequisites: [wiener-tauberian-theorem, slowly-decreasing-function]
+  mathlib: none
+- id: wiener-ikehara-boundary
+  term:
+    en: Wiener-Ikehara theorem
+    vi: định lý Wiener-Ikehara
+  forms:
+    en: []
+    vi: []
+  home: N23/04-tauberian-theorems/08-taub-ikehara
+  prerequisites: [pitt-theorem, riemann-lebesgue-lemma]
+  mathlib: none

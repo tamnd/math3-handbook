@@ -13,7 +13,7 @@ $$ F_\lambda(x) = \lambda \Big( \frac{\sin \pi \lambda x}{\pi \lambda x} \Big)^2
 
 This is the analog on $\mathbb{R}$ of the [[fejer-kernel]] on the circle. It satisfies
 $$ F_\lambda \ge 0 , \qquad \int_{\mathbb{R}} F_\lambda \, dx = 1 , \qquad \hat F_\lambda(\xi) = \max \Big( 0, 1 - \frac{|\xi|}{\lambda} \Big) . $$ {#eq:taub-triangle}
-For the proof let $\Lambda(x) = \max(0, 1 - |x|)$. This is the convolution of the indicator of $[-\frac12, \frac12]$ with itself. So its transform is $\big( \frac{\sin \pi \xi}{\pi \xi} \big)^2 = F_1(\xi)$, by @ex:ftr-four and @thm:ftr-convolution. Both $\Lambda$ and $F_1$ are integrable, even and continuous, and inversion (@thm:ftr-inversion) gives $\hat F_1 = \Lambda$. Then $F_\lambda(x) = \lambda F_1(\lambda x)$ has the transform $\Lambda(\xi/\lambda)$ by @prop:ftr-rules. The integral of $F_\lambda$ is $\hat F_\lambda(0) = 1$.
+For the proof let $\Delta(x) = \max(0, 1 - |x|)$. This is the convolution of the indicator of $[-\frac12, \frac12]$ with itself. So its transform is $\big( \frac{\sin \pi \xi}{\pi \xi} \big)^2 = F_1(\xi)$, by @ex:ftr-four and @thm:ftr-convolution. Both $\Delta$ and $F_1$ are integrable, even and continuous, and inversion (@thm:ftr-inversion) gives $\hat F_1 = \Delta$. Then $F_\lambda(x) = \lambda F_1(\lambda x)$ has the transform $\Delta(\xi/\lambda)$ by @prop:ftr-rules. The integral of $F_\lambda$ is $\hat F_\lambda(0) = 1$.
 
 Let $g \in L^1(\mathbb{R})$. The transform of $F_\lambda * g$ is $\hat F_\lambda \hat g$, and it is 0 outside $[-\lambda, \lambda]$. For large $\lambda$ this function is close to $g$:
 $$ \lVert F_\lambda * g - g \rVert_1 \to 0 \qquad (\lambda \to \infty) . $$ {#eq:taub-fejer-approximation}

@@ -55,7 +55,7 @@ title: Solutions
 ::: answer chk:taub-remainder
 1. For $n = 6$: $\mu(3) \ln 2 + \mu(2) \ln 3 = -\ln 6$, and $-\mu(6) \ln 6 = -\ln 6$. For $n = 12$: the divisors with $\Lambda(\frac nd) \ne 0$ are $d = 6, 3, 4$, and $\mu(6) \ln 2 + \mu(3) \ln 2 + \mu(4) \ln 3 = 0$. For $n = 8$: $(\mu(4) + \mu(2) + \mu(1)) \ln 2 = 0$.
 2. Let $E(x)$ and $U(x)$ be the numbers with an even and with an odd number of prime factors. Then $E + U = Q$ and $E - U = M$. So $E = \frac12 (Q + M) = \frac12 \big( \frac{6}{\pi^2} + o(1) \big) x$.
-3. The function $R(y) = \psi(y) - \lfloor y \rfloor$ is at most $\varepsilon y + 1$ in absolute value for $y \ge Y$. The upper limit of $|M(x)|/x$ is at most $\varepsilon + \frac1Y$, and we may replace $Y$ by a larger number, so it is at most $\varepsilon$.
+3. The function $R(y) = \psi(y) - \lfloor y \rfloor$ is at most $\varepsilon y + 1$ in absolute value for $y \ge Y$. So the terms with $d \le \frac xY$ add up to at most $\varepsilon x (1 + \ln x) + \frac xY$. We divide by $x \ln x$ and see that the upper limit of $|M(x)|/x$ is at most $\varepsilon$.
 :::
 
 ::: answer chk:taub-link-prime-numbers
@@ -281,6 +281,7 @@ theorem tauber_bound (a : ℕ → ℝ) (N : ℕ) (hN : 1 ≤ N) (S : ℝ)
     have hg := (hasSum_geometric_of_lt_one hx0 hx1).mul_left (S * (N : ℝ)⁻¹)
     have he : S * (N : ℝ)⁻¹ * (1 - (1 - (N : ℝ)⁻¹))⁻¹ = S := by
       field_simp
+      ring
     rw [he] at hg
     rw [← Real.norm_eq_abs]
     refine tsum_of_norm_bounded hg fun n => ?_

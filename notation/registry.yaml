@@ -3980,6 +3980,8 @@ symbols:
         meaning: the low-pass filter of the scaling function
       - scope: S7/10-volume-of-boxes
         meaning: the height of a box
+      - scope: N23/04-tauberian-theorems
+        meaning: 'the function on \mathbb{R} whose limit is wanted, such as s(e^u) or e^{-u} \psi(e^u)'
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -4898,6 +4900,8 @@ symbols:
         meaning: 'the Bass-Serre tree of a graph of groups, as T(\mathcal{G})'
       - scope: D7/09-polynomial-method
         meaning: 'the polynomial T(x, y, z) that is not 0 exactly for x + y + z = 0 in \mathbb{F}_3^n, and in the section on sunflowers the one that is 0 if some point lies in exactly two of three sets'
+      - scope: N23/04-tauberian-theorems
+        meaning: 'the logarithm of the factorial of \lfloor x \rfloor, as T(x)'
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)
@@ -5762,6 +5766,8 @@ symbols:
         meaning: 'the Mahler measure of a polynomial P, as M(P)'
       - scope: D7/09-polynomial-method
         meaning: 'the number of monomials in n variables with exponents at most 2 and total degree at most 2n/3, as M(n)'
+      - scope: N23/04-tauberian-theorems
+        meaning: 'the sum of the Möbius function \mu(n) over n at most x, as M(x)'
   # D3 Graph Theory, Chapter 7
   - latex: '\operatorname{ch}(.)'
     meaning: the choice number of the graph G, the least k such that G is k-choosable
@@ -6835,6 +6841,8 @@ symbols:
         meaning: the derivative of F in the entry ij of its matrix, as F_{ij}
       - scope: T8/04-lindemann-weierstrass
         meaning: 'the sum of f_i and all its derivatives, as F_i'
+      - scope: N23/04-tauberian-theorems
+        meaning: 'the Fejér kernel on the line whose transform is a triangle on [-\lambda, \lambda], as F_\lambda'
   - latex: 'I_{.}(.)'
     meaning: the regularized incomplete beta function I_x(a, b)
     volume: P2
@@ -9729,6 +9737,8 @@ symbols:
         meaning: 'the connected subgroup with the Lie algebra \mathfrak{k}, for a Cartan involution'
       - scope: P8/11-applications
         meaning: 'a bound for the tails of the projections, or for the length, of a random vector X'
+      - scope: N23/04-tauberian-theorems
+        meaning: 'the kernel 2k(v) - k(v - 1) - k(v - \sqrt{2}) in the proof of the prime number theorem'
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -10590,6 +10600,8 @@ symbols:
         meaning: the Verschiebung of Witt vectors, the shift of the components by one place to the right
       - scope: S7/10-volume-of-boxes
         meaning: the volume of a solid
+      - scope: N23/04-tauberian-theorems
+        meaning: 'the kernel 2F_{2r} - F_r, whose transform is a trapezoid, as V_r'
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator
@@ -12332,6 +12344,8 @@ symbols:
         meaning: 'the residue field \mathcal{O}_K/\mathfrak{m}_K of a valued field K'
       - scope: G9/10-exotic-spheres
         meaning: the odd number h - j for h + j = 1
+      - scope: N23/04-tauberian-theorems
+        meaning: 'the kernel of a mean k * h on \mathbb{R}'
   - latex: 'n'
     meaning: the mean motion 2 pi/T of an elliptic orbit with the period T
     concept: kepler-equation
@@ -14716,6 +14730,8 @@ symbols:
     local:
       - scope: N8/07-poisson-summation
         meaning: the theta function, the sum of e^{-pi n^2 t} over the integers n
+      - scope: N23/04-tauberian-theorems
+        meaning: 'the sum of \ln p over the primes p at most x, as \vartheta(x)'
   # N11 Elliptic Equations, Chapter 4
   - latex: 'D_{.}^{.} .'
     meaning: the difference quotient of a function in the direction k with the step h, as D_k^h u
