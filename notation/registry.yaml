@@ -180,6 +180,8 @@ symbols:
       - scope: F8/03-ultraproducts
         meaning: 'the set of the indices i for which the factor \mathfrak{M}_i satisfies \varphi(a(i)), as \lVert \varphi(a) \rVert'
         concept: ultraproduct
+      - scope: G16/10-non-squeezing
+        meaning: 'the norm of a loop with |x|^2 = |x_0|^2 + 2\pi times the sum of |k||x_k|^2'
   - latex: 'A\mathbf{x}'
     meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
     concept: matrix-vector-product
@@ -355,6 +357,8 @@ symbols:
       - scope: N24/08-riemann-hilbert
         meaning: 'on a closed curve P_\pm = \frac12(I \pm S), the projections with P_+ + P_- = I; on the circle P_+ keeps the frequencies n \ge 0'
         concept: singular-cauchy-operator
+      - scope: G16/10-non-squeezing
+        meaning: 'the orthogonal projection of the continuous loops on E_N, as P_N'
       - scope: N24/09-wiener-hopf
         meaning: 'the cut at T, the operator with P_T u = u on (0, T) and 0 on (T, \infty)'
         concept: finite-section-method
@@ -2603,6 +2607,8 @@ symbols:
         meaning: 'the flag with one root and one more vertex, adjacent to the root'
       - scope: F14/05-braided-categories
         meaning: 'the exponent sum of a braid; in the group algebra of a group, the neutral element'
+      - scope: G16/10-non-squeezing
+        meaning: 'the loop e(t) = (e^{-2\pi it}, 0, ..., 0)'
   - latex: '\limsup .'
     meaning: the limit superior of a sequence, the limit of the suprema of its tails
     concept: limit-superior
@@ -5999,6 +6005,8 @@ symbols:
       - scope: N24/08-riemann-hilbert
         meaning: 'the Cauchy integral as an operator, C\varphi = \Phi'
         concept: cauchy-type-integral
+      - scope: G16/10-non-squeezing
+        meaning: 'the constant m/\delta^4 + 2\pi with K(z) at most C|z|^4'
   # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
@@ -7126,6 +7134,8 @@ symbols:
         meaning: 'the bound of the shift c s in the rejection step of ML-DSA'
       - scope: G16/06-reduction
         meaning: 'the curvature form of a connection form \alpha, the 2-form on the base whose pullback is d\alpha'
+      - scope: G16/10-non-squeezing
+        meaning: 'the lower bound \pi^2/(4C) of the action \Phi on \Gamma_N'
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -8397,6 +8407,8 @@ symbols:
       - scope: N24/08-riemann-hilbert
         meaning: 'the index of the coefficient G of a Riemann-Hilbert problem, \operatorname{wind} G'
         concept: index-of-coefficient
+      - scope: G16/10-non-squeezing
+        meaning: 'the distance of the frequencies at infinity from resonance, the least absolute value of 2\pi k - 2(\pi + \varepsilon)\mu_j'
       - scope: N24/09-wiener-hopf
         meaning: 'the winding number of a symbol without zeros on the closed line'
         concept: wiener-hopf-factorization
@@ -8764,6 +8776,8 @@ symbols:
         meaning: 'the discriminant of the Weierstrass polynomial of the first dependent coordinate, a function of z'''
       - scope: N24/08-riemann-hilbert
         meaning: 'the largest value of the norm |\Delta(t)| on the circle'
+      - scope: G16/10-non-squeezing
+        meaning: 'a radius with H = m for |z| < \delta'
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -9703,6 +9717,8 @@ symbols:
         meaning: 'the noise level of the sequence model, and in the section on privacy the level of local differential privacy'
       - scope: C7/09-submodular-functions
         meaning: 'the duality gap of a point of the base polytope of f'
+      - scope: G16/10-non-squeezing
+        meaning: 'the surplus of the slope over \pi, with \pi + \varepsilon < m'
   - latex: 'G^{\mathrm{ab}}'
     meaning: the abelianization of a group G, its quotient by the commutator subgroup
     concept: abelianization
@@ -10662,6 +10678,8 @@ symbols:
       - scope: N24/07-singular-equations
         meaning: 'an integral operator with a weakly singular kernel k on a closed curve'
         concept: weakly-singular-kernel
+      - scope: G16/10-non-squeezing
+        meaning: 'the function m - H inside { q < 1 } and f(q) outside, whose closed orbits we look for'
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -11916,6 +11934,8 @@ symbols:
       - scope: N24/08-riemann-hilbert
         meaning: 'the unknown function of a Riemann-Hilbert problem, holomorphic off \Gamma'
         concept: riemann-hilbert-problem
+      - scope: G16/10-non-squeezing
+        meaning: 'the action of a loop x, the integral of \lambda along x minus the integral of K(x(t)), as \Phi(x)'
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -12191,6 +12211,8 @@ symbols:
         meaning: 'a primitive n-th root of unity in a field'
       - scope: P7/09-multiple-testing
         meaning: 'the level of a false discovery rate or of a false coverage rate'
+      - scope: G16/10-non-squeezing
+        meaning: 'the quadratic form |z_1|^2 + M^{-2}(|z_2|^2 + ... + |z_n|^2)'
       - scope: N24/09-wiener-hopf
         meaning: 'Hopf''s constant, the limit of J(x) - x, about 0.7104; q(x) is Hopf''s function J(x) - x, and in the section on the Wiener-Hopf technique the flux'
         concept: hopf-constant
@@ -12264,6 +12286,8 @@ symbols:
         meaning: 'the coaction of a right comodule V over a coalgebra C, a linear map from V to V \otimes C'
       - scope: N24/03-hilbert-schmidt-kernels
         meaning: 'the largest eigenvalue of an integral operator with a positive kernel'
+      - scope: G16/10-non-squeezing
+        meaning: 'the size of \Sigma_N, the square root of (\pi + \varepsilon)/\nu'
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -13461,6 +13485,8 @@ symbols:
         meaning: 'the stretch of a generator, the length of its output for a seed of lambda bits'
       - scope: N24/07-singular-equations
         meaning: 'the length of an interval'
+      - scope: G16/10-non-squeezing
+        meaning: 'the length of the interval on which the slope of f grows to \pi + \varepsilon'
       - scope: N24/09-wiener-hopf
         meaning: 'the function whose transform is \log \sigma'
   - latex: 'k'
@@ -13701,6 +13727,8 @@ symbols:
         meaning: 'the density of a life, or the right side of an equation of the first kind'
       - scope: C7/10-lp-rounding
         meaning: 'the largest number of sets with a common element'
+      - scope: G16/10-non-squeezing
+        meaning: 'the function of q that extends m - H, with the slope \pi + \varepsilon far away'
   # A9 Lie Algebras, Chapter 4
   - latex: '\beta_V'
     meaning: the trace form of a module V of a Lie algebra, tr(x_V y_V)
@@ -14039,6 +14067,8 @@ symbols:
         meaning: 'the vega of an option, the derivative of its price in the volatility'
       - scope: C9/03-symmetric-encryption
         meaning: 'the length of the nonce in counter mode'
+      - scope: G16/10-non-squeezing
+        meaning: 'the least of the numbers \varepsilon, 1/2 and (\pi + \varepsilon)/M^2'
   - latex: '\chi'
     meaning: the function whose gradient changes the vector potential of a magnetic field
     volume: C8
@@ -15291,6 +15321,8 @@ symbols:
         meaning: 'the Gauss measure of the set of the points with the first digit k'
       - scope: N23/09-bessel-functions
         meaning: 'the coefficients of the Fourier-Bessel series of a function'
+      - scope: G16/10-non-squeezing
+        meaning: 'the k-th Fourier coefficient of a loop, the integral of e^{2\pi ikt}x(t), as c_k(x)'
   - latex: 'Rf'
     meaning: 'the Radon transform of a function on the plane, its integrals over all lines, as Rf(\varphi, s)'
     concept: radon-transform
@@ -17554,6 +17586,10 @@ symbols:
   - latex: '\Sigma_N'
     meaning: 'the estimate of the matrix \Sigma of the second moments from a sample of N points'
     volume: P8
+    local:
+      - scope: G16/10-non-squeezing
+        meaning: 'the half ball in E_N^- + E^0 + Re, the points y + se with |y| at most \rho and s from 0 to \rho'
+        concept: linking-argument
   - latex: 'D_x'
     meaning: 'the descent cone of a norm at the point x'
     concept: descent-cone
@@ -20063,6 +20099,32 @@ symbols:
     meaning: 'the number of turns around 0 of a continuous function without zeros on a closed curve'
     concept: index-of-coefficient
     volume: N24
+  # G16 Symplectic Geometry, Chapter 10
+  - latex: 'E_N'
+    meaning: 'the space of the loops that are sums of terms x_k e^{-2\pi ikt} with |k| at most N'
+    volume: G16
+  - latex: 'E_N^+'
+    meaning: 'the part of E_N with the terms k > 0'
+    volume: G16
+  - latex: 'E^0'
+    meaning: 'the constant loops'
+    volume: G16
+  - latex: 'E_N^-'
+    meaning: 'the part of E_N with the terms k < 0'
+    volume: G16
+  - latex: '\Phi_N'
+    meaning: 'the restriction of the action \Phi to E_N'
+    volume: G16
+  - latex: '\Gamma_N'
+    meaning: 'the small sphere in E_N^+ on which the action is at least \beta'
+    concept: linking-argument
+    volume: G16
+  - latex: '\lVert . \rVert_2'
+    meaning: 'the norm of a loop by the integral of |x(t)|^2 over one period'
+    volume: G16
+  - latex: '\varphi_\tau'
+    meaning: 'the flow of the field -\nabla\Phi_N on E_N'
+    volume: G16
   # N24 Integral Equations, Chapter 9
   - latex: '\mathcal{W}_{.}'
     meaning: 'the functions \alpha + \hat f in \mathcal{W} with f = 0 on the negative half-line, as \mathcal{W}_+, or on the positive half-line, as \mathcal{W}_-'
