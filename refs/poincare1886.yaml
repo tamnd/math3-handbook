@@ -1,0 +1,11 @@
+key: poincare1886
+type: article
+authors: [Henri Poincaré]
+title: "Sur les intégrales irrégulières: Des équations linéaires"
+journal: Acta Mathematica
+volume: 8
+year: 1886
+pages: 295-344
+doi: 10.1007/BF02417092
+open: true
+note: In French. Defines asymptotic series by the size of the error, and uses them for the solutions of linear differential equations at an irregular singular point.
