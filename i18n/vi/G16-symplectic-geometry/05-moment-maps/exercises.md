@@ -19,7 +19,7 @@ Cho $T^1$ tác động lên $\mathbb{C}^2$ bởi $t \cdot (z_1, z_2) = (e^{-2\pi
 :::
 
 ::: exercise exr:momt-constant {level=1}
-Cho $\mu$ là một ánh xạ mômen đẳng biến trên $M \ne \emptyset$, và cho $\eta \in \mathfrak{g}^*$. Chứng tỏ rằng $\mu + \eta$ đẳng biến khi và chỉ khi $g \cdot \eta = \eta$ với mọi $g \in G$. Những $\eta$ nào là có thể với $SO(3)$, và những $\eta$ nào với một xuyến?
+Cho $\mu$ là một ánh xạ mômen đẳng biến trên $M \ne \emptyset$, và cho $\eta \in \mathfrak{g}^*$. Chứng tỏ rằng $\mu + \eta$ đẳng biến khi và chỉ khi $g \cdot \eta = \eta$ với mọi $g \in G$. Những $\eta$ nào là có thể với $SO(3)$, và những phần tử nào là có thể với một xuyến?
 :::
 
 ::: exercise exr:momt-subgroup {level=2}
