@@ -14,7 +14,7 @@ Let $J$ be the set of the roads that she uses twice. If we draw each of these ro
 Let $G = (V, E)$ be a graph and $T \subseteq V$. A set $J \subseteq E$ is a **T-join** if $T$ is the set of all vertices of odd degree in the graph $(V, J)$.
 :::
 
-Two examples are already known. The edges of a path from $s$ to $t \ne s$ are a $T$-join for $T = \{s, t\}$. A perfect matching is a $T$-join for $T = V$. The empty set is a $T$-join for $T = \emptyset$, and so is each cycle. A larger one is in @fig:wmat-t-join.
+Some examples are already known. The edges of a path from $s$ to $t \ne s$ are a $T$-join for $T = \{s, t\}$. A perfect matching is a $T$-join for $T = V$. The empty set is a $T$-join for $T = \emptyset$, and so is each cycle. A larger one is in @fig:wmat-t-join.
 
 ::: figure fig:wmat-t-join {fig=c7-wmat-t-join width=0.8}
 A $T$-join in a grid, drawn thick. The four filled squares are the vertices of $T$. The $T$-join consists of a solid path, a dashed path and a dotted cycle, without common edges.
@@ -50,12 +50,12 @@ Let $J'$ be any $T$-join. By @lem:wmat-join-paths it contains paths without comm
 
 If two of the shortest paths share an edge of positive cost, then the symmetric difference costs less than $d(N)$. The theorem says that this cannot happen for a cheapest matching. The distances take $O(n^3)$ steps by @thm:gra-floyd-warshall. The matching takes $O(\lvert T \rvert^4)$ steps by @thm:wmat-edmonds-weighted. For $T = \{s, t\}$ the theorem gives a shortest path, and for $T = V$ in a complete graph with the triangle inequality it gives a cheapest perfect matching.
 
-*Negative costs.* Now let some costs be negative. Let $N$ be the set of all edges of negative cost, and let $T_N$ be the set of the vertices of odd degree in $(V, N)$. Start with $N$, and correct it. By @eq:wmat-join-sum the set $J$ is a $T$-join if and only if $J \mathbin{\triangle} N$ is a $T \mathbin{\triangle} T_N$-join. For the costs we have
-$$ c(J) = c(N) + \sum_{e \in J \triangle N} \lvert c_e \rvert . $$ {#eq:wmat-join-negative}
-You can check this for each edge: a negative edge that is missing in $J$ is counted in $c(N)$, and the sum takes it back. So we solve the problem for the set $T \mathbin{\triangle} T_N$ with the costs $\lvert c_e \rvert$, and take the symmetric difference of the answer with $N$. In @exr:wmat-negative-join you find a test for optimal $T$-joins that works for costs of any sign.
+*Negative costs.* Now let some costs be negative. Let $E^-$ be the set of all edges of negative cost, and let $T^-$ be the set of the vertices of odd degree in $(V, E^-)$. Start with $E^-$, and correct it. By @eq:wmat-join-sum the set $J$ is a $T$-join if and only if $J \mathbin{\triangle} E^-$ is a $(T \mathbin{\triangle} T^-)$-join. For the costs we have
+$$ c(J) = c(E^-) + \sum_{e \in J \triangle E^-} \lvert c_e \rvert . $$ {#eq:wmat-join-negative}
+You can check this for each edge: a negative edge that is missing in $J$ is counted in $c(E^-)$, and the sum takes it back. So we solve the problem for the set $T \mathbin{\triangle} T^-$ with the costs $\lvert c_e \rvert$, and take the symmetric difference of the answer with $E^-$. In @exr:wmat-negative-join you find a test for optimal $T$-joins that works for costs of any sign.
 
 ::: pitfall pit:wmat-negative-path (Negative edges without a direction)
-The distances of @thm:gra-floyd-warshall do not work for undirected edges of negative cost. A program can go back and forth along such an edge and get as low as it likes. The way through $T \mathbin{\triangle} T_N$ avoids this. A shortest path in an undirected graph with negative edges, but without negative cycles, is a cheapest $T$-join.
+The distances of @thm:gra-floyd-warshall do not work for undirected edges of negative cost. A program can go back and forth along such an edge and get as low as it likes. The way through $T \mathbin{\triangle} T^-$ avoids this. A shortest path in an undirected graph with negative edges, but without negative cycles, is a cheapest $T$-join.
 :::
 
 ## The walk

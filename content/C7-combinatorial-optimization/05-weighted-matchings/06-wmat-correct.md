@@ -36,7 +36,7 @@ The algorithm makes $O(n^2)$ changes of the dual solution and takes $O(n^2 (n + 
 ::: proof
 Let $n > 0$.
 
-*The invariants.* The change of $y$ keeps (I1), (I2) and (I3), as Section 5.5 shows. The event *grow* changes only labels. For *shrink* let the ways toward the root meet at the node $X$. Both ways lead from outer nodes to the outer node $X$, so both have an even number of edges. With the new edge the cycle has an odd number of edges, and all of them are tight. The edges of $M$ on the cycle are now inside. If $X$ has an edge of $M$ to its parent, this edge is now the edge of $M$ at the new blossom. No other node of the cycle has an edge of $M$ to a node outside. So $M$ is still a matching. For *augment* the new edges of $M$ are edges of the trees and the edge between them, and all are tight. For *expand* we remove a set with $y_B = 0$, so $y$ stays a dual solution. The new edges of $M$ and of the tree are on the cycle of $B$ and so tight.
+*The invariants.* The change of $y$ keeps (I1), (I2) and (I3), as Section 5.5 shows. The event *grow* changes only labels. For *shrink* let the ways toward the root meet at the node $X$. The node $X$ is outer, since an inner node has only one child, so two ways cannot meet there first. Both ways lead from outer nodes to $X$, so both have an even number of edges. With the new edge the cycle has an odd number of edges, and all of them are tight. The edges of $M$ on the cycle are now inside. If $X$ has an edge of $M$ to its parent, this edge is now the edge of $M$ at the new blossom. No other node of the cycle has an edge of $M$ to a node outside. So $M$ is still a matching. For *augment* the new edges of $M$ are edges of the trees and the edge between them, and all are tight. For *expand* we remove a set with $y_B = 0$, so $y$ stays a dual solution. The new edges of $M$ and of the tree are on the cycle of $B$ and so tight.
 
 *The number of blossoms.* Each blossom puts at least three nodes together to one. So it makes the number of outermost nodes smaller by at least 2. This number is $n$ without blossoms, and it is at least 1. So there are at most $(n-1)/2$ blossoms at each time.
 
@@ -56,12 +56,12 @@ At least one vertex is outer at the start of a phase. So there are at most $n - 
 
 The change of $y$ is allowed for each $\varepsilon > 0$ here. The value changes by $\varepsilon$ for each outer node and by $-\varepsilon$ for each inner node. So it grows by $\varepsilon$ times the number of trees, and it is unbounded.
 
-*The time.* The program has a table with the outermost node of each vertex and a table with the slack of each edge. One round looks once at each edge to find $\varepsilon$, once more to change the slacks, and once at each node. An event changes labels and the table of the outermost nodes, which is $O(n)$. So a round takes $O(n + m)$ steps, and there are $O(n^2)$ rounds. Without isolated vertices we have $n \le 2m$.
+*The time.* A program can keep a list of the present outermost nodes, a table with the outermost node of each vertex and a table with the slack of each edge. One round looks once at each edge to find $\varepsilon$, once more to change the slacks, and once at each node. An event changes the labels, the list and the table of the outermost nodes, which is $O(n)$. So a round takes $O(n + m)$ steps, and there are $O(n^2)$ rounds. Without isolated vertices we have $n \le 2m$.
 :::
 
 If all costs are 0, the first answer is a perfect matching and the second one is a set $A$ as in Tutte's theorem. So the proof shows Tutte's theorem once more. If the graph is bipartite, there are no blossoms, since an edge between two outer nodes of one tree would close an odd cycle. Then the theorem is @thm:wmat-egervary, but the Hungarian method grows one tree at a time.
 
-The theorem also says that the matching program @eq:wmat-primal has an optimal solution with entries 0 and 1, for each cost vector $c$ for which a perfect matching exists. Chapter 6 uses this to describe all perfect matchings by linear inequalities.
+The theorem also says that the matching program @eq:wmat-primal has an optimal solution with entries 0 and 1, for each cost vector $c$, if $G$ has a perfect matching. Chapter 6 uses this to describe all perfect matchings by linear inequalities.
 
 ## Halves
 
@@ -78,7 +78,7 @@ Each free outermost node contains a vertex that was in a free node at all times 
 
 Suppose that all variables are multiples of $\frac12$ before a round. Let $uv$ be a tight edge. Its constraint is an equation $p(u) + p(v) - 2 \sum y_S = c_{uv}$ with the sum over all $S$ that contain both ends. So $p(u) + p(v)$ is an integer, and then $p(u) - p(v)$ is an integer too, since $2 p(v)$ is one. Each vertex in a tree is joined to an always free vertex in the root by a path of tight edges, through the trees and the cycles. So each number $p(v)$ of a vertex in a tree differs from $q$ by an integer.
 
-Now look at the limits. The slack of an edge is an integer minus a sum of multiples of $\frac12$, so it is a multiple of $\frac12$. For an edge $uv$ between two outer nodes the numbers $p(u)$ and $p(v)$ both differ from $q$ by integers. So $p(u) + p(v)$ differs from the integer $2q$ by an integer. The slack $c_{uv} - p(u) - p(v)$ is an integer, and half of it is a multiple of $\frac12$. The width $y_B$ of an inner blossom is a multiple of $\frac12$. So $\varepsilon$ is one, and after the round all variables are multiples of $\frac12$ again.
+Now look at the limits. The slack of an edge is an integer minus a sum of multiples of $\frac12$, so it is a multiple of $\frac12$. For an edge $uv$ between two outer nodes the numbers $p(u)$ and $p(v)$ both differ from $q$ by integers. So $p(u) + p(v)$ differs from the integer $2q$ by an integer. The slack $c_{uv} - p(u) - p(v)$ is an integer, and half of it is a multiple of $\frac12$. The width $y_B$ of an inner blossom is a multiple of $\frac12$. So $\varepsilon$ is a multiple of $\frac12$ too, and after the round all variables are multiples of $\frac12$ again.
 :::
 
 ::: example ex:wmat-half (Integers are not enough)

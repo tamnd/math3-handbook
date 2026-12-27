@@ -7139,7 +7139,7 @@
     en: weighted blossom algorithm
     vi: thuật toán bông hoa có trọng số
   home: C7/05-weighted-matchings/05-wmat-blossom
-  prerequisites: [blossom, hungarian-method, odd-cut]
+  prerequisites: [blossom, hungarian-method, odd-cut, minimum-cost-perfect-matching]
   mathlib: none
 - id: t-join
   term:

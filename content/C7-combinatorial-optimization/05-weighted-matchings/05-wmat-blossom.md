@@ -72,7 +72,7 @@ The Hungarian method has no blossoms, so it has no such event.
 9. open all blossoms, the outer ones first, and match the nodes on each cycle; return the matching and $y$
 :::
 
-This is the **weighted blossom algorithm**. If two limits are reached at the same time, take any of them. The other one comes in the next round with $\varepsilon = 0$. A tight edge between an outer and an inner node is never needed.
+This is the **weighted blossom algorithm**. If two limits are reached at the same time, take any of them. If the other one is still there, it comes in the next round with $\varepsilon = 0$. A tight edge between an outer and an inner node is never needed.
 
 ## A run by hand
 

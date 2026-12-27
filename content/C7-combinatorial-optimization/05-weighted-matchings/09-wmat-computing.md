@@ -77,7 +77,7 @@ The theorem allows $\frac{n}{2} \cdot \frac{3n}{2}$ rounds, which is 19200 for $
 
 ## Faster algorithms
 
-Our program looks at all edges in each round. With good data structures Gabow [@gabow2018] finds a matching of the largest weight in $O(n(m + n \log n))$ steps. For integer weights of absolute value at most $N$, Duan, Pettie and Su [@duanpettiesu2018] have an algorithm with $O(m \sqrt{n} \log(nN))$ steps. For a largest matching without weights, the algorithm of Micali and Vazirani [@micali1980] takes $O(\sqrt{n}\, m)$ steps. We state these bounds without proof.
+Our program looks at all edges in each round. It also looks at the blossoms that are already opened, which is simpler but slower than the count in Section 5.6. With good data structures Gabow [@gabow2018] finds a matching of the largest weight in $O(n(m + n \log n))$ steps. For integer weights of absolute value at most $N$, the algorithm of Duan, Pettie and Su [@duanpettiesu2018] finds a perfect matching of the largest or the smallest weight in $O(m \sqrt{n} \log(nN))$ steps. For a largest matching without weights, the algorithm of Micali and Vazirani [@micali1980] takes $O(\sqrt{n}\, m)$ steps. We state these bounds without proof.
 
 ::: pitfall pit:wmat-rounding (Distances that are not integers)
 The distance between two points in the plane is often a square root. If the program works with rounded decimal numbers, a tight edge can have the slack $10^{-13}$, and the algorithm grows the wrong tree or never stops. Round the costs once at the start to integers of a fixed unit, and solve this new problem exactly. If each cost changes by at most $\delta$, then the matching that you find costs at most $n \delta$ more than the best one for the true costs.

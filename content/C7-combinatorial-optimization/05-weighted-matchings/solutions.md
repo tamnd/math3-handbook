@@ -114,7 +114,7 @@ The proof did not use that the graph is bipartite. The claim is true in each gra
 ::: solution exr:wmat-undirected-path
 There are finitely many $\{s, t\}$-joins, and one exists, so there is a cheapest one $J$. By @lem:wmat-join-paths it contains a path $P$ from $s$ to $t$. In $J \setminus P$ each degree is even, so this set consists of cycles without common edges. Each cycle costs at least 0, and so $c(P) \le c(J)$. The edges of any path $Q$ from $s$ to $t$ form an $\{s, t\}$-join. So $c(P) \le c(J) \le c(Q)$, and $P$ is a cheapest path.
 
-To compute $J$, use @eq:wmat-join-negative: take the set $N$ of the edges of negative cost, find a cheapest $(\{s, t\} \mathbin{\triangle} T_N)$-join for the costs $\lvert c_e \rvert$ with @thm:wmat-t-join, and take the symmetric difference with $N$. Then follow the edges of $J$ from $s$ until you reach $t$, and leave out each closed part of the way.
+To compute $J$, use @eq:wmat-join-negative: take the set $E^-$ of the edges of negative cost, find a cheapest $(\{s, t\} \mathbin{\triangle} T^-)$-join for the costs $\lvert c_e \rvert$ with @thm:wmat-t-join, and take the symmetric difference with $E^-$. Then follow the edges of $J$ from $s$ until you reach $t$, and leave out each closed part of the way.
 :::
 
 ::: solution exr:wmat-join-exists
@@ -156,9 +156,9 @@ In both cases we get an optimal solution without $r$ in its sets and with a smal
 :::
 
 ::: solution exr:wmat-negative-join
-1. Look at one edge $e$. If $c_e \ge 0$, then $e \notin N$. It counts $c_e$ on the left side if $e \in J$, and on the right side it is in $J \mathbin{\triangle} N$ in the same case. If $c_e < 0$, then $c(N)$ contains $c_e$. If $e \in J$, then $e \notin J \mathbin{\triangle} N$, and both sides have $c_e$. If $e \notin J$, then $e \in J \mathbin{\triangle} N$, and both sides have $c_e + \lvert c_e \rvert = 0$. The sum over all edges is @eq:wmat-join-negative.
+1. Look at one edge $e$. If $c_e \ge 0$, then $e \notin E^-$. It counts $c_e$ on the left side if $e \in J$, and on the right side it is in $J \mathbin{\triangle} E^-$ in the same case. If $c_e < 0$, then $c(E^-)$ contains $c_e$. If $e \in J$, then $e \notin J \mathbin{\triangle} E^-$, and both sides have $c_e$. If $e \notin J$, then $e \in J \mathbin{\triangle} E^-$, and both sides have $c_e + \lvert c_e \rvert = 0$. The sum over all edges is @eq:wmat-join-negative.
 
-The map $J \mapsto J \mathbin{\triangle} N$ takes the $T$-joins to the $(T \mathbin{\triangle} T_N)$-joins, and the same map takes them back. The number $c(N)$ is fixed. So $J$ is a cheapest $T$-join for $c$ if and only if $J \mathbin{\triangle} N$ is a cheapest join for the other set and the costs $\lvert c_e \rvert$. These costs are nonnegative, and @thm:wmat-t-join finds such a join.
+The map $J \mapsto J \mathbin{\triangle} E^-$ takes the $T$-joins to the $(T \mathbin{\triangle} T^-)$-joins, and the same map takes them back. The number $c(E^-)$ is fixed. So $J$ is a cheapest $T$-join for $c$ if and only if $J \mathbin{\triangle} E^-$ is a cheapest join for the other set and the costs $\lvert c_e \rvert$. These costs are nonnegative, and @thm:wmat-t-join finds such a join.
 
 2. Let $J$ be a cheapest $T$-join and $C$ a cycle. By @eq:wmat-join-sum the set $J \mathbin{\triangle} C$ is a $T$-join. Its cost is $c(J) - c(C \cap J) + c(C \setminus J)$, and this is at least $c(J)$. Now let the condition hold for each cycle, and let $J'$ be any $T$-join. In $J \mathbin{\triangle} J'$ each degree is even. So it consists of cycles $C_1, \dots, C_k$ without common edges. In $C_i$ the edges outside of $J$ are the edges of $J'$. So
 $$ c(J') - c(J) = \sum_{i=1}^{k} \bigl( c(C_i \setminus J) - c(C_i \cap J) \bigr) \ge 0 . $$

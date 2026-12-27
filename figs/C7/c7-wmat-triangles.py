@@ -25,7 +25,8 @@ ALT = ("Two panels with the triangles a, b, c and d, e, f. Left: the six edges o
        "ef are thick, and cd crosses the ring.")
 H = 3 ** 0.5 / 2
 AT = {"a": (0, 0.5), "b": (0, -0.5), "c": (H, 0), "d": (4.4, 0), "e": (4.4 + H, 0.5), "f": (4.4 + H, -0.5)}
-POS = {"a": "above", "b": "below", "c": "below", "d": "below", "e": "above", "f": "below"}
+POS = ({"a": "above", "b": "below", "c": "left", "d": "right", "e": "above", "f": "below"},
+       {"a": "left", "b": "left", "c": "below", "d": "below", "e": "right", "f": "right"})
 
 
 def outline(points, r):
@@ -64,9 +65,9 @@ def triangles(a, b):
     for p in M:
         b.segment(AT[p[0]], AT[p[1]], color="accent", width=2.0)
     b.label((-0.85, 0), "9", pos="center", size="footnotesize")
-    for c in (a, b):
+    for c, place in zip((a, b), POS):
         c.view(-1.35, 5.9, -1.75, 1.75)
         for v, p in AT.items():
-            c.point(p, v, pos=POS[v], r=2, size="footnotesize")
+            c.point(p, v, pos=place[v], r=2, size="footnotesize")
     a.caption = "halves, cost 3"
     b.caption = "a moat, cost 12"
