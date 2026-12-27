@@ -2,7 +2,11 @@
 title: The Levi problem
 ---
 
-Chapter 3 says what a domain of holomorphy is, and Chapter 4 finds a condition that each one satisfies: pseudoconvexity. This condition speaks about second derivatives of real functions. Is it sufficient? The answer is yes, and the proof must produce holomorphic functions on $\Omega$ from a real function.
+Chapter 3 says what a domain of holomorphy is, and Chapter 4 finds a condition that each one satisfies: pseudoconvexity. This condition speaks about second derivatives of real functions. Is it sufficient? The answer is yes, and the proof must produce holomorphic functions on $\Omega$ from a real function. It is the thick arrow of @fig:lvpb-implications.
+
+::: figure fig:lvpb-implications {fig=n15-lvpb-implications width=0.8}
+The proof as a circle, with the sections that contain the steps. Only the thick arrow uses the $\bar\partial$-equation. The Levi condition needs a boundary of class $C^2$.
+:::
 
 The tool is the solution of $\bar\partial u = f$ with a weight. Take a compact set $K$ in a pseudoconvex $\Omega$ and a point $a$ that a plurisubharmonic function separates from $K$. We cut off the constant 1 near $a$ and correct the error. If the weight has a pole at $a$ and is large where the error is, the result is $F \in \mathcal{O}(\Omega)$ with
 $$ F(a) = 1 \qquad \text{and} \qquad \lvert F \rvert \le \varepsilon \text{ on } K . $$ {#eq:lvpb-goal}

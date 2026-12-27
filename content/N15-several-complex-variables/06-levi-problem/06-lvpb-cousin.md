@@ -65,7 +65,7 @@ Let $\Omega \subseteq \mathbb{C}^n$ be an open set that satisfies (D), for examp
 :::
 
 ::: proof
-Let $g_{ij} = m_i - m_j \in \mathcal{O}(U_i \cap U_j)$. Then $g_{ii} = 0$, and on $U_i \cap U_j \cap U_k$
+Let $g_{ij} = m_i - m_j \in \mathcal{O}(U_i \cap U_j)$. Then $g_{ii} = 0$, and on $U_i \cap U_j \cap U_k$, as in @fig:lvpb-cover,
 $$ g_{ij} + g_{jk} + g_{ki} = 0 , \qquad g_{ij} = - g_{ji} . $$ {#eq:lvpb-cocycle}
 We look for holomorphic $a_i$ on $U_i$ with $a_i - a_j = g_{ij}$. Then $m_i - a_i = m_j - a_j$ on $U_i \cap U_j$, and these functions together are the solution $m$.
 
@@ -80,7 +80,7 @@ where $\phi_k g_{ik}$ is 0 at the points of $U_i$ outside the support of $\phi_k
 Left: three sets of a cover. On each overlap there is a holomorphic difference, and on the triple overlap the three differences have the sum 0. Right: the smooth functions $h_1$ and $h_2$ for two intervals and the difference $g_{12} = 1$. The function $\phi_1$ goes from 1 to 0 inside the overlap.
 :::
 
-@fig:lvpb-cover shows the data. The smooth functions $h_i$ have the right differences, and they exist on each open set. Only the last step uses (D).
+The smooth functions $h_i$ have the right differences, and they exist on each open set. Only the last step uses (D).
 
 ::: example ex:lvpb-cousin-fails (Two pieces of data on the punctured space)
 Let $\Omega = \mathbb{C}^2 \setminus \{ (0, 0) \}$, $U_1 = \{ z \ne 0 \}$ and $U_2 = \{ w \ne 0 \}$, with $m_1 = \frac{1}{zw}$ and $m_2 = 0$. The difference $g_{12} = \frac{1}{zw}$ is holomorphic on $U_1 \cap U_2$.

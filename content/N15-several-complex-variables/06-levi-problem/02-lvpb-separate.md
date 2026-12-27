@@ -4,7 +4,7 @@ title: One function that separates
 
 We want to show that a pseudoconvex domain is holomorphically convex. So for a point $a$ outside the hull of $K$ we need a function in $\mathcal{O}(\Omega)$ that is large at $a$ and small on $K$. What we have is a real function: by @cor:plsh-hull there is a smooth plurisubharmonic $p$ with $p(a) > 0$ and $p < 0$ on $K$. We put $p$ into the weight.
 
-@fig:lvpb-separate shows the idea on a line through $a$. The function $\chi$ is 1 near $a$, and its error lies where $p$ is large. If the weight is a large multiple of $p$, then the error is very small in the weighted norm. So is the correction $u$. On $K$ the weight is not large, and there $u$ is small in the usual sense. The pole at $a$ forces $u(a) = 0$.
+@fig:lvpb-separate shows the idea on a line through $a$. The function $\chi$ is 1 near $a$, and its error lies where $p$ is large. If the weight is a large multiple of $p$, then the error is small in the weighted norm. So is the correction $u$. On $K$ the weight is not large, and there $u$ is small in the usual sense. The pole at $a$ forces $u(a) = 0$.
 
 ::: figure fig:lvpb-separate {fig=n15-lvpb-separate width=0.95 panels=2}
 The real axis for $\Omega = \mathbb{C}$, $K = \overline\Delta$, $a = 2$ and $p = \lvert z \rvert^2 - 1.2$. Left: $p$ with the levels $c = p(a)/2$ and $c/2$, and below it the cut-off function $\chi$. Its derivative is not 0 only in the shaded parts, where $p > c$. Right: the weight $t \max(p - c/2, 0) + 2 \log \lvert z - a \rvert$ for $t = 1$ and $t = 3$. On $K$ the two weights are the same.

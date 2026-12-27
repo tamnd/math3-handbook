@@ -21,16 +21,12 @@ Now let $\Omega \subsetneq \mathbb{C}^n$ be open, bounded or not, with a boundar
 
 *(3) implies (2).* Let $\Omega$ be pseudoconvex and $K \subset \Omega$ compact. By @cor:lvpb-hulls $\hat K_\Omega = \hat K_\Omega^{\mathrm{psh}}$, and this hull is compact by @cor:plsh-hull. So $\Omega$ is holomorphically convex by @def:dhol-hull.
 
-**The Levi condition** is equivalent to (3) by @thm:plsh-levi.
+*The Levi condition* is equivalent to (3) by @thm:plsh-levi.
 :::
 
 The three statements are true for $\mathbb{C}^n$ and for the empty set. The set $\Omega$ need not be connected. By part 1 of @prop:plsh-operations it has the three properties exactly if each of its components has them.
 
-::: figure fig:lvpb-implications {fig=n15-lvpb-implications width=0.8}
-The proof as a circle, with the sections that contain the steps. Only the thick arrow uses the $\bar\partial$-equation. The Levi condition needs a boundary of class $C^2$.
-:::
-
-@fig:lvpb-implications shows where each step is proved. The arrows at the top are from Chapter 3 and rest on power series. The arrow from left to right uses the maximum principle. The arrow that comes back is the hard one, and it is the only one for which we had to produce holomorphic functions from real data.
+In @fig:lvpb-implications at the start of this chapter we can now follow each step. The arrows at the top are from Chapter 3 and rest on power series. The arrow from left to right uses the maximum principle. The arrow that comes back is the hard one, and it is the only one for which we had to produce holomorphic functions from real data.
 
 ## What the theorem gives
 

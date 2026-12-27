@@ -47,7 +47,7 @@ A compact set $K \subset \mathbb{C}$ is polynomially convex if and only if $\mat
 :::
 
 ::: proof
-The second statement is the Oka-Weil theorem. For $K = \emptyset$ both conditions are true. So let $K \ne \emptyset$. In @sec:dhol-polynomial we saw that a polynomially convex set has a connected complement. Now let $\mathbb{C} \setminus K$ be connected. We move a pole from far away to each given point.
+The second statement is the Oka-Weil theorem. For $K = \emptyset$ both conditions are true. So let $K \ne \emptyset$. In @sec:dhol-polynomial we saw that a polynomially convex set has a connected complement. Now let $\mathbb{C} \setminus K$ be connected. We move a pole from far away to each given point, as on the left in @fig:lvpb-runge.
 
 *The set $A$.* Let $A$ be the set of all $a \in \mathbb{C} \setminus K$ for which $\frac{1}{z - a}$ is a uniform limit of polynomials on $K$. Then the powers of $\frac{1}{z - a}$ are such limits too. Let $d_K(a)$ be the distance from $a$ to $K$.
 
