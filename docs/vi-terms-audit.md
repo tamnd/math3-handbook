@@ -5450,6 +5450,10 @@ Words that need a choice:
 | sequence model; soft threshold, hard threshold; median of means | mô hình dãy; ngưỡng mềm, ngưỡng cứng; trung vị của các trung bình |
 | oracle, a person who gives hints; contraction (of a divergence) | người mách nước lý tưởng; sự co |
 | privacy level; private answer, public answer; histogram | mức riêng tư; câu trả lời riêng tư, câu trả lời công khai; biểu đồ tần số ghép nhóm |
+| closure principle; adjusted p-value; test on the maximum; permutation test | nguyên lý bao đóng; giá trị p hiệu chỉnh; kiểm định theo giá trị lớn nhất; kiểm định hoán vị |
+| true share (of the false results); marginal rate, tail rate, local rate; empirical null | tỉ phần thật; tỉ lệ biên, tỉ lệ ở đuôi, tỉ lệ địa phương; phân phối quy chiếu thực nghiệm |
+| simple selection rule; detection boundary; common factor | quy tắc chọn đơn giản; biên phát hiện; nhân tố chung |
+| e-value; online testing; knockoff method | giá trị e; kiểm định trực tuyến; phương pháp knockoff |
 
 Terms that the plan homes, by chapter:
 
