@@ -34,7 +34,7 @@ Phát biểu so sánh hai bán kính, và một ánh xạ có thể có hình d�
 
 Các quỹ đạo đóng cho các số như vậy. Một ánh xạ symplectic đưa các quỹ đạo của một hàm $H$ đến các quỹ đạo của hàm đã được dời $H \circ \varphi^{-1}$, và các chu kỳ không đổi. Trong một hình trụ mảnh, một hàm tăng đến một giá trị lớn nhất lớn phải có một quỹ đạo nhanh. Lý do nhìn thấy được khi $n = 1$. Trong một đĩa có diện tích $a$, một hàm của $\pi|z|^2$ tăng từ $0$ đến giá trị lớn nhất $m$ trên một quãng dài $a$, nên ở đâu đó độ dốc của nó có độ lớn ít nhất là $m/a$. Ta sẽ thấy trong @sec:nsqz-periodic-orbits rằng độ dốc là tần số của quỹ đạo. Nếu $m > a$, thì có một quỹ đạo khép kín sau một thời gian nhỏ hơn $1$.
 
-Trong nhiều hơn hai chiều, hàm có nhiều chỗ hơn để tăng chậm. Điều bất ngờ là chỗ trống này không giúp được gì. Chứng minh tìm quỹ đạo nhanh như một điểm tới hạn của một phiếm hàm trên một không gian các vòng, và một [[linking-argument|lập luận móc nối]] (linking argument) cho thấy điểm này tồn tại.
+Trong nhiều hơn hai chiều, hàm có nhiều chỗ hơn để tăng chậm. Điều bất ngờ là chỗ trống này không giúp được gì. Chứng minh tìm quỹ đạo nhanh như một điểm tới hạn của một phiếm hàm trên một không gian các vòng, và một lập luận với hai tập móc nối với nhau cho thấy điểm này tồn tại.
 
 ::: check chk:nsqz-opening
 1. Cho một ánh xạ tuyến tính của $\mathbb{R}^4$ có định thức $1$ đặt $B^4(3)$ vào trong $Z(1)$, và tìm độ dài nhỏ nhất của một khoảng chứa các giá trị của $q_2$ trên ảnh.
