@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:schz-coprime
 1. By part 1 of @thm:schz-coprime-action there is an $A$-invariant Sylow $p$-subgroup, and $C_G(A) = 1$ permutes all of them transitively. So there is only one.
 2. The group $[G, A]$ consists of the multiples of $4 - 1 = 3$, so $[G, A] = \{0, 3, 6, 9, 12\}$. An element $x$ is fixed if $3x = 0$, so $C_G(A) = \{0, 5, 10\}$. The group is the product of the two.
-3. The assumption says that $A$ acts trivially on $[G, A]$. It always acts trivially on $G/[G, A]$. So @cor:schz-trivial-series applies to $1 \le [G, A] \le G$.
+3. The assumption says that $A$ fixes every element of $[G, A]$. It always fixes every element of $G/[G, A]$. So @cor:schz-trivial-series applies to $1 \le [G, A] \le G$.
 :::
 
 ::: answer chk:schz-hall
@@ -120,13 +120,13 @@ Conversely an elementary abelian $p$-group is a vector space over $\mathbb{F}_p$
 :::
 
 ::: solution exr:schz-commutator-group
-1. For $x, g \in G$ and $a \in A$ the rule of @lem:pgrp-commutator-rules in $G \rtimes A$ is $[xg, a] = x[g, a]x^{-1}\,[x, a]$. So $x[g, a]x^{-1} = [xg, a]\,[x, a]^{-1} \in [G, A]$, and $[G, A]$ is normal. For $b \in A$ we have $b([g, a]) = [b(g), bab^{-1}]$, so it is $A$-invariant. By $[g, a] = g\,a(g)^{-1}$ the group $A$ acts trivially on $G/N$ if and only if all $[g, a]$ lie in $N$, that is, if and only if $[G, A] \le N$.
+1. For $x, g \in G$ and $a \in A$ the rule of @lem:pgrp-commutator-rules in $G \rtimes A$ is $[xg, a] = x[g, a]x^{-1}\,[x, a]$. So $x[g, a]x^{-1} = [xg, a]\,[x, a]^{-1} \in [G, A]$, and $[G, A]$ is normal. For $b \in A$ we have $b([g, a]) = [b(g), bab^{-1}]$, so it is $A$-invariant. By $[g, a] = g\,a(g)^{-1}$ the group $A$ fixes every element of $G/N$ if and only if all $[g, a]$ lie in $N$, that is, if and only if $[G, A] \le N$.
 2. Here $a(g) = aga^{-1}$, and $g\,a(g)^{-1} = gag^{-1}a^{-1}$ is the usual commutator. So $[G, A] = G'$.
-3. Let $A = \mathbb{Z}/2$ act on $\mathbb{Z}/4$ by $x \mapsto -x$. Then $[G, A]$ consists of the elements $x - (-x) = 2x$, so it is $\{0, 2\}$. The group $A$ acts trivially on it, so $[[G, A], A] = 1$.
+3. Let $A = \mathbb{Z}/2$ act on $\mathbb{Z}/4$ by $x \mapsto -x$. Then $[G, A]$ consists of the elements $x - (-x) = 2x$, so it is $\{0, 2\}$. The group $A$ fixes both elements, so $[[G, A], A] = 1$.
 :::
 
 ::: solution exr:schz-self-centralizing
-Let $g \in G$ and $x \in N$. Both $x$ and $gxg^{-1}$ lie in $N$, so $\alpha$ fixes them. Hence $\alpha(g)\,x\,\alpha(g)^{-1} = \alpha(gxg^{-1}) = gxg^{-1}$. So $g^{-1}\alpha(g)$ commutes with $x$ for all $x \in N$, and it lies in $C_G(N) \le N$. This says that $\alpha(g) \in gN$, so $\alpha$ acts trivially on $G/N$. It also acts trivially on $N$. The group $\langle \alpha \rangle$ acts on $G$ by a coprime action, and @cor:schz-trivial-series with $1 \le N \le G$ gives $\alpha = 1$.
+Let $g \in G$ and $x \in N$. Both $x$ and $gxg^{-1}$ lie in $N$, so $\alpha$ fixes them. Hence $\alpha(g)\,x\,\alpha(g)^{-1} = \alpha(gxg^{-1}) = gxg^{-1}$. So $g^{-1}\alpha(g)$ commutes with $x$ for all $x \in N$, and it lies in $C_G(N) \le N$. This says that $\alpha(g) \in gN$, so $\alpha$ fixes every element of $G/N$. It also fixes every element of $N$. The group $\langle \alpha \rangle$ acts on $G$ by a coprime action, and @cor:schz-trivial-series with $1 \le N \le G$ gives $\alpha = 1$.
 
 In $D_4$ let $N = \langle r \rangle$ be the rotations. Then $C_G(N) = N$. Conjugation with $r$ fixes all elements of $N$, and it sends $s$ to $rsr^{-1} = r^2s$. So it is not trivial. Its order is 2, which is not prime to 8.
 :::
@@ -150,7 +150,7 @@ We use induction on $|G|$. Let $\nu(G)$ be the number of the Hall $\pi$-subgroup
 
 If $r \in \pi$, then $HM = H$ and $f = 1$. Let $r \notin \pi$. Then the fiber consists of the complements of $M$ in $HM$. They are conjugate by elements of $M$, and by question 3 of @chk:schz-theorem $f = |M : C_M(H)|$. The group $H$ acts on $M$ by a coprime action. By @cor:schz-abelian-split $M = [M, H] \times C_M(H)$, so $f = |[M, H]|$.
 
-By Maschke's theorem, @thm:msk-maschke, the $\mathbb{F}_r[H]$-module $[M, H]$ is a direct sum of irreducible modules $W$. The group $H$ does not act trivially on any of them, because $C_M(H)$ meets $[M, H]$ only in 1. We show that $|W|$ is 1 modulo a prime in $\pi$. The group $\bar{H} = H/C_H(W)$ is solvable and not 1. So it has a minimal normal subgroup $Q$, and this is a $p$-group with $p \in \pi$. The space $C_W(Q)$ is mapped to itself by $\bar{H}$, because $Q$ is normal. It is not $W$, because $Q \ne 1$ acts faithfully. So it is 0. By @prop:act-fixed-points-mod-p $|W| \equiv |C_W(Q)| = 1$ modulo $p$. The number $f$ is the product of the prime powers $|W|$.
+By Maschke's theorem, @thm:msk-maschke, the $\mathbb{F}_r[H]$-module $[M, H]$ is a direct sum of irreducible modules $W$. On each of them some element of $H$ is not the identity, because $C_M(H)$ meets $[M, H]$ only in 1. We show that $|W|$ is 1 modulo a prime in $\pi$. The group $\bar{H} = H/C_H(W)$ is solvable and not 1. So it has a minimal normal subgroup $Q$, and this is a $p$-group with $p \in \pi$. The space $C_W(Q)$ is mapped to itself by $\bar{H}$, because $Q$ is normal. It is not $W$, because $Q \ne 1$ acts faithfully. So it is 0. By @prop:act-fixed-points-mod-p $|W| \equiv |C_W(Q)| = 1$ modulo $p$. The number $f$ is the product of the prime powers $|W|$.
 :::
 
 ::: solution exr:schz-order-sixty

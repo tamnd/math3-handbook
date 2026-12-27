@@ -22,11 +22,11 @@ So $N \cap M$ has the index $m$ in $M$, and its order divides $|N|$. By inductio
 *Case 2: all Sylow subgroups of $N$ are normal in $G$.* Let $P \ne 1$ be one of them, and let $Z = Z(P)$. By @prop:act-p-group-center $Z \ne 1$. The center is characteristic in $P$, so $Z$ is normal in $G$ by @lem:prim-characteristic. The group $G/Z$ has the normal subgroup $N/Z$ of index $m$, whose order divides $|N|$. By induction $G/Z$ has a subgroup $K/Z$ of order $m$. Now $Z$ is an abelian normal subgroup of $K$ of index $m$, and $|Z|$ is prime to $m$. By @thm:schz-abelian $Z$ has a complement in $K$, and its order is $m$.
 :::
 
+The proof is short because it uses the Frattini argument to throw away everything that is not normal. @fig:schz-induction shows its two steps.
+
 ::: figure fig:schz-induction {fig=a15-schz-induction width=0.95}
 The two steps of the proof. A line joins a subgroup to a larger one. Left: $M = N_G(P)$ is smaller than $G$, and the subgroup of order $m$ is found in $M$. Right: first $K/Z$ is found in $G/Z$, then $H$ in $K$. The thick lines have the index $m$.
 :::
-
-The proof is short because it uses the Frattini argument to throw away everything that is not normal. @fig:schz-induction shows its two steps.
 
 ## Conjugacy
 

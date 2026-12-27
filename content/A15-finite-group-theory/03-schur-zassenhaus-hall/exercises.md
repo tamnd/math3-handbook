@@ -49,7 +49,7 @@ Let $G \ne 1$ be a finite group such that for all $x, y \in G$ other than 1 ther
 ::: exercise exr:schz-commutator-group {level=2}
 Let $A$ act on a finite group $G$ by automorphisms. The orders need not be prime to each other.
 
-1. Show that $[G, A]$ is normal in $G$, and that it is the smallest $A$-invariant normal subgroup $N$ of $G$ such that $A$ acts trivially on $G/N$.
+1. Show that $[G, A]$ is normal in $G$, and that it is the smallest $A$-invariant normal subgroup $N$ of $G$ such that $A$ fixes every element of $G/N$.
 2. What is $[G, A]$ if $A = G$ acts by conjugation?
 3. Find a group $G \ne 1$ with a group $A$ of automorphisms such that $[[G, A], A] = 1$ and $[G, A] \ne 1$.
 :::

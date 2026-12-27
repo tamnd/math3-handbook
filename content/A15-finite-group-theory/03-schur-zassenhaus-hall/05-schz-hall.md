@@ -66,7 +66,7 @@ Part 2 can fail although Hall subgroups exist. For $\{2, 3\}$ the group $A_5$ ha
 Part 3 can fail too.
 
 ::: example ex:schz-two-classes (Isomorphic but not conjugate)
-The group $G = \mathrm{GL}_3(2)$ has order $7 \cdot 6 \cdot 4 = 168 = 24 \cdot 7$. It acts on the space $V = \mathbb{F}_2^3$, which has seven vectors other than 0 and seven planes through 0. These are the points and the lines of the [[fano-plane|Fano plane]] in @fig:schz-two-classes. On both sets $G$ is transitive. So the stabilizer $H$ of a point and the stabilizer $K$ of a line have the index 7 and the order 24. They are Hall subgroups for $\{2, 3\}$.
+The group $G = \mathrm{GL}_3(2)$ has order $7 \cdot 6 \cdot 4 = 168 = 24 \cdot 7$. It acts on the space $V = \mathbb{F}_2^3$, which has seven vectors other than 0 and seven planes through 0. These are the points and the lines of the Fano plane in @fig:schz-two-classes. On both sets $G$ is transitive. So the stabilizer $H$ of a point and the stabilizer $K$ of a line have the index 7 and the order 24. They are Hall subgroups for $\{2, 3\}$.
 
 They are isomorphic. The map $g \mapsto (g^{\mathsf{T}})^{-1}$ is an automorphism of $G$. If $g$ fixes the vector $v$, then $(g^{\mathsf{T}})^{-1}$ maps the plane $\{w : v^{\mathsf{T}}w = 0\}$ to itself. So the automorphism maps a stabilizer of a point to a stabilizer of a line.
 

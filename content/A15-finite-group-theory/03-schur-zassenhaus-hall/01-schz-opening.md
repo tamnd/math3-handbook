@@ -6,10 +6,6 @@ By Lagrange's theorem the order of a subgroup divides the order of the group. Th
 
 Now take another group of order 60, the product $S_3 \times D_5$ of the symmetry groups of a triangle and a pentagon. It has all of them: $S_3 \times \langle s \rangle$ of order 12 for a reflection $s$ of the pentagon, $\mathbb{Z}/3 \times \mathbb{Z}/5$ of order 15, and $\langle t \rangle \times D_5$ of order 20 for a reflection $t$ of the triangle. @fig:schz-opening compares the two groups.
 
-::: figure fig:schz-opening {fig=a15-schz-opening width=0.95}
-The twelve divisors of 60. A line goes up from a divisor to its product with one prime. A thick frame marks the divisors $d$ that are prime to $60/d$. Filled boxes are orders of subgroups, on the left for $A_5$ and on the right for $S_3 \times D_5$. On the left two thick frames are empty.
-:::
-
 The difference is that $S_3 \times D_5$ is [[solvable-group|solvable]] and $A_5$ is not. This chapter shows that solvable groups behave towards sets of primes as all groups behave towards one prime. Even more, this behavior is what makes a group solvable.
 
 ## Sets of primes
