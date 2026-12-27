@@ -7504,7 +7504,7 @@
 - id: finitary-proof
   term:
     en: finitary proof
-    vi: chứng minh hữu hạn
+    vi: chứng minh hữu hạn luận
   forms:
     en: [finitary proofs]
   home: F13/01-hilberts-program/02-hilp-program

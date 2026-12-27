@@ -18122,3 +18122,40 @@ symbols:
   - latex: 'w_-'
     meaning: 'the solution of w'''' = qw that decays like e^{-x} x^\rho at infinity, or the one that oscillates like e^{-ix} x^\rho'
     volume: N23
+  # F13 Proof Theory, Chapter 1
+  - latex: '\mathsf{PRA}'
+    meaning: 'primitive recursive arithmetic'
+    concept: primitive-recursive-arithmetic
+    volume: F13
+  - latex: 'A^{\circ}'
+    meaning: 'the translation of a formula A of primitive recursive arithmetic into the language of a theory'
+    concept: primitive-recursive-arithmetic
+    volume: F13
+  - latex: '\ulcorner A(\dot{x}) \urcorner'
+    meaning: 'the code of A with the numeral of x in place of the variable x, as a function of x'
+    concept: provability-predicate
+    volume: F13
+  - latex: '\operatorname{num}'
+    meaning: 'the function that takes n to the code of the numeral of n'
+    concept: godel-numbering
+    volume: F13
+  - latex: '\Box_T'
+    meaning: 'the sentence that says that the theory T proves the translation of A'
+    concept: provability-predicate
+    volume: F13
+  - latex: '\mathrm{Prov}^{R}'
+    meaning: 'the provability formula of Rosser, a proof of A with no smaller or equal proof of not A'
+    concept: provability-predicate
+    volume: F13
+  - latex: '2_k'
+    meaning: 'the towers 2_0 = 1 and 2_{k+1} = 2^{2_k}'
+    concept: proof-speed-up
+    volume: F13
+  - latex: '\mathrm{Prf}_T'
+    meaning: 'the function of primitive recursive arithmetic that checks proofs in the theory T'
+    concept: provability-predicate
+    volume: F13
+  - latex: 'A^{\iota}'
+    meaning: 'the translation of a formula A by an interpretation of theories'
+    concept: first-order-interpretation
+    volume: F13

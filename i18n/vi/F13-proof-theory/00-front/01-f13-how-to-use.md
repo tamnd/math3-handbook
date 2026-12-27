@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/F13-proof-theory/00-front/01-f13-how-to-use.md
-source_hash: "ebdbce56"
+source_hash: "947b24ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Cuốn sách dành cho sinh viên năm thứ nhất cao học đã học xong F3
 
 Bạn cần những phần sau của các cuốn sách trước.
 
-- Từ F2: bổ đề Kőnig ở Mục 4.6, suy diễn tự nhiên cho logic bậc nhất ở Chương 6, và các định lý đầy đủ và compact ở Chương 7 và 8. Mục 9.6 có các phép diễn giải một lý thuyết trong một lý thuyết khác. Số học Peano nằm ở Chương 10, còn các số Gödel và hai định lý bất toàn nằm ở Chương 11. F5 và F7 cũng cần F2, nên có lẽ bạn đã đọc nó.
+- Từ F2: bổ đề Kőnig ở Mục 4.6, suy diễn tự nhiên cho logic bậc nhất ở Chương 6, và các định lý đầy đủ và compact ở Chương 7 và 8. Mục 9.6 có các phép diễn giải một cấu trúc trong một cấu trúc khác. Số học Peano nằm ở Chương 10, còn các số Gödel và hai định lý bất toàn nằm ở Chương 11. F5 và F7 cũng cần F2, nên có lẽ bạn đã đọc nó.
 - Từ F3: các thứ tự tốt ở Chương 3, và quy nạp cùng đệ quy siêu hạn ở Chương 4. Bạn cũng cần cả Chương 5 về số học số thứ tự, với số thứ tự $\varepsilon_0$ ở Mục 5.6 và định lý Goodstein ở Mục 5.7.
 - Từ F5: các hàm đệ quy nguyên thủy ở Chương 3, và dạng chuẩn Kleene ở Mục 4.4. Bạn cũng cần bài toán dừng và các tập đếm được một cách hiệu quả ở Chương 6 và 8, và Chương 9 về tính bất toàn với định lý Löb. Chương 8 và 10 của cuốn sách này còn dùng phân cấp số học ở Chương 10 của F5, và Chương 5 và 9 dùng thời gian và lớp NP ở Mục 14.1 đến 14.3.
 - Từ F7: phép tính dãy suy diễn và khử cắt cho logic mệnh đề ở Chương 4, phần này chuẩn bị cho Chương 2. Chương 7 còn dùng phép dịch âm ở Mục 3.7 và Hệ T ở Mục 8.1.
