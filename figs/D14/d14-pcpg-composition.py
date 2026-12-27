@@ -8,11 +8,15 @@ TESTS = 4
 READS = [(0, "u", 2), (1, "u", 6), (2, "v", 1), (3, "v", 5)]
 assert len(READS) == TESTS and {b for _, b, _ in READS} == {"u", "v"}
 
-ALT = ("Left: a graph with the two vertices u and v as large points. A heavy coloured line with the letter e joins them, and each has two more grey lines to other vertices that are not drawn. An arrow leads to the right picture. "
-       "Right: the vertices are now two rows of eight cells, the block of u with the long word H(a) and the block of v with the long word H(b). "
-       "Between them is a coloured box with the label tester for e. In it are four small squares, the test vertices, and a row of cells below them, the added proof. "
-       "Coloured lines join two of the test vertices to cells of the block of u and the other two to cells of the block of v. A line from each test vertex to the added proof stands for its other nine places. "
-       "Grey lines go up from two cells of each block. They belong to the testers of the other edges at u and v, which are not drawn.")
+ALT = ("Left: a graph with the two vertices u and v as large points. A heavy coloured line with the letter e joins "
+       "them, and each has two more grey lines to other vertices that are not drawn. An arrow leads to the right "
+       "picture. Right: the vertices are now two rows of eight cells, the block of u with the long word H(a) and the "
+       "block of v with the long word H(b). Between them is a coloured box with the label tester for e. In it are "
+       "four small squares, the test vertices, and a row of cells below them, the added proof. Coloured lines join "
+       "two of the test vertices to cells of the block of u and the other two to cells of the block of v. A line "
+       "from each test vertex to the added proof stands for its other nine places. The four cells that are read are "
+       "coloured. Grey lines go up from two cells of each block. They belong to the testers of the other edges at u "
+       "and v, which are not drawn.")
 
 W = 0.36
 

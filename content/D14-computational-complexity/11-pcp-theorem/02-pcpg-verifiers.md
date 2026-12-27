@@ -5,7 +5,7 @@ title: Proofs of which you read three bits
 ## Coins and places
 
 ::: definition def:pcpg-verifier (PCP verifier) {lean="none: Mathlib has no probabilistic machines"}
-Let $r, q \colon \mathbb{N} \to \mathbb{N}$ be functions that a machine computes from $1^n$ in time polynomial in $n$. A [[pcp-verifier|**PCP verifier**]] $V$ with $r$ coins and $q$ questions is a deterministic machine that runs in time polynomial in $n = |x|$. It gets the input $x$ and a word $\rho \in \{0, 1\}^{r(n)}$ of fair coins. Without seeing the proof, it writes a list of $q(n)$ *places*, which are positive integers in binary. Then it receives the bits of the *proof* $\pi \colon \{1, 2, 3, \dots\} \to \{0, 1\}$ at these places, and it accepts or rejects.
+Let $r, q \colon \mathbb{N} \to \mathbb{N}$ be functions with values at most a polynomial in $n$, and let a machine compute them from $1^n$ in time polynomial in $n$. A [[pcp-verifier|**PCP verifier**]] $V$ with $r$ coins and $q$ questions is a deterministic machine that runs in time polynomial in $n = |x|$. It gets the input $x$ and a word $\rho \in \{0, 1\}^{r(n)}$ of fair coins. Without seeing the proof, it writes a list of $q(n)$ *places*, which are positive integers in binary. Then it receives the bits of the *proof* $\pi \colon \{1, 2, 3, \dots\} \to \{0, 1\}$ at these places, and it accepts or rejects.
 
 The class $\mathrm{PCP}(r, q)$ has all sets $A$ for which there is such a verifier with these two properties.
 
@@ -71,7 +71,7 @@ If $x \in A$, the best assignment is accepted for all coins. Let $x \notin A$. E
 
 To meet the exact form of our definition, the verifier takes $c \lceil \log_2(n + 2) \rceil$ coins with a large $c$ and ignores the coins that it does not need.
 
-The first form is about reading, and the second about the difficulty of an approximation. The rest of the chapter works with the second form only.
+The first form is about reading, and the second about the difficulty of an approximation. The gap amplification works with the second form, and @sec:pcpg-proof translates its result back into a verifier. Only @sec:pcpg-exponential speaks about a verifier directly.
 
 ::: pitfall pit:pcpg-first-proof (The proof is written before the coins fall)
 The person who writes $\pi$ knows the verifier and the input, but not the coins. In Chapter 10 a prover answered after it had seen a question, and it could answer the same question in two ways. A written proof cannot do this. That is why one place may be read in many different runs and always holds the same bit.

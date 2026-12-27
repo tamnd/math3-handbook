@@ -34,8 +34,8 @@ The order of the choices matters, since each constant may depend only on the one
 | 2 | $d$, $\ell$, $\lambda$, loss $4200$ | $130$, $65$, $122 + 5 \sqrt 2$ | the expander |
 | 3 | $\kappa$ and $\beta$ of @eq:pcpg-beta | about $10^{-46.1}$ and $10^{-187.1}$ | steps 1, 2 |
 | 4 | $t$ of @eq:pcpg-t | a number with $389$ digits | steps 1 to 3 |
-| 5 | $\gamma = \frac2t$ and $h = 10 (1 + d + \dots + d^t)$ | | steps 2, 4 |
-| 6 | $K_h$ and $K$ | | steps 2, 4, 5 |
+| 5 | $\gamma = \frac2t$ and $h = 10 (1 + d + \dots + d^t)$ | | steps 1, 2, 4 |
+| 6 | $K_h$ and $K$ | | steps 1, 2, 4, 5 |
 
 The loss in step 1 does not depend on $t$. If it did, the choice of $t$ in step 4 would run in a circle. One line on their size: $h$ is a number with more than $10^{388}$ digits, and $K > 2^{2^h}$. So this proof shows that the constants exist, and no real input can be treated with it.
 
@@ -69,10 +69,10 @@ This is a polynomial in $|E_0|$, since $K$ is a constant. In each graph after a 
 *Step 4.* Write each letter of $\Sigma_0$ as ten bits. Then $G_x$ is an instance $I_x$ with $20$ bits in each constraint, and $\mathrm{val}(I_x) = 1 - \mathrm{UNSAT}(G_x)$. So the gap problem with $20$ bits and the gap $\gamma$ is $\mathrm{NP}$-hard, and @thm:pcpg-equivalence gives $\mathrm{NP} \subseteq \mathrm{PCP}(O(\log n), O(1))$. The other inclusion is @prop:pcpg-in-np.
 :::
 
-@fig:pcpg-rounds follows the three quantities. The alphabet and the size grow inside a round. At the end of the round the alphabet has its old size, the size of the graph has a constant factor more, and the gap has doubled.
+@fig:pcpg-rounds follows the three quantities. The alphabet and the size grow inside a round. At the end of the round the alphabet has its old size, and the size of the graph has grown by at most a constant factor. The gap has at least doubled, or it has reached $\gamma$.
 
 ::: figure fig:pcpg-rounds {fig=d14-pcpg-rounds width=0.95}
-Gap, size and alphabet over the rounds. The gap starts at one in a million and doubles in each round. The size gets one factor $K$ in each round. The alphabet is large only inside a round.
+Gap, size and alphabet over the rounds. The gap starts at one in a million and at least doubles in each round until it reaches $\gamma$. The size grows by at most the factor $K$ in each round. The alphabet is large only inside a round.
 :::
 
 For a graph with a million edges and one violated edge, ten doublings lead past one in a thousand, as we counted in @sec:pcpg-opening. The proof uses $\lceil \log_2 10^6 \rceil = 20$ rounds, and then $\gamma$ is reached in any case.
@@ -91,7 +91,7 @@ One can take $\varepsilon = \dfrac{\gamma}{18 \cdot 2^{20}}$ with the $\gamma$ o
 :::
 
 ::: proof
-Take $G_x$ from @thm:pcpg-main. For each vertex use ten Boolean variables, the bits of its letter. An edge $e$ has no loop, so its constraint is about $20$ different variables. It rejects some of the $2^{20}$ words. For each rejected word there is exactly one clause with $20$ literals on these variables that this word violates and all other words satisfy.
+Take $G_x$ from @thm:pcpg-main. For each vertex use ten Boolean variables, the bits of its letter. No edge $e$ of $G_x$ is a loop, so its constraint is about $20$ different variables. It rejects some of the $2^{20}$ words. For each rejected word there is exactly one clause with $20$ literals on these variables that this word violates and all other words satisfy.
 
 Replace each such clause $\lambda_1 \vee \dots \vee \lambda_{20}$ by the $18$ clauses
 $$ \lambda_1 \vee \lambda_2 \vee y_1 , \quad \neg y_1 \vee \lambda_3 \vee y_2 , \quad \dots , \quad \neg y_{16} \vee \lambda_{18} \vee y_{17} , \quad \neg y_{17} \vee \lambda_{19} \vee \lambda_{20} $$

@@ -6,7 +6,7 @@ To bring the alphabet back to a fixed size we need proofs that are read in a few
 
 ## Three questions
 
-Let $k \geq 1$. The points are the words in $\mathbb{F}_2^k$, added in each coordinate modulo $2$. For $\alpha \in \mathbb{F}_2^k$ let $\alpha \cdot x = \alpha_1 x_1 + \dots + \alpha_k x_k$ in $\mathbb{F}_2$. A function $f \colon \mathbb{F}_2^k \to \mathbb{F}_2$ is *linear* if $f(x) + f(y) = f(x + y)$ for all $x, y$. The linear functions are exactly the $2^k$ functions $x \mapsto \alpha \cdot x$. In particular a linear function has the value $0$ at $0$, so $x \mapsto \alpha \cdot x + 1$ is not linear.
+Let $k \geq 1$. The points are the words in $\mathbb{F}_2^k$, added in each coordinate modulo $2$. For $\alpha \in \mathbb{F}_2^k$ let $\alpha \cdot x = \alpha_1 x_1 + \dots + \alpha_k x_k$ in $\mathbb{F}_2$. A function $f \colon \mathbb{F}_2^k \to \mathbb{F}_2$ is *linear* if $f(x) + f(y) = f(x + y)$ for all $x, y$. The linear functions are exactly the $2^k$ functions $x \mapsto \alpha \cdot x$: put $\alpha_i = f(e_i)$ for the word $e_i$ with a single $1$ at the place $i$, and add up. In particular a linear function has the value $0$ at $0$, so $x \mapsto \alpha \cdot x + 1$ is not linear.
 
 The *distance* $\mathrm{dist}(f, g)$ of two functions is the part of the points at which they differ. If $\alpha \neq \beta$, then $\alpha \cdot x$ and $\beta \cdot x$ differ for exactly half of all $x$, since $(\alpha + \beta) \cdot x$ has the value $1$ for half of them. So two different linear functions have the distance $\frac12$. We write $\mathrm{dist}(f)$ for the distance from $f$ to a nearest linear function.
 

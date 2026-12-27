@@ -255,6 +255,11 @@ func TestRoundConstants(t *testing.T) {
 	log10beta := 4*log10kappa - math.Log10(4*(1+d/(d-lambda)))
 	log10t := 2 * (math.Log10(2*1600*4200) - log10beta)
 	t.Logf("log10 kappa %.4f, beta %.4f, t %.4f", log10kappa, log10beta, log10t)
+	for _, c := range []struct{ got, want float64 }{{log10kappa, -46.093}, {log10beta, -187.125}, {log10t, 388.507}} {
+		if math.Abs(c.got-c.want) > 0.001 {
+			t.Errorf("got %.4f, want %.3f", c.got, c.want)
+		}
+	}
 	if digits := int(log10t) + 1; digits != 389 {
 		t.Errorf("t has %d digits, want 389", digits)
 	}

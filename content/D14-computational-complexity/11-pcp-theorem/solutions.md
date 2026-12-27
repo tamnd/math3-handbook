@@ -121,7 +121,7 @@ If $x \in A$, the good proof gives an entry of each list. Now let no list be emp
 :::
 
 ::: solution exr:pcpg-no-expander
-(a) Each vertex has two edges in its triangle and one loop, so $d = 3$. The function that is $2$ on the first triangle, $-1$ on the second and $0$ on the others is orthogonal to $\mathbf{1}$ and has the eigenvalue $3$. So $\lambda(G_m) = 3 = d$. There are $6m$ edges. In the first triangle one edge is violated, and more is not necessary. So $\mathrm{UNSAT}(G_m) = \frac{1}{6m}$.
+(a) Each vertex has two edges in its triangle and one loop, so $d = 3$. The function that is $1$ on the first triangle, $-1$ on the second and $0$ on the others is orthogonal to $\mathbf{1}$ and has the eigenvalue $3$. So $\lambda(G_m) = 3 = d$. There are $6m$ edges. In the first triangle one edge is violated, and more is not necessary. So $\mathrm{UNSAT}(G_m) = \frac{1}{6m}$.
 
 (b) Give all opinions on all vertices the first letter. A walk that starts outside the first triangle stays outside, and all its constraints are satisfied. Only the part $\frac{1}{m}$ of the walks starts in the first triangle.
 
@@ -156,7 +156,7 @@ For $M \neq 0$ the rank is $1, 2, \dots, s$, and the values are $\frac14, \frac3
 
 (c) Fix $\alpha$. The number of the points with $f(x) \neq \alpha \cdot x$ is a sum of $2^k$ independent fair bits. By @thm:hoeffding it is at most $(\frac12 - s) 2^k$ with probability at most $e^{-2 s^2 2^k}$. The union bound over all $\alpha$ gives
 $$ \Pr \bigl[ \mathrm{dist}(f) \leq \tfrac12 - s \bigr] \leq 2^k e^{- 2 s^2 2^k} , $$
-and this tends to $0$ for each fixed $s > 0$. On the other side, $\mathrm{dist}(f) \leq \frac12$ always. For $\mathrm{dist}(f) > \frac12$ would make all coefficients negative. Their absolute values would have the sum $|F(0)| = 1$ by @eq:pcpg-parseval, and their squares have the sum $1$ too. Then only one coefficient is not zero, but there are at least two.
+and this tends to $0$ for each fixed $s > 0$. On the other side, $\mathrm{dist}(f) \leq \frac12$ always. If $\mathrm{dist}(f) > \frac12$, all coefficients would be negative. Their absolute values would have the sum $|F(0)| = 1$ by @eq:pcpg-parseval, and their squares have the sum $1$ too. Then only one coefficient is not zero, but there are at least two.
 :::
 
 ::: solution exr:pcpg-parseval

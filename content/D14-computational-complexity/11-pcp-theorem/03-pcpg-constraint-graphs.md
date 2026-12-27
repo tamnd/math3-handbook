@@ -6,7 +6,7 @@ Constraints on two variables can be drawn as edges. Then walks and eigenvalues a
 
 ## Letters on the vertices
 
-In this chapter a graph is finite and undirected, and it may have loops and parallel edges, as in @sec:bppr-expanders. A loop at $v$ counts once in the degree of $v$. The letter $n$ stands for the number of vertices from here on.
+In this chapter a graph is finite and undirected, and it may have loops and parallel edges, as in @sec:bppr-expanders. A loop at $v$ counts once in the degree of $v$. In this section and in @sec:pcpg-powering the letter $n$ stands for the number of vertices.
 
 ::: definition def:pcpg-constraint-graph (Constraint graph, unsat value) {lean="none: used only with polynomial-time reductions"}
 A [[constraint-graph|**constraint graph**]] $G = (V, E, \Sigma, C)$ is a graph $(V, E)$ with $n \geq 1$ vertices, an *alphabet* $\Sigma$ with at least two letters, and a *constraint* for each edge. The constraint $C_e$ of an edge $e$ between $u$ and $v$ is a set of pairs $(a, b) \in \Sigma \times \Sigma$, where $a$ belongs to $u$ and $b$ to $v$.
@@ -78,13 +78,13 @@ func (g Graph) Unsat() (least int, best []int) {
 }
 ```
 
-The search needs up to $K^n$ steps. If some algorithm did the same in polynomial time, then $\mathrm{P} = \mathrm{NP}$ by @ex:pcpg-colouring.
+The search looks at up to $K^n$ assignments. If some algorithm did the same in polynomial time, then $\mathrm{P} = \mathrm{NP}$ by @ex:pcpg-colouring.
 
 ## A constant degree
 
 The next two lemmas change the graph so that walks on it behave well. A vertex with many edges is replaced by many vertices that must agree. An expander inside the group makes it expensive to disagree. @fig:pcpg-degree shows this for one vertex.
 
-We use the graphs $H_k$ of @cor:bppr-expander-every-size, built from the graphs of @thm:bppr-gabber-galil. They exist for each $k \geq 1$, they have $k$ vertices and the degree $32$, and $\lambda(H_k) \leq 24 + 5 \sqrt 2 < 31.08$. In particular $H_1$ is one vertex with $32$ loops.
+As in @sec:bppr-walks, $\lambda(G)$ is the largest absolute value of an eigenvalue of the regular graph $G$ other than the first one, which is the degree. We use the graphs $H_k$ of @cor:bppr-expander-every-size, built from the graphs of @thm:bppr-gabber-galil. They exist for each $k \geq 1$, they have $k$ vertices and the degree $32$, and $\lambda(H_k) \leq 24 + 5 \sqrt 2 < 31.08$. In particular $H_1$ is one vertex with $32$ loops.
 
 ::: lemma lem:pcpg-degree (Constant degree) {lean="none: rests on the expander graphs, which are not in Mathlib"}
 There is an algorithm in polynomial time that turns each constraint graph $G$ with at least one edge and without loops into a constraint graph $G'$ over the same alphabet with these properties.

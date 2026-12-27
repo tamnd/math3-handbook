@@ -23,4 +23,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-You need $\mathrm{NP}$ and its reductions from D12 Algorithms: @def:npc-class-np, @def:npc-complete, @thm:ckl-three-sat and @thm:ckl-colouring. From this book you need expander graphs (@sec:bppr-expanders and @sec:bppr-gabber-galil) and Boolean circuits (@sec:ckts-classes). From linear algebra you need orthonormal bases (@prop:orth-parseval), and from probability the union bound and the inequality of Chebyshev (@thm:union-bound, @thm:chebyshev-inequality).
+You need $\mathrm{NP}$ and its reductions from D12 Algorithms: @def:npc-class-np, @def:npc-complete, @thm:ckl-three-sat and @thm:ckl-colouring. From this book you need expander graphs (@sec:bppr-walks, @sec:bppr-expanders and @sec:bppr-gabber-galil) and Boolean circuits (@sec:ckts-classes). From linear algebra you need orthonormal bases (@prop:orth-parseval), and from probability the union bound and the inequality of Chebyshev (@thm:union-bound, @thm:chebyshev-inequality).
