@@ -4926,7 +4926,7 @@
     vi: sai số lớn nhất của một mã
   forms:
     en: [maximal error of the code]
-    vi: []
+    vi: [sai số lớn nhất của mã]
   home: P5/08-fano-converse/03-cnvs-codes
   prerequisites: [channel-code]
 - id: achievable-rate
