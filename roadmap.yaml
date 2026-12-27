@@ -938,10 +938,10 @@ volumes:
     slug: several-complex-variables
     shelf: N
     level: graduate
-    budget: 400
-    prerequisites: [N5, N7, G4]
-    msc: ["32A", "32D", "32E", "32T", "32W"]
-    status: planned
+    budget: 522
+    prerequisites: [N5, N7, G4, A7, A10]
+    msc: ["32A", "32B", "32C", "32D", "32E", "32T", "32U", "32W"]
+    status: writing
   - code: N16
     title: Ergodic Theory
     slug: ergodic-theory

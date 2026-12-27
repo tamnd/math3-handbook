@@ -1,0 +1,5 @@
+title: "Martingale representation"
+budget: 28
+concepts: [ito-representation-theorem, brownian-filtration, martingale-representation-theorem, multiple-wiener-ito-integral, wiener-chaos-expansion, malliavin-derivative, clark-ocone-formula]
+figures: [p6-mrep-cube, p6-mrep-dense, p6-mrep-martingale, p6-mrep-digital, p6-mrep-chaos, p6-mrep-hermite, p6-mrep-simplex, p6-mrep-malliavin, p6-mrep-filtration]
+sources: [wiener1938, ito1951c, clark1970, malliavin1978, ocone1984, karatzasshreve1991, revuzyor1999, nualart2006, oksendal2003, mathlib2026]

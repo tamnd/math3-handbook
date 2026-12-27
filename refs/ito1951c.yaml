@@ -1,0 +1,12 @@
+key: ito1951c
+type: article
+authors: [Kiyosi Itô]
+title: Multiple Wiener integral
+journal: Journal of the Mathematical Society of Japan
+volume: 3
+number: 1
+year: 1951
+pages: 157-169
+doi: 10.2969/jmsj/00310157
+open: true
+note: Defines the multiple integral of a square-integrable function against a Gaussian random measure, with no diagonal terms, proves that integrals of different orders are orthogonal, and decomposes the square-integrable functionals into these chaoses.

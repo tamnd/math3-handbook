@@ -1,0 +1,4 @@
+# The labels of figs/F13/f13-onot-compare.py in Vietnamese.
+'no partner': 'không có đỉnh tương ứng'
+alt:
+  f13-onot-compare: "Hai cây có gốc ở dưới cùng. Bên trái: cây của mã có hai số hạng, là omega lũy thừa omega bình phương + 1, với số 1 ở trong số mũ, và omega lập phương. Nhánh thứ hai của cây này là một đỉnh có ba lá, và lá thứ ba được khoanh tròn cùng với dòng chữ “không có đỉnh tương ứng”. Bên phải: cây của mã có số hạng thứ nhất như ở bên trái, và sau đó là omega bình phương nhân 5. Nhánh thứ nhất của cây này giống như ở bên trái, và mỗi nhánh trong năm nhánh còn lại là một đỉnh có hai lá. Một ký hiệu giữa hai mã cho biết mã bên trái lớn hơn."

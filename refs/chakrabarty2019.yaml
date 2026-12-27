@@ -1,0 +1,11 @@
+key: chakrabarty2019
+type: inproceedings
+authors: [Deeparnab Chakrabarty, Yin Tat Lee, Aaron Sidford, Sahil Singla, Sam Chiu-wai Wong]
+title: Faster Matroid Intersection
+booktitle: 2019 IEEE 60th Annual Symposium on Foundations of Computer Science (FOCS)
+publisher: IEEE
+year: 2019
+pages: 1146-1168
+doi: 10.1109/focs.2019.00072
+open: false
+note: An exact algorithm with O(n r log r) independence tests.
