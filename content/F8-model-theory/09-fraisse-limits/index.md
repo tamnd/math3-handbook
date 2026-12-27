@@ -2,7 +2,7 @@
 title: Fraïssé limits and the random graph
 ---
 
-Take the positive integers as vertices. For each pair of them, throw a coin, and draw an edge if it shows heads. A friend does the same with her own coin. @fig:frai-opening shows the first ten vertices of two such graphs.
+Take the natural numbers $0, 1, 2, \dots$ as vertices. For each pair of them, throw a coin, and draw an edge if it shows heads. A friend does the same with her own coin. @fig:frai-opening shows the first ten vertices of two such graphs.
 
 ::: figure fig:frai-opening {fig=f8-frai-opening width=0.9}
 The first ten vertices of two graphs made with coins. In each graph the two filled vertices form the set $U$, and the two vertices with a ring form the set $V$. The square vertex is joined to both vertices of $U$ and to none of $V$. The picture leaves out the infinitely many other vertices and their edges.
