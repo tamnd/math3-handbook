@@ -116,7 +116,7 @@ $$ T = \psi(\theta) + \frac{\dot\psi(\theta)}{I(\theta)} \, s_\theta \quad P_\th
 If $\dot\psi(\theta) = 0$ for one $\theta$, then $T$ is constant $P_\theta$-almost surely. The null sets are the same for all parameters, so this is excluded. Hence $s_\theta = c(\theta)(T - \psi(\theta))$ almost surely, with the continuous function $c = I/\dot\psi$.
 
 The exceptional set depends on $\theta$. Take the union $N$ of these sets for the rational $\theta \in \Theta$. It is a null set for all $P_\theta$, so $N \cap \mathcal{X}_0$ is a $\mu$-null set. For $x \in \mathcal{X}_0 \setminus N$ both sides are continuous in $\theta$ and agree for rational $\theta$. So they agree for all $\theta$. Integrate from $\theta_0$ to $\theta$:
-$$ \ln p_\theta(x) - \ln p_{\theta_0}(x) = a(\theta) T(x) - b(\theta) , \qquad a(\theta) = \int_{\theta_0}^\theta c(t) \, dt , \quad b(\theta) = \int_{\theta_0}^\theta c(t) \psi(t) \, dt . $$
+$$ \begin{aligned} \ln p_\theta(x) - \ln p_{\theta_0}(x) &= a(\theta) T(x) - b(\theta) , \\ a(\theta) &= \int_{\theta_0}^\theta c(t) \, dt , \quad b(\theta) = \int_{\theta_0}^\theta c(t) \psi(t) \, dt . \end{aligned} $$
 For $x \notin \mathcal{X}_0$ both densities are $0$.
 :::
 
@@ -154,7 +154,7 @@ $$ \int (T(x) - \psi(\theta)) \, D_\theta(x) \, p_\theta(x) \, w(\theta) \, d\th
 *The inequality.* Let $Q$ be the law of $(\theta, X)$ with the density $p_\theta(x) w(\theta)$. Since $E_\theta s_\theta = 0$, the mixed terms vanish and
 $$ \int D D^{\mathsf T} \, dQ = \int I w \, d\theta + 4 \int \nabla u \, \nabla u^{\mathsf T} \, d\theta = M . $$
 So $(T - \psi) D$ is integrable under $Q$. The gradient of $\psi$ is bounded where $w > 0$. By @thm:fub-fubini the integral of the identity over $x$ gives $\int (T - \psi) D \, dQ = a$. For $c = M^{-1} a$ the Cauchy-Schwarz inequality gives
-$$ (a^{\mathsf T} M^{-1} a)^2 = \Big( \int (T - \psi) \, c^{\mathsf T} D \, dQ \Big)^2 \le \int (T - \psi)^2 \, dQ \cdot c^{\mathsf T} M c = \int (T - \psi)^2 \, dQ \cdot a^{\mathsf T} M^{-1} a . $$
+$$ \begin{aligned} (a^{\mathsf T} M^{-1} a)^2 &= \Big( \int (T - \psi) \, c^{\mathsf T} D \, dQ \Big)^2 \\ &\le \int (T - \psi)^2 \, dQ \cdot c^{\mathsf T} M c = \int (T - \psi)^2 \, dQ \cdot a^{\mathsf T} M^{-1} a . \end{aligned} $$
 For $a \ne 0$ divide by $a^{\mathsf T} M^{-1} a > 0$. For $a = 0$ there is nothing to prove.
 :::
 

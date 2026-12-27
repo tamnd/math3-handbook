@@ -67,7 +67,7 @@ is continuous for $\operatorname{Re} s \ge 1$, and @cor:taub-ikehara-dirichlet g
 ::: example ex:taub-squarefree (Squarefree numbers)
 Let $a_n = 1$ if $n$ is squarefree, that is, if no square larger than 1 divides $n$, and $a_n = 0$ otherwise. Each integer $n \ge 1$ is in exactly one way a product $n = m^2 q$ with $q$ squarefree. So $\zeta(s) = \zeta(2s) F(s)$ and
 $$ F(s) = \frac{\zeta(s)}{\zeta(2s)} \qquad (\operatorname{Re} s > 1) . $$
-For $\operatorname{Re} s \ge 1$ the function $\zeta(2s)$ is holomorphic and has no zero. So $F(s) - \frac{c}{s - 1}$ has a continuous extension for $c = \frac{1}{\zeta(2)} = \frac{6}{\pi^2} = 0.607927$. The number of squarefree $n \le x$ is asymptotic to $\frac{6}{\pi^2} x$. Up to $10^2$, $10^4$ and $10^6$ there are $61$, $6083$ and $607926$ of them. Here the line $\operatorname{Re} s = 1$ is free of poles for a simple reason, and we do not need @thm:gz-no-zeros-line.
+For $\operatorname{Re} s \ge 1$ the function $\zeta(2s)$ is holomorphic and has no zero. So $F(s) - \frac{c}{s - 1}$ has a continuous extension for $c = \frac{1}{\zeta(2)} = \frac{6}{\pi^2} = 0.607927$. The number of squarefree $n \le x$ is asymptotic to $\frac{6}{\pi^2} x$. Up to $10^2$, $10^4$ and $10^6$ there are $61$, $6083$ and $607926$ of them. Here the line $\operatorname{Re} s = 1$ has no pole apart from the point 1 for a simple reason, and we do not need @thm:gz-no-zeros-line.
 :::
 
 ::: example ex:taub-divisors (A double pole)

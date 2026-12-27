@@ -38,7 +38,7 @@ The hypothesis $d_n \ge 0$ is used once, and it cannot be left out. For $d_n = (
 ::: example ex:taub-one-sided (Polynomials on both sides of a jump)
 For small degrees we can find polynomials by hand. Let
 $$ p(t) = \frac{t (e t - 1)}{e - 1} , \qquad P(t) = t \big( 1 + e + e^2 - e (e + 1) t \big) . $$
-On $[0, \frac1e]$ we have $p \le 0 = g$. On $[\frac1e, 1]$ the function $t \, p(t)$ increases to $1$, so $p(t) \le \frac1t$. On $[0, \frac1e]$ we have $P \ge 0$. On $[\frac1e, 1]$ the function $t P(t)$ first rises and then falls, and it is 1 at both ends, so $P(t) \ge \frac1t$. The integrals are
+On $[0, \frac1e]$ we have $p \le 0 \le g$. On $[\frac1e, 1]$ the function $t \, p(t)$ increases to $1$, so $p(t) \le \frac1t$. On $[0, \frac1e]$ we have $P \ge 0$. On $[\frac1e, 1]$ the function $t P(t)$ first rises and then falls, and it is 1 at both ends, so $P(t) \ge \frac1t$. The integrals are
 $$ \int_0^1 p \, dt = \frac{1}{e - 1} \Big( \frac e3 - \frac12 \Big) = 0.2363 , \qquad \int_0^1 P \, dt = \frac{1 + e + e^2}{2} - \frac{e (e + 1)}{3} = 2.1846 . $$
 So under the hypotheses of @thm:taub-karamata the numbers $\frac1N \sum_{n \le N} d_n$ lie between $0.236 A$ and $2.185 A$ in the limit. This already shows the right order of growth. Higher degrees improve the factors. The table has the best integrals for each degree, from a numerical optimization.
 

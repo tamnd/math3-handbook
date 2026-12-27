@@ -5169,6 +5169,16 @@ Words that need a choice:
 | invariant law | phân phối bất biến, which is độ đo bất biến of P4 Chapter 2 when it has mass one |
 | Langevin diffusion; time reversal of a diffusion | khuếch tán Langevin; phép đảo thời gian của một quá trình khuếch tán, as đảo thời gian của xích in P4 Chapter 6 |
 | score in x; score-based diffusion model | hàm điểm theo x, with the word hàm điểm of `score-function` in P2; the P6 score is ∇_x log p_t, the gradient in the state, not the P2 score in the parameter, and the text never links it to that concept; mô hình khuếch tán dựa trên hàm điểm |
+| well posed, well-posedness (of a martingale problem) | đặt chỉnh, tính đặt chỉnh, as in N9 |
+| tight family, tightness; uniformly elliptic, ellipticity | họ chặt, tính chặt, as in P3; eliptic đều, tính eliptic, as in N11 |
+| path space; coordinate process; Wiener measure | không gian quỹ đạo; quá trình tọa độ; độ đo Wiener, as in P3 |
+| regular conditional law; kernel; transition function | phân phối có điều kiện chính quy; hạch; hàm chuyển |
+| gluing (of two solutions, or of a law and a kernel) | dán lại |
+| backward equation; heat kernel; test function; cut-off | phương trình lùi; hạch nhiệt; hàm thử; hàm cắt |
+| cylinder set; diagonal argument; limit point; point mass | tập trụ; lập luận đường chéo; điểm giới hạn; khối lượng điểm |
+| filtered space; continuation (of a path after a stopping time) | không gian có bộ lọc; phần nối tiếp |
+| reflection, mirror image (of a path); long-run average | phép phản xạ, ảnh phản xạ, ảnh gương; trung bình dài hạn |
+| no solution is adapted to the completed filtration of B | không nghiệm nào thích nghi với bộ lọc đầy đủ hóa của B. Tanaka's equation is never said to have "no strong solution", in either language |
 
 Terms that the plan homes, by chapter:
 
@@ -5674,6 +5684,11 @@ Words that need a choice:
 | integral form, exponential form (of Borel's method); Euler transform | dạng tích phân, dạng mũ; biến đổi Euler |
 | logarithmic mean; time average; weighted mean | trung bình lôgarit; trung bình theo thời gian; trung bình có trọng số |
 | two methods agree (on a series) | hai phương pháp cho cùng một tổng |
+| shift (the number by which a function is translated) | độ dời. The translated function is tịnh tiến or bản tịnh tiến |
+| dominated, monotone convergence theorem; supremum, infimum | định lý hội tụ bị trội, đơn điệu, as in N6; cận trên đúng, cận dưới đúng, as in N1 |
+| squarefree | không có ước chính phương, as in T1 |
+| zero-free region; free of poles | miền không chứa không điểm, as in T3; không chứa cực điểm |
+| jump (of a function); to put a function between two polynomials | bước nhảy; kẹp một hàm giữa hai đa thức |
 
 Terms that the plan homes, by chapter:
 
@@ -5765,6 +5780,17 @@ Words that need a choice:
 | source, target (of a fast sum); near list, far list; tree of squares | điểm nguồn, điểm đích; danh sách gần, danh sách xa; cây các hình vuông |
 | bound (noun); lower bound, upper bound; to bound | cận; cận dưới, cận trên; chặn. Bound is never giới hạn, and chặn is only the verb |
 | stated without proof; conjecture; open | được phát biểu mà không chứng minh; giả thuyết; mở |
+| rate of failure, rate of an exponential law; rate of replacements | cường độ, as in P1; tốc độ thay thế |
+| comparison test; argument principle; pairing | tiêu chuẩn so sánh; nguyên lý acgumen, as in N5; phép ghép cặp |
+| slide (of Abel's problem); flux | máng trượt; thông lượng |
+| normed ring; trace ideal; sine kernel | vành định chuẩn; iđêan vết; nhân sin |
+| random walk; waveguide; photonic crystal; conductivity | bước đi ngẫu nhiên; ống dẫn sóng; tinh thể quang tử; độ dẫn điện |
+| trapezoid rule; Gauss rule | công thức hình thang; công thức Gauss, as in C1 |
+| pure tone; string | âm đơn; sợi dây |
+| convergent sequence of rules; rectangle rule | dãy công thức cầu phương hội tụ; công thức hình chữ nhật |
+| kernel that is cut off (at a bound) | nhân được cắt cụt |
+| generalized eigenvector; unitarily similar | vectơ riêng suy rộng; đồng dạng unita |
+| short name of Chapter 9 in the chapter graph (Half-line) | Nửa trục, only in that box; nửa đường thẳng in the text |
 
 Terms that the plan homes, by chapter:
 

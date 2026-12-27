@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.09pt" height="149.77pt" viewBox="0 0 376.09 149.77">
 <!-- figure t1-cfr-best-pi from figs/T1/t1-cfr-best-pi.py, function plot; fig:cfr-best-pi -->
-<metadata id="m3-figure">{"name": "t1-cfr-best-pi", "source": "figs/T1/t1-cfr-best-pi.py", "function": "plot", "labels": ["fig:cfr-best-pi"], "sha256": "ce0e1e6a05400c8c40738d33c77c6858091b2b4d13a1164df1f8b1c2b47f9051", "alt": "A scatter plot over q from 1 to 120 of the base-10 logarithm of the distance from pi to the nearest fraction with denominator q. Most grey dots lie between -2 and -4. Teal dots mark the record lows. Four orange dots mark the convergents 3, 22/7, 333/106 and 355/113; the last lies far below the rest, near -6.6."}</metadata>
+<metadata id="m3-figure">{"name": "t1-cfr-best-pi", "source": "figs/T1/t1-cfr-best-pi.py", "function": "plot", "labels": ["fig:cfr-best-pi"], "sha256": "f8e2ec652e2e728e8c49f0988febd63d65fd8a3344d21557f296b43ad238ce3e", "alt": "A scatter plot over q from 1 to 120 of the base-10 logarithm of the distance from pi to the nearest fraction with denominator q. Most grey dots lie between -1 and -3. Teal dots mark the record lows. Four orange dots mark the convergents 3, 22/7, 333/106 and 355/113; the last lies far below the rest, near -6.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
