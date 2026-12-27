@@ -62,7 +62,7 @@ jointly for finitely many $h$. The limit is the likelihood ratio of the laws of 
 
 So for $h \ge 0$ the ratios have the limits of one observation from an exponential law with an unknown starting point $h$. The rate is $n$ and not $\sqrt n$, and there is no local asymptotic normality.
 
-For $\theta_0 = 1$, $h = 1$ and $n = 100$ the distance is $1 - 0.99^{100} = 0.6340$, and the limit is $1 - e^{-1} = 0.6321$. The first number is also the power of a test of the size $0$. It rejects the hypothesis $\theta = 0.99$ if some value is larger than $0.99$, and the truth is $\theta = 1$.
+For $\theta_0 = 1$, $h = 1$ and $n = 100$ the distance is $1 - 0.99^{100} = 0.6340$, and the limit is $1 - e^{-1} = 0.6321$. The first number is also the power of a test of the size $0$. It rejects $\theta = 0.99$ if some value is larger than $0.99$, and the truth is $\theta = 1$.
 
 ::: check chk:cgla-test-bounds
 1. Let $k = 2$, let $I$ have the diagonal $1, 1$ and the other entries $\rho$, and let $\psi(\theta) = \theta_1$. Find the bound. What does the unknown $\theta_2$ cost?

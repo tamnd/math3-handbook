@@ -10,9 +10,7 @@ This is @eq:cgla-lan with $I X$ in place of $\Delta_n$, and with no error.
 
 We say that experiments $(P_{n,h} : h \in H)$ converge to $(P_h : h \in H)$ if, for every $h_0$ and all $h_1, \ldots, h_J$ in $H$, the vector of the ratios $dP_{n, h_j}/dP_{n, h_0}$ under $P_{n, h_0}$ converges in law to the vector of the $dP_{h_j}/dP_{h_0}$ under $P_{h_0}$. Then $(P_h)$ is the **limit experiment**.
 
-Let the model have local asymptotic normality at $\theta_0$ with an invertible $I$. Then the experiments $(P^n_{\theta_0 + h/\sqrt n} : h \in \mathbb{R}^k)$ converge to the Gaussian shift experiment. To see it, divide two ratios of the form @eq:cgla-lan. Under $\theta_0 + h_0/\sqrt n$ we have
-$$ \ln \frac{dP^n_{\theta_0 + h_j/\sqrt n}}{dP^n_{\theta_0 + h_0/\sqrt n}} = (h_j - h_0)^{\mathsf T} \Delta_n - \tfrac12 h_j^{\mathsf T} I h_j + \tfrac12 h_0^{\mathsf T} I h_0 + o_P(1) , $$
-because the laws are contiguous. Also $\Delta_n \Rightarrow N(I h_0, I)$ there, by @cor:cgla-linear. This is the law of $I X$ for $X \sim N(h_0, I^{-1})$.
+Let the model have local asymptotic normality at $\theta_0$ with an invertible $I$. Then the experiments $(P^n_{\theta_0 + h/\sqrt n} : h \in \mathbb{R}^k)$ converge to the Gaussian shift experiment. To see it, divide two ratios of the form @eq:cgla-lan. The error stays $o_P(1)$ under $\theta_0 + h_0/\sqrt n$, because the laws are contiguous. Also $\Delta_n \Rightarrow N(I h_0, I)$ there, by @cor:cgla-linear. This is the law of $I X$ for $X \sim N(h_0, I^{-1})$.
 
 ::: figure fig:cgla-limit-experiment {fig=p7-cgla-limit-experiment width=0.98 panels=3}
 The laws of $\sqrt n \, (\frac Sn - \frac12)$ for $S$ heads in $n$ tosses with the chance $\frac12 + \frac{h}{\sqrt n}$, for $h = 0$ (solid) and $h = 1$ (dashed), as chances divided by the distance $1/\sqrt n$ of the points. (a) $n = 10$. (b) $n = 100$. (c) The limit: one observation from $N(h, \frac14)$. The information of one toss at $\frac12$ is $4$.

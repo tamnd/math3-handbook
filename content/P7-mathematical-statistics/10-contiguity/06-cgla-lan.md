@@ -15,19 +15,14 @@ $$ \ln \frac{dP^n_{\theta_0 + h_n/\sqrt n}}{dP^n_{\theta_0}} = h^{\mathsf T} \De
 
 A sequence of experiments with the properties @eq:cgla-delta and @eq:cgla-lan has **local asymptotic normality** at $\theta_0$. The matrix $I$ may be singular here.
 
-*Plan of the proof.* There may be no derivative of $\ln p_\theta(x)$ at a given $x$. So we expand in $\sqrt{p_\theta}$.
-
-1. Put $W_{ni} = 2 \big( \sqrt{p_{\theta_0 + h_n/\sqrt n}/p_{\theta_0}} \, (X_i) - 1 \big)$. In $L^2$ this is nearly $h^{\mathsf T} s(X_i)/\sqrt n$.
-2. The sum of the $W_{ni}$ gives $h^{\mathsf T} \Delta_n$ and, by the Hellinger distance, a first $-\frac14 h^{\mathsf T} I h$.
-3. The sum of the $W_{ni}^2$ goes to $h^{\mathsf T} I h$, and the largest $\lvert W_{ni} \rvert$ goes to $0$.
-4. The logarithm is $2 \sum_i \ln(1 + \frac12 W_{ni})$. Its expansion gives a second $-\frac14 h^{\mathsf T} I h$.
+*Plan of the proof.* There may be no derivative of $\ln p_\theta(x)$ at a given $x$. So we expand in $\sqrt{p_\theta}$. The first order gives $h^{\mathsf T} \Delta_n$ and a first $-\frac14 h^{\mathsf T} I h$, and the squares give a second one.
 
 ::: proof
-All chances and means are under $P_{\theta_0}$. Let $p = p_{\theta_0}$ and $q_n = p_{\theta_0 + h_n/\sqrt n}$, and let $g(x) = h^{\mathsf T} s(x)$. By @prop:cgla-dqm-score $E g(X_1) = 0$ and $E g(X_1)^2 = h^{\mathsf T} I h$. The central limit theorem (@thm:lind-multivariate) gives @eq:cgla-delta. The variable $W_{ni} \ge -2$ is defined where $p(X_i) > 0$, so with chance $1$.
+All chances and means are under $P_{\theta_0}$. Let $p = p_{\theta_0}$ and $q_n = p_{\theta_0 + h_n/\sqrt n}$, and let $g(x) = h^{\mathsf T} s(x)$. By @prop:cgla-dqm-score $E g(X_1) = 0$ and $E g(X_1)^2 = h^{\mathsf T} I h$. The central limit theorem (@thm:lind-multivariate) gives @eq:cgla-delta.
 
-*Step 1.* We show that
+*Step 1.* Put $W_{ni} = 2 \big( \sqrt{q_n/p} \, (X_i) - 1 \big)$. We show that
 $$ e_n = E \big( \sqrt n \, W_{n1} - g(X_1) \big)^2 \to 0 . $$ {#eq:cgla-w-close}
-We multiply the integral in @eq:cgla-dqm, taken over $\{p > 0\}$ and with $h_n/\sqrt n$ for $h$, by $4n$. This gives $E \big( \sqrt n \, W_{n1} - h_n^{\mathsf T} s(X_1) \big)^2 = 4n \cdot o(\lvert h_n \rvert^2/n) \to 0$. Also $E \big( (h_n - h)^{\mathsf T} s(X_1) \big)^2 \to 0$.
+The variable $W_{ni} \ge -2$ is defined where $p(X_i) > 0$, so with chance $1$. We multiply the integral in @eq:cgla-dqm, taken over $\{p > 0\}$ and with $h_n/\sqrt n$ for $h$, by $4n$. This gives $E \big( \sqrt n \, W_{n1} - h_n^{\mathsf T} s(X_1) \big)^2 = 4n \cdot o(\lvert h_n \rvert^2/n) \to 0$. Also $E \big( (h_n - h)^{\mathsf T} s(X_1) \big)^2 \to 0$.
 
 *Step 2.* The mean of $W_{n1}$ is $2 \int \sqrt{q_n p} \, d\mu - 2 = - H^2(P_{\theta_0 + h_n/\sqrt n}, P_{\theta_0})$. By @eq:cgla-hellinger $E \sum_i W_{ni} \to - \frac14 h^{\mathsf T} I h$. The variance of a sum of independent variables gives
 $$ \operatorname{Var} \Big( \sum_{i=1}^n W_{ni} - h^{\mathsf T} \Delta_n \Big) \le n \, E \Big( W_{n1} - \frac{g(X_1)}{\sqrt n} \Big)^2 = e_n \to 0 . $$

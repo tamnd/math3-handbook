@@ -10,7 +10,7 @@ When does a small chance under one law stay small under another law, if both law
 A **statistical experiment** is a family $(P_h : h \in H)$ of laws on one measurable space $(\mathcal{X}, \mathcal{A})$. The set $H$ is the parameter set.
 :::
 
-This is the same object as a statistical model. The new word stands for a new question: how well can the data tell the parameters apart? For this only the likelihood ratios count. For example, $n$ values from $N(\theta, 1)$ say as much about $\theta$ as one value from $N(\theta, \frac1n)$, their mean.
+This is a statistical model with a new question: how well can the data tell the parameters apart? For this only the likelihood ratios count. For example, $n$ values from $N(\theta, 1)$ say as much about $\theta$ as one value from $N(\theta, \frac1n)$, their mean.
 
 Let $P$ and $Q$ be two laws with the densities $p$ and $q$ for a σ-finite measure $\mu$. One can always take $\mu = P + Q$. The *likelihood ratio* is
 $$ \frac{dQ}{dP} = \frac qp \qquad \text{where } p > 0 . $$

@@ -22,7 +22,7 @@ The vector $c$ is the *slope* of the test. The number $k_n$ may contain an estim
 By the Cauchy-Schwarz inequality $c^{\mathsf T} h \le (h^{\mathsf T} I h)^{1/2}$. For a real parameter no slope is larger than $\sqrt I$, and the statistic $\Delta_n$ has this slope. All these are limits for each fixed $h$.
 
 ::: example ex:cgla-sign-slope (Mean and signs)
-For $N(\theta, 1)$ at $\theta_0 = 0$ the mean has $\psi(x) = x$ and the slope $1 = \sqrt I$. The share of positive values has $\psi = \mathbf{1}\{x > 0\} - \frac12$, $\tau = \frac12$ and the slope $2 \varphi_0(0) = 0.7979$, as in @ex:cgla-sign. At $h = 2$ and $\alpha = 0.05$ the limits of the power are $0.6388$ and $0.4804$. For the power $0.6388$ the sign test needs an $h$ that is larger by the factor $1/0.7979$. With $\theta = h/\sqrt n$ these are $1/0.7979^2 = 1.57$ times as many data.
+For $N(\theta, 1)$ at $\theta_0 = 0$ the mean has $\psi(x) = x$ and the slope $1 = \sqrt I$. The share of positive values has $\psi = \mathbf{1}\{x > 0\} - \frac12$, $\tau = \frac12$ and the slope $2 \varphi_0(0) = 0.7979$, as in @ex:cgla-sign. For the same power the sign test needs an $h$ that is larger by the factor $1/0.7979$. With $\theta = h/\sqrt n$ these are $1/0.7979^2 = 1.57$ times as many data.
 :::
 
 ## From slopes to sample sizes
