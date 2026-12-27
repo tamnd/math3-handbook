@@ -126,5 +126,5 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - Bergman kernels: Sections 1.2 to 1.7, 2.2 to 2.4, 2.8, 3.2 to 3.5, 4.2 and 4.4 to 4.7. Then read Sections 5.2, 5.4 to 5.7, 5.9 and 11.2 to 11.5.
 - Functions on the boundary: Sections 1.2 to 1.7, 2.4, 2.5, 3.2 to 3.5, 4.2, 4.4, 4.5, 4.7 and 11.6 to 11.9.
 - The extension theorem, Suita's conjecture and moving kernels: Sections 1.2 to 1.7, 2.2 to 2.4, 2.8, 2.9 and 3.2 to 3.5. Go on with Sections 4.2 and 4.4 to 4.7. Then read Sections 5.2, 5.4 to 5.7, 5.9, 6.6, 11.2, 11.3, 12.2 to 12.6 and 12.9.
-- Singular weights, with Siu's theorem and multiplier ideals: Sections 1.2 to 1.7, 2.2, 2.4, 2.8, 2.9 and 3.2 to 3.5. Go on with Sections 4.2 and 4.4 to 4.6. Then read Sections 5.2, 5.4 to 5.7, 5.9, 6.6, 7.2 to 7.6, 8.2, 9.2 to 9.4, 11.2, 12.2 to 12.5, 12.7 and 12.8.
+- Singular weights, with Siu's theorem and multiplier ideals: Sections 1.2 to 1.7, 2.2, 2.4, 2.8, 2.9 and 3.2 to 3.5. Go on with Sections 4.2 and 4.4 to 4.6. Then read Sections 5.2, 5.4 to 5.7, 5.9, 6.6, 7.2 to 7.6, 8.2 and 9.2 to 9.4. The last part is Sections 11.2, 12.2 to 12.5, 12.7 and 12.8.
 - A course of one semester: Sections 1.2 to 1.8, 2.2 to 2.6, 2.8, 2.9, 3.2 to 3.6, 3.8 and 4.2 to 4.7. Then read Sections 5.2, 5.4 to 5.7, 5.9, 6.2, 6.3, 6.5, 6.6, 7.2 to 7.5 and 11.2 to 11.4.
