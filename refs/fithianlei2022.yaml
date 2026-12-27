@@ -1,0 +1,12 @@
+key: fithianlei2022
+type: article
+authors: [William Fithian, Lihua Lei]
+title: "Conditional calibration for false discovery rate control under dependence"
+journal: The Annals of Statistics
+volume: 50
+number: 6
+year: 2022
+pages: 3091-3118
+doi: 10.1214/21-AOS2137
+open: true
+note: "Rules that calibrate the cut of each hypothesis with a known dependence and control the false discovery rate."

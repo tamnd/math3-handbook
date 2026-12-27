@@ -1,0 +1,5 @@
+# The labels of figs/P7/p7-mltp-two-groups.py in Vietnamese.
+'(a)~two weighted densities': '(a)~hai mật độ có trọng số'
+'(b)~tail rate and local rate': '(b)~tỉ lệ ở đuôi và tỉ lệ địa phương'
+alt:
+  p7-mltp-two-groups: "(a) Một đường cong giảm dốc và một ngọn đồi thấp có đỉnh 0.020 tại z = 3. Chúng cắt nhau gần z = 2.5. Ở bên phải 2.6826, diện tích dưới ngọn đồi được tô nhạt và diện tích nhỏ hơn nhiều dưới đường cong giảm được tô đậm. (b) Hai đường cong giảm. Tại z = 2.6826, đường dưới có độ cao 0.1 và đường trên có độ cao 0.354."

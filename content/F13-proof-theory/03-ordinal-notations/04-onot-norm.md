@@ -6,7 +6,7 @@ There are infinitely many codes below $\omega$, and infinitely many between $\om
 
 ## The norm
 
-::: definition def:onot-norm (Norm of a code)
+::: definition def:onot-norm (Norm of a code) {lean="none: planned in math3-lean with an own type of codes"}
 The **norm of an ordinal notation** $\alpha$ is the number $N(\alpha)$ of signs $\omega$ in $\alpha$, when $\alpha$ is written without short forms:
 $$ N(0) = 0, \qquad N(\omega^{\alpha_1} + \dots + \omega^{\alpha_k}) = k + N(\alpha_1) + \dots + N(\alpha_k) . $$ {#eq:onot-norm}
 :::

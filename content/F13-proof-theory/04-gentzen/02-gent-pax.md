@@ -6,7 +6,7 @@ We want to know two things about Peano arithmetic: that it does not prove $0 = 1
 
 ## A sign without axioms
 
-::: definition def:gent-pax ($\mathsf{PA}$ with a set variable)
+::: definition def:gent-pax ($\mathsf{PA}$ with a set variable) {lean="none: Mathlib has no Peano arithmetic with its proofs"}
 The language $\mathcal{L}_A(X)$ is the language of arithmetic (@def:pa-language) with one more unary relation sign $X$, the *set variable*. The theory $\mathsf{PA}(X)$ has the axioms of $\mathsf{Q}$ (@def:pa-robinson) and, for each formula $A(x)$ of $\mathcal{L}_A(X)$, which may have more free variables, the universal closure of the *axiom of induction*
 $$ A(0) \wedge \forall x \, \bigl( A(x) \rightarrow A(S(x)) \bigr) \rightarrow \forall x \, A(x) . $$ {#eq:gent-induction-axiom}
 A formula *without $X$* is a formula of $\mathcal{L}_A$.

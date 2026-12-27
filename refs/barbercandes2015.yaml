@@ -1,0 +1,12 @@
+key: barbercandes2015
+type: article
+authors: [Rina Foygel Barber, Emmanuel J. Candès]
+title: "Controlling the false discovery rate via knockoffs"
+journal: The Annals of Statistics
+volume: 43
+number: 5
+year: 2015
+pages: 2055-2085
+doi: 10.1214/15-AOS1337
+open: true
+note: "Builds a copy of each variable of a linear model and controls the false discovery rate in the selection of variables."
