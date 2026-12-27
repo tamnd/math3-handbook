@@ -46,11 +46,11 @@ is a bijection from the tamed structures $J$ on $M$ to the smooth fields $W$ of 
 The fields $W$ with $W = W'$ on $K$ form a convex set, also if we ask for symmetric ones. It is not empty, as we saw, and a convex set contracts to each of its points.
 :::
 
+@fig:jhol-structures shows why we need the detour through metrics. The set $\mathcal{J}(M, \omega)$ is not convex, but it is a retract of a convex set. In part 3 it is important that $J'$ is given on a neighborhood of $K$ and not only on $K$. This is the form that Chapter 10 uses. There $K$ is the image of a closed ball, and $J'$ is the image of $J_0$.
+
 ::: figure fig:jhol-structures {fig=g16-jhol-structures width=0.8}
 The idea of part 1. The metrics form a convex set, blue. The metrics $g_J$ of compatible structures form a curved subset, orange. The straight path from $g_J$ to $g_1$ leaves the subset, and $\Phi$ brings it back. The dashed arrows show $\Phi$ at three moments. The picture is exact for the metrics $a \, dq^2 + b \, dp^2$ on a plane. There the curve is $ab = 1$.
 :::
-
-@fig:jhol-structures shows why we need the detour through metrics. The set $\mathcal{J}(M, \omega)$ is not convex, but it is a retract of a convex set. In part 3 it is important that $J'$ is given on a neighborhood of $K$ and not only on $K$. This is the form that Chapter 10 uses. There $K$ is the image of a closed ball, and $J'$ is the image of $J_0$.
 
 Not each manifold of even dimension has an almost complex structure, even if it is orientable. The sphere $S^4$ has none. This is *stated*: it is a theorem of Ehresmann and Hopf [@cannasdasilva2001, Lecture 13]. The sphere $S^6$ has one, although it has no symplectic form (@cor:darb-no-sphere). It comes from the vector product of $\mathbb{R}^7$ (@exr:jhol-s6).
 

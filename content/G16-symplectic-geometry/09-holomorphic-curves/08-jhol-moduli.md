@@ -30,11 +30,11 @@ The theorem goes back to Gromov [@gromov1985]. The lecture notes [@wendl2010, Se
 4. *The count.* The evaluation map on the union is a homotopy between the two evaluation maps, in a wide sense: its domain may change its shape with $t$. The number of the preimages of a regular value, modulo $2$, is the same at both ends. For $J_0$ it is $1$. So for $J_1$ it is odd, and no point of $M$ is missed.
 5. *All structures.* Let $J$ be arbitrary and $x \in M$. There are regular $J_k \to J$, and $J_k$-spheres $u_k$ in the class $A$ with $u_k(\zeta_k) = x$. By @cor:jhol-no-bubble we may assume that they converge on $S^2$ to a $J$-sphere $u$, and that $\zeta_k \to \zeta$. Then $u(\zeta) = x$.
 
+@fig:jhol-moduli shows step 4. If a sphere could disappear without a partner, the count would change. By the compactness in step 3 this cannot happen.
+
 ::: figure fig:jhol-moduli {fig=g16-jhol-moduli width=0.75}
 The spheres through one point $x$ for a path of structures $J_t$, as points over $t$. At the start there is one. New spheres appear in pairs, and they disappear in pairs, so the number over a general $t$ is odd: here it is $1$, then $3$, then $1$.
 :::
-
-@fig:jhol-moduli shows step 4. If a sphere could disappear without a partner, the count would change. By the compactness in step 3 this cannot happen.
 
 The least area is a fact that we can prove now.
 

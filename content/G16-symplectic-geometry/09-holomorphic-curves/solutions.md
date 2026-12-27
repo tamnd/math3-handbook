@@ -80,8 +80,11 @@ Let $p$ be the point of $L$ closest to $0$. The points of $L$ in the ball have a
 1. In a triple $(k, k + 1, k + 3)$ the differences $b - a$, $c - b$ and $a - c$ are $1$, $2$ and $4$ modulo $7$. So for $j - i \in \{1, 2, 4\}$ exactly one triple gives $e_i \times e_j$. For $j - i \in \{3, 5, 6\}$ we have $i - j \in \{4, 2, 1\}$, and antisymmetry gives the product. The number $\langle e_i \times e_j, e_k\rangle$ is $1$ if $(i, j, k)$ is a triple up to a cyclic change, it is $-1$ if $(j, i, k)$ is one, and it is $0$ otherwise. So it changes its sign when two indices are exchanged, and by linearity this holds for all vectors.
 2. Both sides are quadratic in $x$, so it is enough to show for basis vectors $x$, $x'$, $y$
 $$ x \times (x' \times y) + x' \times (x \times y) = \langle x, y\rangle x' + \langle x', y\rangle x - 2\langle x, x'\rangle y . $$
+
 Let $x = x' = e_i$. For $y = e_i$ both sides are $0$. For $y = e_j$ with $j \ne i$ let $e_i \times e_j = \pm e_k$. Then $e_i \times e_k = \mp e_j$ by the rule for triples, and both sides are $-2e_j$.
+
 Let $x = e_i$ and $x' = e_j$ with $i \ne j$. For $y = e_i$ the left side is $e_i \times (e_j \times e_i) = -e_i \times (e_i \times e_j) = e_j$, and so is the right side. The case $y = e_j$ is the same. If $y = \pm e_i \times e_j$, then both products on the left are $0$, because $e_j \times y$ is a multiple of $e_i$ and $e_i \times y$ one of $e_j$. The right side is $0$ too.
+
 There remain the four other basis vectors $y$, where the right side is $0$. The rule does not change if we add $1$ to all indices. It also does not change if we double them: $(2k, 2k + 2, 2k + 6)$ is a cyclic change of $(m, m + 1, m + 3)$ with $m = 2k - 1$. The two operations take each pair with $j - i \in \{1, 2, 4\}$ to $(1, 2)$, and the claim is symmetric in $i$ and $j$. So let $i = 1$, $j = 2$. Then $e_1 \times e_2 = e_4$ and $y \in \{e_3, e_5, e_6, e_7\}$.
 
 | $y$ | $e_2 \times y$ | $e_1 \times (e_2 \times y)$ | $e_1 \times y$ | $e_2 \times (e_1 \times y)$ |

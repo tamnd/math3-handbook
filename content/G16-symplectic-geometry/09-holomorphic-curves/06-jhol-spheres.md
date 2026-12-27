@@ -36,11 +36,11 @@ Write $u = (\varphi, v)$. Both parts are holomorphic, $\varphi$ for $j$ and $v$ 
 By @lem:jhol-power-series, in charts around $p$ and $\varphi(p)$ the map $\varphi$ is $\psi^k$ with $\psi'(p) \ne 0$ and some $k \ge 1$. The determinant of $d\varphi$ is positive where $d\varphi \ne 0$. So by @prop:drc-degree-count the degree is the number of the preimages of a regular value. If $k \ge 2$ at some point $p$, then regular values close to $\varphi(p)$ have $k$ preimages near $p$, against the degree $1$. So $k = 1$ everywhere, and $\varphi$ is a local diffeomorphism. If $\varphi(p) = \varphi(q)$ with $p \ne q$, then the points near this value have a preimage near $p$ and one near $q$, again a contradiction. The image of $\varphi$ is open and compact, so it is $S^2$. Hence $\varphi$ is a diffeomorphism.
 :::
 
+@fig:jhol-fibers shows the result. The energy of each fiber is $a$, the area of $S^2$. The structure $J_T$ was arbitrary, but the product form of $J$ was used in the first line of the proof. For a general compatible $J$ on $S^2 \times T$ the two parts of $u$ do not satisfy separate equations. @sec:jhol-moduli says what remains.
+
 ::: figure fig:jhol-fibers {fig=g16-jhol-fibers width=0.85}
 The product of a sphere with a torus. The torus of dimension $2$ is drawn as a parallelogram whose opposite sides are glued. Through each point $c$ goes one sphere of the class $A$, the fiber over $c$. Different fibers do not meet.
 :::
-
-@fig:jhol-fibers shows the result. The energy of each fiber is $a$, the area of $S^2$. The structure $J_T$ was arbitrary, but the product form of $J$ was used in the first line of the proof. For a general compatible $J$ on $S^2 \times T$ the two parts of $u$ do not satisfy separate equations. @sec:jhol-moduli says what remains.
 
 ## Counting intersections
 
