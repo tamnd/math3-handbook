@@ -22,7 +22,7 @@ def euclid_squares(w, h):
     return out
 
 
-@figure("s10-gcl-squares", size=(FULL, 2.4), alt="A rectangle of 18 by 12 small squares. A square of side 12 is cut off on the left. The strip of 6 by 12 that is left splits into two squares of side 6, one above the other. The squares are shaded in turn and marked 12, 6 and 6.")
+@figure("s10-gcl-squares", size=(FULL, 2.4), alt="A rectangle, 18 wide and 12 high. A square of side 12 is cut off on the left. The strip of 6 by 12 that is left splits into two squares of side 6, one above the other. The squares are shaded in turn and marked 12, 6 and 6.")
 def squares(c):
     sq = euclid_squares(W, H)
     assert [s for _, _, s in sq] == [12, 6, 6] and sq[-1][2] == gcd(W, H)
