@@ -9,8 +9,8 @@ the integral is $c_1 x + c_2 x^2$ with the two numbers $c_1 = \int_0^1 y\,u(y)\,
 ::: definition def:fdet-degenerate (Degenerate kernels and characteristic values)
 Let $[a, b]$ be an interval, and let $k$ be a continuous function on $[a, b]^2$ with the operator $(Ku)(x) = \int_a^b k(x, y) \, u(y) \, dy$.
 
-1. The kernel $k$ is a [[degenerate-kernel]] if there are continuous functions $a_1, \dots, a_N$ and $b_1, \dots, b_N$ on $[a, b]$ with $k(x, y) = \sum_{i=1}^N a_i(x) \, b_i(y)$.
-2. A number $\lambda \in \mathbb{C}$ is a [[characteristic-value|characteristic value]] of $k$ if there is a continuous $u \ne 0$ with $u = \lambda K u$.
+1. The kernel $k$ is a **degenerate kernel** if there are continuous functions $a_1, \dots, a_N$ and $b_1, \dots, b_N$ on $[a, b]$ with $k(x, y) = \sum_{i=1}^N a_i(x) \, b_i(y)$.
+2. A number $\lambda \in \mathbb{C}$ is a **characteristic value** of $k$ if there is a continuous $u \ne 0$ with $u = \lambda K u$.
 :::
 
 A characteristic value is never 0, and $\lambda$ is a characteristic value exactly when $\mu = \frac1\lambda$ is an eigenvalue of $K$. Fredholm's equation has the parameter in front of the integral, so his determinant sees $\lambda$ and not $\mu$.
@@ -42,14 +42,14 @@ $$ u(x) = 1 + \frac{116}{113}\,x + \frac{250}{339}\,x^2 . $$
 :::
 
 ::: example ex:fdet-no-characteristic (No characteristic value at all)
-Take $k(x, y) = \sin x \cos y$ on $[0, 2\pi]$. Here $N = 1$ and $A_{11} = \int_0^{2\pi} \cos y \sin y \, dy = 0$. So $\det(I - \lambda A) = 1$ for all $\lambda$, and $k$ has no characteristic value. The equation $u - \lambda K u = g$ has for each $\lambda$ the one solution $u(x) = g(x) + \lambda \sin x \int_0^{2\pi} g(y) \cos y \, dy$. A matrix behaves in the same way when all its eigenvalues are 0.
+Take $k(x, y) = \sin x \cos y$ on $[0, 2\pi]$. Here $N = 1$ and $A_{11} = \int_0^{2\pi} \cos y \sin y \, dy = 0$. So $\det(I - \lambda A) = 1$ for all $\lambda$, and $k$ has no characteristic value. The equation $u - \lambda K u = g$ has for each $\lambda$ the one solution $u(x) = g(x) + \lambda \sin x \int_0^{2\pi} g(y) \cos y \, dy$.
 :::
+
+@fig:fdet-degenerate shows the reason for the small system. It is an identity for matrices, and we use it often.
 
 ::: figure fig:fdet-degenerate {fig=n24-fdet-degenerate width=0.82}
 After the integral is replaced by a sum with $n$ nodes, a degenerate kernel is a product of a tall matrix with the columns $a_j(x_i)$ and a wide matrix with the rows $b_i(x_j)$. The product in the other order is a small matrix of size $N$, and it is close to $A$.
 :::
-
-@fig:fdet-degenerate shows the reason for the small system. For matrices the two orders of a product have the same determinant in the following sense. We use this identity often.
 
 ::: lemma lem:fdet-sylvester (Two orders of a product)
 Let $P$ be an $n \times N$ matrix and $Q$ an $N \times n$ matrix with complex entries. Then $\det(I_n - PQ) = \det(I_N - QP)$.
@@ -62,7 +62,7 @@ The factor has the determinant 1. So $\det M$ equals both $\det(I_n - PQ)$ and $
 :::
 
 ::: pitfall pit:fdet-lambda-side (Where the parameter stands)
-Books on operators write $(\mu I - K) u = g$, and Fredholm's equation is $(I - \lambda K) u = g$. The two are the same for $\mu = \frac1\lambda$, up to a factor on the right side. A large $\lambda$ is a small $\mu$. The eigenvalues $\mu_j$ come close to 0, so the characteristic values $\lambda_j$ go to infinity, as the zeros of an entire function do.
+Books on operators write $(\mu I - K) u = g$, and Fredholm's equation is $(I - \lambda K) u = g$. The two are the same for $\mu = \frac1\lambda$, up to a factor on the right side. The eigenvalues $\mu_j$ come close to 0, so the characteristic values $\lambda_j$ go to infinity, as the zeros of an entire function do.
 :::
 
 ::: check chk:fdet-degenerate

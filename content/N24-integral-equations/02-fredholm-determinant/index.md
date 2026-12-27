@@ -2,15 +2,15 @@
 title: Fredholm equations and the Fredholm determinant
 ---
 
-A system of $n$ linear equations with $n$ unknowns has a number, its determinant, that says if there is exactly one solution. An integral equation $u - \lambda K u = g$ is like a system with infinitely many unknowns, the values $u(x)$. We replace the integral by a sum and get a finite system. As the number of terms grows, the determinants of these systems have a limit. In 1903 Ivar Fredholm wrote down a series for it. The limit is a function $D(\lambda)$ that is holomorphic in the whole plane, and its zeros are the $\lambda$ for which the equation with $g = 0$ has a solution $u \ne 0$.
+A system of $n$ linear equations with $n$ unknowns has a number, its determinant, that says if there is exactly one solution. An integral equation $u - \lambda K u = g$ is like a system with infinitely many unknowns, the values $u(x)$. We replace the integral by a sum and get a finite system. As the number of terms grows, the determinants of these systems have a limit, for which Ivar Fredholm wrote down a series in 1903. The limit is a function $D(\lambda)$ that is holomorphic in the whole plane, and its zeros are the $\lambda$ for which the equation with $g = 0$ has a solution $u \ne 0$.
 
 ::: figure fig:fdet-sine {fig=n24-fdet-sine width=0.82}
-The function $D(\lambda) = \frac{\sin \sqrt\lambda}{\sqrt\lambda}$ for $-4 \le \lambda \le 100$. It is the determinant of the kernel $\min(x, y) - xy$ on $[0, 1]$. The zeros are $\pi^2, 4\pi^2, 9\pi^2$, and for exactly these $\lambda$ in the picture the equation $-u'' = \lambda u$ with $u(0) = u(1) = 0$ has a solution $u \ne 0$.
+The function $D(\lambda) = \frac{\sin \sqrt\lambda}{\sqrt\lambda}$ for $-4 \le \lambda \le 100$. It is the determinant of the kernel $\min(x, y) - xy$ on $[0, 1]$. In the picture its zeros are $\pi^2, 4\pi^2, 9\pi^2$. For exactly these $\lambda$ the equation $-u'' = \lambda u$ with $u(0) = u(1) = 0$ has a solution $u \ne 0$.
 :::
 
-Kernels of finite rank come first, since for them the determinant is a polynomial. Then a theorem on kernels like $|x - y|^{-\alpha}$ counts the solutions with no determinant. The central part builds $D(\lambda)$, finds the solution as a quotient as in Cramer's rule, and shows that $D$ also knows the multiplicity of each eigenvalue. The product formula for entire functions of N5 then turns integrals of the kernel into sums over the eigenvalues.
+For kernels of finite rank the determinant is a polynomial. For kernels like $|x - y|^{-\alpha}$ a theorem counts the solutions with no determinant. Then we build $D(\lambda)$, find the solution as a quotient as in Cramer's rule, and show that $D$ also knows the multiplicity of each eigenvalue. The product formula for entire functions of N5 then turns integrals of the kernel into sums over the eigenvalues.
 
-The series for $D(\lambda)$ needs the values $k(x, x)$ on the diagonal. An operator on a Hilbert space has no diagonal. The last two sections define two determinants that need only the operator, and they compare them with Fredholm's.
+The series for $D(\lambda)$ needs the values $k(x, x)$ on the diagonal. An operator on a Hilbert space has no diagonal. The last two sections define two determinants that need only the operator.
 
 ## Goals
 

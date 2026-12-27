@@ -5,7 +5,7 @@ title: The first minor and the solution
 Cramer's rule gives the solution of a linear system as a quotient of two determinants. Fredholm found the numerator for his equation in the same way as the denominator, as a series of integrals of determinants with one row and one column more.
 
 ::: definition def:fdet-minor (Fredholm's first minor)
-Let $k$ be continuous on $[a, b]^2$. The [[fredholm-minor|first minor]] of $k$ is
+Let $k$ be continuous on $[a, b]^2$. The **first minor** of $k$ is
 $$ D(x, y; \lambda) = \sum_{n=0}^\infty \frac{(-\lambda)^n}{n!} \, c_n(x, y) , \qquad c_n(x, y) = \int_a^b \!\! \cdots \! \int_a^b k\binom{x, s_1, \dots, s_n}{y, s_1, \dots, s_n} \, ds_1 \cdots ds_n , $$
 with $c_0(x, y) = k(x, y)$.
 :::
@@ -33,21 +33,21 @@ $$ (I - \lambda K)(I + \lambda R) = I + \lambda (R - K - \lambda K R) = I , \qqu
 Hence $I - \lambda K$ is a bijection of $C[a, b]$ with the inverse $I + \lambda R$, and this is @eq:fdet-solution.
 :::
 
-The kernel $\frac{D(x, y; \lambda)}{D(\lambda)}$ of $R$ is the *resolvent kernel*. It is a meromorphic function of $\lambda$ with explicit numerator and denominator, and it needs no assumption that $\lambda$ is small.
+The kernel $\frac{D(x, y; \lambda)}{D(\lambda)}$ of $R$ is the *resolvent kernel*. It is a meromorphic function of $\lambda$, and here $\lambda$ need not be small.
 
 ::: example ex:fdet-resolvent (The string)
 Let $k(x, y) = \min(x, y) - xy$ and $\lambda \ne n^2\pi^2$. With $\omega = \sqrt\lambda$, the resolvent kernel is
 $$ R(x, y; \lambda) = \frac{\sin(\omega x) \, \sin(\omega (1 - y))}{\omega \sin \omega} \quad (x \le y) , \qquad R(x, y; \lambda) = R(y, x; \lambda) . $$
 To check this, fix $y$ and put $r(x) = R(x, y; \lambda)$. Then $-r'' = \omega^2 r$ on both sides of $y$, $r(0) = r(1) = 0$, and $r'$ falls by $\frac{\cos(\omega y) \sin(\omega(1 - y)) + \sin(\omega y) \cos(\omega(1 - y))}{\sin\omega} = 1$ at $y$. The function $k(x, y) + \lambda \int k(x, z) \, r(z) \, dz$ of $x$ has the same three properties, with $-(\;)'' = \lambda r$. So the difference of the two functions is linear and 0 at both ends, and it is 0.
 
-With $D(\lambda) = \frac{\sin\omega}{\omega}$ the first minor is $\frac{1}{\lambda} \sin(\omega x) \sin(\omega(1 - y))$ for $x \le y$. It is an entire function of $\lambda$, as it must be. At $\lambda = n^2\pi^2$ it is a multiple of $\sin(n\pi x) \sin(n\pi y)$.
+With $D(\lambda) = \frac{\sin\omega}{\omega}$ the first minor is $\frac{1}{\lambda} \sin(\omega x) \sin(\omega(1 - y))$ for $x \le y$. It is an entire function of $\lambda$, as it must be. At $\lambda = n^2\pi^2$ it is a multiple of $\sin(n\pi x) \sin(n\pi y)$. @fig:fdet-resolvent shows $R$ for three values of $\lambda$.
 :::
 
 ::: figure fig:fdet-resolvent {fig=n24-fdet-resolvent width=0.82}
 The resolvent kernel $R(x, y; \lambda)$ for the kernel $\min(x, y) - xy$ and $y = 0.3$, as a function of $x$. Solid: $\lambda = 5$, below the first zero $\pi^2$ of $D$. Dashed: $\lambda = 20$, between $\pi^2$ and $4\pi^2$. Dotted: $\lambda = 0$, the kernel itself. Each curve has its slope fall by 1 at $x = 0.3$.
 :::
 
-Now we can prove that the zeros of $D$ are the right numbers. The proof gives more: near a zero, the first minor contains a solution of the homogeneous equation.
+Now we can prove that the zeros of $D$ are the right numbers. In the proof the first minor gives a solution of the homogeneous equation.
 
 ::: theorem thm:fdet-zeros (The zeros of the determinant) {lean="none: the library has no Fredholm determinants"}
 Let $k$ be continuous on $[a, b]^2$.
@@ -68,7 +68,7 @@ $$ h_p(x, y) = \lambda_0 \int_a^b k(x, z) \, h_p(z, y) \, dz . $$
 Choose $y$ such that $u(x) = h_p(x, y)$ is not the zero function. Then $u = \lambda_0 K u$, and $\lambda_0$ is a characteristic value.
 :::
 
-For a continuous kernel this proves the alternative of @thm:fdet-alternative again in one point: if the homogeneous equation has only the solution 0, then $D(\lambda) \ne 0$, and the equation is solvable for each $g$. The proof uses no theorem on compact operators.
+This proves part 3 of @thm:fdet-alternative again for continuous kernels, with no theorem on compact operators.
 
 ::: check chk:fdet-minor
 1. Compute $D(x, y; \lambda)$ for $k(x, y) = xy$ on $[0, 1]$ from the definition. Write the solution of $u - \lambda K u = g$ with it.

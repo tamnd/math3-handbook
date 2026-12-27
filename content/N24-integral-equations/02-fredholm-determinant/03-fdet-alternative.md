@@ -2,14 +2,14 @@
 title: Kernels with a weak singularity, and the alternative
 ---
 
-The kernels of potential theory are not continuous. On a curve we meet $\log|x - y|$, and on a surface $\frac{1}{|x - y|}$. The equation on such a set has no determinant yet, but it has a theorem that counts its solutions. This section proves it in a setting that holds an interval, a curve and a surface at the same time.
+The kernels of potential theory are not continuous. On a curve we meet $\log|x - y|$, and on a surface $\frac{1}{|x - y|}$. The equation has no determinant yet, but a theorem counts its solutions. We prove it for intervals, curves and surfaces at the same time.
 
 Throughout the section, $X$ is a compact metric space with a finite Borel measure for which each nonempty open set has positive measure. We write $|x - y|$ for the distance and $dy$ for the measure. We also assume that there are numbers $c, d > 0$ with
 $$ \text{measure of } \{ y : |x - y| < \rho \} \le c \, \rho^d \qquad \text{for all } x \in X , \; \rho > 0 . $$ {#eq:fdet-balls}
 For an interval $d = 1$. For a curve with the arc length $d = 1$, and for a smooth closed surface with its area $d = 2$. By @eq:fdet-balls each point has measure 0.
 
 ::: definition def:fdet-weak (Kernels with a weak singularity)
-A function $k(x, y)$, defined and continuous for $x \ne y$ in $X$, is a [[weakly-singular-kernel]] if there are numbers $M$ and $0 \le \alpha < d$ with $|k(x, y)| \le \dfrac{M}{|x - y|^\alpha}$ for $x \ne y$. We call $\alpha$ an exponent of $k$. The [[transposed-kernel]] is $k^{\mathsf T}(x, y) = k(y, x)$. The operators are
+A function $k(x, y)$, defined and continuous for $x \ne y$ in $X$, is a **kernel with a weak singularity** if there are numbers $M$ and $0 \le \alpha < d$ with $|k(x, y)| \le \dfrac{M}{|x - y|^\alpha}$ for $x \ne y$. We call $\alpha$ an exponent of $k$. The **transposed kernel** is $k^{\mathsf T}(x, y) = k(y, x)$. The operators are
 $$ (Ku)(x) = \int_X k(x, y) \, u(y) \, dy , \qquad (K^{\mathsf T}u)(x) = \int_X k(y, x) \, u(y) \, dy . $$
 :::
 
@@ -37,7 +37,7 @@ So $K_n$ maps the unit ball of $L^2(X)$ to a bounded and equicontinuous set in $
 
 ## Powers of the operator
 
-The kernel $|x - y|^{-1/2}$ on $[0, 1]$ is not bounded. The next lemma says that its square is better, and that some power of each weakly singular kernel is bounded.
+The next lemma says that the square of an operator has a better kernel, and that some power has a bounded kernel.
 
 ::: lemma lem:fdet-composition (Composition) {lean="none: the library has no theory of integral operators with weakly singular kernels"}
 Let $h$ and $k$ be kernels with a weak singularity and with the exponents $\alpha$ and $\beta$. Then $HK$ has the kernel $l(x, y) = \int_X h(x, z) \, k(z, y) \, dz$. It is a kernel with a weak singularity, and it has the exponent
@@ -57,14 +57,14 @@ For $\alpha + \beta < d$ all parts are bounded, since $r \le R$. This is the bou
 *The operator.* Let $u \in L^2(X)$. The kernels $|h|, |k|$ give bounded operators on $L^2(X)$, so $\iint |h(x, z)| |k(z, y)| |u(y)| \, dy \, dz < \infty$ for almost all $x$. Fubini's theorem gives $HKu(x) = \int l(x, y) u(y) \, dy$ for these $x$.
 :::
 
-::: figure fig:fdet-weak {fig=n24-fdet-weak width=0.8}
-The kernel $|x - y|^{-1/2}$ on $[0, 1]$ (dashed) and the kernel $l(x, y)$ of the square of its operator (solid), for $x = 0.4$. Both are infinite at $y = x$. The first one grows like a power, and the second one like $2 \log \frac{1}{|x - y|}$.
-:::
-
 ::: example ex:fdet-half-power (Exponents that add up to $d$)
 On $[0, 1]$ let $k(x, y) = |x - y|^{-1/2}$. Here $\alpha + \beta = 1 = d$. For $x < y$ and $\delta = y - x$, the part of $l$ over $x < z < y$ is $\int_0^\delta \frac{ds}{\sqrt{s(\delta - s)}} = \pi$. The part over $z < x$ is $\int_0^x \frac{ds}{\sqrt{s(s + \delta)}} = 2 \operatorname{arsinh} \sqrt{x/\delta}$, and the part over $z > y$ is similar. So
 $$ l(x, y) = \pi + 2 \operatorname{arsinh} \sqrt{\frac{x}{y - x}} + 2 \operatorname{arsinh} \sqrt{\frac{1 - y}{y - x}} \qquad (x < y) . $$
 This is not bounded, but it grows only like a logarithm (@fig:fdet-weak). The kernel of $K^3$ is bounded.
+:::
+
+::: figure fig:fdet-weak {fig=n24-fdet-weak width=0.8}
+The kernel $|x - y|^{-1/2}$ on $[0, 1]$ (dashed) and the kernel $l(x, y)$ of the square of its operator (solid), for $x = 0.4$. Both are infinite at $y = x$. The first one grows like a power, and the second one like $2 \log \frac{1}{|x - y|}$.
 :::
 
 ::: lemma lem:fdet-regularity (Solutions in $L^2$ are continuous) {lean="none: the library has no theory of integral operators with weakly singular kernels"}
@@ -108,11 +108,11 @@ Let $g \in C(X)$. If $u - Ku = g$ has a solution in $L^2(X)$, then it is continu
 With $\lambda k$ in place of $k$ we get the theorem for $u - \lambda K u = g$. The transposed equation is then $v = \lambda K^{\mathsf T}v$ with the same $\lambda$, also if $\lambda$ is not real.
 
 ::: pitfall pit:fdet-transpose-adjoint (Transposed is not adjoint)
-In N7 the condition for a solution in a Hilbert space uses $T^*$ and $\langle h, y \rangle = 0$. The adjoint of $K$ has the kernel $\overline{k(y, x)}$, and the inner product also has a complex conjugate. The two cancel. If you mix the two forms, for example the kernel $\overline{k(y, x)}$ with the pairing $\int gv$, the result is wrong for complex kernels.
+In N7 the condition for a solution in a Hilbert space uses $T^*$ and $\langle h, y \rangle = 0$. The adjoint of $K$ has the kernel $\overline{k(y, x)}$, and the inner product also has a complex conjugate. The two cancel. For complex kernels it is wrong to mix the two forms, as in the kernel $\overline{k(y, x)}$ with the pairing $\int gv$.
 :::
 
 ::: example ex:fdet-alternative (One condition)
-On $[0, 1]$ let $k(x, y) = 2x$. The equation $v = K^{\mathsf T}v$ is $v(x) = \int_0^1 2y \, v(y) \, dy$, so $v$ is a constant, and each constant is a solution. By @thm:fdet-alternative the equation $u(x) - 2x \int_0^1 u(y) \, dy = g(x)$ is solvable exactly when $\int_0^1 g = 0$. This is also clear from an integration of both sides. The solutions of $u = Ku$ are the multiples of $x$, so for such $g$ the solutions are $g(x) + Cx$ with any constant $C$. The two spaces have the same dimension 1, but not the same functions.
+On $[0, 1]$ let $k(x, y) = 2x$. The equation $v = K^{\mathsf T}v$ is $v(x) = \int_0^1 2y \, v(y) \, dy$, so $v$ is a constant, and each constant is a solution. By @thm:fdet-alternative the equation $u(x) - 2x \int_0^1 u(y) \, dy = g(x)$ is solvable exactly when $\int_0^1 g = 0$. The solutions of $u = Ku$ are the multiples of $x$, so for such $g$ the solutions are $g(x) + Cx$ with any constant $C$. The two spaces have the same dimension 1, but not the same functions.
 :::
 
 ::: check chk:fdet-alternative

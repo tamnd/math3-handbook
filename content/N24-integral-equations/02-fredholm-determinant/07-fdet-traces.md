@@ -50,23 +50,23 @@ For the kernel of @ex:fdet-zero-corner there are no eigenvalues except 0. The tr
 
 ## Why the formula starts with $n = 3$
 
-For a kernel that is only continuous, the case $n = 1$ can fail in the worst way. There is a continuous function $e$ on the circle such that the operator with the kernel $e(x - y)$ has $\sum_j |\mu_j| = \infty$ (@exr:fdet-circle-kernel). Then the left side of @eq:fdet-trace-formula has no meaning for $n = 1$, while the right side is $2\pi \, e(0)$.
+For a kernel that is only continuous, the case $n = 1$ can fail. There is a continuous function $e$ on the circle such that the operator with the kernel $e(x - y)$ has $\sum_j |\mu_j| = \infty$ (@exr:fdet-circle-kernel). Then the left side of @eq:fdet-trace-formula has no meaning for $n = 1$, while the right side is $2\pi \, e(0)$.
 
-For $n = 2$ the sum $\sum_j |\mu_j|^2$ is at most $\iint |k|^2$ (@exr:fdet-square-sum), so both sides have a meaning. Our proof does not reach this case, because a polynomial $g$ of degree 2 can change the coefficient of $\lambda^2$. The formula is still true, as we see below.
+For $n = 2$ the sum $\sum_j |\mu_j|^2$ is at most $\iint |k|^2$ (@exr:fdet-square-sum), so both sides have a meaning. Our proof does not reach this case, because $g$ can change the coefficient of $\lambda^2$. The formula is still true, as we see below.
 
-For $n = 1$ the right condition is on the operator and not on the kernel. In a Hilbert space the condition is that the singular values have a finite sum.
+For $n = 1$ the right condition is on the operator and not on the kernel: the singular values have a finite sum.
 
 ::: theorem thm:fdet-lidskii (Lidskii's theorem, stated) {lean="none: the library has neither the trace class nor this theorem"}
 Let $T$ be a compact operator on a separable complex Hilbert space with $\sum_n s_n(T) < \infty$, and let $\mu_j$ be its nonzero eigenvalues, each repeated by its multiplicity. Then $\sum_j |\mu_j| \le \sum_n s_n(T)$, and for each orthonormal basis $(e_n)$
 $$ \sum_n \langle e_n, T e_n \rangle = \sum_j \mu_j . $$
 :::
 
-For a proof see [@simon2005, Chapter 3]. For a self-adjoint $T$ this is easy, since the eigenvectors give an orthonormal basis. In general the eigenvectors can be very few: the operator of @ex:fdet-zero-corner has none for $\mu \ne 0$. The theorem then says that the sum of the diagonal in each orthonormal basis is 0, if the singular values have a finite sum.
+For a proof see [@simon2005, Chapter 3]. For a self-adjoint $T$ this is easy, since the eigenvectors give an orthonormal basis. In general there can be too few eigenvectors, as in @ex:fdet-zero-corner.
 
-Lidskii's theorem also gives the case $n = 2$ of @eq:fdet-trace-formula for each continuous kernel. The operator $K^2$ is a product of two Hilbert-Schmidt operators, so its singular values have a finite sum, as Section 2.9 shows. Its nonzero eigenvalues are the $\mu_j^2$. We do not use this case.
+Lidskii's theorem also gives the case $n = 2$ of @eq:fdet-trace-formula for each continuous kernel. The operator $K^2$ is a product of two Hilbert-Schmidt operators, so its singular values have a finite sum (@sec:fdet-trace-class). Its nonzero eigenvalues are the $\mu_j^2$. We do not use this case.
 
 ::: pitfall pit:fdet-trace-class (Continuous is not enough)
-The integral $\int_a^b k(x, x) \, dx$ exists for each continuous kernel. This does not make it a sum over eigenvalues, and it does not make $\sum_n s_n$ finite. Check the smoothness first: a Hölder exponent greater than $\frac12$ in one variable is enough for @eq:fdet-trace-formula with $n = 1$.
+The integral $\int_a^b k(x, x) \, dx$ exists for each continuous kernel. This does not make it a sum over eigenvalues, and it does not make $\sum_n s_n$ finite. A Hölder exponent greater than $\frac12$ in one variable is enough for @eq:fdet-trace-formula with $n = 1$.
 :::
 
 ::: check chk:fdet-traces

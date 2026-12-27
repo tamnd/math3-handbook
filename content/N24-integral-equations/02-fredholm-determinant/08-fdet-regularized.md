@@ -2,7 +2,7 @@
 title: The regularized determinant
 ---
 
-The kernel $\log |x - y|$ has no values on the diagonal, so the integral $c_1 = \int k(x, x) \, dx$ has no meaning. But the operator is good: its kernel is in $L^2$. Only the trace makes trouble. Hilbert removed it from the determinant in 1904, and T. Carleman showed in 1921 that the rest exists for each kernel in $L^2$.
+The kernel $\log |x - y|$ has no values on the diagonal, so the integral $c_1 = \int k(x, x) \, dx$ has no meaning. But the kernel is in $L^2$, and only the trace makes trouble. Hilbert removed it from the determinant in 1904, and T. Carleman showed in 1921 that the rest exists for each kernel in $L^2$.
 
 For a matrix $A$ with the eigenvalues $\mu_1, \dots, \mu_n$ we have $\det(I - A) = \prod_j (1 - \mu_j)$ and $\operatorname{tr} A = \sum_j \mu_j$. So
 $$ \det(I - A) \, e^{\operatorname{tr} A} = \prod_{j=1}^n (1 - \mu_j) \, e^{\mu_j} . $$ {#eq:fdet-det2-matrix}
@@ -16,8 +16,10 @@ For each $z \in \mathbb{C}$ we have $|(1 - z) e^z| \le e^{|z|^2/2}$.
 Let $z = x + iy$. Then $|(1 - z)e^z|^2 = (1 - 2x + |z|^2) \, e^{2x}$, and $1 + t \le e^t$ with $t = |z|^2 - 2x$ gives $|(1 - z)e^z|^2 \le e^{|z|^2}$.
 :::
 
+Equality holds exactly for $|z|^2 = 2 \operatorname{Re} z$, which is a circle (@fig:fdet-circle).
+
 ::: figure fig:fdet-circle {fig=n24-fdet-circle width=0.86}
-The number $|(1 - z)e^z| \, e^{-|z|^2/2}$ on the circles $|z| = r$ for $r = 0.5$, $1$ and $2$, as a function of the angle $\theta$ of $z = re^{i\theta}$ (left picture). It is at most 1 for each $z$. It is 1 exactly where $|z|^2 = 2\operatorname{Re} z$, on the circle with center 1 and radius 1 (right picture), and it is 0 at $z = 1$.
+The number $|(1 - z)e^z| \, e^{-|z|^2/2}$ on the circles $|z| = r$ for $r = 0.5$, $1$ and $2$, as a function of the angle $\theta$ of $z = re^{i\theta}$ (left picture). It is 1 exactly on the circle with center 1 and radius 1 (right picture), and it is 0 at $z = 1$.
 :::
 
 ## Operators of finite rank
@@ -61,7 +63,7 @@ $$ \det\nolimits_2(I - C_n) = \det\nolimits_2(I - A_n) \, \det\nolimits_2(I - B_
 Let $A_n \to A$ and $B_n \to B$. Then $C_n \to 0$, so the left side goes to $\det_2(I) = 1$. For an orthonormal basis $(v_i)$ of a space $V$ that contains the ranges, $|\operatorname{tr} A_nB_n| = |\sum_i \langle A_n^* v_i, B_n v_i \rangle| \le \lVert A_n \rVert \lVert B_n \rVert$, and this is bounded. So $|\det_2(I - A_n) \det_2(I - B_n)|$ stays above a positive number, and the limit $\det_2(I - A) \det_2(I - B)$ is not 0.
 :::
 
-The limit is the [[regularized-determinant]] of $I - A$. The formula $\det_2(I - A) = \prod_j (1 - \mu_j) e^{\mu_j}$ remains true for all Hilbert-Schmidt operators, with the nonzero eigenvalues repeated by their multiplicity [@simon2005, Chapter 9]. We state this and do not use it.
+The limit is the **regularized determinant** of $I - A$. The formula $\det_2(I - A) = \prod_j (1 - \mu_j) e^{\mu_j}$ remains true for all Hilbert-Schmidt operators, with the nonzero eigenvalues repeated by their multiplicity [@simon2005, Chapter 9]. We do not use it.
 
 ## The connection with Fredholm's determinant
 

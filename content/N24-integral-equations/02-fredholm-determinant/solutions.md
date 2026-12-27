@@ -156,7 +156,7 @@ From $D(\lambda) = 1 - \frac\lambda6 + \frac{\lambda^2}{120} - \cdots = \prod_j 
 ::: solution exr:fdet-gauss-kernel
 1. The values for 2, 4, 6 and 8 nodes are $.121646$, $.117047689$, $.117043444278$ and $.117043442863$. With more nodes the last one does not change in 12 digits. The errors are about $5 \cdot 10^{-3}$, $4 \cdot 10^{-6}$, $1 \cdot 10^{-9}$ and $2 \cdot 10^{-13}$.
 2. The function `Zero` with 8 or 16 nodes gives $1.15628100$ and $7.92276100$.
-3. The sums give $.115977$ for $n = 8$ and $.116778$ for $n = 16$. The errors are $1.1 \cdot 10^{-3}$ and $2.7 \cdot 10^{-4}$. If $n$ doubles, the error is only divided by 4. The rule of Gauss with $n$ nodes is exact for polynomials of degree less than $2n$, and the kernel is very close to such polynomials.
+3. The sums give $.115977$ for $n = 8$ and $.116778$ for $n = 16$. The errors are $1.1 \cdot 10^{-3}$ and $2.7 \cdot 10^{-4}$. If $n$ doubles, the error is only divided by 4. The rule of Gauss with $n$ nodes is exact for polynomials of degree less than $2n$, and the kernel is close to such polynomials already for small $n$.
 :::
 
 ::: solution exr:fdet-lean

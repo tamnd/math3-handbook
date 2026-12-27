@@ -2,7 +2,7 @@
 title: "Link: from kernels to operators"
 ---
 
-This section shows how the determinants of this chapter continue in the theory of operators of N7 and N12. Nothing later depends on it.
+This section connects the determinants with the operators of N7 and N12. Nothing later depends on it.
 
 ## The classes of operators {#sec:fdet-link-schatten link=N12}
 
@@ -11,5 +11,3 @@ N7 has the singular values $s_n(T)$ of a compact operator (@def:cst-singular-val
 A continuous kernel gives an operator in $\mathcal{S}_2$, and in general no smaller class. So Fredholm's determinant also exists for operators that are not in $\mathcal{S}_1$. The kernel gives the diagonal that the operator does not have.
 
 The theorem of Lidskii (@thm:fdet-lidskii) says that for $T \in \mathcal{S}_1$ the trace from the diagonal is the sum of the eigenvalues. N12 states it as @thm:trid-lidskii and proves it for normal operators, where the spectral theorem is available. The usual proof for all $T \in \mathcal{S}_1$ uses the determinant: $\det(I + zT)$ is an entire function of $z$, its zeros are the numbers $-\frac{1}{\mu_j}$, and its growth is so slow that Hadamard's product has no exponential factor. This is the method of @thm:fdet-trace-formula, with an operator in place of a kernel.
-
-Where N12 leads to operators that are not compact, a determinant can still help. If two operators differ by a trace class operator, then $(A - z)(A_0 - z)^{-1}$ is the identity plus a trace class operator, and its determinant as a function of $z$ sees the change of the spectrum.

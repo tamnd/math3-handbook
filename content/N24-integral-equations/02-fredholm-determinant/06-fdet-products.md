@@ -61,7 +61,7 @@ On $[0, 1]$ let $\varphi_1(x) = 1$ and $\varphi_2(x) = \sqrt2 \cos \pi x$. They 
 $$ k_\varepsilon(x, y) = \varphi_1(x) \varphi_1(y) + \varphi_2(x) \varphi_2(y) + \varphi_1(x) \varphi_2(y) + \varepsilon \, \varphi_2(x) \varphi_1(y) . $$
 In the basis $\varphi_1, \varphi_2$ the operator has the matrix $\begin{bmatrix} 1 & 1 \\ \varepsilon & 1 \end{bmatrix}$, so $D(\lambda) = (1 - \lambda)^2 - \varepsilon \lambda^2$.
 
-For $\varepsilon = 0$ there is a double zero at $\lambda = 1$. The equation $u = Ku$ has only the solutions $u = c\varphi_1$. But $(I - K)^2 \varphi_2 = 0$, so $N$ is spanned by $\varphi_1$ and $\varphi_2$, and its dimension is 2. For $\varepsilon > 0$ the double zero splits into the two zeros $\frac{1}{1 \pm \sqrt\varepsilon}$. A change of size $\varepsilon = 0.01$ in the kernel moves the zeros by about $0.1$. For $\varepsilon < 0$ the two zeros are not real.
+For $\varepsilon = 0$ there is a double zero at $\lambda = 1$. The equation $u = Ku$ has only the solutions $u = c\varphi_1$. But $(I - K)^2 \varphi_2 = 0$, so $N$ is spanned by $\varphi_1$ and $\varphi_2$, and its dimension is 2. For $\varepsilon > 0$ the double zero splits into the two zeros $\frac{1}{1 \pm \sqrt\varepsilon}$. A change of size $\varepsilon = 0.01$ in the kernel moves the zeros by about $0.1$. For $\varepsilon < 0$ the two zeros are not real (@fig:fdet-multiplicity).
 :::
 
 ::: figure fig:fdet-multiplicity {fig=n24-fdet-multiplicity width=0.78}
