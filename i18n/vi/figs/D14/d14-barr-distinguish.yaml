@@ -1,0 +1,5 @@
+# The labels of figs/D14/d14-barr-distinguish.py in Vietnamese.
+'random': 'ngẫu nhiên'
+'family': 'họ hàm'
+alt:
+  d14-barr-distinguish: "Hai lưới có tám hàng và tám cột; các ô tô đặc là các giá trị 1. Bên trái, với tiêu đề ngẫu nhiên: tám bảng chân trị ngẫu nhiên, và 3 hàng có một dấu ở bên phải, tại đó phép thử chấp nhận. Bên phải, với tiêu đề họ hàm: tám bảng chân trị của họ, và không hàng nào có dấu."

@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/C8-classical-mechanics/00-front/01-c8-how-to-use.md
-source_hash: "059c4fc7"
+source_hash: "0a586d98"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Mỗi chương có cùng các phần.
 
 Một vài định lý được phát biểu mà không có chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Định lý Darboux trong Chương 8 và định lý KAM trong Chương 11 nằm trong số đó. Chương 8 chứng minh trường hợp tuyến tính và trường hợp phẳng của định lý Darboux. Cuốn sách đánh dấu mỗi định lý như vậy, nói chứng minh của nó ở đâu, và kiểm tra nó trên một hệ xuyên suốt.
 
-Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh, và F1, Chương 12 dạy cách đọc nó. Thư viện Mathlib của Lean có nhóm symplectic của các ma trận, dòng của phương trình vi phân, đường cong tích phân và móc Lie trên đa tạp, nhóm Lie và tính hồi quy Poincaré cho các ánh xạ giữ nguyên một độ đo. Nó không có cơ học Lagrange hay cơ học Hamilton, không có móc Poisson của các hàm trên một đa tạp symplectic, không có định lý Noether và không có định lý Liouville-Arnold. Vì vậy các bài tập Lean của cuốn sách này làm việc với ma trận, đạo hàm và tích phân.
+Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh, và F1 dạy cách đọc nó, bắt đầu từ Mục 1.6. Một khung mang tên “Trong Lean” cho biết tên trong Lean của phát biểu ở phía trên nó và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua khung này. Thư viện Mathlib của Lean có nhóm symplectic của các ma trận, dòng của phương trình vi phân, đường cong tích phân và móc Lie trên đa tạp, nhóm Lie và tính hồi quy Poincaré cho các ánh xạ giữ nguyên một độ đo. Nó không có cơ học Lagrange hay cơ học Hamilton, không có móc Poisson của các hàm trên một đa tạp symplectic, không có định lý Noether và không có định lý Liouville-Arnold. Vì vậy các bài tập Lean của cuốn sách này làm việc với ma trận, đạo hàm và tích phân.
 
 ## Cách đọc
 

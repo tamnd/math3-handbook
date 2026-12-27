@@ -1,0 +1,10 @@
+# The labels of figs/D14/d14-barr-table.py in Vietnamese.
+'every oracle': 'mọi lời sấm'
+'algebrizes': 'đại số hóa'
+'natural proof': 'tự nhiên'
+'yes': 'có'
+'no': 'không'
+'see text': 'xem bài'
+'cannot': 'không thể'
+alt:
+  d14-barr-table: "Một bảng có năm hàng và ba cột mọi lời sấm, đại số hóa, tự nhiên. P khác EXP: có, có, gạch ngang. Hàm chẵn lẻ không thuộc AC 0: không, gạch ngang, có. PSPACE nằm trong IP: không, có, gạch ngang. NEXP không nằm trong ACC 0: không, không, xem bài. P khác NP: không, không, không thể. Các ô có chữ có được tô màu."

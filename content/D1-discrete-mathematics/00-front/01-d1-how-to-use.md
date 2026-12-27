@@ -61,7 +61,7 @@ Each chapter has the same parts.
 3. Prerequisites: the chapters of this book and of F1 that the chapter uses.
 4. The sections. Each section starts with a small case that you can count or draw by hand, and then gives definitions, theorems with full proofs, and more examples. A box with the name "Pitfall" names an error that is easy to make.
 5. Algorithms. Many sections give an algorithm, with a program in the language Go. The programs are in the folder `examples/D1` of the source of the book, with tests that check them. They list permutations and subsets, compute binomial coefficients, Stirling numbers and the number of partitions, and test a list of degrees. They also run the searches of Chapter 10, build minimum spanning trees and Prüfer codes, find matchings and stable matchings, and color graphs. Others simulate birthdays and coupons, sort lists, and run Dijkstra's algorithm.
-6. Boxes with the name "In Lean". Most theorems of the book are also proved in Lean, a computer program that checks every step of a proof. The box gives the name of the theorem in Lean and its statement as Lean reads it. You can skip these boxes. F1, Chapter 12 teaches how to read them.
+6. Boxes with the name "In Lean". Most theorems of the book are also proved in Lean, a computer program that checks every step of a proof. The box gives the name of the theorem in Lean and its statement as Lean reads it. You can skip these boxes. F1 teaches how to read them, from Section 1.6 on.
 7. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 8. Notes: the history of the ideas, where they go in later mathematics, and other books.
 9. A summary.

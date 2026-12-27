@@ -3,8 +3,9 @@
 drawn 10^4 times larger, from the Radau IIA method of order 5 run between 241 times spaced evenly in log t. (b) The
 accepted step sizes on [0, 40] at rtol = 10^-6: the 23 steps of Radau IIA and those of the Dormand-Prince pair. The
 program checks that y1 + y2 + y3 stays 1, that the Radau value at t = 40 agrees with the reference to 10^-7, that
-Radau takes at most 30 steps, that Dormand-Prince takes more than 30000, and that its last 1000 steps average
-between 5 10^-4 and 2 10^-3 (the stability limit of about 3.3 / 3500 is near 10^-3)."""
+Radau takes at most 30 steps, that Dormand-Prince takes between 35000 and 37000 (the alt says about 36000: the
+exact count moves with the numpy of the computer, 36134 or 36141 against the 36140 of the text), and that its
+last 1000 steps average between 5 10^-4 and 2 10^-3 (the stability limit of about 3.3 / 3500 is near 10^-3)."""
 
 import math
 
@@ -31,17 +32,17 @@ TR, YR, HR, _, _ = radau(robertson, robertson_jac, 0, 40, [1.0, 0.0, 0.0], 1e-6,
 assert np.abs(YR[-1] - ROBERTSON_40).max() < 1e-7 and len(HR) <= 30, len(HR)
 TD, YD, EVD, REJD = dopri(robertson, 0, 40, [1.0, 0.0, 0.0], 1e-6, 1e-6)
 HD = np.diff(TD)
-assert len(HD) > 30000 and 5e-4 < HD[-1000:].mean() < 2e-3, (len(HD), HD[-1000:].mean())
+assert 35000 < len(HD) < 37000 and 5e-4 < HD[-1000:].mean() < 2e-3, (len(HD), HD[-1000:].mean())
 IDX = np.unique(np.geomspace(1, len(HD) - 1, 500).astype(int))
-NR, ND = len(HR), len(HD)
+NR = len(HR)
 
 ALT = ("Two panels. Panel (a) shows the three concentrations against t from 10^-5 to 10^5 on a scale of powers of "
        "ten. y1 starts at 1, stays near 1 until t = 1 and falls to 0.02 at t = 10^5. y3 does the opposite and "
        "rises to 0.98. y2, drawn 10^4 times larger, rises to 0.36 by t = 10^-2, stays there "
        "until t = 0.1 and then falls slowly. "
        f"Panel (b) shows the step size against t on [10^-6, 40], both on powers of ten. The {NR} Radau dots climb "
-       f"from 10^-6 to about 15. The Dormand-Prince line, {ND} steps, climbs with them to about 10^-3 near t = 10^-2 "
-       "and then stays between 10^-3 and 2 x 10^-3 to the end, with small jags.")
+       "from 10^-6 to about 15. The Dormand-Prince line, about 36000 steps, climbs with them to about 10^-3 near "
+       "t = 10^-2 and then stays between 10^-3 and 2 x 10^-3 to the end, with small jags.")
 
 
 @figure("c1-stf-robertson", size=(WIDE, 2.4), panels=2, aspect="auto", alt=ALT)

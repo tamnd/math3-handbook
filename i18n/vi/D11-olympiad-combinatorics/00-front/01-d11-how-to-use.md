@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/D11-olympiad-combinatorics/00-front/01-d11-how-to-use.md
-source_hash: "1e470d4b"
+source_hash: "06e59f65"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của F1 và D1 mà chương dùng đến.
 4. Các mục. Mỗi mục bắt đầu bằng một bài toán có lời giải. Sau đó nó gọi tên phương pháp, phát biểu phương pháp thành một định lý khi có thể, và đưa ra thêm các bài toán theo độ khó tăng dần. Lời giải của một bài toán mẫu trước hết cho thấy quá trình tìm kiếm: ta đã thử gì, vì sao nó thất bại, và ý tưởng đến từ đâu. Sau đó nó đưa ra chứng minh, đầy đủ và được viết như bạn sẽ viết trong một kỳ thi.
 5. Thuật toán. Một số mục đưa ra một chương trình viết bằng ngôn ngữ Go, để tính các trường hợp nhỏ, kiểm tra một dự đoán, hay chơi một trò chơi. Các chương trình nằm trong thư mục `examples/D11` của mã nguồn cuốn sách, cùng các phép thử kiểm tra chúng.
-6. Các khung có tên “Trong Lean”. Một số định lý của cuốn sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh. Bạn có thể bỏ qua các khung này. F1, Chương 12 dạy cách đọc chúng.
+6. Các khung có tên “Trong Lean”. Một số định lý của cuốn sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh. Bạn có thể bỏ qua các khung này. F1 dạy cách đọc chúng, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng và của các bài toán, và nơi các phương pháp đi tới trong toán học về sau.
 9. Một bản tóm tắt.

@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/T8-diophantine-approximation/00-front/01-t8-how-to-use.md
-source_hash: "8d927792"
+source_hash: "945c9d16"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng.
 4. Các mục. Chúng có các định nghĩa, các định lý với chứng minh đầy đủ, và các ví dụ có lời giải với các con số. Một chứng minh dài bắt đầu bằng kế hoạch của nó bằng lời. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Mỗi chương đưa ra các thuật toán với chương trình bằng ngôn ngữ Go. Ví dụ là phép rút gọn một cơ sở của dàn, cây các nghiệm của phương trình Markov, và lời giải trọn vẹn của một phương trình bậc ba. Các chương trình nằm trong thư mục `examples/T8` của mã nguồn cuốn sách, với các phép kiểm thử kiểm tra các con số của chúng.
-6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có định lý Dirichlet cho một số, các phân số hội tụ, các số Liouville, bổ đề Siegel cho các số nguyên và độ cao của các số đại số. Ta không tìm thấy trong đó chứng minh nào rằng $e$ hay $\pi$ siêu việt, và không tìm thấy định lý nào của Thue, Roth, Baker hay Schmidt. Vì vậy phần lớn các định lý của cuốn sách này vẫn chờ một chứng minh trong Mathlib. Mỗi chương có một bài tập bằng Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có định lý Dirichlet cho một số, các phân số hội tụ, các số Liouville, bổ đề Siegel cho các số nguyên và độ cao của các số đại số. Ta không tìm thấy trong đó chứng minh nào rằng $e$ hay $\pi$ siêu việt, và không tìm thấy định lý nào của Thue, Roth, Baker hay Schmidt. Vì vậy phần lớn các định lý của cuốn sách này vẫn chờ một chứng minh trong Mathlib. Mỗi chương có một bài tập bằng Lean. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, với đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, chúng đi đến đâu trong toán học sau này, và các sách khác.
 9. Một bản tóm tắt.
