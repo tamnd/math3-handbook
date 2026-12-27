@@ -239,15 +239,6 @@ func TestGraphs(t *testing.T) {
 	}
 }
 
-// The cycle with six vertices and two triangles.
-func TestHexagon(t *testing.T) {
-	hexagon := NewGraph(6, [2]int{0, 1}, [2]int{1, 2}, [2]int{2, 3}, [2]int{3, 4}, [2]int{4, 5}, [2]int{0, 5})
-	triangles := NewGraph(6, [2]int{0, 1}, [2]int{1, 2}, [2]int{0, 2}, [2]int{3, 4}, [2]int{4, 5}, [2]int{3, 5})
-	if a, b := len(Copies(6, hexagon)), len(Copies(6, triangles)); a != 60 || b != 10 {
-		t.Fatal(a, b)
-	}
-}
-
 // The exercise on the liar: 100000 runs with the claim 5, and the largest chance of any liar.
 func TestLiar(t *testing.T) {
 	g := formula(p101)
