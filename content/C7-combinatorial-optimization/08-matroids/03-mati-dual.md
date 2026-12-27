@@ -92,7 +92,7 @@ Duality exchanges the two operations: $(M \setminus S)^* = M^* / S$. The proof i
 
 ::: check chk:mati-dual
 1. What is the dual of the uniform matroid $U_{k,n}$?
-2. Compute $r^*(\{a, b\})$ for the matroid of the opening graph. What does the answer say about the edges at the vertex 4 and at the vertex 1?
+2. Compute $r^*(\{b, h\})$ for the matroid of the opening graph. What does the answer say about the vertex 4?
 3. Find the bases of $M / a$ for the matroid $M$ of a triangle with the edges $a, b, c$.
 4. Show that $r(E) + r^*(E) = \lvert E \rvert$. Which formula do you get for a connected plane graph?
 :::

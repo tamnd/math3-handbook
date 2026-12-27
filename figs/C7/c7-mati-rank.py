@@ -80,7 +80,7 @@ def kinds(a, b, c, d):
     for x0, x1, name in ((-0.3, 1.6, "2"), (2.1, 3.7, "1")):
         c.rounded_rect(x0, -0.35, x1, 2.2, 0.3, color="ink", width=0.8)
         c.label(((x0 + x1) / 2, 2.2), name, pos="above", size="footnotesize")
-    for e, p in {1: (0.25, 1.6), 2: (1.05, 0.95), 3: (0.25, 0.25), 4: (2.6, 1.5), 5: (2.9, 0.4)}.items():
+    for e, p in {1: (0.25, 1.6), 2: (0.85, 0.95), 3: (0.25, 0.25), 4: (2.6, 1.5), 5: (2.9, 0.4)}.items():
         on = e < 4
         c.point(p, str(e), pos="right", color="accent" if on else "ink", hollow=not on, r=2.6, size="footnotesize")
     d.view(-0.6, 3.2, -0.6, 3.0)
