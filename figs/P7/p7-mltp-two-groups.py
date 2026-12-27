@@ -1,5 +1,5 @@
 """P7, Chapter 9, fig:mltp-two-groups. The two-groups model with 95 percent N(0, 1) and 5 percent N(3, 1). (a) The weighted
-densities 0.95 f_0 and 0.05 f_1, with the areas to the right of z = 2.683. (b) The tail rate and the local rate at z.
+densities 0.95 f_0 and 0.05 f_1, with the areas to the right of z = 2.6826. (b) The tail rate and the local rate at z.
 """
 
 import math
@@ -40,11 +40,11 @@ for _ in range(80):
     mid = (lo + hi) / 2
     lo, hi = (mid, hi) if tail_rate(mid) > 0.1 else (lo, mid)
 Z = lo
-assert abs(Z - 2.683) < 5e-4 and abs(local_rate(Z) - 0.354) < 5e-4
+assert abs(Z - 2.6826) < 5e-5 and abs(local_rate(Z) - 0.354) < 5e-4
 
-ALT = ("(a) A steeply falling curve and a low hill with its top 0.020 at z = 3. They cross near z = 2.5. To the right of 2.683 the area "
+ALT = ("(a) A steeply falling curve and a low hill with its top 0.020 at z = 3. They cross near z = 2.5. To the right of 2.6826 the area "
        "under the hill is tinted light and the much smaller area under the falling curve is tinted dark. (b) Two falling curves. "
-       "At z = 2.683 the lower one has the height 0.1 and the upper one 0.354.")
+       "At z = 2.6826 the lower one has the height 0.1 and the upper one 0.354.")
 
 
 @figure("p7-mltp-two-groups", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)

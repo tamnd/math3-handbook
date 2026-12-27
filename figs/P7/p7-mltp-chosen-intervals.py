@@ -29,10 +29,12 @@ R = len(CHOSEN)
 W = cut(0.05 * R / M / 2)
 MISS = [i for i in range(M) if abs(X[i] - THETA[i]) > Z]
 AFTER = [i for i in CHOSEN if abs(X[i] - THETA[i]) > W]
-assert R == 7 and MISS == [3, 8] and MISS == [i for i in MISS if i in CHOSEN] and AFTER == [] and abs(W - 2.376) < 5e-4
+assert R == 7 and MISS == [3, 8] and MISS == [i for i in MISS if i in CHOSEN] and AFTER == []
+assert [i for i in CHOSEN if abs(X[i]) < W] == [3, 15] and abs(W - 2.376) < 5e-4
 
 ALT = ("(a) Twenty vertical intervals with a dot at each true value. Seven intervals are thick and do not meet the line at 0. The thick ones at "
-       "the places 4 and 9 miss their dots. (b) The same seven intervals, now longer. Each of them covers its dot.")
+       "the places 4 and 9 miss their dots. (b) The same seven intervals, now longer. Each of them covers its dot. Those at 4 and 16 now "
+       "meet the line at 0.")
 
 
 @figure("p7-mltp-chosen-intervals", size=(FULL, 2.7), panels=2, share=False, aspect="auto", alt=ALT)

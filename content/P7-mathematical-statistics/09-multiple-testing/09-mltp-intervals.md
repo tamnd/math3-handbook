@@ -15,7 +15,7 @@ Let $X \sim N(\theta, 1)$, and report the interval $X \pm 1.96$ only if $\lvert 
 For $\theta = 0$ we report the interval exactly when it is wrong. We cannot promise a level for each interval, given its choice, but we can control the mean share of the wrong ones.
 
 ::: definition def:mltp-fcr (False coverage rate)
-Let a rule choose $R$ of $m$ parameters and give an interval for each chosen one. Let $V$ be the number of the chosen parameters that lie outside their intervals. The **false coverage rate** is $E \big[ \frac{V}{\max(R, 1)} \big]$.
+Let a rule choose $R$ of $m$ parameters and give an interval for each chosen one. Let $W$ be the number of the chosen parameters that lie outside their intervals. The **false coverage rate** is $E \big[ \frac{W}{\max(R, 1)} \big]$.
 :::
 
 ## Wider intervals for the chosen parameters
@@ -32,12 +32,12 @@ $$ \frac1R \, \mathbf{1} \Big\{ i \text{ chosen}, \ \theta_i \notin C_i \big( T_
 The estimator $T_i$ is independent of the others and so of $R_i$. Given the others, the mean of the right side is at most $\frac{1}{R_i} \cdot \frac{q R_i}{m} = \frac{q}{m}$. The sum over the $m$ parameters is at most $q$.
 :::
 
-The theorem is from [@benjaminiyekutieli2005]. A fixed cut, like $\lvert T_i \rvert > 1.96$, is a simple rule: if $i$ is chosen, $R$ is $1$ plus the number of the others above the cut. @alg:mltp-bh with p-values $p_i$ that depend on $T_i$ only is simple too, by @eq:mltp-leave-one. The rule "choose all estimates above the mean of all estimates" is not simple, because $T_i$ moves the mean.
+The theorem is from [@benjaminiyekutieli2005]. A fixed cut, like $\lvert T_i \rvert > 1.96$, is a simple rule (@fig:mltp-chosen-intervals): if $i$ is chosen, $R$ is $1$ plus the number of the others above the cut. @alg:mltp-bh with p-values $p_i$ that depend on $T_i$ only is simple too, by @eq:mltp-leave-one. The rule "choose all estimates above the mean of all estimates" is not simple for $m \ge 3$, because $T_i$ moves the mean.
 
-Let $p_i$ be the p-value of $\theta_i = 0$, and let $C_i(T_i; a)$ be the set of the values that the test with the level $a$ does not reject (@thm:hyt-duality). If @alg:mltp-bh chooses $i$, then $p_i \le \frac{q R}{m}$, and the interval of @thm:mltp-fcr does not contain $0$. So the intervals agree with the tests (@fig:mltp-chosen-intervals).
+Let $p_i$ be the p-value of $\theta_i = 0$, and let $C_i(T_i; a)$ be the set of the values that the test with the level $a$ does not reject (@thm:hyt-duality). If @alg:mltp-bh chooses $i$, then $p_i \le \frac{q R}{m}$, and the interval of @thm:mltp-fcr does not contain $0$. So the intervals agree with the tests.
 
-::: figure fig:mltp-chosen-intervals {fig=p7-mltp-chosen-intervals width=0.9}
-Twenty estimates with the standard error $1$. @alg:mltp-bh with $q = 0.05$ chooses seven, with black intervals of the level $0.9825$; the others are gray. Dots are the true values, filled for the chosen parameters. All seven black intervals contain them. With the level $0.95$ those at $4$ and $9$ would not.
+::: figure fig:mltp-chosen-intervals {fig=p7-mltp-chosen-intervals width=0.9 panels=2}
+Twenty estimates with the standard error $1$. The fixed cut $\lvert T_i \rvert > 1.96$ chooses seven of them (thick colored intervals). Dots are the true values, filled for the chosen parameters. Panel (a) shows all intervals of the level $0.95$; those chosen at $4$ and $9$ miss their dots. Panel (b) shows the chosen intervals with the level $0.9825$. All seven contain their dots, but those at $4$ and $16$ contain $0$, which cannot happen with @alg:mltp-bh.
 :::
 
 ::: example ex:mltp-chosen (Seven and eight chosen parameters)

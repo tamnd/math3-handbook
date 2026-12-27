@@ -37,7 +37,7 @@ $$ \begin{aligned} E \, \frac{1}{1 + B} &= \sum_{b = 0}^{n} \frac{1}{b + 1} \bin
 So the part of $H_i$ is at most $q \, (1 - \lambda) \cdot \frac{1 - \lambda^{m_0}}{m_0 (1 - \lambda)}$, and there are $m_0$ of them.
 :::
 
-Storey, Taylor and Siegmund proved the control for a version that rejects only p-values up to $\lambda$ [@storey2004], and others without this cut; the history is in [@blanchardroquain2009].
+Storey, Taylor and Siegmund proved the control for a version that rejects only p-values up to $\lambda$ [@storey2004]. Benjamini, Krieger and Yekutieli proved it in 2006 without this cut; the history is in [@blanchardroquain2009].
 
 ::: pitfall pit:mltp-storey (Independence matters more here)
 With one common factor many true p-values can be small together. Then $\hat\pi$ is too small, and the level rises exactly when it should not. In the simulation of Section 9.10 with the correlation $0.5$ and $q = 0.05$ the rate of Storey's procedure is $0.121$. So it has no theorem like @thm:mltp-prds.

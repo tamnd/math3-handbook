@@ -58,7 +58,7 @@ The detection boundary @eq:mltp-boundary (solid line). In the tinted region belo
 
 **Higher criticism** succeeds in the whole region above the boundary and does not need $r$ or $\beta$ [@donohojin2004]. It compares the number of small p-values with its mean, at all cuts together:
 $$ \mathrm{HC}^* = \max_{i \, : \, 0 < p_{(i)} \le 1/2} \ \frac{\sqrt m \, \big( \frac{i}{m} - p_{(i)} \big)}{\sqrt{p_{(i)} (1 - p_{(i)})}} . $$ {#eq:mltp-criticism}
-Large values speak against $H_0$. For the fifteen p-values $\mathrm{HC}^* = 25.8$. In @exr:mltp-criticism a test with this statistic reaches the boundary. But to know that there are effects is less than to name them.
+Large values speak against $H_0$. For the fifteen p-values $\mathrm{HC}^* = 25.8$. This is the term of the smallest p-value. The test of @exr:mltp-criticism rejects above $\ln m$, here $2.7$, and reaches the boundary; it needs independent p-values. But to know that there are effects is less than to name them.
 
 ::: check chk:mltp-sparse
 1. Compute $a$ for $m = 10^6$ and $r = 1$. How many of $10^6$ standard normal variables exceed it on average?

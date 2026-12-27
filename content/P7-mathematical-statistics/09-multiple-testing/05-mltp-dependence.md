@@ -70,9 +70,9 @@ So @alg:mltp-bh with the level $q$ itself has the rate at most $\frac{q \, m_0 s
 
 ## Tests on two sides
 
-Let $X \sim N(\mu, \Sigma)$ as before, but let $H_i$ say that $\mu_i = 0$, with $p_i = 2 \Phi(-\lvert X_i \rvert)$. Then @def:mltp-prds fails in general, even for positive correlations. For about twenty years it was a common conjecture that $q$ is still a bound for all $\Sigma$. In 2026 Edgar Dobriban showed that this is false [@dobriban2026]. In his example $q = 0.01$, and the statistics have one common normal factor. For all large $m$ the false discovery rate is above $0.0104$. The program of @exr:mltp-factor computes its limit.
+Let $X \sim N(\mu, \Sigma)$ as before, but let $H_i$ say that $\mu_i = 0$, with $p_i = 2 \Phi(-\lvert X_i \rvert)$. Then @def:mltp-prds fails in general, even for positive correlations. For about twenty years it was a common conjecture that $q$ is still a bound for all $\Sigma$. In 2026 Edgar Dobriban showed that this is false [@dobriban2026]. In his example $q = 0.01$, and the statistics have one common normal factor. There are $m = 100 N$ tests with $96 N$ true hypotheses, and for all large $N$ the false discovery rate is above $0.0104$. The program of @exr:mltp-factor computes its limit.
 
-Two preprints of the same year measure the excess for small $q$. Lihua Lei constructs examples with one common factor [@lei2026]. Their rate is
+Two preprints of the same year measure the excess for small $q$. Lihua Lei constructs examples with one common factor [@lei2026]. Their rates come as close as we like to
 $$ \frac{q \sqrt{\ln (1 / q)}}{2 \sqrt{\pi}} + 0.649 \, q + o(q) \qquad (q \to 0) , $$ {#eq:mltp-lei}
 and the leading term is the largest possible one for a single common factor. Zijian Wei proves an upper bound of the order $q \ln \frac1q$ if the statistics of the true hypotheses are jointly normal [@wei2026]. This order is the right one if the other statistics have an arbitrary joint law. If all statistics are jointly normal, with a fixed number of common factors and independent rest terms, the worst rate has the leading term of @eq:mltp-lei.
 

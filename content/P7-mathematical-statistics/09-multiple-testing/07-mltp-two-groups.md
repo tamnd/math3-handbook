@@ -11,11 +11,11 @@ $$ \ell(t) = P(\theta_i = 0 \mid T_i = t) = \frac{\pi_0 f_0(t)}{f(t)} . $$
 We set $\ell(t) = 1$ where $f(t) = 0$. The *tail rate* $Q(z) = P(\theta_i = 0 \mid T_i \ge z)$ is the mean of $\ell(T_i)$, given $T_i \ge z$.
 
 ::: example ex:mltp-two-groups (Rate at the edge)
-Let $\pi_0 = 0.95$, and let $f_0$ and $f_1$ be the densities of $N(0, 1)$ and $N(3, 1)$. The tail rate is $0.1$ at $z = 2.683$, and such a test finds an effect with the chance $0.625$. But a result with $T_i = 2.683$ is false with the chance $\ell(2.683) = 0.354$ (@fig:mltp-two-groups). If we want $\ell(T_i) \le 0.2$ for each result, the cut is $2.944$, and the tail rate there is $0.056$.
+Let $\pi_0 = 0.95$, and let $f_0$ and $f_1$ be the densities of $N(0, 1)$ and $N(3, 1)$. The tail rate is $0.1$ at $z = 2.6826$, and such a test finds an effect with the chance $0.625$. But a result with $T_i = 2.6826$ is false with the chance $\ell(2.6826) = 0.354$ (@fig:mltp-two-groups). If we want $\ell(T_i) \le 0.2$ for each result, the cut is $2.944$, and the tail rate there is $0.056$.
 :::
 
 ::: figure fig:mltp-two-groups {fig=p7-mltp-two-groups width=1.0 panels=2}
-The model of @ex:mltp-two-groups. Panel (a) shows $0.95 f_0$ and $0.05 f_1$; the tinted areas to the right of $2.683$ are in the ratio $1$ to $9$. Panel (b) shows the tail rate $Q(z)$ (black) and the local rate $\ell(z)$ (colored), $0.1$ and $0.354$ at the marked cut.
+The model of @ex:mltp-two-groups. Panel (a) shows $0.95 f_0$ and $0.05 f_1$; the tinted areas to the right of $2.6826$ are in the ratio $1$ to $9$. Panel (b) shows the tail rate $Q(z)$ (black) and the local rate $\ell(z)$ (colored).
 :::
 
 ## The rule that finds the most effects

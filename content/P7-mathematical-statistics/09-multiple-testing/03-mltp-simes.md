@@ -6,7 +6,7 @@ If all p-values of a family are fairly small, this is evidence against the famil
 
 ## The test of Simes
 
-Sort the p-values: $p_{(1)} \le \cdots \le p_{(m)}$. The test of Simes rejects the hypothesis that all $H_i$ are true if $p_{(k)} \le \frac{k \alpha}{m}$ for at least one $k$. The case $k = 1$ is the test of Bonferroni, so Simes rejects more often (@fig:mltp-simes). By the **Simes inequality** its level is still $\alpha$ for independent p-values.
+Sort the p-values: $p_{(1)} \le \cdots \le p_{(m)}$. The test of Simes rejects the hypothesis that all $H_i$ are true if $p_{(k)} \le \frac{k \alpha}{m}$ for at least one $k$. The case $k = 1$ is the test of Bonferroni, so Simes rejects whenever Bonferroni does, and sometimes when Bonferroni does not (@fig:mltp-simes). By the **Simes inequality** its level is still $\alpha$ for independent p-values.
 
 ::: theorem thm:mltp-simes (Simes) {lean="none: not in Mathlib"}
 Let $0 \le \alpha \le 1$, and let $p_1, \ldots, p_m$ be independent. If they are uniform on $[0, 1]$, then
@@ -26,7 +26,7 @@ $$ \begin{aligned} \alpha^m + m \int_\alpha^1 u^{m - 1} \, \frac{(m - 1) \, \alp
 :::
 
 ::: figure fig:mltp-simes {fig=p7-mltp-simes width=0.6}
-The test of Simes for two p-values and $\alpha = 0.4$. Bonferroni's test rejects in the light region, where the smaller value is at most $0.2$. Simes adds the dark square, where both values are at most $0.4$. The numbers are areas, with the sum $0.4$.
+The test of Simes for two p-values and $\alpha = 0.4$. Bonferroni's test rejects in the light region, where the smaller value is at most $0.2$. Simes adds the dark square, where both values are at most $0.4$. The numbers are the areas: $0.36$ for the light region and $0.04$ for the dark square. The dashed diagonal is the line $p_1 = p_2$.
 :::
 
 ## Rules that go up from the largest p-value
@@ -82,7 +82,7 @@ If $p_{(k)} \le \frac{k \alpha}{m}$, then at least $k$ of the p-values have $g(p
 Each $p_i$ is uniform: it lies in the $k$-th cell with the chance $\frac{\alpha}{k} \cdot \frac{k}{m} = \frac{\alpha}{m}$, the length of the cell. So it lies in $(\alpha, 1)$ with the chance $1 - \alpha$. In each of these intervals its law is uniform.
 :::
 
-For $m = 15$ we have $s_{15} = 3.3182$. With $\alpha = 0.05$ the chance can be as large as $0.166$. The sum grows only like $\ln m$.
+Hommel showed in 1988 that this bound can be attained [@hommel1988]. For $m = 15$ we have $s_{15} = 3.3182$. With $\alpha = 0.05$ the chance can be as large as $0.166$. The sum grows only like $\ln m$.
 
 ::: check chk:mltp-simes
 1. Compute the area of the region in @fig:mltp-simes for a general $\alpha$ and compare it with @thm:mltp-simes.

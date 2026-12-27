@@ -2,7 +2,7 @@
 title: Closed testing
 ---
 
-A rule for many tests must work whatever set of hypotheses is true. The closure principle reduces this demand to tests of single hypotheses.
+A rule for many tests must work whatever set of hypotheses is true. The closure principle reduces this demand to one test for each intersection of hypotheses.
 
 ## Hypotheses that may be true together
 
@@ -46,7 +46,7 @@ Hence $\phi_I = 1$ for each $I$ that contains $j$.
 *Holm keeps, so the closure keeps.* If Holm's procedure does not reject $H_j$, it stops at some step $l \le j$ with $p_l > \frac{\alpha}{m - l + 1}$. The set $I = \{l, \ldots, m\}$ contains $j$, has $m - l + 1$ elements, and its smallest p-value is $p_l$. So $\phi_I = 0$, and the closure does not reject $H_j$.
 :::
 
-With @thm:mltp-closed this is a second proof of @prop:hyt-holm.
+With @thm:mltp-closed this proves again that Holm's procedure controls the family-wise error rate (@prop:hyt-holm).
 
 ::: example ex:mltp-closure (Three hypotheses)
 In @fig:mltp-closure the closure rejects $H_1$, because the tests of all four sets that contain $1$ reject. It does not reject $H_2$ or $H_3$, because the test of $\{2, 3\}$ does not. Holm's procedure compares $0.01$ with $0.0167$, then $0.03$ with $0.025$, and it stops.

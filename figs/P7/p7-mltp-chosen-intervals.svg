@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.33pt" height="189.1pt" viewBox="0 0 375.33 189.1">
 <!-- figure p7-mltp-chosen-intervals from figs/P7/p7-mltp-chosen-intervals.py, function intervals; no label -->
-<metadata id="m3-figure">{"name": "p7-mltp-chosen-intervals", "source": "figs/P7/p7-mltp-chosen-intervals.py", "function": "intervals", "labels": [], "sha256": "c0f30ad48eb19457d44018e1a58ad1ac0d0a288bd7b358ce7b027cae3ba1fd10", "alt": "(a) Twenty vertical intervals with a dot at each true value. Seven intervals are thick and do not meet the line at 0. The thick ones at the places 4 and 9 miss their dots. (b) The same seven intervals, now longer. Each of them covers its dot."}</metadata>
+<metadata id="m3-figure">{"name": "p7-mltp-chosen-intervals", "source": "figs/P7/p7-mltp-chosen-intervals.py", "function": "intervals", "labels": [], "sha256": "249d1950948fc7ca59062631f6e83a499f7e76382d0e1c962fb98012653388ae", "alt": "(a) Twenty vertical intervals with a dot at each true value. Seven intervals are thick and do not meet the line at 0. The thick ones at the places 4 and 9 miss their dots. (b) The same seven intervals, now longer. Each of them covers its dot. Those at 4 and 16 now meet the line at 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
