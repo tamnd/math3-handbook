@@ -2,7 +2,7 @@
 title: Signatures from one-way functions
 ---
 
-Every scheme in use rests on a problem of number theory: factoring, discrete logarithms, or a problem on lattices. Lamport showed in 1979 that a signature needs much less [@lamport1979]. A one-way function is enough, and a hash function such as SHA-256 is believed to be one. The price is size, and at first a key that signs only one message.
+Most signature schemes in use rest on a hard problem of algebra or number theory: factoring, discrete logarithms, or a problem on lattices. Lamport showed in 1979 that a signature needs much less [@lamport1979]. A one-way function is enough, and a hash function such as SHA-256 is believed to be one. The price is size, and at first a key that signs only one message.
 
 ## Lamport's scheme
 

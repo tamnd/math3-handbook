@@ -43,7 +43,7 @@ G = (2, 166)
 assert G in PTS and add(G, G) == (974, 532) and mul(437, G) == (678, 407) and mul(1021, G) is None
 
 ALT = ("A square of side 1019 filled with 1020 dots, the points (x, y) of y^2 = x^3 - 3x + 41 modulo 1019. The dots "
-       "look scattered at random, but they are symmetric about the line y = 1019/2, since (x, y) and (x, 1019 - y) "
+       "look scattered at random, but they are symmetric about the dashed line y = 1019/2, since (x, y) and (x, 1019 - y) "
        "are both points. Three points are marked: G = (2, 166), 2G = (974, 532) and K = 437G = (678, 407).")
 
 

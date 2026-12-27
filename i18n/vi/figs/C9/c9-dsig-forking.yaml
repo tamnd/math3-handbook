@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-dsig-forking.py in Vietnamese.
+'$\text{query } J = (R, m)$': '$\text{truy vấn } J = (R, m)$'
+'R = 360; both forgeries pass the check': 'R = 360; cả hai chữ ký giả mạo đều vượt qua phép kiểm tra'
+alt:
+  c9-dsig-forking: "Một đường gồm các chấm đi từ bên trái, được ghi h_1 đến h_{J-1}, chung cho hai lần chạy. Tại truy vấn J, tức là truy vấn (R, m), đường đi tách làm hai. Nhánh trên nhận câu trả lời h_J = 5 và kết thúc với chữ ký giả mạo s = 692; nhánh dưới nhận câu trả lời h'_J = 9 và kết thúc với s' = 165. Ở bên phải: x = (692 - 165)/(5 - 9) = 123 theo môđun 1019. Một ghi chú ở dưới cùng: R = 360; cả hai chữ ký giả mạo đều vượt qua phép kiểm tra."

@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-eccp-lift.py in Vietnamese.
+'lifted curve': 'đường cong nâng'
+'reduce': 'rút gọn'
+alt:
+  c9-eccp-lift: "Bên trái là một khung cho đường cong trên F_1019 với các điểm P, Q và O. Một mũi tên có nhãn “rút gọn” chỉ vào khung này từ một khung lớn cho đường cong nâng. Bên trong khung lớn có một khung cho hạt nhân E(p), và bên trong khung đó có một khung nhỏ cho E(p^2). Các mũi tên có nhãn “nhân với p” đi từ P tới pP và từ Q tới pQ. Hai điểm pP và pQ nằm trong E(p) nhưng không nằm trong E(p^2), với t/p bằng 364 và 50. Điểm p(Q - 700P) nằm trong E(p^2)."

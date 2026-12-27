@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.3pt" height="197.68pt" viewBox="0 0 313.3 197.68">
 <!-- figure c9-eccp-sizes from figs/C9/c9-eccp-sizes.py, function sizes; no label -->
-<metadata id="m3-figure">{"name": "c9-eccp-sizes", "source": "figs/C9/c9-eccp-sizes.py", "function": "sizes", "labels": [], "sha256": "391cd8d309e73708e9057e26a26552f3b9c134461f9af2d720fbb4e766987b90", "alt": "Two rows of points over the five security strengths 80, 112, 128, 192 and 256 bits, on a logarithmic scale of key size. The RSA modulus grows from 1024 to 2048, 3072, 7680 and 15360 bits. The size of a curve group grows from 160 to 224, 256, 384 and 512 bits, twice the strength. At 128 bits the two sizes are 3072 and 256 bits. Source: NIST SP 800-57 Part 1, Revision 5, Table 2."}</metadata>
+<metadata id="m3-figure">{"name": "c9-eccp-sizes", "source": "figs/C9/c9-eccp-sizes.py", "function": "sizes", "labels": [], "sha256": "3e3a0ec053ea01f268fb97016a04367692eca47bf7788192dc73e1d58458f91f", "alt": "Two rows of points over the five security strengths 80, 112, 128, 192 and 256 bits, on a logarithmic scale of key size. The RSA modulus grows from 1024 to 2048, 3072, 7680 and 15360 bits. The size of a curve group grows from 160 to 224, 256, 384 and 512 bits, twice the strength, and a short bar at each of these points shows the range of sizes with this strength. At 128 bits the two sizes are 3072 and 256 bits. Source: NIST SP 800-57 Part 1, Revision 5, Table 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
