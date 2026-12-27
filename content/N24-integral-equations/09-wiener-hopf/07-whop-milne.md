@@ -144,7 +144,7 @@ For $L = 20$ the last value $v(L)$ and the first value $v(0) = J(0)$ are as foll
 
 The equation @eq:whop-milne-bounded follows from $\frac12 \int_0^\infty E_1(|x - y|) \, y \, dy = x + \frac12 E_3(x)$. To see this, note that $k * x = x$ on the whole line. The integral over $y < 0$ adds $-\int_0^\infty k(x + t) \, t \, dt = -\frac12 E_3(x)$, and we leave it out here.
 
-Hopf found a formula for $J$ at each $x$. With $H(\mu) = (1 + \mu) \big/ \tau_+(\frac i\mu)$ it says
+There is also a formula for $J$ at each $x$. With $H(\mu) = (1 + \mu) \big/ \tau_+(\frac i\mu)$ it says
 $$ J(x) = x + q - \frac{1}{2\sqrt3} \int_0^1 \frac{e^{-x/\mu}}{H(\mu)} \cdot \frac{d\mu}{\big( 1 - \frac\mu2 \log \frac{1 + \mu}{1 - \mu} \big)^2 + \big( \frac{\pi\mu}{2} \big)^2} . $$ {#eq:whop-hopf-formula}
 We state it without proof; see [@chevallier2007], equations (113) and (114). It comes from $\frac{1}{\tau_+}$ by moving the line of integration around the cut $\{-is : s \ge 1\}$ of $\sigma$. The function `J` of the package uses it for the next table and for @fig:whop-milne.
 
