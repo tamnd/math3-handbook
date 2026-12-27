@@ -22,7 +22,7 @@ $\mathcal{P}_{k - 1}^0 \subseteq \mathcal{P}_k^0$, so the minimum in @eq:gmr-min
 
 ## Bounds by the eigenvalues
 
-::: theorem thm:gmr-diagonalizable (The eigenvalue bound)
+::: theorem thm:gmr-diagonalizable (The eigenvalue bound) {lean="none: the bound needs the 2-norm of p(A) = X p(Lambda) X^(-1) through the norms of X and its inverse, and Mathlib has the matrix 2-norm only as a scoped instance without this bound"}
 Let $A = X \Lambda X^{-1}$ with $\Lambda = \operatorname{diag}(\lambda_1, \dots, \lambda_n)$, and let $\kappa(X) = \lVert X \rVert \lVert X^{-1} \rVert$. Then
 $$ \frac{\lVert r_k \rVert}{\lVert r_0 \rVert} \le \kappa(X) \min_{p \in \mathcal{P}_k^0} \max_{i} \lvert p(\lambda_i) \rvert . $$ {#eq:gmr-eigbound}
 :::
@@ -41,7 +41,7 @@ The GMRES residual polynomials $p_2$, $p_4$ and $p_8$ for $A = \operatorname{dia
 
 A simple choice of $p$ gives a rate.
 
-::: proposition prop:gmr-disc (Eigenvalues in a disc)
+::: proposition prop:gmr-disc (Eigenvalues in a disc) {lean="none: it follows from the eigenvalue bound, thm:gmr-diagonalizable, which is also not stated; the bound on the polynomial (1 - z/c)^k in the disc is the Lean exercise of the chapter"}
 If every eigenvalue of the diagonalizable $A$ lies in the disc $\lvert z - c \rvert \le \rho$ with $\rho < \lvert c \rvert$, then $\lVert r_k \rVert / \lVert r_0 \rVert \le \kappa(X) (\rho / \lvert c \rvert)^k$.
 :::
 
@@ -55,7 +55,7 @@ The proof takes $p(z) = (1 - z / c)^k$ in @eq:gmr-eigbound (@exr:gmr-disc). This
 
 The [[field-of-values|field of values]] of $A$ is $W(A) = \{ x^{*} A x : x \in \mathbb{C}^n, \lVert x \rVert = 1 \}$. It is a convex set (@thm:ept-toeplitz-hausdorff) that contains the eigenvalues. Its real part is governed by the symmetric part $M = (A + A^{\mathsf T}) / 2$: for real $x$, $x^{\mathsf T} A x = x^{\mathsf T} M x$.
 
-::: theorem thm:gmr-elman (Elman's bound)
+::: theorem thm:gmr-elman (Elman's bound) {lean="none: the proof bounds one step of the minimal residual method through the symmetric part of A in the 2-norm, and Mathlib has the matrix 2-norm only as a scoped instance without this bound"}
 If $M = (A + A^{\mathsf T}) / 2$ is positive definite with smallest eigenvalue $\mu$, then
 $$ \lVert r_k \rVert \le \Bigl( 1 - \frac{\mu^2}{\lVert A \rVert^2} \Bigr)^{k / 2} \lVert r_0 \rVert . $$ {#eq:gmr-elman}
 :::
@@ -78,7 +78,7 @@ The matrix $A = I + 0.5 G$ of order 100, where $G$ has random entries of varianc
 
 For $\varepsilon > 0$ the [[pseudospectrum|$\varepsilon$-pseudospectrum]] is $\Lambda_\varepsilon(A) = \{ z \in \mathbb{C} : \lVert (z I - A)^{-1} \rVert > 1 / \varepsilon \}$, with $\lVert (z I - A)^{-1} \rVert = \infty$ at the eigenvalues. It is the set of the eigenvalues of all $A + E$ with $\lVert E \rVert < \varepsilon$ [@trefethen2005].
 
-::: theorem thm:gmr-pseudospectral (The pseudospectral bound)
+::: theorem thm:gmr-pseudospectral (The pseudospectral bound) {lean="none: the proof writes p(A) as a Cauchy integral of the resolvent over the curves, and Mathlib has no such integral over curves of a given length for matrices"}
 Let $\Gamma$ be a finite union of closed curves of total length $L$ that encloses $\Lambda_\varepsilon(A)$ and on which $\lVert (z I - A)^{-1} \rVert \le 1 / \varepsilon$. Then
 $$ \frac{\lVert r_k \rVert}{\lVert r_0 \rVert} \le \frac{L}{2 \pi \varepsilon} \min_{p \in \mathcal{P}_k^0} \max_{z \in \Gamma} \lvert p(z) \rvert . $$ {#eq:gmr-pseudo}
 :::

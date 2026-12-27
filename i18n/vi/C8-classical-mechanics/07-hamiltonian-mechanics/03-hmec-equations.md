@@ -1,7 +1,7 @@
 ---
 title: "Các phương trình Hamilton"
 source: content/C8-classical-mechanics/07-hamiltonian-mechanics/03-hmec-equations.md
-source_hash: "2501daaf"
+source_hash: "43349158"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Các phương trình Lagrange là $n$ phương trình cấp hai cho $q(t)$. Theo
 
 ## Hàm Hamilton
 
-::: definition def:hmec-hamiltonian-function (Hàm Hamilton)
+::: definition def:hmec-hamiltonian-function (Hàm Hamilton) {lean="none: math3-lean có định nghĩa này cho không gian cấu hình là một tập mở của một không gian vectơ, chưa cho mọi đa tạp"}
 Cho $L$ là một Lagrangian siêu chính quy trên $Q$ và $E$ là hàm năng lượng của nó (@def:lagm-energy-function). Khi đó **hàm Hamilton** của $L$ là hàm $H = E \circ (\mathbb{F}L)^{-1}$ trên $T^*Q$. Trong một bản đồ tự nhiên
 $$ H(q, p) = \sum_{i=1}^n p_iv^i - L(q, v) , \qquad \text{trong đó } v \text{ là nghiệm của } p = \frac{\partial L}{\partial v}(q, v) . $$ {#eq:hmec-hamiltonian}
 Nếu $L$ phụ thuộc $t$, thì $H$ cũng vậy.
@@ -27,7 +27,7 @@ Công thức $\sum p_iv^i - L$ chỉ cho $H$ sau khi $v$ được thay bằng bi
 
 ## Các phương trình
 
-::: theorem thm:hmec-hamilton-equations (Các phương trình Hamilton)
+::: theorem thm:hmec-hamilton-equations (Các phương trình Hamilton) {lean="none: math3-lean chứng minh điều này cho không gian cấu hình là một tập mở của một không gian vectơ, chưa cho mọi đa tạp"}
 Cho $L$ là một Lagrangian siêu chính quy trên $Q$, có thể phụ thuộc $t$, và cho $H$ là hàm Hamilton của nó.
 
 1. Một đường cong $q(t)$ trong $Q$ là một chuyển động của $L$ khi và chỉ khi đường cong $(q, p)(t) = \mathbb{F}L(q(t), q'(t))$ trong $T^*Q$ thỏa mãn các **phương trình Hamilton** trong các bản đồ tự nhiên:

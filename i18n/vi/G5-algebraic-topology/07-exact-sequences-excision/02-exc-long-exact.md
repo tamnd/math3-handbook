@@ -1,7 +1,7 @@
 ---
 title: "Dãy khớp dài"
 source: content/G5-algebraic-topology/07-exact-sequences-excision/02-exc-long-exact.md
-source_hash: "a2ce3d9f"
+source_hash: "dd3d93be"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Tại $H_n(C_\bullet)$: nếu $c = j(b)$ với $b$ là một chu trình thì $\p
 Tại $H_{n-1}(A_\bullet)$: $i_* \partial [c] = [i(a)] = [\partial b] = 0$. Ngược lại, cho $a$ là một chu trình với $i(a) = \partial b$. Khi đó $c = j(b)$ là một chu trình, vì $\partial c = j(i(a)) = 0$, và $\partial [c] = [a]$ theo @eq:exc-connecting.
 :::
 
+::: lean thm:exc-long-exact
+:::
+
 Dãy trong ý 1 là **dãy khớp dài trong đồng điều** của dãy khớp ngắn. Ý 2 nói rằng một ánh xạ giữa các dãy khớp ngắn cho một ánh xạ giữa các dãy khớp dài trong đó mỗi hình vuông giao hoán.
 
 ## Bổ đề năm
@@ -56,6 +59,9 @@ Trong tình huống này, nếu $f_1$ là toàn ánh, $f_2$ và $f_4$ là đẳn
 Đơn ánh: cho $x \in A_3$ với $f_3(x) = 0$. Khi đó $f_4(\alpha_3 x) = \beta_3 f_3(x) = 0$, nên $\alpha_3 x = 0$, và $x = \alpha_2 y$ với một $y \in A_2$ nào đó. Giờ $\beta_2 f_2(y) = f_3(x) = 0$, nên $f_2(y) = \beta_1 z$ với $z \in B_1$, và $z = f_1(w)$ vì $f_1$ là toàn ánh. Khi đó $f_2(\alpha_1 w) = \beta_1 f_1(w) = f_2(y)$, nên $y = \alpha_1 w$, vì $f_2$ là đơn ánh. Vậy $x = \alpha_2 \alpha_1 w = 0$.
 
 Toàn ánh: cho $z \in B_3$. Vì $f_4$ là toàn ánh, $\beta_3 z = f_4(y)$ với một $y \in A_4$ nào đó. Khi đó $f_5(\alpha_4 y) = \beta_4 \beta_3 z = 0$, nên $\alpha_4 y = 0$, và $y = \alpha_3 x$ với một $x \in A_3$ nào đó. Giờ $\beta_3 (z - f_3(x)) = f_4(y) - f_4(\alpha_3 x) = 0$. Vậy $z - f_3(x) = \beta_2 u$ với $u \in B_2$, và $u = f_2(v)$ vì $f_2$ là toàn ánh. Khi đó $f_3(x + \alpha_2 v) = f_3(x) + \beta_2 f_2(v) = z$.
+:::
+
+::: lean prop:exc-five-lemma
 :::
 
 Nửa đầu của chứng minh chỉ dùng việc $f_1$ là toàn ánh và $f_2$, $f_4$ là đơn ánh. Nửa sau chỉ dùng việc $f_2$, $f_4$ là toàn ánh và $f_5$ là đơn ánh. Trong phần lớn các ứng dụng, cả bốn ánh xạ ở ngoài đều là đẳng cấu.

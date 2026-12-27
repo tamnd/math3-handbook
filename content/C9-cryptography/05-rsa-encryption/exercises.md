@@ -20,6 +20,13 @@ The ciphertexts are $c_1 = 221436$, $c_2 = 814763$ and $c_3 = 229854$. Find the 
 Find the four square roots of 1 modulo $N = 1032247 = 1019 \cdot 1013$ with the Chinese remainder theorem, in the form $x = b + 1013 h$ of @ex:rsac-crt-form. For each root $x$, compute $\gcd(x - 1, N)$, and compare with @fig:rsac-square-roots.
 :::
 
+::: exercise exr:rsac-oaep-invert {level=1}
+Let $G : \{0,1\}^{k_0} \to \{0,1\}^{k - k_0}$ and $H : \{0,1\}^{k - k_0} \to \{0,1\}^{k_0}$ be any two functions. For $M \in \{0,1\}^{k - k_0}$ and $r \in \{0,1\}^{k_0}$, put $s = M \oplus G(r)$ and $t = r \oplus H(s)$, as in @eq:rsac-oaep with $M$ in place of $m \,\|\, 0^{k_1}$.
+
+1. Prove that $(M, r) \mapsto (s, t)$ is a bijection, and write down its inverse.
+2. Take the toy sizes $k = 10$, $k_0 = 4$ and $k_1 = 2$. How many messages are there? How many strings $s \,\|\, t$ of 10 bits pass the check of the zeros in decryption, and what fraction of all strings is that?
+:::
+
 ::: exercise exr:rsac-one-message {level=2}
 Prove @prop:rsac-one-message. Take care of three points. The adversary $\mathcal{A}$ chooses each pair after it has seen the answers to the pairs before. It may send fewer than $t$ pairs. In the game with chosen ciphertexts, each query of $\mathcal{A}$ must be an allowed query of $\mathcal{B}$.
 :::
@@ -61,6 +68,15 @@ The owner of the public key $(N, e) = (1300547, 826163)$ chose a small secret ex
 1. Compute the partial quotients $a_0, \ldots, a_5$ of $e/N$ with the Euclidean algorithm, and the convergents $k_i/d_i$ for $i \le 5$ with @thm:cfr-recurrence.
 2. Run @alg:rsac-wiener on these convergents and find $d$, $p$ and $q$. You may use a calculator for the products and the integer square roots.
 3. Check that $d < N^{1/4}/3$. Compute $kN - ed$ and $|e/N - k/d|$, and compare the second number with the bound $1/(2d^2)$ of @lem:rsac-legendre-rational.
+:::
+
+::: exercise exr:rsac-kem-plain-hash {level=2}
+In the RSA mechanism of @sec:rsac-padding, replace the random oracle by the fixed function $H(x) = x \bmod 2^\ell$, with $2 \le \ell$ and $2^\ell < N$. Let $x^*$ be the point of the challenge.
+
+1. Show that the query $c' = 2^e c^* \bmod N$ is allowed, and that its answer is $k' = (2x^* \bmod N) \bmod 2^\ell$. For the running key with $x^* = 2024$ and $\ell = 8$, compute $c'$ and $k'$.
+2. Show how $k'$ gives $x^* \bmod 2^{\ell - 1}$. Hint: $2x^* \bmod N$ is $2x^*$ or $2x^* - N$, and $N$ is odd.
+3. Build an adversary with one query and the advantage $\frac12 - 2^{-\ell}$.
+4. Which step of the proof of @thm:rsac-rsa-kem fails for this $H$, and which fact about the oracle of @sec:hmsg-random-oracle does it need?
 :::
 
 ::: exercise exr:rsac-rabin-redundancy {level=2}

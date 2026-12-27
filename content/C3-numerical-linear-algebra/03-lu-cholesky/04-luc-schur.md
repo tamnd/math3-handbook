@@ -56,7 +56,7 @@ With $k = 1$ the theorem gives the existence of the [[cholesky-factorization|Cho
 
 The same holds for diagonal dominance. C1 proved that one step of elimination keeps strict diagonal dominance by rows (@thm:dls-diagonal-dominance).
 
-::: proposition prop:luc-dominance-kept (Schur complements of diagonally dominant matrices)
+::: proposition prop:luc-dominance-kept (Schur complements of diagonally dominant matrices) {lean="none: C1 ties only the case of one step, thm:dls-diagonal-dominance, and k steps need the quotient property of Schur complements, which Mathlib does not have"}
 If $A$ is [[strictly-diagonally-dominant|strictly diagonally dominant]] by rows, then for every $k$ the block $A_{11}$ is invertible and the Schur complement of $A_{11}$ is strictly diagonally dominant by rows. The same holds by columns.
 :::
 

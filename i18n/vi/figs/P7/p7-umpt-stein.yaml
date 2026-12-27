@@ -1,0 +1,3 @@
+# The labels of figs/P7/p7-umpt-stein.py in Vietnamese.
+alt:
+  p7-umpt-stein: "Các điểm cho n từ 25 đến 2000 với bước 25. Chúng giảm từ 0.012 xuống 0.010 gần n = 100, rồi tăng chậm đến 0.015 tại n = 2000, vẫn dưới một đường ngang ở độ cao 0.0204."

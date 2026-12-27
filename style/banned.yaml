@@ -23,7 +23,7 @@ entries:
     group: hype
     reason: Praise tells the reader how to feel; show the property instead.
     use: say what the method can do
-    allow: [most powerful test, most powerful tests]
+    allow: [most powerful test, most powerful tests, most powerful unbiased test]
   - phrase: remarkable
     group: hype
     reason: Praise tells the reader how to feel; show the property instead.

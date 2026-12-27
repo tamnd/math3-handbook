@@ -1,0 +1,11 @@
+key: lehmann2009
+type: article
+authors: [E. L. Lehmann]
+title: "Some history of optimality"
+journal: Institute of Mathematical Statistics Lecture Notes - Monograph Series
+volume: 57
+year: 2009
+pages: 11-17
+doi: 10.1214/09-LNMS5703
+open: false
+note: Lehmann tells how the theory of best tests and estimates grew. Section 6 is on the theorem of Hunt and Stein and says that the F test has the largest least power against each invariant set of alternatives.

@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/exercises.md
-source_hash: "6dcabae9"
+source_hash: "e27c22d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -132,4 +132,7 @@ Rời rạc hóa $K$ bằng @alg:cst-kernel với $n = 10$, $100$ và $1000$ kho
 
 ::: exercise exr:cst-lean {level=1 lean=true}
 Trong Lean với Mathlib, cho `T : E →L[ℂ] E` compact trên một không gian Hilbert phức `E`, với `(T : E →ₗ[ℂ] E).IsSymmetric`. Chứng minh rằng bao đóng của tổng các không gian riêng của `T` là toàn bộ không gian. Dùng `ContinuousLinearMap.orthogonalComplement_iSup_eigenspaces_eq_bot` và `Submodule.topologicalClosure_eq_top_iff`. Sau đó chứng minh rằng `T = 0` nếu mỗi trị riêng của `T` bằng $0$, với `ContinuousLinearMap.eq_zero_of_forall_hasEigenvalue_eq_zero`. Các phát biểu này là phần nào của @thm:cst-spectral?
+:::
+
+::: lean exr:cst-lean
 :::

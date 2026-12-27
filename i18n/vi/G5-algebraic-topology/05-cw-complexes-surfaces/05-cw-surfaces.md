@@ -1,7 +1,7 @@
 ---
 title: "Các mặt từ đa giác"
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/05-cw-surfaces.md
-source_hash: "8c41ff28"
+source_hash: "971d97f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Một *đa giác* có $k \ge 2$ cạnh là đĩa đóng $D^2$ với $k$ điểm 
 
 ::: definition def:cw-polygon-word (Từ của một đa giác)
 Một **từ của một đa giác** là một từ $w = x_1^{\varepsilon_1} \cdots x_k^{\varepsilon_k}$ với $k \ge 2$ và $\varepsilon_i = \pm 1$, trong đó mỗi chữ cái xuất hiện đúng hai lần. Tổng quát hơn, một *họ các từ* là một danh sách hữu hạn các từ như vậy, mỗi từ có độ dài ít nhất $2$, trong đó mỗi chữ cái xuất hiện đúng hai lần tính trên tất cả các từ. *Mặt* $X_w$ của $w$ là đa giác có $k$ cạnh được gán nhãn bởi $w$, với các cạnh của mỗi chữ cái được dán sao cho các mũi tên của chúng khớp nhau. Với một họ, lấy một đa giác cho mỗi từ và dán theo cùng cách đó.
+:::
+
+::: lean def:cw-polygon-word
 :::
 
 Ta dán hai cạnh bằng ánh xạ tuyến tính theo góc. Một cặp cạnh có cùng chữ cái có hai kiểu có thể xảy ra. Cặp đó *bị xoắn* nếu chữ cái xuất hiện hai lần với cùng số mũ, như $x \ldots x$, và *không bị xoắn* nếu nó xuất hiện dưới dạng $x \ldots x^{-1}$. Một từ là *định hướng được* nếu mọi cặp của nó đều không bị xoắn. Trong hình vuông $a b a^{-1} b^{-1}$ của mặt xuyến, cả hai cặp đều không bị xoắn. Trong hình vuông $a b a b^{-1}$, cặp $a$ bị xoắn, và trong $a b a b$ cả hai cặp đều bị xoắn.

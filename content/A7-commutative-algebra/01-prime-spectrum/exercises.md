@@ -107,3 +107,6 @@ example (R : Type*) [CommRing R] :
   sorry
 ```
 :::
+
+::: lean exr:prsp-lean
+:::

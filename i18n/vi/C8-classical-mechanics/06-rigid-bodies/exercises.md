@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C8-classical-mechanics/06-rigid-bodies/exercises.md
-source_hash: "934cea91"
+source_hash: "f95b33c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,6 +71,9 @@ example (R A : Matrix (Fin 3) (Fin 3) ℝ)
     (R.transpose * A).transpose = -(R.transpose * A) := by
   sorry
 ```
+:::
+
+::: lean exr:rigb-lean
 :::
 
 ::: exercise exr:rigb-torque {level=3}

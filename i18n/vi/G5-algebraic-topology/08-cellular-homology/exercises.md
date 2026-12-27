@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G5-algebraic-topology/08-cellular-homology/exercises.md
-source_hash: "0558d8d4"
+source_hash: "666b8468"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,6 +91,9 @@ example {V W : Type*} [AddCommGroup V] [Module ℚ V] [AddCommGroup W] [Module �
       (finrank ℚ (W ⧸ LinearMap.range f) : ℤ) - finrank ℚ (LinearMap.ker f) := by
   sorry
 ```
+:::
+
+::: lean exr:cell-lean-rank-nullity
 :::
 
 ::: exercise exr:cell-compute-projective {level=2 compute=true}

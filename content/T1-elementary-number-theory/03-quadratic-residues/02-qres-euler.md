@@ -56,6 +56,9 @@ and $\left(\frac{a}{p}\right) = \left(\frac{b}{p}\right)$ when $a \equiv b \pmod
 By Euler's criterion, both sides of the formula are $\equiv (ab)^{(p-1)/2} = a^{(p-1)/2} b^{(p-1)/2}$ modulo $p$. Both are among $0, 1, -1$, and two of these that are congruent modulo $p \geq 3$ are equal. The second claim holds since the symbol depends on the class of $a$. The sum has $(p - 1)/2$ terms equal to 1 and $(p - 1)/2$ equal to $-1$, by @prop:qres-half.
 :::
 
+::: lean prop:qres-multiplicative
+:::
+
 So the symbol of a product is the product of the symbols, and it is enough to know $\left(\frac{q}{p}\right)$ for $q = -1$ and the primes $q$. For example, $\left(\frac{12}{13}\right) = \left(\frac{4}{13}\right) \left(\frac{3}{13}\right) = \left(\frac{3}{13}\right)$, since $\left(\frac{b^2}{p}\right) = 1$ for $p \nmid b$. And $\left(\frac{3}{13}\right) = 1$, since $3^6 = 729 = 56 \cdot 13 + 1$. Chapter 4 computes $\left(\frac{q}{p}\right)$ for primes $q$ with the law of quadratic reciprocity. In terms of [[unit-mod-n|units]], the proposition says that $a \mapsto \left(\frac{a}{p}\right)$ maps the units modulo $p$ onto $\{1, -1\}$ and keeps products.
 
 ## An algorithm

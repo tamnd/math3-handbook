@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A7-commutative-algebra/09-hilbert-samuel/exercises.md
-source_hash: "33acb915"
+source_hash: "3925ebfa"
 translator: agent
 reviewed_by: ""
 ---
@@ -100,4 +100,7 @@ example (F : Type*) [Field F] [CharZero F] (p : Polynomial F) (d : ℕ) :
         = h.eval (n : F) := by
   sorry
 ```
+:::
+
+::: lean exr:hsam-lean
 :::

@@ -25,6 +25,9 @@ Let $G$ be a finite abelian group with invariant factors $d_1 \mid \dots \mid d_
 Write $G = \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$. Each $d_i$ divides $d_t$, so $d_t g = 0$ for every $g$, and the exponent divides $d_t$. The element $(0, \dots, 0, 1)$ has order $d_t$, so the exponent is $d_t$. The group is cyclic when it has an element of order $|G|$, that is, when $d_t = |G|$.
 :::
 
+::: lean prop:fab-exponent-element
+:::
+
 @exr:fab-exponent-element gives a second proof, which does not use the structure theorem.
 
 ## Finite groups of units in a field
@@ -54,6 +57,9 @@ So it is enough to find $U(p^k)$ for prime powers. The group $U(p^k)$ has $\varp
 1. If $p$ is an odd prime and $k \geq 1$, then $U(p^k)$ is cyclic of order $p^{k-1}(p - 1)$.
 2. $U(2)$ is trivial and $U(4) \cong \mathbb{Z}/2$. For $k \geq 3$,
    $$ U(2^k) = \langle -1 \rangle \times \langle 5 \rangle \cong \mathbb{Z}/2 \times \mathbb{Z}/2^{k-2} . $$
+:::
+
+::: lean prop:fab-units-structure
 :::
 
 The proof of part 1 needs the order of $1 + p$.

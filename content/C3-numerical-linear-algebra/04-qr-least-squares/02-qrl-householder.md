@@ -35,7 +35,7 @@ After the loop the upper triangle of $A$ holds $R$, and the part below the diago
 Householder QR of a $6 \times 4$ matrix. Each panel shows the matrix after one more reflection. The entries that the reflection changed are shaded (accent), the zeros it made are open and marked 0, the zeros made earlier are open, and the entries it did not touch are grey. Reflection $k$ changes rows $k$ to 6 of columns $k$ to 4.
 :::
 
-::: proposition prop:qrl-householder-cost (Cost of Householder QR)
+::: proposition prop:qrl-householder-cost (Cost of Householder QR) {lean="none: a count of flops to leading order, and the book has no model of the cost of an algorithm in Lean"}
 Householder QR of an $m \times n$ matrix, $m \ge n$, takes $2 m n^{2} - \tfrac{2}{3} n^{3}$ flops to leading order. Forming the first $n$ columns of $Q$ from the stored vectors takes another $2 m n^{2} - \tfrac{2}{3} n^{3}$ flops.
 :::
 
