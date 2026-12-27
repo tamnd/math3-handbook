@@ -1,0 +1,12 @@
+key: mcduff2011
+type: article
+authors: [Dusa McDuff]
+title: The Hofer conjecture on embedding symplectic ellipsoids
+journal: Journal of Differential Geometry
+volume: 88
+number: 3
+year: 2011
+pages: 519-532
+doi: 10.4310/jdg/1321366358
+open: false
+note: Proves that one open ellipsoid of R^4 embeds symplectically into another exactly if the sequences of their ECH capacities compare termwise.
