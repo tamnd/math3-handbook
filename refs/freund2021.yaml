@@ -1,0 +1,13 @@
+key: freund2021
+type: incollection
+authors: [Anton Freund]
+title: "A uniform characterization of Σ₁-reflection over the fragments of Peano arithmetic"
+booktitle: Proof and Computation II
+publisher: World Scientific
+year: 2021
+pages: 189-253
+doi: 10.1142/9789811236488_0005
+arxiv: "1512.05122"
+url: https://arxiv.org/abs/1512.05122
+open: true
+note: Proves with induction for Σ₁ formulas only that the totality of a function of the fast-growing hierarchy implies reflection for the theory with induction for Σₙ formulas, for all n ≥ 2 at once, and gives references for the converse. The preprint is of 2015.

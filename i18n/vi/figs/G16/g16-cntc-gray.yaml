@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-cntc-gray.py in Vietnamese.
+'(a)~$\xi_0$ along a line': '(a)~$\xi_0$ dọc theo một đường thẳng'
+'(b)~$\xi_t$ along the helix': '(b)~$\xi_t$ dọc theo đường xoắn ốc'
+alt:
+  g16-cntc-gray: "Hai khung. Bên trái, các hình chữ nhật nhỏ dựng đứng nằm trên một đường thẳng đứng và xoay quanh nó từ dưới lên trên. Bên phải, đường thẳng đã trở thành một đường xoắn ốc, và các hình chữ nhật nằm nghiêng sao cho đường xoắn ốc chạy dọc theo mỗi hình."
