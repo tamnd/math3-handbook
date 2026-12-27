@@ -1,7 +1,7 @@
 """G16, Chapter 3, fig:hflw-torus-maps. A translation of the torus and the time-one map of a Hamiltonian flow.
 
 (a) The grid and a strip after the translation by (1/3, 0). (b) The image of the grid of nine lines in each direction
-under the flow of H = 0.06 (cos 2 pi x + cos 2 pi y) at the time 1, computed with Runge-Kutta steps. The program asserts
+under the flow of H = 0.025 (cos 2 pi x + cos 2 pi y) at the time 1, by Runge-Kutta steps. The program asserts
 that H is constant along the flow, that the map keeps the area, that the four critical points do not move and that each
 other point of a grid moves.
 """
@@ -12,7 +12,7 @@ import numpy as np
 
 from mhb.figlib import figure, style
 
-EPS = 0.06
+EPS = 0.025
 TAU = 2 * math.pi
 
 

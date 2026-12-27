@@ -10,7 +10,7 @@ import numpy as np
 
 from mhb.figlib import figure, style
 
-EL, AZ = math.radians(24), math.radians(38)
+EL, AZ = math.radians(34), math.radians(40)
 VIEW = np.array([math.cos(EL) * math.cos(AZ), math.cos(EL) * math.sin(AZ), math.sin(EL)])
 RIGHT = np.array([-math.sin(AZ), math.cos(AZ), 0.0])
 UP = np.cross(VIEW, RIGHT)
@@ -43,8 +43,8 @@ def great(sign):
     return np.array([np.cos(S) / 2, np.sin(S), sign * math.sqrt(3) / 2 * np.cos(S)])
 
 
-LEVELS = (0.12, 0.42, 0.78)
-CURVES = [(f(k, s), col) for f, col in ((around1, "series1"), (around3, "series2")) for k in LEVELS for s in (1, -1)]
+FAMILIES = ((around1, "series1", (0.15, 0.42, 0.78)), (around3, "series2", (0.22, 0.5, 0.8)))
+CURVES = [(f(k, s), col) for f, col, ks in FAMILIES for k in ks for s in (1, -1)]
 for p, _ in CURVES + [(great(1), ""), (great(-1), "")]:
     assert np.allclose(np.sum(p ** 2, axis=0), 1) and np.allclose(H(p), H(p)[0], atol=1e-12)
     for i in (40, 100, 200, 300):
@@ -102,5 +102,5 @@ def rigid(c):
             if X(p[:, i]) @ (p[:, i + 1] - p[:, i - 1]) < 0:
                 q = q[:, ::-1]
             c.path(flat(q), color=col, width=1.5 if col == "ink" else 1.0, arrow="->")
-    for e, i, pos in ((E1, 1, "below"), (E2, 2, "right"), (E3, 3, "above")):
-        c.point(flat(e), rf"r\mathbf{{e}}_{i}", pos=pos, size="footnotesize", r=2.2, halo=True)
+    for e, i, pos in ((E1, 1, "below"), (E2, 2, "left"), (E3, 3, "below")):
+        c.point(flat(e), rf"r\mathbf{{e}}_{i}", pos=pos, size="footnotesize", r=2.2)

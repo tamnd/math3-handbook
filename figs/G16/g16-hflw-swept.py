@@ -15,7 +15,7 @@ A = math.radians(20)
 
 
 def f(s):
-    return 2.1 + 0.32 * np.sin(2 * s) + 0.18 * np.cos(s)
+    return 2.1 + 0.3 * np.sin(s) + 0.14 * np.cos(2 * s)
 
 
 def flat(x, s):

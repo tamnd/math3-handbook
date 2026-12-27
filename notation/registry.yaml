@@ -9249,6 +9249,10 @@ symbols:
     meaning: the vector space of the smooth vector fields on a manifold M
     concept: vector-field-on-manifold
     volume: G4
+    local:
+      - scope: G16/03-hamiltonian-flows
+        meaning: 'the space of the symplectic fields of a symplectic manifold (M, \omega), as \mathfrak{X}(M, \omega)'
+        concept: symplectic-vector-field
   - latex: '\theta_t'
     meaning: the flow of a vector field at the time t, a map from M_t to M_{-t}
     concept: flow-of-vector-field
@@ -12579,6 +12583,10 @@ symbols:
     meaning: the Hamming code of redundancy r over the field with q elements
     concept: hamming-code
     volume: D5
+    local:
+      - scope: G16
+        meaning: 'the group of the Hamiltonian diffeomorphisms of a symplectic manifold M, as \operatorname{Ham}(M)'
+        concept: hamiltonian-diffeomorphism-group
   - latex: '\widehat{C}'
     meaning: the extended code of a linear code C, with one more letter that makes the sum of the letters 0
     concept: extended-code
@@ -17213,17 +17221,9 @@ symbols:
     meaning: 'the symplectic normal bundle of a symplectic submanifold Q, with the fiber (T_xQ)^\omega at x'
     volume: G16
   # G16 Symplectic Geometry, Chapter 3
-  - latex: '\mathfrak{X}(M, \omega)'
-    meaning: 'the space of the symplectic fields of a symplectic manifold (M, \omega)'
-    concept: symplectic-vector-field
-    volume: G16
   - latex: '\varphi_H'
     meaning: 'the map \varphi_H^1 at the time 1 of a Hamiltonian flow'
     concept: hamiltonian-diffeomorphism
-    volume: G16
-  - latex: '\operatorname{Ham}(.)'
-    meaning: 'the group of the Hamiltonian diffeomorphisms of a symplectic manifold M, as \operatorname{Ham}(M)'
-    concept: hamiltonian-diffeomorphism-group
     volume: G16
   - latex: '\operatorname{Symp}_0(.)'
     meaning: 'the group of the last maps of the isotopies of M through symplectomorphisms, as \operatorname{Symp}_0(M)'

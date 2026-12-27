@@ -77,4 +77,4 @@ def height(c):
         c.path(flat(space(s, 0 * s + h)), color="ink", width=1.0, arrow="->")
         c.point(flat(space(TH0, h)), color="series1", r=2.0)
         c.point(flat(space(TH1, h)), color="series2", r=2.0)
-    c.point(flat(np.array([0.0, 0.0, 1.0])), "N", pos="above", size="footnotesize")
+    c.point(flat(np.array([0.0, 0.0, 1.0])), "N", pos="right", size="footnotesize")

@@ -45,7 +45,7 @@ ALT = ("Four panels with a shaded shape, curves for four circles and lines for t
 @figure("g16-hflw-alexander", size=(5.3, 1.6), panels=4, alt=ALT)
 def alexander(*cs):
     for c, t, name in zip(cs, TIMES, ("$t = 1$", r"$t = \frac23$", r"$t = \frac13$", "$t = 0$")):
-        c.view(-1.45, 1.45, -1.25, 1.25)
+        c.view(-1.2, 1.35, -1.08, 1.08)
         c.region(small(t, CIRCLE), color="series1", k=0.85)
         s = np.linspace(0, math.pi / 6, 20)
         wedge = [(0, 0)] + [(r, 0) for r in np.linspace(0.1, 1, 10)] + list(zip(np.cos(s), np.sin(s)))

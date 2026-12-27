@@ -71,8 +71,8 @@ for t in np.arange(24) * math.pi / 12:
 
 ALT = ("Two panels, each with the same thick black circle, thin gray curves and twelve blue arrows that start on the "
        "circle and point clockwise along it. Left, the thin curves are circles with the same center, and the arrows "
-       "are equally long. Right, the thin curves are not circles, and the arrows are long on the right side and short "
-       "on the left side.")
+       "are equally long. Right, the thin curves are not circles, and the outer two leave the panel at the left. The "
+       "arrows are long on the right side and short on the left side.")
 
 
 @figure("g16-hflw-levels", size=(4.8, 2.6), panels=2, alt=ALT)
