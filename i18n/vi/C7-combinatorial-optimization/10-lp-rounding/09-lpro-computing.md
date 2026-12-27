@@ -31,7 +31,7 @@ Với bài toán phủ tập hợp, chúng tôi lấy các họ gồm $2n$ tập
 | 10 | 1.100 | 1.029 |
 | 20 | 1.160 | 1.682 |
 
-Với các họ nhỏ, bài toán quy hoạch thường có một nghiệm nguyên, và khi đó phép làm tròn là hoàn hảo. Với các họ lớn hơn, $f$ tăng, và số tập vượt qua ngưỡng $\frac1f$ tăng theo. Trung bình, chi phí của thuật toán tham lam cách cận không quá 16 phần trăm, thấp hơn $H_k$ rất nhiều.
+Với các họ nhỏ, bài toán quy hoạch thường có một nghiệm nguyên, và khi đó phép làm tròn là hoàn hảo. Với các họ lớn hơn, $f$ tăng, và số tập vượt qua ngưỡng $\frac1f$ tăng theo. Thuật toán tham lam vẫn cách cận không quá 16 phần trăm, thấp hơn $H_k$ rất nhiều.
 
 ## Các tỉ số tốt nhất đã biết
 
