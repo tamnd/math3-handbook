@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.56pt" height="136.41pt" viewBox="0 0 358.56 136.41">
 <!-- figure f8-mstr-skolem from figs/F8/f8-mstr-skolem.py, function skolem; fig:mstr-skolem -->
-<metadata id="m3-figure">{"name": "f8-mstr-skolem", "source": "figs/F8/f8-mstr-skolem.py", "function": "skolem", "labels": ["fig:mstr-skolem"], "sha256": "13a41ff9a87703b751a0e68ebebd778df100445d03456d9d9c849f878addab28", "alt": "Five frames inside each other, labelled from the inside to the outside X_0, X_1, X_2, N and M. The frame of N is dashed. An arrow goes from a point in X_0 to a point in X_1 outside X_0, a second arrow goes on to a point in X_2 outside X_1, and a third arrow leads to three dots in N outside X_2."}</metadata>
+<metadata id="m3-figure">{"name": "f8-mstr-skolem", "source": "figs/F8/f8-mstr-skolem.py", "function": "skolem", "labels": ["fig:mstr-skolem"], "sha256": "5bf9ae5eae9ffc3135ac0d1f21e78706033efc5233eec98671ce83abb753d828", "alt": "Five frames inside each other, labelled from the inside to the outside X_0, X_1, X_2, N and M. The frame of N is colored. An arrow goes from a point in X_0 to a point in X_1 outside X_0, a second arrow goes on to a point in X_2 outside X_1, and a third arrow leads to three dots in N outside X_2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

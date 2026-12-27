@@ -46,7 +46,7 @@ All these theories are complete.
 
 Let $K$ be finite. An infinite space has an infinite $\delta$, and its size is $\delta$. So there is one space of size $\kappa$, the one with $\delta = \kappa$. Let $\lvert K \rvert = \aleph_\alpha$. For finite $\delta \geq 1$ the size is $\aleph_\alpha$, and for infinite $\delta$ it is $\max(\aleph_\alpha, \delta)$. No size is below $\aleph_\alpha$. The size $\kappa > \aleph_\alpha$ needs $\delta = \kappa$. The size $\aleph_\alpha$ is reached by $\delta = 1, 2, 3, \dots$ and by $\delta = \aleph_\beta$ for $\beta \leq \alpha$. These are $\aleph_0 + \lvert \alpha \rvert$ possibilities.
 
-*Part 4.* The countable case is Cantor's theorem (@thm:dfn-cantor). Let $\kappa$ be uncountable. Let $P = \kappa \times \mathbb{Q}$ with the lexicographic order: $(\alpha, q) < (\beta, r)$ if $\alpha < \beta$, or if $\alpha = \beta$ and $q < r$. It is dense, because each set $\{\alpha\} \times \mathbb{Q}$ is dense and $(\alpha, q) < (\alpha, q + 1) < (\beta, r)$ for $\alpha < \beta$. It has no endpoints, because no set $\{\alpha\} \times \mathbb{Q}$ has any. Its size is $\kappa \cdot \aleph_0 = \kappa$. The points below $(\alpha, q)$ lie in $(\alpha + 1) \times \mathbb{Q}$. This set has size at most $\lvert \alpha \rvert + \aleph_0 < \kappa$. Let $P^*$ be the same set with the reversed order. It is also a dense linear order without endpoints. The points below $(\alpha, q)$ in $P^*$ are the points above it in $P$. They contain $\{\beta\} \times \mathbb{Q}$ for all $\beta > \alpha$, so there are $\kappa$ of them. An isomorphism from $P$ to $P^*$ would map the points below a point to the points below its image, and these sets have different sizes. So $P$ and $P^*$ are not isomorphic.
+*Part 4.* The countable case is Cantor's theorem (@thm:dfn-cantor). Let $\kappa$ be uncountable. Let $P = \kappa \times \mathbb{Q}$ with the lexicographic order: $(\alpha, q) < (\beta, r)$ if $\alpha < \beta$, or if $\alpha = \beta$ and $q < r$. It is dense, because each set $\{\alpha\} \times \mathbb{Q}$ is dense and $(\alpha, q) < (\alpha, q + 1) < (\beta, r)$ for $\alpha < \beta$. It has no endpoints, because no set $\{\alpha\} \times \mathbb{Q}$ has any. Its size is $\kappa \cdot \aleph_0 = \kappa$. The points below $(\alpha, q)$ lie in $(\alpha + 1) \times \mathbb{Q}$. This set has size at most $\lvert \alpha \rvert + \aleph_0 < \kappa$. Let $P^*$ be the same set with the reversed order, which is again a model. The points below $(\alpha, q)$ in $P^*$ are the points above it in $P$. They contain $\{\beta\} \times \mathbb{Q}$ for all $\beta > \alpha$, so there are $\kappa$ of them. An isomorphism from $P$ to $P^*$ would map the points below a point to the points below its image, and these sets have different sizes. So $P$ and $P^*$ are not isomorphic.
 
 *Part 5.* Let $k$ be the prime field, $\mathbb{Q}$ or $\mathbb{F}_p$. An algebraically closed field $F$ of characteristic $p$ is determined up to isomorphism by the size $\delta$ of a transcendence basis $B$ over $k$ (@prop:aclo-closed-isomorphic), and $\delta$ does not depend on $B$ (@thm:aclo-degree-invariant). Each cardinal $\delta$ occurs: take an algebraic closure (@thm:aclo-existence) of a field of rational functions over $k$ in $\delta$ variables. The field $k(B)$ has size at most $\aleph_0 + \delta$. So there are at most $\aleph_0 + \delta$ polynomials over $k(B)$, and each element of $F$ is one of the finitely many roots of one of them. Since $F$ is infinite and contains $B$, its size is $\max(\aleph_0, \delta)$. So the size $\aleph_0$ is reached by $\delta = 0, 1, 2, \dots$ and by $\delta = \aleph_0$, and an uncountable size $\kappa$ by $\delta = \kappa$ only.
 
@@ -57,7 +57,7 @@ So a sentence of $\mathcal{L}_K$ cannot distinguish a line from a plane over $\m
 
 ## Four patterns
 
-For a countable language, the sizes $\aleph_0$ and $\aleph_1$ can each have one model or many. The examples above show three of the four combinations. The fourth needs a theory with some freedom at each size.
+For a countable language, the sizes $\aleph_0$ and $\aleph_1$ can each have one model or many. The examples above show three of the four combinations.
 
 ::: example ex:mstr-many-many (Many models of both sizes)
 Let $\mathcal{L}$ have a unary predicate $P$ and constants $c_0, c_1, c_2, \dots$. Let $T_P$ say that the $c_n$ are different and lie in $P$, and that infinitely many elements lie outside $P$. A model is given, up to isomorphism, by the number $u$ of the points in $P$ without a name and the number $w \geq \aleph_0$ of the points outside $P$. Its size is $\aleph_0 + u + w$.
@@ -81,7 +81,7 @@ The function $\kappa \mapsto I(T, \kappa)$ is the *spectrum* of $T$. For the two
 | $\operatorname{DLO}$ | $1$ | $2^{\aleph_1}$ | no invariant as simple |
 | $T_P$ | $\aleph_0$ | $\aleph_0$ | the two numbers $u$ and $w$ |
 
-The entry $2^{\aleph_1}$ is @exr:mstr-many-orders. It is the largest possible value for a countable language (@exr:mstr-many-orders again). @fig:mstr-spectra sorts the theories in a countable language by the two columns.
+The entry $2^{\aleph_1}$ is the largest possible value for a countable language (@exr:mstr-many-orders). @fig:mstr-spectra sorts the theories in a countable language by the two columns.
 :::
 
 ::: figure fig:mstr-spectra {fig=f8-mstr-spectra width=0.95}

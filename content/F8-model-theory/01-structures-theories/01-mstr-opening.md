@@ -2,7 +2,7 @@
 title: What a formula can see
 ---
 
-A formula says something about the elements of a structure. If we move the elements to another structure, the formula can change its truth. This section shows with orders of numbers when that happens and when it does not.
+A formula says something about the elements of a structure. If we move the elements to another structure, the formula can change its truth. This section shows with orders of numbers when that happens.
 
 ## Letters
 
@@ -30,9 +30,9 @@ From $\mathfrak{M} \subseteq \mathfrak{N}$ and $\mathfrak{M} \equiv \mathfrak{N}
 
 ## Rational and real numbers
 
-The next pair behaves in the other way. The theory $\operatorname{DLO}$ of dense linear orders without endpoints is complete (@prop:dfn-dlo-complete), and $(\mathbb{Q}, <)$ and $(\mathbb{R}, <)$ are models of it. So they satisfy the same sentences. Even more is true: $(\mathbb{Q}, <) \preccurlyeq (\mathbb{R}, <)$, by @ex:lsk-q-in-r. Whatever a formula says about finitely many rational numbers in the order of the rational numbers, it also says in the order of the real numbers.
+The theory $\operatorname{DLO}$ of dense linear orders without endpoints is complete (@prop:dfn-dlo-complete), and $(\mathbb{Q}, <)$ and $(\mathbb{R}, <)$ are models of it. So they satisfy the same sentences. Even more is true: $(\mathbb{Q}, <) \preccurlyeq (\mathbb{R}, <)$, by @ex:lsk-q-in-r.
 
-But the two orders are different. $\mathbb{Q}$ is countable and $\mathbb{R}$ is not. In $\mathbb{R}$ each nonempty set with an upper bound has a least upper bound, and in $\mathbb{Q}$ this is false. Since the two orders are equivalent, no sentence can say that the universe is countable, and no sentence can say that least upper bounds exist.
+But $\mathbb{Q}$ is countable and $\mathbb{R}$ is not. In $\mathbb{R}$ each nonempty set with an upper bound has a least upper bound, and in $\mathbb{Q}$ this is false. Since the two orders are equivalent, no sentence can say that the universe is countable, and no sentence can say that least upper bounds exist.
 
 Vector spaces show the same effect. Let $K$ be a field, and let $\mathcal{L}_K$ be the language with $+$, $0$ and one unary function symbol for each scalar $\lambda \in K$, for the map $v \mapsto \lambda v$. A vector space over $K$ is a structure for $\mathcal{L}_K$. For $K = \mathbb{Q}$, all vector spaces different from $0$ have the same theory, as Section 1.7 proves. So a sentence cannot see the dimension.
 

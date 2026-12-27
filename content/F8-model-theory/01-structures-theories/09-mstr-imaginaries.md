@@ -33,14 +33,14 @@ The language $\mathcal{L}^{\mathrm{eq}}$ is $\mathcal{L}$ with a new unary predi
 The elements of $M$ are *real*. An **imaginary element** of $\mathfrak{M}$ is an element $a / E$ of $\mathfrak{M}^{\mathrm{eq}}$.
 :::
 
-Rule 4 only gives values where nothing should happen. Let $T^{\mathrm{eq}}$ be the set of the $\mathcal{L}^{\mathrm{eq}}$-sentences that say the following.
+Let $T^{\mathrm{eq}}$ be the set of the $\mathcal{L}^{\mathrm{eq}}$-sentences that say the following.
 
 - $P$ is nonempty and closed under the functions of $\mathcal{L}$, and it contains the constants. The axioms of $T$ are true with all quantifiers restricted to $P$.
 - The sets $P$ and $P_E$ are disjoint in pairs.
 - $\pi_E$ maps $P^n$ onto $P_E$. For $x, y$ in $P$, $\pi_E(x) = \pi_E(y)$ holds if and only if $\varepsilon(x, y)$ does, with quantifiers restricted to $P$.
 - Rule 4 holds.
 
-If $\mathfrak{M}$ is a model of $T$, then $\mathfrak{M}^{\mathrm{eq}}$ is a model of $T^{\mathrm{eq}}$. Conversely, let $\mathfrak{K}$ be a model of $T^{\mathrm{eq}}$. The elements of $P$ form a model $\mathfrak{N}$ of $T$, the *real part* of $\mathfrak{K}$, and the elements in $P_E$ correspond to the classes in $N^n / E$. So $\mathfrak{K}$ is $\mathfrak{N}^{\mathrm{eq}}$, up to renaming, and perhaps some more elements that lie in no sort. No axiom can forbid them, because $\mathcal{E}$ is infinite: by compactness, some model has an element outside all sorts. By rule 4 nothing happens at these elements. The next proof shows that no formula can use them.
+If $\mathfrak{M}$ is a model of $T$, then $\mathfrak{M}^{\mathrm{eq}}$ is a model of $T^{\mathrm{eq}}$. Conversely, let $\mathfrak{K}$ be a model of $T^{\mathrm{eq}}$. The elements of $P$ form a model $\mathfrak{N}$ of $T$, the *real part* of $\mathfrak{K}$, and the elements in $P_E$ correspond to the classes in $N^n / E$. So $\mathfrak{K}$ is $\mathfrak{N}^{\mathrm{eq}}$, up to renaming, and perhaps some more elements that lie in no sort. By compactness no axiom can forbid them, because $\mathcal{E}$ is infinite. The next proof shows that no formula can use them.
 
 ::: proposition prop:mstr-eq-formulas (Formulas on classes are formulas on representatives)
 Let $\varphi(z_1, \dots, z_k)$ be an $\mathcal{L}^{\mathrm{eq}}$-formula, and choose for each $i$ a sort $P_{E_i}$, with $E_i$ on $n_i$-tuples. Then there is an $\mathcal{L}$-formula $\varphi^*(x_1, \dots, x_k)$, where $x_i$ is an $n_i$-tuple, such that for each model $\mathfrak{K}$ of $T^{\mathrm{eq}}$ with real part $\mathfrak{N}$ and all $x_i \in N^{n_i}$,
@@ -67,21 +67,19 @@ The proposition has three consequences.
 - *If $T$ is complete, then $T^{\mathrm{eq}}$ is complete.* A sentence $\sigma$ is true in $\mathfrak{K}$ if and only if $\sigma^*$ is true in $\mathfrak{N}$, and $T$ decides $\sigma^*$.
 - *If $\mathfrak{M} \preccurlyeq \mathfrak{N}$, then $a / E \mapsto a / E$ is an elementary embedding of $\mathfrak{M}^{\mathrm{eq}}$ into $\mathfrak{N}^{\mathrm{eq}}$,* since $\varphi^*$ is the same for both.
 
-One class sort is an interpretation in the sense of @def:dfn-interpretation, with $\varepsilon$ as its equivalence relation, and @prop:dfn-interpretation-transfer treats that case. $T^{\mathrm{eq}}$ puts all these interpretations into one theory.
+One class sort is an interpretation (@def:dfn-interpretation, @prop:dfn-interpretation-transfer), and $T^{\mathrm{eq}}$ puts all of them into one theory.
 
 Definable sets become elements too. Let $\varphi(x, w)$ be an $\mathcal{L}$-formula. The tuples $w$ and $w'$ are equivalent if $\varphi(x, w)$ and $\varphi(x, w')$ define the same set. This relation is in $\mathcal{E}$, and the class of $b$ stands for the set $\varphi(\mathfrak{M}, b)$.
 
 ## Codes
 
-Do we need the new elements? A line that is not vertical is determined by its slope $m$, and $m$ is determined by the line. So a tuple of old elements can do the work.
+A line that is not vertical is determined by its slope $m$, and $m$ is determined by the line. So a tuple of old elements can do the work.
 
 ::: definition def:mstr-elimination-imaginaries (Codes and elimination of imaginaries)
 Let $e$ be an imaginary element of $\mathfrak{M}$. A *code* of $e$ is a finite tuple $d$ in $M$ such that, in the structure $\mathfrak{M}^{\mathrm{eq}}$, $e \in \operatorname{dcl}(d)$ and each entry of $d$ is in $\operatorname{dcl}(e)$. The empty tuple is a code if $e \in \operatorname{dcl}(\emptyset)$.
 
 The structure $\mathfrak{M}$ has **elimination of imaginaries** if each imaginary element of $\mathfrak{M}$ has a code. A theory has elimination of imaginaries if each of its models has it.
 :::
-
-The next lemma tests codes without the new elements.
 
 ::: lemma lem:mstr-codes (A test for codes)
 Let $X \subseteq M^n$ be the class of $a$ for $E \in \mathcal{E}$, and let $d \in M^m$. Then $d$ is a code of $a / E$ if and only if there is an $\mathcal{L}$-formula $\psi(x, w)$ without parameters such that $d$ is the only $w \in M^m$ with $\psi(\mathfrak{M}, w) = X$.

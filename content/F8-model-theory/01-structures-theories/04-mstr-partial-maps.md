@@ -15,7 +15,7 @@ for each $\mathcal{L}$-formula $\varphi(x)$ and each finite tuple $a$ in $A$. Th
 The formula $x = y$ shows that $f$ is injective. For $A = M$ the map is an elementary embedding. For $A = \emptyset$ only the sentences are left, so the empty map is partial elementary if and only if $\mathfrak{M} \equiv \mathfrak{N}$. If there is any partial elementary map between two structures, they are equivalent.
 
 ::: example ex:mstr-partial-maps (Three maps)
-1. In $(\mathbb{Z}, <)$ the map with $0 \mapsto 0$ and $1 \mapsto 2$ keeps the order of its two points. But it is not partial elementary, since $\nu(0, 1)$ is true and $\nu(0, 2)$ is false. A map that respects only the atomic formulas is not enough.
+1. In $(\mathbb{Z}, <)$ the map with $0 \mapsto 0$ and $1 \mapsto 2$ keeps the order of its two points. But it is not partial elementary, since $\nu(0, 1)$ is true and $\nu(0, 2)$ is false.
 2. If $\sigma$ is an automorphism of $\mathfrak{M}$, then the restriction of $\sigma$ to any set $A$ is a partial elementary map from $\mathfrak{M}$ to $\mathfrak{M}$.
 3. Not each partial elementary map comes from an automorphism. In $(\mathbb{Q}, <)$ let $A$ be the set of the numbers $-1/n$ for $n \geq 1$, and choose rational numbers $b_1 < b_2 < \cdots$ with the limit $\sqrt{2}$. The map $-1/n \mapsto b_n$ keeps the order. By quantifier elimination (@thm:dfn-dlo-qe) it is partial elementary. An automorphism of $(\mathbb{Q}, <)$ that extends it would send $0$, the least upper bound of $A$ in $\mathbb{Q}$, to a least upper bound of the $b_n$ in $\mathbb{Q}$. There is none.
 :::
@@ -29,7 +29,7 @@ Let $\mathfrak{M}$ and $\mathfrak{N}$ be $\mathcal{L}$-structures, let $A \subse
 @fig:mstr-extend-map shows the situation. The proof has four steps, and each proof by compactness in this volume has the same four.
 
 ::: figure fig:mstr-extend-map {fig=f8-mstr-extend-map width=0.95}
-The map $f$ is given on the small set $A$, and its values lie in $N$. The map $g$ is defined on all of $M$. It agrees with $f$ on $A$, and it may send other points to the new part of $N^*$, outside $N$. The picture shows only one point in $A$ and one outside $A$.
+The map $f$ is given on the small set $A$, and its values lie in $N$. The map $g$ is defined on all of $M$. It agrees with $f$ on $A$, and it may send other points to the new part of $N^*$, outside $N$.
 :::
 
 ::: proof
@@ -53,8 +53,6 @@ Two $\mathcal{L}$-structures $\mathfrak{M}$ and $\mathfrak{N}$ are elementarily 
 ::: proof
 If $\mathfrak{M} \equiv \mathfrak{N}$, the empty map is partial elementary, and @thm:mstr-extend-map with $A = \emptyset$ gives $\mathfrak{N}^*$ and $g$. Conversely, if they exist, then $\mathfrak{M} \equiv \mathfrak{N}^* \equiv \mathfrak{N}$. Now let $\mathfrak{N}$ have exactly $n$ elements. One sentence says this (@prop:fol-at-least-n), and it is also true in $\mathfrak{N}^*$ and in $\mathfrak{M}$. So $N^* = N$, and $g$ is an injective map between two sets with $n$ elements. Hence $g$ is an elementary embedding onto $\mathfrak{N}$, and this is an isomorphism.
 :::
-
-The result for finite structures holds for each language, also for an infinite one.
 
 ::: check chk:mstr-partial-maps
 1. Is the map with $0 \mapsto 0$ and $2 \mapsto 1$ a partial elementary map from $(2\mathbb{Z}, <)$ to $(\mathbb{Z}, <)$?
