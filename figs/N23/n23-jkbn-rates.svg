@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.32pt" height="200.44pt" viewBox="0 0 339.32 200.44">
 <!-- figure n23-jkbn-rates from figs/N23/n23-jkbn-rates.py, function rates; fig:jkbn-rates -->
-<metadata id="m3-figure">{"name": "n23-jkbn-rates", "source": "figs/N23/n23-jkbn-rates.py", "function": "rates", "labels": ["fig:jkbn-rates"], "sha256": "bee6d6358e54cea5be71e287febf29835eb761ae5bdc8149e973e3c81e388cad", "alt": "The logarithm of the error over the logarithm of n, for n from 2 to 32. Two nearly parallel rows of dots with solid lines fall slowly, from about minus 0.9 and minus 1.0 to minus 2.1 and minus 2.2. A third row falls three times as fast, to minus 4.7. A dashed curve starts above all rows near minus 0.5, bends down, and crosses the two upper rows a little beyond the middle between 10 and 32. It ends at about minus 3.1, far above the third row."}</metadata>
+<metadata id="m3-figure">{"name": "n23-jkbn-rates", "source": "figs/N23/n23-jkbn-rates.py", "function": "rates", "labels": ["fig:jkbn-rates"], "sha256": "5a9705de372e0cf8dff13ff47d824d475130cb5a1193e13b0cb52523a9862b31", "alt": "The logarithm of the error over the logarithm of n, for n from 2 to 32. Two nearly parallel rows of dots with solid lines fall slowly, from about minus 0.9 and minus 1.0 to minus 2.1 and minus 2.2. A third row falls three times as fast, to minus 4.7. A dashed curve starts above all rows near minus 0.5, bends down, and crosses the two upper rows near n = 17 and n = 20. It ends at about minus 3.1, far above the third row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
