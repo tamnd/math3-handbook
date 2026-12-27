@@ -388,7 +388,7 @@ volumes:
     slug: monoidal-categories
     shelf: F
     level: graduate
-    budget: 464
+    budget: 467
     prerequisites: [F6, A8]
     msc: ["18M", "18D", "16T"]
     status: writing

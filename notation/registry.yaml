@@ -1792,6 +1792,8 @@ symbols:
         meaning: 'the rate of growth of a group, the limit of b(n)^{1/n}'
       - scope: N23/06-steepest-descent
         meaning: 'the unit direction of a path at a saddle point'
+      - scope: F14/10-tannaka-finite-groups
+        meaning: 'the forgetful functor from the representations of a finite group, or from the modules over an algebra, to vector spaces'
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -4597,6 +4599,8 @@ symbols:
         meaning: 'the end omega_p of the passband, the start omega_s of the stopband, and the cutoff omega_c'
       - scope: G13/10-smooth-morphisms
         meaning: 'the canonical sheaf \omega_{X/S} of a smooth morphism, or \omega_X over a field'
+      - scope: F14/10-tannaka-finite-groups
+        meaning: 'the twisted fibre functor for the group of order 2 with the factor d on the product of two minus parts, as \omega_d'
   # N2 Multivariable Calculus, Chapter 12
   - latex: 'ds'
     meaning: the arc length element of a curve, the speed times dt
@@ -10418,6 +10422,8 @@ symbols:
         meaning: the decreasing rearrangement of f
       - scope: F14/06-rigid-categories
         meaning: 'the mate of a morphism f between objects with left duals, a morphism from Y^* to X^*'
+      - scope: F14/10-tannaka-finite-groups
+        meaning: 'the functor from the representations of G to those of H that a homomorphism f from H to G gives'
   - latex: 'f^{**}'
     meaning: the biconjugate of a function f, the conjugate of f^*
     concept: convex-conjugate
@@ -15676,6 +15682,9 @@ symbols:
   - latex: '\mathsf{mod}_{.}'
     meaning: 'the category of the finitely generated left modules over a ring'
     volume: A10
+    local:
+      - scope: F14/10-tannaka-finite-groups
+        meaning: 'the category of the finite-dimensional left modules over an algebra or a Hopf algebra, as \mathsf{mod}_A'
   - latex: '\mathcal{T}^{\le 0}'
     meaning: 'the left half of a t-structure on a triangulated category'
     volume: A10
@@ -18708,3 +18717,11 @@ symbols:
     meaning: 'the standard part of a finite nonstandard real number x, as \operatorname{st}(x)'
     concept: standard-part
     volume: F8
+  # F14 Monoidal Categories, Chapter 10
+  - latex: '\operatorname{Aut}^{\otimes}(.)'
+    meaning: 'the group of the tensor automorphisms of a strong monoidal functor F, as \operatorname{Aut}^{\otimes}(F)'
+    concept: tensor-automorphism
+    volume: F14
+  - latex: 'c_\xi'
+    meaning: 'the coefficient map of a linear form \xi on a representation, v \mapsto (x \mapsto \xi(xv))'
+    volume: F14
