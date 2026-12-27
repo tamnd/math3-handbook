@@ -1,0 +1,12 @@
+key: ocone1984
+type: article
+authors: [Daniel Ocone]
+title: "Malliavin's calculus and stochastic integral representations of functionals of diffusion processes"
+journal: Stochastics
+volume: 12
+number: 3-4
+year: 1984
+pages: 161-185
+doi: 10.1080/17442508408833299
+open: false
+note: Proves that a functional in the domain of the Malliavin derivative is its mean plus the stochastic integral of the predictable projection of its derivative, and applies the formula to functionals of diffusions.

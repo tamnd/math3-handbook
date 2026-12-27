@@ -1,0 +1,12 @@
+key: wiener1938
+type: article
+authors: [Norbert Wiener]
+title: The homogeneous chaos
+journal: American Journal of Mathematics
+volume: 60
+number: 4
+year: 1938
+pages: 897-936
+doi: 10.2307/2371268
+open: false
+note: Introduces the polynomial chaos of a Gaussian white noise, the sums of multiple integrals of the noise, and shows that these polynomials are dense among the square-integrable functionals; the start of the chaos expansion.
