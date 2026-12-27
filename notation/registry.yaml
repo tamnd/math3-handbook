@@ -2040,6 +2040,8 @@ symbols:
         meaning: the graph of a morphism of varieties
       - scope: G13/06-separated-and-proper
         meaning: 'the graph of a morphism u of S-schemes, as a morphism X to X x_S Y'
+      - scope: G16/04-lagrangian-submanifolds
+        meaning: 'the graph of a 1-form \alpha on Q in the cotangent bundle of Q, as \Gamma_\alpha'
   - latex: '. \circ .'
     meaning: the composite of two functions, first the right one and then the left one
     concept: composition
@@ -3594,6 +3596,8 @@ symbols:
         meaning: 'a localizing sequence of stopping times, as T_n, or the first time at the level a, as T_a'
       - scope: N23/02-euler-maclaurin
         meaning: 'the correction term with index j in the Euler-Maclaurin formula'
+      - scope: G16/04-lagrangian-submanifolds
+        meaning: 'the map (q, p) -> (q, p + \alpha_q) of a cotangent bundle for a 1-form \alpha, as T_\alpha'
       - scope: F8/01-structures-theories
         meaning: 'one of the four theories of the section on spectra, as T_K for vector spaces over K, T_\infty for infinite sets and T_P for a predicate P'
   - latex: 'R_{.}'
@@ -5084,6 +5088,9 @@ symbols:
         meaning: 'the polynomial T(x, y, z) that is not 0 exactly for x + y + z = 0 in \mathbb{F}_3^n, and in the section on sunflowers the one that is 0 if some point lies in exactly two of three sets'
       - scope: N23/04-tauberian-theorems
         meaning: 'the logarithm of the factorial of \lfloor x \rfloor, as T(x)'
+      - scope: G16/04-lagrangian-submanifolds
+        meaning: 'the Lagrangian product torus of the z with \pi|z_j|^2 = a_j for all j, as T(a_1, ..., a_n)'
+        concept: product-torus-lagrangian
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)
@@ -6075,6 +6082,9 @@ symbols:
         meaning: the k-th min-max value of A, as mu_k(A)
       - scope: C9/10-learning-with-errors
         meaning: 'the Gram-Schmidt coefficients mu_ij of a basis of a lattice'
+      - scope: G16/04-lagrangian-submanifolds
+        meaning: 'the Maslov class of a Lagrangian submanifold L of \mathbb{R}^{2n}, a class in H^1(L), as \mu_L'
+        concept: maslov-class
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -9167,6 +9177,8 @@ symbols:
         meaning: the companion c(zeta^j) of an average alpha = c(zeta) of roots of unity, as alpha_j
       - scope: G13/12-functor-of-points
         meaning: the kernel of the Frobenius map of the additive group scheme where p = 0, as alpha_p
+      - scope: G16/04-lagrangian-submanifolds
+        meaning: 'the closed 1-form that belongs to a symplectomorphism \psi near the identity, as \alpha_\psi'
   # F6 Category Theory, Chapter 11
   - latex: '\operatorname{Lan}_{.} .'
     meaning: the left Kan extension of a functor F along a functor K
@@ -9405,6 +9417,8 @@ symbols:
         meaning: 'the score of a model at the parameter \theta, as s_\theta'
       - scope: N23/05-asymptotic-expansions
         meaning: 'the sum of the first N terms of the series 1 - x + 2! x^2 - 3! x^3 + ..., as s_N(x)'
+      - scope: G16/04-lagrangian-submanifolds
+        meaning: 'a 1-form \alpha on Q as a map from Q to T^*Q, as s_\alpha'
   - latex: '\tilde{T}_{.}'
     meaning: the (k + 1) by k tridiagonal matrix of the relation A V_k = V_{k+1} tilde T_k of Lanczos or of the biorthogonalization
     concept: lanczos-biorthogonalization
@@ -9953,6 +9967,8 @@ symbols:
         meaning: the orbit map tau -> g^tau(x_0) from R^n
       - scope: P6/11-black-scholes
         meaning: 'the theta of an option, the derivative of its price in the time'
+      - scope: G16/04-lagrangian-submanifolds
+        meaning: 'a map from a neighborhood of the diagonal in M \times M to a neighborhood of the zero section in T^*M that takes the form \omega \oplus (-\omega) to -d\lambda'
   - latex: '\mathsf{S}'
     meaning: the combinator λx y z. x z (y z)
     concept: combinator
@@ -11101,6 +11117,8 @@ symbols:
         meaning: the oriented intersection number of two submanifolds, as S . T
       - scope: G17/10-mapping-class-groups
         meaning: 'the algebraic intersection number of two oriented curves or homology classes, as x \cdot y'
+      - scope: G16/04-lagrangian-submanifolds
+        meaning: 'the self-intersection number of a closed oriented submanifold L of half dimension, as L \cdot L'
   - latex: '\bar{f}'
     meaning: the reverse of a path f, the path s -> f(1 - s)
     concept: path-homotopy
@@ -18158,6 +18176,14 @@ symbols:
   - latex: 'w_-'
     meaning: 'the solution of w'''' = qw that decays like e^{-x} x^\rho at infinity, or the one that oscillates like e^{-ix} x^\rho'
     volume: N23
+  # G16 Symplectic Geometry, Chapter 4
+  - latex: 'N^*K'
+    meaning: 'the conormal bundle of a submanifold K of Q, the covectors at the points of K that are zero on the tangent space of K'
+    concept: conormal-bundle
+    volume: G16
+  - latex: '\omega \oplus (-\omega)'
+    meaning: 'the form on M \times M for which the graphs of symplectomorphisms are Lagrangian, the pullback of \omega by the first projection minus the pullback by the second'
+    volume: G16
   # F8 Model Theory, Chapter 1
   - latex: '\operatorname{Th}(.)'
     meaning: 'the complete theory of a structure, the set of the sentences that are true in it'

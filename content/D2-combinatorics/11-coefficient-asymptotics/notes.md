@@ -14,7 +14,7 @@ G. H. Hardy and S. Ramanujan found the asymptotic series for $p(n)$ in 1918 [@ha
 
 ## Where it goes
 
-Chapter 12 finds the coefficients of the series that solve equations such as $T = x \, \phi(T)$, and the square root singularity of this section is the generic case there. D6 uses the saddle point method for the coefficients of products and for the limit shapes of partitions. N5 Complex Analysis proves the facts of the Link sections of this chapter: analytic functions, the Cauchy formula and the contour of the transfer theorem. P1 proves the central limit theorem that the Gaussian of the saddle point method reflects. The counts of large random structures, such as the number of cycles of a random permutation, are normal by the same mechanism.
+Chapter 12 finds the coefficients of the series that solve equations such as $T = x \, \phi(T)$, and the square root singularity of this section is the generic case there. N5 Complex Analysis proves the facts of the Link sections of this chapter: analytic functions, the Cauchy formula and the contour of the transfer theorem. P3 proves the central limit theorem that the Gaussian of the saddle point method reflects. The counts of large random structures, such as the number of cycles of a random permutation, are normal by the same mechanism.
 
 ## Other books
 
