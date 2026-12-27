@@ -18,15 +18,15 @@ Section 8.9 found nonstandard models of arithmetic in which a true sentence fail
 
 ## F9 Forcing
 
-Chapter 3 took ultraproducts of sets. F9 takes an ultrapower of the whole universe of sets, for an ultrafilter that is closed under countable intersections. It also omits and realizes types in its own way, since a generic set meets each dense set of a countable model. Section 8.3 of this book has the same idea in a small form. The milestone of F9 is that the axioms of set theory do not decide the continuum hypothesis.
+Chapter 3 took ultraproducts of sets. F9 takes an ultrapower of the whole universe of sets, for an ultrafilter that is closed under countable intersections. It also omits and realizes types in its own way, since a generic set meets each dense set of a countable model. Section 8.3 of this book has the same idea in a small form. The milestone of F9 is that the axioms of set theory do not decide the continuum hypothesis. It also needs G1.
 
 ## A7 Commutative Algebra and G7 Algebraic Varieties
 
-Chapter 5 proved with formulas that the image of a polynomial map is a finite combination of zero sets, and it found the Nullstellensatz on the way. A7 has the algebra behind these results: Noetherian rings, localization and the dimension of a ring. G7 has the geometry. In an algebraically closed field the Morley rank of a zero set is its dimension there.
+Chapter 5 proved with formulas that the image of a polynomial map is a finite combination of zero sets, and it found the Nullstellensatz on the way. A7 has the algebra behind these results: Noetherian rings, localization and the dimension of a ring. G7 has the geometry. In an algebraically closed field the Morley rank of a zero set is its dimension there. A7 also needs A6, and G7 also needs G1.
 
 ## D7 Extremal Combinatorics
 
-Chapter 9 looked at almost all finite graphs. D7 looks at the extreme ones: how many edges a graph can have if it does not contain a given piece. It proves the lemma of Szemerédi on regular partitions of all large graphs, in which exceptional pairs cannot be avoided. Compare it with Section 12.9, where a condition on the graph removes them.
+Chapter 9 looked at almost all finite graphs. D7 looks at the extreme ones: how many edges a graph can have if it does not contain a given piece. It proves the lemma of Szemerédi on regular partitions of all large graphs, in which exceptional pairs cannot be avoided. Compare it with Section 12.9, where a condition on the graph removes them. D7 also needs D4.
 
 ## Other books
 

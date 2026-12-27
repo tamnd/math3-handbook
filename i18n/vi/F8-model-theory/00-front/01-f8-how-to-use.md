@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/F8-model-theory/00-front/01-f8-how-to-use.md
-source_hash: "f2a03d07"
+source_hash: "0066bd1c"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,14 +13,14 @@ Hãy đặt hai câu hỏi ấy cho các thứ tự tuyến tính trù mật kh�
 Năm 1965, Morley chứng minh rằng không thể như vậy, nếu ngôn ngữ đếm được và các tiên đề quyết định mỗi câu. Không có gì trong câu hỏi nhắc tới một số chiều. Vậy mà chứng minh cho thấy rằng mỗi lý thuyết có một mô hình ở một cỡ không đếm được đều giấu một số chiều. Trong mỗi mô hình của nó có một tập giống như một đường thẳng. Các điểm của đường thẳng ấy có thể độc lập, và một cơ sở của nó xác định mô hình, như một cơ sở xác định một không gian vectơ. Định lý này là cột mốc của cuốn sách. @fig:f8-chapter-graph cho thấy mười ba chương và con đường tới đó.
 
 ::: figure fig:f8-chapter-graph {fig=f8-front-chapter-graph width=0.95}
-Mười ba chương của cuốn sách này, với tên ngắn, trong các khung của năm phần. Chương 11, được tô nền, chứa cột mốc. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Điều này cũng đúng với các chương mà từ đó có một đường đi theo các mũi tên tới nó. Hình chỉ vẽ các mũi tên mà không dãy mũi tên nào khác cho được. Một chương thường chỉ cần vài mục của một chương trước, và các lộ trình đọc dưới đây có tính đến điều này.
+Mười ba chương của cuốn sách này, với tên ngắn, trong các khung của năm phần. Chương 11, được tô nền, chứa cột mốc. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng có thể dùng các chương mà từ đó có một đường đi theo các mũi tên tới nó. Hình chỉ vẽ các mũi tên mà không dãy mũi tên nào khác cho được. Một chương thường chỉ cần vài mục của một chương trước, và các lộ trình đọc dưới đây có tính đến điều này.
 :::
 
 ## Vì sao nên đọc
 
 Một khóa học logic nhìn vào một công thức và hỏi nó có đúng hay không, hoặc nó có một chứng minh hay không. Cuốn sách này nhìn vào mọi mô hình của một lý thuyết cùng một lúc. Nó hỏi các mô hình có thể có những phần tử nào, một công thức có thể cắt ra những tập nào trong chúng, và có bao nhiêu mô hình. Các câu hỏi này thuộc về logic, nhưng câu trả lời thường là các định lý của đại số, hình học và tổ hợp.
 
-Đây là ba ví dụ. Hãy lấy một câu về phép cộng và phép nhân. Nếu câu này đúng trong $\mathbb{C}$, thì nó đúng trong mỗi trường đóng đại số có đặc trưng $p$, với mọi số nguyên tố $p$ trừ một số hữu hạn. Chương 5 chứng minh điều đó, và dùng các trường hữu hạn để chứng minh một định lý về các ánh xạ của $\mathbb{C}^n$. Một đa thức nhiều biến với hệ số thực không âm ở đâu cả là một tổng các bình phương của các thương của các đa thức. Đó là bài toán thứ mười bảy của Hilbert, và ở Chương 6 một lập luận ngắn với các mô hình giải được nó. Ví dụ thứ ba nói về các đồ thị hữu hạn. Trong ít nhất 99.8 phần trăm các đồ thị trên các đỉnh từ 1 đến 50, hai đỉnh bất kỳ có một đỉnh kề chung. Chương 9 chứng minh rằng mỗi câu bậc nhất về đồ thị đúng trong hầu hết các đồ thị hữu hạn lớn hoặc trong hầu như không đồ thị nào, và một đồ thị vô hạn quyết định trường hợp nào xảy ra.
+Đây là ba ví dụ. Hãy lấy một câu về phép cộng và phép nhân. Nếu câu này đúng trong $\mathbb{C}$, thì nó đúng trong mỗi trường đóng đại số có đặc trưng $p$, với mọi số nguyên tố $p$ trừ một số hữu hạn. Chương 5 chứng minh điều đó, và dùng các trường hữu hạn để chứng minh một định lý về các ánh xạ của $\mathbb{C}^n$. Một đa thức nhiều biến với hệ số thực mà không nhận giá trị âm tại điểm nào là một tổng các bình phương của các thương của các đa thức. Đó là bài toán thứ mười bảy của Hilbert, và ở Chương 6 một lập luận ngắn với các mô hình giải được nó. Ví dụ thứ ba nói về các đồ thị hữu hạn. Trong ít nhất 99.8 phần trăm các đồ thị trên các đỉnh từ 1 đến 50, hai đỉnh bất kỳ có một đỉnh kề chung. Chương 9 chứng minh rằng mỗi câu bậc nhất về đồ thị đúng trong hầu hết các đồ thị hữu hạn lớn hoặc trong hầu như không đồ thị nào, và một đồ thị vô hạn quyết định trường hợp nào xảy ra.
 
 Khi học xong cuốn sách, bạn có thể:
 
@@ -42,9 +42,10 @@ Cuốn sách dành cho sinh viên năm thứ nhất cao học đã học xong F2
 
 Bạn cần những phần sau của các cuốn sách trước.
 
-- Từ F2: ngôn ngữ, cấu trúc và chân lý ở Chương 5, và tính compact, siêu tích và cấu trúc con sơ cấp ở Chương 8. Chương 9 của F2 có các lý thuyết đầy đủ, tiêu chuẩn Vaught và phép khử lượng từ đầu tiên. Chương 7 và 8 của cuốn sách này còn dùng các đại số Boole ở Mục 2.3 đến 2.5 của F2, và cách dựng một mô hình từ các nhân chứng ở Chương 7 của F2. Mục 8.9 cần số học Peano ở Chương 10 của F2.
+- Từ F2: ngôn ngữ, cấu trúc và chân lý ở Chương 5, và tính compact, siêu tích và cấu trúc con sơ cấp ở Chương 8. Chương 9 của F2 có các lý thuyết đầy đủ, tiêu chuẩn Vaught và phép khử lượng từ đầu tiên. Chương 7 và 8 của cuốn sách này còn dùng các đại số Boole ở Mục 2.3 đến 2.5 của F2, và cách dựng một mô hình từ các nhân chứng ở Chương 7 của F2. Mục 8.9 cần số học Peano và các định lý bất toàn ở Chương 10 và 11 của F2.
 - Từ F3: tổng, tích và lũy thừa của các bản số ở Chương 6, và bổ đề Zorn ở Mục 7.3. Độ đồng cuối nằm ở Mục 8.1 đến 8.3, siêu lọc ở Mục 9.1 đến 9.3, và đệ quy trên các số thứ tự ở Mục 4.3.
 - Từ A5: các mở rộng và bậc của chúng ở Chương 1, đa thức đối xứng ở Mục 2.7, trường hữu hạn ở Chương 5, và bao đóng đại số cùng bậc siêu việt ở Chương 11. Chương 6 và 10 còn dùng lý thuyết Galois ở Chương 4 và 6 của A5.
+- Từ các cuốn sách mà ba cuốn này cần: trường có thứ tự, giới hạn và định lý giá trị trung gian ở N1, các định lý Sylow ở A3, và các vành đa thức cùng iđêan ở A4.
 
 Bạn không cần tôpô, xác suất hay hình học đại số. Cuốn sách không chứng minh lại định lý đầy đủ, định lý compact hay định lý Łoś. Nó nhắc lại các định lý ấy nói gì và nêu tên mục của F2 chứng minh chúng. Hãy làm bài kiểm tra @sec:f8-are-you-ready trước. Bài này mất khoảng 60 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
@@ -117,6 +118,6 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Lộ trình ngắn nhất tới cột mốc: Mục 1.1 đến 1.8, 2.1, 2.2, 2.8, 2.9, 4.1 đến 4.3 và 5.1 đến 5.3. Tiếp theo là Mục 7.1 đến 7.3, 7.5, 7.6, 8.1 đến 8.4, 10.1 đến 10.6 và 11.1 đến 11.8.
 - Trường và đại số: Mục 1.1 đến 1.4, 1.6 đến 1.9, 3.1, 3.2, 3.7 và 4.1 đến 4.3. Tiếp theo là Chương 5 và 6.
 - Đồ thị và tổ hợp: Mục 1.1 đến 1.7, 3.1, 3.2, 3.7, 4.1 đến 4.3 và 5.1 đến 5.3. Tiếp theo là Mục 7.1 đến 7.6, 7.9 và 8.1 đến 8.6. Cuối cùng là Chương 9 và Mục 12.1 đến 12.3 và 12.9.
-- Lộ trình tới F18 Tính o-cực tiểu và hình học Diophantus: Mục 1.1 đến 1.4, 1.6 đến 1.9, 4.1 đến 4.3 và 4.5. Tiếp theo là Mục 5.1 đến 5.3, 5.8, 5.9, 6.1 đến 6.6 và 6.9, và Chương 13.
+- Lộ trình tới F18 Tính o-cực tiểu và hình học Diophantus: Mục 1.1 đến 1.4, 1.6 đến 1.9, 4.1 đến 4.3 và 4.5. Tiếp theo là Mục 5.1 đến 5.4, 5.8, 5.9, 6.1 đến 6.7 và 6.9, và Chương 13.
 - Lộ trình tới F19 Tính ổn định và tân ổn định: Chương 1, và Mục 2.1, 2.2, 2.8, 2.9, 4.1 đến 4.3. Tiếp theo là Mục 5.1 đến 5.3, 5.5, 7.1 đến 7.7, 7.9, 8.1 đến 8.6, 8.8 và 9.1 đến 9.6. Cuối cùng là Mục 10.1 đến 10.7 và 11.1 đến 11.8, và Chương 12.
-- Một khóa học một học kỳ: lộ trình ngắn nhất tới cột mốc. Hãy thêm Mục 3.1, 3.2, 3.7, 4.6, 5.8 và 5.9.
+- Một khóa học một học kỳ: lộ trình ngắn nhất tới cột mốc. Hãy thêm Mục 3.1, 3.2, 3.7, 4.6, 5.4, 5.8 và 5.9.

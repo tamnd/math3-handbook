@@ -5928,7 +5928,7 @@ Words that need a choice:
 | rank; degree (of Morley) | hạng Morley; bậc Morley. Hạng lượng từ is the quantifier rank of F2 |
 | strongly minimal; minimal; o-minimal | cực tiểu mạnh; cực tiểu; o-cực tiểu |
 | dimension; basis; independent | số chiều; cơ sở; độc lập |
-| pregeometry; matroid | tiền hình học; matroid. A finite pregeometry is a matroid of D3 |
+| pregeometry; matroid | tiền hình học; matroid. A finite pregeometry is a matroid of D12 |
 | stable; order property; strict order property | ổn định; tính chất thứ tự; tính chất thứ tự chặt |
 | to divide; to fork; to be independent over | chia trên $A$; rẽ nhánh trên $A$; độc lập trên $\mathfrak{M}$. Chia hết stays for numbers. Phân nhánh stays for the ramification of a map or an extension |
 | real closed; formally real | đóng thực: trường đóng thực; thực hình thức: trường thực hình thức |

@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/F8-model-theory/99-back/02-f8-where-next.md
-source_hash: "2e734edd"
+source_hash: "631280ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,15 +22,15 @@ Mục 8.9 đã tìm các mô hình không chuẩn của số học trong đó m�
 
 ## F9 Phương pháp forcing
 
-Chương 3 đã lấy các siêu tích của các tập. F9 lấy một siêu lũy thừa của cả vũ trụ các tập hợp, với một siêu lọc đóng với phép giao đếm được. Nó cũng bỏ qua và thực hiện các kiểu theo cách riêng của nó, vì một tập generic gặp mỗi tập trù mật của một mô hình đếm được. Mục 8.3 của cuốn sách này có cùng ý tưởng ở dạng nhỏ. Cột mốc của F9 là các tiên đề của lý thuyết tập hợp không quyết định giả thuyết continuum.
+Chương 3 đã lấy các siêu tích của các tập. F9 lấy một siêu lũy thừa của cả vũ trụ các tập hợp, với một siêu lọc đóng với phép giao đếm được. Nó cũng bỏ qua và thực hiện các kiểu theo cách riêng của nó, vì một tập generic gặp mỗi tập trù mật của một mô hình đếm được. Mục 8.3 của cuốn sách này có cùng ý tưởng ở dạng nhỏ. Cột mốc của F9 là việc các tiên đề của lý thuyết tập hợp không quyết định giả thuyết continuum. Nó cũng cần G1.
 
 ## A7 Đại số giao hoán và G7 Đa tạp đại số
 
-Chương 5 đã chứng minh bằng các công thức rằng ảnh của một ánh xạ đa thức là một tổ hợp hữu hạn của các tập không điểm, và trên đường đi nó tìm ra định lý không điểm Hilbert. A7 có phần đại số đằng sau các kết quả này: vành Noether, phép địa phương hóa và số chiều của một vành. G7 có phần hình học. Trong một trường đóng đại số, hạng Morley của một tập không điểm là số chiều của nó ở đó.
+Chương 5 đã chứng minh bằng các công thức rằng ảnh của một ánh xạ đa thức là một tổ hợp hữu hạn của các tập không điểm, và trên đường đi nó tìm ra định lý không điểm Hilbert. A7 có phần đại số đằng sau các kết quả này: vành Noether, phép địa phương hóa và số chiều của một vành. G7 có phần hình học. Trong một trường đóng đại số, hạng Morley của một tập không điểm là số chiều của nó ở đó. A7 cũng cần A6, và G7 cũng cần G1.
 
 ## D7 Tổ hợp cực trị
 
-Chương 9 đã nhìn vào hầu hết các đồ thị hữu hạn. D7 nhìn vào các đồ thị ở cực trị: một đồ thị có thể có bao nhiêu cạnh nếu nó không chứa một mảnh cho trước. Nó chứng minh bổ đề Szemerédi về các phân hoạch chính quy của mọi đồ thị lớn, trong đó không thể tránh được các cặp ngoại lệ. Hãy so sánh với Mục 12.9, nơi một điều kiện trên đồ thị loại bỏ chúng.
+Chương 9 đã nhìn vào hầu hết các đồ thị hữu hạn. D7 nhìn vào các đồ thị ở cực trị: một đồ thị có thể có bao nhiêu cạnh nếu nó không chứa một mảnh cho trước. Nó chứng minh bổ đề Szemerédi về các phân hoạch chính quy của mọi đồ thị lớn, trong đó không thể tránh được các cặp ngoại lệ. Hãy so sánh với Mục 12.9, nơi một điều kiện trên đồ thị loại bỏ chúng. D7 cũng cần D4.
 
 ## Các sách khác
 

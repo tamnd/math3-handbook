@@ -9,7 +9,7 @@ Ask the same two questions about dense linear orders without endpoints. The answ
 Morley proved in 1965 that it cannot, if the language is countable and the axioms decide each sentence. Nothing in the question mentions a dimension. Yet the proof shows that each theory with one model of an uncountable size hides one. In each of its models there is a set that behaves like a line. Points of the line can be independent, and a basis of the line determines the model, as a basis determines a vector space. This theorem is the milestone of the book. @fig:f8-chapter-graph shows the thirteen chapters and the way to it.
 
 ::: figure fig:f8-chapter-graph {fig=f8-front-chapter-graph width=0.95}
-The thirteen chapters of this book, with short titles, in frames for the five parts. The shaded Chapter 11 has the milestone. An arrow from one chapter to another says that the second chapter uses the first. The same holds for chapters from which a path of arrows reaches it. Only the arrows that no other path of arrows gives are drawn. A chapter often needs only a few sections of an earlier one, and the reading paths below take this into account.
+The thirteen chapters of this book, with short titles, in frames for the five parts. The shaded Chapter 11 has the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter can also use chapters from which a path of arrows reaches it. Only the arrows that no other path of arrows gives are drawn. A chapter often needs only a few sections of an earlier one, and the reading paths below take this into account.
 :::
 
 ## Why read it
@@ -38,9 +38,10 @@ The book is for students in the first year of a graduate program who have finish
 
 You need these parts of earlier books.
 
-- From F2: languages, structures and truth in Chapter 5, and compactness, ultraproducts and elementary substructures in Chapter 8. Chapter 9 of F2 has complete theories, the test of Vaught and the first quantifier elimination. Chapters 7 and 8 of this book also use Boolean algebras from Sections 2.3 to 2.5 of F2, and the construction of a model from witnesses in its Chapter 7. Section 8.9 needs Peano arithmetic from Chapter 10 of F2.
+- From F2: languages, structures and truth in Chapter 5, and compactness, ultraproducts and elementary substructures in Chapter 8. Chapter 9 of F2 has complete theories, the test of Vaught and the first quantifier elimination. Chapters 7 and 8 of this book also use Boolean algebras from Sections 2.3 to 2.5 of F2, and the construction of a model from witnesses in its Chapter 7. Section 8.9 needs Peano arithmetic and the incompleteness theorems from Chapters 10 and 11 of F2.
 - From F3: sums, products and powers of cardinals in Chapter 6, and the lemma of Zorn in Section 7.3. Cofinalities are in Sections 8.1 to 8.3, ultrafilters in Sections 9.1 to 9.3, and recursion on ordinals in Section 4.3.
 - From A5: extensions and degrees in Chapter 1, symmetric polynomials in Section 2.7, finite fields in Chapter 5, and algebraic closures and transcendence degree in Chapter 11. Chapters 6 and 10 also use Galois theory from Chapters 4 and 6 of A5.
+- From books that these three need: ordered fields, limits and the intermediate value theorem from N1, the theorems of Sylow from A3, and polynomial rings and ideals from A4.
 
 You do not need topology, probability or algebraic geometry. The book does not prove the completeness theorem, compactness, or the theorem of Łoś again. It recalls what they say and names the section of F2 that proves them. Take the test @sec:f8-are-you-ready first. It takes about 60 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start.
 
@@ -113,6 +114,6 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - The shortest path to the milestone: Sections 1.1 to 1.8, 2.1, 2.2, 2.8, 2.9, 4.1 to 4.3 and 5.1 to 5.3. Then come Sections 7.1 to 7.3, 7.5, 7.6, 8.1 to 8.4, 10.1 to 10.6 and 11.1 to 11.8.
 - Fields and algebra: Sections 1.1 to 1.4, 1.6 to 1.9, 3.1, 3.2, 3.7 and 4.1 to 4.3. Then come Chapters 5 and 6.
 - Graphs and combinatorics: Sections 1.1 to 1.7, 3.1, 3.2, 3.7, 4.1 to 4.3 and 5.1 to 5.3. Then come Sections 7.1 to 7.6, 7.9 and 8.1 to 8.6. Last come Chapter 9 and Sections 12.1 to 12.3 and 12.9.
-- The path to F18 O-Minimality and Diophantine Geometry: Sections 1.1 to 1.4, 1.6 to 1.9, 4.1 to 4.3 and 4.5. Then come Sections 5.1 to 5.3, 5.8, 5.9, 6.1 to 6.6 and 6.9, and Chapter 13.
+- The path to F18 O-Minimality and Diophantine Geometry: Sections 1.1 to 1.4, 1.6 to 1.9, 4.1 to 4.3 and 4.5. Then come Sections 5.1 to 5.4, 5.8, 5.9, 6.1 to 6.7 and 6.9, and Chapter 13.
 - The path to F19 Stability and Neostability: Chapter 1, and Sections 2.1, 2.2, 2.8, 2.9, 4.1 to 4.3. Then come Sections 5.1 to 5.3, 5.5, 7.1 to 7.7, 7.9, 8.1 to 8.6, 8.8 and 9.1 to 9.6. Last come Sections 10.1 to 10.7 and 11.1 to 11.8, and Chapter 12.
-- A course of one semester: the shortest path to the milestone. Add Sections 3.1, 3.2, 3.7, 4.6, 5.8 and 5.9.
+- A course of one semester: the shortest path to the milestone. Add Sections 3.1, 3.2, 3.7, 4.6, 5.4, 5.8 and 5.9.
