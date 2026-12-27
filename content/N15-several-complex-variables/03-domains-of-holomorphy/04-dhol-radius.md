@@ -56,7 +56,7 @@ Let $\Omega \subseteq \mathbb{C}^n$ be a domain of holomorphy and $K \subset \Om
 :::
 
 ::: remark rem:dhol-coordinates (Other coordinates)
-Let $A \colon \mathbb{C}^n \to \mathbb{C}^n$ be linear and bijective. Then $\Omega$ is a domain of holomorphy exactly if $A(\Omega)$ is, and the hull of $A(K)$ in $A(\Omega)$ is $A(\hat K_\Omega)$. To see this, compose all functions with $A$ or $A^{-1}$. So the corollary holds as well for polydiscs in other coordinates, for example after a unitary map. The polydiscs then have other directions, and one can make them long in one direction and thin in all others.
+Let $A \colon \mathbb{C}^n \to \mathbb{C}^n$ be linear and bijective. Then $\Omega$ is a domain of holomorphy exactly if $A(\Omega)$ is, and the hull of $A(K)$ in $A(\Omega)$ is $A(\hat K_\Omega)$. To see this, compose all functions with $A$ or $A^{-1}$. So the corollary holds as well for polydiscs in other coordinates, for example after a unitary map.
 :::
 
 The Hartogs figure with $a = 0.4$ and $b = 0.6$ does not satisfy the corollary. For $r = (1, 1)$ the circle $K$ in @fig:dhol-radius has $\delta_r(K) = 0.2$. The hull contains points with $\lvert w \rvert$ arbitrarily close to 0.6, so $\delta_r(\hat K_H) = 0$. In this way one hull proves that $H$ is not a domain of holomorphy.

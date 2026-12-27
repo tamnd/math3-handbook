@@ -19,7 +19,7 @@ Describe $\log \lvert B_2 \rvert$ by an inequality $t < \psi(s)$ with $s < 0$. S
 :::
 
 ::: exercise exr:dhol-hull-twice {level=2}
-For an arbitrary set $A \subseteq \Omega$ let $\hat A$ be the set of all $z \in \Omega$ with $\lvert f(z) \rvert \le \sup_A \lvert f \rvert$ for all $f \in \mathcal{O}(\Omega)$. The value $\infty$ is allowed for the supremum.
+For a nonempty set $A \subseteq \Omega$ let $\hat A$ be the set of all $z \in \Omega$ with $\lvert f(z) \rvert \le \sup_A \lvert f \rvert$ for all $f \in \mathcal{O}(\Omega)$. The value $\infty$ is allowed for the supremum.
 
 1. Show that the hull of $\hat A$ is $\hat A$.
 2. Show that $\hat K_\Omega \cup \hat L_\Omega$ lies in the hull of $K \cup L$. Let $S_1, S_2, S_3$ be the sides of a triangle in $\mathbb{C}$. Show that the hull of $S_1 \cup S_2 \cup S_3$ in $\mathbb{C}$ is larger than the union of the three hulls.

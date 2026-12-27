@@ -16,9 +16,9 @@ assert np.all((x[h] < y[h]) | ((x[h] < E) & (y[h] < E)))
 assert np.any((x < C) & ~h & (x < y))
 
 ALT = ("Two charts with the axes |z| and |w|. Left: the filled triangle with the corners (0, 0), (0, 1) and (1, 1). "
-       "The origin is a hollow dot. Right: the same triangle and a small square with the side 0.25 at the origin. A "
-       "darker L-shaped region is the part of the strip left of 0.6 that lies left of 0.25 or above 0.6. A dashed line "
-       "closes the strip.")
+       "The origin is a hollow dot. Right: the same triangle and a darker L-shaped region that also covers the "
+       "corner at the origin. It is the part of the strip left of 0.6 that lies left of 0.25 or above 0.6. A dashed "
+       "line closes the strip.")
 
 
 @figure("n15-dhol-triangle", size=(WIDE, 2.2), panels=2, alt=ALT)

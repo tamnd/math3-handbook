@@ -1,7 +1,7 @@
 """N15, Chapter 3, fig:dhol-gap. A series that stops at every point of the unit circle.
 
-The program sums the first 13 terms of the series of z^(2^k) and checks the peaks at the angles pi j / 2^m and the step
-of about 1 on three radii.
+The program sums the first 13 terms of the series of z^(2^k) and checks the peaks near pi/2, pi and 3 pi/2, and the
+step of about 1 on three radii.
 """
 
 import numpy as np
@@ -30,10 +30,10 @@ ROWS = [size(1 - 0.5 ** M, np.full(10, q)) for q in ANGLES]
 for row in ROWS:
     assert np.all(np.abs(np.diff(row)[5:] - 1) < 0.15)
 
-ALT = ("Two charts. Left: the modulus over the angle from 0 to 2 pi. The curve for the radius 0.99 has high peaks at "
-       "0, pi/2, pi, 3 pi/2 and 2 pi and smaller peaks between them, with a height of about 6.3 at 0. The curve for "
-       "the radius 0.9 is lower and has the height 3 at 0. Right: three rows of dots against m from 1 to 10. From "
-       "m = 6 on each row rises by about 1 in each step. The row for the angle 0 is the highest.")
+ALT = ("Two charts. Left: the modulus over the angle from 0 to 2 pi. The curve for the radius 0.99 has many narrow "
+       "peaks. The highest is about 6.3 at 0 and 2 pi, and there is a peak of about 4.3 at pi. The curve for the "
+       "radius 0.9 is smoother and mostly lower and has the height 3 at 0. Right: three rows of dots against m from "
+       "1 to 10. From m = 6 on each row rises by about 1 in each step. The row for the angle 0 is the highest.")
 
 
 @figure("n15-dhol-gap", size=(WIDE, 2.2), panels=2, alt=ALT)

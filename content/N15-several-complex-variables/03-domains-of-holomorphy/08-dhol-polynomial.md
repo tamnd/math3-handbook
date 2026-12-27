@@ -18,7 +18,7 @@ Let $K \subset \mathbb{C}$ be compact, and let $U$ be a bounded component of $\m
 
 ## Two circles
 
-In $\mathbb{C}^2$ the shape of the complement says nothing.
+In $\mathbb{C}^2$ a connected complement does not decide. We compare the two circles of @fig:dhol-circles.
 
 ::: example ex:dhol-circles (Two circles in two variables)
 Let
@@ -53,7 +53,7 @@ The first $n$ components determine $z$. This gives the injectivity and the inver
 *$M$ is a submanifold.* The set $U = \{ (u, v) \in \Delta^{n+m} : Ru \in P \}$ is open and contains $M$. The map $(u, v) \mapsto (u, v - f(Ru))$ is biholomorphic from $U$ onto an open set, with inverse $(u, v') \mapsto (u, v' + f(Ru))$. It maps $M$ onto the part of this open set where the last $m$ coordinates are 0. This is @def:hsev-submanifold.
 :::
 
-A polydisc is the simplest domain that we know. So a problem on $P$ becomes a problem on $\Delta^{n+m}$, if functions on $M$ extend to the polydisc. Section 6.5 uses this map to approximate functions by polynomials, and Chapter 10 comes back to it.
+A polydisc is the simplest domain that we know. So a problem on $P$ becomes a problem on $\Delta^{n+m}$, if functions on $M$ extend to the polydisc. Chapter 10 comes back to this map.
 
 ::: check chk:dhol-polynomial
 1. What is the polynomial hull of the annulus $1 \le \lvert z \rvert \le 2$ in $\mathbb{C}$?

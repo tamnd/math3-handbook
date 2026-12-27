@@ -21,6 +21,11 @@ def draw(x, y, h):
     return np.column_stack([x - 0.4 * y, 0.32 * y + 0.75 * h])
 
 
+def at(x, y):
+    """The point x + iy of the plane."""
+    return draw(np.array([x]), np.array([y]), np.zeros(1))[0]
+
+
 FLAT = draw(Z.real, Z.imag, 0 * T)
 HIGH = draw(Z.real, Z.imag, W.real)
 FRAME = draw(np.array([-1.3, 1.3, 1.3, -1.3]), np.array([-1.3, -1.3, 1.3, 1.3]), np.zeros(4))
@@ -35,10 +40,10 @@ def circles(a, b):
     for c in (a, b):
         c.view(-1.95, 1.95, -1.15, 1.25)
         c.path(list(map(tuple, FRAME)), color="muted", width=0.5, closed=True)
-        c.label(draw(np.array([-1.12]), np.array([1.08]), np.zeros(1))[0], "z", pos="center", size="footnotesize", color="muted")
+        c.label(at(-1.12, 1.08), "z", pos="center", size="footnotesize", color="muted")
     a.region(list(map(tuple, FLAT[:-1])), k=0.75, edge="accent", width=1.6)
     a.label((0, 0), r"\hat K_1", pos="center", color="accent")
-    a.label(draw(np.array([1.11]), np.array([-0.84]), np.zeros(1))[0], "K_1", pos="center", size="footnotesize")
+    a.label(at(1.11, -0.84), "K_1", pos="center", size="footnotesize")
     b.path(FLAT, color="muted", width=0.8, dash="dashed")
     for i in range(0, 144, 9):
         b.segment(FLAT[i], HIGH[i], color="muted", width=0.5)

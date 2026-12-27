@@ -37,10 +37,10 @@ LINES = [edge(2), edge(4), [(L, L2), (0, L2), (L2, 0), (L2, L)], [(TOP - 0.2, 0)
 FILL = [[(L, L), *LINES[0]], [(L, L), *LINES[1]], [(L, L), *LINES[2]],
         [(L, L), (TOP, L), (TOP, 0), (0, 0), (0, TOP), (L, TOP)]]
 
-ALT = ("Four charts with the axes s and t. Each shows a filled set that goes on to the left and down. 1: the set under "
-       "a curve with a round corner near the origin. 2: a similar set with a corner of another shape. 3: a quarter "
-       "plane with its corner cut off by a sloping line. 4: all points with s below 0 or t below 0, a set with an "
-       "inner corner at the origin.")
+ALT = ("Four charts with the axes s and t. Each shows a filled set without an end on the left and below. 1: the set "
+       "under a curve with a round corner near the origin. 2: a similar set with a corner of another shape. 3: a "
+       "quarter plane with its corner cut off by a sloping line. 4: all points with s below 0 or t below 0, a set "
+       "with an inner corner at the origin.")
 
 
 @figure("n15-dhol-reinhardt", size=(FULL, 1.55), panels=4, alt=ALT)

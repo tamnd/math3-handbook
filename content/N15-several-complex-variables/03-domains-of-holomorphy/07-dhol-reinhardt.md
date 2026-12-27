@@ -2,7 +2,7 @@
 title: Reinhardt domains again
 ---
 
-Chapter 2 extends the functions on a Reinhardt domain $\Omega$ to a larger domain $\hat\Omega$. Is $\hat\Omega$ the end? And is each complete, logarithmically convex Reinhardt domain the domain of convergence of a power series? The hulls answer both questions. For Reinhardt domains the monomials are enough to bound a hull.
+Chapter 2 extends the functions on some Reinhardt domains $\Omega$ to a larger domain $\hat\Omega$. Is $\hat\Omega$ the end? And is each complete, logarithmically convex Reinhardt domain the domain of convergence of a power series? The hulls answer both questions. For Reinhardt domains the monomials are enough to bound a hull.
 
 ::: theorem thm:dhol-reinhardt (Complete Reinhardt domains) {lean="none: not in Mathlib"}
 For a complete Reinhardt domain $\Omega \subseteq \mathbb{C}^n$ these statements are equivalent.
@@ -57,12 +57,14 @@ func Separate(K []Radii, a Radii, deg int) (j, k int, ok bool) {
 }
 ```
 
-Let $\Omega$ be the hull of @ex:hart-bidiscs, given by $\lvert z \rvert, \lvert w \rvert, \lvert zw \rvert < 2$. Let $K$ be the union of the two tori with the radii $(1, 1.9)$ and $(1.9, 1)$. For the point $(1.5, 1.5)$ the program finds $zw$, since $2.25 > 1.9$. For $(1.3, 1.4)$ it finds no monomial, for any degree. By the proof this point is in the set $L$ that belongs to the two tori.
+Let $\Omega$ be the hull of @ex:hart-bidiscs, given by $\lvert z \rvert, \lvert w \rvert, \lvert zw \rvert < 2$. Let $K$ be the union of the two tori with the radii $(1, 1.9)$ and $(1.9, 1)$. For the point $(1.5, 1.5)$ the program finds $zw$, since $2.25 > 1.9$. The point $(1.3, 1.4)$ is in the set $L$ that belongs to the two tori. So no monomial separates it, and the program finds none.
 
 ## Four pictures
 
+In @fig:dhol-reinhardt three sets are convex and one is not.
+
 ::: figure fig:dhol-reinhardt {fig=n15-dhol-reinhardt width=0.95 panels=4}
-The sets $\log \lvert \Omega \rvert$ of four complete Reinhardt domains, with $s = \log \lvert z \rvert$ and $t = \log \lvert w \rvert$. From left to right: the ball, the ellipsoid $\lvert z \rvert^2 + \lvert w \rvert^4 < 1$, the part $\lvert zw \rvert < 2$ of the bidisc of radius 2, and the region $\lvert z \rvert < 1$ or $\lvert w \rvert < 1$. The first three sets are convex. The last one is not.
+The sets $\log \lvert \Omega \rvert$ of four complete Reinhardt domains, with $s = \log \lvert z \rvert$ and $t = \log \lvert w \rvert$. From left to right: the ball, the ellipsoid $\lvert z \rvert^2 + \lvert w \rvert^4 < 1$, the part $\lvert zw \rvert < 2$ of the bidisc of radius 2, and the region $\lvert z \rvert < 1$ or $\lvert w \rvert < 1$.
 :::
 
 ::: example ex:dhol-ellipsoid (Ellipsoids)
