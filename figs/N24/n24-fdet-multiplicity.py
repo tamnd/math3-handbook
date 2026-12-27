@@ -32,6 +32,5 @@ def multiplicity(c):
     c.label((1, 0), "1", pos="below", size="footnotesize", gap=15)
     c.label((ZEROS[0], 0), "0.909", pos="below left", size="scriptsize", color="series2", gap=3)
     c.label((ZEROS[1], 0), "1.111", pos="below right", size="scriptsize", color="series2", gap=3)
-    c.label((1.02, d(1.02, -0.01)), r"\varepsilon = -0.01", pos="above", size="scriptsize", color="series3", gap=5)
-    c.label((1.24, d(1.24, 0.01)), r"\varepsilon = 0.01", pos="below right", size="scriptsize", color="series2", gap=3)
-    c.label((0.76, d(0.76, 0)), r"\varepsilon = 0", pos="below left", size="scriptsize", color="series1", gap=2)
+    for e, name, col in ((-0.01, "-0.01", "series3"), (0, "0", "series1"), (0.01, "0.01", "series2")):
+        c.label((1.3, d(1.3, e)), rf"\varepsilon = {name}", pos="right", size="scriptsize", color=col, gap=4)

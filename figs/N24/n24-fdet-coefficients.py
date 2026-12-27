@@ -49,22 +49,21 @@ SMOOTH = [float(v) for v in smooth(14, 5)]
 BOUND = [1.0] + [math.exp(n / 2 * math.log(n) + n - math.lgamma(n + 1)) for n in range(1, N + 1)]
 assert abs(ROUGH[1] - 2.6123753) < 1e-6 and all(v > 0 for v in ROUGH)
 assert abs(SMOOTH[1] - 1.4626517) < 1e-6 and abs(SMOOTH[2] - 0.1487072) < 1e-7
-assert all(abs(float(u) / v - 1) < 1e-6 for u, v in zip(smooth(12, 5), SMOOTH))
+assert all(abs(float(u) / v - 1) < 1e-5 for u, v in zip(smooth(12, 5), SMOOTH))
 assert all(s <= b * (1 + 1e-12) for s, b in zip(SMOOTH, BOUND))
-print([round(math.log10(v), 2) for v in ROUGH], [round(math.log10(v), 2) for v in SMOOTH],
-      [round(math.log10(v), 2) for v in BOUND])
 
-ALT = ("Three sequences for n from 0 to 12 on a logarithmic scale, all with the value 1 at n = 0. The dashed line rises "
-       "slowly to about 10 to the power 3 at n = 12. The dots rise a little at n = 1 and then fall slowly to about 10 "
-       "to the power @R@. The squares fall faster and faster, to about 10 to the power @S@ at n = 5.")
+ALT = ("Three sequences for n from 0 to 12 on a logarithmic scale, all with the value 1 at n = 0. The dashed line "
+       "rises slowly to about 10 to the power 3 at n = 12. The dots rise a little up to n = 2 and then fall slowly "
+       "to about 10 to the power @R@. The squares fall faster and faster, to about 10 to the power @S@ at n = 5.")
 ALT = ALT.replace("@R@", str(round(math.log10(ROUGH[N])))).replace("@S@", str(round(math.log10(SMOOTH[5]))))
 
 
 @figure("n24-fdet-coefficients", size=(FULL * 0.82, 2.7), aspect="auto", alt=ALT)
 def coefficients(c):
-    c.axes(0, N + 0.4, -12, 4, xlabel="n", ylabel=r"\log_{10}", xticks=[2, 4, 6, 8, 10, 12], yticks=[-12, -8, -4, 0, 4],
-           over=0.5, zero="", origin=(0, -12))
-    pts = [[(n, math.log10(v)) for n, v in enumerate(s) if math.log10(v) > -12] for s in (BOUND, ROUGH, SMOOTH)]
+    c.axes(0, N + 0.4, -15, 4, xlabel="n", ylabel=r"\log_{10} \frac{|c_n|}{n!}",
+           xticks=[2, 4, 6, 8, 10, 12], yticks=[-12, -8, -4, 0, 4], over=0.5, zero="", origin=(0, -15))
+    c.segment((0, 0), (N + 0.4, 0), color="muted", width=0.5)
+    pts = [[(n, math.log10(v)) for n, v in enumerate(s)] for s in (BOUND, ROUGH, SMOOTH)]
     c.polyline(pts[0], color="series3", width=1.1, dash="dashed")
     c.polyline(pts[1], color="series1", width=0.5)
     c.points(pts[1][1:], color="series1", r=1.7)

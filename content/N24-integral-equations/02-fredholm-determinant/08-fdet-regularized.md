@@ -17,7 +17,7 @@ Let $z = x + iy$. Then $|(1 - z)e^z|^2 = (1 - 2x + |z|^2) \, e^{2x}$, and $1 + t
 :::
 
 ::: figure fig:fdet-circle {fig=n24-fdet-circle width=0.86}
-The number $|(1 - z)e^z| \, e^{-|z|^2/2}$ in the plane, on circles around 0 as a function of the angle $\theta$ of $z = re^{i\theta}$. It is at most 1 for each $z$. It is 1 exactly where $|z|^2 = 2\operatorname{Re} z$, on the circle with center 1 and radius 1 (right picture), and it is 0 at $z = 1$.
+The number $|(1 - z)e^z| \, e^{-|z|^2/2}$ on the circles $|z| = r$ for $r = 0.5$, $1$ and $2$, as a function of the angle $\theta$ of $z = re^{i\theta}$ (left picture). It is at most 1 for each $z$. It is 1 exactly where $|z|^2 = 2\operatorname{Re} z$, on the circle with center 1 and radius 1 (right picture), and it is 0 at $z = 1$.
 :::
 
 ## Operators of finite rank

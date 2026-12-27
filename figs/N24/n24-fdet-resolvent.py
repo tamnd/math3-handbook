@@ -36,20 +36,22 @@ for _z in (0, 5, 20):
     _h = 1e-6
     assert abs((r(Y + _h, _z) + r(Y - _h, _z) - 2 * r(Y, _z)) / _h + 1) < 1e-4
 assert abs(r(Y, 5) - 0.3533) < 5e-4 and abs(r(Y, 0) - 0.21) < 1e-12 and abs(r(0.65, 20) + 0.224) < 1e-3
+assert -0.003 < min(r(j / 100, 20) for j in range(31)) <= max(r(j / 100, 20) for j in range(31)) <= 0
 
-ALT = ("Three curves over x from 0 to 1, all 0 at both ends, with a corner at x = 0.3. The solid curve for 5 rises to about "
-       "0.35 at the corner and falls to 0 at x = 1. The dotted curve for 0 rises to 0.21 at the corner and falls on a "
-       "straight line. The dashed curve for 20 is small and positive for small x, passes 0 near 0.3 and goes down to about "
-       "-0.22 near x = 0.65.")
+ALT = ("Three curves over x from 0 to 1, all 0 at both ends, with a corner at x = 0.3. The solid curve for 5 rises "
+       "to about 0.35 at the corner and falls to 0 at x = 1. The dotted curve for 0 rises to 0.21 at the corner and "
+       "falls on a straight line. The dashed curve for 20 stays very close to 0 up to x = 0.3 and then goes down to "
+       "about -0.22 near x = 0.65.")
 
 
 @figure("n24-fdet-resolvent", size=(FULL * 0.82, 2.5), aspect="auto", alt=ALT)
 def resolvent(c):
-    c.axes(0, 1, -0.28, 0.4, xlabel="x", ylabel=r"R(x, 0.3; \lambda)", xticks=[], yticks=[-0.2, 0.2, 0.4],
+    c.axes(0, 1, -0.28, 0.4, xlabel="", ylabel=r"R(x, 0.3; \lambda)", xticks=[], yticks=[-0.2, 0.2, 0.4],
            over=0.04, zero="0")
     c.segment((Y, -0.28), (Y, 0.4), color="muted", width=0.5)
     c.label((Y, -0.28), "x = 0.3", pos="below", size="footnotesize", gap=2.6)
-    c.label((1, 0), "1", pos="below", size="footnotesize", gap=3)
+    c.label((1, 0), "1", pos="below right", size="footnotesize", gap=2.5)
+    c.label((1.04, 0), "x", pos="right", gap=2)
     for z, col, dash in ((5, "series1", "solid"), (20, "series2", "dashed"), (0, "series3", "dotted")):
         for p, q in ((0, Y), (Y, 1)):
             c.function(lambda x, z=z: r(x, z), p, q, n=120, color=col, width=1.2, dash=dash)

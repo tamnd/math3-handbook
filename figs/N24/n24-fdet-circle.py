@@ -31,10 +31,10 @@ assert f(1) == 0
 STYLE = (("series1", "solid"), ("series2", "dashed"), ("series3", "dotted"))
 
 ALT = ("Left: three curves over the angle from -pi to pi, all at most 1. The solid one, for r = 0.5, has a small dip "
-       "at 0 and touches 1 on both sides. The dashed one, for r = 1, touches 1 at -pi/3 and pi/3 and falls to 0 at the "
-       "angle 0. The dotted one, for r = 2, is near 0 for large angles and touches 1 at the angle 0. Right: three circles "
-       "around 0 with the radii 0.5, 1 and 2, and a thick circle with center 1 and radius 1. Dots mark the points where the "
-       "thick circle meets the others.")
+       "at 0 and touches 1 on both sides. The dashed one, for r = 1, touches 1 at -pi/3 and pi/3 and falls to 0 at "
+       "the angle 0. The dotted one, for r = 2, is near 0 for large angles and touches 1 at the angle 0. Right: "
+       "three circles around 0 with the radii 0.5, 1 and 2, and a thick circle with center 1 and radius 1. Dots mark "
+       "the points where the thick circle meets the others.")
 
 
 @figure("n24-fdet-circle", size=(FULL * 0.86, 2.5), panels=2, share=False, ratios=(1.25, 1), aspect="auto", alt=ALT)
@@ -47,11 +47,13 @@ def circle(a, b):
         a.function(lambda s, r=r: f(cmath.rect(r, s)), -p, 0, n=160, color=col, width=1.2, dash=dash)
         a.function(lambda s, r=r: f(cmath.rect(r, s)), 0, p, n=160, color=col, width=1.2, dash=dash)
         a.points([(s, 1) for s in ({0.0} if t < 1e-6 else {t, -t})], color=col, r=1.7)
-    a.label((-2.7, f(cmath.rect(0.5, -2.7))), "r = 0.5", pos="above", size="scriptsize", color="series1", gap=4)
-    a.label((-2.5, f(cmath.rect(1, -2.5))), "r = 1", pos="above left", size="scriptsize", color="series2", gap=2)
+    a.label((-2.6, 0.73), "r = 0.5", pos="center", size="scriptsize", color="series1")
+    a.label((-1.93, 0.48), "r = 1", pos="center", size="scriptsize", color="series2")
     a.label((1.0, f(cmath.rect(2, 1.0))), "r = 2", pos="above right", size="scriptsize", color="series3", gap=2)
-    b.axes(-2, 2, -2, 2, xlabel=r"\operatorname{Re} z", ylabel=r"\operatorname{Im} z", xticks=[], yticks=[],
+    b.aspect = "equal"
+    b.axes(-2, 2.2, -2, 2, xlabel="", ylabel=r"\operatorname{Im} z", xticks=[], yticks=[],
            over=0.35, zero="")
+    b.label((2.55, 0), r"\operatorname{Re} z", pos="below", gap=3)
     for r, t, (col, dash) in zip(RADII, ANGLE, STYLE):
         b.circle((0, 0), r, color=col, width=0.8, dash=dash)
     b.circle((1, 0), 1.0, color="ink", width=1.5)

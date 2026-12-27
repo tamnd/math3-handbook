@@ -106,7 +106,7 @@ For each $\varepsilon > 0$ this is less than $\exp(r^{1/s + \varepsilon})$ for l
 For a continuous kernel the order is at most 2, and for a Lipschitz kernel ($\alpha = 1$) it is at most $\frac23$. The kernel $\min(x, y) - xy$ is Lipschitz, and its determinant $\frac{\sin\sqrt\lambda}{\sqrt\lambda}$ has order $\frac12$. The bound is not exact here, but it is less than 1, and this is what @sec:fdet-traces needs.
 
 ::: figure fig:fdet-coefficients {fig=n24-fdet-coefficients width=0.82}
-The size of the coefficients $\frac{c_n}{n!}$ on a logarithmic scale. Dots: the kernel $\sum_{j \ge 1} j^{-3/2} \cos 2\pi j(x - y)$, which is continuous but not smooth. Squares: the smooth kernel $e^{xy}$. Dashed: the bound $\frac{n^{n/2}}{n!} M^n$ from Hadamard's inequality, with $M = e$ for the kernel $e^{xy}$.
+The size of the coefficients $\frac{c_n}{n!}$ on a logarithmic scale. Dots: the kernel $\sum_{j \ge 1} j^{-3/2} \cos 2\pi j(x - y)$, which is continuous but not smooth. Squares: the smooth kernel $e^{xy}$, for $n \le 5$. Dashed: the bound $\frac{n^{n/2}}{n!} M^n$ from Hadamard's inequality, with $M = e$ for the kernel $e^{xy}$.
 :::
 
 ::: pitfall pit:fdet-diagonal (The diagonal counts)

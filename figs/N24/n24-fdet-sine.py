@@ -29,18 +29,18 @@ for _z in (1, -4):
     assert abs(math.exp(_s) / d(_z) - 1) < 1e-5
 assert abs(d(-4) - 1.8134) < 1e-4 and 100 < (4 * math.pi) ** 2
 
-ALT = ("The curve starts near 1.81 at -4, falls through 1 at 0 and crosses the axis at a dot at pi squared, near 9.9. It "
-       "has a minimum near -0.22, crosses the axis upward at 4 pi squared, near 39.5, has a small maximum, and "
-       "crosses the axis downward at 9 pi squared, near 88.8.")
+ALT = ("The curve starts near 1.81 at -4, falls through 1 at 0 and crosses the axis at a dot at pi squared, near "
+       "9.9. It has a minimum near -0.22, crosses the axis upward at 4 pi squared, near 39.5, has a small maximum, "
+       "and crosses the axis downward at 9 pi squared, near 88.8.")
 _min = min(d(z / 10) for z in range(100, 390))
 assert abs(_min + 0.217) < 1e-3
 
 
 @figure("n24-fdet-sine", size=(FULL * 0.82, 2.4), aspect="auto", alt=ALT)
 def sine(c):
-    c.axes(-4, 100, -0.4, 1.9, xlabel=r"\lambda", ylabel=r"D(\lambda)", xticks=[20, 60, 80], yticks=[1],
+    c.axes(-4, 105, -0.4, 1.9, xlabel="", ylabel=r"D(\lambda)", xticks=[20, 60, 80], yticks=[1],
            over=0.15, zero="")
-    c.segment((100, 0), (103, 0), color="ink", width=0.5)
+    c.label((105, 0), r"\lambda", pos="right", gap=2)
     c.function(d, -4, 100, n=500, color="series1", width=1.2)
     for z, name, pos in zip(ZEROS, (r"\pi^2", r"4\pi^2", r"9\pi^2"), ("above right", "above left", "above right")):
         c.point((z, 0), color="ink", r=2.0)

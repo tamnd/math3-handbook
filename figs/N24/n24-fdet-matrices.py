@@ -6,8 +6,7 @@ in exact fractions and checks .84955 for n = 4 and .84197 for n = 16.
 
 from fractions import Fraction
 
-from mhb.figlib import FULL, figure
-from mhb.figlib.style import tint
+from mhb.figlib import FULL, figure, tint
 
 
 def k(x, y):

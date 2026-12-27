@@ -5,8 +5,7 @@ the rows x_j and x_j^2. The program checks this product, and that QP/n is close 
 with the entries 1/3, 1/4, 1/4, 1/5. A darker cell is a larger entry; QP is drawn as QP/n on the same scale.
 """
 
-from mhb.figlib import FULL, figure
-from mhb.figlib.style import tint
+from mhb.figlib import FULL, figure, tint
 
 N = 8
 X = [(2 * i + 1) / (2 * N) for i in range(N)]
@@ -30,7 +29,7 @@ ALT = ("Left: a tall matrix with 8 rows and 2 columns times a wide matrix with 2
        "tall matrix gives a square matrix with 2 rows and 2 columns.")
 
 
-def cells(c, m, x, top, scale=1.0, col="accent"):
+def cells(c, m, x, top, scale=1.0, col="series3"):
     """The matrix m with cells of side 1, its upper left corner at (x, top); returns its right end."""
     for i, r in enumerate(m):
         for j, v in enumerate(r):
