@@ -1,0 +1,12 @@
+key: simon1997
+type: article
+authors: [Daniel R. Simon]
+title: "On the power of quantum computation"
+journal: SIAM Journal on Computing
+volume: 26
+number: 5
+year: 1997
+pages: 1474-1483
+doi: 10.1137/S0097539796298637
+open: false
+note: A problem with an oracle that a quantum computer solves in polynomial time and that needs exponential time on a machine with coins.
