@@ -3107,6 +3107,9 @@ symbols:
         meaning: the degree of a continuous map from a compact oriented manifold to a connected oriented manifold, the number of preimages of a point with signs
       - scope: D7/09-polynomial-method
         meaning: 'the total degree of a polynomial in several variables; the zero polynomial has degree 0 in the theorem of Chevalley'
+      - scope: G14/12-chow-groups
+        meaning: 'the degree of a zero-cycle on a proper scheme over a field; for a subscheme of a projective space, the degree from its Hilbert polynomial'
+        concept: degree-of-zero-cycle
   # D1 Discrete Mathematics, Chapter 12
   - latex: '\nu(.)'
     meaning: the largest size of a matching of G
@@ -5999,6 +6002,8 @@ symbols:
         meaning: the order of a function or a form G at a smooth point p of a curve, as ord_p(G)
       - scope: G7/07-bezout-theorem
         meaning: the order of a form G at a smooth point p of a curve, as ord_p(G)
+      - scope: G14/12-chow-groups
+        meaning: 'the order of a rational function along a subvariety V of codimension 1, as \operatorname{ord}_V(r), and the order that a local domain A of dimension 1 gives'
   - latex: '\operatorname{ind}_{.}(.)'
     meaning: the index of a unit to the base of a primitive root, its discrete logarithm
     concept: discrete-logarithm
@@ -7837,6 +7842,10 @@ symbols:
     meaning: the truncated SVD of rank k of a matrix A
     concept: truncated-svd
     volume: C3
+    local:
+      - scope: G14/12-chow-groups
+        meaning: 'the Chow group of a scheme X in dimension k, as A_k(X)'
+        concept: chow-group
   - latex: 'x_\lambda'
     meaning: the Tikhonov solution for the regularization parameter lambda
     concept: tikhonov-regularization
@@ -10164,6 +10173,9 @@ symbols:
     local:
       - scope: G13/08-quasi-coherent-sheaves
         meaning: 'the direct image of a sheaf of modules under a morphism f'
+      - scope: G14/12-chow-groups
+        meaning: 'the push-forward of cycles under a proper morphism f; on sheaves, the direct image'
+        concept: push-forward-of-cycles
   - latex: 'f^\ast'
     meaning: the inverse image of subsets under a map f
     concept: preimage
@@ -10171,6 +10183,9 @@ symbols:
     local:
       - scope: G13/08-quasi-coherent-sheaves
         meaning: 'the pullback of a sheaf of modules under a morphism f'
+      - scope: G14/12-chow-groups
+        meaning: 'the pull-back of cycles under a flat morphism f; on sheaves, the pullback'
+        concept: flat-pull-back-of-cycles
   # F6 Category Theory, Chapter 7
   - latex: '(X \downarrow G)'
     meaning: the comma category of the morphisms from X to the values of a functor G
@@ -10552,6 +10567,9 @@ symbols:
         meaning: 'the Euler-Maclaurin approximation of \zeta(s) with m corrections, as Z_m(s)'
       - scope: P6/04-levy-bdg
         meaning: 'a complex Brownian motion B^1_t + i B^2_t, as Z_t'
+      - scope: G14/12-chow-groups
+        meaning: 'the group of the cycles of dimension k on a scheme X, as Z_k(X)'
+        concept: algebraic-cycle
   - latex: '\operatorname{lev}_{.}'
     meaning: 'the level of fill of position $(i, j)$'
     concept: level-of-fill
@@ -13517,6 +13535,8 @@ symbols:
     local:
       - scope: G13/09-line-bundles-and-divisors
         meaning: the divisor of a rational function f, the sum of its orders times the prime divisors
+      - scope: G14/12-chow-groups
+        meaning: 'the divisor of a rational function r on a subvariety W, as \operatorname{div}_W(r), or of a rational section of a line bundle'
   - latex: '\operatorname{Cl}(.)'
     meaning: the divisor class group of a compact Riemann surface X, the divisors modulo the principal divisors; Cl^0(X) is the part of degree 0
     concept: divisor-class-group
@@ -21262,6 +21282,10 @@ symbols:
     meaning: 'the class of a bounded operator A in the Calkin algebra B(H)/\mathcal{K}, as [A]'
     concept: calkin-algebra
     volume: N24
+    local:
+      - scope: G14/12-chow-groups
+        meaning: 'the cycle of a subvariety, of a closed subscheme or of a Cartier divisor, and its class in the Chow group; with an index k, the cycle of a coherent sheaf'
+        concept: cycle-of-subscheme
   - latex: '\sigma_{\mathrm{ess}}(.)'
     meaning: 'the essential spectrum of a bounded operator, the spectrum of its class in the Calkin algebra'
     concept: calkin-algebra
@@ -21535,4 +21559,18 @@ symbols:
     volume: G14
   - latex: 'm_0(n, P)'
     meaning: 'a number for which the ideal sheaf of every closed subscheme of \mathbb{P}^n with the Hilbert polynomial P is m_0(n, P)-regular'
+    volume: G14
+  # G14 Cohomology of Schemes, Chapter 12
+  - latex: '\operatorname{Rat}_{.}(.)'
+    meaning: 'the group of the cycles of dimension k on X that are rationally equivalent to 0, as \operatorname{Rat}_k(X)'
+    concept: rational-equivalence
+    volume: G14
+  - latex: '\mathcal{O}_{X,V}'
+    meaning: 'the local ring of a scheme X at the generic point of a subvariety V'
+    volume: G14
+  - latex: 'c_1(\mathcal{L}) \cap .'
+    meaning: 'the first Chern class of an invertible sheaf \mathcal{L}, as a map that sends a cycle class of dimension k to one of dimension k - 1'
+    volume: G14
+  - latex: 'D \cdot \alpha'
+    meaning: 'the first Chern class of the invertible sheaf of a Cartier divisor D, applied to a cycle class \alpha'
     volume: G14
