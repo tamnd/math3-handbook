@@ -7266,3 +7266,87 @@ Terms that the plan homes, by chapter.
 | 11 | universal barrier; entropic barrier | hàm chắn phổ dụng; hàm chắn entropy |
 | 12 | central path of a conic program; self-scaled barrier | đường trung tâm của quy hoạch nón; hàm chắn tự co giãn |
 | 12 | Nesterov-Todd direction; tropical central path | hướng Nesterov-Todd; đường trung tâm nhiệt đới |
+
+### 5.56 Topos theory (F10)
+
+These words were decided from the plan (docs/plan/93_f10.md) and compared with the registry and with the Vietnamese pages of F6, F2, F9, G13 and G14. They hold for the whole volume. The words of F6 stay: vật (object), vật con (subobject), tiền bó (presheaf), bó (sheaf), thớ (stalk), bó hóa (sheafification), đơn cấu, toàn cấu, phép liên hợp, đối giới hạn lọc (filtered colimit) and phạm trù đóng Descartes. The words of F9 stay for forcing.
+
+These words have no firm source and wait for a native reader (#2560): topos and site (both kept as nouns), sieve, frame (of open sets), effective equivalence relation, comparison lemma, flat functor, filterquotient, tripos, assembly, modest set, realizer, collapse topos, bridge.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| topos; toposes; Grothendieck topos; elementary topos | topos, not translated; các topos; topos Grothendieck; topos sơ cấp |
+| site; small site; site of rings; site of definition | site, not translated, explained at the first use as a category with a notion of cover; site nhỏ; site các vành; site xác định topos |
+| sieve; covering sieve; closed sieve | sàng; sàng phủ; sàng đóng. The sieve of number theory has the same word and never stands near |
+| to cover; covering family; cover | phủ; họ phủ; phủ |
+| stage; restriction along an arrow | giai đoạn; hạn chế theo một mũi tên |
+| varying set | tập biến thiên |
+| truth value; object of truth values | giá trị chân lý; vật các giá trị chân lý |
+| subobject classifier; classifying map | bộ phân loại vật con; ánh xạ phân loại |
+| power object; membership relation; singleton map | vật tập lũy thừa; quan hệ thuộc; ánh xạ tập một phần tử. Vật lũy thừa is the exponential object of F6, and tập lũy thừa is the power set of F1 |
+| global element; global section | phần tử toàn cục; lát cắt toàn cục |
+| section (of a sheaf); section (of an epi) | lát cắt; nghịch đảo phải, as in F6, so that the two never have one word |
+| frame; map of frames | khung; ánh xạ khung |
+| Heyting algebra; Heyting implication; regular element | đại số Heyting; phép kéo theo Heyting; phần tử chính quy |
+| excluded middle; Boolean topos | luật bài trung; topos Boole |
+| basis for a topology on a category | cơ sở của một tôpô Grothendieck |
+| matching family; amalgamation; to glue | họ tương thích; phần tử dán; dán |
+| separated presheaf; separated object | tiền bó tách; vật tách |
+| locally surjective; locally injective | toàn ánh địa phương; đơn ánh địa phương |
+| associated sheaf; plus construction | bó liên kết; phép dựng cộng |
+| stable under pullback | ổn định qua kéo lùi |
+| disjoint coproduct; kernel pair; effective equivalence relation | đối tích rời; cặp hạt nhân; quan hệ tương đương hữu hiệu |
+| generating set of objects | tập sinh các vật |
+| natural numbers object | vật số tự nhiên |
+| well-pointed topos | topos có đủ phần tử toàn cục |
+| internal language; internal logic; stage by stage | ngôn ngữ nội tại; logic nội tại; theo từng giai đoạn |
+| formula in context; sequent in context; empty sort | công thức trong ngữ cảnh; dãy suy diễn trong ngữ cảnh, as in F7 and F13; loại rỗng |
+| geometric morphism; inverse image; direct image | cấu xạ hình học; ảnh ngược; ảnh trực tiếp, as in F6 |
+| flat functor; filtering functor | hàm tử phẳng; hàm tử lọc |
+| point of a topos; enough points; sober space | điểm của topos; đủ điểm; không gian sober |
+| torsor in a topos | torsor trong topos, as in G14 |
+| surjection and embedding (of toposes); subtopos | phép toàn ánh hình học; phép nhúng hình học; topos con |
+| closure operator; dense subobject; closed subobject | toán tử bao đóng; vật con trù mật; vật con đóng |
+| double negation topology | tôpô phủ định kép |
+| condition (in a poset of finite partial functions) | điều kiện, as in F9 |
+| generic; generic model; generic subobject | generic; mô hình generic; vật con generic, as in F9 |
+| constant sheaf | bó hằng |
+| geometric formula; geometric theory; coherent theory | công thức hình học; lý thuyết hình học; lý thuyết mạch lạc |
+| classifying topos; object classifier | topos phân loại; topos phân loại vật |
+| syntactic category; syntactic site | phạm trù cú pháp; site cú pháp |
+| Morita equivalence of theories; bridge | tương đương Morita của các lý thuyết; cầu nối |
+| partial combinatory algebra; combinator | đại số tổ hợp tử bộ phận; tổ hợp tử |
+| realizer; to realize; tracked map | phần tử hiện thực hóa; hiện thực hóa; ánh xạ có phần tử theo dõi |
+| assembly; modest set; partial equivalence relation | assembly, not translated; tập khiêm tốn; quan hệ tương đương bộ phận |
+| tripos; realizability topos; effective topos | tripos; topos hiện thực hóa; topos hữu hiệu |
+| milestone; stated without proof | cột mốc; chỉ phát biểu |
+
+The concepts that F10 homes, by chapter:
+
+| Ch. | English | Vietnamese |
+|---|---|---|
+| 1 | sieve; subobject classifier; object of truth values; power object | sàng; bộ phân loại vật con; vật các giá trị chân lý; vật tập lũy thừa |
+| 1 | Heyting algebra; Heyting implication; subpresheaf; global element | đại số Heyting; phép kéo theo Heyting; tiền bó con; phần tử toàn cục |
+| 2 | Grothendieck topology; site; covering sieve; basis for a Grothendieck topology | tôpô Grothendieck; site; sàng phủ; cơ sở của tôpô Grothendieck |
+| 2 | matching family; separated presheaf; canonical topology; subcanonical topology | họ tương thích; tiền bó tách; tôpô chính tắc; tôpô dưới chính tắc |
+| 2 | atomic topology; dense topology; frame (lattice); Zariski site | tôpô nguyên tử; tôpô trù mật; khung; site Zariski |
+| 3 | plus construction; associated sheaf on a site; locally surjective map; closed sieve; subsheaf | phép dựng cộng; bó liên kết trên site; ánh xạ toàn ánh địa phương; sàng đóng; bó con |
+| 3 | comparison lemma; dense subsite; Grothendieck topos; continuous G-set | bổ đề so sánh; site con trù mật; topos Grothendieck; G-tập liên tục |
+| 4 | disjoint coproduct; kernel pair; internal equivalence relation; effective equivalence relation; effective epimorphism | đối tích rời; cặp hạt nhân; quan hệ tương đương nội tại; quan hệ tương đương hữu hiệu; toàn cấu hữu hiệu |
+| 4 | generating set of objects; Giraud's theorem; localic topos; pretopos | tập sinh các vật; định lý Giraud; topos locale; tiền topos |
+| 5 | elementary topos; singleton map; Beck-Chevalley condition; reflexive pair; slice topos; Boolean topos | topos sơ cấp; ánh xạ tập một phần tử; điều kiện Beck-Chevalley; cặp phản xạ; topos lát cắt; topos Boole |
+| 5 | natural numbers object; well-pointed topos; logical functor; elementary theory of the category of sets; dependent product | vật số tự nhiên; topos có đủ phần tử toàn cục; hàm tử logic; lý thuyết sơ cấp của phạm trù các tập hợp; tích phụ thuộc |
+| 6 | internal language of a topos; Kripke-Joyal semantics; formula in context; sequent in context | ngôn ngữ nội tại của topos; ngữ nghĩa Kripke-Joyal; công thức trong ngữ cảnh; dãy suy diễn trong ngữ cảnh |
+| 6 | object of Dedekind real numbers; internal axiom of choice; external axiom of choice; Diaconescu's theorem on choice | vật các số thực Dedekind; tiên đề chọn nội tại; tiên đề chọn ngoại tại; định lý Diaconescu về tiên đề chọn |
+| 7 | geometric morphism; inverse image functor; flat functor; filtering functor; morphism of sites | cấu xạ hình học; hàm tử ảnh ngược; hàm tử phẳng; hàm tử lọc; cấu xạ site |
+| 7 | point of a topos; enough points; sober space; coherent site; Deligne's theorem on points; torsor in a topos; étale geometric morphism | điểm của topos; đủ điểm; không gian sober; site mạch lạc; định lý Deligne về điểm; torsor trong topos; cấu xạ hình học étale |
+| 8 | Lawvere-Tierney topology; universal closure operator; dense subobject; closed subobject; subtopos | tôpô Lawvere-Tierney; toán tử bao đóng phổ dụng; vật con trù mật; vật con đóng; topos con |
+| 8 | geometric embedding; geometric surjection; double negation topology; open subtopos; closed subtopos | phép nhúng hình học; phép toàn ánh hình học; tôpô phủ định kép; topos con mở; topos con đóng |
+| 9 | Cohen topos; constant sheaf on a site; generic subobject; continuum hypothesis in a topos; filterquotient of a topos; collapse topos | topos Cohen; bó hằng trên site; vật con generic; giả thuyết continuum trong topos; thương của topos theo bộ lọc; topos làm sụp |
+| 10 | object classifier; geometric formula; geometric theory; model in a topos; syntactic category; syntactic site | topos phân loại vật; công thức hình học; lý thuyết hình học; mô hình trong topos; phạm trù cú pháp; site cú pháp |
+| 10 | classifying topos; generic model; coherent theory; Zariski topos; Morita equivalence of theories; Schanuel topos | topos phân loại; mô hình generic; lý thuyết mạch lạc; topos Zariski; tương đương Morita của các lý thuyết; topos Schanuel |
+| 11 | partial combinatory algebra; combinatory completeness; Kleene's first algebra; graph model; realizer; assembly | đại số tổ hợp tử bộ phận; tính đầy đủ tổ hợp; đại số thứ nhất của Kleene; mô hình đồ thị; phần tử hiện thực hóa; assembly |
+| 11 | modest set; partial equivalence relation; tripos; realizability topos; effective topos | tập khiêm tốn; quan hệ tương đương bộ phận; tripos; topos hiện thực hóa; topos hữu hiệu |
+| 12 | sheaf with values in a category; universe levels of a site; cocontinuous functor of sites | bó nhận giá trị trong một phạm trù; các mức vũ trụ của site; hàm tử đối liên tục giữa các site |

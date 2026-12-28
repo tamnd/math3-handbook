@@ -266,7 +266,7 @@ level: graduate
 prereqs: [F2, F6]
 pages: 400
 msc: [18B, 18F, 03G]
-status: planned
+status: writing
 ```
 
 **Why read it.** A topos is a universe of sets that vary, over a space, a site or a logical theory. Sheaf theory in geometry and forcing in logic turn out to be one construction, and each topos has an internal logic in which you can reason as with sets. This volume is the base of F23 and of condensed mathematics (X6).
