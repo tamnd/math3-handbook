@@ -9139,3 +9139,114 @@
     vi: phép kéo theo Heyting
   home: F10/01-presheaf-categories/07-pshf-heyting
   prerequisites: [heyting-algebra]
+# F10 Topos Theory, Chapter 2
+- id: matching-family
+  term:
+    en: matching family
+    vi: họ tương thích
+  forms:
+    en: [matching families]
+    vi: [các họ tương thích]
+  home: F10/02-topologies-sites/02-gtop-sieve-calculus
+  prerequisites: [presheaf]
+  mathlib: CategoryTheory.Presieve.FamilyOfElements.SieveCompatible
+- id: grothendieck-topology
+  term:
+    en: Grothendieck topology
+    vi: tôpô Grothendieck
+  forms:
+    en: [Grothendieck topologies]
+    vi: [các tôpô Grothendieck]
+  home: F10/02-topologies-sites/03-gtop-topologies
+  prerequisites: [presheaf, sieve, small-category]
+  mathlib: CategoryTheory.GrothendieckTopology
+- id: site
+  term:
+    en: site
+    vi: site
+  forms:
+    en: [sites]
+    vi: [các site]
+  home: F10/02-topologies-sites/03-gtop-topologies
+  prerequisites: [grothendieck-topology]
+- id: covering-sieve
+  term:
+    en: covering sieve
+    vi: sàng phủ
+  forms:
+    en: [covering sieves]
+    vi: [các sàng phủ]
+  home: F10/02-topologies-sites/03-gtop-topologies
+  prerequisites: [grothendieck-topology]
+- id: dense-topology
+  term:
+    en: dense topology
+    vi: tôpô trù mật
+  forms:
+    en: [dense topologies]
+    vi: [các tôpô trù mật]
+  home: F10/02-topologies-sites/03-gtop-topologies
+  prerequisites: [grothendieck-topology, partial-order]
+  mathlib: CategoryTheory.GrothendieckTopology.dense
+- id: atomic-topology
+  term:
+    en: atomic topology
+    vi: tôpô nguyên tử
+  forms:
+    en: [atomic topologies]
+    vi: [các tôpô nguyên tử]
+  home: F10/02-topologies-sites/03-gtop-topologies
+  prerequisites: [grothendieck-topology]
+- id: grothendieck-pretopology
+  term:
+    en: basis for a Grothendieck topology
+    vi: cơ sở của tôpô Grothendieck
+  forms:
+    en: [bases for a Grothendieck topology, basis for a topology, bases for topologies]
+    vi: [các cơ sở của tôpô Grothendieck]
+  home: F10/02-topologies-sites/04-gtop-bases
+  prerequisites: [grothendieck-topology]
+- id: frame-lattice
+  term:
+    en: frame (lattice)
+    vi: khung
+  forms:
+    en: [frame, frames]
+    vi: [các khung]
+  home: F10/02-topologies-sites/05-gtop-frames
+  prerequisites: [heyting-algebra, partial-order]
+  mathlib: Order.Frame
+- id: separated-presheaf
+  term:
+    en: separated presheaf
+    vi: tiền bó tách
+  forms:
+    en: [separated presheaves]
+    vi: [các tiền bó tách]
+  home: F10/02-topologies-sites/06-gtop-sheaves
+  prerequisites: [grothendieck-topology, presheaf]
+- id: canonical-topology
+  term:
+    en: canonical topology
+    vi: tôpô chính tắc
+  forms:
+    en: [canonical topologies]
+    vi: [các tôpô chính tắc]
+  home: F10/02-topologies-sites/07-gtop-canonical
+  prerequisites: [grothendieck-topology, representable-functor]
+  mathlib: CategoryTheory.Sheaf.canonicalTopology
+- id: subcanonical-topology
+  term:
+    en: subcanonical topology
+    vi: tôpô dưới chính tắc
+  forms:
+    en: [subcanonical, subcanonical topologies]
+    vi: [dưới chính tắc, các tôpô dưới chính tắc]
+  home: F10/02-topologies-sites/07-gtop-canonical
+  prerequisites: [canonical-topology]
+- id: zariski-site
+  term:
+    en: Zariski site
+    vi: site Zariski
+  home: F10/02-topologies-sites/08-gtop-zariski
+  prerequisites: [grothendieck-topology, commutative-ring, ring-localization]

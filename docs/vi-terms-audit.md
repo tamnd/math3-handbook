@@ -7426,6 +7426,19 @@ Words that need a choice:
 | meet; join; distributive lattice; down-set | giao; hợp; dàn phân phối; tập dưới |
 | maximal sieve; change of stages; disjoint union | sàng cực đại; đổi giai đoạn; hợp rời |
 | idempotent; split idempotent; retract; projective object | mũi tên lũy đẳng; mũi tên lũy đẳng chẻ; co rút; vật xạ ảnh |
+| generated sieve; trivial topology; largest topology; finest topology | sàng sinh bởi một họ; tôpô tầm thường; tôpô lớn nhất; tôpô mịn nhất |
+| maximality, stability, transitivity (the axioms) | tính cực đại, tính ổn định, tính bắc cầu |
+| open cover topology; join topology; dense below; condition on squares | tôpô phủ mở; tôpô hợp; trù mật dưới; điều kiện hình vuông |
+| locale | locale, not translated, as in the registry (topos locale) |
+| colimit sieve; colimit cocone | sàng đối giới hạn; đối nón đối giới hạn |
+| separated for $S$; sheaf for $S$ | tách đối với $S$; bó đối với $S$ |
+| jointly surjective | toàn ánh đồng thời, explained at the first use: the union of the images is the target |
+| Zariski cover; finitely presented ring; localization at $f$; inverting an element | phủ Zariski; vành có trình bày hữu hạn; địa phương hóa tại $f$; làm khả nghịch một phần tử |
+| unit (of a ring); unit ideal; zero ring; underlying set | phần tử khả nghịch; iđêan đơn vị; vành không; tập nền |
+| minimal element; countable cover; binary word; trace (of a cover on a smaller set) | phần tử tối tiểu; phủ đếm được; từ nhị phân; vết |
+| coverage (in the notes); method of descent; universes (of Grothendieck) | hệ phủ (coverage), no firm source; phương pháp hạ xuống; các vũ trụ Grothendieck, against vũ trụ kiểu of type theory |
+| the "not not" topology | tôpô phủ định kép, tôpô của “không không” |
+| preprint; seminar | bản tiền ấn phẩm; xêmina |
 
 The concepts that F10 homes, by chapter:
 
