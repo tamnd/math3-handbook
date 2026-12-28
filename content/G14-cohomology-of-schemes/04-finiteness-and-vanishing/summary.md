@@ -3,7 +3,7 @@ title: Summary
 ---
 
 - Let $X$ be projective over a Noetherian ring $A$ and $\mathcal{F}$ coherent. Then all $H^i(X, \mathcal{F})$ are finite $A$-modules, and $H^i(X, \mathcal{F}(m)) = 0$ for $i > 0$ and all large $m$ (@thm:sfin-serre). The proof goes down from $i = n + 1$.
-- For a closed subscheme $X \subseteq \mathbb{P}^n_k$ the group $H^1(\mathcal{I}_X(m))$ is the space of the sections of $\mathcal{O}_X(m)$ modulo the restrictions of forms (@eq:sfin-gap).
+- For $n \geq 2$ and a closed subscheme $X \subseteq \mathbb{P}^n_k$ the group $H^1(\mathcal{I}_X(m))$ is the space of the sections of $\mathcal{O}_X(m)$ modulo the restrictions of forms (@eq:sfin-gap).
 - Coherent sheaves on $\mathbb{P}^n_A$ are finite graded modules up to finitely many degrees (@thm:sfin-gamma-star).
 - An integral normal $X \subseteq \mathbb{P}^n_k$ of positive dimension is projectively normal exactly if $H^1(\mathcal{I}_X(m)) = 0$ for all $m$ (@prop:sfin-projectively-normal).
 - On a proper scheme over a Noetherian ring $\mathcal{L}$ is ample exactly if $H^i(\mathcal{F} \otimes \mathcal{L}^m) = 0$ for each coherent $\mathcal{F}$, $i > 0$ and large $m$ (@thm:sfin-ample). The components with their reduced structure decide (@cor:sfin-ample-reduced).

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.65pt" height="100.08pt" viewBox="0 0 378.65 100.08">
-<!-- figure g14-sfin-graded from figs/G14/g14-sfin-graded.py, function graded; no label -->
-<metadata id="m3-figure">{"name": "g14-sfin-graded", "source": "figs/G14/g14-sfin-graded.py", "function": "graded", "labels": [], "sha256": "3ce7ac6065dc69288977b63d3a1087bbc520868f6492943036575a28d0d3ac79", "alt": "Points over m from -4 to 6. The dots for dim M_m are 0 for negative m, then 1, 2, 1, 1, 1, 1, 1. The rings for h^0 of the sheaf are 1 for each m. Dots and rings agree at m = 0 and from m = 2 on."}</metadata>
+<!-- figure g14-sfin-graded from figs/G14/g14-sfin-graded.py, function graded; fig:sfin-graded -->
+<metadata id="m3-figure">{"name": "g14-sfin-graded", "source": "figs/G14/g14-sfin-graded.py", "function": "graded", "labels": ["fig:sfin-graded"], "sha256": "3ce7ac6065dc69288977b63d3a1087bbc520868f6492943036575a28d0d3ac79", "alt": "Points over m from -4 to 6. The dots for dim M_m are 0 for negative m, then 1, 2, 1, 1, 1, 1, 1. The rings for h^0 of the sheaf are 1 for each m. Dots and rings agree at m = 0 and from m = 2 on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

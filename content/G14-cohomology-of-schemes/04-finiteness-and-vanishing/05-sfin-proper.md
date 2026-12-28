@@ -54,7 +54,7 @@ Chow's lemma for an integral scheme $Z$ that is proper over $Y$. The scheme $Z'$
 ::: proof
 *Reduction.* Let $V = \operatorname{Spec} A$ be an affine open set of $Y$. By @thm:cech-direct-image $R^if_\ast\mathcal{F}$ is quasi-coherent, and its sections over $V$ are $H^i(f^{-1}(V), \mathcal{F})$. So part 1 follows from part 2 for $f^{-1}(V) \to V$. Let $Y = \operatorname{Spec} A$ with $A$ Noetherian. The scheme $X$ is separated and has a cover by finitely many affine open sets. So $H^i(X, \mathcal{F}) = 0$ for large $i$ by @cor:cech-bound.
 
-*The class.* Let $\mathcal{C}$ be the class of the coherent sheaves on $X$ for which all $H^i(X, \mathcal{F})$ are finite $A$-modules. It contains $0$. In the long exact sequence of $0 \to \mathcal{F}' \to \mathcal{F} \to \mathcal{F}'' \to 0$ each group stands between two groups of each of the other two sheaves. If its neighbours are finite, then it is finite, because $A$ is Noetherian. So (a) holds.
+*The class.* Let $\mathcal{C}$ be the class of the coherent sheaves on $X$ for which all $H^i(X, \mathcal{F})$ are finite $A$-modules. It contains $0$. In the long exact sequence of $0 \to \mathcal{F}' \to \mathcal{F} \to \mathcal{F}'' \to 0$ each group stands between one group of each of the other two sheaves. If its neighbours are finite, then it is finite, because $A$ is Noetherian. So (a) holds.
 
 *Chow's lemma.* Let $v : Z \to X$ be an integral closed subscheme. It is proper over $A$. By @exr:prj-chow there are an integral scheme $Z'$ that is projective over $A$, a surjective morphism $\pi : Z' \to Z$ over $A$, and a nonempty open $U \subseteq Z$ with $\pi^{-1}(U) \cong U$. Let $w : Z' \to \mathbb{P}^N_A$ be a closed immersion over $A$, and $\mathcal{L} = w^\ast\mathcal{O}(1)$.
 

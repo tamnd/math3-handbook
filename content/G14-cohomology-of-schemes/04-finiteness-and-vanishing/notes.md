@@ -8,7 +8,7 @@ Serre proved both parts of @thm:sfin-serre in 1955, for projective varieties ove
 
 Grothendieck proved the finiteness for proper morphisms in 1961. In [@grothendieck1961] dévissage is Theorem 3.1.2, and @thm:sfin-proper is Theorem 3.2.1. Corollary 3.1.3 there is a version for classes that are closed under direct summands. The criterion for ample sheaves is Proposition 2.6.1.
 
-Mumford introduced regularity in Lectures 14 and 15 of his book on curves on a surface [@mumford1966]. The aim was a simple proof that certain families of sheaves are bounded. Kleiman tells this in his article on the Picard scheme [@kleiman2005]. Nitsure writes that the lemma behind @thm:sfin-mumford is due to Castelnuovo, according to Mumford [@nitsure2005].
+Mumford introduced regularity in Lectures 14 and 15 of his book on curves on a surface [@mumford1966]. With it he gave a simple direct proof that the subvarieties of given degree in a projective space form a bounded family. Kleiman tells this in his article on the Picard scheme [@kleiman2005]. Nitsure writes that the lemma behind @thm:sfin-mumford is due to Castelnuovo, according to Mumford [@nitsure2005].
 
 The bound $d - 1$ of @exr:sfin-low-degree holds for all integral curves of degree $d$ in $\mathbb{P}^3$ that are not in a plane, over an algebraically closed field. Gruson, Lazarsfeld and Peskine proved it [@grusonlazarsfeldpeskine1983]. Giaimo extended their result to connected reduced curves [@giaimo2006].
 

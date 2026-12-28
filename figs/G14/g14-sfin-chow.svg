@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.9pt" height="138.35pt" viewBox="0 0 376.9 138.35">
-<!-- figure g14-sfin-chow from figs/G14/g14-sfin-chow.py, function chow; no label -->
-<metadata id="m3-figure">{"name": "g14-sfin-chow", "source": "figs/G14/g14-sfin-chow.py", "function": "chow", "labels": [], "sha256": "58a2372b14483e45eaeb72b6986cdfa3fa829cf186b0005db5aa888552e6894e", "alt": "An upper oval Z' and a lower oval Z, with an arrow pi down from Z' to Z. In Z a short thick curve is marked B. In Z' a larger tinted patch above it is marked pi^{-1}(B). The parts outside these sets are marked with the same letter U. From Z' and from Z arrows go right to Y: the upper one is marked projective, the lower proper."}</metadata>
+<!-- figure g14-sfin-chow from figs/G14/g14-sfin-chow.py, function chow; fig:sfin-chow -->
+<metadata id="m3-figure">{"name": "g14-sfin-chow", "source": "figs/G14/g14-sfin-chow.py", "function": "chow", "labels": ["fig:sfin-chow"], "sha256": "58a2372b14483e45eaeb72b6986cdfa3fa829cf186b0005db5aa888552e6894e", "alt": "An upper oval Z' and a lower oval Z, with an arrow pi down from Z' to Z. In Z a short thick curve is marked B. In Z' a larger tinted patch above it is marked pi^{-1}(B). The parts outside these sets are marked with the same letter U. From Z' and from Z arrows go right to Y: the upper one is marked projective, the lower proper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

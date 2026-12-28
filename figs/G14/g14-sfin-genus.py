@@ -44,7 +44,7 @@ w = np.linspace(0, 2 * np.pi, 161)
 CROSS = 2 / np.sqrt(5)
 assert np.isclose(CROSS**2 / 4 + CROSS**2, 1)
 
-ALT = ("Three pictures. Left: four separate ovals around a center, the points of one smooth curve. Middle: a curve with "
+ALT = ("Three pictures. Left: four separate ovals around a center, the real points of one smooth curve. Middle: a curve with "
        "three leaves that meet in one marked point. Right: two crossed ellipses that meet in four marked points. Each "
        "picture has the label p_a = 3.")
 

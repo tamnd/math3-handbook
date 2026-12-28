@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="129.91pt" viewBox="0 0 371.92 129.91">
-<!-- figure g14-sfin-regularity from figs/G14/g14-sfin-regularity.py, function diagonals; no label -->
-<metadata id="m3-figure">{"name": "g14-sfin-regularity", "source": "figs/G14/g14-sfin-regularity.py", "function": "diagonals", "labels": [], "sha256": "2e55fc33a160c295b53ea8ad57b34945e441020943666ea1a211e53a9e960810", "alt": "A table with the rows i = 1, 2, 3 and the columns from -5 to 5. Row 1 has one number, 1 in the column 1. Row 2 has 19, 15, 11, 7, 3 in the columns -5 to -1. Row 3 has 4 and 1 in the columns -5 and -4. A line marked m = 3 goes through the columns 2, 1, 0 of the rows 1, 2, 3 and meets no number. A dashed line marked m = 2 goes through the columns 1, 0, -1 and meets the number 1 in row 1."}</metadata>
+<!-- figure g14-sfin-regularity from figs/G14/g14-sfin-regularity.py, function diagonals; fig:sfin-regularity -->
+<metadata id="m3-figure">{"name": "g14-sfin-regularity", "source": "figs/G14/g14-sfin-regularity.py", "function": "diagonals", "labels": ["fig:sfin-regularity"], "sha256": "2e55fc33a160c295b53ea8ad57b34945e441020943666ea1a211e53a9e960810", "alt": "A table with the rows i = 1, 2, 3 and the columns from -5 to 5. Row 1 has one number, 1 in the column 1. Row 2 has 19, 15, 11, 7, 3 in the columns -5 to -1. Row 3 has 4 and 1 in the columns -5 and -4. A line marked m = 3 goes through the columns 2, 1, 0 of the rows 1, 2, 3 and meets no number. A dashed line marked m = 2 goes through the columns 1, 0, -1 and meets the number 1 in row 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.24pt" height="169.3pt" viewBox="0 0 328.24 169.3">
-<!-- figure g14-sfin-skew from figs/G14/g14-sfin-skew.py, function skew; no label -->
-<metadata id="m3-figure">{"name": "g14-sfin-skew", "source": "figs/G14/g14-sfin-skew.py", "function": "skew", "labels": [], "sha256": "4f3669a58a1781371d49e75ff13e2bfbc199c33e8b561583cae2447b02f74f5a", "alt": "A box in space, drawn with thin lines. On its upper face a line L_1 goes from left to right, with the label f = 0. On its lower face a line L_2 goes from front to back, with the label f = 1. The lines do not meet."}</metadata>
+<!-- figure g14-sfin-skew from figs/G14/g14-sfin-skew.py, function skew; fig:sfin-skew -->
+<metadata id="m3-figure">{"name": "g14-sfin-skew", "source": "figs/G14/g14-sfin-skew.py", "function": "skew", "labels": ["fig:sfin-skew"], "sha256": "4f3669a58a1781371d49e75ff13e2bfbc199c33e8b561583cae2447b02f74f5a", "alt": "A box in space, drawn with thin lines. On its upper face a line L_1 goes from left to right, with the label f = 0. On its lower face a line L_2 goes from front to back, with the label f = 1. The lines do not meet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

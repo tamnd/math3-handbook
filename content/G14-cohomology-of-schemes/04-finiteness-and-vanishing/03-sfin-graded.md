@@ -23,7 +23,7 @@ Let $A$ be a Noetherian ring, $n \geq 0$, $S = A[x_0, \dots, x_n]$ and $P = \mat
 
 1. For a finitely generated graded $S$-module $M$ the map @eq:sfin-graded-map is an isomorphism for all large $m$.
 2. For a coherent sheaf $\mathcal{F}$ on $P$ and $e \in \mathbb{Z}$ the graded $S$-module $\Gamma_{\geq e}(\mathcal{F})$ is finitely generated, and its sheaf is $\mathcal{F}$.
-3. For two finitely generated graded $S$-modules $M$ and $N$ we have $\widetilde{M} \cong \widetilde{N}$ if and only if $M_{\geq e} \cong N_{\geq e}$ for some $e$.
+3. For two finitely generated graded $S$-modules $M$ and $N$ we have $\widetilde{M} \cong \widetilde{N}$ if and only if $M_{\geq e} \cong N_{\geq e}$ as graded $S$-modules for some $e$.
 :::
 
 ::: proof
@@ -81,7 +81,7 @@ The three ranges of $m$ use three different facts: $m < 0$ uses the dimension, $
 - The curve $\mathbb{P}^1_{\mathbb{C}}$ over $k = \mathbb{R}$ is integral and normal of dimension $1$, and $H^0(\mathcal{O}) = \mathbb{C}$. The map $S_0 = \mathbb{R} \to \mathbb{C}$ is not onto. So no embedding over $\mathbb{R}$ is projectively normal.
 - An integral normal complete intersection of dimension at least $1$ is projectively normal, by statement 2 and part 1 of @thm:cpsp-intersection.
 
-If $H^0(X, \mathcal{O}_X) = k$, then the gaps can be removed by a new embedding. For $d \geq 1$ the monomials of degree $d$ in $x_0, \dots, x_n$ define a closed immersion $v_d$ of $\mathbb{P}^n_k$ into a larger projective space $\mathbb{P}^N_k$ (@prop:prj-veronese), and $v_d^\ast\mathcal{O}(1) \cong \mathcal{O}(d)$.
+If $H^0(X, \mathcal{O}_X) = k$, then the gaps can be removed by a new embedding. For $d \geq 1$ the monomials of degree $d$ in $x_0, \dots, x_n$ define a closed immersion $v_d$ of $\mathbb{P}^n_k$ into a projective space $\mathbb{P}^N_k$ (@prop:prj-veronese and part 2 of @prop:prj-maps). Moreover $v_d^\ast\mathcal{O}(1) \cong \mathcal{O}(d)$ by @exr:lbd-segre.
 
 ::: corollary cor:sfin-veronese (High Veronese embeddings) {lean="none: the statement uses projectively normal subschemes, which this library has not stated yet"}
 Let $X \subseteq \mathbb{P}^n_k$, $n \geq 1$, be an integral normal closed subscheme of dimension at least $1$ with $H^0(X, \mathcal{O}_X) = k$. Then $v_d(X)$ is projectively normal for all large $d$.

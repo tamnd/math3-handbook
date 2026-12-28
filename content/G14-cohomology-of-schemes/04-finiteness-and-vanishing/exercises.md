@@ -83,7 +83,7 @@ Let $0 < a < b < d$ have no common divisor, and let $C \subset \mathbb{P}^3_k$ b
 Let $A$ be a Noetherian ring, $X$ a proper scheme over $A$, $f : X' \to X$ a finite surjective morphism and $\mathcal{L}$ an invertible sheaf on $X$ with $f^\ast\mathcal{L}$ ample. Show that $\mathcal{L}$ is ample, in these steps.
 
 1. Reduce to the case that $X$ and $X'$ are integral, and that $\mathcal{L}|_Z$ is ample for each closed subscheme $Z$ of $X$ whose underlying set is not $X$.
-2. Let $\mathcal{I} \neq 0$ be a coherent sheaf of ideals on $X$, and $r = [K(X') : K(X)]$. Construct a coherent sheaf $\mathcal{G}$ on $X'$ and a morphism $\varphi : f_\ast\mathcal{G} \to \mathcal{I}^r$ that is an isomorphism at the generic point of $X$.
+2. Let $\mathcal{I} \neq 0$ be a coherent sheaf of ideals on $X$, and $r = [K(X') : K(X)]$. Construct a coherent sheaf $\mathcal{G}$ on $X'$ and a morphism $\varphi : f_\ast\mathcal{G} \to \mathcal{I}^{\oplus r}$ to the direct sum of $r$ copies of $\mathcal{I}$, such that $\varphi$ is an isomorphism at the generic point of $X$.
 3. Show $H^1(X, \mathcal{I} \otimes \mathcal{L}^m) = 0$ for all large $m$, and finish the proof.
 :::
 
@@ -113,7 +113,7 @@ Let $X$ be a Noetherian scheme. Let $G(X)$ be the abelian group with one generat
 :::
 
 ::: exercise exr:sfin-low-degree {level=4}
-Let $k$ be algebraically closed and $d \in \{3, 4, 5\}$. Let $C \subset \mathbb{P}^3_k$ be an integral curve that is not contained in a plane. Assume that for some plane $H$ the scheme $\Gamma = C \cap H$ consists of $d$ different points, no three of them on a line. Let $\mathcal{I}$ be the ideal sheaf of $C$, and $a_m = h^1(\mathcal{I}(m))$.
+Let $k$ be algebraically closed and $d \in \{3, 4, 5\}$. Let $C \subset \mathbb{P}^3_k$ be an integral curve that is not contained in a plane. Assume that for some plane $H$ the scheme $\Gamma = C \cap H$ is reduced and has exactly $d$ points, no three of them on a line. Let $\mathcal{I}$ be the ideal sheaf of $C$, and $a_m = h^1(\mathcal{I}(m))$.
 
 1. Show that $\mathcal{I}$ is $(d - 1)$-regular if and only if $a_{d-2} = 0$. Show $a_1 \leq d - 3$ and $a_1 \geq a_2 \geq a_3 \geq \cdots$.
 2. Show $a_{d-2} = 0$ for $d = 3$ and $d = 4$.

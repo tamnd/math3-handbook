@@ -28,6 +28,8 @@ The plan of the proof has four steps:
 - write a coherent sheaf as a quotient of $\mathcal{O}(-q)^r$ with the kernel $\mathcal{K}$;
 - go down with $i$: the group $H^{i+1}$ of $\mathcal{K}$ controls $H^i$ of the quotient.
 
+After the proof, @fig:sfin-induction shows a case with nonzero numbers in all rows from $0$ to $3$.
+
 ::: proof
 *From $X$ to $P$.* Let $j : X \to P$ be the inclusion. By part 3 of @thm:qcoh-serre $j_\ast\mathcal{F}$ is coherent, and @prop:cech-projection gives $j_\ast(\mathcal{F}(m)) \cong (j_\ast\mathcal{F})(m)$. The higher direct images of $j$ are $0$ (@prop:shfc-direct-image). So @cor:shfc-leray gives isomorphisms of $A$-modules $H^i(X, \mathcal{F}(m)) \cong H^i(P, (j_\ast\mathcal{F})(m))$. Hence we may assume $X = P$. If $n = 0$, then $P = \operatorname{Spec} A$. In this case $H^0(P, \mathcal{F})$ is a finite module, and all other groups are $0$ (@thm:cech-affine). So let $n \geq 1$.
 
@@ -52,9 +54,9 @@ For part 2 of the theorem take the largest of the finitely many numbers $m_1(\ma
 The numbers $h^i(\mathcal{I}(m))$ for the ideal sheaf of the curve $C_6$ of Section 4.1. In the row $i = 4$ all groups are $0$. In each lower row the zeros begin at some $m$. The proof finds a bound for this place in the row $i$ from the row $i + 1$, but for another sheaf.
 :::
 
-The theorem holds for $A = 0$ too: then $X$ is empty and all groups are $0$. @fig:sfin-induction shows a case with nonzero numbers in all rows from $0$ to $3$.
+The theorem holds for $A = 0$ too: then $X$ is empty and all groups are $0$.
 
-The number $m_0$ depends on $\mathcal{F}$. For $n \geq 1$, $A \neq 0$ and $\mathcal{F} = \mathcal{O}(-e)$ on $\mathbb{P}^n_A$ the least $m_0$ is $e - n$ by @cor:cpsp-numbers. So one $m_0$ cannot serve all coherent sheaves. Coherence is needed as well: for $\bigoplus_{e \geq 0}\mathcal{O}(-e)$ there is no $m_0$ at all.
+The number $m_0$ depends on $\mathcal{F}$. For $n \geq 1$, $A \neq 0$ and $\mathcal{F} = \mathcal{O}(-e)$ on $\mathbb{P}^n_A$ the least $m_0$ is $e - n$ by parts 2 and 3 of @thm:cpsp-cohomology. So one $m_0$ cannot serve all coherent sheaves. Coherence is needed as well: for $\bigoplus_{e \geq 0}\mathcal{O}(-e)$ there is no $m_0$ at all.
 
 One consequence is used often. Let $\mathcal{F} \to \mathcal{G} \to \mathcal{H}$ be an exact sequence of coherent sheaves on $X$. Then there is an $m_1$ such that
 $$ H^0(X, \mathcal{F}(m)) \to H^0(X, \mathcal{G}(m)) \to H^0(X, \mathcal{H}(m)) \quad \text{is exact for all } m \geq m_1 . $$ {#eq:sfin-exact-sections}

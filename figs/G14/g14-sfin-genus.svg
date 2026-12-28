@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.26pt" height="128.55pt" viewBox="0 0 378.26 128.55">
-<!-- figure g14-sfin-genus from figs/G14/g14-sfin-genus.py, function genus; no label -->
-<metadata id="m3-figure">{"name": "g14-sfin-genus", "source": "figs/G14/g14-sfin-genus.py", "function": "genus", "labels": [], "sha256": "1a84d45ebcba3cfff08015a3a6f6ca4151f7b66274b13dd58301cffa9a48fafe", "alt": "Three pictures. Left: four separate ovals around a center, the points of one smooth curve. Middle: a curve with three leaves that meet in one marked point. Right: two crossed ellipses that meet in four marked points. Each picture has the label p_a = 3."}</metadata>
+<!-- figure g14-sfin-genus from figs/G14/g14-sfin-genus.py, function genus; fig:sfin-genus -->
+<metadata id="m3-figure">{"name": "g14-sfin-genus", "source": "figs/G14/g14-sfin-genus.py", "function": "genus", "labels": ["fig:sfin-genus"], "sha256": "f4b0b4f6a7d359806b1e8e5e59677d56c52e96961847c23d9560d54a172b8687", "alt": "Three pictures. Left: four separate ovals around a center, the real points of one smooth curve. Middle: a curve with three leaves that meet in one marked point. Right: two crossed ellipses that meet in four marked points. Each picture has the label p_a = 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
