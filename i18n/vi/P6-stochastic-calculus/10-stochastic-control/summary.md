@@ -6,16 +6,16 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Với $r = 0.02$, $\mu = 0.08$, $\sigma = 0.2$ và hàm thỏa dụng $-1/y$, tỉ lệ cố định tốt nhất trong cổ phiếu là $\pi = 0.75$ với mọi thời hạn (@ex:hjb-fraction).
+- Với $r = 0.02$, $\mu = 0.08$, $\sigma = 0.2$ và hàm thỏa dụng $-1/y$, tỉ lệ cố định tốt nhất trong cổ phiếu là $\pi = 0.75$ ở mọi thời hạn (@ex:hjb-fraction).
 - Một điều khiển là một quá trình đo được lũy tiến có giá trị trong $U$. Dưới @eq:hjb-lipschitz, mọi điều khiển bị chặn và mọi phản hồi Lipschitz đều cho một nghiệm mạnh duy nhất có mọi mômen (@def:hjb-controlled-diffusion, @prop:hjb-state). Hàm giá trị là $v = \inf_u J$ (@def:hjb-value-function).
 - Nguyên lý quy hoạch động cắt một bài toán tại $t + h$ (@thm:hjb-dpp, chỉ phát biểu). Nếu $v$ thuộc $C^{1, 2}$, nguyên lý này và công thức Itô cho phương trình Hamilton-Jacobi-Bellman $\partial_t v + \inf_u (\mathcal{L}^u v + f) = 0$, $v(T) = g$ (@def:hjb-equation, @prop:hjb-derivation).
-- Một nghiệm $w$ tăng trưởng đa thức không vượt quá mọi chi phí, và một điều khiển Markov đạt cận dưới đúng là tối ưu, với giá trị $w$ (@thm:hjb-verification). Chứng minh không dùng nguyên lý quy hoạch động.
+- Một nghiệm $w$ tăng trưởng đa thức không vượt quá bất kỳ chi phí nào, và một điều khiển Markov đạt cận dưới đúng là tối ưu, với giá trị $w$ (@thm:hjb-verification). Chứng minh không dùng nguyên lý quy hoạch động.
 - Với bộ điều chỉnh $dX = (a X + b u) \, dt + \sigma \, dB$ có các chi phí $q x^2 + r u^2$ và $g_T x^2$, hàm giá trị là $p(t) x^2 + \sigma^2 \int_t^T p$ với phương trình Riccati $p' = -2 a p + b^2 p^2 / r - q$, và phản hồi $-(b/r) p(t) x$ không phụ thuộc vào $\sigma$ (@thm:hjb-lqr). Với suất chiết khấu $1$ và $a = 0$, $b = q = r = 1$, hàm giá trị là $0.618 x^2 + 0.618 \sigma^2$ (@ex:hjb-golden).
 - Với hàm thỏa dụng $y^{1 - \gamma}/(1 - \gamma)$, tỉ lệ tối ưu là hằng số $\pi^* = (\mu - r)/(\gamma \sigma^2)$, và hàm giá trị là $e^{\lambda (T - t)} \Psi(x)$ (@thm:hjb-merton). Các số của mục mở đầu cho $\pi^* = 0.75$ và $\lambda = -0.0425$ (@ex:hjb-merton-value).
 - Công thức Itô đúng cho các hàm $C^1$ thuộc $C^2$ từng khúc (@lem:hjb-ito-c1). Một nghiệm bị chặn của bất đẳng thức biến phân là hàm giá trị của bài toán dừng, và thời điểm thoát đầu tiên khỏi $\{w > g\}$ là tối ưu (@thm:hjb-stopping-verification).
 - Quyền chọn bán vĩnh viễn với $r = 0.05$, $\sigma = 0.2$ và $K = 100$ được thực hiện tại $x^* = \gamma K/(1 + \gamma) = 71.43$ và có giá trị $12.32$ tại $100$ (@prop:hjb-perpetual-put, @ex:hjb-put). Việc dừng tại một mức khác $\ell \le x$ cho $(K - \ell)(x/\ell)^{-\gamma}$ (@exr:hjb-put-convex).
 - Thời gian nhỏ nhất $1 - \lvert x \rvert$ để ra khỏi $(-1, 1)$ có một điểm gãy. Nó là một nghiệm nhớt của $\lvert v' \rvert - 1 = 0$, còn $\lvert x \rvert - 1$ thì không (@def:hjb-viscosity-solution, @ex:hjb-kink). Hàm giá trị là nghiệm nhớt bị chặn và liên tục đều duy nhất (@thm:hjb-value-viscosity, @thm:hjb-comparison, cả hai chỉ phát biểu).
-- Khi không có nhiễu, với $b = u$ và $f = \frac12 \lvert u \rvert^2$, hàm giá trị là công thức Hopf-Lax. Khi có nhiễu $\sqrt{\varepsilon} \, dB$, phép biến đổi Cole-Hopf cho $v_\varepsilon$, dần tới giá trị Hopf-Lax khi $\varepsilon \to 0$ (@eq:hjb-cole-hopf, @ex:hjb-vanishing).
+- Khi không có nhiễu, với $b = u$ và $f = \frac12 \lvert u \rvert^2$, hàm giá trị là công thức Hopf-Lax. Khi có nhiễu $\sqrt{\varepsilon} \, dB$, phép biến đổi Cole-Hopf cho $v_\varepsilon$, hàm này dần tới giá trị Hopf-Lax khi $\varepsilon \to 0$ (@eq:hjb-cole-hopf, @ex:hjb-vanishing).
 
 ## Ký hiệu
 

@@ -19,7 +19,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:hjb-dpp
-1. $\partial_t w + \frac12 \partial_{xx} w + \min_{\lvert u \rvert \le 1} u \, \partial_x w + x^2 = \partial_t w + \frac12 \partial_{xx} w - \lvert \partial_x w \rvert + x^2 = 0$ với $w(T, \cdot) = 0$. Điều khiển đạt giá trị nhỏ nhất là $u = -\operatorname{sgn}(\partial_x w)$, và mọi $u$ đều đạt giá trị nhỏ nhất ở nơi mà $\partial_x w = 0$.
+1. $\partial_t w + \frac12 \partial_{xx} w + \min_{\lvert u \rvert \le 1} u \, \partial_x w + x^2 = \partial_t w + \frac12 \partial_{xx} w - \lvert \partial_x w \rvert + x^2 = 0$ với $w(T, \cdot) = 0$. Điều khiển đạt cực tiểu là $u = -\operatorname{sgn}(\partial_x w)$, và mọi $u$ đều đạt cực tiểu ở nơi mà $\partial_x w = 0$.
 2. Theo @eq:hjb-dpp, vế trái của @eq:hjb-derivation-step ít nhất bằng $0$ với mọi điều khiển, nên điều khiển nào cũng cho một cận dưới, và một điều khiển hằng số thử từng giá trị $u$ một. Cận trên cần một điều khiển làm cho vế trái nhỏ, và @eq:hjb-dpp chỉ cung cấp một điều khiển như vậy dưới dạng một điều khiển gần đạt cận dưới đúng, có thể thay đổi theo $h$.
 :::
 
@@ -35,7 +35,7 @@ reviewed_by: ""
 
 ::: answer chk:hjb-merton
 1. Với $\mu = r$. Khi đó cổ phiếu trung bình không sinh lời nhiều hơn trái phiếu, và mọi lượng cổ phiếu nắm giữ chỉ làm tăng thêm rủi ro, điều mà nhà đầu tư không thích.
-2. Với $\gamma < 1$, bất đẳng thức $\Psi(X_T) \le \Psi(x) Z_T e^{\lambda (T - t)}$ có thừa số $\Psi(x)$ dương, nên $\mathbb{E} Z_T \le 1$ là đủ. Với $\gamma > 1$, thừa số $\Psi(x)$ âm, và một cận trên của $\Psi(x) \, \mathbb{E} Z_T$ cần một cận dưới của $\mathbb{E} Z_T$.
+2. Với $\gamma < 1$, bất đẳng thức $\Psi(X_T) \le \Psi(x) Z_T e^{\lambda (T - t)}$ có thừa số $\Psi(x)$ dương, nên $\mathbb{E} Z_T \le 1$ là đủ. Với $\gamma > 1$, thừa số $\Psi(x)$ âm, và muốn có một cận trên của $\Psi(x) \, \mathbb{E} Z_T$ thì cần một cận dưới của $\mathbb{E} Z_T$.
 :::
 
 ::: answer chk:hjb-stopping
@@ -73,7 +73,7 @@ Lấy tích phân từ $t$ đến $T$, với $p(T) = 1$ và $c(T) = 0$. Tích ph
 :::
 
 ::: solution exr:hjb-sigma
-Phương trình Riccati và giá trị cuối của nó không chứa $\sigma$, nên $p$ và phản hồi $-(b/r) p x$ cũng vậy. Theo @thm:hjb-lqr, chi phí của phản hồi này là $v(t, x) = p(t) x^2 + \sigma^2 \int_t^T p(s) \, ds$, và khi $\sigma = 0$ nó là $p(t) x^2$. Hiệu của chúng là $\sigma^2 \int_t^T p$. Mọi điều khiển có chi phí ít nhất bằng $v(t, x)$, nên không điều khiển nào bỏ được số hạng thêm này. Nói bằng lời, nhiễu của tương lai chưa xảy ra, và không phản hồi nào có thể khử nó; mỗi số gia cộng thêm phương sai $\sigma^2 \, ds$ vào trạng thái, với chi phí $p(s)$ cho mỗi đơn vị.
+Phương trình Riccati và giá trị cuối của nó không chứa $\sigma$, nên $p$ và phản hồi $-(b/r) p x$ cũng vậy. Theo @thm:hjb-lqr, chi phí của phản hồi này là $v(t, x) = p(t) x^2 + \sigma^2 \int_t^T p(s) \, ds$, và khi $\sigma = 0$ nó là $p(t) x^2$. Hiệu của chúng là $\sigma^2 \int_t^T p$. Mọi điều khiển đều có chi phí ít nhất bằng $v(t, x)$, nên không điều khiển nào bỏ được số hạng thêm này. Nói bằng lời, nhiễu của tương lai chưa xảy ra, và không phản hồi nào có thể khử nó; mỗi số gia cộng thêm phương sai $\sigma^2 \, ds$ vào trạng thái, với chi phí $p(s)$ cho mỗi đơn vị.
 :::
 
 ::: solution exr:hjb-log-utility
@@ -93,7 +93,7 @@ Quá trình $e^{-r t} X_t = x \, \mathcal{E}(\sigma B)_t$ là một martingale d
 ::: solution exr:hjb-zigzag
 Với $\lvert x \rvert \le \frac12$, $z(x) = \lvert x \rvert$, nên $z$ có một điểm gãy hướng xuống tại $0$, và các điểm gãy hướng lên tại $\pm \frac12$; ở các chỗ khác nó tuyến tính với độ dốc $\pm 1$, và $z(\pm 1) = 0$. Hàm thử $-x^2$ chạm $z$ từ phía dưới tại $0$, và $\lvert 0 \rvert - 1 < 0$, nên $z$ không phải là một nghiệm trên.
 
-Bây giờ cho $y$ là một hàm trong lớp này. Tại một điểm gãy $c$ mà độ dốc đổi từ $-1$ sang $+1$, hàm $y(c) - (x - c)^2$ chạm từ phía dưới, và $y$ không đạt, như trên. Vậy mọi điểm gãy đều đổi độ dốc từ $+1$ sang $-1$, và có nhiều nhất một điểm gãy. Một hàm có độ dốc không đổi không thể triệt tiêu ở cả hai đầu, nên có đúng một điểm gãy $c$, độ dốc là $+1$ trên $[-1, c]$ và $-1$ trên $[c, 1]$, và $0 = y(1) = (c + 1) - (1 - c)$ cho $c = 0$. Vậy $y = 1 - \lvert x \rvert$, một nghiệm nhớt theo @ex:hjb-kink.
+Bây giờ cho $y$ là một hàm trong lớp này. Tại một điểm gãy $c$ mà độ dốc đổi từ $-1$ sang $+1$, hàm $y(c) - (x - c)^2$ chạm từ phía dưới, và $y$ không phải là một nghiệm nhớt, như trên. Vậy mọi điểm gãy đều đổi độ dốc từ $+1$ sang $-1$, và có nhiều nhất một điểm gãy. Một hàm có độ dốc không đổi không thể triệt tiêu ở cả hai đầu, nên có đúng một điểm gãy $c$, độ dốc là $+1$ trên $[-1, c]$ và $-1$ trên $[c, 1]$, và $0 = y(1) = (c + 1) - (1 - c)$ cho $c = 0$. Vậy $y = 1 - \lvert x \rvert$, một nghiệm nhớt theo @ex:hjb-kink.
 :::
 
 ::: solution exr:hjb-classical
@@ -115,9 +115,9 @@ Không cần phép chọn nào vì một điều khiển Markov $\alpha^*$ tối
 :::
 
 ::: solution exr:hjb-matrix-riccati
-Cho $w = x^{\top} P(t) x + c(t)$ với $c(t) = \int_t^T \operatorname{tr}(\Sigma \Sigma^{\top} P)$. Khi đó $\nabla w = 2 P x$ và $D^2 w = 2 P$, và với mọi $u$
+Đặt $w = x^{\top} P(t) x + c(t)$ với $c(t) = \int_t^T \operatorname{tr}(\Sigma \Sigma^{\top} P)$. Khi đó $\nabla w = 2 P x$ và $D^2 w = 2 P$, và với mọi $u$
 $$ \partial_t w + \mathcal{L}^u w + x^{\top} Q x + u^{\top} R u = x^{\top} (P' + A^{\top} P + P A + Q) x + c' + \operatorname{tr}(\Sigma \Sigma^{\top} P) + 2 u^{\top} C^{\top} P x + u^{\top} R u . $$
-Theo phương trình Riccati và $c' = -\operatorname{tr}(\Sigma \Sigma^{\top} P)$, vế phải là $x^{\top} P C R^{-1} C^{\top} P x + 2 u^{\top} C^{\top} P x + u^{\top} R u = (u + R^{-1} C^{\top} P x)^{\top} R \, (u + R^{-1} C^{\top} P x) \ge 0$, với dấu bằng đúng tại phản hồi. Hàm $w$ tăng trưởng như $\lvert x \rvert^2$, các hệ số thỏa mãn @eq:hjb-lipschitz, và phản hồi tuyến tính theo $x$ với một hệ số liên tục, nên nó chấp nhận được theo @prop:hjb-state (2) và có chi phí hữu hạn. @thm:hjb-verification cho khẳng định.
+Theo phương trình Riccati và $c' = -\operatorname{tr}(\Sigma \Sigma^{\top} P)$, vế phải là $x^{\top} P C R^{-1} C^{\top} P x + 2 u^{\top} C^{\top} P x + u^{\top} R u = (u + R^{-1} C^{\top} P x)^{\top} R \, (u + R^{-1} C^{\top} P x) \ge 0$, và dấu bằng xảy ra tại phản hồi đã nêu và chỉ tại đó. Hàm $w$ tăng trưởng như $\lvert x \rvert^2$, các hệ số thỏa mãn @eq:hjb-lipschitz, và phản hồi tuyến tính theo $x$ với một hệ số liên tục, nên nó chấp nhận được theo @prop:hjb-state (2) và có chi phí hữu hạn. @thm:hjb-verification cho khẳng định.
 :::
 
 ::: solution exr:hjb-put-convex

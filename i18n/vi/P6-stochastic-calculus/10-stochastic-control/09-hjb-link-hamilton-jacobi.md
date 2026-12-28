@@ -34,4 +34,4 @@ trong đó $\Phi$ là hàm phân phối chuẩn tắc. Công thức Hopf-Lax cho
 Hàm giá trị $v_\varepsilon$ của @ex:hjb-vanishing trên $[-2, 2]$ với $\varepsilon = 1$ (nét chấm), $0.1$ (nét đứt) và $0.01$ (nét gạch chấm), nằm trên nghiệm Hopf-Lax $\min_y \{ (x - y)^2/2 + \lvert y \rvert \}$ (nét liền). Khi $\varepsilon$ giảm, các đường cong hạ xuống nghiệm Hopf-Lax.
 :::
 
-Giới hạn của $v_\varepsilon$ là một nghiệm nhớt, theo kết quả của Crandall và Lions được dẫn trong @sec:hjb-viscosity. Định lý duy nhất của N9 (@thm:phj-unique) chứng minh bằng một cách khác rằng công thức Hopf-Lax là nghiệm đúng. Vậy hai chương chọn ra cùng một nghiệm, một chương bằng tính nửa lõm và một chương bằng cách cho các hàm thử tiếp xúc.
+Giới hạn của $v_\varepsilon$ là một nghiệm nhớt, theo kết quả của Crandall và Lions được dẫn trong @sec:hjb-viscosity. Định lý về tính duy nhất của N9 (@thm:phj-unique) chứng minh bằng một cách khác rằng công thức Hopf-Lax là nghiệm đúng. Vậy hai chương chọn ra cùng một nghiệm, một chương bằng tính nửa lõm và một chương bằng cách cho các hàm thử tiếp xúc.

@@ -30,7 +30,7 @@ và $v(T, x) = g(x)$. Một điều khiển thỏa mãn $J(t, x; u) = v(t, x)$ �
 Giá trị có thể là $-\infty$, và có thể không có điều khiển tối ưu nào. Trong các ví dụ của chương này, giá trị hữu hạn và có một điều khiển Markov tối ưu. @fig:hjb-controlled cho thấy một phương trình dưới hai điều khiển.
 
 ::: figure fig:hjb-controlled {fig=p6-hjb-controlled width=0.75}
-Phương trình có điều khiển $dX = u \, dt + 0.5 \, dB$ xuất phát từ $X_0 = 1$ trên $[0, 2]$, được dẫn động bởi ba quỹ đạo Brown. Với mỗi quỹ đạo Brown, hình vẽ nghiệm dưới điều khiển hằng số $u = 0.5$ (nét liền) và dưới điều khiển Markov $\alpha(s, x) = -x$ (nét đứt), với cùng một nhiễu. Điều khiển hằng số đẩy trạng thái lên. Điều khiển Markov kéo trạng thái về $0$.
+Phương trình có điều khiển $dX = u \, dt + 0.5 \, dB$ xuất phát từ $X_0 = 1$ trên $[0, 2]$, được dẫn động bởi ba quỹ đạo Brown. Ứng với mỗi quỹ đạo Brown, nghiệm được vẽ dưới điều khiển hằng số $u = 0.5$ (nét liền) và dưới điều khiển Markov $\alpha(s, x) = -x$ (nét đứt), với cùng một nhiễu. Điều khiển hằng số đẩy trạng thái lên. Điều khiển Markov kéo trạng thái về $0$.
 :::
 
 Kết quả tiếp theo cho các điều khiển chấp nhận được mà ta dùng.

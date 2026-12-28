@@ -1,5 +1,5 @@
 ---
-title: "Nên đặt bao nhiêu vào cổ phiếu?"
+title: "Nên đầu tư bao nhiêu vào cổ phiếu?"
 source: content/P6-stochastic-calculus/10-stochastic-control/01-hjb-opening.md
 source_hash: "469d2089"
 translator: agent
@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Một nhà đầu tư có tài sản $x > 0$. Một trái phiếu trả lãi suất $r = 0.02$. Một cổ phiếu có giá $S$ với $dS = S (\mu \, dt + \sigma \, dB)$, một chuyển động Brown hình học có $\mu = 0.08$ và $\sigma = 0.2$ (@prop:ssde-gbm). Nhà đầu tư giữ tỉ lệ $\pi$ tài sản của mình trong cổ phiếu và phần còn lại trong trái phiếu, và giao dịch liên tục để giữ tỉ lệ này cố định. Khi đó tài sản của nhà đầu tư thỏa mãn
 $$ dX_t = X_t \big( r + \pi (\mu - r) \big) \, dt + X_t \pi \sigma \, dB_t , $$ {#eq:hjb-wealth}
-lại là một chuyển động Brown hình học. Theo @prop:ssde-gbm, $X_T = x \exp\big( (r + \pi(\mu - r) - \pi^2 \sigma^2/2) T + \pi \sigma B_T \big)$.
+và đây lại là một chuyển động Brown hình học. Theo @prop:ssde-gbm, $X_T = x \exp\big( (r + \pi(\mu - r) - \pi^2 \sigma^2/2) T + \pi \sigma B_T \big)$.
 
 Nhà đầu tư đánh giá một tài sản cuối $y$ bằng độ thỏa dụng $\Psi(y) = y^{1 - \gamma}/(1 - \gamma)$ với hệ số ngại rủi ro $\gamma = 2$, nên $\Psi(y) = -1/y$. Hệ số $\gamma$ càng lớn thì tài sản nhỏ càng bị phạt nặng. Biến $B_T$ có phân phối chuẩn với trung bình $0$ và phương sai $T$, nên việc đưa về bình phương đủ trong số mũ của mật độ, $c y - y^2/(2T) = c^2 T/2 - (y - cT)^2/(2T)$, cho $\mathbb{E} e^{c B_T} = e^{c^2 T/2}$ với mọi số thực $c$. Lấy $c = (1 - \gamma) \pi \sigma$, ta được
 $$ \mathbb{E} \, \Psi(X_T) = \Psi(x) \exp\Big( (1 - \gamma) T \Big( r + \pi (\mu - r) - \frac{\gamma}{2} \pi^2 \sigma^2 \Big) \Big) . $$ {#eq:hjb-fixed-utility}

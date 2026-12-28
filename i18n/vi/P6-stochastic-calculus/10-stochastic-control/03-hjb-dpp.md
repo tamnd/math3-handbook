@@ -50,7 +50,7 @@ Hàm $\Gamma$ liên tục và bị chặn trên $[0, t + h] \times \mathbb{R}^n 
 
 *Cận dưới đúng ít nhất bằng $0$.* Lấy một điều khiển hằng số $u_s = u$. Theo @eq:hjb-dpp, vế trái của @eq:hjb-derivation-step ít nhất bằng $0$. Chia cho $h$ và cho $h \to 0$. Vì $\Gamma(s, X_s, u) \to \Gamma(t, x, u)$ khi $s \downarrow t$ trên mọi quỹ đạo, hội tụ bị trội (@thm:mct-dominated) cho $\Gamma(t, x, u) \ge 0$. Điều này đúng với mọi $u \in U$.
 
-*Cận dưới đúng không quá $0$.* Đặt $G(s, y) = \inf_{u \in U} \Gamma(s, y, u)$. Vì $U$ compact, $\Gamma$ liên tục đều trên $[0, t + h] \times \bar D \times U$ với mỗi hình cầu đóng $\bar D$, nên $G$ liên tục; nó bị chặn bởi $\lVert \Gamma \rVert$. Cho $\varepsilon > 0$. Theo @eq:hjb-dpp có một điều khiển $u^h$ với trạng thái $X^h$ mà vế trái tương ứng trong @eq:hjb-derivation-step không quá $\varepsilon h$. Vì $\Gamma \ge G$,
+*Cận dưới đúng không quá $0$.* Đặt $G(s, y) = \inf_{u \in U} \Gamma(s, y, u)$. Vì $U$ compact, $\Gamma$ liên tục đều trên $[0, t + h] \times \bar D \times U$ với mỗi hình cầu đóng $\bar D$, nên $G$ liên tục; nó bị chặn bởi $\lVert \Gamma \rVert$. Cho $\varepsilon > 0$. Theo @eq:hjb-dpp có một điều khiển $u^h$ với trạng thái $X^h$ sao cho vế trái tương ứng trong @eq:hjb-derivation-step không quá $\varepsilon h$. Vì $\Gamma \ge G$,
 $$ \varepsilon \ge \frac1h \, \mathbb{E} \int_t^{t + h} G(s, X^h_s) \, ds . $$
 Gọi $K$ là một cận của $\lvert b \rvert$ và $\lvert \sigma \rvert$. Theo bất đẳng thức Cauchy-Schwarz, bất đẳng thức Doob @eq:ctm-doob-lp và phép đẳng cự @cor:itoi-isometry, $\mathbb{E} \sup_{t \le s \le t + h} \lvert X^h_s - x \rvert^2 \le 2 K^2 h^2 + 8 K^2 h$, bất kể điều khiển là gì. Với $\delta > 0$, gọi $\omega(\delta, h)$ là giá trị lớn nhất của $\lvert G(s, y) - G(t, x) \rvert$ với $t \le s \le t + h$ và $\lvert y - x \rvert \le \delta$. Tách theo biến cố $\{\sup_s \lvert X^h_s - x \rvert > \delta\}$ và dùng bất đẳng thức Chebyshev, ta được
 $$ \Big\lvert \frac1h \, \mathbb{E} \int_t^{t + h} G(s, X^h_s) \, ds - G(t, x) \Big\rvert \le \omega(\delta, h) + 2 \lVert \Gamma \rVert \frac{2 K^2 h^2 + 8 K^2 h}{\delta^2} . $$
@@ -59,9 +59,9 @@ Cho $h \to 0$ rồi cho $\delta \to 0$. Vế phải dần tới $0$ do tính li�
 Hai phần trên cho $G(t, x) = 0$, tức là @eq:hjb-hjb tại $(t, x)$.
 :::
 
-Mệnh đề này cần một hàm giá trị trơn, và các hàm giá trị thường không trơn (Mục 10.8). Định lý kiểm chứng của mục sau không dùng @thm:hjb-dpp, và các Mục 10.5 đến 10.7 cũng vậy.
+Mệnh đề này cần một hàm giá trị trơn, và các hàm giá trị thường không trơn (Mục 10.8). Định lý kiểm chứng của mục sau không dùng @thm:hjb-dpp, và các Mục 10.5 đến 10.7 cũng không dùng.
 
 ::: check chk:hjb-dpp
-1. Viết @eq:hjb-hjb cho $n = m = 1$, $b(x, u) = u$, $\sigma = 1$, $U = [-1, 1]$, $f = x^2$ và $g = 0$, và tìm $u$ đạt giá trị nhỏ nhất theo $\partial_x w$.
+1. Viết @eq:hjb-hjb cho $n = m = 1$, $b(x, u) = u$, $\sigma = 1$, $U = [-1, 1]$, $f = x^2$ và $g = 0$, và tìm giá trị $u$ đạt cực tiểu, biểu diễn qua $\partial_x w$.
 2. Trong chứng minh, vì sao phần đầu chỉ dùng các điều khiển hằng số, trong khi phần thứ hai cần một điều khiển phụ thuộc vào $h$?
 :::

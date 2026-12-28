@@ -9,7 +9,7 @@ reviewed_by: ""
 Để giải một bài toán điều khiển, hãy đoán một hàm $w$, kiểm tra rằng nó là nghiệm của @eq:hjb-hjb, và đọc ra điều khiển từ cận dưới đúng. Định lý tiếp theo nói rằng hàm đoán được này chính là hàm giá trị. Nó chỉ giả sử @eq:hjb-lipschitz, nên các điều khiển và các chi phí có thể không bị chặn, như trong bài toán của bộ điều chỉnh và bài toán danh mục đầu tư.
 
 ::: theorem thm:hjb-verification (Định lý kiểm chứng)
-Giả sử @eq:hjb-lipschitz, và cho $f$ và $g$ liên tục. Cho $w \in C^{1, 2}([0, T) \times \mathbb{R}^n)$ liên tục trên $[0, T] \times \mathbb{R}^n$ và thỏa mãn $\lvert w(s, y) \rvert \le C (1 + \lvert y \rvert^\ell)$, trong đó $C$ và $\ell$ là các hằng số.
+Giả sử @eq:hjb-lipschitz, và cho $f$ và $g$ liên tục. Cho $w \in C^{1, 2}([0, T) \times \mathbb{R}^n)$ liên tục trên $[0, T] \times \mathbb{R}^n$ và thỏa mãn $\lvert w(s, y) \rvert \le C (1 + \lvert y \rvert^\ell)$, với các hằng số $C$ và $\ell$ nào đó.
 
 1. Nếu $\partial_t w + \mathcal{L}^u w + f(\cdot, u) \ge 0$ trên $[0, T) \times \mathbb{R}^n$ với mọi $u \in U$, và $w(T, \cdot) = g$, thì $w(t, x) \le J(t, x; u)$ với mọi điều khiển $u$ chấp nhận được và có chi phí hữu hạn từ $(t, x)$. Vậy $w \le v$.
 2. Nếu thêm vào đó $\alpha^*$ là một điều khiển Markov thỏa mãn $\partial_t w(s, y) + \mathcal{L}^{\alpha^*(s, y)} w(s, y) + f(y, \alpha^*(s, y)) = 0$ với mọi $(s, y)$, và phản hồi $u^*_s = \alpha^*(s, X^*_s)$ chấp nhận được và có chi phí hữu hạn từ $(t, x)$, thì $w(t, x) = J(t, x; u^*) = v(t, x)$, và $u^*$ là tối ưu.
@@ -17,7 +17,7 @@ Giả sử @eq:hjb-lipschitz, và cho $f$ và $g$ liên tục. Cho $w \in C^{1, 
 Định lý cũng đúng khi thay $\mathbb{R}^n$ bằng một tập mở $O \subseteq \mathbb{R}^n$, cho các điểm xuất phát trong $O$ và các điều khiển có trạng thái ở lại trong $O$. Khi đó cận của $w$ được thay bằng điều kiện $\mathbb{E} \sup_{t \le s \le T} \lvert w(s, X_s) \rvert < \infty$ cho các trạng thái này.
 :::
 
-Phần thứ nhất nói rằng một nghiệm trên trơn của @eq:hjb-hjb nằm dưới mọi chi phí. Giả thiết trong phần 2 nói rằng $\alpha^*(s, y)$ đạt cận dưới đúng trong @eq:hjb-hjb. Ta gọi một kết quả loại này là một **định lý kiểm chứng**: nó kiểm chứng rằng một ứng viên chính là hàm giá trị.
+Phần thứ nhất nói rằng một nghiệm dưới trơn của @eq:hjb-hjb nằm dưới mọi chi phí. Giả thiết trong phần 2 nói rằng $\alpha^*(s, y)$ đạt cận dưới đúng trong @eq:hjb-hjb. Ta gọi một kết quả loại này là một **định lý kiểm chứng**: nó kiểm chứng rằng một ứng viên chính là hàm giá trị.
 
 ::: proof
 Cho $u$ chấp nhận được và có chi phí hữu hạn từ $(t, x)$, với trạng thái $X$. Cận của $w$ và các mômen của $X$ cho $\mathbb{E} \sup_s \lvert w(s, X_s) \rvert \le C (1 + \mathbb{E} \sup_s \lvert X_s \rvert^\ell) < \infty$, nên chỉ cần chứng minh dạng có $O$, trong đó cho phép $O = \mathbb{R}^n$.

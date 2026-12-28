@@ -11,7 +11,7 @@ Với $\mu = 0.1$, $r = 0.03$, $\sigma = 0.25$ và $\gamma = 3$, tìm tỉ lệ 
 :::
 
 ::: exercise exr:hjb-write-equation {level=1}
-Viết @eq:hjb-hjb cho $dX = u \, dt + dB$ với chi phí $\mathbb{E} \int_t^T (X_s^2 + u_s^2) \, ds$, tìm $u$ đạt giá trị nhỏ nhất theo $\partial_x w$, và dùng @thm:hjb-lqr để tìm $v$ và phản hồi tối ưu.
+Viết @eq:hjb-hjb cho $dX = u \, dt + dB$ với chi phí $\mathbb{E} \int_t^T (X_s^2 + u_s^2) \, ds$, tìm giá trị $u$ đạt cực tiểu, biểu diễn qua $\partial_x w$, và dùng @thm:hjb-lqr để tìm $v$ và phản hồi tối ưu.
 :::
 
 ::: exercise exr:hjb-put-level {level=1}
@@ -43,7 +43,7 @@ Cho $dX = r X \, dt + \sigma X \, dB$ với $r > 0$, và cho $g(x) = (x - K)^+$ 
 :::
 
 ::: exercise exr:hjb-zigzag {level=2}
-Cho $z(x) = \frac12 - \big\lvert \lvert x \rvert - \frac12 \big\rvert$ trên $(-1, 1)$. Chứng minh rằng $z$ thỏa mãn $\lvert z' \rvert - 1 = 0$ trừ tại ba điểm và triệt tiêu tại $\pm 1$, nhưng không phải là một nghiệm nhớt. Sau đó chứng minh rằng trong các hàm liên tục trên $[-1, 1]$ tuyến tính từng khúc với hữu hạn điểm gãy, có các độ dốc $\pm 1$ và triệt tiêu tại $\pm 1$, chỉ có $1 - \lvert x \rvert$ là một nghiệm nhớt.
+Cho $z(x) = \frac12 - \big\lvert \lvert x \rvert - \frac12 \big\rvert$ trên $(-1, 1)$. Chứng minh rằng $z$ thỏa mãn $\lvert z' \rvert - 1 = 0$ trừ tại ba điểm và triệt tiêu tại $\pm 1$, nhưng không phải là một nghiệm nhớt. Sau đó chứng minh rằng trong các hàm liên tục trên $[-1, 1]$, tuyến tính từng khúc với hữu hạn điểm gãy, có các độ dốc $\pm 1$ và triệt tiêu tại $\pm 1$, chỉ có $1 - \lvert x \rvert$ là một nghiệm nhớt.
 :::
 
 ::: exercise exr:hjb-classical {level=2}
@@ -57,18 +57,18 @@ Cho $v$ là một hàm trơn, $\varepsilon > 0$ và $\psi = e^{-v/\varepsilon}$.
 ::: exercise exr:hjb-dpp-inequality {level=3}
 Cho $w$ thỏa mãn các giả thiết của cả hai phần của @thm:hjb-verification, nên $w = v$. Chứng minh rằng với $0 < h < T - t$ và mọi điều khiển $u$ chấp nhận được và có chi phí hữu hạn từ $(t, x)$,
 $$ v(t, x) \le \mathbb{E} \Big[ \int_t^{t + h} f(X_s, u_s) \, ds + v(t + h, X_{t + h}) \Big] , $$
-với dấu bằng cho phản hồi $u^*$. Từ đó suy ra @eq:hjb-dpp trong trường hợp này. Giải thích vì sao chứng minh này không cần phép chọn đo được, và vì sao chứng minh của @thm:hjb-dpp cần một phép chọn như vậy khi không biết gì về $v$.
+và dấu bằng xảy ra với phản hồi $u^*$. Từ đó suy ra @eq:hjb-dpp trong trường hợp này. Giải thích vì sao chứng minh này không cần phép chọn đo được, và vì sao chứng minh của @thm:hjb-dpp cần một phép chọn như vậy khi không biết gì về $v$.
 :::
 
 ::: exercise exr:hjb-matrix-riccati {level=3}
-Cho $dX = (A X + C u) \, dt + \Sigma \, dB$ trong $\mathbb{R}^n$, với các ma trận hằng, các điều khiển trong $\mathbb{R}^k$, chi phí tức thời $x^{\top} Q x + u^{\top} R u$ và chi phí cuối $x^{\top} G x$, trong đó $Q$ và $G$ đối xứng và nửa xác định dương còn $R$ đối xứng và xác định dương. Giả sử phương trình Riccati ma trận $P' = -A^{\top} P - P A + P C R^{-1} C^{\top} P - Q$, $P(T) = G$, có một nghiệm đối xứng trên $[0, T]$. Chứng minh rằng $v(t, x) = x^{\top} P(t) x + \int_t^T \operatorname{tr}(\Sigma \Sigma^{\top} P(s)) \, ds$ và phản hồi $u = -R^{-1} C^{\top} P(t) x$ là tối ưu.
+Cho $dX = (A X + C u) \, dt + \Sigma \, dB$ trong $\mathbb{R}^n$, với các ma trận hằng, các điều khiển trong $\mathbb{R}^k$, chi phí tức thời $x^{\top} Q x + u^{\top} R u$ và chi phí cuối $x^{\top} G x$, trong đó $Q$ và $G$ đối xứng và nửa xác định dương còn $R$ đối xứng và xác định dương. Giả sử phương trình Riccati ma trận $P' = -A^{\top} P - P A + P C R^{-1} C^{\top} P - Q$, $P(T) = G$, có một nghiệm đối xứng trên $[0, T]$. Chứng minh rằng $v(t, x) = x^{\top} P(t) x + \int_t^T \operatorname{tr}(\Sigma \Sigma^{\top} P(s)) \, ds$ và rằng phản hồi $u = -R^{-1} C^{\top} P(t) x$ là tối ưu.
 :::
 
 ::: exercise exr:hjb-put-convex {level=3}
 Trong bối cảnh của @prop:hjb-perpetual-put, cho $0 < \ell \le x$ và gọi $\tau_\ell$ là thời điểm đầu tiên mà $X \le \ell$.
 
 1. Chứng minh rằng $M_t = e^{-r t} X_t^{-\gamma}$ là một martingale, và từ đó suy ra $\mathbb{E}[e^{-r \tau_\ell} \mathbf{1}_{\tau_\ell < \infty}] = (x/\ell)^{-\gamma}$.
-2. Với $x \ge x^*$, chứng minh rằng $\ell \mapsto (K - \ell)(x/\ell)^{-\gamma}$ có điểm cực đại duy nhất trên $(0, \min(x, K)]$ tại $\ell = x^*$. Vậy mọi mức khác đều cho ít hơn.
+2. Với $x \ge x^*$, chứng minh rằng $\ell \mapsto (K - \ell)(x/\ell)^{-\gamma}$ có điểm cực đại duy nhất trên $(0, \min(x, K)]$ tại $\ell = x^*$. Vậy mọi mức khác đều cho giá trị nhỏ hơn.
 3. Chứng minh rằng $V$ lồi và giảm.
 :::
 
@@ -78,12 +78,12 @@ $$ v_\varepsilon(x) = 1 - \lvert x \rvert - \frac{\varepsilon}{2} \big( e^{-2 \l
 
 1. Chứng minh rằng $v_\varepsilon \in C^2$, $v_\varepsilon(\pm 1) = 0$ và $\frac{\varepsilon}{2} v_\varepsilon'' - \lvert v_\varepsilon' \rvert + 1 = 0$ trên $(-1, 1)$.
 2. Chứng minh rằng $\mathbb{E} \tau \ge v_\varepsilon(x)$ với mọi điều khiển.
-3. Với $0 < \delta < \varepsilon/2$, cho $\alpha_\delta(x) = \max(-1, \min(1, x/\delta))$. Chứng minh rằng phản hồi $u = \alpha_\delta(X)$ cho $\mathbb{E} \tau \le v_\varepsilon(x)/(1 - 2\delta/\varepsilon)$. Từ đó suy ra rằng $v_\varepsilon$ là thời gian thoát trung bình nhỏ nhất.
+3. Với $0 < \delta < \varepsilon/2$, đặt $\alpha_\delta(x) = \max(-1, \min(1, x/\delta))$. Chứng minh rằng phản hồi $u = \alpha_\delta(X)$ cho $\mathbb{E} \tau \le v_\varepsilon(x)/(1 - 2\delta/\varepsilon)$. Từ đó suy ra rằng $v_\varepsilon$ là thời gian thoát trung bình nhỏ nhất.
 4. Chứng minh rằng $0 \le (1 - \lvert x \rvert) - v_\varepsilon(x) \le \varepsilon/2$, nên $v_\varepsilon \to 1 - \lvert x \rvert$ đều.
 :::
 
 ::: exercise exr:hjb-compute {level=2 compute=true}
-Dùng `PutStopSim` của `examples/P6/control` và hạt giống $1017$, ước lượng khoản chi trả trung bình đã chiết khấu khi dừng quyền chọn bán của @ex:hjb-put tại các mức $\ell = 60, 65, \dots, 85$, xuất phát từ $x = 100$. Dùng $20000$ quỹ đạo, mỗi quỹ đạo $5000$ bước, cho đến thời hạn $50$. So sánh mỗi ước lượng với khoản chi trả chính xác cho đến thời hạn $50$ và với công thức $(K - \ell)(x/\ell)^{-\gamma}$. Mức nào tốt nhất, và chỉ từ mô phỏng thì có thể chắc chắn đến mức nào?
+Dùng `PutStopSim` của `examples/P6/control` và hạt giống $1017$, hãy ước lượng khoản chi trả trung bình đã chiết khấu khi dừng quyền chọn bán của @ex:hjb-put tại các mức $\ell = 60, 65, \dots, 85$, xuất phát từ $x = 100$. Dùng $20000$ quỹ đạo, mỗi quỹ đạo $5000$ bước, cho đến thời hạn $50$. So sánh mỗi ước lượng với khoản chi trả chính xác cho đến thời hạn $50$ và với công thức $(K - \ell)(x/\ell)^{-\gamma}$. Mức nào tốt nhất, và chỉ từ mô phỏng thì có thể chắc chắn đến mức nào?
 :::
 
 ::: exercise exr:hjb-lean {level=2 lean=true}
@@ -92,7 +92,7 @@ Với các số thực $a > 0$, $b > 0$ và $x$, giá trị nhỏ nhất của $
 
 ## Cùng trao đổi
 
-- Định lý kiểm chứng cần một dạng đoán trước, còn nguyên lý quy hoạch động cần phép chọn đo được. Với một bài toán mới, bạn muốn dựa vào cái nào hơn, và vì sao?
+- Định lý kiểm chứng cần đoán trước một nghiệm, còn nguyên lý quy hoạch động cần phép chọn đo được. Với một bài toán mới, bạn muốn dựa vào cái nào hơn, và vì sao?
 - Tỉ lệ tối ưu của Merton không phụ thuộc vào thời hạn hay tài sản. Những đặc điểm nào của mô hình làm cho quy tắc đơn giản như vậy, và những đặc điểm nào của thực tế sẽ phá vỡ nó?
 - Điều kiện khớp trơn nói rằng giá trị của một quyền chọn kiểu Mỹ gặp khoản chi trả của nó với cùng một độ dốc. Bạn có thể giải thích bằng lời vì sao một điểm gãy tại mức thực hiện sẽ bỏ phí tiền không?
 - Một nghiệm nhớt chỉ được thử từ phía trên tại một đỉnh nhọn và chỉ được thử từ phía dưới tại một đáy nhọn. Vì sao một giá trị nhỏ nhất của các chi phí có thể có đỉnh nhọn mà không có đáy nhọn, như $1 - \lvert x \rvert$?
