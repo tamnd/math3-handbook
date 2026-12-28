@@ -23,6 +23,5 @@ title: Summary
 | $M_{11}$, $M_{12}$, $M_{22}$, $M_{23}$, $M_{24}$ | the Mathieu groups | @thm:cfsg-mathieu |
 | $t$, $m$ | the number of involutions of $G$, and the order of $C_G(u)$ for an involution $u$ | 11.4 |
 | $b(x)$ | the number of pairs $(u, v)$ of involutions with $uv = x$ | @lem:cfsg-pairs |
-| $O_{2'}(H)$ | the largest normal subgroup of odd order of $H$ | 11.5 |
 | $e(G)$ | the largest rank of an elementary abelian $p$-group, for an odd prime $p$, in a 2-local subgroup of $G$ | 11.5 |
 | $M$ | the Monster | 11.6 |

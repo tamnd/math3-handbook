@@ -29,7 +29,7 @@ The elements of order 2 tell them apart. In $\mathrm{P}\Omega_7(3)$ such an elem
 
 ## From an order to a name
 
-How does one search in infinitely many groups? For a fixed type the order is a product of polynomials in $q$, divided by a small number $c$. The product increases with $q$. So there is at most one $q$ for each $c$, and a search by halving intervals finds it. The number $n$ need not be factored.
+The list is infinite, so the search needs a bound. For a fixed type the order is a product of polynomials in $q$, divided by a small number $c$. The product increases with $q$. So there is at most one $q$ for each $c$, and a search by halving intervals finds it. The number $n$ need not be factored.
 
 ::: algorithm alg:cfsg-recognize (The names for an order) {lean="none: checked by the Go tests"}
 Input: a natural number $n$. Output: all nonabelian finite simple groups of order $n$, up to isomorphism.
@@ -44,31 +44,31 @@ Input: a natural number $n$. Output: all nonabelian finite simple groups of orde
 Steps 1 to 5 find every group of order $n$ on the list of @thm:cfsg-classification. That the list has all simple groups is the classification. So the output is complete only if we use this theorem.
 
 ```go file=examples/A15/cfsg/recognize.go region=recognize
-	for k, order := int64(5), big.NewInt(60); order.Cmp(n) <= 0; {
-		if order.Cmp(n) == 0 {
-			names = append(names, fmt.Sprintf("A_%d", k))
-		}
-		k++
-		order = new(big.Int).Mul(order, big.NewInt(k))
-	}
-	for _, f := range families(n) {
-		_, _, values := f.formula()
-		for _, c := range values {
-			product := new(big.Int).Mul(n, big.NewInt(int64(c)))
-			q := largest(product, f.Universal)
-			if f.Universal(q).Cmp(product) != 0 || f.Center(q) != c {
-				continue
-			}
-			if p, e := PrimePower(q); e > 0 && f.allowed(q, p, e) {
-				names = append(names, f.Name(q))
-			}
-		}
-	}
-	for _, s := range append(Sporadic(), Simple{"2F_4(2)'", Tits}) {
-		if s.Order.Cmp(n) == 0 {
-			names = append(names, s.Name)
-		}
-	}
+    for k, order := int64(5), big.NewInt(60); order.Cmp(n) <= 0; {
+        if order.Cmp(n) == 0 {
+            names = append(names, fmt.Sprintf("A_%d", k))
+        }
+        k++
+        order = new(big.Int).Mul(order, big.NewInt(k))
+    }
+    for _, f := range families(n) {
+        _, _, values := f.formula()
+        for _, c := range values {
+            product := new(big.Int).Mul(n, big.NewInt(int64(c)))
+            q := largest(product, f.Universal)
+            if f.Universal(q).Cmp(product) != 0 || f.Center(q) != c {
+                continue
+            }
+            if p, e := PrimePower(q); e > 0 && f.allowed(q, p, e) {
+                names = append(names, f.Name(q))
+            }
+        }
+    }
+    for _, s := range append(Sporadic(), Simple{"2F_4(2)'", Tits}) {
+        if s.Order.Cmp(n) == 0 {
+            names = append(names, s.Name)
+        }
+    }
 ```
 
 `TestRecognize` runs this for the order of each simple group below $10^8$ and of each sporadic group, and it gets the right names back. `TestBelow` counts the groups of order below 1000000. It finds 56 groups and 55 orders, as Section 11.1 said.
@@ -95,16 +95,16 @@ Let $G$ be given by permutations. A stabilizer chain gives $|G|$ (@alg:alt-schre
 So the program takes 100 random elements from the chain. One element of order 15 proves that the group is $A_8$. If there is none, the answer is $\mathrm{PSL}_3(4)$. This answer is wrong with a probability of at most $(13/15)^{100} < 10^{-6}$. As in @alg:prim-giant, the error is on one side only.
 
 ```go file=examples/A15/cfsg/recognize.go region=name
-	g := permgroup.New(len(gens[0]), gens)
-	names := Recognize(g.Order())
-	if len(names) == 2 && names[0] == "A_8" {
-		for range 100 {
-			if g.Random(r).Order() == 15 {
-				return names[:1]
-			}
-		}
-		return names[1:] // wrong with probability (13/15)^100 at most
-	}
+    g := permgroup.New(len(gens[0]), gens)
+    names := Recognize(g.Order())
+    if len(names) == 2 && names[0] == "A_8" {
+        for range 100 {
+            if g.Random(r).Order() == 15 {
+                return names[:1]
+            }
+        }
+        return names[1:] // wrong with probability (13/15)^100 at most
+    }
 ```
 
 For the two shuffles of twelve cards the program finds the order 95040 and prints $M_{12}$. For pairs of part 2 in @thm:cfsg-orders it returns both names.

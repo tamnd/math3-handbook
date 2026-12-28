@@ -19,6 +19,8 @@ Conversely, all groups of the list are simple.
 
 *This theorem is not proved in this book.* The first proof is spread over many papers of many authors. Gorenstein's rough count gave about 15,000 journal pages [@solomon2001]. Section 11.5 describes the way. The theorem is called the **classification of the finite simple groups**. A **sporadic group** is one of the 26 groups in part 4. The word goes back to Burnside. In 1911 he wrote about the groups of Mathieu: "These apparently sporadic simple groups would probably repay a closer examination than they have yet received" [@burnside1911, Note N; @hiss2003].
 
+@fig:cfsg-families shows the four parts with their sizes.
+
 ::: figure fig:cfsg-families {fig=a15-cfsg-families width=0.95}
 A map of the statement. The 16 types of Lie type stand in three boxes: the classical types, the exceptional types of Chevalley, and the twisted exceptional types. The Tits group has its own small box, because it is a derived group and not a member of a family. The sporadic groups are counted in two boxes: 20 in the Monster and 6 pariahs, see Section 11.6.
 :::

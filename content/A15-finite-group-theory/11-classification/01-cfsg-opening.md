@@ -33,7 +33,7 @@ There are five more nonabelian simple groups of order below 1000000.
 
 The years are those of the discovery [@hiss2003]. The second group is an old friend. The two shuffles of twelve cards in Section 1.1 generate a group of order 95040, and Section 11.3 shows that it is $M_{12}$.
 
-How can we be sure that a number like 7920 does not hide in one of the infinite families? Each family has infinitely many members, but the order itself excludes almost all of them.
+Could a number like 7920 hide in one of the infinite families? Each family has infinitely many members, but the order itself excludes almost all of them.
 
 ::: example ex:cfsg-7920 (No family has a group of order 7920)
 The alternating groups have the orders 60, 360, 2520, 20160 and larger ones, so 7920 is not among them. Now look at @thm:liet-table. Each order there is $q^N$ times a product of factors $q^d \pm 1$ and possibly $q^8 + q^4 + 1$, divided by a number $c$. If $q$ is a power of the prime $p$, then $p$ divides none of these factors, and it does not divide $c$. So $q^N$ is the full power of $p$ in the order.

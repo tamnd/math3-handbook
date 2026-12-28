@@ -12,6 +12,8 @@ An *involution* is an element of order 2. The alternating group $A_5$ has 15 of 
 | --- | --- | --- | --- | --- |
 | number of pairs | 15 | 30 | 60 | 120 |
 
+In @fig:cfsg-involutions each pair is a cell.
+
 ::: figure fig:cfsg-involutions {fig=a15-cfsg-involutions width=0.7}
 The pairs of involutions of $A_5$. The rows and the columns are the 15 involutions, in five blocks of three. Two involutions in the same block commute. The colour of a cell gives the order of the product: 1 on the diagonal, 2 in the rest of the diagonal blocks, 3 or 5 outside. Each row has one cell of order 1, two of order 2, four of order 3 and eight of order 5.
 :::
@@ -26,7 +28,7 @@ So $u$ inverts $x$. If we know $x$, there are not many choices for $u$, and then
 Let $u$ be an element of order 2 in a group $G$. The **centralizer of an involution** $u$ is the subgroup $C_G(u)$ of the elements that commute with $u$.
 :::
 
-The number of conjugates of $u$ is $|G|/|C_G(u)|$ (@prop:act-class-size). So a small centralizer means many involutions. Many involutions have very many pairs, and the pairs must be shared by the elements of $G$. The proof makes this precise.
+The number of conjugates of $u$ is $|G|/|C_G(u)|$ (@prop:act-class-size). So a small centralizer means many involutions. If $G$ has $t$ involutions, then $t^2$ pairs must be shared by $|G|$ products. The proof makes this precise.
 
 ::: lemma lem:cfsg-pairs (Counting pairs) {lean="none: not in Mathlib"}
 Let $G$ be a group with exactly $t \ge 1$ involutions. For $x \in G$ let $b(x)$ be the number of pairs $(u, v)$ of involutions with $uv = x$.
@@ -104,11 +106,11 @@ There are eight classes of elements other than 1, and $63 \cdot 64 = 4032 = 8 \c
 `TestPairs` counts the pairs for both groups. The function is a double loop.
 
 ```go file=examples/A15/cfsg/pairs.go region=pairs
-	for _, u := range us {
-		for _, v := range us {
-			count[perm.Mul(u, v).Order()]++
-		}
-	}
+    for _, u := range us {
+        for _, v := range us {
+            count[perm.Mul(u, v).Order()]++
+        }
+    }
 ```
 
 ::: remark rem:cfsg-characters (The same count with characters) {lean="none: a remark"}

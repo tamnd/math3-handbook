@@ -2,7 +2,7 @@
 title: Uses
 ---
 
-How does one use a theorem whose content is a list? Most often in three steps. First one reduces a question on all finite groups to a question on simple groups. Then one goes through the list and answers the question for each family. At last one treats the 26 sporadic groups, for example with their character tables. The first step is ordinary group theory. The second one needs the classification, because without it nobody knows that the list is complete.
+A theorem whose content is a list is mostly used in three steps. First one reduces a question on all finite groups to a question on simple groups. Then one goes through the list and answers the question for each family. At last one treats the 26 sporadic groups, for example with their character tables. The first step is ordinary group theory. The second one needs the classification, because without it nobody knows that the list is complete.
 
 *Every theorem of this section that is marked as stated rests on the classification.* None of them is proved here.
 
@@ -68,9 +68,11 @@ Let $G$ be a 4-transitive permutation group on $n$ points that does not contain 
 
 ## Outer automorphisms
 
-Schreier's conjecture says that $\operatorname{Out}(T)$ is solvable for each finite simple group $T$. Section 7.7 stated it, and @thm:onan-scott has it as an assumption. How does one prove it? For $\mathbb{Z}/p$ the group $\operatorname{Out}(T)$ is cyclic. For $A_n$ with $n \ge 5$ it has order 2, or 4 for $n = 6$. For the sporadic groups its order is 1 or 2 [@wilson2009]. The groups of Lie type have three kinds of outer automorphisms: conjugation by diagonal matrices of a larger group, automorphisms of the field, and symmetries of the diagram. Each kind gives a solvable group, and together they give a solvable group [@wilson2009]. For $T = \mathrm{PSL}_3(4)$ the three kinds contribute $3$, $2$ and $2$, so $|\operatorname{Out}(T)| = 12$.
+Schreier's conjecture says that $\operatorname{Out}(T)$ is solvable for each finite simple group $T$. Section 7.7 stated it, and @thm:onan-scott has it as an assumption. The proof goes through the list. For $\mathbb{Z}/p$ the group $\operatorname{Out}(T)$ is cyclic. For $A_n$ with $n \ge 5$ it has order 2, or 4 for $n = 6$. For the sporadic groups its order is 1 or 2 [@wilson2009]. The groups of Lie type have three kinds of outer automorphisms: conjugation by diagonal matrices of a larger group, automorphisms of the field, and symmetries of the diagram. Each kind gives a solvable group, and together they give a solvable group [@wilson2009]. For $T = \mathrm{PSL}_3(4)$ the three kinds contribute $3$, $2$ and $2$, so $|\operatorname{Out}(T)| = 12$.
 
 The computation in each family is not long. But the conjecture speaks about all simple groups, and so the proof needs the whole list.
+
+@fig:cfsg-uses collects the theorems of this section and the next one.
 
 ::: figure fig:cfsg-uses {fig=a15-cfsg-uses width=0.98}
 Theorems that stand on the classification. The five boxes at the left are statements of this section, and the six at the right belong to Section 11.8. The dashed border marks the one theorem in the picture for which a proof without the classification is known.

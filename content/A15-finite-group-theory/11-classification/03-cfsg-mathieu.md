@@ -37,9 +37,9 @@ Then $G^{+} = \langle G, h \rangle$ is a transitive extension of $G$. As a set, 
 :::
 
 ::: proof
-The plan is this. We show that the set $M = G \cup GhG$ is closed under multiplication. Then $M$ is the whole group, and it is easy to see which elements of $M$ fix $\infty$.
+The plan is this. We show that the set $M = G \cup GhG$ is closed under multiplication. Then $M$ is the whole group, and we can read off which elements of $M$ fix $\infty$.
 
-*The set $M$ is closed if $hGh \subseteq M$.* Clearly $GM = M = MG$. Hence a product of two elements of $M$ lies in $M$, except perhaps when both are in $GhG$. Such a product has the form $b\,hah\,c$ with $a, b, c \in G$. It lies in $M$ if $hah$ does.
+*The set $M$ is closed if $hGh \subseteq M$.* Since $GG = G$, we have $GM = M = MG$. Hence a product of two elements of $M$ lies in $M$, except perhaps when both are in $GhG$. Such a product has the form $b\,hah\,c$ with $a, b, c \in G$. It lies in $M$ if $hah$ does.
 
 *Two kinds of elements of $G$.* Let $a \in G$. Since $k \ge 2$, the group $G_x$ is transitive on $X \setminus \{x\}$ by @lem:prim-one-point-more. Suppose that $ax \ne x$. Then there is a $b \in G_x$ with $b(gx) = ax$. So $c = (bg)^{-1}a$ fixes $x$, and $a = bgc$ with $b, c \in G_x$. Hence each element of $G$ is in $G_x$ or in $G_x\,g\,G_x$.
 
@@ -61,6 +61,8 @@ So $hgh \in GhG$, and $hah \in GhG \subseteq M$.
 
 *Transitivity.* The group $G$ is transitive on $X$, and $h$ sends $\infty$ to a point of $X$. So $G^{+}$ is transitive. By part 1 of @lem:prim-one-point-more, with one point in $Y$, it is $(k+1)$-transitive. Suppose that $G$ is sharply $k$-transitive, and let $n = |X|$. Then $|G| = n(n-1)\cdots(n-k+1)$, and $|G^{+}| = (n+1)|G|$. So $G^{+}$ is sharply $(k+1)$-transitive by part 2 of the same lemma.
 :::
+
+@fig:cfsg-extension shows the three permutations of the points and the two parts of $G^{+}$.
 
 ::: figure fig:cfsg-extension {fig=a15-cfsg-extension width=0.95}
 The lemma on one more point. (a) The permutation $h$ exchanges the new point $\infty$ with a point $x$, and $g$ moves $x$ inside $X$. (b) The elements of $G^{+}$, sorted by the image of $\infty$. Those that fix $\infty$ are the elements of $G$. All other boxes together are the double coset $GhG$, with one box $ahG$ for each point $ax$ of $X$. All boxes have the same size $|G|$.
@@ -99,7 +101,7 @@ Each $h_i$ exchanges two points and acts on the other points by a formula.
 
 We test the three properties of @lem:cfsg-extension for each step.
 
-*Step 1: $G = M_9$ and $x = 0$.* Clearly $h_1^2 = 1$. The conjugate by $h_1$ of $y \mapsto cy$ is $y \mapsto c^{-1}y$, and that of $y \mapsto cy^3$ is $y \mapsto c^{-1}y^3$. As $c$ and $c^{-1}$ are both squares or both not, $h_1$ normalizes $Q$. Let $i = z^2$, so $i^2 = -1$, and let $g(y) = y + i$. Then $gh_1$ sends $\infty_1$ to $i$, $i$ to $i^{-1} + i = 0$, and $0$ to $\infty_1$. For each other $y$ the images are
+*Step 1: $G = M_9$ and $x = 0$.* As $1/(1/y) = y$, we have $h_1^2 = 1$. The conjugate by $h_1$ of $y \mapsto cy$ is $y \mapsto c^{-1}y$, and that of $y \mapsto cy^3$ is $y \mapsto c^{-1}y^3$. As $c$ and $c^{-1}$ are both squares or both not, $h_1$ normalizes $Q$. Let $i = z^2$, so $i^2 = -1$, and let $g(y) = y + i$. Then $gh_1$ sends $\infty_1$ to $i$, $i$ to $i^{-1} + i = 0$, and $0$ to $\infty_1$. For each other $y$ the images are
 $$
 y \ \mapsto\ \frac{iy + 1}{y} \ \mapsto\ \frac{y}{iy + 1} + i = \frac{i}{iy + 1} \ \mapsto\ \frac{iy + 1}{i} + i = y .
 $$ {#eq:cfsg-step-one}
@@ -116,12 +118,12 @@ Hence $LaL^{-1} = b$ and $LbL^{-1} = a$, and $h_2$ normalizes $M_9$. Take $g = h
 The lemma gives a sharply 3-transitive group $M_{10}$ of order 720 on ten points. Then it gives $M_{11}$ and $M_{12}$.
 :::
 
-A reader can check each line of this example with a pencil. The program does it too. `TestExtensions` tests the three properties for all six steps of this section. These lines build the three permutations. Inside `onNine` stands the rule for the exponents, and `exchange` lets two points change places.
+You can check each line of this example with a pencil. `TestExtensions` tests the three properties for all six steps of this section. These lines build the three permutations. Inside `onNine` stands the rule for the exponents, and `exchange` lets two points change places.
 
 ```go file=examples/A15/cfsg/mathieu.go region=small
-	h1 := exchange(onNine(func(k int) int { return -k }), 0, Inf1)
-	h2 := exchange(onNine(func(k int) int { return [8]int{0, 2, 1, 7, 4, 6, 5, 3}[k] }), Inf1, Inf2)
-	h3 := exchange(onNine(func(k int) int { return 3 * k }), Inf2, Inf3)
+    h1 := exchange(onNine(func(k int) int { return -k }), 0, Inf1)
+    h2 := exchange(onNine(func(k int) int { return [8]int{0, 2, 1, 7, 4, 6, 5, 3}[k] }), Inf1, Inf2)
+    h3 := exchange(onNine(func(k int) int { return 3 * k }), Inf2, Inf3)
 ```
 
 ## From 21 points to 24
@@ -168,6 +170,8 @@ The product $v^2w^2$ gets the factor $\alpha^4 = \alpha$ in each application. So
 *Step 3: $G = M_{23}$ and $x = \infty_2$, so $G_x = M_{22}$.* The conjugate $f_3Af_3 = A^{(2)}$ has the determinant 1, and $f_3f_1 = f_1f_3$. So $h_3$ normalizes $\mathrm{PSL}_3(4)$ and commutes with $h_1$. Hence it normalizes $M_{22}$. Take $g = h_2$. The product $h_2h_3$ sends $\infty_3$ to $\infty_1$, $\infty_1$ to $\infty_2$, and $\infty_2$ to $\infty_3$. On the plane it is $f_2f_3 = [u, v, \alpha w]$, whose cube is $1$. Hence $(h_2h_3)^3 = 1$.
 :::
 
+@fig:cfsg-mathieu puts the six steps together.
+
 ::: figure fig:cfsg-mathieu {fig=a15-cfsg-mathieu width=0.95}
 The two chains. Each box shows a group, its number of points and its order. An arrow adds one point, and the number at the arrow is the new number of points. This is also the factor by which the order grows. The simple groups are shaded. The groups $M_9$ and $M_{10}$ are not simple.
 :::
@@ -205,11 +209,7 @@ By the Frattini argument (@prop:syl-frattini) $G = N\,N_G(P)$. So $|G : N| = |N_
 :::
 
 ::: example ex:cfsg-orbit-lengths (Orders as products)
-Fix one point after another, and multiply the lengths of the orbits (@prop:alt-chain-order). For the first chain we get
-$$
-7920 = 11 \cdot 10 \cdot 9 \cdot 8, \qquad 95040 = 12 \cdot 11 \cdot 10 \cdot 9 \cdot 8 ,
-$$ {#eq:cfsg-orders-small}
-and then only the identity is left. For the second chain the plane remains after the new points are fixed. Two points of the plane are fixed next, with orbits of length 21 and 20. What remains has $20160/420 = 48$ elements. It is transitive on the 16 points outside the line through the two points. After one of these is fixed, a group of order 3 is left. It moves the other three points of the line in a cycle. So we get
+Fix one point after another, and multiply the lengths of the orbits (@prop:alt-chain-order). For the first chain we get $7920 = 11 \cdot 10 \cdot 9 \cdot 8$ and $95040 = 12 \cdot 7920$, and then only the identity is left. For the second chain the plane remains after the new points are fixed. Two points of the plane are fixed next, with orbits of length 21 and 20. What remains has $20160/420 = 48$ elements. It is transitive on the 16 points outside the line through the two points. After one of these is fixed, a group of order 3 is left. It moves the other three points of the line in a cycle. So we get
 $$
 443520 = 22 \cdot 21 \cdot 20 \cdot 16 \cdot 3, \quad 10200960 = 23 \cdot 443520, \quad 244823040 = 24 \cdot 23 \cdot 443520 .
 $$ {#eq:cfsg-orders-large}

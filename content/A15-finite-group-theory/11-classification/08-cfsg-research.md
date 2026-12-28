@@ -64,7 +64,7 @@ An algorithm that needs only a polynomial number of steps is not known to us, an
 
 ## Few points that see everything
 
-A *base* of a permutation group $G$ is a set of points such that only $1$ fixes all of them. In a stabilizer chain we fix the points of a base one after another. For $S_n$ a base needs $n - 1$ points. Cameron conjectured that most other primitive groups have very small bases.
+A *base* of a permutation group $G$ is a set of points such that only $1$ fixes all of them. In a stabilizer chain we fix the points of a base one after another. For $S_n$ a base needs $n - 1$ points. Cameron conjectured that most other primitive groups have bases of a few points.
 
 ::: theorem thm:cfsg-base (Base sizes) {lean="none: stated without proof, it needs the classification"}
 Let $G$ be an almost simple primitive group with the socle $T$. Exclude the *standard* actions: those of $T = A_m$ on sets of letters or on partitions of the $m$ letters into equal parts, and those of classical groups on subspaces and a few close relatives. Then $G$ has a base of at most seven points. The number 7 is needed only for $M_{24}$ on 24 points.

@@ -4,7 +4,7 @@ title: The proof in outline
 
 *Nothing in this section is proved here.* It is a report, and it was true on 28 December 2026. The main source is an article by Solomon [@solomon2001]. For the years after 2001 we used catalogs of books and the works that we name below. There are longer reports by members of the project [@gorenstein1983; @aschbacherlyonssmith2011; @solomon2018].
 
-Let $G$ be a counterexample of the smallest order to @thm:cfsg-classification. So $G$ is a nonabelian simple group that is not on the list, and all its proper subgroups are known in the sense of Section 11.2. The proof looks at the *2-local subgroups* of $G$, which are the normalizers of its nontrivial 2-subgroups (Section 5.4). From them it finds enough of the structure of $G$ to recognize a group of the list. This contradicts the choice of $G$.
+Let $G$ be a counterexample of the smallest order to @thm:cfsg-classification. So $G$ is a nonabelian simple group that is not on the list, and all its proper subgroups are known in the sense of Section 11.2. The proof looks at the *2-local subgroups* of $G$, the normalizers of its nontrivial 2-subgroups (Section 5.4). From them it recognizes $G$ as a group of the list, and this is a contradiction.
 
 ## Three divisions
 
@@ -29,6 +29,8 @@ Let $G = A_n$ with $n \ge 9$, and let $z = (1\ 2)(3\ 4)$. An element that commut
 
 In general, the groups of Lie type over a field of odd order are mostly of component type. Those over a field of characteristic 2 are of characteristic 2 type, by a theorem of Borel and Tits [@solomon2001]. The division is a way to find out from the inside of an unknown group which prime it belongs to.
 
+@fig:cfsg-outline shows these divisions and the parts of the second half.
+
 ::: figure fig:cfsg-outline {fig=a15-cfsg-outline width=0.98}
 The division of the first proof into cases, for a counterexample $G$ of the smallest order. Each box at the right is a case that ends with a contradiction, with names and the year in which the main work was printed. The number $e(G)$ is explained in the text.
 :::
@@ -49,7 +51,9 @@ If $G$ is of Lie type over a field with $2^a$ elements, then $e(G)$ is roughly t
 
 A smaller omission was found later. One case of a component related to $M_{12}$ or $M_{22}$ had not been treated completely. Harada and Solomon closed it in 2008 [@haradasolomon2008].
 
-*What does it mean that the proof is complete?* No single text contains it. By Gorenstein's rough count it occupied about 15,000 journal pages in 1983 [@solomon2001]. We know of no open gap on the day of this report. A proof of this length surely has local errors. The ones that were found so far were repaired. A reader who does not want to depend on this can look for the words "by the classification" in a proof. We always write them.
+*The state of the first proof.* No single text contains it. By Gorenstein's rough count it occupied about 15,000 journal pages in 1983 [@solomon2001]. We know of no open gap on the day of this report. A proof of this length surely has local errors. The ones that were found so far were repaired. A reader who does not want to depend on this can look for the words "by the classification" in a proof. We always write them.
+
+@fig:cfsg-timeline has the main dates of this chapter.
 
 ::: figure fig:cfsg-timeline {fig=a15-cfsg-timeline width=0.98}
 Dates from 1861 to 2023. Above the line: simple groups that were found. Below the line: steps of the proof. The scale is stretched after 1950, where most of the dates are.
