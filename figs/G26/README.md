@@ -4,6 +4,7 @@ Written by `mhb figs --index --volume G26`; do not edit. Each picture is drawn f
 
 | Figure | Program | Label | Used at |
 | --- | --- | --- | --- |
+| <img src="g26-pltp-elimination.svg" width="220" alt="g26-pltp-elimination"><br>g26-pltp-elimination | [g26-pltp-elimination.py `elimination`](g26-pltp-elimination.py#L54) | fig:pltp-elimination | [G26-convex-geometry/03-polytopes/02-pltp-elimination.md:37](../../content/G26-convex-geometry/03-polytopes/02-pltp-elimination.md#L37) |
 | <img src="g26-pltp-shadow.svg" width="220" alt="g26-pltp-shadow"><br>g26-pltp-shadow | [g26-pltp-shadow.py `shadow`](g26-pltp-shadow.py#L50) | fig:pltp-shadow | [G26-convex-geometry/03-polytopes/01-pltp-opening.md:21](../../content/G26-convex-geometry/03-polytopes/01-pltp-opening.md#L21) |
 
 ## Figures no text uses

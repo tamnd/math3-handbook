@@ -270,3 +270,10 @@ func TestExercises(t *testing.T) {
 		same(t, fmt.Sprintf("exercise 6: without row %d", i), Vertices(rest, 2), "[(0, 0) (0, 3/2) (3/2, 0) (1, 1)]")
 	}
 }
+
+// The region of the figure in Section 3.2 and its projection.
+func TestFigureElimination(t *testing.T) {
+	sys := []Ineq{ineq(0, 0, -1), ineq(1, 1, -1), ineq(3, 1, 1), ineq(2, -1, 2)}
+	same(t, "corners of the region", Vertices(sys, 2), "[(1, 0) (-2, 0) (2, 1) (4/3, 5/3)]")
+	same(t, "rows after elimination of t", Eliminate(sys, 1), "[(1).x <= 3 (2).x <= 4 (-1).x <= 2 (1).x <= 4]")
+}
