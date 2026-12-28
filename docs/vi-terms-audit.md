@@ -7382,6 +7382,7 @@ Terms that the plan homes, by chapter.
 
 | Chapter | English | Vietnamese |
 |---|---|---|
+| 1 | simplex | đơn hình |
 | 1 | Radon's theorem; Radon partition; Helly's theorem on convex sets | định lý Radon; phân hoạch Radon; định lý Helly về tập lồi |
 | 1 | centre point; Jung's theorem; Kirchberger's theorem | điểm trung tâm; định lý Jung; định lý Kirchberger |
 | 1 | Minkowski's theorem on extreme points; colourful Carathéodory theorem; Tverberg's theorem | định lý Minkowski về điểm cực biên; định lý Carathéodory tô màu; định lý Tverberg |

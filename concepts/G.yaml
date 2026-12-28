@@ -14357,3 +14357,115 @@
     vi: định lý Grothendieck-Riemann-Roch
   home: G14/13-chern-classes/05-chrn-riemann-roch
   prerequisites: [chern-class-chow, push-forward-of-cycles]
+
+# G26 Convex Geometry, Chapter 1: The theorems of Carathéodory, Radon and Helly.
+
+- id: simplex-rn
+  term:
+    en: simplex
+    vi: đơn hình
+  forms:
+    en: [simplices]
+    vi: []
+  home: G26/01-helly/02-cvxh-hulls
+  prerequisites: [convex-hull, affine-independence]
+  mathlib: none
+
+- id: radon-partition
+  term:
+    en: Radon partition
+    vi: phân hoạch Radon
+  forms:
+    en: [Radon partitions]
+    vi: []
+  home: G26/01-helly/04-cvxh-radon-helly
+  prerequisites: [convex-hull]
+  mathlib: none
+
+- id: radon-theorem
+  term:
+    en: Radon's theorem
+    vi: định lý Radon
+  forms:
+    en: [theorem of Radon]
+    vi: []
+  home: G26/01-helly/04-cvxh-radon-helly
+  prerequisites: [radon-partition, affine-independence]
+  mathlib: Convex.radon_partition
+
+- id: helly-theorem
+  term:
+    en: Helly's theorem on convex sets
+    vi: định lý Helly về tập lồi
+  forms:
+    en: [Helly's theorem, theorem of Helly]
+    vi: [định lý Helly]
+  home: G26/01-helly/04-cvxh-radon-helly
+  prerequisites: [convex-set, radon-theorem]
+  mathlib: Convex.helly_theorem
+
+- id: centerpoint
+  term:
+    en: centre point
+    vi: điểm trung tâm
+  forms:
+    en: [centre points]
+    vi: []
+  home: G26/01-helly/05-cvxh-uses
+  prerequisites: [helly-theorem, hyperplane]
+  mathlib: none
+
+- id: jung-theorem
+  term:
+    en: Jung's theorem
+    vi: định lý Jung
+  forms:
+    en: [theorem of Jung]
+    vi: []
+  home: G26/01-helly/05-cvxh-uses
+  prerequisites: [helly-theorem, euclidean-distance]
+  mathlib: none
+
+- id: kirchberger-theorem
+  term:
+    en: Kirchberger's theorem
+    vi: định lý Kirchberger
+  forms:
+    en: [theorem of Kirchberger]
+    vi: []
+  home: G26/01-helly/05-cvxh-uses
+  prerequisites: [helly-theorem, hyperplane]
+  mathlib: none
+
+- id: minkowski-extreme-point-theorem
+  term:
+    en: Minkowski's theorem on extreme points
+    vi: định lý Minkowski về điểm cực biên
+  forms:
+    en: []
+    vi: []
+  home: G26/01-helly/07-cvxh-extreme
+  prerequisites: [convex-set, compact-set, hyperplane]
+  mathlib: closure_convexHull_extremePoints
+
+- id: colourful-caratheodory-theorem
+  term:
+    en: colourful Carathéodory theorem
+    vi: định lý Carathéodory tô màu
+  forms:
+    en: [colourful theorem of Carathéodory]
+    vi: []
+  home: G26/01-helly/08-cvxh-tverberg
+  prerequisites: [convex-hull, euclidean-distance]
+  mathlib: none
+
+- id: tverberg-theorem
+  term:
+    en: Tverberg's theorem
+    vi: định lý Tverberg
+  forms:
+    en: [theorem of Tverberg]
+    vi: []
+  home: G26/01-helly/08-cvxh-tverberg
+  prerequisites: [radon-theorem, colourful-caratheodory-theorem]
+  mathlib: none
