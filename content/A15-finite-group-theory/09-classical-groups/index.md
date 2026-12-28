@@ -10,7 +10,7 @@ The 15 nonzero vectors of $\mathbb{F}_2^4$ as points, and the 15 planes on which
 
 The matrices behind the picture keep a form. An alternating form gives the symplectic groups, a Hermitian form the unitary groups, and a quadratic form the orthogonal groups. Together with $\mathrm{PSL}_n(q)$ these are the classical groups. One method handles them all: count the vectors on which the form is 0, move them around, and generate the group by simple elements.
 
-Section 9.2 finds all nondegenerate forms over finite fields. Section 9.3 proves the extension theorem of Witt, and in Section 9.4 the orders of the groups follow. Sections 9.5 and 9.6 prove that the symplectic and the unitary groups give simple groups, with a few exceptions. Section 9.7 treats the orthogonal groups and explains the number $6!$. Section 9.8 lists all simple groups of Lie type, and in Section 9.9 a computer chooses random elements.
+Sections 9.2 to 9.4 find all nondegenerate forms over finite fields, prove the extension theorem of Witt and count the groups. Sections 9.5 to 9.7 treat the symplectic, the unitary and the orthogonal groups, and explain the number $6!$. Section 9.8 lists all simple groups of Lie type, and in Section 9.9 a computer chooses random elements.
 
 ## Goals
 
