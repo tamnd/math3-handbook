@@ -106,7 +106,7 @@ $$
 :::
 
 ::: solution exr:liet-rank-three
-Let $x$ be a point. All points are isotropic. By @thm:liet-witt the group is transitive on the pairs $(x, y)$ of different orthogonal points, and on the pairs $(x, y)$ of points that are not orthogonal, see the proof of @thm:liet-sp-simple. So the stabilizer of $x$ has three orbits: $\{x\}$, the other points of $x^\perp$, and the points outside $x^\perp$. For $m \ge 2$ none of them is empty. The space $x^\perp$ has dimension $2m - 1$. So the lengths are
+Let $x$ be a point. All points are isotropic. By @thm:liet-witt the group is transitive on the pairs $(x, y)$ of different orthogonal points, and on the pairs $(x, y)$ of points that are not orthogonal. This is in the proof of @thm:liet-sp-simple. So the stabilizer of $x$ has three orbits: $\{x\}$, the other points of $x^\perp$, and the points outside $x^\perp$. For $m \ge 2$ none of them is empty. The space $x^\perp$ has dimension $2m - 1$. So the lengths are
 $$
 1, \qquad \frac{q^{2m-1} - 1}{q - 1} - 1 = \frac{q(q^{2m-2} - 1)}{q - 1}, \qquad \frac{q^{2m} - q^{2m-1}}{q - 1} = q^{2m-1} .
 $$
@@ -180,7 +180,7 @@ Our program takes six random isometries, lets them act on the isotropic points, 
 | $\mathrm{GU}_4(2)$ | $1, 12, 32$ | $\mathrm{O}_6^-(3)$ | $1, 30, 81$ |
 | $\mathrm{GU}_5(2)$ | $1, 36, 128$ | $\mathrm{O}_4^-(3)$ | $1, 9$ |
 
-*Formulas.* Let $x$ be an isotropic point, let $\ell$ be the number of elements of the field, and let $P$ be the number of isotropic points of the space $x^\perp/x$ of dimension $n - 2$. Then there are $\ell P$ points that are collinear with $x$ and different from it. In fact each totally isotropic plane through $x$ gives an isotropic point of $x^\perp/x$ and contains $\ell$ points other than $x$. Each point $y$ that is not collinear with $x = \langle e \rangle$ contains exactly one $f$ such that $(e, f)$ is a hyperbolic pair. So the number of these points is $J$ from @lem:liet-isotropic-count, that is $q^{2m-1}$ for $\mathrm{Sp}_{2m}(q)$, $q^{2n-3}$ for $\mathrm{GU}_n(q)$ and $q^{n-2}$ for the orthogonal groups. For example $\mathrm{GU}_5(2)$ gives $4 \cdot 9 = 36$ and $2^7 = 128$.
+*Formulas.* Let $x$ be an isotropic point, and let $\ell$ be the number of elements of the field. Let $P$ be the number of isotropic points of the space $x^\perp/x$ of dimension $n - 2$. Then there are $\ell P$ points that are collinear with $x$ and different from it. In fact each totally isotropic plane through $x$ gives an isotropic point of $x^\perp/x$ and contains $\ell$ points other than $x$. Each point $y$ that is not collinear with $x = \langle e \rangle$ contains exactly one $f$ such that $(e, f)$ is a hyperbolic pair. So the number of these points is $J$ from @lem:liet-isotropic-count, that is $q^{2m-1}$ for $\mathrm{Sp}_{2m}(q)$, $q^{2n-3}$ for $\mathrm{GU}_n(q)$ and $q^{n-2}$ for the orthogonal groups. For example $\mathrm{GU}_5(2)$ gives $4 \cdot 9 = 36$ and $2^7 = 128$.
 
 *Orbits.* By @thm:liet-witt the group is transitive on the pairs of each of the two kinds. The additional condition of the theorem holds, because a hyperbolic pair spans a plane on which $B$ has radical 0, and a totally isotropic plane meets $V^\perp$ only in 0.
 

@@ -296,8 +296,9 @@ func suborbits(f *Form, gens []linear.Mat) (lengths []int) {
 // are collinear with x, and the others, with the lengths of exr:liet-ranks.
 func TestSuborbits(t *testing.T) {
 	r := rand.New(rand.NewPCG(9, 15))
-	for _, f := range standard(729) {
-		if f.N < 2 || f.Zeros(f.sign) == 0 {
+	for _, f := range standard(1024) {
+		large := power(f.Field.Q, f.N) > 729 && f.Kind != Hermitian // only to save time
+		if f.N < 2 || f.Zeros(f.sign) == 0 || large {
 			continue
 		}
 		var gens []linear.Mat

@@ -45,7 +45,7 @@ For 4, the space $T \cap V^\perp$ is 0, since the form is nondegenerate. So the 
 
 The largest dimension of a totally isotropic subspace is called the *Witt index* of the space. By part 4 it is at most $n/2$.
 
-For alternating forms the classification is @thm:form-symplectic-basis: a nondegenerate alternating form lives on a space of even dimension $n = 2m$, and there is a basis of $m$ pairwise orthogonal hyperbolic pairs. So for each $m$ there is one form up to isometry, and its Witt index is $m$. The basis is a [[symplectic-basis]].
+For alternating forms we have @thm:form-symplectic-basis. A nondegenerate alternating form lives on a space of even dimension $n = 2m$, and there is a basis of $m$ pairwise orthogonal hyperbolic pairs. So for each $m$ there is one form up to isometry, and its Witt index is $m$. The basis is a [[symplectic-basis]].
 
 ## Quadratic forms
 
@@ -73,7 +73,7 @@ Let $V$ be a space of dimension $n$ over $\mathbb{F}_q$ with a nondegenerate qua
 
 *Step 1: a space of dimension $n \ge 3$ has an isotropic vector.* Let $q$ be odd. By @thm:form-orthogonal-basis there is an orthogonal basis, and for three of its vectors we get $Q(xv_1 + yv_2 + zv_3) = ax^2 + by^2 + cz^2$ with $a, b, c \ne 0$. There are $(q + 1)/2$ squares in $\mathbb{F}_q$, with 0. So the sets $\{ax^2\}$ and $\{-c - by^2\}$ have $(q + 1)/2$ elements each, and they have a common element. This gives a zero $(x, y, 1)$. Let $q$ be even and $u \ne 0$. The space $\{u\}^\perp$ contains $u$ and has dimension at least $n - 1 \ge 2$. Take $w \in \{u\}^\perp$ outside $\langle u \rangle$. If $Q(u) \ne 0$, choose $a$ with $a^2 = Q(w)/Q(u)$. Then $Q(au + w) = a^2Q(u) + Q(w) = 0$ and $au + w \ne 0$.
 
-*Step 2: splitting.* By Step 1 and @lem:liet-hyperbolic we can write $V$ as an orthogonal sum of planes $\langle e_i, f_i \rangle$ with hyperbolic pairs and an anisotropic space $V_0$ of dimension 0, 1 or 2. The form on the plane is $Q(xe_i + yf_i) = xy$.
+*Step 2: splitting.* By Step 1 and @lem:liet-hyperbolic $V$ is an orthogonal sum of planes $\langle e_i, f_i \rangle$ with hyperbolic pairs and an anisotropic space $V_0$. The dimension of $V_0$ is 0, 1 or 2. The form on the plane is $Q(xe_i + yf_i) = xy$.
 
 *Step 3: an anisotropic plane is isometric to $\mathbb{F}_{q^2}$ with $N$.* First we find $u$ with $Q(u) = 1$. For even $q$ we multiply any $u \ne 0$ by a scalar. For odd $q$ the sets $\{ax^2\}$ and $\{1 - by^2\}$ meet as in Step 1. Let $w$ be a vector outside $\langle u \rangle$. Then $Q(xu + yw) = x^2 + sxy + ty^2$ for some $s, t \in \mathbb{F}_q$. As the plane is anisotropic, the polynomial $X^2 + sX + t$ has no root in $\mathbb{F}_q$. So it is irreducible, and it has a root $-\omega$ in the field $\mathbb{F}_{q^2}$. The other root is $-\bar\omega$. Hence $x^2 + sxy + ty^2 = (x + \omega y)(x + \bar\omega y) = N(x + \omega y)$. The map $xu + yw \mapsto x + \omega y$ is linear and injective, because $\omega \notin \mathbb{F}_q$. So it is an isometry.
 

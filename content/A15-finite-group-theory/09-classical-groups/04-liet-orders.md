@@ -53,7 +53,7 @@ Moreover $|\mathrm{PSp}_{2m}(q)| = |\mathrm{Sp}_{2m}(q)|/\gcd(2, q - 1)$ and $|\
 :::
 
 ::: proof
-Let $G$ be the isometry group of $V$, and suppose that there is a hyperbolic pair. By @cor:liet-witt $G$ is transitive on the $IJ$ hyperbolic pairs. The stabilizer of $(e, f)$ keeps the space $V' = \{e, f\}^\perp$. The restriction to $V'$ is an isomorphism of this stabilizer onto the isometry group of $V'$, because $V = \langle e, f \rangle \oplus V'$, and each isometry of $V'$ extends by the identity on $e$ and $f$. By @lem:liet-hyperbolic and @thm:liet-forms the form on $V'$ is nondegenerate of the same kind and type, in dimension $n - 2$. So $|G| = I \cdot J \cdot |G'|$, where $G'$ is the isometry group of $V'$. If $V' = 0$, then $|G'| = 1$. We multiply the factors of @lem:liet-isotropic-count, as in @fig:liet-orders.
+Let $G$ be the isometry group of $V$, and suppose that there is a hyperbolic pair. By @cor:liet-witt $G$ is transitive on the $IJ$ hyperbolic pairs. The stabilizer of $(e, f)$ keeps the space $V' = \{e, f\}^\perp$. The restriction to $V'$ is an isomorphism of this stabilizer onto the isometry group of $V'$. In fact $V = \langle e, f \rangle \oplus V'$, and each isometry of $V'$ extends by the identity on $e$ and $f$. By @lem:liet-hyperbolic and @thm:liet-forms the form on $V'$ is nondegenerate of the same kind and type, in dimension $n - 2$. So $|G| = I \cdot J \cdot |G'|$, where $G'$ is the isometry group of $V'$. If $V' = 0$, then $|G'| = 1$. We multiply the factors of @lem:liet-isotropic-count, as in @fig:liet-orders.
 
 *Symplectic groups.* The factor for the dimension $2i$ is $(q^{2i} - 1)q^{2i-1}$, and $1 + 3 + \cdots + (2m - 1) = m^2$.
 

@@ -19,7 +19,7 @@ Let $G = \mathrm{Sp}_{2m}(q)$, where $q$ is a power of the prime $p$.
 :::
 
 ::: proof
-For 1, @cor:liet-witt moves $T_m$ to each other subspace of dimension $m$ that is totally isotropic, and its stabilizer induces $\mathrm{GL}(T_m)$, which is transitive on the complete flags of $T_m$. For the number, there are $(q^{2m} - 1)/(q - 1)$ points $T_1$. The other $T_i$ satisfy $T_1 \subset T_i \subset T_1^\perp$. They give a complete isotropic flag of $T_1^\perp/T_1$, a space of dimension $2m - 2$ with a nondegenerate alternating form. We use induction.
+For 1, @cor:liet-witt moves $T_m$ to each other subspace of dimension $m$ that is totally isotropic. Its stabilizer induces $\mathrm{GL}(T_m)$, which is transitive on the complete flags of $T_m$. For the number, there are $(q^{2m} - 1)/(q - 1)$ points $T_1$. The other $T_i$ satisfy $T_1 \subset T_i \subset T_1^\perp$. They give a complete isotropic flag of $T_1^\perp/T_1$, a space of dimension $2m - 2$ with a nondegenerate alternating form. We use induction.
 
 For 2, we divide $|G|$ from @thm:liet-orders by the number of flags. An element of the stabilizer acts on each $T_i/T_{i-1}$ as a scalar. This gives a homomorphism to $(\mathbb{F}_q^\times)^m$. It is onto, because of the maps $e_i \mapsto a_ie_i$, $f_i \mapsto a_i^{-1}f_i$ and the flag with $T_i = \langle e_1, \dots, e_i \rangle$. So the kernel has order $q^{m^2}$, the full power of $p$ in $|G|$. Each $p$-subgroup lies in a conjugate of the kernel by @thm:syl-second.
 
