@@ -18,7 +18,7 @@ The index $i_p$ occurs in both factors. The definition makes sense since
 $$ d(c \cup c') = dc \cup c' + (-1)^p \, c \cup dc' . $$ {#eq:cech-leibniz}
 In fact the terms of $dc \cup c'$ and of $(-1)^p c \cup dc'$ are the terms of $d(c \cup c')$ and two more: the last term of the first product, $(-1)^{p+1}c_{i_0 \dots i_p} \otimes c'_{i_{p+1} \dots i_{p+q+1}}$, and the first term of the second product, which is its negative. So the product of cocycles is a cocycle, and it is a coboundary if one factor is a coboundary.
 
-The parts of an increasing sequence are increasing. So @eq:cech-cup is also a formula for ordered cochains, and the restriction from the full complex to the ordered one keeps products. For the cover by $U_0$ and $U_1$ of $\mathbb{P}^1$ a section $s = (s_0, s_1)$ and a cochain $c_{01}$ have the products $(s \cup c)_{01} = s_0 \otimes c_{01}$ and $(c \cup s)_{01} = c_{01} \otimes s_1$. These are products of functions, as we expect.
+The parts of an increasing sequence are increasing. So @eq:cech-cup is also a formula for ordered cochains, and the restriction from the full complex to the ordered one keeps products. For the cover by $U_0$ and $U_1$ of $\mathbb{P}^1$ a section $s = (s_0, s_1)$ and a cochain $c_{01}$ have the products $(s \cup c)_{01} = s_0 \otimes c_{01}$ and $(c \cup s)_{01} = c_{01} \otimes s_1$.
 
 ::: proposition prop:cech-cup (Rules for the cup product) {lean="none: the statement uses the cup product of sheaf cohomology, which Mathlib does not have"}
 Let $X$ be a separated scheme, let $\mathcal{F}, \mathcal{G}, \mathcal{H}$ be quasi-coherent sheaves on $X$, $\alpha \in H^p(X, \mathcal{F})$ and $\beta \in H^q(X, \mathcal{G})$.
@@ -72,9 +72,7 @@ The calculation for @eq:cech-leibniz shows $d\Phi(l) = \Phi(d_Il) + (-1)^a\Phi(d
 :::
 
 ::: example ex:cech-quadric (The quadric $\mathbb{P}^1 \times \mathbb{P}^1$)
-Let $\mathcal{O}(a, b) = \mathcal{O}(a) \boxtimes \mathcal{O}(b)$ on $\mathbb{P}^1_k \times \mathbb{P}^1_k$. The numbers of @ex:cech-line give the table in @fig:cech-kunneth. For each $(a, b)$ at most one of the numbers $h^0, h^1, h^2$ is not $0$, and all three are $0$ if $a = -1$ or $b = -1$. For example
-$$ h^1(\mathcal{O}(-2, 3)) = h^1(\mathcal{O}(-2)) \cdot h^0(\mathcal{O}(3)) = 1 \cdot 4 = 4 . $$ {#eq:cech-quadric}
-In all cases $h^0 - h^1 + h^2 = (a + 1)(b + 1)$.
+Let $\mathcal{O}(a, b) = \mathcal{O}(a) \boxtimes \mathcal{O}(b)$ on $\mathbb{P}^1_k \times \mathbb{P}^1_k$. The numbers of @ex:cech-line give the table in @fig:cech-kunneth. For each $(a, b)$ at most one of the numbers $h^0, h^1, h^2$ is not $0$, and all three are $0$ if $a = -1$ or $b = -1$. For example $h^1(\mathcal{O}(-2, 3)) = h^1(\mathcal{O}(-2)) \cdot h^0(\mathcal{O}(3)) = 1 \cdot 4 = 4$. In all cases $h^0 - h^1 + h^2 = (a + 1)(b + 1)$.
 :::
 
 ::: figure fig:cech-kunneth {fig=g14-cech-kunneth width=0.95}

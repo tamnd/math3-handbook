@@ -40,9 +40,7 @@ Now assume $P(U)$, $P(V)$ and $P(U \cap V)$. The Mayer-Vietoris sequence of $U$ 
 The localization $A \to A_a$ is flat, and this case is @prop:cech-localize for a function from the base. The other case of daily use is a field extension $k \subseteq K$. Then $H^i(X_K, \mathcal{F}_K) = K \otimes_k H^i(X, \mathcal{F})$, so the dimensions $h^i$ do not change.
 
 ::: example ex:cech-conic (A conic without real points)
-Let $C \subseteq \mathbb{P}^2_{\mathbb{R}}$ be given by $x^2 + y^2 + z^2 = 0$, and let $\mathcal{O}_C(n)$ be the restriction of $\mathcal{O}(n)$. It has no point with real coordinates, so it is not isomorphic to $\mathbb{P}^1_{\mathbb{R}}$. Over $\mathbb{C}$ the equation is $(x + iy)(x - iy) = (iz)^2$. So $C_{\mathbb{C}} \cong \mathbb{P}^1_{\mathbb{C}}$ by $x + iy = u^2$, $x - iy = v^2$, $iz = uv$, and $\mathcal{O}_C(n)$ becomes $\mathcal{O}(2n)$. By flat base change
-$$ h^0(C, \mathcal{O}_C(n)) = 2n + 1 \ \text{ for } n \geq 0 , \qquad h^1(C, \mathcal{O}_C(n)) = -2n - 1 \ \text{ for } n \leq -1 . $$ {#eq:cech-conic}
-For $n = 0$ this gives $h^1(C, \mathcal{O}_C) = 0$, as in @ex:cech-plane-curve with $d = 2$. All line bundles $\mathcal{O}_C(n)$ get even degrees over $\mathbb{C}$. So we do not get $\mathcal{O}(1)$ on $\mathbb{P}^1_{\mathbb{C}}$ in this way.
+Let $C \subseteq \mathbb{P}^2_{\mathbb{R}}$ be given by $x^2 + y^2 + z^2 = 0$, and let $\mathcal{O}_C(n)$ be the restriction of $\mathcal{O}(n)$. It has no point with real coordinates, so it is not isomorphic to $\mathbb{P}^1_{\mathbb{R}}$. Over $\mathbb{C}$ the equation is $(x + iy)(x - iy) = (iz)^2$. So $C_{\mathbb{C}} \cong \mathbb{P}^1_{\mathbb{C}}$ by $x + iy = u^2$, $x - iy = v^2$, $iz = uv$, and $\mathcal{O}_C(n)$ becomes $\mathcal{O}(2n)$. By flat base change $h^0(C, \mathcal{O}_C(n)) = 2n + 1$ for $n \geq 0$ and $h^1(C, \mathcal{O}_C(n)) = -2n - 1$ for $n \leq -1$. For $n = 0$ this gives $h^1(C, \mathcal{O}_C) = 0$, as in @ex:cech-plane-curve with $d = 2$.
 :::
 
 ## Descent of affineness
@@ -62,14 +60,12 @@ Now let $\mathcal{I}$ be a quasi-coherent sheaf of ideals on $X$. By @thm:cech-f
 ## A base change that is not flat
 
 ::: example ex:cech-not-flat (The fibre of the punctured plane)
-Let $X = \mathbb{A}^2_k \setminus \{0\}$ with the coordinates $x, y$, let $A = k[x]$, and let $B = k = k[x]/(x)$, which is not flat over $A$. The fibre is $X_0 = \{x = 0\} = \operatorname{Spec} k[y, y^{-1}]$. In degree $0$ the map @eq:cech-flat-affine is
-$$ k \otimes_{k[x]} k[x, y] = k[y] \to k[y, y^{-1}] , $$ {#eq:cech-not-flat}
-which is not onto. Multiplication by $x$ gives the exact sequence $0 \to \mathcal{O}_X \to \mathcal{O}_X \to \mathcal{O}_{X_0} \to 0$. Its long exact sequence shows where the missing functions go:
+Let $X = \mathbb{A}^2_k \setminus \{0\}$ with the coordinates $x, y$, let $A = k[x]$, and let $B = k = k[x]/(x)$, which is not flat over $A$. The fibre is $X_0 = \{x = 0\} = \operatorname{Spec} k[y, y^{-1}]$. In degree $0$ the map @eq:cech-flat-affine is $k \otimes_{k[x]} k[x, y] = k[y] \to k[y, y^{-1}]$, which is not onto. Multiplication by $x$ gives the exact sequence $0 \to \mathcal{O}_X \to \mathcal{O}_X \to \mathcal{O}_{X_0} \to 0$. Its long exact sequence shows where the missing functions go:
 $$ 0 \to H^0(X, \mathcal{O}_X)/x \to H^0(X_0, \mathcal{O}_{X_0}) \xrightarrow{\ \delta\ } \{\alpha \in H^1(X, \mathcal{O}_X) : x\alpha = 0\} \to 0 . $$ {#eq:cech-not-flat-delta}
 The function $y^{-b}$ on the fibre goes to the class of $x^{-1}y^{-b}$, up to sign. It is not the restriction of a function on $X$.
 :::
 
-So a base change to a fibre can produce new sections, and the classes that are killed by a function of the base measure them. Later in this volume we study the case of projective morphisms.
+So a base change to a fibre can produce new sections, and the classes that are killed by a function of the base measure them.
 
 ::: check chk:cech-flat-base-change
 

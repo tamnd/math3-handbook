@@ -32,7 +32,7 @@ The standard complex for $f_1, f_2, f_3$ after $f_1$ is inverted. The terms spli
 Let $X = \operatorname{Spec} A$ be an affine scheme and $\mathcal{F}$ a quasi-coherent sheaf on $X$. Then $H^i(X, \mathcal{F}) = 0$ for all $i > 0$.
 :::
 
-The ring $A$ is any commutative ring. For a Noetherian ring there is a second proof: then $\widetilde{I}$ is flasque for each injective $A$-module $I$. The proof here does not need this.
+The ring $A$ is any commutative ring, and it need not be Noetherian.
 
 ::: proof
 The plan has four steps, and we use induction on $i$ for all $A$ and $\mathcal{F}$ at once.

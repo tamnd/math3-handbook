@@ -6,9 +6,7 @@ title: Serre's criterion
 
 By @thm:cech-affine an affine scheme has no higher cohomology with values in quasi-coherent sheaves. We now prove the converse. The vanishing of $H^1$ gives functions with prescribed values, and enough functions make a scheme affine.
 
-We first see on $X = \operatorname{Spec} \mathbb{Z}$ how an ideal sheaf gives a function. Take the open set $U = D(6)$ and the closed point $P = (5) \in U$. We want a function that is $0$ outside $U$ and $1$ at $P$. The ideal of $X \setminus U = \{(2), (3)\}$ is $6\mathbb{Z}$, and the ideal of $\{(2), (3), (5)\}$ is $30\mathbb{Z}$. The sequence
-$$ 0 \to 30\mathbb{Z} \to 6\mathbb{Z} \to \mathbb{F}_5 \to 0 $$ {#eq:cech-thirty}
-is exact. So some element of $6\mathbb{Z}$ goes to $1 \in \mathbb{F}_5$, for example $f = 6$. On a general scheme the map to the value at $P$ is onto on global sections if $H^1$ of the first sheaf is $0$. The set $X_f$ where $f$ is invertible then lies in $U$ and contains $P$ (@fig:cech-criterion).
+We first see on $X = \operatorname{Spec} \mathbb{Z}$ how an ideal sheaf gives a function. Take the open set $U = D(6)$ and the closed point $P = (5) \in U$. We want a function that is $0$ outside $U$ and $1$ at $P$. The ideal of $X \setminus U = \{(2), (3)\}$ is $6\mathbb{Z}$, and the ideal of $\{(2), (3), (5)\}$ is $30\mathbb{Z}$. The sequence $0 \to 30\mathbb{Z} \to 6\mathbb{Z} \to \mathbb{F}_5 \to 0$ is exact. So some element of $6\mathbb{Z}$ goes to $1 \in \mathbb{F}_5$, for example $f = 6$. On a general scheme the map to the value at $P$ is onto on global sections if $H^1$ of the first sheaf is $0$. The set $X_f$ where $f$ is invertible then lies in $U$ and contains $P$ (@fig:cech-criterion).
 
 ::: figure fig:cech-criterion {fig=g14-cech-criterion width=0.95}
 The closed point $P$ in the affine open set $U$. The function $f$ is $0$ at all points of $Y = X \setminus U$ and has the value $1$ at $P$. So $P \in X_f \subseteq U$, and $X_f$ is a basic open set of $U$.
@@ -59,8 +57,6 @@ Let $X$ be a scheme, $\mathcal{J}$ a quasi-coherent sheaf of ideals with $\mathc
 ::: proof
 A closed subscheme of an affine scheme is affine. Conversely let $X_0$ be affine. The schemes $X$ and $X_0$ have the same topological space, so $X$ is quasi-compact. By @thm:cech-affine $H^1(X_0, \mathcal{G}) = 0$ for all quasi-coherent $\mathcal{G}$ on $X_0$. By @prop:shfc-thickening with $i = 1$ we get $H^1(X, \mathcal{F}) = 0$ for all quasi-coherent $\mathcal{F}$ on $X$. So $X$ is affine by @thm:cech-serre-criterion. The nilradical of a Noetherian ring is nilpotent, and a Noetherian scheme is a finite union of spectra of such rings. So $\mathcal{J}^r = 0$ for its sheaf of nilpotent functions $\mathcal{J}$ and some $r$.
 :::
-
-Without cohomology this is not easy to see. The functions on $X_0$ must lift to $X$, and the obstruction to this is a class in $H^1(X, \mathcal{J})$.
 
 ::: check chk:cech-criterion
 

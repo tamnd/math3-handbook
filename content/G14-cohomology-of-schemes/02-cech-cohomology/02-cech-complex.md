@@ -47,7 +47,7 @@ The alternating cochains of degree $p$ form the group $\check{C}_{\mathrm{alt}}^
 
 If $2$ is invertible, condition 2 implies condition 1. In characteristic $2$ it does not, so we need both.
 
-The three complexes have different sizes. For three sets and $\mathcal{G}$ with the value $k$ everywhere, the full complex has the dimensions $3, 9, 27, \dots$ and never ends. We compare them with one lemma on sequences, and we use this lemma again for refinements and for products.
+One lemma on sequences compares the three complexes. We use it again for refinements and for products.
 
 Let $L_p(I)$ be the free abelian group on $I^{p+1}$. Let $\partial(i_0, \dots, i_p) = \sum_k (-1)^k (i_0, \dots, \widehat{i_k}, \dots, i_p)$ for $p \geq 1$, and let $\varepsilon : L_0(I) \to \mathbb{Z}$ be the sum of the coefficients. Then $\partial\partial = 0$ and $\varepsilon\partial = 0$. Let $\mathfrak{V} = (V_j)_{j \in J}$ be a second open cover of $X$, and suppose that for each $j \in J$ we have a nonempty set $S(j) \subseteq I$ with $V_j \subseteq U_i$ for all $i \in S(j)$. A homomorphism $\varphi : L_p(J) \to L_q(I)$ is *carried by $S$* if $\varphi(j_0, \dots, j_p)$ contains only sequences with entries in $S(j_0) \cup \dots \cup S(j_p)$. Then we define $\varphi^\ast : \check{C}_{\mathrm{full}}^q(\mathfrak{U}, \mathcal{G}) \to \check{C}_{\mathrm{full}}^p(\mathfrak{V}, \mathcal{G})$ by
 $$ (\varphi^\ast c)_{j_0 \dots j_p} = \sum_s n_s \, c_s |_{V_{j_0 \dots j_p}} \qquad \text{for } \varphi(j_0, \dots, j_p) = \sum_s n_s \, s . $$ {#eq:cech-carried}
