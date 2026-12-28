@@ -1,0 +1,12 @@
+key: alpert1999
+type: article
+authors: [Bradley K. Alpert]
+title: "Hybrid Gauss-trapezoidal quadrature rules"
+journal: SIAM Journal on Scientific Computing
+volume: 20
+number: 5
+year: 1999
+pages: 1551-1584
+doi: 10.1137/S1064827597325141
+open: false
+note: Rules with equal steps in the middle and special nodes near the ends, for smooth functions and for functions with a singular end.
