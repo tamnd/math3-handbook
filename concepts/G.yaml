@@ -14234,3 +14234,39 @@
     vi: [các phép kéo lùi phẳng của chu trình]
   home: G14/12-chow-groups/03-chgr-functoriality
   prerequisites: [chow-group, flat-morphism]
+
+# G14 Cohomology of Schemes, Chapter 11: characteristic p and the degeneration of the spectral sequence
+- id: relative-frobenius
+  term:
+    en: relative Frobenius morphism
+    vi: cấu xạ Frobenius tương đối
+  home: G14/11-characteristic-p/02-dgen-cartier
+  prerequisites: [scheme]
+
+- id: cartier-isomorphism
+  term:
+    en: Cartier isomorphism
+    vi: đẳng cấu Cartier
+  home: G14/11-characteristic-p/02-dgen-cartier
+  prerequisites: [relative-frobenius, algebraic-de-rham-cohomology]
+
+- id: witt-vectors-length-two
+  term:
+    en: Witt vectors of length two
+    vi: vectơ Witt cắt cụt độ dài hai
+  home: G14/11-characteristic-p/03-dgen-deligne-illusie
+  prerequisites: [perfect-field]
+
+- id: liftable-scheme
+  term:
+    en: scheme liftable to $W_2$
+    vi: lược đồ nâng được lên $W_2$
+  home: G14/11-characteristic-p/03-dgen-deligne-illusie
+  prerequisites: [witt-vectors-length-two, smooth-morphism-schemes]
+
+- id: kodaira-akizuki-nakano-vanishing
+  term:
+    en: Kodaira-Akizuki-Nakano vanishing theorem
+    vi: định lý triệt tiêu Kodaira-Akizuki-Nakano
+  home: G14/11-characteristic-p/04-dgen-degeneration
+  prerequisites: [ample-sheaf, hodge-cohomology, liftable-scheme]
