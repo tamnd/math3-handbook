@@ -1,0 +1,8 @@
+# The labels of figs/A15/a15-onan-degrees.py in Vietnamese.
+'affine': 'afin'
+'almost simple': 'hầu đơn'
+'diagonal': 'đường chéo'
+'product': 'tích'
+'twisted wreath': 'tích vòng hoa xoắn'
+alt:
+  a15-onan-degrees: 'Năm đường ngang phía trên một trục từ 0 đến 1000. Các vạch của kiểu afin dày đặc ở đầu bên trái và vẫn xuất hiện thường xuyên cho đến 1000. Đường của kiểu hầu đơn là một thanh đặc từ 5 đến 1000. Kiểu đường chéo có năm vạch, tại 60, 168, 360, 504 và 660. Kiểu tích có 32 vạch: chúng nằm sát nhau ở đầu bên trái và thưa dần. Đường của kiểu tích vòng hoa xoắn không có vạch nào.'
