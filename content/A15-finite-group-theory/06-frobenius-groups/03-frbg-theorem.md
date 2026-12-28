@@ -2,7 +2,7 @@
 title: The theorem of Frobenius and Wielandt
 ---
 
-In $S_4$ let $H$ be a dihedral group of order 8. It is a Sylow 2-subgroup, and it has three conjugates. Any two of them meet in the group $V_4$ of the products of two transpositions. So $S_4$ is not a Frobenius group with the complement $H$. But the intersections are not arbitrary. They all lie in $V_4$, a normal subgroup of $H$. Is there still something like a kernel?
+In $S_4$ let $H$ be a dihedral group of order 8. It is a Sylow 2-subgroup, and it has three conjugates. Two different conjugates meet in the group $V_4$ of the products of two transpositions. So $S_4$ is not a Frobenius group with the complement $H$. But the intersections are not arbitrary. They all lie in $V_4$, a normal subgroup of $H$. Is there still something like a kernel?
 
 ## The theorem
 
@@ -39,7 +39,7 @@ Use the formula of @def:indr-induced-character. The value at $g$ is the sum of a
 
 Now put $\theta = \operatorname{Ind}_H^G\beta + \psi(1)1_G$. By @thm:indr-induced-character it is a difference of two characters of $G$. It takes the value $\psi(1)$ on $S$, and it is equal to $\psi$ on $D$.
 
-*Step 4: $\theta$ is an irreducible character.* On $M$ the character $\psi$ is constant with the value $\psi(1)$. By the orthogonality relations in $H$, the sum of $|\psi|^2$ over $D$ is $|H| - |M|\psi(1)^2$. The sum of $|\theta|^2$ over each conjugate of $D$ is the same number. By @eq:frbg-wielandt-size
+*Step 4: $\theta$ is an irreducible character.* On $M$ the character $\psi$ is constant with the value $\psi(1)$. By the orthogonality relations in $H$ (@thm:chor-orthogonality), the sum of $|\psi|^2$ over $D$ is $|H| - |M|\psi(1)^2$. The sum of $|\theta|^2$ over each conjugate of $D$ is the same number. By @eq:frbg-wielandt-size
 $$
 \sum_{g \in G} |\theta(g)|^2 = n|M|\psi(1)^2 + n(|H| - |M|\psi(1)^2) = n|H| = |G| .
 $$
@@ -76,7 +76,7 @@ of the projective line $\mathbb{F}_8 \cup \{\infty\}$. The automorphism $\sigma$
 
 The set $N$ in the theorem is defined without characters. Still, the proof does not show directly that a product of two elements of $N$ lies in $N$. A8 says that for $M = 1$ no proof without characters is known. We found no accepted one up to December 2026 either. The notes at the end of the chapter name two texts that claim one.
 
-There are elementary proofs for special cases. If $|H|$ is even, a short argument of Burnside is enough. We give the main step in Section 6.4, in the proof of @prop:frbg-even.
+There are elementary proofs for special cases. If $|H|$ is even, a short argument of Burnside is enough [@burnside1897, Section 105]. For each point $x$ choose an element $t_x$ of order 2 that fixes $x$. Let $y \ne x$. If $t_xt_y$ fixes $z$, then it also fixes $t_y(z)$. The points $z$ and $t_y(z)$ are different, because no point is fixed by both $t_x$ and $t_y$. So $t_xt_y = 1$, but $t_x \ne t_y$. Hence $t_xt_y$ has no fixed point. For a fixed $x$ the products $t_xt_y$ are therefore all $|N|$ elements of $N$. Since $(t_xt_y)^{-1}(t_xt_z) = t_yt_z$, the set $N$ is a subgroup.
 
 ::: check chk:frbg-theorem
 1. In $S_4$ let $H$ be a dihedral group of order 8. For which normal subgroups $M$ of $H$ is the condition @eq:frbg-wielandt-condition satisfied?

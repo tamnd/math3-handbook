@@ -2,6 +2,8 @@ package frobenius
 
 import (
 	"errors"
+	"sort"
+	"strings"
 	"testing"
 
 	"github.com/tamnd/math3-handbook/examples/A15/permgroup"
@@ -417,5 +419,154 @@ func TestOrder192(t *testing.T) {
 	split(t, "192", gens)
 	if order(64, gens) != 192 || perm.Equal(perm.Mul(gens[0], gens[1]), perm.Mul(gens[1], gens[0])) {
 		t.Error("the group is wrong")
+	}
+}
+
+// The group of order 1512 of Section 6.3 on the projective line over the
+// field with eight elements. The point 8 is infinity.
+func TestOrder1512(t *testing.T) {
+	f := Field(2, 3)
+	line := func(m func(x int) int) perm.Perm {
+		g := make(perm.Perm, 9)
+		for x := range g {
+			g[x] = m(x)
+		}
+		return g
+	}
+	a := 1
+	for f.Order(a) != 7 {
+		a++
+	}
+	shift := line(func(x int) int {
+		if x == 8 {
+			return 8
+		}
+		return f.Add[x][1]
+	})
+	scale := line(func(x int) int {
+		if x == 8 {
+			return 8
+		}
+		return f.Mul[a][x]
+	})
+	invert := line(func(x int) int {
+		for y := 1; y < 8 && x > 0 && x < 8; y++ {
+			if f.Mul[x][y] == 1 {
+				return y
+			}
+		}
+		return 8 - x
+	})
+	square := line(func(x int) int {
+		if x == 8 {
+			return 8
+		}
+		return f.Mul[x][x]
+	})
+	all := elements(9, []perm.Perm{shift, scale, invert, square}, 1<<12)
+	set := func(list []perm.Perm) map[string]bool {
+		m := map[string]bool{}
+		for _, g := range list {
+			m[g.Key()] = true
+		}
+		return m
+	}
+	linear := set(elements(9, []perm.Perm{shift, scale, invert}, 1<<12))
+	conj := func(g, x perm.Perm) perm.Perm { return perm.Mul(perm.Mul(g, x), g.Inv()) }
+	normalizer := func(list []perm.Perm) (n []perm.Perm) {
+		in := set(list)
+		for _, g := range all {
+			ok := true
+			for _, x := range list {
+				ok = ok && in[conj(g, x).Key()]
+			}
+			if ok {
+				n = append(n, g)
+			}
+		}
+		return n
+	}
+	// An element of order 9, its normalizer, and the Sylow 3-subgroup there.
+	var nine perm.Perm
+	for _, g := range all {
+		if g.Order() == 9 && linear[g.Key()] {
+			nine = g
+		}
+	}
+	var sylow []perm.Perm
+	for _, g := range normalizer(elements(9, []perm.Perm{nine}, 9)) {
+		if g.Order()%2 == 1 {
+			sylow = append(sylow, g)
+		}
+	}
+	h := normalizer(sylow)
+	if len(all) != 1512 || len(linear) != 504 || len(elements(9, sylow, 100)) != 27 || len(h) != 54 {
+		t.Fatal(len(all), len(linear), len(sylow), len(h))
+	}
+	inH, inM := set(h), 0
+	for _, x := range h {
+		if linear[x.Key()] {
+			inM++
+		}
+	}
+	// The conjugates of H, and the elements that lie in no gHg^-1 \ gMg^-1.
+	conjugates, removed := map[string]bool{}, map[string]bool{}
+	for _, g := range all {
+		meet, name := 0, make([]string, 0, 54)
+		for _, x := range h {
+			y := conj(g, x)
+			name = append(name, y.Key())
+			if inH[y.Key()] {
+				meet++
+			}
+			if !linear[x.Key()] {
+				removed[y.Key()] = true
+			}
+		}
+		sort.Strings(name)
+		conjugates[strings.Join(name, "|")] = true
+		if meet != 54 && meet != 2 {
+			t.Fatalf("an intersection of order %d", meet)
+		}
+	}
+	if inM != 18 || len(conjugates) != 28 || len(removed) != 1008 {
+		t.Error(inM, len(conjugates), len(removed))
+	}
+	for _, g := range all {
+		if removed[g.Key()] == linear[g.Key()] {
+			t.Fatal("N is not the group of the maps without a field automorphism")
+		}
+	}
+}
+
+// Example ex:frbg-sl25: the two pairs of matrices generate a group of 120
+// pairs, and each matrix occurs in one pair. So it is an isomorphism.
+func TestIsomorphismSL25(t *testing.T) {
+	type pair [2][4]int
+	mul := func(a, b pair) (c pair) {
+		for i, p := range []int{5, 11} {
+			x, y := a[i], b[i]
+			c[i] = [4]int{(x[0]*y[0] + x[1]*y[2]) % p, (x[0]*y[1] + x[1]*y[3]) % p,
+				(x[2]*y[0] + x[3]*y[2]) % p, (x[2]*y[1] + x[3]*y[3]) % p}
+		}
+		return c
+	}
+	gens := []pair{{{0, 4, 1, 0}, {0, 10, 1, 0}}, {{1, 1, 0, 1}, {3, 1, 0, 4}}}
+	one := pair{{1, 0, 0, 1}, {1, 0, 0, 1}}
+	list, seen := []pair{one}, map[pair]bool{one: true}
+	for k := 0; k < len(list) && k < 1000; k++ {
+		for _, s := range gens {
+			if x := mul(s, list[k]); !seen[x] {
+				seen[x] = true
+				list = append(list, x)
+			}
+		}
+	}
+	left, right := map[[4]int]bool{}, map[[4]int]bool{}
+	for _, x := range list {
+		left[x[0]], right[x[1]] = true, true
+	}
+	if len(list) != 120 || len(left) != 120 || len(right) != 120 {
+		t.Error(len(list), len(left), len(right))
 	}
 }

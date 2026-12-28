@@ -98,7 +98,7 @@ There are eight groups.
 :::
 
 ::: solution exr:frbg-a4
-*Subgroup.* Let $H = \langle (1\ 2\ 3) \rangle$. It has four conjugates, one for each letter that is fixed. Any two of them meet in 1.
+*Subgroup.* Let $H = \langle (1\ 2\ 3) \rangle$. It has four conjugates, one for each letter that is fixed. Two different conjugates meet in 1.
 
 *Action.* $A_4$ acts on four letters. An element other than 1 that fixes a letter is a 3-cycle, and it fixes only one letter.
 
@@ -193,7 +193,7 @@ Let $x \in Q_1$ have order 4, and put $y = txt^{-1}$. Then $tyt^{-1} = \pm xy$. 
 
 *Part 3.* We have $K \le \mathrm{SL}_2(5)$, since all three determinants are 1. The order 24 is prime to 5. By the first part of @ex:frbg-sl25 $\mathbb{F}_5^2 \rtimes K$ is a Frobenius group, of order $25 \cdot 24 = 600$. The orbits of $K$ on the 24 nonzero vectors have 24 elements, so there is one orbit. So the group is 2-transitive on the 25 vectors. Its order is $25 \cdot 24$, so it is sharply 2-transitive (@lem:prim-one-point-more).
 
-The near-field has a multiplicative group isomorphic to $K$. The near-field of @ex:frbg-dickson with $q = 5$ is another one. The squares in $\mathbb{F}_{25}$ form a cyclic group of order 12 under $\circ$, and $K$ has no element of order 12. Indeed the square of such an element would have order 6, and its fourth power would have order 3 and commute with an element of order 4. But an element of order 3 of $K$ permutes the subgroups of order 4 without fixing one.
+No. The near-field has a multiplicative group isomorphic to $K$. The near-field of @ex:frbg-dickson with $q = 5$ is another one. The squares in $\mathbb{F}_{25}$ form a cyclic group of order 12 under $\circ$, and $K$ has no element of order 12. Indeed the square of such an element would have order 6, and its fourth power would have order 3 and commute with an element of order 4. But an element of order 3 of $K$ permutes the subgroups of order 4 without fixing one.
 :::
 
 ::: solution exr:frbg-prime-near-field

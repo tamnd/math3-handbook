@@ -50,7 +50,7 @@ Let $q$ be a power of a prime, and let $A \ne 1$ be a subgroup of $\mathbb{F}_q^
 Let $V = \mathbb{F}_7^2$, and let $h$ be a diagonal matrix of order 3. The number 2 has order 3 modulo 7.
 
 1. Let $h = \operatorname{diag}(2, 4)$. The eigenvalues of $h$ and $h^2$ are different from 1. So $V \rtimes \langle h \rangle$ is a Frobenius group of order $49 \cdot 3 = 147$.
-2. Let $h = \operatorname{diag}(2, 1)$. Then $h$ fixes the seven vectors $(0, t)$. The group $V \rtimes \langle h \rangle$ has the same order 147, but it is not a Frobenius group. It is the product of a group of order 21 and a group of order 7. So it has a center of order 7, and the elements of this center commute with $h$.
+2. Let $h = \operatorname{diag}(2, 1)$. Then $h$ fixes the seven vectors $(0, t)$. The group $V \rtimes \langle h \rangle$ has the same order 147, but it is not a Frobenius group. It is the product of a group of order 21 and a group of order 7. So it has a center of order 7. By @lem:frbg-centralizers below, the center of a Frobenius group is 1.
 
 It is not enough that $H$ acts faithfully on $N$. Each single element $h \ne 1$ must act without fixed points.
 :::
@@ -99,8 +99,6 @@ Orbits with $e_O = 1$ contribute 0, and all others contribute at least $\frac12$
 
 Take a point $x$ in this orbit. Then $U_x \cap M = 1$ and $|U_x||M| = e|M| = |U|$, so $U = MU_x$. The group $U_x$ is $U \cap gHg^{-1}$, where $gHg^{-1}$ is the stabilizer of $x$. If $M = 1$, then $U = U_x$ lies in $gHg^{-1}$. If $M \ne 1$, then $M$ and $U_x$ satisfy the third description, because an element other than 1 of $gHg^{-1}$ commutes with no element other than 1 of $N$.
 :::
-
-For example, let $G$ be the group of all maps $x \mapsto ax + b$ of $\mathbb{F}_7$, of order 42. The subgroup $U$ of the maps with $a = \pm 1$ is a Frobenius group of order 14, isomorphic to $D_7$. A subgroup without translations other than 1 has a common fixed point.
 
 ::: check chk:frbg-descriptions
 1. Which of these groups are Frobenius groups: $D_6$, the group of all maps $x \mapsto ax + b$ of $\mathbb{F}_7$, the product of $\mathbb{Z}/3$ and a Frobenius group of order 20?

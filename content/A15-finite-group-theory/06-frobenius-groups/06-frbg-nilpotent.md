@@ -2,7 +2,7 @@
 title: Frobenius kernels are nilpotent
 ---
 
-Section 6.5 showed that a kernel is abelian if $|H|$ is even. A kernel can also be a nonabelian $p$-group, by @ex:frbg-heisenberg. Can it be a group such as $S_3$ or $A_4$? Thompson proved in 1959 that it cannot [@thompson1959a]. We follow the same line in this section: a lemma on vector spaces treats the solvable case, and a normal $p$-complement excludes the rest.
+Section 6.5 showed that a kernel is abelian if $|H|$ is even. A kernel can also be a nonabelian $p$-group, by @ex:frbg-heisenberg. Can it be a group such as $S_3$ or $A_4$? Thompson proved in 1959 that it cannot [@thompson1959a]. In this section a lemma on vector spaces treats the solvable case, and a normal $p$-complement excludes the rest.
 
 ## A fixed vector
 
@@ -69,7 +69,7 @@ Suppose that $N_G(J(P)) = G$. Then $J(P)$ is an invariant normal subgroup other 
 Since $p$ is odd, Thompson's normal $p$-complement theorem (@thm:fusn-thompson) applies: if $N_G(J(P))$ and $C_G(Z(P))$ have normal $p$-complements, then $G$ has one. Let $K$ be the normal $p$-complement of $G$. It consists of all elements of $G$ whose order is prime to $p$. So $K$ is characteristic in $G$, and it is an invariant normal subgroup. We have $K \ne G$ because $p$ divides $|G|$. We have $K \ne 1$ because $G$ is not a $p$-group. This contradicts Step 3.
 :::
 
-The prime 2 needs its own treatment in Step 4. Thompson's normal $p$-complement theorem is false for $p = 2$. In $S_4$ the Sylow 2-subgroup $P$ is dihedral of order 8. Here $J(P) = P$, and the normalizer of $J(P)$ and the centralizer of $Z(P)$ are both equal to $P$. They are 2-groups, but $S_4$ has no normal 2-complement. The proof avoids this case. It may choose any prime divisor of $|G|$. If 2 were the only one, $G$ would be a 2-group, and 2-groups are nilpotent for a different reason.
+Thompson's normal $p$-complement theorem is false for $p = 2$. In $S_4$ the Sylow 2-subgroup $P$ is dihedral of order 8. Here $J(P) = P$, and the normalizer of $J(P)$ and the centralizer of $Z(P)$ are both equal to $P$. They are 2-groups, but $S_4$ has no normal 2-complement. This is why Step 4 chooses an odd prime.
 
 ::: corollary cor:frbg-kernel (Frobenius kernels) {lean="none: Frobenius groups are not in Mathlib"}
 The kernel of a Frobenius group is nilpotent.

@@ -56,9 +56,9 @@ What is different in $G_1$ and $G_2$? There, only the identity fixes two points.
 
 Let $N$ be the subgroup of the translations and $H$ the stabilizer of 0. The questions of the chapter are about such pairs in general.
 
-1. Which groups can occur as $H$? We have seen a cyclic group and a quaternion group. Section 6.4 shows that the Sylow subgroups of $H$ are always of these two kinds.
-2. Which groups can occur as $N$? In our example $N$ is abelian. Section 6.6 proves Thompson's theorem that $N$ is always nilpotent.
-3. Which groups move each ordered pair of points to each other one by exactly one element? Section 6.7 turns this into a question about a multiplication on the set of points. For $G_1$ it is the multiplication of $\mathbb{F}_9$. For $G_2$ it is another one.
+1. Which groups can occur as $H$? We have seen a cyclic group and a quaternion group (Section 6.4).
+2. Which groups can occur as $N$? In our example $N$ is abelian (Section 6.6).
+3. Which groups move each ordered pair of different points to each other one by exactly one element (Section 6.7)?
 
 ::: check chk:frbg-opening
 1. Find the fixed point of the map $x \mapsto (1 + i)x^3 + 1$.

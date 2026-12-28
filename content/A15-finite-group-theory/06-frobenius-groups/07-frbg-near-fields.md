@@ -53,7 +53,7 @@ A group $G$ that acts on a set $X$ with at least two elements is called sharply 
 2. Let $G$ be a finite group that is sharply 2-transitive on a set $X$. Then there are a near-field $K$ and a bijection from $X$ to $K$ that turns $G$ into the group in 1.
 :::
 
-*Plan of the proof of 2.* The stabilizer $H$ of a point is a Frobenius complement, and the kernel $N$ moves the points like an addition. Since $H$ is transitive on the other points, all elements of $N \setminus \{1\}$ are conjugate, and $N$ must be abelian. So $X$ becomes an abelian group. The multiplication comes from $H$: we name each element of $H$ by the point to which it sends a fixed point $e$.
+*Plan of the proof of 2.* The stabilizer $H$ of a point is a Frobenius complement, and the kernel $N$ moves the points like an addition. Since $H$ is transitive on the other points, all elements of $N \setminus \{1\}$ are conjugate, and it follows that $N$ is abelian. So $X$ becomes an abelian group. The multiplication comes from $H$: we name each element of $H$ by the point to which it sends a fixed point $e$.
 
 ::: proof
 *Part 1.* For $a \ne 0$ the map $x \mapsto x \circ a$ is bijective, because it is a right multiplication in the group $K \setminus \{0\}$, and it sends 0 to 0. So all maps in question are permutations of $K$. By the distributive law
@@ -87,11 +87,11 @@ The right distributive law holds, because $h_a$ is additive. Let $a, b \ne 0$. T
 
 The proof shows more. The number of elements of a finite near-field is a prime power. The group $K \setminus \{0\}$ is isomorphic to $H$, by the map $a \mapsto h_a^{-1}$. By @thm:frbg-complement-sylow its Sylow subgroups are cyclic or generalized quaternion.
 
-For $G_1$ we get the field $\mathbb{F}_9$, and for $G_2$ the near-field of @ex:frbg-near-field-nine. Are there more on nine points? By the theorem $H$ is a group of eight invertible $2 \times 2$ matrices over $\mathbb{F}_3$, and it is cyclic or a quaternion group. The group $\mathrm{GL}_2(3)$ has order 48, and its Sylow 2-subgroups have order 16. Such a subgroup is semidihedral. It contains exactly one cyclic group and exactly one quaternion group of order 8. Since the Sylow subgroups are conjugate, there are exactly two sharply 2-transitive groups on nine points, up to renaming the points.
+For $G_1$ we get the field $\mathbb{F}_9$, and for $G_2$ the near-field of @ex:frbg-near-field-nine. Are there more on nine points? By the theorem $H$ is a group of eight invertible $2 \times 2$ matrices over $\mathbb{F}_3$, and it is cyclic or a quaternion group. The group $\mathrm{GL}_2(3)$ has order 48, and its Sylow 2-subgroups have order 16. One of them consists of the 16 maps $a \mapsto ba$ and $a \mapsto ba^3$ of $\mathbb{F}_9$ with $b \ne 0$. The map $a \mapsto ba^3$ has order 2 if $b$ is a square, and order 4 if not. So only maps $a \mapsto ba$ have order 8, and there is one cyclic subgroup of order 8. A quaternion group has only one element of order 2 and none of order 8. So it consists of the maps $a \mapsto ba$ with a square $b$ and the maps $a \mapsto ba^3$ with a nonsquare $b$. Since the Sylow subgroups are conjugate, there are exactly two sharply 2-transitive groups on nine points, up to renaming the points.
 
 ## All finite near-fields
 
-Dickson found a general construction in 1905. It generalizes @ex:frbg-dickson. Let $q$ be a prime power and $n \ge 1$, and suppose that
+Dickson found a general construction in 1905 [@dickson1905]. It generalizes @ex:frbg-dickson. Let $q$ be a prime power and $n \ge 1$, and suppose that
 
 1. each prime divisor of $n$ divides $q - 1$,
 2. if 4 divides $n$, then 4 divides $q - 1$.
@@ -103,7 +103,7 @@ $$
 5^2, \quad 7^2, \quad 11^2, \quad 11^2, \quad 23^2, \quad 29^2, \quad 59^2 .
 $$
 
-We have already met one exception. In @ex:frbg-sl25 the group $\mathrm{SL}_2(5)$ acts on the 120 nonzero vectors of $\mathbb{F}_{11}^2$. Only 1 fixes a vector, and there is one orbit. So $\mathbb{F}_{11}^2 \rtimes \mathrm{SL}_2(5)$ is sharply 2-transitive on 121 points. The multiplicative group of this near-field is not solvable. The exception with 25 elements belongs to the group $\mathrm{SL}_2(3)$ (@exr:frbg-sl23).
+We have already met one exception. By @ex:frbg-sl25 the group $\mathbb{F}_{11}^2 \rtimes \mathrm{SL}_2(5)$ is sharply 2-transitive on 121 points, and the multiplicative group of its near-field is not solvable. The exception with 25 elements belongs to the group $\mathrm{SL}_2(3)$ (@exr:frbg-sl23).
 
 ## Infinite groups
 

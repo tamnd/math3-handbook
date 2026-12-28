@@ -1,0 +1,9 @@
+key: dickson1905
+type: article
+authors: [Leonard Eugene Dickson]
+title: On finite algebras
+journal: Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse
+pages: 358-393
+year: 1905
+open: false
+note: Constructs finite systems in which one of the axioms of a field fails, among them near-fields that are not fields.

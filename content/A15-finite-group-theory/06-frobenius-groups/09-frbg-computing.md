@@ -11,7 +11,7 @@ The complement is the stabilizer of a point. By @prop:frbg-descriptions we must 
 ::: algorithm alg:frbg-kernel (Kernel and complement)
 **Input.** Permutations of a set $X$ with $n \ge 2$ points that generate a transitive group $G$.
 
-**Output.** The kernel $N$ and the complement $H$, or the answer that only one element fixes a point, or that some element other than 1 fixes two points.
+**Output.** The kernel $N$ and the complement $H$, or the answer that only the identity fixes a point, or that some element other than 1 fixes two points.
 
 1. Choose a point $x_0$. Compute its stabilizer $H$ with the algorithm of Schreier and Sims (@alg:alt-schreier-sims).
 2. If $H = 1$, stop. If some orbit of $H$ on $X \setminus \{x_0\}$ does not have $|H|$ points, then an element other than 1 fixes two points. Stop.
@@ -53,7 +53,7 @@ After Step 2 we have $|H| \le n - 1$. So the search in one coset multiplies at m
 Let $G = \mathbb{F}_{11}^2 \rtimes K$ with $K \cong \mathrm{SL}_2(5)$, as in @ex:frbg-sl25. The generators are the two unit translations and the matrices $S$ and $T$. The program finds a stabilizer with 120 elements and one orbit of 120 points. So $G$ is a Frobenius group, and it is sharply 2-transitive. The kernel needs only two generators. By comparison, the group has 14520 elements, and only 120 of them have no fixed point.
 :::
 
-The tests of the program build many more groups. For these the program also lists all elements. It verifies that the elements without a fixed point, together with 1, are the subgroup that the algorithm finds. The tests contain all Frobenius groups $\mathbb{Z}/m \rtimes \langle a \rangle$ of order at most 500, where $a$ is a unit modulo $m$. They also contain 89 groups whose kernel is a product of additive groups of fields.
+The tests list all elements of many more groups. They verify that the elements without a fixed point, together with 1, are the subgroup that the algorithm finds. Among them are all Frobenius groups $\mathbb{Z}/m \rtimes \langle a \rangle$ of order at most 500, where $a$ is a unit modulo $m$.
 
 ## Frobenius groups of small order
 

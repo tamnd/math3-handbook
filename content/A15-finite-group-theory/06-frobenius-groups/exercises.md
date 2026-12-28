@@ -85,7 +85,7 @@ Let $H_1$ and $H_2$ be two Frobenius complements in the same finite group $G$. T
 :::
 
 ::: exercise exr:frbg-partitions {level=3}
-A *partition* of a group $U$ is a set of at least two subgroups other than 1. Their union is $U$, and any two of them meet only in 1.
+A *partition* of a group $U$ is a set of at least two subgroups other than 1. Their union is $U$, and different ones meet only in 1.
 
 1. Show that each Frobenius group has a partition.
 2. Find a partition of $S_4$. Which orders do its subgroups have?
@@ -112,7 +112,7 @@ Write a program that builds the near-fields of @ex:frbg-dickson with $q = 5$ and
 :::
 
 ::: exercise exr:frbg-lean-inverts {level=2 lean=true}
-Let $\varphi$ be a homomorphism from a finite group $G$ to itself with $\varphi(\varphi(g)) = g$ for all $g$, and let 1 be its only fixed point. Prove in Lean that $\varphi(g) = g^{-1}$ for all $g$, and that $G$ is commutative. Use `MonoidHom.FixedPointFree.commutatorMap_surjective`, which is part 1 of @prop:frbg-automorphism, but not the lemmas of Mathlib on involutive maps.
+Let $\varphi$ be a homomorphism from a finite group $G$ to itself with $\varphi(\varphi(g)) = g$ for all $g$, and let 1 be its only fixed point. Prove in Lean that $\varphi(g) = g^{-1}$ for all $g$, and that $G$ is commutative. Use `MonoidHom.FixedPointFree.commutatorMap_surjective`, which is part 1 of @prop:frbg-automorphism for the map $x \mapsto x\varphi(x)^{-1}$, but not the lemmas of Mathlib on involutive maps.
 :::
 
 ## Talk about it

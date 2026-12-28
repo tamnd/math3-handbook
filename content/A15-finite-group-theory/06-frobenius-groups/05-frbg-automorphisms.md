@@ -47,8 +47,6 @@ y^{-1}\alpha(y) \cdot \alpha(y)^{-1}\alpha^2(y) \cdots \alpha^{n-1}(y)^{-1}\alph
 $$
 :::
 
-Part 2 needs no assumption on the order of $\alpha$. For a coprime action, @thm:schz-coprime-action also gives a Sylow subgroup that is mapped to itself. Here we get exactly one, and the proof is short.
-
 An inner automorphism is never fixed-point-free if $G \ne 1$. Conjugation by $g$ fixes $g$, and conjugation by 1 fixes everything. So $S_3$ has no fixed-point-free automorphism, since all its automorphisms are inner. The same argument works for each group $G \ne 1$ without outer automorphisms.
 
 ## Order two
@@ -67,7 +65,7 @@ By part 4 of @prop:frbg-automorphism with $n = 2$ we have $x\,\alpha(x) = 1$, so
 The automorphism $\alpha(x) = -x$ of $\mathbb{Z}/9$. Left: it exchanges the elements in four pairs and fixes only 0. Right: the map $x \mapsto \alpha(x) - x = -2x$ is bijective. Its arrows form the cycle $1 \to 7 \to 4 \to 1$, the cycle $2 \to 5 \to 8 \to 2$ and loops at 0, 3 and 6.
 :::
 
-Finiteness is necessary here. Let $F$ be the free group on $a$ and $b$, and let $\alpha$ exchange $a$ and $b$. A reduced word other than 1 is mapped to a different reduced word, because the first letter changes. So $\alpha$ is fixed-point-free of order 2, but $F$ is not abelian. The element $a$ is not of the form $x^{-1}\alpha(x)$. Indeed, the sum of all exponents in $x^{-1}\alpha(x)$ is 0.
+Finiteness is necessary here. Let $F$ be the free group on $a$ and $b$, and let $\alpha$ exchange $a$ and $b$. A reduced word other than 1 is mapped to a different reduced word, because the first letter changes. So $\alpha$ is fixed-point-free of order 2, but $F$ is not abelian.
 
 ## Order three
 
@@ -85,7 +83,7 @@ $$
 The third entry of $\alpha(a, b, c)\,\alpha(a', b', c')$ is $4c + 4c' + 2a \cdot 2b'$, which is 4 times the third entry of the product. So $\alpha$ is an automorphism. The numbers 2 and 4 have order 3 modulo 7, and so $\alpha$ has order 3. The equations $2a = a$, $2b = b$ and $4c = c$ have only the solution 0. So $\alpha$ is fixed-point-free, and $G \rtimes \langle \alpha \rangle$ is a Frobenius group of order $343 \cdot 3 = 1029$. Its kernel $G$ is not abelian.
 :::
 
-The group $G$ of this example has nilpotency class 2. A fixed-point-free automorphism of order 3 never allows a larger class (@exr:frbg-order-three). Which groups have a fixed-point-free automorphism of prime order at all? The next section gives the answer of Thompson.
+The group $G$ of this example has nilpotency class 2. A fixed-point-free automorphism of order 3 never allows a larger class (@exr:frbg-order-three). What does a fixed-point-free automorphism of any prime order say about a group? The next section proves the answer of Thompson: the group is nilpotent.
 
 ::: check chk:frbg-automorphisms
 1. For which $n \ge 2$ does $\mathbb{Z}/n$ have a fixed-point-free automorphism?

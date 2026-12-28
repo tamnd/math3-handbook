@@ -6,7 +6,7 @@ In a Frobenius group each element $h \ne 1$ of the complement $H$ moves all elem
 
 ## A sum over a partition
 
-The tool is a simple count. Suppose that a group $U$ is a union of subgroups $U_1, \dots, U_k$, and any two of them meet only in 1. We call this a partition of $U$. For example, $S_3$ has a partition into $A_3$ and three subgroups of order 2.
+The tool is a simple count. Suppose that a group $U$ is a union of at least two subgroups $U_1, \dots, U_k$ other than 1, and that different ones meet only in 1. We call this a partition of $U$. For example, $S_3$ has a partition into $A_3$ and three subgroups of order 2.
 
 ::: lemma lem:frbg-partition-sum (Sum over a partition) {lean="none: not in Mathlib"}
 Let a finite group $U$ have a partition into $k$ subgroups $U_1, \dots, U_k$, with $k \ge 2$. Let $U$ act by automorphisms on an abelian group $V$, written additively. Suppose that for each $i$ the element 0 is the only element of $V$ that is fixed by all of $U_i$. Then $(k - 1)v = 0$ for all $v \in V$.
@@ -39,7 +39,7 @@ V = \{z \in Z(R) : z^r = 1\}
 $$
 is an abelian group. It is not trivial by @prop:act-p-group-center. It is characteristic in $R$, so $U$ acts on it. No element $u \ne 1$ of $U$ fixes an element of $V$ other than 1.
 
-Next we find a partition of $U$. All elements $u \ne 1$ of $U$ have prime order, because an element of order $pq$ would generate $U$, and for $p = q$ an element of order $p^2$ would do so. So $U$ is the union of its subgroups of prime order, and any two of them meet in 1. How many are there? If $p = q$, there are $(p^2 - 1)/(p - 1) = p + 1$. If $p < q$, there is one subgroup of order $q$, by the Sylow theorems. The other $pq - q = q(p - 1)$ elements have order $p$, and they lie in $q$ subgroups. This makes $q + 1$ subgroups.
+Next we find a partition of $U$. All elements $u \ne 1$ of $U$ have prime order, because an element of order $pq$ would generate $U$, and for $p = q$ an element of order $p^2$ would do so. So $U$ is the union of its subgroups of prime order, and different ones meet in 1. How many are there? If $p = q$, there are $(p^2 - 1)/(p - 1) = p + 1$. If $p < q$, there is one subgroup of order $q$, by the Sylow theorems. The other $pq - q = q(p - 1)$ elements have order $p$, and they lie in $q$ subgroups. This makes $q + 1$ subgroups.
 
 By @lem:frbg-partition-sum we get $qv = 0$ for all $v \in V$, written additively, in both cases. But $rv = 0$ too, and $r \ne q$, since $r$ divides $|N|$ and $q$ divides $|H|$. So $V = 0$, a contradiction.
 
@@ -96,7 +96,7 @@ A program shows that $S$ and $T$ generate a subgroup $K$ of $\mathrm{SL}_2(11)$ 
 The twelve conjugacy classes of subgroups of $\mathrm{SL}_2(5)$, with their orders. A line goes from a class to the next larger ones. The groups in round frames are cyclic, and the groups in boxes are not abelian. The Sylow subgroups have the orders 8, 3 and 5. The group of order 4 is cyclic, so $V_4$ does not occur.
 :::
 
-How far is $\mathrm{SL}_2(5)$ typical? Zassenhaus answered this in 1935 [@zassenhaus1935]. We state the result and do not prove it. If a Frobenius complement $H$ is not solvable, then it has a normal subgroup of index at most 2 that is isomorphic to $\mathrm{SL}_2(5) \times Z$. Here $|Z|$ is prime to 30, and all Sylow subgroups of $Z$ are cyclic. Allcock gives a complete list of the Frobenius complements in six types, with a proof [@allcock2018, Theorem 1.1 and Remark 3.12]. The list also answers a question of geometry: the same finite groups act on some sphere by isometries such that no element other than 1 has a fixed point.
+How far is $\mathrm{SL}_2(5)$ typical? Zassenhaus gave the answer in 1935 [@zassenhaus1935]. The notes say more about his proof. We state the result and do not prove it. If a Frobenius complement $H$ is not solvable, then it has a normal subgroup of index at most 2 that is isomorphic to $\mathrm{SL}_2(5) \times Z$. Here $|Z|$ is prime to 30, and all Sylow subgroups of $Z$ are cyclic. Allcock gives a complete list of the Frobenius complements in six types, with a proof [@allcock2018, Theorem 1.1 and Remark 3.12]. The list also answers a question of geometry: the same finite groups act on some sphere by isometries such that no element other than 1 has a fixed point.
 
 ::: check chk:frbg-complements
 1. Which of the groups $\mathbb{Z}/4 \times \mathbb{Z}/2$, $S_3$, $\mathbb{Z}/15$ and $D_4$ are Frobenius complements?
