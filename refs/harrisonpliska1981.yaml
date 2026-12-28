@@ -1,0 +1,12 @@
+key: harrisonpliska1981
+type: article
+authors: [J. Michael Harrison, Stanley R. Pliska]
+title: Martingales and stochastic integrals in the theory of continuous trading
+journal: Stochastic Processes and their Applications
+volume: 11
+issue: 3
+year: 1981
+pages: 215-260
+doi: 10.1016/0304-4149(81)90026-0
+open: false
+note: For a model with finitely many states and dates, proves that there is no arbitrage if and only if there is an equivalent martingale measure. Then sets up trading strategies in continuous time as stochastic integrals, defines self-financing strategies and completeness, and ties completeness to the representation of martingales under the martingale measure.
