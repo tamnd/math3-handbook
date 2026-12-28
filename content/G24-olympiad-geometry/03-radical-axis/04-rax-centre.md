@@ -17,7 +17,7 @@ Let three circles have three different centres.
 ::: proof
 Write $\Gamma_1$, $\Gamma_2$, $\Gamma_3$ for the circles, $O_1$, $O_2$, $O_3$ for the centres, and $\ell_{ij}$ for the radical axis of $\Gamma_i$ and $\Gamma_j$. By @thm:rax-radical-axis (a), $\ell_{ij}$ is a line perpendicular to $O_i O_j$.
 
-(a) The lines $O_1 O_2$ and $O_1 O_3$ are different lines through $O_1$, so they are not parallel. If $\ell_{12}$ and $\ell_{13}$ were parallel, @cor:pll-perp-to-parallel would make $O_1 O_2$ perpendicular to $\ell_{13}$ and so parallel to $O_1 O_3$. So $\ell_{12}$ and $\ell_{13}$ meet at one point $R$. Then $\operatorname{pow}(R, \Gamma_1) = \operatorname{pow}(R, \Gamma_2)$ and $\operatorname{pow}(R, \Gamma_1) = \operatorname{pow}(R, \Gamma_3)$, so $R$ is on $\ell_{23}$ too.
+(a) If $\ell_{12}$ and $\ell_{13}$ were parallel or equal, then $O_1 O_2$ and $O_1 O_3$ would both be perpendicular to $\ell_{13}$ (@cor:pll-perp-to-parallel). Two different lines through $O_1$ cannot both be perpendicular to one line. So $\ell_{12}$ and $\ell_{13}$ meet at one point $R$. Then $\operatorname{pow}(R, \Gamma_1) = \operatorname{pow}(R, \Gamma_2)$ and $\operatorname{pow}(R, \Gamma_1) = \operatorname{pow}(R, \Gamma_3)$, so $R$ is on $\ell_{23}$ too.
 
 (b) The three axes are perpendicular to one line, the line of the centres, so every two of them are parallel or equal. If two of them have a common point, the argument of (a) puts it on the third axis. Then the three axes are the perpendicular to the line of the centres through this point.
 :::
@@ -35,7 +35,7 @@ Let $ABC$ be a triangle with the feet $D$, $E$, $F$ of the altitudes from $A$, $
 $$ \overline{HA} \cdot \overline{HD} = \overline{HB} \cdot \overline{HE} = \overline{HC} \cdot \overline{HF} . $$
 :::
 
-*How the figure leads to the idea.* Draw the circles with the diameters $BC$ and $CA$. Both pass through $C$, and both pass through $F$, because $\angle BFC$ and $\angle AFC$ are right angles. So their common chord is the altitude $CF$, and the altitudes are radical axes.
+*How the figure leads to the idea.* Draw the circles with the diameters $BC$ and $CA$ (@fig:rax-orthocentre). Both pass through $C$, and both pass through $F$, because $\angle BFC$ and $\angle AFC$ are right angles. So their common chord is the altitude $CF$, and the altitudes are radical axes.
 
 ::: figure fig:rax-orthocentre {fig=g24-rax-orthocentre width=0.55}
 The circles with the diameters $BC$, $CA$, $AB$. Every two of them meet at a vertex and at the foot of an altitude. So the altitudes are their radical axes, and the orthocentre $H$ is their radical centre.
@@ -46,7 +46,7 @@ Let $\omega_a$, $\omega_b$, $\omega_c$ be the circles with the diameters $BC$, $
 
 The point $C$ has the power $0$ for $\omega_a$ and $\omega_b$, so it is on their radical axis. This axis is perpendicular to $M_a M_b$ (@thm:rax-radical-axis (a)), so to $AB$. So it is the altitude from $C$, and in the same way the other axes are the altitudes from $A$ and $B$. By @thm:rax-radical-centre (a), the three altitudes meet at one point $H$, the radical centre.
 
-The foot $D$ is on $\omega_b$ by @cor:cir-semicircle (b), or because $D = C$. If $D \ne A$, the line $AD$ meets $\omega_b$ at $A$ and $D$. If $D = A$, it is perpendicular to the diameter $AC$ at $A$, so it touches $\omega_b$ there. In both cases @prop:rax-power gives $\overline{HA} \cdot \overline{HD} = \operatorname{pow}(H, \omega_b)$. In the same way $\overline{HB} \cdot \overline{HE} = \operatorname{pow}(H, \omega_c)$ and $\overline{HC} \cdot \overline{HF} = \operatorname{pow}(H, \omega_a)$. The three powers are equal.
+The foot $D$ is on $\omega_b$ by @cor:cir-semicircle (b), or because $D = C$. As $D$ is on the line $BC$ and $A$ is not, $D \ne A$, and the line $AD$ meets $\omega_b$ at $A$ and $D$. So @prop:rax-power gives $\overline{HA} \cdot \overline{HD} = \operatorname{pow}(H, \omega_b)$. In the same way $\overline{HB} \cdot \overline{HE} = \operatorname{pow}(H, \omega_c)$ and $\overline{HC} \cdot \overline{HF} = \operatorname{pow}(H, \omega_a)$. The three powers are equal.
 :::
 
 This is a second proof of @thm:ctr-orthocentre.
@@ -75,6 +75,8 @@ Let three circles have centres that are not collinear, and let $R$ be their radi
 By @prop:rax-orthogonal, with the new circle as the first circle, a circle with the centre $Q$ and the radius $\sigma$ is orthogonal to $\Gamma_i$ exactly when $\operatorname{pow}(Q, \Gamma_i) = \sigma^2$. If this holds for $i = 1, 2, 3$, then $Q$ has equal powers for the three circles, so $Q = R$, and $\sigma^2 = p$, which needs $p > 0$. Conversely, if $p > 0$, the circle with the centre $R$ and the radius $\sqrt{p}$ satisfies the three equations.
 :::
 
+@fig:rax-orthogonal shows this circle.
+
 ::: figure fig:rax-orthogonal {fig=g24-rax-orthogonal width=0.55}
 Three circles with their radical centre $R$ outside them. The dashed circle with the centre $R$ passes through the points of contact of the six tangents from $R$, and it cuts each circle at right angles.
 :::
@@ -82,5 +84,5 @@ Three circles with their radical centre $R$ outside them. The dashed circle with
 ::: check chk:rax-centre
 1. In the triangle with $B = (0, 0)$, $C = (14, 0)$, $A = (5, 12)$, the orthocentre is $H = (5, 15/4)$. Compute $\overline{HA} \cdot \overline{HD}$, and from it $\overline{HB} \cdot \overline{HE}$ without finding $E$.
 2. Three circles have their centres on one line. When do they have a radical centre?
-3. Are the circles $x^2 + y^2 = 9$ and $(x - 5)^2 + y^2 = 16$ orthogonal? Which line through $(5, 0)$ is a tangent to the first circle?
+3. Are the circles $x^2 + y^2 = 9$ and $(x - 5)^2 + y^2 = 16$ orthogonal? Which lines through $(5, 0)$ are tangents to the first circle?
 :::

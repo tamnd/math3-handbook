@@ -2,7 +2,7 @@
 title: The power of a point
 ---
 
-Two circles meet at $X$ and $Y$, and $P$ is a point of the line $XY$. A line through $P$ cuts the first circle at $A$ and $B$, and a second line through $P$ cuts the second circle at $C$ and $D$. Are $A$, $B$, $C$, $D$ on one circle? No circle of the figure joins points of the two circles, so a chase has nothing to start from. Lengths solve the problem in two lines.
+Two circles meet at $X$ and $Y$, and $P$ is a point of the line $XY$. A line through $P$ cuts the first circle at $A$ and $B$, and a second line through $P$ cuts the second circle at $C$ and $D$. Are $A$, $B$, $C$, $D$ on one circle? No circle of the figure contains one of $A$, $B$ and one of $C$, $D$, so a chase has nothing to start from. Lengths solve the problem in two lines.
 
 ## The power as a product
 
@@ -10,7 +10,7 @@ S16 defines the power of a point (@def:cir-power). For a point $P$ and a circle 
 $$ \operatorname{pow}(P, \Gamma) = \lvert OP \rvert^2 - \rho^2 . $$
 The power is negative when $P$ is inside $\Gamma$, zero when $P$ is on $\Gamma$, and positive when $P$ is outside $\Gamma$. These are the sign conventions of the chapter, together with the directed lengths of @sec:rax-directed-lengths. With them the absolute value goes away.
 
-::: proposition prop:rax-power (The power as a product) {lean="none: G24 writes no Lean; Mathlib has the unsigned form, EuclideanGeometry.mul_dist_eq_abs_power"}
+::: proposition prop:rax-power (The power as a product) {lean="none: G24 writes no Lean; Mathlib has the unsigned form, EuclideanGeometry.Sphere.mul_dist_eq_abs_power"}
 Let $\Gamma$ be a circle, let $P$ be a point, and let $\ell$ be a line through $P$ that meets $\Gamma$. If $\ell$ meets $\Gamma$ at two points $A$ and $B$, or if $\ell$ touches $\Gamma$ at a point $A$ and we put $B = A$, then
 $$ \overline{PA} \cdot \overline{PB} = \operatorname{pow}(P, \Gamma) . $$
 :::
@@ -20,9 +20,9 @@ $$ \overline{PA} \cdot \overline{PB} = \operatorname{pow}(P, \Gamma) . $$
 :::
 
 ::: proof
-Let $O$ and $\rho$ be the centre and the radius of $\Gamma$. Let $F$ be the foot of the perpendicular from $O$ to $\ell$, with $F = O$ when $O$ is on $\ell$. First we show that $F$ is the midpoint of $AB$. If $A = B$, then $\ell$ is the tangent at $A$, so $OA \perp \ell$ by @thm:cir-tangent-radius (b), and $F = A$. If $A \ne B$ and $AB$ is a diameter, then $O$ is on $\ell$ and is the midpoint, and $F = O$. In the other cases @thm:cir-chord-perp (b) says that $F$ is the midpoint.
+Let $O$ and $\rho$ be the centre and the radius of $\Gamma$. Let $F$ be the foot of the perpendicular from $O$ to $\ell$, with $F = O$ when $O$ is on $\ell$ (@fig:rax-power). First we show that $F$ is the midpoint of $AB$. If $A = B$, then $\ell$ is the tangent at $A$, so $OA \perp \ell$ by @thm:cir-tangent-radius (b), and $F = A$. If $A \ne B$ and $AB$ is a diameter, then $O$ is on $\ell$ and is the midpoint, and $F = O$. In the other cases @thm:cir-chord-perp (b) says that $F$ is the midpoint.
 
-By @ex:rax-midpoint with the midpoint $F$ and rule (a) of @lem:rax-directed-rules,
+By @ex:rax-midpoint with the midpoint $F$ and rule (a) of @lem:rax-directed-rules (if $A = B = F$, both sides are $\lvert PF \rvert^2$),
 $$ \overline{PA} \cdot \overline{PB} = \lvert PF \rvert^2 - \lvert FA \rvert^2 . $$
 The angle at $F$ between $OF$ and $\ell$ is a right angle. By the theorem of Pythagoras (@thm:pyt-similar) in the triangles $OFP$ and $OFA$,
 $$ \lvert OP \rvert^2 = \lvert OF \rvert^2 + \lvert FP \rvert^2, \qquad \rho^2 = \lvert OA \rvert^2 = \lvert OF \rvert^2 + \lvert FA \rvert^2 . $$
@@ -33,7 +33,7 @@ If $P$ is on $\Gamma$, then $P$ is $A$ or $B$, and both sides are zero. If $P$ i
 
 ## The converse
 
-The product is the same for all lines through $P$. The converse turns this into a test for four points on a circle.
+The product is the same for all lines through $P$ that meet the circle. The converse turns this into a test for four points on a circle.
 
 ::: theorem thm:rax-power-converse (The converse of the power of a point) {lean="none: G24 writes no Lean; Mathlib has the case of two crossing chords as EuclideanGeometry.cospherical_of_mul_dist_eq_mul_dist_of_angle_eq_pi"}
 Let $AB$ and $CD$ be two different lines that meet at a point $P$, with $A \ne B$ and $C \ne D$. Assume that none of the four points $A$, $B$, $C$, $D$ is $P$. Then $A$, $B$, $C$, $D$ lie on one circle exactly when
@@ -50,7 +50,7 @@ $$ \overline{PC} \cdot \overline{PD'} = \operatorname{pow}(P, \Gamma) = \overlin
 As $C \ne P$, we can divide by $\overline{PC}$, and $\overline{PD'} = \overline{PD}$. A point of the line is fixed by its directed length from $P$, so $D' = D$, and $D$ is on $\Gamma$.
 :::
 
-The conditions are necessary. On one line the products can be equal, but four points of a line lie on no circle. If $P = A$, the equation holds exactly when $P$ is also $C$ or $D$; then there are only three points, and the equation tells us nothing.
+The two lines must be different. On one line the products can be equal, but four points of a line lie on no circle. If $P = A$, the statement is still true, but it says little. Both sides say that $P$ is also $C$ or $D$, and three points that are not on a line always lie on a circle.
 
 When two of the four points come together, the right form of the converse speaks of a tangent.
 

@@ -37,7 +37,7 @@ Their product is $4c\,(c - q^2) = -4c\rho^2 < 0$. So exactly one of the two powe
 ## The families that cut each other at right angles
 
 ::: proposition prop:rax-orthogonal-family (Two families at right angles) {lean="none: G24 writes no Lean"}
-Let $\mathcal{F}$ be the coaxal set of (a) in @prop:rax-limit-points, with $c \ne 0$. Let $\mathcal{F}'$ be the set of the circles with the centre on $\ell$ and the power $-c$ at $K$.
+Let $\mathcal{F}$ be a coaxal set as in @prop:rax-limit-points (a). Let $\mathcal{F}'$ be the set of the circles with the centre on $\ell$ and the power $-c$ at $K$.
 
 (a) $\mathcal{F}'$ is a coaxal set with the radical axis $m$.
 
@@ -47,14 +47,14 @@ Let $\mathcal{F}$ be the coaxal set of (a) in @prop:rax-limit-points, with $c \n
 :::
 
 ::: proof
-(a) This is @prop:rax-limit-points (a) with $\ell$ and $m$ exchanged.
+(a) With $\ell$ and $m$ exchanged, @eq:rax-power-on-axis says that every point $P$ of $m$ has the power $\lvert PK \rvert^2 - c$ for each circle of $\mathcal{F}'$. Two circles of $\mathcal{F}'$ with one centre have one radius, so the centres are different. So any two circles of $\mathcal{F}'$ have the radical axis $m$.
 
 (b) Let $\Gamma \in \mathcal{F}$ have the centre $Q$ and the radius $\rho$, and let $\Gamma' \in \mathcal{F}'$ have the centre $Q'$ and the radius $\rho'$. Then $\rho^2 = \lvert KQ \rvert^2 - c$ and $\rho'^2 = \lvert KQ' \rvert^2 + c$. As $KQ \perp KQ'$, @thm:pyt-similar gives $\lvert QQ' \rvert^2 = \lvert KQ \rvert^2 + \lvert KQ' \rvert^2 = \rho^2 + \rho'^2$. By @prop:rax-orthogonal, the circles are orthogonal.
 
 (c) Let $\Sigma$, with the centre $S$ and the radius $\sigma$, be orthogonal to $\Gamma_1, \Gamma_2 \in \mathcal{F}$. By @prop:rax-orthogonal, $\operatorname{pow}(S, \Gamma_1) = \sigma^2 = \operatorname{pow}(S, \Gamma_2)$, so $S$ is on $\ell$. By @eq:rax-power-on-axis, $\sigma^2 = \lvert SK \rvert^2 + c$, so $\operatorname{pow}(K, \Sigma) = \lvert KS \rvert^2 - \sigma^2 = -c$.
 :::
 
-As the constant of $\mathcal{F}'$ is $-c$, one of the two sets passes through two points, and these points are the limit points of the other set (@fig:rax-families).
+The constant of $\mathcal{F}'$ is $-c$. So for $c \ne 0$ one of the two sets passes through two points, and these points are the limit points of the other set (@fig:rax-families).
 
 ::: figure fig:rax-families {fig=g24-rax-families width=0.6}
 The circles through $X$ and $Y$ (solid) and the circles orthogonal to them (dashed). The points $X$ and $Y$ are the limit points of the dashed set.

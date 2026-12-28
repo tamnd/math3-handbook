@@ -54,4 +54,4 @@ def orthocentre_fig(cv):
     cv.point(D, "D", pos=-90)
     cv.point(E, "E", pos=40)
     cv.point(F, "F", pos=150)
-    cv.point(H, "H", pos=10)
+    cv.point(H, "H", pos=122)

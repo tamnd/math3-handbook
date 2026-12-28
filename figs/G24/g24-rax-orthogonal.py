@@ -40,9 +40,9 @@ ALT = ("Three circles with centres at the corners of a triangle, and their radic
 def orthogonal_fig(cv):
     for k, (O, r) in enumerate(CIRCLES):
         cv.circle(O, r, color="ink", width=0.8)
-        cv.point(O, f"O_{k + 1}", pos=-90)
+        cv.point(O, f"O_{k + 1}", pos=90 if k == 2 else -90)
     cv.circle(R, SIGMA, color="accent", width=0.9, dash="dashed")
     for T in TOUCH:
         cv.segment(R, T, color="muted", width=0.5)
         cv.point(T)
-    cv.point(R, "R", pos=-60)
+    cv.point(R, "R", pos=-90)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="224.74pt" height="226.54pt" viewBox="0 0 224.74 226.54">
 <!-- figure g24-rax-families from figs/G24/g24-rax-families.py, function families_fig; fig:rax-families -->
-<metadata id="m3-figure">{"name": "g24-rax-families", "source": "figs/G24/g24-rax-families.py", "function": "families_fig", "labels": ["fig:rax-families"], "sha256": "1b136ffad2f59164ac40c68f2bde7e984c49f9941dd67669c9a664468dec6b46", "alt": "Four solid circles with centres on a horizontal line, all passing through two points X and Y on a vertical line. Four dashed circles with centres on the vertical line: two small ones around X and Y, and two larger ones that contain them. Every dashed circle crosses every solid circle at right angles."}</metadata>
+<metadata id="m3-figure">{"name": "g24-rax-families", "source": "figs/G24/g24-rax-families.py", "function": "families_fig", "labels": ["fig:rax-families"], "sha256": "c96d11251cefbe01aaacf7246161888c033cd709f3da49eb52cea80ad17a19ce", "alt": "Four solid circles with centres on a horizontal line, all passing through two points X and Y on a vertical line. Four dashed circles with centres on the vertical line: two small ones around X and Y, and two larger ones that contain them. Every dashed circle crosses every solid circle at right angles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -50,10 +50,10 @@
 <path fill="#1f2328" d="M 113.93 155.29 C 113.93 154.36 113.17 153.61 112.24 153.61 C 111.3 153.61 110.55 154.36 110.55 155.29 C 110.55 156.23 111.3 156.98 112.24 156.98 C 113.17 156.98 113.93 156.23 113.93 155.29 Z M 113.93 155.29 "/>
 <path fill="#1f2328" d="M 113.93 113.03 C 113.93 112.1 113.17 111.34 112.24 111.34 C 111.3 111.34 110.55 112.1 110.55 113.03 C 110.55 113.96 111.3 114.72 112.24 114.72 C 113.17 114.72 113.93 113.96 113.93 113.03 Z M 113.93 113.03 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="117.013" y="72.548"/>
+<use xlink:href="#glyph-0-0" x="113.947" y="62.081"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="117.013" y="159.311"/>
+<use xlink:href="#glyph-0-1" x="114.788" y="169.778"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="101.58" y="122.829"/>

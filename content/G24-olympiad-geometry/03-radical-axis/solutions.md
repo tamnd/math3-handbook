@@ -19,7 +19,7 @@ title: Solutions
 ::: answer chk:rax-axis
 1. The powers are $x^2 + y^2 - 9$ and $x^2 - 10x + 25 + y^2 - 1$. They are equal when $10x = 33$, so the axis is the line $x = 3.3$. The circles do not meet, because $5 > 3 + 1$ (@prop:cns-two-circles (b)).
 2. $\overline{O_1 K} = (64 + 25 - 9)/16 = 5$, so $K$ is on $\Gamma_1$. As $8 = 5 + 3$, the circles touch, and by @thm:rax-radical-axis (c) the point $K$ is the point of contact $T$.
-3. No. By @thm:rax-radical-axis (d), every point of the axis is outside both circles.
+3. No. By @thm:rax-radical-axis (d), every point of the axis is outside both circles. If the centres are equal, no point has equal powers.
 :::
 
 ::: answer chk:rax-centre
@@ -63,7 +63,7 @@ The circles are not concentric: a common tangent of concentric circles would hav
 :::
 
 ::: solution exr:rax-cevian-circles
-Let $A'$ and $B'$ be the feet of the altitudes from $A$ and $B$, and let $\omega$ and $\omega'$ be the circles with the diameters $AD$ and $BE$. The triangle is acute, so $A' \ne A$ and $H$ is inside it. The point $A'$ is on $\omega$, by @cor:cir-semicircle (b) when $A' \ne D$. So the line $AA'$ meets $\omega$ at $A$ and $A'$, and $\operatorname{pow}(H, \omega) = \overline{HA} \cdot \overline{HA'}$ by @prop:rax-power. In the same way $\operatorname{pow}(H, \omega') = \overline{HB} \cdot \overline{HB'}$. These products are equal by @ex:rax-orthocentre. The centres differ: if the midpoints of $AD$ and $BE$ were equal, $ABDE$ would be a parallelogram, and $AE \parallel BD$, but these lines meet at $C$. So $H$ is on the radical axis.
+Let $A'$ and $B'$ be the feet of the altitudes from $A$ and $B$, and let $\omega$ and $\omega'$ be the circles with the diameters $AD$ and $BE$. The foot $A'$ is on $BC$, so $A' \ne A$. The point $A'$ is on $\omega$, by @cor:cir-semicircle (b) when $A' \ne D$, and because $D$ is on $\omega$ when $A' = D$. So the line $AA'$ meets $\omega$ at $A$ and $A'$, and $\operatorname{pow}(H, \omega) = \overline{HA} \cdot \overline{HA'}$ by @prop:rax-power. In the same way $\operatorname{pow}(H, \omega') = \overline{HB} \cdot \overline{HB'}$. These products are equal by @ex:rax-orthocentre. The centres differ: if the midpoints of $AD$ and $BE$ were equal, $ABDE$ would be a parallelogram, and $AE \parallel BD$, but these lines meet at $C$. So $H$ is on the radical axis.
 :::
 
 ::: solution exr:rax-two-points-line
@@ -77,7 +77,7 @@ By @lem:rax-difference, the condition is $\delta(P) = h/(2d)$, that is, the foot
 ::: solution exr:rax-construct-axis
 *Construction.* Choose $A_1$ on $\Gamma_1$ and $A_2$ on $\Gamma_2$, both on the same side of the line $O_1 O_2$, and draw the perpendicular bisector $b$ of $A_1 A_2$. Choose $S$ on $b$, not on the lines $O_1 O_2$, $O_1 A_1$, $O_2 A_2$. Draw the circle $\Sigma$ with the centre $S$ through $A_1$ and $A_2$. Draw the line $g_1$ through the two common points of $\Sigma$ and $\Gamma_1$, and the line $g_2$ for $\Sigma$ and $\Gamma_2$. Let $R$ be their common point. The radical axis is the perpendicular from $R$ to $O_1 O_2$.
 
-*Proof.* A choice of $S$ exists: $b$ is not $O_1 O_2$, because $A_2$ is not the reflection of $A_1$ in it. It is not $O_1 A_1$ or $O_2 A_2$, because $A_1, A_2 \notin b$. So $b$ meets each of the three lines at most once. The circles $\Sigma$ and $\Gamma_1$ have the common point $A_1$. They do not touch there, because by @thm:rax-radical-axis (c) a point of contact is on the line of the centres $SO_1$. So by @prop:cns-two-circles they have two common points, and $g_1$ is their radical axis by @thm:rax-radical-axis (b). The same holds for $g_2$. The centres $O_1$, $O_2$, $S$ are not collinear. So by @thm:rax-radical-centre (a) the lines $g_1$, $g_2$ meet at the radical centre $R$, and $R$ has equal powers for $\Gamma_1$ and $\Gamma_2$. By @thm:rax-radical-axis (a) the axis is the line through $R$ perpendicular to $O_1 O_2$.
+*Proof.* A choice of $S$ exists: $b$ is not $O_1 O_2$, because $A_2$ is not the reflection of $A_1$ in it. It is not $O_1 A_1$ or $O_2 A_2$, because $A_1, A_2 \notin b$. So $b$ meets each of the three lines at most once. The circles $\Sigma$ and $\Gamma_1$ have the common point $A_1$. The point $S$ is not on $O_1 A_1$, so $S O_1 A_1$ is a triangle, and its triangle inequalities (@thm:iso-triangle-inequality) are strict. So by @prop:cns-two-circles (a) the circles have two common points, and $g_1$ is their radical axis by @thm:rax-radical-axis (b). The same holds for $g_2$. The centres $O_1$, $O_2$, $S$ are not collinear. So by @thm:rax-radical-centre (a) the lines $g_1$, $g_2$ meet at the radical centre $R$, and $R$ has equal powers for $\Gamma_1$ and $\Gamma_2$. By @thm:rax-radical-axis (a) the axis is the line through $R$ perpendicular to $O_1 O_2$.
 :::
 
 ::: solution exr:rax-equal-powers-three
@@ -99,7 +99,7 @@ Take the circle $\Omega$ through $A$, $B$, $C$, $D$ and the circles $PAB$ and $P
 :::
 
 ::: hint exr:rax-gauss-bodenmiller
-Take a triangle made by three of the four lines. Each diagonal joins a vertex of this triangle to a point of the opposite side line. As in @exr:rax-cevian-circles and @ex:rax-orthocentre, the orthocentre has the same power for the three circles. Do this for two triangles that share a vertex where two lines that are not perpendicular meet, and show that their orthocentres are different. Then two points have equal powers for every two of the circles.
+Take a triangle made by three of the four lines. Each diagonal joins a vertex of this triangle to a point of the opposite side line. As in @exr:rax-cevian-circles and @ex:rax-orthocentre, the orthocentre has the same power for the three circles. Do this for two triangles that share a vertex where two lines that are not perpendicular meet, and show that their orthocentres are different. Then two points have equal powers for every two of the circles. The proof of @exr:rax-cevian-circles works for every triangle and for points on the side lines. The centres are different: two diagonals with a common midpoint would be the diagonals of a parallelogram, but no two of the lines are parallel.
 :::
 
 ::: hint exr:rax-imo2008

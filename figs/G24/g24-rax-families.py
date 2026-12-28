@@ -27,6 +27,9 @@ for h in DASHED:
     assert (power(X, h) < 0) != (power(Y, h) < 0)
     for g in SOLID:
         assert np.isclose(dist(g[0], h[0]) ** 2, g[1] ** 2 + h[1] ** 2)
+LAB = 0.3 * np.array([np.cos(np.radians(66.0)), np.sin(np.radians(66.0))])
+# The label of X keeps a distance of at least 0.1 from the line l and from every circle.
+assert LAB[0] > 0.1 and all(abs(dist(X + LAB, O) - r) > 0.1 for O, r in SOLID + DASHED)
 for i in range(len(DASHED)):
     for j in range(i + 1, len(DASHED)):
         assert len(circles_meet(DASHED[i], DASHED[j])) == 0
@@ -44,8 +47,11 @@ def families_fig(cv):
         cv.circle(O, r, color="ink", width=0.8)
     for O, r in DASHED:
         cv.circle(O, r, color="accent", width=0.8, dash="dashed")
-    cv.point(X, "X", pos=20)
-    cv.point(Y, "Y", pos=-20)
+    cv.point(X)
+    cv.point(Y)
+    # The labels sit in the free angle between the line l and the largest solid circle on the right.
+    cv.label(X + LAB, "X", pos="center")
+    cv.label(Y + LAB * np.array([1, -1]), "Y", pos="center")
     cv.point(K, "K", pos=-135)
     cv.text(pt(2.45, 0.15), "m", math=True)
     cv.text(pt(0.15, 2.45), "\\ell", math=True)

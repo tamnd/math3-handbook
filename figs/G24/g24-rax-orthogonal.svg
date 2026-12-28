@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="212.16pt" height="176.99pt" viewBox="0 0 212.16 176.99">
 <!-- figure g24-rax-orthogonal from figs/G24/g24-rax-orthogonal.py, function orthogonal_fig; fig:rax-orthogonal -->
-<metadata id="m3-figure">{"name": "g24-rax-orthogonal", "source": "figs/G24/g24-rax-orthogonal.py", "function": "orthogonal_fig", "labels": ["fig:rax-orthogonal"], "sha256": "d302f5d93dab322b6ecb4e160342bdea2cd24e6f3f9dbf227526e065c45d5623", "alt": "Three circles with centres at the corners of a triangle, and their radical centre R between them, outside all three. From R, six tangents go to the circles. A dashed circle with centre R passes through the six points of contact and crosses each of the three circles at right angles."}</metadata>
+<metadata id="m3-figure">{"name": "g24-rax-orthogonal", "source": "figs/G24/g24-rax-orthogonal.py", "function": "orthogonal_fig", "labels": ["fig:rax-orthogonal"], "sha256": "8d31af97fcf9478254239cc9852112f78c77949e5dce4631814e8cfa8dfb7712", "alt": "Three circles with centres at the corners of a triangle, and their radical centre R between them, outside all three. From R, six tangents go to the circles. A dashed circle with centre R passes through the six points of contact and crosses each of the three circles at right angles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -74,12 +74,12 @@
 <use xlink:href="#glyph-1-1" x="169.427" y="142.699"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="86.582" y="41.238"/>
+<use xlink:href="#glyph-0-0" x="86.582" y="23.53"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="91.95" y="43.114"/>
+<use xlink:href="#glyph-1-2" x="91.95" y="25.405"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="100.378" y="111.479"/>
+<use xlink:href="#glyph-0-1" x="94.379" y="111.931"/>
 </g>
 </svg>
