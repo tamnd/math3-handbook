@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G16-symplectic-geometry/00-front/01-g16-how-to-use.md
-source_hash: "7a6ae2df"
+source_hash: "1f4a74d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Mỗi chương có cùng các phần.
 9. Một bản tóm tắt.
 10. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng. Bốn sao (★★★★) là các bài khó hơn, và mỗi bài như vậy lấy từ một bài báo, một cuốn sách hoặc một tập bài giảng mà nó nêu tên. Không phải chương nào cũng có bài bốn sao. Mỗi bài tập có lời giải ở cuối chương của nó.
 
-Một số định lý được phát biểu mà không chứng minh, vì chứng minh của chúng cần các công cụ mà cuốn sách này không có. Hai trong số đó là định lý compact cho các đường cong chỉnh hình và định lý nói rằng qua mỗi điểm của một số đa tạp có một mặt cầu chỉnh hình. Với gần như mọi định lý như vậy, văn bản nêu nguồn, và trong phần lớn trường hợp, văn bản nói rằng định lý chỉ được phát biểu. Một vài kết quả dựa trên một định lý được phát biểu, chẳng hạn chứng minh của chính Gromov trong Mục 10.3 và hệ quả về các mặt trong $\mathbb{R}^4$ ở Mục 4.6. Không phải lúc nào chứng minh cũng nói rõ điều đó. Một số chứng minh cũng dùng một định lý mà một cuốn sách trước phát biểu không kèm chứng minh, chẳng hạn công thức Künneth trong Mục 7.8.
+Một số định lý được phát biểu mà không chứng minh, vì chứng minh của chúng cần các công cụ mà cuốn sách này không có. Hai trong số đó là định lý compact cho các đường cong chỉnh hình và định lý nói rằng qua mỗi điểm của một số đa tạp có một mặt cầu chỉnh hình. Với gần như mọi định lý như vậy, văn bản nêu nguồn, và trong phần lớn trường hợp, văn bản nói rằng định lý chỉ được phát biểu. Một vài kết quả dựa trên một định lý được phát biểu, chẳng hạn chứng minh của chính Gromov trong Mục 10.3 và hệ quả về các mặt trong $\mathbb{R}^4$ ở Mục 4.6. Một số chứng minh cũng dùng một định lý mà một cuốn sách trước phát biểu không kèm chứng minh, chẳng hạn công thức Künneth trong Mục 7.8.
 
 Khi văn bản nói rằng một câu hỏi còn mở, nó thường cho ngày tháng. Năm 2026 một số bản thảo tuyên bố đã trả lời các câu hỏi của lĩnh vực này. Một bản thảo năm 2026 được nêu tên cùng ngày tháng của nó, và không chứng minh nào của cuốn sách dùng nó.
 
