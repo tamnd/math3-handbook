@@ -1,7 +1,7 @@
 ---
 title: Mô hình Black-Scholes
 source: content/P6-stochastic-calculus/11-black-scholes/index.md
-source_hash: "2d8aaaf9"
+source_hash: "d2440181"
 translator: agent
 reviewed_by: ""
 ---

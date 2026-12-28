@@ -1,7 +1,7 @@
 ---
 title: Các hệ số Hy Lạp
 source: content/P6-stochastic-calculus/11-black-scholes/06-bsm-greeks.md
-source_hash: "df3c1fbc"
+source_hash: "fe5ad62f"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Phép phòng hộ của @thm:bsm-pde cần độ biến động thật $\sigma$.
 ::: proposition prop:bsm-wrong-volatility (Phòng hộ với độ biến động sai)
 Cho $h$ là một hàm lồi trên $(0, \infty)$ và Lipschitz với hằng số $L$, chẳng hạn khoản chi trả của một quyền chọn mua hoặc một quyền chọn bán. Cho $s > 0$, gọi $u$ là hàm @eq:bsm-price-function với $s$ thay cho $\sigma$, và đặt $\Gamma^s_t = \partial_{xx} u(t, S_t)$. Chiến lược với $V_0 = u(0, s_0)$, $\xi_t = \partial_x u(t, S_t)$ khi $t < T$ và $\widetilde V_t = V_0 + \int_0^t \xi \, d\widetilde S$ là tự tài trợ, và
 $$ V_T - h(S_T) = \frac12 \int_0^T e^{r(T - t)} \, \Gamma^s_t \, S_t^2 \, (s^2 - \sigma^2) \, dt \qquad \text{hầu chắc chắn} . $$ {#eq:bsm-wrong-volatility}
-Ở đây $\Gamma^s_t \ge 0$. Vì vậy một phép phòng hộ với độ biến động cao hơn độ biến động thật thì có lãi, và một phép phòng hộ với độ biến động thấp hơn thì lỗ.
+Ở đây $\Gamma^s_t \ge 0$. Vì vậy một phép phòng hộ với độ biến động cao hơn độ biến động thật thì có lãi, và một phép phòng hộ với độ biến động thấp hơn thì lỗ, trừ khi $h$ là hàm affin.
 :::
 
 ::: proof

@@ -19,7 +19,8 @@ assert abs(STOCK[-1] - 86.6511) < 5e-5 and abs(VALUE[-1] - 0.3423) < 5e-5 and PR
 assert 82 < STOCK.min() and STOCK.max() < 103 and np.abs(VALUE - PRICE).max() < 0.5 and VALUE.max() < 12
 
 ALT = ("Two panels over the time from 0 to 1. The first one shows a random path of the stock that starts at 100, "
-       "wanders a little above 100, then falls to about 83 and ends near 87, below a dashed horizontal line at 100. "
+       "moves around 100, falls to about 88, comes back to 100 near the time 0.6, then falls to about 83 and ends near "
+       "87, below a dashed horizontal line at 100. "
        "The second one shows two curves that almost coincide: they start near 10.5, move up and down with the stock, "
        "and fall to near 0 at the end, the solid one ending a little above the dashed one.")
 

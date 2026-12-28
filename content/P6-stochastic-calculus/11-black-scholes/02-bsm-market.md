@@ -51,7 +51,7 @@ Take $\xi_t = 1$ and $\psi_t = -s_0$: buy one share with borrowed money. The val
 Let $h \colon (0, \infty) \to \mathbb{R}$ be Borel. The claim with the payoff $h$ pays $h(S_T)$ at the time $T$. The call with the strike $K > 0$ has $h(x) = (x - K)^+$, and the put has $h(x) = (K - x)^+$.
 :::
 
-Such a claim is a **European option**. It can be exercised only at $T$, and its payoff depends only on $S_T$. An American option can be exercised at any time before $T$; Chapter 10 treats problems of this kind, and @exr:bsm-american-call treats the American call.
+Such a claim is a **European option**. It can be exercised only at $T$, and its payoff depends only on $S_T$. An American option can be exercised at any time up to $T$; Chapter 10 treats problems of this kind, and @exr:bsm-american-call treats the American call.
 
 ::: check chk:bsm-market
 1. Show that a strategy with constant $\xi$ and $\psi$ is self-financing.

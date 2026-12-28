@@ -16,7 +16,7 @@ title: Solutions
 
 ::: answer chk:bsm-emm
 1. Under $\mathbb{Q}$, $e^{-rt} S_t$ is a martingale from $s_0$, so $\mathbb{E}_{\mathbb{Q}} S_t = s_0 e^{rt}$. Under $\mathbb{P}$, $S_t = s_0 e^{\mu t} \mathcal{E}(\sigma B)_t$ and $\mathcal{E}(\sigma B)$ is a martingale (@prop:itof-exp-bm), so $\mathbb{E} S_t = s_0 e^{\mu t}$.
-2. The discounted value is a $\mathbb{Q}$-local martingale. It is bounded below by $-c$, and only for this reason is it a $\mathbb{Q}$-supermartingale (@prop:qvs-supermartingale), so that $\mathbb{E}_{\mathbb{Q}} \widetilde V_T \le V_0 = 0$.
+2. The discounted value is a $\mathbb{Q}$-local martingale. It is bounded below by $-c \max(1, e^{-rT})$, and only for this reason is it a $\mathbb{Q}$-supermartingale (@prop:qvs-supermartingale), so that $\mathbb{E}_{\mathbb{Q}} \widetilde V_T \le V_0 = 0$.
 :::
 
 ::: answer chk:bsm-completeness
@@ -96,7 +96,7 @@ By @eq:ssde-gbm-solution, $\log S_T = \log s_0 + (\mu - \frac12 \sigma^2) T + \s
 ::: solution exr:bsm-wrong-vol-gain
 (a) By @thm:bsm-pde part 3 the replicating strategy from $C^\sigma$ ends at $(S_T - K)^+$. The amount $C^s - C^\sigma$ in the bond grows to $e^{rT}(C^s - C^\sigma)$, and the sum of two self-financing strategies is self-financing. After paying the call she keeps $e^{rT}(C^s - C^\sigma)$, which is positive since $C$ is strictly increasing in the volatility (@prop:bsm-implied-unique).
 
-(b) By @eq:bsm-wrong-volatility the profit $V_T - (S_T - K)^+$ is the integral of $\frac12 e^{r(T - t)} \Gamma^s_t S_t^2 (s^2 - \sigma^2) \ge 0$. For its mean, $\widetilde V_T = C^s + \int_0^T \xi \, d\widetilde S = C^s + \int_0^T \xi \sigma \widetilde S \, dW$, with $0 \le \xi \le 1$, since the call is Lipschitz with the constant $1$. Here $\mathbb{E}_{\mathbb{Q}} \int_0^T \widetilde S_t^2 \, dt < \infty$, so the integral has the mean $0$ under $\mathbb{Q}$, and $\mathbb{E}_{\mathbb{Q}} \widetilde V_T = C^s$. With $e^{-rT} \mathbb{E}_{\mathbb{Q}} (S_T - K)^+ = C^\sigma$ (@cor:bsm-price), the discounted mean profit is $C^s - C^\sigma$.
+(b) By @eq:bsm-wrong-volatility the profit $V_T - (S_T - K)^+$ is the integral of $\frac12 e^{r(T - t)} \Gamma^s_t S_t^2 (s^2 - \sigma^2) \ge 0$. For its mean, $\widetilde V_T = C^s + \int_0^T \xi \, d\widetilde S = C^s + \int_0^T \xi \sigma \widetilde S \, dW$, with $0 \le \xi \le 1$, since the payoff of the call is increasing and Lipschitz with the constant $1$. Here $\mathbb{E}_{\mathbb{Q}} \int_0^T \widetilde S_t^2 \, dt < \infty$, so the integral has the mean $0$ under $\mathbb{Q}$, and $\mathbb{E}_{\mathbb{Q}} \widetilde V_T = C^s$. With $e^{-rT} \mathbb{E}_{\mathbb{Q}} (S_T - K)^+ = C^\sigma$ (@cor:bsm-price), the discounted mean profit is $C^s - C^\sigma$.
 :::
 
 ::: solution exr:bsm-incomplete

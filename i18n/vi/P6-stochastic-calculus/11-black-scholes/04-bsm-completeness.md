@@ -1,7 +1,7 @@
 ---
 title: Tính đầy đủ
 source: content/P6-stochastic-calculus/11-black-scholes/04-bsm-completeness.md
-source_hash: "e6a68f5d"
+source_hash: "727a4d98"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.1pt" height="147.63pt" viewBox="0 0 374.1 147.63">
-<!-- figure p6-bsm-hedge from figs/P6/p6-bsm-hedge.py, function hedged; no label -->
-<metadata id="m3-figure">{"name": "p6-bsm-hedge", "source": "figs/P6/p6-bsm-hedge.py", "function": "hedged", "labels": [], "sha256": "70c1bda0ddd1a25c8163c033ede03303dcccc6e41670bf4edf9157c0d05874dd", "alt": "Two panels over the time from 0 to 1. The first one shows a random path of the stock that starts at 100, wanders a little above 100, then falls to about 83 and ends near 87, below a dashed horizontal line at 100. The second one shows two curves that almost coincide: they start near 10.5, move up and down with the stock, and fall to near 0 at the end, the solid one ending a little above the dashed one."}</metadata>
+<!-- figure p6-bsm-hedge from figs/P6/p6-bsm-hedge.py, function hedged; fig:bsm-hedge -->
+<metadata id="m3-figure">{"name": "p6-bsm-hedge", "source": "figs/P6/p6-bsm-hedge.py", "function": "hedged", "labels": ["fig:bsm-hedge"], "sha256": "42872cda2815c6446945c3ba5a0c1ed5ac69bf73a521e0db15baffaeef3962aa", "alt": "Two panels over the time from 0 to 1. The first one shows a random path of the stock that starts at 100, moves around 100, falls to about 88, comes back to 100 near the time 0.6, then falls to about 83 and ends near 87, below a dashed horizontal line at 100. The second one shows two curves that almost coincide: they start near 10.5, move up and down with the stock, and fall to near 0 at the end, the solid one ending a little above the dashed one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

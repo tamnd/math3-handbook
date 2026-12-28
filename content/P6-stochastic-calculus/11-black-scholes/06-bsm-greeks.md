@@ -39,7 +39,7 @@ The hedge of @thm:bsm-pde needs the true volatility $\sigma$. A trader who does 
 ::: proposition prop:bsm-wrong-volatility (A hedge with the wrong volatility)
 Let $h$ be convex on $(0, \infty)$ and Lipschitz with the constant $L$, for example a call or a put. Let $s > 0$, let $u$ be the function @eq:bsm-price-function with $s$ in place of $\sigma$, and let $\Gamma^s_t = \partial_{xx} u(t, S_t)$. The strategy with $V_0 = u(0, s_0)$, $\xi_t = \partial_x u(t, S_t)$ for $t < T$ and $\widetilde V_t = V_0 + \int_0^t \xi \, d\widetilde S$ is self-financing, and
 $$ V_T - h(S_T) = \frac12 \int_0^T e^{r(T - t)} \, \Gamma^s_t \, S_t^2 \, (s^2 - \sigma^2) \, dt \qquad \text{almost surely} . $$ {#eq:bsm-wrong-volatility}
-Here $\Gamma^s_t \ge 0$. So a hedge with a volatility above the true one gains, and one below it loses.
+Here $\Gamma^s_t \ge 0$. So a hedge with a volatility above the true one gains, and one below it loses, unless $h$ is affine.
 :::
 
 ::: proof

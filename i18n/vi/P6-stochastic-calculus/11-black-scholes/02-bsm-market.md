@@ -1,7 +1,7 @@
 ---
 title: Thị trường
 source: content/P6-stochastic-calculus/11-black-scholes/02-bsm-market.md
-source_hash: "fb86a3fe"
+source_hash: "7481be84"
 translator: agent
 reviewed_by: ""
 ---

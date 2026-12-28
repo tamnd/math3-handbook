@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P6-stochastic-calculus/11-black-scholes/solutions.md
-source_hash: "1e89e724"
+source_hash: "78564da2"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ reviewed_by: ""
 
 ::: answer chk:bsm-emm
 1. Dưới $\mathbb{Q}$, $e^{-rt} S_t$ là một martingale xuất phát từ $s_0$, nên $\mathbb{E}_{\mathbb{Q}} S_t = s_0 e^{rt}$. Dưới $\mathbb{P}$, $S_t = s_0 e^{\mu t} \mathcal{E}(\sigma B)_t$ và $\mathcal{E}(\sigma B)$ là một martingale (@prop:itof-exp-bm), nên $\mathbb{E} S_t = s_0 e^{\mu t}$.
-2. Giá trị chiết khấu là một $\mathbb{Q}$-martingale địa phương. Nó bị chặn dưới bởi $-c$, và chỉ vì lý do này mà nó là một $\mathbb{Q}$-martingale trên (@prop:qvs-supermartingale), nên $\mathbb{E}_{\mathbb{Q}} \widetilde V_T \le V_0 = 0$.
+2. Giá trị chiết khấu là một $\mathbb{Q}$-martingale địa phương. Nó bị chặn dưới bởi $-c \max(1, e^{-rT})$, và chỉ vì lý do này mà nó là một $\mathbb{Q}$-martingale trên (@prop:qvs-supermartingale), nên $\mathbb{E}_{\mathbb{Q}} \widetilde V_T \le V_0 = 0$.
 :::
 
 ::: answer chk:bsm-completeness
