@@ -1,0 +1,9 @@
+key: conway1985
+type: book
+authors: [J. H. Conway, R. T. Curtis, S. P. Norton, R. A. Parker, R. A. Wilson]
+title: "ATLAS of Finite Groups"
+publisher: Clarendon Press
+year: 1985
+url: https://zbmath.org/0568.20001
+open: false
+note: Tables of the characters and the maximal subgroups of 93 simple groups, with the names that are now usual.

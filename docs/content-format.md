@@ -178,7 +178,9 @@ Prove that $\operatorname{rank}(AB) \le \min(\operatorname{rank} A, \operatornam
 :::
 ```
 
-Attributes: `level` (1 to 4, printed as ★ to ★★★★, required), `lean` (true for a Lean exercise), `compute` (true for a Compute exercise), `source` (a reference key, required for level 4).
+Attributes: `level` (1 to 4, printed as ★ to ★★★★, required), `lean` (true for a Lean exercise), `compute` (true for a Compute exercise), `source` (a reference key, required for level 4), `concepts` (the concepts that the exercise trains).
+
+The attribute `concepts` is optional. It has one or more ids from `concepts/`, with commas and no spaces: `{level=2 concepts=basis,matrix-product}`. The books and the site do not print it. learn3 uses it to find exercises for a concept. Each concept has its home in the volume itself or in a prerequisite volume: `mhb check` gives C003 for an id that does not exist and C006 for a concept from another volume. An exercise with no `concepts` is correct: learn3 then uses the concept references in its text. A translation of an exercise has the same `concepts`.
 
 Solutions live in `solutions.md` of the chapter:
 

@@ -1,0 +1,15 @@
+# The labels of figs/A15/a15-cfsg-uses.py in Vietnamese.
+'the classification': 'định lý phân loại'
+'two generators': 'hai phần tử sinh'
+'solvability on pairs': 'giải được theo các cặp'
+'prime power index': 'chỉ số là lũy thừa nguyên tố'
+'4-transitive groups': 'các nhóm 4-bắc cầu'
+"Schreier's conjecture": 'giả thuyết Schreier'
+"Ore's conjecture": 'giả thuyết Ore'
+"McKay's conjecture": 'giả thuyết McKay'
+"Brauer's height zero conjecture": 'giả thuyết chiều cao 0 của Brauer'
+"Frobenius's conjecture": 'giả thuyết Frobenius'
+'isomorphism of graphs': 'đẳng cấu đồ thị'
+'sizes of bases': 'cỡ của các cơ sở'
+alt:
+  a15-cfsg-uses: 'Một hộp tô nền ở giữa có các từ định lý phân loại. Năm mũi tên đi từ đó tới các hộp bên trái: hai phần tử sinh, giải được theo các cặp, chỉ số là lũy thừa nguyên tố, các nhóm 4-bắc cầu, giả thuyết Schreier. Hộp giải được theo các cặp có viền nét đứt. Sáu mũi tên đi tới các hộp bên phải: giả thuyết Ore, giả thuyết McKay, giả thuyết chiều cao 0 của Brauer, giả thuyết Frobenius, đẳng cấu đồ thị, cỡ của các cơ sở.'

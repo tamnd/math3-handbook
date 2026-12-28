@@ -29,6 +29,7 @@ This file decides how Math 3.0 knows that a chapter and a volume are good: the m
 | S015 | Each letter of the text has a font in the books, or LaTeX in mhb/fonts.py that draws it | fault |
 | S016 | A blank line stands before each list, heading, table and quote that follows a line of a paragraph or a display: with none, pandoc prints it as text of the paragraph | fault |
 | S017 | The numbers of an ordered list run on, as 1, 2, 3 or 4, 5, 6: pandoc counts from the first number and prints 1, 2, 3, 5 as 1, 2, 3, 4 | fault |
+| S018 | No line, list item, quote or definition starts with a citation and a colon, as `- [@key, Section 3.1]: text`: pandoc reads it as a link reference definition, so the item prints empty | fault |
 
 ### Labels and references (R)
 
@@ -51,7 +52,7 @@ This file decides how Math 3.0 knows that a chapter and a volume are good: the m
 | --- | --- | --- |
 | C001 | Each bold term is the term of a concept whose home is that section | fault |
 | C002 | Each concept homed in a volume has its bold term at its home and is in the `concepts` of its chapter; a home that is not written yet is a warning | fault, warning |
-| C003 | No concept used with `[[...]]` before its home in the same volume, unless marked forward; a prerequisite volume counts as read first wherever it stands in series.yaml | fault |
+| C003 | Each `[[...]]` names a concept of the registry by its id, so that it does not print as written; no concept is used with `[[...]]` before its home in the same volume, unless marked forward; a prerequisite volume counts as read first wherever it stands in series.yaml | fault |
 | C004 | The prerequisites of a chapter in the text match the concept graph | planned |
 | C005 | The concept graph has no cycle, and each prerequisite concept exists | fault |
 | C006 | A volume uses only concepts from itself and its prerequisite volumes (forward references excepted), and no reference names a Link section | fault |

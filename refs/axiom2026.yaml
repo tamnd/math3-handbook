@@ -1,0 +1,11 @@
+key: axiom2026
+type: web
+authors: [Axiom Math]
+last_names: [Axiom Math]
+title: "Lean formalization of the classification of finite simple groups"
+publisher: GitHub
+year: 2026
+url: https://github.com/AxiomMath/CFSG
+accessed: 2026-12-28
+open: true
+note: A repository of machine-written Lean code with a claimed complete proof. It was made public in October 2026. The authors are 31 named people, and the review status is self-assessed. The project page is https://cfsg.axiommath.ai, and it reports the false step in a printed proof.

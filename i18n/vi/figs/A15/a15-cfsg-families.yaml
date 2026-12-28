@@ -1,0 +1,16 @@
+# The labels of figs/A15/a15-cfsg-families.py in Vietnamese.
+'cyclic groups': 'các nhóm cyclic'
+'$\mathbb{Z}/p$ with $p$ prime': '$\mathbb{Z}/p$ với $p$ nguyên tố'
+'alternating groups': 'các nhóm thay phiên'
+'$A_n$ with $n \ge 5$': '$A_n$ với $n \ge 5$'
+'groups of Lie type': 'các nhóm kiểu Lie'
+'classical': 'cổ điển'
+'exceptional': 'ngoại lệ'
+'twisted': 'xoắn'
+'the Tits': 'nhóm'
+'group': 'Tits'
+'sporadic groups': 'các nhóm sporadic'
+'20 in the Monster': '20 nhóm trong nhóm Quái vật'
+'6 pariahs': '6 nhóm ngoài lề'
+alt:
+  a15-cfsg-families: 'Một hình gồm các hộp xếp thành ba hàng. Hàng trên: các nhóm cyclic Z/p với p nguyên tố, và các nhóm thay phiên A_n với n ít nhất là 5. Hàng giữa: một hộp lớn có tên các nhóm kiểu Lie. Trong đó có ba hộp và một hộp nhỏ. Hộp cổ điển có các kiểu A_m, 2A_m, B_m, C_m, D_m và 2D_m. Hộp ngoại lệ có G_2, F_4, E_6, E_7 và E_8. Hộp xoắn có 2B_2, 2G_2, 2F_4, 3D_4 và 2E_6. Hộp nhỏ là nhóm Tits. Hàng dưới: một hộp có tên các nhóm sporadic, với hai hộp bên trong: 20 nhóm trong nhóm Quái vật, và 6 nhóm ngoài lề.'

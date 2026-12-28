@@ -1,7 +1,7 @@
 ---
 title: "Nhóm afin và nhóm hầu đơn"
 source: content/A15-finite-group-theory/10-onan-scott/04-onan-affine.md
-source_hash: "de60de4a"
+source_hash: "ea32901b"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Một nhóm nguyên thủy $G$ thuộc *kiểu afin* nếu đế của nó abel.
 2. Tác động lên $G/M$ là nguyên thủy theo @cor:prim-maximal. Cho $R \ne 1$ là một nhóm con chuẩn tắc của $G$. Nếu $R \cap \operatorname{Inn}(T) = 1$, thì $R$ giao hoán với mọi phần tử của $\operatorname{Inn}(T)$ theo @lem:sdp-commute. Theo @eq:gfit-inner-conjugate, một tự đẳng cấu giao hoán với mọi $c_t$ thỏa mãn $c_{\alpha(t)} = c_t$, nên $\alpha(t) = t$ với mọi $t$. Điều này cho $R = 1$, một mâu thuẫn. Vậy $R \cap \operatorname{Inn}(T) \ne 1$, và $R$ chứa nhóm đơn $\operatorname{Inn}(T)$. Do đó $\operatorname{Inn}(T)$ là nhóm con chuẩn tắc tối tiểu duy nhất, và nó là đế. Hạt nhân của tác động là một nhóm con chuẩn tắc nằm trong $M$. Nó không chứa $\operatorname{Inn}(T)$, nên nó là $1$.
 :::
 
-Một nhóm nguyên thủy thuộc *kiểu hầu đơn* nếu đế của nó là một nhóm đơn không abel. Định lý chuyển việc tìm các nhóm này thành việc tìm các nhóm con tối đại của các nhóm hầu đơn. Nó không cho danh sách nào. Chỉ với một nhóm đơn, việc này đã có thể là một công trình dài, và Chương 11 nói người ta biết những gì.
+Một nhóm nguyên thủy thuộc *kiểu hầu đơn* nếu đế của nó là một nhóm đơn không abel. Định lý chuyển việc tìm các nhóm này thành việc tìm các nhóm con tối đại của các nhóm hầu đơn. Nó không cho danh sách nào. Chỉ với một nhóm đơn, việc này đã có thể là một công trình dài, và Chương 11 chỉ cho câu trả lời đối với các nhóm con có chỉ số là lũy thừa của một số nguyên tố.
 
 Phần 2 cần giả thiết rằng $M$ không chứa $\operatorname{Inn}(T)$. Nhóm $M = A_5$ tối đại trong $S_5$, nhưng tác động của $S_5$ lên hai lớp kề của nó không trung thành.
 
