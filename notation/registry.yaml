@@ -4833,6 +4833,8 @@ symbols:
     concept: boundary
     volume: N2
     local:
+      - scope: D9/02-influences
+        meaning: 'the edge boundary of a set A of points of the cube, the edges with exactly one end in A'
       - scope: N2/16-differential-forms
         meaning: the boundary of a singular cube A, the chain of its faces with the signs (-1)^(i + alpha)
       - scope: N3
@@ -7012,6 +7014,8 @@ symbols:
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
     volume: D11
     local:
+      - scope: D9/02-influences
+        meaning: 'the number of edges of the cube with both ends in the set A, as e(A)'
       - scope: G14/07-riemann-roch-surfaces
         meaning: 'the Euler number of a surface, the alternating sum of the numbers h^j(X, \Omega_X^i), as e(X)'
       - scope: D14/05-randomized-classes
@@ -21818,4 +21822,32 @@ symbols:
   - latex: '\mathrm{IP}_{2k}'
     meaning: 'the inner product modulo 2 on 2k bits, in signs'
     concept: bent-function
+    volume: D9
+  # D9 Boolean Functions, Chapter 2
+  - latex: '\operatorname{Inf}_i[f]'
+    meaning: 'the influence of the coordinate i on f'
+    concept: influence-of-coordinate
+    volume: D9
+  - latex: '\mathbf{I}[f]'
+    meaning: 'the total influence of f, the sum of the influences of its coordinates'
+    concept: total-influence
+    volume: D9
+  - latex: '\operatorname{MaxInf}[f]'
+    meaning: 'the largest influence of a coordinate on f'
+    concept: influence-of-coordinate
+    volume: D9
+  - latex: 'D_i f'
+    meaning: 'the discrete derivative of f in the direction i'
+    concept: discrete-derivative-cube
+    volume: D9
+  - latex: 'L_i f'
+    meaning: 'the Laplacian of f in the direction i, the function f - \mathbb{E}_i f'
+    volume: D9
+  - latex: '\mathrm{Tribes}_{w, s}'
+    meaning: 'the tribes function with s tribes of w coordinates'
+    concept: tribes-function
+    volume: D9
+  - latex: '\operatorname{Var}_i f'
+    meaning: 'the variance of f in the coordinate i, a function of the other coordinates'
+    concept: influence-of-coordinate
     volume: D9

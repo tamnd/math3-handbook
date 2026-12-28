@@ -7332,3 +7332,58 @@
     vi: nguyên lý bất định trên hình lập phương Boole
   home: D9/01-fourier-expansion/07-wcub-transform
   prerequisites: [fourier-expansion-cube]
+# D9 Chapter 2 Influences and the Poincaré inequality
+- id: influence-of-coordinate
+  term:
+    en: influence of a coordinate
+    vi: độ ảnh hưởng của một tọa độ
+  forms:
+    en: [influence of the coordinate, influence, influences]
+  home: D9/02-influences/02-infl-influence
+  prerequisites: [boolean-cube]
+- id: pivotal-coordinate
+  term:
+    en: pivotal coordinate
+    vi: tọa độ then chốt
+  forms:
+    en: [pivotal coordinates]
+  home: D9/02-influences/02-infl-influence
+  prerequisites: [boolean-cube]
+- id: total-influence
+  term:
+    en: total influence
+    vi: tổng độ ảnh hưởng
+  home: D9/02-influences/02-infl-influence
+  prerequisites: [influence-of-coordinate]
+- id: discrete-derivative-cube
+  term:
+    en: discrete derivative on the cube
+    vi: đạo hàm rời rạc trên hình lập phương Boole
+  forms:
+    en: [discrete derivative, discrete derivatives]
+  home: D9/02-influences/03-infl-derivative
+  prerequisites: [fourier-expansion-cube]
+- id: poincare-inequality-cube
+  term:
+    en: Poincaré inequality on the cube
+    vi: bất đẳng thức Poincaré trên hình lập phương Boole
+  forms:
+    en: [inequality of Poincaré, Poincaré inequality]
+  home: D9/02-influences/04-infl-poincare
+  prerequisites: [total-influence, variance, fourier-weight]
+- id: edge-isoperimetric-inequality-cube
+  term:
+    en: edge isoperimetric inequality of the cube
+    vi: bất đẳng thức đẳng chu theo cạnh của hình lập phương Boole
+  forms:
+    en: [edge isoperimetric inequality]
+  home: D9/02-influences/06-infl-edges
+  prerequisites: [hypercube-graph, total-influence]
+- id: tribes-function
+  term:
+    en: tribes function
+    vi: hàm bộ lạc
+  forms:
+    en: [tribes functions]
+  home: D9/02-influences/07-infl-tribes
+  prerequisites: [boolean-cube, influence-of-coordinate]
