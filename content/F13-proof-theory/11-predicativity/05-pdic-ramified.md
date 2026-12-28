@@ -23,10 +23,10 @@ $$ \operatorname{rk}(\forall X^{\beta} F) = \operatorname{rk}(\exists X^{\beta} 
 The system is called **ramified analysis**.
 :::
 
-Read $\forall X^{\beta}$ as "for all sets of a level below $\beta$". The index starts at 1, since there is no level below 0. The free variable $X$ stands for a set that somebody gives us, so $\{ x : X(x) \}$ has level 0.
+Read $\forall X^{\beta}$ as "for all sets of a level below $\beta$". The index starts at 1, since there is no level below 0. The free variable $X$ stands for a set that somebody gives us, so $\{ x : X(x) \}$ has level 0. @fig:pdic-levels shows the levels as shelves.
 
 ::: figure fig:pdic-levels {fig=f13-pdic-levels width=0.9}
-The levels as shelves. A definition on a shelf may ask about all sets on the shelves below it, and not about its own shelf. The set $M$ of the example stands on shelf 1, because its definition asks about all sets on shelf 0. The braces show which shelves the three quantifiers speak about.
+A definition on a shelf may ask about all sets on the shelves below it, and not about its own shelf. The set $M$ of the example stands on shelf 1, because its definition asks about all sets on shelf 0. The braces show which shelves the three quantifiers speak about.
 :::
 
 ::: example ex:pdic-ranks (The multiples of 3, with levels)

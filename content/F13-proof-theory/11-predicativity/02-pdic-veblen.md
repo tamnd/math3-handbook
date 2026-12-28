@@ -2,7 +2,7 @@
 title: The functions of Veblen
 ---
 
-The table of @sec:pdic-opening has a function for each number: each one lists the ordinals that the one before it does not move. Now we want a function $\varphi_{\alpha}$ for each *ordinal* $\alpha$. What shall $\varphi_{\omega}$ list, when there is no function just before it?
+The table of @sec:pdic-opening has a function for each number: each one lists the ordinals that the one before it does not move. Now we want a function $\varphi_{\alpha}$ for each *ordinal* $\alpha$. What shall $\varphi_{\omega}$ list, when there is no function directly before it?
 
 ## All functions at once
 

@@ -69,24 +69,24 @@ In Go a code is a list of terms, and a term has two codes as its fields. The pro
 ```go file=examples/F13/veblen/code.go region=compare
 // Compare returns -1, 0 or 1 if a is smaller than b, equal to b or larger than b (alg:pdic-compare).
 func Compare(a, b Code) int {
-	for i := 0; i < len(a.terms) && i < len(b.terms); i++ {
-		if c := compareTerms(a.terms[i], b.terms[i]); c != 0 {
-			return c // the first terms that differ decide
-		}
-	}
-	return cmp.Compare(len(a.terms), len(b.terms))
+    for i := 0; i < len(a.terms) && i < len(b.terms); i++ {
+        if c := compareTerms(a.terms[i], b.terms[i]); c != 0 {
+            return c // the first terms that differ decide
+        }
+    }
+    return cmp.Compare(len(a.terms), len(b.terms))
 }
 
 // compareTerms compares two values with the three cases of prop:pdic-compare.
 func compareTerms(s, t Term) int {
-	switch c := Compare(s.Index, t.Index); {
-	case c < 0:
-		return Compare(s.Arg, single(t))
-	case c > 0:
-		return Compare(single(s), t.Arg)
-	default:
-		return Compare(s.Arg, t.Arg)
-	}
+    switch c := Compare(s.Index, t.Index); {
+    case c < 0:
+        return Compare(s.Arg, single(t))
+    case c > 0:
+        return Compare(single(s), t.Arg)
+    default:
+        return Compare(s.Arg, t.Arg)
+    }
 }
 ```
 

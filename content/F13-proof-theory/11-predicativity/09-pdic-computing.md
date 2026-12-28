@@ -29,17 +29,17 @@ By the lemma $E(x, y)$ says whether the subtree at $x$ is embeddable in the subt
 // pairs of nodes x of s and y of t, from the leaves up:
 // table[x][y] says if the subtree at x embeds in the subtree at y.
 func Embeds(s, t Tree) bool {
-	var a, b numbered
-	rootS, rootT := a.add(s), b.add(t)
-	table := make([][]bool, len(a))
-	for x := range a {
-		table[x] = make([]bool, len(b))
-		for y := range b {
-			inChild := slices.ContainsFunc(b[y], func(d int) bool { return table[x][d] })
-			table[x][y] = inChild || match(a[x], b[y], table)
-		}
-	}
-	return table[rootS][rootT]
+    var a, b numbered
+    rootS, rootT := a.add(s), b.add(t)
+    table := make([][]bool, len(a))
+    for x := range a {
+        table[x] = make([]bool, len(b))
+        for y := range b {
+            inChild := slices.ContainsFunc(b[y], func(d int) bool { return table[x][d] })
+            table[x][y] = inChild || match(a[x], b[y], table)
+        }
+    }
+    return table[rootS][rootT]
 }
 ```
 

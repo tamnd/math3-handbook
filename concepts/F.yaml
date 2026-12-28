@@ -8159,6 +8159,8 @@
   term:
     en: Γ₀
     vi: Γ₀
+  forms:
+    en: [$\Gamma_0$]
   home: F13/11-predicativity/02-pdic-veblen
   prerequisites: [veblen-function]
   mathlib: Ordinal.gamma

@@ -65,7 +65,7 @@ Let $\vdash^{\omega}_{\rho} \Gamma$. The theorem with $\beta = 0$ gives derivati
 | $\omega = \omega^1$ | 1 | formulas of level 0 | $\varphi_1(\omega) = \varepsilon_{\omega}$ |
 | $\omega^2$ | 2 | formulas of all finite levels | $\varphi_2(\omega)$ |
 
-For other bounds $\rho$ write $\rho$ in the normal form of Cantor and take away the last term first. For $\rho = \omega + 1$ the first step gives the height $\omega^{\omega}$ and cut ranks below $\omega$, and the second step gives the height $\varphi_1(\omega^{\omega}) = \varepsilon_{\omega^{\omega}}$.
+@fig:pdic-elimination shows the three rows of this table. For other bounds $\rho$ write $\rho$ in the normal form of Cantor and take away the last term first. For $\rho = \omega + 1$ the first step gives the height $\omega^{\omega}$ and cut ranks below $\omega$, and the second step gives the height $\varphi_1(\omega^{\omega}) = \varepsilon_{\omega^{\omega}}$.
 :::
 
 ::: figure fig:pdic-elimination {fig=f13-pdic-elimination width=0.98}

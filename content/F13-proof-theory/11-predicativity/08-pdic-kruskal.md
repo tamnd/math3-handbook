@@ -2,7 +2,7 @@
 title: A theorem on finite trees
 ---
 
-Play a game alone. Write down a finite rooted tree, then another one, and so on. The one rule is that no earlier tree may be embeddable in the new one. You may take trees as large as you like. Can you go on for ever? You cannot: this is the **theorem of Kruskal**. We prove it, and then we read each tree as an ordinal below $\Gamma_0$. The game is then a way down through all these ordinals.
+Play a game for one person. Write down a finite rooted tree, then another one, and so on. The one rule is that no earlier tree may be embeddable in the new one. You may take trees as large as you like. Can you go on for ever? You cannot: this is the **theorem of Kruskal**. We prove it, and then we read each tree as an ordinal below $\Gamma_0$. The game is then a way down through all these ordinals.
 
 ## Orders without infinite bad sequences
 
@@ -37,7 +37,7 @@ Let $Q$ have a quasi-order $\le$, and let each $q \in Q$ have a size $|q|$ in th
 
 *The parts.* Suppose that $p_0, p_1, \dots$ is an infinite bad sequence in $P$. Let $p_j$ be a part of $q_{n(j)}$. Choose $j$ with the least $n(j)$, and put $n = n(j)$. We claim that
 $$ q_0, \dots, q_{n - 1}, \; p_j, p_{j + 1}, p_{j + 2}, \dots $$ {#eq:pdic-smaller-sequence}
-is bad. Two of the $q$ make no good pair, and two of the $p$ make none. If $q_i \le p_l$ with $i < n$ and $l \ge j$, then $q_i \le p_l \le q_{n(l)}$ and $i < n \le n(l)$, against the choice of the $q$. So the sequence is bad. It begins with $q_0, \dots, q_{n-1}$, and at the place $n$ it has $p_j$, which is smaller than $q_n$. This is against the choice of $q_n$.
+is bad. In @fig:pdic-bad-sequence you see this for $n = 2$. Two of the $q$ make no good pair, and two of the $p$ make none. If $q_i \le p_l$ with $i < n$ and $l \ge j$, then $q_i \le p_l \le q_{n(l)}$ and $i < n \le n(l)$, against the choice of the $q$. So the sequence is bad. It begins with $q_0, \dots, q_{n-1}$, and at the place $n$ it has $p_j$, which is smaller than $q_n$. This is against the choice of $q_n$.
 :::
 
 ::: figure fig:pdic-bad-sequence {fig=f13-pdic-bad-sequence width=0.95}
@@ -76,6 +76,8 @@ Now let $f$ be an embedding and $r$ the root of $S$. For each node $x$ we have $
 
 Let $f(r)$ be the root. If $c$ is a child of $r$, then by the same argument $f$ sends the child subtree at $c$ into the subtree at $f(c)$. This lies in some child subtree $T_c$ of $T$, since $f(c)$ is not the root. If $c'$ is another child, then $c \wedge c' = r$, so $f(c) \wedge f(c')$ is the root, and $T_c$ and $T_{c'}$ are different. This is case 2.
 :::
+
+@fig:pdic-kruskal shows which of the small trees are embeddable in which.
 
 ::: figure fig:pdic-kruskal {fig=f13-pdic-kruskal width=0.95}
 The eight trees with at most four nodes, by size. A line goes from a tree up to each next larger one in which it is embeddable. The path with three nodes is not embeddable in the star with three leaves. The star with two leaves is not embeddable in the path with four nodes.

@@ -6997,6 +6997,9 @@ symbols:
     concept: hartogs-number
     volume: F3
     local:
+      - scope: F13/11-predicativity
+        meaning: 'the ordinal of a finite rooted tree T below \Gamma_0, as h(T)'
+        concept: kruskal-tree-theorem
       - scope: P5/10-gaussian-channel
         meaning: 'the differential entropy of a variable with a density, in bits, as h(X)'
         concept: differential-entropy
@@ -20190,9 +20193,9 @@ symbols:
     meaning: 'the system of ramified analysis with sets of the levels up to an ordinal \alpha, as \mathsf{RA}_\alpha'
     concept: ramified-analysis
     volume: F13
-  - latex: 'h(T)'
-    meaning: 'the ordinal of a finite rooted tree T below \Gamma_0'
-    concept: kruskal-tree-theorem
+  - latex: '\varepsilon_X'
+    meaning: 'the linear order of the expressions that sums and powers of \omega make from new signs \varepsilon_x, one for each x in a linear order X'
+    concept: ordinal-function-well-ordering-principle
     volume: F13
   # F8 Model Theory, Chapter 2
   - latex: '[X]^k'

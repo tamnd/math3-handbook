@@ -16,8 +16,9 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\varphi_{\alpha}(\beta)$ | Veblen functions; $\varphi_1(\beta) = \varepsilon_{\beta}$ | @sec:pdic-veblen |
-| $\Gamma_0$ | first $\alpha$ with $\varphi_{\alpha}(0) = \alpha$ | @sec:pdic-veblen |
+| $\Gamma_0$ | the least ordinal $\alpha$ with $\varphi_{\alpha}(0) = \alpha$ | @sec:pdic-veblen |
 | $\omega^X$, $\varepsilon_X$ | orders built from a linear order $X$ | @sec:pdic-girard-hirst |
 | $X^{\beta}$, $\forall X^{\beta}$ | variable for sets of levels below $\beta$ | @sec:pdic-ramified |
+| $\mathsf{RA}_{\alpha}$ | system of ramified analysis with sets of the levels up to $\alpha$ | @sec:pdic-gamma |
 | $\mathrm{TI}_{\sqsubset}(X)$ | induction along $\sqsubset$ for the set $X$ | @sec:pdic-gamma |
 | $h(T)$ | ordinal of the tree $T$ | @sec:pdic-kruskal |

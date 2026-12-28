@@ -23,7 +23,7 @@ In part 2 the order $\sqsubset$ has a type. Indeed, by @thm:pdic-predicative-eli
 
 This definition is made for this book. It keeps the idea of Kreisel and leaves out much: it does not ask *how* a person would come to an infinite derivation. The systems of the literature follow below. We begin with the ordinals below $\varepsilon_0$, because Peano arithmetic proves for each of them that induction works (@thm:gent-lower).
 
-*The first step.* Let $\prec$ be the order of the codes below $\varepsilon_0$. In @exr:pdic-epsilon-reachable you find a derivation of $\mathrm{TI}_\prec(X)$ of a height below $\omega \cdot 4$, and all cut ranks are below $\omega + 1$. It uses sets of level 0 and the quantifier $\forall X^1$. The height and the bound for the ranks are below $\varepsilon_0$, so $\varepsilon_0$ is reachable. With $\mathsf{PA}$ alone we could not get there. One quantifier over sets was enough.
+*The first step.* Let $\prec$ be the order of the codes below $\varepsilon_0$. In @exr:pdic-epsilon-reachable you find a derivation of $\mathrm{TI}_\prec(X)$ of a height below $\omega \cdot 4$, and all cut ranks are below $\omega + 1$. It uses sets of level 0 and the quantifier $\forall X^1$. The height and the bound for the ranks are below $\varepsilon_0$, so $\varepsilon_0$ is reachable. In $\mathsf{PA}$ itself we could not get there. One quantifier over sets was enough.
 
 ## A bound for all steps
 
@@ -47,7 +47,7 @@ Look at the numbers of the first step. There $\alpha < \omega \cdot 4$ and $\rho
 
 ## The systems of Feferman and Schütte
 
-A person writes finite proofs. For an ordinal $\alpha$, given by a code, there is a theory $\mathsf{RA}_{\alpha}$ with variables $X^{\beta}$ for $\beta \le \alpha$ and with axioms that give the sets of these levels. Now call an ordinal *predicatively provable* if it comes from 0 by the rule: if $\alpha$ is predicatively provable, and if $\mathsf{RA}_{\alpha}$ proves for a computable linear order that each nonempty set of level 0 has a first member, then the type of this order is predicatively provable. This is the rule of Kreisel, as Feferman states it [@feferman2005].
+A person writes finite proofs. For an ordinal $\alpha$, given by a code, there is a theory $\mathsf{RA}_{\alpha}$ with variables $X^{\beta}$ for $\beta \le \alpha$ and with axioms that give the sets of these levels. Now call an ordinal *predicatively provable* if it comes from 0 by the following rule. Let $\alpha$ be predicatively provable, and let $\mathsf{RA}_{\alpha}$ prove for a computable linear order that each nonempty set of level 0 has a first member. Then the type of this order is predicatively provable. This is the rule of Kreisel, as Feferman states it [@feferman2005].
 
 ::: theorem thm:pdic-gamma-lower (Feferman and Schütte: the exact limit) {lean="none: stated without proof"}
 The first ordinal that is not predicatively provable is $\Gamma_0$.

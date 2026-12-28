@@ -123,7 +123,7 @@ Let $\varepsilon_X$ be the order of the expressions that sums and powers of $\om
 ::: theorem thm:pdic-well-ordering-principles (The principles for ε and φ) {lean="none: stated without proof"}
 Over $\mathsf{RCA}_0$:
 
-1. "if $X$ is a well-order, then $\varepsilon_X$ is a well-order" is equivalent to "for each set $Y$ there is the set of all pairs $(n, i)$ such that $n$ is in the $i$-th jump of $Y$";
+1. "if $X$ is a well-order, then $\varepsilon_X$ is a well-order" is equivalent to "each set $Y$ has the set of all pairs $(n, i)$ with $n$ in the $i$-th jump of $Y$";
 2. "if $X$ is a well-order, then $\varphi_X(0)$ is a well-order" is equivalent to $\mathsf{ATR}_0$.
 :::
 
