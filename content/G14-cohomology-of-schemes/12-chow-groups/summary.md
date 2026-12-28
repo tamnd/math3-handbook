@@ -18,5 +18,5 @@ title: Summary
 | $[V]$, $[Z]$, $[\mathcal{F}]_k$ | cycle of a subvariety, scheme, sheaf | @sec:chgr-cycles |
 | $\operatorname{ord}_V(r)$, $\operatorname{div}_W(r)$ | order and divisor of a function | @sec:chgr-cycles |
 | $\operatorname{Rat}_k(X)$, $\alpha \sim \beta$ | rational equivalence | @sec:chgr-cycles |
-| $f_\ast$, $f^\ast$, $\deg$ | push-forward, flat pull-back, degree | @sec:chgr-functoriality |
+| $f_\ast\alpha$, $f^\ast\alpha$, $\deg(\alpha)$ | push-forward, flat pull-back, degree | @sec:chgr-functoriality |
 | $c_1(\mathcal{L}) \cap \alpha$, $D \cdot \alpha$ | first Chern class on a cycle | @sec:chgr-first-chern |

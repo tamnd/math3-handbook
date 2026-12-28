@@ -12,4 +12,4 @@ Chapter 13 gives Chern classes of vector bundles and the product of cycles on a 
 
 ## Other books
 
-The Stacks project proves the same theorems over more general bases, and it shows the commutation with symbols in place of blow-ups [@stacksproject2026, Tag 02P4]. @exr:chgr-tame follows its key lemma [@stacksproject2026, Tag 0EAX] in a special case. For many geometric examples read Eisenbud and Harris [@eisenbudharris2016].
+The Stacks project proves the same theorems over more general bases, and it shows the commutation with symbols in place of blow-ups [@stacksproject2026, Tag 02P4]. @exr:chgr-tame is a special case of a lemma there [@stacksproject2026, Tag 0EAX]. For many geometric examples read Eisenbud and Harris [@eisenbudharris2016].

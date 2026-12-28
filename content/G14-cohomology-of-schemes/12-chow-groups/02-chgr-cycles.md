@@ -55,6 +55,7 @@ Let $W$ be a variety, and for a subvariety $V$ of codimension $1$ put $\operator
 3. Let $\nu : \widetilde{W} \to W$ be the normalization. Then
 $$ \operatorname{ord}_V(r) = \sum_{\widetilde{V}}\,[K(\widetilde{V}) : K(V)]\,v_{\widetilde{V}}(r) , $$ {#eq:chgr-normal-order}
 where $\widetilde{V}$ runs through the finitely many subvarieties of $\widetilde{W}$ with $\nu(\widetilde{V}) = V$ of codimension $1$, and $v_{\widetilde{V}}$ is the valuation of the discrete valuation ring $\mathcal{O}_{\widetilde{W},\widetilde{V}}$. In particular $\operatorname{ord}_V = v_V$ if $W$ is normal.
+
 4. If $r$ is algebraic over $K$, then $\operatorname{ord}_V(r) = 0$ for all $V$.
 :::
 

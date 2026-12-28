@@ -89,6 +89,7 @@ Let $f : X \to Y$ be flat of relative dimension $n$.
 2. Let $W \subseteq Y$ be a subvariety, $r \in K(W)^\times$ and $[f^{-1}(W)] = \sum_i m_i[X_i]$. Let $r_i$ be the image of $r$ in $K(X_i)$. Then
 $$ f^\ast\operatorname{div}_W(r) = \sum_i m_i\operatorname{div}_{X_i}(r_i) . $$ {#eq:chgr-pull-div}
 So $f^\ast$ is defined as a homomorphism $A_k(Y) \to A_{k+n}(X)$.
+
 3. Let $h : S \to Y$ be a proper morphism and $S' = S \times_Y X$, with the projections $f' : S' \to S$ and $h' : S' \to X$. Then $f'$ is flat of relative dimension $n$, $h'$ is proper, and $f^\ast h_\ast = h'_\ast f'^\ast$ on $Z_k(S)$.
 :::
 
