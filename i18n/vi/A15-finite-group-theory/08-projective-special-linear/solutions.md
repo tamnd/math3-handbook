@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:pslq-opening
 1. Có $(25 - 1)(25 - 5)/4 = 120$ ma trận. Vì $M$ và $-M$ cho cùng một ánh xạ, có 60 ánh xạ.
-2. Sáu phần tử, là mọi lũy thừa khác 1. Mỗi 7-nhóm con Sylow chứa sáu phần tử cấp 7, và hai nhóm con khác nhau không có chung phần tử nào như thế. Vậy có $48/6 = 8$ 7-nhóm con Sylow.
+2. Sáu phần tử, là mọi lũy thừa khác 1. Mỗi 7-nhóm con Sylow chứa sáu phần tử cấp 7, và hai nhóm con khác nhau không có chung phần tử nào như thế. Vậy số 7-nhóm con Sylow là $48/6 = 8$.
 3. Ba vectơ khác không trong hạt nhân của $f$.
 :::
 
@@ -122,7 +122,7 @@ Nếu $q$ chẵn, mỗi phần tử là một bình phương, và có một lớ
 
     *Cấp 2.* Lúc này $g(v) = v + f(v)a$. Các điểm bất động là ba vectơ trong $\ker f$. Các mặt phẳng được $g$ giữ cố định là các mặt phẳng chứa $a$, và có ba mặt phẳng như thế. Điểm $\langle a \rangle$ nằm trong cả ba mặt phẳng. Một điểm bất động khác $\langle b \rangle$ chỉ nằm trong một mặt phẳng trong số đó, là $\langle a, b \rangle = \ker f$. Vậy có $3 + 1 + 1 = 5$ cờ.
 
-    *Các cặp.* Mỗi nhóm trong 21 2-nhóm con Sylow có 8 phần tử, nên có $21 \cdot 8 = 168$ cặp. Đếm theo cách kia, ta được $1 \cdot 21 + 21 \cdot 5 + 42 \cdot 1 = 168$.
+    *Các cặp.* Có 21 nhóm $P$, và mỗi nhóm có 8 phần tử, nên có $21 \cdot 8 = 168$ cặp. Đếm theo cách kia, ta được $1 \cdot 21 + 21 \cdot 5 + 42 \cdot 1 = 168$.
 :::
 
 ::: solution exr:pslq-a5-iwasawa
@@ -179,7 +179,7 @@ Cho $G = \mathrm{PSL}_2(9)$.
 ::: solution exr:pslq-subgroups-seven
 Cho $G = \mathrm{GL}_3(2)$, và cho $H$ là một nhóm con.
 
-*Trường hợp 1: 7 chia hết $|H|$.* Nếu $H$ chỉ có một 7-nhóm con Sylow $P$, thì $P \le H \le N_G(P)$, và $N_G(P)$ có cấp 21. Vậy $H = P$ hoặc $H = N_G(P)$. Nếu không, $H$ có 8 7-nhóm con Sylow, và 8 chia hết $|H|$. Vậy $|H| = 56$ hoặc $168$. Một nhóm con chỉ số 3 sẽ cho một đồng cấu không tầm thường từ nhóm đơn $G$ đến $S_3$, và không có đồng cấu nào như thế. Vậy $H = G$. Các nhóm $P$ liên hợp với nhau, và các chuẩn hóa tử của chúng cũng vậy. Mỗi loại có 8 nhóm.
+*Trường hợp 1: 7 chia hết $|H|$.* Nếu $H$ chỉ có một 7-nhóm con Sylow $P$, thì $P \le H \le N_G(P)$, và $N_G(P)$ có cấp 21. Vậy $H = P$ hoặc $H = N_G(P)$. Nếu không, $H$ có tám 7-nhóm con Sylow, và 8 chia hết $|H|$. Vậy $|H| = 56$ hoặc $168$. Một nhóm con chỉ số 3 sẽ cho một đồng cấu không tầm thường từ nhóm đơn $G$ đến $S_3$, và không có đồng cấu nào như thế. Vậy $H = G$. Các nhóm $P$ liên hợp với nhau, và các chuẩn hóa tử của chúng cũng vậy. Mỗi loại có 8 nhóm.
 
 *Trường hợp 2: 7 không chia hết $|H|$.* Khi đó $|H|$ chia hết 24. Ta xét các quỹ đạo của $H$ trên bảy vectơ khác không. Độ dài của chúng chia hết 24 và khác 7. Giả sử $H$ không giữ cố định vectơ khác không nào. Tổng các độ dài là 7, nên có một độ dài lẻ, và nó bằng 3. Cho $\{a, b, c\}$ là quỹ đạo này. Khi đó $H$ giữ cố định $a + b + c$, nên $a + b + c = 0$. Do đó $\{0, a, b, c\}$ là một mặt phẳng được $H$ giữ cố định.
 

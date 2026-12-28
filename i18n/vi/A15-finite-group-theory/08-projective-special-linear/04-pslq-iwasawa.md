@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một nhóm con chuẩn tắc của một nhóm nguyên thủy thì bắc cầu, hoặc giữ cố định mọi điểm. Đó là một hạn chế mạnh, nhưng $S_4$ nguyên thủy mà không đơn. Năm 1941, Iwasawa tìm ra thông tin bổ sung nào cho ta tính đơn: một nhóm con chuẩn tắc abel của nhóm con ổn định của một điểm, có đủ nhiều nhóm con liên hợp [@iwasawa1941]. Ta gọi phát biểu tổng quát nằm sau chứng minh của ông là **bổ đề Iwasawa**.
+Một nhóm con chuẩn tắc của một nhóm nguyên thủy thì bắc cầu, hoặc giữ cố định mọi điểm. Đó là một ràng buộc mạnh, nhưng $S_4$ nguyên thủy mà không đơn. Năm 1941, Iwasawa tìm ra thông tin bổ sung nào cho ta tính đơn: một nhóm con chuẩn tắc abel của nhóm con ổn định của một điểm, có đủ nhiều nhóm con liên hợp [@iwasawa1941]. Ta gọi phát biểu tổng quát nằm sau chứng minh của ông là **bổ đề Iwasawa**.
 
 ::: lemma lem:pslq-iwasawa (Bổ đề Iwasawa) {lean="none: Mathlib có MulAction.IwasawaStructure, và liên kết chưa được tạo"}
 Cho $G$ là một nhóm tác động nguyên thủy lên một tập $X$, với hạt nhân $K = \{g \in G : gy = y \text{ với mọi } y \in X\}$. Cho $x \in X$, và cho $A$ là một nhóm con chuẩn tắc của nhóm con ổn định $G_x$. Giả sử rằng

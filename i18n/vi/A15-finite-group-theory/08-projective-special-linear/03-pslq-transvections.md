@@ -70,7 +70,7 @@ $$
 Nhắc lại rằng $[x, y] = xyx^{-1}y^{-1}$, và một [[perfect-group|nhóm hoàn hảo]] là một nhóm được sinh bởi các hoán tử của nó.
 
 ::: theorem thm:pslq-perfect (Nhóm tuyến tính đặc biệt là nhóm hoàn hảo) {lean="none: không có trong Mathlib ở mức tổng quát này"}
-1. Nếu $n \ge 3$, thì hai phép co dịch bất kỳ liên hợp trong $\mathrm{SL}_n(q)$.
+1. Nếu $n \ge 3$, thì hai phép co dịch bất kỳ liên hợp với nhau trong $\mathrm{SL}_n(q)$.
 2. Nếu $n \ge 3$, hoặc $n = 2$ và $q \ge 4$, thì $\mathrm{SL}_n(q)$ là nhóm hoàn hảo, và $\mathrm{PSL}_n(q)$ cũng vậy.
 3. Các nhóm $\mathrm{SL}_2(2)$ và $\mathrm{SL}_2(3)$ không hoàn hảo.
 :::
