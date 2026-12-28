@@ -71,7 +71,7 @@ title: Solutions
 ::: solution exr:sdua-quintic
 *Part 1.* By @eq:sdua-hypersurface $\omega^\circ_C \cong \mathcal{O}_C(5 - 3) = \mathcal{O}_C(2)$. So $H^1(\mathcal{O}_C(m))$ is dual to $H^0(\mathcal{O}_C(2 - m))$, and $m' = 2 - m$.
 
-*Part 2.* By @thm:cpsp-intersection $h^0(\mathcal{O}_C(m))$ is the number of the forms of degree $m$ minus the number of the forms of degree $m - 5$. For $m = 0, 1, 2, 3, 4$ this is $1, 3, 6, 10, 15$. For $m \geq 3$ it is $\binom{m+2}{2} - \binom{m-3}{2} = 5m - 5$, where the second term is $0$ for $m = 3$ and $m = 4$. For $m < 0$ it is $0$. By part 1 $h^1(\mathcal{O}_C(m)) = h^0(\mathcal{O}_C(2 - m))$. This is $0$ for $m \geq 3$, then $1, 3, 6$ for $m = 2, 1, 0$, and $5(2 - m) - 5 = 5 - 5m$ for $m \leq -1$.
+*Part 2.* By @thm:cpsp-intersection $h^0(\mathcal{O}_C(m))$ is the dimension of the space of forms of degree $m$ minus the dimension of the space of forms of degree $m - 5$. For $m = 0, 1, 2, 3, 4$ this is $1, 3, 6, 10, 15$. For $m \geq 3$ it is $\binom{m+2}{2} - \binom{m-3}{2} = 5m - 5$, where the second term is $0$ for $m = 3$ and $m = 4$. For $m < 0$ it is $0$. By part 1 $h^1(\mathcal{O}_C(m)) = h^0(\mathcal{O}_C(2 - m))$. This is $0$ for $m \geq 3$, then $1, 3, 6$ for $m = 2, 1, 0$, and $5(2 - m) - 5 = 5 - 5m$ for $m \leq -1$.
 :::
 
 ::: solution exr:sdua-point-extension

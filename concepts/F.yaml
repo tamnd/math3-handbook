@@ -8210,6 +8210,50 @@
     en: [theorem of Kruskal]
   home: F13/11-predicativity/08-pdic-kruskal
   prerequisites: [well-quasi-order, higman-lemma, rooted-tree]
+- id: inductive-definition
+  term:
+    en: inductive definition
+    vi: định nghĩa quy nạp
+  forms:
+    en: [inductive definitions]
+  home: F13/12-beyond-predicativity/02-impd-inductive
+  prerequisites: [ordinal, transfinite-induction]
+  mathlib: OrderHom.lfp
+- id: theory-id1
+  term:
+    en: theory of one inductive definition
+    vi: lý thuyết một định nghĩa quy nạp
+  home: F13/12-beyond-predicativity/02-impd-inductive
+  prerequisites: [inductive-definition, peano-arithmetic]
+- id: accessible-part
+  term:
+    en: accessible part
+    vi: phần đạt tới được
+  forms:
+    en: [accessible parts]
+  home: F13/12-beyond-predicativity/02-impd-inductive
+  prerequisites: [inductive-definition, well-founded-relation]
+- id: collapsing-function
+  term:
+    en: ordinal collapsing function
+    vi: hàm thu gọn số thứ tự
+  forms:
+    en: [ordinal collapsing functions, collapsing function, collapsing functions]
+    vi: [hàm thu gọn]
+  home: F13/12-beyond-predicativity/03-impd-collapsing
+  prerequisites: [veblen-function, epsilon-number, gamma-zero]
+- id: bachmann-howard-ordinal
+  term:
+    en: Bachmann-Howard ordinal
+    vi: số thứ tự Bachmann-Howard
+  home: F13/12-beyond-predicativity/03-impd-collapsing
+  prerequisites: [collapsing-function]
+- id: pi11-comprehension
+  term:
+    en: Π¹₁ comprehension
+    vi: tiên đề nội hàm Π¹₁
+  home: F13/12-beyond-predicativity/07-impd-pi11
+  prerequisites: [second-order-arithmetic, inductive-definition]
 - id: orderable-group
   term:
     en: orderable group

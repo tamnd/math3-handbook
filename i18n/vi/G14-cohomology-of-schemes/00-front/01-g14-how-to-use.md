@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G14-cohomology-of-schemes/00-front/01-g14-how-to-use.md
-source_hash: "86cc2427"
+source_hash: "a263da35"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,9 +59,9 @@ Cuốn sách dành cho học viên cao học, và cho người lớn tự học.
 Bạn cần các phần sau của những cuốn trước.
 
 - Từ G13 Lược đồ: các Chương từ 1 đến 11, tức lộ trình đến cuốn sách này mà G13 nêu ra. Hãy đọc cả các Mục 12.4 về đa tạp Grassmann, 12.5 về không gian tiếp xúc và 12.7 về các họ xem như hàm tử. Những chương bạn sẽ mở ra thường xuyên nhất là Chương 8 về bó tựa mạch lạc, Chương 9 về phân thớ đường, Chương 10 về vi phân và Chương 11 về cấu xạ phẳng.
-- Từ A10 Đại số đồng điều: các Mục 1.2, 1.3, 1.6 và 2.7 về phức và giới hạn, và Mục 3.5 về vật nội xạ. Phần chính là các Mục từ 4.2 đến 4.8 về hàm tử dẫn xuất và đối đồng điều của bó, và từ 5.2 đến 5.6 về Tor, Ext và phức Koszul. Hãy đọc cả các Mục 5.8 và 5.9 về các syzygy và công thức Künneth, từ 8.2 đến 8.5 về dãy phổ, và 10.2, 10.3 và 10.7 về những ứng dụng đầu tiên của dãy phổ.
+- Từ A10 Đại số đồng điều: các Mục 1.2, 1.3, 1.6 và 2.7 về phức và giới hạn, và các Mục từ 3.3 đến 3.5 về giải thức và vật nội xạ. Phần chính là các Mục từ 4.2 đến 4.8 về hàm tử dẫn xuất và đối đồng điều của bó, và từ 5.2 đến 5.6 về Tor, Ext và phức Koszul. Hãy đọc cả các Mục 5.8 và 5.9 về các syzygy và công thức Künneth, từ 8.2 đến 8.5 về dãy phổ, và 10.2, 10.3 và 10.7 về những ứng dụng đầu tiên của dãy phổ.
 - Từ A7 Đại số giao hoán: các Mục 4.4 về iđêan nguyên tố liên kết, 6.6 và từ 7.2 đến 7.6 về số chiều, và 8.4 và 8.5 về đầy đủ hóa. Các Mục từ 9.2 đến 9.7 là về hàm Hilbert. Hãy đọc cả các Mục 10.3 và 10.4 về vành định giá rời rạc và miền Dedekind, từ 11.3 đến 11.8 về vành địa phương chính quy, và từ 12.2 đến 12.8 về tính phẳng.
-- Từ A6 Môđun: các Mục 7.2 về tiêu chuẩn Baer, 8.3 về lũy thừa ngoài, 9.3 và 9.4 về độ dài, và 12.3 về bổ đề Nakayama.
+- Từ A6 Môđun: các Mục 7.2 về tiêu chuẩn Baer, 8.3 và 8.4 về lũy thừa ngoài và định thức, 9.3 và 9.4 về độ dài, và 12.3 về bổ đề Nakayama.
 - Từ G7 Đa tạp đại số: Mục 5.6 về định lý Bertini, các Mục 7.4 và 7.7 về định lý Bézout và bậc, và các Mục từ 8.6 đến 8.9 về định lý Riemann-Roch và các phủ của đường cong. Hãy đọc cả Mục 9.6 về giống của một đường cong kỳ dị, và các Mục 11.4 và 11.6 về các đường thẳng của một mặt bậc ba.
 
 Bó, thớ của bó và bó hóa nằm trong F6 Lý thuyết phạm trù, các Mục từ 12.3 đến 12.6. Các phần của G7 cần từ Chương 5 trở đi. Nếu bạn chỉ muốn học về lược đồ afin và đối đồng điều Čech, hoặc lý thuyết về các họ, bạn có thể bắt đầu mà không cần các phần đó.

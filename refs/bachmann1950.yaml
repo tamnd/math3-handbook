@@ -1,0 +1,10 @@
+key: bachmann1950
+type: article
+authors: [Heinz Bachmann]
+title: Die Normalfunktionen und das Problem der ausgezeichneten Folgen von Ordnungszahlen
+journal: Vierteljahrsschrift der Naturforschenden Gesellschaft in Zürich
+volume: 95
+year: 1950
+pages: 115-147
+open: false
+note: Uses uncountable ordinals as indices for a long hierarchy of functions on the countable ordinals. Zentralblatt has it as Zbl 0041.02103. An English translation is arXiv 1903.04609.

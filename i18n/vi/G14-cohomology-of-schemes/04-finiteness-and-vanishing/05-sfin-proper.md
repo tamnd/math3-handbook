@@ -16,7 +16,7 @@ Cách làm này dùng được trên mỗi lược đồ Noether. Phương pháp
 Cho $X$ là một lược đồ Noether và $\mathcal{C}$ là một lớp các bó mạch lạc trên $X$, đóng với các đẳng cấu. Giả sử:
 
 - (a) Bó $0$ thuộc $\mathcal{C}$. Nếu hai trong ba bó của một dãy khớp $0 \to \mathcal{F}' \to \mathcal{F} \to \mathcal{F}'' \to 0$ các bó mạch lạc thuộc $\mathcal{C}$ thì bó thứ ba cũng thuộc $\mathcal{C}$.
-- (b) Với mỗi lược đồ con đóng nguyên $Z$ của $X$ có điểm tổng quát $\eta$, một bó $\mathcal{G}$ nào đó trong $\mathcal{C}$ có các tính chất sau: $\operatorname{Supp}\mathcal{G} \subseteq Z$, thớ $\mathcal{G}_\eta$ bị iđêan cực đại của $\mathcal{O}_{X, \eta}$ triệt tiêu, và $\dim_{\kappa(\eta)}\mathcal{G}_\eta = 1$.
+- (b) Với mỗi lược đồ con đóng nguyên $Z$ của $X$ có điểm tổng quát $\eta$, một bó $\mathcal{G}$ nào đó trong $\mathcal{C}$ có các tính chất sau: $\operatorname{Supp}\mathcal{G} \subseteq Z$, thớ $\mathcal{G}_\eta$ bị iđêan tối đại của $\mathcal{O}_{X, \eta}$ triệt tiêu, và $\dim_{\kappa(\eta)}\mathcal{G}_\eta = 1$.
 
 Khi đó $\mathcal{C}$ chứa mọi bó mạch lạc trên $X$.
 :::
