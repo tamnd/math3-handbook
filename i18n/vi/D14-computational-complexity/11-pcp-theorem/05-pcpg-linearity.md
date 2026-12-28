@@ -1,7 +1,7 @@
 ---
 title: "Hàm này có tuyến tính không?"
 source: content/D14-computational-complexity/11-pcp-theorem/05-pcpg-linearity.md
-source_hash: "4ac0f113"
+source_hash: "794f4f8e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $k \geq 1$. Các điểm là các từ trong $\mathbb{F}_2^k$, được cộ
 
 *Khoảng cách* $\mathrm{dist}(f, g)$ giữa hai hàm là tỉ lệ các điểm mà tại đó hai hàm khác nhau. Nếu $\alpha \neq \beta$, thì $\alpha \cdot x$ và $\beta \cdot x$ khác nhau tại đúng một nửa số điểm $x$, vì $(\alpha + \beta) \cdot x$ có giá trị $1$ tại một nửa số điểm đó. Vậy hai hàm tuyến tính khác nhau có khoảng cách $\frac12$. Ta viết $\mathrm{dist}(f)$ cho khoảng cách từ $f$ tới một hàm tuyến tính gần nhất.
 
-[[linearity-test|**Phép kiểm tra tính tuyến tính**]] chọn $x$ và $y$ độc lập theo phân phối đều, đọc $f(x)$, $f(y)$ và $f(x + y)$, và bác bỏ nếu $f(x) + f(y) \neq f(x + y)$. Phép kiểm tra này luôn chấp nhận các hàm tuyến tính. Phép kiểm tra bác bỏ một hàm ở xa mọi hàm tuyến tính với xác suất bao nhiêu?
+**Phép kiểm tra tính tuyến tính** chọn $x$ và $y$ độc lập theo phân phối đều, đọc $f(x)$, $f(y)$ và $f(x + y)$, và bác bỏ nếu $f(x) + f(y) \neq f(x + y)$. Phép kiểm tra này luôn chấp nhận các hàm tuyến tính. Phép kiểm tra bác bỏ một hàm ở xa mọi hàm tuyến tính với xác suất bao nhiêu?
 
 ## Hệ số Fourier
 
@@ -38,7 +38,7 @@ Chỉ còn lại các số hạng có $\alpha = \beta = \gamma$. Đây là @eq:p
 $$ 1 - 2\delta = \sum_\alpha \hat f(\alpha) \, \hat f(\alpha)^2 \leq \max_\alpha \hat f(\alpha) \cdot \sum_\alpha \hat f(\alpha)^2 = 1 - 2 \, \mathrm{dist}(f) . $$
 :::
 
-Đây là [[blr-theorem|**định lý Blum-Luby-Rubinfeld**]]. Phép kiểm tra này có từ bài báo [@blumlubyrubinfeld1993], và chứng minh bằng các hệ số Fourier có từ bài báo [@bellareetal1996]. Định lý đúng với mọi $f$. Nếu phép kiểm tra bác bỏ với xác suất nhiều nhất là $1$ phần $20$, thì có một hàm tuyến tính trùng với $f$ tại ít nhất $95$ phần trăm số điểm, với mỗi $k$.
+Đây là **định lý Blum-Luby-Rubinfeld**. Phép kiểm tra này có từ bài báo [@blumlubyrubinfeld1993], và chứng minh bằng các hệ số Fourier có từ bài báo [@bellareetal1996]. Định lý đúng với mọi $f$. Nếu phép kiểm tra bác bỏ với xác suất nhiều nhất là $1$ phần $20$, thì có một hàm tuyến tính trùng với $f$ tại ít nhất $95$ phần trăm số điểm, với mỗi $k$.
 
 Trong chương trình, một bảng là một slice có $2^k$ bit, và một điểm $x$ là số có các chữ số nhị phân $x_1, x_2, \dots$, trong đó chữ số thấp nhất đứng đầu. Khi đó `x^y` là tổng của hai điểm, và `OnesCount(alpha&x)&1` là $\alpha \cdot x$. Hàm thứ hai trả về các số nguyên $2^k \hat f(\alpha)$.
 

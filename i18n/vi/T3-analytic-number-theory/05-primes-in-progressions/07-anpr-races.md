@@ -1,7 +1,7 @@
 ---
 title: "Các cuộc đua"
 source: content/T3-analytic-number-theory/05-primes-in-progressions/07-anpr-races.md
-source_hash: "0af9a1a5"
+source_hash: "3d9d46ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Cho các số nguyên tố chạy đua trong hai đội, lớp 1 và lớp 3 mod
 | $10^5$ | 4 783 | 4 808 | 25 |
 | $10^6$ | 39 175 | 39 322 | 147 |
 
-Việc so sánh các số $\pi(x; q, a)$ của nhiều lớp là một [[prime-number-race|**cuộc đua số nguyên tố**]]. @fig:anpr-race cho thấy cuộc đua này.
+Việc so sánh các số $\pi(x; q, a)$ của nhiều lớp là một **cuộc đua số nguyên tố**. @fig:anpr-race cho thấy cuộc đua này.
 
 ::: figure fig:anpr-race {fig=t3-anpr-race width=0.95}
 Hiệu $\pi(x; 4, 3) - \pi(x; 4, 1)$ với $x \le 10^6$. Ở phía trên trục, lớp 3 dẫn trước. Hai dấu chỉ hai khoảng đầu tiên trong đó lớp 1 dẫn đầu, tại $26\,861$ và từ $616\,841$.

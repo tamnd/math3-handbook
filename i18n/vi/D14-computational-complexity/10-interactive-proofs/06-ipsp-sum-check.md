@@ -1,7 +1,7 @@
 ---
 title: "Giao thức kiểm tra tổng"
 source: content/D14-computational-complexity/10-interactive-proofs/06-ipsp-sum-check.md
-source_hash: "1ac92d97"
+source_hash: "f7c26bec"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Cho $g$ là một đa thức trên $\mathbb{F}_p$ có $n$ biến với bậc nhi
 2. Nếu tổng không phải là $c$, thì với mỗi bên chứng minh, bộ kiểm chứng chấp nhận với xác suất nhiều nhất là $\frac{nd}{p}$.
 :::
 
-Đây là [[sum-check-protocol|**giao thức kiểm tra tổng**]] của C. Lund, L. Fortnow, H. Karloff và N. Nisan [@lund1992].
+Đây là **giao thức kiểm tra tổng** của C. Lund, L. Fortnow, H. Karloff và N. Nisan [@lund1992].
 
 ::: proof
 *Giao thức.* Đặt $c_0 = c$. Trong vòng $i$, các điểm $r_1, \dots, r_{i-1}$ đã biết, và khẳng định hiện tại là đa thức
@@ -45,7 +45,7 @@ Phần thứ nhất cho thấy $\tilde{s}_i - s_i$ không phải là đa thức 
 
 ## Một công thức trở thành một đa thức
 
-Phép [[arithmetization|**số học hóa**]] một công thức thay các giá trị chân lý bằng các số, với $1$ cho đúng và $0$ cho sai. Biến $x_i$ vẫn là $x_i$, và
+Phép **số học hóa** một công thức thay các giá trị chân lý bằng các số, với $1$ cho đúng và $0$ cho sai. Biến $x_i$ vẫn là $x_i$, và
 $$ \lnot a \mapsto 1 - a , \qquad a \land b \mapsto a b , \qquad a \lor b \mapsto a + b - ab = 1 - (1-a)(1-b) . $$ {#eq:ipsp-arithmetic}
 Kết quả $\hat\varphi$ là một đa thức có giá trị của $\varphi$ tại mỗi điểm của $\{0, 1\}^n$. Đa thức này cũng có giá trị tại mọi điểm khác của $\mathbb{F}_p^n$. Một mệnh đề tuyển đóng góp bậc $1$ theo mỗi biến có trong mệnh đề đó, nếu không có biến nào xuất hiện hai lần. Vậy với một CNF có $m$ mệnh đề tuyển, $\hat\varphi$ có bậc nhiều nhất là $m$ theo mỗi biến. Bộ kiểm chứng thay các số vào rồi tính, và không khai triển tích.
 

@@ -1,7 +1,7 @@
 ---
 title: "Các lớp không gian"
 source: content/D14-computational-complexity/03-space-complexity/02-spcx-classes.md
-source_hash: "679fc84c"
+source_hash: "60cfceee"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Một máy theo @def:tihi-machine đọc đầu vào trên một băng riêng. V
 ::: definition def:spcx-space (Không gian) {lean="none: Mathlib không đếm số ô của các máy như thế này"}
 Cho $S \colon \mathbb{N} \to \mathbb{N}$ là một hàm với $S(n) \geq 1$. Ta nói một máy, có đoán hoặc không đoán, *dùng không gian* $S$ nếu với mỗi đầu vào có độ dài $n$ bất kỳ, mọi nhánh đều dừng và tới không quá $S(n)$ ô của các băng làm việc, tính chung cho tất cả các băng. Các ô của băng đầu vào không được tính. Nếu máy có một băng đầu ra, các ô của băng này cũng không được tính, vì máy không thể đọc lại chúng.
 
-[[space-class|**Lớp không gian**]] $\mathrm{SPACE}(S)$ là lớp gồm mọi tập được một máy tất định quyết định trong không gian $c \, S$ với một hằng số $c$. Với các máy không tất định, lớp này là $\mathrm{NSPACE}(S)$.
+**Lớp không gian** $\mathrm{SPACE}(S)$ là lớp gồm mọi tập được một máy tất định quyết định trong không gian $c \, S$ với một hằng số $c$. Với các máy không tất định, lớp này là $\mathrm{NSPACE}(S)$.
 :::
 
 Một máy không tất định chấp nhận nếu ít nhất một trong các nhánh của máy chấp nhận (@def:tihi-ntime).
@@ -26,7 +26,7 @@ Một máy thứ hai $R'$ giữ số các chữ số $0$ ở dạng nhị phân.
 
 ## Cấu hình
 
-Một máy biết những gì tại một thời điểm? Tất cả nằm trong một *cấu hình*: trạng thái, nội dung của các băng làm việc và vị trí của mọi đầu đọc. Đầu vào không phải là một phần của cấu hình, vì đầu vào không thay đổi. Nếu máy có một băng đầu ra, nội dung và đầu đọc của băng này cũng không phải là một phần của cấu hình, vì máy không thể đọc lại chúng. Với một đầu vào $x$, các cấu hình là các đỉnh của một đồ thị có hướng, gọi là [[configuration-graph|**đồ thị cấu hình**]] của máy trên $x$. Có một cạnh từ $C$ tới $D$ nếu một bước dẫn từ $C$ tới $D$. Máy chấp nhận $x$ khi và chỉ khi đồ thị này có một đường đi từ cấu hình đầu tới một cấu hình chấp nhận. @fig:spcx-configurations cho thấy một phần của một đồ thị như vậy.
+Một máy biết những gì tại một thời điểm? Tất cả nằm trong một *cấu hình*: trạng thái, nội dung của các băng làm việc và vị trí của mọi đầu đọc. Đầu vào không phải là một phần của cấu hình, vì đầu vào không thay đổi. Nếu máy có một băng đầu ra, nội dung và đầu đọc của băng này cũng không phải là một phần của cấu hình, vì máy không thể đọc lại chúng. Với một đầu vào $x$, các cấu hình là các đỉnh của một đồ thị có hướng, gọi là **đồ thị cấu hình** của máy trên $x$. Có một cạnh từ $C$ tới $D$ nếu một bước dẫn từ $C$ tới $D$. Máy chấp nhận $x$ khi và chỉ khi đồ thị này có một đường đi từ cấu hình đầu tới một cấu hình chấp nhận. @fig:spcx-configurations cho thấy một phần của một đồ thị như vậy.
 
 ::: figure fig:spcx-configurations {fig=d14-spcx-configurations width=0.95}
 Đồ thị cấu hình của máy $R$ trong @ex:spcx-two-blocks trên đầu vào $0011$. Mỗi hộp ghi trạng thái, vị trí của đầu đọc trên băng đầu vào, và băng làm việc với một khung quanh ô mà đầu đọc của băng này đang ở. Cấu hình cuối cùng chấp nhận. Các hộp màu xám là những cấu hình mà $R$ không bao giờ đi tới từ cấu hình đầu.
@@ -56,7 +56,7 @@ Với $S(n) \geq \log n$, thừa số $n + 2$ không vượt quá $2^{2 S(n) + 1
 Để dừng một máy đúng lúc, Chương 1 đã dùng một đồng hồ. Đối với không gian, máy phải biết mình được dùng bao nhiêu ô.
 
 ::: definition def:spcx-constructible (Hàm dựng được theo không gian) {lean="none: Mathlib chưa có những cận như vậy"}
-Một hàm $S \colon \mathbb{N} \to \mathbb{N}$ với $S(n) \geq 1$ là một [[space-constructible-function|**hàm dựng được theo không gian**]] nếu có một máy tất định làm việc sau đây trên mỗi đầu vào $x$. Máy viết từ $1^{S(|x|)}$ lên băng làm việc thứ nhất, tới không quá $c \, S(|x|)$ ô với một hằng số $c$, và dừng.
+Một hàm $S \colon \mathbb{N} \to \mathbb{N}$ với $S(n) \geq 1$ là một **hàm dựng được theo không gian** nếu có một máy tất định làm việc sau đây trên mỗi đầu vào $x$. Máy viết từ $1^{S(|x|)}$ lên băng làm việc thứ nhất, tới không quá $c \, S(|x|)$ ô với một hằng số $c$, và dừng.
 :::
 
 Chỉ cần tính $\operatorname{bin}(S(n))$ trong không gian $O(S(n))$ là đủ. Sau đó máy trừ $1$ khỏi cách viết nhị phân này cho đến khi được $0$, và mỗi lần như vậy máy viết một chữ số $1$. Chẳng hạn, một bộ đếm tìm $\operatorname{bin}(n)$ với $\ell(n)$ chữ số trong khi máy đọc đầu vào. Vậy $\ell(n)$ là dựng được theo không gian. Điều tương tự đúng cho $n^k$, cho $\ell(n)^k$ và cho $\lceil \sqrt n \, \rceil$, với $1$ thay cho $0$, vì những tính toán ngắn với $\operatorname{bin}(n)$ cho ta cách viết nhị phân của các số này. Ta cũng gọi $\log n$ là dựng được theo không gian và hiểu đó là $\ell(n)$, một hàm có cùng cấp.
@@ -97,7 +97,7 @@ Danh sách có không quá $2^m$ mục có độ dài $m + 1$. Với mỗi mục
 :::
 
 ::: definition def:spcx-classes (Các lớp L, NL và PSPACE) {lean="none: Mathlib chưa có các lớp không gian"}
-[[complexity-class-l|**Lớp L**]] là $\mathrm{L} = \mathrm{SPACE}(\log n)$, và [[complexity-class-nl|**lớp NL**]] là $\mathrm{NL} = \mathrm{NSPACE}(\log n)$. [[complexity-class-pspace|**Lớp PSPACE**]] là
+**Lớp L** là $\mathrm{L} = \mathrm{SPACE}(\log n)$, và **lớp NL** là $\mathrm{NL} = \mathrm{NSPACE}(\log n)$. **Lớp PSPACE** là
 $$ \mathrm{PSPACE} = \bigcup_{k \geq 1} \mathrm{SPACE}(n^k) , \qquad \text{và} \quad \mathrm{NPSPACE} = \bigcup_{k \geq 1} \mathrm{NSPACE}(n^k) . $$
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Định lý Shamir"
 source: content/D14-computational-complexity/10-interactive-proofs/07-ipsp-shamir.md
-source_hash: "15a2617d"
+source_hash: "56674d6c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một công thức có lượng từ $\forall x_1 \exists x_2 \cdots \varphi$ l�
 $$ \forall_i \, g = g|_{x_i = 0} \cdot g|_{x_i = 1} , \qquad \exists_i \, g = g|_{x_i = 0} + g|_{x_i = 1} - g|_{x_i = 0} \cdot g|_{x_i = 1} . $$ {#eq:ipsp-quantifiers}
 Trên các số $0$ và $1$, đây là “và” và “hoặc”. Vậy ta có thể hỏi bên chứng minh lần lượt về từng biến, như trước. Nhưng mỗi toán tử có một tích, và có thể tăng gấp đôi bậc theo mỗi biến còn lại. Sau $n - 1$ toán tử cho $x_n, \dots, x_2$, bậc theo $x_1$ có thể gấp $2^{n-1}$ lần bậc trong $\hat\varphi$.
 
-Lối thoát dựa vào việc chỉ các giá trị tại $0$ và $1$ là quan trọng, và ở đó $x^2 = x$. Ta định nghĩa [[linearization-operator|**toán tử tuyến tính hóa**]]
+Lối thoát dựa vào việc chỉ các giá trị tại $0$ và $1$ là quan trọng, và ở đó $x^2 = x$. Ta định nghĩa **toán tử tuyến tính hóa**
 $$ \Lambda_i \, g = (1 - x_i) \cdot g|_{x_i = 0} + x_i \cdot g|_{x_i = 1} $$ {#eq:ipsp-linearize}
 Đa thức này có cùng các giá trị với $g$ tại các điểm có $x_i \in \{0, 1\}$, và bậc của đa thức này theo $x_i$ nhiều nhất là $1$. Toán tử này lấy từ chứng minh của A. Shen cho định lý [@shen1992].
 
@@ -119,7 +119,7 @@ func Shen(p Field, steps []Step, g Poly, prove func(j int, r []int64, c int64) [
 Ta có $\mathrm{IP} = \mathrm{PSPACE}$. Mỗi tập trong $\mathrm{PSPACE}$ có một giao thức với đồng xu công khai và tính đầy đủ với xác suất $1$.
 :::
 
-Đây là [[shamir-theorem|**định lý Shamir**]] [@shamir1992]. Kế hoạch như sau. Trước hết ta biến đầu vào $x$ thành một công thức có lượng từ. Tiếp theo ta biến phần lõi của công thức này thành một đa thức trên $\mathbb{F}_p$. Giao thức bỏ đi lần lượt từng toán tử, và mỗi bước tốn một điểm ngẫu nhiên. Cuối cùng ta chặn sai số bằng tổng các bậc chia cho $p$.
+Đây là **định lý Shamir** [@shamir1992]. Kế hoạch như sau. Trước hết ta biến đầu vào $x$ thành một công thức có lượng từ. Tiếp theo ta biến phần lõi của công thức này thành một đa thức trên $\mathbb{F}_p$. Giao thức bỏ đi lần lượt từng toán tử, và mỗi bước tốn một điểm ngẫu nhiên. Cuối cùng ta chặn sai số bằng tổng các bậc chia cho $p$.
 
 ::: proof
 Bao hàm $\mathrm{IP} \subseteq \mathrm{PSPACE}$ là @prop:ipsp-in-pspace. Cho $A \in \mathrm{PSPACE}$. Theo @cor:spcx-tqbf-cnf, một hàm tính được trong thời gian đa thức đưa $x$ tới một công thức $\Phi = Q_1 x_1 \cdots Q_n x_n \, \varphi$ sao cho $x \in A$ khi và chỉ khi $\Phi$ đúng. Ở đây $\varphi$ là hội của $m$ mệnh đề tuyển có nhiều nhất ba literal. Gọi $N$ là độ dài của $\Phi$. Như trong @thm:ipsp-sharp-sat, ta bỏ các literal lặp lại và các mệnh đề tuyển luôn đúng. Khi đó $n, m \leq N$, và $\hat\varphi$ có bậc nhiều nhất là $D = N$ theo mỗi biến.

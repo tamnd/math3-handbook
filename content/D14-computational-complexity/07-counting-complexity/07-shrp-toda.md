@@ -8,7 +8,7 @@ In @sec:shrp-parity a set of the hierarchy became a question about parity with r
 $\mathrm{PH} \subseteq \mathrm{P}^{\mathrm{\#P}}$. For each $A \in \mathrm{PH}$ there is a function $G \in \mathrm{\#P}$ such that a deterministic machine in polynomial time decides if $x \in A$ with the one question $G(x)$.
 :::
 
-This is [[toda-theorem|**Toda's theorem**]]. The proof has four steps.
+This is **Toda's theorem**. The proof has four steps.
 
 1. By @thm:shrp-ph-parity there is an $f \in \mathrm{\#P}$ such that $f(\langle x, w \rangle)$ is odd for most coin words $w$ if $x \in A$, and for few $w$ if $x \notin A$.
 2. We want to know the number $N$ of the words $w$ with an odd value. The sum of all values does not show it, because we know each value only modulo $2$.

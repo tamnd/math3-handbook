@@ -5,7 +5,7 @@ title: Expander graphs
 The gap $1 - \frac{\lambda(G)}{d}$ can be tiny, as for a long cycle. Which graphs have a large gap? The complete graph with a loop at each vertex has $A(u, v) = 1$ everywhere, and all eigenvalues other than the first are $0$. But its degree is $n$. We want both: a gap that does not go to $0$, and a degree that does not grow.
 
 ::: definition def:bppr-expander (Expander graphs) {lean="none: Mathlib has regular graphs, but not this notion"}
-Let $G$ be a $d$-regular graph. The number $\lambda(G) / d$ is its [[spectral-expansion|**spectral expansion**]]. Take a sequence of $d$-regular graphs, with one $d$ for all, whose numbers of vertices are not bounded. It is a family of [[expander-graph|**expander graphs**]] if there is a $\sigma < 1$ with $\lambda(G) / d \leq \sigma$ for each $G$ of the sequence.
+Let $G$ be a $d$-regular graph. The number $\lambda(G) / d$ is its **spectral expansion**. Take a sequence of $d$-regular graphs, with one $d$ for all, whose numbers of vertices are not bounded. It is a family of **expander graphs** if there is a $\sigma < 1$ with $\lambda(G) / d \leq \sigma$ for each $G$ of the sequence.
 :::
 
 A *small* spectral expansion is good. By @lem:bppr-converge a walk in such a graph is close to the uniform distribution after $O(\log n)$ steps, and not after $n^2$ steps as in a cycle. No connected graph can do better than this order: with the degree $d$, a walk of $t$ steps reaches at most $(d + 1)^t$ vertices.
@@ -21,7 +21,7 @@ Let $G$ be a $d$-regular graph with $n$ vertices and $\lambda = \lambda(G)$. For
 $$ \Bigl| e(S, T) - \frac{d \, |S| \, |T|}{n} \Bigr| \leq \lambda \sqrt{ |S| \, |T| \Bigl( 1 - \frac{|S|}{n} \Bigr) \Bigl( 1 - \frac{|T|}{n} \Bigr) } \leq \lambda \sqrt{|S| \, |T|} . $$
 :::
 
-This is the [[expander-mixing-lemma|**expander mixing lemma**]]. The idea: split the vector of each set into its mean and a part orthogonal to the constants.
+This is the **expander mixing lemma**. The idea: split the vector of each set into its mean and a part orthogonal to the constants.
 
 ::: proof
 Let $\mathbf{1}_S$ be the vector with $1$ at the vertices of $S$ and $0$ elsewhere, and write $\mathbf{1}_S = \frac{|S|}{n} \mathbf{1} + f$ and $\mathbf{1}_T = \frac{|T|}{n} \mathbf{1} + g$. Then $f$ and $g$ are orthogonal to $\mathbf{1}$, and

@@ -66,7 +66,7 @@ One also checks $g^{p-1} \equiv 1$ in each row, as `examples/D14/npsets/pratt.go
 ## The class TFNP
 
 ::: definition def:npcr-tfnp (Class TFNP) {lean="none: not in Mathlib"}
-Let $R$ be a set of pairs of words that can be decided in polynomial time, and let $p$ be a polynomial. Suppose that for each $x$ there is a $y$ with $|y| \leq p(|x|)$ and $(x, y) \in R$. The [[tfnp-class|**class TFNP**]] consists of the search problems for all such $R$: given $x$, find some $y$ with $|y| \leq p(|x|)$ and $(x, y) \in R$.
+Let $R$ be a set of pairs of words that can be decided in polynomial time, and let $p$ be a polynomial. Suppose that for each $x$ there is a $y$ with $|y| \leq p(|x|)$ and $(x, y) \in R$. The **class TFNP** consists of the search problems for all such $R$: given $x$, find some $y$ with $|y| \leq p(|x|)$ and $(x, y) \in R$.
 
 A *solver* for $R$ is a function that maps each $x$ to such a $y$. A search problem $R$ is *NP-hard* if there is a machine $M$ that decides $\mathrm{SAT}$ with the help of any solver $s$ for $R$, in polynomial time with one bound for all solvers. It may write words $x$ and gets the answer $s(x)$ in one step.
 :::

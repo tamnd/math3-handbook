@@ -5,7 +5,7 @@ title: Is this circuit zero?
 Is $(x + y)(x - y) - (x^2 - y^2)$ the zero polynomial? We can expand it and see. Now take a product of $100$ sums such as $(x_1 + x_2)(x_3 + x_4) \cdots$. Expanded, it has $2^{100}$ terms. A short rule for a polynomial can stand for a sum that nobody can write down.
 
 ::: definition def:bppr-pit (Arithmetic circuits and identity testing) {lean="none: Mathlib has no arithmetic circuits"}
-An *arithmetic circuit* of size $s$ is a list of $s$ gates. Each gate is a variable $x_j$, or the constant $1$, or has the form $g + h$, $g - h$ or $g \times h$, where $g$ and $h$ are earlier gates and may be the same. Each gate computes a polynomial with integer coefficients, and the last one is the polynomial of the circuit. [[polynomial-identity-testing|**Polynomial identity testing**]] is the question if the polynomial of a given circuit is zero. The set $\mathrm{PIT}$ has the circuits for which the answer is yes.
+An *arithmetic circuit* of size $s$ is a list of $s$ gates. Each gate is a variable $x_j$, or the constant $1$, or has the form $g + h$, $g - h$ or $g \times h$, where $g$ and $h$ are earlier gates and may be the same. Each gate computes a polynomial with integer coefficients, and the last one is the polynomial of the circuit. **Polynomial identity testing** is the question if the polynomial of a given circuit is zero. The set $\mathrm{PIT}$ has the circuits for which the answer is yes.
 :::
 
 To compare two circuits, test their difference. The word for a circuit of size $s$ has length at least $s$.

@@ -1,22 +1,22 @@
 ---
 title: "Đồng xu công khai"
 source: content/D14-computational-complexity/10-interactive-proofs/04-ipsp-public-coins.md
-source_hash: "c3e7ae3f"
+source_hash: "09a07464"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Arthur và Merlin
 
-L. Babai đã đặt tên cho hai người chơi khi các đồng xu là công khai [@babai1985]. Vua Arthur tung các đồng xu và có thời gian đa thức. Phù thủy Merlin tính được mọi thứ, và có thể nói dối. Trong một [[public-coin-protocol|**giao thức với đồng xu công khai**]], mỗi thông điệp của Arthur gồm tất cả các đồng xu mà Arthur đã tung kể từ thông điệp trước của mình. Sau thông điệp cuối cùng, một máy tất định đọc đầu vào và mọi thông điệp rồi quyết định trong thời gian đa thức. Vậy Merlin biết mọi đồng xu đã qua của Arthur, và không biết đồng xu nào sắp tới.
+L. Babai đã đặt tên cho hai người chơi khi các đồng xu là công khai [@babai1985]. Vua Arthur tung các đồng xu và có thời gian đa thức. Phù thủy Merlin tính được mọi thứ, và có thể nói dối. Trong một **giao thức với đồng xu công khai**, mỗi thông điệp của Arthur gồm tất cả các đồng xu mà Arthur đã tung kể từ thông điệp trước của mình. Sau thông điệp cuối cùng, một máy tất định đọc đầu vào và mọi thông điệp rồi quyết định trong thời gian đa thức. Vậy Merlin biết mọi đồng xu đã qua của Arthur, và không biết đồng xu nào sắp tới.
 
 Hai thứ tự của hai thông điệp cho hai lớp.
 
 ::: definition def:ipsp-am (MA và AM) {lean="none: Mathlib chưa có các lớp được định nghĩa bằng đồng xu"}
 Cho $A$ là một tập, $q$ là một đa thức với $q(n) \geq 1$, và $D \in \mathrm{P}$. Với một đầu vào $x$ có độ dài $n$, cho $r$ có phân phối đều trong $\{0, 1\}^{q(n)}$, và cho $y$ chạy qua $\{0, 1\}^{q(n)}$.
 
-1. Tập $A$ thuộc [[merlin-arthur-class|**lớp MA**]] nếu với một $q$ và một $D$ nào đó: với $x \in A$ có một $y$ thỏa mãn $\Pr_r[\langle x, r y \rangle \in D] \geq \frac23$, và với $x \notin A$ mỗi $y$ đều có $\Pr_r[\langle x, r y \rangle \in D] \leq \frac13$.
-2. Tập $A$ thuộc [[arthur-merlin-class|**lớp AM**]] nếu với một $q$ và một $D$ nào đó: xác suất theo $r$ để có một $y$ với $\langle x, r y \rangle \in D$ ít nhất là $\frac23$ khi $x \in A$, và nhiều nhất là $\frac13$ khi $x \notin A$.
+1. Tập $A$ thuộc **lớp MA** nếu với một $q$ và một $D$ nào đó: với $x \in A$ có một $y$ thỏa mãn $\Pr_r[\langle x, r y \rangle \in D] \geq \frac23$, và với $x \notin A$ mỗi $y$ đều có $\Pr_r[\langle x, r y \rangle \in D] \leq \frac13$.
+2. Tập $A$ thuộc **lớp AM** nếu với một $q$ và một $D$ nào đó: xác suất theo $r$ để có một $y$ với $\langle x, r y \rangle \in D$ ít nhất là $\frac23$ khi $x \in A$, và nhiều nhất là $\frac13$ khi $x \notin A$.
 :::
 
 Trong $\mathrm{MA}$, Merlin viết trước, rồi Arthur kiểm tra thông điệp bằng các đồng xu. Trong $\mathrm{AM}$, Arthur gửi các đồng xu trước, nên $y$ của Merlin có thể phụ thuộc vào $r$. Ta nói rằng $y$ là *tốt cho* $r$ nếu $\langle x, ry \rangle \in D$. Các từ $r$ và $y$ cũng có thể có hai độ dài đa thức khác nhau: viết thêm chữ cái vào từ ngắn hơn cho đủ độ dài, và cho $D$ bỏ qua các chữ cái viết thêm. Nếu Arthur bỏ qua các đồng xu của mình, ta được $\mathrm{NP} \subseteq \mathrm{MA}$, và nếu Arthur bỏ qua thông điệp của Merlin, ta được $\mathrm{BPP} \subseteq \mathrm{MA}$. Cả hai lớp đều là tập con của $\mathrm{IP}$. Với $\mathrm{AM}$, bộ kiểm chứng gửi các đồng xu của mình làm câu hỏi. Với $\mathrm{MA}$, bộ kiểm chứng đặt một câu hỏi rỗng rồi kiểm tra câu trả lời bằng các đồng xu của mình.

@@ -1,7 +1,7 @@
 ---
 title: "Khoảng trống"
 source: content/D14-computational-complexity/01-time-hierarchy/07-tihi-gap.md
-source_hash: "f46fd077"
+source_hash: "75c7557b"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Nếu không có đồng hồ thì định lý phân cấp sai. Có những cậ
 Với một độ dài $n$ cố định, ta xét $n$ máy đầu tiên trên mọi từ có độ dài $n$. Có $n \, 2^n$ lần chạy như vậy, và mỗi lần chạy có nhiều nhất một thời điểm dừng. Hữu hạn thời điểm để lại những khoảng trống lớn, và ta đặt $t(n)$ ở đầu trái của một khoảng trống.
 
 ::: theorem thm:tihi-gap (Định lý khoảng trống) {lean="none: Mathlib chưa có danh sách các thời gian chạy"}
-Cho $r \colon \mathbb{N} \to \mathbb{N}$ là một hàm tính được với $r(m) \geq m$. Có một hàm tính được $t$ với $t(n) \geq n + 1$ có tính chất sau với mỗi máy $M$ và mọi từ $x$ trừ một số hữu hạn. Nếu $M$ dừng trên $x$ trong vòng $r(t(|x|))$ bước, thì $M$ dừng trên $x$ trong vòng $t(|x|)$ bước. Đây là [[gap-theorem-complexity|**định lý khoảng trống của Borodin**]].
+Cho $r \colon \mathbb{N} \to \mathbb{N}$ là một hàm tính được với $r(m) \geq m$. Có một hàm tính được $t$ với $t(n) \geq n + 1$ có tính chất sau với mỗi máy $M$ và mọi từ $x$ trừ một số hữu hạn. Nếu $M$ dừng trên $x$ trong vòng $r(t(|x|))$ bước, thì $M$ dừng trên $x$ trong vòng $t(|x|)$ bước. Đây là **định lý khoảng trống của Borodin**.
 :::
 
 ::: proof

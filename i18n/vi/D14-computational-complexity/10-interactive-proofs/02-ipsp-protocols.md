@@ -1,7 +1,7 @@
 ---
 title: "Một bộ kiểm chứng biết đặt câu hỏi"
 source: content/D14-computational-complexity/10-interactive-proofs/02-ipsp-protocols.md
-source_hash: "54db3c90"
+source_hash: "a04b39f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Các đồng xu là *bí mật*: bên chứng minh thấy các câu hỏi, nhưn
 Với $V$, $P$ và $x$ cố định, xác suất để $V$ chấp nhận là một số đếm: số các $r \in \{0, 1\}^{p(n)}$ có cuộc trao đổi dẫn đến chấp nhận, chia cho $2^{p(n)}$.
 
 ::: definition def:ipsp-class (Lớp IP) {lean="none: Mathlib chưa có chứng minh tương tác"}
-Một tập $A$ thuộc [[complexity-class-ip|**lớp IP**]], viết là $\mathrm{IP}$, nếu có một bộ kiểm chứng $V$ với hai tính chất sau.
+Một tập $A$ thuộc **lớp IP**, viết là $\mathrm{IP}$, nếu có một bộ kiểm chứng $V$ với hai tính chất sau.
 
 1. *Tính đầy đủ.* Có một bên chứng minh $P$ sao cho với mỗi $x \in A$, bộ kiểm chứng chấp nhận $x$ với xác suất ít nhất là $\frac23$ trong cuộc trao đổi với $P$.
 2. *Tính đúng đắn.* Với mỗi $x \notin A$ và với mỗi bên chứng minh $P^*$, bộ kiểm chứng chấp nhận $x$ với xác suất nhiều nhất là $\frac13$ trong cuộc trao đổi với $P^*$.

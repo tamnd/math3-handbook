@@ -1,7 +1,7 @@
 ---
 title: "Tập này lớn đến đâu?"
 source: content/D14-computational-complexity/10-interactive-proofs/05-ipsp-set-size.md
-source_hash: "71cc5b19"
+source_hash: "b98bb9f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Cho $m$ là một đa thức, và cho $D \in \mathrm{P}$. Với một đầu và
 2. nếu $|S_x| \leq \frac12 K_x$, thì Arthur bác bỏ, dù Merlin gửi gì.
 :::
 
-Đây là [[set-lower-bound-protocol|**giao thức cận dưới cho số phần tử**]] của S. Goldwasser và M. Sipser [@goldwassersipser1986].
+Đây là **giao thức cận dưới cho số phần tử** của S. Goldwasser và M. Sipser [@goldwassersipser1986].
 
 ::: proof
 Arthur tính $k$ từ $K_x$ và gửi các đồng xu cho $t = 600$ danh sách độc lập, mỗi danh sách gồm $k$ phương trình. Với mỗi danh sách, Merlin gửi một cặp $(y, c)$. Arthur đếm các *lần trúng*, tức là các danh sách mà $\langle x, yc \rangle \in D$ và $y$ thỏa mãn mọi phương trình. Arthur chấp nhận nếu tỉ lệ các lần trúng ít nhất là $\frac58 p$.

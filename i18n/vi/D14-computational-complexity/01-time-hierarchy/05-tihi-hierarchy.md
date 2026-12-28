@@ -1,7 +1,7 @@
 ---
 title: "Định lý phân cấp thời gian"
 source: content/D14-computational-complexity/01-time-hierarchy/05-tihi-hierarchy.md
-source_hash: "e5737195"
+source_hash: "6a878c59"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Một góc của bảng cho năm máy và các mã của chúng, làm ví dụ. 
 Tập này hoàn toàn không quyết định được. Với một định lý về thời gian, máy đường chéo chạy mỗi máy với một đồng hồ, và nó chỉ cho câu trả lời ngược lại khi câu trả lời đến đúng hạn.
 
 ::: theorem thm:tihi-time-hierarchy (Phân cấp thời gian) {lean="none: Mathlib chưa có các lớp thời gian"}
-Cho $f, g \colon \mathbb{N} \to \mathbb{N}$ với $f(n) \geq n + 1$. Giả sử $g$ dựng được theo thời gian và $f(n) \log f(n) = o(g(n))$. Khi đó $\mathrm{DTIME}(f) \subsetneq \mathrm{DTIME}(g)$. Đây là [[time-hierarchy-theorem|**định lý phân cấp thời gian**]].
+Cho $f, g \colon \mathbb{N} \to \mathbb{N}$ với $f(n) \geq n + 1$. Giả sử $g$ dựng được theo thời gian và $f(n) \log f(n) = o(g(n))$. Khi đó $\mathrm{DTIME}(f) \subsetneq \mathrm{DTIME}(g)$. Đây là **định lý phân cấp thời gian**.
 :::
 
 ::: proof
@@ -40,7 +40,7 @@ Chẳng hạn, ta có $\mathrm{DTIME}(n^2) \neq \mathrm{DTIME}(n^{2.01})$, nếu
 
 ::: definition def:tihi-exp (Thời gian hàm mũ) {lean="none: Mathlib chưa có các lớp thời gian"}
 $$ \mathrm{E} = \bigcup_{c \geq 1} \mathrm{DTIME}(2^{cn}) , \qquad \mathrm{EXP} = \bigcup_{k \geq 1} \mathrm{DTIME}(2^{n^k}) . $$
-[[complexity-class-exp|**Lớp EXP**]] là lớp các tập mà một máy quyết định trong thời gian $2^{p(n)}$ với một đa thức $p$.
+**Lớp EXP** là lớp các tập mà một máy quyết định trong thời gian $2^{p(n)}$ với một đa thức $p$.
 :::
 
 Lớp $\mathrm{E}$ nhỏ hơn $\mathrm{EXP}$ (@exr:tihi-e-exp). Lớp $\mathrm{EXP}$ đóng với các phép quy dẫn trong thời gian đa thức, vì $2^{q(p(n))}$ lại là một cận có dạng này với các đa thức $p$ và $q$. Nhưng lớp $\mathrm{E}$ thì không (@exr:tihi-e-not-closed).

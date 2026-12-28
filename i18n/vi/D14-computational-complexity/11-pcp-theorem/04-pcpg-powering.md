@@ -1,7 +1,7 @@
 ---
 title: "Phép lấy lũy thừa"
 source: content/D14-computational-complexity/11-pcp-theorem/04-pcpg-powering.md
-source_hash: "105d85db"
+source_hash: "692a19a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Nếu chỉ có ít cạnh bị vi phạm, thì một cạnh ngẫu nhiên hầu
 Cho $G$ là một đồ thị ràng buộc $d$-chính quy. Tại mỗi đỉnh, đánh số $d$ cạnh của đỉnh đó, trong đó một khuyên có một số. Một *hành trình* $w$ gồm $t$ bước là một danh sách $v_0, e_1, v_1, \dots, e_t, v_t$, trong đó mỗi cạnh $e_i$ nối $v_{i-1}$ với $v_i$. Có $n d^t$ hành trình. Một *hành trình có phân phối đều* là một trong các hành trình đó, được chọn theo phân phối đều: đỉnh đầu $v_0$ có phân phối đều, và mỗi bước đi theo một cạnh có phân phối đều tại đỉnh hiện tại.
 
 ::: definition def:pcpg-power (Lũy thừa của đồ thị ràng buộc) {lean="none: Mathlib chưa có đồ thị ràng buộc"}
-Cho $G = (V, E, \Sigma, C)$ là một đồ thị ràng buộc $d$-chính quy và $t \geq 1$. Gọi $B(v)$ là tập các đỉnh ở khoảng cách nhiều nhất $t$ tính từ $v$. Tập này có nhiều nhất $b = 1 + d + \dots + d^t$ phần tử. Phép lấy [[graph-powering|**lũy thừa của đồ thị ràng buộc**]] biến $G$ thành *lũy thừa* $G^t$, là đồ thị ràng buộc sau đây.
+Cho $G = (V, E, \Sigma, C)$ là một đồ thị ràng buộc $d$-chính quy và $t \geq 1$. Gọi $B(v)$ là tập các đỉnh ở khoảng cách nhiều nhất $t$ tính từ $v$. Tập này có nhiều nhất $b = 1 + d + \dots + d^t$ phần tử. Phép lấy **lũy thừa của đồ thị ràng buộc** biến $G$ thành *lũy thừa* $G^t$, là đồ thị ràng buộc sau đây.
 
 1. Các đỉnh là các đỉnh của $G$. Bảng chữ cái là $\Sigma^b$. Một chữ cái $a_v$ của đỉnh $v$ được đọc như một hàm $a_v \colon B(v) \to \Sigma$, trong đó mỗi đỉnh của $B(v)$ ứng với một vị trí của từ, theo một thứ tự cố định. Các vị trí khác được bỏ qua. Ta gọi $a_v(u)$ là *ý kiến* của $v$ về $u$.
 2. Với mỗi hành trình $w$ gồm $t$ bước có một cạnh giữa $v_0$ và $v_t$. Chữ cái $a$ tại $v_0$ và chữ cái $a'$ tại $v_t$ thỏa mãn cạnh này nếu với mỗi $i = 1, \dots, t$, cặp $(a(v_{i-1}), a'(v_i))$ thỏa mãn ràng buộc của $e_i$.
@@ -87,7 +87,7 @@ và từ $\mathrm{UNSAT}(G) = 0$ suy ra $\mathrm{UNSAT}(G^t) = 0$. Với $p = \f
 $$ \beta = \frac{\kappa^4}{4} \Bigl( 1 + \frac{d}{d - \lambda} \Bigr)^{-1} , \qquad \kappa = \frac{1}{2s} \exp \Bigl( - \frac{4 + \sqrt{2s}}{p} \Bigr) . $$ {#eq:pcpg-beta}
 :::
 
-Đây là phép [[gap-amplification|**khuếch đại khoảng cách**]]. Kế hoạch của chứng minh có bốn bước.
+Đây là phép **khuếch đại khoảng cách**. Kế hoạch của chứng minh có bốn bước.
 
 1. Từ một phép gán của $G^t$, ta lấy ý kiến phổ biến nhất về mỗi đỉnh. Đó là một phép gán $\sigma$ của $G$, nên $\sigma$ vi phạm một tập $F$ gồm ít nhất $\mathrm{UNSAT}(G) |E|$ cạnh.
 2. Ta chỉ xét các bước trong một cửa sổ gồm khoảng $\sqrt t$ bước ở giữa hành trình. Trong cửa sổ, cả hai đầu mút thống nhất với $\sigma$ với xác suất ít nhất là $\kappa$. Khẳng định này cần các khuyên.

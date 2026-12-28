@@ -1,14 +1,14 @@
 ---
 title: "Chèn thêm ký hiệu, và những điều chưa biết"
 source: content/D14-computational-complexity/01-time-hierarchy/08-tihi-padding.md
-source_hash: "baf52c56"
+source_hash: "757faca4"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Các từ dài hơn
 
-Thời gian của một máy được tính theo độ dài đầu vào của nó. [[padding-argument|**Phương pháp chèn thêm ký hiệu**]] dùng điều này. Sau mỗi từ của một tập, ta viết thêm nhiều ký hiệu đến mức một máy chậm cho tập đó trở thành nhanh theo độ dài mới. Khi đó một phát biểu về các cận thời gian nhỏ cho một phát biểu về các cận lớn.
+Thời gian của một máy được tính theo độ dài đầu vào của nó. **Phương pháp chèn thêm ký hiệu** dùng điều này. Sau mỗi từ của một tập, ta viết thêm nhiều ký hiệu đến mức một máy chậm cho tập đó trở thành nhanh theo độ dài mới. Khi đó một phát biểu về các cận thời gian nhỏ cho một phát biểu về các cận lớn.
 
 ::: proposition prop:tihi-padding (Các đẳng thức đi lên) {lean="none: Mathlib chưa có các lớp thời gian"}
 1. Nếu $\mathrm{P} = \mathrm{NP}$, thì $\mathrm{EXP} = \mathrm{NEXP}$.

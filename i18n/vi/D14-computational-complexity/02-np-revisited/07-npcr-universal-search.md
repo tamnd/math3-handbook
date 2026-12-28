@@ -1,7 +1,7 @@
 ---
 title: "Một thuật toán tốt như mọi thuật toán khác"
 source: content/D14-computational-complexity/02-np-revisited/07-npcr-universal-search.md
-source_hash: "efda5011"
+source_hash: "230bb14d"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ bước.
 3. Nếu $\mathrm{P} = \mathrm{NP}$, thì có một đa thức $r$ sao cho $W$ dừng trên mỗi công thức thỏa được $\varphi$ sau không quá $r(|\varphi|)$ bước.
 :::
 
-Phương pháp này được gọi là [[universal-search|**tìm kiếm phổ dụng**]]. Hệ số $\log t$ là cái giá phải trả cho máy phổ dụng, vì máy này có một số băng cố định (@cor:tihi-universal).
+Phương pháp này được gọi là **tìm kiếm phổ dụng**. Hệ số $\log t$ là cái giá phải trả cho máy phổ dụng, vì máy này có một số băng cố định (@cor:tihi-universal).
 
 ::: proof
 *Máy $W$.* Máy làm việc theo các giai đoạn $j = 1, 2, 3, \dots$ Trong giai đoạn $j$, máy đi qua mọi mã $\alpha$ của các máy với $1 \leq |\alpha| \leq j / 2$. Với mỗi mã, máy bắt đầu công việc sau đây lại từ đầu:

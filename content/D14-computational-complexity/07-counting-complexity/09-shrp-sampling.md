@@ -7,7 +7,7 @@ For some counting problems random samples replace the oracle of the last section
 ## Approximation schemes
 
 ::: definition def:shrp-fpras (Approximation scheme for a count) {lean="none: Mathlib has no class of counting functions and no probabilistic machines in polynomial time"}
-Let $f \colon \{0, 1\}^* \to \{0, 1, 2, \dots\}$. A [[approximation-scheme-counting|**fully polynomial randomized approximation scheme**]] for $f$ is a probabilistic machine that gets a word $x$ and a word $1^e$ with $e \geq 1$. It works in time polynomial in $|x| + e$, and it computes a rational number $F$ such that $|F - f(x)| \leq \frac1e \, f(x)$ with probability at least $\frac34$.
+Let $f \colon \{0, 1\}^* \to \{0, 1, 2, \dots\}$. A **fully polynomial randomized approximation scheme** for $f$ is a probabilistic machine that gets a word $x$ and a word $1^e$ with $e \geq 1$. It works in time polynomial in $|x| + e$, and it computes a rational number $F$ such that $|F - f(x)| \leq \frac1e \, f(x)$ with probability at least $\frac34$.
 :::
 
 The number $e$ is written in unary. The probability $\frac34$ becomes $1 - 2^{-k}$ if we take the median of $O(k)$ independent results. For $f(x) = 0$ the scheme must answer $0$ with probability at least $\frac34$. This has a price.

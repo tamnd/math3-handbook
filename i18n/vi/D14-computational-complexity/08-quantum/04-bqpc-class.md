@@ -1,7 +1,7 @@
 ---
 title: "Lớp BQP"
 source: content/D14-computational-complexity/08-quantum/04-bqpc-class.md
-source_hash: "0f9bb14b"
+source_hash: "c458a824"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Một tập $A \subseteq \{0, 1\}^*$ thuộc $\mathrm{BQP}$ nếu có một máy
 với tính chất sau. Với mỗi $x \in \{0, 1\}^n$, bắt đầu với trạng thái $\lvert x \rangle \lvert 0^w \rangle \lvert 11 \rangle$, áp dụng $Q_n$ rồi đo qubit đầu ra. Nếu $x \in A$, kết quả là $1$ với xác suất ít nhất là $\frac23$. Nếu $x \notin A$, kết quả là $1$ với xác suất không quá $\frac13$.
 :::
 
-Đây là [[complexity-class-bqp|**lớp BQP**]]. Các chữ cái là viết tắt của bounded error (sai số bị chặn), quantum (lượng tử) và polynomial time (thời gian đa thức). Ta nói mạch *chấp nhận* $x$ nếu kết quả là $1$, và $\Pr[Q_n(x) = 1]$ là xác suất của điều đó. Ba nhận xét:
+Đây là **lớp BQP**. Các chữ cái là viết tắt của bounded error (sai số bị chặn), quantum (lượng tử) và polynomial time (thời gian đa thức). Ta nói mạch *chấp nhận* $x$ nếu kết quả là $1$, và $\Pr[Q_n(x) = 1]$ là xác suất của điều đó. Ba nhận xét:
 
 - Máy chỉ thấy $1^n$. Vậy mọi từ có độ dài $n$ dùng chung một mạch, và $x$ đi vào dưới dạng một trạng thái cơ sở. Máy viết trong thời gian đa thức, nên $w$ và cỡ của $Q_n$ không vượt quá một đa thức theo $n$.
 - Có một phép đo, ở cuối. Thay cho một phép đo ở giữa, một cổng NOT có điều khiển sao chép qubit đó sang một qubit mới, mà không cổng nào về sau chạm tới. Các xác suất cuối cùng vẫn như vậy.

@@ -1,12 +1,12 @@
 ---
 title: "Định lý Ladner"
 source: content/D14-computational-complexity/02-np-revisited/04-npcr-ladner.md
-source_hash: "ec36db30"
+source_hash: "0c763140"
 translator: agent
 reviewed_by: ""
 ---
 
-Giả sử $\mathrm{P} \neq \mathrm{NP}$. Một tập trong $\mathrm{NP}$ không thuộc $\mathrm{P}$ và cũng không NP-đầy đủ được gọi là một [[np-intermediate|**tập NP-trung gian**]]. Năm 1975 R. E. Ladner chứng minh rằng có những tập như vậy [@ladner1975].
+Giả sử $\mathrm{P} \neq \mathrm{NP}$. Một tập trong $\mathrm{NP}$ không thuộc $\mathrm{P}$ và cũng không NP-đầy đủ được gọi là một **tập NP-trung gian**. Năm 1975 R. E. Ladner chứng minh rằng có những tập như vậy [@ladner1975].
 
 Việc chèn thêm ký hiệu có thể thay đổi độ khó của một tập. Nếu ta viết $2^n$ chữ số một vào sau mỗi công thức có $n$ chữ cái, thì có đủ thời gian để thử mọi phép gán, và tập đã chèn thuộc $\mathrm{P}$. Nếu ta chỉ viết $n^5$ chữ số một, thì tập đã chèn vẫn là NP-đầy đủ. Ta muốn một lượng chèn thêm nằm giữa hai lượng này, sao cho tập nhận được không có tính chất nào trong hai tính chất ấy. Một hàm tìm ra lượng đó bằng cách nhìn vào chính tập này trong khi tập còn đang được dựng.
 
@@ -14,7 +14,7 @@ Việc chèn thêm ký hiệu có thể thay đổi độ khó của một tập
 Nếu $\mathrm{P} \neq \mathrm{NP}$, thì có một tập NP-trung gian.
 :::
 
-Đây là [[ladner-theorem|**định lý Ladner**]]. Để chứng minh, ta chèn thêm $n^{H(n)}$ chữ số một vào sau mỗi công thức $\varphi$ có $n = |\varphi| \geq 1$ chữ cái:
+Đây là **định lý Ladner**. Để chứng minh, ta chèn thêm $n^{H(n)}$ chữ số một vào sau mỗi công thức $\varphi$ có $n = |\varphi| \geq 1$ chữ cái:
 $$ S = \{ \varphi \, 0 \, 1^{n^{H(n)}} : \varphi \in \mathrm{SAT}, \ |\varphi| = n \} . $$ {#eq:npcr-ladner-set}
 Chừng nào $H(n)$ còn giữ nguyên, phần chèn thêm là đa thức. Khi $H$ tăng, phần chèn thêm vượt qua mọi đa thức. Hàm $H$ theo dõi các máy $P_1, P_2, \dots$ của @prop:tihi-clocked-list, các máy này quyết định đúng các tập trong $\mathrm{P}$. Hàm $H$ tăng $1$ mỗi khi máy tiếp theo đã mắc một lỗi trên $S$.
 

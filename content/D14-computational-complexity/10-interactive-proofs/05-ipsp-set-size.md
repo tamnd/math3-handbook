@@ -43,7 +43,7 @@ Let $m$ be a polynomial, and let $D \in \mathrm{P}$. For an input $x$ of length 
 2. if $|S_x| \leq \frac12 K_x$, Arthur rejects each Merlin.
 :::
 
-This is the [[set-lower-bound-protocol|**set lower bound protocol**]] of S. Goldwasser and M. Sipser [@goldwassersipser1986].
+This is the **set lower bound protocol** of S. Goldwasser and M. Sipser [@goldwassersipser1986].
 
 ::: proof
 Arthur computes $k$ from $K_x$ and sends the coins for $t = 600$ independent lists of $k$ equations. Merlin sends for each list a pair $(y, c)$. Arthur counts the *hits*: those lists for which $\langle x, yc \rangle \in D$ and $y$ solves all equations. He accepts if the share of the hits is at least $\frac58 p$.

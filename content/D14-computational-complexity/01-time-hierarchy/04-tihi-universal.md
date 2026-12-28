@@ -5,7 +5,7 @@ title: Universal simulation on two tapes
 A universal machine has a fixed number of tapes, but it must run machines with any number of tapes. We also want its heads to move in a way that is known in advance.
 
 ::: definition def:tihi-oblivious (Oblivious machine) {lean="none: Mathlib has no such machines"}
-An [[oblivious-turing-machine|**oblivious Turing machine**]] is a machine whose number of steps depends only on the length $n$ of the input, and whose heads have positions after $s$ steps that depend only on $n$ and $s$.
+An **oblivious Turing machine** is a machine whose number of steps depends only on the length $n$ of the input, and whose heads have positions after $s$ steps that depend only on $n$ and $s$.
 :::
 
 So we know in advance which step reads what an earlier step has written. Chapters 2 and 6 use this.

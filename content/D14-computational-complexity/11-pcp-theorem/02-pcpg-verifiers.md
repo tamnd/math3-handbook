@@ -5,7 +5,7 @@ title: Proofs of which you read three bits
 ## Coins and places
 
 ::: definition def:pcpg-verifier (PCP verifier) {lean="none: Mathlib has no probabilistic machines"}
-Let $r, q \colon \mathbb{N} \to \mathbb{N}$ be functions with values at most a polynomial in $n$, and let a machine compute them from $1^n$ in time polynomial in $n$. A [[pcp-verifier|**PCP verifier**]] $V$ with $r$ coins and $q$ questions is a deterministic machine that runs in time polynomial in $n = |x|$. It gets the input $x$ and a word $\rho \in \{0, 1\}^{r(n)}$ of fair coins. Without seeing the proof, it writes a list of $q(n)$ *places*, which are positive integers in binary. Then it receives the bits of the *proof* $\pi \colon \{1, 2, 3, \dots\} \to \{0, 1\}$ at these places, and it accepts or rejects.
+Let $r, q \colon \mathbb{N} \to \mathbb{N}$ be functions with values at most a polynomial in $n$, and let a machine compute them from $1^n$ in time polynomial in $n$. A **PCP verifier** $V$ with $r$ coins and $q$ questions is a deterministic machine that runs in time polynomial in $n = |x|$. It gets the input $x$ and a word $\rho \in \{0, 1\}^{r(n)}$ of fair coins. Without seeing the proof, it writes a list of $q(n)$ *places*, which are positive integers in binary. Then it receives the bits of the *proof* $\pi \colon \{1, 2, 3, \dots\} \to \{0, 1\}$ at these places, and it accepts or rejects.
 
 The class $\mathrm{PCP}(r, q)$ has all sets $A$ for which there is such a verifier with these two properties.
 
@@ -33,16 +33,16 @@ $\mathrm{PCP}(O(\log n), O(1)) \subseteq \mathrm{NP}$.
 Let $V$ have $r(n) = c \lceil \log_2(n + 2) \rceil$ coins and $c$ questions. There are $2^{r(n)} \leq (2n + 4)^c$ coin words. A certificate for $x$ is a list of pairs of a place and a bit, with each place that $V$ can ask for exactly once. It has at most $c \, (2n + 4)^c$ pairs of polynomial length. A machine in polynomial time runs $V$ with all coin words, takes the bits from the list, and checks that $V$ accepts each time. If $x \in A$, such a list exists by completeness. If $x \notin A$, then each list makes $V$ reject for at least half of the coin words.
 :::
 
-The [[pcp-theorem|**PCP theorem**]] is the other inclusion: $\mathrm{NP} \subseteq \mathrm{PCP}(O(\log n), O(1))$. We prove it in @sec:pcpg-proof as @thm:pcpg-main.
+The **PCP theorem** is the other inclusion: $\mathrm{NP} \subseteq \mathrm{PCP}(O(\log n), O(1))$. We prove it in @sec:pcpg-proof as @thm:pcpg-main.
 
 ## A gap
 
 The verifier turns into a statement about formulas if we write down what it does for each word of coins.
 
 ::: definition def:pcpg-csp (Constraint satisfaction, gap problem) {lean="none: only used for a problem on words"}
-Let $q \geq 1$. An instance $I$ of a [[constraint-satisfaction-problem|**constraint satisfaction problem**]] with $q$ bits in each constraint has $v \geq 1$ variables with values in $\{0, 1\}$ and a list of $m \geq 1$ *constraints*. A constraint is a list of $q$ variables, which may repeat, and a set of accepted words in $\{0, 1\}^q$, written as a table with $2^q$ bits. The number $\mathrm{val}(I)$ is the largest part of the constraints that one assignment satisfies.
+Let $q \geq 1$. An instance $I$ of a **constraint satisfaction problem** with $q$ bits in each constraint has $v \geq 1$ variables with values in $\{0, 1\}$ and a list of $m \geq 1$ *constraints*. A constraint is a list of $q$ variables, which may repeat, and a set of accepted words in $\{0, 1\}^q$, written as a table with $2^q$ bits. The number $\mathrm{val}(I)$ is the largest part of the constraints that one assignment satisfies.
 
-A [[promise-problem|promise problem]] is a pair $(Y, N)$ of disjoint sets of words. It is $\mathrm{NP}$-hard if for each $A \in \mathrm{NP}$ there is a function $f$, computed in polynomial time, with $f(x) \in Y$ for $x \in A$ and $f(x) \in N$ for $x \notin A$. For $0 < \varepsilon < 1$ the [[gap-problem|**gap problem**]] with $q$ bits and the gap $\varepsilon$ is the promise problem with
+A [[promise-problem|promise problem]] is a pair $(Y, N)$ of disjoint sets of words. It is $\mathrm{NP}$-hard if for each $A \in \mathrm{NP}$ there is a function $f$, computed in polynomial time, with $f(x) \in Y$ for $x \in A$ and $f(x) \in N$ for $x \notin A$. For $0 < \varepsilon < 1$ the **gap problem** with $q$ bits and the gap $\varepsilon$ is the promise problem with
 $$ Y = \{ I : \mathrm{val}(I) = 1 \} , \qquad N = \{ I : \mathrm{val}(I) \leq 1 - \varepsilon \} . $$ {#eq:pcpg-gap}
 :::
 

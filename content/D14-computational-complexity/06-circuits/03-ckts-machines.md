@@ -45,7 +45,7 @@ By @prop:ckts-closure we can take $\mathrm{SAT}$ for this set. The function "is 
 ## The circuit value problem
 
 ::: definition def:ckts-cvp (The circuit value problem, P-complete) {lean="none: Mathlib has no Boolean circuits and no space classes"}
-The [[circuit-value-problem|**circuit value problem**]] $\mathrm{CVP}$ is the set of all $\langle C, x \rangle$ such that $C$ is the code of a circuit with $|x|$ inputs and one output, and $C(x) = 1$. A set $B$ is [[p-complete-problem|**P-complete**]] if $B \in \mathrm{P}$ and $A \leq_{\ell} B$ for each $A \in \mathrm{P}$.
+The **circuit value problem** $\mathrm{CVP}$ is the set of all $\langle C, x \rangle$ such that $C$ is the code of a circuit with $|x|$ inputs and one output, and $C(x) = 1$. A set $B$ is **P-complete** if $B \in \mathrm{P}$ and $A \leq_{\ell} B$ for each $A \in \mathrm{P}$.
 :::
 
 The reductions work in logarithmic space (@def:spcx-log-reduction), because with $\leq_p$ each set in $\mathrm{P}$ other than $\emptyset$ and $\{0, 1\}^*$ would be complete.
@@ -85,7 +85,7 @@ If $x \in A$, then at least $\frac23$ of all $r$ lead to acceptance, so at least
 
 The circuits in the condition may have only $n$ gates. This is enough, because we may use a longer word than $M$ needs.
 
-Where do such generators come from? N. Nisan and A. Wigderson found that one hard function is enough. Take $n$ subsets of the letters of the seed, such that any two have only few letters in common. The $i$-th letter of $G_n(u)$ is the value of the hard function at the letters of $u$ in the $i$-th subset. This is the [[nisan-wigderson-generator|**Nisan-Wigderson generator**]]. We state the theorem without proof [@nisanwigderson1994].
+Where do such generators come from? N. Nisan and A. Wigderson found that one hard function is enough. Take $n$ subsets of the letters of the seed, such that any two have only few letters in common. The $i$-th letter of $G_n(u)$ is the value of the hard function at the letters of $u$ in the $i$-th subset. This is the **Nisan-Wigderson generator**. We state the theorem without proof [@nisanwigderson1994].
 
 ::: theorem thm:ckts-nisan-wigderson (Nisan and Wigderson) {lean="none: stated only; Mathlib has no Boolean circuits"}
 Let $A \in \mathrm{E}$ and $\varepsilon > 0$. Suppose that for all large $n$ each circuit with $n$ inputs and at most $2^{\varepsilon n}$ gates gives the right answer to "$x \in A$" for at most $\bigl( \frac12 + 2^{-\varepsilon n} \bigr) 2^n$ words $x$ of length $n$. Then there is a generator with the properties of @prop:ckts-generator. So $\mathrm{BPP} = \mathrm{P}$.

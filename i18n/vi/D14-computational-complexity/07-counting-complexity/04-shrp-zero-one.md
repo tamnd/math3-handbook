@@ -1,7 +1,7 @@
 ---
 title: "Các phần tử 0 và 1"
 source: content/D14-computational-complexity/07-counting-complexity/04-shrp-zero-one.md
-source_hash: "d03b3723"
+source_hash: "1c1dfd9a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Với một ma trận có các phần tử là $0$ và $1$, trong vĩnh thức k
 Vĩnh thức của các ma trận có các phần tử là $0$ và $1$ là #P-đầy đủ. Vậy số cặp ghép hoàn hảo của một đồ thị hai phía là #P-đầy đủ.
 :::
 
-Đây là [[valiant-permanent-theorem|**định lý Valiant về vĩnh thức**]] [@valiant1979]. Chứng minh biến đổi ma trận $M_\varphi$ qua hai bước. Theo môđun là một lũy thừa lớn của $2$, phần tử $-1$ trở thành một số dương lớn. Sau đó ta dựng các trọng số lớn từ các cung có trọng số $1$.
+Đây là **định lý Valiant về vĩnh thức** [@valiant1979]. Chứng minh biến đổi ma trận $M_\varphi$ qua hai bước. Theo môđun là một lũy thừa lớn của $2$, phần tử $-1$ trở thành một số dương lớn. Sau đó ta dựng các trọng số lớn từ các cung có trọng số $1$.
 
 ## Trọng số từ các cung đơn
 
@@ -116,7 +116,7 @@ Dùng @eq:shrp-lipton theo môđun là từng số trong một số số nguyên
 
 Cùng với @thm:shrp-zero-one, hệ quả này nói rằng: nếu vĩnh thức là dễ đối với phần lớn các ma trận, thì mỗi hàm trong $\mathrm{\#P}$ là dễ đối với mọi đầu vào, khi được dùng đồng xu. @exr:shrp-lipton-half chỉ ra rằng ít hơn “phần lớn” rất nhiều cũng đã đủ.
 
-Vĩnh thức có một tính chất thứ hai thuộc loại này. Một hàm là [[downward-self-reducible|**tự quy dẫn xuống dưới**]] nếu có một máy Turing tính được hàm đó trong thời gian đa thức từ các giá trị của chính hàm đó tại những từ ngắn hơn. Với vĩnh thức, ta khai triển theo hàng thứ nhất:
+Vĩnh thức có một tính chất thứ hai thuộc loại này. Một hàm là **tự quy dẫn xuống dưới** nếu có một máy Turing tính được hàm đó trong thời gian đa thức từ các giá trị của chính hàm đó tại những từ ngắn hơn. Với vĩnh thức, ta khai triển theo hàng thứ nhất:
 $$ \operatorname{perm} M = \sum_{j=1}^{n} m_{1j} \operatorname{perm} M_{1j} , $$ {#eq:shrp-expand}
 trong đó $M_{1j}$ là $M$ sau khi bỏ hàng $1$ và cột $j$. Đẳng thức này suy ra từ @eq:shrp-permanent nếu ta phân loại các hoán vị theo $j = \sigma(1)$. Vậy $n$ câu hỏi về các ma trận có $n - 1$ hàng là đủ. Chương 10 dùng các đa thức trên một đường thẳng theo cách tương tự.
 

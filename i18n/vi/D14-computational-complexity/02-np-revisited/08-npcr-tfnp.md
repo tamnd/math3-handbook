@@ -1,7 +1,7 @@
 ---
 title: "Các bài toán tìm kiếm với sự bảo đảm có nghiệm"
 source: content/D14-computational-complexity/02-np-revisited/08-npcr-tfnp.md
-source_hash: "eef5d542"
+source_hash: "3fde4dbc"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Ta cũng kiểm tra $g^{p-1} \equiv 1$ trong mỗi hàng, như `examples/D14/nps
 ## Lớp TFNP
 
 ::: definition def:npcr-tfnp (Lớp TFNP) {lean="none: chưa có trong Mathlib"}
-Cho $R$ là một tập các cặp từ quyết định được trong thời gian đa thức, và cho $p$ là một đa thức. Giả sử với mỗi $x$ có một $y$ sao cho $|y| \leq p(|x|)$ và $(x, y) \in R$. [[tfnp-class|**Lớp TFNP**]] gồm các bài toán tìm kiếm cho mọi $R$ như vậy: cho $x$, tìm một $y$ nào đó sao cho $|y| \leq p(|x|)$ và $(x, y) \in R$.
+Cho $R$ là một tập các cặp từ quyết định được trong thời gian đa thức, và cho $p$ là một đa thức. Giả sử với mỗi $x$ có một $y$ sao cho $|y| \leq p(|x|)$ và $(x, y) \in R$. **Lớp TFNP** gồm các bài toán tìm kiếm cho mọi $R$ như vậy: cho $x$, tìm một $y$ nào đó sao cho $|y| \leq p(|x|)$ và $(x, y) \in R$.
 
 Một *bộ giải* cho $R$ là một hàm đưa mỗi $x$ tới một $y$ như vậy. Một bài toán tìm kiếm $R$ là *NP-khó* nếu có một máy $M$ quyết định $\mathrm{SAT}$ với sự trợ giúp của một bộ giải $s$ bất kỳ cho $R$, trong thời gian đa thức với cùng một cận cho mọi bộ giải. Máy này có thể viết ra các từ $x$ và nhận câu trả lời $s(x)$ trong một bước.
 :::

@@ -9,7 +9,7 @@ If few edges are bad, a random edge almost never shows it. A walk with $t$ steps
 Let $G$ be a $d$-regular constraint graph. At each vertex number its $d$ edges, where a loop has one number. A *walk* $w$ with $t$ steps is a list $v_0, e_1, v_1, \dots, e_t, v_t$, where each edge $e_i$ joins $v_{i-1}$ and $v_i$. There are $n d^t$ walks. A *uniform walk* is one of them, chosen uniformly: its start $v_0$ is uniform, and each step takes a uniform edge at the present vertex.
 
 ::: definition def:pcpg-power (Powering of a constraint graph) {lean="none: Mathlib has no constraint graphs"}
-Let $G = (V, E, \Sigma, C)$ be a $d$-regular constraint graph and $t \geq 1$. Let $B(v)$ be the set of the vertices at distance at most $t$ from $v$. It has at most $b = 1 + d + \dots + d^t$ elements. The [[graph-powering|**powering of a constraint graph**]] turns $G$ into its *power* $G^t$, the following constraint graph.
+Let $G = (V, E, \Sigma, C)$ be a $d$-regular constraint graph and $t \geq 1$. Let $B(v)$ be the set of the vertices at distance at most $t$ from $v$. It has at most $b = 1 + d + \dots + d^t$ elements. The **powering of a constraint graph** turns $G$ into its *power* $G^t$, the following constraint graph.
 
 1. Its vertices are those of $G$. Its alphabet is $\Sigma^b$. A letter $a_v$ of the vertex $v$ is read as a function $a_v \colon B(v) \to \Sigma$, with one place of the word for each vertex of $B(v)$ in a fixed order. Other places are ignored. We call $a_v(u)$ the *opinion* of $v$ on $u$.
 2. For each walk $w$ with $t$ steps there is one edge between $v_0$ and $v_t$. The letters $a$ at $v_0$ and $a'$ at $v_t$ satisfy it if for each $i = 1, \dots, t$ the pair $(a(v_{i-1}), a'(v_i))$ satisfies the constraint of $e_i$.
@@ -83,7 +83,7 @@ and $\mathrm{UNSAT}(G) = 0$ implies $\mathrm{UNSAT}(G^t) = 0$. With $p = \frac{\
 $$ \beta = \frac{\kappa^4}{4} \Bigl( 1 + \frac{d}{d - \lambda} \Bigr)^{-1} , \qquad \kappa = \frac{1}{2s} \exp \Bigl( - \frac{4 + \sqrt{2s}}{p} \Bigr) . $$ {#eq:pcpg-beta}
 :::
 
-This is the [[gap-amplification|**gap amplification**]]. The plan of the proof has four steps.
+This is the **gap amplification**. The plan of the proof has four steps.
 
 1. From an assignment of $G^t$ we take the most popular opinion on each vertex. This is an assignment $\sigma$ of $G$, so it violates a set $F$ of at least $\mathrm{UNSAT}(G) |E|$ edges.
 2. We look only at the steps in a window of about $\sqrt t$ steps in the middle of the walk. In the window, both ends agree with $\sigma$ with probability at least $\kappa$. This needs the loops.

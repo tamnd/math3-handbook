@@ -1,7 +1,7 @@
 ---
 title: "Ba bit"
 source: content/D14-computational-complexity/12-hardness-of-approximation/07-inap-hastad.md
-source_hash: "02b7ea25"
+source_hash: "11f699c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Cho $0 < \varepsilon < \frac14$. Với các danh sách gồm $m \geq 1$ phương
 2. mỗi phép gán thỏa mãn nhiều nhất $(\frac12 + \varepsilon) m$ phương trình.
 :::
 
-Đây là [[hastad-three-bit-theorem|**định lý ba bit của Håstad**]] [@hastad2001]. Phát biểu theo các bộ kiểm chứng: mỗi ngôn ngữ trong $\mathrm{NP}$ có một bộ kiểm chứng với $O(\log n)$ bit ngẫu nhiên, đọc *ba* bit của chứng minh và so sánh tổng của ba bit đó với một bit $b$. Bộ kiểm chứng chấp nhận các chứng minh đúng với xác suất ít nhất là $1 - \varepsilon$, và chấp nhận mọi chứng minh của các mệnh đề sai với xác suất nhiều nhất là $\frac12 + \varepsilon$.
+Đây là **định lý ba bit của Håstad** [@hastad2001]. Phát biểu theo các bộ kiểm chứng: mỗi ngôn ngữ trong $\mathrm{NP}$ có một bộ kiểm chứng với $O(\log n)$ bit ngẫu nhiên, đọc *ba* bit của chứng minh và so sánh tổng của ba bit đó với một bit $b$. Bộ kiểm chứng chấp nhận các chứng minh đúng với xác suất ít nhất là $1 - \varepsilon$, và chấp nhận mọi chứng minh của các mệnh đề sai với xác suất nhiều nhất là $\frac12 + \varepsilon$.
 
 ::: remark rem:inap-gauss (Vì sao không phải là xác suất một)
 Trong trường hợp 1, không thể thay số $1 - \varepsilon$ bằng $1$, nếu $\mathrm{P} \neq \mathrm{NP}$. Nếu có thể thỏa mãn mọi phương trình cùng một lúc, thì phép khử Gauss theo môđun $2$ phát hiện ra điều này trong thời gian đa thức. Đó là cái giá của một phép kiểm tra tuyến tính.
