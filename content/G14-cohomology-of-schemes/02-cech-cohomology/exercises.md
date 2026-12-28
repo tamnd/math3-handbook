@@ -112,9 +112,6 @@ theorem standard_exact [IsLocalization.Away (f * g) FG] (h : IsCoprime f g)
 ```
 :::
 
-::: lean exr:cech-lean
-:::
-
 ## Talk about it
 
 1. Which facts of this chapter hold for every sheaf on every space, which need quasi-coherent sheaves, and which need a separated scheme?
