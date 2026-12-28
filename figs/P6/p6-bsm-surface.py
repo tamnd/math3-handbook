@@ -34,17 +34,17 @@ for c in LEVELS:
     s = [p[1] for p in LINES[c]]
     assert all(x < y + 1e-9 for x, y in zip(s, s[1:])) and 60 < s[0] and s[-1] < 160
 
-ALT = ("A plot in the plane of the time from 0 to 1 and the stock price from 60 to 150 with six rising curves, one "
-       "above the other. Each ends at the time 1 at the height 100 plus its level: 101, 105, 110, 120, 130 and 140. "
-       "The lowest curve starts near 75 at the time 0 and climbs steeply near the end; the upper curves start near "
-       "90, 99, 113, 124 and 135 and are almost straight. Each curve carries its level as a small number near the "
-       "time 0.5.")
+ALT = ("A plot of six contour lines of the call price, one for each level, in the plane of the time from 0 to 1 "
+       "and the stock price from 60 to 150. All lines have the same colour. Each line rises and ends at the time 1 "
+       "at the height 100 plus its level: 101, 105, 110, 120, 130 and 140. The lowest line starts near 75 at the "
+       "time 0 and climbs steeply near the end; the upper lines start near 90, 99, 113, 124 and 135 and are almost "
+       "straight. Each line carries its level as a small number near the time 0.5.")
 
 
 @figure("p6-bsm-surface", size=(FULL, 2.4), aspect="auto", alt=ALT)
 def surface(c):
     c.axes(0, 1, 60, 150, xlabel="t", ylabel="S", xticks=[0.25, 0.5, 0.75, 1], yticks=[80, 100, 120, 140],
            over=0.04, origin=(0, 60), zero="")
-    for i, lev in enumerate(LEVELS):
-        c.curve(LINES[lev], color=f"series{i % 5 + 1}", width=0.9)
+    for lev in LEVELS:
+        c.curve(LINES[lev], color="series1", width=0.9)
         c.label((0.5, round(level(lev, 0.5), 3)), str(lev), pos="above", size="footnotesize", halo=True)

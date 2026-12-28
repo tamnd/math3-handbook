@@ -26,9 +26,10 @@ for e, sd, mean in zip(ERRORS, SDS, MEANS):
 assert [int((np.abs(e) > 6).sum()) for e in ERRORS] == [59, 2, 0]
 assert max(h.max() for h in HEIGHTS) < 1.2
 
-ALT = ("Three panels of histograms with the same horizontal axis from -6 to 6. All three are centred at 0. The first "
-       "one is wide and low, reaching about 0.27; the second one is narrower and higher, at about 0.54; the third "
-       "one is a tall narrow spike near 0, reaching just above 1.")
+ALT = ("Three panels of histograms, (a) for 12, (b) for 52 and (c) for 252 dates, with the same horizontal axis "
+       "from -6 to 6. All three are centred at 0. The first one is wide and low, reaching about 0.27; the second one "
+       "is narrower and higher, at about 0.54; the third one is a tall narrow spike near 0, reaching just above 1. "
+       "The 59 errors of panel (a) and the 2 errors of panel (b) that lie outside -6 to 6 are not drawn.")
 
 
 @figure("p6-bsm-hedging-error", size=(FULL, 1.9), panels=3, share=True, aspect="auto", alt=ALT)

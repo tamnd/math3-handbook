@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.68pt" height="133.23pt" viewBox="0 0 373.68 133.23">
-<!-- figure p6-bsm-hedging-error from figs/P6/p6-bsm-hedging-error.py, function errors; no label -->
-<metadata id="m3-figure">{"name": "p6-bsm-hedging-error", "source": "figs/P6/p6-bsm-hedging-error.py", "function": "errors", "labels": [], "sha256": "0a81e775cbb756dbe56f35390e9c19af4a474831a66a2014306647fa65339bd1", "alt": "Three panels of histograms with the same horizontal axis from -6 to 6. All three are centred at 0. The first one is wide and low, reaching about 0.27; the second one is narrower and higher, at about 0.54; the third one is a tall narrow spike near 0, reaching just above 1."}</metadata>
+<!-- figure p6-bsm-hedging-error from figs/P6/p6-bsm-hedging-error.py, function errors; fig:bsm-hedging-error -->
+<metadata id="m3-figure">{"name": "p6-bsm-hedging-error", "source": "figs/P6/p6-bsm-hedging-error.py", "function": "errors", "labels": ["fig:bsm-hedging-error"], "sha256": "967865541117246f7ee9aea76bc92bc1e3ca255dd3e3daab3fc2613b84daf6cc", "alt": "Three panels of histograms, (a) for 12, (b) for 52 and (c) for 252 dates, with the same horizontal axis from -6 to 6. All three are centred at 0. The first one is wide and low, reaching about 0.27; the second one is narrower and higher, at about 0.54; the third one is a tall narrow spike near 0, reaching just above 1. The 59 errors of panel (a) and the 2 errors of panel (b) that lie outside -6 to 6 are not drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

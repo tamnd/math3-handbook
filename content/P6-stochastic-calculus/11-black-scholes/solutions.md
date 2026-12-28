@@ -42,7 +42,7 @@ title: Solutions
 ## Exercises
 
 ::: solution exr:bsm-parity-check
-$P = 95.1229 \cdot (1 - 0.559618) - 100 \cdot (1 - 0.636831) = 41.8905 - 36.3169 = 5.5735$. Then $C - P = 10.4506 - 5.5735 = 4.8771$, and $100 - 100 e^{-0.05} = 100 - 95.1229 = 4.8771$.
+$P = 95.1229 \cdot (1 - 0.559618) - 100 \cdot (1 - 0.636831) = 41.8904 - 36.3169 = 5.5735$. Then $C - P = 10.4506 - 5.5735 = 4.8771$, and $100 - 100 e^{-0.05} = 100 - 95.1229 = 4.8771$.
 :::
 
 ::: solution exr:bsm-zero-rate
@@ -72,7 +72,7 @@ By @eq:bsm-put, $P = C - x + K e^{-r \tau}$. So $\Delta_P = \Phi(d_1) - 1 = -\Ph
 :::
 
 ::: solution exr:bsm-forward
-The claim $S_T - F$ is bounded below by $-F$ and is in $L^2(\mathbb{Q})$, so by @cor:bsm-price it costs $e^{-rT} \mathbb{E}_{\mathbb{Q}}(S_T - F) = s_0 - F e^{-rT}$, which is $0$ exactly for $F = s_0 e^{rT} = 100 e^{0.05} = 105.13$. For the call, $(S_T - K)^+ \ge S_T - K$ and $(S_T - K)^+ \ge 0$, with strict inequality on the events $\{S_T < K\}$ and $\{S_T > K\}$ respectively, which both have positive probability under $\mathbb{Q}$. Take the means: $C > s_0 - K e^{-rT}$ and $C > 0$. Also $(S_T - K)^+ < S_T$, so $C < s_0$. If a call sells at $p \ge s_0$, sell it, buy one share and put $p - s_0$ in the bond. This costs $0$, and at $T$ it is worth $S_T - (S_T - K)^+ + (p - s_0) e^{rT} \ge \min(S_T, K) > 0$.
+The claim $S_T - F$ is bounded below by $-F$ and is in $L^2(\mathbb{Q})$, so by @cor:bsm-price it costs $e^{-rT} \mathbb{E}_{\mathbb{Q}}(S_T - F) = s_0 - F e^{-rT}$, which is $0$ exactly for $F = s_0 e^{rT} = 100 e^{0.05} = 105.13$. For the call, $(S_T - K)^+ \ge S_T - K$ and $(S_T - K)^+ \ge 0$, with strict inequality on the events $\{S_T < K\}$ and $\{S_T > K\}$ respectively, which both have positive probability under $\mathbb{Q}$. Take the means: $C > s_0 - K e^{-rT}$ and $C > 0$. Also $(S_T - K)^+ < S_T$, so $C < s_0$. If a call sells at $p \ge s_0$, sell it at the time $0$, buy one share and put $p - s_0$ in the bond, and keep the three positions until $T$. This static strategy in the market of the stock, the bond and the call costs $0$. At $T$ it is worth $S_T - (S_T - K)^+ + (p - s_0) e^{rT} \ge \min(S_T, K) > 0$. Before $T$ the short call has the value $-v(t, S_t) > -S_t$, by the bound $C < s_0$ for the time to maturity $T - t$, so the value of the strategy is positive and the strategy is admissible. So it is an arbitrage.
 :::
 
 ::: solution exr:bsm-two-stocks
@@ -108,7 +108,7 @@ For $c \in \mathbb{R}$ and $d > 0$, $\mathbb{E}(c + d Z)^+ = \int_{-c/d}^\infty 
 :::
 
 ::: solution exr:bsm-american-call
-Since $r \ge 0$ and $\tau \le T$, $e^{-r \tau}(S_\tau - K)^+ = (\widetilde S_\tau - e^{-r \tau} K)^+ \le (\widetilde S_\tau - e^{-rT} K)^+$. The discounted stock is a continuous $\mathbb{Q}$-martingale (@prop:bsm-emm), so $\widetilde S_\tau = \mathbb{E}_{\mathbb{Q}}[\widetilde S_T \mid \mathcal{F}_\tau]$ by @thm:ctm-optional-stopping with the stopping times $\tau \le T$. Let $c = e^{-rT} K$. Since $(y - c)^+ \ge y - c$ and $(y - c)^+ \ge 0$, monotonicity of the conditional mean (@thm:cexp-properties) gives $\mathbb{E}_{\mathbb{Q}}[(\widetilde S_T - c)^+ \mid \mathcal{F}_\tau] \ge (\widetilde S_\tau - c)^+$. Take the means: $\mathbb{E}_{\mathbb{Q}} e^{-r \tau}(S_\tau - K)^+ \le \mathbb{E}_{\mathbb{Q}} (\widetilde S_T - c)^+ = C$. The choice $\tau = T$ attains the bound, so waiting until $T$ is optimal.
+Since $r \ge 0$ and $\varrho \le T$, $e^{-r \varrho}(S_\varrho - K)^+ = (\widetilde S_\varrho - e^{-r \varrho} K)^+ \le (\widetilde S_\varrho - e^{-rT} K)^+$. The discounted stock is a continuous $\mathbb{Q}$-martingale (@prop:bsm-emm), so $\widetilde S_\varrho = \mathbb{E}_{\mathbb{Q}}[\widetilde S_T \mid \mathcal{F}_\varrho]$ by @thm:ctm-optional-stopping with the stopping times $\varrho \le T$. Let $c = e^{-rT} K$. Since $(y - c)^+ \ge y - c$ and $(y - c)^+ \ge 0$, monotonicity of the conditional mean (@thm:cexp-properties) gives $\mathbb{E}_{\mathbb{Q}}[(\widetilde S_T - c)^+ \mid \mathcal{F}_\varrho] \ge (\widetilde S_\varrho - c)^+$. Take the means: $\mathbb{E}_{\mathbb{Q}} e^{-r \varrho}(S_\varrho - K)^+ \le \mathbb{E}_{\mathbb{Q}} (\widetilde S_T - c)^+ = C$. The choice $\varrho = T$ attains the bound, so waiting until $T$ is optimal.
 :::
 
 ::: solution exr:bsm-compute

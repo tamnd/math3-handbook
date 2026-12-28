@@ -31,7 +31,7 @@ Use @prop:bsm-parity to find the delta, gamma, vega and theta of the put, and co
 :::
 
 ::: exercise exr:bsm-forward {level=2}
-A forward contract with the price $F$ pays $S_T - F$ at $T$. Show with @cor:bsm-price that it costs $0$ now exactly when $F = s_0 e^{rT}$, which is $105.13$ for the numbers of Section 11.1. Show that $(s_0 - K e^{-rT})^+ < C < s_0$ for the call, and give a strategy that is an arbitrage if a call is sold at a price $p \ge s_0$.
+A forward contract with the price $F$ pays $S_T - F$ at $T$. Show with @cor:bsm-price that it costs $0$ now exactly when $F = s_0 e^{rT}$, which is $105.13$ for the numbers of Section 11.1. Show that $(s_0 - K e^{-rT})^+ < C < s_0$ for the call, and give a strategy that is an arbitrage if a call is sold at a price $p \ge s_0$. Here the market has the stock, the bond and the call, a third asset that is traded at the time $0$ only, and @def:bsm-arbitrage extends to this market.
 :::
 
 ::: exercise exr:bsm-two-stocks {level=2}
@@ -51,7 +51,7 @@ Show that $\log S_T$ is normal with the mean $\log s_0 + (\mu - \frac12 \sigma^2
 :::
 
 ::: exercise exr:bsm-wrong-vol-gain {level=3}
-A trader sells a call at the price $C^s$ computed with a volatility $s > \sigma$, while the stock has the volatility $\sigma$. (a) She hedges with the replicating strategy of @thm:bsm-pde for $\sigma$, started from $C^\sigma$, and puts $C^s - C^\sigma$ in the bond. Show that her profit at $T$ is $e^{rT}(C^s - C^\sigma) > 0$ on every path. (b) She hedges as in @prop:bsm-wrong-volatility with $s$. Show that her profit is $\ge 0$ almost surely and that its discounted mean under $\mathbb{Q}$ is $C^s - C^\sigma$.
+A trader sells a call at the price $C^s$ computed with a volatility $s > \sigma$, while the stock has the volatility $\sigma$. (a) She hedges with the replicating strategy of @thm:bsm-pde for $\sigma$, started from $C^\sigma$, and puts $C^s - C^\sigma$ in the bond. Show that her profit at $T$ is $e^{rT}(C^s - C^\sigma) > 0$ almost surely. (b) She hedges as in @prop:bsm-wrong-volatility with $s$. Show that her profit is $\ge 0$ almost surely and that its discounted mean under $\mathbb{Q}$ is $C^s - C^\sigma$.
 :::
 
 ::: exercise exr:bsm-incomplete {level=3}
@@ -63,7 +63,7 @@ In Bachelier's model with the rate $0$, $S_t = S_0 + a W_t$ with a constant $a >
 :::
 
 ::: exercise exr:bsm-american-call {level=4}
-Let $r \ge 0$. An American call pays $(S_\tau - K)^+$ at a stopping time $\tau \le T$ that its holder chooses. Show that $\mathbb{E}_{\mathbb{Q}} e^{-r \tau} (S_\tau - K)^+ \le C$ for every such $\tau$, where $C$ is the price of the European call. So it is never better to exercise early. Use @thm:ctm-optional-stopping for $\widetilde S$ and $e^{-r \tau} K \ge e^{-rT} K$. Chapter 10 treats American options in general.
+Let $r \ge 0$. An American call pays $(S_\varrho - K)^+$ at a stopping time $\varrho \le T$ that its holder chooses. Show that $\mathbb{E}_{\mathbb{Q}} e^{-r \varrho} (S_\varrho - K)^+ \le C$ for every such $\varrho$, where $C$ is the price of the European call. So it is never better to exercise early. Use @thm:ctm-optional-stopping for $\widetilde S$ and $e^{-r \varrho} K \ge e^{-rT} K$. Chapter 10 treats American options in general.
 :::
 
 ::: exercise exr:bsm-compute {level=2 compute=true}

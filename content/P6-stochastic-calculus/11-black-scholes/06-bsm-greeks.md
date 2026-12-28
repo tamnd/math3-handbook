@@ -75,7 +75,7 @@ for i := 0; i < n; i++ {
 :::
 
 ::: example ex:bsm-hedge-path (One hedged path)
-With the seed $1105$, $\mu = 0.1$ and $252$ dates, the call of Section 11.1 is hedged along one path. The stock ends at $S_1 = 86.6511$, so the call pays $0$, and the portfolio ends at $V_1 = 0.3423$ (@fig:bsm-hedge). Over $10000$ paths the error $V_T - (S_T - K)^+$ has the mean and the standard deviation below; the mean is $0$ within two standard errors.
+With the seed $1105$, $\mu = 0.1$ and $252$ dates, the call of Section 11.1 is hedged along one path. The stock ends at $S_1 = 86.6511$, so the call pays $0$, and the portfolio ends at $V_1 = 0.3423$ (@fig:bsm-hedge). Over $10000$ paths, with the seeds $1102$, $1103$ and $1104$ for $12$, $52$ and $252$ dates, the error $V_T - (S_T - K)^+$ has the mean and the standard deviation below; the mean is $0$ within two standard errors.
 
 | dates $n$ | mean (standard error) | standard deviation | standard deviation times $\sqrt n$ |
 |---|---|---|---|
@@ -91,7 +91,7 @@ The standard deviation falls like $n^{-1/2}$, so halving the error needs four ti
 :::
 
 ::: figure fig:bsm-hedging-error {fig=p6-bsm-hedging-error width=0.95}
-Histograms of the hedging error $V_T - (S_T - K)^+$ over $10000$ paths for $12$, $52$ and $252$ dates, in three panels with the same horizontal scale from $-6$ to $6$. Each histogram is centred near $0$, and the spread shrinks from the standard deviation $1.87$ to $0.93$ and $0.44$. The $59$ errors for $12$ dates and the $2$ errors for $52$ dates that are outside $[-6, 6]$ are not shown.
+Histograms of the hedging error $V_T - (S_T - K)^+$ over $10000$ paths for (a) $12$, (b) $52$ and (c) $252$ dates, with the same horizontal scale from $-6$ to $6$. Each histogram is centred near $0$, and the spread shrinks from the standard deviation $1.87$ to $0.93$ and $0.44$. The $59$ errors for $12$ dates and the $2$ errors for $52$ dates that are outside $[-6, 6]$ are not shown.
 :::
 
 ::: check chk:bsm-greeks

@@ -5,7 +5,7 @@ title: "The martingale measure"
 Under $\mathbb{P}$ the discounted stock satisfies $d\widetilde S_t = \sigma \widetilde S_t (dB_t + \theta \, dt)$ with $\theta = (\mu - r)/\sigma$. The number $\theta$ is the market price of risk: the extra return $\mu - r$ of the stock over the bond per unit of volatility. If $\theta \ne 0$ then $\widetilde S$ is not a martingale under $\mathbb{P}$. Girsanov's theorem removes the drift $\theta$ by a change of measure.
 
 ::: proposition prop:bsm-emm (The martingale measure)
-Let $L = -\theta B^T$, and let $\mathbb{Q}$ be the probability on $\mathcal{F}_\infty$ with
+Let $L = -\theta B^T$, with the stochastic exponential $\mathcal{E}(L)$ of @thm:itof-exponential, and let $\mathbb{Q}$ be the probability on $\mathcal{F}_\infty$ with
 $$ \frac{d\mathbb{Q}}{d\mathbb{P}} = \mathcal{E}(L)_T = \exp\Big( -\theta B_T - \frac{\theta^2 T}{2} \Big) . $$ {#eq:bsm-density}
 
 1. $\mathbb{Q} \sim \mathbb{P}$ on $\mathcal{F}_\infty$, the process $W_t = B_t + \theta (t \wedge T)$ is an $(\mathcal{F}_t)$ Brownian motion under $\mathbb{Q}$, and for $t \le T$
