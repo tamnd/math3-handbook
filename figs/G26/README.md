@@ -4,6 +4,7 @@ Written by `mhb figs --index --volume G26`; do not edit. Each picture is drawn f
 
 | Figure | Program | Label | Used at |
 | --- | --- | --- | --- |
+| <img src="g26-cbod-hausdorff.svg" width="220" alt="g26-cbod-hausdorff"><br>g26-cbod-hausdorff | [g26-cbod-hausdorff.py `hausdorff`](g26-cbod-hausdorff.py#L66) | fig:cbod-hausdorff | [G26-convex-geometry/02-convex-bodies/04-cbod-metric.md:9](../../content/G26-convex-geometry/02-convex-bodies/04-cbod-metric.md#L9) |
 | <img src="g26-cbod-reuleaux.svg" width="220" alt="g26-cbod-reuleaux"><br>g26-cbod-reuleaux | [g26-cbod-reuleaux.py `reuleaux`](g26-cbod-reuleaux.py#L55) | fig:cbod-reuleaux | [G26-convex-geometry/02-convex-bodies/01-cbod-opening.md:11](../../content/G26-convex-geometry/02-convex-bodies/01-cbod-opening.md#L11) |
 | <img src="g26-cbod-sum.svg" width="220" alt="g26-cbod-sum"><br>g26-cbod-sum | [g26-cbod-sum.py `sums`](g26-cbod-sum.py#L72) | fig:cbod-sum | [G26-convex-geometry/02-convex-bodies/03-cbod-support.md:116](../../content/G26-convex-geometry/02-convex-bodies/03-cbod-support.md#L116) |
 | <img src="g26-cbod-support.svg" width="220" alt="g26-cbod-support"><br>g26-cbod-support | [g26-cbod-support.py `support`](g26-cbod-support.py#L46) | fig:cbod-support | [G26-convex-geometry/02-convex-bodies/03-cbod-support.md:17](../../content/G26-convex-geometry/02-convex-bodies/03-cbod-support.md#L17) |
