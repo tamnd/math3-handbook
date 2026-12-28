@@ -1,0 +1,5 @@
+# The labels of figs/G14/g14-dgen-lifts.py in Vietnamese.
+'on two sets': 'trên hai tập'
+'on all three sets': 'trên cả ba tập'
+alt:
+  g14-dgen-lifts: "Bên trái: ba tập mở hình tròn, U_1 ở phía dưới bên trái, U_2 ở phía trên và U_3 ở phía dưới bên phải. Bên trong chúng có f_1, f_2 và f_3. Các phần chung của hai tập mang các nhãn h_12, h_23 và h_13, và cả ba tập có một phần chung. Bên phải: các quy tắc f_2 - f_1 = d h_12, f_3 - f_2 = d h_23, f_3 - f_1 = d h_13 trên hai tập, và h_12 + h_23 = h_13 trên cả ba tập."

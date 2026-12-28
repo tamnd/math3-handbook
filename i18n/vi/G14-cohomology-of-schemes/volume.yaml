@@ -16,7 +16,10 @@ chapters:
   - 08-base-change
   - 09-hilbert-polynomials
   - 10-algebraic-de-rham
+  - 11-characteristic-p
+  - 12-chow-groups
+  - 13-chern-classes
 source: content/G14-cohomology-of-schemes/volume.yaml
-source_hash: "3c80aa1c"
+source_hash: "e47b6f43"
 translator: agent
 reviewed_by: ""

@@ -1,7 +1,7 @@
 ---
 title: "Tính bó đối ngẫu hóa"
 source: content/G14-cohomology-of-schemes/05-serre-duality/07-sdua-computed.md
-source_hash: "69980fb2"
+source_hash: "fc295f5d"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $$ \operatorname{Ext}^r_A(B, N) \cong \operatorname{Hom}_B\bigl(\Lambda^r(I/I^2)
 ::: proof
 
 1. Các $\bar f_i$ sinh ra $I/I^2$. Giả sử $\sum_i a_if_i \in I^2$. Khi đó $\sum_i a_if_i = \sum_i b_if_i$ với $b_i \in I$. Vậy $(a_i - b_i)_i$ là một chu trình trong $K_1(f)$, và nó là ảnh của một phần tử của $K_2(f)$. Các phần tử của ma trận của $K_2(f) \to K_1(f)$ là $0$ hoặc $\pm f_j$, nên $a_i - b_i \in I$, và $a_i \in I$.
-2. Phức $K(f)$ là một giải thức tự do của $B$ có độ dài $r$, nên $\operatorname{Ext}^i_A(B, N)$ là đối đồng điều của $\operatorname{Hom}_A(K(f), N)$. Đối đồng điều này bằng $0$ với $i > r$. Theo @eq:exto-koszul-d, vi phân biến $e_{1 \cdots r}$ thành một tổng các phần tử cơ sở với các hệ số $\pm f_j$. Vậy ảnh của $\operatorname{Hom}(K_{r-1}(f), N)$ trong $\operatorname{Hom}(K_r(f), N) = N$ là $IN$. Cùng với phần 1, điều này cho ta đẳng cấu cần tìm. Bây giờ cho $g_1, \dots, g_r$ là các phần tử sinh khác của $I$ có cùng tính chất, và $g_j = \sum_l c_{jl}f_l$. Ánh xạ $K_1(g) \to K_1(f)$, $e'_j \mapsto \sum_l c_{jl}e_l$, và các lũy thừa ngoài của nó lập thành một cấu xạ giữa các phức $K(g) \to K(f)$ nằm trên ánh xạ đồng nhất của $B$. Ở bậc $r$, cấu xạ này biến $e'_{1 \cdots r}$ thành $\det(c)e_{1 \cdots r}$ (@prop:talg-det-top). Vậy đối với $g$, lớp của $u$ được cho bởi $u'$ với $u'(e'_{1 \cdots r}) = \det(c)u(e_{1 \cdots r})$. Trong $\Lambda^r(I/I^2)$ ta có $\bar g_1 \wedge \cdots \wedge \bar g_r = \det(\bar c)\bar f_1 \wedge \cdots \wedge \bar f_r$. Vậy $u$ và $u'$ xác định cùng một đồng cấu. $\square$
+2. Phức $K(f)$ là một giải thức tự do của $B$ có độ dài $r$, nên $\operatorname{Ext}^i_A(B, N)$ là đối đồng điều của $\operatorname{Hom}_A(K(f), N)$. Đối đồng điều này bằng $0$ với $i > r$. Theo @eq:exto-koszul-d, vi phân biến $e_{1 \cdots r}$ thành một tổng các phần tử cơ sở với các hệ số $\pm f_j$. Vậy ảnh của $\operatorname{Hom}(K_{r-1}(f), N)$ trong $\operatorname{Hom}(K_r(f), N) = N$ là $IN$. Cùng với phần 1, điều này cho ta đẳng cấu cần tìm. Bây giờ cho $g_1, \dots, g_r$ là các phần tử sinh khác của $I$ có cùng tính chất, và $g_j = \sum_l c_{jl}f_l$. Ánh xạ $K_1(g) \to K_1(f)$, $e'_j \mapsto \sum_l c_{jl}e_l$, và các lũy thừa ngoài của nó lập thành một cấu xạ giữa các phức $K(g) \to K(f)$ nằm trên ánh xạ đồng nhất của $B$. Ở bậc $r$, cấu xạ này biến $e'_{1 \cdots r}$ thành $\det(c)e_{1 \cdots r}$ (@prop:talg-det-top). Vậy đối với $g$, lớp của $u$ được cho bởi $u'$ với $u'(e'_{1 \cdots r}) = \det(c)u(e_{1 \cdots r})$. Trong $\Lambda^r(I/I^2)$ ta có $\bar g_1 \wedge \cdots \wedge \bar g_r = \det(\bar c)\bar f_1 \wedge \cdots \wedge \bar f_r$. Vậy $u$ và $u'$ xác định cùng một đồng cấu.
 :::
 
 ## Giao đầy đủ địa phương
@@ -44,7 +44,7 @@ Nói riêng, $\omega^\circ_X$ là khả nghịch, và tính đối ngẫu đúng
 ::: proof
 Tại một điểm đóng $x$ của $X$, vành $\mathcal{O}_{X, x}$ là thương của một vành địa phương chính quy có số chiều $N$ theo một dãy chính quy có độ dài $r$. Vậy nó là Cohen-Macaulay có số chiều $N - r$ theo @prop:sdua-cm-rules. Như trong chứng minh của @thm:sdua-duality, điều này cho ta hai khẳng định đầu, và do đó cho ta $\omega^\circ_X = \mathcal{E}xt^r(\mathcal{O}_X, \omega_P)$ và tính đối ngẫu ở mọi bậc.
 
-Cho $x \in X$. Có một lân cận mở afin $U = \operatorname{Spec} A$ của $x$ trong $P$ và các phần tử $f_1, \dots, f_r \in \mathcal{I}(U)$ có các mầm lập thành một dãy chính quy sinh ra $\mathcal{I}_x$. Các môđun đồng điều của $K(f)$ là hữu hạn sinh, và ở các bậc dương, các thớ của chúng tại $x$ bằng $0$ theo @thm:exto-koszul-regular. Vậy sau khi thu nhỏ $U$, phức $K(f)$ khớp ở các bậc dương, và $f_1, \dots, f_r$ sinh ra $I = \mathcal{I}(U)$. Đặt $N = \omega_P(U)$. Trên $X \cap U$, bó $\omega^\circ_X$ ứng với $\operatorname{Ext}^r_A(A/I, N)$ theo @prop:sdua-ext-affine. Theo @lem:sdua-conormal, môđun này là $\operatorname{Hom}(\Lambda^r(I/I^2), N/IN)$, và $I/I^2$ là tự do hạng $r$. Đẳng cấu không phụ thuộc vào các $f_i$ và tương thích với các tập mở nhỏ hơn. Vậy các đẳng cấu địa phương dán lại thành @eq:sdua-lci. $\square$
+Cho $x \in X$. Có một lân cận mở afin $U = \operatorname{Spec} A$ của $x$ trong $P$ và các phần tử $f_1, \dots, f_r \in \mathcal{I}(U)$ có các mầm lập thành một dãy chính quy sinh ra $\mathcal{I}_x$. Các môđun đồng điều của $K(f)$ là hữu hạn sinh, và ở các bậc dương, các thớ của chúng tại $x$ bằng $0$ theo @thm:exto-koszul-regular. Vậy sau khi thu nhỏ $U$, phức $K(f)$ khớp ở các bậc dương, và $f_1, \dots, f_r$ sinh ra $I = \mathcal{I}(U)$. Đặt $N = \omega_P(U)$. Trên $X \cap U$, bó $\omega^\circ_X$ ứng với $\operatorname{Ext}^r_A(A/I, N)$ theo @prop:sdua-ext-affine. Theo @lem:sdua-conormal, môđun này là $\operatorname{Hom}(\Lambda^r(I/I^2), N/IN)$, và $I/I^2$ là tự do hạng $r$. Đẳng cấu không phụ thuộc vào các $f_i$ và tương thích với các tập mở nhỏ hơn. Vậy các đẳng cấu địa phương dán lại thành @eq:sdua-lci.
 :::
 
 ::: example ex:sdua-complete-intersection (Các giao đầy đủ)
@@ -66,7 +66,7 @@ Theo @prop:smo-sheaf-rules, dãy này là khớp, có thể trừ ở đầu bê
 
 Cho $x$ là một điểm đóng của $X$. Chọn $f_1, \dots, f_r \in \mathcal{I}_x$ sao cho $df_1, \dots, df_r$ là một cơ sở của $\mathcal{M}_x$. Gọi $Z$ là lược đồ con đóng $f_1 = \cdots = f_r = 0$ của một lân cận nhỏ của $x$ trong $P$. Vậy $X \subseteq Z$ ở gần $x$. Các $df_i$ độc lập tuyến tính trong thớ thặng dư của $\Omega_P$ tại $x$, vì $\mathcal{M}$ là một hạng tử trực tiếp địa phương. Vậy thớ thặng dư của $\Omega_Z$ tại $x$ có số chiều $N - r = n$. Theo @prop:hsam-parameters-exist, ta có $\dim\mathcal{O}_{Z, x} \geq N - r = n$. Do đó đẳng thức xảy ra trong @thm:smo-regular, và $Z$ trơn tại $x$ với số chiều tương đối $n$. Vậy $\mathcal{O}_{Z, x}$ là một vành chính quy có số chiều $n$, và do đó là một miền nguyên. Vành $\mathcal{O}_{X, x}$ là một vành thương của nó và cũng có số chiều $n$, theo @thm:smo-regular cho $X$. Thương của một miền nguyên theo một iđêan khác $0$ có số chiều nhỏ hơn. Vậy $\mathcal{O}_{X, x} = \mathcal{O}_{Z, x}$ và $\mathcal{I}_x = (f_1, \dots, f_r)$. Theo phần 3 của @prop:sdua-cm-rules, dãy $f_1, \dots, f_r$ là một dãy chính quy. Các vành địa phương tại các điểm khác của $X$ là các địa phương hóa của các vành địa phương tại các điểm đóng, và một dãy chính quy vẫn chính quy sau khi địa phương hóa, miễn là thương khác $0$. Vậy $X$ là một giao đầy đủ địa phương.
 
-Ánh xạ $\mathcal{I}/\mathcal{I}^2 \to \mathcal{M}$ biến cơ sở $\bar f_i$ tại $x$ thành cơ sở $df_i$. Vậy nó là một đẳng cấu, và dãy là khớp. Theo @lem:smo-det, $\omega_P|_X \cong \det(\mathcal{I}/\mathcal{I}^2) \otimes \omega_X$. Cùng với @eq:sdua-lci, điều này cho ta $\omega_X \cong \omega^\circ_X$. Khẳng định cuối cùng là @eq:sdua-serre. $\square$
+Ánh xạ $\mathcal{I}/\mathcal{I}^2 \to \mathcal{M}$ biến cơ sở $\bar f_i$ tại $x$ thành cơ sở $df_i$. Vậy nó là một đẳng cấu, và dãy là khớp. Theo @lem:smo-det, $\omega_P|_X \cong \det(\mathcal{I}/\mathcal{I}^2) \otimes \omega_X$. Cùng với @eq:sdua-lci, điều này cho ta $\omega_X \cong \omega^\circ_X$. Khẳng định cuối cùng là @eq:sdua-serre.
 :::
 
 ::: corollary cor:sdua-hodge-symmetry (Tính đối xứng của các số Hodge) {lean="none: không có trong Mathlib ở phiên bản được cố định"}
@@ -74,7 +74,7 @@ Cho $X$ là một lược đồ xạ ảnh, trơn trên một trường $k$ vớ
 :::
 
 ::: proof
-Tích $\Omega^p_X \otimes \Omega^{n-p}_X \to \Omega^n_X = \omega_X$ là hoàn hảo. Thật vậy, cho $\eta_1, \dots, \eta_n$ là một cơ sở địa phương của $\Omega_X$, và cho $S$, $T$ là các tập chỉ số với $|S| = p$ và $|T| = n - p$. Khi đó tích $\eta_S \wedge \eta_T$ là $\pm\eta_1 \wedge \cdots \wedge \eta_n$ nếu $T$ là phần bù của $S$, và nó bằng $0$ trong trường hợp ngược lại. Vậy $\Omega^{n-p}_X \cong (\Omega^p_X)^\vee \otimes \omega_X$. Bây giờ ta áp dụng @cor:sdua-smooth cho $\mathcal{E} = \Omega^p_X$. $\square$
+Tích $\Omega^p_X \otimes \Omega^{n-p}_X \to \Omega^n_X = \omega_X$ là hoàn hảo. Thật vậy, cho $\eta_1, \dots, \eta_n$ là một cơ sở địa phương của $\Omega_X$, và cho $S$, $T$ là các tập chỉ số với $|S| = p$ và $|T| = n - p$. Khi đó tích $\eta_S \wedge \eta_T$ là $\pm\eta_1 \wedge \cdots \wedge \eta_n$ nếu $T$ là phần bù của $S$, và nó bằng $0$ trong trường hợp ngược lại. Vậy $\Omega^{n-p}_X \cong (\Omega^p_X)^\vee \otimes \omega_X$. Bây giờ ta áp dụng @cor:sdua-smooth cho $\mathcal{E} = \Omega^p_X$.
 :::
 
 Với $\mathbb{P}^n$, đây là một tính đối xứng của bảng trong @thm:cpsp-bott. Với một đường cong trơn $C$, hệ quả này nói rằng $h^1(\mathcal{O}_C) = h^0(\omega_C)$ và $h^1(\omega_C) = h^0(\mathcal{O}_C)$.
@@ -92,7 +92,7 @@ như các môđun trên $f_\ast\mathcal{O}_X$, gọi $e : f_\ast\omega^\circ_X \
 ::: proof
 Cho $\operatorname{Spec} A \subseteq Y$ là một tập mở afin và $\operatorname{Spec} B$ là nghịch ảnh của nó, với $B$ hữu hạn trên $A$. Gọi $N$ là $A$-môđun của $\omega^\circ_Y$. Khi đó $B$-môđun $\operatorname{Hom}_A(B, N)$ là hữu hạn sinh trên $A$. Các môđun này tương thích với phép địa phương hóa, nên chúng cho ta bó mạch lạc $\omega^\circ_X$. Với một $B$-môđun $M$, ánh xạ $\operatorname{Hom}_B(M, \operatorname{Hom}_A(B, N)) \to \operatorname{Hom}_A(M, N)$, $\varphi \mapsto (m \mapsto \varphi(m)(1))$, là song ánh: ánh xạ ngược biến $\psi$ thành $m \mapsto (b \mapsto \psi(bm))$. Các song ánh này dán lại với nhau. Vậy với mỗi bó mạch lạc $\mathcal{F}$ trên $X$, ánh xạ
 $$ \operatorname{Hom}_X(\mathcal{F}, \omega^\circ_X) \to \operatorname{Hom}_Y(f_\ast\mathcal{F}, \omega^\circ_Y) , \qquad \varphi \mapsto e \circ f_\ast\varphi , $$
-là song ánh. Theo @cor:cech-affine-morphism, $H^n(X, \mathcal{F}) = H^n(Y, f_\ast\mathcal{F})$. Phép ghép cặp cho $Y$ và $f_\ast\mathcal{F}$ là $(\varphi, \beta) \mapsto \operatorname{tr}_Y(e_\ast(\varphi_\ast\beta)) = \operatorname{tr}_X(\varphi_\ast\beta)$. Phép ghép cặp này hoàn hảo, nên $(\omega^\circ_X, \operatorname{tr}_X)$ là một bó đối ngẫu hóa. $\square$
+là song ánh. Theo @cor:cech-affine-morphism, $H^n(X, \mathcal{F}) = H^n(Y, f_\ast\mathcal{F})$. Phép ghép cặp cho $Y$ và $f_\ast\mathcal{F}$ là $(\varphi, \beta) \mapsto \operatorname{tr}_Y(e_\ast(\varphi_\ast\beta)) = \operatorname{tr}_X(\varphi_\ast\beta)$. Phép ghép cặp này hoàn hảo, nên $(\omega^\circ_X, \operatorname{tr}_X)$ là một bó đối ngẫu hóa.
 :::
 
 ::: example ex:sdua-node-cusp (Các dạng trên một đường cong có điểm nút và trên một đường cong có điểm lùi)

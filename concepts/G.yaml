@@ -14164,3 +14164,196 @@
     vi: lớp Chern de Rham thứ nhất
   home: G14/10-algebraic-de-rham/05-adrc-duality
   prerequisites: [algebraic-de-rham-cohomology, invertible-sheaf]
+
+- id: algebraic-cycle
+  term:
+    en: algebraic cycle
+    vi: chu trình đại số
+  forms:
+    en: [algebraic cycles]
+    vi: [các chu trình đại số]
+  home: G14/12-chow-groups/02-chgr-cycles
+  prerequisites: [closed-subscheme]
+
+- id: cycle-of-subscheme
+  term:
+    en: fundamental cycle of a scheme
+    vi: chu trình cơ bản của lược đồ
+  forms:
+    en: [fundamental cycles of schemes]
+    vi: [các chu trình cơ bản của lược đồ]
+  home: G14/12-chow-groups/02-chgr-cycles
+  prerequisites: [algebraic-cycle, module-length]
+
+- id: rational-equivalence
+  term:
+    en: rational equivalence
+    vi: tương đương hữu tỉ
+  forms:
+    en: [rationally equivalent]
+    vi: [tương đương hữu tỉ]
+  home: G14/12-chow-groups/02-chgr-cycles
+  prerequisites: [algebraic-cycle, weil-divisor-class-group]
+
+- id: chow-group
+  term:
+    en: Chow group
+    vi: nhóm Chow
+  forms:
+    en: [Chow groups]
+    vi: [các nhóm Chow]
+  home: G14/12-chow-groups/02-chgr-cycles
+  prerequisites: [rational-equivalence]
+
+- id: push-forward-of-cycles
+  term:
+    en: push-forward of cycles
+    vi: phép đẩy tới chu trình
+  forms:
+    en: [push-forwards of cycles]
+    vi: [các phép đẩy tới chu trình]
+  home: G14/12-chow-groups/03-chgr-functoriality
+  prerequisites: [chow-group, proper-morphism]
+
+- id: degree-of-zero-cycle
+  term:
+    en: degree of a zero-cycle
+    vi: bậc của 0-chu trình
+  forms:
+    en: [degrees of zero-cycles]
+    vi: [bậc của các 0-chu trình]
+  home: G14/12-chow-groups/03-chgr-functoriality
+  prerequisites: [push-forward-of-cycles]
+
+- id: flat-pull-back-of-cycles
+  term:
+    en: flat pull-back of cycles
+    vi: phép kéo lùi phẳng của chu trình
+  forms:
+    en: [flat pull-backs of cycles]
+    vi: [các phép kéo lùi phẳng của chu trình]
+  home: G14/12-chow-groups/03-chgr-functoriality
+  prerequisites: [chow-group, flat-morphism]
+
+# G14 Cohomology of Schemes, Chapter 11: characteristic p and the degeneration of the spectral sequence
+- id: relative-frobenius
+  term:
+    en: relative Frobenius morphism
+    vi: cấu xạ Frobenius tương đối
+  home: G14/11-characteristic-p/02-dgen-cartier
+  prerequisites: [scheme]
+
+- id: cartier-isomorphism
+  term:
+    en: Cartier isomorphism
+    vi: đẳng cấu Cartier
+  home: G14/11-characteristic-p/02-dgen-cartier
+  prerequisites: [relative-frobenius, algebraic-de-rham-cohomology]
+
+- id: witt-vectors-length-two
+  term:
+    en: Witt vectors of length two
+    vi: vectơ Witt cắt cụt độ dài hai
+  home: G14/11-characteristic-p/03-dgen-deligne-illusie
+  prerequisites: [perfect-field]
+
+- id: liftable-scheme
+  term:
+    en: scheme liftable to $W_2$
+    vi: lược đồ nâng được lên $W_2$
+  home: G14/11-characteristic-p/03-dgen-deligne-illusie
+  prerequisites: [witt-vectors-length-two, smooth-morphism-schemes]
+
+- id: kodaira-akizuki-nakano-vanishing
+  term:
+    en: Kodaira-Akizuki-Nakano vanishing theorem
+    vi: định lý triệt tiêu Kodaira-Akizuki-Nakano
+  home: G14/11-characteristic-p/04-dgen-degeneration
+  prerequisites: [ample-sheaf, hodge-cohomology, liftable-scheme]
+
+- id: segre-class
+  term:
+    en: Segre class
+    vi: lớp Segre
+  forms:
+    en: [Segre classes]
+    vi: [các lớp Segre]
+  home: G14/13-chern-classes/02-chrn-chern-classes
+  prerequisites: [chow-group, projective-bundle, flat-pull-back-of-cycles]
+
+- id: chern-class-chow
+  term:
+    en: Chern class in Chow groups
+    vi: lớp Chern trong nhóm Chow
+  forms:
+    en: [Chern classes in Chow groups]
+    vi: [các lớp Chern trong nhóm Chow]
+  home: G14/13-chern-classes/02-chrn-chern-classes
+  prerequisites: [segre-class]
+
+- id: whitney-sum-formula
+  term:
+    en: Whitney sum formula
+    vi: công thức tổng Whitney
+  forms:
+    en: [Whitney sum formulas]
+    vi: [các công thức tổng Whitney]
+  home: G14/13-chern-classes/02-chrn-chern-classes
+  prerequisites: [chern-class-chow]
+
+- id: normal-cone-subscheme
+  term:
+    en: normal cone of a closed subscheme
+    vi: nón pháp tuyến của lược đồ con đóng
+  forms:
+    en: [normal cones of closed subschemes]
+    vi: [các nón pháp tuyến của lược đồ con đóng]
+  home: G14/13-chern-classes/03-chrn-normal-cone
+  prerequisites: [blow-up-of-subscheme]
+
+- id: regular-embedding
+  term:
+    en: regular embedding
+    vi: phép nhúng chính quy
+  forms:
+    en: [regular embeddings]
+    vi: [các phép nhúng chính quy]
+  home: G14/13-chern-classes/03-chrn-normal-cone
+  prerequisites: [conormal-sheaf]
+
+- id: deformation-to-normal-cone
+  term:
+    en: deformation to the normal cone
+    vi: biến dạng về nón pháp tuyến
+  forms:
+    en: [deformations to the normal cone]
+    vi: [các biến dạng về nón pháp tuyến]
+  home: G14/13-chern-classes/03-chrn-normal-cone
+  prerequisites: [normal-cone-subscheme, flat-family]
+
+- id: gysin-homomorphism
+  term:
+    en: Gysin homomorphism
+    vi: đồng cấu Gysin
+  forms:
+    en: [Gysin homomorphisms]
+    vi: [các đồng cấu Gysin]
+  home: G14/13-chern-classes/03-chrn-normal-cone
+  prerequisites: [regular-embedding, deformation-to-normal-cone, chow-group]
+
+- id: intersection-product
+  term:
+    en: intersection product of cycles
+    vi: tích giao của chu trình
+  forms:
+    en: [intersection products of cycles]
+    vi: [các tích giao của chu trình]
+  home: G14/13-chern-classes/04-chrn-product
+  prerequisites: [gysin-homomorphism]
+
+- id: grothendieck-riemann-roch-theorem
+  term:
+    en: Grothendieck-Riemann-Roch theorem
+    vi: định lý Grothendieck-Riemann-Roch
+  home: G14/13-chern-classes/05-chrn-riemann-roch
+  prerequisites: [chern-class-chow, push-forward-of-cycles]

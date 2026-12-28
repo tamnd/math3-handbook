@@ -1,7 +1,7 @@
 ---
 title: "Định lý đối ngẫu"
 source: content/G14-cohomology-of-schemes/05-serre-duality/06-sdua-duality.md
-source_hash: "dc688258"
+source_hash: "f06ab265"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ $$ \operatorname{Ext}^j_A(B, A) = 0 \quad \text{với mọi } j > N - n . $$ {#e
 
 *Từ 3 suy ra 1.* Cho $x$ là một điểm đóng của $X$, thuộc một thành phần $Z$. Khi đó $\dim\mathcal{O}_{Z, x} = \dim Z = n$ theo @prop:nlst-catenary. Vậy $\dim B = n$, và @thm:sdua-cm-ext cho ta @eq:sdua-local-test. Do đó điều kiện 2 đúng. Bây giờ ta chỉ ra bằng quy nạp theo $i$ rằng $\theta^i_{\mathcal{F}}$ là song ánh với mọi $\mathcal{F}$. Ta đã biết trường hợp $i = 0$. Giả sử $i \geq 1$. Theo @thm:qcoh-serre, với mỗi $q$ đủ lớn có một toàn cấu $\mathcal{E} = \mathcal{O}_X(-q)^s \to \mathcal{F}$. Gọi $\mathcal{K}$ là hạt nhân của nó. Với $q$ lớn ta có $\operatorname{Ext}^i_X(\mathcal{E}, \omega^\circ_X) = H^i(X, \omega^\circ_X(q))^s = 0$ theo @thm:sfin-serre, và $H^{n-i}(X, \mathcal{E}) = 0$ theo điều kiện 2. Vậy biểu đồ
 $$ \begin{array}{ccccccc} \operatorname{Ext}^{i-1}(\mathcal{E}, \omega^\circ_X) & \to & \operatorname{Ext}^{i-1}(\mathcal{K}, \omega^\circ_X) & \to & \operatorname{Ext}^i(\mathcal{F}, \omega^\circ_X) & \to & 0 \\ H^{n-i+1}(\mathcal{E})^\vee & \to & H^{n-i+1}(\mathcal{K})^\vee & \to & H^{n-i}(\mathcal{F})^\vee & \to & 0 \end{array} $$
-có các hàng khớp. Hình vuông bên trái của nó giao hoán, còn hình vuông bên phải giao hoán sai khác một dấu theo @lem:sdua-product. Các ánh xạ $\theta^{i-1}_{\mathcal{E}}$ và $\theta^{i-1}_{\mathcal{K}}$ là song ánh theo quy nạp. Vậy $\theta^i_{\mathcal{F}}$ là song ánh. $\square$
+có các hàng khớp. Hình vuông bên trái của nó giao hoán, còn hình vuông bên phải giao hoán sai khác một dấu theo @lem:sdua-product. Các ánh xạ $\theta^{i-1}_{\mathcal{E}}$ và $\theta^{i-1}_{\mathcal{K}}$ là song ánh theo quy nạp. Vậy $\theta^i_{\mathcal{F}}$ là song ánh.
 :::
 
 Chứng minh cho thấy hình học của $X$ tham gia vào như thế nào. Các bó $\mathcal{E}xt^j(\mathcal{O}_X, \omega_P)$ với $j < r$ triệt tiêu với mọi $X$ có số chiều $n$ (@lem:sdua-low-ext). Các bó với $j > r$ triệt tiêu khi và chỉ khi điều kiện 3 đúng, và khi đó chỉ còn lại một bó (@fig:sdua-embedding).
@@ -65,7 +65,7 @@ Cho $X$ là một lược đồ con đóng của $\mathbb{P}^N_k$ sao cho tại 
 :::
 
 ::: proof
-Trường hợp được nêu làm ví dụ là phần 4 của @prop:sdua-cm-rules. Đặt $P = \mathbb{P}^N_k$ và cho $i \in \{0, 1\}$. Như trong @eq:sdua-dual-ext, nhóm $H^i(X, \mathcal{E}(-q))$ đối ngẫu với $H^0(P, \mathcal{E}xt^{N-i}(\mathcal{E}, \omega_P)(q))$ với $q$ lớn. Tại một điểm đóng $x \in X$, thớ của bó $\operatorname{Ext}$ này là một lũy thừa hữu hạn của $\operatorname{Ext}^{N-i}_A(B, A)$ với $A = \mathcal{O}_{P, x}$ và $B = \mathcal{O}_{X, x}$. Thớ này bằng $0$ theo @thm:sdua-cm-ext với $s = 2$, vì $N - i > N - 2$. Vậy bó này bằng $0$. $\square$
+Trường hợp được nêu làm ví dụ là phần 4 của @prop:sdua-cm-rules. Đặt $P = \mathbb{P}^N_k$ và cho $i \in \{0, 1\}$. Như trong @eq:sdua-dual-ext, nhóm $H^i(X, \mathcal{E}(-q))$ đối ngẫu với $H^0(P, \mathcal{E}xt^{N-i}(\mathcal{E}, \omega_P)(q))$ với $q$ lớn. Tại một điểm đóng $x \in X$, thớ của bó $\operatorname{Ext}$ này là một lũy thừa hữu hạn của $\operatorname{Ext}^{N-i}_A(B, A)$ với $A = \mathcal{O}_{P, x}$ và $B = \mathcal{O}_{X, x}$. Thớ này bằng $0$ theo @thm:sdua-cm-ext với $s = 2$, vì $N - i > N - 2$. Vậy bó này bằng $0$.
 :::
 
 Đây là **bổ đề Enriques-Severi-Zariski**. Bổ đề này trả lời một câu hỏi hình học: khi cắt một mặt bởi một mặt phẳng, thiết diện có thể gồm hai mảnh rời nhau không (@fig:sdua-connected)?
@@ -75,7 +75,7 @@ Cho $X$ là một lược đồ xạ ảnh chuẩn tắc liên thông có số c
 :::
 
 ::: proof
-Lược đồ $X$ là Noether và liên thông. Nếu nó có từ hai thành phần trở lên thì hai trong số đó gặp nhau tại một điểm, và vành địa phương tại điểm ấy có hai iđêan nguyên tố tối tiểu. Nhưng các vành địa phương là các miền nguyên. Vậy $X$ là nguyên. Theo @cor:sfin-functions, $K = H^0(X, \mathcal{O}_X)$ là một trường. Theo @thm:lbd-ample, có một lũy thừa $\mathcal{O}_X(aD)$ với $a \geq 1$ là rất dồi dào: nó là $\mathcal{O}_X(1)$ đối với một phép nhúng của $X$ vào một $\mathbb{P}^N_k$ nào đó, và phép nhúng này là đóng vì $X$ riêng trên $k$ (@prop:vlc-image). Ta dùng phép nhúng này trong @cor:sdua-enriques-severi, với $\mathcal{E} = \mathcal{O}_X$. Vậy $H^1(X, \mathcal{O}_X(-qaD)) = 0$ với một $q \geq 1$ nào đó. Đặt $D' = qaD$, một lược đồ con đóng có cùng các điểm với $D$. Dãy $0 \to \mathcal{O}_X(-D') \to \mathcal{O}_X \to \mathcal{O}_{D'} \to 0$ cho thấy $K \to H^0(D', \mathcal{O}_{D'})$ là toàn ánh. Vành $H^0(D', \mathcal{O}_{D'})$ khác $0$, nên nó đẳng cấu với trường $K$. Nếu $D'$ là hợp rời của hai phần khác rỗng vừa mở vừa đóng thì vành này chứa một phần tử lũy đẳng khác $0$ và $1$ (@prop:lrs-idempotents). $\square$
+Lược đồ $X$ là Noether và liên thông. Nếu nó có từ hai thành phần trở lên thì hai trong số đó gặp nhau tại một điểm, và vành địa phương tại điểm ấy có hai iđêan nguyên tố tối tiểu. Nhưng các vành địa phương là các miền nguyên. Vậy $X$ là nguyên. Theo @cor:sfin-functions, $K = H^0(X, \mathcal{O}_X)$ là một trường. Theo @thm:lbd-ample, có một lũy thừa $\mathcal{O}_X(aD)$ với $a \geq 1$ là rất dồi dào: nó là $\mathcal{O}_X(1)$ đối với một phép nhúng của $X$ vào một $\mathbb{P}^N_k$ nào đó, và phép nhúng này là đóng vì $X$ riêng trên $k$ (@prop:vlc-image). Ta dùng phép nhúng này trong @cor:sdua-enriques-severi, với $\mathcal{E} = \mathcal{O}_X$. Vậy $H^1(X, \mathcal{O}_X(-qaD)) = 0$ với một $q \geq 1$ nào đó. Đặt $D' = qaD$, một lược đồ con đóng có cùng các điểm với $D$. Dãy $0 \to \mathcal{O}_X(-D') \to \mathcal{O}_X \to \mathcal{O}_{D'} \to 0$ cho thấy $K \to H^0(D', \mathcal{O}_{D'})$ là toàn ánh. Vành $H^0(D', \mathcal{O}_{D'})$ khác $0$, nên nó đẳng cấu với trường $K$. Nếu $D'$ là hợp rời của hai phần khác rỗng vừa mở vừa đóng thì vành này chứa một phần tử lũy đẳng khác $0$ và $1$ (@prop:lrs-idempotents).
 :::
 
 ::: figure fig:sdua-connected {fig=g14-sdua-connected width=0.95}

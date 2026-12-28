@@ -34,7 +34,7 @@ Các bó $\mathcal{O}(m)$ trên $\mathbb{P}^1$ có các lát cắt là các dạ
 
 ## Hình học phức
 
-Chương 11 dùng đặc số $p$ để chứng minh rằng dãy phổ từ Hodge đến de Rham dừng lại. Trên $\mathbb{C}$, các dạng điều hòa cho một chứng minh khác và còn cho nhiều hơn, chẳng hạn tính đối xứng của các số Hodge. Nội dung này nằm trong cuốn G15. Cột mốc của G15 là định lý nhúng Kodaira: mọi đa tạp phức compact có một phân thớ đường dương đều là đa tạp con của một không gian xạ ảnh. G15 cần G6, G11 và N11, và không cần cuốn sách này.
+Chương 11 dùng đặc số $p$ để chứng minh rằng dãy phổ từ Hodge đến de Rham suy biến. Trên $\mathbb{C}$, các dạng điều hòa cho một chứng minh khác và còn cho nhiều hơn, chẳng hạn tính đối xứng của các số Hodge. Nội dung này nằm trong cuốn G15. Cột mốc của G15 là định lý nhúng Kodaira: mọi đa tạp phức compact có một phân thớ đường dương đều là đa tạp con của một không gian xạ ảnh. G15 cần G6, G11 và N11, và không cần cuốn sách này.
 
 ## Lớp đặc trưng
 

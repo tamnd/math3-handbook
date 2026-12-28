@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm Ext và các bó Ext"
 source: content/G14-cohomology-of-schemes/05-serre-duality/02-sdua-ext.md
-source_hash: "453f6336"
+source_hash: "2e50cb1c"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Gọi $j : U \to X$ là phép bao hàm, và cho $\mathcal{A}$ là một $\mathca
 
 1. Hàm tử $j_!$ là khớp, như ta thấy trên các thớ. Vậy $\operatorname{Hom}_U(-, \mathcal{I}|_U) = \operatorname{Hom}_X(j_!(-), \mathcal{I})$ là khớp.
 2. Các lát cắt của $\mathcal{H}om(\mathcal{F}, \mathcal{I})$ trên $U$ là $\operatorname{Hom}_U(\mathcal{F}|_U, \mathcal{I}|_U) = \operatorname{Hom}_X(j_!(\mathcal{F}|_U), \mathcal{I})$. Phép thu hẹp từ $X$ xuống $U$ là phép hợp thành với đơn cấu $j_!(\mathcal{F}|_U) \to \mathcal{F}$ của @eq:shfc-open-closed. Phép thu hẹp này là toàn ánh, vì $\mathcal{I}$ là nội xạ. Nếu các phép thu hẹp từ $X$ là toàn ánh thì mọi phép thu hẹp cũng vậy.
-3. Cho dãy khớp $0 \to \mathcal{F}' \to \mathcal{F} \to \mathcal{F}'' \to 0$. Theo phần 1, dãy các nhóm $\operatorname{Hom}_U(-, \mathcal{I}|_U)$ là khớp trên mỗi tập mở $U$. Vậy dãy các bó là khớp. $\square$
+3. Cho dãy khớp $0 \to \mathcal{F}' \to \mathcal{F} \to \mathcal{F}'' \to 0$. Theo phần 1, dãy các nhóm $\operatorname{Hom}_U(-, \mathcal{I}|_U)$ là khớp trên mỗi tập mở $U$. Vậy dãy các bó là khớp.
 :::
 
 ::: proposition prop:sdua-ext-rules (Các quy tắc cho bó Ext) {lean="none: không có trong Mathlib cho các bó môđun ở phiên bản được cố định"}
@@ -50,7 +50,7 @@ Cho $\mathcal{G} \to \mathcal{I}^\bullet$ là một giải thức nội xạ.
 1. Khẳng định thứ nhất đúng vì $\mathcal{H}om(\mathcal{F}, -)$ khớp trái. Với khẳng định thứ hai, $\mathcal{I}^\bullet|_U$ là một giải thức nội xạ của $\mathcal{G}|_U$ theo @lem:sdua-injective.
 2. Theo phần 3 của @lem:sdua-injective, dãy các phức $0 \to \mathcal{H}om(\mathcal{F}'', \mathcal{I}^\bullet) \to \mathcal{H}om(\mathcal{F}, \mathcal{I}^\bullet) \to \mathcal{H}om(\mathcal{F}', \mathcal{I}^\bullet) \to 0$ là khớp. Dãy khớp dài của nó là @eq:sdua-ext-long. Với các nhóm, ta lấy $\operatorname{Hom}_X(-, \mathcal{I}^\bullet)$.
 3. Một cấu xạ $\mathcal{F} \otimes \mathcal{L} \to \mathcal{G}$ cũng chính là một cấu xạ từ $\mathcal{F}$ đến $\mathcal{H}om(\mathcal{L}, \mathcal{G}) = \mathcal{L}^\vee \otimes \mathcal{G}$. Vậy $\operatorname{Hom}_X(-, \mathcal{L}^\vee \otimes \mathcal{I}^j) = \operatorname{Hom}_X(- \otimes \mathcal{L}, \mathcal{I}^j)$ là khớp, và $\mathcal{L}^\vee \otimes \mathcal{I}^j$ là nội xạ. Hàm tử $\mathcal{L}^\vee \otimes -$ là khớp, nên $\mathcal{L}^\vee \otimes \mathcal{I}^\bullet$ là một giải thức nội xạ của $\mathcal{L}^\vee \otimes \mathcal{G}$. Bây giờ ta lấy đối đồng điều của $\operatorname{Hom}_X(\mathcal{F}, \mathcal{L}^\vee \otimes \mathcal{I}^\bullet) = \operatorname{Hom}_X(\mathcal{F} \otimes \mathcal{L}, \mathcal{I}^\bullet)$, và làm tương tự với $\mathcal{H}om$. Cuối cùng, $\mathcal{H}om(\mathcal{F}, \mathcal{L}^\vee \otimes \mathcal{I}^j) = \mathcal{L}^\vee \otimes \mathcal{H}om(\mathcal{F}, \mathcal{I}^j)$, như ta thấy ở nơi $\mathcal{L}$ là tự do. Trường hợp $\mathcal{F} = \mathcal{O}_X$ là @prop:shfc-ext-one.
-4. Gọi $T^i(\mathcal{G})$ là bó đối đồng điều thứ $i$ của $\mathcal{H}om(\mathcal{E}_\bullet, \mathcal{G})$. Các hàm tử $\mathcal{H}om(\mathcal{E}_j, -) = \mathcal{E}_j^\vee \otimes -$ là khớp. Vậy các $T^i$ lập thành một delta-hàm tử theo $\mathcal{G}$. Ta có $T^0 = \mathcal{H}om(\mathcal{F}, -)$ do tính khớp trái. Với $\mathcal{G}$ nội xạ và $i > 0$, ta có $T^i(\mathcal{G}) = 0$ theo phần 3 của @lem:sdua-injective. Vậy $T^i$ và $\mathcal{E}xt^i(\mathcal{F}, -)$ là các hàm tử xóa được khi $i > 0$ và trùng nhau khi $i = 0$, nên chúng đẳng cấu với nhau theo @thm:drvf-universal. $\square$
+4. Gọi $T^i(\mathcal{G})$ là bó đối đồng điều thứ $i$ của $\mathcal{H}om(\mathcal{E}_\bullet, \mathcal{G})$. Các hàm tử $\mathcal{H}om(\mathcal{E}_j, -) = \mathcal{E}_j^\vee \otimes -$ là khớp. Vậy các $T^i$ lập thành một delta-hàm tử theo $\mathcal{G}$. Ta có $T^0 = \mathcal{H}om(\mathcal{F}, -)$ do tính khớp trái. Với $\mathcal{G}$ nội xạ và $i > 0$, ta có $T^i(\mathcal{G}) = 0$ theo phần 3 của @lem:sdua-injective. Vậy $T^i$ và $\mathcal{E}xt^i(\mathcal{F}, -)$ là các hàm tử xóa được khi $i > 0$ và trùng nhau khi $i = 0$, nên chúng đẳng cấu với nhau theo @thm:drvf-universal.
 :::
 
 ## Ở gần một điểm, đó là đại số
@@ -60,7 +60,7 @@ Cho $A$ là một vành Noether và $X = \operatorname{Spec} A$. Cho $M$ là m�
 :::
 
 ::: proof
-Vì $A$ là vành Noether, $M$ có một giải thức $E_\bullet$ gồm các môđun tự do hạng hữu hạn. Theo @prop:qcoh-tilde-rules, các bó của các $E_j$ lập thành một giải thức của $\widetilde{M}$. Phức $\mathcal{H}om(\widetilde{E_\bullet}, \widetilde{N})$ gồm các lũy thừa hữu hạn của $\widetilde{N}$, và nó là bó của phức $\operatorname{Hom}_A(E_\bullet, N)$. Phép chuyển từ môđun sang bó là khớp, nên phép này giao hoán với đối đồng điều. Đối đồng điều của $\operatorname{Hom}_A(E_\bullet, N)$ là $\operatorname{Ext}^i_A(M, N)$ theo @thm:exto-ext-balance. Bây giờ ta dùng phần 4 của @prop:sdua-ext-rules. $\square$
+Vì $A$ là vành Noether, $M$ có một giải thức $E_\bullet$ gồm các môđun tự do hạng hữu hạn. Theo @prop:qcoh-tilde-rules, các bó của các $E_j$ lập thành một giải thức của $\widetilde{M}$. Phức $\mathcal{H}om(\widetilde{E_\bullet}, \widetilde{N})$ gồm các lũy thừa hữu hạn của $\widetilde{N}$, và nó là bó của phức $\operatorname{Hom}_A(E_\bullet, N)$. Phép chuyển từ môđun sang bó là khớp, nên phép này giao hoán với đối đồng điều. Đối đồng điều của $\operatorname{Hom}_A(E_\bullet, N)$ là $\operatorname{Ext}^i_A(M, N)$ theo @thm:exto-ext-balance. Bây giờ ta dùng phần 4 của @prop:sdua-ext-rules.
 :::
 
 ::: corollary cor:sdua-ext-coherent (Bó Ext của các bó mạch lạc) {lean="none: không có trong Mathlib cho các bó môđun ở phiên bản được cố định"}
@@ -68,7 +68,7 @@ Cho $X$ là một lược đồ Noether địa phương, $\mathcal{F}$ là một
 :::
 
 ::: proof
-Các khẳng định có tính địa phương, nên ta giả sử $X = \operatorname{Spec} A$, $\mathcal{F} = \widetilde{M}$ và $\mathcal{G} = \widetilde{N}$. Khẳng định thứ nhất là @prop:sdua-ext-affine. Nếu $N$ hữu hạn sinh thì mỗi $\operatorname{Hom}_A(E_j, N)$ cũng hữu hạn sinh, và do đó đối đồng điều cũng vậy. Phép địa phương hóa tại một iđêan nguyên tố $\mathfrak{p}$ là khớp. Phép này biến $E_\bullet$ thành một giải thức tự do của $M_\mathfrak{p}$ và biến $\operatorname{Hom}_A(E_j, N)$ thành $\operatorname{Hom}_{A_\mathfrak{p}}((E_j)_\mathfrak{p}, N_\mathfrak{p})$. $\square$
+Các khẳng định có tính địa phương, nên ta giả sử $X = \operatorname{Spec} A$, $\mathcal{F} = \widetilde{M}$ và $\mathcal{G} = \widetilde{N}$. Khẳng định thứ nhất là @prop:sdua-ext-affine. Nếu $N$ hữu hạn sinh thì mỗi $\operatorname{Hom}_A(E_j, N)$ cũng hữu hạn sinh, và do đó đối đồng điều cũng vậy. Phép địa phương hóa tại một iđêan nguyên tố $\mathfrak{p}$ là khớp. Phép này biến $E_\bullet$ thành một giải thức tự do của $M_\mathfrak{p}$ và biến $\operatorname{Hom}_A(E_j, N)$ thành $\operatorname{Hom}_{A_\mathfrak{p}}((E_j)_\mathfrak{p}, N_\mathfrak{p})$.
 :::
 
 ::: example ex:sdua-ext-point (Một điểm và một đường thẳng trên một mặt phẳng)
@@ -97,7 +97,7 @@ gọi là **dãy phổ từ địa phương đến toàn cục cho Ext**. Dãy p
 :::
 
 ::: proof
-Ta áp dụng @thm:grss-grothendieck cho hàm tử $\mathcal{H}om(\mathcal{F}, -)$, từ các $\mathcal{O}_X$-môđun đến các bó nhóm abel, và hàm tử $\Gamma(X, -)$. Cả hai hàm tử này đều khớp trái. Với một môđun nội xạ $\mathcal{I}$, bó $\mathcal{H}om(\mathcal{F}, \mathcal{I})$ là nhão theo @lem:sdua-injective. Các bó nhão không có đối đồng điều ở các bậc dương theo @thm:drvf-flasque, nên giả thiết về các vật nội xạ được thỏa mãn. $\square$
+Ta áp dụng @thm:grss-grothendieck cho hàm tử $\mathcal{H}om(\mathcal{F}, -)$, từ các $\mathcal{O}_X$-môđun đến các bó nhóm abel, và hàm tử $\Gamma(X, -)$. Cả hai hàm tử này đều khớp trái. Với một môđun nội xạ $\mathcal{I}$, bó $\mathcal{H}om(\mathcal{F}, \mathcal{I})$ là nhão theo @lem:sdua-injective. Các bó nhão không có đối đồng điều ở các bậc dương theo @thm:drvf-flasque, nên giả thiết về các vật nội xạ được thỏa mãn.
 :::
 
 Trên $X = \operatorname{Spec} A$ với $A$ là vành Noether, khi $\mathcal{F}$ mạch lạc và $\mathcal{G}$ tựa mạch lạc, chỉ có cột $p = 0$ là khác $0$, theo @thm:cech-affine. Vậy khi đó $\operatorname{Ext}^i_X(\widetilde{M}, \widetilde{N}) = \operatorname{Ext}^i_A(M, N)$. Các ví dụ tiếp theo cho thấy hai thái cực còn lại.
@@ -116,7 +116,7 @@ $$ \operatorname{Ext}^i_X(\mathcal{F}(-m), \mathcal{G}) \cong \operatorname{Ext}
 :::
 
 ::: proof
-Đẳng cấu thứ nhất là phần 3 của @prop:sdua-ext-rules với $\mathcal{L} = \mathcal{O}_X(-m)$. Cũng phần đó cho ta $\mathcal{E}xt^q(\mathcal{F}, \mathcal{G}(m)) \cong \mathcal{E}xt^q(\mathcal{F}, \mathcal{G})(m)$. Các bó $\mathcal{E}xt^q(\mathcal{F}, \mathcal{G})$ là mạch lạc theo @cor:sdua-ext-coherent. Chỉ có hữu hạn bó như vậy với $q \leq i$. Vậy theo @thm:sfin-serre có một $m_0$ sao cho $H^p(X, \mathcal{E}xt^q(\mathcal{F}, \mathcal{G})(m)) = 0$ với $p > 0$, $q \leq i$ và $m \geq m_0$. Trong dãy phổ của $\mathcal{F}$ và $\mathcal{G}(m)$, số hạng duy nhất với $p + q = i$ có thể khác $0$ là $E_2^{0,i}$. Một vi phân $d_r$ với $r \geq 2$ đi từ $E_r^{0,i}$ đến $E_r^{r, i-r+1}$, là một nhóm bằng $0$, và không có vi phân nào đi đến cột $p = 0$. Vậy $E_2^{0,i} = \operatorname{Ext}^i_X(\mathcal{F}, \mathcal{G}(m))$. $\square$
+Đẳng cấu thứ nhất là phần 3 của @prop:sdua-ext-rules với $\mathcal{L} = \mathcal{O}_X(-m)$. Cũng phần đó cho ta $\mathcal{E}xt^q(\mathcal{F}, \mathcal{G}(m)) \cong \mathcal{E}xt^q(\mathcal{F}, \mathcal{G})(m)$. Các bó $\mathcal{E}xt^q(\mathcal{F}, \mathcal{G})$ là mạch lạc theo @cor:sdua-ext-coherent. Chỉ có hữu hạn bó như vậy với $q \leq i$. Vậy theo @thm:sfin-serre có một $m_0$ sao cho $H^p(X, \mathcal{E}xt^q(\mathcal{F}, \mathcal{G})(m)) = 0$ với $p > 0$, $q \leq i$ và $m \geq m_0$. Trong dãy phổ của $\mathcal{F}$ và $\mathcal{G}(m)$, số hạng duy nhất với $p + q = i$ có thể khác $0$ là $E_2^{0,i}$. Một vi phân $d_r$ với $r \geq 2$ đi từ $E_r^{0,i}$ đến $E_r^{r, i-r+1}$, là một nhóm bằng $0$, và không có vi phân nào đi đến cột $p = 0$. Vậy $E_2^{0,i} = \operatorname{Ext}^i_X(\mathcal{F}, \mathcal{G}(m))$.
 :::
 
 ::: figure fig:sdua-local-global {fig=g14-sdua-local-global width=0.95}

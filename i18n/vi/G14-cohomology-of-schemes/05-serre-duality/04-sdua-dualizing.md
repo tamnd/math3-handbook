@@ -1,7 +1,7 @@
 ---
 title: "Bó đối ngẫu hóa"
 source: content/G14-cohomology-of-schemes/05-serre-duality/04-sdua-dualizing.md
-source_hash: "92fe40b0"
+source_hash: "41818841"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Cho $k$ là một trường, $P = \mathbb{P}^N_k$, và cho $\mathcal{F}$ là m�
 :::
 
 ::: proof
-Cho $i < N - n$. Với mỗi $m$, không gian $\operatorname{Ext}^i_P(\mathcal{F}(-m), \omega_P)$ đối ngẫu với $H^{N-i}(P, \mathcal{F}(-m))$ theo @thm:sdua-projective-space. Bó $\mathcal{F}(-m)$ là ảnh trực tiếp của một bó trên giá của nó, và giá này là một không gian Noether có số chiều không quá $n < N - i$. Vậy đối đồng điều của nó ở bậc $N - i$ bằng $0$ theo @prop:drvf-closed và @thm:shfc-vanishing. Với $m$ lớn, @prop:sdua-ext-twist cho ta $H^0(P, \mathcal{E}xt^i(\mathcal{F}, \omega_P)(m)) = 0$. Với $m$ lớn, bó mạch lạc $\mathcal{E}xt^i(\mathcal{F}, \omega_P)(m)$ còn sinh bởi các lát cắt toàn cục của nó, theo @thm:qcoh-serre. Vậy bó này bằng $0$. $\square$
+Cho $i < N - n$. Với mỗi $m$, không gian $\operatorname{Ext}^i_P(\mathcal{F}(-m), \omega_P)$ đối ngẫu với $H^{N-i}(P, \mathcal{F}(-m))$ theo @thm:sdua-projective-space. Bó $\mathcal{F}(-m)$ là ảnh trực tiếp của một bó trên giá của nó, và giá này là một không gian Noether có số chiều không quá $n < N - i$. Vậy đối đồng điều của nó ở bậc $N - i$ bằng $0$ theo @prop:drvf-closed và @thm:shfc-vanishing. Với $m$ lớn, @prop:sdua-ext-twist cho ta $H^0(P, \mathcal{E}xt^i(\mathcal{F}, \omega_P)(m)) = 0$. Với $m$ lớn, bó mạch lạc $\mathcal{E}xt^i(\mathcal{F}, \omega_P)(m)$ còn sinh bởi các lát cắt toàn cục của nó, theo @thm:qcoh-serre. Vậy bó này bằng $0$.
 :::
 
 ::: theorem thm:sdua-dualizing (Sự tồn tại của bó đối ngẫu hóa) {lean="none: không có trong Mathlib ở phiên bản được cố định"}
@@ -56,7 +56,7 @@ Các bó đối đồng điều của $\mathcal{K}^\bullet$ là các bó $\mathc
 $$ \eta_{\mathcal{F}} : \operatorname{Hom}_X(\mathcal{F}, \omega^\circ_X) \cong \operatorname{Ext}^r_P(\mathcal{F}, \omega_P) \cong H^n(X, \mathcal{F})^\vee , $$ {#eq:sdua-top}
 tự nhiên theo $\mathcal{F}$. Ở bước cuối ta đã dùng @eq:shfc-closed: đối đồng điều của $\mathcal{F}$ trên $X$ và trên $P$ là như nhau.
 
-*Vết.* Đặt $\operatorname{tr} = \eta_{\omega^\circ_X}(\operatorname{id})$, một dạng tuyến tính trên $H^n(X, \omega^\circ_X)$. Cho $\varphi : \mathcal{F} \to \omega^\circ_X$. Vì $\eta$ tự nhiên, ta có $\eta_{\mathcal{F}}(\varphi) = \operatorname{tr} \circ \varphi_\ast$. Vậy phép ghép cặp @eq:sdua-dualizing là song ánh $\eta_{\mathcal{F}}$ viết dưới một dạng khác. Các không gian đều hữu hạn chiều theo @thm:sfin-serre, và phép ghép cặp là hoàn hảo. $\square$
+*Vết.* Đặt $\operatorname{tr} = \eta_{\omega^\circ_X}(\operatorname{id})$, một dạng tuyến tính trên $H^n(X, \omega^\circ_X)$. Cho $\varphi : \mathcal{F} \to \omega^\circ_X$. Vì $\eta$ tự nhiên, ta có $\eta_{\mathcal{F}}(\varphi) = \operatorname{tr} \circ \varphi_\ast$. Vậy phép ghép cặp @eq:sdua-dualizing là song ánh $\eta_{\mathcal{F}}$ viết dưới một dạng khác. Các không gian đều hữu hạn chiều theo @thm:sfin-serre, và phép ghép cặp là hoàn hảo.
 :::
 
 ## Các ví dụ đầu tiên

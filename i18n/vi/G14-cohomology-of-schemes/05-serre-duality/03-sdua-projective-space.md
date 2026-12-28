@@ -1,7 +1,7 @@
 ---
 title: "Đối ngẫu trên không gian xạ ảnh"
 source: content/G14-cohomology-of-schemes/05-serre-duality/03-sdua-projective-space.md
-source_hash: "cc81fc0a"
+source_hash: "f1209059"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Cho $0 \to \mathcal{K} \to \mathcal{E} \to \mathcal{F} \to 0$ là một dãy kh�
 Theo phần 2 của @thm:resl-horseshoe có các giải thức nội xạ sao cho $0 \to \mathcal{I}_K^\bullet \to \mathcal{I}_E^\bullet \to \mathcal{I}_F^\bullet \to 0$ là khớp và $\mathcal{I}_E^j = \mathcal{I}_K^j \oplus \mathcal{I}_F^j$ ở mỗi bậc. Giả sử các cấu xạ $a^j : \mathcal{I}_K^j \to \mathcal{J}^{i+j}$ ứng với $\alpha$. Gọi $\tilde a^j : \mathcal{I}_E^j \to \mathcal{J}^{i+j}$ là cấu xạ bằng $a^j$ trên hạng tử thứ nhất và bằng $0$ trên hạng tử thứ hai. Khi đó $c^j = d\tilde a^j - \tilde a^{j+1}d$ bằng $0$ trên $\mathcal{I}_K^j$, nên nó là một cấu xạ $\mathcal{I}_F^j \to \mathcal{J}^{i+j+1}$, và $c^{j+1}d = d\tilde a^{j+1}d = -dc^j$. Vậy các cấu xạ $(-1)^jc^j$ giao hoán với $d$.
 
 Thu hẹp của $\tilde a^0$ lên $\mathcal{E}$ thác triển $a$, và ảnh của nó qua $d$ là $c^0$, thu hẹp lên $\mathcal{F}$. Vậy $\partial\alpha$ được cho bởi $c^0|_{\mathcal{F}}$, và $(\partial\alpha)_\ast$ được cho bởi $(-1)^jc^j$. Cho $s \in \Gamma(X, \mathcal{I}_F^j)$ là một đối chu trình đại diện cho $\beta$, và nâng $s$ lên thành $(0, s) \in \Gamma(X, \mathcal{I}_E^j)$. Khi đó $\delta\beta$ là lớp của $d(0, s) \in \Gamma(X, \mathcal{I}_K^{j+1})$, và
-$$ (-1)^jc^j(s) = (-1)^j\bigl(d\tilde a^j(0, s) - \tilde a^{j+1}d(0, s)\bigr) = (-1)^{j+1}a^{j+1}(d(0, s)) . \qquad \square $$
+$$ (-1)^jc^j(s) = (-1)^j\bigl(d\tilde a^j(0, s) - \tilde a^{j+1}d(0, s)\bigr) = (-1)^{j+1}a^{j+1}(d(0, s)) . $$
 :::
 
 ## Định lý
@@ -50,7 +50,7 @@ với các ánh xạ dọc $D^0$, ta thấy $D^0_{\mathcal{F}}$ là song ánh.
 $$ \begin{array}{ccccccc} \operatorname{Ext}^{i-1}(\mathcal{E}, \omega) & \to & \operatorname{Ext}^{i-1}(\mathcal{K}, \omega) & \to & \operatorname{Ext}^i(\mathcal{F}, \omega) & \to & 0 \\ H^{n-i+1}(\mathcal{E})^\vee & \to & H^{n-i+1}(\mathcal{K})^\vee & \to & H^{n-i}(\mathcal{F})^\vee & \to & 0 \end{array} $$
 là khớp với $1 \leq i \leq n$. Các ánh xạ dọc là $D^{i-1}_{\mathcal{E}}$, $D^{i-1}_{\mathcal{K}}$ và $D^i_{\mathcal{F}}$. Hình vuông bên trái giao hoán, còn hình vuông bên phải giao hoán sai khác một dấu theo @lem:sdua-product. Nếu $D^{i-1}$ là song ánh với mọi bó mạch lạc thì $D^i_{\mathcal{F}}$ là song ánh. Bằng quy nạp, điều này chứng minh phần 1.
 
-*Các bậc $i > n$.* Hàng trên là khớp với mọi $i \geq 1$. Với $i = n + 1$, nhóm $\operatorname{Ext}^n(\mathcal{K}, \omega)$ đối ngẫu với $H^0(\mathcal{K}) \subseteq H^0(\mathcal{E}) = 0$, nên $\operatorname{Ext}^{n+1}(\mathcal{F}, \omega) = 0$ với mọi bó mạch lạc $\mathcal{F}$. Với $i > n + 1$, hàng này cho ta $\operatorname{Ext}^i(\mathcal{F}, \omega) \cong \operatorname{Ext}^{i-1}(\mathcal{K}, \omega)$, và nhóm sau bằng $0$ theo quy nạp. $\square$
+*Các bậc $i > n$.* Hàng trên là khớp với mọi $i \geq 1$. Với $i = n + 1$, nhóm $\operatorname{Ext}^n(\mathcal{K}, \omega)$ đối ngẫu với $H^0(\mathcal{K}) \subseteq H^0(\mathcal{E}) = 0$, nên $\operatorname{Ext}^{n+1}(\mathcal{F}, \omega) = 0$ với mọi bó mạch lạc $\mathcal{F}$. Với $i > n + 1$, hàng này cho ta $\operatorname{Ext}^i(\mathcal{F}, \omega) \cong \operatorname{Ext}^{i-1}(\mathcal{K}, \omega)$, và nhóm sau bằng $0$ theo quy nạp.
 :::
 
 Với $\mathcal{F}$ tự do địa phương, định lý nói rằng $H^i(P, \mathcal{F}^\vee \otimes \omega)$ và $H^{n-i}(P, \mathcal{F})$ đối ngẫu với nhau, và với $\mathcal{F} = \mathcal{O}(m)$ ta gặp lại @cor:cpsp-duality. Điều ta thu được thêm là $\mathcal{F}$ có thể là bó cấu trúc của một lược đồ con.

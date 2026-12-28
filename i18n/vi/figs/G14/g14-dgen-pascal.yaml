@@ -1,0 +1,10 @@
+# The labels of figs/G14/g14-dgen-pascal.py in Vietnamese.
+'row 0': 'hàng 0'
+'row 1': 'hàng 1'
+'row 2': 'hàng 2'
+'row 3': 'hàng 3'
+'row 4': 'hàng 4'
+'row 5': 'hàng 5'
+'divided by 5': 'chia cho 5'
+alt:
+  g14-dgen-pascal: "Các hàng từ 0 đến 5 của tam giác Pascal. Hàng cuối là 1, 5, 10, 10, 5, 1, và bốn số bên trong của nó nằm trong một khung. Bốn mũi tên đi xuống từ các số này đến các số 1, 2, 2, 1, là các thương khi chia cho 5."

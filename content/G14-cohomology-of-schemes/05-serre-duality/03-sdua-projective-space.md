@@ -18,7 +18,7 @@ Let $0 \to \mathcal{K} \to \mathcal{E} \to \mathcal{F} \to 0$ be an exact sequen
 By part 2 of @thm:resl-horseshoe there are injective resolutions with $0 \to \mathcal{I}_K^\bullet \to \mathcal{I}_E^\bullet \to \mathcal{I}_F^\bullet \to 0$ exact and $\mathcal{I}_E^j = \mathcal{I}_K^j \oplus \mathcal{I}_F^j$ in each degree. Let $a^j : \mathcal{I}_K^j \to \mathcal{J}^{i+j}$ belong to $\alpha$. Let $\tilde a^j : \mathcal{I}_E^j \to \mathcal{J}^{i+j}$ be $a^j$ on the first summand and $0$ on the second. Then $c^j = d\tilde a^j - \tilde a^{j+1}d$ is $0$ on $\mathcal{I}_K^j$, so it is a morphism $\mathcal{I}_F^j \to \mathcal{J}^{i+j+1}$, and $c^{j+1}d = d\tilde a^{j+1}d = -dc^j$. So the morphisms $(-1)^jc^j$ commute with $d$.
 
 The restriction of $\tilde a^0$ to $\mathcal{E}$ extends $a$, and its image under $d$ is $c^0$, restricted to $\mathcal{F}$. So $\partial\alpha$ is given by $c^0|_{\mathcal{F}}$, and $(\partial\alpha)_\ast$ is given by $(-1)^jc^j$. Let $s \in \Gamma(X, \mathcal{I}_F^j)$ be a cocycle for $\beta$, and lift it to $(0, s) \in \Gamma(X, \mathcal{I}_E^j)$. Then $\delta\beta$ is the class of $d(0, s) \in \Gamma(X, \mathcal{I}_K^{j+1})$, and
-$$ (-1)^jc^j(s) = (-1)^j\bigl(d\tilde a^j(0, s) - \tilde a^{j+1}d(0, s)\bigr) = (-1)^{j+1}a^{j+1}(d(0, s)) . \qquad \square $$
+$$ (-1)^jc^j(s) = (-1)^j\bigl(d\tilde a^j(0, s) - \tilde a^{j+1}d(0, s)\bigr) = (-1)^{j+1}a^{j+1}(d(0, s)) . $$
 :::
 
 ## The theorem
@@ -46,7 +46,7 @@ with the vertical maps $D^0$ shows that $D^0_{\mathcal{F}}$ is bijective.
 $$ \begin{array}{ccccccc} \operatorname{Ext}^{i-1}(\mathcal{E}, \omega) & \to & \operatorname{Ext}^{i-1}(\mathcal{K}, \omega) & \to & \operatorname{Ext}^i(\mathcal{F}, \omega) & \to & 0 \\ H^{n-i+1}(\mathcal{E})^\vee & \to & H^{n-i+1}(\mathcal{K})^\vee & \to & H^{n-i}(\mathcal{F})^\vee & \to & 0 \end{array} $$
 are exact for $1 \leq i \leq n$. The vertical maps are $D^{i-1}_{\mathcal{E}}$, $D^{i-1}_{\mathcal{K}}$ and $D^i_{\mathcal{F}}$. The left square commutes, and the right one commutes up to a sign by @lem:sdua-product. If $D^{i-1}$ is bijective for all coherent sheaves, then $D^i_{\mathcal{F}}$ is bijective. This proves part 1 by induction.
 
-*The degrees $i > n$.* The upper row is exact for all $i \geq 1$. For $i = n + 1$ the group $\operatorname{Ext}^n(\mathcal{K}, \omega)$ is dual to $H^0(\mathcal{K}) \subseteq H^0(\mathcal{E}) = 0$, so $\operatorname{Ext}^{n+1}(\mathcal{F}, \omega) = 0$ for all coherent $\mathcal{F}$. For $i > n + 1$ the row gives $\operatorname{Ext}^i(\mathcal{F}, \omega) \cong \operatorname{Ext}^{i-1}(\mathcal{K}, \omega)$, which is $0$ by induction. $\square$
+*The degrees $i > n$.* The upper row is exact for all $i \geq 1$. For $i = n + 1$ the group $\operatorname{Ext}^n(\mathcal{K}, \omega)$ is dual to $H^0(\mathcal{K}) \subseteq H^0(\mathcal{E}) = 0$, so $\operatorname{Ext}^{n+1}(\mathcal{F}, \omega) = 0$ for all coherent $\mathcal{F}$. For $i > n + 1$ the row gives $\operatorname{Ext}^i(\mathcal{F}, \omega) \cong \operatorname{Ext}^{i-1}(\mathcal{K}, \omega)$, which is $0$ by induction.
 :::
 
 For $\mathcal{F}$ locally free the theorem says that $H^i(P, \mathcal{F}^\vee \otimes \omega)$ and $H^{n-i}(P, \mathcal{F})$ are dual, and for $\mathcal{F} = \mathcal{O}(m)$ it is @cor:cpsp-duality again. The gain is that $\mathcal{F}$ may be the structure sheaf of a subscheme.

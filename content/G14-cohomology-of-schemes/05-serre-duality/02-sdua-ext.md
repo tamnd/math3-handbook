@@ -25,7 +25,7 @@ Let $j : U \to X$ be the inclusion and $\mathcal{A}$ an $\mathcal{O}_U$-module. 
 
 1. The functor $j_!$ is exact, as the stalks show. So $\operatorname{Hom}_U(-, \mathcal{I}|_U) = \operatorname{Hom}_X(j_!(-), \mathcal{I})$ is exact.
 2. The sections of $\mathcal{H}om(\mathcal{F}, \mathcal{I})$ on $U$ are $\operatorname{Hom}_U(\mathcal{F}|_U, \mathcal{I}|_U) = \operatorname{Hom}_X(j_!(\mathcal{F}|_U), \mathcal{I})$. The restriction from $X$ to $U$ is the composition with the monomorphism $j_!(\mathcal{F}|_U) \to \mathcal{F}$ of @eq:shfc-open-closed. It is onto, because $\mathcal{I}$ is injective. If the restrictions from $X$ are onto, then so are all restrictions.
-3. Let $0 \to \mathcal{F}' \to \mathcal{F} \to \mathcal{F}'' \to 0$ be exact. By part 1 the sequence of the groups $\operatorname{Hom}_U(-, \mathcal{I}|_U)$ is exact on each open set $U$. So the sequence of sheaves is exact. $\square$
+3. Let $0 \to \mathcal{F}' \to \mathcal{F} \to \mathcal{F}'' \to 0$ be exact. By part 1 the sequence of the groups $\operatorname{Hom}_U(-, \mathcal{I}|_U)$ is exact on each open set $U$. So the sequence of sheaves is exact.
 :::
 
 ::: proposition prop:sdua-ext-rules (Rules for Ext sheaves) {lean="none: not in Mathlib for sheaves of modules at the pinned version"}
@@ -46,7 +46,7 @@ Let $\mathcal{G} \to \mathcal{I}^\bullet$ be an injective resolution.
 1. The first claim holds because $\mathcal{H}om(\mathcal{F}, -)$ is left exact. For the second, $\mathcal{I}^\bullet|_U$ is an injective resolution of $\mathcal{G}|_U$ by @lem:sdua-injective.
 2. By part 3 of @lem:sdua-injective the sequence $0 \to \mathcal{H}om(\mathcal{F}'', \mathcal{I}^\bullet) \to \mathcal{H}om(\mathcal{F}, \mathcal{I}^\bullet) \to \mathcal{H}om(\mathcal{F}', \mathcal{I}^\bullet) \to 0$ of complexes is exact. Its long exact sequence is @eq:sdua-ext-long. For the groups we take $\operatorname{Hom}_X(-, \mathcal{I}^\bullet)$.
 3. A morphism $\mathcal{F} \otimes \mathcal{L} \to \mathcal{G}$ is the same as a morphism from $\mathcal{F}$ to $\mathcal{H}om(\mathcal{L}, \mathcal{G}) = \mathcal{L}^\vee \otimes \mathcal{G}$. So $\operatorname{Hom}_X(-, \mathcal{L}^\vee \otimes \mathcal{I}^j) = \operatorname{Hom}_X(- \otimes \mathcal{L}, \mathcal{I}^j)$ is exact, and $\mathcal{L}^\vee \otimes \mathcal{I}^j$ is injective. The functor $\mathcal{L}^\vee \otimes -$ is exact, and so $\mathcal{L}^\vee \otimes \mathcal{I}^\bullet$ is an injective resolution of $\mathcal{L}^\vee \otimes \mathcal{G}$. Now take the cohomology of $\operatorname{Hom}_X(\mathcal{F}, \mathcal{L}^\vee \otimes \mathcal{I}^\bullet) = \operatorname{Hom}_X(\mathcal{F} \otimes \mathcal{L}, \mathcal{I}^\bullet)$, and in the same way for $\mathcal{H}om$. Finally, $\mathcal{H}om(\mathcal{F}, \mathcal{L}^\vee \otimes \mathcal{I}^j) = \mathcal{L}^\vee \otimes \mathcal{H}om(\mathcal{F}, \mathcal{I}^j)$, as we see where $\mathcal{L}$ is free. The case $\mathcal{F} = \mathcal{O}_X$ is @prop:shfc-ext-one.
-4. Let $T^i(\mathcal{G})$ be the $i$-th cohomology sheaf of $\mathcal{H}om(\mathcal{E}_\bullet, \mathcal{G})$. The functors $\mathcal{H}om(\mathcal{E}_j, -) = \mathcal{E}_j^\vee \otimes -$ are exact. So the $T^i$ form a delta functor in $\mathcal{G}$. We have $T^0 = \mathcal{H}om(\mathcal{F}, -)$ by left exactness. For injective $\mathcal{G}$ and $i > 0$ we have $T^i(\mathcal{G}) = 0$ by part 3 of @lem:sdua-injective. So $T^i$ and $\mathcal{E}xt^i(\mathcal{F}, -)$ are effaceable for $i > 0$ and agree for $i = 0$, and by @thm:drvf-universal they are isomorphic. $\square$
+4. Let $T^i(\mathcal{G})$ be the $i$-th cohomology sheaf of $\mathcal{H}om(\mathcal{E}_\bullet, \mathcal{G})$. The functors $\mathcal{H}om(\mathcal{E}_j, -) = \mathcal{E}_j^\vee \otimes -$ are exact. So the $T^i$ form a delta functor in $\mathcal{G}$. We have $T^0 = \mathcal{H}om(\mathcal{F}, -)$ by left exactness. For injective $\mathcal{G}$ and $i > 0$ we have $T^i(\mathcal{G}) = 0$ by part 3 of @lem:sdua-injective. So $T^i$ and $\mathcal{E}xt^i(\mathcal{F}, -)$ are effaceable for $i > 0$ and agree for $i = 0$, and by @thm:drvf-universal they are isomorphic.
 :::
 
 ## Near a point it is algebra
@@ -56,7 +56,7 @@ Let $A$ be a Noetherian ring and $X = \operatorname{Spec} A$. Let $M$ be a finit
 :::
 
 ::: proof
-Since $A$ is Noetherian, $M$ has a resolution $E_\bullet$ by free modules of finite rank. By @prop:qcoh-tilde-rules the sheaves of the $E_j$ form a resolution of $\widetilde{M}$. The complex $\mathcal{H}om(\widetilde{E_\bullet}, \widetilde{N})$ consists of finite powers of $\widetilde{N}$, and it is the sheaf of the complex $\operatorname{Hom}_A(E_\bullet, N)$. Passing to the sheaf is exact, so it commutes with cohomology. The cohomology of $\operatorname{Hom}_A(E_\bullet, N)$ is $\operatorname{Ext}^i_A(M, N)$ by @thm:exto-ext-balance. Now use part 4 of @prop:sdua-ext-rules. $\square$
+Since $A$ is Noetherian, $M$ has a resolution $E_\bullet$ by free modules of finite rank. By @prop:qcoh-tilde-rules the sheaves of the $E_j$ form a resolution of $\widetilde{M}$. The complex $\mathcal{H}om(\widetilde{E_\bullet}, \widetilde{N})$ consists of finite powers of $\widetilde{N}$, and it is the sheaf of the complex $\operatorname{Hom}_A(E_\bullet, N)$. Passing to the sheaf is exact, so it commutes with cohomology. The cohomology of $\operatorname{Hom}_A(E_\bullet, N)$ is $\operatorname{Ext}^i_A(M, N)$ by @thm:exto-ext-balance. Now use part 4 of @prop:sdua-ext-rules.
 :::
 
 ::: corollary cor:sdua-ext-coherent (Ext sheaves of coherent sheaves) {lean="none: not in Mathlib for sheaves of modules at the pinned version"}
@@ -64,7 +64,7 @@ Let $X$ be a locally Noetherian scheme, $\mathcal{F}$ a coherent and $\mathcal{G
 :::
 
 ::: proof
-The claims are local, so let $X = \operatorname{Spec} A$, $\mathcal{F} = \widetilde{M}$ and $\mathcal{G} = \widetilde{N}$. The first claim is @prop:sdua-ext-affine. If $N$ is finitely generated, then so is each $\operatorname{Hom}_A(E_j, N)$, and therefore the cohomology. Localization at a prime ideal $\mathfrak{p}$ is exact. It turns $E_\bullet$ into a free resolution of $M_\mathfrak{p}$ and $\operatorname{Hom}_A(E_j, N)$ into $\operatorname{Hom}_{A_\mathfrak{p}}((E_j)_\mathfrak{p}, N_\mathfrak{p})$. $\square$
+The claims are local, so let $X = \operatorname{Spec} A$, $\mathcal{F} = \widetilde{M}$ and $\mathcal{G} = \widetilde{N}$. The first claim is @prop:sdua-ext-affine. If $N$ is finitely generated, then so is each $\operatorname{Hom}_A(E_j, N)$, and therefore the cohomology. Localization at a prime ideal $\mathfrak{p}$ is exact. It turns $E_\bullet$ into a free resolution of $M_\mathfrak{p}$ and $\operatorname{Hom}_A(E_j, N)$ into $\operatorname{Hom}_{A_\mathfrak{p}}((E_j)_\mathfrak{p}, N_\mathfrak{p})$.
 :::
 
 ::: example ex:sdua-ext-point (A point and a line on a plane)
@@ -93,7 +93,7 @@ the **local-to-global spectral sequence for Ext**. It is natural in $\mathcal{G}
 :::
 
 ::: proof
-We apply @thm:grss-grothendieck to the functors $\mathcal{H}om(\mathcal{F}, -)$, from $\mathcal{O}_X$-modules to sheaves of abelian groups, and $\Gamma(X, -)$. Both are left exact. For an injective $\mathcal{I}$ the sheaf $\mathcal{H}om(\mathcal{F}, \mathcal{I})$ is flasque by @lem:sdua-injective. Flasque sheaves have no cohomology in positive degrees by @thm:drvf-flasque, so the hypothesis on injective objects holds. $\square$
+We apply @thm:grss-grothendieck to the functors $\mathcal{H}om(\mathcal{F}, -)$, from $\mathcal{O}_X$-modules to sheaves of abelian groups, and $\Gamma(X, -)$. Both are left exact. For an injective $\mathcal{I}$ the sheaf $\mathcal{H}om(\mathcal{F}, \mathcal{I})$ is flasque by @lem:sdua-injective. Flasque sheaves have no cohomology in positive degrees by @thm:drvf-flasque, so the hypothesis on injective objects holds.
 :::
 
 On $X = \operatorname{Spec} A$ with $A$ Noetherian, for $\mathcal{F}$ coherent and $\mathcal{G}$ quasi-coherent, only the column $p = 0$ is not $0$, by @thm:cech-affine. So there $\operatorname{Ext}^i_X(\widetilde{M}, \widetilde{N}) = \operatorname{Ext}^i_A(M, N)$. The next examples show the two other extremes.
@@ -112,7 +112,7 @@ $$ \operatorname{Ext}^i_X(\mathcal{F}(-m), \mathcal{G}) \cong \operatorname{Ext}
 :::
 
 ::: proof
-The first isomorphism is part 3 of @prop:sdua-ext-rules with $\mathcal{L} = \mathcal{O}_X(-m)$. The same part gives $\mathcal{E}xt^q(\mathcal{F}, \mathcal{G}(m)) \cong \mathcal{E}xt^q(\mathcal{F}, \mathcal{G})(m)$. The sheaves $\mathcal{E}xt^q(\mathcal{F}, \mathcal{G})$ are coherent by @cor:sdua-ext-coherent. There are finitely many of them with $q \leq i$. So by @thm:sfin-serre there is an $m_0$ such that $H^p(X, \mathcal{E}xt^q(\mathcal{F}, \mathcal{G})(m)) = 0$ for $p > 0$, $q \leq i$ and $m \geq m_0$. In the spectral sequence for $\mathcal{F}$ and $\mathcal{G}(m)$ the only term with $p + q = i$ that can be different from $0$ is $E_2^{0,i}$. A differential $d_r$ with $r \geq 2$ goes from $E_r^{0,i}$ to $E_r^{r, i-r+1}$, which is $0$, and none arrives at the column $p = 0$. So $E_2^{0,i} = \operatorname{Ext}^i_X(\mathcal{F}, \mathcal{G}(m))$. $\square$
+The first isomorphism is part 3 of @prop:sdua-ext-rules with $\mathcal{L} = \mathcal{O}_X(-m)$. The same part gives $\mathcal{E}xt^q(\mathcal{F}, \mathcal{G}(m)) \cong \mathcal{E}xt^q(\mathcal{F}, \mathcal{G})(m)$. The sheaves $\mathcal{E}xt^q(\mathcal{F}, \mathcal{G})$ are coherent by @cor:sdua-ext-coherent. There are finitely many of them with $q \leq i$. So by @thm:sfin-serre there is an $m_0$ such that $H^p(X, \mathcal{E}xt^q(\mathcal{F}, \mathcal{G})(m)) = 0$ for $p > 0$, $q \leq i$ and $m \geq m_0$. In the spectral sequence for $\mathcal{F}$ and $\mathcal{G}(m)$ the only term with $p + q = i$ that can be different from $0$ is $E_2^{0,i}$. A differential $d_r$ with $r \geq 2$ goes from $E_r^{0,i}$ to $E_r^{r, i-r+1}$, which is $0$, and none arrives at the column $p = 0$. So $E_2^{0,i} = \operatorname{Ext}^i_X(\mathcal{F}, \mathcal{G}(m))$.
 :::
 
 ::: figure fig:sdua-local-global {fig=g14-sdua-local-global width=0.95}

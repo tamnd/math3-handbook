@@ -1,0 +1,11 @@
+key: openai2026hodgecm
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: The rational Hodge conjecture for CM abelian varieties
+series: Preprint of October 6, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf
+open: true
+note: 'Claims that each rational Hodge class on a complex abelian variety with complex multiplication is a rational combination of classes of cycles. Not refereed.'
