@@ -35,7 +35,7 @@ Tính đến tháng 12 năm 2026, tình trạng của hai câu hỏi trong cuố
 
 | Câu hỏi | Đã được chứng minh | Được tuyên bố trong các bản thảo, chưa được bình duyệt |
 | --- | --- | --- |
-| Giả thuyết của Arnold | (b) trên $\mathbb{Q}$ (@thm:genf-arnold-betti); (A) trong một số trường hợp, trong đó có $\pi_2(M) = 0$ | một cận mạnh hơn năm 2022, thấy được phần xoắn [@baixu2022]; các phản ví dụ cho (A), (B) và (a), được liệt kê trong @sec:genf-arnold |
+| Giả thuyết của Arnold | (b) trên $\mathbb{Q}$ (@thm:genf-arnold-betti); (A) trong một số trường hợp, trong đó có $\pi_2(M) = 0$ | một cận mạnh hơn, công bố năm 2022, thấy được phần xoắn [@baixu2022]; các phản ví dụ cho (A), (B) và (a), được liệt kê trong @sec:genf-arnold |
 | Giả thuyết về các đa tạp con Lagrange ở gần (@sec:lagr-exact) | một số trường hợp, trong đó có $T^*S^2$ và $T^*T^2$ | một phản ví dụ trong $T^*(S^9 \times S^{N - 1})$ với một $N$ chẵn lớn nào đó [@openai2026ca]; một chứng minh cho chai Klein [@gaowuyuan2026] |
 
 ::: check chk:genf-next
