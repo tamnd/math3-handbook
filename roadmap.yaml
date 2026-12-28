@@ -355,7 +355,7 @@ volumes:
     budget: 400
     prerequisites: [F2, F6]
     msc: ["18B", "18F", "03G"]
-    status: planned
+    status: writing
   - code: F11
     title: Homotopy Type Theory
     slug: homotopy-type-theory
