@@ -9,7 +9,8 @@ chapters:
   - 01-sheaf-cohomology
   - 02-cech-cohomology
   - 03-projective-space
+  - 04-finiteness-and-vanishing
 source: content/G14-cohomology-of-schemes/volume.yaml
-source_hash: "281659e5"
+source_hash: "c7018b86"
 translator: agent
 reviewed_by: ""
