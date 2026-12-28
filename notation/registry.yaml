@@ -2131,6 +2131,9 @@ symbols:
     local:
       - scope: A10/06-group-cohomology
         meaning: 'the cup product of two cochains or classes'
+      - scope: G14/02-cech-cohomology
+        meaning: 'the cup product of two classes of sheaf cohomology, as \alpha \cup \beta'
+        concept: cup-product-sheaf
   - latex: '. \setminus .'
     meaning: the difference of two sets, the elements of the first that are not in the second
     concept: set-difference
@@ -21064,4 +21067,24 @@ symbols:
     volume: G14
   - latex: '\mathcal{O}_X^\times'
     meaning: 'the sheaf of the units of the structure sheaf of X, a sheaf of abelian groups with multiplication'
+    volume: G14
+  # G14 Cohomology of Schemes, Chapter 2
+  - latex: '\check{C}_{\mathrm{full}}^{.}(., .)'
+    meaning: 'the Čech cochains of an open cover on all sequences of indices, with repeated indices and in every order'
+    concept: cech-cohomology
+    volume: G14
+  - latex: '\check{C}_{\mathrm{alt}}^{.}(., .)'
+    meaning: 'the alternating Čech cochains of an open cover with values in a sheaf'
+    concept: alternating-cochain
+    volume: G14
+  - latex: '\check{\mathcal{C}}^{.}(., .)'
+    meaning: 'the terms of the Čech resolution of a sheaf for an open cover, which are sheaves'
+    concept: cech-cohomology
+    volume: G14
+  - latex: '\kappa^{.}'
+    meaning: 'the comparison map from the Čech cohomology of an open cover to the cohomology of the sheaf'
+    concept: cech-cohomology
+    volume: G14
+  - latex: '. \boxtimes .'
+    meaning: 'the external tensor product of a sheaf on X and a sheaf on Y, the tensor product of the two pullbacks on X \times_k Y'
     volume: G14
