@@ -96,15 +96,17 @@ Let $C \subseteq \mathbb{R}^n$ be convex. Then:
 :::
 
 ::: proof
+
 1. Let $a, b \in \overline{C}$, $t \in [0, 1]$ and $\varepsilon > 0$. Choose $a', b' \in C$ with $\lVert a - a' \rVert < \varepsilon$ and $\lVert b - b' \rVert < \varepsilon$. The point $(1 - t)a' + tb'$ lies in $C$, and its distance from $(1 - t)a + tb$ is less than $\varepsilon$. So $(1 - t)a + tb \in \overline{C}$.
 2. The set $\operatorname{aff} C$ is closed and contains $C$, so it contains $\overline{C}$ by @prop:top-interior-closure. Hence $\operatorname{aff} C \subseteq \operatorname{aff} \overline{C} \subseteq \operatorname{aff} C$.
 3. If $B(x, \varepsilon) \cap \operatorname{aff} C \subseteq C$, then the same ball works for $\overline{C}$, by part 2. So $\operatorname{relint} C \subseteq \operatorname{relint} \overline{C}$. Conversely, let $z \in \operatorname{relint} \overline{C}$ with $B(z, \varepsilon) \cap \operatorname{aff} C \subseteq \overline{C}$. Then $C \ne \varnothing$, and @prop:cvxh-relative-interior gives a point $x \in \operatorname{relint} C$. If $z = x$, we are done. If not, put $\eta = \varepsilon/(2\lVert z - x \rVert)$ and $y = z + \eta(z - x)$. Then $y \in \operatorname{aff} C$ and $\lVert y - z \rVert = \varepsilon/2$, so $y \in \overline{C}$. Now $z = (1 - s)x + sy$ with $s = 1/(1 + \eta) < 1$, and @lem:cvxh-segment gives $z \in \operatorname{relint} C$.
-4. Clearly $\overline{\operatorname{relint} C} \subseteq \overline{C}$. Conversely, let $y \in \overline{C}$. Then $C \ne \varnothing$; take $x \in \operatorname{relint} C$. The points $(1 - t)x + ty$ with $t < 1$ lie in $\operatorname{relint} C$ by @lem:cvxh-segment, and they tend to $y$ as $t \to 1$. So $y \in \overline{\operatorname{relint} C}$.
+4. Since $\operatorname{relint} C \subseteq C$, we have $\overline{\operatorname{relint} C} \subseteq \overline{C}$. Conversely, let $y \in \overline{C}$. Then $C \ne \varnothing$; take $x \in \operatorname{relint} C$. The points $(1 - t)x + ty$ with $t < 1$ lie in $\operatorname{relint} C$ by @lem:cvxh-segment, and they tend to $y$ as $t \to 1$. So $y \in \overline{\operatorname{relint} C}$.
 :::
 
 Convexity is needed in part 3. The set $\mathbb{Q}$ of rational numbers has an empty relative interior in $\mathbb{R}$, but its closure is $\mathbb{R}$.
 
 ::: check chk:cvxh-hulls
+
 1. Write $(2, 1)$ as a convex combination of $(4, 0)$, $(0, 4)$ and $(0, 0)$.
 2. Are the points $(0, 0)$, $(1, 1)$ and $(2, 2)$ affinely independent? Find an affine relation, and the dimension of their hull.
 3. Let $\Delta = \operatorname{conv}\{e_1, e_2, e_3\} \subseteq \mathbb{R}^3$. Find $\operatorname{int} \Delta$ and $\operatorname{relint} \Delta$.

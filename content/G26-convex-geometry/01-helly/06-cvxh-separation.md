@@ -50,8 +50,8 @@ Conversely, if a hyperplane separates $A$ and $B$ properly, then $\operatorname{
 For sets $X$ and $Y$ write $X - Y$ for the set of the differences $x - y$. If $X$ and $Y$ are convex, so is $X - Y$.
 
 1. The set $D = A - B$ is convex, and $0 \notin D$. It is closed. Indeed, let $a_k - b_k \to d$. By @def:compact-rn a subsequence of $b_k$ tends to some $b \in B$. Then $a_k \to d + b$ along it, and $d + b \in A$ since $A$ is closed. Let $p$ be the point of $D$ nearest to $0$. By @prop:cvxh-nearest $\langle p, a - b \rangle \ge \lVert p \rVert^2 > 0$ for all $a \in A$ and $b \in B$. The function $\langle p, b \rangle$ has a largest value $\beta$ on $B$ by @thm:extreme-value-rn. With $c = \beta + \lVert p \rVert^2/2$ we get $\langle p, a \rangle > c > \langle p, b \rangle$.
+2. Disjoint sets have disjoint relative interiors, so part 3 below applies.
 3. Let $A' = \operatorname{relint} A$ and $B' = \operatorname{relint} B$. They are convex by @lem:cvxh-segment, and nonempty by @prop:cvxh-relative-interior. So $D = A' - B'$ is convex, and $0 \notin D$. Let $V$ be the span of $D$. The set $D + V^\perp$ is convex and does not contain $0$: if $d + w = 0$ with $d \in D$ and $w \in V^\perp$, then $d = -w \in V \cap V^\perp = \{0\}$. By @lem:cvxh-point-separation there is $u \ne 0$ with $\langle u, d + w \rangle \ge 0$ for all $d \in D$ and $w \in V^\perp$. Since $w$ may be replaced by $tw$ for all $t \in \mathbb{R}$, we get $\langle u, w \rangle = 0$, so $u \in (V^\perp)^\perp = V$ by @thm:complement. If $\langle u, d \rangle = 0$ for all $d \in D$, then $u \perp V$, so $u = 0$. Hence $\langle u, a \rangle \ge \langle u, b \rangle$ for all $a \in A'$ and $b \in B'$, with a strict inequality for some pair. Choose $c$ with $\inf_{A'} \langle u, a \rangle \ge c \ge \sup_{B'} \langle u, b \rangle$. The inequalities pass to the closures, which contain $A$ and $B$ by @prop:cvxh-closure. The two points of a pair with a strict inequality do not both lie in $H$.
-2. Disjoint sets have disjoint relative interiors, so part 3 applies.
 
 For the converse, let $H$ separate $A$ and $B$ properly, and suppose $z \in \operatorname{relint} A \cap \operatorname{relint} B$. Then $\langle u, z \rangle = c$. Let $a \in A$. For small $\varepsilon > 0$ the point $z - \varepsilon(a - z)$ lies in $A$, so $c - \varepsilon(\langle u, a \rangle - c) \ge c$. Thus $\langle u, a \rangle \le c$, and so $a \in H$. In the same way $B \subseteq H$, against properness.
 :::
@@ -84,6 +84,7 @@ Part 1 is @lem:cvxh-point-separation with the hyperplane $\{x : \langle u, x \ra
 If $C$ has no interior points, part 1 says little: a hyperplane that contains $\operatorname{aff} C$ supports $C$ at each point. Part 2 is the useful form. It works at the points of $C \setminus \operatorname{relint} C$, the relative boundary that lies in $C$.
 
 ::: check chk:cvxh-separation
+
 1. Find the points of the square $[0, 1]^2$ nearest to $(3, 0.5)$ and to $(2, 3)$.
 2. For which $c$ does the line $x + y = c$ separate the closed unit disc and the point $(2, 2)$ strictly?
 3. Can a line separate the segments $[0, 2] \times \{0\}$ and $[1, 3] \times \{0\}$ properly?

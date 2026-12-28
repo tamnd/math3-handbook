@@ -106,6 +106,7 @@ func Caratheodory(pts []Vec, w []*big.Rat) ([]int, []*big.Rat) {
 For the hexagon with all weights $\frac16$ the program prints `[0 3] [1/2 1/2]`. Its first relation is not the one above, and it ends with $0 = \frac12 x_1 + \frac12 x_4$. So the result of the theorem is not unique, and sometimes fewer than $\dim A + 1$ points are enough.
 
 ::: check chk:cvxh-caratheodory
+
 1. The square has the corners $(0, 0)$, $(2, 0)$, $(0, 2)$ and $(2, 2)$, and its centre $(1, 1)$ is their average. Use the affine relation with the coefficients $1, -1, -1, 1$ to write $(1, 1)$ with two corners.
 2. Show that the point $(\frac13, \frac13)$ of the triangle with the corners $(0, 0)$, $(1, 0)$ and $(0, 1)$ lies on no segment between two corners.
 3. Find the hull of the two lines $y = 0$ and $y = 1$ in $\mathbb{R}^2$. Is it closed?

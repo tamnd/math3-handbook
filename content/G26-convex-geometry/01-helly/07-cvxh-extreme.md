@@ -13,7 +13,7 @@ Let $K \subseteq \mathbb{R}^n$ be compact and convex. Then $K = \operatorname{co
 This is **Minkowski's theorem on extreme points**.
 
 ::: proof
-Clearly $\operatorname{conv}\operatorname{ext} K \subseteq K$. We show $K \subseteq \operatorname{conv}\operatorname{ext} K$ by induction on $k = \dim K$. For $k = -1$ the set is empty, and for $k = 0$ it is one extreme point. Let $k \ge 1$ and $x \in K$.
+Since $K$ is convex and contains $\operatorname{ext} K$, it contains $\operatorname{conv}\operatorname{ext} K$. We show $K \subseteq \operatorname{conv}\operatorname{ext} K$ by induction on $k = \dim K$. For $k = -1$ the set is empty, and for $k = 0$ it is one extreme point. Let $k \ge 1$ and $x \in K$.
 
 If $x \notin \operatorname{relint} K$, then @thm:cvxh-support gives a supporting hyperplane $H$ at $x$ with $K \not\subseteq H$. The set $F = K \cap H$ is compact and convex. Its affine hull lies in $\operatorname{aff} K \cap H$, which is smaller than $\operatorname{aff} K$. So $\dim F < k$ by @prop:subspace-dimension. By induction $x \in \operatorname{conv}\operatorname{ext} F \subseteq \operatorname{conv}\operatorname{ext} K$.
 
@@ -39,6 +39,7 @@ $$\operatorname{ext} K = (C \setminus \{0\}) \cup \{(0, 0, 1), (0, 0, -1)\}.$$
 Extreme points lie in $C \cup S$. The origin and the inner points of $S$ are midpoints of segments in $S$. Now let $q = (1 + \cos\theta, \sin\theta, 0)$ with $\theta \ne \pi$, and $f = x\cos\theta + y\sin\theta$. At the point of $C$ with the angle $\varphi$ we get $f = \cos\theta + \cos(\theta - \varphi)$, so the largest value $1 + \cos\theta > 0$ is taken only at $q$, and $f = 0$ on $S$. A combination of points of $C \cup S$ with $f = 1 + \cos\theta$ uses only $q$, so $q$ is the only point of $K$ where $f$ is largest. If $q = (1 - t)y + tz$ with $y, z \in K$ and $0 < t < 1$, then $f(y) = f(z) = f(q)$, so $y = z = q$, and $q$ is extreme. The function $\pm z$ shows the same for $(0, 0, \pm 1)$. The points of $C$ tend to the origin, which is not extreme.
 
 ::: check chk:cvxh-extreme
+
 1. Prove that a closed half-plane has no extreme points.
 2. Find the largest value of $x - 3y$ on the triangle with the corners $(0, 0)$, $(2, 1)$ and $(1, -1)$.
 3. Write the origin as the midpoint of two points of $K$ in the last example.

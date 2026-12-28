@@ -5,48 +5,56 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:cvxh-opening
+
 1. The largest left end is $4$, and the smallest right end is $4.5$. The common part of all five intervals is $[4, 4.5]$.
 2. A point lies in both intervals exactly when $\max(a, c) < x < \min(b, d)$. So the common part is the open interval $(\max(a, c), \min(b, d))$, which is not empty since the intervals meet. The proof fails at its first step: the largest left end $\max(a, c)$ is not in the open intervals.
 3. Take $x \ge 0$, $y \ge 0$ and $x + y \le -1$. The points $(0, 0)$, $(0, -1)$ and $(-1, 0)$ show that each two meet. If $x \ge 0$ and $y \ge 0$, then $x + y \ge 0 > -1$, so the three have no common point.
 :::
 
 ::: answer chk:cvxh-hulls
+
 1. $(2, 1) = \frac12 (4, 0) + \frac14 (0, 4) + \frac14 (0, 0)$, and $\frac12 + \frac14 + \frac14 = 1$.
 2. No. The numbers $1, -2, 1$ give $(0, 0) - 2(1, 1) + (2, 2) = 0$ and $1 - 2 + 1 = 0$. The hull is the segment from $(0, 0)$ to $(2, 2)$, of dimension $1$.
 3. The set $\Delta$ lies in the plane $x_1 + x_2 + x_3 = 1$, so $\operatorname{int}\Delta = \varnothing$. The affine hull is this plane, and $\operatorname{relint}\Delta$ is the set of the points $\lambda_1 e_1 + \lambda_2 e_2 + \lambda_3 e_3$ with all $\lambda_i > 0$ and $\lambda_1 + \lambda_2 + \lambda_3 = 1$.
 :::
 
 ::: answer chk:cvxh-caratheodory
+
 1. The relation is $(0, 0) - (2, 0) - (0, 2) + (2, 2) = 0$. Subtract $t$ times it from the weights $\frac14, \frac14, \frac14, \frac14$. The weights $\frac14 - t$ at $(0, 0)$ and $(2, 2)$ become $0$ first, at $t = \frac14$. So $(1, 1) = \frac12 (2, 0) + \frac12 (0, 2)$.
 2. The three segments lie on the lines $x = 0$, $y = 0$ and $x + y = 1$. The point has $x = y = \frac13 \ne 0$ and $x + y = \frac23 \ne 1$.
 3. The hull is the strip $0 \le y \le 1$: a point $(x, y)$ of it is $(1 - y)(x, 0) + y(x, 1)$, and the strip is convex. It is closed.
 :::
 
 ::: answer chk:cvxh-radon-helly
+
 1. The relation $3 \cdot 0 - 5 \cdot 2 + 2 \cdot 5 = 0$ has $3 - 5 + 2 = 0$. The partition is $\{0, 5\}$ and $\{2\}$, and the Radon point is $(3 \cdot 0 + 2 \cdot 5)/5 = 2$.
 2. In the plane the theorem asks that each three sets meet. With three sets this is the whole family, and the three sides have no common point. So the hypothesis fails.
 3. The half-lines are closed and convex, and each finitely many of them meet, but none of them is compact.
 :::
 
 ::: answer chk:cvxh-uses
+
 1. The depth is $1$. Each closed half-plane that contains $(2, 2)$ contains this corner, and the half-plane $x + y \ge 4$ contains no other corner.
 2. With $D = 2$ and $n = 2$ the radius is $2\sqrt{2/6} = 2/\sqrt{3} \approx 1.1547$.
 3. A vertical line meets at most one of the segments. A line $y = mx + h$ that meets the first two has $0 \le h \le 1$ and $0 \le m + h \le 1$. At $x = 2$ its height is $2(m + h) - h \le 2 < 5$.
 :::
 
 ::: answer chk:cvxh-separation
+
 1. The nearest points are $(1, 0.5)$ and $(1, 1)$. For the second one, $\langle (2, 3) - (1, 1), y - (1, 1) \rangle = (y_1 - 1) + 2(y_2 - 1) \le 0$ on the square, so @prop:cvxh-nearest applies.
 2. On the disc $x + y$ has the largest value $\sqrt{2}$, and at $(2, 2)$ it is $4$. So the line separates strictly exactly when $\sqrt{2} < c < 4$.
 3. No. The relative interiors $(0, 2) \times \{0\}$ and $(1, 3) \times \{0\}$ meet, so the converse in @thm:cvxh-separation excludes a proper separation.
 :::
 
 ::: answer chk:cvxh-extreme
+
 1. Let the half-plane be $\{\langle u, x \rangle \ge c\}$ with $u \ne 0$, and take $v \ne 0$ with $\langle u, v \rangle = 0$. For each point $x$ of it, $x \pm v$ also lie in it, and $x$ is their midpoint.
 2. The values at the corners are $0$, $2 - 3 = -1$ and $1 + 3 = 4$. By @cor:cvxh-linear-max the largest value is $4$, at $(1, -1)$.
 3. The origin is $\frac12 (0, 0, 1) + \frac12 (0, 0, -1)$.
 :::
 
 ::: answer chk:cvxh-tverberg
+
 1. Take $\{1, 5\}$, $\{2, 4\}$ and $\{3\}$. All three hulls contain $3$.
 2. The pairs $\{-2, 3\}$ and $\{1, -1\}$ have $0$ in their hull, and the pairs $\{-2, -1\}$ and $\{1, 3\}$ do not.
 3. The number $s$ is the total weight of each part. Since $s > 0$, each part has a point, and we may divide by $s$ to get a convex combination for each part.
@@ -55,6 +63,7 @@ title: Solutions
 ## Exercises
 
 ::: solution exr:cvxh-five-hulls
+
 1. The segment from $(0, 0)$ to $(2, 1)$, since a segment is convex.
 2. The closed unit disc. It is convex by the triangle inequality. A point $x$ with $0 < \lVert x \rVert \le 1$ is $\frac{1 + \lVert x \rVert}{2} \frac{x}{\lVert x \rVert} + \frac{1 - \lVert x \rVert}{2} \frac{-x}{\lVert x \rVert}$, and $0$ is the midpoint of $(1, 0)$ and $(-1, 0)$.
 3. The segment from $(0, 0)$ to $(2, 0)$.

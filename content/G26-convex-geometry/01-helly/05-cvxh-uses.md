@@ -28,7 +28,7 @@ The bound $N/(n + 1)$ can be the best one. Take nine points in three clusters:
 $$A = \{(0, 0), (1, 0), (0, 1)\}, \quad B = \{(12, 0), (11, 0), (11, 1)\}, \quad C = \{(6, 10), (5, 9), (7, 9)\}.$$
 The theorem gives a point of depth at least $9/3 = 3$. No point has depth $4$. Indeed, the points of $A \cup C$ satisfy $10x - 7y \le 10$, the points of $B \cup C$ satisfy $10x + 7y \ge 110$, and the points of $A \cup B$ satisfy $y \le 1$. No point $q$ satisfies all three inequalities, since $y \le 1$ gives $10x \le 17$ and $10x \ge 103$. Say that $q$ has $10x - 7y > 10$. Then the closed half-plane where $10x - 7y$ is at least its value at $q$ contains $q$ and only the three points of $B$. The other two cases are the same. So the largest depth is exactly $3$.
 
-The program computes depths in the plane in exact arithmetic. It turns a line about $q$, because the count changes only when the line passes a point. To search for a deep point, it tests the given points and the crossing points of lines through two of them.
+The program computes depths in the plane in exact arithmetic. It turns a line about $q$, because the count changes only when the line passes a point. To search for a point of large depth, it tests the given points and the crossing points of lines through two of them.
 
 ```go file=examples/G26/helly/helly.go region=centerpoint
 // Centerpoint returns a candidate of largest depth and its depth. The
@@ -129,6 +129,7 @@ Each of them is an open half-space of $\mathbb{R}^{n+1}$, so it is convex. Take 
 The number $n + 2$ cannot be lowered. On the line take $P = \{0, 2\}$ and $Q = \{1\}$. Each two of the three points are strictly separated, but $P$ and $Q$ are not, since $1$ lies between $0$ and $2$.
 
 ::: check chk:cvxh-uses
+
 1. Find the depth of the corner $(2, 2)$ of the square in the text.
 2. A set in the plane has the diameter $2$. Find the radius that @thm:cvxh-jung gives.
 3. Show that no line meets the three segments $\{0\} \times [0, 1]$, $\{1\} \times [0, 1]$ and $\{2\} \times [5, 6]$.

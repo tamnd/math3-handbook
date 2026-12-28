@@ -8,7 +8,7 @@ Radon's theorem cuts $n + 2$ points into two parts whose hulls meet. Tverberg's 
 
 Colour the points of $A_0, \dots, A_n \subseteq \mathbb{R}^n$ with $n + 1$ colours. A rainbow set has one point of each colour. In @fig:cvxh-colourful each class of three points has the origin in its hull. Of the $27$ rainbow triangles, exactly $9$ contain the origin.
 
-::: figure fig:cvxh-colourful {fig=g26-cvxh-colourful width=0.9}
+::: figure fig:cvxh-colourful {fig=g26-cvxh-colourful width=0.6}
 Three triangles in three colours, each with the origin inside. The thick rainbow triangle contains the origin, and the dashed one does not.
 :::
 
@@ -36,7 +36,7 @@ of @fig:cvxh-tverberg have the parts $\{x_1, x_4, x_6\}$, $\{x_2, x_5\}$ and $\{
 $$(4, 3) = \tfrac{1}{2}x_2 + \tfrac{1}{2}x_5 = \tfrac{2}{3}x_3 + \tfrac{1}{3}x_7 = \tfrac{1}{21}(8x_1 + 11x_4 + 2x_6).$$
 For the last sum, $8 + 66 + 10 = 84 = 4 \cdot 21$ and $40 + 11 + 12 = 63 = 3 \cdot 21$.
 
-::: figure fig:cvxh-tverberg {fig=g26-cvxh-tverberg width=0.9}
+::: figure fig:cvxh-tverberg {fig=g26-cvxh-tverberg width=0.5}
 Seven points of the plane in three parts: a triangle and two segments. The three hulls meet at the point $(4, 3)$.
 :::
 
@@ -65,11 +65,12 @@ $$p = \sum_{i \in I_j} r\lambda_i\, x_i \in \operatorname{conv}\{x_i : i \in I_j
 for every $j$, since the weights $r\lambda_i$ with $i \in I_j$ add to $1$.
 :::
 
-In the example $n = 2$, $r = 3$ and $N = 7$. The function `Tverberg` in `examples/G26/helly/helly.go` tries the partitions in order and tests the corners of the common part. It finds the partition above. For the first six points alone it finds no partition into three parts.
+In the example $n = 2$, $r = 3$ and $N = 7$. The function `Tverberg` in `examples/G26/helly/helly.go` tries the partitions in order and tests the corners of the common part. It finds the partition above. With only the first six points, it finds no partition into three parts.
 
 A common point $p$ of $r$ hulls has depth at least $r$. Indeed, a closed half-space $H$ with $p \in H$ meets each part, or else the open half-space outside $H$ contains that hull and $p$. For $N$ points, $r = \lceil N/(n + 1) \rceil$ satisfies $(r - 1)(n + 1) + 1 \le N$. So Tverberg's theorem gives a second proof of @thm:cvxh-centerpoint.
 
 ::: check chk:cvxh-tverberg
+
 1. Cut the numbers $1, 2, 3, 4, 5$ on the line into three parts whose hulls have a common point.
 2. Let $A_0 = \{-2, 1\}$ and $A_1 = \{-1, 3\}$ in $\mathbb{R}$. Which rainbow pairs have $0$ in their hull?
 3. In the proof, why is it important that $s > 0$?

@@ -4,10 +4,10 @@ title: Radon and Helly
 
 Four points in the plane can lie in two ways (@fig:cvxh-radon). Take the square $x_1 = (0, 0)$, $x_2 = (2, 0)$, $x_3 = (0, 2)$ and $x_4 = (2, 2)$. Its affine relation is $x_1 - x_2 - x_3 + x_4 = 0$. The points with a positive coefficient are $x_1$ and $x_4$, and the others are $x_2$ and $x_3$. So the diagonals meet: $\frac12(x_1 + x_4) = (1, 1) = \frac12(x_2 + x_3)$. Now take the triangle $x_1 = (0, 0)$, $x_2 = (3, 0)$, $x_3 = (1, 3)$ with the point $x_4 = (1, 1)$ inside it. The affine relation is
 $$4x_1 + 2x_2 + 3x_3 - 9x_4 = 0, \qquad 4 + 2 + 3 - 9 = 0.$$
-Here one point is alone on its side, and $x_4 = \frac49 x_1 + \frac29 x_2 + \frac13 x_3$.
+Here one side has only one point, and $x_4 = \frac49 x_1 + \frac29 x_2 + \frac13 x_3$.
 
 ::: figure fig:cvxh-radon {fig=g26-cvxh-radon width=0.9}
-The two kinds of Radon partition of four points in the plane. Left: the corners of a square split into the two diagonals, which meet at $(1, 1)$. Right: the point $x_4 = (1, 1)$ inside the triangle $x_1 x_2 x_3$ is alone on its side.
+The two kinds of Radon partition of four points in the plane. Left: the corners of a square split into the two diagonals, which meet at $(1, 1)$. Right: the point $x_4 = (1, 1)$ inside the triangle $x_1 x_2 x_3$ is the only point on its side.
 :::
 
 ::: theorem thm:cvxh-radon (Radon's theorem) {lean="none: Mathlib has it as Convex.radon_partition"}
@@ -63,13 +63,13 @@ func Radon(pts []Vec) (pos, rest []int, p Vec, ok bool) {
 }
 ```
 
-For the square it finds the point $(1, 1)$ again, and for the triangle with its inner point it finds $(1, 1)$ as the point that is alone.
+For the square it finds the point $(1, 1)$ again, and for the triangle with its inner point it finds $(1, 1)$ as the only point on its side.
 
 ## Helly's theorem
 
 Look at four convex sets $C_1, \dots, C_4$ in the plane, of which each three meet. For each $i$ choose a point $x_i$ in the three sets $C_j$ with $j \ne i$. The four points have a Radon partition, say $\{x_1, x_3\}$ and $\{x_2, x_4\}$, and a Radon point $p$ (@fig:cvxh-helly). Both $x_1$ and $x_3$ lie in $C_2$ and in $C_4$, so the segment between them lies there too, and $p \in C_2 \cap C_4$. In the same way $p \in C_1 \cap C_3$. So $p$ lies in all four sets.
 
-::: figure fig:cvxh-helly {fig=g26-cvxh-helly width=0.9}
+::: figure fig:cvxh-helly {fig=g26-cvxh-helly width=0.6}
 The proof of Helly's theorem for four sets in the plane. The point $x_i$ lies in each set except perhaps $C_i$. The four triangles are the sets $\operatorname{conv}\{x_j : j \ne i\}$, the least convex sets that the proof allows. The Radon point $p$ of the four points lies in all of them.
 :::
 
@@ -106,6 +106,7 @@ Suppose that no point lies in all members. Then each $x \in K$ lies outside some
 Closedness of the other sets is needed here too. Take $K = [0, 1]$ and the sets $(0, 1/k]$. Each finitely many of them meet, but all of them have no common point.
 
 ::: check chk:cvxh-radon-helly
+
 1. Find an affine relation of the points $0$, $2$ and $5$ on the line, the Radon partition and the Radon point.
 2. The three sides of a triangle are convex sets, and each two of them meet. Why does this not contradict @thm:cvxh-helly?
 3. Why do the half-lines $[k, \infty)$ not contradict @cor:cvxh-helly-infinite?
