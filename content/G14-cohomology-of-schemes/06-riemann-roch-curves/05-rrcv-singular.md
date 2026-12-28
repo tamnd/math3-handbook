@@ -19,7 +19,7 @@ $$ h^1(\mathcal{O}_C) = p_a(C) = \sum_{i=1}^s (g_i - 1) + 1 + \sum_{P \in C}\del
 The Euler characteristic of @eq:rrcv-normalization gives $\chi(\mathcal{O}_C) = \sum_i (1 - g_i) - \sum_P\delta_P$. And $p_a = 1 - \chi(\mathcal{O}_C)$, with $h^0(\mathcal{O}_C) = 1$ by @prop:vlc-constants.
 :::
 
-This extends @thm:blw-genus from plane curves to all reduced curves, also reducible ones. @fig:rrcv-delta shows the simplest singular points.
+This extends @thm:blw-genus from plane curves to all reduced curves. @fig:rrcv-delta shows the simplest singular points.
 
 ::: figure fig:rrcv-delta {fig=g14-rrcv-delta width=0.98}
 A node, a cusp, a tacnode and a triple point in the plane, with the number $\delta$ of conditions that a function on the normalization must satisfy.
@@ -28,10 +28,10 @@ A node, a cusp, a tacnode and a triple point in the plane, with the number $\del
 ::: example ex:rrcv-three-lines (A quartic, and three lines)
 A plane quartic has $p_a = 3$ (@eq:sfin-plane-genus). If it is irreducible with one point where $\delta_P = 1$, then its normalization has genus $2$.
 
-Three lines through one point of a plane form a cubic, so $p_a = 1$. The formula says $1 = -3 + 1 + \delta$, so $\delta = 3$. The three coordinate axes of space also meet in one point $P$. Here $\mathcal{O}_{C, P}$ consists of all triples in $\widetilde{\mathcal{O}}_P$ with the same value at the three points over $P$. For a triple $(a, b, c)$ with the common value $e$ is the restriction of $a(x) + b(y) + c(z) - 2e$. So $\delta = 2$ and $p_a = 0$. In the plane the three tangents are dependent, and this costs one more condition.
+Three lines through one point of a plane form a cubic, so $p_a = 1$. The formula says $1 = -3 + 1 + \delta$, so $\delta = 3$. The three coordinate axes of space also meet in one point $P$. Here $\mathcal{O}_{C, P}$ consists of all triples in $\widetilde{\mathcal{O}}_P$ with the same value at the three points over $P$. For a triple $(a, b, c)$ with the common value $e$ is the restriction of $a(x) + b(y) + c(z) - 2e$. So $\delta = 2$ and $p_a = 0$.
 :::
 
-::: lemma lem:rrcv-delta-one (Points with one condition) {lean="none: the statement is left to a later pass, with the results on curves that use it"}
+::: lemma lem:rrcv-delta-one (Points with one condition) {lean="none: left to a later pass"}
 Let $k$ be algebraically closed, $C$ a reduced curve and $P$ a point with $\delta_P = 1$. Then the maximal ideal $\mathfrak{m}_P$ of $\mathcal{O}_{C, P}$ is an ideal of $\widetilde{\mathcal{O}}_P$, and one of the following holds.
 
 1. There are exactly two points $P_1, P_2$ over $P$, and $\mathcal{O}_{C, P} = \{a \in \widetilde{\mathcal{O}}_P : a(P_1) = a(P_2)\}$.
@@ -57,7 +57,7 @@ $$ 1 \to H^0(C, \mathcal{O}_C^\times) \to H^0(\widetilde{C}, \mathcal{O}_{\widet
 
 ::: proof
 
-1. The sheaf $\pi_\ast\mathcal{O}_{\widetilde{C}}^\times/\mathcal{O}_C^\times$ is concentrated in the finitely many singular points, with the stalks $\widetilde{\mathcal{O}}_P^\times/\mathcal{O}_{C, P}^\times$. So its $H^0$ is their sum, and its $H^1$ is $0$. By @cor:shfc-picard $H^1(C, \mathcal{O}_C^\times) = \operatorname{Pic} C$. The long exact sequence is therefore @eq:rrcv-picard with $H^1(C, \pi_\ast\mathcal{O}_{\widetilde{C}}^\times)$ in the place of $\operatorname{Pic}\widetilde{C}$. By part 2 of @cor:shfc-leray the two groups are equal if $R^1\pi_\ast\mathcal{O}_{\widetilde{C}}^\times = 0$. By @prop:shfc-direct-image we must show this: each line bundle $\mathcal{M}$ on $\pi^{-1}(V)$, for an affine neighbourhood $V$ of a point $P$ whose components all contain $P$, is trivial on $\pi^{-1}(V')$ for a smaller neighbourhood $V'$. The scheme $\pi^{-1}(V)$ is affine, so $\mathcal{M}$ has a section with nonzero values at the finitely many points over $P$. Its zeros form a finite set. Remove the image of this set from $V$.
+1. The sheaf $\pi_\ast\mathcal{O}_{\widetilde{C}}^\times/\mathcal{O}_C^\times$ is concentrated in the finitely many singular points, with the stalks $\widetilde{\mathcal{O}}_P^\times/\mathcal{O}_{C, P}^\times$. So its $H^0$ is their sum, and its $H^1$ is $0$. By @cor:shfc-picard $H^1(C, \mathcal{O}_C^\times) = \operatorname{Pic} C$. The long exact sequence is therefore @eq:rrcv-picard with $H^1(C, \pi_\ast\mathcal{O}_{\widetilde{C}}^\times)$ in the place of $\operatorname{Pic}\widetilde{C}$. By part 2 of @cor:shfc-leray the two groups are equal if $R^1\pi_\ast\mathcal{O}_{\widetilde{C}}^\times = 0$. The last map is then $\pi^\ast$, because both maps pull back the transition functions of a line bundle. By @prop:shfc-direct-image we must show this: each line bundle $\mathcal{M}$ on $\pi^{-1}(V)$, for an affine neighbourhood $V$ of a point $P$ whose components all contain $P$, is trivial on $\pi^{-1}(V')$ for a smaller neighbourhood $V'$. The scheme $\pi^{-1}(V)$ is affine, so $\mathcal{M}$ has a section with nonzero values at the finitely many points over $P$. Its zeros form a finite set. Remove the image of this set from $V$.
 2. At a node the map $a \mapsto a(P_1)/a(P_2)$ is a homomorphism onto $k^\times$, and its kernel is $\mathcal{O}_{C, P}^\times$ by @lem:rrcv-delta-one. At a cusp $(a_0 + a_1t)(b_0 + b_1t) \equiv a_0b_0 + (a_0b_1 + a_1b_0)t$ modulo $t^2$. So $a \mapsto a_1/a_0$ is a homomorphism onto $k$, and the elements with $a_1 = 0$ are its kernel.
 :::
 
@@ -71,7 +71,7 @@ Let $C$ be an irreducible plane cubic with a node. Its normalization is $\mathbb
 
 The sheaf $\omega^\circ$ also has a description on the normalization (@fig:rrcv-node). Let $\Omega_K$ be the space of rational forms on $\widetilde{C}$, a family of one rational form for each component.
 
-::: proposition prop:rrcv-nodal-dualizing (Dualizing sheaf of a reduced curve) {lean="none: the statement uses the dualizing sheaf of a curve, which Mathlib does not have"}
+::: proposition prop:rrcv-nodal-dualizing (Dualizing sheaf of a reduced curve) {lean="none: Mathlib has no dualizing sheaves"}
 Let $k$ be algebraically closed and $C$ a reduced curve over $k$ with the normalization $\pi : \widetilde{C} \to C$.
 
 1. The dualizing sheaf $\omega^\circ_C$ is the sheaf of the rational forms $\omega$ on $\widetilde{C}$ such that at each point $P$ of the open set
@@ -88,7 +88,7 @@ A node and its two branches. A section of the dualizing sheaf is a form on the n
 
 1. The proof puts $\omega^\circ_C$ between $\pi_\ast\Omega_{\widetilde{C}}$ and the sheaf of @eq:rrcv-rosenlicht and compares lengths.
 
-   *The sheaf consists of rational forms.* We have $\operatorname{Hom}(\kappa(P), \omega^\circ_C) = H^1(\kappa(P))^\vee = 0$ for each point $P$. So $\omega^\circ_C$ has no nonzero sections with finite support. By @thm:sdua-residues $\Omega_{\widetilde{C}}$ with the sum of the residues is the dualizing sheaf of $\widetilde{C}$. So @prop:sdua-finite gives
+   *The sheaf consists of rational forms.* We have $\operatorname{Hom}(\kappa(P), \omega^\circ_C) = H^1(\kappa(P))^\vee = 0$ for each point $P$. So $\omega^\circ_C$ has no nonzero sections with finite support. By @thm:sdua-residues the differentials with the sum of the residues are the dualizing sheaf of each component of $\widetilde{C}$. So $\Omega_{\widetilde{C}}$ with the sum of all residues is the dualizing sheaf of the disjoint union $\widetilde{C}$, and @prop:sdua-finite gives
 $$ \pi_\ast\Omega_{\widetilde{C}} \cong \mathcal{H}om(\pi_\ast\mathcal{O}_{\widetilde{C}}, \omega^\circ_C) , \qquad e(\varphi) = \varphi(1) , \qquad \operatorname{res} = \operatorname{tr}_C \circ\, e_\ast . $$
    At the generic points $\pi$ is an isomorphism, so $e : \pi_\ast\Omega_{\widetilde{C}} \to \omega^\circ_C$ is an isomorphism there. Neither sheaf has sections with finite support. So $e$ is injective, and $\pi_\ast\Omega_{\widetilde{C}} \subseteq \omega^\circ_C \subseteq \Omega_K$.
 

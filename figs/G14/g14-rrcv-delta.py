@@ -63,5 +63,5 @@ def points(c):
     for p in ((0, 0), (STEP - 0.45, 0), (2 * STEP, 0), (3 * STEP, 0)):
         c.point(p, color="ink", r=2.6)
     for k, (name, d) in enumerate((("node", NODE), ("cusp", CUSP), ("tacnode", TACNODE), ("triple point", TRIPLE))):
-        c.text((k * STEP, -1.55), name, pos="below", size="small")
+        c.text((k * STEP, -1.5), r"\strut " + name, pos="below", size="small")
         c.label((k * STEP, -2.05), rf"\delta = {d}", pos="below", size="small")

@@ -6,7 +6,7 @@ title: Vector bundles on a curve
 
 On $\mathbb{P}^1$ each vector bundle is a sum of line bundles (@thm:cpsp-splitting). On other curves this is false. But each bundle has a filtration by line bundles.
 
-::: proposition prop:rrcv-filtration (Filtration by line bundles) {lean="none: the statement is left to a later pass, with the results on curves that use it"}
+::: proposition prop:rrcv-filtration (Filtration by line bundles) {lean="none: left to a later pass"}
 Let $C$ be an integral regular curve over a field $k$, and let $\mathcal{E}$ be a locally free sheaf of rank $r \geq 1$ on $C$.
 
 1. There are locally free subsheaves $0 = \mathcal{E}_0 \subset \mathcal{E}_1 \subset \dots \subset \mathcal{E}_r = \mathcal{E}$ such that all $\mathcal{E}_i/\mathcal{E}_{i-1}$ are invertible.
@@ -15,14 +15,14 @@ Let $C$ be an integral regular curve over a field $k$, and let $\mathcal{E}$ be 
 
 ::: proof
 
-1. For large $m$ the sheaf $\mathcal{E}(m)$ has a nonzero section (@thm:sfin-serre). It is a nonzero element $s$ of the generic stalk $\mathcal{E}_\eta$, up to the choice of a basis of $\mathcal{O}_C(m)_\eta$. Let $\mathcal{E}_1 \subset \mathcal{E}$ be the subsheaf of all sections whose germ at $\eta$ lies in the line $K(C)s$. Then $\mathcal{E}/\mathcal{E}_1$ is torsion-free, because it is a subsheaf of $\mathcal{E}_\eta/K(C)s$. The local rings at closed points are discrete valuation rings, and over these finitely generated torsion-free modules are free. So $\mathcal{E}_1$ is invertible, and $\mathcal{E}/\mathcal{E}_1$ is locally free of rank $r - 1$. By induction it has a filtration. Take the preimages in $\mathcal{E}$.
+1. For large $m$ the sheaf $\mathcal{E}(m)$ has a nonzero section (@thm:qcoh-serre). It is a nonzero element $s$ of the generic stalk $\mathcal{E}_\eta$, up to the choice of a basis of $\mathcal{O}_C(m)_\eta$. Let $\mathcal{E}_1 \subset \mathcal{E}$ be the subsheaf of all sections whose germ at $\eta$ lies in the line $K(C)s$. Then $\mathcal{E}/\mathcal{E}_1$ is torsion-free, because it is a subsheaf of $\mathcal{E}_\eta/K(C)s$. The local rings at closed points are discrete valuation rings, and over these finitely generated torsion-free modules are free. So $\mathcal{E}_1$ is invertible, and $\mathcal{E}/\mathcal{E}_1$ is locally free of rank $r - 1$. By induction it has a filtration. Take the preimages in $\mathcal{E}$.
 2. The degree is additive (@thm:rrcv-degree), and determinants are multiplicative (@lem:smo-det). So both sides are $\sum_i\deg(\mathcal{E}_i/\mathcal{E}_{i-1})$.
 :::
 
 The sheaf $\mathcal{E}_1$ is the *saturation* of the image of the section. Here the section is a map $\mathcal{O}_C(-m) \to \mathcal{E}$. If it has zeros, it is not a subbundle, and $\mathcal{E}_1$ is larger. For a smooth geometrically connected curve of genus $g$ the theorem of Riemann and Roch becomes
 $$ h^0(\mathcal{E}) - h^0(\mathcal{E}^\vee \otimes \Omega_C) = \deg(\det\mathcal{E}) + r(1 - g) . $$ {#eq:rrcv-bundles}
 
-The filtration does not determine $\mathcal{E}$. To see what is missing we look at rank $2$. A bundle with the steps $\mathcal{L}$ and $\mathcal{M}$ is an extension of $\mathcal{M}$ by $\mathcal{L}$. After a twist with $\mathcal{M}^\vee$ it is an extension of $\mathcal{O}_C$ by $\mathcal{L} \otimes \mathcal{M}^\vee$. So by @prop:shfc-ext-one it has a class in $H^1(C, \mathcal{L} \otimes \mathcal{M}^\vee)$. We compute the first case where this group is not $0$ for $\mathcal{L} = \mathcal{M}$.
+The filtration does not determine $\mathcal{E}$. To see what is missing we look at rank $2$. A bundle with the steps $\mathcal{L}$ and $\mathcal{M}$ is an extension of $\mathcal{M}$ by $\mathcal{L}$. After a twist with $\mathcal{M}^\vee$ it is an extension of $\mathcal{O}_C$ by $\mathcal{L} \otimes \mathcal{M}^\vee$. So by @prop:shfc-ext-one it has a class in $H^1(C, \mathcal{L} \otimes \mathcal{M}^\vee)$.
 
 ## The first bundle that does not split
 
@@ -48,10 +48,10 @@ The line of extension classes of $\mathcal{O}_E$ by $\mathcal{O}_E$. The point $
 :::
 
 ::: example ex:rrcv-two-bundles (Three bundles of degree 0)
-Let $P$ be a rational point on $E$. The bundles $\mathcal{O}_E \oplus \mathcal{O}_E$, $\mathcal{F}_2$ and $\mathcal{O}_E(P) \oplus \mathcal{O}_E(-P)$ have the same rank $2$ and the same determinant $\mathcal{O}_E$. The numbers $h^0$ are $2$, $1$ and $1$. So $h^0$ does not separate the last two. But the third has a subsheaf of degree $1$, and $\mathcal{F}_2$ has none. On $\mathbb{P}^1$ the group $\operatorname{Ext}^1(\mathcal{O}, \mathcal{O}) = H^1(\mathcal{O})$ is $0$, so there is no bundle like $\mathcal{F}_2$.
+Let $P$ be a rational point on $E$. The bundles $\mathcal{O}_E \oplus \mathcal{O}_E$, $\mathcal{F}_2$ and $\mathcal{O}_E(P) \oplus \mathcal{O}_E(-P)$ have the same rank $2$ and the same determinant $\mathcal{O}_E$. The numbers $h^0$ are $2$, $1$ and $1$. The third has a subsheaf of degree $1$, and $\mathcal{F}_2$ has none. On $\mathbb{P}^1$ the group $\operatorname{Ext}^1(\mathcal{O}, \mathcal{O}) = H^1(\mathcal{O})$ is $0$, so there is no bundle like $\mathcal{F}_2$.
 :::
 
-The quotient of the degree by the rank, the *slope*, is $0$ for all three bundles. A bundle is *semistable* if no nonzero subsheaf has a larger slope. The first two are semistable, and the third is not. In the family of all extensions the class can go to $0$, and there the bundle jumps from $\mathcal{F}_2$ to $\mathcal{O}_E \oplus \mathcal{O}_E$. So the isomorphism classes of all bundles are not the points of a separated space. The theory of moduli in G23 restricts to semistable bundles, and it identifies bundles such as these two.
+The quotient of the degree by the rank, the *slope*, is $0$ for all three bundles. A bundle is *semistable* if no nonzero subsheaf has a larger slope. The first two are semistable, and the third is not. In the family of all extensions the bundle jumps at the class $0$ from $\mathcal{F}_2$ to $\mathcal{O}_E \oplus \mathcal{O}_E$. So the points of a separated space cannot be all isomorphism classes of bundles. G23 therefore restricts to semistable bundles and identifies two such as these.
 
 ::: check chk:rrcv-bundles
 

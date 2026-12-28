@@ -23,7 +23,7 @@ assert all(abs(x - m) > 0.4 for x, _ in ZEROS1 + ZEROS2 for m in MEET)
 D1, D2 = (sum(m for _, m in z) for z in (ZEROS1, ZEROS2))
 assert (D1, D2) == (3, 2)
 
-ALT = ("A parabola and a line that cross in two points. The parabola has two dots with the numbers 2 and 1, and the label "
+ALT = ("A parabola and a line that cross in two points, which are marked by empty rings. The parabola has two dots with the numbers 2 and 1, and the label "
        "degree 3. The line has two dots with the numbers 1 and 1, and the label degree 2. To the right is the sum 5.")
 
 

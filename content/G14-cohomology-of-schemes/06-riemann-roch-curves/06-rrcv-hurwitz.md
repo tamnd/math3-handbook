@@ -6,9 +6,9 @@ In this section $k$ is a perfect field, and all curves are smooth and geometrica
 
 ## The formula
 
-Let $f : C \to D$ be a finite morphism of degree $n$. It is *separable* if the extension $K(C)/K(D)$ is separable. G7 compares the genera of $C$ and $D$ in characteristic $0$ (@thm:cdiv-hurwitz). Now we compare the sheaves of differentials.
+Let $f : C \to D$ be a finite morphism of degree $n$. It is *separable* if the extension $K(C)/K(D)$ is separable. G7 compares the genera of $C$ and $D$ in characteristic $0$ (@thm:cdiv-hurwitz).
 
-::: theorem thm:rrcv-hurwitz (Hurwitz's formula) {lean="none: the statement uses the genus of a curve, which Mathlib does not have"}
+::: theorem thm:rrcv-hurwitz (Hurwitz's formula) {lean="none: Mathlib has no genus of a curve"}
 Let $k$ be a perfect field, let $C$ and $D$ be smooth geometrically connected curves over $k$ of the genera $g_C$ and $g_D$, and let $f : C \to D$ be finite and separable of degree $n$.
 
 1. The sequence
@@ -24,13 +24,13 @@ $$ 2g_C - 2 = n(2g_D - 2) + \sum_{P \in C} d_P\deg P . $$ {#eq:rrcv-hurwitz}
 2. The first map is a regular section of the invertible sheaf $\Omega_C \otimes (f^\ast\Omega_D)^\vee$. Its divisor of zeros is $R$. Now take degrees with @thm:rrcv-degree and @prop:rrcv-pullback.
 :::
 
-The divisor $R$ is the **ramification divisor of a separable map**. The number $d_P$ is the *exponent of the different* at $P$. It follows from @eq:rrcv-hurwitz that $g_C \geq g_D$.
+The divisor $R$ is the **ramification divisor of a separable map**. The number $d_P$ is the *exponent of the different* at $P$. T2 treats ramification in number fields, where primes take the place of points. It follows from @eq:rrcv-hurwitz that $g_C \geq g_D$.
 
-*Separable is needed.* Let $p > 0$. The Frobenius map $\mathbb{P}^1 \to \mathbb{P}^1$, $t \mapsto t^p$, has degree $p$. Here $d(t^p) = 0$, so the first map in @eq:rrcv-hurwitz-sequence is $0$, and $\Omega_{C/D} = \Omega_C$ has no finite length. So the formula has no meaning here (@exr:rrcv-frobenius).
+*Separable is needed.* Let $p > 0$. The Frobenius map $\mathbb{P}^1 \to \mathbb{P}^1$, $t \mapsto t^p$, has degree $p$. Here $d(t^p) = 0$, so the first map in @eq:rrcv-hurwitz-sequence is $0$, and $\Omega_{C/D} = \Omega_C$ has no finite length (@exr:rrcv-frobenius).
 
 ## The exponent
 
-::: proposition prop:rrcv-different (Exponent of the different) {lean="none: the statement is left to a later pass, with the results on curves that use it"}
+::: proposition prop:rrcv-different (Exponent of the different) {lean="none: left to a later pass"}
 In the situation of @thm:rrcv-hurwitz let $P$ be a point of $C$ with the ramification index $e$ over $Q = f(P)$. Let $\pi$ and $t$ generate the maximal ideals of $\mathcal{O}_{C, P}$ and $\mathcal{O}_{D, Q}$. Then $dt = h\,d\pi$ in $\Omega_{C, P}$, and $d_P$ is the order of $h$ at $P$. Moreover
 
 - $d_P = e - 1$ if $e \neq 0$ in $k$;
@@ -75,7 +75,7 @@ Hurwitz's formula agrees: $2g - 2 = -2p + (p - 1)(m + 1)$.
 | $d_P = \deg R$ | 4 | 6 | 6 | 10 | 12 |
 :::
 
-*Counting points.* Over $\mathbb{F}_9$ consider $y^3 + y = x^4$. Choose $c \in \mathbb{F}_9$ with $c^2 = -1$ and put $y = cz$. Then $y^3 + y = -c(z^3 - z)$. With $x = bw$, where $b^4 = -c$ in a larger field, this is $z^3 - z = w^4$. So over the algebraic closure the curve is the one with $(p, m) = (3, 4)$, and its genus is $3$. For $x \in \mathbb{F}_9$ the value $x^4$ is the norm of $x$ to $\mathbb{F}_3$, and $y^3 + y$ is the trace of $y$. The trace is onto, and each value has $3$ preimages. So there are $9 \cdot 3$ points with coordinates in $\mathbb{F}_9$, and with $P$ this makes $28$. The projective line has $10$. The program of this chapter counts them one by one.
+*Counting points.* Over $\mathbb{F}_9$ consider $y^3 + y = x^4$. Put $y = cz$ with $c^2 = -1$ and $x = bw$ with $b^4 = -c$ in a larger field. The equation becomes $z^3 - z = w^4$. So over the algebraic closure the curve is the one with $(p, m) = (3, 4)$, and its genus is $3$. For $x, y \in \mathbb{F}_9$ the value $x^4$ is the norm of $x$ to $\mathbb{F}_3$, and $y^3 + y$ is the trace of $y$, which takes each value $3$ times. So there are $9 \cdot 3$ points, and with $P$ this makes $28$. The projective line has $10$. The program counts them.
 
 ```go file=examples/G14/curves/curves.go region=artinschreier
 // ArtinSchreier returns the genus of the curve y^p - y = x^m and the exponent d of the different of x at the point P
@@ -102,7 +102,7 @@ func (f *Field) Points(c, m int) int {
 
 ## The line
 
-::: corollary cor:rrcv-line (The line has no covers) {lean="none: the statement is left to a later pass, with the results on curves that use it"}
+::: corollary cor:rrcv-line (The line has no covers) {lean="none: left to a later pass"}
 Let $k$ be algebraically closed, $C$ a connected scheme and $f : C \to \mathbb{P}^1_k$ finite and étale. Then $f$ is an isomorphism.
 :::
 
@@ -110,9 +110,9 @@ Let $k$ be algebraically closed, $C$ a connected scheme and $f : C \to \mathbb{P
 The scheme $C$ is smooth and connected, so it is an integral smooth curve. An étale map is separable, and $\Omega_{C/\mathbb{P}^1} = 0$. So $2g_C - 2 = -2n$. Since $g_C \geq 0$, this gives $n = 1$.
 :::
 
-In characteristic $0$ the affine line has no connected finite étale cover of degree $n > 1$ either. For such a cover extends to a curve $C$ over $\mathbb{P}^1$, and all $d_P$ over $\infty$ are $e_P - 1$. Their sum is at most $n - 1$, and $-2 \leq -2n + n - 1$ gives $n \leq 1$. In characteristic $p$ this fails. The curves $X$ in @ex:rrcv-artin-schreier are connected étale covers of $\mathbb{A}^1$ of degree $p$, and their genera are unbounded.
+Over an algebraically closed field of characteristic $0$ the affine line has no connected finite étale cover of degree $n > 1$ either. For such a cover extends to a curve $C$ over $\mathbb{P}^1$, and all $d_P$ over $\infty$ are $e_P - 1$. Their sum is at most $n - 1$, and $-2 \leq -2n + n - 1$ gives $n \leq 1$. In characteristic $p$ this fails. The curves $X$ in @ex:rrcv-artin-schreier are connected étale covers of $\mathbb{A}^1$ of degree $p$, and their genera are unbounded.
 
-::: corollary cor:rrcv-luroth (Images of the line) {lean="none: the statement is left to a later pass, with the function fields of curves"}
+::: corollary cor:rrcv-luroth (Images of the line) {lean="none: left to a later pass"}
 Let $k$ be a perfect field, $D$ a smooth geometrically connected curve over $k$, and $f : \mathbb{P}^1_k \to D$ a morphism that is not constant. Then $D \cong \mathbb{P}^1_k$.
 :::
 

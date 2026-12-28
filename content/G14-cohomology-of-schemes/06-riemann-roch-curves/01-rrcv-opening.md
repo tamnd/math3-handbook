@@ -28,7 +28,7 @@ The sets $U$ and $V$ are affine, and so is $U \cap V$. By @thm:cech-compare the 
 $$ \frac{y}{x} \quad \text{with the pole order } 3 , \qquad \frac{y}{x^2} \quad \text{with the pole order } 1 . $$ {#eq:rrcv-missing}
 The missing pole orders are the gaps. For $n \geq 0$ the dimension $h^1(\mathcal{O}_C(nP))$ is the number of gaps that are larger than $n$, which is $2, 1, 1, 0, 0, \dots$ for $n = 0, 1, 2, 3, 4, \dots$. In particular $h^1(\mathcal{O}_C) = 2$. Compare with the table: in each column
 $$ h^0(\mathcal{O}_C(nP)) - h^1(\mathcal{O}_C(nP)) = n + 1 - 2 . $$ {#eq:rrcv-opening-euler}
-Each of the two numbers jumps in an irregular way, and their difference does not.
+Each of the two numbers jumps, and their difference does not.
 
 *The same numbers from forms.* On $U$ we have $2y\,dy = 5x^4\,dx$. So the form $\eta = dx/y$ has no pole on $U$ and no zero there. At $P$ the function $x$ is a unit times $w^{-2}$, and $2 \neq 0$ in $k$. So $dx$ has a pole of order $3$ at $P$, and $\eta$ has a zero of order $5 - 3 = 2$. A form that is regular on all of $C$ is $a\eta$, where $a$ is regular on $U$ and has a pole of order at most $2$ at $P$. So these forms have the basis
 $$ \frac{dx}{y} , \qquad \frac{x\,dx}{y} , $$ {#eq:rrcv-opening-forms}

@@ -94,8 +94,8 @@ def ruling(family, a):
     return pts, found
 
 
-ALT = ("A hyperboloid with a net of light lines. A curve runs around it in three waves, one near the top, one near the "
-       "middle and one near the bottom. One line of each family is drawn in color, and each of these two lines has three "
+ALT = ("A hyperboloid with a net of light lines. The curve has three closed parts that run around it, one near the "
+       "top, one near the middle and one near the bottom. One line of each family is drawn in color, and each of these two lines has three "
        "marked points on the curve.")
 
 

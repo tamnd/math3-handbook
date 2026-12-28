@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="242.72pt" height="215.27pt" viewBox="0 0 242.72 215.27">
 <!-- figure g14-rrcv-genus-four from figs/G14/g14-rrcv-genus-four.py, function quadric; fig:rrcv-genus-four -->
-<metadata id="m3-figure">{"name": "g14-rrcv-genus-four", "source": "figs/G14/g14-rrcv-genus-four.py", "function": "quadric", "labels": ["fig:rrcv-genus-four"], "sha256": "6c95e5df0f0791303967e9df65f1aba2b18b4a93b218401caa7695a654b0c668", "alt": "A hyperboloid with a net of light lines. A curve runs around it in three waves, one near the top, one near the middle and one near the bottom. One line of each family is drawn in color, and each of these two lines has three marked points on the curve."}</metadata>
+<metadata id="m3-figure">{"name": "g14-rrcv-genus-four", "source": "figs/G14/g14-rrcv-genus-four.py", "function": "quadric", "labels": ["fig:rrcv-genus-four"], "sha256": "4dfec5eb1370faf3d3051f88accc6afe9373a180ac14d9a3e7874650396f4453", "alt": "A hyperboloid with a net of light lines. The curve has three closed parts that run around it, one near the top, one near the middle and one near the bottom. One line of each family is drawn in color, and each of these two lines has three marked points on the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

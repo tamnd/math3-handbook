@@ -132,7 +132,7 @@ $$ \omega^\circ_{C, P} = k\,\frac{dt}{t^3} + k\,\frac{dt}{t^2} + \widetilde{\mat
 
 ::: solution exr:rrcv-frobenius
 
-1. Choose $x \in K$ such that $K/k(x)$ is finite and separable (@prop:smo-fields). The map $a \mapsto a^p$ is an isomorphism $K \to K^p$. It takes $k(x)$ to $k(x^p)$, because $k$ is perfect. So $[K^p : k(x^p)] = [K : k(x)]$. Then
+1. The space $\Omega_{K/k}$ has dimension $1$ (@prop:smo-fields). Choose $x \in K$ with $dx \neq 0$. Then $\Omega_{K/k(x)} = 0$, so $K/k(x)$ is finite and separable by the same proposition. The map $a \mapsto a^p$ is an isomorphism $K \to K^p$. It takes $k(x)$ to $k(x^p)$, because $k$ is perfect. So $[K^p : k(x^p)] = [K : k(x)]$. Then
 $$ [K : K^p]\,[K^p : k(x^p)] = [K : k(x)]\,[k(x) : k(x^p)] = [K : k(x)] \cdot p $$
    gives the claim.
 2. A local section of $\mathcal{O}_D$ is $b = a^p$ with $a \in K$. In $\Omega_{K/k}$ we have $db = pa^{p-1}da = 0$. The sheaf $\Omega_C$ is a subsheaf of the constant sheaf $\Omega_{K/k}$. So $F^\ast\Omega_D \to \Omega_C$ is $0$, and $\Omega_{C/D} \cong \Omega_C$ by @thm:smo-sequences.

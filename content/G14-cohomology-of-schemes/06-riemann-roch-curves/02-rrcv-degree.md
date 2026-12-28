@@ -17,9 +17,9 @@ Let $C$ be a curve over a field $k$.
 
 On $\mathbb{P}^1_k$ we get $\deg\mathcal{O}(m) = (m + 1) - 1 = m$ (@cor:cpsp-numbers). So the definition agrees with the one for $\mathbb{P}^1$ in @def:cpsp-splitting-type. For a plane curve $X$ of degree $d$ we have $\chi(\mathcal{O}_X(m)) = \binom{m+2}{2} - \binom{m+2-d}{2}$ as polynomials in $m$, by the sequence of its equation. So
 $$ \deg\mathcal{O}_X(1) = 2 - (2 - d) = d . $$ {#eq:rrcv-plane-degree}
-A field extension $K/k$ does not change the degree, because it does not change $\chi$ (@prop:sfin-euler). By definition
+A field extension $K/k$ does not change the degree, because it does not change $\chi$ (@prop:sfin-euler). But the degree depends on $k$: all degrees on a curve over $\mathbb{C}$ double if we see it as a curve over $\mathbb{R}$. By definition
 $$ \chi(\mathcal{E}) = \deg\mathcal{E} + r\chi(\mathcal{O}_C) . $$ {#eq:rrcv-euler}
-This is one half of the theorem of Riemann and Roch, and so far it has no content. The content lies in rules that compute the degree without cohomology.
+This is one half of the theorem of Riemann and Roch. The content lies in rules that compute the degree without cohomology.
 
 For the first rule let $C_1, \dots, C_s$ be the irreducible components of $C$ with their reduced structures, as in @fig:rrcv-degree, and let $\eta_j$ be the generic point of $C_j$. The local ring $\mathcal{O}_{C, \eta_j}$ has dimension $0$, so all its finitely generated modules have finite length.
 

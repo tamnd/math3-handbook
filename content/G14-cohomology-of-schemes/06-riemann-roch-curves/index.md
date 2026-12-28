@@ -12,7 +12,7 @@ They measure the genus $g = h^1(C, \mathcal{O}_C)$, which belongs to the curve a
 
 With cohomology the theorem falls into two halves. The first is $\chi(\mathcal{L}) = d + 1 - g$, and we make it a definition of $d$. The work lies in the rules that compute this degree. The second is the duality of Chapter 5, which turns $H^1$ into forms. Neither half needs a smooth curve or an algebraically closed field.
 
-Then we use the theorem to embed curves and to describe the curves of genus $0$ and $1$. We study singular curves, maps between curves, canonical curves and vector bundles.
+Then we embed curves in projective space and study singular curves, maps between curves, canonical curves and vector bundles.
 
 ## Goals
 
@@ -34,11 +34,11 @@ From Chapter 2 you need @thm:cech-compare, the projection formula (@prop:cech-pr
 
 From Chapter 3 you need @cor:cpsp-numbers, complete intersections (@thm:cpsp-intersection) and bundles on the line (@def:cpsp-splitting-type, @thm:cpsp-splitting).
 
-From Chapter 4 you need Euler characteristics (@prop:sfin-euler), dévissage (@lem:sfin-devissage) and the arithmetic genus (@def:sfin-arithmetic-genus, @eq:sfin-plane-genus). You also need @thm:sfin-serre, @cor:sfin-functions and ample sheaves (@thm:sfin-ample, @prop:sfin-ample-finite, @cor:sfin-ample-reduced).
+From Chapter 4 you need Euler characteristics (@prop:sfin-euler), dévissage (@lem:sfin-devissage) and the arithmetic genus (@def:sfin-arithmetic-genus, @eq:sfin-plane-genus). You also need @thm:sfin-serre, @thm:sfin-proper, @cor:sfin-functions and ample sheaves (@thm:sfin-ample, @prop:sfin-ample-finite, @cor:sfin-ample-reduced).
 
 From Chapter 5 you need the dualizing sheaf (@def:sdua-dualizing, @cor:sdua-smooth, @eq:sdua-hypersurface, @eq:sdua-complete-intersection, @prop:sdua-finite) and duality (@prop:sdua-cm-rules, @thm:sdua-duality). You also need residues (@prop:sdua-repartitions, @thm:sdua-residues, @ex:sdua-node-cusp).
 
-From G13 you need line bundles and divisors (@thm:lbd-cartier-pic, @thm:lbd-factorial, @prop:lbd-zeros, @thm:lbd-maps, @thm:lbd-ample, @lem:lbd-ample-rules). For morphisms you need @prop:mph-closed-points, @thm:mph-fibre-dimension, @thm:mph-normalization, @thm:mph-zariski, @prop:vlc-constants, @prop:vlc-proper-rules, @prop:qcoh-nakayama and @ex:flm-conic. For differentials you need @lem:smo-det, @prop:smo-fields and @thm:smo-sequences.
+From G13 you need line bundles and divisors (@thm:lbd-cartier-pic, @thm:lbd-factorial, @prop:lbd-zeros, @thm:lbd-maps, @thm:lbd-ample, @lem:lbd-ample-rules). For morphisms you need @prop:mph-closed-points, @thm:mph-fibre-dimension, @thm:mph-normalization, @thm:mph-affine-local, @prop:vlc-constants, @prop:vlc-proper-rules, @prop:qcoh-nakayama, @thm:qcoh-serre and @ex:flm-conic. For differentials you need @lem:smo-det, @prop:smo-fields and @thm:smo-sequences.
 
 From A6 you need @thm:flen-length-additive and @thm:jrad-nakayama, and from A7 @thm:pdec-zero-divisors and @prop:kpit-avoidance.
 

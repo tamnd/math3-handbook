@@ -22,7 +22,7 @@ ALT = ("Seven dots over n = 0 to 6 at the heights 1, 1, 2, 2, 3, 4, 5. The dots 
 @figure("g14-rrcv-gaps", size=(FULL, 2.5), alt=ALT)
 def gaps(c):
     c.arrow((-0.4, 0), (N + 0.8, 0), color="muted", width=0.8)
-    c.arrow((0, -0.25), (0, H * 5.7), color="muted", width=0.8)
+    c.arrow((0, 0), (0, H * 5.7), color="muted", width=0.8)
     c.label((N + 0.8, 0), "n", pos="right", size="small", color="muted")
     c.label((0, H * 5.7), r"\dim_k L(nP)", pos="above", size="small", color="muted")
     c.segment((G - 1, 0), (N + 0.45, H * (N + 0.45 + 1 - G)), color="series2", width=1.1, dash="dashed")
