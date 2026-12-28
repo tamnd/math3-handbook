@@ -10,7 +10,7 @@ Let $A$ be a Noetherian ring, $I$ an ideal, $f : X \to \operatorname{Spec} A$ a 
 $$ X_m = X \times_{\operatorname{Spec} A} \operatorname{Spec} A/I^m , \qquad \mathcal{F}_m = \mathcal{F}/I^m\mathcal{F} . $$ {#eq:cohb-thickenings}
 So $X_1$ is the part of $X$ over the closed set of $I$, and $X_1 \subseteq X_2 \subseteq \cdots$ are thickenings of it on the same space (@fig:cohb-formal). The restrictions $H^i(X, \mathcal{F}) \to H^i(X_m, \mathcal{F}_m)$ are $0$ on $I^mH^i(X, \mathcal{F})$. They give maps
 $$ H^i(X, \mathcal{F})/I^mH^i(X, \mathcal{F}) \to H^i(X_m, \mathcal{F}_m) . $$ {#eq:cohb-formal-map}
-By base change for $A \to A/I^m$ a single one of them need not be injective or onto. We prove that the errors disappear in the limit.
+These are the base change maps for $A \to A/I^m$, and a single one of them need not be injective or onto. We prove that the errors disappear in the limit.
 
 ::: figure fig:cohb-formal {fig=g14-cohb-formal width=0.8}
 The fibre $X_1$ over a point, and the thickenings $X_2$ and $X_3$. The larger the number $m$ is, the more $X_m$ knows about the directions that leave the fibre.

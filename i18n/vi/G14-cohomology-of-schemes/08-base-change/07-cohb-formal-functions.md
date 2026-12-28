@@ -1,7 +1,7 @@
 ---
 title: "Hàm hình thức"
 source: content/G14-cohomology-of-schemes/08-base-change/07-cohb-formal-functions.md
-source_hash: "b0c5eaa9"
+source_hash: "54d8b860"
 translator: agent
 reviewed_by: ""
 ---
