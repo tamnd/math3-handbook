@@ -256,3 +256,40 @@ func TestJumpRandom(t *testing.T) {
 		}
 	}
 }
+
+// TestExercises has the codes in the answers to the exercises on sorting and on normal forms, with their order.
+func TestExercises(t *testing.T) {
+	eps0 := Phi(One, Zero)
+	sorted := []struct {
+		got  Code
+		want string
+	}{
+		{Phi(Zero, Add(eps0, One)), "phi(0,phi(1,0)+1)"},
+		{Phi(Zero, Add(eps0, eps0)), "phi(0,phi(1,0)*2)"},
+		{Phi(One, One), "phi(1,1)"},
+		{Phi(nat(2), Zero), "phi(2,0)"},
+	}
+	for i, c := range sorted {
+		if c.got.String() != c.want {
+			t.Errorf("place %d: %v, want %s", i, c.got, c.want)
+		}
+		if i > 0 && Compare(sorted[i-1].got, c.got) != -1 {
+			t.Errorf("%v is not above %v", c.got, sorted[i-1].got)
+		}
+	}
+	omega := Phi(Zero, One)
+	eps2 := Phi(One, nat(2))
+	if got := Phi(Zero, Phi(Zero, eps2)); Compare(got, eps2) != 0 {
+		t.Errorf("tower over the third epsilon number: %v", got)
+	}
+	if got, want := Add(Add(omega, eps0), Phi(Zero, eps0)), Add(eps0, eps0); Compare(got, want) != 0 {
+		t.Errorf("sum: %v, want %v", got, want)
+	}
+	c := Phi(One, Add(Phi(nat(3), One), eps0))
+	if got := Phi(Zero, c); Compare(got, c) != 0 {
+		t.Errorf("%v is not a fixed point: %v", c, got)
+	}
+	if n := len(Phi(Zero, Add(c, One)).Terms()); n != 1 {
+		t.Errorf("product with omega has %d terms", n)
+	}
+}

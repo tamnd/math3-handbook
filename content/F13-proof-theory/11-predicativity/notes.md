@@ -1,0 +1,25 @@
+---
+title: Notes
+---
+
+## History
+
+O. Veblen introduced his functions in 1908 [@veblen1908]. The word "predicative" comes from the discussion between B. Russell and H. Poincaré after 1905. H. Weyl built a part of analysis on this ground in 1918 [@weyl1918a]. G. Kreisel proposed in 1958 to use a ramified system only at levels that one has justified before. In 1964 S. Feferman [@feferman1964] and K. Schütte found the limit $\Gamma_0$, each on his own. For these facts, except the first, our source is Feferman's survey [@feferman2005].
+
+@thm:pdic-girard-hirst is due to J.-Y. Girard, in his book of 1987 [@girard1987]. J. Hirst gave a direct proof [@hirst1994], and A. Marcone and A. Montalbán changed it a little [@marcone2011]. Our proof is a variant of theirs. It uses a list of the range in place of their form of the jump. The hardest of our exercises, @exr:pdic-epsilon-numbers, takes a way of its own to the reachable ordinals.
+
+J. Kruskal proved his theorem in 1960 [@kruskal1960]. The proof with a smallest bad sequence is due to C. Nash-Williams [@nashwilliams1963]. H. Friedman saw the connection with $\Gamma_0$. S. Simpson published it [@simpson1985]. The function $h$ needs care. J. Gallier found that two earlier definitions are not monotone. He says so at the end of his Section 8 and in Section 9, and he adds that Simpson had pointed to the problem himself [@gallier1991]. Our table is his repaired definition, and @sec:pdic-kruskal has a full proof.
+
+*What we read.* We read in the original the paper of Marcone and Montalbán, Sections 1 to 4, the paper of Gallier, the survey of Feferman, and the preprint of Weaver. In the survey of Rathjen and Sieg we read Section 5.2 [@rathjensieg2024]. We could not open the works of Feferman of 1964, of Schütte [@schutte1965; @schutte1977] and of Pohlers. What we say about them follows the surveys, and we cite no places in them. For all other works we checked only the bibliographic data. @thm:pdic-well-ordering-principles, @thm:pdic-gamma-lower and @thm:pdic-atr are stated without proof.
+
+## Other conventions
+
+Many authors write $\varphi \alpha \beta$ or $\varphi(\alpha, \beta)$. Some begin with the fixed points, so their $\varphi_0(\beta)$ is our $\varepsilon_{\beta}$. In some books $\mathsf{RA}_{\alpha}$ has levels up to $\alpha$, and in others below $\alpha$. @def:pdic-reachable was made for this book. An embedding of trees is often defined without the order of the children. The theorem of Kruskal for our embeddings implies the one for these.
+
+## Where it goes
+
+Chapter 12 goes above $\Gamma_0$, with definitions that are not predicative. The planned volume F20 is about reverse mathematics.
+
+## Other books
+
+W. Pohlers [@pohlers2009] and K. Schütte [@schutte1977] have the analysis of predicative systems in full. The paper of Gallier is a good way into finite trees and $\Gamma_0$. For the exact strength of the theorem of Kruskal see the paper of M. Rathjen and A. Weiermann [@rathjenweiermann1993]. We did not read these two books and this paper.

@@ -23,7 +23,7 @@ In part 2 the order $\sqsubset$ has a type. Indeed, by @thm:pdic-predicative-eli
 
 This definition is made for this book. It keeps the idea of Kreisel and leaves out much: it does not ask *how* a person would come to an infinite derivation. The systems of the literature follow below. We begin with the ordinals below $\varepsilon_0$, because Peano arithmetic proves for each of them that induction works (@thm:gent-lower).
 
-*The first step.* Let $\prec$ be the order of the codes below $\varepsilon_0$. In @exr:pdic-epsilon-reachable you find a derivation of $\mathrm{TI}_\prec(X)$ of a height $\omega \cdot 2 + c$ with a number $c$, and all cut ranks are below $\omega + 1$. It uses sets of level 0 and the quantifier $\forall X^1$. Both ordinals are below $\varepsilon_0$, so $\varepsilon_0$ is reachable. With $\mathsf{PA}$ alone we could not get there. One quantifier over sets was enough.
+*The first step.* Let $\prec$ be the order of the codes below $\varepsilon_0$. In @exr:pdic-epsilon-reachable you find a derivation of $\mathrm{TI}_\prec(X)$ of a height below $\omega \cdot 4$, and all cut ranks are below $\omega + 1$. It uses sets of level 0 and the quantifier $\forall X^1$. The height and the bound for the ranks are below $\varepsilon_0$, so $\varepsilon_0$ is reachable. With $\mathsf{PA}$ alone we could not get there. One quantifier over sets was enough.
 
 ## A bound for all steps
 
@@ -43,7 +43,7 @@ Let $\alpha, \rho < \Gamma_0$ and $\vdash^{\alpha}_{\rho} \mathrm{TI}_\sqsubset(
 
 Steps 1 and 3 are where the functions of Veblen come in. The levels give the index, the height gives the argument, and no use of $\varphi$ on ordinals below $\Gamma_0$ leads out of $\Gamma_0$.
 
-Look at the numbers of the first step. There $\alpha = \omega \cdot 2 + c$ and $\rho = \omega + 1$. If we remove the cuts as in @ex:pdic-heights, first those of rank $\omega$ and then the finite ones, we get the height $\varphi_1(\omega^{\omega \cdot 2 + c})$. This is far above $\varepsilon_0$. So the bound that we get for the type is not sharp, but nothing in the climb needs a sharp one.
+Look at the numbers of the first step. There $\alpha < \omega \cdot 4$ and $\rho = \omega + 1$. If we remove the cuts as in @ex:pdic-heights, first those of rank $\omega$ and then the finite ones, we get the height $\varphi_1(\omega^{\alpha})$, and $\alpha > \omega$. This is far above $\varepsilon_0$. So the bound that we get for the type is not sharp, but nothing in the climb needs a sharp one.
 
 ## The systems of Feferman and Schütte
 
