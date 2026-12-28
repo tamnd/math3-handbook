@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A6-modules/02-exact-sequences/exercises.md
-source_hash: "a89219dc"
+source_hash: "87e05063"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Một bài toán bên trong một bài toán khác"
 source: content/C7-combinatorial-optimization/01-graph-problems/07-gopt-transform.md
-source_hash: "0c884cc9"
+source_hash: "94aba868"
 translator: agent
 reviewed_by: ""
 ---

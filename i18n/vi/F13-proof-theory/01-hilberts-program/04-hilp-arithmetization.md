@@ -1,7 +1,7 @@
 ---
 title: "PRA nói về các chứng minh"
 source: content/F13-proof-theory/01-hilberts-program/04-hilp-arithmetization.md
-source_hash: "58a1530e"
+source_hash: "6a09517d"
 translator: agent
 reviewed_by: ""
 ---

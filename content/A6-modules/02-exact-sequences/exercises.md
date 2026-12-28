@@ -52,7 +52,7 @@ Take the diagram of @thm:exsq-five.
 
 ::: exercise exr:exsq-compute-homology {level=2 compute=true}
 A torus can be built from one vertex, three edges and two triangles, and a projective plane from two vertices, three edges and two faces. Their boundary matrices are
-$$ \text{torus: } d_1 = \begin{pmatrix} 0 & 0 & 0 \end{pmatrix}, \; d_2 = \begin{pmatrix} 1 & 1 \\ 1 & 1 \\ -1 & -1 \end{pmatrix}; \qquad \text{plane: } d_1 = \begin{pmatrix} -1 & 1 & 0 \\ 1 & -1 & 0 \end{pmatrix}, \; d_2 = \begin{pmatrix} 1 & 1 \\ 1 & 1 \\ -1 & 1 \end{pmatrix}. $$
+$$ \begin{aligned} \text{torus: } d_1 &= \begin{pmatrix} 0 & 0 & 0 \end{pmatrix}, \; d_2 = \begin{pmatrix} 1 & 1 \\ 1 & 1 \\ -1 & -1 \end{pmatrix}; \\ \text{plane: } d_1 &= \begin{pmatrix} -1 & 1 & 0 \\ 1 & -1 & 0 \end{pmatrix}, \; d_2 = \begin{pmatrix} 1 & 1 \\ 1 & 1 \\ -1 & 1 \end{pmatrix}. \end{aligned} $$
 Check that $d_1 d_2 = 0$, and find $H_0$, $H_1$ and $H_2$ of each complex by @prop:exsq-homology-smith. Then write a program, or use `examples/A6/exact`, that computes the homology of any such complex, and check your answers.
 :::
 
