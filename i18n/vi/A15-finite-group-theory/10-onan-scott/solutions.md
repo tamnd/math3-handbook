@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A15-finite-group-theory/10-onan-scott/solutions.md
-source_hash: "ceba7182"
+source_hash: "64f8712e"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ Trong mọi kiểu trừ kiểu afin, đế chứa một nhóm đơn không abel
 :::
 
 ::: solution exr:onan-goursat-count
-Cho $D$ có các ảnh của hai phép chiếu là các nhóm con $A$ và $B$ của $S_3$. Theo bổ đề, $D$ được cho bởi $A_0 \trianglelefteq A$, $B_0 \trianglelefteq B$ và một đẳng cấu $\theta \colon A/A_0 \to B/B_0$. Ta đếm theo thương $Q = A/A_0$. Nhóm $S_3$ có sáu nhóm con: $1$, ba nhóm cấp 2, $A_3$ và $S_3$.
+Cho $D$ có ảnh qua hai phép chiếu lần lượt là các nhóm con $A$ và $B$ của $S_3$. Theo bổ đề, $D$ được cho bởi $A_0 \trianglelefteq A$, $B_0 \trianglelefteq B$ và một đẳng cấu $\theta \colon A/A_0 \to B/B_0$. Ta đếm theo thương $Q = A/A_0$. Nhóm $S_3$ có sáu nhóm con: $1$, ba nhóm cấp 2, $A_3$ và $S_3$.
 
 - Với $Q = 1$, có 6 cặp $(A, A_0)$, nên có $6 \cdot 6 = 36$ nhóm.
 - Với $Q \cong \mathbb{Z}/2$, có 4 cặp, gồm ba cặp với $|A| = 2$ và cặp $(S_3, A_3)$. Có đúng một đẳng cấu, nên có $4 \cdot 4 = 16$ nhóm.
@@ -117,7 +117,7 @@ Cho $G$ là 2-bắc cầu, nên nó nguyên thủy. Ta loại trừ ba kiểu. T
 
 *Kiểu tích.* $G$ nằm trong $\operatorname{Sym}(Y) \wr S_l$ với $l \ge 2$. Nhóm này giữ nguyên số tọa độ mà tại đó hai điểm của $Y^l$ khác nhau. Số này có thể là 1 hoặc 2.
 
-Với hai kiểu còn lại, ta dùng rằng $|T|$ có hai ước nguyên tố khác nhau, vì một nhóm có cấp là lũy thừa của một số nguyên tố không thể vừa không abel vừa đơn. Vậy $T$ có các phần tử $t$ và $u$ có cấp là hai số nguyên tố khác nhau.
+Với hai kiểu còn lại, ta dùng việc $|T|$ có hai ước nguyên tố khác nhau, vì một nhóm có cấp là lũy thừa của một số nguyên tố không thể vừa không abel vừa đơn. Vậy $T$ có các phần tử $t$ và $u$ có cấp là hai số nguyên tố khác nhau.
 
 *Kiểu tích vòng hoa xoắn.* Đế $N$ chính quy, và ta đồng nhất $X$ với $N$ và $x$ với $1$. Khi đó $G_x$ tác động lên $N$ bằng các tự đẳng cấu, và chúng giữ nguyên cấp của các phần tử.
 
@@ -180,7 +180,7 @@ Nó không tối đại trong $S_8$, vì $A_8$ nằm ở giữa.
 :::
 
 ::: solution exr:onan-random-pairs
-Chương trình `Small` có các phần tử sinh của mọi nhóm nguyên thủy thuộc các bậc từ 5 đến 12. Các số 11, 9, 8 và 6 cho các bậc từ 9 đến 12 phù hợp với [@oeisa000019], và `Find` cho các kiểu. Nhiệm vụ còn lại là quyết định xem một liên hợp của một nhóm $P$ có chứa các hoán vị $a$ và $b$ không. Điều này có nghĩa là có $c, d \in P$ và $g \in S_n$ với $gag^{-1} = c$ và $gbg^{-1} = d$.
+Chương trình `Small` có các phần tử sinh của mọi nhóm nguyên thủy thuộc các bậc từ 5 đến 12. Các số 11, 9, 8 và 6 cho các bậc từ 9 đến 12 phù hợp với [@oeisa000019], và `Find` cho các kiểu. Nhiệm vụ còn lại là xác định xem một liên hợp của một nhóm $P$ có chứa các hoán vị $a$ và $b$ không. Điều này có nghĩa là có $c, d \in P$ và $g \in S_n$ với $gag^{-1} = c$ và $gbg^{-1} = d$.
 
 Thử mọi $g$ thì mất quá nhiều thời gian. Nhưng ta có thể đưa một cặp về một dạng chuẩn. Bắt đầu tại một điểm $x$ và đánh số các điểm theo thứ tự mà $a$ và $b$ đi tới chúng. Hai hoán vị, viết theo các số này, chỉ phụ thuộc vào cặp, sai khác phép liên hợp, và vào cách chọn $x$. Đoạn văn bản nhỏ nhất trên mọi $x$ trong một quỹ đạo mô tả quỹ đạo đó.
 

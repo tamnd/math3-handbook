@@ -13,7 +13,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:onan-two-minimal-sixty {level=1}
-Chứng minh rằng một nhóm nguyên thủy có hai nhóm con chuẩn tắc tối tiểu có ít nhất 60 điểm. Có bao nhiêu nhóm như thế với bậc 60, sai khác một đẳng cấu hoán vị?
+Chứng minh rằng nếu một nhóm nguyên thủy có hai nhóm con chuẩn tắc tối tiểu, thì nó tác động lên ít nhất 60 điểm. Có bao nhiêu nhóm như thế với bậc 60, sai khác một đẳng cấu hoán vị?
 :::
 
 ::: exercise exr:onan-cube-degree {level=1}
@@ -67,8 +67,8 @@ Tìm mọi nhóm nguyên thủy có đế $A_5 \times A_5$, sai khác một đ�
 ::: exercise exr:onan-cyclic-regular {level=3}
 
 1. Cho $|Y| = m \ge 3$ và $l \ge 2$. Chứng minh rằng không phần tử nào của $\operatorname{Sym}(Y) \wr S_l$ với tác động tích là một chu trình duy nhất có độ dài $m^l$.
-2. Chứng minh rằng một nhóm nguyên thủy có một nhóm con cyclic chính quy không thuộc kiểu tích và cũng không thuộc kiểu tích vòng hoa xoắn.
-3. Thừa nhận định lý của Burnside và Schur: một nhóm nguyên thủy có một nhóm con cyclic chính quy là 2-bắc cầu, hoặc bậc của nó là một số nguyên tố [@evdokimov2005]. Chứng minh rằng một nhóm nguyên thủy có một nhóm con cyclic chính quy thuộc kiểu afin hoặc kiểu hầu đơn.
+2. Chứng minh rằng nếu một nhóm nguyên thủy có một nhóm con cyclic chính quy, thì nhóm nguyên thủy đó không thuộc kiểu tích và cũng không thuộc kiểu tích vòng hoa xoắn.
+3. Thừa nhận định lý của Burnside và Schur: nếu một nhóm nguyên thủy có một nhóm con cyclic chính quy, thì nó là 2-bắc cầu, hoặc bậc của nó là một số nguyên tố [@evdokimov2005]. Chứng minh rằng nếu một nhóm nguyên thủy có một nhóm con cyclic chính quy, thì nó thuộc kiểu afin hoặc kiểu hầu đơn.
 :::
 
 ::: exercise exr:onan-trivial-twist {level=3}
@@ -83,7 +83,7 @@ Chứng minh rằng $\mathrm{AGL}_3(2)$, xem như một nhóm các hoán vị c�
 :::
 
 ::: exercise exr:onan-random-pairs {level=4 compute=true}
-Viết một chương trình cho nhiệm vụ sau. Đầu vào là một cặp hoán vị của $n$ điểm, $5 \le n \le 12$. Đầu ra là danh sách các nhóm nguyên thủy bậc $n$, sai khác phép liên hợp, có một liên hợp chứa cả hai hoán vị. Với mỗi nhóm, chương trình cho biết kiểu. Với các cặp ngẫu nhiên, mỗi nhóm nguyên thủy bậc 8 khác $A_8$ và $S_8$ xuất hiện thường xuyên đến đâu?
+Viết một chương trình cho nhiệm vụ sau. Đầu vào là một cặp hoán vị của $n$ điểm, $5 \le n \le 12$. Đầu ra là danh sách các nhóm nguyên thủy bậc $n$, sai khác phép liên hợp, có một liên hợp chứa cả hai hoán vị. Với mỗi nhóm, chương trình cho biết kiểu của nó. Với các cặp ngẫu nhiên, mỗi nhóm nguyên thủy bậc 8 khác $A_8$ và $S_8$ xuất hiện thường xuyên đến đâu?
 :::
 
 ::: exercise exr:onan-lean-goursat {level=2 lean=true}

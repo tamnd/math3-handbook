@@ -54,7 +54,7 @@ Nếu $G$ thuộc kiểu tích vòng hoa xoắn, thì $N = \operatorname{Soc}(G)
 
 Với $n = 5$, danh sách cho $S_5$ rất ngắn: $S_1 \times S_4$, $S_2 \times S_3$ và $\mathrm{AGL}_1(5)$, ngoài $A_5$. Với $n = 8$ và $A = A_8$, nhóm $A \cap (S_2 \wr S_4)$ của trường hợp (b) không tối đại. Nó nằm trong một nhóm $\mathrm{AGL}_3(2)$, và nhóm này nằm trong $A_8$ [@basile2001]. Bản thân nhóm $\mathrm{AGL}_3(2)$ tối đại trong $A_8$, xem @exr:onan-agl-maximal.
 
-Khi nào các nhóm trong danh sách là tối đại? Với (a) và (b), câu trả lời ngắn gọn [@basile2001]. Các nhóm $A \cap (S_a \times S_b)$ với $a \ne b$ tối đại trong $A$. Các nhóm $A \cap (S_a \wr S_b)$ tối đại, trừ trường hợp $A = A_8$ với $a = 2$ và $b = 4$. Với các nhóm nguyên thủy từ (c) đến (f), Liebeck, Praeger và Saxl đã quyết định những nhóm nào trong số đó là tối đại [@liebeck1987]. Kết quả ấy, *định lý của Liebeck, Praeger và Saxl*, liệt kê các ngoại lệ, và nó dùng sự phân loại các nhóm đơn hữu hạn. Ta không chứng minh nó ở đây.
+Khi nào các nhóm trong danh sách là tối đại? Với (a) và (b), câu trả lời ngắn gọn [@basile2001]. Các nhóm $A \cap (S_a \times S_b)$ với $a \ne b$ tối đại trong $A$. Các nhóm $A \cap (S_a \wr S_b)$ tối đại, trừ trường hợp $A = A_8$ với $a = 2$ và $b = 4$. Với các nhóm nguyên thủy từ (c) đến (f), Liebeck, Praeger và Saxl đã xác định những nhóm nào trong số đó là tối đại [@liebeck1987]. Kết quả ấy, *định lý của Liebeck, Praeger và Saxl*, liệt kê các ngoại lệ, và nó dùng sự phân loại các nhóm đơn hữu hạn. Ta không chứng minh nó ở đây.
 
 ## Năm kiểu hay tám kiểu
 

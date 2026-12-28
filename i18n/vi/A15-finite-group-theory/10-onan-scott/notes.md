@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/A15-finite-group-theory/10-onan-scott/notes.md
-source_hash: "850529d4"
+source_hash: "03b7fc74"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Bổ đề Goursat bắt nguồn từ một bài báo dài năm 1889 về các n
 
 ## Đi tiếp từ đây
 
-Chương 11 nói sự phân loại các nhóm đơn hữu hạn bổ sung điều gì cho trường hợp hầu đơn. Các kết quả về mọi nhóm nguyên thủy, chẳng hạn về cấp của chúng và về các tập nhỏ mà không phần tử nào ngoài $1$ giữ cố định, thường bắt đầu từ năm kiểu. Việc nghiên cứu các tích vòng hoa xoắn tiếp tục trong [@baddeley1993] và [@fawcett2021].
+Chương 11 nói sự phân loại các nhóm đơn hữu hạn bổ sung điều gì cho trường hợp hầu đơn. Các kết quả về mọi nhóm nguyên thủy, chẳng hạn về cấp của chúng và về các tập điểm nhỏ mà chỉ phần tử $1$ giữ cố định mọi điểm của tập, thường bắt đầu từ năm kiểu. Việc nghiên cứu các tích vòng hoa xoắn tiếp tục trong [@baddeley1993] và [@fawcett2021].
 
 ## Sách khác
 

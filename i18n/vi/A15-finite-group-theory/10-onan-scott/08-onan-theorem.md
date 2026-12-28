@@ -1,14 +1,14 @@
 ---
 title: "Định lý"
 source: content/A15-finite-group-theory/10-onan-scott/08-onan-theorem.md
-source_hash: "88be35cb"
+source_hash: "be0bf406"
 translator: agent
 reviewed_by: ""
 ---
 
 Bây giờ ta có năm kiểu: kiểu afin, kiểu hầu đơn, kiểu đường chéo, kiểu tích và kiểu tích vòng hoa xoắn. Mỗi kiểu được định nghĩa cho một nhóm nguyên thủy, qua đế và tác động của nó. Trong mục này, ta chứng minh rằng mỗi nhóm nguyên thủy hữu hạn thuộc đúng một trong các kiểu đó.
 
-## Các tọa độ từ một nhóm con ổn định là một tích
+## Tọa độ từ một nhóm con ổn định có dạng tích
 
 Vẫn còn thiếu một bước. Nếu $N_x$ là một tích của các nhóm con của các phần của $N$, ta muốn tìm các tọa độ trên $X$. Bàn cờ của Mục 10.1 cho thấy cách làm. Ở đó $N_x = A_4 \times A_4$, và tọa độ thứ nhất của một ô là một lớp kề của $A_4$ trong nhân tử thứ nhất $A_5$. Nhóm tác động lên tọa độ này lớn hơn $A_5$. Nó gồm mọi thứ mà $G$ làm với nhân tử thứ nhất.
 
@@ -76,7 +76,7 @@ Cho $X$ là một tập hữu hạn, $G \le \operatorname{Sym}(X)$ là một nh�
 Giả sử giả thuyết Schreier đúng. Khi đó ta còn có $T_x \ne 1$ trong kiểu 2, và $k \ge 6$ trong kiểu 5.
 :::
 
-Đây là **định lý O'Nan-Scott**. Chứng minh đi theo ba hình dạng của $N_x$ trong Mục 10.2. Nếu các phép chiếu của $N_x$ lên các nhân tử không phải là toàn ánh, thì $N_x$ là một tích, và ta dùng @lem:onan-coordinates. Nếu chúng là toàn ánh, bổ đề Scott cho các khối. Một khối dẫn tới kiểu đường chéo, và nhiều khối lại dẫn tới bổ đề kia. @fig:onan-types cho thấy thứ tự của các câu hỏi.
+Đây là **định lý O'Nan-Scott**. Chứng minh đi theo ba hình dạng của $N_x$ trong Mục 10.2. Nếu $N_x = 1$, ta có kiểu tích vòng hoa xoắn. Nếu $N_x \ne 1$ và các phép chiếu của $N_x$ lên các nhân tử không phải là toàn ánh, thì $N_x$ là một tích, và ta dùng @lem:onan-coordinates. Nếu chúng là toàn ánh, bổ đề Scott cho các khối. Một khối dẫn tới kiểu đường chéo, và nhiều khối lại dẫn tới bổ đề kia. @fig:onan-types cho thấy thứ tự của các câu hỏi.
 
 ::: proof
 Nếu $N$ abel, thì $G$ thuộc kiểu afin theo định nghĩa, và $N$ chính quy. Từ đây trở đi, cho $N = T_1 \times \dots \times T_k$ với $T_i \cong T$ là nhóm đơn không abel. Nếu $k = 1$, thì $G$ thuộc kiểu hầu đơn theo định nghĩa. Cho $k \ge 2$. Cho $R_i$ là ảnh của phép chiếu của $N_x$ lên $T_i$.

@@ -10,7 +10,7 @@ Còn một hình dạng của nhóm con ổn định: $N_x = 1$. Đế $T^k$ c�
 
 ## Phép dựng
 
-Trong tích vòng hoa thông thường, một nhóm $K$ chỉ hoán vị các nhân tử của $T^k$. Bây giờ một phần tử của $K$ biến một nhân tử thành chính nó còn có thể tác động lên nhân tử này bằng một tự đẳng cấu. Ta quy định các tự đẳng cấu này cho một nhân tử.
+Trong tích vòng hoa thông thường, một nhóm $K$ chỉ hoán vị các nhân tử của $T^k$. Bây giờ, khi một phần tử của $K$ biến một nhân tử thành chính nó, nó còn có thể tác động lên nhân tử này bằng một tự đẳng cấu. Ta quy định các tự đẳng cấu này cho một nhân tử.
 
 ::: definition def:onan-twisted (Tích vòng hoa xoắn) {lean="none: không có trong Mathlib"}
 Cho $T$ và $K$ là các nhóm, $L \le K$ và $\varphi \colon L \to \operatorname{Aut}(T)$ là một đồng cấu. Cho $N$ là tập mọi hàm $f \colon K \to T$ với

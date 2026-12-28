@@ -12,7 +12,7 @@ Các điểm của mục này là 25 ô $(i, j)$ của một bàn cờ vuông, v
 
 Một cặp $(a, b) \in S_5 \times S_5$ gửi ô $(i, j)$ tới $(a(i), b(j))$. Phép phản xạ $s$ gửi $(i, j)$ tới $(j, i)$. Các hoán vị này cùng nhau tạo thành một nhóm $G_1$. Đó là [[wreath-product|tích vòng hoa]] $S_5 \wr S_2$ của @def:sdp-wreath, và nó có $2 \cdot 120^2 = 28800$ phần tử.
 
-*$G_1$ là nguyên thủy.* Nó bắc cầu. Cho $B$ là một khối chứa $(0, 0)$ và một ô khác $(i, j)$. Phép phản xạ $s$ giữ cố định $(0, 0)$, nên $sB = B$, và ta có thể giả sử $i \ne 0$. Lấy $i' \notin \{0, i\}$ và cho $a$ là chuyển vị $(0\ i')$. Khi đó $(a, 1)$ giữ cố định $(i, j) \in B$, nên nó biến $B$ thành $B$, và $(i', 0) \in B$. Các phần tử của $S_5 \times 1$ giữ cố định $(0, 0)$ chuyển $(i', 0)$ tới mỗi ô $(r, 0)$ với $r \ne 0$. Vậy $B$ chứa các ô $(r, 0)$ với mọi $r$, và nhờ phép phản xạ nó cũng chứa mọi ô $(0, r)$. Bây giờ cho $a \in S_5$ tùy ý. Vì $(0, 0)$ và $(a(0), 0)$ nằm trong $B$, phần tử $(a, 1)$ biến $B$ thành $B$. Nó gửi $(0, r)$ tới $(a(0), r)$. Vậy $B$ là cả bàn cờ.
+*$G_1$ là nguyên thủy.* Nó bắc cầu. Cho $B$ là một khối chứa $(0, 0)$ và một ô khác $(i, j)$. Phép phản xạ $s$ giữ cố định $(0, 0)$, nên $sB = B$, và ta có thể giả sử $i \ne 0$. Lấy $i' \notin \{0, i\}$ và cho $a$ là chuyển vị $(0\ i')$. Khi đó $(a, 1)$ giữ cố định $(i, j) \in B$, nên nó biến $B$ thành $B$, và $(i', 0) \in B$. Các phần tử của $S_5 \times 1$ mà giữ cố định $(0, 0)$ thì chuyển được $(i', 0)$ tới mỗi ô $(r, 0)$ với $r \ne 0$. Vậy $B$ chứa các ô $(r, 0)$ với mọi $r$, và nhờ phép phản xạ nó cũng chứa mọi ô $(0, r)$. Bây giờ cho $a \in S_5$ tùy ý. Vì $(0, 0)$ và $(a(0), 0)$ nằm trong $B$, phần tử $(a, 1)$ biến $B$ thành $B$. Nó gửi $(0, r)$ tới $(a(0), r)$. Vậy $B$ là cả bàn cờ.
 
 ## Nhóm của các ánh xạ afin
 

@@ -1,7 +1,7 @@
 ---
 title: "Tích trực tiếp con"
 source: content/A15-finite-group-theory/10-onan-scott/03-onan-subdirect.md
-source_hash: "dd902f7e"
+source_hash: "49eaf02b"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Bây giờ cho trước $(t_1, \dots, t_r)$. Theo quy nạp, có $d \in D$ với
 
 Ta có thể nói điều này theo một cách nữa: nếu $D$ có $r$ khối, thì $|D| = |T|^r$ khi mọi $T_i$ đẳng cấu với $T$. Với $r = 1$, ta có một nhóm con chéo đầy đủ, và với $r = k$, ta có cả tích.
 
-::: lemma lem:onan-self-normalizing (Tích trực tiếp con chỉ chuẩn hóa chính nó) {lean="none: không có trong Mathlib"}
+::: lemma lem:onan-self-normalizing (Tích trực tiếp con là chuẩn hóa tử của chính nó) {lean="none: không có trong Mathlib"}
 Cho $D$ là một tích trực tiếp con của các nhóm đơn không abel $T_1, \dots, T_k$, và cho $N = T_1 \times \dots \times T_k$. Khi đó $N_N(D) = D$.
 :::
 

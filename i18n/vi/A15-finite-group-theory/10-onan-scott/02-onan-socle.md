@@ -29,7 +29,7 @@ Vì $N$ bắc cầu, $G = NG_x$ theo @lem:prim-transitive.
 1. Nếu $J$ là $G_x$-bất biến, thì $JG_x = G_xJ$ là một nhóm con, và nó chứa $G_x$. Một phần tử của $JG_x \cap N$ là một tích $jg$ với $j \in J$ và $g \in G_x$. Ở đây $g = j^{-1}(jg)$ nằm trong $N$, nên $g \in N_x \le J$. Do đó $JG_x \cap N = J$. Ngược lại, cho $G_x \le H \le G$ và $J = H \cap N$. Vì $N$ chuẩn tắc trong $G$ và $G_x \le H$, nhóm $J$ là $G_x$-bất biến, và nó chứa $N_x$. Một phần tử $h \in H$ là một tích $h = ng$ với $n \in N$ và $g \in G_x \le H$. Vậy $n = hg^{-1} \in H \cap N = J$, và $H = JG_x$.
 2. Theo @cor:prim-maximal, $G$ nguyên thủy khi và chỉ khi $G_x$ và $G$ là các nhóm con duy nhất chứa $G_x$, trong đó $G_x \ne G$ vì $|X| \ge 2$. Theo phần 1, điều này nói rằng $N_x$ và $N$ là các nhóm con $G_x$-bất biến duy nhất nằm giữa $N_x$ và $N$, và $N_x \ne N$.
 3. Đây là phần 2 với $N_x = 1$, vì mỗi nhóm con của $N$ chứa $1$.
-4. Theo phần 2 của @thm:prim-minimal-normal, các nhóm $T_i$ là các nhóm con chuẩn tắc tối tiểu duy nhất của $N$. (Chứng minh ở đó chỉ dùng rằng chúng là đơn và không abel, chứ không dùng rằng chúng đẳng cấu với nhau.) Vậy phép liên hợp bởi $g \in G$ hoán vị chúng. Một phần tử của $N$ biến mỗi $T_i$ thành chính nó. Vì $G = NG_x$, mỗi hoán vị của các nhân tử đến từ $G$ thì đã đến từ $G_x$.
+4. Theo phần 2 của @thm:prim-minimal-normal, các nhóm $T_i$ là các nhóm con chuẩn tắc tối tiểu duy nhất của $N$. (Chứng minh ở đó chỉ dùng việc chúng là đơn và không abel, chứ không dùng việc chúng đẳng cấu với nhau.) Vậy phép liên hợp bởi $g \in G$ hoán vị chúng. Một phần tử của $N$ biến mỗi $T_i$ thành chính nó. Vì $G = NG_x$, mỗi hoán vị của các nhân tử đến từ $G$ thì đã đến từ $G_x$.
 :::
 
 ::: figure fig:onan-socle {fig=a15-onan-socle width=0.85}

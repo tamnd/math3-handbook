@@ -6,10 +6,10 @@ translator: agent
 reviewed_by: ""
 ---
 
-Hãy lấy một bàn cờ vuông có 25 ô. Một nhóm hoán vị năm hàng, hoán vị năm cột, và có thể đổi chỗ các hàng với các cột. Nhóm thứ hai nhìn chính các ô ấy như mặt phẳng trên trường $\mathbb{F}_5$ và di chuyển chúng bằng các ánh xạ afin. @fig:onan-opening cho thấy một phần tử của mỗi nhóm. Cả hai nhóm đều nguyên thủy, nên không nhóm nào trong hai nhóm giữ nguyên một cách chia các ô thành những phần nhỏ hơn. Thế nhưng chúng có ít điểm chung. Có thêm loại nhóm nguyên thủy nào khác không, và có bao nhiêu loại?
+Hãy lấy một bàn cờ vuông có 25 ô. Nhóm thứ nhất hoán vị năm hàng, hoán vị năm cột, và có thể đổi chỗ các hàng với các cột. Nhóm thứ hai nhìn chính các ô ấy như mặt phẳng trên trường $\mathbb{F}_5$ và di chuyển chúng bằng các ánh xạ afin. @fig:onan-opening cho thấy một phần tử của mỗi nhóm. Cả hai nhóm đều nguyên thủy, nên không nhóm nào trong hai nhóm giữ nguyên một cách chia các ô thành những phần nhỏ hơn. Thế nhưng chúng có ít điểm chung. Có thêm loại nhóm nguyên thủy nào khác không, và có bao nhiêu loại?
 
 ::: figure fig:onan-opening {fig=a15-onan-opening width=0.95}
-Hai cách di chuyển 25 ô. Bên trái: một hoán vị của các hàng chuyển mỗi ô trong cột của nó. Ba mũi tên đậm cho thấy một chu trình của ba hàng ở cột thứ nhất, và mọi cột khác di chuyển theo cùng cách đó. Bên phải: ánh xạ afin $(x, y) \mapsto (x + y, y)$ của mặt phẳng trên $\mathbb{F}_5$. Nó giữ cố định hàng dưới cùng, và nó dịch hàng $y$ sang phải $y$ ô. Các mũi tên cho thấy điều này với cột ở giữa. Một mũi tên đi ra khỏi bàn cờ thì đi vào lại từ bên trái.
+Hai cách di chuyển 25 ô. Bên trái: một hoán vị của các hàng di chuyển mỗi ô trong phạm vi cột của nó. Ba mũi tên đậm cho thấy một chu trình của ba hàng ở cột thứ nhất, và mọi cột khác di chuyển theo cùng cách đó. Bên phải: ánh xạ afin $(x, y) \mapsto (x + y, y)$ của mặt phẳng trên $\mathbb{F}_5$. Nó giữ cố định hàng dưới cùng, và nó dịch hàng $y$ sang phải $y$ ô. Các mũi tên cho thấy điều này với cột ở giữa. Một mũi tên đi ra khỏi bàn cờ thì đi vào lại từ bên trái.
 :::
 
 Định lý O'Nan-Scott nói rằng có năm loại. Nó xét đế $N$ của nhóm. Theo Chương 1, đế là một tích $T_1 \times \dots \times T_k$ của các nhóm đơn đẳng cấu với nhau. Loại của nhóm phụ thuộc vào việc nhóm con ổn định của một điểm giao với tích này như thế nào. Định lý biến các câu hỏi về mọi nhóm nguyên thủy thành các câu hỏi về nhóm đơn và về nhóm tuyến tính.

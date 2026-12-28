@@ -1,12 +1,12 @@
 ---
 title: "Tác động tích"
 source: content/A15-finite-group-theory/10-onan-scott/06-onan-product.md
-source_hash: "69ee3205"
+source_hash: "e69323f3"
 translator: agent
 reviewed_by: ""
 ---
 
-Các ô của một bàn cờ vuông là các cặp điểm trên một đường thẳng. Cũng như vậy, các điểm của một hình lập phương gồm các ô là các bộ ba. Các nhóm tác động lên từng tọa độ và hoán vị các tọa độ cho thêm nhiều nhóm nguyên thủy.
+Các ô của một bàn cờ vuông là các cặp điểm trên một đường thẳng. Cũng như vậy, mỗi điểm của một hình lập phương gồm các ô là một bộ ba. Các nhóm tác động lên từng tọa độ và hoán vị các tọa độ cho thêm nhiều nhóm nguyên thủy.
 
 ## Tác động lên một hình lập phương
 
@@ -83,7 +83,7 @@ trong tác động tích lên $Y^l$, và $\operatorname{Soc}(G') = \operatorname
 Đế của một nhóm kiểu đường chéo không bao giờ chính quy, vì nhóm con ổn định của một điểm trong đế là $D \cong T$. Với $H$ hầu đơn, điều kiện này là một điểm còn để ngỏ ở đây, như ta đã nói sau @thm:onan-almost-simple. Theo @thm:onan-product, chính nhóm $H \wr K$ thuộc kiểu tích khi $K$ bắc cầu. Về đế, chú ý rằng $C_H(\operatorname{Soc}(H)) = 1$ theo @prop:onan-embedding, nên $\operatorname{Soc}(H)^l$ có tâm hóa tử tầm thường trong $H \wr K$. Một nhóm con chuẩn tắc tối tiểu không nằm trong $\operatorname{Soc}(H)^l$ sẽ giao hoán với mọi phần tử của nó. Vậy đế của $H \wr K$ là một tích của một số nhân tử đơn của $\operatorname{Soc}(H)^l$. Tích của các nhân tử còn lại cũng chuẩn tắc, nên không còn nhân tử nào.
 
 ::: example ex:onan-degree-3600 (Hai kiểu có cùng bậc)
-Ngoài $A_{3600}$ và $S_{3600}$, còn hai loại nhóm nguyên thủy khác có bậc $3600 = 60^2$.
+Ngoài $A_{3600}$ và $S_{3600}$, đây là hai loại nhóm nguyên thủy khác có bậc $3600 = 60^2$.
 
 - Nhóm $A_5^3 \rtimes \mathbb{Z}/3$ của @ex:onan-cube thuộc kiểu đường chéo. Các điểm của nó là các cặp $(x, y)$ gồm hai phần tử của $A_5$. Đế là $A_5^3$, và nhóm con ổn định của một điểm trong đế đẳng cấu với $A_5$.
 - Cho $H = A_5 \times A_5$ trên 60 phần tử của $A_5$. Nó nguyên thủy và không chính quy, nên $H \wr S_2$ nguyên thủy trên 3600 điểm. Nhóm này thuộc kiểu tích. Đế là $A_5^4$, và nhóm con ổn định của một điểm trong đế đẳng cấu với $A_5 \times A_5$.
