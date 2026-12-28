@@ -7254,6 +7254,11 @@ Words that need a choice:
 | decomposable space; normal integrand (Chapter 2) | không gian phân tích được; hàm dưới dấu tích phân chuẩn tắc |
 | strict epigraph; Lipschitz envelope; affine minorant | trên đồ thị ngặt; bao Lipschitz; cận dưới afin, as in C4 |
 | well; bridge (the common tangent segment of a figure) | giếng; đoạn nối |
+| active piece, active function of a maximum | mảnh tích cực, hàm tích cực, as in C4 |
+| chain of pairs; truncated point | dãy cặp; điểm cắt cụt |
+| one-sided directional derivative; Fenchel-Young gap | đạo hàm một phía theo hướng; khe Fenchel-Young |
+| Šmulian's test; strong or weak differentiability space (Asplund's words) | tiêu chuẩn Šmulian; không gian khả vi mạnh hoặc yếu |
+| oriented area | diện tích có hướng |
 | variational analysis; integrand; filtering | giải tích biến phân; hàm dưới dấu tích phân; phép lọc |
 | short step; long step; predictor; corrector | bước ngắn; bước dài; bước dự báo; bước hiệu chỉnh |
 | scaling point | điểm co giãn |
@@ -7269,7 +7274,7 @@ Terms that the plan homes, by chapter.
 | 2 | proper convex function; lower semicontinuous function; Fenchel-Moreau theorem | hàm lồi chính thường; hàm nửa liên tục dưới; định lý Fenchel-Moreau |
 | 2 | infimal convolution; recession function; convex integral functional | tích chập infimum; hàm lùi xa; phiếm hàm tích phân lồi |
 | 3 | ε-subdifferential; Ekeland's variational principle; cyclically monotone set | ε-dưới vi phân; nguyên lý biến phân Ekeland; tập đơn điệu tuần hoàn |
-| 3 | Asplund space; duality mapping | không gian Asplund; ánh xạ đối ngẫu |
+| 3 | Asplund space; duality mapping | không gian Asplund; ánh xạ đối ngẫu chuẩn tắc, since ánh xạ đối ngẫu is the dual map of A2 |
 | 4 | perturbation function; Fenchel-Rockafellar duality; Robinson-Ursescu theorem | hàm nhiễu; đối ngẫu Fenchel-Rockafellar; định lý Robinson-Ursescu |
 | 4 | Attouch-Brezis condition; Sion's minimax theorem; Toland duality | điều kiện Attouch-Brezis; định lý minimax Sion; đối ngẫu Toland |
 | 5 | monotone operator; maximally monotone operator; Fitzpatrick function | toán tử đơn điệu; toán tử đơn điệu cực đại; hàm Fitzpatrick |
