@@ -6,14 +6,12 @@ The support function of a body is a convex function on $\mathbb{R}^n$. Before we
 
 ## Lipschitz on compact sets
 
-Take $U = (-1, 1)$ and $f(x) = -\sqrt{1 - x^2}$, the lower half of the unit circle. Its derivative $x / \sqrt{1 - x^2}$ is bounded on $[-0.6, 0.6]$ by $0.6/0.8 = 0.75$. So $f$ is Lipschitz there with the constant $0.75$. Near $\pm 1$ the slope has no bound, and $f$ is Lipschitz on no interval $[-a, a]$ with a constant that does not depend on $a < 1$. The theorem says that the first half of this example is typical.
-
 ::: theorem thm:cbod-lipschitz (Convex functions are locally Lipschitz) {lean="none: Mathlib has it as ConvexOn.locallyLipschitzOn"}
 Let $f$ be a convex function on an open convex set $U \subseteq \mathbb{R}^n$, and let $C \subseteq U$ be compact. Then there is a number $L$ with $|f(y) - f(z)| \le L |y - z|$ for all $y, z \in C$. In particular $f$ is continuous on $U$.
 :::
 
 ::: proof
-*Step 1: $f$ is bounded above near each point.* Let $x \in U$, and choose $\delta > 0$ with $Q = x + [-\delta, \delta]^n \subseteq U$. Each point $y$ of the cube $Q$ is a convex combination of its $2^n$ corners. Indeed, write $y_i = x_i + \delta(2\lambda_i - 1)$ with $\lambda_i \in [0, 1]$. Give the corner $x + \delta(2\epsilon - 1)$, with $\epsilon \in \{0, 1\}^n$ and $1 = (1, \dots, 1)$, the weight $\prod_i \lambda_i^{\epsilon_i} (1 - \lambda_i)^{1 - \epsilon_i}$. The weights are nonnegative, their sum is $\prod_i (\lambda_i + 1 - \lambda_i) = 1$, and the combination has the coordinates $y_i$. The inequality of Jensen for finite sums holds for convex functions on $U$ with the proof of @prop:jensen-finite. So $f(y) \le M$ on $Q$, where $M$ is the largest value of $f$ at the corners.
+*Step 1: $f$ is bounded above near each point.* Let $x \in U$, and choose $\delta > 0$ with $Q = x + [-\delta, \delta]^n \subseteq U$. On a segment, $f$ is at most the larger of its values at the two ends. Let $y \in Q$. We move the coordinates of $y$ one at a time to $x_i - \delta$ or to $x_i + \delta$, whichever end gives the larger value of $f$. No move decreases $f$, and after $n$ moves we reach a corner. So $f(y) \le M$ on $Q$, where $M$ is the largest value of $f$ at the $2^n$ corners.
 
 *Step 2: $f$ is bounded below near $x$.* If $y \in Q$, then $2x - y \in Q$, and $x$ is the midpoint of the two points. So $f(x) \le \frac12 f(y) + \frac12 f(2x - y) \le \frac12 f(y) + \frac12 M$, that is $f(y) \ge 2 f(x) - M$. Hence $|f| \le M_x$ on $Q$ for some number $M_x$.
 
@@ -24,11 +22,11 @@ Convexity gives $f(z) - f(y) \le \lambda (f(z') - f(y)) \le \lambda \cdot 2 M_x 
 *Step 4: the compact set.* Write $\rho_x$ for the radius of Step 3. The open balls of radius $\rho_x / 2$ about the points $x \in C$ cover $C$, so finitely many of them cover $C$, say about $x_1, \dots, x_m$. Let $\eta$ be the least of the radii $\rho_{x_j}/2$, let $L'$ be the largest of the $L_{x_j}$, and let $M'$ be the largest of the $M_{x_j}$. Take $y, z \in C$. If $|y - z| < \eta$, then $y$ lies within $\rho_{x_j}/2$ of some $x_j$, so $y$ and $z$ lie in $B(x_j, \rho_{x_j})$, and $|f(y) - f(z)| \le L' |y - z|$. If $|y - z| \ge \eta$, then $|f(y) - f(z)| \le 2M' \le (2M'/\eta) |y - z|$. So $L = \max(L', 2M'/\eta)$ works.
 :::
 
-The theorem needs an open set. On the closed interval $[0, 1]$ the function with $f(0) = 1$ and $f(x) = 0$ for $x > 0$ is convex, but it is not continuous at $0$. The function $-\sqrt{x}$ on $[0, 1]$ is convex and continuous, but it is not Lipschitz near $0$. A convex function can misbehave only at the boundary of its domain.
+The set $U$ must be open. On $[0, 1]$ the function $-\sqrt{x}$ is convex and continuous, but it is not Lipschitz near $0$.
 
 ## Directional derivatives
 
-The function $f(x) = |x|$ on $\mathbb{R}^n$ has no derivative at $0$. But $(f(tv) - f(0))/t = |v|$ for $t > 0$, so it has a one-sided derivative $|v|$ in each direction $v$. This one-sided derivative is not linear in $v$, but it is subadditive and positively homogeneous. Such functions are the main objects of this chapter.
+The function $f(x) = |x|$ has no derivative at $0$, but $(f(tv) - f(0))/t = |v|$ for $t > 0$. This one-sided derivative is not linear in $v$, but it is subadditive and positively homogeneous.
 
 ::: definition def:cbod-sublinear (Sublinear function) {lean="none: Mathlib has no single name for this pair of conditions on a real function"}
 A function $p : \mathbb{R}^n \to \mathbb{R}$ is a **sublinear function on $\mathbb{R}^n$** if $p(\lambda v) = \lambda p(v)$ for all $\lambda \ge 0$ and $p(v + w) \le p(v) + p(w)$ for all $v, w$.
@@ -54,8 +52,6 @@ As $t \downarrow 0$ this gives $f'(x; v + w) \le f'(x; v) + f'(x; w)$.
 3. The quotients have the absolute value at most $L|v|$ for small $t$.
 :::
 
-The two numbers $f'(x; e_i)$ and $-f'(x; -e_i)$ are the right and the left partial derivative of $f$ in the direction $e_i$. The partial derivative $\partial_i f(x)$ exists exactly when they are equal.
-
 ## Subgradients
 
 ::: theorem thm:cbod-subgradient (Subgradients exist) {lean="none: Mathlib has the subgradient of a convex function in no form that this chapter uses"}
@@ -74,7 +70,7 @@ Large $s$ are allowed, so $\beta \le 0$. If $\beta = 0$, then $\langle b, y - x 
 
 ## A derivative almost everywhere
 
-The function $f(x) = \max(|x_1|, |x_2|)$ on $\mathbb{R}^2$ has a derivative off the two diagonals $|x_1| = |x_2|$. At $x = (1, 1)$ we get $f'(x; v) = \max(v_1, v_2)$. This is sublinear and not linear, and $f$ has no partial derivatives at $x$. The diagonals form a null set. The next theorem says that this is the general picture.
+The function $\max(|x_1|, |x_2|)$ on $\mathbb{R}^2$ has a derivative off the two diagonals, which form a null set. This is the general picture.
 
 ::: theorem thm:cbod-differentiable-ae (A derivative almost everywhere) {lean="none: Mathlib does not have this theorem for convex functions"}
 Let $f$ be convex on the open convex set $U \subseteq \mathbb{R}^n$.
@@ -110,7 +106,7 @@ With $v = tw$ this says $|f(x + v) - f(x) - \langle g, v \rangle| < 3\epsilon |v
 For part 2, a function with a derivative at $x$ has all partial derivatives there. With part 1 the set of points without a derivative is $N_1 \cup \dots \cup N_n$. It is a Borel null set by Steps 1 and 2.
 :::
 
-For $n = 1$ the theorem says that a convex function on an open interval has a derivative outside a countable set, and Step 2 proves this. In @exr:cbod-c1 you show that on an open set where a convex function has a derivative everywhere, the derivative is continuous.
+For $n = 1$, Step 2 shows that a convex function on an open interval has a derivative outside a countable set. By @exr:cbod-c1 the derivative is continuous on each open set where it exists.
 
 ::: check chk:cbod-functions
 1. Find a Lipschitz constant for $f(x) = x^4$ on $[-2, 2]$, and show that $f$ is not Lipschitz on $\mathbb{R}$.

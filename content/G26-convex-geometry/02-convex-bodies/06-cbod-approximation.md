@@ -4,7 +4,7 @@ title: Approximation
 
 ## Polytopes
 
-A polytope is the convex hull of finitely many points. Many proofs in later chapters work first for polytopes, or first for bodies with smooth support functions, and then pass to all bodies by a limit. This section supplies both kinds of approximation.
+A polytope is the convex hull of finitely many points. Later proofs often work first for polytopes or for smooth bodies, and then pass to all bodies by a limit.
 
 ::: theorem thm:cbod-polytopes (Approximation by polytopes) {lean="none: Mathlib does not have this statement"}
 Let $K$ be a convex body and $\varepsilon > 0$.
@@ -20,7 +20,7 @@ $$ h_K(u) \le h_P(u) + \delta \le h_P(u) + \frac{\delta}{\rho} h_K(u) . $$
 Since $1 - \delta/\rho = 1/(1 + \varepsilon)$, this says $h_K(u) \le (1 + \varepsilon) h_P(u)$. By homogeneity and @prop:cbod-support-rules, $K \subseteq (1 + \varepsilon)P$.
 :::
 
-If $K$ has no interior points, part 2 still holds inside the affine hull of $K$ about a point of the relative interior. @fig:cbod-polygons shows both inclusions of part 2 for a plane body.
+@fig:cbod-polygons shows both inclusions of part 2 for a plane body.
 
 ::: figure fig:cbod-polygons {fig=g26-cbod-polygons width=0.75}
 An oval body $K$, a heptagon $P$ with its corners on the boundary of $K$, and the dilate $\lambda P$ with $\lambda \approx 1.14$, the least factor with $K \subseteq \lambda P$. The dot is the origin.
@@ -29,7 +29,7 @@ An oval body $K$, a heptagon $P$ with its corners on the boundary of $K$, and th
 ::: example ex:cbod-regular-polygons (Polygons in a disc)
 Let $P_m$ be the regular $m$-gon with its corners on the unit circle. Its support function is largest, with value $1$, in the directions of the corners. It is least in the directions of the outer normals of the edges, where it is the distance $\cos(\pi/m)$ of an edge from the centre. So by @eq:cbod-metric
 $$ d_H(P_m, B) = 1 - \cos\frac{\pi}{m} \approx \frac{\pi^2}{2m^2} , \qquad P_m \subseteq B \subseteq \frac{1}{\cos(\pi/m)} P_m . $$ {#eq:cbod-regular-polygons}
-For $m = 3, 4, 6, 8, 12$ the distance is $0.5$, $0.2929$, $0.1340$, $0.0761$ and $0.0341$, and the factor $1/\cos(\pi/m)$ is $2$, $1.4142$, $1.1547$, $1.0824$ and $1.0353$. The tests of our Go package compute these distances from the support functions and find the same values.
+For $m = 3, 4, 6, 8, 12$ the distance is $0.5$, $0.2929$, $0.1340$, $0.0761$ and $0.0341$, and the factor $1/\cos(\pi/m)$ is $2$, $1.4142$, $1.1547$, $1.0824$ and $1.0353$.
 :::
 
 ## Smooth support functions
@@ -71,7 +71,7 @@ Curvature. Let $H = Th + \delta |x|$, the support function of $L = K' + \delta B
 
 ## Differences of support functions
 
-A smooth function on the sphere is a difference of two support functions, one of them a multiple of $h_B = |x|$. So a statement that is linear in the support function extends to all $C^2$ functions on the sphere.
+So a statement that is linear in the support function extends to all $C^2$ functions on the sphere.
 
 ::: proposition prop:cbod-differences (Differences of support functions) {lean="none: Mathlib does not have the support function of a convex body"}
 Let $f$ be a function of class $C^2$ on $S^{n-1}$. Then there are a convex body $K$ and a number $r \ge 0$ with $f = h_K - r h_B$ on $S^{n-1}$.

@@ -4,6 +4,7 @@ Written by `mhb figs --index --volume G26`; do not edit. Each picture is drawn f
 
 | Figure | Program | Label | Used at |
 | --- | --- | --- | --- |
+| <img src="g26-cbod-arc.svg" width="220" alt="g26-cbod-arc"><br>g26-cbod-arc | [g26-cbod-arc.py `arc`](g26-cbod-arc.py#L44) |  |  |
 | <img src="g26-cbod-exposed.svg" width="220" alt="g26-cbod-exposed"><br>g26-cbod-exposed | [g26-cbod-exposed.py `exposed`](g26-cbod-exposed.py#L39) | fig:cbod-exposed | [G26-convex-geometry/02-convex-bodies/07-cbod-faces.md:66](../../content/G26-convex-geometry/02-convex-bodies/07-cbod-faces.md#L66) |
 | <img src="g26-cbod-hausdorff.svg" width="220" alt="g26-cbod-hausdorff"><br>g26-cbod-hausdorff | [g26-cbod-hausdorff.py `hausdorff`](g26-cbod-hausdorff.py#L66) | fig:cbod-hausdorff | [G26-convex-geometry/02-convex-bodies/04-cbod-metric.md:9](../../content/G26-convex-geometry/02-convex-bodies/04-cbod-metric.md#L9) |
 | <img src="g26-cbod-polygons.svg" width="220" alt="g26-cbod-polygons"><br>g26-cbod-polygons | [g26-cbod-polygons.py `polygons`](g26-cbod-polygons.py#L45) | fig:cbod-polygons | [G26-convex-geometry/02-convex-bodies/06-cbod-approximation.md:25](../../content/G26-convex-geometry/02-convex-bodies/06-cbod-approximation.md#L25) |
@@ -13,4 +14,4 @@ Written by `mhb figs --index --volume G26`; do not edit. Each picture is drawn f
 
 ## Figures no text uses
 
-None.
+- g26-cbod-arc

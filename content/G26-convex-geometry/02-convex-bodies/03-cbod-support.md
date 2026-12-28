@@ -21,7 +21,7 @@ A plane body $K$, a unit vector $u$ and the two supporting lines orthogonal to $
 Each function $y \mapsto \langle y, x \rangle$ is linear in $x$. A maximum of such functions has two properties. For $\lambda \ge 0$ we have $h_K(\lambda x) = \lambda h_K(x)$. For all $x$ and $z$ we have $\langle y, x + z \rangle \le h_K(x) + h_K(z)$ for each $y \in K$, so $h_K(x + z) \le h_K(x) + h_K(z)$. Thus $h_K$ is sublinear (@def:cbod-sublinear). If $K \subseteq RB$, then $\langle y, x \rangle \le \langle y, z \rangle + R|x - z|$ for $y \in K$, so
 $$ |h_K(x) - h_K(z)| \le R \, |x - z| \qquad \text{for all } x, z \in \mathbb{R}^n . $$ {#eq:cbod-support-lipschitz}
 
-::: definition def:cbod-minkowski-sum (Minkowski sum) {lean="none: Mathlib has it as the pointwise sum of sets, Set.add"}
+::: definition def:cbod-minkowski-sum (Minkowski sum) {lean="none: Mathlib writes it as A + B with the pointwise addition of sets"}
 The **Minkowski sum** of two sets $A, C \subseteq \mathbb{R}^n$ is $A + C = \{ a + c : a \in A, \ c \in C \}$. For $\lambda \in \mathbb{R}$ we put $\lambda A = \{ \lambda a : a \in A \}$ and $-A = (-1)A$.
 :::
 
@@ -46,7 +46,7 @@ The second form in @eq:cbod-mean-width holds since $u \mapsto -u$ keeps $\sigma$
 6. The half-disc $D^+ = \{ y \in \mathbb{R}^2 : |y| \le 1, \ y_2 \ge 0 \}$: if $u_2 \ge 0$ and $u \ne 0$, then $u / |u| \in D^+$ gives the maximum $|u|$ of $\langle y, u \rangle$ over the disc. If $u_2 < 0$, then $\langle y, u \rangle \le y_1 u_1 \le |u_1|$ on $D^+$, with equality at $y = (\pm 1, 0)$. So $h_{D^+}(u) = |u|$ for $u_2 \ge 0$ and $h_{D^+}(u) = |u_1|$ for $u_2 < 0$.
 :::
 
-The two formulas for the half-disc agree on the line $u_2 = 0$, as they must, since $h_{D^+}$ is continuous. The cube has the width $w_C(u) = 2 \sum_i |u_i|$, which is $2$ in the directions of the axes and $2\sqrt{n}$ in the directions of the diagonals.
+The cube has the width $w_C(u) = 2 \sum_i |u_i|$, which is $2$ in the directions of the axes and $2\sqrt{n}$ in the directions of the diagonals.
 
 ## Sublinear functions are support functions
 
@@ -56,9 +56,7 @@ $$ K = \{ x \in \mathbb{R}^n : \langle x, v \rangle \le h(v) \text{ for all } v 
 :::
 
 ::: proof
-We saw above that a support function is sublinear. Let $h$ be sublinear, and define $K$ by @eq:cbod-body-of-h. The rule $h(\lambda v) = \lambda h(v)$ with $\lambda = 0$ gives $h(0) = 0$. For $0 \le t \le 1$,
-$$ h((1 - t)x + ty) \le h((1 - t)x) + h(ty) = (1 - t)h(x) + t h(y) , $$
-so $h$ is convex. By @thm:cbod-lipschitz it is continuous, and it has a maximum $M$ on the compact sphere.
+We saw above that a support function is sublinear. Let $h$ be sublinear, and define $K$ by @eq:cbod-body-of-h. A sublinear function is convex (@sec:cbod-functions). By @thm:cbod-lipschitz it is continuous, and it has a maximum $M$ on the compact sphere.
 
 The set $K$ is an intersection of closed half-spaces, so it is closed and convex. For $x \in K$ with $x \ne 0$ we have $|x| = \langle x, x/|x| \rangle \le h(x/|x|) \le M$. So $K \subseteq MB$, and $K$ is bounded.
 
@@ -67,7 +65,7 @@ Fix $u \in \mathbb{R}^n$. By @thm:cbod-subgradient there is a vector $a$ with $h
 For the uniqueness let $L$ be a convex body with $h_L = h$. Each point $x \in L$ satisfies $\langle x, v \rangle \le h_L(v)$ for all $v$, so $L \subseteq K$. If $x \notin L$, then by @thm:cvxh-separation a hyperplane separates $x$ strictly from $L$. So there is a vector $v$ with $\langle x, v \rangle > h_L(v)$, and $x \notin K$. Thus $L = K$.
 :::
 
-The last paragraph says that a convex body is the intersection of its supporting half-spaces, as in @cor:cvxh-halfspaces. The theorem turns each statement about bodies into a statement about sublinear functions. The next proposition is a list of such translations.
+So a convex body is the intersection of its supporting half-spaces, as in @cor:cvxh-halfspaces. The next proposition translates operations on bodies into operations on functions.
 
 ::: proposition prop:cbod-support-rules (Rules for support functions) {lean="none: Mathlib does not have the support function of a convex body"}
 Let $K$ and $L$ be convex bodies in $\mathbb{R}^n$, let $\lambda \ge 0$, let $t \in \mathbb{R}^n$, and let $A$ be a real $m \times n$ matrix. Then for all $x \in \mathbb{R}^n$ and $z \in \mathbb{R}^m$:
@@ -106,7 +104,7 @@ Sums of plane bodies are easy to draw with @prop:cbod-support-rules, since suppo
 ::: example ex:cbod-square-disc (A square plus a disc)
 Let $Q = [0, 1]^2$ and $r > 0$. The sum $Q + rB$ is the set of points at distance at most $r$ from $Q$. It is the union of $Q$, four rectangles of size $1 \times r$ on the sides, and four quarter discs of radius $r$ at the corners. These pieces meet only on their boundaries, so
 $$ \operatorname{vol}(Q + rB) = 1 + 4r + \pi r^2 . $$ {#eq:cbod-square-disc}
-Its support function is $h_Q(u) + r|u|$, with $h_Q(u) = \max(u_1, 0) + \max(u_2, 0)$. The coefficient $4$ of $r$ is the perimeter of $Q$, and @sec:cbod-width explains this.
+Its support function is $h_Q(u) + r|u|$, with $h_Q(u) = \max(u_1, 0) + \max(u_2, 0)$. The coefficient $4$ of $r$ is the perimeter of $Q$.
 :::
 
 ::: example ex:cbod-triangle-hexagon (A triangle plus its reflection)
@@ -117,36 +115,7 @@ Let $T = \operatorname{conv}\{0, e_1, e_2\}$ in $\mathbb{R}^2$. Each point of $T
 Left: the unit square $Q$, the disc $rB$ with $r = 0.3$, and the sum $Q + rB$, a square with round corners of area $1 + 4r + \pi r^2$. Right: the triangle $T$, its reflection $-T$ and the hexagon $T - T$. Each edge of the hexagon is parallel to an edge of $T$ or of $-T$ and has the same length.
 :::
 
-For two convex polygons the edges of the sum come from the edges of the summands in this way. @cor:cbod-face-sum gives the reason: the face of $K + L$ in a direction is the sum of the faces of $K$ and $L$. The program below adds two polygons by this rule. Its tests check the area $3$ of the hexagon and the area @eq:cbod-square-disc, with polygons of many sides in place of the disc.
-
-```go file=examples/G26/support/support.go region=sum
-// Sum returns the Minkowski sum of the convex polygons P and Q. From the
-// lowest corner of each, the edges of P and Q are taken in the order of
-// their directions; an edge of the sum is an edge of P, an edge of Q, or
-// the sum of two parallel edges.
-func Sum(P, Q []Point) []Point {
-    i, j := lowest(P), lowest(Q)
-    n, m := len(P), len(Q)
-    edge := func(R []Point, k int) Point {
-        return R[(k+1)%len(R)].Sub(R[k%len(R)])
-    }
-    out := []Point{P[i].Add(Q[j])}
-    for a, b := 0, 0; a < n || b < m; {
-        var e Point
-        switch c := edge(P, i+a).Cross(edge(Q, j+b)); {
-        case b == m || (a < n && c > 0):
-            e, a = edge(P, i+a), a+1
-        case a == n || c < 0:
-            e, b = edge(Q, j+b), b+1
-        default: // parallel edges
-            e = edge(P, i+a).Add(edge(Q, j+b))
-            a, b = a+1, b+1
-        }
-        out = append(out, out[len(out)-1].Add(e))
-    }
-    return out[:len(out)-1]
-}
-```
+For two convex polygons the edges of the sum come from the edges of the summands in this way. @cor:cbod-face-sum gives the reason: the face of $K + L$ in a direction is the sum of the faces of $K$ and $L$. The function `Sum` in `examples/G26/support/support.go` adds two polygons by this rule. Its tests check the area $3$ of the hexagon and the area @eq:cbod-square-disc, with polygons of many sides in place of the disc.
 
 ::: check chk:cbod-support
 1. Find $h_C(u)$ for the square $C = [-1, 1]^2$ and $u = (3/5, 4/5)$.
