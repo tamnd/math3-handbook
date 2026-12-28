@@ -6785,6 +6785,13 @@ Words that need a choice:
 | polynomial hierarchy; the hierarchy collapses; oracle | hệ phân cấp đa thức; hệ phân cấp sụp đổ; lời sấm |
 | extended resolution; extended Frege system | phép hợp giải mở rộng; hệ Frege mở rộng |
 | integer square root; carry | căn bậc hai nguyên; số nhớ |
+| rising sequence (never falls); bounded rising sequence | dãy không giảm; dãy không giảm bị chặn trên |
+| true numbers; strange numbers (of a model) | số chuẩn; số không chuẩn |
+| tree of zeros and ones; dead end; just outside the tree | cây 0-1; ngõ cụt; ngay bên ngoài cây |
+| gap (between two thirds of an interval) | khe hở |
+| equivalent over RCA₀ | tương đương trên RCA₀ |
+| arithmetical transfinite recursion | đệ quy siêu hạn số học |
+| divisible part of a group | phần chia được của một nhóm |
 
 Terms that the plan homes, by chapter:
 
@@ -7039,7 +7046,12 @@ Words that need a choice:
 | push-forward; pull-back (of cycles) | đẩy tới; kéo lùi |
 | normal cone; normal sheaf; normal bundle | nón pháp tuyến; bó pháp; phân thớ pháp |
 | excess intersection; proper intersection | giao dư; giao đúng số chiều |
-| milestone; stated without proof | định lý đích; chỉ phát biểu |
+| milestone; stated without proof | cột mốc; chỉ phát biểu |
+| Godement resolution; flasque resolution | giải thức Godement; giải thức nhão |
+| lift of a section; torsor of lifts | lát cắt nâng; torsor các lát cắt nâng |
+| thickening (closed subscheme with a nilpotent ideal) | phép làm dày |
+| layer of a filtration of a sheaf | tầng |
+| nine lemma (three by three diagram) | bổ đề chín |
 
 Terms that the plan homes, by chapter. The short words đường cong siêu eliptic, đường cong chính tắc and số tự giao are forms of concepts of G6 and G7, so three terms below are longer. The text may write the short word after the first use.
 

@@ -9,10 +9,12 @@ SETS = {"even": [n for n in range(7) if any(n == m + m for m in range(n + 1))],
 assert SETS == {"even": [0, 2, 4, 6], "square": [0, 1, 4, 9]}
 
 HI = 2.5
-ALT = ("Two boxes side by side. The left box has the title numbers, with small letters n and m for the variables, and shows the row 0, 1, 2, 3, 4, 5 and dots. "
-       "The right box has the title sets, with capital letters X and Y for the variables, and shows the even numbers, the square numbers and dots. "
-       "A dark arrow above goes from the left box to the right one, with the words comprehension, a formula gives a set. "
-       "An arrow below goes back from right to left, with the words induction, a set that has 0 and is closed under the successor has all numbers.")
+ALT = ("Two boxes side by side. The left box has the title numbers, with small letters n and m for the "
+       "variables, and shows the row 0, 1, 2, 3, 4, 5 and dots. The right box has the title sets, with capital "
+       "letters X and Y for the variables, and shows the even numbers, the square numbers and dots. A coloured "
+       "arrow above goes from the left box to the right one, with the words comprehension, a formula gives a "
+       "set. An arrow below goes back from right to left, with the words induction, a set that has 0 and is "
+       "closed under the successor has all numbers.")
 
 
 @figure("f13-soar-sorts", size=(FULL, HI), alt=ALT)

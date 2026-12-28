@@ -27,10 +27,12 @@ assert all(q in IDEAL for p in IDEAL for q in [(a, b) for a in range(p[0] + 1) f
 assert all(join(p, q) in IDEAL for p in IDEAL for q in IDEAL) and OUT not in IDEAL                          # closed under join
 
 HI = 3.1
-ALT = ("A large region that opens upward has the name all sets of numbers. Inside it a smaller shaded region has the name ideal. Both start at the bottom in a small dark box "
-       "with the words computable sets. In the shaded region X and Y stand at the same height. Lines go from X and from Y up to their join. "
-       "A line goes from X down to Z, which is computable from X. Above the join more points follow, with dots, up to the upper border of the shaded region, which is dashed. "
-       "One more point lies outside the shaded region, to the right.")
+ALT = ("A large region that opens upward has the name all sets of numbers. Inside it a smaller shaded region has "
+       "the name ideal. Both start at the bottom in a small dark box with the words computable sets. In the "
+       "shaded region X and Y stand at the same height. Lines go from X and from Y up to their join. A line goes "
+       "from X down to Z, which is computable from X. Above the join more points follow, with dots, up to the "
+       "upper border of the shaded region, which is dashed. One more point lies outside the shaded region, to "
+       "the right.")
 
 
 @figure("f13-soar-ideals", size=(FULL, HI), alt=ALT)
@@ -42,7 +44,7 @@ def ideals(c):
     def at(p):
         return ox + ux * (p[0] - p[1]), oy + uy * (p[0] + p[1])
 
-    big, end = 5.4, 4.6
+    big, end = 5.25, 4.6
     c.polygon([at((-0.35, -0.35)), at((big, -0.35)), (at((big, 0))[0], H - 0.1), (at((0, big))[0], H - 0.1), at((-0.35, big))], color="muted",
               width=0.6, fill="white", layer=0)
     c.path([at(p) for p in ((-0.2, -0.2), (end, -0.2), (end, end), (-0.2, end))], color=tint("accent", 0.85), width=0.1, closed=True,

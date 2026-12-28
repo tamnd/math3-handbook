@@ -1407,7 +1407,7 @@ volumes:
     budget: 510
     prerequisites: [G13, A10]
     msc: ["14F", "14C"]
-    status: planned
+    status: writing
   - code: G15
     title: Complex Geometry
     slug: complex-geometry

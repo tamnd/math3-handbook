@@ -1,0 +1,9 @@
+code: G14
+title: Cohomology of Schemes
+slug: cohomology-of-schemes
+level: graduate
+budget: 510
+prerequisites: [G13, A10]
+lean_lib: G14
+chapters:
+  - 01-sheaf-cohomology
