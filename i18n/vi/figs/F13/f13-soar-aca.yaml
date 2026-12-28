@@ -1,0 +1,11 @@
+# The labels of figs/F13/f13-soar-aca.py in Vietnamese.
+'arithmetical': 'tiên đề nội hàm'
+'comprehension': 'số học'
+'ranges of one-to-': 'tập giá trị'
+'one functions': 'của các đơn ánh'
+'limits of bounded': 'giới hạn của dãy'
+'rising sequences': 'không giảm bị chặn trên'
+'paths in trees': 'đường đi trong cây'
+'(König)': '(König)'
+alt:
+  f13-soar-aca: "Bốn hộp. Ở bên trái là mệnh đề 1, tiên đề nội hàm số học. Ở giữa là mệnh đề 2, tập giá trị của các đơn ánh. Ở bên phải là mệnh đề 3, giới hạn của dãy không giảm bị chặn trên, ở phía trên, và mệnh đề 4, bổ đề König, ở phía dưới. Các mũi tên mang số của các bước. Bước 1 đi từ 1 đến 2, và bước 2 đi ngược lại từ 2 đến 1. Bước 3 đi từ 1 vòng qua phía trên đến 3, và bước 4 đi từ 3 đến 2. Bước 5 đi từ 1 vòng qua phía dưới các hộp khác đến 4, và bước 6 đi từ 4 đến 2."

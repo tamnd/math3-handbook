@@ -1,0 +1,7 @@
+# The labels of figs/F13/f13-soar-ideals.py in Vietnamese.
+'computable sets': 'các tập tính được'
+'not in the ideal': 'không thuộc iđêan'
+'ideal': 'iđêan'
+'all sets of numbers': 'mọi tập hợp số'
+alt:
+  f13-soar-ideals: "Một vùng lớn mở rộng về phía trên có tên “mọi tập hợp số”. Bên trong vùng này, một vùng tô màu nhỏ hơn có tên “iđêan”. Cả hai bắt đầu ở dưới cùng, trong một hộp nhỏ màu đậm có ghi “các tập tính được”. Trong vùng tô màu, X và Y ở cùng một độ cao. Có các đường đi từ X và từ Y lên phép nối của chúng. Một đường đi từ X xuống Z, một tập tính được từ X. Ở phía trên phép nối còn có các điểm khác, nối bằng đường chấm chấm, hướng lên biên trên của vùng tô màu, biên này có nét đứt. Còn một điểm nữa nằm ngoài vùng tô màu, ở bên phải."

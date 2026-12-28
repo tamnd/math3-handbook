@@ -15,11 +15,14 @@ assert MEMBERS[1] == [(0, 0), (0, 2), (0, 4), (0, 6), (1, -2), (1, 0), (1, 2)]
 assert all(set(m) != set(TRUE) for m in MEMBERS)   # no row is the set of the true numbers
 
 HI = 2.08
-ALT = ("In the top row the numbers of a model stand on a line. On the left are the true numbers from 0 to 6 with dots after them. On the right, after a gap, are strange numbers "
-       "from c minus 3 to c plus 3 with dots on both sides, where c is even. Below are three rows with a formula at the left, and the number c is a parameter of the third one. The numbers that satisfy it have dark dots, "
-       "and the others have small white ones. The formula x less than 5 gives five true numbers. The formula for the even numbers gives every second number on both sides. "
-       "The formula x less than c gives all true numbers and the strange ones below c. In the last row, below a dashed line, all true numbers and no others have crosses, "
-       "and at the left stand the words no formula.")
+ALT = ("In the top row the numbers of a model stand on a line. On the left are the true numbers from 0 to 6 with "
+       "dots after them. On the right, after a gap, are strange numbers from c minus 3 to c plus 3 with dots on "
+       "both sides, where c is even, and only c minus 2, c and c plus 2 have their names written. Below are "
+       "three rows with a formula at the left, and the number c is a parameter of the third one. The numbers "
+       "that satisfy it have dark dots, and the others have small white ones. The formula x less than 5 gives "
+       "five true numbers. The formula for the even numbers gives every second number on both sides. The formula "
+       "x less than c gives all true numbers and the strange ones below c. In the last row, below a dashed line, "
+       "all true numbers and no others have crosses, and at the left stand the words no formula.")
 
 
 @figure("f13-soar-conservation", size=(FULL, HI), alt=ALT)

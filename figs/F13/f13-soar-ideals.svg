@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure f13-soar-ideals from figs/F13/f13-soar-ideals.py, function ideals; fig:soar-ideals -->
-<metadata id="m3-figure">{"name": "f13-soar-ideals", "source": "figs/F13/f13-soar-ideals.py", "function": "ideals", "labels": ["fig:soar-ideals"], "sha256": "821c1894343f95636220fd014f7eef7eb3dda52bb6a263c06eba5b86f23d1081", "alt": "A large region that opens upward has the name all sets of numbers. Inside it a smaller shaded region has the name ideal. Both start at the bottom in a small dark box with the words computable sets. In the shaded region X and Y stand at the same height. Lines go from X and from Y up to their join. A line goes from X down to Z, which is computable from X. Above the join more points follow, with dots, up to the upper border of the shaded region, which is dashed. One more point lies outside the shaded region, to the right."}</metadata>
+<metadata id="m3-figure">{"name": "f13-soar-ideals", "source": "figs/F13/f13-soar-ideals.py", "function": "ideals", "labels": ["fig:soar-ideals"], "sha256": "94235ec311ca70bfb37942a00b5688d2db153801311953e3202a073ca703b9c8", "alt": "A large region that opens upward has the name all sets of numbers. Inside it a smaller shaded region has the name ideal. Both start at the bottom in a small dark box with the words computable sets. In the shaded region X and Y stand at the same height. Lines go from X and from Y up to their join. A line goes from X down to Z, which is computable from X. Above the join more points follow, with dots, up to the upper border of the shaded region, which is dashed. One more point lies outside the shaded region, to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -105,20 +105,15 @@
 </g>
 </g>
 <clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 1.99 5 L 375.22 5 L 375.22 208 L 1.99 208 Z M 1.99 5 "/>
-</clipPath>
-<clipPath id="clip-1">
 <path clip-rule="nonzero" d="M 1.99 2.08 L 375.22 2.08 L 375.22 217 L 1.99 217 Z M 1.99 2.08 "/>
 </clipPath>
-<clipPath id="clip-2">
+<clipPath id="clip-1">
 <path clip-rule="nonzero" d="M 140 186 L 237 186 L 237 217.26 L 140 217.26 Z M 140 186 "/>
 </clipPath>
 </defs>
+<path fill="#ffffff" d="M 188.61 207.76 L 370.72 109.57 L 359.33 5.47 L 17.88 5.47 L 6.48 109.57 Z M 188.61 207.76 "/>
 <g clip-path="url(#clip-0)">
-<path fill="#ffffff" d="M 188.61 207.76 L 375.59 106.94 L 364.22 5.47 L 12.99 5.47 L 1.62 106.94 Z M 188.61 207.76 "/>
-</g>
-<g clip-path="url(#clip-1)">
-<path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 190.8 -205.6 L 378.23 -104.54 L 366.84 -2.83 L 14.77 -2.83 L 3.37 -104.54 Z M 190.8 -205.6 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
+<path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 190.8 -205.6 L 373.35 -107.18 L 361.93 -2.83 L 19.67 -2.83 L 8.25 -107.18 Z M 190.8 -205.6 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
 </g>
 <path fill="#efdfee" stroke-width="0.1" stroke="#efdfee" stroke-miterlimit="10" d="M 190.8 -200.33 L 347.28 -115.96 L 190.8 -31.61 L 34.33 -115.96 Z M 190.8 -200.33 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
 <path fill="none" stroke-width="0.996" stroke="#962c8d" stroke-miterlimit="10" d="M 34.33 -115.96 L 190.8 -200.33 L 347.28 -115.96 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
@@ -129,7 +124,7 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 190.8 -123 L 190.8 -87.85 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 190.8 -87.85 L 190.8 -52.7 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
 <path fill="#d5abd1" d="M 223.95 213.02 L 224.69 212.93 L 225.37 212.65 L 225.96 212.2 L 226.41 211.61 L 226.7 210.93 L 226.78 210.19 L 226.78 198.88 L 226.7 198.14 L 226.41 197.46 L 225.96 196.87 L 225.37 196.42 L 224.69 196.13 L 223.95 196.05 L 153.25 196.05 L 152.52 196.13 L 151.84 196.42 L 151.25 196.87 L 150.79 197.46 L 150.51 198.14 L 150.43 198.88 L 150.43 210.19 L 150.51 210.93 L 150.79 211.61 L 151.25 212.2 L 151.84 212.65 L 152.52 212.93 L 153.25 213.02 Z M 223.95 213.02 "/>
-<g clip-path="url(#clip-2)">
+<g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 226.24 -210.87 L 226.97 -210.79 L 227.65 -210.5 L 228.25 -210.05 L 228.7 -209.46 L 228.98 -208.78 L 229.07 -208.04 L 229.07 -196.7 L 228.98 -195.96 L 228.7 -195.28 L 228.25 -194.69 L 227.65 -194.23 L 226.97 -193.95 L 226.24 -193.86 L 155.37 -193.86 L 154.63 -193.95 L 153.95 -194.23 L 153.36 -194.69 L 152.9 -195.28 L 152.62 -195.96 L 152.53 -196.7 L 152.53 -208.04 L 152.62 -208.78 L 152.9 -209.46 L 153.36 -210.05 L 153.95 -210.5 L 154.63 -210.79 L 155.37 -210.87 Z M 226.24 -210.87 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
 </g>
 <path fill="#1f2328" d="M 190.29 90.29 C 190.29 89.35 189.54 88.59 188.61 88.59 C 187.67 88.59 186.91 89.35 186.91 90.29 C 186.91 91.22 187.67 91.97 188.61 91.97 C 189.54 91.97 190.29 91.22 190.29 90.29 Z M 190.29 90.29 "/>
