@@ -7,7 +7,7 @@ Suppose that a computer has found a simple permutation group and its order. What
 ## The order of a simple group
 
 ::: theorem thm:cfsg-orders (Simple groups with the same order) {lean="none: stated without proof, it needs the classification"}
-Let $S$ and $T$ be nonabelian finite simple groups with $|S| = |T|$ that are not isomorphic. Then $S$ and $T$ are, in some order,
+Let $S$ and $T$ be nonabelian finite simple groups with $|S| = |T|$ that are not isomorphic. Then, by the classification, $S$ and $T$ are, in some order,
 
 1. $A_8$ and $\mathrm{PSL}_3(4)$, or
 2. $\mathrm{P}\Omega_{2m+1}(q)$ and $\mathrm{PSp}_{2m}(q)$ for some $m \ge 3$ and some odd $q$.

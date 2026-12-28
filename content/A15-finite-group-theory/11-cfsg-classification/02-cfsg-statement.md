@@ -17,7 +17,7 @@ Every finite [[simple-group|simple group]] is isomorphic to a group of this list
 Conversely, all groups of the list are simple.
 :::
 
-*This theorem is not proved in this book.* The first proof is spread over many papers of many authors. Gorenstein's rough count gave about 15,000 journal pages [@solomon2001]. Section 11.5 describes the way. The theorem is called the **classification of the finite simple groups**. A **sporadic group** is one of the 26 groups in part 4. The word goes back to Burnside. In 1911 he wrote about the groups of Mathieu: "These apparently sporadic simple groups would probably repay a closer examination than they have yet received" [@burnside1911, Note N; @hiss2003].
+*This theorem is not proved in this book.* The first proof is spread over many papers of many authors. Section 11.5 describes the way. The theorem is called the **classification of the finite simple groups**. A **sporadic group** is one of the 26 groups in part 4. The word goes back to Burnside. In 1911 he wrote about the groups of Mathieu: "These apparently sporadic simple groups would probably repay a closer examination than they have yet received" [@burnside1911, Note N; @hiss2003].
 
 @fig:cfsg-families shows the four parts with their sizes.
 
@@ -67,7 +67,7 @@ The names $S_4 = 2^2{:}S_3$ and $S_6 = A_6{:}2$ hide the usual name of the group
 
 ## What the words mean
 
-*A list.* The list must be fixed before a proof can start. In the 1960s it was not fixed. In 1965 Janko found a simple group that nobody expected, and in the next ten years the list grew by twenty more groups [@solomon2001]. A new group was no error in the theory. It was a case that a proof had met, and that did not lead to a contradiction.
+*A list.* The list must be fixed before a proof can start. In the 1960s it was not fixed. In 1965 Janko found a simple group that nobody expected [@solomon2001]. A new group was no error in the theory. It was a case that a proof had met, and that did not lead to a contradiction.
 
 *A known group.* The proof is an induction. Suppose that the theorem is false, and let $G$ be a counterexample of the smallest order. So $G$ is simple and it is not on the list. Let $H$ be a proper subgroup of $G$, and let $K$ be a normal subgroup of $H$. If $H/K$ is simple, then it is on the list, because its order is smaller. Take all simple groups $H/K$, where $H$ is a subgroup of a group and $K$ is normal in $H$. If they are all on the list, the papers call the group *known*, or a *$\mathcal{K}$-group*. So all proper subgroups of $G$ are known. This word is a definition and not a statement about the knowledge of people. The proof may use every property of the groups on the list. Therefore it needs many facts on 26 special groups and on 16 types.
 

@@ -2,20 +2,20 @@
 title: The sporadic groups
 ---
 
-In 1965 Janko printed the discovery of a simple group of order 175560 [@janko1966]. It was the first new sporadic group after about a century. By 1976 twenty more had been found, and since then none.
+In 1965 Janko announced a simple group of order 175560, and the full paper followed in 1966 [@janko1966; @hiss2003]. It was the first new sporadic group after about a century. By 1976 twenty more had been found, and since then none.
 
 ## The table
 
 ::: theorem thm:cfsg-sporadic-table (The sporadic groups) {lean="none: the groups are not in Mathlib"}
-For each row of the table there is exactly one simple group of this order, up to isomorphism. No two rows have the same order, and none of the 26 groups is alternating or of Lie type.
+By the classification, for each row of the table there is exactly one simple group of this order, up to isomorphism. No two rows have the same order, and none of the 26 groups is alternating or of Lie type.
 
 | group | order | found by | built by |
 | --- | --- | --- | --- |
 | $M_{11}$ | $2^4 \cdot 3^2 \cdot 5 \cdot 11$ | Mathieu 1861 | |
 | $M_{12}$ | $2^6 \cdot 3^3 \cdot 5 \cdot 11$ | Mathieu 1861 | |
-| $M_{22}$ | $2^7 \cdot 3^2 \cdot 5 \cdot 7 \cdot 11$ | Mathieu 1861 | |
-| $M_{23}$ | $2^7 \cdot 3^2 \cdot 5 \cdot 7 \cdot 11 \cdot 23$ | Mathieu 1861 | |
-| $M_{24}$ | $2^{10} \cdot 3^3 \cdot 5 \cdot 7 \cdot 11 \cdot 23$ | Mathieu 1861 | |
+| $M_{22}$ | $2^7 \cdot 3^2 \cdot 5 \cdot 7 \cdot 11$ | Mathieu 1861 | Mathieu 1873 |
+| $M_{23}$ | $2^7 \cdot 3^2 \cdot 5 \cdot 7 \cdot 11 \cdot 23$ | Mathieu 1861 | Mathieu 1873 |
+| $M_{24}$ | $2^{10} \cdot 3^3 \cdot 5 \cdot 7 \cdot 11 \cdot 23$ | Mathieu 1861 | Mathieu 1873 |
 | $J_1$ | $2^3 \cdot 3 \cdot 5 \cdot 7 \cdot 11 \cdot 19$ | Janko 1965 | |
 | $J_2$ | $2^7 \cdot 3^3 \cdot 5^2 \cdot 7$ | Janko 1968 | Hall, Wales 1968 |
 | $J_3$ | $2^7 \cdot 3^5 \cdot 5 \cdot 17 \cdot 19$ | Janko 1968 | G. Higman, McKay 1969 |
@@ -34,7 +34,7 @@ For each row of the table there is exactly one simple group of this order, up to
 | $\mathrm{Ru}$ | $2^{14} \cdot 3^3 \cdot 5^3 \cdot 7 \cdot 13 \cdot 29$ | Rudvalis 1972 | Conway, Wales 1973 |
 | $\mathrm{O'N}$ | $2^9 \cdot 3^4 \cdot 5 \cdot 7^3 \cdot 11 \cdot 19 \cdot 31$ | O'Nan 1976 | Sims 1973 |
 | $\mathrm{HN}$ | $2^{14} \cdot 3^6 \cdot 5^6 \cdot 7 \cdot 11 \cdot 19$ | Thompson 1973 | Norton 1976 |
-| $\mathrm{Th}$ | $2^{15} \cdot 3^{10} \cdot 5^3 \cdot 7^2 \cdot 13 \cdot 19 \cdot 31$ | Thompson 1973 | P. Smith 1976 |
+| $\mathrm{Th}$ | $2^{15} \cdot 3^{10} \cdot 5^3 \cdot 7^2 \cdot 13 \cdot 19 \cdot 31$ | Thompson 1973 | P. Smith, by 1976 |
 | $B$ | $2^{41} \cdot 3^{13} \cdot 5^6 \cdot 7^2 \cdot 11 \cdot 13 \cdot 17 \cdot 19 \cdot 23 \cdot 31 \cdot 47$ | Fischer 1973 | Leon, Sims 1977 |
 | $M$ | $2^{46} \cdot 3^{20} \cdot 5^9 \cdot 7^6 \cdot 11^2 \cdot 13^3 \cdot 17 \cdot 19 \cdot 23 \cdot 29 \cdot 31 \cdot 41 \cdot 47 \cdot 59 \cdot 71$ | Fischer, Griess 1973 | Griess 1981 |
 
@@ -43,7 +43,7 @@ Twenty of the groups are isomorphic to quotients $H/K$ with $K$ normal in $H$ an
 
 *This theorem is not proved here*, except that Section 11.3 constructed the five Mathieu groups and proved that they are simple. The orders are in the ATLAS [@conway1985] and in an open table [@oeisa001228]. We compared both the product and the decimal number with that table. The names and the years follow a survey by Hiss [@hiss2003]. An empty cell in the last column means that the same people built the group in the same work.
 
-There are two columns, because a group was often found before anybody knew that it exists. Somebody supposed that a simple group with a certain subgroup exists, and computed its order and a part of its characters. This was good evidence, and it was no proof. Then somebody else built the group, many times with a computer. Most of the years are years of print, and so they can be later than the discovery. Fischer described his groups at Oberwolfach in 1969 [@hiss2003], and Janko found $J_4$ early in 1974 [@solomon2001]. For $\mathrm{O'N}$ the construction even has the earlier year.
+There are two columns, because a group was often found before anybody knew that it exists. Somebody supposed that a simple group with a certain subgroup exists, and computed its order and a part of its characters. This was good evidence, and it was no proof. Then somebody else built the group, many times with a computer. Most of the years are years of print, and so they can be later than the discovery. Fischer described his groups at Oberwolfach in 1969 [@hiss2003], and Janko found $J_4$ early in 1974 [@solomon2001]. The orders of $\mathrm{HN}$, $\mathrm{Th}$ and $M$ were found by Conway, Harada and Thompson [@hiss2003]. For $\mathrm{O'N}$ the construction even has the earlier year.
 
 ## Four ways to find a group
 

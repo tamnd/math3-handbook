@@ -53,7 +53,7 @@ title: Solutions
 :::
 
 ::: answer chk:cfsg-computing
-1. It is $\mathrm{PSL}_3(3)$. Here $q^N$ is 16, 27 or 13. For $N = 1$ the orders are 4080, 9828 and 1092. For $N = 2$ only $\mathrm{Sz}(4)$ would fit, and 4 is no odd power of 2. For $N = 3$ we have $q = 3$, and $\mathrm{PSL}_3(3)$ has the order $27 \cdot 8 \cdot 26 = 5616$. The group $\mathrm{PSU}_3(3)$ has 6048 elements, and ${}^2G_2(3)$ has 1512 and is not simple. For $N = 4$ we have $q = 2$ and the group of order 720.
+1. It is $\mathrm{PSL}_3(3)$. Here $q^N$ is 16, 27 or 13. For $N = 1$ the orders are 4080, 9828 and 1092. For $N = 2$ only $\mathrm{Sz}(4)$ would fit, and 4 is no odd power of 2. For $N = 3$ we have $q = 3$, and $\mathrm{PSL}_3(3)$ has the order $27 \cdot 8 \cdot 26 = 5616$. The group $\mathrm{PSU}_3(3)$ has 6048 elements, and ${}^2G_2(3)$ has 1512 and is not simple. For $N = 4$ we have $q = 2$ and the group of order 720. No $k!/2$, no sporadic group and no derived group of an exception has this order.
 2. The answer "$\mathrm{PSL}_3(4)$". An element of order 15 proves the answer "$A_8$".
 3. Not necessarily. The group $M_{10} \times \mathbb{Z}/11$ has $720 \cdot 11 = 7920$ elements.
 :::
@@ -85,7 +85,7 @@ The order $4\,(n-4)!$ is smallest for $n = 5$ only, where it is 4. For $n = 6$ i
 ::: solution exr:cfsg-psl2-centralizer
 *Even $q$.* Then $G = \mathrm{SL}_2(q)$ and $u$ is a matrix $A \ne 1$ with $(A - 1)^2 = 0$. In a suitable basis of $\mathbb{F}_q^2$ the matrix is $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$. The matrices that commute with it are the matrices $\begin{pmatrix} a & s \\ 0 & a \end{pmatrix}$. The determinant 1 means $a^2 = 1$, so $a = 1$. The $q$ matrices with $a = 1$ form a group isomorphic to the additive group of $\mathbb{F}_q$.
 
-*Odd $q$.* Let $u$ be the image of $A \in \mathrm{SL}_2(q)$. Then $A^2 = \pm 1$ and $A \ne \pm 1$. If $A^2 = 1$, then $A$ has the eigenvalues $1$ and $-1$, and the determinant is $-1$. So $A^2 = -1$. The characteristic polynomial of $A$ is $y^2 + 1$. An element $B \in \mathrm{SL}_2(q)$ gives an element of $C_G(u)$ if and only if $BA = AB$ or $BA = -AB$.
+*Odd $q$.* Let $u$ be the image of $A \in \mathrm{SL}_2(q)$. Then $A^2 = \pm 1$ and $A \ne \pm 1$. If $A^2 = 1$, then $A$ has the eigenvalues $1$ and $-1$, and the determinant is $-1$. So $A^2 = -1$. The matrix $A$ is not a scalar $c$, because then $c^2 = -1$ and the determinant $c^2$ is not 1. So the characteristic polynomial of $A$ is $y^2 + 1$. An element $B \in \mathrm{SL}_2(q)$ gives an element of $C_G(u)$ if and only if $BA = AB$ or $BA = -AB$.
 
 First let $BA = AB$. As $A$ is not a scalar matrix, $B = c + dA$ with $c, d \in \mathbb{F}_q$, and $\det B = c^2 + d^2$. Let $K$ be the group of these $B$ with $c^2 + d^2 = 1$.
 

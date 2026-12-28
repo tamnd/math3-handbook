@@ -46,7 +46,7 @@ func FixedBy(gens []perm.Perm, x int) (out []perm.Perm) {
 	return out
 }
 
-// Check tests the conditions (a), (b) and (c) of lem:cfsg-extension.
+// Check tests the conditions 1, 2 and 3 of lem:cfsg-extension.
 func (s Step) Check() error {
 	n, x := len(s.H), s.H[s.New]
 	group := permgroup.New(n, s.Gens)

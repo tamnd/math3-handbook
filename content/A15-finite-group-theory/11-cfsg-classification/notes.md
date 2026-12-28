@@ -6,13 +6,11 @@ title: Notes
 
 For most of the older dates we follow two surveys that we read in full, by Solomon on the classification [@solomon2001] and by Hiss on the sporadic groups [@hiss2003]. We also read the introductions of the papers on the conjectures of Ore, McKay and Brauer [@liebeck2010; @cabanes2026; @malle2024], and parts of Babai's paper with its later note [@babai2016; @babai2017]. Many other papers we know only from reviews and catalogs, and the text gives them as sources for their dates.
 
-Mathieu's groups are from 1861 and 1873 [@mathieu1861; @mathieu1873]. Miller at first had doubts about $M_{24}$, and he corrected himself in 1900 [@miller1900]. In 1938 Witt gave the constructions that are used today [@witt1938a; @witt1938].
+Miller at first had doubts about $M_{24}$, and he corrected himself in 1900 [@miller1900]. In 1938 Witt gave the constructions that are used today [@witt1938a; @witt1938].
 
-Brauer and Fowler printed their theorem in 1955 [@brauerfowler1955]. The odd order theorem followed in 1963 [@feitthompson1963]. Two years later Janko found his first group [@janko1966]. The last sporadic group was found in 1974 or 1976, if one counts the discovery or the print.
+Brauer and Fowler printed their theorem in 1955 [@brauerfowler1955]. The odd order theorem followed in 1963 [@feitthompson1963]. Two years later Janko announced his first group [@hiss2003; @janko1966]. The last sporadic group was found in 1974 or 1976, if one counts the discovery or the print.
 
-Lyons computed the order of his group in 1972, and Sims built the group in 1973 [@lyons1972; @sims1973]. For the Monster, Griess's paper is from 1982 [@griess1982], and it describes the construction that he announced in January 1980.
-
-The use of pairs of generators has an older root in Thompson's work on simple groups in which all local subgroups are solvable [@thompson1968].
+Lyons computed the order of his group in 1972, and Sims built the group in 1973 [@lyons1972; @sims1973].
 
 ## Where it goes
 

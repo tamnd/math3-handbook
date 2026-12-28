@@ -31,7 +31,7 @@ There are five more nonabelian simple groups of order below 1000000.
 | 443520 | $2^7 \cdot 3^2 \cdot 5 \cdot 7 \cdot 11$ | $M_{22}$ | Mathieu, 1861 |
 | 604800 | $2^7 \cdot 3^3 \cdot 5^2 \cdot 7$ | $J_2$ | Janko, 1968 |
 
-The years are those of the discovery [@hiss2003]. The second group is an old friend. The two shuffles of twelve cards in Section 1.1 generate a group of order 95040, and Section 11.3 shows that it is $M_{12}$.
+The years are from the table in [@hiss2003]. The second group is an old friend. The two shuffles of twelve cards in Section 1.1 generate a group of order 95040, and Section 11.3 shows that it is $M_{12}$.
 
 Could a number like 7920 hide in one of the infinite families? Each family has infinitely many members, but the order itself excludes almost all of them.
 

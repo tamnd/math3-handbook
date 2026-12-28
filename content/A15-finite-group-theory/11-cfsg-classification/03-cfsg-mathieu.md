@@ -37,9 +37,9 @@ Then $G^{+} = \langle G, h \rangle$ is a transitive extension of $G$. As a set, 
 :::
 
 ::: proof
-The plan is this. We show that the set $M = G \cup GhG$ is closed under multiplication. Then $M$ is the whole group, and we can read off which elements of $M$ fix $\infty$.
+The plan is this. We show that the set $D = G \cup GhG$ is closed under multiplication. Then $D$ is the whole group, and we can read off which elements of $D$ fix $\infty$.
 
-*The set $M$ is closed if $hGh \subseteq M$.* Since $GG = G$, we have $GM = M = MG$. Hence a product of two elements of $M$ lies in $M$, except perhaps when both are in $GhG$. Such a product has the form $b\,hah\,c$ with $a, b, c \in G$. It lies in $M$ if $hah$ does.
+*The set $D$ is closed if $hGh \subseteq D$.* Since $GG = G$, we have $GD = D = DG$. Hence a product of two elements of $D$ lies in $D$, except perhaps when both are in $GhG$. Such a product has the form $b\,hah\,c$ with $a, b, c \in G$. It lies in $D$ if $hah$ does.
 
 *Two kinds of elements of $G$.* Let $a \in G$. Since $k \ge 2$, the group $G_x$ is transitive on $X \setminus \{x\}$ by @lem:prim-one-point-more. Suppose that $ax \ne x$. Then there is a $b \in G_x$ with $b(gx) = ax$. So $c = (bg)^{-1}a$ fixes $x$, and $a = bgc$ with $b, c \in G_x$. Hence each element of $G$ is in $G_x$ or in $G_x\,g\,G_x$.
 
@@ -53,9 +53,9 @@ The second property puts the first and the last factor in $G_x$. For the middle 
 $$
 hgh = g^{-1}\,d\,h^{-1}g^{-1}, \qquad h^{-1} = h\,h^{-2} \in hG .
 $$ {#eq:cfsg-braid}
-So $hgh \in GhG$, and $hah \in GhG \subseteq M$.
+So $hgh \in GhG$, and $hah \in GhG \subseteq D$.
 
-*The group.* Now $M$ is a nonempty finite set of permutations that is closed under multiplication. So it is a group. It contains $G$ and $h$, and it lies in $\langle G, h \rangle$. Therefore $G^{+} = M$.
+*The group.* Now $D$ is a nonempty finite set of permutations that is closed under multiplication. So it is a group. It contains $G$ and $h$, and it lies in $\langle G, h \rangle$. Therefore $G^{+} = D$.
 
 *The stabilizer of $\infty$.* Let $u = ahb$ be an element of $GhG$ with $a, b \in G$. As $b$ fixes $\infty$, we have $u(\infty) = a(h(\infty)) = ax \in X$. So no element of $GhG$ fixes $\infty$, and the stabilizer of $\infty$ in $G^{+}$ is exactly $G$.
 
@@ -101,9 +101,9 @@ Each $h_i$ exchanges two points and acts on the other points by a formula.
 
 We test the three properties of @lem:cfsg-extension for each step.
 
-*Step 1: $G = M_9$ and $x = 0$.* As $1/(1/y) = y$, we have $h_1^2 = 1$. The conjugate by $h_1$ of $y \mapsto cy$ is $y \mapsto c^{-1}y$, and that of $y \mapsto cy^3$ is $y \mapsto c^{-1}y^3$. As $c$ and $c^{-1}$ are both squares or both not, $h_1$ normalizes $Q$. Let $i = z^2$, so $i^2 = -1$, and let $g(y) = y + i$. Then $gh_1$ sends $\infty_1$ to $i$, $i$ to $i^{-1} + i = 0$, and $0$ to $\infty_1$. For each other $y$ the images are
+*Step 1: $G = M_9$ and $x = 0$.* As $1/(1/y) = y$, we have $h_1^2 = 1$. The conjugate by $h_1$ of $y \mapsto cy$ is $y \mapsto c^{-1}y$, and that of $y \mapsto cy^3$ is $y \mapsto c^{-1}y^3$. As $c$ and $c^{-1}$ are both squares or both not, $h_1$ normalizes $Q$. Let $j = z^2$, so $j^2 = -1$, and let $g(y) = y + j$. Then $gh_1$ sends $\infty_1$ to $j$, $j$ to $j^{-1} + j = 0$, and $0$ to $\infty_1$. For each other $y$ the images are
 $$
-y \ \mapsto\ \frac{iy + 1}{y} \ \mapsto\ \frac{y}{iy + 1} + i = \frac{i}{iy + 1} \ \mapsto\ \frac{iy + 1}{i} + i = y .
+y \ \mapsto\ \frac{jy + 1}{y} \ \mapsto\ \frac{y}{jy + 1} + j = \frac{j}{jy + 1} \ \mapsto\ \frac{jy + 1}{j} + j = y .
 $$ {#eq:cfsg-step-one}
 So $(gh_1)^3 = 1$.
 
@@ -216,7 +216,7 @@ $$ {#eq:cfsg-orders-large}
 So an element of $M_{24}$ is determined by the images of seven suitable points.
 :::
 
-The group $M_{10}$ is not simple. The maps $y \mapsto (ay + b)/(cy + d)$ whose determinant $ad - bc$ is a square form a subgroup $\mathrm{PSL}_2(9)$ of index 2 in it. It contains the translations, $a$, and $h_1$, whose determinant $-1 = z^4$ is a square.
+The group $M_{10}$ is not simple. The maps $y \mapsto (ay + b)/(cy + d)$ whose determinant $ad - bc$ is a square form a subgroup $\mathrm{PSL}_2(9)$ of index 2 in it. It contains the translations, $a$, and $h_1$, whose determinant $-1 = z^4$ is a square. The other 360 elements have the orders 4 and 8. So $M_{10}$ is the group $A_6{\cdot}2$ of @ex:cfsg-atlas.
 
 ## The shuffles again
 
