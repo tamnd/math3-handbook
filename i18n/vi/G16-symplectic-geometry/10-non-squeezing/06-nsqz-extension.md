@@ -1,7 +1,7 @@
 ---
 title: "Mở rộng hàm Hamilton"
 source: content/G16-symplectic-geometry/10-non-squeezing/06-nsqz-extension.md
-source_hash: "7ba48725"
+source_hash: "181d4585"
 translator: agent
 reviewed_by: ""
 ---
