@@ -2,7 +2,7 @@
 title: Padding and random oracles
 ---
 
-Textbook RSA fails for two reasons: it makes no random choice, and it respects products (@sec:rsac-textbook). A secure scheme must hide both properties. This section gives two ways to do so, and both use hash functions in the random oracle model of @def:hmsg-random-oracle. The first way is short: encrypt a uniform point $x$ and take $H(x)$ as a key. We prove that this gives a mechanism that is CCA-secure, with a tight reduction to the RSA problem. The second way, OAEP, puts a message and random bits through two rounds of hash functions before the power. It is in the standards, and its proof is longer and much less tight, so we state its result and do not prove it.
+Textbook RSA fails for two reasons: it makes no random choice, and it respects products (@sec:rsac-textbook). A secure scheme must hide both properties. This section gives two ways to do so, and both use hash functions in the random oracle model of @def:hmsg-random-oracle. The first way is short: encrypt a uniform point $x$ and take $H(x)$ as a key. We prove that this gives a mechanism that is CCA-secure, with a tight reduction to the RSA problem. The second way, OAEP, puts a message and random bits through two rounds of hash functions before the power. It is in the standards, and its proof is longer and much less tight, so we state its result and do not prove it. The section ends with an older padding, which has no such proof, and with the attack of Bleichenbacher on it. This attack shows what a proof under chosen ciphertexts protects against.
 
 ## A key from a random point
 
@@ -83,6 +83,68 @@ within time $t' \le 2t + q_H (q_H + 2q_G) \cdot O(k^3)$.
 This is Theorem 2 of the journal version [@fujisaki2004, Theorem 2], and their Theorem 3 improves the constants. We do not prove it. Boneh and Shoup state the general result for a partial-domain one-way function [@bonehshoup2023, Theorem 12.13], and their Exercise 12.24 treats the step from the RSA assumption. Compare the bound with @eq:rsac-rsa-kem-bound. There the reduction loses nothing. Here the advantage comes in squared, and the time grows with $q_H^2$. An adversary with $\varepsilon = 2^{-20}$ gives at best $\varepsilon' \approx 2^{-42}$, so the proof says much less for a modulus of a given size. The authors also note that RSA is not a permutation of all strings of $k$ bits, since $N < 2^k$, and they discuss ways around this [@fujisaki2004, Remark 2].
 
 In use, PKCS #1 fixes the details [@rfc8017, Section 7.1.1]. The data block is $DB = \mathit{lHash} \,\|\, PS \,\|\, \texttt{01} \,\|\, M$, where $\mathit{lHash}$ is the hash of a label, $PS$ is a run of zero bytes, and $M$ is the message. A random seed of $hLen$ bytes masks $DB$ through a mask generation function, and then the masked block masks the seed. The encoded block is $EM = \texttt{00} \,\|\, \mathit{maskedSeed} \,\|\, \mathit{maskedDB}$, and the ciphertext is $EM^e \bmod N$. The first byte is 0 and the block has as many bytes as $N$, so $EM < N$. So $\mathit{maskedDB}$ plays the role of $s$, $\mathit{maskedSeed}$ the role of $t$, and the fixed bytes in front of $M$ the role of $0^{k_1}$. The order of $s$ and $t$ is the opposite of @eq:rsac-oaep, and the authors note that their result holds in both orders [@fujisaki2004, Section 5].
+
+## The attack of Bleichenbacher
+
+Version 1.5 of PKCS #1, older than OAEP in the standard, has a simpler padding. RFC 8017 still describes it, "only for compatibility with existing applications" [@rfc8017, Section 7]. In this part, $k$ is the number of bytes of $N$, so $256^{k-1} \le N < 256^k$. A message $M$ of at most $k - 11$ bytes becomes the block of $k$ bytes
+$$ EM = \texttt{00} \,\|\, \texttt{02} \,\|\, PS \,\|\, \texttt{00} \,\|\, M , $$ {#eq:rsac-pkcs1-block}
+where $PS$ consists of $k - 3 - |M|$ random bytes, none of them 0, and $|M|$ is the number of bytes of $M$. So $PS$ has at least 8 bytes. We read the block as a number $m < N$, and the ciphertext is $c = m^e \bmod N$ [@rfc8017, Section 7.2.1]. The receiver computes $c^d \bmod N$ and checks the form: the bytes $\texttt{00}$ and $\texttt{02}$, then at least 8 bytes that are not 0, then a byte $\texttt{00}$. If the check fails, the result is a decryption error [@rfc8017, Section 7.2.2].
+
+Suppose that anybody can send a ciphertext to the receiver and learn whether the check passed. A *conforming oracle* gives this answer and nothing more: for each $y$ it says whether $y^d \bmod N$ is a block of the form @eq:rsac-pkcs1-block, and then we call $y$ *conforming*. It does not show the message. In the game with chosen ciphertexts of @def:rsac-pke-security the adversary gets the whole decryption of $y$, so it can compute this answer. In 1998 Bleichenbacher showed that this one bit, asked many times, gives all of $m$ [@bleichenbacher1998].
+
+The attack starts from one fact. Put $B = 256^{k-2}$. A block that starts with $\texttt{00}$ and $\texttt{02}$ is, as a number, at least $2B$ and less than $3B$. Now let $c = m^e \bmod N$ be the ciphertext that the adversary wants to read, choose a number $s$, and ask about $y = c\,s^e \bmod N$. By @lem:rsac-carmichael, $y^d \equiv (ms)^{ed} \equiv ms \pmod N$. So if $y$ is conforming, then
+$$ 2B \le ms \bmod N < 3B . $$ {#eq:rsac-conforming}
+The adversary knows $s$ and $N$ but not $m$. So each answer "yes" is a fact about $m$: the number $ms$ lies in the window from $2B$ to $3B - 1$, moved by some multiple of $N$. The padding does not remove the product rule of textbook RSA (@prop:rsac-textbook-fails), and the check of the form turns this rule into information.
+
+:::: lemma lem:rsac-bleichenbacher (One step of narrowing)
+Let $m$, $a$ and $b$ be integers with $2B \le a \le m \le b < 3B$, and let $s \ge 1$ satisfy @eq:rsac-conforming. Then there is an integer $r$ with
+$$ \frac{as - 3B + 1}{N} \le r \le \frac{bs - 2B}{N} $$ {#eq:rsac-bleichenbacher-r}
+such that
+$$ \max\left( a, \left\lceil \frac{2B + rN}{s} \right\rceil \right) \le m \le \min\left( b, \left\lfloor \frac{3B - 1 + rN}{s} \right\rfloor \right) . $$ {#eq:rsac-bleichenbacher-interval}
+::::
+
+::: proof
+Let $r = \lfloor ms/N \rfloor$, so that $ms - rN = ms \bmod N$. By @eq:rsac-conforming,
+$$ 2B + rN \le ms \le 3B - 1 + rN . $$
+The left inequality gives $rN \le ms - 2B \le bs - 2B$. The right one gives $rN \ge ms - 3B + 1 \ge as - 3B + 1$. This is @eq:rsac-bleichenbacher-r. Divide the two inequalities by $s$. Since $m$ is an integer, we can round the lower end up and the upper end down, and $a \le m \le b$ gives @eq:rsac-bleichenbacher-interval.
+:::
+
+The attack keeps a set $M_i$ of intervals that must contain the unknown number, and it applies the lemma each time it finds a new conforming ciphertext.
+
+:::: algorithm alg:rsac-bleichenbacher (Bleichenbacher's attack)
+1. input: a public key $(N, e)$, a ciphertext $c$ and a conforming oracle; put $B := 256^{k-2}$
+2. step 1: find a unit $s_0$ such that $c_0 := c\,s_0^e \bmod N$ is conforming ($s_0 = 1$ if $c$ is an honest ciphertext); put $M_0 := \{[2B, 3B - 1]\}$ and $i := 1$
+3. step 2: find the next $s_i$ such that $c_0\,s_i^e \bmod N$ is conforming:
+4. $\quad$ (2a) if $i = 1$: take the least such $s_1 \ge N/(3B)$
+5. $\quad$ (2b) if $i > 1$ and $M_{i-1}$ has two or more intervals: take the least such $s_i > s_{i-1}$
+6. $\quad$ (2c) if $i > 1$ and $M_{i-1}$ is one interval $[a, b]$: for $r = \lceil 2(bs_{i-1} - 2B)/N \rceil$, then $r + 1$, and so on, try all $s$ with $(2B + rN)/b \le s \le (3B - 1 + rN)/a$
+7. step 3: let $M_i$ hold the nonempty intervals of @eq:rsac-bleichenbacher-interval with $s = s_i$, for all $[a, b]$ in $M_{i-1}$ and all $r$ in @eq:rsac-bleichenbacher-r
+8. step 4: if $M_i$ is one interval $[a, a]$: return $m := a\,s_0^{-1} \bmod N$; else put $i := i + 1$ and go to step 2
+::::
+
+A return is always right. Let $m_0 = c_0^d \bmod N = m s_0 \bmod N$. It is a conforming block, so it lies in the interval of $M_0$. Each $s_i$ satisfies @eq:rsac-conforming with $m_0$ in place of $m$. So @lem:rsac-bleichenbacher shows by induction that $m_0$ lies in an interval of each $M_i$. When only one number is left, that number is $m_0$. Step 1 is needed only if $c$ is not conforming itself: a random $s_0$ blinds it.
+
+Step 2a loses nothing. For $2 \le s$ we have $m_0 s \ge 4B$, which is above the window. So $s$ can satisfy @eq:rsac-conforming only if $m_0 s \ge 2B + N$, and then $s > N/(3B)$ because $m_0 < 3B$. Step 2c is the fast part. Each factor that it tries satisfies
+$$ s \ge \frac{2B + rN}{b} \ge \frac{2B + 2(b s_{i-1} - 2B)}{b} = 2 s_{i-1} - \frac{2B}{b} \ge 2 s_{i-1} - 1 , $$
+so the factor about doubles. An interval of $M_i$ lies between $(2B + rN)/s_i$ and $(3B - 1 + rN)/s_i$, so it holds at most $\lfloor (B - 1)/s_i \rfloor + 1$ integers. When $s_i$ doubles, this bound falls by about one bit. So after about $\log_2 B = 8(k - 2)$ steps only one number is left.
+
+How many queries does this need? We give no proof, only the heuristic that $m_0 s \bmod N$ behaves like a uniform number modulo $N$. Then a factor $s$ puts it into the window with probability about $B/N$, which is between $2^{-16}$ and $2^{-8}$. The oracle asks for more than the first two bytes, so it says "yes" even less often. This costs queries, but it never gives a wrong answer, because the lemma uses only the window. Most of the queries go into the searches of steps 2a and 2b. Bleichenbacher found that for a modulus of 1024 bits about a million queries are enough [@bleichenbacher1998]. We do not prove this.
+
+::: example ex:rsac-bleichenbacher (The attack on a toy key)
+The package `rsa` in `examples/C9/rsa/` makes a key with a modulus of 256 bits, so $k = 32$, $B = 2^{240}$ and $N/B \approx 53164$. The exponent is $e = 65537$. The message is the four characters `2024`, so $PS$ has 25 bytes. The oracle is a function of the program: it decrypts with $d$ and returns one bit. The attack gets only that bit.
+
+Here $s_0 = 1$. The search of step 2a starts at $\lceil N/(3B) \rceil = 17722$ and stops at $s_1 = 78768$, after 61048 queries in all. $M_1$ has two intervals, so step 2b runs once and finds $s_2 = 216610$, after 198890 queries. From then on $M_i$ is one interval, and step 2c halves it about once per step. At $i = 222$ one number is left, after 205503 queries. It is the block, and its last four bytes are `2024`. So the last 220 steps took 6613 queries, about 30 for each. The program has not factored $N$ and has not found $d$. @fig:rsac-bleichenbacher shows the run.
+:::
+
+::: figure fig:rsac-bleichenbacher {fig=c9-rsac-bleichenbacher width=0.95}
+The run of @ex:rsac-bleichenbacher. The height is $\log_2$ of the number of integers in $M_i$, against the number of queries. Left: the whole run. The set does not change while the attack searches for a factor, and the searches for $s_1$ and $s_2$ take most of the queries. Right: the last queries, from $s_2$ to the end. There step 2c removes about one bit per step, and the line falls almost straight from 222 bits to 0.
+:::
+
+The attack breaks neither the RSA assumption nor the power map. It uses a fact that the format gives away, through an answer that looks harmless. The design lesson is that a receiver must be safe against every ciphertext that anybody can send, not only against honest ones. That is what the game with chosen ciphertexts asks. The queries $c\,s^e$ of the attack differ from the challenge $c$, so the game allows them, and it answers each with more than one bit. So in a scheme that is secure in this game, a conforming oracle does not help. There are three ways to reach this goal.
+
+- Use a padding with a proof under chosen ciphertexts, such as RSA-OAEP (@prop:rsac-oaep).
+- Where the old format must stay, remove the oracle. The receiver must not let anybody distinguish the reasons for a failure, by an error message or by the time that it takes [@rfc8017, Section 7.2.2]. *Constant-time rejection* means that the receiver does the same steps in the same time for a good and a bad block, and goes on with a random value in place of a bad one. The sender of a bad block then sees only what the sender of an unknown good block would see. This is hard to do right, and no proof of this section covers it.
+- Use no padding. In the mechanism of @thm:rsac-rsa-kem each $c$ in the range gets the key $H(c^d \bmod N)$. There is no form to check, so there is nothing that an oracle could tell, and the proof covers every query.
 
 ::: check chk:rsac-padding
 1. In @ex:rsac-rsa-kem the adversary also asks $H$ at $4048$. Why is that no help to decide whether $k_\beta$ is $H(2024)$?
