@@ -31,7 +31,7 @@ where the integral converges absolutely. With the gap of part 2, the limit of th
 
 ::: proof
 *Part 1.* Put $b_\rho(u) = \frac{\gamma'(s + u)}{\gamma(s + u) - z_\rho(s)} - \frac{1}{u - i\rho}$. By @lem:plem-comparison $|b_\rho(u)| \le M$. For $0 < |\rho| \le \rho_0$ the index about $z_\rho(s)$ is
-$$ n(\Gamma, z_\rho(s)) = \frac{1}{2\pi i} \int_{-\pi}^\pi \frac{du}{u - i\rho} + \frac{1}{2\pi i} \int_{-\pi}^\pi b_\rho(u) \, du , \qquad \int_{-\pi}^\pi \frac{du}{u - i\rho} = \int_{-\pi}^\pi \frac{u + i\rho}{u^2 + \rho^2} \, du = 2i \arctan \frac{\pi}{\rho} . $$ {#eq:plem-index-line}
+$$ \begin{aligned} & n(\Gamma, z_\rho(s)) = \frac{1}{2\pi i} \int_{-\pi}^\pi \frac{du}{u - i\rho} + \frac{1}{2\pi i} \int_{-\pi}^\pi b_\rho(u) \, du , \\ & \int_{-\pi}^\pi \frac{du}{u - i\rho} = \int_{-\pi}^\pi \frac{u + i\rho}{u^2 + \rho^2} \, du = 2i \arctan \frac{\pi}{\rho} . \end{aligned} $$ {#eq:plem-index-line}
 The first term tends to $\frac12$ for $\rho \to 0+$ and to $-\frac12$ for $\rho \to 0-$. For $u \ne 0$ we have $b_\rho(u) \to b_0(u)$, so by @thm:mct-dominated the second term tends in both cases to the same number $\beta = \frac{1}{2\pi i} \int_{-\pi}^\pi b_0(u) \, du$. By @thm:cint-index-integer the index is constant on $D$, and it is 0 on the outside. For $\rho < 0$ the points are in the outside, so $-\frac12 + \beta = 0$. Hence $\beta = \frac12$, and for $\rho > 0$ we get the index $\frac12 + \beta = 1$ on $D$.
 
 *Part 2.* Without the parameters between $s - a$ and $s + b$ the integral is

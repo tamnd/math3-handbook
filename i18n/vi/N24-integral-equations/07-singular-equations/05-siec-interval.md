@@ -1,7 +1,7 @@
 ---
 title: "Khoảng"
 source: content/N24-integral-equations/07-singular-equations/05-siec-interval.md
-source_hash: "2fd3d020"
+source_hash: "ff9a364b"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Nếu $h$ thuộc $C^\alpha$ và có chu kỳ $2\pi$, thì vế phải là $-(\m
 Từ $\cos\theta_0 - \cos\theta = 2 \sin\frac{\theta + \theta_0}{2} \sin\frac{\theta - \theta_0}{2}$ và từ công thức sin của một hiệu,
 $$ \cot \frac{\theta - \theta_0}{2} - \cot \frac{\theta + \theta_0}{2} = \frac{\sin\theta_0}{\sin\frac{\theta - \theta_0}{2} \sin\frac{\theta + \theta_0}{2}} = \frac{2\sin\theta_0}{\cos\theta_0 - \cos\theta} . $$ {#eq:siec-cot-difference}
 Đặt $t = \cos\theta$ và $x = \cos\theta_0$ trong @eq:siec-finite-hilbert. Khi đó $\varphi(t) \, dt$ trở thành $h(\theta) \, d\theta$ trên $(0, \pi)$. Phần bỏ ra đối xứng quanh $x$ trở thành một phần bỏ ra từ $\theta_0 - \varepsilon_1$ đến $\theta_0 + \varepsilon_2$ với $\frac{\varepsilon_1}{\varepsilon_2} \to 1$, vì hàm cosin có đạo hàm khác 0 tại $\theta_0$. Như trong phần 3 của @prop:plem-principal-value, giới hạn này bằng giới hạn ứng với một phần bỏ ra đối xứng. Vậy
-$$ \sin\theta_0 \, (T\varphi)(\cos\theta_0) = \frac1\pi \operatorname{PV} \int_0^\pi h(\theta) \, \frac{\sin\theta_0}{\cos\theta - \cos\theta_0} \, d\theta = -\frac{1}{2\pi} \operatorname{PV} \int_0^\pi h(\theta) \Big( \cot \frac{\theta - \theta_0}{2} - \cot \frac{\theta + \theta_0}{2} \Big) d\theta . $$
+$$ \begin{aligned} \sin\theta_0 \, (T\varphi)(\cos\theta_0) &= \frac1\pi \operatorname{PV} \int_0^\pi h(\theta) \, \frac{\sin\theta_0}{\cos\theta - \cos\theta_0} \, d\theta \\ & = -\frac{1}{2\pi} \operatorname{PV} \int_0^\pi h(\theta) \Big( \cot \frac{\theta - \theta_0}{2} - \cot \frac{\theta + \theta_0}{2} \Big) d\theta . \end{aligned} $$
 Trong số hạng thứ hai, thay $\theta$ bằng $-\theta$. Vì $h$ là hàm chẵn và cotang là hàm lẻ, số hạng này trở thành tích phân của $h(\theta) \cot\frac{\theta - \theta_0}{2}$ trên $(-\pi, 0)$.
 :::
 
@@ -37,7 +37,7 @@ Vậy $U_0 = 1$, $U_1(x) = 2x$, và từ $\sin(n + 2)\theta + \sin n\theta = 2 \
 
 ::: proposition prop:siec-chebyshev (Biến đổi Hilbert hữu hạn của các đa thức Chebyshev) {lean="none: thư viện có các đa thức T và U, nhưng không có tích phân theo nghĩa giá trị chính"}
 Với $-1 < x < 1$,
-$$ \frac1\pi \operatorname{PV} \int_{-1}^1 \frac{T_n(t)}{\sqrt{1 - t^2}} \, \frac{dt}{t - x} = U_{n-1}(x) \quad (n \ge 0) , \qquad \frac1\pi \operatorname{PV} \int_{-1}^1 \sqrt{1 - t^2} \, U_{n-1}(t) \, \frac{dt}{t - x} = -T_n(x) \quad (n \ge 1) . $$ {#eq:siec-chebyshev}
+$$ \begin{aligned} \frac1\pi \operatorname{PV} \int_{-1}^1 \frac{T_n(t)}{\sqrt{1 - t^2}} \, \frac{dt}{t - x} &= U_{n-1}(x) \quad (n \ge 0) , \\ \frac1\pi \operatorname{PV} \int_{-1}^1 \sqrt{1 - t^2} \, U_{n-1}(t) \, \frac{dt}{t - x} &= -T_n(x) \quad (n \ge 1) . \end{aligned} $$ {#eq:siec-chebyshev}
 :::
 
 ::: proof

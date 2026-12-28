@@ -19,7 +19,7 @@ Let $r$ be the rotation of order 8 in $D_8$ and $s$ a reflection. The group has 
 $$
 \langle s \rangle \trianglelefteq \langle r^4, s \rangle \trianglelefteq \langle r^2, s \rangle \trianglelefteq D_8
 $$ {#eq:gfit-d8}
-with the orders 2, 4, 8 and 16. Each group has index 2 in the next one, so each step is normal. The first group is not normal in $D_8$, because $rsr^{-1} = r^2s$. It needs all three steps. The program of this chapter goes through the 19 subgroups of $D_8$. Seven of them are normal, four of order 4 need two steps, and the eight reflections need three steps, see @fig:gfit-subnormal.
+with the orders 2, 4, 8 and 16. Each group has index 2 in the next one, so each step is normal. The first group is not normal in $D_8$, because $rsr^{-1} = r^2s$. It needs all three steps. The program of this chapter goes through the 19 subgroups of $D_8$. Seven of them are normal, four of order 4 need two steps, and the eight that a reflection generates need three steps, see @fig:gfit-subnormal.
 :::
 
 ::: figure fig:gfit-subnormal {fig=a15-gfit-subnormal width=0.85}
