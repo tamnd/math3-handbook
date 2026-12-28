@@ -1,0 +1,5 @@
+title: "The O'Nan-Scott theorem"
+budget: 42
+concepts: [subdirect-product, goursat-lemma, full-diagonal-subgroup, diagonal-type-group, product-action, twisted-wreath-product, onan-scott-theorem, quasiprimitive-group]
+figures: [a15-onan-opening, a15-onan-socle, a15-onan-goursat, a15-onan-diagonal, a15-onan-product, a15-onan-regular-top, a15-onan-twisted, a15-onan-types, a15-onan-degrees]
+sources: [aschbacherscott1985, baddeley1993, basile2001, burnside1895, cameron1981, cameron1999, coutts2011, dixon1996, evdokimov2005, fawcett2021, goursat1889, jordan1870, kovacs1986, kovacs1988, liebeck1987, liebeck1988, mathlib2026, neumann1963, oeisa000019, praeger1990, praeger1993, praegerschneider2015, praegerschneider2018, scott1980]

@@ -6627,6 +6627,8 @@ symbols:
         meaning: 'the Wronskian f g'' - f'' g of two functions, as W(f, g)'
       - scope: F13/08-fragments
         meaning: 'the statement that the walk of Hardy from \hat{\omega}^a ends for each number, as W(a)'
+      - scope: A15/10-onan-scott
+        meaning: 'the largest diagonal group, the normalizer of T^k in the symmetric group of the cosets of the standard diagonal, as W(T, k)'
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -7520,6 +7522,8 @@ symbols:
         meaning: 'a cheapest spanning tree'
       - scope: N15/03-domains-of-holomorphy
         meaning: 'the Hartogs triangle, the points (z, w) with \lvert z \rvert < \lvert w \rvert < 1'
+      - scope: A15/10-onan-scott
+        meaning: 'a nonabelian simple group, one of the k isomorphic factors of the socle'
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -21376,3 +21380,11 @@ symbols:
     meaning: 'the right adjoint of the derived direct image under a proper morphism f'
     concept: grothendieck-duality
     volume: G14
+  # A15 Finite Group Theory, Chapter 10
+  - latex: '[t_1, \dots, t_k]'
+    meaning: 'the coset of (t_1, \dots, t_k) of the standard diagonal of T^k, a point of a group of diagonal type'
+    volume: A15
+  - latex: 'T \wr_\varphi K'
+    meaning: 'the twisted wreath product of T by K with respect to a homomorphism \varphi from a subgroup of K to Aut(T)'
+    concept: twisted-wreath-product
+    volume: A15
