@@ -75,7 +75,7 @@ Có $(q^4 - 1)/(q - 1) = (q + 1)(q^2 + 1)$ điểm, và tất cả đều đẳn
 ::: solution exr:liet-dihedral
 *Loại $+$.* Cho $Q = xy$. Một phép đẳng cự hoán vị hai đường thẳng mà trên đó $Q$ bằng 0. Vậy nó là $r_c \colon (x, y) \mapsto (cx, c^{-1}y)$ hoặc $(x, y) \mapsto (cy, c^{-1}x)$. Các $r_c$ tạo thành một nhóm cyclic cấp $q - 1$, đẳng cấu với $\mathbb{F}_q^\times$. Với ánh xạ thứ hai $s$ khi $c = 1$, ta có $s^2 = 1$ và $sr_cs = r_c^{-1}$. Vậy nhóm này là nhóm nhị diện cấp $2(q - 1)$.
 
-*Loại $-$.* Theo chứng minh của @thm:liet-orders, các phép đẳng cự của $\mathbb{F}_{q^2}$ với $N$ là các ánh xạ $z \mapsto cz$ và $z \mapsto c\bar z$ với $N(c) = 1$. Các ánh xạ thuộc loại thứ nhất tạo thành một nhóm cyclic cấp $q + 1$. Với $s(z) = \bar z$, ta được $s(c\,s(z)) = \bar cz = c^{-1}z$.
+*Loại $-$.* Theo chứng minh của @thm:liet-orders, các phép đẳng cự của $\mathbb{F}_{q^2}$ với $N$ là các ánh xạ $z \mapsto cz$ và $z \mapsto c\bar z$ với $N(c) = 1$. Các ánh xạ nêu trước tạo thành một nhóm cyclic cấp $q + 1$. Với $s(z) = \bar z$, ta được $s(c\,s(z)) = \bar cz = c^{-1}z$.
 
 Nhóm $\mathrm{O}_2^+(3)$ có cấp 4. Nó là nhóm bốn Klein, vì $r_{-1}$ và $s$ giao hoán với nhau.
 :::
@@ -124,7 +124,7 @@ $$
 :::
 
 ::: solution exr:liet-psu32
-1. Có $63/3 = 21$ điểm, và 9 điểm trong số đó đẳng hướng theo @lem:liet-isotropic-count. Vậy 12 điểm còn lại không đẳng hướng. Cho $\langle u \rangle$ là một trong các điểm này. Mặt phẳng $\{u\}^\perp$ không suy biến. Nó có 5 điểm, và $(2^2 - 1)(2 + 1)/3 = 3$ điểm trong số đó đẳng hướng. Cho $\langle y \rangle$ là một trong hai điểm còn lại. Các điểm của $\{u\}^\perp$ trực giao với $y$ chỉ gồm một điểm, và điểm này không đẳng hướng, vì mặt phẳng không suy biến. Vậy đó là điểm còn lại kia. Do đó $\langle u \rangle$ nằm trong đúng một bộ ba, và có $12/3 = 4$ bộ ba.
+1. Có $63/3 = 21$ điểm, và 9 điểm trong số đó đẳng hướng theo @lem:liet-isotropic-count. Vậy 12 điểm còn lại không đẳng hướng. Cho $\langle u \rangle$ là một trong các điểm này. Mặt phẳng $\{u\}^\perp$ không suy biến. Nó có 5 điểm, và $(2^2 - 1)(2 + 1)/3 = 3$ điểm trong số đó đẳng hướng. Cho $y$ là một trong hai điểm còn lại. Các điểm của $\{u\}^\perp$ trực giao với $y$ chỉ gồm một điểm, và điểm này không đẳng hướng, vì mặt phẳng không suy biến. Vậy đó là điểm còn lại kia. Do đó $\langle u \rangle$ nằm trong đúng một bộ ba, và có $12/3 = 4$ bộ ba.
 2. Cấp là $216/3 = 72$. Nhóm $G = \mathrm{SU}_3(2)$ hoán vị bốn bộ ba. Điều này cho một đồng cấu $G \to S_4$ với hạt nhân $K$. Nhóm $K$ hoán vị ba điểm của bộ ba thứ nhất, và ta được một đồng cấu $K \to S_3$. Trong một cơ sở gồm các vectơ của ba điểm này, các phần tử của hạt nhân $L$ của nó là các ma trận chéo. Vậy $L$ là nhóm abel. Các nhóm $S_3$ và $S_4$ cùng các nhóm con của chúng giải được theo @thm:solv-sn và @thm:solv-closure. Vậy $K$ và $G$ giải được, và nhóm thương $\mathrm{PSU}_3(2)$ cũng giải được.
 :::
 
@@ -186,7 +186,7 @@ Chương trình của chúng tôi lấy sáu phép đẳng cự ngẫu nhiên, c
 
 *Các công thức.* Cho $x$ là một điểm đẳng hướng, và cho $\ell$ là số phần tử của trường. Gọi $P$ là số điểm đẳng hướng của không gian $x^\perp/x$ có số chiều $n - 2$. Khi đó có $\ell P$ điểm thẳng hàng với $x$ và khác $x$. Thật vậy, mỗi mặt phẳng hoàn toàn đẳng hướng đi qua $x$ cho một điểm đẳng hướng của $x^\perp/x$ và chứa $\ell$ điểm khác $x$. Mỗi điểm $y$ không thẳng hàng với $x = \langle e \rangle$ chứa đúng một $f$ sao cho $(e, f)$ là một cặp hyperbolic. Vậy số các điểm này là $J$ trong @lem:liet-isotropic-count, tức là $q^{2m-1}$ với $\mathrm{Sp}_{2m}(q)$, $q^{2n-3}$ với $\mathrm{GU}_n(q)$ và $q^{n-2}$ với các nhóm trực giao. Ví dụ, $\mathrm{GU}_5(2)$ cho $4 \cdot 9 = 36$ và $2^7 = 128$.
 
-*Các quỹ đạo.* Theo @thm:liet-witt, nhóm bắc cầu trên các cặp thuộc mỗi loại trong hai loại này. Điều kiện bổ sung của định lý được thỏa mãn, vì một cặp hyperbolic sinh ra một mặt phẳng mà trên đó $B$ có căn 0, và một mặt phẳng hoàn toàn đẳng hướng cắt $V^\perp$ chỉ tại 0.
+*Các quỹ đạo.* Theo @thm:liet-witt, nhóm bắc cầu trên các cặp thuộc mỗi trường hợp trong hai trường hợp này. Điều kiện bổ sung của định lý được thỏa mãn, vì một cặp hyperbolic sinh ra một mặt phẳng mà trên đó $B$ có căn 0, và một mặt phẳng hoàn toàn đẳng hướng cắt $V^\perp$ chỉ tại 0.
 
 *Ít hơn ba quỹ đạo.* Điều này xảy ra nếu $P = 0$, tức là nếu chỉ số Witt là 1: với $\mathrm{Sp}_2(q)$, $\mathrm{GU}_2(q)$, $\mathrm{GU}_3(q)$, $\mathrm{O}_2^+(q)$, $\mathrm{O}_3(q)$ và $\mathrm{O}_4^-(q)$. Khi đó nhóm là 2-bắc cầu trên các điểm đẳng hướng.
 :::
