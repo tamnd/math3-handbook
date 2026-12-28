@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198.86pt" height="150.11pt" viewBox="0 0 198.86 150.11">
-<!-- figure g24-tcc-pedal from figs/G24/g24-tcc-pedal.py, function pedal; no label -->
-<metadata id="m3-figure">{"name": "g24-tcc-pedal", "source": "figs/G24/g24-tcc-pedal.py", "function": "pedal", "labels": [], "sha256": "abd6dc449c7a3fd5c1e45aae4301606a6ac92385b36eddf7f5301a8bd13429d3", "alt": "A triangle ABC and a point P inside it. Segments from P meet BC, CA, AB at right angles in P_a, P_b, P_c, and these three feet form the pedal triangle, drawn in colour. A dashed circle with the diameter PA passes through P_b and P_c."}</metadata>
+<!-- figure g24-tcc-pedal from figs/G24/g24-tcc-pedal.py, function pedal; fig:tcc-pedal -->
+<metadata id="m3-figure">{"name": "g24-tcc-pedal", "source": "figs/G24/g24-tcc-pedal.py", "function": "pedal", "labels": ["fig:tcc-pedal"], "sha256": "abd6dc449c7a3fd5c1e45aae4301606a6ac92385b36eddf7f5301a8bd13429d3", "alt": "A triangle ABC and a point P inside it. Segments from P meet BC, CA, AB at right angles in P_a, P_b, P_c, and these three feet form the pedal triangle, drawn in colour. A dashed circle with the diameter PA passes through P_b and P_c."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

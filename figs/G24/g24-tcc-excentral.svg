@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208.07pt" height="222.8pt" viewBox="0 0 208.07 222.8">
-<!-- figure g24-tcc-excentral from figs/G24/g24-tcc-excentral.py, function excentral; no label -->
-<metadata id="m3-figure">{"name": "g24-tcc-excentral", "source": "figs/G24/g24-tcc-excentral.py", "function": "excentral", "labels": [], "sha256": "cfd84fd67ac55cb23ee22b6207d6a14a347710a9ae8d4530395143af5c491401", "alt": "A triangle ABC and the larger triangle of its excentres I_a, I_b, I_c. The vertex A lies on the side I_b I_c, B on I_c I_a and C on I_a I_b. The lines from I_a through A, from I_b through B and from I_c through C meet at the incentre I, at right angles to the sides. The circumcircle of ABC passes through the midpoint L of I I_a."}</metadata>
+<!-- figure g24-tcc-excentral from figs/G24/g24-tcc-excentral.py, function excentral; fig:tcc-excentral -->
+<metadata id="m3-figure">{"name": "g24-tcc-excentral", "source": "figs/G24/g24-tcc-excentral.py", "function": "excentral", "labels": ["fig:tcc-excentral"], "sha256": "cfd84fd67ac55cb23ee22b6207d6a14a347710a9ae8d4530395143af5c491401", "alt": "A triangle ABC and the larger triangle of its excentres I_a, I_b, I_c. The vertex A lies on the side I_b I_c, B on I_c I_a and C on I_a I_b. The lines from I_a through A, from I_b through B and from I_c through C meet at the incentre I, at right angles to the sides. The circumcircle of ABC passes through the midpoint L of I I_a."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

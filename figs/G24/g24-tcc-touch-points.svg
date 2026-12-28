@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="223.87pt" height="237.26pt" viewBox="0 0 223.87 237.26">
-<!-- figure g24-tcc-touch-points from figs/G24/g24-tcc-touch-points.py, function touch; no label -->
-<metadata id="m3-figure">{"name": "g24-tcc-touch-points", "source": "figs/G24/g24-tcc-touch-points.py", "function": "touch", "labels": [], "sha256": "f5062389d9c99665d56c82663ad4fd454847f868399a039c27e2e87e4850cf54", "alt": "A triangle ABC with the incircle, centre I, touching BC, CA, AB at D, E, F, and the excircle opposite A, centre I_a, touching BC at D' and the lines CA and AB beyond C and B at E_a and F_a. The midpoint M of BC lies half way between D and D'. Equal strokes mark the equal tangent lengths: AE and AF; BF, BD, CD' and CE_a; CE and BF_a. A dashed line from A passes through I and I_a."}</metadata>
+<!-- figure g24-tcc-touch-points from figs/G24/g24-tcc-touch-points.py, function touch; fig:tcc-touch-points -->
+<metadata id="m3-figure">{"name": "g24-tcc-touch-points", "source": "figs/G24/g24-tcc-touch-points.py", "function": "touch", "labels": ["fig:tcc-touch-points"], "sha256": "f5062389d9c99665d56c82663ad4fd454847f868399a039c27e2e87e4850cf54", "alt": "A triangle ABC with the incircle, centre I, touching BC, CA, AB at D, E, F, and the excircle opposite A, centre I_a, touching BC at D' and the lines CA and AB beyond C and B at E_a and F_a. The midpoint M of BC lies half way between D and D'. Equal strokes mark the equal tangent lengths: AE and AF; BF, BD, CD' and CE_a; CE and BF_a. A dashed line from A passes through I and I_a."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
