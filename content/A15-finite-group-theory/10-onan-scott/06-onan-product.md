@@ -62,7 +62,7 @@ Let $G_x \le J \le G$ and $J \ne G_x$. By @lem:onan-maximal-invariant, applied t
 
 Where did we use the three hypotheses? The commutator needs an element $u \ne 1$ in $L$, so $H$ must not be regular. The last step needs that $K$ is transitive.
 
-The small cases are worth a look. For $l = 1$ the group is $H$ itself, and it may be regular. For $|Y| = 2$ the group $H$ is $1$ or $S_2$. Both are excluded, since $S_2$ is regular on two points. So $S_2 \wr K$, the group of the corners of an $l$-dimensional cube, is never primitive for $l \ge 2$. A corner and the opposite corner form a block.
+The small cases are worth a look. For $l = 1$ the group is $H$ itself, and it may be regular. For $|Y| = 2$ the group $H$ is $1$ or $S_2$. Both are excluded, since $S_2$ is regular on two points. So $S_2 \wr K$, the group on the corners of an $l$-dimensional cube, is never primitive for $l \ge 2$. A corner and the opposite corner form a block.
 
 ## The type
 
@@ -79,7 +79,7 @@ in product action on $Y^l$, and $\operatorname{Soc}(G') = \operatorname{Soc}(H)^
 The socle of a group of diagonal type is never regular, because the point stabilizer in it is $D \cong T$. For almost simple $H$ the condition is an open point here, as we said after @thm:onan-almost-simple. By @thm:onan-product the group $H \wr K$ is itself of product type when $K$ is transitive. For the socle, note that $C_H(\operatorname{Soc}(H)) = 1$ by @prop:onan-embedding, and so $\operatorname{Soc}(H)^l$ has a trivial centralizer in $H \wr K$. A minimal normal subgroup that does not lie in $\operatorname{Soc}(H)^l$ would centralize it. So the socle of $H \wr K$ is a product of simple factors of $\operatorname{Soc}(H)^l$. The product of the remaining factors is normal too, so no factor remains.
 
 ::: example ex:onan-degree-3600 (Two types with the same degree)
-Besides $A_{3600}$ and $S_{3600}$, two other kinds of primitive groups have the degree $3600 = 60^2$.
+Besides $A_{3600}$ and $S_{3600}$, here are two other kinds of primitive groups of degree $3600 = 60^2$.
 
 - The group $A_5^3 \rtimes \mathbb{Z}/3$ of @ex:onan-cube is of diagonal type. Its points are the pairs $(x, y)$ of elements of $A_5$. The socle is $A_5^3$, and the stabilizer of a point in the socle is isomorphic to $A_5$.
 - Let $H = A_5 \times A_5$ on the 60 elements of $A_5$. It is primitive and not regular, so $H \wr S_2$ is primitive on 3600 points. It is of product type. The socle is $A_5^4$, and the stabilizer of a point in the socle is isomorphic to $A_5 \times A_5$.

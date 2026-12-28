@@ -1,0 +1,11 @@
+# The labels of figs/A15/a15-onan-types.py in Vietnamese.
+'$N$ is abelian?': '$N$ abel?'
+'yes': 'có'
+'no': 'không'
+'affine': 'afin'
+'almost simple': 'hầu đơn'
+'twisted wreath': 'tích vòng hoa xoắn'
+'diagonal': 'đường chéo'
+'product': 'tích'
+alt:
+  a15-onan-types: 'Một cây quyết định với bốn câu hỏi trong các hộp, hộp này nằm dưới hộp kia trên một đường đi xuống về bên phải. Các câu hỏi là: N abel, k = 1, N_x = 1, và N_x đẳng cấu với T. Từ mỗi hộp, một mũi tên có chữ "có" đi xuống bên trái tới một kiểu: afin, hầu đơn, tích vòng hoa xoắn, đường chéo. Mũi tên có chữ "không" đi xuống bên phải tới câu hỏi tiếp theo, và từ câu hỏi cuối cùng tới kiểu tích.'
