@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A15-finite-group-theory/11-cfsg-classification/solutions.md
-source_hash: "c2242726"
+source_hash: "68b7ddfb"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cfsg-mathieu
-1. Trong trường hợp thứ hai. Vì $G$ là 2-bắc cầu, $G_x$ bắc cầu trên $X \setminus \{x\}$, nên mỗi $a \in G$ nằm ngoài $G_x$ đều thuộc $G_x\,g\,G_x$. Không có điều này, các phần tử $hah$ có thể nằm ngoài $M$.
+1. Trong trường hợp thứ hai. Vì $G$ là 2-bắc cầu, $G_x$ bắc cầu trên $X \setminus \{x\}$, nên mỗi $a \in G$ nằm ngoài $G_x$ đều thuộc $G_x\,g\,G_x$. Không có điều này, các phần tử $hah$ có thể nằm ngoài tập hợp $D = G \cup GhG$ của chứng minh.
 2. Có $95040/(12 \cdot 11) = 720$ phần tử. Chúng tạo thành một nhóm đẳng cấu với $M_{10}$.
 3. Nhóm con ổn định của một điểm trong $M_{11}$ là $M_{10}$, và nó không phải là nhóm đơn. Nó có một nhóm con $\mathrm{PSL}_2(9)$ với chỉ số 2.
 :::

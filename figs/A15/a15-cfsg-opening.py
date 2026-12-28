@@ -55,7 +55,7 @@ def opening(c):
     for k, n in enumerate(others):
         c.point((x(n), low), color="accent")
         c.text((x(n), low), str(n), pos="above" if k in (0, 1, 3) else "below", size="footnotesize", color="accent", gap=3.5)
-    c.arrow((x(50), axis), (x(LIMIT) + 0.12, axis), width=0.6)
+    c.arrow((x(50), axis), (x(LIMIT) + 0.05, axis), width=0.6)
     for e in range(2, 7):
         c.tick((x(10 ** e), axis))
         c.text((x(10 ** e), axis), f"$10^{e}$", pos="below", size="footnotesize", gap=3.5)

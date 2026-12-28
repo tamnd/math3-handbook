@@ -17,7 +17,7 @@ title: Solutions
 :::
 
 ::: answer chk:cfsg-mathieu
-1. In the second case. As $G$ is 2-transitive, $G_x$ is transitive on $X \setminus \{x\}$, and so each $a \in G$ outside $G_x$ is in $G_x\,g\,G_x$. Without this the elements $hah$ could lie outside $M$.
+1. In the second case. As $G$ is 2-transitive, $G_x$ is transitive on $X \setminus \{x\}$, and so each $a \in G$ outside $G_x$ is in $G_x\,g\,G_x$. Without this the elements $hah$ could lie outside the set $D = G \cup GhG$ of the proof.
 2. There are $95040/(12 \cdot 11) = 720$. They form a group isomorphic to $M_{10}$.
 3. The stabilizer of a point in $M_{11}$ is $M_{10}$, and it is not simple. It has a subgroup $\mathrm{PSL}_2(9)$ of index 2.
 :::

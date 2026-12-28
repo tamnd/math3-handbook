@@ -1,7 +1,7 @@
 ---
 title: "Phân loại các nhóm đơn hữu hạn"
 source: content/A15-finite-group-theory/11-cfsg-classification/index.md
-source_hash: "10e665eb"
+source_hash: "217f69a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Học xong chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ Chương 1, bạn cần các nhóm bắc cầu bội (@lem:prim-one-point-more, @prop:prim-pgl2), và các sự kiện rằng một nhóm 2-bắc cầu là nguyên thủy và các nhóm con chuẩn tắc của nó bắc cầu (@prop:prim-two-transitive, @thm:prim-normal-transitive). Bạn cũng cần tâm hóa tử và nhóm con chuẩn tắc chính quy (@thm:prim-centralizer, @thm:prim-regular-normal, @prop:prim-simple-stabilizer) cùng phép tìm kiếm của @alg:prim-giant. Từ Chương 8 và Chương 9 có các nhóm $\mathrm{PSL}_n(q)$ (@lem:pslq-points, @thm:pslq-orders, @thm:pslq-simple, @prop:pslq-20160), các đẳng cấu giữa những nhóm nhỏ (@thm:pslq-168, @thm:pslq-isomorphisms, @thm:liet-a8) và bảng các họ, @thm:liet-table.
+Từ Chương 1, bạn cần các nhóm bắc cầu bội (@lem:prim-one-point-more, @prop:prim-pgl2), và các sự kiện rằng một nhóm 2-bắc cầu là nguyên thủy và các nhóm con chuẩn tắc không tầm thường của nó bắc cầu (@prop:prim-two-transitive, @thm:prim-normal-transitive). Bạn cũng cần tâm hóa tử và nhóm con chuẩn tắc chính quy (@thm:prim-centralizer, @thm:prim-regular-normal, @prop:prim-simple-stabilizer) cùng phép tìm kiếm của @alg:prim-giant. Từ Chương 8 và Chương 9 có các nhóm $\mathrm{PSL}_n(q)$ (@lem:pslq-points, @thm:pslq-orders, @thm:pslq-simple, @prop:pslq-20160), các đẳng cấu giữa những nhóm nhỏ (@thm:pslq-168, @thm:pslq-isomorphisms, @thm:liet-a8) và bảng các họ, @thm:liet-table.
 
 Một số chỗ dùng một sự kiện từ một chương khác. Đó là các 2-nhóm có đúng một phép đối hợp (@thm:pgrp-unique-subgroup), ba kết quả về các cấp nhỏ và các nhóm con Sylow cyclic (@cor:tnsf-smallest-prime, @cor:tnsf-eight-or-twelve, @eq:tnsf-survivors), và nhóm $M_{10}$ (@ex:gfit-a6). Mục 11.7 nhắc đến @thm:onan-scott và @exr:onan-two-transitive. Các từ thành phần, giả thuyết Schreier và hệ fusion lấy từ các Mục 7.5, 7.7 và 5.8, còn Mục 6.8 phát biểu định lý cấp lẻ.
 

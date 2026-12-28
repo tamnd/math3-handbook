@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.89pt" height="136.02pt" viewBox="0 0 380.89 136.02">
 <!-- figure a15-cfsg-opening from figs/A15/a15-cfsg-opening.py, function opening; fig:cfsg-opening -->
-<metadata id="m3-figure">{"name": "a15-cfsg-opening", "source": "figs/A15/a15-cfsg-opening.py", "function": "opening", "labels": ["fig:cfsg-opening"], "sha256": "64262660d789d4b1b72ac74c2e09e55648bd6af9fb495bae87c88e42daad8ee4", "alt": "Ba hàng chấm phía trên một đường nằm ngang có thang logarit và các vạch tại 100, 1000, 10000, 100000 và 1000000. Hàng trên, thay phiên, có năm chấm với các tên từ A_5 đến A_9. Hàng giữa, ma trận, có 46 chấm nằm sát nhau ở bên phải. Hàng dưới, còn lại, có năm chấm với các số 7920, 95040, 175560, 443520 và 604800. Một đường nét đứt thẳng đứng tại 20160 nối chấm của A_8 với một chấm ở hàng giữa, chấm này có tên PSL_3(4)."}</metadata>
+<metadata id="m3-figure">{"name": "a15-cfsg-opening", "source": "figs/A15/a15-cfsg-opening.py", "function": "opening", "labels": ["fig:cfsg-opening"], "sha256": "aa0cc2c256f835adc6271301c97b65ccb0f3a7d50c879e71238776a26233120b", "alt": "Ba hàng chấm phía trên một đường nằm ngang có thang logarit và các vạch tại 100, 1000, 10000, 100000 và 1000000. Hàng trên, thay phiên, có năm chấm với các tên từ A_5 đến A_9. Hàng giữa, ma trận, có 46 chấm nằm sát nhau ở bên phải. Hàng dưới, còn lại, có năm chấm với các số 7920, 95040, 175560, 443520 và 604800. Một đường nét đứt thẳng đứng tại 20160 nối chấm của A_8 với một chấm ở hàng giữa, chấm này có tên PSL_3(4)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -132,27 +132,17 @@
 </g>
 </g>
 <clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 71 115 L 375.89 115 L 375.89 116 L 71 116 Z M 71 115 "/>
-</clipPath>
-<clipPath id="clip-1">
-<path clip-rule="nonzero" d="M 375 114 L 375.89 114 L 375.89 117 L 375 117 Z M 375 114 "/>
-</clipPath>
-<clipPath id="clip-2">
-<path clip-rule="nonzero" d="M 367 106 L 375.89 106 L 375.89 125 L 367 125 Z M 367 106 "/>
+<path clip-rule="nonzero" d="M 362 106 L 375.89 106 L 375.89 125 L 362 125 Z M 362 106 "/>
 </clipPath>
 </defs>
 <path fill="none" stroke-width="0.598" stroke="#c9ced6" stroke-miterlimit="10" d="M 72.29 -23.61 L 373.81 -23.61 " transform="matrix(0.993, 0, 0, -0.993, -0.429, 2.538)"/>
 <path fill="none" stroke-width="0.598" stroke="#c9ced6" stroke-miterlimit="10" d="M 72.29 -53.66 L 373.81 -53.66 " transform="matrix(0.993, 0, 0, -0.993, -0.429, 2.538)"/>
 <path fill="none" stroke-width="0.598" stroke="#c9ced6" stroke-miterlimit="10" d="M 72.29 -83.68 L 373.81 -83.68 " transform="matrix(0.993, 0, 0, -0.993, -0.429, 2.538)"/>
 <path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 254.92 -23.61 L 254.92 -53.66 " transform="matrix(0.993, 0, 0, -0.993, -0.429, 2.538)"/>
+<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 72.29 -113.73 L 374.71 -113.73 " transform="matrix(0.993, 0, 0, -0.993, -0.429, 2.538)"/>
+<path fill="#1f2328" d="M 373.38 115.45 L 370.95 114.57 L 371.75 115.45 L 370.95 116.34 Z M 373.38 115.45 "/>
 <g clip-path="url(#clip-0)">
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 72.29 -113.73 L 379.7 -113.73 " transform="matrix(0.993, 0, 0, -0.993, -0.429, 2.538)"/>
-</g>
-<g clip-path="url(#clip-1)">
-<path fill="#1f2328" d="M 378.33 115.45 L 375.9 114.57 L 376.71 115.45 L 375.9 116.34 Z M 378.33 115.45 "/>
-</g>
-<g clip-path="url(#clip-2)">
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.993, 0, 0, -0.993, 374.913, 115.452)"/>
+<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.993, 0, 0, -0.993, 369.96, 115.452)"/>
 </g>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 93.37 -115.23 L 93.37 -112.25 " transform="matrix(0.993, 0, 0, -0.993, -0.429, 2.538)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 163.48 -115.23 L 163.48 -112.25 " transform="matrix(0.993, 0, 0, -0.993, -0.429, 2.538)"/>
