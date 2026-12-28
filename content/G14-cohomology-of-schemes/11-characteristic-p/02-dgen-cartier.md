@@ -93,7 +93,7 @@ Third, let $\mathfrak{q} \subset B$ be the prime ideal over $\mathfrak{r} \subse
 Now $\Omega^i_{B/k} = B \otimes_A \Omega^i_{A/k} = B' \otimes_{A'} \Omega^i_{A/k}$. The differential of $\Omega^\bullet_{B/k}$ is linear over $B'$, so it is $1 \otimes d$. The ring $B'$ is flat over $A'$. Hence the cohomology of $\Omega^\bullet_{B/k}$ is $B' \otimes_{A'} H^i(\Omega^\bullet_{A/k})$. Also $\Omega^i_{B'/k} = B' \otimes_{A'} \Omega^i_{A'/k}$. Both $C^{-1}$ for $B$ and $1 \otimes C^{-1}$ for $A$ respect products and send $dz_\nu'$ to $[z_\nu^{p-1}\,dz_\nu]$. So they are equal, and by step 3 they are isomorphisms.
 :::
 
-The proof shows a little more. The ring $A$ is free over $A'$ with the basis of all $z_1^{e_1}\cdots z_n^{e_n}$ with $0 \leq e_\nu < p$. So for $X$ of pure dimension $n$ the sheaf $F_\ast\mathcal{O}_X$ is locally free of rank $p^n$ over $\mathcal{O}_{X'}$. Katz proves the theorem for a smooth scheme over any base scheme of characteristic $p$ [@katz1970, Theorem 7.2].
+The proof shows a little more. The ring $A$ is free over $A'$ with the basis of all $z_1^{e_1}\cdots z_n^{e_n}$ with $0 \leq e_\nu < p$. So for $X$ of pure dimension $n$ the sheaf $F_\ast\mathcal{O}_X$ is locally free of rank $p^n$ over $\mathcal{O}_{X'}$. Katz proves the theorem for a smooth scheme over any base scheme of characteristic $p$ [@katz1970, Theorem 7.2]. We do not prove this and do not use it.
 
 For a closed form $\omega$ of degree $1$ we write $C(\omega)$ for the image of its class. Then $C(\omega) = 0$ if and only if $\omega$ is locally exact, and
 $$ C(y^p\omega) = y'\,C(\omega) , \qquad C(y^{p-1}\,dy) = dy' . $$ {#eq:dgen-cartier-rules}

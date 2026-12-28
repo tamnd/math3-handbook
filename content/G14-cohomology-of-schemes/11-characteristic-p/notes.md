@@ -14,7 +14,7 @@ Katz proves Cartier's theorem in a paper of 1970 [@katz1970, Theorem 7.2]. He fo
 
 The volume on complex geometry (G15) treats Hodge theory and the symmetry $h^{i,j} = h^{j,i}$. The volume on elliptic curves (T4) counts points and treats supersingular curves. The one on local fields (T5) has Witt vectors of every length.
 
-Prismatic cohomology is a theory of a more general kind. By the abstract of the paper of Bhatt and Scholze it specializes to most known integral $p$-adic cohomology theories [@bhattscholze2022]. Antieau, Bhatt and Mathew study related sequences in Hochschild homology. They show that these need not degenerate in characteristic $p$ [@antieaubhattmathew2021]. The paper of Deligne and Illusie leaves open what a lift gives in dimension greater than $p$ (Remark 2.6 (iii)). Petrov found smooth projective schemes of dimension $p + 1$ with a lift whose spectral sequence does not degenerate [@petrov2023].
+Prismatic cohomology is a theory of a more general kind. By the abstract of the paper of Bhatt and Scholze it specializes to most known integral $p$-adic cohomology theories [@bhattscholze2022]. Antieau, Bhatt and Mathew study related sequences in Hochschild homology. They show that these need not degenerate in characteristic $p$ [@antieaubhattmathew2021]. The paper of Deligne and Illusie leaves open what a lift gives in dimension greater than $p$ (Remark 2.6 (iii)). The examples of Petrov in @rem:dgen-any-dimension answer this question.
 
 Mathlib has Witt vectors and their truncations of each length [@mathlib2026]. We did not find the complex of forms on a scheme there in the version of November 2026.
 

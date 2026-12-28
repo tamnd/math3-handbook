@@ -137,7 +137,7 @@ The morphism $F$ is a homeomorphism. So the hypercohomology of $F_\ast\Omega^\bu
 :::
 
 ::: remark rem:dgen-any-dimension (Larger dimensions)
-Let $X$ be smooth and proper with a lift, of any dimension. The maps $\Phi^i$ with $i < p$ still exist. The cone of their sum has no cohomology sheaves in the degrees less than $p$, so @eq:dgen-equality holds for all $m < p$. Deligne and Illusie also show degeneration for $\dim X = p$ [@deligneillusie1987, Corollary 2.4]. In dimension $p + 1$ it can fail, even with a lift: Petrov found smooth projective examples [@petrov2023, abstract].
+Let $X$ be smooth and proper with a lift, of any dimension. The maps $\Phi^i$ with $i < p$ still exist. The cone of their sum has no cohomology sheaves in the degrees less than $p$, so @eq:dgen-equality holds for all $m < p$. Deligne and Illusie also show degeneration for $\dim X = p$ [@deligneillusie1987, Corollary 2.4]. In dimension $p + 1$ it can fail, even with a lift: Petrov found smooth projective examples [@petrov2023, abstract]. We do not prove these two results.
 :::
 
 ::: example ex:dgen-surfaces (Curves and surfaces)

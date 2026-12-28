@@ -10,7 +10,7 @@ The rows $0$ to $5$ of Pascal's triangle. The four inner numbers of row $5$ are 
 
 This chapter uses both facts for schemes. By the first one the $p$th power of functions is a morphism $F$ from a scheme $X$ over a field of characteristic $p$ to a second scheme $X'$. Cartier's theorem says that the cohomology sheaves of the complex of forms on $X$ are the sheaves of forms on $X'$. The quotients of the second fact are the coefficients of a polynomial $P$. It gives the addition in a ring $W_2(k)$ of numbers modulo $p^2$, and with it a division by $p$.
 
-The main theorem is due to Deligne and Illusie. If $X$ is smooth of dimension less than $p$ and has a version modulo $p^2$, then the complex of forms is a direct sum of its cohomology sheaves. For proper $X$ it follows that the Hodge-to-de Rham spectral sequence degenerates. Then we go back to characteristic $0$. A smooth proper scheme there has reductions modulo almost all primes. Its Hodge numbers are those of the reductions, so its spectral sequence degenerates too. The same method proves the vanishing theorem of Kodaira, Akizuki and Nakano.
+The main theorem is due to Deligne and Illusie. If $X$ is smooth of dimension less than $p$ and has a version modulo $p^2$, then the complex of forms is a direct sum of its cohomology sheaves. For proper $X$ it follows that the Hodge-to-de Rham spectral sequence degenerates. A smooth proper scheme in characteristic $0$ has reductions with the same Hodge numbers, so its spectral sequence degenerates too. The same method proves the vanishing theorem of Kodaira, Akizuki and Nakano.
 
 ## Goals
 

@@ -109,7 +109,7 @@ The entry for $\Omega^2(3) \cong \mathcal{O}$ has $i + j = 2 = n$. So we cannot 
 
 ## What can fail in characteristic p
 
-Without a lift both theorems fail for surfaces. Mumford found smooth projective surfaces with global $1$-forms that are not closed [@deligneillusie1987, Remark 2.6 (i)]. Then $d_1 \neq 0$. Raynaud and Szpiro constructed smooth projective surfaces with an ample sheaf $\mathcal{L}$ and $H^1(X, \mathcal{L}^{-1}) \neq 0$ [@deligneillusie1987, Remark 2.10 (ii)]. We know these examples only from the report of Deligne and Illusie. By our theorems such surfaces have no lift to $W_2(k)$ for $p \geq 3$.
+Without a lift both theorems fail for surfaces. Mumford found smooth projective surfaces with global $1$-forms that are not closed [@deligneillusie1987, Remark 2.6 (i)]. Then $d_1 \neq 0$. Raynaud and Szpiro constructed smooth projective surfaces with an ample sheaf $\mathcal{L}$ and $H^1(X, \mathcal{L}^{-1}) \neq 0$ [@deligneillusie1987, Remark 2.10 (ii)]. We do not construct these examples here, and we know them only from the report of Deligne and Illusie. By our theorems such surfaces have no lift to $W_2(k)$ for $p \geq 3$.
 
 ::: check chk:dgen-degeneration
 
