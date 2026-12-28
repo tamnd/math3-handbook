@@ -5456,6 +5456,8 @@ Words that need a choice:
 | e-value; online testing; knockoff method | giá trị e; kiểm định trực tuyến; phương pháp knockoff |
 | pooled variance; signed square root; compact support | phương sai gộp; căn bậc hai có dấu; giá compact |
 | shift (of a law); simulated sample; most powerful test | độ dịch chuyển; mẫu mô phỏng; kiểm định mạnh nhất |
+| wrong model; good center (of a posterior); inner point | mô hình sai; tâm tốt; điểm trong |
+| Bayes factor; random walk; proportion of accepted steps | hệ số Bayes; bước ngẫu nhiên; tỉ lệ bước được chấp nhận |
 
 Terms that the plan homes, by chapter:
 
