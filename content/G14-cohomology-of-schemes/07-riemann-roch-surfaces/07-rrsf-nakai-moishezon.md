@@ -40,6 +40,10 @@ By @thm:sfin-ample $H^1(D, \mathcal{L}^n|_D) = 0$ for all large $n$. So $H^1(\ma
 Let $D \equiv D'$. If $D$ is ample, then $D'$ is ample.
 :::
 
+::: proof
+The numbers $D^2$ and $D \cdot C$ in @thm:rrsf-nakai-moishezon depend only on the class of $D$ in $\operatorname{Num} X$.
+:::
+
 So the ample classes are a subset of $\operatorname{Num} X$. By the criterion a sum of ample divisors is ample: $(D + D') \cdot C > 0$, and $D \cdot D' > 0$ because a multiple of $D'$ is effective. In $\operatorname{Num} X \otimes \mathbb{R}$ they span the *ample cone*.
 
 ## Two ample cones
@@ -47,7 +51,7 @@ So the ample classes are a subset of $\operatorname{Num} X$. By the criterion a 
 ::: example ex:rrsf-ample-cones (Quadric and plane with one point blown up)
 
 1. On the quadric let $C$ be a curve of type $(c, d)$. Some fibre $F$ and some fibre $G$ do not contain $C$, so $d = C \cdot F \geq 0$ and $c = C \cdot G \geq 0$. They are not both $0$, since $\mathcal{O}(1, 1)$ is ample. So $\mathcal{O}(a, b)$ is ample if and only if $a, b > 0$. These conditions are necessary by $b = \mathcal{O}(a, b) \cdot F$ and $a = \mathcal{O}(a, b) \cdot G$. If they hold, then $2ab > 0$ and $ad + bc > 0$.
-2. On $X_1$, the plane with the point $P$ blown up, let $F = L - E$. The strict transforms of the lines through $P$ are the curves in this class, and one goes through each point of $X_1$. We have $F^2 = 0$ and $F \cdot E = 1$. The divisor $D = aL - bE$ is ample if and only if $a > b > 0$. The conditions are necessary, since $D \cdot E = b$ and $D \cdot F = a - b$. Let them hold. Then $D^2 = a^2 - b^2 > 0$. A curve $C \neq E$ in the class $cL - dE$ has $d = C \cdot E \geq 0$, and $c - d = C \cdot F \geq 0$ because some curve of the class $F$ does not contain $C$. So $c > 0$, and $D \cdot C = ac - bd \geq (a - b)c > 0$.
+2. On $X_1$, the plane with the point $P$ blown up, let $F = L - E$. The strict transforms of the lines through $P$ are the curves in this class, and one goes through each point of $X_1$. We have $F^2 = 0$ and $F \cdot E = 1$. The divisor $D = aL - bE$ is ample if and only if $a > b > 0$. The conditions are necessary, since $D \cdot E = b$ and $D \cdot F = a - b$. Let them hold. Then $D^2 = a^2 - b^2 > 0$. A curve $C \neq E$ in the class $cL - dE$ has $d = C \cdot E \geq 0$, and $c - d = C \cdot F \geq 0$ because some curve of the class $F$ does not contain $C$. If $c = 0$, then $d = 0$ and $C \sim 0$, which is impossible for a curve. So $c > 0$, and $D \cdot C = ac - bd \geq (a - b)c > 0$.
 :::
 
 ::: figure fig:rrsf-ample {fig=g14-rrsf-ample width=0.95}

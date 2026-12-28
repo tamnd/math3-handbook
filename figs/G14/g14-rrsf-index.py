@@ -30,9 +30,16 @@ for v in TOUCH:
     q = page(v[0], v[1] - 1e-5 * v[2], v[2] + 1e-5 * v[1])
     assert abs(form(v)) < 1e-9 and abs(p[0] * (q - p)[1] - p[1] * (q - p)[0]) < 1e-8
 
+TAU = np.arcsin(s)                                                   # the angle of the point of contact
+
+
+def arc(a, b):
+    return [(1.9, 1.9 * np.cos(t), 1.9 * np.sin(t)) for t in np.linspace(a, b, 61)]
+
+
 ALT = ("A double cone in space with its point in 0 and a vertical axis. The upper half has the label D squared greater "
        "than 0 and D dot H greater than 0. The arrow H lies inside it. A horizontal plane, the orthogonal space of H, "
-       "meets the cone only in 0. Outside the cone D squared is negative.")
+       "meets the cone only in 0. Hidden parts are dashed. Outside the cone D squared is negative.")
 
 
 @figure("g14-rrsf-index", size=(WIDE, 3.0), alt=ALT)
@@ -43,10 +50,23 @@ def index(c):
         c.region([(0, 0), left, *([sign * page(1.9, 1.9 * np.cos(t), 1.9 * np.sin(t))
                                    for t in np.linspace(np.pi - np.arcsin(-s), np.arcsin(-s), 61)]), right],
                  color=col, k=0.85)
-        c.polyline(rim, color=col, width=1.1)
+        if sign == 1:
+            c.polyline(rim, color=col, width=1.1)
+        else:                                                        # the far arc is behind the lower cone
+            near = [-page(*v) for v in arc(np.pi + TAU, -TAU)]
+            far = [-page(*v) for v in arc(np.pi + TAU, 2 * np.pi - TAU)]
+            c.polyline(near, color=col, width=1.1)
+            c.polyline(far, color=col, width=0.7, dash="dashed")
         for p in (left, right):
             c.segment((0, 0), p, color=col, width=1.1)
-    c.polyline([page(*v) for v in [*PLANE, PLANE[0]]], color="muted", width=0.9)
+    back_right, back_left = page(*PLANE[2]), page(*PLANE[3])
+    c.polyline([back_left, page(*PLANE[0]), page(*PLANE[1]), back_right], color="muted", width=0.9)
+    tip = page(*TOUCH[0])
+    hidden = np.array([back_right[1] * tip[0] / tip[1], back_right[1]])  # the far edge goes behind the upper cone here
+    mirror = hidden * (-1, 1)
+    c.segment(back_left, mirror, color="muted", width=0.9)
+    c.segment(hidden, back_right, color="muted", width=0.9)
+    c.segment(mirror, hidden, color="muted", width=0.7, dash="dashed")
     c.arrow((0, 0), page(*H), color="ink", width=1.3)
     c.label(page(*H), "H", pos="right", size="small")
     c.point((0, 0), color="ink", r=2.2)

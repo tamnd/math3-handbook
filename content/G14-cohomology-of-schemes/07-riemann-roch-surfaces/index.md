@@ -2,7 +2,7 @@
 title: "Riemann-Roch for surfaces"
 ---
 
-For each prime $p$ from $5$ to $47$ and all $a, b$ we count the points of the curve $y^2 = x^3 + ax + b$ over $\mathbb{F}_p$, with its one point at infinity. The numbers fill a band around $p + 1$ of the width $4\sqrt{p}$, and none of them leaves it (@fig:rrsf-weil). Why does the square root of $p$ appear?
+For each prime $p$ from $5$ to $47$ we take all smooth curves $y^2 = x^3 + ax + b$ over $\mathbb{F}_p$ and count their points, with the one point at infinity. The numbers fill a band around $p + 1$ of the width $4\sqrt{p}$, and none of them leaves it (@fig:rrsf-weil). Why does the square root of $p$ appear?
 
 ::: figure fig:rrsf-weil {fig=g14-rrsf-weil width=0.98}
 The numbers of points of all smooth curves $y^2 = x^3 + ax + b$ over $\mathbb{F}_p$, for the primes $5 \leq p \leq 47$. They lie between the two dashed curves $p + 1 \pm 2\sqrt{p}$, and each whole number between them occurs.

@@ -25,4 +25,4 @@ title: Summary
 | $\operatorname{Num} X$ | the group of divisors up to numerical equivalence | @sec:rrsf-index |
 | $\operatorname{NS}(X)$ | the Néron-Severi group | @sec:rrsf-index |
 | $\Gamma_f$ | the graph of a morphism of curves, a curve on their product | @sec:rrsf-weil |
-| $e(X)$ | the number $2 - 4q + 2p_g + h^1(X, \Omega_X)$ | @sec:rrsf-invariants |
+| $e(X)$ | the alternating sum $2\chi(\mathcal{O}_X) - \chi(\Omega_X)$ of the numbers $h^j(X, \Omega_X^i)$ | @sec:rrsf-invariants |

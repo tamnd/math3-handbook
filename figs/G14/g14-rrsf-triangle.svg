@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.01pt" height="117.76pt" viewBox="0 0 380.01 117.76">
 <!-- figure g14-rrsf-triangle from figs/G14/g14-rrsf-triangle.py, function triangle; fig:rrsf-triangle -->
-<metadata id="m3-figure">{"name": "g14-rrsf-triangle", "source": "figs/G14/g14-rrsf-triangle.py", "function": "triangle", "labels": ["fig:rrsf-triangle"], "sha256": "19e95edc2b5134f30d15183d633edea05b0c05f0feb9fbdcf8ecfd02779976d9", "alt": "Left: three lines L, L' and L'' that form a triangle, and a dashed line H that meets each of them in one point. Right: a table of the intersection numbers. Each line has minus 1 with itself and 1 with the two others, so each row has the sum 1, which is the number with H."}</metadata>
+<metadata id="m3-figure">{"name": "g14-rrsf-triangle", "source": "figs/G14/g14-rrsf-triangle.py", "function": "triangle", "labels": ["fig:rrsf-triangle"], "sha256": "a86fd672153f9d0e8cf01710f9627ead7f9c522dedc9afefa5ab3c358428d142", "alt": "Left: three lines L, L' and L'' that form a triangle, and a dashed line, where the plane of H cuts the plane of the triangle. It meets each of the three lines in one point. Right: a table of the intersection numbers. Each line has minus 1 with itself and 1 with the two others, so each row has the sum 1, which is the number with H."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -15,7 +15,7 @@ $$ 1 = H \cdot L = L \cdot L + L' \cdot L + L'' \cdot L = L \cdot L + 1 + 1 , $$
 and $L \cdot L = -1$.
 
 ::: figure fig:rrsf-triangle {fig=g14-rrsf-triangle width=0.95}
-A plane that cuts a smooth cubic surface in three lines. A second plane section $H$, drawn dashed, meets each of the lines in one point. The three numbers in the row of $L$ add up to $H \cdot L = 1$.
+A plane that cuts a smooth cubic surface in three lines. A second plane meets the first one in the dashed line, and its section $H$ meets each of the three lines in one point. The three numbers in the row of $L$ add up to $H \cdot L = 1$.
 :::
 
 How can a curve meet itself in $-1$ points? No set of points has $-1$ elements. But a Euler characteristic can be negative, and this is the way out. For two curves without a common component the number of common points is a Euler characteristic. The formula for it makes sense for any two line bundles, also for a line bundle and itself.

@@ -100,7 +100,7 @@ title: Solutions
 
 1. $\mathcal{O}(L)$ is the pullback of the globally generated sheaf $\mathcal{O}(1)$. Two different lines through $P_1$ have strict transforms on $X_1$ that are disjoint, since they meet $E_1$ in different points. Both are in the class $L - E_1$. So $\mathcal{O}(L - E_1)$ on $X_1$ has two sections without a common zero. On $X_r$ take the pullback.
 2. The classes are $2L + (L - E_1)$, $L + (L - E_1) + (L - E_2)$ and $(L - E_1) + (L - E_2) + (L - E_3)$. A tensor product of globally generated sheaves is globally generated.
-3. The strict transform $M$ of the line has the class $L - E_1 - E_2 - E_3$ and the product $3 - 3 = 0$ with the sheaf. On $M$ the sheaf is globally generated of degree $0$. So it is trivial (@cor:rrcv-sections), its sections on $M$ are constant, and $M$ goes to a point. No other curve $C$ does. From $C \cdot (L - E_i) = 0$ for all $i$ we get $C \neq E_i$, since $E_i \cdot (L - E_i) = 1$. And the image of $C$ lies in a line through $P_i$ for each $i$, so it is the line.
+3. The strict transform $M$ of the line has the class $L - E_1 - E_2 - E_3$ and the product $3 - 3 = 0$ with the sheaf. On $M$ the sheaf is globally generated of degree $0$. So it is trivial (@cor:rrcv-sections), its sections on $M$ are constant, and $M$ goes to a point. No other curve $C$ does. The three numbers $C \cdot (L - E_i)$ are not negative, since these sheaves are globally generated. If $C$ goes to a point, their sum is $0$, so each of them is $0$. We get $C \neq E_i$, since $E_i \cdot (L - E_i) = 1$. And the image of $C$ lies in a line through $P_i$ for each $i$, so it is the line.
 :::
 
 ::: solution exr:rrsf-degree-genus
@@ -138,7 +138,7 @@ Two sections of $\mathcal{O}_X(D)$ with the same divisor differ by a constant (@
 
 1. Let $D = \sum_i M_i$. Two different lines that meet have the product $1$, and $M_i^2 = 2 - d$. So $D^2 = m(2 - d) + m(m - 1) = m(m + 1 - d)$ and $D \cdot H = m$. By @cor:rrsf-hodge-inequality $m^2 \geq d \cdot m(m + 1 - d)$. This is $m(d - 1) \leq d(d - 1)$, so $m \leq d$.
 2. For $m = d$ there is equality, so $dD \equiv dH$. The group $\operatorname{Num} X$ has no torsion, hence $D \equiv H$.
-3. There are at most three of them. If there are three, then $M_1 + M_2 + M_3 \equiv H$ by part 2. On a cubic surface numerical and linear equivalence agree (@thm:cubs-six-points, @ex:rrsf-neron-severi). Each effective divisor in the class of $H$ is cut out by a plane, so the three lines are a plane section.
+3. There are at most three of them. If there are three, then $M_1 + M_2 + M_3 \equiv H$ by part 2. On a cubic surface numerical and linear equivalence agree (@thm:cubs-six-points, @ex:rrsf-neron-severi). Since $H^1(\mathbb{P}^3_k, \mathcal{O}(-2)) = 0$ (@thm:cpsp-cohomology), each section of $\mathcal{O}_X(1)$ comes from a linear form. So each effective divisor in the class of $H$ is cut out by a plane, and the three lines are a plane section.
 :::
 
 ::: solution exr:rrsf-trivial-canonical

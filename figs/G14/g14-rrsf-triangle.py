@@ -27,7 +27,8 @@ assert sum(number(a, b) for a in NAMES for b in NAMES) == 3                     
 POINTS = [meet(*CUT, p, q - p) for p, q in LINES.values()]
 assert min(np.linalg.norm(x - y) for x in POINTS for y in (A, B, C)) > 0.4       # H misses the corners
 
-ALT = ("Left: three lines L, L' and L'' that form a triangle, and a dashed line H that meets each of them in one point. "
+ALT = ("Left: three lines L, L' and L'' that form a triangle, and a dashed line, where the plane of H cuts "
+       "the plane of the triangle. It meets each of the three lines in one point. "
        "Right: a table of the intersection numbers. Each line has minus 1 with itself and 1 with the two others, so each "
        "row has the sum 1, which is the number with H.")
 

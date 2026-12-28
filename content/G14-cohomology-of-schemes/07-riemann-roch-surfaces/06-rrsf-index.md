@@ -50,7 +50,7 @@ Let $H$ be ample and $D$ any divisor on a surface $X$.
 So $\operatorname{Num} X \otimes \mathbb{R}$ has one positive direction (@fig:rrsf-index). The classes with $D^2 > 0$ form a cone with two halves, and $D \cdot H$ is positive on one half and negative on the other. By @cor:rrsf-effective each divisor with its class in the first half has an effective multiple.
 
 ::: figure fig:rrsf-index {fig=g14-rrsf-index width=0.95}
-The cone $D^2 = 0$ in a space $\operatorname{Num} X \otimes \mathbb{R}$ of dimension $3$. The class $H$ is inside one half. The plane $H^\perp$ meets the cone only in $0$, and all its other classes have negative squares.
+The cone $D^2 = 0$ in a space $\operatorname{Num} X \otimes \mathbb{R}$ of dimension $3$. The class $H$ is inside one half. The plane $H^\perp$ meets the cone only in $0$, and all its other classes have negative squares. The dashed parts are hidden.
 :::
 
 ::: example ex:rrsf-index (One positive square)
@@ -74,7 +74,7 @@ We state this theorem and do not prove it. It is Theorem 2 on page 145 of [@nero
 For some surfaces we can see the whole group.
 
 ::: example ex:rrsf-neron-severi (Plane, quadric and blow-ups)
-Let the pairing on $\operatorname{Pic} X$ be nondegenerate. Then $\operatorname{Pic} X = \operatorname{Num} X$, and $\operatorname{NS}(X)$ lies between them. So all three groups agree.
+Let the pairing on $\operatorname{Pic} X$ be nondegenerate. Then $\operatorname{Pic} X = \operatorname{Num} X$, and by the first quoted fact $\operatorname{NS}(X)$ lies between them. So all three groups agree.
 
 This holds for $\mathbb{P}^2_k$ with $\operatorname{Pic} = \mathbb{Z}L$ and $L^2 = 1$. On the quadric the complement of $F \cup G$ is $\mathbb{A}^2_k$, with class group $0$, so $F$ and $G$ generate $\operatorname{Pic}$ (@prop:lbd-open). By @eq:rrsf-quadric they are independent, and the pairing has the matrix $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$. If it holds for $X$, then it holds for the blow-up of $X$ in a point, by @thm:rrsf-blow-up: the matrix gets one more diagonal entry $-1$. So the plane with $r$ points blown up has the Picard number $r + 1$.
 :::
