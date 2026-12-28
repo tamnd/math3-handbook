@@ -1,0 +1,4 @@
+# The labels of figs/G14/g14-dgen-spread.py in Vietnamese.
+'lift over': 'phép nâng trên'
+alt:
+  g14-dgen-spread: "Một đường nằm ngang với các số nguyên tố từ 2 đến 37 và, sau một khoảng trống, điểm tổng quát ở đầu bên phải. Các điểm 2 và 31 là các chấm rỗng và không có gì ở phía trên. Phía trên mỗi số nguyên tố khác có một hình bầu dục, là thớ. Quanh hình bầu dục ở phía trên 5 có một khung rộng hơn, là phép nâng trên Z/25. Phía trên điểm tổng quát có một hình bầu dục mang nhãn X."

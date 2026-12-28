@@ -1,0 +1,5 @@
+# The labels of figs/G14/g14-dgen-cartier.py in Vietnamese.
+'functions': 'các hàm'
+'forms': 'các dạng'
+alt:
+  g14-dgen-cartier: "Hai hàng chấm. Hàng trên có các hàm 1, z, ..., z^9, hàng dưới có các dạng dz, z dz, ..., z^8 dz, với z^(m-1) dz ở dưới z^m. Các mũi tên đi xuống từ z^m với m = 1, 2, 4, 5, 7 và 8. Số ở một mũi tên là m modulo 3. Các chấm của 1, z^3, z^6 và z^9 ở trên và của z^2 dz, z^5 dz và z^8 dz ở dưới là các chấm đặc và không có mũi tên."
