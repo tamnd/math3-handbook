@@ -17,7 +17,7 @@ reviewed_by: ""
 
 | Kết quả | Nội dung | Nhãn |
 | --- | --- | --- |
-| tỉ số đại số | $\overline{AP}/\overline{PB}$ nhận mỗi giá trị trừ $-1$ đúng một lần | @prop:rax-signed-ratio |
+| tỉ số đại số | $\overline{AP}/\overline{PB}$ nhận mọi giá trị khác $-1$, mỗi giá trị đúng một lần | @prop:rax-signed-ratio |
 | phương tích của một điểm | $\overline{PA} \cdot \overline{PB} = \operatorname{pow}(P, \Gamma)$ trên mọi đường thẳng đi qua $P$ và có điểm chung với $\Gamma$ | @prop:rax-power |
 | định lý đảo | $\overline{PA} \cdot \overline{PB} = \overline{PC} \cdot \overline{PD}$ khi và chỉ khi $A$, $B$, $C$, $D$ cùng nằm trên một đường tròn | @thm:rax-power-converse |
 | hiệu của hai phương tích | $\operatorname{pow}(P, \Gamma_1) - \operatorname{pow}(P, \Gamma_2) = 2d\,\delta(P)$ | @lem:rax-difference |

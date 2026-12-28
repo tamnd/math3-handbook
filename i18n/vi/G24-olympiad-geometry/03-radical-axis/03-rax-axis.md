@@ -17,7 +17,7 @@ và gọi $\ell$ là đường thẳng đi qua $K$ và vuông góc với $O_1 O_
 $$ \operatorname{pow}(P, \Gamma_1) - \operatorname{pow}(P, \Gamma_2) = 2d \, \delta(P) . $$
 :::
 
-Số $\delta(P)$ là khoảng cách từ $P$ đến $\ell$ kèm theo dấu: nó dương ở phía của $\ell$ theo chiều từ $O_1$ đến $O_2$.
+Số $\delta(P)$ là khoảng cách từ $P$ đến $\ell$ kèm theo dấu: nó dương khi $P$ nằm về phía của $\ell$ mà chiều từ $O_1$ đến $O_2$ hướng tới.
 
 ::: proof
 Theo @thm:pyt-similar trong các tam giác $PFO_1$ và $PFO_2$, có góc vuông tại $F$, ta được $\lvert PO_i \rvert^2 = \lvert PF \rvert^2 + \lvert FO_i \rvert^2$ với $i = 1, 2$. Điều này cũng đúng khi $P = F$ hoặc $F = O_i$. Vậy hiệu của hai phương tích là $\lvert FO_1 \rvert^2 - \lvert FO_2 \rvert^2 - \rho_1^2 + \rho_2^2$. Lấy cái thước trên $O_1 O_2$ với $O_1$ ở số $0$ và $O_2$ ở số $d$, và cho $F$ ở số $x$. Khi đó $\lvert FO_1 \rvert^2 - \lvert FO_2 \rvert^2 = x^2 - (x - d)^2 = 2dx - d^2$. Với $k = \overline{O_1 K}$, hiệu của hai phương tích trở thành $2dx - (d^2 + \rho_1^2 - \rho_2^2) = 2d(x - k)$, và $x - k = \overline{KF}$.

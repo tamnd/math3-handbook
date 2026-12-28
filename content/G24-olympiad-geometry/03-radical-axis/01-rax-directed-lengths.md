@@ -64,7 +64,7 @@ Let $M$ be the midpoint of a segment $AB$, and let $P$ be a point of the line $A
 $$ \overline{PA} \cdot \overline{PB} = \overline{PM}^2 - \overline{MA}^2 . $$
 :::
 
-*How the figure leads to the idea.* Draw $P$ outside the segment and then inside it. In both pictures $\lvert PA \rvert$ and $\lvert PB \rvert$ differ from $\lvert PM \rvert$ by $\lvert MA \rvert$, with different signs. This suggests a difference of two squares, and directed lengths make the two pictures one computation.
+*How the figure leads to the idea.* Draw $P$ outside the segment and then inside it. Outside, $\lvert PA \rvert$ and $\lvert PB \rvert$ are $\lvert PM \rvert - \lvert MA \rvert$ and $\lvert PM \rvert + \lvert MA \rvert$, in some order. Inside, they are $\lvert MA \rvert - \lvert PM \rvert$ and $\lvert MA \rvert + \lvert PM \rvert$. Each product is a difference of two squares, and directed lengths make the two pictures one computation.
 
 ::: proof
 As $M$ is the midpoint, $\overline{MB} = \overline{AM} = -\overline{MA}$. By rule (b) of @lem:rax-directed-rules, $\overline{PA} = \overline{PM} + \overline{MA}$ and $\overline{PB} = \overline{PM} + \overline{MB} = \overline{PM} - \overline{MA}$. The product of the two right sides is $\overline{PM}^2 - \overline{MA}^2$.

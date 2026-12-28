@@ -12,7 +12,7 @@ Phương tích biến độ dài và điểm chung thành các đẳng thức. H
 Bài toán lấy từ kỳ thi Olympic tổ chức tại Bremen [@imo2009]. Cho $ABC$ là một tam giác với tâm đường tròn ngoại tiếp $O$. Cho $P$ là một điểm của cạnh $CA$ và $Q$ là một điểm của cạnh $AB$, cả hai khác các đầu mút. Gọi $K$, $L$, $M$ là trung điểm của $BP$, $CQ$, $PQ$, và gọi $\Gamma$ là đường tròn đi qua $K$, $L$, $M$. Chứng minh rằng nếu đường thẳng $PQ$ tiếp xúc với $\Gamma$ thì $\lvert OP \rvert = \lvert OQ \rvert$.
 :::
 
-*Từ hình vẽ đến ý tưởng.* Hai điểm $P$ và $Q$ nằm bên trong đường tròn ngoại tiếp $\Omega$, và $\lvert OP \rvert = \lvert OQ \rvert$ nói rằng chúng có cùng phương tích đối với $\Omega$. Theo @prop:rax-power, điều này là $\lvert AP \rvert \lvert PC \rvert = \lvert AQ \rvert \lvert QB \rvert$. Trong một hình phác, $MK \parallel AB$ và $ML \parallel AC$, nên hai tam giác $MKL$ và $APQ$ có các góc bằng nhau.
+*Từ hình vẽ đến ý tưởng.* Hai điểm $P$ và $Q$ nằm bên trong đường tròn ngoại tiếp $\Omega$, và $\lvert OP \rvert = \lvert OQ \rvert$ nói rằng chúng có cùng phương tích đối với $\Omega$. Theo @prop:rax-power, điều này có nghĩa là $\lvert AP \rvert \lvert PC \rvert = \lvert AQ \rvert \lvert QB \rvert$. Trong một hình phác, $MK \parallel AB$ và $ML \parallel AC$, nên hai tam giác $MKL$ và $APQ$ có các góc bằng nhau.
 
 ::: proof
 *Các đường trung bình.* Trong tam giác $PQB$, @thm:pgm-midpoint cho $MK \parallel QB$ và $\lvert MK \rvert = \tfrac{1}{2}\lvert QB \rvert$. Trong tam giác $QPC$, định lý đó cho $ML \parallel PC$ và $\lvert ML \rvert = \tfrac{1}{2}\lvert PC \rvert$. Vậy $MK \parallel AB$ và $ML \parallel AC$.

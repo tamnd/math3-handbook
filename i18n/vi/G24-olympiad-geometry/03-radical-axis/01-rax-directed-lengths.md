@@ -1,7 +1,7 @@
 ---
 title: "Độ dài đại số"
 source: content/G24-olympiad-geometry/03-radical-axis/01-rax-directed-lengths.md
-source_hash: "51bac3a9"
+source_hash: "bae836d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ Cho $M$ là trung điểm của đoạn thẳng $AB$, và $P$ là một điểm 
 $$ \overline{PA} \cdot \overline{PB} = \overline{PM}^2 - \overline{MA}^2 . $$
 :::
 
-*Từ hình vẽ đến ý tưởng.* Hãy vẽ $P$ bên ngoài đoạn thẳng, rồi vẽ $P$ bên trong đoạn thẳng. Trong cả hai hình, $\lvert PA \rvert$ và $\lvert PB \rvert$ khác $\lvert PM \rvert$ một lượng $\lvert MA \rvert$, với dấu khác nhau. Điều này gợi ý một hiệu của hai bình phương, và độ dài đại số gộp hai hình vẽ thành một phép tính.
+*Từ hình vẽ đến ý tưởng.* Hãy vẽ $P$ bên ngoài đoạn thẳng, rồi vẽ $P$ bên trong đoạn thẳng. Khi $P$ nằm bên ngoài, $\lvert PA \rvert$ và $\lvert PB \rvert$ là $\lvert PM \rvert - \lvert MA \rvert$ và $\lvert PM \rvert + \lvert MA \rvert$, theo một thứ tự nào đó. Khi $P$ nằm bên trong, chúng là $\lvert MA \rvert - \lvert PM \rvert$ và $\lvert MA \rvert + \lvert PM \rvert$. Mỗi tích là một hiệu của hai bình phương, và độ dài đại số gộp hai hình vẽ thành một phép tính.
 
 ::: proof
 Vì $M$ là trung điểm, $\overline{MB} = \overline{AM} = -\overline{MA}$. Theo quy tắc (b) của @lem:rax-directed-rules, $\overline{PA} = \overline{PM} + \overline{MA}$ và $\overline{PB} = \overline{PM} + \overline{MB} = \overline{PM} - \overline{MA}$. Tích của hai vế phải là $\overline{PM}^2 - \overline{MA}^2$.
