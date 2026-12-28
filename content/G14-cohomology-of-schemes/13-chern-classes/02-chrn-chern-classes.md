@@ -34,9 +34,7 @@ $$ f_\ast p'_\ast(\xi'^m \cap p'^\ast\alpha') = p_\ast f'_\ast(\xi'^m \cap p'^\a
 
 3. Let $\alpha = [V]$. By part 1 for the inclusion of $V$ we may take $X = V$, of dimension $k$. For $i < 0$ the class lies in $A_{k-i}(V) = 0$. For $i = 0$ it lies in $A_k(V) = \mathbb{Z}[V]$, so it is $m[V]$. By part 2 we may compute $m$ on a nonempty open set on which $\mathcal{E}$ is free. Then $P = V \times \mathbb{P}^{e-1}$, and $\mathcal{O}(1)$ comes from $\mathbb{P}^{e-1}$. The projection to $\mathbb{P}^{e-1}$ is flat, so $\xi^{e-1} \cap [P]$ is the pull-back of $c_1(\mathcal{O}(1))^{e-1} \cap [\mathbb{P}^{e-1}] = [L_0]$. This is $[V \times L_0]$ with a rational point $L_0$, and its push-forward is $[V]$. So $m = 1$.
 
-4. Let $q : Q \to X$ be the space of lines in $\mathcal{F}$, with the class $\eta$, and $r : P \times_X Q \to X$. By the rules used in parts 1 and 2,
-$$ s_i(\mathcal{E}) \cap (s_j(\mathcal{F}) \cap \alpha) = r_\ast(\xi^a \cap \eta^b \cap r^\ast\alpha) $$
-with $a = \operatorname{rk}\mathcal{E} - 1 + i$ and $b = \operatorname{rk}\mathcal{F} - 1 + j$, and with the pull-backs of $\xi$ and $\eta$. By @thm:chgr-commute we may exchange them. In the same way $c_1(p^\ast\mathcal{L})$ commutes with $\xi$.
+4. Let $q : Q \to X$ be the space of lines in $\mathcal{F}$, with the class $\eta$, and $r : P \times_X Q \to X$. By the rules used in parts 1 and 2, $s_i(\mathcal{E}) \cap (s_j(\mathcal{F}) \cap \alpha) = r_\ast(\xi^a \cap \eta^b \cap r^\ast\alpha)$ with $a = \operatorname{rk}\mathcal{E} - 1 + i$ and $b = \operatorname{rk}\mathcal{F} - 1 + j$, and with the pull-backs of $\xi$ and $\eta$. By @thm:chgr-commute we may exchange them. In the same way $c_1(p^\ast\mathcal{L})$ commutes with $\xi$.
 
 5. Here $P = X$ and $\mathcal{O}(-1) = \mathcal{L}$. So $\xi = c_1(\mathcal{L}^\vee) = -c_1(\mathcal{L})$. $\square$
 :::
@@ -68,9 +66,7 @@ In particular $p^\ast$ is injective.
 By @prop:chrn-segre the sum $s(\mathcal{E}) = 1 + s_1(\mathcal{E}) + s_2(\mathcal{E}) + \dots$ consists of commuting operators. The operator $s_i(\mathcal{E})$ lowers the dimension by $i$, so on a given class the sum is finite. Hence $s(\mathcal{E})$ has an inverse.
 
 ::: definition def:chrn-chern (Chern classes) {lean="none: left to a later pass"}
-The *total Chern class* of $\mathcal{E}$ is $c(\mathcal{E}) = 1 + c_1(\mathcal{E}) + c_2(\mathcal{E}) + \dots = s(\mathcal{E})^{-1}$. The $i$-th **Chern class in Chow groups** is the homomorphism $c_i(\mathcal{E}) \cap {\cdot} : A_k(X) \to A_{k-i}(X)$. So $c_0 = 1$ and
-$$ c_i(\mathcal{E}) = -\sum_{j=1}^{i}s_j(\mathcal{E})c_{i-j}(\mathcal{E}) \quad (i \geq 1) , \qquad c_1 = -s_1 , \quad c_2 = s_1^2 - s_2 . $$ {#eq:chrn-inverse}
-For a bundle of rank $0$ we put $c = 1$.
+The *total Chern class* of $\mathcal{E}$ is $c(\mathcal{E}) = 1 + c_1(\mathcal{E}) + c_2(\mathcal{E}) + \dots = s(\mathcal{E})^{-1}$. The $i$-th **Chern class in Chow groups** is the homomorphism $c_i(\mathcal{E}) \cap {\cdot} : A_k(X) \to A_{k-i}(X)$. So $c_0 = 1$, $c_1 = -s_1$, $c_2 = s_1^2 - s_2$ and so on. For a bundle of rank $0$ we put $c = 1$.
 :::
 
 The operators $c_i(\mathcal{E})$ are polynomials in the $s_j(\mathcal{E})$. So they satisfy the rules 1, 2 and 4 of @prop:chrn-segre. For an invertible sheaf part 5 gives $c(\mathcal{L}) = 1 + c_1(\mathcal{L})$ with the old $c_1(\mathcal{L})$.
@@ -104,9 +100,7 @@ Let $\mathcal{E}$ be a bundle on $X$ with a filtration by bundles whose quotient
 :::
 
 ::: proof
-Let $e \geq 1$. The inclusion $\mathcal{O}(-1) \to p^\ast\mathcal{E}$ on $P$ is a section of $p^\ast\mathcal{E} \otimes \mathcal{O}(1)$ without zeros. This bundle has a filtration with the quotients $p^\ast\mathcal{L}_j \otimes \mathcal{O}(1)$, whose first Chern class is $\xi + c_1(p^\ast\mathcal{L}_j)$. Let $\sigma_i$ be the $i$-th elementary symmetric polynomial in the $c_1(\mathcal{L}_j)$. By @lem:chrn-nowhere-zero
-$$ \sum_{i=0}^{e}\xi^{e-i} \cap p^\ast(\sigma_i \cap \alpha) = 0 $$
-for all classes $\alpha$ on $X$. Let $m \geq 1$. We apply $\xi^{m-1}$ and $p_\ast$. Since $m - 1 + e - i = e - 1 + (m - i)$, we get $\sum_{i=0}^{e}s_{m-i}(\mathcal{E})\sigma_i = 0$. With $s_0 = 1$ and $s_i = 0$ for $i < 0$ this says $s(\mathcal{E}) \cdot \sum_i\sigma_i = 1$. $\square$
+Let $e \geq 1$. The inclusion $\mathcal{O}(-1) \to p^\ast\mathcal{E}$ on $P$ is a section of $p^\ast\mathcal{E} \otimes \mathcal{O}(1)$ without zeros. This bundle has a filtration with the quotients $p^\ast\mathcal{L}_j \otimes \mathcal{O}(1)$, whose first Chern class is $\xi + c_1(p^\ast\mathcal{L}_j)$. Let $\sigma_i$ be the $i$-th elementary symmetric polynomial in the $c_1(\mathcal{L}_j)$. By @lem:chrn-nowhere-zero $\sum_{i=0}^{e}\xi^{e-i} \cap p^\ast(\sigma_i \cap \alpha) = 0$ for all classes $\alpha$ on $X$. Let $m \geq 1$. We apply $\xi^{m-1}$ and $p_\ast$. Since $m - 1 + e - i = e - 1 + (m - i)$, we get $\sum_{i=0}^{e}s_{m-i}(\mathcal{E})\sigma_i = 0$. With $s_0 = 1$ and $s_i = 0$ for $i < 0$ this says $s(\mathcal{E}) \cdot \sum_i\sigma_i = 1$. $\square$
 :::
 
 ::: lemma lem:chrn-flag (Pull-back to a filtration) {lean="none: left to a later pass"}
@@ -119,7 +113,7 @@ On $P = \mathbb{P}(\mathcal{E}_1^\vee)$ the bundle $p^\ast\mathcal{E}_1$ has the
 
 ::: theorem thm:chrn-whitney (Whitney sum formula) {lean="none: left to a later pass"}
 Let $0 \to \mathcal{E}' \to \mathcal{E} \to \mathcal{E}'' \to 0$ be an exact sequence of bundles on $X$. Then
-$$ c(\mathcal{E}) = c(\mathcal{E}')\,c(\mathcal{E}'') , \qquad c_i(\mathcal{E}) = \sum_{j=0}^{i}c_j(\mathcal{E}')\,c_{i-j}(\mathcal{E}'') . $$ {#eq:chrn-whitney}
+$$ c(\mathcal{E}) = c(\mathcal{E}')\,c(\mathcal{E}'') . $$ {#eq:chrn-whitney}
 This is the **Whitney sum formula**. If $\mathcal{E}$ has rank $e$, then $c_i(\mathcal{E}) = 0$ for $i > e$.
 :::
 
@@ -127,16 +121,14 @@ This is the **Whitney sum formula**. If $\mathcal{E}$ has rank $e$, then $c_i(\m
 Take $f : X' \to X$ as in @lem:chrn-flag for $\mathcal{E}'$ and $\mathcal{E}''$. Chern classes are compatible with $f^\ast$, and $f^\ast$ is injective. So we may assume that $\mathcal{E}'$ and $\mathcal{E}''$ have such filtrations. Together they give a filtration of $\mathcal{E}$ whose quotients are those of $\mathcal{E}'$ and those of $\mathcal{E}''$. By @lem:chrn-split both sides are the product of the $1 + c_1$ of these quotients. The product has no part of degree larger than $e$. $\square$
 :::
 
-The method of this proof is the splitting principle. To prove an identity between Chern classes, we may write $c(\mathcal{E}) = \prod_j(1 + x_j)$ with $x_j = c_1(\mathcal{L}_j)$. The $x_j$ are the *Chern roots*. The roots of $\mathcal{E}^\vee$ are the $-x_j$, and $\det\mathcal{E}$ is the product of the $\mathcal{L}_j$. So
-$$ c_i(\mathcal{E}^\vee) = (-1)^ic_i(\mathcal{E}) , \qquad c_1(\mathcal{E}) = c_1(\det\mathcal{E}) . $$ {#eq:chrn-dual}
+The method of this proof is the splitting principle. To prove an identity between Chern classes, we may write $c(\mathcal{E}) = \prod_j(1 + x_j)$ with $x_j = c_1(\mathcal{L}_j)$. The $x_j$ are the *Chern roots*. The roots of $\mathcal{E}^\vee$ are the $-x_j$, so $c_i(\mathcal{E}^\vee) = (-1)^ic_i(\mathcal{E})$. And $c_1(\mathcal{E}) = c_1(\det\mathcal{E})$, since $\det\mathcal{E}$ is the product of the $\mathcal{L}_j$.
+
 On $P$ the sum formula for @eq:chrn-tautological gives $c(\mathcal{Q})(1 - \xi) = c(p^\ast\mathcal{E})$. Since $\mathcal{Q}$ has rank $e - 1$, we get
 $$ 0 = c_e(\mathcal{Q}) = \sum_{i=0}^{e}c_i(p^\ast\mathcal{E})\,\xi^{e-i} . $$ {#eq:chrn-grothendieck}
 By @thm:chrn-projective-bundle this equation determines the $c_i(\mathcal{E}) \cap \alpha$. Grothendieck defined the Chern classes by it [@grothendieck1958b, Section 3].
 
 ::: example ex:chrn-tangent (The tangent sheaf of projective space)
-Let $X$ be smooth over $K$. Its tangent sheaf is $\mathcal{T}_X = \Omega_{X/K}^\vee$. The dual of the Euler sequence (@thm:smo-euler) is $0 \to \mathcal{O} \to \mathcal{O}(1)^{n+1} \to \mathcal{T}_{\mathbb{P}^n} \to 0$. So with $h = c_1(\mathcal{O}(1))$ we get
-$$ c(\mathcal{T}_{\mathbb{P}^n}) = (1 + h)^{n+1} . $$ {#eq:chrn-tangent-pn}
-The degree of $c_n(\mathcal{T}_{\mathbb{P}^n}) \cap [\mathbb{P}^n]$ is $n + 1$. By @prop:chrn-zeros below this is the number of zeros of a regular section, so of a vector field with finitely many zeros. @fig:chrn-fields shows the case $n = 2$.
+Let $X$ be smooth over $K$. Its tangent sheaf is $\mathcal{T}_X = \Omega_{X/K}^\vee$. The dual of the Euler sequence (@thm:smo-euler) is $0 \to \mathcal{O} \to \mathcal{O}(1)^{n+1} \to \mathcal{T}_{\mathbb{P}^n} \to 0$. So $c(\mathcal{T}_{\mathbb{P}^n}) = (1 + h)^{n+1}$ with $h = c_1(\mathcal{O}(1))$. The degree of $c_n(\mathcal{T}_{\mathbb{P}^n}) \cap [\mathbb{P}^n]$ is $n + 1$. By @prop:chrn-zeros below this is the number of zeros of a regular section, so of a vector field with finitely many zeros. @fig:chrn-fields shows the case $n = 2$.
 :::
 
 ## The total space
@@ -182,18 +174,30 @@ For $e = 1$ this is part 4 of @prop:chgr-chern-rules. The proof for all $e$ is a
 ::: example ex:chrn-27 (Twenty-seven)
 Let $K$ be algebraically closed. On $G = \operatorname{Gr}(2, 4)$ let $\mathcal{S} \subset \mathcal{O}^4$ be the universal subbundle of rank $2$ and $c_i = c_i(\mathcal{S}^\vee)$. The cubic form $F$ gives a section $s_F$ of $\mathcal{E} = \operatorname{Sym}^3\mathcal{S}^\vee$. Its zeros are the planes $W \subset K^4$ with $F|_W = 0$, so they are the lines on the surface $S$.
 
-*The class.* Let $a, b$ be the roots of $\mathcal{S}^\vee$. A filtration of $\mathcal{S}^\vee$ gives one of $\mathcal{E}$, and the roots of $\mathcal{E}$ are $3a, 2a + b, a + 2b, 3b$. So
-$$ c_4(\mathcal{E}) = 9ab(2a^2 + 5ab + 2b^2) = 9c_2(2c_1^2 + c_2) . $$ {#eq:chrn-sym3}
+*The class.* Let $a, b$ be the roots of $\mathcal{S}^\vee$. A filtration of $\mathcal{S}^\vee$ gives one of $\mathcal{E}$, and the roots of $\mathcal{E}$ are $3a, 2a + b, a + 2b, 3b$. So $c_4(\mathcal{E}) = 9ab(2a^2 + 5ab + 2b^2) = 9c_2(2c_1^2 + c_2)$.
 
-*Two numbers.* A linear form $l \neq 0$ on $K^4$ is a section of $\mathcal{S}^\vee$. Its zeros are the lines in the plane $l = 0$, so they form a $\Pi = \operatorname{Gr}(2, 3)$ of codimension $2$. The smooth scheme $G$ is regular (@thm:smo-regular), so it is Cohen-Macaulay by the remark after @def:sdua-cohen-macaulay. Hence $c_2 \cap [G] = [\Pi]$ by @prop:chrn-zeros. A second linear form gives a section on $\Pi$ whose zeros are one reduced point, the common line of two planes. So $\deg(c_2^2 \cap [G]) = 1$. On $\Pi$ we have $0 \to \mathcal{S} \to \mathcal{O}^3 \to \mathcal{L} \to 0$ with $\mathcal{L}$ invertible. By @def:fop-projective-bundle $\Pi$ is $\mathbb{P}(\mathcal{O}^3) = \mathbb{P}^2$ with $\mathcal{L} = \mathcal{O}(1)$. So $c_1(\mathcal{S}^\vee) = c_1(\mathcal{L})$ on $\Pi$, and $\deg(c_1^2c_2 \cap [G]) = 1$. The number is
-$$ \deg(c_4(\mathcal{E}) \cap [G]) = 9(2 \cdot 1 + 1) = 27 . $$ {#eq:chrn-27}
+*Two numbers.* A linear form $l \neq 0$ on $K^4$ is a section of $\mathcal{S}^\vee$. Its zeros are the lines in the plane $l = 0$, so they form a $\Pi = \operatorname{Gr}(2, 3)$ of codimension $2$. The smooth scheme $G$ is regular (@thm:smo-regular), so it is Cohen-Macaulay by the remark after @def:sdua-cohen-macaulay. Hence $c_2 \cap [G] = [\Pi]$ by @prop:chrn-zeros. A second linear form gives a section on $\Pi$ whose zeros are one reduced point, the common line of two planes. So $\deg(c_2^2 \cap [G]) = 1$. On $\Pi$ we have $0 \to \mathcal{S} \to \mathcal{O}^3 \to \mathcal{L} \to 0$ with $\mathcal{L}$ invertible. By @def:fop-projective-bundle $\Pi$ is $\mathbb{P}(\mathcal{O}^3) = \mathbb{P}^2$ with $\mathcal{L} = \mathcal{O}(1)$. So $c_1(\mathcal{S}^\vee) = c_1(\mathcal{L})$ on $\Pi$, and $\deg(c_1^2c_2 \cap [G]) = 1$. The number is $\deg(c_4(\mathcal{E}) \cap [G]) = 9(2 \cdot 1 + 1) = 27$.
 
-*The lines.* Let $S$ be smooth and $L$ a line on $S$. A tangent vector of $Z(s_F)$ at $L$ is a family of lines on $S$ over $K[\varepsilon]$. It is a deformation of $L$ in $S$, and by @prop:cohb-hilbert-tangent these are the elements of $H^0(L, \mathcal{N}_{L/S})$. By @ex:cohb-line-on-cubic $\mathcal{N}_{L/S} \cong \mathcal{O}_L(-1)$, so this group is $0$. Hence $Z(s_F)$ consists of finitely many reduced points. Its codimension is $4$, so $s_F$ is regular, and $S$ contains exactly $27$ lines. This is the number of @thm:cubs-27, in every characteristic.
+*The lines.* Let $S$ be smooth and $L$ a line on $S$. A tangent vector of $Z(s_F)$ at $L$ is a family of lines on $S$ over $K[\varepsilon]$. It is a deformation of $L$ in $S$, and by @prop:cohb-hilbert-tangent these are the elements of $H^0(L, \mathcal{N}_{L/S})$. By @ex:cohb-line-on-cubic $\mathcal{N}_{L/S} \cong \mathcal{O}_L(-1)$, so this group is $0$. Hence $Z(s_F)$ consists of finitely many reduced points. Its codimension is $4$, so $s_F$ is regular, and $S$ contains exactly $27$ lines. This is @thm:cubs-27, in every characteristic.
 :::
 
-The Go package `examples/G14/chern` computes in the ring $\mathbb{Z}[c_1, c_2]$ with these relations. This function finds the Chern classes of $\operatorname{Sym}^d\mathcal{E}$ for $\mathcal{E}$ of rank $2$.
+The Go package `examples/G14/chern` does such computations. This function uses the roots for all $d$ at once.
 
 ```go file=examples/G14/chern/chern.go region=sym
+// Sym returns the total Chern class of Sym^d E for E of rank 2.
+// The roots ua + vb and va + ub with u + v = d come in pairs.
+func Sym(d int) Poly {
+    c := Poly{{0, 0}: 1}
+    for u := 0; 2*u <= d; u++ {
+        v := d - u
+        f := Poly{{0, 0}: 1, {1, 0}: int64(d), {2, 0}: int64(u * v), {0, 1}: int64((u - v) * (u - v))}
+        if u == v {
+            f = Poly{{0, 0}: 1, {1, 0}: int64(u)}
+        }
+        c = c.Mul(f)
+    }
+    return c
+}
 ```
 
 ::: check chk:chrn-chern-classes

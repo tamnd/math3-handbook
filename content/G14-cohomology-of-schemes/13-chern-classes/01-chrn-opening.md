@@ -16,14 +16,14 @@ For the cubic $F = x_0^3 + x_1^3 + x_2^3 + x_3^3$ the equations are $1 + a^3 + b
 
 One equation on $G$ is easy. It is a section of an invertible sheaf $\mathcal{L}$. If no component of $G$ lies in its zeros, the class of the zeros is $c_1(\mathcal{L}) \cap [G]$ (@prop:chgr-chern-rules).
 
-The four functions $\varphi_i$ depend on the coordinates $s, t$ of the line. Without coordinates we have this. The restriction of $F$ to a line is an element of the space of cubic forms on the line, and this space has dimension $4$. These spaces form a locally free sheaf $\mathcal{E}$ of rank $4$ on $G$. The form $F$ gives a section of $\mathcal{E}$, and the lines on $S$ are its zeros.
+The four functions $\varphi_i$ depend on the coordinates $s, t$ of the line. Without coordinates, the restriction of $F$ is an element of the space of cubic forms on the line. These spaces of dimension $4$ form a locally free sheaf $\mathcal{E}$ of rank $4$ on $G$. The form $F$ gives a section of $\mathcal{E}$, and the lines on $S$ are its zeros.
 
-Suppose that $\mathcal{E}$ had a filtration on $G$ with invertible quotients $\mathcal{L}_1, \dots, \mathcal{L}_4$. Then we could cut four times. The image of the section in the last quotient $\mathcal{L}_4$ gives a first divisor. On it the section lies in the next step of the filtration, and so on. The number would be the degree of $c_1(\mathcal{L}_1) \cap \dots \cap c_1(\mathcal{L}_4) \cap [G]$. But no such filtration is in sight. What is the class of the zeros of a section of a bundle of rank $4$?
+Suppose that $\mathcal{E}$ had a filtration on $G$ with invertible quotients $\mathcal{L}_1, \dots, \mathcal{L}_4$. Then we could cut four times, first with the image of the section in $\mathcal{L}_4$, and so on. The number would be the degree of $c_1(\mathcal{L}_1) \cap \dots \cap c_1(\mathcal{L}_4) \cap [G]$. But no such filtration is in sight. What is the class of the zeros of a section of a bundle of rank $4$?
 
 Four questions lead through the chapter.
 
-1. Which classes does a bundle of rank $e$ have, and which of them is the class of the zeros of a section?
-2. A section is zero where its graph meets the graph of the section $0$. How do we intersect with a closed subscheme that is given locally by $d$ equations, if the intersection is too large?
+1. Which classes does a bundle of rank $e$ have, and which one is the class of the zeros of a section?
+2. How do we intersect with a closed subscheme that is given locally by $d$ equations, if the intersection is too large?
 3. Can we multiply all cycles on a smooth variety? Which multiplicity does a common point get?
 4. How do these classes give Euler characteristics?
 

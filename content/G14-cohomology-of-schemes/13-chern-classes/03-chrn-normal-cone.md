@@ -4,7 +4,7 @@ title: The normal cone
 
 ## Cones and regular embeddings
 
-We want to cut the cycles of $X$ with a closed subscheme $Z$. If we look at $X$ near $Z$ through a stronger and stronger microscope, $X$ becomes a cone over $Z$. A cone in a vector bundle has a class on $Z$ by @cor:chrn-vector-bundle.
+We want to cut the cycles of $X$ with a closed subscheme $Z$. First we replace $X$ by a cone over $Z$. A cone in a vector bundle has a class on $Z$ by @cor:chrn-vector-bundle.
 
 ::: definition def:chrn-normal-cone (Normal cone) {lean="none: Mathlib has regular sequences as RingTheory.Sequence.IsRegular, but no normal cone"}
 Let $Z$ be a closed subscheme of $X$ with the ideal sheaf $\mathcal{I}$. The **normal cone of a closed subscheme** $Z$ is the scheme $C_ZX = \operatorname{Spec}_Z\bigoplus_{n \geq 0}\mathcal{I}^n/\mathcal{I}^{n+1}$ over $Z$. The immersion $Z \to X$ is a **regular embedding** of codimension $d \geq 0$ if for each $z \in Z$ a regular sequence of length $d$ in $\mathcal{O}_{X,z}$ generates $\mathcal{I}_z$.
