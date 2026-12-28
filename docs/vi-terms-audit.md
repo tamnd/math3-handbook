@@ -5177,6 +5177,17 @@ Words that need a choice:
 | volatility; implied volatility; local volatility | độ biến động; độ biến động ngụ ý; độ biến động địa phương |
 | Greeks (delta, gamma, vega, theta) | các hệ số Hy Lạp (delta, gamma, vega, theta), with the Greek names kept |
 | interest rate; stock; bond | lãi suất; cổ phiếu; trái phiếu |
+| replicate; replicating portfolio, replicating strategy; pays | sao chép; danh mục sao chép, chiến lược sao chép; chi trả |
+| put-call parity; parity (in Chapter 11) | hệ thức ngang giá mua-bán; hệ thức ngang giá, never tính chẵn lẻ |
+| digital call; American option; at the money; time to maturity | quyền chọn mua nhị phân; quyền chọn kiểu Mỹ; có giá thực hiện bằng giá cổ phiếu; thời gian còn lại đến ngày đáo hạn |
+| forward contract; short position; fair price; quote | hợp đồng kỳ hạn; vị thế bán; giá hợp lý; yết giá |
+| admissible strategy; gain, profit; trader | chiến lược chấp nhận được; khoản lãi; nhà giao dịch |
+| risk-neutral measure; state prices | độ đo trung hòa rủi ro; giá trạng thái |
+| delta hedge; to rebalance; hedging error | phòng hộ delta; tái cân bằng; sai số phòng hộ |
+| smile, skew (of the implied volatility); realized volatility; rough volatility | nụ cười, độ lệch (của độ biến động); độ biến động thực hiện; độ biến động gồ ghề |
+| forward equation (Dupire) | phương trình tiến |
+| free lunch with vanishing risk; fundamental theorem of asset pricing | bữa trưa miễn phí với rủi ro tiến tới không; định lý cơ bản của định giá tài sản |
+| control variate; theorem of alternatives; positive orthant | biến kiểm soát; định lý luân phiên; góc tọa độ không âm |
 | Itô diffusion; generator of a diffusion | khuếch tán Itô; toán tử sinh của một quá trình khuếch tán |
 | Feller semigroup; transition density | nửa nhóm Feller; mật độ chuyển tiếp |
 | exit time; mean exit time | thời điểm thoát; thời gian thoát trung bình, as in P4 Chapter 12 |
@@ -5227,7 +5238,7 @@ Terms that the plan homes, by chapter:
 | 12 | exit time; Feller semigroup; transition density | thời điểm thoát; nửa nhóm Feller; mật độ chuyển tiếp |
 | 12 | Langevin diffusion; time reversal of a diffusion; score-based diffusion model | khuếch tán Langevin; phép đảo thời gian của một quá trình khuếch tán; mô hình khuếch tán dựa trên hàm điểm |
 
-Volumes named in the front and back matter: P11 Phương trình đạo hàm riêng ngẫu nhiên; P12 Tiến hóa Schramm-Loewner và hấp dẫn lượng tử Liouville; C22 Toán tài chính; C24 Lý thuyết điều khiển; N35 Trò chơi trường trung bình; N22 Phương trình tiến hóa; N21 Vận tải tối ưu; P10 Thấm và các mô hình lưới; P8 Xác suất nhiều chiều; N9 Phương trình đạo hàm riêng; C36 Toán học của tiến hóa; C23 Toán sinh học.
+Volumes named in the front and back matter: P11 Phương trình đạo hàm riêng ngẫu nhiên; P12 Tiến hóa Schramm-Loewner và hấp dẫn lượng tử Liouville; C22 Toán tài chính; C35 Tính bất định của mô hình và độ biến động gồ ghề; C24 Lý thuyết điều khiển; N35 Trò chơi trường trung bình; N22 Phương trình tiến hóa; N21 Vận tải tối ưu; P10 Thấm và các mô hình lưới; P8 Xác suất nhiều chiều; N9 Phương trình đạo hàm riêng; C36 Toán học của tiến hóa; C23 Toán sinh học.
 
 ### 5.40 Information theory (P5)
 
