@@ -13663,3 +13663,54 @@
     vi: tiêu chuẩn Horrocks
   home: G14/03-projective-space/06-cpsp-bundles
   prerequisites: [splitting-type, cohomology-of-projective-space]
+- id: serre-finiteness-theorem
+  term:
+    en: "Serre's finiteness theorem"
+    vi: định lý hữu hạn Serre
+  home: G14/04-finiteness-and-vanishing/02-sfin-serre
+  prerequisites: [cohomology-of-projective-space, coherent-sheaf]
+- id: serre-vanishing-theorem
+  term:
+    en: "Serre's vanishing theorem"
+    vi: định lý triệt tiêu Serre
+  home: G14/04-finiteness-and-vanishing/02-sfin-serre
+  prerequisites: [cohomology-of-projective-space, twisting-sheaf]
+- id: projectively-normal
+  term:
+    en: projectively normal
+    vi: chuẩn tắc xạ ảnh
+  home: G14/04-finiteness-and-vanishing/03-sfin-graded
+  prerequisites: [serre-vanishing-theorem, twisting-sheaf]
+- id: devissage
+  term:
+    en: dévissage of coherent sheaves
+    vi: phép tháo gỡ bó mạch lạc
+  forms:
+    en: [dévissage]
+    vi: [phép tháo gỡ]
+  home: G14/04-finiteness-and-vanishing/05-sfin-proper
+  prerequisites: [coherent-sheaf]
+- id: euler-characteristic-of-sheaf
+  term:
+    en: Euler characteristic of a coherent sheaf
+    vi: đặc trưng Euler của bó mạch lạc
+  forms:
+    en: [Euler characteristics of coherent sheaves]
+    vi: [các đặc trưng Euler của bó mạch lạc]
+  home: G14/04-finiteness-and-vanishing/06-sfin-euler
+  prerequisites: [serre-finiteness-theorem, sheaf-cohomology]
+- id: arithmetic-genus
+  term:
+    en: arithmetic genus
+    vi: giống số học
+  forms:
+    en: [arithmetic genera]
+    vi: [các giống số học]
+  home: G14/04-finiteness-and-vanishing/06-sfin-euler
+  prerequisites: [euler-characteristic-of-sheaf]
+- id: castelnuovo-mumford-regularity
+  term:
+    en: Castelnuovo-Mumford regularity
+    vi: chỉ số chính quy Castelnuovo-Mumford
+  home: G14/04-finiteness-and-vanishing/07-sfin-regularity
+  prerequisites: [serre-vanishing-theorem, koszul-complex]

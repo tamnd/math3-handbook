@@ -26,7 +26,7 @@ Let $A$ be a Noetherian ring, $X$ a proper scheme over $A$, and $\mathcal{L}$ an
 :::
 
 ::: proof
-*From 1 to 2.* The scheme $X$ is of finite type over $A$. By @thm:lbd-ample there are $d \geq 1$ and an immersion $u : X \to \mathbb{P}^N_A$ over $A$ with $\mathcal{L}^d \cong u^\ast\mathcal{O}(1)$. By definition $u$ is a closed immersion into an open subscheme $W$. Its image is closed in $\mathbb{P}^N_A$ by @prop:vlc-image. So $u$ is a homeomorphism onto a closed set, and $\mathcal{O} \to u_\ast\mathcal{O}_X$ is onto on the stalks: at the points of $W$ by the choice of $W$, and at all other points because $u_\ast\mathcal{O}_X$ has the stalk $0$ there. Hence $u$ is a closed immersion, and $X$ is a closed subscheme of $\mathbb{P}^N_A$ with $\mathcal{O}_X(1) \cong \mathcal{L}^d$.
+*From 1 to 2.* The scheme $X$ is of finite type over $A$. By @thm:lbd-ample there are $d \geq 1$ and an immersion $u : X \to \mathbb{P}^N_A$ over $A$ with $\mathcal{L}^d \cong u^\ast\mathcal{O}(1)$. By definition $u$ is a closed immersion into an open subscheme $W$. Its image is closed in $\mathbb{P}^N_A$ by @prop:vlc-image. So $u$ is a homeomorphism onto a closed set. The map $\mathcal{O} \to u_\ast\mathcal{O}_X$ is onto on the stalks at the points of $W$. At all other points $u_\ast\mathcal{O}_X$ has the stalk $0$. Hence $u$ is a closed immersion, and $X$ is a closed subscheme of $\mathbb{P}^N_A$ with $\mathcal{O}_X(1) \cong \mathcal{L}^d$.
 
 Let $0 \leq r < d$. By @thm:sfin-serre for the coherent sheaf $\mathcal{F} \otimes \mathcal{L}^r$ there is a $q_r$ with
 $$ H^i(X, \mathcal{F} \otimes \mathcal{L}^{r + dq}) = 0 \quad \text{for all } i > 0 \text{ and } q \geq q_r . $$

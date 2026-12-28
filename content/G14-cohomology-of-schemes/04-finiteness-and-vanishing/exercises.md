@@ -126,7 +126,7 @@ Prove in Lean 4 that the alternating sum of the dimensions in a finite exact seq
 
 ```lean
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
-import Mathlib.Algebra.Exact
+import Mathlib.Algebra.Exact.Basic
 import Mathlib.Algebra.BigOperators.Intervals
 
 open Module

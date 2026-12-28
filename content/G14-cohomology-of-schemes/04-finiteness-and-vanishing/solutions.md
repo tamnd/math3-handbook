@@ -156,7 +156,7 @@ We have $H^2(\mathcal{I}(m)) \cong H^2(\mathcal{O}(m))$, because $\Gamma$ has di
 
 We check one row by hand. For $0, 1, 4, 6$ all $e \geq 0$ are in $N_0$, and $N_1 = \{0, 2, 4, 5, 6, \dots\}$. For $m = 2$ the sections are the $e \leq 12$ with $12 - e \in N_1$, which are $11$ numbers. The sums of two exponents are $0, 1, 2, 4, 5, 6, 7, 8, 10, 12$. So one class is missing, with $e = 3$.
 
-*Part 3.* The six curves with $p_a = 2$ and $d = 5$ or $p_a = 4$ and $d = 6$ in the table have no gaps. For them $H^2(\mathcal{I}_C(m - 2)) \cong H^1(\mathcal{O}_C(m - 2))$ decides. For $d = 5$ it is not $0$ for $m = 2$, and for $d = 6$ it is not $0$ for $m = 3$. For the other three curves the last gap in $H^1(\mathcal{I}_C(m))$ decides. The regularity is one more than $m + 1$ for the last $m$ with a gap.
+*Part 3.* The six curves with $p_a = 2$ and $d = 5$ or $p_a = 4$ and $d = 6$ in the table have no gaps. For them $H^2(\mathcal{I}_C(m - 2)) \cong H^1(\mathcal{O}_C(m - 2))$ decides. For $d = 5$ it is not $0$ for $m = 2$, and for $d = 6$ it is not $0$ for $m = 3$. For the other three curves the last gap in $H^1(\mathcal{I}_C(m))$ decides. If $m$ is the last degree with a gap, then the regularity is $m + 2$.
 :::
 
 ::: solution exr:sfin-ample-descends
@@ -230,7 +230,7 @@ The products of $Q$ with linear forms have dimension $4$. So there is a cubic $F
 
 For each plane $\Pi$ that does not contain $Z$ the length of $Z \cap \Pi$ is $\chi(\mathcal{O}_Z(m)) - \chi(\mathcal{O}_Z(m - 1))$. So it is the same number for all of them, and it is $1$. Take two closed points of $Z$. Each plane through both of them contains $Z$. So $Z$ is the line $L$ through the two points. On $L \cong \mathbb{P}^1_k$ the torsion-free sheaf $\mathcal{J}$ is locally free, of rank $1$. So $\mathcal{J} \cong \mathcal{O}_L(-c)$ for some $c$ by @thm:cpsp-splitting.
 
-*The number $c$.* By @thm:cpsp-intersection $S_3 \to H^0(\mathcal{O}_X(3))$ is onto, and both $\chi(\mathcal{O}_X(3)) = 20 - 4 - 1 + 0$ and $\dim R_3 = 20 - 4 - 1$ are $15$, so $H^1(\mathcal{O}_X(3)) = 0$. Hence
+*The number $c$.* By @exr:sfin-regularity-intersection the ideal sheaf $\mathcal{I}_X$ of $X$ in $\mathbb{P}^3$ is $4$-regular. So $H^1(\mathcal{I}_X(3)) = 0$, and part 1 of @thm:sfin-mumford gives $H^2(\mathcal{I}_X(3)) = 0$. The sequence $0 \to \mathcal{I}_X \to \mathcal{I} \to \mathcal{J} \to 0$ then gives
 $$ a_3 = h^1(\mathcal{J}(3)) = h^1(\mathbb{P}^1, \mathcal{O}(3 - c)) . $$
 From $a_3 = 1$ we get $3 - c = -2$ and $c = 5$. The line $L$ lies in $X$. So the image of $\mathcal{J} \to \mathcal{O}_L$ is the ideal sheaf of $C \cap L$ in $L$. It is not $0$, because $C$ is not a line. So $\mathcal{J}$ is isomorphic to it, and $C \cap L$ has length $c = 5$.
 
@@ -244,7 +244,7 @@ The proof is by induction on $n$. For $n = 0$ the map $d_0$ is injective, so its
 
 ```lean
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
-import Mathlib.Algebra.Exact
+import Mathlib.Algebra.Exact.Basic
 import Mathlib.Algebra.BigOperators.Intervals
 
 open Module

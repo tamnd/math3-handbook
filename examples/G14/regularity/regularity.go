@@ -91,9 +91,10 @@ func (c Curve) Forms(m int) int {
 	return cech.Rank(prime, rows)
 }
 
+// region ideal
+
 // Ideal returns h^0, ..., h^n of the sheaf I(m), where I is the ideal sheaf of the curve in P^n.
 func (c Curve) Ideal(m int) []int {
-	// region ideal
 	space := projective.LineBundle(len(c)-1, m) // h^i of O(m) on P^n
 	h0, h1 := c.Line(m)                         // h^i of O_C(m)
 	rank := c.Forms(m)                          // the rank of H^0(O(m)) -> H^0(O_C(m))
@@ -102,13 +103,15 @@ func (c Curve) Ideal(m int) []int {
 	ideal[1] += h0 - rank
 	ideal[2] += h1
 	return ideal
-	// endregion
 }
+
+// endregion
+
+// region regularity
 
 // Regularity returns the least m such that h^i(I(m-i)) is 0 for all i > 0. The curve is not 0-regular, because
 // O_C(-2) has classes in H^1.
 func (c Curve) Regularity() int {
-	// region regularity
 	m := 1
 	for i := 1; i < len(c); i++ {
 		if c.Ideal(m - i)[i] != 0 {
@@ -116,8 +119,9 @@ func (c Curve) Regularity() int {
 		}
 	}
 	return m
-	// endregion
 }
+
+// endregion
 
 // Curves lists the monomial curves of the given degree in P^3, one for each pair of a curve and its mirror image.
 func Curves(degree int) []Curve {

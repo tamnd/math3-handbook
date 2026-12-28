@@ -27,6 +27,7 @@ Let $A$ be a Noetherian ring, $n \geq 0$, $S = A[x_0, \dots, x_n]$ and $P = \mat
 :::
 
 ::: proof
+
 1. The module $M$ is finitely generated and $S$ is Noetherian. So there is an exact sequence
 $$ \bigoplus_j S(-b_j) \to \bigoplus_i S(-a_i) \to M \to 0 $$
 of graded modules with finite sums. On each $U_i$ the sheaf of a graded module is a part of a localization, so the sequence of sheaves is exact too. We twist by $m$. For large $m$ the global sections stay exact by @eq:sfin-exact-sections, applied to this sequence of three sheaves followed by $0$. Hence we have two exact rows, with the maps @eq:sfin-graded-map between them:
