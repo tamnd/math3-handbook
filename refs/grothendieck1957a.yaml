@@ -1,0 +1,12 @@
+key: grothendieck1957a
+type: article
+authors: [Alexander Grothendieck]
+title: Sur la classification des fibrés holomorphes sur la sphère de Riemann
+journal: American Journal of Mathematics
+volume: 79
+number: 1
+year: 1957
+pages: 121-138
+doi: 10.2307/2372388
+open: false
+note: In French. Proves that every holomorphic vector bundle on the Riemann sphere is a direct sum of line bundles, unique up to order.
